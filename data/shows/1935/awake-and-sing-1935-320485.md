@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Uncle Morty"
+      performer: "J Edward Bromberg"
+      person_id: "49387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph Berger"
+      performer: "John Garfield"
+      person_id: "57526"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,14 +122,25 @@ people:
       role: "director"
       name: "Harold Clurman"
       person_id: "43235"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Clurman"
+      person_id: "43235"
     - department: "design"
       role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Scenic Design"
       name: "Boris Aronson"
       person_id: "12475"
   producers:
     - role: "producer"
       name: "Theatre"
       person_id: "103786"
+    - role: "Producer"
+      name: "The Group Theatre Company"
+      person_id: "pbp-thegrouptheatrecompany"
   crew: []
   orchestra: []
   replacements: []
@@ -189,6 +214,7 @@ Awake and Sing! is a drama play written by American playwright Clifford Odets. T
 | --- | --- |
 | Opened | 1935-09-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1935-09-28 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -209,10 +235,12 @@ No pre-Broadway engagement recorded.
 | Jacob Berger | Morris Carnovsky |
 | Moe Axelrod | Luther Adler |
 | Myron Berger | Art Smith |
+| Ralph Berger | John Garfield |
 | Ralph Berger | Jules Garfield |
 | Sam Feinschreiber | Sanford Meisner |
 | Schlosser | Roman Bohnen |
 | Tootsie | Tootsie Miller |
+| Uncle Morty | J Edward Bromberg |
 | Uncle Morty | JE Bromberg |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -220,6 +248,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -229,18 +261,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | director | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Group Theatre Company |
 | producer | Theatre |
 
 ## Stage Crew
@@ -253,7 +288,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Clifford Odets |
 
 ## Box Office
 

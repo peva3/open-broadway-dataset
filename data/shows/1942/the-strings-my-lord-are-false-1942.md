@@ -184,12 +184,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jerry Hoare"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madge"
+      performer: "Joan Shepard"
+      person_id: "56020"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "direction"
+      role: "Director"
       name: "Elia Kazan"
       person_id: "29305"
     - department: "design"
@@ -200,6 +218,14 @@ people:
       role: "costume designer"
       name: "Paul Du+Pont"
       person_id: "87569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
   producers:
     - role: "producer (in association with)"
       name: "Alexander Kirkland"
@@ -207,6 +233,15 @@ people:
     - role: "producer"
       name: "Edward Choate"
       person_id: "27764"
+    - role: "Producer"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "Associated Producer"
+      name: "Alexander Kirkland"
+      person_id: "2649"
+    - role: "Associated Producer"
+      name: "John R. Sheppard, Jr."
+      person_id: "pbp-johnrsheppardjr"
   crew: []
   orchestra: []
   replacements: []
@@ -272,6 +307,7 @@ sources:
 | --- | --- |
 | Opened | 1942-05-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-05-30 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -296,8 +332,10 @@ No pre-Broadway engagement recorded.
 | Inspector Steele | Gordon Nelson |
 | Iris Ryan | Ruth Gordon |
 | Jerry Hoare | Philip Bourneuf |
+| Jerry Hoare | Philip Bourneuf |
 | Louis Liebens | Will Lee |
 | Madge | Joan H Shepard |
+| Madge | Joan Shepard |
 | Maisie Gillespie | Constance Dowling |
 | Monsignor Skinner | Reynolds Evans |
 | Provost Grahamson | Hale Norcross |
@@ -316,6 +354,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -324,12 +366,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elia Kazan |
 | director | Elia Kazan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Du+Pont |
+| Scenic Design | Howard Bay |
 | costume designer | Paul Du+Pont |
 | scenic designer | Howard Bay |
 
@@ -337,6 +382,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Alexander Kirkland, John R. Sheppard, Jr. |
+| Producer | Edward Choate |
 | producer | Edward Choate |
 | producer (in association with) | Alexander Kirkland |
 
@@ -352,6 +399,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Paul Vincent Carroll |
 | playwright | Paul Vincent Carroll |
 
 ## Box Office

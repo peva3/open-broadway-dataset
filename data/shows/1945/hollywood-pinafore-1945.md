@@ -367,6 +367,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Barry Kent"
+      person_id: "pbp-barrykent"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Larry Laurence"
+      person_id: "64739"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -387,6 +401,18 @@ people:
       role: "orchestrator (additional orchestrations)"
       name: "Stephen Jones"
       person_id: "101302"
+    - department: "music"
+      role: "Conductor"
+      name: "George Hirst"
+      person_id: "38894"
+    - department: "music"
+      role: "Choral Assistant"
+      name: "Silas Engum"
+      person_id: "100240"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Stephen Jones"
+      person_id: "101302"
     - department: "direction"
       role: "choreographer"
       name: "Anthony Tudor"
@@ -395,12 +421,40 @@ people:
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Douglas Coudy"
+      person_id: "25652"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Anthony Tudor"
+      person_id: "6273"
     - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
       person_id: "55771"
     - department: "design"
       role: "costume designer"
+      name: "Mary Percy Schenck"
+      person_id: "76173"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kathryn Kuhn"
+      person_id: "62645"
+    - department: "design"
+      role: "Costume Design"
       name: "Mary Percy Schenck"
       person_id: "76173"
   producers:
@@ -410,6 +464,9 @@ people:
     - role: "producer (in association with)"
       name: "Meyer David"
       person_id: "78363"
+    - role: "Producer"
+      name: "Max Gordon"
+      person_id: "77337"
   crew: []
   orchestra: []
   replacements: []
@@ -484,6 +541,7 @@ According to Howard Teichmann's 1972 biography George S. Kaufman: An Intimate Po
 | --- | --- |
 | Opened | 1945-05-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-07-14 |
 | Performances | 52 |
 | Intermissions | 1 |
@@ -525,6 +583,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | John Mathews |
 | Ensemble | Annette Sorell |
 | Ensemble | Josephine Lambert |
+| Ensemble | Larry Laurence |
 | Ensemble | Larry Stuart |
 | Ensemble | Lucy Hillary |
 | Ensemble | Margaret McKenna |
@@ -535,6 +594,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ronald Chetwood |
 | Ensemble | Sally Billings |
 | Ensemble | Shaun O'Brien |
+| Ensemble | Barry Kent |
 | Guard | Ernest Taylor |
 | Joseph W. Porter | Victor Moore |
 | Little Miss Peggy | Ella Mayer |
@@ -554,10 +614,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Stephen Jones |
+| Choral Assistant | Silas Engum |
+| Conductor | George Hirst |
 | composer | Arthur Sullivan |
 | conductor | George Hirst |
 | lyricist | George S Kaufman |
@@ -567,6 +634,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Anthony Tudor, Douglas Coudy |
+| Staging | George S Kaufman |
 | choreographer | Anthony Tudor |
 | director (staging) | George S Kaufman |
 
@@ -574,6 +643,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kathryn Kuhn, Mary Percy Schenck |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Mary Percy Schenck |
 | lighting designer | Jo Mielziner |
 
@@ -581,6 +653,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Max Gordon |
 | producer | Max Gordon |
 | producer (in association with) | Meyer David |
 
@@ -596,6 +669,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballet Arrangements | Hans Spialek |
+| Based on "H.M.S. Pinafore" | Sir Arthur Sullivan, W S Gilbert |
+| Music | Sir Arthur Sullivan |
+| Produced in Association With | Meyer David |
+| Production Supervisor | Arnold Saint Subber |
+| Revision of Book and Lyrics | George S Kaufman |
 | production supervisor | Arnold Saint Subber |
 
 ## Box Office

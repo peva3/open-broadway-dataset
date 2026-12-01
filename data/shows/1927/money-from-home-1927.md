@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-02-28"
-  closing: null
+  closing: "1927-03-01"
 counts:
   previews: null
   performances: 32
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1927-02-28"
-      end: null
+      end: "1927-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -101,8 +101,15 @@ people:
       role: "director (staging)"
       name: "Frank Craven"
       person_id: "35336"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank Craven"
+      person_id: "35336"
   producers:
     - role: "producer"
+      name: "AL Erlanger"
+      person_id: "417"
+    - role: "Producer"
       name: "AL Erlanger"
       person_id: "417"
   crew: []
@@ -141,7 +148,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -171,12 +177,13 @@ sources:
 | --- | --- |
 | Opened | 1927-02-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-03-01 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -202,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,6 +221,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank Craven |
 | director (staging) | Frank Craven |
 
 ## Design
@@ -220,6 +232,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | AL Erlanger |
 | producer | AL Erlanger |
 
 ## Stage Crew
@@ -234,6 +247,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank Craven |
 | playwright | Frank Craven |
 
 ## Box Office
@@ -254,7 +268,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

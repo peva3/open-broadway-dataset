@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1951-01-18"
       end: "1951-04-02"
@@ -86,6 +86,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hilary"
+      performer: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priscilla Nash"
+      performer: "Elizabeth Kerr"
+      person_id: "29643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drunk; Tom"
+      performer: "John Farrell"
+      person_id: "57434"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,20 +115,49 @@ people:
       role: "composer (incidental music)"
       name: "Will Irwin"
       person_id: "109984"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Will Irwin"
+      person_id: "109984"
     - department: "direction"
       role: "director"
+      name: "John Larson"
+      person_id: "57950"
+    - department: "direction"
+      role: "Director"
       name: "John Larson"
       person_id: "57950"
     - department: "design"
       role: "scenic designer"
       name: "John Blankenchip"
       person_id: "56916"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Blankenchip"
+      person_id: "89524"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Blankenchip"
+      person_id: "89524"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Blankenchip"
+      person_id: "89524"
   producers:
     - role: "producer"
       name: "Anthony Brady Farrell"
       person_id: "6133"
+    - role: "Producer"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
+    - role: "Producer"
+      name: "Anthony B Farrell"
+      person_id: "6123"
   crew:
     - role: "stage manager"
+      name: "Paul M Heller"
+      person_id: "87798"
+    - role: "Stage Manager"
       name: "Paul M Heller"
       person_id: "87798"
   orchestra: []
@@ -165,7 +215,7 @@ sources:
 
 # Angel in the Pawnshop
 
-*Original play · opened 18 January 1951 at the Booth Theatre (Broadway), New York*
+*Original play · opened 18 January 1951 at the Booth Theatre, New York*
 
 ## Run
 
@@ -173,11 +223,12 @@ sources:
 | --- | --- |
 | Opened | 1951-01-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-04-02 |
 | Performances | 84 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -189,9 +240,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Danny O'Keefe | Clark Williams |
+| Drunk; Tom | John Farrell |
 | Duke Jones | Willie Lewis |
+| Hilary | Eddie Dowling |
 | Joe | Joseph Laurner |
 | Lizzie Shaw | Joan McCracken |
+| Priscilla Nash | Elizabeth Kerr |
 | Priscilla Nash | Elizabeth Kerr |
 | Timothy Spangle | Herbert Evers |
 | Tom | John Farrell |
@@ -203,34 +257,45 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Will Irwin |
 | composer (incidental music) | Will Irwin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | John Larson |
 | director | John Larson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Blankenchip |
+| Lighting Design | John Blankenchip |
+| Scenic Design | John Blankenchip |
 | scenic designer | John Blankenchip |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Anthony B Farrell, Eddie Dowling |
 | producer | Anthony Brady Farrell |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Paul M Heller |
 | stage manager | Paul M Heller |
 
 ## Orchestra
@@ -241,6 +306,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | A B Sheffrin |
 | playwright | A B Sheffrin |
 
 ## Box Office

@@ -7,13 +7,13 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1960-10-05"
   opening: "1960-10-11"
-  closing: null
+  closing: "1961-03-04"
 counts:
-  previews: null
+  previews: 6
   performances: 167
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Billy Rose Theatre"
       city: "New York"
       start: "1960-10-11"
-      end: null
+      end: "1961-03-04"
       note: null
   pre_broadway:
     flagged: false
@@ -268,7 +268,86 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Men and Women of the Ghetto"
+      performer: "Joseph Alfasa"
+      person_id: "59383"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Pan Apt; Pavel Menkes; Rappaport"
+      performer: "Joseph Bernard"
+      person_id: "59422"
+      covers: null
+      start: null
+      end: null
+    - character: "Dolek Berson; Katz"
+      performer: "Robert Burr"
+      person_id: "93825"
+      covers: null
+      start: null
+      end: null
+    - character: "David Apt"
+      performer: "Richard Carafa"
+      person_id: "92575"
+      covers: null
+      start: null
+      end: null
+    - character: "Fishel Shpunt; Pan Kogan; Slonim"
+      performer: "Don Doherty"
+      person_id: "23946"
+      covers: null
+      start: null
+      end: null
+    - character: "Reb Mazur"
+      performer: "Norbert Horowitz"
+      person_id: "85244"
+      covers: null
+      start: null
+      end: null
+    - character: "Regina Kogan"
+      performer: "Rochelle Horowitz"
+      person_id: "95233"
+      covers: null
+      start: null
+      end: null
+    - character: "Pani Kogan"
+      performer: "Rita Karin"
+      person_id: "93492"
+      covers: null
+      start: null
+      end: null
+    - character: "Symka Berson"
+      performer: "Marketa Kimbrell"
+      person_id: "74859"
+      covers: null
+      start: null
+      end: null
+    - character: "Halinka Apt; Rutka Mazur"
+      performer: "Alberta Nelson"
+      person_id: "2316"
+      covers: null
+      start: null
+      end: null
+    - character: "Dolek Berson"
+      performer: "Arthur Seelen"
+      person_id: "7291"
+      covers: null
+      start: null
+      end: null
+    - character: "Rachel Apt"
+      performer: "Marian Seldes"
+      person_id: "73238"
+      covers: null
+      start: null
+      end: null
+    - character: "Mordecai Apt; Stefan Mazur"
+      performer: "James Stevenson"
+      person_id: "52179"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -276,10 +355,18 @@ people:
       role: "musical supervisor"
       name: "Robert DeCormier"
       person_id: "93973"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Robert DeCormier"
+      person_id: "93973"
     - department: "direction"
       role: "director"
       name: "Morton Da Costa"
       person_id: "81929"
+    - department: "direction"
+      role: "Director"
+      name: "Morton DaCosta"
+      person_id: "81930"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -288,10 +375,28 @@ people:
       role: "costume designer"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
       name: "Kermit Bloomgarden"
       person_id: "63551"
+    - role: "Producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
+      name: "Billy Rose"
+      person_id: "pbp-billyrose"
   crew:
     - role: "stage manager"
       name: "Don Doherty"
@@ -302,6 +407,18 @@ people:
     - role: "assistant stage manager"
       name: "Robert Burr"
       person_id: "93825"
+    - role: "Production Stage Manager"
+      name: "Kermit Kegley"
+      person_id: "63554"
+    - role: "Stage Manager"
+      name: "Don Doherty"
+      person_id: "23946"
+    - role: "Assistant Stage Manager"
+      name: "Robert Burr"
+      person_id: "93825"
+    - role: "Assistant Stage Manager"
+      name: "Joseph Bernard"
+      person_id: "59422"
   orchestra: []
   replacements: []
 box_office:
@@ -333,13 +450,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -365,13 +478,14 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1960-10-11 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1960-10-05 |
+| Previews | 6 |
+| Closed | 1961-03-04 |
 | Performances | 167 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Billy Rose Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -398,6 +512,7 @@ No pre-Broadway engagement recorded.
 | Men and Women of the Ghetto | Al Verb |
 | Men and Women of the Ghetto | Alice Beardsley |
 | Men and Women of the Ghetto | Joe Alfasa |
+| Men and Women of the Ghetto | Joseph Alfasa |
 | Men and Women of the Ghetto | Kenneth Reid |
 | Mordecai Apt | Michael Ebert |
 | Pan Apt | David Opatoshu |
@@ -420,24 +535,46 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| David Apt | Richard Carafa | Understudy/Swing |
+| Dolek Berson | Arthur Seelen | Understudy/Swing |
+| Dolek Berson; Katz | Robert Burr | Understudy/Swing |
+| Fishel Shpunt; Pan Kogan; Slonim | Don Doherty | Understudy/Swing |
+| Halinka Apt; Rutka Mazur | Alberta Nelson | Understudy/Swing |
+| Mordecai Apt; Stefan Mazur | James Stevenson | Understudy/Swing |
+| Pan Apt; Pavel Menkes; Rappaport | Joseph Bernard | Understudy/Swing |
+| Pani Kogan | Rita Karin | Understudy/Swing |
+| Rachel Apt | Marian Seldes | Understudy/Swing |
+| Reb Mazur | Norbert Horowitz | Understudy/Swing |
+| Regina Kogan | Rochelle Horowitz | Understudy/Swing |
+| Symka Berson | Marketa Kimbrell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Robert DeCormier |
 | musical supervisor | Robert DeCormier |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Morton DaCosta |
 | director | Morton Da Costa |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Noel Taylor |
 | scenic designer | Howard Bay |
 
@@ -445,6 +582,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Lillian Stein |
+| Company Manager | Richard Seader |
+| General Manager | Max Allentuck |
+| General Press Representative | Dick Weaver |
+| Press Representative | Merle Debuskey |
+| Producer | Billy Rose, Kermit Bloomgarden |
 | casting | Lillian Stein |
 | company manager | Richard Seader |
 | general manager | Max Allentuck |
@@ -456,6 +599,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joseph Bernard, Robert Burr |
+| Production Stage Manager | Kermit Kegley |
+| Stage Manager | Don Doherty |
 | assistant stage manager | Robert Burr |
 | production stage manager | Kermit Kegley |
 | stage manager | Don Doherty |
@@ -468,6 +614,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | John Hersey |
+| Featured Songs | Robert DeCormier |
+| Featured Songs with Lyrics | Millard Lampell |
+| Writer | Millard Lampell |
 | assistant to mr. bay | Robert Randolph |
 | assistant to mr. da costa | Robert Merriman |
 | assistant to mr. taylor | George Sullivan |
@@ -491,9 +641,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -501,7 +648,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

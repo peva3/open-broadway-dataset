@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-10-28"
   opening: "1976-11-28"
   closing: "1977-04-03"
 counts:
-  previews: null
+  previews: 39
   performances: 145
   intermissions: 0
 runtime_minutes: null
@@ -135,12 +135,65 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jonathan Hogan"
+      person_id: "59148"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Club Secretary - M.C.; Phil Murray"
+      performer: "Norman Allen"
+      person_id: "85353"
+      covers: null
+      start: null
+      end: null
+    - character: "George McBrain"
+      performer: "Armand Assante"
+      person_id: "6633"
+      covers: null
+      start: null
+      end: null
+    - character: "Caretaker; Sammy Samuels"
+      performer: "John Clark"
+      person_id: "57127"
+      covers: null
+      start: null
+      end: null
+    - character: "Gethin Price"
+      performer: "Jeffrey DeMunn"
+      person_id: "54288"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert Challenor"
+      performer: "Robert Gerringer"
+      person_id: "94146"
+      covers: null
+      start: null
+      end: null
+    - character: "Ged Murray; Mick Connor"
+      performer: "Jonathan Hogan"
+      person_id: "59148"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Patel"
+      performer: "Faizul Khan"
+      person_id: "pbp-faizulkhan"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "direction"
+      role: "Director"
       name: "Mike Nichols"
       person_id: "79625"
     - department: "design"
@@ -149,6 +202,18 @@ people:
       person_id: "57606"
     - department: "design"
       role: "lighting designer"
+      name: "Ron Wallace"
+      person_id: "95705"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Gunter"
+      person_id: "57606"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Gunter"
+      person_id: "57606"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ron Wallace"
       person_id: "95705"
   producers:
@@ -161,6 +226,15 @@ people:
     - role: "producer (co-producer)"
       name: "Roy A Somlyo"
       person_id: "96474"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Co-Producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "Co-Producer"
+      name: "Roy A Somlyo"
+      person_id: "96474"
   crew:
     - role: "assistant stage manager"
       name: "Brian FAIZUL Khan"
@@ -168,6 +242,12 @@ people:
     - role: "production stage manager"
       name: "Nina Seely"
       person_id: "84976"
+    - role: "Production Stage Manager"
+      name: "Nina Seely"
+      person_id: "84976"
+    - role: "Assistant Stage Manager"
+      name: "Faizul Khan"
+      person_id: "pbp-faizulkhan"
   orchestra: []
   replacements: []
 box_office:
@@ -229,11 +309,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -269,7 +346,8 @@ Comedians is a play by Trevor Griffiths, set in a Manchester evening class for a
 | Field | Value |
 | --- | --- |
 | Opened | 1976-11-28 |
-| Previewed from | — |
+| Previewed from | 1976-10-28 |
+| Previews | 39 |
 | Closed | 1977-04-03 |
 | Performances | 145 |
 | Intermissions | 0 |
@@ -300,12 +378,25 @@ No pre-Broadway engagement recorded.
 | Phil Murray | Jeffrey DeMunn |
 | Sammy Samuels | David Margulies |
 | Teddy | Armand Assante |
+| Unnamed role | Jonathan Hogan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bert Challenor | Robert Gerringer | Understudy/Swing |
+| Caretaker; Sammy Samuels | John Clark | Understudy/Swing |
+| Club Secretary - M.C.; Phil Murray | Norman Allen | Understudy/Swing |
+| Ged Murray; Mick Connor | Jonathan Hogan | Understudy/Swing |
+| George McBrain | Armand Assante | Understudy/Swing |
+| Gethin Price | Jeffrey DeMunn | Understudy/Swing |
+| Mr. Patel | Faizul Khan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -315,12 +406,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mike Nichols |
 | director | Mike Nichols |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Gunter |
+| Lighting Design | Ron Wallace |
+| Scenic Design | John Gunter |
 | lighting designer | Ron Wallace |
 | scenic designer | John Gunter |
 
@@ -328,6 +423,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Meg Simon |
+| Co-Producer | Hildy Parks, Roy A Somlyo |
+| Company Manager | Joel Wyman |
+| Press Representative | Richard Hummler |
+| Producer | Alexander H Cohen |
 | advertising | Ash  LeDonne |
 | casting | Meg Simon |
 | company manager | Joel Wyman |
@@ -340,6 +441,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Faizul Khan |
+| Production Stage Manager | Nina Seely |
 | assistant stage manager | Brian FAIZUL Khan |
 | production stage manager | Nina Seely |
 
@@ -351,6 +454,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Manager | Seymour Herscher |
+| Costume Supervisor | James Tilton |
+| Pianist | Woody Kessler |
+| Produced in Association with | Edward L Schuman, Gabriel Katzka |
+| Scenery Supervisor | James Tilton |
+| Writer | Trevor Griffiths |
 | assistant to miss parks | Shelley Nadell |
 | costume supervisor | James Tilton |
 | pianist | Woody Kessler |
@@ -386,14 +495,12 @@ The comedians are back in the classroom after the show. Samuels and McBrain atta
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1942-04-27"
       end: "1942-05-31"
@@ -72,6 +72,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Burgess"
+      performer: "Dudley Digges"
+      person_id: "82681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eugene Marchbanks"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,14 +94,29 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Thompson"
       person_id: "112104"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
+    - department: "design"
+      role: "Costume Design"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "American Theatre Wing War Service"
+      person_id: "pbp-americantheatrewingwarservice"
   crew: []
   orchestra: []
   replacements: []
@@ -148,7 +177,7 @@ sources:
 
 # Candida
 
-*Revival play · opened 27 April 1942 at the Shubert Theatre (Broadway), New York*
+*Revival play · opened 27 April 1942 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -161,11 +190,12 @@ Shaw attempted but failed to have a London production of the play put on in the 
 | --- | --- |
 | Opened | 1942-04-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-05-31 |
 | Performances | 27 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -178,7 +208,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Candida | Katharine Cornell |
 | Eugene Marchbanks | Meredith |
+| Eugene Marchbanks | Burgess Meredith |
 | Miss Proserpine Garnett | Mildred Natwick |
+| Mr. Burgess | Dudley Digges |
 | Mr. Burgess | Dudley Digges |
 | The Reverend Alexander Mill | Stanley Bell |
 | The Reverend James Mavor Morell | Raymond Massey |
@@ -189,6 +221,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -197,18 +233,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Woodman Thompson |
+| Scenic Design | Woodman Thompson |
 | scenic designer | Thompson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | American Theatre Wing War Service |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -221,7 +261,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | George Bernard Shaw |
 
 ## Box Office
 

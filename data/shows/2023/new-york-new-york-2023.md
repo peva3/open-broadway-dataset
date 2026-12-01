@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2023-03-24"
   opening: "2023-04-26"
   closing: "2023-07-30"
 counts:
@@ -29,14 +29,700 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Jimmy Doyle"
+      performer: "Colton Ryan"
+      person_id: "19390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francine Evans"
+      performer: "Anna Uzele"
+      person_id: "5719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Caggiano"
+      performer: "Clyde Alves"
+      person_id: "19197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jesse Webb"
+      performer: "John Clay III"
+      person_id: "57132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sofia Diaz"
+      performer: "Janet Dacal"
+      person_id: "52848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gordon Kendrick"
+      performer: "Ben Davis"
+      person_id: "9164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alex Mann"
+      performer: "Oliver Prose"
+      person_id: "pbp-oliverprose"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mateo Diaz"
+      performer: "Angel Sigala"
+      person_id: "pbp-angelsigala"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Veltri"
+      performer: "Emily Skinner"
+      person_id: "30782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wendi Bergamini"
+      person_id: "109679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Allison Blackwell"
+      person_id: "3859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Giovanni Bonaventura"
+      person_id: "pbp-giovannibonaventura"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jim Borstelmann"
+      person_id: "55444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kristine Covillo"
+      person_id: "64180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gabriella Enriquez"
+      person_id: "pbp-gabriellaenriquez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ashley Blair Fitzgerald"
+      person_id: "7468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Gatta"
+      person_id: "92755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stephen Hanna"
+      person_id: "101290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Naomi Kakuk"
+      person_id: "83673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kevin Ligon"
+      person_id: "63663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Leo Moctezuma"
+      person_id: "pbp-leomoctezuma"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dayna Marie Quincy"
+      person_id: "pbp-daynamariequincy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Julian Ramos"
+      person_id: "pbp-julianramos"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Drew Redington"
+      person_id: "25832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Benjamin Rivera"
+      person_id: "9440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jeff Williams"
+      person_id: "54244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Darius Wright"
+      person_id: "21280"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jimmy Doyle; Alex Mann; Tommy Caggiano"
+      performer: "Mike Cefalo"
+      person_id: "pbp-mikecefalo"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy Doyle; Alex Mann; Tommy Caggiano"
+      performer: "Alex Prakken"
+      person_id: "pbp-alexprakken"
+      covers: null
+      start: null
+      end: null
+    - character: "Francine Evans"
+      performer: "Vanessa Sears"
+      person_id: "pbp-vanessasears"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Francine Evans"
+      performer: "Lauren Carr"
+      person_id: "pbp-laurencarr"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Mateo Diaz"
+      performer: "Bryan J. Cortés"
+      person_id: "pbp-bryanjcortes"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Haley Fish"
+      person_id: "42964"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Akina Kitazawa"
+      person_id: "pbp-akinakitazawa"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Gordon Kendrick"
+      performer: "Ian Liberto"
+      person_id: "47932"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Jesse Webb"
+      performer: "Aaron Nicholas Patterson"
+      person_id: "pbp-aaronnicholaspatterson"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Alex Mann"
+      performer: "Davis Wayne"
+      person_id: "pbp-daviswayne"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Veltri"
+      performer: "Wendi Bergamini"
+      person_id: "109679"
+      covers: null
+      start: null
+      end: null
+    - character: "Sofia Diaz"
+      performer: "Kristine Covillo"
+      person_id: "64180"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Veltri; Sofia Diaz"
+      performer: "Gabriella Enriquez"
+      person_id: "pbp-gabriellaenriquez"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Veltri"
+      performer: "Ashley Blair Fitzgerald"
+      person_id: "7468"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Caggiano; Gordon Kendrick"
+      performer: "Richard Gatta"
+      person_id: "92755"
+      covers: null
+      start: null
+      end: null
+    - character: "Jesse Webb; Mateo Diaz"
+      performer: "Julian Ramos"
+      person_id: "pbp-julianramos"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy Doyle; Tommy Caggiano; Alex Mann"
+      performer: "Drew Redington"
+      person_id: "25832"
+      covers: null
+      start: null
+      end: null
+    - character: "Gordon Kendrick"
+      performer: "Jeff Williams"
+      person_id: "54244"
+      covers: null
+      start: null
+      end: null
+    - character: "Jesse Webb"
+      performer: "Darius Wright"
+      person_id: "21280"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
-  orchestra: []
+  creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Alvin Hough Jr."
+      person_id: "4097"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Caleb Hoyer"
+      person_id: "pbp-calebhoyer"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Roberto Sinha"
+      person_id: "pbp-robertosinha"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Sam Davis"
+      person_id: "98068"
+    - department: "music"
+      role: "Music Director"
+      name: "Alvin Hough Jr."
+      person_id: "4097"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "direction"
+      role: "Choreography"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jenny Laroche"
+      person_id: "54661"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Jenny Laroche"
+      person_id: "54661"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Tara Young"
+      person_id: "103093"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Tara Young"
+      person_id: "103093"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Phil Colgan"
+      person_id: "pbp-philcolgan"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Claire Warden"
+      person_id: "18422"
+    - department: "direction"
+      role: "Executive Director for Sonia Friedman Productions"
+      name: "Diane Benjamin"
+      person_id: "23342"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Tara Young"
+      person_id: "103093"
+    - department: "direction"
+      role: "Resident Choreographer"
+      name: "Tara Young"
+      person_id: "103093"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Co-Projection Design"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Design"
+      name: "Donna Zakowska"
+      person_id: "24489"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Co-Projection Design"
+      name: "Christopher Ash"
+      person_id: "18004"
+    - department: "design"
+      role: "Sound Design"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Sabana Majeed"
+      person_id: "pbp-sabanamajeed"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Michael Clifton"
+      person_id: "pbp-michaelclifton"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Romello Diamunique Huins"
+      person_id: "pbp-romellodiamuniquehuins"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jared Rutherford"
+      person_id: "pbp-jaredrutherford"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Stephanie Mae Fisher"
+      person_id: "pbp-stephaniemaefisher"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Lindsey Kuhn"
+      person_id: "pbp-lindseykuhn"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Venus Gulbranson"
+      person_id: "pbp-venusgulbranson"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Brittany Bland"
+      person_id: "pbp-brittanybland"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Larry Barnes"
+      person_id: "pbp-larrybarnes"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Colin Sass"
+      person_id: "pbp-colinsass"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Isabella Curry"
+      person_id: "pbp-isabellacurry"
+    - department: "design"
+      role: "Associate Wig Designer"
+      name: "Ashley Rae Callahan"
+      person_id: "pbp-ashleyraecallahan"
+  producers:
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Tom Kirdahy"
+      person_id: "pbp-tomkirdahy"
+    - role: "Co-Producer"
+      name: "Wendy Federman &amp; Heni Koenigsberg"
+      person_id: "pbp-wendyfedermanamphenikoenigsberg"
+    - role: "Co-Producer"
+      name: "Crossroads Live"
+      person_id: "pbp-crossroadslive"
+    - role: "Co-Producer"
+      name: "Playing Field"
+      person_id: "pbp-playingfield"
+    - role: "Co-Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Co-Producer"
+      name: "ATG Entertainment"
+      person_id: "pbp-atgentertainment"
+    - role: "Co-Producer"
+      name: "Waiting in the Wings Productions"
+      person_id: "pbp-waitinginthewingsproductions"
+    - role: "Co-Producer"
+      name: "Colin Callender"
+      person_id: "pbp-colincallender"
+    - role: "Co-Producer"
+      name: "Gilbert and DeeDee Garcia/Sue Vaccaro"
+      person_id: "pbp-gilbertanddeedeegarciasuevaccaro"
+    - role: "Co-Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Co-Producer"
+      name: "RileyFan"
+      person_id: "pbp-rileyfan"
+    - role: "Co-Producer"
+      name: "SilverHopkins+/Hunter Johnson"
+      person_id: "pbp-silverhopkinshunterjohnson"
+    - role: "Co-Producer"
+      name: "Jay Alix &amp; Una Jackman"
+      person_id: "pbp-jayalixampunajackman"
+    - role: "Co-Producer"
+      name: "Eric Passmore"
+      person_id: "pbp-ericpassmore"
+    - role: "Co-Producer"
+      name: "Thomas Swayne"
+      person_id: "pbp-thomasswayne"
+    - role: "Senior Associate Producer for Sonia Friedman Productions"
+      name: "Thomas Swayne"
+      person_id: "pbp-thomasswayne"
+    - role: "Co-Producer"
+      name: "Elliott Cornelious/SunnySpot Productions"
+      person_id: "pbp-elliottcornelioussunnyspotproductions"
+    - role: "Co-Producer"
+      name: "Santino DeAngelo/Cynthia J. Tong"
+      person_id: "pbp-santinodeangelocynthiajtong"
+    - role: "Co-Producer"
+      name: "Craig Balsam"
+      person_id: "pbp-craigbalsam"
+    - role: "Co-Producer"
+      name: "Richard D. Batchelder, Jr."
+      person_id: "pbp-richarddbatchelderjr"
+    - role: "Co-Producer"
+      name: "Concord Theatricals"
+      person_id: "pbp-concordtheatricals"
+    - role: "Co-Producer"
+      name: "Creative Partners Productions"
+      person_id: "pbp-creativepartnersproductions"
+    - role: "Co-Producer"
+      name: "Marguerite Steed Hoffman"
+      person_id: "pbp-margueritesteedhoffman"
+    - role: "Co-Producer"
+      name: "Jessica R Jenen"
+      person_id: "55198"
+    - role: "Co-Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Co-Producer"
+      name: "MGM On Stage"
+      person_id: "70891"
+    - role: "Co-Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Co-Producer"
+      name: "Linda Bernstein Rubin"
+      person_id: "pbp-lindabernsteinrubin"
+    - role: "Co-Producer"
+      name: "Seriff Productions LLC"
+      person_id: "pbp-seriffproductionsllc"
+    - role: "Co-Producer"
+      name: "ShivHans Pictures"
+      person_id: "pbp-shivhanspictures"
+    - role: "Co-Producer"
+      name: "42nd.club/Beards on Broadway"
+      person_id: "pbp-42ndclubbeardsonbroadway"
+    - role: "Co-Producer"
+      name: "AGL Productions/Brad Blume"
+      person_id: "pbp-aglproductionsbradblume"
+    - role: "Co-Producer"
+      name: "Hunter Arnold/Red Mountain Theatre"
+      person_id: "pbp-hunterarnoldredmountaintheatre"
+    - role: "Co-Producer"
+      name: "Cue to Cue Productions/Roy Putrino"
+      person_id: "pbp-cuetocueproductionsroyputrino"
+    - role: "Co-Producer"
+      name: "Jamie deRoy/Janet and Marvin Rosen"
+      person_id: "pbp-jamiederoyjanetandmarvinrosen"
+    - role: "Co-Producer"
+      name: "Edgewood/Silva Theatrical Group"
+      person_id: "pbp-edgewoodsilvatheatricalgroup"
+    - role: "Co-Producer"
+      name: "Dale Franzen/Henry R. Muñoz III"
+      person_id: "pbp-dalefranzenhenryrmunoziii"
+    - role: "Co-Producer"
+      name: "Deborah Green/Christina Mattsson"
+      person_id: "pbp-deborahgreenchristinamattsson"
+    - role: "Co-Producer"
+      name: "Branden Grimmett/DMQR Productions"
+      person_id: "pbp-brandengrimmettdmqrproductions"
+    - role: "Co-Producer"
+      name: "Christen James/Gregory Carroll"
+      person_id: "pbp-christenjamesgregorycarroll"
+    - role: "Co-Producer"
+      name: "Networks Presentations/Lamar Richardson"
+      person_id: "pbp-networkspresentationslamarrichardson"
+    - role: "Co-Producer"
+      name: "Ron Simons/Adam Zell"
+      person_id: "pbp-ronsimonsadamzell"
+    - role: "Executive Producer"
+      name: "Chartoff-Winkler Productions"
+      person_id: "pbp-chartoffwinklerproductions"
+    - role: "Senior Associate Producer for Tom Kirdahy Productions"
+      name: "Cynthia J. Tong"
+      person_id: "pbp-cynthiajtong"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Johnny Milani"
+      person_id: "58959"
+    - role: "Stage Manager"
+      name: "Libby Unsworth"
+      person_id: "pbp-libbyunsworth"
+    - role: "Assistant Stage Manager"
+      name: "Jereme Kyle Lewis"
+      person_id: "pbp-jeremekylelewis"
+    - role: "Assistant Stage Manager"
+      name: "Veronica Lee"
+      person_id: "pbp-veronicalee"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Caleb Hoyer"
+      person_id: "pbp-calebhoyer"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Roberto Sinha"
+      person_id: "pbp-robertosinha"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Jay Brandford"
+      person_id: "pbp-jaybrandford"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Steve Lyon"
+      person_id: "pbp-stevelyon"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Christine MacDonnell"
+      person_id: "17943"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Tom Murray"
+      person_id: "105529"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Rebecca Steinberg"
+      person_id: "pbp-rebeccasteinberg"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Walsh"
+      person_id: "58778"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Nathan Mayland"
+      person_id: "pbp-nathanmayland"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Jeffrey Nelson"
+      person_id: "54332"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Nancy Billmann"
+      person_id: "83428"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Victor Pablo"
+      person_id: "pbp-victorpablo"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Eric B Davis"
+      person_id: "31106"
+      chair: null
+    - instrument: "Acoustic Bass/Electric Bass"
+      performer: "Corey Schutzer"
+      person_id: "pbp-coreyschutzer"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Emily Bruskin Yarbrough"
+      person_id: "30672"
+      chair: null
+    - instrument: "Viola"
+      performer: "Jocelin Pan"
+      person_id: "pbp-jocelinpan"
+      chair: null
+    - instrument: "Violin"
+      performer: "Annaliesa Place"
+      person_id: "pbp-annaliesaplace"
+      chair: null
+    - instrument: "Cello"
+      performer: "Melissa Westgate"
+      person_id: "pbp-melissawestgate"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Violin"
+      performer: "Emily Bruskin Yarbrough"
+      person_id: "30672"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -193,7 +879,7 @@ awards:
     result: "nominated"
     recipient: "Colton Ryan"
     recipient_type: "person"
-    person_id: null
+    person_id: "19390"
     productions:
       - "New York, New York"
     production_ids:
@@ -208,7 +894,7 @@ awards:
     result: "won"
     recipient: "Beowulf Boritt"
     recipient_type: "person"
-    person_id: null
+    person_id: "9520"
     productions:
       - "New York, New York"
     production_ids:
@@ -223,7 +909,7 @@ awards:
     result: "nominated"
     recipient: "Donna Zakowska"
     recipient_type: "person"
-    person_id: null
+    person_id: "24489"
     productions:
       - "New York, New York"
     production_ids:
@@ -238,7 +924,7 @@ awards:
     result: "nominated"
     recipient: "Ken Billington"
     recipient_type: "person"
-    person_id: null
+    person_id: "63139"
     productions:
       - "New York, New York"
     production_ids:
@@ -253,7 +939,7 @@ awards:
     result: "nominated"
     recipient: "Kai Harada"
     recipient_type: "person"
-    person_id: null
+    person_id: "61692"
     productions:
       - "New York, New York"
     production_ids:
@@ -268,7 +954,7 @@ awards:
     result: "nominated"
     recipient: "Susan Stroman"
     recipient_type: "person"
-    person_id: null
+    person_id: "102201"
     productions:
       - "New York, New York"
     production_ids:
@@ -297,17 +983,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -336,7 +1015,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2023-04-26 |
-| Previewed from | — |
+| Previewed from | 2023-03-24 |
+| Previews | unknown |
 | Closed | 2023-07-30 |
 | Performances | 110 |
 | Intermissions | unknown |
@@ -350,39 +1030,185 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Alex Mann | Oliver Prose |
+| Ensemble | Stephen Hanna |
+| Ensemble | Wendi Bergamini |
+| Ensemble | Darius Wright |
+| Ensemble | Drew Redington |
+| Ensemble | Allison Blackwell |
+| Ensemble | Jeff Williams |
+| Ensemble | Jim Borstelmann |
+| Ensemble | Kevin Ligon |
+| Ensemble | Kristine Covillo |
+| Ensemble | Ashley Blair Fitzgerald |
+| Ensemble | Naomi Kakuk |
+| Ensemble | Richard Gatta |
+| Ensemble | Benjamin Rivera |
+| Ensemble | Dayna Marie Quincy |
+| Ensemble | Gabriella Enriquez |
+| Ensemble | Giovanni Bonaventura |
+| Ensemble | Julian Ramos |
+| Ensemble | Leo Moctezuma |
+| Francine Evans | Anna Uzele |
+| Gordon Kendrick | Ben Davis |
+| Jesse Webb | John Clay III |
+| Jimmy Doyle | Colton Ryan |
+| Madame Veltri | Emily Skinner |
+| Mateo Diaz | Angel Sigala |
+| Sofia Diaz | Janet Dacal |
+| Tommy Caggiano | Clyde Alves |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Francine Evans | Vanessa Sears | Understudy/Swing |
+| Gordon Kendrick | Jeff Williams | Understudy/Swing |
+| Jesse Webb | Darius Wright | Understudy/Swing |
+| Jesse Webb; Mateo Diaz | Julian Ramos | Understudy/Swing |
+| Jimmy Doyle; Alex Mann; Tommy Caggiano | Alex Prakken | Understudy/Swing |
+| Jimmy Doyle; Alex Mann; Tommy Caggiano | Mike Cefalo | Understudy/Swing |
+| Jimmy Doyle; Tommy Caggiano; Alex Mann | Drew Redington | Understudy/Swing |
+| Madame Veltri | Wendi Bergamini | Understudy/Swing |
+| Madame Veltri | Ashley Blair Fitzgerald | Understudy/Swing |
+| Madame Veltri; Sofia Diaz | Gabriella Enriquez | Understudy/Swing |
+| Sofia Diaz | Kristine Covillo | Understudy/Swing |
+| Swing | Haley Fish | Understudy/Swing |
+| Swing | Akina Kitazawa | Understudy/Swing |
+| Swing; Alex Mann | Davis Wayne | Understudy/Swing |
+| Swing; Francine Evans | Lauren Carr | Understudy/Swing |
+| Swing; Gordon Kendrick | Ian Liberto | Understudy/Swing |
+| Swing; Jesse Webb | Aaron Nicholas Patterson | Understudy/Swing |
+| Swing; Mateo Diaz | Bryan J. Cortés | Understudy/Swing |
+| Tommy Caggiano; Gordon Kendrick | Richard Gatta | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Conductor | Roberto Sinha |
+| Associate Conductor | Caleb Hoyer |
+| Conductor | Alvin Hough Jr. |
+| Music Director | Alvin Hough Jr. |
+| Orchestrations | Daryl Waters, Sam Davis |
+| Vocal Arrangements | David Loud |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Choreographer | Jenny Laroche, Tara Young |
+| Assistant Director | Tara Young |
+| Associate Choreographer | Phil Colgan |
+| Associate Director | Jenny Laroche |
+| Choreography | Susan Stroman |
+| Executive Director for Sonia Friedman Productions | Diane Benjamin |
+| Fight Director | Claire Warden |
+| Resident Choreographer | Tara Young |
+| Resident Director | Tara Young |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Costume Designer | Lindsey Kuhn, Stephanie Mae Fisher |
+| Assistant Lighting Designer | Venus Gulbranson |
+| Assistant Projection Designer | Colin Sass, Larry Barnes |
+| Assistant Scenic Designer | Jared Rutherford, Romello Diamunique Huins |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Anthony Pearson |
+| Associate Projection Designer | Brittany Bland |
+| Associate Scenic Designer | Alexis Distler |
+| Associate Sound Designer | Isabella Curry |
+| Associate Wig Designer | Ashley Rae Callahan |
+| Co-Projection Design | Beowulf Boritt, Christopher Ash |
+| Costume Design | Donna Zakowska |
+| Hair & Wig Design | Sabana Majeed |
+| Lighting Design | Ken Billington |
+| Makeup Design | Michael Clifton |
+| Scenic Design | Beowulf Boritt |
+| Sound Design | Kai Harada |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | AKA |
+| Assistant General Manager | Connor Norton, Jose Rodriguez Marmol, Laura Kay, Sam Levine |
+| Associate Company Manager | Eric Armstrong |
+| Casting | Jason Thinger, Jim Carnahan |
+| Co-Producer | 42nd.club/Beards on Broadway, AGL Productions/Brad Blume, ATG Entertainment, Branden Grimmett/DMQR Productions, Christen James/Gregory Carroll, Colin Callender, Concord Theatricals, Craig Balsam, Creative Partners Productions, Crossroads Live, Cue to Cue Productions/Roy Putrino, Dale Franzen/Henry R. Muñoz III, Deborah Green/Christina Mattsson, Edgewood/Silva Theatrical Group, Elliott Cornelious/SunnySpot Productions, Eric Passmore, Gilbert and DeeDee Garcia/Sue Vaccaro, Hunter Arnold/Red Mountain Theatre, James L Nederlander, Jamie deRoy/Janet and Marvin Rosen, Jay Alix &amp; Una Jackman, Jessica R Jenen, John Gore Organization, Linda Bernstein Rubin, MGM On Stage, Marguerite Steed Hoffman, Networks Presentations/Lamar Richardson, Peter May, Playing Field, Richard D. Batchelder, Jr., RileyFan, Ron Simons/Adam Zell, Santino DeAngelo/Cynthia J. Tong, Seriff Productions LLC, ShivHans Pictures, SilverHopkins+/Hunter Johnson, Stephanie P McClelland, Thomas Swayne, Waiting in the Wings Productions, Wendy Federman &amp; Heni Koenigsberg |
+| Company Manager | Marc Borsak |
+| Executive Producer | Chartoff-Winkler Productions |
+| General Press Representative | Polk &amp; Co. |
+| Marketing | AKA |
+| Marketing Direction | Brand Nexus, Michele Groner |
+| Press Representative | Alex Seeley, Colgan McNeil, Matt Polk, Nicolette Carcaldi, Wayne Wolfe |
+| Producer | Sonia Friedman Productions, Tom Kirdahy |
+| Senior Associate Producer for Sonia Friedman Productions | Thomas Swayne |
+| Senior Associate Producer for Tom Kirdahy Productions | Cynthia J. Tong |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Jereme Kyle Lewis, Veronica Lee |
+| Production Stage Manager | Johnny Milani |
+| Stage Manager | Libby Unsworth |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Acoustic Bass/Electric Bass | Corey Schutzer |
+| Bass Trombone | Jeffrey Nelson |
+| Cello | Melissa Westgate |
+| Concertmaster | Emily Bruskin Yarbrough |
+| Drums/Percussion | Bruce Doctor, Victor Pablo |
+| French Horn | Nancy Billmann |
+| Guitar | Eric B Davis |
+| Keyboard | Caleb Hoyer, Roberto Sinha |
+| Keyboard Programmer | Randy Cohen |
+| Reeds | Christine MacDonnell, Jay Brandford, Steve Lyon, Tom Murray |
+| Trombone | Nathan Mayland |
+| Trumpet | John Walsh, Rebecca Steinberg |
+| Viola | Jocelin Pan |
+| Violin | Annaliesa Place, Emily Bruskin Yarbrough |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Lyrics | Lin Manuel Miranda |
+| Additional Text | Michael León |
+| Arrangements | Sam Davis |
+| Book | David Thompson |
+| Co-Book Writer | Sharon Washington |
+| Dance Captain | Akina Kitazawa, Richard Gatta |
+| Dialect Coach | Kate Wilson |
+| Digital Content & Community | Super Awesome Friends |
+| Direction | Susan Stroman |
+| Fight Captain | Richard Gatta |
+| General Management | Foresight Theatrical, Jalaina Ross, Mark Shacket |
+| Inspired by the Metro-Goldwyn-Mayer Motion Picture “New York, New York” Written by | Earl M. Rauch |
+| Lyrics | Fred Ebb, John Kander |
+| Music | Fred Ebb, John Kander |
+| Music Coordinator | Kristy Norter |
+| Music Preparation | Adriana Grace, Alden Terry, Emily Grishman, Emily Grishman Music Preparation |
+| Music Supervision | Sam Davis |
+| Produced in association with | Chartoff-Winkler Productions, MGM On Stage |
+| Production Photographer | Paul Kolnik |
+| Production Property Maestro | Christopher M. Pantuso |
+| Spanish Translations | Michael León |
+| Technical Supervision | Hudson Theatrical Associates |
 
 ## Box Office
 
@@ -429,18 +1255,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

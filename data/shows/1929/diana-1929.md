@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-12-09"
-  closing: null
+  closing: "1929-12-14"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1929-12-09"
-      end: null
+      end: "1929-12-14"
       note: null
   pre_broadway:
     flagged: false
@@ -184,6 +184,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Staging"
+      performer: "Hugh Ford"
+      person_id: "47663"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -195,58 +202,26 @@ people:
     - role: "producer"
       name: "L Lawrence Weber"
       person_id: "64357"
+    - role: "Producer"
+      name: "L Lawrence Weber"
+      person_id: "64357"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2021-11-07"
-  last_week: "2021-12-19"
-  weeks: 7
-  total_gross: 2467116
-  total_attendance: 34370
-  total_performances: 34
-  average_ticket: 71.78
-  average_capacity_pct: 65.3
-  best_week: "2021-12-05"
-  best_week_gross: 459612
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2021-11-07"
-      gross: 328860
-      attendance: 4567
-      capacity_pct: 72.35
-      performances: 0
-    - week: "2021-11-14"
-      gross: 365345
-      attendance: 6553
-      capacity_pct: 77.86
-      performances: 0
-    - week: "2021-11-21"
-      gross: 250301
-      attendance: 5480
-      capacity_pct: 74.42
-      performances: 5
-    - week: "2021-11-28"
-      gross: 272785
-      attendance: 5010
-      capacity_pct: 59.53
-      performances: 8
-    - week: "2021-12-05"
-      gross: 459612
-      attendance: 4275
-      capacity_pct: 58.05
-      performances: 7
-    - week: "2021-12-12"
-      gross: 373541
-      attendance: 3769
-      capacity_pct: 51.18
-      performances: 7
-    - week: "2021-12-19"
-      gross: 416672
-      attendance: 4716
-      capacity_pct: 64.04
-      performances: 7
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: null
   url: null
@@ -263,13 +238,14 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -282,9 +258,6 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Diana
@@ -297,12 +270,13 @@ sources:
 | --- | --- |
 | Opened | 1929-12-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-12-14 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -332,6 +306,7 @@ No pre-Broadway engagement recorded.
 | North Carolina Pendleton | Louise MacKintosh |
 | Paul Dilworth | John Craig |
 | Peterkin | Margaret McCauley |
+| Staging | Hugh Ford |
 | Victorine | Ludmilla Toretzka |
 | West Virginia Pendleton | Edythe Tressider |
 
@@ -340,6 +315,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -357,6 +336,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | L Lawrence Weber |
 | producer | L Lawrence Weber |
 | producer (in association with) | Hugh Ford |
 
@@ -372,24 +352,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Hugh Ford |
+| Writer | Irving Kaye Davis |
 | playwright | Irving Kaye Davis |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 7 |
-| First report | 2021-11-07 |
-| Last report | 2021-12-19 |
-| Total gross | $2,467,116 |
-| Paid attendance | 34,370 |
-| Reported performances | 34 |
-| Average ticket | $71.78 |
-| Average capacity | 65.3% |
-| Best week | 2021-12-05 · $459,612 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -405,19 +374,18 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-01-08"
   opening: "1994-01-27"
   closing: "1994-03-20"
 counts:
-  previews: null
+  previews: 22
   performances: 61
   intermissions: 0
 runtime_minutes: null
@@ -72,7 +72,26 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Hirst"
+      performer: "Jason Robards Jr."
+      person_id: "53181"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Foster"
+      performer: "Robert Carin"
+      person_id: "93850"
+      covers: null
+      start: null
+      end: null
+    - character: "Briggs"
+      performer: "Kevin McClarnon"
+      person_id: "63677"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -88,6 +107,26 @@ people:
       role: "roundabout director of planning and development"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Director"
+      name: "David Jones"
+      person_id: "21893"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Planning and Development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "scenic designer"
       name: "David Jenkins"
@@ -104,10 +143,29 @@ people:
       role: "lighting designer"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "stage manager"
       name: "Charles Kindl"
@@ -115,6 +173,12 @@ people:
     - role: "production stage manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "Production Stage Manager"
+      name: "Jay Adler"
+      person_id: "53230"
+    - role: "Stage Manager"
+      name: "Charles Kindl"
+      person_id: "16567"
   orchestra: []
   replacements: []
 box_office:
@@ -215,11 +279,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -258,7 +319,8 @@ No Man's Land is a play by Harold Pinter written in 1974 and first produced and 
 | Field | Value |
 | --- | --- |
 | Opened | 1994-01-27 |
-| Previewed from | — |
+| Previewed from | 1994-01-08 |
+| Previews | 22 |
 | Closed | 1994-03-20 |
 | Performances | 61 |
 | Intermissions | 0 |
@@ -279,13 +341,21 @@ No pre-Broadway engagement recorded.
 | Foster | Tom Wood |
 | Foster | Robert Carin |
 | Hirst | Jason Robards |
+| Hirst | Jason Robards Jr. |
 | Spooner | Christopher Plummer |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Briggs | Kevin McClarnon | Understudy/Swing |
+| Foster | Robert Carin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -295,6 +365,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Jones |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Director of Planning and Development | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
 | director | David Jones |
 | roundabout director of marketing | David B Steffen |
 | roundabout director of planning and development | Julia C Levy |
@@ -303,6 +378,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Richard Nelson |
+| Scenic Design | David Jenkins |
+| Sound Design | Douglas J Cuomo |
 | costume designer | Jane Greenwood |
 | lighting designer | Richard Nelson |
 | scenic designer | David Jenkins |
@@ -312,6 +391,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran Advertising, Ltd. |
+| Casting | McCorkleCole Casting |
+| Company Manager | Denys Baker |
+| Press Representative | Aperture Public Relations |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | McCorkleCole Casting |
 | company manager | Denys Baker |
@@ -323,6 +408,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jay Adler |
+| Stage Manager | Charles Kindl |
 | production stage manager | Jay Adler |
 | stage manager | Charles Kindl |
 
@@ -334,6 +421,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Elizabeth Smith |
+| Roundabout Artistic Associate | Gloria Muzio |
+| Stunt Consultant | Linwood Harcum |
+| Technical Supervisor | Larry Morley |
+| Writer | Harold Pinter |
 | dialect coach | Elizabeth Smith |
 | playwright | Harold Pinter |
 | roundabout artistic associate | Gloria Muzio |
@@ -377,14 +469,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

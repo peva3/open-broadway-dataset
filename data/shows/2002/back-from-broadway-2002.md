@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "2002-06-17"
       end: "2002-06-17"
@@ -52,10 +52,20 @@ people:
       role: "director"
       name: "Joel Zwick"
       person_id: "56635"
+    - department: "direction"
+      role: "Director"
+      name: "Joel Zwick"
+      person_id: "56635"
   producers:
     - role: "producer"
       name: "The Actors'+Fund of+America"
       person_id: "103664"
+    - role: "Producer"
+      name: "The Entertainment Community Fund"
+      person_id: "pbp-theentertainmentcommunityfund"
+    - role: "Producer"
+      name: "Kenneth Cole"
+      person_id: "pbp-kennethcole"
   crew: []
   orchestra: []
   replacements: []
@@ -113,7 +123,7 @@ sources:
 
 # Back From Broadway
 
-*Original production · opened 17 June 2002 at the Vivian Beaumont Theatre, New York*
+*Original production · opened 17 June 2002 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
@@ -121,11 +131,12 @@ sources:
 | --- | --- |
 | Opened | 2002-06-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2002-06-17 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -145,6 +156,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -153,6 +168,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joel Zwick |
 | director | Joel Zwick |
 
 ## Design
@@ -163,6 +179,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Kenneth Cole, The Entertainment Community Fund |
 | producer | The Actors'+Fund of+America |
 
 ## Stage Crew
@@ -177,6 +194,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Hershey Felder, James Barbour |
+| Featured Songs | Frederick Loewe, Frédéric Chopin, George Gershwin, Jerry Bock, Ludwig van+Beethoven, Richard Rodgers |
+| Featured Songs with Lyrics | Alan Jay Lerner, Oscar Hammerstein II, Sheldon Harnick |
 | bookwriter | Hershey Felder |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

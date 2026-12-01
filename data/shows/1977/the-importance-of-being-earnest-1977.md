@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-05-27"
   opening: "1977-06-16"
   closing: "1977-08-28"
 counts:
-  previews: null
+  previews: 23
   performances: 85
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1977-06-16"
       end: "1977-08-28"
@@ -114,12 +114,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Lady Bracknell; Miss Prism"
+      performer: "Dorothy Blackburn"
+      person_id: "24882"
+      covers: null
+      start: null
+      end: null
+    - character: "Cecily Cardew; Honorable Gwendolyn Fairfax"
+      performer: "Barbara Berge"
+      person_id: "8138"
+      covers: null
+      start: null
+      end: null
+    - character: "Algernon Moncrieff"
+      performer: "Munson Hicks"
+      person_id: "82882"
+      covers: null
+      start: null
+      end: null
+    - character: "John Worthing, J.P.; Lane; Merriman"
+      performer: "John Rose"
+      person_id: "pbp-johnrose"
+      covers: null
+      start: null
+      end: null
+    - character: "Reverend Canon Chasuble, D.D."
+      performer: "Thomas Ruisinger"
+      person_id: "104733"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Director"
       name: "Stephen Porter"
       person_id: "101373"
     - department: "design"
@@ -138,10 +172,29 @@ people:
       role: "scenic designer"
       name: "Zack Brown"
       person_id: "112489"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "James Bernardi"
@@ -149,6 +202,12 @@ people:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
   orchestra: []
   replacements: []
 box_office:
@@ -195,11 +254,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -224,7 +280,7 @@ sources:
 
 # The Importance of Being Earnest
 
-*Revival play · opened 16 June 1977 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 16 June 1977 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -237,12 +293,13 @@ The successful opening night marked the climax of Wilde's career but was followe
 | Field | Value |
 | --- | --- |
 | Opened | 1977-06-16 |
-| Previewed from | — |
+| Previewed from | 1977-05-27 |
+| Previews | 23 |
 | Closed | 1977-08-28 |
 | Performances | 85 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -270,7 +327,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Algernon Moncrieff | Munson Hicks | Understudy/Swing |
+| Cecily Cardew; Honorable Gwendolyn Fairfax | Barbara Berge | Understudy/Swing |
+| John Worthing, J.P.; Lane; Merriman | John Rose | Understudy/Swing |
+| Lady Bracknell; Miss Prism | Dorothy Blackburn | Understudy/Swing |
+| Reverend Canon Chasuble, D.D. | Thomas Ruisinger | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -280,12 +347,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Stephen Porter |
 | director | Stephen Porter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | John McLain |
+| Scenic Design | Zack Brown |
 | costume designer | Ann Roth |
 | hair and wig designer | Paul Huntley |
 | lighting designer | John McLain |
@@ -295,6 +367,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Cathy Perry, Don Josephson, The Blaine Thompson Agency |
+| Associate Company Manager | Alan Wasser |
+| Casting | Deborah Brown, Lynn Kressel |
+| Circle In The Square Press Representative | David Roggensack |
+| Circle in the Square General Press Representative | Merle Debuskey |
+| Company Manager | William Conn |
+| Producer | Circle in the Square |
 | advertising | Cathy Perry |
 | associate company manager | Alan C Wasser |
 | casting | Lynn Kressel |
@@ -307,6 +386,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Randall Brooks |
+| Stage Manager | James Bernardi |
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 
@@ -318,6 +399,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Writer | Oscar Wilde |
 | assistant to ann roth | Clifford Capone |
 | playwright | Oscar Wilde |
 | production photographer | Martha Swope |
@@ -347,14 +430,12 @@ The play is set in "The Present" (1895 at the time of the premiere).
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

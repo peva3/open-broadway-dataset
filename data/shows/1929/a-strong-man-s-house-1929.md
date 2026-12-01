@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-09-16"
-  closing: null
+  closing: "1929-10-05"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1929-09-16"
-      end: null
+      end: "1929-10-05"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "John McGarrick"
+      performer: "Albert G Andrews"
+      person_id: "2083"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,8 +108,15 @@ people:
       role: "director (staging)"
       name: "Lionel Atwill"
       person_id: "67895"
+    - department: "direction"
+      role: "Staging"
+      name: "Lionel Atwill"
+      person_id: "67895"
   producers:
     - role: "producer"
+      name: "John Tuerk"
+      person_id: "58702"
+    - role: "Producer"
       name: "John Tuerk"
       person_id: "58702"
   crew: []
@@ -141,7 +155,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -171,12 +184,13 @@ sources:
 | --- | --- |
 | Opened | 1929-09-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-10-05 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -192,6 +206,7 @@ No pre-Broadway engagement recorded.
 | Dr. Bull | Charles Horn |
 | Janet Hale | Mary Nash |
 | John McGarrick | A G Andrews |
+| John McGarrick | Albert G Andrews |
 | Roy Hamerman | Lester Vail |
 | Sam Hamerman | Howard Lang |
 | Simeon Fitch | Robert Strange |
@@ -202,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,6 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lionel Atwill |
 | director (staging) | Lionel Atwill |
 
 ## Design
@@ -220,6 +240,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Tuerk |
 | producer | John Tuerk |
 
 ## Stage Crew
@@ -234,6 +255,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lee Wilson Dodd |
 | playwright | Lee Wilson Dodd |
 
 ## Box Office
@@ -254,7 +276,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-10-05"
-  closing: null
+  closing: "1931-10-17"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Erlanger's Theatre"
       city: "New York"
       start: "1931-10-05"
-      end: null
+      end: "1931-10-17"
       note: null
   pre_broadway:
     flagged: false
@@ -317,6 +317,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miss Mabel Grant; Ensemble"
+      performer: "Kathryn Curl"
+      person_id: "62606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Vernon Johnson; Ensemble"
+      performer: "Sigmund Glukoff"
+      person_id: "100214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Ethel Hurst; Ensemble"
+      performer: "Irene Hubert"
+      person_id: "48475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Charles Baker; Ensemble"
+      performer: "Siegfried Langer"
+      person_id: "100202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Grimson; Ensemble"
+      performer: "August Loring"
+      person_id: "7673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Komurasaki; Ensemble"
+      performer: "Mary Moss"
+      person_id: "76132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louie Plumpton; Ensemble"
+      performer: "Mary Rysz"
+      person_id: "76236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "O Kinkoto San; Ensemble"
+      performer: "Olga Schumacher"
+      person_id: "85797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Marie Worthington; Ensemble"
+      performer: "Cyrilla Tuite"
+      person_id: "20284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Katana; Ensemble"
+      performer: "Milton Tully"
+      person_id: "80155"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -337,6 +407,10 @@ people:
       role: "composer"
       name: "Sidney Jones"
       person_id: "100113"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Kroll"
+      person_id: "69156"
     - department: "direction"
       role: "art director"
       name: "Charles Baatz"
@@ -345,14 +419,25 @@ people:
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brooks"
+      person_id: "82660"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Civic Light Opera Company"
+      person_id: "pbp-theciviclightoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -388,7 +473,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -427,12 +511,13 @@ The Geisha opened in 1896 at Daly's Theatre in London's West End, produced by Ge
 | --- | --- |
 | Opened | 1931-10-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-10-17 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Erlanger's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -444,6 +529,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Mana San | Margaret Walker |
 | Arthur Cuddy | S Otis Wolwerk |
+| Captain Katana; Ensemble | Milton Tully |
 | Dick Cunningham | Sano Marco |
 | Ensemble | Sylvia Gans |
 | Ensemble | Theresa Hyle |
@@ -468,17 +554,26 @@ No pre-Broadway engagement recorded.
 | Ensemble | Otis Holwerk |
 | Ensemble | Rudy Glaisek |
 | Ensemble | Serge Ury |
+| George Grimson; Ensemble | August Loring |
 | Juliette Diamont | Ethel Clark |
 | Komurasaki | Mary Moss |
+| Komurasaki; Ensemble | Mary Moss |
 | Lady Constance Wynne | Ann Carey |
 | Lieutenant Charles Baker | Siegfried Langer |
+| Lieutenant Charles Baker; Ensemble | Siegfried Langer |
 | Lieutenant Reginald Fairfax | Roy Cropper |
 | Lieutenant Vernon Johnson | Sigmund Glukoff |
+| Lieutenant Vernon Johnson; Ensemble | Sigmund Glukoff |
+| Louie Plumpton; Ensemble | Mary Rysz |
+| Miss Ethel Hurst; Ensemble | Irene Hubert |
+| Miss Mabel Grant; Ensemble | Kathryn Curl |
 | Miss Marie Worthington | Cyrilla Tuite |
+| Miss Marie Worthington; Ensemble | Cyrilla Tuite |
 | Miss Molly Seamore | Rella Winn |
 | Nami | Theo Van Tassell |
 | O Kiku San | Dhoris Delehante |
 | O Kinkoto San | Olga Schumacher |
+| O Kinkoto San; Ensemble | Olga Schumacher |
 | O Mimosa San | Hizi Koyke |
 | Takemini | Edward Orchard |
 | The Marquis Imari | Detmar Poppen |
@@ -490,10 +585,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Kroll |
 | composer | Sidney Jones |
 | composer/lyricist (additional) | James Philip |
 | lyricist | Harry Greenbank |
@@ -503,6 +603,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | art director | Charles Baatz |
 | director (staging) | Milton Aborn |
 
@@ -510,12 +611,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Brooks |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Civic Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -530,6 +633,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Art Direction | Charles Baatz |
+| Book | Owen Hall |
+| Lyrics | Harry Greenbank |
+| Music | Sidney Jones |
 | bookwriter | Owen Hall |
 
 ## Box Office
@@ -555,7 +662,6 @@ The wedding ceremony starts, and the plan is put into effect: Juliette is exchan
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

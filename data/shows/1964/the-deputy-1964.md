@@ -212,10 +212,107 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Father Riccardo Fontana, S.J."
+      performer: "Jeremy Brett"
+      person_id: "54715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Carradine"
+      person_id: "21603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Harris"
+      person_id: "pbp-robertharris"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Italian Militiaman"
+      performer: "Victor Arnold"
+      person_id: "107127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Italian Militiaman"
+      performer: "Ion Berger"
+      person_id: "48323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "S.S. Lt. Kurt Gerstein"
+      performer: "Phil Bruns"
+      person_id: "pbp-philbruns"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer of the Pope's Guard; Scribe"
+      performer: "Gerald McGonagill"
+      person_id: "39911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer of the Pope's Guard; Photographer"
+      performer: "Guy Repp"
+      person_id: "42370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monk"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Father Riccardo Fontana, S.J."
+      performer: "Ion Berger"
+      person_id: "48323"
+      covers: null
+      start: null
+      end: null
+    - character: "Cardinal"
+      performer: "Jock Livingston"
+      person_id: "56176"
+      covers: null
+      start: null
+      end: null
+    - character: "Doctor; S.S. Lt. Kurt Gerstein"
+      performer: "Gerald McGonagill"
+      person_id: "39911"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Fontana"
+      performer: "Guy Repp"
+      person_id: "42370"
+      covers: null
+      start: null
+      end: null
+    - character: "Father General; Papal Nuncio in Berlin; Prisoner"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "costume designer"
       name: "Edith Lutyens"
@@ -228,16 +325,72 @@ people:
       role: "scenic designer"
       name: "Rouben Ter Arutunian"
       person_id: "96433"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Design"
+      name: "Edith Lutyens"
+      person_id: "27129"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer"
       name: "Herman Shumlin"
       person_id: "46845"
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - role: "Producer"
+      name: "Alfred Crown"
+      person_id: "pbp-alfredcrown"
+    - role: "Producer"
+      name: "Zvi Kolitz"
+      person_id: "pbp-zvikolitz"
   crew:
     - role: "stage manager"
       name: "Howard Whitfield"
       person_id: "47567"
+    - role: "Stage Manager"
+      name: "Howard Whitfield"
+      person_id: "47567"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Victor Arnold"
+      person_id: "107127"
+      character: "Brother Iranaeus; Jacobson"
+    - role: "Replacement Performer"
+      name: "Roger Hamilton"
+      person_id: "95392"
+      character: "Captain Salzer; Sergeant Witzel"
+    - role: "Replacement Performer"
+      name: "Barbara Schneider"
+      person_id: "8380"
+      character: "Girl; Woman"
+    - role: "Replacement Performer"
+      name: "Paul Flores"
+      person_id: "87604"
+      character: "Italian Militiaman; Officer of the Pope's Guard; Photographer"
+    - role: "Replacement Performer"
+      name: "Bianca Flores"
+      person_id: "pbp-biancaflores"
+      character: "Little Girl"
+    - role: "Replacement Performer"
+      name: "Richard Bengal"
+      person_id: "92515"
+      character: "Monk; Prisoner; Scribe; Vittorio"
+    - role: "Replacement Performer"
+      name: "David Thomas"
+      person_id: "pbp-davidthomas"
+      character: "Pope Pious XII"
+    - role: "Replacement Performer"
+      name: "Thomas Carlin"
+      person_id: "104386"
+      character: "S.S. Lt. Kurt Gerstein"
 box_office:
   source: null
   first_week: null
@@ -297,11 +450,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -339,6 +490,7 @@ The first English translation by Robert David MacDonald was published as …
 | --- | --- |
 | Opened | 1964-02-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1964-11-28 |
 | Performances | 316 |
 | Intermissions | 0 |
@@ -360,24 +512,33 @@ No pre-Broadway engagement recorded.
 | Count Fontana | Carl Low |
 | Doctor | James Mitchell |
 | Father General | Ian Wolfe |
+| Father Riccardo Fontana, S.J. | Jeremy Brett |
 | Father Riccardo Fontant, S.J. | Jeremy Brett |
 | Girl | Maria Tucci |
 | Guard | Paul Flores |
 | Guard | Roger Hamilton |
+| Guard; Italian Militiaman | Victor Arnold |
+| Guard; Italian Militiaman | Ion Berger |
 | Italian Militiaman | Victor Arnold |
 | Italian Militiaman | Ion Berger |
 | Jacobson | Stefan Gierasch |
 | Little Girl | Denise Joyce |
 | Monk | "ii" David Thomas |
+| Monk | David Thomas |
 | Officer of the Pope's Guard | Fred McGonagill |
 | Officer of the Pope's Guard | Guy Repp |
+| Officer of the Pope's Guard; Photographer | Guy Repp |
+| Officer of the Pope's Guard; Scribe | Gerald McGonagill |
 | Papal Nuncio in Berlin | Reynolds Evans |
 | Pope Pious XII | Emlyn Williams |
 | Prisoner | Albert M Ottenheimer |
 | Prisoner | Ben Hammer |
 | S.S. Lt. Kurt Gerstein | Philip Bruns |
+| S.S. Lt. Kurt Gerstein | Phil Bruns |
 | Scribe | Gerald McGonagill |
 | Sergeant Witzel | Jock Livingston |
+| Unnamed role | David Carradine |
+| Unnamed role | Robert Harris |
 | Vittorio | Idwal Bowen |
 | Woman | Pepa Kantor |
 
@@ -385,7 +546,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cardinal | Jock Livingston | Understudy/Swing |
+| Count Fontana | Guy Repp | Understudy/Swing |
+| Doctor; S.S. Lt. Kurt Gerstein | Gerald McGonagill | Understudy/Swing |
+| Father General; Papal Nuncio in Berlin; Prisoner | David Thomas | Understudy/Swing |
+| Father Riccardo Fontana, S.J. | Ion Berger | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brother Iranaeus; Jacobson | Victor Arnold | Replacement Performer |
+| Captain Salzer; Sergeant Witzel | Roger Hamilton | Replacement Performer |
+| Girl; Woman | Barbara Schneider | Replacement Performer |
+| Italian Militiaman; Officer of the Pope's Guard; Photographer | Paul Flores | Replacement Performer |
+| Little Girl | Bianca Flores | Replacement Performer |
+| Monk; Prisoner; Scribe; Vittorio | Richard Bengal | Replacement Performer |
+| Pope Pious XII | David Thomas | Replacement Performer |
+| S.S. Lt. Kurt Gerstein | Thomas Carlin | Replacement Performer |
 
 ## Music
 
@@ -393,12 +573,17 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Edith Lutyens |
+| Lighting Design | John Harvey |
+| Scenic Design | Rouben Ter Arutunian |
 | costume designer | Edith Lutyens |
 | lighting designer | John Harvey |
 | scenic designer | Rouben Ter Arutunian |
@@ -407,6 +592,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Lipsky, Lawrence Witchel, Ted Goldsmith |
+| Producer | Alfred Crown, Herman Shumlin, Zvi Kolitz |
 | press representative | Lawrence Witchel |
 | producer | Herman Shumlin |
 
@@ -414,6 +601,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Howard Whitfield |
 | stage manager | Howard Whitfield |
 
 ## Orchestra
@@ -424,6 +612,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Jerome Rothenberg |
+| Writer | Rolf Hochhuth |
 | playwright | Rolf Hochhuth |
 
 ## Box Office
@@ -464,13 +654,12 @@ Riccardo dons the yellow star and joins deportees to die at Auschwitz, where the
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

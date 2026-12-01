@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-03-21"
   opening: "1985-03-27"
   closing: "1985-06-23"
 counts:
-  previews: null
+  previews: 8
   performances: 93
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Grace"
+      performer: "Paddy Croft"
+      person_id: "86545"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "Karyn Lynn Dale"
+      person_id: "61962"
+      covers: null
+      start: null
+      end: null
+    - character: "Pam; Sheila"
+      performer: "Barbara Eda Young"
+      person_id: "8204"
+      covers: null
+      start: null
+      end: null
+    - character: "Bri; Freddie"
+      performer: "Larry Pine"
+      person_id: "64772"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -108,6 +132,18 @@ people:
       role: "director"
       name: "Arvin Brown"
       person_id: "7444"
+    - department: "direction"
+      role: "Director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Todd Haimes"
+      person_id: "105230"
     - department: "design"
       role: "costume designer"
       name: "Bill Walker"
@@ -124,6 +160,22 @@ people:
       role: "lighting designer"
       name: "Ronald Wallace"
       person_id: "95820"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ronald Wallace"
+      person_id: "95820"
+    - department: "design"
+      role: "Wig Design"
+      name: "Charles LoPresto"
+      person_id: "16654"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -134,6 +186,24 @@ people:
     - role: "producer"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Ivan Bloch"
+      person_id: "pbp-ivanbloch"
+    - role: "Associate Producer"
+      name: "MTM Enterprises, Inc."
+      person_id: "pbp-mtmenterprisesinc"
+    - role: "Original Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
       name: "Franklin Keysar"
@@ -141,7 +211,21 @@ people:
     - role: "stage manager"
       name: "Kathy J Faul"
       person_id: "62721"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "Stage Manager"
+      name: "Kathy J Faul"
+      person_id: "62721"
+  orchestra:
+    - instrument: "Chairman of the Shubert Organization"
+      performer: "Gerald Schoenfeld"
+      person_id: "39940"
+      chair: null
+    - instrument: "President of the Shubert Organization"
+      performer: "Bernard B. Jacobs"
+      person_id: "pbp-bernardbjacobs"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -232,13 +316,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -265,7 +345,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1985-03-27 |
-| Previewed from | — |
+| Previewed from | 1985-03-21 |
+| Previews | 8 |
 | Closed | 1985-06-23 |
 | Performances | 93 |
 | Intermissions | 0 |
@@ -296,7 +377,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bri; Freddie | Larry Pine | Understudy/Swing |
+| Grace | Paddy Croft | Understudy/Swing |
+| Joe | Karyn Lynn Dale | Understudy/Swing |
+| Pam; Sheila | Barbara Eda Young | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -306,12 +396,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arvin Brown |
+| Roundabout Artistic Director | Gene Feist |
+| Roundabout Managing Director | Todd Haimes |
 | director | Arvin Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bill Walker |
+| Lighting Design | Ronald Wallace |
+| Scenic Design | Marjorie Kellogg |
+| Wig Design | Charles LoPresto |
 | costume designer | Bill Walker |
 | lighting designer | Ronald Wallace |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -321,6 +418,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | MTM Enterprises, Inc. |
+| Casting | David Tochterman |
+| Company Manager | Lilli Afan |
+| General Manager | Bruce Birkenhead, Richard Berg |
+| General Press Representative | Bill Evans &amp; Associates |
+| Original Producer | Roundabout Theatre Company |
+| Press Representative | Jim Baldassare, Leslie Anderson, Sandra Manley |
+| Producer | Emanuel Azenberg, Ivan Bloch, Roger Berlind, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Inc. Mtm Enterprises |
 | casting | David Tochterman |
@@ -334,17 +440,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Franklin Keysar |
+| Stage Manager | Kathy J Faul |
 | production stage manager | Franklin Keysar |
 | stage manager | Kathy J Faul |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Chairman of the Shubert Organization | Gerald Schoenfeld |
+| President of the Shubert Organization | Bernard B. Jacobs |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Peter Nichols |
 | ms. gleason's fur | The Dunham Brothers |
 | playwright | Peter Nichols |
 | production photographer | Martha Swope |
@@ -377,15 +491,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1952-04-23"
       end: "1952-05-02"
@@ -87,6 +87,10 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -95,9 +99,23 @@ people:
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+  producers:
+    - role: "Producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   crew:
     - role: "stage manager"
+      name: "John W Trell"
+      person_id: "58769"
+    - role: "Stage Manager"
       name: "John W Trell"
       person_id: "58769"
   orchestra: []
@@ -155,7 +173,7 @@ sources:
 
 # To Be Continued
 
-*Original play · opened 23 April 1952 at the Booth Theatre (Broadway), New York*
+*Original play · opened 23 April 1952 at the Booth Theatre, New York*
 
 ## Run
 
@@ -163,11 +181,12 @@ sources:
 | --- | --- |
 | Opened | 1952-04-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-05-02 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -192,6 +211,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -200,23 +223,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Scenic Design | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Guthrie McClintic |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | John W Trell |
 | stage manager | John W Trell |
 
 ## Orchestra
@@ -227,6 +256,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Marchant |
 | playwright | William Marchant |
 
 ## Box Office

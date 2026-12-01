@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-08-27"
   opening: "1971-09-09"
   closing: "1971-10-10"
 counts:
-  previews: null
+  previews: 15
   performances: 39
   intermissions: 0
 runtime_minutes: null
@@ -128,12 +128,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dee Jacobson"
+      performer: "E Katherine Kerr"
+      person_id: "26144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabe Gabriel"
+      performer: "Philip Michael Thomas"
+      person_id: "89796"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Charles Gordone"
+      person_id: "16365"
+    - department: "direction"
+      role: "Director"
       name: "Charles Gordone"
       person_id: "16365"
     - department: "design"
@@ -144,14 +162,34 @@ people:
       role: "scenic designer"
       name: "John Retsek"
       person_id: "58428"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Retsek"
+      person_id: "58428"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Conrad Penrod"
+      person_id: "19506"
   producers:
     - role: "producer"
+      name: "Jeanne Warner"
+      person_id: "54053"
+    - role: "Producer"
+      name: "Ashton Springer"
+      person_id: "7500"
+    - role: "Producer"
       name: "Jeanne Warner"
       person_id: "54053"
   crew:
     - role: "stage manager"
       name: "Garland Lee Thompson"
       person_id: "37613"
+    - role: "Stage Manager"
+      name: "Garland Lee Thompson"
+      person_id: "37613"
+    - role: "Stage Manager"
+      name: "Malcolm Hurd"
+      person_id: "71766"
   orchestra: []
   replacements: []
 box_office:
@@ -186,7 +224,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -224,7 +261,8 @@ Written over the course of seven years, the play explores racial tensions in a C
 | Field | Value |
 | --- | --- |
 | Opened | 1971-09-09 |
-| Previewed from | — |
+| Previewed from | 1971-08-27 |
+| Previews | 15 |
 | Closed | 1971-10-10 |
 | Performances | 39 |
 | Intermissions | 0 |
@@ -241,8 +279,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Cora Beasley | Mary Alice |
+| Dee Jacobson | E Katherine Kerr |
 | Dee Jacobson | Elaine Kerr |
 | Evie Ames | Paulette Ellen Jones |
+| Gabe Gabriel | Philip Michael Thomas |
 | Gabe Gabriel | Philip Thomas Stock |
 | Harry | Malcolm Hurd |
 | Johnny Williams | Terry Alexander |
@@ -261,6 +301,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -269,12 +313,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Gordone |
 | director | Charles Gordone |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Conrad Penrod |
+| Scenic Design | John Retsek |
 | lighting designer | Conrad Penrod |
 | scenic designer | John Retsek |
 
@@ -282,6 +329,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Roggensack, Ellen Levene, Howard Attlee |
+| Producer | Ashton Springer, Jeanne Warner |
 | press representative | David Roggensack |
 | producer | Jeanne Warner |
 
@@ -289,6 +338,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Garland Lee Thompson, Malcolm Hurd |
 | stage manager | Garland Lee Thompson |
 
 ## Orchestra
@@ -299,6 +349,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles Gordone |
 | playwright | Charles Gordone |
 
 ## Box Office
@@ -319,7 +370,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

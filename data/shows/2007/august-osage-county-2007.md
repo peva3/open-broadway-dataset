@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-10-30"
   opening: "2007-12-04"
   closing: "2009-06-28"
 counts:
-  previews: null
-  performances: 0
+  previews: 18
+  performances: 648
   intermissions: 2
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "2007-12-04"
       end: "2009-06-28"
@@ -170,7 +170,203 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jim True Frost"
+      person_id: "55575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Milligan"
+      person_id: "78989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Phylicia Rashad"
+      person_id: "89991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Estelle Parsons"
+      person_id: "31796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Samantha Ross"
+      person_id: "pbp-samanthaross"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kimberly Guerrero"
+      person_id: "63849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Guy Boyd"
+      person_id: "42314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Foxworth"
+      person_id: "94121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Cullum"
+      person_id: "57195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Munson Hicks"
+      person_id: "82882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael McGuire"
+      person_id: "78972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Molly Ranson"
+      person_id: "81561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mariann Mayberry"
+      person_id: "73265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amy Warren"
+      person_id: "4452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Johanna Day"
+      person_id: "56690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amy Morton"
+      person_id: "4409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dee Pelletier"
+      person_id: "22772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frank Wood"
+      person_id: "36102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Molly Regan"
+      person_id: "81562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Ashley"
+      person_id: "29488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Troy West"
+      person_id: "106234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Scott Jaeck"
+      person_id: "99000"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Beverly Weston; Charlie Aiken"
+      performer: "Munson Hicks"
+      person_id: "82882"
+      covers: null
+      start: null
+      end: null
+    - character: "Mattie Fae Aiken; Violet Weston"
+      performer: "Susanne Marley"
+      person_id: "102249"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Fordham; Sheriff Deon Gilbeau; Steve Heidebrecht"
+      performer: "Jay Patterson"
+      person_id: "53333"
+      covers: null
+      start: null
+      end: null
+    - character: "Barbara Fordham; Ivy Weston; Karen Weston"
+      performer: "Dee Pelletier"
+      person_id: "22772"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Fordham"
+      performer: "Molly Ranson"
+      person_id: "81561"
+      covers: null
+      start: null
+      end: null
+    - character: "Johnna Monevata"
+      performer: "Kristina Valada Viars"
+      person_id: "64177"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Charles"
+      performer: "Troy West"
+      person_id: "106234"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -190,6 +386,18 @@ people:
       role: "assistant director"
       name: "Henry Wishcamper"
       person_id: "46464"
+    - department: "direction"
+      role: "Director"
+      name: "Anna D Shapiro"
+      person_id: "5528"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Henry Wishcamper"
+      person_id: "46464"
+    - department: "direction"
+      role: "Fight Choreographer"
+      name: "Chuck Coyl"
+      person_id: "18210"
     - department: "design"
       role: "assistant costume designer"
       name: "Amelia Dombrowski"
@@ -222,6 +430,54 @@ people:
       role: "scenic designer"
       name: "Todd Rosenthal"
       person_id: "105249"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Todd Rosenthal"
+      person_id: "105249"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ana Kuzmanic"
+      person_id: "4465"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ann G Wrightson"
+      person_id: "5272"
+    - department: "design"
+      role: "Sound Design"
+      name: "Richard Woodbury"
+      person_id: "93270"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Kevin Depinet"
+      person_id: "pbp-kevindepinet"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Matthew D. Jordan"
+      person_id: "pbp-matthewdjordan"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Martin Andrew Orlowicz"
+      person_id: "pbp-martinandreworlowicz"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Stephen T Sorenson"
+      person_id: "101412"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amelia Dombrowski"
+      person_id: "4252"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Kathleen Dobbins"
+      person_id: "62466"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Kristina Kloss"
+      person_id: "64173"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
   producers:
     - role: "assistant producer"
       name: "Ben West"
@@ -232,6 +488,57 @@ people:
     - role: "producer"
       name: "Steve Traxler"
       person_id: "101604"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jean Doumanian"
+      person_id: "pbp-jeandoumanian"
+    - role: "Producer"
+      name: "Steve Traxler"
+      person_id: "101604"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Jennifer Manocherian"
+      person_id: "54567"
+    - role: "Producer"
+      name: "Weinstein Live Entertainment"
+      person_id: "pbp-weinsteinliveentertainment"
+    - role: "Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Ronald Frankel"
+      person_id: "pbp-ronaldfrankel"
+    - role: "Producer"
+      name: "Marc Frankel"
+      person_id: "pbp-marcfrankel"
+    - role: "Producer"
+      name: "Barbara Freitag"
+      person_id: "8222"
+    - role: "Producer"
+      name: "Rick Steiner"
+      person_id: "93364"
+    - role: "Producer"
+      name: "Staton Bell Group"
+      person_id: "pbp-statonbellgroup"
+    - role: "Assistant Producer"
+      name: "Mark Barber"
+      person_id: "pbp-markbarber"
+    - role: "Assistant Producer"
+      name: "Patrick Daly"
+      person_id: "87166"
+    - role: "Assistant Producer"
+      name: "Ben West"
+      person_id: "9337"
   crew:
     - role: "stage manager"
       name: "Cambra Overend"
@@ -239,8 +546,46 @@ people:
     - role: "production stage manager"
       name: "Deb Styler"
       person_id: "22624"
+    - role: "Production Stage Manager"
+      name: "Deb Styer"
+      person_id: "pbp-debstyer"
+    - role: "Stage Manager"
+      name: "Cambra Overend"
+      person_id: "14031"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jeff Still"
+      person_id: "54229"
+      character: "Beverly Weston; Bill Fordham; Charlie Aiken; Sheriff Deon Gilbeau; Steve Heidebrecht"
+    - role: "Replacement Performer"
+      name: "Aaron Serotsky"
+      person_id: "501"
+      character: "Bill Fordham; Little Charles; Sheriff Deon Gilbeau; Steve Heidebrecht"
+    - role: "Replacement Performer"
+      name: "Jay Patterson"
+      person_id: "53333"
+      character: "Charlie Aiken"
+    - role: "Replacement Performer"
+      name: "Avia Bushyhead"
+      person_id: "pbp-aviabushyhead"
+      character: "Ivy Weston; Johnna Monevata; Karen Weston"
+    - role: "Replacement Performer"
+      name: "Kristina Valada Viars"
+      person_id: "64177"
+      character: "Ivy Weston; Karen Weston"
+    - role: "Replacement Performer"
+      name: "Anne Berkowitz"
+      person_id: "pbp-anneberkowitz"
+      character: "Jean Fordham"
+    - role: "Replacement Performer"
+      name: "Emily Walton"
+      person_id: "pbp-emilywalton"
+      character: "Jean Fordham"
+    - role: "Replacement Performer"
+      name: "Barbara Kingsley"
+      person_id: "pbp-barbarakingsley"
+      character: "Mattie Fae Aiken; Violet Weston"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2007-11-04"
@@ -834,11 +1179,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -865,7 +1207,7 @@ sources:
 
 # August: Osage County
 
-*Original play · opened 04 December 2007 at the Imperial Theatre (Broadway), New York*
+*Original play · opened 04 December 2007 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -878,12 +1220,13 @@ In 2013, it was adapted and brought to the stage by the Greenray Theatre, a Taiw
 | Field | Value |
 | --- | --- |
 | Opened | 2007-12-04 |
-| Previewed from | — |
+| Previewed from | 2007-10-30 |
+| Previews | 18 |
 | Closed | 2009-06-28 |
-| Performances | unknown |
+| Performances | 648 |
 | Intermissions | 2 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -912,6 +1255,28 @@ No pre-Broadway engagement recorded.
 | Sheriff Deon Gilbeau | Troy West |
 | Steve Heidebrecht | Brian Kerwin |
 | Steve Heidebrecht | Jay Patterson |
+| Unnamed role | Troy West |
+| Unnamed role | Dee Pelletier |
+| Unnamed role | Elizabeth Ashley |
+| Unnamed role | Estelle Parsons |
+| Unnamed role | Frank Wood |
+| Unnamed role | Guy Boyd |
+| Unnamed role | Amy Morton |
+| Unnamed role | Amy Warren |
+| Unnamed role | Jim True Frost |
+| Unnamed role | Johanna Day |
+| Unnamed role | John Cullum |
+| Unnamed role | Kimberly Guerrero |
+| Unnamed role | Mariann Mayberry |
+| Unnamed role | Michael McGuire |
+| Unnamed role | Michael Milligan |
+| Unnamed role | Molly Ranson |
+| Unnamed role | Molly Regan |
+| Unnamed role | Munson Hicks |
+| Unnamed role | Phylicia Rashad |
+| Unnamed role | Robert Foxworth |
+| Unnamed role | Scott Jaeck |
+| Unnamed role | Samantha Ross |
 | Violet Weston | Susanne Marley |
 | Violet Weston | Deanna Dunagan |
 
@@ -919,7 +1284,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barbara Fordham; Ivy Weston; Karen Weston | Dee Pelletier | Understudy/Swing |
+| Beverly Weston; Charlie Aiken | Munson Hicks | Understudy/Swing |
+| Bill Fordham; Sheriff Deon Gilbeau; Steve Heidebrecht | Jay Patterson | Understudy/Swing |
+| Jean Fordham | Molly Ranson | Understudy/Swing |
+| Johnna Monevata | Kristina Valada Viars | Understudy/Swing |
+| Little Charles | Troy West | Understudy/Swing |
+| Mattie Fae Aiken; Violet Weston | Susanne Marley | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beverly Weston; Bill Fordham; Charlie Aiken; Sheriff Deon Gilbeau; Steve Heidebrecht | Jeff Still | Replacement Performer |
+| Bill Fordham; Little Charles; Sheriff Deon Gilbeau; Steve Heidebrecht | Aaron Serotsky | Replacement Performer |
+| Charlie Aiken | Jay Patterson | Replacement Performer |
+| Ivy Weston; Johnna Monevata; Karen Weston | Avia Bushyhead | Replacement Performer |
+| Ivy Weston; Karen Weston | Kristina Valada Viars | Replacement Performer |
+| Jean Fordham | Anne Berkowitz | Replacement Performer |
+| Jean Fordham | Emily Walton | Replacement Performer |
+| Mattie Fae Aiken; Violet Weston | Barbara Kingsley | Replacement Performer |
 
 ## Music
 
@@ -931,6 +1317,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Henry Wishcamper |
+| Director | Anna D Shapiro |
+| Fight Choreographer | Chuck Coyl |
 | assistant director | Henry Wishcamper |
 | director | Anna D Shapiro |
 | fight director | Chuck Coyl |
@@ -939,6 +1328,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Amelia Dombrowski |
+| Assistant Lighting Designer | Kathleen Dobbins, Kristina Kloss |
+| Assistant Set Designer | Kevin Depinet, Martin Andrew Orlowicz, Matthew D. Jordan, Stephen T Sorenson |
+| Assistant Sound Designer | Joanna Lynne Staub |
+| Costume Design | Ana Kuzmanic |
+| Lighting Design | Ann G Wrightson |
+| Scenic Design | Todd Rosenthal |
+| Sound Design | Richard Woodbury |
 | assistant costume designer | Amelia Dombrowski |
 | assistant lighting designer | Kristina Kloss |
 | assistant scenic designer | Stephen T Sorenson |
@@ -952,6 +1349,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Erica Ezold |
+| Assistant Producer | Ben West, Mark Barber, Patrick Daly |
+| Casting | Amy Schecter, Paul Hardt, Stuart Howard |
+| Company Manager | Mary Miller |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing Services | TMG - The Marketing Group |
+| Original Casting | Erica Daniels |
+| Press Representative | Elon Rutberg, Irene Gandy, Judith Hansen, Noah Himmelstein |
+| Producer | Barbara Freitag, Daryl Roth, Debra Black, Jean Doumanian, Jeffrey Richards, Jennifer Manocherian, Jerry Frankel, Marc Frankel, Ostar Productions, Rick Steiner, Ronald Frankel, Staton Bell Group, Steve Traxler, Weinstein Live Entertainment |
+| Website Design/Internet Marketing | Situation Interactive |
 | advertising | Inc. Spotco |
 | assistant producer | Ben West |
 | casting (new york) | Amy Schecter |
@@ -968,6 +1377,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Deb Styer |
+| Stage Manager | Cambra Overend |
 | production stage manager | Deb Styler |
 | stage manager | Cambra Overend |
 
@@ -979,6 +1390,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Cecilie O'Reilly |
+| Dramaturg | Edward Sobel |
+| Original Music | David Singer |
+| Photographer | Joan Marcus |
+| Playwright | Tracy Letts |
+| Production Supervisor | Jane Grey-Jones |
+| Technical Supervisor | Christopher C Smith, Smitty/Theatersmith, Inc. |
+| World Premiere Presented at | Steppenwolf Theatre Company |
 | dialect coach | Cecilie O'Reilly |
 | playwright | Tracy Letts |
 | production dramaturg | Edward Sobel |
@@ -1031,13 +1450,9 @@ The action takes place over the course of several weeks in August inside the thr
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

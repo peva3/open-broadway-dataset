@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-10-16"
   opening: "1962-10-17"
   closing: "1962-10-17"
 counts:
-  previews: null
+  previews: 1
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -51,6 +51,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mike"
+      performer: "William H Bassett"
+      person_id: "110723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl Hinser"
+      performer: "Richard Durham"
+      person_id: "92679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Culhane"
+      performer: "Dan Ferrone"
+      person_id: "pbp-danferrone"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen Hurlbird"
+      performer: "Pauline Flanagan"
+      person_id: "88248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Margaret"
+      performer: "Ronnie Haran"
+      person_id: "pbp-ronnieharan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie McCoy"
+      performer: "Margaret Hayes"
+      person_id: "72456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bagdad"
+      performer: "William Hickey"
+      person_id: "110852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mark Hurlbird"
+      performer: "Donald Madden"
+      person_id: "24315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cathy Hurlbird"
+      performer: "Barbara Lou Mattes"
+      person_id: "8299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Naomi Mazer"
+      performer: "Maggie McNamara"
+      person_id: "71643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Bill Hurlbird"
+      performer: "Gary Merrill"
+      person_id: "90501"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -59,6 +136,18 @@ people:
       role: "composer (incidental music)"
       name: "Bobby Scott"
       person_id: "12333"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Bobby Scott"
+      person_id: "12333"
+    - department: "direction"
+      role: "Staging"
+      name: "Herbert Swope Jr."
+      person_id: "46737"
+    - department: "direction"
+      role: "Incidental Choreography"
+      name: "Buddy Schwab"
+      person_id: "13440"
     - department: "design"
       role: "lighting designer"
       name: "George Jenkins"
@@ -67,12 +156,36 @@ people:
       role: "costume designer"
       name: "Patricia Zipprodt"
       person_id: "87134"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Herbert Swope Jr."
+      person_id: "46737"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
   crew:
     - role: "stage manager"
+      name: "Frank Gero"
+      person_id: "35480"
+    - role: "Production Stage Manager"
+      name: "Frank Hamilton"
+      person_id: "35530"
+    - role: "Stage Manager"
       name: "Frank Gero"
       person_id: "35480"
   orchestra: []
@@ -110,7 +223,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -137,7 +249,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1962-10-17 |
-| Previewed from | — |
+| Previewed from | 1962-10-16 |
+| Previews | 1 |
 | Closed | 1962-10-17 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -153,9 +266,20 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bagdad | William Hickey |
+| Carl Hinser | Richard Durham |
+| Cathy Hurlbird | Barbara Lou Mattes |
+| Dr. Bill Hurlbird | Gary Merrill |
+| Ellen Hurlbird | Pauline Flanagan |
+| Little Margaret | Ronnie Haran |
+| Maggie McCoy | Margaret Hayes |
+| Mark Hurlbird | Donald Madden |
+| Mike | William H Bassett |
+| Naomi Mazer | Maggie McNamara |
 | Performer | Donald Madden |
 | Performer | Gary Merrill |
 | Performer | Pauline Flanagan |
+| Peter Culhane | Dan Ferrone |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -163,20 +287,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Bobby Scott |
 | composer (incidental music) | Bobby Scott |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Choreography | Buddy Schwab |
+| Staging | Herbert Swope Jr. |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | costume designer | Patricia Zipprodt |
 | lighting designer | George Jenkins |
 
@@ -184,12 +319,16 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Phillip Bloom |
+| Producer | Herbert Swope Jr., Roger L Stevens |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frank Hamilton |
+| Stage Manager | Frank Gero |
 | stage manager | Frank Gero |
 
 ## Orchestra
@@ -200,6 +339,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bernard Evslin |
 | playwright | Bernard Evslin |
 
 ## Box Office
@@ -220,7 +360,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

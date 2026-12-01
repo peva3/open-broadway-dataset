@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-09-17"
-  closing: null
+  closing: "1928-11-10"
 counts:
   previews: null
   performances: 64
@@ -22,7 +22,7 @@ venues:
     - name: "Knickerbocker Theatre"
       city: "New York"
       start: "1928-09-17"
-      end: null
+      end: "1928-11-10"
       note: null
   pre_broadway:
     flagged: false
@@ -450,6 +450,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marie; Specialty Dancer"
+      performer: "Arvil Avery"
+      person_id: "7443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Finnie; One of the Ten Little Tappers"
+      performer: "Dorothy Bow"
+      person_id: "24891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bennett; Member of the Rialto Trio"
+      performer: "Martin Leroy"
+      person_id: "75301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Ten Little Tappers"
+      performer: "Bobbie Campbell"
+      person_id: "12211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Guest Artiste; Member of the Rialto Trio"
+      performer: "Charles Peters"
+      person_id: "82669"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -466,10 +501,26 @@ people:
       role: "orchestrator"
       name: "Maurice DePackh"
       person_id: "77127"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Gress"
+      person_id: "69101"
+    - department: "music"
+      role: "Orchestration"
+      name: "Maurice DePackh"
+      person_id: "77127"
     - department: "direction"
       role: "director (staging)"
       name: "John Harwood"
       person_id: "57668"
+    - department: "direction"
+      role: "Staging"
+      name: "John Harwood"
+      person_id: "57668"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sammy Lee"
+      person_id: "98282"
     - department: "design"
       role: "costume designer"
       name: "Mabel E Johnston"
@@ -478,8 +529,19 @@ people:
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
+    - department: "design"
+      role: "Scenic Design"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mabel E Johnston"
+      person_id: "70978"
   producers:
     - role: "producer"
+      name: "Sammy Lee"
+      person_id: "98282"
+    - role: "Producer"
       name: "Sammy Lee"
       person_id: "98282"
   crew: []
@@ -518,7 +580,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -548,12 +609,13 @@ sources:
 | --- | --- |
 | Opened | 1928-09-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-11-10 |
 | Performances | 64 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Knickerbocker Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -564,8 +626,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Guest Artiste | Charles Peters |
+| A Guest Artiste; Member of the Rialto Trio | Charles Peters |
 | Beatrice Van Ness | Amy Atkinson |
 | Bennett | Martin Le Roy |
+| Bennett; Member of the Rialto Trio | Martin Leroy |
 | Charles Graham | Bobby Watson |
 | Cigarette Girl | Edith Martin |
 | Elsie Gobble | Doris Eaton |
@@ -600,8 +664,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Peggy Udell |
 | Ensemble | Bernard Hassert |
 | Ensemble | Ruth Savoy Miller |
+| Finnie; One of the Ten Little Tappers | Dorothy Bow |
 | Irene | Irene Giersdorf |
 | Marie | Arvil Avery |
+| Marie; Specialty Dancer | Arvil Avery |
 | Maxie Squeeze | Harry Evans |
 | Member of the Rialto Trio | Edgar Fairchild |
 | Member of the Rialto Trio | Ralph Rainger |
@@ -609,6 +675,7 @@ No pre-Broadway engagement recorded.
 | Mrs. T. Montgomery Gobble | Lulu McConnell |
 | One of the Ten Little Tappers | Topsy Humphrey |
 | One of the Ten Little Tappers | Bobbe Campbell |
+| One of the Ten Little Tappers | Bobbie Campbell |
 | One of the Ten Little Tappers | Cora Stephens |
 | One of the Ten Little Tappers | Dorothy Bow |
 | One of the Ten Little Tappers | Dorothy Patterson |
@@ -630,10 +697,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Gress |
+| Orchestration | Maurice DePackh |
 | composer | Harry Tierney |
 | musical director | Louis Gress |
 | orchestrator | Maurice DePackh |
@@ -642,12 +715,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Sammy Lee |
+| Staging | John Harwood |
 | director (staging) | John Harwood |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mabel E Johnston |
+| Scenic Design | P Dodd Ackerman |
 | costume designer | Mabel E Johnston |
 | scenic designer | P Dodd Ackerman |
 
@@ -655,6 +732,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Sammy Lee |
 | producer | Sammy Lee |
 
 ## Stage Crew
@@ -669,6 +747,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Daniel Kusell |
+| Lyrics | Joseph McCarthy |
+| Music | Harry Tierney |
+| Orchestra | The Rialto Trio's Brunswick Recording Orchestra |
+| Production Supervisor | Sammy Lee |
 | bookwriter | Daniel Kusell |
 
 ## Box Office
@@ -689,7 +772,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

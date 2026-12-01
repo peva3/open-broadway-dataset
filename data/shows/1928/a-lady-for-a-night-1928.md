@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-04-16"
-  closing: null
+  closing: "1928-04-30"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "49th Street Theatre"
       city: "New York"
       start: "1928-04-16"
-      end: null
+      end: "1928-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Alf Weyland"
+      performer: "Edward E Rose"
+      person_id: "27835"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,8 +150,15 @@ people:
       role: "director (staging)"
       name: "John Meehan"
       person_id: "58140"
+    - department: "direction"
+      role: "Staging"
+      name: "John Meehan"
+      person_id: "58140"
   producers:
     - role: "producer"
+      name: "Chamberlain Brown"
+      person_id: "15789"
+    - role: "Producer"
       name: "Chamberlain Brown"
       person_id: "15789"
   crew: []
@@ -183,7 +197,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -213,12 +226,13 @@ sources:
 | --- | --- |
 | Opened | 1928-04-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-04-30 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 49th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -228,6 +242,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alf Weyland | Edward E Rose |
 | Alf Weyland | Edward Rose |
 | Anthony Wing | Frank Allworth |
 | Aunt Abbie Patterson | Mabel Montgomery |
@@ -250,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -258,6 +277,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Meehan |
 | director (staging) | John Meehan |
 
 ## Design
@@ -268,6 +288,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Chamberlain Brown |
 | producer | Chamberlain Brown |
 
 ## Stage Crew
@@ -282,6 +303,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hutcheson Boyd |
 | playwright | Hutcheson Boyd |
 
 ## Box Office
@@ -302,7 +324,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

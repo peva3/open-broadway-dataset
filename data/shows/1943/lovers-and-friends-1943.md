@@ -80,20 +80,45 @@ people:
       role: "music arranger"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Alexander Haas"
+      person_id: "2634"
     - department: "direction"
       role: "director (staging)"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - department: "direction"
+      role: "Staging"
       name: "Guthrie McClintic"
       person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "John C Wilson"
       person_id: "57054"
+    - role: "Producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
+    - role: "Producer"
+      name: "John C Wilson"
+      person_id: "57054"
   crew:
     - role: "stage manager"
+      name: "Edward P Dimond"
+      person_id: "28188"
+    - role: "Stage Manager"
       name: "Edward P Dimond"
       person_id: "28188"
   orchestra: []
@@ -159,6 +184,7 @@ sources:
 | --- | --- |
 | Opened | 1943-11-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-04-22 |
 | Performances | 168 |
 | Intermissions | 0 |
@@ -187,28 +213,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Orchestrations | Alexander Haas |
 | music arranger | Alexander Haas |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Scenic Design | Motley |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William G Tisdale |
+| Press Representative | Willard Keefe |
+| Producer | John C Wilson, Katharine Cornell |
 | company manager | William Tisdale |
 | press representative | Willard Keefe |
 | producer | John C Wilson |
@@ -217,6 +254,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Edward P Dimond |
 | stage manager | Edward P Dimond |
 
 ## Orchestra
@@ -227,6 +265,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Arrangements | Alexander Haas |
+| Writer | Dodie Smith |
 | playwright | Dodie Smith |
 
 ## Box Office

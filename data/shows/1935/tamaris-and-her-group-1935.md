@@ -38,10 +38,17 @@ people:
       role: "director"
       name: "Helen Tamiris"
       person_id: "45632"
+    - department: "direction"
+      role: "Director"
+      name: "Helen Tamiris"
+      person_id: "45632"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Civic Repertory Theatre, Inc."
+      person_id: "pbp-civicrepertorytheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -109,6 +116,7 @@ sources:
 | --- | --- |
 | Opened | 1935-01-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1935-01-13 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -128,6 +136,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -136,6 +148,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Helen Tamiris |
 | director | Helen Tamiris |
 
 ## Design
@@ -146,6 +159,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Civic Repertory Theatre, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew

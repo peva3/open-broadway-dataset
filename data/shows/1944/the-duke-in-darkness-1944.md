@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Count D'Aublaye"
+      performer: "Albert J Carroll"
+      person_id: "2123"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,12 +115,30 @@ people:
       role: "director"
       name: "Robert Henderson"
       person_id: "94239"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Henderson"
+      person_id: "94239"
     - department: "design"
       role: "costume designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
       name: "Joseph Kipness"
       person_id: "59728"
   crew: []
@@ -188,6 +213,7 @@ The Duke in Darkness is a 1942 play by Patrick Hamilton. A psychological drama s
 | --- | --- |
 | Opened | 1944-01-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-02-12 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -210,6 +236,7 @@ No pre-Broadway engagement recorded.
 | Guard | Ralph Douglas |
 | Marteau | Wells Richardson |
 | The Count D'Aublaye | Albert Carroll |
+| The Count D'Aublaye | Albert J Carroll |
 | The Duke of Lamorre | Louis Hector |
 | The Duke of Laterraine | Philip Merivale |
 | Voulain | Raymond Burr |
@@ -220,6 +247,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -228,18 +259,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Henderson |
 | director | Robert Henderson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | costume designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Alexander H Cohen, Joseph Kipness |
 | producer | Joseph Kipness |
 
 ## Stage Crew
@@ -254,6 +289,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Patrick Hamilton |
 | playwright | Patrick Hamilton |
 
 ## Box Office

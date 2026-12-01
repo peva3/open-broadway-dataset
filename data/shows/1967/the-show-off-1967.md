@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1967-12-05"
       end: "1968-06-22"
@@ -93,6 +93,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Alexander Clark Jr."
+      person_id: "2598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Suzanne Grossman"
+      person_id: "102340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Fisher"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Harmon"
+      person_id: "54538"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -105,6 +133,14 @@ people:
       role: "director"
       name: "Stephen Porter"
       person_id: "101373"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Ellis Rabb"
+      person_id: "30110"
     - department: "design"
       role: "scenic designer"
       name: "James Tilton"
@@ -113,14 +149,38 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
   producers:
     - role: "producer"
+      name: "APA Phoenix Repertory Company"
+      person_id: "450"
+    - role: "Producer"
       name: "APA Phoenix Repertory Company"
       person_id: "450"
   crew:
     - role: "stage manager"
       name: "R Derek Swire"
       person_id: "90648"
+    - role: "Stage Manager"
+      name: "R Derek Swire"
+      person_id: "90648"
+    - role: "Stage Manager"
+      name: "Harley Hackett"
+      person_id: "43184"
+    - role: "Stage Manager"
+      name: "Chet Leaming"
+      person_id: "17573"
   orchestra: []
   replacements: []
 box_office:
@@ -180,7 +240,7 @@ sources:
 
 # The Show Off
 
-*Revival play · opened 05 December 1967 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 05 December 1967 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -192,11 +252,12 @@ The Show-Off is a 1924 stage play by George Kelly about a working-class North Ph
 | --- | --- |
 | Opened | 1967-12-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1968-06-22 |
 | Performances | 69 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -216,12 +277,20 @@ No pre-Broadway engagement recorded.
 | Mr. Gill | James Greene |
 | Mr. Rogers | Gordon Gould |
 | Mrs. Fisher | "i" Helen Hayes |
+| Mrs. Fisher | Helen Hayes |
+| Unnamed role | Suzanne Grossman |
+| Unnamed role | Alexander Clark Jr. |
+| Unnamed role | Jennifer Harmon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -231,6 +300,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Ellis Rabb |
+| Director | Stephen Porter |
 | artistic director | Ellis Rabb |
 | director | Stephen Porter |
 
@@ -238,6 +309,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | James Tilton |
+| Scenic Design | James Tilton |
 | costume designer | Nancy Potts |
 | scenic designer | James Tilton |
 
@@ -245,12 +319,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | APA Phoenix Repertory Company |
 | producer | APA Phoenix Repertory Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Chet Leaming, Harley Hackett, R Derek Swire |
 | stage manager | R Derek Swire |
 
 ## Orchestra
@@ -261,6 +337,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Kelly |
 | playwright | George Kelly |
 
 ## Box Office

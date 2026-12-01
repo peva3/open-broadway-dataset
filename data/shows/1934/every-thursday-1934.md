@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-05-10"
-  closing: null
+  closing: "1934-07-01"
 counts:
   previews: null
   performances: 60
@@ -22,7 +22,7 @@ venues:
     - name: "Royale Theatre"
       city: "New York"
       start: "1934-05-10"
-      end: null
+      end: "1934-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -86,12 +86,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Scenic Design"
+      performer: "P Dodd Ackerman"
+      person_id: "86450"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Theodore Viehman"
+      person_id: "104209"
+    - department: "direction"
+      role: "Staging"
       name: "Theodore Viehman"
       person_id: "104209"
     - department: "design"
@@ -102,6 +113,9 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Wee and Leventhal, Inc"
+      person_id: "pbp-weeandleventhalinc"
   crew: []
   orchestra: []
   replacements: []
@@ -138,7 +152,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -168,12 +181,13 @@ sources:
 | --- | --- |
 | Opened | 1934-05-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-07-01 |
 | Performances | 60 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Royale Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -191,12 +205,17 @@ No pre-Broadway engagement recorded.
 | Mrs. Thomas Clark | Ann Dere |
 | Raymond Clark | Leon Janney |
 | Sadie | Queenie Smith |
+| Scenic Design | P Dodd Ackerman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -206,6 +225,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Theodore Viehman |
 | director (staging) | Theodore Viehman |
 
 ## Design
@@ -218,6 +238,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Wee and Leventhal, Inc |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -232,6 +253,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Doty Hobart |
 | playwright | Doty Hobart |
 
 ## Box Office
@@ -252,7 +274,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

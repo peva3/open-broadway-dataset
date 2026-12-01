@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-02-01"
   opening: "1965-02-01"
   closing: "1965-02-20"
 counts:
-  previews: null
+  previews: 1
   performances: 23
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1965-02-01"
       end: "1965-02-20"
@@ -93,12 +93,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Bernard; Robert"
+      performer: "Carleton Carpenter"
+      person_id: "14452"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacqueline"
+      performer: "Hilary Holden"
+      person_id: "46956"
+      covers: null
+      start: null
+      end: null
+    - character: "Judith"
+      performer: "Nelle Nugent"
+      person_id: "84247"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jack Minster"
+      person_id: "50509"
+    - department: "direction"
+      role: "Director"
       name: "Jack Minster"
       person_id: "50509"
     - department: "design"
@@ -109,6 +131,14 @@ people:
       role: "lighting designer"
       name: "Lloyd Burlingame"
       person_id: "68218"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "J Hutchinson Scott"
+      person_id: "49522"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer (by arrangement with)"
       name: "Hal Wallis"
@@ -116,8 +146,14 @@ people:
     - role: "producer"
       name: "Martin Lee"
       person_id: "75299"
+    - role: "Producer"
+      name: "Martin Lee"
+      person_id: "75299"
   crew:
     - role: "production stage manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Production Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
   orchestra: []
@@ -151,11 +187,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -178,7 +211,7 @@ sources:
 
 # Boeing-Boeing
 
-*Original play · opened 01 February 1965 at the Cort Theatre (Broadway), New York*
+*Original play · opened 01 February 1965 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -189,12 +222,13 @@ Boeing-Boeing is a farce written by the French playwright Marc Camoletti. The En
 | Field | Value |
 | --- | --- |
 | Opened | 1965-02-01 |
-| Previewed from | — |
+| Previewed from | 1965-02-01 |
+| Previews | 1 |
 | Closed | 1965-02-20 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -219,7 +253,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernard; Robert | Carleton Carpenter | Understudy/Swing |
+| Jacqueline | Hilary Holden | Understudy/Swing |
+| Judith | Nelle Nugent | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -229,12 +271,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jack Minster |
 | director | Jack Minster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Designer | Lloyd Burlingame |
+| Scenic Designer | J Hutchinson Scott |
 | lighting designer | Lloyd Burlingame |
 | scenic designer | Hutchinson Scott |
 
@@ -242,6 +287,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll, Midori Tsuji, Richard Spittel |
+| Producer | Martin Lee |
 | press representative | Midori Tsuji |
 | producer | Martin Lee |
 | producer (by arrangement with) | Hal Wallis |
@@ -250,6 +297,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Janney |
 | production stage manager | Ben Janney |
 
 ## Orchestra
@@ -260,6 +308,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted | Beverley Cross |
+| Produced By Arrangement With | Hal Wallis, John Gale |
+| Writer | Marc Camoletti |
 | playwright | Marc Camoletti |
 
 ## Box Office
@@ -280,15 +331,13 @@ The play is set in the 1960s, and centres on bachelor Bernard, who has a flat in
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

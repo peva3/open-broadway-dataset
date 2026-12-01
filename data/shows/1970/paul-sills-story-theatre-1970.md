@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1970-10-19"
   opening: "1970-10-26"
   closing: "1971-07-03"
 counts:
-  previews: null
+  previews: 14
   performances: 243
   intermissions: 1
 runtime_minutes: null
@@ -107,6 +107,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble [Alternate]"
+      performer: "Lewis Arquette"
+      person_id: "66990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cat; Crow # 1; Flounder; Judge; Master Thief; One of the Robbers; Parson; Sexton"
+      performer: "Peter Bonerz"
+      person_id: "89033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crow #2; Ducky Daddles; Ensemble; King; Little Gray Man; Little Peasant; Man #1; Narrator; Robber; Soldier; Soldier"
+      performer: "Hamilton Camp"
+      person_id: "43008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daughter; Goosey Poosey; Peasant's Wife; Princess; Rich Peasant; The Fisherman's Wife; Wife"
+      performer: "Melinda Dillon"
+      person_id: "78075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cat; Maiden; Rich Peasant; Second Daughter"
+      performer: "Mary Frann"
+      person_id: "75789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess; Eldest Daughter; Farmer's Wife; Henny Penny; Mother; Old Woman; Rich Peasant; Robber; Venus"
+      performer: "Valerie Harper"
+      person_id: "106598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cock; Count; Fisherman; Foxy Woxy; One of the Robbers; Parson; Second Son; Sexton"
+      performer: "Richard Libertini"
+      person_id: "92921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble [Alternate]"
+      performer: "Molly McKasson"
+      person_id: "81548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk; Cowherd; Hound; Rich Peasant; Robber Bridegroom; Simpleton; Soldier; Turkey Lurkey"
+      performer: "Paul Sand"
+      person_id: "87968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ass; Cocky Locky; Eldest Son; Farmer; Man #2; Man; Miller; Old Man; One of the Robbers; Parson; Peasant; Soldier"
+      performer: "Richard Schaal"
+      person_id: "93123"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -127,6 +197,18 @@ people:
       role: "costume designer"
       name: "Stephanie Kline"
       person_id: "101148"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stephanie Kline"
+      person_id: "101148"
+    - department: "design"
+      role: "Lighting Design"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Settings and Projections"
+      name: "Michael Devine"
+      person_id: "pbp-michaeldevine"
   producers:
     - role: "assistant to the producer"
       name: "Lesly Horn"
@@ -137,12 +219,53 @@ people:
     - role: "producer"
       name: "Zev Bufman"
       person_id: "112585"
+    - role: "Producer"
+      name: "Viola Spolin"
+      person_id: "107599"
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
   crew:
     - role: "production stage manager"
       name: "David Barber"
       person_id: "21519"
+    - role: "Production Stage Manager"
+      name: "David Barber"
+      person_id: "21519"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Peter Boyle"
+      person_id: "89040"
+      character: "Ass; Cat; Cocky Locky; Crow # 1; Eldest Son; Farmer; Flounder; Judge; Man #2; Man; Old Man; One of the Robbers; Parson; Peasant; Sexton"
+    - role: "Replacement Performer"
+      name: "Charles Bartlett"
+      person_id: "15956"
+      character: "Ass; Cat; Cocky Locky; Eldest Son; Ensemble; Farmer; Judge; Man #2; Man; Master Thief; Miller; Old Man; One of the Robbers; Parson; Peasant; Robber; Sexton; Soldier"
+    - role: "Replacement Performer"
+      name: "MacIntyre Dixon"
+      person_id: "71171"
+      character: "Cat; Crow # 1; Flounder; Judge; Master Thief; One of the Robbers; Parson; Sexton"
+    - role: "Replacement Performer"
+      name: "Linda Lavin"
+      person_id: "67778"
+      character: "Countess; Eldest Daughter; Farmer's Wife; Henny Penny; Mother; Old Woman; Rich Peasant; Robber; Venus"
+    - role: "Replacement Performer"
+      name: "Avery Schreiber"
+      person_id: "7832"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Paula Kelly"
+      person_id: "88143"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Penny White"
+      person_id: "88790"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Regina Baff"
+      person_id: "91981"
+      character: "Ensemble"
 box_office:
   source: null
   first_week: null
@@ -235,7 +358,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -273,7 +395,8 @@ Paul Sills' Story Theatre is a play with music, adapted from fairy tales collect
 | Field | Value |
 | --- | --- |
 | Opened | 1970-10-26 |
-| Previewed from | — |
+| Previewed from | 1970-10-19 |
+| Previews | 14 |
 | Closed | 1971-07-03 |
 | Performances | 243 |
 | Intermissions | 1 |
@@ -289,11 +412,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Ass; Cocky Locky; Eldest Son; Farmer; Man #2; Man; Miller; Old Man; One of the Robbers; Parson; Peasant; Soldier | Richard Schaal |
+| Cat; Crow # 1; Flounder; Judge; Master Thief; One of the Robbers; Parson; Sexton | Peter Bonerz |
+| Cat; Maiden; Rich Peasant; Second Daughter | Mary Frann |
+| Clerk; Cowherd; Hound; Rich Peasant; Robber Bridegroom; Simpleton; Soldier; Turkey Lurkey | Paul Sand |
+| Cock; Count; Fisherman; Foxy Woxy; One of the Robbers; Parson; Second Son; Sexton | Richard Libertini |
 | Count | Richard Libertini |
+| Countess; Eldest Daughter; Farmer's Wife; Henny Penny; Mother; Old Woman; Rich Peasant; Robber; Venus | Valerie Harper |
 | Cowherd | Paul Sand |
+| Crow #2; Ducky Daddles; Ensemble; King; Little Gray Man; Little Peasant; Man #1; Narrator; Robber; Soldier; Soldier | Hamilton Camp |
+| Daughter; Goosey Poosey; Peasant's Wife; Princess; Rich Peasant; The Fisherman's Wife; Wife | Melinda Dillon |
 | Ensemble | Hamid Hamilton Camp |
 | Ensemble | Lewis Arquette |
 | Ensemble | Molly McKasson |
+| Ensemble [Alternate] | Lewis Arquette |
+| Ensemble [Alternate] | Molly McKasson |
 | Flounder | Peter Bonerz |
 | One of the Robbers | Richard Schaal |
 | Performer | Lewis Ross |
@@ -306,6 +439,19 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ass; Cat; Cocky Locky; Crow # 1; Eldest Son; Farmer; Flounder; Judge; Man #2; Man; Old Man; One of the Robbers; Parson; Peasant; Sexton | Peter Boyle | Replacement Performer |
+| Ass; Cat; Cocky Locky; Eldest Son; Ensemble; Farmer; Judge; Man #2; Man; Master Thief; Miller; Old Man; One of the Robbers; Parson; Peasant; Robber; Sexton; Soldier | Charles Bartlett | Replacement Performer |
+| Cat; Crow # 1; Flounder; Judge; Master Thief; One of the Robbers; Parson; Sexton | MacIntyre Dixon | Replacement Performer |
+| Countess; Eldest Daughter; Farmer's Wife; Henny Penny; Mother; Old Woman; Rich Peasant; Robber; Venus | Linda Lavin | Replacement Performer |
+| Ensemble | Avery Schreiber | Replacement Performer |
+| Ensemble | Paula Kelly | Replacement Performer |
+| Ensemble | Penny White | Replacement Performer |
+| Ensemble | Regina Baff | Replacement Performer |
 
 ## Music
 
@@ -322,6 +468,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stephanie Kline |
+| Lighting Design | H R Poindexter |
+| Settings and Projections | Michael Devine |
 | costume designer | Stephanie Kline |
 | lighting designer | H R Poindexter |
 
@@ -329,6 +478,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Jeffrey Ash, The Blaine Thompson Agency |
+| General Manager | Robert Kamlot |
+| Press Representative | Springer Associates PR |
+| Producer | Viola Spolin, Zev Buffman |
 | advertising | Jeff Ash |
 | assistant to the producer | Lesly Horn |
 | general manager | Robert Kamlot |
@@ -340,6 +493,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David Barber |
 | production stage manager | David Barber |
 
 ## Orchestra
@@ -350,6 +504,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted and Directed | Paul Sills |
+| Featuring "Here Comes The Sun" | George Harrison |
+| Featuring "I'll Be Your Baby Tonight" and "Dear Landlord" | Bob Dylan |
+| From the fairy tales by | The Brothers Grimm |
+| Music Performed by | The True Brethren |
+| Produced in Association with | The Shubert Organization |
+| Produced in association with | City Center of Music &amp; Drama, TDF |
+| Production Assistant | Gladys Simmons |
+| Production Crew | Lesly Horn |
 | adaptation | Paul Sills |
 | consultant | Viola Spolin |
 | production assistant | Gladys Simmons |
@@ -381,7 +544,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

@@ -7,13 +7,13 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-10-03"
   opening: "1964-10-06"
-  closing: null
+  closing: "1964-10-24"
 counts:
-  previews: null
+  previews: 2
   performances: 23
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Plymouth Theatre"
       city: "New York"
       start: "1964-10-06"
-      end: null
+      end: "1964-10-24"
       note: null
   pre_broadway:
     flagged: false
@@ -79,12 +79,22 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy"
+      performer: "Jean Hart"
+      person_id: "pbp-jeanhart"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Humphrey Barclay"
+      person_id: "47795"
+    - department: "direction"
+      role: "Director"
       name: "Humphrey Barclay"
       person_id: "47795"
     - department: "design"
@@ -99,6 +109,18 @@ people:
       role: "scenic designer"
       name: "Stephen Mullin"
       person_id: "101353"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stephen Mullin"
+      person_id: "101353"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judy Birdwood"
+      person_id: "60763"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Darling"
+      person_id: "93959"
   producers:
     - role: "producer (in association with)"
       name: "Jay Julien"
@@ -106,8 +128,17 @@ people:
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Producer"
+      name: "David Black"
+      person_id: "21551"
   crew:
     - role: "production stage manager"
+      name: "Robert Linden"
+      person_id: "94425"
+    - role: "Production Stage Manager"
       name: "Robert Linden"
       person_id: "94425"
   orchestra: []
@@ -141,12 +172,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -185,13 +212,14 @@ Cambridge Circus (comedy), a comedy revue that played in London in the 1960s
 | Field | Value |
 | --- | --- |
 | Opened | 1964-10-06 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1964-10-03 |
+| Previews | 2 |
+| Closed | 1964-10-24 |
 | Performances | 23 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Plymouth Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -213,7 +241,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Jean Hart | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -223,12 +257,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Humphrey Barclay |
 | director | Humphrey Barclay |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Judy Birdwood |
+| Lighting Design | Robert Darling |
+| Scenic Design | Stephen Mullin |
 | costume designer | Judy Birdwood |
 | lighting designer | Robert Darling |
 | scenic designer | Stephen Mullin |
@@ -237,6 +275,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Martin Feinstein, Michael Sweeley |
+| Producer | David Black, S Hurok |
 | press representative | Michael Sweeley |
 | producer | S Hurok |
 | producer (in association with) | Jay Julien |
@@ -245,6 +285,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Linden |
 | production stage manager | Robert Linden |
 
 ## Orchestra
@@ -253,7 +294,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional text | Anthony Buffery, Chris Stuart-Clark, David Lewis, David Lipscomb, John Cameron, John Cassels, Richard Eyre, Terry Jones, Tony Hendra |
+| Music | Bill Oddie, David Palmer, Hugh MacDonald |
+| Music Arrangements | David Palmer |
+| Produced in association with | André Gouldston, Jay Julien |
+| Writer | Bill Oddie, David Hatch, Graham Chapman, Jo Kendall, John Cleese, Jonathan Lynn, Tim Brooke Taylor |
 
 ## Box Office
 
@@ -273,9 +320,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -283,7 +327,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

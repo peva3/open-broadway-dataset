@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1950-05-23"
-  closing: null
+  closing: "1950-06-11"
 counts:
   previews: null
   performances: 16
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "New York City Center"
+    - name: "City Center"
       city: "New York"
       start: "1950-05-23"
-      end: null
+      end: "1950-06-11"
       note: null
   pre_broadway:
     flagged: false
@@ -108,6 +108,10 @@ people:
       role: "director"
       name: "Elia Kazan"
       person_id: "29305"
+    - department: "direction"
+      role: "Staging"
+      name: "Elia Kazan"
+      person_id: "29305"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -116,100 +120,44 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer"
+      name: "Irene Mayer Selznick"
+      person_id: "48505"
+    - role: "Producer"
       name: "Irene Mayer Selznick"
       person_id: "48505"
   crew:
     - role: "production stage manager"
       name: "Robert Downing"
       person_id: "93998"
+    - role: "Production Stage Manager"
+      name: "Robert Downing"
+      person_id: "93998"
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1988-02-21"
-  last_week: "1988-05-22"
-  weeks: 14
-  total_gross: 761585
-  total_attendance: 47247
-  total_performances: 84
-  average_ticket: 16.12
-  average_capacity_pct: 76.0
-  best_week: "1988-03-20"
-  best_week_gross: 81082
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1988-02-21"
-      gross: 8412
-      attendance: 599
-      capacity_pct: 99.17
-      performances: 0
-    - week: "1988-02-28"
-      gross: 67319
-      attendance: 4091
-      capacity_pct: 84.66
-      performances: 0
-    - week: "1988-03-06"
-      gross: 72485
-      attendance: 4595
-      capacity_pct: 95.1
-      performances: 0
-    - week: "1988-03-13"
-      gross: 68567
-      attendance: 3780
-      capacity_pct: 78.23
-      performances: 4
-    - week: "1988-03-20"
-      gross: 81082
-      attendance: 4240
-      capacity_pct: 87.75
-      performances: 8
-    - week: "1988-03-27"
-      gross: 79456
-      attendance: 4258
-      capacity_pct: 88.12
-      performances: 8
-    - week: "1988-04-03"
-      gross: 62436
-      attendance: 3522
-      capacity_pct: 72.89
-      performances: 8
-    - week: "1988-04-10"
-      gross: 57787
-      attendance: 3258
-      capacity_pct: 67.43
-      performances: 8
-    - week: "1988-04-17"
-      gross: 66341
-      attendance: 3929
-      capacity_pct: 81.31
-      performances: 8
-    - week: "1988-04-24"
-      gross: 44897
-      attendance: 2834
-      capacity_pct: 58.65
-      performances: 8
-    - week: "1988-05-01"
-      gross: 45749
-      attendance: 3618
-      capacity_pct: 74.88
-      performances: 8
-    - week: "1988-05-08"
-      gross: 36319
-      attendance: 2964
-      capacity_pct: 61.34
-      performances: 8
-    - week: "1988-05-15"
-      gross: 30388
-      attendance: 2466
-      capacity_pct: 51.03
-      performances: 8
-    - week: "1988-05-22"
-      gross: 40347
-      attendance: 3093
-      capacity_pct: 64.01
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "A Streetcar Named Desire"
   url: "https://en.wikipedia.org/wiki/A_Streetcar_Named_Desire"
@@ -226,11 +174,12 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -247,14 +196,11 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # A Streetcar Named Desire
 
-*Revival play · opened 23 May 1950 at the New York City Center, New York*
+*Revival play · opened 23 May 1950 at the City Center, New York*
 
 ## Summary
 
@@ -267,12 +213,13 @@ A Streetcar Named Desire is one of Williams' most influential plays. It still ra
 | --- | --- |
 | Opened | 1950-05-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1950-06-11 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | New York City Center, New York |
-| Status | open-ended |
+| Broadway theatre | City Center, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -299,6 +246,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -307,12 +258,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Elia Kazan |
 | director | Elia Kazan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Scenic Design | Jo Mielziner |
 | costume designer | Lucinda Ballard |
 | scenic designer | Jo Mielziner |
 
@@ -320,12 +274,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Irene Mayer Selznick |
 | producer | Irene Mayer Selznick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Downing |
 | production stage manager | Robert Downing |
 
 ## Orchestra
@@ -336,24 +292,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Tennessee Williams |
 | playwright | Tennessee Williams |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 14 |
-| First report | 1988-02-21 |
-| Last report | 1988-05-22 |
-| Total gross | $761,585 |
-| Paid attendance | 47,247 |
-| Reported performances | 84 |
-| Average ticket | $16.12 |
-| Average capacity | 76.0% |
-| Best week | 1988-03-20 · $81,082 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -376,18 +320,17 @@ Later, Stanley repeats gossip to Stella from a seedy salesman with contacts in L
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Streetcar Named Desire](https://en.wikipedia.org/wiki/A_Streetcar_Named_Desire) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

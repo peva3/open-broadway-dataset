@@ -14,12 +14,12 @@ dates:
   closing: "2015-06-14"
 counts:
   previews: null
-  performances: 0
+  performances: 39
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "2015-04-23"
       end: "2015-06-14"
@@ -156,7 +156,70 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Tom Nelis"
+      person_id: "105533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karl Schell"
+      performer: "George Abud"
+      person_id: "38275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ottilie Schell"
+      performer: "Elena Shaddow"
+      person_id: "29259"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Claire Zachanassian"
+      performer: "Donna McKechnie"
+      person_id: "24465"
+      covers: null
+      start: null
+      end: null
+    - character: "Anton Schell"
+      performer: "Tom Nelis"
+      person_id: "105533"
+      covers: null
+      start: null
+      end: null
+    - character: "Matilde Schell"
+      performer: "Diana DiMarzio"
+      person_id: "23265"
+      covers: null
+      start: null
+      end: null
+    - character: "Frederich Kuhn"
+      performer: "Aaron Ramey"
+      person_id: "496"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Claire; Ottilie Schell; Annie Dummermut"
+      performer: "Emily Mechler"
+      person_id: "30748"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter Dummermut; Father Josef; Otto Hahnke; Hans Nusselin; Rudi"
+      performer: "Ken Krugman"
+      person_id: "63179"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Anton; Karl Schell; Jacob Chicken; Louis Perch"
+      performer: "Matt Dengler"
+      person_id: "76568"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -170,6 +233,14 @@ people:
       person_id: "57857"
     - department: "music"
       role: "orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jesse Kissel"
+      person_id: "pbp-jessekissel"
+    - department: "music"
+      role: "Orchestrations"
       name: "Larry Hochman"
       person_id: "64720"
     - department: "direction"
@@ -192,6 +263,26 @@ people:
       role: "associate choreographer"
       name: "Maddie Kelly"
       person_id: "71230"
+    - department: "direction"
+      role: "Director"
+      name: "John Doyle"
+      person_id: "57301"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Adam John Hunter"
+      person_id: "794"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Madeleine Kelly"
+      person_id: "71258"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Sash Bischoff"
+      person_id: "pbp-sashbischoff"
     - department: "design"
       role: "costume design"
       name: "Ann Hould Ward"
@@ -216,6 +307,54 @@ people:
       role: "scenic design"
       name: "Scott Pask"
       person_id: "99036"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Design"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Christopher Vergara"
+      person_id: "18167"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "JAX Messenger"
+      person_id: "pbp-jaxmessenger"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Joshua Reid"
+      person_id: "60369"
+    - department: "design"
+      role: "Associate Hair and Wig Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Wilburn Bonnell"
+      person_id: "109849"
   producers:
     - role: "associate producer"
       name: "Invisible Wall PDS"
@@ -229,7 +368,88 @@ people:
     - role: "producer (in association with)"
       name: "Williamstown Theatre Festival"
       person_id: "111746"
-  crew: []
+    - role: "Producer"
+      name: "Tom Kirdahy"
+      person_id: "pbp-tomkirdahy"
+    - role: "Producer"
+      name: "Edgar Bronfman Jr."
+      person_id: "26882"
+    - role: "Producer"
+      name: "Tom Smedes"
+      person_id: "105618"
+    - role: "Producer"
+      name: "Hugh Hayes"
+      person_id: "pbp-hughhayes"
+    - role: "Producer"
+      name: "Peter Stern"
+      person_id: "89438"
+    - role: "Producer"
+      name: "Judith Ann Abrams"
+      person_id: "pbp-judithannabrams"
+    - role: "Producer"
+      name: "Rich Affannato"
+      person_id: "pbp-richaffannato"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Carl Daikeler"
+      person_id: "pbp-carldaikeler"
+    - role: "Producer"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "Producer"
+      name: "Bharat Mitra &amp; Bhavani Lev"
+      person_id: "pbp-bharatmitraampbhavanilev"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "Ted Snowdon"
+      person_id: "103282"
+    - role: "Producer"
+      name: "Bruno Wang Productions"
+      person_id: "pbp-brunowangproductions"
+    - role: "Producer"
+      name: "Mark Lee &amp; Ed Filipowski"
+      person_id: "pbp-markleeampedfilipowski"
+    - role: "Producer"
+      name: "Gabrielle Palitz/Weatherby &amp; Fishman LLC"
+      person_id: "pbp-gabriellepalitzweatherbyampfishmanllc"
+    - role: "Producer"
+      name: "Marguerite Hoffman/Jeremy Youett"
+      person_id: "pbp-margueritehoffmanjeremyyouett"
+    - role: "Producer"
+      name: "Carlos Arana"
+      person_id: "pbp-carlosarana"
+    - role: "Producer"
+      name: "Veenerick &amp; Katherine Vos van Liempt"
+      person_id: "pbp-veenerickampkatherinevosvanliempt"
+    - role: "Producer"
+      name: "42nd Club/Silva Theatrical"
+      person_id: "pbp-42ndclubsilvatheatrical"
+    - role: "Producer"
+      name: "Kate Cannova/Terry Loftis"
+      person_id: "pbp-katecannovaterryloftis"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Associate Producer"
+      name: "Marco Nieto"
+      person_id: "pbp-marconieto"
+    - role: "Associate Producer"
+      name: "Invisible Wall Productions"
+      person_id: "pbp-invisiblewallproductions"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Lori M Doyle"
+      person_id: "68648"
+    - role: "Stage Manager"
+      name: "Thomas J Gates"
+      person_id: "104552"
+    - role: "Assistant Stage Manager"
+      name: "Libby Unsworth"
+      person_id: "pbp-libbyunsworth"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -239,7 +459,47 @@ people:
       performer: "Robert E Wankel"
       person_id: "94036"
       chair: null
-  replacements: []
+    - instrument: "Piano/Celeste"
+      performer: "Jesse Kissel"
+      person_id: "pbp-jessekissel"
+      chair: null
+    - instrument: "Flute/Alto Flute/Piccolo/Clarinet/Bass Clarinet/Alto Sax"
+      performer: "Michael Migliore"
+      person_id: "pbp-michaelmigliore"
+      chair: null
+    - instrument: "Oboe/English Horn/Clarinet"
+      performer: "Julia Ferrara"
+      person_id: "pbp-juliaferrara"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+    - instrument: "Guitar/Zither/Mandolin"
+      performer: "Charlie Rosen"
+      person_id: "17233"
+      chair: null
+    - instrument: "Accordion"
+      performer: "Charles Sauss"
+      person_id: "16949"
+      chair: null
+    - instrument: "Violin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Carter"
+      person_id: "98701"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jim Donica"
+      person_id: "55473"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ken Krugman"
+      person_id: "63179"
+      character: "Rudi"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-03-29"
@@ -403,11 +663,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -433,7 +691,7 @@ sources:
 
 # The Visit
 
-*Original musical · opened 23 April 2015 at the Lyceum Theatre (Broadway), New York*
+*Original musical · opened 23 April 2015 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -446,11 +704,12 @@ Based on Friedrich Dürrenmatt's 1956 satirical play about greed and revenge Der
 | --- | --- |
 | Opened | 2015-04-23 |
 | Previewed from | 2015-03-26 |
+| Previews | unknown |
 | Closed | 2015-06-14 |
-| Performances | unknown |
+| Performances | 39 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -469,13 +728,16 @@ No pre-Broadway engagement recorded.
 | Hans Nusselin | Timothy Shew |
 | Jacob Chicken | Chris Newcomer |
 | Karl | George Abud |
+| Karl Schell | George Abud |
 | Louis Perch | Matthew Deming |
 | Matilde Schell | Mary Beth Peil |
 | Ottilie | Elena Shaddow |
+| Ottilie Schell | Elena Shaddow |
 | Otto Hahnke | Aaron Ramey |
 | Peter Dummermut | David Garrison |
 | Peter Dummermut, Father Josef, Otto, Hans Nusselin, Rudi | Ken Krugman |
 | Rudi | Tom Nelis |
+| Unnamed role | Tom Nelis |
 | Young Anton | John Riddle |
 | Young Anton, Karl, Jacob Chicken, Louis Perch | Matt Dengler |
 | Young Claire | Michelle Veintimilla |
@@ -484,12 +746,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anton Schell | Tom Nelis | Understudy/Swing |
+| Claire Zachanassian | Donna McKechnie | Understudy/Swing |
+| Frederich Kuhn | Aaron Ramey | Understudy/Swing |
+| Matilde Schell | Diana DiMarzio | Understudy/Swing |
+| Peter Dummermut; Father Josef; Otto Hahnke; Hans Nusselin; Rudi | Ken Krugman | Understudy/Swing |
+| Young Anton; Karl Schell; Jacob Chicken; Louis Perch | Matt Dengler | Understudy/Swing |
+| Young Claire; Ottilie Schell; Annie Dummermut | Emily Mechler | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Rudi | Ken Krugman | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jesse Kissel |
+| Orchestrations | Larry Hochman |
 | composer | John Kander |
 | lyricist | Fred Ebb |
 | orchestrations | Larry Hochman |
@@ -498,6 +776,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Sash Bischoff |
+| Associate Choreographer | Madeleine Kelly |
+| Associate Director | Adam John Hunter |
+| Choreographer | Graciela Daniele |
+| Director | John Doyle |
 | associate choreographer | Maddie Kelly |
 | associate director | Adam John Hunter |
 | choreographer | Graciela Daniele |
@@ -508,6 +791,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Wilburn Bonnell |
+| Associate Costume Designer | Christopher Vergara |
+| Associate Hair and Wig Designer | Giovanna Calabretta |
+| Associate Lighting Designer | JAX Messenger |
+| Associate Scenic Designer | Jerome Martin |
+| Associate Sound Designer | Joshua Reid |
+| Costume Design | Ann Hould Ward |
+| Hair & Wig Design | Paul Huntley |
+| Lighting Design | Japhy Weideman |
+| Make-up Design | J Jared Janas |
+| Scenic Design | Scott Pask |
+| Sound Design | Dan Moses Schreier |
 | costume design | Ann Hould Ward |
 | hair and wig design | Paul Huntley |
 | lighting design | Japhy Weideman |
@@ -519,6 +814,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Assistant Company Manager | Katie Titley |
+| Associate Producer | Invisible Wall Productions, Marco Nieto |
+| Casting | Calleri Casting |
+| Company Manager | Bruce Klinger |
+| Digital Advertising | Situation Interactive |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Andrew Esposito, Jaron Caldwell, Pete Sanders, Rick Miramontez |
+| Producer | 42nd Club/Silva Theatrical, Bharat Mitra &amp; Bhavani Lev, Bruno Wang Productions, Carl Daikeler, Carlos Arana, Edgar Bronfman Jr., Gabrielle Palitz/Weatherby &amp; Fishman LLC, Hugh Hayes, Hunter Arnold, Judith Ann Abrams, Kate Cannova/Terry Loftis, Ken Davenport, Marguerite Hoffman/Jeremy Youett, Mark Lee &amp; Ed Filipowski, Peter May, Peter Stern, Rich Affannato, Ted Snowdon, The Shubert Organization, Tom Kirdahy, Tom Smedes, Veenerick &amp; Katherine Vos van Liempt |
 | associate producer | Invisible Wall PDS |
 | casting | Calleri Casting |
 | general manager | RichardsCliman Inc |
@@ -529,12 +833,25 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Libby Unsworth |
+| Production Stage Manager | Lori M Doyle |
+| Stage Manager | Thomas J Gates |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Accordion | Charles Sauss |
+| Bass | Jim Donica |
+| Cello | Sarah Carter |
+| Drums/Percussion | Bruce Doctor |
+| Flute/Alto Flute/Piccolo/Clarinet/Bass Clarinet/Alto Sax | Michael Migliore |
+| Guitar/Zither/Mandolin | Charlie Rosen |
+| Oboe/English Horn/Clarinet | Julia Ferrara |
+| Piano/Celeste | Jesse Kissel |
+| Violin | Paul Woodiel |
 | producer (chairman, the shubert organization) | Philip J Smith |
 | producer (president, the shubert organization) | Robert E Wankel |
 
@@ -542,6 +859,21 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play by | Friedrich Duerrenmatt |
+| Book | Terrence McNally |
+| Dance Captain | Michelle Veintimilla |
+| General Management | RichardsCliman Inc |
+| Lyrics | Fred Ebb |
+| Music | John Kander |
+| Music Coordinator | John Monaco |
+| Music Copying | Anne Kaye, Doug Houston, Kaye Houston Music |
+| Music Direction | David Loud |
+| Produced in Association with | The Williamstown Theatre Festival |
+| Production Photographer | Joan Marcus |
+| Production Properties Supervisor | Buist Bickley |
+| Technical Supervision | Hudson Theatrical Associates |
+| Translations | Maurice Valency |
+| Vocal and Dance Arrangements | David Loud |
 | book | Terrence McNally |
 | bookwriter | Terrence McNally |
 | lyrics | Fred Ebb |
@@ -596,12 +928,9 @@ Claire reveals that it is she herself who destroyed Brachen's once booming econo
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

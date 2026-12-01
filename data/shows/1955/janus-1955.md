@@ -65,6 +65,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Imogene Coca"
+      person_id: "48186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Claudette Colbert"
+      person_id: "18818"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -73,14 +87,37 @@ people:
       role: "director"
       name: "Reginald Denham"
       person_id: "92035"
+    - department: "direction"
+      role: "Director"
+      name: "Reginald Denham"
+      person_id: "92035"
     - department: "design"
       role: "lighting designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Klaus Holm"
+      person_id: "64071"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
   crew:
     - role: "stage manager"
       name: "Arthur Marlowe"
@@ -88,6 +125,12 @@ people:
     - role: "production stage manager"
       name: "William Chambers"
       person_id: "110378"
+    - role: "Production Stage Manager"
+      name: "William Chambers"
+      person_id: "110378"
+    - role: "Stage Manager"
+      name: "Arthur Marlowe"
+      person_id: "7171"
   orchestra: []
   replacements: []
 box_office:
@@ -158,6 +201,7 @@ Janus is a 1955 romantic comedy play by Carolyn Green.
 | --- | --- |
 | Opened | 1955-11-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-06-30 |
 | Performances | 251 |
 | Intermissions | 0 |
@@ -178,12 +222,18 @@ No pre-Broadway engagement recorded.
 | Jessica | Margaret Sullavan |
 | Miss Addy | Mary Finney |
 | Mr. Harper | Robert Emhardt |
+| Unnamed role | Claudette Colbert |
+| Unnamed role | Imogene Coca |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -193,18 +243,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Reginald Denham |
 | director | Reginald Denham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Klaus Holm |
+| Assistant Scenic Design | Klaus Holm |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | lighting designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | C Edwin Knill |
+| Press Representative | Ben Washer |
+| Producer | Alfred De Liagre, Jr. |
+| Publicity | Louis Sheaffer |
 | general manager | C Edwin Knill |
 | press representative | Ben Washer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -213,6 +272,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Chambers |
+| Stage Manager | Arthur Marlowe |
 | production stage manager | William Chambers |
 | stage manager | Arthur Marlowe |
 
@@ -224,6 +285,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Carolyn Green |
 | assistant to mr. oenslager | Klaus Holm |
 | playwright | Carolyn Green |
 | theatre operator | Select Operating Corporation |

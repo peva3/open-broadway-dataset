@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-10-04"
   opening: "1967-10-08"
   closing: "1967-10-08"
 counts:
-  previews: null
+  previews: 5
   performances: 1
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1967-10-08"
       end: "1967-10-08"
@@ -80,16 +80,34 @@ people:
       role: "director"
       name: "Joseph Hardy"
       person_id: "59653"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Hardy"
+      person_id: "59653"
     - department: "design"
       role: "costume designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
       name: "William Ritman"
       person_id: "111395"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Theater 1968"
+      person_id: "pbp-theater1968"
   crew:
     - role: "stage manager"
+      name: "D W Koehler"
+      person_id: "20376"
+    - role: "Stage Manager"
       name: "D W Koehler"
       person_id: "20376"
   orchestra: []
@@ -126,7 +144,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -150,7 +167,7 @@ sources:
 
 # Johnny No-Trump
 
-*Original play · opened 08 October 1967 at the Cort Theatre (Broadway), New York*
+*Original play · opened 08 October 1967 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -162,12 +179,13 @@ The play has been discussed in several books, including Shoptalk: Conversations 
 | Field | Value |
 | --- | --- |
 | Opened | 1967-10-08 |
-| Previewed from | — |
+| Previewed from | 1967-10-04 |
+| Previews | 5 |
 | Closed | 1967-10-08 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -191,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -199,18 +221,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Hardy |
 | director | Joseph Hardy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Ritman |
+| Scenic Design | William Ritman |
 | costume designer | William Ritman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Howard Atlee |
+| Producer | Theater 1968 |
 | press representative | Howard Atlee |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -218,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | D W Koehler |
 | stage manager | D W Koehler |
 
 ## Orchestra
@@ -228,6 +256,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Mary Mercier |
 | playwright | Mary Mercier |
 
 ## Box Office
@@ -248,7 +277,6 @@ Johnny, a teen-aged young man, tries to come to terms with himself and his famil
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

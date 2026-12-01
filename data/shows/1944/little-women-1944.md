@@ -122,7 +122,14 @@ people:
       role: "director (staging)"
       name: "Jessie Royce Landis"
       person_id: "55297"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Jessie Royce Landis"
+      person_id: "55297"
+  producers:
+    - role: "Producer"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
   crew: []
   orchestra: []
   replacements: []
@@ -196,6 +203,7 @@ Little Women is a play in four acts by Marian de Forest which was adapted from t
 | --- | --- |
 | Opened | 1944-12-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-12-30 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -230,6 +238,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -238,6 +250,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jessie Royce Landis |
 | director (staging) | Jessie Royce Landis |
 
 ## Design
@@ -246,7 +259,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Eddie Dowling |
 
 ## Stage Crew
 
@@ -260,6 +275,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | Louisa May Alcott |
+| Writer | Marian De Forest |
 | playwright | Marian De Forest |
 
 ## Box Office

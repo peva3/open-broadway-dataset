@@ -156,6 +156,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Young Lady (Radio Voice)"
+      performer: "Joy Geffen"
+      person_id: "60444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myron (Radio Voice)"
+      performer: "Freddie Geffen"
+      person_id: "36748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Professor (Radio Voice)"
+      performer: "Milton Herman"
+      person_id: "80083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flip"
+      performer: "Robert Readick"
+      person_id: "94711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Raymond (Radio Voice)"
+      performer: "George Spelvin"
+      person_id: "39424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sasha (Radio Voice)"
+      performer: "Hank Wolf"
+      person_id: "43055"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,11 +206,28 @@ people:
       role: "director"
       name: "Elliott Nugent"
       person_id: "30081"
+    - department: "direction"
+      role: "Director"
+      name: "Elliott Nugent"
+      person_id: "30081"
     - department: "design"
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+  producers:
+    - role: "Producer"
+      name: "Elliott Nugent"
+      person_id: "30081"
+    - role: "Producer"
+      name: "Jesse Duncan"
+      person_id: "pbp-jesseduncan"
+    - role: "Producer"
+      name: "Robert Montgomery"
+      person_id: "94562"
   crew: []
   orchestra: []
   replacements: []
@@ -234,6 +293,7 @@ sources:
 | --- | --- |
 | Opened | 1942-01-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-01-24 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -252,27 +312,37 @@ No pre-Broadway engagement recorded.
 | Bixby | J C Nugent |
 | Cynthia | Frances Heflin |
 | Flip | Bob Readick |
+| Flip | Robert Readick |
 | Gorman | James R Waters |
 | Helen | Gloria Mann |
 | Jean | Claire Frances |
 | Marco (Lover) | Leslie Barrett |
 | Mr. Piper | Frank Conlan |
 | Myron | Freddie Geffen |
+| Myron (Radio Voice) | Freddie Geffen |
 | Officer Callahan | Harry Antrim |
 | Peewee (Edgar McDougal) | Tommy Lewis |
 | Raymond | George Spelvin Jr. |
+| Raymond (Radio Voice) | George Spelvin |
 | Sasha | Hank Wolf |
+| Sasha (Radio Voice) | Hank Wolf |
 | The Professor | Milton Herman |
+| The Professor (Radio Voice) | Milton Herman |
 | Tony | Ralph Brooke |
 | Wack Wack (Harry McDougal) | Raymond Roe |
 | Weasel | Arnold Stang |
 | Young Lady | Joy Geffen |
+| Young Lady (Radio Voice) | Joy Geffen |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -282,17 +352,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elliott Nugent |
 | director | Elliott Nugent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Samuel Leve |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Elliott Nugent, Jesse Duncan, Robert Montgomery |
 
 ## Stage Crew
 
@@ -306,6 +380,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Don Hartman, Louis Hoffman, Walter Bernstein |
 | playwright | Louis Hoffman |
 
 ## Box Office

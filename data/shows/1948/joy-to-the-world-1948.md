@@ -198,12 +198,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Steve Walton"
+      performer: "Herbert Ratner"
+      person_id: "46696"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jules Dassin"
+      person_id: "60849"
+    - department: "direction"
+      role: "Director"
       name: "Jules Dassin"
       person_id: "60849"
     - department: "design"
@@ -218,8 +229,26 @@ people:
       role: "lighting designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Design"
+      name: "Beverly Woodner"
+      person_id: "10978"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
+      name: "William R Katzell"
+      person_id: "111355"
+    - role: "Producer"
+      name: "John Houseman"
+      person_id: "57753"
+    - role: "Producer"
       name: "William R Katzell"
       person_id: "111355"
   crew:
@@ -229,8 +258,26 @@ people:
     - role: "assistant stage manager"
       name: "Hal Resner"
       person_id: "42928"
+    - role: "Production Stage Manager"
+      name: "Ben Ross Berenberg"
+      person_id: "9284"
+    - role: "Assistant Stage Manager"
+      name: "Hal Resner"
+      person_id: "42928"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Lucille Patton"
+      person_id: "69937"
+      character: "Edith Wham"
+    - role: "Replacement Performer"
+      name: "Fred Ayers Cotton"
+      person_id: "36294"
+      character: "Mr. Wilcox"
+    - role: "Replacement Performer"
+      name: "Ted Newton"
+      person_id: "103257"
+      character: "Steve Walton"
 box_office:
   source: null
   first_week: null
@@ -292,6 +339,7 @@ sources:
 | --- | --- |
 | Opened | 1948-03-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-07-03 |
 | Performances | 124 |
 | Intermissions | 0 |
@@ -330,6 +378,7 @@ No pre-Broadway engagement recorded.
 | Sam Blumenfeld | Morris Carnovsky |
 | Sampson | Hal Gerson |
 | Steve Walton | Herb Ratner |
+| Steve Walton | Herbert Ratner |
 | Tilworthy | Harris Brown |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -337,6 +386,14 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Edith Wham | Lucille Patton | Replacement Performer |
+| Mr. Wilcox | Fred Ayers Cotton | Replacement Performer |
+| Steve Walton | Ted Newton | Replacement Performer |
 
 ## Music
 
@@ -346,12 +403,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jules Dassin |
 | director | Jules Dassin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Beverly Woodner |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Harry Horner |
 | costume designer | Beverly Woodner |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Harry Horner |
@@ -360,6 +421,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Michael Goldreyer |
+| Producer | John Houseman, William R Katzell |
+| Publicity | Samuel J Friedman, Ted Goldsmith |
+| Publicity Assistant | Harvey B Sabinson |
 | company manager | Michael Goldreyer |
 | producer | William R Katzell |
 
@@ -367,6 +432,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Hal Resner |
+| Production Stage Manager | Ben Ross Berenberg |
 | assistant stage manager | Hal Resner |
 | production stage manager | Ben Ross Berenberg |
 
@@ -378,6 +445,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Allan Scott |
 | playwright | "ii" Allan Scott |
 | theatre owner / operator | Select Operating Corporation |
 

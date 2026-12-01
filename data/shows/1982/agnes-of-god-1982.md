@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-03-19"
   opening: "1982-03-30"
   closing: "1983-09-04"
 counts:
-  previews: null
+  previews: 12
   performances: 599
   intermissions: 0
 runtime_minutes: null
@@ -65,12 +65,63 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Diahann Carroll"
+      person_id: "23234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mia Dillon"
+      person_id: "78374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lily Knight"
+      person_id: "67653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maryann Plunkett"
+      person_id: "76377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carrie Fisher"
+      person_id: "15105"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Agnes"
+      performer: "Sally Klein"
+      person_id: "97948"
+      covers: null
+      start: null
+      end: null
+    - character: "Doctor Martha Livingstone; Mother Miriam Ruth"
+      performer: "Susan Riskin"
+      person_id: "102170"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Lindsay Hogg"
+      person_id: "78903"
+    - department: "direction"
+      role: "Director"
       name: "Michael Lindsay Hogg"
       person_id: "78903"
     - department: "design"
@@ -89,15 +140,46 @@ people:
       role: "lighting designer"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Hair Design"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "producer"
       name: "Kenneth Waissman"
       person_id: "63471"
+    - role: "Producer"
+      name: "Kenneth Waissman"
+      person_id: "63471"
+    - role: "Producer"
+      name: "Lou Kramer"
+      person_id: "68900"
+    - role: "Producer"
+      name: "Paramount Theatre Productions"
+      person_id: "86723"
   crew:
     - role: "production stage manager"
       name: "Larry Forde"
       person_id: "64695"
     - role: "stage manager"
+      name: "Mark Rubinsky"
+      person_id: "74779"
+    - role: "Production Stage Manager"
+      name: "Larry Forde"
+      person_id: "64695"
+    - role: "Stage Manager"
       name: "Mark Rubinsky"
       person_id: "74779"
   orchestra: []
@@ -161,11 +243,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -202,7 +281,8 @@ Agnes of God is a 1979 play by American playwright John Pielmeier which tells th
 | Field | Value |
 | --- | --- |
 | Opened | 1982-03-30 |
-| Previewed from | — |
+| Previewed from | 1982-03-19 |
+| Previews | 12 |
 | Closed | 1983-09-04 |
 | Performances | 599 |
 | Intermissions | 0 |
@@ -223,12 +303,24 @@ No pre-Broadway engagement recorded.
 | Doctor Martha Livingstone | Elizabeth Ashley |
 | Mother Miriam Ruth | Susan Riskin |
 | Mother Miriam Ruth | Geraldine Page |
+| Unnamed role | Carrie Fisher |
+| Unnamed role | Diahann Carroll |
+| Unnamed role | Lily Knight |
+| Unnamed role | Maryann Plunkett |
+| Unnamed role | Mia Dillon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes | Sally Klein | Understudy/Swing |
+| Doctor Martha Livingstone; Mother Miriam Ruth | Susan Riskin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -238,12 +330,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Lindsay Hogg |
 | director | Michael Lindsay Hogg |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carrie F Robbins |
+| Hair Design | Lyn Quiyou |
+| Lighting Design | Roger Morgan |
+| Scenic Design | Eugene Lee |
 | costume designer | Carrie Robbins |
 | hair designer | Lyn Quiyou |
 | lighting designer | Roger Morgan |
@@ -253,6 +350,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Robb Lady |
+| General Manager | Edward H Davis, Theatre Now, Inc. |
+| General Press Representative | Hunt / Pucci Associates |
+| Producer | Kenneth Waissman, Lou Kramer, Paramount Theatre Productions |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Robb Lady |
@@ -264,6 +367,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Larry Forde |
+| Stage Manager | Mark Rubinsky |
 | production stage manager | Larry Forde |
 | stage manager | Mark Rubinsky |
 
@@ -275,6 +380,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Originally Performed at The National Playwright's Conference of | The Eugene O'Neill Memorial Theatre Center |
+| Professional Premiere | Actors Theatre of Louisville |
+| Writer | John Pielmeier |
 | playwright | John Pielmeier |
 | theatre owner / operator | Irving Berlin |
 
@@ -303,15 +411,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

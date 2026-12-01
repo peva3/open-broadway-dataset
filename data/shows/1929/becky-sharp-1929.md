@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-06-03"
-  closing: null
+  closing: "1929-06-30"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Knickerbocker Theatre"
       city: "New York"
       start: "1929-06-03"
-      end: null
+      end: "1929-06-30"
       note: null
   pre_broadway:
     flagged: false
@@ -394,6 +394,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "General Tufto"
+      performer: "Albert G Andrews"
+      person_id: "2083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fritz; Major Blenkinsop"
+      performer: "Jay Fassett"
+      person_id: "53269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Pitt Crawley"
+      performer: "Robert V Ferguson"
+      person_id: "94918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max"
+      performer: "Roland Hogue"
+      person_id: "95502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieut. Ranleigh"
+      performer: "John Davenport Seymour"
+      person_id: "57231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Briggs"
+      performer: "Mrs. Thomas A. Wise"
+      person_id: "pbp-mrsthomasawise"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -402,8 +444,15 @@ people:
       role: "director (staging)"
       name: "Dudley Digges"
       person_id: "25879"
+    - department: "direction"
+      role: "Staging"
+      name: "Dudley Digges"
+      person_id: "82681"
   producers:
     - role: "producer"
+      name: "The Players Club"
+      person_id: "103867"
+    - role: "Producer"
       name: "The Players Club"
       person_id: "103867"
   crew: []
@@ -441,7 +490,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -480,12 +528,13 @@ Becky Sharp is a play in four acts by Langdon Elwyn Mitchell. The work is based 
 | --- | --- |
 | Opened | 1929-06-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-06-30 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Knickerbocker Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -500,12 +549,15 @@ No pre-Broadway engagement recorded.
 | Becky Sharp | Mary Ellis |
 | Bowles | Doan Borup |
 | Briggs | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Briggs | Mrs. Thomas A. Wise |
 | Capt. McGregor | William Sams |
 | Duchess of Buccleugh | Ida Mulle |
 | Duchess of Richmond | Helen Freeman |
 | Fifine | Nedda Harrigan |
 | Fritz | Jay Fassett |
+| Fritz; Major Blenkinsop | Jay Fassett |
 | General Tufto | A G Andrews |
+| General Tufto | Albert G Andrews |
 | George Osborne | Donald Brian |
 | Hon. Miss Sybil Hampsheer | Pam Sweeny |
 | Hon. Miss Wilton | Alice Papo |
@@ -524,6 +576,7 @@ No pre-Broadway engagement recorded.
 | Lieut. John Campbell | Bruce Bairnsfather |
 | Lieut. Kinsale | Thomas Gomez |
 | Lieut. Ranlagh | John D Seymour |
+| Lieut. Ranleigh | John Davenport Seymour |
 | Lord Anglesey | J Walter Smith |
 | Lord Bareacres | Etienne Girardot |
 | Lord Cheshire of Cherrington | Roland Hogue |
@@ -532,6 +585,7 @@ No pre-Broadway engagement recorded.
 | Lord Tarquin | Herbert Ranson |
 | Major Loder | Henry Mortimer |
 | Marchioness of Steyne | Lillian Brennard Tonge |
+| Max | Roland Hogue |
 | Miss Crawley | Cecilia Loftus |
 | Miss Lamb | Cecily Work |
 | Miss Valida St. Gray | Adele Walker |
@@ -541,6 +595,7 @@ No pre-Broadway engagement recorded.
 | Raggles | Clifford Walker |
 | Rawdon Crawley | Basil Sydney |
 | Sir Pitt Crawley | James T Powers |
+| Sir Pitt Crawley | Robert V Ferguson |
 | Sir Roger Cameron | Jack O'Donnell |
 | The Duke Brunswick | Ernest Rowan |
 | The Marquis of Steyne | Moffat Johnston |
@@ -554,6 +609,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -562,6 +621,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Dudley Digges |
 | director (staging) | Dudley Digges |
 
 ## Design
@@ -572,6 +632,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Players Club |
 | producer | The Players Club |
 
 ## Stage Crew
@@ -586,6 +647,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From "Vanity Fair" by | William Makepeace Thackeray |
+| Writer | Langdon Mitchell |
 | playwright | Langdon Mitchell |
 
 ## Box Office
@@ -606,7 +669,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

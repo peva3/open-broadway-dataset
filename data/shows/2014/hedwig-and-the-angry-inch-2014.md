@@ -14,7 +14,7 @@ dates:
   closing: "2015-09-13"
 counts:
   previews: null
-  performances: 0
+  performances: 507
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -72,7 +72,90 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Taye Diggs"
+      person_id: "103131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Darren Criss"
+      person_id: "21321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Cameron Mitchell"
+      person_id: "57065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael C Hall"
+      person_id: "78514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrew Rannells"
+      person_id: "4780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rebecca Naomi Jones"
+      person_id: "91884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shannon Conley"
+      person_id: "pbp-shannonconley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skszp"
+      performer: "Justin Craig"
+      person_id: "61564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacek"
+      performer: "Matt Duncan"
+      person_id: "76575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Krzyzhtoff"
+      performer: "Tim Mislock"
+      person_id: "104973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schlatko"
+      performer: "Peter Yanowitz"
+      person_id: "89491"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Yitzhak"
+      performer: "Shannon Conley"
+      person_id: "pbp-shannonconley"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -88,6 +171,18 @@ people:
       role: "lyricist"
       name: "Stephen Trask"
       person_id: "101421"
+    - department: "music"
+      role: "Music Director"
+      name: "Justin Craig"
+      person_id: "61564"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Stephen Trask"
+      person_id: "101421"
+    - department: "music"
+      role: "Music Supervisor & Coordinator"
+      name: "Ethan Popp"
+      person_id: "31920"
     - department: "direction"
       role: "associate director"
       name: "Johanna McKeon"
@@ -100,6 +195,22 @@ people:
       role: "choreographer (musical staging)"
       name: "Spencer Liff"
       person_id: "100685"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Spencer Liff"
+      person_id: "100685"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Johanna McKeon"
+      person_id: "56696"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Eric Schnall"
+      person_id: "31247"
     - department: "design"
       role: "costume designer"
       name: "Arianne Phillips"
@@ -120,6 +231,70 @@ people:
       role: "sound designer"
       name: "Timothy O'Heir"
       person_id: "105088"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Julian Crouch"
+      person_id: "61062"
+    - department: "design"
+      role: "Costume Design"
+      name: "Arianne Phillips"
+      person_id: "6527"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Design"
+      name: "Timothy O'Heir"
+      person_id: "105088"
+    - department: "design"
+      role: "Projection Design"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
+    - department: "design"
+      role: "Projection Design"
+      name: "59 Studio"
+      person_id: "pbp-59studio"
+    - department: "design"
+      role: "Wigs and Make-up Design"
+      name: "Mike Potter"
+      person_id: "79632"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Valerie Marcus Ramshur"
+      person_id: "106616"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Evan Adamson"
+      person_id: "pbp-evanadamson"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amanda Seymour"
+      person_id: "pbp-amandaseymour"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "James E. Lawlor III"
+      person_id: "pbp-jameselawloriii"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Ken Goodwin"
+      person_id: "pbp-kengoodwin"
+    - department: "design"
+      role: "Assistant Hair & Make-up Designer"
+      name: "Nicole Bridgeford"
+      person_id: "pbp-nicolebridgeford"
   producers:
     - role: "executive producer"
       name: "Ltd. 101 Productions"
@@ -130,7 +305,76 @@ people:
     - role: "associate producer"
       name: "Mark Berger"
       person_id: "74581"
-  crew: []
+    - role: "Executive Producer"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Producer"
+      name: "Eric Schnall"
+      person_id: "31247"
+    - role: "Producer"
+      name: "David Binder"
+      person_id: "pbp-davidbinder"
+    - role: "Producer"
+      name: "Jayne Baron Sherman"
+      person_id: "pbp-jaynebaronsherman"
+    - role: "Producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+    - role: "Producer"
+      name: "Latitude Link"
+      person_id: "pbp-latitudelink"
+    - role: "Producer"
+      name: "Patrick Catullo"
+      person_id: "pbp-patrickcatullo"
+    - role: "Producer"
+      name: "Raise the Roof"
+      person_id: "pbp-raisetheroof"
+    - role: "Producer"
+      name: "Paula Marie Black"
+      person_id: "pbp-paulamarieblack"
+    - role: "Producer"
+      name: "Colin Callender"
+      person_id: "pbp-colincallender"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Sharon Karmazin"
+      person_id: "99530"
+    - role: "Producer"
+      name: "Martian Entertainment"
+      person_id: "pbp-martianentertainment"
+    - role: "Producer"
+      name: "Stacey Mindich"
+      person_id: "100745"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Associate Producer"
+      name: "Mark Berger"
+      person_id: "74581"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Lisa Iacucci"
+      person_id: "67999"
+    - role: "Stage Manager"
+      name: "Rachel Wolff"
+      person_id: "90886"
+    - role: "Production Stage Manager"
+      name: "Rachel Wolff"
+      person_id: "90886"
+    - role: "Stage Manager"
+      name: "Megan Schneid"
+      person_id: "77973"
+    - role: "Rehearsal Stage Manager"
+      name: "Megan Schneid"
+      person_id: "77973"
+    - role: "Rehearsal Stage Manager"
+      name: "Jeff Siebert"
+      person_id: "54224"
+    - role: "Rehearsal Stage Manager"
+      name: "Shelley Miles"
+      person_id: "pbp-shelleymiles"
   orchestra:
     - instrument: "bass"
       performer: "Matt Duncan"
@@ -149,6 +393,22 @@ people:
       person_id: "94036"
       chair: null
     - instrument: "guitar"
+      performer: "Tim Mislock"
+      person_id: "104973"
+      chair: null
+    - instrument: "Guitar, Keyboards, Vocals"
+      performer: "Justin Craig"
+      person_id: "61564"
+      chair: null
+    - instrument: "Bass, Guitar, Keyboards, Vocals"
+      performer: "Matt Duncan"
+      person_id: "76575"
+      chair: null
+    - instrument: "Drums, Vocals"
+      performer: "Peter Yanowitz"
+      person_id: "89491"
+      chair: null
+    - instrument: "Guitar, Vocals"
       performer: "Tim Mislock"
       person_id: "104973"
       chair: null
@@ -686,11 +946,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -730,8 +988,9 @@ The show's first Broadway incarnation, opening April …
 | --- | --- |
 | Opened | 2014-04-22 |
 | Previewed from | 2014-03-29 |
+| Previews | unknown |
 | Closed | 2015-09-13 |
-| Performances | unknown |
+| Performances | 507 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
@@ -746,6 +1005,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Hedwig | Neil Patrick Harris |
+| Jacek | Matt Duncan |
+| Krzyzhtoff | Tim Mislock |
+| Schlatko | Peter Yanowitz |
+| Skszp | Justin Craig |
+| Unnamed role | Taye Diggs |
+| Unnamed role | Darren Criss |
+| Unnamed role | Andrew Rannells |
+| Unnamed role | John Cameron Mitchell |
+| Unnamed role | Michael C Hall |
+| Unnamed role | Rebecca Naomi Jones |
+| Unnamed role | Shannon Conley |
 | Vocals and Drums | Peter Yanowitz |
 | Vocals and Guitar | Tim Mislock |
 | Vocals, Bass, Guitar, Keyboard | Matt Duncan |
@@ -756,12 +1026,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Yitzhak | Shannon Conley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Director | Justin Craig |
+| Music Supervisor & Coordinator | Ethan Popp |
+| Orchestrations | Stephen Trask |
 | lyricist | Stephen Trask |
 | musical director | Justin Craig |
 | musical supervisor | Ethan Popp |
@@ -770,6 +1049,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Johanna McKeon |
+| Director | Michael Mayer |
+| Marketing Director | Eric Schnall |
+| Musical Staging | Spencer Liff |
 | associate director | Johanna McKeon |
 | choreographer (musical staging) | Spencer Liff |
 | director | Michael Mayer |
@@ -778,6 +1061,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Amanda Seymour |
+| Assistant Hair & Make-up Designer | Nicole Bridgeford |
+| Assistant Lighting Designer | James E. Lawlor III |
+| Assistant Scenic Designer | Evan Adamson, Lauren Alvarez |
+| Assistant Sound Designer | Ken Goodwin |
+| Associate Costume Designer | Valerie Marcus Ramshur |
+| Associate Lighting Designer | Paul Toben |
+| Associate Scenic Designer | Frank McCullough |
+| Costume Design | Arianne Phillips |
+| Lighting Design | Kevin Adams |
+| Projection Design | 59 Studio, Benjamin Pearcy |
+| Scenic Design | Julian Crouch |
+| Sound Design | Timothy O'Heir |
+| Wigs and Make-up Design | Mike Potter |
 | costume designer | Arianne Phillips |
 | hair designer | Mike Potter |
 | lighting designer | Kevin Adams |
@@ -788,6 +1085,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Mike McLinden |
+| Associate Producer | Mark Berger |
+| Casting | James Calleri |
+| Company Manager | Ashley Berman, Barbara Crompton |
+| Executive Producer | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Amy Kass |
+| Producer | Barbara Whitman, Colin Callender, David Binder, Eric Schnall, Jayne Baron Sherman, Latitude Link, Martian Entertainment, Patrick Catullo, Paula Marie Black, Raise the Roof, Ruth Hendel, Sharon Karmazin, Stacey Mindich, The Shubert Organization |
 | associate producer | Mark Berger |
 | casting | James Calleri |
 | executive producer | Ltd. 101 Productions |
@@ -796,12 +1103,20 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Lisa Iacucci, Rachel Wolff |
+| Rehearsal Stage Manager | Jeff Siebert, Megan Schneid, Shelley Miles |
+| Stage Manager | Megan Schneid, Rachel Wolff |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass, Guitar, Keyboards, Vocals | Matt Duncan |
+| Drums, Vocals | Peter Yanowitz |
+| Guitar, Keyboards, Vocals | Justin Craig |
+| Guitar, Vocals | Tim Mislock |
 | bass | Matt Duncan |
 | drums | Peter Yanowitz |
 | guitar | Tim Mislock |
@@ -812,6 +1127,18 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Audio Consultant | Kai Harada |
+| Book | John Cameron Mitchell |
+| Dialect Coach | Stephen Gabis |
+| General Management | 101 Productions, Ltd. |
+| Lyrics | Stephen Trask |
+| Movement Associate | Charlie Williams, Paul McGill |
+| Music | Stephen Trask |
+| Originally produced in New York City by | David Binder |
+| Produced off-Broadway by | James B Freydberg, Peter Askin, Susann Brinkley |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Vocal Supervisor | Liz Caplan |
 | bookwriter | John Cameron Mitchell |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal supervisor | Liz Caplan |
@@ -866,12 +1193,9 @@ Hedwig grows more erratic and unstable as the evening progresses, …
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

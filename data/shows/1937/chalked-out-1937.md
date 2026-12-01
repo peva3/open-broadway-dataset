@@ -247,16 +247,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Patsy"
+      performer: "David Hughes"
+      person_id: "21867"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Antoinette Perry"
+      person_id: "pbp-antoinetteperry"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
   producers:
     - role: "producer"
+      name: "Brock Pemberton"
+      person_id: "13045"
+    - role: "Producer"
       name: "Brock Pemberton"
       person_id: "13045"
   crew: []
@@ -325,6 +343,7 @@ sources:
 | --- | --- |
 | Opened | 1937-03-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -359,6 +378,7 @@ No pre-Broadway engagement recorded.
 | Officer Black | Frank Lindsay |
 | Officer Carter | Tom Tully |
 | Patsy | David Hughes |
+| Patsy | David Hughes |
 | Pop | Frank Jaquet |
 | Principal Keeper (P.K.) | Leo Kennedy |
 | Sam | John Marriott |
@@ -378,24 +398,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Antoinette Perry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Brock Pemberton |
 | producer | Brock Pemberton |
 
 ## Stage Crew
@@ -410,6 +438,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jonathan Finn, Warden Lewis E. Lawes |
 | playwright | Jonathan Finn |
 
 ## Box Office

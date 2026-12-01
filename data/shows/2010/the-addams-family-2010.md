@@ -9,12 +9,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-03-08"
   opening: "2010-04-08"
   closing: "2011-12-31"
 counts:
   previews: null
-  performances: 0
+  performances: 722
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -261,7 +261,141 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Roger Rees"
+      person_id: "95455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brooke Shields"
+      person_id: "13075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adam Grupper"
+      person_id: "783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Heidi Blickenstaff"
+      person_id: "44925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brad Oscar"
+      person_id: "12580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jesse Swenson"
+      person_id: "pbp-jesseswenson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rachel Potter"
+      person_id: "90864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Addams Ancestor"
+      performer: "Erick Buckley"
+      person_id: "31326"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gomez Addams; Mal Beineke"
+      performer: "Merwin Foard"
+      person_id: "78322"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Gomez Addams; Uncle Fester"
+      performer: "Jim Borstelmann"
+      person_id: "55444"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Lucas Beineke"
+      performer: "Colin Cunliffe"
+      person_id: "19308"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Alice Beineke; Grandma"
+      performer: "Valerie Fagan"
+      person_id: "106593"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Samantha Sturm"
+      person_id: "98257"
+      covers: null
+      start: null
+      end: null
+    - character: "Morticia Addams"
+      performer: "Rachel deBenedet"
+      person_id: "90889"
+      covers: null
+      start: null
+      end: null
+    - character: "Morticia Addams; Wednesday Addams"
+      performer: "Jessica Lea Patty"
+      person_id: "55177"
+      covers: null
+      start: null
+      end: null
+    - character: "Uncle Fester"
+      performer: "Erick Buckley"
+      person_id: "31326"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice Beineke; Wednesday Addams"
+      performer: "Morgan James"
+      person_id: "81797"
+      covers: null
+      start: null
+      end: null
+    - character: "Pugsley Addams"
+      performer: "Matthew Gumley"
+      person_id: "76701"
+      covers: null
+      start: null
+      end: null
+    - character: "Lurch; Mal Beineke"
+      performer: "Fred Inkley"
+      person_id: "36464"
+      covers: null
+      start: null
+      end: null
+    - character: "Lurch"
+      performer: "Barrett Martin"
+      person_id: "8494"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucas Beineke"
+      performer: "Clark Johnsen"
+      person_id: "18717"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -289,6 +423,38 @@ people:
       role: "musical director"
       name: "Mary Mitchell Campbell"
       person_id: "76121"
+    - department: "music"
+      role: "Music Director"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Conductor"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Chris Fenwick"
+      person_id: "17703"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Marco Paguia"
+      person_id: "72206"
+    - department: "music"
+      role: "Vocal Arrangements & Incidental Music"
+      name: "Andrew Lippa"
+      person_id: "4749"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "August Eriksmoen"
+      person_id: "7666"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Danny Troob"
+      person_id: "21214"
     - department: "direction"
       role: "associate choreographer"
       name: "Dontee Kiehn"
@@ -305,6 +471,34 @@ people:
       role: "choreographer"
       name: "Sergio Trujillo"
       person_id: "99320"
+    - department: "direction"
+      role: "Director"
+      name: "Phelim McDermott"
+      person_id: "89541"
+    - department: "direction"
+      role: "Director"
+      name: "Julian Crouch"
+      person_id: "61062"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sergio Trujillo"
+      person_id: "99320"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Heidi Miami Marshall"
+      person_id: "44930"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Steve Bebout"
+      person_id: "pbp-stevebebout"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Dontee Kiehn"
+      person_id: "24509"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -365,6 +559,78 @@ people:
       role: "associate lighting designer"
       name: "Yael Lubetzky"
       person_id: "112207"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "David Kaley"
+      person_id: "21897"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Associate Special Effects Designer"
+      name: "Jeremy Chernick"
+      person_id: "54717"
+    - department: "design"
+      role: "Associate Puppetry Designer"
+      name: "Ceili Clemens"
+      person_id: "pbp-ceiliclemens"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Rob Thirtle"
+      person_id: "93630"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Assistant Make-Up Designer"
+      name: "Jorge Vargas"
+      person_id: "59289"
   producers:
     - role: "producer"
       name: "Decca Theatricals"
@@ -372,6 +638,87 @@ people:
     - role: "producer (by special arrangement with)"
       name: "Elephant Eye Theatrical"
       person_id: "29277"
+    - role: "Producer"
+      name: "Stuart Oken"
+      person_id: "101859"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Michael Leavitt"
+      person_id: "pbp-michaelleavitt"
+    - role: "Producer"
+      name: "Five Cent Productions"
+      person_id: "pbp-fivecentproductions"
+    - role: "Producer"
+      name: "Stephen and Mary Jo Schuler"
+      person_id: "pbp-stephenandmaryjoschuler"
+    - role: "Producer"
+      name: "Decca Theatricals"
+      person_id: "22753"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Stuart Ditsky"
+      person_id: "pbp-stuartditsky"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Eva Price"
+      person_id: "32660"
+    - role: "Producer"
+      name: "MEP"
+      person_id: "pbp-mep"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Mary Lu Roffe"
+      person_id: "pbp-maryluroffe"
+    - role: "Producer"
+      name: "Pittsburgh CLO"
+      person_id: "pbp-pittsburghclo"
+    - role: "Producer"
+      name: "Jay and Cindy Gutterman"
+      person_id: "pbp-jayandcindygutterman"
+    - role: "Producer"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "Producer"
+      name: "Vivek J. Tiwary"
+      person_id: "pbp-vivekjtiwary"
+    - role: "Producer"
+      name: "Gary Kaplan"
+      person_id: "37722"
+    - role: "Producer"
+      name: "Weinstein Live Entertainment"
+      person_id: "pbp-weinsteinliveentertainment"
+    - role: "Producer"
+      name: "Adam Zotovich"
+      person_id: "841"
+    - role: "Producer"
+      name: "Tribe Theatricals"
+      person_id: "pbp-tribetheatricals"
+    - role: "Producer, Tribe Theatricals"
+      name: "Carl Moellenberg"
+      person_id: "pbp-carlmoellenberg"
+    - role: "Producer, Tribe Theatricals"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer, Tribe Theatricals"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Producer, Tribe Theatricals"
+      name: "Larry Hirschhorn"
+      person_id: "pbp-larryhirschhorn"
   crew:
     - role: "assistant stage manager"
       name: "Allison A Lee"
@@ -382,6 +729,24 @@ people:
     - role: "stage manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Stage Manager"
+      name: "Scott Taylor Rollison"
+      person_id: "99072"
+    - role: "Assistant Stage Manager"
+      name: "Allison A Lee"
+      person_id: "3856"
+    - role: "Production Stage Manager"
+      name: "Scott Taylor Rollison"
+      person_id: "99072"
+    - role: "Stage Manager"
+      name: "Allison A Lee"
+      person_id: "3856"
+    - role: "Assistant Stage Manager"
+      name: "Zac Chandler"
+      person_id: "pbp-zacchandler"
   orchestra:
     - instrument: "cello"
       performer: "Allison Seidner"
@@ -431,7 +796,155 @@ people:
       performer: "Zohar Schondorf"
       person_id: "112623"
       chair: null
-  replacements: []
+    - instrument: "Keyboard 1"
+      performer: "Chris Fenwick"
+      person_id: "17703"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Victoria Paterson"
+      person_id: "107309"
+      chair: null
+    - instrument: "Bass"
+      performer: "David Kuhn"
+      person_id: "21939"
+      chair: null
+    - instrument: "Cello"
+      performer: "Allison Seidner"
+      person_id: "3882"
+      chair: null
+    - instrument: "Drums"
+      performer: "Damien Bassman"
+      person_id: "20582"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Zohar Schondorf"
+      person_id: "112623"
+      chair: null
+    - instrument: "Guitars"
+      performer: "James Hershman"
+      person_id: "pbp-jameshershman"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Will Van+Dyke"
+      person_id: "110057"
+      chair: null
+    - instrument: "Lead Trumpet"
+      performer: "Tony Kadleck"
+      person_id: "105910"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Billy Miller"
+      person_id: "11581"
+      chair: null
+    - instrument: "Trombones/Tuba"
+      performer: "Randall Andos"
+      person_id: "pbp-randallandos"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bud Burridge"
+      person_id: "13367"
+      chair: null
+    - instrument: "Viola"
+      performer: "Hiroko Taguchi"
+      person_id: "47090"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sean Carney"
+      person_id: "99117"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Marco Paguia"
+      person_id: "72206"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Dave Pepin"
+      person_id: "pbp-davepepin"
+      chair: null
+    - instrument: "Lead Trumpet"
+      performer: "John Chudoba"
+      person_id: "57121"
+      chair: null
+    - instrument: "Trombones/Tuba"
+      performer: "Robert Stuttmann"
+      person_id: "pbp-robertstuttmann"
+      chair: null
+    - instrument: "Additional Drum & Percussion Arrangements"
+      performer: "Damien Bassman"
+      person_id: "20582"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Reed Kelly"
+      person_id: "91950"
+      character: "Addams Ancestor"
+    - role: "Replacement Performer"
+      name: "Allison Thomas Lee"
+      person_id: "pbp-allisonthomaslee"
+      character: "Addams Ancestor"
+    - role: "Replacement Performer"
+      name: "Becca Ayers"
+      person_id: "8961"
+      character: "Addams Ancestor; Alice Beineke; Grandma; Morticia Addams"
+    - role: "Replacement Performer"
+      name: "Curtis Holbrook"
+      person_id: "20133"
+      character: "Addams Ancestor; Lucas Beineke"
+    - role: "Replacement Performer"
+      name: "Mo Brady"
+      person_id: "81445"
+      character: "Addams Ancestor; Lucas Beineke"
+    - role: "Replacement Performer"
+      name: "Tommy Berklund"
+      person_id: "pbp-tommyberklund"
+      character: "Addams Ancestor; Lurch"
+    - role: "Replacement Performer"
+      name: "Stephanie Gibson"
+      person_id: "101137"
+      character: "Addams Ancestor; Morticia Addams"
+    - role: "Replacement Performer"
+      name: "Matthew Gumley"
+      person_id: "76701"
+      character: "Addams Ancestor; Pugsley Addams"
+    - role: "Replacement Performer"
+      name: "Logan Rowland"
+      person_id: "pbp-loganrowland"
+      character: "Addams Ancestor; Pugsley Addams"
+    - role: "Replacement Performer"
+      name: "Tess Soltau"
+      person_id: "103601"
+      character: "Addams Ancestor; Swing; Wednesday Addams"
+    - role: "Replacement Performer"
+      name: "Jessica Lea Patty"
+      person_id: "55177"
+      character: "Addams Ancestor; Wednesday Addams"
+    - role: "Replacement Performer"
+      name: "Lisa Karlin"
+      person_id: "68005"
+      character: "Addams Ancestor; Wednesday Addams"
+    - role: "Replacement Performer"
+      name: "Cortney Wolfson"
+      person_id: "pbp-cortneywolfson"
+      character: "Addams Ancestor; Wednesday Addams"
+    - role: "Replacement Performer"
+      name: "Charlie Sutton"
+      person_id: "17243"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Dontee Kiehn"
+      person_id: "24509"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Liz Ramos"
+      person_id: "68141"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Michael Buchanan"
+      person_id: "78501"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Mike Cannon"
+      person_id: "79575"
+      character: "Swing; Lucas Beineke"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-03-14"
@@ -965,11 +1478,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1008,9 +1519,10 @@ The Addams Family won several awards during its Broadway run including a Drama D
 | Field | Value |
 | --- | --- |
 | Opened | 2010-04-08 |
-| Previewed from | — |
+| Previewed from | 2010-03-08 |
+| Previews | unknown |
 | Closed | 2011-12-31 |
-| Performances | unknown |
+| Performances | 722 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Lunt-Fontanne Theatre, New York |
@@ -1027,6 +1539,7 @@ No pre-Broadway engagement recorded.
 | Addams Ancestor | Charlie Sutton |
 | Addams Ancestor | Clark Johnsen |
 | Addams Ancestor | Alena Watters |
+| Addams Ancestor | Erick Buckley |
 | Addams Ancestor | Erick Bukley |
 | Addams Ancestor | Fred Inkley |
 | Addams Ancestor | Jessica Lea Patty |
@@ -1056,18 +1569,68 @@ No pre-Broadway engagement recorded.
 | Pugsley Addams | Adam Riegler |
 | Uncle Fester | Erick Buckley |
 | Uncle Fester | Kevin Chamberlin |
+| Unnamed role | Brad Oscar |
+| Unnamed role | Brooke Shields |
+| Unnamed role | Heidi Blickenstaff |
+| Unnamed role | Adam Grupper |
+| Unnamed role | Rachel Potter |
+| Unnamed role | Roger Rees |
+| Unnamed role | Jesse Swenson |
 | Wednesday Addams | Krysta Rodriguez |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice Beineke; Wednesday Addams | Morgan James | Understudy/Swing |
+| Gomez Addams; Mal Beineke | Merwin Foard | Understudy/Swing |
+| Lucas Beineke | Clark Johnsen | Understudy/Swing |
+| Lurch | Barrett Martin | Understudy/Swing |
+| Lurch; Mal Beineke | Fred Inkley | Understudy/Swing |
+| Morticia Addams | Rachel deBenedet | Understudy/Swing |
+| Morticia Addams; Wednesday Addams | Jessica Lea Patty | Understudy/Swing |
+| Pugsley Addams | Matthew Gumley | Understudy/Swing |
+| Swing | Samantha Sturm | Understudy/Swing |
+| Swing; Alice Beineke; Grandma | Valerie Fagan | Understudy/Swing |
+| Swing; Gomez Addams; Uncle Fester | Jim Borstelmann | Understudy/Swing |
+| Swing; Lucas Beineke | Colin Cunliffe | Understudy/Swing |
+| Uncle Fester | Erick Buckley | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Addams Ancestor | Reed Kelly | Replacement Performer |
+| Addams Ancestor | Allison Thomas Lee | Replacement Performer |
+| Addams Ancestor; Alice Beineke; Grandma; Morticia Addams | Becca Ayers | Replacement Performer |
+| Addams Ancestor; Lucas Beineke | Curtis Holbrook | Replacement Performer |
+| Addams Ancestor; Lucas Beineke | Mo Brady | Replacement Performer |
+| Addams Ancestor; Lurch | Tommy Berklund | Replacement Performer |
+| Addams Ancestor; Morticia Addams | Stephanie Gibson | Replacement Performer |
+| Addams Ancestor; Pugsley Addams | Matthew Gumley | Replacement Performer |
+| Addams Ancestor; Pugsley Addams | Logan Rowland | Replacement Performer |
+| Addams Ancestor; Swing; Wednesday Addams | Tess Soltau | Replacement Performer |
+| Addams Ancestor; Wednesday Addams | Jessica Lea Patty | Replacement Performer |
+| Addams Ancestor; Wednesday Addams | Lisa Karlin | Replacement Performer |
+| Addams Ancestor; Wednesday Addams | Cortney Wolfson | Replacement Performer |
+| Swing | Charlie Sutton | Replacement Performer |
+| Swing | Dontee Kiehn | Replacement Performer |
+| Swing | Liz Ramos | Replacement Performer |
+| Swing | Michael Buchanan | Replacement Performer |
+| Swing; Lucas Beineke | Mike Cannon | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | August Eriksmoen, Danny Troob |
+| Associate Conductor | Chris Fenwick, Marco Paguia |
+| Conductor | Mary Mitchell Campbell |
+| Music Director | Mary Mitchell Campbell |
+| Orchestrations | Larry Hochman |
+| Vocal Arrangements & Incidental Music | Andrew Lippa |
 | associate conductor | Chris Fenwick |
 | composer | Andrew Lippa |
 | composer (incidental music) | Andrew Lippa |
@@ -1079,6 +1642,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Dontee Kiehn |
+| Associate Director | Heidi Miami Marshall, Steve Bebout |
+| Choreographer | Sergio Trujillo |
+| Director | Julian Crouch, Phelim McDermott |
+| Fight Director | Rick Sordelet |
 | associate choreographer | Dontee Kiehn |
 | associate director | Heidi Miami Marshall |
 | choreographer | Sergio Trujillo |
@@ -1088,6 +1656,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Sarah Laux |
+| Assistant Lighting Designer | Joel Shier |
+| Assistant Make-Up Designer | Jorge Vargas |
+| Assistant Scenic Designer | Christine Peters, Jeffrey Hinchee, Lauren Alvarez, Rob Thirtle |
+| Associate Costume Designer | David Kaley, MaryAnn D Smith |
+| Associate Lighting Designer | Yael Lubetzky |
+| Associate Puppetry Designer | Ceili Clemens |
+| Associate Scenic Designer | Frank McCullough |
+| Associate Sound Designer | Jason Crystal |
+| Associate Special Effects Designer | Jeremy Chernick |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Natasha Katz |
+| Make-Up Design | Angelina Avallone |
+| Sound Design | ACME Sound Partners |
 | assistant costume designer | Sarah Laux |
 | assistant lighting designer | Joel Shier |
 | assistant make-up designer | Jorge Vargas |
@@ -1108,6 +1690,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Aaron Quintana, Ashley Berman, Christopher A. Recker, Christopher D'Angelo |
+| Casting | Telsey + Company |
+| Company Manager | Sean Free, Tracy Geltman |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | The Publicity Office |
+| Interactive Marketing | Situation Interactive |
+| Marketing | Type A Marketing |
+| Press Representative | Jeremy Shaffer, Marc Thibodeau, Matthew Fasano, Michael S Borowski |
+| Producer | Adam Zotovich, Decca Theatricals, Eva Price, Five Cent Productions, Gary Kaplan, JAM Theatricals, James L Nederlander, Jay and Cindy Gutterman, MEP, Mary Lu Roffe, Michael Leavitt, Morton Swinsky, Pittsburgh CLO, Roy Furman, Scott M. Delman, Stephanie P McClelland, Stephen and Mary Jo Schuler, Stuart Ditsky, Stuart Oken, Terry Allen Kramer, Tribe Theatricals, Vivek J. Tiwary, Weinstein Live Entertainment |
+| Producer, Tribe Theatricals | Carl Moellenberg, Jamie deRoy, Larry Hirschhorn, Wendy Federman |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Chris D'Angelo |
 | casting | Telsey + Company |
@@ -1123,6 +1716,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Allison A Lee, Zac Chandler |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Scott Taylor Rollison |
+| Stage Manager | Allison A Lee, Scott Taylor Rollison |
 | assistant stage manager | Allison A Lee |
 | production manager | Aurora Productions |
 | stage manager | Scott Taylor Rollison |
@@ -1131,6 +1728,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Drum & Percussion Arrangements | Damien Bassman |
+| Bass | David Kuhn |
+| Cello | Allison Seidner |
+| Concertmaster | Victoria Paterson |
+| Drums | Damien Bassman |
+| French Horn | Zohar Schondorf |
+| Guitars | James Hershman |
+| Keyboard 1 | Chris Fenwick, Marco Paguia |
+| Keyboard 2 | Dave Pepin, Will Van+Dyke |
+| Lead Trumpet | John Chudoba, Tony Kadleck |
+| Percussion | Billy Miller |
+| Trombones/Tuba | Randall Andos, Robert Stuttmann |
+| Trumpet | Bud Burridge |
+| Viola | Hiroko Taguchi |
+| Violin | Sean Carney |
 | bass | Dave Kuhn |
 | cello | Allison Seidner |
 | drums/percussion (additional percussion arrangements) | Damien Bassman |
@@ -1148,6 +1760,27 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Colin Cunliffe, Mike Cannon, Samantha Sturm |
+| Based on Characters Created by | Charles Addams |
+| Book | Marshall Brickman, Rick Elice |
+| Creative Consultant | Jerry Zaks |
+| Dance Arrangements | August Eriksmoen |
+| Dance Captain | Colin Cunliffe, Liz Ramos, Reed Kelly |
+| Electronic Music Programmer | Jim Abbott |
+| Lyrics | Andrew Lippa |
+| Music | Andrew Lippa |
+| Music Coordinator | Michael Keller |
+| Music Copying | Kaye Houston Music |
+| Photographer | Jeremy Daniel, Joan Marcus |
+| Produced by Special Arrangement with | Elephant Eye Theatrical |
+| Production Design | Julian Crouch, Phelim McDermott |
+| Production Supervisor | Beverley Randolph |
+| Puppet Performance Captain | Colin Cunliffe, Mike Cannon |
+| Puppetry | Basil Twist |
+| Reed 1 | Erica Von+Kleist |
+| Reed 2 | Charles Pillow |
+| Reed 3 | Frank Santagata, Mark Thrasher |
+| Special Effects Design | Gregory Meeh |
 | bookwriter | Rick Elice |
 | concert master | Victoria Paterson |
 | creative consultant | Jerry Zaks |
@@ -1207,12 +1840,9 @@ The now reunited families then deduce that Pugsley stole the potion so that Wedn
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

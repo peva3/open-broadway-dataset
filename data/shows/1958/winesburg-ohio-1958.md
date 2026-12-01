@@ -164,6 +164,10 @@ people:
       role: "director"
       name: "Joseph Anthony"
       person_id: "59389"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Anthony"
+      person_id: "59389"
     - department: "design"
       role: "costume designer"
       name: "Dorothy Jeakins"
@@ -176,10 +180,31 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dorothy Jeakins"
+      person_id: "25169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Yvette Schumer"
       person_id: "112386"
+    - role: "Producer"
+      name: "Yvette Schumer"
+      person_id: "112386"
+    - role: "Producer"
+      name: "S. L. Adler"
+      person_id: "pbp-sladler"
+    - role: "Producer"
+      name: "The Saba Company"
+      person_id: "pbp-thesabacompany"
   crew:
     - role: "production stage manager"
       name: "Bill Ross"
@@ -187,6 +212,15 @@ people:
     - role: "stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
+    - role: "Production Stage Manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Stage Manager"
+      name: "Leonard Patrick"
+      person_id: "66432"
+    - role: "Stage Manager"
+      name: "Martin Fried"
+      person_id: "75252"
   orchestra: []
   replacements: []
 box_office:
@@ -250,6 +284,7 @@ sources:
 | --- | --- |
 | Opened | 1958-02-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-02-15 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -290,6 +325,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -298,12 +337,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Anthony |
 | director | Joseph Anthony |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Dorothy Jeakins |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Smith |
 | costume designer | Dorothy Jeakins |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -312,6 +355,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Al Goldin |
+| Press Representative | Martin Shwartz, Richard Maney |
+| Producer | S. L. Adler, The Saba Company, Yvette Schumer |
 | press representative | Martin Shwartz |
 | producer | Yvette Schumer |
 
@@ -319,6 +365,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bill Ross |
+| Stage Manager | Leonard Patrick, Martin Fried |
 | production stage manager | Bill Ross |
 | stage manager | Leonard Patrick |
 
@@ -330,6 +378,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Book | Sherwood Anderson |
+| Writer | Christopher Sergel |
 | playwright | Christopher Sergel |
 
 ## Box Office

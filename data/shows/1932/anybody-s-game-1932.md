@@ -129,12 +129,23 @@ people:
       role: "director (staging)"
       name: "Theodore J Hammerstein"
       person_id: "104151"
+    - department: "direction"
+      role: "Staging"
+      name: "Theodore Hammerstein"
+      person_id: "104142"
     - department: "design"
       role: "scenic designer"
       name: "Philip Gelb"
       person_id: "89721"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Philip Gelb"
+      person_id: "89721"
   producers:
     - role: "producer"
+      name: "Elizabeth Miele"
+      person_id: "29678"
+    - role: "Producer"
       name: "Elizabeth Miele"
       person_id: "29678"
   crew: []
@@ -203,6 +214,7 @@ sources:
 | --- | --- |
 | Opened | 1932-12-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -238,6 +250,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -246,18 +262,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Theodore Hammerstein |
 | director (staging) | Theodore J Hammerstein |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Philip Gelb |
 | scenic designer | Philip Gelb |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Elizabeth Miele |
 | producer | Elizabeth Miele |
 
 ## Stage Crew
@@ -272,6 +291,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Paul Barton |
 | playwright | Paul Barton |
 
 ## Box Office

@@ -135,6 +135,7 @@ The Telephone (1988 film), a comedy-drama film starring Whoopi Goldberg
 | --- | --- |
 | Opened | 1947-05-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-11-01 |
 | Performances | 212 |
 | Intermissions | 1 |
@@ -158,6 +159,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

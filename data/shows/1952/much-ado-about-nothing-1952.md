@@ -205,6 +205,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Page"
+      performer: "David Hedison"
+      person_id: "pbp-davidhedison"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friar Francis"
+      performer: "Joseph Macauley"
+      person_id: "59802"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,12 +227,32 @@ people:
       role: "composer (incidental music)"
       name: "Raffaello De Banfield"
       person_id: "90955"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Raffaello De Banfield"
+      person_id: "90955"
     - department: "direction"
       role: "director (staging)"
       name: "Antony Eustrel"
       person_id: "6388"
+    - department: "direction"
+      role: "Staging"
+      name: "Antony Eustrel"
+      person_id: "6388"
     - department: "design"
       role: "costume designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Design"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -228,8 +262,14 @@ people:
     - role: "producer"
       name: "Luther Greene"
       person_id: "70249"
+    - role: "Producer"
+      name: "Luther Greene"
+      person_id: "70249"
   crew:
     - role: "production stage manager"
+      name: "Gerald Phillips"
+      person_id: "39928"
+    - role: "Production Stage Manager"
       name: "Gerald Phillips"
       person_id: "39928"
   orchestra: []
@@ -305,6 +345,7 @@ Through "noting" (sounding like "nothing" and meaning gossip, rumour, overhearin
 | --- | --- |
 | Opened | 1952-05-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-05-03 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -332,6 +373,7 @@ No pre-Broadway engagement recorded.
 | Don Pedro | Ernest Graves |
 | First Watch | John Giroux |
 | Friar Francis | Joseph Macaulay |
+| Friar Francis | Joseph Macauley |
 | Hero | Deirdre Owens |
 | Lady | Diane Howard |
 | Lady | Patricia McCarthy |
@@ -340,6 +382,7 @@ No pre-Broadway engagement recorded.
 | Messenger | Preston Hanson |
 | Page | Al Hedison |
 | Page | David Massey |
+| Page | David Hedison |
 | Second Watch | Carl Harms |
 | Sexton | Nat Burns |
 | Signior Benedick of Padua | Antony Eustrel |
@@ -352,28 +395,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Raffaello De Banfield |
 | composer (incidental music) | Raffaello De Banfield |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Antony Eustrel |
 | director (staging) | Antony Eustrel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stewart Chaney |
+| Lighting Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | costume designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Luther Greene |
 | producer | Luther Greene |
 | producer (in association with) | Jerry Tishman |
 
@@ -381,6 +434,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Gerald Phillips |
 | production stage manager | Gerald Phillips |
 
 ## Orchestra
@@ -391,6 +445,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | Jerry Tishman |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

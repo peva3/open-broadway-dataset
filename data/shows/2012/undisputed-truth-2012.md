@@ -37,6 +37,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Mike Tyson"
+      person_id: "79651"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -45,11 +52,65 @@ people:
       role: "director"
       name: "Spike Lee"
       person_id: "100700"
+    - department: "direction"
+      role: "Director"
+      name: "Spike Lee"
+      person_id: "100700"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Timothy R Mackabee"
+      person_id: "105092"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Raymond Schilke"
+      person_id: "pbp-raymondschilke"
+    - department: "design"
+      role: "Projection Design"
+      name: "Erik Pearson"
+      person_id: "pbp-erikpearson"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Benson Knight"
+      person_id: "pbp-bensonknight"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Kristyn R Smith"
+      person_id: "64193"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Jackson Gallagher"
+      person_id: "pbp-jacksongallagher"
   producers:
     - role: "producer"
       name: "James L Nederlander"
       person_id: "51770"
-  crew: []
+    - role: "Executive Producer"
+      name: "Kiki Tyson"
+      person_id: "pbp-kikityson"
+    - role: "Producer"
+      name: "Spike Lee"
+      person_id: "100700"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Executive/Original Producer"
+      name: "Adam Steck"
+      person_id: "831"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Gwendolyn M Gilliam"
+      person_id: "42443"
   orchestra: []
   replacements: []
 box_office:
@@ -85,9 +146,9 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -113,6 +174,7 @@ sources:
 | --- | --- |
 | Opened | 2012-07-31 |
 | Previewed from | 2012-07-31 |
+| Previews | unknown |
 | Closed | 2012-08-12 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -129,12 +191,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Himself | Mike Tyson |
+| Performer | Mike Tyson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -144,21 +211,39 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Spike Lee |
 | director | Spike Lee |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Projection Designer | Jackson Gallagher |
+| Assistant Set Designer | Benson Knight |
+| Assistant Sound Designer | Kristyn R Smith |
+| Associate Lighting Designer | Aaron Spivey |
+| Lighting Design | Natasha Katz |
+| Projection Design | Erik Pearson |
+| Scenic Design | Timothy R Mackabee |
+| Sound Design | Raymond Schilke |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Executive Producer | Kiki Tyson |
+| Executive/Original Producer | Adam Steck |
+| General Manager | Jeffrey Chrzczon, Niko Companies, Ltd. |
+| Press Representative | Emily Fox, Ken Sunshine, Sunshine Sachs &amp; Associates |
+| Producer | James L Nederlander, Spike Lee, Terry Allen Kramer |
 | producer | James L Nederlander |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Gwendolyn M Gilliam |
 
 ## Orchestra
 
@@ -168,6 +253,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Author | Kiki Tyson, Randy Johnson |
+| Dramaturg & Voice Coach | De'Adre Aziza |
+| Technical Supervisor | Fred Gallo Jr., Guy Kwan |
 | creator | Adam Steck |
 
 ## Box Office
@@ -188,9 +276,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

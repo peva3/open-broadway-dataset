@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-01-26"
   opening: "1981-03-05"
   closing: "1981-03-07"
 counts:
@@ -247,7 +247,158 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "\"Filth\" Group; Stage Door Johnnie"
+      performer: "Cleve Asbury"
+      person_id: "19007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter #1; Stage Door Johnnie; Tourist"
+      performer: "Bill Bateman"
+      person_id: "11036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Birdette; Chorus Girl; Girl Friend"
+      performer: "Vanessa Bell Calloway"
+      person_id: "pbp-vanessabellcalloway"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Filth\" Group; Gary"
+      performer: "Jeb Brown"
+      person_id: "54116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl Friend"
+      performer: "Julie Cohen"
+      person_id: "pbp-juliecohen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter; Reporter #3; Rev. Sun; Stage Door Johnnie; Street Cleaner"
+      performer: "Frank DeSal"
+      person_id: "35375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Birdette; Chorus Girl; Sunnie"
+      performer: "Betsy Friday"
+      person_id: "10387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian Brave; Reporter #3"
+      performer: "Larry Hyman"
+      person_id: "64726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Effie; Tourist's Wife"
+      performer: "Zoya Leporska"
+      person_id: "112640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "House Manager; Stage Door Johnnie"
+      performer: "Peter Oliver Norman"
+      person_id: "89365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Hogan; Marshall"
+      performer: "Howard Parker"
+      person_id: "47503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Birdette; Chorus Girl; Shopping Bag Lady"
+      performer: "Rebecca Renfroe"
+      person_id: "91888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Filth\" Group; Albert, Jr."
+      performer: "Evan Seplow"
+      person_id: "32725"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Albert"
+      performer: "Howard Parker"
+      person_id: "47503"
+      covers: null
+      start: null
+      end: null
+    - character: "Rose"
+      performer: "Michon Peacock"
+      person_id: "79466"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Porter Hudson"
+      person_id: "90349"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Donna Ritchie"
+      person_id: "24476"
+      covers: null
+      start: null
+      end: null
+    - character: "Gary"
+      performer: "Cleve Asbury"
+      person_id: "19007"
+      covers: null
+      start: null
+      end: null
+    - character: "Conrad"
+      performer: "Bill Bateman"
+      person_id: "11036"
+      covers: null
+      start: null
+      end: null
+    - character: "Albert, Jr."
+      performer: "Michael Blevins"
+      person_id: "78474"
+      covers: null
+      start: null
+      end: null
+    - character: "Rose II"
+      performer: "Betsy Friday"
+      person_id: "10387"
+      covers: null
+      start: null
+      end: null
+    - character: "Mae Peterson"
+      performer: "Zoya Leporska"
+      person_id: "112640"
+      covers: null
+      start: null
+      end: null
+    - character: "Mtobe"
+      performer: "Peter Oliver Norman"
+      person_id: "89365"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -283,12 +434,28 @@ people:
       role: "musical director (assistance)"
       name: "Steven Bednasz"
       person_id: "101620"
+    - department: "music"
+      role: "Musical Director"
+      name: "Mark Hummel"
+      person_id: "74669"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Linda Twine"
+      person_id: "67833"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Mark Hummel"
+      person_id: "74669"
     - department: "direction"
       role: "choreographer"
       name: "Christine Schwalenberg"
       person_id: "17973"
     - department: "direction"
       role: "director"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Director"
       name: "Joe Layton"
       person_id: "56380"
     - department: "design"
@@ -311,6 +478,26 @@ people:
       role: "hair designer"
       name: "Werner Sherer"
       person_id: "109731"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Werner Sherer"
+      person_id: "109731"
   producers:
     - role: "associate producer"
       name: "Jim Milford"
@@ -318,6 +505,18 @@ people:
     - role: "producer"
       name: "Lee Guber"
       person_id: "65622"
+    - role: "Producer"
+      name: "Lee Guber"
+      person_id: "65622"
+    - role: "Producer"
+      name: "Shelly Gross"
+      person_id: "99733"
+    - role: "Producer"
+      name: "L Slade Brown"
+      person_id: "64400"
+    - role: "Associate Producer"
+      name: "Jim Milford"
+      person_id: "55518"
   crew:
     - role: "production stage manager"
       name: "Nicholas Russiyan"
@@ -328,6 +527,15 @@ people:
     - role: "stage manager"
       name: "Tony Manzi"
       person_id: "105924"
+    - role: "Production Stage Manager"
+      name: "Nicholas Russiyan"
+      person_id: "84610"
+    - role: "Stage Manager"
+      name: "Tony Manzi"
+      person_id: "105924"
+    - role: "Assistant Stage Manager"
+      name: "Robert O'Rourke"
+      person_id: "94616"
   orchestra: []
   replacements: []
 box_office:
@@ -374,11 +582,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -415,7 +621,8 @@ Taking place twenty years after Bye Bye Birdie, it focuses on a scheme for rock 
 | Field | Value |
 | --- | --- |
 | Opened | 1981-03-05 |
-| Previewed from | — |
+| Previewed from | 1981-01-26 |
+| Previews | unknown |
 | Closed | 1981-03-07 |
 | Performances | 4 |
 | Intermissions | 1 |
@@ -435,16 +642,27 @@ No pre-Broadway engagement recorded.
 | "Filth" Group | Jeb Brown |
 | "Filth" Group | Leon Evans |
 | "Filth" Group | Mark Frawley |
+| "Filth" Group; Albert, Jr. | Evan Seplow |
+| "Filth" Group; Gary | Jeb Brown |
+| "Filth" Group; Stage Door Johnnie | Cleve Asbury |
 | Albert | Donald O'Connor |
+| Birdette; Chorus Girl; Girl Friend | Vanessa Bell Calloway |
+| Birdette; Chorus Girl; Shopping Bag Lady | Rebecca Renfroe |
+| Birdette; Chorus Girl; Sunnie | Betsy Friday |
 | Cameraman | Michael Blevins |
 | Chorus Girl | Vanessa Bell |
 | Chorus Girl | Rebecca Renfroe |
 | Effie | Zoya Leporska |
+| Effie; Tourist's Wife | Zoya Leporska |
 | Girl Friend | Christine Langner |
 | Girl Friend | Julie Cohen Theobald |
 | Girl Friend | Barbara Dare Thomas |
+| Girl Friend | Julie Cohen |
 | Guard | Howard Parker |
+| Guard; Hogan; Marshall | Howard Parker |
+| House Manager; Stage Door Johnnie | Peter Oliver Norman |
 | Indian Brave | Larry Hyman |
+| Indian Brave; Reporter #3 | Larry Hyman |
 | Indian Squaw | Janet Wong |
 | Jenny | Robin Morse |
 | Mae Peterson | Maria Karnilova |
@@ -453,6 +671,8 @@ No pre-Broadway engagement recorded.
 | Performer | Donna Ritchie |
 | Performer | Porter Hudson |
 | Porter | Frank DeSal |
+| Porter; Reporter #3; Rev. Sun; Stage Door Johnnie; Street Cleaner | Frank DeSal |
+| Reporter #1; Stage Door Johnnie; Tourist | Bill Bateman |
 | Reporter #2 | Donna Monroe |
 | Rose | Chita Rivera |
 | Rose | Michon Peacock |
@@ -467,12 +687,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albert | Howard Parker | Understudy/Swing |
+| Albert, Jr. | Michael Blevins | Understudy/Swing |
+| Conrad | Bill Bateman | Understudy/Swing |
+| Gary | Cleve Asbury | Understudy/Swing |
+| Mae Peterson | Zoya Leporska | Understudy/Swing |
+| Mtobe | Peter Oliver Norman | Understudy/Swing |
+| Rose | Michon Peacock | Understudy/Swing |
+| Rose II | Betsy Friday | Understudy/Swing |
+| Swing | Donna Ritchie | Understudy/Swing |
+| Swing | Porter Hudson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Linda Twine |
+| Musical Director | Mark Hummel |
+| Vocal Arrangements | Mark Hummel |
 | assistant conductor | Linda Twine |
 | composer | Charles Strouse |
 | dance music arranger | Daniel Troob |
@@ -486,6 +724,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joe Layton |
 | choreographer | Christine Schwalenberg |
 | director | Joe Layton |
 
@@ -493,6 +732,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Fred Voelpel |
+| Hair Design | Werner Sherer |
+| Lighting Design | David Hays |
+| Scenic Design | David Mitchell |
+| Sound Design | Otts Munderloh |
 | costume designer | Fred Voelpel |
 | hair designer | Werner Sherer |
 | lighting designer | David Hays |
@@ -503,6 +747,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate Producer | Jim Milford |
+| Casting | Mary Jo Slater |
+| Company Manager | Stephen H Arnold |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Solters / Roskin / Friedman, Inc. |
+| Producer | L Slade Brown, Lee Guber, Shelly Gross |
 | advertising | Ash  LeDonne |
 | associate producer | Jim Milford |
 | casting | Mary Jo Slater |
@@ -515,6 +766,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert O'Rourke |
+| Production Stage Manager | Nicholas Russiyan |
+| Stage Manager | Tony Manzi |
 | assistant stage manager | Robert O'Rourke |
 | production stage manager | Nicholas Russiyan |
 | stage manager | Tony Manzi |
@@ -527,6 +781,20 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Still Photography | Jeffrey E. Rothstein, Joey Epstein |
+| Book | Michael Stewart |
+| Conception | Joe Layton |
+| Dance Arrangements | Danny Troob |
+| Dance Captain | Zoya Leporska |
+| Lyrics | Lee Adams |
+| Men's Boots, Western Wear and Jogging Wear by | Wrangler |
+| Music | Charles Strouse |
+| Music Arrangements | Charles Strouse, Coleridge Taylor Perkinson, Danny Troob, Gary Anderson, Gerald Alters, Jim Tyler, Philip J Lang, Ralph Burns, Scott Kuney, Stanley Applebaum |
+| Music Contractor | Seymour Red Press |
+| Musical Consultant | Barbara Strouse |
+| Still Photographs | Barbara J Rossi |
+| Video Consultant | Lee M. Erdman |
+| Video Sequences Created | Frank O'Dowd, Wakefield Poole |
 | assistant to mr. mitchell | John Kasarda |
 | bookwriter | Michael Stewart |
 | dance captain | Zoya Leporska |
@@ -567,14 +835,13 @@ Albert manages to convince Conrad to try a comeback. They book him to appear at 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

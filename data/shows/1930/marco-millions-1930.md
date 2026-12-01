@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-03-03"
-  closing: null
+  closing: "1930-03-08"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Liberty Theatre"
       city: "New York"
       start: "1930-03-03"
-      end: null
+      end: "1930-03-08"
       note: null
   pre_broadway:
     flagged: false
@@ -184,6 +184,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Donata's Father"
+      performer: "John Davis"
+      person_id: "57237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Knight Crusader; Chamberlain"
+      performer: "Philip Foster"
+      person_id: "89716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghazan, Kaan of Persia; Magian Traveller"
+      performer: "Sanford Meisner"
+      person_id: "98576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Buddhist Priest; Christian Traveller"
+      performer: "Vincent Sherman"
+      person_id: "107470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Mahometan Captain of Ghazan's Army; Boatswain"
+      performer: "Albert Dekker"
+      person_id: "2062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Confucian Priest; A Corporal; One Ali Brother"
+      performer: "Harry Wise"
+      person_id: "44525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddhist Traveller; Older Ali Brother"
+      performer: "Martin Wolfson"
+      person_id: "75392"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,10 +241,17 @@ people:
       role: "director (staging)"
       name: "Rouben Mamoulian"
       person_id: "96432"
+    - department: "direction"
+      role: "Staging"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -231,7 +287,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -270,12 +325,13 @@ Marco Millions is a play by Eugene O'Neill about Marco Polo.
 | --- | --- |
 | Opened | 1930-03-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-03-08 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Liberty Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -286,18 +342,25 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Buddhist Priest | Vincent Sherman |
+| A Buddhist Priest; Christian Traveller | Vincent Sherman |
+| A Confucian Priest; A Corporal; One Ali Brother | Harry Wise |
 | A Corporal | Harry Wise |
 | A Dervish | John Henry |
 | A Dominican Monk | Walter Coy |
 | A Knight Crusader | Philip Foster |
+| A Knight Crusader; Chamberlain | Philip Foster |
 | A Mahometan Captain of Ghazan's Army | Albert Van Dekker |
+| A Mahometan Captain of Ghazan's Army; Boatswain | Albert Dekker |
 | A Moslem Priest | Thomas Mackay |
 | A Papal Courier | Sydney Little Mansfield |
 | A Taoist Priest | Francis Ward |
+| Buddhist Traveller; Older Ali Brother | Martin Wolfson |
 | Chu-Yin | Henry Travers |
 | Donata | Helen Tilden |
 | Donata's Father | John C Davis |
+| Donata's Father | John Davis |
 | Ghazan, Kaan of Persia | Sanford Meisner |
+| Ghazan, Kaan of Persia; Magian Traveller | Sanford Meisner |
 | Kublai Khan | Sydney Greenstreet |
 | Marco Polo | Earle Larimore |
 | Marco's Father | Frederick Roland |
@@ -314,6 +377,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -322,6 +389,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Rouben Mamoulian |
 | director (staging) | Rouben Mamoulian |
 
 ## Design
@@ -332,6 +400,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -346,6 +415,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 
 ## Box Office
@@ -366,7 +436,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

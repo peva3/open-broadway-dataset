@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-04-18"
   opening: "2006-05-04"
   closing: "2006-08-13"
 counts:
-  previews: null
+  previews: 19
   performances: 117
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2006-05-04"
       end: "2006-08-13"
@@ -72,12 +72,48 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Frank Hardy"
+      performer: "Ralph Fiennes"
+      person_id: "91060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace Hardy"
+      performer: "Cherry Jones"
+      person_id: "17485"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Frank Hardy"
+      performer: "Patrick Boll"
+      person_id: "87149"
+      covers: null
+      start: null
+      end: null
+    - character: "Teddy"
+      performer: "Jarlath Conroy"
+      person_id: "53078"
+      covers: null
+      start: null
+      end: null
+    - character: "Grace Hardy"
+      performer: "Robin Moseley"
+      person_id: "95163"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jonathan Kent"
+      person_id: "59155"
+    - department: "direction"
+      role: "Director"
       name: "Jonathan Kent"
       person_id: "59155"
     - department: "design"
@@ -100,6 +136,30 @@ people:
       role: "video designer"
       name: "Sven Ortel"
       person_id: "102425"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jonathan Fensom"
+      person_id: "59128"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jonathan Fensom"
+      person_id: "59128"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Video Projection Design"
+      name: "Sven Ortel"
+      person_id: "102425"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Kristina Kloss"
+      person_id: "64173"
   producers:
     - role: "producer"
       name: "Dublin Gate Theatre"
@@ -107,11 +167,41 @@ people:
     - role: "associate producer"
       name: "Lauren Doll"
       person_id: "65066"
+    - role: "Producer"
+      name: "Michael Colgan"
+      person_id: "pbp-michaelcolgan"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Spring Sirkin"
+      person_id: "100712"
+    - role: "Associate Producer"
+      name: "Lauren Doll"
+      person_id: "65066"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
     - role: "stage manager"
+      name: "Sid King"
+      person_id: "100029"
+    - role: "Production Stage Manager"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
+    - role: "Stage Manager"
       name: "Sid King"
       person_id: "100029"
   orchestra: []
@@ -289,11 +379,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -320,7 +407,7 @@ sources:
 
 # Faith Healer
 
-*Revival play · opened 04 May 2006 at the Booth Theatre (Broadway), New York*
+*Revival play · opened 04 May 2006 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -332,12 +419,13 @@ The play was voted as one of the 100 most significant plays of the 20th century 
 | Field | Value |
 | --- | --- |
 | Opened | 2006-05-04 |
-| Previewed from | — |
+| Previewed from | 2006-04-18 |
+| Previews | 19 |
 | Closed | 2006-08-13 |
 | Performances | 117 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -350,8 +438,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Frank | Patrick Boll |
 | Frank | Ralph Fiennes |
+| Frank Hardy | Ralph Fiennes |
 | Grace | Cherry Jones |
 | Grace | Robin Moseley |
+| Grace Hardy | Cherry Jones |
 | Teddy | Ian McDiarmid |
 | Teddy | Jarlath Conroy |
 
@@ -359,7 +449,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Frank Hardy | Patrick Boll | Understudy/Swing |
+| Grace Hardy | Robin Moseley | Understudy/Swing |
+| Teddy | Jarlath Conroy | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -369,12 +467,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jonathan Kent |
 | director | Jonathan Kent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Kristina Kloss |
+| Costume Design | Jonathan Fensom |
+| Lighting Design | Mark Henderson |
+| Scenic Design | Jonathan Fensom |
+| Sound Design | Christopher Cronin |
+| Video Projection Design | Sven Ortel |
 | associate lighting designer | Kristina Kloss |
 | lighting designer | Mark Henderson |
 | scenic designer | Jonathan Fensom |
@@ -385,6 +490,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Lauren Doll |
+| Company Manager | Shawn M Fertitta |
+| General Press Representative | Barlow Hartman |
+| Press Representative | Dennis Crowley, John Barlow, Michael Hartman, Ryan Ratelle |
+| Producer | Michael Colgan, Robert G Bartner, Roger Berlind, Scott Rudin, Sonia Friedman Productions, Spring Sirkin, The Shubert Organization |
+| U.S. Casting | Jim Carnahan |
 | advertising | Inc. Spotco |
 | associate producer | Lauren Doll |
 | casting (us) | Jim Carnahan |
@@ -397,6 +509,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jane Grey-Jones |
+| Stage Manager | Sid King |
 | production manager | Aurora Productions |
 | stage manager | Sid King |
 
@@ -408,6 +522,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach for Ms. Jones | Stephen Gabis |
+| General Management | James Triner, Stuart Thompson Productions |
+| Original Production | The Dublin Gate Theatre |
+| Playwright | Brian Friel |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Ralph Fiennes and Ian McDiarmid appeared with the permission of | Actors' Equity Association |
 | dialect coach (for ms. jones) | Stephen Gabis |
 | general management associate | Caroline Prugh |
 | playwright | Brian Friel |
@@ -455,13 +576,9 @@ The monologues tell the story of Hardy, including an incident in a Welsh village
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

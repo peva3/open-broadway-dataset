@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1957-03-01"
+      end: "1957-06-15"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1957-03-01"
-        end: "1957-06-15"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -415,12 +415,382 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Hostess; Kabuki Lil; Lucille; Singer; The Lady; The Original Cast; The Rajah's Favorite"
+      performer: "Beatrice Lillie"
+      person_id: "8829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harriet; Juvenile Delinquent; Mr. Wedgecliffe; Singer; The Original Cast"
+      performer: "Billy DeWolfe"
+      person_id: "11499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Tenè Street Sheik"
+      performer: "Vicki Barrett"
+      person_id: "107086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ziegfeldian"
+      performer: "Billie Bensing"
+      person_id: "11341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Tenè Street Sheik"
+      performer: "James Brooks"
+      person_id: "51257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ziegfeld Girl"
+      performer: "Roberta Brown"
+      person_id: "95042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ruth Chamberlain"
+      person_id: "97092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ziegfeld Girl"
+      performer: "Denise Collette"
+      person_id: "22953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty; Dancer"
+      performer: "Mary Jane Doerr"
+      person_id: "75902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Tenè Street Sheik"
+      performer: "Wisa D'Orso"
+      person_id: "112056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ziegfeld Girl"
+      performer: "Ann Drake"
+      person_id: "5248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passenger; Ziegfeldian"
+      performer: "Robert Feyti"
+      person_id: "94094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Girl; Secretary; Ziegfeld Girl"
+      performer: "Charlotte Foley"
+      person_id: "17305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ziegfeldian"
+      performer: "Tony Franco"
+      person_id: "105888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ziegfeld Girl"
+      performer: "Pat Gaston"
+      person_id: "86796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passenger; Ziegfeldian"
+      performer: "Bette Graham"
+      person_id: "10416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Tenè Street Sheik; Ziegfeldian"
+      performer: "Chuck Green"
+      person_id: "18216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Page Girl; Tenè Street Sheik"
+      performer: "Nancy Hachenberg"
+      person_id: "83490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marcia Hewitt"
+      person_id: "72156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Bruce Laffey"
+      person_id: "13201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Tenè Street Sheik"
+      performer: "Hugh Lambert"
+      person_id: "47694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Singer; The Boy"
+      performer: "Harold Lang"
+      person_id: "43345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nautch Dancer; Singer"
+      performer: "Carol Lawrence"
+      person_id: "14759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jack Leigh"
+      person_id: "50413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agent; Passenger"
+      performer: "Bob Leslie"
+      person_id: "12069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passenger"
+      performer: "Larry Leslie"
+      person_id: "64744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Micki Marlo"
+      person_id: "79505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Tenè Street Sheik"
+      performer: "Julie Marlowe"
+      person_id: "61216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lola La Moundsville; Singer"
+      performer: "Jane Morgan"
+      person_id: "52694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maitre D'; Passenger; The Original Cast; The Rajah"
+      performer: "John Philip"
+      person_id: "58337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Singer; Tenè Street Sheik; Ziegfeldian"
+      performer: "Ed Powell"
+      person_id: "26615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Tenè Street Sheik"
+      performer: "Lou Richards"
+      person_id: "68928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Girl; Ziegfeldian"
+      performer: "Susan Shaute"
+      person_id: "102188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Tenè Street Sheik; Ziegfeldian"
+      performer: "Jim Stevenson"
+      person_id: "55568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Tenè Street Sheik"
+      performer: "Rod Strong"
+      person_id: "95271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Merritt Thompson"
+      person_id: "78300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Tenè Street Sheik; Ziegfeldian"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Shirley Vincent"
+      person_id: "99965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ziegfeldian"
+      performer: "Paula Wayne"
+      person_id: "88195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Singer; The Girl"
+      performer: "Helen Wood"
+      person_id: "45709"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Nautch Dancer; Page Girl; Singer"
+      performer: "Vicki Barrett"
+      person_id: "107086"
+      covers: null
+      start: null
+      end: null
+    - character: "Dancer; Singer; The Boy"
+      performer: "Ronald Cecill"
+      person_id: "95733"
+      covers: null
+      start: null
+      end: null
+    - character: "Dancer; Singer; The Girl"
+      performer: "Mary Jane Doerr"
+      person_id: "75902"
+      covers: null
+      start: null
+      end: null
+    - character: "Second Girl; Ziegfeldian"
+      performer: "Nancy Hachenberg"
+      person_id: "83490"
+      covers: null
+      start: null
+      end: null
+    - character: "Lola La Moundsville; Singer"
+      performer: "Frances Koll"
+      person_id: "34705"
+      covers: null
+      start: null
+      end: null
+    - character: "Passenger; Ziegfeldian"
+      performer: "Bruce Laffey"
+      person_id: "13201"
+      covers: null
+      start: null
+      end: null
+    - character: "Agent; The Rajah"
+      performer: "Ed Powell"
+      person_id: "26615"
+      covers: null
+      start: null
+      end: null
+    - character: "First Girl; Secretary; Ziegfeld Girl"
+      performer: "Susan Shaute"
+      person_id: "102188"
+      covers: null
+      start: null
+      end: null
+    - character: "Maitre D'"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      covers: null
+      start: null
+      end: null
+    - character: "Singer"
+      performer: "Paula Wayne"
+      person_id: "88195"
+      covers: null
+      start: null
+      end: null
+    - character: "Harriet; Juvenile Delinquent; Mr. Wedgecliffe; Singer; The Original Cast"
+      performer: "Gene Wesson"
+      person_id: "38051"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "vocal music arranger"
+      name: "Earl Rogers"
+      person_id: "26430"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Bill Stegmeyer"
+      person_id: "11291"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Joe Glover"
+      person_id: "56331"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Bob Noelneter"
+      person_id: "pbp-bobnoelneter"
+    - department: "music"
+      role: "Vocal Arrangements"
       name: "Earl Rogers"
       person_id: "26430"
     - department: "direction"
@@ -439,11 +809,41 @@ people:
       role: "assistant to the director"
       name: "Milton Stern"
       person_id: "80149"
+    - department: "direction"
+      role: "Director"
+      name: "John Kennedy"
+      person_id: "57874"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Frank Wagner"
+      person_id: "36065"
+    - department: "direction"
+      role: "Asst. to the Choreographer"
+      name: "Merritt Thompson"
+      person_id: "78300"
     - department: "design"
       role: "scenic designer"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+  producers:
+    - role: "Producer"
+      name: "Mark Kroll"
+      person_id: "pbp-markkroll"
+    - role: "Producer"
+      name: "Charles Conaway"
+      person_id: "16107"
   crew:
     - role: "stage manager"
       name: "Bruce Laffey"
@@ -451,8 +851,45 @@ people:
     - role: "assistant stage manager"
       name: "William Hellinger"
       person_id: "110837"
+    - role: "Production Stage Manager"
+      name: "Milton Stern"
+      person_id: "80149"
+    - role: "Stage Manager"
+      name: "Bruce Laffey"
+      person_id: "13201"
+    - role: "Assistant Stage Manager"
+      name: "William Hellinger"
+      person_id: "110837"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert Feyti"
+      person_id: "94094"
+      character: "Agent; Passenger; The Original Cast"
+    - role: "Replacement Performer"
+      name: "Mel Davidson"
+      person_id: "78005"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Merritt Thompson"
+      person_id: "78300"
+      character: "Escort"
+    - role: "Replacement Performer"
+      name: "Alan Conroy"
+      person_id: "pbp-alanconroy"
+      character: "Harriet; Juvenile Delinquent; Mr. Wedgecliffe; Singer; The Original Cast"
+    - role: "Replacement Performer"
+      name: "Bette Graham"
+      person_id: "10416"
+      character: "Lola La Moundsville"
+    - role: "Replacement Performer"
+      name: "Mickey Miller"
+      person_id: "79494"
+      character: "Ziegfeld Girl"
+    - role: "Replacement Performer"
+      name: "Anne Lorraine"
+      person_id: "pbp-annelorraine"
+      character: "Ziegfeldian; Singer"
 box_office:
   source: null
   first_week: null
@@ -497,20 +934,15 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -526,7 +958,7 @@ sources:
 
 # Ziegfeld Follies of 1957
 
-*Original revue · opened 01 March 1957 at the Winter Garden Theatre, London*
+*Original revue · opened 01 March 1957 at the Winter Garden Theatre, New York*
 
 ## Run
 
@@ -534,26 +966,26 @@ sources:
 | --- | --- |
 | Opened | 1957-03-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-06-15 |
 | Performances | 123 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1957-03-01 | 1957-06-15 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Agent | Bob Leslie |
+| Agent; Passenger | Bob Leslie |
+| Announcer; Singer; Tenè Street Sheik; Ziegfeldian | Ed Powell |
+| Betty; Dancer | Mary Jane Doerr |
 | Dancer | Sylvia Shay |
 | Dancer | Ted Monson |
 | Dancer | Wisa D'Orso |
@@ -562,13 +994,37 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | Allan Conroy |
 | Dancer | Allan Craine |
 | Dancer | Gini Turner |
+| Dancer | Jack Leigh |
 | Dancer | Julie Marlowe |
+| Dancer | Marcia Hewitt |
 | Dancer | Mary Jane Doerr |
+| Dancer | Merritt Thompson |
 | Dancer | Nancy Hachenberg |
 | Dancer | Rod Strong |
+| Dancer | Ruth Chamberlain |
+| Dancer | Shirley Vincent |
+| Dancer; Page Girl; Tenè Street Sheik | Nancy Hachenberg |
+| Dancer; Singer; The Boy | Harold Lang |
+| Dancer; Singer; The Girl | Helen Wood |
+| Dancer; Tenè Street Sheik | Vicki Barrett |
+| Dancer; Tenè Street Sheik | Wisa D'Orso |
+| Dancer; Tenè Street Sheik | Hugh Lambert |
+| Dancer; Tenè Street Sheik | James Brooks |
+| Dancer; Tenè Street Sheik | Julie Marlowe |
+| Dancer; Tenè Street Sheik | Lou Richards |
+| Dancer; Tenè Street Sheik | Rod Strong |
+| First Girl; Secretary; Ziegfeld Girl | Charlotte Foley |
 | Harriet | Gene Wesson |
+| Harriet; Juvenile Delinquent; Mr. Wedgecliffe; Singer; The Original Cast | Billy DeWolfe |
+| Hostess; Kabuki Lil; Lucille; Singer; The Lady; The Original Cast; The Rajah's Favorite | Beatrice Lillie |
+| Lola La Moundsville; Singer | Jane Morgan |
+| Maitre D'; Passenger; The Original Cast; The Rajah | John Philip |
 | Nautch Dancer | Carol Lawrence |
+| Nautch Dancer; Singer | Carol Lawrence |
 | Passenger | Bette Graham |
+| Passenger | Larry Leslie |
+| Passenger; Ziegfeldian | Bette Graham |
+| Passenger; Ziegfeldian | Robert Feyti |
 | Performer | Tony Franco |
 | Performer | Vicki Barrett |
 | Performer | Billie Bensing |
@@ -593,38 +1049,81 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Ron Cecill |
 | Performer | Ruth Chamberlain |
 | Performer | Shirley Vincent |
+| Second Girl; Ziegfeldian | Susan Shaute |
 | Singer | Billy DeWolfe |
 | Singer | Jane Morgan |
 | Singer | Jim Stevenson |
+| Singer | Micki Marlo |
+| Singer; Tenè Street Sheik; Ziegfeldian | Chuck Green |
+| Singer; Tenè Street Sheik; Ziegfeldian | Gene Varrone |
+| Singer; Tenè Street Sheik; Ziegfeldian | Jim Stevenson |
 | The Girl | Helen Wood |
 | The Lady | Beatrice Lillie |
 | The Rajah | John Philip |
 | Unnamed role | Ed Powell |
 | Unnamed role | Hugh Lambert |
+| Waiter | Bruce Laffey |
 | Ziegfeld Girl | Charlotte Foley |
+| Ziegfeld Girl | Denise Collette |
 | Ziegfeld Girl | Gloria Kristy |
+| Ziegfeld Girl | Ann Drake |
 | Ziegfeld Girl | Barbara Hall |
 | Ziegfeld Girl | Nancy Westbrook |
+| Ziegfeld Girl | Pat Gaston |
+| Ziegfeld Girl | Roberta Brown |
 | Ziegfeldian | Susan Shaute |
+| Ziegfeldian | Tony Franco |
+| Ziegfeldian | Billie Bensing |
 | Ziegfeldian | Faith Hilton |
 | Ziegfeldian | Frances Koll |
+| Ziegfeldian | Paula Wayne |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agent; The Rajah | Ed Powell | Understudy/Swing |
+| Dancer; Singer; The Boy | Ronald Cecill | Understudy/Swing |
+| Dancer; Singer; The Girl | Mary Jane Doerr | Understudy/Swing |
+| First Girl; Secretary; Ziegfeld Girl | Susan Shaute | Understudy/Swing |
+| Harriet; Juvenile Delinquent; Mr. Wedgecliffe; Singer; The Original Cast | Gene Wesson | Understudy/Swing |
+| Lola La Moundsville; Singer | Frances Koll | Understudy/Swing |
+| Maitre D' | Gene Varrone | Understudy/Swing |
+| Nautch Dancer; Page Girl; Singer | Vicki Barrett | Understudy/Swing |
+| Passenger; Ziegfeldian | Bruce Laffey | Understudy/Swing |
+| Second Girl; Ziegfeldian | Nancy Hachenberg | Understudy/Swing |
+| Singer | Paula Wayne | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agent; Passenger; The Original Cast | Robert Feyti | Replacement Performer |
+| Dancer | Mel Davidson | Replacement Performer |
+| Escort | Merritt Thompson | Replacement Performer |
+| Harriet; Juvenile Delinquent; Mr. Wedgecliffe; Singer; The Original Cast | Alan Conroy | Replacement Performer |
+| Lola La Moundsville | Bette Graham | Replacement Performer |
+| Ziegfeld Girl | Mickey Miller | Replacement Performer |
+| Ziegfeldian; Singer | Anne Lorraine | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Bill Stegmeyer, Bob Noelneter, Joe Glover, Robert Russell Bennett |
+| Musical Director | Max Meth |
+| Vocal Arrangements | Earl Rogers |
 | vocal music arranger | Earl Rogers |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Asst. to the Choreographer | Merritt Thompson |
+| Director | John Kennedy |
+| Musical Staging | Frank Wagner |
 | assistant to the choreographer | Merritt Thompson |
 | assistant to the director | Milton Stern |
 | choreographer (musical staging) | Frank Wagner |
@@ -634,12 +1133,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Raoul Pène+Du+Bois |
 | scenic designer | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Morry Efron |
+| Press Assistant | Bob Feinberg |
+| Press Representative | Anne Sloper, Karl N Bernstein |
+| Producer | Charles Conaway, Mark Kroll |
 | company manager | Morry Efron |
 | press assistant | Bob Feinberg |
 | press representative | Anne Sloper |
@@ -648,6 +1154,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Hellinger |
+| Production Stage Manager | Milton Stern |
+| Stage Manager | Bruce Laffey |
 | assistant stage manager | William Hellinger |
 | stage manager | Bruce Laffey |
 
@@ -659,6 +1168,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional numbers | Beatrice Lillie |
+| Assistant to Mr. Du Bois (costumes) | Waldo Angelo |
+| Assistant to Mr. Du Bois (scenery) | Robert Randolph |
+| Dance Arrangements | Rene Weigert |
+| Featured Songs | Dee Libbey, Sid Wayne |
+| Featured Songs with Lyrics | Dee Libbey |
+| Lyrics | Carolyn Leigh, Colin Romoff, David Rogers, Dean Fuller, Herman Hupfeld, Howard Dietz, Jack Lawrence, Larry Spier, Marshall Barer, Philip Springer, Richard Myers, Sammy Fain, Tony Velone, Uhpio Minucci |
+| Music | Carolyn Leigh, Colin Romoff, David Rogers, Dean Fuller, Herman Hupfeld, Howard Dietz, Jack Lawrence, Larry Spier, Marshall Barer, Philip Springer, Richard Myers, Sammy Fain, Tony Velone, Uhpio Minucci |
+| Orchestra Personnel Manager | Henri Berchmann |
+| Sketch Editor | Arnold M. Auerbach |
+| Sketches | Alan Jeffreys, Arnie Rosen, Coleman Jacoby, David Rogers, Maxwell Grant |
 | additional material | Beatrice Lillie |
 | assistant to mr. du bois (costumes) | Waldo Angelo |
 | assistant to mr. du bois (scenery) | Robert Randolph |
@@ -693,16 +1213,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

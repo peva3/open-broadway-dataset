@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-05-28"
-  closing: null
+  closing: "1935-06-29"
 counts:
   previews: null
   performances: 39
@@ -22,7 +22,7 @@ venues:
     - name: "Park Theatre"
       city: "New York"
       start: "1935-05-28"
-      end: null
+      end: "1935-06-29"
       note: null
   pre_broadway:
     flagged: false
@@ -191,6 +191,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Glenn Campbell"
+      performer: "Nicholas Ray"
+      person_id: "84605"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,14 +206,29 @@ people:
       role: "director (staging)"
       name: "Alfred Saxe"
       person_id: "3053"
+    - department: "direction"
+      role: "Staging"
+      name: "Alfred Saxe"
+      person_id: "3053"
+    - department: "direction"
+      role: "Staging"
+      name: "Elia Kazan"
+      person_id: "29305"
     - department: "design"
       role: "scenic designer"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Scenic Design"
       name: "Mordecai Gorelik"
       person_id: "81777"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre of Action"
+      person_id: "pbp-thetheatreofaction"
   crew: []
   orchestra: []
   replacements: []
@@ -243,7 +265,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -273,12 +294,13 @@ sources:
 | --- | --- |
 | Opened | 1935-05-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-06-29 |
 | Performances | 39 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Park Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -298,6 +320,7 @@ No pre-Broadway engagement recorded.
 | Florence Stedman | Joan Madison |
 | Frank Clark | David Kerman |
 | Giuseppe Calderone | Perry Bruskin |
+| Glenn Campbell | Nicholas Ray |
 | Glenn Campbell | Nik Ray |
 | Hymie Kucher | Ben Ross |
 | Jeff Patten | Edward Mann |
@@ -318,6 +341,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -326,18 +353,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alfred Saxe, Elia Kazan |
 | director (staging) | Alfred Saxe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Mordecai Gorelik |
 | scenic designer | Mordecai Gorelik |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre of Action |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -352,6 +382,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles Friedman, George Scudder, Peter Martin |
 | playwright | George Scudder |
 
 ## Box Office
@@ -372,7 +403,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

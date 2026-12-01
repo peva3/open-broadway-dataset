@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1969-11-10"
       end: "1969-11-22"
@@ -345,6 +345,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Duke of Orleans; Scroop"
+      performer: "Martin Broomfield"
+      person_id: "75224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pistol"
+      performer: "Phil Bruns"
+      person_id: "pbp-philbruns"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dauphin"
+      performer: "Daniel Davis"
+      person_id: "20897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nym; Sir Thomas Erpingham"
+      performer: "Herb Foster"
+      person_id: "46490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Translator"
+      performer: "Madge Grant"
+      person_id: "pbp-madgegrant"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grey; M. Le Fer"
+      performer: "Mervyn Haines Jr."
+      person_id: "78318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarence; Ensemble"
+      performer: "Bolen High"
+      person_id: "12367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Burgundy; Governor of Harfleur"
+      performer: "Robert Jackson"
+      person_id: "94297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archbishop of Canterbury; Fluellen"
+      performer: "Joseph Maher"
+      person_id: "59807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bates; Translator; Chorus"
+      performer: "Michael Parish"
+      person_id: "79045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop of Ely; Charles VI"
+      performer: "Wyman Pendleton"
+      person_id: "112153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bourbon; Cambridge"
+      performer: "Robert Scogin"
+      person_id: "94789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Davy"
+      performer: "Kristoffer Tabori"
+      person_id: "64189"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -353,6 +444,18 @@ people:
       role: "director"
       name: "Michael Kahn"
       person_id: "78828"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Kahn"
+      person_id: "78828"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Michael Kahn"
+      person_id: "78828"
+    - department: "direction"
+      role: "Executive Director"
+      name: "Jean Dalrymple"
+      person_id: "53503"
     - department: "design"
       role: "costume designer"
       name: "Jeanne Button"
@@ -365,6 +468,18 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jeanne Button"
+      person_id: "53941"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -375,7 +490,28 @@ people:
     - role: "executive producer"
       name: "Joseph Verner Reed"
       person_id: "60079"
-  crew: []
+    - role: "Executive Producer"
+      name: "Joseph Verner Reed"
+      person_id: "60079"
+    - role: "Executive Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Managing Producer"
+      name: "Berenice Weiler"
+      person_id: "9529"
+    - role: "Original Producer"
+      name: "The American Shakespeare Theatre"
+      person_id: "pbp-theamericanshakespearetheatre"
+  crew:
+    - role: "Production Stage Manager"
+      name: "R Derek Swire"
+      person_id: "90648"
+    - role: "Stage Manager"
+      name: "Gina Shield"
+      person_id: "pbp-ginashield"
   orchestra: []
   replacements: []
 box_office:
@@ -414,7 +550,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -432,7 +567,7 @@ sources:
 
 # King Henry V
 
-*Revival play · opened 10 November 1969 at the ANTA Washington Square Theatre, New York*
+*Revival play · opened 10 November 1969 at the ANTA Theatre, New York*
 
 ## Run
 
@@ -440,11 +575,12 @@ sources:
 | --- | --- |
 | Opened | 1969-11-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1969-11-22 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -456,21 +592,30 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alice | Patricia Elliott |
+| Archbishop of Canterbury; Fluellen | Joseph Maher |
 | Bardolph | Roger Serbagi |
 | Bates | Michael Parish |
+| Bates; Translator; Chorus | Michael Parish |
+| Bishop of Ely; Charles VI | Wyman Pendleton |
+| Bourbon; Cambridge | Robert Scogin |
+| Boy; Davy | Kristoffer Tabori |
 | Cambridge | Robert Scogin |
 | Charles VI | Wyman Pendleton |
 | Chorus | Fredric Glenn |
 | Chorus | Riggs O'Hara |
 | Chorus | Robert Foxworth |
 | Clarence | Bolen High |
+| Clarence; Ensemble | Bolen High |
 | Constable of France | Jack Ryland |
+| Dauphin | Daniel Davis |
 | Dauphin | Danny Davis |
 | Davy | Kristoffer Tabori |
 | Duke of Bedford | Ellis Richardson |
+| Duke of Burgundy; Governor of Harfleur | Robert Jackson |
 | Duke of Exeter | G Wood |
 | Duke of Gloucester | John LaGioia |
 | Duke of Orleans | Martin Broomfield |
+| Duke of Orleans; Scroop | Martin Broomfield |
 | Earl of Westmoreland | Carl Strano |
 | Ensemble | Tim Riley |
 | Ensemble | Celeste Grant |
@@ -489,6 +634,7 @@ No pre-Broadway engagement recorded.
 | Fluellen | Joseph Maher |
 | Governor of Harfleur | Robert Jackson |
 | Gower | Barry Corbin |
+| Grey; M. Le Fer | Mervyn Haines Jr. |
 | Isabel | June Prud'Homme |
 | Katherine | Roberta Maxwell |
 | King Henry V | Len Cariou |
@@ -496,7 +642,10 @@ No pre-Broadway engagement recorded.
 | Mistress Quickly | Mary Doyle |
 | Montjoy | Tom Klunis |
 | Nym | Herbert Foster |
+| Nym; Sir Thomas Erpingham | Herb Foster |
 | Pistol | Philip Bruns |
+| Pistol | Phil Bruns |
+| Translator | Madge Grant |
 | Voice of Falstaff | Tony Van Bridge |
 | Williams | Tony Thomas |
 | York | Anthony Passantino |
@@ -507,6 +656,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -515,12 +668,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Michael Kahn |
+| Director | Michael Kahn |
+| Executive Director | Jean Dalrymple |
 | director | Michael Kahn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jeanne Button |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Karl Eigsti |
 | costume designer | Jeanne Button |
 | lighting designer | Thomas Skelton |
 | scenic designer | Karl Eigsti |
@@ -529,13 +688,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Executive Producer | Alfred De Liagre, Jr., Joseph Verner Reed |
+| Managing Producer | Berenice Weiler |
+| Original Producer | The American Shakespeare Theatre |
+| Producer | The American National Theatre and Academy |
 | executive producer | Joseph Verner Reed |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | R Derek Swire |
+| Stage Manager | Gina Shield |
 
 ## Orchestra
 
@@ -545,6 +711,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreo-movement | Moni Yakim |
+| Sound Environment | Alvin Lucier |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office
@@ -568,7 +737,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

@@ -13,7 +13,7 @@ dates:
   opening: "1968-02-14"
   closing: "1970-10-03"
 counts:
-  previews: null
+  previews: 2
   performances: 1097
   intermissions: 0
 runtime_minutes: null
@@ -93,12 +93,145 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jesse Kiplinger (Visitor From Hollywood); Roy Hubley (Visitor From Forest Hills); Sam Nash (Visitor From Mamaroneck)"
+      performer: "George C Scott"
+      person_id: "38473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dan Dailey"
+      person_id: "20625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "EG Marshall"
+      person_id: "26277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Don Porter"
+      person_id: "24073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lawrence Weber"
+      person_id: "65399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nicol Williamson"
+      person_id: "84746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karen Nash (Visitor From Mamaroneck); Muriel Tate (Visitor From Hollywood); Norma Hubley (Visitor From Forest Hills)"
+      performer: "Maureen Stapleton"
+      person_id: "77092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barbara Baxley"
+      person_id: "8128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peggy Cass"
+      person_id: "88506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellhop (Visitor From Mamaroneck); Borden Eisler (Visitor From Forest Hills)"
+      performer: "Bob Balaban"
+      person_id: "11922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gary Barton"
+      person_id: "37672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Gerlach"
+      person_id: "pbp-robertgerlach"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean McCormack (Visitor From Mamaroneck); Mimsey Hubley (Visitor From Forest Hills)"
+      performer: "Claudette Nevins"
+      person_id: "18820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lynda Myles"
+      person_id: "70380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter (Visitor From Hollywood); Waiter (Visitor From Mamaroneck)"
+      performer: "Jose Ocasio"
+      person_id: "59315"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jean McCormack (Visitor From Mamaroneck); Mimsey Hubley (Visitor From Forest Hills)"
+      performer: "Judith Barcroft"
+      person_id: "60669"
+      covers: null
+      start: null
+      end: null
+    - character: "Jesse Kiplinger (Visitor From Hollywood); Roy Hubley (Visitor From Forest Hills); Sam Nash (Visitor From Mamaroneck)"
+      performer: "Alfred Sandor"
+      person_id: "3050"
+      covers: null
+      start: null
+      end: null
+    - character: "Bellhop (Visitor From Mamaroneck); Borden Eisler (Visitor From Forest Hills); Waiter (Visitor From Hollywood); Waiter (Visitor From Mamaroneck)"
+      performer: "Wisner Washam"
+      person_id: "112058"
+      covers: null
+      start: null
+      end: null
+    - character: "Karen Nash (Visitor From Mamaroneck); Muriel Tate (Visitor From Hollywood); Norma Hubley (Visitor From Forest Hills)"
+      performer: "Elizabeth Wilson"
+      person_id: "29809"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "direction"
+      role: "Director"
       name: "Mike Nichols"
       person_id: "79625"
     - department: "design"
@@ -117,6 +250,26 @@ people:
       role: "costume designer"
       name: "Patricia Zipprodt"
       person_id: "87134"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Miss Stapleton's Make-Up design"
+      name: "Joe Cranzano"
+      person_id: "56281"
   producers:
     - role: "producer (original producer)"
       name: "Inc. Nancy Enterprises"
@@ -124,12 +277,49 @@ people:
     - role: "producer"
       name: "Subber"
       person_id: "97825"
+    - role: "Producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
+    - role: "Original Producer"
+      name: "Nancy Enterprises, Inc."
+      person_id: "pbp-nancyenterprisesinc"
   crew:
     - role: "production stage manager"
       name: "Wisner Washam"
       person_id: "112058"
+    - role: "Production Stage Manager"
+      name: "Harvey Medlinsky"
+      person_id: "44587"
+    - role: "Stage Manager"
+      name: "Wisner Washam"
+      person_id: "112058"
+    - role: "Production Stage Manager"
+      name: "Wisner Washam"
+      person_id: "112058"
+    - role: "Stage Manager"
+      name: "Gary Barton"
+      person_id: "37672"
+    - role: "Stage Manager"
+      name: "Ronn Cummins"
+      person_id: "95840"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ronn Cummins"
+      person_id: "95840"
+      character: "Bellhop (Visitor From Mamaroneck); Borden Eisler (Visitor From Forest Hills)"
+    - role: "Replacement Performer"
+      name: "Gary Barton"
+      person_id: "37672"
+      character: "Bellhop (Visitor From Mamaroneck); Borden Eisler (Visitor From Forest Hills); Waiter (Visitor From Hollywood); Waiter (Visitor From Mamaroneck)"
+    - role: "Replacement Performer"
+      name: "Lawrence Weber"
+      person_id: "65399"
+      character: "Jesse Kiplinger (Visitor From Hollywood); Roy Hubley (Visitor From Forest Hills); Sam Nash (Visitor From Mamaroneck)"
+    - role: "Replacement Performer"
+      name: "Renee Orin"
+      person_id: "92215"
+      character: "Karen Nash (Visitor From Mamaroneck); Muriel Tate (Visitor From Hollywood); Norma Hubley (Visitor From Forest Hills)"
 box_office:
   source: null
   first_week: null
@@ -204,11 +394,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -245,6 +433,7 @@ Plaza Suite is a comedy play by Neil Simon.
 | --- | --- |
 | Opened | 1968-02-14 |
 | Previewed from | — |
+| Previews | 2 |
 | Closed | 1970-10-03 |
 | Performances | 1,097 |
 | Intermissions | 0 |
@@ -260,21 +449,50 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bellhop (Visitor From Mamaroneck); Borden Eisler (Visitor From Forest Hills) | Bob Balaban |
 | Borden Eisler | Bob Balaban |
 | Jean McCormack | Judith Barcroft |
+| Jean McCormack (Visitor From Mamaroneck); Mimsey Hubley (Visitor From Forest Hills) | Claudette Nevins |
+| Jesse Kiplinger (Visitor From Hollywood); Roy Hubley (Visitor From Forest Hills); Sam Nash (Visitor From Mamaroneck) | George C Scott |
+| Karen Nash (Visitor From Mamaroneck); Muriel Tate (Visitor From Hollywood); Norma Hubley (Visitor From Forest Hills) | Maureen Stapleton |
 | Mimsey Hubley | Claudette Nevins |
 | Muriel Tate | Elizabeth Wilson |
 | Norma Hubley | Maureen Stapleton |
 | Roy Hubley | George C Scott |
 | Sam Nash | Alfred Sandor |
+| Unnamed role | Dan Dailey |
+| Unnamed role | Don Porter |
+| Unnamed role | EG Marshall |
+| Unnamed role | Gary Barton |
+| Unnamed role | Lawrence Weber |
+| Unnamed role | Lynda Myles |
+| Unnamed role | Barbara Baxley |
+| Unnamed role | Nicol Williamson |
+| Unnamed role | Peggy Cass |
+| Unnamed role | Robert Gerlach |
 | Waiter (Hollywood) | Jose Ocasio |
 | Waiter (Mamaroneck) | Wisner Washam |
+| Waiter (Visitor From Hollywood); Waiter (Visitor From Mamaroneck) | Jose Ocasio |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bellhop (Visitor From Mamaroneck); Borden Eisler (Visitor From Forest Hills); Waiter (Visitor From Hollywood); Waiter (Visitor From Mamaroneck) | Wisner Washam | Understudy/Swing |
+| Jean McCormack (Visitor From Mamaroneck); Mimsey Hubley (Visitor From Forest Hills) | Judith Barcroft | Understudy/Swing |
+| Jesse Kiplinger (Visitor From Hollywood); Roy Hubley (Visitor From Forest Hills); Sam Nash (Visitor From Mamaroneck) | Alfred Sandor | Understudy/Swing |
+| Karen Nash (Visitor From Mamaroneck); Muriel Tate (Visitor From Hollywood); Norma Hubley (Visitor From Forest Hills) | Elizabeth Wilson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bellhop (Visitor From Mamaroneck); Borden Eisler (Visitor From Forest Hills) | Ronn Cummins | Replacement Performer |
+| Bellhop (Visitor From Mamaroneck); Borden Eisler (Visitor From Forest Hills); Waiter (Visitor From Hollywood); Waiter (Visitor From Mamaroneck) | Gary Barton | Replacement Performer |
+| Jesse Kiplinger (Visitor From Hollywood); Roy Hubley (Visitor From Forest Hills); Sam Nash (Visitor From Mamaroneck) | Lawrence Weber | Replacement Performer |
+| Karen Nash (Visitor From Mamaroneck); Muriel Tate (Visitor From Hollywood); Norma Hubley (Visitor From Forest Hills) | Renee Orin | Replacement Performer |
 
 ## Music
 
@@ -284,12 +502,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mike Nichols |
 | director | Mike Nichols |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Ernest Adler |
+| Lighting Design | Jean Rosenthal |
+| Miss Stapleton's Make-Up design | Joe Cranzano |
+| Scenic Design | Oliver Smith |
 | costume designer | Patricia Zipprodt |
 | hair designer | Ernest Adler |
 | lighting designer | Jean Rosenthal |
@@ -299,6 +523,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | James Turner, William Craver |
+| General Manager | C Edwin Knill |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Original Producer | Nancy Enterprises, Inc. |
+| Press Representative | Cheryl Sue Dolby, Harry Nigro |
+| Producer | Arnold Saint Subber |
 | advertising | Ingram Ash |
 | company manager | James Turner |
 | general manager | C Edwin Knill |
@@ -311,6 +542,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Harvey Medlinsky, Wisner Washam |
+| Stage Manager | Gary Barton, Ronn Cummins, Wisner Washam |
 | production stage manager | Wisner Washam |
 
 ## Orchestra
@@ -321,6 +554,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Neil Simon |
 | assistant to miss rosenthal | William H Batchelder |
 | assistant to miss zipprodt | Patricia Quinn Stuart |
 | assistant to mr. smith | Jack Brown |
@@ -356,13 +590,12 @@ The third act, Visitor from Forest Hills, revolves around married couple Roy and
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

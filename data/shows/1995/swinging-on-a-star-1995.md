@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-10-06"
   opening: "1995-10-22"
   closing: "1996-01-13"
 counts:
-  previews: null
+  previews: 19
   performances: 96
   intermissions: 1
 runtime_minutes: null
@@ -107,7 +107,80 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "A Burkette; A Lover; A Street Person; Girl; Mame; Miss Rheingold; The Vocalist"
+      performer: "Teresa Burrell"
+      person_id: "103435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lover; A Suitor; Bing; Eddie; Reginald; The Announcer; The Homeless Man; The Manager"
+      performer: "Lewis Cleale"
+      person_id: "67007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lover; A Street Person; Betty; Jeannie; Miss North Carolina; The Coat Check Girl"
+      performer: "Denise Faye"
+      person_id: "22962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lover; Dorothy; Flora; Miss South Dakota; The Date; The Housewife; Vicky Voyay"
+      performer: "Kathy Fitzgerald"
+      person_id: "62717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Burkette; A Lover; A Street Person; A Suitor; Ben; Buzz Albright; The Sheik; The Waiter (2)"
+      performer: "Eugene Fleming"
+      person_id: "32350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Burkette; A Lover; A Street Person; Cleo; Lena George; Southern Woman; The Woman Alone"
+      performer: "Alvaleta Guess"
+      person_id: "4076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lover; A Suitor; Bob; Buddy; Emcee; The Man; The Polish Gentleman; The Waiter (1)"
+      performer: "Michael McGrath"
+      person_id: "78970"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Cleo; Lena George; Mame; The Vocalist"
+      performer: "Deborah Burrell"
+      person_id: "22667"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben; The Sheik"
+      performer: "Frantz Hall"
+      person_id: "36240"
+      covers: null
+      start: null
+      end: null
+    - character: "Bing; Bob; Buddy; Eddie"
+      performer: "Joe Joyce"
+      person_id: "56357"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty; Dorothy; Jeannie; Vicky Voyay"
+      performer: "Naomi Naughton"
+      person_id: "83678"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -123,8 +196,40 @@ people:
       role: "dance music arranger"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "music"
+      role: "Musical Director"
+      name: "Barry Levitt"
+      person_id: "8557"
+    - department: "music"
+      role: "Conductor"
+      name: "Barry Levitt"
+      person_id: "8557"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Ron Drotos"
+      person_id: "95616"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Ron Drotos"
+      person_id: "95616"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Barry Levitt"
+      person_id: "8557"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Barry Levitt"
+      person_id: "8557"
     - department: "direction"
       role: "choreographer"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Leeds"
+      person_id: "78889"
+    - department: "direction"
+      role: "Choreographer"
       name: "Kathleen Marshall"
       person_id: "62518"
     - department: "design"
@@ -163,6 +268,46 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Youmans"
+      person_id: "52319"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Projection Design"
+      name: "batwin + robin productions"
+      person_id: "pbp-batwinrobinproductions"
+    - department: "design"
+      role: "Wig Design"
+      name: "Bettie Rogers"
+      person_id: "10435"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Deborah Edelman"
+      person_id: "22678"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Robert John Andrusko"
+      person_id: "94313"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Melissa Crawford"
+      person_id: "78094"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Susan Chute"
+      person_id: "102059"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -179,6 +324,27 @@ people:
     - role: "producer"
       name: "Richard Seader"
       person_id: "93132"
+    - role: "Producer"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
+    - role: "Producer"
+      name: "Richard Seader"
+      person_id: "93132"
+    - role: "Producer"
+      name: "Mary Burke Kramer"
+      person_id: "pbp-maryburkekramer"
+    - role: "Producer"
+      name: "Angels of the Arts"
+      person_id: "pbp-angelsofthearts"
+    - role: "Associate Producer"
+      name: "David A Rocker"
+      person_id: "21470"
+    - role: "Associate Producer"
+      name: "Eleanor Gimon"
+      person_id: "pbp-eleanorgimon"
+    - role: "Original Producer"
+      name: "George Street Playhouse"
+      person_id: "pbp-georgestreetplayhouse"
   crew:
     - role: "assistant stage manager"
       name: "Daniel S Rosokoff"
@@ -189,7 +355,36 @@ people:
     - role: "stage manager"
       name: "R Wade Jackson"
       person_id: "90763"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Mary Porter Hall"
+      person_id: "76188"
+    - role: "Stage Manager"
+      name: "R Wade Jackson"
+      person_id: "90763"
+    - role: "Assistant Stage Manager"
+      name: "Daniel S Rosokoff"
+      person_id: "21055"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Barry Levitt"
+      person_id: "8557"
+      chair: null
+    - instrument: "Bass"
+      performer: "Mark Minkler"
+      person_id: "pbp-markminkler"
+      chair: null
+    - instrument: "Drums/ Percussion"
+      performer: "Brian Grice"
+      person_id: "12861"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Bill Easley"
+      person_id: "pbp-billeasley"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Gary Guzio"
+      person_id: "pbp-garyguzio"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -309,12 +504,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -352,7 +543,8 @@ Swinging on a Star  is a musical revue, featuring the music of Johnny Burke, wit
 | Field | Value |
 | --- | --- |
 | Opened | 1995-10-22 |
-| Previewed from | — |
+| Previewed from | 1995-10-06 |
+| Previews | 19 |
 | Closed | 1996-01-13 |
 | Performances | 96 |
 | Intermissions | 1 |
@@ -368,6 +560,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Burkette; A Lover; A Street Person; A Suitor; Ben; Buzz Albright; The Sheik; The Waiter (2) | Eugene Fleming |
+| A Burkette; A Lover; A Street Person; Cleo; Lena George; Southern Woman; The Woman Alone | Alvaleta Guess |
+| A Burkette; A Lover; A Street Person; Girl; Mame; Miss Rheingold; The Vocalist | Teresa Burrell |
+| A Lover; A Street Person; Betty; Jeannie; Miss North Carolina; The Coat Check Girl | Denise Faye |
+| A Lover; A Suitor; Bing; Eddie; Reginald; The Announcer; The Homeless Man; The Manager | Lewis Cleale |
+| A Lover; A Suitor; Bob; Buddy; Emcee; The Man; The Polish Gentleman; The Waiter (1) | Michael McGrath |
+| A Lover; Dorothy; Flora; Miss South Dakota; The Date; The Housewife; Vicky Voyay | Kathy Fitzgerald |
 | A Suitor | Eugene Fleming |
 | A Suitor | Michael McGrath |
 | Ben | Frantz Hall |
@@ -384,12 +583,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben; The Sheik | Frantz Hall | Understudy/Swing |
+| Betty; Dorothy; Jeannie; Vicky Voyay | Naomi Naughton | Understudy/Swing |
+| Bing; Bob; Buddy; Eddie | Joe Joyce | Understudy/Swing |
+| Cleo; Lena George; Mame; The Vocalist | Deborah Burrell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Ron Drotos |
+| Associate Conductor | Ron Drotos |
+| Conductor | Barry Levitt |
+| Music Orchestrations | Barry Levitt |
+| Musical Director | Barry Levitt |
+| Vocal Arrangements | Barry Levitt |
 | composer | Jimmy Van+Heusen |
 | conductor | Barry Levitt |
 | dance music arranger | Peter Howard |
@@ -398,12 +612,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Kathleen Marshall |
+| Director | Michael Leeds |
 | choreographer | Kathleen Marshall |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Melissa Crawford |
+| Assistant Lighting Design | Susan Chute |
+| Assistant Scenic Design | Robert John Andrusko |
+| Associate Costume Design | Deborah Edelman |
+| Costume Design | Judy Dearing |
+| Lighting Design | Richard Nelson |
+| Projection Design | batwin + robin productions |
+| Scenic Design | James Youmans |
+| Sound Design | T Richard Fitzgerald |
+| Wig Design | Bettie Rogers |
 | assistant costume designer | Melissa Crawford |
 | assistant lighting designer | Susan Chute |
 | associate costume designer | Deborah Edelman |
@@ -418,6 +644,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Associate Producer | David A Rocker, Eleanor Gimon |
+| Casting | Pat McCorkle, Tim Sutton |
+| Company Manager | Peter Bogyo |
+| General Manager | Paul B Berkowsky |
+| General Press Representative | Keith Sherman &amp; Associates |
+| Original Producer | George Street Playhouse |
+| Press Representative | Jim Byk, Stuart Ginsberg |
+| Producer | Angels of the Arts, Mary Burke Kramer, Paul B Berkowsky, Richard Seader |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | David A Rocker |
 | casting | Tim Sutton |
@@ -432,18 +667,40 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Daniel S Rosokoff |
+| Production Stage Manager | Mary Porter Hall |
+| Stage Manager | R Wade Jackson |
 | assistant stage manager | Daniel S Rosokoff |
 | production stage manager | Mary Porter Hall |
 | stage manager | R Wade Jackson |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Mark Minkler |
+| Drums/ Percussion | Brian Grice |
+| Piano | Barry Levitt |
+| Saxophone | Bill Easley |
+| Trumpet | Gary Guzio |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Musical Arrangements | Ron Drotos |
+| Additionally produced both in workshop and on the mainstage at | The Goodspeed Opera House |
+| Book | Michael Leeds |
+| Dance Arrangements | Peter Howard |
+| Lyrics | Johnny Burke |
+| Music | Arthur Johnston, Bob Haggart, Erroll Garner, Harold Spina, James Van+Heusen, Jimmy Monaco, Joe Bushkin, Johnny Burke |
+| Original Gowns for "Starlight Supper Club" Created | Oscar de la Renta |
+| Photographer | T Charles Erickson |
+| Produced In Association With | Corey Goldstein, Herbert Goldsmith, Howard A Tullman, Sally Sears |
+| Special Advisor for "Road To" Sequence | Dorothy Lamour |
+| Synthesizer | Ron Drotos |
+| Technical Supervisor | Aurora Productions |
+| Video Design | batwin + robin productions |
 | music arrangements (additional) | Ron Drotos |
 | technical supervisor | Aurora Productions |
 | theatre owner / operator | Irving Berlin |
@@ -485,14 +742,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

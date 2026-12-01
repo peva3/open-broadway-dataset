@@ -9,24 +9,24 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-02-20"
   opening: "1976-03-02"
   closing: "1977-12-31"
 counts:
-  previews: null
+  previews: 12
   performances: 766
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "ANTA Theatre"
+      city: "New York"
+      start: "1976-03-02"
+      end: "1977-12-31"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Walnut Street Theatre"
-        city: "Philadelphia"
-        start: "1976-03-02"
-        end: "1977-12-31"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -198,7 +198,210 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Checkers; Dusty"
+      performer: "Joseph Attles"
+      person_id: "59395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Flash Riley"
+      person_id: "51517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Sage; Rusty"
+      performer: "Avon Long"
+      person_id: "7851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles \"Honi\" Coles"
+      person_id: "pbp-charleshonicoles"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marsha; Young Irene"
+      performer: "Vivian Reed"
+      person_id: "108203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ursuline Kairson"
+      person_id: "106474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carolyn; Female Nightclub Singer; Gospel Lady"
+      performer: "Carolyn Byrd"
+      person_id: "14989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim; Male Nightclub Singer"
+      performer: "Chip Garnett"
+      person_id: "17633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie; Count"
+      performer: "Barry Preston"
+      person_id: "8584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dutch's Girl; Judy"
+      performer: "Barbara Rubenstein"
+      person_id: "8371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill; Bumpy; Emcee; Time Man"
+      performer: "Vernon Washington"
+      person_id: "107024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Bryant"
+      person_id: "pbp-davidbryant"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stanley Ramsey"
+      person_id: "100936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gene; Gospel Lady's Son; One of the Solitunes"
+      performer: "Alton Lathrop"
+      person_id: "4059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Solitunes; Skip; Young Checkers"
+      performer: "Lonnie McNeil"
+      person_id: "68491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dutch; Tony; Waiter"
+      performer: "Anthony Whitehouse"
+      person_id: "6284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Solitunes; Ray; Young Sage"
+      performer: "Newton Winters"
+      person_id: "84506"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "John Sage; Rusty"
+      performer: "Vernon Washington"
+      person_id: "107024"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill; Bumpy; Checkers; Dusty; Emcee; Time Man"
+      performer: "David Bryant"
+      person_id: "pbp-davidbryant"
+      covers: null
+      start: null
+      end: null
+    - character: "Marsha; Young Irene"
+      performer: "Carolyn Byrd"
+      person_id: "14989"
+      covers: null
+      start: null
+      end: null
+    - character: "Dutch's Girl; Judy"
+      performer: "Murphy Cross"
+      person_id: "83011"
+      covers: null
+      start: null
+      end: null
+    - character: "Ella"
+      performer: "Nedra Dixon"
+      person_id: "84081"
+      covers: null
+      start: null
+      end: null
+    - character: "Marsha; Young Irene"
+      performer: "Karen Grannum"
+      person_id: "61784"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Sophisticated Lady\" Dancer; Helen"
+      performer: "Charlise Harris"
+      person_id: "17253"
+      covers: null
+      start: null
+      end: null
+    - character: "Gene; Gospel Lady's Son"
+      performer: "Millard Hurley"
+      person_id: "79954"
+      covers: null
+      start: null
+      end: null
+    - character: "Carolyn; Female Nightclub Singer; Gospel Lady; Irene Paige"
+      performer: "Emme Kemp"
+      person_id: "30936"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie; Count; Dutch; Tony; Waiter"
+      performer: "E Lynn Nickerson"
+      person_id: "26162"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim; Male Nightclub Singer"
+      performer: "Stanley Ramsey"
+      person_id: "100936"
+      covers: null
+      start: null
+      end: null
+    - character: "Judy"
+      performer: "Susan Edwards"
+      person_id: "102078"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill; Bumpy; Checkers; Emcee; Time Man"
+      performer: "Jack Hammer"
+      person_id: "pbp-jackhammer"
+      covers: null
+      start: null
+      end: null
+    - character: "Marsha; Singer of \"God Bless The Child\"; Young Irene"
+      performer: "Cecelia Norfleet"
+      person_id: "15556"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -226,6 +429,18 @@ people:
       role: "lyricist"
       name: "Paul Webster"
       person_id: "88079"
+    - department: "music"
+      role: "Musical Director"
+      name: "Danny Holgate"
+      person_id: "21177"
+    - department: "music"
+      role: "Composer"
+      name: "Will E. Skidmore"
+      person_id: "pbp-willeskidmore"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "Chapman Roberts"
+      person_id: "15817"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Dyann Robinson"
@@ -234,6 +449,18 @@ people:
       role: "director"
       name: "Robert M Cooper"
       person_id: "94466"
+    - department: "direction"
+      role: "Originally presented by AMAS Repertory Theatre (Rosetta Le Noire, Founder and Artistic Director)"
+      name: "Rosetta LeNoire"
+      person_id: "96322"
+    - department: "direction"
+      role: "Director"
+      name: "Robert M Cooper"
+      person_id: "94466"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Billy Wilson"
+      person_id: "11637"
     - department: "design"
       role: "lighting designer"
       name: "Barry Arnold"
@@ -250,6 +477,38 @@ people:
       role: "projection designer"
       name: "Lucie D Grosvenor"
       person_id: "69782"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Projection Design"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bernard Johnson"
+      person_id: "9623"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Barry Arnold"
+      person_id: "8507"
+    - department: "design"
+      role: "Sound Design"
+      name: "Joel S Fichman"
+      person_id: "56608"
+    - department: "design"
+      role: "Projection Design"
+      name: "Lucie D Grosvenor"
+      person_id: "69782"
+    - department: "design"
+      role: "Hair Design"
+      name: "Gene Sheppard"
+      person_id: "38036"
+    - department: "design"
+      role: "Hair Design"
+      name: "Stanley James"
+      person_id: "100899"
   producers:
     - role: "producer (original producer)"
       name: "Media House"
@@ -257,6 +516,21 @@ people:
     - role: "producer (in association with)"
       name: "Moe Septee Inc"
       person_id: "81461"
+    - role: "Producer"
+      name: "Robert M Cooper"
+      person_id: "94466"
+    - role: "Producer"
+      name: "Ashton Springer"
+      person_id: "7500"
+    - role: "Producer"
+      name: "J. Lloyd Grant"
+      person_id: "pbp-jlloydgrant"
+    - role: "Producer"
+      name: "Richard Bell"
+      person_id: "pbp-richardbell"
+    - role: "Original Producer"
+      name: "Media House"
+      person_id: "77936"
   crew:
     - role: "assistant stage manager"
       name: "Anthony Whitehouse"
@@ -267,12 +541,47 @@ people:
     - role: "production stage manager"
       name: "Michael Maurer"
       person_id: "78948"
+    - role: "Production Stage Manager"
+      name: "Sam Ellis"
+      person_id: "98076"
+    - role: "Assistant Stage Manager"
+      name: "E Lynn Nickerson"
+      person_id: "26162"
+    - role: "Production Stage Manager"
+      name: "Michael Maurer"
+      person_id: "78948"
+    - role: "Stage Manager"
+      name: "Kenneth Hanson"
+      person_id: "63352"
+    - role: "Assistant Stage Manager"
+      name: "Anthony Whitehouse"
+      person_id: "6284"
   orchestra:
     - instrument: "guitar and flute"
       performer: "Rudy Stevenson"
       person_id: "96827"
       chair: null
-  replacements: []
+    - instrument: "Guitar and Flute"
+      performer: "Rudy Stevenson"
+      person_id: "96827"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Susan Edwards"
+      person_id: "102078"
+      character: "Chorus"
+    - role: "Replacement Performer"
+      name: "Leona Johnson"
+      person_id: "66305"
+      character: "Dance Alternate"
+    - role: "Replacement Performer"
+      name: "Martial Roumain"
+      person_id: "75201"
+      character: "Dance Alternate"
+    - role: "Replacement Performer"
+      name: "David Bryant"
+      person_id: "pbp-davidbryant"
+      character: "John Sage; Rusty"
 box_office:
   source: null
   first_week: null
@@ -318,7 +627,7 @@ awards:
     result: "nominated"
     recipient: "Billy Wilson"
     recipient_type: "person"
-    person_id: null
+    person_id: "11637"
     productions:
       - "Bubbling Brown Sugar"
     production_ids:
@@ -347,17 +656,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -378,7 +681,7 @@ sources:
 
 # Bubbling Brown Sugar
 
-*Original revue · opened 02 March 1976 at the Walnut Street Theatre, Philadelphia*
+*Original revue · opened 02 March 1976 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -390,30 +693,31 @@ The show was set in a Harlem nightclub of the 1920s-1940s. It originally played 
 | Field | Value |
 | --- | --- |
 | Opened | 1976-03-02 |
-| Previewed from | — |
+| Previewed from | 1976-02-20 |
+| Previews | 12 |
 | Closed | 1977-12-31 |
 | Performances | 766 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Walnut Street Theatre | Philadelphia | 1976-03-02 | 1977-12-31 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Bill | Vernon Washington |
+| Bill; Bumpy; Emcee; Time Man | Vernon Washington |
 | Carolyn | Carolyn Byrd |
+| Carolyn; Female Nightclub Singer; Gospel Lady | Carolyn Byrd |
 | Charlie/Count | Barry Preston |
+| Charlie; Count | Barry Preston |
 | Checkers/Dusty | Joseph Attles |
+| Checkers; Dusty | Joseph Attles |
 | Chorus | Stanley Ramsey |
 | Chorus | Emme Kemp |
 | Chorus | Murphy Cross |
@@ -422,29 +726,69 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dance Alternate | Millard Hurley |
 | Dutch | Anthony Whitehouse |
 | Dutch's Girl | Barbara Rubenstein |
+| Dutch's Girl; Judy | Barbara Rubenstein |
+| Dutch; Tony; Waiter | Anthony Whitehouse |
 | Ella | Ethel Beatty |
 | Gene | Alton Lathrop |
+| Gene; Gospel Lady's Son; One of the Solitunes | Alton Lathrop |
 | Helen | Dyann Robinson |
 | Irene Paige | Josephine Premice |
 | Jim | Chip Garnett |
+| Jim; Male Nightclub Singer | Chip Garnett |
 | John Sage | Avon Long |
+| John Sage; Rusty | Avon Long |
 | Laura | Charlise Harris |
 | Marsha/Young Irene | Vivian Reed |
+| Marsha; Young Irene | Vivian Reed |
 | Norma | Karen Grannum |
 | One of the Solitunes | Lonnie McNeil |
 | One of the Solitunes | Newton Winters |
+| One of the Solitunes; Ray; Young Sage | Newton Winters |
+| One of the Solitunes; Skip; Young Checkers | Lonnie McNeil |
 | Tony | E Lynn Nickerson |
+| Unnamed role | Stanley Ramsey |
+| Unnamed role | Ursuline Kairson |
+| Unnamed role | James Flash Riley |
+| Unnamed role | Charles "Honi" Coles |
+| Unnamed role | David Bryant |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Sophisticated Lady" Dancer; Helen | Charlise Harris | Understudy/Swing |
+| Bill; Bumpy; Checkers; Dusty; Emcee; Time Man | David Bryant | Understudy/Swing |
+| Bill; Bumpy; Checkers; Emcee; Time Man | Jack Hammer | Understudy/Swing |
+| Carolyn; Female Nightclub Singer; Gospel Lady; Irene Paige | Emme Kemp | Understudy/Swing |
+| Charlie; Count; Dutch; Tony; Waiter | E Lynn Nickerson | Understudy/Swing |
+| Dutch's Girl; Judy | Murphy Cross | Understudy/Swing |
+| Ella | Nedra Dixon | Understudy/Swing |
+| Gene; Gospel Lady's Son | Millard Hurley | Understudy/Swing |
+| Jim; Male Nightclub Singer | Stanley Ramsey | Understudy/Swing |
+| John Sage; Rusty | Vernon Washington | Understudy/Swing |
+| Judy | Susan Edwards | Understudy/Swing |
+| Marsha; Singer of "God Bless The Child"; Young Irene | Cecelia Norfleet | Understudy/Swing |
+| Marsha; Young Irene | Carolyn Byrd | Understudy/Swing |
+| Marsha; Young Irene | Karen Grannum | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chorus | Susan Edwards | Replacement Performer |
+| Dance Alternate | Leona Johnson | Replacement Performer |
+| Dance Alternate | Martial Roumain | Replacement Performer |
+| John Sage; Rusty | David Bryant | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Arrangements | Chapman Roberts |
+| Composer | Will E. Skidmore |
+| Musical Director | Danny Holgate |
 | composer (additional music) | Lillian Lopez |
 | composer (additional) | Lillian Lopez |
 | composer/lyricist | Bert Williams |
@@ -456,6 +800,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Billy Wilson |
+| Director | Robert M Cooper |
+| Originally presented by AMAS Repertory Theatre (Rosetta Le Noire, Founder and Artistic Director) | Rosetta LeNoire |
 | assistant to the choreographer | Dyann Robinson |
 | director | Robert M Cooper |
 
@@ -463,6 +810,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bernard Johnson |
+| Hair Design | Gene Sheppard, Stanley James |
+| Lighting Design | Barry Arnold |
+| Projection Design | Clarke Dunham, Lucie D Grosvenor |
+| Scenic Design | Clarke Dunham |
+| Sound Design | Joel S Fichman |
 | hair designer | Gene Sheppard |
 | lighting designer | Barry Arnold |
 | projection designer | Lucie D Grosvenor |
@@ -472,6 +825,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Assistant General Manager | Susan Chase |
+| General Manager | Ashton Springer |
+| General Press Representative | Max Eisen |
+| Original Producer | Media House |
+| Press Representative | Barbara Glenn, Fred Hoot |
+| Producer | Ashton Springer, J. Lloyd Grant, Richard Bell, Robert M Cooper |
 | advertising | Lawrence Weiner And Associates |
 | assistant general manager | Susan Chase |
 | company manager | Carolyne A Jones |
@@ -485,6 +845,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Anthony Whitehouse, E Lynn Nickerson |
+| Production Stage Manager | Michael Maurer, Sam Ellis |
+| Stage Manager | Kenneth Hanson |
 | assistant stage manager | Anthony Whitehouse |
 | production stage manager | Michael Maurer |
 | stage manager | Kenneth Hanson |
@@ -493,12 +856,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Guitar and Flute | Rudy Stevenson |
 | guitar and flute | Rudy Stevenson |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Music | Lillian Lopez |
+| Additional music | Danny Holgate, Emme Kemp |
+| Based On A Concept | Rosetta LeNoire |
+| Based on a concept | Neal Tate |
+| Book | Loften Mitchell |
+| Featured Songs | Arthur Herzog, Avon Long, Benny Goodman, Bert Williams, Billie Holiday, Billy Strayhorn, Cab Calloway, Chick Webb, Duke Ellington, Earl "Fatha" Hines, Edgar Sampson, Eubie Blake, James Cox, Lil Armstrong, Maceo Pinkard, Noble Sissle, Renton Tunnah, Shelton Brooks, Thomas "Fats" Waller, W. Benton Overstreet, W. C. Handy |
+| Featured Songs with Lyrics | Alex Rogers, Andy Razaf, Billy Higgins, Eddie de Lange, Irving Mills, Loften Mitchell, Mitchell Parish, Paul Francis Webster |
+| Manager | Carolyne A Jones |
+| Music Contractor | Rudy Stevenson |
+| Photographer | Bert Andrews |
+| Pianist | Neal Tate |
+| Produced in Association with | Moe Septee |
+| Production Supervisor | I Mitchell Miller |
 | pianist | Neal Tate |
 | production photographer | Bert Andrews |
 | production supervisor | I Mitchell Miller |
@@ -540,15 +917,11 @@ Judy and Charlie, having lost Checkers and the rest of the group, continue to ex
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

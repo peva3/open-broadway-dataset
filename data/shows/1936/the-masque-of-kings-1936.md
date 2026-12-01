@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-02-08"
-  closing: null
+  closing: "1937-04-24"
 counts:
   previews: null
   performances: 89
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1936-02-08"
-      end: null
+      end: "1937-04-24"
       note: null
   pre_broadway:
     flagged: false
@@ -177,6 +177,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Baroness Mary Vetsera"
+      performer: "Margo"
+      person_id: "pbp-margo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Emperor Franz Joseph of Austria-Hungary"
+      performer: "Dudley Digges"
+      person_id: "82681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron von Neustadt"
+      performer: "John Hoyt"
+      person_id: "57761"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,19 +206,43 @@ people:
       role: "director"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Moeller"
+      person_id: "89798"
     - department: "design"
       role: "scenic designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Costume Design"
       name: "Lee Simonson"
       person_id: "65733"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
       name: "Charles Holden"
       person_id: "16477"
     - role: "assistant stage manager"
+      name: "Henry Hull Jr."
+      person_id: "46192"
+    - role: "Stage Manager"
+      name: "Charles Holden"
+      person_id: "16477"
+    - role: "Assistant Stage Manager"
+      name: "Frank Downing"
+      person_id: "35399"
+    - role: "Assistant Stage Manager"
       name: "Henry Hull Jr."
       person_id: "46192"
   orchestra: []
@@ -234,7 +279,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -260,7 +304,7 @@ sources:
 
 # The Masque of Kings
 
-*Unknown · opened 08 February 1936 at the Shubert Theatre (Broadway), New York*
+*Unknown · opened 08 February 1936 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -273,12 +317,13 @@ produced on Broadway  by the Theatre Guild and directed by Philip Moeller. Lee S
 | --- | --- |
 | Opened | 1936-02-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-04-24 |
 | Performances | 89 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -294,6 +339,7 @@ No pre-Broadway engagement recorded.
 | A Soldier | Hobart Skidmore |
 | An Officer | Frank Downing |
 | Baron von Neustadt | John Hoysradt |
+| Baron von Neustadt | John Hoyt |
 | Baronin von Neustadt | Edith Atwater |
 | Bratfish | Henry Hull Jr. |
 | Count Joseph Hoyos | Leo G Carroll |
@@ -306,7 +352,9 @@ No pre-Broadway engagement recorded.
 | Marie | Bijou Fernandez |
 | Sceps | Wyrley Birch |
 | The Archduke John of Tuscany | Joseph Holland |
+| The Baroness Mary Vetsera | Margo |
 | The Crown Prince Rudolph of Austria-Hungary | Henry Hull |
+| The Emperor Franz Joseph of Austria-Hungary | Dudley Digges |
 | The Emperor Franz Joseph of Austria-Hungary | Dudley Digges |
 | The Empress Elizabeth of Austria-Hungary | Pauline Frederick |
 
@@ -316,6 +364,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -324,24 +376,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Philip Moeller |
 | director | Philip Moeller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lee Simonson |
+| Scenic Design | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Frank Downing, Henry Hull Jr. |
+| Stage Manager | Charles Holden |
 | assistant stage manager | Henry Hull Jr. |
 | stage manager | Charles Holden |
 
@@ -353,6 +411,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Maxwell Anderson |
 | playwright | Robert Patrick |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -374,7 +433,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

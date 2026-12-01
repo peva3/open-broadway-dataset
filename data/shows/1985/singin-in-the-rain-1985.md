@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-06-13"
   opening: "1985-07-02"
   closing: "1986-05-18"
 counts:
-  previews: null
+  previews: 38
   performances: 367
   intermissions: 1
 runtime_minutes: null
@@ -282,7 +282,187 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Don Lockwood; Philippe \"The Royal Rascal\" -- played by Don Lockwood; Pierre \"The Dueling Cavalier\" and \"The Dancing Cavalier\" -- played by Don Lockwood"
+      performer: "Don Correia"
+      person_id: "23927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeanette \"The Royal Rascal\" -- played by Lina Lamont; Lina Lamont; Yvonne \"The Dueling Cavalier\" and \"The Dancing Cavalier\" -- played by Lina Lamont"
+      performer: "Faye Grant"
+      person_id: "33554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cosmo Brown"
+      performer: "Peter Marx"
+      person_id: "89322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enemy of the King \"The Royal Rascal\"; Ensemble"
+      performer: "Ray Benson"
+      person_id: "91470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Warner Brother; Diction Coach; Ensemble"
+      performer: "Austin Colyer"
+      person_id: "7779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phoebe Dinsmore; Ensemble"
+      performer: "Jacque Dean"
+      person_id: "50914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Court \"The Dueling Cavalier\" and \"The Dancing Cavalier\"; Ensemble"
+      performer: "Diane Duncan"
+      person_id: "23370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enemy of the King \"The Royal Rascal\"; Ensemble"
+      performer: "Craig Frawley"
+      person_id: "19964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dora Bailey; Ensemble"
+      performer: "Melinda Gilb"
+      person_id: "78076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zelda Zanders; Ensemble"
+      performer: "Mary Ann Kellogg"
+      person_id: "75539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Diane Duncan"
+      person_id: "23370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Court \"The Dueling Cavalier\" and \"The Dancing Cavalier\"; Ensemble"
+      performer: "Alison Mann"
+      person_id: "3600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Court \"The Dueling Cavalier\" and \"The Dancing Cavalier\"; Ensemble"
+      performer: "Barbara Moroz"
+      person_id: "8332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rod; Ensemble"
+      performer: "Robert Radford"
+      person_id: "94698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enemy of the King \"The Royal Rascal\"; Manservant \"The Dueling Cavalier\" and \"The Dancing Cavalier\"; Ensemble"
+      performer: "Gene Sager"
+      person_id: "38030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man on Screen \"Talking Picture Demonstration\"; Sound Engineer; Ensemble"
+      performer: "John Spalla"
+      person_id: "58582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady-in-Waiting \"The Dueling Cavalier\" and \"The Dancing Cavalier\"; Ensemble"
+      performer: "Cynthia Thole"
+      person_id: "20236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enemy of the King \"The Royal Rascal\"; Sid Phillips; Ticket Taker; Villain \"The Dueling Cavalier\" and \"The Dancing Cavalier\"; Ensemble"
+      performer: "Martin Van Treuren"
+      person_id: "75383"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "David Askler"
+      person_id: "21506"
+      covers: null
+      start: null
+      end: null
+    - character: "Swings"
+      performer: "Cheri Butcher"
+      person_id: "17467"
+      covers: null
+      start: null
+      end: null
+    - character: "Swings; Cosmo Brown"
+      performer: "Brad Morantz"
+      person_id: "12578"
+      covers: null
+      start: null
+      end: null
+    - character: "R. F. Simpson"
+      performer: "Austin Colyer"
+      person_id: "7779"
+      covers: null
+      start: null
+      end: null
+    - character: "Lina Lamont"
+      performer: "Barbara Moroz"
+      person_id: "8332"
+      covers: null
+      start: null
+      end: null
+    - character: "Don Lockwood"
+      performer: "Donn Simione"
+      person_id: "24426"
+      covers: null
+      start: null
+      end: null
+    - character: "Roscoe Dexter"
+      performer: "John Spalla"
+      person_id: "58582"
+      covers: null
+      start: null
+      end: null
+    - character: "Kathy Selden"
+      performer: "Cynthia Thole"
+      person_id: "20236"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Mary; Kathy Selden"
+      performer: "Connie Kunkle"
+      person_id: "pbp-conniekunkle"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -318,10 +498,38 @@ people:
       role: "music arranger"
       name: "Stanley Lebowsky"
       person_id: "100910"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Billig"
+      person_id: "93771"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Larry Wilcox"
+      person_id: "64826"
     - department: "direction"
       role: "director/choreographer"
       name: "Twyla Tharp"
       person_id: "106328"
+    - department: "direction"
+      role: "Director"
+      name: "Twyla Tharp"
+      person_id: "106328"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Twyla Tharp"
+      person_id: "106328"
+    - department: "direction"
+      role: "Original Choreography"
+      name: "Gene Kelly"
+      person_id: "37970"
+    - department: "direction"
+      role: "Original Choreography"
+      name: "Stanley Donen"
+      person_id: "100861"
     - department: "design"
       role: "projection consultant"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -346,6 +554,30 @@ people:
       role: "sound designer"
       name: "Inc. Sound Associates"
       person_id: "100647"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Design"
+      name: "Sound Associates, Inc."
+      person_id: "pbp-soundassociatesinc"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ann Belsky"
+      person_id: "5196"
   producers:
     - role: "associate producer"
       name: "Eugene V Wolsk"
@@ -353,6 +585,18 @@ people:
     - role: "producer"
       name: "Lois F Rosenfield"
       person_id: "68320"
+    - role: "Producer"
+      name: "Maurice Rosenfield"
+      person_id: "77215"
+    - role: "Producer"
+      name: "Lois F Rosenfield"
+      person_id: "68320"
+    - role: "Producer"
+      name: "Cindy Pritzker, Inc."
+      person_id: "pbp-cindypritzkerinc"
+    - role: "Associate Producer"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
   crew:
     - role: "assistant stage manager"
       name: "Amy Pell"
@@ -363,12 +607,53 @@ people:
     - role: "production stage manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
+    - role: "Production Stage Manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "Stage Manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "Assistant Stage Manager"
+      name: "Amy Pell"
+      person_id: "4416"
   orchestra:
     - instrument: "assistant to miss tharp"
       performer: "John Carrafa"
       person_id: "57088"
       chair: null
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Carolyn Goor"
+      person_id: "15011"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Dana Moore"
+      person_id: "20806"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Gregory Schanuel"
+      person_id: "42008"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jeff Siebert"
+      person_id: "54224"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Mark Frawley"
+      person_id: "74633"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Nancy Hess"
+      person_id: "83500"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Michael Graham"
+      person_id: "pbp-michaelgraham"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Christina Saffran"
+      person_id: "17876"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-06-09"
@@ -677,11 +962,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -719,7 +1001,8 @@ The show had its world premiere in 1983 at the London Palladium, where it ran fo
 | Field | Value |
 | --- | --- |
 | Opened | 1985-07-02 |
-| Previewed from | — |
+| Previewed from | 1985-06-13 |
+| Previews | 38 |
 | Closed | 1986-05-18 |
 | Performances | 367 |
 | Intermissions | 1 |
@@ -736,9 +1019,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Warner Brother | Austin Colyer |
+| A Warner Brother; Diction Coach; Ensemble | Austin Colyer |
+| Cosmo Brown | Peter Marx |
 | Cosmo Brown | Peter Slutsker |
 | Don Lockwood | Donn Simione |
+| Don Lockwood; Philippe "The Royal Rascal" -- played by Don Lockwood; Pierre "The Dueling Cavalier" and "The Dancing Cavalier" -- played by Don Lockwood | Don Correia |
+| Dora Bailey; Ensemble | Melinda Gilb |
 | Enemy of the King | Gene Sager |
+| Enemy of the King "The Royal Rascal"; Ensemble | Craig Frawley |
+| Enemy of the King "The Royal Rascal"; Ensemble | Ray Benson |
+| Enemy of the King "The Royal Rascal"; Manservant "The Dueling Cavalier" and "The Dancing Cavalier"; Ensemble | Gene Sager |
+| Enemy of the King "The Royal Rascal"; Sid Phillips; Ticket Taker; Villain "The Dueling Cavalier" and "The Dancing Cavalier"; Ensemble | Martin Van Treuren |
 | Ensemble | Tom Rawe |
 | Ensemble | Yvonne Dutton |
 | Ensemble | Craig Frawley |
@@ -760,28 +1051,64 @@ No pre-Broadway engagement recorded.
 | Ensemble | Richard Colton |
 | Ensemble | Robert Radford |
 | Ensemble | Shelley Washington |
+| Jeanette "The Royal Rascal" -- played by Lina Lamont; Lina Lamont; Yvonne "The Dueling Cavalier" and "The Dancing Cavalier" -- played by Lina Lamont | Faye Grant |
 | Kathy Selden | Mary D'Arcy |
+| Lady of the Court "The Dueling Cavalier" and "The Dancing Cavalier"; Ensemble | Diane Duncan |
+| Lady of the Court "The Dueling Cavalier" and "The Dancing Cavalier"; Ensemble | Alison Mann |
+| Lady of the Court "The Dueling Cavalier" and "The Dancing Cavalier"; Ensemble | Barbara Moroz |
 | Lady-in-Waiting | Cynthia Thole |
+| Lady-in-Waiting "The Dueling Cavalier" and "The Dancing Cavalier"; Ensemble | Cynthia Thole |
 | Lina Lamont | Faye Grant |
 | Man on Screen | John Spalla |
+| Man on Screen "Talking Picture Demonstration"; Sound Engineer; Ensemble | John Spalla |
 | Performer | Brad Morantz |
 | Performer | Cheri Butcher |
 | Performer | David Askler |
 | Philippe | Don Correia |
 | Phoebe Dinsmore | Jacque Dean |
+| Phoebe Dinsmore; Ensemble | Jacque Dean |
 | R. F. Simpson | Hansford Rowe |
+| Rod; Ensemble | Robert Radford |
 | Roscoe Dexter | Richard Fancy |
+| Unnamed role | Diane Duncan |
+| Zelda Zanders; Ensemble | Mary Ann Kellogg |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Don Lockwood | Donn Simione | Understudy/Swing |
+| Kathy Selden | Cynthia Thole | Understudy/Swing |
+| Lina Lamont | Barbara Moroz | Understudy/Swing |
+| Miss Mary; Kathy Selden | Connie Kunkle | Understudy/Swing |
+| R. F. Simpson | Austin Colyer | Understudy/Swing |
+| Roscoe Dexter | John Spalla | Understudy/Swing |
+| Swing | David Askler | Understudy/Swing |
+| Swings | Cheri Butcher | Understudy/Swing |
+| Swings; Cosmo Brown | Brad Morantz | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Carolyn Goor | Replacement Performer |
+| Ensemble | Dana Moore | Replacement Performer |
+| Ensemble | Gregory Schanuel | Replacement Performer |
+| Ensemble | Jeff Siebert | Replacement Performer |
+| Ensemble | Mark Frawley | Replacement Performer |
+| Ensemble | Nancy Hess | Replacement Performer |
+| Ensemble | Michael Graham | Replacement Performer |
+| Swing | Christina Saffran | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Larry Wilcox |
+| Musical Director | Robert Billig |
+| Musical Supervisor | Stanley Lebowsky |
 | associate conductor | Michael Dansicker |
 | composer | Nacio Herb Brown |
 | composer (additional) | Stanley Lebowsky |
@@ -795,12 +1122,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Twyla Tharp |
+| Director | Twyla Tharp |
+| Original Choreography | Gene Kelly, Stanley Donen |
 | director/choreographer | Twyla Tharp |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Hair Design | Paul Huntley |
+| Lighting Design | Jennifer Tipton |
+| Make-Up Design | Ann Belsky |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Sound Associates, Inc. |
 | hair designer | Paul Huntley |
 | lighting designer | Jennifer Tipton |
 | make-up designer | Ann Belsky |
@@ -812,6 +1148,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash / LeDonne / Fisher, Jon Wilner |
+| Associate Producer | Eugene V Wolsk |
+| Casting | Slater/MCL |
+| Company Manager | Steven Suskin |
+| General Press Representative | Shirley+Herz+Associates |
+| Producer | Cindy Pritzker, Inc., Lois F Rosenfield, Maurice Rosenfield |
 | advertising | Jon Wilner |
 | assistant company manager | Jill Hurwitz |
 | associate producer | Eugene V Wolsk |
@@ -825,6 +1167,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Amy Pell |
+| Production Stage Manager | Steven Zweigbaum |
+| Stage Manager | Arturo E Porazzi |
 | assistant stage manager | Amy Pell |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Arturo E Porazzi |
@@ -839,6 +1184,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the film | MGM |
+| Book Adaptation | Adolph Green, Betty Comden |
+| Lyrics | Arthur Freed |
+| Lyrics for "Blue Prelude" | Gordon Jenkins |
+| Lyrics for "Love Is Where You Find It" | Gus Kahn |
+| Lyrics for "Moses Supposes" | Adolph Green, Betty Comden |
+| Lyrics for "Takin' Miss Mary to the Ball" | Edward Heyman |
+| Music | Nacio Herb Brown |
+| Music Arrangements | Stanley Lebowsky |
+| Music for "Blue Prelude" | Al Bishop |
+| Music for "Hub Bub" | Stanley Lebowsky |
+| Music for "Moses Supposes" | Roger Edens |
+| Photographer | Kenn Duncan, Richard Avedon |
+| Royal Rascal sequence and Cosmo Mood Music | Michael Dansicker |
+| Screenplay | Adolph Green, Betty Comden |
 | film sequences | Gordon Willis |
 | music contractor | Mel Rodnon |
 | music preparation supervisor | Mathilde Pincus |
@@ -888,12 +1248,8 @@ Don and Lina take diction courses in order to perfect their speech for their upc
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

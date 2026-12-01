@@ -170,12 +170,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Royal Rompel"
+      person_id: "pbp-royalrompel"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Arthur Pierson"
+      person_id: "7238"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Pierson"
       person_id: "7238"
     - department: "design"
@@ -186,8 +197,22 @@ people:
       role: "costume designer"
       name: "Kenn Barr"
       person_id: "63272"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Horace Armistead"
+      person_id: "47264"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kenn Barr"
+      person_id: "63272"
   producers:
     - role: "producer"
+      name: "David Silberman"
+      person_id: "22290"
+    - role: "Producer"
+      name: "L. Daniel Blank"
+      person_id: "pbp-ldanielblank"
+    - role: "Producer"
       name: "David Silberman"
       person_id: "22290"
   crew: []
@@ -255,6 +280,7 @@ sources:
 | --- | --- |
 | Opened | 1942-04-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-04-25 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -280,6 +306,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Nick Dennis |
 | Ensemble | Pitt Herbert |
 | Ensemble | Rompel |
+| Ensemble | Royal Rompel |
 | Gabby Martin | Taylor Holmes |
 | Jean Martin | Ruth Weston |
 | Joey Smithers | Edwin Philips |
@@ -297,6 +324,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -305,12 +336,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Pierson |
 | director | Arthur Pierson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kenn Barr |
+| Scenic Design | Horace Armistead |
 | costume designer | Kenn Barr |
 | scenic designer | Horace Armistead |
 
@@ -318,6 +352,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | David Silberman, L. Daniel Blank |
 | producer | David Silberman |
 
 ## Stage Crew
@@ -332,6 +367,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jo Eisinger, Judson O'Donnell |
 | playwright | Judson O'Donnell |
 
 ## Box Office

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-04-07"
   opening: "1979-04-17"
   closing: "1979-10-27"
 counts:
-  previews: null
+  previews: 9
   performances: 223
   intermissions: 0
 runtime_minutes: null
@@ -135,12 +135,59 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dr. Barr"
+      performer: "James Higgins"
+      person_id: "pbp-jameshiggins"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ken Harrison"
+      performer: "Richard DeFabees"
+      person_id: "92652"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Scott; Mrs. Boyle; Sister Anderson"
+      performer: "Catherine Gaffigan"
+      person_id: "15373"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrew Eden; Dr. Paul Travers; Peter Kershaw; Philip Hill"
+      performer: "Edmond Genest"
+      person_id: "27253"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Emerson; Mr. Justice Millhouse"
+      performer: "James Higgins"
+      person_id: "pbp-jameshiggins"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Barr"
+      performer: "Russell Leib"
+      person_id: "96971"
+      covers: null
+      start: null
+      end: null
+    - character: "Kay Sadler"
+      performer: "Dianne Trulock"
+      person_id: "23429"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Lindsay Hogg"
+      person_id: "78903"
+    - department: "direction"
+      role: "Director"
       name: "Michael Lindsay Hogg"
       person_id: "78903"
     - department: "design"
@@ -155,6 +202,18 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alan Tagg"
+      person_id: "1944"
+    - department: "design"
+      role: "Costume Design"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -162,6 +221,15 @@ people:
     - role: "producer (by arrangement with)"
       name: "Mermaid Theatre Trust"
       person_id: "78278"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Ray Cooney"
+      person_id: "91493"
   crew:
     - role: "stage manager"
       name: "Cathy B Blaser"
@@ -172,8 +240,29 @@ people:
     - role: "production stage manager"
       name: "Martin Herzer"
       person_id: "75273"
+    - role: "Production Stage Manager"
+      name: "Martin Herzer"
+      person_id: "75273"
+    - role: "Stage Manager"
+      name: "Cathy B Blaser"
+      person_id: "15512"
+    - role: "Assistant Stage Manager"
+      name: "Dianne Trulock"
+      person_id: "23429"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Edmond Genest"
+      person_id: "27253"
+      character: "Dr. Barr"
+    - role: "Replacement Performer"
+      name: "FJ O'Neil"
+      person_id: "33335"
+      character: "Dr. Barr; Mr. Justice Millhouse"
+    - role: "Replacement Performer"
+      name: "James Higgins"
+      person_id: "pbp-jameshiggins"
+      character: "Mr. Justice Millhouse"
 box_office:
   source: null
   first_week: null
@@ -233,11 +322,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -279,7 +365,8 @@ Whose Life is it Anyway? a novel adaptation by David Benedictus
 | Field | Value |
 | --- | --- |
 | Opened | 1979-04-17 |
-| Previewed from | — |
+| Previewed from | 1979-04-07 |
+| Previews | 9 |
 | Closed | 1979-10-27 |
 | Performances | 223 |
 | Intermissions | 0 |
@@ -296,6 +383,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Andrew Eden | Richard DeFabees |
+| Dr. Barr | James Higgins |
 | Dr. Emerson | Philip Bosco |
 | Dr. Paul Travers | Edmond Genest |
 | Dr. Paul Travers | Peter McRobbie |
@@ -315,7 +403,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrew Eden; Dr. Paul Travers; Peter Kershaw; Philip Hill | Edmond Genest | Understudy/Swing |
+| Dr. Barr | Russell Leib | Understudy/Swing |
+| Dr. Emerson; Mr. Justice Millhouse | James Higgins | Understudy/Swing |
+| Dr. Scott; Mrs. Boyle; Sister Anderson | Catherine Gaffigan | Understudy/Swing |
+| Kay Sadler | Dianne Trulock | Understudy/Swing |
+| Ken Harrison | Richard DeFabees | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Barr | Edmond Genest | Replacement Performer |
+| Dr. Barr; Mr. Justice Millhouse | FJ O'Neil | Replacement Performer |
+| Mr. Justice Millhouse | James Higgins | Replacement Performer |
 
 ## Music
 
@@ -325,12 +428,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Lindsay Hogg |
 | director | Michael Lindsay Hogg |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Pearl Somner |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Alan Tagg |
 | costume designer | Pearl Somner |
 | lighting designer | Tharon Musser |
 | scenic designer | Alan Tagg |
@@ -339,6 +446,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
+| Casting | Barry Moss, Julie Hughes, Theatre Now, Inc. |
+| Company Manager | Laurel Ann Wilson |
+| General Manager | Jose Véga |
+| Press Representative | Bill Evans, Claudia McAllister, Howard Atlee, Jim Baldassare |
+| Producer | Emanuel Azenberg, James M Nederlander, Ray Cooney |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Barry Moss |
 | company manager | Laurel Ann Wilson |
@@ -351,6 +464,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Dianne Trulock |
+| Production Stage Manager | Martin Herzer |
+| Stage Manager | Cathy B Blaser |
 | assistant stage manager | Dianne Trulock |
 | production stage manager | Martin Herzer |
 | stage manager | Cathy B Blaser |
@@ -363,6 +479,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Cover Art | Frank Verlizzo |
+| Photographer | Martha Swope |
+| Produced by Arrangement with | Mermaid Theatre Trust |
+| Production Assistant | Gary M Zabinski |
+| Technical Supervisor | Arthur P Siccardi |
+| Writer | Brian Clark |
 | assistant to mr. nederlander | Stewart F Lane |
 | playwright | Brian Clark |
 | production assistant | Gary Zabinski |
@@ -395,15 +517,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

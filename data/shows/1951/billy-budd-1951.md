@@ -212,6 +212,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Judson Pratt"
+      person_id: "60756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles Carshon"
+      person_id: "16058"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -224,6 +238,10 @@ people:
       role: "assistant to the director"
       name: "Ruth Bedford"
       person_id: "97054"
+    - department: "direction"
+      role: "Director"
+      name: "Norris Houghton"
+      person_id: "85540"
     - department: "design"
       role: "wig designer"
       name: "Alfred Barris"
@@ -236,8 +254,26 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Wig Design"
+      name: "Alfred Barris"
+      person_id: "2867"
   producers:
     - role: "producer"
+      name: "Anthony B Farrell"
+      person_id: "6123"
+    - role: "Producer"
+      name: "Chandler Cowles"
+      person_id: "15796"
+    - role: "Producer"
       name: "Anthony B Farrell"
       person_id: "6123"
   crew:
@@ -247,8 +283,22 @@ people:
     - role: "assistant stage manager"
       name: "William Armitage"
       person_id: "110188"
+    - role: "General Stage Manager"
+      name: "Bob Margulies"
+      person_id: "12079"
+    - role: "Assistant Stage Manager"
+      name: "William Armitage"
+      person_id: "110188"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Bill Froelich"
+      person_id: "11128"
+      character: "Sailor"
+    - role: "Replacement Performer"
+      name: "Robert Dudley"
+      person_id: "94010"
+      character: "Stoll"
 box_office:
   source: null
   first_week: null
@@ -317,6 +367,7 @@ Billy Budd is a play by Louis O. Coxe and Robert H. Chapman based on Herman Melv
 | --- | --- |
 | Opened | 1951-02-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-05-12 |
 | Performances | 105 |
 | Intermissions | 0 |
@@ -358,12 +409,21 @@ No pre-Broadway engagement recorded.
 | Surgeon | Winston Ross |
 | Talbot | James Daly |
 | The Dansker | George Fells |
+| Unnamed role | Charles Carshon |
+| Unnamed role | Judson Pratt |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Sailor | Bill Froelich | Replacement Performer |
+| Stoll | Robert Dudley | Replacement Performer |
 
 ## Music
 
@@ -373,6 +433,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Norris Houghton |
 | assistant to the director | Ruth Bedford |
 | director | Norris Houghton |
 
@@ -380,6 +441,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Scenic Design | Paul Morrison |
+| Wig Design | Alfred Barris |
 | costume designer | Ruth Morley |
 | scenic designer | Paul Morrison |
 | wig designer | Alfred Barris |
@@ -388,6 +452,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Paul Groll |
+| Press Representative | Dorothy Ross, George Ross |
+| Producer | Anthony B Farrell, Chandler Cowles |
 | general manager | Paul Groll |
 | press representative | Dorothy Ross |
 | producer | Anthony B Farrell |
@@ -396,6 +463,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Armitage |
+| General Stage Manager | Bob Margulies |
 | assistant stage manager | William Armitage |
 | general stage manager | Bob Margulies |
 
@@ -407,6 +476,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel | Herman Melville |
+| Costumes | Brooks Costume Company |
+| Production Supervisor | David Kanter |
+| Writer | Louis O Coxe, Robert Chapman |
 | assistant to mr. morrison | Richard Burns |
 | playwright | Louis O Coxe |
 | production associate | Benet Segal |

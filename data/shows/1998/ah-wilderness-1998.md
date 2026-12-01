@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-02-19"
   opening: "1998-03-18"
   closing: "1998-05-03"
 counts:
-  previews: null
+  previews: 30
   performances: 54
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1998-03-18"
       end: "1998-05-03"
@@ -170,7 +170,50 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Arthur"
+      performer: "Dylan Chalfy"
+      person_id: "25999"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Nat Miller; Sid Davis"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      covers: null
+      start: null
+      end: null
+    - character: "Essie Miller; Lily Miller"
+      performer: "Susan Pellegrino"
+      person_id: "102158"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur; Richard Miller; Wint Selby"
+      performer: "Joshua Wade Miller"
+      person_id: "60378"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle; Mildred Miller; Muriel McComber; Norah"
+      performer: "Emily Bergl"
+      person_id: "30669"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Miller"
+      performer: "Casey Klein"
+      person_id: "15239"
+      covers: null
+      start: null
+      end: null
+    - character: "Bartender; David McComber; Salesman"
+      performer: "Edward James Hyland"
+      person_id: "28019"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -194,6 +237,26 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing & Special Projects"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "costume designer"
       name: "Dunya Ramicova"
@@ -214,7 +277,53 @@ people:
       role: "scenic designer"
       name: "Thomas Lynch"
       person_id: "104615"
-  producers: []
+    - department: "design"
+      role: "Costume Design"
+      name: "Dunya Ramicova"
+      person_id: "25945"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Matthew Bliss"
+      person_id: "pbp-matthewbliss"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Curtis Wallen"
+      person_id: "pbp-curtiswallen"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Loren Bevans"
+      person_id: "pbp-lorenbevans"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Traci Klainer"
+      person_id: "106052"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Ken Travis"
+      person_id: "63239"
+  producers:
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "lct production manager"
       name: "Jeff Hamlin"
@@ -225,6 +334,15 @@ people:
     - role: "stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Assistant Stage Manager"
+      name: "Lisa Iacucci"
+      person_id: "67999"
   orchestra: []
   replacements: []
 box_office:
@@ -340,11 +458,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -372,7 +487,7 @@ sources:
 
 # Ah, Wilderness!
 
-*Revival play · opened 18 March 1998 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 18 March 1998 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -384,12 +499,13 @@ The play was successful in its first Broadway production and the touring product
 | Field | Value |
 | --- | --- |
 | Opened | 1998-03-18 |
-| Previewed from | — |
+| Previewed from | 1998-02-19 |
+| Previews | 30 |
 | Closed | 1998-05-03 |
 | Performances | 54 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -400,6 +516,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Arthur | Dylan Chalfy |
 | Arthur Miller | Dylan Chalfy |
 | Bartender | Steven Marcus |
 | Belle | Jenn Thompson |
@@ -425,7 +542,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur; Richard Miller; Wint Selby | Joshua Wade Miller | Understudy/Swing |
+| Bartender; David McComber; Salesman | Edward James Hyland | Understudy/Swing |
+| Belle; Mildred Miller; Muriel McComber; Norah | Emily Bergl | Understudy/Swing |
+| Essie Miller; Lily Miller | Susan Pellegrino | Understudy/Swing |
+| Nat Miller; Sid Davis | Jack Davidson | Understudy/Swing |
+| Tommy Miller | Casey Klein | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -437,6 +565,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Daniel Sullivan |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing & Special Projects | Thomas Cott |
 | director | Daniel Sullivan |
 | lct casting director | Daniel Swee |
 | lct director of development | Hattie K Jutagir |
@@ -446,6 +579,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Loren Bevans |
+| Assistant Lighting Design | Traci Klainer |
+| Assistant Lighting Designer | Karen Spahn |
+| Assistant Set Designer | Curtis Wallen, Matthew Bliss |
+| Assistant Sound Designer | Ken Travis |
+| Costume Design | Dunya Ramicova |
+| Lighting Design | Peter Kaczorowski |
+| Sound Design | Scott Lehrer |
+| Wig Design | Paul Huntley |
 | costume designer | Dunya Ramicova |
 | lighting designer | Peter Kaczorowski |
 | scenic designer | Thomas Lynch |
@@ -456,6 +598,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Casting Associate | Cindy Tolan |
+| Company Manager | Mala Yee Mosher |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | company manager | Mala Mosher |
 | lct general manager | Steven C Callahan |
@@ -465,6 +614,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lisa Iacucci |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Roy Harris |
 | assistant stage manager | Lisa Iacucci |
 | lct production manager | Jeff Hamlin |
 | stage manager | Roy Harris |
@@ -477,6 +629,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Dramaturg | Anne Cattaneo |
+| Music Arrangements | Stanley Silverman |
+| Original Music | Stanley Silverman |
+| Photographer | Joan Marcus |
+| Playwright | Eugene O'Neill |
+| Set Design | Thomas Lynch |
+| Vocal Coach | Charlotte Fleck |
 | lct dramaturg | Anne Cattaneo |
 | playwright | Eugene O'Neill |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -520,14 +679,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-10-09"
   opening: "1961-10-10"
   closing: "1963-01-26"
 counts:
@@ -395,7 +395,185 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Terry Saunders"
+      person_id: "103582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hermione Gingold"
+      person_id: "46876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marc Hertsens"
+      person_id: "72007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marceline Decker"
+      person_id: "72103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Porter"
+      performer: "Burt Bier"
+      person_id: "13539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cafe Arab; Ensemble"
+      performer: "Renato Cibelli"
+      person_id: "92137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Wedding Couple (Groom)"
+      performer: "Jose Gutierrez"
+      person_id: "59308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Policeman"
+      performer: "Ron Holgate"
+      person_id: "95631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Wedding Couple (Bride)"
+      performer: "Linda Howe"
+      person_id: "67765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cantor; Ensemble"
+      performer: "David London"
+      person_id: "22002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ed Mastin"
+      person_id: "pbp-edmastin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Wedding Couple (Groom)"
+      performer: "Michael Nestor"
+      person_id: "79010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cantor; Ensemble"
+      performer: "Louis Polacek"
+      person_id: "69226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Man of the Moshav"
+      performer: "Arthur Tookoyan"
+      person_id: "7351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Maid of Honor"
+      performer: "Matt Turney"
+      person_id: "76636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Wedding Couple (Bride)"
+      performer: "Jane Zachary"
+      person_id: "52811"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ruth"
+      performer: "Rose Ingraham"
+      person_id: "96135"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Perlman; Mrs. Weinstein"
+      performer: "Marceline Decker"
+      person_id: "72103"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Weiss"
+      performer: "Diane Goldberg"
+      person_id: "23379"
+      covers: null
+      start: null
+      end: null
+    - character: "Shepherd Boy; Zipporah"
+      performer: "Penny Ann Green"
+      person_id: "88767"
+      covers: null
+      start: null
+      end: null
+    - character: "David"
+      performer: "Ron Holgate"
+      person_id: "95631"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Horowitz"
+      performer: "David London"
+      person_id: "22002"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Breslin; Mrs. Kessler"
+      performer: "Terry Marone"
+      person_id: "103572"
+      covers: null
+      start: null
+      end: null
+    - character: "Adi"
+      performer: "Eddie Roll"
+      person_id: "26810"
+      covers: null
+      start: null
+      end: null
+    - character: "Phil"
+      performer: "Robert Rue"
+      person_id: "94761"
+      covers: null
+      start: null
+      end: null
+    - character: "Barbara"
+      performer: "Sandra Stahl"
+      person_id: "98514"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Segal; Mrs. Strauss"
+      performer: "Marilyn Stark"
+      person_id: "73881"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -423,12 +601,44 @@ people:
       role: "assistant conductor"
       name: "Theodore Saidenberg"
       person_id: "104191"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Goberman"
+      person_id: "77335"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Theodore Saidenberg"
+      person_id: "104191"
+    - department: "music"
+      role: "Musical Director"
+      name: "Theodore Saidenberg"
+      person_id: "104191"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Eddie Sauter"
+      person_id: "26814"
+    - department: "music"
+      role: "Choral Music Arrangements"
+      name: "Robert DeCormier"
+      person_id: "93973"
     - department: "direction"
       role: "director (staging)"
       name: "Albert Marre"
       person_id: "2158"
     - department: "direction"
       role: "choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "Staging"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "direction"
+      role: "Choreographer"
       name: "Donald Saddler"
       person_id: "24365"
     - department: "design"
@@ -439,16 +649,147 @@ people:
       role: "hair designer"
       name: "Samye Van"
       person_id: "98434"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair Design"
+      name: "Samye Van"
+      person_id: "98434"
   producers:
     - role: "producer"
       name: "Gerard Oestreicher"
       person_id: "40044"
+    - role: "Producer"
+      name: "Gerald Oestreicher"
+      person_id: "39923"
   crew:
     - role: "stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Stage Manager"
+      name: "Burry Fredrik"
+      person_id: "13535"
+    - role: "Assistant Stage Manager"
+      name: "Marnel Sumner"
+      person_id: "74908"
+    - role: "Assistant Stage Manager"
+      name: "John Ford"
+      person_id: "90518"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Grigas"
+      person_id: "57594"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Michel Stuart"
+      person_id: "79367"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Mona Tritsch"
+      person_id: "81629"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Bella Shalom"
+      person_id: "9051"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "John Ford"
+      person_id: "90518"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Angela Tobias"
+      person_id: "pbp-angelatobias"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ralph Farnsworth"
+      person_id: "pbp-ralphfarnsworth"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "George Zima"
+      person_id: "39638"
+      character: "Ensemble; Adi"
+    - role: "Replacement Performer"
+      name: "Ted Forlow"
+      person_id: "103205"
+      character: "Ensemble; Adi; David"
+    - role: "Replacement Performer"
+      name: "John Smolko"
+      person_id: "58572"
+      character: "Ensemble; Adi; David"
+    - role: "Replacement Performer"
+      name: "Nancy Haywood"
+      person_id: "83497"
+      character: "Ensemble; Barbara"
+    - role: "Replacement Performer"
+      name: "Mary Hinkson"
+      person_id: "75867"
+      character: "Ensemble; Maid of Honor"
+    - role: "Replacement Performer"
+      name: "George Smiley"
+      person_id: "pbp-georgesmiley"
+      character: "Ensemble; Porter"
+    - role: "Replacement Performer"
+      name: "Sybil Scotford"
+      person_id: "102479"
+      character: "Ensemble; Wedding Couple (Bride)"
+    - role: "Replacement Performer"
+      name: "Jane Meserve"
+      person_id: "pbp-janemeserve"
+      character: "Ensemble; Wedding Couple (Bride)"
+    - role: "Replacement Performer"
+      name: "Judith Younger"
+      person_id: "pbp-judithyounger"
+      character: "Ensemble; Wedding Couple (Bride)"
+    - role: "Replacement Performer"
+      name: "Gerald Cardoni"
+      person_id: "39855"
+      character: "Man of the Moshav; Policeman"
+    - role: "Replacement Performer"
+      name: "Patti Winston"
+      person_id: "87371"
+      character: "Mrs. Perlman; Mrs. Weinstein"
+    - role: "Replacement Performer"
+      name: "Bruce MacKay"
+      person_id: "13213"
+      character: "Phil"
+    - role: "Replacement Performer"
+      name: "Marilyn Stark"
+      person_id: "73881"
+      character: "Shepherd Girl"
+    - role: "Replacement Performer"
+      name: "Judith Haskell"
+      person_id: "60699"
+      character: "The Guide"
+    - role: "Replacement Performer"
+      name: "Penny Ann Green"
+      person_id: "88767"
+      character: "Wedding Couple (Bride)"
+    - role: "Replacement Performer"
+      name: "Ceil Delli"
+      person_id: "15694"
+      character: "Zipporah"
+    - role: "Replacement Performer"
+      name: "Gerrianne Raphael"
+      person_id: "40088"
+      character: "Zipporah"
 box_office:
   source: null
   first_week: null
@@ -553,11 +894,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -593,7 +932,8 @@ Milk and Honey is a musical with a book by Don Appell and music and lyrics by Je
 | Field | Value |
 | --- | --- |
 | Opened | 1961-10-10 |
-| Previewed from | — |
+| Previewed from | 1961-10-09 |
+| Previews | unknown |
 | Closed | 1963-01-26 |
 | Performances | 543 |
 | Intermissions | 1 |
@@ -612,7 +952,10 @@ No pre-Broadway engagement recorded.
 | Adi | Juki Arkin |
 | Barbara | Lanna Saunders |
 | Cafe Arab | Renato Cibelli |
+| Cafe Arab; Ensemble | Renato Cibelli |
 | Cantor | David London |
+| Cantor; Ensemble | David London |
+| Cantor; Ensemble | Louis Polacek |
 | Clara Weiss | Molly Picon |
 | David | Tommy Rall |
 | Ensemble | Stuart Hodes |
@@ -643,6 +986,15 @@ No pre-Broadway engagement recorded.
 | Ensemble | Penny Ann Green |
 | Ensemble | Robert Rue |
 | Ensemble | Sandra Stahl |
+| Ensemble | Ed Mastin |
+| Ensemble; Maid of Honor | Matt Turney |
+| Ensemble; Man of the Moshav | Arthur Tookoyan |
+| Ensemble; Policeman | Ron Holgate |
+| Ensemble; Porter | Burt Bier |
+| Ensemble; Wedding Couple (Bride) | Jane Zachary |
+| Ensemble; Wedding Couple (Bride) | Linda Howe |
+| Ensemble; Wedding Couple (Groom) | Jose Gutierrez |
+| Ensemble; Wedding Couple (Groom) | Michael Nestor |
 | Mr. Horowitz | Reuben Singer |
 | Mrs. Breslin | Rose Lischner |
 | Mrs. Kessler | Ceil Delli |
@@ -657,6 +1009,10 @@ No pre-Broadway engagement recorded.
 | Ruth | Rose Ingraham |
 | Shepherd Boy | Johnny Borden |
 | The Guide | Ellen Berse |
+| Unnamed role | Terry Saunders |
+| Unnamed role | Hermione Gingold |
+| Unnamed role | Marc Hertsens |
+| Unnamed role | Marceline Decker |
 | Wedding Couple (Bride) | Linda Howe |
 | Wedding Couple (Groom) | Jose Gutierrez |
 | Wedding Couple (Groom) | Michael Nestor |
@@ -666,12 +1022,57 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adi | Eddie Roll | Understudy/Swing |
+| Barbara | Sandra Stahl | Understudy/Swing |
+| David | Ron Holgate | Understudy/Swing |
+| Mr. Horowitz | David London | Understudy/Swing |
+| Mrs. Breslin; Mrs. Kessler | Terry Marone | Understudy/Swing |
+| Mrs. Perlman; Mrs. Weinstein | Marceline Decker | Understudy/Swing |
+| Mrs. Segal; Mrs. Strauss | Marilyn Stark | Understudy/Swing |
+| Mrs. Weiss | Diane Goldberg | Understudy/Swing |
+| Phil | Robert Rue | Understudy/Swing |
+| Ruth | Rose Ingraham | Understudy/Swing |
+| Shepherd Boy; Zipporah | Penny Ann Green | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | John Grigas | Replacement Performer |
+| Ensemble | Michel Stuart | Replacement Performer |
+| Ensemble | Mona Tritsch | Replacement Performer |
+| Ensemble | Bella Shalom | Replacement Performer |
+| Ensemble | John Ford | Replacement Performer |
+| Ensemble | Angela Tobias | Replacement Performer |
+| Ensemble | Ralph Farnsworth | Replacement Performer |
+| Ensemble; Adi | George Zima | Replacement Performer |
+| Ensemble; Adi; David | Ted Forlow | Replacement Performer |
+| Ensemble; Adi; David | John Smolko | Replacement Performer |
+| Ensemble; Barbara | Nancy Haywood | Replacement Performer |
+| Ensemble; Maid of Honor | Mary Hinkson | Replacement Performer |
+| Ensemble; Porter | George Smiley | Replacement Performer |
+| Ensemble; Wedding Couple (Bride) | Sybil Scotford | Replacement Performer |
+| Ensemble; Wedding Couple (Bride) | Jane Meserve | Replacement Performer |
+| Ensemble; Wedding Couple (Bride) | Judith Younger | Replacement Performer |
+| Man of the Moshav; Policeman | Gerald Cardoni | Replacement Performer |
+| Mrs. Perlman; Mrs. Weinstein | Patti Winston | Replacement Performer |
+| Phil | Bruce MacKay | Replacement Performer |
+| Shepherd Girl | Marilyn Stark | Replacement Performer |
+| The Guide | Judith Haskell | Replacement Performer |
+| Wedding Couple (Bride) | Penny Ann Green | Replacement Performer |
+| Zipporah | Ceil Delli | Replacement Performer |
+| Zipporah | Gerrianne Raphael | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Theodore Saidenberg |
+| Choral Music Arrangements | Robert DeCormier |
+| Musical Director | Max Goberman, Theodore Saidenberg |
+| Orchestrator | Eddie Sauter, Hershy Kay |
 | assistant conductor | Theodore Saidenberg |
 | composer | Jerry Herman |
 | dance music arranger | Genevieve Pitot |
@@ -683,6 +1084,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Donald Saddler |
+| Staging | Albert Marre |
 | choreographer | Donald Saddler |
 | director (staging) | Albert Marre |
 
@@ -690,6 +1093,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Hair Design | Samye Van |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
+| Sound Design | Jack Mann |
 | costume designer | Miles White |
 | hair designer | Samye Van |
 
@@ -697,6 +1105,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Brownstone Associates |
+| Casting | Louis Criss |
+| Company Manager | Sam Handelsman |
+| General Manager | Philip Adler |
+| General Press Representative | Dick Weaver, Reuben Rabinovitch |
+| Producer | Gerald Oestreicher |
 | advertising | Brownstone Associates |
 | casting | Louis Criss |
 | company manager | SM Handelsman |
@@ -708,6 +1122,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Ford, Marnel Sumner |
+| Production Stage Manager | James S Gelb |
+| Stage Manager | Burry Fredrik |
 | stage manager | Marnel Sumner |
 
 ## Orchestra
@@ -718,6 +1135,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Don Appell |
+| Dance Arrangements | Genevieve Pitot |
+| Ethnic Dance Advisor | Juki Arkin |
+| Lyrics | Jerry Herman |
+| Music | Jerry Herman |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Supervisor Copyist | Lilette Hindin |
 | assistant to mr. bay | Joe Weishar |
 | assistant to mr. saddler | Stuart Hodes |
 | assistant to mr. white | Connie Ross |
@@ -766,14 +1190,13 @@ At Lydda Airport, the touring widows are preparing to board the plane home. Phil
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

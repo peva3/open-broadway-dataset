@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1950-09-28"
       end: "1951-08-11"
@@ -142,6 +142,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "John Colgate"
+      performer: "King Calder"
+      person_id: "pbp-kingcalder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Dodd"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will Quigley"
+      performer: "Charles P Thompson"
+      person_id: "16819"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,6 +171,10 @@ people:
       role: "director (staging)"
       name: "Meredith"
       person_id: "13490"
+    - department: "direction"
+      role: "Staging"
+      name: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -158,15 +183,42 @@ people:
       role: "costume designer"
       name: "Natalie Barth Walker"
       person_id: "83782"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Natalie Barth Walker"
+      person_id: "83782"
   producers:
     - role: "producer"
       name: "Malcolm Pearson"
       person_id: "71783"
+    - role: "Producer"
+      name: "Courtney Burr"
+      person_id: "19901"
+    - role: "Producer"
+      name: "Malcolm L Pearson"
+      person_id: "71769"
   crew:
     - role: "stage manager"
       name: "Charles Durand"
       person_id: "16204"
     - role: "assistant stage manager"
+      name: "Jack Weston"
+      person_id: "50744"
+    - role: "Stage Manager"
+      name: "Charles Durand"
+      person_id: "16204"
+    - role: "Assistant Stage Manager"
+      name: "Richard Ewell"
+      person_id: "92700"
+    - role: "Assistant Stage Manager"
       name: "Jack Weston"
       person_id: "50744"
   orchestra: []
@@ -245,7 +297,7 @@ sources:
 
 # Season in the Sun
 
-*Original play · opened 28 September 1950 at the Cort Theatre (Broadway), New York*
+*Original play · opened 28 September 1950 at the Cort Theatre, New York*
 
 ## Run
 
@@ -253,11 +305,12 @@ sources:
 | --- | --- |
 | Opened | 1950-09-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-08-11 |
 | Performances | 367 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -270,12 +323,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | An Unidentified Woman | Maggie Gould |
 | Arthur Dodd | Anthony Ross |
+| Arthur Dodd | Anthony Ross |
 | Billy Crane | Eugene Steiner |
 | Charles Farber | George Ives |
 | Deedy Barton | Joan Diener |
 | Emily Crane | Nancy Kelly |
 | George Crane | Richard Whorf |
 | John Colgate | Calder |
+| John Colgate | King Calder |
 | Mae Jermyn | Grace Valentine |
 | Marcia Crane | Kathy Chapman |
 | Messenger Boy | Stanley Martin |
@@ -283,6 +338,7 @@ No pre-Broadway engagement recorded.
 | Molly Burden | Paula Laurence |
 | Paul Anderson | Eddie Mayehoff |
 | Virginia Anderson | Doreen Lang |
+| Will Quigley | Charles P Thompson |
 | Will Quigley | Charles Thompson |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -290,6 +346,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -299,12 +359,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Burgess Meredith |
 | director (staging) | Meredith |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Natalie Barth Walker |
+| Lighting Design | Boris Aronson |
+| Scenic Design | Boris Aronson |
 | costume designer | Natalie Barth Walker |
 | scenic designer | Boris Aronson |
 
@@ -312,6 +376,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Marian Byram, Phyllis Perlman |
+| Producer | Courtney Burr, Malcolm L Pearson |
 | press representative | Phyllis Perlman |
 | producer | Malcolm Pearson |
 
@@ -319,6 +385,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jack Weston, Richard Ewell |
+| Stage Manager | Charles Durand |
 | assistant stage manager | Jack Weston |
 | stage manager | Charles Durand |
 
@@ -330,6 +398,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Wolcott Gibbs |
 | playwright | Wolcott Gibbs |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |

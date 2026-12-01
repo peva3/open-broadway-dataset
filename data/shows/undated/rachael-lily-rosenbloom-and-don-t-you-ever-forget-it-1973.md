@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "never-opened"
 dates:
-  preview_start: null
+  preview_start: "1973-11-26"
   opening: "1973-12-01"
   closing: "1973-12-01"
 counts:
@@ -136,6 +136,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Musical Supervisor"
+      performer: "Gordon Lowry Harrell"
+      person_id: "41310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Andre De Shields"
+      person_id: "4528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jozella Reed"
+      person_id: "60573"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -148,6 +169,14 @@ people:
       role: "composer"
       name: "Paul Jabara"
       person_id: "87716"
+    - department: "music"
+      role: "Lyricist"
+      name: "Paul Issa"
+      person_id: "pbp-paulissa"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Debin"
+      person_id: "pbp-daviddebin"
     - department: "direction"
       role: "choreographer (supervision)"
       name: "Grover Dale"
@@ -160,6 +189,18 @@ people:
       role: "choreographer"
       name: "Tony Stevens"
       person_id: "105971"
+    - department: "direction"
+      role: "Director"
+      name: "Tom Eyen"
+      person_id: "105381"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Tony Stevens"
+      person_id: "105971"
+    - department: "direction"
+      role: "Choreography Supervisor"
+      name: "Grover Dale"
+      person_id: "42124"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -176,6 +217,22 @@ people:
       role: "scenic designer"
       name: "Robin Wagner"
       person_id: "95189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -183,8 +240,17 @@ people:
     - role: "producer"
       name: "Robert Stigwood"
       person_id: "94850"
+    - role: "Producer"
+      name: "Ahmet Ertegun"
+      person_id: "pbp-ahmetertegun"
+    - role: "Producer"
+      name: "Robert Stigwood"
+      person_id: "94850"
   crew:
     - role: "production stage manager"
+      name: "William Schill"
+      person_id: "111460"
+    - role: "Stage Manager"
       name: "William Schill"
       person_id: "111460"
   orchestra: []
@@ -223,7 +289,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -250,7 +316,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1973-12-01 |
-| Previewed from | — |
+| Previewed from | 1973-11-26 |
+| Previews | unknown |
 | Closed | 1973-12-01 |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -266,10 +333,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Musical Supervisor | Gordon Lowry Harrell |
 | Performer | Thomas Walsh |
 | Performer | Wayne Cilento |
 | Performer | Carole Bishop |
 | Performer | Ellen Greene |
+| Performer | Andre De Shields |
 | Performer | Anita Morris |
 | Performer | Jane Robertson |
 | Performer | Jozella Reed |
@@ -281,6 +350,7 @@ No pre-Broadway engagement recorded.
 | Performer | Paul Jabara |
 | Performer | Rhonda Farber |
 | Performer | Richard Cooper Bayne |
+| Unnamed role | Jozella Reed |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -288,10 +358,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Lyricist | David Debin, Paul Issa |
 | composer | Paul Jabara |
 | musical director | Gordon Lowry Harrell |
 
@@ -299,6 +374,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Tony Stevens |
+| Choreography Supervisor | Grover Dale |
+| Director | Tom Eyen |
 | choreographer | Tony Stevens |
 | choreographer (supervision) | Grover Dale |
 | director | Tom Eyen |
@@ -307,6 +385,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph G Aulisi |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Robin Wagner |
+| Sound Design | Abe Jacob |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Jules Fisher |
 | scenic designer | Robin Wagner |
@@ -316,6 +398,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press | Harriett Trachtenberg |
+| Press Representative | Betty Lee Hunt |
+| Producer | Ahmet Ertegun, Robert Stigwood |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Harriett Trachtenberg |
 | producer | Robert Stigwood |
@@ -324,6 +409,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | William Schill |
 | production stage manager | William Schill |
 
 ## Orchestra
@@ -332,7 +418,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Paul Jabara, Tom Eyen |
+| Lyrics | Paul Jabara |
+| Music | Paul Jabara |
 
 ## Box Office
 
@@ -352,7 +442,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

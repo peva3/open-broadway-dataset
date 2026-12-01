@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-01-10"
-  closing: null
+  closing: "1933-01-31"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1933-01-10"
-      end: null
+      end: "1933-01-31"
       note: null
   pre_broadway:
     flagged: false
@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Grandma Jenkins"
+      performer: "Maud Durand"
+      person_id: "76866"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,12 +101,23 @@ people:
       role: "director (staging)"
       name: "Egon Brecher"
       person_id: "28710"
+    - department: "direction"
+      role: "Staging"
+      name: "Egon Brecher"
+      person_id: "28710"
     - department: "design"
       role: "scenic designer"
       name: "David S Gaither"
       person_id: "22235"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David S Gaither"
+      person_id: "22235"
   producers:
     - role: "producer"
+      name: "A C Mester"
+      person_id: "143"
+    - role: "Producer"
       name: "A C Mester"
       person_id: "143"
   crew: []
@@ -138,7 +156,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -168,12 +185,13 @@ sources:
 | --- | --- |
 | Opened | 1933-01-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-01-31 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -186,6 +204,7 @@ No pre-Broadway engagement recorded.
 | "Mel" Jenkins | John Griggs |
 | "Pap" Jenkins | Seth Arnold |
 | Grace Martin | Jacqueline Logan |
+| Grandma Jenkins | Maud Durand |
 | Grandma Jenkins | Maude Durand |
 | Greatgrandma Jenkins | Lida MacMillan |
 | Harry Martin | Houston Richards |
@@ -198,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -206,18 +229,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Egon Brecher |
 | director (staging) | Egon Brecher |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | David S Gaither |
 | scenic designer | David S Gaither |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | A C Mester |
 | producer | A C Mester |
 
 ## Stage Crew
@@ -232,6 +258,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edwin B Self |
 | playwright | Edwin B Self |
 
 ## Box Office
@@ -252,7 +279,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

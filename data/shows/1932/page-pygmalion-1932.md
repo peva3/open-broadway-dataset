@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-08-03"
-  closing: null
+  closing: "1932-08-31"
 counts:
   previews: null
   performances: 13
@@ -22,7 +22,7 @@ venues:
     - name: "Bijou Theatre"
       city: "New York"
       start: "1932-08-03"
-      end: null
+      end: "1932-08-31"
       note: null
   pre_broadway:
     flagged: false
@@ -94,8 +94,18 @@ people:
       role: "director (staging)"
       name: "Paul Porter"
       person_id: "87919"
+    - department: "direction"
+      role: "Staging"
+      name: "Paul Porter"
+      person_id: "87919"
   producers:
     - role: "producer"
+      name: "Alan Morrill"
+      person_id: "1888"
+    - role: "Producer"
+      name: "A.I.M Productions Corp."
+      person_id: "pbp-aimproductionscorp"
+    - role: "Producer"
       name: "Alan Morrill"
       person_id: "1888"
   crew: []
@@ -134,7 +144,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -164,12 +173,13 @@ sources:
 | --- | --- |
 | Opened | 1932-08-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-08-31 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Bijou Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -194,6 +204,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,6 +216,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Paul Porter |
 | director (staging) | Paul Porter |
 
 ## Design
@@ -212,6 +227,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | A.I.M Productions Corp., Alan Morrill |
 | producer | Alan Morrill |
 
 ## Stage Crew
@@ -226,6 +242,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Carl Henkle |
 | playwright | Carl Henkle |
 
 ## Box Office
@@ -246,7 +263,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

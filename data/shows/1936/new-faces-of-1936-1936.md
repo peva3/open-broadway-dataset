@@ -288,6 +288,18 @@ people:
       role: "musical director"
       name: "Ray Kavanaugh"
       person_id: "91551"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ray Kavanaugh"
+      person_id: "91551"
+    - department: "music"
+      role: "Orchestration"
+      name: "David Raksin"
+      person_id: "22177"
+    - department: "music"
+      role: "Orchestration"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "direction"
       role: "director (staging)"
       name: "Leonard Sillman"
@@ -296,16 +308,38 @@ people:
       role: "choreographer"
       name: "Ned McGurn"
       person_id: "84053"
+    - department: "direction"
+      role: "Staging"
+      name: "Leonard Sillman"
+      person_id: "66451"
+    - department: "direction"
+      role: "Choreography"
+      name: "Ned McGurn"
+      person_id: "84053"
     - department: "design"
       role: "scenic designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
     - role: "producer"
       name: "Leonard Sillman"
       person_id: "66451"
+    - role: "Producer"
+      name: "Leonard Sillman"
+      person_id: "66451"
   crew:
     - role: "stage manager"
+      name: "D Hallaran"
+      person_id: "20327"
+    - role: "Stage Manager"
       name: "D Hallaran"
       person_id: "20327"
   orchestra: []
@@ -371,6 +405,7 @@ sources:
 | --- | --- |
 | Opened | 1936-05-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1936-11-07 |
 | Performances | 193 |
 | Intermissions | 1 |
@@ -427,10 +462,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Ray Kavanaugh |
+| Orchestration | David Raksin, Hans Spialek |
 | composer | Joseph Meyer |
 | lyricist | June Sillman |
 | musical director | Ray Kavanaugh |
@@ -440,6 +481,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Ned McGurn |
+| Staging | Leonard Sillman |
 | choreographer | Ned McGurn |
 | director (staging) | Leonard Sillman |
 
@@ -447,12 +490,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | A C Mester |
+| General Manager | Arthur Hanna |
+| Press Representative | Milton Lazarus |
+| Producer | Leonard Sillman |
 | company manager | A C Mester |
 | general manager | Arthur Hanna |
 | press representative | Milton Lazarus |
@@ -462,6 +511,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | D Hallaran |
 | stage manager | D Hallaran |
 
 ## Orchestra
@@ -472,6 +522,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Bickley Reichner, Edward Heyman, Edwin Gilbert, June Carroll |
+| Music | Alexander Fogarty, Irvin Graham, Joseph Meyer |
+| Sketches | Edwin Gilbert, Everett Marcy, Mindret Lord |
+| Technical Staff | Nina Belmonte |
 | assistant to mr. sillman | June Sillman |
 | bookwriter | Everett Marcy |
 | technical advisor | Nina Belmonte |

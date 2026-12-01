@@ -152,12 +152,19 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Maurice Colbourne"
+      person_id: "77121"
   producers:
     - role: "producer (in association with)"
       name: "Barry Jones"
       person_id: "8546"
     - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
   crew: []
@@ -233,6 +240,7 @@ Because of its topicality in the run up to World War II, the play was constantly
 | --- | --- |
 | Opened | 1940-01-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-02-10 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -272,13 +280,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Maurice Colbourne |
 
 ## Design
 
@@ -288,6 +302,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Gilbert Miller |
 | producer | Gilbert Miller |
 | producer (in association with) | Barry Jones |
 
@@ -303,6 +318,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association with | Maurice Colbourne |
+| Produced in Association With | Barry Jones |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 
 ## Box Office

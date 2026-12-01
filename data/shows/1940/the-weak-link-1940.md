@@ -108,12 +108,26 @@ people:
       role: "director (staging)"
       name: "Chester Erskin"
       person_id: "17538"
+    - department: "direction"
+      role: "Staging"
+      name: "Chester Erskin"
+      person_id: "17538"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
       person_id: "44060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
   producers:
     - role: "producer (in association with)"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Producer"
+      name: "Chester Erskin"
+      person_id: "17538"
+    - role: "Producer"
       name: "Philip Adler"
       person_id: "89649"
   crew: []
@@ -181,6 +195,7 @@ sources:
 | --- | --- |
 | Opened | 1940-03-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-03-30 |
 | Performances | 32 |
 | Intermissions | 0 |
@@ -213,6 +228,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -221,18 +240,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Chester Erskin |
 | director (staging) | Chester Erskin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Harry Horner |
 | scenic designer | Harry Horner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Chester Erskin, Philip Adler |
 | producer (in association with) | Philip Adler |
 
 ## Stage Crew
@@ -247,6 +269,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Allan Wood |
 | playwright | Allan Wood |
 
 ## Box Office

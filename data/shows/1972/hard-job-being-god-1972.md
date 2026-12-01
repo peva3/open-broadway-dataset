@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-05-10"
   opening: "1972-05-15"
   closing: "1972-05-20"
 counts:
-  previews: null
+  previews: 7
   performances: 6
   intermissions: 1
 runtime_minutes: null
@@ -65,6 +65,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Moabite; Shepherd; Abraham; Jacob; Judean; Pharoah"
+      performer: "John Twomey"
+      person_id: "58706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judean; Moabite; Pharoah's Soldier; SarahJacob's Wife; Slave; Susanna"
+      performer: "Gini Eastwood"
+      person_id: "40624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David; Jacob's Son; Moabite; Moses"
+      performer: "Stu Freeman"
+      person_id: "101801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judean; Pharoah's Soldier; Ruth; Shepherd; Slave"
+      performer: "Anne Sarofeen"
+      person_id: "5909"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -77,8 +105,20 @@ people:
       role: "composer/lyricist"
       name: "Tom Martel"
       person_id: "105501"
+    - department: "music"
+      role: "Musical Director"
+      name: "Roy Bittan"
+      person_id: "96492"
     - department: "direction"
       role: "choreographer"
+      name: "Lee Theodore"
+      person_id: "65748"
+    - department: "direction"
+      role: "Director"
+      name: "Bob Yde"
+      person_id: "12188"
+    - department: "direction"
+      role: "Choreographer"
       name: "Lee Theodore"
       person_id: "65748"
     - department: "design"
@@ -93,6 +133,18 @@ people:
       role: "scenic designer"
       name: "Ray Wilke"
       person_id: "91649"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ray Wilke"
+      person_id: "91649"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mary Whitehead"
+      person_id: "76335"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Patrika Brown"
+      person_id: "87285"
   producers:
     - role: "producer (in association with)"
       name: "Andy Wiswell"
@@ -100,7 +152,13 @@ people:
     - role: "producer"
       name: "Bob Yde"
       person_id: "12188"
-  crew: []
+    - role: "Producer"
+      name: "Bob Yde"
+      person_id: "12188"
+  crew:
+    - role: "Stage Manager"
+      name: "Ray Wilke"
+      person_id: "91649"
   orchestra:
     - instrument: "guitar"
       performer: "Harry Rumpf"
@@ -113,6 +171,22 @@ people:
     - instrument: "drums"
       performer: "Steve Merola"
       person_id: "101553"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Roy Bittan"
+      person_id: "96492"
+      chair: null
+    - instrument: "Bass"
+      performer: "Pete Gries"
+      person_id: "88972"
+      chair: null
+    - instrument: "Drums"
+      performer: "Steve Merola"
+      person_id: "101553"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Harry Rumpf"
+      person_id: "44358"
       chair: null
   replacements: []
 box_office:
@@ -148,9 +222,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -175,7 +247,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1972-05-15 |
-| Previewed from | — |
+| Previewed from | 1972-05-10 |
+| Previews | 7 |
 | Closed | 1972-05-20 |
 | Performances | 6 |
 | Intermissions | 1 |
@@ -192,8 +265,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | David | Stu Freeman |
+| David; Jacob's Son; Moabite; Moses | Stu Freeman |
 | God | Tom Martel |
+| Judean; Moabite; Pharoah's Soldier; SarahJacob's Wife; Slave; Susanna | Gini Eastwood |
+| Judean; Pharoah's Soldier; Ruth; Shepherd; Slave | Anne Sarofeen |
 | Moabite | Gini Eastwood |
+| Moabite; Shepherd; Abraham; Jacob; Judean; Pharoah | John Twomey |
 | Ruth | Anne Sarofeen |
 | Shepherd | John Twomey |
 
@@ -203,10 +280,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Roy Bittan |
 | composer/lyricist | Tom Martel |
 | musical director | Roy Bittan |
 
@@ -214,12 +296,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Lee Theodore |
+| Director | Bob Yde |
 | choreographer | Lee Theodore |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mary Whitehead |
+| Lighting Design | Patrika Brown |
+| Scenic Design | Ray Wilke |
 | costume designer | Mary Whitehead |
 | lighting designer | Patrika Brown |
 | scenic designer | Ray Wilke |
@@ -228,25 +315,38 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Ruth D Smuckler, Sol Jacobson |
+| Producer | Bob Yde |
 | press representative | Ruth D Smuckler |
 | producer | Bob Yde |
 | producer (in association with) | Andy Wiswell |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Ray Wilke |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | Pete Gries |
+| Drums | Steve Merola |
+| Guitar | Harry Rumpf |
+| Keyboard | Roy Bittan |
 | bass | Pete Gries |
 | drums | Steve Merola |
 | guitar | Harry Rumpf |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Audio | Bill Sandreuter |
+| Lyrics | Tom Martel |
+| Music | Tom Martel |
+| Produced in association with | Andy Wiswell |
 
 ## Box Office
 
@@ -266,9 +366,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

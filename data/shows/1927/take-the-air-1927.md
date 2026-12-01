@@ -506,6 +506,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Sing Song"
+      performer: "Gladys Keck"
+      person_id: "40814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen Murray"
+      person_id: "pbp-helenmurray"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senoirta Carmela Cortez"
+      performer: "Trini"
+      person_id: "pbp-trini"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -522,12 +543,24 @@ people:
       role: "composer"
       name: "Dave Stamper"
       person_id: "21451"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charles Drury"
+      person_id: "16198"
     - department: "direction"
       role: "director"
       name: "Alexander Leftwich"
       person_id: "2653"
     - department: "direction"
       role: "choreographer (musical staging)"
+      name: "Ralph Reader"
+      person_id: "91157"
+    - department: "direction"
+      role: "Director"
+      name: "Alexander Leftwich"
+      person_id: "2653"
+    - department: "direction"
+      role: "Musical Staging"
       name: "Ralph Reader"
       person_id: "91157"
     - department: "design"
@@ -538,8 +571,27 @@ people:
       role: "scenic designer"
       name: "William Oden Waller"
       person_id: "111263"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Oden Waller"
+      person_id: "111263"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Costume Design"
+      name: "Cora MacGeachy"
+      person_id: "19689"
+    - department: "design"
+      role: "Costume Design"
+      name: "Evelyn McHorter"
+      person_id: "32952"
   producers:
     - role: "producer"
+      name: "Gene Buck"
+      person_id: "37905"
+    - role: "Producer"
       name: "Gene Buck"
       person_id: "37905"
   crew: []
@@ -607,6 +659,7 @@ sources:
 | --- | --- |
 | Opened | 1927-11-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1928-05-19 |
 | Performances | 206 |
 | Intermissions | 0 |
@@ -674,6 +727,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Paul Jones |
 | Ensemble | Adelaide Permin |
 | Ensemble | Rosabelle Kay |
+| Ensemble | Helen Murray |
+| Ensemble; Sing Song | Gladys Keck |
 | Gloria | Geneva Mitchell |
 | Goldie | Rose King |
 | Happy Hokum | Will Mahoney |
@@ -685,6 +740,7 @@ No pre-Broadway engagement recorded.
 | Mink | Al Ochs |
 | Monte | Hugh Bennett |
 | Red | William F Donahue |
+| Senoirta Carmela Cortez | Trini |
 | Senor Jose | Maurice Lupue |
 | Sergeant Mooney | Chick York |
 | Specialty | Charlotte Ayres |
@@ -697,10 +753,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Charles Drury |
 | composer | Dave Stamper |
 | lyricist | Anne Caldwell |
 | musical director | Charles Drury |
@@ -709,6 +770,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alexander Leftwich |
+| Musical Staging | Ralph Reader |
 | choreographer (musical staging) | Ralph Reader |
 | director | Alexander Leftwich |
 
@@ -716,6 +779,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire, Cora MacGeachy, Evelyn McHorter |
+| Scenic Design | William Oden Waller |
 | costume designer | Evelyn McHorter |
 | scenic designer | William Oden Waller |
 
@@ -723,6 +788,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Gene Buck |
 | producer | Gene Buck |
 
 ## Stage Crew
@@ -735,7 +801,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional numbers | Abner Silver, Al Dubin, Con Conrad, James Hanley, Russell J. Robinson, Willard Robison |
+| Book | Anne Caldwell, Gene Buck |
+| Entire Production Under The Direction Of | Gene Buck |
+| Lyrics | Anne Caldwell, Gene Buck |
+| Music | Dave Stamper |
 
 ## Box Office
 

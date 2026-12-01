@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-11-12"
   opening: "2004-12-02"
   closing: "2005-01-30"
 counts:
-  previews: null
+  previews: 24
   performances: 69
   intermissions: 1
 runtime_minutes: null
@@ -191,7 +191,171 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "British Admiral; Observer; Officer; Warrior"
+      performer: "Evan D'Angeles"
+      person_id: "32699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samurai; Soothsayer; Storyteller; Thief"
+      performer: "Joseph Foronda"
+      person_id: "59596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Man; Shogun's Mother"
+      performer: "Alvin Y+F Ing"
+      person_id: "4113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dutch Admiral; Madam"
+      performer: "Francis Jue"
+      person_id: "35027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Admiral; Officer; Sailor"
+      performer: "Darren Lee"
+      person_id: "21328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commodore Matthew Calbraith Perry; Lord of the South; Merchant; Sailor"
+      performer: "Hoon Lee"
+      person_id: "47216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Councilor; Emperor; Priest"
+      performer: "Ming Lee"
+      person_id: "80251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Noble; Observer; Sailor; Shogun's Companion"
+      performer: "Telly Leung"
+      person_id: "103383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Councilor; Grandmother"
+      performer: "Alan Muraoka"
+      person_id: "1892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daughter; Kanagawa Girl"
+      performer: "Mayumi Omagari"
+      person_id: "77874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Admiral; Kanagawa Girl; Priest"
+      performer: "Daniel Jay Park"
+      person_id: "20958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kanagawa Girl; Shogun's Wife"
+      performer: "Hazel Anne Raymundo"
+      person_id: "44705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kanagawa Girl; Shogun's Wife's Servant; Son"
+      performer: "Yuka Takara"
+      person_id: "112337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fisherman; Older Swordsman; Physician; Russian Admiral; Samurai Bodyguard"
+      performer: "Scott Watanabe"
+      person_id: "99080"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; American Admiral; Boy; Councilor; Emperor Priest; French Admiral; Kanagawa Girl; Noble; Observer; Officer; Priest; Sailor; Shogun's Companion"
+      performer: "Eric Bondoc"
+      person_id: "31117"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; British Admiral; Commodore Matthew Calbraith Perry; Councilor; Fisherman; Grandmother; Lord of the South; Merchant; Observer; Officer; Old Man; Older Swordsman; Physician; Russian Admiral; Sailor; Shogun's Mother; Warrior"
+      performer: "Rick Edinger"
+      person_id: "93316"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Daughter; Kanagawa Girl; Shogun's Wife; Shogun's Wife's Servant; Son; Tamate"
+      performer: "Kim Varhola"
+      person_id: "63828"
+      covers: null
+      start: null
+      end: null
+    - character: "Reciter"
+      performer: "Joseph Foronda"
+      person_id: "59596"
+      covers: null
+      start: null
+      end: null
+    - character: "Manjiro"
+      performer: "Darren Lee"
+      person_id: "21328"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Abe; Old Man; Shogun's Mother"
+      performer: "Ming Lee"
+      person_id: "80251"
+      covers: null
+      start: null
+      end: null
+    - character: "Kayama"
+      performer: "Telly Leung"
+      person_id: "103383"
+      covers: null
+      start: null
+      end: null
+    - character: "British Admiral; Observer; Officer; Samurai; Soothsayer; Storyteller; Thief; Warrior"
+      performer: "Hoon Lee"
+      person_id: "47216"
+      covers: null
+      start: null
+      end: null
+    - character: "Fisherman; Older Swordsman; Physician; Russian Admiral; Samurai; Soothsayer; Storyteller; Thief"
+      performer: "Fred Isozaki"
+      person_id: "36466"
+      covers: null
+      start: null
+      end: null
+    - character: "Dutch Admiral; Madam"
+      performer: "Alan Muraoka"
+      person_id: "1892"
+      covers: null
+      start: null
+      end: null
+    - character: "Sailor"
+      performer: "Daniel Jay Park"
+      person_id: "20958"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -207,6 +371,22 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Mark Mitchell"
+      person_id: "74734"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "director"
       name: "Amon Miyamoto"
@@ -235,6 +415,66 @@ people:
       role: "assistant to the fight director"
       name: "Yoshihisa Kuwayama"
       person_id: "112315"
+    - department: "direction"
+      role: "Director"
+      name: "Amon Miyamoto"
+      person_id: "4318"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Amon Miyamoto"
+      person_id: "4318"
+    - department: "direction"
+      role: "Original Broadway Production Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Darren Lee"
+      person_id: "21328"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Scott Smith"
+      person_id: "99062"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Kuzuki Takase"
+      person_id: "64248"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "associate lighting designer"
       name: "Anne McMills"
@@ -263,6 +503,38 @@ people:
       role: "scenic designer"
       name: "Rumi Matsui"
       person_id: "96861"
+    - department: "design"
+      role: "Set Designer"
+      name: "Rumi Matsui"
+      person_id: "96861"
+    - department: "design"
+      role: "Costume Design"
+      name: "Junko Koshino"
+      person_id: "61546"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Maiko Matsushima"
+      person_id: "71700"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Anne McMills"
+      person_id: "5871"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Rachel Eichorn"
+      person_id: "90838"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -273,6 +545,12 @@ people:
     - role: "executive producer"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Executive Producer"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
@@ -281,6 +559,18 @@ people:
       name: "Justin Scribner"
       person_id: "61599"
     - role: "house manager"
+      name: "LaConya Robinson"
+      person_id: "64466"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
+      name: "Kenneth J McGee"
+      person_id: "63364"
+    - role: "Stage Manager"
+      name: "Justin Scribner"
+      person_id: "61599"
+    - role: "House Manager"
       name: "LaConya Robinson"
       person_id: "64466"
   orchestra:
@@ -304,7 +594,43 @@ people:
       performer: "Thad Wheeler"
       person_id: "103634"
       chair: null
-  replacements: []
+    - instrument: "Keyboard #2"
+      performer: "Mark Mitchell"
+      person_id: "74734"
+      chair: null
+    - instrument: "Cello"
+      performer: "Deborah Assael Migliore"
+      person_id: "22663"
+      chair: null
+    - instrument: "Keyboard #1"
+      performer: "Paul Ford"
+      person_id: "87607"
+      chair: null
+    - instrument: "Percussion #1"
+      performer: "Paul Pizzuti"
+      person_id: "87914"
+      chair: null
+    - instrument: "Percussion #2"
+      performer: "Thad Wheeler"
+      person_id: "103634"
+      chair: null
+    - instrument: "Violin / Viola"
+      performer: "Suzanne Ornstein"
+      person_id: "102367"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Dennis Anderson"
+      person_id: "22995"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Michael J Bulatao"
+      person_id: "78785"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Orville Mendoza"
+      person_id: "86184"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2004-11-14"
@@ -453,11 +779,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -497,7 +820,8 @@ The original Broadway production of Pacific Overtures in 1976 was staged in Kabu
 | Field | Value |
 | --- | --- |
 | Opened | 2004-12-02 |
-| Previewed from | — |
+| Previewed from | 2004-11-12 |
+| Previews | 24 |
 | Closed | 2005-01-30 |
 | Performances | 69 |
 | Intermissions | 1 |
@@ -513,11 +837,23 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| American Admiral; Officer; Sailor | Darren Lee |
+| Boy; Noble; Observer; Sailor; Shogun's Companion | Telly Leung |
+| British Admiral; Observer; Officer; Warrior | Evan D'Angeles |
+| Commodore Matthew Calbraith Perry; Lord of the South; Merchant; Sailor | Hoon Lee |
+| Councilor; Emperor; Priest | Ming Lee |
+| Councilor; Grandmother | Alan Muraoka |
 | Daughter | Mayumi Omagari |
+| Daughter; Kanagawa Girl | Mayumi Omagari |
 | Dutch Admiral | Francis Jue |
+| Dutch Admiral; Madam | Francis Jue |
 | Emperor Priest | Ming Lee |
+| Fisherman; Older Swordsman; Physician; Russian Admiral; Samurai Bodyguard | Scott Watanabe |
 | French Admiral | Daniel Jay Park |
+| French Admiral; Kanagawa Girl; Priest | Daniel Jay Park |
 | Grandmother | Alan Muraoka |
+| Kanagawa Girl; Shogun's Wife | Hazel Anne Raymundo |
+| Kanagawa Girl; Shogun's Wife's Servant; Son | Yuka Takara |
 | Kayama | Michael K Lee |
 | Lord Abe | Sab Shimono |
 | Lord of the South | Hoon Lee |
@@ -525,6 +861,7 @@ No pre-Broadway engagement recorded.
 | Noble | Fred Isozaki |
 | Observer | Evan D'Angeles |
 | Old Man | Alvin Y+F Ing |
+| Old Man; Shogun's Mother | Alvin Y+F Ing |
 | Performer | Eric Bondoc |
 | Performer | Kim Varhola |
 | Performer | Rick Edinger |
@@ -532,6 +869,7 @@ No pre-Broadway engagement recorded.
 | Sailor | Telly Leung |
 | Sailor | Darren Lee |
 | Samurai Bodyguard | Scott Watanabe |
+| Samurai; Soothsayer; Storyteller; Thief | Joseph Foronda |
 | Shogun's Wife | Hazel Anne Raymundo |
 | Son | Yuka Takara |
 | Soothsayer | Joseph Anthony Foronda |
@@ -541,12 +879,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| British Admiral; Observer; Officer; Samurai; Soothsayer; Storyteller; Thief; Warrior | Hoon Lee | Understudy/Swing |
+| Dutch Admiral; Madam | Alan Muraoka | Understudy/Swing |
+| Fisherman; Older Swordsman; Physician; Russian Admiral; Samurai; Soothsayer; Storyteller; Thief | Fred Isozaki | Understudy/Swing |
+| Kayama | Telly Leung | Understudy/Swing |
+| Lord Abe; Old Man; Shogun's Mother | Ming Lee | Understudy/Swing |
+| Manjiro | Darren Lee | Understudy/Swing |
+| Reciter | Joseph Foronda | Understudy/Swing |
+| Sailor | Daniel Jay Park | Understudy/Swing |
+| Swing; American Admiral; Boy; Councilor; Emperor Priest; French Admiral; Kanagawa Girl; Noble; Observer; Officer; Priest; Sailor; Shogun's Companion | Eric Bondoc | Understudy/Swing |
+| Swing; British Admiral; Commodore Matthew Calbraith Perry; Councilor; Fisherman; Grandmother; Lord of the South; Merchant; Observer; Officer; Old Man; Older Swordsman; Physician; Russian Admiral; Sailor; Shogun's Mother; Warrior | Rick Edinger | Understudy/Swing |
+| Swing; Daughter; Kanagawa Girl; Shogun's Wife; Shogun's Wife's Servant; Son; Tamate | Kim Varhola | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Michael J Bulatao | Replacement Performer |
+| Swing | Orville Mendoza | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Mark Mitchell |
+| Conductor | Paul Gemignani |
+| Musical Director | Paul Gemignani |
+| Orchestrations | Jonathan Tunick |
 | conductor | Paul Gemignani |
 | lyricist | Stephen Sondheim |
 | orchestrator | Jonathan Tunick |
@@ -555,6 +916,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Scott Smith |
+| Associate Choreographer | Darren Lee |
+| Choreographer | Amon Miyamoto |
+| Director | Amon Miyamoto |
+| Fight Director | Kuzuki Takase |
+| Original Broadway Production Director | Harold Prince |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | assistant director | Scott Smith |
 | assistant to the fight director | Yoshihisa Kuwayama |
 | associate artistic director | Scott Ellis |
@@ -567,6 +943,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Rachel Eichorn |
+| Associate Costume Design | Maiko Matsushima |
+| Associate Lighting Design | Anne McMills |
+| Associate Sound Design | David Bullard |
+| Costume Design | Junko Koshino |
+| Lighting Design | Brian MacDevitt |
+| Set Designer | Rumi Matsui |
+| Sound Design | Dan Moses Schreier |
 | assistant lighting designer | Rachel Eichorn |
 | associate lighting designer | Anne McMills |
 | associate sound designer | David Bullard |
@@ -579,6 +963,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Nichole Larson |
+| Executive Producer | Sydney Beers |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jessica Johnson, Joe Perrotta, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | casting | Jim Carnahan |
 | company manager | Nichole Larson |
 | executive producer | Sydney Beers |
@@ -590,6 +981,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| House Manager | LaConya Robinson |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | Justin Scribner, Kenneth J McGee |
 | house manager | LaConya Robinson |
 | production stage manager | Arthur Gaffin |
 | stage manager | Justin Scribner |
@@ -598,6 +992,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Cello | Deborah Assael Migliore |
+| Keyboard #1 | Paul Ford |
+| Keyboard #2 | Mark Mitchell |
+| Percussion #1 | Paul Pizzuti |
+| Percussion #2 | Thad Wheeler |
+| Violin / Viola | Suzanne Ornstein |
+| Woodwinds | Dennis Anderson |
 | cello | Deborah Assael Migliore |
 | flute / clarinet | Dennis Anderson |
 | percussion #1 | Paul Pizzuti |
@@ -608,6 +1009,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Material | Hugh Wheeler |
+| Assistant Dance Captain | Mayumi Omagari |
+| Book | John Weidman |
+| Dance Captain | Darren Lee |
+| Lyrics | Stephen Sondheim |
+| Mask Design | Rumi Matsui |
+| Music | Stephen Sondheim |
+| Music Copying | Emily Grishman Music Preparation |
+| Original Fight Direction | Akinori Tani |
+| Original Production | New National Theatre, Tokyo, Japan |
+| Photographer | Joan Marcus |
+| Produced in Association with | Gorgeous Entertainment |
+| Roundabout Technical Supervisor | Steve Beers |
 | additional material | Hugh Wheeler |
 | assistant dance captain | Mayumi Omagari |
 | bookwriter | John Weidman |
@@ -667,12 +1081,8 @@ The child …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

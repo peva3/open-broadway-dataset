@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1943-08-02"
       end: "1943-08-07"
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Thomas Barton"
+      performer: "Albert Bergh"
+      person_id: "2020"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,12 +108,23 @@ people:
       role: "director"
       name: "Frank Merlin"
       person_id: "35770"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Merlin"
+      person_id: "35770"
     - department: "design"
       role: "costume designer"
       name: "Norman Edwards"
       person_id: "85398"
+    - department: "design"
+      role: "Costume Design"
+      name: "Norman Edwards"
+      person_id: "85398"
   producers:
     - role: "producer"
+      name: "A H Woods"
+      person_id: "211"
+    - role: "Producer"
       name: "A H Woods"
       person_id: "211"
   crew: []
@@ -166,7 +184,7 @@ sources:
 
 # Try and Get It
 
-*Original play · opened 02 August 1943 at the Cort Theatre (Broadway), New York*
+*Original play · opened 02 August 1943 at the Cort Theatre, New York*
 
 ## Run
 
@@ -174,11 +192,12 @@ sources:
 | --- | --- |
 | Opened | 1943-08-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-08-07 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -197,6 +216,7 @@ No pre-Broadway engagement recorded.
 | Sarah Smith | Margaret Early |
 | Simon Beazle | Charles Knight |
 | Thomas Barton | Albert Berg |
+| Thomas Barton | Albert Bergh |
 | Vivienne Gordon | Iris Hall |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -204,6 +224,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -213,18 +237,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Merlin |
 | director | Frank Merlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Norman Edwards |
 | costume designer | Norman Edwards |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | A H Woods |
 | producer | A H Woods |
 
 ## Stage Crew
@@ -239,6 +266,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sheldon Davis |
 | playwright | Sheldon Davis |
 
 ## Box Office

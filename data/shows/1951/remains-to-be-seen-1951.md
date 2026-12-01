@@ -156,6 +156,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Detective Watson"
+      performer: "Jonathan Brewster"
+      person_id: "pbp-jonathanbrewster"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morris Rosenberg"
+      performer: "Paul Lipson"
+      person_id: "87787"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,12 +178,23 @@ people:
       role: "director"
       name: "Bretaigne Windust"
       person_id: "12773"
+    - department: "direction"
+      role: "Director"
+      name: "Bretaigne Windust"
+      person_id: "12773"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Leland Hayward"
+      person_id: "65886"
+    - role: "Producer"
       name: "Leland Hayward"
       person_id: "65886"
   crew:
@@ -179,6 +204,12 @@ people:
     - role: "production stage manager"
       name: "Walter Wagner"
       person_id: "109352"
+    - role: "Production Stage Manager"
+      name: "Walter Wagner"
+      person_id: "109352"
+    - role: "Stage Manager"
+      name: "Hugh Rennie"
+      person_id: "47727"
   orchestra: []
   replacements: []
 box_office:
@@ -251,6 +282,7 @@ The play is a comedy about the investigation of the murder of an anti-pornograph
 | --- | --- |
 | Opened | 1951-10-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-03-22 |
 | Performances | 199 |
 | Intermissions | 0 |
@@ -269,6 +301,7 @@ No pre-Broadway engagement recorded.
 | Al | Ossie Davis |
 | Benjamin Goodman | Howard Lindsay |
 | Detective Davis | Alexander Lockwood |
+| Detective Watson | Jonathan Brewster |
 | Detective Weiner | Lew Herbert |
 | Dr. Charles Gresham | Warner Anderson |
 | Dr. Chester Delapp | Ross Hertz |
@@ -277,6 +310,7 @@ No pre-Broadway engagement recorded.
 | Hideo Hayakawa | Harry Shaw Lowe |
 | Jody Revere | Janis Paige |
 | Lieutenant Casey | Kirk Brown Jr. |
+| Morris Rosenberg | Paul Lipson |
 | Morris Rosenberg | Paul Lipson |
 | Mrs. Bright | Edith Bell |
 | Patrolman Johnson | John Bouie |
@@ -291,6 +325,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -299,18 +337,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bretaigne Windust |
 | director | Bretaigne Windust |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Abe Cohen |
+| General Manager | Herman Bernstein |
+| Press Assistant | Betty Lee Hunt |
+| Press Representative | Abner D Klipstein, Leo Freedman |
+| Producer | Leland Hayward |
 | company manager | Abe Cohen |
 | general manager | Herman Bernstein |
 | press assistant | Betty Lee Hunt |
@@ -321,6 +366,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Walter Wagner |
+| Stage Manager | Hugh Rennie |
 | production stage manager | Walter Wagner |
 | stage manager | Hugh Rennie |
 
@@ -332,6 +379,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Crew | Alexander Fedoroff |
+| Writer | Howard Lindsay, Russel Crouse |
 | playwright | Howard Lindsay |
 | production assistant | Alexander Fedoroff |
 

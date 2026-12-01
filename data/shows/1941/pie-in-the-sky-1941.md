@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nellie"
+      performer: "Marjorie Peterson"
+      person_id: "pbp-marjoriepeterson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,14 +150,28 @@ people:
       role: "director (staging)"
       name: "Edgar MacGregor"
       person_id: "26928"
+    - department: "direction"
+      role: "Staging"
+      name: "Edgar MacGregor"
+      person_id: "26928"
     - department: "design"
       role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
     - role: "producer"
       name: "Edgar J MacGregor"
       person_id: "26915"
+    - role: "Producer"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - role: "Producer"
+      name: "Lyn Logan"
+      person_id: "70362"
   crew: []
   orchestra: []
   replacements: []
@@ -216,6 +237,7 @@ sources:
 | --- | --- |
 | Opened | 1941-12-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-12-27 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -240,6 +262,7 @@ No pre-Broadway engagement recorded.
 | Monte Trenton, Jr. | Oscar Shaw |
 | Mr. Sterling | Ted Emery |
 | Nellie | Julianne Boyd |
+| Nellie | Marjorie Peterson |
 | Pepino Rodrigo | Kirk Alyn |
 | Roger Montgomery Trenton, III | Herbert Evers |
 | Suzy Bransby | Barbara Arnold |
@@ -253,6 +276,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -261,18 +288,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edgar MacGregor |
 | director (staging) | Edgar MacGregor |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Edgar MacGregor, Lyn Logan |
 | producer | Edgar J MacGregor |
 
 ## Stage Crew
@@ -287,6 +317,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bernadine Angus |
 | playwright | Bernadine Angus |
 
 ## Box Office

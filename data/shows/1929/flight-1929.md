@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-02-18"
-  closing: null
+  closing: "1929-03-01"
 counts:
   previews: null
   performances: 40
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1929-02-18"
-      end: null
+      end: "1929-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Patricia Delevan"
+      performer: "Lillian Wilck"
+      person_id: "67589"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,8 +129,15 @@ people:
       role: "director"
       name: "Lemist Esler"
       person_id: "65911"
+    - department: "direction"
+      role: "Director"
+      name: "Lemist Esler"
+      person_id: "65911"
   producers:
     - role: "producer"
+      name: "Laura D Wilck"
+      person_id: "64885"
+    - role: "Producer"
       name: "Laura D Wilck"
       person_id: "64885"
   crew: []
@@ -161,7 +175,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -204,12 +217,13 @@ In 1972 Valentin Bibik composed the opera Flight, op.12/45, based on the play. T
 | --- | --- |
 | Opened | 1929-02-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-03-01 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -227,6 +241,7 @@ No pre-Broadway engagement recorded.
 | Margaret Larrimore | Eleanor Woodruff |
 | Mrs. Camilla Bradford | Marion Lee |
 | Patricia Delevan | Joan Blair |
+| Patricia Delevan | Lillian Wilck |
 | Richard Scofield (Scoofy) | Henry Wadsworth |
 | Stephen Fairbank | Ernest Glendinning |
 | Terry Hamilton | John Davenport Seymour |
@@ -238,6 +253,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -246,6 +265,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lemist Esler |
 | director | Lemist Esler |
 
 ## Design
@@ -256,6 +276,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Laura D Wilck |
 | producer | Laura D Wilck |
 
 ## Stage Crew
@@ -270,6 +291,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Susan Meriwether, Victor Victor |
 | playwright | Victor Victor |
 
 ## Box Office
@@ -290,7 +312,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

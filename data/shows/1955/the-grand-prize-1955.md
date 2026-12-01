@@ -101,13 +101,34 @@ people:
       role: "director (staging)"
       name: "Shepard Traube"
       person_id: "99749"
+    - department: "direction"
+      role: "Staging"
+      name: "Shepard Traube"
+      person_id: "99749"
     - department: "design"
       role: "scenic designer"
       name: "Pat Campbell"
       person_id: "86771"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Pat Campbell"
+      person_id: "86771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Campbell"
+      person_id: "86771"
+  producers:
+    - role: "Producer"
+      name: "Shepard Traube"
+      person_id: "99749"
   crew:
     - role: "stage manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Stage Manager"
+      name: "Perry Bruskin"
+      person_id: "88929"
+    - role: "Stage Manager"
       name: "Bill Ross"
       person_id: "11259"
   orchestra: []
@@ -173,6 +194,7 @@ sources:
 | --- | --- |
 | Opened | 1955-01-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-02-12 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -204,6 +226,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -212,22 +238,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Shepard Traube |
 | director (staging) | Shepard Traube |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Pat Campbell |
+| Scenic Design | Pat Campbell |
 | scenic designer | Pat Campbell |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Shepard Traube |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Bill Ross, Perry Bruskin |
 | stage manager | Bill Ross |
 
 ## Orchestra
@@ -238,6 +270,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervision | Virginia Volland |
+| Writer | Ronald Alexander |
 | playwright | Ronald Alexander |
 
 ## Box Office

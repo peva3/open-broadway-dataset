@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-10-24"
   opening: "1961-10-26"
   closing: "1962-04-14"
 counts:
-  previews: null
+  previews: 2
   performances: 196
   intermissions: 0
 runtime_minutes: null
@@ -100,12 +100,67 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "The Honourable David Rodingham"
+      performer: "James Donald"
+      person_id: "51414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Honourable Clive Rodingham"
+      performer: "Denholm Elliott"
+      person_id: "22928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man; Mr. Tibbit"
+      performer: "Robert Milli"
+      person_id: "94547"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dr. Elizabeth Woolley"
+      performer: "Cynthia Latham"
+      person_id: "20213"
+      covers: null
+      start: null
+      end: null
+    - character: "Julie Sturrock"
+      performer: "Joan Hotchkis"
+      person_id: "55931"
+      covers: null
+      start: null
+      end: null
+    - character: "The Honourable Clive Rodingham; The Honourable David Rodingham"
+      performer: "John D Irving"
+      person_id: "57210"
+      covers: null
+      start: null
+      end: null
+    - character: "The Honourable David Rodingham"
+      performer: "Robert Milli"
+      person_id: "94547"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Sturrock"
+      performer: "Herbert Voland"
+      person_id: "46746"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "George Schaefer"
+      person_id: "39374"
+    - department: "direction"
+      role: "Director"
       name: "George Schaefer"
       person_id: "39374"
     - department: "design"
@@ -116,10 +171,21 @@ people:
       role: "scenic designer"
       name: "Warren Clymer"
       person_id: "109484"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Warren Clymer"
+      person_id: "109484"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
       name: "Inc. Compass Productions"
       person_id: "19403"
+    - role: "Producer"
+      name: "Compass Productions, Inc."
+      person_id: "pbp-compassproductionsinc"
   crew:
     - role: "stage manager"
       name: "Robert Milli"
@@ -127,6 +193,15 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Robert Milli"
+      person_id: "94547"
+    - role: "Assistant Stage Manager"
+      name: "Julian Barry"
+      person_id: "61052"
   orchestra: []
   replacements: []
 box_office:
@@ -158,11 +233,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -196,7 +268,8 @@ Write Me a Murder is a mystery play in three acts by Frederick Knott, which prem
 | Field | Value |
 | --- | --- |
 | Opened | 1961-10-26 |
-| Previewed from | — |
+| Previewed from | 1961-10-24 |
+| Previews | 2 |
 | Closed | 1962-04-14 |
 | Performances | 196 |
 | Intermissions | 0 |
@@ -220,14 +293,27 @@ No pre-Broadway engagement recorded.
 | Julie Sturrock | Kim Hunter |
 | Man | John D Irving |
 | Man | Robert Milli |
+| Man; Mr. Tibbit | Robert Milli |
 | The Hon. Clive Rodingham | Denholm Elliott |
 | The Hon. David Rodingham | James Donald |
+| The Honourable Clive Rodingham | Denholm Elliott |
+| The Honourable David Rodingham | James Donald |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charles Sturrock | Herbert Voland | Understudy/Swing |
+| Dr. Elizabeth Woolley | Cynthia Latham | Understudy/Swing |
+| Julie Sturrock | Joan Hotchkis | Understudy/Swing |
+| The Honourable Clive Rodingham; The Honourable David Rodingham | John D Irving | Understudy/Swing |
+| The Honourable David Rodingham | Robert Milli | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -237,12 +323,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Schaefer |
 | director | George Schaefer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Scenic Design | Warren Clymer |
 | costume designer | Noel Taylor |
 | scenic designer | Warren Clymer |
 
@@ -250,6 +339,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Clifford Strohl Associates |
+| Assistant Press Representative | Mary Bryant |
+| Company Manager | James Awe |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | Compass Productions, Inc. |
 | advertising | Clifford Strohl Assoc |
 | assistant press representative | Mary Bryant |
 | company manager | James Awe |
@@ -260,6 +354,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Julian Barry |
+| Production Stage Manager | William Dodds |
+| Stage Manager | Robert Milli |
 | production stage manager | William Dodds |
 | stage manager | Robert Milli |
 
@@ -271,6 +368,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frederick Knott |
 | playwright | Frederick Knott |
 
 ## Box Office
@@ -291,15 +389,13 @@ The play tells the story of the brothers Clive and David Rodingham, who inherit 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

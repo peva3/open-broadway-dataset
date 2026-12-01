@@ -135,6 +135,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hanson, Ch. YeomanU.S.N."
+      performer: "Lewis Charles"
+      person_id: "67005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal BeaseleyU.S.A.A.F."
+      performer: "Paul Crabtree"
+      person_id: "87529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Admiral OverholdU.S.N."
+      performer: "Leonard Doyle"
+      person_id: "66363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Naval Aide, Lieut. Comdr.U.S.N."
+      performer: "John Effrat"
+      person_id: "57372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "SeamanU.S.N."
+      performer: "Byron Griffith"
+      person_id: "13635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "SeamanU.S.N."
+      performer: "Terence J. Little"
+      person_id: "pbp-terencejlittle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choppy, Musician 2nd ClassU.S.N."
+      performer: "Jack Manning"
+      person_id: "50461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal CroftonU.S.A.A.F."
+      performer: "Joel Marson"
+      person_id: "56594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Memphis Jones, Ch. B'sun's MateU.S.N."
+      performer: "George Matthews"
+      person_id: "39099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel WhiteU.S.M.C."
+      performer: "Gordon Nelson"
+      person_id: "41329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Jelks, Ch. Phar. MateU.S.N"
+      performer: "Morton L Stevens"
+      person_id: "81939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Master Sergeant WintersU.S.A.A.F."
+      performer: "Robertson White"
+      person_id: "95112"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -147,12 +231,23 @@ people:
       role: "director"
       name: "John Haggott"
       person_id: "57634"
+    - department: "direction"
+      role: "Director"
+      name: "John Haggott"
+      person_id: "57634"
     - department: "design"
       role: "scenic designer"
       name: "Lee Simonson"
       person_id: "65733"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lee Simonson"
+      person_id: "65733"
   producers:
     - role: "producer"
+      name: "John C Wilson"
+      person_id: "57054"
+    - role: "Producer"
       name: "John C Wilson"
       person_id: "57054"
   crew: []
@@ -220,6 +315,7 @@ sources:
 | --- | --- |
 | Opened | 1944-11-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-12-09 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -237,25 +333,41 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Colonel of Marines | Roderick Maybee |
 | Admiral Overhold | Len Doyle |
+| Admiral OverholdU.S.N. | Leonard Doyle |
 | Angelika | Jeanne Cagney |
 | Choppy, Musician 2nd Class | Jack Manning |
+| Choppy, Musician 2nd ClassU.S.N. | Jack Manning |
 | Colonel White | Gordon Nelson |
+| Colonel WhiteU.S.M.C. | Gordon Nelson |
 | Corporal Beaseley | Paul Crabtree |
+| Corporal BeaseleyU.S.A.A.F. | Paul Crabtree |
 | Corporal Crofton | Joel Marson |
+| Corporal CroftonU.S.A.A.F. | Joel Marson |
 | Hanson, Ch. Yeoman | Lewis Charles |
+| Hanson, Ch. YeomanU.S.N. | Lewis Charles |
 | Master Sergeant Winters | Robertson White |
+| Master Sergeant WintersU.S.A.A.F. | Robertson White |
 | Memphis Jones, Ch. B'sun's Mate | George Matthews |
+| Memphis Jones, Ch. B'sun's MateU.S.N. | George Matthews |
 | Naval Aide, Lieut. Comdr. | John Effrat |
+| Naval Aide, Lieut. Comdr.U.S.N. | John Effrat |
 | Seaman | Terry Little |
 | Seaman | Byron Griffith |
+| SeamanU.S.N. | Byron Griffith |
+| SeamanU.S.N. | Terence J. Little |
 | The Marine | Phil Brown |
 | Tom Jelks, Ch. Phar. Mate | Morton L Stevens |
+| Tom Jelks, Ch. Phar. MateU.S.N | Morton L Stevens |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -267,18 +379,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Haggott |
 | director | John Haggott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | John C Wilson |
 | producer | John C Wilson |
 
 ## Stage Crew
@@ -293,6 +408,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Tom Bennett |
+| Writer | Laurence Stallings |
 | playwright | Laurence Stallings |
 
 ## Box Office

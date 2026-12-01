@@ -304,7 +304,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Riff"
+      performer: "Joe Bennett"
+      person_id: "56230"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony"
+      performer: "Joseph Corby"
+      person_id: "59503"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria"
+      performer: "Diana Corto"
+      person_id: "23259"
+      covers: null
+      start: null
+      end: null
+    - character: "Action"
+      performer: "Al De Sio"
+      person_id: "1559"
+      covers: null
+      start: null
+      end: null
+    - character: "Anita"
+      performer: "Carmen Morales"
+      person_id: "14636"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -324,12 +354,32 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charles Jaffe"
+      person_id: "16530"
     - department: "direction"
       role: "director"
       name: "Gerald Freedman"
       person_id: "39870"
     - department: "direction"
       role: "choreographer (recreation)"
+      name: "Tom Abbott"
+      person_id: "105270"
+    - department: "direction"
+      role: "Original Production Direction and Choreography"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Director"
+      name: "Gerald Freedman"
+      person_id: "39870"
+    - department: "direction"
+      role: "Original Co-Choreographer"
+      name: "Peter Gennaro"
+      person_id: "89167"
+    - department: "direction"
+      role: "Choreography Remounted"
       name: "Tom Abbott"
       person_id: "105270"
     - department: "design"
@@ -344,15 +394,36 @@ people:
       role: "scenic designer"
       name: "Peter Wolf"
       person_id: "89484"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Center Light Opera Company"
+      person_id: "pbp-newyorkcitycenterlightoperacompany"
   crew:
     - role: "production stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
     - role: "stage manager"
+      name: "Lo Hardin"
+      person_id: "68270"
+    - role: "Production Stage Manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "Stage Manager"
       name: "Lo Hardin"
       person_id: "68270"
   orchestra: []
@@ -416,11 +487,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -459,6 +528,7 @@ The original 1957 Broadway production, directed and choreographed by Robbins, ma
 | --- | --- |
 | Opened | 1964-04-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1964-05-03 |
 | Performances | 31 |
 | Intermissions | 1 |
@@ -518,12 +588,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Action | Al De Sio | Understudy/Swing |
+| Anita | Carmen Morales | Understudy/Swing |
+| Maria | Diana Corto | Understudy/Swing |
+| Riff | Joe Bennett | Understudy/Swing |
+| Tony | Joseph Corby | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Charles Jaffe |
 | composer | Leonard Bernstein |
 | lyricist | Stephen Sondheim |
 | musical director | Charles Jaffe |
@@ -533,6 +614,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography Remounted | Tom Abbott |
+| Director | Gerald Freedman |
+| Original Co-Choreographer | Peter Gennaro |
+| Original Production Direction and Choreography | Jerome Robbins |
 | choreographer (recreation) | Tom Abbott |
 | director | Gerald Freedman |
 
@@ -540,6 +625,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Peter Wolf |
 | costume designer | Irene Sharaff |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Peter Wolf |
@@ -548,12 +636,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Center Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Herman Shapiro |
+| Stage Manager | Lo Hardin |
 | production stage manager | Herman Shapiro |
 | stage manager | Lo Hardin |
 
@@ -565,6 +656,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Arthur Laurents |
+| Conception | Jerome Robbins |
+| Costume Supervisor | Stanley Simmons |
+| Lyrics | Stephen Sondheim |
+| Music | Leonard Bernstein |
+| Original Scenic Production | Oliver Smith |
 | bookwriter | Arthur Laurents |
 | costume supervisor | Stanley Simmons |
 | source material (based on concept) | Jerome Robbins |
@@ -601,13 +698,12 @@ The next day, Maria is in a very happy mood at the bridal shop, as she anticipat
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

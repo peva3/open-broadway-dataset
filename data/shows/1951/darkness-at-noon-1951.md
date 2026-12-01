@@ -177,12 +177,38 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gletkin"
+      performer: "Jack Palance"
+      person_id: "pbp-jackpalance"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Brian Keith"
+      person_id: "pbp-briankeith"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "\"Moscow\" composer"
+      name: "Dan and Dm. Pokras"
+      person_id: "pbp-dananddmpokras"
     - department: "direction"
       role: "director (staging)"
+      name: "Sidney Kingsley"
+      person_id: "100116"
+    - department: "direction"
+      role: "Director"
+      name: "Sidney Kingsley"
+      person_id: "100116"
+    - department: "direction"
+      role: "Staging"
       name: "Sidney Kingsley"
       person_id: "100116"
     - department: "design"
@@ -193,6 +219,18 @@ people:
       role: "costume designer"
       name: "Kenn Barr"
       person_id: "63272"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kenn Barr"
+      person_id: "63272"
   producers:
     - role: "associate producer"
       name: "May Kirshner"
@@ -200,6 +238,12 @@ people:
     - role: "producer"
       name: "The Playwrights' Company"
       person_id: "103876"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
+    - role: "Associate Producer"
+      name: "May Kirshner"
+      person_id: "77696"
   crew:
     - role: "production stage manager"
       name: "David Gray Jr."
@@ -210,6 +254,15 @@ people:
     - role: "stage manager"
       name: "William McFadden"
       person_id: "111148"
+    - role: "Stage Manager"
+      name: "David Gray Jr."
+      person_id: "21791"
+    - role: "Stage Manager"
+      name: "William McFadden"
+      person_id: "111148"
+    - role: "Assistant Stage Manager"
+      name: "Norman Roland"
+      person_id: "85482"
   orchestra: []
   replacements: []
 box_office:
@@ -290,6 +343,7 @@ sources:
 | --- | --- |
 | Opened | 1951-01-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-06-23 |
 | Performances | 186 |
 | Intermissions | 0 |
@@ -315,7 +369,9 @@ No pre-Broadway engagement recorded.
 | Barkeeper | Tony Ancona |
 | Bogrov | Norman Roland |
 | Gletkin | Walter J Palance |
+| Gletkin | Jack Palance |
 | Guard | Robert Keith Jr. |
+| Guard | Brian Keith |
 | Hrutsch | Robert Crozier |
 | Ivanoff | Alexander Scourby |
 | Luba | Kim Hunter |
@@ -333,20 +389,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| "Moscow" composer | Dan and Dm. Pokras |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Sidney Kingsley |
+| Staging | Sidney Kingsley |
 | director (staging) | Sidney Kingsley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kenn Barr |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | costume designer | Kenn Barr |
 | lighting designer | Frederick Fox |
 
@@ -354,6 +421,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | May Kirshner |
+| Company Manager | Warren P. Munsell, Jr. |
+| General Manager | Warren P Munsell |
+| Press Representative | Arthur Cantor, Walter Alford, William Fields |
+| Producer | The Playwrights' Company |
 | associate producer | May Kirshner |
 | company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Warren P Munsell |
@@ -364,6 +436,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Norman Roland |
+| Stage Manager | David Gray Jr., William McFadden |
 | assistant stage manager | Norman Roland |
 | production stage manager | David Gray Jr. |
 | stage manager | William McFadden |
@@ -376,6 +450,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel | Arthur Koestler |
+| Writer | Sidney Kingsley |
 | assistant to mr. fox | Margery Quitzau |
 | playwright | Sidney Kingsley |
 | theatre owner / operator | Herman Bernstein |

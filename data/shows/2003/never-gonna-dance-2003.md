@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-10-27"
   opening: "2003-12-04"
   closing: "2004-02-15"
 counts:
@@ -226,7 +226,197 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble; One of the Rome-Tones"
+      performer: "Julio Agustin"
+      person_id: "61312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Stage Manager; Dice Raymond; Ensemble"
+      performer: "Timothy J Alex"
+      person_id: "105069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of The Charms"
+      performer: "Roxane Barlow"
+      person_id: "96457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Miss Tattersall"
+      performer: "Julie Connors"
+      person_id: "61156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waitress; Ensemble; One of The Charms"
+      performer: "Sally Mae Dunn"
+      person_id: "97955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waitress; Ensemble; One of The Charms"
+      performer: "Jennifer Frankel"
+      person_id: "54524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of the Rome-Tones"
+      performer: "Jason Gillman"
+      person_id: "53123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waitress; Ensemble"
+      performer: "Ipsita Paul"
+      person_id: "48347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of the Rome-Tones"
+      performer: "T+Oliver Reid"
+      person_id: "102823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Construction Worker; A Minister; Ensemble"
+      performer: "Kirby Ward"
+      person_id: "63914"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Penny Carroll"
+      performer: "Nili Bassman"
+      person_id: "84887"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Ashley Hull"
+      person_id: "7480"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Denis Jones"
+      person_id: "22941"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Pangborn; Ricardo Romero"
+      performer: "Julio Agustin"
+      person_id: "61312"
+      covers: null
+      start: null
+      end: null
+    - character: "Major Bowes; Mr. Chalfont; Ricardo Romero"
+      performer: "Timothy J Alex"
+      person_id: "105069"
+      covers: null
+      start: null
+      end: null
+    - character: "Margaret Chalfont"
+      performer: "Julie Connors"
+      person_id: "61156"
+      covers: null
+      start: null
+      end: null
+    - character: "Mabel Pritt"
+      performer: "Sally Mae Dunn"
+      person_id: "97955"
+      covers: null
+      start: null
+      end: null
+    - character: "Mabel Pritt"
+      performer: "Jennifer Frankel"
+      person_id: "54524"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucky Garnett"
+      performer: "Jason Gillman"
+      person_id: "53123"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucky Garnett"
+      performer: "Greg Graham"
+      person_id: "41883"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Pangborn"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      covers: null
+      start: null
+      end: null
+    - character: "Penny Carroll"
+      performer: "Deborah Leamy"
+      person_id: "22694"
+      covers: null
+      start: null
+      end: null
+    - character: "Velma"
+      performer: "Kenya Unique Massey"
+      person_id: "63535"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfred J. Morgenthal"
+      performer: "Ron Orbach"
+      person_id: "95667"
+      covers: null
+      start: null
+      end: null
+    - character: "Velma"
+      performer: "Ipsita Paul"
+      person_id: "48347"
+      covers: null
+      start: null
+      end: null
+    - character: "Spud"
+      performer: "T+Oliver Reid"
+      person_id: "102823"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfred J. Morgenthal; Major Bowes; Mr. Chalfont"
+      performer: "Kirby Ward"
+      person_id: "63914"
+      covers: null
+      start: null
+      end: null
+    - character: "Spud"
+      performer: "Tommar Wilson"
+      person_id: "105700"
+      covers: null
+      start: null
+      end: null
+    - character: "Based on the original film <i>Swing Time</i> produced by"
+      performer: "RKO Stage"
+      person_id: "pbp-rkostage"
+      covers: null
+      start: null
+      end: null
+    - character: "Based on the original film <i>Swing Time</i> distributed by"
+      performer: "Turner Entertainment Co"
+      person_id: "106319"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -254,6 +444,30 @@ people:
       role: "dance music arranger"
       name: "Zane Mark"
       person_id: "112516"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Billig"
+      person_id: "93771"
+    - department: "music"
+      role: "Conductor"
+      name: "Robert Billig"
+      person_id: "93771"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "James Sampliner"
+      person_id: "52125"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Howard Joines"
+      person_id: "47447"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Robert Billig"
+      person_id: "93771"
     - department: "direction"
       role: "assistant choreographer"
       name: "Greg Graham"
@@ -274,6 +488,26 @@ people:
       role: "director"
       name: "Michael Greif"
       person_id: "78731"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Greif"
+      person_id: "78731"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerry Mitchell"
+      person_id: "54992"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Leigh Silverman"
+      person_id: "65812"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Jodi Moccia"
+      person_id: "56192"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Greg Graham"
+      person_id: "41883"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -326,8 +560,86 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Melissa Silver"
+      person_id: "78117"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Robert F Wolin"
+      person_id: "94082"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Sound Design Assistant"
+      name: "Jeffrey Yoshi Lee"
+      person_id: "54371"
   producers:
     - role: "producer"
+      name: "Harvey Weinstein"
+      person_id: "44605"
+    - role: "Producer"
+      name: "RKO Stage"
+      person_id: "pbp-rkostage"
+    - role: "Producer"
+      name: "Weissberger Theater Group"
+      person_id: "pbp-weissbergertheatergroup"
+    - role: "Producer"
+      name: "Edgar Bronfman Jr."
+      person_id: "26882"
+    - role: "Producer"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Producer"
+      name: "Ted Hartley"
+      person_id: "pbp-tedhartley"
+    - role: "Producer"
       name: "Harvey Weinstein"
       person_id: "44605"
   crew:
@@ -340,8 +652,93 @@ people:
     - role: "stage manager"
       name: "Michael John Egan"
       person_id: "78817"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Kristen Harris"
+      person_id: "64135"
+    - role: "Stage Manager"
+      name: "Michael John Egan"
+      person_id: "78817"
+    - role: "Assistant Stage Manager"
+      name: "Jason Trubitt"
+      person_id: "53204"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "James Sampliner"
+      person_id: "52125"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Howard Joines"
+      person_id: "47447"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Mineko Yajima"
+      person_id: "80233"
+      chair: null
+    - instrument: "Bass"
+      performer: "Benjamin Franklin Brown"
+      person_id: "9396"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Carter"
+      person_id: "98701"
+      chair: null
+    - instrument: "Drums"
+      performer: "Dean Sharenow"
+      person_id: "22593"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Russell Rizner"
+      person_id: "96994"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Zane Mark"
+      person_id: "112516"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Chuck Wilson"
+      person_id: "18236"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mike Boschen"
+      person_id: "79572"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Chudoba"
+      person_id: "57121"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jim Tsao"
+      person_id: "pbp-jimtsao"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jonathan Dinklage"
+      person_id: "59119"
+      chair: null
+    - instrument: "Violin"
+      performer: "Claire Chan"
+      person_id: "18337"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Tony Yazbeck"
+      person_id: "105993"
+      character: "Ensemble"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-11-02"
@@ -480,12 +877,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -523,7 +917,8 @@ It opened on Broadway in 2003.
 | Field | Value |
 | --- | --- |
 | Opened | 2003-12-04 |
-| Previewed from | — |
+| Previewed from | 2003-10-27 |
+| Previews | unknown |
 | Closed | 2004-02-15 |
 | Performances | 84 |
 | Intermissions | 1 |
@@ -539,6 +934,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Construction Worker; A Minister; Ensemble | Kirby Ward |
+| A Stage Manager; Dice Raymond; Ensemble | Timothy J Alex |
+| A Waitress; Ensemble | Ipsita Paul |
+| A Waitress; Ensemble; One of The Charms | Jennifer Frankel |
+| A Waitress; Ensemble; One of The Charms | Sally Mae Dunn |
 | Alfred J. Morgenthal | Peter Gerety |
 | Ensemble | T+Oliver Reid |
 | Ensemble | Tommar Wilson |
@@ -547,6 +947,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Julie Connors |
 | Ensemble | Julio Agustin |
 | Ensemble | Kenya Unique Massey |
+| Ensemble; Miss Tattersall | Julie Connors |
+| Ensemble; One of The Charms | Roxane Barlow |
+| Ensemble; One of the Rome-Tones | T+Oliver Reid |
+| Ensemble; One of the Rome-Tones | Jason Gillman |
+| Ensemble; One of the Rome-Tones | Julio Agustin |
 | Lucky Garnett | Noah Racey |
 | Mabel Pritt | Karen Ziemba |
 | Major Bowes | Ron Orbach |
@@ -572,12 +977,45 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alfred J. Morgenthal | Ron Orbach | Understudy/Swing |
+| Alfred J. Morgenthal; Major Bowes; Mr. Chalfont | Kirby Ward | Understudy/Swing |
+| Based on the original film <i>Swing Time</i> distributed by | Turner Entertainment Co | Based on the original film <i>Swing Time</i> distributed by |
+| Based on the original film <i>Swing Time</i> produced by | RKO Stage | Based on the original film <i>Swing Time</i> produced by |
+| Lucky Garnett | Greg Graham | Understudy/Swing |
+| Lucky Garnett | Jason Gillman | Understudy/Swing |
+| Mabel Pritt | Jennifer Frankel | Understudy/Swing |
+| Mabel Pritt | Sally Mae Dunn | Understudy/Swing |
+| Major Bowes; Mr. Chalfont; Ricardo Romero | Timothy J Alex | Understudy/Swing |
+| Margaret Chalfont | Julie Connors | Understudy/Swing |
+| Mr. Pangborn | Philip LeStrange | Understudy/Swing |
+| Mr. Pangborn; Ricardo Romero | Julio Agustin | Understudy/Swing |
+| Penny Carroll | Deborah Leamy | Understudy/Swing |
+| Spud | T+Oliver Reid | Understudy/Swing |
+| Spud | Tommar Wilson | Understudy/Swing |
+| Swing | Denis Jones | Understudy/Swing |
+| Swing | Ashley Hull | Understudy/Swing |
+| Swing; Penny Carroll | Nili Bassman | Understudy/Swing |
+| Velma | Ipsita Paul | Understudy/Swing |
+| Velma | Kenya Unique Massey | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Tony Yazbeck | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Howard Joines |
+| Associate Conductor | James Sampliner |
+| Conductor | Robert Billig |
+| Music Orchestrations | Harold Wheeler |
+| Musical Director | Robert Billig |
+| Vocal Arrangements | Robert Billig |
 | assistant conductor | Howard Joines |
 | composer | Jerome Kern |
 | composer (incidental music) | James Sampliner |
@@ -589,6 +1027,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Greg Graham |
+| Associate Choreographer | Jodi Moccia |
+| Associate Director | Leigh Silverman |
+| Choreographer | Jerry Mitchell |
+| Director | Michael Greif |
 | assistant choreographer | Greg Graham |
 | associate choreographer | Jodi Moccia |
 | associate director | Leigh Silverman |
@@ -599,6 +1042,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Brian Russman, Robert J Martin |
+| Assistant Lighting Designer | John Viesta |
+| Assistant Scenic Designer | Robert F Wolin, Thomas Peter Sarr |
+| Associate Costume Designer | Scott Traugott |
+| Associate Lighting Designer | Philip S Rosenberg |
+| Associate Scenic Designer | David Peterson |
+| Costume Design | William Ivey Long |
+| Hair Design | Paul Huntley |
+| Lighting Design | Paul Gallo |
+| Make-Up Design | Melissa Silver |
+| Scenic Design | Robin Wagner |
+| Sound Design | ACME Sound Partners |
+| Sound Design Assistant | Jeffrey Yoshi Lee |
 | assistant costume designer | Brian Russman |
 | assistant lighting designer | John Viesta |
 | assistant scenic designer | Robert F Wolin |
@@ -617,6 +1073,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Janice Jacobson |
+| Casting | Bernard Telsey |
+| Company Manager | LA Glassburn |
+| General Manager | Devin Keudell, Nina Lannan Associates |
+| General Press Representative | Aperture Public Relations |
+| Marketing | TMG - The Marketing Group |
+| Press Associate | Amy Jacobs, Juliana Hannett |
+| Press Representative | Adrian Bryan Brown |
+| Producer | Edgar Bronfman Jr., Harvey Weinstein, James Walsh, RKO Stage, Ted Hartley, Weissberger Theater Group |
 | advertising | Inc. Spotco |
 | associate company manager | Janice Jacobson |
 | casting | Inc. Bernard Telsey Casting |
@@ -631,18 +1097,46 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jason Trubitt |
+| Production Stage Manager | Kristen Harris |
+| Stage Manager | Michael John Egan |
 | assistant stage manager | Jason Trubitt |
 | production stage manager | Kristen Harris |
 | stage manager | Michael John Egan |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Benjamin Franklin Brown |
+| Cello | Sarah Carter |
+| Concertmaster | Mineko Yajima |
+| Drums | Dean Sharenow |
+| French Horn | Russell Rizner |
+| Keyboard | James Sampliner, Zane Mark |
+| Percussion | Howard Joines |
+| Reeds | Chuck Wilson, Mark Thrasher, Rick Heckman |
+| Trombone | Keith O'Quinn, Mike Boschen |
+| Trumpet | Don Downs, John Chudoba |
+| Violin | Claire Chan, Jim Tsao, Jonathan Dinklage |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Based on a story by | Erwin Gelsey |
+| Based on the movie directed by | George Stevens |
+| Book | Jeffrey Hatcher |
+| Dance Arrangements | Zane Mark |
+| Dance Captain | Denis Jones |
+| Featured Songs with Lyrics | Bernard Dougall, Dorothy Fields, Edward Laska, Ira Gershwin, Jimmy McHugh, Johnny Mercer, Oscar Hammerstein II, Otto Harbach, P G Wodehouse |
+| Incidental and Song Arrangements | James Sampliner |
+| Music | Jerome Kern |
+| Music Copying | Emily Grishman Music Preparation, Katharine Edmonds |
+| Musical Coordinator | John Miller |
+| Photographer | Joan Marcus |
+| Technical Supervisor | Full Stage Productions, LLC |
+| Web Design | Damian Bazadona, Situation Interactive |
 | automated lighting programmer | David Arch |
 | bookwriter | Jeffrey Hatcher |
 | dance captain | Denis Jones |
@@ -692,13 +1186,9 @@ John "Lucky" Garnett is a dancer in vaudeville. His fiancée's father does not t
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

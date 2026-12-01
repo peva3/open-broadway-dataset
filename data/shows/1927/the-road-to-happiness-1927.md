@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-05-02"
-  closing: null
+  closing: "1927-05-31"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1927-05-02"
-      end: null
+      end: "1927-05-31"
       note: null
   pre_broadway:
     flagged: false
@@ -149,12 +149,57 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lorenzo"
+      performer: "L. Perez de Leon"
+      person_id: "pbp-lperezdeleon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martina; Second Gypsy"
+      performer: "T Fernandez"
+      person_id: "102780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Gypsy; Leandra"
+      performer: "M. Del C. Gil"
+      person_id: "pbp-mdelcgil"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Casilda; Justamante"
+      performer: "M Larrabeiti"
+      person_id: "70715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catita; Justina"
+      performer: "R Satorres"
+      person_id: "90748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Wanderer; The Blind Man"
+      performer: "A Tudela"
+      person_id: "354"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "Crosby Gaige"
+      person_id: "20060"
+    - role: "Producer"
       name: "Crosby Gaige"
       person_id: "20060"
   crew: []
@@ -193,7 +238,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -223,12 +267,13 @@ sources:
 | --- | --- |
 | Opened | 1927-05-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-05-31 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -241,14 +286,20 @@ No pre-Broadway engagement recorded.
 | A Farmer | V Plasencia |
 | A Wagon Driver | J Alburquerque |
 | A Wanderer | A Tudela |
+| A Wanderer; The Blind Man | A Tudela |
 | Blanca Rosa | Catalina Barcena |
 | Casilda | M Larrabeiti |
+| Casilda; Justamante | M Larrabeiti |
 | Catita | R Satorres |
+| Catita; Justina | R Satorres |
 | Cayetana | C Fernandez |
 | Damian | L Manrique |
 | Faquirre | L Garcia Ortega |
 | First Gypsy | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| First Gypsy; Leandra | M. Del C. Gil |
 | Ignacia | L Alvarez |
+| Lorenzo | L. Perez de Leon |
+| Martina; Second Gypsy | T Fernandez |
 | Melchoro | F Fernandez |
 | Pericanta | A G Alonso |
 | Second Gypsy | T Fernandez |
@@ -261,6 +312,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -278,6 +333,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Crosby Gaige |
 | producer | Crosby Gaige |
 
 ## Stage Crew
@@ -292,6 +348,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eduardo Marquina, Martinez Sierra |
 | playwright | Martinez Sierra |
 
 ## Box Office
@@ -312,7 +369,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

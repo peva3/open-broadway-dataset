@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-05-05"
   opening: "1976-05-06"
   closing: "1976-05-15"
 counts:
@@ -66,12 +66,28 @@ people:
       role: "director (staging)"
       name: "Jean Louis Barrault"
       person_id: "53829"
+    - department: "direction"
+      role: "Staging"
+      name: "Jean Louis Barrault"
+      person_id: "53829"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - department: "design"
       role: "lighting designer"
+      name: "Geneviève Soubirou"
+      person_id: "38145"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Atelier du Theatre d'Orsay"
+      person_id: "pbp-atelierdutheatredorsay"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Atelier du Theatre d'Orsay"
+      person_id: "pbp-atelierdutheatredorsay"
+    - department: "design"
+      role: "Lighting Design"
       name: "Geneviève Soubirou"
       person_id: "38145"
   producers:
@@ -84,6 +100,12 @@ people:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Le Treteau de Paris"
+      person_id: "pbp-letreteaudeparis"
+    - role: "Original Producer"
+      name: "Compagnie Renaud-Barrault"
+      person_id: "pbp-compagnierenaudbarrault"
   crew: []
   orchestra: []
   replacements: []
@@ -120,7 +142,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -148,7 +170,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1976-05-06 |
-| Previewed from | — |
+| Previewed from | 1976-05-05 |
+| Previews | unknown |
 | Closed | 1976-05-15 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -175,6 +198,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -183,12 +210,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jean Louis Barrault |
 | director (staging) | Jean Louis Barrault |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Atelier du Theatre d'Orsay |
+| Lighting Design | Geneviève Soubirou |
+| Scenic Designer | Atelier du Theatre d'Orsay |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Geneviève Soubirou |
 
@@ -196,6 +227,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Marilynn LeVine, Michael Alpert Public Relations |
+| Original Producer | Compagnie Renaud-Barrault |
+| Producer | Le Treteau de Paris |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Marilynn LeVine |
@@ -215,6 +251,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costumes Supervisor | Mason Arvold |
+| First Performed on December 1, 1965 by the Compagnie Renaud-Carrault | Odeon-Théâtre de France |
+| Lighting Supervisor | Martin Aronstein |
+| Madame Renaud's costume concieved | Yves Saint Laurent |
+| Presented Under The Sponsorship | L'Association Francaise D'Action Artistique |
+| Produced in Association with | French Institute / Alliance Francaise |
+| Settings Supervisor | Mason Arvold |
+| Sound Effects | Carlos D'Alessio |
+| Subsequently Revised and Performed on October 15, 1975 | Théâtre d'Orsay |
+| Writer | Marguerite Duras |
 | costumes supervisor | Mason Arvold |
 | lighting supervisor | Martin Aronstein |
 | playwright | Marguerite Duras |
@@ -238,7 +284,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

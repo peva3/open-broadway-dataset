@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "August Volpone"
+      performer: "Martin Ritt"
+      person_id: "89529"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,11 +171,29 @@ people:
       role: "director (staging)"
       name: "Martin Gabel"
       person_id: "75255"
+    - department: "direction"
+      role: "Staging"
+      name: "Martin Gabel"
+      person_id: "75255"
     - department: "design"
       role: "costume designer"
       name: "David Ffolkes"
       person_id: "21728"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Ffolkes"
+      person_id: "21728"
+  producers:
+    - role: "Producer"
+      name: "Martin Gabel"
+      person_id: "75255"
+    - role: "Producer"
+      name: "Chandler Cowles"
+      person_id: "15796"
   crew:
     - role: "stage manager"
       name: "Mort Marshall"
@@ -176,6 +201,12 @@ people:
     - role: "production stage manager"
       name: "Peter Zeisler"
       person_id: "89495"
+    - role: "Stage Manager"
+      name: "Peter Zeisler"
+      person_id: "89495"
+    - role: "Stage Manager"
+      name: "Mort Marshall"
+      person_id: "81903"
   orchestra: []
   replacements: []
 box_office:
@@ -239,6 +270,7 @@ sources:
 | --- | --- |
 | Opened | 1953-04-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-05-02 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -254,6 +286,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| August Volpone | Martin Ritt |
 | August Volpone | Martin Ritt |
 | Aunt Florence | Fran Carlon |
 | Barbara Edison | Fran Keegan |
@@ -279,6 +312,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -287,18 +324,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Martin Gabel |
 | director (staging) | Martin Gabel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Ffolkes |
+| Scenic Design | David Ffolkes |
 | costume designer | David Ffolkes |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Philip Adler |
+| Press Representative | Ben Kornzweig, Frank Goodman, Richard Maney |
+| Producer | Chandler Cowles, Martin Gabel |
 | general manager | Philip Adler |
 | press representative | Richard Maney |
 
@@ -306,6 +349,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Mort Marshall, Peter Zeisler |
 | production stage manager | Peter Zeisler |
 | stage manager | Mort Marshall |
 
@@ -317,6 +361,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Richard Condon |
 | assistant to mr. ffolkes | Roger P Myers |
 | assistant to mr. gabel | Ann Noyes |
 | playwright | Richard Condon |

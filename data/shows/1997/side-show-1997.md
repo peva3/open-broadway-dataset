@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-09-19"
   opening: "1997-10-16"
   closing: "1998-01-04"
 counts:
@@ -240,7 +240,151 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Lauren Kennedy Brady"
+      person_id: "pbp-laurenkennedybrady"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy Foster"
+      performer: "Hugh Panaro"
+      person_id: "47723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bearded Lady"
+      performer: "Andy Gale"
+      person_id: "4868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roustabout"
+      performer: "Billy Hartung"
+      person_id: "11531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snake Girl"
+      performer: "Emily Hsu"
+      person_id: "30721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fortune Teller"
+      performer: "Alicia Irving"
+      person_id: "3530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roustabout"
+      performer: "David McDonald"
+      person_id: "22051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly Dimples"
+      performer: "Verna Pierce"
+      person_id: "106975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roustabout"
+      performer: "Jim T Ruttman"
+      person_id: "55571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harem Girl"
+      performer: "Jenny Lynn Suckling"
+      person_id: "54682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harem Girl"
+      performer: "Susan Taylor"
+      person_id: "102206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roustabout"
+      performer: "Timothy Warmen"
+      person_id: "105114"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Violet Hilton"
+      performer: "Kristen Behrendt"
+      person_id: "64127"
+      covers: null
+      start: null
+      end: null
+    - character: "Daisy Hilton"
+      performer: "Lauren Kennedy Brady"
+      person_id: "pbp-laurenkennedybrady"
+      covers: null
+      start: null
+      end: null
+    - character: "Jake"
+      performer: "Todd Hunter"
+      person_id: "105232"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "John Paul Almon"
+      person_id: "58316"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kelly Cole"
+      person_id: "63077"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Buddy Foster"
+      performer: "John Frenzer"
+      person_id: "57494"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Michelle Millerick"
+      person_id: "79435"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "J Robert Spencer"
+      person_id: "49736"
+      covers: null
+      start: null
+      end: null
+    - character: "Terry Connor"
+      performer: "David McDonald"
+      person_id: "22051"
+      covers: null
+      start: null
+      end: null
+    - character: "Terry Connor; The Boss"
+      performer: "David Masenheimer"
+      person_id: "22043"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -256,6 +400,26 @@ people:
       role: "composer"
       name: "Henry Krieger"
       person_id: "46221"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Lawrence Yurman"
+      person_id: "65415"
+    - department: "music"
+      role: "Composer"
+      name: "Henry Krieger"
+      person_id: "46221"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "David Chase"
+      person_id: "21615"
     - department: "direction"
       role: "choreographer"
       name: "Robert Longbottom"
@@ -264,6 +428,26 @@ people:
       role: "associate choreographer"
       name: "Tom Kosis"
       person_id: "105474"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Longbottom"
+      person_id: "94441"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Longbottom"
+      person_id: "94441"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Tom Kosis"
+      person_id: "105474"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Michael Clowers"
+      person_id: "78542"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Darlene Wilson"
+      person_id: "21300"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -300,6 +484,58 @@ people:
       role: "sound designer"
       name: "Tom Clark"
       person_id: "105334"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Clark"
+      person_id: "105334"
+    - department: "design"
+      role: "Original Make-Up Design"
+      name: "Maria Verel"
+      person_id: "73166"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Patrick Wiley"
+      person_id: "87278"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Doug Houzti"
+      person_id: "pbp-doughouzti"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "James Vermeulen"
+      person_id: "52245"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "JR Conklin"
+      person_id: "49976"
   producers:
     - role: "associate producer"
       name: "Ginger Montel"
@@ -307,6 +543,24 @@ people:
     - role: "producer"
       name: "Herschel Waxman"
       person_id: "46896"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Joseph Z. Nederlander"
+      person_id: "pbp-josephznederlander"
+    - role: "Producer"
+      name: "Herschel Waxman"
+      person_id: "46896"
+    - role: "Producer"
+      name: "Janice McKenna"
+      person_id: "pbp-janicemckenna"
+    - role: "Producer"
+      name: "Scott Nederlander"
+      person_id: "99031"
+    - role: "Associate Producer"
+      name: "Ginger Montel"
+      person_id: "40619"
   crew:
     - role: "stage manager"
       name: "Maximo Torres"
@@ -315,6 +569,15 @@ people:
       name: "Perry Cline"
       person_id: "88933"
     - role: "assistant stage manager"
+      name: "Rebecca C Monroe"
+      person_id: "91855"
+    - role: "Production Stage Manager"
+      name: "Perry Cline"
+      person_id: "88933"
+    - role: "Stage Manager"
+      name: "Maximo Torres"
+      person_id: "77462"
+    - role: "Assistant Stage Manager"
       name: "Rebecca C Monroe"
       person_id: "91855"
   orchestra:
@@ -365,6 +628,102 @@ people:
     - instrument: "harp"
       performer: "Susan Jolles"
       person_id: "102115"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Lawrence Yurman"
+      person_id: "65415"
+      chair: null
+    - instrument: "Bass"
+      performer: "Robert Renino"
+      person_id: "94725"
+      chair: null
+    - instrument: "Cello"
+      performer: "Clay C Ruede"
+      person_id: "18892"
+      chair: null
+    - instrument: "Cello"
+      performer: "Eileen Folson"
+      person_id: "28750"
+      chair: null
+    - instrument: "Drums"
+      performer: "Raymond Grappone"
+      person_id: "91709"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Roger Wendt"
+      person_id: "95471"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Greg Utzig"
+      person_id: "41919"
+      chair: null
+    - instrument: "Harp"
+      performer: "Susan Jolles"
+      person_id: "102115"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Philip Fortenberry"
+      person_id: "89715"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Eric Kivnick"
+      person_id: "31182"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Larry Farrell"
+      person_id: "64691"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jack Schatz"
+      person_id: "50633"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Earl Gardner"
+      person_id: "26380"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Glenn Drewes"
+      person_id: "40962"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Robert Millikan"
+      person_id: "pbp-robertmillikan"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mary Rowell"
+      person_id: "76233"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jonathan Kass"
+      person_id: "pbp-jonathankass"
+      chair: null
+    - instrument: "Violin"
+      performer: "Nancy Reed"
+      person_id: "pbp-nancyreed"
+      chair: null
+    - instrument: "Violin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Roger Rosenberg"
+      person_id: "95458"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Lawrence Feldman"
+      person_id: "65291"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Dennis Anderson"
+      person_id: "22995"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Edward Salkin"
+      person_id: "28268"
+      chair: null
+    - instrument: "Bass"
+      performer: "Douglas Romoff"
+      person_id: "25739"
       chair: null
   replacements: []
 box_office:
@@ -535,11 +894,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -577,7 +934,8 @@ The musical opened October 16, 1997, on Broadway; Robert Longbottom directed and
 | Field | Value |
 | --- | --- |
 | Opened | 1997-10-16 |
-| Previewed from | — |
+| Previewed from | 1997-09-19 |
+| Previews | unknown |
 | Closed | 1998-01-04 |
 | Performances | 91 |
 | Intermissions | 1 |
@@ -594,11 +952,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 6th Exhibit | Judy Malloy |
+| Bearded Lady | Andy Gale |
+| Buddy Foster | Hugh Panaro |
 | Daisy Hilton | Emily Skinner |
 | Daisy Hilton | Lauren Kennedy |
+| Dolly Dimples | Verna Pierce |
 | Fakir | Devanand N Janki |
+| Fortune Teller | Alicia Irving |
 | Geek | Phillip Officer |
+| Harem Girl | Susan Taylor |
 | Harem Girl | Darlene Wilson |
+| Harem Girl | Jenny Lynn Suckling |
 | Jake | Todd Hunter |
 | Jake | Norm Lewis |
 | Performer | Susan Taylor |
@@ -618,9 +982,15 @@ No pre-Broadway engagement recorded.
 | Performer | Kelly Cole |
 | Performer | Michelle Millerick |
 | Reptile Man | Barry Finkel |
+| Roustabout | Timothy Warmen |
+| Roustabout | Billy Hartung |
+| Roustabout | David McDonald |
+| Roustabout | Jim T Ruttman |
 | Sheik | David Masenheimer |
+| Snake Girl | Emily Hsu |
 | Terry Connor | Jeff McCarthy |
 | The Boss | Ken Jennings |
+| Unnamed role | Lauren Kennedy Brady |
 | Violet Hilton | Alice Ripley |
 | Violet Hilton | Kristen Behrendt |
 
@@ -628,12 +998,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Daisy Hilton | Lauren Kennedy Brady | Understudy/Swing |
+| Jake | Todd Hunter | Understudy/Swing |
+| Swing | J Robert Spencer | Understudy/Swing |
+| Swing | John Paul Almon | Understudy/Swing |
+| Swing | Kelly Cole | Understudy/Swing |
+| Swing | Michelle Millerick | Understudy/Swing |
+| Swing; Buddy Foster | John Frenzer | Understudy/Swing |
+| Terry Connor | David McDonald | Understudy/Swing |
+| Terry Connor; The Boss | David Masenheimer | Understudy/Swing |
+| Violet Hilton | Kristen Behrendt | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Lawrence Yurman |
+| Composer | Henry Krieger |
+| Musical Director | David Chase |
+| Orchestrations | Harold Wheeler |
+| Vocal Arrangements | David Chase |
 | composer | Henry Krieger |
 | musical director | David Chase |
 | orchestrator | Harold Wheeler |
@@ -642,6 +1032,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Darlene Wilson, Michael Clowers |
+| Associate Choreographer | Tom Kosis |
+| Choreographer | Robert Longbottom |
+| Director | Robert Longbottom |
 | associate choreographer | Tom Kosis |
 | choreographer | Robert Longbottom |
 
@@ -649,6 +1043,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | James Vermeulen, Jeffrey Whitsett |
+| Assistant Scenic Design | Atkin Pace, Doug Houzti, Thomas Peter Sarr |
+| Assistant Sound Design | JR Conklin |
+| Associate Costume Design | Patrick Wiley, Scott Traugott |
+| Costume Design | Gregg Barnes |
+| Lighting Design | Brian MacDevitt |
+| Original Make-Up Design | Maria Verel |
+| Scenic Design | Robin Wagner |
+| Sound Design | Tom Clark |
 | assistant lighting designer | Jeffrey Whitsett |
 | assistant scenic designer | Thomas Peter Sarr |
 | assistant sound designer | JR Conklin |
@@ -663,6 +1066,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Tim Hudson |
+| Associate Producer | Ginger Montel |
+| Casting | Johnson Liff Associates |
+| General Manager | Abbie M Strassler, John S Corker |
+| General Press Representative | Bill Evans &amp; Associates |
+| Producer | Emanuel Azenberg, Herschel Waxman, Janice McKenna, Joseph Z. Nederlander, Scott Nederlander |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Tim Hudson |
 | associate producer | Ginger Montel |
@@ -675,6 +1085,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Rebecca C Monroe |
+| Production Stage Manager | Perry Cline |
+| Stage Manager | Maximo Torres |
 | assistant stage manager | Rebecca C Monroe |
 | production stage manager | Perry Cline |
 | stage manager | Maximo Torres |
@@ -683,6 +1096,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Douglas Romoff, Robert Renino |
+| Cello | Clay C Ruede, Eileen Folson |
+| Drums | Raymond Grappone |
+| French Horn | Roger Wendt |
+| Guitar | Greg Utzig |
+| Harp | Susan Jolles |
+| Keyboards | Lawrence Yurman, Philip Fortenberry |
+| Percussion | Eric Kivnick |
+| Trombone | Jack Schatz, Larry Farrell |
+| Trumpet | Earl Gardner, Glenn Drewes, Robert Millikan |
+| Violin | Jonathan Kass, Mary Rowell, Nancy Reed, Paul Woodiel |
+| Woodwinds | Dennis Anderson, Edward Salkin, Lawrence Feldman, Roger Rosenberg |
 | bass | Robert Renino |
 | cello | Clay C Ruede |
 | drums | Raymond Grappone |
@@ -700,6 +1125,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Bill Russell |
+| Copyist | Emily Grishman |
+| Dance Arrangements | David Chase |
+| Dance Captain | Darlene Wilson |
+| Lyrics | Bill Russell |
+| Musical Coordinator | Seymour Red Press |
+| Photographer | Joan Marcus |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Brian Lynch, Neil A Mazzella |
 | bookwriter | Bill Russell |
 | dance captain | Darlene Wilson |
 | music copyist | Emily Grishman |
@@ -759,12 +1193,9 @@ The big day arrives. Hawkers sell tickets and souvenirs ("Beautiful Day for a We
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

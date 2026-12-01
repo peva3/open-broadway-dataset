@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1952-06-25"
       end: "1953-11-28"
@@ -408,7 +408,100 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Herman Fabricant"
+      performer: "Harry Clark"
+      person_id: "pbp-harryclark"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The New Girl"
+      performer: "Florence Henderson"
+      person_id: "34079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pinky Harris"
+      performer: "Valia Valentinoff"
+      person_id: "106649"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Marvin"
+      performer: "Tom Ayre"
+      person_id: "105284"
+      covers: null
+      start: null
+      end: null
+    - character: "Chick Miller"
+      performer: "Robert Dixon"
+      person_id: "93987"
+      covers: null
+      start: null
+      end: null
+    - character: "Fay Fromkin"
+      performer: "Norma Doggett"
+      person_id: "85284"
+      covers: null
+      start: null
+      end: null
+    - character: "Sonja"
+      performer: "Nancy Franklin"
+      person_id: "83484"
+      covers: null
+      start: null
+      end: null
+    - character: "Lenny"
+      performer: "Gus Giordano"
+      person_id: "42183"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry \"Muscles\" Green"
+      performer: "Leo Kayeworth"
+      person_id: "66095"
+      covers: null
+      start: null
+      end: null
+    - character: "Fay Fromkin"
+      performer: "Phyllis Newman"
+      person_id: "90088"
+      covers: null
+      start: null
+      end: null
+    - character: "Schmutz"
+      performer: "Reid Shelton"
+      person_id: "92080"
+      covers: null
+      start: null
+      end: null
+    - character: "Lenny"
+      performer: "Wally Strauss"
+      person_id: "108884"
+      covers: null
+      start: null
+      end: null
+    - character: "Pinky Harris"
+      performer: "Tom Tryon"
+      person_id: "105652"
+      covers: null
+      start: null
+      end: null
+    - character: "Gussie"
+      performer: "Gloria Van Deweel"
+      person_id: "41151"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry \"Muscles\" Green"
+      performer: "Steve Wiland"
+      person_id: "101608"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -416,6 +509,14 @@ people:
       role: "composer/lyricist"
       name: "Harold Rome"
       person_id: "43412"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "director/choreographer"
       name: "Jerome Robbins"
@@ -428,11 +529,45 @@ people:
       role: "director"
       name: "Joshua Logan"
       person_id: "60363"
+    - department: "direction"
+      role: "Director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Marshall Jamison"
+      person_id: "74989"
+    - department: "direction"
+      role: "Assistant Dance Director"
+      name: "Joe Calvan"
+      person_id: "56263"
+    - department: "direction"
+      role: "Assistant Dance Director"
+      name: "Joe Milan"
+      person_id: "56430"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
+  producers:
+    - role: "Producer"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - role: "Producer"
+      name: "Leland Hayward"
+      person_id: "65886"
   crew:
     - role: "master carpenter"
       name: "Abe Kurnit"
@@ -443,8 +578,140 @@ people:
     - role: "production stage manager"
       name: "Robert Griffith"
       person_id: "94178"
+    - role: "Assistant Stage Manager"
+      name: "Joe Calvan"
+      person_id: "56263"
+    - role: "Production Stage Manager"
+      name: "Robert E Griffith"
+      person_id: "94023"
+    - role: "Stage Manager"
+      name: "Dan W Sattler"
+      person_id: "20764"
+    - role: "Master Carpenter"
+      name: "Abe Kurnit"
+      person_id: "566"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Edmund Hall"
+      person_id: "27311"
+      character: "Alan"
+    - role: "Replacement Performer"
+      name: "Mary Menzies"
+      person_id: "76107"
+      character: "April"
+    - role: "Replacement Performer"
+      name: "Pat Kelley"
+      person_id: "pbp-patkelley"
+      character: "Billie"
+    - role: "Replacement Performer"
+      name: "Stan Grover"
+      person_id: "100789"
+      character: "Chick Miller"
+    - role: "Replacement Performer"
+      name: "Buddy Martin"
+      person_id: "pbp-buddymartin"
+      character: "Danny"
+    - role: "Replacement Performer"
+      name: "Reid Shelton"
+      person_id: "92080"
+      character: "Eli"
+    - role: "Replacement Performer"
+      name: "Tom Tryon"
+      person_id: "105652"
+      character: "Harry \"Muscles\" Green"
+    - role: "Replacement Performer"
+      name: "Frank Green"
+      person_id: "35504"
+      character: "Harry; Eli"
+    - role: "Replacement Performer"
+      name: "Dick Bernie"
+      person_id: "23441"
+      character: "Herman Fabricant"
+    - role: "Replacement Performer"
+      name: "John Martin"
+      person_id: "58071"
+      character: "Herman Fabricant; Lou Kandel"
+    - role: "Replacement Performer"
+      name: "Larry Blyden"
+      person_id: "64651"
+      character: "Itchy Flexner"
+    - role: "Replacement Performer"
+      name: "Ray Walston"
+      person_id: "91647"
+      character: "Itchy Flexner"
+    - role: "Replacement Performer"
+      name: "Frank Aletter"
+      person_id: "35167"
+      character: "Itchy Flexner; Herman Fabricant; Lou Kandel; Schmutz"
+    - role: "Replacement Performer"
+      name: "Peter Kelley"
+      person_id: "89265"
+      character: "Joe"
+    - role: "Replacement Performer"
+      name: "Eleanor Duffy"
+      person_id: "pbp-eleanorduffy"
+      character: "Judy"
+    - role: "Replacement Performer"
+      name: "Candi Parsons"
+      person_id: "14127"
+      character: "June"
+    - role: "Replacement Performer"
+      name: "George Vosburgh"
+      person_id: "39528"
+      character: "Lenny"
+    - role: "Replacement Performer"
+      name: "Arnold Walton"
+      person_id: "pbp-arnoldwalton"
+      character: "Marvin"
+    - role: "Replacement Performer"
+      name: "Charles Wood"
+      person_id: "17176"
+      character: "Morrie"
+    - role: "Replacement Performer"
+      name: "Elliott Feder"
+      person_id: "30071"
+      character: "Nat"
+    - role: "Replacement Performer"
+      name: "Don Peterson"
+      person_id: "24068"
+      character: "Phil"
+    - role: "Replacement Performer"
+      name: "Richard France"
+      person_id: "92728"
+      character: "Pinky Harris"
+    - role: "Replacement Performer"
+      name: "Larry Howard"
+      person_id: "64724"
+      character: "Sam (Waiter); Lenny"
+    - role: "Replacement Performer"
+      name: "George Lenz"
+      person_id: "39027"
+      character: "Schmutz"
+    - role: "Replacement Performer"
+      name: "Wally Strauss"
+      person_id: "108884"
+      character: "Seymour"
+    - role: "Replacement Performer"
+      name: "Nancy Baker"
+      person_id: "83417"
+      character: "Seymour's Girl Friend"
+    - role: "Replacement Performer"
+      name: "Mardi Bayne"
+      person_id: "72247"
+      character: "Teddy Stern"
+    - role: "Replacement Performer"
+      name: "Bernice Massi"
+      person_id: "9755"
+      character: "Teddy Stern"
+    - role: "Replacement Performer"
+      name: "Inga Rode"
+      person_id: "48275"
+      character: "The New Girl"
+    - role: "Replacement Performer"
+      name: "Ruth Gilbert"
+      person_id: "97169"
+      character: "Wilma"
 box_office:
   source: null
   first_week: null
@@ -504,11 +771,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -533,7 +798,7 @@ sources:
 
 # Wish You Were Here
 
-*Original musical · opened 25 June 1952 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 25 June 1952 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -545,11 +810,12 @@ Wish You Were Here is a musical with a book by Arthur Kober and Joshua Logan and
 | --- | --- |
 | Opened | 1952-06-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-11-28 |
 | Performances | 598 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -586,6 +852,7 @@ No pre-Broadway engagement recorded.
 | Harry "Muscles" Green | John Perkins |
 | Henrietta | Mardi Bayne |
 | Herman Fabricant | "i" Harry Clark |
+| Herman Fabricant | Harry Clark |
 | Irma | Roslynd Lowe |
 | Itchy Flexner | Sidney Armus |
 | Joe | Reid Shelton |
@@ -603,6 +870,7 @@ No pre-Broadway engagement recorded.
 | Morrie | Bill Hogue |
 | New Girl | Florence Henderson |
 | Phil | Ray Steele |
+| Pinky Harris | Valia Valentinoff |
 | Pinky Harris | Paul Valentine |
 | Sam | Joe Milan |
 | Sarah | Phyllis Newman |
@@ -613,24 +881,78 @@ No pre-Broadway engagement recorded.
 | Teddy Stern | Patricia Marand |
 | The Acrobat | Steve Wiland |
 | The Girl Diver | Beverly Weston |
+| The New Girl | Florence Henderson |
 | Wilma | Rain Winslow |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chick Miller | Robert Dixon | Understudy/Swing |
+| Fay Fromkin | Norma Doggett | Understudy/Swing |
+| Fay Fromkin | Phyllis Newman | Understudy/Swing |
+| Gussie | Gloria Van Deweel | Understudy/Swing |
+| Harry "Muscles" Green | Steve Wiland | Understudy/Swing |
+| Harry "Muscles" Green | Leo Kayeworth | Understudy/Swing |
+| Lenny | Wally Strauss | Understudy/Swing |
+| Lenny | Gus Giordano | Understudy/Swing |
+| Marvin | Tom Ayre | Understudy/Swing |
+| Pinky Harris | Tom Tryon | Understudy/Swing |
+| Schmutz | Reid Shelton | Understudy/Swing |
+| Sonja | Nancy Franklin | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alan | Edmund Hall | Replacement Performer |
+| April | Mary Menzies | Replacement Performer |
+| Billie | Pat Kelley | Replacement Performer |
+| Chick Miller | Stan Grover | Replacement Performer |
+| Danny | Buddy Martin | Replacement Performer |
+| Eli | Reid Shelton | Replacement Performer |
+| Harry "Muscles" Green | Tom Tryon | Replacement Performer |
+| Harry; Eli | Frank Green | Replacement Performer |
+| Herman Fabricant | Dick Bernie | Replacement Performer |
+| Herman Fabricant; Lou Kandel | John Martin | Replacement Performer |
+| Itchy Flexner | Larry Blyden | Replacement Performer |
+| Itchy Flexner | Ray Walston | Replacement Performer |
+| Itchy Flexner; Herman Fabricant; Lou Kandel; Schmutz | Frank Aletter | Replacement Performer |
+| Joe | Peter Kelley | Replacement Performer |
+| Judy | Eleanor Duffy | Replacement Performer |
+| June | Candi Parsons | Replacement Performer |
+| Lenny | George Vosburgh | Replacement Performer |
+| Marvin | Arnold Walton | Replacement Performer |
+| Morrie | Charles Wood | Replacement Performer |
+| Nat | Elliott Feder | Replacement Performer |
+| Phil | Don Peterson | Replacement Performer |
+| Pinky Harris | Richard France | Replacement Performer |
+| Sam (Waiter); Lenny | Larry Howard | Replacement Performer |
+| Schmutz | George Lenz | Replacement Performer |
+| Seymour | Wally Strauss | Replacement Performer |
+| Seymour's Girl Friend | Nancy Baker | Replacement Performer |
+| Teddy Stern | Mardi Bayne | Replacement Performer |
+| Teddy Stern | Bernice Massi | Replacement Performer |
+| The New Girl | Inga Rode | Replacement Performer |
+| Wilma | Ruth Gilbert | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Don Walker |
+| Musical Director | Jay Blackton |
 | composer/lyricist | Harold Rome |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Director | Joe Calvan, Joe Milan |
+| Assistant Director | Marshall Jamison |
+| Director | Joshua Logan |
 | assistant dance director | Joe Milan |
 | director | Joshua Logan |
 | director/choreographer | Jerome Robbins |
@@ -639,12 +961,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Mackintosh |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Casting | Marshall Jamison |
+| Company Manager | Carl Fisher |
+| General Manager | Herman Bernstein |
+| Press Assistant | Betty Lee Hunt |
+| Press Representative | Abner D Klipstein, Leo Freedman |
+| Producer | Joshua Logan, Leland Hayward |
 | casting | Marshall Jamison |
 | company manager | Carl Fisher |
 | general manager | Herman Bernstein |
@@ -655,6 +986,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joe Calvan |
+| Master Carpenter | Abe Kurnit |
+| Production Stage Manager | Robert E Griffith |
+| Stage Manager | Dan W Sattler |
 | master carpenter | Abe Kurnit |
 | production stage manager | Robert Griffith |
 | stage manager | Dan W Sattler |
@@ -667,6 +1002,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play "Having Wonderful Time" | Arthur Kober |
+| Book | Arthur Kober, Joshua Logan |
+| Dances | Joshua Logan |
+| Music | Harold J Rome |
+| Music Contractor | Sol Gusikoff |
+| Musical Continuity | Trude Rittman |
+| Production Assistant | Joseph Curtis |
+| Uncredited show doctoring | Jerome Robbins |
 | assistant to mr mackintosh | Florence Klotz |
 | assistant to mr. mielziner | John Harvey |
 | assistant to mr. rome | Margot Hopkins |
@@ -704,13 +1047,12 @@ In the end, ready to escort her home, Chick is still with Teddy and thanks her f
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

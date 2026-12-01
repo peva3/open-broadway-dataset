@@ -13,13 +13,13 @@ dates:
   opening: "1970-01-08"
   closing: "1970-02-21"
 counts:
-  previews: null
+  previews: 13
   performances: 52
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1970-01-08"
       end: "1970-02-21"
@@ -135,12 +135,320 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jacques Casanova"
+      performer: "Jean Pierre Aumont"
+      person_id: "53842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A. Ratt"
+      performer: "Ralph Bell"
+      person_id: "91000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prudence Duvernoy"
+      performer: "Leta Bonynge"
+      person_id: "66881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron de Charlus"
+      performer: "Philip Bosco"
+      person_id: "89670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gutman"
+      performer: "Victor Buono"
+      person_id: "pbp-victorbuono"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lobo"
+      performer: "Nick Cantrell"
+      person_id: "pbp-nickcantrell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Byron"
+      performer: "Clifford David"
+      person_id: "19068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eva; Olympe"
+      performer: "Barbara Eda Young"
+      person_id: "8204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sancho Panza"
+      performer: "Michael Enserro"
+      person_id: "78637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Quixote"
+      performer: "Patrick McVey"
+      person_id: "87231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kilroy"
+      performer: "Al Pacino"
+      person_id: "1651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abdullah"
+      performer: "Jose Perez"
+      person_id: "59318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Mulligan"
+      performer: "Priscilla Pointer"
+      person_id: "90438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosita"
+      performer: "Joan Pringle"
+      person_id: "56009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Madrecita"
+      performer: "Antonia Rey"
+      person_id: "6344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Dreamer"
+      performer: "Roberto Reyes"
+      person_id: "pbp-robertoreyes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nursie"
+      performer: "Arnold Soboloff"
+      person_id: "6744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Mulligan"
+      performer: "Robert Symonds"
+      person_id: "94863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Gypsy"
+      performer: "Sylvia Syms"
+      person_id: "102730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marguerite Gautier"
+      performer: "Jessica Tandy"
+      person_id: "55206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esmeralda"
+      performer: "Susan Tyrrell"
+      person_id: "102213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Waiter"
+      performer: "Luis Avalos"
+      person_id: "70118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Son"
+      performer: "José Barrera"
+      person_id: "pbp-josebarrera"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Street Cleaner"
+      performer: "Paul Benjamin"
+      person_id: "87454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Loan Shark; Voice of the Bum"
+      performer: "Ralph Drischell"
+      person_id: "91046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Street Cleaner"
+      performer: "Robert Keesler"
+      person_id: "94334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pilot; Survivor"
+      performer: "Michael Levin"
+      person_id: "78895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer"
+      performer: "Joseph Mascolo"
+      person_id: "59824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Guard"
+      performer: "Michael Miller"
+      person_id: "pbp-michaelmiller"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jean-Daniel Noland"
+      person_id: "pbp-jeandanielnoland"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Riggs"
+      person_id: "pbp-robertriggs"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Arthur Sellers"
+      person_id: "pbp-arthursellers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Raymond Singer"
+      person_id: "91798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Barbara Spiegel"
+      person_id: "8393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Navigator"
+      performer: "Dan Sullivan"
+      person_id: "20754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Guard"
+      performer: "Sam Umani"
+      person_id: "pbp-samumani"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "The Gypsy"
+      performer: "Leta Bonynge"
+      person_id: "66881"
+      covers: null
+      start: null
+      end: null
+    - character: "A. Ratt; Baron de Charlus"
+      performer: "Ralph Drischell"
+      person_id: "91046"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacques Casanova"
+      performer: "Michael Levin"
+      person_id: "78895"
+      covers: null
+      start: null
+      end: null
+    - character: "Gutman"
+      performer: "Joseph Mascolo"
+      person_id: "59824"
+      covers: null
+      start: null
+      end: null
+    - character: "Marguerite Gautier"
+      performer: "Priscilla Pointer"
+      person_id: "90438"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Byron"
+      performer: "Raymond Singer"
+      person_id: "91798"
+      covers: null
+      start: null
+      end: null
+    - character: "Esmeralda; Eva; Lady Mulligan; Olympe; Rosita"
+      performer: "Barbara Spiegel"
+      person_id: "8393"
+      covers: null
+      start: null
+      end: null
+    - character: "Kilroy"
+      performer: "Dan Sullivan"
+      person_id: "20754"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music"
+      name: "Bernardo Ségall"
+      person_id: "9717"
     - department: "direction"
       role: "director"
+      name: "Milton Katselas"
+      person_id: "80091"
+    - department: "direction"
+      role: "Director"
       name: "Milton Katselas"
       person_id: "80091"
     - department: "design"
@@ -151,11 +459,32 @@ people:
       role: "costume designer"
       name: "Peter Wexler"
       person_id: "89474"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Wexler"
+      person_id: "89474"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peter Wexler"
+      person_id: "89474"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  crew: []
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Tim Ward"
+      person_id: "105009"
+    - role: "Stage Manager"
+      name: "Barnett Epstein"
+      person_id: "8454"
   orchestra: []
   replacements: []
 box_office:
@@ -187,13 +516,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -215,7 +541,7 @@ sources:
 
 # Camino Real
 
-*Revival play · opened 08 January 1970 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 08 January 1970 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -227,11 +553,12 @@ Camino Real is a 1953 play by Tennessee Williams.
 | --- | --- |
 | Opened | 1970-01-08 |
 | Previewed from | — |
+| Previews | 13 |
 | Closed | 1970-02-21 |
 | Performances | 52 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -242,6 +569,32 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A. Ratt | Ralph Bell |
+| Abdullah | Jose Perez |
+| Baron de Charlus | Philip Bosco |
+| Don Quixote | Patrick McVey |
+| Ensemble | Barbara Spiegel |
+| Ensemble | Raymond Singer |
+| Ensemble | Jean-Daniel Noland |
+| Ensemble | Robert Riggs |
+| Ensemble; Guard | Michael Miller |
+| Ensemble; Guard | Sam Umani |
+| Ensemble; Navigator | Dan Sullivan |
+| Ensemble; Waiter | Luis Avalos |
+| Esmeralda | Susan Tyrrell |
+| Eva; Olympe | Barbara Eda Young |
+| Gutman | Victor Buono |
+| Jacques Casanova | Jean Pierre Aumont |
+| Kilroy | Al Pacino |
+| La Madrecita | Antonia Rey |
+| Lady Mulligan | Priscilla Pointer |
+| Loan Shark; Voice of the Bum | Ralph Drischell |
+| Lobo | Nick Cantrell |
+| Lord Byron | Clifford David |
+| Lord Mulligan | Robert Symonds |
+| Marguerite Gautier | Jessica Tandy |
+| Nursie | Arnold Soboloff |
+| Officer | Joseph Mascolo |
 | Performer | Susan Tyrrell |
 | Performer | Sylvia Syms |
 | Performer | Al Pacino |
@@ -257,27 +610,56 @@ No pre-Broadway engagement recorded.
 | Performer | Ralph Bell |
 | Performer | Ralph Drischell |
 | Performer | Robert Symonds |
+| Pilot; Survivor | Michael Levin |
+| Prudence Duvernoy | Leta Bonynge |
+| Rosita | Joan Pringle |
+| Sancho Panza | Michael Enserro |
+| Son | José Barrera |
+| Street Cleaner | Paul Benjamin |
+| Street Cleaner | Robert Keesler |
+| The Dreamer | Roberto Reyes |
+| The Gypsy | Sylvia Syms |
+| Waiter | Arthur Sellers |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A. Ratt; Baron de Charlus | Ralph Drischell | Understudy/Swing |
+| Esmeralda; Eva; Lady Mulligan; Olympe; Rosita | Barbara Spiegel | Understudy/Swing |
+| Gutman | Joseph Mascolo | Understudy/Swing |
+| Jacques Casanova | Michael Levin | Understudy/Swing |
+| Kilroy | Dan Sullivan | Understudy/Swing |
+| Lord Byron | Raymond Singer | Understudy/Swing |
+| Marguerite Gautier | Priscilla Pointer | Understudy/Swing |
+| The Gypsy | Leta Bonynge | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music | Bernardo Ségall |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Katselas |
 | director | Milton Katselas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Peter Wexler |
+| Lighting Design | John Gleason |
+| Scenic Design | Peter Wexler |
 | costume designer | Peter Wexler |
 | lighting designer | John Gleason |
 
@@ -285,11 +667,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Tim Ward |
+| Stage Manager | Barnett Epstein |
 
 ## Orchestra
 
@@ -299,6 +685,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Tennessee Williams |
 | playwright | Tennessee Williams |
 
 ## Box Office
@@ -324,15 +711,13 @@ Marguerite tells Casanova that she has outlived the tenderness of her heart, and
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

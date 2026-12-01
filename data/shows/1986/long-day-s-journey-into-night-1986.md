@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-04-22"
   opening: "1986-04-28"
   closing: "1986-06-29"
 counts:
-  previews: null
+  previews: 6
   performances: 54
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Mary Cavan Tyrone"
+      performer: "Patricia Fraser"
+      person_id: "86984"
+      covers: null
+      start: null
+      end: null
+    - character: "Edmund Tyrone; James Tyrone, Jr."
+      performer: "Michael Hammond"
+      person_id: "78746"
+      covers: null
+      start: null
+      end: null
+    - character: "Cathleen"
+      performer: "Laura MacDermott"
+      person_id: "64963"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jonathan Miller"
+      person_id: "59170"
+    - department: "direction"
+      role: "Director"
       name: "Jonathan Miller"
       person_id: "59170"
     - department: "design"
@@ -122,6 +144,26 @@ people:
       role: "costume designer"
       name: "Willa Kim"
       person_id: "110069"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Design"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "associate producer"
       name: "Mona Berwald Schlachter"
@@ -129,11 +171,38 @@ people:
     - role: "producer"
       name: "Roger Peters"
       person_id: "95443"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Roger Peters"
+      person_id: "95443"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "PACE Theatrical Group, Inc."
+      person_id: "pbp-pacetheatricalgroupinc"
+    - role: "Associate Producer"
+      name: "Mona Berwald Schlachter"
+      person_id: "81583"
   crew:
     - role: "stage manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
     - role: "assistant stage manager"
+      name: "Laura MacDermott"
+      person_id: "64963"
+    - role: "Stage Manager"
+      name: "Martin Herzer"
+      person_id: "75273"
+    - role: "Stage Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
+    - role: "Assistant Stage Manager"
       name: "Laura MacDermott"
       person_id: "64963"
   orchestra: []
@@ -276,11 +345,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -320,7 +386,8 @@ A Moon for the Misbegotten is a sequel to the play.
 | Field | Value |
 | --- | --- |
 | Opened | 1986-04-28 |
-| Previewed from | — |
+| Previewed from | 1986-04-22 |
+| Previews | 6 |
 | Closed | 1986-06-29 |
 | Performances | 54 |
 | Intermissions | 0 |
@@ -349,7 +416,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cathleen | Laura MacDermott | Understudy/Swing |
+| Edmund Tyrone; James Tyrone, Jr. | Michael Hammond | Understudy/Swing |
+| Mary Cavan Tyrone | Patricia Fraser | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -359,12 +434,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jonathan Miller |
 | director | Jonathan Miller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Willa Kim |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Tony Straiges |
+| Sound Design | Thomas Morse |
+| Wig Design | Paul Huntley |
 | assistant to costume designer | Richard Schurkamp |
 | costume designer | Willa Kim |
 | lighting designer | Richard Nelson |
@@ -377,6 +458,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Mona Berwald Schlachter |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | Leslie Butler |
+| General Manager | Robert Kamlot |
+| General Press Representative | Bill Evans &amp; Associates |
+| Producer | Emanuel Azenberg, PACE Theatrical Group, Inc., Roger Berlind, Roger Peters, The Shubert Organization |
 | assistant company manager | Sammy Ledbetter |
 | associate producer | Mona Berwald Schlachter |
 | casting | Meg Simon |
@@ -389,6 +476,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Laura MacDermott |
+| Stage Manager | Barbara Mae Phillips, Martin Herzer |
 | assistant stage manager | Laura MacDermott |
 | stage manager | Barbara Mae Phillips |
 
@@ -400,6 +489,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope and Associates |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | technical supervisor | Inc. Theatrical Services |
@@ -452,13 +544,9 @@ Mary speaks of her frustration with their summer home, its impermanence and shab
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

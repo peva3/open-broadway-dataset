@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-12-29"
-  closing: null
+  closing: "1932-03-01"
 counts:
   previews: null
   performances: 95
@@ -22,7 +22,7 @@ venues:
     - name: "Avon Theatre"
       city: "New York"
       start: "1931-12-29"
-      end: null
+      end: "1932-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -72,6 +72,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Clara"
+      performer: "Alice Belmore Cliffe"
+      person_id: "3152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judith Bliss"
+      performer: "Constance Collier"
+      person_id: "19539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon Bliss"
+      performer: "Anthony Kemble Cooper"
+      person_id: "6194"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,117 +101,34 @@ people:
       role: "director (staging)"
       name: "Constance Collier"
       person_id: "19539"
+    - department: "direction"
+      role: "Staging"
+      name: "Constance Collier"
+      person_id: "19539"
   producers:
     - role: "producer"
+      name: "Patterson McNutt"
+      person_id: "87330"
+    - role: "Producer"
       name: "Patterson McNutt"
       person_id: "87330"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1985-12-01"
-  last_week: "1986-03-30"
-  weeks: 18
-  total_gross: 1622144
-  total_attendance: 74796
-  total_performances: 124
-  average_ticket: 21.69
-  average_capacity_pct: 49.6
-  best_week: "1985-12-29"
-  best_week_gross: 147263
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1985-12-01"
-      gross: 33885
-      attendance: 1606
-      capacity_pct: 36.17
-      performances: 0
-    - week: "1985-12-08"
-      gross: 59209
-      attendance: 3940
-      capacity_pct: 44.37
-      performances: 0
-    - week: "1985-12-15"
-      gross: 63829
-      attendance: 3182
-      capacity_pct: 35.83
-      performances: 4
-    - week: "1985-12-22"
-      gross: 77684
-      attendance: 4084
-      capacity_pct: 45.99
-      performances: 8
-    - week: "1985-12-29"
-      gross: 147263
-      attendance: 5987
-      capacity_pct: 67.42
-      performances: 8
-    - week: "1986-01-05"
-      gross: 146089
-      attendance: 5660
-      capacity_pct: 63.74
-      performances: 8
-    - week: "1986-01-12"
-      gross: 111646
-      attendance: 4363
-      capacity_pct: 49.13
-      performances: 8
-    - week: "1986-01-19"
-      gross: 110913
-      attendance: 4269
-      capacity_pct: 48.07
-      performances: 8
-    - week: "1986-01-26"
-      gross: 110891
-      attendance: 4232
-      capacity_pct: 47.66
-      performances: 8
-    - week: "1986-02-02"
-      gross: 82572
-      attendance: 3111
-      capacity_pct: 35.03
-      performances: 8
-    - week: "1986-02-09"
-      gross: 81055
-      attendance: 3309
-      capacity_pct: 37.26
-      performances: 8
-    - week: "1986-02-16"
-      gross: 91720
-      attendance: 7328
-      capacity_pct: 90.16
-      performances: 8
-    - week: "1986-02-23"
-      gross: 80061
-      attendance: 3616
-      capacity_pct: 44.49
-      performances: 8
-    - week: "1986-03-02"
-      gross: 74593
-      attendance: 3574
-      capacity_pct: 43.97
-      performances: 8
-    - week: "1986-03-09"
-      gross: 78659
-      attendance: 4297
-      capacity_pct: 52.87
-      performances: 8
-    - week: "1986-03-16"
-      gross: 80349
-      attendance: 3998
-      capacity_pct: 49.19
-      performances: 8
-    - week: "1986-03-23"
-      gross: 84990
-      attendance: 3704
-      capacity_pct: 45.57
-      performances: 8
-    - week: "1986-03-30"
-      gross: 106736
-      attendance: 4536
-      capacity_pct: 55.81
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Hay Fever (play)"
   url: "https://en.wikipedia.org/wiki/Hay_Fever_%28play%29"
@@ -207,12 +145,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -229,9 +168,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Hay Fever
@@ -249,12 +185,13 @@ The play's original production opened in London in 1925 and ran for 337 performa
 | --- | --- |
 | Opened | 1931-12-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-03-01 |
 | Performances | 95 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Avon Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -264,11 +201,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Clara | Alice Belmore Cliffe |
 | David Bliss | Eric Cowley |
 | Jackie Coryton | Valerie Cossart |
+| Judith Bliss | Constance Collier |
 | Myra Arundel | Julia Hoyt |
 | Richard Greatham | Edward Cooper |
 | Sandy Tyrell | Terence Neill |
+| Simon Bliss | Anthony Kemble Cooper |
 | Sorel Bliss | Betty Linley |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -276,6 +216,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -285,6 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Constance Collier |
 | director (staging) | Constance Collier |
 
 ## Design
@@ -295,6 +240,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Patterson McNutt |
 | producer | Patterson McNutt |
 
 ## Stage Crew
@@ -309,24 +255,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 18 |
-| First report | 1985-12-01 |
-| Last report | 1986-03-30 |
-| Total gross | $1,622,144 |
-| Paid attendance | 74,796 |
-| Reported performances | 124 |
-| Average ticket | $21.69 |
-| Average capacity | 49.6% |
-| Best week | 1985-12-29 · $147,263 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -342,19 +276,18 @@ The action is set in the Hall of David Bliss's house at Cookham, Berkshire, by t
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hay Fever (play)](https://en.wikipedia.org/wiki/Hay_Fever_%28play%29) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

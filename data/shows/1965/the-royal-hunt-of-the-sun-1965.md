@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-10-11"
   opening: "1965-10-26"
   closing: "1966-06-11"
 counts:
-  previews: null
+  previews: 16
   performances: 261
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1965-10-26"
       end: "1966-06-11"
@@ -261,7 +261,134 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Chieftain"
+      performer: "Robert Aberdeen"
+      person_id: "pbp-robertaberdeen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jere Admire"
+      person_id: "54689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ralph Lee"
+      person_id: "91105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "BJ DeSimone"
+      person_id: "7999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peruvian Indian"
+      performer: "BJ DeSimone"
+      person_id: "7999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peruvian Indian"
+      performer: "Hechter Ubarry"
+      person_id: "44897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Burr"
+      person_id: "93825"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Felipillo"
+      performer: "Robert Aberdeen"
+      person_id: "pbp-robertaberdeen"
+      covers: null
+      start: null
+      end: null
+    - character: "Manco"
+      performer: "Barry Burns"
+      person_id: "8514"
+      covers: null
+      start: null
+      end: null
+    - character: "Miguel Estete"
+      performer: "Tony Capodilupo"
+      person_id: "105852"
+      covers: null
+      start: null
+      end: null
+    - character: "Martin Ruiz as a boy"
+      performer: "Paul Charles"
+      person_id: "87510"
+      covers: null
+      start: null
+      end: null
+    - character: "Pedro Chavez"
+      performer: "Kurt Christien"
+      person_id: "64209"
+      covers: null
+      start: null
+      end: null
+    - character: "Domingo; Fray Marcos de Nizza; Fray Vincente de Valverde"
+      performer: "John Church"
+      person_id: "57122"
+      covers: null
+      start: null
+      end: null
+    - character: "Atahuallpa"
+      performer: "Clayton Corbin"
+      person_id: "18928"
+      covers: null
+      start: null
+      end: null
+    - character: "Martin Ruiz"
+      performer: "Thayer David"
+      person_id: "103655"
+      covers: null
+      start: null
+      end: null
+    - character: "Diego de Trujillo"
+      performer: "BJ DeSimone"
+      person_id: "7999"
+      covers: null
+      start: null
+      end: null
+    - character: "Chieftain"
+      performer: "Roy Lozano"
+      person_id: "96573"
+      covers: null
+      start: null
+      end: null
+    - character: "Headman"
+      performer: "Marc Maskin"
+      person_id: "72031"
+      covers: null
+      start: null
+      end: null
+    - character: "Pedro de Candia; Rodas; Salinas; Vasca"
+      performer: "George Sampson"
+      person_id: "39363"
+      covers: null
+      start: null
+      end: null
+    - character: "Challcuchima; Villac Umu"
+      performer: "Don Silber"
+      person_id: "24106"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -277,12 +404,32 @@ people:
       role: "associate conductor"
       name: "Norman Grossman"
       person_id: "85414"
+    - department: "music"
+      role: "Musical Director"
+      name: "Herbert Harris"
+      person_id: "46623"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Norman Grossman"
+      person_id: "85414"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Marc Wilkinson"
+      person_id: "72069"
     - department: "direction"
       role: "director"
       name: "John Dexter"
       person_id: "57270"
     - department: "direction"
       role: "choreographer"
+      name: "Claude Chagrin"
+      person_id: "81357"
+    - department: "direction"
+      role: "Director"
+      name: "John Dexter"
+      person_id: "57270"
+    - department: "direction"
+      role: "Choreographer"
       name: "Claude Chagrin"
       person_id: "81357"
     - department: "design"
@@ -293,6 +440,22 @@ people:
       role: "scenic designer"
       name: "Michael Annals"
       person_id: "78419"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Make-up for Christopher Plummer"
+      name: "John Haag Jiras"
+      person_id: "pbp-johnhaagjiras"
   producers:
     - role: "producer (by arrangement with)"
       name: "David Susskind"
@@ -306,6 +469,21 @@ people:
     - role: "producer (in association with)"
       name: "Hope Abelson"
       person_id: "47223"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - role: "Producer"
+      name: "Gerald Oestreicher"
+      person_id: "39923"
+    - role: "Associate Producer"
+      name: "Don Herbert"
+      person_id: "23989"
+    - role: "Producer's Representative Theatre Guild-Oestreicher"
+      name: "Walter Fried"
+      person_id: "109066"
   crew:
     - role: "stage manager"
       name: "Maxine S Taylor"
@@ -314,6 +492,15 @@ people:
       name: "Randall Brooks"
       person_id: "91286"
     - role: "assistant stage manager"
+      name: "Robert Bishop"
+      person_id: "93773"
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
+      name: "Maxine S Taylor"
+      person_id: "77508"
+    - role: "Assistant Stage Manager"
       name: "Robert Bishop"
       person_id: "93773"
   orchestra: []
@@ -347,11 +534,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -374,7 +558,7 @@ sources:
 
 # The Royal Hunt of the Sun
 
-*Original play · opened 26 October 1965 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 26 October 1965 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -385,12 +569,13 @@ The Royal Hunt of the Sun is a 1964 play by Peter Shaffer that dramatizes the re
 | Field | Value |
 | --- | --- |
 | Opened | 1965-10-26 |
-| Previewed from | — |
+| Previewed from | 1965-10-11 |
+| Previews | 16 |
 | Closed | 1966-06-11 |
 | Performances | 261 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -404,6 +589,7 @@ No pre-Broadway engagement recorded.
 | Atahuallpa | David Carradine |
 | Challcuchima | Clayton Corbin |
 | Chieftain | Robert Berdeen |
+| Chieftain | Robert Aberdeen |
 | Diego de Trujillo | Michael Lamont |
 | Diego de Trujillo | BJ DeSimone |
 | Domingo | George Sampson |
@@ -424,14 +610,20 @@ No pre-Broadway engagement recorded.
 | Pedro de Candia | Cal Bellini |
 | Peruvian Indian | Don Silber |
 | Peruvian Indian | Edilio Ferraro |
+| Peruvian Indian | Hechter Ubarry |
 | Peruvian Indian | Héctor Mercado |
 | Peruvian Indian | Ken Novarro |
 | Peruvian Indian | Kurt Christien |
+| Peruvian Indian | BJ DeSimone |
 | Peruvian Indian | Barry Burns |
 | Peruvian Indian | Paul Charles |
 | Peruvian Indian | Roy Lozano |
 | Rodas | Jake Dengel |
 | Salinas | Nelson Phillips |
+| Unnamed role | Jere Admire |
+| Unnamed role | BJ DeSimone |
+| Unnamed role | Ralph Lee |
+| Unnamed role | Robert Burr |
 | Vasca | Tony Capodilupo |
 | Villac Umu | Mylo Quam |
 
@@ -439,12 +631,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Atahuallpa | Clayton Corbin | Understudy/Swing |
+| Challcuchima; Villac Umu | Don Silber | Understudy/Swing |
+| Chieftain | Roy Lozano | Understudy/Swing |
+| Diego de Trujillo | BJ DeSimone | Understudy/Swing |
+| Domingo; Fray Marcos de Nizza; Fray Vincente de Valverde | John Church | Understudy/Swing |
+| Felipillo | Robert Aberdeen | Understudy/Swing |
+| Headman | Marc Maskin | Understudy/Swing |
+| Manco | Barry Burns | Understudy/Swing |
+| Martin Ruiz | Thayer David | Understudy/Swing |
+| Martin Ruiz as a boy | Paul Charles | Understudy/Swing |
+| Miguel Estete | Tony Capodilupo | Understudy/Swing |
+| Pedro Chavez | Kurt Christien | Understudy/Swing |
+| Pedro de Candia; Rodas; Salinas; Vasca | George Sampson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Norman Grossman |
+| Incidental Music | Marc Wilkinson |
+| Musical Director | Herbert Harris |
 | associate conductor | Norman Grossman |
 | composer (incidental music) | Marc Wilkinson |
 | composer/lyricist | Marc Wilkinson |
@@ -453,6 +666,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Claude Chagrin |
+| Director | John Dexter |
 | choreographer | Claude Chagrin |
 | director | John Dexter |
 
@@ -460,6 +675,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Michael Annals |
+| Lighting Design | Martin Aronstein |
+| Make-up for Christopher Plummer | John Haag Jiras |
+| Scenic Design | Michael Annals |
 | lighting designer | Martin Aronstein |
 | scenic designer | Michael Annals |
 
@@ -467,6 +686,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Brownstone Associates |
+| Associate Producer | Don Herbert |
+| Casting | Alan Shayne Associates |
+| General Manager | Paul Libin |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Lawrence Belling, Violet Welles |
+| Producer | Gerald Oestreicher, The Theatre Guild, Theodore Mann |
+| Producer's Representative Theatre Guild-Oestreicher | Walter Fried |
 | advertising | Brownstone Associates |
 | associate producer | Don Herbert |
 | casting | Alan Shayne Associates |
@@ -481,6 +708,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert Bishop |
+| Production Stage Manager | Randall Brooks |
+| Stage Manager | Maxine S Taylor |
 | assistant stage manager | Robert Bishop |
 | production stage manager | Randall Brooks |
 | stage manager | Maxine S Taylor |
@@ -493,6 +723,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costumes executed | Ray Diffen Stage Clothes |
+| Indian Headdresses | Cynthia Scott |
+| Masks for Lament scene | John Gunther |
+| Musician | Charles Birch, Herbert Harris, Norman Grossman, Steve Silverman |
+| New York Production Supervised | Ben Edwards, George Jenkins |
+| Produced by arrangement with | Daniel Melnick, David Susskind |
+| Produced in association with | Hope Abelson |
+| Sound Effects | Marc Wilkinson |
+| Spanish armor and helmets | William Wallace Bellin |
+| Writer | Peter Shaffer |
 | bookwriter | Peter Shaffer |
 | musician | Steve Silverman |
 | theatre owner / operator | Inc. Anta |
@@ -516,15 +756,13 @@ The Spanish invade Peru, hungry for gold. After many weeks, they climb a mountai
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

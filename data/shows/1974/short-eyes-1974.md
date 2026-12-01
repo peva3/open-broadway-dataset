@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-05-09"
   opening: "1974-05-23"
   closing: "1974-08-04"
 counts:
-  previews: null
+  previews: 16
   performances: 80
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1974-05-23"
       end: "1974-08-04"
@@ -142,12 +142,65 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Juan Otero"
+      performer: "Bimbo"
+      person_id: "pbp-bimbo"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "John \"Ice\" Walker; Omar Blinker"
+      performer: "Hollis Barnes"
+      person_id: "47131"
+      covers: null
+      start: null
+      end: null
+    - character: "Capt. Allard; Charlie \"Longshoe\" Murphy; Mr. Frederick Nett"
+      performer: "Chuck Bergansky"
+      person_id: "18203"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Brown; Omar Blinker; William \"El Raheem\" Johnson"
+      performer: "Alan Chilly"
+      person_id: "1783"
+      covers: null
+      start: null
+      end: null
+    - character: "Juan Otero"
+      performer: "Eduardo Figueroa"
+      person_id: "27621"
+      covers: null
+      start: null
+      end: null
+    - character: "Capt. Allard; Clark Davis; Sgt. Morrison"
+      performer: "David Hausman"
+      person_id: "21827"
+      covers: null
+      start: null
+      end: null
+    - character: "Julio \"Cupcakes\" Mercado; Paco Pasqual"
+      performer: "Chu Chu Malave"
+      person_id: "18199"
+      covers: null
+      start: null
+      end: null
+    - character: "Julio \"Cupcakes\" Mercado; Mr. Brown; William \"El Raheem\" Johnson"
+      performer: "Rick Reid"
+      person_id: "93352"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Marvin Felix Camillo"
+      person_id: "75464"
+    - department: "direction"
+      role: "Director"
       name: "Marvin Felix Camillo"
       person_id: "75464"
     - department: "design"
@@ -166,11 +219,33 @@ people:
       role: "lighting designer"
       name: "Spencer Mosse"
       person_id: "100687"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Martino"
+      person_id: "87817"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Spencer Mosse"
+      person_id: "100687"
+    - department: "design"
+      role: "Hair Design"
+      name: "Dorman Allison"
+      person_id: "24782"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "associate producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
+    - role: "Associate Producer"
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
@@ -183,6 +258,18 @@ people:
     - role: "production manager"
       name: "Ron Abbott"
       person_id: "95595"
+    - role: "Production Manager"
+      name: "Ron Abbott"
+      person_id: "95595"
+    - role: "Production Stage Manager"
+      name: "Robert Kellogg"
+      person_id: "94342"
+    - role: "Assistant Stage Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Assistant Stage Manager"
+      name: "Alan Chilly"
+      person_id: "1783"
   orchestra: []
   replacements: []
 box_office:
@@ -229,11 +316,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -258,7 +342,7 @@ sources:
 
 # Short Eyes
 
-*Original play · opened 23 May 1974 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 23 May 1974 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -269,12 +353,13 @@ Short Eyes is a 1974 drama written by playwright Miguel Piñero. The play premie
 | Field | Value |
 | --- | --- |
 | Opened | 1974-05-23 |
-| Previewed from | — |
+| Previewed from | 1974-05-09 |
+| Previews | 16 |
 | Closed | 1974-08-04 |
 | Performances | 80 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -293,6 +378,7 @@ No pre-Broadway engagement recorded.
 | Gypsy | Rick Reid |
 | John "Ice" Walker | Ben Jefferson |
 | Juan Otero | Eduardo Figueroa |
+| Juan Otero | Bimbo |
 | Julio "Cupcakes" Mercado | Tito Goya |
 | Mr. Brown | Alan Chilly |
 | Mr. Brown | Hollis Barnes |
@@ -306,7 +392,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Capt. Allard; Charlie "Longshoe" Murphy; Mr. Frederick Nett | Chuck Bergansky | Understudy/Swing |
+| Capt. Allard; Clark Davis; Sgt. Morrison | David Hausman | Understudy/Swing |
+| John "Ice" Walker; Omar Blinker | Hollis Barnes | Understudy/Swing |
+| Juan Otero | Eduardo Figueroa | Understudy/Swing |
+| Julio "Cupcakes" Mercado; Mr. Brown; William "El Raheem" Johnson | Rick Reid | Understudy/Swing |
+| Julio "Cupcakes" Mercado; Paco Pasqual | Chu Chu Malave | Understudy/Swing |
+| Mr. Brown; Omar Blinker; William "El Raheem" Johnson | Alan Chilly | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -316,12 +414,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Marvin Felix Camillo |
 | director | Marvin Felix Camillo |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Martino |
+| Hair Design | Dorman Allison |
+| Lighting Design | Spencer Mosse |
+| Scenic Design | David Mitchell |
 | costume designer | Paul Martino |
 | hair designer | Dorman Allison |
 | lighting designer | Spencer Mosse |
@@ -331,6 +434,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Associate Producer | Bernard Gersten |
+| Company Manager | Patricia Carney |
+| General Manager | Robert Kamlot |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Faith Geer |
+| Producer | New York Shakespeare Festival |
 | advertising | Don Josephson |
 | associate producer | Bernard Gersten |
 | company manager | Patricia Carney |
@@ -343,6 +453,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alan Chilly, Jeff Hamlin |
+| Production Manager | Ron Abbott |
+| Production Stage Manager | Robert Kellogg |
 | assistant stage manager | Jeff Hamlin |
 | production manager | Ron Abbott |
 | production stage manager | Robert Kellogg |
@@ -355,6 +468,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Consultant | Herbert Harris |
+| Writer | Miguel Pinero |
 | assistant to mr. camillo | Ife Shippe |
 | assistant to mr. mitchell | Bil Mikulewizc |
 | assistant to mr. mosse | Arden Fingerhut |
@@ -386,14 +501,12 @@ The play also revolves around other features of prison life, such as the day-to-
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

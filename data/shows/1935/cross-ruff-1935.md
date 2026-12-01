@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-02-19"
-  closing: null
+  closing: "1935-02-23"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1935-02-19"
-      end: null
+      end: "1935-02-23"
       note: null
   pre_broadway:
     flagged: false
@@ -80,12 +80,23 @@ people:
       role: "director (staging)"
       name: "Karl Nielson"
       person_id: "61922"
+    - department: "direction"
+      role: "Staging"
+      name: "Karl Nielsen"
+      person_id: "61921"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
   producers:
     - role: "producer"
+      name: "Delos Chappell"
+      person_id: "22894"
+    - role: "Producer"
       name: "Delos Chappell"
       person_id: "22894"
   crew: []
@@ -124,7 +135,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -154,12 +164,13 @@ sources:
 | --- | --- |
 | Opened | 1935-02-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-02-23 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -182,6 +193,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -190,18 +205,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Karl Nielsen |
 | director (staging) | Karl Nielson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Delos Chappell |
 | producer | Delos Chappell |
 
 ## Stage Crew
@@ -216,6 +234,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Noel Taylor |
 | playwright | Noel Taylor |
 
 ## Box Office
@@ -236,7 +255,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

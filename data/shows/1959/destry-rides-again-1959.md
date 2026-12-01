@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1959-04-23"
       end: "1960-06-18"
@@ -373,7 +373,147 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Art Lund"
+      person_id: "6788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy; Stage Driver"
+      performer: "Chad Block"
+      person_id: "15763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claggett; Prologue; Townsperson"
+      performer: "Don Crabtree"
+      person_id: "23931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prologue; Townsperson"
+      performer: "Lanier Davis"
+      person_id: "64599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of Frenchy's Girls"
+      performer: "Maureen Hopkins"
+      person_id: "77068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of Frenchy's Girls"
+      performer: "Jillana"
+      person_id: "pbp-jillana"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prologue; Townsperson"
+      performer: "David London"
+      person_id: "22002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailey; Bartender; Townsperson"
+      performer: "Ray Mason"
+      person_id: "91576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Claggett; Townsperson"
+      performer: "May Muth"
+      person_id: "77741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff Keogh; Townsperson"
+      performer: "Oran Osburn"
+      person_id: "86105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ming Li; Rose Lovejoy Girl"
+      performer: "Reiko Sato"
+      person_id: "92081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dimples; Rose Lovejoy Girl"
+      performer: "Sharon Shore"
+      person_id: "99549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bugs Watson"
+      performer: "Swen Swenson"
+      person_id: "102440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Tyndell; Prologue; Townsperson"
+      performer: "Nolan Van+Way"
+      person_id: "85138"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Frenchy"
+      performer: "Libi Staiger"
+      person_id: "67155"
+      covers: null
+      start: null
+      end: null
+    - character: "Wash"
+      performer: "Don Crabtree"
+      person_id: "23931"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayor Slade"
+      performer: "Ray Mason"
+      person_id: "91576"
+      covers: null
+      start: null
+      end: null
+    - character: "Chloe; Clara; Rose Lovejoy"
+      performer: "May Muth"
+      person_id: "77741"
+      covers: null
+      start: null
+      end: null
+    - character: "Gyp Watson"
+      performer: "George Reeder"
+      person_id: "39301"
+      covers: null
+      start: null
+      end: null
+    - character: "Bugs Watson; Rockwell"
+      performer: "Larry Roquemore"
+      person_id: "64787"
+      covers: null
+      start: null
+      end: null
+    - character: "Destry; Kent"
+      performer: "Nolan Van+Way"
+      person_id: "85138"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -397,8 +537,32 @@ people:
       role: "orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Passaretti"
+      person_id: "58307"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "direction"
       role: "choreographer"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "Choreographer"
       name: "Michael Kidd"
       person_id: "78848"
     - department: "design"
@@ -421,6 +585,18 @@ people:
       role: "production designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -431,6 +607,9 @@ people:
     - role: "producer (by arrangement with)"
       name: "Universal Pictures"
       person_id: "106438"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
   crew:
     - role: "stage manager"
       name: "Ben Janney"
@@ -444,8 +623,49 @@ people:
     - role: "assistant stage manager"
       name: "Neil Laurence"
       person_id: "84139"
+    - role: "Production Stage Manager"
+      name: "Neil C Hartley"
+      person_id: "84107"
+    - role: "General Stage Manager"
+      name: "Leonard Patrick"
+      person_id: "66432"
+    - role: "Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jeff Duncan"
+      person_id: "54166"
+      character: "Cowboy"
+    - role: "Replacement Performer"
+      name: "Peter Saul"
+      person_id: "89415"
+      character: "Cowboy"
+    - role: "Replacement Performer"
+      name: "Joe Blatt"
+      person_id: "pbp-joeblatt"
+      character: "Cowboy"
+    - role: "Replacement Performer"
+      name: "Jack Sevier"
+      person_id: "50645"
+      character: "Prologue; Townsperson"
+    - role: "Replacement Performer"
+      name: "Robert McClure"
+      person_id: "94517"
+      character: "Prologue; Townsperson"
+    - role: "Replacement Performer"
+      name: "John Conant"
+      person_id: "pbp-johnconant"
+      character: "Sheriff Keogh; Townsperson"
+    - role: "Replacement Performer"
+      name: "Anthony Saverino"
+      person_id: "6260"
+      character: "Townsperson"
+    - role: "Replacement Performer"
+      name: "Evelyn Joyce"
+      person_id: "pbp-evelynjoyce"
+      character: "Townsperson"
 box_office:
   source: null
   first_week: null
@@ -535,11 +755,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -564,7 +782,7 @@ sources:
 
 # Destry Rides Again
 
-*Original musical · opened 23 April 1959 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 23 April 1959 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -576,11 +794,12 @@ Destry Rides Again is a 1959 musical comedy with music and lyrics by Harold Rome
 | --- | --- |
 | Opened | 1959-04-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-06-18 |
 | Performances | 472 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -591,9 +810,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bailey; Bartender; Townsperson | Ray Mason |
+| Bugs Watson | Swen Swenson |
 | Bugs Watson (Kent's Gang) | Swen Swenson |
 | Chloe | Libi Staiger |
 | Claggett | Don Crabtree |
+| Claggett; Prologue; Townsperson | Don Crabtree |
 | Clara | Rosetta LeNoire |
 | Cowboy | Al Lanti |
 | Cowboy | Frank Pietri |
@@ -603,31 +825,41 @@ No pre-Broadway engagement recorded.
 | Cowboy | Larry Roquemore |
 | Cowboy | Mel Davidson |
 | Cowboy | Merritt Thompson |
+| Cowboy; Stage Driver | Chad Block |
 | Destry | Andy Griffith |
 | Dimples | Sharon Shore |
+| Dimples; Rose Lovejoy Girl | Sharon Shore |
 | Frenchy | Dolores Gray |
 | Frenchy's Girl | Betty Jenkins |
 | Frenchy's Girl | Maureen Hopkins |
 | Frenchy's Girl | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Frenchy's Girl | Shelley Chaplan |
 | Gyp Watson | Marc Breaux |
+| Jack Tyndell; Prologue; Townsperson | Nolan Van+Way |
 | Kent | Scott Brady |
 | Mayor Slade | Don McHenry |
 | Ming Li | Reiko Sato |
+| Ming Li; Rose Lovejoy Girl | Reiko Sato |
+| Mrs. Claggett; Townsperson | May Muth |
 | One of Frenchy's Girls | Bettye Jenkins |
 | One of Frenchy's Girls | Adriane Rogers |
 | One of Frenchy's Girls | Carol Warner |
 | One of Frenchy's Girls | Andrina Miller |
 | One of Frenchy's Girls | Lillian D'Honau |
+| One of Frenchy's Girls | Maureen Hopkins |
 | One of Frenchy's Girls | Shelly Chaplan |
 | One of Frenchy's Girls | Shirley Nelson |
+| One of Frenchy's Girls | Jillana |
 | Prologue | Lanier Davis |
+| Prologue; Townsperson | David London |
+| Prologue; Townsperson | Lanier Davis |
 | Rockwell | George Reeder |
 | Rose Lovejoy | Elizabeth Watts |
 | Rose Lovejoy Girl | Carol Stevens |
 | Rose Lovejoy Girl | Joan Broderick |
 | Rose Lovejoy Girl | Lynne Broadbent |
 | Rose Lovejoy Girl | Shelah Hackett |
+| Sheriff Keogh; Townsperson | Oran Osburn |
 | Stage Driver | Chad Block |
 | Townsperson | Betty Kent |
 | Townsperson | David London |
@@ -639,18 +871,43 @@ No pre-Broadway engagement recorded.
 | Townsperson | Ray Mason |
 | Townsperson | Sheila Mathews |
 | Townsperson | Shelia Mathews |
+| Unnamed role | Art Lund |
 | Wash | Jack Prince |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bugs Watson; Rockwell | Larry Roquemore | Understudy/Swing |
+| Chloe; Clara; Rose Lovejoy | May Muth | Understudy/Swing |
+| Destry; Kent | Nolan Van+Way | Understudy/Swing |
+| Frenchy | Libi Staiger | Understudy/Swing |
+| Gyp Watson | George Reeder | Understudy/Swing |
+| Mayor Slade | Ray Mason | Understudy/Swing |
+| Wash | Don Crabtree | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cowboy | Jeff Duncan | Replacement Performer |
+| Cowboy | Peter Saul | Replacement Performer |
+| Cowboy | Joe Blatt | Replacement Performer |
+| Prologue; Townsperson | Jack Sevier | Replacement Performer |
+| Prologue; Townsperson | Robert McClure | Replacement Performer |
+| Sheriff Keogh; Townsperson | John Conant | Replacement Performer |
+| Townsperson | Anthony Saverino | Replacement Performer |
+| Townsperson | Evelyn Joyce | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | John Passaretti, Lehman Engel |
+| Vocal Arrangements | Lehman Engel |
 | composer | Karen Gustafson |
 | composer/lyricist | Harold Rome |
 | dance music arranger | Genevieve Pitot |
@@ -661,12 +918,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Michael Kidd |
+| Director | Michael Kidd |
 | choreographer | Michael Kidd |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Hair Design | Ernest Adler |
+| Lighting Design | Jean Rosenthal |
 | assistant costume designer | Frank Spencer |
 | costume designer | Alvin Colt |
 | hair designer | Ernest Adler |
@@ -677,6 +939,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Company Manager | Joe Roth |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | Bud Westman, David Powers |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | company manager | Joe Roth |
 | general manager | Jack Schlissel |
@@ -690,6 +958,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | Leonard Patrick |
+| Production Stage Manager | Neil C Hartley |
+| Stage Manager | Ben Janney |
 | assistant stage manager | Neil Laurence |
 | general stage manager | Leonard Patrick |
 | production stage manager | Neil Hartley |
@@ -703,6 +974,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Story by | Max Brand |
+| Book | Leonard Gershe |
+| Dance Arrangements | Genevieve Pitot |
+| Lyrics | Harold J Rome |
+| Music | Harold J Rome |
+| Music Contractor | Morris Stonzek |
+| Produced by Arrangement with | Universal Theatrical Group |
+| Produced in Association with | Max J. Brown |
+| Production Design | Oliver Smith |
 | assistant to mr. kidd | Deedee Wood |
 | assistant to mr. rome | Karen Gustafson |
 | bookwriter | Leonard Gershe |
@@ -743,13 +1023,12 @@ At Frenchy's house, Destry pays a visit to Frenchy, who tries to seduce him ("I 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

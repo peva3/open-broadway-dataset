@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-10-01"
-  closing: null
+  closing: "1939-02-01"
 counts:
   previews: null
   performances: 157
@@ -22,7 +22,7 @@ venues:
     - name: "Maxine Elliott's Theatre"
       city: "New York"
       start: "1938-10-01"
-      end: null
+      end: "1939-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -322,6 +322,10 @@ people:
       role: "director (staging)"
       name: "Anton Bundsmann"
       person_id: "6314"
+    - department: "direction"
+      role: "Staging"
+      name: "Anton Bundsmann"
+      person_id: "6314"
     - department: "design"
       role: "costume designer"
       name: "Mary Merrill"
@@ -330,6 +334,18 @@ people:
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mary Merrill"
+      person_id: "76110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -337,6 +353,9 @@ people:
     - role: "producer (in association with)"
       name: "George Brewer"
       person_id: "38423"
+    - role: "Producer"
+      name: "Federal Theatre Project of The WPA"
+      person_id: "pbp-federaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -373,7 +392,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -403,12 +421,13 @@ sources:
 | --- | --- |
 | Opened | 1938-10-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-02-01 |
 | Performances | 157 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Maxine Elliott's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -465,6 +484,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -475,12 +498,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Anton Bundsmann |
 | director (staging) | Anton Bundsmann |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mary Merrill |
+| Lighting Design | Feder |
+| Scenic Design | Samuel Leve |
 | costume designer | Mary Merrill |
 | scenic designer | Samuel Leve |
 
@@ -488,6 +515,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Federal Theatre Project of The WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | George Brewer |
 
@@ -503,6 +531,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Hans Bruno Meyer |
+| Produced Under the Direction of | Morris Ankrum |
+| Produced in Association with | George Brewer |
+| Writer | Theodore Pratt |
 | playwright | Theodore Pratt |
 
 ## Box Office
@@ -523,7 +555,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

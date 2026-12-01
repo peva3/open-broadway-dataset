@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-05-06"
   opening: "1980-05-14"
   closing: "1980-05-25"
 counts:
-  previews: null
+  previews: 6
   performances: 14
   intermissions: 1
 runtime_minutes: null
@@ -158,12 +158,40 @@ people:
       role: "lyricist"
       name: "Tom Savage"
       person_id: "105599"
+    - department: "music"
+      role: "Musical Director"
+      name: "Barry H Gordon"
+      person_id: "8538"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ada Janik"
+      person_id: "690"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Dick Lieb"
+      person_id: "23497"
     - department: "direction"
       role: "choreographer"
       name: "Rudy Tronto"
       person_id: "96830"
     - department: "direction"
       role: "assistant choreographer"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Director"
+      name: "Rudy Tronto"
+      person_id: "96830"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rudy Tronto"
+      person_id: "96830"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "Susan Stroman"
       person_id: "102201"
     - department: "design"
@@ -178,8 +206,26 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ernest Allen Smith"
+      person_id: "31441"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael J Cesario"
+      person_id: "78786"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
+      name: "Bert Stratford"
+      person_id: "9920"
+    - role: "Producer"
+      name: "Lesley Savage"
+      person_id: "66625"
+    - role: "Producer"
       name: "Bert Stratford"
       person_id: "9920"
   crew:
@@ -189,8 +235,22 @@ people:
     - role: "stage manager"
       name: "Douglas Walker"
       person_id: "25761"
+    - role: "Stage Manager"
+      name: "Douglas Walker"
+      person_id: "25761"
+    - role: "Production Stage Manager"
+      name: "Douglas F Goodman"
+      person_id: "25659"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Tom Urich"
+      person_id: "105656"
+      character: "Joe Preston"
+    - role: "Replacement Performer"
+      name: "Helon Blount"
+      person_id: "45867"
+      character: "Roberta"
 box_office:
   source: null
   first_week: null
@@ -223,7 +283,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -259,7 +318,8 @@ Musical chairs is a game of elimination involving players, chairs, and music. It
 | Field | Value |
 | --- | --- |
 | Opened | 1980-05-14 |
-| Previewed from | — |
+| Previewed from | 1980-05-06 |
+| Previews | 6 |
 | Closed | 1980-05-25 |
 | Performances | 14 |
 | Intermissions | 1 |
@@ -298,10 +358,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Joe Preston | Tom Urich | Replacement Performer |
+| Roberta | Helon Blount | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Ada Janik, Dick Lieb |
+| Musical Director | Barry H Gordon |
 | lyricist | Tom Savage |
 | musical director | Barry H Gordon |
 | orchestrations/arrangements | Dick Lieb |
@@ -310,6 +379,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Susan Stroman |
+| Assistant Director | Susan Stroman |
+| Choreographer | Rudy Tronto |
+| Director | Rudy Tronto |
 | assistant choreographer | Susan Stroman |
 | choreographer | Rudy Tronto |
 
@@ -317,6 +390,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Michael J Cesario |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Ernest Allen Smith |
 | costume designer | Michael J Cesario |
 | lighting designer | Peggy Clark |
 | scenic designer | Ernest Allen Smith |
@@ -325,6 +401,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Bill Hofstetter |
+| Casting | Mary Jo Slater |
+| Company Manager | Malcolm Allen |
+| General Manager | Leonard A Mulhern |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Ben Morse, C George Willard, Warren Knowlton |
+| Producer | Bert Stratford, Lesley Savage |
 | advertising | Inc. William Hofstetter |
 | casting | Mary Jo Slater |
 | company manager | Malcolm Allen |
@@ -336,6 +419,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Douglas F Goodman |
+| Stage Manager | Douglas Walker |
 | production stage manager | Douglas F Goodman |
 | stage manager | Douglas Walker |
 
@@ -347,6 +432,28 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On An Original Story Concept | Larry J Pontillo |
+| Blue Suit | Tom Breslin |
+| Book | Barry Berg, Ken Donnelly, Tom Savage |
+| Brad | Randall Easterbrook |
+| Brown Suit | Edward Earle |
+| Dance Captain | Susan Stroman |
+| Gary | Jess Richards |
+| Harold | Brandon Maggart |
+| Janet | Joy Franz |
+| Joe Preston | Ron Holgate |
+| Lillian | Patti Karr |
+| Lyrics | Tom Savage |
+| Matty | Eileen McCabe |
+| Millie | Enid Blaymore |
+| Miranda | Leslie Anne Wolfe |
+| Music | Tom Savage |
+| Music Arrangements | Ada Janik, Dick Lieb |
+| Photographer | Peter Cunningham |
+| Roberta | Grace Keagy |
+| Sally's Boyfriend | Scott Ellis |
+| Tuxedo | Rick Emery |
+| Valerie Brooks | Lee Meredith |
 | production photographer | Peter Cunningham |
 | source material (based on story) | Larry J Pontillo |
 | theatre operator | Inc. Loubern Broadway |
@@ -369,7 +476,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

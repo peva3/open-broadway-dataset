@@ -177,6 +177,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Brother McIntosh"
+      performer: "Royal Beal"
+      person_id: "pbp-royalbeal"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Longhorne"
+      performer: "Ted Newton"
+      person_id: "103257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patience Kent"
+      performer: "Jane Seymour"
+      person_id: "pbp-janeseymour"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,12 +206,27 @@ people:
       role: "director"
       name: "Worthington Miner"
       person_id: "112130"
+    - department: "direction"
+      role: "Director"
+      name: "Worthington Miner"
+      person_id: "112130"
     - department: "design"
       role: "costume designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
+      name: "Jack Kirkland"
+      person_id: "50385"
+    - role: "Producer"
       name: "Jack Kirkland"
       person_id: "50385"
   crew: []
@@ -258,6 +294,7 @@ sources:
 | --- | --- |
 | Opened | 1940-10-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-11-23 |
 | Performances | 30 |
 | Intermissions | 0 |
@@ -276,8 +313,10 @@ No pre-Broadway engagement recorded.
 | Brother Birdseye | Ralph Wordley |
 | Brother Galusha | Tom Elwell |
 | Brother Lemuel | Richard Clark |
+| Brother Longhorne | Ted Newton |
 | Brother Longhorne | Theodore Newton |
 | Brother McIntosh | Beal |
+| Brother McIntosh | Royal Beal |
 | Brother Plunkett | Hale Norcross |
 | Brother Stafford | Charles Furcolowe |
 | Brother Tom | Lloyd Bridges |
@@ -285,6 +324,7 @@ No pre-Broadway engagement recorded.
 | Charles Owen | Paul Ballantyne |
 | John Adam Kent | Morris Carnovsky |
 | Mike Lenihan | Ross Hertz |
+| Patience Kent | Jane Seymour |
 | Reverend Abner Owen | Philip Coolidge |
 | Sister Abigail Adams | Drina Hill |
 | Sister Amanda Perkins | Bettina Cerf |
@@ -301,6 +341,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -309,18 +353,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Worthington Miner |
 | director | Worthington Miner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | costume designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jack Kirkland |
 | producer | Jack Kirkland |
 
 ## Stage Crew
@@ -333,7 +381,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Armina Marshall, Lawrence Langner |
 
 ## Box Office
 

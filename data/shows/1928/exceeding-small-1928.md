@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-10-22"
-  closing: null
+  closing: "1928-12-01"
 counts:
   previews: null
   performances: 72
@@ -22,7 +22,7 @@ venues:
     - name: "Comedy Theatre"
       city: "New York"
       start: "1928-10-22"
-      end: null
+      end: "1928-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -164,8 +164,15 @@ people:
       role: "director (staging)"
       name: "Rachel Crothers"
       person_id: "90835"
+    - department: "direction"
+      role: "Staging"
+      name: "Rachel Crothers"
+      person_id: "90835"
   producers:
     - role: "producer"
+      name: "The Actors Theatre"
+      person_id: "103663"
+    - role: "Producer"
       name: "The Actors Theatre"
       person_id: "103663"
   crew: []
@@ -204,7 +211,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -234,12 +240,13 @@ sources:
 | --- | --- |
 | Opened | 1928-10-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-12-01 |
 | Performances | 72 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Comedy Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -274,6 +281,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -282,6 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Rachel Crothers |
 | director (staging) | Rachel Crothers |
 
 ## Design
@@ -292,6 +304,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Actors Theatre |
 | producer | The Actors Theatre |
 
 ## Stage Crew
@@ -306,6 +319,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Caroline Francke |
 | playwright | Caroline Francke |
 
 ## Box Office
@@ -326,7 +340,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

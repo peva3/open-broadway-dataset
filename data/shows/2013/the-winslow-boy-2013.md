@@ -9,12 +9,12 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2013-09-20"
   opening: "2013-10-17"
   closing: "2013-12-01"
 counts:
-  previews: null
-  performances: 0
+  previews: 32
+  performances: 53
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -100,7 +100,50 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Catherine Winslow"
+      performer: "Charlotte Parry"
+      person_id: "17363"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Grace Winslow; Violet; Miss Barnes"
+      performer: "Glynis Bell"
+      person_id: "41177"
+      covers: null
+      start: null
+      end: null
+    - character: "Desmond Curry; Sir Robert Morton; Fred"
+      performer: "J Anthony Crane"
+      person_id: "49249"
+      covers: null
+      start: null
+      end: null
+    - character: "Catherine Winslow"
+      performer: "Meredith Forlenza"
+      person_id: "78231"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Winslow"
+      performer: "Anthony Newfield"
+      person_id: "6221"
+      covers: null
+      start: null
+      end: null
+    - character: "John Watherstone; Dickie Winslow"
+      performer: "Stephen Pilkington"
+      person_id: "101369"
+      covers: null
+      start: null
+      end: null
+    - character: "Ronnie Winslow"
+      performer: "Ryan Quigley"
+      person_id: "pbp-ryanquigley"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -120,6 +163,54 @@ people:
       role: "producer (artistic director, roundabout theatre company)"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Lindsay Posner"
+      person_id: "67863"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Gabriel Vega Weissman"
+      person_id: "pbp-gabrielvegaweissman"
+    - department: "direction"
+      role: "Period Movement & Choreography"
+      name: "Frank Ventura"
+      person_id: "36042"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Audience Development"
+      name: "Tom O'Connor"
+      person_id: "pbp-tomoconnor"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Associate Managing Director"
+      name: "Greg Backstrom"
+      person_id: "41875"
     - department: "design"
       role: "lighting designer"
       name: "\"iii\" David Lander"
@@ -132,6 +223,46 @@ people:
       role: "set & costume designer"
       name: "Peter McKintosh"
       person_id: "89333"
+    - department: "design"
+      role: "Set and Costume Design"
+      name: "Peter McKintosh"
+      person_id: "89333"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Sound Design"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Brian J Bustos"
+      person_id: "12878"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Travis McHale"
+      person_id: "pbp-travismchale"
+    - department: "design"
+      role: "Original UK Sound Design"
+      name: "Fergus O'Hare"
+      person_id: "33675"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Stephanie Celustka"
+      person_id: "101123"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -139,7 +270,16 @@ people:
     - role: "producer (general manager, roundabout theatre company)"
       name: "Sydney Beers"
       person_id: "102516"
-  crew: []
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Nevin Hedley"
+      person_id: "84482"
+    - role: "Stage Manager"
+      name: "Janet Takami"
+      person_id: "52955"
   orchestra: []
   replacements: []
 box_office:
@@ -225,13 +365,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -266,9 +402,10 @@ The Winslow Boy is an English play from 1946 by Terence Rattigan based on an inc
 | Field | Value |
 | --- | --- |
 | Opened | 2013-10-17 |
-| Previewed from | — |
+| Previewed from | 2013-09-20 |
+| Previews | 32 |
 | Closed | 2013-12-01 |
-| Performances | unknown |
+| Performances | 53 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -283,6 +420,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Arthur Winslow | Roger Rees |
+| Catherine Winslow | Charlotte Parry |
 | Desmond Curry | Michael Cumpsty |
 | Dickie Winslow | Zachary Booth |
 | Fred | Stephen Pilkington |
@@ -297,7 +435,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur Winslow | Anthony Newfield | Understudy/Swing |
+| Catherine Winslow | Meredith Forlenza | Understudy/Swing |
+| Desmond Curry; Sir Robert Morton; Fred | J Anthony Crane | Understudy/Swing |
+| Grace Winslow; Violet; Miss Barnes | Glynis Bell | Understudy/Swing |
+| John Watherstone; Dickie Winslow | Stephen Pilkington | Understudy/Swing |
+| Ronnie Winslow | Ryan Quigley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -307,6 +456,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Gabriel Vega Weissman |
+| Director | Lindsay Posner |
+| Period Movement & Choreography | Frank Ventura |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Managing Director | Greg Backstrom |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Audience Development | Tom O'Connor |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | director | Lindsay Posner |
 | producer (artistic director, roundabout theatre company) | Todd Haimes |
 | producer (executive director, roundabout theatre company) | Julia C Levy |
@@ -316,6 +477,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Designer | Rachel Nemec |
+| Assistant Sound Designer | Stephanie Celustka |
+| Associate Costume Designer | Brian J Bustos |
+| Associate Lighting Designer | Travis McHale |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | David Lander |
+| Make-Up Design | Ashley Ryan |
+| Original UK Sound Design | Fergus O'Hare |
+| Set and Costume Design | Peter McKintosh |
+| Sound Design | Drew Levy |
 | lighting designer | "iii" David Lander |
 | set & costume designer | Peter McKintosh |
 | sound designer | Drew Levy |
@@ -324,12 +495,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| <i>The Winslow Boy</i> General Manager | Denise Cooper |
+| Advertising | SpotCo |
+| Associate General Manager | Maggie Cantrick |
+| Casting | Jim Carnahan, Stephen Kopel |
+| Company Manager | Carly DiFulvio Allen |
+| General Press Representative | Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Jessica Johnson, Layne McNish, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | producer | Roundabout Theatre Company |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Nevin Hedley |
+| Stage Manager | Janet Takami |
 
 ## Orchestra
 
@@ -339,6 +523,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Stephen Gabis |
+| Original Music | Michael Bruce |
+| Original Production | The Old Vic Theatre |
+| Playwright | Terence Rattigan |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | playwright | Terence Rattigan |
 
 ## Box Office
@@ -375,15 +565,10 @@ Although the family has won the case at law and lifted the cloud over Ronnie, it
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

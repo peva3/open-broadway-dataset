@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-03-19"
   opening: "1996-04-11"
   closing: "1998-02-22"
 counts:
-  previews: null
+  previews: 27
   performances: 780
   intermissions: 1
 runtime_minutes: null
@@ -402,7 +402,375 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Faith Prince"
+      person_id: "33387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marie Osmond"
+      person_id: "73635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kevin Gray"
+      person_id: "63640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Erick Avari"
+      person_id: "pbp-erickavari"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Stechschulte"
+      person_id: "105624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Graeme Malcolm"
+      person_id: "41758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alex Bowen"
+      person_id: "2458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matthew Ballinger"
+      person_id: "76658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "R. J. Remo"
+      person_id: "pbp-rjremo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jimmy Higa"
+      person_id: "pbp-jimmyhiga"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Simon of Legree"
+      performer: "Tito Abeleda"
+      person_id: "105165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dog; Ensemble"
+      performer: "John Bantay"
+      person_id: "56834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archer; Ensemble"
+      performer: "Camille M Brown"
+      person_id: "14088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Propman"
+      performer: "Benjamin Bryant"
+      person_id: "9380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel George; Ensemble"
+      performer: "Meng Chen Chang"
+      person_id: "78194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archer; Ensemble"
+      performer: "Vivien Eng"
+      person_id: "108224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Singer"
+      performer: "Kamryn Loy"
+      person_id: "pbp-kamrynloy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Singer"
+      performer: "Margaret Gates"
+      person_id: "pbp-margaretgates"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Guard"
+      performer: "C Sean Kim"
+      person_id: "13839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Guard"
+      performer: "Shawn Ku"
+      person_id: "99589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dog; Ensemble"
+      performer: "Doan MacKenzie"
+      person_id: "23683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Barbara McCulloh"
+      person_id: "8315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Propman"
+      performer: "Paolo Montalban"
+      person_id: "86718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Propman; The Interpreter"
+      performer: "Alan Muraoka"
+      person_id: "1892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Propman"
+      performer: "Paul Nakauchi"
+      person_id: "87867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Topsy"
+      performer: "Tina Ou"
+      person_id: "105141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Guard"
+      performer: "Andrew Pacho"
+      person_id: "4772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Uncle Thomas"
+      performer: "Mami Saito"
+      person_id: "71822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archer; Ensemble; Royal Ballet Soloist"
+      performer: "Lainie Sakakura"
+      person_id: "64516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Little Eva"
+      performer: "Tran T. Thuc Hanh"
+      person_id: "pbp-trantthuchanh"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Singer"
+      performer: "Carol To"
+      person_id: "14837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Singer"
+      performer: "Yolanda Tolentino"
+      person_id: "112296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eliza; Ensemble"
+      performer: "Yan Ying"
+      person_id: "112220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archer; Ensemble"
+      performer: "Kayoko Yoshioka"
+      person_id: "62922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dog; Ensemble"
+      performer: "Greg Zane"
+      person_id: "41924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fan Dancer; Royal Child"
+      performer: "Kelly Jordan Bit"
+      person_id: "63090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Yaowlak; Royal Child"
+      performer: "Lexine Bondoc"
+      person_id: "67088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Child"
+      performer: "Jenna Ushkowitz"
+      person_id: "pbp-jennaushkowitz"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "The King of Siam"
+      performer: "Raul Aranas"
+      person_id: "91444"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Louis Leonowens"
+      performer: "Jonathan Giordano"
+      person_id: "59137"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Devanand N Janki"
+      person_id: "23197"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Susan Kikuchi"
+      person_id: "102120"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Joan Tsao"
+      person_id: "56045"
+      covers: null
+      start: null
+      end: null
+    - character: "Partial Swing"
+      performer: "John Bantay"
+      person_id: "56834"
+      covers: null
+      start: null
+      end: null
+    - character: "Partial Swing; Lady Thiang"
+      performer: "Lydia Gaston"
+      person_id: "70295"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Leonowens"
+      performer: "Barbara McCulloh"
+      person_id: "8315"
+      covers: null
+      start: null
+      end: null
+    - character: "The King of Siam; The Kralahome"
+      performer: "Paul Nakauchi"
+      person_id: "87867"
+      covers: null
+      start: null
+      end: null
+    - character: "Lun Tha"
+      performer: "Benjamin Bryant"
+      person_id: "9380"
+      covers: null
+      start: null
+      end: null
+    - character: "Lun Tha"
+      performer: "Paolo Montalban"
+      person_id: "86718"
+      covers: null
+      start: null
+      end: null
+    - character: "The Kralahome"
+      performer: "Alan Muraoka"
+      person_id: "1892"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Edward Ramsey"
+      performer: "John Curless"
+      person_id: "57198"
+      covers: null
+      start: null
+      end: null
+    - character: "Tuptim"
+      performer: "Kamryn Loy"
+      person_id: "pbp-kamrynloy"
+      covers: null
+      start: null
+      end: null
+    - character: "Tuptim"
+      performer: "Carol To"
+      person_id: "14837"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Orton"
+      performer: "Guy Paul"
+      person_id: "42363"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Thiang"
+      performer: "Yolanda Tolentino"
+      person_id: "112296"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -430,6 +798,30 @@ people:
       role: "orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Rafter"
+      person_id: "79089"
+    - department: "music"
+      role: "Conductor"
+      name: "Michael Rafter"
+      person_id: "79089"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Cherie Rosen"
+      person_id: "17477"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Eric Stern"
+      person_id: "31258"
     - department: "direction"
       role: "director"
       name: "Christopher Renshaw"
@@ -450,6 +842,30 @@ people:
       role: "assistant to the choreographer"
       name: "Scott Rink"
       person_id: "99044"
+    - department: "direction"
+      role: "Director"
+      name: "Christopher Renshaw"
+      person_id: "18141"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Musical staging"
+      name: "Lar Lubovitch"
+      person_id: "64610"
+    - department: "direction"
+      role: "\"Royal Dance Before The King\" / \"Procession of the White Elephant\" Choreography"
+      name: "Lar Lubovitch"
+      person_id: "64610"
+    - department: "direction"
+      role: "Jerome Robbins' Choreography Supervisor"
+      name: "Susan Kikuchi"
+      person_id: "102120"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Jonathan Bernstein"
+      person_id: "59097"
     - department: "design"
       role: "scenic designer"
       name: "Brian Thomson"
@@ -486,6 +902,46 @@ people:
       role: "sound designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Brian Thomson"
+      person_id: "12963"
+    - department: "design"
+      role: "Costume Design"
+      name: "Roger Kirk"
+      person_id: "95406"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Nigel Levings"
+      person_id: "84818"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Sound Design"
+      name: "Lewis Mead"
+      person_id: "67042"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Patrick Fahey"
+      person_id: "87175"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Mike Baldassari"
+      person_id: "79566"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jason P Krueger"
+      person_id: "53169"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -499,6 +955,36 @@ people:
     - role: "producer"
       name: "Perseus Productions"
       person_id: "88954"
+    - role: "Executive Producer"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Perseus Productions"
+      person_id: "88954"
+    - role: "Producer"
+      name: "John Frost"
+      person_id: "pbp-johnfrost"
+    - role: "Producer"
+      name: "The Adelaide Festival Centre"
+      person_id: "pbp-theadelaidefestivalcentre"
+    - role: "Associate Producer"
+      name: "Abbey Butler"
+      person_id: "pbp-abbeybutler"
+    - role: "Associate Producer"
+      name: "Melvyn J. Estrin"
+      person_id: "pbp-melvynjestrin"
+    - role: "Associate Producer"
+      name: "Hal Luftig"
+      person_id: "42913"
   crew:
     - role: "production stage manager"
       name: "Frank Hartenstein"
@@ -509,6 +995,24 @@ people:
     - role: "assistant stage manager"
       name: "Kelly Martindale"
       person_id: "63094"
+    - role: "Production Stage Manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "Stage Manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "Assistant Stage Manager"
+      name: "Kelly A Martindale"
+      person_id: "63068"
+    - role: "Assistant Stage Manager"
+      name: "Donna A Drake"
+      person_id: "24428"
+    - role: "Production Stage Manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "Assistant Stage Manager"
+      name: "Tripp Phillips"
+      person_id: "106182"
   orchestra:
     - instrument: "bass"
       performer: "Bill Ellison"
@@ -566,7 +1070,275 @@ people:
       performer: "Victoria Drake"
       person_id: "107280"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Cherie Rosen"
+      person_id: "17477"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bill Ellison"
+      person_id: "11117"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Kim Laskowski"
+      person_id: "63802"
+      chair: null
+    - instrument: "Cello"
+      performer: "Stephanie Cummins"
+      person_id: "101128"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Carter"
+      person_id: "98701"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Anthony Bracket"
+      person_id: "pbp-anthonybracket"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Larry Guy"
+      person_id: "pbp-larryguy"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Jon Manasse"
+      person_id: "59046"
+      chair: null
+    - instrument: "Flute"
+      performer: "Helen Campo"
+      person_id: "45049"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Alexandra Cook"
+      person_id: "pbp-alexandracook"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kaitilin Mahoney"
+      person_id: "61698"
+      chair: null
+    - instrument: "Harp"
+      performer: "Victoria Drake"
+      person_id: "107280"
+      chair: null
+    - instrument: "Oboe"
+      performer: "Rich Dallessio"
+      person_id: "92436"
+      chair: null
+    - instrument: "Percussion"
+      performer: "James Baker"
+      person_id: "51192"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jeff Caswell"
+      person_id: "54152"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dick Clark"
+      person_id: "23449"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Alex Holten"
+      person_id: "pbp-alexholten"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Chuck Olsen"
+      person_id: "18225"
+      chair: null
+    - instrument: "Viola"
+      performer: "Crystal Garner"
+      person_id: "20077"
+      chair: null
+    - instrument: "Violin"
+      performer: "Roy Lewis"
+      person_id: "96570"
+      chair: null
+    - instrument: "Violin"
+      performer: "Shinwon Kim"
+      person_id: "pbp-shinwonkim"
+      chair: null
+    - instrument: "Violin"
+      performer: "Darryl Kubian"
+      person_id: "pbp-darrylkubian"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Mucuy Bolles"
+      person_id: "82865"
+      character: "Angel George; Ensemble"
+    - role: "Replacement Performer"
+      name: "Kay McClelland"
+      person_id: "62860"
+      character: "Anna Leonowens"
+    - role: "Replacement Performer"
+      name: "Kristine Bendul"
+      person_id: "64179"
+      character: "Archer; Ensemble"
+    - role: "Replacement Performer"
+      name: "Elizabeth Roxas"
+      person_id: "pbp-elizabethroxas"
+      character: "Archer; Ensemble"
+    - role: "Replacement Performer"
+      name: "Khamla Somphanh"
+      person_id: "pbp-khamlasomphanh"
+      character: "Archer; Ensemble"
+    - role: "Replacement Performer"
+      name: "Marie Muriel"
+      person_id: "pbp-mariemuriel"
+      character: "Archer; Ensemble"
+    - role: "Replacement Performer"
+      name: "Zhongmei Li"
+      person_id: "pbp-zhongmeili"
+      character: "Archer; Ensemble"
+    - role: "Replacement Performer"
+      name: "Graeme Malcolm"
+      person_id: "41758"
+      character: "Captain Orton"
+    - role: "Replacement Performer"
+      name: "Tho Vong"
+      person_id: "pbp-thovong"
+      character: "Dog; Ensemble"
+    - role: "Replacement Performer"
+      name: "Zhang Zhenjun"
+      person_id: "pbp-zhangzhenjun"
+      character: "Dog; Ensemble; Partial Swing"
+    - role: "Replacement Performer"
+      name: "Jeffrey Hankinson"
+      person_id: "54298"
+      character: "Ensemble; Guard"
+    - role: "Replacement Performer"
+      name: "Michael Lomeka"
+      person_id: "pbp-michaellomeka"
+      character: "Ensemble; Guard"
+    - role: "Replacement Performer"
+      name: "Rommel V. Pacson"
+      person_id: "pbp-rommelvpacson"
+      character: "Ensemble; Guard"
+    - role: "Replacement Performer"
+      name: "Misa Ann Iwama"
+      person_id: "pbp-misaanniwama"
+      character: "Ensemble; Lady Thiang"
+    - role: "Replacement Performer"
+      name: "Martín Solá"
+      person_id: "75439"
+      character: "Ensemble; Propman; Lun Tha"
+    - role: "Replacement Performer"
+      name: "Ronobir Lahiri"
+      person_id: "pbp-ronobirlahiri"
+      character: "Ensemble; Propman; The King of Siam; The Kralahome"
+    - role: "Replacement Performer"
+      name: "James Saito"
+      person_id: "52123"
+      character: "Ensemble; Propman; The Kralahome"
+    - role: "Replacement Performer"
+      name: "Cornilla Luna"
+      person_id: "pbp-cornillaluna"
+      character: "Ensemble; Singer; Tuptim"
+    - role: "Replacement Performer"
+      name: "Mary McGuinness"
+      person_id: "pbp-marymcguinness"
+      character: "Ensemble; Singer; Tuptim"
+    - role: "Replacement Performer"
+      name: "Andrew Pang"
+      person_id: "pbp-andrewpang"
+      character: "Ensemble; The Interpreter; The Kralahome"
+    - role: "Replacement Performer"
+      name: "Christine Yasunaga"
+      person_id: "17989"
+      character: "Ensemble; Topsy"
+    - role: "Replacement Performer"
+      name: "Jennifer Lao"
+      person_id: "pbp-jenniferlao"
+      character: "Ensemble; Topsy"
+    - role: "Replacement Performer"
+      name: "Miki Orihara"
+      person_id: "pbp-mikiorihara"
+      character: "Ensemble; Topsy"
+    - role: "Replacement Performer"
+      name: "Noreen Ostrea"
+      person_id: "pbp-noreenostrea"
+      character: "Ensemble; Uncle Thomas"
+    - role: "Replacement Performer"
+      name: "Cassie Minick"
+      person_id: "pbp-cassieminick"
+      character: "Fan Dancer; Royal Child"
+    - role: "Replacement Performer"
+      name: "Doan MacKenzie"
+      person_id: "23683"
+      character: "Lun Tha"
+    - role: "Replacement Performer"
+      name: "Jonathan Giordano"
+      person_id: "59137"
+      character: "Prince Chulalongkorn"
+    - role: "Replacement Performer"
+      name: "Kenji Miyata"
+      person_id: "63269"
+      character: "Prince Chulalongkorn"
+    - role: "Replacement Performer"
+      name: "Melissa Remo"
+      person_id: "78113"
+      character: "Princess Yaowlak; Royal Child"
+    - role: "Replacement Performer"
+      name: "Cristina Matoto"
+      person_id: "pbp-cristinamatoto"
+      character: "Royal Child"
+    - role: "Replacement Performer"
+      name: "Devon Liu"
+      person_id: "pbp-devonliu"
+      character: "Royal Child"
+    - role: "Replacement Performer"
+      name: "Joreen Baquilod"
+      person_id: "pbp-joreenbaquilod"
+      character: "Royal Child"
+    - role: "Replacement Performer"
+      name: "Kerin Higa"
+      person_id: "pbp-kerinhiga"
+      character: "Royal Child"
+    - role: "Replacement Performer"
+      name: "Stephanie La"
+      person_id: "pbp-stephaniela"
+      character: "Royal Child"
+    - role: "Replacement Performer"
+      name: "Travis Feretic"
+      person_id: "pbp-travisferetic"
+      character: "Royal Child"
+    - role: "Replacement Performer"
+      name: "Jeremy Chu"
+      person_id: "pbp-jeremychu"
+      character: "Royal Child; Prince Chulalongkorn"
+    - role: "Replacement Performer"
+      name: "Tom Stechschulte"
+      person_id: "105624"
+      character: "Sir Edward Ramsey"
+    - role: "Replacement Performer"
+      name: "John Bantay"
+      person_id: "56834"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Mayumi Saito"
+      person_id: "pbp-mayumisaito"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Melissa Ashley Ho"
+      person_id: "pbp-melissaashleyho"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Nam Holtz"
+      person_id: "pbp-namholtz"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Yasushi Tanaka"
+      person_id: "pbp-yasushitanaka"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Wesley Fine"
+      person_id: "pbp-wesleyfine"
+      character: "Swing; Louis Leonowens; Prince Chulalongkorn"
+    - role: "Replacement Performer"
+      name: "Marc Gwinn"
+      person_id: "pbp-marcgwinn"
+      character: "Swing; The King of Siam"
+    - role: "Replacement Performer"
+      name: "Randall Duk Kim"
+      person_id: "91289"
+      character: "The King of Siam"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1996-03-24"
@@ -1210,11 +1982,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1252,7 +2021,8 @@ In 1950, theatrical attorney Fanny Holtzmann was looking for a part for her clie
 | Field | Value |
 | --- | --- |
 | Opened | 1996-04-11 |
-| Previewed from | — |
+| Previewed from | 1996-03-19 |
+| Previews | 27 |
 | Closed | 1998-02-22 |
 | Performances | 780 |
 | Intermissions | 1 |
@@ -1268,14 +2038,23 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Angel George; Ensemble | Meng Chen Chang |
 | Anna Leonowens | Donna Murphy |
 | Anna Leonowens | Barbara McCulloh |
 | Archer | Vivian Eng |
 | Archer | Lainie Sakakura |
+| Archer; Ensemble | Vivien Eng |
+| Archer; Ensemble | Camille M Brown |
+| Archer; Ensemble | Kayoko Yoshioka |
+| Archer; Ensemble; Royal Ballet Soloist | Lainie Sakakura |
 | Captain Orton | John Curless |
 | Dog | Doan MacKenzie |
 | Dog | John Bantay |
+| Dog; Ensemble | Doan MacKenzie |
+| Dog; Ensemble | Greg Zane |
+| Dog; Ensemble | John Bantay |
 | Eliza (ballet) | Yan Ying |
+| Eliza; Ensemble | Yan Ying |
 | Ensemble | Tito Abeleda |
 | Ensemble | Vivien Eng |
 | Ensemble | C Sean Kim |
@@ -1285,7 +2064,24 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lydia Gaston |
 | Ensemble | Mami Saito |
 | Ensemble | Meng Chen Chang |
+| Ensemble | Barbara McCulloh |
+| Ensemble; Guard | C Sean Kim |
+| Ensemble; Guard | Andrew Pacho |
+| Ensemble; Guard | Shawn Ku |
+| Ensemble; Little Eva | Tran T. Thuc Hanh |
+| Ensemble; Propman | Paolo Montalban |
+| Ensemble; Propman | Paul Nakauchi |
+| Ensemble; Propman | Benjamin Bryant |
+| Ensemble; Propman; The Interpreter | Alan Muraoka |
+| Ensemble; Simon of Legree | Tito Abeleda |
+| Ensemble; Singer | Yolanda Tolentino |
+| Ensemble; Singer | Carol To |
+| Ensemble; Singer | Kamryn Loy |
+| Ensemble; Singer | Margaret Gates |
+| Ensemble; Topsy | Tina Ou |
+| Ensemble; Uncle Thomas | Mami Saito |
 | Fan Dancer | Kelly Jordan Bit |
+| Fan Dancer; Royal Child | Kelly Jordan Bit |
 | Guard (ballet) | Andrew Pacho |
 | Guard (ballet) | Shawn Ku |
 | Lady Thiang | Taewon Kim |
@@ -1298,6 +2094,7 @@ No pre-Broadway engagement recorded.
 | Performer | Jonathan Giordano |
 | Prince Chulalongkorn | John Chang |
 | Princess Yaowlak | Lexine Bondoc |
+| Princess Yaowlak; Royal Child | Lexine Bondoc |
 | Propman | Paul Nakauchi |
 | Propman | Benjamin Bryant |
 | Propman (ballet) | Paolo Montalban |
@@ -1310,6 +2107,7 @@ No pre-Broadway engagement recorded.
 | Royal Child | Kailip Boonrai |
 | Royal Child | Kenji Miyata |
 | Royal Child | Shelby Rebecca Wong |
+| Royal Child | Jenna Ushkowitz |
 | Singer | Yolanda Tolentino |
 | Singer | Carol To |
 | Singer | Margaret Ann Gates |
@@ -1321,17 +2119,101 @@ No pre-Broadway engagement recorded.
 | The Kralahome | Randall Duk Kim |
 | Topsy (ballet) | Tina Ou |
 | Tuptim | Joohee Choi |
+| Unnamed role | Tom Stechschulte |
+| Unnamed role | Alex Bowen |
+| Unnamed role | Faith Prince |
+| Unnamed role | Graeme Malcolm |
+| Unnamed role | Kevin Gray |
+| Unnamed role | Marie Osmond |
+| Unnamed role | Matthew Ballinger |
+| Unnamed role | Erick Avari |
+| Unnamed role | Jimmy Higa |
+| Unnamed role | R. J. Remo |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna Leonowens | Barbara McCulloh | Understudy/Swing |
+| Captain Orton | Guy Paul | Understudy/Swing |
+| Lady Thiang | Yolanda Tolentino | Understudy/Swing |
+| Lun Tha | Paolo Montalban | Understudy/Swing |
+| Lun Tha | Benjamin Bryant | Understudy/Swing |
+| Partial Swing | John Bantay | Understudy/Swing |
+| Partial Swing; Lady Thiang | Lydia Gaston | Understudy/Swing |
+| Sir Edward Ramsey | John Curless | Understudy/Swing |
+| Swing | Susan Kikuchi | Understudy/Swing |
+| Swing | Devanand N Janki | Understudy/Swing |
+| Swing | Joan Tsao | Understudy/Swing |
+| Swing; Louis Leonowens | Jonathan Giordano | Understudy/Swing |
+| The King of Siam | Raul Aranas | Understudy/Swing |
+| The King of Siam; The Kralahome | Paul Nakauchi | Understudy/Swing |
+| The Kralahome | Alan Muraoka | Understudy/Swing |
+| Tuptim | Carol To | Understudy/Swing |
+| Tuptim | Kamryn Loy | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angel George; Ensemble | Mucuy Bolles | Replacement Performer |
+| Anna Leonowens | Kay McClelland | Replacement Performer |
+| Archer; Ensemble | Kristine Bendul | Replacement Performer |
+| Archer; Ensemble | Elizabeth Roxas | Replacement Performer |
+| Archer; Ensemble | Khamla Somphanh | Replacement Performer |
+| Archer; Ensemble | Marie Muriel | Replacement Performer |
+| Archer; Ensemble | Zhongmei Li | Replacement Performer |
+| Captain Orton | Graeme Malcolm | Replacement Performer |
+| Dog; Ensemble | Tho Vong | Replacement Performer |
+| Dog; Ensemble; Partial Swing | Zhang Zhenjun | Replacement Performer |
+| Ensemble; Guard | Jeffrey Hankinson | Replacement Performer |
+| Ensemble; Guard | Michael Lomeka | Replacement Performer |
+| Ensemble; Guard | Rommel V. Pacson | Replacement Performer |
+| Ensemble; Lady Thiang | Misa Ann Iwama | Replacement Performer |
+| Ensemble; Propman; Lun Tha | Martín Solá | Replacement Performer |
+| Ensemble; Propman; The King of Siam; The Kralahome | Ronobir Lahiri | Replacement Performer |
+| Ensemble; Propman; The Kralahome | James Saito | Replacement Performer |
+| Ensemble; Singer; Tuptim | Cornilla Luna | Replacement Performer |
+| Ensemble; Singer; Tuptim | Mary McGuinness | Replacement Performer |
+| Ensemble; The Interpreter; The Kralahome | Andrew Pang | Replacement Performer |
+| Ensemble; Topsy | Christine Yasunaga | Replacement Performer |
+| Ensemble; Topsy | Jennifer Lao | Replacement Performer |
+| Ensemble; Topsy | Miki Orihara | Replacement Performer |
+| Ensemble; Uncle Thomas | Noreen Ostrea | Replacement Performer |
+| Fan Dancer; Royal Child | Cassie Minick | Replacement Performer |
+| Lun Tha | Doan MacKenzie | Replacement Performer |
+| Prince Chulalongkorn | Jonathan Giordano | Replacement Performer |
+| Prince Chulalongkorn | Kenji Miyata | Replacement Performer |
+| Princess Yaowlak; Royal Child | Melissa Remo | Replacement Performer |
+| Royal Child | Cristina Matoto | Replacement Performer |
+| Royal Child | Devon Liu | Replacement Performer |
+| Royal Child | Joreen Baquilod | Replacement Performer |
+| Royal Child | Kerin Higa | Replacement Performer |
+| Royal Child | Stephanie La | Replacement Performer |
+| Royal Child | Travis Feretic | Replacement Performer |
+| Royal Child; Prince Chulalongkorn | Jeremy Chu | Replacement Performer |
+| Sir Edward Ramsey | Tom Stechschulte | Replacement Performer |
+| Swing | John Bantay | Replacement Performer |
+| Swing | Mayumi Saito | Replacement Performer |
+| Swing | Melissa Ashley Ho | Replacement Performer |
+| Swing | Nam Holtz | Replacement Performer |
+| Swing | Yasushi Tanaka | Replacement Performer |
+| Swing; Louis Leonowens; Prince Chulalongkorn | Wesley Fine | Replacement Performer |
+| Swing; The King of Siam | Marc Gwinn | Replacement Performer |
+| The King of Siam | Randall Duk Kim | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Bruce Coughlin |
+| Associate Conductor | Cherie Rosen |
+| Conductor | Michael Rafter |
+| Music Orchestrator | Robert Russell Bennett |
+| Musical Director | Michael Rafter |
+| Musical Supervisor | Eric Stern |
 | composer | Richard Rodgers |
 | conductor | Michael Rafter |
 | lyricist | Oscar Hammerstein II |
@@ -1343,6 +2225,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| "Royal Dance Before The King" / "Procession of the White Elephant" Choreography | Lar Lubovitch |
+| Assistant to the Director | Jonathan Bernstein |
+| Choreographer | Jerome Robbins |
+| Director | Christopher Renshaw |
+| Jerome Robbins' Choreography Supervisor | Susan Kikuchi |
+| Musical staging | Lar Lubovitch |
 | assistant to the choreographer | Scott Rink |
 | assistant to the director | Jonathan Bernstein |
 | choreographer | Jerome Robbins |
@@ -1353,6 +2241,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Nancy Palmatier |
+| Associate Lighting Design | Mike Baldassari |
+| Associate Scenic Design | Patrick Fahey |
+| Associate Sound Design | Jason P Krueger |
+| Costume Design | Roger Kirk |
+| Hair and Wig Design | David H Lawrence |
+| Lighting Design | Nigel Levings |
+| Scenic Design | Brian Thomson |
+| Sound Design | Lewis Mead, Tony Meola |
 | associate costume designer | Nancy Palmatier |
 | associate lighting designer | Michael Baldassari |
 | associate scenic designer | Patrick Fahey |
@@ -1367,6 +2264,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Matthew Shepard |
+| Associate General Manager | Robert C Strickstein |
+| Associate Producer | Abbey Butler, Hal Luftig, Melvyn J. Estrin |
+| Casting | Jay Binder |
+| Company Manager | Sandra Carlson |
+| Executive Producer | David, Strong, Warner, Inc. |
+| General Manager | David, Strong, Warner, Inc. |
+| General Press Representative | Aperture Public Relations |
+| Hong Kong Casting | Patricia Kelly Pao |
+| Marketing | Dodger Marketing |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Adrian Bryan Brown, Cindy Valk, Susanne Tighe |
+| Producer | James M Nederlander, John Frost, Perseus Productions, The Adelaide Festival Centre, The John F. Kennedy Center for the Performing Arts, The+Dodgers |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Matthew Shepherd |
 | associate general manager | Robert C Strickstein |
@@ -1386,6 +2297,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Donna A Drake, Kelly A Martindale, Tripp Phillips |
+| Production Stage Manager | Frank Hartenstein, Karen Armstrong |
+| Stage Manager | Karen Armstrong |
 | assistant stage manager | Kelly Martindale |
 | production stage manager | Frank Hartenstein |
 | stage manager | Karen Armstrong |
@@ -1394,6 +2308,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Bill Ellison |
+| Bassoon | Kim Laskowski |
+| Cello | Sarah Carter, Stephanie Cummins |
+| Clarinet | Anthony Bracket, Jon Manasse, Larry Guy |
+| Flute | Helen Campo |
+| French Horn | Alexandra Cook, Kaitilin Mahoney |
+| Harp | Victoria Drake |
+| Keyboard | Cherie Rosen |
+| Oboe | Rich Dallessio |
+| Percussion | James Baker |
+| Trombone | Dick Clark, Jeff Caswell |
+| Trumpet | Alex Holten, Chuck Olsen |
+| Viola | Crystal Garner |
+| Violin | Darryl Kubian, Roy Lewis, Shinwon Kim |
 | bass | Bill Ellison |
 | bassoon | Kim Laskowski |
 | cello | Stephanie Cummins |
@@ -1413,6 +2341,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Shawn Ku |
+| Assistant to Mr. Lubovitch | Rebecca Rigert, Scott Rink |
+| Based upon the novel "Anna and the King of Siam" by | Margaret Landon |
+| Book | Oscar Hammerstein II, Richard Rodgers |
+| Concert Master | Martin Agee |
+| Dance Captain | Susan Kikuchi |
+| Dialect Coach | Deborah Hecht |
+| Lyrics | Oscar Hammerstein II, Richard Rodgers |
+| Music | Oscar Hammerstein II, Richard Rodgers |
+| Music Preparation | Miller Music Services |
+| Musical Coordinator | John Miller |
+| Produced in Association with | The Rodgers and Hammerstein Theatre Library |
+| Production Supervisor | Aurora Productions, Gene O'Donovan |
+| Rehearsal Pianist | Antony Geralis, Cherie Rosen |
+| Synthesizer Programming | Dan Tramon |
 | assistant dance captain | Shawn Ku |
 | concert master | Martin Agee |
 | dance captain | Susan Kikuchi |
@@ -1472,12 +2415,8 @@ In her room, Anna replays the confrontation in her mind, her anger building ("Sh
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

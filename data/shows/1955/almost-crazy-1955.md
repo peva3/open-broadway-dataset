@@ -170,6 +170,139 @@ people:
       start: null
       end: null
       note: null
+    - character: "Big Queenie; Ensemble; Kitty's Roommate; Mary Smiles Winter; Ruth; Third Woman; Veracity; Wife"
+      performer: "Kay Medford"
+      person_id: "62863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Kitty's Beau; Second Man; The Grump; The Husband"
+      performer: "James Shelton"
+      person_id: "52147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Ensemble; His Girl; Maxine Madison"
+      performer: "Karen Anders"
+      person_id: "61752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Member of the Quartette; The Mouse"
+      performer: "Alvin Beam"
+      person_id: "4085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lover; Tender of the Grapes"
+      performer: "Vincent Beck"
+      person_id: "107392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lover; Mistress of the Villa"
+      performer: "Betty Colby"
+      person_id: "10541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cop; Ensemble; Member of the Quartette"
+      performer: "Nick Dana"
+      person_id: "84658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; First Woman"
+      performer: "Lorna Del Maestro"
+      person_id: "68682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Phyllis Dorne"
+      person_id: "90035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Babe Hines"
+      person_id: "8024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Model; Ensemble"
+      performer: "Mildred Hughes"
+      person_id: "79783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chat Noire; Ensemble; Truth"
+      performer: "Joan Morton"
+      person_id: "55989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barker; Bartender; Street Cleaner"
+      performer: "Fred Nay"
+      person_id: "36568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; First Man; Lifeguard; Member of the Quartette; The Baritone"
+      performer: "Kevin Scott"
+      person_id: "63714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Member of the Quartette"
+      performer: "William Skipper"
+      person_id: "111509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Queenie"
+      performer: "Gloria Smith"
+      person_id: "41136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Second Woman"
+      performer: "Rita Tanno"
+      person_id: "93545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Ensemble"
+      performer: "Richard Towers"
+      person_id: "93207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ann York"
+      person_id: "5473"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -186,6 +319,10 @@ people:
       role: "music arranger"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Musical Director"
+      name: "Al Rickey"
+      person_id: "1664"
     - department: "direction"
       role: "director (sketches director)"
       name: "Christopher Hewett"
@@ -194,6 +331,18 @@ people:
       role: "choreographer"
       name: "William Skipper"
       person_id: "111509"
+    - department: "direction"
+      role: "Staging for Entire Production"
+      name: "Lew Kesler"
+      person_id: "66952"
+    - department: "direction"
+      role: "Choreographer"
+      name: "William Skipper"
+      person_id: "111509"
+    - department: "direction"
+      role: "Sketches Director"
+      name: "Christopher Hewett"
+      person_id: "18091"
     - department: "design"
       role: "scenic designer"
       name: "John Robert Lloyd"
@@ -202,8 +351,23 @@ people:
       role: "costume designer"
       name: "Stanley Simmons"
       person_id: "100956"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Robert Lloyd"
+      person_id: "58444"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Robert Lloyd"
+      person_id: "58444"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stanley Simmons"
+      person_id: "100957"
   producers:
     - role: "producer"
+      name: "John S Cobb"
+      person_id: "58480"
+    - role: "Producer"
       name: "John S Cobb"
       person_id: "58480"
   crew:
@@ -213,6 +377,12 @@ people:
     - role: "production stage manager"
       name: "Walter Rinner"
       person_id: "109282"
+    - role: "Production Stage Manager"
+      name: "Walter Rinner"
+      person_id: "109282"
+    - role: "Stage Manager"
+      name: "Fred Nay"
+      person_id: "36568"
   orchestra: []
   replacements: []
 box_office:
@@ -276,6 +446,7 @@ sources:
 | --- | --- |
 | Opened | 1955-06-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-07-02 |
 | Performances | 16 |
 | Intermissions | 1 |
@@ -304,7 +475,26 @@ No pre-Broadway engagement recorded.
 | "Love in the Barnyard" Dancer | Alvin Beam |
 | "More Fish" Performer | Karen Anders |
 | "Why Not Me?" Performer | Phyllis Dorne |
+| A Model; Ensemble | Mildred Hughes |
+| Announcer; Ensemble; His Girl; Maxine Madison | Karen Anders |
 | Barker | Fred Nay |
+| Barker; Bartender; Street Cleaner | Fred Nay |
+| Big Queenie; Ensemble; Kitty's Roommate; Mary Smiles Winter; Ruth; Third Woman; Veracity; Wife | Kay Medford |
+| Chat Noire; Ensemble; Truth | Joan Morton |
+| Cop; Ensemble; Member of the Quartette | Nick Dana |
+| Doctor; Ensemble | Richard Towers |
+| Ensemble | Ann York |
+| Ensemble | Babe Hines |
+| Ensemble | Phyllis Dorne |
+| Ensemble; First Man; Lifeguard; Member of the Quartette; The Baritone | Kevin Scott |
+| Ensemble; First Woman | Lorna Del Maestro |
+| Ensemble; Kitty's Beau; Second Man; The Grump; The Husband | James Shelton |
+| Ensemble; Lover; Mistress of the Villa | Betty Colby |
+| Ensemble; Lover; Tender of the Grapes | Vincent Beck |
+| Ensemble; Member of the Quartette | William Skipper |
+| Ensemble; Member of the Quartette; The Mouse | Alvin Beam |
+| Ensemble; Queenie | Gloria Smith |
+| Ensemble; Second Woman | Rita Tanno |
 | First Man | Kevin Scott |
 | Mistress of the Villa | Betty Colby |
 | Quartette | Nick Dana |
@@ -318,10 +508,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Al Rickey |
 | lyricist | Raymond Taylor |
 | music arranger | Ted Royal |
 | musical director | Al Rickey |
@@ -330,6 +525,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | William Skipper |
+| Sketches Director | Christopher Hewett |
+| Staging for Entire Production | Lew Kesler |
 | choreographer | William Skipper |
 | director (sketches director) | Christopher Hewett |
 
@@ -337,6 +535,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stanley Simmons |
+| Lighting Design | John Robert Lloyd |
+| Scenic Design | John Robert Lloyd |
 | costume designer | Stanley Simmons |
 | scenic designer | John Robert Lloyd |
 
@@ -344,12 +545,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John S Cobb |
 | producer | John S Cobb |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Walter Rinner |
+| Stage Manager | Fred Nay |
 | production stage manager | Walter Rinner |
 | stage manager | Freddie Nay |
 
@@ -361,6 +565,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | James Shelton, Portia Nelson, Raymond Taylor |
+| Music | James Shelton, Portia Nelson, Raymond Taylor |
+| Music Arrangements | Ted Royal |
+| Sketches | Hal Hackady, James Shelton, Robert A. Bernstein |
 | sketches | James Shelton |
 
 ## Box Office

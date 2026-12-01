@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-01-30"
-  closing: null
+  closing: "1939-04-01"
 counts:
   previews: null
   performances: 74
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1939-01-30"
-      end: null
+      end: "1939-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -233,6 +233,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Gadshill"
+      performer: "Donald Arbury"
+      person_id: "24164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Shadow"
+      performer: "Charles Bowden"
+      person_id: "15994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Wart"
+      performer: "Frederic Carney"
+      person_id: "36784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Justice Shallow; Sheriff"
+      performer: "George Graham"
+      person_id: "38803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Servant to Hotspur"
+      performer: "Richard Janaver"
+      person_id: "92853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis; Justice Silence"
+      performer: "Henry Jones"
+      person_id: "46209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Page"
+      performer: "George Keane"
+      person_id: "38956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry, Prince of Wales"
+      performer: "Edmond O'Brien"
+      person_id: "89518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bullcalf; Ensemble; Second Carrier"
+      performer: "Alfred Paschall"
+      person_id: "3027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Feeble; Lord Mortimer"
+      performer: "Everett Ripley"
+      person_id: "33074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mouldy; Peto"
+      performer: "Maury Tuckerman"
+      person_id: "77277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Carrier; Owen Glendower"
+      performer: "Rhys Williams"
+      person_id: "92400"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -241,16 +325,31 @@ people:
       role: "composer (incidental music)"
       name: "Rupert Graves"
       person_id: "96876"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Rupert Graves"
+      person_id: "96876"
     - department: "direction"
       role: "director"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "direction"
+      role: "Director"
       name: "Margaret Webster"
       person_id: "72713"
     - department: "design"
       role: "scenic designer"
       name: "David Ffolkes"
       person_id: "21728"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Ffolkes"
+      person_id: "21728"
   producers:
     - role: "producer"
+      name: "Maurice Evans"
+      person_id: "77141"
+    - role: "Producer"
       name: "Maurice Evans"
       person_id: "77141"
   crew:
@@ -258,6 +357,18 @@ people:
       name: "Edward P Dimond"
       person_id: "28188"
     - role: "assistant stage manager"
+      name: "Rhys Williams"
+      person_id: "92400"
+    - role: "General Stage Manager"
+      name: "Edward P Dimond"
+      person_id: "28188"
+    - role: "Assistant Stage Manager"
+      name: "Richard Janaver"
+      person_id: "92853"
+    - role: "Assistant Stage Manager"
+      name: "Donald Arbury"
+      person_id: "24164"
+    - role: "Assistant Stage Manager"
       name: "Rhys Williams"
       person_id: "92400"
   orchestra: []
@@ -295,7 +406,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -316,7 +426,7 @@ sources:
 
 # King Henry IV, Part I
 
-*Play · opened 30 January 1939 at the St. James Theatre (Broadway), New York*
+*Play · opened 30 January 1939 at the St. James Theatre, New York*
 
 ## Run
 
@@ -324,12 +434,13 @@ sources:
 | --- | --- |
 | Opened | 1939-01-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-04-01 |
 | Performances | 74 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | St. James Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -341,6 +452,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Archibald | Sydney Smith |
 | Bardolph | Reynolds Evans |
+| Bullcalf; Ensemble; Second Carrier | Alfred Paschall |
 | Earl of Northumberland | Charles Dalton |
 | Earl of Westmoreland | Alexander Scourby |
 | Earl of Worcester | Donald Randolph |
@@ -348,13 +460,24 @@ No pre-Broadway engagement recorded.
 | Ensemble | Alex Nicol |
 | Ensemble | Richard Janaver |
 | Ensemble | Robert Brooks |
+| Ensemble; Feeble; Lord Mortimer | Everett Ripley |
+| Ensemble; Gadshill | Donald Arbury |
+| Ensemble; Mouldy; Peto | Maury Tuckerman |
+| Ensemble; Page | George Keane |
+| Ensemble; Servant to Hotspur | Richard Janaver |
+| Ensemble; Shadow | Charles Bowden |
+| Ensemble; Wart | Frederic Carney |
 | Feeble | Everett Ripley |
 | First Carrier | Rhys Williams |
+| First Carrier; Owen Glendower | Rhys Williams |
+| Francis; Justice Silence | Henry Jones |
 | Gadshill | Donald Arbury |
 | Henry Percy | Wesley Addy |
 | Henry, Prince of Wales | Edmond O'Brien |
+| Henry, Prince of Wales | Edmond O'Brien |
 | John of Lancaster | William Prince |
 | Justice Shallow | George Graham |
+| Justice Shallow; Sheriff | George Graham |
 | Justice Silence | Henry Jones |
 | King Henry IV | Henry Edwards |
 | Lady Mortimer | Carmen Mathews |
@@ -375,28 +498,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Rupert Graves |
 | composer (incidental music) | Rupert Graves |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Margaret Webster |
 | director | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | David Ffolkes |
 | scenic designer | David Ffolkes |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edgar Runkle |
+| Press Representative | John L Toohey, Richard Maney |
+| Producer | Maurice Evans |
 | company manager | Edgar Runkle |
 | press representative | John L Toohey |
 | producer | Maurice Evans |
@@ -405,6 +538,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Donald Arbury, Rhys Williams, Richard Janaver |
+| General Stage Manager | Edward P Dimond |
 | assistant stage manager | Rhys Williams |
 | general stage manager | Edward P Dimond |
 
@@ -416,6 +551,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office
@@ -436,7 +572,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

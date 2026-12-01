@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Martin Beck Theatre"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1936-08-31"
       end: null
@@ -30,12 +30,89 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Edith"
+      performer: "Frances Baviello"
+      person_id: "34543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederic"
+      performer: "Roy Cropper"
+      person_id: "96504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward"
+      performer: "William Danforth"
+      person_id: "110467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Dean Dickens"
+      person_id: "22565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel"
+      performer: "John Eaton"
+      person_id: "57365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mabel"
+      performer: "Vivian Hart"
+      person_id: "108158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major General Stanley"
+      performer: "Frank Moulan"
+      person_id: "35793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Vera Ross"
+      person_id: "106927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabel"
+      performer: "Gertrude Waldron"
+      person_id: "40388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard"
+      performer: "Herbert Waterous"
+      person_id: "82734"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
-  producers: []
+  creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Frank Moulan"
+      person_id: "35793"
+  producers:
+    - role: "Producer"
+      name: "SM Chartock"
+      person_id: "97708"
   crew: []
   orchestra: []
   replacements: []
@@ -68,13 +145,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -99,7 +174,7 @@ sources:
 
 # The Pirates of Penzance
 
-*Revival musical · opened 31 August 1936 at the Martin Beck Theatre, New York*
+*Revival musical · opened 31 August 1936 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -113,11 +188,12 @@ The Pirates of Penzance was the fifth Gilbert and …
 | --- | --- |
 | Opened | 1936-08-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 20 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Martin Beck Theatre, New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -126,11 +202,28 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Edith | Frances Baviello |
+| Edward | William Danforth |
+| Frederic | Roy Cropper |
+| Isabel | Gertrude Waldron |
+| Kate | Dean Dickens |
+| Mabel | Vivian Hart |
+| Major General Stanley | Frank Moulan |
+| Richard | Herbert Waterous |
+| Ruth | Vera Ross |
+| Samuel | John Eaton |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -138,7 +231,9 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Frank Moulan |
 
 ## Design
 
@@ -146,7 +241,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | SM Chartock |
 
 ## Stage Crew
 
@@ -160,6 +257,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sir Arthur Sullivan |
+| Writer | W S Gilbert |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
@@ -191,7 +290,6 @@ Left alone, Frederic, who is to lead the police, reflects on his opportunity to 
 
 - No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -200,7 +298,7 @@ Left alone, Frederic, who is to lead the police, reflects on his opportunity to 
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

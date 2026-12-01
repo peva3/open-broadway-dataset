@@ -122,7 +122,14 @@ people:
       role: "director (staging)"
       name: "Frank McCoy"
       person_id: "35745"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Frank McCoy"
+      person_id: "35745"
+  producers:
+    - role: "Producer"
+      name: "Frank McCoy"
+      person_id: "35745"
   crew: []
   orchestra: []
   replacements: []
@@ -196,6 +203,7 @@ Little Women is a play in four acts by Marian de Forest which was adapted from t
 | --- | --- |
 | Opened | 1945-12-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-01-05 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -230,6 +238,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -238,6 +250,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank McCoy |
 | director (staging) | Frank McCoy |
 
 ## Design
@@ -246,7 +259,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Frank McCoy |
 
 ## Stage Crew
 
@@ -260,6 +275,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Marian De Forest |
+| Based on the Novel | Louisa May Alcott |
 | playwright | Marian De Forest |
 
 ## Box Office

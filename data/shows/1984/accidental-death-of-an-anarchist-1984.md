@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-11-02"
   opening: "1984-11-15"
   closing: "1984-12-01"
 counts:
-  previews: null
+  previews: 15
   performances: 20
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "The Fool"
+      performer: "Seth Allen"
+      person_id: "99329"
+      covers: null
+      start: null
+      end: null
+    - character: "Inspector Bertozzo; The Sergeant"
+      performer: "Robert Fitch"
+      person_id: "94102"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Pisani; Chief Bellati"
+      performer: "Frank Biancamano"
+      person_id: "35224"
+      covers: null
+      start: null
+      end: null
+    - character: "The Reporter"
+      performer: "Maia Danziger"
+      person_id: "71678"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -108,6 +132,14 @@ people:
       role: "director"
       name: "Douglas C Wager"
       person_id: "25643"
+    - department: "direction"
+      role: "Director"
+      name: "Douglas C Wager"
+      person_id: "25643"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Zelda Fichhandler"
+      person_id: "pbp-zeldafichhandler"
     - department: "design"
       role: "lighting designer"
       name: "Allen Lee Hughes"
@@ -124,6 +156,22 @@ people:
       role: "costume designer"
       name: "Patricia Zipprodt"
       person_id: "87134"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "Hair Design"
+      name: "Joseph Dal Corso"
+      person_id: "59522"
   producers:
     - role: "producer (co-producer)"
       name: "Bernard Gersten"
@@ -131,6 +179,15 @@ people:
     - role: "producer"
       name: "Hildy Parks"
       person_id: "47057"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "Co - Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "stage manager"
       name: "Marc Schlackman"
@@ -138,6 +195,12 @@ people:
     - role: "production stage manager"
       name: "Robert L Borod"
       person_id: "94362"
+    - role: "Production Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Stage Manager"
+      name: "Marc Schlackman"
+      person_id: "72054"
   orchestra: []
   replacements: []
 box_office:
@@ -169,11 +232,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -207,7 +267,8 @@ Accidental Death of an Anarchist (Italian: Morte accidentale di un anarchico) is
 | Field | Value |
 | --- | --- |
 | Opened | 1984-11-15 |
-| Previewed from | — |
+| Previewed from | 1984-11-02 |
+| Previews | 15 |
 | Closed | 1984-12-01 |
 | Performances | 20 |
 | Intermissions | 0 |
@@ -238,7 +299,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Pisani; Chief Bellati | Frank Biancamano | Understudy/Swing |
+| Inspector Bertozzo; The Sergeant | Robert Fitch | Understudy/Swing |
+| The Fool | Seth Allen | Understudy/Swing |
+| The Reporter | Maia Danziger | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -248,12 +318,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Zelda Fichhandler |
+| Director | Douglas C Wager |
 | director | Douglas C Wager |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Joseph Dal Corso |
+| Lighting Design | Allen Lee Hughes |
+| Scenic Design | Karl Eigsti |
 | costume designer | Patricia Zipprodt |
 | hair designer | Joseph Dal Corso |
 | lighting designer | Allen Lee Hughes |
@@ -263,6 +339,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Fran Kumin, Meg Simon |
+| Co - Producer | Bernard Gersten |
+| Company Manager | G Warren McClane |
+| General Manager | Martha Mason |
+| General Press Representative | Merle Debuskey |
+| Producer | Alexander H Cohen, Hildy Parks |
 | casting | Meg Simon |
 | company manager | G Warren McClane |
 | general manager | Martha Mason |
@@ -274,6 +356,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert L Borod |
+| Stage Manager | Marc Schlackman |
 | production stage manager | Robert L Borod |
 | stage manager | Marc Schlackman |
 
@@ -285,6 +369,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Richard Nelson |
+| Technical Supervisor | Arthur P Siccardi |
+| This adaptation was originally produced by | Arena Stage |
+| Writer | Dario Fo |
 | playwright | Dario Fo |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -310,15 +398,13 @@ Bertozzo realises that "Piccini" is the Maniac, after seeing his coat and hat on
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

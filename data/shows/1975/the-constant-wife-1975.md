@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-04-10"
   opening: "1975-04-14"
   closing: "1975-05-10"
 counts:
-  previews: null
+  previews: 4
   performances: 32
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1975-04-14"
       end: "1975-05-10"
@@ -121,7 +121,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Martha Culver; Mrs. Culver"
+      performer: "Constance Dix"
+      person_id: "19546"
+      covers: null
+      start: null
+      end: null
+    - character: "Constance Middleton; Barbara Fawcett"
+      performer: "Jillian Lindig"
+      person_id: "55424"
+      covers: null
+      start: null
+      end: null
+    - character: "John Middleton, F.R.C.S."
+      performer: "Joe Hill"
+      person_id: "56346"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernard Kersal; Mortimer Durham"
+      performer: "Richard Marr"
+      person_id: "92958"
+      covers: null
+      start: null
+      end: null
+    - character: "Marie-Louise Durham"
+      performer: "Sigourney Weaver"
+      person_id: "100233"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -129,6 +159,10 @@ people:
       role: "director"
       name: "John Gielgud"
       person_id: "57551"
+    - department: "direction"
+      role: "Director"
+      name: "John Gielgud"
+      person_id: "100351"
     - department: "design"
       role: "scenic designer"
       name: "Alan Tagg"
@@ -145,6 +179,22 @@ people:
       role: "hair designer"
       name: "Joseph Osofsky"
       person_id: "59897"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alan Tagg"
+      person_id: "1944"
+    - department: "design"
+      role: "Costume Design"
+      name: "Beatrice Dawson"
+      person_id: "8770"
+    - department: "design"
+      role: "Lighting Design"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Hair Design"
+      name: "Joseph Osofsky"
+      person_id: "59897"
   producers:
     - role: "producer"
       name: "Arthur Cantor"
@@ -152,6 +202,9 @@ people:
     - role: "producer (by arrangement with)"
       name: "Ltd. H.m. Tennent"
       person_id: "42811"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
   crew:
     - role: "production stage manager"
       name: "David Taylor"
@@ -163,6 +216,18 @@ people:
       name: "Mitchell Erickson"
       person_id: "81190"
     - role: "assistant stage manager"
+      name: "Sigourney Weaver"
+      person_id: "100233"
+    - role: "Production Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Production Stage Manager"
+      name: "David Taylor"
+      person_id: "22335"
+    - role: "Stage Manager"
+      name: "Joe Hill"
+      person_id: "56346"
+    - role: "Assistant Stage Manager"
       name: "Sigourney Weaver"
       person_id: "100233"
   orchestra: []
@@ -196,11 +261,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -223,7 +285,7 @@ sources:
 
 # The Constant Wife
 
-*Revival play · opened 14 April 1975 at the Shubert Theatre (Broadway), New York*
+*Revival play · opened 14 April 1975 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -236,12 +298,13 @@ The Constant Wife was later published for general sale in April 1927.
 | Field | Value |
 | --- | --- |
 | Opened | 1975-04-14 |
-| Previewed from | — |
+| Previewed from | 1975-04-10 |
+| Previews | 4 |
 | Closed | 1975-05-10 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -270,7 +333,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernard Kersal; Mortimer Durham | Richard Marr | Understudy/Swing |
+| Constance Middleton; Barbara Fawcett | Jillian Lindig | Understudy/Swing |
+| John Middleton, F.R.C.S. | Joe Hill | Understudy/Swing |
+| Marie-Louise Durham | Sigourney Weaver | Understudy/Swing |
+| Martha Culver; Mrs. Culver | Constance Dix | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -280,12 +353,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Gielgud |
 | director | John Gielgud |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Beatrice Dawson |
+| Hair Design | Joseph Osofsky |
+| Lighting Design | H R Poindexter |
+| Scenic Design | Alan Tagg |
 | costume designer | Beatrice Dawson |
 | hair designer | Joseph Osofsky |
 | lighting designer | H R Poindexter |
@@ -295,6 +373,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | Marshall Young |
+| Press Representative | Gertrude Bromberg |
+| Producer | Arthur Cantor |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Marshall Young |
 | press representative | Gertrude Bromberg |
@@ -305,6 +387,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Sigourney Weaver |
+| Production Manager | Mitchell Erickson |
+| Production Stage Manager | David Taylor |
+| Stage Manager | Joe Hill |
 | assistant stage manager | Sigourney Weaver |
 | production manager | Mitchell Erickson |
 | production stage manager | David Taylor |
@@ -318,6 +404,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| American Scenic Production Supervised | H R Poindexter |
+| Costume Supervisor | Jane Greenwood |
+| Produced by arrangement with | H.M. Tennent, Ltd. |
+| Writer | W Somerset Maugham |
 | costume supervisor | Jane Greenwood |
 | playwright | W Somerset Maugham |
 | theatre owner / operator | The Shubert Organization |
@@ -340,15 +430,13 @@ Called one of Maugham's "most clever and captivating creations", Constance is th
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

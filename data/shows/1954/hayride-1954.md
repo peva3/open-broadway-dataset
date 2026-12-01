@@ -177,6 +177,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "The Foggy Mountain Boys"
+      person_id: "pbp-thefoggymountainboys"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,12 +192,33 @@ people:
       role: "scenic designer"
       name: "Jack Woodson"
       person_id: "50766"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Art Guild"
+      person_id: "pbp-artguild"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jack Woodson"
+      person_id: "50766"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jack Derrenberger"
+      person_id: "pbp-jackderrenberger"
   producers:
     - role: "producer"
       name: "Jack Stone"
       person_id: "50685"
+    - role: "Producer"
+      name: "Barron Howard"
+      person_id: "pbp-barronhoward"
+    - role: "Producer"
+      name: "Jack Stone"
+      person_id: "50685"
   crew:
     - role: "stage manager"
+      name: "Daniel Pennell"
+      person_id: "21036"
+    - role: "Stage Manager"
       name: "Daniel Pennell"
       person_id: "21036"
   orchestra: []
@@ -256,6 +284,7 @@ sources:
 | --- | --- |
 | Opened | 1954-09-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-10-02 |
 | Performances | 24 |
 | Intermissions | 1 |
@@ -292,12 +321,17 @@ No pre-Broadway engagement recorded.
 | Performer | Quincy Snodgrass |
 | Performer | Ray Smith |
 | Performer | Roy Horton |
+| Performer | The Foggy Mountain Boys |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -311,18 +345,21 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Art Guild, Jack Derrenberger, Jack Woodson |
 | scenic designer | Jack Woodson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Barron Howard, Jack Stone |
 | producer | Jack Stone |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Daniel Pennell |
 | stage manager | Daniel Pennell |
 
 ## Orchestra

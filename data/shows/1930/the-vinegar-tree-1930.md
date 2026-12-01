@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-11-19"
-  closing: null
+  closing: "1931-06-01"
 counts:
   previews: null
   performances: 229
@@ -22,7 +22,7 @@ venues:
     - name: "Playhouse Theatre"
       city: "New York"
       start: "1930-11-19"
-      end: null
+      end: "1931-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Kenneth Hunter"
+      person_id: "63362"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,12 +94,23 @@ people:
       role: "director"
       name: "Winchell Smith"
       person_id: "111918"
+    - department: "direction"
+      role: "Director"
+      name: "Winchell Smith"
+      person_id: "111918"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew: []
@@ -130,7 +148,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -171,12 +188,13 @@ The Vinegar Tree was made into a movie called Should Ladies Behave? in 1933 with
 | --- | --- |
 | Opened | 1930-11-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-06-01 |
 | Performances | 229 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Playhouse Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -192,6 +210,7 @@ No pre-Broadway engagement recorded.
 | Leone Merrick | Helen Brooks |
 | Louis | Walter Colligan |
 | Max Lawrence | Warren William |
+| Unnamed role | Kenneth Hunter |
 | Winifred Mansfield | Katherine Wilson |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -199,6 +218,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -208,18 +231,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Winchell Smith |
 | director | Winchell Smith |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John H. Del Bondio |
+| General Manager | Forrest C Haring |
+| General Press Representative | Robert MacGunigle |
+| Producer | Dwight Deere Wiman |
 | company manager | JH Del Bondio |
 | general manager | Forrest C Haring |
 | general press representative | Robert MacGunigle |
@@ -237,6 +266,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Paul Osborn |
 | playwright | Paul Osborn |
 
 ## Box Office
@@ -257,7 +287,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

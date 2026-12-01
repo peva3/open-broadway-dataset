@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-01-02"
-  closing: null
+  closing: "1933-01-31"
 counts:
   previews: null
   performances: 12
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1933-01-02"
-      end: null
+      end: "1933-01-31"
       note: null
   pre_broadway:
     flagged: false
@@ -198,6 +198,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Man With a Curved Spine; Guardsman"
+      performer: "John Burke"
+      person_id: "56995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jena Tzigardis"
+      performer: "Mrs. Jennings Hine"
+      person_id: "pbp-mrsjenningshine"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acolyte"
+      performer: "Master Harry McKean"
+      person_id: "pbp-masterharrymckean"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acolyte"
+      performer: "Master Rene Poucil"
+      person_id: "pbp-masterrenepoucil"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Man with a Twisted Foot"
+      performer: "James Francis Robertson"
+      person_id: "51527"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,12 +241,23 @@ people:
       role: "director (staging)"
       name: "Charles Hopkins"
       person_id: "16485"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles Hopkins"
+      person_id: "82668"
     - department: "design"
       role: "scenic designer"
       name: "Robert Redington Sharpe"
       person_id: "94715"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Redington Sharpe"
+      person_id: "94715"
   producers:
     - role: "producer"
+      name: "Helen Menken"
+      person_id: "45448"
+    - role: "Producer"
       name: "Helen Menken"
       person_id: "45448"
   crew: []
@@ -250,7 +296,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -272,7 +317,7 @@ sources:
 
 # Saint Wench
 
-*Original play · opened 02 January 1933 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 02 January 1933 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -280,12 +325,13 @@ sources:
 | --- | --- |
 | Opened | 1933-01-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-01-31 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -298,17 +344,22 @@ No pre-Broadway engagement recorded.
 | A Blind Girl | Lorraine Jailet |
 | A Bottle Woman | Florence Gerald |
 | A Boy With Devils | John Drew Colt |
+| A Man With a Curved Spine; Guardsman | John Burke |
 | A Man With a Twisted Foot | J Francis Robertson |
+| A Man with a Twisted Foot | James Francis Robertson |
 | A Man With Wooden Limbs | Frank Diaz |
 | A Poppy Eater | Paula MacLean |
 | A Voyager From Caspia | Wilfred Clarke |
 | Acolyte | Harry Mckean |
 | Acolyte | Rene Poucil |
+| Acolyte | Master Harry McKean |
+| Acolyte | Master Rene Poucil |
 | Archbishop | John Krikoff |
 | Councilman Nikola | Philip Lord |
 | Guardsman | John Burke |
 | Ilika | Thomas Hamilton |
 | Jena Tzigardis | Jennings Hine |
+| Jena Tzigardis | Mrs. Jennings Hine |
 | Josef Tzigardis | Russell Hardie |
 | Kristan, the Wolf | Edward Leiter |
 | Mara Nikolaivna | Helen Menken |
@@ -326,6 +377,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -334,18 +389,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles Hopkins |
 | director (staging) | Charles Hopkins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Robert Redington Sharpe |
 | scenic designer | Robert Redington Sharpe |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Helen Menken |
 | producer | Helen Menken |
 
 ## Stage Crew
@@ -360,6 +418,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Colton |
 | playwright | John Colton |
 
 ## Box Office
@@ -380,7 +439,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

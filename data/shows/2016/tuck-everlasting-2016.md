@@ -14,7 +14,7 @@ dates:
   closing: "2016-05-29"
 counts:
   previews: null
-  performances: 0
+  performances: 39
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -233,7 +233,119 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mother"
+      performer: "Valerie Wright"
+      person_id: "106637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man in the Yellow Suit"
+      performer: "Terrence Mann"
+      person_id: "103492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ben Cook"
+      person_id: "9159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sharrod Williams"
+      person_id: "99566"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Callie Carter"
+      person_id: "14009"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Man in the Yellow Suit; Constable Joe"
+      performer: "Christopher Gurr"
+      person_id: "18086"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Jesse Tuck; Hugo"
+      performer: "Matt Meigs"
+      person_id: "76611"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Mae Tuck; Mother"
+      performer: "Heather Parcells"
+      person_id: "44884"
+      covers: null
+      start: null
+      end: null
+    - character: "Winnie Foster"
+      performer: "Elizabeth Margaret Crawford"
+      person_id: "pbp-elizabethmargaretcrawford"
+      covers: null
+      start: null
+      end: null
+    - character: "Winnie Foster"
+      performer: "Brooklyn Shuck"
+      person_id: "13082"
+      covers: null
+      start: null
+      end: null
+    - character: "Jesse Tuck; Hugo"
+      performer: "Ben Cook"
+      person_id: "9159"
+      covers: null
+      start: null
+      end: null
+    - character: "Mae Tuck; Nana"
+      performer: "Kathy Voytko"
+      person_id: "62738"
+      covers: null
+      start: null
+      end: null
+    - character: "Angus Tuck; Constable Joe"
+      performer: "Timothy J Alex"
+      person_id: "105069"
+      covers: null
+      start: null
+      end: null
+    - character: "Angus Tuck; Man in the Yellow Suit"
+      performer: "Justin Patterson"
+      person_id: "61589"
+      covers: null
+      start: null
+      end: null
+    - character: "Miles Tuck"
+      performer: "Brandon Espinoza"
+      person_id: "12649"
+      covers: null
+      start: null
+      end: null
+    - character: "Miles Tuck"
+      performer: "Neil Haskell"
+      person_id: "84130"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother"
+      performer: "Jessica Lee Goldyn"
+      person_id: "55178"
+      covers: null
+      start: null
+      end: null
+    - character: "Nana"
+      performer: "Jennifer Smith"
+      person_id: "54606"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -249,10 +361,66 @@ people:
       role: "lyricist"
       name: "Nathan Tysen"
       person_id: "83952"
+    - department: "music"
+      role: "Music Director"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Conductor"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Nils-Petter Ankarblom"
+      person_id: "pbp-nilspetterankarblom"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Chris Miller"
+      person_id: "17742"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Orchestrations"
+      name: "John Clancy"
+      person_id: "57126"
     - department: "direction"
       role: "director"
       name: "Casey Nicholaw"
       person_id: "15244"
+    - department: "direction"
+      role: "Director"
+      name: "Casey Nicholaw"
+      person_id: "15244"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Casey Nicholaw"
+      person_id: "15244"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Patrick Wetzel"
+      person_id: "87275"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Stacey Todd Holt"
+      person_id: "100750"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Unkledave's Fight House"
+      person_id: "106441"
+    - department: "direction"
+      role: "Fight Director"
+      name: "David Anzuelo"
+      person_id: "pbp-davidanzuelo"
     - department: "design"
       role: "sound design"
       name: "Brian Ronan"
@@ -269,6 +437,66 @@ people:
       role: "scenic designer"
       name: "Walt Spangler"
       person_id: "108898"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Walt Spangler"
+      person_id: "108898"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair Design"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Milagros Medina Cerdeira"
+      person_id: "79680"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Mary Hamrick"
+      person_id: "75835"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Cody Spencer"
+      person_id: "19254"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Adrienne Clare Wasserman"
+      person_id: "pbp-adrienneclarewasserman"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "James Nguyen"
+      person_id: "pbp-jamesnguyen"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Alexander Cole Gottlieb"
+      person_id: "pbp-alexandercolegottlieb"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Robert Sambrato"
+      person_id: "pbp-robertsambrato"
+    - department: "design"
+      role: "Assistant Hair Designer"
+      name: "Sarah Levine"
+      person_id: "pbp-sarahlevine"
   producers:
     - role: "producer"
       name: "Jack Thomas"
@@ -276,8 +504,112 @@ people:
     - role: "executive producer"
       name: "Sara Skolnick"
       person_id: "98666"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Grove Entertainment"
+      person_id: "pbp-groveentertainment"
+    - role: "Producer"
+      name: "Arlene Scanlan &amp; Michael Jackowitz"
+      person_id: "pbp-arlenescanlanampmichaeljackowitz"
+    - role: "Producer"
+      name: "Howard &amp; Janet Kagan"
+      person_id: "pbp-howardampjanetkagan"
+    - role: "Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Samira Nanda"
+      person_id: "pbp-samirananda"
+    - role: "Producer"
+      name: "Matthew C. Blank"
+      person_id: "pbp-matthewcblank"
+    - role: "Producer"
+      name: "Laurie Glodowski/Susan Daniels"
+      person_id: "pbp-laurieglodowskisusandaniels"
+    - role: "Producer"
+      name: "Joan Jhett Productions/Gabrielle Hanna &amp; Marcy Feller"
+      person_id: "pbp-joanjhettproductionsgabriellehannaampmarcyfeller"
+    - role: "Producer"
+      name: "Patti Maurer/Bev Tannenbaum/Sunshine Productions/Karen Humphries Sallick"
+      person_id: "pbp-pattimaurerbevtannenbaumsunshineproductionskarenhumphriessal"
+    - role: "Producer"
+      name: "Rich Entertainment Group/Jeremiah J. Harris/Darren P. Deverna/AC Orange International LLC"
+      person_id: "pbp-richentertainmentgroupjeremiahjharrisdarrenpdevernaacorangei"
+    - role: "Producer"
+      name: "Warner/Chappell Music/Linda G. Scott"
+      person_id: "pbp-warnerchappellmusiclindagscott"
+    - role: "Producer"
+      name: "Late Life Love Productions/Alexis Fund"
+      person_id: "pbp-latelifeloveproductionsalexisfund"
+    - role: "Producer"
+      name: "Fakston Productions/Kyle Fisher"
+      person_id: "pbp-fakstonproductionskylefisher"
+    - role: "Producer"
+      name: "Jack Thomas/Caduceus Productions"
+      person_id: "pbp-jackthomascaduceusproductions"
+    - role: "Producer"
+      name: "Barry M Brown"
+      person_id: "8562"
+    - role: "Executive Producer"
+      name: "Sara Skolnick"
+      person_id: "98666"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Holly R. Coombs"
+      person_id: "pbp-hollyrcoombs"
+    - role: "Stage Manager"
+      name: "McKenzie Murphy"
+      person_id: "pbp-mckenziemurphy"
+    - role: "Assistant Stage Manager"
+      name: "Andrea Saraffian"
+      person_id: "4600"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Nils-Petter Ankarblom"
+      person_id: "pbp-nilspetterankarblom"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Dave Noland"
+      person_id: "21433"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Aaron Heick"
+      person_id: "479"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Tony Kadleck"
+      person_id: "105910"
+      chair: null
+    - instrument: "Drums"
+      performer: "Trey Files"
+      person_id: "106154"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Shane Shanahan"
+      person_id: "pbp-shaneshanahan"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Marco Paguia"
+      person_id: "72206"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Alec Berlin"
+      person_id: "2381"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jeff Allen"
+      person_id: "pbp-jeffallen"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Christopher Cardona"
+      person_id: "pbp-christophercardona"
+      chair: null
+    - instrument: "Cello"
+      performer: "Clarice Jensen"
+      person_id: "pbp-claricejensen"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -367,12 +699,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -410,8 +739,9 @@ Tuck Everlasting is a musical based upon the American children's novel Tuck Ever
 | --- | --- |
 | Opened | 2016-04-26 |
 | Previewed from | 2016-03-31 |
+| Previews | unknown |
 | Closed | 2016-05-29 |
-| Performances | unknown |
+| Performances | 39 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
@@ -446,12 +776,16 @@ No pre-Broadway engagement recorded.
 | Ensemble | Marco Schittone |
 | Ensemble | Matt Meigs |
 | Ensemble | Neil Haskell |
+| Ensemble | Ben Cook |
 | Ensemble | Benjamin Cook |
+| Ensemble | Sharrod Williams |
 | Hugo | Michael Wartella |
 | Jesse Tuck | Andrew Keenan Bolger |
 | Mae Tuck | Carolee Carmello |
 | Main in the Yellow Suit | Terrence Mann |
+| Man in the Yellow Suit | Terrence Mann |
 | Miles Tuck | Robert Lenzi |
+| Mother | Valerie Wright |
 | Nana | Pippa Pearthree |
 | Winnie Foster | Sarah Charles Lewis |
 
@@ -459,12 +793,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angus Tuck; Constable Joe | Timothy J Alex | Understudy/Swing |
+| Angus Tuck; Man in the Yellow Suit | Justin Patterson | Understudy/Swing |
+| Jesse Tuck; Hugo | Ben Cook | Understudy/Swing |
+| Mae Tuck; Nana | Kathy Voytko | Understudy/Swing |
+| Miles Tuck | Brandon Espinoza | Understudy/Swing |
+| Miles Tuck | Neil Haskell | Understudy/Swing |
+| Mother | Jessica Lee Goldyn | Understudy/Swing |
+| Nana | Jennifer Smith | Understudy/Swing |
+| Swing | Callie Carter | Understudy/Swing |
+| Swing; Jesse Tuck; Hugo | Matt Meigs | Understudy/Swing |
+| Swing; Mae Tuck; Mother | Heather Parcells | Understudy/Swing |
+| Swing; Man in the Yellow Suit; Constable Joe | Christopher Gurr | Understudy/Swing |
+| Winnie Foster | Brooklyn Shuck | Understudy/Swing |
+| Winnie Foster | Elizabeth Margaret Crawford | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Music Director | Nils-Petter Ankarblom |
+| Conductor | Mary Mitchell Campbell |
+| Dance Music Arrangements | David Chase |
+| Music Director | Mary Mitchell Campbell |
+| Musical Supervisor | Mary Mitchell Campbell, Robert Berman |
+| Orchestrations | John Clancy |
+| Vocal Arrangements | Chris Miller |
 | composer | Chris Miller |
 | lyricist | Nathan Tysen |
 | orchestrations | John Clancy |
@@ -473,12 +833,30 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Stacey Todd Holt |
+| Associate Director | Patrick Wetzel |
+| Choreographer | Casey Nicholaw |
+| Director | Casey Nicholaw |
+| Fight Director | David Anzuelo, Unkledave's Fight House |
 | director | Casey Nicholaw |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Adrienne Clare Wasserman, Alexander Cole Gottlieb, James Nguyen |
+| Assistant Hair Designer | Sarah Levine |
+| Assistant Lighting Designer | Robert Sambrato |
+| Associate Costume Designer | Sky Switser |
+| Associate Lighting Designer | Anthony Pearson |
+| Associate Scenic Designer | Mary Hamrick |
+| Associate Sound Designer | Cody Spencer |
+| Costume Design | Gregg Barnes |
+| Hair Design | Josh Marquette |
+| Lighting Design | Kenneth Posner |
+| Makeup Design | Milagros Medina Cerdeira |
+| Scenic Design | Walt Spangler |
+| Sound Design | Brian Ronan |
 | costume design | Gregg Barnes |
 | lighting designer | Kenneth Posner |
 | scenic designer | Walt Spangler |
@@ -488,6 +866,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Jason Haft |
+| Associate General Manager | Jalaina Ross |
+| Casting | Bethany Knox, Telsey + Company |
+| Company Manager | Thom Clay |
+| Executive Producer | Sara Skolnick |
+| General Press Representative | Print Shop PR |
+| Marketing Direction | Type A Marketing |
+| Press Representative | Claire Wojciechowski, Matt Ross, Nancy Alligood, Nicole Capatasto |
+| Producer | Arlene Scanlan &amp; Michael Jackowitz, Barry M Brown, Broadway+Across+America, Fakston Productions/Kyle Fisher, Grove Entertainment, Howard &amp; Janet Kagan, Jack Thomas/Caduceus Productions, Jeffrey A. Sine, Joan Jhett Productions/Gabrielle Hanna &amp; Marcy Feller, Late Life Love Productions/Alexis Fund, Laurie Glodowski/Susan Daniels, Matthew C. Blank, Patti Maurer/Bev Tannenbaum/Sunshine Productions/Karen Humphries Sallick, Rich Entertainment Group/Jeremiah J. Harris/Darren P. Deverna/AC Orange International LLC, Samira Nanda, Warner/Chappell Music/Linda G. Scott |
 | casting | Telsey + Company |
 | executive producer | Sara Skolnick |
 | general manager | Foresight Theatrical |
@@ -495,16 +883,44 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Andrea Saraffian |
+| Production Stage Manager | Holly R. Coombs |
+| Stage Manager | McKenzie Murphy |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Jeff Allen |
+| Cello | Clarice Jensen |
+| Drums | Trey Files |
+| Guitar | Alec Berlin |
+| Keyboards | Marco Paguia, Nils-Petter Ankarblom |
+| Percussion | Shane Shanahan |
+| Reeds | Aaron Heick, Dave Noland |
+| Trumpet | Tony Kadleck |
+| Violin/Viola | Christopher Cardona |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Matt Meigs |
+| Based on the novel <i>Tuck Everlasting</i> by | Natalie Babbitt |
+| Book | Claudia Shear, Tim Federle |
+| Dance Captain | Callie Carter |
+| Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
+| General Management | Foresight Theatrical |
+| Lyrics | Nathan Tysen |
+| Music | Chris Miller |
+| Music Coordinator | Antoine Silverman |
+| Music Copyist | Anne Kaye, Doug Houston, Kaye Houston Music |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
+| Regional Premiere | Alliance Theatre |
+| Special Effect Creatures by | Legacy Effects |
 | book | Claudia Shear |
 | bookwriter | Claudia Shear |
 | lyrics | Nathan Tysen |
@@ -558,13 +974,9 @@ The Man in the Yellow Suit blackmails the Fosters into signing over ownership of
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

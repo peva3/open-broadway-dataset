@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-12-24"
-  closing: null
+  closing: "1929-03-01"
 counts:
   previews: null
   performances: 96
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1928-12-24"
-      end: null
+      end: "1929-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marjorie"
+      performer: "Sylvia Regan"
+      person_id: "102710"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,10 +150,17 @@ people:
       role: "director (staging)"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Staging"
+      name: "George Abbott"
+      person_id: "38274"
   producers:
     - role: "producer"
       name: "H S Kraft"
       person_id: "42715"
+    - role: "Producer"
+      name: "HS Kraft"
+      person_id: "42821"
   crew: []
   orchestra: []
   replacements: []
@@ -183,7 +197,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -213,12 +226,13 @@ sources:
 | --- | --- |
 | Opened | 1928-12-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-03-01 |
 | Performances | 96 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -235,6 +249,7 @@ No pre-Broadway engagement recorded.
 | Herbert Schwitzky | Harold Waldridge |
 | Jake Harris | William E Morris |
 | Marjorie | Sylvia Hoffman |
+| Marjorie | Sylvia Regan |
 | Mr. Finkel | Wilton C Herman |
 | Mr. Schlossberg | Martin Malloy |
 | Mrs. Finkel | Paula Walter |
@@ -250,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -258,6 +277,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Abbott |
 | director (staging) | George Abbott |
 
 ## Design
@@ -268,6 +288,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | HS Kraft |
 | producer | H S Kraft |
 
 ## Stage Crew
@@ -282,6 +303,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bella Spewack, Sam Spewack |
 | playwright | Bella Spewack |
 
 ## Box Office
@@ -302,7 +324,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

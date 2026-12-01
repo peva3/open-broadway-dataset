@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1944-10-25"
       end: "1945-03-10"
@@ -142,6 +142,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Senator Phil Ford"
+      performer: "Ralph W Chambers"
+      person_id: "91214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ronald Stevens"
+      performer: "William Redfield"
+      person_id: "111368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective"
+      performer: "Clifford Dunstan"
+      person_id: "19072"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,11 +171,22 @@ people:
       role: "director (staging)"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Staging"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
+  producers:
+    - role: "Producer"
+      name: "George Abbott"
+      person_id: "38274"
   crew: []
   orchestra: []
   replacements: []
@@ -212,7 +244,7 @@ sources:
 
 # Snafu
 
-*Original play · opened 25 October 1944 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 25 October 1944 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -220,11 +252,12 @@ sources:
 | --- | --- |
 | Opened | 1944-10-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-03-10 |
 | Performances | 158 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -242,6 +275,7 @@ No pre-Broadway engagement recorded.
 | Ben Stevens | Russell Hardie |
 | Col. West | Winfield Smith |
 | Detective | Cliff Dunstan |
+| Detective | Clifford Dunstan |
 | Josephina | Eugenia Delarova |
 | Kate Hereford | Bethel Leslie |
 | Laura Jessup | Patricia Kirkland |
@@ -250,13 +284,19 @@ No pre-Broadway engagement recorded.
 | Mr. Taylor | John Souther |
 | Mrs. Garrett | Ann Dere |
 | Pfc. Danny Baker | Dort Clark |
+| Ronald Stevens | William Redfield |
 | Ronald Stevens | Billy Redfield |
+| Senator Phil Ford | Ralph W Chambers |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -266,17 +306,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Abbott |
 | director (staging) | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | George Abbott |
 
 ## Stage Crew
 
@@ -290,6 +334,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harold Buchman, Louis Solomon |
 | playwright | Louis Solomon |
 
 ## Box Office

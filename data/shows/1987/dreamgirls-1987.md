@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-06-22"
   opening: "1987-06-28"
   closing: "1987-11-29"
 counts:
-  previews: null
+  previews: 7
   performances: 177
   intermissions: 1
 runtime_minutes: null
@@ -262,7 +262,262 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Sharon Catherine Brown"
+      person_id: "99517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michelle Morris; One of \"The Stepp Sisters\""
+      performer: "Susan Beaubian"
+      person_id: "102028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave; Ensemble; TV Stage Manager"
+      performer: "Stephen Bourneuf"
+      person_id: "101208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlene; Ensemble; One of \"Les Style\""
+      performer: "Yvette Cason"
+      person_id: "112369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Frank"
+      performer: "Tim Cassidy"
+      person_id: "104928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of \"Little Albert and the Tru-Tones\"; One of \"The Five Tuxedoes\"; One of \"The James Early Band\""
+      performer: "Robert Clater"
+      person_id: "93887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of \"Little Albert and the Tru-Tones\"; One of \"The Five Tuxedoes\"; One of \"The James Early Band\""
+      performer: "Bobby Daye"
+      person_id: "12268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Film Executive; One of \"Little Albert and the Tru-Tones\"; One of \"The Five Tuxedoes\"; One of \"The James Early Band\""
+      performer: "Matthew Dickens"
+      person_id: "76681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of \"Little Albert and the Tru-Tones\"; One of \"The Five Tuxedoes\"; One of \"The James Early Band\""
+      performer: "Germaine Edwards"
+      person_id: "40067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl; Ensemble; Film Executive; One of \"Little Albert and the Tru-Tones\"; One of \"The Five Tuxedoes\"; One of \"The James Early Band\""
+      performer: "Robert Fowler"
+      person_id: "94118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of \"Les Style\"; One of \"The Stepp Sisters\""
+      performer: "Rhetta Hughes"
+      person_id: "92368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Joanne; One of \"Les Style\""
+      performer: "Lynda McConnell"
+      person_id: "70379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Wayne"
+      performer: "Milton Craig Nealy"
+      person_id: "80065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jerry; Security Guard; Tiny Joe Dixon"
+      performer: "Leonard Piggee"
+      person_id: "66435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Thunder Early"
+      performer: "Herbert Lee Rawlings, Jr."
+      person_id: "pbp-herbertleerawlingsjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of \"Les Style\"; One of \"The Stepp Sisters\""
+      performer: "LaChanze"
+      person_id: "64465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mr. Morgan; The M.C."
+      performer: "Vernon Spencer"
+      person_id: "107018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dwight; Ensemble; Film Executive; One of \"The James Early Band\""
+      performer: "David Thomé"
+      person_id: "22343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of \"The Sweethearts\""
+      performer: "Shirley Tripp"
+      person_id: "99960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of \"The Stepp Sisters\"; One of \"The Sweethearts\""
+      performer: "Loraine Velez"
+      person_id: "68518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna Burke; Ensemble"
+      performer: "Fuschia Walker"
+      person_id: "37244"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Charlene; Edna Burke; Joanne; Lorrell Robinson; One of \"The Sweethearts\""
+      performer: "Brenda Braxton"
+      person_id: "12704"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Carl; Dwight; James Thunder Early; Mr. Morgan; Security Guard; TV Stage Manager; The M.C.; Tiny Joe Dixon; Wayne"
+      performer: "Phillip Gilmore"
+      person_id: "89911"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Charlene; Edna Burke; Joanne; One of \"The Sweethearts\""
+      performer: "Graciela Simpson"
+      person_id: "41749"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Carl; Frank; Security Guard; Tiny Joe Dixon"
+      performer: "Darryl Tribble"
+      person_id: "21351"
+      covers: null
+      start: null
+      end: null
+    - character: "Deena Jones; Lorrell Robinson"
+      performer: "Susan Beaubian"
+      person_id: "102028"
+      covers: null
+      start: null
+      end: null
+    - character: "Effie Melody White"
+      performer: "Yvette Cason"
+      person_id: "112369"
+      covers: null
+      start: null
+      end: null
+    - character: "Dave"
+      performer: "Tim Cassidy"
+      person_id: "104928"
+      covers: null
+      start: null
+      end: null
+    - character: "Dwight; Wayne"
+      performer: "Robert Clater"
+      person_id: "93887"
+      covers: null
+      start: null
+      end: null
+    - character: "C.C. White"
+      performer: "Bobby Daye"
+      person_id: "12268"
+      covers: null
+      start: null
+      end: null
+    - character: "Lorrell Robinson"
+      performer: "Rhetta Hughes"
+      person_id: "92368"
+      covers: null
+      start: null
+      end: null
+    - character: "Deena Jones; Michelle Morris"
+      performer: "Lynda McConnell"
+      person_id: "70379"
+      covers: null
+      start: null
+      end: null
+    - character: "Curtis Taylor, Jr.; James Thunder Early; Jerry; Marty; The M.C."
+      performer: "Milton Craig Nealy"
+      person_id: "80065"
+      covers: null
+      start: null
+      end: null
+    - character: "Marty"
+      performer: "Leonard Piggee"
+      person_id: "66435"
+      covers: null
+      start: null
+      end: null
+    - character: "Deena Jones; Michelle Morris"
+      performer: "LaChanze"
+      person_id: "64465"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerry; Marty"
+      performer: "Vernon Spencer"
+      person_id: "107018"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank"
+      performer: "David Thomé"
+      person_id: "22343"
+      covers: null
+      start: null
+      end: null
+    - character: "Effie Melody White"
+      performer: "Arnetia Walker"
+      person_id: "6684"
+      covers: null
+      start: null
+      end: null
+    - character: "Effie Melody White"
+      performer: "Fuschia Walker"
+      person_id: "37244"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -278,6 +533,30 @@ people:
       role: "composer"
       name: "Henry Krieger"
       person_id: "46221"
+    - department: "music"
+      role: "Musical Director"
+      name: "Marc Falcone"
+      person_id: "pbp-marcfalcone"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Jeff Conrad"
+      person_id: "pbp-jeffconrad"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Beth Williams"
+      person_id: "10352"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Cleavant Derricks"
+      person_id: "18944"
     - department: "direction"
       role: "choreographer"
       name: "Michael Bennett"
@@ -286,6 +565,22 @@ people:
       role: "choreographer (co-choreographer)"
       name: "Michael Peters"
       person_id: "79062"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "Co-Choreographer"
+      name: "Michael Peters"
+      person_id: "79062"
+    - department: "direction"
+      role: "Assistant to the Choreographers"
+      name: "Karen Burke"
+      person_id: "61762"
     - department: "design"
       role: "sound designer"
       name: "Otts Munderloh"
@@ -302,15 +597,59 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Styles"
+      name: "Ted Azar"
+      person_id: "103171"
   producers:
     - role: "producer"
       name: "Irving Siders"
       person_id: "48805"
+    - role: "Original Producer on Broadway"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - role: "Original Producer on Broadway"
+      name: "Bob Avian"
+      person_id: "11920"
+    - role: "Producer"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Producer"
+      name: "Irving Siders"
+      person_id: "48805"
+    - role: "Original Producer on Broadway"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
     - role: "production stage manager"
       name: "Peter B Mumford"
       person_id: "89005"
     - role: "stage manager"
+      name: "Robert B Gould"
+      person_id: "93713"
+    - role: "Production Stage Manager"
+      name: "Peter B Mumford"
+      person_id: "89005"
+    - role: "Stage Manager"
+      name: "Thomas A Bartlett"
+      person_id: "104319"
+    - role: "Stage Manager"
       name: "Robert B Gould"
       person_id: "93713"
   orchestra: []
@@ -403,11 +742,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -446,7 +782,8 @@ Staged with a mostly African-American cast and originally starring Jennifer Holl
 | Field | Value |
 | --- | --- |
 | Opened | 1987-06-28 |
-| Previewed from | — |
+| Previewed from | 1987-06-22 |
+| Previews | 7 |
 | Closed | 1987-11-29 |
 | Performances | 177 |
 | Intermissions | 1 |
@@ -463,28 +800,48 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | C.C. White | Kevyn Morrow |
+| Carl; Ensemble; Film Executive; One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes"; One of "The James Early Band" | Robert Fowler |
 | Charlene | Yvette Louise Cason |
+| Charlene; Ensemble; One of "Les Style" | Yvette Cason |
 | Curtis Taylor, Jr. | Weyman Thompson |
 | Dave & The Sweethearts | Stephen Bourneuf |
 | Dave & The Sweethearts | Lorraine Velez |
+| Dave; Ensemble; TV Stage Manager | Stephen Bourneuf |
 | Deena Jones | Alisa Gyse |
+| Dwight; Ensemble; Film Executive; One of "The James Early Band" | David Thomé |
 | Edna Burke | Fuschia Walker |
+| Edna Burke; Ensemble | Fuschia Walker |
 | Effie Melody White | Lillias White |
 | Ensemble | Vernon Spencer |
 | Ensemble | Germaine Edwards |
 | Ensemble | Shirley Tripp |
+| Ensemble; Film Executive; One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes"; One of "The James Early Band" | Matthew Dickens |
+| Ensemble; Frank | Tim Cassidy |
+| Ensemble; Jerry; Security Guard; Tiny Joe Dixon | Leonard Piggee |
+| Ensemble; Joanne; One of "Les Style" | Lynda McConnell |
+| Ensemble; Mr. Morgan; The M.C. | Vernon Spencer |
+| Ensemble; One of "Les Style"; One of "The Stepp Sisters" | LaChanze |
+| Ensemble; One of "Les Style"; One of "The Stepp Sisters" | Rhetta Hughes |
+| Ensemble; One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes"; One of "The James Early Band" | Bobby Daye |
+| Ensemble; One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes"; One of "The James Early Band" | Germaine Edwards |
+| Ensemble; One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes"; One of "The James Early Band" | Robert Clater |
+| Ensemble; One of "The Sweethearts" | Shirley Tripp |
+| Ensemble; Wayne | Milton Craig Nealy |
 | Film Executive | Stephen Terrell |
 | Frank | Tim Cassidy |
 | James Thunder Early | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| James Thunder Early | Herbert Lee Rawlings, Jr. |
 | Jerry | Leonard Piggee |
 | Joanne | Lynda McConnell |
 | Little Albert & The Tru-Tones | Harold Perrineau |
 | Lorrell Robinson | Arnetia Walker |
 | Marty | Roy L Jones |
+| Michelle Morris; One of "The Stepp Sisters" | Susan Beaubian |
 | One of "Little Albert and the Tru-Tones" | Bobby Daye |
 | One of "Little Albert and the Tru-Tones" | Robert Clater |
 | One of "The James Early Band" | David Thomé |
 | One of "The Stepp Sisters" | Rhetta Hughes |
+| One of "The Stepp Sisters"; One of "The Sweethearts" | Loraine Velez |
 | One of "The Sweethearts" | Loraine Velez |
 | Performer | Brenda Braxton |
 | Performer | Darryl Eric Tribble |
@@ -494,18 +851,47 @@ No pre-Broadway engagement recorded.
 | The James Early Band | Robert Fowler |
 | The Stepp Sisters | Susan Beaubian |
 | The Stepp Sisters | R Lachanze Sapp |
+| Unnamed role | Sharon Catherine Brown |
 | Wayne | Milton Craig Nealy |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| C.C. White | Bobby Daye | Understudy/Swing |
+| Curtis Taylor, Jr.; James Thunder Early; Jerry; Marty; The M.C. | Milton Craig Nealy | Understudy/Swing |
+| Dave | Tim Cassidy | Understudy/Swing |
+| Deena Jones; Lorrell Robinson | Susan Beaubian | Understudy/Swing |
+| Deena Jones; Michelle Morris | LaChanze | Understudy/Swing |
+| Deena Jones; Michelle Morris | Lynda McConnell | Understudy/Swing |
+| Dwight; Wayne | Robert Clater | Understudy/Swing |
+| Effie Melody White | Yvette Cason | Understudy/Swing |
+| Effie Melody White | Fuschia Walker | Understudy/Swing |
+| Effie Melody White | Arnetia Walker | Understudy/Swing |
+| Frank | David Thomé | Understudy/Swing |
+| Jerry; Marty | Vernon Spencer | Understudy/Swing |
+| Lorrell Robinson | Rhetta Hughes | Understudy/Swing |
+| Marty | Leonard Piggee | Understudy/Swing |
+| Swing; Carl; Dwight; James Thunder Early; Mr. Morgan; Security Guard; TV Stage Manager; The M.C.; Tiny Joe Dixon; Wayne | Phillip Gilmore | Understudy/Swing |
+| Swing; Carl; Frank; Security Guard; Tiny Joe Dixon | Darryl Tribble | Understudy/Swing |
+| Swing; Charlene; Edna Burke; Joanne; Lorrell Robinson; One of "The Sweethearts" | Brenda Braxton | Understudy/Swing |
+| Swing; Charlene; Edna Burke; Joanne; One of "The Sweethearts" | Graciela Simpson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Beth Williams, Jeff Conrad |
+| Music Orchestrations | Harold Wheeler |
+| Musical Director | Marc Falcone |
+| Musical Supervisor | Harold Wheeler |
+| Vocal Arrangements | Cleavant Derricks |
 | assistant conductor | Beth Fremgen |
 | composer | Henry Krieger |
 | vocal music arranger | Cleavant Derricks |
@@ -514,6 +900,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Choreographers | Karen Burke |
+| Choreographer | Michael Bennett |
+| Co-Choreographer | Michael Peters |
+| Director | Michael Bennett |
 | choreographer | Michael Bennett |
 | choreographer (co-choreographer) | Michael Peters |
 
@@ -521,6 +911,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Styles | Ted Azar |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Robin Wagner |
+| Sound Design | Otts Munderloh |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Tharon Musser |
 | scenic designer | Robin Wagner |
@@ -530,6 +925,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff Associates |
+| Company Manager | Allan Williams, Beth Williams |
+| General Manager | Joey Parnes, Marvin A. Krauss Associates |
+| New York Press Representative | Fred Nathan &amp; Associates |
+| Original Producer on Broadway | Bob Avian, Michael Bennett, The Shubert Organization |
+| Press Representative International Tour | Norman Zagier |
+| Producer | Irving Siders, Marvin A Krauss |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | company manager | Allan Williams |
@@ -540,6 +943,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter B Mumford |
+| Stage Manager | Robert B Gould, Thomas A Bartlett |
 | production stage manager | Peter B Mumford |
 | stage manager | Robert B Gould |
 
@@ -551,6 +956,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Tom Eyen |
+| Dance Captain | Brenda Braxton |
+| Lyrics | Tom Eyen |
+| Music | Henry Krieger |
+| Musical Coordinator | Yolanda Segovia |
+| Originally Produced on Broadway | David Geffen |
+| Production Supervisor | Bob Avian |
+| Technical Coordinator | Arthur P Siccardi |
 | bookwriter | Tom Eyen |
 | dance captain | Brenda Braxton |
 | musical coordinator | Yolanda Segovia |
@@ -598,13 +1011,9 @@ Strongly determined to make his Black singers household names, Curtis transforms
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

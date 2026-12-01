@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-03-01"
-  closing: null
+  closing: "1935-03-17"
 counts:
   previews: null
   performances: 0
@@ -22,7 +22,7 @@ venues:
     - name: "Adelphi Theatre"
       city: "New York"
       start: "1935-03-01"
-      end: null
+      end: "1935-03-17"
       note: null
   pre_broadway:
     flagged: false
@@ -38,8 +38,16 @@ people:
       role: "composer"
       name: "Franz Liszt"
       person_id: "36253"
+    - department: "music"
+      role: "Composer"
+      name: "Franz Liszt"
+      person_id: "36253"
     - department: "direction"
       role: "choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
+    - department: "direction"
+      role: "Choreographer"
       name: "George Balanchine"
       person_id: "38332"
     - department: "design"
@@ -50,10 +58,21 @@ people:
       role: "scenic designer"
       name: "Gaston Longchamp"
       person_id: "37798"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Gaston Longchamp"
+      person_id: "37798"
+    - department: "design"
+      role: "Costume Design"
+      name: "Franklin Watkins"
+      person_id: "36205"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The American Ballet Company"
+      person_id: "pbp-theamericanballetcompany"
   crew: []
   orchestra: []
   replacements: []
@@ -91,7 +110,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -122,12 +140,13 @@ sources:
 | --- | --- |
 | Opened | 1935-03-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-03-17 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Adelphi Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -141,22 +160,30 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Franz Liszt |
 | composer | Franz Liszt |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Balanchine |
 | choreographer | George Balanchine |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Franklin Watkins |
+| Scenic Designer | Gaston Longchamp |
 | costume designer | Franklin Watkins |
 | scenic designer | Gaston Longchamp |
 
@@ -164,6 +191,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The American Ballet Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -196,7 +224,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

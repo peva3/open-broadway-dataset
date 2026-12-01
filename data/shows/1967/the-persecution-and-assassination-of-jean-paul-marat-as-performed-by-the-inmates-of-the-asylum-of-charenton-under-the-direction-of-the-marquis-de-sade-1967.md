@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-12-27"
   opening: "1967-01-03"
   closing: "1967-02-25"
 counts:
-  previews: null
+  previews: 8
   performances: 55
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1967-01-03"
       end: "1967-02-25"
@@ -191,6 +191,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Herald"
+      performer: "Douglass Watson"
+      person_id: "25774"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -207,8 +214,16 @@ people:
       role: "composer (incidental music)"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Richard Peaslee"
+      person_id: "93038"
     - department: "direction"
       role: "director"
+      name: "Donald Driver"
+      person_id: "24226"
+    - department: "direction"
+      role: "Director"
       name: "Donald Driver"
       person_id: "24226"
     - department: "design"
@@ -223,10 +238,25 @@ people:
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lewis Brown"
+      person_id: "67000"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Zev Bufman"
       person_id: "112585"
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
   crew: []
   orchestra: []
   replacements: []
@@ -263,7 +293,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -284,19 +313,20 @@ sources:
 
 # The Persecution and Assassination of Jean-Paul Marat as Performed by the Inmates of the Asylum of Charenton under the Direction of the Marquis de Sade
 
-*Revival production · opened 03 January 1967 at the Majestic Theatre (Broadway), New York*
+*Revival production · opened 03 January 1967 at the Majestic Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1967-01-03 |
-| Previewed from | — |
+| Previewed from | 1966-12-27 |
+| Previews | 8 |
 | Closed | 1967-02-25 |
 | Performances | 55 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -312,6 +342,7 @@ No pre-Broadway engagement recorded.
 | Deuperret | Jered Barclay |
 | Father | Peter Blaxill |
 | Herald | Douglas Watson |
+| Herald | Douglass Watson |
 | Jean-Paul Marat | Dennis Patrick |
 | Kokol | Gerard Russak |
 | Lavoisier | Allan Louw |
@@ -337,10 +368,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Richard Peaslee |
 | composer | Richard Peaslee |
 | composer (incidental music) | Richard Peaslee |
 | lyricist | Peter Weiss |
@@ -349,12 +385,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Donald Driver |
 | director | Donald Driver |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lewis Brown |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Edward Burbridge |
 | costume designer | Lewis Brown |
 | lighting designer | Martin Aronstein |
 | scenic designer | Edward Burbridge |
@@ -363,6 +403,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Seymour Krawitz |
+| Producer | Zev Buffman |
 | press representative | Seymour Krawitz |
 | producer | Zev Bufman |
 
@@ -376,7 +418,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Peter Weiss |
 
 ## Box Office
 
@@ -396,7 +440,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

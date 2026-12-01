@@ -101,6 +101,10 @@ people:
       role: "director (staging)"
       name: "Coby Ruskin"
       person_id: "19244"
+    - department: "direction"
+      role: "Staging"
+      name: "Coby Ruskin"
+      person_id: "19244"
     - department: "design"
       role: "scenic designer"
       name: "Charles Elson"
@@ -109,8 +113,19 @@ people:
       role: "costume designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
   producers:
     - role: "producer"
+      name: "Bea Lawrence"
+      person_id: "8715"
+    - role: "Producer"
       name: "Bea Lawrence"
       person_id: "8715"
   crew: []
@@ -178,6 +193,7 @@ sources:
 | --- | --- |
 | Opened | 1948-02-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-02-04 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -209,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -217,12 +237,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Coby Ruskin |
 | director (staging) | Coby Ruskin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff |
+| Scenic Design | Charles Elson |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Charles Elson |
 
@@ -230,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Bea Lawrence |
 | producer | Bea Lawrence |
 
 ## Stage Crew
@@ -244,6 +268,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Michael Sayers |
 | playwright | Michael Sayers |
 
 ## Box Office

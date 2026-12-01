@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-09-25"
   opening: "1967-09-28"
   closing: "1967-09-30"
 counts:
-  previews: null
+  previews: 4
   performances: 4
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1967-09-28"
       end: "1967-09-30"
@@ -80,6 +80,10 @@ people:
       role: "director"
       name: "Charles Bowden"
       person_id: "15994"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Bowden"
+      person_id: "15994"
     - department: "design"
       role: "lighting designer"
       name: "Martin Aronstein"
@@ -92,6 +96,18 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "associate producer"
       name: "Eugenie Snell"
@@ -99,6 +115,18 @@ people:
     - role: "producer"
       name: "Nancy Levering"
       person_id: "83529"
+    - role: "Producer"
+      name: "Gene Dingenary"
+      person_id: "pbp-genedingenary"
+    - role: "Producer"
+      name: "Miranda D'Ancona"
+      person_id: "pbp-mirandadancona"
+    - role: "Producer"
+      name: "Nancy Levering"
+      person_id: "83529"
+    - role: "Associate Producer"
+      name: "Eugenie Snell"
+      person_id: "32510"
   crew:
     - role: "stage manager"
       name: "Gene Nye"
@@ -106,6 +134,12 @@ people:
     - role: "production stage manager"
       name: "Tom Sawyer"
       person_id: "105600"
+    - role: "Production Stage Manager"
+      name: "Tom Sawyer"
+      person_id: "105600"
+    - role: "Stage Manager"
+      name: "Gene Nye"
+      person_id: "38001"
   orchestra: []
   replacements: []
 box_office:
@@ -140,7 +174,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -164,7 +197,7 @@ sources:
 
 # Song of the Grasshopper
 
-*Original play · opened 28 September 1967 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 28 September 1967 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -175,12 +208,13 @@ Song of the Grasshopper is a 1967 comedy play written by Alfonso Paso. The New Y
 | Field | Value |
 | --- | --- |
 | Opened | 1967-09-28 |
-| Previewed from | — |
+| Previewed from | 1967-09-25 |
+| Previews | 4 |
 | Closed | 1967-09-30 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -204,6 +238,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -212,12 +250,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Bowden |
 | director | Charles Bowden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Oliver Smith |
 | costume designer | Noel Taylor |
 | lighting designer | Martin Aronstein |
 | scenic designer | Oliver Smith |
@@ -226,6 +268,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Eugenie Snell |
+| Press Representative | Ben Kornzweig, Reginald Denenholz |
+| Producer | Gene Dingenary, Miranda D'Ancona, Nancy Levering |
 | associate producer | Eugenie Snell |
 | press representative | Ben Kornzweig |
 | producer | Nancy Levering |
@@ -234,6 +279,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Tom Sawyer |
+| Stage Manager | Gene Nye |
 | production stage manager | Tom Sawyer |
 | stage manager | Gene Nye |
 
@@ -245,6 +292,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Augustin Penon, William Layton |
+| Writer | Alfonso Paso |
 | playwright | Alfonso Paso |
 
 ## Box Office
@@ -265,7 +314,6 @@ The two-act play takes place at the house of Aristobulo "Aris" Rivas on the outs
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

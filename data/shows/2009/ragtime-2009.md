@@ -13,8 +13,8 @@ dates:
   opening: "2009-11-15"
   closing: "2010-01-10"
 counts:
-  previews: null
-  performances: 0
+  previews: 28
+  performances: 65
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -317,7 +317,298 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Coalhouse Walker Jr."
+      performer: "Quentin Earl Darrington"
+      person_id: "90588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Harry Houdini"
+      performer: "Jonathan Hammond"
+      person_id: "59146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma Goldman; Ensemble"
+      performer: "Donna Migliaccio"
+      person_id: "24466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Evelyn Nesbit"
+      performer: "Savannah Wise"
+      person_id: "98883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Booker T. Washington; Ensemble"
+      performer: "Eric Jordan Young"
+      person_id: "31177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Willie Conklin"
+      performer: "Mark Aldrich"
+      person_id: "74559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Soprano Soloist"
+      performer: "Sumayya Ali"
+      person_id: "101980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Matthew Henson"
+      performer: "Terence Archie"
+      person_id: "103415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Corey Bradley"
+      person_id: "19741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coalhouse Walker III [Alternate]"
+      performer: "Jayden Brockington"
+      person_id: "53372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Kathleen"
+      performer: "Jennifer Evans"
+      person_id: "54519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Henry Ford"
+      performer: "Aaron Galligan Stierle"
+      person_id: "472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carly Hughes"
+      person_id: "14577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Valisia LeKae"
+      person_id: "106651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Grandfather"
+      performer: "Dan Manning"
+      person_id: "20693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Admiral Peary; Ensemble; J. P. Morgan"
+      performer: "Michael X Martin"
+      person_id: "79304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles S. Whitman; Ensemble; Stanford White"
+      performer: "Mike McGowan"
+      person_id: "79615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brigit; Ensemble"
+      performer: "Tracy Lynn Olivera"
+      person_id: "106079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sarah's Friend"
+      performer: "Bryonha Marie"
+      person_id: "pbp-bryonhamarie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mamie Parris"
+      person_id: "71837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nicole Powell"
+      person_id: "84794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Arbender J Robinson"
+      person_id: "6434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Benjamin Schrader"
+      person_id: "9442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wallace Smith"
+      person_id: "108853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Harry K. Thaw"
+      performer: "Josh Walden"
+      person_id: "60329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Catherine Walker"
+      person_id: "15480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coalhouse Walker III [Alternate]"
+      performer: "Kylil Christopher Williams"
+      person_id: "pbp-kylilchristopherwilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Carey Rebecca Brown"
+      person_id: "pbp-careyrebeccabrown"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Lisa Karlin"
+      person_id: "68005"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Father"
+      performer: "James Moye"
+      person_id: "51948"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jim Weaver"
+      person_id: "55587"
+      covers: null
+      start: null
+      end: null
+    - character: "Father; Tateh"
+      performer: "Mike McGowan"
+      person_id: "79615"
+      covers: null
+      start: null
+      end: null
+    - character: "Coalhouse Walker Jr."
+      performer: "Terence Archie"
+      person_id: "103415"
+      covers: null
+      start: null
+      end: null
+    - character: "Coalhouse Walker Jr."
+      performer: "Wallace Smith"
+      person_id: "108853"
+      covers: null
+      start: null
+      end: null
+    - character: "Coalhouse Walker Jr."
+      performer: "Eric Jordan Young"
+      person_id: "31177"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother"
+      performer: "Mamie Parris"
+      person_id: "71837"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother"
+      performer: "Catherine Walker"
+      person_id: "15480"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother's Younger Brother"
+      performer: "Benjamin Schrader"
+      person_id: "9442"
+      covers: null
+      start: null
+      end: null
+    - character: "Tateh"
+      performer: "Jonathan Hammond"
+      person_id: "59146"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother's Younger Brother"
+      performer: "Josh Walden"
+      person_id: "60329"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah"
+      performer: "Carly Hughes"
+      person_id: "14577"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah"
+      performer: "Valisia LeKae"
+      person_id: "106651"
+      covers: null
+      start: null
+      end: null
+    - character: "The Little Boy"
+      performer: "Ben Cook"
+      person_id: "9159"
+      covers: null
+      start: null
+      end: null
+    - character: "The Little Girl"
+      performer: "Kaylie Rubinaccio"
+      person_id: "pbp-kaylierubinaccio"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -337,10 +628,54 @@ people:
       role: "orchestrator"
       name: "William David Brohn"
       person_id: "110475"
+    - department: "music"
+      role: "Music Director"
+      name: "James Moore"
+      person_id: "51931"
+    - department: "music"
+      role: "Conductor"
+      name: "James Moore"
+      person_id: "51931"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jamie Schmidt"
+      person_id: "pbp-jamieschmidt"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Sue Anschutz"
+      person_id: "101905"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Stephen Flaherty"
+      person_id: "101263"
+    - department: "music"
+      role: "Orchestrations"
+      name: "William David Brohn"
+      person_id: "110475"
     - department: "direction"
       role: "director"
       name: "Marcia Milgrom Dodge"
       person_id: "72177"
+    - department: "direction"
+      role: "Director"
+      name: "Marcia Milgrom Dodge"
+      person_id: "72177"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Marcia Milgrom Dodge"
+      person_id: "72177"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Josh Walden"
+      person_id: "60329"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Josh Walden"
+      person_id: "60329"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Scott A Moore"
+      person_id: "98924"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -365,6 +700,78 @@ people:
       role: "costume designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Edward J Wilson"
+      person_id: "28014"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Original Broadway Associate Costume Designer"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alexander Ritter"
+      person_id: "pbp-alexanderritter"
+    - department: "design"
+      role: "Associate Hair & Wig Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Brett J Banakis"
+      person_id: "12777"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sarah Sophia Lidz"
+      person_id: "98805"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Assistant Hair & Wig Designer"
+      name: "Susan Corrado"
+      person_id: "pbp-susancorrado"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -372,11 +779,185 @@ people:
     - role: "producer"
       name: "Lauren Stevens"
       person_id: "65099"
-  crew: []
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Producer"
+      name: "Tom Kirdahy"
+      person_id: "pbp-tomkirdahy"
+    - role: "Producer"
+      name: "Devlin Elliott"
+      person_id: "pbp-devlinelliott"
+    - role: "Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Roy Miller"
+      person_id: "96585"
+    - role: "Producer"
+      name: "LAMS Productions, Inc."
+      person_id: "pbp-lamsproductionsinc"
+    - role: "Producer"
+      name: "Jana Robbins"
+      person_id: "52445"
+    - role: "Producer"
+      name: "Sharon Karmazin"
+      person_id: "99530"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Morris Berchard"
+      person_id: "pbp-morrisberchard"
+    - role: "Producer"
+      name: "RialtoGals Productions"
+      person_id: "pbp-rialtogalsproductions"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "Held-Haffner Productions"
+      person_id: "pbp-heldhaffnerproductions"
+    - role: "Producer"
+      name: "HRH Foundation"
+      person_id: "pbp-hrhfoundation"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+  crew:
+    - role: "Stage Manager"
+      name: "Karen Moore"
+      person_id: "61815"
+    - role: "Assistant Stage Manager"
+      name: "Jim Woolley"
+      person_id: "55595"
   orchestra:
     - instrument: "woodwinds"
       performer: "Jonathan Levine"
       person_id: "59160"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Jamie Schmidt"
+      person_id: "pbp-jamieschmidt"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Sue Anschutz"
+      person_id: "101905"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jeff Cooper"
+      person_id: "54157"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Hewitt Roth"
+      person_id: "98734"
+      chair: null
+    - instrument: "Cello"
+      performer: "Laura Bontrager"
+      person_id: "64859"
+      chair: null
+    - instrument: "Drums"
+      performer: "Rich Rosenzweig"
+      person_id: "92445"
+      chair: null
+    - instrument: "French Horn"
+      performer: "William De Vos"
+      person_id: "110484"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Patrick Pridemore"
+      person_id: "87247"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Greg Utzig"
+      person_id: "41919"
+      chair: null
+    - instrument: "Harp"
+      performer: "Barbara Biggers"
+      person_id: "8141"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Charles Descarfino"
+      person_id: "16169"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Alan Ferber"
+      person_id: "1811"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dan Levine"
+      person_id: "20684"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Timothy Schadt"
+      person_id: "105097"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Daniel Urness"
+      person_id: "21083"
+      chair: null
+    - instrument: "Tuba"
+      performer: "Marcus Rojas"
+      person_id: "72234"
+      chair: null
+    - instrument: "Viola"
+      performer: "Maxine Roach"
+      person_id: "77505"
+      chair: null
+    - instrument: "Viola"
+      performer: "Debra Shufelt Dine"
+      person_id: "22746"
+      chair: null
+    - instrument: "Violin"
+      performer: "Kiku Enomoto"
+      person_id: "pbp-kikuenomoto"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ashley Horne"
+      person_id: "pbp-ashleyhorne"
+      chair: null
+    - instrument: "Violin"
+      performer: "Una Tone"
+      person_id: "pbp-unatone"
+      chair: null
+    - instrument: "Violin"
+      performer: "Elizabeth Lim Dutton"
+      person_id: "29655"
+      chair: null
+    - instrument: "Violin"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Todd Groves"
+      person_id: "105229"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Lynne Cohen"
+      person_id: "70493"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Jonathan Levine"
+      person_id: "59160"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Katherine Fink"
+      person_id: "62253"
       chair: null
   replacements: []
 box_office:
@@ -557,11 +1138,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -600,8 +1178,9 @@ Set in the early 20th century, Ragtime tells the story of three groups in the Un
 | --- | --- |
 | Opened | 2009-11-15 |
 | Previewed from | 2009-10-23 |
+| Previews | 28 |
 | Closed | 2010-01-10 |
-| Performances | unknown |
+| Performances | 65 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Neil Simon Theatre, New York |
@@ -615,9 +1194,36 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Admiral Peary; Ensemble; J. P. Morgan | Michael X Martin |
 | Booker T. Washington | Eric Jordan Young |
+| Booker T. Washington; Ensemble | Eric Jordan Young |
+| Brigit; Ensemble | Tracy Lynn Olivera |
+| Charles S. Whitman; Ensemble; Stanford White | Mike McGowan |
+| Coalhouse Walker III [Alternate] | Jayden Brockington |
+| Coalhouse Walker III [Alternate] | Kylil Christopher Williams |
+| Coalhouse Walker Jr. | Quentin Earl Darrington |
 | Coalhouse Walker, Jr. | Quentin Earl Darrington |
 | Emma Goldman | Donna Migliaccio |
+| Emma Goldman; Ensemble | Donna Migliaccio |
+| Ensemble | Valisia LeKae |
+| Ensemble | Wallace Smith |
+| Ensemble | Carly Hughes |
+| Ensemble | Catherine Walker |
+| Ensemble | Corey Bradley |
+| Ensemble | Arbender J Robinson |
+| Ensemble | Mamie Parris |
+| Ensemble | Nicole Powell |
+| Ensemble | Benjamin Schrader |
+| Ensemble; Evelyn Nesbit | Savannah Wise |
+| Ensemble; Grandfather | Dan Manning |
+| Ensemble; Harry Houdini | Jonathan Hammond |
+| Ensemble; Harry K. Thaw | Josh Walden |
+| Ensemble; Henry Ford | Aaron Galligan Stierle |
+| Ensemble; Kathleen | Jennifer Evans |
+| Ensemble; Matthew Henson | Terence Archie |
+| Ensemble; Sarah's Friend | Bryonha Marie |
+| Ensemble; Soprano Soloist | Sumayya Ali |
+| Ensemble; Willie Conklin | Mark Aldrich |
 | Evelyn Nesbitt | Savannah Wise |
 | Father | Ron Bohmer |
 | Grandfather | Dan Manning |
@@ -661,12 +1267,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Coalhouse Walker Jr. | Terence Archie | Understudy/Swing |
+| Coalhouse Walker Jr. | Wallace Smith | Understudy/Swing |
+| Coalhouse Walker Jr. | Eric Jordan Young | Understudy/Swing |
+| Father; Tateh | Mike McGowan | Understudy/Swing |
+| Mother | Catherine Walker | Understudy/Swing |
+| Mother | Mamie Parris | Understudy/Swing |
+| Mother's Younger Brother | Josh Walden | Understudy/Swing |
+| Mother's Younger Brother | Benjamin Schrader | Understudy/Swing |
+| Sarah | Valisia LeKae | Understudy/Swing |
+| Sarah | Carly Hughes | Understudy/Swing |
+| Swing | Jim Weaver | Understudy/Swing |
+| Swing | Lisa Karlin | Understudy/Swing |
+| Swing | Carey Rebecca Brown | Understudy/Swing |
+| Swing; Father | James Moye | Understudy/Swing |
+| Tateh | Jonathan Hammond | Understudy/Swing |
+| The Little Boy | Ben Cook | Understudy/Swing |
+| The Little Girl | Kaylie Rubinaccio | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Sue Anschutz |
+| Associate Conductor | Jamie Schmidt |
+| Conductor | James Moore |
+| Music Director | James Moore |
+| Orchestrations | William David Brohn |
+| Vocal Arrangements | Stephen Flaherty |
 | composer | Stephen Flaherty |
 | lyricist | Lynn Ahrens |
 | musical director | "i" James Moore |
@@ -676,12 +1310,32 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Josh Walden |
+| Associate Director | Josh Walden |
+| Choreographer | Marcia Milgrom Dodge |
+| Director | Marcia Milgrom Dodge |
+| Director of Marketing | Scott A Moore |
 | director | Marcia Milgrom Dodge |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Sarah Sophia Lidz |
+| Assistant Hair & Wig Designer | Susan Corrado |
+| Assistant Lighting Designer | Karen Spahn, Michael Jones |
+| Assistant Scenic Designer | Brett J Banakis, Erica Hemminger |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Hair & Wig Designer | Giovanna Calabretta |
+| Associate Lighting Designer | Caroline Chao, Jeanne Koenig |
+| Associate Scenic Designer | Shoko Kambara |
+| Associate Sound Designer | Alexander Ritter |
+| Costume Design | Santo Loquasto |
+| Hair and Wig Design | Edward J Wilson |
+| Lighting Design | Donald Holder |
+| Original Broadway Associate Costume Designer | Mitchell Bloom |
+| Scenic Design | Derek McLane |
+| Sound Design | ACME Sound Partners |
 | assistant scenic designer | Brett J Banakis |
 | costume designer | Santo Loquasto |
 | hair and wig designer | Edward Wilson |
@@ -693,23 +1347,68 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Michael Bolgar |
+| Casting | Laura Stanczyk |
+| Casting Assistant | Benton Whitley |
+| Company Manager | Roeya Banuazizi |
+| General Manager | John S Corker, Lizbeth Cone |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Joe Perrotta, Michael Strassheim |
+| Producer | Devlin Elliott, Emanuel Azenberg, Eric Falkenstein, HRH Foundation, Held-Haffner Productions, Independent Presenters Network, Jana Robbins, Jeffrey A. Sine, Kevin McCollum, LAMS Productions, Inc., Max Cooper, Morris Berchard, RialtoGals Productions, Roger Berlind, Roy Furman, Roy Miller, Scott M. Delman, Sharon Karmazin, Stephanie P McClelland, Tom Kirdahy |
+| Website/Internet Marketing | SpotCo |
 | producer | Lauren Stevens |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Jim Woolley |
+| Stage Manager | Karen Moore |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | Jeff Cooper |
+| Cello | Laura Bontrager, Sarah Hewitt Roth |
+| Drums | Rich Rosenzweig |
+| French Horn | Patrick Pridemore, William De Vos |
+| Guitar | Greg Utzig |
+| Harp | Barbara Biggers |
+| Keyboards | Jamie Schmidt, Sue Anschutz |
+| Percussion | Charles Descarfino |
+| Trombone | Alan Ferber, Dan Levine |
+| Trumpet | Daniel Urness, Timothy Schadt |
+| Tuba | Marcus Rojas |
+| Viola | Debra Shufelt Dine, Maxine Roach |
+| Violin | Ashley Horne, Cenovia Cummins, Elizabeth Lim Dutton, Kiku Enomoto, Una Tone |
+| Woodwinds | Jonathan Levine, Katherine Fink, Lynne Cohen, Todd Groves |
 | woodwinds | Jonathan Levine |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Jim Weaver |
+| Based on the novel <i>Ragtime</i> by | E L Doctorow |
+| Book | Terrence McNally |
+| Concert Master | Rick Dolan |
+| Dance Captain | Josh Walden |
+| Dialect Coach | Anita Maynard-Losh |
+| Fight Captain | Aaron Galligan Stierle |
+| Lyrics | Lynn Ahrens |
+| Music | Stephen Flaherty |
+| Music Coordinator | John Miller |
+| Music Prep | Holly Carroll |
+| Photographer | Joan Marcus |
+| President of the Kennedy Center | Michael M. Kaiser |
+| Produced in Association with | The John F. Kennedy Center for the Performing Arts |
+| Production Supervisor | Peter Lawrence |
+| Rehearsal Pianist | Sue Anschutz |
+| Technical Supervisor | Brian Lynch |
+| Vice President of the Kennedy Center | Max A. Woodward |
 | bookwriter | Terrence McNally |
 | source material (based on novel) | E L Doctorow |
 
@@ -759,12 +1458,8 @@ At a worker's hall, Younger Brother hears Emma speak passionately about a textil
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -170,12 +170,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mathilda"
+      performer: "Elaine Bradford"
+      person_id: "28851"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Staging"
       name: "Harold Clurman"
       person_id: "43235"
     - department: "design"
@@ -186,11 +197,22 @@ people:
       role: "scenic designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
+      name: "Eleanore Goldsmith"
+      person_id: "29222"
   producers:
     - role: "producer (in association with)"
       name: "Richard W Krakauer"
       person_id: "93230"
     - role: "producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
+    - role: "Producer"
       name: "Vinton Freedley"
       person_id: "107518"
   crew: []
@@ -258,6 +280,7 @@ sources:
 | --- | --- |
 | Opened | 1948-11-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-01-08 |
 | Performances | 64 |
 | Intermissions | 0 |
@@ -284,6 +307,7 @@ No pre-Broadway engagement recorded.
 | Laura Cantry | Betty Morrissey |
 | Lee Barron | Lois Wheeler |
 | Mary Louise | Patricia Bouchard |
+| Mathilda | Elaine Bradford |
 | Mil Cheaver | Frances Freeman |
 | Nancy Gear | Julie Harris |
 | Patty Morritt | Patricia Kirkland |
@@ -300,6 +324,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -308,12 +336,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harold Clurman |
 | director (staging) | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Eleanore Goldsmith |
+| Scenic Design | Paul Morrison |
 | costume designer | Eleanore Goldsmith |
 | scenic designer | Paul Morrison |
 
@@ -321,6 +352,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Vinton Freedley |
 | producer | Vinton Freedley |
 | producer (in association with) | Richard W Krakauer |
 
@@ -336,6 +368,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Richard W Krakauer |
+| Writer | N Richard Nash |
 | playwright | N Richard Nash |
 
 ## Box Office

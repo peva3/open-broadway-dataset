@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-11-30"
   opening: "1964-12-02"
   closing: "1965-03-13"
 counts:
-  previews: null
+  previews: 2
   performances: 118
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1964-12-02"
       end: "1965-03-13"
@@ -86,7 +86,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Richard Ford"
+      performer: "Richard Clarke"
+      person_id: "92600"
+      covers: null
+      start: null
+      end: null
+    - character: "Catherine Shaw"
+      performer: "Julie Mannix"
+      person_id: "61214"
+      covers: null
+      start: null
+      end: null
+    - character: "Virginia Baker"
+      performer: "Martha Wadsworth"
+      person_id: "75177"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,6 +112,14 @@ people:
       role: "director"
       name: "Peter Wood"
       person_id: "89485"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Wood"
+      person_id: "89485"
+    - department: "direction"
+      role: "Helen Hayes Theatre Managing Director"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - department: "design"
       role: "scenic designer"
       name: "Oliver Smith"
@@ -106,6 +132,18 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "Inc. Stevens Productions"
@@ -113,11 +151,26 @@ people:
     - role: "associate producer"
       name: "Victor Samrock"
       person_id: "107230"
+    - role: "Producer"
+      name: "Stevens Productions, Inc."
+      person_id: "pbp-stevensproductionsinc"
+    - role: "Associate Producer"
+      name: "Lyn Austin"
+      person_id: "70353"
+    - role: "Associate Producer"
+      name: "Victor Samrock"
+      person_id: "107230"
   crew:
     - role: "production stage manager"
       name: "John Drew Devereaux"
       person_id: "57310"
     - role: "stage manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+    - role: "Production Stage Manager"
+      name: "John Drew Devereaux"
+      person_id: "57310"
+    - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
   orchestra: []
@@ -151,12 +204,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -175,19 +225,20 @@ sources:
 
 # Poor Richard
 
-*Original play · opened 02 December 1964 at the Hayes Theatre, New York*
+*Original play · opened 02 December 1964 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1964-12-02 |
-| Previewed from | — |
+| Previewed from | 1964-11-30 |
+| Previews | 2 |
 | Closed | 1965-03-13 |
 | Performances | 118 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -211,7 +262,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Catherine Shaw | Julie Mannix | Understudy/Swing |
+| Richard Ford | Richard Clarke | Understudy/Swing |
+| Virginia Baker | Martha Wadsworth | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -221,12 +280,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Wood |
+| Helen Hayes Theatre Managing Director | Louis A Lotito |
 | director | Peter Wood |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Peggy Clark |
 | scenic designer | Oliver Smith |
@@ -235,6 +299,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Lyn Austin, Victor Samrock |
+| Casting | Terry Fay |
+| Company Manager | Ben Rosenberg |
+| General Press Representative | Samuel Lurie, Warren Pincus |
+| Press Assistant | Stanley F Kamkinsky |
+| Producer | Stevens Productions, Inc. |
 | associate producer | Victor Samrock |
 | casting | Terry Fay |
 | company manager | Ben Rosenberg |
@@ -246,6 +316,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Drew Devereaux |
+| Stage Manager | Wayne Carson |
 | production stage manager | John Drew Devereaux |
 | stage manager | Wayne Carson |
 
@@ -257,6 +329,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Assistant | Martha Wadsworth |
+| Writer | Jean Kerr |
 | assistant to mr. smith | David Guthrie |
 | playwright | Jean Kerr |
 | production assistant | Martha Wadsworth |
@@ -279,8 +353,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -288,7 +360,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

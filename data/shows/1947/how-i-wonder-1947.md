@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1947-09-30"
       end: "1947-11-22"
@@ -108,6 +108,10 @@ people:
       role: "director"
       name: "Garson Kanin"
       person_id: "37660"
+    - department: "direction"
+      role: "Director"
+      name: "Garson Kanin"
+      person_id: "37660"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -116,13 +120,44 @@ people:
       role: "costume designer"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
       name: "Victor Samrock"
       person_id: "107230"
-  crew: []
+    - role: "Producer"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - role: "Producer"
+      name: "Ruth Gordon"
+      person_id: "97178"
+    - role: "Producer"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Producer"
+      name: "William Fields"
+      person_id: "110608"
+  crew:
+    - role: "Assistant Stage Manager"
+      name: "Jones Harris"
+      person_id: "59227"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Sweet"
+      person_id: "58628"
+      character: "Dr. Hiller"
 box_office:
   source: null
   first_week: null
@@ -159,7 +194,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -177,7 +211,7 @@ sources:
 
 # How I Wonder
 
-*Original play · opened 30 September 1947 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 30 September 1947 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -185,11 +219,12 @@ sources:
 | --- | --- |
 | Opened | 1947-09-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-11-22 |
 | Performances | 63 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -217,6 +252,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Hiller | John Sweet | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -225,12 +266,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Garson Kanin |
 | director | Garson Kanin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Helene Pons |
 | scenic designer | Donald Oenslager |
 
@@ -238,11 +283,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Garson Kanin, Ruth Gordon, Victor Samrock, William Fields |
 | producer | Victor Samrock |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Jones Harris |
 
 ## Orchestra
 
@@ -252,6 +300,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producing Executive | George Greenberg |
+| Writer | Donald Ogden Stewart |
 | assistant to mr. kanin | Kip Good |
 | assistant to mr. oenslager | Charles Elson |
 | playwright | Donald Ogden Stewart |
@@ -277,7 +327,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

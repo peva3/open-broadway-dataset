@@ -107,6 +107,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Thomas Mendip"
+      performer: "John Gielgud"
+      person_id: "100351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard"
+      performer: "Richard Burton"
+      person_id: "92567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Trader Faulkner"
+      person_id: "pbp-traderfaulkner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicholas Devise"
+      performer: "David Evans"
+      person_id: "21713"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,10 +143,17 @@ people:
       role: "director"
       name: "John Gielgud"
       person_id: "57551"
+    - department: "direction"
+      role: "Director"
+      name: "John Gielgud"
+      person_id: "100351"
   producers:
     - role: "producer (in association with)"
       name: "John C Wilson"
       person_id: "57054"
+    - role: "Producer"
+      name: "Atlantis Productions"
+      person_id: "pbp-atlantisproductions"
   crew:
     - role: "assistant stage manager"
       name: "Alan Haines"
@@ -126,6 +161,15 @@ people:
     - role: "stage manager"
       name: "Alison Colvil"
       person_id: "3587"
+    - role: "Stage Manager"
+      name: "Alison Colvil"
+      person_id: "3587"
+    - role: "Assistant Stage Manager"
+      name: "Alan Haines"
+      person_id: "1832"
+    - role: "Assistant Stage Manager"
+      name: "Trader Faulkner"
+      person_id: "pbp-traderfaulkner"
   orchestra: []
   replacements: []
 box_office:
@@ -198,6 +242,7 @@ It was performed at an Arts Theatre private club for two weeks in London in 1949
 | --- | --- |
 | Opened | 1950-11-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-03-17 |
 | Performances | 151 |
 | Intermissions | 0 |
@@ -220,16 +265,24 @@ No pre-Broadway engagement recorded.
 | Jennet Jourdemayne | Pamela Brown |
 | Margaret Devise | Nora Nicholson |
 | Matthew Skipps | Esme Percy |
+| Nicholas Devise | David Evans |
 | Nicholas Devise | "iv" David Evans |
+| Richard | Richard Burton |
 | Richard | Richard Burton |
 | The Chaplin | Eliot Makeham |
 | Thomas Mendip | John Gielgud |
+| Thomas Mendip | John Gielgud |
+| Unnamed role | Trader Faulkner |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -239,6 +292,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Gielgud |
 | director | John Gielgud |
 
 ## Design
@@ -249,6 +303,11 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Charles Mulligan |
+| General Manager | C Edwin Knill |
+| Press Representative | David Tebet, Willard Keefe |
+| Producer | Atlantis Productions |
 | advertising | Ingram Ash |
 | company manager | Charles Mulligan |
 | general manager | C Edwin Knill |
@@ -259,6 +318,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alan Haines, Trader Faulkner |
+| Stage Manager | Alison Colvil |
 | assistant stage manager | Alan Haines |
 | stage manager | Alison Colvil |
 
@@ -270,6 +331,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Decor | Oliver Messel |
+| Produced in association with | John C Wilson, Tennent Productions Ltd, The Theatre Guild |
+| Writer | Christopher Fry |
 | playwright | Christopher Fry |
 | theatre owner / operator | Magoro Operating Corporation |
 

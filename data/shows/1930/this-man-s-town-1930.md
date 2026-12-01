@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-03-10"
-  closing: null
+  closing: "1930-03-31"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1930-03-10"
-      end: null
+      end: "1930-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -296,6 +296,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rosso"
+      performer: "Sam Levene"
+      person_id: "98139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Salvation Army Worker"
+      performer: "Caroline Newcomb"
+      person_id: "14939"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -304,8 +318,15 @@ people:
       role: "director (staging)"
       name: "Lester Lonergan"
       person_id: "66844"
+    - department: "direction"
+      role: "Staging"
+      name: "Lester Lonergan"
+      person_id: "66844"
   producers:
     - role: "producer"
+      name: "George Jessel"
+      person_id: "38940"
+    - role: "Producer"
       name: "George Jessel"
       person_id: "38940"
   crew: []
@@ -344,7 +365,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -374,12 +394,13 @@ sources:
 | --- | --- |
 | Opened | 1930-03-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-03-31 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -391,6 +412,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Marine | Clyde Franklin |
 | A Sailor | Harold Morgan |
+| A Salvation Army Worker | Caroline Newcomb |
 | A Salvation Army Worker | Caroline Newcombe |
 | Antonio Fantana | Eduardo Ciannelli |
 | Babe | Lois Shore |
@@ -422,6 +444,7 @@ No pre-Broadway engagement recorded.
 | Peanuts | Vincent York |
 | Pete | Joseph Slayton |
 | Rooney | John Burkell |
+| Rosso | Sam Levene |
 | Rosso | Samuel Levene |
 | Smith | Milton C Herman |
 | Swede | Arvid Paulson |
@@ -434,6 +457,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -442,6 +469,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lester Lonergan |
 | director (staging) | Lester Lonergan |
 
 ## Design
@@ -452,6 +480,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George Jessel |
 | producer | George Jessel |
 
 ## Stage Crew
@@ -466,6 +495,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Willard Robertson |
 | playwright | Willard Robertson |
 
 ## Box Office
@@ -486,7 +516,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

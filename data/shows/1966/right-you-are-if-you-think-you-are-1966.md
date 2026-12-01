@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1966-11-22"
-  closing: null
+  closing: "1966-12-01"
 counts:
   previews: null
   performances: 42
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1966-11-22"
-      end: null
+      end: "1966-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -191,6 +191,125 @@ people:
       start: null
       end: null
       note: null
+    - character: "Signora Agazzi [Alternate]; Signora Ponza [Alternate]; Signora Sirelli [Alternate]"
+      performer: "Esther Benson"
+      person_id: "31832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agazzi [Alternate]; Centuri"
+      performer: "Joseph Bird"
+      person_id: "59426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor [Alternate]"
+      performer: "Dan Bly"
+      person_id: "20601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dina [Alternate]; Signora Ponza [Alternate]"
+      performer: "Olivia Cole"
+      person_id: "86013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Signora Ponza [Alternate]; Signora Sirelli"
+      performer: "Patricia Conolly"
+      person_id: "86953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laudisi [Alternate]"
+      performer: "Clayton Corzatte"
+      person_id: "18929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Signora Cini [Alternate]; Signora Nenni"
+      performer: "Anita Dangler"
+      person_id: "5098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor [Alternate]"
+      performer: "Will Geer"
+      person_id: "109957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler [Alternate]; Governor; Ponza [Alternate]"
+      performer: "Gordon Gould"
+      person_id: "41282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Centuri [Alternate]"
+      performer: "James Greene"
+      person_id: "51580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Signora Ponza [Alternate]"
+      performer: "Rosemary Harris"
+      person_id: "96280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Signora Frola"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler [Alternate]"
+      performer: "Nicholas Martin"
+      person_id: "84592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Signora Cini; Signora Frola [Alternate]"
+      performer: "Betty Miller"
+      person_id: "10739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sirelli [Alternate]"
+      performer: "George Pentecost"
+      person_id: "39236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Signora Nenni [Alternate]"
+      performer: "Christina Pickles"
+      person_id: "17872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor [Alternate]"
+      performer: "Ellis Rabb"
+      person_id: "30110"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,8 +318,16 @@ people:
       role: "composer (incidental music)"
       name: "Conrad Susa"
       person_id: "19513"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Conrad Susa"
+      person_id: "19513"
     - department: "direction"
       role: "director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Director"
       name: "Stephen Porter"
       person_id: "101373"
     - department: "design"
@@ -211,8 +338,23 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Conrad Susa"
+      person_id: "19513"
   producers:
     - role: "producer"
+      name: "APA Phoenix Repertory Company"
+      person_id: "450"
+    - role: "Producer"
       name: "APA Phoenix Repertory Company"
       person_id: "450"
   crew: []
@@ -251,7 +393,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -273,7 +414,7 @@ sources:
 
 # Right You Are If You Think You Are
 
-*Play · opened 22 November 1966 at the Lyceum Theatre (Broadway), New York*
+*Play · opened 22 November 1966 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -281,12 +422,13 @@ sources:
 | --- | --- |
 | Opened | 1966-11-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1966-12-01 |
 | Performances | 42 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -298,27 +440,44 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Agazzi | Joseph Bird |
 | Agazzi | Richard Woods |
+| Agazzi [Alternate]; Centuri | Joseph Bird |
 | Butler | Gordon Gould |
 | Butler | Nicholas Martin |
+| Butler [Alternate] | Nicholas Martin |
+| Butler [Alternate]; Governor; Ponza [Alternate] | Gordon Gould |
+| Butler; Centuri [Alternate] | James Greene |
 | Centuri | James Greene |
 | Dina | Jennifer Harmon |
 | Dina | Olivia Cole |
+| Dina [Alternate]; Signora Ponza [Alternate] | Olivia Cole |
 | Governor | Will Geer |
 | Governor | Dan Bly |
 | Governor | Ellis Rabb |
+| Governor [Alternate] | Will Geer |
+| Governor [Alternate] | Dan Bly |
+| Governor [Alternate] | Ellis Rabb |
 | Laudisi | Clayton Corzatte |
 | Laudisi | Donald Moffat |
+| Laudisi [Alternate] | Clayton Corzatte |
 | Ponza | Sydney Walker |
 | Signora Agazzi | Dee Victor |
+| Signora Agazzi [Alternate]; Signora Ponza [Alternate]; Signora Sirelli [Alternate] | Esther Benson |
 | Signora Cini | Anita Dangler |
+| Signora Cini [Alternate]; Signora Nenni | Anita Dangler |
+| Signora Cini; Signora Frola [Alternate] | Betty Miller |
 | Signora Frola | Betty Miller |
 | Signora Frola | "i" Helen Hayes |
+| Signora Frola | Helen Hayes |
 | Signora Nenni | Christine Pickles |
+| Signora Nenni [Alternate] | Christina Pickles |
 | Signora Ponza | Esther Benson |
 | Signora Ponza | Patricia Conolly |
 | Signora Ponza | Rosemary Harris |
+| Signora Ponza [Alternate] | Rosemary Harris |
+| Signora Ponza [Alternate]; Signora Sirelli | Patricia Conolly |
 | Sirelli | George Pentecost |
 | Sirelli | Keene Curtis |
+| Sirelli [Alternate] | George Pentecost |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -326,22 +485,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Conrad Susa |
 | composer (incidental music) | Conrad Susa |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Stephen Porter |
 | director | Stephen Porter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | Conrad Susa |
+| Scenic Design | James Tilton |
 | costume designer | Nancy Potts |
 | scenic designer | James Tilton |
 
@@ -349,6 +517,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | APA Phoenix Repertory Company |
 | producer | APA Phoenix Repertory Company |
 
 ## Stage Crew
@@ -363,6 +532,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Luigi Pirandello |
 | playwright | Luigi Pirandello |
 
 ## Box Office
@@ -383,7 +553,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

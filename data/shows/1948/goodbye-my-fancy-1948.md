@@ -170,12 +170,93 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Ruth Hussey"
+      person_id: "97234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jean Casto"
+      person_id: "53473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ruth Vivian"
+      person_id: "97464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ralph Bunker"
+      person_id: "91022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Beverly Dennis"
+      person_id: "10928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patricia Jones"
+      person_id: "87018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marie Phillips"
+      person_id: "pbp-mariephillips"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Florence Sundstrom"
+      person_id: "34270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bonnie Baken"
+      person_id: "12388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Helen Seamon"
+      person_id: "45586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Hart"
+      person_id: "92799"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Sam Wanamaker"
+      person_id: "98223"
+    - department: "direction"
+      role: "Director"
       name: "Sam Wanamaker"
       person_id: "98223"
     - department: "design"
@@ -186,6 +267,18 @@ people:
       role: "costume designer"
       name: "Emeline Roche"
       person_id: "30546"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
   producers:
     - role: "producer"
       name: "Michael Kanin"
@@ -193,10 +286,25 @@ people:
     - role: "producer (in association with)"
       name: "Richard Meyers"
       person_id: "92984"
+    - role: "Producer"
+      name: "Michael Kanin"
+      person_id: "78832"
   crew:
     - role: "production stage manager"
       name: "John Effrat"
       person_id: "57372"
+    - role: "Production Stage Manager"
+      name: "John Effrat"
+      person_id: "57372"
+    - role: "Stage Manager"
+      name: "John Effrat"
+      person_id: "57372"
+    - role: "Stage Manager"
+      name: "Tom Donovan"
+      person_id: "105361"
+    - role: "Assistant Stage Manager"
+      name: "Tom Donovan"
+      person_id: "105361"
   orchestra: []
   replacements: []
 box_office:
@@ -286,6 +394,7 @@ The original production was staged by Sam Wanamaker and produced by Michael Kani
 | --- | --- |
 | Opened | 1948-11-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-12-24 |
 | Performances | 446 |
 | Intermissions | 0 |
@@ -321,12 +430,27 @@ No pre-Broadway engagement recorded.
 | Prof. Dingley | Ralph Bunker |
 | Susan | Patty Pope |
 | Telephone Man | Tom Donovan |
+| Unnamed role | Beverly Dennis |
+| Unnamed role | Bonnie Baken |
+| Unnamed role | Florence Sundstrom |
+| Unnamed role | Helen Seamon |
+| Unnamed role | Jean Casto |
+| Unnamed role | Patricia Jones |
+| Unnamed role | Ralph Bunker |
+| Unnamed role | Richard Hart |
+| Unnamed role | Ruth Hussey |
+| Unnamed role | Ruth Vivian |
+| Unnamed role | Marie Phillips |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -336,12 +460,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sam Wanamaker |
 | director | Sam Wanamaker |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Emeline Roche |
 | scenic designer | Donald Oenslager |
 
@@ -349,6 +477,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | John H Potter |
+| Press Assistant | Arthur Cantor |
+| Press Representative | Walter Alford, William Fields |
+| Producer | Michael Kanin |
 | general manager | John H Potter |
 | press assistant | Arthur Cantor |
 | press representative | William Fields |
@@ -359,6 +491,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Tom Donovan |
+| Production Stage Manager | John Effrat |
+| Stage Manager | John Effrat, Tom Donovan |
 | production stage manager | John Effrat |
 
 ## Orchestra
@@ -369,6 +504,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Oenslager | Frederick Stover |
+| Playwright | Fay Kanin |
+| Produced in Association with | Richard Aldrich, Richard Meyers |
 | assistant to mr. oenslager | Frederick Stover |
 | playwright | Fay Kanin |
 | production assistant | Roy A Somlyo |

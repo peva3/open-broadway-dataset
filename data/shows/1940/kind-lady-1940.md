@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Peter Santard"
+      performer: "Melchor G Ferrer"
+      person_id: "78070"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,12 +136,23 @@ people:
       role: "director"
       name: "Felix Jacoves"
       person_id: "33622"
+    - department: "direction"
+      role: "Director"
+      name: "Felix Jacoves"
+      person_id: "33622"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Producer"
       name: "William A Brady"
       person_id: "110147"
   crew: []
@@ -210,6 +228,7 @@ Kind Lady is a play written by Edward Chodorov and first performed on stage in 1
 | --- | --- |
 | Opened | 1940-09-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-11-30 |
 | Performances | 107 |
 | Intermissions | 0 |
@@ -236,6 +255,7 @@ No pre-Broadway engagement recorded.
 | Mr. Foster | John Robb |
 | Mrs. Edwards | Elfrida Derwent |
 | Peter Santard | Melchor Ferrer |
+| Peter Santard | Melchor G Ferrer |
 | Phyllis Glenning | Joan Wetmore |
 | Rose | Marie Paxton |
 
@@ -245,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -253,18 +277,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Felix Jacoves |
 | director | Felix Jacoves |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | William A Brady |
 | producer | William A Brady |
 
 ## Stage Crew
@@ -279,6 +306,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Hugh Walpole |
+| Writer | Edward Chodorov |
 | playwright | Edward Chodorov |
 
 ## Box Office

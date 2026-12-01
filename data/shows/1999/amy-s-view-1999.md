@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-04-03"
   opening: "1999-04-15"
   closing: "1999-07-18"
 counts:
-  previews: null
+  previews: 12
   performances: 103
   intermissions: 0
 runtime_minutes: null
@@ -107,7 +107,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Amy Thomas"
+      performer: "Melissa Bowen"
+      person_id: "78091"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Oddie"
+      performer: "Herb Foster"
+      person_id: "46490"
+      covers: null
+      start: null
+      end: null
+    - character: "Evelyn Thomas"
+      performer: "June Gibbons"
+      person_id: "61427"
+      covers: null
+      start: null
+      end: null
+    - character: "Esme Allen"
+      performer: "Jennifer Harmon"
+      person_id: "54538"
+      covers: null
+      start: null
+      end: null
+    - character: "Dominic Tyghe; Toby Cole"
+      performer: "Willis Sparks"
+      person_id: "111812"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -117,6 +147,10 @@ people:
       person_id: "92801"
     - department: "direction"
       role: "director"
+      name: "Richard Eyre"
+      person_id: "92701"
+    - department: "direction"
+      role: "Director"
       name: "Richard Eyre"
       person_id: "92701"
     - department: "design"
@@ -135,6 +169,30 @@ people:
       role: "projection designer"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Myers"
+      person_id: "99030"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jeff Nellis"
+      person_id: "54208"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -142,11 +200,38 @@ people:
     - role: "producer"
       name: "Scott Rudin"
       person_id: "99051"
+    - role: "Producer"
+      name: "Robert Fox"
+      person_id: "pbp-robertfox"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Joan Cullman"
+      person_id: "pbp-joancullman"
+    - role: "Producer"
+      name: "ABC, Inc."
+      person_id: "pbp-abcinc"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
   crew:
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
     - role: "stage manager"
+      name: "Thom Widmann"
+      person_id: "104316"
+    - role: "Production Stage Manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+    - role: "Stage Manager"
       name: "Thom Widmann"
       person_id: "104316"
   orchestra: []
@@ -289,11 +374,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -332,7 +414,8 @@ The play takes place in Berkshire, near Pangbourne, and in London, from 1979 to 
 | Field | Value |
 | --- | --- |
 | Opened | 1999-04-15 |
-| Previewed from | — |
+| Previewed from | 1999-04-03 |
+| Previews | 12 |
 | Closed | 1999-07-18 |
 | Performances | 103 |
 | Intermissions | 0 |
@@ -364,7 +447,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amy Thomas | Melissa Bowen | Understudy/Swing |
+| Dominic Tyghe; Toby Cole | Willis Sparks | Understudy/Swing |
+| Esme Allen | Jennifer Harmon | Understudy/Swing |
+| Evelyn Thomas | June Gibbons | Understudy/Swing |
+| Frank Oddie | Herb Foster | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -376,12 +469,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Eyre |
 | director | Richard Eyre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Jeff Nellis |
+| Associate Lighting Design | David Weiner |
+| Costume Design | Bob Crowley |
+| Lighting Design | Mark Henderson |
+| Projection Design | Wendall K Harrington |
+| Sound Design | Scott Myers |
 | lighting designer | Mark Henderson |
 | projection designer | Wendall K Harrington |
 | scenic designer | Bob Crowley |
@@ -391,6 +491,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | James Triner |
+| General Manager | Stuart Thompson |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Colleen Hughes, John Barlow |
+| Producer | ABC, Inc., Joan Cullman, National Theatre, Robert Fox, Roger Berlind, Scott Rudin, The Shubert Organization |
+| U.S. Casting | Daniel Swee |
 | company manager | James Triner |
 | general manager | Stuart Thompson |
 | general press representative | Boneau  Bryan Brown |
@@ -401,6 +508,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Susie Cordon |
+| Stage Manager | Thom Widmann |
 | production stage manager | Susie Cordon |
 | stage manager | Thom Widmann |
 
@@ -412,6 +521,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Design | Patrick Fahey |
+| Music | Richard Hartley |
+| Original Production | National Theatre |
+| Set Design | Bob Crowley |
+| Technical Supervisor | Aurora Productions |
+| Writer | David Hare |
 | playwright | David Hare |
 | technical supervisor | Aurora Productions |
 
@@ -466,13 +581,9 @@ Act Two takes place six years later, in 1985, in the same living-room. Amy and D
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

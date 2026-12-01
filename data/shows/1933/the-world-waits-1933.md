@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-10-25"
-  closing: null
+  closing: "1933-11-01"
 counts:
   previews: null
   performances: 30
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1933-10-25"
-      end: null
+      end: "1933-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jenks"
+      performer: "Victor Beercroft"
+      person_id: "pbp-victorbeercroft"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hartley"
+      performer: "John Frederik"
+      person_id: "57487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kelly"
+      performer: "Donald Gallaher"
+      person_id: "76446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McGregor"
+      performer: "Charles K Gerard"
+      person_id: "16545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royce"
+      performer: "Philip Truex"
+      person_id: "89864"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,11 +178,22 @@ people:
       role: "director (staging)"
       name: "Frank Merlin"
       person_id: "35770"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank Merlin"
+      person_id: "35770"
     - department: "design"
       role: "scenic designer"
       name: "Arne Lundborg"
       person_id: "6682"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Arne Lundborg"
+      person_id: "6682"
+  producers:
+    - role: "Producer"
+      name: "Frank Merlin"
+      person_id: "35770"
   crew: []
   orchestra: []
   replacements: []
@@ -184,7 +230,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -214,12 +259,13 @@ sources:
 | --- | --- |
 | Opened | 1933-10-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-11-01 |
 | Performances | 30 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -235,14 +281,19 @@ No pre-Broadway engagement recorded.
 | Donahue | Russell Morrison |
 | Frensen | Hans Sandquist |
 | Hartley | Blaine Cordner |
+| Hartley | John Frederik |
 | Hawkins | Charles Quigley |
 | Hellman | Mitchell Harris |
 | Jenks | Victor Beecroft |
+| Jenks | Victor Beercroft |
 | Johansen | John Fredrik |
 | Kelly | Donald Gallaher |
+| Kelly | Donald Gallaher |
 | McGregor | Charles Gerrard |
+| McGregor | Charles K Gerard |
 | McKenzie | Joseph King |
 | Royce | Philip E Truex |
+| Royce | Philip Truex |
 | Williams | Eric Kalkhurst |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -250,6 +301,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -259,17 +314,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank Merlin |
 | director (staging) | Frank Merlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Arne Lundborg |
 | scenic designer | Arne Lundborg |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Frank Merlin |
 
 ## Stage Crew
 
@@ -283,6 +342,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George F Hummel |
 | playwright | George F Hummel |
 
 ## Box Office
@@ -303,7 +363,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

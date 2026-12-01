@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-10-30"
   opening: "1991-11-07"
   closing: "1992-02-22"
 counts:
-  previews: null
+  previews: 9
   performances: 124
   intermissions: 0
 runtime_minutes: null
@@ -58,12 +58,35 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jacob Brackish"
+      performer: "Jason Robards Jr."
+      person_id: "53181"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Kathleen Hogan"
+      performer: "Kristin Griffith"
+      person_id: "64153"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacob Brackish"
+      performer: "Salem Ludwig"
+      person_id: "97843"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Zoe Caldwell"
+      person_id: "112614"
+    - department: "direction"
+      role: "Director"
       name: "Zoe Caldwell"
       person_id: "112614"
     - department: "design"
@@ -82,6 +105,22 @@ people:
       role: "lighting designer"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -89,6 +128,18 @@ people:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Kathy Levin"
+      person_id: "pbp-kathylevin"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
   crew:
     - role: "stage manager"
       name: "Dianne Trulock"
@@ -96,6 +147,12 @@ people:
     - role: "production stage manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "Production Stage Manager"
+      name: "Jay Adler"
+      person_id: "53230"
+    - role: "Stage Manager"
+      name: "Dianne Trulock"
+      person_id: "23429"
   orchestra: []
   replacements: []
 box_office:
@@ -227,11 +284,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -261,7 +315,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1991-11-07 |
-| Previewed from | — |
+| Previewed from | 1991-10-30 |
+| Previews | 9 |
 | Closed | 1992-02-22 |
 | Performances | 124 |
 | Intermissions | 0 |
@@ -278,6 +333,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Jacob Brackish | Jason Robards |
+| Jacob Brackish | Jason Robards Jr. |
 | Jacob Brackish | Salem Ludwig |
 | Kathleen Hogan | Judith Ivey |
 | Kathleen Hogan | Kristin Griffith |
@@ -286,7 +342,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jacob Brackish | Salem Ludwig | Understudy/Swing |
+| Kathleen Hogan | Kristin Griffith | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -296,12 +359,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Zoe Caldwell |
 | director | Zoe Caldwell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Ben Edwards |
+| Sound Design | John Gromada |
 | costume designer | Jane Greenwood |
 | lighting designer | Thomas R Skelton |
 | scenic designer | Ben Edwards |
@@ -311,6 +379,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Company Manager | Bruce Klinger |
+| General Manager | Stuart Thompson |
+| Press Representative | Shirley Herz |
+| Producer | Kathy Levin, Robert Whitehead, Roger L Stevens, The American National Theatre and Academy |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Bruce Klinger |
 | general manager | Stuart Thompson |
@@ -322,6 +395,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jay Adler |
+| Stage Manager | Dianne Trulock |
 | production stage manager | Jay Adler |
 | stage manager | Dianne Trulock |
 
@@ -333,6 +408,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | The Baltimore Center for the Performing Arts, Inc. |
+| Writer | Israel Horovitz |
 | playwright | Israel Horovitz |
 | theatre owner / operator | Irving Berlin |
 
@@ -373,14 +450,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

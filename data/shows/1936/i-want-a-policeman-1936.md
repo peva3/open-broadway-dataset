@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-01-14"
-  closing: null
+  closing: "1936-02-01"
 counts:
   previews: null
   performances: 47
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1936-01-14"
-      end: null
+      end: "1936-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cotswold"
+      performer: "Lawrence Bolton"
+      person_id: "65253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eric Davidson"
+      performer: "H Dudley Hawley"
+      person_id: "42570"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,12 +150,26 @@ people:
       role: "director (staging)"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Sircom"
+      person_id: "7309"
     - department: "design"
       role: "scenic designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
   producers:
     - role: "producer"
+      name: "Richard Meyers"
+      person_id: "92984"
+    - role: "Producer"
+      name: "Francis I. Curtis"
+      person_id: "pbp-francisicurtis"
+    - role: "Producer"
       name: "Richard Meyers"
       person_id: "92984"
   crew: []
@@ -180,7 +208,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -202,7 +229,7 @@ sources:
 
 # I Want a Policeman
 
-*Unknown · opened 14 January 1936 at the Lyceum Theatre (Broadway), New York*
+*Unknown · opened 14 January 1936 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -210,12 +237,13 @@ sources:
 | --- | --- |
 | Opened | 1936-01-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-02-01 |
 | Performances | 47 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -230,9 +258,11 @@ No pre-Broadway engagement recorded.
 | Captain Lynch | Barry Sullivan |
 | Charles Talbot | Clinton Sundberg |
 | Cotswold | Larry Bolton |
+| Cotswold | Lawrence Bolton |
 | Dennis | Harold Morfet |
 | Eleanore Breen | Wendy Atkin |
 | Eric Davidson | Dudley Hawley |
+| Eric Davidson | H Dudley Hawley |
 | Fern Davidson | Sylvia Field |
 | Jepson | Robert Bartron |
 | John Davidson | Eric Wollencott |
@@ -246,6 +276,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -254,18 +288,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Sircom |
 | director (staging) | Arthur Sircom |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Francis I. Curtis, Richard Meyers |
 | producer | Richard Meyers |
 
 ## Stage Crew
@@ -280,6 +317,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Milton Lazarus, Rufus King |
 | playwright | Milton Lazarus |
 
 ## Box Office
@@ -300,7 +338,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

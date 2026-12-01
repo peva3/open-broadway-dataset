@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-11-18"
-  closing: null
+  closing: "1930-02-01"
 counts:
   previews: null
   performances: 96
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1929-11-18"
-      end: null
+      end: "1930-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -86,6 +86,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Charlie Post"
+      performer: "George W Barbier"
+      person_id: "39533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janet Dixon"
+      performer: "Mrs. Jacques Martin"
+      person_id: "pbp-mrsjacquesmartin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mabel Dixon Church"
+      performer: "Beatrice Terry"
+      person_id: "8899"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,8 +115,22 @@ people:
       role: "director (staging)"
       name: "Bertrand Robinson"
       person_id: "10104"
+    - department: "direction"
+      role: "Staging"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "direction"
+      role: "Staging"
+      name: "Bertrand Robinson"
+      person_id: "10104"
   producers:
     - role: "producer"
+      name: "George C Tyler"
+      person_id: "38477"
+    - role: "Producer"
+      name: "AL Erlanger"
+      person_id: "417"
+    - role: "Producer"
       name: "George C Tyler"
       person_id: "38477"
   crew: []
@@ -134,7 +169,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -156,7 +190,7 @@ sources:
 
 # Your Uncle Dudley
 
-*Original play · opened 18 November 1929 at the Cort Theatre (Broadway), New York*
+*Original play · opened 18 November 1929 at the Cort Theatre, New York*
 
 ## Run
 
@@ -164,12 +198,13 @@ sources:
 | --- | --- |
 | Opened | 1929-11-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-02-01 |
 | Performances | 96 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -180,11 +215,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Charlie Post | George Barbier |
+| Charlie Post | George W Barbier |
 | Christine Sederholm | Ellen Southbrook |
 | Cyril Church | William Haworth |
 | Dudley Dixon | Walter Connolly |
 | Ethelyn Church | Eleanor Hayden |
 | Janet Dixon | Jacques Martin |
+| Janet Dixon | Mrs. Jacques Martin |
+| Mabel Dixon Church | Beatrice Terry |
 | Mabel Dixon Church | "ii" Beatrice Terry |
 | Robert Kirby | James Bell |
 
@@ -194,6 +232,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,6 +244,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Bertrand Robinson, Howard Lindsay |
 | director (staging) | Bertrand Robinson |
 
 ## Design
@@ -212,6 +255,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | AL Erlanger, George C Tyler |
 | producer | George C Tyler |
 
 ## Stage Crew
@@ -226,6 +270,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bertrand Robinson, Howard Lindsay |
 | playwright | Bertrand Robinson |
 
 ## Box Office
@@ -246,7 +291,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

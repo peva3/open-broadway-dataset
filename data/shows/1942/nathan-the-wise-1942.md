@@ -93,12 +93,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Knight Templar"
+      performer: "Alfred Ryder"
+      person_id: "90486"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "James Light"
+      person_id: "51810"
+    - department: "direction"
+      role: "Director"
       name: "James Light"
       person_id: "51810"
     - department: "design"
@@ -109,10 +120,31 @@ people:
       role: "costume designer"
       name: "HA Condell"
       person_id: "42755"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Costume Design"
+      name: "HA Condell"
+      person_id: "42755"
   producers:
     - role: "producer"
       name: "Erwin Piscator"
       person_id: "31694"
+    - role: "Producer"
+      name: "Erwin Piscator"
+      person_id: "31694"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
   crew: []
   orchestra: []
   replacements: []
@@ -186,6 +218,7 @@ Set in Jerusalem during the Third Crusade, it describes how the wise Jewish merc
 | --- | --- |
 | Opened | 1942-04-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-04-18 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -202,6 +235,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Knight Templar | Alfred Ryder |
+| A Knight Templar | Alfred Ryder |
 | A Lay Brother | Ross Matthew |
 | Daja | Bettina Cerf |
 | Monk | Jack Bittner |
@@ -217,6 +251,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -225,12 +263,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Light |
 | director | James Light |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | HA Condell, Rose Bogdanoff |
+| Scenic Design | Cleon Throckmorton |
 | costume designer | HA Condell |
 | scenic designer | Cleon Throckmorton |
 
@@ -238,6 +279,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Erwin Piscator, JJ Shubert, Lee Shubert |
 | producer | Erwin Piscator |
 
 ## Stage Crew
@@ -252,6 +294,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Gotthold Ephraim Lessing |
+| Writer | Ferdinand Bruckner |
 | playwright | Ferdinand Bruckner |
 
 ## Box Office

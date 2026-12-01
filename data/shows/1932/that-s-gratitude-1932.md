@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-06-16"
-  closing: null
+  closing: "1932-12-10"
 counts:
   previews: null
   performances: 204
@@ -22,7 +22,7 @@ venues:
     - name: "Waldorf Theatre"
       city: "New York"
       start: "1932-06-16"
-      end: null
+      end: "1932-12-10"
       note: null
   pre_broadway:
     flagged: false
@@ -108,10 +108,17 @@ people:
       role: "director (staging)"
       name: "Robert Burton"
       person_id: "93826"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Burton"
+      person_id: "93826"
   producers:
     - role: "producer"
       name: "Inc. O.e. Wee"
       person_id: "85627"
+    - role: "Producer"
+      name: "O.E. Wee, Inc."
+      person_id: "pbp-oeweeinc"
   crew: []
   orchestra: []
   replacements: []
@@ -148,7 +155,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +184,13 @@ sources:
 | --- | --- |
 | Opened | 1932-06-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-12-10 |
 | Performances | 204 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Waldorf Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -210,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Burton |
 | director (staging) | Robert Burton |
 
 ## Design
@@ -228,6 +240,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | O.E. Wee, Inc. |
 | producer | Inc. O.e. Wee |
 
 ## Stage Crew
@@ -242,6 +255,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank Craven |
 | playwright | Frank Craven |
 
 ## Box Office
@@ -262,7 +276,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

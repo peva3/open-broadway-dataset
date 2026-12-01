@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-05-27"
-  closing: null
+  closing: "1929-07-01"
 counts:
   previews: null
   performances: 64
@@ -22,7 +22,7 @@ venues:
     - name: "49th Street Theatre"
       city: "New York"
       start: "1929-05-27"
-      end: null
+      end: "1929-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -122,6 +122,9 @@ people:
     - role: "producer"
       name: "Robert Sterling"
       person_id: "94846"
+    - role: "Producer"
+      name: "Robert Sterling"
+      person_id: "94846"
   crew: []
   orchestra: []
   replacements: []
@@ -158,7 +161,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -188,12 +190,13 @@ sources:
 | --- | --- |
 | Opened | 1929-05-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-07-01 |
 | Performances | 64 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 49th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -222,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -238,6 +245,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Robert Sterling |
 | producer | Robert Sterling |
 
 ## Stage Crew
@@ -252,6 +260,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Carl Henkle |
 | playwright | Carl Henkle |
 
 ## Box Office
@@ -272,7 +281,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

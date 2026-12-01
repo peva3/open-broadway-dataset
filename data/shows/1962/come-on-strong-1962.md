@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-10-03"
   opening: "1962-10-04"
   closing: "1962-11-03"
 counts:
-  previews: null
+  previews: 2
   performances: 36
   intermissions: 0
 runtime_minutes: null
@@ -156,7 +156,108 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Calvin C. Lundquist; The Indian Delegate's Aide"
+      performer: "Chad Block"
+      person_id: "15763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry; Mr. Maghakian; The Indian Delegate"
+      performer: "Leo Bloom"
+      person_id: "66039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Dill; The Columnist"
+      performer: "Shanton Granger"
+      person_id: "99501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy McPherson; The Indian Delegate's Press Representative"
+      performer: "Patti Karr"
+      person_id: "87352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mara Ricci; Miss Richter"
+      performer: "Marcia Levant"
+      person_id: "72166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benny; Seymour Riker"
+      performer: "Peter Levin"
+      person_id: "89296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Rand; Rex Ewing"
+      performer: "Warren Lyons"
+      person_id: "109525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marty Reud; Mr. Fellowes"
+      performer: "Richard Roat"
+      person_id: "93089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie Chase; Miss Ort"
+      performer: "Donna Sanders"
+      person_id: "24479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Photographer; Drina Lang"
+      performer: "Nancy Van+Rijn"
+      person_id: "83608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonio; Jim Sibley"
+      performer: "Bill Weston"
+      person_id: "11318"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Herbert H. Lundquist"
+      performer: "Richard Roat"
+      person_id: "93089"
+      covers: null
+      start: null
+      end: null
+    - character: "Virginia Karger"
+      performer: "Donna Sanders"
+      person_id: "24479"
+      covers: null
+      start: null
+      end: null
+    - character: "Blake Tremaine"
+      performer: "Rufus Smith"
+      person_id: "96853"
+      covers: null
+      start: null
+      end: null
+    - character: "Sue Stewart"
+      performer: "Nancy Van+Rijn"
+      person_id: "83608"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -180,6 +281,18 @@ people:
       role: "assistant director"
       name: "Russell McCaig"
       person_id: "96979"
+    - department: "direction"
+      role: "Director"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Chad Block"
+      person_id: "15763"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Russell McCaig"
+      person_id: "96979"
     - department: "design"
       role: "lighting designer"
       name: "John Harvey"
@@ -196,6 +309,22 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "J Michael Travis"
+      person_id: "49640"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Hair Design"
+      name: "Michel Kazan"
+      person_id: "79349"
   producers:
     - role: "producer"
       name: "Al Goldin"
@@ -203,11 +332,26 @@ people:
     - role: "assistant to the producer"
       name: "George Platt"
       person_id: "39251"
+    - role: "Producer"
+      name: "Hillard Elkins"
+      person_id: "47061"
+    - role: "Producer"
+      name: "Al Goldin"
+      person_id: "1585"
   crew:
     - role: "stage manager"
       name: "Bill Weston"
       person_id: "11318"
     - role: "assistant stage manager"
+      name: "Warren Lyons"
+      person_id: "109525"
+    - role: "Miss Baker's Wardrobe"
+      name: "Oleg Cassini"
+      person_id: "85710"
+    - role: "Stage Manager"
+      name: "Bill Weston"
+      person_id: "11318"
+    - role: "Assistant Stage Manager"
       name: "Warren Lyons"
       person_id: "109525"
   orchestra: []
@@ -241,12 +385,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -272,7 +413,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1962-10-04 |
-| Previewed from | — |
+| Previewed from | 1962-10-03 |
+| Previews | 2 |
 | Closed | 1962-11-03 |
 | Performances | 36 |
 | Intermissions | 0 |
@@ -289,18 +431,29 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Photographer | Nancy Van+Rijn |
+| A Photographer; Drina Lang | Nancy Van+Rijn |
 | Antonio | Bill Weston |
+| Antonio; Jim Sibley | Bill Weston |
 | Arthur Murchison | Rufus Smith |
 | Benny | Peter Levin |
+| Benny; Seymour Riker | Peter Levin |
 | Blake Tremaine | Otto Hulett |
 | Calvin C. Lundquist | Chad Block |
+| Calvin C. Lundquist; The Indian Delegate's Aide | Chad Block |
+| Henry; Mr. Maghakian; The Indian Delegate | Leo Bloom |
 | Herbert H. Lundquist | Van Johnson |
+| Lucy McPherson; The Indian Delegate's Press Representative | Patti Karr |
+| Maggie Chase; Miss Ort | Donna Sanders |
+| Mara Ricci; Miss Richter | Marcia Levant |
+| Marty Reud; Mr. Fellowes | Richard Roat |
 | Mike Amidon | Steve Roland |
 | Miss Ort | Donna Sanders |
 | Miss Richter | Marcia Levant |
 | Mr. Fellowes | Richard Roat |
 | Mr. Rand | Warren Lyons |
+| Mr. Rand; Rex Ewing | Warren Lyons |
 | Sam Dill | Shanton Granger |
+| Sam Dill; The Columnist | Shanton Granger |
 | Sue Stewart | True Ellison |
 | The Indian Delegate | Leo Bloom |
 | The Indian Delegate's Press Representative | Patti Karr |
@@ -311,7 +464,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Blake Tremaine | Rufus Smith | Understudy/Swing |
+| Herbert H. Lundquist | Richard Roat | Understudy/Swing |
+| Sue Stewart | Nancy Van+Rijn | Understudy/Swing |
+| Virginia Karger | Donna Sanders | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -321,6 +483,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Russell McCaig |
+| Choreographer | Chad Block |
+| Director | Garson Kanin |
 | assistant director | Russell McCaig |
 | assistant to the director | Joan Suny |
 | choreographer | Chad Block |
@@ -331,6 +496,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | J Michael Travis |
+| Hair Design | Michel Kazan |
+| Lighting Design | John Harvey |
+| Scenic Design | Oliver Smith |
 | costume designer | Michael Travis |
 | hair designer | Michel Kazan |
 | lighting designer | John Harvey |
@@ -340,6 +509,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Press Representative | James D Proctor |
+| Press Assistant | Louise Weiner |
+| Press Associate | Leo Stern, Walter Alford |
+| Producer | Al Goldin, Hillard Elkins |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producer | George Platt |
 | general press representative | James D Proctor |
@@ -351,6 +525,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Warren Lyons |
+| Miss Baker's Wardrobe | Oleg Cassini |
+| Stage Manager | Bill Weston |
 | assistant stage manager | Warren Lyons |
 | stage manager | Bill Weston |
 
@@ -362,6 +539,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | David M Pardoll |
+| Title Song | James Van+Heusen, Sammy Cahn |
+| Writer | Garson Kanin |
 | playwright | Garson Kanin |
 | production supervisor | David M Pardoll |
 
@@ -383,8 +563,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -392,7 +570,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

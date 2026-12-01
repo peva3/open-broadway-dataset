@@ -156,7 +156,190 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Keith McDermott"
+      person_id: "63002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jacob Milligan"
+      person_id: "pbp-jacobmilligan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ralph Seymour"
+      person_id: "pbp-ralphseymour"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Snyder"
+      person_id: "pbp-michaelsnyder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Burton"
+      person_id: "92567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Douglas Campbell"
+      person_id: "25644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alec McCowen"
+      person_id: "2395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leonard Nimoy"
+      person_id: "66426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anthony Perkins"
+      person_id: "6239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Page Johnson"
+      person_id: "86558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Don Plumley"
+      person_id: "24071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betsy Beard"
+      person_id: "10377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Frangione"
+      person_id: "pbp-nancyfrangione"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ellen Parker"
+      person_id: "29989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeanne Ruskin"
+      person_id: "pbp-jeanneruskin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laurinda Barrett"
+      person_id: "65213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Doyle"
+      person_id: "75711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Catherine Byers"
+      person_id: "15323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Beverly May"
+      person_id: "10947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marian Seldes"
+      person_id: "73238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nugget; Young Horseman"
+      performer: "Everett McGill"
+      person_id: "33071"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Martin Dysart"
+      performer: "Alan Mixon"
+      person_id: "1884"
+      covers: null
+      start: null
+      end: null
+    - character: "Dora Strang; Hesther Saloman"
+      performer: "Mary Doyle"
+      person_id: "75711"
+      covers: null
+      start: null
+      end: null
+    - character: "Jill Mason; Nurse"
+      performer: "Dale Hodges"
+      person_id: "20522"
+      covers: null
+      start: null
+      end: null
+    - character: "Alan Strang"
+      performer: "Tom Hulce"
+      person_id: "105451"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Dalton; Nugget; Young Horseman"
+      performer: "Philip Kraus"
+      person_id: "89763"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Strang"
+      performer: "Walter Mathews"
+      person_id: "109195"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -166,6 +349,10 @@ people:
       person_id: "37444"
     - department: "direction"
       role: "director"
+      name: "John Dexter"
+      person_id: "57270"
+    - department: "direction"
+      role: "Director"
       name: "John Dexter"
       person_id: "57270"
     - department: "design"
@@ -180,6 +367,26 @@ people:
       role: "sound designer"
       name: "Marc Wilkinson"
       person_id: "72069"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Andy Phillips"
+      person_id: "4894"
+    - department: "design"
+      role: "Sound Design"
+      name: "Marc Wilkinson"
+      person_id: "72069"
+    - department: "design"
+      role: "Graphic Designer"
+      name: "Gilbert Lesser"
+      person_id: "40487"
   producers:
     - role: "producer (in association with)"
       name: "Frank Milton"
@@ -187,6 +394,12 @@ people:
     - role: "producer"
       name: "Kermit Bloomgarden"
       person_id: "63551"
+    - role: "Producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
+      name: "Doris Cole Abrahams"
+      person_id: "pbp-doriscoleabrahams"
   crew:
     - role: "production stage manager"
       name: "Brent Peek"
@@ -197,8 +410,130 @@ people:
     - role: "stage manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
+    - role: "Production Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Stage Manager"
+      name: "Nicholas Russiyan"
+      person_id: "84610"
+    - role: "Assistant Stage Manager"
+      name: "Michael Wieben"
+      person_id: "79290"
+    - role: "Production Stage Manager"
+      name: "Brent Peek"
+      person_id: "12761"
+    - role: "Stage Manager"
+      name: "Moose Peting"
+      person_id: "81770"
+    - role: "Assistant Stage Manager"
+      name: "David M. Everard"
+      person_id: "pbp-davidmeverard"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Tuck Milligan"
+      person_id: "106291"
+      character: "Alan Strang"
+    - role: "Replacement Performer"
+      name: "Daniel Arden"
+      person_id: "pbp-danielarden"
+      character: "Alan Strang"
+    - role: "Replacement Performer"
+      name: "Michael Snyder"
+      person_id: "pbp-michaelsnyder"
+      character: "Alan Strang"
+    - role: "Replacement Performer"
+      name: "Don Plumley"
+      person_id: "24071"
+      character: "Harry Dalton"
+    - role: "Replacement Performer"
+      name: "Philip Kraus"
+      person_id: "89763"
+      character: "Harry Dalton"
+    - role: "Replacement Performer"
+      name: "Richard Neilson"
+      person_id: "93004"
+      character: "Harry Dalton"
+    - role: "Replacement Performer"
+      name: "Danny Sewell"
+      person_id: "21204"
+      character: "Harry Dalton; Frank Strang"
+    - role: "Replacement Performer"
+      name: "Page Johnson"
+      person_id: "86558"
+      character: "Harry Dalton; Frank Strang"
+    - role: "Replacement Performer"
+      name: "Patrick Bedford"
+      person_id: "87146"
+      character: "Harry Dalton; Frank Strang; Martin Dysart"
+    - role: "Replacement Performer"
+      name: "Michael Misita"
+      person_id: "78995"
+      character: "Horse"
+    - role: "Replacement Performer"
+      name: "Michael Wieben"
+      person_id: "79290"
+      character: "Horse"
+    - role: "Replacement Performer"
+      name: "David M. Everard"
+      person_id: "pbp-davidmeverard"
+      character: "Horse"
+    - role: "Replacement Performer"
+      name: "John David"
+      person_id: "pbp-johndavid"
+      character: "Horse"
+    - role: "Replacement Performer"
+      name: "Peter Lobdell"
+      person_id: "pbp-peterlobdell"
+      character: "Horse"
+    - role: "Replacement Performer"
+      name: "Robert Lowell Hutton"
+      person_id: "pbp-robertlowellhutton"
+      character: "Horse"
+    - role: "Replacement Performer"
+      name: "Robert Perault"
+      person_id: "pbp-robertperault"
+      character: "Horse"
+    - role: "Replacement Performer"
+      name: "Terence Burk"
+      person_id: "pbp-terenceburk"
+      character: "Horse"
+    - role: "Replacement Performer"
+      name: "Timothy Potter"
+      person_id: "pbp-timothypotter"
+      character: "Horse"
+    - role: "Replacement Performer"
+      name: "Deborah Hedwall"
+      person_id: "22687"
+      character: "Jill Mason; Nurse"
+    - role: "Replacement Performer"
+      name: "Ellen Parker"
+      person_id: "29989"
+      character: "Jill Mason; Nurse"
+    - role: "Replacement Performer"
+      name: "David Leary"
+      person_id: "21972"
+      character: "Martin Dysart"
+    - role: "Replacement Performer"
+      name: "David Combs"
+      person_id: "pbp-davidcombs"
+      character: "Nugget; Young Horseman"
+    - role: "Replacement Performer"
+      name: "William Wright"
+      person_id: "111732"
+      character: "Nugget; Young Horseman; Harry Dalton; Nugget; Young Horseman"
+    - role: "Replacement Performer"
+      name: "Catherine Byers"
+      person_id: "15323"
+      character: "Nurse"
+    - role: "Replacement Performer"
+      name: "Dale Hodges"
+      person_id: "20522"
+      character: "Nurse"
+    - role: "Replacement Performer"
+      name: "Janet Sarno"
+      person_id: "52940"
+      character: "Nurse; Dora Strang; Hesther Saloman"
 box_office:
   source: null
   first_week: null
@@ -303,10 +638,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -345,6 +679,7 @@ The original stage production ran at the National Theatre in London from 1973 to
 | --- | --- |
 | Opened | 1974-10-24 |
 | Previewed from | 1974-10-14 |
+| Previews | unknown |
 | Closed | 1977-10-02 |
 | Performances | 1,209 |
 | Intermissions | 0 |
@@ -375,15 +710,74 @@ No pre-Broadway engagement recorded.
 | Jill Mason | Roberta Maxwell |
 | Martin Dysart | Alan Mixon |
 | Martin Dysart | Anthony Hopkins |
+| Nugget; Young Horseman | Everett McGill |
 | Nurse | Dale Hodges |
 | Nurse | Mary Doyle |
+| Unnamed role | Betsy Beard |
+| Unnamed role | Beverly May |
+| Unnamed role | Catherine Byers |
+| Unnamed role | Alec McCowen |
+| Unnamed role | Don Plumley |
+| Unnamed role | Douglas Campbell |
+| Unnamed role | Ellen Parker |
+| Unnamed role | Anthony Perkins |
+| Unnamed role | Keith McDermott |
+| Unnamed role | Laurinda Barrett |
+| Unnamed role | Leonard Nimoy |
+| Unnamed role | Marian Seldes |
+| Unnamed role | Mary Doyle |
+| Unnamed role | Page Johnson |
+| Unnamed role | Richard Burton |
+| Unnamed role | Jacob Milligan |
+| Unnamed role | Jeanne Ruskin |
+| Unnamed role | Michael Snyder |
+| Unnamed role | Nancy Frangione |
+| Unnamed role | Ralph Seymour |
 | Young Horseman | Everett McGill |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alan Strang | Tom Hulce | Understudy/Swing |
+| Dora Strang; Hesther Saloman | Mary Doyle | Understudy/Swing |
+| Frank Strang | Walter Mathews | Understudy/Swing |
+| Harry Dalton; Nugget; Young Horseman | Philip Kraus | Understudy/Swing |
+| Jill Mason; Nurse | Dale Hodges | Understudy/Swing |
+| Martin Dysart | Alan Mixon | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alan Strang | Tuck Milligan | Replacement Performer |
+| Alan Strang | Daniel Arden | Replacement Performer |
+| Alan Strang | Michael Snyder | Replacement Performer |
+| Harry Dalton | Don Plumley | Replacement Performer |
+| Harry Dalton | Philip Kraus | Replacement Performer |
+| Harry Dalton | Richard Neilson | Replacement Performer |
+| Harry Dalton; Frank Strang | Danny Sewell | Replacement Performer |
+| Harry Dalton; Frank Strang | Page Johnson | Replacement Performer |
+| Harry Dalton; Frank Strang; Martin Dysart | Patrick Bedford | Replacement Performer |
+| Horse | Michael Misita | Replacement Performer |
+| Horse | Michael Wieben | Replacement Performer |
+| Horse | David M. Everard | Replacement Performer |
+| Horse | John David | Replacement Performer |
+| Horse | Peter Lobdell | Replacement Performer |
+| Horse | Robert Lowell Hutton | Replacement Performer |
+| Horse | Robert Perault | Replacement Performer |
+| Horse | Terence Burk | Replacement Performer |
+| Horse | Timothy Potter | Replacement Performer |
+| Jill Mason; Nurse | Deborah Hedwall | Replacement Performer |
+| Jill Mason; Nurse | Ellen Parker | Replacement Performer |
+| Martin Dysart | David Leary | Replacement Performer |
+| Nugget; Young Horseman | David Combs | Replacement Performer |
+| Nugget; Young Horseman; Harry Dalton; Nugget; Young Horseman | William Wright | Replacement Performer |
+| Nurse | Catherine Byers | Replacement Performer |
+| Nurse | Dale Hodges | Replacement Performer |
+| Nurse; Dora Strang; Hesther Saloman | Janet Sarno | Replacement Performer |
 
 ## Music
 
@@ -393,6 +787,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Dexter |
 | assistant to the director | Gabriel Oshen |
 | director | John Dexter |
 
@@ -400,6 +795,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Napier |
+| Graphic Designer | Gilbert Lesser |
+| Lighting Design | Andy Phillips |
+| Scenic Design | John Napier |
+| Sound Design | Marc Wilkinson |
 | lighting designer | Andy Phillips |
 | scenic designer | John Napier |
 | sound designer | Marc Wilkinson |
@@ -408,6 +808,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| General Manager | Max Allentuck |
+| General Press Representative | John Springer Associates, Marilynn LeVine, Michael Alpert Public Relations |
+| Press | Louis Sica |
+| Producer | Doris Cole Abrahams, Kermit Bloomgarden |
 | advertising | Matthew Serino |
 | general manager | Max Allentuck |
 | general press representative | Marilynn LeVine |
@@ -419,6 +824,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David M. Everard, Michael Wieben |
+| Production Stage Manager | Brent Peek, Robert L Borod |
+| Stage Manager | Moose Peting, Nicholas Russiyan |
 | assistant stage manager | Michael Wieben |
 | production stage manager | Brent Peek |
 | stage manager | Nicholas Russiyan |
@@ -431,6 +839,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| American supervision of costumes | Patricia Adshead |
+| American supervision of scenery and lighting | Howard Bay |
+| Cinema Music | Cy Coleman |
+| Dialect Coach | Deborah Hecht |
+| Mime | Claude Chagrin |
+| Produced in Association with | Frank Milton |
+| Production Assistant | Scott Rudin |
+| Writer | Peter Shaffer |
 | assistant to mr. bloomgarden | John Bloomgarden |
 | playwright | Peter Shaffer |
 | production assistant | Scott Rudin |
@@ -472,13 +888,13 @@ Dysart meets with Dalton, who tells him that he first held Alan to be a model wo
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

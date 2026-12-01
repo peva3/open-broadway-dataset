@@ -366,6 +366,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mary; Model"
+      performer: "Betty Douglas"
+      person_id: "10570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Phantom Lover"
+      performer: "Marc Platt"
+      person_id: "72040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Kenneth Whelan"
+      person_id: "63477"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -382,8 +403,24 @@ people:
       role: "director (staging)"
       name: "Romney Brent"
       person_id: "95589"
+    - department: "direction"
+      role: "Staging"
+      name: "Romney Brent"
+      person_id: "95589"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
     - department: "design"
       role: "costume designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -391,6 +428,15 @@ people:
       name: "George Hale"
       person_id: "38857"
     - role: "producer (in association with)"
+      name: "Nelson Seabra"
+      person_id: "84404"
+    - role: "Producer"
+      name: "George Hale"
+      person_id: "38857"
+    - role: "Associated Producer"
+      name: "Charles R. Rogers"
+      person_id: "pbp-charlesrrogers"
+    - role: "Associated Producer"
       name: "Nelson Seabra"
       person_id: "84404"
   crew: []
@@ -458,6 +504,7 @@ sources:
 | --- | --- |
 | Opened | 1942-01-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-01-10 |
 | Performances | 3 |
 | Intermissions | 1 |
@@ -496,6 +543,7 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Joseph Johnson |
 | Dancing Ensemble | June Graham |
 | Dancing Ensemble | Ken Whelan |
+| Dancing Ensemble | Kenneth Whelan |
 | Dancing Ensemble | Lorraine Latham |
 | Dancing Ensemble | Margery Moore |
 | Dancing Ensemble | Marion Lulling |
@@ -509,6 +557,7 @@ No pre-Broadway engagement recorded.
 | Ernie Bustard | Mischa Auer |
 | Jill Charters | Evelyn Wyckoff |
 | Kay | Jeanne Tyler |
+| Mary; Model | Betty Douglas |
 | Model | Betty Douglas |
 | Model | Dorothy Partington |
 | Model | Drucilla Strain |
@@ -519,6 +568,7 @@ No pre-Broadway engagement recorded.
 | Model | Patricia Donnelly |
 | Mrs. Riverdale | Ruth Weston |
 | Otis Kibber | Joe E Lewis |
+| The Phantom Lover | Marc Platt |
 | The Phantom Lover | "ii" Marc Platt |
 | Tony Patterson | Ronald Graham |
 
@@ -527,6 +577,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -538,6 +592,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Balanchine |
+| Staging | Romney Brent |
 | choreographer | George Balanchine |
 | director (staging) | Romney Brent |
 
@@ -545,12 +601,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | costume designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Charles R. Rogers, Nelson Seabra |
+| Producer | George Hale |
 | producer | George Hale |
 | producer (in association with) | Nelson Seabra |
 
@@ -566,6 +626,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Fred Thompson |
+| Lyrics | John Latouche |
+| Music | Vernon Duke |
+| Production Supervisor | Morrie Ryskind |
+| Writer | Dawn Powell |
 | bookwriter | Fred Thompson |
 | production supervisor | Morrie Ryskind |
 

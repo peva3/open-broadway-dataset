@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1951-09-04"
       end: "1951-11-10"
@@ -87,6 +87,10 @@ people:
       role: "director (staging)"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Staging"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "costume designer"
       name: "Hazel Roy"
@@ -95,11 +99,25 @@ people:
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hazel Roy"
+      person_id: "44804"
+  producers:
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
   crew:
     - role: "general stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "General Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
   orchestra: []
   replacements: []
 box_office:
@@ -159,7 +177,7 @@ sources:
 
 # Lace on Her Petticoat
 
-*Original play · opened 04 September 1951 at the Booth Theatre (Broadway), New York*
+*Original play · opened 04 September 1951 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -172,11 +190,12 @@ It premiered at the Connaught Theatre in Worthing before transferring to the Amb
 | --- | --- |
 | Opened | 1951-09-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-11-10 |
 | Performances | 79 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -201,6 +220,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -209,23 +232,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Hazel Roy |
+| Scenic Design | Samuel Leve |
 | costume designer | Hazel Roy |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Herman Shumlin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | James S Gelb |
 | general stage manager | James Gelb |
 
 ## Orchestra
@@ -236,6 +265,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Aimee Stuart |
 | playwright | Aimee Stuart |
 
 ## Box Office

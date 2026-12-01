@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-04-12"
   opening: "1972-04-18"
   closing: "1972-05-20"
 counts:
-  previews: null
+  previews: 8
   performances: 39
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1972-04-18"
       end: "1972-05-20"
@@ -380,7 +380,156 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Singer; The Young Woman"
+      performer: "Ruby Greene"
+      person_id: "96726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Don Coleman"
+      person_id: "pbp-doncoleman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foreman; Policeman"
+      performer: "Mark Dempsey"
+      person_id: "74613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Jarvis; Singer"
+      performer: "Karen Ford"
+      person_id: "61779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; The Guard"
+      performer: "Roy Hausen"
+      person_id: "96548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McRae; Paulus; Singer"
+      performer: "Leonard Hayward"
+      person_id: "66386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Oba-Ya"
+      person_id: "pbp-obaya"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johannes Pafuri; Singer"
+      performer: "Autris Paige"
+      person_id: "7814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; William"
+      performer: "Harold Pierson"
+      person_id: "43397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant; Singer"
+      performer: "Richard Triggs"
+      person_id: "93210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. M'kize"
+      performer: "Alyce Webb"
+      person_id: "4137"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Arthur Jarvis; James Jarvis"
+      performer: "Mark Dempsey"
+      person_id: "74613"
+      covers: null
+      start: null
+      end: null
+    - character: "Irina; Linda"
+      performer: "Judy Gibson"
+      person_id: "60783"
+      covers: null
+      start: null
+      end: null
+    - character: "Alex"
+      performer: "Douglas Grant"
+      person_id: "25678"
+      covers: null
+      start: null
+      end: null
+    - character: "John Kumalo"
+      performer: "Leonard Hayward"
+      person_id: "66386"
+      covers: null
+      start: null
+      end: null
+    - character: "Grace Kumalo"
+      performer: "Lee Hooper"
+      person_id: "65631"
+      covers: null
+      start: null
+      end: null
+    - character: "Answerer"
+      performer: "Edna Husband"
+      person_id: "27458"
+      covers: null
+      start: null
+      end: null
+    - character: "Johannes Pafuri; Matthew Kumalo"
+      performer: "Sid Marshall"
+      person_id: "100035"
+      covers: null
+      start: null
+      end: null
+    - character: "Edward Jarvis"
+      performer: "Riley Mills"
+      person_id: "93412"
+      covers: null
+      start: null
+      end: null
+    - character: "The Judge"
+      performer: "Adam Petroski"
+      person_id: "815"
+      covers: null
+      start: null
+      end: null
+    - character: "Absalom Kumalo"
+      performer: "Harold Pierson"
+      person_id: "43397"
+      covers: null
+      start: null
+      end: null
+    - character: "Eland"
+      performer: "Alexander Reed"
+      person_id: "2687"
+      covers: null
+      start: null
+      end: null
+    - character: "Leader; Stephen Kumalo"
+      performer: "Clyde Walker"
+      person_id: "19231"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -400,6 +549,18 @@ people:
       role: "lyricist"
       name: "Maxwell Anderson"
       person_id: "77521"
+    - department: "music"
+      role: "Musical Director"
+      name: "Karen Gustafson"
+      person_id: "61786"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Kurt Weill"
+      person_id: "64241"
     - department: "direction"
       role: "director"
       name: "Gene Frankel"
@@ -408,19 +569,51 @@ people:
       role: "choreographer"
       name: "Louis Johnson"
       person_id: "69140"
+    - department: "direction"
+      role: "Director"
+      name: "Gene Frankel"
+      person_id: "37940"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Louis Johnson"
+      person_id: "69140"
     - department: "design"
       role: "costume designer"
       name: "Patricia Quinn Stuart"
       person_id: "87092"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Quinn Stuart"
+      person_id: "87092"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Sullivan"
+      person_id: "88034"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Diana Shumlin"
+      person_id: "23320"
   crew:
     - role: "production stage manager"
       name: "Frank Hamilton"
       person_id: "35530"
     - role: "stage manager"
+      name: "Robert Keegan"
+      person_id: "94333"
+    - role: "Production Stage Manager"
+      name: "Frank Hamilton"
+      person_id: "35530"
+    - role: "Stage Manager"
       name: "Robert Keegan"
       person_id: "94333"
   orchestra: []
@@ -484,11 +677,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -513,7 +703,7 @@ sources:
 
 # Lost in the Stars
 
-*Revival musical · opened 18 April 1972 at the Imperial Theatre (Broadway), New York*
+*Revival musical · opened 18 April 1972 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -524,12 +714,13 @@ Lost in the Stars is a 1949-premiered musical with book and lyrics by Maxwell An
 | Field | Value |
 | --- | --- |
 | Opened | 1972-04-18 |
-| Previewed from | — |
+| Previewed from | 1972-04-12 |
+| Previews | 8 |
 | Closed | 1972-05-20 |
 | Performances | 39 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -550,28 +741,38 @@ No pre-Broadway engagement recorded.
 | Dancer | Michael Harrison |
 | Dancer | Michael Oiwake |
 | Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Dancer | Oba-Ya |
+| Dancer; William | Harold Pierson |
 | Drummer | Babafumi Akunyun |
 | Edward Jarvis | David Jay |
 | Edward Jarvis | Riley Mills |
 | Eland | Alex Reed |
 | Eland | Peter Bailey Britton |
 | Foreman/Policeman | Mark Dempsey |
+| Foreman; Policeman | Mark Dempsey |
 | Grace Kumalo | Rosetta LeNoire |
 | Hlabeni | Garrett Saunders |
 | Irina | Margaret Cowie |
 | James Jarvis | Jack Gwillim |
 | Johannes Pafuri | Autris Paige |
+| Johannes Pafuri; Singer | Autris Paige |
 | John Kumalo | Leonard Jackson |
 | Leader | Rod Perry |
 | Linda | Marki Bey |
 | Matthew Kumalo | Damon Evans |
 | Matthew Kumalo | "i" Damon Evans |
 | McRae | Leonard Hayward |
+| McRae; Paulus; Singer | Leonard Hayward |
 | Mrs. Jarvis | Karen Ford |
+| Mrs. Jarvis; Singer | Karen Ford |
 | Mrs. M'kize | Alyce Elizabeth Webb |
+| Mrs. M'kize | Alyce Webb |
+| Performer | Don Coleman |
 | Policeman/The Guard | Roy Hausen |
+| Policeman; The Guard | Roy Hausen |
 | Rose | Judy Gibson |
 | Servant | Richard Triggs |
+| Servant; Singer | Richard Triggs |
 | Singer | Suzanne Cogan |
 | Singer | Therman Bailey |
 | Singer | Urylee Leonardos |
@@ -584,6 +785,7 @@ No pre-Broadway engagement recorded.
 | Singer | Raymond Frith |
 | Singer | Rona Leslie Pervil |
 | Singer | Ruby Greene Aspinall |
+| Singer; The Young Woman | Ruby Greene |
 | Stationmaster | Adam Petroski |
 | Stephen Kumalo | Brock Peters |
 | Stephen Kumalo | Clyde Walker |
@@ -595,12 +797,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Absalom Kumalo | Harold Pierson | Understudy/Swing |
+| Alex | Douglas Grant | Understudy/Swing |
+| Answerer | Edna Husband | Understudy/Swing |
+| Arthur Jarvis; James Jarvis | Mark Dempsey | Understudy/Swing |
+| Edward Jarvis | Riley Mills | Understudy/Swing |
+| Eland | Alexander Reed | Understudy/Swing |
+| Grace Kumalo | Lee Hooper | Understudy/Swing |
+| Irina; Linda | Judy Gibson | Understudy/Swing |
+| Johannes Pafuri; Matthew Kumalo | Sid Marshall | Understudy/Swing |
+| John Kumalo | Leonard Hayward | Understudy/Swing |
+| Leader; Stephen Kumalo | Clyde Walker | Understudy/Swing |
+| The Judge | Adam Petroski | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Kurt Weill |
+| Music Orchestrator | Kurt Weill |
+| Musical Director | Karen Gustafson |
 | composer | Kurt Weill |
 | lyricist | Maxwell Anderson |
 | musical director | Karen Gustafson |
@@ -610,6 +832,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Louis Johnson |
+| Director | Gene Frankel |
 | choreographer | Louis Johnson |
 | director | Gene Frankel |
 
@@ -617,12 +841,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Quinn Stuart |
+| Lighting Design | Paul Sullivan |
+| Scenic Design | Oliver Smith |
 | costume designer | Patricia Quinn Stuart |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Martin Shwartz, Patricia Krawitz, Seymour Krawitz |
+| Producer | Diana Shumlin, Roger L Stevens |
 | press representative | Martin Shwartz |
 | producer | Roger L Stevens |
 
@@ -630,6 +859,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frank Hamilton |
+| Stage Manager | Robert Keegan |
 | production stage manager | Frank Hamilton |
 | stage manager | Robert Keegan |
 
@@ -641,6 +872,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Cry, the Beloved Country" | Alan Paton |
+| Book | Maxwell Anderson |
+| Lyrics | Maxwell Anderson |
+| Music | Kurt Weill |
 | source material (based on novel) | Alan Paton |
 
 ## Box Office
@@ -671,14 +906,12 @@ On the still-dark morning of the execution, Stephen waits alone for the clock to
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

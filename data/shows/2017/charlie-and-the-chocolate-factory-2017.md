@@ -14,7 +14,7 @@ dates:
   closing: "2018-01-14"
 counts:
   previews: null
-  performances: 0
+  performances: 305
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -282,7 +282,184 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mr. Beauregarde"
+      performer: "Alan H Green"
+      person_id: "1831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violet Beauregarde"
+      performer: "Trista Dollison"
+      person_id: "106195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Veruca Salt"
+      performer: "Emma Sofia"
+      person_id: "pbp-emmasofia"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry; Ensemble"
+      performer: "Jared Bradshaw"
+      person_id: "53059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandma Josephine; Ensemble"
+      performer: "Kristy Cates"
+      person_id: "64191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandma Georgina; Ensemble"
+      performer: "Madeleine Doherty"
+      person_id: "71250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cherry; Ensemble"
+      performer: "Stephanie Gibson"
+      person_id: "101137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Green; Ensemble"
+      performer: "Kyle Taylor Parker"
+      person_id: "64280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandpa George; Ensemble"
+      performer: "Paul Slade Smith"
+      person_id: "87993"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Mr. Salt"
+      performer: "Stephen Carrasco"
+      person_id: "101219"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Robin Masella"
+      person_id: "95157"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kristin Piro"
+      person_id: "64166"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Mrs. Bucket"
+      performer: "Amy Quanbeck"
+      person_id: "4418"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Michael Williams"
+      person_id: "79294"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Augustus Gloop; Mike Teavee"
+      performer: "Mikey Winslow"
+      person_id: "79660"
+      covers: null
+      start: null
+      end: null
+    - character: "Willy Wonka; Grandpa Joe; Mr. Salt"
+      performer: "Jared Bradshaw"
+      person_id: "53059"
+      covers: null
+      start: null
+      end: null
+    - character: "Willy Wonka; Grandpa Joe"
+      performer: "Paul Slade Smith"
+      person_id: "87993"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Bucket"
+      performer: "Stephanie Gibson"
+      person_id: "101137"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Gloop; Mrs. Teavee"
+      performer: "Kristy Cates"
+      person_id: "64191"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Gloop; Mrs. Teavee"
+      performer: "Madeleine Doherty"
+      person_id: "71250"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Beauregarde"
+      performer: "Darius Barnes"
+      person_id: "21275"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Beauregarde"
+      performer: "Kyle Taylor Parker"
+      person_id: "64280"
+      covers: null
+      start: null
+      end: null
+    - character: "Violet Beauregarde"
+      performer: "Talya Groves"
+      person_id: "102969"
+      covers: null
+      start: null
+      end: null
+    - character: "Violet Beauregarde"
+      performer: "Monette McKay"
+      person_id: "81637"
+      covers: null
+      start: null
+      end: null
+    - character: "Augustus Gloop"
+      performer: "Elliott Mattox"
+      person_id: "30080"
+      covers: null
+      start: null
+      end: null
+    - character: "Veruca Salt"
+      performer: "Yesenia Ayala"
+      person_id: "112262"
+      covers: null
+      start: null
+      end: null
+    - character: "Veruca Salt"
+      performer: "Paloma Garcia Lee"
+      person_id: "86586"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike Teavee"
+      performer: "Ryan Breslin"
+      person_id: "97524"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -294,6 +471,38 @@ people:
       role: "composer"
       name: "Scott Wittman"
       person_id: "99090"
+    - department: "music"
+      role: "Conductor"
+      name: "Nicholas Skilbeck"
+      person_id: "pbp-nicholasskilbeck"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Nate Patten"
+      person_id: "pbp-natepatten"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Mat Eisenstein"
+      person_id: "76504"
+    - department: "music"
+      role: "Conductor"
+      name: "Nate Patten"
+      person_id: "pbp-natepatten"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Mat Eisenstein"
+      person_id: "76504"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Sue Anschutz"
+      person_id: "101905"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -302,6 +511,26 @@ people:
       role: "choreographer"
       name: "Joshua Bergasse"
       person_id: "60338"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Joshua Bergasse"
+      person_id: "60338"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Matt Lenz"
+      person_id: "76598"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Stephen Kaliski"
+      person_id: "pbp-stephenkaliski"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Alison Solomon"
+      person_id: "3610"
     - department: "design"
       role: "sound design"
       name: "Andrew Keister"
@@ -326,13 +555,202 @@ people:
       role: "scenic and costume designer"
       name: "Mark Thompson"
       person_id: "74821"
+    - department: "design"
+      role: "Scenic and Costume Design"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Video and Projection Design"
+      name: "Jeff Sugg"
+      person_id: "54232"
+    - department: "design"
+      role: "Sound Design"
+      name: "Andrew Keister"
+      person_id: "4733"
+    - department: "design"
+      role: "Hair, Wigs and Makeup"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "UK Associate Scenic Designer"
+      name: "Ben Davies"
+      person_id: "pbp-bendavies"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Rory Powers"
+      person_id: "95897"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Robert Sambrato"
+      person_id: "pbp-robertsambrato"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ken Wills"
+      person_id: "pbp-kenwills"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Simon Harding"
+      person_id: "pbp-simonharding"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Liebert"
+      person_id: "60312"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Tracy Cowit"
+      person_id: "pbp-tracycowit"
   producers:
     - role: "producer"
       name: "Warner Bros. Theatre Ventures Inc."
       person_id: "109457"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Warner Brothers Theatre Ventures"
+      person_id: "pbp-warnerbrotherstheatreventures"
+    - role: "Producer"
+      name: "Langley Park Pictures"
+      person_id: "pbp-langleyparkpictures"
+    - role: "Producer"
+      name: "Neal Street Productions"
+      person_id: "84020"
+    - role: "Executive Producer"
+      name: "Mark Kaufman"
+      person_id: "74684"
+    - role: "Executive Producer"
+      name: "Kevin McCormick"
+      person_id: "pbp-kevinmccormick"
+    - role: "Executive Producer"
+      name: "Caro Newling"
+      person_id: "pbp-caronewling"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Stage Manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+    - role: "Assistant Stage Manager"
+      name: "Derek Michael DiGregorio"
+      person_id: "pbp-derekmichaeldigregorio"
+    - role: "Assistant Stage Manager"
+      name: "Julie Baldauff"
+      person_id: "61136"
+    - role: "Assistant Stage Manager"
+      name: "Hollace Jeffords"
+      person_id: "pbp-hollacejeffords"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Nate Patten"
+      person_id: "pbp-natepatten"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Mat Eisenstein"
+      person_id: "76504"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Dave Noland"
+      person_id: "21433"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Lynne Cohen"
+      person_id: "70493"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ron Janelli"
+      person_id: "pbp-ronjanelli"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Giuseppe Fusco"
+      person_id: "pbp-giuseppefusco"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kyle Hoyt"
+      person_id: "pbp-kylehoyt"
+      chair: null
+    - instrument: "Trumpet/Piccolo Trumpet"
+      performer: "Trevor Neumann"
+      person_id: "106146"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Nathan Mayland"
+      person_id: "pbp-nathanmayland"
+      chair: null
+    - instrument: "Drums"
+      performer: "Warren Odze"
+      person_id: "109541"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Charles Descarfino"
+      person_id: "16169"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Larry Saltzman"
+      person_id: "64790"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Andy Ezrin"
+      person_id: "4863"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
+      chair: null
+    - instrument: "Violin"
+      performer: "Maxim Moston"
+      person_id: "77453"
+      chair: null
+    - instrument: "Cello"
+      performer: "Stephanie Cummins"
+      person_id: "101128"
+      chair: null
+    - instrument: "Bass"
+      performer: "Steve Millhouse"
+      person_id: "101557"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Sue Anschutz"
+      person_id: "101905"
+      chair: null
+    - instrument: "Reeds"
+      performer: "David Young"
+      person_id: "22448"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Chip Abbott"
+      person_id: "17629"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Cody Williams"
+      person_id: "19255"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Halli Toland"
+      person_id: "42990"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Robin Masella"
+      person_id: "95157"
+      character: "Veruca Salt"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-04-02"
@@ -571,12 +989,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -613,8 +1028,9 @@ Directed by Sam Mendes, the musical premiered in the West End at the Theatre Roy
 | --- | --- |
 | Opened | 2017-04-23 |
 | Previewed from | 2017-03-28 |
+| Previews | unknown |
 | Closed | 2018-01-14 |
-| Performances | unknown |
+| Performances | 305 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Lunt-Fontanne Theatre, New York |
@@ -632,6 +1048,7 @@ No pre-Broadway engagement recorded.
 | Charlie Bucket | Jake Ryan Flynn |
 | Charlie Bucket | Ryan Foust |
 | Charlie Bucket | Ryan Sell |
+| Cherry; Ensemble | Stephanie Gibson |
 | Ensemble | Stephanie Gibson |
 | Ensemble | Talya Groves |
 | Ensemble | Yesenia Ayala |
@@ -646,13 +1063,19 @@ No pre-Broadway engagement recorded.
 | Ensemble | Paul Slade Smith |
 | Ensemble | Ryan Breslin |
 | Grandma Georgina | Madeleine Doherty |
+| Grandma Georgina; Ensemble | Madeleine Doherty |
+| Grandma Josephine; Ensemble | Kristy Cates |
+| Grandpa George; Ensemble | Paul Slade Smith |
 | Grandpa Joe | John Rubinstein |
+| Jerry; Ensemble | Jared Bradshaw |
 | Mike Teavee | Michael Wartella |
 | Mr. Beauregard | Alan H Green |
+| Mr. Beauregarde | Alan H Green |
 | Mr. Salt | Ben Crawford |
 | Mrs. Bucket | Emily Padgett |
 | Mrs. Gloop | Kathy Fitzgerald |
 | Mrs. Green | Kyle Taylor Parker |
+| Mrs. Green; Ensemble | Kyle Taylor Parker |
 | Mrs. Teavee | Jackie Hoffman |
 | Mrs. Teavee | Kristy Cates |
 | Performer | Stephen Carrasco |
@@ -662,19 +1085,55 @@ No pre-Broadway engagement recorded.
 | Performer | Mikey Winslow |
 | Performer | Robin Masella |
 | Veruca Salt | Emma Pfaeffle |
+| Veruca Salt | Emma Sofia |
 | Violet Beauregard | Trista Dollison |
+| Violet Beauregarde | Trista Dollison |
 | Willy Wonka | Christian Borle |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Augustus Gloop | Elliott Mattox | Understudy/Swing |
+| Mike Teavee | Ryan Breslin | Understudy/Swing |
+| Mr. Beauregarde | Darius Barnes | Understudy/Swing |
+| Mr. Beauregarde | Kyle Taylor Parker | Understudy/Swing |
+| Mrs. Bucket | Stephanie Gibson | Understudy/Swing |
+| Mrs. Gloop; Mrs. Teavee | Kristy Cates | Understudy/Swing |
+| Mrs. Gloop; Mrs. Teavee | Madeleine Doherty | Understudy/Swing |
+| Swing | Kristin Piro | Understudy/Swing |
+| Swing | Michael Williams | Understudy/Swing |
+| Swing | Robin Masella | Understudy/Swing |
+| Swing; Augustus Gloop; Mike Teavee | Mikey Winslow | Understudy/Swing |
+| Swing; Mr. Salt | Stephen Carrasco | Understudy/Swing |
+| Swing; Mrs. Bucket | Amy Quanbeck | Understudy/Swing |
+| Veruca Salt | Yesenia Ayala | Understudy/Swing |
+| Veruca Salt | Paloma Garcia Lee | Understudy/Swing |
+| Violet Beauregarde | Talya Groves | Understudy/Swing |
+| Violet Beauregarde | Monette McKay | Understudy/Swing |
+| Willy Wonka; Grandpa Joe | Paul Slade Smith | Understudy/Swing |
+| Willy Wonka; Grandpa Joe; Mr. Salt | Jared Bradshaw | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Chip Abbott | Replacement Performer |
+| Swing | Cody Williams | Replacement Performer |
+| Swing | Halli Toland | Replacement Performer |
+| Veruca Salt | Robin Masella | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Michael Starobin |
+| Assistant Conductor | Mat Eisenstein, Sue Anschutz |
+| Associate Conductor | Mat Eisenstein, Nate Patten |
+| Conductor | Nate Patten, Nicholas Skilbeck |
+| Orchestrations | Doug Besterman |
 | composer | Scott Wittman |
 | orchestrator | Doug Besterman |
 
@@ -682,6 +1141,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Alison Solomon |
+| Associate Director | Matt Lenz |
+| Choreographer | Joshua Bergasse |
+| Director | Jack O'Brien |
+| Resident Director | Stephen Kaliski |
 | choreographer | Joshua Bergasse |
 | director | Jack O'Brien |
 
@@ -689,6 +1153,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Rachel Attridge |
+| Assistant Lighting Designer | Ken Elliott, Ken Wills, Robert Sambrato |
+| Assistant Sound Designer | Tracy Cowit |
+| Associate Costume Designer | Rory Powers |
+| Associate Lighting Designer | Craig Stelzenmuller |
+| Associate Projection Designer | Simon Harding |
+| Associate Scenic Designer | Nancy Thun |
+| Associate Sound Designer | Josh Liebert |
+| Hair, Wigs and Makeup | Campbell Young Associates |
+| Lighting Design | Japhy Weideman |
+| Scenic and Costume Design | Mark Thompson |
+| Sound Design | Andrew Keister |
+| UK Associate Scenic Designer | Ben Davies |
+| Video and Projection Design | Jeff Sugg |
 | lighting designer | Japhy Weideman |
 | projection design | Jeff Sugg |
 | puppet designer | Basil Twist |
@@ -700,21 +1178,70 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Allison Dufford, Jason Haft |
+| Associate Company Manager | Jason Haft |
+| Associate General Manager | Jalaina Ross |
+| Casting | Rachel Hoffman, Telsey + Company |
+| Company Manager | Jason Haft, Marc Borsak |
+| Digital Marketing | Situation Interactive |
+| Executive Producer | Caro Newling, Kevin McCormick, Mark Kaufman |
+| General Manager | Foresight Theatrical, Mark Shacket |
+| General Press Representative | Polk &amp; Co. |
+| Marketing Direction | On the Rialto, The GROner Group |
+| Press Representative | Colgan McNeil, Matt Polk, Molly Wyatt, Wayne Wolfe |
+| Producer | Langley Park Pictures, Neal Street Productions, Warner Brothers Theatre Ventures |
 | casting | Telsey + Company |
 | producer | Warner Bros. Theatre Ventures Inc. |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Derek Michael DiGregorio, Hollace Jeffords, Julie Baldauff |
+| Production Stage Manager | Michael J Passaro |
+| Stage Manager | Pat Sosnow |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Steve Millhouse |
+| Cello | Stephanie Cummins |
+| Concertmaster | Cenovia Cummins |
+| Drums | Warren Odze |
+| French Horn | Kyle Hoyt |
+| Guitar | Larry Saltzman |
+| Keyboard | Andy Ezrin, Mat Eisenstein, Nate Patten, Sue Anschutz |
+| Percussion | Charles Descarfino |
+| Reeds | Dave Noland, David Young, Giuseppe Fusco, Lynne Cohen, Ron Janelli |
+| Trombone | Nathan Mayland |
+| Trumpet/Piccolo Trumpet | Trevor Neumann |
+| Violin | Maxim Moston |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Arrangements | Marc Shaiman |
+| Assistant Dance Captain | Mikey Winslow |
+| Based on the novel by | Roald Dahl |
+| Book | David Greig |
+| Dance Captain | Kristin Piro |
+| Dialect Coach | Kate Wilson |
+| Lyrics | Marc Shaiman, Scott Wittman |
+| Music | Marc Shaiman |
+| Music Coordinator | John Miller |
+| Music Copying | JoAnn Kane Music Service, Mark Graham, Russell Bartmus |
+| Music Direction | Nicholas Skilbeck |
+| Music Supervision | Nicholas Skilbeck |
+| Music Technology | Phij Adams |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
+| Production Properties Supervisor | Buist Bickley |
+| Puppetry | Basil Twist |
+| Songs from the Motion Picture by | Anthony Newley, Leslie Bricusse |
+| Special Effects Design Consultant | Jeremy Chernick |
 | author (source material) | Roald Dahl |
 | bookwriter | David Greig |
 | production properties supervisor | Buist Bickley |
@@ -756,14 +1283,10 @@ With Augustus gone, Wonka is more concerned about the possible contamination of 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

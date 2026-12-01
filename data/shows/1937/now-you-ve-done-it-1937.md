@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-03-05"
-  closing: null
+  closing: "1937-04-10"
 counts:
   previews: null
   performances: 43
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1937-03-05"
-      end: null
+      end: "1937-04-10"
       note: null
   pre_broadway:
     flagged: false
@@ -128,16 +128,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Harry Gleason"
+      performer: "Junior Eric Burtis"
+      person_id: "pbp-juniorericburtis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Helburn"
+      performer: "Ralph W Chambers"
+      person_id: "91214"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Antoinette Perry"
+      person_id: "pbp-antoinetteperry"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
   producers:
     - role: "producer"
+      name: "Brock Pemberton"
+      person_id: "13045"
+    - role: "Producer"
       name: "Brock Pemberton"
       person_id: "13045"
   crew: []
@@ -176,7 +201,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -206,12 +230,13 @@ sources:
 | --- | --- |
 | Opened | 1937-03-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-04-10 |
 | Performances | 43 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -226,6 +251,7 @@ No pre-Broadway engagement recorded.
 | Harlan L. Hazlett, Junior | Walter Greaza |
 | Lawrence Ainsworth | Richard Carlson |
 | Mr. Harry Gleason | Eric Burtis |
+| Mr. Harry Gleason | Junior Eric Burtis |
 | Mrs. Harlan L. Hazlett, Junior | Barbara Robbins |
 | Mrs. Harlan L. Hazlett, Senior | Evelyn Varden |
 | Mrs. Harry Gleason | Jane Bancroft |
@@ -234,6 +260,7 @@ No pre-Broadway engagement recorded.
 | Muggsie | Jack Tyler |
 | Newsboy | Radley E Collins |
 | Sam Helburn | Ralph Chambers |
+| Sam Helburn | Ralph W Chambers |
 | Senator Elias M. Vandergroot | George Lessey |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -242,24 +269,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Antoinette Perry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Brock Pemberton |
 | producer | Brock Pemberton |
 
 ## Stage Crew
@@ -272,7 +307,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Mary Chase |
 
 ## Box Office
 
@@ -292,7 +329,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

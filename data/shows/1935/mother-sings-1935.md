@@ -177,6 +177,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ben Schermer"
+      performer: "Wendell K Phillips"
+      person_id: "109671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Wilkins"
+      performer: "Royal C. Stout"
+      person_id: "pbp-royalcstout"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,12 +199,23 @@ people:
       role: "director (staging)"
       name: "Hugh Stanislaus Stange"
       person_id: "47739"
+    - department: "direction"
+      role: "Staging"
+      name: "Hugh Stanislaus Stange"
+      person_id: "47739"
     - department: "design"
       role: "scenic designer"
       name: "Harry Gordon Bennett"
       person_id: "43998"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Gordon Bennett"
+      person_id: "43998"
   producers:
     - role: "producer"
+      name: "William Crosby"
+      person_id: "110445"
+    - role: "Producer"
       name: "William Crosby"
       person_id: "110445"
   crew: []
@@ -259,6 +284,7 @@ sources:
 | --- | --- |
 | Opened | 1935-11-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -276,6 +302,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Amelia Rowe | Clara Bertaud |
 | Aunt Martha | Violet Hill |
+| Ben Schermer | Wendell K Phillips |
 | Ben Schermer | Wendell Phillips |
 | Bert Miller | William Nunn |
 | Cameraman | Herbert Morrill |
@@ -284,6 +311,7 @@ No pre-Broadway engagement recorded.
 | Eva Wilkins | Mae Shults |
 | Frank Schermer | Ralph Theodore |
 | George Wilkins | Stout |
+| George Wilkins | Royal C. Stout |
 | Jenny Sykes | Virginia Runyon |
 | Judge Black | E J Blunkall |
 | Judge Purdy | John L Kearney |
@@ -302,6 +330,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -310,18 +342,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Hugh Stanislaus Stange |
 | director (staging) | Hugh Stanislaus Stange |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Harry Gordon Bennett |
 | scenic designer | Harry Gordon Bennett |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | William Crosby |
 | producer | William Crosby |
 
 ## Stage Crew
@@ -336,6 +371,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hugh Stanislaus Stange |
 | playwright | Hugh Stanislaus Stange |
 
 ## Box Office

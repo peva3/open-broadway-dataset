@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-10-03"
   opening: "1966-10-04"
   closing: "1966-12-31"
 counts:
-  previews: null
+  previews: 8
   performances: 103
   intermissions: 0
 runtime_minutes: null
@@ -212,12 +212,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy"
+      performer: "Curt Dempster"
+      person_id: "20107"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Rose Gregorio"
+      person_id: "96120"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Mitchell Jason"
+      person_id: "81198"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Ulu Grosbard"
+      person_id: "106405"
+    - department: "direction"
+      role: "Director"
       name: "Ulu Grosbard"
       person_id: "106405"
     - department: "design"
@@ -232,10 +254,34 @@ people:
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kert F Lundell"
+      person_id: "63570"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Eugene V Wolsk"
       person_id: "32461"
+    - role: "Producer"
+      name: "Alan King"
+      person_id: "1859"
+    - role: "Producer"
+      name: "Walter A. Hyman, Ltd."
+      person_id: "pbp-walterahymanltd"
+    - role: "Producer"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
   crew:
     - role: "stage manager"
       name: "Curt Dempster"
@@ -243,6 +289,12 @@ people:
     - role: "production stage manager"
       name: "Del Hughes"
       person_id: "22821"
+    - role: "Production Stage Manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "Stage Manager"
+      name: "Curt Dempster"
+      person_id: "20107"
   orchestra: []
   replacements: []
 box_office:
@@ -274,11 +326,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -313,7 +362,8 @@ The Investigation (1965) is a play by German playwright Peter Weiss that depicts
 | Field | Value |
 | --- | --- |
 | Opened | 1966-10-04 |
-| Previewed from | — |
+| Previewed from | 1966-10-03 |
+| Previews | 8 |
 | Closed | 1966-12-31 |
 | Performances | 103 |
 | Intermissions | 0 |
@@ -360,7 +410,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Curt Dempster | Understudy/Swing |
+| Understudy | Mitchell Jason | Understudy/Swing |
+| Understudy | Rose Gregorio | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -370,12 +428,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ulu Grosbard |
 | director | Ulu Grosbard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Anna Hill Johnstone |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Kert F Lundell |
 | costume designer | Anna Hill Johnstone |
 | lighting designer | Martin Aronstein |
 | scenic designer | Kert F Lundell |
@@ -384,6 +446,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Lawrence Belling, Violet Welles |
+| Producer | Alan King, Emanuel Azenberg, Eugene V Wolsk, Walter A. Hyman, Ltd. |
 | general press representative | Merle Debuskey |
 | press representative | Violet Welles |
 | producer | Eugene V Wolsk |
@@ -392,6 +457,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Del Hughes |
+| Stage Manager | Curt Dempster |
 | production stage manager | Del Hughes |
 | stage manager | Curt Dempster |
 
@@ -403,6 +470,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Jon Swan, Ulu Grosbard |
+| Writer | Peter Weiss |
 | playwright | Peter Weiss |
 
 ## Box Office
@@ -423,8 +492,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -432,7 +499,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -13,8 +13,8 @@ dates:
   opening: "2018-04-26"
   closing: "2018-07-01"
 counts:
-  previews: null
-  performances: 0
+  previews: 28
+  performances: 67
   intermissions: 2
 runtime_minutes: null
 venues:
@@ -198,7 +198,77 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Theodore Hickman (Hickey)"
+      performer: "Denzel Washington"
+      person_id: "23105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Parrit"
+      performer: "Austin Butler"
+      person_id: "7776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Piet Wetjoen (The General)"
+      performer: "Dakin Matthews"
+      person_id: "20504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecil Lewis (The Captain)"
+      performer: "Frank Wood"
+      person_id: "36102"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Margie; Pearl; Cora"
+      performer: "Paula Jon DeRose"
+      person_id: "88138"
+      covers: null
+      start: null
+      end: null
+    - character: "Rocky Pioggi; Pat McGloin; Chuck Morello"
+      performer: "Joe Forbrich"
+      person_id: "56319"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Hope; Cecil Lewis; Piet Wetjoen; Pat McGloin; Ed Mosher"
+      performer: "Christopher Ryan Grant"
+      person_id: "18145"
+      covers: null
+      start: null
+      end: null
+    - character: "Larry Slade; Jimmy Tomorrow"
+      performer: "Thomas Michael Hammond"
+      person_id: "104656"
+      covers: null
+      start: null
+      end: null
+    - character: "Willie Oban; Don Parritt; Moran; Lieb"
+      performer: "Sam Lilja"
+      person_id: "98143"
+      covers: null
+      start: null
+      end: null
+    - character: "Hugo Kalmar; Cecil Lewis; Piet Wetjoen; Jimmy Tomorrow; Moran"
+      performer: "David L Townsend"
+      person_id: "21946"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Mott; Theodore Hickman (Hickey)"
+      performer: "Joe Wilson Jr."
+      person_id: "56550"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -206,6 +276,14 @@ people:
       role: "director"
       name: "George C Wolfe"
       person_id: "38480"
+    - department: "direction"
+      role: "Director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Lisa Kopitsky"
+      person_id: "pbp-lisakopitsky"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -226,6 +304,54 @@ people:
       role: "scenic designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Co-Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Co-Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Mia Neal"
+      person_id: "pbp-mianeal"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Kathleen Brown"
+      person_id: "62445"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Evan Adamson"
+      person_id: "pbp-evanadamson"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jisun Kim"
+      person_id: "55734"
+    - department: "design"
+      role: "Associate Costumer Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Joshua Reid"
+      person_id: "60369"
   producers:
     - role: "producer"
       name: "Candy Spelling"
@@ -236,8 +362,99 @@ people:
     - role: "executive producer"
       name: "Sue Wagner"
       person_id: "101953"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Barry Diller"
+      person_id: "pbp-barrydiller"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "Universal Theatrical Group"
+      person_id: "pbp-universaltheatricalgroup"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Dan Frishwasser"
+      person_id: "pbp-danfrishwasser"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Candy Spelling"
+      person_id: "14150"
+    - role: "Producer"
+      name: "Stephen C. Byrd &amp; Alia Jones-Harvey"
+      person_id: "pbp-stephencbyrdampaliajonesharvey"
+    - role: "Producer"
+      name: "Gavin Kalin Productions"
+      person_id: "pbp-gavinkalinproductions"
+    - role: "Producer"
+      name: "Patty Baker"
+      person_id: "pbp-pattybaker"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "Diana DiMenna"
+      person_id: "pbp-dianadimenna"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "Wendy Federman &amp; Heni Koenigsberg"
+      person_id: "pbp-wendyfedermanamphenikoenigsberg"
+    - role: "Producer"
+      name: "Benjamin Lowy &amp; Adrian Salpeter"
+      person_id: "pbp-benjaminlowyampadriansalpeter"
+    - role: "Producer"
+      name: "Jason Blum"
+      person_id: "pbp-jasonblum"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+    - role: "Associate Producer"
+      name: "Jillian Robbins"
+      person_id: "55428"
+    - role: "Associate Producer"
+      name: "Tom Ishizuka"
+      person_id: "pbp-tomishizuka"
+  crew:
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Narda Alcorn"
+      person_id: "83699"
+    - role: "Stage Manager"
+      name: "Anne McPherson"
+      person_id: "pbp-annemcpherson"
+    - role: "Assistant Stage Manager"
+      name: "Matthew Matulewicz"
+      person_id: "pbp-matthewmatulewicz"
+  orchestra:
+    - instrument: "Piano Thumping"
+      performer: "Lawrence Yurman"
+      person_id: "65415"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -342,12 +559,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -385,8 +598,9 @@ During a press conference before the 1946 opening of the stage play, O'Neill sai
 | --- | --- |
 | Opened | 2018-04-26 |
 | Previewed from | 2018-03-22 |
+| Previews | 28 |
 | Closed | 2018-07-01 |
-| Performances | unknown |
+| Performances | 67 |
 | Intermissions | 2 |
 | Runtime | unknown |
 | Broadway theatre | Bernard B. Jacobs Theatre, New York |
@@ -401,9 +615,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Cecil Lewis | Frank Wood |
+| Cecil Lewis (The Captain) | Frank Wood |
 | Chuck Morello | Danny Mastrogiorgio |
 | Cora | Tammy Blanchard |
 | Cora | Paula Jon DeRose |
+| Don Parrit | Austin Butler |
 | Don Parritt | Austin Butler |
 | Ed Mosher | Bill Irwin |
 | Ed Mosher | Christopher Ryan Grant |
@@ -419,9 +635,11 @@ No pre-Broadway engagement recorded.
 | Pearl | Carolyn Braver |
 | Piet Wetjoen | Dakin Matthews |
 | Piet Wetjoen | David L Townsend |
+| Piet Wetjoen (The General) | Dakin Matthews |
 | Rocky Pioggi | Danny McCarthy |
 | Theodore "Hickey" Hickman | Denzel Washington |
 | Theodore Hickman | Joe Wilson Jr. |
+| Theodore Hickman (Hickey) | Denzel Washington |
 | Willie Oban | Neal Huff |
 | Willie Oban | Sam Lilja |
 
@@ -429,7 +647,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Harry Hope; Cecil Lewis; Piet Wetjoen; Pat McGloin; Ed Mosher | Christopher Ryan Grant | Understudy/Swing |
+| Hugo Kalmar; Cecil Lewis; Piet Wetjoen; Jimmy Tomorrow; Moran | David L Townsend | Understudy/Swing |
+| Joe Mott; Theodore Hickman (Hickey) | Joe Wilson Jr. | Understudy/Swing |
+| Larry Slade; Jimmy Tomorrow | Thomas Michael Hammond | Understudy/Swing |
+| Margie; Pearl; Cora | Paula Jon DeRose | Understudy/Swing |
+| Rocky Pioggi; Pat McGloin; Chuck Morello | Joe Forbrich | Understudy/Swing |
+| Willie Oban; Don Parritt; Moran; Lieb | Sam Lilja | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -439,12 +669,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George C Wolfe |
+| Fight Director | Lisa Kopitsky |
 | director | George C Wolfe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costumer Designer | Matthew Pachtman |
+| Associate Lighting Designer | Vivien Leone |
+| Associate Scenic Designer | Evan Adamson, Jisun Kim |
+| Associate Sound Designer | Joshua Reid |
+| Co-Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Costume Design | Ann Roth |
+| Hair and Wig Design | Mia Neal |
+| Makeup Design | Kathleen Brown |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Dan Moses Schreier |
 | costume designer | Ann Roth |
 | hair & wig designer | Mia M Neal |
 | lighting designer | Jules Fisher |
@@ -455,6 +697,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Associate Company Manager | Jessica Fried |
+| Associate Producer | Jillian Robbins, Tom Ishizuka |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Daniel Hoyos |
+| Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Bill Coyle, Marie Bshara, Matthew Troillett, Rick Miramontez |
+| Producer | Barry Diller, Benjamin Lowy &amp; Adrian Salpeter, Caiola Productions, Candy Spelling, Dan Frishwasser, David Mirvish, Diana DiMenna, Eli Bush, Eric Falkenstein, Gavin Kalin Productions, James L Nederlander, Jason Blum, John Gore Organization, Patty Baker, Peter May, Scott Rudin, Stephanie P McClelland, Stephen C. Byrd &amp; Alia Jones-Harvey, Universal Theatrical Group, Wendy Federman &amp; Heni Koenigsberg |
 | associate producer | Jillian Robbins |
 | executive producer | Sue Wagner |
 | general manager | Joey+Parnes+Productions |
@@ -462,16 +713,27 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Matthew Matulewicz |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Narda Alcorn |
+| Stage Manager | Anne McPherson |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano Thumping | Lawrence Yurman |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Kate Wilson |
+| General Management | Joey+Parnes+Productions |
+| Playwright | Eugene O'Neill |
+| Production Photographer | Brigitte Lacombe |
 | playwright | Eugene O'Neill |
 
 ## Box Office
@@ -508,14 +770,9 @@ Most of the men Hickey talked with do go out into the world—dressed up, hopefu
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -415,6 +415,111 @@ people:
       start: null
       end: null
       note: null
+    - character: "Buddy; Buddy Rose; Rose Walthal; The Paris Rose"
+      performer: "Karyl Norman"
+      person_id: "61961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy; Dorothy Walthal"
+      performer: "Nancy Welford"
+      person_id: "83616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Flunkey; Second Gendarme; The Four Buddies"
+      performer: "Philip Duey"
+      person_id: "89707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mimi; Lady of the Ensemble"
+      performer: "Marguerite Dunne"
+      person_id: "72944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fleurette; Lady of the Ensemble"
+      performer: "Rita Dunne"
+      person_id: "93468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valda de Corsona"
+      performer: "Harriett Lorraine"
+      person_id: "43617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henri; Gentleman of the Ensemble"
+      performer: "Glenn McComas"
+      person_id: "40982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georges; The Four Buddies"
+      performer: "Leonard Saxon"
+      person_id: "66447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcel; The Four Buddies"
+      performer: "Henry Shope"
+      person_id: "46381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacques; Gentleman of the Ensemble"
+      performer: "Billy Skinner"
+      person_id: "11616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bricklayer; First Gendarme; The Four Buddies"
+      performer: "James A Waites"
+      person_id: "51143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie; Lady of the Ensemble"
+      performer: "Jean Watson"
+      person_id: "53798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgette; Lady of the Ensemble"
+      performer: "Ada Winston"
+      person_id: "741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Nurse; Lady of the Ensemble"
+      performer: "Juanita Zerbe"
+      person_id: "60633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Bobbie Campbell"
+      person_id: "12211"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -435,8 +540,32 @@ people:
       role: "musical director"
       name: "Louis Gress"
       person_id: "69101"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Gress"
+      person_id: "69101"
+    - department: "music"
+      role: "Orchestration"
+      name: "Frank E Barry"
+      person_id: "35409"
     - department: "direction"
       role: "director (stage director)"
+      name: "P A Leonard"
+      person_id: "86441"
+    - department: "direction"
+      role: "Orchestra Director"
+      name: "Frank E Barry"
+      person_id: "35409"
+    - department: "direction"
+      role: "Production Revision and Staging"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Dance and Ensemble Staging"
+      name: "Busby Berkeley"
+      person_id: "13591"
+    - department: "direction"
+      role: "Stage Director"
       name: "P A Leonard"
       person_id: "86441"
     - department: "design"
@@ -447,8 +576,27 @@ people:
       role: "scenic designer"
       name: "Gus Wimazal"
       person_id: "42233"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Louis Kennel"
+      person_id: "69152"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Gus Wimazal"
+      person_id: "42233"
+    - department: "design"
+      role: "Costume Design"
+      name: "Karyl Norman"
+      person_id: "61961"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ellis Porter"
+      person_id: "30109"
   producers:
     - role: "producer"
+      name: "Frank L Teller"
+      person_id: "35653"
+    - role: "Producer"
       name: "Frank L Teller"
       person_id: "35653"
   crew: []
@@ -516,6 +664,7 @@ sources:
 | --- | --- |
 | Opened | 1927-04-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-06-04 |
 | Performances | 56 |
 | Intermissions | 0 |
@@ -532,10 +681,15 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Pop" Poulet | Luis Alberni |
+| A Bricklayer; First Gendarme; The Four Buddies | James A Waites |
 | A Flunkey | Julio Alvarez |
+| Another Flunkey; Second Gendarme; The Four Buddies | Philip Duey |
+| Buddy; Buddy Rose; Rose Walthal; The Paris Rose | Karyl Norman |
 | Dorothy Walthal | Nancy Welford |
+| Dorothy; Dorothy Walthal | Nancy Welford |
 | Duke De Corsona | Joseph Lertora |
 | Fifi | Ninon Natalie |
+| Fleurette; Lady of the Ensemble | Rita Dunne |
 | Gentleman of the Ensemble | Billy Skinner |
 | Gentleman of the Ensemble | Buddy Niles |
 | Gentleman of the Ensemble | Edward Mackey |
@@ -545,14 +699,19 @@ No pre-Broadway engagement recorded.
 | Gentleman of the Ensemble | Lew Walker |
 | Gentleman of the Ensemble | Oliver Wendel Twist |
 | Georges | Leonard Saxon |
+| Georges; The Four Buddies | Leonard Saxon |
+| Georgette; Lady of the Ensemble | Ada Winston |
 | Helen | Helen Fables |
 | Henri | Glenn McComas |
+| Henri; Gentleman of the Ensemble | Glenn McComas |
 | Henriette | Jane Swanson |
 | Jack | Sylvan Lee |
+| Jacques; Gentleman of the Ensemble | Billy Skinner |
 | Jill | Jane Moore |
 | Lady of the Ensemble | Thelma Rankin |
 | Lady of the Ensemble | Betty McMillan |
 | Lady of the Ensemble | Virginia Ray |
+| Lady of the Ensemble | Bobbie Campbell |
 | Lady of the Ensemble | Bobby Campbell |
 | Lady of the Ensemble | Cecil Boylan |
 | Lady of the Ensemble | Edyth Ray |
@@ -573,8 +732,11 @@ No pre-Broadway engagement recorded.
 | Lady of the Ensemble | Rosalie Trego |
 | Lady of the Ensemble | Ruth Sato |
 | Louis | Paul Darnelle |
+| Marcel; The Four Buddies | Henry Shope |
+| Marie; Lady of the Ensemble | Jean Watson |
 | Marion Hobart | Frances Upton |
 | Mimi | Marguerite Dunne |
+| Mimi; Lady of the Ensemble | Marguerite Dunne |
 | Mrs. Walthal | Maude Odell |
 | Pat Perkins | Lew Hearn |
 | Powers | Ralph Whitehead |
@@ -584,7 +746,9 @@ No pre-Broadway engagement recorded.
 | The Four Buddies | James A Waites |
 | The Four Buddies | Philip Duey |
 | The Nurse | Juanita Zerbe |
+| The Nurse; Lady of the Ensemble | Juanita Zerbe |
 | Valda De Corsona | Harriett Lorraine |
+| Valda de Corsona | Harriett Lorraine |
 | William Walthal | AS Byron |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -593,10 +757,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Gress |
+| Orchestration | Frank E Barry |
 | composer | Abel Baer |
 | lyricist | Joseph Young |
 | musical director | Louis Gress |
@@ -606,12 +776,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance and Ensemble Staging | Busby Berkeley |
+| Orchestra Director | Frank E Barry |
+| Production Revision and Staging | Edgar MacGregor |
+| Stage Director | P A Leonard |
 | director (stage director) | P A Leonard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ellis Porter, Karyl Norman |
+| Scenic Design | Gus Wimazal, Louis Kennel |
 | costume designer | Ellis Porter |
 | scenic designer | Gus Wimazal |
 
@@ -619,6 +795,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Warren F Lemon |
+| Press Representative | D Frank Marcus |
+| Producer | Frank L Teller |
 | business manager | Warren F Lemon |
 | press representative | D Frank Marcus |
 | producer | Frank L Teller |
@@ -635,6 +814,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Albert Cowles, Jack McClellan |
+| Lyrics | Joseph Young, Samuel M. Lewis |
+| Music | Abel Baer |
 | bookwriter | Jack McClellan |
 | theatre owner / operator | AL Erlanger |
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-02-28"
   opening: "1995-03-26"
   closing: "1997-06-22"
 counts:
-  previews: null
+  previews: 26
   performances: 674
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1995-03-26"
       end: "1997-06-22"
@@ -51,6 +51,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Rob Becker"
+      person_id: "93583"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -59,8 +66,14 @@ people:
     - role: "producer"
       name: "Inc. Contemporary Productions"
       person_id: "19645"
+    - role: "Producer"
+      name: "Contemporary Productions, Inc., an SFX Entertainment company"
+      person_id: "pbp-contemporaryproductionsincansfxentertainmentcompany"
   crew:
     - role: "production stage manager"
+      name: "Jason Lindhorst"
+      person_id: "53151"
+    - role: "Production Stage Manager"
       name: "Jason Lindhorst"
       person_id: "53151"
   orchestra: []
@@ -672,7 +685,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -694,19 +706,20 @@ sources:
 
 # Rob Becker's Defending the Caveman
 
-*Original special · opened 26 March 1995 at the Hayes Theatre, New York*
+*Original special · opened 26 March 1995 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1995-03-26 |
-| Previewed from | — |
+| Previewed from | 1995-02-28 |
+| Previews | 26 |
 | Closed | 1997-06-22 |
 | Performances | 674 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -717,6 +730,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Performer | Rob Becker |
 | Performer in Opening Video | Erin Becker |
 | Performer in Opening Video | Rob Becker |
 | Voices on Opening Video | Heidi Sandvol |
@@ -726,6 +740,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -743,6 +761,10 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Company Manager | Todd Grove |
+| General Press Representative | Merle Frimark |
+| Producer | Contemporary Productions, Inc., an SFX Entertainment company |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Todd Grove |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -752,6 +774,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jason Lindhorst |
 | production stage manager | Jason Lindhorst |
 
 ## Orchestra
@@ -762,6 +785,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Opening Video Directed | Terrence M. O'Keefe |
+| Opening Video Written and Produced | Rob Becker |
+| Photographer | Joan Marcus |
+| Technical Consultant | Kenny Phillips |
+| Writer | Rob Becker |
 | playwright | Rob Becker |
 | technical consultant | Kenny Phillips |
 | theatre owner / operator | Donald Tick |
@@ -797,7 +825,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

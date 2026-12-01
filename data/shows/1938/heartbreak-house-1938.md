@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-04-29"
-  closing: null
+  closing: "1938-06-11"
 counts:
   previews: null
   performances: 48
@@ -22,7 +22,7 @@ venues:
     - name: "Mercury Theatre"
       city: "New York"
       start: "1938-04-29"
-      end: null
+      end: "1938-06-11"
       note: null
   pre_broadway:
     flagged: false
@@ -93,10 +93,21 @@ people:
       start: null
       end: null
       note: null
+    - character: "Randall Utterword"
+      performer: "John Hoyt"
+      person_id: "57761"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Orson Welles"
+      person_id: "86176"
     - department: "design"
       role: "scenic designer"
       name: "John Koenig"
@@ -105,97 +116,41 @@ people:
       role: "costume designer"
       name: "Millia Davenport"
       person_id: "79970"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Koenig"
+      person_id: "90520"
+    - department: "design"
+      role: "Costume Design"
+      name: "Millia Davenport"
+      person_id: "79970"
   producers:
     - role: "producer"
       name: "Orson Welles"
       person_id: "86176"
+    - role: "Producer"
+      name: "Orson Welles"
+      person_id: "86176"
+    - role: "Producer"
+      name: "John Houseman"
+      person_id: "57753"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2006-09-17"
-  last_week: "2006-12-17"
-  weeks: 14
-  total_gross: 3177764
-  total_attendance: 67971
-  total_performances: 79
-  average_ticket: 46.75
-  average_capacity_pct: 84.4
-  best_week: "2006-10-29"
-  best_week_gross: 246135
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2006-09-17"
-      gross: 146539
-      attendance: 3233
-      capacity_pct: 87.38
-      performances: 0
-    - week: "2006-09-24"
-      gross: 216560
-      attendance: 4988
-      capacity_pct: 84.26
-      performances: 0
-    - week: "2006-10-01"
-      gross: 232195
-      attendance: 5133
-      capacity_pct: 86.71
-      performances: 0
-    - week: "2006-10-08"
-      gross: 233009
-      attendance: 4956
-      capacity_pct: 83.72
-      performances: 0
-    - week: "2006-10-15"
-      gross: 215619
-      attendance: 4509
-      capacity_pct: 76.17
-      performances: 7
-    - week: "2006-10-22"
-      gross: 243279
-      attendance: 5088
-      capacity_pct: 85.95
-      performances: 8
-    - week: "2006-10-29"
-      gross: 246135
-      attendance: 5130
-      capacity_pct: 86.66
-      performances: 8
-    - week: "2006-11-05"
-      gross: 243821
-      attendance: 5097
-      capacity_pct: 86.1
-      performances: 8
-    - week: "2006-11-12"
-      gross: 244746
-      attendance: 5118
-      capacity_pct: 86.45
-      performances: 8
-    - week: "2006-11-19"
-      gross: 234678
-      attendance: 5062
-      capacity_pct: 85.51
-      performances: 8
-    - week: "2006-11-26"
-      gross: 234427
-      attendance: 4879
-      capacity_pct: 82.42
-      performances: 8
-    - week: "2006-12-03"
-      gross: 244112
-      attendance: 5156
-      capacity_pct: 87.09
-      performances: 8
-    - week: "2006-12-10"
-      gross: 228028
-      attendance: 4798
-      capacity_pct: 81.05
-      performances: 8
-    - week: "2006-12-17"
-      gross: 214616
-      attendance: 4824
-      capacity_pct: 81.49
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Heartbreak House"
   url: "https://en.wikipedia.org/wiki/Heartbreak_House"
@@ -212,12 +167,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -234,9 +190,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Heartbreak House
@@ -254,12 +207,13 @@ The play reflects Shaw's disillusion with post-war Britain. It contrasts culture
 | --- | --- |
 | Opened | 1938-04-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-06-11 |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mercury Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -277,6 +231,7 @@ No pre-Broadway engagement recorded.
 | Mazzini Dunn | Erskine Sanford |
 | Nurse Guinness | Brenda Forbes |
 | Randall Utterword | John Hoysradt |
+| Randall Utterword | John Hoyt |
 | Randall Utterword | Phyllis Joyce |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -285,18 +240,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Orson Welles |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Millia Davenport |
+| Scenic Design | John Koenig |
 | costume designer | Millia Davenport |
 | scenic designer | John Koenig |
 
@@ -304,6 +267,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Houseman, Orson Welles |
 | producer | Orson Welles |
 
 ## Stage Crew
@@ -316,24 +280,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | George Bernard Shaw |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 14 |
-| First report | 2006-09-17 |
-| Last report | 2006-12-17 |
-| Total gross | $3,177,764 |
-| Paid attendance | 67,971 |
-| Reported performances | 79 |
-| Average ticket | $46.75 |
-| Average capacity | 84.4% |
-| Best week | 2006-10-29 · $246,135 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -353,19 +306,18 @@ A servant enters with news that an air-raid is about to happen. The lights are s
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Heartbreak House](https://en.wikipedia.org/wiki/Heartbreak_House) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

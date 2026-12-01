@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-03-24"
   opening: "1964-04-04"
   closing: "1964-04-11"
 counts:
@@ -19,15 +19,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Majestic Theatre"
+      city: "New York"
+      start: "1964-04-04"
+      end: "1964-04-11"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Forrest Theatre"
-        city: "Philadelphia"
-        start: "1964-04-04"
-        end: "1964-04-11"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -255,7 +255,122 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist; One of the boys"
+      performer: "Sterling Clark"
+      person_id: "101448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist; Osgood"
+      performer: "Georgia Creighton"
+      person_id: "39701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "Richard Ensslen"
+      person_id: "92696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist; John; One of the boys"
+      performer: "Harvey Evans"
+      person_id: "44563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist; June"
+      performer: "Janet Hayes"
+      person_id: "52874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist; Telegraph Boy"
+      performer: "Alan Johnson"
+      person_id: "1852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist; Sandwich Man"
+      performer: "Jeff Killion"
+      person_id: "54189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "Barbara Monte Britton"
+      person_id: "8330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist; George; One of the boys"
+      performer: "Larry Roquemore"
+      person_id: "64787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist; One of the boys"
+      performer: "Tucker Smith"
+      person_id: "pbp-tuckersmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "Don Stewart"
+      person_id: "24112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist; Old Lady"
+      performer: "Eleonore Treiber"
+      person_id: "29276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist; Martin"
+      performer: "Lester Wilson"
+      person_id: "66879"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Fay Apple"
+      performer: "Barbara Lang"
+      person_id: "8283"
+      covers: null
+      start: null
+      end: null
+    - character: "Cora Hoover Hooper"
+      performer: "Peg Murray"
+      person_id: "88454"
+      covers: null
+      start: null
+      end: null
+    - character: "Treasurer Cooley"
+      performer: "Tucker Smith"
+      person_id: "pbp-tuckersmith"
+      covers: null
+      start: null
+      end: null
+    - character: "J. Bowden Hapgood"
+      performer: "Don Stewart"
+      person_id: "24112"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -275,12 +390,32 @@ people:
       role: "composer"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Herbert Greene"
+      person_id: "46612"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
       person_id: "7134"
     - department: "direction"
       role: "choreographer"
+      name: "Herbert Ross"
+      person_id: "46704"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "direction"
+      role: "Choreographer"
       name: "Herbert Ross"
       person_id: "46704"
     - department: "design"
@@ -295,8 +430,26 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
+      name: "Diana Krasny"
+      person_id: "23289"
+    - role: "Producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
       name: "Diana Krasny"
       person_id: "23289"
   crew:
@@ -306,6 +459,12 @@ people:
     - role: "production stage manager"
       name: "James S Gelb"
       person_id: "52116"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Stage Manager"
+      name: "Don Doherty"
+      person_id: "23946"
   orchestra: []
   replacements: []
 box_office:
@@ -352,18 +511,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -384,7 +538,7 @@ sources:
 
 # Anyone Can Whistle
 
-*Original musical · opened 04 April 1964 at the Forrest Theatre, Philadelphia*
+*Original musical · opened 04 April 1964 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -397,21 +551,18 @@ While the score has become an acclaimed part of Sondheim's canon, Anyone Can Whi
 | Field | Value |
 | --- | --- |
 | Opened | 1964-04-04 |
-| Previewed from | — |
+| Previewed from | 1964-03-24 |
+| Previews | unknown |
 | Closed | 1964-04-11 |
 | Performances | 9 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Forrest Theatre | Philadelphia | 1964-04-04 | 1964-04-11 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -425,6 +576,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | William Reilly |
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | Alan Johnson |
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | Dick Ensslen |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Don Stewart |
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | Donald Stewart |
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | Eleonore Treiber |
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | Eugene Edwards |
@@ -437,9 +589,21 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | Loren Hightower |
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | Barbara Lang |
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | Barbara Monte |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Barbara Monte Britton |
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | Odette Phillips |
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | Patricia Kelly |
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | Paula Lloyd |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Richard Ensslen |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist; George; One of the boys | Larry Roquemore |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist; John; One of the boys | Harvey Evans |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist; June | Janet Hayes |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist; Martin | Lester Wilson |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist; Old Lady | Eleonore Treiber |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist; One of the boys | Sterling Clark |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist; One of the boys | Tucker Smith |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist; Osgood | Georgia Creighton |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist; Sandwich Man | Jeff Killion |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist; Telegraph Boy | Alan Johnson |
 | Cora Hoover Hooper | Angela Lansbury |
 | Dr. Detmold | Don Doherty |
 | Fay Apple | Lee Remick |
@@ -454,12 +618,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cora Hoover Hooper | Peg Murray | Understudy/Swing |
+| Fay Apple | Barbara Lang | Understudy/Swing |
+| J. Bowden Hapgood | Don Stewart | Understudy/Swing |
+| Treasurer Cooley | Tucker Smith | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Don Walker |
+| Musical Director | Herbert Greene |
+| Vocal Arrangements | Herbert Greene |
 | composer | Stephen Sondheim |
 | dance music arranger | Betty Walberg |
 | musical director | Herbert Greene |
@@ -469,6 +645,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Herbert Ross |
+| Director | Arthur Laurents |
 | choreographer | Herbert Ross |
 | director | Arthur Laurents |
 
@@ -476,6 +654,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Jules Fisher |
+| Scenic Design | William and Jean Eckart |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Jules Fisher |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -484,6 +665,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | James D Proctor |
+| Producer | Diana Krasny, Kermit Bloomgarden |
 | press representative | James D Proctor |
 | producer | Diana Krasny |
 
@@ -491,6 +674,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James S Gelb |
+| Stage Manager | Don Doherty |
 | production stage manager | James S Gelb |
 | stage manager | Don Doherty |
 
@@ -502,6 +687,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Arthur Laurents |
+| Dance Arrangements | Betty Walberg |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
 | bookwriter | Arthur Laurents |
 
 ## Box Office
@@ -534,16 +723,13 @@ She and Schub plan an emergency meeting at her …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

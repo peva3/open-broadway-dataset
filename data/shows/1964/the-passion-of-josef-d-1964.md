@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-02-10"
   opening: "1964-02-11"
   closing: "1964-02-22"
 counts:
-  previews: null
+  previews: 1
   performances: 15
   intermissions: 0
 runtime_minutes: null
@@ -275,7 +275,195 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Alexander Lomov; Constable Kentinov; Trotsky"
+      performer: "Alvin Epstein"
+      person_id: "4095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grigori Nikitin; Kamenev"
+      performer: "Milt Kamen"
+      person_id: "80044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Krupskaya; Olga Evgeyevna"
+      performer: "Betty Walker"
+      person_id: "10847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sean Allen"
+      person_id: "pbp-seanallen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Aberdeen"
+      person_id: "pbp-robertaberdeen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Second Sailor"
+      performer: "Frank Bouley"
+      person_id: "35236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; First Sailor"
+      performer: "John Carver"
+      person_id: "57096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Rykov"
+      performer: "John A Coe"
+      person_id: "56716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Zinoviev"
+      performer: "Michael Enserro"
+      person_id: "78637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brustein; Cheidze"
+      performer: "Rico Froehlich"
+      person_id: "93389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Muranov; Sverdlov"
+      performer: "Gene Gross"
+      person_id: "37956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bronsky; Ensemble"
+      performer: "Bruce Kimes"
+      person_id: "13196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Molotov"
+      performer: "Simm Landres"
+      person_id: "100268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Kapinsky"
+      performer: "Michael McGuire"
+      person_id: "78972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mirsky"
+      performer: "Anthony Palmer"
+      person_id: "6229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Orjonikidze; Sukhanov"
+      performer: "Nicholas Saunders"
+      person_id: "84612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Kornilov; Klurman"
+      performer: "Jon Silo"
+      person_id: "59065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chugurin"
+      performer: "Donald Wesley"
+      person_id: "24403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Soloist"
+      performer: "Carol Wilder"
+      person_id: "14841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Rusikov; Skobelov"
+      performer: "Mervyn Williams"
+      person_id: "78321"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Alexander Lomov; Constable Kentinov; General Kornilov"
+      performer: "John A Coe"
+      person_id: "56716"
+      covers: null
+      start: null
+      end: null
+    - character: "Grigori Nikitin; Kamenev"
+      performer: "Gene Gross"
+      person_id: "37956"
+      covers: null
+      start: null
+      end: null
+    - character: "Klurman; Lenin"
+      performer: "Bruce Kimes"
+      person_id: "13196"
+      covers: null
+      start: null
+      end: null
+    - character: "Trotsky"
+      performer: "Simm Landres"
+      person_id: "100268"
+      covers: null
+      start: null
+      end: null
+    - character: "Nadezhda"
+      performer: "Penelope Laughton"
+      person_id: "88753"
+      covers: null
+      start: null
+      end: null
+    - character: "Stalin"
+      performer: "Anthony Palmer"
+      person_id: "6229"
+      covers: null
+      start: null
+      end: null
+    - character: "Krupskaya; Olga Evgeyevna"
+      performer: "Gedda Petry"
+      person_id: "37866"
+      covers: null
+      start: null
+      end: null
+    - character: "Alliluyev"
+      performer: "Richard Robbins"
+      person_id: "93090"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -283,10 +471,22 @@ people:
       role: "composer (incidental music)"
       name: "David Amram"
       person_id: "21492"
+    - department: "music"
+      role: "Incidental Music"
+      name: "David Amram"
+      person_id: "21492"
     - department: "direction"
       role: "director"
       name: "Paddy Chayefsky"
       person_id: "86543"
+    - department: "direction"
+      role: "Director"
+      name: "Paddy Chayefsky"
+      person_id: "86543"
+    - department: "direction"
+      role: "Associate Director"
+      name: "John Allen"
+      person_id: "56762"
     - department: "design"
       role: "costume designer"
       name: "Domingo A Rodriguez"
@@ -299,11 +499,36 @@ people:
       role: "scenic designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "Domingo A Rodriguez"
+      person_id: "23864"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Richard Corson"
+      person_id: "92618"
   producers:
     - role: "producer (in association with)"
       name: "Mark L Productions"
       person_id: "74693"
     - role: "producer"
+      name: "Mark Lawrence"
+      person_id: "74701"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
+      name: "E E Fogelson"
+      person_id: "26074"
+    - role: "Producer"
       name: "Mark Lawrence"
       person_id: "74701"
   crew:
@@ -316,6 +541,15 @@ people:
     - role: "stage manager"
       name: "William Krot"
       person_id: "111014"
+    - role: "Production Stage Manager"
+      name: "John Allen"
+      person_id: "56762"
+    - role: "Stage Manager"
+      name: "William Krot"
+      person_id: "111014"
+    - role: "Assistant Stage Manager"
+      name: "Donald Wesley"
+      person_id: "24403"
   orchestra: []
   replacements: []
 box_office:
@@ -347,11 +581,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -386,7 +617,8 @@ The Passion of Josef D is a play by Paddy Chayefsky based on the life of Josef S
 | Field | Value |
 | --- | --- |
 | Opened | 1964-02-11 |
-| Previewed from | — |
+| Previewed from | 1964-02-10 |
+| Previews | 1 |
 | Closed | 1964-02-22 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -403,9 +635,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alexander Lomov | Alvin Epstein |
+| Alexander Lomov; Constable Kentinov; Trotsky | Alvin Epstein |
 | Alliluyev | Ramon Bieri |
+| Bronsky; Ensemble | Bruce Kimes |
 | Brustein | Rico Froehlich |
+| Brustein; Cheidze | Rico Froehlich |
 | Chugurin | Don Wesley |
+| Chugurin | Donald Wesley |
 | Ensemble | Stafford Wing |
 | Ensemble | Sylvia O'Brien |
 | Ensemble | Bruce Kimes |
@@ -424,13 +660,29 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robert Berdeen |
 | Ensemble | Royce Lenelle |
 | Ensemble | "i" Sean Allan |
+| Ensemble | Robert Aberdeen |
+| Ensemble | Sean Allen |
+| Ensemble; First Sailor | John Carver |
+| Ensemble; Kapinsky | Michael McGuire |
+| Ensemble; Mirsky | Anthony Palmer |
+| Ensemble; Molotov | Simm Landres |
+| Ensemble; Orjonikidze; Sukhanov | Nicholas Saunders |
+| Ensemble; Rusikov; Skobelov | Mervyn Williams |
+| Ensemble; Rykov | John A Coe |
+| Ensemble; Second Sailor | Frank Bouley |
+| Ensemble; Soloist | Carol Wilder |
+| Ensemble; Zinoviev | Michael Enserro |
 | First Sailor | John Carver |
 | General Kornilov | Jon Silo |
+| General Kornilov; Klurman | Jon Silo |
+| Grigori Nikitin; Kamenev | Milt Kamen |
 | Kamenev | Milt Kamen |
 | Kapinsky | Michael McGuire |
+| Krupskaya; Olga Evgeyevna | Betty Walker |
 | Lenin | Luther Adler |
 | Molotov | Simm Landres |
 | Muranov | Gene Gross |
+| Muranov; Sverdlov | Gene Gross |
 | Nadezhda | Elizabeth Hubbard |
 | Olga Evgeyevna | Betty Walker |
 | Orjonikidze | Nicholas Saunders |
@@ -442,24 +694,44 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alexander Lomov; Constable Kentinov; General Kornilov | John A Coe | Understudy/Swing |
+| Alliluyev | Richard Robbins | Understudy/Swing |
+| Grigori Nikitin; Kamenev | Gene Gross | Understudy/Swing |
+| Klurman; Lenin | Bruce Kimes | Understudy/Swing |
+| Krupskaya; Olga Evgeyevna | Gedda Petry | Understudy/Swing |
+| Nadezhda | Penelope Laughton | Understudy/Swing |
+| Stalin | Anthony Palmer | Understudy/Swing |
+| Trotsky | Simm Landres | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | David Amram |
 | composer (incidental music) | David Amram |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | John Allen |
+| Director | Paddy Chayefsky |
 | director | Paddy Chayefsky |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Domingo A Rodriguez |
+| Lighting Design | Will Steven Armstrong |
+| Make-Up Design | Richard Corson |
+| Scenic Design | Will Steven Armstrong |
 | costume designer | Domingo A Rodriguez |
 | make-up designer | Richard Corson |
 | scenic designer | Will Steven Armstrong |
@@ -468,6 +740,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Brownstone Associates |
+| Company Manager | Harold Kusell |
+| Press Assistant | Angela Nardelli |
+| Press Representative | Arthur Solomon, Tony Geiss |
+| Producer | Arthur Cantor, E E Fogelson, Mark Lawrence |
 | advertising | Brownstone Associates |
 | company manager | Harold Kussell |
 | press assistant | Angela Nardelli |
@@ -479,6 +756,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Donald Wesley |
+| Production Stage Manager | John Allen |
+| Stage Manager | William Krot |
 | assistant stage manager | Don Wesley |
 | production stage manager | John Allen |
 | stage manager | William Krot |
@@ -491,6 +771,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Language Consultant | Nicholas Saunders |
+| Produced in Association with | Carnegie Productions, Inc., Mark L. Enterprises, Santa Fe Productions, Inc. |
+| Production Associate | Kip Cohen |
+| Writer | Paddy Chayefsky |
 | playwright | Paddy Chayefsky |
 | production associate | Kip Cohen |
 | theatre owner / operator | The Shubert Organization |
@@ -513,8 +797,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -522,7 +804,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

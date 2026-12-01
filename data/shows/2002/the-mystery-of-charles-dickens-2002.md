@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-04-18"
   opening: "2002-04-25"
   closing: "2002-05-12"
 counts:
-  previews: null
+  previews: 7
   performances: 20
   intermissions: 0
 runtime_minutes: null
@@ -37,6 +37,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Charles Dickens"
+      performer: "Simon Callow"
+      person_id: "100275"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -45,16 +52,36 @@ people:
       role: "director"
       name: "Patrick Garland"
       person_id: "87179"
+    - department: "direction"
+      role: "Director"
+      name: "Patrick Garland"
+      person_id: "87179"
     - department: "design"
       role: "lighting designer"
+      name: "Nick Richings"
+      person_id: "84706"
+    - department: "design"
+      role: "Lighting Design"
       name: "Nick Richings"
       person_id: "84706"
   producers:
     - role: "producer"
       name: "ACT Productions"
       person_id: "445"
+    - role: "Producer"
+      name: "ATG Entertainment"
+      person_id: "pbp-atgentertainment"
+    - role: "Producer"
+      name: "ACT Productions"
+      person_id: "445"
+    - role: "Producer"
+      name: "Pre-Eminence Ltd."
+      person_id: "pbp-preeminenceltd"
   crew:
     - role: "production stage manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
   orchestra: []
@@ -111,7 +138,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -140,7 +166,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2002-04-25 |
-| Previewed from | — |
+| Previewed from | 2002-04-18 |
+| Previews | 7 |
 | Closed | 2002-05-12 |
 | Performances | 20 |
 | Intermissions | 0 |
@@ -156,6 +183,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Charles Dickens | Simon Callow |
 | Performer | Simon Callow |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -163,6 +191,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -172,18 +204,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Patrick Garland |
 | director | Patrick Garland |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Nick Richings |
 | lighting designer | Nick Richings |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Mark Shacket |
+| General Manager | Dodger Management Group |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Dodger Marketing |
+| Press Representative | Adrian Bryan Brown, Karalee Dawn, Susanne Tighe |
+| Producer | ACT Productions, ATG Entertainment, Pre-Eminence Ltd. |
 | advertising | Inc. Serino Coyne |
 | company manager | Mark D Shacket |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -195,6 +236,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frank Hartenstein |
 | production stage manager | Frank Hartenstein |
 
 ## Orchestra
@@ -205,6 +247,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on Characters from Novels by | Charles Dickens |
+| Commissioned by | ACT Productions, ATG Entertainment |
+| Design | Christopher Woods |
+| Production Supervisor | Tech Production Services, Inc. |
+| Writer | Peter Ackroyd |
 | playwright | Peter Ackroyd |
 | production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -240,7 +287,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

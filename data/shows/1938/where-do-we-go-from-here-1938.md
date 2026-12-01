@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-11-15"
-  closing: null
+  closing: "1938-11-26"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1938-11-15"
-      end: null
+      end: "1938-11-26"
       note: null
   pre_broadway:
     flagged: false
@@ -171,12 +171,26 @@ people:
       role: "director (staging)"
       name: "Anatol Winogradoff"
       person_id: "4486"
+    - department: "direction"
+      role: "Staging"
+      name: "Anatol Winogradoff"
+      person_id: "4486"
     - department: "design"
       role: "scenic designer"
       name: "Hugh Willoughby"
       person_id: "47753"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Hugh Willoughby"
+      person_id: "47753"
   producers:
     - role: "producer"
+      name: "Dwight Taylor"
+      person_id: "25988"
+    - role: "Producer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - role: "Producer"
       name: "Dwight Taylor"
       person_id: "25988"
   crew: []
@@ -215,7 +229,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -245,12 +258,13 @@ sources:
 | --- | --- |
 | Opened | 1938-11-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-11-26 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -286,6 +300,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -294,18 +312,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Anatol Winogradoff |
 | director (staging) | Anatol Winogradoff |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Hugh Willoughby |
 | scenic designer | Hugh Willoughby |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Taylor, Oscar Hammerstein II |
 | producer | Dwight Taylor |
 
 ## Stage Crew
@@ -320,6 +341,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Bowers |
 | playwright | William Bowers |
 
 ## Box Office
@@ -340,7 +362,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

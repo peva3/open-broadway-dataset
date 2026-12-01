@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1958-12-01"
       end: "1960-05-07"
@@ -353,7 +353,121 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Child"
+      performer: "Susan Kikuchi"
+      person_id: "102120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Huan"
+      performer: "Jon Lee"
+      person_id: "pbp-jonlee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "David Lober"
+      person_id: "22000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble; Linda Low in the ballet"
+      performer: "Jo Anne Miya"
+      person_id: "55749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble; Headwaiter"
+      performer: "George Young"
+      person_id: "39635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble; Mei-Li in the ballet"
+      performer: "Yuriko"
+      person_id: "pbp-yuriko"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mei-Li; Night Club Singer"
+      performer: "Cely Carrillo"
+      person_id: "15746"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Lu Fong"
+      performer: "Peter Chan"
+      person_id: "89065"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen Chao; Linda Low"
+      performer: "Anita Ellis"
+      person_id: "5106"
+      covers: null
+      start: null
+      end: null
+    - character: "Liu Ma"
+      performer: "Marion Jim"
+      person_id: "74101"
+      covers: null
+      start: null
+      end: null
+    - character: "Wang Ta"
+      performer: "Jon Lee"
+      person_id: "pbp-jonlee"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Li"
+      performer: "Chao Li"
+      person_id: "15816"
+      covers: null
+      start: null
+      end: null
+    - character: "Wang San"
+      performer: "George Minami"
+      person_id: "39136"
+      covers: null
+      start: null
+      end: null
+    - character: "Madam Liang"
+      performer: "Eileen NaKamura"
+      person_id: "28787"
+      covers: null
+      start: null
+      end: null
+    - character: "Madam Fong"
+      performer: "Rose Quong"
+      person_id: "96214"
+      covers: null
+      start: null
+      end: null
+    - character: "Sammy Fong"
+      performer: "Jack Soo"
+      person_id: "50667"
+      covers: null
+      start: null
+      end: null
+    - character: "Wang Chi Yang"
+      performer: "Conrad Yama"
+      person_id: "19516"
+      covers: null
+      start: null
+      end: null
+    - character: "Frankie Wing"
+      performer: "George Young"
+      person_id: "39635"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -377,6 +491,14 @@ people:
       role: "musical director"
       name: "Salvatore Dell'Isola"
       person_id: "98017"
+    - department: "music"
+      role: "Musical Director"
+      name: "Salvatore Dell'Isola"
+      person_id: "98017"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "choreographer"
       name: "Carol Haney"
@@ -385,6 +507,14 @@ people:
       role: "director"
       name: "Gene Kelly"
       person_id: "37970"
+    - department: "direction"
+      role: "Director"
+      name: "Gene Kelly"
+      person_id: "37970"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Carol Haney"
+      person_id: "14733"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -401,6 +531,18 @@ people:
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer (in association with)"
       name: "Joseph Fields"
@@ -408,6 +550,9 @@ people:
     - role: "producer"
       name: "Rodgers  Hammerstein"
       person_id: "95297"
+    - role: "Producer"
+      name: "Rodgers &amp; Hammerstein"
+      person_id: "pbp-rodgersamphammerstein"
   crew:
     - role: "stage manager"
       name: "Fred Hearn"
@@ -415,8 +560,37 @@ people:
     - role: "general stage manager"
       name: "James Hammerstein"
       person_id: "51616"
+    - role: "General Stage Manager"
+      name: "James Hammerstein"
+      person_id: "51616"
+    - role: "Stage Manager"
+      name: "Ted Hammerstein"
+      person_id: "103214"
+    - role: "Stage Manager"
+      name: "Fred Hearn"
+      person_id: "36440"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Carolyn Okada"
+      person_id: "pbp-carolynokada"
+      character: "Dancing ensemble"
+    - role: "Replacement Performer"
+      name: "Yin Sun"
+      person_id: "pbp-yinsun"
+      character: "Dancing ensemble"
+    - role: "Replacement Performer"
+      name: "Yoshiko Kuzutani"
+      person_id: "pbp-yoshikokuzutani"
+      character: "Dancing ensemble"
+    - role: "Replacement Performer"
+      name: "Denise Quan"
+      person_id: "22979"
+      character: "Linda Low in the ballet"
+    - role: "Replacement Performer"
+      name: "Cely Carrillo"
+      person_id: "15746"
+      character: "Mei-Li"
 box_office:
   source: null
   first_week: null
@@ -536,11 +710,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -566,7 +738,7 @@ sources:
 
 # Flower Drum Song
 
-*Original musical · opened 01 December 1958 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 01 December 1958 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -580,11 +752,12 @@ After the release of the 1961 film version, the musical was rarely produced, as 
 | --- | --- |
 | Opened | 1958-12-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-05-07 |
 | Performances | 600 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -595,6 +768,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Child | Susan Kikuchi |
 | Child | Susan Lynn Kikuchi |
 | Child | Yvonne Ribuca |
 | Child | Linda Ribuca |
@@ -603,6 +777,7 @@ No pre-Broadway engagement recorded.
 | Dancing ensemble | Vicki Racimo |
 | Dancing ensemble | Victor Duntiere |
 | Dancing ensemble | Wonci Lui |
+| Dancing ensemble | David Lober |
 | Dancing ensemble | "ii" David Lober |
 | Dancing ensemble | David Toguri |
 | Dancing ensemble | Denise Quan |
@@ -621,6 +796,9 @@ No pre-Broadway engagement recorded.
 | Dancing ensemble | Paula Chin |
 | Dancing ensemble | Robert Lorca |
 | Dancing ensemble | Shawnee Smith |
+| Dancing ensemble; Headwaiter | George Young |
+| Dancing ensemble; Linda Low in the ballet | Jo Anne Miya |
+| Dancing ensemble; Mei-Li in the ballet | Yuriko |
 | Dr. Li | Conrad Yama |
 | Dr. Lu Fong | Chao Li |
 | Frankie Wing | Jack Soo |
@@ -634,6 +812,7 @@ No pre-Broadway engagement recorded.
 | Mei-Li | Miyoshi Umeki |
 | Mei-Li in the ballet | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Mr. Huan | "ii" Jon Lee |
+| Mr. Huan | Jon Lee |
 | Mr. Lung | Harry Shaw Lowe |
 | Night Club Singer | Anita Ellis |
 | Professor Cheng | Peter Chan |
@@ -646,12 +825,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Li | Chao Li | Understudy/Swing |
+| Dr. Lu Fong | Peter Chan | Understudy/Swing |
+| Frankie Wing | George Young | Understudy/Swing |
+| Helen Chao; Linda Low | Anita Ellis | Understudy/Swing |
+| Liu Ma | Marion Jim | Understudy/Swing |
+| Madam Fong | Rose Quong | Understudy/Swing |
+| Madam Liang | Eileen NaKamura | Understudy/Swing |
+| Mei-Li; Night Club Singer | Cely Carrillo | Understudy/Swing |
+| Sammy Fong | Jack Soo | Understudy/Swing |
+| Wang Chi Yang | Conrad Yama | Understudy/Swing |
+| Wang San | George Minami | Understudy/Swing |
+| Wang Ta | Jon Lee | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancing ensemble | Carolyn Okada | Replacement Performer |
+| Dancing ensemble | Yin Sun | Replacement Performer |
+| Dancing ensemble | Yoshiko Kuzutani | Replacement Performer |
+| Linda Low in the ballet | Denise Quan | Replacement Performer |
+| Mei-Li | Cely Carrillo | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Salvatore Dell'Isola |
+| Orchestrations | Robert Russell Bennett |
 | composer | Richard Rodgers |
 | dance music arranger | Luther Henderson Jr. |
 | lyricist | Oscar Hammerstein II |
@@ -662,6 +866,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Carol Haney |
+| Director | Gene Kelly |
 | choreographer | Carol Haney |
 | director | Gene Kelly |
 
@@ -669,6 +875,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Hair Design | Ronald Demann |
+| Lighting Design | Peggy Clark |
 | costume designer | Irene Sharaff |
 | hair designer | Ronald De Mann |
 | lighting designer | Peggy Clark |
@@ -678,6 +887,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Casting | Edward Blum |
+| Company Manager | Maurice Winters |
+| General Manager | Morris Jacobs |
+| Press Representative | Lewis Harmon, Michel Mok, Sol Jacobson |
+| Producer | Rodgers &amp; Hammerstein |
 | advertising | Lawrence Weiner |
 | casting | Edward Blum |
 | company manager | Maurice Winters |
@@ -690,6 +905,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | James Hammerstein |
+| Stage Manager | Fred Hearn, Ted Hammerstein |
 | general stage manager | James Hammerstein |
 | stage manager | Fred Hearn |
 
@@ -701,6 +918,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | C Y Lee |
+| Book | Joseph A Fields, Oscar Hammerstein II |
+| Dance Arrangements | Luther Henderson |
+| Lyrics | Oscar Hammerstein II |
+| Music | Richard Rodgers |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Produced in Association with | Joseph A Fields |
+| Production Supervisor | Jerome Whyte |
+| Scenic Production | Oliver Smith |
 | assistant to miss haney | Hugh Lambert |
 | assistant to miss sharaff | Florence Klotz |
 | assistant to mr. fields | Gerry Hall |
@@ -743,14 +969,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

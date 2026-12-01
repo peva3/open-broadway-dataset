@@ -13,7 +13,7 @@ dates:
   opening: "1969-12-28"
   closing: "1971-09-04"
 counts:
-  previews: null
+  previews: 6
   performances: 706
   intermissions: 0
 runtime_minutes: null
@@ -86,7 +86,73 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Dom DeLuise"
+      person_id: "23854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "A Larry Haines"
+      person_id: "262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cathryn Damon"
+      person_id: "15506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rita Moreno"
+      person_id: "93511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carol Richards"
+      person_id: "14811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barbara Sharma"
+      person_id: "8385"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Elaine Navazio"
+      performer: "Doris Belack"
+      person_id: "24618"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobbi Michele"
+      performer: "Elizabeth Farley"
+      person_id: "29562"
+      covers: null
+      start: null
+      end: null
+    - character: "Barney Cashman"
+      performer: "Tom Lacy"
+      person_id: "105475"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeanette Fisher"
+      performer: "Stella Longo"
+      person_id: "101071"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -98,6 +164,18 @@ people:
       role: "director"
       name: "Robert Moore"
       person_id: "94564"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Moore"
+      person_id: "94564"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Lee Solters"
+      person_id: "65735"
     - department: "design"
       role: "costume designer"
       name: "Donald Brooks"
@@ -114,10 +192,33 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Hair Design"
+      name: "Joe Tubens"
+      person_id: "56528"
+    - department: "design"
+      role: "Hair Stylist"
+      name: "Michael Chianese"
+      person_id: "pbp-michaelchianese"
   producers:
     - role: "producer"
       name: "Subber"
       person_id: "97825"
+    - role: "Producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
   crew:
     - role: "stage manager"
       name: "George Rondo"
@@ -125,8 +226,28 @@ people:
     - role: "production stage manager"
       name: "Tom Porter"
       person_id: "105566"
+    - role: "Production Stage Manager"
+      name: "Tom Porter"
+      person_id: "105566"
+    - role: "Stage Manager"
+      name: "George Rondo"
+      person_id: "39327"
+    - role: "Production Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
+    - role: "Stage Manager"
+      name: "Philip Cusack"
+      person_id: "89695"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Carol Richards"
+      person_id: "14811"
+      character: "Bobbi Michele"
+    - role: "Replacement Performer"
+      name: "Rita Gardner"
+      person_id: "93476"
+      character: "Elaine Navazio"
 box_office:
   source: null
   first_week: null
@@ -216,11 +337,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -258,6 +377,7 @@ Last of the Red Hot Lovers is a comedy by Neil Simon. It premiered on Broadway i
 | --- | --- |
 | Opened | 1969-12-28 |
 | Previewed from | — |
+| Previews | 6 |
 | Closed | 1971-09-04 |
 | Performances | 706 |
 | Intermissions | 0 |
@@ -281,12 +401,30 @@ No pre-Broadway engagement recorded.
 | Elaine Navazio | Linda Lavin |
 | Jeanette Fisher | Stella Longo |
 | Jeanette Fisher | Doris Roberts |
+| Unnamed role | Carol Richards |
+| Unnamed role | Cathryn Damon |
+| Unnamed role | Dom DeLuise |
+| Unnamed role | A Larry Haines |
+| Unnamed role | Barbara Sharma |
+| Unnamed role | Rita Moreno |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barney Cashman | Tom Lacy | Understudy/Swing |
+| Bobbi Michele | Elizabeth Farley | Understudy/Swing |
+| Elaine Navazio | Doris Belack | Understudy/Swing |
+| Jeanette Fisher | Stella Longo | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bobbi Michele | Carol Richards | Replacement Performer |
+| Elaine Navazio | Rita Gardner | Replacement Performer |
 
 ## Music
 
@@ -296,6 +434,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Moore |
+| Publicity Director | Harvey B Sabinson, Lee Solters |
 | director | Robert Moore |
 | publicity director | Lee Solters |
 
@@ -303,6 +443,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Donald Brooks |
+| Hair Design | Joe Tubens |
+| Hair Stylist | Michael Chianese |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | costume designer | Donald Brooks |
 | hair designer | Joe Tubens |
 | lighting designer | Peggy Clark |
@@ -312,6 +457,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Jessica Levy |
+| Company Manager | James Turner |
+| General Manager | C Edwin Knill |
+| Press Representative | Cheryl Sue Dolby, Harry Nigro |
+| Producer | Arnold Saint Subber |
 | advertising | Ingram Ash |
 | casting | Jessica Levy |
 | company manager | James Turner |
@@ -323,6 +474,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Bernardi, Tom Porter |
+| Stage Manager | George Rondo, Philip Cusack |
 | production stage manager | Tom Porter |
 | stage manager | George Rondo |
 
@@ -334,6 +487,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Neil Simon |
 | assistant to mr. brooks | Connie Wexler |
 | assistant to mr. smith | David Guthrie |
 | playwright | Neil Simon |
@@ -367,14 +521,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

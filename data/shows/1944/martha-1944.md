@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lord Tristram; Plunkett"
+      performer: "Emile Renan"
+      person_id: "30617"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,14 +150,29 @@ people:
       role: "musical director"
       name: "James Sample"
       person_id: "52124"
+    - department: "music"
+      role: "Musical Director"
+      name: "Laszlo Halasz"
+      person_id: "64841"
+    - department: "music"
+      role: "Musical Director"
+      name: "James Sample"
+      person_id: "52124"
     - department: "direction"
       role: "director (staging)"
+      name: "Hans Wolmut"
+      person_id: "43134"
+    - department: "direction"
+      role: "Staging"
       name: "Hans Wolmut"
       person_id: "43134"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Center Light Opera Company"
+      person_id: "pbp-newyorkcitycenterlightoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -216,6 +238,7 @@ sources:
 | --- | --- |
 | Opened | 1944-02-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-05-13 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -238,6 +261,7 @@ No pre-Broadway engagement recorded.
 | Lord Tristram | Stanley Carlson |
 | Lord Tristram | Emile Renan |
 | Lord Tristram | Hamilton Benz |
+| Lord Tristram; Plunkett | Emile Renan |
 | Nancy | Suzanne Sten |
 | Nancy | Alice Howland |
 | Nancy | Martha Lipton |
@@ -253,16 +277,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | James Sample, Laszlo Halasz |
 | musical director | James Sample |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Hans Wolmut |
 | director (staging) | Hans Wolmut |
 
 ## Design
@@ -273,6 +303,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Center Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -287,6 +318,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation for American Stage | Ann Ronell, Vicki Baum |
+| Book | Friedrich Von Flotow |
+| Libretto | Friedrich Von Flotow |
+| Music | Friedrich Von Flotow |
 | librettist | Friedrich Von Flotow |
 
 ## Box Office

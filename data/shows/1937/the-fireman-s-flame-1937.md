@@ -191,6 +191,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Adolphus Vanderpool"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Red Heart and Blue Bird Volunteers"
+      performer: "Lee Burke"
+      person_id: "65579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Snodgrass; Fire Belles"
+      performer: "Anna Crouse"
+      person_id: "pbp-annacrouse"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor Wickham; Red Heart and Blue Bird Volunteers"
+      performer: "Howard Fischer"
+      person_id: "47406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bowery B'hoy; Red Heart and Blue Bird Volunteers"
+      performer: "Bruce Gordon"
+      person_id: "13173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fire Belles; Miss Cabot"
+      performer: "Julia Hartwell"
+      person_id: "60962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daphne Vanderpool; Mrs. Howard"
+      performer: "Cynthia Rogers"
+      person_id: "20232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Red Heart and Blue Bird Volunteers; Rensselaer"
+      performer: "George Stinchfeld"
+      person_id: "39446"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -203,10 +259,30 @@ people:
       role: "orchestrator"
       name: "Ben Ludlow"
       person_id: "9247"
+    - department: "music"
+      role: "Musical Director"
+      name: "Al Evans"
+      person_id: "1570"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ben Ludlow"
+      person_id: "9247"
     - department: "direction"
       role: "director (staging)"
       name: "Jerrold Krimsky"
       person_id: "54874"
+    - department: "direction"
+      role: "Staging"
+      name: "John Krimsky"
+      person_id: "57909"
+    - department: "direction"
+      role: "Staging"
+      name: "Jerrold Krimsky"
+      person_id: "54874"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Morgan Lewis"
+      person_id: "81801"
     - department: "design"
       role: "scenic designer"
       name: "Eugene B Dunkel"
@@ -215,7 +291,21 @@ people:
       role: "special effects designer"
       name: "Kermit Love"
       person_id: "63555"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene B Dunkel"
+      person_id: "32307"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kermit Love"
+      person_id: "63555"
+  producers:
+    - role: "Producer"
+      name: "John Krimsky"
+      person_id: "57909"
+    - role: "Producer"
+      name: "Jerrold Krimsky"
+      person_id: "54874"
   crew: []
   orchestra: []
   replacements: []
@@ -281,6 +371,7 @@ sources:
 | --- | --- |
 | Opened | 1937-10-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1938-04-30 |
 | Performances | 204 |
 | Intermissions | 1 |
@@ -297,8 +388,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adolphus Vanderpool | Philip Bourneuf |
+| Adolphus Vanderpool | Philip Bourneuf |
 | Bedlington | Sellwyn Myers |
 | Bowery B'hoy | Bruce Gordon |
+| Bowery B'hoy; Red Heart and Blue Bird Volunteers | Bruce Gordon |
+| Daphne Vanderpool; Mrs. Howard | Cynthia Rogers |
 | Fire Belles | Christie Gillespie |
 | Fire Belles | Eleanora Dixon |
 | Fire Belles | Honey Sinclaire |
@@ -306,18 +400,23 @@ No pre-Broadway engagement recorded.
 | Fire Belles | Jo Ann Lee |
 | Fire Belles | Julia Hartwell |
 | Fire Belles | Margaret Ballentine |
+| Fire Belles; Miss Cabot | Julia Hartwell |
 | Harry Howard | Ben Cutler |
 | Jenny | Rose Lieder |
 | Mayor Wickham | Howard Fischer |
+| Mayor Wickham; Red Heart and Blue Bird Volunteers | Howard Fischer |
+| Miss Snodgrass; Fire Belles | Anna Crouse |
 | Moze | Harry Meehan |
 | Mrs. Howard | Cynthia Rogers |
 | Napoleon Markham | Alan Handley |
 | Nozzle | Isham Keith |
 | Policeman | Lee Burke |
+| Policeman; Red Heart and Blue Bird Volunteers | Lee Burke |
 | Red Heart and Blue Bird Volunteers | George Stinchfeld |
 | Red Heart and Blue Bird Volunteers | James Hayes |
 | Red Heart and Blue Bird Volunteers | Remington Olmstead |
 | Red Heart and Blue Bird Volunteers | Sellwyn Myer |
+| Red Heart and Blue Bird Volunteers; Rensselaer | George Stinchfeld |
 | Vesta Violet | Grace Coppin |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -326,10 +425,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Al Evans |
+| Orchestrations | Ben Ludlow |
 | musical director | Al Evans |
 | orchestrator | Ben Ludlow |
 
@@ -337,18 +442,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Staging | Morgan Lewis |
+| Staging | Jerrold Krimsky, John Krimsky |
 | director (staging) | Jerrold Krimsky |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kermit Love |
+| Scenic Design | Eugene B Dunkel |
 | scenic designer | Eugene B Dunkel |
 | special effects designer | Kermit Love |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jerrold Krimsky, John Krimsky |
 
 ## Stage Crew
 
@@ -362,6 +473,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | John Van+Antwerp |
+| Community Singing Direction | Leslie Litomy |
+| Lyrics | Ted Fetter |
+| Music | Richard Lewine |
+| Special Effects | Kermit Love |
 | bookwriter | John Van+Antwerp |
 
 ## Box Office

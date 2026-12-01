@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-11-02"
   opening: "1972-11-15"
   closing: "1972-12-31"
 counts:
-  previews: null
+  previews: 14
   performances: 55
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1972-11-15"
       end: "1972-12-31"
@@ -128,12 +128,58 @@ people:
       start: null
       end: null
       note: null
+    - character: "Emma Borden; Minnie; Servant of the Mannon household"
+      performer: "Jocelyn Brando"
+      person_id: "56162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louisa Ames; Mrs. Hills; Servant of the Mannon household"
+      performer: "Eileen Burns"
+      person_id: "28727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abner Small; Everett Hills; Servant of the Mannon household"
+      performer: "William Bush"
+      person_id: "110318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Joseph Blake; Joe Silva; Servant of the Mannon household"
+      performer: "Daniel Keyes"
+      person_id: "20968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chantyman; Ira Mackel; Servant of the Mannon household"
+      performer: "John Ridge"
+      person_id: "58435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amos Ames; Josiah Borden; Servant of the Mannon household"
+      performer: "Hansford Rowe"
+      person_id: "43138"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Director"
       name: "Theodore Mann"
       person_id: "104166"
     - department: "design"
@@ -148,10 +194,25 @@ people:
       role: "costume designer"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marsha L Eck"
+      person_id: "74950"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "Charles Roden"
@@ -159,6 +220,12 @@ people:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
+      name: "Charles Roden"
+      person_id: "16908"
   orchestra: []
   replacements: []
 box_office:
@@ -208,7 +275,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -234,7 +300,7 @@ sources:
 
 # Mourning Becomes Electra
 
-*Revival play · opened 15 November 1972 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 15 November 1972 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -245,12 +311,13 @@ Mourning Becomes Electra is a play cycle written by American playwright Eugene O
 | Field | Value |
 | --- | --- |
 | Opened | 1972-11-15 |
-| Previewed from | — |
+| Previewed from | 1972-11-02 |
+| Previews | 14 |
 | Closed | 1972-12-31 |
 | Performances | 55 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -261,16 +328,22 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Abner Small; Everett Hills; Servant of the Mannon household | William Bush |
 | Amos Ames | Hansford Rowe |
+| Amos Ames; Josiah Borden; Servant of the Mannon household | Hansford Rowe |
 | Brigadier Gen. Ezra Mannon | Donald Davis |
 | Capt. Adam Brant | Alan Mixon |
 | Capt. Peter Niles | Jack Ryland |
+| Chantyman; Ira Mackel; Servant of the Mannon household | John Ridge |
 | Christine Mannon | Colleen Dewhurst |
 | Dr. Joseph Blake | Daniel Keyes |
+| Dr. Joseph Blake; Joe Silva; Servant of the Mannon household | Daniel Keyes |
+| Emma Borden; Minnie; Servant of the Mannon household | Jocelyn Brando |
 | Everett Hills | William Bush |
 | Hazel Niles | Lisa Richards |
 | Ira Mackel | John Ridge |
 | Lavinia Mannon | Pamela Payton Wright |
+| Louisa Ames; Mrs. Hills; Servant of the Mannon household | Eileen Burns |
 | Minnie | Jocelyn Brando |
 | Mrs. Hills | Eileen Burns |
 | Orin Mannon | Stephen McHattie |
@@ -282,6 +355,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -290,12 +367,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Theodore Mann |
 | director | Theodore Mann |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Marsha L Eck |
 | costume designer | Noel Taylor |
 | lighting designer | Jules Fisher |
 | scenic designer | Marsha L Eck |
@@ -304,6 +385,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Company Manager | William Conn |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Leo Stern |
+| Producer | Circle in the Square |
 | advertising | Don Josephson |
 | company manager | William Conn |
 | general press representative | Merle Debuskey |
@@ -314,6 +400,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Randall Brooks |
+| Stage Manager | Charles Roden |
 | production stage manager | Randall Brooks |
 | stage manager | Charles Roden |
 
@@ -325,6 +413,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Assistant | Jonathan Sand, Randy Warren |
+| Production Associate | Linda Howes |
+| Writer | Eugene O'Neill |
 | assistant to mr. fisher | Marc B Weiss |
 | assistant to mr. taylor | Charles Gelatt |
 | playwright | Eugene O'Neill |
@@ -373,7 +464,6 @@ The night after Ezra's funeral, Brant's clipper ship …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

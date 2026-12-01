@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-02-17"
-  closing: null
+  closing: "1937-04-01"
 counts:
   previews: null
   performances: 61
@@ -22,7 +22,7 @@ venues:
     - name: "Nora Bayes Theatre"
       city: "New York"
       start: "1937-02-17"
-      end: null
+      end: "1937-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -345,6 +345,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mel Mosely"
+      performer: "James Macdonald"
+      person_id: "51852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clancy; Gunboat Gurney"
+      performer: "Charles Smith"
+      person_id: "pbp-charlessmith"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -353,14 +367,25 @@ people:
       role: "director (staging)"
       name: "Anthony Brown"
       person_id: "6135"
+    - department: "direction"
+      role: "Staging"
+      name: "Anthony Brown"
+      person_id: "6135"
     - department: "design"
       role: "scenic designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
       name: "Howard Bay"
       person_id: "47356"
   producers:
     - role: "producer"
       name: "Union"
       person_id: "103934"
+    - role: "Producer"
+      name: "The Theatre Union"
+      person_id: "pbp-thetheatreunion"
   crew: []
   orchestra: []
   replacements: []
@@ -397,7 +422,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -427,12 +451,13 @@ sources:
 | --- | --- |
 | Opened | 1937-02-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-04-01 |
 | Performances | 61 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Nora Bayes Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -447,6 +472,7 @@ No pre-Broadway engagement recorded.
 | Blister Haddock | Walter Beck |
 | Bridget McGillicuddy | Tommi Bissell |
 | Brussels Sprouts | Lester Lonergan III |
+| Clancy; Gunboat Gurney | Charles Smith |
 | Doc Matthews | Richard Barrows |
 | Dopey Belcher | Russell Morrison |
 | Ensemble | Sylvia Barnett |
@@ -474,6 +500,7 @@ No pre-Broadway engagement recorded.
 | Lucky Johnson | Rex Ingram |
 | Mary McGillicuddy | Frances Bavier |
 | Mel Mosely | "ii" James Macdonald |
+| Mel Mosely | James Macdonald |
 | Minerva Bliss | Maria Coxe |
 | Mrs. Malucci | Hester Sondergaard |
 | Mrs. Zilitch | Fanya Cherenko |
@@ -494,6 +521,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -502,18 +533,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Anthony Brown |
 | director (staging) | Anthony Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Union |
 | producer | Union |
 
 ## Stage Crew
@@ -528,6 +562,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Howard Lawson |
 | playwright | John Howard Lawson |
 
 ## Box Office
@@ -548,7 +583,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

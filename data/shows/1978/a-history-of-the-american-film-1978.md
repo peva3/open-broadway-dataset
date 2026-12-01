@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-03-14"
   opening: "1978-03-30"
-  closing: null
+  closing: "1978-04-16"
 counts:
   previews: null
   performances: 21
@@ -19,18 +19,141 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1978-03-30"
-      end: null
+      end: "1978-04-16"
       note: null
   pre_broadway:
     flagged: false
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Contract player # 8"
+      performer: "Maureen Anderman"
+      person_id: "77056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy"
+      performer: "Gary Bayer"
+      person_id: "37673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contract player # 1"
+      performer: "Walter Bobbie"
+      person_id: "108942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contract player # 5"
+      performer: "Jeff Brooks"
+      person_id: "54148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contract Player # 7"
+      performer: "Bryan Clark"
+      person_id: "13290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contract player # 4"
+      performer: "David Cromwell"
+      person_id: "21646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contract player # 10"
+      performer: "David Garrison"
+      person_id: "21761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contract player # 3"
+      performer: "Ben Halley Jr."
+      person_id: "9200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bette"
+      performer: "Swoosie Kurtz"
+      person_id: "102441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contract player # 6"
+      performer: "Kate McGregor Stewart"
+      person_id: "62085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eve"
+      performer: "Joan Pape"
+      person_id: "56001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Loretta"
+      performer: "April Shawhan"
+      person_id: "6422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hank"
+      performer: "Brent Spiner"
+      person_id: "12766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contract player # 2"
+      performer: "Mary Catherine Wright"
+      person_id: "75660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contract player # 9"
+      performer: "Eric Weitz"
+      person_id: "pbp-ericweitz"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Contract player # 1; Hank"
+      performer: "Stephen James"
+      person_id: "pbp-stephenjames"
+      covers: null
+      start: null
+      end: null
+    - character: "Contract player # 2; Contract player # 8; Loretta"
+      performer: "Carolyn Mignini"
+      person_id: "15048"
+      covers: null
+      start: null
+      end: null
+    - character: "Contract player # 10; Contract player # 5; Contract player # 9"
+      performer: "Robert Polenz"
+      person_id: "94673"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -46,9 +169,84 @@ people:
       role: "orchestrator"
       name: "Robert M Freedman"
       person_id: "94468"
-  producers: []
-  crew: []
-  orchestra: []
+    - department: "music"
+      role: "Musical Director"
+      name: "Clay Fullum"
+      person_id: "18899"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert M Freedman"
+      person_id: "94468"
+    - department: "direction"
+      role: "Director"
+      name: "David Chambers"
+      person_id: "21610"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "Managing Director of ANTA"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Design"
+      name: "Marjorie Slaiman"
+      person_id: "74494"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William Mintzer"
+      person_id: "111188"
+    - department: "design"
+      role: "Sound Design"
+      name: "Louis Shapiro"
+      person_id: "69262"
+    - department: "design"
+      role: "Hair Design"
+      name: "Charles LoPresto"
+      person_id: "16654"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Charles LoPresto"
+      person_id: "16654"
+  producers:
+    - role: "Producer"
+      name: "Judy Gordon"
+      person_id: "60786"
+    - role: "Producer"
+      name: "Richard S. Bright"
+      person_id: "pbp-richardsbright"
+    - role: "Associate Producer"
+      name: "Marc Howard"
+      person_id: "72009"
+    - role: "Associate Producer"
+      name: "Sheila-Barbara-Dinah Productions"
+      person_id: "pbp-sheilabarbaradinahproductions"
+    - role: "Original Producer"
+      name: "Hartford Stage"
+      person_id: "pbp-hartfordstage"
+    - role: "Original Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Original Producer"
+      name: "Arena Stage"
+      person_id: "pbp-arenastage"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Ron Abbott"
+      person_id: "95595"
+    - role: "Stage Manager"
+      name: "Gully Stanford"
+      person_id: "pbp-gullystanford"
+  orchestra:
+    - instrument: "Drums"
+      performer: "Ted Sommer"
+      person_id: "103284"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -94,17 +292,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -124,20 +315,21 @@ sources:
 
 # A History of the American Film
 
-*Original musical · opened 30 March 1978 at the ANTA Washington Square Theatre, New York*
+*Original musical · opened 30 March 1978 at the ANTA Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1978-03-30 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1978-03-14 |
+| Previews | unknown |
+| Closed | 1978-04-16 |
 | Performances | 21 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | ANTA Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -145,43 +337,103 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Bette | Swoosie Kurtz |
+| Contract player # 1 | Walter Bobbie |
+| Contract player # 10 | David Garrison |
+| Contract player # 2 | Mary Catherine Wright |
+| Contract player # 3 | Ben Halley Jr. |
+| Contract player # 4 | David Cromwell |
+| Contract player # 5 | Jeff Brooks |
+| Contract player # 6 | Kate McGregor Stewart |
+| Contract Player # 7 | Bryan Clark |
+| Contract player # 8 | Maureen Anderman |
+| Contract player # 9 | Eric Weitz |
+| Eve | Joan Pape |
+| Hank | Brent Spiner |
+| Jimmy | Gary Bayer |
+| Loretta | April Shawhan |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Contract player # 10; Contract player # 5; Contract player # 9 | Robert Polenz | Understudy/Swing |
+| Contract player # 1; Hank | Stephen James | Understudy/Swing |
+| Contract player # 2; Contract player # 8; Loretta | Carolyn Mignini | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Clay Fullum |
+| Orchestrator | Robert M Freedman |
 | bookwriter/lyricist | Christopher Durang |
 | composer | Mel Marvin |
 | orchestrator | Robert M Freedman |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | David Chambers |
+| Managing Director of ANTA | Alfred De Liagre, Jr. |
+| Musical Staging | Graciela Daniele |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Marjorie Slaiman |
+| Hair Design | Charles LoPresto |
+| Lighting Design | William Mintzer |
+| Make-Up Design | Charles LoPresto |
+| Scenic Design | Tony Straiges |
+| Sound Design | Louis Shapiro |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Matthew Serino &amp; Associates |
+| Associate Producer | Marc Howard, Sheila-Barbara-Dinah Productions |
+| Casting | Feuer &amp; Ritzer |
+| Company Manager | Gail Bell |
+| General Manager | Dorothy Olim Associates, Inc. |
+| General Press Representative | David Powers |
+| Original Producer | Arena Stage, Center Theatre Group, Hartford Stage |
+| Producer | Judy Gordon, Richard S. Bright |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Ron Abbott |
+| Stage Manager | Gully Stanford |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Drums | Ted Sommer |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Christopher Durang |
+| Dance Captain | Eric Weitz |
+| Lyrics | Christopher Durang |
+| Music | Mel Marvin |
+| Photographer | Martha Swope |
+| Pianist | Robert Fisher |
 
 ## Box Office
 
@@ -207,18 +459,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

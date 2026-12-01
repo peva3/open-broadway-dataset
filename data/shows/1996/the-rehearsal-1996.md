@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-10-31"
   opening: "1996-11-21"
   closing: "1997-01-10"
 counts:
-  previews: null
+  previews: 25
   performances: 55
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "The Countess; Hortensia"
+      performer: "Nance Williamson"
+      person_id: "83398"
+      covers: null
+      start: null
+      end: null
+    - character: "Hero; Damiens; The Count"
+      performer: "Terry Layman"
+      person_id: "103566"
+      covers: null
+      start: null
+      end: null
+    - character: "The Count"
+      performer: "Tom Bloom"
+      person_id: "105300"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucile"
+      performer: "Mary Frances Miller"
+      person_id: "75786"
+      covers: null
+      start: null
+      end: null
+    - character: "Villebosse"
+      performer: "Jeffrey Cox"
+      person_id: "54283"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -148,6 +178,30 @@ people:
       role: "director"
       name: "Nicholas Martin"
       person_id: "84592"
+    - department: "direction"
+      role: "Director"
+      name: "Nicholas Martin"
+      person_id: "84592"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Michael Curry"
+      person_id: "78569"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development and Public Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "sound designer"
       name: "Aural Fixation"
@@ -168,15 +222,44 @@ people:
       role: "scenic designer"
       name: "Robert Brill"
       person_id: "93798"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
       name: "Jay Adler"
       person_id: "53230"
     - role: "stage manager"
+      name: "Julie Baldauff"
+      person_id: "61136"
+    - role: "Production Stage Manager"
+      name: "Jay Adler"
+      person_id: "53230"
+    - role: "Stage Manager"
       name: "Julie Baldauff"
       person_id: "61136"
   orchestra: []
@@ -264,11 +347,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -306,7 +386,8 @@ The play concerns a playwright named Bayes attempting to stage a play. The play 
 | Field | Value |
 | --- | --- |
 | Opened | 1996-11-21 |
-| Previewed from | — |
+| Previewed from | 1996-10-31 |
+| Previews | 25 |
 | Closed | 1997-01-10 |
 | Performances | 55 |
 | Intermissions | 0 |
@@ -341,7 +422,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hero; Damiens; The Count | Terry Layman | Understudy/Swing |
+| Lucile | Mary Frances Miller | Understudy/Swing |
+| The Count | Tom Bloom | Understudy/Swing |
+| The Countess; Hortensia | Nance Williamson | Understudy/Swing |
+| Villebosse | Jeffrey Cox | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -351,6 +442,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Nicholas Martin |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Development and Public Affairs | Julia C Levy |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Founding Director | Gene Feist |
+| Technical Director | Michael Curry |
 | director | Nicholas Martin |
 | roundabout director of development / public affairs | Julia C Levy |
 | roundabout director of marketing | David B Steffen |
@@ -360,6 +457,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Michael Krass |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Kenneth Posner |
+| Scenic Design | Robert Brill |
+| Sound Design | Aural Fixation |
 | costume designer | Michael Krass |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Kenneth Posner |
@@ -370,6 +472,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Assistant Business Manager | Bill Sheldon |
+| Casting Consultant | Pat McCorkle |
+| Company Manager | Denys Baker |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Erin Dunn, Paula Mallino |
+| Producer | Roundabout Theatre Company |
+| Roundabout Business Manager | Amy McPherson |
+| Roundabout Casting | Jim Carnahan |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Denys Baker |
 | general manager | Ellen Richard |
@@ -381,6 +493,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jay Adler |
+| Stage Manager | Julie Baldauff |
 | production stage manager | Jay Adler |
 | stage manager | Julie Baldauff |
 
@@ -392,6 +506,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Joan Marcus |
+| Playwright | Jean Anouilh |
+| Roundabout Artistic Associate | Jim Carnahan |
+| Translator | Jeremy Sams |
 | playwright | Jean Anouilh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -426,15 +544,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

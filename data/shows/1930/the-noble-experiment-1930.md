@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-10-27"
-  closing: null
+  closing: "1930-11-01"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Waldorf Theatre"
       city: "New York"
       start: "1930-10-27"
-      end: null
+      end: "1930-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -254,6 +254,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Katie Orlovitch"
+      performer: "Anna Lubow"
+      person_id: "5610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Virginia Barrie"
+      person_id: "pbp-virginiabarrie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Red"
+      performer: "Richard Keith"
+      person_id: "92869"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -262,8 +283,15 @@ people:
       role: "director"
       name: "Don Mullally"
       person_id: "24051"
+    - department: "direction"
+      role: "Director"
+      name: "Don Mullally"
+      person_id: "24051"
   producers:
     - role: "producer"
+      name: "Durandy and Miller"
+      person_id: "25948"
+    - role: "Producer"
       name: "Durandy and Miller"
       person_id: "25948"
   crew: []
@@ -302,7 +330,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -332,12 +359,13 @@ sources:
 | --- | --- |
 | Opened | 1930-10-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-11-01 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Waldorf Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -353,7 +381,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Eleanora Barrie |
 | Ensemble | George Spelvin |
 | Ensemble | Joveta Velveen |
+| Ensemble | Virginia Barrie |
 | First Red | Richard K Keith |
+| First Red | Richard Keith |
 | George | George Gurnie Butler |
 | Ilia | Sidney Satvro |
 | Jack | Maynard Holmes |
@@ -362,6 +392,7 @@ No pre-Broadway engagement recorded.
 | Jovan | Jess Sidney |
 | Judge Ben Fardy | G Swayne Gordon |
 | Julia | Tracie McCann |
+| Katie Orlovitch | Anna Lubow |
 | Katie Orlovitch | Anne Lubow |
 | Kelly | Jerry Cavanaugh |
 | Kid Marco | James T Morey |
@@ -386,6 +417,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -394,6 +429,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Don Mullally |
 | director | Don Mullally |
 
 ## Design
@@ -404,6 +440,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Durandy and Miller |
 | producer | Durandy and Miller |
 
 ## Stage Crew
@@ -418,6 +455,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Michael Grismaijer |
 | playwright | Michael Grismaijer |
 
 ## Box Office
@@ -438,7 +476,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

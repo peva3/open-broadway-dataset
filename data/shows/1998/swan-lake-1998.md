@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-09-26"
   opening: "1998-10-08"
   closing: "1999-01-23"
 counts:
-  previews: null
+  previews: 11
   performances: 124
   intermissions: 1
 runtime_minutes: null
@@ -373,6 +373,167 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Adam Cooper"
+      person_id: "765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Keith Roberts"
+      person_id: "63017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Will Kemp"
+      person_id: "109992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Fiona Chadwick"
+      person_id: "33773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Detlev Alexander"
+      person_id: "23192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jacqueline Anderson"
+      person_id: "50923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Saranne Curtin"
+      person_id: "98831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Darren Ellis"
+      person_id: "21322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Vicky Evans"
+      person_id: "107119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ramón Flowers"
+      person_id: "91272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Valentina Formenti"
+      person_id: "106553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jeffrey Lane Freeze"
+      person_id: "54318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nina Goldman"
+      person_id: "84932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Heather Habens"
+      person_id: "44859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Martin Lofsnes"
+      person_id: "75305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sam Meredith"
+      person_id: "98158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mark Mitchell"
+      person_id: "74734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Neil Penlington"
+      person_id: "84159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Arthur Pita"
+      person_id: "7239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ruthlyn Salomons"
+      person_id: "97517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Kirsty Tapp"
+      person_id: "63953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Alan Vincent"
+      person_id: "1950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tom Ward"
+      person_id: "105663"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -393,6 +554,18 @@ people:
       role: "composer"
       name: "Peter Ilyich Tchaikovsky"
       person_id: "89236"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Frame"
+      person_id: "21738"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jack Buckhannan"
+      person_id: "50108"
+    - department: "music"
+      role: "Orchestrations"
+      name: "David Cullen"
+      person_id: "21650"
     - department: "direction"
       role: "technical director"
       name: "Jake Bell"
@@ -401,6 +574,38 @@ people:
       role: "director"
       name: "Matthew Bourne"
       person_id: "76666"
+    - department: "direction"
+      role: "Director"
+      name: "Matthew Bourne"
+      person_id: "76666"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Matthew Bourne"
+      person_id: "76666"
+    - department: "direction"
+      role: "Artistic Director of AMP"
+      name: "Matthew Bourne"
+      person_id: "76666"
+    - department: "direction"
+      role: "U.K. Assistant Choreographer"
+      name: "Etta Murfitt"
+      person_id: "pbp-ettamurfitt"
+    - department: "direction"
+      role: "U.S. Assistant Choreographer"
+      name: "Ginger Thatcher"
+      person_id: "40623"
+    - department: "direction"
+      role: "U.K. Assistant Choreographer"
+      name: "Iain Webb"
+      person_id: "pbp-iainwebb"
+    - department: "direction"
+      role: "Cameron Mackintosh, Inc., Managing Director"
+      name: "Martin McCallum"
+      person_id: "75315"
+    - department: "direction"
+      role: "Producing Director of AMP"
+      name: "Katharine Doré"
+      person_id: "pbp-katharinedore"
     - department: "design"
       role: "assistant costume designer"
       name: "Diane Williams"
@@ -417,8 +622,42 @@ people:
       role: "assistant lighting designer"
       name: "Ted Mather"
       person_id: "103246"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lez Brotherston"
+      person_id: "67095"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lez Brotherston"
+      person_id: "67095"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rick Fisher"
+      person_id: "93320"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mark Menard"
+      person_id: "74729"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Diane Williams"
+      person_id: "23417"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ted Mather"
+      person_id: "103246"
   producers:
     - role: "producer"
+      name: "Cameron Mackintosh"
+      person_id: "14047"
+    - role: "Producer"
+      name: "Adventures in Motion Pictures"
+      person_id: "pbp-adventuresinmotionpictures"
+    - role: "Producer"
       name: "Cameron Mackintosh"
       person_id: "14047"
   crew:
@@ -428,7 +667,121 @@ people:
     - role: "stage manager"
       name: "Maximo Torres"
       person_id: "77462"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Kate Elliott"
+      person_id: "62027"
+    - role: "Stage Manager"
+      name: "Maximo Torres"
+      person_id: "77462"
+    - role: "U.K. Rehearsal Stage Manager"
+      name: "Jonathan Stott"
+      person_id: "pbp-jonathanstott"
+    - role: "U.K. Rehearsal Stage Manager"
+      name: "Brady Wheadon"
+      person_id: "pbp-bradywheadon"
+    - role: "Technical Production Manager"
+      name: "John H. Paull, III"
+      person_id: "pbp-johnhpaulliii"
+    - role: "Technical Production Manager"
+      name: "Jake Bell"
+      person_id: "51083"
+  orchestra:
+    - instrument: "Keyboard II"
+      performer: "Jack Buckhannan"
+      person_id: "50108"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Erica Kiesewetter"
+      person_id: "31300"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Thomas Sefcovic"
+      person_id: "104750"
+      chair: null
+    - instrument: "Cello"
+      performer: "Wolfram Koessel"
+      person_id: "112088"
+      chair: null
+    - instrument: "Clarinet/Flute"
+      performer: "Anthony Brackett"
+      person_id: "pbp-anthonybrackett"
+      chair: null
+    - instrument: "Double Bass"
+      performer: "Jordan Frazier"
+      person_id: "pbp-jordanfrazier"
+      chair: null
+    - instrument: "Flute/Piccolo"
+      performer: "Diva Goodfriend Koven"
+      person_id: "23645"
+      chair: null
+    - instrument: "French Horn I"
+      performer: "Javier Gandara"
+      person_id: "53221"
+      chair: null
+    - instrument: "French Horn II"
+      performer: "Nancy Billmann"
+      person_id: "83428"
+      chair: null
+    - instrument: "Keyboard I"
+      performer: "Rob Mikulski"
+      person_id: "pbp-robmikulski"
+      chair: null
+    - instrument: "Oboe"
+      performer: "Brian Greene"
+      person_id: "12860"
+      chair: null
+    - instrument: "Percussion"
+      performer: "David Rozenblatt"
+      person_id: "22223"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Lisa Albrecht"
+      person_id: "pbp-lisaalbrecht"
+      chair: null
+    - instrument: "Trumpet I"
+      performer: "Kenny DeCarlo"
+      person_id: "pbp-kennydecarlo"
+      chair: null
+    - instrument: "Trumpet II"
+      performer: "John Sheppard"
+      person_id: "pbp-johnsheppard"
+      chair: null
+    - instrument: "Tympani/Percussion"
+      performer: "Pablo Rieppi"
+      person_id: "86533"
+      chair: null
+    - instrument: "Viola"
+      performer: "Sarah Adams"
+      person_id: "98677"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sarah Adams"
+      person_id: "98677"
+      chair: null
+    - instrument: "Viola"
+      performer: "David Cerutti"
+      person_id: "pbp-davidcerutti"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Brice"
+      person_id: "92553"
+      chair: null
+    - instrument: "Violin"
+      performer: "Robert Zubrycki"
+      person_id: "95031"
+      chair: null
+    - instrument: "Violin"
+      performer: "Conway Kuo"
+      person_id: "pbp-conwaykuo"
+      chair: null
+    - instrument: "Violin"
+      performer: "Phil Spletzer"
+      person_id: "pbp-philspletzer"
+      chair: null
+    - instrument: "Violin"
+      performer: "Basia Danilow"
+      person_id: "pbp-basiadanilow"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -627,9 +980,7 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -658,7 +1009,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1998-10-08 |
-| Previewed from | — |
+| Previewed from | 1998-09-26 |
+| Previews | 11 |
 | Closed | 1999-01-23 |
 | Performances | 124 |
 | Intermissions | 1 |
@@ -676,26 +1028,48 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Dancer | Theo Clinkard |
 | Dancer | Tom Searle |
+| Dancer | Tom Ward |
+| Dancer | Valentina Formenti |
+| Dancer | Vicky Evans |
+| Dancer | Will Kemp |
 | Dancer | William Yong |
 | Dancer | Wilson E Batista |
 | Dancer | Christopher Freeman |
 | Dancer | Colin Ross Waterson |
+| Dancer | Alan Vincent |
+| Dancer | Darren Ellis |
+| Dancer | Detlev Alexander |
 | Dancer | Emily Piercy |
 | Dancer | Ewan Wardrop |
+| Dancer | Fiona Chadwick |
 | Dancer | Floyd Hendricks |
 | Dancer | Fred Gehrig |
 | Dancer | Gino Grenek |
 | Dancer | Graham Bowen |
 | Dancer | Hans Werner Klohe |
+| Dancer | Heather Habens |
 | Dancer | Andrew Corbett |
 | Dancer | Andrew Walkinshaw |
 | Dancer | Isabel Mortimer |
+| Dancer | Jacqueline Anderson |
+| Dancer | Jeffrey Lane Freeze |
+| Dancer | Kirsty Tapp |
+| Dancer | Arthur Pita |
+| Dancer | Mark Mitchell |
+| Dancer | Martin Lofsnes |
+| Dancer | Adam Cooper |
 | Dancer | Matthew Dalby |
 | Dancer | Michela Meazza |
+| Dancer | Neil Penlington |
+| Dancer | Nina Goldman |
 | Dancer | Barry Atkinson |
+| Dancer | Ramón Flowers |
 | Dancer | Ben Hartley |
 | Dancer | Ben Wright |
+| Dancer | Ruthlyn Salomons |
+| Dancer | Sam Meredith |
 | Dancer | Sarah Barron |
+| Dancer | Saranne Curtin |
 | Dancer | Scott Ambler |
 | Ensemble | Tom Ward |
 | Ensemble | Valentina Formenti |
@@ -723,6 +1097,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Saranne Curtin |
 | Queen | Fiona Chadwick |
 | Swan | Adam Cooper |
+| Unnamed role | Keith Roberts |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -730,10 +1105,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jack Buckhannan |
+| Musical Director | David Frame |
+| Orchestrations | David Cullen |
 | associate conductor | Jack Buckhannan |
 | composer | Peter Ilyich Tchaikovsky |
 | conductor | David Frame |
@@ -743,6 +1125,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director of AMP | Matthew Bourne |
+| Cameron Mackintosh, Inc., Managing Director | Martin McCallum |
+| Choreographer | Matthew Bourne |
+| Director | Matthew Bourne |
+| Producing Director of AMP | Katharine Doré |
+| U.K. Assistant Choreographer | Etta Murfitt, Iain Webb |
+| U.S. Assistant Choreographer | Ginger Thatcher |
 | director | Matthew Bourne |
 | technical director | Jake Bell |
 
@@ -750,6 +1139,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Diane Williams |
+| Assistant Lighting Designer | Ted Mather |
+| Assistant Scenic Designer | Paul Weimer |
+| Costume Design | Lez Brotherston |
+| Lighting Design | Rick Fisher |
+| Scenic Design | Lez Brotherston |
+| Sound Design | Mark Menard |
 | assistant costume designer | Diane Williams |
 | assistant lighting designer | Ted Mather |
 | lighting designer | Rick Fisher |
@@ -759,6 +1155,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Allan Williams |
+| Company Manager | Adam Siegel |
+| General Manager | Alan Wasser |
+| General Press Representative | The Publicity Office |
+| Marketing | Scott Walton Communications |
+| Press Representative | Marc Thibodeau |
+| Producer | Adventures in Motion Pictures, Cameron Mackintosh |
+| U.K. Rehearsal Company Manager | Simon Lacey |
 | advertising | Inc. Serino Coyne |
 | associate general manager | Allan Williams |
 | company manager | Adam Siegel |
@@ -771,17 +1176,47 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Kate Elliott |
+| Stage Manager | Maximo Torres |
+| Technical Production Manager | Jake Bell, John H. Paull, III |
+| U.K. Rehearsal Stage Manager | Brady Wheadon, Jonathan Stott |
 | production stage manager | Kate Elliott |
 | stage manager | Maximo Torres |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bassoon | Thomas Sefcovic |
+| Cello | Wolfram Koessel |
+| Clarinet/Flute | Anthony Brackett |
+| Concertmaster | Erica Kiesewetter |
+| Double Bass | Jordan Frazier |
+| Flute/Piccolo | Diva Goodfriend Koven |
+| French Horn I | Javier Gandara |
+| French Horn II | Nancy Billmann |
+| Keyboard I | Rob Mikulski |
+| Keyboard II | Jack Buckhannan |
+| Oboe | Brian Greene |
+| Percussion | David Rozenblatt |
+| Trombone | Lisa Albrecht |
+| Trumpet I | Kenny DeCarlo |
+| Trumpet II | John Sheppard |
+| Tympani/Percussion | Pablo Rieppi |
+| Viola | David Cerutti, Richard Brice, Sarah Adams |
+| Violin | Basia Danilow, Conway Kuo, Phil Spletzer, Robert Zubrycki, Sarah Adams |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Conducted | David Frame |
+| Dance Captain | Isabel Mortimer, Ruthlyn Salomons |
+| Music | Peter Ilyich Tchaikovsky |
+| Music Preparation Supervisor | Chelsea Music Services, Inc. |
+| Musical Coordinator | Sam Lutfiyya |
+| Photographer | Bill Cooper, Joan Marcus |
+| Production Supervisor | Peter Lawrence |
 | dance captain | Ruthlyn Salomons |
 | musical coordinator | Sam Lutfiyya |
 | production supervisor | Peter Lawrence |
@@ -829,9 +1264,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

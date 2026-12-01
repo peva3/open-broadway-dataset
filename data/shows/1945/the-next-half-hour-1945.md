@@ -108,6 +108,10 @@ people:
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Edward Gilbert"
@@ -116,8 +120,19 @@ people:
       role: "costume designer"
       name: "Mary Percy Schenck"
       person_id: "76173"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mary Percy Schenck"
+      person_id: "76173"
   producers:
     - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
   crew:
@@ -127,8 +142,22 @@ people:
     - role: "stage manager"
       name: "William McFadden"
       person_id: "111148"
+    - role: "Stage Manager"
+      name: "William McFadden"
+      person_id: "111148"
+    - role: "Assistant Stage Manager"
+      name: "Robert Brian"
+      person_id: "93797"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Thelma Schnee"
+      person_id: "104063"
+      character: "Rosie Higgins"
+    - role: "Replacement Performer"
+      name: "Elizabeth Malone"
+      person_id: "29668"
+      character: "Rosie Higgins"
 box_office:
   source: null
   first_week: null
@@ -190,6 +219,7 @@ sources:
 | --- | --- |
 | Opened | 1945-10-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-11-03 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -222,6 +252,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Rosie Higgins | Thelma Schnee | Replacement Performer |
+| Rosie Higgins | Elizabeth Malone | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -230,12 +267,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mary Percy Schenck |
+| Scenic Design | Edward Gilbert |
 | costume designer | Mary Percy Schenck |
 | scenic designer | Edward Gilbert |
 
@@ -243,6 +283,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John Henry Mears |
+| General Manager | Ben A Boyar |
+| Press Representative | Nat N Dorfman |
+| Producer | Max Gordon |
 | company manager | John Henry Mears |
 | general manager | Ben A Boyar |
 | press representative | Nat Dorfman |
@@ -252,6 +296,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert Brian |
+| Stage Manager | William McFadden |
 | assistant stage manager | Robert Brian |
 | stage manager | William McFadden |
 
@@ -263,6 +309,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Mary Chase |
 | playwright | Mary Chase |
 
 ## Box Office

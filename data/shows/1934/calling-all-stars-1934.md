@@ -653,6 +653,125 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"Calling All Stars\" Performer; \"When Are Ya Comin' To See Me\" Performer; Doctor; George Gerswhin; Groom; Scoutmaster"
+      performer: "Phil Baker"
+      person_id: "89548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"I've Nothing to Offer\" Dancer; \"Just Mention Joe\" Dancer"
+      performer: "Patricia Bowman"
+      person_id: "86931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"If It's Love\" Performer; \"When Are Ya Comin' To See Me\" Performer; Abbey"
+      performer: "Judy Canova"
+      person_id: "60766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clem; Porter"
+      performer: "Peter Canova"
+      person_id: "89056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eppie; Officer"
+      performer: "Zeke Canova"
+      person_id: "112537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Calling All Stars\" Performer; \"Opening\" Performer; \"When Are Ya Comin' To See Me\" Performer; Harry Horowitz, Playboy; Mr. Tuxedo Fitzhugh-Tigthleigh; The Betrayer; The Scout"
+      performer: "Lou Holtz"
+      person_id: "68894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Calling All Stars\" Performer; Bride; Flossie, Playboy's wife; Mrs Atwater Wimbledon-Fuynals; Nurse; The Woman Scorned; Wife"
+      performer: "Estelle Jayne"
+      person_id: "31775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Calling All Stars\" Performer; \"If It's Love\" Performer; Another Baby Wampus"
+      performer: "Ella Logan"
+      person_id: "29853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"I've Nothing to Offer\" Performer; \"My Old Hoss\" Performer; \"Straw Hat in the Rain\" Performer"
+      performer: "Everett Marshall"
+      person_id: "33069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"I Don't Want to Be President\" Performer; \"I'd Like to Dunk You in My Coffee\" Performer; \"Thinking Out Loud\" Performer; Specialty Dancer"
+      performer: "Mitzi Mayfair"
+      person_id: "81237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Calling All Stars\" Performer; Patient; Yardsmore, the Butler"
+      performer: "Harry McNaughton"
+      person_id: "44233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"I'm Stepping Out of the Picture\" Performer; \"Just Mention Joe\" Performer"
+      performer: "Gertrude Niesen"
+      person_id: "40330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"He Just Beats a Tom Tom\" Performer; \"If It's Love\" Performer; A Baby Wampus"
+      performer: "Martha Raye"
+      person_id: "75154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Stein-Way\" Announcer; Grandmammie; Mrs. Jenkins; Mrs. Tuxedo Fitzhugh-Tigthleigh"
+      performer: "D Raymond"
+      person_id: "20366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"He Just Beats a Tom Tom\" Dancer; \"I've Nothing to Offer\" Dancer; \"Just Mention Joe\" Dancer"
+      performer: "Sara Mildred Strauss Dancers"
+      person_id: "pbp-saramildredstraussdancers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"He Just Beats a Tom Tom\" Dancer"
+      performer: "Peggy Taylor"
+      person_id: "88701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"I Don't Want to Be President\" Performer; \"I'd Like to Dunk You in My Coffee\" Performer; \"If It's Love\" Performer; \"Thinking Out Loud\" Performer"
+      performer: "Jack Whiting"
+      person_id: "50748"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -673,6 +792,34 @@ people:
       role: "lyricist"
       name: "Lew Brown"
       person_id: "66922"
+    - department: "music"
+      role: "Musical Director"
+      name: "Al Goodman"
+      person_id: "1586"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Conrad Salinger"
+      person_id: "19510"
+    - department: "direction"
+      role: "Director of Dialogue and Sketches"
+      name: "Lew Brown"
+      person_id: "66922"
+    - department: "direction"
+      role: "Director of Dialogue and Sketches"
+      name: "Thomas Mitchell"
+      person_id: "104661"
+    - department: "direction"
+      role: "Director of Dances and Ensembles"
+      name: "Maurice L. Kussel"
+      person_id: "pbp-mauricelkussel"
+    - department: "direction"
+      role: "Director of Strauss Dances"
+      name: "Sara Mildred Strauss"
+      person_id: "pbp-saramildredstrauss"
     - department: "design"
       role: "lighting designer"
       name: "Abe Feder"
@@ -685,12 +832,35 @@ people:
       role: "scenic designer"
       name: "Nat Karson"
       person_id: "83728"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Billi Livingston"
+      person_id: "11334"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Abe Feder"
+      person_id: "99410"
   producers:
     - role: "producer"
       name: "Lew Brown"
       person_id: "66922"
+    - role: "Producer"
+      name: "Lew Brown"
+      person_id: "66922"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "At the Piano"
+      performer: "Robert Lindholm"
+      person_id: "pbp-robertlindholm"
+      chair: null
+    - instrument: "At the Piano"
+      performer: "Edgar Fairchild"
+      person_id: "26897"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -726,7 +896,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -763,6 +932,7 @@ The musical premiered at the Boston Opera House on November 23, 1934 for tryout 
 | --- | --- |
 | Opened | 1934-12-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1935-01-12 |
 | Performances | 36 |
 | Intermissions | 0 |
@@ -780,12 +950,27 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "Calling All Stars" Performer | Ella Logan |
 | "Calling All Stars" Performer | Lou Holtz |
+| "Calling All Stars" Performer; "If It's Love" Performer; Another Baby Wampus | Ella Logan |
+| "Calling All Stars" Performer; "Opening" Performer; "When Are Ya Comin' To See Me" Performer; Harry Horowitz, Playboy; Mr. Tuxedo Fitzhugh-Tigthleigh; The Betrayer; The Scout | Lou Holtz |
+| "Calling All Stars" Performer; "When Are Ya Comin' To See Me" Performer; Doctor; George Gerswhin; Groom; Scoutmaster | Phil Baker |
+| "Calling All Stars" Performer; Bride; Flossie, Playboy's wife; Mrs Atwater Wimbledon-Fuynals; Nurse; The Woman Scorned; Wife | Estelle Jayne |
+| "Calling All Stars" Performer; Patient; Yardsmore, the Butler | Harry McNaughton |
+| "He Just Beats a Tom Tom" Dancer | Peggy Taylor |
+| "He Just Beats a Tom Tom" Dancer; "I've Nothing to Offer" Dancer; "Just Mention Joe" Dancer | Sara Mildred Strauss Dancers |
+| "He Just Beats a Tom Tom" Performer; "If It's Love" Performer; A Baby Wampus | Martha Raye |
+| "I Don't Want to Be President" Performer; "I'd Like to Dunk You in My Coffee" Performer; "If It's Love" Performer; "Thinking Out Loud" Performer | Jack Whiting |
+| "I Don't Want to Be President" Performer; "I'd Like to Dunk You in My Coffee" Performer; "Thinking Out Loud" Performer; Specialty Dancer | Mitzi Mayfair |
 | "I'd Like to Dunk You in My Coffee" Performer | Mitzi Mayfair |
 | "I'm Stepping Out of the Picture" Performer | Gertrude Niesen |
+| "I'm Stepping Out of the Picture" Performer; "Just Mention Joe" Performer | Gertrude Niesen |
 | "I've Nothing to Offer" Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | "I've Nothing to Offer" Dancer | Patricia Bowman |
+| "I've Nothing to Offer" Dancer; "Just Mention Joe" Dancer | Patricia Bowman |
+| "I've Nothing to Offer" Performer; "My Old Hoss" Performer; "Straw Hat in the Rain" Performer | Everett Marshall |
 | "If It's Love" Performer | Jack Whiting |
+| "If It's Love" Performer; "When Are Ya Comin' To See Me" Performer; Abbey | Judy Canova |
 | "Straw Hat in the Rain" Performer | Everett Marshall |
+| "The Stein-Way" Announcer; Grandmammie; Mrs. Jenkins; Mrs. Tuxedo Fitzhugh-Tigthleigh | D Raymond |
 | "When Are Ya Comin' To See Me" Performer | Judy Canova |
 | A Baby Wampus | Martha Raye |
 | Bill Jones, Gerswhin's friend | Anthony Blair |
@@ -796,6 +981,7 @@ No pre-Broadway engagement recorded.
 | Boy | George Gordon |
 | Boy | George Hunter |
 | Boy | Harry Patterson |
+| Clem; Porter | Peter Canova |
 | Dancing Girl | Bobby Theiss |
 | Dancing Girl | Cynthia Thompson |
 | Dancing Girl | Emily Von Hoven |
@@ -816,6 +1002,7 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Ruth Morgan |
 | Doctor | Phil Baker |
 | Eppie | Zeke Canova |
+| Eppie; Officer | Zeke Canova |
 | Flossie, Playboy's wife | Estelle Jayne |
 | Mammy | Ann Canova |
 | Mrs. Jenkins | D Raymond |
@@ -874,10 +1061,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Conrad Salinger, Hans Spialek |
+| Musical Director | Al Goodman |
 | composer | Harry Akst |
 | lyricist | Lew Brown |
 | musical director | Al Goodman |
@@ -885,12 +1078,19 @@ No understudies, standbys or swings recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director of Dances and Ensembles | Maurice L. Kussel |
+| Director of Dialogue and Sketches | Lew Brown, Thomas Mitchell |
+| Director of Strauss Dances | Sara Mildred Strauss |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Billi Livingston |
+| Lighting Designer | Abe Feder |
+| Scenic Designer | Nat Karson |
 | costume designer | Billi Livingston |
 | lighting designer | Abe Feder |
 | scenic designer | Nat Karson |
@@ -899,6 +1099,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lew Brown |
 | producer | Lew Brown |
 
 ## Stage Crew
@@ -907,12 +1108,19 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| At the Piano | Edgar Fairchild, Robert Lindholm |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Lew Brown |
+| Music | Harry Akst |
+| Production Supervisor | Lew Brown |
+| Sketches | A. Dorian Otvos, Alan Baxter, Lew Brown, William K Wells |
+| Writer | H.I. Philips, Home Fickett |
 | bookwriter | William K Wells |
 
 ## Box Office
@@ -935,7 +1143,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.

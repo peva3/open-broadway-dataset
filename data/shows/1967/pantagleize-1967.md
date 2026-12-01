@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1967-11-30"
       end: "1968-06-22"
@@ -163,10 +163,42 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "James Greene"
+      person_id: "51580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bank Manager; Soldier, Waiter, Juryman"
+      performer: "George Addis"
+      person_id: "38277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bank Manager; Soldier, Waiter, Juryman"
+      performer: "Kermit Brown"
+      person_id: "63552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer; Soldier, Waiter, Juryman"
+      performer: "Alan Fudge"
+      person_id: "1820"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music"
+      name: "Bob James"
+      person_id: "12039"
     - department: "direction"
       role: "assistant director"
       name: "Jack O'Brien"
@@ -175,20 +207,80 @@ people:
       role: "choreographer"
       name: "Rhoda Levine"
       person_id: "92384"
+    - department: "direction"
+      role: "Director"
+      name: "John Houseman"
+      person_id: "57753"
+    - department: "direction"
+      role: "Director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rhoda Levine"
+      person_id: "92384"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
     - department: "design"
       role: "lighting designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
       name: "Nancy Potts"
       person_id: "83569"
   producers:
     - role: "producer"
       name: "Ellis Rabb"
       person_id: "30110"
+    - role: "Producer"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - role: "Producer"
+      name: "APA Phoenix Repertory Company"
+      person_id: "450"
   crew:
     - role: "stage manager"
       name: "Nikos Kafkalis"
       person_id: "84878"
+    - role: "Stage Manager"
+      name: "George Darveris"
+      person_id: "38575"
+    - role: "Stage Manager"
+      name: "Nikos Kafkalis"
+      person_id: "84878"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Alan Brasington"
+      person_id: "1770"
+      character: "Bank Manager; Soldier, Waiter, Juryman"
+    - role: "Replacement Performer"
+      name: "Harley Hackett"
+      person_id: "43184"
+      character: "Bank Manager; Soldier, Waiter, Juryman"
+    - role: "Replacement Performer"
+      name: "Chet Leaming"
+      person_id: "17573"
+      character: "Soldier, Waiter, Juryman"
+    - role: "Replacement Performer"
+      name: "Drew Snyder"
+      person_id: "25835"
+      character: "Soldier, Waiter, Juryman"
+    - role: "Replacement Performer"
+      name: "Michael Durrell"
+      person_id: "78615"
+      character: "Soldier, Waiter, Juryman"
 box_office:
   source: null
   first_week: null
@@ -242,7 +334,7 @@ sources:
 
 # Pantagleize
 
-*Original play · opened 30 November 1967 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 30 November 1967 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -250,11 +342,12 @@ sources:
 | --- | --- |
 | Opened | 1967-11-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1968-06-22 |
 | Performances | 50 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -269,11 +362,14 @@ No pre-Broadway engagement recorded.
 | Bamboola | Nat Simmons |
 | Bank Manager | George Addis |
 | Bank Manager | Kermit Brown |
+| Bank Manager; Soldier, Waiter, Juryman | George Addis |
+| Bank Manager; Soldier, Waiter, Juryman | Kermit Brown |
 | Distinguished Counsel | Richard Woods |
 | First Soldier | George Pentecost |
 | General MacBroom | Joseph Bird |
 | Generalissimo | Gordon Gould |
 | Innocenti | Sydney Walker |
+| Officer; Soldier, Waiter, Juryman | Alan Fudge |
 | Pantagleize | Ellis Rabb |
 | Poet | Nicholas Martin |
 | Policeman | Richard Easton |
@@ -284,6 +380,7 @@ No pre-Broadway engagement recorded.
 | Soldier, Waiter, Juryman | Gastone Rossilli |
 | Soldier, Waiter, Juryman | Gil Michaels |
 | Soldier, Waiter, Juryman | Reuben Green |
+| Unnamed role | James Greene |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -291,14 +388,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bank Manager; Soldier, Waiter, Juryman | Alan Brasington | Replacement Performer |
+| Bank Manager; Soldier, Waiter, Juryman | Harley Hackett | Replacement Performer |
+| Soldier, Waiter, Juryman | Chet Leaming | Replacement Performer |
+| Soldier, Waiter, Juryman | Drew Snyder | Replacement Performer |
+| Soldier, Waiter, Juryman | Michael Durrell | Replacement Performer |
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music | Bob James |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Ellis Rabb |
+| Assistant Director | Jack O'Brien |
+| Choreographer | Rhoda Levine |
+| Director | Ellis Rabb, John Houseman |
 | assistant director | Jack O'Brien |
 | choreographer | Rhoda Levine |
 
@@ -306,18 +419,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Nancy Potts |
+| Scenic Design | Nancy Potts |
 | lighting designer | Nancy Potts |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | APA Phoenix Repertory Company, Ellis Rabb |
 | producer | Ellis Rabb |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | George Darveris, Nikos Kafkalis |
 | stage manager | Nikos Kafkalis |
 
 ## Orchestra
@@ -328,6 +445,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental Lyrics | Jack O'Brien |
+| Translator | George Hauger |
+| Writer | Michel De Ghelderode |
 | playwright | Michel De Ghelderode |
 
 ## Box Office

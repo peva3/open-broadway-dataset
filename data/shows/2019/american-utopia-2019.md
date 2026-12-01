@@ -13,13 +13,13 @@ dates:
   opening: "2019-10-20"
   closing: "2020-02-16"
 counts:
-  previews: null
-  performances: 0
+  previews: 14
+  performances: 106
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "2019-10-20"
       end: "2020-02-16"
@@ -114,7 +114,97 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Guitar"
+      performer: "David Byrne"
+      person_id: "21580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Percussionist"
+      performer: "Jacquelene Acevedo"
+      person_id: "50917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Percussionist"
+      performer: "Gustavo Di Dalva"
+      person_id: "42293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Percussionist"
+      performer: "Daniel Freedman"
+      person_id: "20923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals"
+      performer: "Chris Giarmo"
+      person_id: "17710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Percussionist"
+      performer: "Tim Keiper"
+      person_id: "104960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals"
+      performer: "Tendayi Kuumba"
+      person_id: "103398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keyboard"
+      performer: "Karl Mansfield"
+      person_id: "61917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Percussionist"
+      performer: "Mauro Refosco"
+      person_id: "77271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Percussionist"
+      performer: "Stephane San Juan"
+      person_id: "101114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guitar"
+      performer: "Angie Swan"
+      person_id: "5040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bass"
+      performer: "Bobby Wooten III"
+      person_id: "12353"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby"
+      performer: "Elizabeth Dement"
+      person_id: "29540"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -122,12 +212,111 @@ people:
       role: "musical director"
       name: "Karl Mansfield"
       person_id: "61917"
+    - department: "music"
+      role: "Music Director"
+      name: "Mauro Refosco"
+      person_id: "77271"
+    - department: "music"
+      role: "Music Director"
+      name: "Karl Mansfield"
+      person_id: "61917"
     - department: "direction"
       role: "choreography/musical staging"
       name: "Annie B Parson"
       person_id: "6101"
-  producers: []
-  crew: []
+    - department: "direction"
+      role: "Choreography and Musical Staging"
+      name: "Annie B Parson"
+      person_id: "6101"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Elizabeth Dement"
+      person_id: "29540"
+    - department: "direction"
+      role: "Additional Choreography"
+      name: "Chris Giarmo"
+      person_id: "17710"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rob Sinclair"
+      person_id: "93626"
+    - department: "design"
+      role: "Sound Design"
+      name: "Pete Keppler"
+      person_id: "88975"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Brian Spett"
+      person_id: "pbp-brianspett"
+    - department: "design"
+      role: "Original Lighting Design Associate"
+      name: "Douglas Green"
+      person_id: "pbp-douglasgreen"
+  producers:
+    - role: "Producer"
+      name: "Kristin Caskey"
+      person_id: "64151"
+    - role: "Producer"
+      name: "Mike Isaacson"
+      person_id: "79602"
+    - role: "Producer"
+      name: "Patrick Catullo"
+      person_id: "pbp-patrickcatullo"
+    - role: "Producer"
+      name: "Todomundo"
+      person_id: "pbp-todomundo"
+    - role: "Co-Producer"
+      name: "Hal Luftig"
+      person_id: "42913"
+    - role: "Co-Producer"
+      name: "Jonathan Reinis"
+      person_id: "59181"
+    - role: "Co-Producer"
+      name: "Shira Friedman"
+      person_id: "pbp-shirafriedman"
+    - role: "Co-Producer"
+      name: "Annapurna Theatre"
+      person_id: "pbp-annapurnatheatre"
+    - role: "Co-Producer"
+      name: "Elizabeth Armstrong"
+      person_id: "pbp-elizabetharmstrong"
+    - role: "Co-Producer"
+      name: "Thomas Laub"
+      person_id: "pbp-thomaslaub"
+    - role: "Co-Producer"
+      name: "Steven Rosenthal"
+      person_id: "101700"
+    - role: "Co-Producer"
+      name: "Erica Lynn Schwartz &amp; Matt Picheny"
+      person_id: "pbp-ericalynnschwartzampmattpicheny"
+    - role: "Co-Producer"
+      name: "Steve Traxler"
+      person_id: "101604"
+    - role: "Co-Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Co-Producer"
+      name: "Nonesuch Records"
+      person_id: "pbp-nonesuchrecords"
+    - role: "Co-Producer"
+      name: "Warner / Chappell Music, Inc."
+      person_id: "pbp-warnerchappellmusicinc"
+    - role: "Co-Producer"
+      name: "ATG Entertainment"
+      person_id: "pbp-atgentertainment"
+    - role: "Executive Producer"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Associate Producer"
+      name: "Bee Carrozzini"
+      person_id: "pbp-beecarrozzini"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Gregory T. Livoti"
+      person_id: "pbp-gregorytlivoti"
+    - role: "Stage Manager"
+      name: "Julie DeVore"
+      person_id: "pbp-juliedevore"
   orchestra: []
   replacements: []
 box_office:
@@ -159,12 +348,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -187,7 +373,7 @@ sources:
 
 # American Utopia
 
-*Original musical · opened 20 October 2019 at the Hudson Theatre (Broadway), New York*
+*Original musical · opened 20 October 2019 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -199,11 +385,12 @@ American Utopia is the eighth studio album by American rock musician David Byrne
 | --- | --- |
 | Opened | 2019-10-20 |
 | Previewed from | 2019-10-04 |
+| Previews | 14 |
 | Closed | 2020-02-16 |
-| Performances | unknown |
+| Performances | 106 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -214,6 +401,16 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bass | Bobby Wooten III |
+| Guitar | David Byrne |
+| Guitar | Angie Swan |
+| Keyboard | Karl Mansfield |
+| Percussionist | Stephane San Juan |
+| Percussionist | Tim Keiper |
+| Percussionist | Daniel Freedman |
+| Percussionist | Gustavo Di Dalva |
+| Percussionist | Jacquelene Acevedo |
+| Percussionist | Mauro Refosco |
 | Performer | Stephane San Juan |
 | Performer | Tendayi Kuumba |
 | Performer | Tim Keiper |
@@ -226,36 +423,66 @@ No pre-Broadway engagement recorded.
 | Performer | Jacquelene Acevedo |
 | Performer | Karl Mansfield |
 | Performer | Mauro Refosco |
+| Vocals | Tendayi Kuumba |
+| Vocals | Chris Giarmo |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | Elizabeth Dement | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Director | Karl Mansfield, Mauro Refosco |
 | musical director | Karl Mansfield |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Additional Choreography | Chris Giarmo |
+| Associate Choreographer | Elizabeth Dement |
+| Choreography and Musical Staging | Annie B Parson |
 | choreography/musical staging | Annie B Parson |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Lighting Designer | Brian Spett |
+| Lighting Design | Rob Sinclair |
+| Original Lighting Design Associate | Douglas Green |
+| Sound Design | Pete Keppler |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising & Digital Marketing | SpotCo |
+| Assistant Company Manager | Julia Sattler |
+| Associate Producer | Bee Carrozzini |
+| Co-Producer | ATG Entertainment, Annapurna Theatre, Elizabeth Armstrong, Erica Lynn Schwartz &amp; Matt Picheny, Hal Luftig, Jonathan Reinis, Len Blavatnik, Nonesuch Records, Shira Friedman, Steve Traxler, Steven Rosenthal, Thomas Laub, Warner / Chappell Music, Inc. |
+| Company Manager | Cathy Kwon, Todd Piskin |
+| Executive Producer | Allan Williams |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Michelle Farabaugh, Susanne Tighe |
+| Producer | Kristin Caskey, Mike Isaacson, Patrick Catullo, Todomundo |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Gregory T. Livoti |
+| Stage Manager | Julie DeVore |
 
 ## Orchestra
 
@@ -265,6 +492,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance & Vocal Captain | Chris Giarmo |
+| General Management | Foresight Theatrical |
+| Music | David Byrne |
+| Production Consultant | Alex Timbers |
+| Production Photography | Matthew Murphy |
+| Synthesizer Programmer | Karl Mansfield |
+| Technical Supervisor | Hudson Theatrical Associates, Mark Edwards |
 | lighting | Rob Sinclair |
 | music, lyrics | David Byrne |
 | production consultant | Alex Timbers |
@@ -288,16 +522,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

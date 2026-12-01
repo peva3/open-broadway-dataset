@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-01-21"
-  closing: null
+  closing: "1935-04-01"
 counts:
   previews: null
   performances: 96
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1935-01-21"
-      end: null
+      end: "1935-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -163,12 +163,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Butler; Man"
+      performer: "Bruno Barnabe"
+      person_id: "13272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Man; 2nd Tourist; Wilson"
+      performer: "John Boxer"
+      person_id: "56944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Man; Waiter"
+      performer: "Peter Bull"
+      person_id: "89050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Tourist; Pianist; Stallkeeper"
+      performer: "Cyril Horrocks"
+      person_id: "20264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Spinster; Dresser; Woman"
+      performer: "Muriel Johnston"
+      person_id: "82949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Spinster; Mrs. Brown"
+      performer: "Ann Stephenson"
+      person_id: "5430"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Theodore Komisarjevsky"
+      person_id: "104156"
     - department: "design"
       role: "scenic designer"
+      name: "Theodore Komisarjevsky"
+      person_id: "104156"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Theodore Komisarjevsky"
       person_id: "104156"
   producers:
@@ -178,6 +228,9 @@ people:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -213,7 +266,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -240,7 +292,7 @@ sources:
 
 # Escape Me Never
 
-*Original play · opened 21 January 1935 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 21 January 1935 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -254,12 +306,13 @@ The original West End run of the play at the Apollo Theatre starred Elisabeth Be
 | --- | --- |
 | Opened | 1935-01-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-04-01 |
 | Performances | 96 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -270,9 +323,15 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Man | Peter Bull |
+| 1st Man; Waiter | Peter Bull |
+| 1st Spinster; Mrs. Brown | Ann Stephenson |
 | 1st Tourist | Cyril Horrocks |
+| 1st Tourist; Pianist; Stallkeeper | Cyril Horrocks |
+| 2nd Man; 2nd Tourist; Wilson | John Boxer |
+| 2nd Spinster; Dresser; Woman | Muriel Johnston |
 | 3rd Man | AJ Felix |
 | Butler | Bruno Barnabe |
+| Butler; Man | Bruno Barnabe |
 | Caryl Sanger | Griffith Jones |
 | Dresser | Muriel Johnston |
 | Fenella McClean | Eve Turner |
@@ -295,24 +354,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Theodore Komisarjevsky |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Theodore Komisarjevsky |
 | scenic designer | Theodore Komisarjevsky |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 | producer (in association with) | Charles B Cochran |
 
@@ -328,6 +395,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association with | Charles B Cochran |
+| Writer | Margaret Kennedy |
 | playwright | Margaret Kennedy |
 
 ## Box Office
@@ -348,7 +417,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

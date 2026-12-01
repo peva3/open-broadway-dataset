@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-09-20"
   opening: "1991-10-09"
   closing: "1992-01-05"
 counts:
-  previews: null
+  previews: 21
   performances: 101
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1991-10-09"
       end: "1992-01-05"
@@ -163,7 +163,70 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Julian Northrup (Gramps)"
+      performer: "George C Scott"
+      person_id: "38473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nellie (Granny)"
+      performer: "Teresa Wright"
+      person_id: "103458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty"
+      performer: "Marilyn"
+      person_id: "pbp-marilyn"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Marcia Giles; Mrs. Tritt"
+      performer: "Katie Finneran"
+      person_id: "62755"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Brink"
+      performer: "John LaGioia"
+      person_id: "57938"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Pilbeam; Sheriff"
+      performer: "Arnie Mazer"
+      person_id: "6689"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Evans; Mr. Grimes"
+      performer: "James Noah"
+      person_id: "51974"
+      covers: null
+      start: null
+      end: null
+    - character: "Boy in Tree; Pud"
+      performer: "Daniel Reifsnyder"
+      person_id: "21051"
+      covers: null
+      start: null
+      end: null
+    - character: "Julian Northrup (Gramps)"
+      performer: "Bill Severs"
+      person_id: "11270"
+      covers: null
+      start: null
+      end: null
+    - character: "Demetria Riffle; Nellie (Granny)"
+      performer: "Jennie Ventriss"
+      person_id: "54488"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -171,6 +234,22 @@ people:
       role: "director (staging)"
       name: "George C Scott"
       person_id: "38473"
+    - department: "direction"
+      role: "Staging"
+      name: "George C Scott"
+      person_id: "38473"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Allen Williams"
+      person_id: "3831"
+    - department: "direction"
+      role: "Artistic director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Robert A Buckley"
+      person_id: "93662"
     - department: "design"
       role: "costume designer"
       name: "Holly Hynes"
@@ -187,10 +266,37 @@ people:
       role: "lighting designer"
       name: "Mary Jo Dondlinger"
       person_id: "75923"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Design"
+      name: "Holly Hynes"
+      person_id: "47151"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mary Jo Dondlinger"
+      person_id: "75923"
+    - department: "design"
+      role: "Hair Design"
+      name: "Linda Rice"
+      person_id: "67813"
+    - department: "design"
+      role: "Ms. Wright's wig"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Ms. Henritze's wig"
+      name: "Michael T Costain"
+      person_id: "79222"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "assistant stage manager"
       name: "A Robert Scott"
@@ -198,6 +304,12 @@ people:
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
+    - role: "Production Stage Manager"
+      name: "Wm. Hare"
+      person_id: "pbp-wmhare"
+    - role: "Assistant Stage Manager"
+      name: "A Robert Scott"
+      person_id: "319"
   orchestra: []
   replacements: []
 box_office:
@@ -323,11 +435,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -354,7 +463,7 @@ sources:
 
 # On Borrowed Time
 
-*Revival play · opened 09 October 1991 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 09 October 1991 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -366,12 +475,13 @@ directed by Harold S. Bucquet, it is adapted from Paul Osborn's 1938 Broadway hi
 | Field | Value |
 | --- | --- |
 | Opened | 1991-10-09 |
-| Previewed from | — |
+| Previewed from | 1991-09-20 |
+| Previews | 21 |
 | Closed | 1992-01-05 |
 | Performances | 101 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -383,11 +493,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Betty | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Betty | Marilyn |
 | Boy in Tree | Matt White |
 | Demetria Riffle | Bette Henritze |
 | Dr. Evans | Conrad Bain |
 | Julian Northrup | Bill Severs |
 | Julian Northrup | George C Scott |
+| Julian Northrup (Gramps) | George C Scott |
 | Marcia Giles | Alice Haining |
 | Mr. Brink | John LaGioia |
 | Mr. Brink | Nathan Lane |
@@ -396,6 +508,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Tritt | Jennie Ventriss |
 | Mrs. Tritt | Katie Finneran |
 | Nellie | Teresa Wright |
+| Nellie (Granny) | Teresa Wright |
 | Pud | Daniel Reifsnyder |
 | Pud | Matthew Porac |
 | Sheriff | Joseph Jamrog |
@@ -406,7 +519,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Boy in Tree; Pud | Daniel Reifsnyder | Understudy/Swing |
+| Demetria Riffle; Nellie (Granny) | Jennie Ventriss | Understudy/Swing |
+| Dr. Evans; Mr. Grimes | James Noah | Understudy/Swing |
+| Julian Northrup (Gramps) | Bill Severs | Understudy/Swing |
+| Marcia Giles; Mrs. Tritt | Katie Finneran | Understudy/Swing |
+| Mr. Brink | John LaGioia | Understudy/Swing |
+| Mr. Pilbeam; Sheriff | Arnie Mazer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -416,12 +541,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic director | Theodore Mann |
+| Assistant Director | Allen Williams |
+| Managing Director | Robert A Buckley |
+| Staging | George C Scott |
 | director (staging) | George C Scott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Holly Hynes |
+| Hair Design | Linda Rice |
+| Lighting Design | Mary Jo Dondlinger |
+| Ms. Henritze's wig | Michael T Costain |
+| Ms. Wright's wig | Paul Huntley |
+| Scenic Design | Marjorie Kellogg |
 | costume designer | Holly Hynes |
 | hair designer | Linda Rice |
 | lighting designer | Mary Jo Dondlinger |
@@ -431,6 +566,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting | Alycia Aumuller, Judy Henderson |
+| Company Manager | Susan Elrod |
+| Press Representative | Maria Somma |
+| Producer | Circle in the Square |
 | advertising | The Golden Group |
 | casting | Judy Henderson |
 | company manager | Susan Elrod |
@@ -441,6 +581,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | A Robert Scott |
+| Production Stage Manager | Wm. Hare |
 | assistant stage manager | A Robert Scott |
 | production stage manager | Hare |
 
@@ -452,6 +594,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Lawrence Edward Watkin |
+| Literary Advisor | Nancy Bosco |
+| Writer | Paul Osborn |
 | playwright | Paul Osborn |
 
 ## Box Office
@@ -499,13 +644,9 @@ The closing text reads: "And so they lived happily for all eternity—which, as 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

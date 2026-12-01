@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-03-21"
   opening: "1962-03-22"
   closing: "1962-12-08"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1962-03-22"
       end: "1962-12-08"
@@ -233,7 +233,77 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mrs. Bogen"
+      performer: "Lillian Roth"
+      person_id: "67525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Martin Wolfson"
+      person_id: "75392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mitzi"
+      performer: "Barbara Monte Britton"
+      person_id: "8330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Eddie Verso"
+      person_id: "26827"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Bogen"
+      performer: "Phoebe Brand"
+      person_id: "89957"
+      covers: null
+      start: null
+      end: null
+    - character: "Ruthie Rivkin"
+      performer: "Francine Bond"
+      person_id: "34941"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Bogen"
+      performer: "Kelly Brown"
+      person_id: "63074"
+      covers: null
+      start: null
+      end: null
+    - character: "Tootsie Maltz"
+      performer: "Ed Collins"
+      person_id: "26544"
+      covers: null
+      start: null
+      end: null
+    - character: "Blanche Bushkin; Martha Mills"
+      performer: "Wilma Curley"
+      person_id: "111842"
+      covers: null
+      start: null
+      end: null
+    - character: "Teddy Asch"
+      performer: "William Reilly"
+      person_id: "111376"
+      covers: null
+      start: null
+      end: null
+    - character: "Maurice Pulvermacher; Meyer Bushkin"
+      performer: "Stanley Simmonds"
+      person_id: "100955"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -249,6 +319,22 @@ people:
       role: "orchestrator"
       name: "Sid Ramin"
       person_id: "100038"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Dance and Incidental Music Arrangements"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -265,6 +351,18 @@ people:
       role: "assistant to the choreographer"
       name: "Nora Kaye"
       person_id: "85195"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Herbert Ross"
+      person_id: "46704"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Nora Kaye"
+      person_id: "85195"
     - department: "design"
       role: "hair designer"
       name: "Nino Raffaello"
@@ -277,8 +375,27 @@ people:
       role: "lighting designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Hair Design"
+      name: "Nino Raffaello"
+      person_id: "85010"
   producers:
     - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
       name: "David Merrick"
       person_id: "22057"
   crew:
@@ -291,8 +408,49 @@ people:
     - role: "assistant stage manager"
       name: "Robert Schear"
       person_id: "94783"
+    - role: "Production Stage Manager"
+      name: "Richard Blofson"
+      person_id: "92533"
+    - role: "Stage Manager"
+      name: "May Muth"
+      person_id: "77741"
+    - role: "Assistant Stage Manager"
+      name: "Robert Schear"
+      person_id: "94783"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Eliot Feld"
+      person_id: "29374"
+      character: "Eddie; Sheldon Bushkin"
+    - role: "Replacement Performer"
+      name: "Larry Gradus"
+      person_id: "pbp-larrygradus"
+      character: "Eddie; Sheldon Bushkin"
+    - role: "Replacement Performer"
+      name: "Marion Fels"
+      person_id: "74046"
+      character: "Edith"
+    - role: "Replacement Performer"
+      name: "Diane Ball"
+      person_id: "23339"
+      character: "Manette"
+    - role: "Replacement Performer"
+      name: "Ben Gillespie"
+      person_id: "9190"
+      character: "Noodle"
+    - role: "Replacement Performer"
+      name: "Elly Stone"
+      person_id: "30125"
+      character: "Rosaline; Miss Marmelstein"
+    - role: "Replacement Performer"
+      name: "Louise Lasser"
+      person_id: "69517"
+      character: "Rosaline; Miss Marmelstein"
+    - role: "Replacement Performer"
+      name: "Jack Fletcher"
+      person_id: "50243"
+      character: "Sam"
 box_office:
   source: null
   first_week: null
@@ -337,11 +495,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -366,7 +522,7 @@ sources:
 
 # I Can Get It for You Wholesale
 
-*Original musical · opened 22 March 1962 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 22 March 1962 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -377,12 +533,13 @@ I Can Get It for You Wholesale is a musical originally produced by David Merrick
 | Field | Value |
 | --- | --- |
 | Opened | 1962-03-22 |
-| Previewed from | — |
+| Previewed from | 1962-03-21 |
+| Previews | unknown |
 | Closed | 1962-12-08 |
 | Performances | 300 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -395,6 +552,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Blanche Bushkin | Bambi Linn |
 | Buggo | Kelly Brown |
+| Eddie | Eddie Verso |
 | Eddie | Edward Verso |
 | Edith | Margaret Gathright |
 | Edith | Martha Gathright |
@@ -410,7 +568,9 @@ No pre-Broadway engagement recorded.
 | Miss Marmelstein | Barbra Streisand |
 | Miss Springer | Pat Turner |
 | Mitzi | Barbara Monte |
+| Mitzi | Barbara Monte Britton |
 | Moxie | Ed Collins |
+| Mrs. Bogen | Lillian Roth |
 | Mrs. Bogen | Phoebe Brand |
 | Mrs. Bogeo | Lillian Roth |
 | Noodle | Jack Murray |
@@ -421,18 +581,44 @@ No pre-Broadway engagement recorded.
 | Sheldon Bushkin | Steve Curry |
 | Teddy Asch | Harold Lang |
 | Tootsie Maltz | James Hickman |
+| Unnamed role | Martin Wolfson |
 | Velma | Francine Bond |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Blanche Bushkin; Martha Mills | Wilma Curley | Understudy/Swing |
+| Harry Bogen | Kelly Brown | Understudy/Swing |
+| Maurice Pulvermacher; Meyer Bushkin | Stanley Simmonds | Understudy/Swing |
+| Mrs. Bogen | Phoebe Brand | Understudy/Swing |
+| Ruthie Rivkin | Francine Bond | Understudy/Swing |
+| Teddy Asch | William Reilly | Understudy/Swing |
+| Tootsie Maltz | Ed Collins | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Eddie; Sheldon Bushkin | Eliot Feld | Replacement Performer |
+| Eddie; Sheldon Bushkin | Larry Gradus | Replacement Performer |
+| Edith | Marion Fels | Replacement Performer |
+| Manette | Diane Ball | Replacement Performer |
+| Noodle | Ben Gillespie | Replacement Performer |
+| Rosaline; Miss Marmelstein | Elly Stone | Replacement Performer |
+| Rosaline; Miss Marmelstein | Louise Lasser | Replacement Performer |
+| Sam | Jack Fletcher | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Dance and Incidental Music Arrangements | Peter Howard |
+| Music Orchestrations | Sid Ramin |
+| Musical Director | Lehman Engel |
+| Vocal Arrangements | Lehman Engel |
 | composer/lyricist | Harold Rome |
 | musical director | Lehman Engel |
 | orchestrator | Sid Ramin |
@@ -441,6 +627,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Choreographer | Nora Kaye |
+| Director | Arthur Laurents |
+| Musical Staging | Herbert Ross |
 | assistant to the choreographer | Nora Kaye |
 | choreographer | "ii" Herbert Ross |
 | choreographer (musical staging) | Herbert Ross |
@@ -450,6 +639,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Nino Raffaello |
+| Lighting Design | Will Steven Armstrong |
+| Scenic Design | Will Steven Armstrong |
 | costume designer | Theoni V Aldredge |
 | hair designer | Nino Raffaello |
 | lighting designer | Will Steven Armstrong |
@@ -458,6 +651,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Casting | Alan Shayne |
+| Company Manager | Gino Giglio, Vince McKnight |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Plays and Casting for David Merrick | Michael Shurtleff |
+| Press Representative | David Powers |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | casting | Alan Shayne |
 | company manager | Vince McKnight |
@@ -470,6 +671,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert Schear |
+| Production Stage Manager | Richard Blofson |
+| Stage Manager | May Muth |
 | assistant stage manager | Robert Schear |
 | production stage manager | Richard Blofson |
 | stage manager | May Muth |
@@ -482,6 +686,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Jerome Weidman |
+| Book | Jerome Weidman |
+| Dance Captain | Kelly Brown |
+| Lyrics | Harold J Rome |
+| Music | Harold J Rome |
+| Music Contractor | Morris Stonzek |
+| Production Supervisor | Neil C Hartley |
 | dance captain | Kelly Brown |
 | dance/incidental arrangements | Peter Howard |
 | music contractor | Morris Stonzek |
@@ -512,14 +723,13 @@ Harry Bogen is an ambitious, unscrupulous young businessman in the 1930s New Yor
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

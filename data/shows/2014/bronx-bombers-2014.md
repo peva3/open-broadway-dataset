@@ -13,13 +13,13 @@ dates:
   opening: "2014-02-06"
   closing: "2014-03-02"
 counts:
-  previews: null
-  performances: 0
+  previews: 31
+  performances: 29
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "2014-02-06"
       end: "2014-03-02"
@@ -93,7 +93,73 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Yogi Berra"
+      performer: "Peter Scolari"
+      person_id: "89426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reggie Jackson/Elston Howard"
+      performer: "Francois Battiste"
+      person_id: "35138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thurman Munson/Mickey Mantle"
+      performer: "Bill Dawes"
+      person_id: "11099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby Sturges/Derek Jeter"
+      performer: "Christopher Jackson"
+      person_id: "18098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Martin/Mark"
+      performer: "Keith Nobbs"
+      person_id: "63006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babe Ruth"
+      performer: "CJ Wilson"
+      person_id: "13922"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Joe DiMaggio; Thurman Munson/Mickey Mantle; Lou Gehrig; Billy Martin/Mark"
+      performer: "Brandon Dahlquist"
+      person_id: "pbp-brandondahlquist"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby Sturges/Derek Jeter; Reggie Jackson/Elston Howard"
+      performer: "Clark Jackson"
+      person_id: "18715"
+      covers: null
+      start: null
+      end: null
+    - character: "Carmen Berra"
+      performer: "Karyn Quackenbush"
+      person_id: "61964"
+      covers: null
+      start: null
+      end: null
+    - character: "Yogi Berra; Billy Martin/Mark; Babe Ruth"
+      performer: "Jeff Still"
+      person_id: "54229"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -105,6 +171,22 @@ people:
       role: "director"
       name: "Eric Simonson"
       person_id: "31253"
+    - department: "direction"
+      role: "Director"
+      name: "Eric Simonson"
+      person_id: "31253"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Logan Reed"
+      person_id: "pbp-loganreed"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Joseph Travers"
+      person_id: "pbp-josephtravers"
+    - department: "direction"
+      role: "(1924-2012) Artistic Director, Circle in the Square Theatre and Theatre School"
+      name: "Theodore Mann"
+      person_id: "104166"
     - department: "design"
       role: "scenic designer"
       name: "Beowulf Boritt"
@@ -117,6 +199,50 @@ people:
       role: "lighting designer"
       name: "Jason Lyons"
       person_id: "53155"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Design"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Original Music and Sound Design"
+      name: "Lindsay Jones"
+      person_id: "67855"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jason Lajka"
+      person_id: "pbp-jasonlajka"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Will Pickens"
+      person_id: "110030"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Kim Krumm Sorenson"
+      person_id: "pbp-kimkrummsorenson"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Grant Wilcoxen"
+      person_id: "pbp-grantwilcoxen"
   producers:
     - role: "producer"
       name: "Primary Stages"
@@ -124,7 +250,22 @@ people:
     - role: "producer (in association with)"
       name: "The New York Yankees"
       person_id: "103855"
-  crew: []
+    - role: "Producer"
+      name: "Fran Kirmser"
+      person_id: "34491"
+    - role: "Producer"
+      name: "Tony Ponturo"
+      person_id: "105948"
+    - role: "Producer"
+      name: "Quinvita Enterprises LLC"
+      person_id: "pbp-quinvitaenterprisesllc"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Adam John Hunter"
+      person_id: "794"
+    - role: "Stage Manager"
+      name: "Kelly Glasow"
+      person_id: "pbp-kellyglasow"
   orchestra: []
   replacements: []
 box_office:
@@ -195,12 +336,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -225,7 +363,7 @@ sources:
 
 # Bronx Bombers
 
-*Original play · opened 06 February 2014 at the Circle in the Square (Broadway), New York*
+*Original play · opened 06 February 2014 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -237,11 +375,12 @@ Bronx Bombers is a play written by Eric Simonson, and produced by Fran Kirmser a
 | --- | --- |
 | Opened | 2014-02-06 |
 | Previewed from | 2014-01-10 |
+| Previews | 31 |
 | Closed | 2014-03-02 |
-| Performances | unknown |
+| Performances | 29 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -253,20 +392,35 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Babe Ruth | C J Wilson |
+| Babe Ruth | CJ Wilson |
 | Billy Martin | Keith Nobbs |
+| Billy Martin/Mark | Keith Nobbs |
+| Bobby Sturges/Derek Jeter | Christopher Jackson |
 | Carmen Berra | Tracy Shayne |
 | Derek Jeter | Christopher Jackson |
 | Jackson | Francois Battiste |
 | Joe DiMaggio | Chris Henry Coffey |
 | Lou Gehrig | John Wernke |
 | Mickey Mantle | Bill Dawes |
+| Reggie Jackson/Elston Howard | Francois Battiste |
+| Thurman Munson/Mickey Mantle | Bill Dawes |
 | Yogi | Peter Scolari |
+| Yogi Berra | Peter Scolari |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bobby Sturges/Derek Jeter; Reggie Jackson/Elston Howard | Clark Jackson | Understudy/Swing |
+| Carmen Berra | Karyn Quackenbush | Understudy/Swing |
+| Joe DiMaggio; Thurman Munson/Mickey Mantle; Lou Gehrig; Billy Martin/Mark | Brandon Dahlquist | Understudy/Swing |
+| Yogi Berra; Billy Martin/Mark; Babe Ruth | Jeff Still | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -278,12 +432,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| (1924-2012) Artistic Director, Circle in the Square Theatre and Theatre School | Theodore Mann |
+| Assistant Director | Logan Reed |
+| Director | Eric Simonson |
+| Fight Director | Joseph Travers |
 | director | Eric Simonson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Kim Krumm Sorenson |
+| Assistant Lighting Designer | Grant Wilcoxen, Ryan O'Gara |
+| Assistant Scenic Designer | Alexis Distler |
+| Associate Scenic Designer | Jason Lajka |
+| Associate Sound Designer | Will Pickens |
+| Costume Design | David C Woolard |
+| Lighting Design | Jason Lyons |
+| Original Music and Sound Design | Lindsay Jones |
+| Scenic Design | Beowulf Boritt |
+| Wig and Hair Design | Paul Huntley |
 | costume designer | David C Woolard |
 | lighting designer | Jason Lyons |
 | scenic designer | Beowulf Boritt |
@@ -292,6 +460,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Casting | Stephanie Klapper |
+| Company Manager | James Viggiano |
+| General Manager, Circle in the Square | Susan Frankel |
+| General Press Representative | Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Marketing Coordinator | Marissa Stoll |
+| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann |
+| Producer | Fran Kirmser, Quinvita Enterprises LLC, Tony Ponturo |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
 | producer | Primary Stages |
@@ -299,7 +476,10 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Adam John Hunter |
+| Stage Manager | Kelly Glasow |
 
 ## Orchestra
 
@@ -309,6 +489,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conceived by | Fran Kirmser |
+| Fight Captain | John Wernke |
+| General Management | RichardsCliman Inc |
+| Original Production | Primary Stages |
+| Playwright | Eric Simonson |
+| President of Circle in the Square Theatre and Theatre School | Paul Libin |
+| Produced in Association with | Major League Baseball, New York Yankees |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Production Staff | Circle in the Square Theatre School |
+| Sports Outreach | Joseph Favorito |
 | conceiver | Fran Kirmser |
 | playwright | Eric Simonson |
 
@@ -343,15 +534,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

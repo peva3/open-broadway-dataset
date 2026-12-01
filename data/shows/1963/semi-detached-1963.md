@@ -101,12 +101,28 @@ people:
       role: "director"
       name: "Anthony Richardson"
       person_id: "6252"
+    - department: "direction"
+      role: "Director"
+      name: "Anthony Richardson"
+      person_id: "6252"
     - department: "design"
       role: "costume designer"
       name: "Kenneth Bridgeman"
       person_id: "63295"
     - department: "design"
       role: "lighting designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kenneth Bridgeman"
+      person_id: "63295"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kenneth Bridgeman"
+      person_id: "63295"
+    - department: "design"
+      role: "Lighting Design"
       name: "Will Steven Armstrong"
       person_id: "110050"
   producers:
@@ -119,6 +135,12 @@ people:
     - role: "producer (by arrangement with)"
       name: "Ltd. Oscar Lewenstein"
       person_id: "86242"
+    - role: "Producer"
+      name: "David Black"
+      person_id: "21551"
+    - role: "Producer"
+      name: "Nicholas A Strater"
+      person_id: "84529"
   crew:
     - role: "stage manager"
       name: "Doreen Richards"
@@ -126,6 +148,12 @@ people:
     - role: "production stage manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "Production Stage Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Stage Manager"
+      name: "Doreen Richards"
+      person_id: "24585"
   orchestra: []
   replacements: []
 box_office:
@@ -197,6 +225,7 @@ The Belgrade Theatre  production transferred to London, still directed by Richar
 | --- | --- |
 | Opened | 1963-10-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-10-19 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -228,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -236,12 +269,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Anthony Richardson |
 | director | Anthony Richardson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kenneth Bridgeman |
+| Lighting Design | Will Steven Armstrong |
+| Scenic Design | Kenneth Bridgeman |
 | costume designer | Kenneth Bridgeman |
 | lighting designer | Will Steven Armstrong |
 
@@ -249,6 +286,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Merle Debuskey, Seymour Krawitz |
+| Producer | David Black, Nicholas A Strater |
 | press representative | Seymour Krawitz |
 | producer | Nicholas A Strater |
 | producer (by arrangement with) | Ltd. Oscar Lewenstein |
@@ -258,6 +297,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jose Véga |
+| Stage Manager | Doreen Richards |
 | production stage manager | Jose Véga |
 | stage manager | Doreen Richards |
 
@@ -269,6 +310,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Design Supervision | Will Steven Armstrong |
+| Produced by Arrangement with | Donald Albery, Oscar Lewenstein |
+| Produced in Association with | Jerome E Rosenfeld |
+| Writer | David Turner |
 | playwright | "iii" David Turner |
 
 ## Box Office

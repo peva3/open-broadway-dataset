@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Playhouse"
       city: "New York"
       start: "1951-05-13"
       end: "1951-05-20"
@@ -135,6 +135,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "The General (Boxer)"
+      performer: "Dennis Hoey"
+      person_id: "23039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfred Bridgenorth (Bishop of Chelsea)"
+      performer: "Guy Spaull"
+      person_id: "42378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oliver Cromwell Soames (Anthony)"
+      performer: "Frederic Warriner"
+      person_id: "36842"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,8 +164,20 @@ people:
       role: "director"
       name: "Peter Fry"
       person_id: "89161"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Frye"
+      person_id: "pbp-peterfrye"
     - department: "design"
       role: "costume designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
       name: "Paul Morrison"
       person_id: "87854"
   producers:
@@ -154,8 +187,17 @@ people:
     - role: "producer"
       name: "Sherman Ewing"
       person_id: "99787"
+    - role: "Producer"
+      name: "Marjorie Ewing"
+      person_id: "74375"
+    - role: "Producer"
+      name: "Sherman Ewing"
+      person_id: "99787"
   crew:
     - role: "production stage manager"
+      name: "David M Pardoll"
+      person_id: "22017"
+    - role: "Production Stage Manager"
       name: "David M Pardoll"
       person_id: "22017"
   orchestra: []
@@ -216,7 +258,7 @@ sources:
 
 # Getting Married
 
-*Revival play · opened 13 May 1951 at the ANTA Washington Square Theatre, New York*
+*Revival play · opened 13 May 1951 at the ANTA Playhouse, New York*
 
 ## Summary
 
@@ -228,11 +270,12 @@ Getting Married is a play by George Bernard Shaw. First performed in 1908, it fe
 | --- | --- |
 | Opened | 1951-05-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-05-20 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Playhouse, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -244,6 +287,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alfred Bridgenorth | Guy Spaull |
+| Alfred Bridgenorth (Bishop of Chelsea) | Guy Spaull |
 | Cecil Sykes | John Merivale |
 | Edith Bridgenorth | Dora Sayers |
 | Leo | Barbara Britton |
@@ -253,10 +297,12 @@ No pre-Broadway engagement recorded.
 | Mrs. Bridgenorth | Margaret Bannerman |
 | Mrs. George Collins | Peggy Wood |
 | Oliver Cromwell Soames | Frederic Warriner |
+| Oliver Cromwell Soames (Anthony) | Frederic Warriner |
 | Reginald Bridgenorth | Arthur Treacher |
 | St. John Hotchkiss | John Buckmaster |
 | The Beadle | Ronald Telfer |
 | The General | Dennis Hoey |
+| The General (Boxer) | Dennis Hoey |
 | William Collins | Bramwell Fletcher |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -264,6 +310,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -273,18 +323,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Frye |
 | director | Peter Fry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Morrison |
+| Scenic Design | Paul Morrison |
 | costume designer | Paul Morrison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Marjorie Ewing, Sherman Ewing |
 | producer | Sherman Ewing |
 | producer (for anta) | Marjorie Ewing |
 
@@ -292,6 +346,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David M Pardoll |
 | production stage manager | David M Pardoll |
 
 ## Orchestra
@@ -302,6 +357,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 
 ## Box Office

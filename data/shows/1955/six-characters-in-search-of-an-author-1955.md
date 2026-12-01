@@ -184,6 +184,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Second Woman"
+      performer: "Grayson Hall"
+      person_id: "41856"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,6 +199,14 @@ people:
       role: "director (staging)"
       name: "Tyrone Guthrie"
       person_id: "106367"
+    - department: "direction"
+      role: "Staging"
+      name: "Tyrone Guthrie"
+      person_id: "106367"
+    - department: "direction"
+      role: "Assistant Staging"
+      name: "Robert Wunsch"
+      person_id: "pbp-robertwunsch"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -204,6 +219,18 @@ people:
       role: "assistant to the costume designer"
       name: "Stanley Simmons"
       person_id: "100956"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -211,11 +238,20 @@ people:
     - role: "producer (in association with)"
       name: "Clinton Wilder"
       person_id: "19179"
+    - role: "Producer"
+      name: "The Phoenix Theatre"
+      person_id: "103864"
   crew:
     - role: "production stage manager"
       name: "Robert Woods"
       person_id: "95014"
     - role: "assistant stage manager"
+      name: "Stark Hesseltine"
+      person_id: "100993"
+    - role: "Production Stage Manager"
+      name: "Robert Woods"
+      person_id: "95014"
+    - role: "Assistant Stage Manager"
       name: "Stark Hesseltine"
       person_id: "100993"
   orchestra: []
@@ -310,6 +346,7 @@ The play was given in an English translation in the West End of London in Februa
 | --- | --- |
 | Opened | 1955-12-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-02-05 |
 | Performances | 65 |
 | Intermissions | 0 |
@@ -341,6 +378,7 @@ No pre-Broadway engagement recorded.
 | The Little Girl | Karen Sue Trent |
 | The Mother | Katherine Squire |
 | The Second Man | William Cottrell |
+| The Second Woman | Grayson Hall |
 | The Second Woman | Shirley Grayson |
 | The Son | Michael Wager |
 | The Stage Manager | Frederic Warriner |
@@ -354,6 +392,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -362,12 +404,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Staging | Robert Wunsch |
+| Staging | Tyrone Guthrie |
 | director (staging) | Tyrone Guthrie |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Lighting Design | Klaus Holm |
+| Scenic Design | Klaus Holm |
 | assistant to the costume designer | Stanley Simmons |
 | costume designer | Alvin Colt |
 | scenic designer | Klaus Holm |
@@ -376,6 +423,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Nathan Parnes |
+| Press Representative | Ben Kornzweig, Robert Ganshaw |
+| Producer | The Phoenix Theatre |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Clinton Wilder |
 
@@ -383,6 +433,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Stark Hesseltine |
+| Production Stage Manager | Robert Woods |
 | assistant stage manager | Stark Hesseltine |
 | production stage manager | Robert Woods |
 
@@ -394,6 +446,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a Translation By | Frank Tauritz |
+| New Adaptation | Michael Wager, Tyrone Guthrie |
+| Produced In Association with | Clinton Wilder |
+| Writer | Luigi Pirandello |
 | playwright | Luigi Pirandello |
 
 ## Box Office

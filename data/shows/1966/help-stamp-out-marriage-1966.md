@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-09-27"
   opening: "1966-09-29"
   closing: "1966-10-15"
 counts:
-  previews: null
+  previews: 2
   performances: 20
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1966-09-29"
       end: "1966-10-15"
@@ -37,12 +37,56 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Valerie Pitman"
+      performer: "Ann Bell"
+      person_id: "pbp-annbell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah Lord"
+      performer: "Valerie French"
+      person_id: "106594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stuart Wheeler"
+      performer: "Francis Matthews"
+      person_id: "pbp-francismatthews"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Lord"
+      performer: "Roddy Maude-Roxby"
+      person_id: "pbp-roddymauderoxby"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sarah Lord; Valerie Pitman"
+      performer: "Joanna Morris"
+      person_id: "56094"
+      covers: null
+      start: null
+      end: null
+    - character: "David Lord; Stuart Wheeler"
+      performer: "Ronald Drake"
+      person_id: "95746"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Director"
       name: "George Abbott"
       person_id: "38274"
     - department: "design"
@@ -57,12 +101,32 @@ people:
       role: "lighting designer"
       name: "Lloyd Burlingame"
       person_id: "68218"
+    - department: "design"
+      role: "Costume Design"
+      name: "Julia Sze"
+      person_id: "61037"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer"
       name: "Don Herbert"
       person_id: "23989"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
+      name: "Peter Bridge"
+      person_id: "89045"
+    - role: "Producer"
+      name: "Don Herbert"
+      person_id: "23989"
   crew:
     - role: "stage manager"
+      name: "Wallace Engelhardt"
+      person_id: "108820"
+    - role: "Stage Manager"
       name: "Wallace Engelhardt"
       person_id: "108820"
   orchestra: []
@@ -96,12 +160,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -120,19 +181,20 @@ sources:
 
 # Help Stamp Out Marriage!
 
-*Original play · opened 29 September 1966 at the Booth Theatre (Broadway), New York*
+*Original play · opened 29 September 1966 at the Booth Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1966-09-29 |
-| Previewed from | — |
+| Previewed from | 1966-09-27 |
+| Previews | 2 |
 | Closed | 1966-10-15 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -143,13 +205,24 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| David Lord | Roddy Maude-Roxby |
 | Performer | Valerie French |
+| Sarah Lord | Valerie French |
+| Stuart Wheeler | Francis Matthews |
+| Valerie Pitman | Ann Bell |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| David Lord; Stuart Wheeler | Ronald Drake | Understudy/Swing |
+| Sarah Lord; Valerie Pitman | Joanna Morris | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -159,12 +232,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | director | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Julia Sze |
+| Lighting Design | Lloyd Burlingame |
 | costume designer | Julia Sze |
 | lighting designer | Lloyd Burlingame |
 | scenic designer | J Hutchinson Scott |
@@ -173,6 +249,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Joe Wolhandler, Marianne MacKay |
+| Producer | Don Herbert, Peter Bridge, The Theatre Guild |
 | press representative | Joe Wolhandler |
 | producer | Don Herbert |
 
@@ -180,6 +258,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Wallace Engelhardt |
 | stage manager | Wallace Engelhardt |
 
 ## Orchestra
@@ -190,6 +269,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Keith Waterhouse, Willis Hall |
 | playwright | Keith Waterhouse |
 
 ## Box Office
@@ -210,8 +290,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -219,7 +297,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

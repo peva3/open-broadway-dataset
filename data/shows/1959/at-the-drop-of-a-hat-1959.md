@@ -51,6 +51,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Perfomer"
+      performer: "Michael Flanders"
+      person_id: "78664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Perfomer"
+      performer: "Donald Swann"
+      person_id: "24383"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -71,10 +85,26 @@ people:
       role: "director"
       name: "Donald Swann"
       person_id: "24383"
+    - department: "direction"
+      role: "Director"
+      name: "Donald Swann"
+      person_id: "24383"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Flanders"
+      person_id: "78664"
     - department: "design"
       role: "lighting designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Hair styling for The Girl With the Hat"
+      name: "Larry Matthews"
+      person_id: "pbp-larrymatthews"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -85,6 +115,12 @@ people:
     - role: "associate producer"
       name: "Seymour Herscher"
       person_id: "99375"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Associate Producer"
+      name: "Seymour Herscher"
+      person_id: "99375"
   crew:
     - role: "assistant stage manager"
       name: "David Lindsey"
@@ -92,6 +128,12 @@ people:
     - role: "stage manager"
       name: "Irving Vincent"
       person_id: "48812"
+    - role: "Stage Manager"
+      name: "Irving Vincent"
+      person_id: "48812"
+    - role: "Assistant Stage Manager"
+      name: "David Lindsey"
+      person_id: "21995"
   orchestra: []
   replacements: []
 box_office:
@@ -163,6 +205,7 @@ At the Drop of a Hat is a musical revue by Flanders and Swann, described by them
 | --- | --- |
 | Opened | 1959-10-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-05-14 |
 | Performances | 215 |
 | Intermissions | 1 |
@@ -178,6 +221,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Perfomer | Donald Swann |
+| Perfomer | Michael Flanders |
 | Performer | Donald Swann |
 | Performer | Michael Flanders |
 | The girl with the hat | Luba Langdon |
@@ -187,6 +232,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -200,18 +249,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Donald Swann, Michael Flanders |
 | director | Donald Swann |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Hair styling for The Girl With the Hat | Larry Matthews |
+| Lighting Design | Ralph Alswang |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Seymour Herscher |
+| General Manager | Robert Alex Baron |
+| Press Representative | Martin Shwartz, Richard Maney, Tom Trenkle |
+| Producer | Alexander H Cohen |
 | associate producer | Seymour Herscher |
 | general manager | Robert Alex Baron |
 | press representative | Martin Shwartz |
@@ -222,6 +278,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Lindsey |
+| Stage Manager | Irving Vincent |
 | assistant stage manager | David Lindsey |
 | stage manager | Irving Vincent |
 
@@ -233,6 +291,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Frontcloth | Al Hirschfeld |
+| Lyrics | Michael Flanders |
+| Lyrics of "Youth of the Heart" | Sydney Carter |
+| Music | Donald Swann |
+| Produced In Association with | Joseph I Levine |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

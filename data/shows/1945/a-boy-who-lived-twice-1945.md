@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Philip Hastings"
+      performer: "John Goldsworthy"
+      person_id: "57570"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,12 +115,23 @@ people:
       role: "director (staging)"
       name: "Paul Foley"
       person_id: "87606"
+    - department: "direction"
+      role: "Staging"
+      name: "Paul Foley"
+      person_id: "87606"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
   producers:
     - role: "producer"
+      name: "Hall Shelton"
+      person_id: "42980"
+    - role: "Producer"
       name: "Hall Shelton"
       person_id: "42980"
   crew: []
@@ -181,6 +199,7 @@ sources:
 | --- | --- |
 | Opened | 1945-09-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-09-22 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -204,6 +223,7 @@ No pre-Broadway engagement recorded.
 | Jeane Hastings | Anne Sargent |
 | Martha Hastings | Claire Windsor |
 | Mother | Nellie Burt |
+| Philip Hastings | John Goldsworthy |
 | Philip Hastings | John Heath |
 | Randall Hastings | Grandon Rhodes |
 
@@ -213,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -221,18 +245,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Paul Foley |
 | director (staging) | Paul Foley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Hall Shelton |
 | producer | Hall Shelton |
 
 ## Stage Crew
@@ -247,6 +274,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Gertrude Ogden Tubby, Leslie Floyd Egbert |
 | playwright | Gertrude Ogden Tubby |
 
 ## Box Office

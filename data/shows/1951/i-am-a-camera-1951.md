@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Barbara Baxley"
+      person_id: "8128"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,8 +94,16 @@ people:
       role: "conductor"
       name: "Arthur Kleiner"
       person_id: "7115"
+    - department: "music"
+      role: "Conductor"
+      name: "Arthur Kleiner"
+      person_id: "7115"
     - department: "direction"
       role: "director"
+      name: "John Van+Druten"
+      person_id: "58724"
+    - department: "direction"
+      role: "Director"
       name: "John Van+Druten"
       person_id: "58724"
     - department: "design"
@@ -99,6 +114,18 @@ people:
       role: "costume designer"
       name: "Ellen Goldsborough"
       person_id: "29932"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ellen Goldsborough"
+      person_id: "29932"
   producers:
     - role: "producer"
       name: "Gertrude Macy"
@@ -106,6 +133,9 @@ people:
     - role: "producer (in association with)"
       name: "Walter Starcke"
       person_id: "109320"
+    - role: "Producer"
+      name: "Gertrude Macy"
+      person_id: "40294"
   crew:
     - role: "stage manager"
       name: "Jose Véga"
@@ -113,6 +143,15 @@ people:
     - role: "assistant stage manager"
       name: "Roy Monsell"
       person_id: "96588"
+    - role: "Stage Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Assistant Stage Manager"
+      name: "Roy Monsell"
+      person_id: "96588"
+    - role: "Stage Manager"
+      name: "Howard Whitfield"
+      person_id: "47567"
   orchestra: []
   replacements: []
 box_office:
@@ -218,6 +257,7 @@ The production was a critically acclaimed success for both Julie Harris as the i
 | --- | --- |
 | Opened | 1951-11-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-07-12 |
 | Performances | 214 |
 | Intermissions | 0 |
@@ -240,6 +280,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Watson-Courtneidge | Catherine Willard |
 | Natalia Landauer | Marian Winters |
 | Sally Bowles | Julie Harris |
+| Unnamed role | Barbara Baxley |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -247,22 +288,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Arthur Kleiner |
 | conductor | Arthur Kleiner |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | John Van+Druten |
 | director | John Van+Druten |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ellen Goldsborough |
+| Lighting Design | Boris Aronson |
+| Scenic Design | Boris Aronson |
 | costume designer | Ellen Goldsborough |
 | lighting designer | Boris Aronson |
 
@@ -270,6 +320,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Martin Shwartz |
+| Company Manager | Manning Gurian |
+| Press Representative | Barry Hyams |
+| Producer | Gertrude Macy |
 | assistant press representative | Martin Shwartz |
 | company manager | Manning Gurian |
 | press representative | Barry Hyams |
@@ -280,6 +334,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Roy Monsell |
+| Stage Manager | Howard Whitfield, Jose Véga |
 | assistant stage manager | Roy Monsell |
 | stage manager | Jose Véga |
 
@@ -291,6 +347,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "The Berlin Stories" | Christopher Isherwood |
+| Produced in Association with | Walter Starke |
+| Writer | John Van+Druten |
 | assistant to mr. aronson | Lisa Jalowetz |
 | playwright | John Van+Druten |
 | production assistant | Paul Bigelow |

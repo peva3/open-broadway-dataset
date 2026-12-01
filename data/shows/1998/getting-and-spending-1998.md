@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-10-06"
   opening: "1998-10-25"
   closing: "1998-11-29"
 counts:
-  previews: null
+  previews: 23
   performances: 41
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1998-10-25"
       end: "1998-11-29"
@@ -86,7 +86,20 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Brother Thaddeus; Judge Keefe"
+      performer: "MacIntyre Dixon"
+      person_id: "71171"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Brother Alfred; Brother Thaddeus; Charles Humboldt; Judge Keefe"
+      performer: "Tom Fitzsimmons"
+      person_id: "105387"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,6 +107,18 @@ people:
       role: "director"
       name: "John Tillinger"
       person_id: "58682"
+    - department: "direction"
+      role: "Director"
+      name: "John Tillinger"
+      person_id: "58682"
+    - department: "direction"
+      role: "Old Globe Theatre Artistic Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Old Globe Theatre Managing Director"
+      name: "Thomas Hall"
+      person_id: "pbp-thomashall"
     - department: "design"
       role: "scenic designer"
       name: "James Noone"
@@ -110,15 +135,68 @@ people:
       role: "costume designer"
       name: "Michael Krass"
       person_id: "78863"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jeff Ladman"
+      person_id: "54192"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "David Ledsinger"
+      person_id: "pbp-davidledsinger"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "William Moser"
+      person_id: "111210"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Kate Carroll"
+      person_id: "62006"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ted Sullivan"
+      person_id: "103288"
   producers:
     - role: "producer"
       name: "Allen M Shore"
       person_id: "3792"
+    - role: "Producer"
+      name: "Martin Markinson"
+      person_id: "pbp-martinmarkinson"
+    - role: "Producer"
+      name: "Elsa Daspin Suisman"
+      person_id: "30227"
+    - role: "Producer"
+      name: "Allen M Shore"
+      person_id: "3792"
+    - role: "Producer"
+      name: "Norma Langworthy"
+      person_id: "pbp-normalangworthy"
+    - role: "Producer"
+      name: "Sheilah Goldman"
+      person_id: "pbp-sheilahgoldman"
   crew:
     - role: "production stage manager"
       name: "Kelley Kirkpatrick"
       person_id: "63048"
     - role: "stage manager"
+      name: "Kirsten Mooney"
+      person_id: "63943"
+    - role: "Production Stage Manager"
+      name: "Kelley Kirkpatrick"
+      person_id: "63048"
+    - role: "Stage Manager"
       name: "Kirsten Mooney"
       person_id: "63943"
   orchestra: []
@@ -192,11 +270,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -217,19 +292,20 @@ sources:
 
 # Getting and Spending
 
-*Original play · opened 25 October 1998 at the Hayes Theatre, New York*
+*Original play · opened 25 October 1998 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1998-10-25 |
-| Previewed from | — |
+| Previewed from | 1998-10-06 |
+| Previews | 23 |
 | Closed | 1998-11-29 |
 | Performances | 41 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -242,6 +318,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Brother Alfred | Derek Smith |
 | Brother Thaddeus | MacIntyre Dixon |
+| Brother Thaddeus; Judge Keefe | MacIntyre Dixon |
 | Charles Humboldt | Tom Fitzsimmons |
 | Charles Humboldt | Jack Gilpin |
 | Elizabeth Panelli | Deirdre Lovejoy |
@@ -253,7 +330,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brother Alfred; Brother Thaddeus; Charles Humboldt; Judge Keefe | Tom Fitzsimmons | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -263,12 +346,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Tillinger |
+| Old Globe Theatre Artistic Director | Jack O'Brien |
+| Old Globe Theatre Managing Director | Thomas Hall |
 | director | John Tillinger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Kate Carroll |
+| Assistant Lighting Design | Ted Sullivan |
+| Assistant Scenic Design | David Ledsinger, William Moser |
+| Costume Design | Michael Krass |
+| Lighting Design | Kevin Adams |
+| Scenic Design | James Noone |
+| Sound Design | Jeff Ladman |
 | costume designer | Michael Krass |
 | lighting designer | Kevin Adams |
 | scenic designer | James Noone |
@@ -278,6 +371,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Elissa Myers, Paul Fouquet |
+| Company Manager | Chris Morey |
+| General Manager | Brent Peek Productions |
+| General Press Representative | The Pete Sanders Group |
+| Marketing | The Nancy Richards Group |
+| Press Representative | Ash Curtis, Glenna Freedman |
+| Producer | Allen M Shore, Elsa Daspin Suisman, Martin Markinson, Norma Langworthy, Sheilah Goldman |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Elissa Myers |
 | company manager | Chris Morey |
@@ -290,6 +391,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Kelley Kirkpatrick |
+| Stage Manager | Kirsten Mooney |
 | production stage manager | Kelley Kirkpatrick |
 | stage manager | Kirsten Mooney |
 
@@ -301,6 +404,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Carol Rosegg |
+| Production Supervisor | Aurora Productions |
+| World Premiere | The Old Globe Theatre |
+| Writer | Michael J Chepiga |
 | playwright | Michael J Chepiga |
 | production supervisor | Gene O'Donovan |
 | theatre owner / operator | Donald Tick |
@@ -336,15 +443,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

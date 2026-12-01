@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-12-27"
-  closing: null
+  closing: "1935-05-11"
 counts:
   previews: null
   performances: 156
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1934-12-27"
-      end: null
+      end: "1935-05-11"
       note: null
   pre_broadway:
     flagged: false
@@ -422,6 +422,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "The Demanti Troupe"
+      person_id: "pbp-thedemantitroupe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eunice Healey"
+      person_id: "32544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hal LeRoy"
+      person_id: "42910"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -450,6 +478,26 @@ people:
       role: "vocal music arranger"
       name: "Jane Pickens"
       person_id: "52719"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gene Salzer"
+      person_id: "38032"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Conrad Salinger"
+      person_id: "19510"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "David Raksin"
+      person_id: "22177"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Jane Pickens"
+      person_id: "52719"
     - department: "direction"
       role: "director"
       name: "Edward Clarke Lilley"
@@ -462,6 +510,18 @@ people:
       role: "choreographer"
       name: "Robert Alton"
       person_id: "93688"
+    - department: "direction"
+      role: "Staging"
+      name: "John Murray Anderson"
+      person_id: "58216"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Alton"
+      person_id: "93688"
     - department: "design"
       role: "costume designer"
       name: "James Reynolds"
@@ -470,7 +530,38 @@ people:
       role: "scenic designer"
       name: "Ted Weidhaas"
       person_id: "103304"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ted Weidhaas"
+      person_id: "103304"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Reynolds"
+      person_id: "52087"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Reynolds"
+      person_id: "52087"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Thomas Becher"
+      person_id: "104357"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Morcom"
+      person_id: "51935"
+  producers:
+    - role: "Producer"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
   crew: []
   orchestra: []
   replacements: []
@@ -506,7 +597,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -533,7 +623,7 @@ sources:
 
 # Thumbs Up!
 
-*Original revue · opened 27 December 1934 at the St. James Theatre (Broadway), New York*
+*Original revue · opened 27 December 1934 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -546,12 +636,13 @@ The revue opened on December 27, 1934. The production was staged by John Murray 
 | --- | --- |
 | Opened | 1934-12-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-05-11 |
 | Performances | 156 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | St. James Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -580,12 +671,14 @@ No pre-Broadway engagement recorded.
 | Performer | Eddie Garr |
 | Performer | Emerson Frone |
 | Performer | Alice Dudley |
+| Performer | Eunice Healey |
 | Performer | Eunice Healy |
 | Performer | Frances Nevins |
 | Performer | Frances Rand |
 | Performer | George Church |
 | Performer | Althea Elder |
 | Performer | Hal Le Roy |
+| Performer | Hal LeRoy |
 | Performer | Helen Bent |
 | Performer | Helen Pickens |
 | Performer | Henry Dick |
@@ -617,6 +710,8 @@ No pre-Broadway engagement recorded.
 | Performer | Ruth Nicholson |
 | Performer | Sandra Gould |
 | Performer | Sheila Barrett |
+| Performer | Eddie Dowling |
+| Performer | The Demanti Troupe |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -624,10 +719,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Conrad Salinger, David Raksin, Hans Spialek |
+| Musical Director | Gene Salzer |
+| Vocal Arrangements | Jane Pickens |
 | composer | Henry Sullivan |
 | composer (additional music) | Gerald Marks |
 | lyricist | Ballard MacDonald |
@@ -639,6 +741,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Alton |
+| Director | Edward Clarke Lilley |
+| Staging | John Murray Anderson |
 | choreographer | Robert Alton |
 | director | Edward Clarke Lilley |
 | director (staging) | John Murray Anderson |
@@ -647,12 +752,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Morcom, James Reynolds, Raoul Pène+Du+Bois, Thomas Becher |
+| Scenic Design | James Reynolds, Raoul Pène+Du+Bois, Ted Weidhaas |
 | costume designer | James Reynolds |
 | scenic designer | Ted Weidhaas |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Eddie Dowling |
 
 ## Stage Crew
 
@@ -666,6 +775,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Jean Herbert, Karl Stark |
+| Additional Music | Steve Child |
+| Additional lyrics | Ira Gershwin, Irving Caesar, James Hanley, John Murray Anderson, Vernon Duke |
+| Additional music | Gerald Marks, Vernon Duke |
+| Book | Alan Baxter, H I Phillips, Harold Atteridge |
+| Lyrics | Ballard MacDonald, Earle Crooker |
+| Music | Henry Sullivan, James Hanley |
 | bookwriter | H I Phillips |
 
 ## Box Office
@@ -686,7 +802,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

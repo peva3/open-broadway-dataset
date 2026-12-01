@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-09-22"
-  closing: null
+  closing: "1937-12-01"
 counts:
   previews: null
   performances: 86
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1937-09-22"
-      end: null
+      end: "1937-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Alice"
+      performer: "Irene Brown"
+      person_id: "48401"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,8 +101,15 @@ people:
       role: "scenic designer"
       name: "Geoffrey Nares"
       person_id: "38212"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Geoffrey Nares"
+      person_id: "38212"
   producers:
     - role: "producer"
+      name: "John C Wilson"
+      person_id: "57054"
+    - role: "Producer"
       name: "John C Wilson"
       person_id: "57054"
   crew: []
@@ -133,7 +147,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -172,12 +185,13 @@ The new monarch George VI and his wife Elizabeth attended a performance of the s
 | --- | --- |
 | Opened | 1937-09-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-12-01 |
 | Performances | 86 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -187,6 +201,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alice | Irene Brown |
 | Alice | Irene Browne |
 | Beer | Gladys Henson |
 | Claude | Richard Warner |
@@ -202,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -214,12 +233,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Geoffrey Nares |
 | scenic designer | Geoffrey Nares |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | John C Wilson |
 | producer | John C Wilson |
 
 ## Stage Crew
@@ -234,6 +255,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Gerald Savory |
 | playwright | Gerald Savory |
 
 ## Box Office
@@ -254,7 +276,6 @@ The play portrays a day in the lives of a middle-class London family and their s
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

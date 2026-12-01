@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1950-11-01"
       end: "1950-12-31"
@@ -115,12 +115,23 @@ people:
       role: "director (staging)"
       name: "Hume Cronyn"
       person_id: "47793"
+    - department: "direction"
+      role: "Staging"
+      name: "Hume Cronyn"
+      person_id: "47793"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Marjorie Winfield"
+      person_id: "74522"
     - department: "design"
       role: "production designer"
       name: "Howard Bay"
       person_id: "47356"
   producers:
     - role: "producer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - role: "Producer"
       name: "Arthur Schwartz"
       person_id: "7290"
   crew:
@@ -130,6 +141,12 @@ people:
     - role: "production stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "Assistant Stage Manager"
+      name: "Marjorie Winfield"
+      person_id: "74522"
+    - role: "Production Stage Manager"
+      name: "Paul Foley"
+      person_id: "87606"
   orchestra: []
   replacements: []
 box_office:
@@ -188,7 +205,7 @@ sources:
 
 # Hilda Crane
 
-*Original play · opened 01 November 1950 at the Walter Kerr Theatre, New York*
+*Original play · opened 01 November 1950 at the Coronet Theatre, New York*
 
 ## Summary
 
@@ -201,11 +218,12 @@ The film stars Jean Simmons, Guy Madison, and Jean-Pierre Aumont, with Evelyn Va
 | --- | --- |
 | Opened | 1950-11-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-12-31 |
 | Performances | 70 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -234,6 +252,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,6 +264,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Marjorie Winfield |
+| Staging | Hume Cronyn |
 | director (staging) | Hume Cronyn |
 
 ## Design
@@ -254,6 +278,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Press Representative | Nat N Dorfman |
+| Producer | Arthur Schwartz |
 | business manager | Victor Samrock |
 | press representative | Nat Dorfman |
 | producer | Arthur Schwartz |
@@ -262,6 +289,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Marjorie Winfield |
+| Production Stage Manager | Paul Foley |
 | assistant stage manager | Marjorie Winfield |
 | production stage manager | Paul A Foley |
 
@@ -273,6 +302,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Gowns executed by Bergdorf Goodman, supervised | Harriett Ames |
+| Production Associate | Victor Samrock |
+| Production Design | Howard Bay |
+| Writer | Samson Raphaelson |
 | playwright | Samson Raphaelson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

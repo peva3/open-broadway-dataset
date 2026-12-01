@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-01-26"
-  closing: null
+  closing: "1932-01-31"
 counts:
   previews: null
   performances: 4
@@ -22,7 +22,7 @@ venues:
     - name: "Recital Theatre"
       city: "New York"
       start: "1932-01-26"
-      end: null
+      end: "1932-01-31"
       note: null
   pre_broadway:
     flagged: false
@@ -94,8 +94,15 @@ people:
       role: "director"
       name: "Arthur William Row"
       person_id: "7394"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur William Row"
+      person_id: "7394"
   producers:
     - role: "producer"
+      name: "Afternoon Theatre"
+      person_id: "1258"
+    - role: "Producer"
       name: "Afternoon Theatre"
       person_id: "1258"
   crew: []
@@ -133,7 +140,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -172,12 +178,13 @@ The story concerns Lady Windermere, who suspects that her husband is having an a
 | --- | --- |
 | Opened | 1932-01-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-01-31 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Recital Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -202,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,6 +221,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur William Row |
 | director | Arthur William Row |
 
 ## Design
@@ -220,6 +232,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Afternoon Theatre |
 | producer | Afternoon Theatre |
 
 ## Stage Crew
@@ -234,6 +247,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Oscar Wilde |
 | playwright | Oscar Wilde |
 
 ## Box Office
@@ -267,7 +281,6 @@ Later, Lady Windermere, in spite of her earlier reluctance, decides to depart th
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

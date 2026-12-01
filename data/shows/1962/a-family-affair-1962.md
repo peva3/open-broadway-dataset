@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-01-24"
   opening: "1962-01-27"
   closing: "1962-03-24"
 counts:
@@ -303,7 +303,196 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Carol Bruce"
+      person_id: "14679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emil Lederer; Singer"
+      performer: "Ed Becker"
+      person_id: "26530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Sadie Lederer; Singer"
+      performer: "Jean Bruno"
+      person_id: "53453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brash Girl; Dancer"
+      performer: "Charlene Carter"
+      person_id: "15837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Weaver"
+      performer: "Jack DeLon"
+      person_id: "50187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helene Lederer; Singer"
+      performer: "Yettanda Enelow"
+      person_id: "112270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Sports Announcer; Wolfgang Demott"
+      performer: "Sam Greene"
+      person_id: "98093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crying Daughter; Fifi of Paris; Quiet Girl; Singer; Wilma"
+      performer: "Linda Lavin"
+      person_id: "67778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milton Lederer"
+      performer: "William Linton"
+      person_id: "111081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother; Singer; Stop and Shop Answering Service"
+      performer: "Alice Nunn"
+      person_id: "3407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irma; Singer"
+      performer: "Kelli Scott"
+      person_id: "63062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty Jane; Dancer"
+      performer: "Carolsue Shaer"
+      person_id: "14975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Sadie Lederer; Singer"
+      performer: "Maggie Task"
+      person_id: "71653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Selma Siegal; Singer"
+      performer: "Barbara Ann Walters"
+      person_id: "8114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Marie Rose"
+      performer: "Judy West"
+      person_id: "60822"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Big Sadie Lederer; Mother Lederer"
+      performer: "Jean Bruno"
+      person_id: "53453"
+      covers: null
+      start: null
+      end: null
+    - character: "Tilly Siegal"
+      performer: "Lynne Charnay"
+      person_id: "70490"
+      covers: null
+      start: null
+      end: null
+    - character: "Kenwood Sanditz"
+      performer: "Gino Conforti"
+      person_id: "40640"
+      covers: null
+      start: null
+      end: null
+    - character: "Morton Lederer; Simon Lederer"
+      performer: "Sam Greene"
+      person_id: "98093"
+      covers: null
+      start: null
+      end: null
+    - character: "Morris Siegal"
+      performer: "Ferdinand Hilt"
+      person_id: "33667"
+      covers: null
+      start: null
+      end: null
+    - character: "Christopher Sanditz"
+      performer: "Kenneth Kealey"
+      person_id: "63372"
+      covers: null
+      start: null
+      end: null
+    - character: "Babs Sanditz"
+      performer: "Linda Lavin"
+      person_id: "67778"
+      covers: null
+      start: null
+      end: null
+    - character: "Gerry Siegal; Harry Latz"
+      performer: "Gary Leatherman"
+      person_id: "37731"
+      covers: null
+      start: null
+      end: null
+    - character: "Milton Lederer; Mr. Weaver"
+      performer: "Ripple Lewis"
+      person_id: "93430"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfie Nathan"
+      performer: "William Linton"
+      person_id: "111081"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenny Stone"
+      performer: "Joan Lowe"
+      person_id: "55960"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Lumpe"
+      performer: "Alice Nunn"
+      person_id: "3407"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Nathan"
+      performer: "Kelli Scott"
+      person_id: "63062"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Forsythe"
+      performer: "Barbara Ann Walters"
+      person_id: "8114"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -323,6 +512,10 @@ people:
       role: "musical director"
       name: "Stanley Lebowsky"
       person_id: "100910"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Ginzler"
+      person_id: "94155"
     - department: "direction"
       role: "choreographer"
       name: "Bob Herget"
@@ -331,6 +524,14 @@ people:
       role: "director"
       name: "Harold Prince"
       person_id: "43400"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Choreographer"
+      name: "John Butler"
+      person_id: "57004"
     - department: "design"
       role: "lighting designer"
       name: "David Hays"
@@ -339,6 +540,22 @@ people:
       role: "costume designer"
       name: "Robert Fletcher"
       person_id: "94108"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Hair Stylist"
+      name: "Grady Bundrick"
+      person_id: "41751"
   producers:
     - role: "producer"
       name: "Andrew Siff"
@@ -346,6 +563,9 @@ people:
     - role: "assistant to the producer"
       name: "Gordon Bogdan"
       person_id: "41246"
+    - role: "Producer"
+      name: "Andrew Siff"
+      person_id: "4799"
   crew:
     - role: "assistant stage manager"
       name: "Geoffry Brown"
@@ -356,6 +576,15 @@ people:
     - role: "production stage manager"
       name: "Richard Evans"
       person_id: "92697"
+    - role: "Production Stage Manager"
+      name: "Richard Evans"
+      person_id: "92697"
+    - role: "Stage Manager"
+      name: "James Bronson"
+      person_id: "51256"
+    - role: "Assistant Stage Manager"
+      name: "Geoffry Brown"
+      person_id: "38232"
   orchestra: []
   replacements: []
 box_office:
@@ -387,11 +616,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -425,7 +652,8 @@ A Family Affair is a musical with a book by James Goldman and William Goldman, l
 | Field | Value |
 | --- | --- |
 | Opened | 1962-01-27 |
-| Previewed from | — |
+| Previewed from | 1962-01-24 |
+| Previews | unknown |
 | Closed | 1962-03-24 |
 | Performances | 65 |
 | Intermissions | 1 |
@@ -444,32 +672,45 @@ No pre-Broadway engagement recorded.
 | Alfie Nathan | Shelley Berman |
 | Babs Sanditz | Beryl Towbin |
 | Bernice Lederer | Lynne Charnay |
+| Betty Jane; Dancer | Carolsue Shaer |
 | Big Sadie Lederer | Jean Bruno |
+| Big Sadie Lederer; Singer | Jean Bruno |
 | Brash Girl | Charlene Carter |
+| Brash Girl; Dancer | Charlene Carter |
 | Christopher Sanditz | Kenneth Kealey |
 | Christopher Sanditz | Randy Garfield |
 | Cindy | Joan Lowe |
+| Crying Daughter; Fifi of Paris; Quiet Girl; Singer; Wilma | Linda Lavin |
 | Dancer | Tom Abbott |
 | Dancer | Bob LaCrosse |
 | Dancer | Carolsue Shaer |
 | Dancer | Jeremy Ives |
 | Dancer | Robert Bishop |
+| Dancer; Marie Rose | Judy West |
+| Emil Lederer; Singer | Ed Becker |
 | Gerry Siegal | Larry Kert |
 | Harry Latz | Gino Conforti |
+| Helene Lederer; Singer | Yettanda Enelow |
 | Irma | Kelli Scott |
+| Irma; Singer | Kelli Scott |
 | Jenny Stone | Cathryn Damon |
 | Kenwood Sanditz | Bill McDonald |
+| Little Sadie Lederer; Singer | Maggie Task |
 | Marie Rose | Judi West |
+| Milton Lederer | William Linton |
 | Milton Lederer | Bill Linton |
 | Miss Lumpe | Bibi Osterwald |
 | Morris Siegal | Morris Carnovsky |
 | Morton Lederer | Ferdinand Hilt |
 | Mother Lederer | Lulu Bates |
+| Mother; Singer; Stop and Shop Answering Service | Alice Nunn |
 | Mr. Weaver | Jack De Lon |
+| Mr. Weaver | Jack DeLon |
 | Mrs. Forsythe | Paula Trueman |
 | Quiet Girl | Linda Lavin |
 | Sally Nathan | Rita Gardner |
 | Selma Siegal | Barbara Ann Walters |
+| Selma Siegal; Singer | Barbara Ann Walters |
 | Simon Lederer | Don Crabtree |
 | Singer | Theodora Brandon |
 | Singer | Yettanda Enelow |
@@ -477,20 +718,42 @@ No pre-Broadway engagement recorded.
 | Singer | Gary Leatherman |
 | Singer | Maggie Task |
 | Singer | Ripple Lewis |
+| Singer; Sports Announcer; Wolfgang Demott | Sam Greene |
 | Stop & Shop Answering Service | Alice Nunn |
 | Tilly Siegal | Eileen Heckart |
+| Unnamed role | Carol Bruce |
 | Wolfgang Demott | Sam Greene |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alfie Nathan | William Linton | Understudy/Swing |
+| Babs Sanditz | Linda Lavin | Understudy/Swing |
+| Big Sadie Lederer; Mother Lederer | Jean Bruno | Understudy/Swing |
+| Christopher Sanditz | Kenneth Kealey | Understudy/Swing |
+| Gerry Siegal; Harry Latz | Gary Leatherman | Understudy/Swing |
+| Jenny Stone | Joan Lowe | Understudy/Swing |
+| Kenwood Sanditz | Gino Conforti | Understudy/Swing |
+| Milton Lederer; Mr. Weaver | Ripple Lewis | Understudy/Swing |
+| Miss Lumpe | Alice Nunn | Understudy/Swing |
+| Morris Siegal | Ferdinand Hilt | Understudy/Swing |
+| Morton Lederer; Simon Lederer | Sam Greene | Understudy/Swing |
+| Mrs. Forsythe | Barbara Ann Walters | Understudy/Swing |
+| Sally Nathan | Kelli Scott | Understudy/Swing |
+| Tilly Siegal | Lynne Charnay | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Robert Ginzler |
 | composer | John Kander |
 | dance music arranger | Gerald Alters |
 | musical director | Stanley Lebowsky |
@@ -500,6 +763,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | John Butler |
+| Director | Harold Prince |
 | choreographer | Bob Herget |
 | director | Harold Prince |
 
@@ -507,6 +772,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Fletcher |
+| Hair Stylist | Grady Bundrick |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Robert Fletcher |
 | lighting designer | David Hays |
 
@@ -514,6 +783,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Ira Bernstein |
+| General Manager | Joseph Harris |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | Lila Glaser King |
+| Producer | Andrew Siff |
 | advertising | Ingram Ash |
 | assistant to the producer | Gordon Bogdan |
 | company manager | Ira Bernstein |
@@ -526,6 +801,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Geoffry Brown |
+| Production Stage Manager | Richard Evans |
+| Stage Manager | James Bronson |
 | assistant stage manager | Geoffry Brown |
 | production stage manager | Richard Evans |
 | stage manager | James Bronson |
@@ -538,6 +816,19 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to David Hays | Peter Wexler |
+| Assistant to John Butler | Tom Abbott |
+| Assistant to Mr. Lebowsky | Arthur Wagner |
+| Assistant to Robert Fletcher | Frank Spencer, Hazel Arnett |
+| Book | James Goldman, John Kander, William Goldman |
+| Dance Arrangements | Gerald Alters |
+| Lyrics | James Goldman, John Kander, William Goldman |
+| Managerial Assistant | Arthur Rubin, Sam Pagliaro |
+| Music | James Goldman, John Kander, William Goldman |
+| Music Contractor | Emory Davis |
+| Musical Numbers Staged | Robert Herget |
+| Musical and Vocal Direction | Stanley Lebowsky |
+| Supervisor Copyist | Mathilde Pincus |
 | assistant to david hays | Peter Wexler |
 | assistant to john butler | Tom Abbott |
 | assistant to mr. lebowsky | Arthur Wagner |
@@ -566,15 +857,14 @@ The bride and groom, who have retained their sanity, realize that their families
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-03-03"
-  closing: null
+  closing: "1932-03-31"
 counts:
   previews: null
   performances: 10
@@ -22,7 +22,7 @@ venues:
     - name: "Provincetown Playhouse"
       city: "New York"
       start: "1932-03-03"
-      end: null
+      end: "1932-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Doctor; Watkins"
+      performer: "Peter Martin"
+      person_id: "89319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clancy; Jimmie Bracken"
+      performer: "George Wilheim"
+      person_id: "39611"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,8 +136,15 @@ people:
       role: "director"
       name: "Harold Southgate"
       person_id: "43437"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Southgate"
+      person_id: "43437"
   producers:
     - role: "producer"
+      name: "Deborah Beirne"
+      person_id: "22664"
+    - role: "Producer"
       name: "Deborah Beirne"
       person_id: "22664"
   crew: []
@@ -162,7 +183,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,12 +212,13 @@ sources:
 | --- | --- |
 | Opened | 1932-03-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-03-31 |
 | Performances | 10 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Provincetown Playhouse, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -211,6 +232,7 @@ No pre-Broadway engagement recorded.
 | Bill Keyes | Robert Allen |
 | Bobby Gibson | Kirk Brown Jr. |
 | Clancy | George Wilheim |
+| Clancy; Jimmie Bracken | George Wilheim |
 | Jenny Lewis | Bee Morosco |
 | Jerry Smith | Ray Rawlings |
 | Mack | Wells Richardson |
@@ -219,12 +241,17 @@ No pre-Broadway engagement recorded.
 | Perry Bradley | Gordon Nelson |
 | Peter Saulisbury | Hugh Banks |
 | The Doctor | Peter Martin |
+| The Doctor; Watkins | Peter Martin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -234,6 +261,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Southgate |
 | director | Harold Southgate |
 
 ## Design
@@ -244,6 +272,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Deborah Beirne |
 | producer | Deborah Beirne |
 
 ## Stage Crew
@@ -258,6 +287,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Deborah Beirne |
 | playwright | Deborah Beirne |
 
 ## Box Office
@@ -278,7 +308,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -275,6 +275,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Muley"
+      performer: "Alan Cahn"
+      person_id: "1778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hassan; Third Brassbound man"
+      performer: "Walt Witcover"
+      person_id: "108900"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -283,8 +297,16 @@ people:
       role: "director (staging)"
       name: "Morton DaCosta"
       person_id: "81930"
+    - department: "direction"
+      role: "Staging"
+      name: "Morton DaCosta"
+      person_id: "81930"
     - department: "design"
       role: "scenic designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Scenic Design"
       name: "Ben Edwards"
       person_id: "9169"
   producers:
@@ -294,8 +316,17 @@ people:
     - role: "executive producer"
       name: "George Schaefer"
       person_id: "39374"
+    - role: "Executive Producer"
+      name: "George Schaefer"
+      person_id: "39374"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew:
     - role: "stage manager"
+      name: "Thelma Chandler"
+      person_id: "104016"
+    - role: "Stage Manager"
       name: "Thelma Chandler"
       person_id: "104016"
   orchestra: []
@@ -368,6 +399,7 @@ Captain Brassbound's Conversion (1900) is a play by G. Bernard Shaw. It was publ
 | --- | --- |
 | Opened | 1950-12-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-01-07 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -403,9 +435,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Richard Woods |
 | Ensemble | Robert Burns |
 | Ensemble | Robert O'Flaherty |
+| Ensemble; Muley | Alan Cahn |
 | First Brassbound man | Robert Van Hooton |
 | First Krooboy | Alfred Ruscio |
 | Hassan | Walt Witcover |
+| Hassan; Third Brassbound man | Walt Witcover |
 | Johnson | Chris Gampel |
 | Lady Cicely Waynflete | Edna Best |
 | Marzo | Robert Carricart |
@@ -425,6 +459,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -433,18 +471,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Morton DaCosta |
 | director (staging) | Morton DaCosta |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Ben Edwards |
 | scenic designer | Ben Edwards |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Executive Producer | George Schaefer |
+| Producer | New York City Theatre Company |
 | executive producer | George Schaefer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -452,6 +494,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Thelma Chandler |
 | stage manager | Thelma Chandler |
 
 ## Orchestra
@@ -462,6 +505,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 
 ## Box Office

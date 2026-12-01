@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-01-18"
-  closing: null
+  closing: "1932-02-27"
 counts:
   previews: null
   performances: 48
@@ -22,7 +22,7 @@ venues:
     - name: "44th Street Theatre"
       city: "New York"
       start: "1932-01-18"
-      end: null
+      end: "1932-02-27"
       note: null
   pre_broadway:
     flagged: false
@@ -345,6 +345,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Frank Leave; Gentleman"
+      performer: "George Marshall"
+      person_id: "39094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Knoblock; Gentleman"
+      performer: "John Perkins"
+      person_id: "58328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yo Hay Tong"
+      performer: "Yo-Hay-Tong"
+      person_id: "pbp-yohaytong"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Head Waiter; Gentleman"
+      performer: "George Del Drigo"
+      person_id: "38591"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -365,6 +393,10 @@ people:
       role: "musical director"
       name: "Maury Rubens"
       person_id: "77275"
+    - department: "music"
+      role: "Musical Director"
+      name: "Maurice Rubens"
+      person_id: "77218"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -373,6 +405,18 @@ people:
       role: "director"
       name: "William Caryl"
       person_id: "110370"
+    - department: "direction"
+      role: "Director"
+      name: "William Caryl"
+      person_id: "110370"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jack Donohue"
+      person_id: "50203"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -381,10 +425,28 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alison McLellan Hunter"
+      person_id: "pbp-alisonmclellanhunter"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -421,7 +483,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -451,12 +512,13 @@ sources:
 | --- | --- |
 | Opened | 1932-01-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-02-27 |
 | Performances | 48 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | 44th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -484,6 +546,7 @@ No pre-Broadway engagement recorded.
 | Ethel Pierson | Grace Hayes |
 | Flossie | Kay Simmons |
 | Frank Leave | George Marshall |
+| Frank Leave; Gentleman | George Marshall |
 | Gentleman | Stanley Ledman |
 | Gentleman | Steve Mikol |
 | Gentleman | Al Berl |
@@ -494,10 +557,12 @@ No pre-Broadway engagement recorded.
 | Gentleman | Ned Lynn |
 | Grayson | Walter Johnson |
 | Head Waiter | George Del Rigo |
+| Head Waiter; Gentleman | George Del Drigo |
 | Henry | Hamtree Harrington |
 | Jay Slump | William Kent |
 | May | Evelyn Reide |
 | Mr. Knoblock | John Perkins |
+| Mr. Knoblock; Gentleman | John Perkins |
 | Mrs. Amanda Snook | Lorraine Weimar |
 | Show Girl | Bobby Hamilton |
 | Show Girl | Agatha Phillips |
@@ -511,6 +576,7 @@ No pre-Broadway engagement recorded.
 | Specialty Dancer | Betty Wonder |
 | The Ghost Priest | Khalil Oglou Mazini |
 | Yo Hay Tong | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Yo Hay Tong | Yo-Hay-Tong |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -518,10 +584,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Maurice Rubens |
 | composer | Haskell Brown |
 | composer (additional music) | Dmitri Tiomkin |
 | lyricist | Edward Eliscu |
@@ -531,6 +602,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Albertina Rasch, Jack Donohue |
+| Director | William Caryl |
 | choreographer | Albertina Rasch |
 | director | William Caryl |
 
@@ -538,6 +611,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alison McLellan Hunter, Ernest Schrapps |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -545,6 +620,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -559,6 +635,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Music | Dimitri Tiomkin |
+| Book | Harry Clarke |
+| Featured Songs | Berenece Kazounoff, Lee Wainer |
+| Lyrics | Earle Crooker, Edward Eliscu, Lupin Fein, Moe Jaffe |
+| Music | Haskell Brown |
+| Source Material (from the German) | F. Kalbfuss, R. Wilde |
 | bookwriter | "i" Harry Clarke |
 
 ## Box Office
@@ -579,7 +661,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

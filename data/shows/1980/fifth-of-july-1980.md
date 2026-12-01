@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-10-28"
   opening: "1980-11-05"
   closing: "1982-01-24"
 counts:
-  previews: null
+  previews: 9
   performances: 511
   intermissions: 0
 runtime_minutes: null
@@ -121,12 +121,82 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Lindsey Ginter"
+      person_id: "67870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joseph Bottoms"
+      person_id: "pbp-josephbottoms"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Thomas"
+      person_id: "93194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Phillip Clark"
+      person_id: "89904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Timothy Bottoms"
+      person_id: "pbp-timothybottoms"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael O'Keefe"
+      person_id: "79024"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gwen Landis; June Talley"
+      performer: "Tanya Berezin"
+      person_id: "103056"
+      covers: null
+      start: null
+      end: null
+    - character: "Shirley Talley"
+      performer: "Jane Fleiss"
+      person_id: "52569"
+      covers: null
+      start: null
+      end: null
+    - character: "John Landis; Weston Hurley"
+      performer: "Lindsey Ginter"
+      person_id: "67870"
+      covers: null
+      start: null
+      end: null
+    - character: "Jed Jenkins; Kenneth Talley, Jr."
+      performer: "Timothy Shelton"
+      person_id: "105102"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Marshall W Mason"
+      person_id: "75007"
+    - department: "direction"
+      role: "Director"
       name: "Marshall W Mason"
       person_id: "75007"
     - department: "design"
@@ -145,10 +215,35 @@ people:
       role: "costume designer"
       name: "Laura Crow"
       person_id: "64883"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Laura Crow"
+      person_id: "64883"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Design"
+      name: "Chuck London"
+      person_id: "18221"
   producers:
     - role: "producer"
       name: "Robert Lussier"
       person_id: "94460"
+    - role: "Producer"
+      name: "Jerry Arrow"
+      person_id: "54882"
+    - role: "Producer"
+      name: "Robert Lussier"
+      person_id: "94460"
+    - role: "Producer"
+      name: "Warner Theatre Productions, Inc."
+      person_id: "pbp-warnertheatreproductionsinc"
   crew:
     - role: "production stage manager"
       name: "Fred Reinglas"
@@ -156,8 +251,42 @@ people:
     - role: "assistant stage manager"
       name: "Jody Boese"
       person_id: "56201"
+    - role: "Production Stage Manager"
+      name: "Fred Reinglas"
+      person_id: "36607"
+    - role: "Assistant Stage Manager"
+      name: "Jody Boese"
+      person_id: "56201"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Laraine Newman"
+      person_id: "pbp-larainenewman"
+      character: "Gwen Landis"
+    - role: "Replacement Performer"
+      name: "John Dossett"
+      person_id: "57296"
+      character: "Jed Jenkins"
+    - role: "Replacement Performer"
+      name: "Tanya Berezin"
+      person_id: "103056"
+      character: "June Talley"
+    - role: "Replacement Performer"
+      name: "Kathy Bates"
+      person_id: "62707"
+      character: "June Talley"
+    - role: "Replacement Performer"
+      name: "Edith Larkin"
+      person_id: "27117"
+      character: "Sally Friedman"
+    - role: "Replacement Performer"
+      name: "Ruby Holbrook"
+      person_id: "96734"
+      character: "Sally Friedman"
+    - role: "Replacement Performer"
+      name: "Ben Siegler"
+      person_id: "pbp-bensiegler"
+      character: "Weston Hurley"
 box_office:
   source: null
   first_week: null
@@ -262,11 +391,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -303,7 +429,8 @@ The play is part of the Talley Trilogy, a series of Wilson plays revolving aroun
 | Field | Value |
 | --- | --- |
 | Opened | 1980-11-05 |
-| Previewed from | — |
+| Previewed from | 1980-10-28 |
+| Previews | 9 |
 | Closed | 1982-01-24 |
 | Performances | 511 |
 | Intermissions | 0 |
@@ -331,13 +458,36 @@ No pre-Broadway engagement recorded.
 | Sally Friedman | Mary Carver |
 | Shirley Talley | Amy Wright |
 | Shirley Talley | Jane Fleiss |
+| Unnamed role | Lindsey Ginter |
+| Unnamed role | Michael O'Keefe |
+| Unnamed role | Phillip Clark |
+| Unnamed role | Richard Thomas |
+| Unnamed role | Joseph Bottoms |
+| Unnamed role | Timothy Bottoms |
 | Weston Hurley | Danton Stone |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gwen Landis; June Talley | Tanya Berezin | Understudy/Swing |
+| Jed Jenkins; Kenneth Talley, Jr. | Timothy Shelton | Understudy/Swing |
+| John Landis; Weston Hurley | Lindsey Ginter | Understudy/Swing |
+| Shirley Talley | Jane Fleiss | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gwen Landis | Laraine Newman | Replacement Performer |
+| Jed Jenkins | John Dossett | Replacement Performer |
+| June Talley | Tanya Berezin | Replacement Performer |
+| June Talley | Kathy Bates | Replacement Performer |
+| Sally Friedman | Edith Larkin | Replacement Performer |
+| Sally Friedman | Ruby Holbrook | Replacement Performer |
+| Weston Hurley | Ben Siegler | Replacement Performer |
 
 ## Music
 
@@ -347,12 +497,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Marshall W Mason |
 | director | Marshall W Mason |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Laura Crow |
+| Lighting Design | Dennis Parichy |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Chuck London |
 | costume designer | Laura Crow |
 | lighting designer | Dennis Parichy |
 | scenic designer | John Lee Beatty |
@@ -362,6 +517,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Great Scott Advertising |
+| Company Manager | Thomas Shovestull |
+| General Manager | Belbrook Management |
+| General Press Representative | Barbara Glenn, Max Eisen |
+| Press Associate | Lenny Traube |
+| Producer | Jerry Arrow, Robert Lussier, Warner Theatre Productions, Inc. |
 | advertising | Great Scott Advertising |
 | company manager | Thomas Shovestull |
 | general manager | Belbrook Management |
@@ -373,6 +534,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jody Boese |
+| Production Stage Manager | Fred Reinglas |
 | assistant stage manager | Jody Boese |
 | production stage manager | Fred Reinglas |
 
@@ -384,6 +547,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Originally Presented | The Circle Repertory Company |
+| Photographer | Albert N. Bray, Martha Swope |
+| Song "Your Loving Eyes" by | Jonathan Hogan |
+| Technical Consultant | Michael Sulsona |
+| Writer | Lanford Wilson |
 | assistant to mr. beatty | Ron Placzek |
 | assistant to mr. london | Rick Santiago |
 | assistant to mr. mason | Bruce McCarty |
@@ -423,14 +591,12 @@ Kenneth Talley Jr. is a gay double amputee Vietnam veteran living in his childho
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "William Lemuels"
+      person_id: "111061"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,8 +115,19 @@ people:
       role: "director (staging)"
       name: "Giuseppe Sterni"
       person_id: "40698"
+    - department: "direction"
+      role: "Staging"
+      name: "Giuseppe Sterni"
+      person_id: "40698"
+    - department: "direction"
+      role: "Staging"
+      name: "Wheeler Dryden"
+      person_id: "109782"
   producers:
     - role: "producer"
+      name: "Edward W Harris"
+      person_id: "28359"
+    - role: "Producer"
       name: "Edward W Harris"
       person_id: "28359"
   crew: []
@@ -178,6 +196,7 @@ sources:
 | --- | --- |
 | Opened | 1930-05-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -198,6 +217,7 @@ No pre-Broadway engagement recorded.
 | Isabel | Maida Reade |
 | J. F. Merrill | Frank Reyman |
 | Joe Cummins | William E Lemuels |
+| Performer | William Lemuels |
 | Prof. E. W. Clark | Walter Cartwright |
 | Prof. Robert Garati | Giuseppe Sterni |
 | Rose | Mary Kay |
@@ -210,6 +230,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +242,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Giuseppe Sterni, Wheeler Dryden |
 | director (staging) | Giuseppe Sterni |
 
 ## Design
@@ -228,6 +253,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Edward W Harris |
 | producer | Edward W Harris |
 
 ## Stage Crew
@@ -242,6 +268,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edward W Harris |
 | playwright | Edward W Harris |
 
 ## Box Office

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1937-05-19"
       end: "1938-07-16"
@@ -143,11 +143,22 @@ people:
       role: "director (staging)"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Staging"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
+  producers:
+    - role: "Producer"
+      name: "George Abbott"
+      person_id: "38274"
   crew: []
   orchestra: []
   replacements: []
@@ -208,7 +219,7 @@ sources:
 
 # Room Service
 
-*Original play · opened 19 May 1937 at the Cort Theatre (Broadway), New York*
+*Original play · opened 19 May 1937 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -220,11 +231,12 @@ Room Service is a farce written by Allen Boretz and John Murray.
 | --- | --- |
 | Opened | 1937-05-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1938-07-16 |
 | Performances | 500 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -257,6 +269,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -265,17 +281,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Abbott |
 | director (staging) | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | George Abbott |
 
 ## Stage Crew
 
@@ -289,6 +309,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Staff | Joey Faye |
+| Writer | Allen Boretz, John Murray |
 | playwright | John Murray |
 
 ## Box Office

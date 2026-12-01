@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-03-29"
-  closing: null
+  closing: "1927-04-01"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "49th Street Theatre"
       city: "New York"
       start: "1927-03-29"
-      end: null
+      end: "1927-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sam Appleby"
+      performer: "David Higgins"
+      person_id: "21845"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,10 +122,17 @@ people:
       role: "director (staging)"
       name: "E J Blunkall"
       person_id: "26124"
+    - department: "direction"
+      role: "Staging"
+      name: "E J Blunkall"
+      person_id: "26124"
   producers:
     - role: "producer"
       name: "Inc. Cast Productions"
       person_id: "15286"
+    - role: "Producer"
+      name: "Cast Productions, Inc."
+      person_id: "pbp-castproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -155,7 +169,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -185,12 +198,13 @@ sources:
 | --- | --- |
 | Opened | 1927-03-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-04-01 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 49th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -210,6 +224,7 @@ No pre-Broadway engagement recorded.
 | Malvinia | Daphne Kendall |
 | Myra Appleby | Isabel Dawn |
 | Sam Abbleby | David Higgins |
+| Sam Appleby | David Higgins |
 | Tom Rinnell | Edwin Redding |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -217,6 +232,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -226,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | E J Blunkall |
 | director (staging) | E J Blunkall |
 
 ## Design
@@ -236,6 +256,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Cast Productions, Inc. |
 | producer | Inc. Cast Productions |
 
 ## Stage Crew
@@ -250,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bennett Musson, David Higgins |
 | playwright | Bennett Musson |
 
 ## Box Office
@@ -270,7 +292,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

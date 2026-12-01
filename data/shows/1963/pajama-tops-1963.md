@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-05-27"
   opening: "1963-05-31"
   closing: "1963-07-06"
 counts:
-  previews: null
+  previews: 4
   performances: 52
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1963-05-31"
       end: "1963-07-06"
@@ -65,12 +65,65 @@ people:
       start: null
       end: null
       note: null
+    - character: "Claudine"
+      performer: "Frances Fong"
+      person_id: "34627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonard Jolijoli"
+      performer: "Cliff Halle"
+      person_id: "19037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector Legrand"
+      performer: "Don McArt"
+      person_id: "24036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yvonne Chauvinet"
+      performer: "Leslie Vallen"
+      person_id: "pbp-leslievallen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georges Chauvinet"
+      performer: "Richard Vath"
+      person_id: "93217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babette Latouche"
+      performer: "June Wilkinson"
+      person_id: "61524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacques"
+      performer: "James Winslow"
+      person_id: "pbp-jameswinslow"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Richard Vath"
+      person_id: "93217"
+    - department: "direction"
+      role: "Director"
       name: "Richard Vath"
       person_id: "93217"
     - department: "design"
@@ -81,11 +134,32 @@ people:
       role: "costume designer"
       name: "Vilma Auld"
       person_id: "107363"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leo B Meyer"
+      person_id: "66033"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leo B Meyer"
+      person_id: "66033"
+    - department: "design"
+      role: "Costume Design"
+      name: "Vilma Auld"
+      person_id: "107363"
   producers:
     - role: "producer"
       name: "Stan Seiden"
       person_id: "100808"
-  crew: []
+    - role: "Producer"
+      name: "Stan Seiden"
+      person_id: "100808"
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
+  crew:
+    - role: "Stage Manager"
+      name: "Don Whitney"
+      person_id: "pbp-donwhitney"
   orchestra: []
   replacements: []
 box_office:
@@ -121,10 +195,8 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -142,19 +214,20 @@ sources:
 
 # Pajama Tops
 
-*Revival play · opened 31 May 1963 at the Winter Garden Theatre (Broadway), New York*
+*Revival play · opened 31 May 1963 at the Winter Garden Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1963-05-31 |
-| Previewed from | — |
+| Previewed from | 1963-05-27 |
+| Previews | 4 |
 | Closed | 1963-07-06 |
 | Performances | 52 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -165,17 +238,28 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Babette Latouche | June Wilkinson |
+| Claudine | Frances Fong |
+| Georges Chauvinet | Richard Vath |
+| Inspector Legrand | Don McArt |
+| Jacques | James Winslow |
+| Leonard Jolijoli | Cliff Halle |
 | Performer | Cliff Halle |
 | Performer | Don McArt |
 | Performer | Frances Fong |
 | Performer | June Wilkinson |
 | Performer | Richard Vath |
+| Yvonne Chauvinet | Leslie Vallen |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -185,12 +269,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Vath |
 | director | Richard Vath |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Vilma Auld |
+| Lighting Design | Leo B Meyer |
+| Scenic Design | Leo B Meyer |
 | costume designer | Vilma Auld |
 | scenic designer | Leo B Meyer |
 
@@ -198,11 +286,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lee Hewitt |
+| General Press Representative | Maxine Keith, Samuel J Friedman |
+| Producer | Stan Seiden, Zev Buffman |
 | producer | Stan Seiden |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Don Whitney |
 
 ## Orchestra
 
@@ -212,6 +305,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the French farce "Moumou" | Jean De Le Traz |
+| Production Coordinator | Kip Cohen, Michael Keith |
+| Writer | Edward Allen Feilbert, Eric Mawby Green |
 | playwright | Edward Allen Feilbert |
 
 ## Box Office
@@ -232,10 +328,8 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

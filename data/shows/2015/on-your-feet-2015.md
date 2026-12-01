@@ -14,7 +14,7 @@ dates:
   closing: "2017-08-20"
 counts:
   previews: null
-  performances: 0
+  performances: 746
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -240,7 +240,233 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Gloria"
+      performer: "Ana Villafane"
+      person_id: "4470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emilio"
+      performer: "Josh Segarra"
+      person_id: "60327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ektor Rivera"
+      person_id: "pbp-ektorrivera"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mauricio Martínez"
+      person_id: "pbp-mauriciomartinez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Doreen Montalvo"
+      person_id: "24584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amaris Sanchez"
+      person_id: "pbp-amarissanchez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Madison Elizabeth Lagares"
+      person_id: "pbp-madisonelizabethlagares"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nayib; Jeremy; Young Emilio"
+      performer: "Eduardo Hernandez"
+      person_id: "27623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Paquito; Latin DJ; Antonio; Ensemble"
+      performer: "David Baida"
+      person_id: "21515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marquito; Guitarrista; Marcello; Ensemble"
+      performer: "Henry Gainza"
+      person_id: "46137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel; Ensemble"
+      performer: "Linedy Genao"
+      person_id: "67873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kiki; Ensemble"
+      performer: "Carlos E Gonzalez"
+      person_id: "14504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robin; Ensemble"
+      performer: "Nina Lafarga"
+      person_id: "84945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American DJ; Warren; Ensemble"
+      performer: "Omar Lopez Cepero"
+      person_id: "86064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nena; Lucia; Ensemble"
+      performer: "Doreen Montalvo"
+      person_id: "24584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rebecca; Ensemble"
+      performer: "Genny Lis Padilla"
+      person_id: "38158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "José Fajardo; Guitarrista; Ensemble"
+      performer: "Eliseo Roman"
+      person_id: "29450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kenny; Ensemble"
+      performer: "Luis Salgado"
+      person_id: "70143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amelia; Ensemble"
+      performer: "Jennifer Sanchez"
+      person_id: "54600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guitarrista; Chris; Dr. Neuwirth; Ensemble"
+      performer: "Eric Ulloa"
+      person_id: "31275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tanairi Sade Vazquez"
+      person_id: "103031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phil; Ensemble"
+      performer: "Lee Zarrett"
+      person_id: "65775"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Nayib; Young Emilio"
+      performer: "Kevin Tellez"
+      person_id: "pbp-kevintellez"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Gloria"
+      performer: "Fabi Aguirre"
+      person_id: "pbp-fabiaguirre"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Consuelo"
+      performer: "Karmine Alers"
+      person_id: "61948"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Natalie Caruncho"
+      person_id: "83792"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Héctor Juan Maisonet"
+      person_id: "pbp-hectorjuanmaisonet"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Martín Solá"
+      person_id: "75439"
+      covers: null
+      start: null
+      end: null
+    - character: "Gloria"
+      performer: "Linedy Genao"
+      person_id: "67873"
+      covers: null
+      start: null
+      end: null
+    - character: "Gloria"
+      performer: "Genny Lis Padilla"
+      person_id: "38158"
+      covers: null
+      start: null
+      end: null
+    - character: "Emilio"
+      performer: "Omar Lopez Cepero"
+      person_id: "86064"
+      covers: null
+      start: null
+      end: null
+    - character: "Emilio; Emilio"
+      performer: "Eric Ulloa"
+      person_id: "31275"
+      covers: null
+      start: null
+      end: null
+    - character: "Gloria Fajardo"
+      performer: "Doreen Montalvo"
+      person_id: "24584"
+      covers: null
+      start: null
+      end: null
+    - character: "Gloria Fajardo; Consuelo"
+      performer: "Jennifer Sanchez"
+      person_id: "54600"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -264,6 +490,50 @@ people:
       role: "dance arrangements and orchestrations"
       name: "Oscar Hernandez"
       person_id: "86226"
+    - department: "music"
+      role: "Music Director"
+      name: "Lon Hoyt"
+      person_id: "68464"
+    - department: "music"
+      role: "Conductor"
+      name: "Lon Hoyt"
+      person_id: "68464"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Emmanuel Schvartzman"
+      person_id: "pbp-emmanuelschvartzman"
+    - department: "music"
+      role: "Music Director of Miami Sound Machine"
+      name: "Jorge Casas"
+      person_id: "pbp-jorgecasas"
+    - department: "music"
+      role: "Assistant Music Director of Miami Sound Machine"
+      name: "Clay Ostwald"
+      person_id: "18907"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Clay Ostwald"
+      person_id: "18907"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Emilio Estefan"
+      person_id: "30657"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Gloria Estefan"
+      person_id: "41055"
+    - department: "music"
+      role: "Dance Music Arrangements and Dance Orchestrations"
+      name: "Oscar Hernandez"
+      person_id: "86226"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Jorge Casas"
+      person_id: "pbp-jorgecasas"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Clay Ostwald"
+      person_id: "18907"
     - department: "direction"
       role: "associate director"
       name: "Andy Senor Jr"
@@ -280,6 +550,26 @@ people:
       role: "choreographer"
       name: "Sergio Trujillo"
       person_id: "99320"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Mitchell"
+      person_id: "54992"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sergio Trujillo"
+      person_id: "99320"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Andy Señor"
+      person_id: "pbp-andysenor"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Maria Torres"
+      person_id: "73162"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Marcos Santana"
+      person_id: "72215"
     - department: "design"
       role: "makeup design"
       name: "Anne Ford Coates"
@@ -304,10 +594,137 @@ people:
       role: "sound design"
       name: "SCK Sound Design"
       person_id: "97722"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emilio Sosa"
+      person_id: "30660"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Projection Design"
+      name: "Darrel Maloney"
+      person_id: "21308"
+    - department: "design"
+      role: "Sound Design"
+      name: "SCK Sound Design"
+      person_id: "97722"
+    - department: "design"
+      role: "Co-Sound Designer"
+      name: "Andrew Keister"
+      person_id: "4733"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Cathy Parrott"
+      person_id: "15524"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Nicholas Hussong"
+      person_id: "pbp-nicholashussong"
+    - department: "design"
+      role: "Associate Wig and Hair Designer"
+      name: "Liz Printz"
+      person_id: "pbp-lizprintz"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Gaetane Bertol"
+      person_id: "pbp-gaetanebertol"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Tina McCartney"
+      person_id: "pbp-tinamccartney"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jessa-Raye Court"
+      person_id: "pbp-jessarayecourt"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Timothy Reed"
+      person_id: "105094"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Joey Frangieh"
+      person_id: "pbp-joeyfrangieh"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Josh Liebert"
+      person_id: "60312"
   producers:
     - role: "producer"
       name: "Bernie Yuman"
       person_id: "9803"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Estefan Enterprises, Inc."
+      person_id: "pbp-estefanenterprisesinc"
+    - role: "Producer"
+      name: "Bernie Yuman"
+      person_id: "9803"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Catherine Adler"
+      person_id: "pbp-catherineadler"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "Grove • Reg"
+      person_id: "pbp-grovereg"
+    - role: "Producer"
+      name: "Independent Presenters Network/Albert Nocciolino"
+      person_id: "pbp-independentpresentersnetworkalbertnocciolino"
+    - role: "Producer"
+      name: "Stewart F. Lane/Bonnie Comley"
+      person_id: "pbp-stewartflanebonniecomley"
+    - role: "Producer"
+      name: "Pittsburgh CLO"
+      person_id: "pbp-pittsburghclo"
+    - role: "Producer"
+      name: "Eva Price"
+      person_id: "32660"
+    - role: "Producer"
+      name: "Iris Smith"
+      person_id: "48637"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Larry Hirschhorn/Double Gemini Productions"
+      person_id: "pbp-larryhirschhorndoublegeminiproductions"
+    - role: "Producer"
+      name: "Marc David Levine/Burnt Umber Productions"
+      person_id: "pbp-marcdavidlevineburntumberproductions"
+    - role: "Producer"
+      name: "Stella La Rue/Lawrence S. Toppall"
+      person_id: "pbp-stellalaruelawrencestoppall"
   crew:
     - role: "props supervisor"
       name: "Kathy Fabian"
@@ -321,8 +738,172 @@ people:
     - role: "production stage manager"
       name: "Thomas Recktenwald"
       person_id: "104724"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Thomas Recktenwald"
+      person_id: "104724"
+    - role: "Stage Manager"
+      name: "Mary Macleod"
+      person_id: "76042"
+    - role: "Assistant Stage Manager"
+      name: "Shannon Hammons"
+      person_id: "99492"
+    - role: "Assistant Stage Manager"
+      name: "Anthony CeFala"
+      person_id: "pbp-anthonycefala"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Lon Hoyt"
+      person_id: "68464"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jorge Casas"
+      person_id: "pbp-jorgecasas"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Clay Ostwald"
+      person_id: "18907"
+      chair: null
+    - instrument: "Reeds"
+      performer: "David Fernandez"
+      person_id: "pbp-davidfernandez"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Tom Timko"
+      person_id: "pbp-tomtimko"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Barry Danielian"
+      person_id: "8521"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Manuel Ruiz"
+      person_id: "pbp-manuelruiz"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Teddy Mulet"
+      person_id: "pbp-teddymulet"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Edwin Bonilla"
+      person_id: "pbp-edwinbonilla"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Javier Diaz"
+      person_id: "53220"
+      chair: null
+    - instrument: "Drums"
+      performer: "Olbin Burgos"
+      person_id: "pbp-olbinburgos"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Paul Livant"
+      person_id: "87788"
+      chair: null
+    - instrument: "Guitar"
+      performer: "JJ McGeehan"
+      person_id: "49935"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Yassmin Alers"
+      person_id: "112245"
+      character: "Amelia; Ensemble; Consuelo; Gloria Fajardo"
+    - role: "Replacement Performer"
+      name: "Martín Solá"
+      person_id: "75439"
+      character: "American DJ; Ensemble; Warren"
+    - role: "Replacement Performer"
+      name: "Angelica Beliard"
+      person_id: "5002"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Alexia Sky Colón"
+      person_id: "pbp-alexiaskycolon"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Christopher Hernandez"
+      person_id: "pbp-christopherhernandez"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Karla Choko"
+      person_id: "pbp-karlachoko"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Skizzo Arnedillo"
+      person_id: "pbp-skizzoarnedillo"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Julio Monge"
+      person_id: "61321"
+      character: "Ensemble; Guitarrista; José Fajardo; Swing"
+    - role: "Replacement Performer"
+      name: "Emmanuel López Alonso"
+      person_id: "pbp-emmanuellopezalonso"
+      character: "Ensemble; Kiki"
+    - role: "Replacement Performer"
+      name: "Karmine Alers"
+      person_id: "61948"
+      character: "Ensemble; Lucia; Nena; Gloria; Gloria Fajardo"
+    - role: "Replacement Performer"
+      name: "Arianna Rosario"
+      person_id: "6526"
+      character: "Ensemble; Rebecca; Rachel; Swing; Gloria"
+    - role: "Replacement Performer"
+      name: "Natalie Caruncho"
+      person_id: "83792"
+      character: "Ensemble; Robin"
+    - role: "Replacement Performer"
+      name: "Olivia Coronel"
+      person_id: "86014"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Jeremey Adam Rey"
+      person_id: "pbp-jeremeyadamrey"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Shani Talmor"
+      person_id: "pbp-shanitalmor"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Jose Rosario, Jr."
+      person_id: "pbp-joserosariojr"
+      character: "Guitarrista; Chris; Dr. Neuwirth; Ensemble; Swing; Emilio"
+    - role: "Replacement Performer"
+      name: "Marcos Santana"
+      person_id: "72215"
+      character: "Kenny"
+    - role: "Replacement Performer"
+      name: "Héctor Juan Maisonet"
+      person_id: "pbp-hectorjuanmaisonet"
+      character: "Kenny; Ensemble"
+    - role: "Replacement Performer"
+      name: "Jennifer Sanchez"
+      person_id: "54600"
+      character: "Lucia; Nena; Swing"
+    - role: "Replacement Performer"
+      name: "Eric Ulloa"
+      person_id: "31275"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Julius Anthony Rubio"
+      person_id: "61325"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Gabriella Sorrentino"
+      person_id: "pbp-gabriellasorrentino"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "José-Luis Lopez"
+      person_id: "pbp-joseluislopez"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Michelle Alves"
+      person_id: "pbp-michellealves"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Christie Prades"
+      person_id: "pbp-christieprades"
+      character: "Swing; Gloria"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-10-11"
@@ -856,11 +1437,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -903,8 +1482,9 @@ On Your Feet!, a 2015 musical based on the lives of Emilio and Gloria Estefan
 | --- | --- |
 | Opened | 2015-11-05 |
 | Previewed from | 2015-10-05 |
+| Previews | unknown |
 | Closed | 2017-08-20 |
-| Performances | unknown |
+| Performances | 746 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Marquis Theatre, New York |
@@ -918,8 +1498,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Amelia; Ensemble | Jennifer Sanchez |
+| American DJ; Warren; Ensemble | Omar Lopez Cepero |
+| Big Paquito; Latin DJ; Antonio; Ensemble | David Baida |
 | Consuelo | Alma Cuervo |
+| Emilio | Josh Segarra |
 | Emilio Estefan | Josh Segarra |
+| Ensemble | Tanairi Sade Vazquez |
 | Ensemble | Tanairi Vasquez |
 | Ensemble | Yassmin Alers |
 | Ensemble | Brett Sturgis |
@@ -938,27 +1523,96 @@ No pre-Broadway engagement recorded.
 | Ensemble | Marielys Molina |
 | Ensemble | Nina Lafarga |
 | Ensemble | Omar Lopez Cepero |
+| Gloria | Ana Villafane |
 | Gloria Estefan | Ana Villafane |
 | Gloria Fajardo | Andrea Burns |
+| Guitarrista; Chris; Dr. Neuwirth; Ensemble | Eric Ulloa |
+| José Fajardo; Guitarrista; Ensemble | Eliseo Roman |
+| Kenny; Ensemble | Luis Salgado |
+| Kiki; Ensemble | Carlos E Gonzalez |
 | Little Emilio | Felix Monge |
 | Little Gloria | Alexandria Suarez |
 | Little Gloria | Olivia Coronel |
+| Marquito; Guitarrista; Marcello; Ensemble | Henry Gainza |
 | Nayib | Eduardo Hernandez |
+| Nayib; Jeremy; Young Emilio | Eduardo Hernandez |
+| Nena; Lucia; Ensemble | Doreen Montalvo |
 | Performer | Karmine Alers |
 | Performer | Martin Sola |
 | Performer | Natalie Caruncho |
+| Phil; Ensemble | Lee Zarrett |
+| Rachel; Ensemble | Linedy Genao |
 | Rebecca | Genny Lis Padilla |
+| Rebecca; Ensemble | Genny Lis Padilla |
+| Robin; Ensemble | Nina Lafarga |
+| Unnamed role | Doreen Montalvo |
+| Unnamed role | Amaris Sanchez |
+| Unnamed role | Ektor Rivera |
+| Unnamed role | Madison Elizabeth Lagares |
+| Unnamed role | Mauricio Martínez |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Emilio | Omar Lopez Cepero | Understudy/Swing |
+| Emilio; Emilio | Eric Ulloa | Understudy/Swing |
+| Gloria | Genny Lis Padilla | Understudy/Swing |
+| Gloria | Linedy Genao | Understudy/Swing |
+| Gloria Fajardo | Doreen Montalvo | Understudy/Swing |
+| Gloria Fajardo; Consuelo | Jennifer Sanchez | Understudy/Swing |
+| Little Gloria | Fabi Aguirre | Understudy/Swing |
+| Nayib; Young Emilio | Kevin Tellez | Understudy/Swing |
+| Swing | Martín Solá | Understudy/Swing |
+| Swing | Natalie Caruncho | Understudy/Swing |
+| Swing | Héctor Juan Maisonet | Understudy/Swing |
+| Swing; Consuelo | Karmine Alers | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amelia; Ensemble; Consuelo; Gloria Fajardo | Yassmin Alers | Replacement Performer |
+| American DJ; Ensemble; Warren | Martín Solá | Replacement Performer |
+| Ensemble | Angelica Beliard | Replacement Performer |
+| Ensemble | Alexia Sky Colón | Replacement Performer |
+| Ensemble | Christopher Hernandez | Replacement Performer |
+| Ensemble | Karla Choko | Replacement Performer |
+| Ensemble | Skizzo Arnedillo | Replacement Performer |
+| Ensemble; Guitarrista; José Fajardo; Swing | Julio Monge | Replacement Performer |
+| Ensemble; Kiki | Emmanuel López Alonso | Replacement Performer |
+| Ensemble; Lucia; Nena; Gloria; Gloria Fajardo | Karmine Alers | Replacement Performer |
+| Ensemble; Rebecca; Rachel; Swing; Gloria | Arianna Rosario | Replacement Performer |
+| Ensemble; Robin | Natalie Caruncho | Replacement Performer |
+| Ensemble; Swing | Olivia Coronel | Replacement Performer |
+| Ensemble; Swing | Jeremey Adam Rey | Replacement Performer |
+| Ensemble; Swing | Shani Talmor | Replacement Performer |
+| Guitarrista; Chris; Dr. Neuwirth; Ensemble; Swing; Emilio | Jose Rosario, Jr. | Replacement Performer |
+| Kenny | Marcos Santana | Replacement Performer |
+| Kenny; Ensemble | Héctor Juan Maisonet | Replacement Performer |
+| Lucia; Nena; Swing | Jennifer Sanchez | Replacement Performer |
+| Swing | Eric Ulloa | Replacement Performer |
+| Swing | Julius Anthony Rubio | Replacement Performer |
+| Swing | Gabriella Sorrentino | Replacement Performer |
+| Swing | José-Luis Lopez | Replacement Performer |
+| Swing | Michelle Alves | Replacement Performer |
+| Swing; Gloria | Christie Prades | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Clay Ostwald, Jorge Casas |
+| Assistant Music Director of Miami Sound Machine | Clay Ostwald |
+| Assistant Musical Director | Emmanuel Schvartzman |
+| Associate Conductor | Clay Ostwald |
+| Conductor | Lon Hoyt |
+| Dance Music Arrangements and Dance Orchestrations | Oscar Hernandez |
+| Music Director | Lon Hoyt |
+| Music Director of Miami Sound Machine | Jorge Casas |
+| Orchestrations | Emilio Estefan, Gloria Estefan |
 | additional orchestrations | Clay Ostwald |
 | dance arrangements and orchestrations | Oscar Hernandez |
 | music director | Lon Hoyt |
@@ -969,6 +1623,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Marcos Santana, Maria Torres |
+| Associate Director | Andy Señor |
+| Choreographer | Sergio Trujillo |
+| Director | Jerry Mitchell |
 | associate choreographer | Maria Torres |
 | associate director | Andy Senor Jr |
 | choreographer | Sergio Trujillo |
@@ -978,6 +1636,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Jessa-Raye Court, Tina McCartney |
+| Assistant Lighting Designer | Timothy Reed |
+| Assistant Projection Designer | Joey Frangieh |
+| Assistant Set Designer | Gaetane Bertol, TJ Greenway |
+| Assistant Sound Designer | Josh Liebert |
+| Associate Costume Designer | Cathy Parrott |
+| Associate Lighting Designer | Anthony Pearson |
+| Associate Projection Designer | Nicholas Hussong |
+| Associate Set Designer | Richard Jaris |
+| Associate Wig and Hair Designer | Liz Printz |
+| Co-Sound Designer | Andrew Keister |
+| Costume Design | Emilio Sosa |
+| Lighting Design | Kenneth Posner |
+| Projection Design | Darrel Maloney |
+| Scenic Design | David Rockwell |
+| Sound Design | SCK Sound Design |
+| Wig and Hair Design | Charles G LaPointe |
 | costume design | ESosa |
 | hair and wig design | Charles G LaPointe |
 | lighting design | Kenneth Posner |
@@ -989,6 +1664,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Mandy Tate |
+| Casting | Justin Huff, Telsey + Company |
+| Company Manager | Bobby Driggers |
+| Digital Marketing | Situation Interactive |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | Vivacity Media Group |
+| Press Representative | Brittnee Walker, Leslie Papa, Whitney Holden Gore |
+| Producer | Bernie Yuman, Broadway+Across+America, Caiola Productions, Catherine Adler, Estefan Enterprises, Inc., Eva Price, Grove • Reg, Independent Presenters Network/Albert Nocciolino, Iris Smith, James L Nederlander, Larry Hirschhorn/Double Gemini Productions, Marc David Levine/Burnt Umber Productions, Pittsburgh CLO, Roy Furman, Stella La Rue/Lawrence S. Toppall, Stewart F. Lane/Bonnie Comley, Terry Allen Kramer |
 | casting | Telsey + Company |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Bernie Yuman |
@@ -997,6 +1681,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Anthony CeFala, Shannon Hammons |
+| Production Stage Manager | Thomas Recktenwald |
+| Stage Manager | Mary Macleod |
 | assistant stage manager | Shannon Hammons |
 | production stage manager | Thomas Recktenwald |
 | props supervisor | Kathy Fabian |
@@ -1004,12 +1691,35 @@ No understudies, standbys or swings recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Jorge Casas |
+| Drums | Olbin Burgos |
+| Guitar | JJ McGeehan, Paul Livant |
+| Keyboard | Clay Ostwald, Lon Hoyt |
+| Percussion | Edwin Bonilla, Javier Diaz |
+| Reeds | David Fernandez, Tom Timko |
+| Trombone | Teddy Mulet |
+| Trumpet | Barry Danielian, Manuel Ruiz |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Synthesizer Programming | Clay Ostwald |
+| Arrangements | Lon Hoyt |
+| Assistant Dance Captain | Héctor Juan Maisonet |
+| Assistant Synthesizer Programmer | Jeremy King |
+| Associate Synthesizer Programmer | Taylor Williams |
+| Book | Alexander Dinelaris |
+| Dance Captain | Natalie Caruncho |
+| Featured Music Produced and Recorded by | Emilio Estefan, Gloria Estefan, Miami Sound Machine |
+| Music Coordinator | Patrick Vaccariello |
+| Music Preparation | JoAnn Kane Music Service, Mark Graham, Russell Bartmus |
+| Production Photographer | Matthew Murphy |
+| Production Supervisor | Full Stage Productions, LLC |
+| Prop Supervisor | Kathy FabianPropstar |
+| Synthesizer Programmer | Randy Cohen, Randy Cohen Keyboards |
 | book | Alexander Dinelaris |
 | music coordinator | Patrick Vaccariello |
 | music, lyrics | Emilio Estefan |
@@ -1053,13 +1763,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

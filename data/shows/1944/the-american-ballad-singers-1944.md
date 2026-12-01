@@ -80,6 +80,10 @@ people:
       role: "director"
       name: "Elie Siegmeister"
       person_id: "29320"
+    - department: "direction"
+      role: "Director"
+      name: "Elie Siegmeister"
+      person_id: "29320"
   producers: []
   crew: []
   orchestra: []
@@ -146,6 +150,7 @@ sources:
 | --- | --- |
 | Opened | 1944-02-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-02-06 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -174,6 +179,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -182,6 +191,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elie Siegmeister |
 | director | Elie Siegmeister |
 
 ## Design
@@ -202,7 +212,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Arrangements | Elie Siegmeister |
 
 ## Box Office
 

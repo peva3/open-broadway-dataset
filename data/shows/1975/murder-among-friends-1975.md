@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-12-23"
   opening: "1975-12-28"
   closing: "1976-01-10"
 counts:
-  previews: null
+  previews: 8
   performances: 17
   intermissions: 0
 runtime_minutes: null
@@ -100,12 +100,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Palmer Forrester"
+      performer: "John Aniston"
+      person_id: "56776"
+      covers: null
+      start: null
+      end: null
+    - character: "Larry"
+      performer: "Andrew Bloch"
+      person_id: "4649"
+      covers: null
+      start: null
+      end: null
+    - character: "Ted Cotton"
+      performer: "Ted Shackelford"
+      person_id: "103275"
+      covers: null
+      start: null
+      end: null
+    - character: "Angela Forrester"
+      performer: "Holland Taylor"
+      person_id: "47123"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Val May"
+      person_id: "106532"
+    - department: "direction"
+      role: "Director"
       name: "Val May"
       person_id: "106532"
     - department: "design"
@@ -124,6 +152,26 @@ people:
       role: "scenic designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Miss Leigh's Hairstyle"
+      name: "Mr. Vincent"
+      person_id: "pbp-mrvincent"
+    - department: "design"
+      role: "Miss Leigh's Make-Up"
+      name: "Mr. Vincent"
+      person_id: "pbp-mrvincent"
   producers:
     - role: "producer (in association with)"
       name: "Barnard S Straus"
@@ -134,8 +182,23 @@ people:
     - role: "producer"
       name: "Peter Neufeld"
       person_id: "89354"
+    - role: "Producer"
+      name: "R. Tyler Gatchell, Jr."
+      person_id: "pbp-rtylergatchelljr"
+    - role: "Producer"
+      name: "Peter Neufeld"
+      person_id: "89354"
+    - role: "Associate Producer"
+      name: "Erv Tullman"
+      person_id: "31686"
+    - role: "Associate Producer"
+      name: "Barry Potashnick"
+      person_id: "pbp-barrypotashnick"
   crew:
     - role: "assistant stage manager"
+      name: "Andrew Bloch"
+      person_id: "4649"
+    - role: "Assistant Stage Manager"
       name: "Andrew Bloch"
       person_id: "4649"
   orchestra: []
@@ -169,12 +232,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -200,7 +260,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1975-12-28 |
-| Previewed from | — |
+| Previewed from | 1975-12-23 |
+| Previews | 8 |
 | Closed | 1976-01-10 |
 | Performances | 17 |
 | Intermissions | 0 |
@@ -231,7 +292,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angela Forrester | Holland Taylor | Understudy/Swing |
+| Larry | Andrew Bloch | Understudy/Swing |
+| Palmer Forrester | John Aniston | Understudy/Swing |
+| Ted Cotton | Ted Shackelford | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -241,12 +311,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Val May |
 | director | Val May |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph G Aulisi |
+| Lighting Design | Jennifer Tipton |
+| Miss Leigh's Hairstyle | Mr. Vincent |
+| Miss Leigh's Make-Up | Mr. Vincent |
+| Scenic Design | Santo Loquasto |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Jennifer Tipton |
 | poster designer | David Edward Byrd |
@@ -256,6 +332,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Associate Producer | Barry Potashnick, Erv Tullman |
+| Company Manager | James Mennen |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Betty Lee Hunt |
+| Producer | Peter Neufeld, R. Tyler Gatchell, Jr. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Erv Tullman |
 | company manager | James Mennen |
@@ -268,6 +350,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Andrew Bloch |
 | assistant stage manager | Andrew Bloch |
 
 ## Orchestra
@@ -278,6 +361,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Poster Design | David Edward Byrd |
+| Produced in Association with | Barnard S Straus |
+| Production Supervisor | Pat Tolson |
+| Writer | Bob Barry |
 | playwright | Bob Barry |
 | production supervisor | Pat Tolson |
 | theatre owner / operator | David J Cogan |
@@ -300,8 +387,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -309,7 +394,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

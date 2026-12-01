@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1951-03-15"
       end: "1951-04-21"
@@ -464,6 +464,230 @@ people:
       start: null
       end: null
       note: null
+    - character: "Abraham; Noah"
+      performer: "Alonzo Bozan"
+      person_id: "4014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adam; Hezdrel"
+      performer: "William Dillard"
+      person_id: "110499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cain; Cain the Sixth; Joshua"
+      performer: "Van Prince"
+      person_id: "106683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Candidate Magician; Choir Leader; Scout; Tenor/Choir"
+      performer: "Rodger Alford"
+      person_id: "95293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Randolph"
+      performer: "Ernest Bloomfield"
+      person_id: "31451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Man; High Priest; Jacob; Pharaoh"
+      performer: "John Bouie"
+      person_id: "56937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlisle; Child"
+      performer: "Philip Brinson"
+      person_id: "89674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal; Scout; Tenor/Choir"
+      performer: "Calvin Dash"
+      person_id: "14013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archangel; First Wizard; Tenor/Choir"
+      performer: "William O Davis"
+      person_id: "111260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Second Boy"
+      performer: "Pierre Dillard"
+      person_id: "90165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A King's Favorite; Soprano/Choir"
+      performer: "Hope Foye"
+      person_id: "47236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Custard Maker; Gambler; Japheth"
+      performer: "James Fuller"
+      person_id: "51534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Myrtle"
+      performer: "Joyce Gissentanner"
+      person_id: "60512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy Gambler; Child; First Boy"
+      performer: "Philip Hepburn"
+      person_id: "89743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bass/Choir; Gambler"
+      performer: "George Hill"
+      person_id: "38892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noah's Wife; Second Cook; Soprano/Choir"
+      performer: "Alma L Hubbard"
+      person_id: "3943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A King's Favorite; Eve; First Woman; Zipporah"
+      performer: "Milroy Ingram"
+      person_id: "80038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Man Angel; Ham; Head Magician; King of Babylon"
+      performer: "Avon Long"
+      person_id: "7851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moses; Mr. Deshee"
+      performer: "John Marriott"
+      person_id: "58068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Manicurist; His Guest; Third Woman"
+      performer: "Tina Marshall"
+      person_id: "105139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Voice; Tenor/Choir"
+      performer: "William McDaniel"
+      person_id: "111146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gambler; Isaac; Second Officer; Shem; Tenor/Choir"
+      performer: "Robert McFerrin"
+      person_id: "94520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Concubine; A King's Favorite; Teacher Angel"
+      performer: "Courtenaye Olden"
+      person_id: "19894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alto/Choir"
+      performer: "Louise Parker"
+      person_id: "pbp-louiseparker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alto/Choir; First Mammy Angel"
+      performer: "Ethel Purnello"
+      person_id: "32163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Stout Angel; Second Cleaner; Second Woman; Voice in Shanty"
+      performer: "Anna Mae Richardson"
+      person_id: "5621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gambler; Tenor/Choir"
+      performer: "George A Royston"
+      person_id: "38265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flatfoot; Master of Ceremonies"
+      performer: "Randolph Sawyer"
+      person_id: "91338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aaron; Bass/Choir; First Cook; Prophet"
+      performer: "William Veasey"
+      person_id: "111639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Slender Angel; First Cleaner"
+      performer: "Margaret Williams"
+      person_id: "72721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A General; Bass/Choir; Scout"
+      performer: "George O Willis"
+      person_id: "39196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Mary Seymour"
+      person_id: "76248"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -472,8 +696,20 @@ people:
       role: "choral director"
       name: "Hall Johnson"
       person_id: "42977"
+    - department: "music"
+      role: "Choral Director"
+      name: "Hall Johnson"
+      person_id: "42977"
+    - department: "music"
+      role: "Assistant Choral Director"
+      name: "Louvinia White"
+      person_id: "69677"
     - department: "direction"
       role: "director"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - department: "direction"
+      role: "Director"
       name: "Marc Connelly"
       person_id: "71990"
     - department: "design"
@@ -487,6 +723,9 @@ people:
     - role: "producer"
       name: "The Wigreen Company"
       person_id: "103959"
+    - role: "Producer"
+      name: "The Wigreen Company"
+      person_id: "103959"
   crew:
     - role: "production stage manager"
       name: "Ben D Kranz"
@@ -495,6 +734,15 @@ people:
       name: "Charles Pratt Jr."
       person_id: "16849"
     - role: "assistant stage manager"
+      name: "Herman Magidson"
+      person_id: "46818"
+    - role: "Production Stage Manager"
+      name: "Ben Kranz"
+      person_id: "9237"
+    - role: "Stage Manager"
+      name: "Charles Pratt Jr."
+      person_id: "16849"
+    - role: "Assistant Stage Manager"
       name: "Herman Magidson"
       person_id: "46818"
   orchestra: []
@@ -552,7 +800,7 @@ sources:
 
 # The Green Pastures
 
-*Revival production · opened 15 March 1951 at the Broadway Theatre (Broadway), New York*
+*Revival production · opened 15 March 1951 at the Broadway Theatre, New York*
 
 ## Run
 
@@ -560,11 +808,12 @@ sources:
 | --- | --- |
 | Opened | 1951-03-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-04-21 |
 | Performances | 44 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -575,25 +824,45 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Candidate Magician; Choir Leader; Scout; Tenor/Choir | Rodger Alford |
 | A Concubine | Courtenaye Olden |
+| A Concubine; A King's Favorite; Teacher Angel | Courtenaye Olden |
+| A General; Bass/Choir; Scout | George O Willis |
 | A King's Favorite | Yvonne Jiggets |
 | A King's Favorite | Jumel Jones |
+| A King's Favorite; Eve; First Woman; Zipporah | Milroy Ingram |
+| A King's Favorite; Soprano/Choir | Hope Foye |
 | A Manicurist | Tina Marshall |
+| A Manicurist; His Guest; Third Woman | Tina Marshall |
+| A Slender Angel; First Cleaner | Margaret Williams |
+| A Stout Angel; Second Cleaner; Second Woman; Voice in Shanty | Anna Mae Richardson |
 | A Voice | William McDaniel |
+| A Voice; Tenor/Choir | William McDaniel |
+| Aaron; Bass/Choir; First Cook; Prophet | William Veasey |
+| Abraham; Noah | Alonzo Bozan |
+| Adam; Hezdrel | William Dillard |
 | Alto/Choir | Willie Mays |
 | Alto/Choir | Alice Ajaye |
 | Alto/Choir | Ethel Purnello |
 | Alto/Choir | Leona Avery |
+| Alto/Choir | Louise Parker |
+| Alto/Choir; First Mammy Angel | Ethel Purnello |
+| Archangel; First Wizard; Tenor/Choir | William O Davis |
 | Baritone/Choir | Alonzo Jones |
 | Baritone/Choir | John H Rainey |
 | Baritone/Choir | Beecher Wilson |
 | Bass/Choir | George Hill |
 | Bass/Choir | Jack Carr |
+| Bass/Choir; Gambler | George Hill |
+| Boy Gambler; Child; First Boy | Philip Hepburn |
+| Cain; Cain the Sixth; Joshua | Van Prince |
+| Carlisle; Child | Philip Brinson |
 | Child | Dierdre Greenway |
 | Child | Eugene Bloomfield |
 | Child | Jimmie Burton |
 | Child | Joyce Gissentanner |
 | Child | Marcia Titus |
+| Child | Mary Seymour |
 | Child | Mary Young |
 | Child | Patricia Bloomfield |
 | Child | Beatrice Edwards |
@@ -601,21 +870,33 @@ No pre-Broadway engagement recorded.
 | Child | Philip Hepburn |
 | Child | Pierre Dillard |
 | Child | Robert Titus |
+| Child; Myrtle | Joyce Gissentanner |
+| Child; Randolph | Ernest Bloomfield |
+| Child; Second Boy | Pierre Dillard |
+| Corporal; Scout; Tenor/Choir | Calvin Dash |
+| Custard Maker; Gambler; Japheth | James Fuller |
 | Eve | Milroy Ingram |
 | First Boy | Phillip Hepburn |
 | First Cleaner | Margaret Williams |
 | First Cook | William Veasey |
+| First Man Angel; Ham; Head Magician; King of Babylon | Avon Long |
+| First Man; High Priest; Jacob; Pharaoh | John Bouie |
 | First Wizard | William O Davis |
 | Flatfoot | Randolph Sawyer |
+| Flatfoot; Master of Ceremonies | Randolph Sawyer |
 | Gabriel | Ossie Davis |
 | Gambler | John Rainey |
+| Gambler; Isaac; Second Officer; Shem; Tenor/Choir | Robert McFerrin |
+| Gambler; Tenor/Choir | George A Royston |
 | God | William Marshall |
 | Head Magician | Avon Long |
 | Hezdrel | William Dillard |
 | Japheth | James Fuller |
 | Joshua | Van Prince |
+| Moses; Mr. Deshee | John Marriott |
 | Mr. Deshee | John Marriott |
 | Noah | Alonzo Bosan |
+| Noah's Wife; Second Cook; Soprano/Choir | Alma L Hubbard |
 | Pharaoh | John Bouie |
 | Randolph | Ernest Bloomfield |
 | Scout | George O Willis |
@@ -644,16 +925,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Choral Director | Louvinia White |
+| Choral Director | Hall Johnson |
 | choral director | Hall Johnson |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Marc Connelly |
 | director | Marc Connelly |
 
 ## Design
@@ -666,6 +954,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Lina Abarbanell |
+| Company Manager | Edward A Haas |
+| General Manager | John H. Del Bondio |
+| General Press Representative | Tom Weatherly |
+| Press Representative | Dick Williams |
+| Producer | The Wigreen Company |
 | casting | Lina Abarbanell |
 | company manager | Edward A Haas |
 | general manager | JH Del Bondio |
@@ -678,6 +972,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Herman Magidson |
+| Production Stage Manager | Ben Kranz |
+| Stage Manager | Charles Pratt Jr. |
 | assistant stage manager | Herman Magidson |
 | production stage manager | Ben D Kranz |
 | stage manager | Charles Pratt Jr. |
@@ -690,6 +987,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Harry Fromkes |
+| Suggested by Southern Sketches "Ol' Man Adam an' His Chillun" | Roark Bradford |
+| Writer | Marc Connelly |
 | bookwriter | Marc Connelly |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

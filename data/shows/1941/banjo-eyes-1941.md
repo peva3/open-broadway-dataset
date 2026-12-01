@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1941-12-25"
-  closing: null
+  closing: "1942-04-12"
 counts:
   previews: null
   performances: 126
@@ -22,7 +22,7 @@ venues:
     - name: "Hollywood Theatre"
       city: "New York"
       start: "1941-12-25"
-      end: null
+      end: "1942-04-12"
       note: null
   pre_broadway:
     flagged: false
@@ -520,6 +520,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ginger; Girl with \"Banjo Eyes\""
+      performer: "Virginia Mayo"
+      person_id: "107959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally De Marco"
+      performer: "Sally Craven"
+      person_id: "97910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leon Alton"
+      person_id: "66164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clarence Jaeger"
+      person_id: "18625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quartet Member"
+      performer: "Douglas Hawkins"
+      person_id: "25684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Show Girl"
+      performer: "Helen Hudson"
+      person_id: "45298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Trio"
+      performer: "Lynn, Royce, and Vanya"
+      person_id: "pbp-lynnroyceandvanya"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "William Skipper"
+      person_id: "111509"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -540,6 +596,14 @@ people:
       role: "composer"
       name: "Vernon Duke"
       person_id: "106998"
+    - department: "music"
+      role: "Orchestrations Supervisor"
+      name: "Domenico Savino"
+      person_id: "23862"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Buck Warnick"
+      person_id: "13361"
     - department: "direction"
       role: "director (book direction)"
       name: "Albert Lewis"
@@ -552,6 +616,22 @@ people:
       role: "orchestra director"
       name: "Ray Sinatra"
       person_id: "91624"
+    - department: "direction"
+      role: "Orchestra Director"
+      name: "Ray Sinatra"
+      person_id: "91624"
+    - department: "direction"
+      role: "Book Director"
+      name: "Albert Lewis"
+      person_id: "2146"
+    - department: "direction"
+      role: "Staging"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Hassard Short"
+      person_id: "44615"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
@@ -560,7 +640,22 @@ people:
       role: "costume designer"
       name: "Irene Sharaff"
       person_id: "48549"
-  producers: []
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+  producers:
+    - role: "Producer"
+      name: "Albert Lewis"
+      person_id: "2146"
   crew:
     - role: "assistant stage manager"
       name: "Bob Sidney"
@@ -571,12 +666,28 @@ people:
     - role: "general stage manager"
       name: "Frank Hall"
       person_id: "35527"
+    - role: "General Stage Manager"
+      name: "Frank Hall"
+      person_id: "35527"
+    - role: "Stage Manager"
+      name: "Frank Coletti"
+      person_id: "35308"
+    - role: "Assistant Stage Manager"
+      name: "Bob Sidney"
+      person_id: "12150"
+    - role: "Assistant Stage Manager"
+      name: "Ray Clarke"
+      person_id: "91483"
   orchestra:
     - instrument: "assistant to mr. horner"
       performer: "Arne Lundborg"
       person_id: "6682"
       chair: null
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Harry Boersma"
+      person_id: "pbp-harryboersma"
+      character: "Quartet Member"
 box_office:
   source: null
   first_week: null
@@ -609,7 +720,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -648,12 +758,13 @@ Although Cantor was known as "Banjo Eyes," the title referred not to his charact
 | --- | --- |
 | Opened | 1941-12-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1942-04-12 |
 | Performances | 126 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Hollywood Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -664,6 +775,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Banjo Eyes" | Morton Mayo |
+| Boy | William Skipper |
 | Boy | Billy Skipper Jr. |
 | Boy | Carle Eberle |
 | Boy | Carle Erbele |
@@ -703,9 +815,11 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Peggy Ann Holmes |
 | Dancing Girl | Puddy Smith |
 | Dancing Trio | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Dancing Trio | Lynn, Royce, and Vanya |
 | Erwin Trowbridge | Eddie Cantor |
 | Frankie | Ray Mayer |
 | Ginger | Virginia Mayo |
+| Ginger; Girl with "Banjo Eyes" | Virginia Mayo |
 | Harry, the Bartender | Richard Rober |
 | Mabel | Audrey Christie |
 | Miss Clark | Jacqueline Susann |
@@ -713,15 +827,18 @@ No pre-Broadway engagement recorded.
 | Patsy | Lionel Stander |
 | Performer | Gloria Gilbert |
 | Quartet Member | Doug Hawkins |
+| Quartet Member | Douglas Hawkins |
 | Quartet Member | George Lovesee |
 | Quartet Member | George Richmond |
 | Quartet Member | Phil Shafer |
+| Sally De Marco | Sally Craven |
 | Sally De Marco | Sally De Marco |
 | Sally Trowbridge | June Clyde |
 | Singing Show Girl | Adele Jergens |
 | Singing Show Girl | Adele Jurgens |
 | Singing Show Girl | Doris Kent |
 | Singing Show Girl | Florence Foster |
+| Singing Show Girl | Helen Hudson |
 | Singing Show Girl | Helene Hudson |
 | Singing Show Girl | Anne Graham |
 | Singing Show Girl | Linda Griffeth |
@@ -733,6 +850,8 @@ No pre-Broadway engagement recorded.
 | The General | John Ervin |
 | Tommy | Tommy Wonder |
 | Tony De Marco | Tony De+Marco |
+| Unnamed role | Clarence Jaeger |
+| Unnamed role | Leon Alton |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -740,10 +859,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Quartet Member | Harry Boersma | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Orchestrations Supervisor | Domenico Savino |
+| Vocal Arrangements | Buck Warnick |
 | composer | Vernon Duke |
 | lyricist | John La Touche |
 | music arranger | Domenico Savino |
@@ -753,6 +880,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Director | Albert Lewis |
+| Musical Staging | Hassard Short |
+| Orchestra Director | Ray Sinatra |
+| Staging | Hassard Short |
 | choreographer (musical staging) | Hassard Short |
 | director (book direction) | Albert Lewis |
 | orchestra director | Ray Sinatra |
@@ -761,6 +892,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Hassard Short |
+| Scenic Design | Harry Horner |
 | costume designer | Irene Sharaff |
 | scenic designer | Harry Horner |
 
@@ -768,6 +902,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Alfred H Tamarin |
+| Company Manager | Leon Spachner |
+| General Manager | A L Berman |
+| Press Representative | Karl N Bernstein |
+| Producer | Albert Lewis |
 | associate press representative | Alfred H Tamarin |
 | company manager | Leon Spachner |
 | general manager | A L Berman |
@@ -777,6 +916,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bob Sidney, Ray Clarke |
+| General Stage Manager | Frank Hall |
+| Stage Manager | Frank Coletti |
 | assistant stage manager | Bob Sidney |
 | general stage manager | Frank Hall |
 | stage manager | Frank Coletti |
@@ -791,6 +933,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| "We Did It Before" | Charles Tobias, Cliff Friend |
+| Additional Lyrics | Harold Adamson |
+| Based on "Three Men on a Horse" | George Abbott, John Cecil Holm |
+| Book | Izzy Ellinson, Joseph Quillan |
+| Dances | Charles Walters |
+| Featured Songs | George Sumner |
+| Lyrics | John Latouche |
+| Music | Vernon Duke |
+| Music Contractor | Alexander Haas |
+| Musical Arrangements | Charles L Cooke, Domenico Savino |
+| The De Marcos' Arrangements | Alan Moran |
 | bookwriter | Joe Quillan |
 | music contractor | Alexander Haas |
 
@@ -812,7 +965,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.

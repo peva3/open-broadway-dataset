@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-04-21"
   opening: "1965-04-26"
   closing: "1965-05-08"
 counts:
-  previews: null
+  previews: 6
   performances: 16
   intermissions: 0
 runtime_minutes: null
@@ -100,12 +100,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Ruby"
+      performer: "Carolyn Coates"
+      person_id: "14994"
+      covers: null
+      start: null
+      end: null
+    - character: "Fa; Grandfa"
+      performer: "Bert Conway"
+      person_id: "9835"
+      covers: null
+      start: null
+      end: null
+    - character: "Clarence"
+      performer: "Scott Hylands"
+      person_id: "98994"
+      covers: null
+      start: null
+      end: null
+    - character: "Lakme"
+      performer: "Lois Unger"
+      person_id: "68386"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Cacoyannis"
+      person_id: "78515"
+    - department: "direction"
+      role: "Director"
       name: "Michael Cacoyannis"
       person_id: "78515"
     - department: "design"
@@ -120,12 +148,33 @@ people:
       role: "costume designer"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Katzka Berne Productions"
       person_id: "62801"
+    - role: "Producer"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - role: "Producer"
+      name: "Joseph E Levine"
+      person_id: "59560"
   crew:
     - role: "production stage manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Production Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
   orchestra: []
@@ -159,11 +208,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -197,7 +243,8 @@ And Things That Go Bump in the Night is a play by Terrence McNally.  It premiere
 | Field | Value |
 | --- | --- |
 | Opened | 1965-04-26 |
-| Previewed from | — |
+| Previewed from | 1965-04-21 |
+| Previews | 6 |
 | Closed | 1965-05-08 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -228,7 +275,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Clarence | Scott Hylands | Understudy/Swing |
+| Fa; Grandfa | Bert Conway | Understudy/Swing |
+| Lakme | Lois Unger | Understudy/Swing |
+| Ruby | Carolyn Coates | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -238,12 +294,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Cacoyannis |
 | director | Michael Cacoyannis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Ed Wittstein |
 | costume designer | Noel Taylor |
 | lighting designer | Jules Fisher |
 | scenic designer | Ed Wittstein |
@@ -252,6 +312,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lawrence Belling, Merle Debuskey, Seymour Krawitz |
+| Producer | Joseph E Levine, Theodore Mann |
 | press representative | Seymour Krawitz |
 | producer | Katzka Berne Productions |
 
@@ -259,6 +321,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Janney |
 | production stage manager | Ben Janney |
 
 ## Orchestra
@@ -269,6 +332,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | Katzka Berne Productions |
+| Writer | Terrence McNally |
 | playwright | Terrence McNally |
 
 ## Box Office
@@ -289,15 +354,13 @@ The play depicts a vaguely apocalyptic and futuristic family transformed by fear
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

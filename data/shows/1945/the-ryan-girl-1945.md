@@ -94,8 +94,16 @@ people:
       role: "director"
       name: "Edmund Goulding"
       person_id: "27305"
+    - department: "direction"
+      role: "Director"
+      name: "Edmund Goulding"
+      person_id: "27305"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -103,6 +111,9 @@ people:
       name: "Albert De Courville"
       person_id: "2061"
     - role: "producer"
+      name: "The Shuberts"
+      person_id: "103909"
+    - role: "Producer"
       name: "The Shuberts"
       person_id: "103909"
   crew: []
@@ -170,6 +181,7 @@ sources:
 | --- | --- |
 | Opened | 1945-09-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-11-03 |
 | Performances | 48 |
 | Intermissions | 0 |
@@ -200,6 +212,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -208,18 +224,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edmund Goulding |
 | director | Edmund Goulding |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Shuberts |
 | producer | The Shuberts |
 | producer (in association with) | Albert De Courville |
 
@@ -235,6 +254,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association with | Albert De Courville |
+| Writer | Edmund Goulding |
 | playwright | Edmund Goulding |
 
 ## Box Office

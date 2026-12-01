@@ -125,8 +125,16 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music"
+      name: "Sol Kaplan"
+      person_id: "100470"
     - department: "direction"
       role: "director"
+      name: "Robert Douglas"
+      person_id: "93994"
+    - department: "direction"
+      role: "Director"
       name: "Robert Douglas"
       person_id: "93994"
     - department: "design"
@@ -137,6 +145,18 @@ people:
       role: "lighting designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Guy Kent"
+      person_id: "42343"
   producers:
     - role: "producer (in association with)"
       name: "I B Joselow"
@@ -144,11 +164,23 @@ people:
     - role: "producer"
       name: "Samuel Schulman"
       person_id: "98418"
+    - role: "Producer"
+      name: "Albert Lewis"
+      person_id: "2146"
+    - role: "Producer"
+      name: "Samuel Schulman"
+      person_id: "98418"
   crew:
     - role: "production stage manager"
       name: "Andy Anderson"
       person_id: "4854"
     - role: "stage manager"
+      name: "Kenneth Paine"
+      person_id: "63415"
+    - role: "Production Stage Manager"
+      name: "Andy Anderson"
+      person_id: "4854"
+    - role: "Stage Manager"
       name: "Kenneth Paine"
       person_id: "63415"
   orchestra: []
@@ -214,6 +246,7 @@ sources:
 | --- | --- |
 | Opened | 1956-12-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-04-20 |
 | Performances | 141 |
 | Intermissions | 0 |
@@ -249,20 +282,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music | Sol Kaplan |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Douglas |
 | director | Robert Douglas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Guy Kent |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Guy Kent |
 | lighting designer | Ralph Alswang |
 
@@ -270,6 +313,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Ben A Boyar |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | Albert Lewis, Samuel Schulman |
 | general manager | Ben A Boyar |
 | press representative | Nat Dorfman |
 | producer | Samuel Schulman |
@@ -279,6 +325,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Andy Anderson |
+| Stage Manager | Kenneth Paine |
 | production stage manager | Andy Anderson |
 | stage manager | Kenneth Paine |
 
@@ -290,6 +338,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association With | I B Joselow |
+| Writer | Irving Elman, Julie Berns |
 | playwright | Irving Elman |
 | theatre owner / operator | The Shubert Organization |
 

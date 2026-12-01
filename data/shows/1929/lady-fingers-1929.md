@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-01-31"
-  closing: null
+  closing: "1929-05-25"
 counts:
   previews: null
   performances: 132
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1929-01-31"
-      end: null
+      end: "1929-05-25"
       note: null
   pre_broadway:
     flagged: false
@@ -345,6 +345,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ruth; Ensemble"
+      performer: "Ruth Gordon"
+      person_id: "97178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara Stanford"
+      performer: "Gertrude McDonald"
+      person_id: "40309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mortimer Quayle"
+      performer: "Herbert Waterous"
+      person_id: "82734"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -357,12 +378,32 @@ people:
       role: "musical director"
       name: "Roy Webb"
       person_id: "96648"
+    - department: "music"
+      role: "Musical Director"
+      name: "Roy Webb"
+      person_id: "96648"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Roy Webb"
+      person_id: "96648"
     - department: "direction"
       role: "director (staging)"
       name: "Edgar J MacGregor"
       person_id: "26915"
     - department: "direction"
       role: "choreographer (musical staging)"
+      name: "Sammy Lee"
+      person_id: "98282"
+    - department: "direction"
+      role: "Staging"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Musical Staging"
       name: "Sammy Lee"
       person_id: "98282"
     - department: "design"
@@ -373,8 +414,19 @@ people:
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ward and Harvey Studios"
+      person_id: "pbp-wardandharveystudios"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
+      name: "Lyle D Andrews"
+      person_id: "70338"
+    - role: "Producer"
       name: "Lyle D Andrews"
       person_id: "70338"
   crew: []
@@ -413,7 +465,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -443,12 +494,13 @@ sources:
 | --- | --- |
 | Opened | 1929-01-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-05-25 |
 | Performances | 132 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -461,6 +513,7 @@ No pre-Broadway engagement recorded.
 | A Porter | John Bragg |
 | Another Policeman | James Curran |
 | Barbara Stanford | Gertrude MacDonald |
+| Barbara Stanford | Gertrude McDonald |
 | Betty | Margaret McCarthy |
 | Dick Tain | John Price Jones |
 | Dr. Jasper | William Griffith |
@@ -497,10 +550,12 @@ No pre-Broadway engagement recorded.
 | Masters | Robert Fleming |
 | Molly Maloney | Marjorie White |
 | Mortimer Quayle | Herbert Waterous |
+| Mortimer Quayle | Herbert Waterous |
 | Mrs. Wright | Esther Muir |
 | Nash | Edwin Walter |
 | Policeman | Jack Dugan |
 | Red | Red Harnden |
+| Ruth; Ensemble | Ruth Gordon |
 | Shadow Martin | Jim Diamond |
 | Specialty | Charles Troy |
 
@@ -510,10 +565,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Hans Spialek, Roy Webb |
+| Musical Director | Roy Webb |
 | lyricist | Edward Eliscu |
 | musical director | Roy Webb |
 
@@ -521,6 +582,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Staging | Sammy Lee |
+| Staging | Edgar MacGregor |
 | choreographer (musical staging) | Sammy Lee |
 | director (staging) | Edgar J MacGregor |
 
@@ -528,6 +591,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kiviette |
+| Scenic Design | Ward and Harvey Studios |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -535,6 +600,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lyle D Andrews |
 | producer | Lyle D Andrews |
 
 ## Stage Crew
@@ -549,6 +615,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Eddie Buzzell |
+| Featured Song Lyrics | Lorenz Hart |
+| Featured Songs | Richard Rodgers |
+| Lyrics | Edward Eliscu |
+| Music | Joseph Meyer |
+| Production Supervisor | Lew Levenson |
+| Source Material (from the comedy "Easy Come, Easy Go") | Owen Davis |
 | bookwriter | Eddie Buzzell |
 | production supervisor | Lew Levenson |
 
@@ -570,7 +643,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

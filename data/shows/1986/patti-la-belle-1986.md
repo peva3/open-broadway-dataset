@@ -14,7 +14,7 @@ dates:
   closing: "1986-03-09"
 counts:
   previews: null
-  performances: 0
+  performances: 32
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -45,6 +45,12 @@ people:
     - role: "producer"
       name: "Lee Guber"
       person_id: "65622"
+    - role: "Producer"
+      name: "Lee Guber"
+      person_id: "65622"
+    - role: "Producer"
+      name: "Shelly Gross"
+      person_id: "99733"
   crew: []
   orchestra: []
   replacements: []
@@ -119,8 +125,9 @@ LaBelle has also had success as an actress with a role in the Academy Award-nomi
 | --- | --- |
 | Opened | 1986-02-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1986-03-09 |
-| Performances | unknown |
+| Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Minskoff Theatre, New York |
@@ -142,6 +149,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -158,6 +169,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Guber, Shelly Gross |
 | producer | Lee Guber |
 
 ## Stage Crew

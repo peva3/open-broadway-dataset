@@ -93,6 +93,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bill Renault"
+      performer: "John Forsythe"
+      person_id: "90519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monk Rathburn"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,12 +115,26 @@ people:
       role: "director"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
   producers:
     - role: "producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+    - role: "Producer"
+      name: "George Abbott"
+      person_id: "38274"
+    - role: "Producer"
       name: "Richard Aldrich"
       person_id: "92464"
   crew: []
@@ -174,6 +202,7 @@ sources:
 | --- | --- |
 | Opened | 1947-02-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-02-08 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -191,9 +220,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bee Clark | Vivian Vance |
 | Bill Renault | John Forsythe |
+| Bill Renault | John Forsythe |
 | Comfort Gibson | Temple Texas |
 | Connie Frazier | Martha Scott |
 | Elevator Boy | Robert Edwin |
+| Monk Rathburn | Anthony Ross |
 | Monk Rathburn | Anthony Ross |
 | Mr. Fine | Julius Bing |
 | Mrs. Loosbrock | Reta Shaw |
@@ -205,6 +236,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -213,18 +248,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | director | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | George Abbott, Richard Aldrich |
 | producer | Richard Aldrich |
 
 ## Stage Crew
@@ -239,6 +277,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dana Suesse, Virginia Faulkner |
 | playwright | Dana Suesse |
 
 ## Box Office

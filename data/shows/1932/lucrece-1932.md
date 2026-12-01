@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Valerius; Second Solider"
+      performer: "George Macready"
+      person_id: "39077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Soldier"
+      performer: "William Tannen"
+      person_id: "111586"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -147,12 +161,27 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Robert Edmond Jones"
       person_id: "94044"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
   producers:
     - role: "producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
+    - role: "Producer"
       name: "Katharine Cornell"
       person_id: "62156"
   crew:
@@ -160,6 +189,12 @@ people:
       name: "James Vincent"
       person_id: "52248"
     - role: "assistant stage manager"
+      name: "Portia Morrow"
+      person_id: "90357"
+    - role: "Stage Manager"
+      name: "James Vincent"
+      person_id: "52248"
+    - role: "Assistant Stage Manager"
       name: "Portia Morrow"
       person_id: "90357"
   orchestra: []
@@ -234,6 +269,7 @@ Lucrece is a play in six scenes by Thornton Wilder with incidental music by Deem
 | --- | --- |
 | Opened | 1932-12-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 31 |
 | Intermissions | 0 |
@@ -255,6 +291,7 @@ No pre-Broadway engagement recorded.
 | First Narrator | Blanche Yurka |
 | First Servant | Francis Moran |
 | First Soldier | William J Tannen |
+| First Soldier | William Tannen |
 | Julia | Kathleen Chase |
 | Lucrece | Katharine Cornell |
 | Marina | Brenda Forbes |
@@ -264,12 +301,17 @@ No pre-Broadway engagement recorded.
 | Tarquin | Brian Aherne |
 | Third Servant | Charles R Thorne |
 | Valerius | George Macready |
+| Valerius; Second Solider | George Macready |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -281,18 +323,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Edmond Jones |
+| Scenic Design | Robert Edmond Jones |
 | scenic designer | Robert Edmond Jones |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Gertrude Macy |
+| Producer | Katharine Cornell |
 | press representative | Gertrude Macy |
 | producer | Katharine Cornell |
 
@@ -300,6 +347,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Portia Morrow |
+| Stage Manager | James Vincent |
 | assistant stage manager | Portia Morrow |
 | stage manager | James Vincent |
 
@@ -309,7 +358,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music | Deems Taylor |
+| Source Material ("Le Viol De Lucrece") | André Obey |
+| Translation | Thornton Wilder |
 
 ## Box Office
 

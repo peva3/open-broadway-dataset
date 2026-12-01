@@ -450,7 +450,245 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "1st Geologist; Dancer"
+      performer: "Lucas Aco"
+      person_id: "69734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Bette Anderson"
+      person_id: "10409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Deputy; 2nd Sharecropper"
+      performer: "Robert Eric Carlson"
+      person_id: "94066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Sharecropper; Singer"
+      performer: "Ralph Waldo Cummings"
+      person_id: "91217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Shears"
+      performer: "Royal Dano"
+      person_id: "pbp-royaldano"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Deputy"
+      performer: "Harry Day"
+      person_id: "43894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Geologist"
+      performer: "Nathaniel Dickerson"
+      person_id: "83962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane"
+      performer: "Jane Earle"
+      person_id: "52549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Sharecropper"
+      performer: "Alan Gilbert"
+      person_id: "1823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howard"
+      performer: "William Greaves"
+      person_id: "110705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eleanore Gregory"
+      person_id: "29224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Erona Harris"
+      person_id: "31676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Theodore Hines"
+      person_id: "104147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Passion Pilgrim Gospeleer"
+      performer: "Jerry Laws"
+      person_id: "54963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lyn Murray"
+      person_id: "70363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Child"
+      performer: "Norma Jane Marlowe"
+      person_id: "85304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sherriff"
+      performer: "Thomas McElhany"
+      person_id: "104638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Vera McNichols"
+      person_id: "106900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Frank Neal"
+      person_id: "35804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eddie Phillips"
+      person_id: "26799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "4th Sharecropper; Singer"
+      performer: "Maude Simmons"
+      person_id: "77020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John; Singer"
+      performer: "Roland Skinner"
+      person_id: "95519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry"
+      performer: "Augustus Smith Jr."
+      person_id: "7745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Kathleen Stanford"
+      person_id: "62555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Robust"
+      performer: "Arthur Tell"
+      person_id: "7345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dorothy Tucker"
+      person_id: "25440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Margaret Tynes"
+      person_id: "72690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gene Wilson"
+      person_id: "38056"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sheriff"
+      performer: "Royal Dano"
+      person_id: "pbp-royaldano"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Deputy; 1st Sharecropper; 2nd Sharecropper; Mr. Shears"
+      performer: "Charles Dayton"
+      person_id: "16157"
+      covers: null
+      start: null
+      end: null
+    - character: "Susan Mahoney"
+      performer: "Eleanore Gregory"
+      person_id: "29224"
+      covers: null
+      start: null
+      end: null
+    - character: "2nd Geologist; Howard"
+      performer: "Theodore Hines"
+      person_id: "104147"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Passion Pilgrim Gospeleer; 3rd Passion Pilgrim Gospeleer; John"
+      performer: "Coyal McMahan"
+      person_id: "19920"
+      covers: null
+      start: null
+      end: null
+    - character: "Woody Mahoney"
+      performer: "Larry Stewart"
+      person_id: "64808"
+      covers: null
+      start: null
+      end: null
+    - character: "Buzz Collins; Senator Billboard Rawkins"
+      performer: "Arthur Tell"
+      person_id: "7345"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -474,6 +712,38 @@ people:
       role: "dance music arranger"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Conductor"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Joseph Benavente"
+      person_id: "59418"
+    - department: "music"
+      role: "Conductor"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Lyn Murray"
+      person_id: "70363"
+    - department: "music"
+      role: "Assistant Vocal Arrangements"
+      name: "Ray Charles"
+      person_id: "91480"
     - department: "direction"
       role: "director"
       name: "Bretaigne Windust"
@@ -486,14 +756,40 @@ people:
       role: "assistant to the director"
       name: "Rosette Plesser"
       person_id: "96325"
+    - department: "direction"
+      role: "Director"
+      name: "Bretaigne Windust"
+      person_id: "12773"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Kidd"
+      person_id: "78848"
     - department: "design"
       role: "costume designer"
+      name: "Eleanore Goldsmith"
+      person_id: "29222"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
       name: "Eleanore Goldsmith"
       person_id: "29222"
   producers:
     - role: "producer"
       name: "Lee Sabinson"
       person_id: "65720"
+    - role: "Producer"
+      name: "Lee Sabinson"
+      person_id: "65720"
+    - role: "Producer"
+      name: "William R Katzell"
+      person_id: "111355"
   crew:
     - role: "assistant stage manager"
       name: "George Charles"
@@ -504,8 +800,169 @@ people:
     - role: "stage manager"
       name: "James Russo"
       person_id: "52109"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Stage Manager"
+      name: "James Russo"
+      person_id: "52109"
+    - role: "Assistant Stage Manager"
+      name: "George Charles"
+      person_id: "38511"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "George Charles"
+      person_id: "38511"
+      character: "1st Deputy; 1st Geologist"
+    - role: "Replacement Performer"
+      name: "Charles J. Davis"
+      person_id: "pbp-charlesjdavis"
+      character: "1st Deputy; 1st Geologist; Og"
+    - role: "Replacement Performer"
+      name: "Larry Stewart"
+      person_id: "64808"
+      character: "1st Sharecropper; Singer"
+    - role: "Replacement Performer"
+      name: "Brayton Lewis"
+      person_id: "12693"
+      character: "2nd Deputy; 2nd Sharecropper; Singer; Mr. Robust"
+    - role: "Replacement Performer"
+      name: "William McDaniel"
+      person_id: "111146"
+      character: "2nd Geologist; Singer"
+    - role: "Replacement Performer"
+      name: "Coyal McMahan"
+      person_id: "19920"
+      character: "2nd Passion Pilgrim Gospeleer; Singer"
+    - role: "Replacement Performer"
+      name: "Louis Yetter"
+      person_id: "pbp-louisyetter"
+      character: "3rd Deputy; Dancer; Tourist"
+    - role: "Replacement Performer"
+      name: "Bertha Powell"
+      person_id: "10025"
+      character: "3rd Sharecropper"
+    - role: "Replacement Performer"
+      name: "Maude Simmons"
+      person_id: "77020"
+      character: "3rd Sharecropper"
+    - role: "Replacement Performer"
+      name: "Gene Tobin"
+      person_id: "38043"
+      character: "4th Sharecropper; Singer"
+    - role: "Replacement Performer"
+      name: "William Scully"
+      person_id: "pbp-williamscully"
+      character: "4th Sharecropper; Singer"
+    - role: "Replacement Performer"
+      name: "Sheila Guyse"
+      person_id: "99632"
+      character: "5th Sharecropper; Singer; 5th Sharecropper"
+    - role: "Replacement Performer"
+      name: "Betty Nichols"
+      person_id: "10751"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Albert Popwell"
+      person_id: "2198"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "David Newman"
+      person_id: "22102"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Jack Nagle"
+      person_id: "50524"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Onna White"
+      person_id: "86080"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Parker Wilson"
+      person_id: "86745"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Peggy Murray"
+      person_id: "pbp-peggymurray"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Mary Dawson"
+      person_id: "pbp-marydawson"
+      character: "Diane"
+    - role: "Replacement Performer"
+      name: "Ian Martin"
+      person_id: "47939"
+      character: "Finian McLonergan"
+    - role: "Replacement Performer"
+      name: "James O'Neill"
+      person_id: "51990"
+      character: "Finian McLonergan"
+    - role: "Replacement Performer"
+      name: "PJ Kelly"
+      person_id: "86510"
+      character: "Finian McLonergan"
+    - role: "Replacement Performer"
+      name: "Joe Yule"
+      person_id: "pbp-joeyule"
+      character: "Finian McLonergan"
+    - role: "Replacement Performer"
+      name: "Elayne Richards"
+      person_id: "28942"
+      character: "Honey Lou"
+    - role: "Replacement Performer"
+      name: "Norma Jane Marlowe"
+      person_id: "85304"
+      character: "Jane"
+    - role: "Replacement Performer"
+      name: "Harry Townes"
+      person_id: "44464"
+      character: "Og"
+    - role: "Replacement Performer"
+      name: "Philip Truex"
+      person_id: "89864"
+      character: "Og; Og"
+    - role: "Replacement Performer"
+      name: "Regina Jouvin"
+      person_id: "pbp-reginajouvin"
+      character: "Other Child"
+    - role: "Replacement Performer"
+      name: "James Grimes"
+      person_id: "pbp-jamesgrimes"
+      character: "Other Child; Henry; Honey Lou"
+    - role: "Replacement Performer"
+      name: "Dorothy Claire"
+      person_id: "24948"
+      character: "Sharon McLonergan"
+    - role: "Replacement Performer"
+      name: "Nan Wynn"
+      person_id: "pbp-nanwynn"
+      character: "Sharon McLonergan"
+    - role: "Replacement Performer"
+      name: "Marijane Maricle"
+      person_id: "73802"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Morty Rappe"
+      person_id: "pbp-mortyrappe"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Thomas Reider"
+      person_id: "104725"
+      character: "Singer; 1st Deputy; 1st Sharecropper; 2nd Sharecropper; Mr. Shears"
+    - role: "Replacement Performer"
+      name: "Beryl Kaye"
+      person_id: "10120"
+      character: "Susan Mahoney"
+    - role: "Replacement Performer"
+      name: "Pearl Lang"
+      person_id: "88388"
+      character: "Susan Mahoney"
+    - role: "Replacement Performer"
+      name: "Eleanor Winter"
+      person_id: "29201"
+      character: "Tourist"
 box_office:
   source: null
   first_week: null
@@ -566,7 +1023,7 @@ awards:
     result: "won"
     recipient: "Max Meth"
     recipient_type: "person"
-    person_id: null
+    person_id: "77372"
     productions:
       - "Finian's Rainbow"
     production_ids:
@@ -580,11 +1037,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -622,6 +1077,7 @@ An elderly Irishman, Finian McLonergan, moves to the southern United States with
 | --- | --- |
 | Opened | 1947-01-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-10-02 |
 | Performances | 725 |
 | Intermissions | 1 |
@@ -638,21 +1094,38 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Deputy | Michael Ellis |
+| 1st Geologist; Dancer | Lucas Aco |
+| 1st Passion Pilgrim Gospeleer | Jerry Laws |
+| 1st Sharecropper | Alan Gilbert |
 | 1st Sharecropper | Alan Gilbert |
 | 2nd Deputy | Robert Eric Carlson |
+| 2nd Deputy; 2nd Sharecropper | Robert Eric Carlson |
+| 2nd Geologist | Nathaniel Dickerson |
 | 2nd Passion Pilgrim Gospeleer | Lorenzo Fuller |
+| 3rd Deputy | Harry Day |
 | 3rd Passion Pilgrim Gospeleer | Louis Sharp |
 | 3rd Sharecropper | Ralph Waldo Cummings |
+| 3rd Sharecropper; Singer | Ralph Waldo Cummings |
+| 4th Sharecropper; Singer | Maude Simmons |
 | Buzz Collins | Eddie Bruce |
+| Dancer | Vera McNichols |
 | Dancer | Cyprionne Gabel |
+| Dancer | Dorothy Tucker |
+| Dancer | Eddie Phillips |
 | Dancer | Edythe Udane |
+| Dancer | Eleanore Gregory |
+| Dancer | Erona Harris |
+| Dancer | Frank Neal |
+| Dancer | Gene Wilson |
 | Dancer | James Flash Riley |
 | Dancer | Ann Hutchinson |
 | Dancer | Ann Mitten |
+| Dancer | Kathleen Stanford |
 | Dancer | Kenneth Davis |
 | Dancer | Robert Billheimer |
 | Dancer | Roger Orhadieno |
 | Diane | Diane Woods |
+| Ensemble | Lyn Murray |
 | Ensemble | Lyn Murray Singers |
 | Ensemble/Other Roles | Bette Anderson |
 | Ensemble/Other Roles | Theodore Hines |
@@ -678,19 +1151,30 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Norma Jane Marlowe |
 | Finian McLonergan | Albert Sharpe |
 | Henry | Augustus Smith Jr. |
+| Henry | Augustus Smith Jr. |
+| Howard | William Greaves |
+| Jane | Jane Earle |
 | John | Coyal McMahan |
+| John; Singer | Roland Skinner |
+| Mr. Robust | Arthur Tell |
 | Mr. Shears | Dano |
+| Mr. Shears | Royal Dano |
 | Og | David Wayne |
 | Other Child | Elayne Richards |
+| Other Child | Norma Jane Marlowe |
 | Senator Billboard Rawkins | Robert Pitkin |
 | Sharon McLonergan | Ella Logan |
 | Sheriff | Tom McElhany |
+| Sherriff | Thomas McElhany |
+| Singer | Bette Anderson |
+| Singer | Theodore Hines |
 | Singer | Charles Dayton |
 | Singer | Dolores Martin |
 | Singer | Eleanor Winter |
 | Singer | Eve Lynn |
 | Singer | Helen Stanton |
 | Singer | Arlene Anderson |
+| Singer | Margaret Tynes |
 | Singer | Mimi Kelly |
 | Singer | Roland Skinner |
 | Sunny | Sonny Terry |
@@ -702,12 +1186,69 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Deputy; 1st Sharecropper; 2nd Sharecropper; Mr. Shears | Charles Dayton | Understudy/Swing |
+| 1st Passion Pilgrim Gospeleer; 3rd Passion Pilgrim Gospeleer; John | Coyal McMahan | Understudy/Swing |
+| 2nd Geologist; Howard | Theodore Hines | Understudy/Swing |
+| Buzz Collins; Senator Billboard Rawkins | Arthur Tell | Understudy/Swing |
+| Sheriff | Royal Dano | Understudy/Swing |
+| Susan Mahoney | Eleanore Gregory | Understudy/Swing |
+| Woody Mahoney | Larry Stewart | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Deputy; 1st Geologist | George Charles | Replacement Performer |
+| 1st Deputy; 1st Geologist; Og | Charles J. Davis | Replacement Performer |
+| 1st Sharecropper; Singer | Larry Stewart | Replacement Performer |
+| 2nd Deputy; 2nd Sharecropper; Singer; Mr. Robust | Brayton Lewis | Replacement Performer |
+| 2nd Geologist; Singer | William McDaniel | Replacement Performer |
+| 2nd Passion Pilgrim Gospeleer; Singer | Coyal McMahan | Replacement Performer |
+| 3rd Deputy; Dancer; Tourist | Louis Yetter | Replacement Performer |
+| 3rd Sharecropper | Bertha Powell | Replacement Performer |
+| 3rd Sharecropper | Maude Simmons | Replacement Performer |
+| 4th Sharecropper; Singer | Gene Tobin | Replacement Performer |
+| 4th Sharecropper; Singer | William Scully | Replacement Performer |
+| 5th Sharecropper; Singer; 5th Sharecropper | Sheila Guyse | Replacement Performer |
+| Dancer | Betty Nichols | Replacement Performer |
+| Dancer | Albert Popwell | Replacement Performer |
+| Dancer | David Newman | Replacement Performer |
+| Dancer | Jack Nagle | Replacement Performer |
+| Dancer | Onna White | Replacement Performer |
+| Dancer | Parker Wilson | Replacement Performer |
+| Dancer | Peggy Murray | Replacement Performer |
+| Diane | Mary Dawson | Replacement Performer |
+| Finian McLonergan | Ian Martin | Replacement Performer |
+| Finian McLonergan | James O'Neill | Replacement Performer |
+| Finian McLonergan | PJ Kelly | Replacement Performer |
+| Finian McLonergan | Joe Yule | Replacement Performer |
+| Honey Lou | Elayne Richards | Replacement Performer |
+| Jane | Norma Jane Marlowe | Replacement Performer |
+| Og | Harry Townes | Replacement Performer |
+| Og; Og | Philip Truex | Replacement Performer |
+| Other Child | Regina Jouvin | Replacement Performer |
+| Other Child; Henry; Honey Lou | James Grimes | Replacement Performer |
+| Sharon McLonergan | Dorothy Claire | Replacement Performer |
+| Sharon McLonergan | Nan Wynn | Replacement Performer |
+| Singer | Marijane Maricle | Replacement Performer |
+| Singer | Morty Rappe | Replacement Performer |
+| Singer; 1st Deputy; 1st Sharecropper; 2nd Sharecropper; Mr. Shears | Thomas Reider | Replacement Performer |
+| Susan Mahoney | Beryl Kaye | Replacement Performer |
+| Susan Mahoney | Pearl Lang | Replacement Performer |
+| Tourist | Eleanor Winter | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Vocal Arrangements | Ray Charles |
+| Associate Conductor | Joseph Benavente |
+| Conductor | Max Meth, Milton Rosenstock |
+| Musical Director | Milton Rosenstock |
+| Orchestrations | Don Walker, Robert Russell Bennett |
+| Vocal Arrangements | Lyn Murray |
 | associate conductor | Joseph Benavente |
 | conductor | Milton Rosenstock |
 | dance music arranger | Trude Rittman |
@@ -718,6 +1259,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Michael Kidd |
+| Director | Bretaigne Windust |
 | assistant to the director | Rosette Plesser |
 | choreographer | Michael Kidd |
 | director | Bretaigne Windust |
@@ -726,12 +1269,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Eleanore Goldsmith |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Eleanore Goldsmith |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant General Manager | Joseph Harris |
+| Company Manager | Michael Goldreyer |
+| General Manager | Charles Harris |
+| General Press Representative | Samuel J Friedman |
+| Press Assistant | Harvey B Sabinson |
+| Press Representative | Ted Goldsmith |
+| Producer | Lee Sabinson, William R Katzell |
 | assistant general manager | Joseph Harris |
 | company manager | Michael Goldreyer |
 | general manager | Charles Harris |
@@ -744,6 +1297,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | George Charles |
+| Production Stage Manager | James S Gelb |
+| Stage Manager | James Russo |
 | assistant stage manager | George Charles |
 | production stage manager | James Gelb |
 | stage manager | James Russo |
@@ -756,6 +1312,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Mielziner | John Harvey |
+| Book | EY Harburg, Fred Saidy |
+| Dance Arrangements | Trude Rittman |
+| Dance Captain | Frank Neal |
+| Lyrics | EY Harburg |
+| Music | Burton Lane |
+| Musical Contractor | Philip Palmer |
 | adaptation | "US" Charlotte Moore |
 | assistant to mr. mielziner | John Harvey |
 | dance captain | Frank Neal |
@@ -798,13 +1361,12 @@ The sharecroppers begin unpacking extravagant gifts to themselves from their new
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

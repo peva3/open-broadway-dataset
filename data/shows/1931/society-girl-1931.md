@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1931-12-30"
       end: null
@@ -115,8 +115,15 @@ people:
       role: "director (staging)"
       name: "Stanley Logan"
       person_id: "100915"
+    - department: "direction"
+      role: "Staging"
+      name: "Stanley Logan"
+      person_id: "100915"
   producers:
     - role: "producer"
+      name: "William Brandt"
+      person_id: "110293"
+    - role: "Producer"
       name: "William Brandt"
       person_id: "110293"
   crew: []
@@ -177,7 +184,7 @@ sources:
 
 # Society Girl
 
-*Original play · opened 30 December 1931 at the Booth Theatre (Broadway), New York*
+*Original play · opened 30 December 1931 at the Booth Theatre, New York*
 
 ## Run
 
@@ -185,11 +192,12 @@ sources:
 | --- | --- |
 | Opened | 1931-12-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -218,6 +226,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -226,6 +238,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Stanley Logan |
 | director (staging) | Stanley Logan |
 
 ## Design
@@ -236,6 +249,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | William Brandt |
 | producer | William Brandt |
 
 ## Stage Crew
@@ -250,6 +264,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Larkin Jr. |
 | playwright | John Larkin Jr. |
 
 ## Box Office

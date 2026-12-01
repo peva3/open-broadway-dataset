@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-04-27"
   opening: "1976-05-13"
   closing: "1976-05-16"
 counts:
-  previews: null
+  previews: 18
   performances: 5
   intermissions: 0
 runtime_minutes: null
@@ -170,7 +170,76 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "A Stranger; Clarence"
+      performer: "Tom Flagg"
+      person_id: "105388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lacy Underwood; McNally"
+      performer: "J J Quinn"
+      person_id: "49546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mahogany Brown"
+      performer: "Shev Rodgers"
+      person_id: "99853"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Betsey-No-Name"
+      performer: "Tricia O'Neil"
+      person_id: "106165"
+      covers: null
+      start: null
+      end: null
+    - character: "Jesse Lymburner"
+      performer: "Robert Anthony"
+      person_id: "93697"
+      covers: null
+      start: null
+      end: null
+    - character: "Virgil Biggers"
+      performer: "James Carrington"
+      person_id: "51316"
+      covers: null
+      start: null
+      end: null
+    - character: "Judah Lymburner"
+      performer: "Donnie Kehr"
+      person_id: "24494"
+      covers: null
+      start: null
+      end: null
+    - character: "Clarence; Lacy Underwood; McNally; Muley; Quince; Tumbleweed"
+      performer: "Val Mayer"
+      person_id: "106533"
+      covers: null
+      start: null
+      end: null
+    - character: "A Stranger"
+      performer: "J J Quinn"
+      person_id: "49546"
+      covers: null
+      start: null
+      end: null
+    - character: "William F. P. Morgan"
+      performer: "Ben Slack"
+      person_id: "9300"
+      covers: null
+      start: null
+      end: null
+    - character: "Alkali; Barney-One-Ball; Frankie Scruggs; Freddie Scruggs; Kettle-Belly; Mahogany Brown"
+      performer: "John Stewart"
+      person_id: "58610"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -178,8 +247,20 @@ people:
       role: "composer (incidental music)"
       name: "Dan Goggin"
       person_id: "20651"
+    - department: "music"
+      role: "Composer of Title Song"
+      name: "Ronee Blakely"
+      person_id: "pbp-roneeblakely"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Dan Goggin"
+      person_id: "20651"
     - department: "direction"
       role: "director"
+      name: "Robert Drivas"
+      person_id: "94004"
+    - department: "direction"
+      role: "Director"
       name: "Robert Drivas"
       person_id: "94004"
     - department: "design"
@@ -198,8 +279,33 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Hair Design"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Gladys Nederlander"
+      person_id: "40848"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
@@ -209,6 +315,12 @@ people:
     - role: "stage manager"
       name: "Valentine Mayer"
       person_id: "106562"
+    - role: "Stage Manager"
+      name: "Val Mayer"
+      person_id: "106533"
+    - role: "Assistant Stage Manager"
+      name: "John Stewart"
+      person_id: "58610"
   orchestra: []
   replacements: []
 box_office:
@@ -240,11 +352,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -282,7 +391,8 @@ Legend was nominated for the Drama Desk Award for Outstanding Lighting Design (T
 | Field | Value |
 | --- | --- |
 | Opened | 1976-05-13 |
-| Previewed from | — |
+| Previewed from | 1976-04-27 |
+| Previews | 18 |
 | Closed | 1976-05-16 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -299,6 +409,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Stranger | Tom Flagg |
+| A Stranger; Clarence | Tom Flagg |
 | Alkali | Ben Slack |
 | Barney-One-Ball | Ron Max |
 | Betsey-No-Name | Tricia O'Neil |
@@ -310,7 +421,9 @@ No pre-Broadway engagement recorded.
 | Judah Lymburner | Donald Kehr |
 | Judah Lymburner | George Parry |
 | Kettle-Belly | Bill McIntyre |
+| Lacy Underwood; McNally | J J Quinn |
 | Mahogany Brown | Chev Rodgers |
+| Mahogany Brown | Shev Rodgers |
 | McNally | J J Quinn |
 | Muley | Munson Hicks |
 | Quince | Robert Anthony |
@@ -323,24 +436,44 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Stranger | J J Quinn | Understudy/Swing |
+| Alkali; Barney-One-Ball; Frankie Scruggs; Freddie Scruggs; Kettle-Belly; Mahogany Brown | John Stewart | Understudy/Swing |
+| Betsey-No-Name | Tricia O'Neil | Understudy/Swing |
+| Clarence; Lacy Underwood; McNally; Muley; Quince; Tumbleweed | Val Mayer | Understudy/Swing |
+| Jesse Lymburner | Robert Anthony | Understudy/Swing |
+| Judah Lymburner | Donnie Kehr | Understudy/Swing |
+| Virgil Biggers | James Carrington | Understudy/Swing |
+| William F. P. Morgan | Ben Slack | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer of Title Song | Ronee Blakely |
+| Incidental Music | Dan Goggin |
 | composer (incidental music) | Dan Goggin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Drivas |
 | director | Robert Drivas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Hair Design | Lyn Quiyou |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Santo Loquasto |
 | costume designer | Florence Klotz |
 | hair designer | Lyn Quiyou |
 | lighting designer | Thomas Skelton |
@@ -350,6 +483,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting | Terry Fay |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Betty Lee Hunt Associates, Inc. |
+| Producer | Gladys Nederlander, Roger L Stevens, The John F. Kennedy Center for the Performing Arts |
 | advertising | Lawrence Weiner And Associates |
 | casting | Terry Fay |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -360,6 +498,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Stewart |
+| Stage Manager | Val Mayer |
 | assistant stage manager | John Stewart |
 | stage manager | Valentine Mayer |
 
@@ -371,6 +511,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Contractor | Martin Grupp |
+| Production Supervisor | Larry Forde |
+| Writer | Samuel Taylor |
 | music contractor | Martin Grupp |
 | playwright | Samuel Taylor |
 | production supervisor | Larry Forde |
@@ -394,8 +537,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -403,7 +544,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

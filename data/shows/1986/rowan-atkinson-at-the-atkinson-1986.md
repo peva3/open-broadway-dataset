@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-10-06"
   opening: "1986-10-14"
   closing: "1986-10-18"
 counts:
-  previews: null
+  previews: 7
   performances: 7
   intermissions: 0
 runtime_minutes: null
@@ -56,8 +56,20 @@ people:
       role: "musical director"
       name: "Steven Margoshes"
       person_id: "101686"
+    - department: "music"
+      role: "Musical Director"
+      name: "Steve Margoshes"
+      person_id: "101546"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Howard Goodall"
+      person_id: "47415"
     - department: "direction"
       role: "director"
+      name: "Mike Ockrent"
+      person_id: "79629"
+    - department: "direction"
+      role: "Director"
       name: "Mike Ockrent"
       person_id: "79629"
     - department: "design"
@@ -72,6 +84,18 @@ people:
       role: "scenic designer"
       name: "Will Bowen"
       person_id: "109926"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Bowen"
+      person_id: "110280"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
   producers:
     - role: "producer"
       name: "Arthur Cantor"
@@ -79,8 +103,14 @@ people:
     - role: "producer (in association with)"
       name: "Peter Wilson"
       person_id: "89482"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
   crew:
     - role: "stage manager"
+      name: "John Handy"
+      person_id: "57653"
+    - role: "Stage Manager"
       name: "John Handy"
       person_id: "57653"
   orchestra:
@@ -89,6 +119,14 @@ people:
       person_id: "83101"
       chair: null
     - instrument: "saxophone"
+      performer: "Roger Rosenberg"
+      person_id: "95458"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Myles Chase"
+      person_id: "83101"
+      chair: null
+    - instrument: "Saxophone"
       performer: "Roger Rosenberg"
       person_id: "95458"
       chair: null
@@ -135,7 +173,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -163,7 +200,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1986-10-14 |
-| Previewed from | — |
+| Previewed from | 1986-10-06 |
+| Previews | 7 |
 | Closed | 1986-10-18 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -188,10 +226,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Howard Goodall |
+| Musical Director | Steve Margoshes |
 | composer (incidental music) | Howard Goodall |
 | musical director | Steven Margoshes |
 
@@ -199,12 +243,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mike Ockrent |
 | director | Mike Ockrent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Mark Henderson |
+| Scenic Design | William Bowen |
+| Sound Design | Tony Meola |
 | lighting designer | Mark Henderson |
 | scenic designer | Will Bowen |
 | sound designer | Tony Meola |
@@ -213,6 +261,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Golden Group |
+| Company Manager | Alexander Fraser |
+| General Manager | Alexander Fraser |
+| Press Representative | Arthur Cantor Associates |
+| Producer | Arthur Cantor |
 | advertising | The Golden Group |
 | general manager | Alexander Fraser |
 | press representative | Arthur Cantor Associates |
@@ -223,12 +276,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | John Handy |
 | stage manager | John Handy |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Keyboards | Myles Chase |
+| Saxophone | Roger Rosenberg |
 | keyboards | Myles Chase |
 | saxophone | Roger Rosenberg |
 
@@ -236,6 +292,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Caroline Hirsch, Peter Wilson, Tony Aljoe |
+| Production Supervisor | Mitchell Erickson |
+| Technical Supervisor | Peter Fulbright |
+| The "Schoolmaster" monologue was written by | Richard Sparks |
+| Writer | Ben Elton, Richard Curtis, Rowan Atkinson |
 | playwright | Ben Elton |
 | production supervisor | Mitchell Erickson |
 | technical supervisor | Peter Fulbright |
@@ -272,7 +333,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

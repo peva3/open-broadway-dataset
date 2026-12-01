@@ -121,7 +121,79 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Inspector Fry; Doctor"
+      performer: "Jeremy Crutchley"
+      person_id: "pbp-jeremycrutchley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hennessy"
+      performer: "Josh Goulding"
+      person_id: "pbp-joshgoulding"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albert"
+      performer: "John Hodgkinson"
+      person_id: "82762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill; Guard"
+      performer: "Richard Hollis"
+      person_id: "92825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur; Governor"
+      performer: "John Horton"
+      person_id: "57750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie; Guard"
+      performer: "Ryan Pope"
+      person_id: "pbp-ryanpope"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Hennessey; Mooney; Clegg"
+      performer: "Sebastian Beacon"
+      person_id: "99183"
+      covers: null
+      start: null
+      end: null
+    - character: "Inspector Fry/Doctor; Charlie/Guard; Bill/Guard; Albert"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice; Shirley"
+      performer: "Katie Fabel"
+      person_id: "62753"
+      covers: null
+      start: null
+      end: null
+    - character: "Syd"
+      performer: "Richard Hollis"
+      person_id: "92825"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry; Arthur/Governor; Albert"
+      performer: "Colin McPhillamy"
+      person_id: "19332"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -133,6 +205,26 @@ people:
       role: "director"
       name: "Matthew Dunster"
       person_id: "76684"
+    - department: "direction"
+      role: "Director"
+      name: "Matthew Dunster"
+      person_id: "76684"
+    - department: "direction"
+      role: "UK Casting Director"
+      name: "Amy Ball"
+      person_id: "4335"
+    - department: "direction"
+      role: "US Casting Director"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - department: "direction"
+      role: "US Casting Director"
+      name: "Adam Caldwell"
+      person_id: "760"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Gabriel Vega Weissman"
+      person_id: "pbp-gabrielvegaweissman"
     - department: "design"
       role: "scenic designer"
       name: "Anna Fleischle"
@@ -145,8 +237,97 @@ people:
       role: "lighting designer"
       name: "Joshua Demonta Carr"
       person_id: "60349"
-  producers: []
-  crew: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Anna Fleischle"
+      person_id: "5549"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anna Fleischle"
+      person_id: "5549"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Joshua Carr"
+      person_id: "pbp-joshuacarr"
+    - department: "design"
+      role: "Sound Design"
+      name: "Autograph"
+      person_id: "pbp-autograph"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Frank J. Oliva"
+      person_id: "pbp-frankjoliva"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Mike Kaukl"
+      person_id: "pbp-mikekaukl"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Barbara Erin Chambers"
+      person_id: "pbp-barbaraerinchambers"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ken Wills"
+      person_id: "pbp-kenwills"
+  producers:
+    - role: "Producer"
+      name: "Robert Fox"
+      person_id: "pbp-robertfox"
+    - role: "Producer"
+      name: "Jean Doumanian"
+      person_id: "pbp-jeandoumanian"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Craig Balsam"
+      person_id: "pbp-craigbalsam"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Producer"
+      name: "Richard Fishman"
+      person_id: "pbp-richardfishman"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Jamie deRoy/Sandy Robertson"
+      person_id: "pbp-jamiederoysandyrobertson"
+    - role: "Producer"
+      name: "Patrick Myles/Alexander \"Sandy\" Marshall"
+      person_id: "pbp-patrickmylesalexandersandymarshall"
+    - role: "Producer"
+      name: "M. Kilburg Reedy/Excelsior Entertainment"
+      person_id: "pbp-mkilburgreedyexcelsiorentertainment"
+    - role: "Producer"
+      name: "Atlantic Theater Company"
+      person_id: "pbp-atlantictheatercompany"
+    - role: "Producer"
+      name: "The Royal Court Theatre"
+      person_id: "pbp-theroyalcourttheatre"
+    - role: "Associate Producer"
+      name: "Susie Graves"
+      person_id: "pbp-susiegraves"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Scott Taylor Rollison"
+      person_id: "99072"
+    - role: "Stage Manager"
+      name: "Hannah Sullivan"
+      person_id: "pbp-hannahsullivan"
   orchestra: []
   replacements: []
 box_office:
@@ -187,12 +368,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -229,6 +408,7 @@ The play was directed by Matthew Dunster, designed by Anna Fleischle, and featur
 | --- | --- |
 | Opened | 2020-03-11 |
 | Previewed from | 2020-02-28 |
+| Previews | unknown |
 | Closed | 2020-03-11 |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -244,11 +424,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Albert | John Hodgkinson |
 | Alice | Tracie Bennett |
 | Arthur | John Horton |
+| Arthur; Governor | John Horton |
 | Bill | Richard Hollis |
+| Bill; Guard | Richard Hollis |
+| Charlie; Guard | Ryan Pope |
 | Clegg | Owen Campbell |
 | Harry | Mark Addy |
+| Hennessy | Josh Goulding |
+| Inspector Fry; Doctor | Jeremy Crutchley |
 | Mooney | Dan Stevens |
 | Performer | Colin McPhillamy |
 | Performer | Katie Fabel |
@@ -262,7 +448,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice; Shirley | Katie Fabel | Understudy/Swing |
+| Harry; Arthur/Governor; Albert | Colin McPhillamy | Understudy/Swing |
+| Hennessey; Mooney; Clegg | Sebastian Beacon | Understudy/Swing |
+| Inspector Fry/Doctor; Charlie/Guard; Bill/Guard; Albert | Peter Bradbury | Understudy/Swing |
+| Syd | Richard Hollis | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -272,6 +468,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Gabriel Vega Weissman |
+| Director | Matthew Dunster |
+| UK Casting Director | Amy Ball |
+| US Casting Director | Adam Caldwell, Telsey + Company |
 | director | Matthew Dunster |
 | fight choreographer | J David Brimmer |
 
@@ -279,17 +479,36 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Mike Kaukl |
+| Associate Costume Designer | Barbara Erin Chambers |
+| Associate Lighting Designer | Ken Wills |
+| Associate Scenic Design | Frank J. Oliva |
+| Costume Design | Anna Fleischle |
+| Lighting Design | Joshua Carr |
+| Scenic Design | Anna Fleischle |
+| Sound Design | Autograph |
 | lighting designer | Joshua Demonta Carr |
 | scenic designer | Anna Fleischle |
 | sound designer | Ian Dickinson |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | RPM |
+| Associate General Manager | Kate Egan, Lisa Jaeger, Mattea Cogliano-Benedict, Michael Demniak |
+| Associate Producer | Susie Graves |
+| Company Manager | Joel Glassman |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Colgan McNeil, Matt Polk, Molly Wyatt |
+| Producer | Atlantic Theater Company, Craig Balsam, David Mirvish, Elizabeth I McCann, Jamie deRoy/Sandy Robertson, Jean Doumanian, John Gore Organization, Jon B Platt, Len Blavatnik, M. Kilburg Reedy/Excelsior Entertainment, Patrick Myles/Alexander "Sandy" Marshall, Richard Fishman, Robert Fox, Stephanie P McClelland, The Royal Court Theatre, The Shubert Organization |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Scott Taylor Rollison |
+| Stage Manager | Hannah Sullivan |
 
 ## Orchestra
 
@@ -299,6 +518,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Captain | Sebastian Beacon |
+| General Management | Bespoke Theatricals |
+| Playwright | Martin McDonagh |
+| Production Management | Hudson Theatrical Associates |
 | author | Martin McDonagh |
 | dialects | Stephen Gabis |
 
@@ -334,14 +557,11 @@ Over the next day or so, Mooney toys with Harry and leads him and his wife to be
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

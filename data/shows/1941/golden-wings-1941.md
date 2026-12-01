@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1941-12-08"
       end: "1941-12-12"
@@ -157,11 +157,22 @@ people:
       role: "director (staging)"
       name: "Robert Milton"
       person_id: "94552"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Milton"
+      person_id: "94552"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "Producer"
+      name: "Robert Milton"
+      person_id: "94552"
   crew: []
   orchestra: []
   replacements: []
@@ -223,7 +234,7 @@ sources:
 
 # Golden Wings
 
-*Original play · opened 08 December 1941 at the Cort Theatre (Broadway), New York*
+*Original play · opened 08 December 1941 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -235,11 +246,12 @@ Golden Wings is the debut extended play by German singer Zoe Wees. It was releas
 | --- | --- |
 | Opened | 1941-12-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-12-12 |
 | Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -274,6 +286,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -282,17 +298,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Milton |
 | director (staging) | Robert Milton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Robert Milton |
 
 ## Stage Crew
 
@@ -306,6 +326,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Guy Bolton, William Jay |
 | playwright | William Jay |
 
 ## Box Office

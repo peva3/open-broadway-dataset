@@ -72,6 +72,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Diana Fletcher"
+      performer: "Ann Lee"
+      person_id: "pbp-annlee"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -84,12 +91,34 @@ people:
       role: "publicity director"
       name: "Joseph Heidt"
       person_id: "59664"
+    - department: "direction"
+      role: "Director"
+      name: "Alfred Lunt"
+      person_id: "3008"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Joseph Heidt"
+      person_id: "90523"
+    - department: "direction"
+      role: "Associate Publicity Director"
+      name: "Peggy Phillips"
+      person_id: "88661"
     - department: "design"
       role: "scenic designer"
       name: "Robert Davison"
       person_id: "93965"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Davison"
+      person_id: "93965"
   producers:
     - role: "producer"
+      name: "John C Wilson"
+      person_id: "57054"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
       name: "John C Wilson"
       person_id: "57054"
   crew:
@@ -99,6 +128,15 @@ people:
     - role: "production manager"
       name: "Martin Manulis"
       person_id: "75312"
+    - role: "Production Manager"
+      name: "Martin Manulis"
+      person_id: "75312"
+    - role: "Stage Manager"
+      name: "Charva Chester"
+      person_id: "17421"
+    - role: "Stage Manager"
+      name: "Charles Bowden"
+      person_id: "15994"
   orchestra: []
   replacements: []
 box_office:
@@ -172,6 +210,7 @@ The play's first documented performance was in 1602. There is an instrumental pi
 | --- | --- |
 | Opened | 1946-01-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-05-31 |
 | Performances | 482 |
 | Intermissions | 0 |
@@ -187,6 +226,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Diana Fletcher | Ann Lee |
 | Michael Brown | Dick Van Patten |
 | Miss Dell | Esther Mitchell |
 | Miss Wentworth | Marie Paxton |
@@ -200,6 +240,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -208,6 +252,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Publicity Director | Peggy Phillips |
+| Director | Alfred Lunt |
+| Publicity Director | Joseph Heidt |
 | director | Alfred Lunt |
 | publicity director | Joseph Heidt |
 
@@ -215,12 +262,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Robert Davison |
 | scenic designer | Robert Davison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lawrence Farrell |
+| General Manager | C Edwin Knill |
+| Producer | John C Wilson, The Theatre Guild |
 | company manager | Lawrence Farrell |
 | general manager | C Edwin Knill |
 | producer | John C Wilson |
@@ -229,6 +280,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Martin Manulis |
+| Stage Manager | Charles Bowden, Charva Chester |
 | production manager | Martin Manulis |
 | stage manager | Charva Chester |
 
@@ -240,6 +293,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Miss Fotanne's Dresses | Molyneux |
+| Writer | Terence Rattigan |
 | playwright | Terence Rattigan |
 
 ## Box Office

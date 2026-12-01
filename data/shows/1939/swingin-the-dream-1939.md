@@ -744,7 +744,83 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Starveling/Moon"
+      performer: "Nicodemus"
+      person_id: "pbp-nicodemus"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cupid; Specialty Dancer"
+      performer: "Bill Bailey"
+      person_id: "11030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snug/Lion"
+      performer: "Gerald De La Fontaine"
+      person_id: "pbp-geralddelafontaine"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crimson"
+      performer: "Catherine Laughlin"
+      person_id: "15404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quince"
+      performer: "Moms Mabley"
+      person_id: "pbp-momsmabley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Deep River Boys"
+      person_id: "pbp-thedeepriverboys"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Pixie"
+      performer: "Dorothy Dandridge"
+      person_id: "pbp-dorothydandridge"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Anthony Fleming"
+      person_id: "pbp-anthonyfleming"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "King Johnson"
+      person_id: "pbp-kingjohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Anne Johnson"
+      person_id: "pbp-annejohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing Choir"
+      performer: "Lyn Murray"
+      person_id: "70363"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -768,6 +844,38 @@ people:
       role: "lyricist"
       name: "Willie Spotswood"
       person_id: "111780"
+    - department: "music"
+      role: "Musical Director"
+      name: "Don Voorhees"
+      person_id: "24131"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Benny Goodman"
+      person_id: "9499"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Phil Wall"
+      person_id: "89636"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Herb Guigley"
+      person_id: "pbp-herbguigley"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ardon Cornwell"
+      person_id: "pbp-ardoncornwell"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Fletcher Henderson"
+      person_id: "pbp-fletcherhenderson"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Don Voorhees"
+      person_id: "24131"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Lyn Murray"
+      person_id: "70363"
     - department: "direction"
       role: "director (staging)"
       name: "Erik Charell"
@@ -776,14 +884,33 @@ people:
       role: "director (dialogue director)"
       name: "Philip Loeb"
       person_id: "89777"
+    - department: "direction"
+      role: "Staging"
+      name: "Erik Charell"
+      person_id: "31334"
     - department: "design"
       role: "scenic designer"
+      name: "Walter Jagemann"
+      person_id: "109134"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Andrews"
+      person_id: "46516"
+    - department: "design"
+      role: "Costume Design"
+      name: "Herbert Andrews"
+      person_id: "46516"
+    - department: "design"
+      role: "Scenic Design"
       name: "Walter Jagemann"
       person_id: "109134"
   producers:
     - role: "producer (in association with)"
       name: "Jean Rodney"
       person_id: "53728"
+    - role: "Producer"
+      name: "Erik Charell"
+      person_id: "31334"
   crew: []
   orchestra: []
   replacements: []
@@ -816,12 +943,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -849,6 +974,7 @@ sources:
 | --- | --- |
 | Opened | 1939-11-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-12-09 |
 | Performances | 13 |
 | Intermissions | 1 |
@@ -879,8 +1005,10 @@ No pre-Broadway engagement recorded.
 | Child | Randolph Willis |
 | Child | Raymond Harrison |
 | Cornelius | Thomas Coley |
+| Crimson | Catherine Laughlin |
 | Crimson | Catheryn Laughlin |
 | Cupid | Bill Bailey |
+| Cupid; Specialty Dancer | Bill Bailey |
 | Dancer | Al Bledger |
 | Dancer | Clemie Collinwood |
 | Dancer | Cleo Law |
@@ -897,6 +1025,8 @@ No pre-Broadway engagement recorded.
 | Dancer | Raymond Saunders |
 | Dancer | Ruby Richards |
 | Dancer | Bernice Willis |
+| Dancer | Anthony Fleming |
+| Dancer | King Johnson |
 | Drummer Boy | Sunny Payne |
 | Egbert | George Le Soir |
 | First Pixie | Vivian Dandridge |
@@ -928,15 +1058,19 @@ No pre-Broadway engagement recorded.
 | Jitterbugger | Beatrice Elam |
 | Jitterbugger | Richard Bess |
 | Jitterbugger | Samuel Pierce |
+| Jitterbugger | Anne Johnson |
 | Majordomo | Herman Green |
 | Oberon | Juan Hernandez |
 | Peaceful Pearl | Alberta Perkins |
 | Performer | The Dandridge Sisters |
 | Performer | The Rhythmettes |
 | Performer | Lyn Murray Singers |
+| Performer | The Deep River Boys |
 | Polly | Ruth Ford |
 | Puck | Butterfly McQueen |
 | Quince | Jackie Mabley |
+| Quince | Moms Mabley |
+| Second Pixie | Dorothy Dandridge |
 | Singer | Vernon Gardner |
 | Singer | Warren Coleman |
 | Singer | Winnie Scott |
@@ -963,6 +1097,8 @@ No pre-Broadway engagement recorded.
 | Singer | Belle Powell |
 | Snout/Wall | Troy Brown |
 | Snug/Lion | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Snug/Lion | Gerald De La Fontaine |
+| Starveling/Moon | Nicodemus |
 | Theodore | Joseph Holland |
 | Third Pixie | Etta Dandridge |
 | Titania | Maxine Sullivan |
@@ -971,12 +1107,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing Choir | Lyn Murray | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Don Voorhees |
+| Musical Supervisor | Benny Goodman, Don Voorhees |
+| Orchestrator | Ardon Cornwell, Fletcher Henderson, Herb Guigley, Phil Wall |
+| Vocal Arrangements | Lyn Murray |
 | composer | Jimmy Van+Heusen |
 | lyricist | Willie Spotswood |
 | musical supervisor | Don Voorhees |
@@ -987,6 +1133,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Erik Charell |
 | director (dialogue director) | Philip Loeb |
 | director (staging) | Erik Charell |
 
@@ -994,12 +1141,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Herbert Andrews |
+| Scenic Design | Herbert Andrews, Walter Jagemann |
 | scenic designer | Walter Jagemann |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Erik Charell |
 | producer (in association with) | Jean Rodney |
 
 ## Stage Crew
@@ -1014,6 +1164,52 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "A Midsummer Night's Dream" | William Shakespeare |
+| Book | Erik Charell, Gilbert Seldes |
+| Dances | Agnes de+Mille |
+| Direction of Dialogue | Philip Loeb |
+| Jitterbugs | Herbert White |
+| Lyrics | Eddie de Lange |
+| Lyrics for "Ain't Misbehavin'" and "Christopher Columbus" | Andy Razaf |
+| Lyrics for "Dinah" | Joseph Young, Samuel M. Lewis |
+| Lyrics for "Down by the Old Mill Stream" | Tell Taylor |
+| Lyrics for "Hold Tight-Hold Tight" | Edward Robinson, Jerry Brandow, Leonard Kent, Leonard Ware, Willie Spotswood |
+| Lyrics for "I Can't Give You Anything But Love" | Dorothy Fields |
+| Lyrics for "Jeepers Creepers" | Johnny Mercer |
+| Lyrics for "Moonglow" | Eddie de Lange, Irving Mills, Will Hudson |
+| Lyrics for "My Melancholy Baby" | George A. Norton |
+| Lyrics for "Oh, You Crazy Moon" | Johnny Burke |
+| Lyrics for "Ol' Man Mose" | Zilner T. Randolph |
+| Lyrics for "Rose Room" | Harry Williams |
+| Lyrics for "St. Louis Blues" | W. C. Handy |
+| Lyrics for "Sugarfoot Stomp" | Walter Melrose |
+| Lyrics for "The Flat Foot Floogie" | Bud Green, Slam Stewart, Slim Gaillard |
+| Lyrics for "Way Down Younder in New Orleans" | Larry Clinton |
+| Music | James Van+Heusen |
+| Music for "Ain't Misbehavin'" | Harry Brooks, Thomas "Fats" Waller |
+| Music for "Big John's Special" | Horace Henderson |
+| Music for "Christopher Columbus" | Leon Berry |
+| Music for "Dinah" | Harry Akst |
+| Music for "Down by the Old Mill Stream" | Tell Taylor |
+| Music for "Flying Home" | Lionel Hampton |
+| Music for "Hold Tight-Hold Tight" | Edward Robinson, Jerry Brandow, Leonard Kent, Leonard Ware, Willie Spotswood |
+| Music for "I Can't Give You Anything But Love" | Jimmy Hugh |
+| Music for "Jeepers Creepers" | Harry Warren |
+| Music for "Jumpin' at the Woodside" | Count Basie |
+| Music for "Moonglow" | Eddie de Lange, Irving Mills, Will Hudson |
+| Music for "My Melancholy Baby" | Ernie Burnett |
+| Music for "Oh, You Crazy Moon" | James Van+Heusen |
+| Music for "Ol' Man Mose" | Louis Armstrong |
+| Music for "Pick-a-Rib," "Rachel's Dream" and "Flying Home" | Benny Goodman |
+| Music for "Rose Room" | Art Hickman |
+| Music for "St. Louis Blues" | W. C. Handy |
+| Music for "Sugarfood Stomp" | Joseph Oliver |
+| Music for "The Flat Foot Floogie" | Bud Green, Slam Stewart, Slim Gaillard |
+| Music for "Way Down Younder in New Orleans" | Larry Clinton |
+| Music for "Wedding March" | Felix Mendelssohn |
+| Musician | Bud Freeman, The Benny Goodman Sextet |
+| Produced in Association With | Jean Rodney |
+| Scenery Based on Cartoons | Walt Disney |
 | musician | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -1035,7 +1231,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -1044,7 +1239,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

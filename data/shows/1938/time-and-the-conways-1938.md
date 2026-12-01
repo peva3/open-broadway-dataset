@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-01-03"
-  closing: null
+  closing: "1938-01-29"
 counts:
   previews: null
   performances: 32
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1938-01-03"
-      end: null
+      end: "1938-01-29"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Conway"
+      performer: "Dame Sybil Thorndike"
+      person_id: "pbp-damesybilthorndike"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -112,8 +119,16 @@ people:
       role: "director"
       name: "Irene Hentschel"
       person_id: "48465"
+    - department: "direction"
+      role: "Director"
+      name: "Irene Hentschel"
+      person_id: "48465"
     - department: "design"
       role: "scenic designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Scenic Design"
       name: "P Dodd Ackerman"
       person_id: "86450"
   producers:
@@ -123,6 +138,9 @@ people:
     - role: "producer (in association with)"
       name: "Jean V Grombach"
       person_id: "53786"
+    - role: "Producer"
+      name: "Crosby Gaige"
+      person_id: "20060"
   crew:
     - role: "stage manager"
       name: "Osmund Willson"
@@ -130,77 +148,28 @@ people:
     - role: "assistant stage manager"
       name: "Stuart Warrington"
       person_id: "101881"
+    - role: "Stage Manager"
+      name: "Osmund Willson"
+      person_id: "86288"
+    - role: "Assistant Stage Manager"
+      name: "Stuart Warrington"
+      person_id: "101881"
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2017-09-17"
-  last_week: "2017-11-26"
-  weeks: 11
-  total_gross: 3148686
-  total_attendance: 49620
-  total_performances: 56
-  average_ticket: 63.46
-  average_capacity_pct: 81.4
-  best_week: "2017-11-12"
-  best_week_gross: 356453
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2017-09-17"
-      gross: 92816
-      attendance: 1772
-      capacity_pct: 80.47
-      performances: 0
-    - week: "2017-09-24"
-      gross: 264917
-      attendance: 4605
-      capacity_pct: 78.42
-      performances: 0
-    - week: "2017-10-01"
-      gross: 297651
-      attendance: 4805
-      capacity_pct: 81.83
-      performances: 0
-    - week: "2017-10-08"
-      gross: 319859
-      attendance: 5342
-      capacity_pct: 90.97
-      performances: 0
-    - week: "2017-10-15"
-      gross: 294510
-      attendance: 5384
-      capacity_pct: 91.69
-      performances: 8
-    - week: "2017-10-22"
-      gross: 356265
-      attendance: 4833
-      capacity_pct: 82.31
-      performances: 8
-    - week: "2017-10-29"
-      gross: 321439
-      attendance: 4589
-      capacity_pct: 78.15
-      performances: 8
-    - week: "2017-11-05"
-      gross: 294551
-      attendance: 4435
-      capacity_pct: 75.53
-      performances: 8
-    - week: "2017-11-12"
-      gross: 356453
-      attendance: 4929
-      capacity_pct: 83.94
-      performances: 8
-    - week: "2017-11-19"
-      gross: 294747
-      attendance: 4908
-      capacity_pct: 83.58
-      performances: 8
-    - week: "2017-11-26"
-      gross: 255478
-      attendance: 4018
-      capacity_pct: 68.43
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Time and the Conways"
   url: "https://en.wikipedia.org/wiki/Time_and_the_Conways"
@@ -217,11 +186,12 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -238,9 +208,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Time and the Conways
@@ -258,12 +225,13 @@ In 1947 the script was re-published in a Pan Books paperback titled Three Time-P
 | --- | --- |
 | Opened | 1938-01-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-01-29 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -282,6 +250,7 @@ No pre-Broadway engagement recorded.
 | Kay | Jessica Tandy |
 | Madge | Joan Henley |
 | Mrs. Conway | Sybil Thorndike |
+| Mrs. Conway | Dame Sybil Thorndike |
 | Robin | Christopher Quest |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -289,6 +258,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -300,18 +273,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Irene Hentschel |
 | director | Irene Hentschel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Mack Hilliard |
+| Press Representative | Bernard Sobel |
+| Producer | Crosby Gaige |
 | business manager | Mack Hilliard |
 | press representative | Bernard Sobel |
 | producer (crosby gaige, inc.) | Crosby Gaige |
@@ -321,6 +299,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Stuart Warrington |
+| Stage Manager | Osmund Willson |
 | assistant stage manager | Stuart Warrington |
 | stage manager | Osmund Willson |
 
@@ -332,24 +312,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Frank Ventre |
+| Produced in Association with | George Greening, Jean V Grombach |
+| Writer | JB Priestley |
 | playwright | JB Priestley |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 11 |
-| First report | 2017-09-17 |
-| Last report | 2017-11-26 |
-| Total gross | $3,148,686 |
-| Paid attendance | 49,620 |
-| Reported performances | 56 |
-| Average ticket | $63.46 |
-| Average capacity | 81.4% |
-| Best week | 2017-11-12 · $356,453 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -368,18 +338,17 @@ Act Three returns us to 1919 and we see how the seeds of the downfall of the Con
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Time and the Conways](https://en.wikipedia.org/wiki/Time_and_the_Conways) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

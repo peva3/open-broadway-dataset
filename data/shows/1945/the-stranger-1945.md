@@ -100,12 +100,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jean Prunier"
+      performer: "Alfred A Hesse"
+      person_id: "2855"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Shepard Traube"
+      person_id: "99749"
+    - department: "direction"
+      role: "Staging"
       name: "Shepard Traube"
       person_id: "99749"
     - department: "design"
@@ -116,7 +127,22 @@ people:
       role: "costume designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+  producers:
+    - role: "Producer"
+      name: "Shepard Traube"
+      person_id: "99749"
   crew: []
   orchestra: []
   replacements: []
@@ -182,6 +208,7 @@ sources:
 | --- | --- |
 | Opened | 1945-02-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-02-24 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -201,6 +228,7 @@ No pre-Broadway engagement recorded.
 | Bill Humphreys | Kim Spalding |
 | Christina Thomson | Perry Wilson |
 | David Mendelsohn | Eduard Franz |
+| Jean Prunier | Alfred A Hesse |
 | Jean Prunier | Alfred Hesse |
 | Liz | Stella Todd |
 | Maggie MacAndrews | Wendy Atkin |
@@ -214,6 +242,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -222,18 +254,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Shepard Traube |
 | director (staging) | Shepard Traube |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff |
+| Lighting Design | Boris Aronson |
+| Scenic Design | Boris Aronson |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Shepard Traube |
 
 ## Stage Crew
 
@@ -247,6 +285,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Leslie Reade |
 | playwright | Leslie Reade |
 
 ## Box Office

@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-11-23"
   opening: "2002-12-05"
   closing: "2003-08-31"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Martin Beck Theatre"
+    - name: "Al Hirschfeld Theatre"
       city: "New York"
       start: "2002-12-05"
       end: "2003-08-31"
@@ -219,7 +219,132 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Marin Mazzie"
+      person_id: "73897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke/Dr. Carrasco"
+      performer: "Stephen Bogardus"
+      person_id: "101205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor/Innkeeper"
+      performer: "Don Mayo"
+      person_id: "24034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy Dancer; Quito"
+      performer: "Andy Blankenbuehler"
+      person_id: "4859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fermina; Gypsy Dancer"
+      performer: "Lorin Latarro"
+      person_id: "68668"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Fermina; Maria"
+      performer: "Jamie Karen"
+      person_id: "52349"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; The Barber"
+      performer: "Carlos Lopez"
+      person_id: "14517"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Captain of the Inquisition"
+      performer: "Richard Montoya"
+      person_id: "92989"
+      covers: null
+      start: null
+      end: null
+    - character: "Don Quixote (Cervantes); The Padre"
+      performer: "Bradley Dean"
+      person_id: "12611"
+      covers: null
+      start: null
+      end: null
+    - character: "Cervantes/Don Quixote; Duke/Carrasco; Governor/Innkeeper"
+      performer: "John Herrera"
+      person_id: "57712"
+      covers: null
+      start: null
+      end: null
+    - character: "Sancho Panza; The Barber; The Padre"
+      performer: "Jimmy Smagula"
+      person_id: "55706"
+      covers: null
+      start: null
+      end: null
+    - character: "Sancho Panza"
+      performer: "Jamie Torcellini"
+      person_id: "52365"
+      covers: null
+      start: null
+      end: null
+    - character: "Aldonza (Dulcinea)"
+      performer: "Natascia Diaz"
+      person_id: "83873"
+      covers: null
+      start: null
+      end: null
+    - character: "Aldonza (Dulcinea); Antonia; The Housekeeper"
+      performer: "Allyson Tucker"
+      person_id: "3907"
+      covers: null
+      start: null
+      end: null
+    - character: "Duke/Dr. Carrasco"
+      performer: "Thom Sesma"
+      person_id: "104314"
+      covers: null
+      start: null
+      end: null
+    - character: "Governor/ Innkeeper"
+      performer: "Frederick B Owens"
+      person_id: "36860"
+      covers: null
+      start: null
+      end: null
+    - character: "Antonia"
+      performer: "Lorin Latarro"
+      person_id: "68668"
+      covers: null
+      start: null
+      end: null
+    - character: "The Housekeeper"
+      performer: "Michelle Ríos"
+      person_id: "79449"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain of the Inquisition"
+      performer: "Timothy J Alex"
+      person_id: "105069"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain of the Inquisition"
+      performer: "Dennis Stowe"
+      person_id: "23085"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -239,6 +364,38 @@ people:
       role: "conductor"
       name: "Robert Billig"
       person_id: "93771"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Billig"
+      person_id: "93771"
+    - department: "music"
+      role: "Conductor"
+      name: "Robert Billig"
+      person_id: "93771"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Cherie Rosen"
+      person_id: "17477"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Braden Toan"
+      person_id: "12593"
+    - department: "music"
+      role: "New Dance Orchestrations"
+      name: "Brian Besterman"
+      person_id: "12804"
+    - department: "music"
+      role: "Original Orchestrations"
+      name: "Music Makers, Inc."
+      person_id: "pbp-musicmakersinc"
+    - department: "music"
+      role: "New Dance Music"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "Original Dance Music"
+      name: "Neil Warner"
+      person_id: "84176"
     - department: "direction"
       role: "director"
       name: "Jonathan Kent"
@@ -259,6 +416,30 @@ people:
       role: "associate director"
       name: "Peter Lawrence"
       person_id: "89290"
+    - department: "direction"
+      role: "Director"
+      name: "Jonathan Kent"
+      person_id: "59155"
+    - department: "direction"
+      role: "Director of Original Production"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Luis Perez"
+      person_id: "70137"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jules Ochoa"
+      person_id: "60880"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Lloyd Culbreath"
+      person_id: "68225"
     - department: "design"
       role: "associate scenic designer"
       name: "Brian Webb"
@@ -299,6 +480,50 @@ people:
       role: "sound designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Brown"
+      person_id: "87481"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Brown"
+      person_id: "87481"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Projection Design"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Christie Kelly"
+      person_id: "17849"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Mary Nemecek Peterson"
+      person_id: "76142"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Ryan Powers"
+      person_id: "97555"
   producers:
     - role: "producer (in association with)"
       name: "Allen Spivak"
@@ -312,6 +537,27 @@ people:
     - role: "producer"
       name: "USA OSTAR Theatricals"
       person_id: "106380"
+    - role: "Producer"
+      name: "David Stone"
+      person_id: "22321"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Susan Quint Gallin"
+      person_id: "pbp-susanquintgallin"
+    - role: "Producer"
+      name: "Sandy Gallin"
+      person_id: "pbp-sandygallin"
+    - role: "Producer"
+      name: "Seth M. Siegel"
+      person_id: "pbp-sethmsiegel"
+    - role: "Producer"
+      name: "USA OSTAR Theatricals"
+      person_id: "106380"
+    - role: "Associate Producer"
+      name: "Mary Lu Roffe"
+      person_id: "pbp-maryluroffe"
   crew:
     - role: "stage manager"
       name: "Bernita Robinson"
@@ -322,6 +568,18 @@ people:
     - role: "production manager"
       name: "O'Donovan  Bradford"
       person_id: "85592"
+    - role: "Production Manager"
+      name: "O'Donovan &amp; Bradford"
+      person_id: "pbp-odonovanampbradford"
+    - role: "Production Stage Manager"
+      name: "Mahlon Kruse"
+      person_id: "71668"
+    - role: "Stage Manager"
+      name: "Michael John Egan"
+      person_id: "78817"
+    - role: "Stage Manager"
+      name: "Bernita Robinson"
+      person_id: "9805"
   orchestra:
     - instrument: "oboe"
       performer: "Blair Tindall"
@@ -371,7 +629,83 @@ people:
       performer: "Wayne duMaine"
       person_id: "109633"
       chair: null
-  replacements: []
+    - instrument: "Guitar"
+      performer: "Cherie Rosen"
+      person_id: "17477"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Braden Toan"
+      person_id: "12593"
+      chair: null
+    - instrument: "Onstage Guitarist"
+      performer: "Robin Polseno"
+      person_id: "95168"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Robin Polseno"
+      person_id: "95168"
+      chair: null
+    - instrument: "Bass"
+      performer: "Randy Landau"
+      person_id: "91378"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Douglas Purviance"
+      person_id: "25732"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Lino Gomez"
+      person_id: "67887"
+      chair: null
+    - instrument: "Drums"
+      performer: "Steve Bartosik"
+      person_id: "101478"
+      chair: null
+    - instrument: "Flute"
+      performer: "Kathleen Nester"
+      person_id: "62537"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Patrick Milando"
+      person_id: "87235"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Eva Conti"
+      person_id: "pbp-evaconti"
+      chair: null
+    - instrument: "Lead Trumpet"
+      performer: "Wayne duMaine"
+      person_id: "109633"
+      chair: null
+    - instrument: "Oboe"
+      performer: "Blair Tindall"
+      person_id: "11699"
+      chair: null
+    - instrument: "Percussion"
+      performer: "David Yee"
+      person_id: "22441"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dale Kirkland"
+      person_id: "20526"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Dent"
+      person_id: "57263"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Michael X Martin"
+      person_id: "79304"
+      character: "Guard; Don Quixote (Cervantes); Duke/Dr. Carrasco; Governor/Innkeeper"
+    - role: "Replacement Performer"
+      name: "Kristine Bendul"
+      person_id: "64179"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Julio Monge"
+      person_id: "61321"
+      character: "Tenorio"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-11-24"
@@ -650,11 +984,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -680,7 +1012,7 @@ sources:
 
 # Man of La Mancha
 
-*Revival musical · opened 05 December 2002 at the Martin Beck Theatre, New York*
+*Revival musical · opened 05 December 2002 at the Al Hirschfeld Theatre, New York*
 
 ## Summary
 
@@ -694,12 +1026,13 @@ The original 1965 Broadway production ran for 2,328 performances and won five To
 | Field | Value |
 | --- | --- |
 | Opened | 2002-12-05 |
-| Previewed from | — |
+| Previewed from | 2002-11-23 |
+| Previews | unknown |
 | Closed | 2003-08-31 |
 | Performances | 304 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Martin Beck Theatre, New York |
+| Broadway theatre | Al Hirschfeld Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -716,9 +1049,13 @@ No pre-Broadway engagement recorded.
 | Captain of the Inquisition | Frederick B Owens |
 | Don Quixote (Cervantes) | Brian Stokes Mitchell |
 | Dr. Carrasco | Stephen Bogardus |
+| Duke/Dr. Carrasco | Stephen Bogardus |
 | Fermina | Lorin Latarro |
+| Fermina; Gypsy Dancer | Lorin Latarro |
+| Governor/Innkeeper | Don Mayo |
 | Guard | Jimmy Smagula |
 | Guard | John Herrera |
+| Gypsy Dancer; Quito | Andy Blankenbuehler |
 | Jose | Wilson Mendieta |
 | Juan | Thom Sesma |
 | Maria | Michelle Marie Rios |
@@ -737,17 +1074,50 @@ No pre-Broadway engagement recorded.
 | The Housekeeper | Olga Merediz |
 | The Innkeeper | Don Mayo |
 | The Padre | Mark Jacoby |
+| Unnamed role | Marin Mazzie |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aldonza (Dulcinea) | Natascia Diaz | Understudy/Swing |
+| Aldonza (Dulcinea); Antonia; The Housekeeper | Allyson Tucker | Understudy/Swing |
+| Antonia | Lorin Latarro | Understudy/Swing |
+| Captain of the Inquisition | Timothy J Alex | Understudy/Swing |
+| Captain of the Inquisition | Dennis Stowe | Understudy/Swing |
+| Cervantes/Don Quixote; Duke/Carrasco; Governor/Innkeeper | John Herrera | Understudy/Swing |
+| Don Quixote (Cervantes); The Padre | Bradley Dean | Understudy/Swing |
+| Duke/Dr. Carrasco | Thom Sesma | Understudy/Swing |
+| Governor/ Innkeeper | Frederick B Owens | Understudy/Swing |
+| Sancho Panza | Jamie Torcellini | Understudy/Swing |
+| Sancho Panza; The Barber; The Padre | Jimmy Smagula | Understudy/Swing |
+| Swing; Captain of the Inquisition | Richard Montoya | Understudy/Swing |
+| Swing; Fermina; Maria | Jamie Karen | Understudy/Swing |
+| Swing; The Barber | Carlos Lopez | Understudy/Swing |
+| The Housekeeper | Michelle Ríos | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Guard; Don Quixote (Cervantes); Duke/Dr. Carrasco; Governor/Innkeeper | Michael X Martin | Replacement Performer |
+| Swing | Kristine Bendul | Replacement Performer |
+| Tenorio | Julio Monge | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Braden Toan |
+| Associate Conductor | Cherie Rosen |
+| Conductor | Robert Billig |
+| Musical Director | Robert Billig |
+| New Dance Music | David Krane |
+| New Dance Orchestrations | Brian Besterman |
+| Original Dance Music | Neil Warner |
+| Original Orchestrations | Music Makers, Inc. |
 | associate conductor | Cherie Rosen |
 | conductor | Robert Billig |
 | dance music | David Krane |
@@ -757,6 +1127,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Lloyd Culbreath |
+| Assistant Director | Jules Ochoa |
+| Associate Director | Peter Lawrence |
+| Choreographer | Luis Perez |
+| Director | Jonathan Kent |
+| Director of Original Production | Albert Marre |
 | assistant choreographer | Lloyd Culbreath |
 | assistant director | Jules Ochoa |
 | associate director | Peter Lawrence |
@@ -767,6 +1143,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | John Viesta |
+| Assistant Sound Design | Ryan Powers |
+| Associate Costume Design | Mary Nemecek Peterson |
+| Associate Lighting Design | Philip S Rosenberg |
+| Associate Sound Design | Kai Harada |
+| Costume Design | Paul Brown |
+| Lighting Design | Paul Gallo |
+| Make-Up Design | Christie Kelly |
+| Projection Design | Elaine J McCarthy |
+| Scenic Design | Paul Brown |
+| Sound Design | Tony Meola |
 | assistant lighting designer | John Viesta |
 | assistant sound designer | Ryan Powers |
 | associate costume designer | Mary Nemecek Peterson |
@@ -782,6 +1169,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Amy Merlino |
+| Associate Producer | Mary Lu Roffe |
+| Casting | Bernard Telsey |
+| Company Manager | Penelope Daulton |
+| General Manager | 321 Theatrical Management |
+| General Press Representative | The Publicity Office |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
+| Producer | David Stone, Jon B Platt, Sandy Gallin, Seth M. Siegel, Susan Quint Gallin, USA OSTAR Theatricals |
 | advertising | Inc. Spotco |
 | associate company manager | Amy Merlino |
 | casting | Inc. Bernard Telsey Casting |
@@ -796,6 +1193,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | O'Donovan &amp; Bradford |
+| Production Stage Manager | Mahlon Kruse |
+| Stage Manager | Bernita Robinson, Michael John Egan |
 | production manager | O'Donovan  Bradford |
 | production stage manager | Mahlon Kruse |
 | stage manager | Bernita Robinson |
@@ -804,6 +1204,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Randy Landau |
+| Bass Trombone | Douglas Purviance |
+| Bassoon | Braden Toan |
+| Clarinet | Lino Gomez |
+| Drums | Steve Bartosik |
+| Flute | Kathleen Nester |
+| French Horn | Eva Conti, Patrick Milando |
+| Guitar | Cherie Rosen, Robin Polseno |
+| Lead Trumpet | Wayne duMaine |
+| Oboe | Blair Tindall |
+| Onstage Guitarist | Robin Polseno |
+| Percussion | David Yee |
+| Trombone | Dale Kirkland |
+| Trumpet | John Dent |
 | bass | Randall Landau |
 | bass trombone | Douglas Purviance |
 | bassoon | Braden Toan |
@@ -821,6 +1235,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Design (UK) | Luis Carvalho |
+| Associate Set Design | Brian Webb |
+| Based on the novel "Don Quixote" | Miguel de Cervantes |
+| Costume Assistant | Rachel Attridge |
+| Dance Captain | Richard Montoya |
+| Fight Captain | Richard Montoya |
+| Lyrics | Joe Darion |
+| Music | Mitch Leigh |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | Michael Keller |
+| Photographer | Joan Marcus |
+| Promotions | TMG - The Marketing Group |
+| Rehearsal Pianist | Cherie Rosen, John Mulcahy |
+| Tympani | Michael Hinton |
+| Writer | Dale Wasserman |
 | costume assistant | Rachel Attridge |
 | fight captain | Richard Montoya |
 | music copyist | Emily Grishman Music Preparation |
@@ -877,12 +1306,9 @@ The priest and Dr. Carrasco arrive, but cannot reason with Don Quixote. Quixote 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

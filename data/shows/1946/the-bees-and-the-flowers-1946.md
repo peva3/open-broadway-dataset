@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1946-09-26"
       end: "1946-10-19"
@@ -115,6 +115,10 @@ people:
       role: "director"
       name: "Albert Mannheimer"
       person_id: "2156"
+    - department: "direction"
+      role: "Director"
+      name: "Albert Mannheimer"
+      person_id: "2156"
     - department: "design"
       role: "scenic designer"
       name: "Edward Gilbert"
@@ -123,10 +127,25 @@ people:
       role: "costume designer"
       name: "Enid Gilbert"
       person_id: "31028"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Design"
+      name: "Enid Gilbert"
+      person_id: "31028"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Mort H. Singer, Jr."
+      person_id: "pbp-morthsingerjr"
   crew: []
   orchestra: []
   replacements: []
@@ -184,7 +203,7 @@ sources:
 
 # The Bees and the Flowers
 
-*Original play · opened 26 September 1946 at the Cort Theatre (Broadway), New York*
+*Original play · opened 26 September 1946 at the Cort Theatre, New York*
 
 ## Run
 
@@ -192,11 +211,12 @@ sources:
 | --- | --- |
 | Opened | 1946-09-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-10-19 |
 | Performances | 28 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -225,6 +245,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -233,12 +257,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Albert Mannheimer |
 | director | Albert Mannheimer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Enid Gilbert |
+| Lighting Design | Edward Gilbert |
+| Scenic Design | Edward Gilbert |
 | costume designer | Enid Gilbert |
 | scenic designer | Edward Gilbert |
 
@@ -246,6 +274,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Mort H. Singer, Jr. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -260,6 +289,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Albert Mannheimer, Frederick Kohner |
 | playwright | Albert Mannheimer |
 
 ## Box Office

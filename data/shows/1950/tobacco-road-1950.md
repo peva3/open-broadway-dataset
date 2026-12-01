@@ -115,10 +115,20 @@ people:
       role: "director"
       name: "Evelyn Ellis"
       person_id: "32862"
+    - department: "direction"
+      role: "Director"
+      name: "Evelyn Ellis"
+      person_id: "32862"
   producers:
     - role: "producer"
       name: "Jack Kirkland"
       person_id: "50385"
+    - role: "Producer"
+      name: "Jack Kirkland"
+      person_id: "50385"
+    - role: "Producer"
+      name: "Negro Drama Group"
+      person_id: "pbp-negrodramagroup"
   crew: []
   orchestra: []
   replacements: []
@@ -192,6 +202,7 @@ Tobacco Road is a play by Jack Kirkland first performed in 1933, based on the 19
 | --- | --- |
 | Opened | 1950-03-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-03-18 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -225,6 +236,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -233,6 +248,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Evelyn Ellis |
 | director | Evelyn Ellis |
 
 ## Design
@@ -243,6 +259,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jack Kirkland, Negro Drama Group |
 | producer | Jack Kirkland |
 
 ## Stage Crew
@@ -257,6 +274,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On The Novel By | Erskine Caldwell |
+| Writer | Jack Kirkland |
 | playwright | Jack Kirkland |
 
 ## Box Office

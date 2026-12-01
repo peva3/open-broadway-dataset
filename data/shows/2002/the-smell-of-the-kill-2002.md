@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-03-07"
   opening: "2002-03-26"
   closing: "2002-04-28"
 counts:
-  previews: null
+  previews: 20
   performances: 40
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "2002-03-26"
       end: "2002-04-28"
@@ -86,7 +86,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Danny; Marty"
+      performer: "Patrick Garner"
+      person_id: "87180"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Debra; Molly; Nicky"
+      performer: "Julie Boyd"
+      person_id: "61145"
+      covers: null
+      start: null
+      end: null
+    - character: "Debra; Molly; Nicky"
+      performer: "Liz Larsen"
+      person_id: "68132"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny; Jay; Marty"
+      performer: "James Mountcastle"
+      person_id: "51947"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -102,6 +127,26 @@ people:
       role: "fight director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Director"
+      name: "Christopher Ashley"
+      person_id: "18005"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Carolyn Cantor"
+      person_id: "14990"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Cleveland Play House Artistic Director"
+      name: "Peter Hackett"
+      person_id: "pbp-peterhackett"
+    - department: "direction"
+      role: "Cleveland Play House Managing Director"
+      name: "Dean R. Gladden"
+      person_id: "pbp-deanrgladden"
     - department: "design"
       role: "assistant lighting designer"
       name: "Ben Stanton"
@@ -134,6 +179,46 @@ people:
       role: "assistant sound designer"
       name: "Tony Smolenski IV"
       person_id: "105969"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Design"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Hair Design"
+      name: "Mitch Ely"
+      person_id: "81164"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Mitch Ely"
+      person_id: "81164"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Toni Barton"
+      person_id: "105784"
+    - department: "design"
+      role: "Assistant Wardrobe Designer"
+      name: "Amanda Whidden"
+      person_id: "4208"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -141,11 +226,38 @@ people:
     - role: "producer"
       name: "USA OSTAR Theatricals"
       person_id: "106380"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Producer"
+      name: "Milton Maltz"
+      person_id: "pbp-miltonmaltz"
+    - role: "Producer"
+      name: "Tamar Maltz"
+      person_id: "pbp-tamarmaltz"
+    - role: "Producer"
+      name: "USA OSTAR Theatricals"
+      person_id: "106380"
+    - role: "Original Producer"
+      name: "Cleveland Play House"
+      person_id: "pbp-clevelandplayhouse"
   crew:
     - role: "production stage manager"
       name: "David Hyslop"
       person_id: "21874"
     - role: "assistant stage manager"
+      name: "James Mountcastle"
+      person_id: "51947"
+    - role: "Production Manager"
+      name: "Larry Morley"
+      person_id: "64758"
+    - role: "Production Stage Manager"
+      name: "David Hyslop"
+      person_id: "21874"
+    - role: "Assistant Stage Manager"
       name: "James Mountcastle"
       person_id: "51947"
   orchestra: []
@@ -218,11 +330,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -248,7 +357,7 @@ sources:
 
 # The Smell of the Kill
 
-*Original production · opened 26 March 2002 at the Hayes Theatre, New York*
+*Original production · opened 26 March 2002 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -260,12 +369,13 @@ It closed after 40 performances.
 | Field | Value |
 | --- | --- |
 | Opened | 2002-03-26 |
-| Previewed from | — |
+| Previewed from | 2002-03-07 |
+| Previews | 20 |
 | Closed | 2002-04-28 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -278,6 +388,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Danny | James Mountcastle |
 | Danny | Patrick Garner |
+| Danny; Marty | Patrick Garner |
 | Debra | Claudia Shear |
 | Debra | Julie Boyd |
 | Jay | Mark Lotito |
@@ -289,7 +400,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Danny; Jay; Marty | James Mountcastle | Understudy/Swing |
+| Debra; Molly; Nicky | Julie Boyd | Understudy/Swing |
+| Debra; Molly; Nicky | Liz Larsen | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -299,6 +418,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Carolyn Cantor |
+| Cleveland Play House Artistic Director | Peter Hackett |
+| Cleveland Play House Managing Director | Dean R. Gladden |
+| Director | Christopher Ashley |
+| Fight Director | Rick Sordelet |
 | assistant director | Carolyn Cantor |
 | director | Christopher Ashley |
 | fight director | Rick Sordelet |
@@ -307,6 +431,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Ben Stanton |
+| Assistant Scenic Designer | Toni Barton |
+| Assistant Sound Designer | Tony Smolenski IV |
+| Assistant Wardrobe Designer | Amanda Whidden |
+| Costume Design | David C Woolard |
+| Hair Design | Mitch Ely |
+| Lighting Design | Kenneth Posner |
+| Make-Up Design | Mitch Ely |
+| Scenic Design | David Gallo |
+| Sound Design | Dan Moses Schreier |
 | assistant lighting designer | Ben Stanton |
 | assistant scenic designer | Toni Barton |
 | assistant sound designer | Tony Smolenski IV |
@@ -320,6 +454,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Johnson Liff Associates |
+| Company Manager | William Cannon |
+| General Manager | Roy Gabay |
+| General Press Representative | Aperture Public Relations |
+| Original Producer | Cleveland Play House |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Martine Sainvil |
+| Producer | Elizabeth I McCann, Milton Maltz, Nelle Nugent, Tamar Maltz, USA OSTAR Theatricals |
 | advertising | Inc. Spotco |
 | casting | Johnson Liff Associates |
 | company manager | William Cannon |
@@ -332,6 +474,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Mountcastle |
+| Production Manager | Larry Morley |
+| Production Stage Manager | David Hyslop |
 | assistant stage manager | James Mountcastle |
 | production stage manager | David Hyslop |
 
@@ -343,6 +488,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Stephen Gabis |
+| Literary Manager | Gaydon Phillips |
+| Original Music | Dan Moses Schreier |
+| Photographer | Joan Marcus |
+| Technical Supervision | United Staging |
+| Writer | Michele Lowe |
 | dialect coach | Stephen Gabis |
 | playwright | Michele Lowe |
 | production photographer | Joan Marcus |
@@ -380,15 +531,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-01-03"
-  closing: null
+  closing: "1934-01-13"
 counts:
   previews: null
   performances: 13
@@ -22,7 +22,7 @@ venues:
     - name: "Mansfield Theatre"
       city: "New York"
       start: "1934-01-03"
-      end: null
+      end: "1934-01-13"
       note: null
   pre_broadway:
     flagged: false
@@ -65,6 +65,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Annette"
+      performer: "Eva Casanova"
+      person_id: "32582"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -73,11 +80,22 @@ people:
       role: "director (staging)"
       name: "John Cameron"
       person_id: "57064"
+    - department: "direction"
+      role: "Staging"
+      name: "John Cameron"
+      person_id: "57064"
     - department: "design"
       role: "scenic designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+  producers:
+    - role: "Producer"
+      name: "John Cameron"
+      person_id: "57064"
   crew: []
   orchestra: []
   replacements: []
@@ -114,7 +132,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -144,12 +161,13 @@ sources:
 | --- | --- |
 | Opened | 1934-01-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-01-13 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -159,6 +177,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Annette | Eva Casanova |
 | Annette | Eve Casanova |
 | Dick Webster | Lloyd Hughes |
 | Jimmy Laurelton | Frank M Thomas |
@@ -171,6 +190,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -179,17 +202,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Cameron |
 | director (staging) | John Cameron |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | John Cameron |
 
 ## Stage Crew
 
@@ -203,6 +230,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | GH McCall, S. Bouvet De Lozier |
 | playwright | GH McCall |
 
 ## Box Office
@@ -223,7 +251,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

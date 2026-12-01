@@ -9,12 +9,12 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2013-10-15"
   opening: "2013-11-10"
   closing: "2014-02-01"
 counts:
-  previews: null
-  performances: 0
+  previews: 18
+  performances: 82
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -142,7 +142,77 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Valentine/Officer"
+      performer: "Kurt Egyiawan"
+      person_id: "64211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curio/Officer/Olivia’s Servant"
+      performer: "Matt Harrington"
+      person_id: "76586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sea Captain/Priest"
+      performer: "Terry McGinity"
+      person_id: "103573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant/Officer"
+      performer: "Bryan Paterson"
+      person_id: "13309"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Curio, Olivia’s Servant, Officer, Olivia, Maria"
+      performer: "Dominic Brewer"
+      person_id: "23868"
+      covers: null
+      start: null
+      end: null
+    - character: "Valentine, Priest, Captain, Officer, Fabian"
+      performer: "Tony Ward"
+      person_id: "105988"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Toby Belch"
+      performer: "John Paul Connolly"
+      person_id: "58317"
+      covers: null
+      start: null
+      end: null
+    - character: "Malvolio, Antonio"
+      performer: "Terry McGinity"
+      person_id: "103573"
+      covers: null
+      start: null
+      end: null
+    - character: "Feste"
+      performer: "Kurt Egyiawan"
+      person_id: "64211"
+      covers: null
+      start: null
+      end: null
+    - character: "Orsino, Sir Andrew Aguecheek"
+      performer: "Jethro Skinner"
+      person_id: "55328"
+      covers: null
+      start: null
+      end: null
+    - character: "Viola, Sebastian"
+      performer: "Matt Harrington"
+      person_id: "76586"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -166,6 +236,26 @@ people:
       role: "director"
       name: "Tim Carroll"
       person_id: "104926"
+    - department: "direction"
+      role: "Director"
+      name: "Tim Carroll"
+      person_id: "104926"
+    - department: "direction"
+      role: "Choreographer"
+      name: "SiÃ¢n Williams"
+      person_id: "100366"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jenny Lord"
+      person_id: "54663"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Jonathan Waller"
+      person_id: "59215"
+    - department: "direction"
+      role: "UK Casting Director"
+      name: "Charlotte Bevan"
+      person_id: "17265"
     - department: "design"
       role: "assistant lighting designer"
       name: "Caroline Chao"
@@ -178,6 +268,18 @@ people:
       role: "lighting designer"
       name: "Stan Pressner"
       person_id: "100804"
+    - department: "design"
+      role: "Designer"
+      name: "Jenny Tiramani"
+      person_id: "54677"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Stan Pressner"
+      person_id: "100804"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Caroline Chao"
+      person_id: "14905"
   producers:
     - role: "producer (original)"
       name: "Shakespeare's+Globe"
@@ -185,6 +287,57 @@ people:
     - role: "producer"
       name: "TulchinBartner Productions"
       person_id: "106307"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Scott Landis"
+      person_id: "99011"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Glass Half Full Productions"
+      person_id: "pbp-glasshalffullproductions"
+    - role: "Producer"
+      name: "Just+For+Laughs+Theatricals"
+      person_id: "61553"
+    - role: "Producer"
+      name: "1001 Nights Productions"
+      person_id: "pbp-1001nightsproductions"
+    - role: "Producer"
+      name: "Norman Tulchin"
+      person_id: "85511"
+    - role: "Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Producer"
+      name: "Paula Marie Black"
+      person_id: "pbp-paulamarieblack"
+    - role: "Producer"
+      name: "Rupert Gavin"
+      person_id: "96874"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Shakespeare Globe Centre USA"
+      person_id: "pbp-shakespeareglobecentreusa"
+    - role: "Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Producer"
+      name: "Tanya Link"
+      person_id: "pbp-tanyalink"
+    - role: "Producer"
+      name: "Shakespeare Road Productions"
+      person_id: "pbp-shakespeareroadproductions"
+    - role: "Originating Producer"
+      name: "Shakespeare's+Globe"
+      person_id: "99461"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
@@ -195,6 +348,18 @@ people:
     - role: "production manager (uk)"
       name: "Paul Russell"
       person_id: "87959"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
+      name: "Bryan Paterson"
+      person_id: "13309"
+    - role: "Stage Manager"
+      name: "Lee Micklin"
+      person_id: "65673"
+    - role: "Production Stage Manager"
+      name: "Jill Cordle"
+      person_id: "55376"
   orchestra:
     - instrument: "tenor sackbut, bass sackbut, tenor recorder"
       performer: "Edward Hilton"
@@ -203,6 +368,26 @@ people:
     - instrument: "drum, tambourine, baroque timpani"
       performer: "Samuel Budish"
       person_id: "98310"
+      chair: null
+    - instrument: "Alto Sackbut, Tenor Sackbut, Natural Trumpet, Recorders"
+      performer: "Greg Ingles"
+      person_id: "41887"
+      chair: null
+    - instrument: "Drum, Tambourine, Baroque Timpani"
+      performer: "Samuel Budish"
+      person_id: "98310"
+      chair: null
+    - instrument: "Shawms, Curtal, Rauschpfeife, Recorders, Pipe and Tabor, Natural Trumpet, Bagpipes"
+      performer: "Nicholas Perry"
+      person_id: "84599"
+      chair: null
+    - instrument: "Tenor Sackbut, Bass Sackbut, Recorders"
+      performer: "Edward Hilton"
+      person_id: "27973"
+      chair: null
+    - instrument: "Tenor Sackbut, Bass Sackbut, Recorders"
+      performer: "Erik Schmalz"
+      person_id: "pbp-erikschmalz"
       chair: null
   replacements: []
 box_office:
@@ -339,11 +524,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -379,9 +561,10 @@ The play expanded on the musical interludes and riotous disorder expected of the
 | Field | Value |
 | --- | --- |
 | Opened | 2013-11-10 |
-| Previewed from | — |
+| Previewed from | 2013-10-15 |
+| Previews | 18 |
 | Closed | 2014-02-01 |
-| Performances | unknown |
+| Performances | 82 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
@@ -397,6 +580,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Antonio | John Paul Connolly |
 | Curio | Dominic Brewer |
+| Curio/Officer/Olivia’s Servant | Matt Harrington |
 | Fabian | Jethro Skinner |
 | Feste | Peter Hamilton Dyer |
 | Malvolio | Stephen Fry |
@@ -406,17 +590,32 @@ No pre-Broadway engagement recorded.
 | Orsino | Liam Brennan |
 | Sea Captain | Terry McGinity |
 | Sea Captain | Tony Ward |
+| Sea Captain/Priest | Terry McGinity |
 | Sebastian | Joseph Timms |
+| Servant/Officer | Bryan Paterson |
 | Sir Andrew Aguecheek | Angus Wright |
 | Sir Toby Belch | Colin Hurley |
 | Valentine | Kurt Egyiawan |
+| Valentine/Officer | Kurt Egyiawan |
 | Viola | Samuel Barnett |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Curio, Olivia’s Servant, Officer, Olivia, Maria | Dominic Brewer | Understudy/Swing |
+| Feste | Kurt Egyiawan | Understudy/Swing |
+| Malvolio, Antonio | Terry McGinity | Understudy/Swing |
+| Orsino, Sir Andrew Aguecheek | Jethro Skinner | Understudy/Swing |
+| Sir Toby Belch | John Paul Connolly | Understudy/Swing |
+| Valentine, Priest, Captain, Officer, Fabian | Tony Ward | Understudy/Swing |
+| Viola, Sebastian | Matt Harrington | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -428,6 +627,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Jenny Lord |
+| Choreographer | SiÃ¢n Williams |
+| Director | Tim Carroll |
+| Fight Director | Jonathan Waller |
+| UK Casting Director | Charlotte Bevan |
 | associate director | Jenny Lord |
 | choreographer | SiÃ¢n Williams |
 | director | Tim Carroll |
@@ -437,6 +641,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Caroline Chao |
+| Designer | Jenny Tiramani |
+| Lighting Design | Stan Pressner |
 | assistant lighting designer | Caroline Chao |
 | costume designer | Jenny Tiramani |
 | lighting designer | Stan Pressner |
@@ -445,6 +652,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Company Manager | Lizbeth Cone |
+| General Press Representative | Aperture Public Relations |
+| Originating Producer | Shakespeare's+Globe |
+| Press Representative | Chris Boneau, Jim Byk, Kelly Guiod |
+| Producer | 1001 Nights Productions, Glass Half Full Productions, Jane Bergère, Just+For+Laughs+Theatricals, Max Cooper, Norman Tulchin, Paula Marie Black, Robert G Bartner, Roger Berlind, Rupert Gavin, Scott Landis, Shakespeare Globe Centre USA, Shakespeare Road Productions, Sonia Friedman Productions, Stephanie P McClelland, Tanya Link |
+| US Casting | Jim Carnahan |
 | casting (uk) | Charlotte Bevan |
 | casting (us) | Jim Carnahan C.S.A. |
 | company manager | Lizbeth Cone |
@@ -459,6 +673,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Arthur Gaffin, Jill Cordle |
+| Stage Manager | Bryan Paterson, Lee Micklin |
 | production manager (uk) | Paul Russell |
 | production stage manager | Arthur Gaffin |
 | stage manager | Bryan Paterson |
@@ -467,6 +683,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Alto Sackbut, Tenor Sackbut, Natural Trumpet, Recorders | Greg Ingles |
+| Drum, Tambourine, Baroque Timpani | Samuel Budish |
+| Shawms, Curtal, Rauschpfeife, Recorders, Pipe and Tabor, Natural Trumpet, Bagpipes | Nicholas Perry |
+| Tenor Sackbut, Bass Sackbut, Recorders | Edward Hilton, Erik Schmalz |
 | drum, tambourine, baroque timpani | Samuel Budish |
 | tenor sackbut, bass sackbut, tenor recorder | Edward Hilton |
 
@@ -474,6 +694,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Captain | Matt Harrington |
+| Lute, Theorbo, Cittern, Hurdy Gurdy | Arngeir Hauksson, Grant Herreid |
+| Music | Claire van+Kampen |
+| Playwright | William Shakespeare |
+| Shawm, Curtal, Rauschpfeife, Recorders | Kathryn Montoya |
+| Shawms, Curtal, Rauschpfeife, Recorder | Emily Baines |
+| Shawms, Curtal, Rauschpfeife, Recorders | Elizabeth Hardy |
+| Shawms, Curtal, Recorders | Priscilla Herreid |
+| UK General Management | Sonia Friedman Productions |
+| UK General Management for SFP | Diane Benjamin, Fiona Stewart |
+| US General Management | Bespoke Theatricals |
+| US Technical Supervision | Hudson Theatrical Associates |
 | alto sackbut, tenor sackbut, tenor recorder | Greg Ingles |
 | fight captain | Matt Harrington |
 | lute, theorbo, cittern | Arngeir Hauksson |
@@ -522,13 +754,11 @@ Sebastian and Viola reunite, and the cases of mistaken identity are resolved. Or
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

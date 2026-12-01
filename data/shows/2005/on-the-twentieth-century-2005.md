@@ -338,6 +338,146 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lily Garland; Mildred Plotka"
+      performer: "Marin Mazzie"
+      person_id: "73897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar Jaffee"
+      performer: "Douglas Sills"
+      person_id: "25745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Imelda Thornton"
+      performer: "Kathleen Turner"
+      person_id: "62558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "''Life is Like a Train'' Porter"
+      performer: "Cheyenne Jackson"
+      person_id: "17582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "''Life is Like a Train'' Porter"
+      performer: "David Josefsberg"
+      person_id: "21896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "''Life is Like a Train'' Porter"
+      performer: "Andy Karl"
+      person_id: "4877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "''Life is Like a Train'' Porter"
+      performer: "Tyler Maynard"
+      person_id: "106348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter"
+      performer: "Brad Bradley"
+      person_id: "12560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Bret Hanna-Shuford"
+      person_id: "pbp-brethannashuford"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor"
+      performer: "Craig Wells"
+      person_id: "20007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kim Alvarez"
+      person_id: "63777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Burnham"
+      person_id: "21574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kate Chapman"
+      person_id: "62007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Justin Greer"
+      person_id: "61569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lorin Latarro"
+      person_id: "68668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kristoffer Lowe"
+      person_id: "64188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elise Marie"
+      person_id: "29434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mayumi Miguel"
+      person_id: "77873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Megan Sikora"
+      person_id: "77974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Stout"
+      person_id: "76275"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -354,6 +494,22 @@ people:
       role: "orchestrator (additional orchestrations)"
       name: "Jesse C Vargas"
       person_id: "55097"
+    - department: "music"
+      role: "Musical Director"
+      name: "Seth Rudetsky"
+      person_id: "99346"
+    - department: "music"
+      role: "Conductor"
+      name: "Seth Rudetsky"
+      person_id: "99346"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Steve Marzullo"
+      person_id: "101550"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Jesse C Vargas"
+      person_id: "55097"
     - department: "direction"
       role: "choreographer"
       name: "Denis Jones"
@@ -364,6 +520,22 @@ people:
       person_id: "89150"
     - department: "direction"
       role: "assistant choreographer"
+      name: "Rachelle Rak"
+      person_id: "90894"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Flynn"
+      person_id: "89150"
+    - department: "direction"
+      role: "Original Broadway Production Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Denis Jones"
+      person_id: "22941"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "Rachelle Rak"
       person_id: "90894"
     - department: "design"
@@ -394,6 +566,34 @@ people:
       role: "sound designer"
       name: "Scott Stauffer"
       person_id: "99066"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rob Bevenger"
+      person_id: "93587"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Stauffer"
+      person_id: "99066"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Jon Jordan"
+      person_id: "59035"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Make Up For Ever"
+      person_id: "pbp-makeupforever"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Jeff Johnson Doherty"
+      person_id: "54186"
   producers:
     - role: "executive producer"
       name: "Andrew Kato"
@@ -404,6 +604,18 @@ people:
     - role: "artistic producer"
       name: "Seth Rudetsky"
       person_id: "99346"
+    - role: "Producer"
+      name: "The Entertainment Community Fund"
+      person_id: "pbp-theentertainmentcommunityfund"
+    - role: "Consulting Producer"
+      name: "Catherine Cooke"
+      person_id: "15346"
+    - role: "Artistic Producer"
+      name: "Seth Rudetsky"
+      person_id: "99346"
+    - role: "Executive Producer"
+      name: "Andrew Kato"
+      person_id: "4730"
   crew:
     - role: "stage manager"
       name: "Alissa Zulvergold"
@@ -412,6 +624,54 @@ people:
       name: "Bernita Robinson"
       person_id: "9805"
     - role: "assistant stage manager"
+      name: "Jason Truitt"
+      person_id: "53205"
+    - role: "Props Design"
+      name: "David Masenheimer"
+      person_id: "22043"
+    - role: "Props Design"
+      name: "Jerry Marshall"
+      person_id: "pbp-jerrymarshall"
+    - role: "Production Stage Manager"
+      name: "Bernita Robinson"
+      person_id: "9805"
+    - role: "Stage Manager"
+      name: "Alex Lyu Volckhausen"
+      person_id: "2514"
+    - role: "Stage Manager"
+      name: "Samuel-Moses Jones"
+      person_id: "pbp-samuelmosesjones"
+    - role: "Stage Manager"
+      name: "Sherry Cohen"
+      person_id: "99814"
+    - role: "Stage Manager"
+      name: "Bradley Crews"
+      person_id: "pbp-bradleycrews"
+    - role: "Stage Manager"
+      name: "Janet Friedman"
+      person_id: "pbp-janetfriedman"
+    - role: "Stage Manager"
+      name: "Marci Glotzer"
+      person_id: "72140"
+    - role: "Stage Manager"
+      name: "Sarah Tschirpke"
+      person_id: "98818"
+    - role: "Stage Manager"
+      name: "Michael Wilhoite"
+      person_id: "79293"
+    - role: "Stage Manager"
+      name: "Rachel Wolff"
+      person_id: "90886"
+    - role: "Assistant Stage Manager"
+      name: "Susan Davison"
+      person_id: "pbp-susandavison"
+    - role: "Assistant Stage Manager"
+      name: "Mary Kathryn Flynt"
+      person_id: "75948"
+    - role: "Assistant Stage Manager"
+      name: "Karen Monkel"
+      person_id: "pbp-karenmonkel"
+    - role: "Assistant Stage Manager"
       name: "Jason Truitt"
       person_id: "53205"
   orchestra:
@@ -458,6 +718,86 @@ people:
     - instrument: "trumpet"
       performer: "Tony Kadleck"
       person_id: "105910"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Steve Marzullo"
+      person_id: "101550"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Charles Gordon"
+      person_id: "16364"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ella Rutkovsky"
+      person_id: "29871"
+      chair: null
+    - instrument: "Bass"
+      performer: "Brian Cassier"
+      person_id: "12813"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Jack Schatz"
+      person_id: "50633"
+      chair: null
+    - instrument: "Cello"
+      performer: "Anik Oulianine"
+      person_id: "5064"
+      chair: null
+    - instrument: "Cello"
+      performer: "Eileen Folson"
+      person_id: "28750"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Jeffrey Nelson"
+      person_id: "54332"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Brad Gemeinhardt"
+      person_id: "12566"
+      chair: null
+    - instrument: "Harp"
+      performer: "Barbara Biggers"
+      person_id: "8141"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Kerry Meads"
+      person_id: "63564"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Tony Kadleck"
+      person_id: "105910"
+      chair: null
+    - instrument: "Viola"
+      performer: "Maxine Roach"
+      person_id: "77505"
+      chair: null
+    - instrument: "Viola"
+      performer: "Debra Shufelt Dine"
+      person_id: "22746"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ashley Horne"
+      person_id: "pbp-ashleyhorne"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jorge Avila"
+      person_id: "pbp-jorgeavila"
+      chair: null
+    - instrument: "Violin"
+      performer: "Blair Lawhead"
+      person_id: "pbp-blairlawhead"
+      chair: null
+    - instrument: "Violin"
+      performer: "Karl Kawahara"
+      person_id: "61900"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rick Dolan"
+      person_id: "93315"
       chair: null
   replacements: []
 box_office:
@@ -528,6 +868,7 @@ The musical ran on Broadway in 1978–1979, running for 449 performances and win
 | --- | --- |
 | Opened | 2005-09-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2005-09-26 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -543,27 +884,45 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| ''Life is Like a Train'' Porter | Tyler Maynard |
+| ''Life is Like a Train'' Porter | Cheyenne Jackson |
+| ''Life is Like a Train'' Porter | David Josefsberg |
+| ''Life is Like a Train'' Porter | Andy Karl |
 | Agnes | MaryAnn Hu |
 | Anita | Jenifer Foote |
 | Bruce Granit | Christopher Sieber |
+| Conductor | Craig Wells |
 | Conductor Flanagan | Craig Wells |
 | Dr. Johnson | Robert Cuccioli |
 | Ensemble | Todd Buonopane |
 | Ensemble | Charlie Schwartz |
 | Ensemble | Craig Ramsay |
+| Ensemble | David Burnham |
+| Ensemble | Elise Marie |
 | Ensemble | Jermaine R Rembert |
 | Ensemble | Joe Langworth |
+| Ensemble | Justin Greer |
+| Ensemble | Kate Chapman |
+| Ensemble | Kim Alvarez |
+| Ensemble | Kristoffer Lowe |
 | Ensemble | Lanene Charters |
+| Ensemble | Lorin Latarro |
 | Ensemble | Mark Ledbetter |
+| Ensemble | Mary Stout |
+| Ensemble | Mayumi Miguel |
+| Ensemble | Megan Sikora |
 | Ensemble | Naomi Naughton |
 | Ensemble | Nell Snaidas |
 | Imelda | Kathleen Turner |
+| Imelda Thornton | Kathleen Turner |
 | Letitia Primose | Jo Anne Worley |
 | Letitia Primrose | Joanne Worley |
+| Lily Garland; Mildred Plotka | Marin Mazzie |
 | Max Jacobs | Jesse Tyler Ferguson |
 | Mildred Plotka | Marin Mazzie |
 | Oliver Webb | Brad Oscar |
 | Oscar Jaffe | Douglas Sills |
+| Oscar Jaffee | Douglas Sills |
 | Owen O'Malley | Brooks Ashmanskas |
 | Performer | Tyler Maynard |
 | Performer | Brad Bradley |
@@ -584,6 +943,8 @@ No pre-Broadway engagement recorded.
 | Performer | Mayumi Miguel |
 | Performer | Megan Sikora |
 | Photographer | Robert Fowler |
+| Photographer | Bret Hanna-Shuford |
+| Porter | Brad Bradley |
 | Porter | Christopher Windom |
 | Porter | Josh Walden |
 | Porter | Phillip Attmore |
@@ -594,10 +955,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Jesse C Vargas |
+| Associate Musical Director | Steve Marzullo |
+| Conductor | Seth Rudetsky |
+| Musical Director | Seth Rudetsky |
 | composer | Cy Coleman |
 | lyricist | Adolph Green |
 | orchestrator (additional orchestrations) | Jesse C Vargas |
@@ -606,6 +975,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Rachelle Rak |
+| Choreographer | Denis Jones |
+| Director | Peter Flynn |
+| Original Broadway Production Director | Harold Prince |
 | assistant choreographer | Rachelle Rak |
 | choreographer | Denis Jones |
 | director | Peter Flynn |
@@ -614,6 +987,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Jeff Johnson Doherty |
+| Costume Design | Rob Bevenger |
+| Hair and Wig Design | Jon Jordan |
+| Lighting Design | Jeff Croiter |
+| Make-Up Design | Make Up For Ever |
+| Scenic Design | Paul Weimer |
+| Sound Design | Scott Stauffer |
 | associate costume designer | Jeff Johnson Doherty |
 | costume designer | Rob Bevenger |
 | hair and wig designer | Jon Jordan |
@@ -626,6 +1006,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group, Frank Verlizzo, Jeff Matisoff |
+| Artistic Producer | Seth Rudetsky |
+| Casting Consultant | Mark Simon |
+| Consulting Producer | Catherine Cooke |
+| Event Marketing | Adam Jay, HHC Marketing |
+| Executive Producer | Andrew Kato |
+| Press Representative | Jeremy Shaffer, Shaffer Coyle Public Relations |
+| Producer | The Entertainment Community Fund |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | artistic producer | Seth Rudetsky |
 | casting consultant | Mark Simon |
@@ -637,6 +1025,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jason Truitt, Karen Monkel, Mary Kathryn Flynt, Susan Davison |
+| Production Stage Manager | Bernita Robinson |
+| Props Design | David Masenheimer, Jerry Marshall |
+| Stage Manager | Alex Lyu Volckhausen, Bradley Crews, Janet Friedman, Marci Glotzer, Michael Wilhoite, Rachel Wolff, Samuel-Moses Jones, Sarah Tschirpke, Sherry Cohen |
 | assistant stage manager | Jason Truitt |
 | production stage manager | Bernita Robinson |
 | stage manager | Alissa Zulvergold |
@@ -645,6 +1037,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Brian Cassier |
+| Bass Trombone | Jack Schatz |
+| Cello | Anik Oulianine, Eileen Folson |
+| French Horn | Brad Gemeinhardt, Jeffrey Nelson |
+| Harp | Barbara Biggers |
+| Keyboard | Steve Marzullo |
+| Percussion | Kerry Meads |
+| Trombone | Charles Gordon |
+| Trumpet | Don Downs, Tony Kadleck |
+| Viola | Debra Shufelt Dine, Maxine Roach |
+| Violin | Ashley Horne, Blair Lawhead, Ella Rutkovsky, Jorge Avila, Karl Kawahara, Rick Dolan |
 | bass | Brian Cassier |
 | bass trombone | Jack Schatz |
 | cello | Anik Oulianine |
@@ -661,6 +1064,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the plays of | Ben Hecht, Charles Bruce Millholland, Charles MacArthur |
+| Book | Adolph Green, Betty Comden |
+| Concert Adaptation | Tim Pinckney |
+| Concert Master | Ella Rutkovsky |
+| Lyrics | Adolph Green, Betty Comden |
+| Music | Cy Coleman |
+| Music Coordinator | Charles Gordon |
+| Music Preparation | DJ Thacker, Seth Bisen-Hersh |
+| Music Preparation Supervisor | Nick Cheng |
+| Produced on the Broadway stage | James Cresson, Martin Richards, Mary Lea Johnson, Robert Fryer |
+| Reed I | Steven Kenyon |
+| Reed II | Steven J Greenfield |
+| Reed III | Rick Heckman |
+| Reed IV | Mark Thrasher |
+| Reed V | Frank Santagata |
 | adaptation | Tim Pinckney |
 | music preparation | DJ Thacker |
 | reed i | Steven Kenyon |

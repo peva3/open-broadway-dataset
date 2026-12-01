@@ -8,13 +8,13 @@ aliases:
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-05-31"
   opening: "1979-06-13"
-  closing: null
+  closing: "1979-08-25"
 counts:
-  previews: null
+  previews: 15
   performances: 85
   intermissions: 1
 runtime_minutes: null
@@ -23,7 +23,7 @@ venues:
     - name: "22 Steps"
       city: "New York"
       start: "1979-06-13"
-      end: null
+      end: "1979-08-25"
       note: null
   pre_broadway:
     flagged: false
@@ -66,8 +66,28 @@ people:
       role: "composer"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Herbert Kaplan"
+      person_id: "46643"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Bruce W Coyle"
+      person_id: "13258"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "John Clifton"
+      person_id: "57138"
+    - department: "music"
+      role: "Special Orchestrations"
+      name: "Kirk Nurock"
+      person_id: "63931"
     - department: "direction"
       role: "director"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Laurents"
       person_id: "7134"
     - department: "design"
@@ -86,15 +106,49 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Philipp Jung"
+      person_id: "89879"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
   producers:
     - role: "producer"
       name: "Gladys Rackmil"
       person_id: "40857"
+    - role: "Producer"
+      name: "Gladys Nederlander"
+      person_id: "40848"
+    - role: "Producer"
+      name: "Fritz Holt"
+      person_id: "37199"
+    - role: "Producer"
+      name: "Barry M Brown"
+      person_id: "8562"
+    - role: "Producers' Associate"
+      name: "Amos Abrams"
+      person_id: "4319"
   crew:
     - role: "production stage manager"
       name: "James Pentecost"
       person_id: "52023"
     - role: "stage manager"
+      name: "Rick Ralston"
+      person_id: "93351"
+    - role: "Production Stage Manager"
+      name: "James Pentecost"
+      person_id: "52023"
+    - role: "Stage Manager"
       name: "Rick Ralston"
       person_id: "93351"
   orchestra: []
@@ -131,8 +185,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -169,13 +221,14 @@ Among those whose songs are included in the production are Peter Allen, Leonard 
 | Field | Value |
 | --- | --- |
 | Opened | 1979-06-13 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1979-05-31 |
+| Previews | 15 |
+| Closed | 1979-08-25 |
 | Performances | 85 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | 22 Steps, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -193,10 +246,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Bruce W Coyle |
+| Music Orchestrations | John Clifton |
+| Musical Director | Herbert Kaplan |
+| Special Orchestrations | Kirk Nurock |
 | assistant conductor | Bruce W Coyle |
 | composer | Stephen Sondheim |
 | lyricist | Bruce Sussman |
@@ -208,12 +269,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Laurents |
 | director | Arthur Laurents |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Ken Billington |
+| Scenic Design | Philipp Jung |
+| Sound Design | Abe Jacob |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Ken Billington |
 | scenic designer | Philipp Jung |
@@ -223,6 +289,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate General Manager | Eric M. Angelson |
+| Company Manager | Gary Gunas |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Shirley Herz |
+| Producer | Barry M Brown, Fritz Holt, Gladys Nederlander |
+| Producers' Associate | Amos Abrams |
 | advertising | Ash  LeDonne |
 | associate general manager | Eric Angelson |
 | company manager | Gary Gunas |
@@ -234,6 +307,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Pentecost |
+| Stage Manager | Rick Ralston |
 | production stage manager | James Pentecost |
 | stage manager | Rick Ralston |
 
@@ -245,6 +320,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Arthur Laurents, Phyllis Newman |
+| Conducted | Herbert Kaplan |
+| Featured Songs with Lyrics | Adolph Green, Betty Comden, Edward Kleban, Fred Ebb, Martin Charnin, Sheldon Harnick |
+| Featured Songs with Music | Jerry Bock, John Kander, Leonard Bernstein |
+| Featured Songs with Music and/or Lyrics | Barry Manilow, Jack Feldman, Joe Raposo, John Clifton |
+| Featuring songs with music and/or lyrics | Bruce Sussman, Carole Bayer Sager, Mary Rodgers, Peter Allen, Phyllis Newman, Stephen Sondheim |
+| Initial production, named My Mother Was a Fortune-Teller was presented | The Hudson Guild Theatre |
+| Musical Coordinator | Earl Shendell |
+| Original Presenter | The Studio Arena Theatre |
+| Photographer | Marc Raboy, Peter Cunningham |
+| Slides | John Hammil, Lucie D Grosvenor |
 | bookwriter | Phyllis Newman |
 | musical coordinator | Earl Shendell |
 | production photographer | Marc Raboy |
@@ -268,8 +354,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

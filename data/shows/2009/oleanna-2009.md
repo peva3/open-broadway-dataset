@@ -9,12 +9,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2009-09-29"
   opening: "2009-10-11"
   closing: "2009-12-06"
 counts:
-  previews: null
-  performances: 0
+  previews: 15
+  performances: 65
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -58,7 +58,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Carol"
+      performer: "Blair Baker"
+      person_id: "11692"
+      covers: null
+      start: null
+      end: null
+    - character: "John"
+      performer: "Marty Lodge"
+      person_id: "75421"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -70,6 +82,30 @@ people:
       role: "fight director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Jennifer Slattery"
+      person_id: "pbp-jenniferslattery"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Center Theatre Group Artistic Director"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - department: "direction"
+      role: "Center Theatre Group Managing Director"
+      name: "Charles Dillingham"
+      person_id: "16177"
+    - department: "direction"
+      role: "Center Theatre Group Founding Artistic Director"
+      name: "Gordon Davidson"
+      person_id: "41263"
     - department: "design"
       role: "associate scenic designer"
       name: "Caleb Levengood"
@@ -90,10 +126,69 @@ people:
       role: "scenic designer"
       name: "Neil Patel"
       person_id: "84157"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Neil Patel"
+      person_id: "84157"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Caleb Levengood"
+      person_id: "13994"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Carolyn Wong"
+      person_id: "15072"
   producers:
     - role: "producer"
       name: "Hop Theatricals"
       person_id: "47222"
+    - role: "Producer"
+      name: "Jeffrey Finn"
+      person_id: "54293"
+    - role: "Producer"
+      name: "Arlene Scanlan"
+      person_id: "pbp-arlenescanlan"
+    - role: "Producer"
+      name: "Jed Bernstein"
+      person_id: "54121"
+    - role: "Producer"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "Producer"
+      name: "Carla Emil"
+      person_id: "pbp-carlaemil"
+    - role: "Producer"
+      name: "Ergo Entertainment"
+      person_id: "pbp-ergoentertainment"
+    - role: "Producer"
+      name: "Harbor Entertainment"
+      person_id: "pbp-harborentertainment"
+    - role: "Producer"
+      name: "Elie Hirschfeld"
+      person_id: "pbp-eliehirschfeld"
+    - role: "Producer"
+      name: "Rachel Hirschfeld"
+      person_id: "pbp-rachelhirschfeld"
+    - role: "Producer"
+      name: "Hop Theatricals"
+      person_id: "47222"
+    - role: "Producer"
+      name: "Brian M. Fenty"
+      person_id: "pbp-brianmfenty"
+    - role: "Producer"
+      name: "Martha H. Jones"
+      person_id: "pbp-marthahjones"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
   crew:
     - role: "production stage manager"
       name: "Charles Means"
@@ -102,6 +197,15 @@ people:
       name: "Juniper Street Productions"
       person_id: "61541"
     - role: "stage manager"
+      name: "Marti McIntosh"
+      person_id: "75194"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Charles Means"
+      person_id: "16737"
+    - role: "Stage Manager"
       name: "Marti McIntosh"
       person_id: "75194"
   orchestra: []
@@ -184,11 +288,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -224,9 +325,10 @@ Oleanna is a 1992 two-character play by David Mamet, about the power struggle be
 | Field | Value |
 | --- | --- |
 | Opened | 2009-10-11 |
-| Previewed from | — |
+| Previewed from | 2009-09-29 |
+| Previews | 15 |
 | Closed | 2009-12-06 |
-| Performances | unknown |
+| Performances | 65 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
@@ -249,7 +351,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carol | Blair Baker | Understudy/Swing |
+| John | Marty Lodge | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -259,6 +368,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Jennifer Slattery |
+| Center Theatre Group Artistic Director | Michael Ritchie |
+| Center Theatre Group Founding Artistic Director | Gordon Davidson |
+| Center Theatre Group Managing Director | Charles Dillingham |
+| Director | Doug Hughes |
+| Fight Director | Rick Sordelet |
 | director | Doug Hughes |
 | fight director | Rick Sordelet |
 
@@ -266,6 +381,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Carolyn Wong |
+| Associate Scenic Designer | Caleb Levengood |
+| Costume Design | Catherine Zuber |
+| Lighting Design | Donald Holder |
+| Scenic Design | Neil Patel |
 | associate lighting designer | Carolyn Wong |
 | associate scenic designer | Caleb Levengood |
 | costume designer | Catherine Zuber |
@@ -276,6 +396,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Penelope Daulton |
+| General Manager | Alan Wasser, Allan Williams, Mark Shacket |
+| General Press Representative | The Publicity Office |
+| Marketing | B&amp;B Marketing |
+| Press Representative | Jeremy Shaffer, Marc Thibodeau, Matthew Fasano, Michael S Borowski |
+| Producer | Arlene Scanlan, Brian M. Fenty, Carla Emil, Center Theatre Group, Elie Hirschfeld, Ergo Entertainment, Harbor Entertainment, Hop Theatricals, Jed Bernstein, Jeffrey Finn, Ken Davenport, Martha H. Jones, Rachel Hirschfeld |
 | advertising | Inc. Spotco |
 | company manager | Penelope Daulton |
 | general manager | Allan Williams |
@@ -287,6 +414,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Charles Means |
+| Stage Manager | Marti McIntosh |
 | production manager | Juniper Street Productions |
 | production stage manager | Charles Means |
 | stage manager | Marti McIntosh |
@@ -299,6 +429,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Captain | Charles Means |
+| Photographer | Craig Schwartz |
+| Playwright | David Mamet |
 | playwright | David Mamet |
 | production photographer | Craig Schwartz |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -342,14 +475,10 @@ There have been several endings produced for the end of Act III.  In the origina
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

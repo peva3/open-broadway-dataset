@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-10-30"
   opening: "1975-11-03"
   closing: "1976-01-04"
 counts:
-  previews: null
+  previews: 5
   performances: 72
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Bartender"
+      performer: "Robert T O'Rourke"
+      person_id: "94869"
+      covers: null
+      start: null
+      end: null
+    - character: "Carla; Rona; Wanda"
+      performer: "Giulia Pagano"
+      person_id: "40687"
+      covers: null
+      start: null
+      end: null
+    - character: "Mark; Sparger"
+      performer: "Douglas Travis"
+      person_id: "25755"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Clive Donner"
+      person_id: "19185"
+    - department: "direction"
+      role: "Director"
       name: "Clive Donner"
       person_id: "19185"
     - department: "design"
@@ -102,6 +124,10 @@ people:
       role: "production designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Michael Harvey"
@@ -112,11 +138,23 @@ people:
     - role: "producer (in association with)"
       name: "Robert Colby"
       person_id: "93895"
+    - role: "Producer"
+      name: "Michael Harvey"
+      person_id: "90531"
+    - role: "Associate Producer"
+      name: "Ramon Getzov"
+      person_id: "91246"
   crew:
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
     - role: "assistant stage manager"
+      name: "Robert T O'Rourke"
+      person_id: "94869"
+    - role: "Production Stage Manager"
+      name: "Mark Wright"
+      person_id: "74847"
+    - role: "Assistant Stage Manager"
       name: "Robert T O'Rourke"
       person_id: "94869"
   orchestra: []
@@ -165,11 +203,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -205,7 +240,8 @@ Kennedy's Children is a 1973 play written by Robert Patrick. It originally opene
 | Field | Value |
 | --- | --- |
 | Opened | 1975-11-03 |
-| Previewed from | — |
+| Previewed from | 1975-10-30 |
+| Previews | 5 |
 | Closed | 1976-01-04 |
 | Performances | 72 |
 | Intermissions | 0 |
@@ -234,7 +270,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bartender | Robert T O'Rourke | Understudy/Swing |
+| Carla; Rona; Wanda | Giulia Pagano | Understudy/Swing |
+| Mark; Sparger | Douglas Travis | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -244,12 +288,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clive Donner |
 | director | Clive Donner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Martin Aronstein |
 | lighting designer | Martin Aronstein |
 | production designer | Santo Loquasto |
 
@@ -257,6 +303,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Great Scott Advertising |
+| Associate Producer | Ramon Getzov |
+| Company Manager | Robert Frissell |
+| General Manager | Jay Kingwill |
+| General Press Representative | David Powers |
+| Producer | Michael Harvey |
 | advertising | Great Scott Advertising |
 | associate producer | Ramon Getzov |
 | company manager | Robert Frissell |
@@ -269,6 +321,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert T O'Rourke |
+| Production Stage Manager | Mark Wright |
 | assistant stage manager | Robert T O'Rourke |
 | production stage manager | Mark Wright |
 
@@ -280,6 +334,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Originally presented in May, 1973 | Playwrights Horizons |
+| Produced in Association with | Robert Colby |
+| Production Design | Santo Loquasto |
+| Writer | Robert Patrick |
 | playwright | Robert Patrick |
 | theatre owner / operator | The Shubert Organization |
 
@@ -307,14 +365,12 @@ Five people in a dive bar on the Lower East Side of Manhattan contemplate their 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-02-13"
-  closing: null
+  closing: "1928-03-01"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Eltinge 42nd Street Theatre"
       city: "New York"
       start: "1928-02-13"
-      end: null
+      end: "1928-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -87,8 +87,18 @@ people:
       role: "director (staging)"
       name: "Rouben Mamoulian"
       person_id: "96432"
+    - department: "direction"
+      role: "Staging"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
   producers:
     - role: "producer"
+      name: "Robert Rockmore"
+      person_id: "94745"
+    - role: "Producer"
+      name: "Kenneth MacGowan"
+      person_id: "63397"
+    - role: "Producer"
       name: "Robert Rockmore"
       person_id: "94745"
   crew: []
@@ -127,7 +137,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -157,12 +166,13 @@ sources:
 | --- | --- |
 | Opened | 1928-02-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-03-01 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Eltinge 42nd Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -186,6 +196,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -194,6 +208,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Rouben Mamoulian |
 | director (staging) | Rouben Mamoulian |
 
 ## Design
@@ -204,6 +219,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Kenneth MacGowan, Robert Rockmore |
 | producer | Robert Rockmore |
 
 ## Stage Crew
@@ -218,6 +234,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lawrence Langner |
 | playwright | Lawrence Langner |
 
 ## Box Office
@@ -238,7 +255,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

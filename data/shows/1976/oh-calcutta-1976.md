@@ -100,7 +100,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy"
+      performer: "Bill Bass"
+      person_id: "11035"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Peggy Jean Waller"
+      person_id: "88598"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -116,6 +128,18 @@ people:
       role: "composer/lyricist"
       name: "Stanley Walden"
       person_id: "100971"
+    - department: "music"
+      role: "Musical Director"
+      name: "Stanley Walden"
+      person_id: "100971"
+    - department: "music"
+      role: "Conductor"
+      name: "Michael Tschudin"
+      person_id: "79242"
+    - department: "music"
+      role: "Conductor"
+      name: "Norman Bergen"
+      person_id: "85360"
     - department: "direction"
       role: "director"
       name: "Jacques Levy"
@@ -132,6 +156,18 @@ people:
       role: "assistant to the choreographer"
       name: "Pamela Pilkenton"
       person_id: "86672"
+    - department: "direction"
+      role: "Director"
+      name: "Jacques Levy"
+      person_id: "51029"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Margo Sappington"
+      person_id: "72861"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Cheryl Hartley"
+      person_id: "pbp-cherylhartley"
     - department: "design"
       role: "lighting designer"
       name: "Harry Silverglat"
@@ -148,6 +184,30 @@ people:
       role: "sound designer"
       name: "Sander Hacker"
       person_id: "98445"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design Supervisor"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Silverglat"
+      person_id: "44403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Harry Silverglat"
+      person_id: "44403"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kenneth M Yount"
+      person_id: "63396"
+    - department: "design"
+      role: "Sound Design"
+      name: "Sander Hacker"
+      person_id: "98445"
   producers:
     - role: "executive producer"
       name: "Maria Di Dia"
@@ -155,6 +215,18 @@ people:
     - role: "producer"
       name: "Norman Kean"
       person_id: "85425"
+    - role: "Executive Producer"
+      name: "Maria Di Dia"
+      person_id: "73078"
+    - role: "Producer"
+      name: "Norman Kean"
+      person_id: "85425"
+    - role: "Producer"
+      name: "Hillard Elkins"
+      person_id: "47061"
+    - role: "Producer"
+      name: "Robert S Fishko"
+      person_id: "94768"
   crew:
     - role: "production stage manager"
       name: "David Rubinstein"
@@ -165,8 +237,107 @@ people:
     - role: "production manager"
       name: "Sam Stickler"
       person_id: "98209"
+    - role: "Production Manager"
+      name: "Sam Stickler"
+      person_id: "98209"
+    - role: "Production Stage Manager"
+      name: "David Rubinstein"
+      person_id: "22225"
+    - role: "Assistant Stage Manager"
+      name: "Maria Di Dia"
+      person_id: "73078"
+    - role: "Stage Manager"
+      name: "Ron Nash"
+      person_id: "95659"
+    - role: "Stage Manager"
+      name: "Maria Di Dia"
+      person_id: "73078"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "William Mesnik"
+      person_id: "111175"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "William Thomas"
+      person_id: "111593"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Danielle P Connell"
+      person_id: "21127"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Jacqueline Carol"
+      person_id: "50934"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Ann Neville"
+      person_id: "5374"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Louis Silvers"
+      person_id: "69267"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Richert Easley"
+      person_id: "93292"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Samuel Cohen"
+      person_id: "98323"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Amy Fortgang"
+      person_id: "pbp-amyfortgang"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Cheryl Hartley"
+      person_id: "pbp-cherylhartley"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Coline Morse"
+      person_id: "pbp-colinemorse"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "David Heisey"
+      person_id: "pbp-davidheisey"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Gary Meitrott"
+      person_id: "pbp-garymeitrott"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Jacqueline Fay"
+      person_id: "pbp-jacquelinefay"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Jodi Johnson"
+      person_id: "pbp-jodijohnson"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Julie Ridge"
+      person_id: "pbp-julieridge"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Katherine Miller"
+      person_id: "pbp-katherinemiller"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Lee Ramey"
+      person_id: "pbp-leeramey"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Peter J. Lanigan"
+      person_id: "pbp-peterjlanigan"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Philip Gibson"
+      person_id: "pbp-philipgibson"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Tom Lantzy"
+      person_id: "pbp-tomlantzy"
+      character: "Performer"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-06-09"
@@ -1285,11 +1456,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1328,6 +1497,7 @@ The title is taken from a painting by French artist Clovis Trouille, a portrait 
 | --- | --- |
 | Opened | 1976-09-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1989-08-06 |
 | Performances | 5,959 |
 | Intermissions | 1 |
@@ -1358,12 +1528,43 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Bill Bass | Understudy/Swing |
+| Understudy | Peggy Jean Waller | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | William Mesnik | Replacement Performer |
+| Performer | William Thomas | Replacement Performer |
+| Performer | Danielle P Connell | Replacement Performer |
+| Performer | Jacqueline Carol | Replacement Performer |
+| Performer | Ann Neville | Replacement Performer |
+| Performer | Louis Silvers | Replacement Performer |
+| Performer | Richert Easley | Replacement Performer |
+| Performer | Samuel Cohen | Replacement Performer |
+| Performer | Amy Fortgang | Replacement Performer |
+| Performer | Cheryl Hartley | Replacement Performer |
+| Performer | Coline Morse | Replacement Performer |
+| Performer | David Heisey | Replacement Performer |
+| Performer | Gary Meitrott | Replacement Performer |
+| Performer | Jacqueline Fay | Replacement Performer |
+| Performer | Jodi Johnson | Replacement Performer |
+| Performer | Julie Ridge | Replacement Performer |
+| Performer | Katherine Miller | Replacement Performer |
+| Performer | Lee Ramey | Replacement Performer |
+| Performer | Peter J. Lanigan | Replacement Performer |
+| Performer | Philip Gibson | Replacement Performer |
+| Performer | Tom Lantzy | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Michael Tschudin, Norman Bergen |
+| Musical Director | Stanley Walden |
 | composer/lyricist | Stanley Walden |
 | conductor | Michael Tschudin |
 | musical director | Stanley Walden |
@@ -1372,6 +1573,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Cheryl Hartley |
+| Choreographer | Margo Sappington |
+| Director | Jacques Levy |
 | assistant to the choreographer | Pamela Pilkenton |
 | assistant to the director | Nancy Tribush |
 | choreographer | Margo Sappington |
@@ -1381,6 +1585,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kenneth M Yount |
+| Costume Design Supervisor | James Tilton |
+| Lighting Design | Harry Silverglat |
+| Scenic Design | Harry Silverglat, James Tilton |
+| Sound Design | Sander Hacker |
 | costume designer | Kenneth M Yount |
 | lighting designer | Harry Silverglat |
 | scenic designer | James Tilton |
@@ -1390,6 +1599,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Michael DeLuise, The Blaine Thompson Agency |
+| Assistant General Manager | Tobias Beckwith |
+| Casting | Feuer &amp; Ritzer |
+| Company Manager | Doris J. Buberl, James Fiore |
+| Executive Producer | Maria Di Dia |
+| General Manager | Doris J. Buberl, Norman Kean |
+| General Press Representative | Les Schecter Associates |
+| Press Associate | Herb Striesfield |
+| Producer | Hillard Elkins, Norman Kean, Robert S Fishko |
 | advertising | Michael DeLuise |
 | assistant general manager | Tobias Beckwith |
 | casting | Feuer  Ritzer |
@@ -1403,6 +1621,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Maria Di Dia |
+| Production Manager | Sam Stickler |
+| Production Stage Manager | David Rubinstein |
+| Stage Manager | Maria Di Dia, Ron Nash |
 | production manager | Sam Stickler |
 | production stage manager | David Rubinstein |
 | stage manager | Ron Nash |
@@ -1415,6 +1637,23 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional music and lyrics | Jacques Levy, Stanley Walden |
+| Conception | Jacques Levy |
+| Conducted | Ronnie Lawson |
+| Contributions | Clovis Trouille, Dan Greenburg, David Newman, Jacques Levy, John Lennon, Jules Feiffer, Kenneth Tynan, Lenore Kandel, Leonard Melfi, Robert Benton, Sam Shepard, Sherman Yellen |
+| Dance Captain | Ron Nash |
+| Devised by | Kenneth Tynan |
+| Lighting Supervisor | William H Batchelder |
+| Live Action Film | Ron Merk |
+| Music and lyrics | Peter Schickele, Robert Dennis, Stanley Walden |
+| Photographer | David Vance, Kenn Duncan, Martha Swope |
+| Production Associate | Karen Nagle |
+| Production Supervisor | Ron Nash |
+| Projected Media designed | Gardner Compton |
+| Promotions | Sy Presten |
+| Technical Staff | Jim Bryne |
+| Technical Supervisor | Jim Bryne |
+| The Production Played 23 Weeks At | The Coconut Grove Playhouse |
 | conceiver | Kenneth Tynan |
 | lighting supervisor | William H Batchelder |
 | production associate | Karen Nagle |
@@ -1455,13 +1694,10 @@ A number of sketches were cut before the show opened, by writers including Julia
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

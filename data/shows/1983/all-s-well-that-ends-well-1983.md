@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-04-02"
   opening: "1983-04-13"
   closing: "1983-05-15"
 counts:
-  previews: null
+  previews: 11
   performances: 38
   intermissions: 0
 runtime_minutes: null
@@ -205,7 +205,156 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lady; Maid; Waitress"
+      performer: "Vivienne Argent"
+      person_id: "108236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady; Maid; Waitress"
+      performer: "Noelyn George"
+      person_id: "85127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman and suitor; Soldier"
+      performer: "Tom Hunsinger"
+      person_id: "105452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman and suitor; Soldier"
+      performer: "Christopher Hurst"
+      person_id: "18092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertram's servant; Gentleman and suitor; Soldier"
+      performer: "John McAndrew"
+      person_id: "58088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady; Maid; Mariana"
+      performer: "Elizabeth Rider"
+      person_id: "29730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman and suitor; Soldier"
+      performer: "Gary Sharkey"
+      person_id: "37765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady; Maid; Violenta"
+      performer: "Susan Jane Tanner"
+      person_id: "102112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman and suitor; Soldier"
+      performer: "Graham Turner"
+      person_id: "41788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Countess of Rossillion"
+      performer: "Margaret Tyzack"
+      person_id: "72691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady; Maid; Waitress"
+      performer: "June Watts"
+      person_id: "61517"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Captain Parolles"
+      performer: "Roger Allam"
+      person_id: "95342"
+      covers: null
+      start: null
+      end: null
+    - character: "Rynaldo"
+      performer: "Tom Hunsinger"
+      person_id: "105452"
+      covers: null
+      start: null
+      end: null
+    - character: "Bertram; Captain Dumain, the younger"
+      performer: "Christopher Hurst"
+      person_id: "18092"
+      covers: null
+      start: null
+      end: null
+    - character: "Morgan; The Duke of Florence"
+      performer: "John McAndrew"
+      person_id: "58088"
+      covers: null
+      start: null
+      end: null
+    - character: "Helena"
+      performer: "Deirdra Morris"
+      person_id: "22797"
+      covers: null
+      start: null
+      end: null
+    - character: "The King of France"
+      performer: "George Raistrick"
+      person_id: "39287"
+      covers: null
+      start: null
+      end: null
+    - character: "Diana; Violenta"
+      performer: "Elizabeth Rider"
+      person_id: "29730"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Lafeu"
+      performer: "John Rogan"
+      person_id: "58453"
+      covers: null
+      start: null
+      end: null
+    - character: "A Gentleman; Captain Dumaine, the elder"
+      performer: "Gary Sharkey"
+      person_id: "37765"
+      covers: null
+      start: null
+      end: null
+    - character: "Mariana; Widow Capilet"
+      performer: "Susan Jane Tanner"
+      person_id: "102112"
+      covers: null
+      start: null
+      end: null
+    - character: "Bertram's servant; Lavache"
+      performer: "Graham Turner"
+      person_id: "41788"
+      covers: null
+      start: null
+      end: null
+    - character: "The Countess of Rossillion"
+      performer: "Gillian Webb"
+      person_id: "40567"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -217,8 +366,24 @@ people:
       role: "composer (incidental music)"
       name: "Guy Woolfenden"
       person_id: "42390"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald Johnston"
+      person_id: "24285"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Guy Woolfenden"
+      person_id: "42390"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Guy Woolfenden"
+      person_id: "42390"
     - department: "direction"
       role: "director"
+      name: "Trevor Nunn"
+      person_id: "106147"
+    - department: "direction"
+      role: "Director"
       name: "Trevor Nunn"
       person_id: "106147"
     - department: "design"
@@ -233,6 +398,18 @@ people:
       role: "costume designer"
       name: "Linda Fisher"
       person_id: "67744"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Gunter"
+      person_id: "57606"
+    - department: "design"
+      role: "Costume Design"
+      name: "Linda Fisher"
+      person_id: "67744"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -243,11 +420,53 @@ people:
     - role: "producer"
       name: "Nelle Nugent"
       person_id: "84247"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Producer"
+      name: "ABC Video Enterprises, Inc."
+      person_id: "pbp-abcvideoenterprisesinc"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Rhoda R. Herrick"
+      person_id: "pbp-rhodarherrick"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "MGM/United Artists Home Entertainment Group, Inc."
+      person_id: "pbp-mgmunitedartistshomeentertainmentgroupinc"
+    - role: "Producer"
+      name: "The Mutual Benefit Companies"
+      person_id: "pbp-themutualbenefitcompanies"
+    - role: "Original Producer"
+      name: "The Royal Shakespeare Company"
+      person_id: "pbp-theroyalshakespearecompany"
   crew:
     - role: "production stage manager"
       name: "Janet Beroza"
       person_id: "52833"
     - role: "assistant stage manager"
+      name: "Simon Dodson"
+      person_id: "100278"
+    - role: "Production Stage Manager"
+      name: "Janet Beroza"
+      person_id: "52833"
+    - role: "Stage Manager"
+      name: "Jane Tamlyn"
+      person_id: "52773"
+    - role: "Deputy Stage Manager"
+      name: "Vikki Heywood"
+      person_id: "107356"
+    - role: "Assistant Stage Manager"
       name: "Simon Dodson"
       person_id: "100278"
   orchestra: []
@@ -312,7 +531,7 @@ awards:
     result: "nominated"
     recipient: "Lindy Hemming"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-lindyhemming"
     productions:
       - "All's Well That Ends Well"
     production_ids:
@@ -342,7 +561,7 @@ awards:
     result: "nominated"
     recipient: "Robert Bryan"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-robertbryan"
     productions:
       - "All's Well That Ends Well"
     production_ids:
@@ -386,11 +605,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -427,7 +643,8 @@ The play is considered one of Shakespeare's "problem plays", those that pose eth
 | Field | Value |
 | --- | --- |
 | Opened | 1983-04-13 |
-| Previewed from | — |
+| Previewed from | 1983-04-02 |
+| Previews | 11 |
 | Closed | 1983-05-15 |
 | Performances | 38 |
 | Intermissions | 0 |
@@ -445,6 +662,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Gentleman | George Raistrick |
 | Bertram | Philip Franks |
+| Bertram's servant; Gentleman and suitor; Soldier | John McAndrew |
 | Captain Dumain, the younger | Simon Templeman |
 | Captain Dumaine, the elder | Peter Land |
 | Captain Parolles | Stephen Moore |
@@ -452,7 +670,16 @@ No pre-Broadway engagement recorded.
 | Gentleman and suitor | Tom Hunsinger |
 | Gentleman and suitor | Christopher Hurst |
 | Gentleman and suitor | Gary Sharkey |
+| Gentleman and suitor; Soldier | Tom Hunsinger |
+| Gentleman and suitor; Soldier | Christopher Hurst |
+| Gentleman and suitor; Soldier | Gary Sharkey |
+| Gentleman and suitor; Soldier | Graham Turner |
 | Helena | Harriet Walter |
+| Lady; Maid; Mariana | Elizabeth Rider |
+| Lady; Maid; Violenta | Susan Jane Tanner |
+| Lady; Maid; Waitress | Vivienne Argent |
+| Lady; Maid; Waitress | June Watts |
+| Lady; Maid; Waitress | Noelyn George |
 | Lavache | Geoffrey Hutchings |
 | Lord Lafeu | Robert Eddison |
 | Maid | Vivienne Argent |
@@ -464,6 +691,7 @@ No pre-Broadway engagement recorded.
 | Soldier | Graham Turner |
 | Soldier | John McAndrew |
 | Te Countess of Rossillion | Margaret Tyzack |
+| The Countess of Rossillion | Margaret Tyzack |
 | The Duke of Florence | John Rogan |
 | The King of France | John Franklyn Robbins |
 | Violenta | Susan Jane Tanner |
@@ -473,12 +701,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Gentleman; Captain Dumaine, the elder | Gary Sharkey | Understudy/Swing |
+| Bertram's servant; Lavache | Graham Turner | Understudy/Swing |
+| Bertram; Captain Dumain, the younger | Christopher Hurst | Understudy/Swing |
+| Captain Parolles | Roger Allam | Understudy/Swing |
+| Diana; Violenta | Elizabeth Rider | Understudy/Swing |
+| Helena | Deirdra Morris | Understudy/Swing |
+| Lord Lafeu | John Rogan | Understudy/Swing |
+| Mariana; Widow Capilet | Susan Jane Tanner | Understudy/Swing |
+| Morgan; The Duke of Florence | John McAndrew | Understudy/Swing |
+| Rynaldo | Tom Hunsinger | Understudy/Swing |
+| The Countess of Rossillion | Gillian Webb | Understudy/Swing |
+| The King of France | George Raistrick | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Guy Woolfenden |
+| Incidental Music Arrangements | Guy Woolfenden |
+| Musical Director | Donald Johnston |
 | composer (incidental music) | Guy Woolfenden |
 | musical director | Donald Johnston |
 
@@ -486,12 +734,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Trevor Nunn |
 | director | Trevor Nunn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Linda Fisher |
+| Lighting Design | Beverly Emmons |
+| Scenic Design | John Gunter |
 | costume designer | Linda Fisher |
 | lighting designer | Beverly Emmons |
 | scenic designer | John Gunter |
@@ -500,6 +752,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | Jane Tamlyn, Steven Suskin |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Joshua Ellis, Solters / Roskin / Friedman, Inc. |
+| Marketing Assistant | James C. Ezzes |
+| Original Producer | The Royal Shakespeare Company |
+| Producer | ABC Video Enterprises, Inc., Elizabeth I McCann, Jujamcyn Theaters, MGM/United Artists Home Entertainment Group, Inc., Nelle Nugent, Rhoda R. Herrick, Roger Berlind, The Mutual Benefit Companies, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jane Tamlyn |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -512,6 +771,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Simon Dodson |
+| Deputy Stage Manager | Vikki Heywood |
+| Production Stage Manager | Janet Beroza |
+| Stage Manager | Jane Tamlyn |
 | assistant stage manager | Simon Dodson |
 | production stage manager | Janet Beroza |
 
@@ -523,6 +786,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| American Settings Designed in Association with | John Kasarda |
+| Costumes After Original Designs by | Lindy Hemming |
+| Dances | Geraldine Stephenson |
+| Lighting After Original Designs by | Robert Bryan |
+| Logo and Playbill Cover Art Design | Ginni Moo Young |
+| Music Contractor | Mel Rodnon |
+| Photographer | Nobby Clark |
+| Produced by Arrangement with | The Royal Shakespeare Company |
+| Production Coordinator | Mary T Nealon |
+| Sound Supervision | T Richard Fitzgerald |
+| Writer | William Shakespeare |
 | music | Richard Weinstock |
 | music contractor | Mel Rodnon |
 | production coordinator | Mary T Nealon |
@@ -562,14 +836,12 @@ Helena fakes her own death. Bertram, thinking he is free of her, comes home. He 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -121,6 +121,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Elaine Barrie"
+      person_id: "pbp-elainebarrie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ernst Robert"
+      person_id: "31667"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,12 +143,26 @@ people:
       role: "director"
       name: "Otto L Preminger"
       person_id: "86361"
+    - department: "direction"
+      role: "Director"
+      name: "Otto Preminger"
+      person_id: "86374"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
+      name: "Richard Myers"
+      person_id: "92998"
+    - role: "Producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+    - role: "Producer"
       name: "Richard Myers"
       person_id: "92998"
   crew:
@@ -142,6 +170,12 @@ people:
       name: "Fred Sears"
       person_id: "36632"
     - role: "assistant stage manager"
+      name: "George Reynolds"
+      person_id: "39308"
+    - role: "Stage Manager"
+      name: "Fred Sears"
+      person_id: "36632"
+    - role: "Assistant Stage Manager"
       name: "George Reynolds"
       person_id: "39308"
   orchestra: []
@@ -207,6 +241,7 @@ sources:
 | --- | --- |
 | Opened | 1940-01-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-05-18 |
 | Performances | 117 |
 | Intermissions | 0 |
@@ -234,6 +269,8 @@ No pre-Broadway engagement recorded.
 | Portia Trent | Patricia Waters |
 | Reed Hanson | Otto Hulett |
 | Titcomb | George Reynolds |
+| Unnamed role | Ernst Robert |
+| Unnamed role | Elaine Barrie |
 | Willard Nelson | Phillip Reed |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -241,6 +278,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -250,18 +291,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Otto Preminger |
 | director | Otto L Preminger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Frank Goodman |
+| Company Manager | Pierce Power Waters |
+| Press Representative | Charles Washburn |
+| Producer | Richard Aldrich, Richard Myers |
 | associate press representative | Frank Goodman |
 | company manager | Pierce Power Waters |
 | press representative | Charles Washburn |
@@ -271,6 +318,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | George Reynolds |
+| Stage Manager | Fred Sears |
 | assistant stage manager | George Reynolds |
 | stage manager | Fred Sears |
 
@@ -282,6 +331,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Maurice Nitke |
+| Writer | Catherine Turney, Jerry Horwin |
 | assistant to mr. oenslager | Isaac Benesch |
 | playwright | Catherine Turney |
 | theatre owner / operator | Select Operating Corporation |

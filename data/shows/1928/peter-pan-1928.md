@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-26"
-  closing: null
+  closing: "1928-12-01"
 counts:
   previews: null
   performances: 28
@@ -22,7 +22,7 @@ venues:
     - name: "Civic Repertory Theatre"
       city: "New York"
       start: "1928-11-26"
-      end: null
+      end: "1928-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -261,6 +261,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Peter Pan"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blackman; Redskin"
+      performer: "Ted Fetter"
+      person_id: "103202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Tramp; Mullins"
+      performer: "Robert H Gordon"
+      person_id: "94187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crocodile; Jukes"
+      performer: "Gladys Meyer"
+      person_id: "40834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecco; Ostrich"
+      performer: "Harold Moulton"
+      person_id: "43381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Cabman; Cookson"
+      performer: "Robert Ross"
+      person_id: "94755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nibs"
+      performer: "Lester Salkow"
+      person_id: "76472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jukes; Redskin"
+      performer: "Herbert Shapiro"
+      person_id: "46719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Redskin"
+      performer: "Anne Dawson"
+      person_id: "pbp-annedawson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate; Redskin"
+      performer: "Lewis Leverett"
+      person_id: "67038"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -273,18 +343,41 @@ people:
       role: "composer/lyricist"
       name: "John Crook"
       person_id: "57190"
+    - department: "music"
+      role: "Composer"
+      name: "John Crook"
+      person_id: "57190"
     - department: "direction"
       role: "fight director"
       name: "George Santelli"
       person_id: "39366"
+    - department: "direction"
+      role: "Director"
+      name: "Eva LeGallienne"
+      person_id: "32624"
+    - department: "direction"
+      role: "Director"
+      name: "J Blake Scott"
+      person_id: "49286"
     - department: "design"
       role: "costume designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Costume Design"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Civic Repertory Theatre, Inc."
+      person_id: "pbp-civicrepertorytheatreinc"
   crew:
     - role: "assistant stage manager"
       name: "Francoise Du Moulin"
@@ -292,82 +385,31 @@ people:
     - role: "stage manager"
       name: "Walter Tupper Jones"
       person_id: "109341"
+    - role: "Stage Manager"
+      name: "Walter Tupper Jones"
+      person_id: "109341"
+    - role: "Assistant Stage Manager"
+      name: "Francoise Du Moulin"
+      person_id: "35150"
+    - role: "Assistant Stage Manager"
+      name: "Landon Herrick"
+      person_id: "64569"
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1990-12-16"
-  last_week: "1992-01-05"
-  weeks: 12
-  total_gross: 4313482
-  total_attendance: 108963
-  total_performances: 93
-  average_ticket: 39.59
-  average_capacity_pct: 72.9
-  best_week: "1991-12-29"
-  best_week_gross: 532630
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1990-12-16"
-      gross: 300982
-      attendance: 8414
-      capacity_pct: 70.49
-      performances: 5
-    - week: "1990-12-23"
-      gross: 322921
-      attendance: 8144
-      capacity_pct: 68.23
-      performances: 8
-    - week: "1990-12-30"
-      gross: 168592
-      attendance: 4953
-      capacity_pct: 41.5
-      performances: 8
-    - week: "1991-01-06"
-      gross: 404548
-      attendance: 9800
-      capacity_pct: 82.1
-      performances: 8
-    - week: "1991-01-13"
-      gross: 377605
-      attendance: 9397
-      capacity_pct: 78.73
-      performances: 8
-    - week: "1991-01-20"
-      gross: 426694
-      attendance: 11798
-      capacity_pct: 98.84
-      performances: 8
-    - week: "1991-12-01"
-      gross: 320890
-      attendance: 8806
-      capacity_pct: 67.91
-      performances: 8
-    - week: "1991-12-08"
-      gross: 320013
-      attendance: 8431
-      capacity_pct: 65.01
-      performances: 8
-    - week: "1991-12-15"
-      gross: 321380
-      attendance: 8161
-      capacity_pct: 62.93
-      performances: 8
-    - week: "1991-12-22"
-      gross: 354596
-      attendance: 8770
-      capacity_pct: 67.63
-      performances: 8
-    - week: "1991-12-29"
-      gross: 532630
-      attendance: 11781
-      capacity_pct: 90.85
-      performances: 8
-    - week: "1992-01-05"
-      gross: 462631
-      attendance: 10508
-      capacity_pct: 81.03
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Peter Pan (play and novel)"
   url: "https://en.wikipedia.org/wiki/Peter_Pan_%28play_and_novel%29"
@@ -384,11 +426,12 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -405,9 +448,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Peter Pan
@@ -426,12 +466,13 @@ Prior to the publication of Barrie's novel, the play was …
 | --- | --- |
 | Opened | 1928-11-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-12-01 |
 | Performances | 28 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Civic Repertory Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -442,9 +483,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Cabman | Robert Ross |
+| A Cabman; Cookson | Robert Ross |
 | A Tramp | Robert H Gordon |
+| A Tramp; Mullins | Robert H Gordon |
+| Blackman; Redskin | Ted Fetter |
 | Cecco | Harold Moulton |
+| Cecco; Ostrich | Harold Moulton |
 | Crocodile | Gladys Meyer |
+| Crocodile; Jukes | Gladys Meyer |
 | Curly | Alfred Corn |
 | First Twin | David Vivian |
 | Gentleman Starkey | Sayre Crawley |
@@ -452,18 +498,23 @@ No pre-Broadway engagement recorded.
 | James Hook | Egon Brecher |
 | John Napoleon Darling | Charles McCarthy |
 | Jukes | Herbert Shapiro |
+| Jukes; Redskin | Herbert Shapiro |
 | Liza | Beatrice De Neergaard |
 | Michael Nicolas Darling | Vernon Jones |
 | Mr. Darling | Donald Cameron |
 | Mrs. Darling | Mary Ward |
 | Nana | J Edward Bromberg |
 | Nibs | Lester Salkow |
+| Nibs | Lester Salkow |
 | Noodles | Walter Beck |
 | Peter Pan | Eva Le Gallienne |
+| Peter Pan | Eva LeGallienne |
 | Pirate | Lewis Leverett |
+| Pirate; Redskin | Lewis Leverett |
 | Redskin | Ted Fetter |
 | Redskin | Georgiana Brand |
 | Redskin | Paula Miller |
+| Redskin | Anne Dawson |
 | Second Twin | Henry Melvin |
 | Slightly | Landon Herrick |
 | Smee | John Eldridge |
@@ -481,10 +532,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | John Crook |
 | composer/lyricist | John Crook |
 | dance music arranger | J Blake Scott |
 
@@ -492,18 +548,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eva LeGallienne, J Blake Scott |
 | fight director | George Santelli |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Aline Bernstein |
+| Scenic Design | Aline Bernstein |
 | costume designer | Aline Bernstein |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Caroline King Drum |
+| Producer | Civic Repertory Theatre, Inc. |
 | business manager | Caroline King Drum |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -511,6 +572,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Francoise Du Moulin, Landon Herrick |
+| Stage Manager | Walter Tupper Jones |
 | assistant stage manager | Francoise Du Moulin |
 | stage manager | Walter Tupper Jones |
 
@@ -522,25 +585,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Arrangements | J Blake Scott |
+| Fight Direction | George Santelli |
+| Writer | James M Barrie |
 | assistant to aline bernstein | Irene Sharaff |
 | bookwriter | James M Barrie |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 12 |
-| First report | 1990-12-16 |
-| Last report | 1992-01-05 |
-| Total gross | $4,313,482 |
-| Paid attendance | 108,963 |
-| Reported performances | 93 |
-| Average ticket | $39.59 |
-| Average capacity | 72.9% |
-| Best week | 1991-12-29 · $532,630 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -561,18 +614,17 @@ En route to the ship, Peter encounters the crocodile, which is silent and Peter 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Peter Pan (play and novel)](https://en.wikipedia.org/wiki/Peter_Pan_%28play_and_novel%29) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-10-02"
   opening: "1987-10-15"
   closing: "1987-10-17"
 counts:
-  previews: null
+  previews: 15
   performances: 4
   intermissions: 1
 runtime_minutes: null
@@ -142,7 +142,108 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble; Hooker; Susan"
+      performer: "Pamela Blasetti"
+      person_id: "86613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Club Owner; Ensemble; Hooker"
+      performer: "Luba Mason"
+      person_id: "69721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hooker; Jenny"
+      performer: "Lauren Goler"
+      person_id: "65070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecil; Club Owner; Ensemble; Krazy Korn Emcee; Voice of God"
+      performer: "Patrick Hamilton"
+      person_id: "87189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hooker"
+      performer: "Judine Hawkins Richárd"
+      person_id: "60660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delilah; Ensemble; Tanya"
+      performer: "Aja Major"
+      person_id: "1519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Club Owner; Ensemble; Las Vegas Emcee; Mike"
+      performer: "Michael McAssey"
+      person_id: "78953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hooker; Metropolitan Ballerina"
+      performer: "Sharon Moore"
+      person_id: "99539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender; David's Alter Ego; Ensemble; Metropolitan Male Dancer; Nat"
+      performer: "Mason Roberts"
+      person_id: "76429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara; Ensemble; Hooker"
+      performer: "Susan Santoro"
+      person_id: "102182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender; Busboy; Club Owner; Ensemble"
+      performer: "Don Stitt"
+      person_id: "24113"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Danielle P Connell"
+      person_id: "21127"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Barry Finkel"
+      person_id: "8530"
+      covers: null
+      start: null
+      end: null
+    - character: "David Ackerman"
+      performer: "Patrick Hamilton"
+      person_id: "87189"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabrielle"
+      performer: "Susan Santoro"
+      person_id: "102182"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -162,6 +263,22 @@ people:
       role: "orchestrator"
       name: "Larry Hochman"
       person_id: "64720"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gregory J Dlugos"
+      person_id: "41981"
+    - department: "music"
+      role: "Conductor"
+      name: "Gregory J Dlugos"
+      person_id: "41981"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "James Raitt"
+      person_id: "52064"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Danielle P Connell"
@@ -174,6 +291,14 @@ people:
       role: "director"
       name: "Tony Stevens"
       person_id: "105971"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Rose"
+      person_id: "89832"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dennis Dennehy"
+      person_id: "23027"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -202,8 +327,39 @@ people:
       role: "lighting designer"
       name: "Ken Billington"
       person_id: "63139"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gail Cooper Hecht"
+      person_id: "37510"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Projection Coordinator"
+      name: "Barbara Tumarkin Dunham"
+      person_id: "8405"
+    - department: "design"
+      role: "Hair Design"
+      name: "Howard Leonard"
+      person_id: "47468"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John McKernon"
+      person_id: "58124"
   producers:
     - role: "producer"
+      name: "Rory Rosegarten"
+      person_id: "95898"
+    - role: "Producer"
       name: "Rory Rosegarten"
       person_id: "95898"
   crew:
@@ -216,6 +372,15 @@ people:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Brian A Kaufman"
+      person_id: "12792"
+    - role: "Assistant Stage Manager"
+      name: "Lorna Littleway"
+      person_id: "68690"
   orchestra: []
   replacements: []
 box_office:
@@ -261,11 +426,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -302,7 +464,8 @@ Late Night Comic is a  stage musical, written by playwright (Allan Knee) and com
 | Field | Value |
 | --- | --- |
 | Opened | 1987-10-15 |
-| Previewed from | — |
+| Previewed from | 1987-10-02 |
+| Previews | 15 |
 | Closed | 1987-10-17 |
 | Performances | 4 |
 | Intermissions | 1 |
@@ -319,15 +482,26 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bartender | Mason Roberts |
+| Bartender; Busboy; Club Owner; Ensemble | Don Stitt |
+| Bartender; David's Alter Ego; Ensemble; Metropolitan Male Dancer; Nat | Mason Roberts |
 | Cecil/Club Owner/Voice of God/Krazy Korn Emcee | "ii" Patrick Hamilton |
+| Cecil; Club Owner; Ensemble; Krazy Korn Emcee; Voice of God | Patrick Hamilton |
 | Clara/Hooker | Susan Santoro |
+| Clara; Ensemble; Hooker | Susan Santoro |
 | Club Owner | Michael McAssey |
+| Club Owner; Ensemble; Hooker | Luba Mason |
+| Club Owner; Ensemble; Las Vegas Emcee; Mike | Michael McAssey |
 | David Ackerman | Robert LuPone |
 | Delilah | Aja Major |
+| Delilah; Ensemble; Tanya | Aja Major |
 | Ensemble | Don Stitt |
 | Ensemble | Judine Hawkins |
 | Ensemble | Kim Freshwater |
 | Ensemble | Patrick Hamilton |
+| Ensemble; Hooker | Judine Hawkins Richárd |
+| Ensemble; Hooker; Jenny | Lauren Goler |
+| Ensemble; Hooker; Metropolitan Ballerina | Sharon Moore |
+| Ensemble; Hooker; Susan | Pamela Blasetti |
 | Gabrielle | Teresa Tracy |
 | Hooker | Sharon Moore |
 | Jenny/Hooker | Lauren Goler |
@@ -339,12 +513,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| David Ackerman | Patrick Hamilton | Understudy/Swing |
+| Gabrielle | Susan Santoro | Understudy/Swing |
+| Swing | Danielle P Connell | Understudy/Swing |
+| Swing | Barry Finkel | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Gregory J Dlugos |
+| Music Orchestrations | Larry Hochman |
+| Musical Director | Gregory J Dlugos |
+| Vocal Arrangements | James Raitt |
 | conductor | Gregory J Dlugos |
 | lyricist | Brian Gari |
 | orchestrator | Larry Hochman |
@@ -354,6 +541,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Dennis Dennehy |
+| Director | Philip Rose |
 | assistant to the choreographer | Danielle P Connell |
 | choreographer | Dennis Dennehy |
 | director | Tony Stevens |
@@ -362,6 +551,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | John McKernon |
+| Costume Design | Gail Cooper Hecht |
+| Hair Design | Howard Leonard |
+| Lighting Design | Ken Billington |
+| Projection Coordinator | Barbara Tumarkin Dunham |
+| Scenic Design | Clarke Dunham |
+| Sound Design | Abe Jacob |
 | associate lighting designer | John McKernon |
 | costume designer | Gail Cooper Hecht |
 | hair designer | Howard Leonard |
@@ -374,6 +570,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Casting | Lynda Watson |
+| General Manager | Frank Scardino |
+| General Press Representative | Henry Luhrman |
+| Producer | Rory Rosegarten |
 | advertising | Grey Entertainment & Media |
 | casting | Linda Watson |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -384,6 +585,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lorna Littleway |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Brian A Kaufman |
 | assistant stage manager | Lorna Littleway |
 | production stage manager | Mortimer Halpern |
 | stage manager | Brian A Kaufman |
@@ -396,6 +600,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Allan Knee |
+| Dance Arrangements | James Raitt |
+| Dance Captain | Danielle P Connell |
+| Lyrics | Brian Gari |
+| Music | Brian Gari |
+| Music Contractor | Bill Meade |
+| Originally Presented at | American Musical Theatre, Inc. |
+| Photographer | Martha Swope and Associates |
 | bookwriter | Allan Knee |
 | music contractor | Bill Meade |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -432,15 +644,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

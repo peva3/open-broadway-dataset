@@ -72,6 +72,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Symes"
+      performer: "Charles Croker King"
+      person_id: "16127"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,14 +87,25 @@ people:
       role: "director (staging)"
       name: "William B Friedlander"
       person_id: "110202"
+    - department: "direction"
+      role: "Staging"
+      name: "William B Friedlander"
+      person_id: "110202"
     - department: "design"
       role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Arnaud and Connors Associates"
+      person_id: "pbp-arnaudandconnorsassociates"
   crew: []
   orchestra: []
   replacements: []
@@ -154,6 +172,7 @@ sources:
 | --- | --- |
 | Opened | 1934-12-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -174,6 +193,7 @@ No pre-Broadway engagement recorded.
 | Lord Cyril | Leslie Denison |
 | Prof. Wayne | Lester Alden |
 | Sybil Weyman | Helene Millard |
+| Symes | Charles Croker King |
 | Symes | Charles H Croker King |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -181,6 +201,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -190,18 +214,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William B Friedlander |
 | director (staging) | William B Friedlander |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Arnaud and Connors Associates |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -216,6 +243,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Larry O'Connor |
 | playwright | Larry O'Connor |
 
 ## Box Office

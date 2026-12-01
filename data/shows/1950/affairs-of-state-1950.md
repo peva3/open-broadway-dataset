@@ -72,12 +72,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "June Havoc"
+      person_id: "61434"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Louis Verneuil"
+      person_id: "69299"
+    - department: "direction"
+      role: "Staging"
       name: "Louis Verneuil"
       person_id: "69299"
     - department: "design"
@@ -88,10 +99,24 @@ people:
       role: "scenic designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dorothy Jeakins"
+      person_id: "25169"
   producers:
     - role: "producer"
       name: "Richard W Krakauer"
       person_id: "93230"
+    - role: "Producer"
+      name: "Richard W Krakauer"
+      person_id: "93230"
+    - role: "Producer"
+      name: "Fred F Finklehoffe"
+      person_id: "36396"
   crew:
     - role: "stage manager"
       name: "Elmer Brown"
@@ -99,6 +124,12 @@ people:
     - role: "production stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "Production Stage Manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "Stage Manager"
+      name: "Elmer Brown"
+      person_id: "30147"
   orchestra: []
   replacements: []
 box_office:
@@ -172,6 +203,7 @@ By 1952 Angela Lansbury was performing the former-Broadway play after she joined
 | --- | --- |
 | Opened | 1950-09-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-03-08 |
 | Performances | 610 |
 | Intermissions | 0 |
@@ -193,12 +225,17 @@ No pre-Broadway engagement recorded.
 | Irene Elliott | Celeste Holm |
 | Lawrence | Elmer Brown |
 | Philip Russell | Reginald Owen |
+| Unnamed role | June Havoc |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -208,12 +245,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Louis Verneuil |
 | director (staging) | Louis Verneuil |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Dorothy Jeakins |
+| Scenic Design | Paul Morrison |
 | costume designer | Dorothy Jenkins |
 | scenic designer | Paul Morrison |
 
@@ -221,6 +261,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Paul Vroom |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Harvey B Sabinson |
+| Producer | Fred F Finklehoffe, Richard W Krakauer |
 | general manager | Paul Vroom |
 | general press representative | Karl Bernstein |
 | press representative | Harvey B Sabinson |
@@ -230,6 +274,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Herman Shapiro |
+| Stage Manager | Elmer Brown |
 | production stage manager | Herman Shapiro |
 | stage manager | Elmer Brown |
 
@@ -241,6 +287,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Associate | John Haggott |
+| Writer | Louis Verneuil |
 | playwright | Louis Verneuil |
 | production associate | John Haggott |
 | theatre owner / operator | The Shubert Organization |

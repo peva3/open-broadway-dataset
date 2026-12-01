@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-12-03"
   opening: "1974-12-10"
   closing: "1975-05-31"
 counts:
-  previews: null
+  previews: 7
   performances: 200
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Lydia Cruttwell"
+      performer: "Joan Bassie"
+      person_id: "55821"
+      covers: null
+      start: null
+      end: null
+    - character: "Mark Walters; Sebastian Cruttwell"
+      performer: "Paul Sparer"
+      person_id: "88007"
+      covers: null
+      start: null
+      end: null
+    - character: "Joey Cruttwell"
+      performer: "Bill Biskup"
+      person_id: "11043"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Fred Coe"
+      person_id: "36352"
+    - department: "direction"
+      role: "Director"
       name: "Fred Coe"
       person_id: "36352"
     - department: "design"
@@ -99,8 +121,31 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Miss Harris's Hair Styles"
+      name: "Ray Iagnocco"
+      person_id: "91545"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
       name: "Arthur Cantor"
       person_id: "6901"
   crew:
@@ -110,6 +155,12 @@ people:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Bill Biskup"
+      person_id: "11043"
   orchestra: []
   replacements: []
 box_office:
@@ -141,11 +192,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -183,7 +231,8 @@ The plays were described by …
 | Field | Value |
 | --- | --- |
 | Opened | 1974-12-10 |
-| Previewed from | — |
+| Previewed from | 1974-12-03 |
+| Previews | 7 |
 | Closed | 1975-05-31 |
 | Performances | 200 |
 | Intermissions | 0 |
@@ -211,7 +260,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Joey Cruttwell | Bill Biskup | Understudy/Swing |
+| Lydia Cruttwell | Joan Bassie | Understudy/Swing |
+| Mark Walters; Sebastian Cruttwell | Paul Sparer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -221,12 +278,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Fred Coe |
 | director | Fred Coe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Jo Mielziner |
+| Miss Harris's Hair Styles | Ray Iagnocco |
+| Scenic Design | Jo Mielziner |
+| Wig Design | Paul Huntley |
 | costume designer | Theoni V Aldredge |
 | scenic designer | Jo Mielziner |
 | wig designer | Paul Huntley |
@@ -235,6 +298,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Company Manager | Maurice Schaded |
+| General Press Representative | Arthur Cantor Associates, Carl Samrock |
+| Press | C George Willard |
+| Producer | Arthur Cantor |
 | advertising | Mike Mones |
 | company manager | Maurice Schaded |
 | general press representative | C George Willard |
@@ -244,6 +312,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Bill Biskup |
 | production stage manager | Mortimer Halpern |
 | stage manager | Bill Biskup |
 
@@ -255,6 +325,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Research Assistant to Mr. Melziner | J Robin Modereger |
+| Writer | Terence Rattigan |
 | assistant to mr. cantor | Arline Mann |
 | assistant to mr. coe | Tom Greene |
 | playwright | Terence Rattigan |
@@ -278,8 +351,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -287,7 +358,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

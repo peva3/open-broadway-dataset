@@ -87,6 +87,10 @@ people:
       role: "director (staging)"
       name: "Elmer Rice"
       person_id: "30168"
+    - department: "direction"
+      role: "Staging"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "design"
       role: "costume designer"
       name: "Dorothy Jeakins"
@@ -95,8 +99,22 @@ people:
       role: "production designer"
       name: "George Jenkins"
       person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dorothy Jeakins"
+      person_id: "25169"
   producers:
     - role: "producer"
+      name: "Franchot Productions"
+      person_id: "34933"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
+    - role: "Producer"
       name: "Franchot Productions"
       person_id: "34933"
   crew:
@@ -106,6 +124,12 @@ people:
     - role: "production stage manager"
       name: "Scott Jackson"
       person_id: "98998"
+    - role: "Production Stage Manager"
+      name: "Scott Jackson"
+      person_id: "98998"
+    - role: "Stage Manager"
+      name: "Carlton Colyer"
+      person_id: "14561"
   orchestra: []
   replacements: []
 box_office:
@@ -169,6 +193,7 @@ sources:
 | --- | --- |
 | Opened | 1958-11-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-12-27 |
 | Performances | 39 |
 | Intermissions | 0 |
@@ -198,6 +223,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -206,12 +235,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Elmer Rice |
 | director (staging) | Elmer Rice |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Dorothy Jeakins |
+| Lighting Design | George Jenkins |
 | costume designer | Dorothy Jeakins |
 | production designer | George Jenkins |
 
@@ -219,6 +251,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Company Manager | Roy A Somlyo |
+| Press Assistant | Mae Lyons |
+| Press Associate | Reginald Denenholz, Walter Alford |
+| Press Representative | William Fields |
+| Producer | Franchot Productions, The Playwrights' Company |
 | business manager | Victor Samrock |
 | company manager | Roy A Somlyo |
 | press assistant | Mae Lyons |
@@ -230,6 +268,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Scott Jackson |
+| Stage Manager | Carlton Colyer |
 | production stage manager | Scott Jackson |
 | stage manager | Carlton Colyer |
 
@@ -241,6 +281,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Design | George Jenkins |
+| Writer | Elmer Rice |
 | playwright | Elmer Rice |
 
 ## Box Office

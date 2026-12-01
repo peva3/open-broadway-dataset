@@ -121,12 +121,35 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bellboy"
+      performer: "Spofford J. Beadle"
+      person_id: "pbp-spoffordjbeadle"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Eve Roberts"
+      person_id: "32781"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Alfred Sandor"
+      person_id: "3050"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Michael Howard"
+      person_id: "78780"
+    - department: "direction"
+      role: "Staging"
       name: "Michael Howard"
       person_id: "78780"
     - department: "design"
@@ -137,6 +160,14 @@ people:
       role: "scenic designer"
       name: "Marvin Reiss"
       person_id: "75486"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - department: "design"
+      role: "Costume Design"
+      name: "J Michael Travis"
+      person_id: "49640"
   producers:
     - role: "associate producer"
       name: "Henry T Weinstein"
@@ -144,10 +175,25 @@ people:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Associate Producer"
+      name: "Henry T Weinstein"
+      person_id: "46409"
   crew:
     - role: "stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "Stage Manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+    - role: "Stage Manager"
+      name: "Spofford J. Beadle"
+      person_id: "pbp-spoffordjbeadle"
+    - role: "Assistant Stage Manager"
+      name: "Allen Collins"
+      person_id: "3750"
   orchestra: []
   replacements: []
 box_office:
@@ -179,12 +225,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -211,6 +255,7 @@ sources:
 | --- | --- |
 | Opened | 1958-12-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-03-07 |
 | Performances | 79 |
 | Intermissions | 0 |
@@ -229,6 +274,7 @@ No pre-Broadway engagement recorded.
 | Amy Underhill | Jane Hoffman |
 | Arthur Underhill | Howard Wierum |
 | Bellboy | Spofford Beadle |
+| Bellboy | Spofford J. Beadle |
 | Chuck Robbins | James Karen |
 | Douglas Sayre | Andrew Duggan |
 | Dr. Jonas Lockwood | William Prince |
@@ -244,7 +290,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Alfred Sandor | Understudy/Swing |
+| Understudy | Eve Roberts | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -254,12 +307,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Michael Howard |
 | director (staging) | Michael Howard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | J Michael Travis |
+| Scenic Design | Marvin Reiss |
 | costume designer | J Michael Travis |
 | scenic designer | Marvin Reiss |
 
@@ -267,6 +323,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Henry T Weinstein |
+| Company Manager | Richard Skinner |
+| General Manager | Peter Davis |
+| Press Representative | Dick Weaver, Nat N Dorfman, Ned Armstrong |
+| Producer | The Theatre Guild |
 | associate producer | Henry T Weinstein |
 | company manager | Richard Skinner |
 | general manager | Peter Davis |
@@ -277,6 +338,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Allen Collins |
+| Stage Manager | Karl Nielsen, Spofford J. Beadle |
 | stage manager | Karl Nielsen |
 
 ## Orchestra
@@ -287,6 +350,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Miss Holm\'s Clothes | Robert Mackintosh |
+| Writer | Eleanor Bayer, Leo Bayer |
 | playwright | Eleanor Bayer |
 
 ## Box Office
@@ -308,7 +373,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -316,7 +380,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

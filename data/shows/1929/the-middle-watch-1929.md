@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-10-16"
-  closing: null
+  closing: "1929-11-01"
 counts:
   previews: null
   performances: 29
@@ -22,7 +22,7 @@ venues:
     - name: "Times Square Theatre"
       city: "New York"
       start: "1929-10-16"
-      end: null
+      end: "1929-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ah Fong; Corporal Duckett"
+      performer: "George Carr"
+      person_id: "38496"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,6 +143,12 @@ people:
     - role: "producer"
       name: "Arch Selwyn"
       person_id: "6442"
+    - role: "Producer"
+      name: "Arch Selwyn"
+      person_id: "6442"
+    - role: "Producer"
+      name: "Charles B Cochran"
+      person_id: "15924"
   crew: []
   orchestra: []
   replacements: []
@@ -171,7 +184,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -215,12 +227,13 @@ The Middle Watch (1940 film)
 | --- | --- |
 | Opened | 1929-10-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-11-01 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Times Square Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -232,6 +245,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Sailor | James Carter |
 | Admiral Sir Hercules Hewitt, K.C.B. | Fred Kerr |
+| Ah Fong; Corporal Duckett | George Carr |
 | Captain Maitland | John Boyne Rowe |
 | Captain Randall | Robert Mawdesley |
 | Charlotte Hopkinson | Madge Whiteman |
@@ -251,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -267,6 +285,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arch Selwyn, Charles B Cochran |
 | producer | Arch Selwyn |
 
 ## Stage Crew
@@ -281,6 +300,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ian Hay, Stephen King Hall |
 | playwright | Stephen King Hall |
 
 ## Box Office
@@ -301,7 +321,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1958-01-30"
       end: "1959-05-30"
@@ -212,12 +212,97 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Policeman; Stretcher Bearer"
+      performer: "Floyd Curtis"
+      person_id: "34385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Walsh; Stretcher Bearer"
+      performer: "Vincent Dowling"
+      person_id: "107414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Speaker; Stretcher Bearer"
+      performer: "Edwin Philips"
+      person_id: "28561"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Elliott Roosevelt; Franklin D. Roosevelt, Jr."
+      performer: "James Bayer"
+      person_id: "pbp-jamesbayer"
+      covers: null
+      start: null
+      end: null
+    - character: "Louis McHenry Howe"
+      performer: "Clifford Carpenter"
+      person_id: "19064"
+      covers: null
+      start: null
+      end: null
+    - character: "Governor Alfred E. Smith; Mr. Lassiter"
+      performer: "Vincent Dowling"
+      person_id: "107414"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Marguerite (Missy) LeHand; Mrs. Sara Delano Roosevelt"
+      performer: "Ethel Everett"
+      person_id: "32018"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Brimmer; Senator Walsh"
+      performer: "William Fort"
+      person_id: "110624"
+      covers: null
+      start: null
+      end: null
+    - character: "John Roosevelt; Elliott Roosevelt"
+      performer: "Kenneth Kakos"
+      person_id: "63370"
+      covers: null
+      start: null
+      end: null
+    - character: "Franklin Delano Roosevelt"
+      performer: "Richard Robbins"
+      person_id: "93090"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Roosevelt; Marie"
+      performer: "Linda Seff"
+      person_id: "67821"
+      covers: null
+      start: null
+      end: null
+    - character: "James Roosevelt"
+      performer: "Perry Skaar"
+      person_id: "88950"
+      covers: null
+      start: null
+      end: null
+    - character: "Eleanor Roosevelt"
+      performer: "Mary Welch"
+      person_id: "76328"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Vincent J Donehue"
+      person_id: "107437"
+    - department: "direction"
+      role: "Director"
       name: "Vincent J Donehue"
       person_id: "107437"
     - department: "design"
@@ -228,10 +313,28 @@ people:
       role: "costume designer"
       name: "Virginia Volland"
       person_id: "108058"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Virginia Volland"
+      person_id: "108058"
   producers:
     - role: "producer"
       name: "Dore Schary"
       person_id: "24571"
+    - role: "Producer"
+      name: "Dore Schary"
+      person_id: "24571"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
       name: "Harry Young"
@@ -242,8 +345,77 @@ people:
     - role: "assistant stage manager"
       name: "Jerry Crews"
       person_id: "54909"
+    - role: "Production Stage Manager"
+      name: "Jean Barrere"
+      person_id: "53430"
+    - role: "Stage Manager"
+      name: "Kenneth Mays"
+      person_id: "pbp-kennethmays"
+    - role: "Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Lanna Saunders"
+      person_id: "64601"
+      character: "Anna Roosevelt"
+    - role: "Replacement Performer"
+      name: "Linda Seff"
+      person_id: "67821"
+      character: "Anna Roosevelt"
+    - role: "Replacement Performer"
+      name: "Jill André"
+      person_id: "55363"
+      character: "Anna Roosevelt; Marie"
+    - role: "Replacement Performer"
+      name: "Joanna Brown"
+      person_id: "56078"
+      character: "Anna Roosevelt; Marie"
+    - role: "Replacement Performer"
+      name: "William Fort"
+      person_id: "110624"
+      character: "Daly; Daly; Doctor Bennet"
+    - role: "Replacement Performer"
+      name: "Floyd Curtis"
+      person_id: "34385"
+      character: "Daly; Edward"
+    - role: "Replacement Performer"
+      name: "Edwin Philips"
+      person_id: "28561"
+      character: "Doctor Bennet"
+    - role: "Replacement Performer"
+      name: "Virginia Kaye"
+      person_id: "107918"
+      character: "Eleanor Roosevelt"
+    - role: "Replacement Performer"
+      name: "Bert Harris"
+      person_id: "9869"
+      character: "Franklin D. Roosevelt, Jr.; John Roosevelt"
+    - role: "Replacement Performer"
+      name: "Richard Thomas"
+      person_id: "93194"
+      character: "John Roosevelt"
+    - role: "Replacement Performer"
+      name: "Russell Collins"
+      person_id: "96932"
+      character: "Louis McHenry Howe"
+    - role: "Replacement Performer"
+      name: "Grace Albertson"
+      person_id: "41392"
+      character: "Miss Marguerite (Missy) LeHand; Eleanor Roosevelt"
+    - role: "Replacement Performer"
+      name: "Michaele Myers"
+      person_id: "79321"
+      character: "Miss Marguerite (Missy) LeHand; Eleanor Roosevelt"
+    - role: "Replacement Performer"
+      name: "Ann Shoemaker"
+      person_id: "5423"
+      character: "Mrs. Sara Delano Roosevelt"
+    - role: "Replacement Performer"
+      name: "Win Forman"
+      person_id: "111915"
+      character: "Stretcher Bearer"
 box_office:
   source: null
   first_week: null
@@ -363,11 +535,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -392,7 +562,7 @@ sources:
 
 # Sunrise at Campobello
 
-*Original play · opened 30 January 1958 at the Cort Theatre (Broadway), New York*
+*Original play · opened 30 January 1958 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -404,11 +574,12 @@ Sunrise at Campobello is a 1958 play by American producer and writer Dore Schary
 | --- | --- |
 | Opened | 1958-01-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-05-30 |
 | Performances | 556 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -420,6 +591,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Speaker | Edwin Philips |
+| A Speaker; Stretcher Bearer | Edwin Philips |
 | Anna Roosevelt | Joanna Brown |
 | Anna Roosevelt | Roni Dengel |
 | Daly | Jerry Crews |
@@ -443,14 +615,47 @@ No pre-Broadway engagement recorded.
 | Mr. Brimmer | Clifford Carpenter |
 | Mr. Lassiter | Richard Robbins |
 | Mrs. Sara Delano Roosevelt | Anne Seymour |
+| Policeman; Stretcher Bearer | Floyd Curtis |
 | Senator Walsh | Vincent Dowling |
+| Senator Walsh; Stretcher Bearer | Vincent Dowling |
 | Stretcher Bearer | Floyd Curtis |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna Roosevelt; Marie | Linda Seff | Understudy/Swing |
+| Eleanor Roosevelt | Mary Welch | Understudy/Swing |
+| Elliott Roosevelt; Franklin D. Roosevelt, Jr. | James Bayer | Understudy/Swing |
+| Franklin Delano Roosevelt | Richard Robbins | Understudy/Swing |
+| Governor Alfred E. Smith; Mr. Lassiter | Vincent Dowling | Understudy/Swing |
+| James Roosevelt | Perry Skaar | Understudy/Swing |
+| John Roosevelt; Elliott Roosevelt | Kenneth Kakos | Understudy/Swing |
+| Louis McHenry Howe | Clifford Carpenter | Understudy/Swing |
+| Miss Marguerite (Missy) LeHand; Mrs. Sara Delano Roosevelt | Ethel Everett | Understudy/Swing |
+| Mr. Brimmer; Senator Walsh | William Fort | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna Roosevelt | Lanna Saunders | Replacement Performer |
+| Anna Roosevelt | Linda Seff | Replacement Performer |
+| Anna Roosevelt; Marie | Jill André | Replacement Performer |
+| Anna Roosevelt; Marie | Joanna Brown | Replacement Performer |
+| Daly; Daly; Doctor Bennet | William Fort | Replacement Performer |
+| Daly; Edward | Floyd Curtis | Replacement Performer |
+| Doctor Bennet | Edwin Philips | Replacement Performer |
+| Eleanor Roosevelt | Virginia Kaye | Replacement Performer |
+| Franklin D. Roosevelt, Jr.; John Roosevelt | Bert Harris | Replacement Performer |
+| John Roosevelt | Richard Thomas | Replacement Performer |
+| Louis McHenry Howe | Russell Collins | Replacement Performer |
+| Miss Marguerite (Missy) LeHand; Eleanor Roosevelt | Grace Albertson | Replacement Performer |
+| Miss Marguerite (Missy) LeHand; Eleanor Roosevelt | Michaele Myers | Replacement Performer |
+| Mrs. Sara Delano Roosevelt | Ann Shoemaker | Replacement Performer |
+| Stretcher Bearer | Win Forman | Replacement Performer |
 
 ## Music
 
@@ -460,12 +665,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Vincent J Donehue |
 | director | Vincent J Donehue |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Virginia Volland |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Virginia Volland |
 | scenic designer | Ralph Alswang |
 
@@ -473,6 +682,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jesse Long |
+| General Manager | Peter Davis |
+| Press Representative | Dick Weaver, Irvin Dorfman, Jane Randall, Marjorie Barkentin |
+| Producer | Dore Schary, The Theatre Guild |
 | company manager | Jesse Long |
 | general manager | Peter Davis |
 | general press representative | Nat Dorfman |
@@ -483,6 +696,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jean Barrere |
+| Stage Manager | Harry Young, Kenneth Mays |
 | assistant stage manager | Jerry Crews |
 | production stage manager | Jean Barrere |
 | stage manager | Harry Young |
@@ -495,6 +710,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dore Schary |
 | assistant to mr. donehue | Robert Livingston |
 | playwright | Dore Schary |
 
@@ -531,13 +747,12 @@ The Scenic and Lighting Design were by Ralph Alswang; the costumes by Virginia V
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

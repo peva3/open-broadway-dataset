@@ -422,6 +422,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Flossie"
+      performer: "Chick &amp; Andy"
+      person_id: "pbp-chickampandy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sparker; June's Attorney"
+      performer: "Harry Holbrook"
+      person_id: "44052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baroness Von Ga Ga; Show Girl"
+      performer: "Charlotte Homann"
+      person_id: "17316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doodles Stuyvesant"
+      performer: "Ann Roth"
+      person_id: "5403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Clerk; Singer"
+      performer: "Bruce Carrington"
+      person_id: "13139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk of the Court; Singer"
+      performer: "Gordon Clark"
+      person_id: "41256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Doris Delairs"
+      person_id: "24652"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -446,8 +495,20 @@ people:
       role: "composer (additional music)"
       name: "Richard Myers"
       person_id: "92998"
+    - department: "music"
+      role: "Musical Director"
+      name: "Adolph Deutsch"
+      person_id: "1118"
+    - department: "music"
+      role: "Orchestration"
+      name: "Conrad Salinger"
+      person_id: "19510"
     - department: "direction"
       role: "director (staging)"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - department: "direction"
+      role: "Staging"
       name: "Edward Clarke Lilley"
       person_id: "27770"
     - department: "design"
@@ -458,8 +519,19 @@ people:
       role: "scenic designer"
       name: "Dale Stetson"
       person_id: "20545"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Dale Stetson"
+      person_id: "20545"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
+      name: "Peter Arno"
+      person_id: "89000"
+    - role: "Producer"
       name: "Peter Arno"
       person_id: "89000"
   crew: []
@@ -527,6 +599,7 @@ sources:
 | --- | --- |
 | Opened | 1931-11-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-11-07 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -543,9 +616,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Baroness Von Ga Ga | Charlotte Homann |
+| Baroness Von Ga Ga; Show Girl | Charlotte Homann |
 | Betty Fish | Grace Brinkley |
 | Blodgett | Paul McCullough |
 | Bubbles Stuyvesant | Pauline Gaskins |
+| Clerk of the Court; Singer | Gordon Clark |
 | Dancer | Terry Lawlor |
 | Dancer | Vida Manuel |
 | Dancer | Ethel Hampton |
@@ -564,11 +639,14 @@ No pre-Broadway engagement recorded.
 | Dancer | Muriel Markert |
 | Dancer | Norma Perrin |
 | Diddles Stuyvesant | Dorothy Dare |
+| Doodles Stuyvesant | Ann Roth |
 | Doodles Stuyvesant | "ii" Ann Roth |
 | Eloise Bell | Mary Pettis |
 | Etta Fish | Colletta Ryan |
 | Flossie | Chick  Andy |
+| Flossie | Chick &amp; Andy |
 | Hives | Bobby Clark |
+| Hotel Clerk; Singer | Bruce Carrington |
 | House Detective | Philip Lord |
 | Judge Humphries | Dudley Clements |
 | June Doyle | Victoria Cummings |
@@ -579,6 +657,7 @@ No pre-Broadway engagement recorded.
 | Rose | Frances Langford |
 | Show Girl | Vera King |
 | Show Girl | Doris De Lairs |
+| Show Girl | Doris Delairs |
 | Show Girl | Dorothy Talbot |
 | Show Girl | Helen Thompson |
 | Show Girl | La Verne Barker |
@@ -593,6 +672,7 @@ No pre-Broadway engagement recorded.
 | Singer | George O'Brien |
 | Singer | Gordon Clark |
 | Singer | Gus Hyland |
+| Sparker; June's Attorney | Harry Holbrook |
 | Tarkington | Joseph Spree |
 | Taxi Driver | Al Samuels |
 | Taxi Driver | Ray Samuels |
@@ -605,10 +685,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Adolph Deutsch |
+| Orchestration | Conrad Salinger |
 | composer | John W Green |
 | composer (additional music) | Richard Myers |
 | lyricist | Edward Heyman |
@@ -619,12 +705,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Clarke Lilley |
 | director (staging) | Edward Clarke Lilley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kiviette |
+| Scenic Design | Dale Stetson |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Dale Stetson |
 
@@ -632,6 +721,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Peter Arno |
 | producer | Peter Arno |
 
 ## Stage Crew
@@ -646,6 +736,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Dialogue | Roger Pryor |
+| Additional Music | Richard Myers |
+| Book | Peter Arno |
+| Dances and Ensembles | Russell Markert |
+| Lyrics | Edward Heyman |
+| Music | John W Green |
+| Scenery Sketches | Peter Arno |
 | bookwriter | Peter Arno |
 
 ## Box Office

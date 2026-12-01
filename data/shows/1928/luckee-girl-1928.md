@@ -380,6 +380,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jean; Man"
+      performer: "Clifford Smith"
+      person_id: "19115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "Ayres"
+      person_id: "pbp-ayres"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mildred Lyons"
+      person_id: "pbp-mildredlyons"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "Malinoff"
+      person_id: "pbp-malinoff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "Miss Rasche"
+      person_id: "pbp-missrasche"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -396,6 +431,18 @@ people:
       role: "lyricist"
       name: "Nathaniel Lief"
       person_id: "83970"
+    - department: "music"
+      role: "Musical Director"
+      name: "Earl Busby"
+      person_id: "26356"
+    - department: "music"
+      role: "Lyricist"
+      name: "Max Lief"
+      person_id: "77362"
+    - department: "music"
+      role: "Lyricist"
+      name: "Nathaniel Lief"
+      person_id: "83970"
     - department: "direction"
       role: "choreographer"
       name: "Harry Puck"
@@ -404,6 +451,18 @@ people:
       role: "director"
       name: "Lew Morton"
       person_id: "66964"
+    - department: "direction"
+      role: "Director"
+      name: "Lew Morton"
+      person_id: "66964"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Marie Kelley"
+      person_id: "73540"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Harry Puck"
+      person_id: "44320"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -412,10 +471,24 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -481,6 +554,7 @@ sources:
 | --- | --- |
 | Opened | 1928-09-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1928-11-24 |
 | Performances | 81 |
 | Intermissions | 0 |
@@ -530,7 +604,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Malease Bisland |
 | Ensemble | Neva Lynn |
 | Ensemble | Roberta Parnell |
+| Ensemble | Mildred Lyons |
 | Hercules | Billy House |
+| Jean; Man | Clifford Smith |
 | Lili | Dorothy McGushion |
 | Lucien DeGravere | Irving Fisher |
 | Lulu | Gertrude McGushion |
@@ -545,6 +621,9 @@ No pre-Broadway engagement recorded.
 | Pontaves | Frank Lalor |
 | Specialty | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Specialty | Rasche |
+| Specialty | Ayres |
+| Specialty | Malinoff |
+| Specialty | Miss Rasche |
 | Tampon | Lou Powers |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -553,10 +632,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Max Lief, Nathaniel Lief |
+| Musical Director | Earl Busby |
 | composer | Maurice Yvain |
 | lyricist | Nathaniel Lief |
 | musical director | Earl Busby |
@@ -565,6 +650,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Harry Puck, Marie Kelley |
+| Director | Lew Morton |
 | choreographer | Harry Puck |
 | director | Lew Morton |
 
@@ -572,6 +659,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -579,6 +668,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -591,7 +681,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Adaptation | Gertrude Purcell |
+| Featured Song Lyrics | Mann Holiner |
+| Featured Songs | Werner Janssen |
+| Music | Maurice Yvain |
+| Source Material (from the French operette) | Andre Barde |
 
 ## Box Office
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-09-13"
   opening: "1995-10-01"
   closing: "1996-06-30"
 counts:
-  previews: null
+  previews: 22
   performances: 309
   intermissions: 0
 runtime_minutes: null
@@ -114,10 +114,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Lynn Redgrave"
+      person_id: "70465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Goulet"
+      person_id: "94168"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Howard; Paul"
+      performer: "David Beach"
+      person_id: "21527"
+      covers: null
+      start: null
+      end: null
+    - character: "George Hay; Richard Maynard"
+      performer: "Richard Poe"
+      person_id: "93046"
+      covers: null
+      start: null
+      end: null
+    - character: "Eileen; Rosalind"
+      performer: "Lannyl Stephens"
+      person_id: "64604"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlotte Hay; Ethel"
+      performer: "Janie Sell"
+      person_id: "53017"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Associate Conductor"
+      name: "David Evans"
+      person_id: "21713"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -126,6 +168,18 @@ people:
       role: "director"
       name: "Tom Moore"
       person_id: "105521"
+    - department: "direction"
+      role: "Director"
+      name: "Tom Moore"
+      person_id: "105521"
+    - department: "direction"
+      role: "Fight Director"
+      name: "BH Barry"
+      person_id: "7994"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Andrew M. Zerman"
+      person_id: "pbp-andrewmzerman"
     - department: "design"
       role: "costume designer"
       name: "Bob Mackie"
@@ -142,6 +196,54 @@ people:
       role: "sound designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Heidi Ettinger"
+      person_id: "44926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bob Mackie"
+      person_id: "12077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Ms. Burnett's Make-up Design"
+      name: "Kate Best"
+      person_id: "61989"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Joel Reynolds"
+      person_id: "56605"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Matthew Bliss"
+      person_id: "pbp-matthewbliss"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jason P Krueger"
+      person_id: "53169"
   producers:
     - role: "producer"
       name: "Elizabeth Williams"
@@ -149,11 +251,41 @@ people:
     - role: "associate producer"
       name: "James J Jundt"
       person_id: "51693"
+    - role: "Producer"
+      name: "Heidi Ettinger"
+      person_id: "44926"
+    - role: "Producer"
+      name: "Elizabeth Williams"
+      person_id: "29807"
+    - role: "Producer"
+      name: "DLT Entertainment"
+      person_id: "pbp-dltentertainment"
+    - role: "Producer"
+      name: "Hal Luftig"
+      person_id: "42913"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Associate Producer"
+      name: "Jack Cullen"
+      person_id: "50169"
+    - role: "Associate Producer"
+      name: "James R. Jundt"
+      person_id: "pbp-jamesrjundt"
   crew:
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
     - role: "stage manager"
+      name: "Tom Capps"
+      person_id: "105321"
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Assistant Production Manager"
+      name: "Robert W. Shuck"
+      person_id: "pbp-robertwshuck"
+    - role: "Stage Manager"
       name: "Tom Capps"
       person_id: "105321"
   orchestra: []
@@ -426,11 +558,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -469,7 +598,8 @@ Moon Over Buffalo is a 1995 comic play by Ken Ludwig set in Buffalo, New York in
 | Field | Value |
 | --- | --- |
 | Opened | 1995-10-01 |
-| Previewed from | — |
+| Previewed from | 1995-09-13 |
+| Previews | 22 |
 | Closed | 1996-06-30 |
 | Performances | 309 |
 | Intermissions | 0 |
@@ -497,21 +627,37 @@ No pre-Broadway engagement recorded.
 | Paul | Dennis Ryan |
 | Richard Maynard | James Valentine |
 | Rosalind | Randy Graff |
+| Unnamed role | Lynn Redgrave |
+| Unnamed role | Robert Goulet |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlotte Hay; Ethel | Janie Sell | Understudy/Swing |
+| Eileen; Rosalind | Lannyl Stephens | Understudy/Swing |
+| George Hay; Richard Maynard | Richard Poe | Understudy/Swing |
+| Howard; Paul | David Beach | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Conductor | David Evans |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Andrew M. Zerman |
+| Director | Tom Moore |
+| Fight Director | BH Barry |
 | director | Tom Moore |
 | fight director | B H Barry |
 
@@ -519,6 +665,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Scott Traugott |
+| Assistant Lighting Designer | Benjamin Pearcy |
+| Assistant Scenic Design | Matthew Bliss, Richard Jaris |
+| Assistant Sound Design | Jason P Krueger |
+| Associate Lighting Design | Jason Kantrowitz |
+| Associate Scenic Design | Joel Reynolds |
+| Costume Design | Bob Mackie |
+| Lighting Design | Ken Billington |
+| Ms. Burnett's Make-up Design | Kate Best |
+| Scenic Design | Heidi Ettinger |
+| Sound Design | Tony Meola |
 | costume designer | Bob Mackie |
 | lighting designer | Ken Billington |
 | scenic designer | Heidi Landesman |
@@ -528,6 +685,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Jack Cullen, James R. Jundt |
+| Company Manager | Richard Biederman |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Adrian Bryan Brown, Bob Fennell, Jackie Green, James Sapp |
+| Producer | DLT Entertainment, Elizabeth Williams, Hal Luftig, Heidi Ettinger, Jujamcyn Theaters |
 | advertising | Inc. Serino Coyne |
 | associate producer | James J Jundt |
 | company manager | Richard Biederman |
@@ -539,6 +704,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Production Manager | Robert W. Shuck |
+| Production Manager | Peter Fulbright |
+| Stage Manager | Tom Capps |
 | production manager | Peter Fulbright |
 | stage manager | Tom Capps |
 
@@ -550,6 +718,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Joan Marcus |
+| Production Properties | Laura Koch |
+| Production Supervisor | Steven Beckler |
+| Promotions | Aperture Public Relations, Scott Walton |
+| Writer | Ken Ludwig |
 | playwright | Ken Ludwig |
 | production supervisor | Steven Beckler |
 | promotions | Scott Walton |
@@ -592,14 +765,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

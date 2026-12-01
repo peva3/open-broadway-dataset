@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-03-25"
   opening: "2008-04-17"
   closing: "2008-07-27"
 counts:
-  previews: null
+  previews: 25
   performances: 116
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,119 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Aggie"
+      performer: "Faith Prince"
+      person_id: "33387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom"
+      performer: "Tom Wopat"
+      person_id: "105682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Winston"
+      performer: "Harvey Fierstein"
+      person_id: "44564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janey"
+      performer: "Leslie Rodriguez Kritzer"
+      person_id: "pbp-leslierodriguezkritzer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph"
+      performer: "Matt Cavenaugh"
+      person_id: "76560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Halloran; Sam"
+      performer: "Philip Hoffman"
+      person_id: "89746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice; Army Sergeant"
+      performer: "Katie Klaus"
+      person_id: "62764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caterer; Dolores"
+      performer: "Heather MacRae"
+      person_id: "44875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Halloran; Pasha"
+      performer: "Lori Wilner"
+      person_id: "68659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myra; Wedding Dress Saleswoman"
+      performer: "Kristine Zbornik"
+      person_id: "64184"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Tom"
+      performer: "Philip Hoffman"
+      person_id: "89746"
+      covers: null
+      start: null
+      end: null
+    - character: "Janey"
+      performer: "Katie Klaus"
+      person_id: "62764"
+      covers: null
+      start: null
+      end: null
+    - character: "Aggie"
+      performer: "Lori Wilner"
+      person_id: "68659"
+      covers: null
+      start: null
+      end: null
+    - character: "Aggie; Caterer; Dolores; Mrs. Halloran; Myra; Pasha; Wedding Dress Saleswoman"
+      performer: "Jennifer Allen"
+      person_id: "54496"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice; Army Sergeant; Janey"
+      performer: "Britta Ollmann"
+      person_id: "pbp-brittaollmann"
+      covers: null
+      start: null
+      end: null
+    - character: "Ralph"
+      performer: "Matthew Scott"
+      person_id: "76768"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Halloran; Sam; Tom; Winston"
+      performer: "Mark Zimmerman"
+      person_id: "74853"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -148,6 +260,30 @@ people:
       role: "orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Musical Director"
+      name: "Constantine Kitsopoulos"
+      person_id: "19631"
+    - department: "music"
+      role: "Conductor"
+      name: "Constantine Kitsopoulos"
+      person_id: "19631"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Ethyl Will"
+      person_id: "32267"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "direction"
+      role: "Director"
+      name: "John Doyle"
+      person_id: "57301"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Adam John Hunter"
+      person_id: "794"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -204,6 +340,62 @@ people:
       role: "projection designer"
       name: "Zachary G Borovay"
       person_id: "112474"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Projection Design"
+      name: "Zachary Borovay"
+      person_id: "pbp-zacharyborovay"
+    - department: "design"
+      role: "Hair Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Josh Zangen"
+      person_id: "60336"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sidney Shannon"
+      person_id: "100167"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Austin Switser"
+      person_id: "7802"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Peter Hoerburger"
+      person_id: "89225"
+    - department: "design"
+      role: "Assistant Hair Design"
+      name: "Jeannette Harrington"
+      person_id: "54083"
   producers:
     - role: "producer (in association with)"
       name: "Rick Steiner"
@@ -214,6 +406,45 @@ people:
     - role: "associate producer"
       name: "Stacey Mindich"
       person_id: "100745"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Jordan Roth"
+      person_id: "59264"
+    - role: "Producer"
+      name: "Harvey Entertainment"
+      person_id: "pbp-harveyentertainment"
+    - role: "Producer"
+      name: "Ron Fierstein"
+      person_id: "pbp-ronfierstein"
+    - role: "Producer"
+      name: "Richie Jackson"
+      person_id: "pbp-richiejackson"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "John O'Boyle"
+      person_id: "pbp-johnoboyle"
+    - role: "Producer"
+      name: "Ricky Stevens"
+      person_id: "93387"
+    - role: "Producer"
+      name: "Davis-Tolentino"
+      person_id: "pbp-davistolentino"
+    - role: "Producer"
+      name: "Barbra Russell"
+      person_id: "pbp-barbrarussell"
+    - role: "Producer"
+      name: "Ron Sharpe"
+      person_id: "95688"
+    - role: "Associate Producer"
+      name: "Stacey Mindich"
+      person_id: "100745"
+    - role: "Associate Producer"
+      name: "Rhoda Mayerson"
+      person_id: "92386"
   crew:
     - role: "production stage manager"
       name: "Adam John Hunter"
@@ -227,6 +458,18 @@ people:
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Adam John Hunter"
+      person_id: "794"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Stage Manager"
+      name: "Claudia Lynch"
+      person_id: "18849"
+    - role: "Assistant Stage Manager"
+      name: "Heather Weiss"
+      person_id: "44891"
   orchestra:
     - instrument: "violin 1/concertmaster"
       performer: "Dale Stuckenbruck"
@@ -255,6 +498,46 @@ people:
     - instrument: "cello"
       performer: "Susannah Chapman"
       person_id: "102236"
+      chair: null
+    - instrument: "Piano"
+      performer: "Ethyl Will"
+      person_id: "32267"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Dale Stuckenbruck"
+      person_id: "20546"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Arbo"
+      person_id: "56780"
+      chair: null
+    - instrument: "Cello"
+      performer: "Susannah Chapman"
+      person_id: "102236"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Dean Witten"
+      person_id: "22605"
+      chair: null
+    - instrument: "Trumpet/Flugelhorn"
+      performer: "Neil Balm"
+      person_id: "84100"
+      chair: null
+    - instrument: "Viola"
+      performer: "Kenneth Burward Hoy"
+      person_id: "63303"
+      chair: null
+    - instrument: "Violin"
+      performer: "Elizabeth Lim Dutton"
+      person_id: "29655"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "James Ercole"
+      person_id: "pbp-jamesercole"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Don McGeen"
+      person_id: "24038"
       chair: null
   replacements: []
 box_office:
@@ -420,11 +703,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -464,7 +744,8 @@ A Catered Affair is a musical with a book by Harvey Fierstein and music and lyri
 | Field | Value |
 | --- | --- |
 | Opened | 2008-04-17 |
-| Previewed from | — |
+| Previewed from | 2008-03-25 |
+| Previews | 25 |
 | Closed | 2008-07-27 |
 | Performances | 116 |
 | Intermissions | 0 |
@@ -480,31 +761,57 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Aggie | Faith Prince |
 | Aggie Hurley | Faith Prince |
+| Alice; Army Sergeant | Katie Klaus |
 | Army Sergeant | Katie Klaus |
+| Caterer; Dolores | Heather MacRae |
 | Dolores | Heather MacRae |
 | Jane Hurley | Britta Ollman |
 | Jane Hurley | Leslie Kritzer |
+| Janey | Leslie Rodriguez Kritzer |
+| Mr. Halloran; Sam | Philip Hoffman |
+| Mrs. Halloran; Pasha | Lori Wilner |
 | Myra | Jennifer Allen |
+| Myra; Wedding Dress Saleswoman | Kristine Zbornik |
 | Pasha | Lori Wilner |
+| Ralph | Matt Cavenaugh |
 | Ralph Halloran | Matt Cavenaugh |
 | Ralph Halloran | Matthew Scott |
 | Sam | Philip Hoffman |
+| Tom | Tom Wopat |
 | Tom Hurley | Tom Wopat |
 | Tom Hurley | Mark Zimmerman |
 | Uncle Winston | Harvey Fierstein |
 | Wedding Dress Saleswoman | Kristine Zbornik |
+| Winston | Harvey Fierstein |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aggie | Lori Wilner | Understudy/Swing |
+| Aggie; Caterer; Dolores; Mrs. Halloran; Myra; Pasha; Wedding Dress Saleswoman | Jennifer Allen | Understudy/Swing |
+| Alice; Army Sergeant; Janey | Britta Ollmann | Understudy/Swing |
+| Janey | Katie Klaus | Understudy/Swing |
+| Mr. Halloran; Sam; Tom; Winston | Mark Zimmerman | Understudy/Swing |
+| Ralph | Matthew Scott | Understudy/Swing |
+| Tom | Philip Hoffman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Ethyl Will |
+| Conductor | Constantine Kitsopoulos |
+| Musical Director | Constantine Kitsopoulos |
+| Orchestrations | Jonathan Tunick |
 | associate conductor | Ethyl Will |
 | composer | John Bucchino |
 | music arranger | Constantine Kitsopoulos |
@@ -512,12 +819,29 @@ No understudies, standbys or swings recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Director | Adam John Hunter |
+| Director | John Doyle |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Hair Design | Jeannette Harrington |
+| Assistant Lighting Design | Peter Hoerburger |
+| Associate Costume Design | Sidney Shannon |
+| Associate Lighting Design | Jen Schriever |
+| Associate Projection Design | Austin Switser |
+| Associate Scenic Design | Josh Zangen |
+| Associate Sound Design | David Bullard |
+| Costume Design | Ann Hould Ward |
+| Hair Design | David H Lawrence |
+| Lighting Design | Brian MacDevitt |
+| Make-Up Design | Angelina Avallone |
+| Projection Design | Zachary Borovay |
+| Scenic Design | David Gallo |
+| Sound Design | Dan Moses Schreier |
 | assistant hair designer | Jeannette Harrington |
 | assistant lighting designer | Peter Hoerburger |
 | associate costume designer | Sidney Shannon |
@@ -537,6 +861,18 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Ashley Berman |
+| Assistant General Manager | Jake Hirzel |
+| Associate General Manager | Aaron Lustbader |
+| Associate Producer | Rhoda Mayerson, Stacey Mindich |
+| Casting | Telsey + Company |
+| Company Manager | Penelope Daulton |
+| General Manager | Alan Wasser Associates |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | Type A Marketing |
+| Press Representative | Jaron Caldwell, Jon Dimond, Molly Barnett, Rick Miramontez |
+| Producer | Barbra Russell, Daryl Roth, Davis-Tolentino, Harvey Entertainment, John O'Boyle, Jordan Roth, Jujamcyn Theaters, Richie Jackson, Ricky Stevens, Ron Fierstein, Ron Sharpe |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Ashley Berman |
 | assistant general manager | Jake Hirzel |
@@ -553,6 +889,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Heather Weiss |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Adam John Hunter |
+| Stage Manager | Claudia Lynch |
 | assistant stage manager | Heather Weiss |
 | production manager | Juniper Street Productions |
 | production stage manager | Adam John Hunter |
@@ -562,6 +902,15 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | John Arbo |
+| Cello | Susannah Chapman |
+| Concertmaster | Dale Stuckenbruck |
+| Percussion | Dean Witten |
+| Piano | Ethyl Will |
+| Trumpet/Flugelhorn | Neil Balm |
+| Viola | Kenneth Burward Hoy |
+| Violin | Elizabeth Lim Dutton |
+| Woodwinds | Don McGeen, James Ercole |
 | acoustic bass | John Arbo |
 | cello | Susannah Chapman |
 | timpani/drum set/mallet/toys | Dean Witten |
@@ -574,6 +923,22 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Turner Entertainment motion picture distributed by | Warner Brothers Theatre Ventures |
+| Based on the Turner Entertainment motion picture written by | Gore Vidal |
+| Book | Harvey Fierstein |
+| Dialect Coach | Deborah Hecht |
+| Lyrics | John Bucchino |
+| Music | John Bucchino |
+| Music Arrangements | Constantine Kitsopoulos |
+| Music Preparation | Kaye Houston Music |
+| Music Transcription | Mario Vaz+De+Mello |
+| Musical Coordinator | John Miller |
+| Original Teleplay | Paddy Chayefsky |
+| Photographer | Jim Cox |
+| Produced in Association with | Broadway+Across+America, Jan Kallish, Rick Steiner, The Osher, Staton, Bell Mayerson Group, The RFBV Group, True Love Productions |
+| Technical Supervision | Juniper Street Productions |
+| Vocal Coach | Deborah Hecht |
+| World Premiere | The Old Globe Theatre |
 | automated lighting programmer | Timothy F Rogers |
 | bookwriter | Harvey Fierstein |
 | dialect and vocal coach | Deborah Hecht |
@@ -623,13 +988,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

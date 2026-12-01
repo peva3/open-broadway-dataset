@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-04-21"
-  closing: null
+  closing: "1938-05-21"
 counts:
   previews: null
   performances: 26
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1938-04-21"
-      end: null
+      end: "1938-05-21"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cassandra"
+      performer: "Tamiris"
+      person_id: "pbp-tamiris"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -126,14 +133,32 @@ people:
       role: "director (staging)"
       name: "Helen Tamiris"
       person_id: "45632"
+    - department: "direction"
+      role: "Staging"
+      name: "Harold Bolton"
+      person_id: "43220"
+    - department: "direction"
+      role: "Staging"
+      name: "Helen Tamiris"
+      person_id: "45632"
     - department: "design"
       role: "scenic designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
       name: "Howard Bay"
       person_id: "47356"
   producers:
     - role: "producer"
       name: "Dillard Long"
       person_id: "23579"
+    - role: "Producer"
+      name: "Dillard Long"
+      person_id: "23579"
+    - role: "Producer"
+      name: "Federal Theatre Project of The WPA"
+      person_id: "pbp-federaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -170,7 +195,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,7 +216,7 @@ sources:
 
 # Trojan Incident
 
-*Unknown · opened 21 April 1938 at the St. James Theatre (Broadway), New York*
+*Unknown · opened 21 April 1938 at the St. James Theatre, New York*
 
 ## Run
 
@@ -200,12 +224,13 @@ sources:
 | --- | --- |
 | Opened | 1938-04-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-05-21 |
 | Performances | 26 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | St. James Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -220,6 +245,7 @@ No pre-Broadway engagement recorded.
 | Astyanax | Peggy Romano |
 | Attendant | Willie Kaufman |
 | Cassandra | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Cassandra | Tamiris |
 | First Soldier | Edward Segal |
 | Hecuba | Isabel Bonner |
 | Helen | Evelyn Swenson Eden |
@@ -234,6 +260,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -244,18 +274,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harold Bolton, Helen Tamiris |
 | director (staging) | Helen Tamiris |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Dillard Long, Federal Theatre Project of The WPA |
 | producer | Dillard Long |
 
 ## Stage Crew
@@ -270,6 +303,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Philip H. Davis |
+| Music | Wallingford Riegger |
+| Writer | Euripides, Homer |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -290,7 +326,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

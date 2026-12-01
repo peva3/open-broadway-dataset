@@ -122,6 +122,10 @@ people:
       role: "director"
       name: "Gerald Savory"
       person_id: "39939"
+    - department: "direction"
+      role: "Director"
+      name: "Gerald Savory"
+      person_id: "39939"
     - department: "design"
       role: "lighting designer"
       name: "Herbert Brodkin"
@@ -130,6 +134,14 @@ people:
       role: "scenic designer"
       name: "Richard Bernstein"
       person_id: "92521"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard Bernstein"
+      person_id: "92521"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Herbert Brodkin"
+      person_id: "46539"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -137,6 +149,12 @@ people:
     - role: "producer"
       name: "Leonard Field"
       person_id: "66369"
+    - role: "Producer"
+      name: "Leonard Field"
+      person_id: "66369"
+    - role: "Original Producer"
+      name: "The Experimental Theatre, Inc."
+      person_id: "pbp-theexperimentaltheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -202,6 +220,7 @@ sources:
 | --- | --- |
 | Opened | 1947-04-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-04-20 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -236,6 +255,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -244,12 +267,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gerald Savory |
 | director | Gerald Savory |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Herbert Brodkin |
+| Scenic Design | Richard Bernstein |
 | lighting designer | Herbert Brodkin |
 | scenic designer | Richard Bernstein |
 
@@ -257,6 +283,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer | The Experimental Theatre, Inc. |
+| Producer | Leonard Field |
 | producer | Leonard Field |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -272,6 +300,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A Production Under the Sponsorship of | The American National Theatre and Academy |
+| Writer | Harriett Weaver, John Weaver |
 | playwright | Harriett Weaver |
 
 ## Box Office

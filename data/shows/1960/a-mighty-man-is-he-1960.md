@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1960-01-06"
       end: "1960-01-09"
@@ -93,12 +93,39 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jennifer Grant"
+      performer: "Diana van der Vlis"
+      person_id: "pbp-dianavandervlis"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Frederick McMahon; Jason Smith"
+      performer: "Richard O'Reilly"
+      person_id: "pbp-richardoreilly"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth Talbot; Jennifer Grant"
+      performer: "Judy Tucker"
+      person_id: "pbp-judytucker"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music"
+      name: "Sherman Edwards"
+      person_id: "99786"
     - department: "direction"
       role: "director"
+      name: "Reginald Denham"
+      person_id: "92035"
+    - department: "direction"
+      role: "Director"
       name: "Reginald Denham"
       person_id: "92035"
     - department: "design"
@@ -109,10 +136,28 @@ people:
       role: "costume designer"
       name: "Virginia Volland"
       person_id: "108058"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Virginia Volland"
+      person_id: "108058"
   producers:
     - role: "producer"
       name: "Edward Joy"
       person_id: "28027"
+    - role: "Producer"
+      name: "Edward Joy"
+      person_id: "28027"
+    - role: "Producer"
+      name: "Diana Greene"
+      person_id: "23279"
   crew:
     - role: "stage manager"
       name: "Alan Bandler"
@@ -120,6 +165,12 @@ people:
     - role: "production stage manager"
       name: "William Weaver"
       person_id: "111687"
+    - role: "Production Stage Manager"
+      name: "William Weaver"
+      person_id: "111687"
+    - role: "Stage Manager"
+      name: "Alan Bandler"
+      person_id: "1755"
   orchestra: []
   replacements: []
 box_office:
@@ -151,12 +202,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -175,7 +224,7 @@ sources:
 
 # A Mighty Man Is He
 
-*Original play · opened 06 January 1960 at the Cort Theatre (Broadway), New York*
+*Original play · opened 06 January 1960 at the Cort Theatre, New York*
 
 ## Run
 
@@ -183,11 +232,12 @@ sources:
 | --- | --- |
 | Opened | 1960-01-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-01-09 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -205,6 +255,7 @@ No pre-Broadway engagement recorded.
 | Frederick McMahon | Gene Blakely |
 | Jason Smith | Doug Lambert |
 | Jennifer Grant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Jennifer Grant | Diana van der Vlis |
 | Phyllis Clyde | Polly Rowles |
 | Rachel Krupp | Nancy Cushman |
 
@@ -212,22 +263,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Elizabeth Talbot; Jennifer Grant | Judy Tucker | Understudy/Swing |
+| Frederick McMahon; Jason Smith | Richard O'Reilly | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music | Sherman Edwards |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Reginald Denham |
 | director | Reginald Denham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Virginia Volland |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | costume designer | Virginia Volland |
 | scenic designer | Frederick Fox |
 
@@ -235,6 +299,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard E French |
+| Press Representative | David Powers, Harvey B Sabinson, Lila Glaser King, Ted Goldsmith |
+| Producer | Diana Greene, Edward Joy |
 | press representative | Harvey B Sabinson |
 | producer | Edward Joy |
 
@@ -242,6 +309,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Weaver |
+| Stage Manager | Alan Bandler |
 | production stage manager | William Weaver |
 | stage manager | Alan Bandler |
 
@@ -253,6 +322,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Kober, George Oppenheimer |
 | playwright | George Oppenheimer |
 
 ## Box Office
@@ -274,7 +344,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -282,7 +351,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

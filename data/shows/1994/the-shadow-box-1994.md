@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-11-04"
   opening: "1994-11-20"
   closing: "1995-01-01"
 counts:
-  previews: null
+  previews: 19
   performances: 49
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1994-11-20"
       end: "1995-01-01"
@@ -135,7 +135,57 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Joe"
+      performer: "Frankie Faison"
+      person_id: "pbp-frankiefaison"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Interviewer"
+      performer: "Ronald Frazier"
+      person_id: "95757"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Brian; Mark"
+      performer: "Grant Albrecht"
+      person_id: "41803"
+      covers: null
+      start: null
+      end: null
+    - character: "Felicity"
+      performer: "Peggy Cosgrave"
+      person_id: "88520"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe; The Interviewer"
+      performer: "Charles Dumas"
+      person_id: "16200"
+      covers: null
+      start: null
+      end: null
+    - character: "Maggie"
+      performer: "Yvette Hawkins"
+      person_id: "112376"
+      covers: null
+      start: null
+      end: null
+    - character: "Agnes; Beverly"
+      performer: "Carol Locatell"
+      person_id: "14767"
+      covers: null
+      start: null
+      end: null
+    - character: "Steve"
+      performer: "Deji Olasimbo"
+      person_id: "22809"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -151,6 +201,46 @@ people:
       role: "director of marketing"
       name: "Stephen Adler"
       person_id: "101186"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Hofsiss"
+      person_id: "50335"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Nora Kasarda"
+      person_id: "pbp-norakasarda"
+    - department: "direction"
+      role: "Fight Director"
+      name: "BH Barry"
+      person_id: "7994"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Stephen R Adler"
+      person_id: "101376"
+    - department: "direction"
+      role: "Co-Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Gordon Davidson"
+      person_id: "41263"
+    - department: "direction"
+      role: "Co-Artistic Director"
+      name: "Josephine Abady"
+      person_id: "60127"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Robert Bennett"
+      person_id: "93759"
+    - department: "direction"
+      role: "Executive Director"
+      name: "M. Edgar Rosenblum"
+      person_id: "pbp-medgarrosenblum"
     - department: "design"
       role: "sound designer"
       name: "Aural Fixation"
@@ -171,6 +261,30 @@ people:
       role: "hair designer"
       name: "Stephen Carter Hicks"
       person_id: "101220"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Hair Design"
+      name: "Stephen Carter Hicks"
+      person_id: "101220"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Jay Pearlman"
+      person_id: "pbp-jaypearlman"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -178,10 +292,22 @@ people:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Consulting Producer"
+      name: "Paul Libin"
+      person_id: "87782"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
+    - role: "Original Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
   crew:
     - role: "stage manager"
       name: "William Hare"
       person_id: "110807"
+    - role: "Stage Manager"
+      name: "Wm. Hare"
+      person_id: "pbp-wmhare"
   orchestra: []
   replacements: []
 box_office:
@@ -272,11 +398,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -303,7 +426,7 @@ sources:
 
 # The Shadow Box
 
-*Revival play · opened 20 November 1994 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 20 November 1994 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -314,12 +437,13 @@ The Shadow Box is a play written by actor Michael Cristofer. The play made its B
 | Field | Value |
 | --- | --- |
 | Opened | 1994-11-20 |
-| Previewed from | — |
+| Previewed from | 1994-11-04 |
+| Previews | 19 |
 | Closed | 1995-01-01 |
 | Performances | 49 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -339,18 +463,31 @@ No pre-Broadway engagement recorded.
 | Felicity | Peggy Cosgrave |
 | Joe | Charles Dumas |
 | Joe | Frankie R Faison |
+| Joe | Frankie Faison |
 | Maggie | Yvette Hawkins |
 | Maggie | Mary Alice |
 | Mark | Raphael Sbarge |
 | Steve | Deji Olasimbo |
 | Steve | Sean Nelson |
 | The Interviewer | Ron Frazier |
+| The Interviewer | Ronald Frazier |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes; Beverly | Carol Locatell | Understudy/Swing |
+| Brian; Mark | Grant Albrecht | Understudy/Swing |
+| Felicity | Peggy Cosgrave | Understudy/Swing |
+| Joe; The Interviewer | Charles Dumas | Understudy/Swing |
+| Maggie | Yvette Hawkins | Understudy/Swing |
+| Steve | Deji Olasimbo | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -360,6 +497,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Arvin Brown, Gordon Davidson |
+| Choreographer | Nora Kasarda |
+| Co-Artistic Director | Josephine Abady, Theodore Mann |
+| Director | Jack Hofsiss |
+| Director of Marketing | Stephen R Adler |
+| Executive Director | M. Edgar Rosenblum |
+| Fight Director | BH Barry |
+| Managing Director | Robert Bennett |
 | director | Jack Hofsiss |
 | director of marketing | Stephen Adler |
 | fight director | B H Barry |
@@ -368,6 +513,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carrie F Robbins |
+| Hair Design | Stephen Carter Hicks |
+| Lighting Design | Richard Nelson |
+| Make-Up Design | Jay Pearlman |
+| Scenic Design | David Jenkins |
+| Sound Design | Aural Fixation |
 | costume designer | Carrie Robbins |
 | hair designer | Stephen Carter Hicks |
 | lighting designer | Richard Nelson |
@@ -378,6 +529,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Barbara Hipkiss |
+| Company Manager | Gordon G Forbes |
+| Consulting Producer | Paul Libin |
+| General Press Representative | Jeffrey Richards Associates |
+| Original Producer | Center Theatre Group |
+| Producer | Circle in the Square |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Barbara Hipkiss |
 | company manager | Gordon G Forbes |
@@ -389,6 +547,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Wm. Hare |
 | stage manager | William Hare |
 
 ## Orchestra
@@ -399,6 +558,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Subsequently Produced | The Long Wharf Theatre |
+| Writer | Michael Cristofer |
 | playwright | Michael Cristofer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -448,13 +609,9 @@ It is nearing evening. Joe is still coaxing Maggie to come into the cabin, Brian
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

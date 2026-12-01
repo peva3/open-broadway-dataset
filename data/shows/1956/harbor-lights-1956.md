@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jake"
+      performer: "Pat Harrington Sr."
+      person_id: "86804"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,6 +108,10 @@ people:
       role: "director"
       name: "Guy Thomajan"
       person_id: "42386"
+    - department: "direction"
+      role: "Director"
+      name: "Guy Edward Thomajan"
+      person_id: "pbp-guyedwardthomajan"
     - department: "design"
       role: "lighting designer"
       name: "Lee Watson"
@@ -109,8 +120,19 @@ people:
       role: "scenic designer"
       name: "Perry Watkins"
       person_id: "88952"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lee Watson"
+      person_id: "65761"
   producers:
     - role: "producer"
+      name: "Anthony Parella"
+      person_id: "6230"
+    - role: "Producer"
       name: "Anthony Parella"
       person_id: "6230"
   crew:
@@ -120,6 +142,12 @@ people:
     - role: "production stage manager"
       name: "Daniel S Broun"
       person_id: "21054"
+    - role: "Production Stage Manager"
+      name: "Daniel Broun"
+      person_id: "20871"
+    - role: "Stage Manager"
+      name: "Brooks Clift"
+      person_id: "13091"
   orchestra: []
   replacements: []
 box_office:
@@ -183,6 +211,7 @@ sources:
 | --- | --- |
 | Opened | 1956-10-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-10-06 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -202,6 +231,7 @@ No pre-Broadway engagement recorded.
 | Dolly | Joan Mann Carter |
 | Gene | Peter Votrian |
 | Jake | Pat Harrington |
+| Jake | Pat Harrington Sr. |
 | Margery | Albie Gaye |
 | Marion | Linda Darnell |
 | Mike | Darryl Richard |
@@ -214,6 +244,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -222,12 +256,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guy Edward Thomajan |
 | director | Guy Thomajan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Lee Watson |
+| Scenic Design | Perry Watkins |
 | lighting designer | Lee Watson |
 | scenic designer | Perry Watkins |
 
@@ -235,6 +272,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Clifford Hayman |
+| Press Representative | David Lipsky, Jay Russell |
+| Producer | Anthony Parella |
 | press representative | Jay Russell |
 | producer | Anthony Parella |
 
@@ -242,6 +282,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Daniel Broun |
+| Stage Manager | Brooks Clift |
 | production stage manager | Daniel S Broun |
 | stage manager | Brooks Clift |
 
@@ -253,6 +295,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Miss Darnell\'s costumes | Jeanne Partington |
+| Writer | Norman Vane |
 | playwright | Norman Vane |
 
 ## Box Office

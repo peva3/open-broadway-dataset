@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1979-12-05"
       end: "1980-01-06"
@@ -93,6 +93,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Staggering Harlette"
+      performer: "Franny McCartney"
+      person_id: "pbp-frannymccartney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Adolfo \"Shabba-Doo\" Quinones"
+      person_id: "pbp-adolfoshabbadooquinones"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -105,6 +119,18 @@ people:
       role: "musical director"
       name: "Randy Kerber"
       person_id: "91375"
+    - department: "music"
+      role: "Musical Director"
+      name: "Tony Berg"
+      person_id: "105842"
+    - department: "music"
+      role: "Musical Director"
+      name: "Randy Kerber"
+      person_id: "91375"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Marc Shaiman"
+      person_id: "72057"
     - department: "direction"
       role: "director (staging)"
       name: "Bette Midler"
@@ -117,16 +143,42 @@ people:
       role: "choreographer (additional choreography)"
       name: "Toni Basil"
       person_id: "105785"
+    - department: "direction"
+      role: "Staging"
+      name: "Bette Midler"
+      person_id: "10420"
+    - department: "direction"
+      role: "Staging"
+      name: "Jerry Blatt"
+      person_id: "54889"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Marla Blakely"
+      person_id: "74863"
+    - department: "direction"
+      role: "Additional Choreography"
+      name: "Toni Basil"
+      person_id: "105785"
     - department: "design"
       role: "lighting designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Chipmonck"
+      person_id: "pbp-chipmonck"
   producers:
     - role: "producer"
       name: "Ron Delsener"
       person_id: "95614"
+    - role: "Producer"
+      name: "Ron Delsener"
+      person_id: "95614"
   crew:
     - role: "stage manager"
+      name: "David Baca"
+      person_id: "21514"
+    - role: "Stage Manager"
       name: "David Baca"
       person_id: "21514"
   orchestra:
@@ -161,6 +213,46 @@ people:
     - instrument: "guitar"
       performer: "Tony Berg"
       person_id: "105842"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Tony Berg"
+      person_id: "105842"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Randy Kerber"
+      person_id: "91375"
+      chair: null
+    - instrument: "Bass Guitar"
+      performer: "John Pierce"
+      person_id: "58346"
+      chair: null
+    - instrument: "Drums"
+      performer: "Art Wood"
+      person_id: "6802"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Joey Carbone"
+      person_id: "pbp-joeycarbone"
+      chair: null
+    - instrument: "Lead Guitar"
+      performer: "Chas Sandford"
+      person_id: "17423"
+      chair: null
+    - instrument: "Percussion"
+      performer: "David Shank"
+      person_id: "22268"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "David Luell"
+      person_id: "22012"
+      chair: null
+    - instrument: "Trombone, Bass Trombone"
+      performer: "Jon Bonine"
+      person_id: "59011"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Rich Cooper"
+      person_id: "92435"
       chair: null
   replacements: []
 box_office:
@@ -215,7 +307,7 @@ sources:
 
 # Bette! Divine Madness
 
-*Original concert · opened 05 December 1979 at the Majestic Theatre (Broadway), New York*
+*Original concert · opened 05 December 1979 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -223,11 +315,12 @@ sources:
 | --- | --- |
 | Opened | 1979-12-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1980-01-06 |
 | Performances | 40 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -244,9 +337,11 @@ No pre-Broadway engagement recorded.
 | Performer | "Shabba-Doo" Adolfo Quinones |
 | Performer | Diva Gray |
 | Performer | Jocelyn Brown |
+| Performer | Adolfo "Shabba-Doo" Quinones |
 | Staggering Harlette | Franny Eisenberg |
 | Staggering Harlette | Linda Hart |
 | Staggering Harlette | Paulette McWilliams |
+| Staggering Harlette | Franny McCartney |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -254,10 +349,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Randy Kerber, Tony Berg |
+| Vocal Arrangements | Marc Shaiman |
 | musical director | Randy Kerber |
 | vocal music arranger | Marc Shaiman |
 
@@ -265,6 +366,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Choreography | Toni Basil |
+| Choreographer | Marla Blakely |
+| Staging | Bette Midler, Jerry Blatt |
 | choreographer | Marla Blakely |
 | choreographer (additional choreography) | Toni Basil |
 | director (staging) | Bette Midler |
@@ -273,12 +377,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Chipmonck |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Concerts on the Green Advertising |
+| General Manager | Marvin A. Krauss Associates |
+| Producer | Ron Delsener |
 | advertising | Concerts on the Green Advertising |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ron Delsener |
@@ -287,12 +395,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | David Baca |
 | stage manager | David Baca |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass Guitar | John Pierce |
+| Drums | Art Wood |
+| Guitar | Tony Berg |
+| Keyboards | Joey Carbone, Randy Kerber |
+| Lead Guitar | Chas Sandford |
+| Percussion | David Shank |
+| Saxophone | David Luell |
+| Trombone, Bass Trombone | Jon Bonine |
+| Trumpet | Rich Cooper |
 | bass guitar | John Pierce |
 | drums | Art Wood |
 | guitar | Tony Berg |
@@ -306,6 +424,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Background Vocals | Carl Hall |
+| Music Contractor | Earl Shendell |
+| Production Associate | Bonnie Bruckheimer |
+| Production Coordinator | Janet Beroza |
+| Public Relations | Rogers &amp; Cowan, Inc. |
+| Sound Engineer | William R. Darlington |
+| Special Material Written by | Bette Midler |
+| Special material written | Bruce Vilanch, Jerry Blatt |
+| Tour Manager | Steve Schulman |
 | music contractor | Earl Shendell |
 | playwright | Bruce Vilanch |
 | production associate | Bonnie Bruckheimer |

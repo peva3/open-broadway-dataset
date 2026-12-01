@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-04-26"
   opening: "1971-05-05"
   closing: "1971-05-07"
 counts:
-  previews: null
+  previews: 11
   performances: 5
   intermissions: 1
 runtime_minutes: null
@@ -121,7 +121,41 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Leda Pear Crump"
+      performer: "Jean Waldo Beck"
+      person_id: "53791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff/Bass Guitar"
+      performer: "Leon Medica"
+      person_id: "66244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Turner/Lead Guitar"
+      performer: "Henry \"Bootsie\" Normand"
+      person_id: "pbp-henrybootsienormand"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herself"
+      performer: "Leecy R. Woods Moore"
+      person_id: "pbp-leecyrwoodsmoore"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby"
+      performer: "Terry Mace"
+      person_id: "103571"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -141,12 +175,27 @@ people:
       role: "director"
       name: "CC Courtney"
       person_id: "13891"
+    - department: "direction"
+      role: "Director"
+      name: "CC Courtney"
+      person_id: "13891"
     - department: "design"
       role: "lighting designer"
       name: "Neil Peter Jampolis"
       person_id: "84161"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
   producers:
     - role: "producer"
+      name: "David Black"
+      person_id: "21551"
+    - role: "Producer"
       name: "David Black"
       person_id: "21551"
   crew:
@@ -159,6 +208,15 @@ people:
     - role: "production manager"
       name: "Martin Herzer"
       person_id: "75273"
+    - role: "Production Manager"
+      name: "Martin Herzer"
+      person_id: "75273"
+    - role: "Production Stage Manager"
+      name: "Alvarez Kelly"
+      person_id: "4077"
+    - role: "Assistant Stage Manager"
+      name: "Errol Courtney"
+      person_id: "31677"
   orchestra: []
   replacements: []
 box_office:
@@ -190,12 +248,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -221,7 +276,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1971-05-05 |
-| Previewed from | — |
+| Previewed from | 1971-04-26 |
+| Previews | 11 |
 | Closed | 1971-05-07 |
 | Performances | 5 |
 | Intermissions | 1 |
@@ -242,20 +298,30 @@ No pre-Broadway engagement recorded.
 | Earl | Ragan Courtney |
 | Ernestine | Lynda Lawley |
 | Herself | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Herself | Leecy R. Woods Moore |
+| Leda Pear Crump | Jean Waldo Beck |
 | Leda Pearl Crump | Jean Waldo Beck |
 | Mary Lee Woods | Bonnie Guidry |
 | Mr. Turner/Lead Guitar | Bootsie Normand |
 | Mr. Turner/Lead Guitar | "Bootsie" Henry Normand |
+| Mr. Turner/Lead Guitar | Henry "Bootsie" Normand |
 | Performer | Terry Mace |
 | Pianist | John Bergeron |
 | Rev. Reynolds/Rhythm Guitar | Chip McDonald |
+| Sheriff/Bass Guitar | Leon Medica |
 | Sherniff/Bass Guitar | Leon Medica |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | Terry Mace | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -269,18 +335,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | CC Courtney |
 | director | CC Courtney |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Neil Peter Jampolis |
+| Scenic Design | Neil Peter Jampolis |
 | lighting designer | Neil Peter Jampolis |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Monas, The Blaine Thompson Agency |
+| Company Manager | R. Tyler Gatchell, Jr. |
+| General Manager | Jose Véga |
+| Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci |
+| Producer | David Black |
 | company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Jose Véga |
 | press representative | Harriett Trachtenberg |
@@ -290,6 +364,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Errol Courtney |
+| Production Manager | Martin Herzer |
+| Production Stage Manager | Alvarez Kelly |
 | production manager | Martin Herzer |
 | production stage manager | Alvarez Kelly |
 | stage manager | Errol Courtney |
@@ -302,6 +379,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | CC Courtney, Ragan Courtney |
+| Lyrics | CC Courtney, Ragan Courtney |
+| Music | Peter Link |
+| Music played by | Goatleg |
 | production assistant | Lilli Afan |
 
 ## Box Office
@@ -322,8 +403,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -331,7 +410,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

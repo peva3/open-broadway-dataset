@@ -13,8 +13,8 @@ dates:
   opening: "2015-01-13"
   closing: "2015-03-15"
 counts:
-  previews: null
-  performances: 0
+  previews: 29
+  performances: 76
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -44,7 +44,33 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Roland"
+      performer: "Jake Gyllenhaal"
+      person_id: "51092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marianne"
+      performer: "Ruth Wilson"
+      person_id: "97488"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Roland"
+      performer: "Mark Alhadeff"
+      person_id: "74560"
+      covers: null
+      start: null
+      end: null
+    - character: "Marianne"
+      performer: "Margot White"
+      person_id: "72897"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -68,6 +94,46 @@ people:
       role: "producer (artistic director, the royal court theatre)"
       name: "Vicky Featherstone"
       person_id: "107120"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Longhurst"
+      person_id: "78911"
+    - department: "direction"
+      role: "Movement Director"
+      name: "Lucy Cullingford"
+      person_id: "70009"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Maggie Burrows"
+      person_id: "pbp-maggieburrows"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "Director of Play Development"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Royal Court Theatre Artistic Director"
+      name: "Vicky Featherstone"
+      person_id: "107120"
+    - department: "direction"
+      role: "Director of Artistic Operations"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
     - department: "design"
       role: "sound design"
       name: "David McSeveney"
@@ -80,6 +146,30 @@ people:
       role: "scenis and costume design"
       name: "Tom Scutt"
       person_id: "105605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lee Curran"
+      person_id: "65591"
+    - department: "design"
+      role: "Sound Design"
+      name: "David McSeveney"
+      person_id: "22054"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Daryl A Stone"
+      person_id: "21358"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "David L. Arsenault"
+      person_id: "pbp-davidlarsenault"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Aaron Porter"
+      person_id: "pbp-aaronporter"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -93,7 +183,37 @@ people:
     - role: "producer (by special arrangement)"
       name: "Group"
       person_id: "103671"
-  crew: []
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "Producer"
+      name: "The Royal Court Theatre"
+      person_id: "pbp-theroyalcourttheatre"
+    - role: "Royal Court Theatre Executive Producer"
+      name: "Lucy Davies"
+      person_id: "70012"
+    - role: "Artistic Line Producer"
+      name: "Barclay Stiff"
+      person_id: "8440"
+  crew:
+    - role: "Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "Associate Production Manager"
+      name: "Bethany Weinstein Stewert"
+      person_id: "pbp-bethanyweinsteinstewert"
+    - role: "Assistant Production Manager"
+      name: "Steven Dalton"
+      person_id: "pbp-stevendalton"
+    - role: "Production Stage Manager"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - role: "Stage Manager"
+      name: "Brian Bogin"
+      person_id: "12805"
   orchestra: []
   replacements: []
 box_office:
@@ -204,12 +324,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -247,8 +364,9 @@ Constellations is a two-hander play by the British playwright Nick Payne.
 | --- | --- |
 | Opened | 2015-01-13 |
 | Previewed from | 2014-12-16 |
+| Previews | 29 |
 | Closed | 2015-03-15 |
-| Performances | unknown |
+| Performances | 76 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -262,14 +380,23 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Marianne | Ruth Wilson |
 | Performer | Jake Gyllenhaal |
 | Performer | Ruth Wilson |
+| Roland | Jake Gyllenhaal |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Marianne | Margot White | Understudy/Swing |
+| Roland | Mark Alhadeff | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -279,6 +406,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Maggie Burrows |
+| Director | Michael Longhurst |
+| Director of Artistic Operations | Amy Gilkes Loe |
+| Director of Development | Lynne Randall |
+| Director of Marketing | Debra Waxman Pilla |
+| Director of Play Development | Elizabeth Rothman |
+| Fight Director | Thomas Schall |
+| MTC Artistic Director | Lynne Meadow |
+| Movement Director | Lucy Cullingford |
+| Royal Court Theatre Artistic Director | Vicky Featherstone |
 | director | Michael Longhurst |
 | fight director | Thomas Schall |
 | movement director | Lucy Cullingford |
@@ -289,6 +426,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Aaron Porter |
+| Assistant Scenic Designer | David L. Arsenault |
+| Assistant Sound Designer | Joanna Lynne Staub |
+| Associate Costume Designer | Daryl A Stone |
+| Lighting Design | Lee Curran |
+| Sound Design | David McSeveney |
 | lighting design | Lee Curran |
 | scenis and costume design | Tom Scutt |
 | sound design | David McSeveney |
@@ -297,6 +440,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Line Producer | Barclay Stiff |
+| Casting | Jim Carnahan, Nancy Piccione |
+| Company Manager | Erin Moeller |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| MTC Executive Producer | Barry Grove |
+| Press Representative | Aaron Meier, Chris Boneau, Emily Meagher, Michelle Farabaugh |
+| Producer | Manhattan+Theatre+Club, The Royal Court Theatre |
+| Royal Court Theatre Executive Producer | Lucy Davies |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangement) | Group |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
@@ -304,7 +456,13 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Production Manager | Steven Dalton |
+| Associate Production Manager | Bethany Weinstein Stewert |
+| Production Manager | Joshua Helman |
+| Production Stage Manager | Peter Wolf |
+| Stage Manager | Brian Bogin |
 
 ## Orchestra
 
@@ -314,6 +472,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Properties Supervisor | Lily Fairbanks |
+| British Sign Language Consultant | Christopher Tester |
+| Dialect Consultant | Kate Wilson |
+| Original Music | Simon Slater |
+| Playwright | Nick Payne |
+| Produced by special arrangement with | ATG Entertainment, The+Dodgers |
+| Producing Fund Partner | Andrew Martin Weber |
+| Properties Supervisor | Scott Laule |
+| Scenic & Costumer Design | Tom Scutt |
 | original music | Simon Slater |
 | playwright | Nick Payne |
 
@@ -355,13 +522,9 @@ Roland and Marianne meet at a barbecue and become romantically involved. After t
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

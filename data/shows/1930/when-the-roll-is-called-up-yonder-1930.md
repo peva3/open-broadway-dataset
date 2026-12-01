@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Produced in Association with"
+      performer: "The Manhattan Little Theatre Club, Inc."
+      person_id: "pbp-themanhattanlittletheatreclubinc"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,11 +94,18 @@ people:
       role: "director"
       name: "Margaret Kornegay"
       person_id: "72506"
+    - department: "direction"
+      role: "Director"
+      name: "Margaret Kornegay"
+      person_id: "72506"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Producer"
       name: "Walter Hartwig"
       person_id: "109098"
   crew: []
@@ -159,6 +173,7 @@ sources:
 | --- | --- |
 | Opened | 1930-05-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-05-08 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -181,12 +196,17 @@ No pre-Broadway engagement recorded.
 | Junior | Whiz Smith |
 | Miss Jenny | Sudie Creech |
 | Nat Green | Lloyd Parker |
+| Produced in Association with | The Manhattan Little Theatre Club, Inc. |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -196,6 +216,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Margaret Kornegay |
 | director | Margaret Kornegay |
 
 ## Design
@@ -206,6 +227,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Walter Hartwig |
 | producer | Walter Hartwig |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -221,6 +243,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | W Allen Royall |
 | playwright | W Allen Royall |
 
 ## Box Office

@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Edward Brant"
+      performer: "Grant Richards"
+      person_id: "90505"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,8 +136,16 @@ people:
       role: "director (staging)"
       name: "Crane Wilbur"
       person_id: "20016"
+    - department: "direction"
+      role: "Staging"
+      name: "Crane Wilbur"
+      person_id: "20016"
     - department: "design"
       role: "scenic designer"
+      name: "Philip Gelb"
+      person_id: "89721"
+    - department: "design"
+      role: "Scenic Design"
       name: "Philip Gelb"
       person_id: "89721"
   producers:
@@ -140,6 +155,9 @@ people:
     - role: "producer (in association with)"
       name: "Van R Schuyler"
       person_id: "106684"
+    - role: "Producer"
+      name: "Elizabeth Miele"
+      person_id: "29678"
   crew: []
   orchestra: []
   replacements: []
@@ -206,6 +224,7 @@ sources:
 | --- | --- |
 | Opened | 1934-01-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -226,6 +245,7 @@ No pre-Broadway engagement recorded.
 | Christopher Brant | Mitchell Harris |
 | Dr. Potter | Austin Fairman |
 | Edward Brant | Grant Richards |
+| Edward Brant | Grant Richards |
 | Elsie Brant | Ann Mason |
 | Gabe Jarvis | John Regan |
 | Lefty Adams | Robert Williams |
@@ -241,6 +261,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -249,18 +273,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Crane Wilbur |
 | director (staging) | Crane Wilbur |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Philip Gelb |
 | scenic designer | Philip Gelb |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Elizabeth Miele |
 | producer | Elizabeth Miele |
 | producer (in association with) | Van R Schuyler |
 
@@ -276,6 +303,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Van R Schuyler |
+| Writer | Crane Wilbur |
 | playwright | Crane Wilbur |
 
 ## Box Office

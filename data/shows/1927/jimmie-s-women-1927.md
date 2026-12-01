@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-09-26"
-  closing: null
+  closing: "1928-04-01"
 counts:
   previews: null
   performances: 216
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1927-09-26"
-      end: null
+      end: "1928-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Samuel Krane"
+      performer: "Charles S Abbe"
+      person_id: "16926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Algernon Simpson"
+      performer: "Junior Cook"
+      person_id: "pbp-juniorcook"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Samuel Kane"
+      performer: "Beatrice Terry"
+      person_id: "8899"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,8 +143,15 @@ people:
       role: "director (staging)"
       name: "Myron C Fagan"
       person_id: "83154"
+    - department: "direction"
+      role: "Staging"
+      name: "Myron C Fagan"
+      person_id: "83154"
   producers:
     - role: "producer"
+      name: "Benjamin F Witbeck"
+      person_id: "9391"
+    - role: "Producer"
       name: "Benjamin F Witbeck"
       person_id: "9391"
   crew: []
@@ -162,7 +190,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,12 +219,13 @@ sources:
 | --- | --- |
 | Opened | 1927-09-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-04-01 |
 | Performances | 216 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -208,15 +236,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Algernon Simpson | Cook |
+| Algernon Simpson | Junior Cook |
 | Billy Wells | William Wayne |
 | Dr. Richard Turner | Felix Krembs |
 | Florence Standish | Minna Gombel |
 | Jimmie Turner | Robert Williams |
 | Maid | Frances Horine |
 | Mrs. Reginald Van Alstyne | Helene Mitchell |
+| Mrs. Samuel Kane | Beatrice Terry |
 | Mrs. Samuel Kane | "ii" Beatrice Terry |
 | Robert Fowler | Roy Gordon |
 | Samuel Kane | Charles Abbe |
+| Samuel Krane | Charles S Abbe |
 | Teddie Kane | Lucia Laska |
 | Thomas | Sam Parks |
 
@@ -226,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Myron C Fagan |
 | director (staging) | Myron C Fagan |
 
 ## Design
@@ -244,6 +280,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Benjamin F Witbeck |
 | producer | Benjamin F Witbeck |
 
 ## Stage Crew
@@ -258,6 +295,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Myron C Fagan |
 | playwright | Myron C Fagan |
 
 ## Box Office
@@ -278,7 +316,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

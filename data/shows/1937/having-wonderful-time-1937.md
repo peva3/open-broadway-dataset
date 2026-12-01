@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1937-02-20"
       end: "1938-01-08"
@@ -317,6 +317,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chick Kessler"
+      performer: "John Garfield"
+      person_id: "57526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mac Finkle"
+      performer: "Ben Kranz"
+      person_id: "9237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe; The Voice of Kare-Free"
+      performer: "William Swetland"
+      person_id: "111562"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -325,12 +346,26 @@ people:
       role: "director (staging)"
       name: "Marc Connelly"
       person_id: "71990"
+    - department: "direction"
+      role: "Staging"
+      name: "Marc Connelly"
+      person_id: "71990"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer (in association with)"
+      name: "Bela Blau"
+      person_id: "9015"
+    - role: "Producer"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - role: "Associated Producer"
       name: "Bela Blau"
       person_id: "9015"
   crew: []
@@ -393,7 +428,7 @@ sources:
 
 # Having Wonderful Time
 
-*Original play · opened 20 February 1937 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 20 February 1937 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -405,11 +440,12 @@ Having Wonderful Time is a 1938 American romantic comedy film directed by Alfred
 | --- | --- |
 | Opened | 1937-02-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1938-01-08 |
 | Performances | 372 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -424,6 +460,7 @@ No pre-Broadway engagement recorded.
 | Barney | Edward Mann |
 | Birdie | Helen Golden |
 | Charlie | Herbert Ratner |
+| Chick Kessler | John Garfield |
 | Chick Kessler | Jules Garfield |
 | Doc | Cornel Wilde |
 | Eli | Shimen Ruskin |
@@ -445,9 +482,11 @@ No pre-Broadway engagement recorded.
 | Honeymooner | Sandra Gould |
 | Itchy Flexner | Philip Van Zandt |
 | Joe | William Swetland |
+| Joe; The Voice of Kare-Free | William Swetland |
 | Kitty | Lily Winton |
 | Lois | Connie Lent |
 | Mac Finkle | BD Kranz |
+| Mac Finkle | Ben Kranz |
 | Maxine | Henriette Kaye |
 | Miriam Robbins | Muriel Campbell |
 | Mr. G. | Hudey Block |
@@ -468,6 +507,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -476,18 +519,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Marc Connelly |
 | director (staging) | Marc Connelly |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Bela Blau |
+| Producer | Marc Connelly |
 | producer (in association with) | Bela Blau |
 
 ## Stage Crew
@@ -502,6 +549,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Kober |
 | playwright | Arthur Kober |
 
 ## Box Office

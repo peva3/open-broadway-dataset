@@ -136,16 +136,34 @@ people:
       role: "director (staging)"
       name: "Anne Nichols"
       person_id: "5889"
+    - department: "direction"
+      role: "Staging"
+      name: "Anne Nichols"
+      person_id: "5889"
     - department: "design"
       role: "costume designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
       name: "Paul Morrison"
       person_id: "87854"
   producers:
     - role: "producer"
       name: "Michael Ross"
       person_id: "79126"
+    - role: "Producer"
+      name: "Michael Ross"
+      person_id: "79126"
   crew:
     - role: "production stage manager"
+      name: "Joseph Leon"
+      person_id: "59762"
+    - role: "Production Stage Manager"
       name: "Joseph Leon"
       person_id: "59762"
   orchestra: []
@@ -218,6 +236,7 @@ Abie's Irish Rose is a popular comedy by Anne Nichols, which premiered in 1922. 
 | --- | --- |
 | Opened | 1954-11-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-12-04 |
 | Performances | 20 |
 | Intermissions | 0 |
@@ -254,6 +273,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -262,24 +285,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Anne Nichols |
 | director (staging) | Anne Nichols |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Morrison |
+| Scenic Design | Paul Morrison |
 | costume designer | Paul Morrison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Michael Ross |
 | producer | Michael Ross |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Joseph Leon |
 | production stage manager | Joseph Leon |
 
 ## Orchestra
@@ -290,6 +318,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Anne Nichols |
 | playwright | Anne Nichols |
 
 ## Box Office

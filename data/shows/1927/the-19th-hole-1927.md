@@ -150,8 +150,15 @@ people:
       role: "director (staging)"
       name: "Sam Forrest"
       person_id: "98082"
+    - department: "direction"
+      role: "Staging"
+      name: "Sam Forrest"
+      person_id: "98082"
   producers:
     - role: "producer"
+      name: "AL Erlanger"
+      person_id: "417"
+    - role: "Producer"
       name: "AL Erlanger"
       person_id: "417"
   crew: []
@@ -220,6 +227,7 @@ sources:
 | --- | --- |
 | Opened | 1927-10-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 119 |
 | Intermissions | 0 |
@@ -258,6 +266,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -266,6 +278,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sam Forrest |
 | director (staging) | Sam Forrest |
 
 ## Design
@@ -276,6 +289,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | AL Erlanger |
 | producer | AL Erlanger |
 
 ## Stage Crew
@@ -290,6 +304,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank Craven |
 | playwright | Frank Craven |
 
 ## Box Office

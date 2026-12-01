@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "open-ended"
 dates:
-  preview_start: null
+  preview_start: "2025-03-31"
   opening: "2025-04-23"
   closing: null
 counts:
@@ -29,15 +29,602 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Bobby Darin"
+      performer: "Jonathan Groff"
+      person_id: "59143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nicholas Christopher"
+      person_id: "84545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeremy Jordan"
+      person_id: "54737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matthew Morrison"
+      person_id: "76741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matt Magnusson"
+      person_id: "pbp-mattmagnusson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Connie Francis"
+      performer: "Gracie Lawrence"
+      person_id: "pbp-gracielawrence"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ariana Madix"
+      person_id: "pbp-arianamadix"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Olivia Holt"
+      person_id: "pbp-oliviaholt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Isa Briones"
+      person_id: "pbp-isabriones"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sarah Hyland"
+      person_id: "98738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandra Dee"
+      performer: "Erika Henningsen"
+      person_id: "31356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sadie Dickerson"
+      person_id: "pbp-sadiedickerson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tristen Buettel"
+      person_id: "pbp-tristenbuettel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carrie St. Louis"
+      person_id: "pbp-carriestlouis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Maffia, Steve Blauner & others"
+      performer: "Joe Barbara"
+      person_id: "56223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nina Cassotto, Mary Douvan & others"
+      performer: "Emily Bergl"
+      person_id: "30669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tari Kelly"
+      person_id: "103097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polly Walden"
+      performer: "Michele Pawk"
+      person_id: "79390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Debbie Gravitte"
+      person_id: "22632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Murray the K, Ahmet Ertegun & others"
+      performer: "Lance Roberts"
+      person_id: "64562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Kirshner, Giorgio, Angelo & others"
+      performer: "Caesar Samayoa"
+      person_id: "13961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Siren & others"
+      performer: "Christine Cornish"
+      person_id: "pbp-christinecornish"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Siren & others"
+      performer: "Julia Grondin"
+      person_id: "pbp-juliagrondin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Siren & others"
+      performer: "Valeria Yamin"
+      person_id: "pbp-valeriayamin"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Don Kirshner, Giorgio, Angelo & others; Charlie Maffia, Steve Blauner & others; Murray the K, Ahmet Ertegun & others"
+      performer: "John Treacy Egan"
+      person_id: "58692"
+      covers: null
+      start: null
+      end: null
+    - character: "Polly Walden; Nina Cassotto, Mary Douvan & others"
+      performer: "Tari Kelly"
+      person_id: "103097"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby Darin; Don Kirshner, Giorgio, Angelo & others; Charlie Maffia, Steve Blauner & others; Murray the K, Ahmet Ertegun & others"
+      performer: "Matt Magnusson"
+      person_id: "pbp-mattmagnusson"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Khori Michelle Petinaud"
+      person_id: "63749"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Connie Francis; Sandra Dee"
+      performer: "Larkin Reilly"
+      person_id: "pbp-larkinreilly"
+      covers: null
+      start: null
+      end: null
+    - character: "Connie Francis; Sandra Dee"
+      performer: "Julia Grondin"
+      person_id: "pbp-juliagrondin"
+      covers: null
+      start: null
+      end: null
+    - character: "Connie Francis"
+      performer: "Valeria Yamin"
+      person_id: "pbp-valeriayamin"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
-  orchestra: []
-  replacements: []
+  creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Andrew Resnick"
+      person_id: "4784"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Sinai Tabak"
+      person_id: "pbp-sinaitabak"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Andrew Resnick"
+      person_id: "4784"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Michael Thurber"
+      person_id: "pbp-michaelthurber"
+    - department: "direction"
+      role: "Choreography"
+      name: "Shannon Lewis"
+      person_id: "99494"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Susanna Wolk"
+      person_id: "pbp-susannawolk"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Renée Albulario"
+      person_id: "pbp-reneealbulario"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Grace Lemieux"
+      person_id: "pbp-gracelemieux"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Michael Pesko"
+      person_id: "pbp-michaelpesko"
+    - department: "direction"
+      role: "Intimacy Director/Audience Interaction"
+      name: "Leigh Zimmerman"
+      person_id: "65815"
+    - department: "direction"
+      role: "Managing Director, Circle in the Square Theatre and Theatre School"
+      name: "Cheryl Dennis"
+      person_id: "17497"
+    - department: "direction"
+      role: "(1924–2012) Artistic Director, Circle in the Square Theatre and Theatre School"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Emily Maltby"
+      person_id: "pbp-emilymaltby"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Gine de Pool"
+      person_id: "pbp-ginedepool"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Suki Tsujimoto"
+      person_id: "pbp-sukitsujimoto"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "AC Gottlieb"
+      person_id: "pbp-acgottlieb"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Savannah Wetzel"
+      person_id: "pbp-savannahwetzel"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Lily Cunicelli"
+      person_id: "pbp-lilycunicelli"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Wilburn Bonnell"
+      person_id: "109849"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Erica Lauren Maholmes"
+      person_id: "pbp-ericalaurenmaholmes"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Ryan Cooper"
+      person_id: "pbp-ryancooper"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Daniel Miele"
+      person_id: "pbp-danielmiele"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Grace Laubacher"
+      person_id: "pbp-gracelaubacher"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Antonio DiBernardo"
+      person_id: "pbp-antoniodibernardo"
+  producers:
+    - role: "Co-Producer"
+      name: "Ted Chapin"
+      person_id: "pbp-tedchapin"
+    - role: "Producer"
+      name: "Tom Kirdahy"
+      person_id: "pbp-tomkirdahy"
+    - role: "Producer"
+      name: "Robert Ahrens"
+      person_id: "93677"
+    - role: "Producer"
+      name: "John Frost"
+      person_id: "pbp-johnfrost"
+    - role: "Co-Producer"
+      name: "Thomas M. Neff"
+      person_id: "pbp-thomasmneff"
+    - role: "Co-Producer"
+      name: "Evamere Entertainment"
+      person_id: "pbp-evamereentertainment"
+    - role: "Co-Producer"
+      name: "Cynthia J. Tong"
+      person_id: "pbp-cynthiajtong"
+    - role: "Co-Producer"
+      name: "Mary Maggio"
+      person_id: "pbp-marymaggio"
+    - role: "Co-Producer"
+      name: "Mickey Liddell &amp; Pete Shilaimon"
+      person_id: "pbp-mickeyliddellamppeteshilaimon"
+    - role: "Co-Producer"
+      name: "Crossroads Live"
+      person_id: "pbp-crossroadslive"
+    - role: "Co-Producer"
+      name: "Richard D. Batchelder, Jr."
+      person_id: "pbp-richarddbatchelderjr"
+    - role: "Co-Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Co-Producer"
+      name: "Tom Tuft"
+      person_id: "pbp-tomtuft"
+    - role: "Co-Producer"
+      name: "Merrie L. Davis"
+      person_id: "pbp-merrieldavis"
+    - role: "Co-Producer"
+      name: "Lang Entertainment Group"
+      person_id: "pbp-langentertainmentgroup"
+    - role: "Co-Producer"
+      name: "Silva Theatrical Group"
+      person_id: "pbp-silvatheatricalgroup"
+    - role: "Co-Producer"
+      name: "Wild Oak Media"
+      person_id: "pbp-wildoakmedia"
+    - role: "Co-Producer"
+      name: "Alchemation"
+      person_id: "pbp-alchemation"
+    - role: "Co-Producer"
+      name: "Aleri Entertainment"
+      person_id: "pbp-alerientertainment"
+    - role: "Co-Producer"
+      name: "Craig Balsam"
+      person_id: "pbp-craigbalsam"
+    - role: "Co-Producer"
+      name: "Matthew C. Blank"
+      person_id: "pbp-matthewcblank"
+    - role: "Co-Producer"
+      name: "Creative Partners Productions"
+      person_id: "pbp-creativepartnersproductions"
+    - role: "Co-Producer"
+      name: "Drew &amp; Dane Productions"
+      person_id: "pbp-drewampdaneproductions"
+    - role: "Co-Producer"
+      name: "Eric and Julie Fisher"
+      person_id: "pbp-ericandjuliefisher"
+    - role: "Co-Producer"
+      name: "Frankly Spoken Productions"
+      person_id: "pbp-franklyspokenproductions"
+    - role: "Co-Producer"
+      name: "Good Soup Entertainment"
+      person_id: "pbp-goodsoupentertainment"
+    - role: "Co-Producer"
+      name: "Marguerite Steed Hoffman"
+      person_id: "pbp-margueritesteedhoffman"
+    - role: "Co-Producer"
+      name: "Murray Entertainment, Inc."
+      person_id: "pbp-murrayentertainmentinc"
+    - role: "Co-Producer"
+      name: "Willette &amp; Manny Klausner"
+      person_id: "pbp-willetteampmannyklausner"
+    - role: "Co-Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Co-Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Co-Producer"
+      name: "No Guarantees Productions"
+      person_id: "pbp-noguaranteesproductions"
+    - role: "Co-Producer"
+      name: "Olivia C. Middleton"
+      person_id: "pbp-oliviacmiddleton"
+    - role: "Co-Producer"
+      name: "Ira Pittelman"
+      person_id: "48369"
+    - role: "Co-Producer"
+      name: "Power Arts"
+      person_id: "pbp-powerarts"
+    - role: "Co-Producer"
+      name: "Janet and Marvin Rosen"
+      person_id: "pbp-janetandmarvinrosen"
+    - role: "Co-Producer"
+      name: "Shake &amp; Stir"
+      person_id: "pbp-shakeampstir"
+    - role: "Co-Producer"
+      name: "Signature Theatre"
+      person_id: "100221"
+    - role: "Co-Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Co-Producer"
+      name: "2 On the Aisle"
+      person_id: "pbp-2ontheaisle"
+    - role: "Co-Producer"
+      name: "Agrawal Turchin"
+      person_id: "pbp-agrawalturchin"
+    - role: "Co-Producer"
+      name: "Kades Windsor"
+      person_id: "pbp-kadeswindsor"
+    - role: "Co-Producer"
+      name: "Moellenberg Norman"
+      person_id: "pbp-moellenbergnorman"
+    - role: "Co-Producer"
+      name: "Sirens BB"
+      person_id: "pbp-sirensbb"
+    - role: "Co-Producer"
+      name: "Susan Dietz &amp; Lenny Beer"
+      person_id: "pbp-susandietzamplennybeer"
+    - role: "Co-Producer"
+      name: "Amy Abrams"
+      person_id: "pbp-amyabrams"
+    - role: "Co-Producer"
+      name: "Brian Schwartz"
+      person_id: "pbp-brianschwartz"
+    - role: "Associate Producer"
+      name: "Evan Schild"
+      person_id: "pbp-evanschild"
+    - role: "Associate Producer"
+      name: "Riza Takahashi"
+      person_id: "93572"
+  crew:
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Scott Rowen"
+      person_id: "99050"
+    - role: "Stage Manager"
+      name: "David Lurie-Perret"
+      person_id: "pbp-davidlurieperret"
+    - role: "Assistant Stage Manager"
+      name: "Janet Takami"
+      person_id: "52955"
+    - role: "Assistant Stage Manager"
+      name: "Alexander Allen"
+      person_id: "pbp-alexanderallen"
+    - role: "Props Supervisor"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
+    - role: "Props Supervisor"
+      name: "JR Goodman"
+      person_id: "pbp-jrgoodman"
+    - role: "Production Stage Manager"
+      name: "David Lurie-Perret"
+      person_id: "pbp-davidlurieperret"
+    - role: "Stage Manager"
+      name: "Kelly A Martindale"
+      person_id: "63068"
+    - role: "Assistant Stage Manager"
+      name: "Jonah Yoder"
+      person_id: "pbp-jonahyoder"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Andrew Resnick"
+      person_id: "4784"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Sinai Tabak"
+      person_id: "pbp-sinaitabak"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jumaane Smith"
+      person_id: "pbp-jumaanesmith"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Summer Carmago"
+      person_id: "pbp-summercarmago"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jimmy O'Connell"
+      person_id: "pbp-jimmyoconnell"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Jared Schonig"
+      person_id: "53073"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Tim Basom"
+      person_id: "pbp-timbasom"
+      chair: null
+    - instrument: "Bass"
+      performer: "Michael Blanco"
+      person_id: "78472"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jeffrey Schecter"
+      person_id: "54345"
+      character: "Bobby Darin; Don Kirshner, Giorgio, Angelo & others; Murray the K, Ahmet Ertegun & others; Charlie Maffia, Steve Blauner & others"
+    - role: "Replacement Performer"
+      name: "Gabi Carrubba"
+      person_id: "pbp-gabicarrubba"
+      character: "Connie Francis; Sandra Dee"
+    - role: "Replacement Performer"
+      name: "Charlie Marcus"
+      person_id: "17222"
+      character: "Don Kirshner, Giorgio, Angelo & others; Charlie Maffia, Steve Blauner & others; Murray the K, Ahmet Ertegun & others"
+    - role: "Replacement Performer"
+      name: "Harry Bouvy"
+      person_id: "43782"
+      character: "Don Kirshner, Giorgio, Angelo & others; Murray the K, Ahmet Ertegun & others; Charlie Maffia, Steve Blauner & others"
+    - role: "Replacement Performer"
+      name: "Kristie Dale Sanders"
+      person_id: "64149"
+      character: "Polly Walden; Nina Cassotto, Mary Douvan & others"
+    - role: "Replacement Performer"
+      name: "Christine Cornish"
+      person_id: "pbp-christinecornish"
+      character: "Polly Walden; Nina Cassotto, Mary Douvan & others"
+    - role: "Replacement Performer"
+      name: "Bailee Endebrock"
+      person_id: "pbp-baileeendebrock"
+      character: "Sandra Dee"
+    - role: "Replacement Performer"
+      name: "Jessica Mallare White"
+      person_id: "pbp-jessicamallarewhite"
+      character: "Siren & others"
+    - role: "Replacement Performer"
+      name: "Claire Camp"
+      person_id: "18329"
+      character: "Siren & others; Swing"
+    - role: "Replacement Performer"
+      name: "Courtney Echols"
+      person_id: "pbp-courtneyechols"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jaime Foord"
+      person_id: "pbp-jaimefoord"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Tristen Buettel"
+      person_id: "pbp-tristenbuettel"
+      character: "Swing; Connie Francis; Sandra Dee"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-04-06"
@@ -498,7 +1085,7 @@ awards:
     result: "nominated"
     recipient: "Jonathan Groff"
     recipient_type: "person"
-    person_id: null
+    person_id: "59143"
     productions:
       - "Just In Time"
     production_ids:
@@ -513,7 +1100,7 @@ awards:
     result: "nominated"
     recipient: "Gracie Lawrence"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-gracielawrence"
     productions:
       - "Just In Time"
     production_ids:
@@ -528,7 +1115,7 @@ awards:
     result: "nominated"
     recipient: "Derek McLane"
     recipient_type: "person"
-    person_id: null
+    person_id: "23124"
     productions:
       - "Just In Time"
     production_ids:
@@ -543,7 +1130,7 @@ awards:
     result: "nominated"
     recipient: "Catherine Zuber"
     recipient_type: "person"
-    person_id: null
+    person_id: "15490"
     productions:
       - "Just In Time"
     production_ids:
@@ -558,7 +1145,7 @@ awards:
     result: "nominated"
     recipient: "Peter Hylenski"
     recipient_type: "person"
-    person_id: null
+    person_id: "89234"
     productions:
       - "Just In Time"
     production_ids:
@@ -587,18 +1174,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
   - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -626,7 +1206,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2025-04-23 |
-| Previewed from | — |
+| Previewed from | 2025-03-31 |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 656 |
 | Intermissions | unknown |
@@ -640,39 +1221,165 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Bobby Darin | Jonathan Groff |
+| Charlie Maffia, Steve Blauner & others | Joe Barbara |
+| Connie Francis | Gracie Lawrence |
+| Don Kirshner, Giorgio, Angelo & others | Caesar Samayoa |
+| Murray the K, Ahmet Ertegun & others | Lance Roberts |
+| Nina Cassotto, Mary Douvan & others | Emily Bergl |
+| Polly Walden | Michele Pawk |
+| Sandra Dee | Erika Henningsen |
+| Siren & others | Christine Cornish |
+| Siren & others | Julia Grondin |
+| Siren & others | Valeria Yamin |
+| Unnamed role | Tari Kelly |
+| Unnamed role | Debbie Gravitte |
+| Unnamed role | Jeremy Jordan |
+| Unnamed role | Matthew Morrison |
+| Unnamed role | Nicholas Christopher |
+| Unnamed role | Sarah Hyland |
+| Unnamed role | Ariana Madix |
+| Unnamed role | Carrie St. Louis |
+| Unnamed role | Isa Briones |
+| Unnamed role | Matt Magnusson |
+| Unnamed role | Olivia Holt |
+| Unnamed role | Sadie Dickerson |
+| Unnamed role | Tristen Buettel |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bobby Darin; Don Kirshner, Giorgio, Angelo & others; Charlie Maffia, Steve Blauner & others; Murray the K, Ahmet Ertegun & others | Matt Magnusson | Understudy/Swing |
+| Connie Francis | Valeria Yamin | Understudy/Swing |
+| Connie Francis; Sandra Dee | Julia Grondin | Understudy/Swing |
+| Don Kirshner, Giorgio, Angelo & others; Charlie Maffia, Steve Blauner & others; Murray the K, Ahmet Ertegun & others | John Treacy Egan | Understudy/Swing |
+| Polly Walden; Nina Cassotto, Mary Douvan & others | Tari Kelly | Understudy/Swing |
+| Swing | Khori Michelle Petinaud | Understudy/Swing |
+| Swing; Connie Francis; Sandra Dee | Larkin Reilly | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bobby Darin; Don Kirshner, Giorgio, Angelo & others; Murray the K, Ahmet Ertegun & others; Charlie Maffia, Steve Blauner & others | Jeffrey Schecter | Replacement Performer |
+| Connie Francis; Sandra Dee | Gabi Carrubba | Replacement Performer |
+| Don Kirshner, Giorgio, Angelo & others; Charlie Maffia, Steve Blauner & others; Murray the K, Ahmet Ertegun & others | Charlie Marcus | Replacement Performer |
+| Don Kirshner, Giorgio, Angelo & others; Murray the K, Ahmet Ertegun & others; Charlie Maffia, Steve Blauner & others | Harry Bouvy | Replacement Performer |
+| Polly Walden; Nina Cassotto, Mary Douvan & others | Kristie Dale Sanders | Replacement Performer |
+| Polly Walden; Nina Cassotto, Mary Douvan & others | Christine Cornish | Replacement Performer |
+| Sandra Dee | Bailee Endebrock | Replacement Performer |
+| Siren & others | Jessica Mallare White | Replacement Performer |
+| Siren & others; Swing | Claire Camp | Replacement Performer |
+| Swing | Courtney Echols | Replacement Performer |
+| Swing | Jaime Foord | Replacement Performer |
+| Swing; Connie Francis; Sandra Dee | Tristen Buettel | Replacement Performer |
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Conductor | Sinai Tabak |
+| Conductor | Andrew Resnick |
+| Orchestrations | Andrew Resnick, Michael Thurber |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| (1924–2012) Artistic Director, Circle in the Square Theatre and Theatre School | Theodore Mann |
+| Assistant Choreographer | Michael Pesko |
+| Assistant Director | Renée Albulario |
+| Associate Choreographer | Gine de Pool, Grace Lemieux |
+| Associate Director | Emily Maltby, Susanna Wolk |
+| Choreography | Shannon Lewis |
+| Intimacy Director/Audience Interaction | Leigh Zimmerman |
+| Managing Director, Circle in the Square Theatre and Theatre School | Cheryl Dennis |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Costume Designer | Lily Cunicelli, Savannah Wetzel |
+| Assistant Lighting Designer | Erica Lauren Maholmes |
+| Assistant Scenic Designer | Antonio DiBernardo, Grace Laubacher |
+| Associate Costume Designer | AC Gottlieb |
+| Associate Lighting Designer | Wilburn Bonnell |
+| Associate Set Designer | Erica Hemminger |
+| Associate Sound Designer | Daniel Miele, Ryan Cooper |
+| Costume Design | Catherine Zuber |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Justin Townsend |
+| Makeup Design | Suki Tsujimoto |
+| Scenic Design | Derek McLane |
+| Sound Design | Peter Hylenski |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising and Digital Marketing | SpotCo |
+| Assistant Company Manager | Aidan Butler McDermott |
+| Associate Company Manager | Aidan Butler McDermott, Katherine Bolyn |
+| Associate General Manager | Andrew Fick |
+| Associate Producer | Evan Schild, Riza Takahashi |
+| Casting | Jason Thinger, Jim Carnahan |
+| Co-Producer | 2 On the Aisle, Agrawal Turchin, Alchemation, Aleri Entertainment, Amy Abrams, Brian Schwartz, Craig Balsam, Creative Partners Productions, Crossroads Live, Cynthia J. Tong, Drew &amp; Dane Productions, Eric and Julie Fisher, Evamere Entertainment, Frankly Spoken Productions, Good Soup Entertainment, Ira Pittelman, James L Nederlander, Janet and Marvin Rosen, John Gore Organization, Kades Windsor, Lang Entertainment Group, Marguerite Steed Hoffman, Mary Maggio, Matthew C. Blank, Merrie L. Davis, Mickey Liddell &amp; Pete Shilaimon, Moellenberg Norman, Murray Entertainment, Inc., No Guarantees Productions, Olivia C. Middleton, Peter May, Power Arts, Richard D. Batchelder, Jr., Shake &amp; Stir, Signature Theatre, Silva Theatrical Group, Sirens BB, Susan Dietz &amp; Lenny Beer, Ted Chapin, The Shubert Organization, Thomas M. Neff, Tom Tuft, Wild Oak Media, Willette &amp; Manny Klausner |
+| Company Manager | Jenny Peek |
+| General Manager | Chris Aniello, Live Wire Theatrical |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Hannah Wallace, Matt Polk, Nina Chae-Gordon, Wayne Wolfe |
+| Producer | John Frost, Robert Ahrens, Tom Kirdahy |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Alexander Allen, Janet Takami, Jonah Yoder |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | David Lurie-Perret, Scott Rowen |
+| Props Supervisor | JR Goodman, Ray Wetmore |
+| Stage Manager | David Lurie-Perret, Kelly A Martindale |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Michael Blanco |
+| Drums/Percussion | Jared Schonig |
+| Guitars | Tim Basom |
+| Keyboard | Andrew Resnick, Sinai Tabak |
+| Trombone | Jimmy O'Connell |
+| Trumpet | Jumaane Smith, Summer Carmago |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Material | Rachel Shukert |
+| Arrangements | Andrew Resnick |
+| Assistant Dance Captain | Julia Grondin |
+| Book | Isaac Oliver, Warren Leight |
+| Chief Executive Officer & Theatre Operator, Circle in the Square Theatre and Theatre School | Susan Frankel |
+| Dance Captain | Jaime Foord, Khori Michelle Petinaud |
+| Developed and Directed by | Alex Timbers |
+| Drum Arrangements | Jared Schonig |
+| Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
+| Literary Manager | Sam Myers |
+| MainBrain/Ableton Programming | Christopher D. Petti |
+| Music Coordinator | David Lai |
+| Music Copyist | J&amp;J Music Preparation, Nathan Serot, Russell Bartmus |
+| Music Supervision | Andrew Resnick |
+| Original Concept | Jonathan Groff, Ted Chapin |
+| President of Circle in the Square Theatre and Theatre School | Paul Libin |
+| Production Photographer | Evan Zimmerman, Matthew Murphy |
+| Reed 1 | Markus Howell |
+| Reed 2 | Andrew Gould |
+| Reed 3 | Veronica Leahy |
 
 ## Box Office
 
@@ -716,17 +1423,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-12-04"
-  closing: null
+  closing: "1935-06-01"
 counts:
   previews: null
   performances: 212
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1934-12-04"
-      end: null
+      end: "1935-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -135,12 +135,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nurse Martin"
+      performer: "Edna Holland"
+      person_id: "27453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Caroline Newcomb"
+      person_id: "14939"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "H C Potter"
+      person_id: "42541"
+    - department: "direction"
+      role: "Staging"
       name: "H C Potter"
       person_id: "42541"
     - department: "design"
@@ -151,13 +169,45 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mary Merrill"
+      person_id: "76110"
+  producers:
+    - role: "Producer"
+      name: "H C Potter"
+      person_id: "42541"
+    - role: "Producer"
+      name: "George Haight"
+      person_id: "38855"
+    - role: "Producer"
+      name: "Albert Bannister"
+      person_id: "2009"
   crew:
     - role: "stage manager"
       name: "William Muir"
       person_id: "111213"
+    - role: "Stage Manager"
+      name: "William Muir"
+      person_id: "111213"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Herbert Yost"
+      person_id: "46761"
+      character: "George Preble"
+    - role: "Replacement Performer"
+      name: "William Muir"
+      person_id: "111213"
+      character: "Jay"
+    - role: "Replacement Performer"
+      name: "Ruth Gates"
+      person_id: "97164"
+      character: "May Madison Preble"
 box_office:
   source: null
   first_week: null
@@ -190,7 +240,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -228,12 +277,13 @@ The play was produced by H. C. Potter and George Haight. It had moderate box off
 | --- | --- |
 | Opened | 1934-12-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-06-01 |
 | Performances | 212 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -254,7 +304,9 @@ No pre-Broadway engagement recorded.
 | May Madison Preble | Mary Sargent |
 | Mrs. Canby | Caroline Newcombe |
 | Mrs. Cashler | Virginia Tracy |
+| Nurse Martin | Edna Holland |
 | Nurse Martin | Edna M Holland |
+| Performer | Caroline Newcomb |
 | The Girl | Wendy Atkin |
 | Virgil Bemis | Edmon Ryan |
 | Wesley Cartwright | Romaine Callender |
@@ -265,6 +317,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| George Preble | Herbert Yost | Replacement Performer |
+| Jay | William Muir | Replacement Performer |
+| May Madison Preble | Ruth Gates | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -273,12 +333,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | H C Potter |
 | director (staging) | H C Potter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mary Merrill |
+| Scenic Design | Raymond Sovey |
 | costume designer | Mary Merrill |
 | scenic designer | Raymond Sovey |
 
@@ -286,12 +349,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | JA Daly |
+| Producer | Albert Bannister, George Haight, H C Potter |
 | general manager | JA Daly |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | William Muir |
 | stage manager | William Muir |
 
 ## Orchestra
@@ -302,6 +368,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Norma Mitchell, Wilbur Daniel Steele |
 | playwright | Wilbur Daniel Steele |
 
 ## Box Office
@@ -327,7 +394,6 @@ Emily outwits the kidnappers by hiding the real baby in the washbasket with the 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

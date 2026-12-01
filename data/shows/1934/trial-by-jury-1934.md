@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1934-04-16"
       end: "1934-05-19"
@@ -152,7 +152,7 @@ sources:
 
 # Trial by Jury
 
-*Revival musical · opened 16 April 1934 at the Majestic Theatre (Broadway), New York*
+*Revival musical · opened 16 April 1934 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -160,11 +160,12 @@ sources:
 | --- | --- |
 | Opened | 1934-04-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-05-19 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -188,6 +189,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

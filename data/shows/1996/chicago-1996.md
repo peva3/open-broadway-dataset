@@ -14,12 +14,12 @@ dates:
   closing: null
 counts:
   previews: null
-  performances: 0
+  performances: 11832
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Richard Rodgers Theatre"
+    - name: "Ambassador Theatre"
       city: "New York"
       start: "1996-11-14"
       end: null
@@ -198,7 +198,1792 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Bianca Marroquin"
+      person_id: "10992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Reece Weaver"
+      person_id: "pbp-reeceweaver"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ivy"
+      person_id: "pbp-ivy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Krysta Rodriguez"
+      person_id: "64196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Whitney Leavitt"
+      person_id: "pbp-whitneyleavitt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kate Baldwin"
+      person_id: "61985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mira Sorvino"
+      person_id: "pbp-mirasorvino"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ashley Graham"
+      person_id: "pbp-ashleygraham"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alyssa Milano"
+      person_id: "pbp-alyssamilano"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ariana Madix"
+      person_id: "pbp-arianamadix"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Olivia Holt"
+      person_id: "pbp-oliviaholt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Angelica Ross"
+      person_id: "pbp-angelicaross"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Emma Pittman"
+      person_id: "pbp-emmapittman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pamela Anderson"
+      person_id: "pbp-pamelaanderson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rachel Schur"
+      person_id: "pbp-rachelschur"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ana Villafane"
+      person_id: "4470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Erika Jayne"
+      person_id: "pbp-erikajayne"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Desi Oakley"
+      person_id: "23164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shiri Maimon"
+      person_id: "pbp-shirimaimon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mel B"
+      person_id: "pbp-melb"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Veronica Dunne"
+      person_id: "pbp-veronicadunne"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charlotte Kate Fox"
+      person_id: "pbp-charlottekatefox"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rumer Willis"
+      person_id: "pbp-rumerwillis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brandy Norwood"
+      person_id: "pbp-brandynorwood"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Nettles"
+      person_id: "pbp-jennifernettles"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lindsay Roginski"
+      person_id: "pbp-lindsayroginski"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dylis Croman"
+      person_id: "26009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anne Horak"
+      person_id: "5835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ryoko Yonekura"
+      person_id: "pbp-ryokoyonekura"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tracy Shayne"
+      person_id: "106088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kara DioGuardi"
+      person_id: "pbp-karadioguardi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christie Brinkley"
+      person_id: "pbp-christiebrinkley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ruthie Henshall"
+      person_id: "97515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michelle Williams"
+      person_id: "79455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ashlee Simpson"
+      person_id: "pbp-ashleesimpson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Samantha Harris"
+      person_id: "pbp-samanthaharris"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bonnie Langford"
+      person_id: "12427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bryn Dowling"
+      person_id: "13338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charlotte d'Amboise"
+      person_id: "17405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Melora Hardin"
+      person_id: "pbp-melorahardin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bebe Neuwirth"
+      person_id: "8957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michelle DeJean"
+      person_id: "pbp-michelledejean"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rita Wilson"
+      person_id: "93555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robin Givens"
+      person_id: "pbp-robingivens"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paige Davis"
+      person_id: "pbp-paigedavis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gretchen Mol"
+      person_id: "42079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amy Spanger"
+      person_id: "4439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brooke Shields"
+      person_id: "13075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Melanie Griffith"
+      person_id: "pbp-melaniegriffith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lisa Rinna"
+      person_id: "pbp-lisarinna"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Belle Calaway"
+      person_id: "pbp-bellecalaway"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sandy Duncan"
+      person_id: "98539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marilu Henner"
+      person_id: "73808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nana Visitor"
+      person_id: "83392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Karen Ziemba"
+      person_id: "61855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Petra Nielsen"
+      person_id: "pbp-petranielsen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Denise Van Outen"
+      person_id: "pbp-denisevanouten"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lissa deGuzman"
+      person_id: "pbp-lissadeguzman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sophie Carmen-Jones"
+      person_id: "pbp-sophiecarmenjones"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robyn Hurder"
+      person_id: "95215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kimberly Marable"
+      person_id: "63858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Naomi C Walley"
+      person_id: "83661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lana Gordon"
+      person_id: "64545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lara Seibert Young"
+      person_id: "pbp-laraseibertyoung"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carly Hughes"
+      person_id: "14577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donna Marie Asbury"
+      person_id: "pbp-donnamarieasbury"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bahiyah Hibah"
+      person_id: "8076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nikka Graff Lanzarone"
+      person_id: "84840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leigh Zimmerman"
+      person_id: "65815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amra-Faye Wright"
+      person_id: "pbp-amrafayewright"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Terra C. MacLeod"
+      person_id: "pbp-terracmacleod"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brenda Braxton"
+      person_id: "12704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Deidre Goodwin"
+      person_id: "22795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Lemenager"
+      person_id: "83527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roxane Carrasco"
+      person_id: "pbp-roxanecarrasco"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sharon Lawrence"
+      person_id: "99532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Reva Rice"
+      person_id: "92300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pia Douwes"
+      person_id: "pbp-piadouwes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mamie Duncan Gibbs"
+      person_id: "71826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Luba Mason"
+      person_id: "69721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Caroline O’Connor"
+      person_id: "14946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jasmine Guy"
+      person_id: "pbp-jasmineguy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mýa Harrison"
+      person_id: "pbp-myaharrison"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vicki Lewis"
+      person_id: "107098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Hess"
+      person_id: "83500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ute Lemper"
+      person_id: "pbp-utelemper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephanie Pope"
+      person_id: "101163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anna Montanaro"
+      person_id: "pbp-annamontanaro"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Red Concepción"
+      person_id: "pbp-redconcepcion"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eddie Cooper"
+      person_id: "pbp-eddiecooper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Greg Hildreth"
+      person_id: "41885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Liam Fennecken"
+      person_id: "pbp-liamfennecken"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Isaac Mizrahi"
+      person_id: "48860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Evan Harrington"
+      person_id: "32708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Fitzgerald"
+      person_id: "18069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul C. Vogt"
+      person_id: "pbp-paulcvogt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cory English"
+      person_id: "19854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Patrick Sands"
+      person_id: "53172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chris Sullivan"
+      person_id: "17776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Creighton"
+      person_id: "93932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Riis Farrell"
+      person_id: "105581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Raymond Bokhour"
+      person_id: "pbp-raymondbokhour"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James T Lane"
+      person_id: "52200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rob Bartlett"
+      person_id: "93581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kevin Chamberlin"
+      person_id: "63612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "P J Benjamin"
+      person_id: "86460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bruce Winant"
+      person_id: "13268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vincent Pastore"
+      person_id: "107456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ernie Sabella"
+      person_id: "31652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Todd Buonopane"
+      person_id: "105217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom McGowan"
+      person_id: "105508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ron Orbach"
+      person_id: "95667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Max von Essen"
+      person_id: "77447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matteo Lane"
+      person_id: "pbp-matteolane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nik Walker"
+      person_id: "84833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark Ballas"
+      person_id: "pbp-markballas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tam Mutu"
+      person_id: "102970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sebastián Yatra"
+      person_id: "pbp-sebastianyatra"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Max Clayton"
+      person_id: "77310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brandon Victor Dixon"
+      person_id: "12675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Erich Bergen"
+      person_id: "31317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Monroe Iglehart"
+      person_id: "51929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paulo Szot"
+      person_id: "88325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Lockyer"
+      person_id: "89301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cuba Gooding Jr."
+      person_id: "20086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chaz Lamar Shepherd"
+      person_id: "pbp-chazlamarshepherd"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Todrick Hall"
+      person_id: "pbp-todrickhall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Alexander Nolan"
+      person_id: "87418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jaime Camil"
+      person_id: "pbp-jaimecamil"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eddie George"
+      person_id: "pbp-eddiegeorge"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Danieley"
+      person_id: "53113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ivan Hernandez"
+      person_id: "pbp-ivanhernandez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Dossett"
+      person_id: "57296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pasquale Aleardi"
+      person_id: "pbp-pasqualealeardi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elvis Stojko"
+      person_id: "pbp-elvisstojko"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ryan Silverman"
+      person_id: "97562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alexander Gemignani"
+      person_id: "2622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adam Pascal"
+      person_id: "811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Billy Ray Cyrus"
+      person_id: "pbp-billyraycyrus"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brian O'Brien"
+      person_id: "12922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marco Zunino"
+      person_id: "pbp-marcozunino"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tony Yazbeck"
+      person_id: "105993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Sieber"
+      person_id: "18151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff McCarthy"
+      person_id: "54203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Greg Reuter"
+      person_id: "41902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brent Barrett"
+      person_id: "12752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Hewitt"
+      person_id: "105440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John O'Hurley"
+      person_id: "pbp-johnohurley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Colman Domingo"
+      person_id: "19386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matthew Settle"
+      person_id: "pbp-matthewsettle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jerry Springer"
+      person_id: "pbp-jerryspringer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maxwell Caulfield"
+      person_id: "77524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bernard Dotson"
+      person_id: "9582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Philip Casnoff"
+      person_id: "89686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Huey Lewis"
+      person_id: "pbp-hueylewis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher McDonald"
+      person_id: "18117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Usher Raymond"
+      person_id: "pbp-usherraymond"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Obba Babatundé"
+      person_id: "85641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael C Hall"
+      person_id: "78514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brian McKnight"
+      person_id: "pbp-brianmcknight"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ron Raines"
+      person_id: "95676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gregory Harrison"
+      person_id: "41976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hinton Battle"
+      person_id: "47080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Louis Gossett, Jr."
+      person_id: "pbp-louisgossettjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Hamilton"
+      person_id: "pbp-georgehamilton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chuck Cooper"
+      person_id: "18209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wayne Brady"
+      person_id: "pbp-waynebrady"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick Swayze"
+      person_id: "pbp-patrickswayze"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marti Pellow"
+      person_id: "pbp-martipellow"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kevin Richardson"
+      person_id: "pbp-kevinrichardson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alan Thicke"
+      person_id: "pbp-alanthicke"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harry Hamlin"
+      person_id: "44030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clarke Peters"
+      person_id: "18739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Schneider"
+      person_id: "pbp-johnschneider"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joey Lawrence"
+      person_id: "pbp-joeylawrence"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Kubala"
+      person_id: "78866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Wopat"
+      person_id: "105682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Taye Diggs"
+      person_id: "103131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Norm Lewis"
+      person_id: "85263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eric Jordan Young"
+      person_id: "31177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gregory Jbara"
+      person_id: "41982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Billy Zane"
+      person_id: "pbp-billyzane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Urich"
+      person_id: "pbp-roberturich"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Berresse"
+      person_id: "78466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "NaTasha Yvette Williams"
+      person_id: "83277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alex Newell"
+      person_id: "2528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Angela Grovey"
+      person_id: "4956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jacqueline B Arnold"
+      person_id: "50927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rema Webb"
+      person_id: "92100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nakiya Peterkin"
+      person_id: "pbp-nakiyapeterkin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Orfeh +"
+      person_id: "86125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lili Thomas"
+      person_id: "pbp-lilithomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jinkx Monsoon"
+      person_id: "pbp-jinkxmonsoon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charity Angel Dawson"
+      person_id: "15826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Fouché"
+      person_id: "pbp-jenniferfouche"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Haley Swindal"
+      person_id: "42968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Raena White"
+      person_id: "pbp-raenawhite"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cady Huffman"
+      person_id: "13959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Valerie Simpson"
+      person_id: "pbp-valeriesimpson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kandi Burruss"
+      person_id: "pbp-kandiburruss"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "NeNe Leakes"
+      person_id: "pbp-neneleakes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carmen Ruby Floyd"
+      person_id: "14643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larisa Dolina"
+      person_id: "pbp-larisadolina"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wendy Williams"
+      person_id: "pbp-wendywilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christine Pedi"
+      person_id: "17963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nicole Bridgewater"
+      person_id: "pbp-nicolebridgewater"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "LaVon Fisher Wilson"
+      person_id: "64480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roz Ryan"
+      person_id: "96688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carol Woods"
+      person_id: "14844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Terri White"
+      person_id: "103508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kecia Lewis"
+      person_id: "62932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chandra Wilson"
+      person_id: "15807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sofia Vergara"
+      person_id: "pbp-sofiavergara"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lillias White"
+      person_id: "67599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Holliday"
+      person_id: "54542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Debbie Gravitte"
+      person_id: "22632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "BJ Crosby"
+      person_id: "7998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Angie Stone"
+      person_id: "pbp-angiestone"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Debra Monk"
+      person_id: "22741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marcia Lewis"
+      person_id: "72167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Camille Saviola"
+      person_id: "14096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anne L Nathan"
+      person_id: "5851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Testa"
+      person_id: "76296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alix Korey"
+      person_id: "3629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aida Turturro"
+      person_id: "1426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adriane Lenox"
+      person_id: "1188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michele Pawk"
+      person_id: "79390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Sunshine"
+      performer: "David Sabella-Mills"
+      person_id: "pbp-davidsabellamills"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "J. Workman"
+      person_id: "pbp-jworkman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mykal Kilgore"
+      person_id: "pbp-mykalkilgore"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "J. London"
+      person_id: "pbp-jlondon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "D. Ratell"
+      person_id: "pbp-dratell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matthew Deming"
+      person_id: "76679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "C. Newcomer"
+      person_id: "pbp-cnewcomer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "T. W. Smith"
+      person_id: "pbp-twsmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dan Micciche"
+      person_id: "pbp-danmicciche"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "R. Lowe"
+      person_id: "pbp-rlowe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Vogel"
+      person_id: "22384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roy Bean"
+      person_id: "pbp-roybean"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark Agnes"
+      person_id: "74556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff Loeffelholz"
+      person_id: "pbp-jeffloeffelholz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Johnny Maldonado"
+      person_id: "pbp-johnnymaldonado"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff Roberson"
+      person_id: "pbp-jeffroberson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Sabella-Mills"
+      person_id: "pbp-davidsabellamills"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Daniel C Levine"
+      person_id: "20875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Judge"
+      performer: "Jim Borstelmann"
+      person_id: "55444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin Harrison; Doctor"
+      performer: "Bruce Anthony Davis"
+      person_id: "13117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Fogarty; Juror"
+      performer: "Michael Kubala"
+      person_id: "78866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff; Court Clerk"
+      performer: "John Mineo"
+      person_id: "58173"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Roxie Hart; Velma Kelly"
+      performer: "Nancy Hess"
+      person_id: "83500"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Mindy Cooper"
+      person_id: "80227"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Luis Perez"
+      person_id: "70137"
+      covers: null
+      start: null
+      end: null
+    - character: "Amos Hart"
+      performer: "John Mineo"
+      person_id: "58173"
+      covers: null
+      start: null
+      end: null
+    - character: "Matron \"Mama\" Morton"
+      performer: "Mamie Duncan Gibbs"
+      person_id: "71826"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Flynn"
+      performer: "Michael Berresse"
+      person_id: "78466"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Sunshine"
+      performer: "Jeff Loeffelholz"
+      person_id: "pbp-jeffloeffelholz"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -222,6 +2007,90 @@ people:
       role: "supervising musical director"
       name: "Rob Fisher"
       person_id: "93597"
+    - department: "music"
+      role: "Musical Director"
+      name: "Rob Fisher"
+      person_id: "93597"
+    - department: "music"
+      role: "Conductor"
+      name: "Rob Fisher"
+      person_id: "93597"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Jeffrey Saver"
+      person_id: "54344"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Bell"
+      person_id: "pbp-johnbell"
+    - department: "music"
+      role: "Conductor"
+      name: "John Bell"
+      person_id: "pbp-johnbell"
+    - department: "music"
+      role: "Musical Director"
+      name: "Rob Bowman"
+      person_id: "93589"
+    - department: "music"
+      role: "Conductor"
+      name: "Rob Bowman"
+      person_id: "93589"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jesse Kissel"
+      person_id: "pbp-jessekissel"
+    - department: "music"
+      role: "Conductor"
+      name: "Jesse Kissel"
+      person_id: "pbp-jessekissel"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Billig"
+      person_id: "93771"
+    - department: "music"
+      role: "Conductor"
+      name: "Robert Billig"
+      person_id: "93771"
+    - department: "music"
+      role: "Musical Director"
+      name: "Leslie Stifelman"
+      person_id: "66774"
+    - department: "music"
+      role: "Conductor"
+      name: "Leslie Stifelman"
+      person_id: "66774"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gregory J Dlugos"
+      person_id: "41981"
+    - department: "music"
+      role: "Supervising Music Director"
+      name: "Rob Fisher"
+      person_id: "93597"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jeffrey Saver"
+      person_id: "54344"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Scott Cady"
+      person_id: "pbp-scottcady"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Sue Anschutz"
+      person_id: "101905"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "John Johnson"
+      person_id: "57844"
+    - department: "music"
+      role: "Original Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Peter Howard"
+      person_id: "89231"
     - department: "direction"
       role: "choreographer (in the style of bob fosse)"
       name: "Ann Reinking"
@@ -242,6 +2111,34 @@ people:
       role: "director"
       name: "Walter Bobbie"
       person_id: "108942"
+    - department: "direction"
+      role: "Original Production Direction and Choreography"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Original Choreography for \"Hot Honey Rag\""
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Bobbie"
+      person_id: "108942"
+    - department: "direction"
+      role: "Choreography in the Style of Bob Fosse"
+      name: "Ann Reinking"
+      person_id: "5393"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jonathan Bernstein"
+      person_id: "59097"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Debra McWaters"
+      person_id: "22739"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Jay Binder"
+      person_id: "53242"
     - department: "design"
       role: "hair designer"
       name: "David Brian Brown"
@@ -274,6 +2171,50 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair Design"
+      name: "Rolando Beauchamp"
+      person_id: "pbp-rolandobeauchamp"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John McKernon"
+      person_id: "58124"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Shelley Barclay"
+      person_id: "99706"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Lynn Bowling"
+      person_id: "70412"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Liz Printz"
+      person_id: "pbp-lizprintz"
   producers:
     - role: "associate producer"
       name: "Alecia Parker"
@@ -287,6 +2228,15 @@ people:
     - role: "producer (in association with)"
       name: "Kardana Productions"
       person_id: "61744"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Associate Producer"
+      name: "Alecia Parker"
+      person_id: "2406"
+    - role: "Executive Producer"
+      name: "Alecia Parker"
+      person_id: "2406"
   crew:
     - role: "second assistant stage manager"
       name: "Jenny Dewar"
@@ -297,6 +2247,93 @@ people:
     - role: "stage manager"
       name: "Terrence J Witter"
       person_id: "103490"
+    - role: "Production Stage Manager"
+      name: "Clifford Schwartz"
+      person_id: "19112"
+    - role: "Stage Manager"
+      name: "Terrence J Witter"
+      person_id: "103490"
+    - role: "Assistant Stage Manager"
+      name: "Mindy Farbrother"
+      person_id: "pbp-mindyfarbrother"
+    - role: "Production Stage Manager"
+      name: "Evan Ensign"
+      person_id: "32703"
+    - role: "Production Stage Manager"
+      name: "David Hyslop"
+      person_id: "21874"
+    - role: "Production Stage Manager"
+      name: "Tripp Phillips"
+      person_id: "106182"
+    - role: "Production Stage Manager"
+      name: "Mahlon Kruse"
+      person_id: "71668"
+    - role: "Stage Manager"
+      name: "Mahlon Kruse"
+      person_id: "71668"
+    - role: "Production Stage Manager"
+      name: "Rolt Smith"
+      person_id: "95559"
+    - role: "Production Stage Manager"
+      name: "Scott Faris"
+      person_id: "98964"
+    - role: "Stage Manager"
+      name: "Scott Faris"
+      person_id: "98964"
+    - role: "Assistant Stage Manager"
+      name: "Scott Faris"
+      person_id: "98964"
+    - role: "Production Stage Manager"
+      name: "Kristen Harris"
+      person_id: "64135"
+    - role: "Production Stage Manager"
+      name: "Mindy Farbrother"
+      person_id: "pbp-mindyfarbrother"
+    - role: "Stage Manager"
+      name: "Mindy Farbrother"
+      person_id: "pbp-mindyfarbrother"
+    - role: "Production Stage Manager"
+      name: "Terrence J Witter"
+      person_id: "103490"
+    - role: "Stage Manager"
+      name: "Howard Tilkin"
+      person_id: "pbp-howardtilkin"
+    - role: "Stage Manager"
+      name: "Rebecca Azenberg"
+      person_id: "pbp-rebeccaazenberg"
+    - role: "Stage Manager"
+      name: "Stephen R Gruse"
+      person_id: "101378"
+    - role: "Stage Manager"
+      name: "Jessica R. Aguilar"
+      person_id: "pbp-jessicaraguilar"
+    - role: "Stage Manager"
+      name: "Tamlyn Freund"
+      person_id: "103013"
+    - role: "Assistant Stage Manager"
+      name: "Tamlyn Freund"
+      person_id: "103013"
+    - role: "Stage Manager"
+      name: "Marian DeWitt"
+      person_id: "pbp-mariandewitt"
+    - role: "Stage Manager"
+      name: "Anne McPherson"
+      person_id: "pbp-annemcpherson"
+    - role: "Stage Manager"
+      name: "Joshua Halperin"
+      person_id: "60355"
+    - role: "Stage Manager"
+      name: "Michael Danek"
+      person_id: "78580"
+    - role: "Stage Manager"
+      name: "Sherry Cohen"
+      person_id: "99814"
+    - role: "Stage Manager"
+      name: "Bethany Sortman"
+      person_id: "pbp-bethanysortman"
+    - role: "Second Assistant Stage Manager"
+      name: "Jenny Dewar"
+      person_id: "54645"
   orchestra:
     - instrument: "trombone"
       performer: "Bruce Bonuissuto"
@@ -334,7 +2371,795 @@ people:
       performer: "\"Red\" Seymour Press"
       person_id: "99366"
       chair: null
-  replacements: []
+    - instrument: "Woodwinds"
+      performer: "Seymour Red Press"
+      person_id: "99389"
+      chair: null
+    - instrument: "Piano, Accordion"
+      performer: "Jeffrey Saver"
+      person_id: "54344"
+      chair: null
+    - instrument: "Drums, Percussion"
+      performer: "Ronald Zito"
+      person_id: "95830"
+      chair: null
+    - instrument: "Banjo"
+      performer: "Jay Berliner"
+      person_id: "53241"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dave Bargeron"
+      person_id: "pbp-davebargeron"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Darryl Shaw"
+      person_id: "21350"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Richard Centalonza"
+      person_id: "pbp-richardcentalonza"
+      chair: null
+    - instrument: "Bass, Tuba"
+      performer: "Ronald Raffio"
+      person_id: "95798"
+      chair: null
+    - instrument: "Piano"
+      performer: "Leslie Stifelman"
+      person_id: "66774"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Bruce Bonvissuto"
+      person_id: "13132"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Frosk"
+      person_id: "pbp-johnfrosk"
+      chair: null
+    - instrument: "Violin"
+      performer: "Marilyn Reynolds"
+      person_id: "73871"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Ken Hitchcock"
+      person_id: "63166"
+      chair: null
+    - instrument: "Piano"
+      performer: "Scott Cady"
+      person_id: "pbp-scottcady"
+      chair: null
+    - instrument: "Piano, Accordion"
+      performer: "Sue Anschutz"
+      person_id: "101905"
+      chair: null
+    - instrument: "Piano, Accordion"
+      performer: "John Johnson"
+      person_id: "57844"
+      chair: null
+    - instrument: "Violin"
+      performer: "Marshall Coid"
+      person_id: "74977"
+      chair: null
+    - instrument: "Banjo"
+      performer: "Hidayat Honari"
+      person_id: "pbp-hidayathonari"
+      chair: null
+    - instrument: "Bass, Tuba"
+      performer: "Scott Thornton"
+      person_id: "99073"
+      chair: null
+    - instrument: "Drums, Percussion"
+      performer: "Ray Marchica"
+      person_id: "91574"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Glenn Drewes"
+      person_id: "40962"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Earl Gardner"
+      person_id: "26380"
+      chair: null
+    - instrument: "Violin"
+      performer: "Audrey Hayes"
+      person_id: "7618"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Jack Stuckey"
+      person_id: "pbp-jackstuckey"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Bruce Williamson"
+      person_id: "13266"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Scott Shachter"
+      person_id: "99058"
+      chair: null
+    - instrument: "Trombone"
+      performer: "James Burton III"
+      person_id: "51271"
+      chair: null
+    - instrument: "Bass, Tuba"
+      performer: "Dan Peck"
+      person_id: "pbp-danpeck"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Sam Lips"
+      person_id: "98144"
+      character: "\"Me and My Baby\" Specialty; \"Tap Dance\" Specialty; Aaron"
+    - role: "Replacement Performer"
+      name: "Denis Jones"
+      person_id: "22941"
+      character: "\"Me and My Baby\" specialty; \"Tap Dance\" specialty; Aaron; Doctor; The Judge; Swing; Amos Hart; Fred Casely"
+    - role: "Replacement Performer"
+      name: "Daniel Gutierrez"
+      person_id: "pbp-danielgutierrez"
+      character: "\"Me and My Baby\" specialty; \"Tap Dance\" specialty; Aaron; Harry; The Jury; Swing"
+    - role: "Replacement Performer"
+      name: "Mark Anthony Taylor"
+      person_id: "74566"
+      character: "\"Me and My Baby\" specialty; \"Tap Dance\" specialty; Aaron; Sergeant Fogarty; Bailiff; Court Clerk; Swing; \"Me and My Baby\" specialty; Amos Hart; Fred Casely"
+    - role: "Replacement Performer"
+      name: "David Bushman"
+      person_id: "pbp-davidbushman"
+      character: "\"Me and My Baby\" specialty; The Jury; Martin Harrison; Sergeant Fogarty; \"Nowadays\" whistle; Harry; Doctor; The Judge; \"Tap Dance\" specialty; Bailiff; Court Clerk; Swing; \"Me and My Baby\" specialty; Fred Casely"
+    - role: "Replacement Performer"
+      name: "Brian O'Brien"
+      person_id: "12922"
+      character: "\"Nowadays\" whistle; Ensemble; Fred Casely; \"Tap Dance\" specialty; Bailiff; Court Clerk; Amos Hart; Fred Casely; \"Me and My Baby\" specialty; Billy Flynn"
+    - role: "Replacement Performer"
+      name: "Adam Zotovich"
+      person_id: "841"
+      character: "\"Nowadays\" whistle; Ensemble; Sergeant Fogarty; Amos Hart"
+    - role: "Replacement Performer"
+      name: "Pilar Millhollen"
+      person_id: "90214"
+      character: "\"Nowadays\" whistle; June; Liz; Mona; Annie; Swing; Matron \"Mama\" Morton; Velma Kelly; Velma Kelly"
+    - role: "Replacement Performer"
+      name: "Bryn Dowling"
+      person_id: "13338"
+      character: "\"Nowadays\" whistle; Mona; Hunyak; Roxie Hart"
+    - role: "Replacement Performer"
+      name: "Steven Sofia"
+      person_id: "101712"
+      character: "\"Tap Dance\" specialty; \"Me and My Baby\" specialty; Aaron"
+    - role: "Replacement Performer"
+      name: "Amos Wolff"
+      person_id: "4321"
+      character: "\"Tap Dance\" specialty; Bailiff; Court Clerk; \"Me and My Baby\" specialty"
+    - role: "Replacement Performer"
+      name: "Greg Reuter"
+      person_id: "41902"
+      character: "\"Tap Dance\" specialty; Bailiff; Court Clerk; Swing; \"Me and My Baby\" specialty; Amos Hart; Billy Flynn"
+    - role: "Replacement Performer"
+      name: "Bernard Dotson"
+      person_id: "9582"
+      character: "\"Tap Dance\" specialty; Doctor; The Judge; Martin Harrison; Billy Flynn"
+    - role: "Replacement Performer"
+      name: "Kevin McCready"
+      person_id: "63679"
+      character: "\"Tap Dance\" specialty; Doctor; The Judge; Swing; Billy Flynn"
+    - role: "Replacement Performer"
+      name: "Mark Bove"
+      person_id: "74589"
+      character: "Aaron"
+    - role: "Replacement Performer"
+      name: "Mike Jackson"
+      person_id: "79604"
+      character: "Aaron"
+    - role: "Replacement Performer"
+      name: "Rob Bartlett"
+      person_id: "93581"
+      character: "Amos Hart"
+    - role: "Replacement Performer"
+      name: "Michael Kubala"
+      person_id: "78866"
+      character: "Amos Hart; Billy Flynn"
+    - role: "Replacement Performer"
+      name: "Cristy Candler"
+      person_id: "20056"
+      character: "Annie"
+    - role: "Replacement Performer"
+      name: "Deidre Goodwin"
+      person_id: "22795"
+      character: "Annie"
+    - role: "Replacement Performer"
+      name: "Paige Davis"
+      person_id: "pbp-paigedavis"
+      character: "Annie"
+    - role: "Replacement Performer"
+      name: "Suzanne Harrer"
+      person_id: "pbp-suzanneharrer"
+      character: "Annie"
+    - role: "Replacement Performer"
+      name: "Gabriela Garcia"
+      person_id: "pbp-gabrielagarcia"
+      character: "Annie; Go-To-Hell Kitty; Hunyak; \"Nowadays\" whistle; Swing; Velma Kelly"
+    - role: "Replacement Performer"
+      name: "Rachel Bickerton"
+      person_id: "pbp-rachelbickerton"
+      character: "Annie; Go-to-Hell Kitty; Swing"
+    - role: "Replacement Performer"
+      name: "Jennifer Frankel"
+      person_id: "54524"
+      character: "Annie; Hunyak; Mona"
+    - role: "Replacement Performer"
+      name: "Roxane Carrasco"
+      person_id: "pbp-roxanecarrasco"
+      character: "Annie; June"
+    - role: "Replacement Performer"
+      name: "Angel Reda"
+      person_id: "4929"
+      character: "Annie; June; Ensemble; Mona; Go-to-Hell Kitty; Roxie Hart; Matron \"Mama\" Morton; Matron \"Mama\" Morton; Velma Kelly"
+    - role: "Replacement Performer"
+      name: "Sharon Moore"
+      person_id: "99539"
+      character: "Annie; June; Liz; Swing; Matron \"Mama\" Morton"
+    - role: "Replacement Performer"
+      name: "Rachel Schur"
+      person_id: "pbp-rachelschur"
+      character: "Annie; Matron \"Mama\" Morton; Roxie Hart"
+    - role: "Replacement Performer"
+      name: "Jennifer West"
+      person_id: "pbp-jenniferwest"
+      character: "Annie; Mona; Swing"
+    - role: "Replacement Performer"
+      name: "Samantha Sturm"
+      person_id: "98257"
+      character: "Annie; Roxie Hart; Matron \"Mama\" Morton"
+    - role: "Replacement Performer"
+      name: "Emma Pittman"
+      person_id: "pbp-emmapittman"
+      character: "Annie; Roxie Hart; Matron \"Mama\" Morton"
+    - role: "Replacement Performer"
+      name: "Stephanie Pope"
+      person_id: "101163"
+      character: "Annie; Velma Kelly"
+    - role: "Replacement Performer"
+      name: "Kelcy Griffin"
+      person_id: "63042"
+      character: "Annie; Velma Kelly"
+    - role: "Replacement Performer"
+      name: "Gabrielle McClinton"
+      person_id: "pbp-gabriellemcclinton"
+      character: "Annie; Velma Kelly"
+    - role: "Replacement Performer"
+      name: "Shaun Amyot"
+      person_id: "99569"
+      character: "Bailiff; Court Clerk"
+    - role: "Replacement Performer"
+      name: "Christopher Kelley"
+      person_id: "pbp-christopherkelley"
+      character: "Bailiff; Court Clerk; \"Tap Dance\" specialty; \"Me and My Baby\" specialty"
+    - role: "Replacement Performer"
+      name: "Joe Aaron Reid"
+      person_id: "56212"
+      character: "Bailiff; Court Clerk; Fred Casely; Fred Casely"
+    - role: "Replacement Performer"
+      name: "Drew Nellessen"
+      person_id: "pbp-drewnellessen"
+      character: "Bailiff; Ensemble; Court Clerk; \"Me and My Baby\" Specialty; Aaron; \"Tap Dance\" Specialty; \"Me and My Baby\" Specialty; Amos Hart"
+    - role: "Replacement Performer"
+      name: "Destan Owens"
+      person_id: "pbp-destanowens"
+      character: "Billy Flynn; Billy Flynn"
+    - role: "Replacement Performer"
+      name: "Luis Perez"
+      person_id: "70137"
+      character: "Billy Flynn; Fred Casely"
+    - role: "Replacement Performer"
+      name: "Matthew Winnegge"
+      person_id: "pbp-matthewwinnegge"
+      character: "Doctor; Harry; The Judge; Bailiff; Court Clerk; The Jury; \"Tap Dance\" specialty; \"Me and My Baby\" specialty; Swing; \"Me and My Baby\" specialty; Amos Hart"
+    - role: "Replacement Performer"
+      name: "Greg Graham"
+      person_id: "41883"
+      character: "Doctor; Martin Harrison"
+    - role: "Replacement Performer"
+      name: "Marc Calamia"
+      person_id: "71988"
+      character: "Doctor; Martin Harrison; The Judge"
+    - role: "Replacement Performer"
+      name: "Ronnie S. Bowman Jr."
+      person_id: "pbp-ronniesbowmanjr"
+      character: "Doctor; The Judge; \"Tap Dance\" specialty; Billy Flynn"
+    - role: "Replacement Performer"
+      name: "Marty Lawson"
+      person_id: "75419"
+      character: "Doctor; The Judge; Fred Casely; \"Tap Dance\" specialty; Aaron; Sergeant Fogarty; \"Me and My Baby\" specialty; Swing; Fred Casely"
+    - role: "Replacement Performer"
+      name: "Max Clayton"
+      person_id: "77310"
+      character: "Doctor; The Judge; Fred Casely; \"Tap Dance\" specialty; Billy Flynn; Fred Casely"
+    - role: "Replacement Performer"
+      name: "Michael Arnold"
+      person_id: "78423"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jermaine R Rembert"
+      person_id: "54771"
+      character: "Ensemble; \"Nowadays\" whistle; Martin Harrison; \"Me and My Baby\" Specialty"
+    - role: "Replacement Performer"
+      name: "Adam Jepsen"
+      person_id: "793"
+      character: "Ensemble; \"Tap Dance\" specialty; Bailiff; Court Clerk; \"Me and My Baby\" specialty"
+    - role: "Replacement Performer"
+      name: "Jeff Gorti"
+      person_id: "pbp-jeffgorti"
+      character: "Ensemble; \"Tap Dance\" specialty; Doctor; The Judge; Billy Flynn; Fred Casely"
+    - role: "Replacement Performer"
+      name: "Denny Paschall"
+      person_id: "23097"
+      character: "Ensemble; Aaron; \"Tap Dance\" specialty; \"Me and My Baby\" specialty; \"Nowadays\" whistle; Bailiff; Court Clerk; Amos Hart; Billy Flynn; Fred Casely"
+    - role: "Replacement Performer"
+      name: "Jessica Ernest"
+      person_id: "pbp-jessicaernest"
+      character: "Ensemble; Go-To-Hell-Kitty; Roxie Hart"
+    - role: "Replacement Performer"
+      name: "Michael Scirrotto"
+      person_id: "pbp-michaelscirrotto"
+      character: "Ensemble; Harry; \"Me and My Baby\" specialty; The Jury; \"Me and My Baby\" specialty"
+    - role: "Replacement Performer"
+      name: "Nili Bassman"
+      person_id: "84887"
+      character: "Ensemble; Hunyak"
+    - role: "Replacement Performer"
+      name: "Tonya Wathen"
+      person_id: "pbp-tonyawathen"
+      character: "Ensemble; Hunyak; Annie; Swing; Roxie Hart"
+    - role: "Replacement Performer"
+      name: "Nicole Bridgewater"
+      person_id: "pbp-nicolebridgewater"
+      character: "Ensemble; Liz; Matron \"Mama\" Morton; Velma Kelly"
+    - role: "Replacement Performer"
+      name: "Jill Nicklaus"
+      person_id: "55396"
+      character: "Ensemble; Mona; Hunyak; Annie; Roxie Hart"
+    - role: "Replacement Performer"
+      name: "Andrew Fitch"
+      person_id: "4697"
+      character: "Ensemble; Sergeant Fogarty"
+    - role: "Replacement Performer"
+      name: "Jeff Sullivan"
+      person_id: "pbp-jeffsullivan"
+      character: "Ensemble; Sergeant Fogarty; Billy Flynn; Fred Casely"
+    - role: "Replacement Performer"
+      name: "Michael Cusumano"
+      person_id: "78570"
+      character: "Ensemble; The Jury; Martin Harrison; \"Me and My Baby\" specialty"
+    - role: "Replacement Performer"
+      name: "James Harkness"
+      person_id: "51620"
+      character: "Fred Casely"
+    - role: "Replacement Performer"
+      name: "Rocker Verastique"
+      person_id: "95244"
+      character: "Fred Casely"
+    - role: "Replacement Performer"
+      name: "Jaquez"
+      person_id: "pbp-jaquez"
+      character: "Fred Casely"
+    - role: "Replacement Performer"
+      name: "Zach Bravo"
+      person_id: "pbp-zachbravo"
+      character: "Fred Casely"
+    - role: "Replacement Performer"
+      name: "Jason Patrick Sands"
+      person_id: "53172"
+      character: "Fred Casely; \"Nowadays\" whistle; \"Tap Dance\" specialty; Doctor; The Judge; Ensemble; Billy Flynn; Fred Casely; Amos Hart"
+    - role: "Replacement Performer"
+      name: "Gary Cooper"
+      person_id: "pbp-garycooper"
+      character: "Fred Casely; \"Tap Dance\" specialty; Doctor; The Judge; Billy Flynn; Fred Casely"
+    - role: "Replacement Performer"
+      name: "Gregory Butler"
+      person_id: "41952"
+      character: "Fred Casely; Aaron; Swing"
+    - role: "Replacement Performer"
+      name: "Gregory Mitchell"
+      person_id: "41993"
+      character: "Fred Casely; Billy Flynn"
+    - role: "Replacement Performer"
+      name: "John Michael Fiumara"
+      person_id: "pbp-johnmichaelfiumara"
+      character: "Fred Casely; Doctor; The Judge; \"Tap Dance\" specialty; Fred Casely"
+    - role: "Replacement Performer"
+      name: "Julio Agustin"
+      person_id: "61312"
+      character: "Fred Casely; Sergeant Fogarty; Fred Casely"
+    - role: "Replacement Performer"
+      name: "James Patric Moran"
+      person_id: "pbp-jamespatricmoran"
+      character: "Fred Casely; Swing"
+    - role: "Replacement Performer"
+      name: "Julie Tolivar"
+      person_id: "61247"
+      character: "Go-To-Hell Kitty"
+    - role: "Replacement Performer"
+      name: "Jennifer Dunne"
+      person_id: "54516"
+      character: "Go-To-Hell Kitty; Hunyak; Mona; Swing; Roxie Hart"
+    - role: "Replacement Performer"
+      name: "Jenny Laroche"
+      person_id: "54661"
+      character: "Go-To-Hell Kitty; Matron \"Mama\" Morton"
+    - role: "Replacement Performer"
+      name: "Mary Ann Hermansen"
+      person_id: "pbp-maryannhermansen"
+      character: "Go-To-Hell-Kitty"
+    - role: "Replacement Performer"
+      name: "Beth Johnson Nicely"
+      person_id: "10311"
+      character: "Go-To-Hell-Kitty; Mona; Swing"
+    - role: "Replacement Performer"
+      name: "Lara Seibert Young"
+      person_id: "pbp-laraseibertyoung"
+      character: "Go-To-Hell-Kitty; Roxie Hart; Velma Kelly"
+    - role: "Replacement Performer"
+      name: "Michelle Potterf"
+      person_id: "79444"
+      character: "Go-To-Hell-Kitty; Swing; Roxie Hart"
+    - role: "Replacement Performer"
+      name: "Chryssie Whitehead"
+      person_id: "18193"
+      character: "Go-To-Hell-Kitty; Velma Kelly"
+    - role: "Replacement Performer"
+      name: "Mary Claire King"
+      person_id: "75670"
+      character: "Go-to-Hell Kitty; Liz; Roxie Hart; Velma Kelly"
+    - role: "Replacement Performer"
+      name: "James Mitchell"
+      person_id: "51925"
+      character: "Harry"
+    - role: "Replacement Performer"
+      name: "Sebastian LaCause"
+      person_id: "99191"
+      character: "Harry"
+    - role: "Replacement Performer"
+      name: "Nathan Madden"
+      person_id: "83934"
+      character: "Harry; Martin Harrison; \"Me and My Baby\" specialty"
+    - role: "Replacement Performer"
+      name: "Alfie Parker, Jr."
+      person_id: "pbp-alfieparkerjr"
+      character: "Harry; Martin Harrison; \"Me and My Baby\" specialty"
+    - role: "Replacement Performer"
+      name: "James T Lane"
+      person_id: "52200"
+      character: "Harry; The Jury; Ensemble; Martin Harrison; Sergeant Fogarty; \"Nowadays\" whistle; \"Tap Dance\" specialty; Aaron; \"Me and My Baby\" specialty; Billy Flynn; \"Me and My Baby\" specialty; Amos Hart"
+    - role: "Replacement Performer"
+      name: "Shawn Emamjomeh"
+      person_id: "pbp-shawnemamjomeh"
+      character: "Harry; The Jury; Swing; \"Me and My Baby\" specialty"
+    - role: "Replacement Performer"
+      name: "Darlene Wilson"
+      person_id: "21300"
+      character: "Hunyak"
+    - role: "Replacement Performer"
+      name: "Emily Fletcher"
+      person_id: "30697"
+      character: "Hunyak"
+    - role: "Replacement Performer"
+      name: "Jillana Urbina"
+      person_id: "55420"
+      character: "Hunyak"
+    - role: "Replacement Performer"
+      name: "Kate Dunn"
+      person_id: "pbp-katedunn"
+      character: "Hunyak"
+    - role: "Replacement Performer"
+      name: "Krissy Richmond"
+      person_id: "pbp-krissyrichmond"
+      character: "Hunyak; June"
+    - role: "Replacement Performer"
+      name: "Dani Spieler"
+      person_id: "pbp-danispieler"
+      character: "Hunyak; Liz; Annie; Mona; Swing"
+    - role: "Replacement Performer"
+      name: "Kristen Faith Oei"
+      person_id: "64133"
+      character: "Hunyak; Velma Kelly"
+    - role: "Replacement Performer"
+      name: "Christine Cornish"
+      person_id: "pbp-christinecornish"
+      character: "Hunyak; Velma Kelly"
+    - role: "Replacement Performer"
+      name: "Kristine Covillo"
+      person_id: "64180"
+      character: "June; \"Nowadays\" whistle"
+    - role: "Replacement Performer"
+      name: "Solange Sandy"
+      person_id: "100485"
+      character: "June; Annie; Matron \"Mama\" Morton; Velma Kelly"
+    - role: "Replacement Performer"
+      name: "Khori Michelle Petinaud"
+      person_id: "63749"
+      character: "June; Matron \"Mama\" Morton"
+    - role: "Replacement Performer"
+      name: "Celina Nightengale"
+      person_id: "pbp-celinanightengale"
+      character: "June; Matron \"Mama\" Morton"
+    - role: "Replacement Performer"
+      name: "Donna Marie Asbury"
+      person_id: "pbp-donnamarieasbury"
+      character: "June; Matron \"Mama\" Morton; Velma Kelly; Roxie Hart"
+    - role: "Replacement Performer"
+      name: "Tia Altinay"
+      person_id: "104873"
+      character: "June; Mona; Roxie Hart; Matron \"Mama\" Morton"
+    - role: "Replacement Performer"
+      name: "Amy Spanger"
+      person_id: "4439"
+      character: "June; Roxie Hart; Velma Kelly"
+    - role: "Replacement Performer"
+      name: "Dana Moore"
+      person_id: "20806"
+      character: "Liz"
+    - role: "Replacement Performer"
+      name: "Lisa Leguillou"
+      person_id: "68013"
+      character: "Liz"
+    - role: "Replacement Performer"
+      name: "Mariah Reives"
+      person_id: "pbp-mariahreives"
+      character: "Liz"
+    - role: "Replacement Performer"
+      name: "Mikayla Renfrow"
+      person_id: "pbp-mikaylarenfrow"
+      character: "Liz; \"Nowadays\" whistle; Velma Kelly"
+    - role: "Replacement Performer"
+      name: "Melissa Rae Mahon"
+      person_id: "78112"
+      character: "Liz; Ensemble; Go-To-Hell-Kitty; Mona; Roxie Hart; Velma Kelly"
+    - role: "Replacement Performer"
+      name: "Naomi C Walley"
+      person_id: "83661"
+      character: "Liz; Matron \"Mama\" Morton; Velma Kelly"
+    - role: "Replacement Performer"
+      name: "Michelle M Robinson"
+      person_id: "79429"
+      character: "Liz; Swing; Matron \"Mama\" Morton; Mona"
+    - role: "Replacement Performer"
+      name: "Sean Samuels"
+      person_id: "99172"
+      character: "Martin Harrison; \"Me and My Baby\" specialty"
+    - role: "Replacement Performer"
+      name: "Brian Spitulnik"
+      person_id: "pbp-brianspitulnik"
+      character: "Martin Harrison; \"Me and My Baby\" specialty; \"Tap Dance\" specialty; Aaron; Harry; Sergeant Fogarty; The Jury; Bailiff; Court Clerk; Swing; Fred Casely; \"Me and My Baby\" specialty"
+    - role: "Replacement Performer"
+      name: "Eric Jordan Young"
+      person_id: "31177"
+      character: "Martin Harrison; \"Tap Dance\" specialty; Doctor; The Judge; \"Me and My Baby\" specialty; \"Nowadays\" whistle; Aaron; Billy Flynn; Amos Hart"
+    - role: "Replacement Performer"
+      name: "Randy Slovacek"
+      person_id: "91392"
+      character: "Martin Harrison; Amos Hart"
+    - role: "Replacement Performer"
+      name: "Colt Adam Weiss"
+      person_id: "pbp-coltadamweiss"
+      character: "Martin Harrison; Harry; The Jury; Sergeant Fogarty; Aaron; \"Tap Dance\" specialty; Bailiff; Court Clerk; \"Me and My Baby\" specialty; Swing; \"Me and My Baby\" specialty"
+    - role: "Replacement Performer"
+      name: "Christophe Caballero"
+      person_id: "17993"
+      character: "Mary Sunshine"
+    - role: "Replacement Performer"
+      name: "David Vogel"
+      person_id: "22384"
+      character: "Mary Sunshine"
+    - role: "Replacement Performer"
+      name: "Matthew Deming"
+      person_id: "76679"
+      character: "Mary Sunshine"
+    - role: "Replacement Performer"
+      name: "Nick Adams"
+      person_id: "84634"
+      character: "Mary Sunshine"
+    - role: "Replacement Performer"
+      name: "Alonzo Saunders"
+      person_id: "pbp-alonzosaunders"
+      character: "Mary Sunshine"
+    - role: "Replacement Performer"
+      name: "C. Newcomer"
+      person_id: "pbp-cnewcomer"
+      character: "Mary Sunshine"
+    - role: "Replacement Performer"
+      name: "Dan Micciche"
+      person_id: "pbp-danmicciche"
+      character: "Mary Sunshine"
+    - role: "Replacement Performer"
+      name: "J. Clanton"
+      person_id: "pbp-jclanton"
+      character: "Mary Sunshine"
+    - role: "Replacement Performer"
+      name: "Jeff Roberson"
+      person_id: "pbp-jeffroberson"
+      character: "Mary Sunshine"
+    - role: "Replacement Performer"
+      name: "J. Workman"
+      person_id: "pbp-jworkman"
+      character: "Mary Sunshine"
+    - role: "Replacement Performer"
+      name: "Roy Bean"
+      person_id: "pbp-roybean"
+      character: "Mary Sunshine"
+    - role: "Replacement Performer"
+      name: "T. W. Smith"
+      person_id: "pbp-twsmith"
+      character: "Mary Sunshine"
+    - role: "Replacement Performer"
+      name: "J. London"
+      person_id: "pbp-jlondon"
+      character: "Mary Sunshine; Amos Hart"
+    - role: "Replacement Performer"
+      name: "Belle Calaway"
+      person_id: "pbp-bellecalaway"
+      character: "Matron \"Mama\" Morton; Roxie Hart"
+    - role: "Replacement Performer"
+      name: "Allison McDowell"
+      person_id: "pbp-allisonmcdowell"
+      character: "Mona"
+    - role: "Replacement Performer"
+      name: "Marla McReynolds"
+      person_id: "pbp-marlamcreynolds"
+      character: "Mona"
+    - role: "Replacement Performer"
+      name: "Dylis Croman"
+      person_id: "26009"
+      character: "Mona; Annie; Swing; Roxie Hart"
+    - role: "Replacement Performer"
+      name: "Nicole Benoit"
+      person_id: "pbp-nicolebenoit"
+      character: "Mona; Go-To-Hell Kitty; Swing; Roxie Hart"
+    - role: "Replacement Performer"
+      name: "Mindy Cooper"
+      person_id: "80227"
+      character: "Mona; Hunyak; Hunyak"
+    - role: "Replacement Performer"
+      name: "Katie Mitchell"
+      person_id: "pbp-katiemitchell"
+      character: "Mona; Liz; Swing"
+    - role: "Replacement Performer"
+      name: "Arian Keddell"
+      person_id: "pbp-ariankeddell"
+      character: "Mona; Matron \"Mama\" Morton"
+    - role: "Replacement Performer"
+      name: "Robyn Hurder"
+      person_id: "95215"
+      character: "Mona; Matron \"Mama\" Morton; Roxie Hart"
+    - role: "Replacement Performer"
+      name: "Anne Horak"
+      person_id: "5835"
+      character: "Mona; Roxie Hart"
+    - role: "Replacement Performer"
+      name: "Michelle DeJean"
+      person_id: "pbp-michelledejean"
+      character: "Mona; Swing"
+    - role: "Replacement Performer"
+      name: "Danielle Marie Gonzalez"
+      person_id: "pbp-daniellemariegonzalez"
+      character: "Mona; Velma Kelly"
+    - role: "Replacement Performer"
+      name: "Tracy Shayne"
+      person_id: "106088"
+      character: "Roxie Hart"
+    - role: "Replacement Performer"
+      name: "Caitlin Carter"
+      person_id: "13971"
+      character: "Roxie Hart"
+    - role: "Replacement Performer"
+      name: "Mary Ann Lamb"
+      person_id: "75541"
+      character: "Roxie Hart"
+    - role: "Replacement Performer"
+      name: "Donald Jones Jr."
+      person_id: "24286"
+      character: "Sergeant Fogarty"
+    - role: "Replacement Performer"
+      name: "Josh Rhodes"
+      person_id: "60323"
+      character: "Sergeant Fogarty; \"Me and My Baby\" specialty; Martin Harrison; Swing; Amos Hart; Billy Flynn"
+    - role: "Replacement Performer"
+      name: "Barrett Martin"
+      person_id: "8494"
+      character: "Sergeant Fogarty; Ensemble; \"Tap Dance\" specialty; Bailiff; Court Clerk; Billy Flynn; \"Me and My Baby\" Specialty"
+    - role: "Replacement Performer"
+      name: "Peter Nelson"
+      person_id: "89352"
+      character: "Sergeant Fogarty; Ensemble; Harry; Martin Harrison; \"Me and My Baby\" specialty"
+    - role: "Replacement Performer"
+      name: "Matthew Risch\\"
+      person_id: "76761"
+      character: "Sergeant Fogarty; Fred Casely"
+    - role: "Replacement Performer"
+      name: "Christine Brooks"
+      person_id: "17898"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "David Eggers"
+      person_id: "21695"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jeff Shade"
+      person_id: "54223"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "JoAnn M Hunter"
+      person_id: "55798"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Lillie Kae Stevens"
+      person_id: "67612"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Linda Bowen"
+      person_id: "67721"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Mark Price"
+      person_id: "74766"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Rosa Curry"
+      person_id: "95904"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Chelsea James"
+      person_id: "pbp-chelseajames"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Dante A. Sciarra"
+      person_id: "pbp-danteasciarra"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Elizabeth Yanick"
+      person_id: "pbp-elizabethyanick"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Gary Kilmer"
+      person_id: "pbp-garykilmer"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jennifer Mathie"
+      person_id: "pbp-jennifermathie"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Austin Dunn"
+      person_id: "pbp-austindunn"
+      character: "Swing; Fred Casely"
+    - role: "Replacement Performer"
+      name: "Ron Kellum"
+      person_id: "95637"
+      character: "Swing; Martin Harrison; Sergeant Fogarty; The Judge"
+    - role: "Replacement Performer"
+      name: "Timothy J Alex"
+      person_id: "105069"
+      character: "The Judge"
+    - role: "Replacement Performer"
+      name: "Eddie Bennett"
+      person_id: "pbp-eddiebennett"
+      character: "The Jury; Aaron; The Judge; Harry; Martin Harrison; Doctor; Bailiff; Court Clerk; Sergeant Fogarty; \"Me and My Baby\" specialty; \"Tap Dance\" specialty; Swing; Fred Casely; \"Me and My Baby\" specialty"
+    - role: "Replacement Performer"
+      name: "Dan LoBuono"
+      person_id: "20687"
+      character: "The Jury; Harry; Fred Casely; \"Me and My Baby\" specialty; Aaron; \"Tap Dance\" specialty; Bailiff; Court Clerk; Billy Flynn; \"Me and My Baby\" specialty; Fred Casely"
+    - role: "Replacement Performer"
+      name: "David Kent"
+      person_id: "pbp-davidkent"
+      character: "The Jury; Martin Harrison; Doctor; The Judge; \"Me and My Baby\" specialty; \"Tap Dance\" specialty; Bailiff; Court Clerk; Sergeant Fogarty; Swing; \"Me and My Baby\" specialty; Fred Casely"
+    - role: "Replacement Performer"
+      name: "Ryan Worsing"
+      person_id: "97573"
+      character: "The Jury; Sergeant Fogarty; \"Me and My Baby\" specialty; \"Tap Dance\" specialty; Aaron"
+    - role: "Replacement Performer"
+      name: "Graciela Garcia"
+      person_id: "41748"
+      character: "Velma Kelly"
+    - role: "Replacement Performer"
+      name: "Mamie Duncan Gibbs"
+      person_id: "71826"
+      character: "Velma Kelly"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1996-10-27"
@@ -7938,11 +10763,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
   - "No closing date recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -7968,7 +10792,7 @@ sources:
 
 # Chicago
 
-*Revival musical · opened 14 November 1996 at the Richard Rodgers Theatre, New York*
+*Revival musical · opened 14 November 1996 at the Ambassador Theatre, New York*
 
 ## Summary
 
@@ -7982,11 +10806,12 @@ The ongoing 1996 revival of Chicago is the longest-running show currently on Bro
 | --- | --- |
 | Opened | 1996-11-14 |
 | Previewed from | 1996-10-23 |
+| Previews | unknown |
 | Closed | open-ended |
-| Performances | unknown |
+| Performances | 11,832 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Richard Rodgers Theatre, New York |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -8000,6 +10825,7 @@ No pre-Broadway engagement recorded.
 | Aaron | David Warren+Gibson |
 | Amos Hart | Joel Grey |
 | Annie | Mamie Duncan Gibbs |
+| Bailiff; Court Clerk | John Mineo |
 | Billy Flynn | James Naughton |
 | Court Clerk | John Mineo |
 | Fred Casely | Michael Berresse |
@@ -8011,8 +10837,10 @@ No pre-Broadway engagement recorded.
 | June | Mary Ann Lamb |
 | Liz | Denise Faye |
 | Martin Harrison | Bruce Anthony Davis |
+| Martin Harrison; Doctor | Bruce Anthony Davis |
 | Mary Sunshine | D Sabella |
 | Mary Sunshine | J Loeffelholz |
+| Mary Sunshine | David Sabella-Mills |
 | Matron "Mama" Morton | Marcia Lewis |
 | Mona | Caitlin Carter |
 | Performer | Luis Perez |
@@ -8020,18 +10848,453 @@ No pre-Broadway engagement recorded.
 | Roxie Hart | Ann Reinking |
 | Roxie Hart | Nancy Hess |
 | Sergeant Fogarty | Michael Kubala |
+| Sergeant Fogarty; Juror | Michael Kubala |
+| The Judge | Jim Borstelmann |
+| Unnamed role | Stephanie Pope |
+| Unnamed role | Tam Mutu |
+| Unnamed role | Taye Diggs |
+| Unnamed role | Terri White |
+| Unnamed role | Todd Buonopane |
+| Unnamed role | Tom Hewitt |
+| Unnamed role | Tom McGowan |
+| Unnamed role | Tom Riis Farrell |
+| Unnamed role | Tom Wopat |
+| Unnamed role | Tony Yazbeck |
+| Unnamed role | Tracy Shayne |
+| Unnamed role | Vicki Lewis |
+| Unnamed role | Vincent Pastore |
+| Unnamed role | Bianca Marroquin |
+| Unnamed role | Adriane Lenox |
+| Unnamed role | Bonnie Langford |
+| Unnamed role | Brandon Victor Dixon |
+| Unnamed role | Brenda Braxton |
+| Unnamed role | Brent Barrett |
+| Unnamed role | Brian O'Brien |
+| Unnamed role | Brooke Shields |
+| Unnamed role | Bruce Winant |
+| Unnamed role | Bryn Dowling |
+| Unnamed role | Cady Huffman |
+| Unnamed role | Camille Saviola |
+| Unnamed role | Aida Turturro |
+| Unnamed role | Carly Hughes |
+| Unnamed role | Carmen Ruby Floyd |
+| Unnamed role | Carol Woods |
+| Unnamed role | Caroline O’Connor |
+| Unnamed role | Chandra Wilson |
+| Unnamed role | Charity Angel Dawson |
+| Unnamed role | Charlotte d'Amboise |
+| Unnamed role | Chris Sullivan |
+| Unnamed role | Christine Pedi |
+| Unnamed role | Christopher Fitzgerald |
+| Unnamed role | Christopher McDonald |
+| Unnamed role | Christopher Sieber |
+| Unnamed role | Chuck Cooper |
+| Unnamed role | Clarke Peters |
+| Unnamed role | Colman Domingo |
+| Unnamed role | Cory English |
+| Unnamed role | Cuba Gooding Jr. |
+| Unnamed role | Daniel C Levine |
+| Unnamed role | David Vogel |
+| Unnamed role | Debbie Gravitte |
+| Unnamed role | Debra Monk |
+| Unnamed role | Deidre Goodwin |
+| Unnamed role | Desi Oakley |
+| Unnamed role | Alex Newell |
+| Unnamed role | Dylis Croman |
+| Unnamed role | Alexander Gemignani |
+| Unnamed role | Eric Jordan Young |
+| Unnamed role | Erich Bergen |
+| Unnamed role | Ernie Sabella |
+| Unnamed role | Evan Harrington |
+| Unnamed role | Alix Korey |
+| Unnamed role | Greg Hildreth |
+| Unnamed role | Greg Reuter |
+| Unnamed role | Gregory Harrison |
+| Unnamed role | Gregory Jbara |
+| Unnamed role | Gretchen Mol |
+| Unnamed role | Haley Swindal |
+| Unnamed role | Harry Hamlin |
+| Unnamed role | Amy Spanger |
+| Unnamed role | Ana Villafane |
+| Unnamed role | Hinton Battle |
+| Unnamed role | Isaac Mizrahi |
+| Unnamed role | Angela Grovey |
+| Unnamed role | Jacqueline B Arnold |
+| Unnamed role | James Monroe Iglehart |
+| Unnamed role | James T Lane |
+| Unnamed role | Jason Danieley |
+| Unnamed role | Jason Patrick Sands |
+| Unnamed role | Jeff McCarthy |
+| Unnamed role | Jennifer Holliday |
+| Unnamed role | John Dossett |
+| Unnamed role | Anne Horak |
+| Unnamed role | Anne L Nathan |
+| Unnamed role | Karen Ziemba |
+| Unnamed role | Kate Baldwin |
+| Unnamed role | Kecia Lewis |
+| Unnamed role | Kevin Chamberlin |
+| Unnamed role | Kimberly Marable |
+| Unnamed role | Krysta Rodriguez |
+| Unnamed role | LaVon Fisher Wilson |
+| Unnamed role | Lana Gordon |
+| Unnamed role | Leigh Zimmerman |
+| Unnamed role | Lillias White |
+| Unnamed role | Luba Mason |
+| Unnamed role | Mamie Duncan Gibbs |
+| Unnamed role | Marcia Lewis |
+| Unnamed role | Marilu Henner |
+| Unnamed role | Mark Agnes |
+| Unnamed role | Mary Testa |
+| Unnamed role | Matthew Deming |
+| Unnamed role | Max Clayton |
+| Unnamed role | Max von Essen |
+| Unnamed role | Maxwell Caulfield |
+| Unnamed role | Michael Berresse |
+| Unnamed role | Michael C Hall |
+| Unnamed role | Michael Kubala |
+| Unnamed role | Michele Pawk |
+| Unnamed role | Michelle Williams |
+| Unnamed role | BJ Crosby |
+| Unnamed role | Bahiyah Hibah |
+| Unnamed role | Adam Pascal |
+| Unnamed role | NaTasha Yvette Williams |
+| Unnamed role | Nana Visitor |
+| Unnamed role | Nancy Hess |
+| Unnamed role | Nancy Lemenager |
+| Unnamed role | Naomi C Walley |
+| Unnamed role | Nik Walker |
+| Unnamed role | Nikka Graff Lanzarone |
+| Unnamed role | Norm Lewis |
+| Unnamed role | Obba Babatundé |
+| Unnamed role | Orfeh + |
+| Unnamed role | P J Benjamin |
+| Unnamed role | Paul Alexander Nolan |
+| Unnamed role | Paulo Szot |
+| Unnamed role | Peter Lockyer |
+| Unnamed role | Bebe Neuwirth |
+| Unnamed role | Philip Casnoff |
+| Unnamed role | Rema Webb |
+| Unnamed role | Reva Rice |
+| Unnamed role | Rita Wilson |
+| Unnamed role | Rob Bartlett |
+| Unnamed role | Robert Creighton |
+| Unnamed role | Robyn Hurder |
+| Unnamed role | Ron Orbach |
+| Unnamed role | Ron Raines |
+| Unnamed role | Bernard Dotson |
+| Unnamed role | Roz Ryan |
+| Unnamed role | Ruthie Henshall |
+| Unnamed role | Ryan Silverman |
+| Unnamed role | Sandy Duncan |
+| Unnamed role | Sharon Lawrence |
+| Unnamed role | Alan Thicke |
+| Unnamed role | Alyssa Milano |
+| Unnamed role | Amra-Faye Wright |
+| Unnamed role | Angelica Ross |
+| Unnamed role | Angie Stone |
+| Unnamed role | Anna Montanaro |
+| Unnamed role | Ariana Madix |
+| Unnamed role | Ashlee Simpson |
+| Unnamed role | Ashley Graham |
+| Unnamed role | Belle Calaway |
+| Unnamed role | Billy Ray Cyrus |
+| Unnamed role | Billy Zane |
+| Unnamed role | Brandy Norwood |
+| Unnamed role | Brian McKnight |
+| Unnamed role | Charlotte Kate Fox |
+| Unnamed role | Chaz Lamar Shepherd |
+| Unnamed role | Christie Brinkley |
+| Unnamed role | C. Newcomer |
+| Unnamed role | Dan Micciche |
+| Unnamed role | David Sabella-Mills |
+| Unnamed role | Denise Van Outen |
+| Unnamed role | Donna Marie Asbury |
+| Unnamed role | D. Ratell |
+| Unnamed role | Eddie Cooper |
+| Unnamed role | Eddie George |
+| Unnamed role | Elvis Stojko |
+| Unnamed role | Emma Pittman |
+| Unnamed role | Erika Jayne |
+| Unnamed role | George Hamilton |
+| Unnamed role | Huey Lewis |
+| Unnamed role | Ivan Hernandez |
+| Unnamed role | Ivy |
+| Unnamed role | Jaime Camil |
+| Unnamed role | Jasmine Guy |
+| Unnamed role | Jeff Loeffelholz |
+| Unnamed role | Jeff Roberson |
+| Unnamed role | Jennifer Fouché |
+| Unnamed role | Jennifer Nettles |
+| Unnamed role | Jerry Springer |
+| Unnamed role | Jinkx Monsoon |
+| Unnamed role | J. London |
+| Unnamed role | Joey Lawrence |
+| Unnamed role | Johnny Maldonado |
+| Unnamed role | John O'Hurley |
+| Unnamed role | John Schneider |
+| Unnamed role | J. Workman |
+| Unnamed role | Kandi Burruss |
+| Unnamed role | Kara DioGuardi |
+| Unnamed role | Kevin Richardson |
+| Unnamed role | Lara Seibert Young |
+| Unnamed role | Larisa Dolina |
+| Unnamed role | Liam Fennecken |
+| Unnamed role | Lili Thomas |
+| Unnamed role | Lindsay Roginski |
+| Unnamed role | Lisa Rinna |
+| Unnamed role | Lissa deGuzman |
+| Unnamed role | Louis Gossett, Jr. |
+| Unnamed role | Marco Zunino |
+| Unnamed role | Mark Ballas |
+| Unnamed role | Marti Pellow |
+| Unnamed role | Matteo Lane |
+| Unnamed role | Matthew Settle |
+| Unnamed role | Melanie Griffith |
+| Unnamed role | Mel B |
+| Unnamed role | Melora Hardin |
+| Unnamed role | Michelle DeJean |
+| Unnamed role | Mira Sorvino |
+| Unnamed role | Mýa Harrison |
+| Unnamed role | Mykal Kilgore |
+| Unnamed role | Nakiya Peterkin |
+| Unnamed role | NeNe Leakes |
+| Unnamed role | Nicole Bridgewater |
+| Unnamed role | Olivia Holt |
+| Unnamed role | Paige Davis |
+| Unnamed role | Pamela Anderson |
+| Unnamed role | Pasquale Aleardi |
+| Unnamed role | Patrick Swayze |
+| Unnamed role | Paul C. Vogt |
+| Unnamed role | Petra Nielsen |
+| Unnamed role | Pia Douwes |
+| Unnamed role | Rachel Schur |
+| Unnamed role | Raena White |
+| Unnamed role | Raymond Bokhour |
+| Unnamed role | Red Concepción |
+| Unnamed role | Reece Weaver |
+| Unnamed role | R. Lowe |
+| Unnamed role | Robert Urich |
+| Unnamed role | Robin Givens |
+| Unnamed role | Roxane Carrasco |
+| Unnamed role | Roy Bean |
+| Unnamed role | Rumer Willis |
+| Unnamed role | Ryoko Yonekura |
+| Unnamed role | Samantha Harris |
+| Unnamed role | Sebastián Yatra |
+| Unnamed role | Shiri Maimon |
+| Unnamed role | Sofia Vergara |
+| Unnamed role | Sophie Carmen-Jones |
+| Unnamed role | Terra C. MacLeod |
+| Unnamed role | Todrick Hall |
+| Unnamed role | T. W. Smith |
+| Unnamed role | Usher Raymond |
+| Unnamed role | Ute Lemper |
+| Unnamed role | Valerie Simpson |
+| Unnamed role | Veronica Dunne |
+| Unnamed role | Wayne Brady |
+| Unnamed role | Wendy Williams |
+| Unnamed role | Whitney Leavitt |
 | Velma Kelly | Bebe Neuwirth |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amos Hart | John Mineo | Understudy/Swing |
+| Billy Flynn | Michael Berresse | Understudy/Swing |
+| Mary Sunshine | Jeff Loeffelholz | Understudy/Swing |
+| Matron "Mama" Morton | Mamie Duncan Gibbs | Understudy/Swing |
+| Roxie Hart; Velma Kelly | Nancy Hess | Understudy/Swing |
+| Swing | Luis Perez | Understudy/Swing |
+| Swing | Mindy Cooper | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Me and My Baby" Specialty; "Tap Dance" Specialty; Aaron | Sam Lips | Replacement Performer |
+| "Me and My Baby" specialty; "Tap Dance" specialty; Aaron; Doctor; The Judge; Swing; Amos Hart; Fred Casely | Denis Jones | Replacement Performer |
+| "Me and My Baby" specialty; "Tap Dance" specialty; Aaron; Harry; The Jury; Swing | Daniel Gutierrez | Replacement Performer |
+| "Me and My Baby" specialty; "Tap Dance" specialty; Aaron; Sergeant Fogarty; Bailiff; Court Clerk; Swing; "Me and My Baby" specialty; Amos Hart; Fred Casely | Mark Anthony Taylor | Replacement Performer |
+| "Me and My Baby" specialty; The Jury; Martin Harrison; Sergeant Fogarty; "Nowadays" whistle; Harry; Doctor; The Judge; "Tap Dance" specialty; Bailiff; Court Clerk; Swing; "Me and My Baby" specialty; Fred Casely | David Bushman | Replacement Performer |
+| "Nowadays" whistle; Ensemble; Fred Casely; "Tap Dance" specialty; Bailiff; Court Clerk; Amos Hart; Fred Casely; "Me and My Baby" specialty; Billy Flynn | Brian O'Brien | Replacement Performer |
+| "Nowadays" whistle; Ensemble; Sergeant Fogarty; Amos Hart | Adam Zotovich | Replacement Performer |
+| "Nowadays" whistle; June; Liz; Mona; Annie; Swing; Matron "Mama" Morton; Velma Kelly; Velma Kelly | Pilar Millhollen | Replacement Performer |
+| "Nowadays" whistle; Mona; Hunyak; Roxie Hart | Bryn Dowling | Replacement Performer |
+| "Tap Dance" specialty; "Me and My Baby" specialty; Aaron | Steven Sofia | Replacement Performer |
+| "Tap Dance" specialty; Bailiff; Court Clerk; "Me and My Baby" specialty | Amos Wolff | Replacement Performer |
+| "Tap Dance" specialty; Bailiff; Court Clerk; Swing; "Me and My Baby" specialty; Amos Hart; Billy Flynn | Greg Reuter | Replacement Performer |
+| "Tap Dance" specialty; Doctor; The Judge; Martin Harrison; Billy Flynn | Bernard Dotson | Replacement Performer |
+| "Tap Dance" specialty; Doctor; The Judge; Swing; Billy Flynn | Kevin McCready | Replacement Performer |
+| Aaron | Mark Bove | Replacement Performer |
+| Aaron | Mike Jackson | Replacement Performer |
+| Amos Hart | Rob Bartlett | Replacement Performer |
+| Amos Hart; Billy Flynn | Michael Kubala | Replacement Performer |
+| Annie | Cristy Candler | Replacement Performer |
+| Annie | Deidre Goodwin | Replacement Performer |
+| Annie | Paige Davis | Replacement Performer |
+| Annie | Suzanne Harrer | Replacement Performer |
+| Annie; Go-To-Hell Kitty; Hunyak; "Nowadays" whistle; Swing; Velma Kelly | Gabriela Garcia | Replacement Performer |
+| Annie; Go-to-Hell Kitty; Swing | Rachel Bickerton | Replacement Performer |
+| Annie; Hunyak; Mona | Jennifer Frankel | Replacement Performer |
+| Annie; June | Roxane Carrasco | Replacement Performer |
+| Annie; June; Ensemble; Mona; Go-to-Hell Kitty; Roxie Hart; Matron "Mama" Morton; Matron "Mama" Morton; Velma Kelly | Angel Reda | Replacement Performer |
+| Annie; June; Liz; Swing; Matron "Mama" Morton | Sharon Moore | Replacement Performer |
+| Annie; Matron "Mama" Morton; Roxie Hart | Rachel Schur | Replacement Performer |
+| Annie; Mona; Swing | Jennifer West | Replacement Performer |
+| Annie; Roxie Hart; Matron "Mama" Morton | Samantha Sturm | Replacement Performer |
+| Annie; Roxie Hart; Matron "Mama" Morton | Emma Pittman | Replacement Performer |
+| Annie; Velma Kelly | Stephanie Pope | Replacement Performer |
+| Annie; Velma Kelly | Kelcy Griffin | Replacement Performer |
+| Annie; Velma Kelly | Gabrielle McClinton | Replacement Performer |
+| Bailiff; Court Clerk | Shaun Amyot | Replacement Performer |
+| Bailiff; Court Clerk; "Tap Dance" specialty; "Me and My Baby" specialty | Christopher Kelley | Replacement Performer |
+| Bailiff; Court Clerk; Fred Casely; Fred Casely | Joe Aaron Reid | Replacement Performer |
+| Bailiff; Ensemble; Court Clerk; "Me and My Baby" Specialty; Aaron; "Tap Dance" Specialty; "Me and My Baby" Specialty; Amos Hart | Drew Nellessen | Replacement Performer |
+| Billy Flynn; Billy Flynn | Destan Owens | Replacement Performer |
+| Billy Flynn; Fred Casely | Luis Perez | Replacement Performer |
+| Doctor; Harry; The Judge; Bailiff; Court Clerk; The Jury; "Tap Dance" specialty; "Me and My Baby" specialty; Swing; "Me and My Baby" specialty; Amos Hart | Matthew Winnegge | Replacement Performer |
+| Doctor; Martin Harrison | Greg Graham | Replacement Performer |
+| Doctor; Martin Harrison; The Judge | Marc Calamia | Replacement Performer |
+| Doctor; The Judge; "Tap Dance" specialty; Billy Flynn | Ronnie S. Bowman Jr. | Replacement Performer |
+| Doctor; The Judge; Fred Casely; "Tap Dance" specialty; Aaron; Sergeant Fogarty; "Me and My Baby" specialty; Swing; Fred Casely | Marty Lawson | Replacement Performer |
+| Doctor; The Judge; Fred Casely; "Tap Dance" specialty; Billy Flynn; Fred Casely | Max Clayton | Replacement Performer |
+| Ensemble | Michael Arnold | Replacement Performer |
+| Ensemble; "Nowadays" whistle; Martin Harrison; "Me and My Baby" Specialty | Jermaine R Rembert | Replacement Performer |
+| Ensemble; "Tap Dance" specialty; Bailiff; Court Clerk; "Me and My Baby" specialty | Adam Jepsen | Replacement Performer |
+| Ensemble; "Tap Dance" specialty; Doctor; The Judge; Billy Flynn; Fred Casely | Jeff Gorti | Replacement Performer |
+| Ensemble; Aaron; "Tap Dance" specialty; "Me and My Baby" specialty; "Nowadays" whistle; Bailiff; Court Clerk; Amos Hart; Billy Flynn; Fred Casely | Denny Paschall | Replacement Performer |
+| Ensemble; Go-To-Hell-Kitty; Roxie Hart | Jessica Ernest | Replacement Performer |
+| Ensemble; Harry; "Me and My Baby" specialty; The Jury; "Me and My Baby" specialty | Michael Scirrotto | Replacement Performer |
+| Ensemble; Hunyak | Nili Bassman | Replacement Performer |
+| Ensemble; Hunyak; Annie; Swing; Roxie Hart | Tonya Wathen | Replacement Performer |
+| Ensemble; Liz; Matron "Mama" Morton; Velma Kelly | Nicole Bridgewater | Replacement Performer |
+| Ensemble; Mona; Hunyak; Annie; Roxie Hart | Jill Nicklaus | Replacement Performer |
+| Ensemble; Sergeant Fogarty | Andrew Fitch | Replacement Performer |
+| Ensemble; Sergeant Fogarty; Billy Flynn; Fred Casely | Jeff Sullivan | Replacement Performer |
+| Ensemble; The Jury; Martin Harrison; "Me and My Baby" specialty | Michael Cusumano | Replacement Performer |
+| Fred Casely | James Harkness | Replacement Performer |
+| Fred Casely | Rocker Verastique | Replacement Performer |
+| Fred Casely | Jaquez | Replacement Performer |
+| Fred Casely | Zach Bravo | Replacement Performer |
+| Fred Casely; "Nowadays" whistle; "Tap Dance" specialty; Doctor; The Judge; Ensemble; Billy Flynn; Fred Casely; Amos Hart | Jason Patrick Sands | Replacement Performer |
+| Fred Casely; "Tap Dance" specialty; Doctor; The Judge; Billy Flynn; Fred Casely | Gary Cooper | Replacement Performer |
+| Fred Casely; Aaron; Swing | Gregory Butler | Replacement Performer |
+| Fred Casely; Billy Flynn | Gregory Mitchell | Replacement Performer |
+| Fred Casely; Doctor; The Judge; "Tap Dance" specialty; Fred Casely | John Michael Fiumara | Replacement Performer |
+| Fred Casely; Sergeant Fogarty; Fred Casely | Julio Agustin | Replacement Performer |
+| Fred Casely; Swing | James Patric Moran | Replacement Performer |
+| Go-To-Hell Kitty | Julie Tolivar | Replacement Performer |
+| Go-To-Hell Kitty; Hunyak; Mona; Swing; Roxie Hart | Jennifer Dunne | Replacement Performer |
+| Go-To-Hell Kitty; Matron "Mama" Morton | Jenny Laroche | Replacement Performer |
+| Go-To-Hell-Kitty | Mary Ann Hermansen | Replacement Performer |
+| Go-To-Hell-Kitty; Mona; Swing | Beth Johnson Nicely | Replacement Performer |
+| Go-To-Hell-Kitty; Roxie Hart; Velma Kelly | Lara Seibert Young | Replacement Performer |
+| Go-To-Hell-Kitty; Swing; Roxie Hart | Michelle Potterf | Replacement Performer |
+| Go-To-Hell-Kitty; Velma Kelly | Chryssie Whitehead | Replacement Performer |
+| Go-to-Hell Kitty; Liz; Roxie Hart; Velma Kelly | Mary Claire King | Replacement Performer |
+| Harry | James Mitchell | Replacement Performer |
+| Harry | Sebastian LaCause | Replacement Performer |
+| Harry; Martin Harrison; "Me and My Baby" specialty | Nathan Madden | Replacement Performer |
+| Harry; Martin Harrison; "Me and My Baby" specialty | Alfie Parker, Jr. | Replacement Performer |
+| Harry; The Jury; Ensemble; Martin Harrison; Sergeant Fogarty; "Nowadays" whistle; "Tap Dance" specialty; Aaron; "Me and My Baby" specialty; Billy Flynn; "Me and My Baby" specialty; Amos Hart | James T Lane | Replacement Performer |
+| Harry; The Jury; Swing; "Me and My Baby" specialty | Shawn Emamjomeh | Replacement Performer |
+| Hunyak | Darlene Wilson | Replacement Performer |
+| Hunyak | Emily Fletcher | Replacement Performer |
+| Hunyak | Jillana Urbina | Replacement Performer |
+| Hunyak | Kate Dunn | Replacement Performer |
+| Hunyak; June | Krissy Richmond | Replacement Performer |
+| Hunyak; Liz; Annie; Mona; Swing | Dani Spieler | Replacement Performer |
+| Hunyak; Velma Kelly | Kristen Faith Oei | Replacement Performer |
+| Hunyak; Velma Kelly | Christine Cornish | Replacement Performer |
+| June; "Nowadays" whistle | Kristine Covillo | Replacement Performer |
+| June; Annie; Matron "Mama" Morton; Velma Kelly | Solange Sandy | Replacement Performer |
+| June; Matron "Mama" Morton | Khori Michelle Petinaud | Replacement Performer |
+| June; Matron "Mama" Morton | Celina Nightengale | Replacement Performer |
+| June; Matron "Mama" Morton; Velma Kelly; Roxie Hart | Donna Marie Asbury | Replacement Performer |
+| June; Mona; Roxie Hart; Matron "Mama" Morton | Tia Altinay | Replacement Performer |
+| June; Roxie Hart; Velma Kelly | Amy Spanger | Replacement Performer |
+| Liz | Dana Moore | Replacement Performer |
+| Liz | Lisa Leguillou | Replacement Performer |
+| Liz | Mariah Reives | Replacement Performer |
+| Liz; "Nowadays" whistle; Velma Kelly | Mikayla Renfrow | Replacement Performer |
+| Liz; Ensemble; Go-To-Hell-Kitty; Mona; Roxie Hart; Velma Kelly | Melissa Rae Mahon | Replacement Performer |
+| Liz; Matron "Mama" Morton; Velma Kelly | Naomi C Walley | Replacement Performer |
+| Liz; Swing; Matron "Mama" Morton; Mona | Michelle M Robinson | Replacement Performer |
+| Martin Harrison; "Me and My Baby" specialty | Sean Samuels | Replacement Performer |
+| Martin Harrison; "Me and My Baby" specialty; "Tap Dance" specialty; Aaron; Harry; Sergeant Fogarty; The Jury; Bailiff; Court Clerk; Swing; Fred Casely; "Me and My Baby" specialty | Brian Spitulnik | Replacement Performer |
+| Martin Harrison; "Tap Dance" specialty; Doctor; The Judge; "Me and My Baby" specialty; "Nowadays" whistle; Aaron; Billy Flynn; Amos Hart | Eric Jordan Young | Replacement Performer |
+| Martin Harrison; Amos Hart | Randy Slovacek | Replacement Performer |
+| Martin Harrison; Harry; The Jury; Sergeant Fogarty; Aaron; "Tap Dance" specialty; Bailiff; Court Clerk; "Me and My Baby" specialty; Swing; "Me and My Baby" specialty | Colt Adam Weiss | Replacement Performer |
+| Mary Sunshine | Christophe Caballero | Replacement Performer |
+| Mary Sunshine | David Vogel | Replacement Performer |
+| Mary Sunshine | Matthew Deming | Replacement Performer |
+| Mary Sunshine | Nick Adams | Replacement Performer |
+| Mary Sunshine | Alonzo Saunders | Replacement Performer |
+| Mary Sunshine | C. Newcomer | Replacement Performer |
+| Mary Sunshine | Dan Micciche | Replacement Performer |
+| Mary Sunshine | J. Clanton | Replacement Performer |
+| Mary Sunshine | Jeff Roberson | Replacement Performer |
+| Mary Sunshine | J. Workman | Replacement Performer |
+| Mary Sunshine | Roy Bean | Replacement Performer |
+| Mary Sunshine | T. W. Smith | Replacement Performer |
+| Mary Sunshine; Amos Hart | J. London | Replacement Performer |
+| Matron "Mama" Morton; Roxie Hart | Belle Calaway | Replacement Performer |
+| Mona | Allison McDowell | Replacement Performer |
+| Mona | Marla McReynolds | Replacement Performer |
+| Mona; Annie; Swing; Roxie Hart | Dylis Croman | Replacement Performer |
+| Mona; Go-To-Hell Kitty; Swing; Roxie Hart | Nicole Benoit | Replacement Performer |
+| Mona; Hunyak; Hunyak | Mindy Cooper | Replacement Performer |
+| Mona; Liz; Swing | Katie Mitchell | Replacement Performer |
+| Mona; Matron "Mama" Morton | Arian Keddell | Replacement Performer |
+| Mona; Matron "Mama" Morton; Roxie Hart | Robyn Hurder | Replacement Performer |
+| Mona; Roxie Hart | Anne Horak | Replacement Performer |
+| Mona; Swing | Michelle DeJean | Replacement Performer |
+| Mona; Velma Kelly | Danielle Marie Gonzalez | Replacement Performer |
+| Roxie Hart | Tracy Shayne | Replacement Performer |
+| Roxie Hart | Caitlin Carter | Replacement Performer |
+| Roxie Hart | Mary Ann Lamb | Replacement Performer |
+| Sergeant Fogarty | Donald Jones Jr. | Replacement Performer |
+| Sergeant Fogarty; "Me and My Baby" specialty; Martin Harrison; Swing; Amos Hart; Billy Flynn | Josh Rhodes | Replacement Performer |
+| Sergeant Fogarty; Ensemble; "Tap Dance" specialty; Bailiff; Court Clerk; Billy Flynn; "Me and My Baby" Specialty | Barrett Martin | Replacement Performer |
+| Sergeant Fogarty; Ensemble; Harry; Martin Harrison; "Me and My Baby" specialty | Peter Nelson | Replacement Performer |
+| Sergeant Fogarty; Fred Casely | Matthew Risch\ | Replacement Performer |
+| Swing | Christine Brooks | Replacement Performer |
+| Swing | David Eggers | Replacement Performer |
+| Swing | Jeff Shade | Replacement Performer |
+| Swing | JoAnn M Hunter | Replacement Performer |
+| Swing | Lillie Kae Stevens | Replacement Performer |
+| Swing | Linda Bowen | Replacement Performer |
+| Swing | Mark Price | Replacement Performer |
+| Swing | Rosa Curry | Replacement Performer |
+| Swing | Chelsea James | Replacement Performer |
+| Swing | Dante A. Sciarra | Replacement Performer |
+| Swing | Elizabeth Yanick | Replacement Performer |
+| Swing | Gary Kilmer | Replacement Performer |
+| Swing | Jennifer Mathie | Replacement Performer |
+| Swing; Fred Casely | Austin Dunn | Replacement Performer |
+| Swing; Martin Harrison; Sergeant Fogarty; The Judge | Ron Kellum | Replacement Performer |
+| The Judge | Timothy J Alex | Replacement Performer |
+| The Jury; Aaron; The Judge; Harry; Martin Harrison; Doctor; Bailiff; Court Clerk; Sergeant Fogarty; "Me and My Baby" specialty; "Tap Dance" specialty; Swing; Fred Casely; "Me and My Baby" specialty | Eddie Bennett | Replacement Performer |
+| The Jury; Harry; Fred Casely; "Me and My Baby" specialty; Aaron; "Tap Dance" specialty; Bailiff; Court Clerk; Billy Flynn; "Me and My Baby" specialty; Fred Casely | Dan LoBuono | Replacement Performer |
+| The Jury; Martin Harrison; Doctor; The Judge; "Me and My Baby" specialty; "Tap Dance" specialty; Bailiff; Court Clerk; Sergeant Fogarty; Swing; "Me and My Baby" specialty; Fred Casely | David Kent | Replacement Performer |
+| The Jury; Sergeant Fogarty; "Me and My Baby" specialty; "Tap Dance" specialty; Aaron | Ryan Worsing | Replacement Performer |
+| Velma Kelly | Graciela Garcia | Replacement Performer |
+| Velma Kelly | Mamie Duncan Gibbs | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Jeffrey Saver, John Johnson, Sue Anschutz |
+| Associate Conductor | Jeffrey Saver, Scott Cady |
+| Conductor | Jesse Kissel, John Bell, Leslie Stifelman, Rob Bowman, Rob Fisher, Robert Billig |
+| Dance Music Arrangements | Peter Howard |
+| Musical Director | Gregory J Dlugos, Jesse Kissel, John Bell, Leslie Stifelman, Rob Bowman, Rob Fisher, Robert Billig |
+| Original Orchestrations | Ralph Burns |
+| Supervising Music Director | Rob Fisher |
 | composer | John Kander |
 | dance music arranger | Peter Howard |
 | lyricist | Fred Ebb |
@@ -8042,6 +11305,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Debra McWaters |
+| Assistant Director | Jonathan Bernstein |
+| Casting Director | Jay Binder |
+| Choreography in the Style of Bob Fosse | Ann Reinking |
+| Director | Walter Bobbie |
+| Original Choreography for "Hot Honey Rag" | Bob Fosse |
+| Original Production Direction and Choreography | Bob Fosse |
 | assistant choreographer | Debra McWaters |
 | assistant director | Jonathan Bernstein |
 | choreographer (in the style of bob fosse) | Ann Reinking |
@@ -8052,6 +11322,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Lynn Bowling |
+| Assistant Scenic Designer | Eric Renschler, Shelley Barclay |
+| Associate Lighting Designer | John McKernon |
+| Costume Design | William Ivey Long |
+| Hair Design | David Brian Brown, Rolando Beauchamp |
+| Hair and Wig Design | Liz Printz |
+| Lighting Design | Ken Billington |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Scott Lehrer |
 | assistant costume designer | Lynn Bowling |
 | assistant scenic designer | Eric Renschler |
 | associate lighting designer | John McKernon |
@@ -8065,6 +11344,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc., RPM, SpotCo |
+| Assistant Company Manager | Arysbells Figueredo, Jessica Sandler, Kiana Alexander |
+| Associate General Manager | Hilary Hamilton, Matthew Rimmer, Mickey Lee Nelson, Susan Sampliner |
+| Associate Producer | Alecia Parker |
+| Casting | ARC, Amy Schecter, Benton Whitley, Define, Duncan Stewart, Howard Meltzer, Howie Cherpakov, James Calleri, StewartWhitley, Stuart Howard |
+| Company Manager | Alexandra Agosta, Amanda Murray, Beverly Edwards, Bill Schaeffer, Dave Harris, Eduardo Castro, Hilary Hamilton, Jean Haring, Jim Brandeberry, Jolie Gabler, Laura Janik Cronin, Lizbeth Cone, Rina L Saltzman, Scott A Moore, Susan Keappock |
+| Executive Producer | Alecia Parker |
+| General Manager | BJ Holt, Dana Sherman, Darwall Associates, Devin Keudell, Maria Di Dia |
+| General Press Representative | Aperture Public Relations |
+| Marketing/Promotions | HHC Marketing |
+| Press Representative | Adrian Bryan Brown, Adriana Douzos, Amy Kass, Angela Yamarone, Blue Current Public Relations, Bridget Klapinski, Clint Bond Jr., Faith Maciolek, Glenna Freedman, Heath Schwartz, Helene Davis, Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, Michelle Farabaugh, Pete Sanders, The Pete Sanders Group, The Publicity Office |
+| Producer | Barry &amp; Fran Weissler |
 | advertising | Inc. Spotco |
 | associate general manager | Susan Sampliner |
 | associate producer | Alecia Parker |
@@ -8081,6 +11372,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Mindy Farbrother, Scott Faris, Tamlyn Freund |
+| Production Stage Manager | Clifford Schwartz, David Hyslop, Evan Ensign, Kristen Harris, Mahlon Kruse, Mindy Farbrother, Rolt Smith, Scott Faris, Terrence J Witter, Tripp Phillips |
+| Second Assistant Stage Manager | Jenny Dewar |
+| Stage Manager | Anne McPherson, Bethany Sortman, Howard Tilkin, Jessica R. Aguilar, Joshua Halperin, Mahlon Kruse, Marian DeWitt, Michael Danek, Mindy Farbrother, Rebecca Azenberg, Scott Faris, Sherry Cohen, Stephen R Gruse, Tamlyn Freund, Terrence J Witter |
 | assistant stage manager | Tamlyn Freund |
 | second assistant stage manager | Jenny Dewar |
 | stage manager | Terrence J Witter |
@@ -8089,6 +11384,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Banjo | Hidayat Honari, Jay Berliner |
+| Bass, Tuba | Dan Peck, Ronald Raffio, Scott Thornton |
+| Drums, Percussion | Ray Marchica, Ronald Zito |
+| Piano | Leslie Stifelman, Scott Cady |
+| Piano, Accordion | Jeffrey Saver, John Johnson, Sue Anschutz |
+| Trombone | Bruce Bonvissuto, Dave Bargeron, James Burton III |
+| Trumpet | Darryl Shaw, Earl Gardner, Glenn Drewes, John Frosk |
+| Violin | Audrey Hayes, Marilyn Reynolds, Marshall Coid |
+| Woodwinds | Bruce Williamson, Jack Stuckey, Ken Hitchcock, Richard Centalonza, Scott Shachter, Seymour Red Press |
 | accordion | Jeffrey Saver |
 | banjo | Jay Berliner |
 | percussion | Ronald Zito |
@@ -8103,6 +11407,30 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Melissa Rae Mahon |
+| Assistant to Mr. Lehrer | Thom Mohrman |
+| Associate Costume Assistant | Donald Sanders |
+| Based on the Play <i>Chicago</i> by | Maurine Dallas Watkins |
+| Based on the Presentation by | New York City Center Encores! |
+| Book | Bob Fosse, Fred Ebb |
+| Company Management Assistant | Ken Sperr |
+| Company Management Associate | Hilary Kieserman |
+| Costume Assistant | Donald Sanders |
+| Dance Captain | Bernard Dotson, Beth Johnson Nicely, Caitlin Carter, Chelsea James, David Bushman, David Kent, Denis Jones, Denny Paschall, Gabriela Garcia, Gregory Butler, Jeff Shade, Jennifer Dunne, JoAnn M Hunter, Luis Perez, Melissa Rae Mahon, Michelle Potterf, Mindy Cooper, Tonya Wathen |
+| Dance Supervisor | Gary Chryst |
+| General Management Associate | Stephen Spadaro |
+| Lyrics | Fred Ebb |
+| Management Associate | Robert Pullen |
+| Music | John Kander |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
+| Musical Coordinator | Seymour Red Press |
+| Photographer | Carol Rosegg |
+| Presented by Special Arrangement with | American Play Company |
+| Presented in Association with | Broadway+Across+America |
+| Produced in Association with | Clear Channel Entertainment, Evamere Entertainment, Hart Sharp Entertainment, Kardana Productions, PACE Theatrical Group, Inc. |
+| Production Staff | Actors' Equity Association |
+| Script Adaptation | David Thompson |
+| Technical Supervisor | Arthur P Siccardi |
 | bookwriter | Bob Fosse |
 | dance captain | Jeff Shade |
 | management associate | Stephen Spadaro |
@@ -8164,11 +11492,9 @@ Velma returns to introduce the opening act, resentful of Roxie's manipulation of
 ## Data Gaps
 
 - No closing date recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

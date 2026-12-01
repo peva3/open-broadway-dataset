@@ -205,6 +205,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Capello and Beatrice"
+      person_id: "pbp-capelloandbeatrice"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -217,7 +224,26 @@ people:
       role: "composer (additional music)"
       name: "Richard Lewine"
       person_id: "92920"
-  producers: []
+    - department: "music"
+      role: "Musical Director"
+      name: "Alexander Saron"
+      person_id: "2693"
+    - department: "direction"
+      role: "Director"
+      name: "Nat Lichtman"
+      person_id: "pbp-natlichtman"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Esther Junger"
+      person_id: "31855"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Carl Kent"
+      person_id: "14318"
+  producers:
+    - role: "Producer"
+      name: "Nat Lichtman"
+      person_id: "pbp-natlichtman"
   crew: []
   orchestra: []
   replacements: []
@@ -283,6 +309,7 @@ sources:
 | --- | --- |
 | Opened | 1940-10-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-10-26 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -323,6 +350,7 @@ No pre-Broadway engagement recorded.
 | Performer | Ray Harrison |
 | Performer | Saida Gerard |
 | Performer | Sherle Hartt |
+| Performer | Capello and Beatrice |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -330,24 +358,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Alexander Saron |
 | composer (additional music) | Richard Lewine |
 | composer/lyricist (additional) | Richard Levine |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Esther Junger |
+| Director | Nat Lichtman |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | Carl Kent |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Nat Lichtman |
 
 ## Stage Crew
 
@@ -359,7 +399,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Lyrics | David Gregory, Peter Barry, Richard Lewine |
+| Additional Music | David Gregory, Peter Barry, Richard Lewine |
+| Book | Sam Locke |
+| Lyrics | Alfred Hayes |
+| Music | Al Moss, Alex North |
 
 ## Box Office
 

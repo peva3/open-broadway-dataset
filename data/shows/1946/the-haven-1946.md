@@ -13,7 +13,7 @@ dates:
   opening: "1946-11-13"
   closing: "1946-11-16"
 counts:
-  previews: null
+  previews: 5
   performances: 5
   intermissions: 0
 runtime_minutes: null
@@ -115,6 +115,10 @@ people:
       role: "director (staging)"
       name: "Clarence Derwent"
       person_id: "18605"
+    - department: "direction"
+      role: "Staging"
+      name: "Clarence Derwent"
+      person_id: "18605"
     - department: "design"
       role: "costume designer"
       name: "Noel Taylor"
@@ -123,8 +127,22 @@ people:
       role: "scenic designer"
       name: "William Noel Saulter"
       person_id: "111243"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Noel Saulter"
+      person_id: "111243"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
+      name: "Johnnie Walker"
+      person_id: "58902"
+    - role: "Producer"
+      name: "Viola Rubber"
+      person_id: "107597"
+    - role: "Producer"
       name: "Johnnie Walker"
       person_id: "58902"
   crew: []
@@ -192,6 +210,7 @@ sources:
 | --- | --- |
 | Opened | 1946-11-13 |
 | Previewed from | — |
+| Previews | 5 |
 | Closed | 1946-11-16 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -225,6 +244,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -233,12 +256,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Clarence Derwent |
 | director (staging) | Clarence Derwent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Scenic Design | William Noel Saulter |
 | costume designer | Noel Taylor |
 | scenic designer | William Noel Saulter |
 
@@ -246,6 +272,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Johnnie Walker, Viola Rubber |
 | producer | Johnnie Walker |
 
 ## Stage Crew
@@ -260,6 +287,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a Novel by | Anthony Gilbert |
+| Writer | Dennis Hoey |
 | playwright | Dennis Hoey |
 
 ## Box Office

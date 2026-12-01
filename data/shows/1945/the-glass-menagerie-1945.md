@@ -58,7 +58,48 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "The Son (Tom Wingfield)"
+      performer: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Daughter (Laura Wingfield)"
+      performer: "Julie Haydon"
+      person_id: "61185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Gentleman Caller (Jim O'Connor)"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mother (Amanda Wingfield)"
+      performer: "Laurette Taylor"
+      person_id: "65164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Margaret Wycherly"
+      person_id: "72729"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "The Daughter (Laura Wingfield)"
+      performer: "Betsy Blair"
+      person_id: "10379"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -70,19 +111,67 @@ people:
       role: "composer (incidental music)"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Marlin"
+      person_id: "77367"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "direction"
       role: "director"
+      name: "Margo Jones"
+      person_id: "72855"
+    - department: "direction"
+      role: "Director"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
+    - department: "direction"
+      role: "Director"
       name: "Margo Jones"
       person_id: "72855"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Louis J Singer"
       person_id: "69132"
-  crew: []
+    - role: "Producer"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
+    - role: "Producer"
+      name: "Louis J Singer"
+      person_id: "69132"
+  crew:
+    - role: "Stage Manager"
+      name: "Randolph Echols"
+      person_id: "91323"
+    - role: "Stage Manager"
+      name: "Will Gould"
+      person_id: "109961"
+    - role: "Assistant Stage Manager"
+      name: "Mary Jean Copeland"
+      person_id: "75916"
+    - role: "Stage Manager"
+      name: "Tom Ward"
+      person_id: "105663"
+    - role: "Assistant Stage Manager"
+      name: "Harry Davis"
+      person_id: "43893"
+    - role: "Assistant Stage Manager"
+      name: "Richard Jones"
+      person_id: "92858"
   orchestra: []
   replacements: []
 box_office:
@@ -114,13 +203,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -155,6 +241,7 @@ The play premiered in Chicago on 26 December 1944. After a shaky start, it was c
 | --- | --- |
 | Opened | 1945-03-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-08-03 |
 | Performances | 563 |
 | Intermissions | 0 |
@@ -172,19 +259,32 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | The Daughter | Betsy Blair |
 | The Daughter | Julie Haydon |
+| The Daughter (Laura Wingfield) | Julie Haydon |
 | The Gentleman Caller | Anthony Ross |
+| The Gentleman Caller (Jim O'Connor) | Anthony Ross |
 | The Mother | Laurette Taylor |
+| The Mother (Amanda Wingfield) | Laurette Taylor |
+| The Son (Tom Wingfield) | Eddie Dowling |
+| Unnamed role | Margaret Wycherly |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| The Daughter (Laura Wingfield) | Betsy Blair | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Paul Bowles |
+| Musical Director | Max Marlin |
 | composer (incidental music) | Paul Bowles |
 | musical director | Max Marlin |
 
@@ -192,25 +292,35 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eddie Dowling, Margo Jones |
 | director | Margo Jones |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Al Lee, James Hughes |
+| General Manager | Alexander Yokel |
+| Press Representative | Harry Davies |
+| Producer | Eddie Dowling, Louis J Singer |
 | company manager | James Hughes |
 | general manager | Alex Yokel |
 | producer | Louis J Singer |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Harry Davis, Mary Jean Copeland, Richard Jones |
+| Stage Manager | Randolph Echols, Tom Ward, Will Gould |
 
 ## Orchestra
 
@@ -220,6 +330,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | Tennessee Williams |
 | playwright | Tennessee Williams |
 | theatre owner / operator | Harry Fromkes |
 
@@ -247,15 +358,13 @@ The play concludes with Tom saying that he left home soon afterward and never re
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

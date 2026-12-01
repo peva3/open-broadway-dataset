@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-10-18"
   opening: "1961-10-19"
   closing: "1961-11-11"
 counts:
-  previews: null
+  previews: 2
   performances: 28
   intermissions: 0
 runtime_minutes: null
@@ -219,12 +219,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lt. Farley"
+      performer: "Thomas Carlin"
+      person_id: "104386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arturi"
+      performer: "Allen Collins"
+      person_id: "3750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prosecuting Captain"
+      performer: "Paul Sparer"
+      person_id: "88007"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Fielder Cook"
+      person_id: "33746"
+    - department: "direction"
+      role: "Director"
       name: "Fielder Cook"
       person_id: "33746"
     - department: "design"
@@ -235,12 +260,36 @@ people:
       role: "lighting designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "J Michael Travis"
+      person_id: "49640"
   producers:
     - role: "producer"
       name: "Eleanore Saidenberg"
       person_id: "29228"
+    - role: "Producer"
+      name: "William Darrid"
+      person_id: "110473"
+    - role: "Producer"
+      name: "Eleanore Saidenberg"
+      person_id: "29228"
+    - role: "Producer"
+      name: "Leonard Ruskin"
+      person_id: "pbp-leonardruskin"
   crew:
     - role: "stage manager"
+      name: "Julian Barry"
+      person_id: "61052"
+    - role: "Stage Manager"
       name: "Julian Barry"
       person_id: "61052"
   orchestra: []
@@ -278,7 +327,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -305,7 +353,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1961-10-19 |
-| Previewed from | — |
+| Previewed from | 1961-10-18 |
+| Previews | 2 |
 | Closed | 1961-11-11 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -322,6 +371,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Abrams | Sam Lloyd |
+| Arturi | Allen Collins |
 | Arturi | Allen F Collins |
 | Black | Alek Primrose |
 | Bradford | Michael Gentry |
@@ -339,8 +389,10 @@ No pre-Broadway engagement recorded.
 | Jordan | George Furth |
 | Kroy | Roberts Blossom |
 | Law Officer | Douglas Gordon |
+| Lt. Farley | Thomas Carlin |
 | Performer | Thomas Carlin |
 | Performer | Paul Sparer |
+| Prosecuting Captain | Paul Sparer |
 | Richards | Paul B Price |
 | Ridzinski | Dustin Hoffman |
 | Sgt. Potter | Richard X Slattery |
@@ -355,6 +407,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -363,12 +419,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Fielder Cook |
 | director | Fielder Cook |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | J Michael Travis |
+| Lighting Design | Will Steven Armstrong |
+| Scenic Design | Will Steven Armstrong |
 | costume designer | J Michael Travis |
 | lighting designer | Will Steven Armstrong |
 
@@ -376,6 +436,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Elias Goldin |
+| Press Representative | Abner D Klipstein, Randy Brett, Ronald Pace |
+| Producer | Eleanore Saidenberg, Leonard Ruskin, William Darrid |
 | general manager | Elias Goldin |
 | press representative | Ronald Pace |
 | producer | Eleanore Saidenberg |
@@ -384,6 +447,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Julian Barry |
 | stage manager | Julian Barry |
 
 ## Orchestra
@@ -394,6 +458,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music and Dance Coach | Leo Morrell |
+| Photographer | Friedman-Abeles |
+| Writer | Steven Gethers |
 | playwright | Steven Gethers |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -415,7 +482,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

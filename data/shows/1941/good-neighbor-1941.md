@@ -164,12 +164,23 @@ people:
       role: "director"
       name: "Sinclair Lewis"
       person_id: "100328"
+    - department: "direction"
+      role: "Director"
+      name: "Sinclair Lewis"
+      person_id: "100328"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "Sam Byrd"
+      person_id: "98048"
+    - role: "Producer"
       name: "Sam Byrd"
       person_id: "98048"
   crew: []
@@ -237,6 +248,7 @@ sources:
 | --- | --- |
 | Opened | 1941-10-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-10-21 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -277,6 +289,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -285,18 +301,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sinclair Lewis |
 | director | Sinclair Lewis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Sam Byrd |
 | producer | Sam Byrd |
 
 ## Stage Crew
@@ -311,6 +330,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jack Levin |
 | playwright | Jack Levin |
 
 ## Box Office

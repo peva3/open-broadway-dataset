@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-02-13"
-  closing: null
+  closing: "1928-02-29"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1928-02-13"
-      end: null
+      end: "1928-02-29"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Doctor Williams"
+      performer: "Frederick McGurk"
+      person_id: "36992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parker"
+      performer: "James Francis Robertson"
+      person_id: "51527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger Spencer"
+      performer: "C. W. Van Voorhis"
+      person_id: "pbp-cwvanvoorhis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,10 +150,17 @@ people:
       role: "director"
       name: "Warren F Lawrence"
       person_id: "109499"
+    - department: "direction"
+      role: "Director"
+      name: "Warren F Lawrence"
+      person_id: "109499"
   producers:
     - role: "producer"
       name: "Anna Held Jr."
       person_id: "5569"
+    - role: "Producer"
+      name: "Liane Carrera"
+      person_id: "67124"
   crew: []
   orchestra: []
   replacements: []
@@ -169,7 +197,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -199,12 +226,13 @@ sources:
 | --- | --- |
 | Opened | 1928-02-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-02-29 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -217,15 +245,18 @@ No pre-Broadway engagement recorded.
 | Chuey | Allen Atwell |
 | Doctor Shaw | Seth Arnold |
 | Doctor Williams | Fred McGuirk |
+| Doctor Williams | Frederick McGurk |
 | Jane Baker | Betty Utmore |
 | John Austen | Frank Andrews |
 | Mary Spencer | Anne Forrest |
 | Mrs. Morse | Lois Arnold |
 | Parker | JF Robertson |
+| Parker | James Francis Robertson |
 | Policeman | Fred Raymond |
 | Robert Clayton | Robert Ames |
 | Roberts | Stanley Andrews |
 | Roger Spencer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Roger Spencer | C. W. Van Voorhis |
 | Tony Angelo | Herbert Lindholm |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -233,6 +264,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -242,6 +277,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Warren F Lawrence |
 | director | Warren F Lawrence |
 
 ## Design
@@ -252,6 +288,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Liane Carrera |
 | producer | Anna Held Jr. |
 
 ## Stage Crew
@@ -266,6 +303,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Warren F Lawrence |
 | playwright | Warren F Lawrence |
 
 ## Box Office
@@ -286,7 +324,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

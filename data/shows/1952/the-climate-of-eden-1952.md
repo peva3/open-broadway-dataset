@@ -177,6 +177,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Berton"
+      performer: "Christopher Walken"
+      person_id: "18170"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,8 +192,16 @@ people:
       role: "composer (incidental music)"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Trude Rittman"
+      person_id: "106238"
     - department: "direction"
       role: "director (staging)"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "direction"
+      role: "Staging"
       name: "Moss Hart"
       person_id: "81986"
     - department: "design"
@@ -201,10 +216,28 @@ people:
       role: "costume designer"
       name: "Kenn Barr"
       person_id: "63272"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kenn Barr"
+      person_id: "63272"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Joseph M Hyman"
       person_id: "59794"
+    - role: "Producer"
+      name: "Joseph M Hyman"
+      person_id: "59794"
+    - role: "Producer"
+      name: "Bernard Hart"
+      person_id: "9612"
   crew: []
   orchestra: []
   replacements: []
@@ -270,6 +303,7 @@ sources:
 | --- | --- |
 | Opened | 1952-11-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-11-22 |
 | Performances | 20 |
 | Intermissions | 0 |
@@ -285,6 +319,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Berton | Christopher Walken |
 | Berton | Ken Walken |
 | Child | Charlynn Wright |
 | Child | Michael Jackson |
@@ -313,22 +348,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Trude Rittman |
 | composer (incidental music) | Trude Rittman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Moss Hart |
 | director (staging) | Moss Hart |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kenn Barr |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Frederick Fox |
 | costume designer | Kenn Barr |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Frederick Fox |
@@ -337,6 +381,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Bernard Hart, Joseph M Hyman |
 | producer | Joseph M Hyman |
 
 ## Stage Crew
@@ -351,6 +396,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Shadows More Among Them" | Edgar Mittelholzer |
+| Writer | Moss Hart |
 | playwright | Moss Hart |
 
 ## Box Office

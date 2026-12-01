@@ -13,8 +13,8 @@ dates:
   opening: "2017-11-09"
   closing: "2019-04-07"
 counts:
-  previews: null
-  performances: 0
+  previews: 36
+  performances: 589
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -149,7 +149,101 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Sasson Gabay"
+      person_id: "pbp-sassongabay"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dariush Kashani"
+      person_id: "21282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pomme Koch"
+      person_id: "90329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brandon Uranowitz"
+      person_id: "12674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Samir Shukry"
+      person_id: "pbp-samirshukry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Daniel David Stewart"
+      person_id: "20895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Band"
+      performer: "Ossama Farouk"
+      person_id: "86290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Band"
+      performer: "Sam Sadigursky"
+      person_id: "98189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Band"
+      performer: "Harvey Valdes"
+      person_id: "44600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Band"
+      performer: "Garo Yellin"
+      person_id: "37622"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby"
+      performer: "Pomme Koch"
+      person_id: "90329"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby"
+      performer: "Ahmad Maksoud"
+      person_id: "pbp-ahmadmaksoud"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby"
+      performer: "Madison Micucci"
+      person_id: "71482"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby"
+      performer: "James Rana"
+      person_id: "52067"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -165,6 +259,46 @@ people:
       role: "orchestrations"
       name: "Jamshied Sharifi"
       person_id: "52377"
+    - department: "music"
+      role: "Conductor"
+      name: "Andrea Grody"
+      person_id: "4582"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jeff Theiss"
+      person_id: "54236"
+    - department: "music"
+      role: "Conductor"
+      name: "Jeff Theiss"
+      person_id: "54236"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Justin Hornback"
+      person_id: "pbp-justinhornback"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Dan Lipton"
+      person_id: "pbp-danlipton"
+    - department: "music"
+      role: "Co-Music Supervisor"
+      name: "Dean Sharenow"
+      person_id: "22593"
+    - department: "music"
+      role: "Co-Music Supervisor"
+      name: "Andrea Grody"
+      person_id: "4582"
+    - department: "music"
+      role: "Music Director"
+      name: "Andrea Grody"
+      person_id: "4582"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jamshied Sharifi"
+      person_id: "52377"
+    - department: "music"
+      role: "Music Director"
+      name: "Jeff Theiss"
+      person_id: "54236"
     - department: "direction"
       role: "director"
       name: "David Cromer"
@@ -173,6 +307,22 @@ people:
       role: "choreographer"
       name: "Patrick McCollum"
       person_id: "87226"
+    - department: "direction"
+      role: "Director"
+      name: "David Cromer"
+      person_id: "21645"
+    - department: "direction"
+      role: "Choreography"
+      name: "Patrick McCollum"
+      person_id: "87226"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Seth Sikes"
+      person_id: "99350"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Jesse Kovarsky"
+      person_id: "55112"
     - department: "design"
       role: "hair designer"
       name: "Charles LaPointe"
@@ -197,6 +347,62 @@ people:
       role: "lighting designer"
       name: "Tyler Micoleau"
       person_id: "106350"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tyler Micoleau"
+      person_id: "106350"
+    - department: "design"
+      role: "Projection Design"
+      name: "Maya Ciarrocchi"
+      person_id: "77827"
+    - department: "design"
+      role: "Sound Design"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Michelle Ridley"
+      person_id: "79447"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Kirk Fitzgerald"
+      person_id: "pbp-kirkfitzgerald"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ken Wills"
+      person_id: "pbp-kenwills"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Katherine Freer"
+      person_id: "pbp-katherinefreer"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Millican"
+      person_id: "pbp-joshmillican"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Rachael Geier"
+      person_id: "pbp-rachaelgeier"
   producers:
     - role: "executive producer"
       name: "Allan Williams"
@@ -207,7 +413,115 @@ people:
     - role: "associate producer"
       name: "Steven Chaikelson"
       person_id: "101637"
-  crew: []
+    - role: "Producer"
+      name: "Orin Wolf"
+      person_id: "86137"
+    - role: "Producer"
+      name: "StylesFour Productions"
+      person_id: "pbp-stylesfourproductions"
+    - role: "Producer"
+      name: "Evamere Entertainment"
+      person_id: "pbp-evamereentertainment"
+    - role: "Producer"
+      name: "Atlantic Theater Company"
+      person_id: "pbp-atlantictheatercompany"
+    - role: "Producer"
+      name: "David F. Schwartz"
+      person_id: "pbp-davidfschwartz"
+    - role: "Producer"
+      name: "Barbara Broccoli"
+      person_id: "pbp-barbarabroccoli"
+    - role: "Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Producer"
+      name: "Grove • Reg"
+      person_id: "pbp-grovereg"
+    - role: "Producer"
+      name: "Lassen Blume Baldwin"
+      person_id: "pbp-lassenblumebaldwin"
+    - role: "Producer"
+      name: "Thomas S. Perakos"
+      person_id: "pbp-thomassperakos"
+    - role: "Producer"
+      name: "Marc Platt"
+      person_id: "72040"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "The RFBV Group"
+      person_id: "103889"
+    - role: "Producer"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
+    - role: "Producer"
+      name: "deRoy-Carr-Klausner"
+      person_id: "pbp-deroycarrklausner"
+    - role: "Producer"
+      name: "Federman-Moellenberg"
+      person_id: "pbp-federmanmoellenberg"
+    - role: "Producer"
+      name: "FilmNation Entertainment"
+      person_id: "pbp-filmnationentertainment"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "FVSL Theatricals"
+      person_id: "pbp-fvsltheatricals"
+    - role: "Producer"
+      name: "Hendel-Karmazin"
+      person_id: "pbp-hendelkarmazin"
+    - role: "Producer"
+      name: "HoriPro, Inc."
+      person_id: "pbp-horiproinc"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "Koenigsberg-Krauss"
+      person_id: "pbp-koenigsbergkrauss"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Al Nocciolino"
+      person_id: "1648"
+    - role: "Producer"
+      name: "Once Upon a Time Productions"
+      person_id: "pbp-onceuponatimeproductions"
+    - role: "Producer"
+      name: "Susan R. Rose"
+      person_id: "pbp-susanrrose"
+    - role: "Producer"
+      name: "Paul Shiverick"
+      person_id: "pbp-paulshiverick"
+    - role: "Executive Producer"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Associate Producer"
+      name: "Steven Chaikelson"
+      person_id: "101637"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Richard A. Hodge"
+      person_id: "pbp-richardahodge"
+    - role: "Stage Manager"
+      name: "Charlene Speyerer"
+      person_id: "15846"
+    - role: "Assistant Stage Manager"
+      name: "Ashley-Rose Galligan"
+      person_id: "pbp-ashleyrosegalligan"
   orchestra:
     - instrument: "bass"
       performer: "Alexandra Eckhardt"
@@ -237,7 +551,51 @@ people:
       performer: "Sam Sadigursky"
       person_id: "98189"
       chair: null
-  replacements: []
+    - instrument: "Clarinet/Saxophone/Flute"
+      performer: "Sam Sadigursky"
+      person_id: "98189"
+      chair: null
+    - instrument: "Drums/Arabic Percussion"
+      performer: "Philip Mayer"
+      person_id: "89790"
+      chair: null
+    - instrument: "Oud/Guitar"
+      performer: "Harvey Valdes"
+      person_id: "44600"
+      chair: null
+    - instrument: "Electric & Acoustic Bass"
+      performer: "Alexandra Eckhardt"
+      person_id: "2745"
+      chair: null
+    - instrument: "Cello"
+      performer: "Garo Yellin"
+      person_id: "37622"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Joseph Kamal"
+      person_id: "59711"
+      character: "Simon"
+    - role: "Replacement Performer"
+      name: "Jesse Kovarsky"
+      person_id: "55112"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "Jodi McFadden"
+      person_id: "56190"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "Joe Joseph"
+      person_id: "pbp-joejoseph"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "Layan Elwazani"
+      person_id: "pbp-layanelwazani"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "Zal Owen"
+      person_id: "pbp-zalowen"
+      character: "Standby"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-10-08"
@@ -708,7 +1066,7 @@ awards:
     result: "won"
     recipient: "Itamar Moses"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-itamarmoses"
     productions:
       - "The Band's Visit"
     production_ids:
@@ -826,11 +1184,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -869,8 +1224,9 @@ The Band's Visit has received critical acclaim. Its off-Broadway production won 
 | --- | --- |
 | Opened | 2017-11-09 |
 | Previewed from | 2017-10-07 |
+| Previews | 36 |
 | Closed | 2019-04-07 |
-| Performances | unknown |
+| Performances | 589 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
@@ -900,18 +1256,49 @@ No pre-Broadway engagement recorded.
 | Simon | Alok Tewari |
 | Telephone Guy | Adam Kantor |
 | Tewfiq | Tony Shalhoub |
+| The Band | Garo Yellin |
+| The Band | Harvey Valdes |
+| The Band | Ossama Farouk |
+| The Band | Sam Sadigursky |
+| Unnamed role | Brandon Uranowitz |
+| Unnamed role | Daniel David Stewart |
+| Unnamed role | Dariush Kashani |
+| Unnamed role | Pomme Koch |
+| Unnamed role | Samir Shukry |
+| Unnamed role | Sasson Gabay |
 | Zelger | Bill Army |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | James Rana | Understudy/Swing |
+| Standby | Madison Micucci | Understudy/Swing |
+| Standby | Pomme Koch | Understudy/Swing |
+| Standby | Ahmad Maksoud | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Simon | Joseph Kamal | Replacement Performer |
+| Standby | Jesse Kovarsky | Replacement Performer |
+| Standby | Jodi McFadden | Replacement Performer |
+| Standby | Joe Joseph | Replacement Performer |
+| Standby | Layan Elwazani | Replacement Performer |
+| Standby | Zal Owen | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Dan Lipton, Jeff Theiss, Justin Hornback |
+| Co-Music Supervisor | Andrea Grody, Dean Sharenow |
+| Conductor | Andrea Grody, Jeff Theiss |
+| Music Director | Andrea Grody, Jeff Theiss |
+| Orchestrations | Jamshied Sharifi |
 | co-music supervisor | Dean Sharenow |
 | musical director/co-music supervisor | Andrea Grody |
 | orchestrations | Jamshied Sharifi |
@@ -920,6 +1307,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Jesse Kovarsky |
+| Associate Director | Seth Sikes |
+| Choreography | Patrick McCollum |
+| Director | David Cromer |
 | choreographer | Patrick McCollum |
 | director | David Cromer |
 
@@ -927,6 +1318,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Ken Wills |
+| Associate Costume Designer | Michelle Ridley |
+| Associate Hair Designer | Rachael Geier |
+| Associate Lighting Designer | Kirk Fitzgerald |
+| Associate Projection Designer | Katherine Freer |
+| Associate Scenic Designer | Jerome Martin, Orit Jacoby Carroll |
+| Associate Sound Designer | Josh Millican |
+| Costume Design | Sarah Laux |
+| Hair & Wig Design | Charles G LaPointe |
+| Lighting Design | Tyler Micoleau |
+| Projection Design | Maya Ciarrocchi |
+| Scenic Design | Scott Pask |
+| Sound Design | Kai Harada |
 | costume designer | Sarah Laux |
 | hair designer | Charles LaPointe |
 | lighting designer | Tyler Micoleau |
@@ -938,6 +1342,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | AKA |
+| Assistant Company Manager | Brian Tucker, Michelle Heller |
+| Associate General Manager | Jalaina Ross, Nick Ginsberg |
+| Associate Producer | Steven Chaikelson |
+| Casting | The TRC Company |
+| Company Manager | Tracy Geltman |
+| Digital Marketing | Situation Interactive |
+| Executive Producer | Allan Williams |
+| General Manager | Foresight Theatrical |
+| General Press Representative | Polk &amp; Co. |
+| Marketing Direction | The GROner Group |
+| Press Representative | Jeffrey Fauver, Matt Polk, Molly Wyatt, Wayne Wolfe |
+| Producer | Al Nocciolino, Atlantic Theater Company, Barbara Broccoli, David F. Schwartz, David Mirvish, Evamere Entertainment, FVSL Theatricals, Federman-Moellenberg, FilmNation Entertainment, Frederick Zollo, Grove • Reg, Hendel-Karmazin, HoriPro, Inc., Independent Presenters Network, JAM Theatricals, James L Nederlander, John Gore Organization, Koenigsberg-Krauss, Lassen Blume Baldwin, Marc Platt, Once Upon a Time Productions, Orin Wolf, Paul Shiverick, Robert Cole, Roy Furman, StylesFour Productions, Susan R. Rose, The RFBV Group, The Shubert Organization, Thomas S. Perakos, deRoy-Carr-Klausner |
 | associate producer | Steven Chaikelson |
 | casting | Tara Rubin Casting |
 | executive producer | Allan Williams |
@@ -946,12 +1363,21 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Ashley-Rose Galligan |
+| Production Stage Manager | Richard A. Hodge |
+| Stage Manager | Charlene Speyerer |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Cello | Garo Yellin |
+| Clarinet/Saxophone/Flute | Sam Sadigursky |
+| Drums/Arabic Percussion | Philip Mayer |
+| Electric & Acoustic Bass | Alexandra Eckhardt |
+| Oud/Guitar | Harvey Valdes |
 | bass | Alexandra Eckhardt |
 | cello | Garo Yellin |
 | drums | Philip Mayer |
@@ -964,6 +1390,24 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Arabic Language & Egyptian Dialect Coach | Mouna R'miki |
+| Based on the screenplay by | Eran Kolirin |
+| Book | Itamar Moses |
+| Dance Captain | Sharone Sayegh |
+| Darbouka/Riq | Ossama Farouk |
+| Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
+| Fight Captain | Bill Army |
+| Israeli Dramaturg & Dialect Coach | Zohar Tirosh-Polk |
+| Keys | Andrea Grody, Jeff Theiss |
+| Keys 2 | Dan Lipton, Jeff Theiss, Justin Hornback |
+| Lyrics | David Yazbek |
+| Music | David Yazbek |
+| Music Associate | Max Gordon |
+| Music Coordinator | Dean Sharenow |
+| Music Preparation | Peter Foley |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Matthew Murphy |
+| Translations | Jonathan Raviv, Mouna R'miki, Zohar Tirosh-Polk |
 | darbuka | George Abud |
 | music and lyrics | David Yazbek |
 | oud | Harvey Valdes |
@@ -1020,12 +1464,8 @@ Meanwhile, Itzik allows Simon and Camal to stay with him and his family, consist
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

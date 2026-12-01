@@ -185,8 +185,15 @@ people:
       role: "director (staging)"
       name: "B Iden Payne"
       person_id: "7928"
+    - department: "direction"
+      role: "Staging"
+      name: "B Iden Payne"
+      person_id: "7928"
   producers:
     - role: "producer"
+      name: "The Players Club"
+      person_id: "103867"
+    - role: "Producer"
       name: "The Players Club"
       person_id: "103867"
   crew: []
@@ -262,6 +269,7 @@ The play revolves around the intricate romantic relationships, courtships and so
 | --- | --- |
 | Opened | 1931-06-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-06-08 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -305,6 +313,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -313,6 +325,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | B Iden Payne |
 | director (staging) | B Iden Payne |
 
 ## Design
@@ -323,6 +336,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Players Club |
 | producer | The Players Club |
 
 ## Stage Crew
@@ -337,6 +351,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Congreve |
 | playwright | William Congreve |
 
 ## Box Office

@@ -107,7 +107,39 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Joseph Buloff"
+      person_id: "59447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Opatoshu"
+      person_id: "22113"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Victor Fabian"
+      performer: "Dan Frazer"
+      person_id: "20646"
+      covers: null
+      start: null
+      end: null
+    - character: "Maxwell Archer"
+      performer: "Bill Macy"
+      person_id: "11198"
+      covers: null
+      start: null
+      end: null
+    - character: "Dolly Fabian"
+      performer: "Greta Markson"
+      person_id: "42046"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -115,12 +147,30 @@ people:
       role: "director"
       name: "George Axelrod"
       person_id: "38314"
+    - department: "direction"
+      role: "Director"
+      name: "George Axelrod"
+      person_id: "38314"
     - department: "design"
       role: "scenic designer"
       name: "George Jenkins"
       person_id: "38939"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
+      name: "Henry M Margolis"
+      person_id: "46256"
+    - role: "Producer"
+      name: "Martin Gabel"
+      person_id: "75255"
+    - role: "Producer"
       name: "Henry M Margolis"
       person_id: "46256"
   crew:
@@ -128,6 +178,12 @@ people:
       name: "David Kanter"
       person_id: "21898"
     - role: "stage manager"
+      name: "Paul Leaf"
+      person_id: "87777"
+    - role: "Production Stage Manager"
+      name: "David Kanter"
+      person_id: "21898"
+    - role: "Stage Manager"
       name: "Paul Leaf"
       person_id: "87777"
   orchestra: []
@@ -176,12 +232,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -210,6 +264,7 @@ sources:
 | --- | --- |
 | Opened | 1958-10-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-06-06 |
 | Performances | 263 |
 | Intermissions | 0 |
@@ -235,13 +290,23 @@ No pre-Broadway engagement recorded.
 | Maxwell Archer | Bill Macy |
 | Mr. Wilbur | Ralph Bunker |
 | Richard Hilliard | Frank Milan |
+| Unnamed role | David Opatoshu |
+| Unnamed role | Joseph Buloff |
 | Victor Fabian | Joseph Cotten |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dolly Fabian | Greta Markson | Understudy/Swing |
+| Maxwell Archer | Bill Macy | Understudy/Swing |
+| Victor Fabian | Dan Frazer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -251,18 +316,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Axelrod |
 | director | George Axelrod |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | scenic designer | George Jenkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Al Goldin |
+| Press Representative | Martin Shwartz, Richard Maney |
+| Producer | Henry M Margolis, Martin Gabel |
 | general manager | Al Goldin |
 | press representative | Martin Shwartz |
 | producer | Henry M Margolis |
@@ -271,6 +342,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David Kanter |
+| Stage Manager | Paul Leaf |
 | production stage manager | David Kanter |
 | stage manager | Paul Leaf |
 
@@ -282,6 +355,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costumes for Miss Francis | Scaasi |
+| Men\'s Clothes | J Michael Travis |
+| Writer | Harry Kurnitz |
 | playwright | Harry Kurnitz |
 
 ## Box Office
@@ -309,14 +385,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

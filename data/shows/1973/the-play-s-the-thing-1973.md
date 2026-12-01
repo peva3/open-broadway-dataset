@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-04-25"
   opening: "1973-05-07"
   closing: "1973-05-26"
 counts:
-  previews: null
+  previews: 14
   performances: 23
   intermissions: 0
 runtime_minutes: null
@@ -87,6 +87,18 @@ people:
       role: "director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Producing Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Michael Fried"
+      person_id: "pbp-michaelfried"
     - department: "design"
       role: "scenic designer"
       name: "Holmes Easley"
@@ -99,10 +111,28 @@ people:
       role: "lighting designer"
       name: "R S Winkler"
       person_id: "90746"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Holmes Easley"
+      person_id: "47167"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mimi Maxmen"
+      person_id: "80185"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Winkler"
+      person_id: "93268"
   producers:
     - role: "producer"
       name: "Robert J Gibson"
       person_id: "94288"
+    - role: "Producer"
+      name: "Robert J Gibson"
+      person_id: "94288"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew: []
   orchestra: []
   replacements: []
@@ -138,7 +168,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -188,7 +217,8 @@ The Play's the Thing (radio series), a radio program broadcast on National Publi
 | Field | Value |
 | --- | --- |
 | Opened | 1973-05-07 |
-| Previewed from | — |
+| Previewed from | 1973-04-25 |
+| Previews | 14 |
 | Closed | 1973-05-26 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -218,6 +248,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -226,12 +260,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gene Feist |
+| Roundabout Executive Director | Michael Fried |
+| Roundabout Producing Director | Gene Feist |
 | director | Gene Feist |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mimi Maxmen |
+| Lighting Design | Richard Winkler |
+| Scenic Design | Holmes Easley |
 | costume designer | Mimi Maxmen |
 | lighting designer | R S Winkler |
 | scenic designer | Holmes Easley |
@@ -240,6 +280,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Robert J Gibson, Roundabout Theatre Company |
 | producer | Robert J Gibson |
 
 ## Stage Crew
@@ -254,6 +295,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | P G Wodehouse |
+| Writer | Ferenc Molnár |
 | playwright | Ferenc Molnár |
 
 ## Box Office
@@ -274,7 +317,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

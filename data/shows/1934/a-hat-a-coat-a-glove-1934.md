@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-01-31"
-  closing: null
+  closing: "1934-02-01"
 counts:
   previews: null
   performances: 13
@@ -22,7 +22,7 @@ venues:
     - name: "Selwyn Theatre"
       city: "New York"
       start: "1934-01-31"
-      end: null
+      end: "1934-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -139,12 +139,26 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Crosby Gaige"
+      person_id: "20060"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
       person_id: "3554"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
   producers:
     - role: "producer"
+      name: "DK Weiskopf"
+      person_id: "20395"
+    - role: "Producer"
+      name: "Crosby Gaige"
+      person_id: "20060"
+    - role: "Producer"
       name: "DK Weiskopf"
       person_id: "20395"
   crew: []
@@ -183,7 +197,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -213,12 +226,13 @@ sources:
 | --- | --- |
 | Opened | 1934-01-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-02-01 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Selwyn Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -250,24 +264,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Crosby Gaige |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Crosby Gaige, DK Weiskopf |
 | producer | DK Weiskopf |
 
 ## Stage Crew
@@ -282,6 +304,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From the German of | Wilhelm Speyer |
+| Writer | William A Drake |
 | playwright | William A Drake |
 
 ## Box Office
@@ -302,7 +326,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

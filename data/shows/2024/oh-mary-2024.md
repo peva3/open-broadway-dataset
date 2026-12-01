@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "open-ended"
 dates:
-  preview_start: null
+  preview_start: "2024-06-26"
   opening: "2024-07-11"
   closing: null
 counts:
@@ -18,26 +18,376 @@ counts:
   intermissions: null
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Lyceum Theatre"
+      city: "New York"
+      start: "2024-07-11"
+      end: null
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Lyceum Theatre"
-        city: "London"
-        start: "2024-07-11"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Mary Todd Lincoln"
+      performer: "Cole Escola"
+      person_id: "pbp-coleescola"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bowen Yang"
+      person_id: "pbp-bowenyang"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Meg Stalter"
+      person_id: "pbp-megstalter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maya Rudolph"
+      person_id: "pbp-mayarudolph"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Cameron Mitchell"
+      person_id: "57065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jane Krakowski"
+      person_id: "52646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hannah Solow"
+      person_id: "pbp-hannahsolow"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jinkx Monsoon"
+      person_id: "pbp-jinkxmonsoon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tituss Burgess"
+      person_id: "105174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betty Gilpin"
+      person_id: "pbp-bettygilpin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary's Husband"
+      performer: "Conrad Ricamora"
+      person_id: "19508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Phillip James Brannon"
+      person_id: "89917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John-Andrew Morrison"
+      person_id: "pbp-johnandrewmorrison"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kumail Nanjiani"
+      person_id: "pbp-kumailnanjiani"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary's Teacher"
+      performer: "James Scully"
+      person_id: "pbp-jamesscully"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barrett Foa"
+      person_id: "8490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Simu Liu"
+      person_id: "pbp-simuliu"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julian Manjerico"
+      person_id: "pbp-julianmanjerico"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cheyenne Jackson"
+      person_id: "17582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Urie"
+      person_id: "79248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chris Renfro"
+      person_id: "pbp-chrisrenfro"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary's Chaperone; Bill"
+      performer: "Bianca Leigh"
+      person_id: "pbp-biancaleigh"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jenn Harris"
+      person_id: "pbp-jennharris"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary's Husband's Assistant; Kyle"
+      performer: "Tony Macht"
+      person_id: "pbp-tonymacht"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ryo Kamibayashi"
+      person_id: "pbp-ryokamibayashi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Martin Landry"
+      person_id: "pbp-martinlandry"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mary’s Husband; Mary’s Teacher; Mary’s Husband’s Assistant/Kyle"
+      performer: "Peter Smith"
+      person_id: "pbp-petersmith"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Todd Lincoln; Mary’s Chaperone/Bill"
+      performer: "Hannah Solow"
+      person_id: "pbp-hannahsolow"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
+  creative:
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Adam Laird"
+      person_id: "pbp-adamlaird"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Pinkleton"
+      person_id: "98172"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Henry Russell Bergstein"
+      person_id: "pbp-henryrussellbergstein"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Sunny Min-Sook Hitt"
+      person_id: "pbp-sunnyminsookhitt"
+    - department: "direction"
+      role: "Originating Assistant Director"
+      name: "Peter Smith"
+      person_id: "pbp-petersmith"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Tiffani Swalley"
+      person_id: "pbp-tiffaniswalley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "dots"
+      person_id: "pbp-dots"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Holly Pierson"
+      person_id: "pbp-hollypierson"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Cha See"
+      person_id: "pbp-chasee"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Daniel Kluger"
+      person_id: "20970"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Ricky Lurie"
+      person_id: "pbp-rickylurie"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Bev Fremin"
+      person_id: "pbp-bevfremin"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jaechelle Johnson"
+      person_id: "pbp-jaechellejohnson"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jess Gersz"
+      person_id: "pbp-jessgersz"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Natalie Loveland"
+      person_id: "pbp-natalieloveland"
+    - department: "design"
+      role: "Additional Makeup Design"
+      name: "Darion Matthews"
+      person_id: "pbp-darionmatthews"
+  producers:
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Producer"
+      name: "Lucas McMahon"
+      person_id: "69742"
+    - role: "Producer"
+      name: "Mike Lavoie"
+      person_id: "79609"
+    - role: "Producer"
+      name: "Carlee Briglia"
+      person_id: "pbp-carleebriglia"
+    - role: "Co-Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Co-Producer"
+      name: "The Council"
+      person_id: "pbp-thecouncil"
+    - role: "Co-Producer"
+      name: "Jean Doumanian"
+      person_id: "pbp-jeandoumanian"
+    - role: "Co-Producer"
+      name: "Nicole Eisenberg"
+      person_id: "pbp-nicoleeisenberg"
+    - role: "Co-Producer"
+      name: "Jay Marcus &amp; George Strus"
+      person_id: "pbp-jaymarcusampgeorgestrus"
+    - role: "Co-Producer"
+      name: "Irony Point"
+      person_id: "pbp-ironypoint"
+    - role: "Co-Producer"
+      name: "Richard Batchelder/Bradley Reynolds"
+      person_id: "pbp-richardbatchelderbradleyreynolds"
+    - role: "Co-Producer"
+      name: "Tyler Mount/Tommy Doyle"
+      person_id: "pbp-tylermounttommydoyle"
+    - role: "Co-Producer"
+      name: "Nelson &amp; Tao"
+      person_id: "pbp-nelsonamptao"
+    - role: "Co-Producer"
+      name: "Palomares Miller &amp; Rosenberg"
+      person_id: "pbp-palomaresmilleramprosenberg"
+    - role: "Co-Producer"
+      name: "ShowTown Productions"
+      person_id: "pbp-showtownproductions"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Bryan Bauer"
+      person_id: "pbp-bryanbauer"
+    - role: "Assistant Stage Manager"
+      name: "Ryan Patrick Kane"
+      person_id: "pbp-ryanpatrickkane"
+    - role: "Production Props Supervision"
+      name: "Addison Heeren"
+      person_id: "pbp-addisonheeren"
+    - role: "Production Stage Manager"
+      name: "John C. Moore"
+      person_id: "pbp-johncmoore"
+    - role: "Assistant Stage Manager"
+      name: "Lilian McGrail"
+      person_id: "pbp-lilianmcgrail"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jackie Sanders"
+      person_id: "pbp-jackiesanders"
+      character: "Mary Todd Lincoln; Mary's Chaperone/Bill"
+    - role: "Replacement Performer"
+      name: "Sean Peter Forte"
+      person_id: "pbp-seanpeterforte"
+      character: "Mary's Husband's Assistant/Kyle"
+    - role: "Replacement Performer"
+      name: "CG Taylor"
+      person_id: "pbp-cgtaylor"
+      character: "Mary's Husband; Mary's Teacher"
+    - role: "Replacement Performer"
+      name: "Julian Manjerico"
+      person_id: "pbp-julianmanjerico"
+      character: "Mary's Husband; Mary's Teacher"
+    - role: "Replacement Performer"
+      name: "Martin Landry"
+      person_id: "pbp-martinlandry"
+      character: "Mary's Husband; Mary's Teacher; Mary's Husband's Assistant/Kyle"
+    - role: "Replacement Performer"
+      name: "Sam Gravitte"
+      person_id: "pbp-samgravitte"
+      character: "Mary's Teacher"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-06-30"
@@ -713,7 +1063,7 @@ awards:
     result: "won"
     recipient: "Cole Escola"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-coleescola"
     productions:
       - "Oh, Mary!"
     production_ids:
@@ -728,7 +1078,7 @@ awards:
     result: "nominated"
     recipient: "Conrad Ricamora"
     recipient_type: "person"
-    person_id: null
+    person_id: "19508"
     productions:
       - "Oh, Mary!"
     production_ids:
@@ -743,7 +1093,7 @@ awards:
     result: "nominated"
     recipient: "Holly Pierson"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-hollypierson"
     productions:
       - "Oh, Mary!"
     production_ids:
@@ -758,7 +1108,7 @@ awards:
     result: "won"
     recipient: "Sam Pinkleton"
     recipient_type: "person"
-    person_id: null
+    person_id: "98172"
     productions:
       - "Oh, Mary!"
     production_ids:
@@ -772,24 +1122,15 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
   - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
 sources:
   - id: "playbill-weekly"
@@ -807,56 +1148,131 @@ sources:
 
 # Oh, Mary!
 
-*Original play · opened 11 July 2024 at the Lyceum Theatre, London*
+*Original play · opened 11 July 2024 at the Lyceum Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2024-07-11 |
-| Previewed from | — |
+| Previewed from | 2024-06-26 |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 987 |
 | Intermissions | unknown |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Lyceum Theatre | London | 2024-07-11 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Mary Todd Lincoln | Cole Escola |
+| Mary's Chaperone; Bill | Bianca Leigh |
+| Mary's Husband | Conrad Ricamora |
+| Mary's Husband's Assistant; Kyle | Tony Macht |
+| Mary's Teacher | James Scully |
+| Unnamed role | Tituss Burgess |
+| Unnamed role | Cheyenne Jackson |
+| Unnamed role | Jane Krakowski |
+| Unnamed role | John Cameron Mitchell |
+| Unnamed role | Michael Urie |
+| Unnamed role | Barrett Foa |
+| Unnamed role | Phillip James Brannon |
+| Unnamed role | Betty Gilpin |
+| Unnamed role | Bowen Yang |
+| Unnamed role | Chris Renfro |
+| Unnamed role | Hannah Solow |
+| Unnamed role | Jenn Harris |
+| Unnamed role | Jinkx Monsoon |
+| Unnamed role | John-Andrew Morrison |
+| Unnamed role | Julian Manjerico |
+| Unnamed role | Kumail Nanjiani |
+| Unnamed role | Martin Landry |
+| Unnamed role | Maya Rudolph |
+| Unnamed role | Meg Stalter |
+| Unnamed role | Ryo Kamibayashi |
+| Unnamed role | Simu Liu |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mary Todd Lincoln; Mary’s Chaperone/Bill | Hannah Solow | Understudy/Swing |
+| Mary’s Husband; Mary’s Teacher; Mary’s Husband’s Assistant/Kyle | Peter Smith | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mary Todd Lincoln; Mary's Chaperone/Bill | Jackie Sanders | Replacement Performer |
+| Mary's Husband's Assistant/Kyle | Sean Peter Forte | Replacement Performer |
+| Mary's Husband; Mary's Teacher | CG Taylor | Replacement Performer |
+| Mary's Husband; Mary's Teacher | Julian Manjerico | Replacement Performer |
+| Mary's Husband; Mary's Teacher; Mary's Husband's Assistant/Kyle | Martin Landry | Replacement Performer |
+| Mary's Teacher | Sam Gravitte | Replacement Performer |
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Music Director | Adam Laird |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Director | Sunny Min-Sook Hitt |
+| Casting Director | Henry Russell Bergstein |
+| Director | Sam Pinkleton |
+| Originating Assistant Director | Peter Smith |
+| Resident Director | Tiffani Swalley |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Makeup Design | Darion Matthews |
+| Assistant Costume Designer | Jess Gersz, Natalie Loveland |
+| Associate Costume Designer | Ricky Lurie |
+| Associate Lighting Designer | Bev Fremin |
+| Associate Sound Designer | Jaechelle Johnson |
+| Costume Designer | Holly Pierson |
+| Lighting Designer | Cha See |
+| Scenic Designer | dots |
+| Sound Designer | Daniel Kluger, Drew Levy |
+| Wig Designer | Leah J Loukas |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising & Marketing | RPM |
+| Assistant Company Manager | Andrew McLaughlin |
+| Associate Company Manager | Andrew McLaughlin |
+| Associate General Manager | Jessica Morrow, Miguel Ortiz |
+| Co-Producer | Bob Boyett, Irony Point, Jay Marcus &amp; George Strus, Jean Doumanian, Nelson &amp; Tao, Nicole Eisenberg, Palomares Miller &amp; Rosenberg, Richard Batchelder/Bradley Reynolds, ShowTown Productions, The Council, Tyler Mount/Tommy Doyle |
+| Company Manager | Andrew McLaughlin, Katie Pope, Wes Haskell |
+| General Manager | Rebecca Crigler, ShowTown Theatricals |
+| General Press Representative | grapevine pr |
+| Interim Associate Company Manager | Eric Armstrong |
+| Press Representative | Amanda Marie Miller, Chelsea Nachman, Molly Barnett |
+| Producer | Carlee Briglia, Kevin McCollum, Lucas McMahon, Mike Lavoie |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Lilian McGrail, Ryan Patrick Kane |
+| Production Props Supervision | Addison Heeren |
+| Production Stage Manager | Bryan Bauer, John C. Moore |
 
 ## Orchestra
 
@@ -864,7 +1280,16 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Arrangements | David Dabbon |
+| Music | Daniel Kluger |
+| Original Gowns for Cole Escola | Astor Yang |
+| Production Photographer | Emilio Madrid |
+| Social Media | Austin Spero |
+| Technical Supervision | Hudson Theatrical Associates |
+| Vocal Consultant | Liz Caplan |
+| Writer | Cole Escola |
 
 ## Box Office
 
@@ -907,19 +1332,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 
-Flags: `non-new-york-venue`, `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

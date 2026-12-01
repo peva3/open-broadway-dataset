@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-12-26"
   opening: "1982-01-21"
   closing: "1982-02-21"
 counts:
-  previews: null
+  previews: 30
   performances: 36
   intermissions: 1
 runtime_minutes: null
@@ -219,7 +219,180 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Amos Pinchley; Flo Eggleston; Mr. Worst; Otto Schnitzler; Prince Cherney"
+      performer: "James Coco"
+      person_id: "51342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Poitrine; Noble Eggleston; Noble Junior; Val du Val"
+      performer: "Victor Garber"
+      person_id: "107161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baby Belle; Belle"
+      performer: "Mary Gordon Murray"
+      person_id: "75813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Attorney; Bandleader; General; German Soldier; Preacher; Yulnick"
+      performer: "Gibby Brand"
+      person_id: "40419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Director; Charlie Drake; Croupier; Greensleeves; Town Spokesman"
+      performer: "Henry Sutton"
+      person_id: "46407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Clerk; Doctor; Ensemble; Henchmen; Sergeant"
+      performer: "Stephen Berger"
+      person_id: "101200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Steward"
+      performer: "David Cahn"
+      person_id: "21589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ms. Kepplewhite"
+      performer: "Maris Clement"
+      person_id: "74258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain; Ensemble; Henchmen"
+      performer: "Bob Freschi"
+      person_id: "11993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Red Cross Nurse"
+      performer: "Andrea Green"
+      person_id: "4580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ramona"
+      performer: "Mary C Holton"
+      person_id: "75640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Sailor; Bert; Ensemble"
+      performer: "Mark McGrath"
+      person_id: "74724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Nurse"
+      performer: "Sean Murphy"
+      person_id: "99158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boom Boom Girl; Ensemble"
+      performer: "Bebe Neuwirth"
+      person_id: "8957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boom Boom Girl; Cerine; Ensemble"
+      performer: "Gail Pennington"
+      person_id: "37532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Sailor; Bruce; Ensemble"
+      performer: "Brian Quinn"
+      person_id: "12932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Pharaoh I"
+      performer: "Kevin Brooks Winkler"
+      person_id: "63600"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Fred Poitrine; Noble Eggleston; Noble Junior; Pinchley Junior; Val du Val"
+      performer: "John Hillner"
+      person_id: "57727"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Meredith Murray"
+      person_id: "78239"
+      covers: null
+      start: null
+      end: null
+    - character: "Announcer; Attorney; Bandleader; General; German Soldier; Preacher; Yulnick"
+      performer: "Stephen Berger"
+      person_id: "101200"
+      covers: null
+      start: null
+      end: null
+    - character: "Amos Pinchley; Flo Eggleston; Fred Poitrine; Mr. Worst; Noble Eggleston; Noble Junior; Otto Schnitzler; Prince Cherney; Val du Val"
+      performer: "Gibby Brand"
+      person_id: "40419"
+      covers: null
+      start: null
+      end: null
+    - character: "Frankie Polo"
+      performer: "James Brennan"
+      person_id: "51252"
+      covers: null
+      start: null
+      end: null
+    - character: "Momma"
+      performer: "Maris Clement"
+      person_id: "74258"
+      covers: null
+      start: null
+      end: null
+    - character: "Assistant Director; Charlie Drake; Croupier; Greensleeves; Town Spokesperson"
+      performer: "Bob Freschi"
+      person_id: "11993"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby Belle; Belle"
+      performer: "Susan Powers"
+      person_id: "102165"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Poitrine, Today"
+      performer: "Mary Small"
+      person_id: "76257"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -239,6 +412,22 @@ people:
       role: "musical director"
       name: "Donald York"
       person_id: "24412"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald York"
+      person_id: "24412"
+    - department: "music"
+      role: "Conductor"
+      name: "Donald York"
+      person_id: "24412"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Harold Wheeler"
+      person_id: "43476"
     - department: "direction"
       role: "assistant to the director"
       name: "Nancy Simon"
@@ -253,6 +442,18 @@ people:
       person_id: "94004"
     - department: "direction"
       role: "assistant choreographer"
+      name: "Wisa D'Orso"
+      person_id: "112056"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Drivas"
+      person_id: "94004"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Peter Gennaro"
+      person_id: "89167"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "Wisa D'Orso"
       person_id: "112056"
     - department: "design"
@@ -271,10 +472,51 @@ people:
       role: "costume designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "John D Quaglia"
+      person_id: "57215"
   producers:
     - role: "producer"
       name: "Wayne Rogers"
       person_id: "109619"
+    - role: "Producer"
+      name: "Ron Dante"
+      person_id: "95611"
+    - role: "Producer"
+      name: "Wayne M Rogers"
+      person_id: "109608"
+    - role: "Producer"
+      name: "Steven E Leber"
+      person_id: "101641"
+    - role: "Producer"
+      name: "David Krebs"
+      person_id: "pbp-davidkrebs"
+    - role: "Producer"
+      name: "McLaughlin, Piven, Inc."
+      person_id: "pbp-mclaughlinpiveninc"
+    - role: "Producer"
+      name: "Warner Theatre Productions, Inc."
+      person_id: "pbp-warnertheatreproductionsinc"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
   crew:
     - role: "2nd assistant stage manager"
       name: "John Hillner"
@@ -288,6 +530,18 @@ people:
     - role: "stage manager"
       name: "Robert LoBianco"
       person_id: "94434"
+    - role: "Production Manager"
+      name: "Martin Herzer"
+      person_id: "75273"
+    - role: "Stage Manager"
+      name: "Robert LoBianco"
+      person_id: "94434"
+    - role: "Assistant Stage Manager"
+      name: "Lani Sundsten"
+      person_id: "64597"
+    - role: "2nd Assistant Stage Manager"
+      name: "John Hillner"
+      person_id: "57727"
   orchestra: []
   replacements: []
 box_office:
@@ -364,11 +618,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -404,7 +655,8 @@ Little Me is a musical written by Neil Simon, with music by Cy Coleman and lyric
 | Field | Value |
 | --- | --- |
 | Opened | 1982-01-21 |
-| Previewed from | — |
+| Previewed from | 1981-12-26 |
+| Previews | 30 |
 | Closed | 1982-02-21 |
 | Performances | 36 |
 | Intermissions | 1 |
@@ -420,12 +672,22 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Sailor; Bruce; Ensemble | Brian Quinn |
+| 2nd Sailor; Bert; Ensemble | Mark McGrath |
+| Amos Pinchley; Flo Eggleston; Mr. Worst; Otto Schnitzler; Prince Cherney | James Coco |
 | Announcer, Attorney, Bandleader, Preacher, German Soldier, General | Gibby Brand |
+| Announcer; Attorney; Bandleader; General; German Soldier; Preacher; Yulnick | Gibby Brand |
 | Assistant Director, Croupier Henry Sutton; Pharaoh I | Kevin Winkler |
+| Assistant Director; Charlie Drake; Croupier; Greensleeves; Town Spokesman | Henry Sutton |
+| Baby Belle; Belle | Mary Gordon Murray |
 | Belle | Mary Gordon Murray |
 | Boom Boom Girl | Gail Pennington |
+| Boom Boom Girl; Cerine; Ensemble | Gail Pennington |
+| Boom Boom Girl; Ensemble | Bebe Neuwirth |
 | Captain | Bob Freschi |
+| Captain; Ensemble; Henchmen | Bob Freschi |
 | Charlie Drake, Greensleeves, Town Spokesman | Henry Sutton |
+| Court Clerk; Doctor; Ensemble; Henchmen; Sergeant | Stephen Berger |
 | Ensemble | Susan Powers |
 | Ensemble | Brian Quinn |
 | Ensemble | David Cahn |
@@ -433,8 +695,15 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mary C Holton |
 | Ensemble | Michael Blevins |
 | Ensemble | Bebe Neuwirth |
+| Ensemble; Ms. Kepplewhite | Maris Clement |
+| Ensemble; Nurse | Sean Murphy |
+| Ensemble; Pharaoh I | Kevin Brooks Winkler |
+| Ensemble; Ramona | Mary C Holton |
+| Ensemble; Red Cross Nurse | Andrea Green |
+| Ensemble; Steward | David Cahn |
 | Flo Eggleston | James Coco |
 | Frankie Polo | Don Correia |
+| Fred Poitrine; Noble Eggleston; Noble Junior; Val du Val | Victor Garber |
 | Miss Poitrine, Today | Jessica James |
 | Momma | Mary Small |
 | Ms. Kepplewhite | Maris Clement |
@@ -452,12 +721,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amos Pinchley; Flo Eggleston; Fred Poitrine; Mr. Worst; Noble Eggleston; Noble Junior; Otto Schnitzler; Prince Cherney; Val du Val | Gibby Brand | Understudy/Swing |
+| Announcer; Attorney; Bandleader; General; German Soldier; Preacher; Yulnick | Stephen Berger | Understudy/Swing |
+| Assistant Director; Charlie Drake; Croupier; Greensleeves; Town Spokesperson | Bob Freschi | Understudy/Swing |
+| Baby Belle; Belle | Susan Powers | Understudy/Swing |
+| Frankie Polo | James Brennan | Understudy/Swing |
+| Miss Poitrine, Today | Mary Small | Understudy/Swing |
+| Momma | Maris Clement | Understudy/Swing |
+| Swing | Meredith Murray | Understudy/Swing |
+| Swing; Fred Poitrine; Noble Eggleston; Noble Junior; Pinchley Junior; Val du Val | John Hillner | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Donald York |
+| Music Orchestrations | Harold Wheeler |
+| Musical Director | Donald York |
+| Vocal Arrangements | Cy Coleman |
 | composer | Cy Coleman |
 | dance/vocal arrangements | Cy Coleman |
 | lyricist | Carolyn Leigh |
@@ -467,6 +754,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Wisa D'Orso |
+| Choreographer | Peter Gennaro |
+| Director | Robert Drivas |
 | assistant choreographer | Wisa D'Orso |
 | assistant to the director | Nancy Simon |
 | choreographer | Peter Gennaro |
@@ -476,6 +766,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Tony Walton |
+| Hair and Wig Design | John D Quaglia |
+| Lighting Design | Beverly Emmons |
+| Scenic Design | Tony Walton |
+| Sound Design | Thomas Morse |
 | costume designer | Tony Walton |
 | hair and wig designer | John D Quaglia |
 | lighting designer | Beverly Emmons |
@@ -485,6 +780,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Marilyn Szatmary |
+| Company Manager | Bruce Birkenhead |
+| General Manager | Jose Véga |
+| General Press Representative | Bill Evans &amp; Associates |
+| Producer | David Krebs, Emanuel Azenberg, McLaughlin, Piven, Inc., Ron Dante, Steven E Leber, Warner Theatre Productions, Inc., Wayne M Rogers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Marilyn Szatmary |
 | company manager | Bruce Birkenhead |
@@ -496,7 +797,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 2nd Assistant Stage Manager | John Hillner |
 | 2nd assistant stage manager | John Hillner |
+| Assistant Stage Manager | Lani Sundsten |
+| Production Manager | Martin Herzer |
+| Stage Manager | Robert LoBianco |
 | assistant stage manager | Lani Sundsten |
 | production manager | Martin Herzer |
 | stage manager | Robert LoBianco |
@@ -509,6 +814,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Patrick Dennis |
+| Book | Neil Simon |
+| Dance Arrangements | Cy Coleman |
+| Dance Captain | Meredith Murray |
+| Instrumentalist Consultant | Earl Shendell |
+| Lyrics | Carolyn Leigh |
+| Music | Cy Coleman |
+| Music Contractor | John Miller |
+| Photographer | Martha Swope |
+| Technical Supervisor | Theatrical Services, Inc. |
 | bookwriter | Neil Simon |
 | dance captain | Meredith Murray |
 | music contractor | John Miller |
@@ -552,14 +867,12 @@ Five …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

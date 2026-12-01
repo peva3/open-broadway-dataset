@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-12-23"
-  closing: null
+  closing: "1927-12-31"
 counts:
   previews: null
   performances: 11
@@ -22,7 +22,7 @@ venues:
     - name: "Mansfield Theatre"
       city: "New York"
       start: "1927-12-23"
-      end: null
+      end: "1927-12-31"
       note: null
   pre_broadway:
     flagged: false
@@ -150,8 +150,15 @@ people:
       role: "director (staging)"
       name: "Campbell Gullan"
       person_id: "14106"
+    - department: "direction"
+      role: "Staging"
+      name: "Campbell Gullan"
+      person_id: "14106"
   producers:
     - role: "producer"
+      name: "Joe Weber"
+      person_id: "56539"
+    - role: "Producer"
       name: "Joe Weber"
       person_id: "56539"
   crew: []
@@ -189,7 +196,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -228,12 +234,13 @@ After its 1867 London premiere, the play was presented frequently in both Britai
 | --- | --- |
 | Opened | 1927-12-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-12-31 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -266,6 +273,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -274,6 +285,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Campbell Gullan |
 | director (staging) | Campbell Gullan |
 
 ## Design
@@ -284,6 +296,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Joe Weber |
 | producer | Joe Weber |
 
 ## Stage Crew
@@ -298,6 +311,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Cosmo Hamilton |
 | playwright | Thomas William Robertson |
 
 ## Box Office
@@ -333,7 +347,6 @@ Hawtree, however, who is now a Major but has no title, gets a letter informing h
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

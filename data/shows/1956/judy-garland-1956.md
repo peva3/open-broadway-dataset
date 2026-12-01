@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1956-09-26"
       end: "1957-01-09"
@@ -170,6 +170,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Pompoff, Thedy and Family"
+      person_id: "pbp-pompoffthedyandfamily"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -182,14 +189,34 @@ people:
       role: "conductor"
       name: "Myron Roman"
       person_id: "83163"
+    - department: "music"
+      role: "Conductor"
+      name: "Myron Roman"
+      person_id: "83163"
+    - department: "music"
+      role: "Conductor"
+      name: "Jack Cathcart"
+      person_id: "pbp-jackcathcart"
     - department: "direction"
       role: "director (staging)"
+      name: "Robert Alton"
+      person_id: "93688"
+    - department: "direction"
+      role: "Staging"
       name: "Robert Alton"
       person_id: "93688"
     - department: "design"
       role: "lighting designer"
       name: "David Bines"
       person_id: "21548"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Bines"
+      person_id: "21548"
+    - department: "design"
+      role: "Miss Garland's Hair Styles"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers: []
   crew: []
   orchestra: []
@@ -252,7 +279,7 @@ sources:
 
 # Judy Garland
 
-*Original special · opened 26 September 1956 at the Palace Theatre (Broadway), New York*
+*Original special · opened 26 September 1956 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -266,11 +293,12 @@ Garland's music career was kickstarted …
 | --- | --- |
 | Opened | 1956-09-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-01-09 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -301,6 +329,7 @@ No pre-Broadway engagement recorded.
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Pat Gorman |
 | Performer | Bert May |
+| Performer | Pompoff, Thedy and Family |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -308,10 +337,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Jack Cathcart, Myron Roman |
 | conductor | Myron Roman |
 | lyricist | Kay Thompson |
 
@@ -319,12 +353,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Alton |
 | director (staging) | Robert Alton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | David Bines |
+| Miss Garland's Hair Styles | Ernest Adler |
 | lighting designer | David Bines |
 
 ## Producing and Management
@@ -343,6 +380,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Clown Costume | J Michael Travis |
+| Musical Arrangements | Roger Edens |
+| Production Supervisor | Sid Luft |
+| Special Lyrics | Kay Thompson, Roger Edens |
 | production supervisor | Sidney Luft |
 
 ## Box Office

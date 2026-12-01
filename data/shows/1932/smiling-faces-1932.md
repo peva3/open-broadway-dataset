@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1932-08-30"
       end: "1932-09-24"
@@ -359,6 +359,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Waiter; George Black"
+      performer: "Bradford Hatton"
+      person_id: "12599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monument Spleen"
+      performer: "Fred Stone"
+      person_id: "82707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Minister; Boy"
+      performer: "Rex Coover"
+      person_id: "92312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bishop; Boy"
+      performer: "Carl Duart"
+      person_id: "14261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bellhop; Boy"
+      performer: "Harold Offer"
+      person_id: "43391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Gangster; Boy"
+      performer: "Thomas Sternfeld"
+      person_id: "104764"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -379,6 +421,14 @@ people:
       role: "director (staging)"
       name: "RH Burnside"
       person_id: "90787"
+    - department: "direction"
+      role: "Staging"
+      name: "RH Burnside"
+      person_id: "90787"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Merriel Abbott"
+      person_id: "78284"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -387,10 +437,21 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew: []
   orchestra: []
   replacements: []
@@ -452,7 +513,7 @@ sources:
 
 # Smiling Faces
 
-*Original musical · opened 30 August 1932 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 30 August 1932 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -465,11 +526,12 @@ Smiling Faces is set at the home of Robert Bowington in Southampton, New York on
 | --- | --- |
 | Opened | 1932-08-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1932-09-24 |
 | Performances | 31 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -481,8 +543,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Bellhop | Harold Offer |
+| A Bellhop; Boy | Harold Offer |
 | A Bishop | Carl Duart |
+| A Bishop; Boy | Carl Duart |
 | A Gangster | Thomas Sternfeld |
+| A Gangster; Boy | Thomas Sternfeld |
+| A Minister; Boy | Rex Coover |
+| A Waiter; George Black | Bradford Hatton |
 | Amy Edwards | Hope Emerson |
 | Arthur Lawrence | Charles Collins |
 | Boy | Clark Leston |
@@ -514,6 +581,7 @@ No pre-Broadway engagement recorded.
 | Merriel Abbott Dancer | Rose Kirsner |
 | Mildred McKay | Doris Patston |
 | Monument Spleen | Fred Stone |
+| Monument Spleen | Fred Stone |
 | Peggy Post | Dorothy Stone |
 | Perkins | Boyd Davis |
 | Robert Bowington | Roy Royston |
@@ -534,6 +602,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -545,6 +617,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Merriel Abbott |
+| Staging | RH Burnside |
 | choreographer | Merriel Abbott |
 | director (staging) | RH Burnside |
 
@@ -552,6 +626,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -559,6 +635,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -573,6 +650,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Harry Clarke |
+| Lyrics | Mack Gordon |
+| Music | Harry Revel |
 | bookwriter | "i" Harry Clarke |
 
 ## Box Office

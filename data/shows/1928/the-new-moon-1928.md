@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-09-19"
-  closing: null
+  closing: "1929-12-14"
 counts:
   previews: null
   performances: 509
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1928-09-19"
-      end: null
+      end: "1929-12-14"
       note: null
   pre_broadway:
     flagged: false
@@ -709,6 +709,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Flower Girl"
+      performer: "Olga Albani"
+      person_id: "85716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Proprietor of the Tavern"
+      performer: "Daniel Barnes"
+      person_id: "20861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Spaniard; Ensemble"
+      performer: "Herman Belmonte"
+      person_id: "46775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julie"
+      performer: "Marie Callahan"
+      person_id: "73375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fouchette"
+      performer: "Thomas Dale"
+      person_id: "104413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Besac"
+      performer: "Lyle Evans"
+      person_id: "70339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marianne"
+      performer: "Evelyn Herbert"
+      person_id: "32903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phillippe"
+      performer: "William Oneal"
+      person_id: "111270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monsieur Beaunoir"
+      performer: "Pacie Ripple"
+      person_id: "86536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexander"
+      performer: "Gus Shy"
+      person_id: "42216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Dancers"
+      performer: "Ramon"
+      person_id: "pbp-ramon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Dancers"
+      performer: "Rosita"
+      person_id: "pbp-rosita"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Musicians"
+      performer: "Hernandez Brother Trio"
+      person_id: "pbp-hernandezbrothertrio"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elizabeth Taylor"
+      person_id: "29774"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -721,8 +819,24 @@ people:
       role: "composer"
       name: "Sigmund Romberg"
       person_id: "100216"
+    - department: "music"
+      role: "Musical Director"
+      name: "Al Goodman"
+      person_id: "1586"
+    - department: "music"
+      role: "Orchestration"
+      name: "Emil Gerstenberger"
+      person_id: "30584"
+    - department: "music"
+      role: "Orchestration"
+      name: "Al Goodman"
+      person_id: "1586"
     - department: "direction"
       role: "director"
+      name: "Bobby Connolly"
+      person_id: "12262"
+    - department: "direction"
+      role: "Musical Numbers Staging"
       name: "Bobby Connolly"
       person_id: "12262"
     - department: "design"
@@ -733,8 +847,22 @@ people:
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
+      name: "Laurence Schwab"
+      person_id: "65142"
+    - role: "Producer"
+      name: "Frank Mandel"
+      person_id: "35716"
+    - role: "Producer"
       name: "Laurence Schwab"
       person_id: "65142"
   crew: []
@@ -772,7 +900,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -798,7 +925,7 @@ sources:
 
 # The New Moon
 
-*Original musical · opened 19 September 1928 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 19 September 1928 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -811,12 +938,13 @@ It premiered in Philadelphia in 1927 and played on Broadway in 1928. It spawned 
 | --- | --- |
 | Opened | 1928-09-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-12-14 |
 | Performances | 509 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Imperial Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -828,6 +956,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Dancer | Edith Sheldon |
 | A Spaniard | Herman Belmonte |
+| A Spaniard; Ensemble | Herman Belmonte |
+| Alexander | Gus Shy |
+| Besac | Lyle Evans |
 | Captain Dejean | Lester Dorr |
 | Captain Paul Duval | Edward Nell Jr. |
 | Clotilde Lombaste | Esther Howard |
@@ -864,6 +995,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Dorothy Verlaine |
 | Ensemble | Dulcie Bond |
 | Ensemble | Edward Smythe |
+| Ensemble | Elizabeth Taylor |
 | Ensemble | "iii" Elizabeth Taylor |
 | Ensemble | Elmira Lane |
 | Ensemble | Ernest McChesney |
@@ -908,8 +1040,15 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rosalie Trego |
 | Ensemble | Ruth Grady |
 | Ensemble | Ruth Jennings |
+| Flower Girl | Olga Albani |
+| Fouchette | Thomas Dale |
 | Jacques | Earle Mitchell |
+| Julie | Marie Callahan |
+| Marianne | Evelyn Herbert |
+| Monsieur Beaunoir | Pacie Ripple |
 | One of The Dancers | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| One of the Dancers | Ramon |
+| One of the Dancers | Rosita |
 | Performer | Thomas Dale |
 | Performer | Daniel Barnes |
 | Performer | Evelyn Herbert |
@@ -920,8 +1059,11 @@ No pre-Broadway engagement recorded.
 | Performer | Olga Albani |
 | Performer | Pacie Ripple |
 | Phillippe | William O'Neal |
+| Phillippe | William Oneal |
+| Proprietor of the Tavern | Daniel Barnes |
 | Robert | Robert Halliday |
 | The Musicans | Hernadez Brother Trio |
+| The Musicians | Hernandez Brother Trio |
 | Vicomte Ribaud | Max Figman |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -930,10 +1072,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Al Goodman |
+| Orchestration | Al Goodman, Emil Gerstenberger |
 | composer | Sigmund Romberg |
 | orchestrator | Alfred Goodman |
 
@@ -941,12 +1089,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Numbers Staging | Bobby Connolly |
 | director | Bobby Connolly |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire |
+| Scenic Design | Donald Oenslager |
 | costume designer | Charles LeMaire |
 | scenic designer | Donald Oenslager |
 
@@ -954,6 +1105,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Frank Mandel, Laurence Schwab |
 | producer | Laurence Schwab |
 
 ## Stage Crew
@@ -968,6 +1120,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Frank Mandel, Laurence Schwab, Oscar Hammerstein II |
+| Lyrics | Oscar Hammerstein II |
+| Music | Sigmund Romberg |
 | bookwriter | Laurence Schwab |
 
 ## Box Office
@@ -989,7 +1144,6 @@ The republic flourishes under Robert's guidance, but Marianne, her pride hurt, a
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

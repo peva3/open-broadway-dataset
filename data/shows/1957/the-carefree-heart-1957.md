@@ -110,6 +110,7 @@ sources:
 | --- | --- |
 | Opened | 1957-09-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-10-26 |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -132,6 +133,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

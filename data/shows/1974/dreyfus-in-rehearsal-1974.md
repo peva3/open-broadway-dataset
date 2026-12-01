@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-10-15"
   opening: "1974-10-17"
   closing: "1974-10-26"
 counts:
-  previews: null
+  previews: 3
   performances: 12
   intermissions: 0
 runtime_minutes: null
@@ -128,12 +128,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Zina"
+      performer: "May Muth"
+      person_id: "77741"
+      covers: null
+      start: null
+      end: null
+    - character: "Arnold; Bronislaw; Mendl; Zalman"
+      performer: "Loney Lewis"
+      person_id: "68473"
+      covers: null
+      start: null
+      end: null
+    - character: "Myriam"
+      performer: "Ellen Sherman"
+      person_id: "30004"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Wasselbaum; Michael; Morris; Yanek"
+      performer: "Jerry Sroka"
+      person_id: "55027"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "direction"
+      role: "Director"
       name: "Garson Kanin"
       person_id: "37660"
     - department: "design"
@@ -148,11 +176,29 @@ people:
       role: "lighting designer"
       name: "Jennifer Tipton"
       person_id: "54612"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
   producers:
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
     - role: "associate producer"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
       name: "Jack Schlissel"
       person_id: "50635"
   crew:
@@ -162,6 +208,12 @@ people:
     - role: "production stage manager"
       name: "Murray Gitlin"
       person_id: "83035"
+    - role: "Production Stage Manager"
+      name: "Murray Gitlin"
+      person_id: "83035"
+    - role: "Stage Manager"
+      name: "May Muth"
+      person_id: "77741"
   orchestra: []
   replacements: []
 box_office:
@@ -193,12 +245,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -224,7 +273,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1974-10-17 |
-| Previewed from | — |
+| Previewed from | 1974-10-15 |
+| Previews | 3 |
 | Closed | 1974-10-26 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -259,7 +309,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arnold; Bronislaw; Mendl; Zalman | Loney Lewis | Understudy/Swing |
+| Dr. Wasselbaum; Michael; Morris; Yanek | Jerry Sroka | Understudy/Swing |
+| Myriam | Ellen Sherman | Understudy/Swing |
+| Zina | May Muth | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -269,12 +328,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Garson Kanin |
 | director | Garson Kanin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Lighting Design | Jennifer Tipton |
+| Scenic Design | Boris Aronson |
 | costume designer | Florence Klotz |
 | lighting designer | Jennifer Tipton |
 | scenic designer | Boris Aronson |
@@ -283,6 +346,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Jack Schlissel |
+| Press | Bud Westman |
+| Press Representative | Solters / Sabinson / Roskin Inc. |
+| Producer | David Merrick |
 | associate producer | Jack Schlissel |
 | press representative | Bud Westman |
 | producer | David Merrick |
@@ -291,6 +358,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Murray Gitlin |
+| Stage Manager | May Muth |
 | production stage manager | Murray Gitlin |
 | stage manager | May Muth |
 
@@ -302,6 +371,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Garson Kanin |
+| Translation Consultant | Daphne Swabey |
+| Writer | Jean Claude Grumberg |
 | playwright | Jean Claude Grumberg |
 
 ## Box Office
@@ -322,8 +394,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -331,7 +401,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

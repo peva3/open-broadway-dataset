@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "never-opened"
 dates:
-  preview_start: null
+  preview_start: "1976-07-07"
   opening: null
   closing: "1976-10-02"
 counts:
@@ -191,6 +191,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Empress Kilpatrick"
+      person_id: "pbp-empresskilpatrick"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -203,6 +210,14 @@ people:
       role: "conductor"
       name: "Glen Roven"
       person_id: "40935"
+    - department: "music"
+      role: "Musical Director"
+      name: "Norman Bergen"
+      person_id: "85360"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Norman Bergen"
+      person_id: "85360"
     - department: "direction"
       role: "choreographer"
       name: "Charles Augins"
@@ -211,6 +226,10 @@ people:
       role: "director"
       name: "Phil Oesterman"
       person_id: "89606"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Charles Augins"
+      person_id: "15914"
     - department: "design"
       role: "scenic designer"
       name: "Douglas W Schmidt"
@@ -219,6 +238,14 @@ people:
       role: "sound designer"
       name: "Peter Fitzgerald"
       person_id: "89144"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Duane F Mazey"
+      person_id: "25862"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Duane F Mazey"
+      person_id: "25862"
   producers: []
   crew:
     - role: "assistant stage manager"
@@ -228,6 +255,12 @@ people:
       name: "Duane F Mazey"
       person_id: "25862"
     - role: "stage manager"
+      name: "Robert Walter"
+      person_id: "94959"
+    - role: "Production Stage Manager"
+      name: "Duane F Mazey"
+      person_id: "25862"
+    - role: "Stage Manager"
       name: "Robert Walter"
       person_id: "94959"
   orchestra: []
@@ -267,7 +300,7 @@ flags:
   - "no-box-office"
 gaps:
   - "No opening date in the seed source."
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -304,7 +337,8 @@ The show was nominated for a Grammy Award in 1975 for Best Original Cast Album. 
 | Field | Value |
 | --- | --- |
 | Opened | unknown |
-| Previewed from | — |
+| Previewed from | 1976-07-07 |
+| Previews | unknown |
 | Closed | 1976-10-02 |
 | Performances | 128 |
 | Intermissions | 1 |
@@ -343,6 +377,7 @@ No pre-Broadway engagement recorded.
 | Performer | Pat Cleveland |
 | Performer | Paul Gillespie |
 | Performer | Rod R Neves |
+| Performer | Empress Kilpatrick |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -350,10 +385,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Norman Bergen |
+| Vocal Arrangements | Norman Bergen |
 | composer | Earl Wilson Jr. |
 | conductor | Glen Roven |
 
@@ -361,6 +402,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Charles Augins |
 | choreographer | Charles Augins |
 | director | Phil Oesterman |
 
@@ -368,6 +410,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Duane F Mazey |
+| Scenic Design | Duane F Mazey |
 | scenic designer | Douglas W Schmidt |
 | sound designer | Peter Fitzgerald |
 
@@ -375,6 +419,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Jay Kingwill |
+| Press | Saul Richman |
 | advertising | Great Scott Advertising |
 | general manager | Jay Kingwill |
 | general press representative | Saul Richman |
@@ -383,6 +429,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Duane F Mazey |
+| Stage Manager | Robert Walter |
 | assistant stage manager | Bob Blume |
 | production stage manager | Duane F Mazey |
 | stage manager | Robert Walter |
@@ -395,6 +443,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conducted | Glen Roven |
+| Costumes Supervisor | Douglas W Schmidt |
+| Lighting Supervisor | John Gleason |
+| Lyrics | Earl Wilson Jr. |
+| Music | Earl Wilson Jr. |
+| Music Contractor | Norman Bergen |
+| Set Supervisor | Douglas W Schmidt |
+| Technical Supervisor | Mitch Miller |
 | lighting supervisor | John Gleason |
 | music contractor | Norman Bergen |
 | technical supervisor | Mitch Miller |
@@ -419,7 +475,7 @@ No plot summary recorded.
 ## Data Gaps
 
 - No opening date in the seed source.
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

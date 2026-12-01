@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-11-11"
   opening: "2003-12-03"
   closing: "2004-10-31"
 counts:
-  previews: null
+  previews: 26
   performances: 360
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "2003-12-03"
       end: "2004-10-31"
@@ -37,12 +37,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Charlotte von Mahlsdorf, et al."
+      performer: "Jefferson Mays"
+      person_id: "54255"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Moisés Kaufman"
+      person_id: "81481"
+    - department: "direction"
+      role: "Director"
       name: "Moisés Kaufman"
       person_id: "81481"
     - department: "design"
@@ -69,6 +80,38 @@ people:
       role: "assistant scenic designer"
       name: "Shoko Kambara"
       person_id: "99984"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Janice Pytel"
+      person_id: "53001"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Sound Design"
+      name: "André Pluess"
+      person_id: "4826"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ben Sussman"
+      person_id: "9313"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Bender Dubiel"
+      person_id: "60286"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ted Sullivan"
+      person_id: "103288"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -79,6 +122,18 @@ people:
     - role: "producer (in association with)"
       name: "Playwrights Horizons"
       person_id: "90253"
+    - role: "Producer"
+      name: "David Richenthal"
+      person_id: "22200"
+    - role: "Producer"
+      name: "Anthony D Marshall"
+      person_id: "6155"
+    - role: "Producer"
+      name: "Charlene Marshall"
+      person_id: "pbp-charlenemarshall"
+    - role: "Producer"
+      name: "Delphi Productions"
+      person_id: "22899"
   crew:
     - role: "production stage manager"
       name: "\"Spook\" Andrea Testani"
@@ -86,6 +141,15 @@ people:
     - role: "assistant stage manager"
       name: "Thea Bradshaw Gillies"
       person_id: "103964"
+    - role: "Production Stage Manager"
+      name: "Andrea J Testani"
+      person_id: "4585"
+    - role: "Assistant Stage Manager"
+      name: "Thea Bradshaw Scott"
+      person_id: "103965"
+    - role: "Production Stage Manager"
+      name: "Nancy Harrington"
+      person_id: "83494"
   orchestra: []
   replacements: []
 box_office:
@@ -429,7 +493,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
@@ -458,7 +521,7 @@ sources:
 
 # I Am My Own Wife
 
-*Original play · opened 03 December 2003 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 03 December 2003 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -470,12 +533,13 @@ With his play I Am My Own Wife, Wright tied in with the film I Am My Own Woman b
 | Field | Value |
 | --- | --- |
 | Opened | 2003-12-03 |
-| Previewed from | — |
+| Previewed from | 2003-11-11 |
+| Previews | 26 |
 | Closed | 2004-10-31 |
 | Performances | 360 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -487,12 +551,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Charlotte von Mahlsdorf | Jefferson Mays |
+| Charlotte von Mahlsdorf, et al. | Jefferson Mays |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -502,12 +571,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Moisés Kaufman |
 | director | Moisés Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Ted Sullivan |
+| Assistant Scenic Designer | Shoko Kambara |
+| Associate Sound Designer | Josh Bender Dubiel |
+| Costume Design | Janice Pytel |
+| Lighting Design | David Lander |
+| Scenic Design | Derek McLane |
+| Sound Design | André Pluess, Ben Sussman |
 | assistant scenic designer | Shoko Kambara |
 | associate sound designer | Josh Bender Dubiel |
 | costume designer | Janice Pytel |
@@ -519,6 +596,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | James Lawson |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg, Rick Miramontez, Tom D'Ambrosio |
+| Producer | Anthony D Marshall, Charlene Marshall, David Richenthal, Delphi Productions |
 | advertising | Inc. Spotco |
 | company manager | James Lawson |
 | general manager | Niko Associates |
@@ -529,6 +612,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Thea Bradshaw Scott |
+| Production Stage Manager | Andrea J Testani, Nancy Harrington |
 | assistant stage manager | Thea Bradshaw Gillies |
 | production stage manager | "Spook" Andrea Testani |
 
@@ -540,6 +625,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Consultant/Translator | Jeffrey Schneider |
+| In Association with | Playwrights Horizons |
+| Playwright | Doug Wright |
+| Technical Supervisor | Arthur P Siccardi |
 | artistic consultant | Susan Lyons |
 | playwright | Doug Wright |
 | production supervisor | Arthur Siccardi |
@@ -585,7 +674,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.

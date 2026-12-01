@@ -107,28 +107,96 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Sally Forrest"
+      person_id: "pbp-sallyforrest"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Sherman"
+      performer: "Thomas Ewell"
+      person_id: "104450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eddie Albert"
+      person_id: "26683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eddie Bracken"
+      person_id: "26694"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Roland Hass Orchestra Conductor"
+      name: "Gleb Yellin"
+      person_id: "40906"
+    - department: "music"
+      role: "Composer and Arrangements of Incidental Music"
+      name: "Dana Suesse"
+      person_id: "20818"
     - department: "direction"
       role: "director"
+      name: "John Gerstad"
+      person_id: "57545"
+    - department: "direction"
+      role: "Director"
       name: "John Gerstad"
       person_id: "57545"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
       name: "Elliott Nugent"
       person_id: "30081"
+    - role: "Producer"
+      name: "Elliott Nugent"
+      person_id: "30081"
+    - role: "Producer"
+      name: "Courtney Burr"
+      person_id: "19901"
   crew:
     - role: "stage manager"
       name: "Pat Fowler"
       person_id: "86794"
+    - role: "Stage Manager"
+      name: "Charles Durand"
+      person_id: "16204"
+    - role: "Stage Manager"
+      name: "Pat Fowler"
+      person_id: "86794"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Joseph Leon"
+      person_id: "59762"
+      character: "Dr. Brubaker"
+    - role: "Replacement Performer"
+      name: "Paulette Girard"
+      person_id: "88204"
+      character: "Marie What-Ever-Her-Name-Was"
 box_office:
   source: null
   first_week: null
@@ -216,6 +284,7 @@ The play was filmed in 1955 as The Seven Year Itch, directed and co-written by B
 | --- | --- |
 | Opened | 1952-11-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-08-13 |
 | Performances | 1,141 |
 | Intermissions | 0 |
@@ -236,12 +305,16 @@ No pre-Broadway engagement recorded.
 | Helen Sherman | Neva Patterson |
 | Marie What-Ever-Her-Name-Was | Irene Moore |
 | Miss Morris | Marilyn Clark |
+| Richard Sherman | Thomas Ewell |
 | Richard Sherman | Tom Ewell |
 | Ricky | Johnny Klein |
 | The Girl | Vanessa Brown |
 | The Voice of Richard's Conscience | George Ives |
 | The Voice of The Girl's Conscience | Pat Fowler |
 | Tom Mackenzie | George Keane |
+| Unnamed role | Eddie Albert |
+| Unnamed role | Eddie Bracken |
+| Unnamed role | Sally Forrest |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -249,26 +322,43 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Brubaker | Joseph Leon | Replacement Performer |
+| Marie What-Ever-Her-Name-Was | Paulette Girard | Replacement Performer |
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer and Arrangements of Incidental Music | Dana Suesse |
+| Roland Hass Orchestra Conductor | Gleb Yellin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | John Gerstad |
 | director | John Gerstad |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John H Potter |
+| General Manager | Richard E French |
+| Press Representative | Marian Byram, Phyllis Perlman |
+| Producer | Courtney Burr, Elliott Nugent |
 | company manager | John H Potter |
 | general manager | Richard E French |
 | press representative | Phyllis Perlman |
@@ -278,6 +368,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Charles Durand, Pat Fowler |
 | stage manager | Pat Fowler |
 
 ## Orchestra
@@ -288,6 +379,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Assistant | Gertrude Appelbaum |
+| Production Supervisor | Elliott Nugent |
+| Writer | George Axelrod |
 | assistant to mr. fox | Margery Quitzau |
 | playwright | George Axelrod |
 | production assistant | Gertrude Appelbaum |

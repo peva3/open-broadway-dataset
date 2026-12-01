@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-12-23"
   opening: "1975-01-07"
   closing: "1977-08-07"
 counts:
@@ -269,7 +269,153 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Corporal; Ensemble"
+      performer: "Gary Harger"
+      person_id: "37711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Confederate Sniper"
+      performer: "Craig Lucas"
+      person_id: "19977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Marauder"
+      performer: "Gene Masoner"
+      person_id: "37989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Engineer"
+      performer: "Ed Preble"
+      person_id: "26616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol; Ensemble"
+      performer: "Casper Roos"
+      person_id: "15258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lieutenant"
+      performer: "Marshall Thomas"
+      person_id: "75004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Byrd; Tinkham"
+      performer: "Charles Welch"
+      person_id: "17136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joe Howard"
+      person_id: "56347"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; John; Nathan"
+      performer: "Matt Gavin"
+      person_id: "76582"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenny"
+      performer: "Betsy Beard"
+      person_id: "10377"
+      covers: null
+      start: null
+      end: null
+    - character: "Lieutenant"
+      performer: "Tedd Carrere"
+      person_id: "103318"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne"
+      performer: "Kay Coleman"
+      person_id: "62821"
+      covers: null
+      start: null
+      end: null
+    - character: "Corporal; Henry; John"
+      performer: "Robert Johanson"
+      person_id: "94312"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry; Nathan"
+      performer: "Craig Lucas"
+      person_id: "19977"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacob"
+      performer: "Gene Masoner"
+      person_id: "37989"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Anderson"
+      performer: "Edward Penn"
+      person_id: "28202"
+      covers: null
+      start: null
+      end: null
+    - character: "Reverend Byrd; Tinkham"
+      performer: "Ed Preble"
+      person_id: "26616"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert"
+      performer: "Jeffrey Rea"
+      person_id: "54336"
+      covers: null
+      start: null
+      end: null
+    - character: "Sergeant Johnson"
+      performer: "Casper Roos"
+      person_id: "15258"
+      covers: null
+      start: null
+      end: null
+    - character: "Sam"
+      performer: "Robert Rosen"
+      person_id: "94754"
+      covers: null
+      start: null
+      end: null
+    - character: "Carol"
+      performer: "J Kevin Scannell"
+      person_id: "49578"
+      covers: null
+      start: null
+      end: null
+    - character: "Engineer; Marauder"
+      performer: "E Allen Stevens"
+      person_id: "26032"
+      covers: null
+      start: null
+      end: null
+    - character: "James"
+      performer: "Marshall Thomas"
+      person_id: "75004"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -297,10 +443,34 @@ people:
       role: "dance music arranger"
       name: "Russell Warner"
       person_id: "97010"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lynn Crigler"
+      person_id: "70421"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Richard Hayman"
+      person_id: "92806"
+    - department: "music"
+      role: "Composer"
+      name: "Gary Geld"
+      person_id: "37699"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "choreographer"
       name: "\"i\" Robert Tucker"
       person_id: "94910"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Rose"
+      person_id: "89832"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Tucker"
+      person_id: "94909"
     - department: "design"
       role: "scenic designer"
       name: "C Murawski"
@@ -317,10 +487,39 @@ people:
       role: "hair designer"
       name: "Werner Sherer"
       person_id: "109731"
+    - department: "design"
+      role: "Scenic Design"
+      name: "C Murawski"
+      person_id: "13804"
+    - department: "design"
+      role: "Costume Design"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Costume Design"
+      name: "Winn Morton"
+      person_id: "111991"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Hair Design"
+      name: "Werner Sherer"
+      person_id: "109731"
   producers:
     - role: "producer"
       name: "Gloria Sher"
       person_id: "41134"
+    - role: "Producer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - role: "Producer"
+      name: "Gloria Hope Sher"
+      person_id: "41080"
+    - role: "Producer"
+      name: "Louis K Sher"
+      person_id: "69145"
   crew:
     - role: "stage manager"
       name: "Arturo E Porazzi"
@@ -331,8 +530,145 @@ people:
     - role: "production stage manager"
       name: "Steve Zweigbaum"
       person_id: "101613"
+    - role: "Production Stage Manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "Stage Manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "Assistant Stage Manager"
+      name: "Sherry Lambert"
+      person_id: "99822"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Barbara Marineau"
+      person_id: "8309"
+      character: "Anne"
+    - role: "Replacement Performer"
+      name: "William Chapman"
+      person_id: "110381"
+      character: "Charlie Anderson"
+    - role: "Replacement Performer"
+      name: "Casper Roos"
+      person_id: "15258"
+      character: "Charlie Anderson; Charlie Anderson; Reverend Byrd"
+    - role: "Replacement Performer"
+      name: "Robert Johanson"
+      person_id: "94312"
+      character: "Confederate Sniper; Nathan"
+    - role: "Replacement Performer"
+      name: "James Bryan"
+      person_id: "pbp-jamesbryan"
+      character: "Engineer"
+    - role: "Replacement Performer"
+      name: "E Allen Stevens"
+      person_id: "26032"
+      character: "Engineer; Tinkham"
+    - role: "Replacement Performer"
+      name: "Timothy Wallace"
+      person_id: "105111"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Dennis Cooley"
+      person_id: "23017"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Martin Walsh"
+      person_id: "75388"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kathleen Gordon"
+      person_id: "pbp-kathleengordon"
+      character: "Ensemble; Anne"
+    - role: "Replacement Performer"
+      name: "Mark Zimmerman"
+      person_id: "74853"
+      character: "Ensemble; James"
+    - role: "Replacement Performer"
+      name: "Suzy Brabeau"
+      person_id: "pbp-suzybrabeau"
+      character: "Ensemble; Jenny"
+    - role: "Replacement Performer"
+      name: "Richard Flanders"
+      person_id: "pbp-richardflanders"
+      character: "Ensemble; Tinkham; Sam"
+    - role: "Replacement Performer"
+      name: "Brent Carter"
+      person_id: "12754"
+      character: "Gabriel"
+    - role: "Replacement Performer"
+      name: "Christopher Blount"
+      person_id: "18018"
+      character: "Gabriel"
+    - role: "Replacement Performer"
+      name: "David Vann"
+      person_id: "pbp-davidvann"
+      character: "Gabriel"
+    - role: "Replacement Performer"
+      name: "Donny Cooper"
+      person_id: "pbp-donnycooper"
+      character: "Gabriel"
+    - role: "Replacement Performer"
+      name: "Tony Holmes"
+      person_id: "pbp-tonyholmes"
+      character: "Gabriel"
+    - role: "Replacement Performer"
+      name: "Roger Berdahl"
+      person_id: "95352"
+      character: "Jacob"
+    - role: "Replacement Performer"
+      name: "Paul Myrvold"
+      person_id: "87864"
+      character: "James"
+    - role: "Replacement Performer"
+      name: "Wayne Hudgins"
+      person_id: "pbp-waynehudgins"
+      character: "James"
+    - role: "Replacement Performer"
+      name: "Emily Bindiger"
+      person_id: "30670"
+      character: "Jenny"
+    - role: "Replacement Performer"
+      name: "Maureen Silliman"
+      person_id: "77090"
+      character: "Jenny"
+    - role: "Replacement Performer"
+      name: "Gene Masoner"
+      person_id: "37989"
+      character: "Lieutenant"
+    - role: "Replacement Performer"
+      name: "Joe Howard"
+      person_id: "56347"
+      character: "Marauder"
+    - role: "Replacement Performer"
+      name: "Craig Lucas"
+      person_id: "19977"
+      character: "Nathan"
+    - role: "Replacement Performer"
+      name: "Kevin Wilson"
+      person_id: "63728"
+      character: "Nathan"
+    - role: "Replacement Performer"
+      name: "Philip Carling"
+      person_id: "89679"
+      character: "Reverend Byrd"
+    - role: "Replacement Performer"
+      name: "Gibby Gibson"
+      person_id: "40420"
+      character: "Robert"
+    - role: "Replacement Performer"
+      name: "Mark Perman"
+      person_id: "74760"
+      character: "Robert"
+    - role: "Replacement Performer"
+      name: "Steve Grober"
+      person_id: "pbp-stevegrober"
+      character: "Robert"
+    - role: "Replacement Performer"
+      name: "Marshall Thomas"
+      person_id: "75004"
+      character: "Sergeant Johnson"
 box_office:
   source: null
   first_week: null
@@ -408,7 +744,7 @@ awards:
     result: "nominated"
     recipient: "Robert Tucker"
     recipient_type: "person"
-    person_id: null
+    person_id: "94909"
     productions:
       - "Shenandoah"
     production_ids:
@@ -452,11 +788,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -492,7 +826,8 @@ Shenandoah is a 1974 musical with music by Gary Geld, lyrics by Peter Udell, and
 | Field | Value |
 | --- | --- |
 | Opened | 1975-01-07 |
-| Previewed from | — |
+| Previewed from | 1974-12-23 |
+| Previews | unknown |
 | Closed | 1977-08-07 |
 | Performances | 1,050 |
 | Intermissions | 1 |
@@ -510,7 +845,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anne | Donna Theodore |
 | Anne | Kay Coleman |
+| Carol; Ensemble | Casper Roos |
 | Charlie Anderson | John Cullum |
+| Corporal; Ensemble | Gary Harger |
+| Engineer | Ed Preble |
 | Ensemble | Stephen Dubov |
 | Ensemble | Tedd Carrere |
 | Ensemble | Brian James |
@@ -522,9 +860,13 @@ No pre-Broadway engagement recorded.
 | Ensemble | Gary Harger |
 | Ensemble | J Kevin Scannell |
 | Ensemble | Jack Starkey |
+| Ensemble | Joe Howard |
 | Ensemble | Paul Myrvold |
 | Ensemble | Robert Johanson |
 | Ensemble | Sherry Lambert |
+| Ensemble; Confederate Sniper | Craig Lucas |
+| Ensemble; Lieutenant | Marshall Thomas |
+| Ensemble; Marauder | Gene Masoner |
 | Gabriel | Brent Carter |
 | Gabriel | Chip Ford |
 | Henry | Robert Rosen |
@@ -538,6 +880,7 @@ No pre-Broadway engagement recorded.
 | Nathan | Jordan Suffin |
 | Performer | Matt Gavin |
 | Reverend Byrd | Charles Welch |
+| Reverend Byrd; Tinkham | Charles Welch |
 | Robert | Jeffrey Rea |
 | Robert | Joseph Shapiro |
 | Sam | Gordan Halliday |
@@ -547,12 +890,69 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anne | Kay Coleman | Understudy/Swing |
+| Carol | J Kevin Scannell | Understudy/Swing |
+| Charlie Anderson | Edward Penn | Understudy/Swing |
+| Corporal; Henry; John | Robert Johanson | Understudy/Swing |
+| Engineer; Marauder | E Allen Stevens | Understudy/Swing |
+| Henry; Nathan | Craig Lucas | Understudy/Swing |
+| Jacob | Gene Masoner | Understudy/Swing |
+| James | Marshall Thomas | Understudy/Swing |
+| Jenny | Betsy Beard | Understudy/Swing |
+| Lieutenant | Tedd Carrere | Understudy/Swing |
+| Reverend Byrd; Tinkham | Ed Preble | Understudy/Swing |
+| Robert | Jeffrey Rea | Understudy/Swing |
+| Sam | Robert Rosen | Understudy/Swing |
+| Sergeant Johnson | Casper Roos | Understudy/Swing |
+| Swing; John; Nathan | Matt Gavin | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anne | Barbara Marineau | Replacement Performer |
+| Charlie Anderson | William Chapman | Replacement Performer |
+| Charlie Anderson; Charlie Anderson; Reverend Byrd | Casper Roos | Replacement Performer |
+| Confederate Sniper; Nathan | Robert Johanson | Replacement Performer |
+| Engineer | James Bryan | Replacement Performer |
+| Engineer; Tinkham | E Allen Stevens | Replacement Performer |
+| Ensemble | Timothy Wallace | Replacement Performer |
+| Ensemble | Dennis Cooley | Replacement Performer |
+| Ensemble | Martin Walsh | Replacement Performer |
+| Ensemble; Anne | Kathleen Gordon | Replacement Performer |
+| Ensemble; James | Mark Zimmerman | Replacement Performer |
+| Ensemble; Jenny | Suzy Brabeau | Replacement Performer |
+| Ensemble; Tinkham; Sam | Richard Flanders | Replacement Performer |
+| Gabriel | Brent Carter | Replacement Performer |
+| Gabriel | Christopher Blount | Replacement Performer |
+| Gabriel | David Vann | Replacement Performer |
+| Gabriel | Donny Cooper | Replacement Performer |
+| Gabriel | Tony Holmes | Replacement Performer |
+| Jacob | Roger Berdahl | Replacement Performer |
+| James | Paul Myrvold | Replacement Performer |
+| James | Wayne Hudgins | Replacement Performer |
+| Jenny | Emily Bindiger | Replacement Performer |
+| Jenny | Maureen Silliman | Replacement Performer |
+| Lieutenant | Gene Masoner | Replacement Performer |
+| Marauder | Joe Howard | Replacement Performer |
+| Nathan | Craig Lucas | Replacement Performer |
+| Nathan | Kevin Wilson | Replacement Performer |
+| Reverend Byrd | Philip Carling | Replacement Performer |
+| Robert | Gibby Gibson | Replacement Performer |
+| Robert | Mark Perman | Replacement Performer |
+| Robert | Steve Grober | Replacement Performer |
+| Sergeant Johnson | Marshall Thomas | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Richard Hayman |
+| Composer | Gary Geld |
+| Music Orchestrations | Don Walker |
+| Musical Director | Lynn Crigler |
 | associate conductor | Richard Hayman |
 | composer | Gary Geld |
 | dance music arranger | Russell Warner |
@@ -564,12 +964,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Tucker |
+| Director | Philip Rose |
 | choreographer | "i" Robert Tucker |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Pearl Somner, Winn Morton |
+| Hair Design | Werner Sherer |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | C Murawski |
 | costume designer | Pearl Somner |
 | hair designer | Werner Sherer |
 | lighting designer | Thomas Skelton |
@@ -579,6 +985,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Casting | Lynda Watson |
+| General Manager | Helen Richards |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Leo Stern |
+| Producer | Gloria Hope Sher, Louis K Sher, Philip Rose |
 | advertising | Matthew Serino |
 | assistant to general manager | Steven Suskin |
 | casting | Lynda Watson |
@@ -591,6 +1003,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Sherry Lambert |
+| Production Stage Manager | Steven Zweigbaum |
+| Stage Manager | Arturo E Porazzi |
 | assistant stage manager | Sherry Lambert |
 | production stage manager | Steve Zweigbaum |
 | stage manager | Arturo E Porazzi |
@@ -603,6 +1018,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on an original screenplay | James Lee Barrett |
+| Book | James Lee Barrett, Peter Udell, Philip Rose |
+| Conducted | Lynn Crigler |
+| Dance Arrangements | Russell Warner |
+| Lyrics | Peter Udell |
+| Original Presenter | The Goodspeed Opera House |
 | source material (based on screenplay) | James Lee Barrett |
 
 ## Box Office
@@ -634,14 +1055,13 @@ Charlie Anderson, a widower, lives with his large family in the Shenandoah Valle
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

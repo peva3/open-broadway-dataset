@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-05-05"
   opening: "1978-05-14"
   closing: "1978-06-04"
 counts:
@@ -170,7 +170,144 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Kate Rushton, agency vice-president"
+      performer: "Susan Bigelow"
+      person_id: "102033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Fortune, advertising copy chief; Marco Camerone, hockey player"
+      performer: "Steven Boockvor"
+      person_id: "101628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Booker Page, seaman; Herb Rosen, corporate executive"
+      performer: "Rex Everhart"
+      person_id: "92318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anthony Palazzo, stonemason; Joe Zutty, retired shipping clerk"
+      performer: "Arny Freeman"
+      person_id: "6764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bud Jonas, football coach; Frank Decker, interstate trucker"
+      performer: "Bob Gunton"
+      person_id: "12012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benny Blue, bar pianist; Brett Meyer, boxboy; Charlie Blossom, copy boy"
+      performer: "David Patrick Kelly"
+      person_id: "22122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara Herrick, agency vice president; Cathleen Moran, hospital aide; Sharon Atkins, receptionist"
+      performer: "Robin Lamont"
+      person_id: "95150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conrad Swibel, gas meter reader; Ralph Werner, tie salesman; Tim Devlin, salesman; Tom Patrick, fireman"
+      performer: "Matt Landers"
+      person_id: "76595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fran Swenson, hotel switchboard operator; Grace Clements, millworker; Lucille Page, seaman's wife; Rose Hoffman, teacher"
+      performer: "Bobo Lewis"
+      person_id: "12357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nora Watson, editor; Roberta Victor, call girl"
+      performer: "Patti LuPone"
+      person_id: "87355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave McCormick, interstate trucker; Emilio Hernandez, migrant worker"
+      performer: "Joe Mantegna"
+      person_id: "56399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babe Secoli, supermarket checker; Delores Dante, waitress; Terry Mason, stewardess"
+      performer: "Lenora Nemetz"
+      person_id: "65993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Rushton, newsboy"
+      performer: "Matt McGrath"
+      person_id: "76607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al Calinda, parking lot attendant; Will Robinson, bus driver"
+      performer: "David Langston Smyrl"
+      person_id: "21957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike LeFevre, steelworker"
+      performer: "Brad Sullivan"
+      person_id: "12587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diane Wilson, secretary; Heather Lamb, telephone operator; JoAnne Robinson, bus driver's wife; Maggie Holmes, cleaning woman"
+      performer: "Lynne Thigpen"
+      person_id: "70520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carla Devlin, salesman's wife; Jill Torrance, model"
+      performer: "Terri Treas"
+      person_id: "103507"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby for the Company"
+      performer: "Hank Brunjes"
+      person_id: "43044"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby for the Company"
+      performer: "James Congdon"
+      person_id: "51349"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby for the Company"
+      performer: "Marilyn Cooper"
+      person_id: "73822"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -190,6 +327,26 @@ people:
       role: "vocal music arranger"
       name: "Stephen Reinhardt"
       person_id: "101386"
+    - department: "music"
+      role: "Musical Director"
+      name: "Stephen Reinhardt"
+      person_id: "101386"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Kenneth Bichel"
+      person_id: "63285"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Kirk Nurock"
+      person_id: "63931"
+    - department: "music"
+      role: "Dance and Incidental Music"
+      name: "Michele Brourman"
+      person_id: "pbp-michelebrourman"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Stephen Reinhardt"
+      person_id: "101386"
     - department: "direction"
       role: "associate director"
       name: "Nina Faso"
@@ -198,6 +355,22 @@ people:
       role: "director"
       name: "Stephen Schwartz"
       person_id: "101397"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Schwartz"
+      person_id: "101397"
+    - department: "direction"
+      role: "Dances and Musical Staging"
+      name: "Onna White"
+      person_id: "86080"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Nina Faso"
+      person_id: "84924"
+    - department: "direction"
+      role: "Associate to the Choreographer"
+      name: "Martin Allen"
+      person_id: "75207"
     - department: "design"
       role: "scenic designer"
       name: "David Mitchell"
@@ -222,6 +395,46 @@ people:
       role: "associate lighting designer"
       name: "Shirley Prendergast"
       person_id: "99946"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Marjorie Slaiman"
+      person_id: "74494"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair Design"
+      name: "Hector Garcia"
+      person_id: "44905"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Shirley Prendergast"
+      person_id: "99946"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Victor Capecce"
+      person_id: "pbp-victorcapecce"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Lawrence Miller"
+      person_id: "65356"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Patricia Woodbridge"
+      person_id: "87131"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Whitney Blausen"
+      person_id: "109802"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -232,6 +445,15 @@ people:
     - role: "producer (in association with)"
       name: "Joseph Harris"
       person_id: "59656"
+    - role: "Producer"
+      name: "Stephen R. Friedman"
+      person_id: "pbp-stephenrfriedman"
+    - role: "Producer"
+      name: "Irwin Meyer"
+      person_id: "48836"
+    - role: "Associate Producer"
+      name: "Joseph Harris"
+      person_id: "59656"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
@@ -239,6 +461,15 @@ people:
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
+      name: "Ruth E Rinklin"
+      person_id: "97133"
+    - role: "Stage Manager"
+      name: "Richard Elkow"
+      person_id: "92689"
   orchestra: []
   replacements: []
 box_office:
@@ -360,11 +591,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -401,7 +630,8 @@ The musical is based on the Studs Terkel book Working: People Talk About What Th
 | Field | Value |
 | --- | --- |
 | Opened | 1978-05-14 |
-| Previewed from | — |
+| Previewed from | 1978-05-05 |
+| Previews | unknown |
 | Closed | 1978-06-04 |
 | Performances | 24 |
 | Intermissions | 1 |
@@ -417,16 +647,33 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Al Calinda, parking lot attendant; Will Robinson, bus driver | David Langston Smyrl |
 | Anthony Palazzo | Arny Freeman |
+| Anthony Palazzo, stonemason; Joe Zutty, retired shipping clerk | Arny Freeman |
+| Babe Secoli, supermarket checker; Delores Dante, waitress; Terry Mason, stewardess | Lenora Nemetz |
+| Barbara Herrick, agency vice president; Cathleen Moran, hospital aide; Sharon Atkins, receptionist | Robin Lamont |
+| Benny Blue, bar pianist; Brett Meyer, boxboy; Charlie Blossom, copy boy | David Patrick Kelly |
+| Booker Page, seaman; Herb Rosen, corporate executive | Rex Everhart |
 | Brett Meyer | David Patrick Kelly |
+| Bud Jonas, football coach; Frank Decker, interstate trucker | Bob Gunton |
 | Carla Devlin | Terri Treas |
+| Carla Devlin, salesman's wife; Jill Torrance, model | Terri Treas |
+| Conrad Swibel, gas meter reader; Ralph Werner, tie salesman; Tim Devlin, salesman; Tom Patrick, fireman | Matt Landers |
+| Dave McCormick, interstate trucker; Emilio Hernandez, migrant worker | Joe Mantegna |
+| Diane Wilson, secretary; Heather Lamb, telephone operator; JoAnne Robinson, bus driver's wife; Maggie Holmes, cleaning woman | Lynne Thigpen |
 | Emilio Hernandez | Joe Mantegna |
+| Fran Swenson, hotel switchboard operator; Grace Clements, millworker; Lucille Page, seaman's wife; Rose Hoffman, teacher | Bobo Lewis |
 | Herb Rosen | Rex Everhart |
 | John Fortune | Steven Boockvor |
+| John Fortune, advertising copy chief; Marco Camerone, hockey player | Steven Boockvor |
 | John Rushton | Matthew McGrath |
+| John Rushton, newsboy | Matt McGrath |
+| Kate Rushton, agency vice-president | Susan Bigelow |
 | Maggie Holmes | Lynne Thigpen |
 | Mike LeFevre | Brad Sullivan |
+| Mike LeFevre, steelworker | Brad Sullivan |
 | Nora Watson | Patti LuPone |
+| Nora Watson, editor; Roberta Victor, call girl | Patti LuPone |
 | Performer | Susan Bigelow |
 | Performer | Bob Gunton |
 | Performer | Lenora Nemetz |
@@ -442,12 +689,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby for the Company | Hank Brunjes | Understudy/Swing |
+| Standby for the Company | James Congdon | Understudy/Swing |
+| Standby for the Company | Marilyn Cooper | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Kenneth Bichel |
+| Dance and Incidental Music | Michele Brourman |
+| Musical Director | Stephen Reinhardt |
+| Orchestrations | Kirk Nurock |
+| Vocal Arrangements | Stephen Reinhardt |
 | assistant conductor | Kenneth Bichel |
 | lyricist | James Taylor |
 | orchestrator | Kirk Nurock |
@@ -457,6 +717,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Nina Faso |
+| Associate to the Choreographer | Martin Allen |
+| Dances and Musical Staging | Onna White |
+| Director | Stephen Schwartz |
 | associate director | Nina Faso |
 | director | Stephen Schwartz |
 
@@ -464,6 +728,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Costume Designer | Whitney Blausen |
+| Assistant to the Scenic Designer | Lawrence Miller, Patricia Woodbridge, Victor Capecce |
+| Associate Lighting Design | Shirley Prendergast |
+| Costume Design | Marjorie Slaiman |
+| Hair Design | Hector Garcia |
+| Lighting Design | Ken Billington |
+| Scenic Design | David Mitchell |
+| Sound Design | Jack Mann |
 | associate lighting designer | Shirley Prendergast |
 | costume designer | Marjorie Slaiman |
 | hair designer | Hector Garcia |
@@ -475,6 +747,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate Producer | Joseph Harris |
+| Casting | Scott Rudin |
+| Company Manager | Douglas C Baker |
+| General Manager | Gatchell &amp; Neufeld, Ltd., Peter Neufeld, R. Tyler Gatchell, Jr. |
+| General Press Representative | Betty Lee Hunt, Hunt / Pucci Associates, Maria Cristina Pucci |
+| Producer | Irwin Meyer, Stephen R. Friedman |
 | advertising | Ash  LeDonne |
 | casting | Scott Rudin |
 | company manager | Douglas C Baker |
@@ -488,6 +767,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Richard Elkow, Ruth E Rinklin |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
 
@@ -499,6 +780,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptor | Stephen Schwartz |
+| Additional Spanish lyrics | Graciela Daniele, Matt Landers |
+| Assistant to Gatchell & Neufeld | Steven H David |
+| Dance Captain | Steven Boockvor |
+| From the book by | Studs Terkel |
+| Music Preparation Supervisor | Al Miller, Mathilde Pincus |
+| Musical Coordinator | Earl Shendell |
+| Original Presenter | The Goodman Theatre |
+| Original Songs | Craig Carnelia, James Taylor, Mary Rodgers, Micki Grant, Stephen Schwartz, Susan Birkenhead |
+| Production Photographer | Roger Greenawalt |
+| Technical Coordinator | Arthur P Siccardi |
 | associate to ms. white | Martin Allen |
 | dance captain | Steven Boockvor |
 | musical coordinator | Earl Shendell |
@@ -538,14 +830,13 @@ Anthony Coelho likes his job because in a hundred years people will still see hi
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

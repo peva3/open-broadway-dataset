@@ -37,12 +37,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "John Gielgud"
+      person_id: "100351"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "design"
       role: "lighting designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ben Edwards"
       person_id: "9169"
   producers:
@@ -58,8 +69,20 @@ people:
     - role: "producer (in association with)"
       name: "Tennent Productions Ltd"
       person_id: "103404"
+    - role: "Producer"
+      name: "Jerry Leider"
+      person_id: "54964"
+    - role: "Associate Producer"
+      name: "Bret Adams"
+      person_id: "pbp-bretadams"
+    - role: "Associate Producer"
+      name: "Sanford Leigh"
+      person_id: "98574"
   crew:
     - role: "stage manager"
+      name: "David Haber"
+      person_id: "21813"
+    - role: "Stage Manager"
       name: "David Haber"
       person_id: "21813"
   orchestra: []
@@ -125,6 +148,7 @@ sources:
 | --- | --- |
 | Opened | 1958-12-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-01-31 |
 | Performances | 40 |
 | Intermissions | 0 |
@@ -141,12 +165,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Performer | John Gielgud |
+| Performer | John Gielgud |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -160,12 +189,18 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ben Edwards |
 | lighting designer | Ben Edwards |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Bret Adams, Sanford Leigh |
+| Company Manager | Clifford Hayman |
+| General Manager | Elias Goldin |
+| Press Representative | David Powers, Harvey B Sabinson, Ted Goldsmith |
+| Producer | Jerry Leider |
 | assistant to the producer | Robert Schear |
 | associate producer | Sanford Leigh |
 | company manager | Clifford Hayman |
@@ -178,6 +213,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | David Haber |
 | stage manager | David Haber |
 
 ## Orchestra
@@ -188,6 +224,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association With | Tennent Productions Ltd |
+| Scenes and sonnets | William Shakespeare |
+| Scenes and sonnets from the "Shakespeare Anthology" of | George Rylands |
 | playwright | William Shakespeare |
 
 ## Box Office

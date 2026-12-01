@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-03-30"
-  closing: null
+  closing: "1937-04-10"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "National Theatre"
       city: "New York"
       start: "1937-03-30"
-      end: null
+      end: "1937-04-10"
       note: null
   pre_broadway:
     flagged: false
@@ -188,8 +188,16 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Antoinette Perry"
+      person_id: "pbp-antoinetteperry"
     - department: "design"
       role: "scenic designer"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
       name: "John Root"
       person_id: "58457"
   producers:
@@ -199,6 +207,12 @@ people:
     - role: "producer"
       name: "Brock Pemberton"
       person_id: "13045"
+    - role: "Producer"
+      name: "Brock Pemberton"
+      person_id: "13045"
+    - role: "Associated Producer"
+      name: "The Theatre Foundation of America"
+      person_id: "pbp-thetheatrefoundationofamerica"
   crew: []
   orchestra: []
   replacements: []
@@ -235,7 +249,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -265,12 +278,13 @@ sources:
 | --- | --- |
 | Opened | 1937-03-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-04-10 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | National Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -309,24 +323,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Antoinette Perry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | The Theatre Foundation of America |
+| Producer | Brock Pemberton |
 | producer | Brock Pemberton |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -342,6 +365,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Walter Charles Roberts |
 | playwright | Walter Charles Roberts |
 
 ## Box Office
@@ -362,7 +386,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2011-02-26"
   opening: "2011-03-27"
   closing: "2012-05-20"
 counts:
-  previews: null
+  previews: 30
   performances: 473
   intermissions: 1
 runtime_minutes: null
@@ -269,7 +269,221 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Darren Criss"
+      person_id: "21321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nick Jonas"
+      person_id: "pbp-nickjonas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Beau Bridges"
+      person_id: "8938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephanie Rothenberg"
+      person_id: "101168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paige Faure"
+      person_id: "86565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Urie"
+      person_id: "79248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Twimble; Wally Womper"
+      performer: "Rob Bartlett"
+      person_id: "93581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sara Jean Ford"
+      person_id: "98632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patty Goble"
+      person_id: "87390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert Bratt"
+      performer: "Michael Park"
+      person_id: "79046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Voice of the Narrator"
+      performer: "Anderson Cooper"
+      person_id: "4503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kathy; Scrub Woman"
+      performer: "Cameron Adams"
+      person_id: "14034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Johnson; TV Announcer"
+      performer: "Kevin Covert"
+      person_id: "63620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Grabowski; Scrub Woman"
+      performer: "Paige Faure"
+      person_id: "86565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Toynbee"
+      performer: "David Hull"
+      person_id: "21869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Jenkins"
+      performer: "Charlie Williams"
+      person_id: "17246"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Miss Jones"
+      performer: "Erica Mansfield"
+      person_id: "31305"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Sarah O’Gleby"
+      person_id: "98781"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Michaeljon Slinger"
+      person_id: "79322"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Matt Wall"
+      person_id: "76639"
+      covers: null
+      start: null
+      end: null
+    - character: "J. Pierrepont Finch"
+      performer: "David Hull"
+      person_id: "21869"
+      covers: null
+      start: null
+      end: null
+    - character: "J. Pierrepont Finch; Bud Frump"
+      performer: "Justin Keyes"
+      person_id: "61575"
+      covers: null
+      start: null
+      end: null
+    - character: "J.B. Biggley"
+      performer: "Rob Bartlett"
+      person_id: "93581"
+      covers: null
+      start: null
+      end: null
+    - character: "J.B. Biggley"
+      performer: "Michael Park"
+      person_id: "79046"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosemary Pilkington"
+      performer: "Cameron Adams"
+      person_id: "14034"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosemary Pilkington"
+      performer: "Stephanie Rothenberg"
+      person_id: "101168"
+      covers: null
+      start: null
+      end: null
+    - character: "Bud Frump"
+      performer: "Charlie Williams"
+      person_id: "17246"
+      covers: null
+      start: null
+      end: null
+    - character: "Hedy La Rue; Smitty"
+      performer: "Paige Faure"
+      person_id: "86565"
+      covers: null
+      start: null
+      end: null
+    - character: "Hedy La Rue; Miss Jones; Smitty"
+      performer: "Megan Sikora"
+      person_id: "77974"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Twimble; Wally Womper"
+      performer: "Cleve Asbury"
+      person_id: "19007"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Twimble; Wally Womper"
+      performer: "Kevin Covert"
+      person_id: "63620"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert Bratt"
+      performer: "Nick Mayo"
+      person_id: "84690"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert Bratt"
+      performer: "Joey Sorge"
+      person_id: "56672"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -285,10 +499,58 @@ people:
       role: "composer"
       name: "Frank Loesser"
       person_id: "35685"
+    - department: "music"
+      role: "Music Director"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Conductor"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matthew Antonio Perri"
+      person_id: "pbp-matthewantonioperri"
+    - department: "music"
+      role: "Conductor"
+      name: "Matthew Antonio Perri"
+      person_id: "pbp-matthewantonioperri"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Lawrence Goldberg"
+      person_id: "65298"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Doug Besterman"
+      person_id: "25574"
     - department: "direction"
       role: "director"
       name: "Rob Ashford"
       person_id: "93578"
+    - department: "direction"
+      role: "Director"
+      name: "Rob Ashford"
+      person_id: "93578"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rob Ashford"
+      person_id: "93578"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Stephen Sposito"
+      person_id: "101407"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Chris Bailey"
+      person_id: "pbp-chrisbailey"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Sarah O’Gleby"
+      person_id: "98781"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Charlie Williams"
+      person_id: "17246"
     - department: "design"
       role: "assistant scenic designer"
       name: "Brett J Banakis"
@@ -313,6 +575,74 @@ people:
       role: "hair designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Designer/Sound Engineer"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Brett J Banakis"
+      person_id: "12777"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Nicole Moody"
+      person_id: "84789"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Liam O'Brian"
+      person_id: "pbp-liamobrian"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Sean Beach"
+      person_id: "99115"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Michael Eisenberg"
+      person_id: "78629"
   producers:
     - role: "producer"
       name: "Craig Zadan"
@@ -320,9 +650,254 @@ people:
     - role: "associate producer"
       name: "Stageventures 2010 Limited Partnership"
       person_id: "100778"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Craig Zadan"
+      person_id: "20012"
+    - role: "Producer"
+      name: "Neil Meron"
+      person_id: "84152"
+    - role: "Producer"
+      name: "Michael McCabeJoseph Smith"
+      person_id: "78955"
+    - role: "Producer"
+      name: "Candy Spelling"
+      person_id: "14150"
+    - role: "Producer"
+      name: "Takonkiet Viravan"
+      person_id: "102949"
+    - role: "Producer"
+      name: "Hilary A Williams"
+      person_id: "46947"
+    - role: "Producer"
+      name: "Jen Namoff"
+      person_id: "pbp-jennamoff"
+    - role: "Producer"
+      name: "Fakston Productions"
+      person_id: "pbp-fakstonproductions"
+    - role: "Producer"
+      name: "Two Left Feet Productions"
+      person_id: "pbp-twoleftfeetproductions"
+    - role: "Producer"
+      name: "Power Arts"
+      person_id: "pbp-powerarts"
+    - role: "Producer"
+      name: "Hop Theatricals"
+      person_id: "47222"
+    - role: "Producer"
+      name: "Paul Chau"
+      person_id: "pbp-paulchau"
+    - role: "Producer"
+      name: "Dan Frishwasser"
+      person_id: "pbp-danfrishwasser"
+    - role: "Producer"
+      name: "Michael Jackowitz"
+      person_id: "pbp-michaeljackowitz"
+    - role: "Producer"
+      name: "Michael Speyer"
+      person_id: "79193"
+    - role: "Producer"
+      name: "Bernard Abrams"
+      person_id: "pbp-bernardabrams"
+    - role: "Producer"
+      name: "Jacki Barlia Florin"
+      person_id: "50779"
+    - role: "Producer"
+      name: "Adam Blanshay"
+      person_id: "pbp-adamblanshay"
+    - role: "Producer"
+      name: "Arlene Scanlan"
+      person_id: "pbp-arlenescanlan"
+    - role: "Producer"
+      name: "TBS Services, Inc."
+      person_id: "pbp-tbsservicesinc"
+    - role: "Executive Producer"
+      name: "Beth Williams"
+      person_id: "10352"
+    - role: "Associate Producer"
+      name: "Stage Ventures"
+      person_id: "pbp-stageventures"
+  crew:
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Stage Manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+    - role: "Assistant Stage Manager"
+      name: "Jim Athens"
+      person_id: "pbp-jimathens"
+    - role: "Production Stage Manager"
+      name: "Kristen Harris"
+      person_id: "64135"
+    - role: "Stage Manager"
+      name: "Glynn David Turner"
+      person_id: "41180"
+    - role: "Assistant Stage Manager"
+      name: "Shannon Hammons"
+      person_id: "99492"
+    - role: "Assistant Stage Manager"
+      name: "Jeff Siebert"
+      person_id: "54224"
+  orchestra:
+    - instrument: "Piano/Synth"
+      performer: "Matthew Antonio Perri"
+      person_id: "pbp-matthewantonioperri"
+      chair: null
+    - instrument: "Bass"
+      performer: "Neal Caine"
+      person_id: "84005"
+      chair: null
+    - instrument: "Drums"
+      performer: "Paul Pizzuti"
+      person_id: "87914"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Scott Kuney"
+      person_id: "99009"
+      chair: null
+    - instrument: "Harp"
+      performer: "Grace Paradise"
+      person_id: "41657"
+      chair: null
+    - instrument: "Horn"
+      performer: "David Peel"
+      person_id: "pbp-davidpeel"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Erik Charlston"
+      person_id: "31335"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Lawrence Feldman"
+      person_id: "65291"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Steven Kenyon"
+      person_id: "101668"
+      chair: null
+    - instrument: "Trombone"
+      performer: "George Flynn"
+      person_id: "38730"
+      chair: null
+    - instrument: "Trombone"
+      performer: "John Allred"
+      person_id: "56766"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Scott Wendholt"
+      person_id: "99084"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Nicholas Marchione"
+      person_id: "84591"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Piano/Synth"
+      performer: "Lawrence Goldberg"
+      person_id: "65298"
+      chair: null
+    - instrument: "Bass"
+      performer: "Michael Blanco"
+      person_id: "78472"
+      chair: null
+    - instrument: "Drums"
+      performer: "Larry Lelli"
+      person_id: "64743"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Nick Mayo"
+      person_id: "84690"
+      character: "Bud Frump"
+    - role: "Replacement Performer"
+      name: "Paige Faure"
+      person_id: "86565"
+      character: "Ensemble; Miss Jones"
+    - role: "Replacement Performer"
+      name: "Cleve Asbury"
+      person_id: "19007"
+      character: "J.B. Biggley"
+    - role: "Replacement Performer"
+      name: "Abby Church"
+      person_id: "pbp-abbychurch"
+      character: "Kathy; Scrub Woman; Rosemary Pilkington"
+    - role: "Replacement Performer"
+      name: "Synthia Link"
+      person_id: "102747"
+      character: "Meredith; Rosemary Pilkington"
+    - role: "Replacement Performer"
+      name: "Holly Ann Butler"
+      person_id: "47137"
+      character: "Miss Grabowski; Scrub Woman; Swing; Hedy La Rue; Miss Jones; Smitty"
+    - role: "Replacement Performer"
+      name: "Shannon Lewis"
+      person_id: "99494"
+      character: "Miss Krumholtz; Hedy La Rue"
+    - role: "Replacement Performer"
+      name: "Andrew Madsen"
+      person_id: "pbp-andrewmadsen"
+      character: "Mr. Andrews"
+    - role: "Replacement Performer"
+      name: "Robert Hager"
+      person_id: "94197"
+      character: "Mr. Davis; Bud Frump; J. Pierrepont Finch"
+    - role: "Replacement Performer"
+      name: "Charlie Sutton"
+      person_id: "17243"
+      character: "Mr. Jenkins; Mr. Toynbee; J. Pierrepont Finch"
+    - role: "Replacement Performer"
+      name: "Colt Prattes"
+      person_id: "19388"
+      character: "Mr. Matthews"
+    - role: "Replacement Performer"
+      name: "Taylor Frey"
+      person_id: "103134"
+      character: "Mr. Matthews; Mr. Toynbee; J. Pierrepont Finch"
+    - role: "Replacement Performer"
+      name: "Timothy J Alex"
+      person_id: "105069"
+      character: "Mr. Tackaberry; Mr. Davis; Swing; Bert Bratt"
+    - role: "Replacement Performer"
+      name: "David Hull"
+      person_id: "21869"
+      character: "Mr. Toynbee; J. Pierrepont Finch"
+    - role: "Replacement Performer"
+      name: "Tanya Birl"
+      person_id: "103057"
+      character: "Smitty"
+    - role: "Replacement Performer"
+      name: "David Eggers"
+      person_id: "21695"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Ian Liberto"
+      person_id: "47932"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "J Austin Eyer"
+      person_id: "49265"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Lorin Latarro"
+      person_id: "68668"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Karl Warden"
+      person_id: "pbp-karlwarden"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-02-27"
@@ -796,13 +1371,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -842,7 +1412,8 @@ A 1995 revival was mounted at the same theatre as the original production (now n
 | Field | Value |
 | --- | --- |
 | Opened | 2011-03-27 |
-| Previewed from | — |
+| Previewed from | 2011-02-26 |
+| Previews | 30 |
 | Closed | 2012-05-20 |
 | Performances | 473 |
 | Intermissions | 1 |
@@ -858,6 +1429,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bert Bratt | Michael Park |
 | Bud Frump | Charlie Williams |
 | Bud Frump | Christopher J Hanke |
 | Ensemble | Synthia Link |
@@ -867,8 +1439,10 @@ No pre-Broadway engagement recorded.
 | J. Pierrepont Finch | Daniel Radcliffe |
 | J.B. Biggley | John Larroquette |
 | Kathy | Cameron Adams |
+| Kathy; Scrub Woman | Cameron Adams |
 | Lily | Samantha Zack |
 | Meredith | Stephanie Rothenberg |
+| Miss Grabowski; Scrub Woman | Paige Faure |
 | Miss Jones | Ellen Harvey |
 | Miss Krumholtz | Megan Sikora |
 | Mr. Andrews | Barrett Martin |
@@ -876,10 +1450,14 @@ No pre-Broadway engagement recorded.
 | Mr. Davis | Justin Keyes |
 | Mr. Gatch | Nick Mayo |
 | Mr. Jenkins | Charlie Sutton |
+| Mr. Jenkins | Charlie Williams |
+| Mr. Johnson; TV Announcer | Kevin Covert |
 | Mr. Matthews | Ryan Watkinson |
 | Mr. Ovington | Cleve Asbury |
 | Mr. Peterson | Marty Lawson |
 | Mr. Tackaberry | Joey Sorge |
+| Mr. Toynbee | David Hull |
+| Mr. Twimble; Wally Womper | Rob Bartlett |
 | Nancy | Tanya Birl |
 | Performer | Erica Mansfield |
 | Performer | Matt Wall |
@@ -888,21 +1466,77 @@ No pre-Broadway engagement recorded.
 | Rosemary Pilkington | Rose Hemingway |
 | Scrub Woman | Paige Faure |
 | Smitty | Mary Faber |
+| The Voice of the Narrator | Anderson Cooper |
 | Toynbee | David Hull |
 | TV Announcer | Kevin Covert |
 | Twimble | Rob Bartlett |
+| Unnamed role | Stephanie Rothenberg |
+| Unnamed role | Darren Criss |
+| Unnamed role | Michael Urie |
+| Unnamed role | Paige Faure |
+| Unnamed role | Patty Goble |
+| Unnamed role | Beau Bridges |
+| Unnamed role | Sara Jean Ford |
+| Unnamed role | Nick Jonas |
 | Voice of the Narrator | Anderson Cooper |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bert Bratt | Joey Sorge | Understudy/Swing |
+| Bert Bratt | Nick Mayo | Understudy/Swing |
+| Bud Frump | Charlie Williams | Understudy/Swing |
+| Hedy La Rue; Miss Jones; Smitty | Megan Sikora | Understudy/Swing |
+| Hedy La Rue; Smitty | Paige Faure | Understudy/Swing |
+| J. Pierrepont Finch | David Hull | Understudy/Swing |
+| J. Pierrepont Finch; Bud Frump | Justin Keyes | Understudy/Swing |
+| J.B. Biggley | Michael Park | Understudy/Swing |
+| J.B. Biggley | Rob Bartlett | Understudy/Swing |
+| Mr. Twimble; Wally Womper | Cleve Asbury | Understudy/Swing |
+| Mr. Twimble; Wally Womper | Kevin Covert | Understudy/Swing |
+| Rosemary Pilkington | Stephanie Rothenberg | Understudy/Swing |
+| Rosemary Pilkington | Cameron Adams | Understudy/Swing |
+| Swing | Matt Wall | Understudy/Swing |
+| Swing | Michaeljon Slinger | Understudy/Swing |
+| Swing | Sarah O’Gleby | Understudy/Swing |
+| Swing; Miss Jones | Erica Mansfield | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bud Frump | Nick Mayo | Replacement Performer |
+| Ensemble; Miss Jones | Paige Faure | Replacement Performer |
+| J.B. Biggley | Cleve Asbury | Replacement Performer |
+| Kathy; Scrub Woman; Rosemary Pilkington | Abby Church | Replacement Performer |
+| Meredith; Rosemary Pilkington | Synthia Link | Replacement Performer |
+| Miss Grabowski; Scrub Woman; Swing; Hedy La Rue; Miss Jones; Smitty | Holly Ann Butler | Replacement Performer |
+| Miss Krumholtz; Hedy La Rue | Shannon Lewis | Replacement Performer |
+| Mr. Andrews | Andrew Madsen | Replacement Performer |
+| Mr. Davis; Bud Frump; J. Pierrepont Finch | Robert Hager | Replacement Performer |
+| Mr. Jenkins; Mr. Toynbee; J. Pierrepont Finch | Charlie Sutton | Replacement Performer |
+| Mr. Matthews | Colt Prattes | Replacement Performer |
+| Mr. Matthews; Mr. Toynbee; J. Pierrepont Finch | Taylor Frey | Replacement Performer |
+| Mr. Tackaberry; Mr. Davis; Swing; Bert Bratt | Timothy J Alex | Replacement Performer |
+| Mr. Toynbee; J. Pierrepont Finch | David Hull | Replacement Performer |
+| Smitty | Tanya Birl | Replacement Performer |
+| Swing | David Eggers | Replacement Performer |
+| Swing | Ian Liberto | Replacement Performer |
+| Swing | J Austin Eyer | Replacement Performer |
+| Swing | Lorin Latarro | Replacement Performer |
+| Swing | Karl Warden | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Lawrence Goldberg, Matthew Antonio Perri |
+| Conductor | David Chase, Matthew Antonio Perri |
+| Music Director | David Chase |
+| Orchestrations | Doug Besterman |
 | composer | Frank Loesser |
 | music arranger | David Chase |
 | orchestrator | Doug Besterman |
@@ -911,12 +1545,30 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Charlie Williams, Sarah O’Gleby |
+| Associate Choreographer | Chris Bailey |
+| Associate Director | Stephen Sposito |
+| Choreographer | Rob Ashford |
+| Director | Rob Ashford |
 | director | Rob Ashford |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | David Newell, Liam O'Brian, Nicole Moody, Ryan Park |
+| Assistant Lighting Designer | Amanda Zieve, Sean Beach |
+| Assistant Scenic Designer | Brett J Banakis |
+| Assistant Sound Designer | Michael Eisenberg |
+| Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Designer | Shoko Kambara |
+| Associate Sound Designer/Sound Engineer | Jason Strangfeld |
+| Costume Design | Catherine Zuber |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Howell Binkley |
+| Make-Up Design | Ashley Ryan |
+| Scenic Design | Derek McLane |
+| Sound Design | Jon Weston |
 | assistant scenic designer | Brett J Banakis |
 | costume designer | Catherine Zuber |
 | hair designer | Tom Watson |
@@ -928,21 +1580,62 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Cathy Kwon, Katrina Elliott |
+| Associate Company Manager | Cathy Kwon |
+| Associate Producer | Stage Ventures |
+| Casting | The TRC Company |
+| Company Manager | Penelope Daulton |
+| Executive Producer | Beth Williams |
+| General Manager | Alan Wasser, Allan Williams, Mark Shacket |
+| General Press Representative | The Hartman Group |
+| Marketing | Anne Rippey, Type A Marketing |
+| Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto, Wayne Wolfe |
+| Producer | Adam Blanshay, Arlene Scanlan, Bernard Abrams, Broadway+Across+America, Candy Spelling, Craig Zadan, Dan Frishwasser, Fakston Productions, Hilary A Williams, Hop Theatricals, Jacki Barlia Florin, Jen Namoff, Michael Jackowitz, Michael McCabeJoseph Smith, Michael Speyer, Neil Meron, Paul Chau, Power Arts, TBS Services, Inc., Takonkiet Viravan, Two Left Feet Productions |
+| Website Design & Internet Marketing | Art Meets Commerce |
 | associate producer | Stageventures 2010 Limited Partnership |
 | producer | Craig Zadan |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Jeff Siebert, Jim Athens, Shannon Hammons |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Kristen Harris, Michael J Passaro |
+| Stage Manager | Glynn David Turner, Pat Sosnow |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Michael Blanco, Neal Caine |
+| Drums | Larry Lelli, Paul Pizzuti |
+| Guitars | Scott Kuney |
+| Harp | Grace Paradise |
+| Horn | David Peel |
+| Keyboard Programmer | Randy Cohen |
+| Percussion | Erik Charlston |
+| Piano/Synth | Lawrence Goldberg, Matthew Antonio Perri |
+| Reeds | Lawrence Feldman, Mark Thrasher, Steven Kenyon |
+| Trombone | George Flynn, John Allred |
+| Trumpet | Nicholas Marchione, Scott Wendholt |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Aerial Design | Sonja Rzepski |
+| Assistant Dance Captain | Charlie Williams, J Austin Eyer, Matt Wall |
+| Book | Abe Burrows, Jack Weinstock, Willie Gilbert |
+| Dance Captain | Sarah O’Gleby |
+| Lyrics | Frank Loesser |
+| Music | Frank Loesser |
+| Music Arrangements | David Chase |
+| Music Coordinator | Howard Joines |
+| Music Preparation | Anixter Rice Music Services |
+| Original Author | Shepherd Mead |
+| Photographer | Ari Mintz |
 | bookwriter | Jack Weinstock |
 | source material (based on book) | Shepherd Mead |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -998,14 +1691,8 @@ Two days later, Rosemary has been neglected by Finch. She decides to quit, but h
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

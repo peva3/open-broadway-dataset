@@ -331,6 +331,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Liliom"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Sword Swallower"
+      performer: "Ajax"
+      person_id: "pbp-ajax"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Mounted Policeman; Second Policeman of the Beyond"
+      performer: "Francis De Sales"
+      person_id: "34986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; The Richly Dressed Man"
+      performer: "Howard Freeman"
+      person_id: "47408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Policeman of the Beyond; Policeman"
+      performer: "Joseph Macauley"
+      person_id: "59802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant, Townsperson, etc.; Servant Girl"
+      performer: "Beatrice Pearson"
+      person_id: "8861"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -343,6 +385,14 @@ people:
       role: "musical director"
       name: "Max Weiser"
       person_id: "77434"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Weiser"
+      person_id: "77434"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Deems Taylor"
+      person_id: "22783"
     - department: "direction"
       role: "director (staging)"
       name: "Benno Schneider"
@@ -351,16 +401,42 @@ people:
       role: "director (stage director)"
       name: "Harry Howell"
       person_id: "44065"
+    - department: "direction"
+      role: "Staging"
+      name: "Benno Schneider"
+      person_id: "9491"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Harry Howell"
+      person_id: "44065"
     - department: "design"
       role: "lighting designer"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Lighting Design"
       name: "Nat Karson"
       person_id: "83728"
   producers:
     - role: "producer"
       name: "Vinton Freedley"
       person_id: "107518"
+    - role: "Producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
   crew:
     - role: "stage manager"
+      name: "Henry Ephron"
+      person_id: "46109"
+    - role: "Stage Manager"
       name: "Henry Ephron"
       person_id: "46109"
   orchestra: []
@@ -433,6 +509,7 @@ Liliom is a 1909 play by the Hungarian playwright Ferenc Molnár. It was well kn
 | --- | --- |
 | Opened | 1940-03-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-05-11 |
 | Performances | 56 |
 | Intermissions | 0 |
@@ -454,9 +531,12 @@ No pre-Broadway engagement recorded.
 | Child | Marilyn Jolie |
 | Child | Peggy Romano |
 | Ficzur | Elia Kazan |
+| First Mounted Policeman; Second Policeman of the Beyond | Francis De Sales |
 | First Policeman of the Beyond | Joseph Macauley |
+| First Policeman of the Beyond; Policeman | Joseph Macauley |
 | Julie | Ingrid Bergman |
 | Liliom | Meredith |
+| Liliom | Burgess Meredith |
 | Linzman | Joseph Kramm |
 | Louise | Joan Tetzel |
 | Marie | Helen Shields |
@@ -473,7 +553,9 @@ No pre-Broadway engagement recorded.
 | Peasant, Townsperson, etc. | Joyce Haywood |
 | Peasant, Townsperson, etc. | Mary Gildea |
 | Peasant, Townsperson, etc. | Patricia Harris |
+| Peasant, Townsperson, etc.; Servant Girl | Beatrice Pearson |
 | Policeman | Howard Freeman |
+| Policeman; The Richly Dressed Man | Howard Freeman |
 | Second Mounted Policeman | Lee Berkman |
 | Second Policeman of the Beyond | Francis De Sales |
 | Servant Girl | Elaine Perry |
@@ -489,6 +571,7 @@ No pre-Broadway engagement recorded.
 | The Old Guard | R Henry Handon |
 | The Poorly Dressed Man | Richard Mackay |
 | The Strong Man | Richard Vimtour |
+| The Sword Swallower | Ajax |
 | Wolf Beifeld | John Emery |
 | Young Hollunder | Kenneth Bates |
 
@@ -498,10 +581,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Deems Taylor |
+| Musical Director | Max Weiser |
 | composer (incidental music) | Deems Taylor |
 | musical director | Max Weiser |
 
@@ -509,6 +598,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Director | Harry Howell |
+| Staging | Benno Schneider |
 | director (stage director) | Harry Howell |
 | director (staging) | Benno Schneider |
 
@@ -516,12 +607,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nat Karson |
+| Lighting Design | Nat Karson |
+| Scenic Design | Nat Karson |
 | lighting designer | Nat Karson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Ralph Kravette |
+| General Press Representative | Karl N Bernstein |
+| Producer | Vinton Freedley |
 | business manager | Ralph Kravette |
 | general press representative | Karl N Bernstein |
 | producer | Vinton Freedley |
@@ -530,6 +627,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Henry Ephron |
 | stage manager | Henry Ephron |
 
 ## Orchestra
@@ -540,6 +638,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Benjamin F Glazer |
+| Writer | Ferenc Molnár |
 | playwright | Ferenc Molnár |
 
 ## Box Office

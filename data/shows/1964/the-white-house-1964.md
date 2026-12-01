@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-05-18"
   opening: "1964-05-19"
   closing: "1964-06-06"
 counts:
-  previews: null
+  previews: 1
   performances: 23
   intermissions: 0
 runtime_minutes: null
@@ -100,6 +100,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Andrew Johnson; George Washington; Grover Cleveland; James Buchanan; James Monroe; Martin Van Buren; Theodore Roosevelt; William Henry Harrison"
+      performer: "James Daly"
+      person_id: "51389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abigail Adams; Dolley Madison; Edith Wilson; Julia Grant; Leonora Clayton; Mary Todd Lincoln; Mrs. Benjamin Harrison; Mrs. Franklin Pierce; Mrs. Grover Cleveland; Mrs. James G. Blaine; Mrs. Theodore Roosevelt; Rachel Jackson"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abraham Lincoln; Andrew Jackson; Captain Sigsbee; Franklin Pierce; Mark Twain; Millard Fillmore; Thomas Jefferson; Woodrow Wilson"
+      performer: "Fritz Weaver"
+      person_id: "37218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexander Graham Bell; Chester A. Arthur; George Bernard Shaw; James K. Polk; John Adams; Nathaniel Hawthorne; William McKinley"
+      performer: "Eric Berry"
+      person_id: "31111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Senator; Daniel Webster; Dr. W. W. Keen; John Hay; Reverend Fuller; Stephen A. Douglas; Ulysses S. Grant"
+      performer: "Sorrell Booke"
+      person_id: "100643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Quincy Adams; John Tyler; John Van Buren; Robert Lincoln; Rutherford B. Hayes; Vernon"
+      performer: "Gene Wilder"
+      person_id: "38055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha Jefferson; Miss Thorndyke; Second Fitter; White House Maid"
+      performer: "Nancy Franklin"
+      person_id: "83484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Fitter; Lucy Webb Hayes; Mary Ames; Mrs. McBurke; Priscilla Tyler"
+      performer: "Bette Henritze"
+      person_id: "10418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Senator; Charles Guiteau; Henry Clay; Prosecuting Attorney; The Drover; Washington Irving"
+      performer: "Michael O'Sullivan"
+      person_id: "79029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Grayson; French John; White House Butler; Zachary Taylor"
+      performer: "Eugene Roche"
+      person_id: "32428"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -112,6 +182,10 @@ people:
       role: "assistant to the director"
       name: "Nelle Nugent"
       person_id: "84247"
+    - department: "direction"
+      role: "Director"
+      name: "Henry Kaplan"
+      person_id: "46213"
     - department: "design"
       role: "scenic designer"
       name: "Ed Wittstein"
@@ -120,10 +194,31 @@ people:
       role: "lighting designer"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
       person_id: "40491"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
+      name: "Helen Bonfils"
+      person_id: "45023"
+    - role: "Producer"
+      name: "Morton Gottlieb"
+      person_id: "81933"
   crew:
     - role: "stage manager"
       name: "Robert Crawley"
@@ -131,6 +226,12 @@ people:
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Stage Manager"
+      name: "Robert Crawley"
+      person_id: "93930"
   orchestra: []
   replacements: []
 box_office:
@@ -166,7 +267,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -193,7 +293,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1964-05-19 |
-| Previewed from | — |
+| Previewed from | 1964-05-18 |
+| Previews | 1 |
 | Closed | 1964-06-06 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -209,11 +310,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Senator; Charles Guiteau; Henry Clay; Prosecuting Attorney; The Drover; Washington Irving | Michael O'Sullivan |
+| A Senator; Daniel Webster; Dr. W. W. Keen; John Hay; Reverend Fuller; Stephen A. Douglas; Ulysses S. Grant | Sorrell Booke |
 | Abigail Adams | "i" Helen Hayes |
+| Abigail Adams; Dolley Madison; Edith Wilson; Julia Grant; Leonora Clayton; Mary Todd Lincoln; Mrs. Benjamin Harrison; Mrs. Franklin Pierce; Mrs. Grover Cleveland; Mrs. James G. Blaine; Mrs. Theodore Roosevelt; Rachel Jackson | Helen Hayes |
+| Abraham Lincoln; Andrew Jackson; Captain Sigsbee; Franklin Pierce; Mark Twain; Millard Fillmore; Thomas Jefferson; Woodrow Wilson | Fritz Weaver |
+| Alexander Graham Bell; Chester A. Arthur; George Bernard Shaw; James K. Polk; John Adams; Nathaniel Hawthorne; William McKinley | Eric Berry |
+| Andrew Johnson; George Washington; Grover Cleveland; James Buchanan; James Monroe; Martin Van Buren; Theodore Roosevelt; William Henry Harrison | James Daly |
+| Dr. Grayson; French John; White House Butler; Zachary Taylor | Eugene Roche |
+| First Fitter; Lucy Webb Hayes; Mary Ames; Mrs. McBurke; Priscilla Tyler | Bette Henritze |
 | George Bernard Shaw | Eric Berry |
+| John Quincy Adams; John Tyler; John Van Buren; Robert Lincoln; Rutherford B. Hayes; Vernon | Gene Wilder |
 | John Tyler | Gene Wilder |
 | Lucy Webb Hayes | Bette Henritze |
 | Martha Jefferson | Nancy Franklin |
+| Martha Jefferson; Miss Thorndyke; Second Fitter; White House Maid | Nancy Franklin |
 | Martin Van Buren | James Daly |
 | Prosecuting Attorney | Michael O'Sullivan |
 | Reverend Fuller | Sorrell Booke |
@@ -226,6 +337,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,6 +349,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Henry Kaplan |
 | assistant to the director | Nelle Nugent |
 | director | Henry Kaplan |
 
@@ -241,6 +357,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ed Wittstein |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Ed Wittstein |
 | lighting designer | Jules Fisher |
 | scenic designer | Ed Wittstein |
 
@@ -248,6 +367,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Assistant Company Manager | Ronald S Lee |
+| Company Manager | Richard Seader |
+| General Manager | George Banyai |
+| General Press Representative | Dorothy Ross |
+| Press Assistant | Richard O'Brien |
+| Producer | Gilbert Miller, Helen Bonfils, Morton Gottlieb |
 | advertising | Ingram Ash |
 | assistant company manager | Ronald Lee |
 | company manager | Richard Seader |
@@ -260,6 +386,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Warren Crane |
+| Stage Manager | Robert Crawley |
 | production stage manager | Warren Crane |
 | stage manager | Robert Crawley |
 
@@ -271,6 +399,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Composition and Selection | Lee Hoiby |
+| Original Lyrics | AE Hotchner |
+| Writer | AE Hotchner |
 | playwright | A E Hotchner |
 
 ## Box Office
@@ -291,7 +422,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

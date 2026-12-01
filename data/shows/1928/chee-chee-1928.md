@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-09-25"
-  closing: null
+  closing: "1928-10-20"
 counts:
   previews: null
   performances: 31
@@ -22,7 +22,7 @@ venues:
     - name: "Lew Fields' Mansfield Theatre"
       city: "New York"
       start: "1928-09-25"
-      end: null
+      end: "1928-10-20"
       note: null
   pre_broadway:
     flagged: false
@@ -226,12 +226,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Eunuch; Holy Emperor"
+      performer: "Ralph Glover"
+      person_id: "91069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Very Narrow-Minded Owl; Radiance and Felicity"
+      performer: "William Griffith"
+      person_id: "110714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Innkeeper; Produndity and Meditation"
+      performer: "Philip Loeb"
+      person_id: "89777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Smile of a Rose at the Dawning of Spring"
+      performer: "Dorothy Roy"
+      person_id: "25363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rudolph Anders"
+      person_id: "96784"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Roy Webb"
+      person_id: "96648"
+    - department: "music"
+      role: "Musical Director"
+      name: "Roy Webb"
+      person_id: "96648"
+    - department: "music"
+      role: "Orchestration"
       name: "Roy Webb"
       person_id: "96648"
     - department: "direction"
@@ -242,6 +285,14 @@ people:
       role: "choreographer"
       name: "Jack Haskell"
       person_id: "50316"
+    - department: "direction"
+      role: "Director"
+      name: "Alexander Leftwich"
+      person_id: "2653"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jack Haskell"
+      person_id: "50316"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -250,8 +301,23 @@ people:
       role: "costume designer"
       name: "John Booth Jr."
       person_id: "56931"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John F. Hawkins, Jr."
+      person_id: "pbp-johnfhawkinsjr"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Booth Jr."
+      person_id: "56931"
+    - department: "design"
+      role: "Miss Ford's Costume Design"
+      name: "James Reynolds"
+      person_id: "52087"
   producers:
     - role: "producer"
+      name: "Lew M Fields"
+      person_id: "66959"
+    - role: "Producer"
       name: "Lew M Fields"
       person_id: "66959"
   crew: []
@@ -289,7 +355,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -328,12 +393,13 @@ In 1963 vocalist Betty Comden released an album that included some of the songs 
 | --- | --- |
 | Opened | 1928-09-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-10-20 |
 | Performances | 31 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Lew Fields' Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -344,6 +410,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Eunuch | Ralph Glover |
+| A Eunuch; Holy Emperor | Ralph Glover |
+| A Very Narrow-Minded Owl; Radiance and Felicity | William Griffith |
 | Another Eunuch | Alan Lowe |
 | Chee-Chee | Helen Ford |
 | Dancing Idol | Violetta Aoki |
@@ -361,11 +429,14 @@ No pre-Broadway engagement recorded.
 | Ensemble | Richardson Brown |
 | Ensemble | Robert Davis |
 | Ensemble | Ruby Poe |
+| Ensemble | Rudolph Anders |
 | Innkeeper | Philip Loeb |
+| Innkeeper; Produndity and Meditation | Philip Loeb |
 | Leader of Khonghouses | Marshall Bradford |
 | Li-Li Wee | Betty Starbuck |
 | Li-Pi Siao | George Hassell |
 | Li-Pi Tchou | William Williams |
+| Miss Smile of a Rose at the Dawning of Spring | Dorothy Roy |
 | Miss Smile of a Rose at the Dawning of Spring | Dorothy Roye |
 | Prince Tao-Tee | Starke Patterson |
 | Radiance and Felicity | William Griffith |
@@ -378,16 +449,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Roy Webb |
+| Orchestration | Roy Webb |
 | musical director | Roy Webb |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jack Haskell |
+| Director | Alexander Leftwich |
 | choreographer | Jack Haskell |
 | director | Alexander Leftwich |
 
@@ -395,6 +474,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Booth Jr. |
+| Miss Ford's Costume Design | James Reynolds |
+| Scenic Design | John F. Hawkins, Jr. |
 | costume designer | John Booth Jr. |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -402,6 +484,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lew M Fields |
 | producer | Lew M Fields |
 
 ## Stage Crew
@@ -416,6 +499,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Lew M Fields |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
+| Source Material ("The Son of the Grand Eunuch") | Charles Pettit |
 | bookwriter | Herbert Fields |
 
 ## Box Office
@@ -436,7 +523,6 @@ In 1928 Herbert Fields wrote a libretto based on Pettit's book in which the Gran
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

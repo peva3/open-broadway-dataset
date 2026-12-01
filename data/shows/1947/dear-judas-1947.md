@@ -282,6 +282,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Torchbearer"
+      performer: "Jean Alexander"
+      person_id: "pbp-jeanalexander"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -306,6 +313,14 @@ people:
       role: "director"
       name: "Michael Myerberg"
       person_id: "79007"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Myerberg"
+      person_id: "79007"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Esther Junger"
+      person_id: "31855"
     - department: "design"
       role: "lighting designer"
       name: "Albert R Johnson"
@@ -314,7 +329,22 @@ people:
       role: "costume designer"
       name: "Mary Percy Schenck"
       person_id: "76173"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mary Percy Schenck"
+      person_id: "76173"
+  producers:
+    - role: "Producer"
+      name: "Michael Myerberg"
+      person_id: "79007"
   crew: []
   orchestra: []
   replacements: []
@@ -380,6 +410,7 @@ sources:
 | --- | --- |
 | Opened | 1947-10-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-10-18 |
 | Performances | 17 |
 | Intermissions | 0 |
@@ -431,12 +462,17 @@ No pre-Broadway engagement recorded.
 | Torchbearer | Hope Zee |
 | Torchbearer | Jacqueline Soans |
 | Torchbearer | Jean Pugsley |
+| Torchbearer | Jean Alexander |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -450,6 +486,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Esther Junger |
+| Director | Michael Myerberg |
 | choreographer | Esther Junger |
 | director | Michael Myerberg |
 
@@ -457,12 +495,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mary Percy Schenck |
+| Lighting Design | Albert R Johnson |
+| Scenic Design | Albert R Johnson |
 | costume designer | Mary Percy Schenck |
 | lighting designer | Albert R Johnson |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Michael Myerberg |
 
 ## Stage Crew
 
@@ -476,6 +519,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conducted | Morris Gedzel |
+| From The Work By | Robinson Jeffers |
+| Music | Johann Sebastian Bach |
+| Music Arrangements | Lehman Engel |
+| Writer | Michael Myerberg |
 | playwright | Michael Myerberg |
 
 ## Box Office

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-01-20"
   opening: "1995-02-14"
   closing: "1995-09-17"
 counts:
-  previews: null
+  previews: 28
   performances: 248
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,53 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "James Jeckyll; John Jeckyll"
+      performer: "John Glover"
+      person_id: "57566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "T Scott Cunningham"
+      person_id: "102840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mario Cantone"
+      person_id: "73918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Bekins"
+      person_id: "92511"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gregory Mitchell; James Jeckyll; John Jeckyll; Perry Sellars"
+      performer: "Kirk Jackson"
+      person_id: "63927"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby Brahms; Ramon Fornos"
+      performer: "David Noroña"
+      person_id: "22106"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Pape; Buzz Hauser; Perry Sellars"
+      performer: "Steven Skybell"
+      person_id: "101711"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -120,6 +166,30 @@ people:
       role: "assistant director"
       name: "William Sanders"
       person_id: "111448"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Choreographer"
+      name: "John Carrafa"
+      person_id: "57088"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "William Sanders"
+      person_id: "111448"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Barry Grove"
+      person_id: "8536"
+    - department: "direction"
+      role: "Associate Artistic Director"
+      name: "Michael Bush"
+      person_id: "78508"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -136,6 +206,22 @@ people:
       role: "scenic designer"
       name: "Loy Arcenas"
       person_id: "69701"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Loy Arcenas"
+      person_id: "69701"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Kilgore"
+      person_id: "57885"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -143,6 +229,9 @@ people:
     - role: "producer (by special arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
   crew:
     - role: "stage manager"
       name: "Ira Mont"
@@ -153,8 +242,25 @@ people:
     - role: "production stage manager"
       name: "William Joseph Barnes"
       person_id: "110967"
+    - role: "Production Manager"
+      name: "Michael R Moody"
+      person_id: "79086"
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Stage Manager"
+      name: "Ira Mont"
+      person_id: "48368"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Michael Mastro"
+      person_id: "78943"
+      character: "Arthur Pape; Buzz Hauser; Perry Sellars"
+    - role: "Replacement Performer"
+      name: "Alex Sanchez"
+      person_id: "2543"
+      character: "Bobby Brahms; Ramon Fornos"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1995-01-22"
@@ -433,11 +539,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -475,7 +578,8 @@ Love! Valour! Compassion! is a play by Terrence McNally. The play opened Off-Bro
 | Field | Value |
 | --- | --- |
 | Opened | 1995-02-14 |
-| Previewed from | — |
+| Previewed from | 1995-01-20 |
+| Previews | 28 |
 | Closed | 1995-09-17 |
 | Performances | 248 |
 | Intermissions | 0 |
@@ -497,16 +601,31 @@ No pre-Broadway engagement recorded.
 | Buzz Hauser | Nathan Lane |
 | Gregory Mitchell | Stephen Bogardus |
 | James Jeckyll | Kirk Jackson |
+| James Jeckyll; John Jeckyll | John Glover |
 | John Jeckyll | John Glover |
 | Perry Sellars | Anthony Heald |
 | Ramon Fornos | David Noroña |
 | Ramon Fornos | Randy Becker |
+| Unnamed role | T Scott Cunningham |
+| Unnamed role | Mario Cantone |
+| Unnamed role | Richard Bekins |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur Pape; Buzz Hauser; Perry Sellars | Steven Skybell | Understudy/Swing |
+| Bobby Brahms; Ramon Fornos | David Noroña | Understudy/Swing |
+| Gregory Mitchell; James Jeckyll; John Jeckyll; Perry Sellars | Kirk Jackson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur Pape; Buzz Hauser; Perry Sellars | Michael Mastro | Replacement Performer |
+| Bobby Brahms; Ramon Fornos | Alex Sanchez | Replacement Performer |
 
 ## Music
 
@@ -516,6 +635,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Lynne Meadow |
+| Assistant Director | William Sanders |
+| Associate Artistic Director | Michael Bush |
+| Choreographer | John Carrafa |
+| Director | Joe Mantello |
+| Managing Director | Barry Grove |
 | assistant director | William Sanders |
 | choreographer | John Carrafa |
 | director | Joe Mantello |
@@ -525,6 +650,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jess Goldstein |
+| Lighting Design | Brian MacDevitt |
+| Scenic Design | Loy Arcenas |
+| Sound Design | John Kilgore |
 | costume designer | Jess Goldstein |
 | lighting designer | Brian MacDevitt |
 | scenic designer | Loy Arcenas |
@@ -534,6 +663,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc., Jon Bierman |
+| Casting | Randy Carrig |
+| Company Manager | Denise Cooper |
+| General Manager | Victoria Bailey |
+| General Press Representative | Kevin P McAnarney |
+| Marketing | Benjamin Mordecai |
+| Press Representative | Helene Davis |
+| Producer | Manhattan+Theatre+Club |
 | advertising | Grey Entertainment & Media |
 | casting | Randy Carrig |
 | company manager | Denise Cooper |
@@ -547,6 +684,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Michael R Moody |
+| Production Stage Manager | William Joseph Barnes |
+| Stage Manager | Ira Mont |
 | production manager | Michael R Moody |
 | production stage manager | William Joseph Barnes |
 | stage manager | Ira Mont |
@@ -559,6 +699,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| By Special Arrangement with | Jujamcyn Theaters |
+| Dialect Coach | Deborah Hecht |
+| Technical Supervisor | Neil A Mazzella |
+| Writer | Terrence McNally |
 | dialect consultant | Deborah Hecht |
 | playwright | Terrence McNally |
 | technical supervisor | Neil A Mazzella |
@@ -604,13 +748,9 @@ The setting is at a lakeside summer vacation house in Dutchess County, two hours
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

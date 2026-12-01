@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-10-20"
   opening: "1998-10-21"
   closing: "1998-11-15"
 counts:
-  previews: null
+  previews: 1
   performances: 23
   intermissions: 1
 runtime_minutes: null
@@ -45,6 +45,10 @@ people:
       role: "musical director"
       name: "Russell Kassoff"
       person_id: "96969"
+    - department: "music"
+      role: "Musical Director"
+      name: "Russell Kassoff"
+      person_id: "96969"
   producers:
     - role: "producer (by arrangement with)"
       name: "Lévon Sayan"
@@ -52,8 +56,17 @@ people:
     - role: "producer"
       name: "Inc. Sfx Entertainment"
       person_id: "97724"
+    - role: "Producer"
+      name: "Delsener/Slater Enterprises"
+      person_id: "pbp-delsenerslaterenterprises"
+    - role: "Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
   crew:
     - role: "production manager"
+      name: "Michel Quesnel"
+      person_id: "79360"
+    - role: "Production Manager"
       name: "Michel Quesnel"
       person_id: "79360"
   orchestra: []
@@ -110,7 +123,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -139,7 +151,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1998-10-21 |
-| Previewed from | — |
+| Previewed from | 1998-10-20 |
+| Previews | 1 |
 | Closed | 1998-11-15 |
 | Performances | 23 |
 | Intermissions | 1 |
@@ -163,10 +176,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Russell Kassoff |
 | musical director | Russell Kassoff |
 
 ## Direction and Choreography
@@ -181,6 +199,10 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| General Manager | Maria Productions, Inc. |
+| General Press Representative | Dan Klores Associates, Inc., Diana Kashan |
+| Producer | Clear Channel Entertainment, Delsener/Slater Enterprises |
 | advertising | Grey Entertainment & Media |
 | general manager | Inc. Maria Productions |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -191,6 +213,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Michel Quesnel |
 | production manager | Michel Quesnel |
 
 ## Orchestra
@@ -201,6 +224,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Coordinator | Bill Hayes |
+| Personal Manager | Lévon Sayan |
+| Produced by Arrangement with | Lévon Sayan |
+| Production Supervisor | Ellis Island Entertainment, Sam Ellis |
 | production supervisor | Ellis Island Entertainment |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -235,7 +262,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

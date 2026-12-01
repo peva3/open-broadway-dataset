@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1973-12-31"
       end: "1974-01-06"
@@ -45,8 +45,15 @@ people:
       role: "director"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - department: "direction"
+      role: "Director"
+      name: "Patrick Horrigan"
+      person_id: "87201"
   producers:
     - role: "producer"
+      name: "The Messrs Nederlander"
+      person_id: "103841"
+    - role: "Producer"
       name: "The Messrs Nederlander"
       person_id: "103841"
   crew: []
@@ -106,7 +113,7 @@ sources:
 
 # An Evening with Josephine Baker
 
-*Original concert · opened 31 December 1973 at the Palace Theatre (Broadway), New York*
+*Original concert · opened 31 December 1973 at the Palace Theatre, New York*
 
 ## Run
 
@@ -114,11 +121,12 @@ sources:
 | --- | --- |
 | Opened | 1973-12-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1974-01-06 |
 | Performances | 7 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -137,6 +145,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -145,6 +157,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Patrick Horrigan |
 | director | Patrick Horrigan |
 
 ## Design
@@ -155,6 +168,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Messrs Nederlander |
 | producer | The Messrs Nederlander |
 
 ## Stage Crew

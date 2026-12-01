@@ -163,12 +163,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. MacDonald"
+      performer: "James C Lane"
+      person_id: "51284"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Staging"
       name: "George Abbott"
       person_id: "38274"
     - department: "design"
@@ -179,7 +190,18 @@ people:
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+  producers:
+    - role: "Producer"
+      name: "George Abbott"
+      person_id: "38274"
   crew: []
   orchestra: []
   replacements: []
@@ -245,6 +267,7 @@ sources:
 | --- | --- |
 | Opened | 1944-04-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-05-20 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -271,6 +294,7 @@ No pre-Broadway engagement recorded.
 | Lizzie MacGregor | Marguerite Clifton |
 | Malcolm Graham | Ivan Miller |
 | Mora MacTavish | Pax Walker |
+| Mr. MacDonald | James C Lane |
 | Mr. MacDonald | James Lane |
 | Mrs. Ferguson | Margaret Julia Thomas |
 | Mrs. MacGill | Margaret Morrissey |
@@ -286,6 +310,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -294,18 +322,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Abbott |
 | director (staging) | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Scenic Design | John Root |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | John Root |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | George Abbott |
 
 ## Stage Crew
 
@@ -319,6 +352,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Margaret Curtis |
 | playwright | Margaret Curtis |
 
 ## Box Office

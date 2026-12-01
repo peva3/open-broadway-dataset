@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-09-12"
-  closing: null
+  closing: "1928-12-01"
 counts:
   previews: null
   performances: 117
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1928-09-12"
-      end: null
+      end: "1928-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -345,6 +345,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Other Hostesses"
+      performer: "Katharine Hepburn"
+      person_id: "62164"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -353,8 +360,15 @@ people:
       role: "director (staging)"
       name: "Winchell B Smith"
       person_id: "111917"
+    - department: "direction"
+      role: "Staging"
+      name: "Winchell B Smith"
+      person_id: "111917"
   producers:
     - role: "producer"
+      name: "John Golden"
+      person_id: "57569"
+    - role: "Producer"
       name: "John Golden"
       person_id: "57569"
   crew: []
@@ -392,7 +406,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -432,12 +445,13 @@ Katharine Hepburn made her Broadway debut in Night Hostess, playing a bit part a
 | --- | --- |
 | Opened | 1928-09-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-12-01 |
 | Performances | 117 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -472,6 +486,7 @@ No pre-Broadway engagement recorded.
 | Other Hostesses | Helen Henderson |
 | Other Hostesses | Helen McKay |
 | Other Hostesses | Janet Spitzer |
+| Other Hostesses | Katharine Hepburn |
 | Other Hostesses | Katherine Burns |
 | Other Hostesses | Barbara Willison |
 | Other Hostesses | Peggy Vaughn |
@@ -499,6 +514,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -507,6 +526,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Winchell B Smith |
 | director (staging) | Winchell B Smith |
 
 ## Design
@@ -517,6 +537,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Golden |
 | producer | John Golden |
 
 ## Stage Crew
@@ -531,6 +552,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Philip Dunning |
 | playwright | Philip Dunning |
 
 ## Box Office
@@ -552,7 +574,6 @@ Julia, whose substance abuse has led her to a near breakdown, becomes jealous of
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

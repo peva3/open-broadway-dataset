@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-09-19"
   opening: "2006-09-28"
   closing: "2006-11-26"
 counts:
-  previews: null
+  previews: 10
   performances: 70
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "2006-09-28"
       end: "2006-11-26"
@@ -43,6 +43,14 @@ people:
   creative:
     - department: "direction"
       role: "director"
+      name: "Paul Kreppel"
+      person_id: "87763"
+    - department: "direction"
+      role: "Director"
+      name: "Murphy Cross"
+      person_id: "83011"
+    - department: "direction"
+      role: "Director"
       name: "Paul Kreppel"
       person_id: "87763"
     - department: "design"
@@ -69,6 +77,22 @@ people:
       role: "assistant lighting designer"
       name: "Nicholas Phillips"
       person_id: "84600"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Clifton Taylor"
+      person_id: "19137"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Gotwald"
+      person_id: "21784"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Nicholas Phillips"
+      person_id: "84600"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Steve O'Shea"
+      person_id: "101561"
   producers:
     - role: "producer"
       name: "Dan Whitten"
@@ -76,11 +100,53 @@ people:
     - role: "associate producer"
       name: "Jamie deRoy"
       person_id: "52368"
+    - role: "Producer"
+      name: "Roger Alan Gindi"
+      person_id: "95340"
+    - role: "Producer"
+      name: "Stewart F. Lane/Bonnie Comley"
+      person_id: "pbp-stewartflanebonniecomley"
+    - role: "Producer"
+      name: "Dan Whitten"
+      person_id: "20770"
+    - role: "Producer"
+      name: "Herbert Goldsmith"
+      person_id: "pbp-herbertgoldsmith"
+    - role: "Producer"
+      name: "Ken Grossman"
+      person_id: "pbp-kengrossman"
+    - role: "Producer"
+      name: "Bob Silver"
+      person_id: "pbp-bobsilver"
+    - role: "Producer"
+      name: "Rhonda Silver"
+      person_id: "pbp-rhondasilver"
+    - role: "Producer"
+      name: "Michael Jenkins"
+      person_id: "pbp-michaeljenkins"
+    - role: "Producer"
+      name: "Dallas Summer Musicals"
+      person_id: "20560"
+    - role: "Producer"
+      name: "WetRock Entertainment"
+      person_id: "pbp-wetrockentertainment"
+    - role: "Associate Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
   crew:
     - role: "production manager"
       name: "Jeff Wild"
       person_id: "54243"
     - role: "production stage manager"
+      name: "Lori Ann Zepp"
+      person_id: "68636"
+    - role: "Production Manager"
+      name: "Robert G. Mahon III"
+      person_id: "pbp-robertgmahoniii"
+    - role: "Production Manager"
+      name: "Jeff Wild"
+      person_id: "54243"
+    - role: "Production Stage Manager"
       name: "Lori Ann Zepp"
       person_id: "68636"
   orchestra: []
@@ -167,7 +233,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -189,19 +254,20 @@ sources:
 
 # Jay Johnson: The Two and Only
 
-*Original play · opened 28 September 2006 at the Hayes Theatre, New York*
+*Original play · opened 28 September 2006 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2006-09-28 |
-| Previewed from | — |
+| Previewed from | 2006-09-19 |
+| Previews | 10 |
 | Closed | 2006-11-26 |
 | Performances | 70 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -220,6 +286,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -228,12 +298,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Murphy Cross, Paul Kreppel |
 | director | Paul Kreppel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Nicholas Phillips, Steve O'Shea |
+| Lighting Design | Clifton Taylor |
+| Sound Design | David Gotwald |
 | assistant lighting designer | Nicholas Phillips |
 | assistant scenic designer | Jessie Moore |
 | associate scenic designer | Jo Winiarski |
@@ -245,6 +319,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Jamie deRoy |
+| Company Manager | A Scott Falk |
+| General Manager | Gindi Theatrical Management |
+| General Press Representative | DKC/O&amp;M, Richard Hillman, Rick Miramontez |
+| Marketing | HHC Marketing |
+| Producer | Bob Silver, Dallas Summer Musicals, Dan Whitten, Herbert Goldsmith, Ken Grossman, Michael Jenkins, Rhonda Silver, Roger Alan Gindi, Stewart F. Lane/Bonnie Comley, WetRock Entertainment |
 | advertising | Inc. Serino Coyne |
 | associate producer | Jamie deRoy |
 | company manager | A Scott Falk |
@@ -256,6 +337,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Jeff Wild, Robert G. Mahon III |
+| Production Stage Manager | Lori Ann Zepp |
 | production manager | Jeff Wild |
 | production stage manager | Lori Ann Zepp |
 
@@ -267,6 +350,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Design | Jessie Moore |
+| Associate Set Design | Jo Winiarski |
+| Conceiver | Jay Johnson, Murphy Cross, Paul Kreppel |
+| Original Music | Michael Andreas |
+| Photographer | Carol Rosegg, Ed Krieger |
+| Presented in 2006, Burbank | Colony Theatre |
+| Presented in 2006, Cambridge | American Repertory Theater |
+| Set Design | Beowulf Boritt |
+| World Premiere Presented in 2004, New York City | Atlantic Theater Company |
+| Writer | Jay Johnson |
 | conceiver | Paul Kreppel |
 | playwright | Jay Johnson |
 | production photographer | Carol Rosegg |
@@ -304,7 +397,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Oliverotto Da Ferma"
+      performer: "N. St. Clair Hales"
+      person_id: "pbp-nstclairhales"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,8 +171,22 @@ people:
       role: "director"
       name: "Lemist Esler"
       person_id: "65911"
+    - department: "direction"
+      role: "Director"
+      name: "Lemist Esler"
+      person_id: "65911"
+    - department: "direction"
+      role: "Director"
+      name: "William A Brady"
+      person_id: "110147"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew: []
@@ -233,6 +254,7 @@ sources:
 | --- | --- |
 | Opened | 1928-10-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-01-05 |
 | Performances | 88 |
 | Intermissions | 0 |
@@ -261,6 +283,7 @@ No pre-Broadway engagement recorded.
 | Jeffro | Warren Hymer |
 | Niccolo Machiavelli | Henry Hull |
 | Oliverotto Da Ferma | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Oliverotto Da Ferma | N. St. Clair Hales |
 | Ottaviano | Martin Berkeley |
 | Pretty Pietro | Denis Gurney |
 | Second Soldier | Lewis Milne |
@@ -273,6 +296,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -281,6 +308,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lemist Esler, William A Brady |
 | director | Lemist Esler |
 
 ## Design
@@ -291,6 +319,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman, William A Brady |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -305,6 +334,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lemist Esler |
 | playwright | Lemist Esler |
 
 ## Box Office

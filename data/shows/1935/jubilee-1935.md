@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1935-10-12"
       end: "1936-03-07"
@@ -737,6 +737,265 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Laura Hope Crews"
+      person_id: "64931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Ensemble"
+      performer: "Albert Amato"
+      person_id: "1999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Sandwich Man; Cabinet Minister"
+      performer: "Charles Brokaw"
+      person_id: "16011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cabinet Minister; Keeper of Zoo; Newsboy"
+      performer: "Leo Chalzel"
+      person_id: "66048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lifeguard"
+      performer: "Donald Douglas"
+      person_id: "24224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betty Allen"
+      person_id: "10454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Master of Ceremonies; Ensemble"
+      performer: "Harold Murray"
+      person_id: "43383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Virginia Allen"
+      person_id: "107778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bruce Barclay"
+      person_id: "13121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wyn Cahoon"
+      person_id: "112155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Castle"
+      person_id: "110372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen Cole"
+      person_id: "45088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tom Curley"
+      person_id: "105342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Denise Denning"
+      person_id: "22958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Warren Eaton"
+      person_id: "109496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alice Fitzsimmons"
+      person_id: "3264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jacqueline Franc"
+      person_id: "50952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Graves"
+      person_id: "25110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marion Heemsath"
+      person_id: "74089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Buddy Hertelle"
+      person_id: "13424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael James"
+      person_id: "78806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Janice Joyce"
+      person_id: "52989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Keogan"
+      person_id: "51749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Lewis"
+      person_id: "94419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helene Louise"
+      person_id: "45806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Philip Mann"
+      person_id: "89786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patricia Martin"
+      person_id: "87044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Millard"
+      person_id: "50504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mickey Moore"
+      person_id: "79495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Austra Neiman"
+      person_id: "7812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Victor Pullman"
+      person_id: "107220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Roemele"
+      person_id: "58452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sid Salzer"
+      person_id: "100041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bob Schultz"
+      person_id: "12143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rose Tyrrell"
+      person_id: "96239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gil White"
+      person_id: "40453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Whitney"
+      person_id: "50750"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -753,6 +1012,18 @@ people:
       role: "assistant musical director"
       name: "Richard Baravelle"
       person_id: "92493"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Richard Baravelle"
+      person_id: "92493"
+    - department: "music"
+      role: "Conductor"
+      name: "Frank Tours"
+      person_id: "36025"
+    - department: "music"
+      role: "Orchestration"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "director (dialogue)"
       name: "Monty Woolley"
@@ -761,11 +1032,37 @@ people:
       role: "choreographer (additional choreography)"
       name: "Tony De+Marco"
       person_id: "105872"
+    - department: "direction"
+      role: "Staging"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
+    - department: "direction"
+      role: "Additional Choreography"
+      name: "Tony De+Marco"
+      person_id: "105872"
     - department: "design"
       role: "costume designer"
       name: "Connie DePinna"
       person_id: "19443"
-  producers: []
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "Producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Producer"
+      name: "Sam H Harris"
+      person_id: "98098"
   crew:
     - role: "stage manager"
       name: "E John Kennedy"
@@ -773,6 +1070,18 @@ people:
     - role: "assistant stage manager"
       name: "Jerome Whyte"
       person_id: "54862"
+    - role: "Stage Manager"
+      name: "E John Kennedy"
+      person_id: "26140"
+    - role: "Assistant Stage Manager"
+      name: "Jerome Whyte"
+      person_id: "90515"
+    - role: "Assistant Stage Manager"
+      name: "Bernard Hart"
+      person_id: "9612"
+    - role: "Assistant Stage Manager"
+      name: "Jack Voeth"
+      person_id: "50721"
   orchestra: []
   replacements: []
 box_office:
@@ -831,7 +1140,7 @@ sources:
 
 # Jubilee
 
-*Original musical · opened 12 October 1935 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 12 October 1935 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -844,11 +1153,12 @@ The musical opened on Broadway in October 1935, in the midst of the Great Depres
 | --- | --- |
 | Opened | 1935-10-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1936-03-07 |
 | Performances | 169 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -859,50 +1169,85 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Sandwich Man; Cabinet Minister | Charles Brokaw |
+| Announcer; Ensemble | Albert Amato |
 | Cabinet Minister | Charles Brokaw |
+| Cabinet Minister; Keeper of Zoo; Newsboy | Leo Chalzel |
 | Charles Rausmiller (Mowgli) | Mark Plant |
+| Ensemble | Sid Salzer |
 | Ensemble | Adele Jurgens |
 | Ensemble | Tanya Sanina |
 | Ensemble | Betty Allen |
+| Ensemble | Tom Curley |
 | Ensemble | Vernon Hammer |
 | Ensemble | Vernon Tanner |
+| Ensemble | Victor Pullman |
+| Ensemble | Virginia Allen |
+| Ensemble | Warren Eaton |
+| Ensemble | William Castle |
 | Ensemble | Wilma Roeloff |
+| Ensemble | Wyn Cahoon |
+| Ensemble | Bob Schultz |
+| Ensemble | Bruce Barclay |
+| Ensemble | Buddy Hertelle |
 | Ensemble | Albert Amato |
 | Ensemble | David Preston |
+| Ensemble | Denise Denning |
 | Ensemble | Donald Brown |
 | Ensemble | Dorothy Atkins |
 | Ensemble | Dorothy Forsythe |
+| Ensemble | Dorothy Graves |
 | Ensemble | Elsa Walbridge |
 | Ensemble | Erika Zaranova |
+| Ensemble | Alice Fitzsimmons |
 | Ensemble | Evelyn Eaton |
 | Ensemble | Fred Nay |
+| Ensemble | Gil White |
 | Ensemble | Gilbert Wilson |
 | Ensemble | Grena Sloan |
+| Ensemble | Helen Cole |
+| Ensemble | Helene Louise |
 | Ensemble | Jack Donaldson |
+| Ensemble | Jack Millard |
+| Ensemble | Jack Whitney |
+| Ensemble | Jacqueline Franc |
+| Ensemble | James Keogan |
+| Ensemble | Janice Joyce |
 | Ensemble | Janice Winter |
 | Ensemble | Jay Hunter |
 | Ensemble | Jeanette Bradley |
 | Ensemble | Jerry Bruce |
 | Ensemble | John Moore |
+| Ensemble | John Roemele |
 | Ensemble | Joyce Johnson |
 | Ensemble | Jules Mann |
 | Ensemble | Kay Cameron |
 | Ensemble | Leslie Kingdon |
+| Ensemble | Marion Heemsath |
+| Ensemble | Austra Neiman |
+| Ensemble | Michael James |
+| Ensemble | Mickey Moore |
 | Ensemble | Miriam Curtis |
 | Ensemble | Norman Van Emburgh |
+| Ensemble | Patricia Martin |
 | Ensemble | Patricia Roe |
 | Ensemble | Peggy Seel |
+| Ensemble | Philip Mann |
 | Ensemble | Raymond Roe |
 | Ensemble | Robert Burns |
 | Ensemble | Robert Lewis |
+| Ensemble | Robert Lewis |
 | Ensemble | Rose Gale |
+| Ensemble | Rose Tyrrell |
 | Eric Dare | Derek Williams |
 | Eva Standing | May Boley |
 | Karen O'Kane | June Knight |
 | Keeper of Zoo | Leo Chalzell |
 | Laura Fitzgerald | Olive Reeves Smith |
 | Lifeguard | Don Douglas |
+| Lifeguard | Donald Douglas |
 | Lord Wyndham | Richie Ling |
+| Master of Ceremonies; Ensemble | Harold Murray |
 | Mrs. Watkins | Jane Evans |
 | Newsboy | Leo Chalzel |
 | Prince James | Charles Walters |
@@ -960,6 +1305,8 @@ No pre-Broadway engagement recorded.
 | The Satellites (Girls) | Katherine Howard |
 | The Satellites (Girls) | Kay Sloan |
 | The Usher | Ted Fetter |
+| Unnamed role | Betty Allen |
+| Unnamed role | Laura Hope Crews |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -967,10 +1314,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Richard Baravelle |
+| Conductor | Frank Tours |
+| Orchestration | Robert Russell Bennett |
 | assistant musical director | Richard Baravelle |
 | composer | Cole Porter |
 | conductor | Frank Tours |
@@ -979,6 +1333,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Choreography | Tony De+Marco |
+| Choreographer | Albertina Rasch |
+| Staging | Hassard Short |
 | choreographer (additional choreography) | Tony De+Marco |
 | director (dialogue) | Monty Woolley |
 
@@ -986,12 +1343,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Hassard Short |
+| Scenic Design | Jo Mielziner |
 | costume designer | Connie DePinna |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Ben Kornzweig |
+| Company Manager | Morris Jacobs |
+| Press Representative | John Peter Toohey |
+| Producer | Max Gordon, Sam H Harris |
 | assistant press representative | Ben Kornzweig |
 | company manager | Morris Jacobs |
 | press representative | John Peter Toohey |
@@ -1000,6 +1363,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bernard Hart, Jack Voeth, Jerome Whyte |
+| Stage Manager | E John Kennedy |
 | assistant stage manager | Jerome Whyte |
 | stage manager | E John Kennedy |
 
@@ -1011,6 +1376,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Moss Hart |
+| Costume and Modern Gown Design | Connie DePinna |
+| Costumes and Modern Gown Design | Irene Sharaff |
+| Dialogue Direction | Monty Woolley |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
+| Orchestra | The Martinique Orchestra |
+| Production Supervisor | Hassard Short |
+| Theatre Operator | Imperial Theatre Corporation |
 | bookwriter | Moss Hart |
 | costumes | Irene Sharaff |
 | musician | The Martinique Orchestra |

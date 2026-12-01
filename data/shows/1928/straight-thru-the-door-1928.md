@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-10-04"
-  closing: null
+  closing: "1928-11-01"
 counts:
   previews: null
   performances: 44
@@ -22,7 +22,7 @@ venues:
     - name: "49th Street Theatre"
       city: "New York"
       start: "1928-10-04"
-      end: null
+      end: "1928-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Roy Saunders"
+      performer: "John Edwards"
+      person_id: "57369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abby Thomas"
+      performer: "Ann Roth"
+      person_id: "5403"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,8 +171,15 @@ people:
       role: "director (staging)"
       name: "Maurice Barrett"
       person_id: "77098"
+    - department: "direction"
+      role: "Staging"
+      name: "Maurice Barrett"
+      person_id: "77098"
   producers:
     - role: "producer"
+      name: "William Hodge"
+      person_id: "110859"
+    - role: "Producer"
       name: "William Hodge"
       person_id: "110859"
   crew: []
@@ -197,7 +218,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -227,12 +247,13 @@ sources:
 | --- | --- |
 | Opened | 1928-10-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-11-01 |
 | Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 49th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -242,6 +263,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Abby Thomas | Ann Roth |
 | Abby Thomas | "ii" Ann Roth |
 | Amy Thomas | Marjorie Lytell |
 | Anna Ashland | Jeanette Fox Lee |
@@ -256,6 +278,7 @@ No pre-Broadway engagement recorded.
 | Martin Rollins | William Cullen |
 | Meyers | Jack C Connolly |
 | Mrs. Harriett Thomas | Ruth Gates |
+| Roy Saunders | John Edwards |
 | Roy Saunders | "ii" John Edwards |
 | Sarah Fernhardt | Margaret Mullen |
 | Wowser | Arthur Donaldson |
@@ -266,6 +289,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -274,6 +301,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Maurice Barrett |
 | director (staging) | Maurice Barrett |
 
 ## Design
@@ -284,6 +312,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | William Hodge |
 | producer | William Hodge |
 
 ## Stage Crew
@@ -298,6 +327,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Hodge |
 | playwright | William Hodge |
 
 ## Box Office
@@ -318,7 +348,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

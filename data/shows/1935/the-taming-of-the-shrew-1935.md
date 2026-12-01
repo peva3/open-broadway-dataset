@@ -282,12 +282,58 @@ people:
       start: null
       end: null
       note: null
+    - character: "Huntsman; Nathaniel"
+      performer: "Gilmore Bush"
+      person_id: "40572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid; Townswoman"
+      performer: "Jacqueline DeWit"
+      person_id: "50943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Haberdasher; Officer"
+      performer: "Thomas Gomez"
+      person_id: "104488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pantaloon; Tailor"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Huntsman; Philip"
+      performer: "Winston Ross"
+      person_id: "112046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Prisoner; Cook"
+      performer: "Stephen Sandes"
+      person_id: "101394"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
+    - department: "direction"
+      role: "Director"
       name: "Harry Wagstaff Gribble"
       person_id: "44489"
     - department: "design"
@@ -298,6 +344,14 @@ people:
       role: "costume designer"
       name: "Claggett Wilson"
       person_id: "18306"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Carolyn Hancock"
+      person_id: "15016"
+    - department: "design"
+      role: "Costume Design"
+      name: "Claggett Wilson"
+      person_id: "18306"
   producers:
     - role: "producer (in association with)"
       name: "John C Wilson"
@@ -305,11 +359,26 @@ people:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Associated Producer"
+      name: "John C Wilson"
+      person_id: "57054"
   crew:
     - role: "stage manager"
       name: "George Greenberg"
       person_id: "38809"
     - role: "assistant stage manager"
+      name: "Phyllis Connard"
+      person_id: "90024"
+    - role: "Stage Manager"
+      name: "George Greenberg"
+      person_id: "38809"
+    - role: "Assistant Stage Manager"
+      name: "Elizabeth Chester"
+      person_id: "29520"
+    - role: "Assistant Stage Manager"
       name: "Phyllis Connard"
       person_id: "90024"
   orchestra: []
@@ -385,6 +454,7 @@ The Taming of the Shrew has been adapted numerous times for stage, screen, opera
 | --- | --- |
 | Opened | 1935-09-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 129 |
 | Intermissions | 0 |
@@ -403,6 +473,7 @@ No pre-Broadway engagement recorded.
 | A Lord | Lowell Gilmore |
 | A Pedant | Robert Vivian |
 | A Prisoner | Stephen Sandes |
+| A Prisoner; Cook | Stephen Sandes |
 | Acrobat | Stuart Barlow |
 | Acrobat | George Snare |
 | Acrobat | Roy Rognan |
@@ -419,15 +490,20 @@ No pre-Broadway engagement recorded.
 | Gregory | Franklin Gray |
 | Gremio | George Graham |
 | Grumio | Horace Sinclair |
+| Haberdasher; Officer | Thomas Gomez |
 | Horse | Harry Be Gar |
 | Horse | Arthur Chester |
 | Hortensio | Barry Thomson |
 | Huntsman | John Balmer |
+| Huntsman; Nathaniel | Gilmore Bush |
+| Huntsman; Philip | Winston Ross |
 | Joseph | Thomas Coley |
 | Katharina | Lynn Fontanne |
 | Lucentio | Alan Hewitt |
+| Maid; Townswoman | Jacqueline DeWit |
 | Nathaniel | Gilmore Bush |
 | Officer | S Thomas Gomez |
+| Pantaloon; Tailor | LeRoi Operti |
 | Petruchio | Alfred Lunt |
 | Philip | Winston Ross |
 | Tailor | Le Roi Operti |
@@ -443,6 +519,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -451,12 +531,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harry Wagstaff Gribble |
 | director | Harry Wagstaff Gribble |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Claggett Wilson |
+| Scenic Design | Carolyn Hancock |
 | costume designer | Claggett Wilson |
 | scenic designer | Carolyn Hancock |
 
@@ -464,6 +547,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | John C Wilson |
+| Producer | The Theatre Guild |
 | producer | Guild |
 | producer (in association with) | John C Wilson |
 
@@ -471,6 +556,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Elizabeth Chester, Phyllis Connard |
+| Stage Manager | George Greenberg |
 | assistant stage manager | Phyllis Connard |
 | stage manager | George Greenberg |
 
@@ -482,6 +569,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

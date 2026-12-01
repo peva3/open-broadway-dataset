@@ -198,6 +198,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bill Brady"
+      performer: "Bruce MacFarlane"
+      person_id: "13212"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,14 +213,28 @@ people:
       role: "director"
       name: "Russell Fillmore"
       person_id: "96938"
+    - department: "direction"
+      role: "Director"
+      name: "Russell Fillmore"
+      person_id: "96938"
     - department: "design"
       role: "scenic designer"
+      name: "Everett Burgess"
+      person_id: "33055"
+    - department: "design"
+      role: "Scenic Design"
       name: "Everett Burgess"
       person_id: "33055"
   producers:
     - role: "producer"
       name: "Jesse L Lasky"
       person_id: "55113"
+    - role: "Producer"
+      name: "Jesse L Lasky"
+      person_id: "55113"
+    - role: "Producer"
+      name: "Henry Duffy"
+      person_id: "46097"
   crew: []
   orchestra: []
   replacements: []
@@ -279,6 +300,7 @@ sources:
 | --- | --- |
 | Opened | 1940-11-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-11-21 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -299,6 +321,7 @@ No pre-Broadway engagement recorded.
 | An Electrician | Charles McClelland |
 | Betty | Nina Clemens |
 | Bill | Charles G Martin |
+| Bill Brady | Bruce MacFarlane |
 | Bill Brady | Bruce McFarlane |
 | Bob Canfield | Fred Niblo |
 | Carol Adams | Jane Wyatt |
@@ -325,6 +348,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -333,18 +360,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Russell Fillmore |
 | director | Russell Fillmore |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Everett Burgess |
 | scenic designer | Everett Burgess |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Henry Duffy, Jesse L Lasky |
 | producer | Jesse L Lasky |
 
 ## Stage Crew
@@ -359,6 +389,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Ferdinand Reyher |
+| Writer | F Hugh Herbert, Hans Kraly |
 | playwright | Hans Kraly |
 
 ## Box Office

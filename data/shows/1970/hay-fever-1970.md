@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1970-10-29"
   opening: "1970-11-09"
   closing: "1970-11-28"
 counts:
-  previews: null
+  previews: 16
   performances: 24
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1970-11-09"
       end: "1970-11-28"
@@ -121,7 +121,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Sandy Tyrell; Simon Bliss"
+      performer: "Joseph Hindy"
+      person_id: "59673"
+      covers: null
+      start: null
+      end: null
+    - character: "Jackie Coryton; Sorel Bliss"
+      performer: "Kendall March"
+      person_id: "63259"
+      covers: null
+      start: null
+      end: null
+    - character: "Clara; Judith Bliss; Myra Arundel"
+      performer: "Carol Teitel"
+      person_id: "14835"
+      covers: null
+      start: null
+      end: null
+    - character: "David Bliss; Richard Greatham"
+      performer: "Richard Woods"
+      person_id: "93271"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -129,8 +153,16 @@ people:
       role: "composer (incidental music)"
       name: "Arthur Siegel"
       person_id: "7305"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Arthur Siegel"
+      person_id: "7305"
     - department: "direction"
       role: "director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "direction"
+      role: "Director"
       name: "Arvin Brown"
       person_id: "7444"
     - department: "design"
@@ -145,6 +177,22 @@ people:
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "associate producer"
       name: "Brandon Maggart"
@@ -152,6 +200,12 @@ people:
     - role: "producer"
       name: "Leonard Sillman"
       person_id: "66451"
+    - role: "Producer"
+      name: "Leonard Sillman"
+      person_id: "66451"
+    - role: "Associate Producer"
+      name: "Brandon Maggart"
+      person_id: "12662"
   crew:
     - role: "stage manager"
       name: "Dean McIlnay"
@@ -159,6 +213,12 @@ people:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Dean McIlnay"
+      person_id: "22578"
   orchestra: []
   replacements: []
 box_office:
@@ -205,11 +265,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -234,7 +291,7 @@ sources:
 
 # Hay Fever
 
-*Revival play · opened 09 November 1970 at the Hayes Theatre, New York*
+*Revival play · opened 09 November 1970 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -246,12 +303,13 @@ The play's original production opened in London in 1925 and ran for 337 performa
 | Field | Value |
 | --- | --- |
 | Opened | 1970-11-09 |
-| Previewed from | — |
+| Previewed from | 1970-10-29 |
+| Previews | 16 |
 | Closed | 1970-11-28 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -280,24 +338,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Clara; Judith Bliss; Myra Arundel | Carol Teitel | Understudy/Swing |
+| David Bliss; Richard Greatham | Richard Woods | Understudy/Swing |
+| Jackie Coryton; Sorel Bliss | Kendall March | Understudy/Swing |
+| Sandy Tyrell; Simon Bliss | Joseph Hindy | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Arthur Siegel |
 | composer (incidental music) | Arthur Siegel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Arvin Brown |
 | director | Arvin Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Hair Design | Ronald Demann |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | Jane Greenwood |
 | hair designer | Ronald De Mann |
 | lighting designer | Ben Edwards |
@@ -306,6 +379,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Brandon Maggart |
+| General Manager | Norman Maibaum |
+| Press Assistant | Irene Gandy |
+| Press Representative | David Roggensack, Howard Atlee |
+| Producer | Leonard Sillman |
 | advertising | Inc. Krone-Olim Advertising |
 | associate producer | Brandon Maggart |
 | general manager | Norman Maibaum |
@@ -317,6 +395,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Dean McIlnay |
 | production stage manager | Mortimer Halpern |
 | stage manager | Dean McIlnay |
 
@@ -328,6 +408,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Writer | Noel Coward |
 | assistant to miss greenwood | David James |
 | assistant to mr. edwards | Harold Tine |
 | playwright | Noel Coward |
@@ -358,14 +440,12 @@ The action is set in the Hall of David Bliss's house at Cookham, Berkshire, by t
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

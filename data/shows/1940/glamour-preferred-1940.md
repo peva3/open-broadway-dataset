@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1940-11-15"
       end: "1940-11-23"
@@ -174,12 +174,23 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Antoinette Perry"
+      person_id: "pbp-antoinetteperry"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
   producers:
     - role: "producer"
+      name: "Brock Pemberton"
+      person_id: "13045"
+    - role: "Producer"
       name: "Brock Pemberton"
       person_id: "13045"
   crew: []
@@ -239,7 +250,7 @@ sources:
 
 # Glamour Preferred
 
-*Original play · opened 15 November 1940 at the Booth Theatre (Broadway), New York*
+*Original play · opened 15 November 1940 at the Booth Theatre, New York*
 
 ## Run
 
@@ -247,11 +258,12 @@ sources:
 | --- | --- |
 | Opened | 1940-11-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-11-23 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -289,24 +301,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Antoinette Perry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Brock Pemberton |
 | producer | Brock Pemberton |
 
 ## Stage Crew
@@ -321,6 +341,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Colin Clements, Florence Ryerson |
 | playwright | Florence Ryerson |
 
 ## Box Office

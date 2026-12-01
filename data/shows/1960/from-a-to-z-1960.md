@@ -135,6 +135,111 @@ people:
       start: null
       end: null
       note: null
+    - character: "Alicia Cadwallader-Smith; Girl; Governess; Grandmother; Mrs. Twiceover; She"
+      performer: "Hermione Gingold"
+      person_id: "46876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Child; Colonel Spicer; Narrator; Sergeant"
+      performer: "Alvin Epstein"
+      person_id: "4095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Head Nanny; Mother; Myrna; The Star; Woman"
+      performer: "Louise Hoff"
+      person_id: "69483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron von Klaptrap; Father; He; The Director"
+      performer: "Elliott Reid"
+      person_id: "30083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Red Shoes\" Dancer; Average Man; Balloon; Child; Gentleman; Harry"
+      performer: "Kelly Brown"
+      person_id: "63074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Man; Child; Medic; Son; The Writer"
+      performer: "Stuart Damon"
+      person_id: "101819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Enemy; Fred; Patsy"
+      performer: "Bob Dishy"
+      person_id: "11974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Red Shoes\" Dancer; Lady; Nanny; One More Pill; Rita"
+      performer: "Isabelle Farrell"
+      person_id: "48978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Red Shoes\" Dancer; Balloon; Child; Gentleman; Medic; Vitamin"
+      performer: "Michael Fesco"
+      person_id: "78659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Red Shoes\" Dancer; Private"
+      performer: "Larry Hovis"
+      person_id: "64723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Stranger; Balloon; Nanny; Ruthie; Sexaphine"
+      performer: "Nora Kovach"
+      person_id: "85199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Red Shoes\" Dancer; Balloon; Child; Gentleman; Private; Vitamin"
+      performer: "Doug Spingler"
+      person_id: "25611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blonde; Child; Daughter"
+      performer: "Paula Stewart"
+      person_id: "88183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Red Shoes\" Dancer; Alice; Balloon; Benzabang; Lady; Linda; Nanny"
+      performer: "Beryl Towbin"
+      person_id: "10129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Red Shoes\" Dancer; Balloon; Lady; Nanny; Pilltown; Virginia"
+      performer: "Virginia Vestoff"
+      person_id: "108056"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -151,6 +256,22 @@ people:
       role: "vocal music arranger"
       name: "Milton Greene"
       person_id: "80080"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Greene"
+      person_id: "80080"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jay Brower"
+      person_id: "53253"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Milton Greene"
+      person_id: "80080"
     - department: "direction"
       role: "director"
       name: "Christopher Hewett"
@@ -163,12 +284,36 @@ people:
       role: "associate director"
       name: "Tom Hansen"
       person_id: "105430"
+    - department: "direction"
+      role: "Director"
+      name: "Christopher Hewett"
+      person_id: "18091"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ray Harrison"
+      person_id: "91530"
     - department: "design"
       role: "scenic designer"
       name: "Fred Voelpel"
       person_id: "36679"
     - department: "design"
       role: "hair designer"
+      name: "Serge Casal"
+      person_id: "99281"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Costume Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Hair Design"
       name: "Serge Casal"
       person_id: "99281"
   producers:
@@ -178,6 +323,12 @@ people:
     - role: "assistant to the producer"
       name: "Irl Mowery"
       person_id: "48649"
+    - role: "Producer"
+      name: "Carroll Masterson"
+      person_id: "15174"
+    - role: "Producer"
+      name: "Harris Masterson"
+      person_id: "43654"
   crew:
     - role: "assistant stage manager"
       name: "Edwin Aldridge"
@@ -186,6 +337,12 @@ people:
       name: "Fred Hearn"
       person_id: "36440"
     - role: "stage manager"
+      name: "Joseph Olney"
+      person_id: "59894"
+    - role: "Production Stage Manager"
+      name: "Fred Hearn"
+      person_id: "36440"
+    - role: "Stage Manager"
       name: "Joseph Olney"
       person_id: "59894"
   orchestra: []
@@ -259,6 +416,7 @@ From A to Z is a musical revue with a book by Woody Allen, Herbert Farjeon, and 
 | --- | --- |
 | Opened | 1960-04-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-05-07 |
 | Performances | 21 |
 | Intermissions | 1 |
@@ -276,11 +434,26 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "Red Shoes" Dancer | Larry Hovis |
 | "Red Shoes" Dancer | Michael Fesco |
+| "Red Shoes" Dancer; Alice; Balloon; Benzabang; Lady; Linda; Nanny | Beryl Towbin |
+| "Red Shoes" Dancer; Average Man; Balloon; Child; Gentleman; Harry | Kelly Brown |
+| "Red Shoes" Dancer; Balloon; Child; Gentleman; Medic; Vitamin | Michael Fesco |
+| "Red Shoes" Dancer; Balloon; Child; Gentleman; Private; Vitamin | Doug Spingler |
+| "Red Shoes" Dancer; Balloon; Lady; Nanny; Pilltown; Virginia | Virginia Vestoff |
+| "Red Shoes" Dancer; Lady; Nanny; One More Pill; Rita | Isabelle Farrell |
+| "Red Shoes" Dancer; Private | Larry Hovis |
+| A Man; Child; Medic; Son; The Writer | Stuart Damon |
+| A Stranger; Balloon; Nanny; Ruthie; Sexaphine | Nora Kovach |
 | Alice | Beryl Towbin |
+| Alicia Cadwallader-Smith; Girl; Governess; Grandmother; Mrs. Twiceover; She | Hermione Gingold |
 | Baron von Klaptrap | Elliott Reid |
+| Baron von Klaptrap; Father; He; The Director | Elliott Reid |
+| Blonde; Child; Daughter | Paula Stewart |
 | Boy | Alvin Epstein |
+| Boy; Child; Colonel Spicer; Narrator; Sergeant | Alvin Epstein |
 | Child | Bob Dishy |
+| Child; Enemy; Fred; Patsy | Bob Dishy |
 | Gentleman | Kelly Brown |
+| Head Nanny; Mother; Myrna; The Star; Woman | Louise Hoff |
 | Mrs. Twiceover | Hermione Gingold |
 | Performer | Virginia Vestoff |
 | Performer | Isabelle Farrell |
@@ -296,10 +469,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Jay Brower, Jonathan Tunick |
+| Musical Director | Milton Greene |
+| Vocal Arrangements | Milton Greene |
 | dance music arranger | Jack Holmes |
 | orchestrator | Jay Brower |
 | vocal music arranger | Milton Greene |
@@ -308,6 +488,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ray Harrison |
+| Director | Christopher Hewett |
 | associate director | Tom Hansen |
 | choreographer | Ray Harrison |
 | director | Christopher Hewett |
@@ -316,6 +498,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Fred Voelpel |
+| Hair Design | Serge Casal |
+| Lighting Design | Fred Voelpel |
+| Scenic Design | Fred Voelpel |
 | hair designer | Serge Casal |
 | scenic designer | Fred Voelpel |
 
@@ -323,6 +509,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Al Goldin |
+| General Press Representative | Irvin Dorfman |
+| Press Representative | Jane Randall |
+| Producer | Carroll Masterson, Harris Masterson |
 | assistant to the producer | Irl Mowery |
 | general manager | Al Goldin |
 | general press representative | Irvin Dorfman |
@@ -333,6 +523,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Fred Hearn |
+| Stage Manager | Joseph Olney |
 | assistant stage manager | Edwin Aldridge |
 | production stage manager | Fred Hearn |
 | stage manager | Joseph Olney |
@@ -345,6 +537,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "On the Beach" Devised by | Christopher Hewett, Mark Epstein |
+| Book | Herbert Farjeon, Woody Allen |
+| Book Adaptation | Nina Warner Hook |
+| Dance Arrangements | Jack Holmes |
+| Featured Songs | Charles Zwar, Dickson Hughes, Everett Sloane, Fred Ebb, Jack Holmes, Jay Thompson, Jerry Herman, Mary Rodgers, Norman L. Martin, Paul Klein, William Dyer |
+| Featured Songs with Lyrics | Alan Melville, Dickson Hughes, Don Parks, Everett Sloane, Fred Ebb, Jack Holmes, Jay Thompson, Jerry Herman, Lee Goldsmith, Marshall Barer, Norman L. Martin |
+| Miss Gingold's Couturier Gowns | Scaasi |
+| Music Contractor | Morris Stonzek |
 | bookwriter | Nina Warner Hook |
 | music contractor | Morris Stonzek |
 | theatre owner / operator | The Shubert Organization |

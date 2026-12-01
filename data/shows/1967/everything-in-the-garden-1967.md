@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-11-16"
   opening: "1967-11-29"
   closing: "1968-02-10"
 counts:
-  previews: null
+  previews: 14
   performances: 84
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Richard"
+      performer: "Barry Nelson"
+      person_id: "90489"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Richard"
+      performer: "Mark O'Daniels"
+      person_id: "74752"
+      covers: null
+      start: null
+      end: null
+    - character: "Beryl; Cynthia; Louise"
+      performer: "Delphi Harrington"
+      person_id: "22897"
+      covers: null
+      start: null
+      end: null
+    - character: "Roger"
+      performer: "Steve Skiles"
+      person_id: "101597"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -140,6 +165,10 @@ people:
       role: "director"
       name: "Peter Glenville"
       person_id: "89174"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Glenville"
+      person_id: "89174"
     - department: "design"
       role: "lighting designer"
       name: "Tharon Musser"
@@ -148,15 +177,36 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Theater 1968"
+      person_id: "pbp-theater1968"
   crew:
     - role: "production stage manager"
       name: "Gerald O'Brien"
       person_id: "39920"
     - role: "stage manager"
+      name: "Joseph Cali"
+      person_id: "59462"
+    - role: "Production Stage Manager"
+      name: "Gerald O'Brien"
+      person_id: "39920"
+    - role: "Stage Manager"
       name: "Joseph Cali"
       person_id: "59462"
   orchestra: []
@@ -190,11 +240,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -229,7 +276,8 @@ Everything in the Garden is a play by Giles Cooper, first produced by The Royal 
 | Field | Value |
 | --- | --- |
 | Opened | 1967-11-29 |
-| Previewed from | — |
+| Previewed from | 1967-11-16 |
+| Previews | 14 |
 | Closed | 1968-02-10 |
 | Performances | 84 |
 | Intermissions | 0 |
@@ -257,6 +305,7 @@ No pre-Broadway engagement recorded.
 | Perry | Charles Baxter |
 | Richard | Mark O'Daniels |
 | Richard | Barry Nelson |
+| Richard | Barry Nelson |
 | Roger | Steve Skiles |
 | Roger | Richard Thomas |
 
@@ -264,7 +313,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beryl; Cynthia; Louise | Delphi Harrington | Understudy/Swing |
+| Richard | Mark O'Daniels | Understudy/Swing |
+| Roger | Steve Skiles | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -274,6 +331,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Glenville |
 | assistant to the director | Merrily Mossman |
 | director | Peter Glenville |
 
@@ -281,6 +339,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Ritman |
+| Lighting Design | Tharon Musser |
+| Scenic Design | William Ritman |
 | lighting designer | Tharon Musser |
 | scenic designer | William Ritman |
 
@@ -288,6 +349,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Press Representative | David P Rothenberg, Dorothy Ross |
+| Producer | Theater 1968 |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Dorothy Ross |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -296,6 +360,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Gerald O'Brien |
+| Stage Manager | Joseph Cali |
 | production stage manager | Gerald O'Brien |
 | stage manager | Joseph Cali |
 
@@ -307,6 +373,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play by | Giles Cooper |
+| Writer | Edward Albee |
 | playwright | Edward Albee |
 | production assistant | James Prideaux |
 
@@ -328,8 +396,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -337,7 +403,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

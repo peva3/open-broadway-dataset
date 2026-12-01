@@ -289,12 +289,44 @@ people:
       start: null
       end: null
       note: null
+    - character: "Decker"
+      performer: "Joseph Allen"
+      person_id: "pbp-josephallen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Rocco"
+      performer: "Arden Benlain"
+      person_id: "6497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kenney"
+      performer: "Ashley Cooper"
+      person_id: "pbp-ashleycooper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry"
+      performer: "Clifford L Jones"
+      person_id: "19089"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Melville Burke"
+      person_id: "78147"
+    - department: "direction"
+      role: "Staging"
       name: "Melville Burke"
       person_id: "78147"
   producers: []
@@ -364,6 +396,7 @@ sources:
 | --- | --- |
 | Opened | 1932-05-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -388,6 +421,7 @@ No pre-Broadway engagement recorded.
 | Chauffeur | Frank McDonald |
 | Columbus | Jack Rigo |
 | Decker | "i" Joseph Allen |
+| Decker | Joseph Allen |
 | Delroy | Robert Barrat |
 | Doorman | Frederick Malcolm |
 | Dr. Hollis | Roman Bohnen |
@@ -396,7 +430,9 @@ No pre-Broadway engagement recorded.
 | Gregg | Edward Butler |
 | Jerry | Huntly Weston |
 | Kenney | "i" Ashley Cooper |
+| Kenney | Ashley Cooper |
 | Larry | Clifford Jones |
+| Larry | Clifford L Jones |
 | Lester Kingsley | Griffin Crafts |
 | Louise | Lillian Savin |
 | Manesco | David Manley |
@@ -408,6 +444,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Fisher | Elise Bartlett |
 | Mrs. Larrabie | Francesca Hill |
 | Mrs. Marino | June Mullin |
+| Mrs. Rocco | Arden Benlain |
 | Mrs. Rocco | Arden Benlian |
 | Murdock | Howard St John |
 | Peters | Robert Shayne |
@@ -423,6 +460,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -431,6 +472,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Melville Burke |
 | director (staging) | Melville Burke |
 
 ## Design
@@ -453,6 +495,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Milton Herbert Gropper |
 | playwright | Milton Herbert Gropper |
 
 ## Box Office

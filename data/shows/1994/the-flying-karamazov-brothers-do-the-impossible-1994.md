@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-11-15"
   opening: "1994-11-20"
   closing: "1995-01-01"
 counts:
-  previews: null
+  previews: 7
   performances: 50
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1994-11-20"
       end: "1995-01-01"
@@ -66,12 +66,28 @@ people:
       role: "musical director"
       name: "Doug Wieselman"
       person_id: "25623"
+    - department: "music"
+      role: "Musical Director"
+      name: "Douglas Wieselman"
+      person_id: "25765"
   producers:
     - role: "producer"
       name: "The Imagination Company"
       person_id: "103799"
+    - role: "Producer"
+      name: "The Imagination Company"
+      person_id: "103799"
+    - role: "Producer"
+      name: "Herbert Goldsmith"
+      person_id: "pbp-herbertgoldsmith"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
   crew:
     - role: "stage manager"
+      name: "Shannon Rhodes"
+      person_id: "99498"
+    - role: "Stage Manager"
       name: "Shannon Rhodes"
       person_id: "99498"
   orchestra: []
@@ -143,7 +159,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -165,19 +180,20 @@ sources:
 
 # The Flying Karamazov Brothers "Do The Impossible"
 
-*Original production · opened 20 November 1994 at the Hayes Theatre, New York*
+*Original production · opened 20 November 1994 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1994-11-20 |
-| Previewed from | — |
+| Previewed from | 1994-11-15 |
+| Previews | 7 |
 | Closed | 1995-01-01 |
 | Performances | 50 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -199,10 +215,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Douglas Wieselman |
 | musical director | Doug Wieselman |
 
 ## Direction and Choreography
@@ -217,6 +238,11 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Abby Evans |
+| General Manager | Childs Management Corporation |
+| General Press Representative | Aperture Public Relations |
+| Producer | Herbert Goldsmith, Jujamcyn Theaters, The Imagination Company |
 | advertising | Inc. Serino Coyne |
 | company manager | Abby Evans |
 | general manager | Childs Management Corporation |
@@ -227,6 +253,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Shannon Rhodes |
 | stage manager | Shannon Rhodes |
 
 ## Orchestra
@@ -237,6 +264,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Orchestra | Kamikaze Ground Crew |
+| Sound Consultant | Thomas Morse |
+| Technical Supervisor | Kenneth G Keneally |
 | sound consultant | Tom Morse |
 | technical supervisor | Ken Keneally |
 | theatre owner / operator | Donald Tick |
@@ -272,7 +302,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

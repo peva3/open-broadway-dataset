@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1940-04-04"
       end: "1940-06-15"
@@ -380,6 +380,286 @@ people:
       start: null
       end: null
       note: null
+    - character: "Higher and Higher Specialty Boy; The Cat; The Cat"
+      performer: "Ted Adair"
+      person_id: "103160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Girl"
+      performer: "June Allyson"
+      person_id: "61375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Girl; Purity; Purity"
+      performer: "Jane Ball"
+      person_id: "52470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Byng; Byng"
+      performer: "Robert Chisholm"
+      person_id: "93877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilda O'Brien; Hilda O'Brien"
+      performer: "Eva Condon"
+      person_id: "32587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Girl"
+      performer: "Ronnie Cunningham"
+      person_id: "95854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Girl; The Bat; The Bat"
+      performer: "Sigrid Dagnie"
+      person_id: "100234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike O'Brien; Mike O'Brien"
+      performer: "Lee Dixon"
+      person_id: "65603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl; Singing Girl"
+      performer: "Kay Duncan"
+      person_id: "62830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Girl"
+      performer: "Eleanor Eberle"
+      person_id: "29025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marie Nash"
+      person_id: "73622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrick O'Toole; Patrick O'Toole"
+      performer: "Leif Erickson"
+      person_id: "65796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen; Ellen"
+      performer: "Janet Fox"
+      person_id: "52859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Girl"
+      performer: "Miriam Franklin"
+      person_id: "80397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy; The Gorilla; The Gorilla"
+      performer: "Joseph Granville"
+      person_id: "59627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soda Jerker; Soda Jerker; Truckman; Truckman"
+      performer: "George Griffith"
+      person_id: "38816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zachary Ash; Zachary Ash"
+      performer: "Jack Haley"
+      person_id: "50298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nursemaid; Nursemaid; Singing Girl"
+      performer: "Gloria Hope"
+      person_id: "41079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peggy Stewart"
+      person_id: "88698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scullery Maid; Scullery Maid; Singing Girl"
+      performer: "Marie Louise Quevli"
+      person_id: "73583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Boy"
+      performer: "Michael Moore"
+      person_id: "79000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cop; Cop; Singing Boy"
+      performer: "Richard Moore"
+      person_id: "92990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coachman; Handyman; Handyman; Higher and Higher Specialty Boy"
+      performer: "Fred Nay"
+      person_id: "36568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snorri; Snorri"
+      performer: "Fin Olsen"
+      person_id: "33760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Girl"
+      performer: "Kay Picture"
+      person_id: "62875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Boy"
+      performer: "Burton Pierce"
+      person_id: "13583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ladies' Maid; Ladies' Maid; Nursemaid; Nursemaid; Singing Girl"
+      performer: "Jane Richardson"
+      person_id: "52728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Boy"
+      performer: "Harry Rogue"
+      person_id: "44348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandy Moore; Sandy Moore"
+      performer: "Shirley Ross"
+      person_id: "99951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy; Soda Jerker; Soda Jerker; Truckman; Truckman"
+      performer: "Robert Rounseville"
+      person_id: "94758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cop; Cop; Singing Boy; Truckman; Truckman"
+      performer: "Joseph Scandur"
+      person_id: "59998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Cop; First Cop; Singing Boy"
+      performer: "Robert Shanley"
+      person_id: "94798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sharkey"
+      performer: "Sharkey"
+      person_id: "pbp-sharkey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nursemaid; Nursemaid; Singing Girl"
+      performer: "Hollace Shaw"
+      person_id: "47120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Boy"
+      performer: "William Skipper"
+      person_id: "111509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Whiffen; Miss Whiffen"
+      performer: "Hilda Spong"
+      person_id: "47028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Girl; The Frog; The Frog"
+      performer: "Lyda Sue"
+      person_id: "70276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Footman; Footman; Higher and Higher Specialty Boy"
+      performer: "Carl Trees"
+      person_id: "14404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Couturier; Couturier"
+      performer: "Jack Whitney"
+      person_id: "50750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dottie; Dottie"
+      performer: "Billie Worth"
+      person_id: "11441"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -392,6 +672,14 @@ people:
       role: "orchestrator"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Conductor"
+      name: "Al Goodman"
+      person_id: "1586"
+    - department: "music"
+      role: "Music Orchestration"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "direction"
       role: "director"
       name: "Joshua Logan"
@@ -400,6 +688,14 @@ people:
       role: "choreographer"
       name: "\"i\" Robert Alton"
       person_id: "93689"
+    - department: "direction"
+      role: "Director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Alton"
+      person_id: "93688"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -408,8 +704,19 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew: []
@@ -473,7 +780,7 @@ sources:
 
 # Higher and Higher
 
-*Original musical · opened 04 April 1940 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 04 April 1940 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -485,11 +792,12 @@ Higher and Higher is a musical comedy with music by Richard Rodgers, lyrics by L
 | --- | --- |
 | Opened | 1940-04-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-06-15 |
 | Performances | 84 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -501,28 +809,60 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Byng | Robert Chisholm |
+| Byng; Byng | Robert Chisholm |
+| Coachman; Handyman; Handyman; Higher and Higher Specialty Boy | Fred Nay |
+| Cop; Cop; Singing Boy | Richard Moore |
+| Cop; Cop; Singing Boy; Truckman; Truckman | Joseph Scandur |
 | Couturier | Jack Whitney |
+| Couturier; Couturier | Jack Whitney |
 | Dottie | Billie Worth |
+| Dottie; Dottie | Billie Worth |
 | Ellen | Janet Fox |
+| Ellen; Ellen | Janet Fox |
+| First Cop; First Cop; Singing Boy | Robert Shanley |
+| Footman; Footman; Higher and Higher Specialty Boy | Carl Trees |
+| Higher and Higher Specialty Boy | William Skipper |
 | Higher and Higher Specialty Boy | Billy Skipper Jr. |
 | Higher and Higher Specialty Boy | Bunnie Hightower |
+| Higher and Higher Specialty Boy | Burton Pierce |
 | Higher and Higher Specialty Boy | Carl Trees |
 | Higher and Higher Specialty Boy | Cliff Ferre |
 | Higher and Higher Specialty Boy | Frederic Nay |
+| Higher and Higher Specialty Boy | Harry Rogue |
 | Higher and Higher Specialty Boy | Jack Seymour |
 | Higher and Higher Specialty Boy | Louis Hightower |
 | Higher and Higher Specialty Boy | Michael Moore |
+| Higher and Higher Specialty Boy | Michael Moore |
+| Higher and Higher Specialty Boy; The Cat; The Cat | Ted Adair |
 | Higher and Higher Specialty Girl | Vera Ellen |
+| Higher and Higher Specialty Girl | Eleanor Eberle |
 | Higher and Higher Specialty Girl | Irene Austin |
+| Higher and Higher Specialty Girl | June Allyson |
+| Higher and Higher Specialty Girl | Kay Picture |
 | Higher and Higher Specialty Girl | Marguerite James |
+| Higher and Higher Specialty Girl | Miriam Franklin |
+| Higher and Higher Specialty Girl | Ronnie Cunningham |
+| Higher and Higher Specialty Girl; Purity; Purity | Jane Ball |
+| Higher and Higher Specialty Girl; The Bat; The Bat | Sigrid Dagnie |
+| Higher and Higher Specialty Girl; The Frog; The Frog | Lyda Sue |
 | Hilda O'Brien | Eva Condon |
+| Hilda O'Brien; Hilda O'Brien | Eva Condon |
+| Ladies' Maid; Ladies' Maid; Nursemaid; Nursemaid; Singing Girl | Jane Richardson |
 | Mike O'Brien | Lee Dixon |
+| Mike O'Brien; Mike O'Brien | Lee Dixon |
 | Minnie Sorenson | Marta Eggert |
 | Minnie Sorenson | Marta Eggerth |
 | Miss Whiffen | Hilda Spong |
+| Miss Whiffen; Miss Whiffen | Hilda Spong |
 | Nursemaid | Jane Richardson |
+| Nursemaid; Nursemaid; Singing Girl | Gloria Hope |
+| Nursemaid; Nursemaid; Singing Girl | Hollace Shaw |
 | Patrick O'Toole | Leif Erickson |
+| Patrick O'Toole; Patrick O'Toole | Leif Erickson |
 | Sandy Moore | Shirley Ross |
+| Sandy Moore; Sandy Moore | Shirley Ross |
+| Scullery Maid; Scullery Maid; Singing Girl | Marie Louise Quevli |
+| Sharkey | Sharkey |
 | Singer | Hollace Shaw |
 | Singer | Joseph Granville |
 | Singer | Joseph Scandur |
@@ -530,11 +870,16 @@ No pre-Broadway engagement recorded.
 | Singing Boy | William Geery |
 | Singing Boy | Richard Moore |
 | Singing Boy | Robert Shanley |
+| Singing Boy; Soda Jerker; Soda Jerker; Truckman; Truckman | Robert Rounseville |
+| Singing Boy; The Gorilla; The Gorilla | Joseph Granville |
 | Singing Girl | Gloria Hope |
 | Singing Girl | Marie Louise Quevli |
 | Singing Girl | Marie Nash |
+| Singing Girl; Singing Girl | Kay Duncan |
 | Snorri | Fin Olsen |
+| Snorri; Snorri | Fin Olsen |
 | Soda Jerker | Robert Rounseville |
+| Soda Jerker; Soda Jerker; Truckman; Truckman | George Griffith |
 | Specialty Boy | Burton Pierce |
 | Specialty Boy | Harry Rogue |
 | Specialty Boy | Michael Moore |
@@ -549,7 +894,10 @@ No pre-Broadway engagement recorded.
 | The Cat | Ted Adair |
 | The Frog | Lyda Sue |
 | Truckman | George Griffith |
+| Unnamed role | Marie Nash |
+| Unnamed role | Peggy Stewart |
 | Zachary Ash | Jack Haley |
+| Zachary Ash; Zachary Ash | Jack Haley |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -557,10 +905,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Al Goodman |
+| Music Orchestration | Hans Spialek |
 | conductor | Al Goodman |
 | orchestrator | Hans Spialek |
 
@@ -568,6 +922,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Alton |
+| Director | Joshua Logan |
 | choreographer | "i" Robert Alton |
 | director | Joshua Logan |
 
@@ -575,6 +931,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Scenic Design | Jo Mielziner |
 | costume designer | Lucinda Ballard |
 | scenic designer | Jo Mielziner |
 
@@ -582,6 +940,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -596,6 +955,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on an Idea by | Irvin Pincus |
+| Book | Gladys Hurlbut, Joshua Logan |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
 | bookwriter | Joshua Logan |
 | source material (based on idea) | Irvin Pincus |
 

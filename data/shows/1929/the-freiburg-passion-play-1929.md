@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-04-29"
-  closing: null
+  closing: "1929-06-01"
 counts:
   previews: null
   performances: 48
@@ -22,7 +22,7 @@ venues:
     - name: "Hippodrome Theatre"
       city: "New York"
       start: "1929-04-29"
-      end: null
+      end: "1929-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -240,6 +240,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Quintus"
+      performer: "John J Moses"
+      person_id: "57814"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -248,8 +255,15 @@ people:
       role: "director (staging)"
       name: "David Belasco"
       person_id: "21533"
+    - department: "direction"
+      role: "Staging"
+      name: "David Belasco"
+      person_id: "21533"
   producers:
     - role: "producer"
+      name: "Morris Gest"
+      person_id: "81857"
+    - role: "Producer"
       name: "Morris Gest"
       person_id: "81857"
   crew: []
@@ -288,7 +302,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -318,12 +331,13 @@ sources:
 | --- | --- |
 | Opened | 1929-04-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-06-01 |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Hippodrome Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -355,6 +369,7 @@ No pre-Broadway engagement recorded.
 | Peter | Heinrich Hauk |
 | Pontius Pilate | Lothar Maryring |
 | Quintus | J Moses |
+| Quintus | John J Moses |
 | Rabbi | Joseph Langer |
 | Rachel | Anna Miller |
 | Second Murderer | Fritz Schmitt |
@@ -370,6 +385,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -378,6 +397,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | David Belasco |
 | director (staging) | David Belasco |
 
 ## Design
@@ -388,6 +408,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Morris Gest |
 | producer | Morris Gest |
 
 ## Stage Crew
@@ -420,7 +441,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

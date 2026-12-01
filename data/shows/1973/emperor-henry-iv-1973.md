@@ -13,7 +13,7 @@ dates:
   opening: "1973-03-28"
   closing: "1973-04-28"
 counts:
-  previews: null
+  previews: 3
   performances: 37
   intermissions: 0
 runtime_minutes: null
@@ -224,6 +224,7 @@ sources:
 | --- | --- |
 | Opened | 1973-03-28 |
 | Previewed from | — |
+| Previews | 3 |
 | Closed | 1973-04-28 |
 | Performances | 37 |
 | Intermissions | 0 |
@@ -260,6 +261,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-03-18"
   opening: "1963-03-21"
   closing: "1963-04-06"
 counts:
-  previews: null
+  previews: 5
   performances: 17
   intermissions: 0
 runtime_minutes: null
@@ -107,12 +107,213 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Waiter"
+      performer: "Don Billett"
+      person_id: "23911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Lazar"
+      performer: "Sudie Bond"
+      person_id: "101898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Parker"
+      performer: "Milo Boulton"
+      person_id: "80032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Kelly"
+      performer: "Heywood Hale Broun"
+      person_id: "46936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Jenny Stern"
+      performer: "Lili Darvas"
+      person_id: "67220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Evelyn"
+      performer: "Avril Gentles"
+      person_id: "7863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Binkie-Pie"
+      performer: "Henry Gibson"
+      person_id: "46146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rona Halpern"
+      performer: "Ruth Gordon"
+      person_id: "97178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Knopf; Mrs. Lamb"
+      performer: "Dorothy Greener"
+      person_id: "25113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Kaufman"
+      performer: "Eda Heinemann"
+      person_id: "26664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. O'Hare"
+      performer: "Leonard Hicks"
+      person_id: "66387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernard Halpern"
+      performer: "Anthony Holland"
+      person_id: "6180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Jane Laughlin"
+      person_id: "52651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Zachary Katz"
+      performer: "Mark Lenard"
+      person_id: "74705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman"
+      performer: "Virginia Maddocks"
+      person_id: "107948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Lazar"
+      performer: "Joe E Marks"
+      person_id: "56309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannah"
+      performer: "Helen Martin"
+      person_id: "45420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman Halpern"
+      performer: "Walter Matthau"
+      person_id: "109196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Filene"
+      performer: "Barbara Mostel"
+      person_id: "8334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tonio Crazzo"
+      performer: "Tom Pedi"
+      person_id: "105556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Compton"
+      performer: "Leona Powers"
+      person_id: "66323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Man"
+      performer: "Harry Smith"
+      person_id: "44408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Styron"
+      performer: "Melvin Stewart"
+      person_id: "78181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Parker"
+      performer: "Elaine Swann"
+      person_id: "28931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Woman"
+      performer: "Royce Wallace"
+      person_id: "96679"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Jenny Stern"
+      performer: "Sudie Bond"
+      person_id: "101898"
+      covers: null
+      start: null
+      end: null
+    - character: "Rona Halpern"
+      performer: "Virginia Maddocks"
+      person_id: "107948"
+      covers: null
+      start: null
+      end: null
+    - character: "Herman Halpern"
+      performer: "Alfred Sandor"
+      person_id: "3050"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music"
+      name: "John Morris"
+      person_id: "58197"
     - department: "direction"
       role: "director (staging)"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Staging"
       name: "Gower Champion"
       person_id: "41384"
     - department: "design"
@@ -123,8 +324,23 @@ people:
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dorothy Jeakins"
+      person_id: "25169"
   producers:
     - role: "producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
@@ -134,6 +350,12 @@ people:
     - role: "production stage manager"
       name: "Kermit Kegley"
       person_id: "63554"
+    - role: "Production Stage Manager"
+      name: "Kermit Kegley"
+      person_id: "63554"
+    - role: "Stage Manager"
+      name: "Don Doherty"
+      person_id: "23946"
   orchestra: []
   replacements: []
 box_office:
@@ -165,12 +387,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -196,7 +415,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1963-03-21 |
-| Previewed from | — |
+| Previewed from | 1963-03-18 |
+| Previews | 5 |
 | Closed | 1963-04-06 |
 | Performances | 17 |
 | Intermissions | 0 |
@@ -212,6 +432,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bernard Halpern | Anthony Holland |
+| Binkie-Pie | Henry Gibson |
+| Butler; Man | Harry Smith |
+| Dr. O'Hare | Leonard Hicks |
+| Dr. Zachary Katz | Mark Lenard |
+| Filene | Barbara Mostel |
+| Girl | Jane Laughlin |
+| Hannah | Helen Martin |
+| Herman Halpern | Walter Matthau |
+| Miss Evelyn | Avril Gentles |
+| Mr. Kelly | Heywood Hale Broun |
+| Mr. Lazar | Joe E Marks |
+| Mr. Parker | Milo Boulton |
+| Mrs. Compton | Leona Powers |
+| Mrs. Jenny Stern | Lili Darvas |
+| Mrs. Kaufman | Eda Heinemann |
+| Mrs. Knopf; Mrs. Lamb | Dorothy Greener |
+| Mrs. Lazar | Sudie Bond |
+| Mrs. Parker | Elaine Swann |
+| Negro Woman | Royce Wallace |
 | Performer | Sudie Bond |
 | Performer | Walter Matthau |
 | Performer | Don Billett |
@@ -223,27 +463,46 @@ No pre-Broadway engagement recorded.
 | Performer | Avril Gentles |
 | Performer | Royce Wallace |
 | Performer | Ruth Gordon |
+| Rona Halpern | Ruth Gordon |
+| Styron | Melvin Stewart |
+| Tonio Crazzo | Tom Pedi |
+| Waiter | Don Billett |
+| Woman | Virginia Maddocks |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Herman Halpern | Alfred Sandor | Understudy/Swing |
+| Mrs. Jenny Stern | Sudie Bond | Understudy/Swing |
+| Rona Halpern | Virginia Maddocks | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music | John Morris |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Gower Champion |
 | director (staging) | Gower Champion |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Dorothy Jeakins |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Dorothy Jeakins |
 | scenic designer | Howard Bay |
 
@@ -251,12 +510,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Martin Shwartz, Richard Maney |
+| Producer | Kermit Bloomgarden |
 | producer | Kermit Bloomgarden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Kermit Kegley |
+| Stage Manager | Don Doherty |
 | production stage manager | Kermit Kegley |
 | stage manager | Don Doherty |
 
@@ -268,6 +531,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the book <i>How Much?</i> | Burt Blechman |
+| Writer | Lillian Hellman |
 | playwright | Lillian Hellman |
 
 ## Box Office
@@ -288,8 +553,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -297,7 +560,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

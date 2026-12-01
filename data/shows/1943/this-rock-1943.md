@@ -205,15 +205,47 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Proudie"
+      performer: "Victor R Beecroft"
+      person_id: "107221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angus"
+      performer: "J Malcolm Dunn"
+      person_id: "49623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret Stanley"
+      performer: "Jan Sterling"
+      person_id: "52432"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "Producer"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
   crew: []
   orchestra: []
   replacements: []
@@ -279,6 +311,7 @@ sources:
 | --- | --- |
 | Opened | 1943-02-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-03-20 |
 | Performances | 37 |
 | Intermissions | 0 |
@@ -294,6 +327,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Angus | J Malcolm Dunn |
 | Angus | Malcolm Dunn |
 | Cecily Stanley | Billie Burke |
 | Child | Suzzanne Johnston |
@@ -311,10 +345,12 @@ No pre-Broadway engagement recorded.
 | Little Daisy | Lorna Lynn |
 | Maid | Lucia Victor |
 | Malcolm Stanley | Nicholas Joy |
+| Margaret Stanley | Jan Sterling |
 | Margaret Stanley | Jane Sterling |
 | Mary | Joyce Van+Patten |
 | Mr. Harley | John Farrell |
 | Mr. Proudie | Victor Beecroft |
+| Mr. Proudie | Victor R Beecroft |
 | Mrs. Proudie | Mabel Taylor |
 | Patton | Roland Hogue |
 | Robert Duncan | Everett Ripley |
@@ -326,23 +362,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Eddie Dowling |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Eddie Dowling |
 
 ## Stage Crew
 
@@ -356,6 +401,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Walter Livingston Faust |
 | playwright | Rachel Crothers |
 
 ## Box Office

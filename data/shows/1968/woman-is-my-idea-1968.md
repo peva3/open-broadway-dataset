@@ -13,7 +13,7 @@ dates:
   opening: "1968-09-25"
   closing: "1968-09-28"
 counts:
-  previews: null
+  previews: 10
   performances: 5
   intermissions: 0
 runtime_minutes: null
@@ -58,7 +58,100 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sarah Hardiman"
+      performer: "Martha Greenhouse"
+      person_id: "75093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Rocky Park"
+      performer: "John Heffernan"
+      person_id: "pbp-johnheffernan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bascombe"
+      performer: "David Huddleston"
+      person_id: "21864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brigham Young"
+      performer: "Hugh Marlowe"
+      person_id: "47704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie Wendridge"
+      performer: "Diane Moore"
+      person_id: "pbp-dianemoore"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily Wendridge"
+      performer: "Lara Parker"
+      person_id: "pbp-laraparker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lehi Hardiman"
+      performer: "Jon Richards"
+      person_id: "59059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruel"
+      performer: "Sean Simpson"
+      person_id: "pbp-seansimpson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victoria Wendridge"
+      performer: "Tracy Brooks Swope"
+      person_id: "106063"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ruel"
+      performer: "William Dolive"
+      person_id: "110505"
+      covers: null
+      start: null
+      end: null
+    - character: "Bascombe; Lehi Hardiman"
+      performer: "James Harwood"
+      person_id: "51628"
+      covers: null
+      start: null
+      end: null
+    - character: "Bessie Wendridge; Emily Wendridge; Victoria Wendridge"
+      performer: "Marie Puma"
+      person_id: "73663"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah Hardiman"
+      performer: "Jane Rose"
+      person_id: "52739"
+      covers: null
+      start: null
+      end: null
+    - character: "Brigham Young; John Rocky Park"
+      performer: "David Vaughan"
+      person_id: "22379"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -66,16 +159,30 @@ people:
       role: "director"
       name: "Don C Liljenquist"
       person_id: "23922"
+    - department: "direction"
+      role: "Director"
+      name: "Don C Liljenquist"
+      person_id: "23922"
     - department: "design"
       role: "scenic designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Scenic Design"
       name: "Lloyd Burlingame"
       person_id: "68218"
   producers:
     - role: "producer"
       name: "The Magniquist Corp"
       person_id: "103827"
+    - role: "Producer"
+      name: "The Magniquist Corp"
+      person_id: "103827"
   crew:
     - role: "production stage manager"
+      name: "Gigi Cascio"
+      person_id: "40430"
+    - role: "Production Stage Manager"
       name: "Gigi Cascio"
       person_id: "40430"
   orchestra: []
@@ -109,12 +216,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -141,6 +246,7 @@ sources:
 | --- | --- |
 | Opened | 1968-09-25 |
 | Previewed from | — |
+| Previews | 10 |
 | Closed | 1968-09-28 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -156,16 +262,35 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bascombe | David Huddleston |
+| Bessie Wendridge | Diane Moore |
+| Brigham Young | Hugh Marlowe |
+| Emily Wendridge | Lara Parker |
+| John Rocky Park | John Heffernan |
+| Lehi Hardiman | Jon Richards |
 | Performer | Tracy Brooks Swope |
 | Performer | David Huddleston |
 | Performer | Hugh Marlowe |
 | Performer | "i" John Heffernan |
+| Ruel | Sean Simpson |
+| Sarah Hardiman | Martha Greenhouse |
+| Victoria Wendridge | Tracy Brooks Swope |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bascombe; Lehi Hardiman | James Harwood | Understudy/Swing |
+| Bessie Wendridge; Emily Wendridge; Victoria Wendridge | Marie Puma | Understudy/Swing |
+| Brigham Young; John Rocky Park | David Vaughan | Understudy/Swing |
+| Ruel | William Dolive | Understudy/Swing |
+| Sarah Hardiman | Jane Rose | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -175,18 +300,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Don C Liljenquist |
 | director | Don C Liljenquist |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lloyd Burlingame |
 | scenic designer | Lloyd Burlingame |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Carl Samrock, Max Eisen |
+| Producer | The Magniquist Corp |
 | press representative | Carl Samrock |
 | producer | The Magniquist Corp |
 
@@ -194,6 +323,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Gigi Cascio |
 | production stage manager | Gigi Cascio |
 
 ## Orchestra
@@ -204,6 +334,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Don C Liljenquist |
 | playwright | Don C Liljenquist |
 
 ## Box Office
@@ -225,7 +356,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -233,7 +363,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

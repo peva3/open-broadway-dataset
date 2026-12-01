@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-02-11"
-  closing: null
+  closing: "1935-03-01"
 counts:
   previews: null
   performances: 24
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1935-02-11"
-      end: null
+      end: "1935-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -206,14 +206,25 @@ people:
       role: "director (staging)"
       name: "Irene Lewisohn"
       person_id: "48494"
+    - department: "direction"
+      role: "Staging"
+      name: "Irene Lewisohn"
+      person_id: "48494"
     - department: "design"
       role: "scenic designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
   producers:
     - role: "producer"
       name: "The Neighborhood Playhouse"
       person_id: "103853"
+    - role: "Producer"
+      name: "Playhouse Repertory Co"
+      person_id: "90250"
   crew: []
   orchestra: []
   replacements: []
@@ -250,7 +261,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -272,7 +282,7 @@ sources:
 
 # Bitter Oleander
 
-*Original play · opened 11 February 1935 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 11 February 1935 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -280,12 +290,13 @@ sources:
 | --- | --- |
 | Opened | 1935-02-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-03-01 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -326,6 +337,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -334,18 +349,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Irene Lewisohn |
 | director (staging) | Irene Lewisohn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Playhouse Repertory Co |
 | producer | The Neighborhood Playhouse |
 
 ## Stage Crew
@@ -360,6 +378,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Setting Designed from Sketches by | Santiago Ontanon |
+| Translator | José A. Weissman |
+| Writer | Federico Garcia Lorca |
 | playwright | Frederico Garcia Lorca |
 
 ## Box Office
@@ -380,7 +401,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

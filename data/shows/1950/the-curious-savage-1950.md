@@ -107,12 +107,93 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ethel (Family)"
+      performer: "Lillian Gish"
+      person_id: "67383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Wilhelmina (Staff)"
+      performer: "Flora Campbell"
+      person_id: "33859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florence (Guest)"
+      performer: "Isobel Elsom"
+      person_id: "49043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannibal (Guest)"
+      performer: "Robert Emhardt"
+      person_id: "94055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fairy May (Guest)"
+      performer: "Lois Hall"
+      person_id: "68330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Paddy (Guest)"
+      performer: "Gladys Henson"
+      person_id: "40803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily Belle (Family)"
+      performer: "Marta Linden"
+      person_id: "75028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Titus (Family)"
+      performer: "Brandon Peters"
+      person_id: "12669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeffrey (Guest)"
+      performer: "Hugh Reilly"
+      person_id: "47726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Emmett (Staff)"
+      performer: "Sydney Smith"
+      person_id: "102578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel (Family)"
+      performer: "Howard Wendell"
+      person_id: "47563"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Peter Glenville"
+      person_id: "89174"
+    - department: "direction"
+      role: "Staging"
       name: "Peter Glenville"
       person_id: "89174"
     - department: "design"
@@ -123,8 +204,25 @@ people:
       role: "lighting designer"
       name: "George Jenkins"
       person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
   producers:
     - role: "producer"
+      name: "Howard Young"
+      person_id: "47575"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
+      name: "Russell Lewis"
+      person_id: "96973"
+    - role: "Producer"
       name: "Howard Young"
       person_id: "47575"
   crew:
@@ -132,6 +230,12 @@ people:
       name: "Richard Horner"
       person_id: "92828"
     - role: "assistant stage manager"
+      name: "Taylor Graves"
+      person_id: "103137"
+    - role: "Stage Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Assistant Stage Manager"
       name: "Taylor Graves"
       person_id: "103137"
   orchestra: []
@@ -204,6 +308,7 @@ The Curious Savage, written by John Patrick, is a comedic play about Ethel P. Sa
 | --- | --- |
 | Opened | 1950-10-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-11-18 |
 | Performances | 31 |
 | Intermissions | 0 |
@@ -220,22 +325,37 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Dr. Emmett | Sydney Smith |
+| Dr. Emmett (Staff) | Sydney Smith |
 | Ethel | Lillian Gish |
+| Ethel (Family) | Lillian Gish |
 | Fairy May | Lois Hall |
+| Fairy May (Guest) | Lois Hall |
 | Florence | Isobel Elsom |
+| Florence (Guest) | Isobel Elsom |
 | Hannibal | Robert Emhardt |
+| Hannibal (Guest) | Robert Emhardt |
 | Jeffrey | Hugh Reilly |
+| Jeffrey (Guest) | Hugh Reilly |
 | Lily Belle | Marta Linden |
+| Lily Belle (Family) | Marta Linden |
 | Miss Wilhelmina | Flora Campbell |
+| Miss Wilhelmina (Staff) | Flora Campbell |
 | Mrs. Paddy | Gladys Henson |
+| Mrs. Paddy (Guest) | Gladys Henson |
 | Samuel | Howard Wendell |
+| Samuel (Family) | Howard Wendell |
 | Titus | Brandon Peters |
+| Titus (Family) | Brandon Peters |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -245,12 +365,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Peter Glenville |
 | director (staging) | Peter Glenville |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Anna Hill Johnstone |
+| Lighting Design | George Jenkins |
 | costume designer | Anna Hill Johnstone |
 | lighting designer | George Jenkins |
 
@@ -258,6 +381,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Peter Davis |
+| General Manager | Emmett R Callahan |
+| Press Representative | Helen Hoerle |
+| Producer | Howard Young, Russell Lewis, The Theatre Guild |
 | company manager | Peter Davis |
 | general manager | Emmett Callahan |
 | press representative | Helen Hoerle |
@@ -267,6 +394,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Taylor Graves |
+| Stage Manager | Richard Horner |
 | assistant stage manager | Taylor Graves |
 | stage manager | Richard Horner |
 
@@ -278,6 +407,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Design | George Jenkins |
+| Writer | John Patrick |
 | playwright | John Patrick |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-10-25"
-  closing: null
+  closing: "1933-12-30"
 counts:
   previews: null
   performances: 77
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1933-10-25"
-      end: null
+      end: "1933-12-30"
       note: null
   pre_broadway:
     flagged: false
@@ -94,20 +94,38 @@ people:
       role: "director (staging)"
       name: "William Harris"
       person_id: "110815"
+    - department: "direction"
+      role: "Staging"
+      name: "William Harris"
+      person_id: "110815"
     - department: "design"
       role: "scenic designer"
+      name: "Livingston Platt"
+      person_id: "68124"
+    - department: "design"
+      role: "Scenic Design"
       name: "Livingston Platt"
       person_id: "68124"
   producers:
     - role: "producer"
       name: "William H. Harris Jr."
       person_id: "110752"
+    - role: "Producer"
+      name: "William Harris, Jr."
+      person_id: "pbp-williamharrisjr"
   crew:
     - role: "stage manager"
       name: "Lucien Self"
       person_id: "69806"
+    - role: "Stage Manager"
+      name: "Lucien Self"
+      person_id: "69806"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Raymond Bramley"
+      person_id: "91677"
+      character: "Mathard"
 box_office:
   source: null
   first_week: null
@@ -141,7 +159,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -170,12 +187,13 @@ sources:
 | --- | --- |
 | Opened | 1933-10-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-12-30 |
 | Performances | 77 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -200,6 +218,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mathard | Raymond Bramley | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -208,18 +232,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William Harris |
 | director (staging) | William Harris |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Livingston Platt |
 | scenic designer | Livingston Platt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Howard Schnebbe |
+| Press Representative | Charles Washburn |
+| Producer | William Harris, Jr. |
 | general manager | Howard Schnebbe |
 | press representative | Charles Washburn |
 | producer | William H. Harris Jr. |
@@ -228,6 +257,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Lucien Self |
 | stage manager | Lucien Self |
 
 ## Orchestra
@@ -238,6 +268,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | John Houseman, Lewis Galantiere |
+| From the French of | Denys Amiel |
 | theatre owner / operator | Acre Realty Co |
 
 ## Box Office
@@ -258,7 +290,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

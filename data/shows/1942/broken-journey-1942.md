@@ -87,12 +87,23 @@ people:
       role: "director"
       name: "Arthur Hopkins"
       person_id: "7072"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Hopkins"
+      person_id: "7072"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Martin Burton"
+      person_id: "75228"
+    - role: "Producer"
       name: "Martin Burton"
       person_id: "75228"
   crew: []
@@ -160,6 +171,7 @@ sources:
 | --- | --- |
 | Opened | 1942-06-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-07-11 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -189,6 +201,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -197,18 +213,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Hopkins |
 | director | Arthur Hopkins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Martin Burton |
 | producer | Martin Burton |
 
 ## Stage Crew
@@ -223,6 +242,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Andrew Rosenthal |
 | playwright | Andrew Rosenthal |
 
 ## Box Office

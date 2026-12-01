@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-04-16"
   opening: "1996-04-30"
   closing: "1996-06-30"
 counts:
-  previews: null
+  previews: 14
   performances: 72
   intermissions: 0
 runtime_minutes: null
@@ -114,10 +114,55 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Vince"
+      performer: "Jim True Frost"
+      person_id: "55575"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Shelly"
+      performer: "Patricia Jones"
+      person_id: "87018"
+      covers: null
+      start: null
+      end: null
+    - character: "Halie"
+      performer: "Darrie Lawrence"
+      person_id: "21336"
+      covers: null
+      start: null
+      end: null
+    - character: "Bradley; Tilden"
+      performer: "Barton Tinapp"
+      person_id: "8646"
+      covers: null
+      start: null
+      end: null
+    - character: "Vince"
+      performer: "Connor Trinneer"
+      person_id: "19485"
+      covers: null
+      start: null
+      end: null
+    - character: "Dodge; Father Dewis"
+      performer: "Christopher Wynkoop"
+      person_id: "18180"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Gary Sinise"
+      person_id: "37768"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Michael Unger"
+      person_id: "79246"
     - department: "design"
       role: "costume designer"
       name: "Allison Reeds"
@@ -134,6 +179,38 @@ people:
       role: "scenic designer"
       name: "Robert Brill"
       person_id: "93798"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "Costume Design"
+      name: "Allison Reeds"
+      person_id: "3879"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "Sound Design"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Matt Maraffi"
+      person_id: "76604"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sarah J Holden"
+      person_id: "98740"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Shannon McKinney"
+      person_id: "pbp-shannonmckinney"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Valerie Spradling"
+      person_id: "106627"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -141,6 +218,30 @@ people:
     - role: "producer"
       name: "Frederick M Zollo"
       person_id: "36981"
+    - role: "Producer"
+      name: "Gary Sinise"
+      person_id: "37768"
+    - role: "Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Producer"
+      name: "Nicholas Paleologos"
+      person_id: "pbp-nicholaspaleologos"
+    - role: "Producer"
+      name: "Jane Harmon"
+      person_id: "pbp-janeharmon"
+    - role: "Producer"
+      name: "Nina Keneally"
+      person_id: "pbp-ninakeneally"
+    - role: "Producer"
+      name: "Edwin W Schloss"
+      person_id: "28604"
+    - role: "Producer"
+      name: "Liz Oliver"
+      person_id: "68139"
+    - role: "Original Producer"
+      name: "Steppenwolf Theatre Company"
+      person_id: "101445"
   crew:
     - role: "stage manager"
       name: "Franklin Keysar"
@@ -148,6 +249,12 @@ people:
     - role: "production stage manager"
       name: "Laura Koch"
       person_id: "64949"
+    - role: "Production Stage Manager"
+      name: "Laura Koch"
+      person_id: "64949"
+    - role: "Stage Manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
   orchestra: []
   replacements: []
 box_office:
@@ -280,7 +387,7 @@ awards:
     result: "nominated"
     recipient: "Gary Sinise"
     recipient_type: "person"
-    person_id: null
+    person_id: "37768"
     productions:
       - "Buried Child"
     production_ids:
@@ -308,11 +415,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -350,7 +454,8 @@ Buried Child is a play written by Sam Shepard that was first presented in 1978. 
 | Field | Value |
 | --- | --- |
 | Opened | 1996-04-30 |
-| Previewed from | — |
+| Previewed from | 1996-04-16 |
+| Previews | 14 |
 | Closed | 1996-06-30 |
 | Performances | 72 |
 | Intermissions | 0 |
@@ -378,12 +483,23 @@ No pre-Broadway engagement recorded.
 | Tilden | Terry Kinney |
 | Vince | Connor Trinneer |
 | Vince | Jim True |
+| Vince | Jim True Frost |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bradley; Tilden | Barton Tinapp | Understudy/Swing |
+| Dodge; Father Dewis | Christopher Wynkoop | Understudy/Swing |
+| Halie | Darrie Lawrence | Understudy/Swing |
+| Shelly | Patricia Jones | Understudy/Swing |
+| Vince | Connor Trinneer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -391,12 +507,23 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Director | Michael Unger |
+| Director | Gary Sinise |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Sarah J Holden |
+| Assistant Lighting Designer | Shannon McKinney |
+| Assistant Scenic Designer | Matt Maraffi |
+| Assistant Sound Designer | Valerie Spradling |
+| Costume Design | Allison Reeds |
+| Lighting Design | Kevin Rigdon |
+| Scenic Design | Robert Brill |
+| Sound Design | Rob Milburn |
 | costume designer | Allison Reeds |
 | lighting designer | Kevin Rigdon |
 | scenic designer | Robert Brill |
@@ -406,6 +533,13 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting Consultant | Pat McCorkle |
+| Company Manager | Rob Wallner |
+| General Manager | Robert Cole |
+| Original Producer | Steppenwolf Theatre Company |
+| Press Representative | Andy Shearer, Aperture Public Relations, Chris Boneau, Clint Bond Jr., Erin Dunn, Jackie Green |
+| Producer | Edwin W Schloss, Frederick Zollo, Gary Sinise, Jane Harmon, Liz Oliver, Nicholas Paleologos, Nina Keneally |
 | advertising | Inc. Serino Coyne |
 | casting consultant | Pat McCorkle |
 | company manager | Rob Wallner |
@@ -418,6 +552,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Laura Koch |
+| Stage Manager | Franklin Keysar |
 | production stage manager | Laura Koch |
 | stage manager | Franklin Keysar |
 
@@ -429,6 +565,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | T Charles Erickson |
+| Promotions | Aperture Public Relations |
+| Technical Supervisor | Unitech II, Corp |
+| Writer | Sam Shepard |
 | promotions | Meredith Westgate Moore |
 | technical supervisor | Inc. Unitech Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -481,13 +621,9 @@ Soon after, Vince returns drunk and hurls beer bottles at the house. He then cli
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-04-19"
   opening: "2008-05-04"
   closing: "2009-01-04"
 counts:
-  previews: null
+  previews: 17
   performances: 279
   intermissions: 1
 runtime_minutes: null
@@ -93,7 +93,53 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Greg Germann"
+      person_id: "41880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rebecca Gayheart"
+      person_id: "91867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paige Davis"
+      person_id: "pbp-paigedavis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Missi Pyle"
+      person_id: "pbp-missipyle"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gabriella; Gloria; Gretchen"
+      performer: "Roxanna Hope Radja"
+      person_id: "96461"
+      covers: null
+      start: null
+      end: null
+    - character: "Berthe"
+      performer: "Pippa Pearthree"
+      person_id: "90233"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernard"
+      performer: "Ray Virta"
+      person_id: "91643"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -109,6 +155,18 @@ people:
       role: "director"
       name: "Matthew Warchus"
       person_id: "76790"
+    - department: "direction"
+      role: "Director"
+      name: "Matthew Warchus"
+      person_id: "76790"
+    - department: "direction"
+      role: "Curtain-Call Choreography"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Mark Schneider"
+      person_id: "74792"
     - department: "design"
       role: "associate lighting designer"
       name: "Anthony Pearson"
@@ -141,6 +199,46 @@ people:
       role: "sound designer"
       name: "Simon N Baker"
       person_id: "100293"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Design"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Hair Design"
+      name: "Lawrence Boyette"
+      person_id: "65256"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Erica Whelan"
+      person_id: "pbp-ericawhelan"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
   producers:
     - role: "associate producer"
       name: "Douglas G Smith"
@@ -149,6 +247,48 @@ people:
       name: "Matthew Byam Shaw"
       person_id: "76670"
     - role: "associate producer (for rbt)"
+      name: "Tim Levy"
+      person_id: "104963"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "ACT Productions"
+      person_id: "445"
+    - role: "Producer"
+      name: "Matthew Byam Shaw"
+      person_id: "76670"
+    - role: "Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Producer"
+      name: "Weinstein Live Entertainment"
+      person_id: "pbp-weinsteinliveentertainment"
+    - role: "Producer"
+      name: "Susan Quint Gallin"
+      person_id: "pbp-susanquintgallin"
+    - role: "Producer"
+      name: "Mary Lu Roffe"
+      person_id: "pbp-maryluroffe"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Tulchin/Jenkins/DSM"
+      person_id: "pbp-tulchinjenkinsdsm"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Associate Producer"
+      name: "Jill Lenhart"
+      person_id: "55390"
+    - role: "Associate Producer"
+      name: "Douglas Smith"
+      person_id: "pbp-douglassmith"
+    - role: "Associate Producer for Robert Boyett Theatricals"
       name: "Tim Levy"
       person_id: "104963"
   crew:
@@ -161,8 +301,27 @@ people:
     - role: "production stage manager"
       name: "Robert Witherow"
       person_id: "95008"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Stage Manager"
+      name: "Robert Witherow"
+      person_id: "95008"
+    - role: "Production Stage Manager"
+      name: "Robert Witherow"
+      person_id: "95008"
+    - role: "Stage Manager"
+      name: "Carolyn Kelson"
+      person_id: "15026"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Tom Galantich"
+      person_id: "105397"
+      character: "Bernard"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2008-04-20"
@@ -458,7 +617,7 @@ awards:
     result: "nominated"
     recipient: "Simon Baker"
     recipient_type: "person"
-    person_id: null
+    person_id: "100271"
     productions:
       - "Boeing-Boeing"
     production_ids:
@@ -471,11 +630,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -513,7 +669,8 @@ Boeing-Boeing is a farce written by the French playwright Marc Camoletti. The En
 | Field | Value |
 | --- | --- |
 | Opened | 2008-05-04 |
-| Previewed from | — |
+| Previewed from | 2008-04-19 |
+| Previews | 17 |
 | Closed | 2009-01-04 |
 | Performances | 279 |
 | Intermissions | 1 |
@@ -538,12 +695,26 @@ No pre-Broadway engagement recorded.
 | Gloria | Roxanna Hope |
 | Gretchen | Mary McCormack |
 | Robert | Mark Rylance |
+| Unnamed role | Greg Germann |
+| Unnamed role | Rebecca Gayheart |
+| Unnamed role | Missi Pyle |
+| Unnamed role | Paige Davis |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernard | Ray Virta | Understudy/Swing |
+| Berthe | Pippa Pearthree | Understudy/Swing |
+| Gabriella; Gloria; Gretchen | Roxanna Hope Radja | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernard | Tom Galantich | Replacement Performer |
 
 ## Music
 
@@ -555,6 +726,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Mark Schneider |
+| Curtain-Call Choreography | Kathleen Marshall |
+| Director | Matthew Warchus |
 | associate director | Mark Schneider |
 | director | Matthew Warchus |
 
@@ -562,6 +736,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Brian Russman |
+| Associate Lighting Designer | Anthony Pearson |
+| Associate Scenic Designer | Ted LeFevre |
+| Associate Sound Designer | Christopher Cronin |
+| Costume Design | Rob Howell |
+| Hair Design | Lawrence Boyette |
+| Lighting Design | Hugh Vanstone |
+| Make-Up Design | Erica Whelan |
+| Scenic Design | Rob Howell |
+| Sound Design | Simon Baker |
 | associate costume designer | Brian Russman |
 | associate lighting designer | Anthony Pearson |
 | associate scenic designer | Edmund A. Lefevre Jr. |
@@ -575,6 +759,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Douglas Smith, Jill Lenhart |
+| Associate Producer for Robert Boyett Theatricals | Tim Levy |
+| Company Manager | Cassidy J Briggs |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Barlow Hartman |
+| Press Representative | Dennis Crowley, John Barlow, Michael Hartman, Michelle Bergmann |
+| Producer | ACT Productions, Bob Boyett, Broadway+Across+America, Mary Lu Roffe, Matthew Byam Shaw, Robert G Bartner, Sonia Friedman Productions, Susan Quint Gallin, The Araca Group, Tulchin/Jenkins/DSM, Weinstein Live Entertainment |
+| Sales and Marketing | On the Rialto |
+| U.S. Casting | Jim Carnahan |
 | advertising | Inc. Spotco |
 | associate producer | Douglas G Smith |
 | associate producer (for rbt) | Tim Levy |
@@ -590,6 +784,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Robert Witherow, William Joseph Barnes |
+| Stage Manager | Carolyn Kelson, Robert Witherow |
 | production manager | Aurora Productions |
 | production stage manager | Robert Witherow |
 | stage manager | Carolyn Kelson |
@@ -602,6 +799,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Ms. Marshall | Jennifer Savelli |
+| Dialect Coach | Deborah Hecht |
+| Literal Translation | Chris Campbell |
+| Original Music | Claire van+Kampen |
+| Photographer | Joan Marcus |
+| Playwright | Marc Camoletti |
+| Translation | Beverley Cross, Francis Evans |
+| UK General Management for SFP | Diane Benjamin, Matthew Gordon |
 | dialect coach | Deborah Hecht |
 | playwright | Marc Camoletti |
 | production photographer | Joan Marcus |
@@ -650,13 +855,9 @@ The play is set in the 1960s, and centres on bachelor Bernard, who has a flat in
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

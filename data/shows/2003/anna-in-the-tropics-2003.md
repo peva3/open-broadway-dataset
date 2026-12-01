@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-11-04"
   opening: "2003-11-16"
   closing: "2004-02-22"
 counts:
-  previews: null
+  previews: 15
   performances: 113
   intermissions: 1
 runtime_minutes: null
@@ -86,7 +86,27 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Eliades; Palomo"
+      performer: "John Ortiz"
+      person_id: "58271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cheché"
+      performer: "David Zayas"
+      person_id: "22450"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Cheché; Eliades; Juan Julian; Palomo; Santiago"
+      performer: "Jason Manuel Olazábal"
+      person_id: "53157"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -102,6 +122,10 @@ people:
       role: "mccarter theatre center producing director"
       name: "Mara Isaacs"
       person_id: "71952"
+    - department: "direction"
+      role: "Director"
+      name: "Emily Mann"
+      person_id: "30739"
     - department: "design"
       role: "costume designer"
       name: "Anita Yavich"
@@ -138,6 +162,54 @@ people:
       role: "associate lighting designer"
       name: "Traci Klainer"
       person_id: "106052"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anita Yavich"
+      person_id: "5165"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Traci Klainer"
+      person_id: "106052"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Leiko Fuseya"
+      person_id: "65829"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Michael McAleer"
+      person_id: "78950"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "James Milkey"
+      person_id: "51919"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Anne McMills"
+      person_id: "5871"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -148,6 +220,18 @@ people:
     - role: "producer (in association with)"
       name: "Robert G Bartner"
       person_id: "94129"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Co-Producer"
+      name: "Ray Larsen"
+      person_id: "pbp-raylarsen"
+    - role: "Associate Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
   crew:
     - role: "production stage manager"
       name: "Cheryl Mintz"
@@ -155,6 +239,18 @@ people:
     - role: "stage manager"
       name: "Joshua Halperin"
       person_id: "60355"
+    - role: "Production Manager"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "Production Stage Manager"
+      name: "Cheryl Mintz"
+      person_id: "17509"
+    - role: "Stage Manager"
+      name: "Joshua Halperin"
+      person_id: "60355"
+    - role: "Stage Manager"
+      name: "Richard Costabile"
+      person_id: "92620"
   orchestra: []
   replacements: []
 box_office:
@@ -295,11 +391,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -337,7 +430,8 @@ Anna in the Tropics is a play by Nilo Cruz. It won the 2003 Pulitzer Prize for D
 | Field | Value |
 | --- | --- |
 | Opened | 2003-11-16 |
-| Previewed from | — |
+| Previewed from | 2003-11-04 |
+| Previews | 15 |
 | Closed | 2004-02-22 |
 | Performances | 113 |
 | Intermissions | 1 |
@@ -353,8 +447,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Cheché | David Zayas |
 | Conchita | Daphne Rubin Vega |
 | Eliades | John Ortiz |
+| Eliades; Palomo | John Ortiz |
 | Juan Julian | Jimmy Smits |
 | Marela | Vanessa Aspillaga |
 | Ofelia | Priscilla Lopez |
@@ -366,7 +462,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cheché; Eliades; Juan Julian; Palomo; Santiago | Jason Manuel Olazábal | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -376,6 +478,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Emily Mann |
 | assistant to the director | Chris Wendell |
 | director | Emily Mann |
 | mccarter theatre center producing director | Mara Isaacs |
@@ -384,6 +487,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Michael McAleer |
+| Assistant Lighting Design | Anne McMills, James Milkey |
+| Assistant Scenic Design | Antje Ellermann, Leiko Fuseya |
+| Associate Lighting Design | Traci Klainer |
+| Associate Sound Design | David Bullard |
+| Costume Design | Anita Yavich |
+| Hair Design | Tom Watson |
+| Lighting Design | Peter Kaczorowski |
+| Sound Design | Dan Moses Schreier |
+| Wig Design | Tom Watson |
 | assistant costume designer | Michael McAleer |
 | assistant lighting designer | James Milkey |
 | assistant scenic designer | Leiko Fuseya |
@@ -398,6 +511,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Robert G Bartner |
+| Casting | Bernard Telsey |
+| Co-Producer | Ray Larsen |
+| Company Manager | Elie Landau |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Barlow Hartman |
+| Marketing | HHC Marketing |
+| Press Representative | John Barlow, Michael Hartman, Wayne Wolfe |
+| Producer | Daryl Roth, Roger Berlind |
 | advertising | Inc. Spotco |
 | company manager | Elie Landau |
 | general manager | Ltd. 101 Productions |
@@ -410,6 +533,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Tech Production Services, Inc. |
+| Production Stage Manager | Cheryl Mintz |
+| Stage Manager | Joshua Halperin, Richard Costabile |
 | production stage manager | Cheryl Mintz |
 | stage manager | Joshua Halperin |
 
@@ -421,6 +547,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dramaturg | Janice Paran |
+| Original Production | McCarter Theatre |
+| Outreach Coordinator | Charles Rice Gonzales |
+| Photographer | Joan Marcus |
+| Playwright | Nilo Cruz |
+| Set Design | Robert Brill |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| Vocal Coach | Kate Wilson |
 | mccarter theatre center dramaturg | Janice Paran |
 | outreach coordinator | Charles Rice Gonzales |
 | playwright | Nilo Cruz |
@@ -468,13 +602,9 @@ In the play, the lector reads Anna Karenina, sparking the characters' lives and 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

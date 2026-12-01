@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-05-21"
-  closing: null
+  closing: "1928-06-01"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1928-05-21"
-      end: null
+      end: "1928-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Voice of God; Basil Hallward"
+      performer: "Lionel Adams"
+      person_id: "67893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Henry Wotton; Satan"
+      performer: "Wallis Clark"
+      person_id: "108865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alan Campbell; Seraph"
+      performer: "Burton Mallory"
+      person_id: "13581"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,10 +136,17 @@ people:
       role: "director"
       name: "Augustus Thorne"
       person_id: "7749"
+    - department: "direction"
+      role: "Director"
+      name: "Augustus Thorne"
+      person_id: "7749"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Oscaria Theatre Corporation"
+      person_id: "pbp-theoscariatheatrecorporation"
   crew: []
   orchestra: []
   replacements: []
@@ -155,7 +183,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -185,12 +212,13 @@ sources:
 | --- | --- |
 | Opened | 1928-05-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-06-01 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -201,6 +229,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alan Campbell | Burton Mallory |
+| Alan Campbell; Seraph | Burton Mallory |
 | Andre | K Andre Fernando |
 | Basil Hallward | Lionel Adams |
 | Dorian Gray | Howard Cull |
@@ -208,15 +237,21 @@ No pre-Broadway engagement recorded.
 | James Vane | Will Marsh |
 | Lord George Fermor | Ray L Royce |
 | Lord Henry Wotton | Wallis Clark |
+| Lord Henry Wotton; Satan | Wallis Clark |
 | Mazie Kent | Ruth Chorpenning |
 | Parker | Raoul De Leon |
 | Sibyl Vane | Adele Ronson |
+| Voice of God; Basil Hallward | Lionel Adams |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -226,6 +261,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Augustus Thorne |
 | director | Augustus Thorne |
 
 ## Design
@@ -236,6 +272,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Oscaria Theatre Corporation |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -250,6 +287,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Oscar Wilde |
+| Writer | David Thorne |
 | playwright | David Thorne |
 
 ## Box Office
@@ -270,7 +309,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

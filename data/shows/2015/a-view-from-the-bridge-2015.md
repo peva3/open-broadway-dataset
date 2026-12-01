@@ -13,13 +13,13 @@ dates:
   opening: "2015-11-12"
   closing: "2016-02-21"
 counts:
-  previews: null
-  performances: 0
+  previews: 24
+  performances: 115
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "2015-11-12"
       end: "2016-02-21"
@@ -79,7 +79,64 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Eddie"
+      performer: "Mark Strong"
+      person_id: "74812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatrice"
+      performer: "Nicola Walker"
+      person_id: "84751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer"
+      performer: "Thomas Michael Hammond"
+      person_id: "104656"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Catherine"
+      performer: "Holly Curran"
+      person_id: "pbp-hollycurran"
+      covers: null
+      start: null
+      end: null
+    - character: "Marco; Louis"
+      performer: "Max Woertendyke"
+      person_id: "pbp-maxwoertendyke"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfieri"
+      performer: "Richard Hansell"
+      person_id: "92793"
+      covers: null
+      start: null
+      end: null
+    - character: "Rodolpho; Officer"
+      performer: "Zdenko Martin"
+      person_id: "pbp-zdenkomartin"
+      covers: null
+      start: null
+      end: null
+    - character: "Beatrice"
+      performer: "Danielle Skraastad"
+      person_id: "21130"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie"
+      performer: "Thomas Michael Hammond"
+      person_id: "104656"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -103,6 +160,14 @@ people:
       role: "producer (executive director, the young vic)"
       name: "Lucy Woollatt"
       person_id: "70067"
+    - department: "direction"
+      role: "Director"
+      name: "Ivo van Hove"
+      person_id: "49156"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jeff James"
+      person_id: "pbp-jeffjames"
     - department: "design"
       role: "costume designer"
       name: "An D'Huys"
@@ -115,6 +180,34 @@ people:
       role: "sound design"
       name: "Tom Gibbons"
       person_id: "105402"
+    - department: "design"
+      role: "Scenic & Lighting Design"
+      name: "Jan Versweyveld"
+      person_id: "52437"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jan Versweyveld"
+      person_id: "52437"
+    - department: "design"
+      role: "Costume Design"
+      name: "An D'Huys"
+      person_id: "4462"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Gibbons"
+      person_id: "105402"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jake DeGroot"
+      person_id: "51086"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
   producers:
     - role: "producer"
       name: "JFL Theatricals"
@@ -125,7 +218,94 @@ people:
     - role: "producer (originally produced by)"
       name: "Young Vic"
       person_id: "112326"
-  crew: []
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "William Berlind"
+      person_id: "pbp-williamberlind"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "Amanda Lipitz"
+      person_id: "pbp-amandalipitz"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Jay Alix &amp; Una Jackman"
+      person_id: "pbp-jayalixampunajackman"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Sonia Friedman"
+      person_id: "pbp-soniafriedman"
+    - role: "Producer"
+      name: "John Gore"
+      person_id: "pbp-johngore"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Just+For+Laughs+Theatricals"
+      person_id: "61553"
+    - role: "Producer"
+      name: "Heni Koenigsberg"
+      person_id: "pbp-henikoenigsberg"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Spring Sirkin"
+      person_id: "100712"
+    - role: "Producer"
+      name: "The Young Vic"
+      person_id: "pbp-theyoungvic"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+  crew:
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Martha Donaldson"
+      person_id: "75062"
+    - role: "Stage Manager"
+      name: "Sherry Cohen"
+      person_id: "99814"
+    - role: "Production Stage Manager"
+      name: "Sherry Cohen"
+      person_id: "99814"
+    - role: "Stage Manager"
+      name: "Dean R Greer"
+      person_id: "22589"
   orchestra: []
   replacements: []
 box_office:
@@ -321,12 +501,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -352,7 +529,7 @@ sources:
 
 # A View from the Bridge
 
-*Revival play · opened 12 November 2015 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 12 November 2015 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -365,11 +542,12 @@ The play is set in 1950s America, in an Italian-American neighborhood near the B
 | --- | --- |
 | Opened | 2015-11-12 |
 | Previewed from | 2015-10-21 |
+| Previews | 24 |
 | Closed | 2016-02-21 |
-| Performances | unknown |
+| Performances | 115 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -381,18 +559,32 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alfieri | Michael Gould |
+| Beatrice | Nicola Walker |
 | Beatrice Carbone | Nicola Walker |
 | Catherine | Phoebe Fox |
+| Eddie | Mark Strong |
 | Eddie Carbone | Mark Strong |
 | Louis | Richard Hansell |
 | Marco | Michael Zegen |
+| Officer | Thomas Michael Hammond |
 | Rodolpho | Russell Tovey |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alfieri | Richard Hansell | Understudy/Swing |
+| Beatrice | Danielle Skraastad | Understudy/Swing |
+| Catherine | Holly Curran | Understudy/Swing |
+| Eddie | Thomas Michael Hammond | Understudy/Swing |
+| Marco; Louis | Max Woertendyke | Understudy/Swing |
+| Rodolpho; Officer | Zdenko Martin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -402,6 +594,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Jeff James |
+| Director | Ivo van Hove |
 | director | Ivo van Hove |
 | producer (artistic director, the young vic) | David Lan |
 | producer (executive director, the young vic) | Lucy Woollatt |
@@ -412,6 +606,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Jake DeGroot |
+| Associate Scenic Designer | Jerome Martin |
+| Associate Sound Designer | Christopher Cronin |
+| Costume Design | An D'Huys |
+| Lighting Design | Jan Versweyveld |
+| Scenic & Lighting Design | Jan Versweyveld |
+| Sound Design | Tom Gibbons |
 | costume designer | An D'Huys |
 | scenic and lighting designer | Jan Versweyveld |
 | sound design | Tom Gibbons |
@@ -420,6 +621,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Assistant Company Manager | Katie Titley |
+| Casting | Heidi Griffiths |
+| Company Manager | Katrina Elliott |
+| Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Press Representative | Amanda Kaus, Christopher Pineda, Juliana Hannett, Philip Rinaldi, Steven Rowe, Thomas Raynor |
+| Producer | Amanda Lipitz, Daryl Roth, Eli Bush, Heni Koenigsberg, Jay Alix &amp; Una Jackman, John Gore, Jon B Platt, Just+For+Laughs+Theatricals, Lincoln Center Theater, Peter May, Robert G Bartner, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman, Spring Sirkin, Stephanie P McClelland, The Young Vic, William Berlind |
+| UK Casting | Julia Horan |
 | executive producer | Sue Wagner |
 | general manager | Joey+Parnes+Productions |
 | producer | JFL Theatricals |
@@ -427,7 +637,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Martha Donaldson, Sherry Cohen |
+| Stage Manager | Dean R Greer, Sherry Cohen |
 
 ## Orchestra
 
@@ -437,6 +651,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Kate Wilson |
+| General Management | Joey+Parnes+Productions |
+| Playwright | Arthur Miller |
+| Production Photographer | Jan Versweyveld |
 | playwright | Arthur Miller |
 
 ## Box Office
@@ -480,13 +698,9 @@ The action is narrated by Alfieri, who was raised in 1900s Italy but is now work
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

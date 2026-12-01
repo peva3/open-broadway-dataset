@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-03-26"
   opening: "1986-04-17"
   closing: "1987-03-22"
 counts:
-  previews: null
+  previews: 26
   performances: 388
   intermissions: 0
 runtime_minutes: null
@@ -100,12 +100,68 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Cliff Gorman"
+      person_id: "19035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maureen Anderman"
+      person_id: "77056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marilu Henner"
+      person_id: "73808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Dorfman"
+      person_id: "93993"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Barbara Kahn; Trudy Heyman"
+      performer: "Caroline Aaron"
+      person_id: "14889"
+      covers: null
+      start: null
+      end: null
+    - character: "Maurice Koenig"
+      performer: "Joseph Leon"
+      person_id: "59762"
+      covers: null
+      start: null
+      end: null
+    - character: "David Kahn; Martin Heyman"
+      performer: "John Rothman"
+      person_id: "58461"
+      covers: null
+      start: null
+      end: null
+    - character: "Sophie Greengrass"
+      performer: "Ruth Vool"
+      person_id: "97468"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "direction"
+      role: "Director"
       name: "Mike Nichols"
       person_id: "79625"
     - department: "design"
@@ -132,11 +188,44 @@ people:
       role: "scenic designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer"
       name: "David Geffen"
       person_id: "21762"
     - role: "associate producer"
+      name: "Susan MacNair"
+      person_id: "102138"
+    - role: "Producer"
+      name: "David Geffen"
+      person_id: "21762"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Associate Producer"
       name: "Susan MacNair"
       person_id: "102138"
   crew:
@@ -146,8 +235,18 @@ people:
     - role: "production stage manager"
       name: "Peter Lawrence"
       person_id: "89290"
+    - role: "Production Stage Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Stage Manager"
+      name: "Jim Woolley"
+      person_id: "55595"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jim Borrelli"
+      person_id: "55443"
+      character: "David Kahn"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1986-03-30"
@@ -436,11 +535,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -480,7 +576,8 @@ Drama Desk Awards went to Gleason for Outstanding Featured …
 | Field | Value |
 | --- | --- |
 | Opened | 1986-04-17 |
-| Previewed from | — |
+| Previewed from | 1986-03-26 |
+| Previews | 26 |
 | Closed | 1987-03-22 |
 | Performances | 388 |
 | Intermissions | 0 |
@@ -506,12 +603,27 @@ No pre-Broadway engagement recorded.
 | Sophie Greengrass | Olympia Dukakis |
 | Sophie Greengrass | Ruth Vool |
 | Trudy Heyman | Joanna Gleason |
+| Unnamed role | Cliff Gorman |
+| Unnamed role | Marilu Henner |
+| Unnamed role | Maureen Anderman |
+| Unnamed role | Robert Dorfman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barbara Kahn; Trudy Heyman | Caroline Aaron | Understudy/Swing |
+| David Kahn; Martin Heyman | John Rothman | Understudy/Swing |
+| Maurice Koenig | Joseph Leon | Understudy/Swing |
+| Sophie Greengrass | Ruth Vool | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| David Kahn | Jim Borrelli | Replacement Performer |
 
 ## Music
 
@@ -521,12 +633,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mike Nichols |
 | director | Mike Nichols |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Hair Design | J Roy Helland |
+| Lighting Design | Marilyn Rennagel |
+| Make-Up Design | J Roy Helland |
+| Scenic Design | Tony Walton |
+| Sound Design | Otts Munderloh |
 | costume designer | Ann Roth |
 | lighting designer | Marilyn Rennagel |
 | logo designer | Burt Kleeger |
@@ -538,6 +657,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Susan MacNair |
+| Casting | Ellen Lewis |
+| Company Manager | Leonard Soloway |
+| General Manager | Robert Kamlot |
+| General Press Representative | Bill Evans &amp; Associates |
+| Producer | David Geffen, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Brian Dunbar |
 | associate producer | Susan MacNair |
@@ -551,6 +677,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter Lawrence |
+| Stage Manager | Jim Woolley |
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |
 
@@ -562,6 +690,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope and Associates |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Andrew Bergman |
 | playwright | Andrew Bergman |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | technical supervisor | Inc. Theatre Services |
@@ -598,15 +729,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-09-13"
   opening: "1989-09-24"
   closing: "1989-12-17"
 counts:
-  previews: null
+  previews: 13
   performances: 97
   intermissions: 0
 runtime_minutes: null
@@ -184,7 +184,75 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "1st Man; Mr. Dubinsky"
+      performer: "Thomas Kopache"
+      person_id: "104592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Man; Clown"
+      performer: "Stephen Mendillo"
+      person_id: "101346"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Eva Temple; Nurse Porter; Sister Temple"
+      performer: "Lynn Cohen"
+      person_id: "70419"
+      covers: null
+      start: null
+      end: null
+    - character: "Beulah Binnings; Dolly Hamma; Vee Talbott"
+      performer: "Constance Crawford"
+      person_id: "19541"
+      covers: null
+      start: null
+      end: null
+    - character: "Jabe Torrance"
+      performer: "Thomas Kopache"
+      person_id: "104592"
+      covers: null
+      start: null
+      end: null
+    - character: "Carol Cutrere; Lady Torrance"
+      performer: "Joan MacIntosh"
+      person_id: "55965"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Man; 2nd Man; Clown; Mr. Dubinsky; Val Xavier"
+      performer: "Richard McWilliams"
+      person_id: "92979"
+      covers: null
+      start: null
+      end: null
+    - character: "David Cutrere; Dog Hamma; Pee Wee Binnings"
+      performer: "Stephen Mendillo"
+      person_id: "101346"
+      covers: null
+      start: null
+      end: null
+    - character: "Woman"
+      performer: "Peg Small"
+      person_id: "88458"
+      covers: null
+      start: null
+      end: null
+    - character: "Uncle Pleasant"
+      performer: "Fred Tyson"
+      person_id: "36676"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheriff Talbott"
+      performer: "Mitch Webb"
+      person_id: "81176"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -200,6 +268,14 @@ people:
       role: "director"
       name: "Peter Hall"
       person_id: "89204"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Hall"
+      person_id: "89204"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "John Cagan"
+      person_id: "57056"
     - department: "design"
       role: "costume designer"
       name: "Alison Chitty"
@@ -220,6 +296,26 @@ people:
       role: "lighting designer"
       name: "Paul Pyant"
       person_id: "87923"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alison Chitty"
+      person_id: "3585"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alison Chitty"
+      person_id: "3585"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Pyant"
+      person_id: "87923"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Sound Design"
+      name: "Paul Arditti"
+      person_id: "87427"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -236,6 +332,18 @@ people:
     - role: "assistant to the producer"
       name: "Thom Schilling"
       person_id: "104313"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Associate Producer"
+      name: "Nicki Frei"
+      person_id: "84732"
+    - role: "Original Producer"
+      name: "The Peter Hall Company"
+      person_id: "pbp-thepeterhallcompany"
   crew:
     - role: "stage manager"
       name: "Steven Shaw"
@@ -243,6 +351,12 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Steven Shaw"
+      person_id: "101708"
   orchestra: []
   replacements: []
 box_office:
@@ -358,11 +472,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -401,7 +512,8 @@ The play is a rewrite of an earlier play by Williams called Battle of Angels, wh
 | Field | Value |
 | --- | --- |
 | Opened | 1989-09-24 |
-| Previewed from | — |
+| Previewed from | 1989-09-13 |
+| Previews | 13 |
 | Closed | 1989-12-17 |
 | Performances | 97 |
 | Intermissions | 0 |
@@ -418,7 +530,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Man | Thomas Kopache |
+| 1st Man; Mr. Dubinsky | Thomas Kopache |
 | 2nd Man | Stephen Mendillo |
+| 2nd Man; Clown | Stephen Mendillo |
 | Beulah Binnings | Sloane Shelton |
 | Carol Cutrere | Joan MacIntosh |
 | Carol Cutrere | Anne Twomey |
@@ -444,7 +558,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Man; 2nd Man; Clown; Mr. Dubinsky; Val Xavier | Richard McWilliams | Understudy/Swing |
+| Beulah Binnings; Dolly Hamma; Vee Talbott | Constance Crawford | Understudy/Swing |
+| Carol Cutrere; Lady Torrance | Joan MacIntosh | Understudy/Swing |
+| David Cutrere; Dog Hamma; Pee Wee Binnings | Stephen Mendillo | Understudy/Swing |
+| Eva Temple; Nurse Porter; Sister Temple | Lynn Cohen | Understudy/Swing |
+| Jabe Torrance | Thomas Kopache | Understudy/Swing |
+| Sheriff Talbott | Mitch Webb | Understudy/Swing |
+| Uncle Pleasant | Fred Tyson | Understudy/Swing |
+| Woman | Peg Small | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -456,6 +584,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | John Cagan |
+| Director | Peter Hall |
 | assistant director | John Cagan |
 | director | Peter Hall |
 
@@ -463,6 +593,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alison Chitty |
+| Lighting Design | Neil Peter Jampolis, Paul Pyant |
+| Scenic Design | Alison Chitty |
+| Sound Design | Paul Arditti |
 | costume designer | Alison Chitty |
 | lighting designer | Paul Pyant |
 | mask designer | Naomi Jeffries |
@@ -473,6 +607,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Nicki Frei |
+| Casting | Johnson Liff Associates |
+| General Manager | Barbara Darwall |
+| General Press Representative | The Joshua Ellis Office |
+| Original Producer | The Peter Hall Company |
+| Producer | Elizabeth I McCann, James M Nederlander |
 | advertising | Inc. Serino Coyne |
 | assistant to the producer | Thom Schilling |
 | associate producer | Nicki Frei |
@@ -487,6 +628,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Dodds |
+| Stage Manager | Steven Shaw |
 | production stage manager | William Dodds |
 | stage manager | Steven Shaw |
 
@@ -498,6 +641,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| American Costumes Designed in Association with | Richard Schurkamp |
+| American Set Designed in Association with | Neil Peter Jampolis |
+| By Arrangement with | Duncan C Weldon, Jerome Minskoff |
+| Electronic Score | Stephen Edwards |
+| Mask Design | Naomi Jeffries |
+| Special Effects | Chic Silber |
+| UK Production Photographer | John Haynes |
+| UK Vocal Coach | Joan Washington |
+| US Production Photographer | Martha Swope |
+| US Vocal Coach | Tim Monich |
+| Writer | Tennessee Williams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach (u.k.) | Joan Washington |
 | vocal coach (u.s.) | Tim Monich |
@@ -543,13 +697,9 @@ In the final scene, Carol walks in the remains of the burnt-out emporium while a
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

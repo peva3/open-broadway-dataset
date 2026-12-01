@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-10-09"
-  closing: null
+  closing: "1934-10-31"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Playhouse Theatre"
       city: "New York"
       start: "1934-10-09"
-      end: null
+      end: "1934-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -219,6 +219,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Weisner"
+      performer: "Fothringham Lysons"
+      person_id: "pbp-fothringhamlysons"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,12 +234,26 @@ people:
       role: "director (staging)"
       name: "Edward Childs Carpenter"
       person_id: "27763"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Childs Carpenter"
+      person_id: "27763"
     - department: "design"
       role: "scenic designer"
       name: "Louis Kennel"
       person_id: "69152"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Louis Kennel"
+      person_id: "69152"
   producers:
     - role: "producer"
+      name: "John Tuerk"
+      person_id: "58702"
+    - role: "Producer"
+      name: "George Bushar"
+      person_id: "38447"
+    - role: "Producer"
       name: "John Tuerk"
       person_id: "58702"
   crew: []
@@ -271,7 +292,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -301,12 +321,13 @@ sources:
 | --- | --- |
 | Opened | 1934-10-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-10-31 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Playhouse Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -324,6 +345,7 @@ No pre-Broadway engagement recorded.
 | Collis | Percy Moore |
 | Doris Ripley | Gladys Griswold |
 | Dr. Weisner | A Fothringham Lysons |
+| Dr. Weisner | Fothringham Lysons |
 | Dudley Hampton | Hermann Lieb |
 | Ermine | Alney Alba |
 | Evelyn Grayson | Bernice Kenyon |
@@ -350,6 +372,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -358,18 +384,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Childs Carpenter |
 | director (staging) | Edward Childs Carpenter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Louis Kennel |
 | scenic designer | Louis Kennel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | George Bushar, John Tuerk |
 | producer | John Tuerk |
 
 ## Stage Crew
@@ -384,6 +413,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From A Play By | Walter Hackett |
+| Writer | Edward Childs Carpenter |
 | playwright | Edward Childs Carpenter |
 
 ## Box Office
@@ -404,7 +435,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

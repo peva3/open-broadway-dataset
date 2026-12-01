@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-04-12"
   opening: "1979-04-18"
   closing: "1979-05-13"
 counts:
-  previews: null
+  previews: 5
   performances: 31
   intermissions: 0
 runtime_minutes: null
@@ -93,7 +93,27 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Harry; Voice of Hon. Francis Walters"
+      performer: "Hy Anzell"
+      person_id: "47826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thalberg; Voice of Award Presenter"
+      performer: "Paul Guskin"
+      person_id: "87657"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Suni Castrilli"
+      person_id: "101989"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -105,6 +125,10 @@ people:
       role: "art director"
       name: "Sam Harte"
       person_id: "98104"
+    - department: "direction"
+      role: "Director"
+      name: "Harold J Kennedy"
+      person_id: "43324"
     - department: "design"
       role: "costume designer"
       name: "Bob Graham"
@@ -121,6 +145,22 @@ people:
       role: "lighting designer"
       name: "Rick Belzer"
       person_id: "93311"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Kasarda"
+      person_id: "57861"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bob Graham"
+      person_id: "12009"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rick Belzer"
+      person_id: "93311"
+    - department: "design"
+      role: "Hair Design"
+      name: "Marylou Conforti"
+      person_id: "76400"
   producers:
     - role: "associate producer"
       name: "Howard Effron"
@@ -128,11 +168,32 @@ people:
     - role: "producer"
       name: "Manny Taustine"
       person_id: "71885"
+    - role: "Producer"
+      name: "Robert R Blume"
+      person_id: "94691"
+    - role: "Producer"
+      name: "Tony Conforti"
+      person_id: "105865"
+    - role: "Producer"
+      name: "Manny Taustine"
+      person_id: "71885"
+    - role: "Associate Producer"
+      name: "Michael Bash"
+      person_id: "pbp-michaelbash"
+    - role: "Associate Producer"
+      name: "Howard P. Effron"
+      person_id: "pbp-howardpeffron"
   crew:
     - role: "production stage manager"
       name: "Gary Stein"
       person_id: "37772"
     - role: "assistant stage manager"
+      name: "Paul Guskin"
+      person_id: "87657"
+    - role: "Production Stage Manager"
+      name: "Gary Stein"
+      person_id: "37772"
+    - role: "Assistant Stage Manager"
       name: "Paul Guskin"
       person_id: "87657"
   orchestra: []
@@ -166,12 +227,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -197,7 +255,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1979-04-18 |
-| Previewed from | — |
+| Previewed from | 1979-04-12 |
+| Previews | 5 |
 | Closed | 1979-05-13 |
 | Performances | 31 |
 | Intermissions | 0 |
@@ -217,17 +276,25 @@ No pre-Broadway engagement recorded.
 | Eddie, Jr. | Loren Haynes |
 | Gladys | Frances Helm |
 | Harry | Hy Anzell |
+| Harry; Voice of Hon. Francis Walters | Hy Anzell |
 | Manny | Raymond Serra |
 | Margarita | Maxine Taylor Morris |
 | Performer | Suni Castrilli |
 | Sam | Pierre Epstein |
+| Thalberg; Voice of Award Presenter | Paul Guskin |
 | Voice of Award Presenter | Paul Guskin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Suni Castrilli | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -237,6 +304,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold J Kennedy |
 | art director | Sam Harte |
 | director | Harold J Kennedy |
 
@@ -244,6 +312,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bob Graham |
+| Hair Design | Marylou Conforti |
+| Lighting Design | Rick Belzer |
+| Scenic Design | John Kasarda |
 | costume designer | Bob Graham |
 | hair designer | Marylou Conforti |
 | lighting designer | Rick Belzer |
@@ -253,6 +325,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate Producer | Howard P. Effron, Michael Bash |
+| General Manager | Theatreworks |
+| General Press Representative | Max Eisen |
+| Producer | Manny Taustine, Robert R Blume, Tony Conforti |
 | advertising | Ash  LeDonne |
 | associate producer | Howard Effron |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -263,6 +340,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Paul Guskin |
+| Production Stage Manager | Gary Stein |
 | assistant stage manager | Paul Guskin |
 | production stage manager | Gary Stein |
 
@@ -274,6 +353,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Art Consultant | John Panos |
+| Art Direction | Sam Harte |
+| Multi-Media | John Annunziato, Nunzi Productions, Inc |
+| Production Associate | Joseph Peck |
+| Writer | Raymond Serra |
 | playwright | Raymond Serra |
 | production associate | Joseph Peck |
 
@@ -295,8 +379,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -304,7 +386,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

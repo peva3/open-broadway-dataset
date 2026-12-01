@@ -268,6 +268,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Samuel Arnold; Sgt. Day"
+      performer: "Larry Johns"
+      person_id: "64730"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -276,6 +283,14 @@ people:
       role: "director"
       name: "John Patrick"
       person_id: "58308"
+    - department: "direction"
+      role: "Director"
+      name: "John Patrick"
+      person_id: "58308"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Girvan Higginson"
+      person_id: "40673"
     - department: "design"
       role: "lighting designer"
       name: "Girvan Higginson"
@@ -284,8 +299,22 @@ people:
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Girvan Higginson"
+      person_id: "40673"
   producers:
     - role: "producer"
+      name: "Howard Young"
+      person_id: "47575"
+    - role: "Producer"
+      name: "Russell Lewis"
+      person_id: "96973"
+    - role: "Producer"
       name: "Howard Young"
       person_id: "47575"
   crew:
@@ -295,6 +324,12 @@ people:
     - role: "stage manager"
       name: "Glen Jordan"
       person_id: "40924"
+    - role: "Stage Manager"
+      name: "Glen Jordan"
+      person_id: "40924"
+    - role: "Assistant Stage Manager"
+      name: "Earl Dawson"
+      person_id: "26367"
   orchestra: []
   replacements: []
 box_office:
@@ -358,6 +393,7 @@ sources:
 | --- | --- |
 | Opened | 1947-02-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-02-15 |
 | Performances | 11 |
 | Intermissions | 0 |
@@ -402,6 +438,7 @@ No pre-Broadway engagement recorded.
 | Mary Surratt | Dorothy Gish |
 | Michael O'Laughlin | Bill Reynolds |
 | Reverdy Johnson | Kent Smith |
+| Samuel Arnold; Sgt. Day | Larry Johns |
 | Sgt. Day | Larry Johns |
 | Soldier | Clyde Cook |
 | Soldier | Michael Roane |
@@ -414,6 +451,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -422,12 +463,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Patrick |
+| Technical Director | Girvan Higginson |
 | director | John Patrick |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Girvan Higginson |
+| Scenic Design | Samuel Leve |
 | lighting designer | Girvan Higginson |
 | scenic designer | Samuel Leve |
 
@@ -435,6 +480,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Louis Lissner |
+| General Manager | Emmett R Callahan |
+| General Press Representative | Helen Hoerle |
+| Press Representative | Bert Stern |
+| Producer | Howard Young, Russell Lewis |
 | company manager | Louis Lissner |
 | general manager | Emmett Callahan |
 | general press representative | Helen Hoerle |
@@ -445,6 +495,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Earl Dawson |
+| Stage Manager | Glen Jordan |
 | assistant stage manager | Earl Dawson |
 | stage manager | Glen Jordan |
 
@@ -456,6 +508,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Patrick |
 | playwright | John Patrick |
 | production assistant | Phil Friedman |
 

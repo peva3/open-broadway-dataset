@@ -114,12 +114,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Charlie Castle"
+      performer: "John Garfield"
+      person_id: "57526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hank Teagle"
+      performer: "Ted Newton"
+      person_id: "103257"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Lee Strasberg"
+      person_id: "65741"
+    - department: "direction"
+      role: "Director"
       name: "Lee Strasberg"
       person_id: "65741"
     - department: "design"
@@ -130,8 +148,19 @@ people:
       role: "costume designer"
       name: "Lucille Little"
       person_id: "69912"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucille Little"
+      person_id: "69912"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew:
@@ -139,6 +168,12 @@ people:
       name: "Amby Costello"
       person_id: "4240"
     - role: "assistant stage manager"
+      name: "James Noble"
+      person_id: "51975"
+    - role: "Stage Manager"
+      name: "Ambrose Costello"
+      person_id: "4234"
+    - role: "Assistant Stage Manager"
       name: "James Noble"
       person_id: "51975"
   orchestra: []
@@ -211,6 +246,7 @@ The Big Knife is an American play by Clifford Odets. The original production was
 | --- | --- |
 | Opened | 1949-02-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-05-28 |
 | Performances | 109 |
 | Intermissions | 0 |
@@ -227,10 +263,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Buddy Bliss | William Terry |
+| Charlie Castle | John Garfield |
 | Charlies Castle | John Garfield |
 | Connie Bliss | Mary Patton |
 | Dixie Evans | Joan McCracken |
 | Dr. Frary | John McKee |
+| Hank Teagle | Ted Newton |
 | Hank Teagle | Theodore Newton |
 | Marcus Hoff | J Edward Bromberg |
 | Marion Castle | Nancy Kelly |
@@ -245,6 +283,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -253,12 +295,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lee Strasberg |
 | director | Lee Strasberg |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucille Little |
+| Scenic Design | Howard Bay |
 | costume designer | Lucille Little |
 | scenic designer | Howard Bay |
 
@@ -266,6 +311,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Forrest C Haring, John H. Del Bondio |
+| Press Representative | Tom Weatherly |
+| Producer | Dwight Deere Wiman |
 | press representative | Tom Weatherly |
 | producer | Dwight Deere Wiman |
 
@@ -273,6 +321,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Noble |
+| Stage Manager | Ambrose Costello |
 | assistant stage manager | James Noble |
 | stage manager | Amby Costello |
 
@@ -284,6 +334,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | Clifford Odets |
+| Production Supervisor | Forrest C Haring |
 | assistant to mr. wiman | Lina Abarbanell |
 | playwright | Clifford Odets |
 | production supervisor | Forrest C Haring |

@@ -359,7 +359,205 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "A Gay Blade; A Heckler; A Playwright; A Wine Smuggler; An Ambassador; Chief of State; Pluto; The Pied Piper of Hamelin"
+      performer: "Cyril Ritchard"
+      person_id: "20275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Herald; Dancer; Mercury"
+      performer: "Don Atkinson"
+      person_id: "23904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hector; Singer"
+      performer: "David Canary"
+      person_id: "21598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amaryllis; Aphrodite; Singer"
+      performer: "Joy Claussen"
+      person_id: "60438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Minister; Sergeant"
+      performer: "Don Crabtree"
+      person_id: "23931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daphne; Singer"
+      performer: "Norma Donaldson"
+      person_id: "85285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Theodora"
+      performer: "Lainie Kazan"
+      person_id: "64515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juno; Myrrhina"
+      performer: "Lu Leonard"
+      person_id: "69710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phoebe; Singer"
+      performer: "Rita Metzger"
+      person_id: "93509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apollo; Captain Crito"
+      performer: "John Napier"
+      person_id: "58223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Rhodope"
+      performer: "Janice Painchaud"
+      person_id: "52998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Courier; Dancer"
+      performer: "Alton Ruff"
+      person_id: "4060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Courier; Dancer"
+      performer: "Ron Stratton"
+      person_id: "95695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Minister; Bacchus"
+      performer: "Ted Thurston"
+      person_id: "103295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Spartan Woman"
+      performer: "Maura K Wedge"
+      person_id: "77051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ataraxohymonides; Singer"
+      performer: "John Wheeler"
+      person_id: "58825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sentinal; Singer"
+      performer: "Nancy Windsor"
+      person_id: "83623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Minister; Neptune; Singer; Ulysses"
+      performer: "Richard Winter"
+      person_id: "93269"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Diana; Lysistrata"
+      performer: "Leila Martin"
+      person_id: "65848"
+      covers: null
+      start: null
+      end: null
+    - character: "Apollo; Captain Crito"
+      performer: "David Canary"
+      person_id: "21598"
+      covers: null
+      start: null
+      end: null
+    - character: "2nd Minister; Jupiter"
+      performer: "Renato Cibelli"
+      person_id: "92137"
+      covers: null
+      start: null
+      end: null
+    - character: "Diana"
+      performer: "Judith Haskell"
+      person_id: "60699"
+      covers: null
+      start: null
+      end: null
+    - character: "Juno; Myrrhina; Spartan Woman"
+      performer: "Lainie Kazan"
+      person_id: "64515"
+      covers: null
+      start: null
+      end: null
+    - character: "General Kinesias"
+      performer: "Michael Kermoyan"
+      person_id: "78847"
+      covers: null
+      start: null
+      end: null
+    - character: "Amaryllis; Aphrodite"
+      performer: "Rita Metzger"
+      person_id: "93509"
+      covers: null
+      start: null
+      end: null
+    - character: "Mercury"
+      performer: "Alton Ruff"
+      person_id: "4060"
+      covers: null
+      start: null
+      end: null
+    - character: "A Gay Blade; A Heckler; A Playwright; A Wine Smuggler; An Ambassador; Chief of State; Pluto; The Pied Piper of Hamelin"
+      performer: "Ted Thurston"
+      person_id: "103295"
+      covers: null
+      start: null
+      end: null
+    - character: "3rd Minister; Sergeant"
+      performer: "Arthur Tookoyan"
+      person_id: "7351"
+      covers: null
+      start: null
+      end: null
+    - character: "Phoebe"
+      performer: "Maura K Wedge"
+      person_id: "77051"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Minister; Bacchus"
+      performer: "John Wheeler"
+      person_id: "58825"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -387,6 +585,26 @@ people:
       role: "assistant conductor"
       name: "Ted Saidenberg"
       person_id: "103272"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert DeCormier"
+      person_id: "93973"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Theodore Saidenberg"
+      person_id: "104191"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Robert DeCormier"
+      person_id: "93973"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Arthur Partington"
@@ -397,6 +615,14 @@ people:
       person_id: "20275"
     - department: "direction"
       role: "choreographer"
+      name: "Dania Krupska"
+      person_id: "20848"
+    - department: "direction"
+      role: "Director"
+      name: "Cyril Ritchard"
+      person_id: "20275"
+    - department: "direction"
+      role: "Choreographer"
       name: "Dania Krupska"
       person_id: "20848"
     - department: "design"
@@ -415,8 +641,27 @@ people:
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
+      name: "Lee Guber"
+      person_id: "65622"
+    - role: "Producer"
       name: "Lee Guber"
       person_id: "65622"
   crew:
@@ -427,6 +672,15 @@ people:
       name: "Herman Magidson"
       person_id: "46818"
     - role: "assistant stage manager"
+      name: "Renato Cibelli"
+      person_id: "92137"
+    - role: "Production Stage Manager"
+      name: "Henri Caubisens"
+      person_id: "45897"
+    - role: "Stage Manager"
+      name: "Herman Magidson"
+      person_id: "46818"
+    - role: "Assistant Stage Manager"
       name: "Renato Cibelli"
       person_id: "92137"
   orchestra: []
@@ -475,11 +729,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -521,6 +773,7 @@ An original cast recording was released by Columbia Records.
 | --- | --- |
 | Opened | 1961-04-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-06-24 |
 | Performances | 96 |
 | Intermissions | 1 |
@@ -537,14 +790,24 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Courier | Alton Ruff |
+| 1st Courier; Dancer | Alton Ruff |
+| 1st Minister; Bacchus | Ted Thurston |
 | 2d Courier | Ron Stratton |
 | 2d Minister | Don Crabtree |
 | 2d Minister | Renato Cibelli |
+| 2nd Courier; Dancer | Ron Stratton |
+| 2nd Minister; Sergeant | Don Crabtree |
+| 3rd Minister; Neptune; Singer; Ulysses | Richard Winter |
+| A Gay Blade; A Heckler; A Playwright; A Wine Smuggler; An Ambassador; Chief of State; Pluto; The Pied Piper of Hamelin | Cyril Ritchard |
 | A Herald | Don Atkinson |
+| A Herald; Dancer; Mercury | Don Atkinson |
 | A Playwright | Cyril Ritchard |
+| Amaryllis; Aphrodite; Singer | Joy Claussen |
 | Aphrodite | Joy Claussen |
 | Apollo | John Napier |
+| Apollo; Captain Crito | John Napier |
 | Ataraxohymonides | John Wheeler |
+| Ataraxohymonides; Singer | John Wheeler |
 | Bacchus | Ted Thurston |
 | Captain Crito | "ii" John Napier |
 | Dancer | Susan May |
@@ -562,13 +825,19 @@ No pre-Broadway engagement recorded.
 | Dancer | Louis Kosman |
 | Dancer | Natasha Grishin |
 | Dancer | Ron Sequoio |
+| Dancer; Rhodope | Janice Painchaud |
 | Daphne | Norma Donaldson |
+| Daphne; Singer | Norma Donaldson |
 | Diana | Janice Rule |
 | Diana | Leila Martin |
 | General Kinesias | Bruce Yarnell |
+| Hector; Singer | David Canary |
 | Juno | Lu Leonard |
+| Juno; Myrrhina | Lu Leonard |
 | Jupiter | Michael Kermoyan |
 | Lysistrata | Dran Seitz |
+| Phoebe; Singer | Rita Metzger |
+| Sentinal; Singer | Nancy Windsor |
 | Singer | Theodore Morill |
 | Singer | David Canary |
 | Singer | Elaine Spaulding |
@@ -583,17 +852,40 @@ No pre-Broadway engagement recorded.
 | Singer | Paul Merrill |
 | Singer | Richard Winter |
 | Singer | Rita Metzger |
+| Singer; Spartan Woman | Maura K Wedge |
+| Singer; Theodora | Lainie Kazan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Minister; Bacchus | John Wheeler | Understudy/Swing |
+| 2nd Minister; Jupiter | Renato Cibelli | Understudy/Swing |
+| 3rd Minister; Sergeant | Arthur Tookoyan | Understudy/Swing |
+| A Gay Blade; A Heckler; A Playwright; A Wine Smuggler; An Ambassador; Chief of State; Pluto; The Pied Piper of Hamelin | Ted Thurston | Understudy/Swing |
+| Amaryllis; Aphrodite | Rita Metzger | Understudy/Swing |
+| Apollo; Captain Crito | David Canary | Understudy/Swing |
+| Diana | Judith Haskell | Understudy/Swing |
+| Diana; Lysistrata | Leila Martin | Understudy/Swing |
+| General Kinesias | Michael Kermoyan | Understudy/Swing |
+| Juno; Myrrhina; Spartan Woman | Lainie Kazan | Understudy/Swing |
+| Mercury | Alton Ruff | Understudy/Swing |
+| Phoebe | Maura K Wedge | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Theodore Saidenberg |
+| Musical Director | Robert DeCormier |
+| Orchestrator | Hershy Kay, Robert Russell Bennett |
+| Vocal Arrangements | Robert DeCormier |
 | assistant conductor | Ted Saidenberg |
 | composer | Jacques Offenbach |
 | dance music arranger | Gerald Alters |
@@ -605,6 +897,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Dania Krupska |
+| Director | Cyril Ritchard |
 | assistant to the choreographer | Arthur Partington |
 | choreographer | Dania Krupska |
 | director | Cyril Ritchard |
@@ -613,6 +907,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Fletcher |
+| Hair Design | Ronald Demann |
+| Lighting Design | William and Jean Eckart |
+| Scenic Design | William and Jean Eckart |
 | assistant to the costume designer | Frank Spencer |
 | costume designer | Robert Fletcher |
 | hair designer | Ronald De Mann |
@@ -622,6 +920,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Business Manager | Albert H Rosen |
+| General Manager | Marvin A Krauss |
+| Press Representative | Bill Doll, Richard Falk |
+| Producer | Lee Guber |
 | advertising | Lawrence Weiner And Associates |
 | business manager | Albert H Rosen |
 | general manager | Marvin A Krauss |
@@ -632,6 +935,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Renato Cibelli |
+| Production Stage Manager | Henri Caubisens |
+| Stage Manager | Herman Magidson |
 | assistant stage manager | Renato Cibelli |
 | production stage manager | Henri Caubisens |
 | stage manager | Herman Magidson |
@@ -644,6 +950,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on <i>Lysistrata</i> by | Aristophanes |
+| Based on stories of Greek mythology by | Thomas Bulfinch |
+| Book | Fred Saidy, Henry Mayers |
+| Dance Arrangements | Gerald Alters |
+| Electronic Tonalities | Bebe Barron, Louis Barron |
+| Lyrics | EY Harburg |
+| Music | Jacques Offenbach |
+| Music Contractor | Sol Gusikoff |
+| Musical Research | Jay Gorney |
+| Story by | EY Harburg |
 | assistant to mr. ritchard | Bill Penn |
 | bookwriter | Fred Saidy |
 | music contractor | Sol Gusikoff |
@@ -677,14 +993,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

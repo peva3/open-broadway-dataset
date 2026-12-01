@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1956-06-13"
+      end: "1956-06-30"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1956-06-13"
-        end: "1956-06-30"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -331,6 +331,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Michael DeMarco"
+      person_id: "78597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Edward J Heim"
+      person_id: "28000"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -343,15 +357,49 @@ people:
       role: "vocal/incidental music"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Choral Arrangements and Musical Continuity"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "direction"
       role: "director (staging)"
       name: "Albert Marre"
       person_id: "2158"
+    - department: "direction"
+      role: "Staging"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
     - department: "design"
       role: "scenic designer"
       name: "Peter Larkin"
       person_id: "89287"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+  producers:
+    - role: "Producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+    - role: "Producer"
+      name: "Lawrence Carr"
+      person_id: "65265"
   crew:
     - role: "production manager"
       name: "Robert Linden"
@@ -359,6 +407,15 @@ people:
     - role: "stage manager"
       name: "Ross Bowman"
       person_id: "96385"
+    - role: "Production Manager"
+      name: "Robert Linden"
+      person_id: "94425"
+    - role: "Stage Manager"
+      name: "Ross Bowman"
+      person_id: "96385"
+    - role: "Stage Manager"
+      name: "Duane Camp"
+      person_id: "25859"
   orchestra: []
   replacements: []
 box_office:
@@ -411,18 +468,15 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -443,7 +497,7 @@ sources:
 
 # Shangri-La
 
-*Original musical · opened 13 June 1956 at the Winter Garden Theatre, London*
+*Original musical · opened 13 June 1956 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -455,20 +509,17 @@ Shangri-La is a musical with a book and lyrics by James Hilton, Jerome Lawrence,
 | --- | --- |
 | Opened | 1956-06-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-06-30 |
 | Performances | 21 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1956-06-13 | 1956-06-30 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -481,12 +532,14 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | Doris Wright |
 | Dancer | Dorothy Hill |
 | Dancer | Eddie Heim |
+| Dancer | Edward J Heim |
 | Dancer | Edward Stinnett |
 | Dancer | Ellen Matthews |
 | Dancer | Greb Lober |
 | Dancer | Illona Murai |
 | Dancer | Mary Ann Niles |
 | Dancer | Michael De Marco |
+| Dancer | Michael DeMarco |
 | Dancer | Ralph Beaumont |
 | Dancer | Ray Dorian |
 | Dancer | Rico Riedl |
@@ -524,10 +577,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Arrangements and Musical Continuity | Lehman Engel |
+| Musical Director | Lehman Engel |
 | dance music (ballet) | Genevieve Pitot |
 | vocal/incidental music | Lehman Engel |
 
@@ -535,24 +594,34 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Donald Saddler |
+| Staging | Albert Marre |
 | director (staging) | Albert Marre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Peter Larkin |
+| Scenic Design | Peter Larkin |
 | scenic designer | Peter Larkin |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Ben F Stein |
+| Press Representative | Arthur Cantor, Gertrude Kirschner, Robert Ganshaw |
+| Producer | Lawrence Carr, Robert Fryer |
 | press representative | Robert Ganshaw |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Robert Linden |
+| Stage Manager | Duane Camp, Ross Bowman |
 | production manager | Robert Linden |
 | stage manager | Ross Bowman |
 
@@ -564,6 +633,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Dance Arrangements | John Morris |
+| Ballet music composed and arranged by | Genevieve Pitot |
+| Based on the novel "Lost Horizon" by | James Hilton |
+| Book | James Hilton, Jerome Lawrence, Robert E Lee |
+| Lyrics | James Hilton, Jerome Lawrence, Robert E Lee |
+| Music | Harry Warren |
+| Music Arrangements | Philip J Lang |
 | bookwriter | Robert E Lee |
 | costumes | Irene Sharaff |
 | dance arrangements (additional) | John Morris |
@@ -595,15 +671,13 @@ Based on Hilton's classic 1933 novel Lost Horizon, it focuses on Hugh Conway, a 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

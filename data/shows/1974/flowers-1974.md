@@ -90,6 +90,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Lindsay Kemp"
+      person_id: "67856"
     - department: "design"
       role: "lighting designer"
       name: "John Spradbery"
@@ -98,6 +102,18 @@ people:
       role: "scenic designer"
       name: "Lindsay Kemp"
       person_id: "67856"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lindsay Kemp"
+      person_id: "67856"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lindsay Kemp"
+      person_id: "67856"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Spradbery"
+      person_id: "58587"
   producers:
     - role: "producer (in association with)"
       name: "Larry Parnes"
@@ -105,7 +121,19 @@ people:
     - role: "producer"
       name: "Merrold Suhl"
       person_id: "78303"
-  crew: []
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - role: "Producer"
+      name: "Diana Shumlin"
+      person_id: "23320"
+    - role: "Producer"
+      name: "Merrold Suhl"
+      person_id: "78303"
+  crew:
+    - role: "Production Stage Manager"
+      name: "John Spradbery"
+      person_id: "58587"
   orchestra: []
   replacements: []
 box_office:
@@ -144,7 +172,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -170,6 +197,7 @@ sources:
 | --- | --- |
 | Opened | 1974-10-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1974-10-26 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -200,18 +228,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Lindsay Kemp |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | John Spradbery, Lindsay Kemp |
+| Scenic Design | Lindsay Kemp |
 | lighting designer | John Spradbery |
 | scenic designer | Lindsay Kemp |
 
@@ -219,12 +255,15 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Diana Shumlin, Herman Shumlin, Merrold Suhl |
 | producer | Merrold Suhl |
 | producer (in association with) | Larry Parnes |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | John Spradbery |
 
 ## Orchestra
 
@@ -234,6 +273,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Larry Parnes |
+| Suggested by "Our Lady of the Flowers" | Jean Genet |
+| Writer | Lindsay Kemp |
 | playwright | Lindsay Kemp |
 
 ## Box Office
@@ -257,7 +299,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

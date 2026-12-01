@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1947-03-10"
-  closing: null
+  closing: "1947-04-19"
 counts:
   previews: null
   performances: 46
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1947-03-10"
-      end: null
+      end: "1947-04-19"
       note: null
   pre_broadway:
     flagged: false
@@ -47,6 +47,9 @@ people:
       person_id: "48714"
   producers:
     - role: "producer"
+      name: "Arthur Lesser"
+      person_id: "7143"
+    - role: "Producer"
       name: "Arthur Lesser"
       person_id: "7143"
   crew: []
@@ -84,7 +87,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -125,12 +127,13 @@ After this, he toured the United States, where he met the American composers Geo
 | --- | --- |
 | Opened | 1947-03-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1947-04-19 |
 | Performances | 46 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -147,6 +150,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -166,6 +173,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Lesser |
 | producer | Arthur Lesser |
 
 ## Stage Crew
@@ -178,7 +186,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music | Irving Actman |
 
 ## Box Office
 
@@ -198,7 +208,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

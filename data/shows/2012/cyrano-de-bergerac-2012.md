@@ -13,8 +13,8 @@ dates:
   opening: "2012-10-11"
   closing: "2012-11-25"
 counts:
-  previews: null
-  performances: 0
+  previews: 32
+  performances: 52
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -135,7 +135,140 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Roxane"
+      performer: "Clemence Poesy"
+      person_id: "18958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comte de Guiche"
+      performer: "Patrick Page"
+      person_id: "87246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duenna; Sister Marthe"
+      performer: "Geraldine Hughes"
+      person_id: "39989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pickpocket; Carbon de Castel-Jaloux; Pastry Cook"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cuigy; Poet"
+      performer: "Jack Cutmore Scott"
+      person_id: "50174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Claire"
+      performer: "Mikaela Feely Lehmann"
+      person_id: "79563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Montfleury; Cadet; Pastry Cook; Friar"
+      performer: "Andy Grotelueschen"
+      person_id: "4871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lignière; Cadet; Poet"
+      performer: "Tim McGeever"
+      person_id: "104970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pastry Cook; Cadet; Sentry; Violin"
+      performer: "Drew McVety"
+      person_id: "25827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amélie; Lise; Sister Marguérite"
+      performer: "Frances Mercanti Anthony"
+      person_id: "34754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pastry Cook; Cadet; Sentry"
+      performer: "Okieriete Onaodowan"
+      person_id: "85691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valvert; Pastry Cook; Cadet"
+      performer: "Samuel Roukin"
+      person_id: "pbp-samuelroukin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musketeer; Cadet"
+      performer: "Ben Steinfeld"
+      person_id: "9309"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Cyrano de Bergerac"
+      performer: "Graham Winton"
+      person_id: "41791"
+      covers: null
+      start: null
+      end: null
+    - character: "Comte de Guiche"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      covers: null
+      start: null
+      end: null
+    - character: "Christian; Valvert; Sister Claire"
+      performer: "Jack Cutmore Scott"
+      person_id: "50174"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxane; Duenna/Marthe; Amélie/Lise/Marguérite"
+      performer: "Mikaela Feely Lehmann"
+      person_id: "79563"
+      covers: null
+      start: null
+      end: null
+    - character: "Ragueneau"
+      performer: "Tim McGeever"
+      person_id: "104970"
+      covers: null
+      start: null
+      end: null
+    - character: "Le Bret; Montfleury/Friar; Lignière"
+      performer: "Drew McVety"
+      person_id: "25827"
+      covers: null
+      start: null
+      end: null
+    - character: "Cuigy; Musketeer; Carbon de Castel-Jaloux"
+      performer: "Okieriete Onaodowan"
+      person_id: "85691"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -147,6 +280,58 @@ people:
       role: "director"
       name: "Jamie Lloyd"
       person_id: "52353"
+    - department: "direction"
+      role: "Director"
+      name: "Jamie Lloyd"
+      person_id: "52353"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Chris Bailey"
+      person_id: "pbp-chrisbailey"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Jacob Grigolia Rosenbaum"
+      person_id: "50872"
+    - department: "direction"
+      role: "Associate Fight Director"
+      name: "John Gardner"
+      person_id: "57525"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Audience Development"
+      name: "Tom O'Connor"
+      person_id: "pbp-tomoconnor"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Associate Managing Director"
+      name: "Greg Backstrom"
+      person_id: "41875"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "sound designer"
       name: "Dan Moses Schreier"
@@ -159,11 +344,64 @@ people:
       role: "sets designer"
       name: "Soutra Gilmour"
       person_id: "100654"
+    - department: "design"
+      role: "Costume Design"
+      name: "Soutra Gilmour"
+      person_id: "100654"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Wig, Hair & Makeup Design"
+      name: "Amanda Miller"
+      person_id: "pbp-amandamiller"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Brian J Bustos"
+      person_id: "12878"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Peter Bragg"
+      person_id: "pbp-peterbragg"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jana Hoglund"
+      person_id: "52443"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Jason Sherwood"
+      person_id: "53189"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Angela Kahler"
+      person_id: "pbp-angelakahler"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Lisa Loen"
+      person_id: "pbp-lisaloen"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
-  crew: []
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Nevin Hedley"
+      person_id: "84482"
+    - role: "Stage Manager"
+      name: "Davin De Santis"
+      person_id: "pbp-davindesantis"
   orchestra: []
   replacements: []
 box_office:
@@ -264,12 +502,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -309,8 +544,9 @@ The play has been translated and performed many times, and it is responsible for
 | --- | --- |
 | Opened | 2012-10-11 |
 | Previewed from | 2012-09-14 |
+| Previews | 32 |
 | Closed | 2012-11-25 |
-| Performances | unknown |
+| Performances | 52 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -324,27 +560,52 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Amélie; Lise; Sister Marguérite | Frances Mercanti Anthony |
 | Carbon de Castel-Jaloux | Peter Bradbury |
 | Christian | Kyle Soller |
 | Claire | Mikaela Feely Lehmann |
 | Comte De Guiche | Patrick Page |
+| Comte de Guiche | Patrick Page |
+| Cuigy; Poet | Jack Cutmore Scott |
 | Cyrano de Bergerac | Douglas Hodge |
+| Duenna; Sister Marthe | Geraldine Hughes |
 | Friar | Andy Grotelueschen |
 | Le Bret | Max Baker |
 | Ligniere | Tim Hopper |
+| Lignière; Cadet; Poet | Tim McGeever |
 | Man #2 | Drew McVety |
 | Marthe | Geraldine Hughes |
+| Montfleury; Cadet; Pastry Cook; Friar | Andy Grotelueschen |
 | Mother Marguerite | Frances Mercanti Anthony |
 | Musketeer | Ben Steinfeld |
+| Musketeer; Cadet | Ben Steinfeld |
+| Pastry Cook; Cadet; Sentry | Okieriete Onaodowan |
+| Pastry Cook; Cadet; Sentry; Violin | Drew McVety |
+| Pickpocket; Carbon de Castel-Jaloux; Pastry Cook | Peter Bradbury |
 | Ragueneau | Bill Buell |
+| Roxane | Clemence Poesy |
 | Roxanne | Clemence Poesy |
+| Sister Claire | Mikaela Feely Lehmann |
 | Valvert | John Behlmann |
+| Valvert; Pastry Cook; Cadet | Samuel Roukin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Christian; Valvert; Sister Claire | Jack Cutmore Scott | Understudy/Swing |
+| Comte de Guiche | Peter Bradbury | Understudy/Swing |
+| Cuigy; Musketeer; Carbon de Castel-Jaloux | Okieriete Onaodowan | Understudy/Swing |
+| Cyrano de Bergerac | Graham Winton | Understudy/Swing |
+| Le Bret; Montfleury/Friar; Lignière | Drew McVety | Understudy/Swing |
+| Ragueneau | Tim McGeever | Understudy/Swing |
+| Roxane; Duenna/Marthe; Amélie/Lise/Marguérite | Mikaela Feely Lehmann | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -356,12 +617,36 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Chris Bailey |
+| Associate Fight Director | John Gardner |
+| Director | Jamie Lloyd |
+| Fight Director | Jacob Grigolia Rosenbaum |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Managing Director | Greg Backstrom |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Audience Development | Tom O'Connor |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | director | Jamie Lloyd |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Angela Kahler |
+| Assistant to the Costume Designer | Lisa Loen |
+| Assistant to the Scenic Designer | Jason Sherwood |
+| Associate Costume Designer | Brian J Bustos |
+| Associate Lighting Designer | Peter Bragg |
+| Associate Scenic Designer | Michael Carnahan |
+| Associate Sound Designer | Jana Hoglund |
+| Costume Design | Soutra Gilmour |
+| Lighting Design | Japhy Weideman |
+| Sound Design | Dan Moses Schreier |
+| Wig, Hair & Makeup Design | Amanda Miller |
 | lighting designer | Japhy Weideman |
 | sets designer | Soutra Gilmour |
 | sound designer | Dan Moses Schreier |
@@ -370,11 +655,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| <i>Cyrano de Bergerac</i> General Manager | Denise Cooper |
+| Advertising | SpotCo |
+| Casting | Carrie Gardner, Jim Carnahan |
+| Company Manager | Carly DiFulvio Allen |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Nevin Hedley |
+| Stage Manager | Davin De Santis |
 
 ## Orchestra
 
@@ -384,6 +681,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Music | Drew McVety |
+| Dialect Coach | Kate Wilson |
+| Movement | Chris Bailey |
+| Music | Charlie Rosen |
+| Playwright | Edmond Rostand |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Properties Supervisor | Matthew Hodges |
+| Set Design | Soutra Gilmour |
+| Translation | Ranjit Bolt |
 | playwright | Edmond Rostand |
 
 ## Box Office
@@ -423,13 +730,9 @@ Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

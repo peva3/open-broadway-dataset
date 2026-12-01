@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-05-09"
   opening: "1974-05-16"
   closing: "1974-05-18"
 counts:
-  previews: null
+  previews: 8
   performances: 3
   intermissions: 1
 runtime_minutes: null
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Teller"
+      performer: "John Gorrin"
+      person_id: "57577"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -151,6 +158,18 @@ people:
       role: "orchestrator"
       name: "Robert Brandzel"
       person_id: "93792"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Brandzel"
+      person_id: "93792"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Brandzel"
+      person_id: "93792"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Robert Brandzel"
+      person_id: "93792"
     - department: "direction"
       role: "choreographer"
       name: "Jay Norman"
@@ -159,6 +178,14 @@ people:
       role: "director"
       name: "Lee D Sankowich"
       person_id: "65592"
+    - department: "direction"
+      role: "Director"
+      name: "Lee D Sankowich"
+      person_id: "65592"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jay Norman"
+      person_id: "53328"
     - department: "design"
       role: "lighting designer"
       name: "\"ii\" Jeff Davis"
@@ -171,10 +198,32 @@ people:
       role: "scenic designer"
       name: "Samuel C Ball"
       person_id: "98314"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel C Ball"
+      person_id: "98314"
+    - department: "design"
+      role: "Costume Design"
+      name: "Samuel C Ball"
+      person_id: "98314"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Davis"
+      person_id: "pbp-jeffdavis"
+    - department: "design"
+      role: "Hair Design"
+      name: "Mario Marozzi"
+      person_id: "73930"
   producers:
     - role: "producer"
       name: "Berta Walker"
       person_id: "9952"
+    - role: "Producer"
+      name: "Berta Walker"
+      person_id: "9952"
+    - role: "Producer"
+      name: "Bill Tchakirides"
+      person_id: "pbp-billtchakirides"
   crew:
     - role: "assistant stage manager"
       name: "Nate Barnett"
@@ -185,6 +234,15 @@ people:
     - role: "production stage manager"
       name: "Victor Straus"
       person_id: "107248"
+    - role: "Production Stage Manager"
+      name: "Victor Straus"
+      person_id: "107248"
+    - role: "Stage Manager"
+      name: "SL Smith"
+      person_id: "97726"
+    - role: "Assistant Stage Manager"
+      name: "Nate Barnett"
+      person_id: "83883"
   orchestra: []
   replacements: []
 box_office:
@@ -220,7 +278,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -247,7 +304,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1974-05-16 |
-| Previewed from | — |
+| Previewed from | 1974-05-09 |
+| Previews | 8 |
 | Closed | 1974-05-18 |
 | Performances | 3 |
 | Intermissions | 1 |
@@ -268,6 +326,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ken Mitchell |
 | Ensemble | Kenneth Frett |
 | Ensemble | Richard Loreto |
+| Ensemble; Teller | John Gorrin |
 | Inari | Chip Zien |
 | Joshu | Nate Barnett |
 | Lan | Elaine Petricoff |
@@ -285,10 +344,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Robert Brandzel |
+| Musical Director | Robert Brandzel |
+| Vocal Arrangements | Robert Brandzel |
 | bookwriter/composer/lyricist | John Driver |
 | lyricist | John Driver |
 | orchestrator | Robert Brandzel |
@@ -297,6 +363,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jay Norman |
+| Director | Lee D Sankowich |
 | choreographer | Jay Norman |
 | director | Lee D Sankowich |
 
@@ -304,6 +372,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Samuel C Ball |
+| Hair Design | Mario Marozzi |
+| Lighting Design | Jeff Davis |
+| Scenic Design | Samuel C Ball |
 | hair designer | Mario Marozzi |
 | lighting designer | "ii" Jeff Davis |
 | scenic designer | Samuel C Ball |
@@ -312,6 +384,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | David Wyler |
+| Press Representative | Shirley Herz |
+| Producer | Berta Walker, Bill Tchakirides |
 | general manager | David Wyler |
 | press representative | Shirley Herz |
 | producer | Berta Walker |
@@ -320,6 +395,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Nate Barnett |
+| Production Stage Manager | Victor Straus |
+| Stage Manager | SL Smith |
 | assistant stage manager | Nate Barnett |
 | production stage manager | Victor Straus |
 | stage manager | SL Smith |
@@ -332,6 +410,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | John Driver |
+| Lyrics | John Driver |
+| Music | John Driver |
+| Production Coordinator | Lowell Sherman |
+| Technical Supervisor | Sensei Yoshiteru Otani |
 | production coordinator | Lowell Sherman |
 | technical supervisor | Sensei Yoshiteru Otani |
 
@@ -353,7 +436,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

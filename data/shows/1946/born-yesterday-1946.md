@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1946-02-04"
       end: "1949-12-31"
@@ -135,7 +135,48 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jean Parker"
+      person_id: "53699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jan Sterling"
+      person_id: "52432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Verrall"
+      performer: "Gary Merrill"
+      person_id: "90501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Scott McKay"
+      person_id: "99022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harry Cooke"
+      person_id: "43856"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Paul Verrall"
+      performer: "James Daly"
+      person_id: "51389"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -147,6 +188,10 @@ people:
       role: "assistant to the director"
       name: "Hal Gerson"
       person_id: "42889"
+    - department: "direction"
+      role: "Staging"
+      name: "Garson Kanin"
+      person_id: "37660"
     - department: "design"
       role: "assistant scenic designer"
       name: "Charles Elson"
@@ -159,8 +204,19 @@ people:
       role: "costume designer"
       name: "Ruth Kanin"
       person_id: "97250"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Kanin"
+      person_id: "97250"
   producers:
     - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
   crew:
@@ -170,8 +226,22 @@ people:
     - role: "assistant stage manager"
       name: "William Harmon"
       person_id: "110810"
+    - role: "Stage Manager"
+      name: "David M Pardoll"
+      person_id: "22017"
+    - role: "Assistant Stage Manager"
+      name: "William Harmon"
+      person_id: "110810"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "James Daly"
+      person_id: "51389"
+      character: "A Bellhop"
+    - role: "Replacement Performer"
+      name: "John S. Clubley"
+      person_id: "pbp-johnsclubley"
+      character: "The Assistant Manager"
 box_office:
   source: null
   first_week: null
@@ -201,11 +271,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -228,7 +296,7 @@ sources:
 
 # Born Yesterday
 
-*Original play · opened 04 February 1946 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 04 February 1946 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -241,11 +309,12 @@ a successful 1950 film of the same name.
 | --- | --- |
 | Opened | 1946-02-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-12-31 |
 | Performances | 1,642 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -269,14 +338,28 @@ No pre-Broadway engagement recorded.
 | Helen | Ellen Hall |
 | Mrs. Hedges | Mona Bruns |
 | Paul Verrall | Gary Merrill |
+| Paul Verrall | Gary Merrill |
 | Senator Norval Hedges | Larry Oliver |
 | The Assistant Manager | Carroll Ashburn |
+| Unnamed role | Harry Cooke |
+| Unnamed role | Jan Sterling |
+| Unnamed role | Jean Parker |
+| Unnamed role | Scott McKay |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Paul Verrall | James Daly | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Bellhop | James Daly | Replacement Performer |
+| The Assistant Manager | John S. Clubley | Replacement Performer |
 
 ## Music
 
@@ -286,6 +369,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Garson Kanin |
 | assistant to the director | Hal Gerson |
 | director (staging) | Garson Kanin |
 
@@ -293,6 +377,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Kanin |
+| Scenic Design | Donald Oenslager |
 | assistant scenic designer | Charles Elson |
 | costume designer | Ruth Kanin |
 | scenic designer | Donald Oenslager |
@@ -301,6 +387,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Kenneth Gray |
+| General Manager | Ben A Boyar |
+| Press Representative | Nat N Dorfman |
+| Producer | Max Gordon |
 | advertising | Kenneth Gray |
 | general manager | Ben A Boyar |
 | press representative | Nat N Dorfman |
@@ -310,6 +400,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Harmon |
+| Stage Manager | David M Pardoll |
 | assistant stage manager | William Harmon |
 | stage manager | David M Pardoll |
 
@@ -321,6 +413,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Garson Kanin |
 | playwright | Garson Kanin |
 | theatre owner / operator | George S Kaufman |
 
@@ -343,14 +436,13 @@ An uncouth, corrupt rich junk dealer, Harry Brock, brings his showgirl mistress 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

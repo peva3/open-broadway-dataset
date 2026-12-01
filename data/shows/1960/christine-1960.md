@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "46th Street Theatre"
+      city: "New York"
+      start: "1960-04-28"
+      end: "1960-05-08"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Erlanger Theatre"
-        city: "Philadelphia"
-        start: "1960-04-28"
-        end: "1960-05-08"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -324,6 +324,195 @@ people:
       start: null
       end: null
       note: null
+    - character: "Servant to Dr. Singh; Singing Ensemble; The Priest"
+      performer: "John Anania"
+      person_id: "56773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amora; Dancing Ensemble"
+      performer: "Laurie Archer"
+      person_id: "65173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Bea Barrett"
+      person_id: "8713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rainath"
+      performer: "Bhaskar"
+      person_id: "pbp-bhaskar"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant to Mohan Roy; Singing Ensemble"
+      performer: "Nicholas Bianchi"
+      person_id: "84537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Sandra Bowman"
+      person_id: "98465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Diana Corto"
+      person_id: "23259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beggar; Singing Ensemble"
+      performer: "Joseph Crawford"
+      person_id: "59511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Marceline Decker"
+      person_id: "72103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; The Twin"
+      performer: "Anajil Devi"
+      person_id: "4476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Vito Durante"
+      person_id: "108100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant to Dr. Singh; Singing Ensemble"
+      performer: "Tony Gardell"
+      person_id: "105890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lakshmi"
+      performer: "Jinja"
+      person_id: "pbp-jinja"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Josephine Lang"
+      person_id: "60219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Dino Laudicina"
+      person_id: "23614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Children of the Town"
+      performer: "Donna Lyn"
+      person_id: "pbp-donnalyn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tara"
+      performer: "Mai-Lan"
+      person_id: "pbp-mailan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Jen Nelson"
+      person_id: "54395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Joseph Nelson"
+      person_id: "59883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Alan Peterson"
+      person_id: "1907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; Station Master"
+      performer: "Louis Polacek"
+      person_id: "69226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Joe Rocco"
+      person_id: "56492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Jonalee Sanford"
+      person_id: "59084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Twin"
+      performer: "Sasha"
+      person_id: "pbp-sasha"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Gil Schwartz"
+      person_id: "40449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant to Dr. Singh; Singing Ensemble"
+      performer: "Arthur Tookoyan"
+      person_id: "7351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; The Matchmaker"
+      performer: "Barbara Webb"
+      person_id: "8416"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -344,6 +533,18 @@ people:
       role: "dance music arranger"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Trude Rittman"
+      person_id: "106238"
     - department: "direction"
       role: "choreographer"
       name: "Hanya Holm"
@@ -352,6 +553,14 @@ people:
       role: "director"
       name: "Jerome Chodorov"
       person_id: "54786"
+    - department: "direction"
+      role: "Director"
+      name: "Jerome Chodorov"
+      person_id: "54786"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Hanya Holm"
+      person_id: "43141"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -364,6 +573,22 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "associate producer"
       name: "Ben Frye"
@@ -374,11 +599,26 @@ people:
     - role: "producer (in association with)"
       name: "Walter Cohen"
       person_id: "108986"
+    - role: "Producer"
+      name: "Oscar S Lerman"
+      person_id: "86264"
+    - role: "Producer"
+      name: "Martin B. Cohen"
+      person_id: "pbp-martinbcohen"
+    - role: "Associate Producer"
+      name: "Ben Frye"
+      person_id: "9183"
   crew:
     - role: "production stage manager"
       name: "Charles Atkin"
       person_id: "15912"
     - role: "stage manager"
+      name: "Fred Smith"
+      person_id: "36639"
+    - role: "Production Stage Manager"
+      name: "Charles Atkin"
+      person_id: "99413"
+    - role: "Stage Manager"
       name: "Fred Smith"
       person_id: "36639"
   orchestra: []
@@ -412,19 +652,16 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -442,7 +679,7 @@ sources:
 
 # Christine
 
-*Original musical · opened 28 April 1960 at the Erlanger Theatre, Philadelphia*
+*Original musical · opened 28 April 1960 at the 46th Street Theatre, New York*
 
 ## Summary
 
@@ -454,30 +691,30 @@ Christine is a musical by Pearl S. Buck and Charles K. Peck Jr. (book), Paul Fra
 | --- | --- |
 | Opened | 1960-04-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-05-08 |
 | Performances | 12 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | 46th Street Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Erlanger Theatre | Philadelphia | 1960-04-28 | 1960-05-08 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| Amora; Dancing Ensemble | Laurie Archer |
 | Auntie | Nancy Andrews |
+| Beggar; Singing Ensemble | Joseph Crawford |
 | Children of the Town | "i" Donna Lyn |
 | Children of the Town | Jan Rhodes |
 | Children of the Town | Louis Hernandez |
 | Children of the Town | Luis Robert Hernandez |
+| Children of the Town | Donna Lyn |
 | Dancer | Alan Peterson |
 | Dancer | Dino Laudicino |
 | Dancer | Gil Schwartz |
@@ -490,15 +727,30 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer, Townspeople, Hindus, Muslims, vendors, beggars | Anajil Devi |
 | Dancer, Townspeople, Hindus, Muslims, vendors, beggars | Jonalee Sanford |
 | Dancer, Townspeople, Hindus, Muslims, vendors, beggars | Laurie Archer |
+| Dancing Ensemble | Vito Durante |
+| Dancing Ensemble | Alan Peterson |
+| Dancing Ensemble | Dino Laudicina |
+| Dancing Ensemble | Gil Schwartz |
+| Dancing Ensemble | Joe Rocco |
+| Dancing Ensemble | Jonalee Sanford |
+| Dancing Ensemble | Joseph Nelson |
+| Dancing Ensemble | Sandra Bowman |
+| Dancing Ensemble; The Twin | Anajil Devi |
 | Dr. MacGowan | Daniel Keyes |
 | Dr. MacGowan | Daniel Keyes |
 | Dr. Rashil Singh | Morley Meredith |
 | Jaya | Leslye Hunter |
 | Krishna | Steve Curry |
 | Lady Christine FitzSimons | Maureen O'Hara |
+| Lakshmi | Jinja |
 | Mohan Roy | Jonathan Morris |
 | Rainath | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Rainath | Bhaskar |
 | Rajendra | Augie Rios |
+| Servant to Dr. Singh; Singing Ensemble | Tony Gardell |
+| Servant to Dr. Singh; Singing Ensemble | Arthur Tookoyan |
+| Servant to Dr. Singh; Singing Ensemble; The Priest | John Anania |
+| Servant to Mohan Roy; Singing Ensemble | Nicholas Bianchi |
 | Singer | Tony Gardell |
 | Singer | Jen Nelson |
 | Singer | John Anania |
@@ -513,7 +765,16 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Singer, Townspeople, Hindus, Muslims, vendors, beggars | Barbara Webb |
 | Singer, Townspeople, Hindus, Muslims, vendors, beggars | Nicholas Bianchi |
 | Singer, Townspeople, Hindus, Muslims, vendors, beggars | Bea Barrett |
+| Singing Ensemble | Diana Corto |
+| Singing Ensemble | Jen Nelson |
+| Singing Ensemble | Josephine Lang |
+| Singing Ensemble | Marceline Decker |
+| Singing Ensemble | Bea Barrett |
+| Singing Ensemble; Station Master | Louis Polacek |
+| Singing Ensemble; The Matchmaker | Barbara Webb |
 | Sita Roy | Janet Pavek |
+| Tara | Mai-Lan |
+| The Twin | Sasha |
 | Uncle | Phil Leeds |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -522,10 +783,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Jay Blackton |
+| Orchestrations | Philip J Lang |
+| Vocal Arrangements | Trude Rittman |
 | associate conductor | Sam Farber |
 | dance music arranger | Trude Rittman |
 | musical director | Jay Blackton |
@@ -535,6 +803,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Hanya Holm |
+| Director | Jerome Chodorov |
 | choreographer | Hanya Holm |
 | director | Jerome Chodorov |
 
@@ -542,6 +812,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Hair Design | Ernest Adler |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Alvin Colt |
 | hair designer | Ernest Adler |
 | scenic designer | Jo Mielziner |
@@ -550,6 +824,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Ben Frye |
+| Press | Ben Washer, Leo Stern |
+| Press Representative | Frank Goodman |
+| Producer | Martin B. Cohen, Oscar S Lerman |
 | associate producer | Ben Frye |
 | press representative | Ben Washer |
 | producer | Oscar S Lerman |
@@ -559,6 +837,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Charles Atkin |
+| Stage Manager | Fred Smith |
 | production stage manager | Charles Atkin |
 | stage manager | Fred Smith |
 
@@ -570,6 +850,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the 1945 novel "My Indian Family" by | Hilda Wernher |
+| Book | Charles K. Peck Jr., Pearl S Buck |
+| Dance Arrangements | Trude Rittman |
+| Lyrics | Paul Francis Webster |
+| Music | Sammy Fain |
+| Produced in Association With | Walter Cohen |
 | bookwriter | Charles K. Peck Jr. |
 | source material (based on novel) | Hilda Wernher |
 
@@ -592,16 +878,14 @@ The musical is based on the book My Indian Family, which tells the story of an A
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

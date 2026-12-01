@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-10-21"
-  closing: null
+  closing: "1930-11-01"
 counts:
   previews: null
   performances: 39
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1930-10-21"
-      end: null
+      end: "1930-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -129,8 +129,18 @@ people:
       role: "director (staging)"
       name: "Leo Bulgakov"
       person_id: "66044"
+    - department: "direction"
+      role: "Staging"
+      name: "Leo Bulgakov"
+      person_id: "66044"
   producers:
     - role: "producer"
+      name: "Arthur Lubin"
+      person_id: "7154"
+    - role: "Producer"
+      name: "Richard W Krakauer"
+      person_id: "93230"
+    - role: "Producer"
       name: "Arthur Lubin"
       person_id: "7154"
   crew: []
@@ -169,7 +179,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -199,12 +208,13 @@ sources:
 | --- | --- |
 | Opened | 1930-10-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-11-01 |
 | Performances | 39 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -234,6 +244,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,6 +256,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Leo Bulgakov |
 | director (staging) | Leo Bulgakov |
 
 ## Design
@@ -252,6 +267,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Lubin, Richard W Krakauer |
 | producer | Arthur Lubin |
 
 ## Stage Crew
@@ -266,6 +282,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sidney R Buchman |
 | playwright | Sidney R Buchman |
 
 ## Box Office
@@ -286,7 +303,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

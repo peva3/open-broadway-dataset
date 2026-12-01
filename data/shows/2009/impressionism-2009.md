@@ -13,8 +13,8 @@ dates:
   opening: "2009-03-24"
   closing: "2009-05-10"
 counts:
-  previews: null
-  performances: 0
+  previews: 23
+  performances: 56
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -121,7 +121,50 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Chiambuane"
+      performer: "Andre De Shields"
+      person_id: "4528"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Douglas Finch; Thomas Buckle"
+      performer: "Stevie Ray Dallimore"
+      person_id: "101739"
+      covers: null
+      start: null
+      end: null
+    - character: "Julia Davidson; Katharine Keenan"
+      performer: "Henny Russell"
+      person_id: "45887"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Katharine"
+      performer: "Caroline Rosenblum"
+      person_id: "14957"
+      covers: null
+      start: null
+      end: null
+    - character: "Nicole Halladay"
+      performer: "Elizabeth Olsen"
+      person_id: "29701"
+      covers: null
+      start: null
+      end: null
+    - character: "Chiambuane"
+      performer: "Harold J Surratt"
+      person_id: "43328"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben Joplin; Douglas Finch"
+      performer: "Neal Bledsoe"
+      person_id: "84004"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -131,6 +174,10 @@ people:
       person_id: "12039"
     - department: "direction"
       role: "director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Director"
       name: "Jack O'Brien"
       person_id: "50540"
     - department: "design"
@@ -185,10 +232,155 @@ people:
       role: "associate projection designer"
       name: "Vita Tzykun"
       person_id: "108096"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Projection Design"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Ashley Hanson"
+      person_id: "7479"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Shawn E Boyle"
+      person_id: "99586"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Austin Switser"
+      person_id: "7802"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Vita Tzykun"
+      person_id: "108096"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Nicole Moody"
+      person_id: "84789"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Shawn Duan"
+      person_id: "pbp-shawnduan"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Dan Ozminkowski"
+      person_id: "20721"
   producers:
     - role: "producer"
       name: "Ostar Productions"
       person_id: "86294"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Producer"
+      name: "Thomas S. Murphy"
+      person_id: "pbp-thomassmurphy"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Michael Filerman"
+      person_id: "78660"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Morris Berchard"
+      person_id: "pbp-morrisberchard"
+    - role: "Producer"
+      name: "Matt Murphy"
+      person_id: "76615"
+    - role: "Producer"
+      name: "Elsa Daspin Suisman"
+      person_id: "30227"
+    - role: "Producer"
+      name: "Martha R. Gasparian"
+      person_id: "pbp-marthargasparian"
+    - role: "Producer"
+      name: "Philip Geier"
+      person_id: "pbp-philipgeier"
+    - role: "Producer"
+      name: "Donald Keough"
+      person_id: "pbp-donaldkeough"
+    - role: "Producer"
+      name: "Jennifer Manocherian"
+      person_id: "54567"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Randall L Wreghitt"
+      person_id: "91297"
+    - role: "Producer"
+      name: "Barbara Freitag"
+      person_id: "8222"
+    - role: "Producer"
+      name: "Ergo Entertainment"
+      person_id: "pbp-ergoentertainment"
+    - role: "Producer"
+      name: "Max OnStage"
+      person_id: "77379"
+    - role: "Producer"
+      name: "Hugh Hysell"
+      person_id: "pbp-hughhysell"
+    - role: "Producer"
+      name: "Richard Jordan"
+      person_id: "92859"
   crew:
     - role: "stage manager"
       name: "Diane DiVita"
@@ -199,6 +391,15 @@ people:
     - role: "production stage manager"
       name: "Michael J Passaro"
       person_id: "78797"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Stage Manager"
+      name: "Diane DiVita"
+      person_id: "23367"
   orchestra: []
   replacements: []
 box_office:
@@ -284,10 +485,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -324,8 +523,9 @@ Impressionism is a 2009 play by Michael Jacobs about "an international photojour
 | --- | --- |
 | Opened | 2009-03-24 |
 | Previewed from | 2009-02-28 |
+| Previews | 23 |
 | Closed | 2009-05-10 |
-| Performances | unknown |
+| Performances | 56 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Gerald Schoenfeld Theatre, New York |
@@ -342,6 +542,7 @@ No pre-Broadway engagement recorded.
 | Ben Joplin | Aaron Lazar |
 | Ben Joplin | Neal Bledsoe |
 | Chiambuane | Harold J Surratt |
+| Chiambuane | Andre De Shields |
 | Douglas Finch | Stevie Ray Dallimore |
 | Douglas Finch | Michael T Weiss |
 | Julia Davidson | Marsha Mason |
@@ -357,7 +558,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben Joplin; Douglas Finch | Neal Bledsoe | Understudy/Swing |
+| Chiambuane | Harold J Surratt | Understudy/Swing |
+| Douglas Finch; Thomas Buckle | Stevie Ray Dallimore | Understudy/Swing |
+| Julia Davidson; Katharine Keenan | Henny Russell | Understudy/Swing |
+| Nicole Halladay | Elizabeth Olsen | Understudy/Swing |
+| Young Katharine | Caroline Rosenblum | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -369,12 +581,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jack O'Brien |
 | director | Jack O'Brien |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | David Newell, Nicole Moody, Patrick Bevilacqua |
+| Assistant Projection Designer | Dan Ozminkowski, Shawn Duan |
+| Assistant Set Designer | Frank McCullough, Lauren Alvarez |
+| Associate Lighting Designer | Aaron Spivey |
+| Associate Projection Designer | Austin Switser, Shawn E Boyle, Vita Tzykun |
+| Associate Set Designer | Orit Jacoby Carroll |
+| Associate Sound Designer | Ashley Hanson |
+| Costume Design | Catherine Zuber |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Natasha Katz |
+| Projection Design | Elaine J McCarthy |
+| Scenic Design | Scott Pask |
+| Sound Design | Leon Rothenberg |
 | assistant costume designer | David Newell |
 | assistant projection designer | Dan Ozminkowski |
 | assistant scenic designer | Frank McCullough |
@@ -393,6 +619,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Laura Stanczyk |
+| Company Manager | Steven Lukens |
+| General Manager | 101 Productions, Ltd. |
+| Marketing | HHC Marketing |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jackie Green, Kelly Guiod |
+| Producer | Barbara Freitag, Broadway+Across+America, Chase Mishkin, Donald Keough, Elsa Daspin Suisman, Ergo Entertainment, Eric Falkenstein, Hugh Hysell, Jamie deRoy, Jennifer Manocherian, Martha R. Gasparian, Matt Murphy, Max OnStage, Michael Filerman, Morris Berchard, Ostar Productions, Philip Geier, Randall L Wreghitt, Richard Jordan, Roy Furman, Stephanie P McClelland, Thomas S. Murphy, Wendy Federman |
 | advertising | Inc. Serino Coyne |
 | casting | Laura Stanczyk |
 | company manager | Steven Lukens |
@@ -404,6 +637,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Michael J Passaro |
+| Stage Manager | Diane DiVita |
 | production manager | Juniper Street Productions |
 | production stage manager | Michael J Passaro |
 | stage manager | Diane DiVita |
@@ -416,6 +652,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Scott Pask | Warren Stiles |
+| Dialect Coach | Tim Monich |
+| Original Music | Bob James |
+| Playwright | Michael Jacobs |
+| Production Photographer | Joan Marcus |
 | dialect coach | Tim Monich |
 | playwright | Michael Jacobs |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -451,13 +692,10 @@ The setting is the small art gallery of Katharine Keenan, where Thomas Buckle ha
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

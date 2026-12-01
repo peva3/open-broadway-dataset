@@ -45,14 +45,29 @@ people:
       role: "director"
       name: "Thomas Schlamme"
       person_id: "104742"
+    - department: "direction"
+      role: "Director"
+      name: "Thomas Schlamme"
+      person_id: "104742"
     - department: "design"
       role: "scenic designer"
+      name: "Frank Lopez"
+      person_id: "35689"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frank Lopez"
+      person_id: "35689"
+    - department: "design"
+      role: "Lighting Design"
       name: "Frank Lopez"
       person_id: "35689"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Home Box Office, Inc."
+      person_id: "pbp-homeboxofficeinc"
   crew: []
   orchestra: []
   replacements: []
@@ -118,6 +133,7 @@ sources:
 | --- | --- |
 | Opened | 1986-06-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1986-06-25 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -141,6 +157,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -149,18 +169,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Thomas Schlamme |
 | director | Thomas Schlamme |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Frank Lopez |
+| Scenic Design | Frank Lopez |
 | scenic designer | Frank Lopez |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Home Box Office, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew

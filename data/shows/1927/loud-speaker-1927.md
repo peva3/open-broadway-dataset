@@ -228,6 +228,7 @@ Loud Speaker is a play by American playwright John Howard Lawson. It was first p
 | --- | --- |
 | Opened | 1927-03-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 42 |
 | Intermissions | 0 |
@@ -265,6 +266,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

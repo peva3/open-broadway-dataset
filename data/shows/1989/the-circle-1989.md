@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-11-14"
   opening: "1989-11-20"
   closing: "1990-05-20"
 counts:
-  previews: null
+  previews: 8
   performances: 208
   intermissions: 0
 runtime_minutes: null
@@ -107,12 +107,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Edward Luton; Spaulding"
+      performer: "Robertson Dean"
+      person_id: "95111"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth; Mrs. Shenstone"
+      performer: "Ellen Maguire"
+      person_id: "29965"
+      covers: null
+      start: null
+      end: null
+    - character: "Butler; Footman"
+      performer: "Hugh A Rose"
+      person_id: "47633"
+      covers: null
+      start: null
+      end: null
+    - character: "Clive Champion-Cheney; Lord Porteous"
+      performer: "Louis Turenne"
+      person_id: "69291"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Brian Murray"
+      person_id: "12918"
+    - department: "direction"
+      role: "Director"
       name: "Brian Murray"
       person_id: "12918"
     - department: "design"
@@ -127,10 +155,31 @@ people:
       role: "lighting designer"
       name: "John Michael Deegan"
       person_id: "58155"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Michael Deegan"
+      person_id: "58155"
   producers:
     - role: "producer"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Suntory International Corporation"
+      person_id: "102013"
   crew:
     - role: "assistant stage manager"
       name: "Hugh A Rose"
@@ -141,6 +190,15 @@ people:
     - role: "stage manager"
       name: "Wally Peterson"
       person_id: "108881"
+    - role: "Production Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
+      name: "Wally Peterson"
+      person_id: "108881"
+    - role: "Assistant Stage Manager"
+      name: "Hugh A Rose"
+      person_id: "47633"
   orchestra: []
   replacements: []
 box_office:
@@ -192,11 +250,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -226,7 +281,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1989-11-20 |
-| Previewed from | — |
+| Previewed from | 1989-11-14 |
+| Previews | 8 |
 | Closed | 1990-05-20 |
 | Performances | 208 |
 | Intermissions | 0 |
@@ -258,7 +314,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Butler; Footman | Hugh A Rose | Understudy/Swing |
+| Clive Champion-Cheney; Lord Porteous | Louis Turenne | Understudy/Swing |
+| Edward Luton; Spaulding | Robertson Dean | Understudy/Swing |
+| Elizabeth; Mrs. Shenstone | Ellen Maguire | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -268,12 +333,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Brian Murray |
 | director | Brian Murray |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | John Michael Deegan |
+| Scenic Design | Desmond Heeley |
 | costume designer | Jane Greenwood |
 | lighting designer | John Michael Deegan |
 | scenic designer | Desmond Heeley |
@@ -282,6 +351,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Marjorie Martin |
+| General Manager | Ralph Roseman |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | Elliot Martin, Suntory International Corporation, The Shubert Organization |
 | advertising | Inc. Serino Coyne |
 | casting | Marjorie Martin |
 | general manager | Ralph Roseman |
@@ -292,6 +366,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Hugh A Rose |
+| Production Stage Manager | Mitchell Erickson |
+| Stage Manager | Wally Peterson |
 | assistant stage manager | Hugh A Rose |
 | production stage manager | Mitchell Erickson |
 | stage manager | Wally Peterson |
@@ -304,6 +381,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Peter Cunningham |
+| Production Staff | Angela Thornton |
+| Writer | W Somerset Maugham |
 | playwright | W Somerset Maugham |
 | production photographer | Peter Cunningham |
 
@@ -344,14 +424,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

@@ -66,6 +66,10 @@ people:
       role: "director (staging)"
       name: "Paul Crabtree"
       person_id: "87529"
+    - department: "direction"
+      role: "Staging"
+      name: "Paul Crabtree"
+      person_id: "87529"
     - department: "design"
       role: "scenic designer"
       name: "Herbert Brodkin"
@@ -74,10 +78,21 @@ people:
       role: "costume designer"
       name: "Patricia Montgomery"
       person_id: "87058"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Montgomery"
+      person_id: "87058"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -143,6 +158,7 @@ sources:
 | --- | --- |
 | Opened | 1947-11-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-11-29 |
 | Performances | 32 |
 | Intermissions | 0 |
@@ -169,6 +185,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -177,12 +197,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Paul Crabtree |
 | director (staging) | Paul Crabtree |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Montgomery |
+| Scenic Design | Herbert Brodkin |
 | costume designer | Patricia Montgomery |
 | scenic designer | Herbert Brodkin |
 
@@ -190,6 +213,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -204,6 +228,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jan De+Hartog |
 | playwright | Jan De+Hartog |
 
 ## Box Office

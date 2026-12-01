@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-04-12"
   opening: "1995-05-01"
   closing: "1995-05-07"
 counts:
-  previews: null
+  previews: 16
   performances: 8
   intermissions: 0
 runtime_minutes: null
@@ -219,7 +219,116 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Terry Kinney"
+      person_id: "103560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff; Longshoreman, Townsperson, Mobster; Ron"
+      performer: "Leon Addison Brown"
+      person_id: "66163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender; Longshoreman, Townsperson, Mobster"
+      performer: "Robertson Carricart"
+      person_id: "95109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. P. Morgan; Mutt"
+      performer: "Jarlath Conroy"
+      person_id: "53078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Longshoreman, Townsperson, Mobster; Policeman"
+      performer: "Richard Pruitt"
+      person_id: "93058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Glover; Skins"
+      performer: "Steve Ryan"
+      person_id: "101584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Interrogator; Moose"
+      performer: "Skipp Sudduth"
+      person_id: "100392"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Glover; Luke; Tommy"
+      performer: "Leon Addison Brown"
+      person_id: "66163"
+      covers: null
+      start: null
+      end: null
+    - character: "Barney; J. P. Morgan; Mutt; Runty Nolan"
+      performer: "Robertson Carricart"
+      person_id: "95109"
+      covers: null
+      start: null
+      end: null
+    - character: "Father Vincent; Pop Doyle"
+      performer: "Jarlath Conroy"
+      person_id: "53078"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy Conroy; Joey Doyle"
+      performer: "Desmond Devenish"
+      person_id: "23180"
+      covers: null
+      start: null
+      end: null
+    - character: "Johnny Friendly"
+      performer: "Jerry Grayson"
+      person_id: "54934"
+      covers: null
+      start: null
+      end: null
+    - character: "Bailiff; Bartender; Policeman"
+      performer: "David Hyslop"
+      person_id: "21874"
+      covers: null
+      start: null
+      end: null
+    - character: "Terry Malloy"
+      performer: "Barry McEvoy"
+      person_id: "8569"
+      covers: null
+      start: null
+      end: null
+    - character: "Interrogator; Mac; Moose; Truck"
+      performer: "Richard Pruitt"
+      person_id: "93058"
+      covers: null
+      start: null
+      end: null
+    - character: "Edie Doyle"
+      performer: "Alison Sheehy"
+      person_id: "3607"
+      covers: null
+      start: null
+      end: null
+    - character: "Charley Malloy; Father Barry"
+      performer: "Skipp Sudduth"
+      person_id: "100392"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -227,10 +336,22 @@ people:
       role: "composer (incidental music)"
       name: "David Amram"
       person_id: "21492"
+    - department: "music"
+      role: "Incidental Music"
+      name: "David Amram"
+      person_id: "21492"
     - department: "direction"
       role: "director"
       name: "Adrian Hall"
       person_id: "1160"
+    - department: "direction"
+      role: "Director"
+      name: "Adrian Hall"
+      person_id: "1160"
+    - department: "direction"
+      role: "Director"
+      name: "Gordon Edelstein"
+      person_id: "41272"
     - department: "design"
       role: "costume designer"
       name: "Ann Hould Ward"
@@ -251,6 +372,26 @@ people:
       role: "lighting designer"
       name: "Peter Kaczorowski"
       person_id: "89260"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair Design"
+      name: "David H Lawrence"
+      person_id: "21808"
   producers:
     - role: "producer (in association with)"
       name: "Alan J Schuster"
@@ -261,6 +402,66 @@ people:
     - role: "associate producer"
       name: "Marcus Ticotin"
       person_id: "72236"
+    - role: "Producer"
+      name: "Mitchell Maxwell"
+      person_id: "pbp-mitchellmaxwell"
+    - role: "Producer"
+      name: "Dan Markley"
+      person_id: "pbp-danmarkley"
+    - role: "Producer"
+      name: "Victoria Maxwell"
+      person_id: "pbp-victoriamaxwell"
+    - role: "Producer"
+      name: "Pines / Goldberg"
+      person_id: "pbp-pinesgoldberg"
+    - role: "Producer"
+      name: "Michael Skipper"
+      person_id: "79186"
+    - role: "Producer"
+      name: "Harvey J. Klaris"
+      person_id: "pbp-harveyjklaris"
+    - role: "Producer"
+      name: "David Young"
+      person_id: "22448"
+    - role: "Producer"
+      name: "Dina Wein-Reis"
+      person_id: "pbp-dinaweinreis"
+    - role: "Producer"
+      name: "James L Simon"
+      person_id: "51772"
+    - role: "Producer"
+      name: "Palmer Video Corporation"
+      person_id: "pbp-palmervideocorporation"
+    - role: "Producer"
+      name: "Workin' Man Films, Inc."
+      person_id: "pbp-workinmanfilmsinc"
+    - role: "Associate Producer"
+      name: "Robert Barandes"
+      person_id: "pbp-robertbarandes"
+    - role: "Associate Producer"
+      name: "Lauren Doll"
+      person_id: "65066"
+    - role: "Associate Producer"
+      name: "Paula Heil Fisher"
+      person_id: "pbp-paulaheilfisher"
+    - role: "Associate Producer"
+      name: "Follows Latimer Productions"
+      person_id: "pbp-followslatimerproductions"
+    - role: "Associate Producer"
+      name: "Keith Hurd"
+      person_id: "62987"
+    - role: "Associate Producer"
+      name: "Lesley Mazzotta"
+      person_id: "66624"
+    - role: "Associate Producer"
+      name: "Wayne Nathan"
+      person_id: "pbp-waynenathan"
+    - role: "Associate Producer"
+      name: "Marcus Ticotin"
+      person_id: "72236"
+    - role: "Associate Producer"
+      name: "TDI Inc"
+      person_id: "pbp-tdiinc"
   crew:
     - role: "stage manager"
       name: "Debora F Porazzi"
@@ -268,6 +469,15 @@ people:
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "Production Stage Manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "Stage Manager"
+      name: "David Hyslop"
+      person_id: "21874"
+    - role: "Stage Manager"
+      name: "Debora F Porazzi"
+      person_id: "22654"
   orchestra: []
   replacements: []
 box_office:
@@ -313,11 +523,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -354,7 +561,8 @@ On the Waterfront was a critical and commercial success and is considered one of
 | Field | Value |
 | --- | --- |
 | Opened | 1995-05-01 |
-| Previewed from | — |
+| Previewed from | 1995-04-12 |
+| Previews | 16 |
 | Closed | 1995-05-07 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -371,15 +579,20 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bailiff | Leon Addison Brown |
+| Bailiff; Longshoreman, Townsperson, Mobster; Ron | Leon Addison Brown |
 | Barney | Jerry Grayson |
 | Bartender | David Hyslop |
+| Bartender; Longshoreman, Townsperson, Mobster | Robertson Carricart |
 | Charley Malloy | James Gandolfini |
 | Edie Doyle | Penelope Ann Miller |
 | Father Barry | David Morse |
 | Father Vincent | George N Martin |
 | Glover | Steve Ryan |
+| Glover; Skins | Steve Ryan |
 | Interrogator | Skipp Sudduth |
+| Interrogator; Moose | Skipp Sudduth |
 | J. P. Morgan | Jarlath Conroy |
+| J. P. Morgan; Mutt | Jarlath Conroy |
 | Jimmy Conroy | Charlie Hofheimer |
 | Joey Doyle | Barry McEvoy |
 | Johnny Friendly | Kevin Conway |
@@ -389,6 +602,7 @@ No pre-Broadway engagement recorded.
 | Longshoreman, Townsperson, Mobster | Peter Linari |
 | Longshoreman, Townsperson, Mobster | Richard Pruitt |
 | Longshoreman, Townsperson, Mobster | Robertson Carricart |
+| Longshoreman, Townsperson, Mobster; Policeman | Richard Pruitt |
 | Luke | Afemo Omilami |
 | Mac | Wayne Grace |
 | Mrs. Collins | Alison Sheehy |
@@ -397,29 +611,52 @@ No pre-Broadway engagement recorded.
 | Terry Malloy | Ron Eldard |
 | Tommy | David Warshofsky |
 | Truck | Michael Mulheren |
+| Unnamed role | Terry Kinney |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bailiff; Bartender; Policeman | David Hyslop | Understudy/Swing |
+| Barney; J. P. Morgan; Mutt; Runty Nolan | Robertson Carricart | Understudy/Swing |
+| Charley Malloy; Father Barry | Skipp Sudduth | Understudy/Swing |
+| Edie Doyle | Alison Sheehy | Understudy/Swing |
+| Father Vincent; Pop Doyle | Jarlath Conroy | Understudy/Swing |
+| Glover; Luke; Tommy | Leon Addison Brown | Understudy/Swing |
+| Interrogator; Mac; Moose; Truck | Richard Pruitt | Understudy/Swing |
+| Jimmy Conroy; Joey Doyle | Desmond Devenish | Understudy/Swing |
+| Johnny Friendly | Jerry Grayson | Understudy/Swing |
+| Terry Malloy | Barry McEvoy | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | David Amram |
 | composer (incidental music) | David Amram |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Adrian Hall, Gordon Edelstein |
 | director | Adrian Hall |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Hould Ward |
+| Hair Design | David H Lawrence |
+| Lighting Design | Peter Kaczorowski |
+| Scenic Design | Eugene Lee |
+| Sound Design | Dan Moses Schreier |
 | costume designer | Ann Hould Ward |
 | hair designer | David H Lawrence |
 | lighting designer | Peter Kaczorowski |
@@ -430,6 +667,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Associate Producer | Follows Latimer Productions, Keith Hurd, Lauren Doll, Lesley Mazzotta, Marcus Ticotin, Paula Heil Fisher, Robert Barandes, TDI Inc, Wayne Nathan |
+| Casting | Jay Binder |
+| Company Manager | Mitchell Weiss |
+| General Manager | Charlotte W Wilcox |
+| Press Representative | Peter Cromarty |
+| Producer | Dan Markley, David Young, Dina Wein-Reis, Harvey J. Klaris, James L Simon, Michael Skipper, Mitchell Maxwell, Palmer Video Corporation, Pines / Goldberg, Victoria Maxwell, Workin' Man Films, Inc. |
 | advertising | Russek Advertising |
 | associate general manager | Susan Sampliner |
 | associate producer | Marcus Ticotin |
@@ -445,6 +689,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Franklin Keysar |
+| Stage Manager | David Hyslop, Debora F Porazzi |
 | production stage manager | Franklin Keysar |
 | stage manager | Debora F Porazzi |
 
@@ -456,6 +702,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| In Association with | Alan Schuster, Fred H. Krones, Hugh Hayes |
+| Musical Coordinator | William Meade |
+| Production Supervisor | Maureen F Gibson |
+| Stunt and Fight Coordinator | Michael Giansanti |
+| Technical Supervisor | Christopher C Smith |
+| Writer | Budd Schulberg, Stan Silverman |
 | musical coordinator | William Meade |
 | playwright | Stan Silverman |
 | production supervisor | Maureen F Gibson |
@@ -498,14 +750,10 @@ When he is excluded from the next hiring call at the harbor, Terry confronts Fri
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

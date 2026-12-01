@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1950-04-12"
       end: "1950-04-22"
@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bucky"
+      performer: "Mary Macleod"
+      person_id: "76042"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,12 +101,31 @@ people:
       role: "director (staging)"
       name: "Elsa Shelley"
       person_id: "30270"
+    - department: "direction"
+      role: "Staging"
+      name: "Elsa Shelley"
+      person_id: "30270"
     - department: "design"
       role: "costume designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer"
+      name: "Irving Kaye Davis"
+      person_id: "48767"
+    - role: "Producer"
       name: "Irving Kaye Davis"
       person_id: "48767"
   crew:
@@ -109,6 +135,12 @@ people:
     - role: "stage manager"
       name: "Joseph Leon"
       person_id: "59762"
+    - role: "Stage Manager"
+      name: "Joseph Leon"
+      person_id: "59762"
+    - role: "Assistant Stage Manager"
+      name: "Edwin Mills"
+      person_id: "76450"
   orchestra: []
   replacements: []
 box_office:
@@ -164,7 +196,7 @@ sources:
 
 # With a Silk Thread
 
-*Original play · opened 12 April 1950 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 12 April 1950 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -172,11 +204,12 @@ sources:
 | --- | --- |
 | Opened | 1950-04-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-04-22 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -190,6 +223,7 @@ No pre-Broadway engagement recorded.
 | Anna | Lilia Skala |
 | Barry Winters | Henry Hart |
 | Bucky | "ii" Mary Macleod |
+| Bucky | Mary Macleod |
 | Dr. Walter Lucas | Philip Huston |
 | George Lucas | William Duff |
 | Karen Jackson | Carole Matthews |
@@ -202,6 +236,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,18 +248,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Elsa Shelley |
 | director (staging) | Elsa Shelley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Watson Barratt |
+| Lighting Design | Watson Barratt |
+| Scenic Design | Watson Barratt |
 | costume designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joseph Moss |
+| Press Representative | Maurice Turet |
+| Producer | Irving Kaye Davis |
 | company manager | Joseph Moss |
 | press representative | Maurice Turet |
 | producer | Irving Kaye Davis |
@@ -230,6 +275,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Edwin Mills |
+| Stage Manager | Joseph Leon |
 | assistant stage manager | Edwin Mills |
 | stage manager | Joseph Leon |
 
@@ -241,6 +288,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elsa Shelley |
 | playwright | Elsa Shelley |
 | theatre owner / operator | The Shubert Organization |
 

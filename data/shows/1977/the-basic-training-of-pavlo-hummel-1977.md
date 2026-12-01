@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-04-15"
   opening: "1977-04-24"
   closing: "1977-09-03"
 counts:
-  previews: null
+  previews: 11
   performances: 117
   intermissions: 0
 runtime_minutes: null
@@ -191,12 +191,89 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mickey"
+      performer: "Ronald Hunter"
+      person_id: "95770"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Kress"
+      performer: "John Aquino"
+      person_id: "56779"
+      covers: null
+      start: null
+      end: null
+    - character: "First Sergeant Tower"
+      performer: "Don Blakely"
+      person_id: "23914"
+      covers: null
+      start: null
+      end: null
+    - character: "Jones"
+      performer: "Gary Bolling"
+      person_id: "37676"
+      covers: null
+      start: null
+      end: null
+    - character: "First Viet Cong; Sorrentino"
+      performer: "Tisa Chang"
+      person_id: "105164"
+      covers: null
+      start: null
+      end: null
+    - character: "Pierce"
+      performer: "Michael Dinelli"
+      person_id: "78605"
+      covers: null
+      start: null
+      end: null
+    - character: "Ryan"
+      performer: "Paul Guilfoyle"
+      person_id: "87655"
+      covers: null
+      start: null
+      end: null
+    - character: "Corporal Jackson; Hendrix"
+      performer: "Ronald Hunter"
+      person_id: "95770"
+      covers: null
+      start: null
+      end: null
+    - character: "Ardell; Burns"
+      performer: "Damien Leake"
+      person_id: "20584"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Hummel"
+      performer: "Andrea Masters"
+      person_id: "4594"
+      covers: null
+      start: null
+      end: null
+    - character: "Hendrix; Hinkle"
+      performer: "Kevin Maung"
+      person_id: "63674"
+      covers: null
+      start: null
+      end: null
+    - character: "Second Viet Cong; Yen"
+      performer: "Anne Miyamoto"
+      person_id: "5882"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "David Wheeler"
+      person_id: "22416"
+    - department: "direction"
+      role: "Director"
       name: "David Wheeler"
       person_id: "22416"
     - department: "design"
@@ -215,6 +292,18 @@ people:
       role: "scenic designer"
       name: "robert mitchell"
       person_id: "112671"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert D Mitchell"
+      person_id: "93952"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Domingo A Rodriguez"
+      person_id: "23864"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David F Segal"
+      person_id: "21718"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -222,6 +311,18 @@ people:
     - role: "producer"
       name: "Carmen F Zollo"
       person_id: "14615"
+    - role: "Producer"
+      name: "Moe Septee"
+      person_id: "81460"
+    - role: "Producer"
+      name: "Carmen F Zollo"
+      person_id: "14615"
+    - role: "Original Producer"
+      name: "The Theatre Company of Boston"
+      person_id: "pbp-thetheatrecompanyofboston"
+    - role: "Original Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
   crew:
     - role: "stage manager"
       name: "Barbara Dilker"
@@ -229,6 +330,12 @@ people:
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Production Stage Manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+    - role: "Stage Manager"
+      name: "Barbara Dilker"
+      person_id: "8199"
   orchestra: []
   replacements: []
 box_office:
@@ -290,11 +397,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -332,7 +436,8 @@ Rabe's first play in his Vietnam War trilogy that continued with Sticks and Bone
 | Field | Value |
 | --- | --- |
 | Opened | 1977-04-24 |
-| Previewed from | — |
+| Previewed from | 1977-04-15 |
+| Previews | 11 |
 | Closed | 1977-09-03 |
 | Performances | 117 |
 | Intermissions | 0 |
@@ -360,6 +465,7 @@ No pre-Broadway engagement recorded.
 | Jones | Don Blakely |
 | Kress | Larry Bryggman |
 | Mickey | Ron Hunter |
+| Mickey | Ronald Hunter |
 | Mrs. Hummel | Rebecca Darke |
 | Parham | Damien Leake |
 | Parker | Max Wright |
@@ -376,7 +482,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ardell; Burns | Damien Leake | Understudy/Swing |
+| Corporal Jackson; Hendrix | Ronald Hunter | Understudy/Swing |
+| First Sergeant Tower | Don Blakely | Understudy/Swing |
+| First Viet Cong; Sorrentino | Tisa Chang | Understudy/Swing |
+| Hendrix; Hinkle | Kevin Maung | Understudy/Swing |
+| Jones | Gary Bolling | Understudy/Swing |
+| Kress | John Aquino | Understudy/Swing |
+| Mrs. Hummel | Andrea Masters | Understudy/Swing |
+| Pierce | Michael Dinelli | Understudy/Swing |
+| Ryan | Paul Guilfoyle | Understudy/Swing |
+| Second Viet Cong; Yen | Anne Miyamoto | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -386,12 +508,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Wheeler |
 | director | David Wheeler |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Domingo A Rodriguez |
+| Lighting Design | David F Segal |
+| Scenic Designer | Robert D Mitchell |
 | costume designer | Domingo Rodriguez |
 | lighting designer | David F Segal |
 | poster designer | Gilbert Lesser |
@@ -401,6 +527,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Manager | Laurel Ann Wilson |
+| General Press Representative | Max Eisen |
+| Original Producer | New York Shakespeare Festival, The Theatre Company of Boston |
+| Press Representative | Barbara Glenn, Judy Jacksina |
+| Producer | Carmen F Zollo, Moe Septee |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Laurel Ann Wilson |
 | general press representative | Max Eisen |
@@ -412,6 +544,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Patrick Horrigan |
+| Stage Manager | Barbara Dilker |
 | production stage manager | Patrick Horrigan |
 | stage manager | Barbara Dilker |
 
@@ -423,6 +557,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Creative Consultant | Billy Jackson |
+| Poster Design | Gilbert Lesser |
+| Special Consultant for Music and Sound | Peter Judd |
+| Technical Coordinator | Arthur P Siccardi |
+| Writer | David Rabe |
 | playwright | David Rabe |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -452,15 +591,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

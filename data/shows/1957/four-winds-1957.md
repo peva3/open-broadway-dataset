@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1957-09-25"
       end: "1957-10-12"
@@ -108,6 +108,10 @@ people:
       role: "director"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "production designer"
       name: "Donald Oenslager"
@@ -124,10 +128,22 @@ people:
     - role: "producer"
       name: "Kenneth Wagg"
       person_id: "63470"
+    - role: "Producer"
+      name: "Worthington Miner"
+      person_id: "112130"
+    - role: "Producer"
+      name: "Kenneth Wagg"
+      person_id: "63470"
   crew:
     - role: "production stage manager"
       name: "Keene Curtis"
       person_id: "62943"
+    - role: "Production Stage Manager"
+      name: "Keene Curtis"
+      person_id: "62943"
+    - role: "Stage Manager"
+      name: "Howard Morton"
+      person_id: "47491"
   orchestra: []
   replacements: []
 box_office:
@@ -187,7 +203,7 @@ sources:
 
 # Four Winds
 
-*Original play · opened 25 September 1957 at the Cort Theatre (Broadway), New York*
+*Original play · opened 25 September 1957 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -200,11 +216,12 @@ It premiered at the Theatre Royal, Brighton before transferring to the Phoenix T
 | --- | --- |
 | Opened | 1957-09-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-10-12 |
 | Performances | 21 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -232,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -240,6 +261,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | director | Guthrie McClintic |
 
 ## Design
@@ -254,6 +276,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Martin Shwartz, Richard Maney |
+| Producer | Kenneth Wagg, Worthington Miner |
 | press representative | Martin Shwartz |
 | producer | Kenneth Wagg |
 
@@ -261,6 +285,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Keene Curtis |
+| Stage Manager | Howard Morton |
 | production stage manager | Keene Curtis |
 
 ## Orchestra
@@ -271,6 +297,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Design | Donald Oenslager |
+| Writer | Thomas W Phipps |
 | playwright | Thomas W Phipps |
 
 ## Box Office

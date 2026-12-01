@@ -14,7 +14,7 @@ dates:
   closing: "2015-03-22"
 counts:
   previews: null
-  performances: 0
+  performances: 401
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -177,7 +177,155 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Curtis Holbrook"
+      person_id: "20133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elena"
+      performer: "Tamika Lawrence"
+      person_id: "103010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy Mayor and others"
+      performer: "Joseph Cassidy"
+      person_id: "59480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bartender and others"
+      performer: "Miguel Cervantes"
+      person_id: "79548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Guidance Counselor, A solider, and others"
+      performer: "Curtis Holbrook"
+      person_id: "20133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Flight Attendant and others"
+      performer: "Stephanie Klemons"
+      person_id: "101147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Street Musician and others"
+      performer: "Tyler McGee"
+      person_id: "106349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paulette and others"
+      performer: "Ryann Redmond"
+      person_id: "97575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Architect and others"
+      performer: "Joe Aaron Reid"
+      person_id: "56212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cathy and others"
+      performer: "Ann Sanders"
+      person_id: "5409"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Elizabeth"
+      performer: "Jackie Burns"
+      person_id: "50788"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; David"
+      performer: "Marc delaCruz"
+      person_id: "72071"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Josh"
+      performer: "Charles Hagerty"
+      person_id: "16425"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Elena"
+      performer: "Janet Krupin"
+      person_id: "52888"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Kate"
+      performer: "Pearl Sun"
+      person_id: "88415"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate"
+      performer: "Tamika Lawrence"
+      person_id: "103010"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucas"
+      performer: "Curtis Holbrook"
+      person_id: "20133"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucas; Stephen"
+      performer: "Joseph Cassidy"
+      person_id: "59480"
+      covers: null
+      start: null
+      end: null
+    - character: "Josh"
+      performer: "Tyler McGee"
+      person_id: "106349"
+      covers: null
+      start: null
+      end: null
+    - character: "Stephen"
+      performer: "Joe Aaron Reid"
+      person_id: "56212"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne; Elena"
+      performer: "Stephanie Klemons"
+      person_id: "101147"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne"
+      performer: "Ann Sanders"
+      person_id: "5409"
+      covers: null
+      start: null
+      end: null
+    - character: "David"
+      performer: "Miguel Cervantes"
+      person_id: "79548"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -201,6 +349,30 @@ people:
       role: "composer"
       name: "Tom Kitt"
       person_id: "105470"
+    - department: "music"
+      role: "Music Director"
+      name: "Carmel Dean"
+      person_id: "14595"
+    - department: "music"
+      role: "Conductor"
+      name: "Carmel Dean"
+      person_id: "14595"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Marco Paguia"
+      person_id: "72206"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "AnnMarie Milazzo"
+      person_id: "5475"
     - department: "direction"
       role: "choreographer"
       name: "Larry Keigwin"
@@ -209,6 +381,26 @@ people:
       role: "director"
       name: "Michael Greif"
       person_id: "78731"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Greif"
+      person_id: "78731"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Larry Keigwin"
+      person_id: "64731"
+    - department: "direction"
+      role: "Associate Director"
+      name: "David Alpert"
+      person_id: "pbp-davidalpert"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Nicole Wolcott"
+      person_id: "pbp-nicolewolcott"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Mark Myars"
+      person_id: "74743"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -229,13 +421,187 @@ people:
       role: "scenic designer"
       name: "Mark Wendland"
       person_id: "74837"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emily Rebholz"
+      person_id: "30770"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Brett J Banakis"
+      person_id: "12777"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Cody Spencer"
+      person_id: "19254"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jason Ardizzone-West"
+      person_id: "pbp-jasonardizzonewest"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Ren LaDassor"
+      person_id: "pbp-renladassor"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Nick Solyom"
+      person_id: "84715"
   producers:
     - role: "producer"
       name: "Barbara Whitman"
       person_id: "8419"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "David Stone"
+      person_id: "22321"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+    - role: "Producer"
+      name: "Patrick Catullo"
+      person_id: "pbp-patrickcatullo"
+    - role: "Producer"
+      name: "Nancy Nagel Gibbs"
+      person_id: "83548"
+    - role: "Producer"
+      name: "Fox Theatricals"
+      person_id: "34476"
+    - role: "Producer"
+      name: "Marc Platt"
+      person_id: "72040"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Judith Schoenfeld"
+      person_id: "60736"
+    - role: "Stage Manager"
+      name: "Paul J Smith"
+      person_id: "87714"
+    - role: "Assistant Stage Manager"
+      name: "Monica Cuoco"
+      person_id: "pbp-monicacuoco"
+    - role: "Stage Manager"
+      name: "Timothy Eaker"
+      person_id: "105049"
+    - role: "Stage Manager"
+      name: "Matthew Leiner"
+      person_id: "76726"
+    - role: "Assistant Stage Manager"
+      name: "McKenzie Murphy"
+      person_id: "pbp-mckenziemurphy"
+    - role: "Assistant Stage Manager"
+      name: "Melissa M Spengler"
+      person_id: "78105"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Marco Paguia"
+      person_id: "72206"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Keyboard Programming"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+    - instrument: "Bass"
+      performer: "Brian Hamm"
+      person_id: "12865"
+      chair: null
+    - instrument: "Cello"
+      performer: "Alisa Horn"
+      person_id: "pbp-alisahorn"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Damien Bassman"
+      person_id: "20582"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Alec Berlin"
+      person_id: "2381"
+      chair: null
+    - instrument: "Guitars"
+      performer: "James Hershman"
+      person_id: "pbp-jameshershman"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Dave Noland"
+      person_id: "21433"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bud Burridge"
+      person_id: "13367"
+      chair: null
+    - instrument: "Viola"
+      performer: "Alissa Smith"
+      person_id: "3617"
+      chair: null
+    - instrument: "Violin"
+      performer: "Matthew Lehmann"
+      person_id: "76725"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Gabrielle Ruiz"
+      person_id: "pbp-gabrielleruiz"
+      character: "A Flight Attendant and others; Anne; Elena"
+    - role: "Replacement Performer"
+      name: "Kristoffer Cusick"
+      person_id: "64186"
+      character: "A Guidance Counselor, A Soldier and others; Lucas"
+    - role: "Replacement Performer"
+      name: "Joe Aaron Reid"
+      person_id: "56212"
+      character: "An Architect and others; Stephen"
+    - role: "Replacement Performer"
+      name: "Alex Michael Stoll"
+      person_id: "2522"
+      character: "An Architect and others; Swing; Stephen"
+    - role: "Replacement Performer"
+      name: "Deedee Magno Hall"
+      person_id: "pbp-deedeemagnohall"
+      character: "Cathy and others; Anne"
+    - role: "Replacement Performer"
+      name: "Megan Lewis"
+      person_id: "77964"
+      character: "Swing; Kate"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-03-09"
@@ -564,12 +930,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -609,8 +972,9 @@ If/Then started its national tour in Denver, Colorado, on October 13, 2015. On J
 | --- | --- |
 | Opened | 2014-03-30 |
 | Previewed from | 2014-03-05 |
+| Previews | unknown |
 | Closed | 2015-03-22 |
-| Performances | unknown |
+| Performances | 401 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Richard Rodgers Theatre, New York |
@@ -624,8 +988,16 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Bartender and others | Miguel Cervantes |
+| A Flight Attendant and others | Stephanie Klemons |
+| A Guidance Counselor, A solider, and others | Curtis Holbrook |
+| A Street Musician and others | Tyler McGee |
+| An Architect and others | Joe Aaron Reid |
 | Anne | Jenn Colella |
+| Cathy and others | Ann Sanders |
 | David | Jason Tam |
+| Deputy Mayor and others | Joseph Cassidy |
+| Elena | Tamika Lawrence |
 | Elena | Tamika Sonja Lawrence |
 | Elizabeth | Idina Menzel |
 | Elizabeth | Jackie Burns |
@@ -641,21 +1013,54 @@ No pre-Broadway engagement recorded.
 | Kate | LaChanze |
 | Kate | Pearl Sun |
 | Lucas | Anthony Rapp |
+| Paulette and others | Ryann Redmond |
 | Performer | Charles Hagerty |
 | Performer | Janet Krupin |
 | Performer | Marc delaCruz |
 | Stephen | Jerry Dixon |
+| Unnamed role | Curtis Holbrook |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anne | Ann Sanders | Understudy/Swing |
+| Anne; Elena | Stephanie Klemons | Understudy/Swing |
+| David | Miguel Cervantes | Understudy/Swing |
+| Elizabeth | Jackie Burns | Understudy/Swing |
+| Josh | Tyler McGee | Understudy/Swing |
+| Kate | Tamika Lawrence | Understudy/Swing |
+| Lucas | Curtis Holbrook | Understudy/Swing |
+| Lucas; Stephen | Joseph Cassidy | Understudy/Swing |
+| Stephen | Joe Aaron Reid | Understudy/Swing |
+| Swing; David | Marc delaCruz | Understudy/Swing |
+| Swing; Elena | Janet Krupin | Understudy/Swing |
+| Swing; Josh | Charles Hagerty | Understudy/Swing |
+| Swing; Kate | Pearl Sun | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Flight Attendant and others; Anne; Elena | Gabrielle Ruiz | Replacement Performer |
+| A Guidance Counselor, A Soldier and others; Lucas | Kristoffer Cusick | Replacement Performer |
+| An Architect and others; Stephen | Joe Aaron Reid | Replacement Performer |
+| An Architect and others; Swing; Stephen | Alex Michael Stoll | Replacement Performer |
+| Cathy and others; Anne | Deedee Magno Hall | Replacement Performer |
+| Swing; Kate | Megan Lewis | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Randy Cohen |
+| Associate Conductor | Marco Paguia |
+| Conductor | Carmel Dean |
+| Music Director | Carmel Dean |
+| Orchestrations | Michael Starobin |
+| Vocal Arrangements | AnnMarie Milazzo |
 | composer | Tom Kitt |
 | lyricist | Brian Yorkey |
 | musical director | Carmel Dean |
@@ -666,6 +1071,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Mark Myars, Nicole Wolcott |
+| Associate Director | David Alpert |
+| Choreographer | Larry Keigwin |
+| Director | Michael Greif |
 | choreographer | Larry Keigwin |
 | director | Michael Greif |
 
@@ -673,6 +1082,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Ren LaDassor |
+| Assistant Lighting Designer | Nick Solyom |
+| Assistant Scenic Designer | Jason Ardizzone-West, Rachel Nemec |
+| Associate Costume Designer | Sarah Laux |
+| Associate Lighting Designer | Joel Shier |
+| Associate Scenic Designer | Brett J Banakis |
+| Associate Sound Designer | Cody Spencer |
+| Costume Design | Emily Rebholz |
+| Lighting Design | Kenneth Posner |
+| Make-up Design | Joe Dulude II |
+| Sound Design | Brian Ronan |
+| Wig and Hair Design | David Brian Brown |
 | costume designer | Emily Rebholz |
 | lighting designer | Kenneth Posner |
 | scenic designer | Mark Wendland |
@@ -683,22 +1104,60 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Brent McCreary, Mattea Cogliano-Benedict |
+| Associate General Manager | Ken Silverman |
+| Casting | Craig Burns, Telsey + Company |
+| Company Manager | Tracy Geltman |
+| Digital Marketing | Situation Interactive |
+| General Press Representative | Polk &amp; Co. |
+| Marketing Services | bdb+marketing |
+| Press Representative | Frances White, Matt Polk, Sasha Pensanti, Tom D'Ambrosio |
+| Producer | Barbara Whitman, David Stone, Fox Theatricals, James L Nederlander, Marc Platt, Nancy Nagel Gibbs, Patrick Catullo |
 | general manager | 321 Theatrical Management |
 | general press representative | The Hartman Group |
 | producer | Barbara Whitman |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | McKenzie Murphy, Melissa M Spengler, Monica Cuoco |
+| Production Stage Manager | Judith Schoenfeld |
+| Stage Manager | Matthew Leiner, Paul J Smith, Timothy Eaker |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Brian Hamm |
+| Cello | Alisa Horn |
+| Concertmaster | Sylvia D'Avanzo |
+| Drums/Percussion | Damien Bassman |
+| Guitars | Alec Berlin, James Hershman |
+| Keyboard Programming | Randy Cohen |
+| Keyboards | Marco Paguia, Randy Cohen |
+| Reeds | Dave Noland, Rick Heckman |
+| Trumpet | Bud Burridge |
+| Viola | Alissa Smith |
+| Violin | Matthew Lehmann |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Marc delaCruz |
+| Book | Brian Yorkey |
+| Dance Captain | Marc delaCruz, Stephanie Klemons |
+| General Management | 321 Theatrical Management |
+| Lyrics | Brian Yorkey |
+| Music | Tom Kitt |
+| Music Coordinator | Michael Keller |
+| Music Preparation | Emily Grishman, Katharine Edmonds |
+| Production Photographer | Joan Marcus |
+| Prop Supervisor | Kathy FabianPropstar |
+| Set Design | Mark Wendland |
+| Technical Supervision | Jake Bell, Lily Twining |
 | book and lyrics | Brian Yorkey |
 | music | Tom Kitt |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -744,13 +1203,9 @@ Five years after the opening scene, Liz and Beth both meet their friends in the 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

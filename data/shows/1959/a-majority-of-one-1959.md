@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1959-02-12"
   opening: "1959-02-16"
   closing: "1960-06-25"
 counts:
-  previews: null
+  previews: 3
   performances: 556
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1959-02-16"
       end: "1960-06-25"
@@ -135,10 +135,64 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Koichi Asano"
+      performer: "Cedric Hardwicke"
+      person_id: "100346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chauffeur; House Boy"
+      performer: "Arsenio Trinidad"
+      person_id: "6771"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Captain Norcross; Jerome Black"
+      performer: "David Ford"
+      person_id: "21736"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Jacoby"
+      performer: "Berta Gersten"
+      person_id: "9948"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice Black; Mrs. Rubin"
+      performer: "Selma Halpern"
+      person_id: "99237"
+      covers: null
+      start: null
+      end: null
+    - character: "Koichi Asano"
+      performer: "Barnard Hughes"
+      person_id: "8451"
+      covers: null
+      start: null
+      end: null
+    - character: "Ayako Asano"
+      performer: "Sahomi Tachibana"
+      person_id: "97815"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie"
+      performer: "Arsenio Trinidad"
+      person_id: "6771"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Dore Schary"
+      person_id: "24571"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -147,6 +201,18 @@ people:
       role: "lighting designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "Dore Schary"
@@ -154,6 +220,9 @@ people:
     - role: "associate producer"
       name: "Philip Langner"
       person_id: "89766"
+    - role: "Producer"
+      name: "Dore Schary"
+      person_id: "24571"
   crew:
     - role: "assistant stage manager"
       name: "Arsenio Trinidad"
@@ -164,8 +233,29 @@ people:
     - role: "production stage manager"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "Production Stage Manager"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Stage Manager"
+      name: "David Ford"
+      person_id: "21736"
+    - role: "Assistant Stage Manager"
+      name: "Arsenio Trinidad"
+      person_id: "6771"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Irene Moore"
+      person_id: "48514"
+      character: "Alice Black"
+    - role: "Replacement Performer"
+      name: "Marvin Ulane"
+      person_id: "pbp-marvinulane"
+      character: "House Boy"
+    - role: "Replacement Performer"
+      name: "Yvette Cardinoza"
+      person_id: "pbp-yvettecardinoza"
+      character: "Tateshi"
 box_office:
   source: null
   first_week: null
@@ -196,7 +286,7 @@ awards:
     result: "nominated"
     recipient: "Cedric Hardwicke"
     recipient_type: "person"
-    person_id: "15686"
+    person_id: null
     productions:
       - "A Majority of One"
     production_ids:
@@ -255,11 +345,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -284,7 +371,7 @@ sources:
 
 # A Majority of One
 
-*Original production · opened 16 February 1959 at the Shubert Theatre (Broadway), New York*
+*Original production · opened 16 February 1959 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -295,12 +382,13 @@ A Majority of One is a play by Leonard Spigelgass. The 1958-59 Broadway producti
 | Field | Value |
 | --- | --- |
 | Opened | 1959-02-16 |
-| Previewed from | — |
+| Previewed from | 1959-02-12 |
+| Previews | 3 |
 | Closed | 1960-06-25 |
 | Performances | 556 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -315,9 +403,11 @@ No pre-Broadway engagement recorded.
 | Ayako Asano | Kanna Ishii |
 | Captain Norcross | David Ford |
 | Captain Norcross | Barnard Hughes |
+| Chauffeur; House Boy | Arsenio Trinidad |
 | Eddie | Marc Marno |
 | House Boy | Arsenio Trinidad |
 | Jerome Black | Michael Tolan |
+| Koichi Asano | Cedric Hardwicke |
 | Koichi Asano | Cedric Hardwicke |
 | Lady Passenger | Selma Halpern |
 | Mrs. Jacoby | Gertrude Berg |
@@ -331,7 +421,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice Black; Mrs. Rubin | Selma Halpern | Understudy/Swing |
+| Ayako Asano | Sahomi Tachibana | Understudy/Swing |
+| Captain Norcross; Jerome Black | David Ford | Understudy/Swing |
+| Eddie | Arsenio Trinidad | Understudy/Swing |
+| Koichi Asano | Barnard Hughes | Understudy/Swing |
+| Mrs. Jacoby | Berta Gersten | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice Black | Irene Moore | Replacement Performer |
+| House Boy | Marvin Ulane | Replacement Performer |
+| Tateshi | Yvette Cardinoza | Replacement Performer |
 
 ## Music
 
@@ -339,12 +444,17 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Dore Schary |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Donald Oenslager |
 
@@ -352,6 +462,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Marshall Young |
+| General Manager | Peter Davis |
+| General Press Representative | Nat N Dorfman |
+| Press Representative | Anne Sloper, Irvin Dorfman, Jane Randall |
+| Producer | Dore Schary |
 | associate producer | Philip Langner |
 | company manager | Marshall Young |
 | general manager | Peter Davis |
@@ -363,6 +478,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Arsenio Trinidad |
+| Production Stage Manager | Elliot Martin |
+| Stage Manager | David Ford |
 | assistant stage manager | Arsenio Trinidad |
 | production stage manager | Elliot Martin |
 | stage manager | David Ford |
@@ -375,6 +493,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Leonard Spigelgass |
 | assistant to mr. oenslager | Klaus Holm |
 | assistant to mr. schary | Jean Barrere |
 | playwright | Leonard Spigelgass |
@@ -407,14 +526,12 @@ The play is a comedy concerning racial prejudice involving Mrs. Jacoby, a Jewish
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

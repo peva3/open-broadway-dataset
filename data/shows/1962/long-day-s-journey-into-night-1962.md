@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1962-05-15"
       end: "1962-05-19"
@@ -69,6 +69,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Bengt Ekerot"
+      person_id: "9365"
     - department: "design"
       role: "scenic designer"
       name: "Georg Magnusson"
@@ -77,10 +81,24 @@ people:
       role: "costume designer"
       name: "Gunnar Gelbort"
       person_id: "42165"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Georg Magnusson"
+      person_id: "38242"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gunnar Gelbort"
+      person_id: "42165"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Royal Dramatic Theatre of Sweden"
+      person_id: "pbp-royaldramatictheatreofsweden"
+    - role: "Producer"
+      name: "Seattle World's Fair Performing Arts Division"
+      person_id: "pbp-seattleworldsfairperformingartsdivision"
   crew: []
   orchestra: []
   replacements: []
@@ -141,7 +159,7 @@ sources:
 
 # Long Day's Journey Into Night
 
-*Revival play · opened 15 May 1962 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 15 May 1962 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -155,11 +173,12 @@ A Moon for the Misbegotten is a sequel to the play.
 | --- | --- |
 | Opened | 1962-05-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1962-05-19 |
 | Performances | 2 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -182,18 +201,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Bengt Ekerot |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Gunnar Gelbort |
+| Scenic Design | Georg Magnusson |
 | costume designer | Gunnar Gelbort |
 | scenic designer | Georg Magnusson |
 
@@ -201,6 +228,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Royal Dramatic Theatre of Sweden, Seattle World's Fair Performing Arts Division |
 | producer | Roger L Stevens |
 
 ## Stage Crew
@@ -215,6 +243,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Roger L Stevens |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 
 ## Box Office

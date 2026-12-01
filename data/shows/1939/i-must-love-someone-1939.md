@@ -205,12 +205,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ed Long"
+      performer: "John H Dilson"
+      person_id: "57617"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "music arranger"
+      name: "David Mordecai"
+      person_id: "22078"
+    - department: "music"
+      role: "Musical Director"
       name: "David Mordecai"
       person_id: "22078"
     - department: "direction"
@@ -221,6 +232,14 @@ people:
       role: "choreographer"
       name: "Ned McGurn"
       person_id: "84053"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank Merlin"
+      person_id: "35770"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ned McGurn"
+      person_id: "84053"
     - department: "design"
       role: "costume designer"
       name: "Alfred Stern"
@@ -229,8 +248,19 @@ people:
       role: "scenic designer"
       name: "Karl O Amend"
       person_id: "61923"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl O Amend"
+      person_id: "61923"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alfred Stern"
+      person_id: "3059"
   producers:
     - role: "producer"
+      name: "Jack Kirkland"
+      person_id: "50385"
+    - role: "Producer"
       name: "Jack Kirkland"
       person_id: "50385"
   crew: []
@@ -298,6 +328,7 @@ sources:
 | --- | --- |
 | Opened | 1939-02-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-07-22 |
 | Performances | 191 |
 | Intermissions | 0 |
@@ -326,6 +357,7 @@ No pre-Broadway engagement recorded.
 | Clerk | Meredith Johnston |
 | Clerk | Richard Burdette |
 | Ed Long | John Dilson |
+| Ed Long | John H Dilson |
 | Ira Pond | Harry Koler |
 | Jennie Sneed | Marion Pierce |
 | Joe Kelly | Jack Sheehan |
@@ -345,16 +377,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | David Mordecai |
 | music arranger | David Mordecai |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ned McGurn |
+| Staging | Frank Merlin |
 | choreographer | Ned McGurn |
 | director (staging) | Frank Merlin |
 
@@ -362,6 +401,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alfred Stern |
+| Scenic Design | Karl O Amend |
 | costume designer | Alfred Stern |
 | scenic designer | Karl O Amend |
 
@@ -369,6 +410,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jack Kirkland |
 | producer | Jack Kirkland |
 
 ## Stage Crew
@@ -383,6 +425,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Arrangements | David Mordecai |
+| Writer | Jack Kirkland, Leyla Georgie |
 | playwright | Jack Kirkland |
 
 ## Box Office

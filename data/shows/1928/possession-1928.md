@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-10-02"
-  closing: null
+  closing: "1928-11-01"
 counts:
   previews: null
   performances: 47
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1928-10-02"
-      end: null
+      end: "1928-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Larry Beagle"
+      performer: "Robert W Craig"
+      person_id: "94940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer"
+      performer: "Robert Long"
+      person_id: "pbp-robertlong"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,7 +143,14 @@ people:
       role: "director (staging)"
       name: "Edgar Selwyn"
       person_id: "26951"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Edgar Selwyn"
+      person_id: "26951"
+  producers:
+    - role: "Producer"
+      name: "Edgar Selwyn"
+      person_id: "26951"
   crew: []
   orchestra: []
   replacements: []
@@ -166,7 +187,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -188,7 +208,7 @@ sources:
 
 # Possession
 
-*Unknown · opened 02 October 1928 at the Booth Theatre (Broadway), New York*
+*Unknown · opened 02 October 1928 at the Booth Theatre, New York*
 
 ## Run
 
@@ -196,12 +216,13 @@ sources:
 | --- | --- |
 | Opened | 1928-10-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-11-01 |
 | Performances | 47 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -219,9 +240,11 @@ No pre-Broadway engagement recorded.
 | Her Butler | Charles Santon |
 | J.P. Hassard | Pierre Watkin |
 | Larry Beagle | Robert Craig |
+| Larry Beagle | Robert W Craig |
 | Molly Russell | Edna Hibbard |
 | Mrs. Anne Whiteman | Margaret Lawrence |
 | Officer | "i" Robert Long |
+| Officer | Robert Long |
 | Rachel | Maude Malcolm |
 | Stanley Whiteman | Walter Connolly |
 
@@ -231,6 +254,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -239,6 +266,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edgar Selwyn |
 | director (staging) | Edgar Selwyn |
 
 ## Design
@@ -247,7 +275,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Edgar Selwyn |
 
 ## Stage Crew
 
@@ -261,6 +291,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edgar Selwyn |
 | playwright | Edgar Selwyn |
 
 ## Box Office
@@ -281,7 +312,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

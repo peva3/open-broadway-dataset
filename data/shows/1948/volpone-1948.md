@@ -170,12 +170,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Judge"
+      performer: "Capt. Sidney Bassler"
+      person_id: "pbp-captsidneybassler"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Groom"
+      performer: "Robert Busch"
+      person_id: "93828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commendatori"
+      performer: "Earle C. Jones"
+      person_id: "pbp-earlecjones"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Richard Barr"
+      person_id: "92496"
+    - department: "direction"
+      role: "Staging"
       name: "Richard Barr"
       person_id: "92496"
     - department: "design"
@@ -186,10 +211,25 @@ people:
       role: "scenic designer"
       name: "Herbert Brodkin"
       person_id: "46539"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew: []
   orchestra: []
   replacements: []
@@ -262,6 +302,7 @@ Volpone ([volˈpoːne], Italian for "sly fox") is a comedy play by English playw
 | --- | --- |
 | Opened | 1948-01-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-01-18 |
 | Performances | 14 |
 | Intermissions | 0 |
@@ -284,6 +325,7 @@ No pre-Broadway engagement recorded.
 | Celia | Phyllis Hill |
 | Cittadina | Marjorie Byers |
 | Commendatori | Frank Campanella |
+| Commendatori | Earle C. Jones |
 | Corbaccio | Fred Stewart |
 | Corvino | LeRoi Operti |
 | First Groom | Victor Thorley |
@@ -292,9 +334,11 @@ No pre-Broadway engagement recorded.
 | Nano | Leonardo Cimino |
 | Notario | Lou Gilbert |
 | Second Groom | Bobby Busch |
+| Second Groom | Robert Busch |
 | The Judge | Bob Harrison |
 | The Judge | Sidney Bassler |
 | The Judge | Leigh Whipper |
+| The Judge | Capt. Sidney Bassler |
 | Volpone | José Ferrer |
 | Voltore | John Carradine |
 
@@ -304,6 +348,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -312,12 +360,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Richard Barr |
 | director (staging) | Richard Barr |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Lighting Design | Herbert Brodkin |
+| Scenic Design | Herbert Brodkin |
 | costume designer | Emeline C Roche |
 | scenic designer | Herbert Brodkin |
 
@@ -325,6 +377,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -339,6 +392,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | José Ferrer, Richard Barr, Richard Whorf |
+| Co-operation | Theatre Incorporated |
+| Writer | Ben Jonson |
 | playwright | Ben Jonson |
 
 ## Box Office

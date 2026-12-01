@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-07-29"
   opening: "2006-08-17"
   closing: "2007-01-07"
 counts:
@@ -100,7 +100,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Performer"
+      performer: "Martin Short"
+      person_id: "75363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donna Vivino"
+      person_id: "24487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nicole Parker"
+      person_id: "84792"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Comedy All Star (Standby for Mr. Shaiman)"
+      performer: "Charlie Alterman"
+      person_id: "17195"
+      covers: null
+      start: null
+      end: null
+    - character: "Comedy All Star"
+      performer: "Jill Abramovitz"
+      person_id: "55361"
+      covers: null
+      start: null
+      end: null
+    - character: "Comedy All Star"
+      performer: "Aisha de+Haas"
+      person_id: "1514"
+      covers: null
+      start: null
+      end: null
+    - character: "Comedy All Star"
+      performer: "Edward Staudenmayer"
+      person_id: "28310"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -120,6 +165,26 @@ people:
       role: "lyricist"
       name: "Scott Wittman"
       person_id: "99090"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charlie Alterman"
+      person_id: "17195"
+    - department: "music"
+      role: "Conductor"
+      name: "Charlie Alterman"
+      person_id: "17195"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Craig Baldwin"
+      person_id: "19950"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Peter Myers"
+      person_id: "89350"
     - department: "direction"
       role: "assistant choreographer"
       name: "Bethany Pettigrew"
@@ -136,6 +201,22 @@ people:
       role: "director"
       name: "Scott Wittman"
       person_id: "99090"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Wittman"
+      person_id: "99090"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Christopher Gattelli"
+      person_id: "18077"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Paul Dobie"
+      person_id: "87560"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Bethany Samuelson Pettigrew"
+      person_id: "pbp-bethanysamuelsonpettigrew"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -188,6 +269,54 @@ people:
       role: "associate sound designer"
       name: "T J McEvoy"
       person_id: "102803"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Chris Lee"
+      person_id: "17731"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jason Jeunnette"
+      person_id: "53141"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "T J McEvoy"
+      person_id: "102803"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Joel Shier"
+      person_id: "56614"
   producers:
     - role: "associate producer"
       name: "Brown Pinto Productions"
@@ -201,6 +330,33 @@ people:
     - role: "producer (in association with)"
       name: "Terry E Schnuck"
       person_id: "103533"
+    - role: "Producer"
+      name: "Base Entertainment"
+      person_id: "pbp-baseentertainment"
+    - role: "Producer"
+      name: "Harbor Entertainment"
+      person_id: "pbp-harborentertainment"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Executive Producer"
+      name: "Joanna Hagan"
+      person_id: "56085"
+    - role: "Associate Producer"
+      name: "Lisa Lapan"
+      person_id: "pbp-lisalapan"
+    - role: "Associate Producer"
+      name: "Terry Schnuck"
+      person_id: "103583"
+    - role: "Associate Producer"
+      name: "Brown Pinto Productions"
+      person_id: "13104"
+    - role: "Executive Producer"
+      name: "Bernie Brillstein"
+      person_id: "pbp-berniebrillstein"
   crew:
     - role: "stage manager"
       name: "Ana M Garcia"
@@ -214,6 +370,18 @@ people:
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Bess Marie Glorioso"
+      person_id: "10148"
+    - role: "Stage Manager"
+      name: "Ana M Garcia"
+      person_id: "4466"
+    - role: "Assistant Stage Manager"
+      name: "Brent Peterson"
+      person_id: "12763"
   orchestra:
     - instrument: "trumpet/piccolo trumpet/flugelhorn"
       performer: "Brian Pareschi"
@@ -246,6 +414,42 @@ people:
     - instrument: "drums"
       performer: "Rich Mercurio"
       person_id: "92442"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Charlie Alterman"
+      person_id: "17195"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Craig Baldwin"
+      person_id: "19950"
+      chair: null
+    - instrument: "Bass/Electric Bass"
+      performer: "Richard Sarpola"
+      person_id: "93119"
+      chair: null
+    - instrument: "Drums"
+      performer: "Rich Mercurio"
+      person_id: "92442"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Ed Shea"
+      person_id: "26631"
+      chair: null
+    - instrument: "Piano"
+      performer: "Marc Shaiman"
+      person_id: "72057"
+      chair: null
+    - instrument: "Tenor Sax/Alto Sax/Clarinet/Flute"
+      performer: "Edward Salkin"
+      person_id: "28268"
+      chair: null
+    - instrument: "Trombone/Bass Trombone"
+      performer: "Mike Christianson"
+      person_id: "79578"
+      chair: null
+    - instrument: "Trumpet/Piccolo/Flugelhorn"
+      performer: "Dave Trigg"
+      person_id: "21456"
       chair: null
   replacements: []
 box_office:
@@ -412,11 +616,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -445,7 +647,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2006-08-17 |
-| Previewed from | — |
+| Previewed from | 2006-07-29 |
+| Previews | unknown |
 | Closed | 2007-01-07 |
 | Performances | 165 |
 | Intermissions | 1 |
@@ -471,17 +674,34 @@ No pre-Broadway engagement recorded.
 | Comedy All Star | Mary Birdsong |
 | Comedy All Star | Nicole Parker |
 | Martin Short | Martin Short |
+| Performer | Martin Short |
+| Unnamed role | Donna Vivino |
+| Unnamed role | Nicole Parker |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Comedy All Star | Aisha de+Haas | Understudy/Swing |
+| Comedy All Star | Edward Staudenmayer | Understudy/Swing |
+| Comedy All Star | Jill Abramovitz | Understudy/Swing |
+| Comedy All Star (Standby for Mr. Shaiman) | Charlie Alterman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Peter Myers |
+| Associate Conductor | Craig Baldwin |
+| Conductor | Charlie Alterman |
+| Musical Director | Charlie Alterman |
+| Orchestrations | Larry Blank |
 | conductor | Charlie Alterman |
 | lyricist | Scott Wittman |
 | orchestrator | Larry Blank |
@@ -491,6 +711,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Bethany Samuelson Pettigrew |
+| Associate Director | Paul Dobie |
+| Choreographer | Christopher Gattelli |
+| Director | Scott Wittman |
 | assistant choreographer | Bethany Pettigrew |
 | associate director | Paul Dobie |
 | choreographer | Christopher Gattelli |
@@ -500,6 +724,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Joel Shier |
+| Assistant Scenic Design | Lauren Alvarez |
+| Associate Costume Design | China Lee |
+| Associate Lighting Design | Jason Jeunnette |
+| Associate Scenic Design | Orit Jacoby Carroll |
+| Associate Sound Design | T J McEvoy |
+| Costume Design | Jess Goldstein |
+| Lighting Design | Chris Lee |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | Scott Pask |
+| Sound Design | Peter Hylenski |
+| Wig Design | Charles G LaPointe |
 | assistant scenic designer | Lauren Alvarez |
 | associate costume designer | China Lee |
 | associate lighting designer | Jason Jeunnette |
@@ -518,6 +754,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Brown Pinto Productions, Lisa Lapan, Terry Schnuck |
+| Casting | Telsey + Company |
+| Company Manager | Penelope Daulton |
+| Executive Producer | Bernie Brillstein, Joanna Hagan |
+| General Manager | Alan Wasser Associates, Allan Williams |
+| General Press Representative | Barlow Hartman, Dennis Crowley, John Barlow, Michael Hartman, Ryan Ratelle |
+| Marketing | TMG - The Marketing Group |
+| Producer | Base Entertainment, Harbor Entertainment, Jeffrey A. Sine, Roy Furman |
 | advertising | Inc. Spotco |
 | associate producer | Brown Pinto Productions |
 | company manager | Penelope Daulton |
@@ -532,6 +777,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Brent Peterson |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Bess Marie Glorioso |
+| Stage Manager | Ana M Garcia |
 | assistant stage manager | Brent Peterson |
 | production manager | Juniper Street Productions |
 | production stage manager | Bess Marie Glorioso |
@@ -541,6 +790,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass/Electric Bass | Richard Sarpola |
+| Drums | Rich Mercurio |
+| Keyboard | Charlie Alterman, Craig Baldwin |
+| Percussion | Ed Shea |
+| Piano | Marc Shaiman |
+| Tenor Sax/Alto Sax/Clarinet/Flute | Edward Salkin |
+| Trombone/Bass Trombone | Mike Christianson |
+| Trumpet/Piccolo/Flugelhorn | Dave Trigg |
 | bass/electric bass | Dick Sarpola |
 | drums | Rich Mercurio |
 | keyboard | Craig Baldwin |
@@ -554,6 +811,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Material | Alan Zweibel |
+| Arrangements | Marc Shaiman |
+| Book | Daniel Goldfarb, Martin Short |
+| Conceiver | Martin Short, Scott Wittman |
+| Flying Effects | ZFX, Inc. |
+| Lyrics | Marc Shaiman, Scott Wittman |
+| Music | Marc Shaiman |
+| Music Coordinator | John Miller |
+| Music Preparation | Chelsea Music Services, Inc. |
+| Production Photographer | Paul Kolnik |
 | automated lighting programmer | Richard Tyndall |
 | bookwriter | Martin Short |
 | bookwriter (additional material) | Alan Zweibel |
@@ -600,13 +867,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

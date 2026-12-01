@@ -9,24 +9,24 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-10-11"
   opening: "2007-11-08"
   closing: "2009-01-04"
 counts:
   previews: null
-  performances: 0
+  performances: 485
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Hilton Theatre"
+      city: "New York"
+      start: "2007-11-08"
+      end: "2009-01-04"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Paramount Theatre"
-        city: "Oakland, CA"
-        start: "2007-11-08"
-        end: "2009-01-04"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -219,7 +219,210 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Michele Ragusa"
+      person_id: "79392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kelly Sullivan"
+      person_id: "63110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Beth Leavel"
+      person_id: "10312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hermit; Inspector Kemp"
+      performer: "Fred Applegate"
+      person_id: "36288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cory English"
+      person_id: "19854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Masha"
+      performer: "Heather Ayers"
+      person_id: "44846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lawrence; Shoeshine Man; Ziggy"
+      performer: "Jim Borstelmann"
+      person_id: "55444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob; Ensemble; Herald; Transylvania Quartet"
+      performer: "Paul Castree"
+      person_id: "87505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mr. Hilltop; Transylvania Quartet"
+      performer: "Jack Doyle"
+      person_id: "50206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Medical Student; Transylvania Quartet; Victor"
+      performer: "Kevin Ligon"
+      person_id: "63663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Tasha"
+      performer: "Linda Mugleston"
+      person_id: "67801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Equine; Ritz Specialty; Sasha"
+      performer: "Eric Jackson"
+      person_id: "31171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Medical Student; The Count"
+      performer: "Matthew Labanca"
+      person_id: "76721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Basha; Ensemble"
+      performer: "Christina Marie Norrup"
+      person_id: "17868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Equine; Medical Student"
+      performer: "Justin Patterson"
+      person_id: "61589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Telegraph Boy; Transylvania Quartet"
+      performer: "Brian Shepard"
+      person_id: "12951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sarrah Strimel"
+      person_id: "98845"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Igor"
+      performer: "James Gray"
+      person_id: "51578"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kristin Marie Johnson"
+      person_id: "64158"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Craig Waletzko"
+      person_id: "20004"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Courtney Young"
+      person_id: "19917"
+      covers: null
+      start: null
+      end: null
+    - character: "Hermit; Inspector Kemp; The Monster"
+      performer: "Jim Borstelmann"
+      person_id: "55444"
+      covers: null
+      start: null
+      end: null
+    - character: "Hermit; Inspector Kemp"
+      performer: "Kevin Ligon"
+      person_id: "63663"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Frederick Frankenstein"
+      performer: "Paul Castree"
+      person_id: "87505"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Frederick Frankenstein"
+      performer: "Matthew Labanca"
+      person_id: "76721"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth; Frau Blucher"
+      performer: "Heather Ayers"
+      person_id: "44846"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth; Frau Blucher"
+      performer: "Linda Mugleston"
+      person_id: "67801"
+      covers: null
+      start: null
+      end: null
+    - character: "Igor"
+      performer: "Brian Shepard"
+      person_id: "12951"
+      covers: null
+      start: null
+      end: null
+    - character: "Inga"
+      performer: "Renée Feder"
+      person_id: "92269"
+      covers: null
+      start: null
+      end: null
+    - character: "Inga"
+      performer: "Christina Marie Norrup"
+      person_id: "17868"
+      covers: null
+      start: null
+      end: null
+    - character: "The Monster"
+      performer: "Justin Patterson"
+      person_id: "61589"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -243,6 +446,42 @@ people:
       role: "vocal music arranger"
       name: "Patrick S Brady"
       person_id: "87255"
+    - department: "music"
+      role: "Musical Director"
+      name: "Patrick Brady"
+      person_id: "87151"
+    - department: "music"
+      role: "Conductor"
+      name: "Patrick Brady"
+      person_id: "87151"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Gregory J Dlugos"
+      person_id: "41981"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "David Gursky"
+      person_id: "21803"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "William Johnson"
+      person_id: "110960"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Glen Kelly"
+      person_id: "40925"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Patrick Brady"
+      person_id: "87151"
     - department: "direction"
       role: "associate choreographer"
       name: "Chris Peterson"
@@ -263,6 +502,30 @@ people:
       role: "director"
       name: "Susan Stroman"
       person_id: "102201"
+    - department: "direction"
+      role: "Director"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Chris Peterson"
+      person_id: "17758"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Scott Bishop"
+      person_id: "98936"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Jeff Whiting"
+      person_id: "54241"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -327,6 +590,90 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Animations Designer"
+      name: "Joshua Frankel"
+      person_id: "60353"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Robert F Wolin"
+      person_id: "94082"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Brenda Abbandandolo"
+      person_id: "pbp-brendaabbandandolo"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Cathy Parrott"
+      person_id: "15524"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Joel Silver"
+      person_id: "56617"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Christopher Reay"
+      person_id: "pbp-christopherreay"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Keri Thibodeau"
+      person_id: "63548"
+    - department: "design"
+      role: "Assistant Sound Designer/Programmer"
+      name: "Brian Hsieh"
+      person_id: "12875"
+    - department: "design"
+      role: "Assistant to Wig Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Prosthetic Designer"
+      name: "John Dods"
+      person_id: "57284"
   producers:
     - role: "associate producer"
       name: "Inc. One Viking Productions"
@@ -337,6 +684,18 @@ people:
     - role: "producer"
       name: "Tom Viertel"
       person_id: "105659"
+    - role: "Producer"
+      name: "Mel Brooks"
+      person_id: "78002"
+    - role: "Producer"
+      name: "Robert F.X. Sillerman"
+      person_id: "pbp-robertfxsillerman"
+    - role: "Associate Producer"
+      name: "One Viking Productions"
+      person_id: "pbp-onevikingproductions"
+    - role: "Associate Producer"
+      name: "Carl Pasbjerg"
+      person_id: "14356"
   crew:
     - role: "stage manager"
       name: "Ira Mont"
@@ -344,6 +703,24 @@ people:
     - role: "assistant stage manager"
       name: "Àra Marx"
       person_id: "112673"
+    - role: "Production Stage Manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "Stage Manager"
+      name: "Ira Mont"
+      person_id: "48368"
+    - role: "Assistant Stage Manager"
+      name: "Àra Marx"
+      person_id: "112673"
+    - role: "Production Stage Manager"
+      name: "Ira Mont"
+      person_id: "48368"
+    - role: "Stage Manager"
+      name: "Àra Marx"
+      person_id: "112673"
+    - role: "Assistant Stage Manager"
+      name: "Julia P Jones"
+      person_id: "61008"
   orchestra:
     - instrument: "string bass"
       performer: "Bob Renino"
@@ -401,7 +778,131 @@ people:
       performer: "Tim Sessions"
       person_id: "104998"
       chair: null
-  replacements: []
+    - instrument: "Keyboard 3"
+      performer: "Patrick Brady"
+      person_id: "87151"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Gregory J Dlugos"
+      person_id: "41981"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "David Gursky"
+      person_id: "21803"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Mike Christianson"
+      person_id: "79578"
+      chair: null
+    - instrument: "Drums"
+      performer: "Perry Cavari"
+      person_id: "88932"
+      chair: null
+    - instrument: "French Horns"
+      performer: "Judy Yin-Chi Lee"
+      person_id: "pbp-judyyinchilee"
+      chair: null
+    - instrument: "French Horns"
+      performer: "Patrick Pridemore"
+      person_id: "87247"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Charles Descarfino"
+      person_id: "16169"
+      chair: null
+    - instrument: "String Bass"
+      performer: "Robert Renino"
+      person_id: "94725"
+      chair: null
+    - instrument: "Tenor Trombone"
+      performer: "Timothy Sessions"
+      person_id: "105100"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Scott Harrell"
+      person_id: "98988"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Glenn Drewes"
+      person_id: "40962"
+      chair: null
+    - instrument: "Violas"
+      performer: "Maxine Roach"
+      person_id: "77505"
+      chair: null
+    - instrument: "Violas"
+      performer: "Debra Shufelt Dine"
+      person_id: "22746"
+      chair: null
+    - instrument: "Violins"
+      performer: "Ashley Horne"
+      person_id: "pbp-ashleyhorne"
+      chair: null
+    - instrument: "Violins"
+      performer: "Helen Kim"
+      person_id: "45328"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Steven J Greenfield"
+      person_id: "101661"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Vincent DellaRocca"
+      person_id: "107409"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Frank Santagata"
+      person_id: "35932"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "William Johnson"
+      person_id: "110960"
+      chair: null
+    - instrument: "Violin"
+      performer: "Una Tone"
+      person_id: "pbp-unatone"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Christine MacDonnell"
+      person_id: "17943"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Aaron Ramey"
+      person_id: "496"
+      character: "Bob; Ensemble; Herald; Transylvania Quartet; Dr. Frederick Frankenstein"
+    - role: "Replacement Performer"
+      name: "Jon Patrick Walker"
+      person_id: "59054"
+      character: "Dr. Frederick Frankenstein; Igor"
+    - role: "Replacement Performer"
+      name: "Amanda Kloots Larsen"
+      person_id: "4183"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Angie Schworer"
+      person_id: "5039"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Lara Seibert Young"
+      person_id: "pbp-laraseibertyoung"
+      character: "Ensemble; Inga"
+    - role: "Replacement Performer"
+      name: "Linda Romoff"
+      person_id: "67816"
+      character: "Ensemble; Masha; Elizabeth; Frau Blucher"
+    - role: "Replacement Performer"
+      name: "Sarrah Strimel"
+      person_id: "98845"
+      character: "Inga"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2007-10-14"
@@ -800,17 +1301,12 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "non-new-york-venue"
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -834,7 +1330,7 @@ sources:
 
 # Young Frankenstein
 
-*Original musical · opened 08 November 2007 at the Paramount Theatre, Oakland, CA*
+*Original musical · opened 08 November 2007 at the Hilton Theatre, New York*
 
 ## Summary
 
@@ -847,27 +1343,26 @@ A revised version of the show opened in London's West End at the Garrick Theatre
 | Field | Value |
 | --- | --- |
 | Opened | 2007-11-08 |
-| Previewed from | — |
+| Previewed from | 2007-10-11 |
+| Previews | unknown |
 | Closed | 2009-01-04 |
-| Performances | unknown |
+| Performances | 485 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Hilton Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Paramount Theatre | Oakland, CA | 2007-11-08 | 2009-01-04 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Basha | Christina Marie Norrup |
+| Basha; Ensemble | Christina Marie Norrup |
+| Bob; Ensemble; Herald; Transylvania Quartet | Paul Castree |
 | Dr. Frederick Frankenstein | Roger Bart |
 | Elizabeth | Megan Mullally |
 | Ensemble | Eric Jackson |
@@ -878,9 +1373,20 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Linda Mugleston |
 | Ensemble | Barrett Martin |
 | Ensemble | Renée Feder |
+| Ensemble | Sarrah Strimel |
+| Ensemble; Equine; Medical Student | Justin Patterson |
+| Ensemble; Equine; Ritz Specialty; Sasha | Eric Jackson |
+| Ensemble; Lawrence; Shoeshine Man; Ziggy | Jim Borstelmann |
+| Ensemble; Masha | Heather Ayers |
+| Ensemble; Medical Student; The Count | Matthew Labanca |
+| Ensemble; Medical Student; Transylvania Quartet; Victor | Kevin Ligon |
+| Ensemble; Mr. Hilltop; Transylvania Quartet | Jack Doyle |
+| Ensemble; Tasha | Linda Mugleston |
+| Ensemble; Telegraph Boy; Transylvania Quartet | Brian Shepard |
 | Equine | Justin Patterson |
 | Frau Blucher | Andrea Martin |
 | Frederick Frankenstein | Jon Patrick Walker |
+| Hermit; Inspector Kemp | Fred Applegate |
 | Igor | Christopher Fitzgerald |
 | Inga | Sutton Foster |
 | Inspector Kemp | Fred Applegate |
@@ -894,17 +1400,56 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | The Monster | Shuler Hensley |
 | Transylvania Quartet | Brian Shepard |
 | Transylvania Quartet | Paul Castree |
+| Unnamed role | Beth Leavel |
+| Unnamed role | Cory English |
+| Unnamed role | Kelly Sullivan |
+| Unnamed role | Michele Ragusa |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Frederick Frankenstein | Matthew Labanca | Understudy/Swing |
+| Dr. Frederick Frankenstein | Paul Castree | Understudy/Swing |
+| Elizabeth; Frau Blucher | Heather Ayers | Understudy/Swing |
+| Elizabeth; Frau Blucher | Linda Mugleston | Understudy/Swing |
+| Hermit; Inspector Kemp | Kevin Ligon | Understudy/Swing |
+| Hermit; Inspector Kemp; The Monster | Jim Borstelmann | Understudy/Swing |
+| Igor | Brian Shepard | Understudy/Swing |
+| Inga | Christina Marie Norrup | Understudy/Swing |
+| Inga | Renée Feder | Understudy/Swing |
+| Swing | Courtney Young | Understudy/Swing |
+| Swing | Craig Waletzko | Understudy/Swing |
+| Swing | Kristin Marie Johnson | Understudy/Swing |
+| Swing; Igor | James Gray | Understudy/Swing |
+| The Monster | Justin Patterson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bob; Ensemble; Herald; Transylvania Quartet; Dr. Frederick Frankenstein | Aaron Ramey | Replacement Performer |
+| Dr. Frederick Frankenstein; Igor | Jon Patrick Walker | Replacement Performer |
+| Ensemble | Amanda Kloots Larsen | Replacement Performer |
+| Ensemble | Angie Schworer | Replacement Performer |
+| Ensemble; Inga | Lara Seibert Young | Replacement Performer |
+| Ensemble; Masha; Elizabeth; Frau Blucher | Linda Romoff | Replacement Performer |
+| Inga | Sarrah Strimel | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Michael Starobin |
+| Assistant Conductor | David Gursky, William Johnson |
+| Associate Conductor | Gregory J Dlugos |
+| Conductor | Patrick Brady |
+| Musical Director | Patrick Brady |
+| Musical Supervisor | Glen Kelly |
+| Orchestrations | Doug Besterman |
+| Vocal Arrangements | Patrick Brady |
 | conductor | Patrick Brady |
 | lyricist | Mel Brooks |
 | musical supervisor | Glen Kelly |
@@ -915,6 +1460,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Jeff Whiting |
+| Assistant Director | Scott Bishop |
+| Associate Choreographer | Chris Peterson |
+| Associate Director | Steven Zweigbaum |
+| Choreographer | Susan Stroman |
+| Director | Susan Stroman |
 | assistant choreographer | Jeff Whiting |
 | assistant director | Scott Bishop |
 | associate choreographer | Chris Peterson |
@@ -925,6 +1476,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Animations Designer | Joshua Frankel |
+| Assistant Costume Designer | Robert J Martin |
+| Assistant Lighting Designer | Christopher Reay, Joel Silver, Keri Thibodeau |
+| Assistant Set Designer | Atkin Pace, Robert F Wolin, Thomas Peter Sarr |
+| Assistant Sound Designer/Programmer | Brian Hsieh |
+| Assistant to Wig Designer | Giovanna Calabretta |
+| Assistant to the Costume Designer | Brenda Abbandandolo, Cathy Parrott |
+| Associate Costume Designer | Scott Traugott |
+| Associate Lighting Designer | John Viesta |
+| Associate Set Designer | David Peterson |
+| Costume Design | William Ivey Long |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Peter Kaczorowski |
+| Make-Up Design | Angelina Avallone |
+| Prosthetic Designer | John Dods |
+| Sound Design | Jonathan Deans |
 | animations designer | Joshua Frankel |
 | assistant costume designer | Robert J Martin |
 | assistant lighting designer | Keri Thibodeau |
@@ -946,6 +1513,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Bobby Driggers |
+| Associate Producer | Carl Pasbjerg, One Viking Productions |
+| Casting | The TRC Company |
+| Company Manager | Kathy Lowe |
+| General Manager | Laura Green, Richard Frankel Productions |
+| General Press Representative | Barlow Hartman |
+| Press Representative | Dennis Crowley, John Barlow, Leslie Papa, Michael Hartman, Michelle Bergmann |
+| Producer | Mel Brooks, Robert F.X. Sillerman |
+| Promotions/Marketing | Broadway Print And+Mail |
 | advertising | Inc. Spotco |
 | associate company manager | Bobby Driggers |
 | associate producer | Inc. One Viking Productions |
@@ -960,6 +1537,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Julia P Jones, Àra Marx |
+| Production Stage Manager | Ira Mont, Steven Zweigbaum |
+| Stage Manager | Ira Mont, Àra Marx |
 | assistant stage manager | Àra Marx |
 | stage manager | Ira Mont |
 
@@ -967,6 +1547,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass Trombone | Mike Christianson |
+| Drums | Perry Cavari |
+| French Horns | Judy Yin-Chi Lee, Patrick Pridemore |
+| Keyboard 1 | Gregory J Dlugos |
+| Keyboard 2 | David Gursky, William Johnson |
+| Keyboard 3 | Patrick Brady |
+| Percussion | Charles Descarfino |
+| String Bass | Robert Renino |
+| Tenor Trombone | Timothy Sessions |
+| Trumpets | Don Downs, Glenn Drewes, Scott Harrell |
+| Violas | Debra Shufelt Dine, Maxine Roach |
+| Violin | Una Tone |
+| Violins | Ashley Horne, Helen Kim |
+| Woodwinds | Charles Pillow, Christine MacDonnell, Frank Santagata, Steven J Greenfield, Vincent DellaRocca |
 | bass trombone | Mike Christianson |
 | cello | Chungsun Kim |
 | drums | Perry Cavari |
@@ -986,6 +1580,31 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to William Ivey Long | Donald Sanders |
+| Associate Technical Supervisor | Sam Ellis |
+| Based on the original motion picture by special arrangement with | 20th Century Fox |
+| Based on the story and screenplay by | Gene Wilder, Mel Brooks |
+| Book | Mel Brooks, Thomas Meehan |
+| Celli | Chungsun Kim, Laura Bontrager |
+| Concert Master | Rick Dolan |
+| Dance Assistant | Christina Marie Norrup |
+| Dance Captain | Courtney Young, James Gray |
+| Dialect Coach | Deborah Hecht |
+| Featured Songs ("Puttin' on the Ritz") | Irving Berlin |
+| Frankenstein Puppet | Michael Curry |
+| Lyrics | Mel Brooks |
+| Music | Mel Brooks |
+| Music Arrangements | Glen Kelly |
+| Music Preparation | Anixter Rice Music Services |
+| Musical Coordinator | John Miller |
+| Photographer | Paul Kolnik |
+| Produced in Association with | The RFBV Group |
+| Production Properties Supervisor | Laura Koch |
+| Rehearsal Drummer | Perry Cavari |
+| Set Design | Robin Wagner |
+| Special Effects Design | Marc Brickman |
+| Synthesizer Programmer | Randy Cohen |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | associate technical supervisor | Sam Ellis |
 | book | Thomas Meehan |
 | bookwriter | Thomas Meehan |
@@ -1039,15 +1658,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
-
-Flags: `non-new-york-venue`, `no-understudies`
 
 ## Sources
 

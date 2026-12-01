@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1951-11-20"
       end: "1951-11-24"
@@ -72,12 +72,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jasper Hornblower, III"
+      performer: "Royal Beal"
+      person_id: "pbp-royalbeal"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Robert B Sinclair"
+      person_id: "93721"
+    - department: "direction"
+      role: "Staging"
       name: "Robert B Sinclair"
       person_id: "93721"
     - department: "design"
@@ -88,12 +99,29 @@ people:
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alice Gibson"
+      person_id: "3279"
   producers:
     - role: "producer"
       name: "Albert H Rosen"
       person_id: "2095"
+    - role: "Producer"
+      name: "Albert H Rosen"
+      person_id: "2095"
+    - role: "Producer"
+      name: "Lester Meyer"
+      person_id: "66850"
   crew:
     - role: "stage manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+    - role: "Stage Manager"
       name: "Karl Nielsen"
       person_id: "61921"
   orchestra: []
@@ -151,7 +179,7 @@ sources:
 
 # Never Say Never
 
-*Original play · opened 20 November 1951 at the Booth Theatre (Broadway), New York*
+*Original play · opened 20 November 1951 at the Booth Theatre, New York*
 
 ## Run
 
@@ -159,11 +187,12 @@ sources:
 | --- | --- |
 | Opened | 1951-11-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-11-24 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -178,6 +207,7 @@ No pre-Broadway engagement recorded.
 | Coralie Jones | Anne Jackson |
 | Gloria Sampson | Nita Talbot |
 | Jasper Hornblower, III | Beal |
+| Jasper Hornblower, III | Royal Beal |
 | Lester B. Sprawls | Don Briggs |
 | Maxie Jordan | Haim Winant |
 
@@ -187,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -195,12 +229,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert B Sinclair |
 | director (staging) | Robert B Sinclair |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alice Gibson |
+| Scenic Design | Frederick Fox |
 | costume designer | Alice Gibson |
 | scenic designer | Frederick Fox |
 
@@ -208,12 +245,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Albert H Rosen, Lester Meyer |
 | producer | Albert H Rosen |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Karl Nielsen |
 | stage manager | Karl Nielsen |
 
 ## Orchestra
@@ -224,6 +263,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Carl Leo |
 | playwright | Carl Leo |
 | production associate | Gilda Dahlberg |
 

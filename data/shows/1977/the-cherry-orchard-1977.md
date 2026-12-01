@@ -13,13 +13,13 @@ dates:
   opening: "1977-02-17"
   closing: "1977-04-10"
 counts:
-  previews: null
+  previews: 20
   performances: 62
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1977-02-17"
       end: "1977-04-10"
@@ -198,7 +198,148 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Trofimov, Petr Sergeyevich"
+      performer: "David Clennon"
+      person_id: "21621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Varya"
+      performer: "Suzanne Collins"
+      person_id: "102324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bernard Duffy"
+      person_id: "9585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dunyasha; Ensemble"
+      performer: "Christine Estabrook"
+      person_id: "17919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Roxanne Hart"
+      person_id: "96464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Vagrant; Ensemble"
+      performer: "C S Hayward"
+      person_id: "13834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anya"
+      performer: "Marybeth Hurt"
+      person_id: "76384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bruce McGill"
+      person_id: "13217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peter Philips"
+      person_id: "89380"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Epikhodov, Semen Panteleevich; Lopakhin, Ermolai Alekseevich; Epikhodov, Semen Panteleevich"
+      performer: "Gerry Bamman"
+      person_id: "40097"
+      covers: null
+      start: null
+      end: null
+    - character: "Ranevskaya, Lyubov Andreevna"
+      performer: "Jacqueline Brookes"
+      person_id: "50931"
+      covers: null
+      start: null
+      end: null
+    - character: "Varya"
+      performer: "Suzanne Collins"
+      person_id: "102324"
+      covers: null
+      start: null
+      end: null
+    - character: "Simeonov-Pishchik, Boris Borisovich"
+      performer: "William Duff Griffin"
+      person_id: "110525"
+      covers: null
+      start: null
+      end: null
+    - character: "Stationmaster"
+      performer: "Bernard Duffy"
+      person_id: "9585"
+      covers: null
+      start: null
+      end: null
+    - character: "Anya; Dunyasha"
+      performer: "Christine Estabrook"
+      person_id: "17919"
+      covers: null
+      start: null
+      end: null
+    - character: "Anya; Dunyasha"
+      performer: "Roxanne Hart"
+      person_id: "96464"
+      covers: null
+      start: null
+      end: null
+    - character: "Passerby"
+      performer: "C S Hayward"
+      person_id: "13834"
+      covers: null
+      start: null
+      end: null
+    - character: "Sharlotta Ivanovna"
+      performer: "Ruby Holbrook"
+      person_id: "96734"
+      covers: null
+      start: null
+      end: null
+    - character: "Varya"
+      performer: "Gloria Maddox"
+      person_id: "41099"
+      covers: null
+      start: null
+      end: null
+    - character: "Yasha"
+      performer: "Bruce McGill"
+      person_id: "13217"
+      covers: null
+      start: null
+      end: null
+    - character: "Trofimov, Petr Sergeyevich"
+      performer: "Peter Philips"
+      person_id: "89380"
+      covers: null
+      start: null
+      end: null
+    - character: "Firs; Gayev, Leonid Andreyevich"
+      performer: "William Robertson"
+      person_id: "111400"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -210,8 +351,16 @@ people:
       role: "dance music arranger"
       name: "Kathryn Posin"
       person_id: "62679"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Elizabeth Swados"
+      person_id: "29770"
     - department: "direction"
       role: "director"
+      name: "Andrei Serban"
+      person_id: "4630"
+    - department: "direction"
+      role: "Director"
       name: "Andrei Serban"
       person_id: "4630"
     - department: "design"
@@ -226,11 +375,33 @@ people:
       role: "costume designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "associate producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
+    - role: "Associate Producer"
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
@@ -241,6 +412,15 @@ people:
       name: "Julia Gillett"
       person_id: "60955"
     - role: "stage manager"
+      name: "Stephen McCorkle"
+      person_id: "101339"
+    - role: "NYSF Production Manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "Production Stage Manager"
+      name: "Julia Gillett"
+      person_id: "60955"
+    - role: "Stage Manager"
       name: "Stephen McCorkle"
       person_id: "101339"
   orchestra: []
@@ -349,11 +529,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -378,7 +556,7 @@ sources:
 
 # The Cherry Orchard
 
-*Revival play · opened 17 February 1977 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 17 February 1977 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -391,11 +569,12 @@ The play revolves around an aristocratic Russian landowner who returns to her fa
 | --- | --- |
 | Opened | 1977-02-17 |
 | Previewed from | — |
+| Previews | 20 |
 | Closed | 1977-04-10 |
 | Performances | 62 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -406,15 +585,23 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Vagrant; Ensemble | C S Hayward |
 | Anya | Mary Beth Hurt |
+| Anya | Marybeth Hurt |
 | Dunyasha | Meryl Streep |
+| Dunyasha; Ensemble | Christine Estabrook |
 | Ensemble | Suzanne Collins |
+| Ensemble | Bruce McGill |
 | Ensemble | C S Hayward |
 | Ensemble | Christine Estabrook |
 | Ensemble | Diane Lane |
 | Ensemble | Jim Siering |
 | Ensemble | John Ahlberg |
 | Ensemble | Jon DeVries |
+| Ensemble | Peter Philips |
+| Ensemble | Bernard Duffy |
+| Ensemble | Roxanne Hart |
+| Ensemble; Varya | Suzanne Collins |
 | Epikhodov, Semen Panteleevich | Max Wright |
 | Ermolai Alekseevich | Gerry Bamman |
 | Firs | Dwight Marfield |
@@ -427,6 +614,7 @@ No pre-Broadway engagement recorded.
 | Sharlotta Ivanovna | Elizabeth Franz |
 | Simeonov-Pishchik, Boris Borisovich | C K Alexander |
 | Stationmaster | William Duff Griffin |
+| Trofimov, Petr Sergeyevich | David Clennon |
 | Trofimov, Petr Sergeyevich | Michael Cristofer |
 | Varya | Priscilla Smith |
 | Yasha | Ben Masters |
@@ -435,12 +623,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anya; Dunyasha | Christine Estabrook | Understudy/Swing |
+| Anya; Dunyasha | Roxanne Hart | Understudy/Swing |
+| Epikhodov, Semen Panteleevich; Lopakhin, Ermolai Alekseevich; Epikhodov, Semen Panteleevich | Gerry Bamman | Understudy/Swing |
+| Firs; Gayev, Leonid Andreyevich | William Robertson | Understudy/Swing |
+| Passerby | C S Hayward | Understudy/Swing |
+| Ranevskaya, Lyubov Andreevna | Jacqueline Brookes | Understudy/Swing |
+| Sharlotta Ivanovna | Ruby Holbrook | Understudy/Swing |
+| Simeonov-Pishchik, Boris Borisovich | William Duff Griffin | Understudy/Swing |
+| Stationmaster | Bernard Duffy | Understudy/Swing |
+| Trofimov, Petr Sergeyevich | Peter Philips | Understudy/Swing |
+| Varya | Suzanne Collins | Understudy/Swing |
+| Varya | Gloria Maddox | Understudy/Swing |
+| Yasha | Bruce McGill | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Elizabeth Swados |
 | composer (incidental music) | Elizabeth Swados |
 | dance music arranger | Kathryn Posin |
 
@@ -448,12 +655,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Andrei Serban |
 | director | Andrei Serban |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Santo Loquasto |
+| Hair Design | J Roy Helland |
+| Lighting Design | Jennifer Tipton |
+| Scenic Design | Santo Loquasto |
 | costume designer | Santo Loquasto |
 | hair designer | J Roy Helland |
 | lighting designer | Jennifer Tipton |
@@ -462,6 +674,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Case &amp; McGrath |
+| Associate Producer | Bernard Gersten |
+| NYSF Casting | Rosemarie Tichler |
+| NYSF General Manager | Robert Kamlot |
+| NYSF General Press Representative | Merle Debuskey |
+| NYSF at Lincoln Center Press Representative | Faith Geer |
+| Producer | New York Shakespeare Festival |
 | advertising | Case  McGrath |
 | associate producer | Bernard Gersten |
 | nysf at lincoln center press representative | Faith Geer |
@@ -474,6 +693,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| NYSF Production Manager | Andrew Mihok |
+| Production Stage Manager | Julia Gillett |
+| Stage Manager | Stephen McCorkle |
 | nysf production manager | Andrew Mihok |
 | production stage manager | Julia Gillett |
 | stage manager | Stephen McCorkle |
@@ -486,6 +708,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Arrangements | Kathryn Posin |
+| Photographer | George E Joseph |
+| Poster Artist | Paul Davis |
+| Translator | Jean-Claude van Itallie |
+| Writer | Anton Chekhov |
 | nysf production supervisor | Jason Steven Cohen |
 | production photographer | George E Joseph |
 
@@ -524,13 +751,12 @@ At the end of August, Ranevskaya's party is held. Musicians play while the famil
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

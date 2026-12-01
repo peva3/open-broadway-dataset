@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-05-10"
-  closing: null
+  closing: "1933-05-31"
 counts:
   previews: null
   performances: 22
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1933-05-10"
-      end: null
+      end: "1933-05-31"
       note: null
   pre_broadway:
     flagged: false
@@ -115,11 +115,25 @@ people:
       role: "director (staging)"
       name: "Thomas Mitchell"
       person_id: "104661"
+    - department: "direction"
+      role: "Staging"
+      name: "Thomas Mitchell"
+      person_id: "104661"
     - department: "design"
       role: "scenic designer"
       name: "Livingston Platt"
       person_id: "68124"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Livingston Platt"
+      person_id: "68124"
+  producers:
+    - role: "Producer"
+      name: "Thomas Mitchell"
+      person_id: "104661"
+    - role: "Producer"
+      name: "Alfred E Aarons"
+      person_id: "2924"
   crew: []
   orchestra: []
   replacements: []
@@ -156,7 +170,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -186,12 +199,13 @@ sources:
 | --- | --- |
 | Opened | 1933-05-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-05-31 |
 | Performances | 22 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -219,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -227,17 +245,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Thomas Mitchell |
 | director (staging) | Thomas Mitchell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Livingston Platt |
 | scenic designer | Livingston Platt |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Alfred E Aarons, Thomas Mitchell |
 
 ## Stage Crew
 
@@ -251,6 +273,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Erno Balogh |
+| Writer | Gladys Unger, Leyla Georgie |
 | playwright | Gladys Unger |
 
 ## Box Office
@@ -271,7 +295,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

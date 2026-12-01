@@ -7,22 +7,22 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-11-12"
   opening: "1975-11-13"
-  closing: null
+  closing: "1976-02-01"
 counts:
-  previews: null
+  previews: 2
   performances: 92
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1975-11-13"
-      end: null
+      end: "1976-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -163,7 +163,189 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Lillian Gish"
+      person_id: "67383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tammy Grimes"
+      person_id: "103021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Kert"
+      person_id: "64733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrice Munsel"
+      person_id: "86908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Raitt"
+      person_id: "58393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cyril Ritchard"
+      person_id: "20275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richy Shawn"
+      person_id: "93306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steven Boockvor"
+      person_id: "101628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eric Brotherson"
+      person_id: "31120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marcia Brushingham"
+      person_id: "72146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Igors Gavon"
+      person_id: "48113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David King"
+      person_id: "21920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeanne Lehman"
+      person_id: "54002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bettye Malone"
+      person_id: "10882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Estella Munson"
+      person_id: "31740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nana"
+      person_id: "pbp-nana"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julie Pars"
+      person_id: "61230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dennis Perren"
+      person_id: "23069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leland Schwantes"
+      person_id: "65894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Craig Yates"
+      person_id: "20011"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "For Cyril Ritchard"
+      performer: "Eric Brotherson"
+      person_id: "31120"
+      covers: null
+      start: null
+      end: null
+    - character: "For Lillian Gish"
+      performer: "Marcia Brushingham"
+      person_id: "72146"
+      covers: null
+      start: null
+      end: null
+    - character: "For John Raitt"
+      performer: "Igors Gavon"
+      person_id: "48113"
+      covers: null
+      start: null
+      end: null
+    - character: "For Dick Shawn"
+      performer: "David King"
+      person_id: "21920"
+      covers: null
+      start: null
+      end: null
+    - character: "For Tammy Grimes"
+      performer: "Jeanne Lehman"
+      person_id: "54002"
+      covers: null
+      start: null
+      end: null
+    - character: "For Patrice Munsel"
+      performer: "Estella Munson"
+      person_id: "31740"
+      covers: null
+      start: null
+      end: null
+    - character: "For Larry Kert"
+      performer: "Craig Yates"
+      person_id: "20011"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -183,6 +365,30 @@ people:
       role: "assistant conductor"
       name: "Woody Kessler"
       person_id: "112116"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Lesko"
+      person_id: "57977"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Woody Kessler"
+      person_id: "112116"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Elman Anderson"
+      person_id: "30138"
     - department: "direction"
       role: "assistant to the director"
       name: "Janet O'Morrison"
@@ -199,6 +405,18 @@ people:
       role: "assistant choreographer"
       name: "Steven Boockvor"
       person_id: "101628"
+    - department: "direction"
+      role: "Director"
+      name: "Morton DaCosta"
+      person_id: "81930"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Tucker"
+      person_id: "94909"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Steven Boockvor"
+      person_id: "101628"
     - department: "design"
       role: "costume designer"
       name: "Donald Brooks"
@@ -211,6 +429,22 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Costume Design"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
   producers:
     - role: "associate producer"
       name: "Merle D King"
@@ -218,6 +452,15 @@ people:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
+      name: "Jonathan Conrow"
+      person_id: "pbp-jonathanconrow"
+    - role: "Associate Producer"
+      name: "Merle D King"
+      person_id: "78259"
   crew:
     - role: "assistant stage manager"
       name: "James Frasher"
@@ -228,8 +471,29 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Marnel Sumner"
+      person_id: "74908"
+    - role: "Assistant Stage Manager"
+      name: "James Frasher"
+      person_id: "51529"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Courtney Pledger"
+      person_id: "pbp-courtneypledger"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Sharon Talbot"
+      person_id: "99552"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Tom Offt"
+      person_id: "pbp-tomofft"
+      character: "Swing"
 box_office:
   source: null
   first_week: null
@@ -259,13 +523,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -284,20 +544,21 @@ sources:
 
 # A Musical Jubilee
 
-*Original musical · opened 13 November 1975 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 13 November 1975 at the St. James Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1975-11-13 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1975-11-12 |
+| Previews | 2 |
+| Closed | 1976-02-01 |
 | Performances | 92 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | St. James Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -326,17 +587,58 @@ No pre-Broadway engagement recorded.
 | Performer | Lillian Gish |
 | Performer | Marcia Brushingham |
 | Performer | Patrice Munsel |
+| Unnamed role | Steven Boockvor |
+| Unnamed role | Tammy Grimes |
+| Unnamed role | Bettye Malone |
+| Unnamed role | Craig Yates |
+| Unnamed role | Cyril Ritchard |
+| Unnamed role | David King |
+| Unnamed role | Dennis Perren |
+| Unnamed role | Eric Brotherson |
+| Unnamed role | Estella Munson |
+| Unnamed role | Igors Gavon |
+| Unnamed role | Jeanne Lehman |
+| Unnamed role | John Raitt |
+| Unnamed role | Julie Pars |
+| Unnamed role | Larry Kert |
+| Unnamed role | Leland Schwantes |
+| Unnamed role | Lillian Gish |
+| Unnamed role | Marcia Brushingham |
+| Unnamed role | Patrice Munsel |
+| Unnamed role | Richy Shawn |
+| Unnamed role | Nana |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| For Cyril Ritchard | Eric Brotherson | Understudy/Swing |
+| For Dick Shawn | David King | Understudy/Swing |
+| For John Raitt | Igors Gavon | Understudy/Swing |
+| For Larry Kert | Craig Yates | Understudy/Swing |
+| For Lillian Gish | Marcia Brushingham | Understudy/Swing |
+| For Patrice Munsel | Estella Munson | Understudy/Swing |
+| For Tammy Grimes | Jeanne Lehman | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Courtney Pledger | Replacement Performer |
+| Swing | Sharon Talbot | Replacement Performer |
+| Swing | Tom Offt | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Woody Kessler |
+| Music Orchestrations | Elman Anderson, Philip J Lang |
+| Musical Director | John Lesko |
+| Musical Supervisor | Lehman Engel |
+| Orchestrator | Hershy Kay |
 | assistant conductor | Woody Kessler |
 | musical director | John Lesko |
 | musical supervisor | Lehman Engel |
@@ -346,6 +648,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Steven Boockvor |
+| Choreographer | Robert Tucker |
+| Director | Morton DaCosta |
 | assistant choreographer | Steven Boockvor |
 | assistant to the director | Janet O'Morrison |
 | choreographer | Robert Tucker |
@@ -355,6 +660,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Donald Brooks |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Helen Pond, Herbert Senn |
 | costume designer | Donald Brooks |
 | lighting designer | Thomas Skelton |
 | scenic designer | Herbert Senn |
@@ -363,6 +671,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Associate Producer | Merle D King |
+| General Manager | Victor Samrock |
+| Press | Joe Wolhandler |
+| Producer | Jonathan Conrow, The Theatre Guild |
 | advertising | Lawrence Weiner And Associates |
 | associate producer | Merle D King |
 | general manager | Victor Samrock |
@@ -373,6 +686,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Frasher |
+| Production Stage Manager | William Dodds |
+| Stage Manager | Marnel Sumner |
 | assistant stage manager | James Frasher |
 | production stage manager | William Dodds |
 | stage manager | Marnel Sumner |
@@ -385,6 +701,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Arrangements and musical continuity | Trude Rittman |
+| Dance Captain | Steven Boockvor |
+| Devised by | Charles Burr, Marilyn Clark |
+| Hats | Frank Olive |
+| Writer | Max Wilk |
 | assistant to donald brooks | Patricia Adshead |
 | bookwriter | Max Wilk |
 | conceiver | Marilyn Clark |
@@ -408,9 +729,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -418,7 +736,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

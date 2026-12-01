@@ -13,7 +13,7 @@ dates:
   opening: "2005-10-06"
   closing: "2005-12-04"
 counts:
-  previews: null
+  previews: 27
   performances: 69
   intermissions: 1
 runtime_minutes: null
@@ -307,6 +307,7 @@ A Naked Girl on the Appian Way is a play by Richard Greenberg, initially produce
 | --- | --- |
 | Opened | 2005-10-06 |
 | Previewed from | — |
+| Previews | 27 |
 | Closed | 2005-12-04 |
 | Performances | 69 |
 | Intermissions | 1 |
@@ -341,6 +342,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

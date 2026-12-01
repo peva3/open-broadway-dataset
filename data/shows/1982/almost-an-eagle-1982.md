@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-12-14"
   opening: "1982-12-16"
   closing: "1982-12-19"
 counts:
-  previews: null
+  previews: 3
   performances: 5
   intermissions: 0
 runtime_minutes: null
@@ -93,12 +93,54 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mark Lillard"
+      performer: "John P. Navin, Jr."
+      person_id: "pbp-johnpnavinjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Terry Maèews"
+      performer: "Scott Simon"
+      person_id: "pbp-scottsimon"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "The Colonel"
+      performer: "Ed Setrakian"
+      person_id: "26630"
+      covers: null
+      start: null
+      end: null
+    - character: "Mark Lillard"
+      performer: "Danny Hess"
+      person_id: "21175"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Spencer; Shawn Haley"
+      performer: "Mark Patton"
+      person_id: "74758"
+      covers: null
+      start: null
+      end: null
+    - character: "Terry Maèews"
+      performer: "Gus Salud"
+      person_id: "42210"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jacques Levy"
+      person_id: "51029"
+    - department: "direction"
+      role: "Director"
       name: "Jacques Levy"
       person_id: "51029"
     - department: "design"
@@ -109,6 +151,18 @@ people:
       role: "lighting designer"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
   producers:
     - role: "associate producer"
       name: "Barbara Livitz"
@@ -116,6 +170,33 @@ people:
     - role: "producer"
       name: "Frederick M Zollo"
       person_id: "36981"
+    - role: "Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Producer"
+      name: "Susan R. Rose"
+      person_id: "pbp-susanrrose"
+    - role: "Producer"
+      name: "Gail Berman"
+      person_id: "pbp-gailberman"
+    - role: "Producer"
+      name: "William P Suter"
+      person_id: "111283"
+    - role: "Producer"
+      name: "Nicholas Paleologos"
+      person_id: "pbp-nicholaspaleologos"
+    - role: "Producer"
+      name: "Melvyn J. Estrin"
+      person_id: "pbp-melvynjestrin"
+    - role: "Producer"
+      name: "Sidney Shlenker"
+      person_id: "100172"
+    - role: "Associate Producer"
+      name: "Paul D'Addario"
+      person_id: "pbp-pauldaddario"
+    - role: "Associate Producer"
+      name: "Barbara Livitz"
+      person_id: "8294"
   crew:
     - role: "stage manager"
       name: "Deborah Clelland"
@@ -123,6 +204,12 @@ people:
     - role: "production stage manager"
       name: "Steve Beckler"
       person_id: "101480"
+    - role: "Production Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Stage Manager"
+      name: "Deborah Clelland"
+      person_id: "22671"
   orchestra: []
   replacements: []
 box_office:
@@ -154,12 +241,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -185,7 +269,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1982-12-16 |
-| Previewed from | — |
+| Previewed from | 1982-12-14 |
+| Previews | 3 |
 | Closed | 1982-12-19 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -204,8 +289,10 @@ No pre-Broadway engagement recorded.
 | Billy Spencer | Jeffrey Marcus |
 | Mark Lillard | Danny Hess |
 | Mark Lillard | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Mark Lillard | John P. Navin, Jr. |
 | Shawn Haley | Mark Patton |
 | Shawn Haley | Neill Barry |
+| Terry Maèews | Scott Simon |
 | The Colonel | Ed Setrakian |
 | The Colonel | James Whitmore |
 | Unnamed role | Gus Salud |
@@ -215,7 +302,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy Spencer; Shawn Haley | Mark Patton | Understudy/Swing |
+| Mark Lillard | Danny Hess | Understudy/Swing |
+| Terry Maèews | Gus Salud | Understudy/Swing |
+| The Colonel | Ed Setrakian | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -225,12 +321,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jacques Levy |
 | director | Jacques Levy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Karl Eigsti |
+| Lighting Design | Roger Morgan |
+| Scenic Design | Karl Eigsti |
 | costume designer | Karl Eigsti |
 | lighting designer | Roger Morgan |
 
@@ -238,6 +338,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate Producer | Barbara Livitz, Paul D'Addario |
+| Casting | Jane Iredale |
+| Company Manager | Robb Lady |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Jacksina and Freedman |
+| Producer | Frederick Zollo, Gail Berman, Melvyn J. Estrin, Nicholas Paleologos, Sidney Shlenker, Susan R. Rose, William P Suter |
 | advertising | Ash  LeDonne |
 | associate producer | Barbara Livitz |
 | casting | Jane Iredale Associates |
@@ -250,6 +357,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Steven Beckler |
+| Stage Manager | Deborah Clelland |
 | production stage manager | Steve Beckler |
 | stage manager | Deborah Clelland |
 
@@ -261,6 +370,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Developed by | American Stage Festival |
+| Photographer | Martha Swope |
+| Writer | Michael Kimberley |
 | playwright | Michael Kimberley |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -283,8 +395,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -292,7 +402,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

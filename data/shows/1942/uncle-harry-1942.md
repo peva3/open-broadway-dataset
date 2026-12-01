@@ -135,12 +135,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lettie"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Governor"
+      performer: "J Colville Dunn"
+      person_id: "49335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben"
+      performer: "Karl Malden"
+      person_id: "90527"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Lem Ward"
+      person_id: "65910"
+    - department: "direction"
+      role: "Staging"
       name: "Lem Ward"
       person_id: "65910"
     - department: "design"
@@ -151,6 +176,18 @@ people:
       role: "costume designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Moe Hack"
+      person_id: "81456"
   producers:
     - role: "producer"
       name: "Clifford Hayman"
@@ -158,11 +195,23 @@ people:
     - role: "producer (in association with)"
       name: "Lennie Hatten"
       person_id: "65969"
+    - role: "Producer"
+      name: "Clifford Hayman"
+      person_id: "19081"
+    - role: "Associated Producer"
+      name: "Lennie Hatten"
+      person_id: "65969"
   crew:
     - role: "production stage manager"
       name: "Moe Hack"
       person_id: "81456"
     - role: "stage manager"
+      name: "Robert F Simon"
+      person_id: "94080"
+    - role: "Production Stage Manager"
+      name: "Moe Hack"
+      person_id: "81456"
+    - role: "Stage Manager"
       name: "Robert F Simon"
       person_id: "94080"
   orchestra: []
@@ -228,6 +277,7 @@ sources:
 | --- | --- |
 | Opened | 1942-05-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-05-09 |
 | Performances | 430 |
 | Intermissions | 0 |
@@ -246,11 +296,13 @@ No pre-Broadway engagement recorded.
 | A Man | Joseph Schildkraut |
 | Albert | A P Kaye |
 | Ben | Karl Malden |
+| Ben | Karl Malden |
 | Blake | Ralph Theodore |
 | D'Arcy | John McGovern |
 | George Waddy | Stephen Chase |
 | Hester | Adelaide Klein |
 | Lettie | Eva Le Gallienne |
+| Lettie | Eva LeGallienne |
 | Lucy | Beverly Roberts |
 | Matron | Isabel Arden |
 | Miss Phipps | Wauna Paul |
@@ -258,12 +310,17 @@ No pre-Broadway engagement recorded.
 | Mr. Jenkins | Guy Sampsel |
 | Nona | Leona Roberts |
 | The Governor | Colville Dunn |
+| The Governor | J Colville Dunn |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -273,12 +330,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lem Ward |
 | director (staging) | Lem Ward |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Peggy Clark |
+| Lighting Design | Moe Hack |
+| Scenic Design | Howard Bay |
 | costume designer | Peggy Clark |
 | scenic designer | Howard Bay |
 
@@ -286,6 +347,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Lennie Hatten |
+| General Manager | Milton Baron |
+| Press Representative | James D Proctor, Peggy Phillips |
+| Producer | Clifford Hayman |
 | general manager | Milton Baron |
 | press representative | J D Proctor |
 | producer | Clifford Hayman |
@@ -295,6 +360,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Moe Hack |
+| Stage Manager | Robert F Simon |
 | production stage manager | Moe Hack |
 | stage manager | Robert F Simon |
 
@@ -306,6 +373,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Lem Ward |
+| Technical Assistant to Howard Bay | Albert A Ostrander |
+| Writer | Thomas Job |
 | playwright | Thomas Job |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

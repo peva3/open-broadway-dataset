@@ -58,12 +58,104 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Spectre"
+      performer: "Frank Adu"
+      person_id: "35164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spectre"
+      performer: "Trezana Beverley"
+      person_id: "pbp-trezanabeverley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spectre"
+      performer: "Diane Bivens"
+      person_id: "pbp-dianebivens"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spectre"
+      performer: "Rosanna Carter"
+      person_id: "96019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jesus"
+      performer: "Lowell Copeland"
+      person_id: "pbp-lowellcopeland"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "David Downing"
+      person_id: "21679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mama"
+      performer: "Barbara Montgomery"
+      person_id: "8331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spectre"
+      performer: "Larry Pertilla"
+      person_id: "pbp-larrypertilla"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evalina"
+      performer: "Jessie Saunders"
+      person_id: "pbp-jessiesaunders"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sue Belle"
+      performer: "Seret Scott"
+      person_id: "99276"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Eddie"
+      performer: "Frank Adu"
+      person_id: "35164"
+      covers: null
+      start: null
+      end: null
+    - character: "Mama"
+      performer: "Trezana Beverley"
+      person_id: "pbp-trezanabeverley"
+      covers: null
+      start: null
+      end: null
+    - character: "Evalina; Sue Belle"
+      performer: "Diane Bivens"
+      person_id: "pbp-dianebivens"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Paul Weidner"
+      person_id: "88080"
+    - department: "direction"
+      role: "Director"
       name: "Paul Weidner"
       person_id: "88080"
     - department: "design"
@@ -78,11 +170,35 @@ people:
       role: "scenic designer"
       name: "Lawrence S King"
       person_id: "65379"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lawrence S King"
+      person_id: "65379"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kathleen Ankers"
+      person_id: "62435"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Larry Crimmins"
+      person_id: "64670"
   producers:
     - role: "producer"
       name: "Chesmark Prods"
       person_id: "17524"
-  crew: []
+    - role: "Producer"
+      name: "Jay J. Cohen"
+      person_id: "pbp-jayjcohen"
+    - role: "Producer"
+      name: "Myra L. Burns"
+      person_id: "pbp-myralburns"
+    - role: "Producer"
+      name: "Chesmark Prods"
+      person_id: "17524"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Bette Howard"
+      person_id: "pbp-bettehoward"
   orchestra: []
   replacements: []
 box_office:
@@ -114,14 +230,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -147,6 +260,7 @@ sources:
 | --- | --- |
 | Opened | 1974-04-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1974-08-11 |
 | Performances | 238 |
 | Intermissions | 0 |
@@ -162,16 +276,34 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Eddie | David Downing |
+| Evalina | Jessie Saunders |
+| Jesus | Lowell Copeland |
+| Mama | Barbara Montgomery |
 | Performer | Trazana Beverley |
 | Performer | Frank Adu |
 | Performer | Barbara Montgomery |
 | Performer | Seret Scott |
+| Spectre | Frank Adu |
+| Spectre | Rosanna Carter |
+| Spectre | Diane Bivens |
+| Spectre | Larry Pertilla |
+| Spectre | Trezana Beverley |
+| Sue Belle | Seret Scott |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Eddie | Frank Adu | Understudy/Swing |
+| Evalina; Sue Belle | Diane Bivens | Understudy/Swing |
+| Mama | Trezana Beverley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -181,12 +313,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Weidner |
 | director | Paul Weidner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kathleen Ankers |
+| Lighting Design | Larry Crimmins |
+| Scenic Design | Lawrence S King |
 | costume designer | Kathleen Ankers |
 | lighting designer | Larry Crimmins |
 | scenic designer | Lawrence S King |
@@ -195,11 +331,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Les Schecter |
+| Producer | Chesmark Prods, Jay J. Cohen, Myra L. Burns |
 | producer | Chesmark Prods |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Bette Howard |
 
 ## Orchestra
 
@@ -209,6 +349,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Supervisor | John Gleason |
+| Writer | Ray Aranha |
 | playwright | Ray Aranha |
 
 ## Box Office
@@ -230,16 +372,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

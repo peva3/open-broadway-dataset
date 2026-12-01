@@ -13,8 +13,8 @@ dates:
   opening: "2012-02-16"
   closing: "2012-03-04"
 counts:
-  previews: null
-  performances: 0
+  previews: 2
+  performances: 17
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -45,6 +45,10 @@ people:
       role: "director"
       name: "Scott Faris"
       person_id: "98964"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Faris"
+      person_id: "98964"
     - department: "design"
       role: "scenic designer"
       name: "Edward Hibbert"
@@ -57,11 +61,48 @@ people:
       role: "sound designer"
       name: "Peter Fitzgerald"
       person_id: "89144"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Anthony Pearson"
+      person_id: "6235"
   producers:
     - role: "producer"
       name: "Larry A Thompson Organization"
       person_id: "64631"
-  crew: []
+    - role: "Producer"
+      name: "Innovation Arts &amp; Entertainment"
+      person_id: "pbp-innovationartsampentertainment"
+    - role: "Producer"
+      name: "Larry A Thompson Organization"
+      person_id: "64631"
+    - role: "Producer"
+      name: "Adam Troy Epstein"
+      person_id: "pbp-adamtroyepstein"
+    - role: "Producer"
+      name: "Seth Keyes"
+      person_id: "pbp-sethkeyes"
+    - role: "Producer"
+      name: "Josh Sherman"
+      person_id: "pbp-joshsherman"
+    - role: "Producer"
+      name: "Larry A. Thompson"
+      person_id: "pbp-larryathompson"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Paul J Smith"
+      person_id: "87714"
   orchestra: []
   replacements: []
 box_office:
@@ -113,7 +154,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -141,8 +181,9 @@ sources:
 | --- | --- |
 | Opened | 2012-02-16 |
 | Previewed from | 2012-02-14 |
+| Previews | 2 |
 | Closed | 2012-03-04 |
-| Performances | unknown |
+| Performances | 17 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
@@ -164,6 +205,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -172,12 +217,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Scott Faris |
 | director | Scott Faris |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Anthony Pearson |
+| Lighting Design | Ken Billington |
+| Scenic Design | Edward Pierce |
+| Sound Design | Peter Fitzgerald |
 | lighting designer | Ken Billington |
 | scenic designer | Edward Hibbert |
 | sound designer | Peter Fitzgerald |
@@ -186,11 +236,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Heidi Neven |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Michael Strassheim |
+| Producer | Adam Troy Epstein, Innovation Arts &amp; Entertainment, Josh Sherman, Larry A Thompson Organization, Larry A. Thompson, Seth Keyes |
 | producer | Larry A Thompson Organization |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Paul J Smith |
 
 ## Orchestra
 
@@ -200,6 +257,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | Bespoke Theatricals |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | creator | William Shatner |
 
 ## Box Office
@@ -235,7 +295,6 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

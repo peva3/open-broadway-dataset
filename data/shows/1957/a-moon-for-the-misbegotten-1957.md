@@ -69,6 +69,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Carmen Capalbo"
+      person_id: "14604"
     - department: "design"
       role: "lighting designer"
       name: "Lee Watson"
@@ -81,8 +85,26 @@ people:
       role: "scenic designer"
       name: "William Pitkin"
       person_id: "111320"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Pitkin"
+      person_id: "111320"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lee Watson"
+      person_id: "65761"
   producers:
     - role: "producer"
+      name: "Stanley Chase"
+      person_id: "100854"
+    - role: "Producer"
+      name: "Carmen Capalbo"
+      person_id: "14604"
+    - role: "Producer"
       name: "Stanley Chase"
       person_id: "100854"
   crew:
@@ -90,6 +112,12 @@ people:
       name: "Gene Perlowin"
       person_id: "38015"
     - role: "stage manager"
+      name: "John Weaver"
+      person_id: "58800"
+    - role: "Production Stage Manager"
+      name: "Gene Perlowin"
+      person_id: "38015"
+    - role: "Stage Manager"
       name: "John Weaver"
       person_id: "58800"
   orchestra: []
@@ -179,6 +207,7 @@ A Moon for the Misbegotten is a play in four acts by Eugene O'Neill. The play is
 | --- | --- |
 | Opened | 1957-05-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-06-29 |
 | Performances | 68 |
 | Intermissions | 0 |
@@ -206,18 +235,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Carmen Capalbo |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Lighting Design | Lee Watson |
+| Scenic Design | William Pitkin |
 | costume designer | Ruth Morley |
 | lighting designer | Lee Watson |
 | scenic designer | William Pitkin |
@@ -226,6 +264,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Norman Maibaum |
+| National Press Representative | Bill Doll |
+| Press Representative | Seymour Krawitz |
+| Producer | Carmen Capalbo, Stanley Chase |
 | general manager | Norman Maibaum |
 | national press representative | Bill Doll |
 | press representative | Seymour Krawitz |
@@ -235,6 +277,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Gene Perlowin |
+| Stage Manager | John Weaver |
 | production stage manager | Gene Perlowin |
 | stage manager | John Weaver |
 
@@ -244,7 +288,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Eugene O'Neill |
 
 ## Box Office
 

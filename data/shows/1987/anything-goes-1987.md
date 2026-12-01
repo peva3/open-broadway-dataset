@@ -10,7 +10,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-09-11"
   opening: "1987-10-19"
   closing: "1989-09-03"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1987-10-19"
       end: "1989-09-03"
@@ -262,7 +262,343 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Leslie Uggams"
+      person_id: "66785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Linda Hart"
+      person_id: "67759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gerry Vichi"
+      person_id: "40129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gregg Edelman"
+      person_id: "41933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Lady Fair Quartet; Reporter # 2"
+      performer: "Larry Cahn"
+      person_id: "64661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Louie"
+      performer: "Eric YL Chan"
+      person_id: "31290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rob Ashford"
+      person_id: "93578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Geraci"
+      person_id: "87631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joe Deer"
+      person_id: "56291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lloyd Culbreath"
+      person_id: "68225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Thuggish Sailor"
+      performer: "Mark Chmiel"
+      person_id: "74602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elisha J. Whitney"
+      performer: "Rex Everhart"
+      person_id: "92318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "G-Man # 2; Member of the Lady Fair Quartet"
+      performer: "Leslie Feagan"
+      person_id: "66682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Thuggish Sailor"
+      performer: "Dan Fletcher"
+      person_id: "20644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maryellen Scilla"
+      person_id: "76390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Terry"
+      person_id: "102207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Walter Bobbie"
+      person_id: "108942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "G-Man # 1; Member of the Lady Fair Quartet"
+      performer: "Dale Hensley"
+      person_id: "20521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Reporter # 1"
+      performer: "Robert Kellett"
+      person_id: "94341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Virtue"
+      performer: "Jane Lanier"
+      person_id: "52648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Opel"
+      person_id: "83558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Photographer"
+      performer: "Gerry McIntyre"
+      person_id: "40117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Woman in Bathchair's Niece"
+      performer: "Alice Anne Oakes"
+      person_id: "3129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Thuggish Sailor"
+      performer: "Lacy Darryl Phillips"
+      person_id: "64487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Young Girl"
+      performer: "Michele Pigliavento"
+      person_id: "79391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Purity"
+      performer: "Daryl Richardson"
+      person_id: "21366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charity; Dancing Ensemble"
+      performer: "Maryellen Scilla"
+      person_id: "76390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred; Member of the Lady Fair Quartet"
+      performer: "Steve Steiner"
+      person_id: "101599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Sailor"
+      performer: "Alec Timerman"
+      person_id: "2400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chastity; Dancing Ensemble"
+      performer: "Barbara Yeager"
+      person_id: "8429"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Billy Crocker; Lord Evelyn Oakleigh"
+      performer: "Larry Cahn"
+      person_id: "64661"
+      covers: null
+      start: null
+      end: null
+    - character: "John; Luke"
+      performer: "Eric YL Chan"
+      person_id: "31290"
+      covers: null
+      start: null
+      end: null
+    - character: "Photographer; Sailor"
+      performer: "Mark Chmiel"
+      person_id: "74602"
+      covers: null
+      start: null
+      end: null
+    - character: "Elisha J. Whitney; Minister; Moonface Martin"
+      performer: "Leslie Feagan"
+      person_id: "66682"
+      covers: null
+      start: null
+      end: null
+    - character: "Sailor"
+      performer: "Dan Fletcher"
+      person_id: "20644"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Evangeline Harcourt; Reno Sweeney; Woman in Bathchair"
+      performer: "Pat Gorman"
+      person_id: "86799"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Crocker; Lord Evelyn Oakleigh"
+      performer: "Dale Hensley"
+      person_id: "20521"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain; Reporter # 2"
+      performer: "Robert Kellett"
+      person_id: "94341"
+      covers: null
+      start: null
+      end: null
+    - character: "Hope Harcourt"
+      performer: "Jane Lanier"
+      person_id: "52648"
+      covers: null
+      start: null
+      end: null
+    - character: "Fred; Purser; Reporter # 1"
+      performer: "Gerry McIntyre"
+      person_id: "40117"
+      covers: null
+      start: null
+      end: null
+    - character: "Charity; Purity; Virtue"
+      performer: "Alice Anne Oakes"
+      person_id: "3129"
+      covers: null
+      start: null
+      end: null
+    - character: "Fred"
+      performer: "Lacy Darryl Phillips"
+      person_id: "64487"
+      covers: null
+      start: null
+      end: null
+    - character: "Hope Harcourt; Purity; Woman in Bathchair's Niece"
+      performer: "Michele Pigliavento"
+      person_id: "79391"
+      covers: null
+      start: null
+      end: null
+    - character: "Elisha J. Whitney"
+      performer: "David Pursley"
+      person_id: "22166"
+      covers: null
+      start: null
+      end: null
+    - character: "Charity; Chastity; Woman in Bathchair"
+      performer: "Daryl Richardson"
+      person_id: "21366"
+      covers: null
+      start: null
+      end: null
+    - character: "Chastity; Virtue"
+      performer: "Maryellen Scilla"
+      person_id: "76390"
+      covers: null
+      start: null
+      end: null
+    - character: "Erma; Mrs. Evangeline Harcourt; Reno Sweeney; Young Girl"
+      performer: "Jane Seaman"
+      person_id: "52749"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain"
+      performer: "Steve Steiner"
+      person_id: "101599"
+      covers: null
+      start: null
+      end: null
+    - character: "Purser"
+      performer: "Alec Timerman"
+      person_id: "2400"
+      covers: null
+      start: null
+      end: null
+    - character: "Moonface Martin"
+      performer: "Gerry Vichi"
+      person_id: "40129"
+      covers: null
+      start: null
+      end: null
+    - character: "Erma; Young Girl"
+      performer: "Barbara Yeager"
+      person_id: "8429"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -286,6 +622,18 @@ people:
       role: "dance music arranger"
       name: "Tom Fay"
       person_id: "105383"
+    - department: "music"
+      role: "Musical Director"
+      name: "Edward Strauss"
+      person_id: "28320"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Michael Gibson"
+      person_id: "78695"
     - department: "direction"
       role: "lct director of development"
       name: "Barbara M Groves"
@@ -310,6 +658,30 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Smuin"
+      person_id: "79189"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Lori Steinberg"
+      person_id: "68654"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Barbara Groves"
+      person_id: "8237"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Gregory Mosher"
+      person_id: "41996"
     - department: "design"
       role: "hair designer"
       name: "David H Lawrence"
@@ -326,10 +698,52 @@ people:
       role: "scenic designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael Lincoln"
+      person_id: "78902"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ann Sheffield"
+      person_id: "5418"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "production stage manager"
       name: "George Darveris"
@@ -340,8 +754,24 @@ people:
     - role: "stage manager"
       name: "Leslie Loeb"
       person_id: "66721"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "George Darveris"
+      person_id: "38575"
+    - role: "Stage Manager"
+      name: "Chet Leaming"
+      person_id: "17573"
+    - role: "Stage Manager"
+      name: "Leslie Loeb"
+      person_id: "66721"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Joe Deer"
+      person_id: "56291"
+      character: "John; Luke"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1987-09-13"
@@ -997,7 +1427,7 @@ awards:
     result: "nominated"
     recipient: "Paul Gallo"
     recipient_type: "person"
-    person_id: null
+    person_id: "87618"
     productions:
       - "Anything Goes"
     production_ids:
@@ -1040,11 +1470,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1071,7 +1499,7 @@ sources:
 
 # Anything Goes
 
-*Revival musical · opened 19 October 1987 at the Vivian Beaumont Theatre, New York*
+*Revival musical · opened 19 October 1987 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -1083,12 +1511,13 @@ Since its November 21, 1934 debut at the Alvin Theatre (now known as the Neil Si
 | Field | Value |
 | --- | --- |
 | Opened | 1987-10-19 |
-| Previewed from | — |
+| Previewed from | 1987-09-11 |
+| Previews | unknown |
 | Closed | 1989-09-03 |
 | Performances | 784 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -1104,20 +1533,38 @@ No pre-Broadway engagement recorded.
 | Chanty Quartet | Larry Cahn |
 | Chanty Quartet | Leslie Feagan |
 | Charity | Maryellen Scilla |
+| Charity; Dancing Ensemble | Maryellen Scilla |
+| Chastity; Dancing Ensemble | Barbara Yeager |
 | Countess | Pat Gorman |
 | Dancing Ensemble | Daryl Richardson |
 | Dancing Ensemble | Eric YL Chan |
 | Dancing Ensemble | Lacy Darryl Phillips |
 | Dancing Ensemble | Barbara Yeager |
+| Dancing Ensemble; Louie | Eric YL Chan |
+| Dancing Ensemble; Photographer | Gerry McIntyre |
+| Dancing Ensemble; Purity | Daryl Richardson |
+| Dancing Ensemble; Reporter # 1 | Robert Kellett |
+| Dancing Ensemble; Sailor | Alec Timerman |
+| Dancing Ensemble; Thuggish Sailor | Dan Fletcher |
+| Dancing Ensemble; Thuggish Sailor | Lacy Darryl Phillips |
+| Dancing Ensemble; Thuggish Sailor | Mark Chmiel |
+| Dancing Ensemble; Virtue | Jane Lanier |
+| Dancing Ensemble; Woman in Bathchair's Niece | Alice Anne Oakes |
+| Dancing Ensemble; Young Girl | Michele Pigliavento |
+| Elisha J. Whitney | Rex Everhart |
 | Elisha Whitney | Rex Everhart |
 | Erma | Linda Hart |
 | Fred | Steve Steiner |
+| Fred; Member of the Lady Fair Quartet | Steve Steiner |
+| G-Man # 1; Member of the Lady Fair Quartet | Dale Hensley |
+| G-Man # 2; Member of the Lady Fair Quartet | Leslie Feagan |
 | Hope Harcourt | Kathleen Mahony Bennett |
 | John | Toshi Toda |
 | Lord Evelyn Oakleigh | Anthony Heald |
 | Louie | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Luke | Stanford Egi |
 | Member of the Lady Fair Quartet | Dale Hensley |
+| Member of the Lady Fair Quartet; Reporter # 2 | Larry Cahn |
 | Minister | Richard Korthaze |
 | Moonface Martin | Bill McCutcheon |
 | Mrs. Evangeline Harcourt | Anne Francine |
@@ -1128,6 +1575,18 @@ No pre-Broadway engagement recorded.
 | Sailor | Alec Timerman |
 | Thuggish Sailor | Dan Fletcher |
 | Thuggish Sailor | Mark Chmiel |
+| Unnamed role | Susan Terry |
+| Unnamed role | Walter Bobbie |
+| Unnamed role | Gerry Vichi |
+| Unnamed role | Gregg Edelman |
+| Unnamed role | Joe Deer |
+| Unnamed role | Leslie Uggams |
+| Unnamed role | Linda Hart |
+| Unnamed role | Lloyd Culbreath |
+| Unnamed role | Maryellen Scilla |
+| Unnamed role | Nancy Opel |
+| Unnamed role | Paul Geraci |
+| Unnamed role | Rob Ashford |
 | Virtue | Jane Lanier |
 | Woman in Bathchair | Jane Seaman |
 | Woman in Bathchair's Niece | Alice Ann Oakes |
@@ -1137,12 +1596,43 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy Crocker; Lord Evelyn Oakleigh | Dale Hensley | Understudy/Swing |
+| Billy Crocker; Lord Evelyn Oakleigh | Larry Cahn | Understudy/Swing |
+| Captain | Steve Steiner | Understudy/Swing |
+| Captain; Reporter # 2 | Robert Kellett | Understudy/Swing |
+| Charity; Chastity; Woman in Bathchair | Daryl Richardson | Understudy/Swing |
+| Charity; Purity; Virtue | Alice Anne Oakes | Understudy/Swing |
+| Chastity; Virtue | Maryellen Scilla | Understudy/Swing |
+| Elisha J. Whitney | David Pursley | Understudy/Swing |
+| Elisha J. Whitney; Minister; Moonface Martin | Leslie Feagan | Understudy/Swing |
+| Erma; Mrs. Evangeline Harcourt; Reno Sweeney; Young Girl | Jane Seaman | Understudy/Swing |
+| Erma; Young Girl | Barbara Yeager | Understudy/Swing |
+| Fred | Lacy Darryl Phillips | Understudy/Swing |
+| Fred; Purser; Reporter # 1 | Gerry McIntyre | Understudy/Swing |
+| Hope Harcourt | Jane Lanier | Understudy/Swing |
+| Hope Harcourt; Purity; Woman in Bathchair's Niece | Michele Pigliavento | Understudy/Swing |
+| John; Luke | Eric YL Chan | Understudy/Swing |
+| Moonface Martin | Gerry Vichi | Understudy/Swing |
+| Mrs. Evangeline Harcourt; Reno Sweeney; Woman in Bathchair | Pat Gorman | Understudy/Swing |
+| Photographer; Sailor | Mark Chmiel | Understudy/Swing |
+| Purser | Alec Timerman | Understudy/Swing |
+| Sailor | Dan Fletcher | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| John; Luke | Joe Deer | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Joshua Rosenblum |
+| Music Orchestrations | Michael Gibson |
+| Musical Director | Edward Strauss |
 | associate conductor | Joshua Rosenblum |
 | composer | Cole Porter |
 | dance music arranger | Tom Fay |
@@ -1153,6 +1643,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Lori Steinberg |
+| Choreographer | Michael Smuin |
+| Director | Jerry Zaks |
+| LCT Artistic Director | Gregory Mosher |
+| LCT Director of Development | Barbara Groves |
+| LCT Director of Marketing | Thomas Cott |
 | assistant director | Lori Steinberg |
 | assistant to the choreographer | Kirk Peterson |
 | choreographer | Michael Smuin |
@@ -1164,6 +1660,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Ann Sheffield |
+| Assistant Sound Design | Dan Moses Schreier |
+| Associate Lighting Design | Michael Lincoln |
+| Costume Design | Tony Walton |
+| Hair Design | David H Lawrence |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Tony Walton |
+| Sound Design | Tony Meola |
+| Wig Design | Paul Huntley |
 | hair designer | David H Lawrence |
 | scenic designer | Tony Walton |
 | sound designer | Tony Meola |
@@ -1173,6 +1678,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Associate Press Representative | William Schelble |
+| LCT Company Manager | Lynn Landis |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | lct company manager | Lynn Landis |
 | lct general manager | Steven C Callahan |
@@ -1183,6 +1695,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | George Darveris |
+| Stage Manager | Chet Leaming, Leslie Loeb |
 | lct production manager | Jeff Hamlin |
 | production stage manager | George Darveris |
 | stage manager | Leslie Loeb |
@@ -1195,6 +1710,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Rob Ashford |
+| Dance Arrangements | Tom Fay |
+| Dance Captain | Alice Anne Oakes |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
+| Music Contractor | Seymour Red Press |
+| Musician | Jack Dabdoub, Jane Labanz, Ken Shepski, Kim Darwin, Michaela Hughes |
+| New Book | John Weidman, Timothy Crouse |
+| Original Book | Guy Bolton, Howard Lindsay, P G Wodehouse, Russel Crouse |
 | book revisions | John Weidman |
 | bookwriter | P G Wodehouse |
 | bookwriter (revised book (1987)) | John Weidman |
@@ -1247,13 +1771,10 @@ Five versions of the libretto of Anything Goes exist: the original 1934 libretto
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

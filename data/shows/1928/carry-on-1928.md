@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-01-23"
-  closing: null
+  closing: "1928-01-31"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1928-01-23"
-      end: null
+      end: "1928-01-31"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ellen"
+      performer: "Beatrice Terry"
+      person_id: "8899"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,8 +143,15 @@ people:
       role: "director (staging)"
       name: "Clifford Brook"
       person_id: "19058"
+    - department: "direction"
+      role: "Staging"
+      name: "Clifford Brooke"
+      person_id: "19059"
   producers:
     - role: "producer"
+      name: "Carl Reed"
+      person_id: "14362"
+    - role: "Producer"
       name: "Carl Reed"
       person_id: "14362"
   crew: []
@@ -176,7 +190,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -206,12 +219,13 @@ sources:
 | --- | --- |
 | Opened | 1928-01-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-01-31 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -224,6 +238,7 @@ No pre-Broadway engagement recorded.
 | Alice | Flora Sheffield |
 | Aunt Mary | Elizabeth Patterson |
 | Benjamin Robie | Edward H Loeffler |
+| Ellen | Beatrice Terry |
 | Ellen | "ii" Beatrice Terry |
 | Horace | Berton Churchill |
 | Jerry | Owen Davis Jr. |
@@ -242,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Clifford Brooke |
 | director (staging) | Clifford Brook |
 
 ## Design
@@ -260,6 +280,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Carl Reed |
 | producer | Carl Reed |
 
 ## Stage Crew
@@ -274,6 +295,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Owen Davis |
 | playwright | Owen Davis |
 
 ## Box Office
@@ -294,7 +316,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

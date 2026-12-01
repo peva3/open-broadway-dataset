@@ -49,6 +49,10 @@ people:
       role: "director"
       name: "Estelle Parsons"
       person_id: "31796"
+    - department: "direction"
+      role: "Director"
+      name: "Estelle Parsons"
+      person_id: "31796"
     - department: "design"
       role: "lighting designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -61,8 +65,23 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Loren Sherman"
+      person_id: "68543"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Victor En Yu Tan"
+      person_id: "pbp-victorenyutan"
   producers:
     - role: "producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+    - role: "Producer"
       name: "Joseph Papp"
       person_id: "59906"
   crew: []
@@ -139,6 +158,7 @@ Shakespeare's use of poetic dramatic structure (including effects such as switch
 | --- | --- |
 | Opened | 1986-11-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1987-05-31 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -162,6 +182,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -172,12 +196,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Estelle Parsons |
 | director | Estelle Parsons |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Lighting Design | Victor En Yu Tan |
+| Scenic Design | Loren Sherman |
 | costume designer | Ruth Morley |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Loren Sherman |
@@ -186,6 +214,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Joseph Papp |
 | producer | Joseph Papp |
 
 ## Stage Crew
@@ -200,6 +229,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | adaptation | Rob Barron |
 | music | Jonathan Sanborn |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

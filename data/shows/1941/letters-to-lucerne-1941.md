@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1941-12-23"
       end: "1942-01-10"
@@ -129,12 +129,23 @@ people:
       role: "director"
       name: "John Baird"
       person_id: "56822"
+    - department: "direction"
+      role: "Director"
+      name: "John Baird"
+      person_id: "56822"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew: []
@@ -194,7 +205,7 @@ sources:
 
 # Letters to Lucerne
 
-*Original play · opened 23 December 1941 at the Cort Theatre (Broadway), New York*
+*Original play · opened 23 December 1941 at the Cort Theatre, New York*
 
 ## Run
 
@@ -202,11 +213,12 @@ sources:
 | --- | --- |
 | Opened | 1941-12-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-01-10 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -237,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -245,18 +261,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Baird |
 | director | John Baird |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -271,6 +290,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Allen Vincent, Fritz Rotter |
 | playwright | Allen Vincent |
 
 ## Box Office

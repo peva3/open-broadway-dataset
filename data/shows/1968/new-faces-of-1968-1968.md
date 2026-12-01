@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1968-04-18"
   opening: "1968-05-02"
   closing: "1968-06-15"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1968-05-02"
       end: "1968-06-15"
@@ -155,8 +155,24 @@ people:
       role: "musical director"
       name: "Ted Simons"
       person_id: "103280"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Jack Easton"
+      person_id: "50216"
     - department: "direction"
       role: "director"
+      name: "Frank Wagner"
+      person_id: "36065"
+    - department: "direction"
+      role: "Staging"
+      name: "Leonard Sillman"
+      person_id: "66451"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Wagner"
+      person_id: "36065"
+    - department: "direction"
+      role: "Choreographer"
       name: "Frank Wagner"
       person_id: "36065"
     - department: "design"
@@ -167,14 +183,35 @@ people:
       role: "scenic designer"
       name: "Winn Morton"
       person_id: "111991"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Winn Morton"
+      person_id: "111991"
+    - department: "design"
+      role: "Costume Design"
+      name: "Winn Morton"
+      person_id: "111991"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Sullivan"
+      person_id: "88034"
   producers:
     - role: "producer"
+      name: "Leonard Sillman"
+      person_id: "66451"
+    - role: "Producer"
       name: "Leonard Sillman"
       person_id: "66451"
   crew:
     - role: "production stage manager"
       name: "Jack Timmers"
       person_id: "50707"
+    - role: "Production Stage Manager"
+      name: "Jack Timmers"
+      person_id: "50707"
+    - role: "Stage Manager"
+      name: "Paul Sullivan"
+      person_id: "88034"
   orchestra: []
   replacements: []
 box_office:
@@ -210,7 +247,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -230,19 +267,20 @@ sources:
 
 # New Faces of 1968
 
-*Original revue · opened 02 May 1968 at the Booth Theatre (Broadway), New York*
+*Original revue · opened 02 May 1968 at the Booth Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1968-05-02 |
-| Previewed from | — |
+| Previewed from | 1968-04-18 |
+| Previews | unknown |
 | Closed | 1968-06-15 |
 | Performances | 52 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -276,10 +314,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Jack Easton |
 | composer | June Carroll |
 | musical director | Ted Simons |
 
@@ -287,12 +330,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Frank Wagner |
+| Director | Frank Wagner |
+| Staging | Leonard Sillman |
 | director | Frank Wagner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Winn Morton |
+| Lighting Design | Paul Sullivan |
+| Scenic Design | Winn Morton |
 | lighting designer | Paul Sullivan |
 | scenic designer | Winn Morton |
 
@@ -300,12 +349,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Company Manager | Martin Cohen |
+| General Manager | Richard Osorio |
+| General Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | Leonard Sillman |
 | producer | Leonard Sillman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jack Timmers |
+| Stage Manager | Paul Sullivan |
 | production stage manager | Jack Timmers |
 
 ## Orchestra
@@ -316,6 +372,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Leonard Sillman |
+| Dance Captain | Robert Lone |
+| Lyrics | Gene Bissell, June Carroll |
+| Music | Gene Bissell, June Carroll |
+| Music Contractor | Morris Stonzek |
 | conceiver | Leonard Sillman |
 | sketches | Kenny Solms |
 
@@ -337,7 +398,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

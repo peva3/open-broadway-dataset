@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-04-10"
   opening: "2001-05-01"
   closing: "2001-07-01"
 counts:
-  previews: null
+  previews: 24
   performances: 72
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Elmore; Stool Pigeon"
+      performer: "Ron Dortch"
+      person_id: "95615"
+      covers: null
+      start: null
+      end: null
+    - character: "Tonya"
+      performer: "Yvette Ganier"
+      person_id: "112374"
+      covers: null
+      start: null
+      end: null
+    - character: "Ruby"
+      performer: "Lynda Gravátt"
+      person_id: "70373"
+      covers: null
+      start: null
+      end: null
+    - character: "King; Mister"
+      performer: "Keith Randolph Smith"
+      person_id: "63014"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -116,6 +140,26 @@ people:
       role: "director"
       name: "Marion McClinton"
       person_id: "74142"
+    - department: "direction"
+      role: "Director"
+      name: "Marion McClinton"
+      person_id: "74142"
+    - department: "direction"
+      role: "Waltz Choreographer"
+      name: "Dianne McIntyre"
+      person_id: "23428"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Olivia Honegger"
+      person_id: "pbp-oliviahonegger"
+    - department: "direction"
+      role: "Fight Director"
+      name: "David S Leong"
+      person_id: "22237"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Carla J Simpson"
+      person_id: "14429"
     - department: "design"
       role: "scenic designer"
       name: "David Gallo"
@@ -132,6 +176,34 @@ people:
       role: "costume designer"
       name: "Toni Leslie James"
       person_id: "105802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michelle Habeck"
+      person_id: "79423"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Bonnie McCoy"
+      person_id: "12435"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Ken Travis"
+      person_id: "63239"
   producers:
     - role: "associate producer"
       name: "Alice Chebba Walsh"
@@ -142,6 +214,33 @@ people:
     - role: "producer"
       name: "Spring Sirkin"
       person_id: "100712"
+    - role: "Producer"
+      name: "Sageworks"
+      person_id: "pbp-sageworks"
+    - role: "Producer"
+      name: "Benjamin Mordecai"
+      person_id: "9428"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "52nd Street Productions"
+      person_id: "pbp-52ndstreetproductions"
+    - role: "Producer"
+      name: "Spring Sirkin"
+      person_id: "100712"
+    - role: "Producer"
+      name: "Peggy Hill"
+      person_id: "pbp-peggyhill"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Producer"
+      name: "Kardana Productions"
+      person_id: "61744"
+    - role: "Associate Producer"
+      name: "Alice Chebba Walsh"
+      person_id: "3197"
   crew:
     - role: "stage manager"
       name: "Cynthia Kocher"
@@ -149,6 +248,12 @@ people:
     - role: "production stage manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "Production Stage Manager"
+      name: "Diane DiVita"
+      person_id: "23367"
+    - role: "Stage Manager"
+      name: "Cynthia Kocher"
+      person_id: "20211"
   orchestra: []
   replacements: []
 box_office:
@@ -329,11 +434,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -372,7 +474,8 @@ King Hedley II is a play by American playwright August Wilson, the ninth in his 
 | Field | Value |
 | --- | --- |
 | Opened | 2001-05-01 |
-| Previewed from | — |
+| Previewed from | 2001-04-10 |
+| Previews | 24 |
 | Closed | 2001-07-01 |
 | Performances | 72 |
 | Intermissions | 0 |
@@ -403,7 +506,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Elmore; Stool Pigeon | Ron Dortch | Understudy/Swing |
+| King; Mister | Keith Randolph Smith | Understudy/Swing |
+| Ruby | Lynda Gravátt | Understudy/Swing |
+| Tonya | Yvette Ganier | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -413,6 +525,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Olivia Honegger |
+| Director | Marion McClinton |
+| Director of Marketing | Carla J Simpson |
+| Fight Director | David S Leong |
+| Waltz Choreographer | Dianne McIntyre |
 | director | Marion McClinton |
 | director of marketing | Carla J Simpson |
 | fight director | David S Leong |
@@ -421,6 +538,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Bonnie McCoy |
+| Assistant Sound Design | Ken Travis |
+| Associate Lighting Design | Michelle Habeck |
+| Costume Design | Toni Leslie James |
+| Lighting Design | Donald Holder |
+| Scenic Design | David Gallo |
+| Sound Design | Rob Milburn |
 | costume designer | Toni Leslie James |
 | lighting designer | Donald Holder |
 | scenic designer | David Gallo |
@@ -430,6 +554,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Alice Chebba Walsh |
+| Casting | Barry Moss |
+| Company Manager | Chris Morey |
+| General Manager | Roger Alan Gindi |
+| General Press Representative | Barlow Hartman |
+| Press Representative | John Barlow, Michael Hartman, Wayne Wolfe |
+| Producer | 52nd Street Productions, Benjamin Mordecai, Jujamcyn Theaters, Kardana Productions, Manhattan+Theatre+Club, Peggy Hill, Sageworks, Spring Sirkin |
 | advertising | Inc. Serino Coyne |
 | associate producer | Alice Chebba Walsh |
 | casting | Barry Moss |
@@ -443,6 +575,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Diane DiVita |
+| Stage Manager | Cynthia Kocher |
 | production stage manager | Diane DiVita |
 | stage manager | Cynthia Kocher |
 
@@ -454,6 +588,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Design | Jerome Martin, Robert John Andrusko |
+| Fight Captain | Keith Randolph Smith |
+| Photographer | Joan Marcus |
+| Playwright | August Wilson |
+| Promotions | The Walton Group |
+| Technical Supervision | Unitech II, Corp |
 | fight captain | Keith Randolph Smith |
 | playwright | August Wilson |
 | promotions | The Walton Group |
@@ -502,14 +642,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

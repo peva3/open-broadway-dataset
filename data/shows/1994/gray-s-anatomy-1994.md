@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1994-06-05"
       end: "1994-06-27"
@@ -53,12 +53,37 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Reneé Shafransky"
+      person_id: "92240"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
   orchestra: []
@@ -116,7 +141,7 @@ sources:
 
 # Gray's Anatomy
 
-*Original production · opened 05 June 1994 at the Vivian Beaumont Theatre, New York*
+*Original production · opened 05 June 1994 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
@@ -124,11 +149,12 @@ sources:
 | --- | --- |
 | Opened | 1994-06-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1994-06-27 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -147,6 +173,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -155,6 +185,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Reneé Shafransky |
+| LCT Artistic Director | Andre Bishop |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | director | Reneé Shafransky |
 | lct director of development | Hattie K Jutagir |
 | lct director of marketing | Thomas Cott |
@@ -167,6 +201,12 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Company Manager | Edward J Nelson |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | company manager | Edward J Nelson |
 | lct general manager | Steven C Callahan |
@@ -177,6 +217,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Production Manager | Jeff Hamlin |
 | lct production manager | Jeff Hamlin |
 
 ## Orchestra
@@ -187,6 +228,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Spalding Gray |
 | playwright | Spalding Gray |
 
 ## Box Office

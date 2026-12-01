@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-04-02"
   opening: "1980-05-01"
   closing: "1981-09-27"
 counts:
@@ -122,7 +122,93 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "\"A Day in Hollywood\" Ensemble; Nina"
+      performer: "Kate Draper"
+      person_id: "62024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Day in Hollywood\" Ensemble; Serge B. Samovar"
+      performer: "David Garrison"
+      person_id: "21761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Day in Hollywood\" Ensemble; Masha"
+      performer: "Niki Harris"
+      person_id: "84835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Day in Hollywood\" Ensemble; Mrs. Pavlenko"
+      performer: "Peggy Hewett"
+      person_id: "88582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Day in Hollywood\" Ensemble; Constantine"
+      performer: "Stephen James"
+      person_id: "pbp-stephenjames"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Day in Hollywood\" Ensemble; Carlo"
+      performer: "Frank Lazarus"
+      person_id: "35670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Day in Hollywood\" Ensemble; Gino"
+      performer: "Priscilla Lopez"
+      person_id: "90430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Day in Hollywood\" Ensemble; Sascha"
+      performer: "Albert Stephenson"
+      person_id: "2251"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "\"A Day in Hollywood\" Ensemble; Carlo; Serge B. Samovar"
+      performer: "Mitchell Greenberg"
+      person_id: "81192"
+      covers: null
+      start: null
+      end: null
+    - character: "\"A Day in Hollywood\" Ensemble; Masha"
+      performer: "Karen Harvey"
+      person_id: "61787"
+      covers: null
+      start: null
+      end: null
+    - character: "\"A Day in Hollywood\" Ensemble; Constantine; Sascha"
+      performer: "Jack Magradey"
+      person_id: "50451"
+      covers: null
+      start: null
+      end: null
+    - character: "\"A Day in Hollywood\" Ensemble; Gino; Nina"
+      performer: "Tudi Roach"
+      person_id: "106297"
+      covers: null
+      start: null
+      end: null
+    - character: "\"A Day in Hollywood\" Ensemble; Mrs. Pavlenko"
+      performer: "Celia Tackaberry"
+      person_id: "15736"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -134,6 +220,22 @@ people:
       role: "vocal music arranger"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "music"
+      role: "Musical Director"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joseph R. Alden"
+      person_id: "pbp-josephralden"
+    - department: "music"
+      role: "Composer"
+      name: "Hoagy Carmichael"
+      person_id: "pbp-hoagycarmichael"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Wally Harper"
+      person_id: "108876"
     - department: "direction"
       role: "choreographer (co-choreographer)"
       name: "Thommie Walsh"
@@ -142,6 +244,18 @@ people:
       role: "choreographer"
       name: "Tommy Tune"
       person_id: "105772"
+    - department: "direction"
+      role: "Director"
+      name: "Tommy Tune"
+      person_id: "105772"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Tommy Tune"
+      person_id: "105772"
+    - department: "direction"
+      role: "Co-Choreographer"
+      name: "Thommie Walsh"
+      person_id: "104833"
     - department: "design"
       role: "lighting designer"
       name: "Beverly Emmons"
@@ -166,11 +280,51 @@ people:
       role: "assistant scenic designer"
       name: "William Sohmer"
       person_id: "111519"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michel Stuart"
+      person_id: "79367"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Joseph Dal Corso"
+      person_id: "59522"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Joe Cranzano"
+      person_id: "56281"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "William Sohmer"
+      person_id: "111519"
   producers:
     - role: "producer"
       name: "Hildy Parks"
       person_id: "47057"
     - role: "associate producer"
+      name: "Philip M Getter"
+      person_id: "89781"
+    - role: "Co-Producer"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "Associate Producer"
       name: "Philip M Getter"
       person_id: "89781"
   crew:
@@ -183,8 +337,25 @@ people:
     - role: "production stage manager"
       name: "Thomas Kelly"
       person_id: "104583"
+    - role: "Production Stage Manager"
+      name: "Thomas A Kelly"
+      person_id: "104325"
+    - role: "Stage Manager"
+      name: "Christopher Cohen"
+      person_id: "18041"
+    - role: "Assistant Stage Manager"
+      name: "Jack Magradey"
+      person_id: "50451"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Brooks Baldwin"
+      person_id: "13087"
+      character: "\"A Day in Hollywood\" Ensemble"
+    - role: "Replacement Performer"
+      name: "Brad Morantz"
+      person_id: "12578"
+      character: "\"A Day in Hollywood\" Ensemble; Serge B. Samovar"
 box_office:
   source: null
   first_week: null
@@ -349,11 +520,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -390,7 +559,8 @@ A Day in Hollywood / A Night in the Ukraine is a musical comedy consisting of tw
 | Field | Value |
 | --- | --- |
 | Opened | 1980-05-01 |
-| Previewed from | — |
+| Previewed from | 1980-04-02 |
+| Previews | unknown |
 | Closed | 1981-09-27 |
 | Performances | 588 |
 | Intermissions | 1 |
@@ -409,6 +579,14 @@ No pre-Broadway engagement recorded.
 | "A Day in Hollywood" Ensemble | Kate Draper |
 | "A Day in Hollywood" Ensemble | Niki Harris |
 | "A Day in Hollywood" Ensemble | Peggy Hewett |
+| "A Day in Hollywood" Ensemble; Carlo | Frank Lazarus |
+| "A Day in Hollywood" Ensemble; Constantine | Stephen James |
+| "A Day in Hollywood" Ensemble; Gino | Priscilla Lopez |
+| "A Day in Hollywood" Ensemble; Masha | Niki Harris |
+| "A Day in Hollywood" Ensemble; Mrs. Pavlenko | Peggy Hewett |
+| "A Day in Hollywood" Ensemble; Nina | Kate Draper |
+| "A Day in Hollywood" Ensemble; Sascha | Albert Stephenson |
+| "A Day in Hollywood" Ensemble; Serge B. Samovar | David Garrison |
 | A Day in Hollywood Ensemble | Celia Tackaberry |
 | A Day in Hollywood Ensemble | Jack Magradey |
 | A Day in Hollywood Ensemble | Mitchell Greenberg |
@@ -424,12 +602,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "A Day in Hollywood" Ensemble; Carlo; Serge B. Samovar | Mitchell Greenberg | Understudy/Swing |
+| "A Day in Hollywood" Ensemble; Constantine; Sascha | Jack Magradey | Understudy/Swing |
+| "A Day in Hollywood" Ensemble; Gino; Nina | Tudi Roach | Understudy/Swing |
+| "A Day in Hollywood" Ensemble; Masha | Karen Harvey | Understudy/Swing |
+| "A Day in Hollywood" Ensemble; Mrs. Pavlenko | Celia Tackaberry | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "A Day in Hollywood" Ensemble | Brooks Baldwin | Replacement Performer |
+| "A Day in Hollywood" Ensemble; Serge B. Samovar | Brad Morantz | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Hoagy Carmichael |
+| Lyricist | Joseph R. Alden |
+| Musical Director | Wally Harper |
+| Vocal Arrangements | Wally Harper |
 | composer | Frank Lazarus |
 | vocal music arranger | Wally Harper |
 
@@ -437,6 +632,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Tommy Tune |
+| Co-Choreographer | Thommie Walsh |
+| Director | Tommy Tune |
 | choreographer | Tommy Tune |
 | choreographer (co-choreographer) | Thommie Walsh |
 
@@ -444,6 +642,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | William Sohmer |
+| Costume Design | Michel Stuart |
+| Hair Design | Joseph Dal Corso |
+| Lighting Design | Beverly Emmons |
+| Make-Up Design | Joe Cranzano |
+| Scenic Design | Tony Walton |
+| Sound Design | Otts Munderloh |
 | assistant scenic designer | William Sohmer |
 | costume designer | Michel Stuart |
 | lighting designer | Beverly Emmons |
@@ -455,6 +660,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Assistant Company Manager | Jodi Moss |
+| Associate Producer | Philip M Getter |
+| Casting | Fran Kumin, Meg Simon |
+| Co-Producer | Roy A Somlyo |
+| Company Manager | Charles Willard, Joel Wyman |
+| General Manager | Roy A Somlyo |
+| Press Associate | Mark Goldstaub |
+| Press Representative | Alpert  LeVine |
+| Producer | Alexander H Cohen, Hildy Parks |
 | advertising | Ash  LeDonne |
 | assistant company manager | Jodi Moss |
 | associate producer | Philip M Getter |
@@ -469,6 +684,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jack Magradey |
+| Production Stage Manager | Thomas A Kelly |
+| Stage Manager | Christopher Cohen |
 | assistant stage manager | Jack Magradey |
 | production stage manager | Thomas Kelly |
 | stage manager | Christopher A Cohen |
@@ -481,6 +699,23 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "A Night in the Ukraine" loosely based on "The Bear" by | Anton Chekhov |
+| Book | Dick Vosburgh |
+| Conducted | Allen Cohen |
+| Dance Arrangements | Wally Harper |
+| Dance Captain | Albert Stephenson |
+| Featured Songs | Ange Lorenzo, Arthur Johnston, Cole Porter, Frank Harling, Harold Arlen, Jerry Herman, Johnny Mercer, Ralph Rainger, Richard A Whiting, Sam Coslow, Trevor Lyttleton |
+| Featured Songs with Lyrics | Arthur Johnston, Cole Porter, EY Harburg, Frank Lazarus, Frank Loesser, Gus Kahn, Jerry Herman, Johnny Mercer, Joseph R. Alden, Leo Robin, Ralph Rainger, Raymond B Egan, Richard A Whiting, Sam Coslow, Sidney Clare |
+| Furs Provided | Alexandros Furs |
+| Lyrics | Dick Vosburgh |
+| Music | Frank Lazarus |
+| Music Contractor | John Monaco |
+| Musician | John Sloman |
+| Natural Shadow Fox Fur | Valerie-Schreibman-Raphael |
+| Photographer | Martha Swope |
+| Pianist | Allen Cohen, Paul Ford, Rod Derefinko |
+| Technical Coordinator | Arthur P Siccardi |
+| Technical Supervisor | Joseph Monaco |
 | assistant to mr. cohen | Suzanne Golden |
 | assistant to mr. walton | Pim Koenig |
 | assistant to ms. parks | Mary Louise Robbins |
@@ -526,15 +761,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

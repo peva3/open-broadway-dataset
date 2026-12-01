@@ -247,6 +247,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mufti"
+      performer: "John Eldredge"
+      person_id: "57378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leona Roberts"
+      person_id: "66327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Dancing Dervish"
+      performer: "Jocelyn Gordon"
+      person_id: "56167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Dervish; His Assistant"
+      performer: "Landon Herrick"
+      person_id: "64569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Dervish; Tailor"
+      performer: "Lewis Leverett"
+      person_id: "67038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Dervish; Second Lackey"
+      performer: "Robert Ross"
+      person_id: "94755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Dancing Master"
+      performer: "J Blake Scott"
+      person_id: "49286"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -259,14 +308,29 @@ people:
       role: "director"
       name: "Eva Le Gallienne"
       person_id: "32623"
+    - department: "direction"
+      role: "Director"
+      name: "Eva LeGallienne"
+      person_id: "32624"
     - department: "design"
       role: "scenic designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Costume Design"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Civic Repertory Theatre, Inc."
+      person_id: "pbp-civicrepertorytheatreinc"
   crew:
     - role: "assistant stage manager"
       name: "Francoise Du Moulin"
@@ -274,8 +338,21 @@ people:
     - role: "stage manager"
       name: "Walter Tupper Jones"
       person_id: "109341"
+    - role: "Stage Manager"
+      name: "Walter Tupper Jones"
+      person_id: "109341"
+    - role: "Assistant Stage Manager"
+      name: "Francoise Du Moulin"
+      person_id: "35150"
+    - role: "Assistant Stage Manager"
+      name: "Landon Herrick"
+      person_id: "64569"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert Gordon"
+      person_id: "pbp-robertgordon"
+      character: "Guest"
 box_office:
   source: null
   first_week: null
@@ -338,6 +415,7 @@ sources:
 | --- | --- |
 | Opened | 1928-10-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 34 |
 | Intermissions | 0 |
@@ -358,10 +436,15 @@ No pre-Broadway engagement recorded.
 | Cook's Assistant | Vernon Jones |
 | Covielle | J Edward Bromberg |
 | Dancer | J Blake Scott |
+| Dancer; Dancing Dervish | Jocelyn Gordon |
+| Dancer; Dancing Master | J Blake Scott |
 | Dancing Dervish | Glesca Marshall |
 | Dancing Dervish | Jocelyn Gordon |
 | Dancing Dervish | Lewis Leverett |
 | Dancing Dervish | Margaret Love |
+| Dancing Dervish; His Assistant | Landon Herrick |
+| Dancing Dervish; Second Lackey | Robert Ross |
+| Dancing Dervish; Tailor | Lewis Leverett |
 | Dorante, Comte De Chateau-Gaillard | Donald Cameron |
 | Dorimene | Mary Morris |
 | Fencing Master | Paul Leyssac |
@@ -371,6 +454,7 @@ No pre-Broadway engagement recorded.
 | Lucille Jourdain | Ria Mooney |
 | M. Jourdain | Egon Brecher |
 | Madame Jourdain | Alma Kruger |
+| Mufti | John Eldredge |
 | Music Master | John Eldredge |
 | Music Master's Pupil | Adele Schuyler |
 | Musician | Theodore Zarkevich |
@@ -384,12 +468,19 @@ No pre-Broadway engagement recorded.
 | Second Lackey | Robert Ross |
 | Slave | Ted Fetter |
 | Slave | Herbert Shapiro |
+| Unnamed role | Leona Roberts |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Guest | Robert Gordon | Replacement Performer |
 
 ## Music
 
@@ -401,18 +492,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eva LeGallienne |
 | director | Eva Le Gallienne |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Aline Bernstein |
+| Scenic Design | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Civic Repertory Theatre, Inc. |
 | business manager | Caroline King Drum |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -420,6 +515,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Francoise Du Moulin, Landon Herrick |
+| Stage Manager | Walter Tupper Jones |
 | assistant stage manager | Francoise Du Moulin |
 | stage manager | Walter Tupper Jones |
 
@@ -431,6 +528,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | F Anstey |
+| Dance Arrangements | J Blake Scott |
+| Manager | Caroline King Drum |
+| Music | Alfred C. Reynolds |
+| Music Master | John Eldredge |
+| Music Master's Pupil | Adele Schuyler |
+| Musician | Abraham Batken, Constantine Shevtchen, Paul Zamulenko, Peter Tcharkovsky, Theodore Zarkevich |
+| Writer | Molière |
 | assistant to aline bernstein | Irene Sharaff |
 | playwright | Molière |
 

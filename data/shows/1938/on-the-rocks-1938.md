@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-06-15"
-  closing: null
+  closing: "1938-12-03"
 counts:
   previews: null
   performances: 66
@@ -22,7 +22,7 @@ venues:
     - name: "Daly's 63rd Street Theatre"
       city: "New York"
       start: "1938-06-15"
-      end: null
+      end: "1938-12-03"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sir Arthur Chavender"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,14 +164,25 @@ people:
       role: "director (staging)"
       name: "Robert Ross"
       person_id: "94755"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Ross"
+      person_id: "94755"
     - department: "design"
       role: "scenic designer"
+      name: "Edwin J Schruers"
+      person_id: "28513"
+    - department: "design"
+      role: "Scenic Design"
       name: "Edwin J Schruers"
       person_id: "28513"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Federal Theatre Project of The WPA"
+      person_id: "pbp-federaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -201,7 +219,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -231,12 +248,13 @@ sources:
 | --- | --- |
 | Opened | 1938-06-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-12-03 |
 | Performances | 66 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Daly's 63rd Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -256,6 +274,7 @@ No pre-Broadway engagement recorded.
 | Mr. Glenmorrison | Donald Arbury |
 | Old Hipney | Harry Irvine |
 | Sir Arthur Chavender | Philip Bourneuf |
+| Sir Arthur Chavender | Philip Bourneuf |
 | Sir Broadfoot Basham | Lyster Chambers |
 | Sir Dexter Rightside | Edward Forbes |
 | Sir Jafna Pandranath | Mervin Williams |
@@ -270,6 +289,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -278,18 +301,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Ross |
 | director (staging) | Robert Ross |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Edwin J Schruers |
 | scenic designer | Edwin J Schruers |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Federal Theatre Project of The WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -304,6 +330,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | James R Ullman |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 | production supervisor | James R Ullman |
 
@@ -325,7 +353,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

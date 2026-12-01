@@ -389,6 +389,7 @@ Pleasures and Palaces is a musical with a book by Frank Loesser and Sam Spewack 
 | --- | --- |
 | Opened | 1965-03-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1965-04-10 |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -447,6 +448,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

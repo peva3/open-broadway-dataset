@@ -10,12 +10,12 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2013-03-23"
   opening: "2013-04-25"
   closing: "2015-01-04"
 counts:
   previews: null
-  performances: 0
+  performances: 709
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -199,7 +199,202 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Kyle Dean Massey"
+      person_id: "64261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Josh Kaufman"
+      person_id: "60310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ciara Renee"
+      person_id: "18245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ariana DeBose"
+      person_id: "6521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carly Hughes"
+      person_id: "14577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Sieber"
+      person_id: "18151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Rubinstein"
+      person_id: "58464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Dossett"
+      person_id: "57296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tovah Feldshuh"
+      person_id: "106033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Annie Potts"
+      person_id: "pbp-anniepotts"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Priscilla Lopez"
+      person_id: "90430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lucie Arnaz"
+      person_id: "69779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Player; “With You Hand Balancing; Á l’aveugle"
+      performer: "Gregory Arsenal"
+      person_id: "41947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Player; Bolero"
+      performer: "Lolita Costet"
+      person_id: "68444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Player; Head"
+      performer: "Colin Cunliffe"
+      person_id: "19308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Player; Peasant; The Manson Trio"
+      performer: "Andrew Fitch"
+      person_id: "4697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Player; Rolla Bolla"
+      performer: "Orion Griffiths"
+      person_id: "86140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Player; Noble"
+      performer: "Stephanie Pope"
+      person_id: "101163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Player; “With You Hand Balancing"
+      performer: "Philip Rosenberg"
+      person_id: "89833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Player; Bolero; Á l’aveugle"
+      performer: "Yannick Thomas"
+      person_id: "112230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Player; The Manson Trio"
+      performer: "Anthony Wayne"
+      person_id: "6280"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Berthe; Fastrada; Catherine"
+      performer: "Sabrina Harper"
+      person_id: "97741"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Brad Musgrove"
+      person_id: "12579"
+      covers: null
+      start: null
+      end: null
+    - character: "Pippin"
+      performer: "Erik Altemus"
+      person_id: "31333"
+      covers: null
+      start: null
+      end: null
+    - character: "Lewis; Charles"
+      performer: "Colin Cunliffe"
+      person_id: "19308"
+      covers: null
+      start: null
+      end: null
+    - character: "Leading Player"
+      performer: "Stephanie Pope"
+      person_id: "101163"
+      covers: null
+      start: null
+      end: null
+    - character: "Leading Player; Catherine; Fastrada"
+      performer: "Molly Tynes"
+      person_id: "81573"
+      covers: null
+      start: null
+      end: null
+    - character: "Catherine"
+      performer: "Bethany Moore"
+      person_id: "10361"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles"
+      performer: "Andrew Fitch"
+      person_id: "4697"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -223,6 +418,26 @@ people:
       role: "composer"
       name: "Stephen Schwartz"
       person_id: "101397"
+    - department: "music"
+      role: "Music Director"
+      name: "Charlie Alterman"
+      person_id: "17195"
+    - department: "music"
+      role: "Conductor"
+      name: "Charlie Alterman"
+      person_id: "17195"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Sonny Paladino"
+      person_id: "100565"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Joey Joseph"
+      person_id: "pbp-joeyjoseph"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
     - department: "direction"
       role: "assistant choreographer"
       name: "Brad Musgrove"
@@ -239,6 +454,30 @@ people:
       role: "assistant director"
       name: "Mia Walker"
       person_id: "78388"
+    - department: "direction"
+      role: "Director"
+      name: "Diane Paulus"
+      person_id: "23403"
+    - department: "direction"
+      role: "Choreography in the style of Bob Fosse by"
+      name: "Chet Walker"
+      person_id: "17577"
+    - department: "direction"
+      role: "Original choreography for \"Manson Trio\" by"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Nancy Harrington"
+      person_id: "83494"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Mia Walker"
+      person_id: "78388"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Brad Musgrove"
+      person_id: "12579"
     - department: "design"
       role: "associate lighting designer"
       name: "Anthony Pearson"
@@ -287,6 +526,58 @@ people:
       role: "scenic designer"
       name: "Scott Pask"
       person_id: "99036"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dominique Lemieux"
+      person_id: "23889"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Sound Design"
+      name: "Garth Helm"
+      person_id: "37664"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Nick Francone"
+      person_id: "84663"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jennifer Price Fick"
+      person_id: "54586"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jessica Worsnop"
+      person_id: "55214"
+    - department: "design"
+      role: "Costume Design Assistant"
+      name: "Jason Bishop"
+      person_id: "pbp-jasonbishop"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jonathan Spencer"
+      person_id: "59203"
   producers:
     - role: "producer (original)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -300,6 +591,132 @@ people:
     - role: "associate producer"
       name: "James L Simon"
       person_id: "51772"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Producer"
+      name: "Howard &amp; Janet Kagan"
+      person_id: "pbp-howardampjanetkagan"
+    - role: "Producer"
+      name: "Lisa Matlin"
+      person_id: "pbp-lisamatlin"
+    - role: "Producer"
+      name: "Kyodo Tokyo, Inc"
+      person_id: "pbp-kyodotokyoinc"
+    - role: "Producer"
+      name: "Allan S. Gordon"
+      person_id: "pbp-allansgordon"
+    - role: "Producer"
+      name: "Adam S. Gordon"
+      person_id: "pbp-adamsgordon"
+    - role: "Producer"
+      name: "Corey Brunish"
+      person_id: "pbp-coreybrunish"
+    - role: "Producer"
+      name: "Brisa Trinchero"
+      person_id: "pbp-brisatrinchero"
+    - role: "Producer"
+      name: "Tom Smedes"
+      person_id: "105618"
+    - role: "Producer"
+      name: "Peter Stern"
+      person_id: "89438"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "Norton Herrick"
+      person_id: "85547"
+    - role: "Producer"
+      name: "Allen Spivak"
+      person_id: "3817"
+    - role: "Producer"
+      name: "Rebecca Gold"
+      person_id: "91869"
+    - role: "Producer"
+      name: "Joshua Goodman"
+      person_id: "pbp-joshuagoodman"
+    - role: "Producer"
+      name: "Stephen E. McManus"
+      person_id: "pbp-stephenemcmanus"
+    - role: "Producer"
+      name: "David &amp; Jill Robbins"
+      person_id: "pbp-davidampjillrobbins"
+    - role: "Producer"
+      name: "Margie and Bryan Weingarten"
+      person_id: "pbp-margieandbryanweingarten"
+    - role: "Producer"
+      name: "Philip Hagemann"
+      person_id: "pbp-philiphagemann"
+    - role: "Producer"
+      name: "Murray Rosenthal"
+      person_id: "pbp-murrayrosenthal"
+    - role: "Producer"
+      name: "Jim Kierstead"
+      person_id: "pbp-jimkierstead"
+    - role: "Producer"
+      name: "Carlos Arana"
+      person_id: "pbp-carlosarana"
+    - role: "Producer"
+      name: "Myla Lerner"
+      person_id: "83100"
+    - role: "Producer"
+      name: "Hugh Hayes"
+      person_id: "pbp-hughhayes"
+    - role: "Producer"
+      name: "Jamie Cesa"
+      person_id: "pbp-jamiecesa"
+    - role: "Producer"
+      name: "Jonathan Reinis"
+      person_id: "59181"
+    - role: "Producer"
+      name: "Ben Feldman"
+      person_id: "pbp-benfeldman"
+    - role: "Producer"
+      name: "Sharon A. Carr"
+      person_id: "pbp-sharonacarr"
+    - role: "Producer"
+      name: "Patricia R. Klausner"
+      person_id: "pbp-patriciarklausner"
+    - role: "Producer"
+      name: "Tanninger Entertainment"
+      person_id: "pbp-tanningerentertainment"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Carl Moellenberg"
+      person_id: "pbp-carlmoellenberg"
+    - role: "Producer"
+      name: "Bruce Robert Harris"
+      person_id: "pbp-brucerobertharris"
+    - role: "Producer"
+      name: "Jack W. Batman"
+      person_id: "pbp-jackwbatman"
+    - role: "Producer"
+      name: "Infinity Theatre Company"
+      person_id: "pbp-infinitytheatrecompany"
+    - role: "Producer"
+      name: "Michael Rubenstein"
+      person_id: "pbp-michaelrubenstein"
+    - role: "Producer"
+      name: "Michael A. Alden"
+      person_id: "pbp-michaelaalden"
+    - role: "Producer"
+      name: "Dale Badway"
+      person_id: "pbp-dalebadway"
+    - role: "Producer"
+      name: "Ken Mahoney"
+      person_id: "pbp-kenmahoney"
+    - role: "Associate Producer"
+      name: "James L Simon"
+      person_id: "51772"
+    - role: "Executive Producer"
+      name: "Alecia Parker"
+      person_id: "2406"
   crew:
     - role: "stage manager"
       name: "Julie Baldauff"
@@ -310,6 +727,33 @@ people:
     - role: "assistant stage manager"
       name: "Stephen R Gruse"
       person_id: "101378"
+    - role: "Production Stage Manager"
+      name: "Nancy Harrington"
+      person_id: "83494"
+    - role: "Stage Manager"
+      name: "Julie Baldauff"
+      person_id: "61136"
+    - role: "Assistant Stage Manager"
+      name: "Stephen R Gruse"
+      person_id: "101378"
+    - role: "Production Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Production Stage Manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+    - role: "Production Stage Manager"
+      name: "Thomas J Gates"
+      person_id: "104552"
+    - role: "Stage Manager"
+      name: "Michael Danek"
+      person_id: "78580"
+    - role: "Assistant Stage Manager"
+      name: "Michael Ulreich"
+      person_id: "pbp-michaelulreich"
+    - role: "Assistant Stage Manager"
+      name: "Marian DeWitt"
+      person_id: "pbp-mariandewitt"
   orchestra:
     - instrument: "trumpet"
       performer: "Dave Trigg"
@@ -347,7 +791,203 @@ people:
       performer: "Steve Millhouse"
       person_id: "101557"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Charlie Alterman"
+      person_id: "17195"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Sonny Paladino"
+      person_id: "100565"
+      chair: null
+    - instrument: "Bass"
+      performer: "Steve Millhouse"
+      person_id: "101557"
+      chair: null
+    - instrument: "Cello"
+      performer: "Peter Sachon"
+      person_id: "89408"
+      chair: null
+    - instrument: "Drums"
+      performer: "Jared Schonig"
+      person_id: "53073"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Larry Saltzman"
+      person_id: "64790"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Sean Ritenauer"
+      person_id: "99170"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Edward Joffe"
+      person_id: "28024"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mike Davis"
+      person_id: "79583"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dave Trigg"
+      person_id: "21456"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Rick Dolan"
+      person_id: "93315"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Joey Joseph"
+      person_id: "pbp-joeyjoseph"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Kenneth Dybisz"
+      person_id: "pbp-kennethdybisz"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Fernando Dudka"
+      person_id: "pbp-fernandodudka"
+      character: "\"With You\" Hand Balancing; Player"
+    - role: "Replacement Performer"
+      name: "Florian Zumkehr"
+      person_id: "pbp-florianzumkehr"
+      character: "\"With You\" Hand Balancing; Player"
+    - role: "Replacement Performer"
+      name: "Kevin Armour"
+      person_id: "pbp-kevinarmour"
+      character: "\"With You\" Hand Balancing; Player"
+    - role: "Replacement Performer"
+      name: "Naël Jammal"
+      person_id: "pbp-naeljammal"
+      character: "\"With You\" Hand Balancing; Player"
+    - role: "Replacement Performer"
+      name: "Richard Maguire"
+      person_id: "pbp-richardmaguire"
+      character: "\"With You\" Hand Balancing; Player"
+    - role: "Replacement Performer"
+      name: "Viktoria Grimmy"
+      person_id: "107358"
+      character: "Bolero"
+    - role: "Replacement Performer"
+      name: "Kenneth Lindemann"
+      person_id: "pbp-kennethlindemann"
+      character: "Bolero; Player"
+    - role: "Replacement Performer"
+      name: "Lauren Joy Herley"
+      person_id: "pbp-laurenjoyherley"
+      character: "Bolero; Player"
+    - role: "Replacement Performer"
+      name: "Mirela Golinska Roche"
+      person_id: "pbp-mirelagolinskaroche"
+      character: "Bolero; Player"
+    - role: "Replacement Performer"
+      name: "Nicolas Jelmoni"
+      person_id: "pbp-nicolasjelmoni"
+      character: "Bolero; Player; Trapeze Special; Á l’aveugle"
+    - role: "Replacement Performer"
+      name: "Mike Schwitter"
+      person_id: "pbp-mikeschwitter"
+      character: "Lewis; Pippin"
+    - role: "Replacement Performer"
+      name: "Ariana DeBose"
+      person_id: "6521"
+      character: "Noble; Player; Leading Player"
+    - role: "Replacement Performer"
+      name: "Syndee Winters"
+      person_id: "pbp-syndeewinters"
+      character: "Noble; Player; Leading Player"
+    - role: "Replacement Performer"
+      name: "Aidan O'Shea"
+      person_id: "pbp-aidanoshea"
+      character: "Player"
+    - role: "Replacement Performer"
+      name: "Masha Terentieva"
+      person_id: "pbp-mashaterentieva"
+      character: "Player"
+    - role: "Replacement Performer"
+      name: "Michelle K. Guy"
+      person_id: "pbp-michellekguy"
+      character: "Player"
+    - role: "Replacement Performer"
+      name: "Mackenzie Bell"
+      person_id: "71204"
+      character: "Player; Berthe; Catherine; Fastrada"
+    - role: "Replacement Performer"
+      name: "Charlotte O'Sullivan"
+      person_id: "pbp-charlotteosullivan"
+      character: "Player; Bolero; Á l’aveugle"
+    - role: "Replacement Performer"
+      name: "Preston Jamieson"
+      person_id: "pbp-prestonjamieson"
+      character: "Player; Bolero; Á l’aveugle"
+    - role: "Replacement Performer"
+      name: "Kristen Beth Williams"
+      person_id: "64129"
+      character: "Player; Catherine"
+    - role: "Replacement Performer"
+      name: "Gabrielle McClinton"
+      person_id: "pbp-gabriellemcclinton"
+      character: "Player; Noble; Leading Player"
+    - role: "Replacement Performer"
+      name: "Dmitrious Bistrevsky"
+      person_id: "pbp-dmitriousbistrevsky"
+      character: "Player; Rolla Bolla"
+    - role: "Replacement Performer"
+      name: "Lara Seibert Young"
+      person_id: "pbp-laraseibertyoung"
+      character: "Player; Swing; Berthe; Fastrada; Leading Player"
+    - role: "Replacement Performer"
+      name: "Adam Roberts"
+      person_id: "pbp-adamroberts"
+      character: "Player; The Manson Trio"
+    - role: "Replacement Performer"
+      name: "Kelsey Jamieson"
+      person_id: "pbp-kelseyjamieson"
+      character: "Player; Á l’aveugle"
+    - role: "Replacement Performer"
+      name: "Kristin Allen"
+      person_id: "pbp-kristinallen"
+      character: "Player; Á l’aveugle"
+    - role: "Replacement Performer"
+      name: "Sascha Bachmann"
+      person_id: "pbp-saschabachmann"
+      character: "Player; “With You Hand Balancing"
+    - role: "Replacement Performer"
+      name: "Kai Johnson-Peady"
+      person_id: "pbp-kaijohnsonpeady"
+      character: "Rolla Bolla; Player"
+    - role: "Replacement Performer"
+      name: "Erica Mansfield"
+      person_id: "31305"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Ashley Yeater"
+      person_id: "7496"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Sam Lips"
+      person_id: "98144"
+      character: "Swing; Lewis; Pippin"
+    - role: "Replacement Performer"
+      name: "Billy Harrigan Tighe"
+      person_id: "pbp-billyharrigantighe"
+      character: "Swing; Lewis; Pippin"
+    - role: "Replacement Performer"
+      name: "Eli Tokash"
+      person_id: "pbp-elitokash"
+      character: "Theo"
+    - role: "Replacement Performer"
+      name: "Luke Kolbe Mannikus"
+      person_id: "pbp-lukekolbemannikus"
+      character: "Theo"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2013-03-24"
@@ -996,11 +1636,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1039,9 +1677,10 @@ Ben Vereen and Patina Miller won Tony Awards for their portrayals of the Leading
 | Field | Value |
 | --- | --- |
 | Opened | 2013-04-25 |
-| Previewed from | — |
+| Previewed from | 2013-03-23 |
+| Previews | unknown |
 | Closed | 2015-01-04 |
-| Performances | unknown |
+| Performances | 709 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
@@ -1075,21 +1714,94 @@ No pre-Broadway engagement recorded.
 | Player | Olga Karmansky |
 | Player | Orion Griffiths |
 | Player | Philip Rosenberg |
+| Player; Bolero | Lolita Costet |
+| Player; Bolero; Á l’aveugle | Yannick Thomas |
+| Player; Head | Colin Cunliffe |
+| Player; Noble | Stephanie Pope |
+| Player; Peasant; The Manson Trio | Andrew Fitch |
+| Player; Rolla Bolla | Orion Griffiths |
+| Player; The Manson Trio | Anthony Wayne |
+| Player; “With You Hand Balancing | Philip Rosenberg |
+| Player; “With You Hand Balancing; Á l’aveugle | Gregory Arsenal |
 | The Noble | Stephanie Pope |
 | The Peasant | Andrew Fitch |
 | Theo | Andrew Cekala |
 | Theo | Ashton Woerz |
+| Unnamed role | Tovah Feldshuh |
+| Unnamed role | Carly Hughes |
+| Unnamed role | Christopher Sieber |
+| Unnamed role | Ciara Renee |
+| Unnamed role | John Dossett |
+| Unnamed role | John Rubinstein |
+| Unnamed role | Josh Kaufman |
+| Unnamed role | Kyle Dean Massey |
+| Unnamed role | Ariana DeBose |
+| Unnamed role | Lucie Arnaz |
+| Unnamed role | Priscilla Lopez |
+| Unnamed role | Annie Potts |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Catherine | Bethany Moore | Understudy/Swing |
+| Charles | Andrew Fitch | Understudy/Swing |
+| Leading Player | Stephanie Pope | Understudy/Swing |
+| Leading Player; Catherine; Fastrada | Molly Tynes | Understudy/Swing |
+| Lewis; Charles | Colin Cunliffe | Understudy/Swing |
+| Pippin | Erik Altemus | Understudy/Swing |
+| Swing | Brad Musgrove | Understudy/Swing |
+| Swing; Berthe; Fastrada; Catherine | Sabrina Harper | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "With You" Hand Balancing; Player | Fernando Dudka | Replacement Performer |
+| "With You" Hand Balancing; Player | Florian Zumkehr | Replacement Performer |
+| "With You" Hand Balancing; Player | Kevin Armour | Replacement Performer |
+| "With You" Hand Balancing; Player | Naël Jammal | Replacement Performer |
+| "With You" Hand Balancing; Player | Richard Maguire | Replacement Performer |
+| Bolero | Viktoria Grimmy | Replacement Performer |
+| Bolero; Player | Kenneth Lindemann | Replacement Performer |
+| Bolero; Player | Lauren Joy Herley | Replacement Performer |
+| Bolero; Player | Mirela Golinska Roche | Replacement Performer |
+| Bolero; Player; Trapeze Special; Á l’aveugle | Nicolas Jelmoni | Replacement Performer |
+| Lewis; Pippin | Mike Schwitter | Replacement Performer |
+| Noble; Player; Leading Player | Ariana DeBose | Replacement Performer |
+| Noble; Player; Leading Player | Syndee Winters | Replacement Performer |
+| Player | Aidan O'Shea | Replacement Performer |
+| Player | Masha Terentieva | Replacement Performer |
+| Player | Michelle K. Guy | Replacement Performer |
+| Player; Berthe; Catherine; Fastrada | Mackenzie Bell | Replacement Performer |
+| Player; Bolero; Á l’aveugle | Charlotte O'Sullivan | Replacement Performer |
+| Player; Bolero; Á l’aveugle | Preston Jamieson | Replacement Performer |
+| Player; Catherine | Kristen Beth Williams | Replacement Performer |
+| Player; Noble; Leading Player | Gabrielle McClinton | Replacement Performer |
+| Player; Rolla Bolla | Dmitrious Bistrevsky | Replacement Performer |
+| Player; Swing; Berthe; Fastrada; Leading Player | Lara Seibert Young | Replacement Performer |
+| Player; The Manson Trio | Adam Roberts | Replacement Performer |
+| Player; Á l’aveugle | Kelsey Jamieson | Replacement Performer |
+| Player; Á l’aveugle | Kristin Allen | Replacement Performer |
+| Player; “With You Hand Balancing | Sascha Bachmann | Replacement Performer |
+| Rolla Bolla; Player | Kai Johnson-Peady | Replacement Performer |
+| Swing | Erica Mansfield | Replacement Performer |
+| Swing | Ashley Yeater | Replacement Performer |
+| Swing; Lewis; Pippin | Sam Lips | Replacement Performer |
+| Swing; Lewis; Pippin | Billy Harrigan Tighe | Replacement Performer |
+| Theo | Eli Tokash | Replacement Performer |
+| Theo | Luke Kolbe Mannikus | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Joey Joseph, Sonny Paladino |
+| Conductor | Charlie Alterman |
+| Music Director | Charlie Alterman |
+| Orchestrations | Larry Hochman |
 | associate conductor | Sonny Paladino |
 | composer | Stephen Schwartz |
 | conductor | Charlie Alterman |
@@ -1100,6 +1812,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Brad Musgrove |
+| Assistant Director | Mia Walker |
+| Associate Director | Nancy Harrington |
+| Choreography in the style of Bob Fosse by | Chet Walker |
+| Director | Diane Paulus |
+| Original choreography for "Manson Trio" by | Bob Fosse |
 | assistant choreographer | Brad Musgrove |
 | assistant director | Mia Walker |
 | choreographer (in the style of bob fosse) | Chet Walker |
@@ -1109,6 +1827,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Jessica Worsnop |
+| Assistant Lighting Designer | Jonathan Spencer |
+| Assistant Scenic Designer | Jennifer Price Fick, Nick Francone |
+| Associate Lighting Designer | Anthony Pearson |
+| Associate Scenic Designer | Jeffrey Hinchee |
+| Associate Sound Designer | Drew Levy |
+| Costume Design | Dominique Lemieux |
+| Costume Design Assistant | Jason Bishop |
+| Lighting Design | Kenneth Posner |
+| Scenic Design | Scott Pask |
+| Sound Design | Garth Helm, Jonathan Deans |
 | assistant costume designer | Jessica Worsnop |
 | assistant lighting designer | Jonathan Spencer |
 | assistant scenic designer | Jennifer Price Fick |
@@ -1126,6 +1855,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | James L Simon |
+| Casting | Benton Whitley, Duncan Stewart |
+| Company Manager | Daniel Hoyos, Jeff Klein |
+| Executive Producer | Alecia Parker |
+| General Manager | BJ Holt |
+| General Press Representative | Aperture Public Relations |
+| Marketing Strategy | Clint Bond Jr., Jared Fine, Ken Sperr |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Heath Schwartz |
+| Producer | Adam S. Gordon, Allan S. Gordon, Allen Spivak, Barry &amp; Fran Weissler, Ben Feldman, Brisa Trinchero, Broadway+Across+America, Bruce Robert Harris, Carl Moellenberg, Carlos Arana, Corey Brunish, Dale Badway, David &amp; Jill Robbins, Howard &amp; Janet Kagan, Hugh Hayes, Independent Presenters Network, Infinity Theatre Company, Jack W. Batman, Jamie Cesa, Jim Kierstead, Jonathan Reinis, Joshua Goodman, Ken Mahoney, Kyodo Tokyo, Inc, Lisa Matlin, Margie and Bryan Weingarten, Michael A. Alden, Michael Rubenstein, Murray Rosenthal, Myla Lerner, Norton Herrick, Patricia R. Klausner, Peter Stern, Philip Hagemann, Rebecca Gold, Sharon A. Carr, Stephen E. McManus, Tanninger Entertainment, Tom Smedes, Wendy Federman |
 | advertising | Inc. Spotco |
 | associate producer | James L Simon |
 | casting | Benton Whitley |
@@ -1140,6 +1879,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Marian DeWitt, Michael Ulreich, Stephen R Gruse |
+| Production Stage Manager | Michael J Passaro, Nancy Harrington, Pat Sosnow, Thomas J Gates |
+| Stage Manager | Julie Baldauff, Michael Danek |
 | assistant stage manager | Stephen R Gruse |
 | production stage manager | Nancy Harrington |
 | stage manager | Julie Baldauff |
@@ -1148,6 +1890,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Steve Millhouse |
+| Cello | Peter Sachon |
+| Drums | Jared Schonig |
+| Guitar | Larry Saltzman |
+| Keyboard | Charlie Alterman, Joey Joseph, Sonny Paladino |
+| Keyboard Programmer | Randy Cohen |
+| Percussion | Sean Ritenauer |
+| Reeds | Edward Joffe, Kenneth Dybisz, Rick Heckman |
+| Trombone | Mike Davis |
+| Trumpet | Dave Trigg |
+| Violin/Viola | Rick Dolan |
 | bass | Steve Millhouse |
 | cello | Peter Sachon |
 | drums | Jared Schonig |
@@ -1162,6 +1915,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| "Spread a Little Sunshine" dance arrangement by | Zane Mark |
+| Assistant Dance Captain | Philip Rosenberg |
+| Associate Fire Specialist | Aaron Waitz |
+| Book | Roger O Hirson |
+| Circus Creation | Gypsy Snider |
+| Dance Captain | Brad Musgrove, Philip Rosenberg |
+| Design Supervisor | Edward Pierce |
+| Dialect Coach | Nancy Houfek |
+| Fire Effects | Chic Silber |
+| Flying Effects | ZFX, Inc. |
+| Illusions | Paul Kieve |
+| Matthew James Thomas is appearing with the permission of | Actors' Equity Association |
+| Music & Lyrics | Stephen Schwartz |
+| Music Coordinator | John Miller |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Paul Holderbaum |
+| Music Supervision and Arrangements | Nadia DiGiallonardo |
+| Original Production | American Repertory Theater |
+| Production Photography | Joan Marcus |
+| Technical Supervisor | Jake Bell |
+| Website Design | ARTHOUSE |
 | assistant dance captain | Philip Rosenberg |
 | bookwriter | Roger O Hirson |
 | circus creator | Gypsy Snider |
@@ -1225,12 +1998,9 @@ Widowed farm-owner Catherine finds him on the street, and is genuinely attracted
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -93,7 +93,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Bernard Laroque; Emile Carpeau; Gustave Kummer; Joseph Pillet; Pierre"
+      performer: "Curt Conway"
+      person_id: "20105"
+      covers: null
+      start: null
+      end: null
+    - character: "Howard Trapp"
+      performer: "Richard Everhart"
+      person_id: "92699"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -101,8 +113,24 @@ people:
       role: "director"
       name: "William Gaskill"
       person_id: "110665"
+    - department: "direction"
+      role: "Director"
+      name: "William Gaskill"
+      person_id: "110665"
     - department: "design"
       role: "costume designer"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Costume Design"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Lighting Design"
       name: "Wolfgang Roth"
       person_id: "112085"
   producers:
@@ -115,11 +143,32 @@ people:
     - role: "associate producer"
       name: "Morton Segal"
       person_id: "81947"
+    - role: "Producer"
+      name: "Alton Wilkes"
+      person_id: "4063"
+    - role: "Producer"
+      name: "Joe Manchester"
+      person_id: "pbp-joemanchester"
+    - role: "Associate Producer"
+      name: "Morton Segal"
+      person_id: "81947"
+    - role: "Associate Producer"
+      name: "Barbara Griner"
+      person_id: "pbp-barbaragriner"
   crew:
     - role: "production stage manager"
       name: "George Mully"
       person_id: "39164"
     - role: "assistant stage manager"
+      name: "Richard Everhart"
+      person_id: "92699"
+    - role: "Production Stage Manager"
+      name: "George Mully"
+      person_id: "39164"
+    - role: "Assistant Stage Manager"
+      name: "Harvey L. Bilker"
+      person_id: "pbp-harveylbilker"
+    - role: "Assistant Stage Manager"
       name: "Richard Everhart"
       person_id: "92699"
   orchestra: []
@@ -153,12 +202,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -185,6 +232,7 @@ sources:
 | --- | --- |
 | Opened | 1960-02-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-03-05 |
 | Performances | 39 |
 | Intermissions | 0 |
@@ -214,7 +262,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernard Laroque; Emile Carpeau; Gustave Kummer; Joseph Pillet; Pierre | Curt Conway | Understudy/Swing |
+| Howard Trapp | Richard Everhart | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -224,18 +279,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Gaskill |
 | director | William Gaskill |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Wolfgang Roth |
+| Lighting Design | Wolfgang Roth |
+| Scenic Design | Wolfgang Roth |
 | costume designer | Wolfgang Roth |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Associate Producer | Barbara Griner, Morton Segal |
+| Company Manager | Max Gendel |
+| General Manager | Morris Jacobs |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | David Powers, Lila Glaser King, Ted Goldsmith |
+| Producer | Alton Wilkes, Joe Manchester |
 | advertising | Ingram Ash |
 | associate producer | Morton Segal |
 | company manager | Max Gendel |
@@ -249,6 +315,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Harvey L. Bilker, Richard Everhart |
+| Production Stage Manager | George Mully |
 | assistant stage manager | Richard Everhart |
 | production stage manager | George Mully |
 
@@ -260,6 +328,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Wolfgang Roth | Richard Mason |
+| Based on a novel by | Friedrich Duerrenmatt |
+| Photographer | Lester Pfeffer |
+| Produced in association with | Emil Coleman |
+| Writer | James Yaffe |
 | assistant to wolfgang roth | Richard Mason |
 | playwright | James Yaffe |
 | production photographer | Lester Pfeffer |
@@ -284,7 +357,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -292,7 +364,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-03-17"
-  closing: null
+  closing: "1930-03-31"
 counts:
   previews: null
   performances: 8
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1930-03-17"
-      end: null
+      end: "1930-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Gentleman; Lieutenant of the Tower"
+      performer: "Milton Parsons"
+      person_id: "80117"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,8 +115,15 @@ people:
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
       person_id: "44489"
+    - department: "direction"
+      role: "Staging"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
   producers:
     - role: "producer"
+      name: "W P Tanner"
+      person_id: "108566"
+    - role: "Producer"
       name: "W P Tanner"
       person_id: "108566"
   crew: []
@@ -148,7 +162,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -170,7 +183,7 @@ sources:
 
 # The Royal Virgin
 
-*Original play · opened 17 March 1930 at the Booth Theatre (Broadway), New York*
+*Original play · opened 17 March 1930 at the Booth Theatre, New York*
 
 ## Run
 
@@ -178,12 +191,13 @@ sources:
 | --- | --- |
 | Opened | 1930-03-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-03-31 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -193,6 +207,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Gentleman; Lieutenant of the Tower | Milton Parsons |
 | A Gentlewoman | Marcia Hanan |
 | A Gentlewoman | Nancy DeSilva |
 | Elizabeth | Thais Lawton |
@@ -210,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +237,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harry Wagstaff Gribble |
 | director (staging) | Harry Wagstaff Gribble |
 
 ## Design
@@ -228,6 +248,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | W P Tanner |
 | producer | W P Tanner |
 
 ## Stage Crew
@@ -242,6 +263,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harry Wagstaff Gribble |
 | playwright | Harry Wagstaff Gribble |
 
 ## Box Office
@@ -262,7 +284,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

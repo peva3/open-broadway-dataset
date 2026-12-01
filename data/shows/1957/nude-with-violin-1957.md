@@ -136,6 +136,10 @@ people:
       role: "director"
       name: "Noel Coward"
       person_id: "85087"
+    - department: "direction"
+      role: "Director"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "design"
       role: "costume designer"
       name: "Frank Thompson"
@@ -148,8 +152,25 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Thompson"
+      person_id: "36014"
   producers:
     - role: "producer"
+      name: "Charles Russell"
+      person_id: "16923"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
+    - role: "Producer"
+      name: "Lance Hamilton"
+      person_id: "pbp-lancehamilton"
+    - role: "Producer"
       name: "Charles Russell"
       person_id: "16923"
   crew:
@@ -159,6 +180,12 @@ people:
     - role: "production stage manager"
       name: "Keene Curtis"
       person_id: "62943"
+    - role: "Production Stage Manager"
+      name: "Keene Curtis"
+      person_id: "62943"
+    - role: "Assistant Stage Manager"
+      name: "John Dutra"
+      person_id: "57333"
   orchestra: []
   replacements: []
 box_office:
@@ -191,7 +218,7 @@ awards:
     result: "nominated"
     recipient: "Oliver Smith"
     recipient_type: "person"
-    person_id: null
+    person_id: "85993"
     productions:
       - "Brigadoon"
       - "Carousel"
@@ -257,6 +284,7 @@ Its original London production, opening on 7 November 1956, was successful, runn
 | --- | --- |
 | Opened | 1957-11-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-02-08 |
 | Performances | 80 |
 | Intermissions | 0 |
@@ -293,6 +321,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -301,12 +333,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Noel Coward |
 | director | Noel Coward |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Lighting Design | Peggy Clark |
 | costume designer | Frank Thompson |
 | lighting designer | Peggy Clark |
 | production designer | Oliver Smith |
@@ -315,6 +350,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager for Lance Hamilton and Charles Russell | Richard Skinner |
+| General Manager for Lance Hamilton and Charles Russell | C Edwin Knill |
+| General Manager for The Playwrights\' Company | Victor Samrock |
+| Press Assistant | Mae Lyons |
+| Press Associate | John L Toohey, Reginald Denenholz, Walter Alford |
+| Press Representative | William Fields |
+| Producer | Charles Russell, Lance Hamilton, The Playwrights' Company |
 | press assistant | Mae Lyons |
 | press associate | John L Toohey |
 | press representative | William Fields |
@@ -324,6 +366,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Dutra |
+| Production Stage Manager | Keene Curtis |
 | assistant stage manager | John Dutra |
 | production stage manager | Keene Curtis |
 
@@ -335,6 +379,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Design | Oliver Smith |
+| Writer | Noel Coward |
 | assistant to oliver smith | Robert O'Hearn |
 | playwright | Noel Coward |
 | production assistant | Edward H Davis |

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1945-11-14"
       end: "1947-09-13"
@@ -149,6 +149,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Edith Atwater"
+      person_id: "26998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kay Johnson"
+      person_id: "62841"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,6 +171,14 @@ people:
       role: "director (staging)"
       name: "Bretaigne Windust"
       person_id: "12773"
+    - department: "direction"
+      role: "Staging"
+      name: "Bretaigne Windust"
+      person_id: "12773"
+    - department: "direction"
+      role: "General Stage Director"
+      name: "Walter Wagner"
+      person_id: "109352"
     - department: "design"
       role: "costume designer"
       name: "Emeline C Roche"
@@ -165,8 +187,19 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
   producers:
     - role: "producer"
+      name: "Leland Hayward"
+      person_id: "65886"
+    - role: "Producer"
       name: "Leland Hayward"
       person_id: "65886"
   crew:
@@ -176,6 +209,12 @@ people:
     - role: "stage manager"
       name: "Victor Sutherland"
       person_id: "107249"
+    - role: "Stage Manager"
+      name: "Victor Sutherland"
+      person_id: "107249"
+    - role: "Assistant Stage Manager"
+      name: "Howard Graham"
+      person_id: "47418"
   orchestra: []
   replacements: []
 box_office:
@@ -234,7 +273,7 @@ sources:
 
 # State of the Union
 
-*Original play · opened 14 November 1945 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 14 November 1945 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -246,11 +285,12 @@ State of the Union is a play by American playwrights Russel Crouse and Howard Li
 | --- | --- |
 | Opened | 1945-11-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-09-13 |
 | Performances | 765 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -276,6 +316,8 @@ No pre-Broadway engagement recorded.
 | Spike McManus | Myron McCormick |
 | Stevens | John Rowe |
 | Swenson | Fred Ayers Cotton |
+| Unnamed role | Edith Atwater |
+| Unnamed role | Kay Johnson |
 | Waiter | Robert Toms |
 | William Hardy | Victor Sutherland |
 
@@ -285,6 +327,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -293,12 +339,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Stage Director | Walter Wagner |
+| Staging | Bretaigne Windust |
 | director (staging) | Bretaigne Windust |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Scenic Design | Raymond Sovey |
 | costume designer | Emeline C Roche |
 | scenic designer | Raymond Sovey |
 
@@ -306,6 +356,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Herman Bernstein |
+| Press Representative | Leo Freedman, Richard Maney, Ted Goldsmith |
+| Producer | Leland Hayward |
 | general manager | Herman Bernstein |
 | press representative | Richard Maney |
 | producer | Leland Hayward |
@@ -314,6 +367,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Howard Graham |
+| Stage Manager | Victor Sutherland |
 | assistant stage manager | Howard Graham |
 | stage manager | Victor Sutherland |
 
@@ -325,6 +380,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Gowns | Hattie Carnegie |
+| Writer | Howard Lindsay, Russel Crouse |
 | playwright | Howard Lindsay |
 | theatre owner / operator | Howard Lindsay |
 

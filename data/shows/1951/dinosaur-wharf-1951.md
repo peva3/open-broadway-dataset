@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Brodie; Second Thug"
+      performer: "John Marley"
+      person_id: "58062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Swanson; John"
+      performer: "Stuart McIntosh"
+      person_id: "101853"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,13 +157,27 @@ people:
       role: "director"
       name: "Terese Hayden"
       person_id: "103463"
+    - department: "direction"
+      role: "Director"
+      name: "Terese Hayden"
+      person_id: "103463"
     - department: "design"
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+  producers:
+    - role: "Producer"
+      name: "Terese Hayden"
+      person_id: "103463"
   crew:
     - role: "production stage manager"
+      name: "Burry Fredrik"
+      person_id: "13535"
+    - role: "Production Stage Manager"
       name: "Burry Fredrik"
       person_id: "13535"
   orchestra: []
@@ -215,6 +243,7 @@ sources:
 | --- | --- |
 | Opened | 1951-11-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-11-10 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -231,12 +260,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Boy | Salvatore Mineo |
+| Capt. Swanson; John | Stuart McIntosh |
 | Charlie | James Gregory |
 | Chris | Richard Venture |
 | Clancy | Barnard Hughes |
 | John | Stuart McIntosh |
 | Mike | Thomas Russino |
 | Mr. Brodie | John Marley |
+| Mr. Brodie; Second Thug | John Marley |
 | Mr. Sherman | Gregory Robbins |
 | Paula | Lois Wheeler |
 | Pop | Harrison Dowd |
@@ -252,6 +283,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -260,22 +295,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Terese Hayden |
 | director | Terese Hayden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Samuel Leve |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Ingram Ash |
+| General Manager | Al Goldin |
+| Press Representative | David Tebet, Willard Keefe |
+| Producer | Terese Hayden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Burry Fredrik |
 | production stage manager | Burry Fredrik |
 
 ## Orchestra
@@ -286,6 +329,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Joel Wyman |
 | playwright | Joel Wyman |
 
 ## Box Office

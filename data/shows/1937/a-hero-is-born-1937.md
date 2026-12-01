@@ -548,6 +548,328 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Courier from the Duke of Kinbabbles; Gossiping Guest; Ladies and Gentlemen and Servants of the Court"
+      performer: "Alfredo Allegro"
+      person_id: "3088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest; The Fairy of the Sword"
+      performer: "Eleanora Barrie"
+      person_id: "29208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest; Ladies and Gentlemen and Servants of the Court; The Blue Fairy"
+      performer: "Eleanor Benedikt"
+      person_id: "28980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ladies and Gentlemen and Servants of the Court; Other Guest; The Purple Fairy"
+      performer: "Elizabeth Bilencova"
+      person_id: "29500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest; Ladies and Gentlemen and Servants of the Court; The Armored Fairy"
+      performer: "Ione Bright"
+      person_id: "48328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Young Buck; Gossiping Guest"
+      performer: "Ronald Brogan"
+      person_id: "95729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Gentleman of Uncertain Age; William"
+      performer: "Walter Burke"
+      person_id: "108960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest; Ladies and Gentlemen and Servants of the Court; Other Guest; The Rainbow Fairy"
+      performer: "Camelia Campbell"
+      person_id: "14033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonio; Gossiping Guest; Ladies and Gentlemen and Servants of the Court"
+      performer: "John Christian"
+      person_id: "57118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Servant; Gossiping Guest; Ladies and Gentlemen and Servants of the Court"
+      performer: "Delancey Cleveland"
+      person_id: "22829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Unexpected Vistior; First Under Cook"
+      performer: "James Coyle"
+      person_id: "51368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Servitor; Gaston's Waiter; Gossiping Guest"
+      performer: "Louis Cruger"
+      person_id: "69030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Gourmet; Gossiping Guest"
+      performer: "Muni Diamond"
+      person_id: "82877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfredo; Gossiping Guest; Second Young Buck"
+      performer: "Jack Egan"
+      person_id: "50222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gaston; Singing Escort"
+      performer: "John Farman"
+      person_id: "57432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Guest Who Loves Dancing; Ladies and Gentlemen and Servants of the Court; The Gray Fairy"
+      performer: "Elinor Flynn"
+      person_id: "29341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Prankster; Another Servitor"
+      performer: "Tom Greenway"
+      person_id: "105418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Servant; Gossiping Guest; Ladies and Gentlemen and Servants of the Court"
+      performer: "Anthony Grey"
+      person_id: "6174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Inebriated Patron; Lord Chief Justice"
+      performer: "Charles Henderson"
+      person_id: "16465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest; Son"
+      performer: "Paul Jacchia"
+      person_id: "87717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest; Ladies and Gentlemen and Servants of the Court; The Silver Fairy"
+      performer: "Jane Jonson"
+      person_id: "52635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gaston's Waiter; Gossiping Guest; Second Under Cook"
+      performer: "Clarence Kane"
+      person_id: "18628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest; Ladies and Gentlemen and Servants of the Court"
+      performer: "Toccoa Lauder"
+      person_id: "105204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest; Ladies and Gentlemen and Servants of the Court"
+      performer: "Seymour Malmude"
+      person_id: "99382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Guest; The Fairy of Flame"
+      performer: "Isabel Marlyn"
+      person_id: "48921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Servitor; Ladies and Gentlemen and Servants of the Court"
+      performer: "John McCormack"
+      person_id: "58102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Servitor; Ladies and Gentlemen and Servants of the Court; Other Guest"
+      performer: "Lewis McMichael"
+      person_id: "67041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Retainer of Baron Grouchogg; Ladies and Gentlemen and Servants of the Court; Other Guest"
+      performer: "John McNulty"
+      person_id: "58132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Footman; Ladies and Gentlemen and Servants of the Court"
+      performer: "Albert McWilliams"
+      person_id: "2170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lady Who Does; Gossiping Guest; The White Fairy"
+      performer: "Beatrice Olson"
+      person_id: "8858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Visitor's Brother; Zoroaster"
+      performer: "William Phelps"
+      person_id: "111311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Kinbabbles; Ladies and Gentlemen and Servants of the Court; Nicolo"
+      performer: "David Resnikoff"
+      person_id: "22198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest; Ladies and Gentlemen and Servants of the Court"
+      performer: "Ethel Reynolds"
+      person_id: "32173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Royal Nurse; Gossiping Guest; Ladies and Gentlemen and Servants of the Court"
+      performer: "Frances Ritchie"
+      person_id: "34800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest; Ladies and Gentlemen and Servants of the Court; The Bubble Fairy"
+      performer: "Mary Roth"
+      person_id: "76232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest; Paterfamilias"
+      performer: "Charles MacLean Savage"
+      person_id: "16676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Servitor; Gossiping Guest; Ladies and Gentlemen and Servants of the Court"
+      performer: "Jack Shipman"
+      person_id: "50653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest; Ladies and Gentlemen and Servants of the Court"
+      performer: "Lillian Shrewsbury"
+      person_id: "67543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Cook; Gaston's Waiter; Gossiping Guest"
+      performer: "Raymond Southwick"
+      person_id: "91801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest; Ladies and Gentlemen and Servants of the Court"
+      performer: "Sylvia St John"
+      person_id: "102725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mater Familiar; The Fairy of Le Rouge et Noir"
+      performer: "Lillian Steele"
+      person_id: "67555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Herald; Gossiping Guest"
+      performer: "Donald Stewart"
+      person_id: "24379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest; Ladies and Gentlemen and Servants of the Court; The Star Fairy"
+      performer: "Louise Swanson"
+      person_id: "69634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gourmet's Crony; Other Guest"
+      performer: "Sidney Williams"
+      person_id: "100193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Royal Nurse; Gossiping Guest"
+      performer: "Agnes Williams"
+      person_id: "1394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daughter; Gossiping Guest; The Golden Fairy"
+      performer: "Jennie Wren"
+      person_id: "54493"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -560,8 +882,20 @@ people:
       role: "orchestrator"
       name: "Alexander Saron"
       person_id: "2693"
+    - department: "music"
+      role: "Musical Director"
+      name: "Alexander Saron"
+      person_id: "2693"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Alexander Saron"
+      person_id: "2693"
     - department: "direction"
       role: "director (staging)"
+      name: "Agnes Morgan"
+      person_id: "1355"
+    - department: "direction"
+      role: "Staging"
       name: "Agnes Morgan"
       person_id: "1355"
     - department: "design"
@@ -572,10 +906,21 @@ people:
       role: "scenic designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alexander Jones"
+      person_id: "2645"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Federal Theatre Project of The WPA"
+      person_id: "pbp-federaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -641,6 +986,7 @@ sources:
 | --- | --- |
 | Opened | 1937-10-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-11-27 |
 | Performances | 50 |
 | Intermissions | 1 |
@@ -656,26 +1002,53 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Courier from the Duke of Kinbabbles; Gossiping Guest; Ladies and Gentlemen and Servants of the Court | Alfredo Allegro |
+| A Footman; Ladies and Gentlemen and Servants of the Court | Albert McWilliams |
+| A Gentleman of Uncertain Age; William | Walter Burke |
 | A Gentleman Who Should Know Better | George Probert |
+| A Gourmet; Gossiping Guest | Muni Diamond |
 | A Guest Who Loves Dancing | Elinor Flynn |
+| A Guest Who Loves Dancing; Ladies and Gentlemen and Servants of the Court; The Gray Fairy | Elinor Flynn |
+| A Herald; Gossiping Guest | Donald Stewart |
+| A Lady Who Does; Gossiping Guest; The White Fairy | Beatrice Olson |
 | A Manservant | Peter Byrne |
 | A Prankster | David Enton |
+| A Prankster; Another Servitor | Tom Greenway |
 | A Retainer of Baron Grouchogg | John McNulty |
+| A Retainer of Baron Grouchogg; Ladies and Gentlemen and Servants of the Court; Other Guest | John McNulty |
 | A Royal Nurse | Agnes Williams |
 | A Royal Nurse | Frances Ritchie |
+| A Royal Nurse; Gossiping Guest | Agnes Williams |
+| A Royal Nurse; Gossiping Guest; Ladies and Gentlemen and Servants of the Court | Frances Ritchie |
 | A Servant | Delancey Cleveland |
+| A Servant; Gossiping Guest; Ladies and Gentlemen and Servants of the Court | Delancey Cleveland |
 | Alfredo | Jack Egan |
+| Alfredo; Gossiping Guest; Second Young Buck | Jack Egan |
 | An Inebriated Patron | Charles Henderson |
+| An Inebriated Patron; Lord Chief Justice | Charles Henderson |
+| An Unexpected Vistior; First Under Cook | James Coyle |
+| Another Servant; Gossiping Guest; Ladies and Gentlemen and Servants of the Court | Anthony Grey |
 | Another Servitor | Tom Greenway |
 | Another Servitor | John McCormack |
 | Another Servitor | Lewis McMichael |
+| Another Servitor; Gaston's Waiter; Gossiping Guest | Louis Cruger |
+| Another Servitor; Gossiping Guest; Ladies and Gentlemen and Servants of the Court | Jack Shipman |
+| Another Servitor; Ladies and Gentlemen and Servants of the Court | John McCormack |
+| Another Servitor; Ladies and Gentlemen and Servants of the Court; Other Guest | Lewis McMichael |
+| Antonio; Gossiping Guest; Ladies and Gentlemen and Servants of the Court | John Christian |
 | Baron Grouchogg | Doan Borup |
+| Chief Cook; Gaston's Waiter; Gossiping Guest | Raymond Southwick |
 | Chief Steward | Edward Forbes |
 | Count Piffledown | Robert Bruce |
+| Daughter; Gossiping Guest; The Golden Fairy | Jennie Wren |
 | Duchess of Kinbabbles | Mary Berkeley |
+| Duke of Kinbabbles; Ladies and Gentlemen and Servants of the Court; Nicolo | David Resnikoff |
 | First Under Cook | James Coyle |
+| First Young Buck; Gossiping Guest | Ronald Brogan |
 | Gaston's Chef | Clay Cody |
 | Gaston's Waiter | Raymond Southwick |
+| Gaston's Waiter; Gossiping Guest; Second Under Cook | Clarence Kane |
+| Gaston; Singing Escort | John Farman |
 | Gossiping Guest | Sylvia St John |
 | Gossiping Guest | Toccoa Lauder |
 | Gossiping Guest | Viola Swayne |
@@ -693,6 +1066,21 @@ No pre-Broadway engagement recorded.
 | Gossiping Guest | Muni Diamond |
 | Gossiping Guest | Beatrice Olson |
 | Gossiping Guest | Ronald Brogan |
+| Gossiping Guest; Ladies and Gentlemen and Servants of the Court | Sylvia St John |
+| Gossiping Guest; Ladies and Gentlemen and Servants of the Court | Toccoa Lauder |
+| Gossiping Guest; Ladies and Gentlemen and Servants of the Court | Ethel Reynolds |
+| Gossiping Guest; Ladies and Gentlemen and Servants of the Court | Lillian Shrewsbury |
+| Gossiping Guest; Ladies and Gentlemen and Servants of the Court | Seymour Malmude |
+| Gossiping Guest; Ladies and Gentlemen and Servants of the Court; Other Guest; The Rainbow Fairy | Camelia Campbell |
+| Gossiping Guest; Ladies and Gentlemen and Servants of the Court; The Armored Fairy | Ione Bright |
+| Gossiping Guest; Ladies and Gentlemen and Servants of the Court; The Blue Fairy | Eleanor Benedikt |
+| Gossiping Guest; Ladies and Gentlemen and Servants of the Court; The Bubble Fairy | Mary Roth |
+| Gossiping Guest; Ladies and Gentlemen and Servants of the Court; The Silver Fairy | Jane Jonson |
+| Gossiping Guest; Ladies and Gentlemen and Servants of the Court; The Star Fairy | Louise Swanson |
+| Gossiping Guest; Paterfamilias | Charles MacLean Savage |
+| Gossiping Guest; Son | Paul Jacchia |
+| Gossiping Guest; The Fairy of the Sword | Eleanora Barrie |
+| Gourmet's Crony; Other Guest | Sidney Williams |
 | H.M. Queen of Pantouoflia | Margaret Wycherly |
 | H.M. The King | Frederic Tozere |
 | H.R.H. Prince Prigio | Ben Starkie |
@@ -706,17 +1094,20 @@ No pre-Broadway engagement recorded.
 | Ladies and Gentlemen and Servants of the Court | Jack Shipman |
 | Ladies and Gentlemen and Servants of the Court | Robert Lowe |
 | Ladies and Gentlemen and Servants of the Court | Seymour Malmude |
+| Ladies and Gentlemen and Servants of the Court; Other Guest; The Purple Fairy | Elizabeth Bilencova |
 | Lady Kathleena | Marjorie Brown |
 | Lady Molinda | Helen Morrow |
 | Lady Piffledown | Janet Rathbun |
 | Lady Rosalind | Drue Leyton |
 | Lord Kelso | George Le Soir |
+| Mater Familiar; The Fairy of Le Rouge et Noir | Lillian Steele |
 | Nicolo | David Resnikoff |
 | Orchestral Trio | June Victor |
 | Orchestral Trio | Marie Valdez |
 | Orchestral Trio | Mollie Hakim |
 | Other Guest | Sidney Williams |
 | Other Guest | Isabel Marlyn |
+| Other Guest; The Fairy of Flame | Isabel Marlyn |
 | Second Under Cook | Clarence Kane |
 | Singing Escort | John Farman |
 | Son | Paul Jacchia |
@@ -728,6 +1119,7 @@ No pre-Broadway engagement recorded.
 | Thomas Benson | Harry Sothern |
 | Tony | William Vaughan |
 | Viscount Piffle | Harry Redding |
+| Visitor's Brother; Zoroaster | William Phelps |
 | William | Walter Burke |
 | Zoroaster | William Phelps |
 
@@ -737,10 +1129,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Alexander Saron |
+| Orchestrations | Alexander Saron |
 | lyricist | Agnes Morgan |
 | orchestrator | Alexander Saron |
 
@@ -748,12 +1146,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Agnes Morgan |
 | director (staging) | Agnes Morgan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alexander Jones |
+| Scenic Design | Tom Adrian Cracraft |
 | costume designer | Alexander Jones |
 | scenic designer | Tom Adrian Cracraft |
 
@@ -761,6 +1162,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Federal Theatre Project of The WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -775,6 +1177,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From A Fairy Tale By | Andrew Lang |
+| Lyrics | Agnes Morgan |
+| Music | Lehman Engel |
+| Production Supervision | Edward Goodman |
+| Writer | Theresa Helburn |
 | playwright | Theresa Helburn |
 | production supervisor | Edward Goodman |
 

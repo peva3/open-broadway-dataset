@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-10-03"
-  closing: null
+  closing: "1938-12-17"
 counts:
   previews: null
   performances: 87
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1938-10-03"
-      end: null
+      end: "1938-12-17"
       note: null
   pre_broadway:
     flagged: false
@@ -289,16 +289,63 @@ people:
       start: null
       end: null
       note: null
+    - character: "Victoria"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Queen's Gentleman"
+      performer: "Fothringham Lysons"
+      person_id: "pbp-fothringhamlysons"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Shirley Poirier"
+      person_id: "99944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Grey; His Royal Highness"
+      performer: "Tom Woods"
+      person_id: "105681"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Walter Leigh"
+      person_id: "pbp-walterleigh"
     - department: "direction"
       role: "director (stage director)"
       name: "Peter Mather"
       person_id: "89324"
+    - department: "direction"
+      role: "Staging"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Peter Mather"
+      person_id: "89324"
+    - department: "direction"
+      role: "General Stage Director"
+      name: "Lewis Allen"
+      person_id: "66985"
   producers:
     - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
   crew:
@@ -308,6 +355,12 @@ people:
     - role: "stage manager"
       name: "Tom Woods"
       person_id: "105681"
+    - role: "Stage Manager"
+      name: "Tom Woods"
+      person_id: "105681"
+    - role: "Assistant Stage Manager"
+      name: "David Gray Jr."
+      person_id: "21791"
   orchestra: []
   replacements: []
 box_office:
@@ -342,7 +395,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -380,12 +432,13 @@ Victoria Regina is a 1934 play by Laurence Housman about Queen Victoria, staged 
 | --- | --- |
 | Opened | 1938-10-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-12-17 |
 | Performances | 87 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -404,10 +457,12 @@ No pre-Broadway engagement recorded.
 | Benjamin Disraeli | Abraham Sofaer |
 | Duchess of Kent | Babette Feist |
 | Duchess of Sutherland | Eva Leonard Boyne |
+| Ensemble | Shirley Poirier |
 | First Princess | Merryl Boyden |
 | First Queen's Gentleman | Guy Moneypenny |
 | Fourth Princess | Frances Hunt |
 | General Grey | Tom Woods |
+| General Grey; His Royal Highness | Tom Woods |
 | John Brown | James Gibson |
 | Lady Grace | Izetta Jewel |
 | Lady Jane | Kate Warriner |
@@ -428,10 +483,12 @@ No pre-Broadway engagement recorded.
 | Second Princess | Edith Carew |
 | Second Princess | Elsie Grant |
 | Second Queen's Gentleman | A. C. Fothringham Lysons |
+| Second Queen's Gentleman | Fothringham Lysons |
 | Sir Arthur Bigge | Herschel Martin |
 | Third Foreign Prince | Ian Maple |
 | Third Queen's Gentleman | Edward Jones |
 | Victoria | "i" Helen Hayes |
+| Victoria | Helen Hayes |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -439,14 +496,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music Arrangements | Walter Leigh |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| General Stage Director | Lewis Allen |
+| Stage Director | Peter Mather |
+| Staging | Gilbert Miller |
 | director (stage director) | Peter Mather |
 
 ## Design
@@ -457,6 +523,10 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harry Essex |
+| General Manager | Harry Fleischman |
+| Press Representative | Helen Deutsch |
+| Producer | Gilbert Miller |
 | company manager | Harry Essex |
 | general manager | Harry Fleischman |
 | press representative | Helen Deutsch |
@@ -466,6 +536,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Gray Jr. |
+| Stage Manager | Tom Woods |
 | assistant stage manager | David Gray Jr. |
 | stage manager | Tom Woods |
 
@@ -477,6 +549,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Entire Production Designed by | Rex Whistler |
+| Musical arrangements and orchestra under the direction of | Alexander Haas |
+| Writer | Laurence Housman |
 | playwright | Laurence Housman |
 
 ## Box Office
@@ -497,7 +572,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

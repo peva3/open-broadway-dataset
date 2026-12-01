@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1959-10-09"
       end: "1959-10-10"
@@ -181,19 +181,46 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Leo Kerz"
+      person_id: "66098"
     - department: "design"
       role: "costume designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Costume Design"
       name: "Frank Thompson"
       person_id: "36014"
   producers:
     - role: "producer"
       name: "Leo Kerz"
       person_id: "66098"
+    - role: "Producer"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - role: "Producer"
+      name: "George Justin"
+      person_id: "38947"
+    - role: "Producer"
+      name: "Harry Belafonte"
+      person_id: "43752"
   crew:
     - role: "production stage manager"
       name: "Joseph Olney"
       person_id: "59894"
     - role: "stage manager"
+      name: "Sam Locante"
+      person_id: "98147"
+    - role: "Production Stage Manager"
+      name: "Joseph Olney"
+      person_id: "59894"
+    - role: "Stage Manager"
       name: "Sam Locante"
       person_id: "98147"
   orchestra: []
@@ -251,7 +278,7 @@ sources:
 
 # Moonbirds
 
-*Original play · opened 09 October 1959 at the Cort Theatre (Broadway), New York*
+*Original play · opened 09 October 1959 at the Cort Theatre, New York*
 
 ## Run
 
@@ -259,11 +286,12 @@ sources:
 | --- | --- |
 | Opened | 1959-10-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-10-10 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -302,24 +330,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Leo Kerz |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Scenic Design | Leo Kerz |
 | costume designer | Frank Thompson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Irving Cooper |
+| Press Representative | Barry Hyams, Lila Glaser King |
+| Producer | George Justin, Harry Belafonte, Leo Kerz |
 | press representative | Barry Hyams |
 | producer | Leo Kerz |
 
@@ -327,6 +366,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Joseph Olney |
+| Stage Manager | Sam Locante |
 | production stage manager | Joseph Olney |
 | stage manager | Sam Locante |
 
@@ -338,6 +379,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | John Pauker |
+| Writer | Marcel Aymé |
 | playwright | Marcel Aymé |
 
 ## Box Office

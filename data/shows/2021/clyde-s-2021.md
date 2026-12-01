@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2021-11-03"
   opening: "2021-11-23"
   closing: "2022-01-16"
 counts:
-  previews: null
+  previews: 24
   performances: 62
   intermissions: null
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theater"
+    - name: "Helen Hayes Theater"
       city: "New York"
       start: "2021-11-23"
       end: "2022-01-16"
@@ -29,13 +29,190 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Clyde"
+      performer: "Uzo Aduba"
+      person_id: "106481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Montrellous"
+      performer: "Ron Cephas Jones"
+      person_id: "95605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jason"
+      performer: "Edmund Donovan"
+      person_id: "27289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rafael"
+      performer: "Reza Salazar"
+      person_id: "92350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Letitia"
+      performer: "Kara Young"
+      person_id: "pbp-karayoung"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Rafael"
+      performer: "Pascal Arquimedes"
+      person_id: "pbp-pascalarquimedes"
+      covers: null
+      start: null
+      end: null
+    - character: "Montrellous"
+      performer: "Kevin Kenerly"
+      person_id: "pbp-kevinkenerly"
+      covers: null
+      start: null
+      end: null
+    - character: "Letitia"
+      performer: "Brandi Porter"
+      person_id: "pbp-brandiporter"
+      covers: null
+      start: null
+      end: null
+    - character: "Clyde; Letitia"
+      performer: "dL Sams"
+      person_id: "pbp-dlsams"
+      covers: null
+      start: null
+      end: null
+    - character: "Jason"
+      performer: "Stephen Michael Spencer"
+      person_id: "pbp-stephenmichaelspencer"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "Kate Whoriskey"
+      person_id: "62140"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "NJ Agwuna"
+      person_id: "pbp-njagwuna"
+    - department: "direction"
+      role: "Director of Marketing & Communications, Second Stage Theater"
+      name: "Laura DiLorenzo"
+      person_id: "pbp-lauradilorenzo"
+    - department: "direction"
+      role: "Director of Finance, Second Stage Theater"
+      name: "Samuel J. Bellinger"
+      person_id: "pbp-samueljbellinger"
+    - department: "direction"
+      role: "Director of Development, Second Stage Theater"
+      name: "Lindsey Forden"
+      person_id: "pbp-lindseyforden"
+    - department: "direction"
+      role: "Director of Artistic Production, Second Stage Theater"
+      name: "Bennett Leak"
+      person_id: "pbp-bennettleak"
+    - department: "direction"
+      role: "Director of Production, Second Stage Theater"
+      name: "Peter Dean"
+      person_id: "pbp-peterdean"
+    - department: "direction"
+      role: "Director of Operations, Second Stage Theater"
+      name: "Jim Joseph"
+      person_id: "pbp-jimjoseph"
+    - department: "direction"
+      role: "Director of Human Resources, Equity, Diversity & Inclusion, Second Stage Theater"
+      name: "Manuel Bejarano"
+      person_id: "pbp-manuelbejarano"
+    - department: "direction"
+      role: "Founder & Artistic Director, Second Stage Theater"
+      name: "Carole Rothman"
+      person_id: "14878"
+    - department: "direction"
+      role: "Executive Director, Second Stage Theater"
+      name: "Khady Kamara"
+      person_id: "pbp-khadykamara"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Takeshi Kata"
+      person_id: "102947"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Moeller"
+      person_id: "54570"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Design"
+      name: "Justin Ellington"
+      person_id: "61568"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Makeup Designer"
+      name: "Kirk Cambridge-Del Pesche"
+      person_id: "pbp-kirkcambridgedelpesche"
+    - department: "design"
+      role: "Tattoo Designer"
+      name: "Jessie Mojica"
+      person_id: "pbp-jessiemojica"
+    - department: "design"
+      role: "Hair and Makeup Supervisor"
+      name: "Jessie Mojica"
+      person_id: "pbp-jessiemojica"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Se Hyun Oh"
+      person_id: "pbp-sehyunoh"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Annie Le"
+      person_id: "pbp-anniele"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Natali Arco"
+      person_id: "pbp-nataliarco"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "DJ Potts"
+      person_id: "pbp-djpotts"
+    - department: "design"
+      role: "Associate Hair and Wigs Designer"
+      name: "Joya Giambrone"
+      person_id: "pbp-joyagiambrone"
+    - department: "design"
+      role: "Assistant Tattoo Designer"
+      name: "Kyle Krueger"
+      person_id: "pbp-kylekrueger"
+  producers:
+    - role: "Producer"
+      name: "Second Stage Theater"
+      person_id: "99201"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Donald Fried"
+      person_id: "24246"
+    - role: "Stage Manager"
+      name: "Alexandra Hall"
+      person_id: "2750"
+    - role: "Props Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
   orchestra: []
   replacements: []
 box_office:
@@ -138,7 +315,7 @@ awards:
     result: "nominated"
     recipient: "Ron Cephas Jones"
     recipient_type: "person"
-    person_id: null
+    person_id: "95605"
     productions:
       - "Clyde's"
     production_ids:
@@ -153,7 +330,7 @@ awards:
     result: "nominated"
     recipient: "Uzo Aduba"
     recipient_type: "person"
-    person_id: null
+    person_id: "106481"
     productions:
       - "Clyde's"
     production_ids:
@@ -168,7 +345,7 @@ awards:
     result: "nominated"
     recipient: "Kara Young"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-karayoung"
     productions:
       - "Clyde's"
     production_ids:
@@ -183,7 +360,7 @@ awards:
     result: "nominated"
     recipient: "Jennifer Moeller"
     recipient_type: "person"
-    person_id: null
+    person_id: "54570"
     productions:
       - "Clyde's"
     production_ids:
@@ -197,17 +374,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -229,19 +399,20 @@ sources:
 
 # Clyde's
 
-*Original play · opened 23 November 2021 at the Hayes Theater, New York*
+*Original play · opened 23 November 2021 at the Helen Hayes Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2021-11-23 |
-| Previewed from | — |
+| Previewed from | 2021-11-03 |
+| Previews | 24 |
 | Closed | 2022-01-16 |
 | Performances | 62 |
 | Intermissions | unknown |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theater, New York |
+| Broadway theatre | Helen Hayes Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -250,11 +421,29 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Clyde | Uzo Aduba |
+| Jason | Edmund Donovan |
+| Letitia | Kara Young |
+| Montrellous | Ron Cephas Jones |
+| Rafael | Reza Salazar |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Clyde; Letitia | dL Sams | Understudy/Swing |
+| Jason | Stephen Michael Spencer | Understudy/Swing |
+| Letitia | Brandi Porter | Understudy/Swing |
+| Montrellous | Kevin Kenerly | Understudy/Swing |
+| Rafael | Pascal Arquimedes | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -262,19 +451,59 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Director | NJ Agwuna |
+| Director | Kate Whoriskey |
+| Director of Artistic Production, Second Stage Theater | Bennett Leak |
+| Director of Development, Second Stage Theater | Lindsey Forden |
+| Director of Finance, Second Stage Theater | Samuel J. Bellinger |
+| Director of Human Resources, Equity, Diversity & Inclusion, Second Stage Theater | Manuel Bejarano |
+| Director of Marketing & Communications, Second Stage Theater | Laura DiLorenzo |
+| Director of Operations, Second Stage Theater | Jim Joseph |
+| Director of Production, Second Stage Theater | Peter Dean |
+| Executive Director, Second Stage Theater | Khady Kamara |
+| Founder & Artistic Director, Second Stage Theater | Carole Rothman |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Lighting Designer | Natali Arco |
+| Assistant Sound Designer | DJ Potts |
+| Assistant Tattoo Designer | Kyle Krueger |
+| Associate Costume Designer | Annie Le |
+| Associate Hair and Wigs Designer | Joya Giambrone |
+| Associate Scenic Designer | Se Hyun Oh |
+| Costume Design | Jennifer Moeller |
+| Hair and Makeup Supervisor | Jessie Mojica |
+| Hair and Wig Design | Cookie Jordan |
+| Lighting Design | Christopher Akerlind |
+| Makeup Designer | Kirk Cambridge-Del Pesche |
+| Scenic Design | Takeshi Kata |
+| Sound Design | Justin Ellington |
+| Tattoo Designer | Jessie Mojica |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | AKA |
+| Associate General Manager | Connor Davis |
+| Casting | Destiny Lilly, Karyn Casl, The Telsey Office, William Cantler |
+| Company Manager | Lee Poulin |
+| General Manager, Second Stage Theater | Reed Wilkerson |
+| General Press Representative | Emma Bird, Lauren Duffy, Matt Polk, Polk &amp; Co., Tom D'Ambrosio |
+| Press & Marketing Outreach | Linda J. Stewart |
+| Producer | Second Stage Theater |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Donald Fried |
+| Props Supervisor | Kathy FabianPropstar |
+| Stage Manager | Alexandra Hall |
 
 ## Orchestra
 
@@ -282,7 +511,14 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Fight Consultant | Dan O'Driscoll |
+| Movement Consultant | Christopher Bayes |
+| Original Music | Justin Hicks |
+| Playwright | Lynn Nottage |
+| Production Photographer | Joan Marcus |
+| Vocal Coach | Gigi Buffington |
 
 ## Box Office
 
@@ -325,18 +561,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

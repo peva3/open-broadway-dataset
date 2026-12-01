@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-11-21"
   opening: "1997-12-04"
   closing: "1998-06-14"
 counts:
-  previews: null
+  previews: 15
   performances: 221
   intermissions: 0
 runtime_minutes: null
@@ -135,7 +135,64 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Nathalie Paulding"
+      person_id: "83903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Van Daan"
+      performer: "Jonathan C. Kaplan"
+      person_id: "pbp-jonathanckaplan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rachel Miner"
+      person_id: "pbp-rachelminer"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Anne Frank; Margot Frank; Miep Gies"
+      performer: "Kieren van den Blink"
+      person_id: "pbp-kierenvandenblink"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Van Daan; Otto Frank"
+      performer: "Peter Kybart"
+      person_id: "89282"
+      covers: null
+      start: null
+      end: null
+    - character: "Edith Frank; Mrs. Van Daan"
+      performer: "Lori Wilner"
+      person_id: "68659"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter Van Daan"
+      performer: "Eddie Kaye Thomas"
+      person_id: "26765"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Kraler"
+      performer: "James Hallett"
+      person_id: "51614"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Dussel"
+      performer: "Philip Goodwin"
+      person_id: "89727"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -143,6 +200,14 @@ people:
       role: "director"
       name: "James Lapine"
       person_id: "51785"
+    - department: "direction"
+      role: "Director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jean Wagner"
+      person_id: "pbp-jeanwagner"
     - department: "design"
       role: "scenic designer"
       name: "Adrianne Lobel"
@@ -163,6 +228,62 @@ people:
       role: "hair and wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Adrianne Lobel"
+      person_id: "1193"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Kathy Pomerantz"
+      person_id: "62729"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "James C. Feng"
+      person_id: "pbp-jamescfeng"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Robin L McGee"
+      person_id: "95148"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jean Paul Szczepanski"
+      person_id: "53841"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Alexandra Pontone"
+      person_id: "2762"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Michael Creason"
+      person_id: "78555"
+    - department: "design"
+      role: "Survivors of the Shoah Visual History Foundation Founder and Chairman"
+      name: "Steven Spielberg"
+      person_id: "101713"
   producers:
     - role: "producer (in association with)"
       name: "James D Stern"
@@ -170,6 +291,27 @@ people:
     - role: "assistant to the producer"
       name: "Jeff Klein"
       person_id: "54190"
+    - role: "Producer"
+      name: "David Stone"
+      person_id: "22321"
+    - role: "Producer"
+      name: "Amy Nederlander"
+      person_id: "pbp-amynederlander"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Hal Luftig"
+      person_id: "42913"
+    - role: "Associate Producer"
+      name: "Harriet Newman Leve"
+      person_id: "43578"
+    - role: "Associate Producer"
+      name: "James D Stern"
+      person_id: "51385"
   crew:
     - role: "assistant stage manager"
       name: "Bart Kahn"
@@ -180,8 +322,26 @@ people:
     - role: "stage manager"
       name: "Greg Schanuel"
       person_id: "41908"
+    - role: "Production Stage Manager"
+      name: "David Hyslop"
+      person_id: "21874"
+    - role: "Stage Manager"
+      name: "Gregory Schanuel"
+      person_id: "42008"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Erin Rakow"
+      person_id: "pbp-erinrakow"
+      character: "Anne Frank"
+    - role: "Replacement Performer"
+      name: "Megan McGinnis"
+      person_id: "77965"
+      character: "Margot Frank; Miep Gies"
+    - role: "Replacement Performer"
+      name: "Sam Gold"
+      person_id: "98086"
+      character: "Peter Van Daan"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-11-23"
@@ -390,11 +550,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -433,7 +590,8 @@ The Diary of Anne Frank is a stage adaptation of the posthumously published 1947
 | Field | Value |
 | --- | --- |
 | Opened | 1997-12-04 |
-| Previewed from | — |
+| Previewed from | 1997-11-21 |
+| Previews | 15 |
 | Closed | 1998-06-14 |
 | Performances | 221 |
 | Intermissions | 0 |
@@ -462,14 +620,32 @@ No pre-Broadway engagement recorded.
 | Mrs. Van Daan | Linda Lavin |
 | Otto Frank | George Hearn |
 | Peter Van Daan | Jonathan Kaplan |
+| Peter Van Daan | Jonathan C. Kaplan |
 | Second Man | James Hallett |
 | Third Man | Eddie Kaye Thomas |
+| Unnamed role | Nathalie Paulding |
+| Unnamed role | Rachel Miner |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anne Frank; Margot Frank; Miep Gies | Kieren van den Blink | Understudy/Swing |
+| Edith Frank; Mrs. Van Daan | Lori Wilner | Understudy/Swing |
+| Mr. Dussel | Philip Goodwin | Understudy/Swing |
+| Mr. Kraler | James Hallett | Understudy/Swing |
+| Mr. Van Daan; Otto Frank | Peter Kybart | Understudy/Swing |
+| Peter Van Daan | Eddie Kaye Thomas | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anne Frank | Erin Rakow | Replacement Performer |
+| Margot Frank; Miep Gies | Megan McGinnis | Replacement Performer |
+| Peter Van Daan | Sam Gold | Replacement Performer |
 
 ## Music
 
@@ -479,12 +655,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Jean Wagner |
+| Director | James Lapine |
 | director | James Lapine |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Robin L McGee |
+| Assistant Lighting Designer | Alexandra Pontone, Jean Paul Szczepanski |
+| Assistant Set Designer | James C. Feng, Nancy Thun |
+| Assistant Sound Designer | Michael Creason |
+| Costume Design | Martin Pakledinaz |
+| Hair Design | Paul Huntley |
+| Lighting Design | Brian MacDevitt |
+| Make-up Design | Kathy Pomerantz |
+| Scenic Design | Adrianne Lobel |
+| Sound Design | Dan Moses Schreier |
+| Survivors of the Shoah Visual History Foundation Founder and Chairman | Steven Spielberg |
+| Wig Design | Paul Huntley |
 | costume designer | Martin Pakledinaz |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Brian MacDevitt |
@@ -495,6 +685,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Harriet Newman Leve, James D Stern |
+| Casting | Ilene Starger |
+| Company Manager | Marcia Goldberg |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | The Publicity Office |
+| Marketing | FourFront, Inc. |
+| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski |
+| Producer | Amy Nederlander, David Stone, Hal Luftig, Jon B Platt, Jujamcyn Theaters |
 | advertising | Inc. Spotco |
 | assistant to the producer | Jeff Klein |
 | casting | Ilene Starger |
@@ -508,6 +707,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David Hyslop |
+| Stage Manager | Gregory Schanuel |
 | assistant stage manager | Bart Kahn |
 | production stage manager | David Hyslop |
 | stage manager | Greg Schanuel |
@@ -520,6 +721,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Coach | Gregory Schanuel |
+| Dialect Coach | Deborah Hecht |
+| New Adaptation | Wendy Kesselman |
+| Photographer | Joan Marcus |
+| Playwright | Albert Hackett, Frances Goodrich |
+| Production Staff | The Anne Frank Center USA, The Anne Frank Fonds |
+| Technical Supervisor | Aurora Productions, Gene O'Donovan |
+| This production proudly supports | Survivors of the Shoah Visual History Foundation |
+| Vocal Coach | Deborah Hecht |
 | dialect/vocal coach | Deborah Hecht |
 | miss lavin's fur | Ben Kahn Furs |
 | playwright | Albert Hackett |
@@ -565,14 +775,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

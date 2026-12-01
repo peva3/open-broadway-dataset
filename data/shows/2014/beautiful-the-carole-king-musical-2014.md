@@ -14,7 +14,7 @@ dates:
   closing: "2019-10-27"
 counts:
   previews: null
-  performances: 0
+  performances: 2418
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -184,7 +184,55 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Swing; Gerry Goffin; Barry Mann; Don Kirshner"
+      performer: "Chris Peluso"
+      person_id: "17756"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Gabrielle Reid"
+      person_id: "37472"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Carole King; Genie Klein"
+      performer: "Sara Sheperd"
+      person_id: "98665"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Melvin Tunstall"
+      person_id: "78183"
+      covers: null
+      start: null
+      end: null
+    - character: "Carole King; Cynthia Weil"
+      performer: "Rebecca LaChance"
+      person_id: "91877"
+      covers: null
+      start: null
+      end: null
+    - character: "Gerry Goffin"
+      performer: "Josh Davis"
+      person_id: "60296"
+      covers: null
+      start: null
+      end: null
+    - character: "Cynthia Weil"
+      performer: "Sara King"
+      person_id: "98638"
+      covers: null
+      start: null
+      end: null
+    - character: "Barry Mann; Don Kirshner"
+      performer: "Kevin Duda"
+      person_id: "63633"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -208,6 +256,22 @@ people:
       role: "vocal music arranger"
       name: "Steve Sidwell"
       person_id: "101594"
+    - department: "music"
+      role: "Conductor"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jeff Tanski"
+      person_id: "54235"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Nick Williams"
+      person_id: "pbp-nickwilliams"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Steve Sidwell"
+      person_id: "101594"
     - department: "direction"
       role: "associate choreographer"
       name: "Alison Solomon"
@@ -224,6 +288,38 @@ people:
       role: "associate director"
       name: "Ross Evans"
       person_id: "96392"
+    - department: "direction"
+      role: "Director"
+      name: "Marc Bruni"
+      person_id: "71986"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Josh Prince"
+      person_id: "60320"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Ross Evans"
+      person_id: "96392"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Alison Solomon"
+      person_id: "3610"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Shelley Butler"
+      person_id: "99711"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Mark Schneider"
+      person_id: "74792"
+    - department: "direction"
+      role: "Associate Director"
+      name: "David Ruttura"
+      person_id: "22229"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Joyce Chittick"
+      person_id: "60497"
     - department: "design"
       role: "costume designer"
       name: "Alejo Vietti"
@@ -276,6 +372,78 @@ people:
       role: "assistant scenic designer"
       name: "Shoko Kambara"
       person_id: "99984"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alejo Vietti"
+      person_id: "2417"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Rory Powers"
+      person_id: "95897"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Cody Spencer"
+      person_id: "19254"
+    - department: "design"
+      role: "Associate Wig & Hair Designer"
+      name: "Liz Printz"
+      person_id: "pbp-lizprintz"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Aimee B Dombo"
+      person_id: "1486"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Leon Dobkowski"
+      person_id: "66196"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Jayoung Yoon"
+      person_id: "pbp-jayoungyoon"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Keri Thibodeau"
+      person_id: "63548"
+    - department: "design"
+      role: "Associate Wig & Hair Designer"
+      name: "Ashley Rae Callahan"
+      person_id: "pbp-ashleyraecallahan"
   producers:
     - role: "executive producer"
       name: "Christine Russell"
@@ -283,6 +451,99 @@ people:
     - role: "producer"
       name: "Orin Wolf"
       person_id: "86137"
+    - role: "Producer"
+      name: "SonyATV+Music+Publishing"
+      person_id: "100578"
+    - role: "Producer"
+      name: "Paul Blake"
+      person_id: "pbp-paulblake"
+    - role: "Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Producer"
+      name: "Richard A Smith"
+      person_id: "92454"
+    - role: "Producer"
+      name: "Mike Bosner"
+      person_id: "pbp-mikebosner"
+    - role: "Producer"
+      name: "Harriet Newman Leve"
+      person_id: "43578"
+    - role: "Producer"
+      name: "Elaine Krauss"
+      person_id: "pbp-elainekrauss"
+    - role: "Producer"
+      name: "Terry Schnuck"
+      person_id: "103583"
+    - role: "Producer"
+      name: "Orin Wolf"
+      person_id: "86137"
+    - role: "Producer"
+      name: "Patty Baker"
+      person_id: "pbp-pattybaker"
+    - role: "Producer"
+      name: "Roger Faxon"
+      person_id: "pbp-rogerfaxon"
+    - role: "Producer"
+      name: "Larry Magid"
+      person_id: "pbp-larrymagid"
+    - role: "Producer"
+      name: "Kit Seidel"
+      person_id: "pbp-kitseidel"
+    - role: "Producer"
+      name: "Lawrence S Toppall"
+      person_id: "65381"
+    - role: "Producer"
+      name: "Fakston Productions"
+      person_id: "pbp-fakstonproductions"
+    - role: "Producer"
+      name: "Mary Solomon"
+      person_id: "pbp-marysolomon"
+    - role: "Producer"
+      name: "William C. Cohen"
+      person_id: "pbp-williamccohen"
+    - role: "Producer"
+      name: "John Gore"
+      person_id: "pbp-johngore"
+    - role: "Producer"
+      name: "Barbara Freitag"
+      person_id: "8222"
+    - role: "Producer"
+      name: "Loraine Alterman Boyle"
+      person_id: "pbp-lorainealtermanboyle"
+    - role: "Producer"
+      name: "Matthew C. Blank"
+      person_id: "pbp-matthewcblank"
+    - role: "Producer"
+      name: "Tim Hogue"
+      person_id: "pbp-timhogue"
+    - role: "Producer"
+      name: "Joel Hyatt"
+      person_id: "pbp-joelhyatt"
+    - role: "Producer"
+      name: "Marianne Mills"
+      person_id: "pbp-mariannemills"
+    - role: "Producer"
+      name: "Michael J. Moritz, Jr."
+      person_id: "pbp-michaeljmoritzjr"
+    - role: "Producer"
+      name: "StylesFour Productions"
+      person_id: "pbp-stylesfourproductions"
+    - role: "Producer"
+      name: "Corey Brunish"
+      person_id: "pbp-coreybrunish"
+    - role: "Producer"
+      name: "Brisa Trinchero"
+      person_id: "pbp-brisatrinchero"
+    - role: "Producer"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
+    - role: "Executive Producer"
+      name: "Sherry Kondor"
+      person_id: "pbp-sherrykondor"
+    - role: "Executive Producer"
+      name: "Christine Russell"
+      person_id: "17972"
   crew:
     - role: "stage manager"
       name: "Jon Krause"
@@ -296,6 +557,30 @@ people:
     - role: "assistant stage manager"
       name: "Stacey Zaloga"
       person_id: "100752"
+    - role: "Stage Manager"
+      name: "Douglas Lyons"
+      person_id: "25706"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Peter Hanson"
+      person_id: "89208"
+    - role: "Stage Manager"
+      name: "Jon Krause"
+      person_id: "59039"
+    - role: "Assistant Stage Manager"
+      name: "Stacey Zaloga"
+      person_id: "100752"
+    - role: "Production Stage Manager"
+      name: "Jon Krause"
+      person_id: "59039"
+    - role: "Stage Manager"
+      name: "Stacey Zaloga"
+      person_id: "100752"
+    - role: "Assistant Stage Manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
   orchestra:
     - instrument: "drums"
       performer: "Clint DeGanon"
@@ -329,7 +614,291 @@ people:
       performer: "Zev Katz"
       person_id: "112586"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Jason Howland"
+      person_id: "53134"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Jeff Tanski"
+      person_id: "54235"
+      chair: null
+    - instrument: "Trombone/Bass Trombone"
+      performer: "Jennifer Wharton"
+      person_id: "54628"
+      chair: null
+    - instrument: "Trumpet/Flugel"
+      performer: "Trevor Neumann"
+      person_id: "106146"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Dillon Kondor"
+      person_id: "23582"
+      chair: null
+    - instrument: "Bass"
+      performer: "Zev Katz"
+      person_id: "112586"
+      chair: null
+    - instrument: "Drums"
+      performer: "Clint de Ganon"
+      person_id: "19149"
+      chair: null
+    - instrument: "Guitars"
+      performer: "John Benthal"
+      person_id: "56892"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Nick Cheng"
+      person_id: "pbp-nickcheng"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Joe Passaro"
+      person_id: "56456"
+      chair: null
+    - instrument: "Reeds"
+      performer: "David Mann"
+      person_id: "22032"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Dave Riekenberg"
+      person_id: "21442"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Nick Williams"
+      person_id: "pbp-nickwilliams"
+      chair: null
+    - instrument: "Guitars"
+      performer: "ira Siegel"
+      person_id: "pbp-irasiegel"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Paul Livant"
+      person_id: "87788"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Matt Beck"
+      person_id: "pbp-mattbeck"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Freddy Hall"
+      person_id: "pbp-freddyhall"
+      chair: null
+    - instrument: "Trombone/Bass Trombone"
+      performer: "Nick Grinder"
+      person_id: "pbp-nickgrinder"
+      chair: null
+    - instrument: "Trumpet/Flugel"
+      performer: "Tatum Greenblatt"
+      person_id: "pbp-tatumgreenblatt"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Kevin Ramessar"
+      person_id: "pbp-kevinramessar"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Yasmeen Sulieman"
+      person_id: "pbp-yasmeensulieman"
+      character: "\"One Fine Day\" Backup Singer; \"Uptown\" Singer; Shirelle; Swing"
+    - role: "Replacement Performer"
+      name: "Nasia Thomas"
+      person_id: "83702"
+      character: "\"One Fine Day\" Backup Singer; Little Eva; Shirelle"
+    - role: "Replacement Performer"
+      name: "Gabrielle Elisabeth"
+      person_id: "pbp-gabrielleelisabeth"
+      character: "\"One Fine Day\" Backup Singer; Little Eva; Shirelle"
+    - role: "Replacement Performer"
+      name: "Rosharra Francis"
+      person_id: "pbp-rosharrafrancis"
+      character: "\"One Fine Day\" Backup Singer; Little Eva; Shirelle"
+    - role: "Replacement Performer"
+      name: "Britney Coleman"
+      person_id: "13015"
+      character: "\"One Fine Day\" Backup Singer; Lucille; Shirelle"
+    - role: "Replacement Performer"
+      name: "Salisha Thomas"
+      person_id: "pbp-salishathomas"
+      character: "\"One Fine Day\" Backup Singer; Lucille; Shirelle"
+    - role: "Replacement Performer"
+      name: "Housso Sémon"
+      person_id: "pbp-houssosemon"
+      character: "\"One Fine Day\" Backup Singer; Lucille; Shirelle; Swing"
+    - role: "Replacement Performer"
+      name: "Elena Ricardo"
+      person_id: "pbp-elenaricardo"
+      character: "Betty; Carole King; Cynthia Weil; Genie King"
+    - role: "Replacement Performer"
+      name: "Kennedy Caughell"
+      person_id: "pbp-kennedycaughell"
+      character: "Betty; Carole King; Cynthia Weil; Genie Klein"
+    - role: "Replacement Performer"
+      name: "Sarah Bockel"
+      person_id: "pbp-sarahbockel"
+      character: "Betty; Carole King; Genie Klein"
+    - role: "Replacement Performer"
+      name: "Julia Knitel"
+      person_id: "60979"
+      character: "Betty; Genie Klein; Carole King; Cynthia Weil"
+    - role: "Replacement Performer"
+      name: "Laurel Harris"
+      person_id: "65051"
+      character: "Betty; Swing; Cynthia Weil; Carole King; Genie Klein"
+    - role: "Replacement Performer"
+      name: "Alan Wiggins"
+      person_id: "1959"
+      character: "Drifter"
+    - role: "Replacement Performer"
+      name: "Nicholas Ryan"
+      person_id: "84611"
+      character: "Drifter"
+    - role: "Replacement Performer"
+      name: "Dashaun Young"
+      person_id: "pbp-dashaunyoung"
+      character: "Drifter"
+    - role: "Replacement Performer"
+      name: "Jay McKenzie"
+      person_id: "pbp-jaymckenzie"
+      character: "Drifter"
+    - role: "Replacement Performer"
+      name: "Josh A. Dawson"
+      person_id: "pbp-joshadawson"
+      character: "Drifter"
+    - role: "Replacement Performer"
+      name: "Michael Stiggers, Jr."
+      person_id: "pbp-michaelstiggersjr"
+      character: "Drifter"
+    - role: "Replacement Performer"
+      name: "Paris Nix"
+      person_id: "pbp-parisnix"
+      character: "Drifter"
+    - role: "Replacement Performer"
+      name: "Sidney DuPont"
+      person_id: "pbp-sidneydupont"
+      character: "Drifter"
+    - role: "Replacement Performer"
+      name: "Noah J Ricketts"
+      person_id: "85059"
+      character: "Drifter; Stage Manager; Swing"
+    - role: "Replacement Performer"
+      name: "Saint Aubyn"
+      person_id: "pbp-saintaubyn"
+      character: "Drifter; Swing"
+    - role: "Replacement Performer"
+      name: "Suzanne Grodner"
+      person_id: "102339"
+      character: "Genie Klein"
+    - role: "Replacement Performer"
+      name: "Tamika Lawrence"
+      person_id: "103010"
+      character: "Janelle Woods; Shirelle"
+    - role: "Replacement Performer"
+      name: "Alex Hairston"
+      person_id: "pbp-alexhairston"
+      character: "Janelle Woods; Shirelle"
+    - role: "Replacement Performer"
+      name: "Ashley De La Rosa"
+      person_id: "pbp-ashleydelarosa"
+      character: "Janelle Woods; Shirelle"
+    - role: "Replacement Performer"
+      name: "Kerissa Arrington"
+      person_id: "pbp-kerissaarrington"
+      character: "Janelle Woods; Shirelle"
+    - role: "Replacement Performer"
+      name: "Brittney Johnson"
+      person_id: "13033"
+      character: "Little Eva; Shirelle"
+    - role: "Replacement Performer"
+      name: "Ryan Vona"
+      person_id: "97571"
+      character: "Lou Adler; Neil Sedaka; Righteous Brother; Barry Mann"
+    - role: "Replacement Performer"
+      name: "John Michael Dias"
+      person_id: "pbp-johnmichaeldias"
+      character: "Lou Adler; Neil Sedaka; Righteous Brother; Barry Mann"
+    - role: "Replacement Performer"
+      name: "Milo Alosi"
+      person_id: "pbp-miloalosi"
+      character: "Lou Adler; Neil Sedaka; Righteous Brother; Don Kirshner"
+    - role: "Replacement Performer"
+      name: "Gisela Adisa"
+      person_id: "pbp-giselaadisa"
+      character: "Lucille; Shirelle"
+    - role: "Replacement Performer"
+      name: "Stephanie Martignetti"
+      person_id: "101155"
+      character: "Marilyn Wald; Cynthia Weil"
+    - role: "Replacement Performer"
+      name: "DeLaney Westfall"
+      person_id: "22529"
+      character: "Marilyn Wald; Cynthia Weil"
+    - role: "Replacement Performer"
+      name: "Stephanie Renee Wall"
+      person_id: "pbp-stephaniereneewall"
+      character: "Marilyn Wald; Cynthia Weil"
+    - role: "Replacement Performer"
+      name: "Chelsea Packard"
+      person_id: "pbp-chelseapackard"
+      character: "Marilyn Wald; Swing; Cynthia Weil"
+    - role: "Replacement Performer"
+      name: "Nathan Scherich"
+      person_id: "pbp-nathanscherich"
+      character: "Nick; Righteous Brother; Don Kirshner; Gerry Goffin"
+    - role: "Replacement Performer"
+      name: "Adam Dietlein"
+      person_id: "pbp-adamdietlein"
+      character: "Nick; Righteous Brother; Gerry Goffin"
+    - role: "Replacement Performer"
+      name: "Douglas Carpenter"
+      person_id: "pbp-douglascarpenter"
+      character: "Nick; Righteous Brother; Gerry Goffin"
+    - role: "Replacement Performer"
+      name: "Aisha Jackson"
+      person_id: "1513"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Kevin Duda"
+      person_id: "63633"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Kimber Elayne Sprawl"
+      person_id: "63833"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jessie Hooker Bailey"
+      person_id: "pbd-jessiehookerbailey"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Kris Roberts"
+      person_id: "pbp-krisroberts"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Tynia Brandon"
+      person_id: "pbp-tyniabrandon"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Rob Marnell"
+      person_id: "93608"
+      character: "Swing; Barry Mann; Don Kirshner; Gerry Goffin"
+    - role: "Replacement Performer"
+      name: "Andrew Brewer"
+      person_id: "pbp-andrewbrewer"
+      character: "Swing; Barry Mann; Don Kirshner; Gerry Goffin"
+    - role: "Replacement Performer"
+      name: "Daniel Torres"
+      person_id: "21079"
+      character: "Swing; Don Kirshner; Barry Mann"
+    - role: "Replacement Performer"
+      name: "Matt Farcher"
+      person_id: "76576"
+      character: "Swing; Don Kirshner; Gerry Goffin"
+    - role: "Replacement Performer"
+      name: "Matt Faucher"
+      person_id: "pbp-mattfaucher"
+      character: "Swing; Don Kirshner; Gerry Goffin; Barry Mann"
+    - role: "Replacement Performer"
+      name: "Rebecca E Covington"
+      person_id: "91860"
+      character: "Swing; Janelle Woods; Shirelle"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2013-11-24"
@@ -2013,10 +2582,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -2055,8 +2623,9 @@ The original production of Beautiful received its world premiere at the Curran T
 | --- | --- |
 | Opened | 2014-01-12 |
 | Previewed from | 2013-11-21 |
+| Previews | unknown |
 | Closed | 2019-10-27 |
-| Performances | unknown |
+| Performances | 2,418 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Stephen Sondheim Theatre, New York |
@@ -2097,12 +2666,80 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barry Mann; Don Kirshner | Kevin Duda | Understudy/Swing |
+| Carole King; Cynthia Weil | Rebecca LaChance | Understudy/Swing |
+| Cynthia Weil | Sara King | Understudy/Swing |
+| Gerry Goffin | Josh Davis | Understudy/Swing |
+| Swing | Gabrielle Reid | Understudy/Swing |
+| Swing | Melvin Tunstall | Understudy/Swing |
+| Swing; Carole King; Genie Klein | Sara Sheperd | Understudy/Swing |
+| Swing; Gerry Goffin; Barry Mann; Don Kirshner | Chris Peluso | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "One Fine Day" Backup Singer; "Uptown" Singer; Shirelle; Swing | Yasmeen Sulieman | Replacement Performer |
+| "One Fine Day" Backup Singer; Little Eva; Shirelle | Nasia Thomas | Replacement Performer |
+| "One Fine Day" Backup Singer; Little Eva; Shirelle | Gabrielle Elisabeth | Replacement Performer |
+| "One Fine Day" Backup Singer; Little Eva; Shirelle | Rosharra Francis | Replacement Performer |
+| "One Fine Day" Backup Singer; Lucille; Shirelle | Britney Coleman | Replacement Performer |
+| "One Fine Day" Backup Singer; Lucille; Shirelle | Salisha Thomas | Replacement Performer |
+| "One Fine Day" Backup Singer; Lucille; Shirelle; Swing | Housso Sémon | Replacement Performer |
+| Betty; Carole King; Cynthia Weil; Genie King | Elena Ricardo | Replacement Performer |
+| Betty; Carole King; Cynthia Weil; Genie Klein | Kennedy Caughell | Replacement Performer |
+| Betty; Carole King; Genie Klein | Sarah Bockel | Replacement Performer |
+| Betty; Genie Klein; Carole King; Cynthia Weil | Julia Knitel | Replacement Performer |
+| Betty; Swing; Cynthia Weil; Carole King; Genie Klein | Laurel Harris | Replacement Performer |
+| Drifter | Alan Wiggins | Replacement Performer |
+| Drifter | Nicholas Ryan | Replacement Performer |
+| Drifter | Dashaun Young | Replacement Performer |
+| Drifter | Jay McKenzie | Replacement Performer |
+| Drifter | Josh A. Dawson | Replacement Performer |
+| Drifter | Michael Stiggers, Jr. | Replacement Performer |
+| Drifter | Paris Nix | Replacement Performer |
+| Drifter | Sidney DuPont | Replacement Performer |
+| Drifter; Stage Manager; Swing | Noah J Ricketts | Replacement Performer |
+| Drifter; Swing | Saint Aubyn | Replacement Performer |
+| Genie Klein | Suzanne Grodner | Replacement Performer |
+| Janelle Woods; Shirelle | Tamika Lawrence | Replacement Performer |
+| Janelle Woods; Shirelle | Alex Hairston | Replacement Performer |
+| Janelle Woods; Shirelle | Ashley De La Rosa | Replacement Performer |
+| Janelle Woods; Shirelle | Kerissa Arrington | Replacement Performer |
+| Little Eva; Shirelle | Brittney Johnson | Replacement Performer |
+| Lou Adler; Neil Sedaka; Righteous Brother; Barry Mann | Ryan Vona | Replacement Performer |
+| Lou Adler; Neil Sedaka; Righteous Brother; Barry Mann | John Michael Dias | Replacement Performer |
+| Lou Adler; Neil Sedaka; Righteous Brother; Don Kirshner | Milo Alosi | Replacement Performer |
+| Lucille; Shirelle | Gisela Adisa | Replacement Performer |
+| Marilyn Wald; Cynthia Weil | Stephanie Martignetti | Replacement Performer |
+| Marilyn Wald; Cynthia Weil | DeLaney Westfall | Replacement Performer |
+| Marilyn Wald; Cynthia Weil | Stephanie Renee Wall | Replacement Performer |
+| Marilyn Wald; Swing; Cynthia Weil | Chelsea Packard | Replacement Performer |
+| Nick; Righteous Brother; Don Kirshner; Gerry Goffin | Nathan Scherich | Replacement Performer |
+| Nick; Righteous Brother; Gerry Goffin | Adam Dietlein | Replacement Performer |
+| Nick; Righteous Brother; Gerry Goffin | Douglas Carpenter | Replacement Performer |
+| Swing | Aisha Jackson | Replacement Performer |
+| Swing | Kevin Duda | Replacement Performer |
+| Swing | Kimber Elayne Sprawl | Replacement Performer |
+| Swing | Jessie Hooker Bailey | Replacement Performer |
+| Swing | Kris Roberts | Replacement Performer |
+| Swing | Tynia Brandon | Replacement Performer |
+| Swing; Barry Mann; Don Kirshner; Gerry Goffin | Rob Marnell | Replacement Performer |
+| Swing; Barry Mann; Don Kirshner; Gerry Goffin | Andrew Brewer | Replacement Performer |
+| Swing; Don Kirshner; Barry Mann | Daniel Torres | Replacement Performer |
+| Swing; Don Kirshner; Gerry Goffin | Matt Farcher | Replacement Performer |
+| Swing; Don Kirshner; Gerry Goffin; Barry Mann | Matt Faucher | Replacement Performer |
+| Swing; Janelle Woods; Shirelle | Rebecca E Covington | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jeff Tanski, Nick Williams |
+| Conductor | Jason Howland |
+| Orchestrations | Steve Sidwell |
 | composer (additional music) | Gerald Wexler |
 | lyricist | Cynthia Weil |
 | lyricist (additional lyrics) | Jack Yellen |
@@ -2113,6 +2750,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Alison Solomon, Joyce Chittick |
+| Associate Director | David Ruttura, Mark Schneider, Ross Evans, Shelley Butler |
+| Choreographer | Josh Prince |
+| Director | Marc Bruni |
 | associate choreographer | Alison Solomon |
 | associate director | Ross Evans |
 | choreographer | Josh Prince |
@@ -2122,6 +2763,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Leon Dobkowski |
+| Assistant Lighting Designer | Gina Scherr, Keri Thibodeau |
+| Assistant Scenic Designer | Aimee B Dombo, Shoko Kambara |
+| Assistant to the Costume Designer | Jayoung Yoon |
+| Associate Costume Designer | Rory Powers |
+| Associate Lighting Designer | John Viesta |
+| Associate Scenic Designer | Erica Hemminger |
+| Associate Sound Designer | Cody Spencer |
+| Associate Wig & Hair Designer | Ashley Rae Callahan, Liz Printz |
+| Costume Design | Alejo Vietti |
+| Lighting Design | Peter Kaczorowski |
+| Make-Up Design | Joe Dulude II |
+| Scenic Design | Derek McLane |
+| Sound Design | Brian Ronan |
+| Wig and Hair Design | Charles G LaPointe |
 | assistant costume designer | Leon Dobkowski |
 | assistant lighting designer | Keri Thibodeau |
 | assistant scenic designer | Shoko Kambara |
@@ -2140,6 +2796,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Allison Dufford, Todd Piskin |
+| Associate Company Manager | Andrew Lieberman, Claire Trempe, Heather Losey, Todd Piskin |
+| Casting | Stephen Kopel |
+| Company Manager | Claire Trempe, Scott M Ellis |
+| Executive Producer | Christine Russell, Sherry Kondor |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | Serino Coyne |
+| Press Representative | Aaron Meier, Chelsea Nachman, Molly Barnett, Pete Sanders, Rick Miramontez, Sammy Wolfin |
+| Producer | Barbara Freitag, Brisa Trinchero, Corey Brunish, Elaine Krauss, Fakston Productions, Harriet Newman Leve, Jeffrey A. Sine, Jeremiah J Harris, Joel Hyatt, John Gore, Kit Seidel, Larry Magid, Lawrence S Toppall, Loraine Alterman Boyle, Marianne Mills, Mary Solomon, Matthew C. Blank, Michael J. Moritz, Jr., Mike Bosner, Orin Wolf, Patty Baker, Paul Blake, Richard A Smith, Roger Faxon, SonyATV+Music+Publishing, StylesFour Productions, Terry Schnuck, Tim Hogue, William C. Cohen |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Claire Trempe |
 | casting | Stephen Kopel C.S.A. |
@@ -2155,6 +2822,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lisa Buxbaum, Stacey Zaloga |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Jon Krause, Peter Hanson |
+| Stage Manager | Douglas Lyons, Jon Krause, Stacey Zaloga |
 | assistant stage manager | Stacey Zaloga |
 | production manager | Juniper Street Productions |
 | production stage manager | Peter Hanson |
@@ -2164,6 +2835,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Zev Katz |
+| Drums | Clint de Ganon |
+| Guitars | Dillon Kondor, Freddy Hall, John Benthal, Kevin Ramessar, Matt Beck, Paul Livant, ira Siegel |
+| Keyboards | Jason Howland, Jeff Tanski, Nick Cheng, Nick Williams |
+| Percussion | Joe Passaro |
+| Reeds | Dave Riekenberg, David Mann |
+| Trombone/Bass Trombone | Jennifer Wharton, Nick Grinder |
+| Trumpet/Flugel | Tatum Greenblatt, Trevor Neumann |
 | bass | Zev Katz |
 | drums | Clint DeGanon |
 | guitar | Dillon Kondor |
@@ -2177,6 +2856,36 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Music Arrangements | Jason Howland |
+| Assistant to John Miller | Jennifer Coolbaugh |
+| Barry Mann | Jarrod Spector |
+| Betty | Rebecca LaChance |
+| Book | Douglas McGrath |
+| Carole King | Jessie Mueller |
+| Cynthia Weil | Anika Larsen |
+| Dance Captain | Gabrielle Reid, Sara Sheperd |
+| Don Kirshner | Jeb Brown |
+| Drifter | Arbender J Robinson, Douglas Lyons, E Clayton Cornelious, James Harkness |
+| Electronic Music Design | Billy Jay Stein, Hiro Iida |
+| Genie Klein | Liz Larsen |
+| Gerry Goffin | Jake Epstein |
+| Janelle Woods | Rashidra Scott |
+| Little Eva | Ashley Blanchet |
+| Lou Adler | Kevin Duda |
+| Lucille | Carly Hughes |
+| Marilyn Wald | Sara King |
+| Music Coordinator | John Miller |
+| Music Preparation Services | JoAnn Kane Music Service |
+| Music Supervision | Jason Howland |
+| Music by arrangement with | SonyATV+Music+Publishing |
+| Musician | Abby Mueller, Andrew Kober, Ben Jacoby, Chilina Kennedy, Cory Jeacoma, Curt Bouril, Daniel Torres, Evan Todd, Jacob Heimer, Jessica Keenan Wynn, Kara Lindsay, Kate Reinders, Linda Mugleston, Melissa Benoist, Michele Pawk, Nancy Opel, Paul Anthony Stewart, Sara King, Sarah Bockel, Scott J. Campbell, Suzanne Grodner, Vanessa Carlton |
+| Neil Sedaka | Kevin Duda |
+| Nick | Josh Davis |
+| Production Photographer | Joan Marcus |
+| Righteous Brother | Josh Davis, Kevin Duda |
+| Shirelle | Alysha Deslorieux, Ashley Blanchet, Carly Hughes, Rashidra Scott |
+| Vocal and Music Arrangements | Steve Sidwell |
+| Words and Music | Barry Mann, Carole King, Cynthia Weil, Gerry Goffin |
 | bookwriter | Douglas McGrath |
 | dance captain | Sara Sheperd |
 | music licensing (by arrangement with) | SonyATV+Music+Publishing |
@@ -2228,11 +2937,9 @@ From the Beautiful: The Carole King Musical cast recording booklet
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -19,15 +19,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Erlanger's Theatre"
+      city: "New York"
+      start: "1931-07-27"
+      end: "1931-08-08"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Erlanger Theatre"
-        city: "Philadelphia"
-        start: "1931-07-27"
-        end: "1931-08-08"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -143,6 +143,244 @@ people:
       start: null
       end: null
       note: null
+    - character: "Josephine"
+      performer: "Ruth Altman"
+      person_id: "97036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Bobstay"
+      performer: "William C Gordon"
+      person_id: "110329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Corcoran"
+      performer: "Joseph Macauley"
+      person_id: "59802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Edith Artley"
+      person_id: "26996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Frances Baviello"
+      person_id: "34543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Flora Bell"
+      person_id: "33854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Margaret Bickel"
+      person_id: "72298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Patricia Clark"
+      person_id: "86947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Georgina Dieter"
+      person_id: "39821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Frank Dowling"
+      person_id: "35398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Belle Flower"
+      person_id: "9075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Charles Froom"
+      person_id: "16317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Harrison Fuller"
+      person_id: "43679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Eleanor Gilmore"
+      person_id: "29053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Helen Hosp"
+      person_id: "45292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Edward J Lambert"
+      person_id: "28002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Martin Lilienfield"
+      person_id: "75304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Florence Little"
+      person_id: "34133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Charles Maduro"
+      person_id: "16681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Mary Jo Matthews"
+      person_id: "75925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Bert Melrose"
+      person_id: "9895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Frances Moore"
+      person_id: "34760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Frank Murray"
+      person_id: "35797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Felix Noonan"
+      person_id: "33630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Isabel Norwood"
+      person_id: "48928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Marie Pittman"
+      person_id: "73655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Rosa Rubenstein"
+      person_id: "95926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Olga Schumacher"
+      person_id: "85797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Roslyn Shaw"
+      person_id: "96372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Edward Taylor"
+      person_id: "28335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Mabel Thompson"
+      person_id: "71117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Gertrude Waldon"
+      person_id: "40387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Allan Ware"
+      person_id: "3726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Hobson Young"
+      person_id: "47107"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -159,10 +397,17 @@ people:
       role: "director"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Civic Light Opera Company"
+      person_id: "pbp-theciviclightoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -195,12 +440,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -208,7 +451,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -226,7 +468,7 @@ sources:
 
 # H.M.S. Pinafore
 
-*Revival musical · opened 27 July 1931 at the Erlanger Theatre, Philadelphia*
+*Revival musical · opened 27 July 1931 at the Erlanger's Theatre, New York*
 
 ## Summary
 
@@ -240,30 +482,61 @@ Drawing on several of his earlier "Bab Ballad" poems, Gilbert imbued this plot w
 | --- | --- |
 | Opened | 1931-07-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-08-08 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Erlanger's Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Erlanger Theatre | Philadelphia | 1931-07-27 | 1931-08-08 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| Bill Bobstay | William C Gordon |
 | Bill Bobstay | Frederick Persson |
 | Captain Corcoran | Joseph Macaulay |
+| Captain Corcoran | Joseph Macauley |
+| Chorus | Charles Froom |
+| Chorus | Charles Maduro |
+| Chorus | Edith Artley |
+| Chorus | Edward J Lambert |
+| Chorus | Edward Taylor |
+| Chorus | Eleanor Gilmore |
+| Chorus | Felix Noonan |
+| Chorus | Flora Bell |
+| Chorus | Florence Little |
+| Chorus | Frances Baviello |
+| Chorus | Frances Moore |
+| Chorus | Frank Dowling |
+| Chorus | Frank Murray |
+| Chorus | Allan Ware |
+| Chorus | Georgina Dieter |
+| Chorus | Gertrude Waldon |
+| Chorus | Harrison Fuller |
+| Chorus | Helen Hosp |
+| Chorus | Hobson Young |
+| Chorus | Isabel Norwood |
+| Chorus | Mabel Thompson |
+| Chorus | Margaret Bickel |
+| Chorus | Marie Pittman |
+| Chorus | Martin Lilienfield |
+| Chorus | Mary Jo Matthews |
+| Chorus | Olga Schumacher |
+| Chorus | Patricia Clark |
+| Chorus | Belle Flower |
+| Chorus | Rosa Rubenstein |
+| Chorus | Roslyn Shaw |
+| Chorus | Bert Melrose |
 | Cousin Hebe | Ethel Clark |
 | Dick Deadeye | William Danforth |
 | Josephine | Theo Pennington |
+| Josephine | Ruth Altman |
 | Little Buttercup | Fay Templeton |
 | Midshipmate | Joseph Ruggiero |
 | Performer | Harold Raymond |
@@ -282,6 +555,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -293,6 +570,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | director | Milton Aborn |
 
 ## Design
@@ -303,6 +581,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Civic Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -317,6 +596,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | librettist | W S Gilbert |
 | settings | John C Baatz |
 
@@ -347,7 +628,6 @@ Sir Joseph enters and complains that Josephine has not yet agreed to marry him. 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -355,9 +635,8 @@ Sir Joseph enters and complains that Josephine has not yet agreed to marry him. 
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

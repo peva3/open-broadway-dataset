@@ -9,24 +9,24 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-03-01"
   opening: "2001-03-29"
   closing: "2001-06-30"
 counts:
-  previews: null
+  previews: 31
   performances: 108
   intermissions: 0
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Lyceum Theatre"
+      city: "New York"
+      start: "2001-03-29"
+      end: "2001-06-30"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Lyceum Theatre"
-        city: "London"
-        start: "2001-03-29"
-        end: "2001-06-30"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -184,7 +184,116 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bunthorne; Oscar Wilde"
+      performer: "Daniel Davis"
+      person_id: "20897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerome K. Jerome; John Ruskin"
+      performer: "Paul Hecht"
+      person_id: "87682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benjamin Jowett; Henry Labouchére"
+      performer: "Byron Jennings"
+      person_id: "13638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chairman of Selection Committee; Ensemble"
+      performer: "Andrew McGinn"
+      person_id: "4763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mark Pattison; W.T. Stead"
+      performer: "Peter McRobbie"
+      person_id: "89334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Percival Postgate; Robinson Ellis"
+      performer: "Guy Paul"
+      person_id: "42363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Harris; Walter Pater"
+      performer: "Martin Rayner"
+      person_id: "75340"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "A.E. Houseman, aged 77"
+      performer: "Martin Rayner"
+      person_id: "75340"
+      covers: null
+      start: null
+      end: null
+    - character: "A.E. Houseman, aged 18 to 26"
+      performer: "Matthew Floyd Miller"
+      person_id: "76691"
+      covers: null
+      start: null
+      end: null
+    - character: "Chamberlain"
+      performer: "Peter A Smith"
+      person_id: "88991"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfred William Pollard"
+      performer: "David Turner"
+      person_id: "22366"
+      covers: null
+      start: null
+      end: null
+    - character: "Moses John Jackson"
+      performer: "Brian Hutchison"
+      person_id: "12876"
+      covers: null
+      start: null
+      end: null
+    - character: "Chairman of Selection Committee; Charon; Jerome K. Jerome; John Ruskin; Oscar Wilde"
+      performer: "Julian Gamble"
+      person_id: "61074"
+      covers: null
+      start: null
+      end: null
+    - character: "Bunthorne; John Percival Postgate; Mark Pattison; Robinson Ellis; W.T. Stead"
+      performer: "Andrew McGinn"
+      person_id: "4763"
+      covers: null
+      start: null
+      end: null
+    - character: "Benjamin Jowett; Frank Harris; Henry Labouchère; Walter Pater"
+      performer: "Guy Paul"
+      person_id: "42363"
+      covers: null
+      start: null
+      end: null
+    - character: "Katharine Houseman"
+      performer: "Caitlin Muelder"
+      person_id: "13979"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Aaron Krohn"
+      person_id: "486"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -208,6 +317,34 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Mathew August"
+      person_id: "76514"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing & Special Projects"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Associate Director of Development"
+      name: "Rachel Norton"
+      person_id: "90861"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "costume designer"
       name: "Bob Crowley"
@@ -228,10 +365,60 @@ people:
       role: "sound designer"
       name: "Scott Lehrer"
       person_id: "99012"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Wig Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Shelly Sabel"
+      person_id: "pbp-shellysabel"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Marc Salzberg"
+      person_id: "72053"
+    - department: "design"
+      role: "Associate Hair Design"
+      name: "Leslie Evers"
+      person_id: "pbp-leslieevers"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Larry Brown"
+      person_id: "64655"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Lynette Mauro"
+      person_id: "70399"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "lct production manager"
       name: "Jeff Hamlin"
@@ -242,6 +429,21 @@ people:
     - role: "stage manager"
       name: "Susie Cordon"
       person_id: "102263"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "LCT Assistant Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "Stage Manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+    - role: "Assistant Stage Manager"
+      name: "John J Harmon"
+      person_id: "57802"
+    - role: "Assistant Stage Manager"
+      name: "Jennifer N Rogers"
+      person_id: "54574"
   orchestra: []
   replacements: []
 box_office:
@@ -437,17 +639,11 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "non-new-york-venue"
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -471,7 +667,7 @@ sources:
 
 # The Invention Of Love
 
-*Original play · opened 29 March 2001 at the Lyceum Theatre, London*
+*Original play · opened 29 March 2001 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -483,21 +679,18 @@ Considered by many to be Stoppard's finest play, it has been called "esoteric". 
 | Field | Value |
 | --- | --- |
 | Opened | 2001-03-29 |
-| Previewed from | — |
+| Previewed from | 2001-03-01 |
+| Previews | 31 |
 | Closed | 2001-06-30 |
 | Performances | 108 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Lyceum Theatre | London | 2001-03-29 | 2001-06-30 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -507,7 +700,10 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | A.E. Houseman, aged 77 | Richard Easton |
 | Alfred William Pollard | Michael Stuhlbarg |
 | Benjamin Jowett | Byron Jennings |
+| Benjamin Jowett; Henry Labouchére | Byron Jennings |
+| Bunthorne; Oscar Wilde | Daniel Davis |
 | Chairman of Selection Committee | Andrew McGinn |
+| Chairman of Selection Committee; Ensemble | Andrew McGinn |
 | Chamberlain | Mark Nelson |
 | Charon | Jeff Weiss |
 | Ensemble | Brian Hutchison |
@@ -516,12 +712,16 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Matthew Floyd Miller |
 | Ensemble | Neal Dodson |
 | Ensemble | Peter A Smith |
+| Frank Harris; Walter Pater | Martin Rayner |
 | Jerome K. Jerome | Julian Gamble |
+| Jerome K. Jerome; John Ruskin | Paul Hecht |
 | John Percival Postgate | Guy Paul |
+| John Percival Postgate; Robinson Ellis | Guy Paul |
 | John Ruskin | Paul Hecht |
 | Katharine Houseman | Caitlin Muelder |
 | Katharine Houseman | Mireille Enos |
 | Mark Pattison | Peter McRobbie |
+| Mark Pattison; W.T. Stead | Peter McRobbie |
 | Moses John Jackson | David Harbour |
 | Oscar Wilde | Daniel Davis |
 | Walter Pater | Martin Rayner |
@@ -530,7 +730,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A.E. Houseman, aged 18 to 26 | Matthew Floyd Miller | Understudy/Swing |
+| A.E. Houseman, aged 77 | Martin Rayner | Understudy/Swing |
+| Alfred William Pollard | David Turner | Understudy/Swing |
+| Benjamin Jowett; Frank Harris; Henry Labouchère; Walter Pater | Guy Paul | Understudy/Swing |
+| Bunthorne; John Percival Postgate; Mark Pattison; Robinson Ellis; W.T. Stead | Andrew McGinn | Understudy/Swing |
+| Chairman of Selection Committee; Charon; Jerome K. Jerome; John Ruskin; Oscar Wilde | Julian Gamble | Understudy/Swing |
+| Chamberlain | Peter A Smith | Understudy/Swing |
+| Ensemble | Aaron Krohn | Understudy/Swing |
+| Katharine Houseman | Caitlin Muelder | Understudy/Swing |
+| Moses John Jackson | Brian Hutchison | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -542,6 +757,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Mathew August |
+| Director | Jack O'Brien |
+| LCT Artistic Director | Andre Bishop |
+| LCT Associate Director of Development | Rachel Norton |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing & Special Projects | Thomas Cott |
 | assistant director | Mathew August |
 | director | Jack O'Brien |
 | lct director of development | Hattie K Jutagir |
@@ -551,6 +773,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Lynette Mauro |
+| Assistant Scenic Design | Larry Brown |
+| Associate Hair Design | Leslie Evers |
+| Associate Lighting Design | Shelly Sabel |
+| Associate Scenic Design | Ted LeFevre |
+| Associate Sound Design | Marc Salzberg |
+| Costume Design | Bob Crowley |
+| Hair Design | David Brian Brown |
+| Lighting Design | Brian MacDevitt |
+| Sound Design | Scott Lehrer |
+| Wig Design | David Brian Brown |
 | associate scenic designer | Edmund A. Lefevre Jr. |
 | costume designer | Bob Crowley |
 | hair and wig designer | David Brian Brown |
@@ -561,6 +794,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Frank Verlizzo, James Russek |
+| Assistant Company Manager | Anthony LaTorella |
+| Company Manager | Gillian Roth |
+| LCT Associate General Manager | Mala Yee Mosher |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
+| Producer | Lincoln Center Theater |
 | advertising | Frank Verlizzo |
 | company manager | Gillian Roth |
 | lct casting | Daniel Swee |
@@ -572,6 +813,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jennifer N Rogers, John J Harmon |
+| LCT Assistant Production Manager | Paul Smithyman |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Susie Cordon |
 | assistant stage manager | Jennifer N Rogers |
 | lct production manager | Jeff Hamlin |
 | stage manager | Susie Cordon |
@@ -584,6 +829,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Elizabeth Smith |
+| Original Music | Bob James |
+| Photographer | Paul Kolnik |
+| Playwright | Tom Stoppard |
+| Set Design | Bob Crowley |
 | dialect coach | Elizabeth A Smith |
 | playwright | Tom Stoppard |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -629,15 +879,9 @@ The play begins with A. E. Housman, dead at age 77, standing on the bank of the 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
-
-Flags: `non-new-york-venue`, `no-understudies`
 
 ## Sources
 

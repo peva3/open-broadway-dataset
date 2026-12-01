@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-01-07"
-  closing: null
+  closing: "1935-09-28"
 counts:
   previews: null
   performances: 305
@@ -22,7 +22,7 @@ venues:
     - name: "Empire Theatre"
       city: "New York"
       start: "1935-01-07"
-      end: null
+      end: "1935-09-28"
       note: null
   pre_broadway:
     flagged: false
@@ -143,12 +143,27 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "costume designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
+      name: "Harry Moses"
+      person_id: "44258"
+    - role: "Producer"
       name: "Harry Moses"
       person_id: "44258"
   crew:
@@ -158,8 +173,65 @@ people:
     - role: "general stage manager"
       name: "Harry Hanlon"
       person_id: "44033"
+    - role: "General Stage Manager"
+      name: "Harry Hanlon"
+      person_id: "44033"
+    - role: "Assistant Stage Manager"
+      name: "Edward T Howe"
+      person_id: "28329"
+    - role: "Assistant Stage Manager"
+      name: "Sanford McCauley"
+      person_id: "98575"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Charles Wiley Jr."
+      person_id: "17157"
+      character: "Benny"
+    - role: "Replacement Performer"
+      name: "Luise G. Huntington"
+      person_id: "pbp-luiseghuntington"
+      character: "Bridget"
+    - role: "Replacement Performer"
+      name: "Gretchen Rickel"
+      person_id: "pbp-gretchenrickel"
+      character: "Dee"
+    - role: "Replacement Performer"
+      name: "Jessie Royce Landis"
+      person_id: "55297"
+      character: "Delia Lovell"
+    - role: "Replacement Performer"
+      name: "Donald Willson"
+      person_id: "24405"
+      character: "John Halsey"
+    - role: "Replacement Performer"
+      name: "Robert Lowes"
+      person_id: "94454"
+      character: "Joseph Ralston"
+    - role: "Replacement Performer"
+      name: "Alex Courtney"
+      person_id: "2471"
+      character: "Lanning Halsey"
+    - role: "Replacement Performer"
+      name: "Diana Croye"
+      person_id: "23260"
+      character: "Mrs. Jennie Meade"
+    - role: "Replacement Performer"
+      name: "Gloria Mann"
+      person_id: "41101"
+      character: "Susan"
+    - role: "Replacement Performer"
+      name: "Marjorie Lord"
+      person_id: "74435"
+      character: "Tina"
+    - role: "Replacement Performer"
+      name: "Jackie Grimes"
+      person_id: "50802"
+      character: "Tommy"
+    - role: "Replacement Performer"
+      name: "Yvonne Mann"
+      person_id: "112425"
+      character: "Young Tina"
 box_office:
   source: null
   first_week: null
@@ -192,7 +264,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -230,12 +301,13 @@ The original production was produced by Harry Moses, staged by Guthrie McClintic
 | --- | --- |
 | Opened | 1935-01-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-09-28 |
 | Performances | 305 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Empire Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -267,6 +339,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Benny | Charles Wiley Jr. | Replacement Performer |
+| Bridget | Luise G. Huntington | Replacement Performer |
+| Dee | Gretchen Rickel | Replacement Performer |
+| Delia Lovell | Jessie Royce Landis | Replacement Performer |
+| John Halsey | Donald Willson | Replacement Performer |
+| Joseph Ralston | Robert Lowes | Replacement Performer |
+| Lanning Halsey | Alex Courtney | Replacement Performer |
+| Mrs. Jennie Meade | Diana Croye | Replacement Performer |
+| Susan | Gloria Mann | Replacement Performer |
+| Tina | Marjorie Lord | Replacement Performer |
+| Tommy | Jackie Grimes | Replacement Performer |
+| Young Tina | Yvonne Mann | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -275,18 +364,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | costume designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Saul Abraham |
+| Press | William Fields |
+| Press Representative | John Peter Toohey |
+| Producer | Harry Moses |
 | business manager | Saul Abraham |
 | press representative | John Peter Toohey |
 | producer | Harry Moses |
@@ -295,6 +391,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Edward T Howe, Sanford McCauley |
+| General Stage Manager | Harry Hanlon |
 | assistant stage manager | Edward T Howe |
 | general stage manager | Harry Hanlon |
 
@@ -306,6 +404,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From A Novel | Edith Wharton |
+| Writer | Zoe Akins |
 | playwright | Zoe Akins |
 
 ## Box Office
@@ -334,7 +434,6 @@ The final scene occurs in June 1854, the night before Tina's marriage to Lanning
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

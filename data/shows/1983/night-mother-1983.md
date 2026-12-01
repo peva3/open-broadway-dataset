@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-03-24"
   opening: "1983-03-31"
   closing: "1984-02-26"
 counts:
-  previews: null
+  previews: 8
   performances: 380
   intermissions: 0
 runtime_minutes: null
@@ -58,12 +58,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Thelma Cates"
+      performer: "Helen Harrelson"
+      person_id: "45260"
+      covers: null
+      start: null
+      end: null
+    - character: "Jessie Cates"
+      performer: "Phyllis Somerville"
+      person_id: "90112"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Tom Moore"
+      person_id: "105521"
+    - department: "direction"
+      role: "Director"
       name: "Tom Moore"
       person_id: "105521"
     - department: "design"
@@ -78,6 +94,22 @@ people:
       role: "lighting designer"
       name: "James F Ingalls"
       person_id: "51493"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Heidi Ettinger"
+      person_id: "44926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Heidi Ettinger"
+      person_id: "44926"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Hairdresser"
+      name: "Gerry Leddy"
+      person_id: "40115"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -88,6 +120,27 @@ people:
     - role: "associate producer"
       name: "William P Suter"
       person_id: "111283"
+    - role: "Producer"
+      name: "Dann Byck"
+      person_id: "pbp-dannbyck"
+    - role: "Producer"
+      name: "Wendell Cherry"
+      person_id: "pbp-wendellcherry"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Producer"
+      name: "Nicholas Paleologos"
+      person_id: "pbp-nicholaspaleologos"
+    - role: "Associate Producer"
+      name: "William P Suter"
+      person_id: "111283"
+    - role: "Original Producer"
+      name: "American Repertory Theater"
+      person_id: "pbp-americanrepertorytheater"
   crew:
     - role: "stage manager"
       name: "Jack Gianino"
@@ -95,6 +148,12 @@ people:
     - role: "production stage manager"
       name: "Steven Beckler"
       person_id: "101619"
+    - role: "Production Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Stage Manager"
+      name: "Jack Gianino"
+      person_id: "50267"
   orchestra: []
   replacements: []
 box_office:
@@ -186,11 +245,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -227,7 +283,8 @@ The play is about a daughter, Jessie, and her mother, Thelma. It begins with Jes
 | Field | Value |
 | --- | --- |
 | Opened | 1983-03-31 |
-| Previewed from | — |
+| Previewed from | 1983-03-24 |
+| Previews | 8 |
 | Closed | 1984-02-26 |
 | Performances | 380 |
 | Intermissions | 0 |
@@ -252,7 +309,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jessie Cates | Phyllis Somerville | Understudy/Swing |
+| Thelma Cates | Helen Harrelson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -262,12 +326,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tom Moore |
 | director | Tom Moore |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Heidi Ettinger |
+| Hairdresser | Gerry Leddy |
+| Lighting Design | James F Ingalls |
+| Scenic Design | Heidi Ettinger |
 | costume designer | Heidi Landesman |
 | lighting designer | James F Ingalls |
 | special effects designer | Chic Silber |
@@ -276,6 +345,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | William P Suter |
+| Casting | Mary Colquhoun |
+| Company Manager | Sam Pagliaro |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Hunt / Pucci Associates |
+| Original Producer | American Repertory Theater |
+| Producer | Dann Byck, Frederick Zollo, Nicholas Paleologos, The Shubert Organization, Wendell Cherry |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | William P Suter |
 | casting | Mary Colquhoun |
@@ -289,6 +366,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Steven Beckler |
+| Stage Manager | Jack Gianino |
 | production stage manager | Steven Beckler |
 | stage manager | Jack Gianino |
 
@@ -300,6 +379,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Richard Feldman |
+| Special Effects | Chic Silber |
+| Writer | Marsha Norman |
 | playwright | Marsha Norman |
 | production photographer | Richard Feldman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -333,14 +415,12 @@ By the end of the evening, Thelma concludes that she has never really known her 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

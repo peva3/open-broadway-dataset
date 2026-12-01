@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Earl Carroll's Broadway Theatre"
       city: "New York"
       start: "1932-09-27"
       end: "1932-12-10"
@@ -534,6 +534,181 @@ people:
       start: null
       end: null
       note: null
+    - character: "Announcer; Defendant; Frank; Joe Miller, Jr.; Milton; Mortimer; Paul"
+      performer: "Milton Berle"
+      person_id: "80054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma; Fourth Girl; Helen; Lil; Miss Scrib; Mrs. Bragg; The Aviatrix"
+      performer: "Helen Broderick"
+      person_id: "45032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Girl; German Girl; Lady; Marcelle; Ray Kavanaugh's Vanities Band"
+      performer: "Marcelle Edwards"
+      person_id: "72127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Inebriate\" Performer; John in \"The Centenarian\"; McPherson; Sidney; The Engineer; The Judge"
+      performer: "Will Fyffe"
+      person_id: "109955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Love is My Inspiration\" Performer; \"My Darling\" Performer; Bill; Chuck; Johann Strauss; Spaniard"
+      performer: "John Hale"
+      person_id: "57637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Forsaken\" Performer; \"My Darling\" Performer; \"Take Me Away\" Performer; English Girl; Mazie; Mimi; Ray Kavanaugh's Vanities Band; Third Girl"
+      performer: "Josephine Huston"
+      person_id: "60204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernest; George; John in \"The Cabinet of Doctor X\"; Pedestrian; Prosecutor"
+      performer: "Lester J Crawford"
+      person_id: "66835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Love In Five Languages\" Performer; Albert; Andre; Englishman; Frenchman; German; Russian; Spaniard; The Aviator; The Doctor"
+      performer: "André Randall"
+      person_id: "4848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"I've Got A Right To Sing The Blues\" Performer; \"Rockin' in Rhythm\" Performer; Mrs. Joe Miller, Jr.; Ray Kavanaugh's Vanities Band; Sara; Singer"
+      performer: "Lillian Shade"
+      person_id: "67535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attorney for Defense; Dr. X. Lummox; Englishman; John Madison, Sr.; Minister; Teddy; The Captain"
+      performer: "Edwin Styles"
+      person_id: "28588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beryl; Girl; Publisher's Daughter; Ray Kavanaugh's Vanities Band; Second Girl; Spanish Girl"
+      performer: "Beryl Wallace"
+      person_id: "10131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Midshipmen\" Performer; \"The Oriental Express\" Performer"
+      performer: "The Celebrated Helen Jackson Girls"
+      person_id: "pbp-thecelebratedhelenjacksongirls"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Girl; The Tall One"
+      performer: "Helene Calahan"
+      person_id: "45766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claire; The Tall One"
+      performer: "Claire Carter"
+      person_id: "18333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Arthur Cremashi"
+      person_id: "pbp-arthurcremashi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Nurse; The Tall One"
+      performer: "Evelyn Crowell"
+      person_id: "32844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Raven\" Performer; \"The Soul of the Danube\" Performer"
+      performer: "Harriet Hoctor"
+      person_id: "43549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Tall One"
+      performer: "Ann Howard"
+      person_id: "pbp-annhoward"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk of the Court; Santa Claus"
+      performer: "Eddie Jones"
+      person_id: "26761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evelyn; The Tall One"
+      performer: "Evelyn Joslyn"
+      person_id: "32915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Tall One; Vivian"
+      performer: "Vivian Keefer"
+      person_id: "108167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nelda; The Tall One"
+      performer: "Nelda Kincaid"
+      person_id: "84189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Russian Girl; The Tall One"
+      performer: "Gay Orlova"
+      person_id: "37834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barman; German"
+      performer: "Martin Roses"
+      person_id: "75346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foreman of the Jury; The Viennese Publisher"
+      performer: "Teddy Wilson"
+      person_id: "103368"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -558,6 +733,14 @@ people:
       role: "lyricist"
       name: "Ted Koehler"
       person_id: "103233"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ray Kavanaugh"
+      person_id: "91551"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Edward Powell"
+      person_id: "28218"
     - department: "direction"
       role: "director (stage director)"
       name: "Howard Deighton"
@@ -566,16 +749,45 @@ people:
       role: "technical director"
       name: "William Oden Waller"
       person_id: "111263"
+    - department: "direction"
+      role: "Staging"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Howard Deighton"
+      person_id: "47390"
+    - department: "direction"
+      role: "Technical Director"
+      name: "William Oden Waller"
+      person_id: "111263"
     - department: "design"
       role: "scenic designer"
       name: "Vincente Minnelli"
       person_id: "107491"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "design"
+      role: "Costume Design"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+  producers:
+    - role: "Producer"
+      name: "Earl Carroll"
+      person_id: "26358"
   crew:
     - role: "stage manager"
       name: "Jack Kelly"
       person_id: "50376"
     - role: "assistant stage manager"
+      name: "Wesley Spears"
+      person_id: "109759"
+    - role: "Stage Manager"
+      name: "Jack Kelly"
+      person_id: "50376"
+    - role: "Assistant Stage Manager"
       name: "Wesley Spears"
       person_id: "109759"
   orchestra: []
@@ -633,7 +845,7 @@ sources:
 
 # Earl Carroll's Vanities [1932]
 
-*Original musical · opened 27 September 1932 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 27 September 1932 at the Earl Carroll's Broadway Theatre, New York*
 
 ## Run
 
@@ -641,11 +853,12 @@ sources:
 | --- | --- |
 | Opened | 1932-09-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1932-12-10 |
 | Performances | 87 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Earl Carroll's Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -656,24 +869,45 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "Forsaken" Performer; "My Darling" Performer; "Take Me Away" Performer; English Girl; Mazie; Mimi; Ray Kavanaugh's Vanities Band; Third Girl | Josephine Huston |
+| "I've Got A Right To Sing The Blues" Performer; "Rockin' in Rhythm" Performer; Mrs. Joe Miller, Jr.; Ray Kavanaugh's Vanities Band; Sara; Singer | Lillian Shade |
+| "Love In Five Languages" Performer; Albert; Andre; Englishman; Frenchman; German; Russian; Spaniard; The Aviator; The Doctor | André Randall |
+| "Love is My Inspiration" Performer; "My Darling" Performer; Bill; Chuck; Johann Strauss; Spaniard | John Hale |
 | "Take Me Away" Performer | Josephine Huston |
+| "The Inebriate" Performer; John in "The Centenarian"; McPherson; Sidney; The Engineer; The Judge | Will Fyffe |
+| "The Midshipmen" Performer; "The Oriental Express" Performer | The Celebrated Helen Jackson Girls |
 | "The Oriental Express" Performers | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| "The Raven" Performer; "The Soul of the Danube" Performer | Harriet Hoctor |
 | "The Soul of the Danube" Performer | Harriet Hoctor |
 | Andre | André Randall |
+| Announcer; Defendant; Frank; Joe Miller, Jr.; Milton; Mortimer; Paul | Milton Berle |
+| Attorney for Defense; Dr. X. Lummox; Englishman; John Madison, Sr.; Minister; Teddy; The Captain | Edwin Styles |
 | Barman | Martin Roses |
+| Barman; German | Martin Roses |
+| Beryl; Girl; Publisher's Daughter; Ray Kavanaugh's Vanities Band; Second Girl; Spanish Girl | Beryl Wallace |
 | Bill | John Hale |
 | Blind Justice | Euna Sinnott |
 | Claire | Claire Carter |
+| Claire; The Tall One | Claire Carter |
 | Clerk of the Court | Eddie Jones |
+| Clerk of the Court; Santa Claus | Eddie Jones |
 | Defendant | Milton Berle |
+| Emma; Fourth Girl; Helen; Lil; Miss Scrib; Mrs. Bragg; The Aviatrix | Helen Broderick |
+| Ernest; George; John in "The Cabinet of Doctor X"; Pedestrian; Prosecutor | Lester J Crawford |
+| Evelyn; The Tall One | Evelyn Joslyn |
+| First Girl; German Girl; Lady; Marcelle; Ray Kavanaugh's Vanities Band | Marcelle Edwards |
 | Foreman of the Jury | Teddy Wilson |
+| Foreman of the Jury; The Viennese Publisher | Teddy Wilson |
+| French Girl; The Tall One | Helene Calahan |
 | Frenchman | Ubaldo Russo |
 | Gentleman | Bill Spears |
 | John in "The Centenarian" | Will Fyffe |
 | John Madison, Sr. | Edwin Styles |
 | Lady | Marcelle Edwards |
 | Miss Scrib | Helen Broderick |
+| Musician | Arthur Cremashi |
 | Nelda | Nelda Kincaid |
+| Nelda; The Tall One | Nelda Kincaid |
 | Pennant Man | Earl Christie |
 | Performer | Andre Renaud |
 | Performer | Andy Costello |
@@ -682,7 +916,9 @@ No pre-Broadway engagement recorded.
 | Prosecutor | Lester Crawford |
 | Ray Kavanaugh's Vanities Band | Lillian Shade |
 | Russian | Bruno Sarti |
+| Russian Girl; The Tall One | Gay Orlova |
 | Second Girl | Beryl Wallace |
+| The Nurse; The Tall One | Evelyn Crowell |
 | The Small One | Sybil Elaine Krinney |
 | The Small One | Sylvia P Brown |
 | The Small One | Betty Ann Pulis |
@@ -728,6 +964,8 @@ No pre-Broadway engagement recorded.
 | The Tall One | Olive McLay |
 | The Tall One | Rosalie Fromson |
 | The Tall One | Ruth Mann |
+| The Tall One | Ann Howard |
+| The Tall One; Vivian | Vivian Keefer |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -735,10 +973,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Ray Kavanaugh |
+| Orchestrator | Edward Powell |
 | composer | Harold Arlen |
 | composer (additional music) | Henry Tobias |
 | lyricist | Ted Koehler |
@@ -749,6 +993,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Director | Howard Deighton |
+| Staging | Edgar MacGregor |
+| Technical Director | William Oden Waller |
 | director (stage director) | Howard Deighton |
 | technical director | William Oden Waller |
 
@@ -756,12 +1003,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Vincente Minnelli |
+| Scenic Design | Vincente Minnelli |
 | scenic designer | Vincente Minnelli |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Norman Carroll |
+| Press Representative | Charles Bochert |
+| Producer | Earl Carroll |
 | general manager | Norman Carroll |
 | press representative | Charles Bochert |
 
@@ -769,6 +1021,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Wesley Spears |
+| Stage Manager | Jack Kelly |
 | assistant stage manager | Wesley Spears |
 | stage manager | Jack Kelly |
 
@@ -780,6 +1034,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Dialogue | Eugene Conrad |
+| Additional Lyrics | Charles Tobias, Edward Heyman, Haven Gillespie, Sidney Clare, Will Fyffe |
+| Additional Music | Andre Renaud, Henry Tobias, Peter Tinturin, Richard Myers, Will Fyffe |
+| Ballets | Gluck Sandor |
+| Book | John McGowan |
+| Conception | Earl Carroll |
+| Dances | Ned McGurn |
+| Lyrics | Ted Koehler |
+| Music | Harold Arlen |
+| The Vanities Band | A. Singer, Al Stumkoff, Al Ulin, Albert Pearl, Arthur Cremashi, Arthur Faltin, Cookie Hanneford, Dick Landon, Edmond Ruggerio, Fred Hartman, Jack Swerdlow, Joseph Gingold, Mel Raub, Murray Blashe, Paul Nichamkus, Peter Altmayer, Ray Kavanaugh, Rudy Sims, Sam Verber, Samuel Spergel, Sol Deutsch, Steve Schultz, Wayne Lewis |
 | bookwriter | Jack McGowan |
 
 ## Box Office

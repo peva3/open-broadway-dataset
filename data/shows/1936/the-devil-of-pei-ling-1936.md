@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-02-20"
-  closing: null
+  closing: "1936-02-29"
 counts:
   previews: null
   performances: 11
@@ -22,7 +22,7 @@ venues:
     - name: "Adelphi Theatre"
       city: "New York"
       start: "1936-02-20"
-      end: null
+      end: "1936-02-29"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Professor Jerome Deeger"
+      performer: "Halliam Bosworth"
+      person_id: "42991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hendricks"
+      performer: "Clement Wilenchick"
+      person_id: "18975"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,14 +122,25 @@ people:
       role: "director"
       name: "Seth Arnold"
       person_id: "99330"
+    - department: "direction"
+      role: "Director"
+      name: "Seth Arnold"
+      person_id: "99330"
     - department: "design"
       role: "scenic designer"
       name: "Karl Amend"
       person_id: "61876"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl O Amend"
+      person_id: "61923"
   producers:
     - role: "producer"
       name: "Inc. O.e. Wee"
       person_id: "85627"
+    - role: "Producer"
+      name: "O.E. Wee, Inc."
+      person_id: "pbp-oeweeinc"
   crew: []
   orchestra: []
   replacements: []
@@ -152,7 +177,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -182,12 +206,13 @@ sources:
 | --- | --- |
 | Opened | 1936-02-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-02-29 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Adelphi Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -200,6 +225,7 @@ No pre-Broadway engagement recorded.
 | Dorothy Crawford | Nancy Haswin |
 | Dr. Jerry Smith | Robert Shayne |
 | Hendricks | Clem Wilenchick |
+| Hendricks | Clement Wilenchick |
 | Inspector Tommy Conroy | Edgar Mason |
 | Miss Collins | Annette Robinson |
 | Neenah | Elizabeth Langille |
@@ -207,12 +233,17 @@ No pre-Broadway engagement recorded.
 | Officer Murphy | John Alexander |
 | Paul Silvio | Craig Ward |
 | Professor Jerome Deeger | Hallam Bosworth |
+| Professor Jerome Deeger | Halliam Bosworth |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -222,18 +253,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Seth Arnold |
 | director | Seth Arnold |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Karl O Amend |
 | scenic designer | Karl Amend |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | O.E. Wee, Inc. |
 | producer | Inc. O.e. Wee |
 
 ## Stage Crew
@@ -246,7 +280,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Dramatization | Howard Chenery |
+| Source Material | Herbert Asbury |
 
 ## Box Office
 
@@ -266,7 +303,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

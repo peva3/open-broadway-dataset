@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1954-05-19"
-  closing: null
+  closing: "1954-05-30"
 counts:
   previews: null
   performances: 15
@@ -23,7 +23,7 @@ venues:
     - name: "City Center"
       city: "New York"
       start: "1954-05-19"
-      end: null
+      end: "1954-05-30"
       note: null
   pre_broadway:
     flagged: false
@@ -297,6 +297,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Alfredo; Gabriel von Eisenstein [Alternate]"
+      performer: "Lloyd Thomas Leech"
+      person_id: "68267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfredo [Alternate]"
+      performer: "Harold Brown"
+      person_id: "43225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosalinda [Alternate]"
+      performer: "Guen Omeron"
+      person_id: "42140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Falke"
+      performer: "John Tyers"
+      person_id: "90522"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -313,12 +341,24 @@ people:
       role: "musical director"
       name: "Thomas Martin"
       person_id: "104632"
+    - department: "music"
+      role: "Musical Director"
+      name: "Thomas Martin"
+      person_id: "104632"
     - department: "direction"
       role: "director (staging)"
       name: "Glenn Jordan"
       person_id: "40974"
     - department: "direction"
       role: "choreographer"
+      name: "Robert Pagent"
+      person_id: "94634"
+    - department: "direction"
+      role: "Staging"
+      name: "Glenn Jordan"
+      person_id: "40974"
+    - department: "direction"
+      role: "Choreographer"
       name: "Robert Pagent"
       person_id: "94634"
     - department: "design"
@@ -329,10 +369,21 @@ people:
       role: "costume designer"
       name: "John Boyt"
       person_id: "56949"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Boyt"
+      person_id: "56949"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Center Light Opera Company"
+      person_id: "pbp-newyorkcitycenterlightoperacompany"
   crew:
     - role: "stage manager"
       name: "Hans Sondheimer"
@@ -340,6 +391,15 @@ people:
     - role: "production stage manager"
       name: "Lucia Victor"
       person_id: "69772"
+    - role: "Production Stage Manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "Stage Manager"
+      name: "Hans Sondheimer"
+      person_id: "43125"
+    - role: "Stage Manager"
+      name: "Lee Williams"
+      person_id: "pbp-leewilliams"
   orchestra: []
   replacements: []
 box_office:
@@ -375,7 +435,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -404,12 +463,13 @@ sources:
 | --- | --- |
 | Opened | 1954-05-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1954-05-30 |
 | Performances | 15 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | City Center, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -421,8 +481,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Adele | Adelaide Bishop |
 | Alfredo | Harold Brown |
+| Alfredo [Alternate] | Harold Brown |
+| Alfredo; Gabriel von Eisenstein [Alternate] | Lloyd Thomas Leech |
 | Blind | Carl Nicholas |
 | Boris | Robert Pagent |
+| Dr. Falke | John Tyers |
 | Dr. Falke | John Tyers |
 | Frank | Stanley Carlson |
 | Frosch | Colee Worth |
@@ -450,6 +513,7 @@ No pre-Broadway engagement recorded.
 | Prince Orlofsky | Donald Gramm |
 | Rosalinda | Gloria Lind |
 | Rosalinda | Guen Omeron |
+| Rosalinda [Alternate] | Guen Omeron |
 | Sally | Lidija Franklin |
 | Servant | Stanley Bakis |
 | Servant | Alan James |
@@ -464,10 +528,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Thomas Martin |
 | composer | Johann Strauss Jr. |
 | lyricist | Arthur Anderson |
 | musical director | Thomas Martin |
@@ -476,6 +545,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Pagent |
+| Staging | Glenn Jordan |
 | choreographer | Robert Pagent |
 | director (staging) | Glenn Jordan |
 
@@ -483,6 +554,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Boyt |
+| Lighting Design | Jean Rosenthal |
 | costume designer | John Boyt |
 | lighting designer | Jean Rosenthal |
 
@@ -490,12 +563,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Gilman Haskell |
+| Press Representative | John L Toohey |
+| Producer | New York City Center Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Lucia Victor |
+| Stage Manager | Hans Sondheimer, Lee Williams |
 | production stage manager | Lucia Victor |
 | stage manager | Hans Sondheimer |
 
@@ -507,6 +585,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Glenn Jordan |
+| English Book and Lyrics By | Ruth Martin, Thomas Martin |
+| Libretto | Carl Haffner, Richard Genee |
+| Music | Johann Strauss Jr. |
+| Production Assistant | Michael Shurtleff |
 | bookwriter | Thomas Martin |
 | librettist | Carl Haffner |
 | libretto | Gladys Unger |
@@ -530,7 +613,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

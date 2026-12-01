@@ -15,12 +15,12 @@ dates:
   closing: "2020-01-19"
 counts:
   previews: null
-  performances: 0
+  performances: 391
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "2019-04-07"
       end: "2020-01-19"
@@ -157,7 +157,103 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Chris Bannow"
+      person_id: "17672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "J Bernard Calloway"
+      person_id: "49281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aisha Mitchell"
+      person_id: "pbp-aishamitchell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sasha Hutchings"
+      person_id: "98853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Carnes"
+      performer: "Mitch Tebo"
+      person_id: "pbp-mitchtebo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Katie Thompson"
+      person_id: "pbp-katiethompson"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Curly McLain; Will Parker; Jud Fry; Ali Hakim; Mike"
+      performer: "Chris Bannow"
+      person_id: "17672"
+      covers: null
+      start: null
+      end: null
+    - character: "Lead Dancer"
+      performer: "Demetia Hopkins Greene"
+      person_id: "22911"
+      covers: null
+      start: null
+      end: null
+    - character: "Laurey Williams; Ado Annie; Lead Dancer"
+      performer: "Sasha Hutchings"
+      person_id: "98853"
+      covers: null
+      start: null
+      end: null
+    - character: "Curly McLain; Will Parker; Cord Elam; Jud Fry; Mike"
+      performer: "Denver Milord"
+      person_id: "23101"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Eller; Gertie Cummings; Andrew Carnes"
+      performer: "Kristie Dale Sanders"
+      person_id: "64149"
+      covers: null
+      start: null
+      end: null
+    - character: "Laurey Williams; Ado Annie; Gertie Cummings"
+      performer: "Chelsea Lee Williams"
+      person_id: "17460"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Eller"
+      performer: "Mallory Portnoy"
+      person_id: "71812"
+      covers: null
+      start: null
+      end: null
+    - character: "Cord Elam; Andrew Carnes"
+      performer: "Will Mann"
+      person_id: "110005"
+      covers: null
+      start: null
+      end: null
+    - character: "Ali Hakim"
+      performer: "Anthony Cason"
+      person_id: "6142"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -177,6 +273,26 @@ people:
       role: "composer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - department: "music"
+      role: "Conductor"
+      name: "Nathan Koci"
+      person_id: "83927"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Michael Bellar"
+      person_id: "pbp-michaelbellar"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Daniel Kluger"
+      person_id: "20970"
+    - department: "music"
+      role: "Music Director"
+      name: "Nathan Koci"
+      person_id: "83927"
+    - department: "music"
+      role: "Additional Vocal Arrangements"
+      name: "Nathan Koci"
+      person_id: "83927"
     - department: "direction"
       role: "director"
       name: "Daniel Fish"
@@ -185,6 +301,26 @@ people:
       role: "choreographer"
       name: "John Heginbotham"
       person_id: "57689"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Fish"
+      person_id: "20917"
+    - department: "direction"
+      role: "Choreographer"
+      name: "John Heginbotham"
+      person_id: "57689"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jordan Fein"
+      person_id: "pbp-jordanfein"
+    - department: "direction"
+      role: "Original Choreographer"
+      name: "Agnes de+Mille"
+      person_id: "1397"
+    - department: "direction"
+      role: "Artistic Director, Circle in the Square Theatre and Theatre School"
+      name: "Theodore Mann"
+      person_id: "104166"
     - department: "design"
       role: "sound designer"
       name: "Drew Levy"
@@ -205,6 +341,62 @@ people:
       role: "costume designer"
       name: "Terese Wadden"
       person_id: "103464"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lee Jellinek"
+      person_id: "pbp-leejellinek"
+    - department: "design"
+      role: "Costume Design"
+      name: "Terese Wadden"
+      person_id: "103464"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Scott Zielinski"
+      person_id: "99093"
+    - department: "design"
+      role: "Projection Design"
+      name: "Joshua Thorson"
+      person_id: "60377"
+    - department: "design"
+      role: "Sound Design"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Wig and Makeup Designer"
+      name: "Anne Ford Coates"
+      person_id: "5818"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Frank J. Oliva"
+      person_id: "pbp-frankjoliva"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Grace Laubacher"
+      person_id: "pbp-gracelaubacher"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Justin Hall"
+      person_id: "61571"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Rachel Townsend"
+      person_id: "pbp-racheltownsend"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Nick Graci"
+      person_id: "pbp-nickgraci"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Sam Lerner"
+      person_id: "pbp-samlerner"
+    - department: "design"
+      role: "Original Props Designer"
+      name: "Noah Mease"
+      person_id: "pbp-noahmease"
   producers:
     - role: "producer"
       name: "Summerscape"
@@ -212,9 +404,111 @@ people:
     - role: "associate producer"
       name: "Square+1+Theatrics"
       person_id: "100717"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Eva Price"
+      person_id: "32660"
+    - role: "Producer"
+      name: "Level Forward"
+      person_id: "pbp-levelforward"
+    - role: "Producer"
+      name: "Abigail Disney"
+      person_id: "pbp-abigaildisney"
+    - role: "Producer"
+      name: "Barbara Manocherian &amp; Carl Moellenberg"
+      person_id: "pbp-barbaramanocherianampcarlmoellenberg"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "Mickey Liddell &amp; Robert Ahrens"
+      person_id: "pbp-mickeyliddellamprobertahrens"
+    - role: "Producer"
+      name: "BSL Enterprises &amp; Magicspace Entertainment"
+      person_id: "pbp-bslenterprisesampmagicspaceentertainment"
+    - role: "Producer"
+      name: "Berlind Productions"
+      person_id: "pbp-berlindproductions"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "Cornice Productions"
+      person_id: "pbp-corniceproductions"
+    - role: "Producer"
+      name: "Bard Fisher/R. Gold"
+      person_id: "pbp-bardfisherrgold"
+    - role: "Producer"
+      name: "LAMF/J. Geller"
+      person_id: "pbp-lamfjgeller"
+    - role: "Producer"
+      name: "T. Narang &amp; ZKM Media"
+      person_id: "pbp-tnarangampzkmmedia"
+    - role: "Producer"
+      name: "The RFBV Group"
+      person_id: "103889"
+    - role: "Producer"
+      name: "Araca/IPN"
+      person_id: "pbp-aracaipn"
+    - role: "Producer"
+      name: "St. Ann's Warehouse"
+      person_id: "pbp-stannswarehouse"
+    - role: "Consulting Producer"
+      name: "Tamar Climan"
+      person_id: "102973"
+    - role: "Associate Producer"
+      name: "Tanninger Entertainment"
+      person_id: "pbp-tanningerentertainment"
+  crew:
+    - role: "Production Stage Manager"
+      name: "James Latus"
+      person_id: "51788"
+    - role: "Stage Manager"
+      name: "Jason Kaiser"
+      person_id: "pbp-jasonkaiser"
+    - role: "Assistant Stage Manager"
+      name: "Veronica Lee"
+      person_id: "pbp-veronicalee"
+  orchestra:
+    - instrument: "Accordian/Drums"
+      performer: "Nathan Koci"
+      person_id: "83927"
+      chair: null
+    - instrument: "Mandolin/Electric Guitar"
+      performer: "Joe Brent"
+      person_id: "56248"
+      chair: null
+    - instrument: "Pedal Steel/Acoustic Guitar/Electric Guitar"
+      performer: "Brett Parnell"
+      person_id: "pbp-brettparnell"
+      chair: null
+    - instrument: "Banjo"
+      performer: "Hilary Hawke"
+      person_id: "pbp-hilaryhawke"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sarah Goldfeather"
+      person_id: "pbp-sarahgoldfeather"
+      chair: null
+    - instrument: "Cello"
+      performer: "Leah Coloff"
+      person_id: "pbp-leahcoloff"
+      chair: null
+    - instrument: "Bass"
+      performer: "Eleonore Oppenheim"
+      person_id: "pbp-eleonoreoppenheim"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Trista Dollison"
+      person_id: "106195"
+      character: "Ado Annie; Gertie Cummings"
+    - role: "Replacement Performer"
+      name: "Luke Marinkovich"
+      person_id: "70169"
+      character: "Ali Hakim; Jud Fry; Mike; Will Parker"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-03-24"
@@ -463,12 +757,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -492,7 +783,7 @@ sources:
 
 # Oklahoma!
 
-*Revival musical · opened 07 April 2019 at the Circle in the Square (Broadway), New York*
+*Revival musical · opened 07 April 2019 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -506,11 +797,12 @@ This musical, building on the innovations of the earlier Show Boat, epitomized t
 | --- | --- |
 | Opened | 2019-04-07 |
 | Previewed from | 2019-03-19 |
+| Previews | unknown |
 | Closed | 2020-01-19 |
-| Performances | unknown |
+| Performances | 391 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -527,6 +819,7 @@ No pre-Broadway engagement recorded.
 | Ali Hakim | Will Brill |
 | Ali Hakim, Curly McLain, Jud Fry, Mile | Chris Bannow |
 | Andrew Carnes | Mitch Tebow |
+| Andrew Carnes | Mitch Tebo |
 | Aunt Eller | Mary Testa |
 | Aunt Eller, Gertie Cummings | Kristie Dale Sanders |
 | Cord Elam | Anthony Cason |
@@ -538,18 +831,45 @@ No pre-Broadway engagement recorded.
 | Lead Dancer | Demetia Hopkins Greene |
 | Lead Dancer | Gabrielle Hamilton |
 | Mike | Will Mann |
+| Unnamed role | Chris Bannow |
+| Unnamed role | J Bernard Calloway |
+| Unnamed role | Sasha Hutchings |
+| Unnamed role | Aisha Mitchell |
+| Unnamed role | Katie Thompson |
 | Will Parker | James Davis |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ali Hakim | Anthony Cason | Understudy/Swing |
+| Aunt Eller | Mallory Portnoy | Understudy/Swing |
+| Aunt Eller; Gertie Cummings; Andrew Carnes | Kristie Dale Sanders | Understudy/Swing |
+| Cord Elam; Andrew Carnes | Will Mann | Understudy/Swing |
+| Curly McLain; Will Parker; Cord Elam; Jud Fry; Mike | Denver Milord | Understudy/Swing |
+| Curly McLain; Will Parker; Jud Fry; Ali Hakim; Mike | Chris Bannow | Understudy/Swing |
+| Laurey Williams; Ado Annie; Gertie Cummings | Chelsea Lee Williams | Understudy/Swing |
+| Laurey Williams; Ado Annie; Lead Dancer | Sasha Hutchings | Understudy/Swing |
+| Lead Dancer | Demetia Hopkins Greene | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ado Annie; Gertie Cummings | Trista Dollison | Replacement Performer |
+| Ali Hakim; Jud Fry; Mike; Will Parker | Luke Marinkovich | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Vocal Arrangements | Nathan Koci |
+| Assistant Conductor | Michael Bellar |
+| Conductor | Nathan Koci |
+| Music Director | Nathan Koci |
+| Orchestrations | Daniel Kluger |
 | composer | Richard Rodgers |
 | lyricist | Oscar Hammerstein II |
 | music director | Nathan Koci |
@@ -559,6 +879,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Circle in the Square Theatre and Theatre School | Theodore Mann |
+| Associate Director | Jordan Fein |
+| Choreographer | John Heginbotham |
+| Director | Daniel Fish |
+| Original Choreographer | Agnes de+Mille |
 | choreographer | John Heginbotham |
 | director | Daniel Fish |
 
@@ -566,6 +891,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Rachel Townsend |
+| Associate Costume Designer | Justin Hall |
+| Associate Lighting Designer | Joel Shier |
+| Associate Projection Designer | Nick Graci |
+| Associate Scenic Designer | Frank J. Oliva, Grace Laubacher |
+| Associate Sound Designer | Sam Lerner |
+| Costume Design | Terese Wadden |
+| Lighting Design | Scott Zielinski |
+| Original Props Designer | Noah Mease |
+| Projection Design | Joshua Thorson |
+| Scenic Design | Lee Jellinek |
+| Sound Design | Drew Levy |
+| Wig and Makeup Designer | Anne Ford Coates |
 | costume designer | Terese Wadden |
 | lighting designer | Scott Zielinski |
 | projection designer | Joshua Thorson |
@@ -576,21 +914,60 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Assistant Company Manager | Christine O'Connell |
+| Associate Producer | Tanninger Entertainment |
+| Casting | Adam Caldwell, Telsey + Company, William Cantler |
+| Company Manager | Jason Haft |
+| Consulting Producer | Tamar Climan |
+| General Manager | RCI Theatricals |
+| General Manager, Circle in the Square | Susan Frankel |
+| General Press Representative | DKC/O&amp;M |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Alana Karpoff, Pete Sanders, Rick Miramontez |
+| Producer | Abigail Disney, Araca/IPN, BSL Enterprises &amp; Magicspace Entertainment, Barbara Manocherian &amp; Carl Moellenberg, Bard Fisher/R. Gold, Berlind Productions, Cornice Productions, David Mirvish, Eva Price, James L Nederlander, John Gore Organization, LAMF/J. Geller, Level Forward, Mickey Liddell &amp; Robert Ahrens, St. Ann's Warehouse, T. Narang &amp; ZKM Media, The RFBV Group |
 | associate producer | Square+1+Theatrics |
 | producer | Summerscape |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Veronica Lee |
+| Production Stage Manager | James Latus |
+| Stage Manager | Jason Kaiser |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Accordian/Drums | Nathan Koci |
+| Banjo | Hilary Hawke |
+| Bass | Eleonore Oppenheim |
+| Cello | Leah Coloff |
+| Mandolin/Electric Guitar | Joe Brent |
+| Pedal Steel/Acoustic Guitar/Electric Guitar | Brett Parnell |
+| Violin | Sarah Goldfeather |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Arrangements | Daniel Kluger |
+| Associate Special Effects | Lillis Meeh |
+| Book | Oscar Hammerstein II |
+| Dance Captain | Demetia Hopkins Greene |
+| Lyrics | Oscar Hammerstein II |
+| Music | Richard Rodgers |
+| Music Coordinator | John Miller |
+| Music Preparation | Anixter Rice Music Services |
+| Music Supervision | Daniel Kluger |
+| President of Circle in the Square Theatre and Theatre School | Paul Libin |
+| Production Photography | Little Fang |
+| Source Material | Lynn Riggs |
+| Special Effects | Jeremy Chernick |
+| Technical Supervisor | Hudson Theatrical Associates |
+| Vocal Coach | Barbara Maier Gustern |
 | original chorepgrapher | Agnes de+Mille |
 | source material (based on play) | Lynn Riggs |
 
@@ -630,14 +1007,10 @@ At the social, during a square dance ("The Farmer and the Cowman"), the rivalry 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-03-12"
-  closing: null
+  closing: "1931-06-01"
 counts:
   previews: null
   performances: 108
@@ -22,7 +22,7 @@ venues:
     - name: "Apollo Theatre"
       city: "New York"
       start: "1931-03-12"
-      end: null
+      end: "1931-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hulda"
+      performer: "Ellen Lowe"
+      person_id: "29962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jennifer Davis"
+      performer: "Mary Philips"
+      person_id: "76179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha Wiley"
+      performer: "Jane Seymour"
+      person_id: "pbp-janeseymour"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elbert Baxter"
+      performer: "Raymond Walburn"
+      person_id: "91818"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,8 +143,15 @@ people:
       role: "director (staging)"
       name: "Worthington Miner"
       person_id: "112130"
+    - department: "direction"
+      role: "Staging"
+      name: "Worthington Miner"
+      person_id: "112130"
   producers:
     - role: "producer"
+      name: "Crosby Gaige"
+      person_id: "20060"
+    - role: "Producer"
       name: "Crosby Gaige"
       person_id: "20060"
   crew: []
@@ -155,7 +190,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -185,12 +219,13 @@ sources:
 | --- | --- |
 | Opened | 1931-03-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-06-01 |
 | Performances | 108 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Apollo Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -203,9 +238,13 @@ No pre-Broadway engagement recorded.
 | Archibald Davis | James Bell |
 | Dr. Brink | Joseph Baird |
 | Elbert Baxter | Ray Walburn |
+| Elbert Baxter | Raymond Walburn |
 | Guy Stayton | Roy Gordon |
 | Hulda | Ellen E Lowe |
+| Hulda | Ellen Lowe |
+| Jennifer Davis | Mary Philips |
 | Jennifer Davis | Mary Phillips |
+| Martha Wiley | Jane Seymour |
 | Nina Baxter | Helen Flint |
 | Richard | Norman Williams |
 | Richard Davis | Reed Brown Jr. |
@@ -218,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -226,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Worthington Miner |
 | director (staging) | Worthington Miner |
 
 ## Design
@@ -236,6 +280,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Crosby Gaige |
 | producer | Crosby Gaige |
 
 ## Stage Crew
@@ -250,6 +295,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Channing Pollock |
 | playwright | Channing Pollock |
 
 ## Box Office
@@ -270,7 +316,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

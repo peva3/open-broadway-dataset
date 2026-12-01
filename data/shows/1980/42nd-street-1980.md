@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-08-18"
   opening: "1980-08-25"
   closing: "1989-01-08"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1980-08-25"
       end: "1989-01-08"
@@ -401,7 +401,233 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Dolores Gray"
+      person_id: "23809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Allen"
+      person_id: "29481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Millicent Martin"
+      person_id: "79987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Louise Troy"
+      person_id: "69644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Don Chastain"
+      person_id: "23925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jamie Ross"
+      person_id: "52360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steve Elmore"
+      person_id: "101510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barry Nelson"
+      person_id: "90489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clare Leach"
+      person_id: "pbp-clareleach"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Karen Ziemba"
+      person_id: "61855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cathy Wydner"
+      person_id: "pbp-cathywydner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Karen Prunczik"
+      person_id: "61828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gail Benedict"
+      person_id: "37504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lisa Brown"
+      person_id: "67964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jim Walton"
+      person_id: "55585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Brennan"
+      person_id: "51252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bobo Lewis"
+      person_id: "12357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peggy Cass"
+      person_id: "88506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Phyllis"
+      performer: "Jeri Kansas"
+      person_id: "54768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lorraine"
+      performer: "Ginny King"
+      person_id: "40634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Mac; Thug"
+      performer: "Stan Page"
+      person_id: "100800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Thug"
+      performer: "Ron Schwinn"
+      person_id: "95685"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Billy Lawlor"
+      performer: "Joel Blum"
+      person_id: "56565"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy Sawyer"
+      performer: "Mary Cadorette"
+      person_id: "75644"
+      covers: null
+      start: null
+      end: null
+    - character: "Julian Marsh"
+      performer: "James Congdon"
+      person_id: "51349"
+      covers: null
+      start: null
+      end: null
+    - character: "Oscar"
+      performer: "Donald Johnston"
+      person_id: "24285"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorothy Brock; Maggie Jones"
+      performer: "Leila Martin"
+      person_id: "65848"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert Barry; Mac"
+      performer: "Bill Nabel"
+      person_id: "11220"
+      covers: null
+      start: null
+      end: null
+    - character: "Abner Dillon; Pat Denning"
+      performer: "Stan Page"
+      person_id: "100800"
+      covers: null
+      start: null
+      end: null
+    - character: "Andy Lee"
+      performer: "Don Percassi"
+      person_id: "24063"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Lorraine Person"
+      person_id: "68753"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Rick Pessagno"
+      person_id: "93347"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy Sawyer"
+      performer: "Nancy Sinclair"
+      person_id: "83593"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie"
+      performer: "Karen Tamburrelli"
+      person_id: "61842"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -429,10 +655,38 @@ people:
       role: "orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Lesko"
+      person_id: "57977"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Donald Johnston"
+      person_id: "24285"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "John Lesko"
+      person_id: "57977"
     - department: "direction"
       role: "director/choreographer"
       name: "Gower Champion"
       person_id: "41384"
+    - department: "direction"
+      role: "Director"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Director"
+      name: "Lucia Victor"
+      person_id: "69772"
     - department: "design"
       role: "sound designer"
       name: "Richard Fitzgerald"
@@ -453,6 +707,26 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ted Azar"
+      person_id: "103171"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -463,6 +737,12 @@ people:
     - role: "assistant to the producer"
       name: "Jon Maas"
       person_id: "59045"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Original Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
     - role: "stage manager"
       name: "Arturo E Porazzi"
@@ -473,8 +753,64 @@ people:
     - role: "production stage manager"
       name: "Steve Zweigbaum"
       person_id: "101613"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "Stage Manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "Assistant Stage Manager"
+      name: "Jane E Neufeld"
+      person_id: "52548"
+    - role: "Assistant Stage Manager"
+      name: "Barry Kearsley"
+      person_id: "8549"
+  orchestra:
+    - instrument: "Drums"
+      performer: "Ted Sommer"
+      person_id: "103284"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "James Dybas"
+      person_id: "51437"
+      character: "Andy Lee"
+    - role: "Replacement Performer"
+      name: "Beth Leavel"
+      person_id: "10312"
+      character: "Annie"
+    - role: "Replacement Performer"
+      name: "Michael Vita"
+      person_id: "79264"
+      character: "Doctor; Mac; Thug; Abner Dillon; Pat Denning"
+    - role: "Replacement Performer"
+      name: "Betsy Chang"
+      person_id: "10382"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Robert Longbottom"
+      person_id: "94441"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Russell Garrett"
+      person_id: "96943"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Mary Chris Wall"
+      person_id: "pbp-marychriswall"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Gail Benedict"
+      person_id: "37504"
+      character: "Ensemble; Peggy Sawyer"
+    - role: "Replacement Performer"
+      name: "Michael Dantuono"
+      person_id: "78582"
+      character: "Pat Denning; Julian Marsh"
+    - role: "Replacement Performer"
+      name: "Debra Pigliavento"
+      person_id: "22744"
+      character: "Swing; Understudy"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-06-09"
@@ -1548,12 +1884,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1579,7 +1912,7 @@ sources:
 
 # 42nd Street
 
-*Original musical · opened 25 August 1980 at the Winter Garden Theatre (Broadway), New York*
+*Original musical · opened 25 August 1980 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -1592,12 +1925,13 @@ The show is a jukebox musical of sorts, in that, in addition to songs from the 1
 | Field | Value |
 | --- | --- |
 | Opened | 1980-08-25 |
-| Previewed from | — |
+| Previewed from | 1980-08-18 |
+| Previews | unknown |
 | Closed | 1989-01-08 |
 | Performances | 3,486 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -1613,6 +1947,7 @@ No pre-Broadway engagement recorded.
 | Annie | Karen Prunczik |
 | Bert Barry | Joseph Bova |
 | Billy Lawlor | Lee Roy Reams |
+| Doctor; Mac; Thug | Stan Page |
 | Dorothy Brock | Tammy Grimes |
 | Ensemble | Steve Belin |
 | Ensemble | Beth McVey |
@@ -1650,6 +1985,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Sandra Menhart |
 | Ensemble | Shan Martin |
 | Ensemble | Sharon Ferrol |
+| Ensemble; Lorraine | Ginny King |
+| Ensemble; Phyllis | Jeri Kansas |
+| Ensemble; Thug | Ron Schwinn |
 | Julian Marsh | Jerry Orbach |
 | Lorraine | Ginny King |
 | Maggie Jones | Carole Cook |
@@ -1661,17 +1999,67 @@ No pre-Broadway engagement recorded.
 | Peggy Sawyer | Nancy Sinclair |
 | Thug | Stan Page |
 | Thug | Ron Schwinn |
+| Unnamed role | Steve Elmore |
+| Unnamed role | Bobo Lewis |
+| Unnamed role | Dolores Gray |
+| Unnamed role | Don Chastain |
+| Unnamed role | Elizabeth Allen |
+| Unnamed role | Gail Benedict |
+| Unnamed role | James Brennan |
+| Unnamed role | Jamie Ross |
+| Unnamed role | Jim Walton |
+| Unnamed role | Karen Prunczik |
+| Unnamed role | Karen Ziemba |
+| Unnamed role | Lisa Brown |
+| Unnamed role | Louise Troy |
+| Unnamed role | Millicent Martin |
+| Unnamed role | Peggy Cass |
+| Unnamed role | Barry Nelson |
+| Unnamed role | Cathy Wydner |
+| Unnamed role | Clare Leach |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abner Dillon; Pat Denning | Stan Page | Understudy/Swing |
+| Andy Lee | Don Percassi | Understudy/Swing |
+| Annie | Karen Tamburrelli | Understudy/Swing |
+| Bert Barry; Mac | Bill Nabel | Understudy/Swing |
+| Billy Lawlor | Joel Blum | Understudy/Swing |
+| Dorothy Brock; Maggie Jones | Leila Martin | Understudy/Swing |
+| Ensemble | Lorraine Person | Understudy/Swing |
+| Ensemble | Rick Pessagno | Understudy/Swing |
+| Julian Marsh | James Congdon | Understudy/Swing |
+| Oscar | Donald Johnston | Understudy/Swing |
+| Peggy Sawyer | Mary Cadorette | Understudy/Swing |
+| Peggy Sawyer | Nancy Sinclair | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andy Lee | James Dybas | Replacement Performer |
+| Annie | Beth Leavel | Replacement Performer |
+| Doctor; Mac; Thug; Abner Dillon; Pat Denning | Michael Vita | Replacement Performer |
+| Ensemble | Betsy Chang | Replacement Performer |
+| Ensemble | Robert Longbottom | Replacement Performer |
+| Ensemble | Russell Garrett | Replacement Performer |
+| Ensemble | Mary Chris Wall | Replacement Performer |
+| Ensemble; Peggy Sawyer | Gail Benedict | Replacement Performer |
+| Pat Denning; Julian Marsh | Michael Dantuono | Replacement Performer |
+| Swing; Understudy | Debra Pigliavento | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Donald Johnston |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | John Lesko |
+| Vocal Arrangements | John Lesko |
 | assistant conductor | Donald Johnston |
 | composer | Harry Warren |
 | lyricist | Al Dubin |
@@ -1683,12 +2071,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Gower Champion |
+| Director | Gower Champion, Lucia Victor |
 | director/choreographer | Gower Champion |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Ted Azar |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Robin Wagner |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Theoni V Aldredge |
 | hair designer | Ted Azar |
 | lighting designer | Tharon Musser |
@@ -1699,6 +2094,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Interart |
+| Casting | Feuer &amp; Ritzer |
+| Company Manager | Louise M Bayer |
+| General Press Representative | Fred Nathan, Joshua Ellis, Louise Weiner Ment, Milly Schoenbaum |
+| Original Producer | The John F. Kennedy Center for the Performing Arts |
+| Producer | David Merrick |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producer | Jon Maas |
 | casting | Feuer  Ritzer |
@@ -1711,18 +2112,32 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Barry Kearsley, Jane E Neufeld |
+| Production Stage Manager | Steven Zweigbaum |
+| Stage Manager | Arturo E Porazzi |
 | assistant stage manager | Jane E Neufeld |
 | production stage manager | Steve Zweigbaum |
 | stage manager | Arturo E Porazzi |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Drums | Ted Sommer |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Johnny Mercer, Mort Dixon |
+| Based on the novel by | Bradford Ropes |
+| Book | Mark Bramble |
+| Dance Arrangements | Donald Johnston |
+| Dance Assistant | Karin Baker, Randy Skinner |
+| Dance Captain | Debra Pigliavento |
+| Lead Ins and Crossovers | Bradford Ropes, Mark Bramble, Michael Stewart |
+| Lyrics | Al Dubin |
+| Music | Harry Warren |
 | bookwriter | Michael Stewart |
 | dance captain | Debra Pigliavento |
 | source material (based on novel) | Bradford Ropes |
@@ -1779,13 +2194,9 @@ Dorothy's ankle is broken, and the show may close, but the chorus kids will not 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

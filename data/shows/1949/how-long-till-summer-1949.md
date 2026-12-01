@@ -129,6 +129,10 @@ people:
       role: "director (staging)"
       name: "Herbert Rudley"
       person_id: "46709"
+    - department: "direction"
+      role: "Staging"
+      name: "Herbert Rudley"
+      person_id: "46709"
     - department: "design"
       role: "costume designer"
       name: "Enid Smiley"
@@ -137,12 +141,33 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Enid Smiley"
+      person_id: "31045"
   producers:
     - role: "producer"
       name: "Edward M Gilbert"
       person_id: "28098"
+    - role: "Producer"
+      name: "Leon J. Bronesky"
+      person_id: "pbp-leonjbronesky"
+    - role: "Producer"
+      name: "Edward M Gilbert"
+      person_id: "28098"
   crew:
     - role: "production stage manager"
+      name: "Ben Ross Berenberg"
+      person_id: "9284"
+    - role: "Production Stage Manager"
       name: "Ben Ross Berenberg"
       person_id: "9284"
   orchestra: []
@@ -208,6 +233,7 @@ sources:
 | --- | --- |
 | Opened | 1949-12-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-12-31 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -243,6 +269,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -251,12 +281,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Herbert Rudley |
 | director (staging) | Herbert Rudley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Enid Smiley |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Enid Smiley |
 | scenic designer | Ralph Alswang |
 
@@ -264,12 +298,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Edward M Gilbert, Leon J. Bronesky |
 | producer | Edward M Gilbert |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Ross Berenberg |
 | production stage manager | Ben Ross Berenberg |
 
 ## Orchestra
@@ -280,6 +316,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Herbert Rudley, Sarett Rudley |
 | playwright | Herbert Rudley |
 
 ## Box Office

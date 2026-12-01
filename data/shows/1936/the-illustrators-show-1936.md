@@ -226,6 +226,153 @@ people:
       start: null
       end: null
       note: null
+    - character: "Voice of Mr. Trevor; Radio Announcer; Third Coin Machine Player; Third Scotchman"
+      performer: "Robert Berry"
+      person_id: "93768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Stedman; The Major Domo; First Big Business Man; First Scotchman; Professor"
+      performer: "Fred Cooper"
+      person_id: "36356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon Legree; First Coin Machine Player; Referee; Second Big Business Man; Second Scotchman"
+      performer: "Norman Lind"
+      person_id: "85438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hildegard; Mary Lou Carter; Mrs. Trevor; \"I Like to Go to Strange Places\" Performer; \"Wherefore Art Thou Juliet\" Performer; Clerk in \"High and Wide\"; Customer in \"Post Haste\"; Operator"
+      performer: "Helen Lynd"
+      person_id: "45389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Champ; Barman; Bartender; The Bell Ringer"
+      performer: "Edward Mowen"
+      person_id: "28157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Oxford; New Champ; Prince; \"A Waltz Was Born in Vienna\" Performer; \"If You Didn't Love Me\" Performer; Man at Bar; Stranger"
+      performer: "Earl Oxford"
+      person_id: "26421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Ohashi; The Little King; Customer in \"Matter of Form\""
+      performer: "Otto Soglow"
+      person_id: "86380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ohashi; A Striker; Exquisite American Beauties"
+      performer: "Davenie Watson"
+      person_id: "21462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Exquisite American Beauties; Third Slave Girl"
+      performer: "Phyllis Cameron"
+      person_id: "90018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Striker; Exquisite American Beauties"
+      performer: "Claire Carroll"
+      person_id: "18332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Exquisite American Beauties; First Slave Girl"
+      performer: "Connie Crowell"
+      person_id: "19440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Striker; Exquisite American Beauties; Hat Check Girl"
+      performer: "Betty Gillette"
+      person_id: "10609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Waltz Was Born in Vienna\" Dancer"
+      performer: "Gomez &amp; Winona"
+      person_id: "pbp-gomezampwinona"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Waltz Was Born in Vienna\" Performer; \"Give Me Wild Trumpets\" Performer; \"If You Didn't Love Me\" Performer; \"Just For Tonight\" Performer; Customer in \"High and Wide\"; Girl at Bar"
+      performer: "Niela Goodelle"
+      person_id: "84806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"I Love a Polka So\" Performer; \"I Want to Play With the Girls\" Performer; \"I'm You\" Performer; \"Let's Talk About The Weather\" Performer; Applicant; Bellboy; Clerk in \"Post Haste\"; Old Champ's Second"
+      performer: "Dan Harden"
+      person_id: "20657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"I Love a Polka So\" Performer; \"I'm You\" Performer; \"Let's Talk About The Weather\" Performer; Announcer; Cigarette Girl"
+      performer: "Elizabeth Houston"
+      person_id: "29610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Coin Machine Player; Third Big Business Man"
+      performer: "William Houston"
+      person_id: "110876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Striker; Exquisite American Beauties"
+      performer: "Harriette Howell"
+      person_id: "43630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Exquisite American Beauties; Second Slave Girl"
+      performer: "Helen Hudson"
+      person_id: "45298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Striker; Exquisite American Beauties"
+      performer: "Patricia Martin"
+      person_id: "87044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Striker; Exquisite American Beauties"
+      performer: "Frances Nevins"
+      person_id: "34771"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -246,10 +393,22 @@ people:
       role: "composer"
       name: "Irving Actman"
       person_id: "48714"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gene Salzer"
+      person_id: "38032"
     - department: "direction"
       role: "choreographer"
       name: "Carl Randall"
       person_id: "14360"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Carl Randall"
+      person_id: "14360"
+    - department: "direction"
+      role: "Staging"
+      name: "Allen Delano"
+      person_id: "3755"
     - department: "design"
       role: "scenic designer"
       name: "Arne Lundborg"
@@ -258,8 +417,19 @@ people:
       role: "costume designer"
       name: "Carl Sidney"
       person_id: "14385"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Arne Lundborg"
+      person_id: "6682"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carl Sidney"
+      person_id: "14385"
   producers:
     - role: "producer"
+      name: "Tom Weatherly"
+      person_id: "105669"
+    - role: "Producer"
       name: "Tom Weatherly"
       person_id: "105669"
   crew: []
@@ -327,6 +497,7 @@ sources:
 | --- | --- |
 | Opened | 1936-01-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1936-01-25 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -343,13 +514,23 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "A Waltz Was Born in Vienna" Dancer | Gomez  Winona |
+| "A Waltz Was Born in Vienna" Dancer | Gomez &amp; Winona |
 | "A Waltz Was Born in Vienna" Performer | Earl Oxford |
+| "A Waltz Was Born in Vienna" Performer; "Give Me Wild Trumpets" Performer; "If You Didn't Love Me" Performer; "Just For Tonight" Performer; Customer in "High and Wide"; Girl at Bar | Niela Goodelle |
+| "I Love a Polka So" Performer; "I Want to Play With the Girls" Performer; "I'm You" Performer; "Let's Talk About The Weather" Performer; Applicant; Bellboy; Clerk in "Post Haste"; Old Champ's Second | Dan Harden |
+| "I Love a Polka So" Performer; "I'm You" Performer; "Let's Talk About The Weather" Performer; Announcer; Cigarette Girl | Elizabeth Houston |
 | "In Front of the Theatre" Dancer | Joe Donatello |
 | "Wherefore Art Thou Juliet" Performer | Helen Lynd |
 | A Striker | Frances Nevins |
 | A Striker | Harriette Howell |
+| A Striker; Exquisite American Beauties | Claire Carroll |
+| A Striker; Exquisite American Beauties | Frances Nevins |
+| A Striker; Exquisite American Beauties | Harriette Howell |
+| A Striker; Exquisite American Beauties | Patricia Martin |
+| A Striker; Exquisite American Beauties; Hat Check Girl | Betty Gillette |
 | Cigarette Girl | Elizabeth Houston |
 | Clerk in "Post Haste" | Dan Harden |
+| Dr. Stedman; The Major Domo; First Big Business Man; First Scotchman; Professor | Fred Cooper |
 | Exquisite American Beauties | Betty Gillette |
 | Exquisite American Beauties | Betty Lee |
 | Exquisite American Beauties | Claire Carroll |
@@ -359,17 +540,28 @@ No pre-Broadway engagement recorded.
 | Exquisite American Beauties | Lorraine Teatom |
 | Exquisite American Beauties | Patricia Martin |
 | Exquisite American Beauties | Sandra Roy |
+| Exquisite American Beauties; First Slave Girl | Connie Crowell |
+| Exquisite American Beauties; Second Slave Girl | Helen Hudson |
+| Exquisite American Beauties; Third Slave Girl | Phyllis Cameron |
 | Girl at Bar | Niela Goodelle |
+| Hildegard; Mary Lou Carter; Mrs. Trevor; "I Like to Go to Strange Places" Performer; "Wherefore Art Thou Juliet" Performer; Clerk in "High and Wide"; Customer in "Post Haste"; Operator | Helen Lynd |
 | Mr. Ohashi | Otto Soglow |
+| Mr. Ohashi; The Little King; Customer in "Matter of Form" | Otto Soglow |
+| Mr. Oxford; New Champ; Prince; "A Waltz Was Born in Vienna" Performer; "If You Didn't Love Me" Performer; Man at Bar; Stranger | Earl Oxford |
 | Mrs. Ohashi | Davenie Watson |
+| Mrs. Ohashi; A Striker; Exquisite American Beauties | Davenie Watson |
 | Old Champ | Edward Mowen |
+| Old Champ; Barman; Bartender; The Bell Ringer | Edward Mowen |
 | Performer | OZ Whitehead |
 | Performer | Phyllis Cameron |
 | Radio Announcer | Robert Berry |
 | Referee | Norman Lind |
 | Second Coin Machine Player | William Houston |
+| Second Coin Machine Player; Third Big Business Man | William Houston |
 | Second Slave Girl | Helen Hudson |
+| Simon Legree; First Coin Machine Player; Referee; Second Big Business Man; Second Scotchman | Norman Lind |
 | The Major Domo | Fred Cooper |
+| Voice of Mr. Trevor; Radio Announcer; Third Coin Machine Player; Third Scotchman | Robert Berry |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -377,10 +569,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Gene Salzer |
 | composer | Irving Actman |
 | composer (additional music) | Frederick Loewe |
 | lyricist | Frank Loesser |
@@ -390,12 +587,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Carl Randall |
+| Staging | Allen Delano |
 | choreographer | Carl Randall |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carl Sidney |
+| Scenic Design | Arne Lundborg |
 | costume designer | Carl Sidney |
 | scenic designer | Arne Lundborg |
 
@@ -403,6 +604,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Tom Weatherly |
 | producer | Tom Weatherly |
 
 ## Stage Crew
@@ -417,6 +619,20 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Carl Randall, Charlotte Kent, Earle Crooker, Max Lief, Milton Pascal, Nathaniel Lief |
+| Additional Music | Berenece Kazounoff, Charlotte Kent, Edgar Fairchild, Frederick Loewe, Michael H Cleary |
+| Conception | Society of Illustrators |
+| Curtain Design | Russell Patterson |
+| Editing and Amplification | Tom Weatherly |
+| Lyrics | Frank Loesser |
+| Music | Irving Actman |
+| Set Design, "Hello Ma" | Forrest C Haring |
+| Set Design, "I Like to Go to Strange Places" | Theodor Seuss Geisel |
+| Set Design, "In Front of the Theatre" and "I Love a Polka So" | Harry Beckhoff |
+| Set Design, "Studio House Warming" | Dean Cornwell |
+| Set Design, "The Little King" | Otto Soglow |
+| Set Design, "Tragedy in Scotland" | Ben Dale |
+| Sketches | David Lesan, Donald Blackwell, Frank Gabrielson, Harry Evans, Hi Alexander, Kenneth Webb, Max Liebman, Napie Moore, Otto Soglow |
 | bookwriter | Kenneth Webb |
 
 ## Box Office

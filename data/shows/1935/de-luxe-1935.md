@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-03-05"
-  closing: null
+  closing: "1935-03-16"
 counts:
   previews: null
   performances: 15
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1935-03-05"
-      end: null
+      end: "1935-03-16"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Second Porter"
+      performer: "David Hughes"
+      person_id: "21867"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,11 +178,22 @@ people:
       role: "director (staging)"
       name: "Chester Erskin"
       person_id: "17538"
+    - department: "direction"
+      role: "Staging"
+      name: "Chester Erskin"
+      person_id: "17538"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "Producer"
+      name: "Chester Erskin"
+      person_id: "17538"
   crew: []
   orchestra: []
   replacements: []
@@ -212,7 +230,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -234,7 +251,7 @@ sources:
 
 # De Luxe
 
-*Original play · opened 05 March 1935 at the Booth Theatre (Broadway), New York*
+*Original play · opened 05 March 1935 at the Booth Theatre, New York*
 
 ## Run
 
@@ -242,12 +259,13 @@ sources:
 | --- | --- |
 | Opened | 1935-03-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-03-16 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -272,6 +290,7 @@ No pre-Broadway engagement recorded.
 | Princess D'Orobelli | Ivy Troutman |
 | Sabine Brandon | Violet Heming |
 | Second Porter | David Hughes |
+| Second Porter | David Hughes |
 | Sophie Bashly | Blanche Ring |
 | The Grand Duke Sacha | Pierre De Ramey |
 | Tony Acolia | "Peppy" D'Albrew |
@@ -283,6 +302,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -291,17 +314,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Chester Erskin |
 | director (staging) | Chester Erskin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Chester Erskin |
 
 ## Stage Crew
 
@@ -315,6 +342,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Gearon, Louis Bromfield |
 | playwright | John Gearon |
 
 ## Box Office
@@ -335,7 +363,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

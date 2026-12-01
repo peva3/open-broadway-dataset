@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-03-15"
-  closing: null
+  closing: "1928-04-01"
 counts:
   previews: null
   performances: 44
@@ -22,7 +22,7 @@ venues:
     - name: "Hampden's Theatre"
       city: "New York"
       start: "1928-03-15"
-      end: null
+      end: "1928-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -240,6 +240,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Duke of Salisbury; Grey"
+      performer: "Jack Gilchrist"
+      person_id: "50270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bardolph; French Soldier"
+      performer: "Thomas Gomez"
+      person_id: "104488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bourbon; Nym"
+      performer: "Gordon Hart"
+      person_id: "41290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archbishop of Canterbury; Gower"
+      performer: "Stanley Howlett"
+      person_id: "100897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bates; Macmorris"
+      performer: "PJ Kelly"
+      person_id: "86510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "York; French Attendant"
+      performer: "Joseph Latham"
+      person_id: "59750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabel; Mistress Quickly"
+      performer: "Caroline Meade"
+      person_id: "14935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Montjoy"
+      performer: "Lou Polan"
+      person_id: "68924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Burgundy; Williams"
+      performer: "Ernest Rowan"
+      person_id: "31572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor of Harfleur; Rambures"
+      performer: "Franklin Salisbury"
+      person_id: "36197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scroop; Court"
+      performer: "Charles Wright"
+      person_id: "17179"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -248,8 +325,15 @@ people:
       role: "director"
       name: "Claude Bragdon"
       person_id: "18754"
+    - department: "direction"
+      role: "Director"
+      name: "Claude Bragdon"
+      person_id: "18754"
   producers:
     - role: "producer"
+      name: "Walter Hampden"
+      person_id: "109095"
+    - role: "Producer"
       name: "Walter Hampden"
       person_id: "109095"
   crew: []
@@ -288,7 +372,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -318,12 +401,13 @@ sources:
 | --- | --- |
 | Opened | 1928-03-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-04-01 |
 | Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Hampden's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -334,8 +418,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alice | Andree Corday |
+| Archbishop of Canterbury; Gower | Stanley Howlett |
 | Bardolph | Thomas Gomez |
+| Bardolph; French Soldier | Thomas Gomez |
+| Bates; Macmorris | PJ Kelly |
 | Bishop of Ely | Edwin Cushman |
+| Bourbon; Nym | Gordon Hart |
 | Boy | Edwin Phillips |
 | Cambridge | Howard Claney |
 | Charles VI | W H Sams |
@@ -343,32 +431,43 @@ No pre-Broadway engagement recorded.
 | Constable of France | Reynolds Evans |
 | Dauphin | Dallas Anderson |
 | Duke of Bedford | Robert C Schnitzer |
+| Duke of Burgundy; Williams | Ernest Rowan |
 | Duke of Exeter | William Sauter |
 | Duke of Gloucester | Jan Lindermann |
 | Duke of Salisbury | Jack Gilchrist |
+| Duke of Salisbury; Grey | Jack Gilchrist |
 | Earl of Warwick | Randolph Carleton |
 | Earl of Westmoreland | Gage Bennett |
 | English Herald | Murray Darcy |
 | Fluellen | Cecil Yapp |
+| Governor of Harfleur; Rambures | Franklin Salisbury |
 | Gower | Stanley Howlett |
+| Isabel; Mistress Quickly | Caroline Meade |
 | Katherine | Marie Adels |
 | King Henry V | Walter Hampden |
 | Macmorris | P J Kelly |
 | Mistress Quickly | Caroline Meade |
+| Montjoy | Lou Polan |
 | Montjoy | Louis Polan |
 | Nym | Gordon Hart |
 | Pistol | C Norman Hammond |
 | Rambures | Franklin Salisbury |
 | Scroop | Charles Wright |
+| Scroop; Court | Charles Wright |
 | Sir Thomas Erpingham | Ben Probst |
 | Williams | Ernest Rowan |
 | York | Joseph Latham |
+| York; French Attendant | Joseph Latham |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -378,6 +477,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Claude Bragdon |
 | director | Claude Bragdon |
 
 ## Design
@@ -388,6 +488,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Walter Hampden |
 | producer | Walter Hampden |
 
 ## Stage Crew
@@ -402,6 +503,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office
@@ -422,7 +524,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

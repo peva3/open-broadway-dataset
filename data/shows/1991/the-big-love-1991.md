@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-02-21"
   opening: "1991-03-03"
   closing: "1991-04-07"
 counts:
-  previews: null
+  previews: 11
   performances: 41
   intermissions: 0
 runtime_minutes: null
@@ -45,8 +45,16 @@ people:
       role: "composer (incidental music)"
       name: "Stephen Lawrence"
       person_id: "101321"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Stephen Lawrence"
+      person_id: "101321"
     - department: "direction"
       role: "director"
+      name: "Jay Presson Allen"
+      person_id: "53337"
+    - department: "direction"
+      role: "Director"
       name: "Jay Presson Allen"
       person_id: "53337"
     - department: "design"
@@ -81,6 +89,42 @@ people:
       role: "wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Projection Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Kevin Haney"
+      person_id: "63644"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Evelyn Sakash"
+      person_id: "33000"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Howard Werner"
+      person_id: "47564"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -88,6 +132,18 @@ people:
     - role: "producer"
       name: "Witzend Productions"
       person_id: "112060"
+    - role: "Producer"
+      name: "Lewis Allen Productions"
+      person_id: "pbp-lewisallenproductions"
+    - role: "Producer"
+      name: "Robert Fox Ltd"
+      person_id: "94120"
+    - role: "Producer"
+      name: "Witzend Productions"
+      person_id: "112060"
+    - role: "Producer"
+      name: "The Landmark Entertainment Group"
+      person_id: "pbp-thelandmarkentertainmentgroup"
   crew:
     - role: "production stage manager"
       name: "Dianne Trulock"
@@ -95,6 +151,12 @@ people:
     - role: "stage manager"
       name: "Jane Grey"
       person_id: "52593"
+    - role: "Production Stage Manager"
+      name: "Dianne Trulock"
+      person_id: "23429"
+    - role: "Stage Manager"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
   orchestra: []
   replacements: []
 box_office:
@@ -130,7 +192,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -157,7 +218,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1991-03-03 |
-| Previewed from | — |
+| Previewed from | 1991-02-21 |
+| Previews | 11 |
 | Closed | 1991-04-07 |
 | Performances | 41 |
 | Intermissions | 0 |
@@ -181,22 +243,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Stephen Lawrence |
 | composer (incidental music) | Stephen Lawrence |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Jay Presson Allen |
 | director | Jay Presson Allen |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Howard Werner |
+| Associate Scenic Design | Evelyn Sakash |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Ken Billington |
+| Make-Up Design | Kevin Haney |
+| Projection Design | David Mitchell |
+| Scenic Design | David Mitchell |
+| Sound Design | Otts Munderloh |
+| Wig Design | Paul Huntley |
 | associate lighting designer | Howard Werner |
 | associate scenic designer | Evelyn Sakash |
 | costume designer | Jane Greenwood |
@@ -210,6 +287,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Tom Santopietro |
+| General Manager | Stuart Thompson |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Producer | Lewis Allen Productions, Robert Fox Ltd, The Landmark Entertainment Group, Witzend Productions |
 | advertising | Inc. Serino Coyne |
 | company manager | Tom Santopietro |
 | general manager | Stuart Thompson |
@@ -221,6 +303,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Dianne Trulock |
+| Stage Manager | Jane Grey-Jones |
 | production stage manager | Dianne Trulock |
 | stage manager | Jane Grey |
 
@@ -232,6 +316,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A previous version was presented at The Perry Street Theatre by | New York Theatre Workshop |
+| Based on the book by | Florence Aadland, Tedd Thomey |
+| Originally Presented | The Coconut Grove Playhouse |
+| Produced in Association with | Home Box Office, Inc. |
+| Technical Supervisor | Gene O'Donovan |
+| Writer | Brooke Allen, Jay Presson Allen |
 | playwright | Brooke Allen |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -254,7 +344,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

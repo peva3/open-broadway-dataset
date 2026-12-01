@@ -282,6 +282,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Alderman"
+      performer: "Frank A Howson"
+      person_id: "35156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Brown"
+      performer: "Dick Van Patten"
+      person_id: "23535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "David Powell"
+      person_id: "pbp-davidpowell"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -290,12 +311,23 @@ people:
       role: "director (staging)"
       name: "Dorothy Cumming"
       person_id: "24975"
+    - department: "direction"
+      role: "Staging"
+      name: "Dorothy Cumming"
+      person_id: "24975"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Margaret Hewes"
+      person_id: "72461"
+    - role: "Producer"
       name: "Margaret Hewes"
       person_id: "72461"
   crew: []
@@ -363,6 +395,7 @@ sources:
 | --- | --- |
 | Opened | 1939-12-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-12-16 |
 | Performances | 11 |
 | Intermissions | 0 |
@@ -378,6 +411,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alderman | Frank A Howson |
 | Alderman | Frank Howson |
 | Allen Child | Natalie Chilvers |
 | Attorney General | Harold Young |
@@ -395,6 +429,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Goodberry | Jessamine Newcombe |
 | Mrs. Mitchmore | Claire Nolte |
 | Nurse Turnbull | Helen Trenholme |
+| Peter Brown | Dick Van Patten |
 | Peter Brown | Dickie Van Patten |
 | Peter Brown | Ronald Reiss |
 | Policeman Smith | Ralph Sumpter |
@@ -406,6 +441,7 @@ No pre-Broadway engagement recorded.
 | Reporter | Jack Gould |
 | Reporter | Jack Hasler |
 | Reporter | Richard Rider |
+| Reporter | David Powell |
 | Reverend Mr. Shell | Oswald Marshall |
 | Sergeant | Ross Chetwynd |
 | Sheriff | Charles Wellesley |
@@ -421,6 +457,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -429,18 +469,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Dorothy Cumming |
 | director (staging) | Dorothy Cumming |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Margaret Hewes |
 | producer | Margaret Hewes |
 
 ## Stage Crew
@@ -455,6 +498,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dorothy Cumming |
 | playwright | Dorothy Cumming |
 
 ## Box Office

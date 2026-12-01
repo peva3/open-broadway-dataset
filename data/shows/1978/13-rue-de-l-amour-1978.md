@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-02-24"
   opening: "1978-03-16"
   closing: "1978-05-21"
 counts:
-  previews: null
+  previews: 21
   performances: 77
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1978-03-16"
       end: "1978-05-21"
@@ -100,7 +100,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "First Policeman; Tailor"
+      performer: "Jim Broaddus"
+      person_id: "55447"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Birabeau; Duchotel; Moricet"
+      performer: "Jim Broaddus"
+      person_id: "55447"
+      covers: null
+      start: null
+      end: null
+    - character: "Leontine; Madame Spritzer"
+      performer: "Jill P Rose"
+      person_id: "55401"
+      covers: null
+      start: null
+      end: null
+    - character: "First Policeman; Jean-Pierre; Police Inspector; Tailor"
+      performer: "John Shuman"
+      person_id: "58556"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -110,6 +135,14 @@ people:
       person_id: "8668"
     - department: "direction"
       role: "circle in the square public relations director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "Director"
+      name: "Basil Langton"
+      person_id: "8668"
+    - department: "direction"
+      role: "Circle in the Square Public Relations Director"
       name: "Merle Debuskey"
       person_id: "78261"
     - department: "design"
@@ -124,15 +157,40 @@ people:
       role: "costume designer"
       name: "Zack Brown"
       person_id: "112489"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Costume Design"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
       name: "James Bernardi"
       person_id: "51218"
     - role: "stage manager"
+      name: "John Shuman"
+      person_id: "58556"
+    - role: "Production Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
+    - role: "Stage Manager"
       name: "John Shuman"
       person_id: "58556"
   orchestra: []
@@ -166,12 +224,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -190,19 +245,20 @@ sources:
 
 # 13 Rue de l'Amour
 
-*Original play · opened 16 March 1978 at the Circle in the Square (Broadway), New York*
+*Original play · opened 16 March 1978 at the Circle in the Square Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1978-03-16 |
-| Previewed from | — |
+| Previewed from | 1978-02-24 |
+| Previews | 21 |
 | Closed | 1978-05-21 |
 | Performances | 77 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -215,6 +271,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Birabeau | Laurie Main |
 | Duchotel | Bernard Fox |
+| First Policeman; Tailor | Jim Broaddus |
 | Jean-Pierre | Richard Pilcher |
 | Leontine | Patricia Elliott |
 | Madame Spritzer | Kathleen Freeman |
@@ -228,7 +285,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Birabeau; Duchotel; Moricet | Jim Broaddus | Understudy/Swing |
+| First Policeman; Jean-Pierre; Police Inspector; Tailor | John Shuman | Understudy/Swing |
+| Leontine; Madame Spritzer | Jill P Rose | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -238,6 +303,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Circle in the Square Public Relations Director | Merle Debuskey |
+| Director | Basil Langton |
 | circle in the square public relations director | Merle Debuskey |
 | director | Basil Langton |
 
@@ -245,6 +312,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Zack Brown |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | John McLain |
+| Scenic Design | Zack Brown |
 | costume designer | Zack Brown |
 | hair and wig designer | Paul Huntley |
 | lighting designer | John McLain |
@@ -253,6 +324,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Lynn Kressel |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack |
+| Producer | Circle in the Square |
 | advertising | Ash  LeDonne |
 | casting consultant | Lynn Kressel |
 | company manager | William Conn |
@@ -263,6 +339,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Bernardi |
+| Stage Manager | John Shuman |
 | production stage manager | James Bernardi |
 | stage manager | John Shuman |
 
@@ -274,6 +352,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Edward Allen Feilbert, Eric Mawby Green |
+| Translator | Edward Allen Feilbert, Eric Mawby Green |
+| Writer | Georges Feydeau |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -294,8 +375,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -303,7 +382,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

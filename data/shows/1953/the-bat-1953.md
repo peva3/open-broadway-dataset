@@ -107,12 +107,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jack Brooks"
+      performer: "Peter Hanson"
+      person_id: "89208"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Jonathan Seymour"
+      person_id: "59195"
+    - department: "direction"
+      role: "Staging"
       name: "Jonathan Seymour"
       person_id: "59195"
     - department: "design"
@@ -123,10 +134,25 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alice Gibson"
+      person_id: "3279"
   producers:
     - role: "producer"
       name: "James Withers Elliott"
       person_id: "52307"
+    - role: "Producer"
+      name: "B F Kamsler"
+      person_id: "7910"
   crew: []
   orchestra: []
   replacements: []
@@ -201,6 +227,7 @@ The Bat was a critical and commercial success. It ran for 867 performances in Ne
 | --- | --- |
 | Opened | 1953-01-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-02-07 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -221,6 +248,7 @@ No pre-Broadway engagement recorded.
 | Billy | Harry Shaw Lowe |
 | Detective Anderson | Shepperd Strudwick |
 | Doctor Wells | Harry Bannister |
+| Jack Brooks | Peter Hanson |
 | Jack Brooks | "ii" Peter Hanson |
 | Lizzie Allen | Zasu Pitts |
 | Miss Cornelia Van Gorder | Lucile Watson |
@@ -234,6 +262,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,12 +274,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jonathan Seymour |
 | director (staging) | Jonathan Seymour |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alice Gibson |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Alice Gibson |
 | scenic designer | Ralph Alswang |
 
@@ -255,6 +291,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | B F Kamsler |
 | producer | James Withers Elliott |
 
 ## Stage Crew
@@ -269,6 +306,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Avery Hopwood, Mary Roberts Rinehart |
 | playwright | Mary Roberts Rinehart |
 
 ## Box Office

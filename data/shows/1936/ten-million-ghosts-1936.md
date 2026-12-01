@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-10-23"
-  closing: null
+  closing: "1936-10-31"
 counts:
   previews: null
   performances: 11
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1936-10-23"
-      end: null
+      end: "1936-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -254,6 +254,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Balkan; Waiter"
+      performer: "Lester Alden"
+      person_id: "66803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Armed Guard; Bonnard"
+      performer: "Felton Bickley"
+      person_id: "33643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lessay"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aide to Louvet; Louis"
+      performer: "Myles Geoffrey"
+      person_id: "83103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; French Worker"
+      performer: "David Leight"
+      person_id: "21978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Otto Von Kruif"
+      performer: "Dodson Mitchell"
+      person_id: "23704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Dumont; Jones"
+      performer: "C Russell Sage"
+      person_id: "13831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. La Marr; Roberts"
+      performer: "John Walker"
+      person_id: "58773"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -262,12 +318,23 @@ people:
       role: "director (staging)"
       name: "Sidney S Kingsley"
       person_id: "100159"
+    - department: "direction"
+      role: "Staging"
+      name: "Sidney Kingsley"
+      person_id: "100116"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
+      name: "Sidney Kingsley"
+      person_id: "100116"
+    - role: "Producer"
       name: "Sidney Kingsley"
       person_id: "100116"
   crew: []
@@ -306,7 +373,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -328,7 +394,7 @@ sources:
 
 # Ten Million Ghosts
 
-*Original play · opened 23 October 1936 at the St. James Theatre (Broadway), New York*
+*Original play · opened 23 October 1936 at the St. James Theatre, New York*
 
 ## Run
 
@@ -336,12 +402,13 @@ sources:
 | --- | --- |
 | Opened | 1936-10-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-10-31 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | St. James Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -351,19 +418,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Aide to Louvet; Louis | Myles Geoffrey |
 | Anderson | James Sidney |
 | Andre | Orson Welles |
+| Armed Guard; Bonnard | Felton Bickley |
 | Balkan | Lester Alden |
+| Balkan; Waiter | Lester Alden |
 | Bonnard | Felton Bickley |
+| Butler; French Worker | David Leight |
 | Dr. La Marr | John Walker |
+| Dr. La Marr; Roberts | John Walker |
 | Foreman | Howard Solness |
 | Francois de Kruif | Lee Baker |
 | French Worker | David Leight |
 | Gabry | Ray Harper |
+| General Dumont; Jones | C Russell Sage |
 | General Louvet | Carroll Ashburn |
 | German Worker | Joseph Singer |
 | Intelligence Officer | Kurt Stall |
 | Jones | C Russell Sage |
+| Lessay | Philip Bourneuf |
 | Lessay | Philip Bourneuf |
 | Louis | Myles Geoffrey |
 | Madeleine | Barbara O'Neil |
@@ -372,6 +446,7 @@ No pre-Broadway engagement recorded.
 | Muller | Alfred A Hesse |
 | Orderly | John Harding |
 | Otto von Kruif | Dodson L Mitchell |
+| Otto Von Kruif | Dodson Mitchell |
 | Peter | Martin Gabel |
 | Red Cross Sergeant | Bernard Lenrow |
 | Ryan | Otto Hulett |
@@ -390,6 +465,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -398,18 +477,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sidney Kingsley |
 | director (staging) | Sidney S Kingsley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Sidney Kingsley |
 | producer | Sidney Kingsley |
 
 ## Stage Crew
@@ -422,7 +504,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Sidney Kingsley |
 
 ## Box Office
 
@@ -442,7 +526,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

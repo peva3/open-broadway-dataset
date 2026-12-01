@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1940-12-27"
       end: "1940-12-28"
@@ -373,6 +373,314 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"April in Harrisburg\" Dancer; \"Just Strolling\" Singer/Dancer; \"Where Can I Go From You?\" Singer; \"Young Man With A Reefer\" Dancer"
+      performer: "Bill Robinson"
+      person_id: "11255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Machine Age\" Dancer; Esther; Mrs. Burton; Nymph; The Derelict"
+      performer: "Imogene Coca"
+      person_id: "48186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy Tom-Tom; Flower Girl; French Girl; Jen; Mrs. Jones"
+      performer: "Pert Kelton"
+      person_id: "88957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Counterman; Passenger; Ralph; Sufferer; The Samaritan"
+      performer: "Red Marshall"
+      person_id: "91929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's a Big, Wide, Wonderful World\" Singer; \"Macumba\" Singer; \"Quittin' Time\" Singer; \"Where Can I Go From You?\" Singer; \"Where's The Boy I Saved For A Rainy Day?\" Singer"
+      performer: "Wynn Murray"
+      person_id: "112162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"April in Harrisburg\" Dancer; \"Macumba\" Dancer; \"That Man and Woman Thing\" Dancer"
+      performer: "Anita Alvarez"
+      person_id: "5076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Love And I\" Dancer; \"Machine Age\" Dancer; Announcer; Don Carlos; Specialty Dancer; The Groom"
+      performer: "Kirk Alyn"
+      person_id: "63919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Macumba\" Dancer; \"That Man and Woman Thing\" Dancer; \"That Man and Woman Thing\" Singer; Faun"
+      performer: "William Archibald"
+      person_id: "110185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"How Did It Get So Late So Early?\" Dancer; \"Love And I\" Dancer"
+      performer: "Maxine Barrat"
+      person_id: "77466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Brazil\" Singer"
+      performer: "Candido Botelho"
+      person_id: "14136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's a Big, Wide, Wonderful World\" Singer; \"Love And I\" Singer"
+      performer: "Walter Cassel"
+      person_id: "108973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's All In Fun\" Singer; Specialty Dancer"
+      performer: "Christopher Curtis"
+      person_id: "18052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's All In Fun\" Dancer; \"Love And I\" Dancer; \"My Memories Started With You\" Dancer; Dance Ensemble"
+      performer: "Fred Deming"
+      person_id: "36378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"My Memories Started With You\" Singer; Specialty Dancer; The Bride"
+      performer: "Dorothy Dennis"
+      person_id: "25012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's All In Fun\" Dancer; \"My Memories Started With You\" Dancer; \"Where Can I Go From You?\" Dancer; Newsboy; Specialty Dancer"
+      performer: "Henry Dick"
+      person_id: "46088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Pindicle; Nurse; Photographer; Specialty Dancer"
+      performer: "Orpha Dickey"
+      person_id: "86164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's All In Fun\" Dancer; \"Love And I\" Dancer; \"Machine Age\" Dancer; Dance Ensemble"
+      performer: "Hugh Ellsworth"
+      person_id: "47658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's All In Fun\" Dancer; Dance Ensemble; Other Nymph"
+      performer: "Eleanor Fairchild"
+      person_id: "29034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's All In Fun\" Dancer; Dance Ensemble"
+      performer: "Jane Fears"
+      person_id: "52563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Manhattan Transfer\" Announcer; \"Neurosis Peddler\" Performer"
+      performer: "Paul Gerrits"
+      person_id: "87635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"How Did It Get So Late So Early?\" Singer; \"My Memories Started With You\" Singer; Man of a Chord"
+      performer: "Bob Herring"
+      person_id: "12027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"How Did It Get So Late So Early?\" Singer; \"My Memories Started With You\" Singer; Man of a Chord"
+      performer: "Peter Holliday"
+      person_id: "89227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's All In Fun\" Dancer; Dance Ensemble"
+      performer: "Betty Hull"
+      person_id: "10647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"How Did It Get So Late So Early?\" Singer; \"It's All In Fun\" Singer; \"My Memories Started With You\" Singer; \"Where Can I Go From You?\" Singer; Groom"
+      performer: "Bill Johnson"
+      person_id: "11169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's All In Fun\" Dancer; \"Love And I\" Dancer; Dance Ensemble"
+      performer: "Jane Johnstone"
+      person_id: "52634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's All In Fun\" Dancer; \"My Memories Started With You\" Dancer; \"Where Can I Go From You?\" Dancer; Specialty Dancer"
+      performer: "Mildred Law"
+      person_id: "79803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's All In Fun\" Dancer; \"Love And I\" Dancer; Dance Ensemble"
+      performer: "Peggy Littlejohn"
+      person_id: "88611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's All In Fun\" Dancer; \"Love And I\" Dancer; Headwaiter; Specialty Dancer"
+      performer: "Ray Long"
+      person_id: "91571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"How Did It Get So Late So Early?\" Dancer; \"Love And I\" Dancer"
+      performer: "Don Loper"
+      person_id: "24026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's All In Fun\" Dancer; \"Love And I\" Dancer; Dance Ensemble"
+      performer: "Anna Marie Barrie"
+      person_id: "5629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble; The Apparition"
+      performer: "Theresa Mason"
+      person_id: "104249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brakeman; Dance Ensemble; Patient; Professor Mazotto"
+      performer: "Frank Milton"
+      person_id: "35778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert; Conductor; Dr. Killjoy; Mr. Jones; Waiter"
+      performer: "David Morris"
+      person_id: "22079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"April in Harrisburg\" Singer; \"How Did It Get So Late So Early?\" Singer; \"Love And I\" Singer; Bride"
+      performer: "Marie Nash"
+      person_id: "73622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's All In Fun\" Dancer; Dance Ensemble"
+      performer: "Gertrude Nicols"
+      person_id: "40329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"How Did It Get So Late So Early?\" Singer; \"My Memories Started With You\" Singer; Man of a Chord"
+      performer: "Bob Ogelsby"
+      person_id: "12109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Dancer"
+      performer: "Puk Paaris"
+      person_id: "90476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"How Did It Get So Late So Early?\" Singer; \"My Memories Started With You\" Singer; Man of a Chord"
+      performer: "Ed Platt"
+      person_id: "26613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"April in Harrisburg\" Dancer; \"It's All In Fun\" Dancer; \"Love And I\" Dancer; \"Machine Age\" Dancer; Dance Ensemble"
+      performer: "David Preston"
+      person_id: "22156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's All In Fun\" Dancer; Dance Ensemble"
+      performer: "Roberta Ramon"
+      person_id: "95079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's All In Fun\" Dancer; \"Love And I\" Dancer; Dance Ensemble; Other Nymph"
+      performer: "Miriam Seabold"
+      person_id: "80441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's All In Fun\" Dancer; \"Love And I\" Dancer; Dance Ensemble"
+      performer: "Dorothy Speicher"
+      person_id: "25405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"April in Harrisburg\" Dancer; \"It's All In Fun\" Dancer; \"Love And I\" Dancer; \"Machine Age\" Dancer; Specialty Dancer"
+      performer: "Jack Whitney"
+      person_id: "50750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's All In Fun\" Dancer; \"Love And I\" Dancer; Cigarette Girl; Dance Ensemble"
+      performer: "Natalie Wynn"
+      person_id: "83864"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -405,6 +713,18 @@ people:
       role: "lyricist (additional)"
       name: "S K Russell"
       person_id: "97631"
+    - department: "music"
+      role: "Conductor"
+      name: "Ray Kavanaugh"
+      person_id: "91551"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Stuart Ross"
+      person_id: "pbp-stuartross"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Pembroke Davenport"
+      person_id: "88741"
     - department: "direction"
       role: "director (stage director)"
       name: "Edward Mendelsohn"
@@ -421,16 +741,52 @@ people:
       role: "choreographer"
       name: "Marjery Fielding"
       person_id: "74303"
+    - department: "direction"
+      role: "Orchestra Director"
+      name: "Ray Kavanaugh"
+      person_id: "91551"
+    - department: "direction"
+      role: "Staging"
+      name: "Leonard Sillman"
+      person_id: "66451"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Marjery Fielding"
+      person_id: "74303"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Edward Mendelsohn"
+      person_id: "28137"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
       person_id: "48549"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+  producers:
+    - role: "Producer"
+      name: "Leonard Sillman"
+      person_id: "66451"
   crew:
     - role: "production manager"
       name: "Blanche Lederer"
       person_id: "11810"
     - role: "assistant stage manager"
+      name: "Frank Milton"
+      person_id: "35778"
+    - role: "Production Manager"
+      name: "Blanche Lederer"
+      person_id: "11810"
+    - role: "Assistant Stage Manager"
+      name: "David Beale"
+      person_id: "21528"
+    - role: "Assistant Stage Manager"
       name: "Frank Milton"
       person_id: "35778"
   orchestra: []
@@ -488,7 +844,7 @@ sources:
 
 # All in Fun
 
-*Original revue · opened 27 December 1940 at the Majestic Theatre (Broadway), New York*
+*Original revue · opened 27 December 1940 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -496,11 +852,12 @@ sources:
 | --- | --- |
 | Opened | 1940-12-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-12-28 |
 | Performances | 3 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -513,35 +870,78 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "April in Harrisburg" Dancer | Jack Whitney |
 | "April in Harrisburg" Dancer | Anita Alvarez |
+| "April in Harrisburg" Dancer; "It's All In Fun" Dancer; "Love And I" Dancer; "Machine Age" Dancer; Dance Ensemble | David Preston |
+| "April in Harrisburg" Dancer; "It's All In Fun" Dancer; "Love And I" Dancer; "Machine Age" Dancer; Specialty Dancer | Jack Whitney |
+| "April in Harrisburg" Dancer; "Just Strolling" Singer/Dancer; "Where Can I Go From You?" Singer; "Young Man With A Reefer" Dancer | Bill Robinson |
+| "April in Harrisburg" Dancer; "Macumba" Dancer; "That Man and Woman Thing" Dancer | Anita Alvarez |
+| "April in Harrisburg" Singer; "How Did It Get So Late So Early?" Singer; "Love And I" Singer; Bride | Marie Nash |
+| "Brazil" Singer | Candido Botelho |
 | "How Did It Get So Late So Early?" Dancer | Don Loper |
 | "How Did It Get So Late So Early?" Dancer | Maxine Barrat |
+| "How Did It Get So Late So Early?" Dancer; "Love And I" Dancer | Don Loper |
+| "How Did It Get So Late So Early?" Dancer; "Love And I" Dancer | Maxine Barrat |
 | "How Did It Get So Late So Early?" Singer | Ed Platt |
+| "How Did It Get So Late So Early?" Singer; "It's All In Fun" Singer; "My Memories Started With You" Singer; "Where Can I Go From You?" Singer; Groom | Bill Johnson |
+| "How Did It Get So Late So Early?" Singer; "My Memories Started With You" Singer; Man of a Chord | Bob Herring |
+| "How Did It Get So Late So Early?" Singer; "My Memories Started With You" Singer; Man of a Chord | Bob Ogelsby |
+| "How Did It Get So Late So Early?" Singer; "My Memories Started With You" Singer; Man of a Chord | Ed Platt |
+| "How Did It Get So Late So Early?" Singer; "My Memories Started With You" Singer; Man of a Chord | Peter Holliday |
 | "It's a Big, Wide, Wonderful World" Singer | Walter Cassel |
+| "It's a Big, Wide, Wonderful World" Singer; "Love And I" Singer | Walter Cassel |
+| "It's a Big, Wide, Wonderful World" Singer; "Macumba" Singer; "Quittin' Time" Singer; "Where Can I Go From You?" Singer; "Where's The Boy I Saved For A Rainy Day?" Singer | Wynn Murray |
 | "It's All In Fun" Dancer | Gertrude Nicols |
 | "It's All In Fun" Dancer | Henry Dick |
+| "It's All In Fun" Dancer; "Love And I" Dancer; "Machine Age" Dancer; Dance Ensemble | Hugh Ellsworth |
+| "It's All In Fun" Dancer; "Love And I" Dancer; "My Memories Started With You" Dancer; Dance Ensemble | Fred Deming |
+| "It's All In Fun" Dancer; "Love And I" Dancer; Cigarette Girl; Dance Ensemble | Natalie Wynn |
+| "It's All In Fun" Dancer; "Love And I" Dancer; Dance Ensemble | Dorothy Speicher |
+| "It's All In Fun" Dancer; "Love And I" Dancer; Dance Ensemble | Jane Johnstone |
+| "It's All In Fun" Dancer; "Love And I" Dancer; Dance Ensemble | Anna Marie Barrie |
+| "It's All In Fun" Dancer; "Love And I" Dancer; Dance Ensemble | Peggy Littlejohn |
+| "It's All In Fun" Dancer; "Love And I" Dancer; Dance Ensemble; Other Nymph | Miriam Seabold |
+| "It's All In Fun" Dancer; "Love And I" Dancer; Headwaiter; Specialty Dancer | Ray Long |
+| "It's All In Fun" Dancer; "My Memories Started With You" Dancer; "Where Can I Go From You?" Dancer; Newsboy; Specialty Dancer | Henry Dick |
+| "It's All In Fun" Dancer; "My Memories Started With You" Dancer; "Where Can I Go From You?" Dancer; Specialty Dancer | Mildred Law |
+| "It's All In Fun" Dancer; Dance Ensemble | Betty Hull |
+| "It's All In Fun" Dancer; Dance Ensemble | Gertrude Nicols |
+| "It's All In Fun" Dancer; Dance Ensemble | Jane Fears |
+| "It's All In Fun" Dancer; Dance Ensemble | Roberta Ramon |
+| "It's All In Fun" Dancer; Dance Ensemble; Other Nymph | Eleanor Fairchild |
 | "It's All In Fun" Singer | Christopher Curtis |
+| "It's All In Fun" Singer; Specialty Dancer | Christopher Curtis |
 | "Just Strolling" Singer/Dancer | Bill Robinson |
 | "Love And I" Dancer | Dorothy Speicher |
 | "Love And I" Dancer | Hugh Ellsworth |
+| "Love And I" Dancer; "Machine Age" Dancer; Announcer; Don Carlos; Specialty Dancer; The Groom | Kirk Alyn |
 | "Love And I" Singer | Marie Nash |
+| "Machine Age" Dancer; Esther; Mrs. Burton; Nymph; The Derelict | Imogene Coca |
 | "Macumba" Dancer | William Archibald |
+| "Macumba" Dancer; "That Man and Woman Thing" Dancer; "That Man and Woman Thing" Singer; Faun | William Archibald |
 | "Macumba" Singer | Wynn Murray |
+| "Manhattan Transfer" Announcer; "Neurosis Peddler" Performer | Paul Gerrits |
 | "My Memories Started With You" Dancer | Mildred Law |
 | "My Memories Started With You" Singer | Bill Johnson |
 | "My Memories Started With You" Singer | Bob Herring |
 | "My Memories Started With You" Singer | Bob Ogelsby |
+| "My Memories Started With You" Singer; Specialty Dancer; The Bride | Dorothy Dennis |
 | "Neurosis Peddler" Performer | Paul Gerrits |
 | Bert | David Morris |
+| Bert; Conductor; Dr. Killjoy; Mr. Jones; Waiter | David Morris |
 | Brakeman | Frank Milton |
+| Brakeman; Dance Ensemble; Patient; Professor Mazotto | Frank Milton |
 | Counterman | Red Marshall |
+| Counterman; Passenger; Ralph; Sufferer; The Samaritan | Red Marshall |
 | Dance Ensemble | Theresa Mason |
 | Dance Ensemble | Fred Deming |
 | Dance Ensemble | Jane Fears |
 | Dance Ensemble | Jane Johnstone |
 | Dance Ensemble | Natalie Wynn |
+| Dance Ensemble; The Apparition | Theresa Mason |
 | Don Carlos | Kirk Alyn |
+| Dorothy Tom-Tom; Flower Girl; French Girl; Jen; Mrs. Jones | Pert Kelton |
 | Headwaiter | Ray Long |
 | Man of a Chord | Peter Holliday |
+| Miss Pindicle; Nurse; Photographer; Specialty Dancer | Orpha Dickey |
 | Nymph | Imogene Coca |
 | Other Nymph | Miriam Seabold |
 | Performer | Betty Hull |
@@ -560,6 +960,7 @@ No pre-Broadway engagement recorded.
 | Specialty Dancer | Dorothy Whitney |
 | Specialty Dancer | Nancy Noel |
 | Specialty Dancer | Orpha Dickey |
+| Specialty Dancer | Puk Paaris |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -567,10 +968,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Stuart Ross |
+| Conductor | Ray Kavanaugh |
+| Vocal Arrangements | Pembroke Davenport |
 | composer | S K Russel |
 | composer (additional music) | S K Russel |
 | conductor | Ray Kavanaugh |
@@ -583,6 +991,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Marjery Fielding |
+| Orchestra Director | Ray Kavanaugh |
+| Stage Director | Edward Mendelsohn |
+| Staging | Leonard Sillman |
 | choreographer | Marjery Fielding |
 | director (additional) | John Murray Anderson |
 | director (stage director) | Edward Mendelsohn |
@@ -592,12 +1004,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Scenic Design | Edward Gilbert |
 | costume designer | Irene Sharaff |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Alfred H Tamarin |
+| General Manager | Joseph Goldin |
+| General Press Representative | Karl N Bernstein |
+| Producer | Leonard Sillman |
 | associate press representative | Alfred H Tamarin |
 | general manager | Joseph Goldin |
 | general press representative | Karl Bernstein |
@@ -606,6 +1024,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Beale, Frank Milton |
+| Production Manager | Blanche Lederer |
 | assistant stage manager | Frank Milton |
 | production manager | Blanche Lederer |
 
@@ -617,6 +1037,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "A Matter of Principle" Direction | Edward Clarke Lilley |
+| "Manhattan Transfer" Suggestion | Albert Lewis |
+| Additional Direction | John Murray Anderson |
+| Additional Lyrics | Irvin Graham, S K Russel, Virginia Faulkner, Will Irwin |
+| Additional Music | S K Russel, Will Irwin |
+| Lyrics | John Rox, June Carroll |
+| Music | Baldwin Bergersen, John Rox, June Carroll |
+| Orchestral Arrangements | Charles L Cooke, Hilding Anderson |
+| Sketches | Charles Sherman, Everett Marcy, Virginia Faulkner |
+| Special Music | Glen Bacon |
 | assistant | "ii" Stuart Ross |
 | assistant to john murray anderson | Carlton Winckler |
 | assistant to mr. sillman | Jacqueline Adams |

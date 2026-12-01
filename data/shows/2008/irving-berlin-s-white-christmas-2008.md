@@ -14,7 +14,7 @@ dates:
   closing: "2009-01-04"
 counts:
   previews: null
-  performances: 0
+  performances: 53
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -261,7 +261,232 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "General Henry Waverly"
+      performer: "Charles Dean"
+      person_id: "16164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ezekiel Foster; Mr. Snoring Man; Quintet Member"
+      performer: "Cliff Bemis"
+      person_id: "19019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Sullivan Announcer; Mike Nulty; Regency Room Announcer"
+      performer: "Sheffield Chastain"
+      person_id: "99611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Phillip Attmore"
+      person_id: "89895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Regency Room Dancer"
+      performer: "Stephen Carrasco"
+      person_id: "101219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Margot de+la+Barre"
+      person_id: "72900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Rita"
+      performer: "Anne Horak"
+      person_id: "5835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Quintet Member; Train Conductor"
+      performer: "Drew Humphrey"
+      person_id: "25821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mrs. Snoring Man; Quintet Member; Sheldrake's Secretary"
+      performer: "Wendy James"
+      person_id: "109697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Quintet Member; Tessie"
+      performer: "Amy Justman"
+      person_id: "4384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Matthew Kirk"
+      person_id: "76720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sae La Chin"
+      person_id: "97804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jimmy"
+      performer: "Jarran Muse"
+      person_id: "53087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alessa Neeck"
+      person_id: "2436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Shannon O'Bryan"
+      person_id: "99495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Con O'Shea Creal"
+      person_id: "19413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kiira Schmidt"
+      person_id: "63764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Regency Room Dancer"
+      performer: "Chad Seib"
+      person_id: "15777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kelly Sheehan"
+      person_id: "63107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Rhoda"
+      performer: "Katherine Tokarz"
+      person_id: "62399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Quintet Member; Regency Room Dancer"
+      performer: "Kevin Worley"
+      person_id: "63730"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Ed Sullivan Announcer; Mike Nulty"
+      performer: "Jacob ben Widmar"
+      person_id: "50910"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Sara Brians"
+      person_id: "98609"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Mary Giattino"
+      person_id: "75804"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Richie Mastascusa"
+      person_id: "93296"
+      covers: null
+      start: null
+      end: null
+    - character: "Bob Wallace"
+      performer: "Peter Reardon"
+      person_id: "89395"
+      covers: null
+      start: null
+      end: null
+    - character: "General Henry Waverly"
+      performer: "Cliff Bemis"
+      person_id: "19019"
+      covers: null
+      start: null
+      end: null
+    - character: "Ralph Sheldrake"
+      performer: "Sheffield Chastain"
+      person_id: "99611"
+      covers: null
+      start: null
+      end: null
+    - character: "Ezekiel Foster; Mr. Snoring Man"
+      performer: "Drew Humphrey"
+      person_id: "25821"
+      covers: null
+      start: null
+      end: null
+    - character: "Martha Watson"
+      performer: "Wendy James"
+      person_id: "109697"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Haynes"
+      performer: "Amy Justman"
+      person_id: "4384"
+      covers: null
+      start: null
+      end: null
+    - character: "Judy Haynes"
+      performer: "Shannon O'Bryan"
+      person_id: "99495"
+      covers: null
+      start: null
+      end: null
+    - character: "Susan Waverly"
+      performer: "Athena Ripka"
+      person_id: "7534"
+      covers: null
+      start: null
+      end: null
+    - character: "Phil Davis"
+      performer: "Kevin Worley"
+      person_id: "63730"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -277,6 +502,34 @@ people:
       role: "musical supervisor"
       name: "Rob Berman"
       person_id: "93584"
+    - department: "music"
+      role: "Music Director"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "David Gursky"
+      person_id: "21803"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "David Gursky"
+      person_id: "21803"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Peter Myers"
+      person_id: "89350"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
+    - department: "music"
+      role: "Dance & Vocal Arrangements"
+      name: "Bruce Pomahac"
+      person_id: "13234"
     - department: "direction"
       role: "choreographer"
       name: "Randy Skinner"
@@ -285,6 +538,34 @@ people:
       role: "director"
       name: "Walter Bobbie"
       person_id: "108942"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Bobbie"
+      person_id: "108942"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Randy Skinner"
+      person_id: "91391"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Marc Bruni"
+      person_id: "71986"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Kelli Barclay"
+      person_id: "63053"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "David Ruttura"
+      person_id: "22229"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Sara Brians"
+      person_id: "98609"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Mary Giattino"
+      person_id: "75804"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -301,6 +582,42 @@ people:
       role: "lighting designer"
       name: "Ken Billington"
       person_id: "63139"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Principal Wig Design"
+      name: "Paul Huntley Enterprises, Inc."
+      person_id: "pbp-paulhuntleyenterprisesinc"
+    - department: "design"
+      role: "Ensemble Wig Design"
+      name: "Howard Leonard/Wigboys, Inc."
+      person_id: "pbp-howardleonardwigboysinc"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ed McCarthy"
+      person_id: "26599"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "James Milkey"
+      person_id: "51919"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Nick Borisjuk"
+      person_id: "84646"
   producers:
     - role: "producer (in association with)"
       name: "Paramount Pictures Corporation"
@@ -308,11 +625,149 @@ people:
     - role: "producer"
       name: "The Producing Office"
       person_id: "103881"
+    - role: "Producer"
+      name: "Paul Blake"
+      person_id: "pbp-paulblake"
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Producer"
+      name: "John Gore"
+      person_id: "pbp-johngore"
+    - role: "Producer"
+      name: "Thomas B. McGrath"
+      person_id: "pbp-thomasbmcgrath"
+    - role: "Producer"
+      name: "The Producing Office"
+      person_id: "103881"
+    - role: "Co-Producer"
+      name: "Dan Markley"
+      person_id: "pbp-danmarkley"
+    - role: "Co-Producer"
+      name: "Sonny Everett"
+      person_id: "pbp-sonnyeverett"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Associate Producer"
+      name: "Richard A Smith"
+      person_id: "92454"
+    - role: "Associate Producer"
+      name: "Douglas L. Meyer"
+      person_id: "pbp-douglaslmeyer"
+    - role: "Associate Producer"
+      name: "James D Stern"
+      person_id: "51385"
   crew:
     - role: "stage manager"
       name: "Jay McLeod"
       person_id: "53322"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Stage Manager"
+      name: "Jack McLeod"
+      person_id: "pbp-jackmcleod"
+    - role: "Assistant Stage Manager"
+      name: "Jim Athens"
+      person_id: "pbp-jimathens"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "David Gursky"
+      person_id: "21803"
+      chair: null
+    - instrument: "Bass"
+      performer: "Louis Bruno"
+      person_id: "69008"
+      chair: null
+    - instrument: "Cello"
+      performer: "Mairi Dorman Phaneuf"
+      person_id: "71707"
+      chair: null
+    - instrument: "Cello"
+      performer: "Daniel D Miller"
+      person_id: "20890"
+      chair: null
+    - instrument: "Drums"
+      performer: "Rich Rosenzweig"
+      person_id: "92445"
+      chair: null
+    - instrument: "French Horn"
+      performer: "David Byrd Marrow"
+      person_id: "21578"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Micah Young"
+      person_id: "pbp-micahyoung"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bill Hayes"
+      person_id: "11148"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Larry Farrell"
+      person_id: "64691"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Clint Sharman"
+      person_id: "19147"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jeffrey Nelson"
+      person_id: "54332"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Christian Jaudes"
+      person_id: "17826"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Ronald Buttacavoli"
+      person_id: "pbp-ronaldbuttacavoli"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Elaine Burt"
+      person_id: "pbp-elaineburt"
+      chair: null
+    - instrument: "Violin"
+      performer: "Marilyn Reynolds"
+      person_id: "73871"
+      chair: null
+    - instrument: "Violin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Violin"
+      performer: "Robin Zeh"
+      person_id: "95198"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mary Whitaker"
+      person_id: "76333"
+      chair: null
+    - instrument: "Violin"
+      performer: "Susan French"
+      person_id: "pbp-susanfrench"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Allen Won"
+      person_id: "3834"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Steven Kenyon"
+      person_id: "101668"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Todd Groves"
+      person_id: "105229"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "David Young"
+      person_id: "22448"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -383,11 +838,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -415,8 +868,9 @@ sources:
 | --- | --- |
 | Opened | 2008-11-23 |
 | Previewed from | 2008-11-14 |
+| Previews | unknown |
 | Closed | 2009-01-04 |
-| Performances | unknown |
+| Performances | 53 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Marquis Theatre, New York |
@@ -432,7 +886,28 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Betty Haynes | Kerry O'Malley |
 | Bob Wallace | Stephen Bogardus |
+| Ed Sullivan Announcer; Mike Nulty; Regency Room Announcer | Sheffield Chastain |
+| Ensemble | Con O'Shea Creal |
+| Ensemble | Alessa Neeck |
+| Ensemble | Kelly Sheehan |
+| Ensemble | Kiira Schmidt |
+| Ensemble | Margot de+la+Barre |
+| Ensemble | Matthew Kirk |
+| Ensemble | Phillip Attmore |
+| Ensemble | Sae La Chin |
+| Ensemble | Shannon O'Bryan |
+| Ensemble; Jimmy | Jarran Muse |
+| Ensemble; Mrs. Snoring Man; Quintet Member; Sheldrake's Secretary | Wendy James |
+| Ensemble; Quintet Member; Regency Room Dancer | Kevin Worley |
+| Ensemble; Quintet Member; Tessie | Amy Justman |
+| Ensemble; Quintet Member; Train Conductor | Drew Humphrey |
+| Ensemble; Regency Room Dancer | Stephen Carrasco |
+| Ensemble; Regency Room Dancer | Chad Seib |
+| Ensemble; Rhoda | Katherine Tokarz |
+| Ensemble; Rita | Anne Horak |
 | Ezekiel | Cliff Bemis |
+| Ezekiel Foster; Mr. Snoring Man; Quintet Member | Cliff Bemis |
+| General Henry Waverly | Charles Dean |
 | General Waverly | Charles Dean |
 | Judy Haynes | Meredith Patterson |
 | Martha Watson | Susan Mansur |
@@ -468,12 +943,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Betty Haynes | Amy Justman | Understudy/Swing |
+| Bob Wallace | Peter Reardon | Understudy/Swing |
+| Ezekiel Foster; Mr. Snoring Man | Drew Humphrey | Understudy/Swing |
+| General Henry Waverly | Cliff Bemis | Understudy/Swing |
+| Judy Haynes | Shannon O'Bryan | Understudy/Swing |
+| Martha Watson | Wendy James | Understudy/Swing |
+| Phil Davis | Kevin Worley | Understudy/Swing |
+| Ralph Sheldrake | Sheffield Chastain | Understudy/Swing |
+| Susan Waverly | Athena Ripka | Understudy/Swing |
+| Swing | Mary Giattino | Understudy/Swing |
+| Swing | Richie Mastascusa | Understudy/Swing |
+| Swing | Sara Brians | Understudy/Swing |
+| Swing; Ed Sullivan Announcer; Mike Nulty | Jacob ben Widmar | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Peter Myers |
+| Associate Conductor | David Gursky |
+| Associate Music Director | David Gursky |
+| Dance & Vocal Arrangements | Bruce Pomahac |
+| Music Director | Robert Berman |
+| Music Supervisor | Robert Berman |
+| Orchestrations | Larry Blank |
 | musical supervisor | Rob Berman |
 | orchestrator | Larry Blank |
 | vocal music arranger | Bruce Pomahac |
@@ -482,6 +982,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Mary Giattino, Sara Brians |
+| Assistant Director | David Ruttura |
+| Associate Choreographer | Kelli Barclay |
+| Associate Director | Marc Bruni |
+| Choreographer | Randy Skinner |
+| Director | Walter Bobbie |
 | choreographer | Randy Skinner |
 | director | Walter Bobbie |
 
@@ -489,6 +995,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Ed McCarthy, James Milkey |
+| Associate Set Designer | Todd Potter |
+| Associate Sound Designer | Nick Borisjuk |
+| Costume Design | Carrie F Robbins |
+| Ensemble Wig Design | Howard Leonard/Wigboys, Inc. |
+| Lighting Design | Ken Billington |
+| Principal Wig Design | Paul Huntley Enterprises, Inc. |
+| Sound Design | ACME Sound Partners |
 | costume designer | Carrie Robbins |
 | lighting designer | Ken Billington |
 | scenic designer | Anna Louizos |
@@ -498,6 +1012,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Andy Jones |
+| Associate Producer | Douglas L. Meyer, James D Stern, Richard A Smith |
+| Casting | Jay Binder, Nikole Vallins |
+| Co-Producer | Dan Markley, Sonny Everett |
+| Company Manager | Barbara Crompton |
+| General Manager | Barbara Crompton, John S Corker |
+| Marketing | Scott A Moore |
+| Press Representative | Aperture Public Relations, Chris Boneau, Joe Perrotta, Kelly Guiod |
+| Producer | Broadway+Across+America, John Gore, Kevin McCollum, Paul Blake, The Producing Office, Thomas B. McGrath |
 | casting | Jay Binder |
 | producer | The Producing Office |
 | producer (in association with) | Paramount Pictures Corporation |
@@ -506,16 +1030,45 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jim Athens |
+| Production Stage Manager | Michael J Passaro |
+| Stage Manager | Jack McLeod |
 | stage manager | Jay McLeod |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Louis Bruno |
+| Cello | Daniel D Miller, Mairi Dorman Phaneuf |
+| Drums | Rich Rosenzweig |
+| French Horn | David Byrd Marrow |
+| Keyboard | David Gursky, Micah Young |
+| Percussion | Bill Hayes |
+| Trombone | Clint Sharman, Jeffrey Nelson, Larry Farrell |
+| Trumpet | Christian Jaudes, Elaine Burt, Ronald Buttacavoli |
+| Violin | Marilyn Reynolds, Mary Whitaker, Paul Woodiel, Robin Zeh, Susan French |
+| Woodwinds | Allen Won, David Young, Mark Thrasher, Steven Kenyon, Todd Groves |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Mary Giattino |
+| Based upon the Paramount Pictures film written for the screen | Melvin Frank, Norman Panama |
+| Based upon the Paramount Pictures film written for the screen by | Norman Krasna |
+| Book | David Ives, Paul Blake |
+| Dance Captain | Sara Brians |
+| In Association with | Paramount Pictures Corporation |
+| Licensor | Paramount Pictures Corporation, The Rodgers &amp; Hammerstein Organization |
+| Lyrics | Irving Berlin |
+| Music | Irving Berlin |
+| Music Coordinator | Seymour Red Press |
+| Music Preparation | Chelsea Music Services, Inc. |
+| Rehearsal Pianist | Matthew Antonio Perri, Paul Masse |
+| Set Design | Anna Louizos |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Brian Lynch, Theatretech, Inc. |
 | source material (based on film) | Paramount Pictures Corporation |
 | source material (based on screenplay) | Norman Panama |
 
@@ -550,14 +1103,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

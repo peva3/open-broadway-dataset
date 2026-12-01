@@ -14,12 +14,12 @@ dates:
   closing: "2019-01-06"
 counts:
   previews: null
-  performances: 0
+  performances: 188
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "2018-07-26"
       end: "2019-01-06"
@@ -184,7 +184,93 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble"
+      performer: "Yurel Echezarreta"
+      person_id: "pbp-yurelechezarreta"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Lion; Ensemble"
+      performer: "Ari Groover"
+      person_id: "6513"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gynecia; Pythio"
+      performer: "Sharon Catherine Brown"
+      person_id: "99517"
+      covers: null
+      start: null
+      end: null
+    - character: "Musidorus; Dametas"
+      performer: "Brian Flores"
+      person_id: "12853"
+      covers: null
+      start: null
+      end: null
+    - character: "Pamela; Mopsa"
+      performer: "Arica Jackson"
+      person_id: "6529"
+      covers: null
+      start: null
+      end: null
+    - character: "Basilius; Dametas"
+      performer: "Gavin Lodge"
+      person_id: "37812"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Philoclea"
+      performer: "Lisa Finegold"
+      person_id: "67982"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; The Lion"
+      performer: "Christine Shepard"
+      person_id: "pbp-christineshepard"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Tanner Ray Wilson"
+      person_id: "103052"
+      covers: null
+      start: null
+      end: null
+    - character: "Pythio; Mopsa"
+      performer: "Ari Groover"
+      person_id: "6513"
+      covers: null
+      start: null
+      end: null
+    - character: "Mopsa"
+      performer: "Amber Ardolino"
+      person_id: "4219"
+      covers: null
+      start: null
+      end: null
+    - character: "Philoclea"
+      performer: "Samantha Pollino"
+      person_id: "98253"
+      covers: null
+      start: null
+      end: null
+    - character: "Musidorus"
+      performer: "Yurel Echezarreta"
+      person_id: "pbp-yurelechezarreta"
+      covers: null
+      start: null
+      end: null
+    - character: "The Lion"
+      performer: "Gregory Liles"
+      person_id: "41986"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -196,6 +282,50 @@ people:
       role: "musical supervisor"
       name: "Tom Kitt"
       person_id: "105470"
+    - department: "music"
+      role: "Conductor"
+      name: "Kimberly Grigsby"
+      person_id: "63848"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jane Cardona"
+      person_id: "pbp-janecardona"
+    - department: "music"
+      role: "Conductor"
+      name: "Jane Cardona"
+      person_id: "pbp-janecardona"
+    - department: "music"
+      role: "Conductor"
+      name: "Julie McBride"
+      person_id: "61218"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Emily Marshall"
+      person_id: "30742"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Ben Moss"
+      person_id: "pbp-benmoss"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Cass Ball"
+      person_id: "pbp-cassball"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kimberly Grigsby"
+      person_id: "63848"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jane Cardona"
+      person_id: "pbp-janecardona"
+    - department: "music"
+      role: "Musical Director"
+      name: "Julie McBride"
+      person_id: "61218"
     - department: "direction"
       role: "director"
       name: "Michael Mayer"
@@ -204,6 +334,26 @@ people:
       role: "choreographer"
       name: "Spencer Liff"
       person_id: "100685"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Spencer Liff"
+      person_id: "100685"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Austin Regan"
+      person_id: "7799"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Nolan Doran"
+      person_id: "pbp-nolandoran"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Ellenore Scott"
+      person_id: "pbp-ellenorescott"
     - department: "design"
       role: "projection designer"
       name: "Andrew Lazarow"
@@ -224,6 +374,62 @@ people:
       role: "lighting designer"
       name: "Kevin Adams"
       person_id: "63579"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Julian Crouch"
+      person_id: "61062"
+    - department: "design"
+      role: "Costume Design"
+      name: "Arianne Phillips"
+      person_id: "6527"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Projection Design"
+      name: "Andrew Lazarow"
+      person_id: "4744"
+    - department: "design"
+      role: "Sound Design"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Hair & Makeup Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Tijana Bjelajac"
+      person_id: "pbp-tijanabjelajac"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Mark Koss"
+      person_id: "pbp-markkoss"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Wilburn Bonnell"
+      person_id: "109849"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "James E. Lawlor III"
+      person_id: "pbp-jameselawloriii"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Lacey Erb"
+      person_id: "pbp-laceyerb"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Millican"
+      person_id: "pbp-joshmillican"
+    - department: "design"
+      role: "Associate Hair/Makeup Designer"
+      name: "Susan Corrado"
+      person_id: "pbp-susancorrado"
   producers:
     - role: "executive producer"
       name: "Ltd. 101 Productions"
@@ -231,12 +437,193 @@ people:
     - role: "producer"
       name: "Taffy Stern"
       person_id: "102930"
+    - role: "Executive Producer"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Producer"
+      name: "Christine Russell"
+      person_id: "17972"
+    - role: "Producer"
+      name: "Louise L. Gund"
+      person_id: "pbp-louiselgund"
+    - role: "Producer"
+      name: "Donovan Leitch"
+      person_id: "pbp-donovanleitch"
+    - role: "Producer"
+      name: "Rick Ferrari"
+      person_id: "pbp-rickferrari"
+    - role: "Producer"
+      name: "Gwyneth Paltrow"
+      person_id: "pbp-gwynethpaltrow"
+    - role: "Producer"
+      name: "Scott Sigman"
+      person_id: "pbp-scottsigman"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Tom Kirdahy"
+      person_id: "pbp-tomkirdahy"
+    - role: "Producer"
+      name: "Jordan Roth"
+      person_id: "59264"
+    - role: "Producer"
+      name: "Julie Boardman"
+      person_id: "pbp-julieboardman"
+    - role: "Associate Producer"
+      name: "Julie Boardman"
+      person_id: "pbp-julieboardman"
+    - role: "Producer"
+      name: "Broadway Strategic Return Fund"
+      person_id: "pbp-broadwaystrategicreturnfund"
+    - role: "Producer"
+      name: "Vikram Chatwal"
+      person_id: "pbp-vikramchatwal"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "Networks Presentations"
+      person_id: "pbp-networkspresentations"
+    - role: "Producer"
+      name: "Insurgent Media"
+      person_id: "pbp-insurgentmedia"
+    - role: "Producer"
+      name: "Robert Kravis"
+      person_id: "pbp-robertkravis"
+    - role: "Producer"
+      name: "Art Lab, LLC"
+      person_id: "pbp-artlabllc"
+    - role: "Producer"
+      name: "Marc Bell"
+      person_id: "pbp-marcbell"
+    - role: "Producer"
+      name: "Mara Burros Sandler"
+      person_id: "pbp-maraburrossandler"
+    - role: "Producer"
+      name: "Carrie Clifford"
+      person_id: "pbp-carrieclifford"
+    - role: "Producer"
+      name: "Adam Gorgoni"
+      person_id: "pbp-adamgorgoni"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "Marguerite Steed Hoffman"
+      person_id: "pbp-margueritesteedhoffman"
+    - role: "Producer"
+      name: "Dr. Michael Mintz"
+      person_id: "pbp-drmichaelmintz"
+    - role: "Producer"
+      name: "Sandi Moran"
+      person_id: "pbp-sandimoran"
+    - role: "Producer"
+      name: "Paramount Pictures Corporation"
+      person_id: "86722"
+    - role: "Producer"
+      name: "Van Horn Doran Group"
+      person_id: "pbp-vanhorndorangroup"
+    - role: "Producer"
+      name: "Eric Cornell"
+      person_id: "31134"
+    - role: "Producer"
+      name: "Jonathan &amp; Nancy Glaser/Lucy Fato &amp; Matthew Detmer"
+      person_id: "pbp-jonathanampnancyglaserlucyfatoampmatthewdetmer"
+    - role: "Producer"
+      name: "Heather Reid &amp; Allison Milgard/NS HOH, LLC/Leslie Bourne &amp; Lisa Martin"
+      person_id: "pbp-heatherreidampallisonmilgardnshohllclesliebourneamplisamarti"
+    - role: "Producer"
+      name: "Franklin &amp; Tracy Codel/Mike Singer/Taffy Stern"
+      person_id: "pbp-franklinamptracycodelmikesingertaffystern"
+    - role: "Producer"
+      name: "Oliver Roth/Kate Cannova/Anne &amp; Larry Hambly"
+      person_id: "pbp-oliverrothkatecannovaanneamplarryhambly"
+    - role: "Producer"
+      name: "Brad Blume/Eric Gelb/Gary Nelson"
+      person_id: "pbp-bradblumeericgelbgarynelson"
+    - role: "Executive Producer"
+      name: "Red Awning"
+      person_id: "91923"
+    - role: "Executive Producer"
+      name: "Nicole Kastrinos"
+      person_id: "84782"
+    - role: "Originating Producer"
+      name: "Oregon+Shakespeare+Festival"
+      person_id: "86116"
   crew:
     - role: "production stage manager"
       name: "Lisa Iacucci"
       person_id: "67999"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Lisa Iacucci"
+      person_id: "67999"
+    - role: "Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+    - role: "Assistant Stage Manager"
+      name: "Christopher Munnell"
+      person_id: "pbp-christophermunnell"
+    - role: "Stage Manager"
+      name: "Christopher Munnell"
+      person_id: "pbp-christophermunnell"
+    - role: "Assistant Stage Manager"
+      name: "Andrea Cibelli"
+      person_id: "pbp-andreacibelli"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Kimberly Grigsby"
+      person_id: "63848"
+      chair: null
+    - instrument: "Drums"
+      performer: "Dena Tauriello"
+      person_id: "pbp-denatauriello"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Bess Rogers"
+      person_id: "pbp-bessrogers"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Ann Klein"
+      person_id: "pbp-annklein"
+      chair: null
+    - instrument: "Bass"
+      performer: "Catherine Popper"
+      person_id: "pbp-catherinepopper"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Taylor Williams"
+      person_id: "103146"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Sam Starobin"
+      person_id: "pbp-samstarobin"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Tim Crook"
+      person_id: "pbp-timcrook"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Jane Cardona"
+      person_id: "pbp-janecardona"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Julie McBride"
+      person_id: "61218"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Beth Callen"
+      person_id: "pbp-bethcallen"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Brandon Hudson"
+      person_id: "pbp-brandonhudson"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Tanner Ray Wilson"
+      person_id: "103052"
+      character: "The Lion"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-06-24"
@@ -410,11 +797,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -439,7 +824,7 @@ sources:
 
 # Head Over Heels
 
-*Original musical · opened 26 July 2018 at the Hudson Theatre (Broadway), New York*
+*Original musical · opened 26 July 2018 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -451,11 +836,12 @@ Head Over Heels is a jukebox musical comedy with music and lyrics from the catal
 | --- | --- |
 | Opened | 2018-07-26 |
 | Previewed from | 2018-06-23 |
+| Previews | unknown |
 | Closed | 2019-01-06 |
-| Performances | unknown |
+| Performances | 188 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -479,6 +865,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lisa Finegold |
 | Ensemble | Ricardo A Zayas |
 | Ensemble | Samantha Pollino |
+| Ensemble | Yurel Echezarreta |
 | Gynecia | Rachel York |
 | Mopsa | Taylor Iman Jones |
 | Mopsa | Arica Jackson |
@@ -488,17 +875,42 @@ No pre-Broadway engagement recorded.
 | Philoclea | Alexandra Socha |
 | Pythio | Peppermint |
 | Pythio | Sharon Catherine Brown |
+| The Lion; Ensemble | Ari Groover |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Basilius; Dametas | Gavin Lodge | Understudy/Swing |
+| Gynecia; Pythio | Sharon Catherine Brown | Understudy/Swing |
+| Mopsa | Amber Ardolino | Understudy/Swing |
+| Musidorus | Yurel Echezarreta | Understudy/Swing |
+| Musidorus; Dametas | Brian Flores | Understudy/Swing |
+| Pamela; Mopsa | Arica Jackson | Understudy/Swing |
+| Philoclea | Samantha Pollino | Understudy/Swing |
+| Pythio; Mopsa | Ari Groover | Understudy/Swing |
+| Swing | Tanner Ray Wilson | Understudy/Swing |
+| Swing; Philoclea | Lisa Finegold | Understudy/Swing |
+| Swing; The Lion | Christine Shepard | Understudy/Swing |
+| The Lion | Gregory Liles | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Brandon Hudson | Replacement Performer |
+| The Lion | Tanner Ray Wilson | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Ben Moss, Cass Ball, Emily Marshall, Jane Cardona |
+| Conductor | Jane Cardona, Julie McBride, Kimberly Grigsby |
+| Musical Director | Jane Cardona, Julie McBride, Kimberly Grigsby |
+| Orchestrations | Tom Kitt |
 | musical director | Kimberly Grigsby |
 | musical supervisor | Tom Kitt |
 
@@ -506,6 +918,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Nolan Doran |
+| Associate Choreographer | Ellenore Scott |
+| Associate Director | Austin Regan |
+| Choreographer | Spencer Liff |
+| Director | Michael Mayer |
 | choreographer | Spencer Liff |
 | director | Michael Mayer |
 
@@ -513,6 +930,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Mark Koss |
+| Assistant Lighting Designer | James E. Lawlor III |
+| Assistant Scenic Designer | Tijana Bjelajac |
+| Associate Hair/Makeup Designer | Susan Corrado |
+| Associate Lighting Designer | Wilburn Bonnell |
+| Associate Projection Designer | Lacey Erb |
+| Associate Scenic Designer | Frank McCullough |
+| Associate Sound Designer | Josh Millican |
+| Costume Design | Arianne Phillips |
+| Hair & Makeup Design | Campbell Young Associates |
+| Lighting Design | Kevin Adams |
+| Projection Design | Andrew Lazarow |
+| Scenic Design | Julian Crouch |
+| Sound Design | Kai Harada |
 | costume designer | Arianne Phillips |
 | lighting designer | Kevin Adams |
 | projection designer | Andrew Lazarow |
@@ -523,6 +954,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Assistant Company Manager | Zak Jacobs |
+| Associate General Manager | Jeff Klein |
+| Associate Producer | Julie Boardman |
+| Casting | Jim Carnahan |
+| Company Manager | Jenny Peek, Michelle Tamagawa |
+| Executive Producer | 101 Productions, Ltd., Nicole Kastrinos, Red Awning |
+| General Press Representative | Aperture Public Relations |
+| Originating Producer | Oregon+Shakespeare+Festival |
+| Press Representative | Adriana Douzos, Angela Yamarone, Chris Boneau |
+| Producer | Adam Gorgoni, Art Lab, LLC, Brad Blume/Eric Gelb/Gary Nelson, Broadway Strategic Return Fund, Carole Shorenstein Hays, Carrie Clifford, Christine Russell, Donovan Leitch, Dr. Michael Mintz, Eric Cornell, Franklin &amp; Tracy Codel/Mike Singer/Taffy Stern, Gwyneth Paltrow, Heather Reid &amp; Allison Milgard/NS HOH, LLC/Leslie Bourne &amp; Lisa Martin, Hunter Arnold, Insurgent Media, John Gore Organization, Jonathan &amp; Nancy Glaser/Lucy Fato &amp; Matthew Detmer, Jordan Roth, Julie Boardman, Louise L. Gund, Mara Burros Sandler, Marc Bell, Marguerite Steed Hoffman, Networks Presentations, Oliver Roth/Kate Cannova/Anne &amp; Larry Hambly, Paramount Pictures Corporation, Rick Ferrari, Robert Kravis, Sandi Moran, Scott Sigman, Tom Kirdahy, Van Horn Doran Group, Vikram Chatwal |
 | casting | Jim Carnahan C.S.A. |
 | executive producer | Ltd. 101 Productions |
 | producer | Taffy Stern |
@@ -531,16 +973,43 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Andrea Cibelli, Christopher Munnell |
+| Production Stage Manager | Lisa Iacucci |
+| Stage Manager | Christopher Munnell, Rick Steiger |
 | production stage manager | Lisa Iacucci |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Keyboard Programmer | Sam Starobin, Taylor Williams, Tim Crook |
+| Bass | Catherine Popper |
+| Drums | Dena Tauriello |
+| Guitar | Ann Klein, Bess Rogers, Beth Callen |
+| Keyboard | Jane Cardona, Julie McBride, Kimberly Grigsby |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Adapted by | James Magruder |
+| Arrangements | Tom Kitt |
+| Associate Synthesizer Programmer | Jeremy King |
+| Based on The Arcadia, by | Philip Sidney |
+| Conceived & Original Book by | Jeff Whitty |
+| Dance Captain | Lisa Finegold, Tanner Ray Wilson |
+| Developed with the support of | New York Stage and Film Company |
+| Fight Captain | Lisa Finegold, Tanner Ray Wilson |
+| General Management | 101 Productions, Ltd. |
+| Music Coordinator | Michael Aarons, Michael Keller |
+| Music Copying | Emily Grishman, Emily Grishman Music Preparation, Timothy Hanson |
+| Musical Supervision | Tom Kitt |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Production Prop Supervisor | Faye Armon-Troncoso |
+| Social Media | Marathon Digital |
+| Songs by | The Go-Go's |
+| Synthesizer Programmer | Randy Cohen |
 | adapted book | James Magruder |
 | original bookwriter | Jeff Whitty |
 
@@ -575,14 +1044,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

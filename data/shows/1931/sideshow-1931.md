@@ -240,6 +240,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hal; A Man"
+      performer: "Harry Larson"
+      person_id: "44160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty"
+      performer: "Margaret Sullavan"
+      person_id: "72675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James T Mack"
+      person_id: "52201"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -248,8 +269,15 @@ people:
       role: "director"
       name: "Carl Beitell Smith"
       person_id: "14226"
+    - department: "direction"
+      role: "Director"
+      name: "Carl Beitell Smith"
+      person_id: "14226"
   producers:
     - role: "producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Producer"
       name: "Walter Hartwig"
       person_id: "109098"
   crew: []
@@ -317,6 +345,7 @@ sources:
 | --- | --- |
 | Opened | 1931-05-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-05-15 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -335,6 +364,7 @@ No pre-Broadway engagement recorded.
 | A Balloon-Man | Howard Jones |
 | A Woman | Loretta Locher |
 | Betty | Margaret Brooke Sullivan |
+| Betty | Margaret Sullavan |
 | Dot | Dorothy McDermid |
 | Eddie Baker | Clinton E Lunt |
 | Emma | Ethel Dodds |
@@ -344,6 +374,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | George Young |
 | Ensemble | Henry Gently |
 | Ensemble | James Mack |
+| Ensemble | James T Mack |
 | Ensemble | Kathryn Miller |
 | Ensemble | Lillian White |
 | Ensemble | Rose Gustke |
@@ -351,6 +382,7 @@ No pre-Broadway engagement recorded.
 | First Child | Jean Zemmer |
 | First Sheik | Arthur Forshaw |
 | Hal | Harry Larson |
+| Hal; A Man | Harry Larson |
 | Larry Hogan | Kenneth Henderson |
 | Lois Baker | Jane Miller |
 | Lulu | Frances Vincent |
@@ -369,6 +401,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -377,6 +413,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Carl Beitell Smith |
 | director | Carl Beitell Smith |
 
 ## Design
@@ -387,6 +424,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Walter Hartwig |
 | producer | Walter Hartwig |
 
 ## Stage Crew
@@ -401,6 +439,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Carl Beitell Smith |
 | playwright | Carl Beitell Smith |
 
 ## Box Office

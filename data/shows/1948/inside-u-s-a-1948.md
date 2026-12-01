@@ -415,7 +415,328 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "3rd Couple; Mr. Bemis; Mr. Jones; Professor; Singer"
+      performer: "Jack Haley"
+      person_id: "50298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Couple; Gladys; Massachusetts Mermaid; Miss Twitchell; Mme. Lapis de Lazuli; Pittsburgh Choral Society Choral Director"
+      performer: "Beatrice Lillie"
+      person_id: "8829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Detective; Ensemble at Churchill Downs; Ensemble at Mardi Gras; Prosecuting Attorney; Student Waiter"
+      performer: "Rod Alexander"
+      person_id: "95248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at Churchill Downs; Ensemble at Mardi Gras; Jury Member"
+      performer: "Talley Beatty"
+      person_id: "102963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Tiger Lily"
+      performer: "Valerie Bettis"
+      person_id: "106579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble In Wyoming"
+      performer: "Mary Lou Boyd"
+      person_id: "76002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago; Ensemble in Wyoming; Mary"
+      performer: "Beverlee Bozeman"
+      person_id: "10911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Swain; Ensemble in Chicago; Ensemble in Wyoming"
+      performer: "Jack Cassidy"
+      person_id: "50132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at Churchill Downs; Ensemble at Mardi Gras; Jury Member"
+      performer: "Michael Charnley"
+      person_id: "78533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain of Waiters; Defense Attorney; Ensemble at Churchill Downs; Ensemble at Mardi Gras"
+      performer: "Ronald Chetwood"
+      person_id: "95734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at Churchill Downs; Ensemble in Chicago"
+      performer: "Jacqueline Fisher"
+      person_id: "50951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble in Chicago; Student Waiter"
+      performer: "Court Fleming"
+      person_id: "19885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective; Ensemble at Mardi Gras; Jury Member"
+      performer: "Robert Hamilton"
+      person_id: "94204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diner's Companion; Ensemble at Churchill Downs; Ensemble in Chicago"
+      performer: "Holly Harris"
+      person_id: "47148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Couple; A Swain; Ensemble in Chicago; Ensemble in Wyoming"
+      performer: "Jim Hawthorne"
+      person_id: "55487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Swain; Ensemble in Chicago; Ensemble in New Mexico"
+      performer: "Alfred Homan"
+      person_id: "2975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago"
+      performer: "Pat Horn"
+      person_id: "86809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at Churchill Downs; Ensemble in Chicago; Ensemble in Wyoming"
+      performer: "Norma Larkin"
+      person_id: "85309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Couple; Ensemble in New Mexico; Girl Diner; Mary Shelton; Mrs. Jones"
+      performer: "Jane Lawrence"
+      person_id: "52654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Pollster; A Butler; Ensemble in Chicago; Ensemble in New Mexico; Hotel Manager; The Girl Diner's Escort; Ticket Seller"
+      performer: "William LeMassena"
+      person_id: "111054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Couple; Bride; Lottie; Singer"
+      performer: "Estelle Loring"
+      person_id: "31785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago; Ensemble in Wyoming"
+      performer: "Mara Lynn"
+      person_id: "71958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at Churchill Downs; Ensemble in Wyoming"
+      performer: "Dorothy MacNeill"
+      person_id: "25255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago"
+      performer: "Nanon Millis"
+      person_id: "83651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Wyoming; Girl; Jury Member"
+      performer: "Joan Mann"
+      person_id: "55969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy with Rope; Dancer; Detective; Ensemble at Mardi Gras; Ensemble in Wyoming; Jury Member; The Dancer's Friend"
+      performer: "JC McCord"
+      person_id: "49876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at Churchill Downs; Ensemble in Chicago; Ensemble in Wyoming"
+      performer: "John Mooney"
+      person_id: "58189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago"
+      performer: "Betty Nichols"
+      person_id: "10751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Pollster; Bellboy; Ensemble in New Mexico; Herman; Peter Ilyitch Tschaikowsky"
+      performer: "Louis Nye"
+      person_id: "69212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diner's Companion; Ensemble in New Mexico"
+      performer: "Hilde Palmer"
+      person_id: "47045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Ensemble at Mardi Gras"
+      performer: "Albert Popwell"
+      person_id: "2198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective; Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago; Student Waiter"
+      performer: "Richard Reed"
+      person_id: "93077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago; Student Waiter"
+      performer: "George Reich"
+      person_id: "39303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Swain; Ensemble at Churchill Downs; Ensemble in Chicago; Ensemble in Wyoming"
+      performer: "Thomas Reider"
+      person_id: "104725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Pollster; Another Diner; Ensemble in New Mexico; Frederic Chopin; Judge; Man; Minister; Prof. Poultergeist"
+      performer: "Carl Reiner"
+      person_id: "14364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago"
+      performer: "Ricky Riccardi"
+      person_id: "93383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Swain; Ensemble in Chicago; Ensemble in Wyoming"
+      performer: "Michael Risk"
+      person_id: "79111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at Churchill Downs; Ensemble at Mardi Gras; Jury Member; Student Waiter"
+      performer: "Boris Runanin"
+      person_id: "12502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago; Ensemble in Wyoming"
+      performer: "Dorothy Scott"
+      person_id: "25385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at Churchill Downs; Ensemble in Chicago; Ensemble in Wyoming"
+      performer: "Sherry Shadburne"
+      person_id: "99831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Couple; A Swain; Ensemble in Chicago; Ensemble in Wyoming"
+      performer: "Raymond Stephens"
+      person_id: "91805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago; Ensemble in Wyoming"
+      performer: "Gloria Stevens"
+      person_id: "41139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franz Liszt; Groom; Singer"
+      performer: "John Tyers"
+      person_id: "90522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caller; Doctor Zilmore"
+      performer: "Eric Victor"
+      person_id: "31279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago"
+      performer: "Royce Wallace"
+      person_id: "96679"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "3rd Couple; Gladys; Massachusetts Mermaid; Miss Twitchell; Mme. Lapis de Lazuli; Pittsburgh Choral Society Choral Director"
+      performer: "Paula Laurence"
+      person_id: "88147"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -439,6 +760,22 @@ people:
       role: "assistant conductor"
       name: "Sammy Kramar"
       person_id: "98279"
+    - department: "music"
+      role: "Conductor"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Assant Conductor"
+      name: "Sammy Kramar"
+      person_id: "98279"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Incidental Music for Dances"
+      name: "Genevieve Pitot"
+      person_id: "38123"
     - department: "direction"
       role: "director"
       name: "Arnold B Horwitt"
@@ -451,11 +788,26 @@ people:
       role: "director (sketches director)"
       name: "Robert H Gordon"
       person_id: "94187"
+    - department: "direction"
+      role: "Sketches Director"
+      name: "Robert H Gordon"
+      person_id: "94187"
+    - department: "direction"
+      role: "Dances And Musical Numbers Staging"
+      name: "Helen Tamiris"
+      person_id: "45632"
     - department: "design"
       role: "costume designer"
       name: "Eleanor Goldsmith"
       person_id: "29056"
-  producers: []
+    - department: "design"
+      role: "Costume Design"
+      name: "Eleanore Goldsmith"
+      person_id: "29222"
+  producers:
+    - role: "Producer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
   crew:
     - role: "production stage manager"
       name: "Alan Anderson"
@@ -464,6 +816,15 @@ people:
       name: "Randell Henderson"
       person_id: "91313"
     - role: "assistant stage manager"
+      name: "Walter N Kapp"
+      person_id: "109221"
+    - role: "Production Stage Manager"
+      name: "Alan Anderson"
+      person_id: "1747"
+    - role: "Stage Manager"
+      name: "Randell Henderson"
+      person_id: "91313"
+    - role: "Assistant Stage Manager"
       name: "Walter N Kapp"
       person_id: "109221"
   orchestra: []
@@ -497,11 +858,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -543,6 +902,7 @@ Inside USA, a version of the British reality show Inside
 | --- | --- |
 | Opened | 1948-04-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-02-19 |
 | Performances | 399 |
 | Intermissions | 1 |
@@ -558,9 +918,33 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Couple; A Swain; Ensemble in Chicago; Ensemble in Wyoming | Raymond Stephens |
+| 1st Couple; Ensemble in New Mexico; Girl Diner; Mary Shelton; Mrs. Jones | Jane Lawrence |
+| 1st Pollster; Another Diner; Ensemble in New Mexico; Frederic Chopin; Judge; Man; Minister; Prof. Poultergeist | Carl Reiner |
+| 2nd Couple; A Swain; Ensemble in Chicago; Ensemble in Wyoming | Jim Hawthorne |
+| 2nd Couple; Bride; Lottie; Singer | Estelle Loring |
+| 2nd Pollster; Bellboy; Ensemble in New Mexico; Herman; Peter Ilyitch Tschaikowsky | Louis Nye |
+| 3rd Couple; Gladys; Massachusetts Mermaid; Miss Twitchell; Mme. Lapis de Lazuli; Pittsburgh Choral Society Choral Director | Beatrice Lillie |
+| 3rd Couple; Mr. Bemis; Mr. Jones; Professor; Singer | Jack Haley |
+| 3rd Pollster; A Butler; Ensemble in Chicago; Ensemble in New Mexico; Hotel Manager; The Girl Diner's Escort; Ticket Seller | William LeMassena |
 | A Feller from Indiana | Herb Shriner |
 | A Swain | Raymond Stephens |
+| A Swain; Ensemble at Churchill Downs; Ensemble in Chicago; Ensemble in Wyoming | Thomas Reider |
+| A Swain; Ensemble in Chicago; Ensemble in New Mexico | Alfred Homan |
+| A Swain; Ensemble in Chicago; Ensemble in Wyoming | Jack Cassidy |
+| A Swain; Ensemble in Chicago; Ensemble in Wyoming | Michael Risk |
+| Caller; Doctor Zilmore | Eric Victor |
+| Captain of Waiters; Defense Attorney; Ensemble at Churchill Downs; Ensemble at Mardi Gras | Ronald Chetwood |
+| Cowboy with Rope; Dancer; Detective; Ensemble at Mardi Gras; Ensemble in Wyoming; Jury Member; The Dancer's Friend | JC McCord |
 | Dancer | Albert Popwell |
+| Dancer; Detective; Ensemble at Churchill Downs; Ensemble at Mardi Gras; Prosecuting Attorney; Student Waiter | Rod Alexander |
+| Dancer; Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago; Student Waiter | George Reich |
+| Dancer; Ensemble at Mardi Gras | Albert Popwell |
+| Dancer; Tiger Lily | Valerie Bettis |
+| Detective; Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago; Student Waiter | Richard Reed |
+| Detective; Ensemble at Mardi Gras; Jury Member | Robert Hamilton |
+| Diner's Companion; Ensemble at Churchill Downs; Ensemble in Chicago | Holly Harris |
+| Diner's Companion; Ensemble in New Mexico | Hilde Palmer |
 | Ensemble at Churchill Downs | Bob Hamilton |
 | Ensemble at Churchill Downs | Gloria Stevens |
 | Ensemble at Churchill Downs | Holly Harris |
@@ -569,6 +953,24 @@ No pre-Broadway engagement recorded.
 | Ensemble at Churchill Downs | John Mooney |
 | Ensemble at Churchill Downs | Pat Horn |
 | Ensemble at Churchill Downs | Ronald Chetwood |
+| Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago | Betty Nichols |
+| Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago | Nanon Millis |
+| Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago | Pat Horn |
+| Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago | Ricky Riccardi |
+| Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago | Royce Wallace |
+| Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago; Ensemble in Wyoming | Dorothy Scott |
+| Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago; Ensemble in Wyoming | Gloria Stevens |
+| Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago; Ensemble in Wyoming | Mara Lynn |
+| Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago; Ensemble in Wyoming; Mary | Beverlee Bozeman |
+| Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Wyoming; Girl; Jury Member | Joan Mann |
+| Ensemble at Churchill Downs; Ensemble at Mardi Gras; Jury Member | Talley Beatty |
+| Ensemble at Churchill Downs; Ensemble at Mardi Gras; Jury Member | Michael Charnley |
+| Ensemble at Churchill Downs; Ensemble at Mardi Gras; Jury Member; Student Waiter | Boris Runanin |
+| Ensemble at Churchill Downs; Ensemble in Chicago | Jacqueline Fisher |
+| Ensemble at Churchill Downs; Ensemble in Chicago; Ensemble in Wyoming | John Mooney |
+| Ensemble at Churchill Downs; Ensemble in Chicago; Ensemble in Wyoming | Norma Larkin |
+| Ensemble at Churchill Downs; Ensemble in Chicago; Ensemble in Wyoming | Sherry Shadburne |
+| Ensemble at Churchill Downs; Ensemble in Wyoming | Dorothy MacNeill |
 | Ensemble at Mardi Gras | Talley Beatty |
 | Ensemble at Mardi Gras | George Reich |
 | Ensemble at Mardi Gras | Nanon Millis |
@@ -578,10 +980,13 @@ No pre-Broadway engagement recorded.
 | Ensemble in Chicago | Norma Larkin |
 | Ensemble in Chicago | Ricky Riccardi |
 | Ensemble in Chicago | Sherry Shadburne |
+| Ensemble in Chicago; Student Waiter | Court Fleming |
 | Ensemble in Wyoming | Thomas Reider |
 | Ensemble in Wyoming | Beverlee Bozeman |
 | Ensemble in Wyoming | Dorothy Scott |
 | Ensemble in Wyoming | Jim Hawthorne |
+| Ensemble In Wyoming | Mary Lou Boyd |
+| Franz Liszt; Groom; Singer | John Tyers |
 | Frederic Chopin | Carl Reiner |
 | Girl Diner | Jane Lawrence |
 | Jury Member | JC McCord |
@@ -618,12 +1023,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 3rd Couple; Gladys; Massachusetts Mermaid; Miss Twitchell; Mme. Lapis de Lazuli; Pittsburgh Choral Society Choral Director | Paula Laurence | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assant Conductor | Sammy Kramar |
+| Conductor | Jay Blackton |
+| Incidental Music for Dances | Genevieve Pitot |
+| Orchestrations | Robert Russell Bennett |
 | assistant conductor | Sammy Kramar |
 | conductor | Jay Blackton |
 | dance music | Genevieve Pitot |
@@ -634,6 +1049,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Dances And Musical Numbers Staging | Helen Tamiris |
+| Sketches Director | Robert H Gordon |
 | choreographer | Helen Tamiris |
 | director | Arnold B Horwitt |
 | director (sketches director) | Robert H Gordon |
@@ -642,12 +1059,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Eleanore Goldsmith |
 | costume designer | Eleanor Goldsmith |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Mary Ward |
+| Company Manager | Abe Cohen |
+| General Press Representative | Nat N Dorfman |
+| Producer | Arthur Schwartz |
 | associate press representative | Mary Ward |
 | company manager | Abe Cohen |
 | general press representative | Nat Dorfman |
@@ -656,6 +1078,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Walter N Kapp |
+| Production Stage Manager | Alan Anderson |
+| Stage Manager | Randell Henderson |
 | assistant stage manager | Walter N Kapp |
 | production stage manager | Alan Anderson |
 | stage manager | Randell Henderson |
@@ -668,6 +1093,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Sketch Material | Arnold M. Auerbach |
+| Lyrics | Howard Dietz |
+| Mask Design | John Robert Lloyd |
+| Miss Lillie's Costumes and Gowns | Castillo |
+| Music | Arthur Schwartz |
+| Music Contractor | Sol Gusikoff |
+| Production Design | Lemuel Ayers |
+| Sketches | Arnold B Horwitt, Arnold M. Auerbach, Moss Hart |
+| Suggested By The Book By | John Gunther |
+| Vocal Coach | Jay Blackton |
 | additional material | Arnold Auerbach |
 | bookwriter | Arnold B Horwitt |
 | masks | John Robert Lloyd |
@@ -697,7 +1132,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -705,7 +1139,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

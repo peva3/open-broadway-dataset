@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-12-10"
-  closing: null
+  closing: "1929-03-09"
 counts:
   previews: null
   performances: 90
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Alvin Theatre"
+    - name: "Martin Beck Theatre"
       city: "New York"
       start: "1928-12-10"
-      end: null
+      end: "1929-03-09"
       note: null
   pre_broadway:
     flagged: false
@@ -171,10 +171,17 @@ people:
       role: "director"
       name: "Rouben Mamoulian"
       person_id: "96432"
+    - department: "direction"
+      role: "Director"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -210,7 +217,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -237,7 +243,7 @@ sources:
 
 # Wings Over Europe
 
-*Original play · opened 10 December 1928 at the Alvin Theatre, New York*
+*Original play · opened 10 December 1928 at the Martin Beck Theatre, New York*
 
 ## Summary
 
@@ -251,12 +257,13 @@ Young British genius Francis Lightfoot has discovered how to make terrible bombs
 | --- | --- |
 | Opened | 1928-12-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-03-09 |
 | Performances | 90 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Alvin Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Martin Beck Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -292,6 +299,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -300,6 +311,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rouben Mamoulian |
 | director | Rouben Mamoulian |
 
 ## Design
@@ -310,6 +322,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -324,6 +337,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Maurice Browne, Robert Nichols |
 | playwright | Robert Nichols |
 
 ## Box Office
@@ -344,7 +358,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

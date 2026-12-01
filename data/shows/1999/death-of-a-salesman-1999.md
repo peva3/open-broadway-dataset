@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-01-22"
   opening: "1999-02-10"
   closing: "1999-11-07"
 counts:
-  previews: null
+  previews: 22
   performances: 274
   intermissions: 0
 runtime_minutes: null
@@ -149,7 +149,85 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Ron Eldard"
+      person_id: "95618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laura Moss"
+      person_id: "pbp-lauramoss"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenny"
+      performer: "Barbara Eda Young"
+      person_id: "8204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Breuler"
+      person_id: "93796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kathryn Layng"
+      person_id: "62649"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Linda"
+      performer: "Barbara Eda Young"
+      person_id: "8204"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernard; Happy; Stanley"
+      performer: "Steve Cell"
+      person_id: "101495"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenny; Letta; Miss Forsythe; The Woman"
+      performer: "Nina Landey"
+      person_id: "84946"
+      covers: null
+      start: null
+      end: null
+    - character: "Charley; Uncle Ben"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      covers: null
+      start: null
+      end: null
+    - character: "Biff; Happy"
+      performer: "David Mogentale"
+      person_id: "22073"
+      covers: null
+      start: null
+      end: null
+    - character: "Howard Wagner"
+      performer: "Kent Klineman"
+      person_id: "63523"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -157,10 +235,50 @@ people:
       role: "composer (incidental music)"
       name: "Richard Woodbury"
       person_id: "93270"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Woodbury"
+      person_id: "93270"
     - department: "direction"
       role: "director"
       name: "Robert Falls"
       person_id: "94085"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Falls"
+      person_id: "94085"
+    - department: "direction"
+      role: "Goodman Theatre Artistic Director"
+      name: "Robert Falls"
+      person_id: "94085"
+    - department: "direction"
+      role: "Jujamcyn Theaters Producing Director"
+      name: "Paul Libin"
+      person_id: "87782"
+    - department: "direction"
+      role: "Jujamcyn Theaters Artistic Director"
+      name: "Jack Viertel"
+      person_id: "50719"
+    - department: "direction"
+      role: "Goodman Theatre Executive Director"
+      name: "Roche E. Schulfer"
+      person_id: "pbp-rocheeschulfer"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "costume designer"
       name: "Birgit Rattenborg Wise"
@@ -173,6 +291,42 @@ people:
       role: "lighting designer"
       name: "Michael Philippi"
       person_id: "79066"
+    - department: "design"
+      role: "Sound Design"
+      name: "Richard Woodbury"
+      person_id: "93270"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mark Wendland"
+      person_id: "74837"
+    - department: "design"
+      role: "Costume Design"
+      name: "Birgit Rattenborg Wise"
+      person_id: "11659"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael S Philippi"
+      person_id: "79138"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jane Mancini"
+      person_id: "52672"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Paula Sjoblom"
+      person_id: "pbp-paulasjoblom"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Elea Crowther"
+      person_id: "pbp-eleacrowther"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Peter West"
+      person_id: "89473"
+    - department: "design"
+      role: "Jujamcyn Theaters Chairman"
+      name: "James H. Binger"
+      person_id: "pbp-jameshbinger"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -192,12 +346,68 @@ people:
     - role: "producer (by arrangement with)"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "David Richenthal"
+      person_id: "22200"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Allan S. Gordon"
+      person_id: "pbp-allansgordon"
+    - role: "Producer"
+      name: "Fox Theatricals"
+      person_id: "34476"
+    - role: "Associate Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Associate Producer"
+      name: "The Goodman Theatre"
+      person_id: "pbp-thegoodmantheatre"
+    - role: "Associate Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Associate Producer"
+      name: "PACE Theatrical Group, Inc."
+      person_id: "pbp-pacetheatricalgroupinc"
   crew:
     - role: "stage manager"
       name: "Robert Kellogg"
       person_id: "94342"
+    - role: "Production Stage Manager"
+      name: "Joseph Drummond"
+      person_id: "59553"
+    - role: "Stage Manager"
+      name: "Robert Kellogg"
+      person_id: "94342"
+    - role: "Production Stage Manager"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
+    - role: "Stage Manager"
+      name: "Philip Cusack"
+      person_id: "89695"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Patrick Boll"
+      person_id: "87149"
+      character: "Bernard; Happy; Stanley"
+    - role: "Replacement Performer"
+      name: "Steve Cell"
+      person_id: "101495"
+      character: "Biff"
+    - role: "Replacement Performer"
+      name: "Edwin C Owens"
+      person_id: "28450"
+      character: "Charley; Uncle Ben"
+    - role: "Replacement Performer"
+      name: "Kathryn Layng"
+      person_id: "62649"
+      character: "Jenny; Letta; The Woman"
+    - role: "Replacement Performer"
+      name: "Philip LeStrange"
+      person_id: "89768"
+      character: "Willy Loman"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-01-24"
@@ -516,11 +726,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -558,7 +765,8 @@ Death of a Salesman is a 1949 stage play written by the American playwright Arth
 | Field | Value |
 | --- | --- |
 | Opened | 1999-02-10 |
-| Previewed from | — |
+| Previewed from | 1999-01-22 |
+| Previews | 22 |
 | Closed | 1999-11-07 |
 | Performances | 274 |
 | Intermissions | 0 |
@@ -582,6 +790,7 @@ No pre-Broadway engagement recorded.
 | Happy | Steve Cell |
 | Happy | Ted Koch |
 | Howard Wagner | Steve Pickering |
+| Jenny | Barbara Eda Young |
 | Letta | Chelsea Altman |
 | Linda | Elizabeth Franz |
 | Miss Forsythe | Stephanie March |
@@ -590,30 +799,70 @@ No pre-Broadway engagement recorded.
 | Stanley | Kent Klineman |
 | The Woman | Kate Buddeke |
 | Uncle Ben | Allen Hamilton |
+| Unnamed role | Kathryn Layng |
+| Unnamed role | Philip LeStrange |
+| Unnamed role | Robert Breuler |
+| Unnamed role | Ron Eldard |
+| Unnamed role | Laura Moss |
 | Willy Loman | Brian Dennehy |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernard; Happy; Stanley | Steve Cell | Understudy/Swing |
+| Biff; Happy | David Mogentale | Understudy/Swing |
+| Charley; Uncle Ben | Philip LeStrange | Understudy/Swing |
+| Howard Wagner | Kent Klineman | Understudy/Swing |
+| Jenny; Letta; Miss Forsythe; The Woman | Nina Landey | Understudy/Swing |
+| Linda | Barbara Eda Young | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernard; Happy; Stanley | Patrick Boll | Replacement Performer |
+| Biff | Steve Cell | Replacement Performer |
+| Charley; Uncle Ben | Edwin C Owens | Replacement Performer |
+| Jenny; Letta; The Woman | Kathryn Layng | Replacement Performer |
+| Willy Loman | Philip LeStrange | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Woodbury |
 | composer (incidental music) | Richard Woodbury |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Falls |
+| Goodman Theatre Artistic Director | Robert Falls |
+| Goodman Theatre Executive Director | Roche E. Schulfer |
+| Jujamcyn Theaters Artistic Director | Jack Viertel |
+| Jujamcyn Theaters Producing Director | Paul Libin |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | director | Robert Falls |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Elea Crowther |
+| Assistant Lighting Design | Peter West |
+| Assistant Scenic Design | Jane Mancini, Paula Sjoblom |
+| Costume Design | Birgit Rattenborg Wise |
+| Jujamcyn Theaters Chairman | James H. Binger |
+| Lighting Design | Michael S Philippi |
+| Scenic Design | Mark Wendland |
+| Sound Design | Richard Woodbury |
 | costume designer | Birgit Rattenborg Wise |
 | lighting designer | Michael Philippi |
 | scenic designer | Mark Wendland |
@@ -622,6 +871,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Jerry Frankel, PACE Theatrical Group, Inc., Roundabout Theatre Company, The Goodman Theatre |
+| Casting | Bernard Telsey |
+| Chicago Casting | Tara Lonzo |
+| Company Manager | Lisa M Poyer |
+| General Manager | Robert Cole, Steven Chaikelson |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | Scott Walton Communications |
+| Press Representative | Don Summa, Jim Byk, Richard Kornberg, Rick Miramontez |
+| Producer | Allan S. Gordon, David Richenthal, Fox Theatricals, Jujamcyn Theaters |
 | advertising | Inc. Serino Coyne |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Inc. Bernard Telsey Casting |
@@ -638,6 +897,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jane Grey-Jones, Joseph Drummond |
+| Stage Manager | Philip Cusack, Robert Kellogg |
 | stage manager | Robert Kellogg |
 
 ## Orchestra
@@ -648,6 +909,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dramaturg | Tom Creamer |
+| Jujamcyn Theaters President | Rocco Landesman |
+| Original Production | The Goodman Theatre |
+| Photographer | Eric Y. Exit |
+| Playwright | Arthur Miller |
+| Production Supervisor | Martin Gold |
+| Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
 | dramaturg | Tom Creamer |
 | playwright | Arthur Miller |
 | production supervisor | Martin Gold |
@@ -696,13 +964,9 @@ The play takes place in 1949. The setting is the Loman home in Brooklyn, located
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

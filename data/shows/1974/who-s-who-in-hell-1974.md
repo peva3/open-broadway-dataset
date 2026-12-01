@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-12-02"
   opening: "1974-12-09"
   closing: "1974-12-14"
 counts:
-  previews: null
+  previews: 8
   performances: 8
   intermissions: 0
 runtime_minutes: null
@@ -114,12 +114,123 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Arlo Forrest Buffy"
+      performer: "Beau Bridges"
+      person_id: "8938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bundy Harris"
+      performer: "Erin Connor"
+      person_id: "pbp-erinconnor"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ilse"
+      performer: "Olympia Dukakis"
+      person_id: "86053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elbert C. Harland"
+      performer: "George S Irving"
+      person_id: "39347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel E. McWhirter"
+      performer: "Bob Lawrence"
+      person_id: "12066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Augustus Ludbourne"
+      performer: "Joseph Maher"
+      person_id: "59807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Frenchman"
+      performer: "Jim Oyster"
+      person_id: "55533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Galina Chubkina"
+      performer: "Christina Pickles"
+      person_id: "17872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arnold J. Pilger"
+      performer: "Josef Sommer"
+      person_id: "59351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boris Vassilievitch Krivelov"
+      performer: "Peter Ustinov"
+      person_id: "89452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Mike O'Henry"
+      performer: "G Wood"
+      person_id: "37394"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bundy Harris"
+      performer: "Barbara Cohen"
+      person_id: "8182"
+      covers: null
+      start: null
+      end: null
+    - character: "Galina Chubkina; Ilse"
+      performer: "Jane Groves"
+      person_id: "52596"
+      covers: null
+      start: null
+      end: null
+    - character: "Elbert C. Harland; Sir Augustus Ludbourne"
+      performer: "Miller Lide"
+      person_id: "79962"
+      covers: null
+      start: null
+      end: null
+    - character: "Arnold J. Pilger; Boris Vassilievitch Krivelov; General Mike O'Henry"
+      performer: "Jim Oyster"
+      person_id: "55533"
+      covers: null
+      start: null
+      end: null
+    - character: "Samuel E. McWhirter"
+      performer: "Dino Shorte"
+      person_id: "23618"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "direction"
+      role: "Director"
       name: "Ellis Rabb"
       person_id: "30110"
     - department: "design"
@@ -134,12 +245,36 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Bernard Delfont"
       person_id: "9581"
+    - role: "Associate Producer"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "Bernard Delfont"
+      person_id: "9581"
   crew:
     - role: "stage manager"
+      name: "Barbara Cohen"
+      person_id: "8182"
+    - role: "Stage Manager"
       name: "Barbara Cohen"
       person_id: "8182"
   orchestra: []
@@ -173,12 +308,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -204,7 +336,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1974-12-09 |
-| Previewed from | — |
+| Previewed from | 1974-12-02 |
+| Previews | 8 |
 | Closed | 1974-12-14 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -220,6 +353,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Arlo Forrest Buffy | Beau Bridges |
+| Arnold J. Pilger | Josef Sommer |
+| Boris Vassilievitch Krivelov | Peter Ustinov |
+| Bundy Harris | Erin Connor |
+| Elbert C. Harland | George S Irving |
+| Galina Chubkina | Christina Pickles |
+| General Mike O'Henry | G Wood |
+| Ilse | Olympia Dukakis |
 | Performer | Christina Pickles |
 | Performer | Dino Shorte |
 | Performer | G Wood |
@@ -232,12 +373,25 @@ No pre-Broadway engagement recorded.
 | Performer | Olympia Dukakis |
 | Performer | Beau Bridges |
 | Performer | Peter Ustinov |
+| Samuel E. McWhirter | Bob Lawrence |
+| Sir Augustus Ludbourne | Joseph Maher |
+| The Frenchman | Jim Oyster |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arnold J. Pilger; Boris Vassilievitch Krivelov; General Mike O'Henry | Jim Oyster | Understudy/Swing |
+| Bundy Harris | Barbara Cohen | Understudy/Swing |
+| Elbert C. Harland; Sir Augustus Ludbourne | Miller Lide | Understudy/Swing |
+| Galina Chubkina; Ilse | Jane Groves | Understudy/Swing |
+| Samuel E. McWhirter | Dino Shorte | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -247,12 +401,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ellis Rabb |
 | director | Ellis Rabb |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | John Gleason |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | Nancy Potts |
 | lighting designer | John Gleason |
 | scenic designer | Douglas W Schmidt |
@@ -261,6 +419,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Roy A Somlyo |
+| General Manager | Roy A Somlyo |
+| General Press Representative | Richard Hummler |
+| Producer | Alexander H Cohen, Bernard Delfont |
 | general manager | Roy A Somlyo |
 | producer | Bernard Delfont |
 
@@ -268,6 +430,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Barbara Cohen |
 | stage manager | Barbara Cohen |
 
 ## Orchestra
@@ -278,6 +441,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Jerry Adler |
+| Writer | Peter Ustinov |
 | playwright | Peter Ustinov |
 | production supervisor | Jerry Adler |
 
@@ -299,8 +464,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -308,7 +471,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-04-10"
   opening: "1978-04-12"
   closing: "1978-04-22"
 counts:
-  previews: null
+  previews: 2
   performances: 13
   intermissions: 0
 runtime_minutes: null
@@ -45,6 +45,10 @@ people:
       role: "director"
       name: "Joseph Hardy"
       person_id: "59653"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Hardy"
+      person_id: "59653"
     - department: "design"
       role: "wig designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -57,8 +61,33 @@ people:
       role: "costume designer"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Lighting Design"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Wig Design"
+      name: "Renata"
+      person_id: "pbp-renata"
   producers:
     - role: "producer"
+      name: "Mike Wise"
+      person_id: "79656"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Frank R. Levy"
+      person_id: "pbp-frankrlevy"
+    - role: "Producer"
       name: "Mike Wise"
       person_id: "79656"
   crew:
@@ -66,6 +95,12 @@ people:
       name: "David Clive"
       person_id: "21622"
     - role: "assistant stage manager"
+      name: "Janyce Ann Wagner"
+      person_id: "53047"
+    - role: "Production Stage Manager"
+      name: "David Clive"
+      person_id: "21622"
+    - role: "Assistant Stage Manager"
       name: "Janyce Ann Wagner"
       person_id: "53047"
   orchestra: []
@@ -103,7 +138,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -130,7 +164,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1978-04-12 |
-| Previewed from | — |
+| Previewed from | 1978-04-10 |
+| Previews | 2 |
 | Closed | 1978-04-22 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -154,6 +189,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -162,12 +201,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Hardy |
 | director | Joseph Hardy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | H R Poindexter |
+| Scenic Design | H R Poindexter |
+| Wig Design | Renata |
 | costume designer | Noel Taylor |
 | scenic designer | H R Poindexter |
 | wig designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -176,6 +220,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant General Manager | Charlotte W Wilcox |
+| Company Manager | Norman E Rothstein |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Patricia Krawitz |
+| Producer | Frank R. Levy, Mike Wise, Roger Berlind |
 | assistant general manager | Charlotte W Wilcox |
 | company manager | Norman E Rothstein |
 | general manager | Inc. Theatre Now |
@@ -187,6 +237,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Janyce Ann Wagner |
+| Production Stage Manager | David Clive |
 | assistant stage manager | Janyce Ann Wagner |
 | production stage manager | David Clive |
 
@@ -198,6 +250,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Executed | Barry Arnold |
+| Originally Presented | American Conservatory Theatre |
+| Photographer | Martha Swope |
+| Writer | John Gay |
 | playwright | John Gay |
 | production photographer | Martha Swope |
 | theatre owner / operator | Inc. Nancy Enterprises |
@@ -220,7 +276,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

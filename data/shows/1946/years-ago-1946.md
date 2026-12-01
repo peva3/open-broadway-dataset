@@ -108,6 +108,10 @@ people:
       role: "director"
       name: "Garson Kanin"
       person_id: "37660"
+    - department: "direction"
+      role: "Director"
+      name: "Garson Kanin"
+      person_id: "37660"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -116,12 +120,26 @@ people:
       role: "costume designer"
       name: "John Boyt"
       person_id: "56949"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Boyt"
+      person_id: "56949"
   producers:
     - role: "producer"
       name: "Max Gordon"
       person_id: "77337"
+    - role: "Producer"
+      name: "Max Gordon"
+      person_id: "77337"
   crew:
     - role: "production stage manager"
+      name: "George Greenberg"
+      person_id: "38809"
+    - role: "Production Stage Manager"
       name: "George Greenberg"
       person_id: "38809"
   orchestra: []
@@ -218,6 +236,7 @@ ya, an abbreviation for "years ago" used in science
 | --- | --- |
 | Opened | 1946-12-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-05-31 |
 | Performances | 206 |
 | Intermissions | 0 |
@@ -250,6 +269,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -258,12 +281,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Garson Kanin |
 | director | Garson Kanin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Boyt |
+| Scenic Design | Donald Oenslager |
 | costume designer | John Boyt |
 | scenic designer | Donald Oenslager |
 
@@ -271,6 +297,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Charles Williams |
+| General Manager | Ben A Boyar |
+| Press Representative | Joe Phillips, Nat N Dorfman |
+| Producer | Max Gordon |
 | company manager | Charles Williams |
 | general manager | Ben A Boyar |
 | press representative | Joe Phillips |
@@ -280,6 +310,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | George Greenberg |
 | production stage manager | George Greenberg |
 
 ## Orchestra
@@ -290,6 +321,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Oenslager | Charles Elson |
+| Writer | Ruth Gordon |
 | assistant to mr. kanin | Kip Good |
 | assistant to mr. oenslager | Charles Elson |
 

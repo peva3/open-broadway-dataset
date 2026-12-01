@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-02-08"
   opening: "2000-02-29"
   closing: "2000-03-26"
 counts:
-  previews: null
+  previews: 24
   performances: 32
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "2000-02-29"
       end: "2000-03-26"
@@ -65,6 +65,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Keyboard & Accordion"
+      performer: "Jackie Dempsey"
+      person_id: "50794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Electronic & Acoustic Percussion, Sound Textures"
+      performer: "Kevin Kornicki"
+      person_id: "63656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals"
+      performer: "Jana Losey"
+      person_id: "52444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Double Bass"
+      performer: "T Weldon Anderson"
+      person_id: "102857"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -81,6 +109,18 @@ people:
       role: "assistant musical director"
       name: "Kevin Kornicki"
       person_id: "63656"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jackie Dempsey"
+      person_id: "50794"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Kevin Kornicki"
+      person_id: "63656"
+    - department: "music"
+      role: "Collaborating Lyricist"
+      name: "Jackie Dempsey"
+      person_id: "50794"
     - department: "direction"
       role: "choreographer"
       name: "Peter Kope"
@@ -89,10 +129,70 @@ people:
       role: "director"
       name: "Tom Diamond"
       person_id: "105356"
+    - department: "direction"
+      role: "Artistic Director/Co-Founder"
+      name: "Steve O'Hearn"
+      person_id: "101560"
+    - department: "direction"
+      role: "Director"
+      name: "Tom Diamond"
+      person_id: "105356"
+    - department: "direction"
+      role: "Choreography & Movement Direction"
+      name: "Peter Kope"
+      person_id: "89277"
+    - department: "direction"
+      role: "Choreography & Movement Direction"
+      name: "Michele De La Reza"
+      person_id: "pbp-micheledelareza"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Tim Brown"
+      person_id: "104924"
     - department: "design"
       role: "lighting designer"
       name: "Tim Saternow"
       person_id: "104996"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Steve O'Hearn"
+      person_id: "101560"
+    - department: "design"
+      role: "Costume Design"
+      name: "Steve O'Hearn"
+      person_id: "101560"
+    - department: "design"
+      role: "Projection Design"
+      name: "Steve O'Hearn"
+      person_id: "101560"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Casi Pacilio"
+      person_id: "15251"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tim Saternow"
+      person_id: "104996"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bernard Fox"
+      person_id: "9595"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Nick Fox-Geig"
+      person_id: "pbp-nickfoxgeig"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Robert John Andrusko"
+      person_id: "94313"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ted Sullivan"
+      person_id: "103288"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Joe Castellon"
+      person_id: "pbp-joecastellon"
   producers:
     - role: "producer (in association with)"
       name: "Michael Stoller"
@@ -103,11 +203,38 @@ people:
     - role: "producer"
       name: "William Repicci"
       person_id: "111382"
+    - role: "Producer"
+      name: "William Repicci"
+      person_id: "111382"
+    - role: "Producer"
+      name: "Michael Minichiello"
+      person_id: "pbp-michaelminichiello"
+    - role: "Producer"
+      name: "Lauren Doll"
+      person_id: "65066"
+    - role: "Producer"
+      name: "Cookie Centracco"
+      person_id: "pbp-cookiecentracco"
+    - role: "Producer"
+      name: "Chris Groenewold"
+      person_id: "pbp-chrisgroenewold"
+    - role: "Associate Producer"
+      name: "Mastantuono/ Palumbo"
+      person_id: "pbp-mastantuonopalumbo"
+    - role: "Associate Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
   crew:
     - role: "production stage manager"
       name: "Casi Pacilio"
       person_id: "15251"
     - role: "stage manager"
+      name: "Hugh Hitchens"
+      person_id: "47677"
+    - role: "Production Stage Manager"
+      name: "Casi Pacilio"
+      person_id: "15251"
+    - role: "Stage Manager"
       name: "Hugh Hitchens"
       person_id: "47677"
   orchestra: []
@@ -179,7 +306,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -201,19 +327,20 @@ sources:
 
 # Squonk
 
-*Original revue · opened 29 February 2000 at the Hayes Theatre, New York*
+*Original revue · opened 29 February 2000 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2000-02-29 |
-| Previewed from | — |
+| Previewed from | 2000-02-08 |
+| Previews | 24 |
 | Closed | 2000-03-26 |
 | Performances | 32 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -224,11 +351,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Double Bass | T Weldon Anderson |
+| Electronic & Acoustic Percussion, Sound Textures | Kevin Kornicki |
 | Flutes, Electronic Winds, Many-Belled Trumpet | Steve O'Hearn |
+| Keyboard & Accordion | Jackie Dempsey |
 | Keyboard, Accordion | Jackie Dempsey |
 | Performer | T Weldon Anderson |
 | Performer | Jana Losey |
 | Performer | Kevin Kornicki |
+| Vocals | Jana Losey |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -236,10 +367,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Kevin Kornicki |
+| Collaborating Lyricist | Jackie Dempsey |
+| Musical Director | Jackie Dempsey |
 | assistant musical director | Kevin Kornicki |
 | lyricist | Jana Losey |
 | musical director | Jackie Dempsey |
@@ -248,6 +386,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director/Co-Founder | Steve O'Hearn |
+| Assistant Director | Tim Brown |
+| Choreography & Movement Direction | Michele De La Reza, Peter Kope |
+| Director | Tom Diamond |
 | choreographer | Peter Kope |
 | director | Tom Diamond |
 
@@ -255,12 +397,31 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Ted Sullivan |
+| Assistant Scenic Designer | Robert John Andrusko |
+| Assistant Sound Designer | Joe Castellon |
+| Associate Projection Design | Casi Pacilio, Nick Fox-Geig |
+| Costume Design | Steve O'Hearn |
+| Lighting Design | Tim Saternow |
+| Projection Design | Steve O'Hearn |
+| Scenic Design | Steve O'Hearn |
+| Sound Design | Bernard Fox |
 | lighting designer | Tim Saternow |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Stephanie Klapper |
+| Advertising | Eliran Murphy Group |
+| Assistant Company Manager | Stephen R Gruse |
+| Associate Producer | Eric Falkenstein, Mastantuono/ Palumbo |
+| Company Manager | Ellen Rusconi |
+| General Manager | William Repicci |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing Consultant | FourFront, Inc. |
+| Press Representative | Brett Kristofferson, Caral Craig |
+| Producer | Chris Groenewold, Cookie Centracco, Lauren Doll, Michael Minichiello, William Repicci |
 | associate producer | Vincent G Palumbo |
 | casting (additional casting) | Stephanie Klapper |
 | company manager | Ellen Rusconi |
@@ -272,6 +433,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Casi Pacilio |
+| Stage Manager | Hugh Hitchens |
 | production stage manager | Casi Pacilio |
 | stage manager | Hugh Hitchens |
 
@@ -283,6 +446,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Co-Founder | Jackie Dempsey |
+| Collaborator | Casi Pacilio, Jana Losey, Kevin Kornicki, T Weldon Anderson |
+| Creator | Jackie Dempsey, Steve O'Hearn |
+| Image Book | Steve O'Hearn |
+| Lyrics | Jana Losey |
+| Moving Light Programmer | Josh Weitzman |
+| Music | Jackie Dempsey |
+| Photographer | Carol Rosegg |
+| Produced In Association With | Michael Stoller, Rare Gem Productions |
+| Puppet Design | Steve O'Hearn |
+| Technical Consultant | Gene O'Donovan |
+| Technical Supervisor | Bob Zimmerman |
 | creator | Steve O'Hearn |
 | technical consultant | Gene O'Donovan |
 | technical supervisor | Bob Zimmerman |
@@ -319,7 +494,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

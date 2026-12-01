@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-11-27"
   opening: "1981-12-10"
   closing: "1982-02-20"
 counts:
-  previews: null
+  previews: 15
   performances: 83
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1981-12-10"
       end: "1982-02-20"
@@ -107,12 +107,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Jack"
+      performer: "Bryan Clark"
+      person_id: "13290"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise; Marilyn"
+      performer: "Barbara Eda Young"
+      person_id: "8204"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen"
+      performer: "Georgine Hall"
+      person_id: "39835"
+      covers: null
+      start: null
+      end: null
+    - character: "Edie"
+      performer: "Shelly Inglis"
+      person_id: "99736"
+      covers: null
+      start: null
+      end: null
+    - character: "Jake"
+      performer: "Stephen D Newman"
+      person_id: "101235"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John Madden"
+      person_id: "58043"
+    - department: "direction"
+      role: "Director"
       name: "John Madden"
       person_id: "58043"
     - department: "design"
@@ -127,6 +161,18 @@ people:
       role: "lighting designer"
       name: "Paul Gallo"
       person_id: "87618"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dunya Ramicova"
+      person_id: "25945"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -137,11 +183,26 @@ people:
     - role: "producer (in association with)"
       name: "Wayne M Rogers"
       person_id: "109608"
+    - role: "Producer"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Original Producer"
+      name: "American Repertory Theater"
+      person_id: "pbp-americanrepertorytheater"
   crew:
     - role: "production stage manager"
       name: "Craig Jacobs"
       person_id: "19971"
     - role: "stage manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+    - role: "Production Stage Manager"
+      name: "Craig Jacobs"
+      person_id: "19971"
+    - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
   orchestra: []
@@ -175,12 +236,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -199,19 +257,20 @@ sources:
 
 # Grown Ups
 
-*Original play · opened 10 December 1981 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 10 December 1981 at the Lyceum Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1981-12-10 |
-| Previewed from | — |
+| Previewed from | 1981-11-27 |
+| Previews | 15 |
 | Closed | 1982-02-20 |
 | Performances | 83 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -238,7 +297,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Edie | Shelly Inglis | Understudy/Swing |
+| Helen | Georgine Hall | Understudy/Swing |
+| Jack | Bryan Clark | Understudy/Swing |
+| Jake | Stephen D Newman | Understudy/Swing |
+| Louise; Marilyn | Barbara Eda Young | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -248,12 +317,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Madden |
 | director | John Madden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Dunya Ramicova |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Andrew Jackness |
 | costume designer | Dunya Ramicova |
 | lighting designer | Paul Gallo |
 | scenic designer | Andrew Jackness |
@@ -262,6 +335,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Marilyn Szatmary |
+| Company Manager | Linda Cohen |
+| General Manager | Jose Véga |
+| General Press Representative | Bill Evans &amp; Associates |
+| Original Producer | American Repertory Theater |
+| Producer | Emanuel Azenberg, Mike Nichols |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Marilyn Szatmary |
 | company manager | Linda Cohen |
@@ -275,6 +355,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Craig Jacobs |
+| Stage Manager | Wayne Carson |
 | production stage manager | Craig Jacobs |
 | stage manager | Wayne Carson |
 
@@ -286,6 +368,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Produced in Association with | The Shubert Organization, Wayne M Rogers |
+| Property Master | Laura Koch |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Jules Feiffer |
 | playwright | Jules Feiffer |
 | production photographer | Martha Swope |
 | technical supervisor | Inc. Theatrical Services |
@@ -308,8 +395,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -317,7 +402,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

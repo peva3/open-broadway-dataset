@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-05-09"
   opening: "1973-05-13"
   closing: "1973-06-23"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1973-05-13"
       end: "1973-06-23"
@@ -261,7 +261,185 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Boy; Candle Lighter; Cyranno's Page"
+      performer: "Paul Berget"
+      person_id: "87456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bakery Staff Member; Gascon Cadets and Soliders; Viscount de Valvert"
+      performer: "J Kenneth Campbell"
+      person_id: "49573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascon Cadets and Soliders; Marquis in Beige"
+      performer: "Joel Craig"
+      person_id: "56570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foodseller; Nuns"
+      performer: "Tovah Feldshuh"
+      person_id: "106033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actress; Nuns"
+      performer: "Vicki Frederick"
+      person_id: "107097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bakery Staff Member; Capuchine Monk; Pickpocket"
+      performer: "Geoff Garland"
+      person_id: "38168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascon Cadets and Soliders; Jodelet"
+      performer: "Michael Goodwin"
+      person_id: "78711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doorman; Gascon Cadets and Soliders"
+      performer: "Bob Heath"
+      person_id: "12023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actor; Candle Lighter; Gascon Cadets and Soliders"
+      performer: "Anthony Inneo"
+      person_id: "6185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Aubry; Sister Marguerite"
+      performer: "Betty Leighton"
+      person_id: "10694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bakery Staff Member; Mme. de Guemene; Nuns"
+      performer: "Janet McCall"
+      person_id: "52909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Citizen's Brother; Cyranno's Page"
+      performer: "Tom Nissen"
+      person_id: "105537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bakery Staff Member; Gascon Cadets and Soliders; Musketeet"
+      performer: "Michael Nolan"
+      person_id: "79015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bakery Staff Member; Citizen; Gascon Cadets and Soliders"
+      performer: "James Richardson"
+      person_id: "52089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bakery Staff Member; Barthenoide; Sister Claire"
+      performer: "Patricia Roos"
+      person_id: "87106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actress; Nuns"
+      performer: "Jill P Rose"
+      person_id: "55401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actor; Gascon Cadets and Soliders"
+      performer: "Richard Schneider"
+      person_id: "93126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Théophraste Renaudot"
+      performer: "George Spelvin"
+      person_id: "39424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bakery Staff Member; Nuns; Urimedonte"
+      performer: "Mary Straten"
+      person_id: "76277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cavalryman; Gascon Cadets and Soliders"
+      performer: "Donovan Sylvest"
+      person_id: "24508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascon Cadets and Soliders; Marquis in Yellow"
+      performer: "Danny Villa"
+      person_id: "21216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felixerie; Nuns"
+      performer: "Mimi B Wallace"
+      person_id: "80165"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Viscount de Valvert"
+      performer: "Anthony Inneo"
+      person_id: "6185"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Marthe"
+      performer: "Betty Leighton"
+      person_id: "10694"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxana"
+      performer: "Janet McCall"
+      person_id: "52909"
+      covers: null
+      start: null
+      end: null
+    - character: "Count de Guiche; Le Bret"
+      performer: "William Metzo"
+      person_id: "111178"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -277,6 +455,18 @@ people:
       role: "orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Composer"
+      name: "Michael J Lewis"
+      person_id: "78794"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Clay Fullum"
+      person_id: "18899"
     - department: "direction"
       role: "assistant to the director"
       name: "Gary Menteer"
@@ -285,12 +475,43 @@ people:
       role: "director/choreographer"
       name: "Michael Kidd"
       person_id: "78848"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "Dueling Scenes Staging"
+      name: "Patrick Crean"
+      person_id: "87163"
+    - department: "direction"
+      role: "Dueling Scenes Staging"
+      name: "Erik Frederickson"
+      person_id: "31338"
     - department: "design"
       role: "costume designer"
       name: "Desmond Heeley"
       person_id: "23182"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John T. Jensen, Jr."
+      person_id: "pbp-johntjensenjr"
+    - department: "design"
+      role: "Costume Design"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
   producers:
     - role: "producer"
+      name: "Richard Gregson"
+      person_id: "92779"
+    - role: "Producer"
       name: "Richard Gregson"
       person_id: "92779"
   crew:
@@ -300,6 +521,15 @@ people:
     - role: "production stage manager"
       name: "Robert D Currie"
       person_id: "93951"
+    - role: "Production Stage Manager"
+      name: "Robert D Currie"
+      person_id: "93951"
+    - role: "Stage Manager"
+      name: "Thomas A Kelly"
+      person_id: "104325"
+    - role: "Stage Manager"
+      name: "Lani Ball"
+      person_id: "64594"
   orchestra: []
   replacements: []
 box_office:
@@ -361,11 +591,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -391,7 +619,7 @@ sources:
 
 # Cyrano
 
-*Original musical · opened 13 May 1973 at the Palace Theatre (Broadway), New York*
+*Original musical · opened 13 May 1973 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -405,12 +633,13 @@ Following a 6 week tryout in Boston's Colonial Theatre and five previews, the Br
 | Field | Value |
 | --- | --- |
 | Opened | 1973-05-13 |
-| Previewed from | — |
+| Previewed from | 1973-05-09 |
+| Previews | unknown |
 | Closed | 1973-06-23 |
 | Performances | 49 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -421,19 +650,36 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Actor; Candle Lighter; Gascon Cadets and Soliders | Anthony Inneo |
+| Actor; Gascon Cadets and Soliders | Richard Schneider |
 | Actress | Vicki Frederick |
+| Actress; Nuns | Vicki Frederick |
+| Actress; Nuns | Jill P Rose |
 | Bakery Staff | J Kenneth Campbell |
 | Bakery Staff | Janet McCall |
 | Bakery Staff | Patricia Roos |
 | Bakery Staff Member | James Richardson |
+| Bakery Staff Member; Barthenoide; Sister Claire | Patricia Roos |
+| Bakery Staff Member; Capuchine Monk; Pickpocket | Geoff Garland |
+| Bakery Staff Member; Citizen; Gascon Cadets and Soliders | James Richardson |
+| Bakery Staff Member; Gascon Cadets and Soliders; Musketeet | Michael Nolan |
+| Bakery Staff Member; Gascon Cadets and Soliders; Viscount de Valvert | J Kenneth Campbell |
+| Bakery Staff Member; Mme. de Guemene; Nuns | Janet McCall |
+| Bakery Staff Member; Nuns; Urimedonte | Mary Straten |
+| Boy; Candle Lighter; Cyranno's Page | Paul Berget |
+| Boy; Citizen's Brother; Cyranno's Page | Tom Nissen |
 | Candle Lighter | Anthony Inneo |
+| Cavalryman; Gascon Cadets and Soliders | Donovan Sylvest |
 | Christian de Neuvillette | Mark Lamos |
 | Count de Guiche | William Metzo |
 | Count de Guiche | Louis Turenne |
 | Cyranno's Page | Tom Nissen |
 | Cyranno's Page | Paul Berget |
 | Cyrano de Bergerac | Christopher Plummer |
+| Doorman; Gascon Cadets and Soliders | Bob Heath |
 | Felixerie | Mimi Wallace |
+| Felixerie; Nuns | Mimi B Wallace |
+| Foodseller; Nuns | Tovah Feldshuh |
 | Gascon Cadet/Solider | Bob Heath |
 | Gascon Cadet/Solider | Danny Villa |
 | Gascon Cadet/Solider | Joel Craig |
@@ -441,9 +687,13 @@ No pre-Broadway engagement recorded.
 | Gascon Cadet/Solider | Richard Schneider |
 | Gascon Cadets and Soliders | Donovan Sylvest |
 | Gascon Cadets and Soliders | Gale McNeeley |
+| Gascon Cadets and Soliders; Jodelet | Michael Goodwin |
+| Gascon Cadets and Soliders; Marquis in Beige | Joel Craig |
+| Gascon Cadets and Soliders; Marquis in Yellow | Danny Villa |
 | Jodelet | Michael Goodwin |
 | Le Bret | James Blendick |
 | Marquis in Red | Alexander Orfaly |
+| Mme. Aubry; Sister Marguerite | Betty Leighton |
 | Montfleury | Patrick Hines |
 | Nun | Tovah Feldshuh |
 | Nun | Jill P Rose |
@@ -454,17 +704,30 @@ No pre-Broadway engagement recorded.
 | Sister Marguerite | Betty Leighton |
 | Sister Marthe | Anita Dangler |
 | Theophraste Renaudot | George Spelvin |
+| Théophraste Renaudot | George Spelvin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Count de Guiche; Le Bret | William Metzo | Understudy/Swing |
+| Roxana | Janet McCall | Understudy/Swing |
+| Sister Marthe | Betty Leighton | Understudy/Swing |
+| Viscount de Valvert | Anthony Inneo | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Michael J Lewis |
+| Incidental Music | Clay Fullum |
+| Music Orchestrations | Philip J Lang |
 | bookwriter/lyricist | Anthony Burgess |
 | composer | Michael J Lewis |
 | orchestrator | Philip J Lang |
@@ -473,6 +736,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Michael Kidd |
+| Director | Michael Kidd |
+| Dueling Scenes Staging | Erik Frederickson, Patrick Crean |
 | assistant to the director | Gary Menteer |
 | director/choreographer | Michael Kidd |
 
@@ -480,12 +746,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Desmond Heeley |
+| Lighting Design | Gilbert V. Hemsley Jr. |
+| Scenic Design | John T. Jensen, Jr. |
 | costume designer | Desmond Heeley |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Gifford / Wallace, Inc., Tom Trenkle |
+| Producer | Richard Gregson |
 | press representative | Tom Trenkle |
 | producer | Richard Gregson |
 
@@ -493,6 +764,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert D Currie |
+| Stage Manager | Lani Ball, Thomas A Kelly |
 | production stage manager | Robert D Currie |
 | stage manager | Christopher Kelly |
 
@@ -504,6 +777,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Anthony Burgess |
+| From the novel | Edmond Rostand |
+| Lyrics | Anthony Burgess |
 | settings | John Jensen |
 | source material (based on novel) | Edmond Rostand |
 
@@ -532,15 +808,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

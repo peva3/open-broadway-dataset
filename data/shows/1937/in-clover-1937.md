@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-10-13"
-  closing: null
+  closing: "1937-10-15"
 counts:
   previews: null
   performances: 3
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1937-10-13"
-      end: null
+      end: "1937-10-15"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Archie Gaunt"
+      performer: "Joseph F Sweeney"
+      person_id: "59585"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,14 +157,28 @@ people:
       role: "director (staging)"
       name: "Bretaigne Windust"
       person_id: "12773"
+    - department: "direction"
+      role: "Staging"
+      name: "Bretaigne Windust"
+      person_id: "12773"
     - department: "design"
       role: "scenic designer"
+      name: "Norris Houghton"
+      person_id: "85540"
+    - department: "design"
+      role: "Scenic Design"
       name: "Norris Houghton"
       person_id: "85540"
   producers:
     - role: "producer"
       name: "John Krimsky"
       person_id: "57909"
+    - role: "Producer"
+      name: "John Krimsky"
+      person_id: "57909"
+    - role: "Producer"
+      name: "Jerrold Krimsky"
+      person_id: "54874"
   crew: []
   orchestra: []
   replacements: []
@@ -194,7 +215,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -224,12 +244,13 @@ sources:
 | --- | --- |
 | Opened | 1937-10-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-10-15 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -239,6 +260,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Archie Gaunt | Joseph F Sweeney |
 | Archie Gaunt | Joseph Sweeney |
 | Claire | Carmen Lewis |
 | Dr. Brewer | Albert Bergh |
@@ -262,6 +284,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -270,18 +296,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Bretaigne Windust |
 | director (staging) | Bretaigne Windust |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Norris Houghton |
 | scenic designer | Norris Houghton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jerrold Krimsky, John Krimsky |
 | producer | John Krimsky |
 
 ## Stage Crew
@@ -296,6 +325,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Allan Scott |
 | playwright | "ii" Allan Scott |
 
 ## Box Office
@@ -316,7 +346,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-08-01"
   opening: "1999-08-12"
   closing: "1999-10-10"
 counts:
-  previews: null
+  previews: 12
   performances: 64
   intermissions: 0
 runtime_minutes: null
@@ -93,7 +93,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Blue; Egan; Hack"
+      performer: "Tom Stechschulte"
+      person_id: "105624"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill; Owen; Red"
+      performer: "Lee Mark Nelson"
+      person_id: "65663"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -109,6 +121,14 @@ people:
       role: "director"
       name: "Christopher Ashley"
       person_id: "18005"
+    - department: "direction"
+      role: "Director"
+      name: "Christopher Ashley"
+      person_id: "18005"
+    - department: "direction"
+      role: "Fight Director"
+      name: "BH Barry"
+      person_id: "7994"
     - department: "design"
       role: "costume designer"
       name: "David C Woolard"
@@ -129,6 +149,54 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lauren Helpern"
+      person_id: "65073"
+    - department: "design"
+      role: "Costume Design"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Robert John Andrusko"
+      person_id: "94313"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Dan Tramon"
+      person_id: "20759"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Amanda Whidden"
+      person_id: "4208"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Martin Vreeland"
+      person_id: "75385"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Michelle Habeck"
+      person_id: "79423"
+    - department: "design"
+      role: "Special Effects Designer"
+      name: "Gregory Meeh"
+      person_id: "41991"
+    - department: "design"
+      role: "Sound Effects Designer"
+      name: "Raymond Schilke"
+      person_id: "pbp-raymondschilke"
   producers:
     - role: "producer"
       name: "Ben Sprecher"
@@ -139,11 +207,41 @@ people:
     - role: "producer (in association with)"
       name: "Mindy Utay"
       person_id: "80231"
+    - role: "Producer"
+      name: "Ben Sprecher"
+      person_id: "9303"
+    - role: "Producer"
+      name: "William P. Miller"
+      person_id: "pbp-williampmiller"
+    - role: "Producer"
+      name: "Neil Hirsch"
+      person_id: "pbp-neilhirsch"
+    - role: "Producer"
+      name: "Aaron Levy"
+      person_id: "pbp-aaronlevy"
+    - role: "Associate Producer"
+      name: "Tana Kommer"
+      person_id: "pbp-tanakommer"
+    - role: "Associate Producer"
+      name: "Donald L. Olesen"
+      person_id: "pbp-donaldlolesen"
+    - role: "Associate Producer"
+      name: "Frank Valenza"
+      person_id: "36037"
+    - role: "Associate Producer"
+      name: "George Forbes"
+      person_id: "38734"
   crew:
     - role: "production stage manager"
       name: "John M Galo"
       person_id: "58017"
     - role: "stage manager"
+      name: "Kate Broderick"
+      person_id: "61996"
+    - role: "Production Stage Manager"
+      name: "John M Galo"
+      person_id: "58017"
+    - role: "Stage Manager"
       name: "Kate Broderick"
       person_id: "61996"
   orchestra: []
@@ -232,11 +330,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -264,7 +359,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1999-08-12 |
-| Previewed from | — |
+| Previewed from | 1999-08-01 |
+| Previews | 12 |
 | Closed | 1999-10-10 |
 | Performances | 64 |
 | Intermissions | 0 |
@@ -294,7 +390,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bill; Owen; Red | Lee Mark Nelson | Understudy/Swing |
+| Blue; Egan; Hack | Tom Stechschulte | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -306,6 +409,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Christopher Ashley |
+| Fight Director | BH Barry |
 | director | Christopher Ashley |
 | fight director | B H Barry |
 
@@ -313,6 +418,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Martin Vreeland, Michelle Habeck |
+| Assistant to the Costume Designer | Amanda Whidden |
+| Associate Set Designer | Robert John Andrusko |
+| Associate Sound Designer | Dan Tramon |
+| Costume Design | David C Woolard |
+| Lighting Design | Donald Holder |
+| Scenic Design | David Gallo, Lauren Helpern |
+| Sound Design | T Richard Fitzgerald |
+| Sound Effects Designer | Raymond Schilke |
+| Special Effects Designer | Gregory Meeh |
 | costume designer | David C Woolard |
 | lighting designer | Donald Holder |
 | scenic designer | Lauren Helpern |
@@ -323,6 +438,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Wilner Advertising |
+| Associate Producer | Donald L. Olesen, Frank Valenza, George Forbes, Tana Kommer |
+| Casting | Pat McCorkle |
+| General Manager | Peter Bogyo |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Brett Kristofferson, Caral Craig |
+| Producer | Aaron Levy, Ben Sprecher, Neil Hirsch, William P. Miller |
 | associate producer | Frank Valenza |
 | casting | Pat McCorkle |
 | general manager | Peter Bogyo |
@@ -333,6 +455,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John M Galo |
+| Stage Manager | Kate Broderick |
 | production stage manager | John M Galo |
 | stage manager | Kate Broderick |
 
@@ -344,6 +468,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additionally Produced by | George Street Playhouse |
+| Dialect Consultant | Arden Sampson |
+| Original Music | Robert Waldman |
+| Originally Commissioned and Produced by | ACT Theatre |
+| Photographer | Carol Rosegg |
+| Playwright | John Pielmeier |
+| Pre-Broadway Tryout at the Rich Forum | Stamford Center for the Arts |
+| Produced in Association with | Mindy Utay, Steven Rappaport |
+| Show Promotions | Prism Production Services, LLC |
+| Special Effects Design Associate | Dominic McGill |
+| Technical Supervisior | Unitech II, Corp |
 | playwright | John Pielmeier |
 | public relations | Jeffrey Richards Associates |
 | technical supervisor | Unitech |
@@ -380,15 +515,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

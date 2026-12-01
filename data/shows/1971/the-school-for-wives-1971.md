@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-02-11"
   opening: "1971-02-16"
   closing: "1971-05-29"
 counts:
-  previews: null
+  previews: 5
   performances: 120
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1971-02-16"
       end: "1971-05-29"
@@ -107,12 +107,53 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Maria Tucci"
+      person_id: "73163"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Crysalde"
+      performer: "Gordon Gould"
+      person_id: "41282"
+      covers: null
+      start: null
+      end: null
+    - character: "Agnes; Georgette"
+      performer: "Brooke Harrow"
+      person_id: "13070"
+      covers: null
+      start: null
+      end: null
+    - character: "Enrique; Horace; Notary; Oronte"
+      performer: "Anthony Manionis"
+      person_id: "6208"
+      covers: null
+      start: null
+      end: null
+    - character: "Arnolphe"
+      performer: "George Pentecost"
+      person_id: "39236"
+      covers: null
+      start: null
+      end: null
+    - character: "Alain"
+      performer: "Mario Siletti"
+      person_id: "73939"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Conrad Susa"
+      person_id: "19513"
+    - department: "music"
+      role: "Incidental Music"
       name: "Conrad Susa"
       person_id: "19513"
     - department: "direction"
@@ -127,6 +168,18 @@ people:
       role: "director"
       name: "Stephen Porter"
       person_id: "101373"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Lewis Harmon"
+      person_id: "67025"
     - department: "design"
       role: "scenic designer"
       name: "James Tilton"
@@ -135,10 +188,29 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Hair Styles"
+      name: "Steve Atha"
+      person_id: "101472"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Phoenix Theatre"
+      person_id: "103864"
   crew:
     - role: "assistant stage manager"
       name: "Anthony Manionis"
@@ -146,8 +218,26 @@ people:
     - role: "production stage manager"
       name: "Bob Beard"
       person_id: "11929"
+    - role: "Production Stage Manager"
+      name: "Bob Beard"
+      person_id: "11929"
+    - role: "Assistant Stage Manager"
+      name: "Anthony Manionis"
+      person_id: "6208"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "April Shawhan"
+      person_id: "6422"
+      character: "Agnes; Georgette"
+    - role: "Replacement Performer"
+      name: "Stephen D Newman"
+      person_id: "101235"
+      character: "Crysalde"
+    - role: "Replacement Performer"
+      name: "Stephen Joyce"
+      person_id: "101303"
+      character: "Crysalde"
 box_office:
   source: null
   first_week: null
@@ -222,11 +312,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -251,7 +338,7 @@ sources:
 
 # The School for Wives
 
-*Revival play · opened 16 February 1971 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 16 February 1971 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -262,12 +349,13 @@ The School for Wives (French: L'école des femmes; pronounced [lekɔl de fam]) i
 | Field | Value |
 | --- | --- |
 | Opened | 1971-02-16 |
-| Previewed from | — |
+| Previewed from | 1971-02-11 |
+| Previews | 5 |
 | Closed | 1971-05-29 |
 | Performances | 120 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -289,23 +377,41 @@ No pre-Broadway engagement recorded.
 | Horace | David Dukes |
 | Notary | George Pentecost |
 | Oronte | Gordon Gould |
+| Unnamed role | Maria Tucci |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes; Georgette | Brooke Harrow | Understudy/Swing |
+| Alain | Mario Siletti | Understudy/Swing |
+| Arnolphe | George Pentecost | Understudy/Swing |
+| Crysalde | Gordon Gould | Understudy/Swing |
+| Enrique; Horace; Notary; Oronte | Anthony Manionis | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes; Georgette | April Shawhan | Replacement Performer |
+| Crysalde | Stephen D Newman | Replacement Performer |
+| Crysalde | Stephen Joyce | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Conrad Susa |
 | composer (incidental music) | Conrad Susa |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Stephen Porter |
+| Publicity Director | Lewis Harmon, Sol Jacobson |
 | assistant to the managing director | Daniel Freudenberger |
 | director | Stephen Porter |
 | publicity director | Sol Jacobson |
@@ -314,6 +420,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Hair Styles | Steve Atha |
+| Lighting Design | James Tilton |
+| Scenic Design | James Tilton |
 | costume designer | Nancy Potts |
 | scenic designer | James Tilton |
 
@@ -321,6 +431,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant General Manager | Gintare Sileika |
+| General Manager | Marilyn S Miller |
+| Press Associate | Ruth D Smuckler |
+| Producer | The Phoenix Theatre |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant general manager | Gintare Sileika |
 | general manager | Marilyn S Miller |
@@ -331,6 +446,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Anthony Manionis |
+| Production Stage Manager | Bob Beard |
 | assistant stage manager | Anthony Manionis |
 | production stage manager | Bob Beard |
 
@@ -342,6 +459,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Manager | June Renfrow |
+| New English verse translation | Richard Wilbur |
+| Photographer | Van Williams |
+| Writer | Molière |
 | playwright | Molière |
 | production photographer | Van Williams |
 
@@ -374,14 +495,12 @@ In the final act Oronte and Enrique arrive and announce that Horace is to marry 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

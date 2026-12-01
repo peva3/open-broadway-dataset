@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-10-18"
-  closing: null
+  closing: "1927-11-01"
 counts:
   previews: null
   performances: 49
@@ -22,7 +22,7 @@ venues:
     - name: "Civic Repertory Theatre"
       city: "New York"
       start: "1927-10-18"
-      end: null
+      end: "1927-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jo"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,7 +206,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -240,12 +246,13 @@ The plat was translated in a new version for the Royal National Theatre in 2001,
 | --- | --- |
 | Opened | 1927-10-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-11-01 |
 | Performances | 49 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Civic Repertory Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -264,6 +271,7 @@ No pre-Broadway engagement recorded.
 | Geert | Donald Cameron |
 | Jelle | John Eldridge |
 | Jo | Eva Le Gallienne |
+| Jo | Eva LeGallienne |
 | Kaps | Harry Sothern |
 | Kniertje | Alma Kruger |
 | Marietje | Beatrice De Neergaard |
@@ -279,6 +287,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -310,6 +322,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Caroline Heijermans-Houwink, Lillian Saunders |
+| Writer | Hermann Heijermans |
 | playwright | Hermann Heijermans |
 
 ## Box Office
@@ -335,7 +349,6 @@ In the play’s famous final moments, rather than calling for revenge, Kniertje 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

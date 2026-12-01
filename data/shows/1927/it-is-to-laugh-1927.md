@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Doctor"
+      performer: "Henry Pemberton"
+      person_id: "46315"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,10 +143,17 @@ people:
       role: "director (staging)"
       name: "Rollo Lloyd"
       person_id: "95552"
+    - department: "direction"
+      role: "Staging"
+      name: "Rollo Lloyd"
+      person_id: "95552"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Barbour, Crimmins &amp; Bryant"
+      person_id: "pbp-barbourcrimminsampbryant"
   crew: []
   orchestra: []
   replacements: []
@@ -206,6 +220,7 @@ sources:
 | --- | --- |
 | Opened | 1927-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 32 |
 | Intermissions | 0 |
@@ -223,6 +238,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Birdie Goldfish | Edna Hibbard |
 | Doctor | Harry W Pemberton |
+| Doctor | Henry Pemberton |
 | Eddie Lenzer | Frank Beaston |
 | Eulalie Goldfish | Muriel Reid |
 | French Governess | Mona Bracken |
@@ -242,6 +258,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,6 +270,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Rollo Lloyd |
 | director (staging) | Rollo Lloyd |
 
 ## Design
@@ -260,6 +281,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Barbour, Crimmins &amp; Bryant |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -274,6 +296,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Fannie Hurst |
 | playwright | Fannie Hurst |
 
 ## Box Office

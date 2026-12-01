@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-08-25"
   opening: "1998-08-27"
   closing: "1998-09-19"
 counts:
-  previews: null
+  previews: 2
   performances: 22
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1998-08-27"
       end: "1998-09-19"
@@ -45,10 +45,26 @@ people:
       role: "director"
       name: "Bobby Moresco"
       person_id: "12308"
+    - department: "direction"
+      role: "Director"
+      name: "Bobby Moresco"
+      person_id: "12308"
+    - department: "direction"
+      role: "Lighting Director"
+      name: "Roger Morgan"
+      person_id: "95434"
     - department: "design"
       role: "production designer"
       name: "Eugene Lee"
       person_id: "32381"
+    - department: "design"
+      role: "Production Designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Associate Production Designer"
+      name: "Joe DeTullio"
+      person_id: "pbp-joedetullio"
   producers:
     - role: "associate producer"
       name: "Bobby Spillane"
@@ -59,6 +75,30 @@ people:
     - role: "consulting producer"
       name: "Michael Shoemaker"
       person_id: "79175"
+    - role: "Producer"
+      name: "Delsener/Slater Enterprises"
+      person_id: "pbp-delsenerslaterenterprises"
+    - role: "Producer"
+      name: "Lorne Michaels"
+      person_id: "68708"
+    - role: "Associate Producer"
+      name: "Bobby Spillane"
+      person_id: "12339"
+    - role: "Consulting Producer"
+      name: "Michael Shoemaker"
+      person_id: "79175"
+    - role: "Original Producer"
+      name: "Diane Krausz"
+      person_id: "pbp-dianekrausz"
+    - role: "Original Producer"
+      name: "Nye Heron"
+      person_id: "pbp-nyeheron"
+    - role: "Original Producer"
+      name: "Don Kelly"
+      person_id: "24007"
+    - role: "Original Producer"
+      name: "Jeremy Steinberg"
+      person_id: "pbp-jeremysteinberg"
   crew: []
   orchestra: []
   replacements: []
@@ -114,7 +154,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -137,19 +176,20 @@ sources:
 
 # Colin Quinn -- An Irish Wake
 
-*Original play · opened 27 August 1998 at the Hayes Theatre, New York*
+*Original play · opened 27 August 1998 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1998-08-27 |
-| Previewed from | — |
+| Previewed from | 1998-08-25 |
+| Previews | 2 |
 | Closed | 1998-09-19 |
 | Performances | 22 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -168,6 +208,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -176,18 +220,31 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bobby Moresco |
+| Lighting Director | Roger Morgan |
 | director | Bobby Moresco |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Production Designer | Joe DeTullio |
+| Production Designer | Eugene Lee |
 | production designer | Eugene Lee |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Producer | Bobby Spillane |
+| Consulting Producer | Michael Shoemaker |
+| General Manager | Paul Morer Productions, Ltd. |
+| General Press Representative | FourFront, Inc. |
+| Marketing | FourFront, Inc. |
+| Original Producer | Diane Krausz, Don Kelly, Jeremy Steinberg, Nye Heron |
+| Press Representative | John Wimbs |
+| Producer | Delsener/Slater Enterprises, Lorne Michaels |
 | advertising | Grey Entertainment & Media |
 | associate producer | Bobby Spillane |
 | company manager | Bob Reilly |
@@ -209,6 +266,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Originally Produced at | The Irish Arts Theater |
+| Writer | Colin Quinn, Lou DiMaggio |
 | playwright | Colin Quinn |
 | production supervisor | Anne Marie Paolucci |
 | theatre owner / operator | Donald Tick |
@@ -244,7 +303,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

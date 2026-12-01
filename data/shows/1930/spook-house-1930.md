@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-06-03"
-  closing: null
+  closing: "1930-06-30"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1930-06-03"
-      end: null
+      end: "1930-06-30"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Robert Dyne"
+      performer: "Edwin Forsberg"
+      person_id: "28478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip Haynes"
+      performer: "John Lorenz"
+      person_id: "58001"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,6 +129,9 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "De Milt Associated Players"
+      person_id: "pbp-demiltassociatedplayers"
   crew: []
   orchestra: []
   replacements: []
@@ -151,7 +168,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -181,12 +197,13 @@ sources:
 | --- | --- |
 | Opened | 1930-06-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-06-30 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -202,8 +219,10 @@ No pre-Broadway engagement recorded.
 | Grace Gale | Dorothy Blackburn |
 | Muriel Dyne | Myrta Bellair |
 | Philip Haynes | John A Lorenz |
+| Philip Haynes | John Lorenz |
 | Priscilla Lathrop | Leslie Bingham |
 | Robert Dyne | Edwin Forrest Forsberg |
+| Robert Dyne | Edwin Forsberg |
 | Roberta Dyne | Thelma Marsh |
 | Spike Connelly | Leo Donnelly |
 | Tom McCarthy | Lawrence O'Sullivan |
@@ -213,6 +232,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -230,6 +253,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | De Milt Associated Players |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -244,6 +268,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Joseph Byron Totten |
 | playwright | Joseph Byron Totten |
 
 ## Box Office
@@ -264,7 +289,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

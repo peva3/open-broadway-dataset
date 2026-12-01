@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-09-16"
   opening: "1976-09-19"
   closing: "1976-10-31"
 counts:
-  previews: null
+  previews: 4
   performances: 49
   intermissions: 1
 runtime_minutes: null
@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "John Gordon"
+      performer: "Stephen Bray"
+      person_id: "pbp-stephenbray"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -165,12 +172,28 @@ people:
       role: "music arranger"
       name: "Russell Warner"
       person_id: "97010"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lynn Crigler"
+      person_id: "70421"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Lynn Crigler"
+      person_id: "70421"
     - department: "direction"
       role: "director"
       name: "Bill Gile"
       person_id: "11133"
     - department: "direction"
       role: "choreographer"
+      name: "Dan Siretta"
+      person_id: "20749"
+    - department: "direction"
+      role: "Director"
+      name: "Bill Gile"
+      person_id: "11133"
+    - department: "direction"
+      role: "Choreographer"
       name: "Dan Siretta"
       person_id: "20749"
     - department: "design"
@@ -183,6 +206,18 @@ people:
       person_id: "27962"
     - department: "design"
       role: "lighting designer"
+      name: "Peter M Ehrhardt"
+      person_id: "89306"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Haynes"
+      person_id: "27962"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "Lighting Design"
       name: "Peter M Ehrhardt"
       person_id: "89306"
   producers:
@@ -198,6 +233,21 @@ people:
     - role: "producer (in association with)"
       name: "Irwin Meyer"
       person_id: "48836"
+    - role: "Producer"
+      name: "Ashton Springer"
+      person_id: "7500"
+    - role: "Producer"
+      name: "William Callahan"
+      person_id: "110348"
+    - role: "Producer"
+      name: "Stephens-Weitzenhoffer Productions"
+      person_id: "pbp-stephensweitzenhofferproductions"
+    - role: "Associate Producer"
+      name: "James L. D. Roser"
+      person_id: "pbp-jamesldroser"
+    - role: "Original Producer"
+      name: "The Goodspeed Opera House"
+      person_id: "pbp-thegoodspeedoperahouse"
   crew:
     - role: "assistant stage manager"
       name: "Larry McMillian"
@@ -208,6 +258,15 @@ people:
     - role: "stage manager"
       name: "Ron Abbott"
       person_id: "95595"
+    - role: "Production Stage Manager"
+      name: "Marnel Sumner"
+      person_id: "74908"
+    - role: "Stage Manager"
+      name: "Ron Abbott"
+      person_id: "95595"
+    - role: "Assistant Stage Manager"
+      name: "Larry McMillan"
+      person_id: "64750"
   orchestra: []
   replacements: []
 box_office:
@@ -242,7 +301,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -278,7 +336,8 @@ The musical was a hit on Broadway in 1917 and again the following year in London
 | Field | Value |
 | --- | --- |
 | Opened | 1976-09-19 |
-| Previewed from | — |
+| Previewed from | 1976-09-16 |
+| Previews | 4 |
 | Closed | 1976-10-31 |
 | Performances | 49 |
 | Intermissions | 1 |
@@ -305,6 +364,7 @@ No pre-Broadway engagement recorded.
 | Howell | Michael Gallagher |
 | James Brooks | Noel Craig |
 | John Gordon | "ii" Stephen Bray |
+| John Gordon | Stephen Bray |
 | Jules Gaillard | Michael Tartel |
 | Madeline Manners | Maureen Brennan |
 | Miss Zonne | Pat Lysinger |
@@ -318,10 +378,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Lynn Crigler |
+| Vocal Arrangements | Lynn Crigler |
 | lyricist | Otto Harbach |
 | music arranger | Russell Warner |
 | vocal music arranger | Lynn Crigler |
@@ -330,6 +396,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Dan Siretta |
+| Director | Bill Gile |
 | choreographer | Dan Siretta |
 | director | Bill Gile |
 
@@ -337,6 +405,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Toser |
+| Lighting Design | Peter M Ehrhardt |
+| Scenic Design | Edward Haynes |
 | costume designer | David Toser |
 | lighting designer | Peter M Ehrhardt |
 | scenic designer | Edward Haynes |
@@ -345,6 +416,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Associate Producer | James L. D. Roser |
+| Company Manager | Gino Giglio |
+| General Manager | Susan Chase, Theatre Management Associates, Inc. |
+| General Press Representative | Max Eisen |
+| Original Producer | The Goodspeed Opera House |
+| Press Representative | Barbara Glenn, Irene Gandy |
+| Producer | Ashton Springer, Stephens-Weitzenhoffer Productions, William Callahan |
 | advertising | Lawrence Weiner And Associates |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Gino Giglio |
@@ -359,6 +438,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Larry McMillan |
+| Production Stage Manager | Marnel Sumner |
+| Stage Manager | Ron Abbott |
 | assistant stage manager | Larry McMillian |
 | production stage manager | Marnel Sumner |
 | stage manager | Ron Abbott |
@@ -371,6 +453,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Otto Harbach |
+| Founded on "The Aviator" | James Montgomery |
+| Lighting Supervisor | Edward Haynes |
+| Lyrics | Otto Harbach |
+| Lyrics for "Hello Frisco" | Gene Buck |
+| Lyrics for "I'll Think of You" | Rennold Wolf |
+| Lyrics for "My Sumurun Girl" | Al Jolson |
+| Music | Louis A Hirsch |
+| Music Arrangements | Russell Warner |
+| Produced in Association with | Irwin Meyer, Stephen R. Friedman |
+| Special Consultant | Alfred Simon |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -391,7 +484,6 @@ At the Gordon Inn in Lenox, Massachusetts, bestselling author Robert Street is v
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

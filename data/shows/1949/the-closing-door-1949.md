@@ -115,16 +115,38 @@ people:
       role: "director (staging)"
       name: "Lee Strasberg"
       person_id: "65741"
+    - department: "direction"
+      role: "Staging"
+      name: "Lee Strasberg"
+      person_id: "65741"
     - department: "design"
       role: "costume designer"
+      name: "Robert Stevenson"
+      person_id: "94848"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
       name: "Robert Stevenson"
       person_id: "94848"
   producers:
     - role: "producer"
       name: "Cheryl Crawford"
       person_id: "17495"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
   crew:
     - role: "stage manager"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - role: "Stage Manager"
       name: "Paul Morrison"
       person_id: "87854"
   orchestra: []
@@ -190,6 +212,7 @@ sources:
 | --- | --- |
 | Opened | 1949-12-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-12-17 |
 | Performances | 22 |
 | Intermissions | 0 |
@@ -223,6 +246,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -231,24 +258,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lee Strasberg |
 | director (staging) | Lee Strasberg |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Stevenson |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Paul Morrison |
 | costume designer | Robert Stevenson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Cheryl Crawford |
 | producer | Cheryl Crawford |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Paul Morrison |
 | stage manager | Paul Morrison |
 
 ## Orchestra
@@ -259,6 +292,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Alexander Knox |
 | playwright | Alexander Knox |
 
 ## Box Office

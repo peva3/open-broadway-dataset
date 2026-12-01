@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1970-12-18"
       end: "1971-11-14"
@@ -142,7 +142,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy"
+      performer: "Roy Bailey"
+      person_id: "96484"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Lenny Bari"
+      person_id: "65977"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Edloe"
+      person_id: "pbp-edloe"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Giancarlo Esposito"
+      person_id: "40413"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Elaine Petricoff"
+      person_id: "28917"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -156,6 +186,14 @@ people:
       person_id: "37785"
     - department: "music"
       role: "orchestrations/arrangements"
+      name: "Gary William Friedman"
+      person_id: "37785"
+    - department: "music"
+      role: "Musical Director"
+      name: "Edward Strauss"
+      person_id: "28320"
+    - department: "music"
+      role: "Music Orchestrations"
       name: "Gary William Friedman"
       person_id: "37785"
     - department: "direction"
@@ -174,8 +212,28 @@ people:
       role: "publicity director"
       name: "Samuel J Friedman"
       person_id: "98353"
+    - department: "direction"
+      role: "Director"
+      name: "Robert H Livingston"
+      person_id: "94190"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Samuel J Friedman"
+      person_id: "98353"
     - department: "design"
       role: "costume designer"
+      name: "Patricia Quinn Stuart"
+      person_id: "87092"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Costume Design"
       name: "Patricia Quinn Stuart"
       person_id: "87092"
   producers:
@@ -194,6 +252,12 @@ people:
     - role: "associate to the producer"
       name: "Sidney Annis"
       person_id: "100057"
+    - role: "Producer"
+      name: "Jeff Britton"
+      person_id: "54147"
+    - role: "Associate to the Producer"
+      name: "Sidney Annis"
+      person_id: "100057"
   crew:
     - role: "assistant stage manager"
       name: "G Dean"
@@ -204,8 +268,53 @@ people:
     - role: "production stage manager"
       name: "Martha Knight"
       person_id: "75109"
+    - role: "Production Stage Manager"
+      name: "Martha Knight"
+      person_id: "75109"
+    - role: "Stage Manager"
+      name: "Jason Travis"
+      person_id: "53203"
+    - role: "Stage Manager"
+      name: "G Dean"
+      person_id: "37291"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ralph Carter"
+      person_id: "91026"
+      character: "Benjamin"
+    - role: "Replacement Performer"
+      name: "Lenny Bari"
+      person_id: "65977"
+      character: "Donald"
+    - role: "Replacement Performer"
+      name: "Elaine Petricoff"
+      person_id: "28917"
+      character: "Lillian"
+    - role: "Replacement Performer"
+      name: "Rhonda Alfaro"
+      person_id: "pbp-rhondaalfaro"
+      character: "Lillie Mae"
+    - role: "Replacement Performer"
+      name: "Damon Evans"
+      person_id: "20587"
+      character: "Lloyd"
+    - role: "Replacement Performer"
+      name: "Andrea Frierson"
+      person_id: "4577"
+      character: "Rhoda"
+    - role: "Replacement Performer"
+      name: "Danny Beard"
+      person_id: "21147"
+      character: "Understudy"
+    - role: "Replacement Performer"
+      name: "Marley Sims"
+      person_id: "74881"
+      character: "Understudy"
+    - role: "Replacement Performer"
+      name: "Gerry Kirby"
+      person_id: "pbp-gerrykirby"
+      character: "Understudy"
 box_office:
   source: null
   first_week: null
@@ -281,7 +390,7 @@ awards:
     result: "nominated"
     recipient: "Will Holt"
     recipient_type: "person"
-    person_id: null
+    person_id: "109980"
     productions:
       - "The Me Nobody Knows"
     production_ids:
@@ -325,11 +434,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -354,7 +461,7 @@ sources:
 
 # The Me Nobody Knows
 
-*Original revue · opened 18 December 1970 at the Hayes Theatre, New York*
+*Original revue · opened 18 December 1970 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -366,11 +473,12 @@ The Me Nobody Knows is a musical with music by Gary William Friedman and lyrics 
 | --- | --- |
 | Opened | 1970-12-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1971-11-14 |
 | Performances | 378 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -402,12 +510,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Elaine Petricoff | Understudy/Swing |
+| Understudy | Giancarlo Esposito | Understudy/Swing |
+| Understudy | Lenny Bari | Understudy/Swing |
+| Understudy | Roy Bailey | Understudy/Swing |
+| Understudy | Edloe | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Benjamin | Ralph Carter | Replacement Performer |
+| Donald | Lenny Bari | Replacement Performer |
+| Lillian | Elaine Petricoff | Replacement Performer |
+| Lillie Mae | Rhonda Alfaro | Replacement Performer |
+| Lloyd | Damon Evans | Replacement Performer |
+| Rhoda | Andrea Frierson | Replacement Performer |
+| Understudy | Danny Beard | Replacement Performer |
+| Understudy | Marley Sims | Replacement Performer |
+| Understudy | Gerry Kirby | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Gary William Friedman |
+| Musical Director | Edward Strauss |
 | musical director | Edward Strauss |
 | orchestrations/arrangements | Gary William Friedman |
 | orchestrator | Gary William Friedman |
@@ -416,6 +546,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert H Livingston |
+| Publicity Director | Samuel J Friedman |
 | assistant to the choreographer | Gerri Dean |
 | choreographer | Patricia Birch |
 | director | Robert H Livingston |
@@ -425,12 +557,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Quinn Stuart |
+| Lighting Design | Clarke Dunham |
+| Scenic Design | Clarke Dunham |
 | costume designer | Patricia Quinn Stuart |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, Matthew Serino, The Blaine Thompson Agency |
+| Associate to the Producer | Sidney Annis |
+| Casting | Erlinda Zetlin |
+| General Manager | Jose Véga, Malcolm Allen |
+| Press Representative | Louise Weiner Ment |
+| Producer | Jeff Britton |
 | advertising | Matthew Serino |
 | assistant to the producer | Erlinda Zetlin |
 | associate to the producer | Sidney Annis |
@@ -444,6 +585,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Martha Knight |
+| Stage Manager | G Dean, Jason Travis |
 | assistant stage manager | G Dean |
 | production stage manager | Martha Knight |
 | stage manager | Jason Travis |
@@ -456,6 +599,20 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Herb Schapiro |
+| Adapted | Robert H Livingston |
+| Additional lyrics | Herb Schapiro |
+| Based on the book "The Me Nobody Knows" edited by | Stephen M Joseph |
+| Lyrics | Will Holt |
+| Media Design and Photography | Jean Livingston, Stan Goldberg |
+| Music | Gary William Friedman |
+| Music Arrangements | Gary William Friedman |
+| Music Preparation | Scott Fisher |
+| Music published | Tommy Valando |
+| Musical Numbers Staged | Patricia Birch |
+| Original idea | Herb Schapiro |
+| Photographer | Bert Andrews |
+| Produced in association with | Sagittarius Productions, Inc. |
 | assistant to mr. dunham | Sandi Marks |
 | bookwriter | Herb Schapiro |
 | conceiver | Herb Shapiro |
@@ -495,13 +652,12 @@ There is no plot, but the theme is children in low-income neighborhoods of New Y
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

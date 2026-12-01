@@ -150,11 +150,26 @@ people:
       role: "director (staging)"
       name: "Margaret Perry"
       person_id: "72609"
+    - department: "direction"
+      role: "Staging"
+      name: "Brock Pemberton"
+      person_id: "13045"
+    - department: "direction"
+      role: "Staging"
+      name: "Margaret Perry"
+      person_id: "72609"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
+  producers:
+    - role: "Producer"
+      name: "Brock Pemberton"
+      person_id: "13045"
   crew: []
   orchestra: []
   replacements: []
@@ -220,6 +235,7 @@ sources:
 | --- | --- |
 | Opened | 1950-01-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-02-25 |
 | Performances | 31 |
 | Intermissions | 0 |
@@ -258,6 +274,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -266,17 +286,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Brock Pemberton, Margaret Perry |
 | director (staging) | Margaret Perry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Brock Pemberton |
 
 ## Stage Crew
 
@@ -290,6 +314,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Margaret Pemberton |
+| Writer | Daniel Archer, Walter Bullock |
 | costume supervisor | Margaret Pemberton |
 | playwright | Walter Bullock |
 | production assistant | Archer King |

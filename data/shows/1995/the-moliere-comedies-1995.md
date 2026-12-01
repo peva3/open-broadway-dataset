@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-01-11"
   opening: "1995-02-02"
   closing: "1995-03-26"
 counts:
-  previews: null
+  previews: 26
   performances: 61
   intermissions: 0
 runtime_minutes: null
@@ -29,7 +29,42 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Unnamed role"
+      performer: "David Aaron Baker"
+      person_id: "21471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Suzanne Bertish"
+      person_id: "102304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Malcolm Gets"
+      person_id: "71761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Remak Ramsay"
+      person_id: "92101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Reg Rogers"
+      person_id: "91966"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -83,7 +118,7 @@ awards:
     result: "nominated"
     recipient: "Suzanne Bertish"
     recipient_type: "person"
-    person_id: null
+    person_id: "102304"
     productions:
       - "The Moliere Comedies"
     production_ids:
@@ -112,13 +147,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -148,7 +180,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1995-02-02 |
-| Previewed from | — |
+| Previewed from | 1995-01-11 |
+| Previews | 26 |
 | Closed | 1995-03-26 |
 | Performances | 61 |
 | Intermissions | 0 |
@@ -162,11 +195,23 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Unnamed role | Suzanne Bertish |
+| Unnamed role | David Aaron Baker |
+| Unnamed role | Malcolm Gets |
+| Unnamed role | Reg Rogers |
+| Unnamed role | Remak Ramsay |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -224,8 +269,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -234,7 +277,7 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

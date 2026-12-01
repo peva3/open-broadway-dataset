@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-08-06"
   opening: "1999-08-19"
   closing: "2000-01-02"
 counts:
-  previews: null
+  previews: 15
   performances: 157
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1999-08-19"
       end: "2000-01-02"
@@ -93,7 +93,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Kat Diamond"
+      performer: "Rudy Roberson"
+      person_id: "96824"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucy Dixon"
+      performer: "Pia Glenn"
+      person_id: "90134"
+      covers: null
+      start: null
+      end: null
+    - character: "Ballie; Bingo; Magoo"
+      performer: "E Clayton Cornelious"
+      person_id: "26059"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Kat Diamond"
+      performer: "Alistair Izobell"
+      person_id: "3620"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -121,12 +145,36 @@ people:
       role: "music arranger"
       name: "Taliep Petersen"
       person_id: "102960"
+    - department: "music"
+      role: "Music Director"
+      name: "Jeff Lams"
+      person_id: "54193"
+    - department: "music"
+      role: "Conductor"
+      name: "Jeff Lams"
+      person_id: "54193"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Francisco Centeno"
+      person_id: "35115"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "David Kramer"
       person_id: "21931"
     - department: "direction"
       role: "choreographer"
+      name: "Loukmaan Adams"
+      person_id: "69674"
+    - department: "direction"
+      role: "Direction & Musical Staging"
+      name: "David Kramer"
+      person_id: "21931"
+    - department: "direction"
+      role: "Choreography"
+      name: "Jody J Abrahams"
+      person_id: "56205"
+    - department: "direction"
+      role: "Choreography"
       name: "Loukmaan Adams"
       person_id: "69674"
     - department: "design"
@@ -145,6 +193,34 @@ people:
       role: "costume designer"
       name: "Saul Radomsky"
       person_id: "98873"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Saul Radomsky"
+      person_id: "98873"
+    - department: "design"
+      role: "Costume Design"
+      name: "Saul Radomsky"
+      person_id: "98873"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Harrison"
+      person_id: "47427"
+    - department: "design"
+      role: "Sound Design"
+      name: "Sebastian Frost"
+      person_id: "99189"
+    - department: "design"
+      role: "Sound Design"
+      name: "Orbital Sound"
+      person_id: "86110"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Andrew Voeller"
+      person_id: "4815"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
   producers:
     - role: "producer"
       name: "Judith Rosenbauer"
@@ -158,6 +234,18 @@ people:
     - role: "associate producer"
       name: "Patrick Molony"
       person_id: "87236"
+    - role: "Producer"
+      name: "Harriet Newman Leve"
+      person_id: "43578"
+    - role: "Producer"
+      name: "Judith Rosenbauer"
+      person_id: "60729"
+    - role: "Producer"
+      name: "David Rosenbauer"
+      person_id: "pbp-davidrosenbauer"
+    - role: "Associate Producer"
+      name: "Patrick Molony"
+      person_id: "87236"
   crew:
     - role: "production stage manager"
       name: "Pat Sosnow"
@@ -165,6 +253,15 @@ people:
     - role: "stage manager"
       name: "Paul J Smith"
       person_id: "87714"
+    - role: "Production Stage Manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+    - role: "Stage Manager"
+      name: "Paul J Smith"
+      person_id: "87714"
+    - role: "Assistant Stage Manager"
+      name: "Laurie Goldfeder"
+      person_id: "65188"
   orchestra:
     - instrument: "bass"
       performer: "Francisco Centeno"
@@ -185,6 +282,30 @@ people:
     - instrument: "drums"
       performer: "Warren Odze"
       person_id: "109541"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Jeff Lams"
+      person_id: "54193"
+      chair: null
+    - instrument: "Bass"
+      performer: "Francisco Centeno"
+      person_id: "35115"
+      chair: null
+    - instrument: "Drums"
+      performer: "Warren Odze"
+      person_id: "109541"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Jerome Harris"
+      person_id: "54803"
+      chair: null
+    - instrument: "Sax/Flute"
+      performer: "Mark Gross"
+      person_id: "74642"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Ravi Best"
+      person_id: "91454"
       chair: null
   replacements: []
 box_office:
@@ -325,11 +446,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -354,7 +472,7 @@ sources:
 
 # Kat and the Kings
 
-*Original musical · opened 19 August 1999 at the Cort Theatre (Broadway), New York*
+*Original musical · opened 19 August 1999 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -367,12 +485,13 @@ The show was inspired by the memories of Salie Daniels, the real-life Kat who ap
 | Field | Value |
 | --- | --- |
 | Opened | 1999-08-19 |
-| Previewed from | — |
+| Previewed from | 1999-08-06 |
+| Previews | 15 |
 | Closed | 2000-01-02 |
 | Performances | 157 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -397,12 +516,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ballie; Bingo; Magoo | E Clayton Cornelious | Understudy/Swing |
+| Kat Diamond | Rudy Roberson | Understudy/Swing |
+| Lucy Dixon | Pia Glenn | Understudy/Swing |
+| Young Kat Diamond | Alistair Izobell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Francisco Centeno |
+| Conductor | Jeff Lams |
+| Music Director | Jeff Lams |
 | associate conductor | Francisco Contento |
 | composer | Taliep Petersen |
 | lyricist | David Kramer |
@@ -414,6 +545,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Jody J Abrahams, Loukmaan Adams |
+| Direction & Musical Staging | David Kramer |
 | choreographer | Loukmaan Adams |
 | choreographer (musical staging) | David Kramer |
 
@@ -421,6 +554,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Jeffrey Whitsett |
+| Associate Lighting Designer | Andrew Voeller |
+| Costume Design | Saul Radomsky |
+| Lighting Design | Howard Harrison |
+| Scenic Design | Saul Radomsky |
+| Sound Design | Orbital Sound, Sebastian Frost |
 | associate lighting designer | Andrew Voeller |
 | costume designer | Saul Radomsky |
 | lighting designer | Howard Harrison |
@@ -430,6 +569,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Patrick Molony |
+| Company Manager | Steven H David |
+| General Manager | David W. Caldwell, Richard Frankel Productions |
+| General Press Representative | Helene Davis |
+| Press Representative | Beth Stevens |
+| Producer | David Rosenbauer, Harriet Newman Leve, Judith Rosenbauer |
+| Promotions/Marketing | TMG - The Marketing Group |
+| U.S. Casting | Jay Binder |
 | advertising | Inc. Spotco |
 | associate producer | Patrick Molony |
 | company manager | Steven H David |
@@ -443,6 +591,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Laurie Goldfeder |
+| Production Stage Manager | Pat Sosnow |
+| Stage Manager | Paul J Smith |
 | production stage manager | Pat Sosnow |
 | stage manager | Paul J Smith |
 
@@ -450,6 +601,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Francisco Centeno |
+| Drums | Warren Odze |
+| Guitars | Jerome Harris |
+| Keyboards | Jeff Lams |
+| Sax/Flute | Mark Gross |
+| Trumpet | Ravi Best |
 | bass | Francisco Centeno |
 | drums | Warren Odze |
 | guitar | Jerome Harris |
@@ -460,6 +617,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Arrangements | Taliep Petersen |
+| Book | David Kramer |
+| Lyrics | David Kramer |
+| Music | Taliep Petersen |
+| Music Coordinator | John Miller |
+| Music Copying | Emily Grishman |
+| Music Supervision | Gary Hind |
+| Photographer | Jill Furmanovsky, Johan Wilke |
+| Produced by Special Arrangement with | Lee Menzies, Nick Salmon, Paul Elliott |
+| Produced in Association with | David Kramer, Kardana Productions, Marc Routh, Renaye Kramer, Richard Frankel, Taliep Petersen, Willette Murphy Klausner |
+| Promotions | Leanne Schanzer |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | music preparation | Emily Grishman |
 | musical coordinator | John Miller |
 | technical supervisor | Peter Fulbright |
@@ -496,14 +665,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

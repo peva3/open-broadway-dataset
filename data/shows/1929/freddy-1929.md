@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-07-16"
-  closing: null
+  closing: "1929-09-01"
 counts:
   previews: null
   performances: 63
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1929-07-16"
-      end: null
+      end: "1929-09-01"
       note: null
   pre_broadway:
     flagged: false
@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jane Gommery"
+      performer: "Beatrice Terry"
+      person_id: "8899"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,8 +94,15 @@ people:
       role: "director"
       name: "C Stafford Dickens"
       person_id: "13842"
+    - department: "direction"
+      role: "Director"
+      name: "C Stafford Dickens"
+      person_id: "13842"
   producers:
     - role: "producer"
+      name: "Murray Phillips"
+      person_id: "83055"
+    - role: "Producer"
       name: "Murray Phillips"
       person_id: "83055"
   crew: []
@@ -127,7 +141,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -149,7 +162,7 @@ sources:
 
 # Freddy
 
-*Original play · opened 16 July 1929 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 16 July 1929 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -157,12 +170,13 @@ sources:
 | --- | --- |
 | Opened | 1929-07-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-09-01 |
 | Performances | 63 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -176,6 +190,7 @@ No pre-Broadway engagement recorded.
 | Freddy Hall | Raymond Walburn |
 | George Gommery | C Stafford Dickens |
 | Hollis | Cecilia Radclyffe |
+| Jane Gommery | Beatrice Terry |
 | Jane Gommery | "ii" Beatrice Terry |
 | Parker | Lawrence H Cecil |
 | Queenie Mellish | Vera Neilson |
@@ -186,6 +201,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -194,6 +213,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | C Stafford Dickens |
 | director | C Stafford Dickens |
 
 ## Design
@@ -204,6 +224,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Murray Phillips |
 | producer | Murray Phillips |
 
 ## Stage Crew
@@ -218,6 +239,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | C Stafford Dickens |
 | playwright | C Stafford Dickens |
 
 ## Box Office
@@ -238,7 +260,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -13,7 +13,7 @@ dates:
   opening: "1968-12-05"
   closing: "1969-04-26"
 counts:
-  previews: null
+  previews: 20
   performances: 161
   intermissions: 0
 runtime_minutes: null
@@ -163,7 +163,62 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Avril Gentles"
+      person_id: "7863"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sally Weber"
+      performer: "Barbara Cason"
+      person_id: "8169"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth Evans; Miss Green"
+      performer: "Dorothy Emmerson"
+      person_id: "25063"
+      covers: null
+      start: null
+      end: null
+    - character: "Rita; Rosie Pitkin"
+      performer: "Kim Lang"
+      person_id: "63801"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Lepke"
+      performer: "Joseph Leon"
+      person_id: "59762"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy Shine"
+      performer: "John Pleshette"
+      person_id: "58353"
+      covers: null
+      start: null
+      end: null
+    - character: "Millie"
+      performer: "Susan Segal"
+      person_id: "102186"
+      covers: null
+      start: null
+      end: null
+    - character: "Michael Leon"
+      performer: "Joel Warfield"
+      person_id: "56630"
+      covers: null
+      start: null
+      end: null
+    - character: "Lee Haines"
+      performer: "Arnold Wilkerson"
+      person_id: "6758"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -173,6 +228,10 @@ people:
       person_id: "58526"
     - department: "direction"
       role: "director"
+      name: "Donald Driver"
+      person_id: "24226"
+    - department: "direction"
+      role: "Director"
       name: "Donald Driver"
       person_id: "24226"
     - department: "design"
@@ -187,10 +246,28 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lewis Brown"
+      person_id: "67000"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
   producers:
     - role: "producer"
       name: "Claire Nichtern"
       person_id: "18399"
+    - role: "Producer"
+      name: "Claire Nichtern"
+      person_id: "18399"
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
   crew:
     - role: "stage manager"
       name: "Carol Raymont"
@@ -201,6 +278,24 @@ people:
     - role: "production stage manager"
       name: "William Krot"
       person_id: "111014"
+    - role: "Production Stage Manager"
+      name: "William Krot"
+      person_id: "111014"
+    - role: "Stage Manager"
+      name: "Carol Raymont"
+      person_id: "14807"
+    - role: "Assistant Stage Manager"
+      name: "Johnny Evans"
+      person_id: "58929"
+    - role: "Production Stage Manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Stage Manager"
+      name: "William Callan"
+      person_id: "110349"
+    - role: "Assistant Stage Manager"
+      name: "Irwin Marcus"
+      person_id: "pbp-irwinmarcus"
   orchestra: []
   replacements: []
 box_office:
@@ -232,11 +327,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -272,6 +365,7 @@ Jimmy Shine is a play with music. It was written by Murray Schisgal with music a
 | --- | --- |
 | Opened | 1968-12-05 |
 | Previewed from | — |
+| Previews | 20 |
 | Closed | 1969-04-26 |
 | Performances | 161 |
 | Intermissions | 0 |
@@ -306,12 +400,26 @@ No pre-Broadway engagement recorded.
 | Rita | Dorothy Emmerson |
 | Rosie Pitkin | Rose Gregorio |
 | Sally Weber | Rue McClanahan |
+| Unnamed role | Avril Gentles |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Elizabeth Evans; Miss Green | Dorothy Emmerson | Understudy/Swing |
+| Jimmy Shine | John Pleshette | Understudy/Swing |
+| Lee Haines | Arnold Wilkerson | Understudy/Swing |
+| Michael Leon | Joel Warfield | Understudy/Swing |
+| Millie | Susan Segal | Understudy/Swing |
+| Mr. Lepke | Joseph Leon | Understudy/Swing |
+| Rita; Rosie Pitkin | Kim Lang | Understudy/Swing |
+| Sally Weber | Barbara Cason | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -323,12 +431,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Donald Driver |
 | director | Donald Driver |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lewis Brown |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Edward Burbridge |
 | costume designer | Lewis Brown |
 | lighting designer | Thomas Skelton |
 | scenic designer | Edward Burbridge |
@@ -337,6 +449,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William Orton |
+| General Manager | Elizabeth I McCann, Robert Kamlot |
+| Press Representative | Ben Kornzweig, Reginald Denenholz |
+| Producer | Claire Nichtern, Zev Buffman |
 | company manager | William Orton |
 | general manager | Robert Kamlot |
 | press representative | Ben Kornzweig |
@@ -346,6 +462,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Irwin Marcus, Johnny Evans |
+| Production Stage Manager | Martin Gold, William Krot |
+| Stage Manager | Carol Raymont, William Callan |
 | assistant stage manager | Johnny Evans |
 | production stage manager | William Krot |
 | stage manager | Carol Raymont |
@@ -358,6 +477,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | John Sebastian |
+| Music | John Sebastian |
+| Musician | David Nichtern, Kenneth Altman, Michael Sachs |
+| Writer | Murray Schisgal |
 | musician | Michael Sachs |
 | playwright | Murray Schisgal |
 
@@ -380,7 +503,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -388,7 +510,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

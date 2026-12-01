@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-10-19"
   opening: "1993-11-21"
   closing: "1994-03-20"
 counts:
-  previews: null
+  previews: 38
   performances: 137
   intermissions: 1
 runtime_minutes: null
@@ -261,7 +261,55 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Swing"
+      performer: "Ted Keegan"
+      person_id: "103228"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Rose McGuire"
+      person_id: "96189"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Christian Nova"
+      person_id: "17834"
+      covers: null
+      start: null
+      end: null
+    - character: "De Guiche"
+      performer: "Geoffrey Blaisdell"
+      person_id: "38182"
+      covers: null
+      start: null
+      end: null
+    - character: "Le Bret"
+      performer: "Jeff Gardner"
+      person_id: "54175"
+      covers: null
+      start: null
+      end: null
+    - character: "Christian"
+      performer: "Peter Lockyer"
+      person_id: "89301"
+      covers: null
+      start: null
+      end: null
+    - character: "Ragueneau"
+      performer: "Stuart Marland"
+      person_id: "101852"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxane"
+      performer: "Tami Tappan"
+      person_id: "103008"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -289,6 +337,26 @@ people:
       role: "lyricist (additional)"
       name: "Sheldon Harnick"
       person_id: "99680"
+    - department: "music"
+      role: "Musical Director"
+      name: "Constantine Kitsopoulos"
+      person_id: "19631"
+    - department: "music"
+      role: "Conductor"
+      name: "Constantine Kitsopoulos"
+      person_id: "19631"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Ethyl Will"
+      person_id: "32267"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Tony Cox"
+      person_id: "pbp-tonycox"
     - department: "direction"
       role: "director"
       name: "Eddy Habbema"
@@ -301,6 +369,18 @@ people:
       role: "fight director"
       name: "Malcom Ranson"
       person_id: "71795"
+    - department: "direction"
+      role: "Director"
+      name: "Eddy Habbema"
+      person_id: "26849"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Eleanor Fazan"
+      person_id: "29039"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Malcolm Ranson"
+      person_id: "pbp-malcolmranson"
     - department: "design"
       role: "associate lighting designer"
       name: "Brian Nason"
@@ -345,6 +425,46 @@ people:
       role: "costume designer"
       name: "Yan Tax"
       person_id: "112219"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Gallis"
+      person_id: "87617"
+    - department: "design"
+      role: "Costume Design"
+      name: "Yan Tax"
+      person_id: "112219"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Reinier Tweebeeke"
+      person_id: "92091"
+    - department: "design"
+      role: "Sound Design"
+      name: "Rogier Van Rossum"
+      person_id: "95473"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Winnie Gallis"
+      person_id: "112003"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Sjoerd Didden"
+      person_id: "100376"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Duke Durfee"
+      person_id: "pbp-dukedurfee"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Marcia K McDonald"
+      person_id: "72162"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Brian Nason"
+      person_id: "12919"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
   producers:
     - role: "producer"
       name: "Joop Van+Den+Ende"
@@ -355,6 +475,12 @@ people:
     - role: "executive producer"
       name: "Robin De Levita"
       person_id: "95128"
+    - role: "Producer"
+      name: "Joop Van+Den+Ende"
+      person_id: "59240"
+    - role: "Executive Producer"
+      name: "Robin De Levita"
+      person_id: "95128"
   crew:
     - role: "production stage manager"
       name: "Bob Borod"
@@ -362,6 +488,15 @@ people:
     - role: "stage manager"
       name: "David John O'Brien"
       person_id: "21889"
+    - role: "Production Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Stage Manager"
+      name: "David O'Brien"
+      person_id: "22110"
+    - role: "Assistant Stage Manager"
+      name: "Jon Krause"
+      person_id: "59039"
   orchestra:
     - instrument: "cello"
       performer: "Alvin McCall"
@@ -407,7 +542,87 @@ people:
       performer: "Scott Kuney"
       person_id: "99009"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Ethyl Will"
+      person_id: "32267"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jeffrey Carney"
+      person_id: "54281"
+      chair: null
+    - instrument: "Cello"
+      performer: "Alvin McCall"
+      person_id: "4104"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Peter Gordon"
+      person_id: "89180"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Katherine Canfield"
+      person_id: "pbp-katherinecanfield"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Scott Kuney"
+      person_id: "99009"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Milton Granger"
+      person_id: "80078"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Louis Oddo"
+      person_id: "69214"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Dean Witten"
+      person_id: "22605"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dick Clark"
+      person_id: "23449"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Nathan Durham"
+      person_id: "83915"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Neil Balm"
+      person_id: "84100"
+      chair: null
+    - instrument: "Viola"
+      performer: "Rachel Evans"
+      person_id: "90839"
+      chair: null
+    - instrument: "Violin"
+      performer: "Robert Shaw"
+      person_id: "94803"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Richard Shapiro"
+      person_id: "93139"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Lynne Cohen"
+      person_id: "70493"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Brian Miller"
+      person_id: "12914"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Don McGeen"
+      person_id: "24038"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Tom Polum"
+      person_id: "105565"
+      character: "Captain De Castel Jaloux; Man"
+    - role: "Replacement Performer"
+      name: "Jerry Mayer"
+      person_id: "54985"
+      character: "Performer"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1993-10-24"
@@ -606,11 +821,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -650,7 +862,8 @@ After 38 previews, the Broadway production, directed by Eddy Habbema, opened on 
 | Field | Value |
 | --- | --- |
 | Opened | 1993-11-21 |
-| Previewed from | — |
+| Previewed from | 1993-10-19 |
+| Previews | 38 |
 | Closed | 1994-03-20 |
 | Performances | 137 |
 | Intermissions | 1 |
@@ -704,12 +917,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Christian | Peter Lockyer | Understudy/Swing |
+| De Guiche | Geoffrey Blaisdell | Understudy/Swing |
+| Le Bret | Jeff Gardner | Understudy/Swing |
+| Ragueneau | Stuart Marland | Understudy/Swing |
+| Roxane | Tami Tappan | Understudy/Swing |
+| Swing | Ted Keegan | Understudy/Swing |
+| Swing | Christian Nova | Understudy/Swing |
+| Swing | Rose McGuire | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain De Castel Jaloux; Man | Tom Polum | Replacement Performer |
+| Performer | Jerry Mayer | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Ethyl Will |
+| Conductor | Constantine Kitsopoulos |
+| Music Orchestrations | Don Sebesky, Tony Cox |
+| Musical Director | Constantine Kitsopoulos |
 | bookwriter/lyricist | Koen Van+Dijk |
 | composer | Ad Van+Dijk |
 | conductor | Constantine Kitsopoulos |
@@ -721,6 +954,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Eleanor Fazan |
+| Director | Eddy Habbema |
+| Fight Director | Malcolm Ranson |
 | associate director | Eleanor Fazan |
 | director | Eddy Habbema |
 | fight director | Malcom Ranson |
@@ -729,6 +965,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Marcia K McDonald |
+| Associate Lighting Design | Brian Nason |
+| Associate Scenic Design | Duke Durfee |
+| Associate Sound Design | Steve Canyon Kennedy |
+| Costume Design | Yan Tax |
+| Hair and Wig Design | Winnie Gallis |
+| Lighting Design | Reinier Tweebeeke |
+| Make-Up Design | Sjoerd Didden |
+| Scenic Design | Paul Gallis |
+| Sound Design | Rogier Van Rossum |
 | associate costume designer | Marcia K McDonald |
 | associate lighting designer | Brian Nason |
 | associate scenic designer | Durfee |
@@ -745,6 +991,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Hughes / Moss Casting |
+| Executive Producer | Robin De Levita |
+| General Manager | Peter T Kulok |
+| Press Representative | Frimark &amp; Thibodeau Associates |
+| Producer | Joop Van+Den+Ende |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | executive producer | Robin De Levita |
@@ -757,6 +1009,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jon Krause |
+| Production Stage Manager | Robert L Borod |
+| Stage Manager | David O'Brien |
 | production stage manager | Bob Borod |
 | stage manager | David John O'Brien |
 
@@ -764,6 +1019,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Jeffrey Carney |
+| Cello | Alvin McCall |
+| French Horn | Katherine Canfield, Peter Gordon |
+| Guitar | Scott Kuney |
+| Keyboard | Ethyl Will, Milton Granger |
+| Percussion | Dean Witten, Louis Oddo |
+| Trombone | Dick Clark, Nathan Durham |
+| Trumpet | Neil Balm |
+| Viola | Rachel Evans |
+| Violin | Robert Shaw |
+| Woodwinds | Brian Miller, Don McGeen, Lynne Cohen, Richard Shapiro |
 | bass | Jeffrey Carney |
 | cello | Alvin McCall |
 | french horn | Peter Gordon |
@@ -780,6 +1046,34 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Sheldon Harnick |
+| Based on the play | Edmond Rostand |
+| Book | Koen Van+Dijk |
+| Captain De Castel Jaloux | Geoffrey Blaisdell |
+| Chaperone | Joy Hermalyn |
+| Christian | Paul Anthony Stewart |
+| Concert Mistress | Belinda Whitney |
+| Cyrano | Bill Van Dijk, Jordan Bennett |
+| Dance Captain | Tom Polum |
+| De Guiche | Timothy Nolen |
+| English Lyrics | Peter Reeves |
+| Ensemble | Adam Pelty, Ann Van Cleave, Bjorn Johnson, Carina Andersson, Charles West, Christopher Eaton Bailey, Daniel Guzman, Elizabeth Acosta, Geoffrey Blaisdell, James Barbour, Jeff Gardner, Joy Hermalyn, Kerry O'Malley, Mark Agnes, Michele Ragusa, Michelle Dawson, Peter Lockyer, Robin Skye, Sam Scalamoni, Stuart Marland, Tami Tappan, Tom Polum |
+| Fight Captain | Bjorn Johnson |
+| In Association with | Peter T Kulok |
+| Le Bret | Paul Schoeffler |
+| Lyrics | Koen Van+Dijk |
+| Man | Geoffrey Blaisdell |
+| Montfleury | Mark Agnes |
+| Mother Superior | Elizabeth Acosta |
+| Music | Ad Van+Dijk |
+| Musical Coordinator | John Miller |
+| Musician | Geoffrey Blaisdell, Jordan Bennett, Robert Guillaume, Timothy Nolen |
+| Novice | Michele Ragusa |
+| Ragueneau | Ed Dixon |
+| Roxane | Anne Runolfsson |
+| Special Effects | Gregory Meeh |
+| Technical Supervisor | Roy Sears |
+| Valvert | Adam Pelty |
 | concert mistress | Belinda Whitney |
 | dance captain | Tom Polum |
 | fight captain | Bjorn Johnson |
@@ -828,13 +1122,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

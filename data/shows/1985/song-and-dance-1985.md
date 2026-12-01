@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-09-04"
   opening: "1985-09-18"
   closing: "1986-11-08"
 counts:
@@ -149,7 +149,145 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Betty Buckley"
+      person_id: "10514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Victor Barbee"
+      person_id: "pbp-victorbarbee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A man from the streets; Man"
+      performer: "Gregg Burge"
+      person_id: "41931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Buddy Balou"
+      person_id: "13404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman; Woman in Blue"
+      performer: "Charlotte d'Amboise"
+      person_id: "17405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lynne Savage"
+      person_id: "70516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Single; Woman"
+      performer: "Denise Faye"
+      person_id: "22962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A customer; Man"
+      performer: "Gen Horiuchi"
+      person_id: "pbp-genhoriuchi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Escort for the Woman in Gold; Man"
+      performer: "Gregory Mitchell"
+      person_id: "41993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Single; Woman; Woman in grey flannel"
+      performer: "Cynthia Onrubia"
+      person_id: "20226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman; Woman in Gold"
+      performer: "Mary Ellen Stuart"
+      person_id: "75744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Escort for the Woman in Gold; Man"
+      performer: "Scott Wise"
+      person_id: "99089"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Emma"
+      performer: "Maureen Moore"
+      person_id: "77080"
+      covers: null
+      start: null
+      end: null
+    - character: "Escort for the Woman in Gold; Man"
+      performer: "Ken Ard"
+      person_id: "63132"
+      covers: null
+      start: null
+      end: null
+    - character: "A man from the streets; Man"
+      performer: "Bruce Anthony Davis"
+      person_id: "13117"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "Bruce Falco"
+      person_id: "13166"
+      covers: null
+      start: null
+      end: null
+    - character: "A Single; Woman; Woman in grey flannel"
+      performer: "Denise Faye"
+      person_id: "22962"
+      covers: null
+      start: null
+      end: null
+    - character: "A customer; Man"
+      performer: "Ramon Galindo"
+      person_id: "91245"
+      covers: null
+      start: null
+      end: null
+    - character: "A Single; Woman; Woman in grey flannel"
+      performer: "Mary Ann Lamb"
+      person_id: "75541"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "Scott Wise"
+      person_id: "99089"
+      covers: null
+      start: null
+      end: null
+    - character: "A Single; Woman; Woman in Blue; Woman in Gold"
+      performer: "Valerie Wright"
+      person_id: "106637"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -169,10 +307,38 @@ people:
       role: "musical director"
       name: "John Mauceri"
       person_id: "58079"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Mauceri"
+      person_id: "58079"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "David Cullen"
+      person_id: "21650"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "John Mauceri"
+      person_id: "58079"
     - department: "direction"
       role: "choreographer"
       name: "Peter Martins"
       person_id: "89321"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Maltby Jr."
+      person_id: "92949"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Peter Martins"
+      person_id: "89321"
+    - department: "direction"
+      role: "Associate tap choreographer"
+      name: "Gregg Burge"
+      person_id: "41931"
     - department: "design"
       role: "poster designer"
       name: "Limited Dewynters"
@@ -193,6 +359,22 @@ people:
       role: "costume designer"
       name: "Willa Kim"
       person_id: "110069"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Martin Levan"
+      person_id: "75302"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -206,6 +388,21 @@ people:
     - role: "producer"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Executive Producer"
+      name: "R. Tyler Gatchell, Jr."
+      person_id: "pbp-rtylergatchelljr"
+    - role: "Executive Producer"
+      name: "Peter Neufeld"
+      person_id: "89354"
+    - role: "Producer"
+      name: "Cameron Mackintosh"
+      person_id: "14047"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "F. W. M. Producing Group"
+      person_id: "pbp-fwmproducinggroup"
   crew:
     - role: "assistant stage manager"
       name: "Mitchell Lemsky"
@@ -216,8 +413,29 @@ people:
     - role: "production stage manager"
       name: "Sam Stickler"
       person_id: "98209"
+    - role: "Production Stage Manager"
+      name: "Sam Stickler"
+      person_id: "98209"
+    - role: "Stage Manager"
+      name: "Richard Jay Alexander"
+      person_id: "92855"
+    - role: "Assistant Stage Manager"
+      name: "Mitchell Lemsky"
+      person_id: "81201"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Lynne Savage"
+      person_id: "70516"
+      character: "A Single; Woman; Woman in Blue"
+    - role: "Replacement Performer"
+      name: "Jackie Patterson"
+      person_id: "50827"
+      character: "A customer; A man from the streets; Man"
+    - role: "Replacement Performer"
+      name: "Buddy Balou"
+      person_id: "13404"
+      character: "Joe"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-09-08"
@@ -556,11 +774,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -597,7 +813,8 @@ The "Song" act is Tell Me on a Sunday, with lyrics by Don Black and music by And
 | Field | Value |
 | --- | --- |
 | Opened | 1985-09-18 |
-| Previewed from | — |
+| Previewed from | 1985-09-04 |
+| Previews | unknown |
 | Closed | 1986-11-08 |
 | Performances | 474 |
 | Intermissions | 1 |
@@ -613,34 +830,67 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A customer; Man | Gen Horiuchi |
 | A man from the streets | Bruce Anthony Davis |
 | A man from the streets | Gregg Burge |
+| A man from the streets; Man | Gregg Burge |
 | A Single | Cynthia Onrubia |
 | A Single | Denise Faye |
+| A Single; Woman | Denise Faye |
+| A Single; Woman; Woman in grey flannel | Cynthia Onrubia |
 | Emma | Maureen Moore |
 | Emma | Bernadette Peters |
 | Escort for the Woman in Gold | Gregory Mitchell |
 | Escort for the Woman in Gold | Kenneth Ard |
+| Escort for the Woman in Gold; Man | Gregory Mitchell |
+| Escort for the Woman in Gold; Man | Scott Wise |
 | Joe | Bruce Falco |
 | Joe | Christopher d'Amboise |
 | Man | Ramon Galindo |
 | Man | Scott Wise |
 | Tourist | Horiuchi |
+| Unnamed role | Betty Buckley |
+| Unnamed role | Buddy Balou |
+| Unnamed role | Lynne Savage |
+| Unnamed role | Victor Barbee |
 | Woman | Charlotte d'Amboise |
 | Woman | Mary Ann Lamb |
 | Woman | Mary Ellen Stuart |
 | Woman in Gold | Valerie Wright |
+| Woman; Woman in Blue | Charlotte d'Amboise |
+| Woman; Woman in Gold | Mary Ellen Stuart |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Single; Woman; Woman in Blue; Woman in Gold | Valerie Wright | Understudy/Swing |
+| A Single; Woman; Woman in grey flannel | Denise Faye | Understudy/Swing |
+| A Single; Woman; Woman in grey flannel | Mary Ann Lamb | Understudy/Swing |
+| A customer; Man | Ramon Galindo | Understudy/Swing |
+| A man from the streets; Man | Bruce Anthony Davis | Understudy/Swing |
+| Emma | Maureen Moore | Understudy/Swing |
+| Escort for the Woman in Gold; Man | Ken Ard | Understudy/Swing |
+| Joe | Bruce Falco | Understudy/Swing |
+| Joe | Scott Wise | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Single; Woman; Woman in Blue | Lynne Savage | Replacement Performer |
+| A customer; A man from the streets; Man | Jackie Patterson | Replacement Performer |
+| Joe | Buddy Balou | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Andrew Lloyd+Webber, David Cullen |
+| Musical Director | John Mauceri |
+| Musical Supervisor | John Mauceri |
 | composer | Andrew Lloyd+Webber |
 | lyricist | Don Black |
 | musical director | John Mauceri |
@@ -650,12 +900,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate tap choreographer | Gregg Burge |
+| Choreographer | Peter Martins |
+| Director | Richard Maltby Jr. |
 | choreographer | Peter Martins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Willa Kim |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Robin Wagner |
+| Sound Design | Martin Levan |
 | costume designer | Willa Kim |
 | lighting designer | Jules Fisher |
 | poster designer | Limited Dewynters |
@@ -666,6 +923,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff Associates |
+| Company Manager | Roger Alan Gindi |
+| Executive Producer | Peter Neufeld, R. Tyler Gatchell, Jr. |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Producer | Cameron Mackintosh, F. W. M. Producing Group, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | company manager | Roger Gindi |
@@ -679,6 +943,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Mitchell Lemsky |
+| Production Stage Manager | Sam Stickler |
+| Stage Manager | Richard Jay Alexander |
 | assistant stage manager | Mitchell Lemsky |
 | production stage manager | Sam Stickler |
 | stage manager | Richard Jay Alexander |
@@ -691,6 +958,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional lyrics | Richard Maltby Jr. |
+| American adaptation | Richard Maltby Jr. |
+| Dance Captain | Cynthia Onrubia |
+| Lyrics | Don Black |
+| Music | Andrew Lloyd+Webber |
+| Produced by arrangement with | LW Entertainment |
+| Technical Supervisor | Theatrical Services, Inc. |
 | assistant to mr. fisher | Peggy Eisenhauer |
 | assistant to mr. levan | Cynthia J Hawkins |
 | assistant to mr. maltby | Stephen Helper |
@@ -735,14 +1009,11 @@ Dance explores the story of the younger man, his various relationships and his c
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

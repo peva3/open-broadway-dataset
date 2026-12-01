@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-04-01"
   opening: "1971-04-11"
   closing: "1971-04-11"
 counts:
-  previews: null
+  previews: 10
   performances: 1
   intermissions: 1
 runtime_minutes: null
@@ -163,6 +163,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chief of the Allied High Command; Dr. Mahodan; Grandpa Joe; Private Goldberger; Wounded French Soldier"
+      performer: "James Billings"
+      person_id: "51222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Nurse; Miz Smith"
+      performer: "June Helmers"
+      person_id: "61438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "British Commander-in-Chief; Brother George; Lieutenant; Military Policeman; Orderly; Private Jessell; Private Svenson; Wounded French Soldier"
+      performer: "Clay Johns"
+      person_id: "18903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aggie Tompkins; Miss Newro; Sister from the O.D.S.D.L.D."
+      performer: "Charlotte Jones"
+      person_id: "17320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anguish Howington, Jr.; Messenger"
+      performer: "Christopher Klein"
+      person_id: "18103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Sniper"
+      performer: "Robert Lydiard"
+      person_id: "94461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Commander-in-Chief; Brother Thomas; Mayor; Private Fairfax; Wounded French Soldier"
+      performer: "Paul Michael"
+      person_id: "87844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anguish Howington; Private Harwood"
+      performer: "Gordon Minard"
+      person_id: "41323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belgian Major-General; Captain; Corporal George; Dr. Frewd; Recruiting Sergeant; Wounded French Soldier"
+      performer: "Alexander Orfaly"
+      person_id: "2683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Priest; Brother William; Doctor; English Sergeant; French Major-General"
+      performer: "Norman Riggins"
+      person_id: "85479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Mahodan's Secretary; Dr. McBray; German Priest; Private Patrick O'Day; Scottish Colonel; Wounded French Soldier"
+      performer: "Wayne Sherwood"
+      person_id: "109622"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -179,6 +256,14 @@ people:
       role: "bookwriter/lyricist"
       name: "\"i\" Paul Green"
       person_id: "87648"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joseph Klein"
+      person_id: "59735"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Kurt Weill"
+      person_id: "64241"
     - department: "direction"
       role: "choreographer"
       name: "Bertram Ross"
@@ -187,10 +272,30 @@ people:
       role: "director"
       name: "José Quintero"
       person_id: "60421"
+    - department: "direction"
+      role: "Director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Bertram Ross"
+      person_id: "10090"
     - department: "design"
       role: "scenic designer"
       name: "Peter Harvey"
       person_id: "89213"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Harvey"
+      person_id: "89213"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
   producers:
     - role: "producer (in association with)"
       name: "Midge La Guardia"
@@ -201,8 +306,17 @@ people:
     - role: "producer"
       name: "Timothy Gray"
       person_id: "105059"
+    - role: "Producer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - role: "Producer"
+      name: "Timothy Gray"
+      person_id: "105059"
   crew:
     - role: "production stage manager"
+      name: "Jamie Howard"
+      person_id: "52347"
+    - role: "Production Stage Manager"
       name: "Jamie Howard"
       person_id: "52347"
   orchestra: []
@@ -239,7 +353,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -277,7 +390,8 @@ The musical was written and composed by …
 | Field | Value |
 | --- | --- |
 | Opened | 1971-04-11 |
-| Previewed from | — |
+| Previewed from | 1971-04-01 |
+| Previews | 10 |
 | Closed | 1971-04-11 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -293,12 +407,22 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Aggie Tompkins; Miss Newro; Sister from the O.D.S.D.L.D. | Charlotte Jones |
+| American Commander-in-Chief; Brother Thomas; Mayor; Private Fairfax; Wounded French Soldier | Paul Michael |
+| American Priest; Brother William; Doctor; English Sergeant; French Major-General | Norman Riggins |
 | Anguish Howington, Jr. | Christopher Klein |
+| Anguish Howington, Jr.; Messenger | Christopher Klein |
+| Anguish Howington; Private Harwood | Gordon Minard |
+| Belgian Major-General; Captain; Corporal George; Dr. Frewd; Recruiting Sergeant; Wounded French Soldier | Alexander Orfaly |
+| British Commander-in-Chief; Brother George; Lieutenant; Military Policeman; Orderly; Private Jessell; Private Svenson; Wounded French Soldier | Clay Johns |
 | Brother George | Clay Johns |
 | Capt. Valentine | Norman Chase |
 | Captain Valentine | Norman Michael Chase |
+| Chief of the Allied High Command; Dr. Mahodan; Grandpa Joe; Private Goldberger; Wounded French Soldier | James Billings |
+| Dr. Mahodan's Secretary; Dr. McBray; German Priest; Private Patrick O'Day; Scottish Colonel; Wounded French Soldier | Wayne Sherwood |
 | Dr. McBray/Pvt. O'Day/Scottish Col./German Priest/Secretary | Wayne Sherwood |
 | French Major-General | Norman Riggins |
+| French Nurse; Miz Smith | June Helmers |
 | Goddess of Liberty | Nadine Lewis |
 | Johnny Johnson | Ralph Williams |
 | Mayor | Paul Michael |
@@ -308,6 +432,7 @@ No pre-Broadway engagement recorded.
 | Miz Smith/French Nurse | June Helmen |
 | Photographer | Robert Lydiard |
 | Photographer/Sniper | Bob Lydiard |
+| Photographer; Sniper | Robert Lydiard |
 | Private Goldberger | James Billings |
 | Private Harwood | Gordon Minard |
 | Recruiting Sergeant | Alexander Orfaly |
@@ -319,10 +444,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Kurt Weill |
+| Musical Director | Joseph Klein |
 | bookwriter/lyricist | "i" Paul Green |
 | musical director | Joseph Klein |
 | orchestrator | Kurt Weill |
@@ -331,6 +462,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Bertram Ross |
+| Director | José Quintero |
 | choreographer | Bertram Ross |
 | director | José Quintero |
 
@@ -338,12 +471,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Fletcher |
+| Lighting Design | Roger Morgan |
+| Scenic Design | Peter Harvey |
 | scenic designer | Peter Harvey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Roggensack, Howard Atlee, Irene Gandy |
+| Producer | Robert Fletcher, Timothy Gray |
 | press representative | David Roggensack |
 | producer | Timothy Gray |
 | producer (in association with) | Midge La Guardia, Midge LaGuardia |
@@ -352,6 +490,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jamie Howard |
 | production stage manager | Jamie Howard |
 
 ## Orchestra
@@ -360,7 +499,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Paul Green |
+| Lyrics | Paul Green |
+| Music | Kurt Weill |
+| Produced in association with | Midge LaGuardia |
 
 ## Box Office
 
@@ -380,7 +524,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

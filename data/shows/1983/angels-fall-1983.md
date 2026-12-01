@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-01-18"
   opening: "1983-01-22"
   closing: "1983-03-13"
 counts:
-  previews: null
+  previews: 5
   performances: 57
   intermissions: 0
 runtime_minutes: null
@@ -80,8 +80,16 @@ people:
       role: "composer (incidental music)"
       name: "Norman L Berman"
       person_id: "85429"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Norman L Berman"
+      person_id: "85429"
     - department: "direction"
       role: "director"
+      name: "Marshall W Mason"
+      person_id: "75007"
+    - department: "direction"
+      role: "Director"
       name: "Marshall W Mason"
       person_id: "75007"
     - department: "design"
@@ -100,15 +108,56 @@ people:
       role: "sound designer"
       name: "Stewart Werner"
       person_id: "101766"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Design"
+      name: "Chuck London Media"
+      person_id: "pbp-chucklondonmedia"
+    - department: "design"
+      role: "Sound Design"
+      name: "Stewart Werner"
+      person_id: "101766"
   producers:
     - role: "producer"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
+      name: "The Circle Repertory Company"
+      person_id: "pbp-thecirclerepertorycompany"
+    - role: "Producer"
+      name: "Lucille Lortel"
+      person_id: "69913"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
     - role: "production stage manager"
       name: "Fred Reinglas"
       person_id: "36607"
     - role: "stage manager"
+      name: "Ginny Martino"
+      person_id: "40635"
+    - role: "Production Stage Manager"
+      name: "Fred Reinglas"
+      person_id: "36607"
+    - role: "Stage Manager"
       name: "Ginny Martino"
       person_id: "40635"
   orchestra: []
@@ -175,7 +224,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -212,7 +260,8 @@ Angels Fall is a play by Lanford Wilson. It premiered off-Broadway at the Circle
 | Field | Value |
 | --- | --- |
 | Opened | 1983-01-22 |
-| Previewed from | — |
+| Previewed from | 1983-01-18 |
+| Previews | 5 |
 | Closed | 1983-03-13 |
 | Performances | 57 |
 | Intermissions | 0 |
@@ -241,22 +290,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Norman L Berman |
 | composer (incidental music) | Norman L Berman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Marshall W Mason |
 | director | Marshall W Mason |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Dennis Parichy |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Chuck London Media, Stewart Werner |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Dennis Parichy |
 | scenic designer | John Lee Beatty |
@@ -266,6 +325,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| General Manager | Jay Kingwill, Leonard A Mulhern |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | Elliot Martin, Lucille Lortel, The Circle Repertory Company, The John F. Kennedy Center for the Performing Arts, The Shubert Organization |
 | advertising | Ash  LeDonne |
 | general manager | Leonard A Mulhern |
 | general press representative | Jeffrey Richards Associates |
@@ -275,6 +338,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Fred Reinglas |
+| Stage Manager | Ginny Martino |
 | production stage manager | Fred Reinglas |
 | stage manager | Ginny Martino |
 
@@ -284,7 +349,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Lanford Wilson |
 
 ## Box Office
 
@@ -314,7 +381,6 @@ All characters' future plans are put on hold, while they wait to learn whether t
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

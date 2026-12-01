@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-11-25"
   opening: "1978-12-14"
   closing: "1979-02-18"
 counts:
-  previews: null
+  previews: 21
   performances: 77
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1978-12-14"
       end: "1979-02-18"
@@ -156,12 +156,42 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Goatherd; Officer"
+      performer: "David Berman"
+      person_id: "21543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sulky Social Democrat"
+      performer: "John Carroll"
+      person_id: "57089"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Anne Whitefield"
+      performer: "Deena Dunagan"
+      person_id: "22788"
+      covers: null
+      start: null
+      end: null
+    - character: "John Tanner"
+      performer: "Jerry ver Dorn"
+      person_id: "55059"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical supervisor"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - department: "music"
+      role: "Musical Supervisor"
       name: "Earl Shendell"
       person_id: "26438"
     - department: "direction"
@@ -172,6 +202,14 @@ people:
       role: "director"
       name: "Stephen Porter"
       person_id: "101373"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Circle in the Square Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - department: "design"
       role: "lighting designer"
       name: "F Mitchell Dana"
@@ -184,15 +222,40 @@ people:
       role: "costume designer"
       name: "Zack Brown"
       person_id: "112489"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Costume Design"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Lighting Design"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
       name: "James Bernardi"
       person_id: "51218"
     - role: "stage manager"
+      name: "Rick Ralston"
+      person_id: "93351"
+    - role: "Production Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
+    - role: "Stage Manager"
       name: "Rick Ralston"
       person_id: "93351"
   orchestra: []
@@ -241,11 +304,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -271,7 +331,7 @@ sources:
 
 # Man and Superman
 
-*Revival play · opened 14 December 1978 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 14 December 1978 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -283,12 +343,13 @@ The play was staged with success on Broadway within months of the West End premi
 | Field | Value |
 | --- | --- |
 | Opened | 1978-12-14 |
-| Previewed from | — |
+| Previewed from | 1978-11-25 |
+| Previews | 21 |
 | Closed | 1979-02-18 |
 | Performances | 77 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -302,6 +363,7 @@ No pre-Broadway engagement recorded.
 | Anarchist | George Hall |
 | Anne Whitefield | Deena Dunagan |
 | Anne Whitefield | Ann Sachs |
+| Goatherd; Officer | David Berman |
 | Hector Malone, Jr. | Michael O'Hare |
 | Hector Malone, Sr. | Robert Nichols |
 | Henry Straker | Nicholas Woodeson |
@@ -314,6 +376,7 @@ No pre-Broadway engagement recorded.
 | Parlour Maid | Barbara Lester |
 | Roebuck Ramsden | Richard Woods |
 | Rowdy Social Democrat | James Storm |
+| Sulky Social Democrat | John Carroll |
 | Sulky Social Democrat | "iii" John Carroll |
 | Susan Ramsden | Bette Henritze |
 | Violet Robinson | Laurie Kennedy |
@@ -322,18 +385,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anne Whitefield | Deena Dunagan | Understudy/Swing |
+| John Tanner | Jerry ver Dorn | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Earl Shendell |
 | musical supervisor | Earl Shendell |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Circle in the Square Public Relations Director | Merle Debuskey |
+| Director | Stephen Porter |
 | circle in the square public relations director | Merle Debuskey |
 | director | Stephen Porter |
 
@@ -341,6 +414,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Zack Brown |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | F Mitchell Dana |
+| Scenic Design | Zack Brown |
 | costume designer | Zack Brown |
 | hair and wig designer | Paul Huntley |
 | lighting designer | F Mitchell Dana |
@@ -349,6 +426,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting Consultant | Lynn Kressel |
+| Company Manager | Janet Spencer |
+| Press Representative | David Roggensack |
+| Producer | Circle in the Square |
 | advertising | Ash  LeDonne |
 | casting consultant | Lynn Kressel |
 | company manager | Janet Spencer |
@@ -359,6 +441,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Bernardi |
+| Stage Manager | Rick Ralston |
 | production stage manager | James Bernardi |
 | stage manager | Rick Ralston |
 
@@ -370,6 +454,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 | production photographer | Martha Swope |
 
@@ -397,15 +483,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-05-18"
-  closing: null
+  closing: "1939-05-26"
 counts:
   previews: null
   performances: 7
@@ -22,14 +22,287 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1939-05-18"
-      end: null
+      end: "1939-05-26"
       note: null
   pre_broadway:
     flagged: false
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Morton"
+      performer: "James Chartrand"
+      person_id: "51326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jabez Stone"
+      performer: "John Gurney"
+      person_id: "57608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daniel Webster"
+      performer: "Lansing Hatfield"
+      person_id: "64605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Hale"
+      person_id: "92789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Justice Hathorne"
+      performer: "Clair Kramer"
+      person_id: "18313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon Girty"
+      performer: "Ernice Lawrence"
+      person_id: "31636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Butler"
+      performer: "Don Lee"
+      person_id: "24021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Stone"
+      performer: "Nancy McCord"
+      person_id: "83540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bettina Hall"
+      person_id: "10442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dale"
+      performer: "William Mende"
+      person_id: "111170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Scratch"
+      performer: "George Rasely"
+      person_id: "39294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dale"
+      performer: "Paul Roberts"
+      person_id: "87946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Philip"
+      performer: "Philip Whitfield"
+      person_id: "89873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juryman"
+      performer: "Jay Amiss"
+      person_id: "53233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Beulah Blake"
+      person_id: "10889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juryman"
+      performer: "Frank Chamberlain"
+      person_id: "pbp-frankchamberlain"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Angela Chope"
+      person_id: "4946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Man"
+      performer: "Lee Couch"
+      person_id: "65589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frances Earnest"
+      person_id: "34608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Essig"
+      person_id: "25065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juryman"
+      performer: "James Gillis"
+      person_id: "51564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Geraldine Hamilton"
+      person_id: "39985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cathryn Harvey"
+      person_id: "15508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juryman"
+      performer: "Karl Holly"
+      person_id: "61895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Janet Joyce"
+      person_id: "pbp-janetjoyce"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "School Teacher"
+      performer: "Telete Lester"
+      person_id: "103381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ross Lockwood"
+      person_id: "96403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk of the Court"
+      performer: "Edward Marshall"
+      person_id: "28115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen Mastelle"
+      person_id: "pbp-helenmastelle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eunice Northrup"
+      person_id: "32552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen Oliver"
+      person_id: "45503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Fannie Shiff"
+      person_id: "pbp-fannieshiff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teach"
+      performer: "Larry Siegle"
+      person_id: "64798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juryman"
+      performer: "Alan Stewart"
+      person_id: "pbp-alanstewart"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Fiddler"
+      performer: "Fred Stewart"
+      person_id: "36652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Woman"
+      performer: "Alice Tobin"
+      person_id: "3481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elinor Waldron"
+      person_id: "pbp-elinorwaldron"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jean Watson"
+      person_id: "53798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marjorie Williamson"
+      person_id: "74521"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -42,7 +315,44 @@ people:
       role: "bookwriter/lyricist"
       name: "Stephen Vincent Benet"
       person_id: "101426"
-  producers: []
+    - department: "music"
+      role: "Musical Director"
+      name: "Lee Pattison"
+      person_id: "65701"
+    - department: "music"
+      role: "Musical Director"
+      name: "Fritz Reiner"
+      person_id: "pbp-fritzreiner"
+    - department: "music"
+      role: "Choral Director"
+      name: "May Valentine"
+      person_id: "pbp-mayvalentine"
+    - department: "direction"
+      role: "Staging"
+      name: "John Houseman"
+      person_id: "57753"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Eugene Loring"
+      person_id: "32387"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+  producers:
+    - role: "Producer"
+      name: "American Lyric Theatre"
+      person_id: "pbp-americanlyrictheatre"
+    - role: "Associated Producer"
+      name: "The League of Composers"
+      person_id: "pbp-theleagueofcomposers"
+    - role: "Associate Producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
   crew: []
   orchestra: []
   replacements: []
@@ -75,14 +385,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -111,12 +418,13 @@ sources:
 | --- | --- |
 | Opened | 1939-05-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-05-26 |
 | Performances | 7 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -124,30 +432,88 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| A Fiddler | Fred Stewart |
+| Clerk of the Court | Edward Marshall |
+| Dale | William Mende |
+| Dale | Paul Roberts |
+| Daniel Webster | Lansing Hatfield |
+| Ensemble | Beulah Blake |
+| Ensemble | Cathryn Harvey |
+| Ensemble | Dorothy Essig |
+| Ensemble | Eunice Northrup |
+| Ensemble | Frances Earnest |
+| Ensemble | Geraldine Hamilton |
+| Ensemble | Helen Oliver |
+| Ensemble | Angela Chope |
+| Ensemble | Jean Watson |
+| Ensemble | Marjorie Williamson |
+| Ensemble | Ross Lockwood |
+| Ensemble | Elinor Waldron |
+| Ensemble | Fannie Shiff |
+| Ensemble | Helen Mastelle |
+| Ensemble | Janet Joyce |
+| Jabez Stone | John Gurney |
+| Juryman | James Gillis |
+| Juryman | Jay Amiss |
+| Juryman | Karl Holly |
+| Juryman | Alan Stewart |
+| Juryman | Frank Chamberlain |
+| Justice Hathorne | Clair Kramer |
+| King Philip | Philip Whitfield |
+| Mary Stone | Nancy McCord |
+| Morton | James Chartrand |
+| Mr. Scratch | George Rasely |
+| Old Man | Lee Couch |
+| Old Woman | Alice Tobin |
+| School Teacher | Telete Lester |
+| Simon Girty | Ernice Lawrence |
+| Teach | Larry Siegle |
+| Unnamed role | Bettina Hall |
+| Unnamed role | Richard Hale |
+| Walter Butler | Don Lee |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | May Valentine |
+| Musical Director | Fritz Reiner, Lee Pattison |
 | bookwriter/lyricist | Stephen Vincent Benet |
 | composer | Douglas Moore |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Eugene Loring |
+| Staging | John Houseman |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Lighting Design | Robert Edmond Jones |
+| Scenic Design | Robert Edmond Jones |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Producer | Richard Aldrich |
+| Associated Producer | The League of Composers |
+| Producer | American Lyric Theatre |
 
 ## Stage Crew
 
@@ -159,7 +525,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Douglas Moore, Stephen Vincent Benet |
 
 ## Box Office
 
@@ -179,9 +547,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -191,7 +557,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

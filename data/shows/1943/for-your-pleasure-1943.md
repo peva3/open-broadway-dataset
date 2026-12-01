@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Golden Gate Quartet"
+      person_id: "pbp-goldengatequartet"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,8 +108,15 @@ people:
       role: "director"
       name: "Frank Veloz"
       person_id: "36040"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Veloz"
+      person_id: "36040"
   producers:
     - role: "producer"
+      name: "George M Gatts"
+      person_id: "39067"
+    - role: "Producer"
       name: "George M Gatts"
       person_id: "39067"
   crew: []
@@ -179,6 +193,7 @@ The album was commercially more successful than their debut, peaking at number f
 | --- | --- |
 | Opened | 1943-02-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-02-13 |
 | Performances | 11 |
 | Intermissions | 0 |
@@ -203,12 +218,17 @@ No pre-Broadway engagement recorded.
 | Performer | Golden Gate Quartette |
 | Performer | Jerry Shelton |
 | Performer | Lee Reiser |
+| Performer | Golden Gate Quartet |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -218,6 +238,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Veloz |
 | director | Frank Veloz |
 
 ## Design
@@ -228,6 +249,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George M Gatts |
 | producer | George M Gatts |
 
 ## Stage Crew

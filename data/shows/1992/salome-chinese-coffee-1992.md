@@ -72,6 +72,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -101,6 +102,7 @@ sources:
 | --- | --- |
 | Opened | 1992-06-24 |
 | Previewed from | 1992-05-25 |
+| Previews | unknown |
 | Closed | 1992-08-01 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -119,6 +121,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -169,6 +175,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

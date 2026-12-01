@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-04-30"
   opening: "1964-05-13"
   closing: "1964-05-13"
 counts:
-  previews: null
+  previews: 14
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -86,7 +86,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Georgia; Penny"
+      performer: "Lynne Charnay"
+      person_id: "70490"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry; Jim"
+      performer: "John Garner"
+      person_id: "57528"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,12 +106,23 @@ people:
       role: "director"
       name: "Alexander Doré"
       person_id: "2610"
+    - department: "direction"
+      role: "Director"
+      name: "Alexander Doré"
+      person_id: "2610"
     - department: "design"
       role: "scenic designer"
       name: "Donald F Jensen"
       person_id: "24236"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald F Jensen"
+      person_id: "24236"
   producers:
     - role: "producer"
+      name: "Cornelius Productions"
+      person_id: "19826"
+    - role: "Producer"
       name: "Cornelius Productions"
       person_id: "19826"
   crew:
@@ -109,6 +132,12 @@ people:
     - role: "production stage manager"
       name: "Joseph Olney"
       person_id: "59894"
+    - role: "Production Stage Manager"
+      name: "Joseph Olney"
+      person_id: "59894"
+    - role: "Stage Manager"
+      name: "John Garner"
+      person_id: "57528"
   orchestra: []
   replacements: []
 box_office:
@@ -140,12 +169,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -171,7 +197,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1964-05-13 |
-| Previewed from | — |
+| Previewed from | 1964-04-30 |
+| Previews | 14 |
 | Closed | 1964-05-13 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -200,7 +227,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Georgia; Penny | Lynne Charnay | Understudy/Swing |
+| Harry; Jim | John Garner | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -210,18 +244,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alexander Doré |
 | director | Alexander Doré |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald F Jensen |
 | scenic designer | Donald F Jensen |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Lipsky, Lawrence Witchel, Ted Goldsmith |
+| Producer | Cornelius Productions |
 | press representative | Lawrence Witchel |
 | producer | Cornelius Productions |
 
@@ -229,6 +267,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Joseph Olney |
+| Stage Manager | John Garner |
 | production stage manager | Joseph Olney |
 | stage manager | John Garner |
 
@@ -240,6 +280,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the Hungarian play <i>A Nadrag</i> by | Ferenc Dunai |
+| Writer | Louis S Bardoly |
 | playwright | Louis S Bardoly |
 
 ## Box Office
@@ -260,8 +302,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -269,7 +309,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

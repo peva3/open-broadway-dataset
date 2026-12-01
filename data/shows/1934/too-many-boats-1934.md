@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-09-11"
-  closing: null
+  closing: "1934-09-30"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Playhouse Theatre"
       city: "New York"
       start: "1934-09-11"
-      end: null
+      end: "1934-09-30"
       note: null
   pre_broadway:
     flagged: false
@@ -338,6 +338,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Private Joe Grey"
+      performer: "John Davis"
+      person_id: "57237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Col. Mathewson"
+      performer: "Charles Rann Kennedy"
+      person_id: "16879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Grumbly"
+      performer: "Hayes Prior"
+      person_id: "44684"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -346,11 +367,22 @@ people:
       role: "director (staging)"
       name: "William A Brady"
       person_id: "110147"
+    - department: "direction"
+      role: "Staging"
+      name: "William A Brady"
+      person_id: "110147"
     - department: "design"
       role: "scenic designer"
       name: "Robert Barnhart"
       person_id: "93741"
-  producers: []
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Barnhart"
+      person_id: "93741"
+  producers:
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
   crew: []
   orchestra: []
   replacements: []
@@ -387,7 +419,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -417,12 +448,13 @@ sources:
 | --- | --- |
 | Opened | 1934-09-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-09-30 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Playhouse Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -448,6 +480,7 @@ No pre-Broadway engagement recorded.
 | Lieutenant Willard | Eric Mansfield |
 | Lt. Col. Decker | Brandon Peters |
 | Lt. Col. Mathewson | Charles Kennedy |
+| Lt. Col. Mathewson | Charles Rann Kennedy |
 | Major Hunt | Henry Whittemore |
 | Major Von Kurtz | Horace Braham |
 | Mrs. Hart | Ruth Gates |
@@ -459,10 +492,12 @@ No pre-Broadway engagement recorded.
 | Private Franklin | Earl Goff |
 | Private Franklin Southern | Arnie Howard |
 | Private George Acorne | Ernest Evans |
+| Private Grumbly | Hayes Prior |
 | Private Grumby | Hayes Prior |
 | Private Isiah Crowle | Mack McCoy |
 | Private Jeff Wendel | Joseph Tiggs |
 | Private Jeff Woodbury | Joseph Martin |
+| Private Joe Grey | John Davis |
 | Private Joe Grey | John Davis |
 | Private Joe Tompkins | Louis Teague |
 | Private John Smith | John Ferguson |
@@ -483,6 +518,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -491,17 +530,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William A Brady |
 | director (staging) | William A Brady |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Robert Barnhart |
 | scenic designer | Robert Barnhart |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | William A Brady |
 
 ## Stage Crew
 
@@ -515,6 +558,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On The Novel By | Charles L. Clifford |
+| Writer | Owen Davis |
 | playwright | Owen Davis |
 
 ## Box Office
@@ -535,7 +580,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-10-14"
-  closing: null
+  closing: "1935-10-31"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1935-10-14"
-      end: null
+      end: "1935-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Angelo Spinelli"
+      performer: "Carlos Conte"
+      person_id: "14501"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,12 +150,23 @@ people:
       role: "director (staging)"
       name: "Priestly Morrison"
       person_id: "90400"
+    - department: "direction"
+      role: "Staging"
+      name: "Priestly Morrison"
+      person_id: "90400"
     - department: "design"
       role: "scenic designer"
       name: "Philip Gelb"
       person_id: "89721"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Philip Gelb"
+      person_id: "89721"
   producers:
     - role: "producer"
+      name: "Elizabeth Miele"
+      person_id: "29678"
+    - role: "Producer"
       name: "Elizabeth Miele"
       person_id: "29678"
   crew: []
@@ -187,7 +205,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -217,12 +234,13 @@ sources:
 | --- | --- |
 | Opened | 1935-10-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-10-31 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -234,6 +252,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Waiter | Paul Foley |
 | Angelo Spinelli | Carlo Conti |
+| Angelo Spinelli | Carlos Conte |
 | Dan Thompson | Howard St John |
 | Gloria Kendall | Ruth Matteson |
 | Grace Lindley | Lucia Laska |
@@ -254,6 +273,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -262,18 +285,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Priestly Morrison |
 | director (staging) | Priestly Morrison |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Philip Gelb |
 | scenic designer | Philip Gelb |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Elizabeth Miele |
 | producer | Elizabeth Miele |
 
 ## Stage Crew
@@ -288,6 +314,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Austin |
 | playwright | George Austin |
 
 ## Box Office
@@ -308,7 +335,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

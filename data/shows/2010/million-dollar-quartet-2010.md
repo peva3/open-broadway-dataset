@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-03-13"
   opening: "2010-04-11"
   closing: "2011-06-12"
 counts:
@@ -114,7 +114,94 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "David Abeles"
+      person_id: "21472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jared Mason"
+      person_id: "pbp-jaredmason"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl Perkins"
+      performer: "Robert Britton Lyons"
+      person_id: "pbp-robertbrittonlyons"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Erik Hayden"
+      person_id: "31341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Britton Lyons"
+      person_id: "pbp-robertbrittonlyons"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Victoria Matlock"
+      person_id: "107300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Stanley"
+      person_id: "29758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Moye"
+      person_id: "51948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hunter Foster"
+      person_id: "47803"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Johnny Cash"
+      performer: "Christopher Ryan Grant"
+      person_id: "18145"
+      covers: null
+      start: null
+      end: null
+    - character: "Carl Perkins; Elvis Presley"
+      performer: "Erik Hayden"
+      person_id: "31341"
+      covers: null
+      start: null
+      end: null
+    - character: "Carl Perkins; Jerry Lee Lewis"
+      performer: "Jared Mason"
+      person_id: "pbp-jaredmason"
+      covers: null
+      start: null
+      end: null
+    - character: "Dyanne"
+      performer: "Victoria Matlock"
+      person_id: "107300"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -126,6 +213,10 @@ people:
       role: "music arranger (additional arrangements)"
       name: "Levi Kreis"
       person_id: "66913"
+    - department: "music"
+      role: "Associate Music Supervisor"
+      name: "August Eriksmoen"
+      person_id: "7666"
     - department: "direction"
       role: "director of marketing"
       name: "Carol Chiavetta"
@@ -142,6 +233,18 @@ people:
       role: "director (original)"
       name: "Floyd Mutrux"
       person_id: "34392"
+    - department: "direction"
+      role: "Director"
+      name: "Eric Schaeffer"
+      person_id: "31244"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "David Ruttura"
+      person_id: "22229"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Carol Chiavetta"
+      person_id: "14690"
     - department: "design"
       role: "assistant lighting designer"
       name: "Amanda Zieve"
@@ -178,6 +281,46 @@ people:
       role: "hair and wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Moria Clinton"
+      person_id: "81821"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Sean Beach"
+      person_id: "99115"
   producers:
     - role: "producer (original)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -188,6 +331,33 @@ people:
     - role: "producer"
       name: "Relevant Theatricals"
       person_id: "92096"
+    - role: "Producer"
+      name: "Relevant Theatricals"
+      person_id: "92096"
+    - role: "Producer"
+      name: "John Cossette Productions"
+      person_id: "pbp-johncossetteproductions"
+    - role: "Producer"
+      name: "American Pop Anthology"
+      person_id: "4301"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Associate Producer for Broadway Across America"
+      name: "Jennifer Costello"
+      person_id: "54511"
+    - role: "Associate Producer for Broadway Across America"
+      name: "Sara Skolnick"
+      person_id: "98666"
+    - role: "UK Consulting Producers"
+      name: "Michael McCabeJoseph Smith"
+      person_id: "78955"
+    - role: "Japan Consulting Producer"
+      name: "TBS Services, Inc."
+      person_id: "pbp-tbsservicesinc"
   crew:
     - role: "assistant stage manager"
       name: "Carolyn Kelson"
@@ -198,12 +368,61 @@ people:
     - role: "production stage manager"
       name: "Robert Witherow"
       person_id: "95008"
+    - role: "Production Stage Manager"
+      name: "Robert Witherow"
+      person_id: "95008"
+    - role: "Assistant Stage Manager"
+      name: "Carolyn Kelson"
+      person_id: "15026"
+    - role: "Assistant Stage Manager"
+      name: "Erik Hayden"
+      person_id: "31341"
   orchestra:
     - instrument: "bass"
       performer: "Lee Rocker"
       person_id: "65715"
       chair: null
-  replacements: []
+    - instrument: "Bass"
+      performer: "Corey Kaiser"
+      person_id: "pbp-coreykaiser"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Dan Mills"
+      person_id: "pbp-danmills"
+      character: "Carl Perkins"
+    - role: "Replacement Performer"
+      name: "Nicolette Hart"
+      person_id: "84802"
+      character: "Dyanne"
+    - role: "Replacement Performer"
+      name: "Steve Benoit"
+      person_id: "pbp-stevebenoit"
+      character: "Elvis Presley"
+    - role: "Replacement Performer"
+      name: "Billy Woodward"
+      person_id: "pbp-billywoodward"
+      character: "Elvis Presley; Johnny Cash"
+    - role: "Replacement Performer"
+      name: "David Abeles"
+      person_id: "21472"
+      character: "Jerry Lee Lewis"
+    - role: "Replacement Performer"
+      name: "James Scheider"
+      person_id: "52134"
+      character: "Jerry Lee Lewis"
+    - role: "Replacement Performer"
+      name: "Randy Redd"
+      person_id: "91389"
+      character: "Jerry Lee Lewis"
+    - role: "Replacement Performer"
+      name: "Christopher Ryan Grant"
+      person_id: "18145"
+      character: "Sam Phillips"
+    - role: "Replacement Performer"
+      name: "James Moye"
+      person_id: "51948"
+      character: "Sam Phillips"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-03-14"
@@ -607,11 +826,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -648,7 +865,8 @@ Million Dollar Quartet is a jukebox musical with a book by Colin Escott and Floy
 | Field | Value |
 | --- | --- |
 | Opened | 2010-04-11 |
-| Previewed from | — |
+| Previewed from | 2010-03-13 |
+| Previews | unknown |
 | Closed | 2011-06-12 |
 | Performances | 489 |
 | Intermissions | 0 |
@@ -667,6 +885,7 @@ No pre-Broadway engagement recorded.
 | Carl Perkins | Erik Hayden |
 | Carl Perkins | "i" Jared Mason |
 | Carl Perkins | Rob Lyons |
+| Carl Perkins | Robert Britton Lyons |
 | Dyanne | Victoria Matlock |
 | Dyanne | Elizabeth Stanley |
 | Elvis Presley | Eddie Clendening |
@@ -676,17 +895,45 @@ No pre-Broadway engagement recorded.
 | Johnny Cash | Lance Guest |
 | Sam Phillips | Hunter Foster |
 | Sam Phillips | James Moye |
+| Unnamed role | Victoria Matlock |
+| Unnamed role | David Abeles |
+| Unnamed role | Elizabeth Stanley |
+| Unnamed role | Erik Hayden |
+| Unnamed role | Hunter Foster |
+| Unnamed role | James Moye |
+| Unnamed role | Jared Mason |
+| Unnamed role | Robert Britton Lyons |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carl Perkins; Elvis Presley | Erik Hayden | Understudy/Swing |
+| Carl Perkins; Jerry Lee Lewis | Jared Mason | Understudy/Swing |
+| Dyanne | Victoria Matlock | Understudy/Swing |
+| Johnny Cash | Christopher Ryan Grant | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carl Perkins | Dan Mills | Replacement Performer |
+| Dyanne | Nicolette Hart | Replacement Performer |
+| Elvis Presley | Steve Benoit | Replacement Performer |
+| Elvis Presley; Johnny Cash | Billy Woodward | Replacement Performer |
+| Jerry Lee Lewis | David Abeles | Replacement Performer |
+| Jerry Lee Lewis | James Scheider | Replacement Performer |
+| Jerry Lee Lewis | Randy Redd | Replacement Performer |
+| Sam Phillips | Christopher Ryan Grant | Replacement Performer |
+| Sam Phillips | James Moye | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Music Supervisor | August Eriksmoen |
 | music arranger (additional arrangements) | Levi Kreis |
 | musical supervisor | Chuck Mead |
 
@@ -694,6 +941,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | David Ruttura |
+| Director | Eric Schaeffer |
+| Marketing Director | Carol Chiavetta |
 | assistant director | David Ruttura |
 | director | Eric Schaeffer |
 | director (original) | Floyd Mutrux |
@@ -703,6 +953,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Amanda Zieve, Sean Beach |
+| Associate Costume Designer | Moria Clinton |
+| Associate Lighting Designer | Ryan O'Gara |
+| Associate Set Designer | Shoko Kambara |
+| Costume Design | Jane Greenwood |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Howell Binkley |
+| Scenic Design | Derek McLane |
+| Sound Design | Kai Harada |
 | assistant lighting designer | Amanda Zieve |
 | associate costume designer | Moria Clinton |
 | associate lighting designer | Ryan O'Gara |
@@ -717,6 +976,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer for Broadway Across America | Jennifer Costello, Sara Skolnick |
+| Casting | Telsey + Company |
+| Company Manager | Jolie Gabler |
+| General Press Representative | Aperture Public Relations |
+| Japan Consulting Producer | TBS Services, Inc. |
+| Marketing | Allied Live |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Amy Kass |
+| Producer | American Pop Anthology, Broadway+Across+America, James L Nederlander, John Cossette Productions, Relevant Theatricals |
+| UK Consulting Producers | Michael McCabeJoseph Smith |
 | advertising | Inc. Spotco |
 | casting | Telsey + Company |
 | company manager | Jolie Gabler |
@@ -731,6 +1000,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Carolyn Kelson, Erik Hayden |
+| Production Stage Manager | Robert Witherow |
 | assistant stage manager | Carolyn Kelson |
 | production manager | Juniper Street Productions |
 | production stage manager | Robert Witherow |
@@ -739,12 +1010,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Corey Kaiser |
 | bass | Lee Rocker |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | Levi Kreis |
+| Co-Author | Colin Escott, Floyd Mutrux |
+| Developed and Produced at | Village Theatre |
+| Drummer | Larry Lelli |
+| General Management | Alan Wasser, Allan Williams |
+| Inspired by | Carl Perkins, Elvis Presley, Jerry Lee Lewis, Johnny Cash |
+| Music Contractor | Michael Keller |
+| Musical Arrangements and Supervision | Chuck Mead |
+| Original Concept | Floyd Mutrux |
+| Original Direction | Floyd Mutrux |
+| Original Presenter | Seaside Music Theater |
+| Photographer | Joan Marcus |
+| Production Management | Juniper Street Productions |
 | bookwriter | Floyd Mutrux |
 | drummer | Larry Lelli |
 | moving light programmer | David Arch |
@@ -794,12 +1079,9 @@ At the end of the show, the traditional announcement is made that "Elvis has lef
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

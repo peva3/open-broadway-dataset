@@ -317,6 +317,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Signior Benedick of Padua"
+      performer: "John Gielgud"
+      person_id: "100351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger; Verges"
+      performer: "Donald Moffat"
+      person_id: "24336"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -325,10 +339,18 @@ people:
       role: "composer (incidental music)"
       name: "Leslie Bridgewater"
       person_id: "66658"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Leslie Bridgewater"
+      person_id: "66658"
     - department: "direction"
       role: "director"
       name: "John Gielgud"
       person_id: "57551"
+    - department: "direction"
+      role: "Director"
+      name: "John Gielgud"
+      person_id: "100351"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -336,6 +358,9 @@ people:
     - role: "producer (by arrangement with)"
       name: "The Producers Theatre"
       person_id: "103880"
+    - role: "Producer"
+      name: "The Cambridge Drama Festival"
+      person_id: "pbp-thecambridgedramafestival"
   crew:
     - role: "assistant stage manager"
       name: "Howard Fischer"
@@ -343,6 +368,12 @@ people:
     - role: "production stage manager"
       name: "Keene Curtis"
       person_id: "62943"
+    - role: "Production Stage Manager"
+      name: "Keene Curtis"
+      person_id: "62943"
+    - role: "Assistant Stage Manager"
+      name: "Howard Fischer"
+      person_id: "47406"
   orchestra: []
   replacements: []
 box_office:
@@ -433,6 +464,7 @@ Through "noting" (sounding like "nothing" and meaning gossip, rumour, overhearin
 | --- | --- |
 | Opened | 1959-09-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-11-07 |
 | Performances | 58 |
 | Intermissions | 0 |
@@ -476,6 +508,7 @@ No pre-Broadway engagement recorded.
 | Lord | Martin Herschberg |
 | Lord | Neil Vipond |
 | Margaret | Betsy von Furstenberg |
+| Messenger; Verges | Donald Moffat |
 | Page | DF Gilliam |
 | Page | Edward Moor |
 | Page | John Valva |
@@ -484,6 +517,7 @@ No pre-Broadway engagement recorded.
 | Page | Ralph Williams |
 | Second Watch | Graham Jarvis |
 | Sexton | Barry Macollum |
+| Signior Benedick of Padua | John Gielgud |
 | Signior Benedick of Padua | John Gielgud |
 | Ursula | Nancy Marchand |
 | Verges | Donald Moffat |
@@ -496,16 +530,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Leslie Bridgewater |
 | composer (incidental music) | Leslie Bridgewater |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | John Gielgud |
 | director | John Gielgud |
 
 ## Design
@@ -516,6 +556,14 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Associate Press Representative | Lila Glaser King |
+| Business Manager for The Cambridge Drama Festival | Morton Gottlieb |
+| Casting | Terry Fay |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Barry Hyams |
+| Press Secretary | Edith L. Kean |
+| Producer | The Cambridge Drama Festival |
 | advertising | Lawrence Weiner And Associates |
 | associate press representative | Lila Glaser |
 | casting | Terry Fay |
@@ -528,6 +576,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Howard Fischer |
+| Production Stage Manager | Keene Curtis |
 | assistant stage manager | Howard Fischer |
 | production stage manager | Keene Curtis |
 
@@ -539,6 +589,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Supervision for The Cambridge Drama Festival | Michael Wager |
+| Costumes executed by | Ray Diffen |
+| Costumes from the designs of | Mariano Andreu |
+| Dances by | Pauline Grant |
+| Playwright | William Shakespeare |
+| Produced by Arrangement with | The Producers Theatre |
+| Scenery from the designs of | Mariano Andreu |
+| Supervision and lighting | Paul Morrison |
+| This production first produced during the 1949 season at | Shakespeare Memorial Theatre |
 | playwright | William Shakespeare |
 | production assistant | Malcolm Wells |
 

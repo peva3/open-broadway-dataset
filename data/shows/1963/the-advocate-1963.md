@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1963-10-14"
       end: "1963-10-19"
@@ -184,12 +184,75 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "A Secretary; Assistant Warden; Sergeant-At-Arms"
+      performer: "Alan Ansara"
+      person_id: "1748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Riordan"
+      performer: "John Crowley"
+      person_id: "57191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Court Clerk; Al Tuttle"
+      performer: "Stuart Germain"
+      person_id: "101829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector Matthews; The Warden"
+      performer: "Leslie Litomy"
+      person_id: "66720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Guard; Samuel Carter"
+      performer: "Ernest Stone"
+      person_id: "31587"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Warren Curtis"
+      performer: "Charles Baxter"
+      person_id: "15961"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosa Sacco"
+      performer: "Lynn Brinker"
+      person_id: "70413"
+      covers: null
+      start: null
+      end: null
+    - character: "Ed Hughes"
+      performer: "Conrad Bromberg"
+      person_id: "19493"
+      covers: null
+      start: null
+      end: null
+    - character: "Giovanni Bertelli"
+      performer: "Wilson Brooks"
+      person_id: "111876"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Howard Da Silva"
+      person_id: "47388"
+    - department: "direction"
+      role: "Director"
       name: "Howard Da Silva"
       person_id: "47388"
     - department: "design"
@@ -200,8 +263,26 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "J Michael Travis"
+      person_id: "49640"
   producers:
     - role: "producer"
+      name: "William Hammerstein"
+      person_id: "110796"
+    - role: "Producer"
+      name: "Michael Ellis"
+      person_id: "78632"
+    - role: "Producer"
       name: "William Hammerstein"
       person_id: "110796"
   crew:
@@ -211,6 +292,12 @@ people:
     - role: "production stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
+    - role: "Production Stage Manager"
+      name: "Leonard Patrick"
+      person_id: "66432"
+    - role: "Stage Manager"
+      name: "Bernard Pollock"
+      person_id: "9667"
   orchestra: []
   replacements: []
 box_office:
@@ -242,12 +329,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -266,7 +351,7 @@ sources:
 
 # The Advocate
 
-*Original play · opened 14 October 1963 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 14 October 1963 at the ANTA Theatre, New York*
 
 ## Run
 
@@ -274,11 +359,12 @@ sources:
 | --- | --- |
 | Opened | 1963-10-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-10-19 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -290,11 +376,15 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Court Clerk | Stuart Germain |
+| A Court Clerk; Al Tuttle | Stuart Germain |
 | A Guard | Walter P Brown |
 | A Guard | Ernest Stone |
+| A Guard; Samuel Carter | Ernest Stone |
+| A Secretary; Assistant Warden; Sergeant-At-Arms | Alan Ansara |
 | Adam Schuylar | Wilson Brooks |
 | Arthur Burns | John Cecil Holm |
 | Bartolomeo Vanzetti | Dino Fazio |
+| Captain Riordan | John Crowley |
 | Captain Riordan | "ii" John Crowley |
 | Celestino Madeiros | Conrad Bromberg |
 | Charles Sherman | Rufus Smith |
@@ -303,6 +393,7 @@ No pre-Broadway engagement recorded.
 | George Schreiber | Charles Baxter |
 | Giovanni Bertelli | Paul Stevens |
 | Inspector Matthews | Leslie Litomy |
+| Inspector Matthews; The Warden | Leslie Litomy |
 | Judge Ballantine | Joseph Warren |
 | Miss Evans | Lynn Brinker |
 | Nicola Sacco | Dolph Sweet |
@@ -316,7 +407,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ed Hughes | Conrad Bromberg | Understudy/Swing |
+| Giovanni Bertelli | Wilson Brooks | Understudy/Swing |
+| Rosa Sacco | Lynn Brinker | Understudy/Swing |
+| Warren Curtis | Charles Baxter | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -326,12 +426,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Howard Da Silva |
 | director | Howard Da Silva |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | J Michael Travis |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | J Michael Travis |
 | scenic designer | Ralph Alswang |
 
@@ -339,6 +443,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Abner D Klipstein |
+| Producer | Michael Ellis, William Hammerstein |
 | press representative | Abner D Klipstein |
 | producer | William Hammerstein |
 
@@ -346,6 +452,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Leonard Patrick |
+| Stage Manager | Bernard Pollock |
 | production stage manager | Leonard Patrick |
 | stage manager | Bernard Pollock |
 
@@ -357,6 +465,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Robert Noah |
 | playwright | Robert Noah |
 
 ## Box Office
@@ -378,7 +487,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -386,7 +494,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

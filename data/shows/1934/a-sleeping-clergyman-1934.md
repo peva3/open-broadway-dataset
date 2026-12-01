@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-10-08"
-  closing: null
+  closing: "1934-11-10"
 counts:
   previews: null
   performances: 40
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1934-10-08"
-      end: null
+      end: "1934-11-10"
       note: null
   pre_broadway:
     flagged: false
@@ -198,6 +198,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Charles Cameron, the first; Charles Cameron, the second"
+      performer: "Glenn Anders"
+      person_id: "40949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harriet Marshall; Hope Cameron; Wilhelmina Cameron"
+      performer: "Ruth Gordon"
+      person_id: "97178"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,14 +220,25 @@ people:
       role: "director (staging)"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Staging"
+      name: "Philip Moeller"
+      person_id: "89798"
     - department: "design"
       role: "scenic designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Scenic Design"
       name: "Lee Simonson"
       person_id: "65733"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -249,7 +274,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -287,12 +311,13 @@ A Sleeping Clergyman is a 1933 play in Two Acts by James Bridie. Directed by H. 
 | --- | --- |
 | Opened | 1934-10-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-11-10 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -308,6 +333,7 @@ No pre-Broadway engagement recorded.
 | A Sergeant | Walter Lawrence |
 | A Sleeping Clergyman | Frank Kingdon |
 | Aunt Walker | Alice John |
+| Charles Cameron, the first; Charles Cameron, the second | Glenn Anders |
 | Charles Cameron, the second | Glenn Anders |
 | Cousin Minnie | Gertrude Flynn |
 | Donovan | J Malcolm Dunn |
@@ -320,6 +346,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | John Taylor |
 | Ensemble | Phoebe Gilbert |
 | Harriet Marshall | Ruth Gordon |
+| Harriet Marshall; Hope Cameron; Wilhelmina Cameron | Ruth Gordon |
 | John Hannah | Theodore Newton |
 | Lady Katherine Helliwell | Florence Britton |
 | Lady Todd Walker | Charlotte Walker |
@@ -333,6 +360,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -341,18 +372,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Philip Moeller |
 | director (staging) | Philip Moeller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -367,6 +401,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James Bridie |
 | playwright | James Bridie |
 
 ## Box Office
@@ -387,7 +422,6 @@ Hereditary evil runs through three generations of a medical family, in the 'conf
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -45,12 +45,22 @@ people:
       role: "musical director"
       name: "Gerald Cook"
       person_id: "39856"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gerald Cook"
+      person_id: "39856"
   producers:
     - role: "producer"
       name: "Libby Holman"
       person_id: "67146"
+    - role: "Producer"
+      name: "Libby Holman"
+      person_id: "67146"
   crew:
     - role: "production manager"
+      name: "Walter Williams"
+      person_id: "109368"
+    - role: "Production Manager"
       name: "Walter Williams"
       person_id: "109368"
   orchestra: []
@@ -116,6 +126,7 @@ sources:
 | --- | --- |
 | Opened | 1954-10-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-10-16 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -139,10 +150,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Gerald Cook |
 | musical director | Gerald Cook |
 
 ## Direction and Choreography
@@ -157,12 +173,14 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Libby Holman |
 | producer | Libby Holman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Walter Williams |
 | production manager | Walter Williams |
 
 ## Orchestra
@@ -171,7 +189,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Miss Holman's gown for Act I | Mainbocher |
+| Miss Holman's gown for Act II | Frank Stanley |
 
 ## Box Office
 

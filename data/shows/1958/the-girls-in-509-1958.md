@@ -107,12 +107,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pusey"
+      performer: "King Donovan"
+      person_id: "pbp-kingdonovan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis X. Nella; Winthrop Allen"
+      performer: "Robert Emhardt"
+      person_id: "94055"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Bretaigne Windust"
+      person_id: "12773"
+    - department: "direction"
+      role: "Staging"
       name: "Bretaigne Windust"
       person_id: "12773"
     - department: "design"
@@ -123,12 +141,33 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
   crew:
     - role: "stage manager"
+      name: "Arthur Marlowe"
+      person_id: "7171"
+    - role: "Production Stage Manager"
+      name: "William Chambers"
+      person_id: "110378"
+    - role: "Stage Manager"
       name: "Arthur Marlowe"
       person_id: "7171"
   orchestra: []
@@ -194,6 +233,7 @@ sources:
 | --- | --- |
 | Opened | 1958-10-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-01-24 |
 | Performances | 117 |
 | Intermissions | 0 |
@@ -212,11 +252,13 @@ No pre-Broadway engagement recorded.
 | Aubrey McKittridge | James Millhollin |
 | Aunt Hettie | Peggy Wood |
 | Francis X. Nella | Robert Emhardt |
+| Francis X. Nella; Winthrop Allen | Robert Emhardt |
 | Johnson | William Bush |
 | Mimsy | Imogene Coca |
 | Miss Freud | Laurinda Barrett |
 | Old Jim | Fred Stewart |
 | Pusey | Donovan |
+| Pusey | King Donovan |
 | Rosenthal | Sam Schwartz |
 | Ryan | Lester Damon |
 | Summers | Will Hussung |
@@ -227,6 +269,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -235,12 +281,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Bretaigne Windust |
 | director (staging) | Bretaigne Windust |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Lucinda Ballard |
 | lighting designer | Donald Oenslager |
 
@@ -248,6 +298,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | C Edwin Knill |
+| Press Representative | Ben Washer, Tom Trenkle |
+| Producer | Alfred De Liagre, Jr. |
 | general manager | C Edwin Knill |
 | press representative | Ben Washer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -256,6 +309,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Chambers |
+| Stage Manager | Arthur Marlowe |
 | stage manager | Arthur Marlowe |
 
 ## Orchestra
@@ -266,6 +321,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Howard Teichmann |
 | playwright | Howard Teichmann |
 
 ## Box Office

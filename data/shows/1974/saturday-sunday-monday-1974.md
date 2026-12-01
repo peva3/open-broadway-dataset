@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-11-14"
   opening: "1974-11-21"
   closing: "1974-11-30"
 counts:
-  previews: null
+  previews: 4
   performances: 12
   intermissions: 0
 runtime_minutes: null
@@ -157,12 +157,28 @@ people:
       role: "director"
       name: "Franco Zeffirelli"
       person_id: "35136"
+    - department: "direction"
+      role: "Director"
+      name: "Franco Zeffirelli"
+      person_id: "35136"
     - department: "design"
       role: "costume designer"
       name: "Raimonda Gaetani"
       person_id: "90969"
     - department: "design"
       role: "lighting designer"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Franco Zeffirelli"
+      person_id: "35136"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raimonda Gaetani"
+      person_id: "90969"
+    - department: "design"
+      role: "Lighting Design"
       name: "Roger Morgan"
       person_id: "95434"
   producers:
@@ -172,6 +188,15 @@ people:
     - role: "producer"
       name: "Fritz Holt"
       person_id: "37199"
+    - role: "Producer"
+      name: "Barry M Brown"
+      person_id: "8562"
+    - role: "Producer"
+      name: "Fritz Holt"
+      person_id: "37199"
+    - role: "Producer"
+      name: "S. Spencer Davids"
+      person_id: "pbp-sspencerdavids"
   crew:
     - role: "stage manager"
       name: "John Grigas"
@@ -179,6 +204,12 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "John Grigas"
+      person_id: "57594"
   orchestra: []
   replacements: []
 box_office:
@@ -214,7 +245,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -241,7 +271,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1974-11-21 |
-| Previewed from | — |
+| Previewed from | 1974-11-14 |
+| Previews | 4 |
 | Closed | 1974-11-30 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -281,6 +312,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -289,12 +324,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Franco Zeffirelli |
 | director | Franco Zeffirelli |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raimonda Gaetani |
+| Lighting Design | Roger Morgan |
+| Scenic Design | Franco Zeffirelli |
 | costume designer | Raimonda Gaetani |
 | lighting designer | Roger Morgan |
 
@@ -302,6 +341,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | David Wyler |
+| Press Representative | Cheryl Sue Dolby, The Merlin Group, Ltd. |
+| Producer | Barry M Brown, Fritz Holt, S. Spencer Davids |
 | company manager | David Wyler |
 | press representative | Cheryl Sue Dolby |
 | producer | Fritz Holt |
@@ -311,6 +353,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | John Grigas, William Dodds |
 | production stage manager | William Dodds |
 | stage manager | John Grigas |
 
@@ -322,6 +365,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced By Agreement | National Theatre |
+| Writer | Eduardo De Filippo |
 | playwright | Eduardo De Filippo |
 
 ## Box Office
@@ -342,7 +387,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

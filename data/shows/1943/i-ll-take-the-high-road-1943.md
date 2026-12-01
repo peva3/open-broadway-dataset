@@ -170,12 +170,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sam Budd"
+      performer: "Leonard Doyle"
+      person_id: "66363"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Sanford Meisner"
+      person_id: "98576"
+    - department: "direction"
+      role: "Director"
       name: "Sanford Meisner"
       person_id: "98576"
     - department: "design"
@@ -186,8 +197,22 @@ people:
       role: "costume designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
   producers:
     - role: "producer"
+      name: "Clifford Hayman"
+      person_id: "19081"
+    - role: "Producer"
+      name: "Milton Berle"
+      person_id: "80054"
+    - role: "Producer"
       name: "Clifford Hayman"
       person_id: "19081"
   crew:
@@ -197,6 +222,12 @@ people:
     - role: "stage manager"
       name: "Leslie MacLeod"
       person_id: "66726"
+    - role: "Stage Manager"
+      name: "Leslie MacLeod"
+      person_id: "66726"
+    - role: "Assistant Stage Manager"
+      name: "Cherry Byrd"
+      person_id: "17480"
   orchestra: []
   replacements: []
 box_office:
@@ -260,6 +291,7 @@ sources:
 | --- | --- |
 | Opened | 1943-11-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-11-13 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -290,6 +322,7 @@ No pre-Broadway engagement recorded.
 | Pa Budd | John McGovern |
 | Rafferty | Leslie MacLeod |
 | Sam Budd | Len Doyle |
+| Sam Budd | Leonard Doyle |
 | Theresa Packett | Ethel Remey |
 | Theresa Packett | Angela Willard |
 | United Parcel | Lester Lonergan |
@@ -302,6 +335,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -310,12 +347,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sanford Meisner |
 | director | Sanford Meisner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff |
+| Scenic Design | Paul Morrison |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Paul Morrison |
 
@@ -323,6 +363,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Charles Mulligan |
+| General Press Representative | Michael Goldreyer |
+| Producer | Clifford Hayman, Milton Berle |
 | company manager | Charles Mulligan |
 | general press representative | Michael Goldreyer |
 | producer | Clifford Hayman |
@@ -331,6 +374,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Cherry Byrd |
+| Stage Manager | Leslie MacLeod |
 | assistant stage manager | Cherry Byrd |
 | stage manager | Leslie MacLeod |
 
@@ -342,6 +387,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lucille S Prumbs |
 | playwright | Lucille S Prumbs |
 
 ## Box Office

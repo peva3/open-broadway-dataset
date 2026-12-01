@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-10-10"
-  closing: null
+  closing: "1934-10-31"
 counts:
   previews: null
   performances: 5
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1934-10-10"
-      end: null
+      end: "1934-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Les Givens"
+      performer: "Larry Johns"
+      person_id: "64730"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,12 +122,23 @@ people:
       role: "director (staging)"
       name: "Tom Powers"
       person_id: "105570"
+    - department: "direction"
+      role: "Staging"
+      name: "Tom Powers"
+      person_id: "105570"
     - department: "design"
       role: "scenic designer"
       name: "John Biddle Whitelaw"
       person_id: "56906"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Biddle Whitelaw"
+      person_id: "56906"
   producers:
     - role: "producer"
+      name: "Vera Murray"
+      person_id: "106910"
+    - role: "Producer"
       name: "Vera Murray"
       person_id: "106910"
   crew: []
@@ -159,7 +177,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -189,12 +206,13 @@ sources:
 | --- | --- |
 | Opened | 1934-10-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-10-31 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -210,6 +228,7 @@ No pre-Broadway engagement recorded.
 | Holly | Horace Sinclair |
 | James Barton | Lester Vail |
 | Les Givens | Larry John |
+| Les Givens | Larry Johns |
 | Minnie Ella Givens | Eleanor Lynn |
 | Ralph Cheseldene | James Todd |
 | Sarah Cheseldene | Eleanor Phelps |
@@ -222,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -230,18 +253,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Tom Powers |
 | director (staging) | Tom Powers |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Biddle Whitelaw |
 | scenic designer | John Biddle Whitelaw |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Vera Murray |
 | producer | Vera Murray |
 
 ## Stage Crew
@@ -256,6 +282,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Tom Powers |
 | playwright | Tom Powers |
 
 ## Box Office
@@ -276,7 +303,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-12-12"
   opening: "1962-12-13"
   closing: "1962-12-15"
 counts:
-  previews: null
+  previews: 2
   performances: 4
   intermissions: 0
 runtime_minutes: null
@@ -86,7 +86,102 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Woody Hartman"
+      performer: "Sydney Chaplin"
+      person_id: "102528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madeline Hanes"
+      performer: "Barbara Murray"
+      person_id: "pbp-barbaramurray"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Hartman"
+      performer: "Howard Da Silva"
+      person_id: "47388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freddy Wexler"
+      performer: "Sol Frieder"
+      person_id: "100466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Bader"
+      performer: "Harold Gary"
+      person_id: "43284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Stein"
+      performer: "Lou Gilbert"
+      person_id: "68887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Buckley"
+      performer: "Kay Medford"
+      person_id: "62863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Gabriel"
+      performer: "Robert Pastene"
+      person_id: "94642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vera Stern"
+      performer: "Nancy R Pollock"
+      person_id: "83572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arnold Dreyer"
+      performer: "Paul E Richards"
+      person_id: "87577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Bell"
+      performer: "Melvin Stewart"
+      person_id: "78181"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Woody Hartman"
+      performer: "Martin Brooks"
+      person_id: "75223"
+      covers: null
+      start: null
+      end: null
+    - character: "Max Hartman"
+      performer: "Ben Hammer"
+      person_id: "9201"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Buckley"
+      performer: "Kate Wilkinson"
+      person_id: "62141"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,6 +189,14 @@ people:
       role: "director (staging)"
       name: "Arthur Penn"
       person_id: "7233"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Penn"
+      person_id: "7233"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Gene Lasko"
+      person_id: "37974"
     - department: "design"
       role: "scenic designer"
       name: "David Hays"
@@ -102,8 +205,23 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
   producers:
     - role: "producer"
+      name: "David J Cogan"
+      person_id: "21877"
+    - role: "Producer"
       name: "David J Cogan"
       person_id: "21877"
   crew:
@@ -113,6 +231,12 @@ people:
     - role: "production stage manager"
       name: "Richard Blofson"
       person_id: "92533"
+    - role: "Production Stage Manager"
+      name: "Richard Blofson"
+      person_id: "92533"
+    - role: "Stage Manager"
+      name: "Otis Young"
+      person_id: "86329"
   orchestra: []
   replacements: []
 box_office:
@@ -144,12 +268,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -175,7 +296,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1962-12-13 |
-| Previewed from | — |
+| Previewed from | 1962-12-12 |
+| Previews | 2 |
 | Closed | 1962-12-15 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -191,6 +313,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Arnold Dreyer | Paul E Richards |
+| Freddy Wexler | Sol Frieder |
+| Harry Stein | Lou Gilbert |
+| Jack Gabriel | Robert Pastene |
+| John Bell | Melvin Stewart |
+| Madeline Hanes | Barbara Murray |
+| Mary Buckley | Kay Medford |
+| Max Hartman | Howard Da Silva |
 | Performer | Sol Frieder |
 | Performer | Sydney Chaplin |
 | Performer | Howard Da Silva |
@@ -199,12 +329,23 @@ No pre-Broadway engagement recorded.
 | Performer | Nancy R Pollock |
 | Performer | Paul E Richards |
 | Performer | Robert Pastene |
+| Sam Bader | Harold Gary |
+| Vera Stern | Nancy R Pollock |
+| Woody Hartman | Sydney Chaplin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mary Buckley | Kate Wilkinson | Understudy/Swing |
+| Max Hartman | Ben Hammer | Understudy/Swing |
+| Woody Hartman | Martin Brooks | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -214,12 +355,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Gene Lasko |
+| Director | Arthur Penn |
 | director (staging) | Arthur Penn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Ruth Morley |
 | scenic designer | David Hays |
 
@@ -227,6 +373,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Arthur Waxman |
+| Press Representative | Harvey B Sabinson, Lee Solters |
+| Producer | David J Cogan |
 | press representative | Lee Solters |
 | producer | David J Cogan |
 
@@ -234,6 +383,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Richard Blofson |
+| Stage Manager | Otis Young |
 | production stage manager | Richard Blofson |
 | stage manager | Otis Young |
 
@@ -245,6 +396,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Leslie Weiner |
 | playwright | Leslie Weiner |
 
 ## Box Office
@@ -265,8 +417,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -274,7 +424,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

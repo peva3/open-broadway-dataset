@@ -219,12 +219,51 @@ people:
       start: null
       end: null
       note: null
+    - character: "People of Smeed; Second Milkman"
+      performer: "Kenneth Hayden"
+      person_id: "63357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily; People of Smeed"
+      performer: "Mary Heckart"
+      person_id: "75858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julie Fish; People of Smeed"
+      performer: "Louise McBride"
+      person_id: "69547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of Smeed; Third Milkman"
+      performer: "Rupert Pole"
+      person_id: "96891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Milkman; People of Smeed"
+      performer: "Ernest Theiss"
+      person_id: "31592"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Lester Vail"
+      person_id: "66875"
+    - department: "direction"
+      role: "Director"
       name: "Lester Vail"
       person_id: "66875"
     - department: "design"
@@ -235,10 +274,21 @@ people:
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
       name: "Elaine Anderson"
@@ -247,6 +297,15 @@ people:
       name: "John Haggott"
       person_id: "57634"
     - role: "assistant stage manager"
+      name: "Peggy Opdycke"
+      person_id: "88649"
+    - role: "Production Manager"
+      name: "John Haggott"
+      person_id: "57634"
+    - role: "Stage Manager"
+      name: "Elaine Anderson"
+      person_id: "28842"
+    - role: "Assistant Stage Manager"
       name: "Peggy Opdycke"
       person_id: "88649"
   orchestra: []
@@ -321,6 +380,7 @@ In 1975, the play was adapted into a movie by the same name with Jason Robards, 
 | --- | --- |
 | Opened | 1942-11-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-11-28 |
 | Performances | 19 |
 | Intermissions | 0 |
@@ -340,12 +400,15 @@ No pre-Broadway engagement recorded.
 | Albert Fernfield | Buddy Swan |
 | Daisy Staines | Pearl Herzog |
 | Emily | Mary Heckart |
+| Emily; People of Smeed | Mary Heckart |
 | Estelle Benlow | Enid Markey |
 | First Milkman | Ernest Theiss |
+| First Milkman; People of Smeed | Ernest Theiss |
 | Fletcher Pingpank | Franklyn Fox |
 | Fred Staines | Otto Hulett |
 | Jane Gwilt | Lillian Gish |
 | John Gwilt | Stuart Erwin |
+| Julie Fish; People of Smeed | Louise McBride |
 | Mr. Fernfield | Walter F Appler |
 | Mr. Fink | Harry Bellaver |
 | Mr. Hammond | Jed Dooley |
@@ -361,6 +424,8 @@ No pre-Broadway engagement recorded.
 | People of Smeed | Barbara Dale |
 | People of Smeed | Peggy Opdycke |
 | People of Smeed | Rupert Pole |
+| People of Smeed; Second Milkman | Kenneth Hayden |
+| People of Smeed; Third Milkman | Rupert Pole |
 | Reverand Doctor Doody | Russell Collins |
 | Tom Burton | Harry Townes |
 
@@ -370,6 +435,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -378,12 +447,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lester Vail |
 | director | Lester Vail |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Scenic Design | Samuel Leve |
 | costume designer | Emeline Roche |
 | scenic designer | Samuel Leve |
 
@@ -391,6 +463,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Sara Stamm |
+| Press Associate | Ben Kornzweig |
+| Press Representative | Joseph Heidt |
+| Producer | The Theatre Guild |
 | company manager | Sara Stamm |
 | press associate | Ben Kornzweig |
 | press representative | Joseph Heidt |
@@ -400,6 +476,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Peggy Opdycke |
+| Production Manager | John Haggott |
+| Stage Manager | Elaine Anderson |
 | assistant stage manager | Peggy Opdycke |
 | production manager | John Haggott |
 | stage manager | Elaine Anderson |
@@ -412,6 +491,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Robert Ayre |
+| Writer | Ketti Frings |
 | playwright | Ketti Frings |
 
 ## Box Office

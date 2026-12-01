@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-04-30"
   opening: "1980-05-04"
   closing: "1980-05-11"
 counts:
-  previews: null
+  previews: 5
   performances: 8
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,50 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jill Bart"
+      performer: "Dana Barron"
+      person_id: "pbp-danabarron"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Kelly Ellen Collins"
+      person_id: "63081"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Herbert Duval"
+      person_id: "46582"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Tom Klunis"
+      person_id: "105471"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Leslie Lyles"
+      person_id: "66723"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Leslie Ann Ray"
+      person_id: "66643"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Robert Townsend"
+      person_id: "94905"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,6 +179,14 @@ people:
       role: "director"
       name: "Melvin Bernhardt"
       person_id: "78163"
+    - department: "direction"
+      role: "Director"
+      name: "Melvin Bernhardt"
+      person_id: "78163"
+    - department: "direction"
+      role: "Fight Director"
+      name: "J Allen Suddeth"
+      person_id: "49245"
     - department: "design"
       role: "lighting designer"
       name: "Arden Fingerhut"
@@ -152,6 +203,22 @@ people:
       role: "scenic designer"
       name: "John Lee Beatty"
       person_id: "57964"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Arden Fingerhut"
+      person_id: "6499"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gary Harris"
+      person_id: "37712"
   producers:
     - role: "producer"
       name: "Bill McCutchen"
@@ -159,11 +226,23 @@ people:
     - role: "producer (in association with)"
       name: "Susan Madden Samson"
       person_id: "102139"
+    - role: "Producer"
+      name: "Michael Frazier"
+      person_id: "78674"
+    - role: "Producer"
+      name: "Bill McCutcheon"
+      person_id: "11204"
   crew:
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
     - role: "assistant stage manager"
+      name: "Robert Townsend"
+      person_id: "94905"
+    - role: "Production Stage Manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "Assistant Stage Manager"
       name: "Robert Townsend"
       person_id: "94905"
   orchestra: []
@@ -197,12 +276,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -228,7 +304,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1980-05-04 |
-| Previewed from | — |
+| Previewed from | 1980-04-30 |
+| Previews | 5 |
 | Closed | 1980-05-11 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -247,6 +324,7 @@ No pre-Broadway engagement recorded.
 | Dr. Hugh McKenna | Robert Gerringer |
 | Elly Bart | Christine Baranski |
 | Jennifer Crawford | Elizabeth Ashley |
+| Jill Bart | Dana Barron |
 | John Bart | Tom Klunis |
 | Martha Turner | Sylvia Short |
 | Matt Erskine | Peter Crombie |
@@ -263,7 +341,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Tom Klunis | Understudy/Swing |
+| Understudy | Herbert Duval | Understudy/Swing |
+| Understudy | Kelly Ellen Collins | Understudy/Swing |
+| Understudy | Leslie Ann Ray | Understudy/Swing |
+| Understudy | Leslie Lyles | Understudy/Swing |
+| Understudy | Robert Townsend | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -273,12 +362,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Melvin Bernhardt |
+| Fight Director | J Allen Suddeth |
 | director | Melvin Bernhardt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Arden Fingerhut |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Gary Harris |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Arden Fingerhut |
 | scenic designer | John Lee Beatty |
@@ -288,6 +383,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Shirley Rich |
+| Company Manager | Peter H Russell |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Hunt / Pucci Associates |
+| Press Representative | Robert Larkin |
+| Producer | Bill McCutcheon, Michael Frazier |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Shirley Rich |
 | company manager | Peter H Russell |
@@ -300,6 +402,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert Townsend |
+| Production Stage Manager | Frank Hartenstein |
 | assistant stage manager | Robert Townsend |
 | production stage manager | Frank Hartenstein |
 
@@ -311,6 +415,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Theo Westenberger |
+| Produced in Association With | Susan Madden Samson |
+| Writer | Lezley Havard |
 | playwright | Lezley Havard |
 | production photographer | Theo Westenberger |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -333,8 +440,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -342,7 +447,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

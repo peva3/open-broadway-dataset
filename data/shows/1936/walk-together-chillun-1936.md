@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-02-02"
-  closing: null
+  closing: "1936-02-29"
 counts:
   previews: null
   performances: 29
@@ -22,7 +22,7 @@ venues:
     - name: "Lafayette Theatre"
       city: "New York"
       start: "1936-02-02"
-      end: null
+      end: "1936-02-29"
       note: null
   pre_broadway:
     flagged: false
@@ -450,22 +450,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Blibbie Jones"
+      performer: "Alonzo Bozan"
+      person_id: "4014"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Choral Arrangement and Direction"
+      name: "Leonard De Paur"
+      person_id: "87"
     - department: "direction"
       role: "director"
       name: "Frank Wilson"
       person_id: "36095"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Wilson"
+      person_id: "36095"
+    - department: "direction"
+      role: "Director"
+      name: "J. De Witt Spencer"
+      person_id: "pbp-jdewittspencer"
     - department: "design"
       role: "scenic designer"
+      name: "Manuel Easman"
+      person_id: "71912"
+    - department: "design"
+      role: "Scenic Design"
       name: "Manuel Easman"
       person_id: "71912"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Negro Theatre Unit of the Federal Theatre Project of the WPA"
+      person_id: "pbp-negrotheatreunitofthefederaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -502,7 +528,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -532,12 +557,13 @@ sources:
 | --- | --- |
 | Opened | 1936-02-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-02-29 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Lafayette Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -551,6 +577,7 @@ No pre-Broadway engagement recorded.
 | Aubrey Gladman | Julian Costello |
 | Bessie Holden | Be Be Townsend |
 | Blibbie Jones | Alonzo Bosen |
+| Blibbie Jones | Alonzo Bozan |
 | Blibblie's Wife | Wilhelmina Williams |
 | Dr. Stratton | Cornelius Donnelly |
 | Eli Jackson | Gus Smith |
@@ -614,26 +641,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Choral Arrangement and Direction | Leonard De Paur |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Wilson, J. De Witt Spencer |
 | director | Frank Wilson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Manuel Easman |
 | scenic designer | Manuel Easman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Negro Theatre Unit of the Federal Theatre Project of the WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -648,6 +684,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Directing Supervisor | John Houseman |
+| Musician | Gabriel Brown, Joseph N. Breen, Roy Holland, Virgil Van Clive |
+| Writer | Frank Wilson |
 | musician | Roy Holland |
 | playwright | Frank Wilson |
 
@@ -669,7 +708,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

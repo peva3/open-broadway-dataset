@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1941-09-15"
       end: "1941-09-27"
@@ -226,6 +226,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Capt. James"
+      performer: "John Barnes"
+      person_id: "82758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fat Man"
+      performer: "Ralph W Chambers"
+      person_id: "91214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Cartwright"
+      performer: "Mrs. Priestly Morrison"
+      person_id: "pbp-mrspriestlymorrison"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Man with a Radio"
+      performer: "Arnold Saint Subber"
+      person_id: "6740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph Dolma"
+      performer: "Keenan Wynn"
+      person_id: "pbp-keenanwynn"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -234,14 +269,28 @@ people:
       role: "director (staging)"
       name: "Otto Preminger"
       person_id: "86374"
+    - department: "direction"
+      role: "Staging"
+      name: "Otto Preminger"
+      person_id: "86374"
     - department: "design"
       role: "scenic designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
     - role: "producer"
       name: "Otto L Preminger"
       person_id: "86361"
+    - role: "Producer"
+      name: "Otto Preminger"
+      person_id: "86374"
+    - role: "Producer"
+      name: "Norman Pincus"
+      person_id: "85474"
   crew: []
   orchestra: []
   replacements: []
@@ -302,7 +351,7 @@ sources:
 
 # The More the Merrier
 
-*Original play · opened 15 September 1941 at the Cort Theatre (Broadway), New York*
+*Original play · opened 15 September 1941 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -316,11 +365,12 @@ The film was remade in 1966 as Walk, Don't Run, starring Cary Grant, Samantha Eg
 | --- | --- |
 | Opened | 1941-09-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-09-27 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -335,10 +385,12 @@ No pre-Broadway engagement recorded.
 | Bugs Saunders | Grace McDonald |
 | Bus Driver | Scott Moore |
 | Capt. James | John Barnes |
+| Capt. James | John Barnes |
 | Crivers | Robert Gray |
 | Daniel Finch | Frank Albertson |
 | Doc Strube | G Albert Smith |
 | Fat Man | Ralph Chambers |
+| Fat Man | Ralph W Chambers |
 | First State Trooper | Lee Frederick |
 | Forrest Lockhart | Will Geer |
 | George Smith | Jack Riano |
@@ -346,6 +398,7 @@ No pre-Broadway engagement recorded.
 | Harvey Royal | Louis Hector |
 | Jackson | Herbert Duffy |
 | Joseph Dolma | "i" Keenan Wynn |
+| Joseph Dolma | Keenan Wynn |
 | Lucille Keek | Brenda Struck |
 | Miss Craig | Dorrit Kelton |
 | Miss Hogben | Doro Merande |
@@ -353,11 +406,13 @@ No pre-Broadway engagement recorded.
 | Mr. Dewey | Guy Sampsel |
 | Mr. Jupiter | Max Beck |
 | Mrs. Cartwright | Priestly Morrison |
+| Mrs. Cartwright | Mrs. Priestly Morrison |
 | Mrs. Dewey | Jane Standish |
 | Mrs. Keek | Lucia Seger |
 | Second State Trooper | James Albert |
 | Senator Broderick | J C Nugent |
 | Sinister Man | Daniele Porise |
+| Young Man with a Radio | Arnold Saint Subber |
 | Young Man with a Radio | Subber |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -365,6 +420,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -374,18 +433,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Otto Preminger |
 | director (staging) | Otto Preminger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Norman Pincus, Otto Preminger |
 | producer | Otto L Preminger |
 
 ## Stage Crew
@@ -400,6 +462,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank Gabrielson, Irvin Pincus |
 | playwright | Irvin Pincus |
 
 ## Box Office

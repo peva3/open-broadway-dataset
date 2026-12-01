@@ -163,7 +163,48 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mrs. Howard V. Larue III"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Howay"
+      performer: "Brandon de+Wilde"
+      person_id: "12679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Mariotti"
+      person_id: "pbp-robertmariotti"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Raymond Niemi"
+      person_id: "pbp-raymondniemi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dirty Joe"
+      performer: "Irwin Corey"
+      person_id: "90450"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dirty Joe; Poison Eddie Schellenbach"
+      performer: "Solen Burry"
+      person_id: "100488"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -175,6 +216,14 @@ people:
       role: "technical director"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Buloff"
+      person_id: "59447"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Paul Morrison"
+      person_id: "87854"
     - department: "design"
       role: "lighting designer"
       name: "Lester Polakov"
@@ -183,16 +232,55 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
   crew:
     - role: "stage manager"
       name: "Frederick de Wilde"
       person_id: "37104"
+    - role: "Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Assistant Stage Manager"
+      name: "Robert Sagalyn"
+      person_id: "94773"
+    - role: "Assistant Stage Manager"
+      name: "Al Saxe"
+      person_id: "1671"
+    - role: "Stage Manager"
+      name: "Al Saxe"
+      person_id: "1671"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Frank Corsaro"
+      person_id: "35331"
+      character: "Dirty Joe"
+    - role: "Replacement Performer"
+      name: "Jada Rowland"
+      person_id: "51056"
+      character: "Mimi"
+    - role: "Replacement Performer"
+      name: "Lee Bergere"
+      person_id: "65564"
+      character: "Nelson"
 box_office:
   source: null
   first_week: null
@@ -222,12 +310,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -254,6 +340,7 @@ sources:
 | --- | --- |
 | Opened | 1952-02-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-01-10 |
 | Performances | 320 |
 | Intermissions | 0 |
@@ -270,9 +357,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Boy | Brandon de+Wilde |
+| Boy; Howay | Brandon de+Wilde |
 | Carrie | Mary Michael |
 | Chef | Iggie Wolfington |
 | Crone | Elsa Freed |
+| Dirty Joe | Irwin Corey |
 | Dirty Joe | Irwin Corey |
 | Evva Lewis | Enid Markey |
 | Fairy | Ann Buckles |
@@ -281,19 +370,32 @@ No pre-Broadway engagement recorded.
 | Maude Lewis | Marga Ann Deighton |
 | Mimi | Lydia Reed |
 | Mrs. Howard V. Larue III | "i" Helen Hayes |
+| Mrs. Howard V. Larue III | Helen Hayes |
 | Mrs. Schellenbach | Minnette Barrett |
 | Nelson | Ernest Borgnine |
 | Poison Eddie Schellenbach | Jules Munshin |
 | Second Policeman | Robert Sagalyn |
 | Stinker | Fred Gwynne |
 | Sybil | Paula Trueman |
+| Unnamed role | Raymond Niemi |
+| Unnamed role | Robert Mariotti |
 | Waiter | William Lanteau |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dirty Joe; Poison Eddie Schellenbach | Solen Burry | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dirty Joe | Frank Corsaro | Replacement Performer |
+| Mimi | Jada Rowland | Replacement Performer |
+| Nelson | Lee Bergere | Replacement Performer |
 
 ## Music
 
@@ -303,6 +405,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Buloff |
+| Technical Director | Paul Morrison |
 | director | Joseph Buloff |
 | technical director | Paul Morrison |
 
@@ -310,6 +414,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Lester Polakov |
+| Scenic Design | Lester Polakov |
 | costume designer | Lucinda Ballard |
 | lighting designer | Lester Polakov |
 
@@ -317,6 +424,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Alice Venezky |
+| Associate Press Representative | Martin Shwartz |
+| Company Manager | Howard Kussell |
+| General Manager | Oscar E Olesen |
+| Press Representative | Barry Hyams |
+| Producer | The American National Theatre and Academy |
 | associate press representative | Martin Shwartz |
 | company manager | Howard Kussell |
 | general manager | Oscar E Olesen |
@@ -327,6 +440,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Al Saxe, Robert Sagalyn |
+| Stage Manager | Al Saxe, Frederic de Wilde |
 | stage manager | Frederick de Wilde |
 
 ## Orchestra
@@ -337,6 +452,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Background Music (played on the Theremin) | Mischa Tulin |
+| Writer | Mary Chase |
 | playwright | Mary Chase |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -359,7 +476,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -367,7 +483,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

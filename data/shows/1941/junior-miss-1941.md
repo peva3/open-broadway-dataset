@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1941-11-18"
       end: "1943-07-24"
@@ -163,6 +163,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Jack Davis"
+      person_id: "50182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gordon MacRae"
+      person_id: "41312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Kenneth Forbes"
+      person_id: "89527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Kirkwood"
+      person_id: "51756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Burton Boyar"
+      person_id: "pbp-burtonboyar"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Doro Merande"
+      person_id: "24786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Don Keefer"
+      person_id: "24005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Haskell Cummings"
+      performer: "William Redfield"
+      person_id: "111368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sterling Brown"
+      performer: "Robert Willey"
+      person_id: "99440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Woodburn"
+      person_id: "95011"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,15 +241,32 @@ people:
       role: "director (staging)"
       name: "Moss Hart"
       person_id: "81986"
+    - department: "direction"
+      role: "Staging"
+      name: "Moss Hart"
+      person_id: "81986"
     - department: "design"
       role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
       name: "Frederick Fox"
       person_id: "36919"
   producers:
     - role: "producer"
       name: "Max Gordon"
       person_id: "77337"
-  crew: []
+    - role: "Producer"
+      name: "Max Gordon"
+      person_id: "77337"
+  crew:
+    - role: "Stage Manager"
+      name: "Henry Ephron"
+      person_id: "46109"
+    - role: "Assistant Stage Manager"
+      name: "Irving Schneider"
+      person_id: "48802"
   orchestra: []
   replacements: []
 box_office:
@@ -217,7 +304,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -240,7 +326,7 @@ sources:
 
 # Junior Miss
 
-*Original play · opened 18 November 1941 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 18 November 1941 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -253,11 +339,12 @@ The stories focus on a young teenager named Judy Graves. Her adventures were dra
 | --- | --- |
 | Opened | 1941-11-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-07-24 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -275,16 +362,26 @@ No pre-Broadway engagement recorded.
 | Fuffy Adams | Lenore Lonergan |
 | Grace Graves | Barbara Robbins |
 | Harry Graves | Philip Ober |
+| Haskell Cummings | William Redfield |
 | Haskell Cummings | Billy Redfield |
 | Henry | John Hudson |
 | Hilda | Paula Laurence |
 | J.B. Curtis | Matt Briggs |
 | Joe | Kenneth Forbes |
+| Joe | Kenneth Forbes |
 | Judy Graves | Patricia Peardon |
 | Lois Graves | Joan Newton |
 | Merrill Feurbach | Peter Scott |
 | Sterling Brown | Robert Willey |
+| Sterling Brown | Robert Willey |
 | Tommy Arbuckle | Walter Collins |
+| Unnamed role | Don Keefer |
+| Unnamed role | Doro Merande |
+| Unnamed role | Gordon MacRae |
+| Unnamed role | Jack Davis |
+| Unnamed role | James Kirkwood |
+| Unnamed role | Robert Woodburn |
+| Unnamed role | Burton Boyar |
 | Western Union Boy | James Elliot |
 | Willis Reynolds | Alexander Kirkland |
 
@@ -294,6 +391,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -302,18 +403,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Moss Hart |
 | director (staging) | Moss Hart |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Casting | Myra Hampton Streger |
+| General Manager | Ben A Boyar |
+| General Press Representative | Nat N Dorfman |
+| Press Representative | Jack Charash, Martha Dreiblatt, Sam Merin |
+| Producer | Max Gordon |
 | casting | Myra Hampton Streger |
 | general manager | Ben A Boyar |
 | general press representative | Nat N Dorfman |
@@ -322,7 +430,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Irving Schneider |
+| Stage Manager | Henry Ephron |
 
 ## Orchestra
 
@@ -332,6 +443,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Stories | Sally Benson |
+| Writer | Jerome Chodorov, Joseph A Fields |
 | playwright | Jerome Chodorov |
 | theatre operator | George S Kaufman |
 
@@ -356,7 +469,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

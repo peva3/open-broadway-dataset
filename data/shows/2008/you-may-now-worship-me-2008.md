@@ -73,6 +73,14 @@ people:
       role: "orchestrator"
       name: "Tom Kitt"
       person_id: "105470"
+    - department: "music"
+      role: "Musical Director"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Tom Kitt"
+      person_id: "105470"
     - department: "direction"
       role: "choreographer"
       name: "Dan Knechtges"
@@ -81,6 +89,14 @@ people:
       role: "director"
       name: "Michael Mayer"
       person_id: "78949"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dan Knechtges"
+      person_id: "20677"
     - department: "design"
       role: "lighting designer"
       name: "Kevin Adams"
@@ -93,10 +109,29 @@ people:
       role: "sound designer"
       name: "Signature Sound"
       person_id: "100220"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Design"
+      name: "Francis Elers"
+      person_id: "pbp-franciselers"
+    - department: "design"
+      role: "Sound Design"
+      name: "Signature Sound"
+      person_id: "100220"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Broadway Cares / Equity Fights AIDS"
+      person_id: "pbp-broadwaycaresequityfightsaids"
   crew:
     - role: "stage manager"
       name: "Bobby Mrozek"
@@ -107,6 +142,15 @@ people:
     - role: "production manager"
       name: "Nathan Hurlin"
       person_id: "83925"
+    - role: "Production Manager"
+      name: "Nathan Hurlin"
+      person_id: "83925"
+    - role: "Production Stage Manager"
+      name: "Bryan Landrine"
+      person_id: "13303"
+    - role: "Stage Manager"
+      name: "Bobby Mrozek"
+      person_id: "12311"
   orchestra:
     - instrument: "trumpet"
       performer: "Bud Burridge"
@@ -127,6 +171,26 @@ people:
     - instrument: "guitar"
       performer: "Kenny Brescia"
       person_id: "63493"
+      chair: null
+    - instrument: "Bass"
+      performer: "Gary Bristol"
+      person_id: "37679"
+      chair: null
+    - instrument: "Drums"
+      performer: "Gary Seligson"
+      person_id: "37764"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Kenny Brescia"
+      person_id: "63493"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bud Burridge"
+      person_id: "13367"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katherine Livolsi-Landau"
+      person_id: "pbp-katherinelivolsilandau"
       chair: null
   replacements: []
 box_office:
@@ -189,6 +253,7 @@ sources:
 | --- | --- |
 | Opened | 2008-03-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2008-03-31 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -216,16 +281,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Tom Kitt |
+| Orchestrations | Tom Kitt |
 | orchestrator | Tom Kitt |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Dan Knechtges |
+| Director | Michael Mayer |
 | choreographer | Dan Knechtges |
 | director | Michael Mayer |
 
@@ -233,6 +306,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Kevin Adams |
+| Scenic Design | Scott Pask |
+| Sound Design | Francis Elers, Signature Sound |
 | lighting designer | Kevin Adams |
 | scenic designer | Scott Pask |
 | sound designer | Signature Sound |
@@ -241,12 +317,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Broadway Cares / Equity Fights AIDS |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Nathan Hurlin |
+| Production Stage Manager | Bryan Landrine |
+| Stage Manager | Bobby Mrozek |
 | production manager | Nathan Hurlin |
 | production stage manager | Bryan Landrine |
 | stage manager | Bobby Mrozek |
@@ -255,6 +335,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Gary Bristol |
+| Drums | Gary Seligson |
+| Guitar | Kenny Brescia |
+| Trumpet | Bud Burridge |
+| Violin | Katherine Livolsi-Landau |
 | bass | Gary Bristol |
 | drums | Gary Seligson |
 | guitar | Kenny Brescia |
@@ -265,6 +350,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Arrangements | Tom Kitt |
+| Book | Dick Scanlan, Sherie Rene Scott |
+| Conception | Dick Scanlan, Sherie Rene Scott |
+| Reed | Dan Willis |
 | bookwriter | Sherie Rene Scott |
 | reed | Dan Willis |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

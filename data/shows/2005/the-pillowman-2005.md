@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-03-21"
   opening: "2005-04-10"
   closing: "2005-09-18"
 counts:
-  previews: null
+  previews: 23
   performances: 185
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2005-04-10"
       end: "2005-09-18"
@@ -107,12 +107,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Ariel; Tupolski"
+      performer: "Ted Koch"
+      person_id: "103232"
+      covers: null
+      start: null
+      end: null
+    - character: "Father; Katurian; Michal"
+      performer: "Rick Holmes"
+      person_id: "93331"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother"
+      performer: "Kate Gleason"
+      person_id: "62039"
+      covers: null
+      start: null
+      end: null
+    - character: "Boy; Girl"
+      performer: "Colby Minifie"
+      person_id: "19267"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (original music)"
+      name: "Paddy Cunneen"
+      person_id: "86546"
+    - department: "music"
+      role: "Composer"
       name: "Paddy Cunneen"
       person_id: "86546"
     - department: "direction"
@@ -121,6 +149,14 @@ people:
       person_id: "49773"
     - department: "direction"
       role: "assistant director"
+      name: "Todd Lundquist"
+      person_id: "105243"
+    - department: "direction"
+      role: "Director"
+      name: "John Crowley"
+      person_id: "57191"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Todd Lundquist"
       person_id: "105243"
     - department: "design"
@@ -171,6 +207,58 @@ people:
       role: "scenic design assistant"
       name: "Tobin Ost"
       person_id: "105186"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Associate Costume Design (US)"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Associate Costume Design (UK)"
+      name: "Irene Bohan"
+      person_id: "48397"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Rachel Eichorn"
+      person_id: "90838"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -184,6 +272,42 @@ people:
     - role: "producer (original)"
       name: "Britain"
       person_id: "103850"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Robert Fox"
+      person_id: "pbp-robertfox"
+    - role: "Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Producer"
+      name: "Dede Harris"
+      person_id: "pbp-dedeharris"
+    - role: "Producer"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Jon Avnet"
+      person_id: "pbp-jonavnet"
+    - role: "Producer"
+      name: "Joyce Schweickert"
+      person_id: "60556"
+    - role: "Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
   crew:
     - role: "production manager"
       name: "Arthur Siccardi"
@@ -191,6 +315,15 @@ people:
     - role: "assistant stage manager"
       name: "Thea Bradshaw Gillies"
       person_id: "103964"
+    - role: "Production Manager"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Assistant Stage Manager"
+      name: "Thea Bradshaw Scott"
+      person_id: "103965"
   orchestra: []
   replacements: []
 box_office:
@@ -383,7 +516,7 @@ awards:
     result: "nominated"
     recipient: "John Crowley"
     recipient_type: "person"
-    person_id: null
+    person_id: "57191"
     productions:
       - "The Pillowman"
     production_ids:
@@ -441,11 +574,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -472,7 +602,7 @@ sources:
 
 # The Pillowman
 
-*Original play · opened 10 April 2005 at the Booth Theatre (Broadway), New York*
+*Original play · opened 10 April 2005 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -483,12 +613,13 @@ The Pillowman is a 2003 play by Martin McDonagh. It received its first public re
 | Field | Value |
 | --- | --- |
 | Opened | 2005-04-10 |
-| Previewed from | — |
+| Previewed from | 2005-03-21 |
+| Previews | 23 |
 | Closed | 2005-09-18 |
 | Performances | 185 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -515,18 +646,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ariel; Tupolski | Ted Koch | Understudy/Swing |
+| Boy; Girl | Colby Minifie | Understudy/Swing |
+| Father; Katurian; Michal | Rick Holmes | Understudy/Swing |
+| Mother | Kate Gleason | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Paddy Cunneen |
 | composer (original music) | Paddy Cunneen |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Todd Lundquist |
+| Director | John Crowley |
 | assistant director | Todd Lundquist |
 | fight director | J Steven White |
 
@@ -534,6 +677,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Rachel Eichorn |
+| Assistant Scenic Design | Tobin Ost |
+| Associate Costume Design (UK) | Irene Bohan |
+| Associate Costume Design (US) | Brian Russman |
+| Associate Lighting Design | Jason Lyons |
+| Associate Scenic Design | Nancy Thun, Orit Jacoby Carroll |
+| Associate Sound Design | Christopher Cronin |
+| Costume Design | Scott Pask |
+| Lighting Design | Brian MacDevitt |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | Scott Pask |
+| Sound Design | Paul Arditti |
 | assistant lighting designer | Rachel Eichorn |
 | associate costume designer (uk) | Irene Bohan |
 | associate costume designer (us) | Brian Russman |
@@ -551,6 +706,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Jim Carnahan |
+| General Manager | Nina Lannan |
+| General Press Representative | Barlow Hartman |
+| Marketing | HHC Marketing |
+| Producer | Arielle Tepper, Bob Boyett, Debra Black, Dede Harris, Jon Avnet, Joyce Schweickert, Morton Swinsky, National Theatre, Ostar Productions, Robert Fox, Roy Furman, Stephanie P McClelland |
 | advertising | Inc. Spotco |
 | associate general manager | Maggie Edelman |
 | company manager | Leslie A Glassburn |
@@ -565,6 +726,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Thea Bradshaw Scott |
+| Production Manager | Arthur P Siccardi |
+| Production Stage Manager | James Harker |
 | assistant stage manager | Thea Bradshaw Gillies |
 | production manager | Arthur Siccardi |
 
@@ -576,6 +740,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Captain | Rick Holmes |
+| Fight Direction | J Steven White |
+| Photographer | Joan Marcus |
+| Playwright | Martin McDonagh |
+| Technical Supervisor | Arthur P Siccardi |
 | fight captain | Rick Holmes |
 | playwright | Martin McDonagh |
 | production photographer | Joan Marcus |
@@ -629,13 +798,9 @@ Katurian writes out a false confession and adds the names of his mother and fath
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

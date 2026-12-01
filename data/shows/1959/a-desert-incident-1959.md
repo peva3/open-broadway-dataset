@@ -156,7 +156,56 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Robbie Horton"
+      performer: "Ronald Tourso"
+      person_id: "pbp-ronaldtourso"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dr. Basil Ashley"
+      performer: "John Heldabrand"
+      person_id: "57691"
+      covers: null
+      start: null
+      end: null
+    - character: "Lewis Endicott"
+      performer: "Philip Kenneally"
+      person_id: "89757"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Elinor Ashley; Mrs. Horton; Pokey; Rose Endicott"
+      performer: "Eileen Letchworth"
+      person_id: "28771"
+      covers: null
+      start: null
+      end: null
+    - character: "Robbie Horton"
+      performer: "Jerry Lord"
+      person_id: "54970"
+      covers: null
+      start: null
+      end: null
+    - character: "Angela Ashley"
+      performer: "Francie Myers"
+      person_id: "34936"
+      covers: null
+      start: null
+      end: null
+    - character: "General Horton; Professor Ashley; Tom Thunder"
+      performer: "Jon Richards"
+      person_id: "59059"
+      covers: null
+      start: null
+      end: null
+    - character: "Edwin Barkley; Sir Mark Grahame"
+      performer: "Edwin Sherin"
+      person_id: "28576"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -168,6 +217,14 @@ people:
       role: "composer (incidental music)"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "direction"
+      role: "Director"
+      name: "Tad Danielewski"
+      person_id: "102921"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -176,6 +233,18 @@ people:
       role: "lighting designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
   producers:
     - role: "producer (in association with)"
       name: "Morris Feld"
@@ -183,8 +252,17 @@ people:
     - role: "producer"
       name: "Tad Danielewski"
       person_id: "102921"
+    - role: "Producer"
+      name: "Tad Danielewski"
+      person_id: "102921"
   crew:
     - role: "stage manager"
+      name: "Jon Richards"
+      person_id: "59059"
+    - role: "Stage Manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+    - role: "Stage Manager"
       name: "Jon Richards"
       person_id: "59059"
   orchestra: []
@@ -218,12 +296,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -250,6 +326,7 @@ sources:
 | --- | --- |
 | Opened | 1959-03-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-03-28 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -277,6 +354,7 @@ No pre-Broadway engagement recorded.
 | Professor Ashley | Cameron Prud'homme |
 | Robbie Horton | Jerry Lord |
 | Robbie Horton | Ronnie Tourso |
+| Robbie Horton | Ronald Tourso |
 | Rose Endicott | Eileen Letchworth |
 | Rose Endicott | Lynne Forrester |
 | Sir Mark Grahame | Edwin Sherin |
@@ -288,23 +366,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angela Ashley | Francie Myers | Understudy/Swing |
+| Dr. Basil Ashley | John Heldabrand | Understudy/Swing |
+| Edwin Barkley; Sir Mark Grahame | Edwin Sherin | Understudy/Swing |
+| General Horton; Professor Ashley; Tom Thunder | Jon Richards | Understudy/Swing |
+| Lewis Endicott | Philip Kenneally | Understudy/Swing |
+| Mrs. Elinor Ashley; Mrs. Horton; Pokey; Rose Endicott | Eileen Letchworth | Understudy/Swing |
+| Robbie Horton | Jerry Lord | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Peter Howard |
 | composer (incidental music) | Peter Howard |
 | music arranger | Mickey Leonard |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Tad Danielewski |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Ann Roth |
 | lighting designer | Howard Bay |
 
@@ -312,6 +408,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Al Goldin |
+| Press Representative | Nat N Dorfman |
+| Producer | Tad Danielewski |
 | company manager | Irving L Cone |
 | general manager | Al Goldin |
 | press representative | Nat Dorfman Associates |
@@ -322,6 +421,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Jon Richards, Karl Nielsen |
 | stage manager | Jon Richards |
 
 ## Orchestra
@@ -332,6 +432,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Mickey Leonard |
+| Produced in Association with | Morris Feld |
+| Writer | Pearl S Buck |
 | playwright | Pearl S Buck |
 
 ## Box Office
@@ -353,7 +456,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -361,7 +463,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

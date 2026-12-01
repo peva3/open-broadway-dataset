@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-10-07"
   opening: "1964-10-27"
   closing: "1965-05-01"
 counts:
@@ -289,7 +289,154 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Rita Gardner"
+      person_id: "93476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pierre Caron de Beaumarchais"
+      performer: "Robert Kaliban"
+      person_id: "94325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Spanish Aide-de-Camp"
+      performer: "Kip Andrews"
+      person_id: "63893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Vergennes"
+      performer: "Art Bartow"
+      person_id: "6776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Barbara Ramsay"
+      person_id: "pbp-barbararamsay"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Footman"
+      performer: "Anthony Falco"
+      person_id: "pbp-anthonyfalco"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Turgot"
+      performer: "Clifford Fearl"
+      person_id: "19076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Spanish Ambassador's Daughter"
+      performer: "Suzanne France"
+      person_id: "102334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Boy"
+      performer: "Stuart Getz"
+      person_id: "101830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Yvonne"
+      performer: "Lauren Jones"
+      person_id: "65075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "British Grenadier; Ensemble"
+      performer: "Roger Le Page"
+      person_id: "95410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Spanish Soldier"
+      performer: "Art Matthews"
+      person_id: "6791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abbe de Morellet; Bookseller; Ensemble"
+      performer: "Herb Mazzini"
+      person_id: "46496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; French Soldier"
+      performer: "Ron Schwinn"
+      person_id: "95685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jacques Finque"
+      performer: "John Taliaferro"
+      person_id: "58663"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Benjamin Franklin"
+      performer: "Sam Greene"
+      person_id: "98093"
+      covers: null
+      start: null
+      end: null
+    - character: "Benjamin Franklin Bache"
+      performer: "Stuart Getz"
+      person_id: "101830"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Wickes; David Lord Stormont; Louis XVI; Pedro Count de Aranda"
+      performer: "John Hallow"
+      person_id: "57641"
+      covers: null
+      start: null
+      end: null
+    - character: "Temple Franklin"
+      performer: "Roger Le Page"
+      person_id: "95410"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame La Comtesse Diane de Vobrillac"
+      performer: "Caroline Parks"
+      person_id: "14949"
+      covers: null
+      start: null
+      end: null
+    - character: "Pierre Caron de Beaumarchais"
+      performer: "Eddie Roll"
+      person_id: "26810"
+      covers: null
+      start: null
+      end: null
+    - character: "Janine Nicolet"
+      performer: "Sandra Roveta"
+      person_id: "98509"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -321,10 +468,38 @@ people:
       role: "lyricist"
       name: "Sidney Michaels"
       person_id: "100134"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Frederick Vogelgesang"
+      person_id: "37079"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Dance and incidental music"
+      name: "Roger Adams"
+      person_id: "95337"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Donald Pippin"
+      person_id: "24351"
     - department: "direction"
       role: "director"
       name: "Noel Willman"
       person_id: "85116"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Kidd"
+      person_id: "78848"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -333,8 +508,26 @@ people:
       role: "lighting designer"
       name: "Jack Brown"
       person_id: "50103"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jack Brown"
+      person_id: "50103"
   producers:
     - role: "producer"
+      name: "Frank Granat"
+      person_id: "35501"
+    - role: "Producer"
+      name: "George W George"
+      person_id: "39546"
+    - role: "Producer"
       name: "Frank Granat"
       person_id: "35501"
   crew:
@@ -347,6 +540,15 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Assistant Stage Manager"
+      name: "John Hallow"
+      person_id: "57641"
   orchestra: []
   replacements: []
 box_office:
@@ -393,11 +595,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -433,7 +633,8 @@ Ben Franklin in Paris is a work of musical theatre, with a book and lyrics by Si
 | Field | Value |
 | --- | --- |
 | Opened | 1964-10-27 |
-| Previewed from | — |
+| Previewed from | 1964-10-07 |
+| Previews | unknown |
 | Closed | 1965-05-01 |
 | Performances | 215 |
 | Intermissions | 1 |
@@ -449,9 +650,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Abbe de Morellet; Bookseller; Ensemble | Herb Mazzini |
 | Benjamin Franklin | Robert Preston |
 | Benjamin Franklin Bache | Jerry Schaefer |
 | British Grenadier | Roger Le Page |
+| British Grenadier; Ensemble | Roger Le Page |
 | Captain Wickes | Sam Greene |
 | David Lord Stormont | Byron Webster |
 | Ensemble | Caroline Parks |
@@ -475,28 +678,58 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mona Crawford |
 | Ensemble | Rec Russel |
 | Ensemble | Sandra Roveta |
+| Ensemble | Barbara Ramsay |
+| Ensemble; Footman | Anthony Falco |
+| Ensemble; French Soldier | Ron Schwinn |
+| Ensemble; Jacques Finque | John Taliaferro |
+| Ensemble; Spanish Aide-de-Camp | Kip Andrews |
+| Ensemble; Spanish Ambassador's Daughter | Suzanne France |
+| Ensemble; Spanish Soldier | Art Matthews |
+| Ensemble; Turgot | Clifford Fearl |
+| Ensemble; Vergennes | Art Bartow |
+| Ensemble; Yvonne | Lauren Jones |
 | French Soldier | Ron Schwinn |
 | Janine Nicolet | Susan Watson |
+| Little Boy | Stuart Getz |
 | Louis XVI | Oliver Clark |
 | Madame La Comtesse Diane de Vobrillac | Ulla Sallert |
 | Pedro Count de Aranda | Jack Fletcher |
 | Pedro Count de Aranda | John Hallow |
 | Pierre Caron de Beaumarchais | Bob Kaliban |
+| Pierre Caron de Beaumarchais | Robert Kaliban |
 | Spanish Ambassador's Daughter | Suzanne France |
 | Temple Franklin | Franklin Kiser |
 | The Little Boy | Stuart Getz |
 | Turgot | Clifford Fearl |
+| Unnamed role | Rita Gardner |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Benjamin Franklin | Sam Greene | Understudy/Swing |
+| Benjamin Franklin Bache | Stuart Getz | Understudy/Swing |
+| Captain Wickes; David Lord Stormont; Louis XVI; Pedro Count de Aranda | John Hallow | Understudy/Swing |
+| Janine Nicolet | Sandra Roveta | Understudy/Swing |
+| Madame La Comtesse Diane de Vobrillac | Caroline Parks | Understudy/Swing |
+| Pierre Caron de Beaumarchais | Eddie Roll | Understudy/Swing |
+| Temple Franklin | Roger Le Page | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Frederick Vogelgesang |
+| Dance and incidental music | Roger Adams |
+| Music Orchestrator | Philip J Lang |
+| Musical Director | Donald Pippin |
+| Vocal Arrangements | Donald Pippin |
 | assistant conductor | Frederick Vogelgesang |
 | composer | Mark Sandrich Jr. |
 | composer (additional) | Jerry Herman |
@@ -509,12 +742,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Michael Kidd |
+| Director | Michael Kidd |
 | director | Noel Willman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Jack Brown |
+| Scenic Design | Oliver Smith |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jack Brown |
 
@@ -522,6 +760,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | George Oshrin |
+| General Manager | Edward H Davis |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | David Powers |
+| Producer | Frank Granat, George W George |
 | advertising | Ingram Ash |
 | casting consultant | Michael Shurtleff |
 | company manager | George Oshrin |
@@ -534,6 +778,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Hallow |
+| Production Stage Manager | William Dodds |
+| Stage Manager | Ben Janney |
 | assistant stage manager | John Hallow |
 | production stage manager | William Dodds |
 | stage manager | Ben Janney |
@@ -546,6 +793,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Sidney Michaels |
+| Dance Captain | Suzanne France |
+| Lyrics | Sidney Michaels |
+| Music | Mark Sandrich Jr. |
+| Music Contractor | Morris Stonzek |
+| Music Copyist | Thomas Brown |
+| Technical Supervisor | Ralph O Willis |
+| Uncredited additional music and lyrics | Jerry Herman |
 | assistant to motley | Don Foote |
 | assistant to mr. kidd | Tony Mordente |
 | assistant to mr. smith | David Guthrie |
@@ -579,14 +834,13 @@ The story is a somewhat fictionalized account of Benjamin Franklin's adventures 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

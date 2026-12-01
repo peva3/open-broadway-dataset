@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1968-05-17"
   opening: "1968-05-20"
   closing: "1968-06-01"
 counts:
-  previews: null
+  previews: 11
   performances: 16
   intermissions: 0
 runtime_minutes: null
@@ -51,7 +51,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Thomas Lockwood"
+      performer: "Leo Genn"
+      person_id: "66076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fran Walker"
+      performer: "Tammy Grimes"
+      person_id: "103021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Grady"
+      performer: "Barry Nelson"
+      person_id: "90489"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Joe Grady; Thomas Lockwood"
+      performer: "James Karen"
+      person_id: "51733"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -63,6 +90,10 @@ people:
       role: "director"
       name: "Barry Nelson"
       person_id: "8578"
+    - department: "direction"
+      role: "Director"
+      name: "Barry Nelson"
+      person_id: "90489"
     - department: "design"
       role: "scenic designer"
       name: "George Jenkins"
@@ -75,6 +106,18 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Edgar Lansbury"
@@ -82,10 +125,16 @@ people:
     - role: "producer (in association with)"
       name: "Inc. Tdj Prods"
       person_id: "102911"
+    - role: "Producer"
+      name: "Edgar Lansbury"
+      person_id: "26920"
   crew:
     - role: "production stage manager"
       name: "Ben D Kranz"
       person_id: "9162"
+    - role: "Production Stage Manager"
+      name: "Ben Kranz"
+      person_id: "9237"
   orchestra: []
   replacements: []
 box_office:
@@ -117,11 +166,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -155,7 +201,8 @@ The Only Game in Town is a 1968 play written by Frank D. Gilroy. It originally o
 | Field | Value |
 | --- | --- |
 | Opened | 1968-05-20 |
-| Previewed from | — |
+| Previewed from | 1968-05-17 |
+| Previews | 11 |
 | Closed | 1968-06-01 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -171,15 +218,24 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Fran Walker | Tammy Grimes |
+| Joe Grady | Barry Nelson |
 | Performer | Tammy Grimes |
 | Performer | Leo Genn |
 | Performer | Barry Nelson |
+| Thomas Lockwood | Leo Genn |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Joe Grady; Thomas Lockwood | James Karen | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -191,12 +247,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Barry Nelson |
 | director | Barry Nelson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Jules Fisher |
+| Scenic Design | George Jenkins |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Jules Fisher |
 | scenic designer | George Jenkins |
@@ -205,6 +265,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Jane Friedman, Samuel J Friedman |
+| Producer | Edgar Lansbury |
 | producer | Edgar Lansbury |
 | producer (in association with) | Inc. Tdj Prods |
 
@@ -212,6 +274,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Kranz |
 | production stage manager | Ben D Kranz |
 
 ## Orchestra
@@ -222,6 +285,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Don Elliott |
+| Produced in association with | TDJ Prods, Inc |
+| Writer | Frank D Gilroy |
 | playwright | Frank D Gilroy |
 
 ## Box Office
@@ -242,15 +308,13 @@ Fran, who lives just off the Las Vegas Strip, takes home Joe, who is a near comp
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

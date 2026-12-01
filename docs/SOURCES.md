@@ -29,7 +29,7 @@ carries one open licence.
   understudies/swings are essentially absent; orchestra credits cover ~6% of
   productions; closing dates cover 67%; duplicate person records exist.
 - **Gap:** the export ends in 2020, so 2021–2026 openings are missing; those
-  are discovered from Playbill weekly reports instead (199 runs so far).
+  are discovered from Playbill weekly reports instead (188 runs after merging 19 back into seed records).
 
 ### Wikipedia (English)
 
@@ -57,7 +57,7 @@ carries one open licence.
 - **Licence:** `robots.txt` has no restrictive directive; the records are facts
   used as reference data for the database, not for model training.
 - **Use here:** 6,387 parsed records (1,641 wins, 4,686 nominations, 60 honorary).
-  6,029 link to 1,645 productions (3,962 of those records carry a person id);
+  6,029 link to 1,649 rendered productions (3,962 of those records carry a person id);
   discovered 2021+ runs are linked when their title and run window match.
 - **Limits:** matching uses the printed title plus a ceremony-year window
   (opening in the ceremony year or the year before), so a revival and an
@@ -83,6 +83,52 @@ carries one open licence.
 - **Limits:** potential gross and top ticket are blank on some weeks; the table
   reports week-ending dates, so a production's first reported week is an upper
   bound on its opening, not the opening date itself.
+
+### Playbill Vault — show index and full credits
+
+- **What:** the production record (title, Broadway theatre, first preview,
+  opening, closing, category, synopsis, notes) plus credit lists: original cast,
+  other cast replacements, standbys/understudies/swings, music team, production
+  team (writers, directors, designers, stage management, producers) and their
+  later replacements.
+- **Where:** Playbill's public search index (`playbillcraft-beta`, queried by
+  title) and each production's person-list page
+  (`/personlistpage/person-list?production=<uuid>&type=op`). The chosen entry is
+  cached in `data/cache/playbill_shows/entries.json`; parsed credits are one
+  gzip JSON file per production under `data/cache/playbill_credits/`.
+- **Licence:** same Playbill terms as above — crawlable, reference data, not for
+  AI training.
+- **Use here:** the credit spine. Playbill names are paired with character or
+  job, which the seed lacks for understudies and replacements and which the
+  discovered 2021+ runs lack entirely. `type=op` returns the full run history
+  (cast plus every replacement) and is used for every production. Playbill's
+  main cast list and its "Other Cast Replacements" list are kept apart in the
+  schema, but the source does not date every change, so neither list is a
+  verified opening-night roster. 6,981 productions matched; a dated Playbill
+  theatre also replaces a seed venue that names only the pre-Broadway tryout
+  house (*Show Boat* 1927 → Ziegfeld Theatre).
+- **Limits:** only shows whose Playbill record is tagged `venueType:broadway`
+  are matched, so tryouts, concerts and opera that the seed miscategorised stay
+  unmatched (382 of 7,178 seed productions before discovery). A few pages have
+  no person list. Notes are
+  human-written, so replacement dates are not normalised yet.
+
+### Drama Nerds Database — CC0 facts export
+
+- **What:** 13,372 productions (12,405 Broadway), 33,477 people, 338 venues and
+  221,736 cast credits. The export has dates, preview and performance counts,
+  venue, production type and a cast-name list.
+- **Where:** `https://www.dramanerds.com/api/v1/exports` (gzip NDJSON, mirrored
+  under `data/cache/dramanerds/`). Facts are released **CC0-1.0**; attribution is
+  not required, though the project asks for "The Drama Nerds Database".
+- **Use here:** gap-filler only. It fills a null opening/closing/preview date,
+  count, or missing New York venue, and supplies cast names when a production has
+  no cast credits at all (notably some discovered runs). Playbill always wins.
+- **Limits:** cast credits have no character labels; a minority of dates are
+  wrong or ambiguous (e.g. one title dated 1973 when its Broadway run was 2001),
+  so matching is title + opening-year only. It is not used to add titles absent
+  from the seed: ~257 Drama Nerds titles have no local match and most are
+  variants, concerts or ballets.
 
 ### CORGIS — Broadway weekly grosses
 

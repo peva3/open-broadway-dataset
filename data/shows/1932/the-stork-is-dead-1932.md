@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-09-23"
-  closing: null
+  closing: "1932-10-15"
 counts:
   previews: null
   performances: 27
@@ -22,7 +22,7 @@ venues:
     - name: "48th Street Theatre"
       city: "New York"
       start: "1932-09-23"
-      end: null
+      end: "1932-10-15"
       note: null
   pre_broadway:
     flagged: false
@@ -100,12 +100,29 @@ people:
       start: null
       end: null
       note: null
+    - character: "Madelaine"
+      performer: "Eve Farrell"
+      person_id: "32762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucien Bridier"
+      performer: "Mark Smith"
+      person_id: "82779"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "A H Woods"
+      person_id: "211"
+    - role: "Producer"
       name: "A H Woods"
       person_id: "211"
   crew: []
@@ -144,7 +161,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -174,12 +190,13 @@ sources:
 | --- | --- |
 | Opened | 1932-09-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-10-15 |
 | Performances | 27 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 48th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -194,8 +211,10 @@ No pre-Broadway engagement recorded.
 | Jerome | Robert Vivian |
 | Lola Faubert | Ninon Bunyea |
 | Lucien Bridier | Mark Smith |
+| Lucien Bridier | Mark Smith |
 | Madame Bridier | Nana Bryant |
 | Madelaine | Eva Farrell |
+| Madelaine | Eve Farrell |
 | Max | Frank Woodruff |
 | Paul de Gaumont | Fred Stewart |
 | Suzanne Bridier | Ethel Norris |
@@ -205,6 +224,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -222,6 +245,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | A H Woods |
 | producer | A H Woods |
 
 ## Stage Crew
@@ -236,6 +260,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | Fanny Hatton, Frederic Hatton |
+| Writer | Hans Kottow |
 | playwright | Hans Kottow |
 
 ## Box Office
@@ -256,7 +282,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-10-17"
   opening: "1986-10-26"
   closing: "1986-12-07"
 counts:
-  previews: null
+  previews: 11
   performances: 49
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1986-10-26"
       end: "1986-12-07"
@@ -163,7 +163,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Performer"
+      performer: "Charleen Clarke"
+      person_id: "15835"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Debra Camilleri"
+      person_id: "22725"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Ida Colalillo"
+      person_id: "47995"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Gary Graham"
+      person_id: "37702"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Alison Pounder"
+      person_id: "3604"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -171,6 +202,14 @@ people:
       role: "director"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "direction"
+      role: "Director"
+      name: "Diane Lynn Dupuy, C.M."
+      person_id: "pbp-dianelynndupuycm"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Diane Lynn Dupuy, C.M."
+      person_id: "pbp-dianelynndupuycm"
     - department: "design"
       role: "lighting designer"
       name: "Ken Billington"
@@ -179,10 +218,21 @@ people:
       role: "sound designer"
       name: "Lewis Mead"
       person_id: "67042"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Lewis Mead"
+      person_id: "67042"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Famous People Players"
+      person_id: "pbp-famouspeopleplayers"
   crew: []
   orchestra: []
   replacements: []
@@ -255,11 +305,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -281,19 +328,20 @@ sources:
 
 # A Little Like Magic
 
-*Original production · opened 26 October 1986 at the Lyceum Theatre (Broadway), New York*
+*Original production · opened 26 October 1986 at the Lyceum Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1986-10-26 |
-| Previewed from | — |
+| Previewed from | 1986-10-17 |
+| Previews | 11 |
 | Closed | 1986-12-07 |
 | Performances | 49 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -304,6 +352,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Performer | Charleen Clarke |
 | Performer | Charlene Clarke |
 | Performer | Darlene Arsenault |
 | Performer | Debbie Lim |
@@ -328,7 +377,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Debra Camilleri | Understudy/Swing |
+| Understudy | Alison Pounder | Understudy/Swing |
+| Understudy | Gary Graham | Understudy/Swing |
+| Understudy | Ida Colalillo | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -338,12 +396,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Diane Lynn Dupuy, C.M. |
+| Director | Diane Lynn Dupuy, C.M. |
 | director | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ken Billington |
+| Sound Design | Lewis Mead |
 | lighting designer | Ken Billington |
 | sound designer | Lewis Mead |
 
@@ -351,6 +413,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| General Manager | Maria Productions, Inc. |
+| General Press Representative | Mark Goldstaub |
+| Producer | Famous People Players |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Inc. Maria Productions |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -368,6 +434,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Diane Lynn Dupuy, C.M. |
+| Production Supervisor | Sam Ellis |
 | assistant to mr. billington | John McKernon |
 | production supervisor | Sam Ellis |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -403,8 +471,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -412,7 +478,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

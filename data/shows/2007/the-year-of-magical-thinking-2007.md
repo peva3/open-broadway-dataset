@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-03-06"
   opening: "2007-03-29"
   closing: "2007-08-25"
 counts:
-  previews: null
+  previews: 23
   performances: 144
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2007-03-29"
       end: "2007-08-25"
@@ -44,7 +44,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Joan Didion"
+      performer: "Maureen Anderman"
+      person_id: "77056"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -56,6 +62,14 @@ people:
       role: "director"
       name: "David Hare"
       person_id: "21818"
+    - department: "direction"
+      role: "Director"
+      name: "David Hare"
+      person_id: "21818"
+    - department: "direction"
+      role: "Associate Director"
+      name: "BT McNicholl"
+      person_id: "8013"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -92,6 +106,54 @@ people:
       role: "associate sound designer"
       name: "Walter Trarbach"
       person_id: "109339"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Kalman"
+      person_id: "53607"
+    - department: "design"
+      role: "Sound Design"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Hair Design"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Michelle Matland"
+      person_id: "79433"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Bobby Harrell"
+      person_id: "12287"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
   producers:
     - role: "producer"
       name: "Scott Rudin"
@@ -99,6 +161,27 @@ people:
     - role: "executive producer"
       name: "Stuart Thompson"
       person_id: "101874"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Executive Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Executive Producer"
+      name: "John Barlow"
+      person_id: "56842"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -107,6 +190,15 @@ people:
       name: "Karen Armstrong"
       person_id: "61756"
     - role: "stage manager"
+      name: "Martha Donaldson"
+      person_id: "75062"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "Stage Manager"
       name: "Martha Donaldson"
       person_id: "75062"
   orchestra: []
@@ -274,11 +366,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -306,7 +395,7 @@ sources:
 
 # The Year of Magical Thinking
 
-*Original play · opened 29 March 2007 at the Booth Theatre (Broadway), New York*
+*Original play · opened 29 March 2007 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -317,12 +406,13 @@ The Year of Magical Thinking is a memoir by Joan Didion, accounting of the year 
 | Field | Value |
 | --- | --- |
 | Opened | 2007-03-29 |
-| Previewed from | — |
+| Previewed from | 2007-03-06 |
+| Previews | 23 |
 | Closed | 2007-08-25 |
 | Performances | 144 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -340,7 +430,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Joan Didion | Maureen Anderman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -350,6 +446,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | BT McNicholl |
+| Director | David Hare |
 | associate director | BT McNicholl |
 | director | David Hare |
 
@@ -357,6 +455,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Michelle Matland |
+| Associate Lighting Design | Bobby Harrell |
+| Associate Scenic Design | Bryan Johnson, Jeffrey Hinchee |
+| Associate Sound Design | Tony Smolenski IV, Walter Trarbach |
+| Costume Design | Ann Roth |
+| Hair Design | Naomi Donne |
+| Lighting Design | Jean Kalman |
+| Make-Up Design | Naomi Donne |
+| Scenic Design | Bob Crowley |
+| Sound Design | Paul Arditti |
 | associate costume designer | Michelle Matland |
 | associate lighting designer | Bobby Harrell |
 | associate scenic designer | Bryan Johnson |
@@ -371,6 +479,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Daniel Swee |
+| Company Manager | Cassidy J Briggs |
+| Executive Producer | John Barlow, Stuart Thompson |
+| General Manager | James Triner, Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations, Chris Boneau, Heath Schwartz, Steven Padla |
+| Marketing | Eric Schnall |
+| Producer | Daryl Roth, Debra Black, Roger Berlind, Scott Rudin, The Shubert Organization |
 | advertising | Inc. Spotco |
 | casting | Daniel Swee |
 | company manager | Cassidy J Briggs |
@@ -384,6 +500,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Karen Armstrong |
+| Stage Manager | Martha Donaldson |
 | production manager | Aurora Productions |
 | production stage manager | Karen Armstrong |
 | stage manager | Martha Donaldson |
@@ -396,6 +515,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Deborah Hecht |
+| General Management Assistant | Megan Curren |
+| Playwright | Joan Didion |
+| Production Photographer | Brigitte Lacombe |
 | cover photo | Brigitte Lacombe |
 | dialect coach | Deborah Hecht |
 | general management associate | Caroline Prugh |
@@ -439,14 +562,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

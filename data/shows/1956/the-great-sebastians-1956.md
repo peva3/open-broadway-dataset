@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1956-01-04"
       end: "1956-06-02"
@@ -177,6 +177,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Sy Travers"
+      person_id: "pbp-sytravers"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,10 +192,22 @@ people:
       role: "conductor"
       name: "Danny Epstein"
       person_id: "21165"
+    - department: "music"
+      role: "Conductor"
+      name: "Danny Epstein"
+      person_id: "21165"
     - department: "direction"
       role: "director (staging)"
       name: "Bretaigne Windust"
       person_id: "12773"
+    - department: "direction"
+      role: "Director"
+      name: "Bretaigne Windust"
+      person_id: "12773"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "James Adams"
+      person_id: "51147"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -197,7 +216,25 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ruth Morley"
+      person_id: "97332"
+  producers:
+    - role: "Producer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - role: "Producer"
+      name: "Russel Crouse"
+      person_id: "96912"
   crew:
     - role: "production stage manager"
       name: "David Gray Jr."
@@ -206,6 +243,15 @@ people:
       name: "Peter Gumeny"
       person_id: "89195"
     - role: "assistant stage manager"
+      name: "Sheppard Kerman"
+      person_id: "99754"
+    - role: "Production Stage Manager"
+      name: "David Gray Jr."
+      person_id: "21791"
+    - role: "Stage Manager"
+      name: "Peter Gumeny"
+      person_id: "89195"
+    - role: "Assistant Stage Manager"
       name: "Sheppard Kerman"
       person_id: "99754"
   orchestra: []
@@ -240,7 +286,7 @@ awards:
     result: "nominated"
     recipient: "Mainbocher"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-mainbocher"
     productions:
       - "The Great Sebastians"
     production_ids:
@@ -295,7 +341,7 @@ sources:
 
 # The Great Sebastians
 
-*Original play · opened 04 January 1956 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 04 January 1956 at the ANTA Theatre, New York*
 
 ## Run
 
@@ -303,11 +349,12 @@ sources:
 | --- | --- |
 | Opened | 1956-01-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-06-02 |
 | Performances | 174 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -338,6 +385,7 @@ No pre-Broadway engagement recorded.
 | Sergeant Javorsky | Simon Oakland |
 | Sophie Cerny | Eugenia Rawls |
 | Third Soldier | Sheppard Kerman |
+| Unnamed role | Sy Travers |
 | Vlasta Habova | Peg Murray |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -346,22 +394,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Danny Epstein |
 | conductor | Danny Epstein |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | James Adams |
+| Director | Bretaigne Windust |
 | director (staging) | Bretaigne Windust |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Ruth Morley |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Raymond Sovey |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Raymond Sovey |
 
@@ -369,6 +427,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lawrence Farrell |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein, Leo Freedman |
+| Producer | Howard Lindsay, Russel Crouse |
 | company manager | Lawrence Farrell |
 | general manager | Herman Bernstein |
 | press representative | Abner D Klipstein |
@@ -377,6 +439,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Sheppard Kerman |
+| Production Stage Manager | David Gray Jr. |
+| Stage Manager | Peter Gumeny |
 | assistant stage manager | Sheppard Kerman |
 | production stage manager | David Gray Jr. |
 | stage manager | Peter Gumeny |
@@ -389,6 +454,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Men's costumes | Brooks Costume Company |
+| Miss Fontanne's Dresses | Mainbocher |
+| Writer | Howard Lindsay, Russel Crouse |
 | assistant to mr. sorvey | Ruth Morley |
 | assistant to mr. windust | James Adams |
 | playwright | Howard Lindsay |

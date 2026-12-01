@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-02-24"
-  closing: null
+  closing: "1936-06-01"
 counts:
   previews: null
   performances: 145
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1936-02-24"
-      end: null
+      end: "1936-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Newspaper Boy"
+      performer: "John Cort"
+      person_id: "57170"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,12 +157,23 @@ people:
       role: "director (staging)"
       name: "Reginald Bach"
       person_id: "92018"
+    - department: "direction"
+      role: "Staging"
+      name: "Reginald Bach"
+      person_id: "92018"
     - department: "design"
       role: "scenic designer"
       name: "Nicholas Yellenti"
       person_id: "84631"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
   producers:
     - role: "producer"
+      name: "Maurice Barber"
+      person_id: "77097"
+    - role: "Producer"
       name: "Maurice Barber"
       person_id: "77097"
   crew: []
@@ -193,7 +211,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -220,7 +237,7 @@ sources:
 
 # Love on the Dole
 
-*Unknown · opened 24 February 1936 at the Shubert Theatre (Broadway), New York*
+*Unknown · opened 24 February 1936 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -232,12 +249,13 @@ Love on the Dole is a 1933 novel by Walter Greenwood, about working-class povert
 | --- | --- |
 | Opened | 1936-02-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-06-01 |
 | Performances | 145 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -257,6 +275,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Bull | Helen Strickland |
 | Mrs. Dorbell | Marie De Becker |
 | Mrs. Jike | Carrie Weller |
+| Newspaper Boy | John Cort |
 | Newspaper boy | Johnny Cort |
 | Pat O'Leary | Barry Macollum |
 | Policeman | Jock McGraw |
@@ -270,6 +289,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -278,18 +301,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Reginald Bach |
 | director (staging) | Reginald Bach |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Nicholas Yellenti |
 | scenic designer | Nicholas Yellenti |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Maurice Barber |
 | producer | Maurice Barber |
 
 ## Stage Crew
@@ -304,6 +330,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Walter Greenwood |
+| Writer | Ronald Gow, Walter Greenwood |
 | playwright | Walter Greenwood |
 
 ## Box Office
@@ -324,7 +352,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

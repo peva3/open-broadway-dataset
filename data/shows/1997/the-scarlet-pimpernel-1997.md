@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-10-07"
   opening: "1997-11-09"
   closing: "2000-01-02"
 counts:
@@ -18,14 +18,491 @@ counts:
   intermissions: 0
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Minskoff Theatre"
+      city: "New York"
+      start: "1997-11-09"
+      end: "2000-01-02"
+      note: null
   pre_broadway:
     flagged: false
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Marguerite St. Just"
+      performer: "Christine Andreas"
+      person_id: "17886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carolee Carmello"
+      person_id: "14884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rachel York"
+      person_id: "90887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chauvelin"
+      performer: "Terrence Mann"
+      person_id: "103492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rex Smith"
+      person_id: "92333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marc Kudisch"
+      person_id: "72019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Percy Blakeney/The Scarlet Pimpernel; Grappin"
+      performer: "Douglas Sills"
+      person_id: "25745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Armand St. Just"
+      performer: "Gilles Chiasson"
+      person_id: "40550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Bohanek"
+      person_id: "51229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kirk McDonald"
+      person_id: "63929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coupeau; French jailer"
+      performer: "Eric Bennyhoff"
+      person_id: "31107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephonne Smith"
+      person_id: "101442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Timothy Eric Hart"
+      person_id: "105051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leggett"
+      performer: "Bill Bowers"
+      person_id: "11048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Doug Storm"
+      person_id: "25613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Llewellyn"
+      performer: "Pamela Burrell"
+      person_id: "86620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben"
+      performer: "Dave Clemmons"
+      person_id: "21395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ken Land"
+      person_id: "63182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Hindman"
+      person_id: "51652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neville"
+      performer: "R F Daley"
+      person_id: "90656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Darrin Baker"
+      person_id: "21337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephen Hope"
+      person_id: "101294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ozzy"
+      performer: "Ed Dixon"
+      person_id: "26549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harvey Evans"
+      person_id: "44563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessup; Executioner"
+      performer: "James Dybas"
+      person_id: "51437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles West"
+      person_id: "pbp-charleswest"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hastings"
+      performer: "William Thomas Evans"
+      person_id: "111594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Farleigh"
+      performer: "Allen Fitzpatrick"
+      person_id: "3761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Zemon"
+      person_id: "105686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matthew Shepard"
+      person_id: "76771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mercier"
+      performer: "Jeff Gardner"
+      person_id: "54175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David St Louis"
+      person_id: "22306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tussaud"
+      performer: "Philip Hoffman"
+      person_id: "89746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Masenheimer"
+      person_id: "22043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame St. Cyr; Ensemble"
+      performer: "Marine Jahan"
+      person_id: "73909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dewhurst"
+      performer: "James Judy"
+      person_id: "51725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Digby"
+      performer: "Sandy Rosenberg"
+      person_id: "98557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hal"
+      performer: "Ron Sharpe"
+      person_id: "95688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Hance"
+      person_id: "78747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Danny Gurwin"
+      person_id: "21173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Cyr"
+      performer: "Timothy Shew"
+      person_id: "105103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie"
+      performer: "Elizabeth Ward Land"
+      person_id: "29794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elton"
+      performer: "Adam Pelty"
+      person_id: "813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Roland"
+      person_id: "93095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Russell Garrett"
+      person_id: "96943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stephanie Bast"
+      person_id: "101119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nick Cavarra"
+      person_id: "84650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fisherman; Prince of Wales; Robespierre"
+      performer: "David Cromwell"
+      person_id: "21646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sutton Foster"
+      person_id: "102288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helene"
+      performer: "Melissa Hart"
+      person_id: "78102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lauri Landry"
+      person_id: "65167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chloe"
+      performer: "Alison Lory"
+      person_id: "3598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Don Mayo"
+      person_id: "24034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kevyn Morrow"
+      person_id: "63734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Katie Nutt"
+      person_id: "62771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Terry Richmond"
+      person_id: "103577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Craig Rubano"
+      person_id: "19990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles West"
+      person_id: "pbp-charleswest"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Percy Blakeney"
+      performer: "George Dvorsky"
+      person_id: "38637"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ron Bohmer"
+      person_id: "95599"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Paul Castree"
+      person_id: "87505"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Sarah Knapp"
+      person_id: "98751"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Catherine LaValle"
+      person_id: "15402"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ozzy"
+      performer: "Ed Sala"
+      person_id: "26627"
+      covers: null
+      start: null
+      end: null
+    - character: "Marguerite St. Just"
+      performer: "Lauri Landry"
+      person_id: "65167"
+      covers: null
+      start: null
+      end: null
+    - character: "Chauvelin"
+      performer: "Eric Bennyhoff"
+      person_id: "31107"
+      covers: null
+      start: null
+      end: null
+    - character: "Armand St. Just"
+      performer: "Craig Rubano"
+      person_id: "19990"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince of Wales; Robespierre"
+      performer: "James Dybas"
+      person_id: "51437"
+      covers: null
+      start: null
+      end: null
+    - character: "Dewhurst"
+      performer: "Adam Pelty"
+      person_id: "813"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -37,10 +514,399 @@ people:
       role: "lyricist"
       name: "Nan Knighton"
       person_id: "83363"
-  producers: []
-  crew: []
-  orchestra: []
-  replacements: []
+    - department: "music"
+      role: "Musical Director"
+      name: "Ron Melrose"
+      person_id: "95652"
+    - department: "music"
+      role: "Conductor"
+      name: "Ron Melrose"
+      person_id: "95652"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Wendy Bobbitt Cavett"
+      person_id: "109685"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Wendy Bobbitt Cavett"
+      person_id: "109685"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Andrew Wilder"
+      person_id: "4822"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Kim Scharnberg"
+      person_id: "63818"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Ron Melrose"
+      person_id: "95652"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Hunt"
+      person_id: "89233"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Adam Pelty"
+      person_id: "813"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Assistant Fight Director"
+      name: "David DeBesse"
+      person_id: "21665"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Longbottom"
+      person_id: "94441"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Longbottom"
+      person_id: "94441"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Tom Kosis"
+      person_id: "105474"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Darlene Wilson"
+      person_id: "21300"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Karl Richardson"
+      person_id: "61925"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ted Mather"
+      person_id: "103246"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Cynthia J Hawkins"
+      person_id: "20209"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Michael Simms"
+      person_id: "79181"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Traci Klainer"
+      person_id: "106052"
+  producers:
+    - role: "Producer"
+      name: "Pierre Cossette"
+      person_id: "pbp-pierrecossette"
+    - role: "Producer"
+      name: "Bill Haber"
+      person_id: "11140"
+    - role: "Producer"
+      name: "Hallmark Entertainment"
+      person_id: "pbp-hallmarkentertainment"
+    - role: "Producer"
+      name: "Ted Forstmann"
+      person_id: "103206"
+    - role: "Producer"
+      name: "Kathleen Raitt"
+      person_id: "62546"
+    - role: "Executive Producer"
+      name: "Tim Hawkins"
+      person_id: "104951"
+    - role: "Producer"
+      name: "Radio City Music Hall Productions"
+      person_id: "pbp-radiocitymusichallproductions"
+    - role: "Associate Producer"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
+  crew:
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Production Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Assistant Stage Manager"
+      name: "Bonnie L Becker"
+      person_id: "12426"
+    - role: "Assistant Stage Manager"
+      name: "Marcos Dinnerstein"
+      person_id: "72213"
+    - role: "Production Stage Manager"
+      name: "Bonnie L Becker"
+      person_id: "12426"
+    - role: "Stage Manager"
+      name: "Jack Gianino"
+      person_id: "50267"
+    - role: "Stage Manager"
+      name: "Kenneth J Davis"
+      person_id: "63363"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Wendy Bobbitt Cavett"
+      person_id: "109685"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Andrew Wilder"
+      person_id: "4822"
+      chair: null
+    - instrument: "Bass"
+      performer: "Richard Sarpola"
+      person_id: "93119"
+      chair: null
+    - instrument: "Bassoon & Contra Bassoon"
+      performer: "Gilbert DeJean"
+      person_id: "40468"
+      chair: null
+    - instrument: "Cellos"
+      performer: "Daniel D Miller"
+      person_id: "20890"
+      chair: null
+    - instrument: "Cellos"
+      performer: "Sarah Hewitt Roth"
+      person_id: "98734"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kelly Dent"
+      person_id: "pbp-kellydent"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Chris Komer"
+      person_id: "17728"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Robert Gustafson"
+      person_id: "pbp-robertgustafson"
+      chair: null
+    - instrument: "Percussion"
+      performer: "John Meyers"
+      person_id: "58153"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Benjamin Herman"
+      person_id: "9405"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mike Christianson"
+      person_id: "79578"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Chris Gekker"
+      person_id: "17706"
+      chair: null
+    - instrument: "Violas"
+      performer: "Leslie Tomkins"
+      person_id: "66783"
+      chair: null
+    - instrument: "Violas"
+      performer: "Liuh Wen Ting"
+      person_id: "68115"
+      chair: null
+    - instrument: "Violins"
+      performer: "Ashley Horne"
+      person_id: "pbp-ashleyhorne"
+      chair: null
+    - instrument: "Violins"
+      performer: "Joan Kwuon"
+      person_id: "pbp-joankwuon"
+      chair: null
+    - instrument: "Violins"
+      performer: "Lisa Matricardi"
+      person_id: "pbp-lisamatricardi"
+      chair: null
+    - instrument: "Violins"
+      performer: "Laura Oatts"
+      person_id: "pbp-lauraoatts"
+      chair: null
+    - instrument: "Violins"
+      performer: "Britt Swenson"
+      person_id: "13017"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "James Roe"
+      person_id: "pbp-jamesroe"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Edward Joffe"
+      person_id: "28024"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Danny Gurwin"
+      person_id: "21173"
+      character: "Armand St. Just"
+    - role: "Replacement Performer"
+      name: "Nick Cavarra"
+      person_id: "84650"
+      character: "Armand St. Just"
+    - role: "Replacement Performer"
+      name: "Timothy Eric Hart"
+      person_id: "105051"
+      character: "Chauvelin"
+    - role: "Replacement Performer"
+      name: "Tom Zemon"
+      person_id: "105686"
+      character: "Chauvelin"
+    - role: "Replacement Performer"
+      name: "Matthew Shepard"
+      person_id: "76771"
+      character: "Chauvelin; Percy Blakeney"
+    - role: "Replacement Performer"
+      name: "James Hindman"
+      person_id: "51652"
+      character: "Dewhurst; Lord Farleigh; Ozzy"
+    - role: "Replacement Performer"
+      name: "Ken Land"
+      person_id: "63182"
+      character: "Dewhurst; Lord Farleigh; Ozzy"
+    - role: "Replacement Performer"
+      name: "Elizabeth O'Neill"
+      person_id: "29699"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Emily Hsu"
+      person_id: "30721"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Alicia Irving"
+      person_id: "3530"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "John Lathan"
+      person_id: "57952"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Laura Schutter"
+      person_id: "65005"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Marine Jahan"
+      person_id: "73909"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Michael Halling"
+      person_id: "78745"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Robb McKindles"
+      person_id: "93638"
+      character: "Ensemble; Armand St. Just"
+    - role: "Replacement Performer"
+      name: "Mark McGrath"
+      person_id: "74724"
+      character: "Ensemble; Chauvelin"
+    - role: "Replacement Performer"
+      name: "David Masenheimer"
+      person_id: "22043"
+      character: "Ensemble; Chauvelin; Prince of Wales; Robespierre"
+    - role: "Replacement Performer"
+      name: "Cynthia Sophiea"
+      person_id: "20235"
+      character: "Ensemble; Lady Digby; Lady Llewellyn"
+    - role: "Replacement Performer"
+      name: "Jessica Phillips"
+      person_id: "55196"
+      character: "Ensemble; Marguerite St. Just; Marie"
+    - role: "Replacement Performer"
+      name: "T Doyle Leverett"
+      person_id: "102768"
+      character: "Jailer"
+    - role: "Replacement Performer"
+      name: "Sarah Knapp"
+      person_id: "98751"
+      character: "Lady Digby; Lady Llewellyn"
+    - role: "Replacement Performer"
+      name: "Elizabeth Ward Land"
+      person_id: "29794"
+      character: "Marguerite St. Just; Marguerite St. Just"
+    - role: "Replacement Performer"
+      name: "Mary Illes"
+      person_id: "75895"
+      character: "Marguerite St. Just; Marie"
+    - role: "Replacement Performer"
+      name: "Terry Richmond"
+      person_id: "103577"
+      character: "Marie"
+    - role: "Replacement Performer"
+      name: "Casey Nicholaw"
+      person_id: "15244"
+      character: "Neville"
+    - role: "Replacement Performer"
+      name: "William Thomas Evans"
+      person_id: "111594"
+      character: "Percy Blakeney"
+    - role: "Replacement Performer"
+      name: "Bryan Batt"
+      person_id: "13289"
+      character: "Percy Blakeney"
+    - role: "Replacement Performer"
+      name: "Nat Chandler"
+      person_id: "83712"
+      character: "Percy Blakeney"
+    - role: "Replacement Performer"
+      name: "Cynthia Leigh Heim"
+      person_id: "20214"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Drew Geraci"
+      person_id: "25820"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jennifer Smith"
+      person_id: "54606"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Stephen Hope"
+      person_id: "101294"
+      character: "Swing; Dewhurst; Lord Farleigh; Ozzy"
+    - role: "Replacement Performer"
+      name: "James Van Treuren"
+      person_id: "pbp-jamesvantreuren"
+      character: "Swing; Dewhurst; Lord Farleigh; Ozzy; Prince of Wales; Robespierre"
+    - role: "Replacement Performer"
+      name: "Peter Flynn"
+      person_id: "89150"
+      character: "Swing; Dewhurst; Lord Farleigh; Percy Blakeney"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-10-12"
@@ -584,17 +1450,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "theatre-unknown"
-  - "no-cast"
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -618,7 +1476,7 @@ sources:
 
 # The Scarlet Pimpernel
 
-*Original musical · opened 09 November 1997 at the venue unknown*
+*Original musical · opened 09 November 1997 at the Minskoff Theatre, New York*
 
 ## Summary
 
@@ -630,12 +1488,13 @@ The musical ran on Broadway from October 1997 to May 1999 at the Minskoff Theatr
 | Field | Value |
 | --- | --- |
 | Opened | 1997-11-09 |
-| Previewed from | — |
+| Previewed from | 1997-10-07 |
+| Previews | unknown |
 | Closed | 2000-01-02 |
 | Performances | 772 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | unknown |
+| Broadway theatre | Minskoff Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -644,43 +1503,226 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Armand St. Just | Gilles Chiasson |
+| Ben | Dave Clemmons |
+| Chauvelin | Terrence Mann |
+| Chloe | Alison Lory |
+| Coupeau; French jailer | Eric Bennyhoff |
+| Dewhurst | James Judy |
+| Elton | Adam Pelty |
+| Ensemble | Stephanie Bast |
+| Ensemble | Sutton Foster |
+| Ensemble | Terry Richmond |
+| Ensemble | Craig Rubano |
+| Ensemble | Don Mayo |
+| Ensemble | Katie Nutt |
+| Ensemble | Kevyn Morrow |
+| Ensemble | Lauri Landry |
+| Ensemble | Nick Cavarra |
+| Ensemble | Charles West |
+| Fisherman; Prince of Wales; Robespierre | David Cromwell |
+| Hal | Ron Sharpe |
+| Hastings | William Thomas Evans |
+| Helene | Melissa Hart |
+| Jessup; Executioner | James Dybas |
+| Lady Digby | Sandy Rosenberg |
+| Lady Llewellyn | Pamela Burrell |
+| Leggett | Bill Bowers |
+| Lord Farleigh | Allen Fitzpatrick |
+| Madame St. Cyr; Ensemble | Marine Jahan |
+| Marguerite St. Just | Christine Andreas |
+| Marie | Elizabeth Ward Land |
+| Mercier | Jeff Gardner |
+| Neville | R F Daley |
+| Ozzy | Ed Dixon |
+| Percy Blakeney/The Scarlet Pimpernel; Grappin | Douglas Sills |
+| St. Cyr | Timothy Shew |
+| Tussaud | Philip Hoffman |
+| Unnamed role | Stephen Hope |
+| Unnamed role | Stephonne Smith |
+| Unnamed role | Timothy Eric Hart |
+| Unnamed role | Tom Zemon |
+| Unnamed role | Carolee Carmello |
+| Unnamed role | Danny Gurwin |
+| Unnamed role | Darrin Baker |
+| Unnamed role | David Masenheimer |
+| Unnamed role | David St Louis |
+| Unnamed role | Doug Storm |
+| Unnamed role | Harvey Evans |
+| Unnamed role | James Bohanek |
+| Unnamed role | James Hindman |
+| Unnamed role | Ken Land |
+| Unnamed role | Kirk McDonald |
+| Unnamed role | Marc Kudisch |
+| Unnamed role | Matthew Shepard |
+| Unnamed role | Michael Hance |
+| Unnamed role | Rachel York |
+| Unnamed role | Rex Smith |
+| Unnamed role | Richard Roland |
+| Unnamed role | Russell Garrett |
+| Unnamed role | Charles West |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Armand St. Just | Craig Rubano | Understudy/Swing |
+| Chauvelin | Eric Bennyhoff | Understudy/Swing |
+| Dewhurst | Adam Pelty | Understudy/Swing |
+| Marguerite St. Just | Lauri Landry | Understudy/Swing |
+| Percy Blakeney | George Dvorsky | Understudy/Swing |
+| Prince of Wales; Robespierre | James Dybas | Understudy/Swing |
+| Swing | Catherine LaValle | Understudy/Swing |
+| Swing | Paul Castree | Understudy/Swing |
+| Swing | Sarah Knapp | Understudy/Swing |
+| Swing; Ozzy | Ed Sala | Understudy/Swing |
+| Understudy/Swing | Ron Bohmer | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Armand St. Just | Danny Gurwin | Replacement Performer |
+| Armand St. Just | Nick Cavarra | Replacement Performer |
+| Chauvelin | Timothy Eric Hart | Replacement Performer |
+| Chauvelin | Tom Zemon | Replacement Performer |
+| Chauvelin; Percy Blakeney | Matthew Shepard | Replacement Performer |
+| Dewhurst; Lord Farleigh; Ozzy | James Hindman | Replacement Performer |
+| Dewhurst; Lord Farleigh; Ozzy | Ken Land | Replacement Performer |
+| Ensemble | Elizabeth O'Neill | Replacement Performer |
+| Ensemble | Emily Hsu | Replacement Performer |
+| Ensemble | Alicia Irving | Replacement Performer |
+| Ensemble | John Lathan | Replacement Performer |
+| Ensemble | Laura Schutter | Replacement Performer |
+| Ensemble | Marine Jahan | Replacement Performer |
+| Ensemble | Michael Halling | Replacement Performer |
+| Ensemble; Armand St. Just | Robb McKindles | Replacement Performer |
+| Ensemble; Chauvelin | Mark McGrath | Replacement Performer |
+| Ensemble; Chauvelin; Prince of Wales; Robespierre | David Masenheimer | Replacement Performer |
+| Ensemble; Lady Digby; Lady Llewellyn | Cynthia Sophiea | Replacement Performer |
+| Ensemble; Marguerite St. Just; Marie | Jessica Phillips | Replacement Performer |
+| Jailer | T Doyle Leverett | Replacement Performer |
+| Lady Digby; Lady Llewellyn | Sarah Knapp | Replacement Performer |
+| Marguerite St. Just; Marguerite St. Just | Elizabeth Ward Land | Replacement Performer |
+| Marguerite St. Just; Marie | Mary Illes | Replacement Performer |
+| Marie | Terry Richmond | Replacement Performer |
+| Neville | Casey Nicholaw | Replacement Performer |
+| Percy Blakeney | William Thomas Evans | Replacement Performer |
+| Percy Blakeney | Bryan Batt | Replacement Performer |
+| Percy Blakeney | Nat Chandler | Replacement Performer |
+| Swing | Cynthia Leigh Heim | Replacement Performer |
+| Swing | Drew Geraci | Replacement Performer |
+| Swing | Jennifer Smith | Replacement Performer |
+| Swing; Dewhurst; Lord Farleigh; Ozzy | Stephen Hope | Replacement Performer |
+| Swing; Dewhurst; Lord Farleigh; Ozzy; Prince of Wales; Robespierre | James Van Treuren | Replacement Performer |
+| Swing; Dewhurst; Lord Farleigh; Percy Blakeney | Peter Flynn | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Andrew Wilder |
+| Assistant Musical Director | Wendy Bobbitt Cavett |
+| Associate Conductor | Wendy Bobbitt Cavett |
+| Conductor | Ron Melrose |
+| Musical Director | Ron Melrose |
+| Musical Supervisor | Jason Howland |
+| Orchestrator | Kim Scharnberg |
+| Vocal Arrangements | Ron Melrose |
 | composer | Frank Wildhorn |
 | lyricist | Nan Knighton |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Choreographer | Darlene Wilson, Tom Kosis |
+| Assistant Fight Director | David DeBesse |
+| Choreographer | Adam Pelty, Robert Longbottom |
+| Director | Peter Hunt, Robert Longbottom |
+| Fight Director | Rick Sordelet |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Costume Design | MaryAnn D Smith |
+| Assistant Lighting Design | Traci Klainer |
+| Assistant Scenic Design | Michael Simms |
+| Associate Costume Design | Angelina Avallone |
+| Associate Lighting Design | Ted Mather |
+| Associate Scenic Design | Anna Louizos |
+| Associate Sound Design | Cynthia J Hawkins, Peter Hylenski |
+| Costume Design | Jane Greenwood |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Natasha Katz |
+| Scenic Design | Andrew Jackness |
+| Sound Design | Karl Richardson |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Company Manager | Charles Underhill |
+| Associate Producer | Joshua Rosenblum |
+| Casting | Barry Moss, Julie Hughes, Mark Simon |
+| Company Manager | Charles Underhill, Ron Gubin |
+| Executive Producer | Tim Hawkins |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Marketing | FourFront, Inc. |
+| Press Representative | Adrian Bryan Brown, Andy Shearer, Barlow Hartman, Jackie Green, Michael Hartman, Stephen Pitalo, Wayne Wolfe |
+| Producer | Bill Haber, Hallmark Entertainment, Kathleen Raitt, Pierre Cossette, Radio City Music Hall Productions, Ted Forstmann |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Bonnie L Becker, Marcos Dinnerstein |
+| Production Manager | Peter Fulbright |
+| Production Stage Manager | Bonnie L Becker, Steven Beckler |
+| Stage Manager | Jack Gianino, Kenneth J Davis |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Richard Sarpola |
+| Bassoon & Contra Bassoon | Gilbert DeJean |
+| Cellos | Daniel D Miller, Sarah Hewitt Roth |
+| French Horn | Chris Komer, Kelly Dent |
+| Keyboards | Andrew Wilder, Robert Gustafson, Wendy Bobbitt Cavett |
+| Percussion | Benjamin Herman, John Meyers |
+| Trombone | Mike Christianson |
+| Trumpet | Chris Gekker |
+| Violas | Leslie Tomkins, Liuh Wen Ting |
+| Violins | Ashley Horne, Britt Swenson, Joan Kwuon, Laura Oatts, Lisa Matricardi |
+| Woodwinds | Andrew Sterman, Edward Joffe, James Roe |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Moving Light Programmer | Tiffany Yelton |
+| Based on the novel "The Scarlet Pimpernel" | Baroness Orczy |
+| Book | Nan Knighton |
+| Concert Master | Michael Roth |
+| Dance Arrangements | David Chase |
+| Dialect Coach | Stephen Gabis |
+| Fight Captain | Marcos Dinnerstein |
+| Lyrics | Nan Knighton |
+| Moving Light Programmer | Paul J Sonnleitner |
+| Music | Frank Wildhorn |
+| Musical Coordinator | John Miller |
+| Photographer | Joan Marcus |
+| Production Supervisor | Steven Beckler |
+| Special Effects | Jim Steinmeyer |
+| Technical Supervisor | Tech Production Services, Inc. |
 | source material (based on novel) | Baroness Orczy |
 
 ## Box Office
@@ -722,17 +1764,10 @@ Chauvelin arrives to meet with the Prince but is brushed aside so that the Leagu
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `theatre-unknown`, `no-cast`, `no-understudies`
 
 ## Sources
 

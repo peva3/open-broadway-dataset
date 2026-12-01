@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1951-09-14"
       end: "1951-11-10"
@@ -352,6 +352,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Card Player; Ensemble"
+      performer: "Jerry Ford"
+      person_id: "54924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bowery Musician"
+      performer: "Bernard Friedland"
+      person_id: "9598"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -360,14 +374,29 @@ people:
       role: "musical director"
       name: "David Lapin"
       person_id: "21960"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Lapin"
+      person_id: "21960"
+    - department: "music"
+      role: "Conductor"
+      name: "Jack Baker"
+      person_id: "50059"
     - department: "direction"
       role: "director (staging)"
+      name: "Charles K Freeman"
+      person_id: "16543"
+    - department: "direction"
+      role: "Staging"
       name: "Charles K Freeman"
       person_id: "16543"
   producers:
     - role: "producer"
       name: "George Brandt"
       person_id: "38414"
+    - role: "Producer"
+      name: "George W Brandt"
+      person_id: "39535"
   crew:
     - role: "stage manager"
       name: "Michael Ellis"
@@ -375,8 +404,29 @@ people:
     - role: "assistant stage manager"
       name: "Patsy Perroni"
       person_id: "87315"
+    - role: "Stage Manager"
+      name: "Michael Ellis"
+      person_id: "78632"
+    - role: "Assistant Stage Manager"
+      name: "Lester Laurence"
+      person_id: "66841"
+    - role: "Assistant Stage Manager"
+      name: "Patsy Perroni"
+      person_id: "87315"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "George Warren"
+      person_id: "39588"
+      character: "Jacobson"
+    - role: "Replacement Performer"
+      name: "Fred Ardath"
+      person_id: "36289"
+      character: "Mike"
+    - role: "Replacement Performer"
+      name: "Byron Conner"
+      person_id: "pbp-byronconner"
+      character: "Sailor"
 box_office:
   source: null
   first_week: null
@@ -434,7 +484,7 @@ sources:
 
 # Diamond Lil
 
-*Revival play · opened 14 September 1951 at the Broadway Theatre (Broadway), New York*
+*Revival play · opened 14 September 1951 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -447,11 +497,12 @@ Both West and the play were the final performers at the Nixon Theater in Pittsbu
 | --- | --- |
 | Opened | 1951-09-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-11-10 |
 | Performances | 67 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -467,11 +518,13 @@ No pre-Broadway engagement recorded.
 | Bill | Jack Howard |
 | Bowery Musician | Willie Creager |
 | Bowery Musician | Adrian Tei |
+| Bowery Musician | Bernard Friedland |
 | Bowery Musician | Roy Johnson |
 | Bowery Musician | Bernie Friedland |
 | Captain Cummings | Dan Matthews |
 | Card Player | Jerry Ford |
 | Card Player | Les Colodny |
+| Card Player; Ensemble | Jerry Ford |
 | Charlie | Charles Brown |
 | Chick Clark | Val Gould |
 | Dan Darcy | Sid Lawson |
@@ -515,16 +568,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jacobson | George Warren | Replacement Performer |
+| Mike | Fred Ardath | Replacement Performer |
+| Sailor | Byron Conner | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Jack Baker |
+| Musical Director | David Lapin |
 | musical director | David Lapin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles K Freeman |
 | director (staging) | Charles K Freeman |
 
 ## Design
@@ -535,6 +599,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | William S Levine |
+| Press Representative | Samuel J Friedman |
+| Producer | George W Brandt |
 | general manager | William S Levine |
 | press representative | Samuel J Friedman |
 | producer | George Brandt |
@@ -543,6 +610,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lester Laurence, Patsy Perroni |
+| Stage Manager | Michael Ellis |
 | assistant stage manager | Patsy Perroni |
 | stage manager | Michael Ellis |
 
@@ -554,6 +623,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Contractor | Jack Baker |
+| Writer | Mae West |
 | music contractor | Jack Baker |
 | playwright | Mae West |
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-02-16"
-  closing: null
+  closing: "1935-03-31"
 counts:
   previews: null
   performances: 0
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1935-02-16"
-      end: null
+      end: "1935-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -184,6 +184,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gibner"
+      performer: "Boris Alekin"
+      person_id: "pbp-borisalekin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivan Alexandrovich Chlestakov"
+      performer: "Michael Chekhov"
+      person_id: "78535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mischka"
+      performer: "E Korsak"
+      person_id: "26147"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,14 +213,28 @@ people:
       role: "director (staging)"
       name: "Michael Chekhov"
       person_id: "78535"
+    - department: "direction"
+      role: "Staging"
+      name: "Michael Chekhov"
+      person_id: "78535"
     - department: "design"
       role: "scenic designer"
+      name: "Youri Annakov"
+      person_id: "112328"
+    - department: "design"
+      role: "Scenic Design"
       name: "Youri Annakov"
       person_id: "112328"
   producers:
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Producer"
+      name: "The Moscow Art Players"
+      person_id: "pbp-themoscowartplayers"
   crew: []
   orchestra: []
   replacements: []
@@ -236,7 +271,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -258,7 +292,7 @@ sources:
 
 # Revisor
 
-*Original play · opened 16 February 1935 at the Majestic Theatre (Broadway), New York*
+*Original play · opened 16 February 1935 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -266,12 +300,13 @@ sources:
 | --- | --- |
 | Opened | 1935-02-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-03-31 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -289,12 +324,15 @@ No pre-Broadway engagement recorded.
 | Chief of Police | G Svoboda |
 | Derjimorda | P Rostoff |
 | Gibner | B Alekin |
+| Gibner | Boris Alekin |
 | Ivan Alexandrovich Chlestakov | M Chekhov |
+| Ivan Alexandrovich Chlestakov | Michael Chekhov |
 | Ivan Kuzmich Shpekin | A Zilinsky |
 | Korobkin | S Petrov |
 | Luka Lukich Khlopov | V Zelitzky |
 | Luka's Wife | N Tokarskaya |
 | Marya Antonovna | M Krijanowskaia |
+| Mischka | E Korsak |
 | Mishka | E Korsak |
 | Ossip | G Zagrebelsky |
 | Piotr Ivanovich Bobchinsky | S Strenkovsky |
@@ -310,6 +348,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -318,18 +360,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Michael Chekhov |
 | director (staging) | Michael Chekhov |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Youri Annakov |
 | scenic designer | Youri Annakov |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | S Hurok, The Moscow Art Players |
 | producer | S Hurok |
 
 ## Stage Crew
@@ -344,6 +389,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Nikolai Vassilievitch Gogol |
 | playwright | Nikolai Vassilievitch Gogol |
 
 ## Box Office
@@ -364,7 +410,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

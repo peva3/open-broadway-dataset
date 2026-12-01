@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-08-07"
-  closing: null
+  closing: "1928-09-15"
 counts:
   previews: null
   performances: 48
@@ -22,7 +22,7 @@ venues:
     - name: "Playhouse Theatre"
       city: "New York"
       start: "1928-08-07"
-      end: null
+      end: "1928-09-15"
       note: null
   pre_broadway:
     flagged: false
@@ -226,6 +226,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hettie Dowling"
+      performer: "Winifred Barry"
+      person_id: "111936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deacon Bains; Dr. Hickenlooper"
+      performer: "Ernest Pollock"
+      person_id: "31559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecil Ayleston; Irving Tillish"
+      performer: "Eustace Wyatt"
+      person_id: "32560"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -234,8 +255,15 @@ people:
       role: "director (staging)"
       name: "Lumsden Hare"
       person_id: "70225"
+    - department: "direction"
+      role: "Staging"
+      name: "Lumsden Hare"
+      person_id: "70225"
   producers:
     - role: "producer"
+      name: "Joseph E Shea"
+      person_id: "59565"
+    - role: "Producer"
       name: "Joseph E Shea"
       person_id: "59565"
   crew: []
@@ -274,7 +302,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -304,12 +331,13 @@ sources:
 | --- | --- |
 | Opened | 1928-08-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-09-15 |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Playhouse Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -321,7 +349,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Adelbert Shoop | Frank Johnson |
 | Cecil Ayleston | Eustace Wyatt |
+| Cecil Ayleston; Irving Tillish | Eustace Wyatt |
 | Deacon Bains | Ernest Pollock |
+| Deacon Bains; Dr. Hickenlooper | Ernest Pollock |
 | Eighth Choir Singer | Louise Ross |
 | Elmer Gantry | Edward Pawley |
 | Father Harvey | Frank Shannon |
@@ -333,6 +363,7 @@ No pre-Broadway engagement recorded.
 | Fourth Trumpeter | Agnes Geraldi |
 | Frank Shallard | Robert Harrigan |
 | Hettie Dowling | Winfred Barry |
+| Hettie Dowling | Winifred Barry |
 | Josiah Jessup | Eugene Blake |
 | Lily Anderson | Rose Burdick |
 | Lulu Bains | Gwendolyn Hathaway |
@@ -354,6 +385,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -362,6 +397,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lumsden Hare |
 | director (staging) | Lumsden Hare |
 
 ## Design
@@ -372,6 +408,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Joseph E Shea |
 | producer | Joseph E Shea |
 
 ## Stage Crew
@@ -386,6 +423,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material (from the novel) | Sinclair Lewis |
+| Writer | Patrick Kearney |
 | playwright | Patrick Kearney |
 
 ## Box Office
@@ -406,7 +445,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

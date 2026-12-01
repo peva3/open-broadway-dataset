@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2013-12-20"
   opening: "2014-01-16"
   closing: "2014-03-02"
 counts:
-  previews: null
+  previews: 28
   performances: 52
   intermissions: 0
 runtime_minutes: null
@@ -156,7 +156,169 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Young Woman"
+      performer: "Rebecca Hall"
+      person_id: "91871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother"
+      performer: "Suzanne Bertish"
+      person_id: "102304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lover"
+      performer: "Morgan Spector"
+      person_id: "81811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Husband"
+      performer: "Michael Cumpsty"
+      person_id: "78564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Husband in Tenement/Second Man/Bailiff/Barber"
+      performer: "Damian Baldet"
+      person_id: "20573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Telephone Girl/Young Girl in Tenement"
+      performer: "Ashley Bell"
+      person_id: "7466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor/Judge"
+      performer: "Jeff Biehl"
+      person_id: "54140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man in Bar/Defense Lawyer"
+      performer: "Arnie Burton"
+      person_id: "6687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Filing Clerk/Boy in Bar/Second Reporter"
+      performer: "Ryan Dinning"
+      person_id: "97526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Reporter/Second Guard"
+      performer: "Scott Drummond"
+      person_id: "98957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man in Tenement/Man in Bar/First Guard"
+      performer: "Dion Graham"
+      person_id: "23625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adding Clerk/Priest"
+      performer: "Edward James Hyland"
+      person_id: "28019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellboy/Barber"
+      performer: "Jason Loughlin"
+      person_id: "53154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman in Tenement/Woman in Bar/Nurse/Court Reporter"
+      performer: "Maria Christina Oliveras"
+      person_id: "73171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jailer"
+      performer: "Daniel Pearce"
+      person_id: "21034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stenographer/Mother in Tenement/Matron"
+      performer: "Henny Russell"
+      person_id: "45887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wife in Tenement/Woman in Bar"
+      performer: "Karen Walsh"
+      person_id: "61852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man in Bar/Prosecution Lawyer"
+      performer: "Michael Warner"
+      person_id: "79276"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Young Woman"
+      performer: "Ashley Bell"
+      person_id: "7466"
+      covers: null
+      start: null
+      end: null
+    - character: "Man in Tenement/Man in Bar/First Guard; Doctor/Judge; Man in Bar/Prosecution Lawyer"
+      performer: "Scott Drummond"
+      person_id: "98957"
+      covers: null
+      start: null
+      end: null
+    - character: "Lover; Filing Clerk/Boy in Bar/Second Reporter; Husband in Tenement/Second Man/Bailiff/Barber"
+      performer: "Jason Loughlin"
+      person_id: "53154"
+      covers: null
+      start: null
+      end: null
+    - character: "Stenographer/Mother in Tenement/Matron; Wife in Tenement/Woman in Bar"
+      performer: "Maria Christina Oliveras"
+      person_id: "73171"
+      covers: null
+      start: null
+      end: null
+    - character: "Man in Bar/Defense Lawyer; Adding Clerk/Priest"
+      performer: "Daniel Pearce"
+      person_id: "21034"
+      covers: null
+      start: null
+      end: null
+    - character: "Husband"
+      performer: "Michael Warner"
+      person_id: "79276"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -176,6 +338,58 @@ people:
       role: "producer (artistic director, roundabout theatre company)"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Lyndsey Turner"
+      person_id: "70390"
+    - department: "direction"
+      role: "Choreography"
+      name: "Sam Pinkleton"
+      person_id: "98172"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Osheen Jones"
+      person_id: "pbp-osheenjones"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Amanda Chambers"
+      person_id: "pbp-amandachambers"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Audience Development"
+      name: "Tom O'Connor"
+      person_id: "pbp-tomoconnor"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Associate Managing Director"
+      name: "Greg Backstrom"
+      person_id: "41875"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "scenic designer"
       name: "Es Devlin"
@@ -192,6 +406,58 @@ people:
       role: "costume designer"
       name: "Michael Krass"
       person_id: "78863"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Sound Design"
+      name: "Matt Tierney"
+      person_id: "76635"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Tiffany Hicks"
+      person_id: "104887"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Evan Adamson"
+      person_id: "pbp-evanadamson"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Tess James"
+      person_id: "pbp-tessjames"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Isabelle Coler"
+      person_id: "pbp-isabellecoler"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Robert Croghan"
+      person_id: "pbp-robertcroghan"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Lillian Kingery"
+      person_id: "pbp-lilliankingery"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Alex Mannix"
+      person_id: "pbp-alexmannix"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -199,7 +465,19 @@ people:
     - role: "producer (general manager, roundabout theatre company)"
       name: "Sydney Beers"
       person_id: "102516"
-  crew: []
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Stage Manager"
+      name: "Mark Dobrow"
+      person_id: "74617"
+    - role: "Props Supervisor"
+      name: "Buist Bickley"
+      person_id: "13458"
   orchestra: []
   replacements: []
 box_office:
@@ -345,13 +623,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -389,7 +663,8 @@ Machinal has appeared on a variety of lists of the greatest plays.
 | Field | Value |
 | --- | --- |
 | Opened | 2014-01-16 |
-| Previewed from | — |
+| Previewed from | 2013-12-20 |
+| Previews | 28 |
 | Closed | 2014-03-02 |
 | Performances | 52 |
 | Intermissions | 0 |
@@ -409,6 +684,19 @@ No pre-Broadway engagement recorded.
 | A Lover | Morgan Spector |
 | A Mother | Suzanne Bertish |
 | A Young Woman | Rebecca Hall |
+| Adding Clerk/Priest | Edward James Hyland |
+| Bellboy/Barber | Jason Loughlin |
+| Doctor/Judge | Jeff Biehl |
+| Filing Clerk/Boy in Bar/Second Reporter | Ryan Dinning |
+| First Reporter/Second Guard | Scott Drummond |
+| Husband | Michael Cumpsty |
+| Husband in Tenement/Second Man/Bailiff/Barber | Damian Baldet |
+| Jailer | Daniel Pearce |
+| Lover | Morgan Spector |
+| Man in Bar/Defense Lawyer | Arnie Burton |
+| Man in Bar/Prosecution Lawyer | Michael Warner |
+| Man in Tenement/Man in Bar/First Guard | Dion Graham |
+| Mother | Suzanne Bertish |
 | Performer | Damian Baldet |
 | Performer | Daniel Pearce |
 | Performer | Dion Graham |
@@ -422,13 +710,29 @@ No pre-Broadway engagement recorded.
 | Performer | Michael Warner |
 | Performer | Ryan Dinning |
 | Performer | Scott Drummond |
+| Stenographer/Mother in Tenement/Matron | Henny Russell |
+| Telephone Girl/Young Girl in Tenement | Ashley Bell |
+| Wife in Tenement/Woman in Bar | Karen Walsh |
 | Woman in Tenement, Bar/Nurse/Court Reporter | Maria Christina Oliveras |
+| Woman in Tenement/Woman in Bar/Nurse/Court Reporter | Maria Christina Oliveras |
+| Young Woman | Rebecca Hall |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Husband | Michael Warner | Understudy/Swing |
+| Lover; Filing Clerk/Boy in Bar/Second Reporter; Husband in Tenement/Second Man/Bailiff/Barber | Jason Loughlin | Understudy/Swing |
+| Man in Bar/Defense Lawyer; Adding Clerk/Priest | Daniel Pearce | Understudy/Swing |
+| Man in Tenement/Man in Bar/First Guard; Doctor/Judge; Man in Bar/Prosecution Lawyer | Scott Drummond | Understudy/Swing |
+| Stenographer/Mother in Tenement/Matron; Wife in Tenement/Woman in Bar | Maria Christina Oliveras | Understudy/Swing |
+| Young Woman | Ashley Bell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -438,6 +742,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Osheen Jones |
+| Assistant to the Choreographer | Amanda Chambers |
+| Choreography | Sam Pinkleton |
+| Director | Lyndsey Turner |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Managing Director | Greg Backstrom |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Audience Development | Tom O'Connor |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | director | Lyndsey Turner |
 | producer (artistic director, roundabout theatre company) | Todd Haimes |
 | producer (executive director, roundabout theatre company) | Julia C Levy |
@@ -447,6 +764,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Costume Designer | Isabelle Coler, Lillian Kingery, Robert Croghan |
+| Assistant to the Lighting Designer | Alex Mannix |
+| Associate Costume Designer | Tracy Christensen |
+| Associate Lighting Designer | Tess James |
+| Associate Set Designer | Evan Adamson |
+| Associate Sound Designer | Alex Neumann |
+| Costume Design | Michael Krass |
+| Lighting Design | Jane Cox |
+| Make-up Design | Tiffany Hicks |
+| Sound Design | Matt Tierney |
+| Wig and Hair Design | Paul Huntley |
 | costume designer | Michael Krass |
 | lighting designer | Jane Cox |
 | scenic designer | Es Devlin |
@@ -456,13 +784,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| <i>Machinal</i> General Manager | Denise Cooper |
+| Advertising | SpotCo |
+| Associate General Manager | Maggie Cantrick |
+| Casting | Carrie Gardner, Jim Carnahan |
+| Company Manager | Carly DiFulvio Allen |
+| General Press Representative | Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | general manager | Denise Cooper |
 | producer | Roundabout Theatre Company |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Beverly Jenkins |
+| Props Supervisor | Buist Bickley |
+| Stage Manager | Mark Dobrow |
 
 ## Orchestra
 
@@ -472,6 +814,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Captain | Jason Loughlin |
+| Dialect Coach | Kate Wilson |
+| Original Music | Matthew Herbert |
+| Playwright | Sophie Treadwell |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Set Design | Es Devlin |
 | playwright | Sophie Treadwell |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -515,14 +864,9 @@ A young woman works as a low-level stenographer and lives with her mother. She f
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

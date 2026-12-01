@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-10-27"
   opening: "1965-11-04"
   closing: "1965-11-06"
 counts:
-  previews: null
+  previews: 9
   performances: 4
   intermissions: 0
 runtime_minutes: null
@@ -65,12 +65,96 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mrs. Edna Simon"
+      performer: "Mabel Albertson"
+      person_id: "pbp-mabelalbertson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanor Wellspot"
+      performer: "Shannon Bolin"
+      person_id: "99485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michel Wellspot"
+      performer: "Heywood Hale Broun"
+      person_id: "46936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willy"
+      performer: "MacIntyre Dixon"
+      person_id: "71171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward T. Wellspot"
+      performer: "Thomas Ewell"
+      person_id: "104450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily Wellspot"
+      performer: "Judy Frank"
+      person_id: "pbp-judyfrank"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spiros Olympus"
+      performer: "Robert H Harris"
+      person_id: "94188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lionel Wellspot"
+      performer: "Joe Ponazecki"
+      person_id: "56470"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Emily Wellspot"
+      performer: "Anne Baker"
+      person_id: "pbp-annebaker"
+      covers: null
+      start: null
+      end: null
+    - character: "Lionel Wellspot; Willy"
+      performer: "Ronald Boston"
+      person_id: "pbp-ronaldboston"
+      covers: null
+      start: null
+      end: null
+    - character: "Eleanor Wellspot; Mrs. Edna Simon"
+      performer: "Sylvia Davis"
+      person_id: "102632"
+      covers: null
+      start: null
+      end: null
+    - character: "Edward T. Wellspot; Michel Wellspot; Spiros Olympus"
+      performer: "John Cecil Holm"
+      person_id: "57104"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Fred Coe"
+      person_id: "36352"
+    - department: "direction"
+      role: "Director"
       name: "Fred Coe"
       person_id: "36352"
     - department: "design"
@@ -81,8 +165,26 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
   producers:
     - role: "producer"
+      name: "David Karr"
+      person_id: "21900"
+    - role: "Producer"
+      name: "Fred Coe"
+      person_id: "36352"
+    - role: "Producer"
       name: "David Karr"
       person_id: "21900"
   crew:
@@ -92,6 +194,12 @@ people:
     - role: "production stage manager"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - role: "Production Stage Manager"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+    - role: "Stage Manager"
+      name: "Ellen Wittman"
+      person_id: "30026"
   orchestra: []
   replacements: []
 box_office:
@@ -123,12 +231,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -154,7 +259,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1965-11-04 |
-| Previewed from | — |
+| Previewed from | 1965-10-27 |
+| Previews | 9 |
 | Closed | 1965-11-06 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -170,17 +276,34 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Edward T. Wellspot | Thomas Ewell |
+| Eleanor Wellspot | Shannon Bolin |
+| Emily Wellspot | Judy Frank |
+| Lionel Wellspot | Joe Ponazecki |
+| Michel Wellspot | Heywood Hale Broun |
+| Mrs. Edna Simon | Mabel Albertson |
 | Performer | Tom Ewell |
 | Performer | Heywood Hale Broun |
 | Performer | Joe Ponazecki |
 | Performer | MacIntyre Dixon |
 | Performer | Shannon Bolin |
+| Spiros Olympus | Robert H Harris |
+| Willy | MacIntyre Dixon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Edward T. Wellspot; Michel Wellspot; Spiros Olympus | John Cecil Holm | Understudy/Swing |
+| Eleanor Wellspot; Mrs. Edna Simon | Sylvia Davis | Understudy/Swing |
+| Emily Wellspot | Anne Baker | Understudy/Swing |
+| Lionel Wellspot; Willy | Ronald Boston | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -190,12 +313,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Fred Coe |
 | director | Fred Coe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Lighting Design | Robert Randolph |
+| Scenic Design | Robert Randolph |
 | costume designer | Ruth Morley |
 | scenic designer | Robert Randolph |
 
@@ -203,12 +330,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Karl N Bernstein |
+| Producer | David Karr, Fred Coe |
 | producer | David Karr |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Porter Van Zandt |
+| Stage Manager | Ellen Wittman |
 | production stage manager | Porter Van Zandt |
 | stage manager | Ellen Wittman |
 
@@ -220,6 +351,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | Jack Richardson |
 | playwright | Jack Richardson |
 
 ## Box Office
@@ -240,8 +372,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -249,7 +379,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

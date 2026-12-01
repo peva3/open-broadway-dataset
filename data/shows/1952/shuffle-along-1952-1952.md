@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1952-05-08"
-  closing: null
+  closing: "1952-05-10"
 counts:
   previews: null
   performances: 4
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1952-05-08"
-      end: null
+      end: "1952-05-10"
       note: null
   pre_broadway:
     flagged: false
@@ -422,6 +422,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Margie; Model"
+      performer: "Sara Lou Harris"
+      person_id: "98645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Frederick Graham; Singer"
+      performer: "TS Krlgarin"
+      person_id: "102904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Joseph Gantt; Singer"
+      performer: "William McDaniel"
+      person_id: "111146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pvt. Cyphus Brown"
+      performer: "FE Miller"
+      person_id: "33323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cpl. Louie Bauche; Singer"
+      performer: "Leslie Scott"
+      person_id: "66763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosa Pasini; Singer"
+      performer: "Louise Woods"
+      person_id: "69666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sgt. Mabel Powers; Singer"
+      performer: "Marie Young"
+      person_id: "73770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bugler; Singer"
+      performer: "William Dillard"
+      person_id: "110499"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -446,6 +502,14 @@ people:
       role: "lyricist"
       name: "Noble Sissle"
       person_id: "85070"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Charles C Cooke"
+      person_id: "16034"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Claude Garreau"
+      person_id: "18775"
     - department: "direction"
       role: "choreographer"
       name: "Henry LeTang"
@@ -454,6 +518,14 @@ people:
       role: "director"
       name: "Paul Gerard Smith"
       person_id: "87633"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Gerard Smith"
+      person_id: "87633"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Henry LeTang"
+      person_id: "46233"
     - department: "design"
       role: "scenic designer"
       name: "Albert R Johnson"
@@ -462,11 +534,22 @@ people:
       role: "costume designer"
       name: "Waldo Angelo"
       person_id: "108780"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Waldo Angelo"
+      person_id: "108780"
   producers:
     - role: "producer (in association with)"
       name: "Grace Rosenfeld"
       person_id: "41681"
     - role: "producer"
+      name: "Irving Gaumont"
+      person_id: "48748"
+    - role: "Producer"
       name: "Irving Gaumont"
       person_id: "48748"
   crew: []
@@ -504,7 +587,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -530,7 +612,7 @@ sources:
 
 # Shuffle Along [1952]
 
-*Revival production · opened 08 May 1952 at the Broadway Theatre (Broadway), New York*
+*Revival production · opened 08 May 1952 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -544,12 +626,13 @@ A 2016 adaptation, Shuffle Along, or, the Making of the Musical Sensation of 192
 | --- | --- |
 | Opened | 1952-05-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1952-05-10 |
 | Performances | 4 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Broadway Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -560,11 +643,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bugler | William Dillard |
+| Bugler; Singer | William Dillard |
 | Capt. Frederick Graham | TS Krlgarin |
+| Capt. Frederick Graham; Singer | TS Krlgarin |
 | Capt. Harry Gaillard | Napoleon Reed |
 | Chaplain | Laurence Watson |
 | Col. Alexander Popham | Earl Sydnor |
 | Cpl. Betty Lee | Thelma Carpenter |
+| Cpl. Louie Bauche; Singer | Leslie Scott |
 | Dancer | Smalls Boykin |
 | Dancer | Sophie Miller |
 | Dancer | Stefhan Maroud |
@@ -596,13 +682,18 @@ No pre-Broadway engagement recorded.
 | Laura Popham | Urylee Leonardos |
 | Lt. Jim Crocker | Avon Long |
 | Mable | Mable Lee |
+| Major Joseph Gantt; Singer | William McDaniel |
 | Margie | Sara Lou Harris |
+| Margie; Model | Sara Lou Harris |
 | Model | Courteney Olden |
 | Model | Lois Kibler |
+| Pvt. Cyphus Brown | FE Miller |
 | Pvt. Cyphus Brown | Flournoy Miller |
 | Pvt. Longitude Lane | Hamtree Harrington |
+| Rosa Pasini; Singer | Louise Woods |
 | Sgt. Lucy Duke | Delores Martin |
 | Sgt. Mabel Powers | Marie Young |
+| Sgt. Mabel Powers; Singer | Marie Young |
 | Sgt. Rocky Mason | James E Wall |
 | Singer | William McDaniel |
 | Singer | Freddy Marshall |
@@ -622,10 +713,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Charles C Cooke |
+| Vocal Arrangements | Claude Garreau |
 | composer | Eubie Blake |
 | composer (additional music) | Joseph Meyer |
 | lyricist | Noble Sissle |
@@ -636,6 +733,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Henry LeTang |
+| Director | Paul Gerard Smith |
 | choreographer | Henry LeTang |
 | director | Paul Gerard Smith |
 
@@ -643,6 +742,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Waldo Angelo |
+| Scenic Design | Albert R Johnson |
 | costume designer | Waldo Angelo |
 | scenic designer | Albert R Johnson |
 
@@ -650,6 +751,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Karl N Bernstein, Merle Debuskey |
+| Producer | Irving Gaumont |
 | producer | Irving Gaumont |
 | producer (in association with) | Grace Rosenfeld |
 
@@ -665,6 +768,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional lyrics | Floyd Huddleston |
+| Additional music | Joseph Meyer |
+| Entire Production Devised and Staged by | George Hale |
+| Featured Songs with Lyrics | Joan Javitts |
+| Lyrics | Noble Sissle |
+| Music | Eubie Blake |
+| Produced in association with | Grace Rosenfeld |
+| Revised Book | FE Miller, Paul Gerard Smith |
 | bookwriter | Paul Gerard Smith |
 
 ## Box Office
@@ -685,7 +796,6 @@ Two dishonest partners in a grocery store, Sam Peck and Steve Jenkins, both run 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

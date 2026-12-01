@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-10-12"
   opening: "1981-10-29"
   closing: "1981-10-31"
 counts:
-  previews: null
+  previews: 20
   performances: 4
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1981-10-29"
       end: "1981-10-31"
@@ -100,12 +100,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Andrew Allenson; Charlie Milton"
+      performer: "James Cahill"
+      person_id: "51301"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Allenson; Bobby Bullins"
+      performer: "Ronald Frazier"
+      person_id: "95757"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen Bullins"
+      performer: "Le Clanché du Rand"
+      person_id: "pbp-leclanchedurand"
+      covers: null
+      start: null
+      end: null
+    - character: "Diane Ashe"
+      performer: "Marsha Waterbury"
+      person_id: "74962"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "J Ranelli"
+      person_id: "49211"
+    - department: "direction"
+      role: "Director"
       name: "J Ranelli"
       person_id: "49211"
     - department: "design"
@@ -124,6 +152,22 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Arden Fingerhut"
+      person_id: "6499"
+    - department: "design"
+      role: "Hair Design"
+      name: "John D Quaglia"
+      person_id: "57215"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -131,6 +175,27 @@ people:
     - role: "producer"
       name: "Tommy Valando"
       person_id: "105773"
+    - role: "Producer"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Producer"
+      name: "Wayne M Rogers"
+      person_id: "109608"
+    - role: "Producer"
+      name: "Warner Theatre Productions, Inc."
+      person_id: "pbp-warnertheatreproductionsinc"
+    - role: "Producer"
+      name: "Ron Dante"
+      person_id: "95611"
+    - role: "Producer"
+      name: "Tommy Valando"
+      person_id: "105773"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Original Producer"
+      name: "Hartford Stage"
+      person_id: "pbp-hartfordstage"
   crew:
     - role: "stage manager"
       name: "Bill McIntyre"
@@ -138,6 +203,12 @@ people:
     - role: "production stage manager"
       name: "Frank Marino"
       person_id: "35723"
+    - role: "Production Stage Manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "Stage Manager"
+      name: "Bill McIntyre"
+      person_id: "11208"
   orchestra: []
   replacements: []
 box_office:
@@ -169,12 +240,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -193,19 +261,20 @@ sources:
 
 # Einstein and the Polar Bear
 
-*Original play · opened 29 October 1981 at the Cort Theatre (Broadway), New York*
+*Original play · opened 29 October 1981 at the Cort Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1981-10-29 |
-| Previewed from | — |
+| Previewed from | 1981-10-12 |
+| Previews | 20 |
 | Closed | 1981-10-31 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -231,7 +300,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrew Allenson; Charlie Milton | James Cahill | Understudy/Swing |
+| Bill Allenson; Bobby Bullins | Ronald Frazier | Understudy/Swing |
+| Diane Ashe | Marsha Waterbury | Understudy/Swing |
+| Helen Bullins | Le Clanché du Rand | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -241,12 +319,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | J Ranelli |
 | director | J Ranelli |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Hair Design | John D Quaglia |
+| Lighting Design | Arden Fingerhut |
+| Scenic Design | Fred Voelpel |
 | costume designer | Nancy Potts |
 | hair designer | John D Quaglia |
 | lighting designer | Arden Fingerhut |
@@ -256,6 +339,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Marilyn Szatmary |
+| General Manager | Max Allentuck |
+| General Press Representative | Bill Evans &amp; Associates |
+| Original Producer | Hartford Stage |
+| Producer | Emanuel Azenberg, Max Allentuck, Ron Dante, Tommy Valando, Warner Theatre Productions, Inc., Wayne M Rogers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Marilyn Szatmary |
 | general manager | Max Allentuck |
@@ -267,6 +356,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frank Marino |
+| Stage Manager | Bill McIntyre |
 | production stage manager | Frank Marino |
 | stage manager | Bill McIntyre |
 
@@ -278,6 +369,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Initially presented as a staged reading at | The Eugene O'Neill Memorial Theatre Center |
+| Photographer | Martha Swope |
+| Technical Supervisor | Arthur P Siccardi |
+| Writer | Tom Griffin |
 | playwright | Tom Griffin |
 | production photographer | Martha Swope |
 | technical supervisor | Arthur Siccardi |
@@ -301,8 +396,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -310,7 +403,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

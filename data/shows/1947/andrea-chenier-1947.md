@@ -170,6 +170,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dumas; Fleville"
+      performer: "Arthur Newman"
+      person_id: "7203"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -182,6 +189,10 @@ people:
       role: "composer"
       name: "Umberto Giordano"
       person_id: "106409"
+    - department: "music"
+      role: "Musical Director"
+      name: "Laszlo Halasz"
+      person_id: "64841"
     - department: "direction"
       role: "director (staging)"
       name: "Theodore Komisarjevsky"
@@ -190,14 +201,29 @@ people:
       role: "choreographer"
       name: "William Dollar"
       person_id: "110506"
+    - department: "direction"
+      role: "Staging"
+      name: "Theodore Komisarjevsky"
+      person_id: "104156"
+    - department: "direction"
+      role: "Choreographer"
+      name: "William Dollar"
+      person_id: "110506"
     - department: "design"
       role: "scenic designer"
+      name: "HA Condell"
+      person_id: "42755"
+    - department: "design"
+      role: "Scenic Design"
       name: "HA Condell"
       person_id: "42755"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Center Light Opera Company"
+      person_id: "pbp-newyorkcitycenterlightoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -263,6 +289,7 @@ sources:
 | --- | --- |
 | Opened | 1947-04-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-04-09 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -289,6 +316,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Job Sanders |
 | Dancer | Ruth Sabotka |
 | Dumas | Arthur Newman |
+| Dumas; Fleville | Arthur Newman |
 | Fouquier | Edwin Dunning |
 | Gerard | Enzo Mascherini |
 | Incredible | Nathaniel Sprinzena |
@@ -305,10 +333,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Laszlo Halasz |
 | composer | Umberto Giordano |
 | musical director | Laszlo Halasz |
 
@@ -316,6 +349,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | William Dollar |
+| Staging | Theodore Komisarjevsky |
 | choreographer | William Dollar |
 | director (staging) | Theodore Komisarjevsky |
 
@@ -323,12 +358,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | HA Condell |
 | scenic designer | HA Condell |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Center Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -343,6 +380,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | Luigia Mica |
+| Music | Umberto Giordano |
 | librettist | Luigia Mica |
 
 ## Box Office

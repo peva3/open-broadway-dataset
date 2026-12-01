@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1945-12-14"
       end: "1946-12-14"
@@ -149,12 +149,86 @@ people:
       start: null
       end: null
       note: null
+    - character: "Clark Redfield; Mexican"
+      performer: "Wendell Corey"
+      person_id: "109670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "District Attorney; Headwaiter; Radio Announcer"
+      performer: "Keene Crockett"
+      person_id: "62942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salarino; Waiter"
+      performer: "Robert Fletcher"
+      person_id: "94108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Mexican; Policeman"
+      performer: "James Gregory"
+      person_id: "51581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. J. Gilmore Percival; George Allerton; Judge; Justice of the Peace Billings; Obstetrician; Theatre Manager"
+      performer: "William A Lee"
+      person_id: "110155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chauffeur; Waiter"
+      performer: "Stuart Nedd"
+      person_id: "101857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luigi; Other Mexican"
+      performer: "David Pressman"
+      person_id: "22155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonio; Bert; Doctor"
+      performer: "Donald Stevens"
+      person_id: "24378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arabella; Miriam Allerton Lucas"
+      performer: "Sonya Stokowski"
+      person_id: "100588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Allerton; Nurse"
+      performer: "Evelyn Varden"
+      person_id: "33020"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Elmer Rice"
+      person_id: "30168"
+    - department: "direction"
+      role: "Director"
       name: "Elmer Rice"
       person_id: "30168"
     - department: "design"
@@ -165,10 +239,25 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mainbocher"
+      person_id: "pbp-mainbocher"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "stage manager"
       name: "Elmer Brown"
@@ -176,6 +265,21 @@ people:
     - role: "assistant stage manager"
       name: "Jack Woods"
       person_id: "50765"
+    - role: "Stage Manager"
+      name: "Elmer Brown"
+      person_id: "30147"
+    - role: "Assistant Stage Manager"
+      name: "Jean Dale"
+      person_id: "pbp-jeandale"
+    - role: "Assistant Stage Manager"
+      name: "Scott Jackson"
+      person_id: "98998"
+    - role: "Assistant Stage Manager"
+      name: "Jack Woods"
+      person_id: "50765"
+    - role: "Assistant Stage Manager"
+      name: "David Pressman"
+      person_id: "22155"
   orchestra: []
   replacements: []
 box_office:
@@ -234,7 +338,7 @@ sources:
 
 # Dream Girl
 
-*Original play · opened 14 December 1945 at the Walter Kerr Theatre, New York*
+*Original play · opened 14 December 1945 at the Coronet Theatre, New York*
 
 ## Summary
 
@@ -247,11 +351,12 @@ Dream Girl was first produced by the Playwrights' Company, of which Rice was a m
 | --- | --- |
 | Opened | 1945-12-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-12-14 |
 | Performances | 348 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -262,19 +367,29 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Antonio; Bert; Doctor | Donald Stevens |
+| Arabella; Miriam Allerton Lucas | Sonya Stokowski |
 | Bert | Donald Stevens |
+| Chauffeur; Waiter | Stuart Nedd |
 | Claire Blakeley | Helen Marcy |
+| Clark Redfield; Mexican | Wendell Corey |
+| District Attorney; Headwaiter; Radio Announcer | Keene Crockett |
+| Dr. J. Gilmore Percival; George Allerton; Judge; Justice of the Peace Billings; Obstetrician; Theatre Manager | William A Lee |
 | George Allerton | William A Lee |
 | George Hand | Edmon Ryan |
 | Georgina Allerton | Betty Field |
 | Headwaiter | Keene Crockett |
 | Jim Lucas | Kevin O'Shea |
 | Lucy Allerton | Evelyn Varden |
+| Lucy Allerton; Nurse | Evelyn Varden |
 | Luigi | David Pressman |
+| Luigi; Other Mexican | David Pressman |
 | Mexican | Wendell Corey |
 | Miriam Allerton Lucas | Sonya Stokowski |
 | Miss Delehanty | Helen Bennett |
+| Other Mexican; Policeman | James Gregory |
 | Policeman | James Gregory |
+| Salarino; Waiter | Robert Fletcher |
 | Stout Woman | Philippa Bevans |
 | Usher | Gaynelle Nixon |
 | Waiter | Stuart Nedd |
@@ -286,6 +401,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -294,12 +413,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elmer Rice |
 | director | Elmer Rice |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mainbocher |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Jo Mielziner |
 
@@ -307,6 +430,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Company Manager | Edgar Runkle |
+| Press Representative | Reginald Denenholz, William Fields |
+| Producer | The Playwrights' Company |
 | business manager | Victor Samrock |
 | company manager | Edgar Runkle |
 | press representative | William Fields |
@@ -316,6 +443,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Pressman, Jack Woods, Jean Dale, Scott Jackson |
+| Stage Manager | Elmer Brown |
 | assistant stage manager | Jack Woods |
 | stage manager | Elmer Brown |
 
@@ -327,6 +456,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Assistant | Joan Stanton |
+| Writer | Elmer Rice |
 | assistant to mr. mielziner | Walter Jagemann |
 | playwright | Elmer Rice |
 | production assistant | Joan Stanton |

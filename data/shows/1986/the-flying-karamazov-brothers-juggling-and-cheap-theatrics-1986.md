@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-03-28"
   opening: "1986-04-01"
   closing: "1986-04-20"
 counts:
-  previews: null
+  previews: 4
   performances: 24
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1986-04-01"
       end: "1986-04-20"
@@ -65,6 +65,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fydor Karamazov"
+      performer: "Timothy Furst"
+      person_id: "105055"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -73,6 +80,14 @@ people:
       role: "lct director of development"
       name: "Barbara Groves"
       person_id: "8237"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Barbara Groves"
+      person_id: "8237"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Gregory Mosher"
+      person_id: "41996"
     - department: "design"
       role: "costume designer"
       name: "A Devora"
@@ -89,9 +104,30 @@ people:
       role: "scenic designer"
       name: "Seiza de Tarr"
       person_id: "99212"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Seiza de Tarr"
+      person_id: "99212"
+    - department: "design"
+      role: "Costume Design"
+      name: "A Devora"
+      person_id: "162"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Eben Sprinsock"
+      person_id: "26507"
+  producers:
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
   orchestra: []
@@ -129,7 +165,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -149,19 +184,20 @@ sources:
 
 # The Flying Karamazov Brothers "Juggling and Cheap Theatrics"
 
-*Original production · opened 01 April 1986 at the Vivian Beaumont Theatre, New York*
+*Original production · opened 01 April 1986 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1986-04-01 |
-| Previewed from | — |
+| Previewed from | 1986-03-28 |
+| Previews | 4 |
 | Closed | 1986-04-20 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -175,6 +211,7 @@ No pre-Broadway engagement recorded.
 | Alyosha "yellow" Karamazov | Randy Nelson |
 | Dmitri "blue" Karamazov | Paul David Magid |
 | Fydor " " Karamazov | Timothy Furst |
+| Fydor Karamazov | Timothy Furst |
 | Ivan "red" Karamazov | Howard Jay Patterson |
 | Smerdyakov "green" Karamazov | Sam Williams |
 
@@ -184,6 +221,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -192,12 +233,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Artistic Director | Gregory Mosher |
+| LCT Director of Development | Barbara Groves |
 | lct director of development | Barbara Groves |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | A Devora |
+| Lighting Design | Eben Sprinsock |
+| Scenic Design | Seiza de Tarr |
 | costume designer | A Devora |
 | lighting designer | Eben Sprinsock |
 | poster designer | James McMullan |
@@ -207,6 +253,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Casting | Billy Hopkins |
+| Company Manager | Bridget Jennings |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
+| Marketing | Ziff Marketing |
+| Press Representative (FKB Staff) | Stephen R Adler |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | casting | Billy Hopkins |
 | company manager | Bridget Jennings |
@@ -219,6 +274,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Production Manager | Jeff Hamlin |
 | lct production manager | Jeff Hamlin |
 
 ## Orchestra
@@ -249,7 +305,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

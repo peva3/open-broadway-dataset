@@ -7,13 +7,13 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-03-25"
   opening: "1963-03-28"
-  closing: null
+  closing: "1963-05-11"
 counts:
-  previews: null
+  previews: 4
   performances: 52
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1963-03-28"
-      end: null
+      end: "1963-05-11"
       note: null
   pre_broadway:
     flagged: false
@@ -170,7 +170,89 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Peasant; Regimental Clerk"
+      performer: "Harry Eno"
+      person_id: "43939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catholic Sergeant; Soldier"
+      performer: "Bruce Glover"
+      person_id: "13171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant; Protestant Sergeant"
+      performer: "Louis Guss"
+      person_id: "69103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Soldier; Ordinance Officer"
+      performer: "Ben Hammer"
+      person_id: "9201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant; One Eye"
+      performer: "John Harkins"
+      person_id: "57659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl Singer; Yvette Pottier"
+      performer: "Barbara Harris"
+      person_id: "8245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Woman; Peasant"
+      performer: "Jane Hoffman"
+      person_id: "52617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Colonel; Soldier"
+      performer: "Donald Hotton"
+      person_id: "24275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant; Recruiting Officer; Soldier"
+      performer: "John Randolph"
+      person_id: "58402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier; Swedish Commander"
+      performer: "Eugene Roche"
+      person_id: "32428"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Kattrin; Yvette Pottier"
+      performer: "Jenny Egan"
+      person_id: "54648"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother Courage; Yvette Pottier"
+      performer: "Estelle Parsons"
+      person_id: "31796"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -182,8 +264,16 @@ people:
       role: "musical director"
       name: "Samuel Matlovsky"
       person_id: "98388"
+    - department: "music"
+      role: "Musical Director"
+      name: "Samuel Matlovsky"
+      person_id: "98388"
     - department: "direction"
       role: "director (staging)"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Staging"
       name: "Jerome Robbins"
       person_id: "54836"
     - department: "design"
@@ -198,7 +288,25 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "Producer"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
   crew:
     - role: "stage manager"
       name: "George Thorn"
@@ -206,6 +314,12 @@ people:
     - role: "production stage manager"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - role: "Production Stage Manager"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+    - role: "Stage Manager"
+      name: "George Thorn"
+      person_id: "39476"
   orchestra: []
   replacements: []
 box_office:
@@ -253,7 +367,7 @@ awards:
     result: "nominated"
     recipient: "Motley"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-motley"
     productions:
       - "Mother Courage and Her Children"
     production_ids:
@@ -297,12 +411,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -339,13 +449,14 @@ Several years after Brecht's death in 1956, the play was adapted as a German fil
 | Field | Value |
 | --- | --- |
 | Opened | 1963-03-28 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1963-03-25 |
+| Previews | 4 |
+| Closed | 1963-05-11 |
 | Performances | 52 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -356,20 +467,30 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Catholic Sergeant | Bruce Glover |
+| Catholic Sergeant; Soldier | Bruce Glover |
 | Chaplain | Gene Wilder |
 | Cook | Mike Kellin |
 | Eilif | Conrad Bromberg |
+| Girl Singer; Yvette Pottier | Barbara Harris |
 | Kattrin | Zohra Lampert |
 | Lieutenant | John Harkins |
+| Lieutenant; One Eye | John Harkins |
 | Mother Courage | Estelle Parsons |
 | Mother Courage | Anne Bancroft |
+| Old Colonel; Soldier | Donald Hotton |
+| Old Soldier; Ordinance Officer | Ben Hammer |
 | Old Woman | Jane Hoffman |
+| Old Woman; Peasant | Jane Hoffman |
 | Ordinance Officer | Benjamin Hammer |
 | Peasant | John Randolph |
 | Peasant | Louis Guss |
+| Peasant; Protestant Sergeant | Louis Guss |
+| Peasant; Recruiting Officer; Soldier | John Randolph |
+| Peasant; Regimental Clerk | Harry Eno |
 | Regimental Clerk | Harry Eno |
 | Soldier | Donald Hotton |
 | Soldier | Eugene Roche |
+| Soldier; Swedish Commander | Eugene Roche |
 | Swiss Cheese | James Catusi |
 | Young Man | Richard Morse |
 | Young Soldier | Emil Mack |
@@ -380,12 +501,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Kattrin; Yvette Pottier | Jenny Egan | Understudy/Swing |
+| Mother Courage; Yvette Pottier | Estelle Parsons | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Samuel Matlovsky |
 | composer | Paul Dessau |
 | musical director | Samuel Matlovsky |
 
@@ -393,12 +522,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jerome Robbins |
 | director (staging) | Jerome Robbins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Ming Cho Lee |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Tharon Musser |
 | scenic designer | Ming Cho Lee |
@@ -407,12 +540,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Powers, Harvey B Sabinson |
+| Producer | Cheryl Crawford, Jerome Robbins |
 | press representative | Harvey B Sabinson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Porter Van Zandt |
+| Stage Manager | George Thorn |
 | production stage manager | Porter Van Zandt |
 | stage manager | George Thorn |
 
@@ -424,6 +561,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Paul Dessau |
+| Translation | Eric Bentley |
+| Writer | Bertolt Brecht |
 | playwright | Bertolt Brecht |
 
 ## Box Office
@@ -461,15 +601,12 @@ When Mother Courage is trading in the Protestant city of Halle, Kattrin is left 
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

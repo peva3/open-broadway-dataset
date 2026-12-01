@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1958-10-30"
       end: "1958-11-01"
@@ -118,12 +118,40 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Music Director of Theatre National Populaire"
+      name: "Maurice Jarre"
+      person_id: "77171"
     - department: "direction"
       role: "director (staging)"
       name: "Jean Vilar"
       person_id: "53789"
+    - department: "direction"
+      role: "Staging"
+      name: "Jean Vilar"
+      person_id: "53789"
+    - department: "direction"
+      role: "Director of Theatre National Populaire"
+      name: "Jean Vilar"
+      person_id: "53789"
+    - department: "direction"
+      role: "Director of Scenic Construction of Theatre National Populaire"
+      name: "Jacques Le Marquet"
+      person_id: "pbp-jacqueslemarquet"
+    - department: "direction"
+      role: "Director of Scenic Construction of Theatre National Populaire"
+      name: "Andre Bataille"
+      person_id: "pbp-andrebataille"
+    - department: "direction"
+      role: "Director of Lighting of Theatre National Populaire"
+      name: "Pierre Saveron"
+      person_id: "pbp-pierresaveron"
     - department: "design"
       role: "costume designer"
+      name: "Leon Gischia"
+      person_id: "66211"
+    - department: "design"
+      role: "Costume Design"
       name: "Leon Gischia"
       person_id: "66211"
   producers:
@@ -133,10 +161,19 @@ people:
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
   crew:
     - role: "stage manager"
       name: "Gene Perlowin"
       person_id: "38015"
+    - role: "Stage Manager"
+      name: "Gene Perlowin"
+      person_id: "38015"
+    - role: "Stage Manager"
+      name: "Jean-Jacques De Kerday"
+      person_id: "pbp-jeanjacquesdekerday"
   orchestra: []
   replacements: []
 box_office:
@@ -195,7 +232,7 @@ sources:
 
 # Le Cid
 
-*Original play · opened 30 October 1958 at the Broadway Theatre (Broadway), New York*
+*Original play · opened 30 October 1958 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -209,11 +246,12 @@ Today, Le Cid is widely regarded as Corneille's finest work, and is considered o
 | --- | --- |
 | Opened | 1958-10-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-11-01 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -243,26 +281,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Music Director of Theatre National Populaire | Maurice Jarre |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director of Lighting of Theatre National Populaire | Pierre Saveron |
+| Director of Scenic Construction of Theatre National Populaire | Andre Bataille, Jacques Le Marquet |
+| Director of Theatre National Populaire | Jean Vilar |
+| Staging | Jean Vilar |
 | director (staging) | Jean Vilar |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Leon Gischia |
 | costume designer | Leon Gischia |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | George A Perper |
+| Press Representative | Martin Feinstein, Michael Sweeley |
+| Producer | S Hurok |
 | company manager | George A Perper |
 | press representative | Michael Sweeley |
 | producer | S Hurok |
@@ -272,6 +324,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Gene Perlowin, Jean-Jacques De Kerday |
 | stage manager | Gene Perlowin |
 
 ## Orchestra
@@ -282,6 +335,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Administrator of Theatre National Populaire | Jean Rouvet |
+| Produced in Association with | Government of the French Republic |
+| Secretary of Administration of Theatre National Populaire | Rejane Bansard |
+| Writer | Pierre Corneille |
 | playwright | Pierre Corneille |
 
 ## Box Office

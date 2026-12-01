@@ -9,12 +9,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-01-04"
   opening: "2008-01-15"
   closing: "2010-01-10"
 counts:
-  previews: null
-  performances: 0
+  previews: 23
+  performances: 771
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -79,7 +79,88 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Richard Hannay"
+      performer: "Charles Edwards"
+      person_id: "pbp-charlesedwards"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sam Robards"
+      person_id: "98178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sean Mahon"
+      person_id: "pbp-seanmahon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annabella Schmidt/Pamela/Margaret"
+      performer: "Jennifer Ferrin"
+      person_id: "54521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Francesca Faridany"
+      person_id: "34904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Ferrin"
+      person_id: "54521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jill Paice"
+      person_id: "55402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cliff Saunders"
+      person_id: "19046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeffrey Kuhn"
+      person_id: "54314"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Man #1; Man #2"
+      performer: "Cameron Folmar"
+      person_id: "14041"
+      covers: null
+      start: null
+      end: null
+    - character: "Richard Hannay"
+      performer: "Mark Shanahan"
+      person_id: "74799"
+      covers: null
+      start: null
+      end: null
+    - character: "Annabella Schmidt/Pamela/Margaret"
+      performer: "Claire Brownell"
+      person_id: "18326"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -115,6 +196,50 @@ people:
       role: "movement director (original movement)"
       name: "Toby Sedgwick"
       person_id: "105197"
+    - department: "direction"
+      role: "Director"
+      name: "Maria Aitken"
+      person_id: "73049"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kevin Bigger"
+      person_id: "63594"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "assistant lighting designer"
       name: "Aaron Sporer"
@@ -143,6 +268,42 @@ people:
       role: "scenic designer"
       name: "Peter McKintosh"
       person_id: "89333"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter McKintosh"
+      person_id: "89333"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peter McKintosh"
+      person_id: "89333"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mic Pool"
+      person_id: "78391"
+    - department: "design"
+      role: "Wig Design"
+      name: "Jason Allen"
+      person_id: "53103"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Josh Zangen"
+      person_id: "60336"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Aaron Sporer"
+      person_id: "505"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joel Silver"
+      person_id: "56617"
   producers:
     - role: "executive producer"
       name: "Ltd. 101 Productions"
@@ -150,6 +311,63 @@ people:
     - role: "producer (in association with)"
       name: "Olympus Theatricals"
       person_id: "86056"
+    - role: "Associate Producer"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Fiery Angel Ltd. Executive Producer"
+      name: "Edward Snape"
+      person_id: "pbp-edwardsnape"
+    - role: "Associate Producer"
+      name: "Marek J. Cantor"
+      person_id: "pbp-marekjcantor"
+    - role: "Executive Producer"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Producer"
+      name: "Jennifer Manocherian"
+      person_id: "54567"
+    - role: "Producer"
+      name: "Barbara Manocherian"
+      person_id: "pbp-barbaramanocherian"
+    - role: "Producer"
+      name: "Peg McFeeley Golden"
+      person_id: "pbp-pegmcfeeleygolden"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Olympus Theatricals"
+      person_id: "86056"
+    - role: "Producer"
+      name: "Patricia Flicker Addiss"
+      person_id: "pbp-patriciaflickeraddiss"
+    - role: "Producer"
+      name: "Manocherian Golden Prods."
+      person_id: "pbp-manocheriangoldenprods"
+    - role: "Producer"
+      name: "Tim Levy"
+      person_id: "104963"
+    - role: "Producer"
+      name: "Douglas Denoff"
+      person_id: "pbp-douglasdenoff"
+    - role: "Producer"
+      name: "Stewart F. Lane/Bonnie Comley"
+      person_id: "pbp-stewartflanebonniecomley"
+    - role: "Producer"
+      name: "Ron Nicynski"
+      person_id: "pbp-ronnicynski"
+    - role: "Producer"
+      name: "Pam Laudenslager"
+      person_id: "pbp-pamlaudenslager"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Harriet Newman Leve"
+      person_id: "43578"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -163,8 +381,25 @@ people:
     - role: "dresser"
       name: "Renee Mariotti"
       person_id: "92211"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Nevin Hedley"
+      person_id: "84482"
+    - role: "Stage Manager"
+      name: "Janet Takami"
+      person_id: "52955"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Nisi Sturgis"
+      person_id: "pbp-nisisturgis"
+      character: "Annabella Schmidt/Pamela/Margaret"
+    - role: "Replacement Performer"
+      name: "Rob Breckenridge"
+      person_id: "pbp-robbreckenridge"
+      character: "Richard Hannay"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2008-01-06"
@@ -783,11 +1018,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -827,9 +1059,10 @@ The play's concept calls for the entirety of the 1935 adventure film The 39 Step
 | Field | Value |
 | --- | --- |
 | Opened | 2008-01-15 |
-| Previewed from | — |
+| Previewed from | 2008-01-04 |
+| Previews | 23 |
 | Closed | 2010-01-10 |
-| Performances | unknown |
+| Performances | 771 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -845,17 +1078,37 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Annabella Schmidt | Claire Brownell |
 | Annabella Schmidt | Jennifer Ferrin |
+| Annabella Schmidt/Pamela/Margaret | Jennifer Ferrin |
 | Man #1 | Cliff Saunders |
 | Man #2 | Cameron Folmar |
 | Man #2 | Arnie Burton |
 | Richard Hannay | "i" Charles Edwards |
 | Richard Hannay | Mark Shanahan |
+| Richard Hannay | Charles Edwards |
+| Unnamed role | Cliff Saunders |
+| Unnamed role | Francesca Faridany |
+| Unnamed role | Jeffrey Kuhn |
+| Unnamed role | Jennifer Ferrin |
+| Unnamed role | Jill Paice |
+| Unnamed role | Sam Robards |
+| Unnamed role | Sean Mahon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annabella Schmidt/Pamela/Margaret | Claire Brownell | Understudy/Swing |
+| Man #1; Man #2 | Cameron Folmar | Understudy/Swing |
+| Richard Hannay | Mark Shanahan | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annabella Schmidt/Pamela/Margaret | Nisi Sturgis | Replacement Performer |
+| Richard Hannay | Rob Breckenridge | Replacement Performer |
 
 ## Music
 
@@ -865,6 +1118,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Kevin Bigger |
+| Director | Maria Aitken |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | assistant director | Kevin Bigger |
 | director | Maria Aitken |
 | movement director (additional movement) | Christopher Bayes |
@@ -878,6 +1142,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Aaron Sporer |
+| Assistant Scenic Designer | Josh Zangen |
+| Assistant Sound Designer | Drew Levy |
+| Associate Lighting Designer | Joel Silver |
+| Costume Design | Peter McKintosh |
+| Lighting Design | Kevin Adams |
+| Scenic Design | Peter McKintosh |
+| Sound Design | Mic Pool |
+| Wig Design | Jason Allen |
 | assistant lighting designer | Aaron Sporer |
 | assistant scenic designer | Josh Zangen |
 | assistant sound designer | Drew Levy |
@@ -890,6 +1163,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Carly DiFulvio Allen |
+| Associate Producer | Marek J. Cantor, Sydney Beers |
+| Casting | Jack Bowdan, Jay Binder |
+| Company Manager | Bobby Driggers, Daniel Kuney, Nichole Jennino |
+| Executive Producer | 101 Productions, Ltd. |
+| Fiery Angel Ltd. Executive Producer | Edward Snape |
+| General Manager | Rebecca Habel, Roy Gabay |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Marketing | HHC Marketing |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Producer | Barbara Manocherian, Bob Boyett, Douglas Denoff, Harriet Newman Leve, Jennifer Manocherian, Manocherian Golden Prods., Olympus Theatricals, Pam Laudenslager, Patricia Flicker Addiss, Peg McFeeley Golden, Ron Nicynski, Roundabout Theatre Company, Stewart F. Lane/Bonnie Comley, Tim Levy, Wendy Federman |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Inc. Spotco |
 | casting | Jack Bowdan |
 | company manager | Daniel Kuney |
@@ -903,6 +1190,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Nevin Hedley |
+| Stage Manager | Janet Takami |
 | dresser | Renee Mariotti |
 | production manager | Aurora Productions |
 | production stage manager | Nevin Hadley |
@@ -916,6 +1206,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptor | Patrick Barlow |
+| Additional Movement | Christopher Bayes |
+| Based on an Original Concept by | Nobby Dimon, Simon Corble |
+| Based on the Book by | John Buchan |
+| Dialect Coach | Stephen Gabis |
+| Events Photographer | Anita Shevett, Steve Shevett |
+| In Association with | Barbara Manocherian, Bob Boyett, Douglas Denoff, Fiery Angel Ltd., Harriet Newman Leve, Huntington Theatre Company, Jennifer Manocherian, Manocherian Golden Prods., Marek J. Cantor, Olympus Theatricals, Patricia Flicker Addiss, Peg McFeeley Golden, Ron Nicynski, Roundabout Theatre Company, Stewart F. Lane/Bonnie Comley |
+| Original Movement | Toby Sedgwick |
+| Production Photographer | Joan Marcus |
+| Production Properties Supervisor | Peter Sarafin |
+| Production Staff | Actors' Equity Association |
+| This production premiered at the Tricycle Theatre, London in August 2006 | The Tricycle Theatre |
 | dialect coach | Stephen Gabis |
 | playwright (adaptation) | Patrick Barlow |
 | production photographer | Joan Marcus |
@@ -966,14 +1268,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

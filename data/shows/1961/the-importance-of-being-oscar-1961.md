@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1961-03-14"
       end: "1961-04-08"
@@ -45,8 +45,16 @@ people:
       role: "director"
       name: "Hilton Edwards"
       person_id: "47075"
+    - department: "direction"
+      role: "Director"
+      name: "Hilton Edwards"
+      person_id: "47075"
     - department: "design"
       role: "scenic designer"
+      name: "Lee Watson"
+      person_id: "65761"
+    - department: "design"
+      role: "Scenic Design"
       name: "Lee Watson"
       person_id: "65761"
   producers:
@@ -56,8 +64,17 @@ people:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
   crew:
     - role: "stage manager"
+      name: "Maury Tuckerman"
+      person_id: "77277"
+    - role: "Stage Manager"
       name: "Maury Tuckerman"
       person_id: "77277"
   orchestra: []
@@ -119,7 +136,7 @@ sources:
 
 # The Importance Of Being Oscar
 
-*Original play · opened 14 March 1961 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 14 March 1961 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -135,11 +152,12 @@ The entertainment has since …
 | --- | --- |
 | Opened | 1961-03-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-04-08 |
 | Performances | 31 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -158,6 +176,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -166,18 +188,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hilton Edwards |
 | director | Hilton Edwards |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lee Watson |
 | scenic designer | Lee Watson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Martin Feinstein |
+| Producer | Roger L Stevens, S Hurok |
 | press representative | Martin Feinstein |
 | producer | Roger L Stevens |
 | producer (in association with) | Fred Sadoff |
@@ -186,6 +212,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Maury Tuckerman |
 | stage manager | Maury Tuckerman |
 
 ## Orchestra
@@ -196,6 +223,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dramatization of the works of | Oscar Wilde |
+| Produced in Association with | Fred Sadoff, Michael Redgrave |
+| Writer | Michéal MacLiammóir |
 | playwright | Michéal MacLiammóir |
 
 ## Box Office

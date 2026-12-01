@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-10-09"
   opening: "1971-10-19"
   closing: "1971-11-06"
 counts:
-  previews: null
+  previews: 10
   performances: 23
   intermissions: 0
 runtime_minutes: null
@@ -135,12 +135,137 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "A. V. Laider; Enoch Soames"
+      performer: "Richard Kiley"
+      person_id: "92876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Col. Elbourne; The Man"
+      performer: "Martyn Green"
+      person_id: "75436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Library Clerk; Young Man"
+      performer: "John Fitzgibbon"
+      person_id: "57456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl Library Attendant; Mrs. Blake; Usher"
+      performer: "Fionnuala Flanagan"
+      person_id: "33779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl-in-a-Hurry; Maid; Usher"
+      performer: "Christina Gillespie"
+      person_id: "17862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Clerk; Uncle Sydney"
+      performer: "Donald Marye"
+      person_id: "24321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frenchman; Lewis"
+      performer: "Louis Turenne"
+      person_id: "69291"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "A. V. Laider; Enoch Soames; Max Beerbohm"
+      performer: "Robert Stattel"
+      person_id: "94840"
+      covers: null
+      start: null
+      end: null
+    - character: "Theatergoer's wife"
+      performer: "Constance Carpenter"
+      person_id: "19535"
+      covers: null
+      start: null
+      end: null
+    - character: "Col. Elbourne"
+      performer: "Michael Egan"
+      person_id: "78628"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Blake"
+      performer: "John Fitzgibbon"
+      person_id: "57456"
+      covers: null
+      start: null
+      end: null
+    - character: "Girl-in-a-Hurry; Maid; Usher"
+      performer: "Fionnuala Flanagan"
+      person_id: "33779"
+      covers: null
+      start: null
+      end: null
+    - character: "Girl Library Attendant; Mrs. Blake"
+      performer: "Christina Gillespie"
+      person_id: "17862"
+      covers: null
+      start: null
+      end: null
+    - character: "Uncle Sydney"
+      performer: "Claude Horton"
+      person_id: "18788"
+      covers: null
+      start: null
+      end: null
+    - character: "Theatergoer"
+      performer: "Donald Marye"
+      person_id: "24321"
+      covers: null
+      start: null
+      end: null
+    - character: "Frenchman; Lewis"
+      performer: "Stephen Schnetzer"
+      person_id: "101396"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Elbourne"
+      performer: "Betty Sinclair"
+      person_id: "10814"
+      covers: null
+      start: null
+      end: null
+    - character: "Library Clerk; Young Man"
+      performer: "Rex Thompson"
+      person_id: "92336"
+      covers: null
+      start: null
+      end: null
+    - character: "The Man; William Rothenstein"
+      performer: "Louis Turenne"
+      person_id: "69291"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Gerald Freedman"
+      person_id: "39870"
+    - department: "direction"
+      role: "Director"
       name: "Gerald Freedman"
       person_id: "39870"
     - department: "design"
@@ -155,6 +280,22 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Mr. Kiley\\'s make-up created"
+      name: "Bob Laden"
+      person_id: "12061"
   producers:
     - role: "associate producer"
       name: "Donald Sheff"
@@ -162,6 +303,18 @@ people:
     - role: "producer"
       name: "Jerry Hammer"
       person_id: "54939"
+    - role: "Producer"
+      name: "Michael Abbott"
+      person_id: "78405"
+    - role: "Producer"
+      name: "Rocky A. Aoki"
+      person_id: "pbp-rockyaaoki"
+    - role: "Producer"
+      name: "Jerry Hammer"
+      person_id: "54939"
+    - role: "Associate Producer"
+      name: "Donald Sheff"
+      person_id: "24371"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
@@ -170,6 +323,15 @@ people:
       name: "Mary Porter Hall"
       person_id: "76188"
     - role: "assistant stage manager"
+      name: "Stephen Schnetzer"
+      person_id: "101396"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
+      name: "Mary Porter Hall"
+      person_id: "76188"
+    - role: "Assistant Stage Manager"
       name: "Stephen Schnetzer"
       person_id: "101396"
   orchestra: []
@@ -203,11 +365,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -247,7 +406,8 @@ T.E. Kalem of Time observed, "The work is a glue job rather than an organic enti
 | Field | Value |
 | --- | --- |
 | Opened | 1971-10-19 |
-| Previewed from | — |
+| Previewed from | 1971-10-09 |
+| Previews | 10 |
 | Closed | 1971-11-06 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -264,11 +424,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A. V. Laider | Robert Stattel |
+| A. V. Laider; Enoch Soames | Richard Kiley |
 | Col. Elbourne | Martyn Green |
+| Col. Elbourne; The Man | Martyn Green |
 | Enoch Soames | Richard Kiley |
+| Frenchman; Lewis | Louis Turenne |
 | Girl Library Attendant | Fionnuala Flanagan |
+| Girl Library Attendant; Mrs. Blake; Usher | Fionnuala Flanagan |
+| Girl-in-a-Hurry; Maid; Usher | Christina Gillespie |
+| Hotel Clerk; Uncle Sydney | Donald Marye |
 | Lewis | Stephen Schnetzer |
 | Lewis | Louis Turenne |
+| Library Clerk; Young Man | John Fitzgibbon |
 | Maid | Christina Gillespie |
 | Max Beerbohm | Clive Revill |
 | Mr. Blake | Rex Thompson |
@@ -283,7 +450,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A. V. Laider; Enoch Soames; Max Beerbohm | Robert Stattel | Understudy/Swing |
+| Col. Elbourne | Michael Egan | Understudy/Swing |
+| Frenchman; Lewis | Stephen Schnetzer | Understudy/Swing |
+| Girl Library Attendant; Mrs. Blake | Christina Gillespie | Understudy/Swing |
+| Girl-in-a-Hurry; Maid; Usher | Fionnuala Flanagan | Understudy/Swing |
+| Library Clerk; Young Man | Rex Thompson | Understudy/Swing |
+| Mr. Blake | John Fitzgibbon | Understudy/Swing |
+| Mrs. Elbourne | Betty Sinclair | Understudy/Swing |
+| The Man; William Rothenstein | Louis Turenne | Understudy/Swing |
+| Theatergoer | Donald Marye | Understudy/Swing |
+| Theatergoer's wife | Constance Carpenter | Understudy/Swing |
+| Uncle Sydney | Claude Horton | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -293,12 +477,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gerald Freedman |
 | director | Gerald Freedman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Martin Aronstein |
+| Mr. Kiley\'s make-up created | Bob Laden |
+| Scenic Design | David Mitchell |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Martin Aronstein |
 | scenic designer | David Mitchell |
@@ -307,6 +496,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Associate Producer | Donald Sheff |
+| Casting | Frederick Brahms |
+| General Manager | Al Goldin |
+| Press Representative | David Powers |
+| Producer | Jerry Hammer, Michael Abbott, Rocky A. Aoki |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Donald Sheff |
 | casting | Frederick Brahms |
@@ -318,6 +513,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Stephen Schnetzer |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Mary Porter Hall |
 | assistant stage manager | Stephen Schnetzer |
 | production stage manager | Alan Hall |
 | stage manager | Mary Porter Hall |
@@ -330,6 +528,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on stories | Max Beerbohm |
+| Special Sound | James Reichert |
+| Writer | Jerome Lawrence, Robert E Lee |
 | assistant to mr. abbott | Evelyn Petrillo |
 | assistant to mr. freedman | Kelly English |
 | playwright | Robert E Lee |
@@ -352,8 +553,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -361,7 +560,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1960-11-29"
   opening: "1960-11-30"
   closing: "1961-09-16"
 counts:
-  previews: null
+  previews: 1
   performances: 333
   intermissions: 0
 runtime_minutes: null
@@ -191,7 +191,84 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Frank Tweddell"
+      person_id: "36030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lenka Peterson"
+      person_id: "65965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jay Follet"
+      performer: "Arthur Hill"
+      person_id: "7063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Lawrence"
+      person_id: "29650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Henry Follet"
+      performer: "Edwin R Wolfe"
+      person_id: "28566"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jim-Wilson"
+      performer: "Robert Ader"
+      person_id: "93676"
+      covers: null
+      start: null
+      end: null
+    - character: "Catherine Lynch; Great-Great-Granmaw"
+      performer: "Shirley Gale"
+      person_id: "99910"
+      covers: null
+      start: null
+      end: null
+    - character: "Father Jackson; Ralph Follet"
+      performer: "Charles Gerald"
+      person_id: "16342"
+      covers: null
+      start: null
+      end: null
+    - character: "Rufus"
+      performer: "Christopher Month"
+      person_id: "18120"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrew Lynch; Jay Follet"
+      performer: "Richard Mulligan"
+      person_id: "92997"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Sadie Follet; Jessie Follet"
+      performer: "Mary Perry"
+      person_id: "76175"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Follet"
+      performer: "Lenka Peterson"
+      person_id: "65965"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -203,6 +280,14 @@ people:
       role: "assistant director"
       name: "Gene Lasko"
       person_id: "37974"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Penn"
+      person_id: "7233"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Gene Lasko"
+      person_id: "37974"
     - department: "design"
       role: "scenic designer"
       name: "David Hays"
@@ -211,11 +296,26 @@ people:
       role: "costume designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer (in association with)"
       name: "Arthur Cantor"
       person_id: "6901"
     - role: "producer"
+      name: "Fred Coe"
+      person_id: "36352"
+    - role: "Producer"
       name: "Fred Coe"
       person_id: "36352"
   crew:
@@ -228,6 +328,18 @@ people:
     - role: "stage manager"
       name: "William Armitage"
       person_id: "110188"
+    - role: "Production Stage Manager"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+    - role: "Stage Manager"
+      name: "William Armitage"
+      person_id: "110188"
+    - role: "Assistant Stage Manager"
+      name: "Richard Mulligan"
+      person_id: "92997"
+    - role: "Assistant Stage Manager"
+      name: "Charles Gerald"
+      person_id: "16342"
   orchestra: []
   replacements: []
 box_office:
@@ -334,11 +446,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -374,7 +483,8 @@ All the Way Home is a play written by the American playwright Tad Mosel, adapted
 | Field | Value |
 | --- | --- |
 | Opened | 1960-11-30 |
-| Previewed from | — |
+| Previewed from | 1960-11-29 |
+| Previews | 1 |
 | Closed | 1961-09-16 |
 | Performances | 333 |
 | Intermissions | 0 |
@@ -404,21 +514,38 @@ No pre-Broadway engagement recorded.
 | Great-Great-Granmaw | Lylah Tiffany |
 | Great-Great-Granmaw | Shirley Gale |
 | Jay Follet | Arthur Hill |
+| Jay Follet | Arthur Hill |
 | Jessie Follet | Georgia Simmons |
 | Jessie Follet | Mary Perry |
 | Jim-Wilson | Christopher Month |
 | Joel Lynch | Thomas Chalmers |
+| John Henry Follet | Edwin R Wolfe |
 | John Henry Follet | Edwin Wolfe |
 | Mary Follet | Colleen Dewhurst |
 | Ralph Follet | Clifton James |
 | Rufus | John Megna |
 | Sally Follet | Lenka Peterson |
+| Unnamed role | Elizabeth Lawrence |
+| Unnamed role | Frank Tweddell |
+| Unnamed role | Lenka Peterson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrew Lynch; Jay Follet | Richard Mulligan | Understudy/Swing |
+| Aunt Sadie Follet; Jessie Follet | Mary Perry | Understudy/Swing |
+| Catherine Lynch; Great-Great-Granmaw | Shirley Gale | Understudy/Swing |
+| Father Jackson; Ralph Follet | Charles Gerald | Understudy/Swing |
+| Jim-Wilson | Robert Ader | Understudy/Swing |
+| Mary Follet | Lenka Peterson | Understudy/Swing |
+| Rufus | Christopher Month | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -428,6 +555,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Gene Lasko |
+| Director | Arthur Penn |
 | assistant director | Gene Lasko |
 | director | Arthur Penn |
 
@@ -435,6 +564,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raymond Sovey |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Raymond Sovey |
 | scenic designer | David Hays |
 
@@ -442,6 +574,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Mitchell Brower |
+| General Manager | Joseph Harris |
+| General Press Representative | Arthur Cantor |
+| Press Assistant | Violet Welles |
+| Press Representative | Gertrude Kirschner, Tony Geiss |
+| Producer | Fred Coe |
 | company manager | Mitchell Brower |
 | general manager | Joseph Harris |
 | press assistant | Violet Welles |
@@ -453,6 +591,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Charles Gerald, Richard Mulligan |
+| Production Stage Manager | Porter Van Zandt |
+| Stage Manager | William Armitage |
 | assistant stage manager | Richard Mulligan |
 | production stage manager | Porter Van Zandt |
 | stage manager | William Armitage |
@@ -465,6 +606,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Pulitzer Prize novel <i>A Death in the Family</i> | James Agee |
+| Creative Consultant | Emma Agee Liss |
+| Produced in Association with | Arthur Cantor |
+| Writer | Tad Mosel |
 | assistant to mr. sovey | Domingo Rodriguez |
 | creative consultant | Emma Agee Liss |
 | playwright | Tad Mosel |
@@ -502,14 +647,12 @@ The third act takes place on the day of Jay's funeral. Mary tells Rufus, for the
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

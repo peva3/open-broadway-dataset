@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1950-01-26"
       end: "1950-06-03"
@@ -226,6 +226,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dennis; William"
+      performer: "Robert Foster"
+      person_id: "94116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Assistant Stage Manager"
+      performer: "Richard Hepburn"
+      person_id: "92813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Le Beau; Sir Oliver Martext"
+      performer: "Jay Robinson"
+      person_id: "53345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lady in Waiting"
+      performer: "Jan Sherwood"
+      person_id: "52431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Craig Timberlake"
+      person_id: "20002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shepherdess; Ensemble"
+      performer: "Margaret Wright"
+      person_id: "72727"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -238,6 +280,14 @@ people:
       role: "composer (incidental music)"
       name: "Robert Irving"
       person_id: "94283"
+    - department: "music"
+      role: "Musical Director"
+      name: "Irving Owen"
+      person_id: "48790"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Robert Irving"
+      person_id: "94283"
     - department: "direction"
       role: "publicity director"
       name: "Joseph Heidt"
@@ -246,14 +296,33 @@ people:
       role: "director"
       name: "Michael Benthall"
       person_id: "78461"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Benthall"
+      person_id: "78461"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Joseph Heidt"
+      person_id: "90523"
     - department: "design"
       role: "costume designer"
+      name: "James Bailey"
+      person_id: "51191"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Bailey"
+      person_id: "51191"
+    - department: "design"
+      role: "Costume Design"
       name: "James Bailey"
       person_id: "51191"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
       name: "Karl Nielsen"
@@ -261,8 +330,22 @@ people:
     - role: "assistant stage manager"
       name: "Richard Hepburn"
       person_id: "92813"
+    - role: "Stage Manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+    - role: "Assistant Stage Manager"
+      name: "Allen Collins"
+      person_id: "3750"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Charles Hart"
+      person_id: "16450"
+      character: "Adam"
+    - role: "Replacement Performer"
+      name: "Keith Palmer"
+      person_id: "63008"
+      character: "Ensemble"
 box_office:
   source: null
   first_week: null
@@ -316,7 +399,7 @@ sources:
 
 # As You Like It
 
-*Revival play · opened 26 January 1950 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 26 January 1950 at the Cort Theatre, New York*
 
 ## Run
 
@@ -324,11 +407,12 @@ sources:
 | --- | --- |
 | Opened | 1950-01-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-06-03 |
 | Performances | 145 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -346,17 +430,22 @@ No pre-Broadway engagement recorded.
 | Charles | Michael Everett |
 | Corin | Whitford Kane |
 | Dennis | Robert Foster |
+| Dennis; William | Robert Foster |
 | Duke | Aubrey Mather |
 | Ensemble | William Sutherland |
 | Ensemble | Charles Herndon |
+| Ensemble | Craig Timberlake |
 | Ensemble | Jan Sherwood |
 | Ensemble | John Weaver |
 | Ensemble | Kenneth Cantril |
 | Ensemble | Marylin Nowell |
 | Ensemble | Richard Hepburn |
 | Ensemble | Robert Wark |
+| Ensemble; Assistant Stage Manager | Richard Hepburn |
+| Ensemble; Lady in Waiting | Jan Sherwood |
 | Frederick | Dayton Lummis |
 | Jacques | Ernest Thesiger |
+| Le Beau; Sir Oliver Martext | Jay Robinson |
 | Lord | Everett Gammon |
 | Oliver | Ernest Graves |
 | Orlando | William Prince |
@@ -364,6 +453,7 @@ No pre-Broadway engagement recorded.
 | Rosalind | Katharine Hepburn |
 | Rowland | Craig Timberlake |
 | Shepherdess | Margaret Wright |
+| Shepherdess; Ensemble | Margaret Wright |
 | Silvius | Robert Quarry |
 | Sir Oliver Martext | Jay Robinson |
 | Touchstone | Bill Owen |
@@ -374,10 +464,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adam | Charles Hart | Replacement Performer |
+| Ensemble | Keith Palmer | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Robert Irving |
+| Musical Director | Irving Owen |
 | composer (incidental music) | Robert Irving |
 | musical director | Irving Owen |
 
@@ -385,6 +484,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Benthall |
+| Publicity Director | Joseph Heidt |
 | director | Michael Benthall |
 | publicity director | Joseph Heidt |
 
@@ -392,12 +493,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Bailey |
+| Scenic Design | James Bailey |
 | costume designer | James Bailey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Irving Cooper |
+| Producer | The Theatre Guild |
 | company manager | Irving Cooper |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -405,6 +510,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Allen Collins |
+| Stage Manager | Karl Nielsen |
 | assistant stage manager | Richard Hepburn |
 | stage manager | Karl Nielsen |
 
@@ -416,6 +523,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Michael Benthall |
+| Costumes Execution | Edith Lutyens |
+| Playwright | William Shakespeare |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
+| Traditional Song Arrangements | Robert Irving |
 | assistant to miss lutyens | Evelyn Erb |
 | playwright | William Shakespeare |
 | production supervisor | Lawrence Langner |

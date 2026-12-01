@@ -13,13 +13,13 @@ dates:
   opening: "2011-11-07"
   closing: "2012-06-24"
 counts:
-  previews: null
-  performances: 0
+  previews: 30
+  performances: 264
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "2011-11-07"
       end: "2012-06-24"
@@ -128,7 +128,115 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Corbin Bleu"
+      person_id: "19721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John; Judas"
+      performer: "Wallace Smith"
+      person_id: "108853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Uzo Aduba"
+      person_id: "106481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hannah Elless"
+      person_id: "43066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julia Mattison"
+      person_id: "60989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Nick Blaemire"
+      person_id: "84645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Celisse Henderson"
+      person_id: "15745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Morgan James"
+      person_id: "81797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Telly Leung"
+      person_id: "103383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Lindsay Mendez"
+      person_id: "67859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "George Salazar"
+      person_id: "39362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Anna Maria Perez+de+Tagle"
+      person_id: "5628"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Joaquina Kalukango"
+      person_id: "56153"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Eric Michael Krop"
+      person_id: "31209"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Corey Mach"
+      person_id: "19751"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Julia Mattison"
+      person_id: "60989"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -148,6 +256,26 @@ people:
       role: "lyricist (additional)"
       name: "Stephen Schwartz"
       person_id: "101397"
+    - department: "music"
+      role: "Music Director"
+      name: "Charlie Alterman"
+      person_id: "17195"
+    - department: "music"
+      role: "Conductor"
+      name: "Charlie Alterman"
+      person_id: "17195"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matt Hinkley"
+      person_id: "76587"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Michael Holland"
+      person_id: "78771"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Michael Holland"
+      person_id: "78771"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Gattelli"
@@ -160,6 +288,30 @@ people:
       role: "director (original production)"
       name: "John Michael Tebelak"
       person_id: "58887"
+    - department: "direction"
+      role: "Original Director"
+      name: "John Michael Tebelak"
+      person_id: "58887"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Goldstein"
+      person_id: "pbp-danielgoldstein"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Christopher Gattelli"
+      person_id: "18077"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Kate Pines"
+      person_id: "pbp-katepines"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Bethany Samuelson Pettigrew"
+      person_id: "pbp-bethanysamuelsonpettigrew"
+    - department: "direction"
+      role: "Artistic Director, Circle in the Square"
+      name: "Theodore Mann"
+      person_id: "104166"
     - department: "design"
       role: "sound designer"
       name: "Andrew Keister"
@@ -184,6 +336,66 @@ people:
       role: "costume designer"
       name: "Miranda Hoffman"
       person_id: "80361"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miranda Hoffman"
+      person_id: "80361"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Sound Design"
+      name: "Andrew Keister"
+      person_id: "4733"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Katie Irish"
+      person_id: "62761"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Michael Bogden"
+      person_id: "78478"
+    - department: "design"
+      role: "Associate Special Effects Designer"
+      name: "Aaron Waitz"
+      person_id: "508"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sarah Cubbage"
+      person_id: "98709"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Becky Lasky"
+      person_id: "pbp-beckylasky"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sara Jean Tosetti"
+      person_id: "98633"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Rob Ross"
+      person_id: "93623"
+    - department: "design"
+      role: "Assistant Special Effects Designer"
+      name: "Don Foley"
+      person_id: "pbp-donfoley"
   producers:
     - role: "associate producer"
       name: "Cedric Yau"
@@ -191,6 +403,48 @@ people:
     - role: "producer"
       name: "Michael McClernon"
       person_id: "78957"
+    - role: "Producer"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "Edgar Lansbury"
+      person_id: "26920"
+    - role: "Producer"
+      name: "Mike McClernon"
+      person_id: "pbp-mikemcclernon"
+    - role: "Producer"
+      name: "The Tolchin Family"
+      person_id: "pbp-thetolchinfamily"
+    - role: "Producer"
+      name: "Guillermo Wiechers &amp; Juan Torres"
+      person_id: "pbp-guillermowiechersampjuantorres"
+    - role: "Producer"
+      name: "The People of Godspell"
+      person_id: "pbp-thepeopleofgodspell"
+    - role: "Associate Producer"
+      name: "Dennis Grimaldi"
+      person_id: "23037"
+    - role: "Associate Producer"
+      name: "Todd Miller"
+      person_id: "pbp-toddmiller"
+    - role: "Associate Producer"
+      name: "Pivot Entertainment Group"
+      person_id: "pbp-pivotentertainmentgroup"
+    - role: "Associate Producer"
+      name: "Chris Welch"
+      person_id: "pbp-chriswelch"
+    - role: "Associate Producer"
+      name: "Cedric Yau"
+      person_id: "15690"
   crew:
     - role: "assistant stage manager"
       name: "Colleen Danaher"
@@ -198,6 +452,21 @@ people:
     - role: "production stage manager"
       name: "David O'Brien"
       person_id: "22110"
+    - role: "Production Stage Manager"
+      name: "David O'Brien"
+      person_id: "22110"
+    - role: "Stage Manager"
+      name: "Stephen R Gruse"
+      person_id: "101378"
+    - role: "Assistant Stage Manager"
+      name: "Colleen Danaher"
+      person_id: "19350"
+    - role: "Production Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Assistant Stage Manager"
+      name: "Matt Schreiber"
+      person_id: "76626"
   orchestra:
     - instrument: "guitar/keyboard"
       performer: "Matt Hinkley"
@@ -215,7 +484,43 @@ people:
       performer: "Thad DeBrock"
       person_id: "103631"
       chair: null
-  replacements: []
+    - instrument: "Piano/Keyboard"
+      performer: "Charlie Alterman"
+      person_id: "17195"
+      chair: null
+    - instrument: "Guitar/Keyboard"
+      performer: "Matt Hinkley"
+      person_id: "76587"
+      chair: null
+    - instrument: "Bass"
+      performer: "Steve Millhouse"
+      person_id: "101557"
+      chair: null
+    - instrument: "Drums"
+      performer: "Shannon Ford"
+      person_id: "99491"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Michael Aarons"
+      person_id: "78404"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Thad C. DeBrock"
+      person_id: "pbp-thadcdebrock"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Sean Driscoll"
+      person_id: "pbp-seandriscoll"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Hannah Elless"
+      person_id: "43066"
+      character: "Understudy"
+    - role: "Replacement Performer"
+      name: "Amina Robinson"
+      person_id: "pbp-aminarobinson"
+      character: "Understudy"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-10-16"
@@ -429,10 +734,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -456,7 +759,7 @@ sources:
 
 # Godspell
 
-*Revival musical · opened 07 November 2011 at the Circle in the Square (Broadway), New York*
+*Revival musical · opened 07 November 2011 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -470,11 +773,12 @@ Several cast albums have been released over the years. "Day by Day", from the or
 | --- | --- |
 | Opened | 2011-11-07 |
 | Previewed from | 2011-10-13 |
+| Previews | 30 |
 | Closed | 2012-06-24 |
-| Performances | unknown |
+| Performances | 264 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -485,8 +789,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Company | Telly Leung |
+| Company | Uzo Aduba |
+| Company | Celisse Henderson |
+| Company | George Salazar |
+| Company | Anna Maria Perez+de+Tagle |
+| Company | Lindsay Mendez |
+| Company | Morgan James |
+| Company | Nick Blaemire |
 | Jesus | Hunter Parrish |
 | John/Judas | Wallace Smith |
+| John; Judas | Wallace Smith |
 | Performer | Telly Leung |
 | Performer | Uzo Aduba |
 | Performer | Celisse Henderson |
@@ -499,17 +812,37 @@ No pre-Broadway engagement recorded.
 | Performer | Lindsay Mendez |
 | Performer | Morgan James |
 | Performer | Nick Blaemire |
+| Unnamed role | Corbin Bleu |
+| Unnamed role | Hannah Elless |
+| Unnamed role | Julia Mattison |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Corey Mach | Understudy/Swing |
+| Understudy | Eric Michael Krop | Understudy/Swing |
+| Understudy | Joaquina Kalukango | Understudy/Swing |
+| Understudy | Julia Mattison | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Hannah Elless | Replacement Performer |
+| Understudy | Amina Robinson | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Matt Hinkley |
+| Conductor | Charlie Alterman |
+| Music Director | Charlie Alterman |
+| Orchestrator | Michael Holland |
+| Vocal Arrangements | Michael Holland |
 | composer (additional) | Peggy Gordon |
 | conductor | Charlie Alterman |
 | lyricist (additional) | Stephen Schwartz |
@@ -519,6 +852,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Circle in the Square | Theodore Mann |
+| Associate Choreographer | Bethany Samuelson Pettigrew |
+| Associate Director | Kate Pines |
+| Choreographer | Christopher Gattelli |
+| Director | Daniel Goldstein |
+| Original Director | John Michael Tebelak |
 | choreographer | Christopher Gattelli |
 | director | Danielle Goldstein |
 | director (original production) | John Michael Tebelak |
@@ -527,6 +866,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Becky Lasky, Sara Jean Tosetti, Sarah Cubbage |
+| Assistant Lighting Designer | Rob Ross |
+| Assistant Special Effects Designer | Don Foley |
+| Associate Costume Designer | Katie Irish |
+| Associate Lighting Designer | Joel Shier |
+| Associate Scenic Designer | Amanda Stephens |
+| Associate Sound Designer | Michael Bogden |
+| Associate Special Effects Designer | Aaron Waitz |
+| Costume Design | Miranda Hoffman |
+| Lighting Design | David Weiner |
+| Make-Up Design | Ashley Ryan |
+| Scenic Design | David Korins |
+| Sound Design | Andrew Keister |
 | costume designer | Miranda Hoffman |
 | lighting designer | David Weiner |
 | projection designer | Daniel Brodie |
@@ -538,6 +890,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Cedric Yau, Chris Welch, Dennis Grimaldi, Pivot Entertainment Group, Todd Miller |
+| Casting | Craig Burns, Telsey + Company |
+| Company Manager | Ryan Lympus |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | The Publicity Office |
+| Marketing | Davenport Theatrical Enterprises, The Influence Group |
+| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski |
+| Producer | Broadway+Across+America, Caiola Productions, Edgar Lansbury, Guillermo Wiechers &amp; Juan Torres, Hunter Arnold, Ken Davenport, Mike McClernon, The People of Godspell, The Tolchin Family |
 | advertising | Inc. Serino Coyne |
 | associate producer | Cedric Yau |
 | casting | Telsey + Company |
@@ -550,6 +911,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Colleen Danaher, Matt Schreiber |
+| Production Stage Manager | Beverly Jenkins, David O'Brien |
+| Stage Manager | Stephen R Gruse |
 | assistant stage manager | Colleen Danaher |
 | production stage manager | David O'Brien |
 
@@ -557,6 +921,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Steve Millhouse |
+| Drums | Shannon Ford |
+| Guitar | Michael Aarons, Sean Driscoll, Thad C. DeBrock |
+| Guitar/Keyboard | Matt Hinkley |
+| Piano/Keyboard | Charlie Alterman |
 | bass | Steve Millhouse |
 | drums | Shannon Ford |
 | guitar | Thad DeBrock |
@@ -566,6 +935,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Conceiver | John Michael Tebelak |
+| Dance Captain | Julia Mattison |
+| Lyrics for "By My Side" | Jay Hamburger |
+| Music | Stephen Schwartz |
+| Music Coordinator | John Miller |
+| Music Preparation | JoAnn Kane Music Service |
+| Music for "By My Side" | Peggy Gordon |
+| New Lyrics | Stephen Schwartz |
+| Photographer | Jeremy Daniel |
+| President of Circle in the Square Theatre and Theatre School | Paul Libin |
+| Production Management | Juniper Street Productions |
+| Production Staff | Circle in the Square Theatre School |
+| Special Effects Design | Chic Silber |
+| Synthesizer Programming | Randy Cohen |
 | conceiver | John Michael Tebelak |
 | dance captain | Julia Mattison |
 | musical coordinator | John Miller |
@@ -613,12 +996,9 @@ In an antiphonic chorus, the cast recites the Beatitudes. Judas directs the fina
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

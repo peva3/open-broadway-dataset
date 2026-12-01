@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-04-28"
   opening: "1988-05-12"
   closing: "1988-05-15"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Virginia Theatre"
+      city: "New York"
+      start: "1988-05-12"
+      end: "1988-05-15"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Royal Shakespeare Theatre"
-        city: "Stratford Upon Avon, England"
-        start: "1988-05-12"
-        end: "1988-05-15"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -247,7 +247,170 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sue"
+      performer: "Sally Ann Triplett"
+      person_id: "pbp-sallyanntriplett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jamie"
+      performer: "Jamie Chandler Torns"
+      person_id: "52339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cath"
+      performer: "Catherine Coffey"
+      person_id: "15342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kevin"
+      performer: "Kevin Coyne"
+      person_id: "63621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matthew"
+      performer: "Matthew Dickens"
+      person_id: "76681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michéle"
+      performer: "Michèle Du+Verney"
+      person_id: "79467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shelley"
+      performer: "Michelle Hodgson"
+      person_id: "79424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose"
+      performer: "Rosemarie Jackson"
+      person_id: "96265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michelle"
+      performer: "Michelle Nelson"
+      person_id: "79437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Ann"
+      performer: "Mary Ann Oedy"
+      person_id: "75549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mark"
+      performer: "Mark Santoro"
+      person_id: "74789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christopher"
+      performer: "Christopher Solari"
+      person_id: "18154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Squeezie"
+      performer: "Suzanne Maria Thomas"
+      person_id: "102362"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Margaret White"
+      performer: "Audrey Lavine"
+      person_id: "7627"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Gardner"
+      performer: "Lillias White"
+      person_id: "67599"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing Dancer"
+      performer: "Mary Ann Lamb"
+      person_id: "75541"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing Dancer"
+      performer: "Darryl Tribble"
+      person_id: "21351"
+      covers: null
+      start: null
+      end: null
+    - character: "Carrie White"
+      performer: "Rosemarie Jackson"
+      person_id: "96265"
+      covers: null
+      start: null
+      end: null
+    - character: "Sue"
+      performer: "Catherine Coffey"
+      person_id: "15342"
+      covers: null
+      start: null
+      end: null
+    - character: "Sue"
+      performer: "Jamie Chandler Torns"
+      person_id: "52339"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris"
+      performer: "Mary Ann Oedy"
+      person_id: "75549"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy"
+      performer: "Christopher Solari"
+      person_id: "18154"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy"
+      performer: "David Danns"
+      person_id: "21657"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy"
+      performer: "Matthew Dickens"
+      person_id: "76681"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy"
+      performer: "Kenny Linden"
+      person_id: "63501"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -267,6 +430,30 @@ people:
       role: "musical director"
       name: "Paul Schwartz"
       person_id: "87976"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Schwartz"
+      person_id: "87976"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Gregory J Dlugos"
+      person_id: "41981"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Anders Eljas"
+      person_id: "4502"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
     - department: "direction"
       role: "choreographer"
       name: "Debbie Allen"
@@ -279,6 +466,18 @@ people:
       role: "director"
       name: "Terry Hands"
       person_id: "103543"
+    - department: "direction"
+      role: "Director"
+      name: "Terry Hands"
+      person_id: "103543"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Debbie Allen"
+      person_id: "22625"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Louis W Scheeder"
+      person_id: "69302"
     - department: "design"
       role: "costume designer"
       name: "Alexander Reid"
@@ -295,6 +494,22 @@ people:
       role: "scenic designer"
       name: "Ralph Koltai"
       person_id: "91100"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Terry Hands"
+      person_id: "103543"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Koltai"
+      person_id: "91100"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alexander Reid"
+      person_id: "2688"
+    - department: "design"
+      role: "Sound Design"
+      name: "Martin Levan"
+      person_id: "75302"
   producers:
     - role: "producer"
       name: "Friedrich Kurz"
@@ -302,6 +517,12 @@ people:
     - role: "producer (in association with)"
       name: "Inc. Whitecap Productions"
       person_id: "109791"
+    - role: "Producer"
+      name: "Friedrich Kurz"
+      person_id: "37181"
+    - role: "Producer"
+      name: "The Royal Shakespeare Company"
+      person_id: "pbp-theroyalshakespearecompany"
   crew:
     - role: "assistant stage manager"
       name: "Ed Fitzgerald"
@@ -315,7 +536,102 @@ people:
     - role: "production manager"
       name: "Simon Opie"
       person_id: "100296"
-  orchestra: []
+    - role: "Production Manager"
+      name: "Simon Opie"
+      person_id: "100296"
+    - role: "Production Stage Manager"
+      name: "Joe Lorden"
+      person_id: "56387"
+    - role: "Stage Manager"
+      name: "Jeremy Sturt"
+      person_id: "54759"
+    - role: "Stage Manager"
+      name: "Jack Gianino"
+      person_id: "50267"
+    - role: "Assistant Stage Manager"
+      name: "Ed Fitzgerald"
+      person_id: "26559"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Gregory J Dlugos"
+      person_id: "41981"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "John Gale"
+      person_id: "57513"
+      chair: null
+    - instrument: "Cello"
+      performer: "Diane Chaplin"
+      person_id: "pbp-dianechaplin"
+      chair: null
+    - instrument: "Cello"
+      performer: "Francesca Vanasco"
+      person_id: "34920"
+      chair: null
+    - instrument: "Drums"
+      performer: "Brian Brake"
+      person_id: "12807"
+      chair: null
+    - instrument: "Electric Bass"
+      performer: "Stu Woods"
+      person_id: "101803"
+      chair: null
+    - instrument: "French Horn"
+      performer: "David Smith"
+      person_id: "22296"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Andrew Schwartz"
+      person_id: "4794"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Keith Phillips"
+      person_id: "pbp-keithphillips"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Thad Wheeler"
+      person_id: "103634"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Birch Johnson"
+      person_id: "11648"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Scott deOgburn"
+      person_id: "pbp-scottdeogburn"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "David Brown"
+      person_id: "21566"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Phil Granger"
+      person_id: "89578"
+      chair: null
+    - instrument: "Viola"
+      performer: "Jenny Hansen"
+      person_id: "54654"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Spencer"
+      person_id: "93164"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katsuko Esaki"
+      person_id: "pbp-katsukoesaki"
+      chair: null
+    - instrument: "Violin"
+      performer: "Martin Agee"
+      person_id: "75206"
+      chair: null
+    - instrument: "Violin"
+      performer: "Karl Kawahara"
+      person_id: "61900"
+      chair: null
+    - instrument: "Violin"
+      performer: "Carol Pool"
+      person_id: "pbp-carolpool"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -360,18 +676,12 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "non-new-york-venue"
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -392,7 +702,7 @@ sources:
 
 # Carrie
 
-*Original musical · opened 12 May 1988 at the Royal Shakespeare Theatre, Stratford Upon Avon, England*
+*Original musical · opened 12 May 1988 at the Virginia Theatre, New York*
 
 ## Summary
 
@@ -405,21 +715,18 @@ Co-produced with the Royal Shakespeare Company, with direction by Terry Hands an
 | Field | Value |
 | --- | --- |
 | Opened | 1988-05-12 |
-| Previewed from | — |
+| Previewed from | 1988-04-28 |
+| Previews | unknown |
 | Closed | 1988-05-15 |
 | Performances | 5 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Virginia Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Royal Shakespeare Theatre | Stratford Upon Avon, England | 1988-05-12 | 1988-05-15 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -427,7 +734,9 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | --- | --- |
 | Billy | Gene Anthony Ray |
 | Carrie White | Linzi Hateley |
+| Cath | Catherine Coffey |
 | Chris | Charlotte d'Amboise |
+| Christopher | Christopher Solari |
 | David | David Danns |
 | Ensemble | Suzanne Maria Thomas |
 | Ensemble | Catherine Coffey |
@@ -442,17 +751,28 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Eric | Eric Gilliom |
 | Gary | Gary Co burn |
 | Jamie | Jamie Beth Chandler |
+| Jamie | Jamie Chandler Torns |
 | Joey | Joey McKneely |
 | Kelly | Kelly Littlefield |
 | Kenny | Kenny Linden |
+| Kevin | Kevin Coyne |
 | Maddy | Madeleine Loftin |
 | Margaret White | Betty Buckley |
 | Margaret White | Audrey Lavine |
+| Mark | Mark Santoro |
+| Mary Ann | Mary Ann Oedy |
+| Matthew | Matthew Dickens |
+| Michelle | Michelle Nelson |
+| Michéle | Michèle Du+Verney |
 | Miss Gardner | Darlene Love |
 | Miss Gardner | Lillias White |
+| Rose | Rosemarie Jackson |
 | Scott | Scott Wise |
+| Shelley | Michelle Hodgson |
 | Shelly | Michelle Hodgson |
+| Squeezie | Suzanne Maria Thomas |
 | Sue | Sally Anne Triplett |
+| Sue | Sally Ann Triplett |
 | Swing Dancer | Darryl Eric Tribble |
 | Swing Dancer | Mary Ann Lamb |
 | Tommy | Paul Gyngell |
@@ -461,12 +781,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy | Christopher Solari | Understudy/Swing |
+| Billy | David Danns | Understudy/Swing |
+| Carrie White | Rosemarie Jackson | Understudy/Swing |
+| Chris | Mary Ann Oedy | Understudy/Swing |
+| Margaret White | Audrey Lavine | Understudy/Swing |
+| Miss Gardner | Lillias White | Understudy/Swing |
+| Sue | Catherine Coffey | Understudy/Swing |
+| Sue | Jamie Chandler Torns | Understudy/Swing |
+| Swing Dancer | Darryl Tribble | Understudy/Swing |
+| Swing Dancer | Mary Ann Lamb | Understudy/Swing |
+| Tommy | Kenny Linden | Understudy/Swing |
+| Tommy | Matthew Dickens | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Gregory J Dlugos |
+| Musical Director | Paul Schwartz |
+| Musical Supervisor | Harold Wheeler |
+| Orchestrations | Anders Eljas, Harold Wheeler, Michael Starobin |
 | associate conductor | Gregory Dlugos |
 | composer | Michael Gore |
 | lyricist | Dean Pitchford |
@@ -476,6 +817,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Louis W Scheeder |
+| Choreographer | Debbie Allen |
+| Director | Terry Hands |
 | assistant director | Louis W Scheeder |
 | choreographer | Debbie Allen |
 | director | Terry Hands |
@@ -484,6 +828,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alexander Reid |
+| Lighting Design | Terry Hands |
+| Scenic Design | Ralph Koltai |
+| Sound Design | Martin Levan |
 | costume designer | Alexander Reid |
 | logo designer | Limited Dewynters |
 | scenic designer | Ralph Koltai |
@@ -493,6 +841,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Lyons/ Isaacson |
+| Company Manager | Michael Lonergan |
+| General Manager | Waissman and Buckley Associates |
+| General Press Representative | PMK-BNC |
+| Press Representative | Jim Baldassare, Leslee Dart |
+| Producer | Friedrich Kurz, The Royal Shakespeare Company |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Michael Lonergan |
@@ -505,6 +860,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ed Fitzgerald |
+| Production Manager | Simon Opie |
+| Production Stage Manager | Joe Lorden |
+| Stage Manager | Jack Gianino, Jeremy Sturt |
 | assistant stage manager | Ed Fitzgerald |
 | production manager | Simon Opie |
 | production stage manager | Joe Lorden |
@@ -512,12 +871,40 @@ No understudies, standbys or swings recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass Trombone | John Gale |
+| Cello | Diane Chaplin, Francesca Vanasco |
+| Drums | Brian Brake |
+| Electric Bass | Stu Woods |
+| French Horn | David Smith |
+| Guitar | Andrew Schwartz |
+| Keyboards | Gregory J Dlugos, Keith Phillips |
+| Percussion | Thad Wheeler |
+| Trombone | Birch Johnson |
+| Trumpet | David Brown, Phil Granger, Scott deOgburn |
+| Viola | Jenny Hansen, Richard Spencer |
+| Violin | Carol Pool, Karl Kawahara, Katsuko Esaki, Martin Agee |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Alto Sax | William Kerr |
+| Assistant to Miss Allen | Bronwyn Thomas |
+| Assistant to Mr. Koltai | Mark Bailey |
+| Assistant to Mr. Levan | Graham Carmichael, James M. Bay |
+| Based on the Novel by | Stephen King |
+| Book | Lawrence D Cohen |
+| Lyrics | Dean Pitchford |
+| Magic Consultant | Ali Bongo |
+| Music | Michael Gore |
+| Music Contractor | Mel Rodnon Music Management, Inc. |
+| Musical Electronic Consultant | Lionella Music LLC |
+| Produced in Association with | Martin Barandes, Whitecap Productions, Inc. |
+| Production Photographer | Peter Cunningham |
+| Pyrotechnician | Sebastian Schulherr |
+| Tenor Sax | Kenneth Dybisz, Robert Steen |
 | bookwriter | Lawrence D Cohen |
 | music contractor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Peter Cunningham |
@@ -566,16 +953,10 @@ Billy and Chris reveal their …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
-
-Flags: `non-new-york-venue`, `no-understudies`
 
 ## Sources
 

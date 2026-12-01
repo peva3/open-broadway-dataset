@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-10-28"
   opening: "1963-10-30"
   closing: "1964-02-15"
 counts:
-  previews: null
+  previews: 2
   performances: 123
   intermissions: 0
 runtime_minutes: null
@@ -184,7 +184,61 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Miss Amelia Evans"
+      performer: "Rosemary Murphy"
+      person_id: "96296"
+      covers: null
+      start: null
+      end: null
+    - character: "Rainey 1"
+      performer: "Ernest Austin"
+      person_id: "31444"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Peterson; Townsperson"
+      performer: "Alice Drummond"
+      person_id: "3232"
+      covers: null
+      start: null
+      end: null
+    - character: "Merlie Ryan"
+      performer: "William Duell"
+      person_id: "110523"
+      covers: null
+      start: null
+      end: null
+    - character: "Stumpy MacPhail"
+      performer: "Griff Evans"
+      person_id: "42114"
+      covers: null
+      start: null
+      end: null
+    - character: "Emma Hale"
+      performer: "Bette Henritze"
+      person_id: "10418"
+      covers: null
+      start: null
+      end: null
+    - character: "Rainey 2; Townsperson"
+      performer: "Jack Kehoe"
+      person_id: "50373"
+      covers: null
+      start: null
+      end: null
+    - character: "Cousin Lyman"
+      performer: "Julian Miller"
+      person_id: "61091"
+      covers: null
+      start: null
+      end: null
+    - character: "Marvin Macy"
+      performer: "Louis W Waldon"
+      person_id: "69303"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -196,6 +250,10 @@ people:
       role: "composer (incidental music)"
       name: "William Flanagan"
       person_id: "110614"
+    - department: "music"
+      role: "Incidental Music"
+      name: "William Flanagan"
+      person_id: "110614"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -204,6 +262,14 @@ people:
       role: "assistant director"
       name: "Melvin Bernhardt"
       person_id: "78163"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Max Kleven"
+      person_id: "pbp-maxkleven"
     - department: "design"
       role: "costume designer"
       name: "Jane Greenwood"
@@ -212,10 +278,28 @@ people:
       role: "lighting designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Ben Edwards"
       person_id: "9169"
+    - role: "Producer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - role: "Producer"
+      name: "Lewis Allen"
+      person_id: "66985"
   crew:
     - role: "stage manager"
       name: "Don Gilliland"
@@ -226,6 +310,15 @@ people:
     - role: "production stage manager"
       name: "John Maxtone Graham"
       person_id: "58082"
+    - role: "Production Stage Manager"
+      name: "John Maxtone Graham"
+      person_id: "58082"
+    - role: "Stage Manager"
+      name: "Don Gilliland"
+      person_id: "23971"
+    - role: "Assistant Stage Manager"
+      name: "Ernest Austin"
+      person_id: "31444"
   orchestra:
     - instrument: "percussion"
       performer: "Herbert Harris"
@@ -251,7 +344,35 @@ people:
       performer: "Stanley Drucker"
       person_id: "100863"
       chair: null
-  replacements: []
+    - instrument: "Cello"
+      performer: "Seymour Barab"
+      person_id: "99367"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Stanley Drucker"
+      person_id: "100863"
+      chair: null
+    - instrument: "Flute"
+      performer: "Julius Baker"
+      person_id: "61326"
+      chair: null
+    - instrument: "Harp"
+      performer: "Laura Newell"
+      person_id: "64983"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Herbert Harris"
+      person_id: "46623"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Raymond Crisara"
+      person_id: "91692"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "David Clarke"
+      person_id: "21619"
+      character: "Henry Macy"
 box_office:
   source: null
   first_week: null
@@ -371,11 +492,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -413,7 +531,8 @@ The American playwright Edward Albee adapted the novella as a stage play in 1963
 | Field | Value |
 | --- | --- |
 | Opened | 1963-10-30 |
-| Previewed from | — |
+| Previewed from | 1963-10-28 |
+| Previews | 2 |
 | Closed | 1964-02-15 |
 | Performances | 123 |
 | Intermissions | 0 |
@@ -456,12 +575,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cousin Lyman | Julian Miller | Understudy/Swing |
+| Emma Hale | Bette Henritze | Understudy/Swing |
+| Marvin Macy | Louis W Waldon | Understudy/Swing |
+| Merlie Ryan | William Duell | Understudy/Swing |
+| Miss Amelia Evans | Rosemary Murphy | Understudy/Swing |
+| Mrs. Peterson; Townsperson | Alice Drummond | Understudy/Swing |
+| Rainey 1 | Ernest Austin | Understudy/Swing |
+| Rainey 2; Townsperson | Jack Kehoe | Understudy/Swing |
+| Stumpy MacPhail | Griff Evans | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Henry Macy | David Clarke | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | William Flanagan |
 | composer (incidental music) | William Flanagan |
 | conductor | Samuel Baron |
 
@@ -469,6 +605,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Schneider |
+| Fight Director | Max Kleven |
 | assistant director | Melvin Bernhardt |
 | director | Alan Schneider |
 
@@ -476,6 +614,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Ben Edwards |
 | costume designer | Jane Greenwood |
 | lighting designer | Jean Rosenthal |
 
@@ -483,6 +624,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Oscar E Olesen |
+| Company Manager | Thomas V Bodkin |
+| Press | Howard Atlee |
+| Press Associate | Michael O'Shea, Robert Larkin |
+| Producer | Ben Edwards, Lewis Allen |
 | business manager | Oscar Olesen |
 | company manager | Thomas Bodkin |
 | general press representative | Howard Atlee |
@@ -493,6 +639,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ernest Austin |
+| Production Stage Manager | John Maxtone Graham |
+| Stage Manager | Don Gilliland |
 | assistant stage manager | Ernest Austin |
 | production stage manager | John Maxtone Graham |
 | stage manager | Don Gilliland |
@@ -501,6 +650,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Cello | Seymour Barab |
+| Clarinet | Stanley Drucker |
+| Flute | Julius Baker |
+| Harp | Laura Newell |
+| Percussion | Herbert Harris |
+| Trumpet | Raymond Crisara |
 | cello | Seymour Barab |
 | clarinet | Stanley Drucker |
 | flute | Julius Baker |
@@ -512,6 +667,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the story | Carson McCullers |
+| Conducted | Samuel Baron |
+| Production Associate | Harry Rigby |
+| Writer | Edward Albee |
 | assistant to mr. allen | Elinor Wright |
 | assistant to mr. edwards | Richard Burns |
 | playwright | Edward Albee |
@@ -546,14 +705,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

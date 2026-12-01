@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-12-23"
   opening: "1980-12-28"
   closing: "1981-01-03"
 counts:
-  previews: null
+  previews: 7
   performances: 9
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Clarice; Elberta"
+      performer: "M'el Dowd"
+      person_id: "70546"
+      covers: null
+      start: null
+      end: null
+    - character: "Alden; Don; Pilot"
+      performer: "Peter McRobbie"
+      person_id: "89334"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "George Schaeffer"
+      person_id: "39375"
+    - department: "direction"
+      role: "Director"
       name: "George Schaeffer"
       person_id: "39375"
     - department: "design"
@@ -99,6 +115,18 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -109,6 +137,9 @@ people:
     - role: "producer"
       name: "Frederick Brisson"
       person_id: "36879"
+    - role: "Producer"
+      name: "Frederick Brisson"
+      person_id: "36879"
   crew:
     - role: "stage manager"
       name: "Charles Kindl"
@@ -116,6 +147,12 @@ people:
     - role: "production stage manager"
       name: "Robert Townsend"
       person_id: "94905"
+    - role: "Production Stage Manager"
+      name: "Robert Townsend"
+      person_id: "94905"
+    - role: "Stage Manager"
+      name: "Charles Kindl"
+      person_id: "16567"
   orchestra: []
   replacements: []
 box_office:
@@ -147,12 +184,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -178,7 +212,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1980-12-28 |
-| Previewed from | — |
+| Previewed from | 1980-12-23 |
+| Previews | 7 |
 | Closed | 1981-01-03 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -206,7 +241,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alden; Don; Pilot | Peter McRobbie | Understudy/Swing |
+| Clarice; Elberta | M'el Dowd | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -216,12 +258,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Schaeffer |
 | director | George Schaeffer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Oliver Smith |
 | costume designer | Noel Taylor |
 | lighting designer | Martin Aronstein |
 | scenic designer | Oliver Smith |
@@ -230,6 +276,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| General Manager | Victor Samrock |
+| General Press Representative | Helen Stern, Jeffrey Richards Associates, Robert Ganshaw |
+| Producer | Frederick Brisson |
 | advertising | Ash  LeDonne |
 | assistant to the producer | Dwight Frye |
 | general manager | Victor Samrock |
@@ -241,6 +291,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Townsend |
+| Stage Manager | Charles Kindl |
 | production stage manager | Robert Townsend |
 | stage manager | Charles Kindl |
 
@@ -252,6 +304,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Consultant | Judith Haskell |
+| Produced in Association with | The John F. Kennedy Center for the Performing Arts |
+| Production Supervisor | Stone Widney |
+| Writer | James Prideaux |
 | playwright | James Prideaux |
 | production supervisor | Stone Widney |
 | theatre owner / operator | The Messrs Nederlander |
@@ -274,8 +330,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -283,7 +337,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

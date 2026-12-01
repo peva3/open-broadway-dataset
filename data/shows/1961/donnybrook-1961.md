@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-05-17"
   opening: "1961-05-18"
   closing: "1961-07-15"
 counts:
-  previews: null
+  previews: 2
   performances: 68
   intermissions: 1
 runtime_minutes: null
@@ -338,6 +338,146 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mikeen Flynn"
+      performer: "Eddie Foy Jr."
+      person_id: "26731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "John Aristides"
+      person_id: "56786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Tim O'Connell"
+      performer: "Darrell J Askey"
+      person_id: "21315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gloria Ann Bowen"
+      person_id: "41019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Georgia Creighton"
+      person_id: "39701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gavin Collins"
+      performer: "Al De Sio"
+      person_id: "1559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Irish Boy; Singer"
+      performer: "Eddie Erickson"
+      person_id: "26725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Robert Evans"
+      person_id: "94070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Ford"
+      person_id: "90518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Nancy Foster"
+      person_id: "83482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Dee Harless"
+      person_id: "22767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jamie; Singer"
+      performer: "George Harwell"
+      person_id: "38873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "David Lober"
+      person_id: "22000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Esme Gillie"
+      performer: "Marissa Mason"
+      person_id: "74280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Bob Murdock"
+      person_id: "12101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Charles Rule"
+      person_id: "16922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Carol Sherman"
+      person_id: "14825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Suanne Shirley"
+      person_id: "101896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Keith Stewart"
+      person_id: "63025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Maudeen Sullivan"
+      person_id: "77041"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -358,16 +498,58 @@ people:
       role: "orchestrator"
       name: "Robert Ginzler"
       person_id: "94155"
+    - department: "music"
+      role: "Musical Director"
+      name: "H Clay Warnick"
+      person_id: "42547"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Ballet Music Arrangements and Orchestrations"
+      name: "Laurence Rosenthal"
+      person_id: "65140"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "H Clay Warnick"
+      person_id: "42547"
     - department: "direction"
       role: "director"
+      name: "Jack Cole"
+      person_id: "50150"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Cole"
+      person_id: "50150"
+    - department: "direction"
+      role: "Choreographer"
       name: "Jack Cole"
       person_id: "50150"
     - department: "design"
       role: "lighting designer"
       name: "Klaus Holm"
       person_id: "64071"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Klaus Holm"
+      person_id: "64071"
   producers:
     - role: "producer"
+      name: "David Kapp"
+      person_id: "21899"
+    - role: "Producer"
+      name: "Fred Hebert"
+      person_id: "36442"
+    - role: "Producer"
       name: "David Kapp"
       person_id: "21899"
   crew:
@@ -377,6 +559,12 @@ people:
     - role: "production stage manager"
       name: "Frank Coletti"
       person_id: "35308"
+    - role: "Production Stage Manager"
+      name: "Frank Coletti"
+      person_id: "35308"
+    - role: "Stage Manager"
+      name: "Dan Brennan"
+      person_id: "20602"
   orchestra: []
   replacements: []
 box_office:
@@ -411,7 +599,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -447,7 +634,8 @@ Donnybrook! is a musical, with music and lyrics by Johnny Burke and book by Robe
 | Field | Value |
 | --- | --- |
 | Opened | 1961-05-18 |
-| Previewed from | — |
+| Previewed from | 1961-05-17 |
+| Previews | 2 |
 | Closed | 1961-07-15 |
 | Performances | 68 |
 | Intermissions | 1 |
@@ -464,14 +652,23 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | An Irish Boy | Eddie Erickson |
+| An Irish Boy; Singer | Eddie Erickson |
 | Birdie Monyhan | Grace Carney |
+| Dancer | Suanne Shirley |
 | Dancer | William Guske |
+| Dancer | Carol Sherman |
+| Dancer | David Lober |
 | Dancer | "ii" David Lober |
 | Dancer | George Martin |
+| Dancer | Gloria Ann Bowen |
+| Dancer | John Aristides |
 | Dancer | Judith Dunford |
+| Dancer | Keith Stewart |
 | Dancer | Larry Fuller |
 | Dancer | Mickey Gunnersen |
 | Dancer | Pamela Wood |
+| Dancer | Robert Evans |
+| Dancer; Esme Gillie | Marissa Mason |
 | Dancing Ensemble | Suanne Shirley |
 | Dancing Ensemble | Carol Sherman |
 | Dancing Ensemble | Gloria Ann Bowen |
@@ -484,18 +681,29 @@ No pre-Broadway engagement recorded.
 | Father Finucane | Charles C Welch |
 | Father Finucane | Charles Welch |
 | Gavin Coffins | Alfred Desio |
+| Gavin Collins | Al De Sio |
 | Gavin Collins | Alfred De Sio |
+| Jamie; Singer | George Harwell |
 | John Enright | Art Lund |
 | Kathy Carey | Susan Johnson |
 | Matthew Gilbane | James Gannon |
 | Mikeen Flynn | Eddie Foy |
+| Mikeen Flynn | Eddie Foy Jr. |
 | Old Man Toomey | Clarence Nordstrom |
 | Principal Dancer | Norman Maen |
 | Sadie McInty | Sibyl Bowan |
+| Singer | Bob Murdock |
+| Singer | Charles Rule |
 | Singer | Charlotte Frazier |
+| Singer | Dee Harless |
 | Singer | George Harwell |
+| Singer | Georgia Creighton |
 | Singer | Georgia Kennedy |
 | Singer | John Ford |
+| Singer | Maudeen Sullivan |
+| Singer | Nancy Foster |
+| Singer | John Ford |
+| Singer; Tim O'Connell | Darrell J Askey |
 | Singing Ensemble | Bob Murdock |
 | Singing Ensemble | Charles Rule |
 | Singing Ensemble | Charlote Frazer |
@@ -514,10 +722,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Ballet Music Arrangements and Orchestrations | Laurence Rosenthal |
+| Music Orchestrations | Robert Ginzler |
+| Musical Director | H Clay Warnick |
+| Vocal Arrangements | H Clay Warnick |
 | lyricist | Johnny Burke |
 | musical director | Clay Warnick |
 | orchestrations/additional arrangements (ballet arrangements) | Laurence Rosenthal |
@@ -527,18 +743,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jack Cole |
+| Director | Jack Cole |
 | director | Jack Cole |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rouben Ter Arutunian |
+| Lighting Design | Klaus Holm |
+| Scenic Design | Rouben Ter Arutunian |
 | lighting designer | Klaus Holm |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Maxine Keith, Sol Jacobson |
+| Producer | David Kapp, Fred Hebert |
 | press representative | Sol Jacobson |
 | producer | David Kapp |
 
@@ -546,6 +769,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frank Coletti |
+| Stage Manager | Dan Brennan |
 | production stage manager | Frank Coletti |
 | stage manager | Dan Brennan |
 
@@ -557,6 +782,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on <i>The Quiet Man</i> | Maurice Walsh |
+| Book | Robert E McEnroe |
+| Lyrics | Johnny Burke |
+| Music | Johnny Burke |
+| Music Arrangements | Robert Ginzler |
 | bookwriter | Robert E McEnroe |
 | settings/costumes | Rouben Ter Arutunian |
 | source material (based on film) | Frank S Nugent |
@@ -579,7 +809,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

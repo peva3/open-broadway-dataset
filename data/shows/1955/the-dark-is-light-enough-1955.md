@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1955-02-23"
       end: "1955-04-23"
@@ -135,12 +135,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Richard Gettner"
+      performer: "Tyrone Power"
+      person_id: "pbp-tyronepower"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - department: "direction"
+      role: "Director"
       name: "Guthrie McClintic"
       person_id: "42299"
     - department: "design"
@@ -151,6 +162,14 @@ people:
       role: "costume designer"
       name: "Oliver Messel"
       person_id: "85981"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Costume Design"
+      name: "Oliver Messel"
+      person_id: "85981"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. H.m. Tennent"
@@ -158,11 +177,23 @@ people:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
   crew:
     - role: "production stage manager"
       name: "Keene Curtis"
       person_id: "62943"
     - role: "stage manager"
+      name: "Ross Hertz"
+      person_id: "96397"
+    - role: "Production Stage Manager"
+      name: "Keene Curtis"
+      person_id: "62943"
+    - role: "Stage Manager"
       name: "Ross Hertz"
       person_id: "96397"
   orchestra: []
@@ -224,7 +255,7 @@ sources:
 
 # The Dark Is Light Enough
 
-*Original play · opened 23 February 1955 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 23 February 1955 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -237,11 +268,12 @@ The play, directed by Peter Brook, premiered at the Aldwych Theatre in London in
 | --- | --- |
 | Opened | 1955-02-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-04-23 |
 | Performances | 69 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -263,6 +295,7 @@ No pre-Broadway engagement recorded.
 | Jakob | Donald Harron |
 | Kassel | William Podmore |
 | Richard Gettner | Tyrone Power Jr. |
+| Richard Gettner | Tyrone Power |
 | Rusti | Sydney Pollack |
 | Stefan | Paul Roebling |
 | Third Soldier | Jerome Gardino |
@@ -274,6 +307,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -282,12 +319,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | director | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Oliver Messel |
+| Scenic Design | Oliver Messel |
 | costume designer | Oliver Messel |
 | hair designer | Alfred Barris |
 
@@ -295,6 +335,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Gertrude Macy |
+| Company Manager | Richard Horner |
+| Press Assistant | Betty Burkhalter |
+| Press Representative | Walter Alford, William Fields |
+| Producer | Katharine Cornell, Roger L Stevens |
 | business manager | Gertrude Macy |
 | company manager | Richard Horner |
 | press assistant | Betty Burkhalter |
@@ -306,6 +351,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Keene Curtis |
+| Stage Manager | Ross Hertz |
 | production stage manager | Keene Curtis |
 | stage manager | Ross Hertz |
 
@@ -317,6 +364,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Messel | Carl Toms, Robert O'Hearn |
+| Produced by Arrangement With | H.M. Tennent, Ltd. |
+| Writer | Christopher Fry |
 | assistant to mr. messel | Carl Toms |
 | playwright | Christopher Fry |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

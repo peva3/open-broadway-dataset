@@ -149,16 +149,73 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jane Ashe"
+      performer: "Elizabeth Ashley"
+      person_id: "29488"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "John Devereaux"
+      performer: "Joe De Santis"
+      person_id: "56289"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Macready"
+      performer: "Gloria Hoye"
+      person_id: "41081"
+      covers: null
+      start: null
+      end: null
+    - character: "Arkady Clark; Frederick Ashe, Jr. (Buzz)"
+      performer: "Nicholas Pryor"
+      person_id: "84603"
+      covers: null
+      start: null
+      end: null
+    - character: "Amy Cornish; Jane Ashe"
+      performer: "Shirley Smith"
+      person_id: "99955"
+      covers: null
+      start: null
+      end: null
+    - character: "Isabel; Susan Ashe"
+      performer: "Dee Victor"
+      person_id: "22779"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Dore Schary"
+      person_id: "24571"
+    - department: "direction"
+      role: "Casting Director for The Theatre Guild"
+      name: "Ruth Frankenstein"
+      person_id: "97158"
     - department: "design"
       role: "lighting designer"
       name: "Donald Oenslager"
       person_id: "24343"
     - department: "design"
       role: "costume designer"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
       name: "Marvin Reiss"
       person_id: "75486"
   producers:
@@ -168,6 +225,15 @@ people:
     - role: "associate producer"
       name: "Walter Reilly"
       person_id: "109275"
+    - role: "Producer"
+      name: "Dore Schary"
+      person_id: "24571"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Associate Producer"
+      name: "Walter Reilly"
+      person_id: "109275"
   crew:
     - role: "stage manager"
       name: "Arthur Marlowe"
@@ -175,6 +241,12 @@ people:
     - role: "production manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "Production Manager"
+      name: "Jean Barrere"
+      person_id: "53430"
+    - role: "Stage Manager"
+      name: "Arthur Marlowe"
+      person_id: "7171"
   orchestra: []
   replacements: []
 box_office:
@@ -206,12 +278,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -238,6 +308,7 @@ sources:
 | --- | --- |
 | Opened | 1959-11-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-11-21 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -264,6 +335,7 @@ No pre-Broadway engagement recorded.
 | Frederick Ashe, Jr. (Buzz) | Robert Redford |
 | Gloria Cornish | Shirley Smith |
 | Isabel | Miriam Goldina |
+| Jane Ashe | Elizabeth Ashley |
 | Jane Ashe | Elizabeth Cole |
 | John Devereaux | Larry Gates |
 | Mary Macready | Diana Douglas |
@@ -275,7 +347,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amy Cornish; Jane Ashe | Shirley Smith | Understudy/Swing |
+| Arkady Clark; Frederick Ashe, Jr. (Buzz) | Nicholas Pryor | Understudy/Swing |
+| Isabel; Susan Ashe | Dee Victor | Understudy/Swing |
+| John Devereaux | Joe De Santis | Understudy/Swing |
+| Mary Macready | Gloria Hoye | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -283,12 +365,18 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Casting Director for The Theatre Guild | Ruth Frankenstein |
+| Director | Dore Schary |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Marvin Reiss |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Marvin Reiss |
 | lighting designer | Donald Oenslager |
 
@@ -296,6 +384,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Walter Reilly |
+| Company Manager | Jesse Long |
+| General Manager | Peter Davis |
+| Press Representative | Irvin Dorfman, Jane Randall |
+| Producer | Dore Schary, The Theatre Guild |
 | associate producer | Walter Reilly |
 | company manager | Jesse Long |
 | general manager | Peter Davis |
@@ -307,6 +400,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Jean Barrere |
+| Stage Manager | Arthur Marlowe |
 | production manager | Jean Barrere |
 | stage manager | Arthur Marlowe |
 
@@ -318,6 +413,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Associate | Frank Perry, Marshall Young, Philip Langner, Warren Caro |
+| Writer | Dore Schary |
 | assistant to mr. oenslager | Klaus Holm |
 | playwright | Dore Schary |
 | production assistant | Daniel Selznick |
@@ -343,7 +440,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -351,7 +447,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bill Gordon"
+      performer: "Roger Clark"
+      person_id: "pbp-rogerclark"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,12 +101,27 @@ people:
       role: "director (staging)"
       name: "Ralph Forbes"
       person_id: "91061"
+    - department: "direction"
+      role: "Staging"
+      name: "Ralph Forbes"
+      person_id: "91061"
     - department: "design"
       role: "scenic designer"
       name: "Louis Kennel"
       person_id: "69152"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Louis Kennel"
+      person_id: "69152"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Louis Kennel"
+      person_id: "69152"
   producers:
     - role: "producer"
+      name: "Phyllis Holden"
+      person_id: "90054"
+    - role: "Producer"
       name: "Phyllis Holden"
       person_id: "90054"
   crew: []
@@ -167,6 +189,7 @@ sources:
 | --- | --- |
 | Opened | 1949-02-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-02-28 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -183,6 +206,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bill Gordon | "ii" Roger Clark |
+| Bill Gordon | Roger Clark |
 | Franklin | Jimmy Dutton |
 | Harry | Lloyd Holden |
 | Joah | Emory Richardson |
@@ -197,6 +221,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -205,18 +233,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ralph Forbes |
 | director (staging) | Ralph Forbes |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Louis Kennel |
+| Scenic Design | Louis Kennel |
 | scenic designer | Louis Kennel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Phyllis Holden |
 | producer | Phyllis Holden |
 
 ## Stage Crew
@@ -231,6 +263,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Robert Pyzel |
 | playwright | Robert Pyzel |
 
 ## Box Office

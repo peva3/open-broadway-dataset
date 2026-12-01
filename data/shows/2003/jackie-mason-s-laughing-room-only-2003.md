@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-10-23"
   opening: "2003-11-19"
   closing: "2003-11-30"
 counts:
-  previews: null
+  previews: 31
   performances: 14
   intermissions: 1
 runtime_minutes: null
@@ -86,7 +86,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Standby"
+      performer: "Michael Gruber"
+      person_id: "78736"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby"
+      performer: "Danette Holden"
+      person_id: "20841"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -106,6 +118,30 @@ people:
       role: "musical director"
       name: "Joseph Baker"
       person_id: "59403"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joseph Baker"
+      person_id: "59403"
+    - department: "music"
+      role: "Conductor"
+      name: "Joseph Baker"
+      person_id: "59403"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Ian Herman"
+      person_id: "47921"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Ian Herman"
+      person_id: "47921"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Doug Katsaros"
+      person_id: "25589"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Joseph Baker"
+      person_id: "59403"
     - department: "direction"
       role: "assistant director"
       name: "Jayme McDaniel"
@@ -122,6 +158,22 @@ people:
       role: "director"
       name: "Robert Johanson"
       person_id: "94312"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Johanson"
+      person_id: "94312"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Lichtefeld"
+      person_id: "78900"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Joe Bowerman"
+      person_id: "56246"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jayme McDaniel"
+      person_id: "53377"
     - department: "design"
       role: "assistant costume designer"
       name: "Amanda Whidden"
@@ -158,6 +210,38 @@ people:
       role: "costume designer"
       name: "Thom Heyer"
       person_id: "104307"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Anania"
+      person_id: "78417"
+    - department: "design"
+      role: "Costume Design"
+      name: "Thom Heyer"
+      person_id: "104307"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair Design"
+      name: "Jon Jordan"
+      person_id: "59035"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Robert Monaco"
+      person_id: "94560"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amanda Whidden"
+      person_id: "4208"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Dale Knoth"
+      person_id: "20528"
   producers:
     - role: "producer (in association with)"
       name: "John Morgan"
@@ -165,6 +249,15 @@ people:
     - role: "producer"
       name: "Jon Stoll"
       person_id: "59067"
+    - role: "Producer"
+      name: "Jyll Rosenfeld"
+      person_id: "61634"
+    - role: "Producer"
+      name: "Jon Stoll"
+      person_id: "59067"
+    - role: "Producer"
+      name: "James Scibelli"
+      person_id: "pbp-jamesscibelli"
   crew:
     - role: "production stage manager"
       name: "C Randall White"
@@ -172,7 +265,40 @@ people:
     - role: "assistant stage manager"
       name: "Don Myers"
       person_id: "24053"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "C Randall White"
+      person_id: "13826"
+    - role: "Assistant Stage Manager"
+      name: "Don Myers"
+      person_id: "24053"
+    - role: "Assistant Stage Manager"
+      name: "Sandra M. Franck"
+      person_id: "pbp-sandramfranck"
+  orchestra:
+    - instrument: "Keyboards I"
+      performer: "Joseph Baker"
+      person_id: "59403"
+      chair: null
+    - instrument: "Keyboards II"
+      performer: "Ian Herman"
+      person_id: "47921"
+      chair: null
+    - instrument: "Drums, Percussion"
+      performer: "Joe Mowatt"
+      person_id: "56438"
+      chair: null
+    - instrument: "Guitar, Bass"
+      performer: "Blaise James"
+      person_id: "pbp-blaisejames"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Jack Bashkow"
+      person_id: "50067"
+      chair: null
+    - instrument: "Trombone, Bass Trombone"
+      performer: "Charles Gordon"
+      person_id: "16364"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -233,12 +359,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -265,7 +387,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2003-11-19 |
-| Previewed from | — |
+| Previewed from | 2003-10-23 |
+| Previews | 31 |
 | Closed | 2003-11-30 |
 | Performances | 14 |
 | Intermissions | 1 |
@@ -294,12 +417,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | Danette Holden | Understudy/Swing |
+| Standby | Michael Gruber | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Ian Herman |
+| Associate Musical Director | Ian Herman |
+| Conductor | Joseph Baker |
+| Music Orchestrations | Doug Katsaros |
+| Musical Director | Joseph Baker |
+| Vocal Arrangements | Joseph Baker |
 | dance music arranger | Ian Herman |
 | lyricist | Doug Katsaros |
 | musical director | Joseph Baker |
@@ -309,6 +445,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jayme McDaniel |
+| Associate Choreographer | Joe Bowerman |
+| Choreographer | Michael Lichtefeld |
+| Director | Robert Johanson |
 | assistant director | Jayme McDaniel |
 | associate choreographer | Joe Bowerman |
 | choreographer | Michael Lichtefeld |
@@ -318,6 +458,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Amanda Whidden |
+| Assistant Lighting Designer | Dale Knoth |
+| Assistant Scenic Designer | Robert Monaco |
+| Costume Design | Thom Heyer |
+| Hair Design | Jon Jordan |
+| Lighting Design | Paul Miller |
+| Scenic Design | Michael Anania |
+| Sound Design | Peter Hylenski |
 | assistant costume designer | Amanda Whidden |
 | assistant lighting designer | Dale Knoth |
 | assistant scenic designer | Robert Monaco |
@@ -332,6 +480,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | Echo Advertising |
+| Casting | Norman Meranus |
+| Company Manager | Randy Meyer |
+| General Manager | Theatre Production Group |
+| General Press Representative | Larry Weinberg |
+| Producer | James Scibelli, Jon Stoll, Jyll Rosenfeld |
 | assistant to the general manager | Tegan Meyer |
 | casting | Norman Meranus |
 | company manager | Randy Meyer |
@@ -344,17 +498,39 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Don Myers, Sandra M. Franck |
+| Production Stage Manager | C Randall White |
 | assistant stage manager | Don Myers |
 | production stage manager | C Randall White |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Drums, Percussion | Joe Mowatt |
+| Guitar, Bass | Blaise James |
+| Keyboards I | Joseph Baker |
+| Keyboards II | Ian Herman |
+| Reeds | Jack Bashkow |
+| Trombone, Bass Trombone | Charles Gordon |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Material | Jackie Mason |
+| Book | Dennis Blair, Digby Wolfe |
+| Dance Arrangements | Ian Herman |
+| Dance Captain | Danette Holden |
+| Executive Assistant to Jackie Mason and Jyll Rosenfeld | Karen Maman |
+| In Association with | John Morgan, Sidney Kimmel, The Helen Hayes Theatre Company |
+| Legal Counsel | Donald Kaplan, Gil Karson, Grubman, Indursky, and Schindler, P.C. |
+| Lyrics | Doug Katsaros |
+| Music | Doug Katsaros |
+| Music Copying | David Wolfson, Howard Levitsky, Jody Jarowey, Steven M Alper |
+| Personal Assistant to Jackie Mason and Jyll Rosenfeld | Melissa Flores |
+| Photographer | Bill Milne |
+| Technical Supervisor | Michael W Kelly |
 | bookwriter | Digby Wolfe |
 | dance captain | Danette Holden |
 | music copyist | David Wolfson |
@@ -394,15 +570,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

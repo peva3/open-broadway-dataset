@@ -13,7 +13,7 @@ dates:
   opening: "1969-03-12"
   closing: "1969-03-12"
 counts:
-  previews: null
+  previews: 6
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -58,12 +58,44 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sonny"
+      performer: "William Devane"
+      person_id: "110490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janet"
+      performer: "Shirley Knight"
+      person_id: "99925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mother"
+      performer: "Vivian Nathan"
+      person_id: "108192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Father"
+      performer: "Ralph Waite"
+      person_id: "91216"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "Director"
       name: "Alan Schneider"
       person_id: "1926"
     - department: "design"
@@ -78,6 +110,18 @@ people:
       role: "scenic designer"
       name: "Robin Wagner"
       person_id: "95189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jeanne Button"
+      person_id: "53941"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Jim Walsh"
@@ -85,11 +129,26 @@ people:
     - role: "associate producer"
       name: "Rick Hobard"
       person_id: "93330"
+    - role: "Producer"
+      name: "Gene Persson"
+      person_id: "38016"
+    - role: "Producer"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Associate Producer"
+      name: "Rick Hobard"
+      person_id: "93330"
   crew:
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
     - role: "stage manager"
+      name: "John Actman"
+      person_id: "56735"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Stage Manager"
       name: "John Actman"
       person_id: "56735"
   orchestra: []
@@ -168,6 +227,7 @@ Kessler, who went on to write Orphans, won a Rockefeller Foundation grant for Th
 | --- | --- |
 | Opened | 1969-03-12 |
 | Previewed from | — |
+| Previews | 6 |
 | Closed | 1969-03-12 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -183,16 +243,24 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Janet | Shirley Knight |
 | Performer | Vivian Nathan |
 | Performer | William Devane |
 | Performer | Ralph Waite |
 | Performer | Shirley Knight |
+| Sonny | William Devane |
+| The Father | Ralph Waite |
+| The Mother | Vivian Nathan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -202,12 +270,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Schneider |
 | director | Alan Schneider |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jeanne Button |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Robin Wagner |
 | costume designer | Jeanne Button |
 | lighting designer | Jules Fisher |
 | scenic designer | Robin Wagner |
@@ -216,6 +288,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Rick Hobard |
+| Press Representative | Harry Nigro, Harvey B Sabinson, Lee Solters |
+| Producer | Gene Persson, James Walsh |
 | associate producer | Rick Hobard |
 | press representative | Lee Solters |
 | producer | Jim Walsh |
@@ -224,6 +299,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frederic de Wilde |
+| Stage Manager | John Actman |
 | production stage manager | Frederic de Wilde |
 | stage manager | John Actman |
 
@@ -235,6 +312,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lyle Kessler |
 | playwright | Lyle Kessler |
 
 ## Box Office

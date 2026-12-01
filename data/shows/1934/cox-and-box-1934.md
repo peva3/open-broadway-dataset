@@ -52,6 +52,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dick Deadeye"
+      performer: "Darrell Fancourt"
+      person_id: "21313"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -64,15 +71,34 @@ people:
       role: "musical director"
       name: "Isadore Godfrey"
       person_id: "49010"
+    - department: "music"
+      role: "Musical Director"
+      name: "Isidore Godfrey"
+      person_id: "pbp-isidoregodfrey"
     - department: "direction"
       role: "director"
+      name: "James McRobbie Gordon"
+      person_id: "51911"
+    - department: "direction"
+      role: "Director"
       name: "James McRobbie Gordon"
       person_id: "51911"
     - department: "design"
       role: "scenic designer"
       name: "William Nicholson"
       person_id: "111239"
-  producers: []
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Nicholson"
+      person_id: "111240"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Nicholson"
+      person_id: "111240"
+  producers:
+    - role: "Producer"
+      name: "D'Oyly Carte Opera Company"
+      person_id: "pbp-doylycarteoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -138,6 +164,7 @@ sources:
 | --- | --- |
 | Opened | 1934-09-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-12-11 |
 | Performances | 14 |
 | Intermissions | 1 |
@@ -153,6 +180,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Dick Deadeye | Darrell Fancourt |
 | James John Cox | Martyn Green |
 | John James Box | John Dean |
 | Sergeant Bouncer | Darrell Fancourt |
@@ -163,10 +191,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Isidore Godfrey |
 | composer | Arthur Sullivan |
 | musical director | Isadore Godfrey |
 
@@ -174,17 +207,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James McRobbie Gordon |
 | director | James McRobbie Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | William Nicholson |
+| Scenic Designer | William Nicholson |
 | scenic designer | William Nicholson |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | D'Oyly Carte Opera Company |
 
 ## Stage Crew
 
@@ -198,6 +236,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the farce "Box and Cox" | John Maddison Morton |
+| Libretto | FC Burnand |
+| Music | Sir Arthur Sullivan |
 | bookwriter | FC Burnand |
 | librettist | W S Gilbert |
 | settings/costumes | William Nicholson |

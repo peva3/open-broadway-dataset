@@ -73,12 +73,23 @@ people:
       role: "director (staging)"
       name: "GT Clarke"
       person_id: "37414"
+    - department: "direction"
+      role: "Staging"
+      name: "GT Clarke"
+      person_id: "37414"
     - department: "design"
       role: "scenic designer"
       name: "Karl Amend"
       person_id: "61876"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl O Amend"
+      person_id: "61923"
   producers:
     - role: "producer"
+      name: "Willo Productions"
+      person_id: "111819"
+    - role: "Producer"
       name: "Willo Productions"
       person_id: "111819"
   crew: []
@@ -147,6 +158,7 @@ sources:
 | --- | --- |
 | Opened | 1934-12-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -174,6 +186,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -182,18 +198,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | GT Clarke |
 | director (staging) | GT Clarke |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Karl O Amend |
 | scenic designer | Karl Amend |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Willo Productions |
 | producer | Willo Productions |
 
 ## Stage Crew
@@ -208,6 +227,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bernard J McOwen, Robert F. Adkins |
 | playwright | Bernard J McOwen |
 
 ## Box Office

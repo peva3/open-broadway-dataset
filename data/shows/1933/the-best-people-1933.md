@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-03-15"
-  closing: null
+  closing: "1933-05-06"
 counts:
   previews: null
   performances: 67
@@ -22,7 +22,7 @@ venues:
     - name: "Waldorf Theatre"
       city: "New York"
       start: "1933-03-15"
-      end: null
+      end: "1933-05-06"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "George Grafton"
+      performer: "Thomas Braidon"
+      person_id: "104370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry"
+      performer: "King Calder"
+      person_id: "pbp-kingcalder"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,8 +143,18 @@ people:
       role: "director (staging)"
       name: "Lionel Bevans"
       person_id: "67899"
+    - department: "direction"
+      role: "Staging"
+      name: "Lionel Bevans"
+      person_id: "67899"
   producers:
     - role: "producer"
+      name: "O E Wee"
+      person_id: "85604"
+    - role: "Producer"
+      name: "Jules J Leventhal"
+      person_id: "60868"
+    - role: "Producer"
       name: "O E Wee"
       person_id: "85604"
   crew: []
@@ -168,7 +192,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -207,12 +230,13 @@ The film was remade in 1930 as Fast and Loose starring Miriam Hopkins.
 | --- | --- |
 | Opened | 1933-03-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-05-06 |
 | Performances | 67 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Waldorf Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -228,7 +252,9 @@ No pre-Broadway engagement recorded.
 | Bullock | Robert Vivian |
 | Footman | Roy Stuart |
 | George Grafton | Thomas A Braidon |
+| George Grafton | Thomas Braidon |
 | Henry | Calder |
+| Henry | King Calder |
 | Leo | Joseph Burton |
 | Lord Rockmere | Kenneth Treseder |
 | Marion Lenox | Mary Frances McHugh |
@@ -242,6 +268,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,6 +280,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lionel Bevans |
 | director (staging) | Lionel Bevans |
 
 ## Design
@@ -260,6 +291,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jules J Leventhal, O E Wee |
 | producer | O E Wee |
 
 ## Stage Crew
@@ -274,6 +306,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Avery Hopwood, David Gray |
 | playwright | Avery Hopwood |
 
 ## Box Office
@@ -295,7 +328,6 @@ There is a sidewalk fight outside the supper club that lands most of them in the
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

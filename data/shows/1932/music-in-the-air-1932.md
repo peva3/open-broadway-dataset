@@ -809,11 +809,121 @@ people:
       role: "musical director"
       name: "Victor Baravalle"
       person_id: "107128"
+    - department: "music"
+      role: "Soprano/Choral Society"
+      name: "Claire Cole"
+      person_id: "18338"
+    - department: "music"
+      role: "Baritone/Choral Society"
+      name: "Paul Donah"
+      person_id: "87561"
+    - department: "music"
+      role: "Soprano/Choral Society"
+      name: "Kathleen Edwards"
+      person_id: "62472"
+    - department: "music"
+      role: "Second Tenor/Choral Society"
+      name: "Georg Gerhardi"
+      person_id: "38239"
+    - department: "music"
+      role: "Second Tenor/Choral Society"
+      name: "Paul Janvert"
+      person_id: "87723"
+    - department: "music"
+      role: "Second Tenor/Choral Society"
+      name: "Robert Rhodes"
+      person_id: "94728"
+    - department: "music"
+      role: "Tenor/Choral Society"
+      name: "Alfred Russ"
+      person_id: "3044"
+    - department: "music"
+      role: "Contralto/Choral Society"
+      name: "Rose Collins"
+      person_id: "96073"
+    - department: "music"
+      role: "Contralto/Choral Society"
+      name: "June Elkins"
+      person_id: "61417"
+    - department: "music"
+      role: "Baritone/Choral Society"
+      name: "Norman Gray"
+      person_id: "85411"
+    - department: "music"
+      role: "Mezzo/Choral Society"
+      name: "Sally Hadley"
+      person_id: "97928"
+    - department: "music"
+      role: "Mezzo/Choral Society"
+      name: "Gertrude Houk"
+      person_id: "40265"
+    - department: "music"
+      role: "Tenor/Choral Society"
+      name: "Eugene King"
+      person_id: "32373"
+    - department: "music"
+      role: "Contralto/Choral Society"
+      name: "Francis Marion"
+      person_id: "35051"
+    - department: "music"
+      role: "Second Tenor/Choral Society"
+      name: "Alexander McKee"
+      person_id: "2668"
+    - department: "music"
+      role: "Soprano/Choral Society"
+      name: "Leone Neumann"
+      person_id: "66486"
+    - department: "music"
+      role: "Mezzo/Choral Society"
+      name: "Marion Stuart"
+      person_id: "74214"
+    - department: "music"
+      role: "Contralto/Choral Society"
+      name: "Vivian Vance"
+      person_id: "108214"
+    - department: "music"
+      role: "Soprano/Choral Society"
+      name: "Finette Walker"
+      person_id: "33764"
+    - department: "music"
+      role: "Musical Director"
+      name: "Victor Baravelle"
+      person_id: "107129"
+    - department: "music"
+      role: "Conductor"
+      name: "Frank Tours"
+      person_id: "36025"
+    - department: "music"
+      role: "Orchestration"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "director (staging)"
       name: "Jerome Kern"
       person_id: "54814"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "direction"
+      role: "Staging"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Harkrider"
+      person_id: "57660"
+  producers:
+    - role: "Producer"
+      name: "Peggy Fears"
+      person_id: "88547"
+    - role: "Producer"
+      name: "A C Blumenthal"
+      person_id: "137"
   crew:
     - role: "assistant stage manager"
       name: "Archie Thomson"
@@ -821,8 +931,77 @@ people:
     - role: "stage manager"
       name: "Frank Coletti"
       person_id: "35308"
-  orchestra: []
-  replacements: []
+    - role: "Assistant Stage Manager"
+      name: "Frank Dobert"
+      person_id: "35391"
+    - role: "Stage Manager"
+      name: "Frank Coletti"
+      person_id: "35308"
+    - role: "Assistant Stage Manager"
+      name: "Archie Thomson"
+      person_id: "6488"
+  orchestra:
+    - instrument: "Basso/Choral Society"
+      performer: "Frank Dobert"
+      person_id: "35391"
+      chair: null
+    - instrument: "Basso/Choral Society"
+      performer: "John Brooke"
+      person_id: "56972"
+      chair: null
+    - instrument: "Basso/Choral Society"
+      performer: "Anton Lieb"
+      person_id: "6325"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Clyde Kelly"
+      person_id: "19216"
+      character: "Baritone/Choral Society; Man/Walking Club"
+    - role: "Replacement Performer"
+      name: "Joe Barrie"
+      person_id: "56225"
+      character: "Basso/Choral Society"
+    - role: "Replacement Performer"
+      name: "Peggy Francis"
+      person_id: "88555"
+      character: "Contralto/Choral Society; Contralto/Walking Club"
+    - role: "Replacement Performer"
+      name: "Una Val"
+      person_id: "106421"
+      character: "Edendorf Girl"
+    - role: "Replacement Performer"
+      name: "Elsie Rossi"
+      person_id: "30423"
+      character: "Edendorf Girl"
+    - role: "Replacement Performer"
+      name: "Francis Stewart"
+      person_id: "35085"
+      character: "Edendorf Girl"
+    - role: "Replacement Performer"
+      name: "Gloria Gilbert"
+      person_id: "41066"
+      character: "Edendorf Girl"
+    - role: "Replacement Performer"
+      name: "Marie Stevens"
+      person_id: "73707"
+      character: "Edendorf Girl"
+    - role: "Replacement Performer"
+      name: "Ruth Johnson"
+      person_id: "97241"
+      character: "Edendorf Girl; Soprano/Choral Society"
+    - role: "Replacement Performer"
+      name: "Grace Panvini"
+      person_id: "41656"
+      character: "Soprano/Choral Society"
+    - role: "Replacement Performer"
+      name: "Mary Lange"
+      person_id: "75971"
+      character: "Soprano/Choral Society"
+    - role: "Replacement Performer"
+      name: "Edward Austen"
+      person_id: "27669"
+      character: "Tenor/Choral Society"
 box_office:
   source: null
   first_week: null
@@ -857,7 +1036,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -891,6 +1069,7 @@ Music in the Air is a musical written by Oscar Hammerstein II (lyrics and book) 
 | --- | --- |
 | Opened | 1932-11-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-09-16 |
 | Performances | 342 |
 | Intermissions | 1 |
@@ -1022,10 +1201,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baritone/Choral Society; Man/Walking Club | Clyde Kelly | Replacement Performer |
+| Basso/Choral Society | Joe Barrie | Replacement Performer |
+| Contralto/Choral Society; Contralto/Walking Club | Peggy Francis | Replacement Performer |
+| Edendorf Girl | Una Val | Replacement Performer |
+| Edendorf Girl | Elsie Rossi | Replacement Performer |
+| Edendorf Girl | Francis Stewart | Replacement Performer |
+| Edendorf Girl | Gloria Gilbert | Replacement Performer |
+| Edendorf Girl | Marie Stevens | Replacement Performer |
+| Edendorf Girl; Soprano/Choral Society | Ruth Johnson | Replacement Performer |
+| Soprano/Choral Society | Grace Panvini | Replacement Performer |
+| Soprano/Choral Society | Mary Lange | Replacement Performer |
+| Tenor/Choral Society | Edward Austen | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Baritone/Choral Society | Norman Gray, Paul Donah |
+| Conductor | Frank Tours |
+| Contralto/Choral Society | Francis Marion, June Elkins, Rose Collins, Vivian Vance |
+| Mezzo/Choral Society | Gertrude Houk, Marion Stuart, Sally Hadley |
+| Musical Director | Victor Baravelle |
+| Orchestration | Robert Russell Bennett |
+| Second Tenor/Choral Society | Alexander McKee, Georg Gerhardi, Paul Janvert, Robert Rhodes |
+| Soprano/Choral Society | Claire Cole, Finette Walker, Kathleen Edwards, Leone Neumann |
+| Tenor/Choral Society | Alfred Russ, Eugene King |
 | bookwriter/lyricist | Oscar Hammerstein II |
 | conductor | Frank Tours |
 | musical director | Victor Baravalle |
@@ -1034,16 +1239,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jerome Kern, Oscar Hammerstein II |
 | director (staging) | Jerome Kern |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | John Harkrider |
+| Scenic Design | Joseph Urban |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Nick Holde |
+| Press Representative | Charles Washburn |
+| Producer | A C Blumenthal, Peggy Fears |
 | general manager | Nick Holde |
 | press representative | Charles Washburn |
 
@@ -1051,17 +1263,71 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Archie Thomson, Frank Dobert |
+| Stage Manager | Frank Coletti |
 | assistant stage manager | Archie Thomson |
 | stage manager | Frank Coletti |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Basso/Choral Society | Anton Lieb, Frank Dobert, John Brooke |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Anna | Marjorie Main |
+| Baum | Carl Spiegel |
+| Bear Trainer | H Pallenberg |
+| Book | Oscar Hammerstein II |
+| Bruno Mahler | Tullio Carminati |
+| Burgomaster | Marty Semon |
+| Contralto/Walking Club | Beatrice Hannen, Betty Howson, Elise Joyce, Francis Marion, Georgina Dieter, Mary Alice Rice, Peggy Frazier, Rosalind Shaw, Tamara Zoya, Vivian Vance |
+| Cornelius | Reinald Werrenrath |
+| Dr. Walter Lessing | Al Shean |
+| Edendorf Child | Betty Cardozo, Evelyn Eaton, Frances Tannehill, June Meier |
+| Edendorf Girl | Diana Walker, Frances Kruger, Jane Manners, Joan Kent, Marcelle Miller, Mary Lange, Noel Gordon, Rena McAfee, Stella Bailey |
+| Ernst Weber | Nicholas Joy |
+| Father Joch | Paul Donah |
+| Frau Direktor Kirschner | Ivy Scott |
+| Frau Lena Baum | Claire Cole |
+| Frau Schreimann | Lydia Van Gilder |
+| Frieda Hatzfeld | Natalie Hall |
+| Gusterl | William Torpey |
+| Hans | Edward Hayes |
+| Heinrich | Clifford Heckinger |
+| Herman | Charles Bellin |
+| Herr Direktor Kirschner | Alexis Obolensky |
+| Hulde | Mlle. Desha |
+| Karl Reder | Walter Slezak |
+| Lyrics | Oscar Hammerstein II |
+| Man/Walking Club | Alexander McKee, Edward Austen, Georg Gerhardi, John Brooke, Norman Gray, Robert Rhodes |
+| Marthe | Dorothy Johnson |
+| Mezzo/Walking Club | Helen Taylor, Katherine Spector, Marguerite Morano, Marion Stuart, Nomy Bencid, Peggy Burgess, Virginia Rey |
+| Modern Clothes | Sgt. Howard Shoup |
+| Mrs. Pflugfelder | Gabrielle Guelpli |
+| Music | Jerome Kern |
+| Musician | Ann Barrie, Anton Lieb, Belle Spelvin, Belle Sylvia, Carl Spiegel, Carrie Bridewell, Desiree Tabor, Edna Hagan, Eric Berlenbach, Frank Dobert, George B Herman, Ivan Arbuckle, Len Mence, Leone Neumann, Paul Donah |
+| Pfugfelder | Robert Williamson |
+| Priest | George Spelvin |
+| Sieglinde Lessing | Katherine Carrington |
+| Son | George Dieter |
+| Sophie | Kathleen Edwards |
+| Soprano/Walking Club | Ann Moss, Beatrice Berenson, Carol Gay, Finette Walker, Grace Panvini, Kathleen Edwards, Leone Neumann, Marie Cartwright, Rita Marks, Thea Bayles |
+| Stout Father | Carl Edem |
+| Stout Mother | Carrie Weller |
+| Tessie | Ann Barrie |
+| The Apothecary | George Bell |
+| The Bear | Laura |
+| The Doctor | Paul Janvert |
+| The Tobacconist | Georg Gerhardi |
+| Tila | Mary McQuade |
+| Town Crier | Robert Rhodes |
+| Uppmann | Harry Mestayer |
+| Waiter | George Ludwig |
+| Zoo Attendant | Alfred Russ |
 | costumes (additional) | Howard Shoup |
 | settings | Joseph Urban |
 
@@ -1088,7 +1354,6 @@ Frieda meanwhile has returned to take up the leading role and is an overwhelming
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

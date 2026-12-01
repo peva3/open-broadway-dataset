@@ -157,6 +157,10 @@ people:
       role: "director (staging)"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Sircom"
+      person_id: "7309"
     - department: "design"
       role: "scenic designer"
       name: "Harry Gordon Bennett"
@@ -165,10 +169,24 @@ people:
       role: "costume designer"
       name: "Paul Du+Pont"
       person_id: "87569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Gordon Bennett"
+      person_id: "43998"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
   producers:
     - role: "producer"
       name: "Mollie B Steinberg"
       person_id: "81488"
+    - role: "Producer"
+      name: "Mollie B Steinberg"
+      person_id: "81488"
+    - role: "Producer"
+      name: "Edith C. Ringling"
+      person_id: "pbp-edithcringling"
   crew: []
   orchestra: []
   replacements: []
@@ -234,6 +252,7 @@ sources:
 | --- | --- |
 | Opened | 1942-05-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-05-30 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -273,6 +292,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -281,12 +304,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Sircom |
 | director (staging) | Arthur Sircom |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Du+Pont |
+| Scenic Design | Harry Gordon Bennett |
 | costume designer | Paul Du+Pont |
 | scenic designer | Harry Gordon Bennett |
 
@@ -294,6 +320,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Edith C. Ringling, Mollie B Steinberg |
 | producer | Mollie B Steinberg |
 
 ## Stage Crew
@@ -308,6 +335,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Revisions | Helen Jerome |
+| Writer | William Gillette |
 | playwright | William Gillette |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-10-26"
-  closing: null
+  closing: "1927-11-19"
 counts:
   previews: null
   performances: 29
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Republic"
       city: "New York"
       start: "1927-10-26"
-      end: null
+      end: "1927-11-19"
       note: null
   pre_broadway:
     flagged: false
@@ -80,8 +80,18 @@ people:
       role: "director (staging)"
       name: "Clifford Brook"
       person_id: "19058"
+    - department: "direction"
+      role: "Staging"
+      name: "Clifford Brooke"
+      person_id: "19059"
   producers:
     - role: "producer"
+      name: "A H Woods"
+      person_id: "211"
+    - role: "Producer"
+      name: "Charles Dillingham"
+      person_id: "16177"
+    - role: "Producer"
       name: "A H Woods"
       person_id: "211"
   crew: []
@@ -120,7 +130,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -150,12 +159,13 @@ sources:
 | --- | --- |
 | Opened | 1927-10-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-11-19 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Republic, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -178,6 +188,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -186,6 +200,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Clifford Brooke |
 | director (staging) | Clifford Brook |
 
 ## Design
@@ -196,6 +211,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | A H Woods, Charles Dillingham |
 | producer | A H Woods |
 
 ## Stage Crew
@@ -208,7 +224,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Edward Knoblock |
 
 ## Box Office
 
@@ -228,7 +246,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

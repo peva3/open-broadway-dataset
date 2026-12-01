@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-09-30"
   opening: "2005-10-20"
   closing: "2005-12-11"
 counts:
-  previews: null
+  previews: 23
   performances: 61
   intermissions: 1
 runtime_minutes: null
@@ -121,7 +121,77 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jenny"
+      performer: "Jessica Bogart"
+      person_id: "pbp-jessicabogart"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth"
+      performer: "Roberta Gumbel"
+      person_id: "95055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick"
+      performer: "Michael Halling"
+      person_id: "78745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samantha; Doctor"
+      performer: "Laura Jordan"
+      person_id: "64941"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; J.T.; Nick"
+      performer: "Jonathan Groff"
+      person_id: "59143"
+      covers: null
+      start: null
+      end: null
+    - character: "Vera"
+      performer: "Brynn Williams"
+      person_id: "13342"
+      covers: null
+      start: null
+      end: null
+    - character: "J.T."
+      performer: "Michael Halling"
+      person_id: "78745"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenny"
+      performer: "Laura Jordan"
+      person_id: "64941"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenny; Samantha"
+      performer: "Courtney Balan"
+      person_id: "19899"
+      covers: null
+      start: null
+      end: null
+    - character: "Winston; Al; Nick"
+      performer: "Kilty Reidy"
+      person_id: "63776"
+      covers: null
+      start: null
+      end: null
+    - character: "Liz; Samantha"
+      performer: "Carmen Keels"
+      person_id: "14626"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -135,6 +205,22 @@ people:
       person_id: "59443"
     - department: "music"
       role: "orchestrator"
+      name: "Kinny Landrum"
+      person_id: "63891"
+    - department: "music"
+      role: "Music Director"
+      name: "Henry Aronson"
+      person_id: "45987"
+    - department: "music"
+      role: "Conductor"
+      name: "Henry Aronson"
+      person_id: "45987"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Gregory J Dlugos"
+      person_id: "41981"
+    - department: "music"
+      role: "Orchestrations"
       name: "Kinny Landrum"
       person_id: "63891"
     - department: "direction"
@@ -151,6 +237,22 @@ people:
       person_id: "93167"
     - department: "direction"
       role: "aerial staging"
+      name: "Rob Besserer"
+      person_id: "93585"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Brooks"
+      person_id: "59443"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Richard Stafford"
+      person_id: "93167"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Dan Fields"
+      person_id: "20641"
+    - department: "direction"
+      role: "Aerial Staging"
       name: "Rob Besserer"
       person_id: "93585"
     - department: "design"
@@ -209,10 +311,83 @@ people:
       role: "associate projection designer"
       name: "Zachary G Borovay"
       person_id: "112474"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Charles Calvert"
+      person_id: "82666"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Michael Spadaro"
+      person_id: "pbp-michaelspadaro"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Zachary Borovay"
+      person_id: "pbp-zacharyborovay"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Abby Taylor Redmond"
+      person_id: "pbp-abbytaylorredmond"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Kathleen Dobbins"
+      person_id: "62466"
   producers:
     - role: "producer"
       name: "Watch Hill Productions"
       person_id: "109566"
+    - role: "Producer"
+      name: "Joseph Brooks"
+      person_id: "59443"
+    - role: "Producer"
+      name: "Watch Hill Productions"
+      person_id: "109566"
+    - role: "Producer"
+      name: "TBF Music Corp"
+      person_id: "pbp-tbfmusiccorp"
   crew:
     - role: "production manager"
       name: "Arthur Siccardi"
@@ -223,6 +398,18 @@ people:
     - role: "stage manager"
       name: "Nancy Wernick"
       person_id: "83617"
+    - role: "Production Manager"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Production Stage Manager"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
+    - role: "Stage Manager"
+      name: "Nancy Wernick"
+      person_id: "83617"
+    - role: "Assistant Stage Manager"
+      name: "Jason J Carroll"
+      person_id: "53138"
   orchestra:
     - instrument: "drums"
       performer: "Brian Brake"
@@ -239,6 +426,38 @@ people:
     - instrument: "bass"
       performer: "Randy Landau"
       person_id: "91378"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Gregory J Dlugos"
+      person_id: "41981"
+      chair: null
+    - instrument: "Bass"
+      performer: "Randy Landau"
+      person_id: "91378"
+      chair: null
+    - instrument: "Drums"
+      performer: "Brian Brake"
+      person_id: "12807"
+      chair: null
+    - instrument: "Guitar"
+      performer: "JJ McGeehan"
+      person_id: "49935"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Bruce Uchitel"
+      person_id: "13255"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Ted Kooshian"
+      person_id: "pbp-tedkooshian"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Maggie Torre"
+      person_id: "71657"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Fran Minarik"
+      person_id: "pbp-franminarik"
       chair: null
   replacements: []
 box_office:
@@ -324,11 +543,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -365,7 +581,8 @@ Written entirely by Brooks, the show opened on Broadway on October 20, 2005, in 
 | Field | Value |
 | --- | --- |
 | Opened | 2005-10-20 |
-| Previewed from | — |
+| Previewed from | 2005-09-30 |
+| Previews | 23 |
 | Closed | 2005-12-11 |
 | Performances | 61 |
 | Intermissions | 1 |
@@ -382,16 +599,20 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Al | Michael J Farina |
+| Elizabeth | Roberta Gumbel |
 | Ensemble | Brynn Williams |
 | Ensemble | Carmen Keels |
 | Ensemble | Courtney Balan |
 | Ensemble | Kilty Reidy |
 | J.T. | Christopher J Hanke |
 | Jenny | Jessica Boevers |
+| Jenny | Jessica Bogart |
 | Liz | Roberta Gumbel |
 | Nick | Michael Evan Halling |
+| Nick | Michael Halling |
 | Performer | Jonathan Groff |
 | Samantha | Laura Jordan |
+| Samantha; Doctor | Laura Jordan |
 | Vera | Chiara Navarra |
 | Winston | David Turner |
 
@@ -399,12 +620,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| J.T. | Michael Halling | Understudy/Swing |
+| Jenny | Laura Jordan | Understudy/Swing |
+| Jenny; Samantha | Courtney Balan | Understudy/Swing |
+| Liz; Samantha | Carmen Keels | Understudy/Swing |
+| Swing; J.T.; Nick | Jonathan Groff | Understudy/Swing |
+| Vera | Brynn Williams | Understudy/Swing |
+| Winston; Al; Nick | Kilty Reidy | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Gregory J Dlugos |
+| Conductor | Henry Aronson |
+| Music Director | Henry Aronson |
+| Orchestrations | Kinny Landrum |
 | conductor | Henry Aronson |
 | lyricist | Joseph Brooks |
 | orchestrator | Kinny Landrum |
@@ -413,6 +650,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Aerial Staging | Rob Besserer |
+| Associate Director | Dan Fields |
+| Director | Joseph Brooks |
+| Musical Staging | Richard Stafford |
 | aerial staging | Rob Besserer |
 | associate director | Dan Fields |
 | choreographer | Richard Stafford |
@@ -422,6 +663,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Michael Zecker |
+| Assistant to the Costume Designer | Abby Taylor Redmond |
+| Assistant to the Lighting Designer | Kathleen Dobbins |
+| Associate Costume Designer | David Newell |
+| Associate Lighting Designer | Michael Spadaro |
+| Associate Projection Designer | Zachary Borovay |
+| Associate Scenic Designer | Charles Calvert, Warren Karp |
+| Associate Sound Designer | David Patridge |
+| Costume Design | Catherine Zuber |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Christopher Akerlind |
+| Make-Up Design | Angelina Avallone |
+| Projection Design | Wendall K Harrington |
+| Scenic Design | Allen Moyer |
+| Sound Design | John Shivers |
 | assistant costume designer | Michael Zecker |
 | associate costume design | David Newell |
 | associate lighting designer | Michael J Spadaro |
@@ -441,6 +697,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Shaun Moorman |
+| Casting | Dave Clemmons |
+| Company Manager | Edward J Nelson |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | HHC Marketing |
+| Press Representative | Don Summa, Laura Kaplow-Goldman, Richard Kornberg |
+| Producer | Joseph Brooks, TBF Music Corp, Watch Hill Productions |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Shaun W Moorman |
 | casting | Dave Clemmons Casting |
@@ -453,6 +717,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jason J Carroll |
+| Production Manager | Arthur P Siccardi |
+| Production Stage Manager | Jane Grey-Jones |
+| Stage Manager | Nancy Wernick |
 | assistant stage manager | Jason J Carroll |
 | production manager | Arthur Siccardi |
 | stage manager | Nancy Wernick |
@@ -461,6 +729,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Randy Landau |
+| Drums | Brian Brake |
+| Guitar | Bruce Uchitel, JJ McGeehan |
+| Keyboard | Fran Minarik, Gregory J Dlugos, Maggie Torre, Ted Kooshian |
 | bass | Randy Landau |
 | drums | Brian Brake |
 | guitar | Bruce Uchitel |
@@ -470,6 +742,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Joseph Brooks |
+| Dance Captain | Jonathan Groff |
+| General Management | Devin Keudell, Nina Lannan Associates |
+| Lyrics | Joseph Brooks |
+| Music | Joseph Brooks |
+| Music Coordinator | Michael Keller |
+| Music Copyist | Anne Kaye |
+| Photographer | Joan Marcus |
+| Synthesizer Programmer | Andrew Barrett |
 | automated lighting programmer | Victor Seastone |
 | bookwriter | Joseph Brooks |
 | dance captain | Jonathan Groff |
@@ -509,13 +790,9 @@ The story centers around a love story between two people: Jenny, who works at th
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

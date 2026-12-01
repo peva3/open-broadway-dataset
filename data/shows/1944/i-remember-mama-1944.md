@@ -184,6 +184,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Tony Miller"
+      person_id: "105937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Johnson"
+      performer: "William H Pringle"
+      person_id: "110769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Marquand"
+      person_id: "83538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Papa"
+      performer: "Richard S Bishop"
+      person_id: "93109"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -196,15 +224,39 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - role: "Producer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - role: "Producer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
   crew:
     - role: "stage manager"
       name: "Edward Mendelsohn"
       person_id: "28137"
     - role: "assistant stage manager"
+      name: "Herbert Kenwith"
+      person_id: "46645"
+    - role: "Stage Manager"
+      name: "Edward Mendelsohn"
+      person_id: "28137"
+    - role: "Assistant Stage Manager"
       name: "Herbert Kenwith"
       person_id: "46645"
   orchestra: []
@@ -277,6 +329,7 @@ I Remember Mama is a play by John Van Druten based on Kathryn Forbes' novel Mama
 | --- | --- |
 | Opened | 1944-10-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-06-29 |
 | Performances | 713 |
 | Intermissions | 0 |
@@ -303,6 +356,7 @@ No pre-Broadway engagement recorded.
 | Christine | Frances Heflin |
 | Dagmar | Carolyn Hummel |
 | Dorothy Schiller | Ottilie Kruger |
+| Dr. Johnson | William H Pringle |
 | Dr. Johnson | William Pringle |
 | Florence Dana Moorhead | Josephine Brown |
 | Katrin | Joan Tetzel |
@@ -312,14 +366,21 @@ No pre-Broadway engagement recorded.
 | Mr. Thorkelson | Bruno Wick |
 | Nels | Marlon Brando |
 | Papa | Richard Bishop |
+| Papa | Richard S Bishop |
 | Soda Clerk | Frank Babcock |
 | Uncle Chris | Oscar Homolka |
+| Unnamed role | Tony Miller |
+| Unnamed role | Nancy Marquand |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -333,6 +394,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | costume designer | Lucinda Ballard |
 | lighting designer | George Jenkins |
 
@@ -340,6 +404,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Associate Press Representative | Mary Ward |
+| Company Manager | Maurice Winters |
+| General Manager | Morris Jacobs |
+| Press Representative | Michel Mok |
+| Producer | Oscar Hammerstein II, Richard Rodgers |
 | advertising | Lawrence Weiner |
 | associate press representative | Mary Ward |
 | company manager | Maurice Winters |
@@ -351,6 +421,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Herbert Kenwith |
+| Stage Manager | Edward Mendelsohn |
 | assistant stage manager | Herbert Kenwith |
 | stage manager | Edward Mendelsohn |
 
@@ -362,6 +434,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from "Mama's Bank Account" | Kathryn Forbes |
+| Writer | John Van+Druten |
 | assistant to george jenkins | Chase Adams |
 | assistant to lucinda ballard | Anna Hill Johnstone |
 | playwright | John Van+Druten |

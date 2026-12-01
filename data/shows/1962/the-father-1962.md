@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1962-05-14"
       end: "1962-05-19"
@@ -86,6 +86,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Doctor Ã–stermark"
+      performer: "Bengt Ekerot"
+      person_id: "9365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nöjd"
+      performer: "Jan Erik Lindqvist"
+      person_id: "52442"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,8 +108,16 @@ people:
       role: "director"
       name: "Bengt Ekerot"
       person_id: "9365"
+    - department: "direction"
+      role: "Director"
+      name: "Bengt Ekerot"
+      person_id: "9365"
     - department: "design"
       role: "scenic designer"
+      name: "Sven Fahlstedt"
+      person_id: "102422"
+    - department: "design"
+      role: "Scenic Design"
       name: "Sven Fahlstedt"
       person_id: "102422"
   producers:
@@ -105,6 +127,12 @@ people:
     - role: "producer (by arrangement with)"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Royal Dramatic Theatre of Sweden"
+      person_id: "pbp-royaldramatictheatreofsweden"
+    - role: "Producer"
+      name: "Seattle World's Fair Performing Arts Division"
+      person_id: "pbp-seattleworldsfairperformingartsdivision"
   crew: []
   orchestra: []
   replacements: []
@@ -162,7 +190,7 @@ sources:
 
 # The Father
 
-*Revival play · opened 14 May 1962 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 14 May 1962 at the Cort Theatre, New York*
 
 ## Run
 
@@ -170,11 +198,12 @@ sources:
 | --- | --- |
 | Opened | 1962-05-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1962-05-19 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -186,7 +215,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bertha | Catrin Westerlund |
+| Doctor Ã–stermark | Bengt Ekerot |
 | Laura | Irma Christenson |
+| Nöjd | Jan Erik Lindqvist |
 | Orderly | George J Nils |
 | The Cavalry Captain | Lars Hanson |
 | The Nurse | Elsa Carlsson |
@@ -200,6 +231,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -208,18 +243,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bengt Ekerot |
 | director | Bengt Ekerot |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Sven Fahlstedt |
 | scenic designer | Sven Fahlstedt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Royal Dramatic Theatre of Sweden, Seattle World's Fair Performing Arts Division |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Roger L Stevens |
 
@@ -235,6 +273,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Roger L Stevens |
+| Writer | August Strindberg |
 | playwright | August Strindberg |
 
 ## Box Office

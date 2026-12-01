@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-05-22"
-  closing: null
+  closing: "1929-06-01"
 counts:
   previews: null
   performances: 13
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1929-05-22"
-      end: null
+      end: "1929-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -177,6 +177,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Louisiana; Malays"
+      performer: "Frank De Silva"
+      person_id: "35368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Hon. Nancy Beresford"
+      performer: "Audrey Ridgewell"
+      person_id: "7642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mississippi; Malays"
+      performer: "Arthur Rossman"
+      person_id: "7269"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,6 +206,9 @@ people:
     - role: "producer"
       name: "Cushing Donnell"
       person_id: "14164"
+    - role: "Producer"
+      name: "Cushing Donnell"
+      person_id: "20153"
   crew: []
   orchestra: []
   replacements: []
@@ -221,7 +245,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -251,12 +274,13 @@ sources:
 | --- | --- |
 | Opened | 1929-05-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-06-01 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -283,9 +307,12 @@ No pre-Broadway engagement recorded.
 | Lady Agatha Beresford | Lenore Chippendale |
 | Lord Gerbert Lenox | Edward Rigby |
 | Louisiana | Frank De Silva |
+| Louisiana; Malays | Frank De Silva |
 | Malays | Arthur Rossman |
 | Millie | Josephine Evans |
+| Mississippi; Malays | Arthur Rossman |
 | Soy Yong | Howard Hall |
+| The Hon. Nancy Beresford | Audrey Ridgewell |
 | The Hon. Nancy Beresford | Audrey Ridgwell |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -293,6 +320,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -310,6 +341,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Cushing Donnell |
 | producer | Cushing Donnell |
 
 ## Stage Crew
@@ -322,7 +354,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Cushing Donnell |
 
 ## Box Office
 
@@ -342,7 +376,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

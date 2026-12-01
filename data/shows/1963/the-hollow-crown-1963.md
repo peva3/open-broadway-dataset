@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1963-01-29"
-  closing: null
+  closing: "1963-03-09"
 counts:
   previews: null
   performances: 46
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1963-01-29"
-      end: null
+      end: "1963-03-09"
       note: null
   pre_broadway:
     flagged: false
@@ -93,7 +93,20 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Derek Godfrey"
+      person_id: "23117"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy for Miss Tutin"
+      performer: "Annabel Barton"
+      person_id: "5743"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -101,8 +114,16 @@ people:
       role: "musical director"
       name: "Brian Priestman"
       person_id: "12931"
+    - department: "music"
+      role: "Musical Director"
+      name: "Brian Priestman"
+      person_id: "12931"
     - department: "direction"
       role: "director (staging)"
+      name: "John Barton"
+      person_id: "56858"
+    - department: "direction"
+      role: "Staging"
       name: "John Barton"
       person_id: "56858"
   producers:
@@ -115,6 +136,12 @@ people:
     - role: "producer"
       name: "Bonard Productions"
       person_id: "12371"
+    - role: "Producer"
+      name: "Bonard Productions"
+      person_id: "12371"
+    - role: "Original Producer"
+      name: "The Royal Shakespeare Company"
+      person_id: "pbp-theroyalshakespearecompany"
   crew:
     - role: "assistant stage manager"
       name: "Annabel Barton"
@@ -122,6 +149,15 @@ people:
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "RSC Repertory Stage Manager"
+      name: "Peter Dalby"
+      person_id: "pbp-peterdalby"
+    - role: "Assistant Stage Manager"
+      name: "Annabel Barton"
+      person_id: "5743"
   orchestra: []
   replacements: []
 box_office:
@@ -153,12 +189,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -203,12 +236,13 @@ The Hollow Crown: The Wars of the Roses and the Rise of the Tudors, a 2014 book 
 | --- | --- |
 | Opened | 1963-01-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1963-03-09 |
 | Performances | 46 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -227,23 +261,32 @@ No pre-Broadway engagement recorded.
 | Performer | Max Adrian |
 | Performer | Paul Hardwick |
 | Performer | Richard Golding |
+| Unnamed role | Derek Godfrey |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy for Miss Tutin | Annabel Barton | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Brian Priestman |
 | musical director | Brian Priestman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | John Barton |
 | director (staging) | John Barton |
 
 ## Design
@@ -254,6 +297,12 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Jack Potter |
+| General Manager | Morton Gottlieb |
+| Original Producer | The Royal Shakespeare Company |
+| Press Representative | Martin Shwartz, Richard Maney |
+| Producer | Bonard Productions |
 | advertising | Ingram Ash |
 | company manager | Jack Potter |
 | general manager | Morton Gottlieb |
@@ -266,6 +315,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Annabel Barton |
+| Production Stage Manager | Warren Crane |
+| RSC Repertory Stage Manager | Peter Dalby |
 | assistant stage manager | Annabel Barton |
 | production stage manager | Warren Crane |
 
@@ -277,6 +329,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Devised by | John Barton |
+| From <i>A Partial, Prejudiced and Ignorant History</i> by | Jane Austen |
+| Including material from the Chronicles of | Jean Froissart |
+| Including material from the memoirs of | Charles C.F. Greville |
+| Including material from the works of | E. M. Forster, Edward Hall, George B. Churchill, Herschel Baker, Horace Walpole, Lord Hervey, Marianne Thornton, Rapahel Holinshed, William Shakespeare |
+| Produced by Arrangement with | The Royal Shakespeare Company |
+| Selections from <i>Morte D'Arthur</i> by | Sir Thomas Malory |
+| The Chronicles of Froissart Translated by | Lord Berners |
+| Variations on "God Save the King" by | Ludwig van+Beethoven |
 | production assistant | Iris O'Connor |
 
 ## Box Office
@@ -297,9 +358,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -307,7 +366,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

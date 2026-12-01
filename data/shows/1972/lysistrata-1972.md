@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-10-20"
   opening: "1972-11-13"
   closing: "1972-11-18"
 counts:
-  previews: null
+  previews: 35
   performances: 8
   intermissions: 1
 runtime_minutes: null
@@ -205,7 +205,64 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Commissioner"
+      performer: "Phil Bruns"
+      person_id: "pbp-philbruns"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Spartan Herald"
+      performer: "Stephen Macht"
+      person_id: "101332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Upsilon"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Commissioner"
+      performer: "John Bentley"
+      person_id: "56893"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Judith Drake"
+      person_id: "60686"
+      covers: null
+      start: null
+      end: null
+    - character: "Kalonike; Lampito"
+      performer: "Patti Karr"
+      person_id: "87352"
+      covers: null
+      start: null
+      end: null
+    - character: "Kinesias"
+      performer: "Stephen Macht"
+      person_id: "101332"
+      covers: null
+      start: null
+      end: null
+    - character: "Myrrhine"
+      performer: "Joanne Nail"
+      person_id: "56139"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Charles E Siegel"
+      person_id: "16233"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -213,8 +270,16 @@ people:
       role: "composer/lyricist"
       name: "Peter Link"
       person_id: "89299"
+    - department: "music"
+      role: "Musical Director"
+      name: "Henry \"Bootsie\" Normand"
+      person_id: "pbp-henrybootsienormand"
     - department: "direction"
       role: "director"
+      name: "Michael Cacoyannis"
+      person_id: "78515"
+    - department: "direction"
+      role: "Director"
       name: "Michael Cacoyannis"
       person_id: "78515"
     - department: "design"
@@ -233,6 +298,22 @@ people:
       role: "costume designer"
       name: "Willa Kim"
       person_id: "110069"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
   producers:
     - role: "producer"
       name: "David Seltzer"
@@ -240,11 +321,26 @@ people:
     - role: "associate producer"
       name: "Ira Resnick"
       person_id: "48370"
+    - role: "Producer"
+      name: "David Black"
+      person_id: "21551"
+    - role: "Producer"
+      name: "David Seltzer"
+      person_id: "22262"
+    - role: "Associate Producer"
+      name: "Ira Resnick"
+      person_id: "48370"
   crew:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
     - role: "stage manager"
+      name: "Nicholas Russiyan"
+      person_id: "84610"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
   orchestra:
@@ -263,6 +359,34 @@ people:
     - instrument: "bass"
       performer: "Will Lee"
       person_id: "109996"
+      chair: null
+    - instrument: "Lead Guitarist"
+      performer: "Henry \"Bootsie\" Normand"
+      person_id: "pbp-henrybootsienormand"
+      chair: null
+    - instrument: "Bass"
+      performer: "Will Lee"
+      person_id: "109996"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Armand Halburian"
+      person_id: "pbp-armandhalburian"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Linda Sue Marks"
+      person_id: "67827"
+      chair: null
+    - instrument: "Piano and Organ"
+      performer: "Margaret Dorn"
+      person_id: "pbp-margaretdorn"
+      chair: null
+    - instrument: "Rhythm Guitarist"
+      performer: "Cynthia Bullens"
+      person_id: "20183"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Marilou Sirinek"
+      person_id: "73807"
       chair: null
   replacements: []
 box_office:
@@ -294,11 +418,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -332,7 +453,8 @@ The play's structure represents a shift from the conventions of Old Comedy, a tr
 | Field | Value |
 | --- | --- |
 | Opened | 1972-11-13 |
-| Previewed from | — |
+| Previewed from | 1972-10-20 |
+| Previews | 35 |
 | Closed | 1972-11-18 |
 | Performances | 8 |
 | Intermissions | 1 |
@@ -351,6 +473,7 @@ No pre-Broadway engagement recorded.
 | Alphabeta | Avril Gentles |
 | Boeotian Woman | Nai Bonet |
 | Commissioner | Philip Bruns |
+| Commissioner | Phil Bruns |
 | Corinthian Woman | Linda Sue Marks |
 | Deltazeta | Mary Jo Catlett |
 | Epsilon | Jack Fletcher |
@@ -366,10 +489,12 @@ No pre-Broadway engagement recorded.
 | Phi-Chi | Gordon Connell |
 | Policeman | Stephen Macht |
 | Policeman | Charles E Siegel |
+| Policeman; Spartan Herald | Stephen Macht |
 | Policewoman | Marilou Sirinek |
 | Spartan Delegate | John Bentley |
 | Theta | Patti Karr |
 | Upsilon | "ii" David Thomas |
+| Upsilon | David Thomas |
 | Woman A | Cynthia Bullens |
 | Woman B | Joanne Nail |
 | Woman C | Judith Drake |
@@ -378,24 +503,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Commissioner | John Bentley | Understudy/Swing |
+| Kalonike; Lampito | Patti Karr | Understudy/Swing |
+| Kinesias | Stephen Macht | Understudy/Swing |
+| Myrrhine | Joanne Nail | Understudy/Swing |
+| Understudy | Charles E Siegel | Understudy/Swing |
+| Understudy | Judith Drake | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Henry "Bootsie" Normand |
 | composer/lyricist | Peter Link |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Cacoyannis |
 | director | Michael Cacoyannis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Willa Kim |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Robin Wagner |
+| Sound Design | Abe Jacob |
 | costume designer | Willa Kim |
 | lighting designer | Jules Fisher |
 | scenic designer | Robin Wagner |
@@ -405,6 +547,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Ira Resnick |
+| Press Representative | Betty Lee Hunt Associates, Inc., Harriett Trachtenberg, Henry Luhrman |
+| Producer | David Black, David Seltzer |
 | associate producer | Ira Resnick |
 | press representative | Harriett Trachtenberg |
 | producer | David Seltzer |
@@ -413,6 +558,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Nicholas Russiyan |
 | production stage manager | Mortimer Halpern |
 | stage manager | Nicholas Russiyan |
 
@@ -420,6 +567,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Will Lee |
+| Lead Guitarist | Henry "Bootsie" Normand |
+| Percussion | Armand Halburian, Linda Sue Marks |
+| Piano and Organ | Margaret Dorn |
+| Rhythm Guitarist | Cynthia Bullens |
+| Trumpet | Marilou Sirinek |
 | bass | Will Lee |
 | lead guitarist | "Bootsie" Henry Normand |
 | percussion | Linda Sue Marks |
@@ -429,6 +582,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Michael Cacoyannis |
+| Drummer | Errol Edwards Conga |
+| Featured Songs | Peter Link |
+| Writer | Aristophanes |
 | bookwriter | Michael Cacoyannis |
 | drummer | Errol Edwards Conga |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -466,14 +623,12 @@ A man suddenly appears, desperate for sex. It is Kinesias, the husband of Myrrhi
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

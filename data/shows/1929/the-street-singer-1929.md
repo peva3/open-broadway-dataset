@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1929-09-17"
       end: "1930-03-07"
@@ -422,6 +422,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; First Tourist"
+      performer: "Don Cortez"
+      person_id: "23928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Second Tourist"
+      performer: "Frank Gagen"
+      person_id: "35472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Second Agent of Police"
+      performer: "Larry Hogan"
+      person_id: "64722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Barrett James"
+      person_id: "pbp-barrettjames"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doorman; Manager of Folies Bergere; Theatre Attendant"
+      performer: "Walter Johnson"
+      person_id: "109141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ronnie"
+      performer: "Nick Long"
+      person_id: "pbp-nicklong"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean Baptiste; Manager of Cafe Royal"
+      performer: "Phil Reep"
+      person_id: "89614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; First Agent of Police"
+      performer: "Bentley Stone"
+      person_id: "9513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -438,6 +494,18 @@ people:
       role: "composer"
       name: "Sam Timberg"
       person_id: "98217"
+    - department: "music"
+      role: "Musical Director"
+      name: "Pierre Dereeder"
+      person_id: "90164"
+    - department: "music"
+      role: "Lyricist"
+      name: "Graham John"
+      person_id: "41778"
+    - department: "direction"
+      role: "Director"
+      name: "Busby Berkeley"
+      person_id: "13591"
     - department: "design"
       role: "costume designer"
       name: "Orry Kelly"
@@ -446,8 +514,23 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Orry Kelly"
+      person_id: "86174"
+    - department: "design"
+      role: "Costume Design"
+      name: "George Barbier"
+      person_id: "38341"
   producers:
     - role: "producer"
+      name: "Busby Berkeley"
+      person_id: "13591"
+    - role: "Producer"
       name: "Busby Berkeley"
       person_id: "13591"
   crew: []
@@ -511,7 +594,7 @@ sources:
 
 # The Street Singer
 
-*Original musical · opened 17 September 1929 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 17 September 1929 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -524,11 +607,12 @@ After premiering at the Prince of Wales's Theatre, Birmingham it ran for 360 per
 | --- | --- |
 | Opened | 1929-09-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-03-07 |
 | Performances | 191 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -543,6 +627,7 @@ No pre-Broadway engagement recorded.
 | Annette | Nell Kelly |
 | Claire | Ruth Shields |
 | Colonel Brown | Ed Garvie |
+| Doorman; Manager of Folies Bergere; Theatre Attendant | Walter Johnson |
 | Ensemble | Betty O'Day |
 | Ensemble | Virla Burley |
 | Ensemble | Wynn Terry |
@@ -579,9 +664,15 @@ No pre-Broadway engagement recorded.
 | Ensemble | Bentley Stone |
 | Ensemble | Ruth Cunliffe |
 | Ensemble | Shirley Parshall |
+| Ensemble | Barrett James |
+| Ensemble; First Agent of Police | Bentley Stone |
+| Ensemble; First Tourist | Don Cortez |
+| Ensemble; Second Agent of Police | Larry Hogan |
+| Ensemble; Second Tourist | Frank Gagen |
 | Erminie | Audrey Maple |
 | George | Guy Robertson |
 | Jean Baptiste | Phil Reep |
+| Jean Baptiste; Manager of Cafe Royal | Phil Reep |
 | John | Cesar Romero |
 | Louis | Harry K Morton |
 | Louise | Marian Palmer |
@@ -590,6 +681,7 @@ No pre-Broadway engagement recorded.
 | Picot | Andrew Tombes |
 | Prefect of Police | Frank Lalor |
 | Ronnie | Marissa+Yochelson+ Nick Long |
+| Ronnie | Nick Long |
 | Second Agent of Police | Larry Hogan |
 | Suzette | Queenie Smith |
 | The Baron | Jimmy Lyman |
@@ -602,22 +694,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Graham John |
+| Musical Director | Pierre Dereeder |
 | composer | Sam Timberg |
 | lyricist | Graham John |
 | musical director | Pierre De Reeder |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Busby Berkeley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | George Barbier, Orry Kelly |
+| Scenic Design | Watson Barratt |
 | costume designer | Orry Kelly |
 | scenic designer | Watson Barratt |
 
@@ -625,6 +727,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Busby Berkeley |
 | producer | Busby Berkeley |
 
 ## Stage Crew
@@ -639,6 +742,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Cyrus Wood, Edgar Smith |
+| Featured Songs | Richard Meyers |
+| Featured Songs with Lyrics | Edward Eliscu |
+| Music | John Gilbert, Nicholas Kempner, Sam Timberg |
 | bookwriter | Cyrus Wood |
 
 ## Box Office

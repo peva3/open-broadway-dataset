@@ -129,6 +129,10 @@ people:
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -137,8 +141,23 @@ people:
       role: "costume designer"
       name: "John Derro"
       person_id: "57264"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Derro"
+      person_id: "57264"
   producers:
     - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
   crew: []
@@ -206,6 +225,7 @@ sources:
 | --- | --- |
 | Opened | 1948-09-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-10-02 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -241,6 +261,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -249,12 +273,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Derro |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | John Derro |
 | scenic designer | Donald Oenslager |
 
@@ -262,6 +290,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Max Gordon |
 | producer | Max Gordon |
 
 ## Stage Crew
@@ -276,6 +305,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a Series of Stories by | John Cheever |
+| Writer | Gertrude Tokonogy |
 | playwright | Gertrude Tokonogy |
 
 ## Box Office

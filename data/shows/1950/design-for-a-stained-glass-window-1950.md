@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Dog"
+      performer: "Azore"
+      person_id: "pbp-azore"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,8 +164,24 @@ people:
       role: "director (staging)"
       name: "Ella Gerber"
       person_id: "29842"
+    - department: "direction"
+      role: "Staging"
+      name: "Ella Gerber"
+      person_id: "29842"
     - department: "design"
       role: "scenic designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Design"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -168,8 +191,14 @@ people:
     - role: "producer (in association with)"
       name: "OBS Prods"
       person_id: "85634"
+    - role: "Producer"
+      name: "Jack Segasture"
+      person_id: "50643"
   crew:
     - role: "stage manager"
+      name: "David Jordan"
+      person_id: "21895"
+    - role: "Stage Manager"
       name: "David Jordan"
       person_id: "21895"
   orchestra: []
@@ -235,6 +264,7 @@ sources:
 | --- | --- |
 | Opened | 1950-01-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-01-28 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -250,6 +280,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Dog | Azore |
 | Anne Tesh | Carroll McComas |
 | Father Marsh | John McKee |
 | First Guard | Donald Barton |
@@ -274,6 +305,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -282,18 +317,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ella Gerber |
 | director (staging) | Ella Gerber |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stewart Chaney |
+| Lighting Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jack Segasture |
 | producer | Jack Segasture |
 | producer (in association with) | OBS Prods |
 
@@ -301,6 +341,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | David Jordan |
 | stage manager | David Jordan |
 
 ## Orchestra
@@ -311,6 +352,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | OBS Prods |
+| Writer | Howard Richardson, William Berney |
 | playwright | Howard Richardson |
 
 ## Box Office

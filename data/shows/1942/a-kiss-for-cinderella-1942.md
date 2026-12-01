@@ -240,6 +240,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Policeman; Prince"
+      performer: "Ralph Forbes"
+      person_id: "91061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen; Beauty"
+      performer: "Jacqueline Gately"
+      person_id: "50953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King; Mr. Bodie"
+      performer: "Cecil Humphreys"
+      person_id: "15591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Bodie; Godmother"
+      performer: "Edith King"
+      person_id: "27110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Censor; Danny"
+      performer: "Glen Langan"
+      person_id: "40926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Mayor; Mr. Jennings"
+      performer: "Victor Morley"
+      person_id: "107212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop; Coster"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier"
+      performer: "Robert Wilson"
+      person_id: "95006"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -252,6 +308,14 @@ people:
       role: "director (staging)"
       name: "Lee Strasberg"
       person_id: "65741"
+    - department: "direction"
+      role: "Staging"
+      name: "Lee Strasberg"
+      person_id: "65741"
+    - department: "direction"
+      role: "Choreography"
+      name: "Catherine Littlefield"
+      person_id: "15412"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
@@ -260,8 +324,22 @@ people:
       role: "costume designer"
       name: "Paul Du+Pont"
       person_id: "87569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
   producers:
     - role: "producer"
+      name: "Richard W Krakauer"
+      person_id: "93230"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
       name: "Richard W Krakauer"
       person_id: "93230"
   crew: []
@@ -336,6 +414,7 @@ A Kiss for Cinderella is a stage comedy – described by the author as "a fancy"
 | --- | --- |
 | Opened | 1942-03-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-04-18 |
 | Performances | 48 |
 | Intermissions | 0 |
@@ -356,6 +435,8 @@ No pre-Broadway engagement recorded.
 | Beauty | Olga Daley |
 | Beauty | Beatrice Cole |
 | Bishop | Le Roi Operti |
+| Bishop; Coster | LeRoi Operti |
+| Censor; Danny | Glen Langan |
 | Ching Ching | Marilyn Chu |
 | Courtier | Elinor Breckenridge |
 | Courtier | Helen Kramer |
@@ -363,14 +444,19 @@ No pre-Broadway engagement recorded.
 | Courtier | John Taras |
 | Courtier | Lukas Hovinga |
 | Courtier | Robert Wilson |
+| Courtier | Robert Wilson |
 | Danny | Glen Langan |
 | Delphine | Elizabeth Leland |
 | Dr. Bodie | Edith King |
+| Dr. Bodie; Godmother | Edith King |
 | Ellen | Jacqueline Gately |
+| Ellen; Beauty | Jacqueline Gately |
 | Gladys | Abby Bonime |
 | Gretchin | Patsy O'Shea |
 | King | Cecil Humphreys |
+| King; Mr. Bodie | Cecil Humphreys |
 | Lord Mayor | Victor Morley |
+| Lord Mayor; Mr. Jennings | Victor Morley |
 | Lord Times | Roland Bottomley |
 | Marion | Doris Patston |
 | Miss Thing | Luise Rainer |
@@ -378,6 +464,7 @@ No pre-Broadway engagement recorded.
 | Nurse | Sarah Burton |
 | Page | Victor Chapin |
 | Page | Fred Hunter |
+| Policeman; Prince | Ralph Forbes |
 | Prince | Ralph Forbes |
 | Queen | Ivy Troutman |
 | Venus | Eunice Lee |
@@ -388,6 +475,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -396,6 +487,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Catherine Littlefield |
+| Staging | Lee Strasberg |
 | choreographer | Catherine Littlefield |
 | director (staging) | Lee Strasberg |
 
@@ -403,6 +496,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Du+Pont |
+| Scenic Design | Harry Horner |
 | costume designer | Paul Du+Pont |
 | scenic designer | Harry Horner |
 
@@ -410,6 +505,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Cheryl Crawford, Richard W Krakauer |
 | producer | Richard W Krakauer |
 
 ## Stage Crew
@@ -424,6 +520,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James M Barrie |
 | playwright | James M Barrie |
 
 ## Box Office

@@ -205,6 +205,132 @@ people:
       start: null
       end: null
       note: null
+    - character: "Don Juan Tenorio"
+      performer: "Alejandro Ulloa"
+      person_id: "2416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buttarelli"
+      performer: "Manuel Calzada"
+      person_id: "71904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ciutti"
+      performer: "Miguel Garcia"
+      person_id: "79551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Gonzalo"
+      performer: "Rafael Calvo"
+      person_id: "90937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Diego Tenorio"
+      performer: "Emilio Menendez"
+      person_id: "30658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Centellas"
+      performer: "Enrique Cerro"
+      person_id: "31062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Avellaneda"
+      performer: "José Poveda"
+      person_id: "60420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Luis Mejia"
+      performer: "Pedro Gil"
+      person_id: "88435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gaston"
+      performer: "Francisco Camacho"
+      person_id: "35114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Policeman"
+      performer: "Luis Garcia"
+      person_id: "70129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Policeman"
+      performer: "A Mendez"
+      person_id: "292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dona Ana; Hermana Tornera"
+      performer: "Rosario De La Torre"
+      person_id: "pbp-rosariodelatorre"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brigida"
+      performer: "Pilar Olivar"
+      person_id: "90216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucia"
+      performer: "Carmen Pradillo"
+      person_id: "14639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abadesa"
+      performer: "Laura Bove"
+      person_id: "64861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dona Ines"
+      performer: "Francisca Ferrandiz"
+      person_id: "35109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Sculptor"
+      performer: "Luis Torner"
+      person_id: "70146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Antonio Mora"
+      person_id: "pbp-antoniomora"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,16 +339,30 @@ people:
       role: "director (staging)"
       name: "Alejandro Ulloa"
       person_id: "2416"
+    - department: "direction"
+      role: "Staging"
+      name: "Alejandro Ulloa"
+      person_id: "2416"
     - department: "design"
       role: "scenic designer"
+      name: "Ramon Batlle"
+      person_id: "91241"
+    - department: "design"
+      role: "Scenic Design"
       name: "Ramon Batlle"
       person_id: "91241"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Spanish Theatre Repertory Company"
+      person_id: "pbp-spanishtheatrerepertorycompany"
   crew:
     - role: "stage manager"
+      name: "Pedro Cadiz"
+      person_id: "88429"
+    - role: "Stage Manager"
       name: "Pedro Cadiz"
       person_id: "88429"
   orchestra: []
@@ -295,6 +435,7 @@ Don Juan Tenorio: Drama religioso-fantástico en dos partes (Don Juan Tenorio: R
 | --- | --- |
 | Opened | 1953-11-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-12-12 |
 | Performances | 31 |
 | Intermissions | 0 |
@@ -310,6 +451,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Abadesa | Laura Bove |
+| Avellaneda | José Poveda |
+| Brigida | Pilar Olivar |
+| Buttarelli | Manuel Calzada |
+| Capt. Centellas | Enrique Cerro |
+| Ciutti | Miguel Garcia |
+| Don Diego Tenorio | Emilio Menendez |
+| Don Gonzalo | Rafael Calvo |
+| Don Juan Tenorio | Alejandro Ulloa |
+| Don Luis Mejia | Pedro Gil |
+| Dona Ana; Hermana Tornera | Rosario De La Torre |
+| Dona Ines | Francisca Ferrandiz |
+| First Policeman | Luis Garcia |
+| Gaston | Francisco Camacho |
+| Lucia | Carmen Pradillo |
 | Performer | Carmen Pradillo |
 | Performer | Alejandro Ulloa |
 | Performer | A Mendez |
@@ -335,12 +491,19 @@ No pre-Broadway engagement recorded.
 | Performer | Pedro Gil |
 | Performer | Pilar Olivar |
 | Performer | Rafael Calvo |
+| Performer | Antonio Mora |
+| Second Policeman | A Mendez |
+| The Sculptor | Luis Torner |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -350,24 +513,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alejandro Ulloa |
 | director (staging) | Alejandro Ulloa |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Ramon Batlle |
 | scenic designer | Ramon Batlle |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Spanish Theatre Repertory Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Pedro Cadiz |
 | stage manager | Pedro Cadiz |
 
 ## Orchestra
@@ -378,6 +545,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | José Zorrilla |
 | playwright | José Zorrilla |
 
 ## Box Office

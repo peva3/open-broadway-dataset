@@ -170,6 +170,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dog"
+      performer: "Touche"
+      person_id: "pbp-touche"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Postal Official"
+      performer: "John Lynds"
+      person_id: "58012"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,14 +192,28 @@ people:
       role: "director (staging)"
       name: "Eva LeGallienne"
       person_id: "32624"
+    - department: "direction"
+      role: "Staging"
+      name: "Eva LeGallienne"
+      person_id: "32624"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "Carly Wharton"
       person_id: "14584"
+    - role: "Producer"
+      name: "Carly Wharton"
+      person_id: "14584"
+    - role: "Producer"
+      name: "Margaret Webster"
+      person_id: "72713"
   crew: []
   orchestra: []
   replacements: []
@@ -259,6 +287,7 @@ The play revolves around an aristocratic Russian landowner who returns to her fa
 | --- | --- |
 | Opened | 1945-01-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-01-06 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -276,6 +305,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Vagrant | Bruce Adams |
 | Anya | Lois Hall |
+| Dog | Touche |
 | Dunyasha | Fiona O'Shiel |
 | Ensemble | Cavada Humphrey |
 | Ensemble | Howard Patnode |
@@ -287,6 +317,7 @@ No pre-Broadway engagement recorded.
 | Her dog | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Lopakhin, Ermolai Alekseevich | John Melvin Bleifer |
 | Postal Official | Jack Lynds |
+| Postal Official | John Lynds |
 | Ranevskaya, Lyubov Andreevna | Eva LeGallienne |
 | Sharlotta Ivanovna | Leona Roberts |
 | Simeonov-Pishchik, Boris Borisovich | Samuel Goldenberg |
@@ -301,6 +332,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -309,18 +344,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Eva LeGallienne |
 | director (staging) | Eva LeGallienne |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Motley |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Carly Wharton, Margaret Webster |
 | producer | Carly Wharton |
 
 ## Stage Crew
@@ -333,7 +371,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Translator | Irina Skariatina |
+| Writer | Anton Chekhov |
 
 ## Box Office
 

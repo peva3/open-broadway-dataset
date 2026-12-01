@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-12-28"
-  closing: null
+  closing: "1934-12-30"
 counts:
   previews: null
   performances: 3
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1934-12-28"
-      end: null
+      end: "1934-12-30"
       note: null
   pre_broadway:
     flagged: false
@@ -108,12 +108,23 @@ people:
       role: "director"
       name: "Herbert V Gellendre"
       person_id: "46742"
+    - department: "direction"
+      role: "Director"
+      name: "Herbert V Gellendre"
+      person_id: "46742"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Sam H Grisman"
+      person_id: "98097"
+    - role: "Producer"
       name: "Sam H Grisman"
       person_id: "98097"
   crew: []
@@ -152,7 +163,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -182,12 +192,13 @@ sources:
 | --- | --- |
 | Opened | 1934-12-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-12-30 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -214,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -222,18 +237,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herbert V Gellendre |
 | director | Herbert V Gellendre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Sam H Grisman |
 | producer | Sam H Grisman |
 
 ## Stage Crew
@@ -248,6 +266,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Carlton Miles |
 | playwright | Carlton Miles |
 
 ## Box Office
@@ -268,7 +287,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-07-17"
   opening: "2001-08-06"
   closing: "2001-09-23"
 counts:
-  previews: null
+  previews: 24
   performances: 53
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2001-08-06"
       end: "2001-09-23"
@@ -56,6 +56,14 @@ people:
       role: "director"
       name: "Renée Taylor"
       person_id: "92273"
+    - department: "direction"
+      role: "Director"
+      name: "Renée Taylor"
+      person_id: "92273"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Bologna"
+      person_id: "59434"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -72,6 +80,38 @@ people:
       role: "scenic designer"
       name: "Kenneth Foy"
       person_id: "63339"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Gottlieb"
+      person_id: "59032"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Joe McFate"
+      person_id: "56419"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Stephen Cowles"
+      person_id: "101231"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Andvin Harens"
+      person_id: "pbp-andvinharens"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Philip G Allen"
+      person_id: "89719"
   producers:
     - role: "associate producer"
       name: "Larry Scott"
@@ -79,6 +119,30 @@ people:
     - role: "producer"
       name: "Leonard Soloway"
       person_id: "66452"
+    - role: "Producer"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Producer"
+      name: "Martin Melzer"
+      person_id: "pbp-martinmelzer"
+    - role: "Producer"
+      name: "Stephen Melzer"
+      person_id: "pbp-stephenmelzer"
+    - role: "Producer"
+      name: "Steven M Levy"
+      person_id: "101681"
+    - role: "Associate Producer"
+      name: "Larry Scott"
+      person_id: "64792"
+    - role: "Associate Producer"
+      name: "Robert Bender"
+      person_id: "pbp-robertbender"
+    - role: "Associate Producer"
+      name: "Donald R. De Ciccio"
+      person_id: "pbp-donaldrdeciccio"
+    - role: "Associate Producer"
+      name: "Sandra L. De Ciccio"
+      person_id: "pbp-sandraldeciccio"
   crew:
     - role: "production manager"
       name: "Arthur Siccardi"
@@ -87,6 +151,18 @@ people:
       name: "Fredric H Orner"
       person_id: "37120"
     - role: "stage manager"
+      name: "Scott Fields"
+      person_id: "98968"
+    - role: "Production Manager"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Production Manager"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
+    - role: "Production Stage Manager"
+      name: "Fredric H Orner"
+      person_id: "37120"
+    - role: "Stage Manager"
       name: "Scott Fields"
       person_id: "98968"
   orchestra: []
@@ -173,7 +249,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -195,19 +270,20 @@ sources:
 
 # If you ever leave me...I'm going with you!
 
-*Original production · opened 06 August 2001 at the Cort Theatre (Broadway), New York*
+*Original production · opened 06 August 2001 at the Cort Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2001-08-06 |
-| Previewed from | — |
+| Previewed from | 2001-07-17 |
+| Previews | 24 |
 | Closed | 2001-09-23 |
 | Performances | 53 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -227,6 +303,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -237,12 +317,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Bologna, Renée Taylor |
 | director | Renée Taylor |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Philip S Rosenberg |
+| Assistant Scenic Design | Andvin Harens, Stephen Cowles |
+| Assistant Sound Design | Philip G Allen |
+| Associate Costume Designer | Joe McFate |
+| Costume Design | Alvin Colt |
+| Lighting Design | Ken Billington |
+| Sound Design | Jon Gottlieb |
 | costume designer | Alvin Colt |
 | lighting designer | Ken Billington |
 | scenic designer | Kenneth Foy |
@@ -252,6 +340,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate Producer | Donald R. De Ciccio, Larry Scott, Robert Bender, Sandra L. De Ciccio |
+| Company Manager | Victoria Stevenson |
+| General Manager | Leonard Soloway, Victoria Stevenson |
+| General Press Representative | The Pete Sanders Group |
+| Marketing | The Walton Group |
+| Press Representative | Erin Dunn, Glenna Freedman, Pete Sanders |
+| Producer | Leonard Soloway, Martin Melzer, Stephen Melzer, Steven M Levy |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Larry Scott |
 | company manager | Victoria Stevenson |
@@ -263,6 +359,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Arthur P Siccardi, Theatrical Services, Inc. |
+| Production Stage Manager | Fredric H Orner |
+| Stage Manager | Scott Fields |
 | production manager | Arthur Siccardi |
 | production stage manager | Fredric H Orner |
 | stage manager | Scott Fields |
@@ -275,6 +374,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Footage Supervisor | Paul Scott Adamo |
+| Dance Supervisor | Danny Daniels |
+| Music Arrangements | Dick De Benedictis |
+| Photographer | Joan Marcus |
+| Set Design | Kenneth Foy |
+| Video Editor | Ken Welch, Mitzi Welch |
+| Writer | Joseph Bologna, Renée Taylor |
 | playwright | Renée Taylor |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -310,7 +416,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

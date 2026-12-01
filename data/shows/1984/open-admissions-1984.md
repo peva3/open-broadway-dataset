@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-01-24"
   opening: "1984-01-29"
   closing: "1984-02-12"
 counts:
-  previews: null
+  previews: 7
   performances: 17
   intermissions: 0
 runtime_minutes: null
@@ -156,7 +156,55 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Ginny Carlsen"
+      performer: "Joy Franz"
+      person_id: "60441"
+      covers: null
+      start: null
+      end: null
+    - character: "Kitty Shim"
+      performer: "June Angela"
+      person_id: "61376"
+      covers: null
+      start: null
+      end: null
+    - character: "Georgia Jones"
+      performer: "Tahra Takeesha Brown"
+      person_id: "102936"
+      covers: null
+      start: null
+      end: null
+    - character: "Juan Rivera; Nick Rizzoli"
+      performer: "Al Ferrer"
+      person_id: "1572"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter Carlsen"
+      performer: "Richard Fitzpatrick"
+      person_id: "92721"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Brewster; Professor Clare Block"
+      performer: "Faith Geer"
+      person_id: "33381"
+      covers: null
+      start: null
+      end: null
+    - character: "Salina Jones"
+      performer: "CCH Pounder"
+      person_id: "13892"
+      covers: null
+      start: null
+      end: null
+    - character: "Cathy Carlsen"
+      performer: "Jessica Rubinstein"
+      person_id: "55200"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -166,6 +214,14 @@ people:
       person_id: "29356"
     - department: "direction"
       role: "fight director"
+      name: "Nels Hennum"
+      person_id: "84383"
+    - department: "direction"
+      role: "Director"
+      name: "Elinor Renfield"
+      person_id: "29356"
+    - department: "direction"
+      role: "Fight Director"
       name: "Nels Hennum"
       person_id: "84383"
     - department: "design"
@@ -184,6 +240,30 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gropman"
+      person_id: "21800"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gary Jones"
+      person_id: "37720"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Chuck London Media"
+      person_id: "pbp-chucklondonmedia"
+    - department: "design"
+      role: "Sound Design"
+      name: "Stewart Werner"
+      person_id: "101766"
   producers:
     - role: "associate producer"
       name: "Bonnie Champion"
@@ -194,6 +274,12 @@ people:
     - role: "producer (in association with)"
       name: "Universal Pictures"
       person_id: "106438"
+    - role: "Producer"
+      name: "Stevie Phillips"
+      person_id: "101738"
+    - role: "Associate Producer"
+      name: "Bonnie Champion"
+      person_id: "12406"
   crew:
     - role: "stage manager"
       name: "Michael J Frank"
@@ -201,6 +287,12 @@ people:
     - role: "production stage manager"
       name: "Paul Phillips"
       person_id: "87907"
+    - role: "Production Stage Manager"
+      name: "Paul Phillips"
+      person_id: "87907"
+    - role: "Stage Manager"
+      name: "Michael J Frank"
+      person_id: "78791"
   orchestra: []
   replacements: []
 box_office:
@@ -247,11 +339,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -289,7 +378,8 @@ This drama is usually cast with as a racially and ethnically mixed production an
 | Field | Value |
 | --- | --- |
 | Opened | 1984-01-29 |
-| Previewed from | — |
+| Previewed from | 1984-01-24 |
+| Previews | 7 |
 | Closed | 1984-02-12 |
 | Performances | 17 |
 | Intermissions | 0 |
@@ -328,7 +418,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cathy Carlsen | Jessica Rubinstein | Understudy/Swing |
+| Georgia Jones | Tahra Takeesha Brown | Understudy/Swing |
+| Ginny Carlsen | Joy Franz | Understudy/Swing |
+| Juan Rivera; Nick Rizzoli | Al Ferrer | Understudy/Swing |
+| Kitty Shim | June Angela | Understudy/Swing |
+| Mrs. Brewster; Professor Clare Block | Faith Geer | Understudy/Swing |
+| Peter Carlsen | Richard Fitzpatrick | Understudy/Swing |
+| Salina Jones | CCH Pounder | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -338,6 +441,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elinor Renfield |
+| Fight Director | Nels Hennum |
 | director | Elinor Renfield |
 | fight director | Nels Hennum |
 
@@ -345,6 +450,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth, Gary Jones |
+| Lighting Design | Tharon Musser |
+| Scenic Design | David Gropman |
+| Sound Design | Chuck London Media, Stewart Werner |
 | costume designer | Ann Roth |
 | lighting designer | Tharon Musser |
 | scenic designer | David Gropman |
@@ -354,6 +463,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Associate Producer | Bonnie Champion |
+| Casting | Fran Kumin, Meg Simon |
+| General Manager | The Kingwill Office |
+| General Press Representative | Shirley+Herz+Associates |
+| Press Associate | Peter Cromarty, Sam Rudy |
+| Producer | Stevie Phillips |
 | advertising | Jon Wilner |
 | assistant to the general manager | Susan Sampliner |
 | associate producer | Bonnie Champion |
@@ -368,6 +484,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Paul Phillips |
+| Stage Manager | Michael J Frank |
 | production stage manager | Paul Phillips |
 | stage manager | Michael J Frank |
 
@@ -379,6 +497,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the author's one act entitled "Open Admissions" which was originally produced at | The Ensemble Studio Theatre |
+| Photographer | Martha Swope |
+| Presented in the fall of 1982 at | The Long Wharf Theatre |
+| Produced in Association with | Universal Theatrical Group |
+| Writer | Shirley Lauro |
 | playwright | Shirley Lauro |
 | production photographer | Martha Swope |
 | theatre owner / operator | Irving Berlin |
@@ -407,15 +530,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

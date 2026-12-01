@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-05-14"
   opening: "1993-06-10"
   closing: "1994-06-19"
 counts:
-  previews: null
+  previews: 42
   performances: 354
   intermissions: 1
 runtime_minutes: null
@@ -164,7 +164,112 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Danny Cistone"
+      person_id: "21154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Diane Fratantoni"
+      person_id: "23377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Keller"
+      performer: "Nick Corley"
+      person_id: "84657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Customer; Ensemble"
+      performer: "Trisha Gorman"
+      person_id: "106191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Customer; Ensemble"
+      performer: "Tina Johnson"
+      person_id: "105130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Customer; Ensemble"
+      performer: "Kristi Lynes"
+      person_id: "64148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Busboy; Ensemble"
+      performer: "Joey McKneely"
+      person_id: "56662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "4th Customer; Ensemble"
+      performer: "Cynthia Sophiea"
+      person_id: "20235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "5th Customer; Ensemble"
+      performer: "Laura Waterbury"
+      person_id: "65033"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Amalia Balash"
+      performer: "Mary Illes"
+      person_id: "75895"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Mason Roberts"
+      person_id: "76429"
+      covers: null
+      start: null
+      end: null
+    - character: "Headwaiter"
+      performer: "Bill Badolato"
+      person_id: "11029"
+      covers: null
+      start: null
+      end: null
+    - character: "Georg Nowack; Steven Kodaly"
+      performer: "Peter Boynton"
+      person_id: "89042"
+      covers: null
+      start: null
+      end: null
+    - character: "Ladislav Sipos"
+      performer: "Nick Corley"
+      person_id: "84657"
+      covers: null
+      start: null
+      end: null
+    - character: "Ilona Ritter"
+      performer: "Kristi Lynes"
+      person_id: "64148"
+      covers: null
+      start: null
+      end: null
+    - character: "Arpad Laszlo"
+      performer: "Joey McKneely"
+      person_id: "56662"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -192,6 +297,42 @@ people:
       role: "associate conductor"
       name: "Todd Ellison"
       person_id: "105223"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "Conductor"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Frank Matosich, Jr."
+      person_id: "pbp-frankmatosichjr"
+    - department: "music"
+      role: "Orchestrations for \"A Romantic Atmosphere\""
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "Additional Dance Music"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "Additional Vocal Arrangements"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "Adapted Orchestrations"
+      name: "David Krane"
+      person_id: "21932"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -216,6 +357,34 @@ people:
       role: "director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Rob Marshall"
+      person_id: "93609"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Planning and Development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "assistant lighting designer"
       name: "Amy Appleyard"
@@ -256,6 +425,50 @@ people:
       role: "scenic designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Charles"
+      person_id: "21614"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Ann Waugh"
+      person_id: "5457"
+    - department: "design"
+      role: "Assistant to the Set Designer"
+      name: "Joanie Schlafer"
+      person_id: "56071"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Kevin Brainerd"
+      person_id: "63598"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "David Brooks"
+      person_id: "21565"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Amy Appleyard"
+      person_id: "4332"
   producers:
     - role: "producer (original production)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -269,6 +482,21 @@ people:
     - role: "associate producer"
       name: "Nick Scandalios"
       person_id: "84711"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Associate Producer"
+      name: "Nick Scandalios"
+      person_id: "84711"
+    - role: "Original Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production manager"
       name: "Jeremiah J Harris"
@@ -282,6 +510,15 @@ people:
     - role: "assistant stage manager"
       name: "Michael A Clarke"
       person_id: "78401"
+    - role: "Production Stage Manager"
+      name: "Kathy J Faul"
+      person_id: "62721"
+    - role: "Stage Manager"
+      name: "Matthew T Mundinger"
+      person_id: "76783"
+    - role: "Production Manager"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
   orchestra:
     - instrument: "violin"
       performer: "Alexander Vselensky"
@@ -307,7 +544,71 @@ people:
       performer: "Rich Prior"
       person_id: "92443"
       chair: null
-  replacements: []
+    - instrument: "Bass"
+      performer: "Robert Renino"
+      person_id: "94725"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Phil Granger"
+      person_id: "89578"
+      chair: null
+    - instrument: "Violin"
+      performer: "Elliot Rosoff"
+      person_id: "30062"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Rich Prior"
+      person_id: "92443"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Frank Basille"
+      person_id: "pbp-frankbasille"
+      chair: null
+    - instrument: "Cello"
+      performer: "Diane Barere"
+      person_id: "23341"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sasha Vselensky"
+      person_id: "98857"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jennifer Smith"
+      person_id: "54606"
+      character: "1st Customer; Ensemble"
+    - role: "Replacement Performer"
+      name: "Teri Bibb"
+      person_id: "pbp-teribibb"
+      character: "Amalia Balash"
+    - role: "Replacement Performer"
+      name: "Joey McKneely"
+      person_id: "56662"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "James Clow"
+      person_id: "51338"
+      character: "Georg Nowack"
+    - role: "Replacement Performer"
+      name: "Nick Corley"
+      person_id: "84657"
+      character: "Headwaiter"
+    - role: "Replacement Performer"
+      name: "Peter Johl"
+      person_id: "89252"
+      character: "Mr. Maraczek"
+    - role: "Replacement Performer"
+      name: "Bill Badolato"
+      person_id: "11029"
+      character: "Tangoer"
+    - role: "Replacement Performer"
+      name: "Kristi Lynes"
+      person_id: "64148"
+      character: "Tangoer"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1993-05-16"
@@ -721,11 +1022,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -763,7 +1061,8 @@ The musical premiered on Broadway in 1963 and ran for 301 performances, was prod
 | Field | Value |
 | --- | --- |
 | Opened | 1993-06-10 |
-| Previewed from | — |
+| Previewed from | 1993-05-14 |
+| Previews | 42 |
 | Closed | 1994-06-19 |
 | Performances | 354 |
 | Intermissions | 1 |
@@ -780,15 +1079,22 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Customer | Tina Johnson |
+| 1st Customer; Ensemble | Tina Johnson |
+| 2nd Customer; Ensemble | Kristi Lynes |
+| 3rd Customer; Ensemble | Trisha Gorman |
+| 4th Customer; Ensemble | Cynthia Sophiea |
 | 5th Customer | Laura Waterbury |
+| 5th Customer; Ensemble | Laura Waterbury |
 | Amalia Balash | Judy Kuhn |
 | Arpad Laszlo | Brad Kane |
 | Busboy | Joey McKneely |
+| Busboy; Ensemble | Joey McKneely |
 | Customer | Cynthia Sophiea |
 | Customer | Kristi Lynes |
 | Ensemble | Trisha Gorman |
 | Ensemble | Bill Badolato |
 | Ensemble | Peter Boynton |
+| Ensemble; Keller | Nick Corley |
 | Georg Nowack | Boyd Gaines |
 | Headwaiter | Jonathan Freeman |
 | Ilona Ritter | Sally Mayes |
@@ -798,17 +1104,48 @@ No pre-Broadway engagement recorded.
 | Performer | Mary Illes |
 | Performer | Mason Roberts |
 | Steven Kodaly | Howard McGillin |
+| Unnamed role | Danny Cistone |
+| Unnamed role | Diane Fratantoni |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arpad Laszlo | Joey McKneely | Understudy/Swing |
+| Georg Nowack; Steven Kodaly | Peter Boynton | Understudy/Swing |
+| Headwaiter | Bill Badolato | Understudy/Swing |
+| Ilona Ritter | Kristi Lynes | Understudy/Swing |
+| Ladislav Sipos | Nick Corley | Understudy/Swing |
+| Swing | Mason Roberts | Understudy/Swing |
+| Swing; Amalia Balash | Mary Illes | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Customer; Ensemble | Jennifer Smith | Replacement Performer |
+| Amalia Balash | Teri Bibb | Replacement Performer |
+| Ensemble | Joey McKneely | Replacement Performer |
+| Georg Nowack | James Clow | Replacement Performer |
+| Headwaiter | Nick Corley | Replacement Performer |
+| Mr. Maraczek | Peter Johl | Replacement Performer |
+| Tangoer | Bill Badolato | Replacement Performer |
+| Tangoer | Kristi Lynes | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Adapted Orchestrations | David Krane |
+| Additional Dance Music | David Loud |
+| Additional Vocal Arrangements | David Loud |
+| Associate Conductor | Todd Ellison |
+| Conductor | David Loud |
+| Music Orchestrator | Don Walker, Frank Matosich, Jr. |
+| Musical Director | David Loud |
+| Orchestrations for "A Romantic Atmosphere" | David Krane |
 | associate conductor | Todd Ellison |
 | composer | Jerry Bock |
 | composer (dance music (additional)) | David Loud |
@@ -820,6 +1157,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Kathleen Marshall |
+| Director | Scott Ellis |
+| Musical Staging | Rob Marshall |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Director of Planning and Development | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
 | assistant choreographer | Kathleen Marshall |
 | assistant to the director | Padraic Lillis |
 | choreographer (musical staging) | Rob Marshall |
@@ -831,6 +1175,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Amy Appleyard |
+| Assistant to the Costume Designer | David Brooks, Kevin Brainerd |
+| Assistant to the Set Designer | Joanie Schlafer |
+| Associate Scenic Design | Ann Waugh |
+| Costume Design | David Charles, Jane Greenwood |
+| Hair and Wig Design | David H Lawrence |
+| Lighting Design | Peter Kaczorowski |
+| Scenic Design | Tony Walton |
+| Sound Design | Tony Meola |
 | assistant lighting designer | Amy Appleyard |
 | assistant to the costume designer | David Brooks |
 | assistant to the set designer | Joanie Schlafer |
@@ -846,6 +1199,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., Nappi / Eliran Advertising, Ltd. |
+| Associate Producer | Nick Scandalios |
+| Casting | McCorkleCole Casting |
+| Company Manager | Erich Hamner |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Marketing Consultant | Margery Singer |
+| Original Producer | Roundabout Theatre Company |
+| Producer | Elliot Martin, James M Nederlander, Roundabout Theatre Company |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Nick Scandalios |
 | casting | McCorkleCole Casting |
@@ -862,6 +1225,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Jeremiah J Harris |
+| Production Stage Manager | Kathy J Faul |
+| Stage Manager | Matthew T Mundinger |
 | assistant stage manager | Michael A Clarke |
 | production manager | Jeremiah J Harris |
 | production stage manager | Kathy J Faul |
@@ -871,6 +1237,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Robert Renino |
+| Cello | Diane Barere |
+| Percussion | Bruce Doctor |
+| Trumpet | Phil Granger |
+| Violin | Elliot Rosoff, Sasha Vselensky |
+| Woodwind | Frank Basille, Rich Prior |
 | bass | Bob Renino |
 | cello | Diane Barere |
 | percussion | Bruce Doctor |
@@ -882,6 +1254,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Synthesizer Programming | Andrew Barrett |
+| Based on a play by | Miklos Laszlo |
+| Book | Joe Masteroff |
+| Dance Captain | Bill Badolato |
+| Dialect Coach | KC Ligon |
+| Lyrics | Sheldon Harnick |
+| Music | Jerry Bock |
+| Musical Coordinator | Seymour Red Press |
+| Produced in Association with | Freddy Bienstock, Herbert Wasserman, Roger L Stevens |
+| Roundabout Artistic Associate | Gloria Muzio |
+| Special Effects | Sebastian Schulherr |
+| Synthesizer | David Loud, Todd Ellison |
+| Technical Supervisor | Harris Production Services, Sam Gossard |
 | bookwriter | Joe Masteroff |
 | dance captain | Bill Badolato |
 | dialect coach | KC Ligon |
@@ -940,12 +1325,8 @@ Mr. Maraczek's private investigator enters the shop and tells him that Kodaly is
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-01-07"
   opening: "1967-01-12"
   closing: "1967-01-28"
 counts:
-  previews: null
+  previews: 5
   performances: 20
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1967-01-12"
       end: "1967-01-28"
@@ -65,12 +65,83 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "James"
+      performer: "Brian Bedford"
+      person_id: "12802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alain"
+      performer: "Jean Cameron"
+      person_id: "53461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector Rogers"
+      performer: "James Coco"
+      person_id: "51342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claud"
+      performer: "Roddy McDowall"
+      person_id: "95277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara"
+      performer: "Carole Shelley"
+      person_id: "14880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alain"
+      performer: "Job Stewart"
+      person_id: "56156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Harris"
+      performer: "Patrick Tull"
+      person_id: "87265"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Claud; James"
+      performer: "D J Sullivan"
+      person_id: "20341"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Tuffin"
+      performer: "Margaret Braidwood"
+      person_id: "72310"
+      covers: null
+      start: null
+      end: null
+    - character: "Barbara"
+      performer: "Carole Gister"
+      person_id: "pbp-carolegister"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Donald McWhinnie"
+      person_id: "24332"
+    - department: "direction"
+      role: "Director"
       name: "Donald McWhinnie"
       person_id: "24332"
     - department: "design"
@@ -81,11 +152,29 @@ people:
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
     - role: "associate producer"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
       name: "Samuel Liff"
       person_id: "98381"
   crew:
@@ -95,6 +184,12 @@ people:
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "Production Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
+      name: "Geoffrey Johnson"
+      person_id: "38203"
   orchestra: []
   replacements: []
 box_office:
@@ -126,12 +221,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -150,19 +242,20 @@ sources:
 
 # The Astrakhan Coat
 
-*Original play · opened 12 January 1967 at the Hayes Theatre, New York*
+*Original play · opened 12 January 1967 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1967-01-12 |
-| Previewed from | — |
+| Previewed from | 1967-01-07 |
+| Previews | 5 |
 | Closed | 1967-01-28 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -173,17 +266,32 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alain | Jean Cameron |
+| Alain | Job Stewart |
+| Barbara | Carole Shelley |
+| Claud | Roddy McDowall |
+| Inspector Rogers | James Coco |
+| James | Brian Bedford |
 | Performer | Brian Bedford |
 | Performer | Carole Shelley |
 | Performer | James Coco |
 | Performer | Patrick Tull |
 | Performer | Roddy McDowall |
+| Sergeant Harris | Patrick Tull |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barbara | Carole Gister | Understudy/Swing |
+| Claud; James | D J Sullivan | Understudy/Swing |
+| Mrs. Tuffin | Margaret Braidwood | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -193,12 +301,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Donald McWhinnie |
 | director | Donald McWhinnie |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lloyd Burlingame |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Lloyd Burlingame |
 | lighting designer | Martin Aronstein |
 | scenic designer | Lloyd Burlingame |
 
@@ -206,6 +318,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Samuel Liff |
+| Press Representative | Harvey B Sabinson, Jay Russell, Lee Solters |
+| Producer | David Merrick |
 | associate producer | Samuel Liff |
 | press representative | Lee Solters |
 | producer | David Merrick |
@@ -214,6 +329,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mitchell Erickson |
+| Stage Manager | Geoffrey Johnson |
 | production stage manager | Mitchell Erickson |
 | stage manager | Geoffrey Johnson |
 
@@ -225,6 +342,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Pauline Macauley |
 | playwright | Pauline Macauley |
 
 ## Box Office
@@ -245,8 +363,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -254,7 +370,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-11-02"
-  closing: null
+  closing: "1932-05-01"
 counts:
   previews: null
   performances: 210
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1931-11-02"
-      end: null
+      end: "1932-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -205,6 +205,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Merton; Miss Dringer; Mrs. Mott"
+      performer: "Gladys Bell"
+      person_id: "40720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Harold Dringer; Foreman of the Jury"
+      performer: "Hannam Clark"
+      person_id: "43083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Boot"
+      performer: "Linda Eder"
+      person_id: "67738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Boot; Coroner"
+      performer: "A P Kaye"
+      person_id: "302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Day; Juryman"
+      performer: "Mary Scott Seton"
+      person_id: "76245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Attendant; Waiter"
+      performer: "Peter Barbier"
+      person_id: "89009"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,8 +255,15 @@ people:
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
       person_id: "44489"
+    - department: "direction"
+      role: "Staging"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
   producers:
     - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
   crew: []
@@ -253,7 +302,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -283,12 +331,13 @@ sources:
 | --- | --- |
 | Opened | 1931-11-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-05-01 |
 | Performances | 210 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -299,6 +348,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Customer | Jean Derayville |
+| Alice Boot | Linda Eder |
 | Alice Boot | "ii" Linda Eder |
 | Clemency Warlock | Phoebe Foster |
 | Clerk of the Court | Clement O'Loghlen |
@@ -306,21 +356,26 @@ No pre-Broadway engagement recorded.
 | Gorla Kentish | Miriam Jordan |
 | Grace Boot | Vera Fuller Mellish |
 | Hon. John Tring | Henry Stephenson |
+| Hotel Attendant; Waiter | Peter Barbier |
 | Jim Warlock | Philip Merivale |
 | Joseph | Joe Romantini |
 | Katherine | Kathryn O'Neill |
 | Madam Ducette | Alice Martin |
 | Marjorie | Marguerite Martin |
+| Merton; Miss Dringer; Mrs. Mott | Gladys Bell |
 | Mildred Miles | Mary Newham Davis |
 | Miss Trix | Shirley Gale |
 | Mr. Boot | A P Kaye |
+| Mr. Boot; Coroner | A P Kaye |
 | Mr. Caraway | Thomas Bate |
 | Mr. Small | Mario Majeroni |
 | Mrs. Day | Mary Scott Seton |
+| Mrs. Day; Juryman | Mary Scott Seton |
 | Mrs. Mott | Gladys Bell |
 | Olive Day | Edna Bennett |
 | Polly | Mary Williamson |
 | Rev. Harold Dringer | Hannam Clark |
+| Rev. Harold Dringer; Foreman of the Jury | Hannam Clark |
 | Sergeant of Police | Paul Hanson |
 | Waiter | Peter Barbier |
 
@@ -330,6 +385,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -338,6 +397,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harry Wagstaff Gribble |
 | director (staging) | Harry Wagstaff Gribble |
 
 ## Design
@@ -348,6 +408,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Shubert |
 | producer | Lee Shubert |
 
 ## Stage Crew
@@ -362,6 +423,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation (from the novel "An Imperfect Lover") | R.F. Gore-Brown |
+| Writer | H M Harwood, R.F. Gore-Brown |
 | playwright | H M Harwood |
 
 ## Box Office
@@ -382,7 +445,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

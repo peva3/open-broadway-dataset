@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-05-06"
-  closing: null
+  closing: "1929-05-31"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1929-05-06"
-      end: null
+      end: "1929-05-31"
       note: null
   pre_broadway:
     flagged: false
@@ -73,10 +73,17 @@ people:
       role: "director"
       name: "Leonid Snegoff"
       person_id: "66501"
+    - department: "direction"
+      role: "Director"
+      name: "Leonid Snegoff"
+      person_id: "66501"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "N. S. R. Productions, Inc."
+      person_id: "pbp-nsrproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -113,7 +120,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -143,12 +149,13 @@ sources:
 | --- | --- |
 | Opened | 1929-05-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-05-31 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -170,6 +177,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -178,6 +189,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Leonid Snegoff |
 | director | Leonid Snegoff |
 
 ## Design
@@ -188,6 +200,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | N. S. R. Productions, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -202,6 +215,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation (from the Russian) | Herman Bernstein, Leonid Snegoff |
+| Writer | Dmitry Scheglov |
 | playwright | Dmitry Scheglov |
 
 ## Box Office
@@ -222,7 +237,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

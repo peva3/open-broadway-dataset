@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1934-08-28"
       end: "1934-09-29"
@@ -408,6 +408,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Secretary; Singing Ensemble"
+      performer: "Dorothy Bradshaw"
+      person_id: "24895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Singing Ensemble"
+      performer: "Edwin Delbridge"
+      person_id: "28463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nina; Singing Ensemble"
+      performer: "Betty Gravier"
+      person_id: "10619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Officer; Officer; Priest; Sergeant of Police"
+      performer: "William Hargrave"
+      person_id: "110808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Dictator"
+      performer: "Frank Marino"
+      person_id: "35723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monk; Singing Ensemble"
+      performer: "George Ortell"
+      person_id: "39208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Singing Ensemble"
+      performer: "Otto Simanek"
+      person_id: "86378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Policeman; Steward; Singing Ensemble"
+      performer: "Cliff Whitcombe"
+      person_id: "19051"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -424,6 +480,10 @@ people:
       role: "lyricist"
       name: "Milton Berle"
       person_id: "80054"
+    - department: "music"
+      role: "Music Director"
+      name: "John L McManus"
+      person_id: "57928"
     - department: "direction"
       role: "choreographer"
       name: "Boots McKenna"
@@ -432,6 +492,22 @@ people:
       role: "director (book staging)"
       name: "Edwin Saulpaugh"
       person_id: "28575"
+    - department: "direction"
+      role: "Book Staging"
+      name: "Will Morrissey"
+      person_id: "110018"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Merlin"
+      person_id: "35770"
+    - department: "direction"
+      role: "Book Staging"
+      name: "Edwin Saulpaugh"
+      person_id: "28575"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Boots McKenna"
+      person_id: "12468"
     - department: "design"
       role: "scenic designer"
       name: "Hugh Willoughby"
@@ -440,10 +516,21 @@ people:
       role: "costume designer"
       name: "John Booth Jr."
       person_id: "56931"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hugh Willoughby"
+      person_id: "47753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Booth Jr."
+      person_id: "56931"
   producers:
     - role: "producer"
       name: "R A Reppil"
       person_id: "90618"
+    - role: "Producer"
+      name: "Arthur Lipper, Jr."
+      person_id: "pbp-arthurlipperjr"
   crew: []
   orchestra: []
   replacements: []
@@ -501,7 +588,7 @@ sources:
 
 # Saluta
 
-*Original musical · opened 28 August 1934 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 28 August 1934 at the Imperial Theatre, New York*
 
 ## Run
 
@@ -509,11 +596,12 @@ sources:
 | --- | --- |
 | Opened | 1934-08-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-09-29 |
 | Performances | 39 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -527,6 +615,7 @@ No pre-Broadway engagement recorded.
 | "Windy" Walker | Milton Berle |
 | Betty Baxter | Thelma White |
 | Captain Sardi | L C Phillips |
+| Chief Officer; Officer; Priest; Sergeant of Police | William Hargrave |
 | Dancing Ensemble | Tina Marie Jensen |
 | Dancing Ensemble | Carnie Ellis |
 | Dancing Ensemble | Doris Farmer |
@@ -549,18 +638,24 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Ruth Carlin |
 | Elinore Bradley | Ann Barrie |
 | George Palalis | Ralph Sanford |
+| Guard; Policeman; Steward; Singing Ensemble | Cliff Whitcombe |
+| Guard; Singing Ensemble | Edwin Delbridge |
 | Henry Bradley | Dudley Clements |
 | Herself | Felicia Sorel |
 | Himself | Demetrios Vilan |
 | Moe Ginsberg | Edward J Lambert |
 | Monk | George Ortell |
+| Monk; Singing Ensemble | George Ortell |
 | Nicholo Lorenzo | Charles Chase |
 | Nina | Betty Gravier |
+| Nina; Singing Ensemble | Betty Gravier |
 | Patron | Fritz Hubert |
 | Patron | Jean Hubert |
 | Pete Fondana | William Edmunds |
+| Policeman; Singing Ensemble | Otto Simanek |
 | Priest | William Hargrave |
 | Sailors | The Maxcellas |
+| Secretary; Singing Ensemble | Dorothy Bradshaw |
 | Singing Ensemble | Virginia Vallance |
 | Singing Ensemble | Dave Bell |
 | Singing Ensemble | Albert Wellington |
@@ -576,6 +671,7 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Peggy Love |
 | Stephano Milano | Daniel Makarenko |
 | Steward | Cliff Whitcombe |
+| The Dictator | Frank Marino |
 | The Dictator | "ii" Frank Marino |
 | Tony Carello | Milton Watson |
 
@@ -585,10 +681,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Director | John L McManus |
 | composer | Frank D'Armond |
 | lyricist | Milton Berle |
 | musical director | John McManus |
@@ -597,6 +698,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Staging | Edwin Saulpaugh, Will Morrissey |
+| Choreographer | Boots McKenna |
+| Director | Frank Merlin |
 | choreographer | Boots McKenna |
 | director (book staging) | Edwin Saulpaugh |
 
@@ -604,6 +708,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | John Booth Jr. |
+| Scenic Designer | Hugh Willoughby |
 | costume designer | John Booth Jr. |
 | scenic designer | Hugh Willoughby |
 
@@ -611,6 +717,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Lipper, Jr. |
 | producer | R A Reppil |
 
 ## Stage Crew
@@ -623,7 +730,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Will Morrissey |
+| Lyrics | Milton Berle, Will Morrissey |
+| Music | Frank D'Armond |
+| Revisions | Eugene Conrad, Maurice Marks |
 
 ## Box Office
 

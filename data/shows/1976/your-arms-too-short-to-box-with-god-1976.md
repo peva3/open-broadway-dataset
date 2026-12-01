@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-12-20"
   opening: "1976-12-22"
   closing: "1978-01-01"
 counts:
-  previews: null
+  previews: 5
   performances: 429
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1976-12-22"
       end: "1978-01-01"
@@ -212,6 +212,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Sharon K Brooks"
+      person_id: "99529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Thomas Jefferson Fouse Jr."
+      person_id: "pbp-thomasjeffersonfousejr"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -236,6 +250,14 @@ people:
       role: "director"
       name: "Vinnette Carroll"
       person_id: "107510"
+    - department: "direction"
+      role: "Director"
+      name: "Vinnette Carroll"
+      person_id: "107510"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Talley Beatty"
+      person_id: "102963"
     - department: "design"
       role: "lighting designer"
       name: "Gilbert V. Hemsley Jr."
@@ -244,15 +266,39 @@ people:
       role: "scenic designer"
       name: "William Schroder"
       person_id: "111466"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Schroder"
+      person_id: "111466"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Schroder"
+      person_id: "111466"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
   producers:
     - role: "producer"
       name: "Frankie Hewitt"
       person_id: "36134"
+    - role: "Producer"
+      name: "Frankie Hewitt"
+      person_id: "36134"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
     - role: "production stage manager"
       name: "Haig Shepherd"
       person_id: "42848"
     - role: "stage manager"
+      name: "Robert Charles"
+      person_id: "93870"
+    - role: "Production Stage Manager"
+      name: "Haig Shepherd"
+      person_id: "42848"
+    - role: "Stage Manager"
       name: "Robert Charles"
       person_id: "93870"
   orchestra:
@@ -283,6 +329,34 @@ people:
     - instrument: "guitar"
       performer: "Van J Gibbs"
       person_id: "106676"
+      chair: null
+    - instrument: "Bass"
+      performer: "Thomas Michael Stevens"
+      person_id: "104657"
+      chair: null
+    - instrument: "Drums"
+      performer: "Howard Grate"
+      person_id: "47419"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Van J Gibbs"
+      person_id: "106676"
+      chair: null
+    - instrument: "Horns"
+      performer: "Bob Fortunato"
+      person_id: "11991"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Denzil A. Miller, Jr."
+      person_id: "pbp-denzilamillerjr"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Howard Hirsch"
+      person_id: "47432"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Pat Perrone"
+      person_id: "86852"
       chair: null
   replacements: []
 box_office:
@@ -377,7 +451,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -403,7 +476,7 @@ sources:
 
 # Your Arms Too Short to Box With God
 
-*Original musical · opened 22 December 1976 at the Lyceum Theatre (Broadway), New York*
+*Original musical · opened 22 December 1976 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -415,12 +488,13 @@ A 1980 revival was the Broadway debut of star Jennifer Holliday, then billed as 
 | Field | Value |
 | --- | --- |
 | Opened | 1976-12-22 |
-| Previewed from | — |
+| Previewed from | 1976-12-20 |
+| Previews | 5 |
 | Closed | 1978-01-01 |
 | Performances | 429 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -454,7 +528,9 @@ No pre-Broadway engagement recorded.
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Salome Bey |
 | Performer | Sharon Brooks |
+| Performer | Sharon K Brooks |
 | Performer | Sheila Ellis |
+| Performer | Thomas Jefferson Fouse Jr. |
 | Swing Dancer | Thelma Drayton |
 | Swing Dancer | Ralph Farrington |
 
@@ -463,6 +539,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -476,6 +556,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Talley Beatty |
+| Director | Vinnette Carroll |
 | choreographer | Talley Beatty |
 | director | Vinnette Carroll |
 
@@ -483,6 +565,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Schroder |
+| Lighting Design | Gilbert V. Hemsley Jr. |
+| Scenic Design | William Schroder |
 | lighting designer | Gilbert V. Hemsley Jr. |
 | scenic designer | William Schroder |
 
@@ -490,6 +575,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Anne Obert Weinberg, Henry Luhrman Associates, Terry M. Lilly |
+| Producer | Frankie Hewitt, The Shubert Organization |
 | press representative | Anne Obert Weinberg |
 | producer | Frankie Hewitt |
 
@@ -497,6 +584,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Haig Shepherd |
+| Stage Manager | Robert Charles |
 | production stage manager | Haig Shepherd |
 | stage manager | Robert Charles |
 
@@ -504,6 +593,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Thomas Michael Stevens |
+| Drums | Howard Grate |
+| Guitar | Van J Gibbs |
+| Horns | Bob Fortunato |
+| Keyboards | Denzil A. Miller, Jr. |
+| Percussion | Howard Hirsch |
+| Reeds | Pat Perrone |
 | bass | Thomas Michael Stevens |
 | drums | Howard Grate |
 | guitar | Van J Gibbs |
@@ -516,6 +612,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Micki Grant |
+| Additional Music | Micki Grant |
+| Book | Vinnette Carroll |
+| Conceived from the Gospel of St. Matthew | Vinnette Carroll |
+| Lyrics | Alex Bradford |
+| Music | Alex Bradford |
 | bookwriter | Vinnette Carroll |
 
 ## Box Office
@@ -545,7 +647,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.

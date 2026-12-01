@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2012-10-23"
   opening: "2012-11-14"
   closing: "2012-11-18"
 counts:
-  previews: null
+  previews: 24
   performances: 7
   intermissions: 0
 runtime_minutes: null
@@ -72,14 +72,100 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mandrew"
+      performer: "Cheyenne Jackson"
+      person_id: "17582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peeps"
+      performer: "Ari Graynor"
+      person_id: "6512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lee"
+      performer: "Daniel Breaker"
+      person_id: "20869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sundown LeMay"
+      performer: "Jenni Barber"
+      person_id: "54427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sara"
+      performer: "Alicia Silverstone"
+      person_id: "3541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chuck Wood"
+      performer: "Henry Winkler"
+      person_id: "46463"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mandrew; Lee"
+      performer: "Mark Junek"
+      person_id: "pbp-markjunek"
+      covers: null
+      start: null
+      end: null
+    - character: "Peeps; Sundown LeMay"
+      performer: "Ariana Shore"
+      person_id: "pbp-arianashore"
+      covers: null
+      start: null
+      end: null
+    - character: "Sara; Sundown LeMay"
+      performer: "Kaily Smith"
+      person_id: "pbp-kailysmith"
+      covers: null
+      start: null
+      end: null
+    - character: "Chuck Wood"
+      performer: "William Hill"
+      person_id: "pbp-williamhill"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Julian Fleisher"
+      person_id: "pbp-julianfleisher"
     - department: "direction"
       role: "director"
       name: "Evan Cabnet"
       person_id: "32698"
+    - department: "direction"
+      role: "Director"
+      name: "Evan Cabnet"
+      person_id: "32698"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Lee Kasper"
+      person_id: "pbp-leekasper"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Ron Piretti"
+      person_id: "95673"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Cindy Tolan"
+      person_id: "18270"
     - department: "design"
       role: "associate scenic designer"
       name: "Aimee B Dombo"
@@ -100,6 +186,58 @@ people:
       role: "sound designer"
       name: "Nevin Steinberg"
       person_id: "84483"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jessica Wegener Shay"
+      person_id: "55212"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Design"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Projection Design"
+      name: "Richard DiBella"
+      person_id: "pbp-richarddibella"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Prosthetics/Make-Up Designer"
+      name: "Adam Bailey"
+      person_id: "754"
+    - department: "design"
+      role: "Make-Up Designer"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Aimee B Dombo"
+      person_id: "1486"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jake DeGroot"
+      person_id: "51086"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Wilburn Bonnell"
+      person_id: "109849"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "David Thomas"
+      person_id: "pbp-davidthomas"
   producers:
     - role: "associate producer"
       name: "Josh Fielder"
@@ -107,7 +245,67 @@ people:
     - role: "producer"
       name: "Richard Vague"
       person_id: "93216"
-  crew: []
+    - role: "Producer"
+      name: "Robyn Goodman"
+      person_id: "pbp-robyngoodman"
+    - role: "Producer"
+      name: "Amanda Lipitz"
+      person_id: "pbp-amandalipitz"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Cynthia Stroum"
+      person_id: "pbp-cynthiastroum"
+    - role: "Producer"
+      name: "Playing Pretend Productions"
+      person_id: "pbp-playingpretendproductions"
+    - role: "Producer"
+      name: "Kevin Kinsella"
+      person_id: "pbp-kevinkinsella"
+    - role: "Producer"
+      name: "Bruce Bendell"
+      person_id: "pbp-brucebendell"
+    - role: "Producer"
+      name: "Scott Prisand"
+      person_id: "pbp-scottprisand"
+    - role: "Producer"
+      name: "Morris Berchard"
+      person_id: "pbp-morrisberchard"
+    - role: "Producer"
+      name: "Richard Vague"
+      person_id: "93216"
+    - role: "Producer"
+      name: "Karen Segal"
+      person_id: "pbp-karensegal"
+    - role: "Producer"
+      name: "Russell J. Notides"
+      person_id: "pbp-russelljnotides"
+    - role: "Producer"
+      name: "Burnt Umber Productions"
+      person_id: "13526"
+    - role: "Producer"
+      name: "Rebecca Gold"
+      person_id: "91869"
+    - role: "Producer"
+      name: "Debra Buslik"
+      person_id: "pbp-debrabuslik"
+    - role: "Producer"
+      name: "Jamie Bendell"
+      person_id: "pbp-jamiebendell"
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Associate Producer"
+      name: "Josh Fiedler"
+      person_id: "pbp-joshfiedler"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Charles M. Turner III"
+      person_id: "16671"
+    - role: "Stage Manager"
+      name: "Matt Schreiber"
+      person_id: "76626"
   orchestra: []
   replacements: []
 box_office:
@@ -158,13 +356,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -199,7 +393,8 @@ The Performers is a comedy play written by David West Read and directed by Evan 
 | Field | Value |
 | --- | --- |
 | Opened | 2012-11-14 |
-| Previewed from | — |
+| Previewed from | 2012-10-23 |
+| Previews | 24 |
 | Closed | 2012-11-18 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -215,33 +410,67 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Chuck Wood | Henry Winkler |
+| Lee | Daniel Breaker |
+| Mandrew | Cheyenne Jackson |
+| Peeps | Ari Graynor |
 | Performer | Cheyenne Jackson |
 | Performer | Daniel Breaker |
 | Performer | Alicia Silverstone |
 | Performer | Henry Winkler |
 | Performer | Jenni Barber |
 | Performer | Ari Graynor |
+| Sara | Alicia Silverstone |
+| Sundown LeMay | Jenni Barber |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chuck Wood | William Hill | Understudy/Swing |
+| Mandrew; Lee | Mark Junek | Understudy/Swing |
+| Peeps; Sundown LeMay | Ariana Shore | Understudy/Swing |
+| Sara; Sundown LeMay | Kaily Smith | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Julian Fleisher |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Lee Kasper |
+| Casting Director | Cindy Tolan |
+| Director | Evan Cabnet |
+| Fight Director | Ron Piretti |
 | director | Evan Cabnet |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Wilburn Bonnell |
+| Assistant Sound Designer | David Thomas |
+| Associate Costume Designer | Sarah Laux |
+| Associate Lighting Designer | Jake DeGroot |
+| Associate Scenic Designer | Aimee B Dombo |
+| Associate Sound Designer | Jason Crystal |
+| Costume Design | Jessica Wegener Shay |
+| Hair and Wig Design | Charles G LaPointe |
+| Lighting Design | Jeff Croiter |
+| Make-Up Designer | Ashley Ryan |
+| Projection Design | Richard DiBella |
+| Prosthetics/Make-Up Designer | Adam Bailey |
+| Sound Design | Nevin Steinberg |
 | associate scenic designer | Aimee B Dombo |
 | costume designer | Jessica Wegener Shay |
 | lighting designer | Jeff Croiter |
@@ -252,12 +481,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Josh Fiedler |
+| Company Manager | Elizabeth M Talmadge |
+| General Press Representative | Sam+Rudy+Media+Relations |
+| Marketing | DTE Agency |
+| Online Marketing | Situation Interactive |
+| Press Representative | Bill Coyle, Sam Rudy, Shane Marshall Brown |
+| Producer | Amanda Lipitz, Bruce Bendell, Burnt Umber Productions, Cynthia Stroum, Debra Buslik, Jamie Bendell, Karen Segal, Kevin Kinsella, Kevin McCollum, Morris Berchard, Playing Pretend Productions, Rebecca Gold, Richard Vague, Robyn Goodman, Russell J. Notides, Scott M. Delman, Scott Prisand |
 | associate producer | Josh Fielder |
 | producer | Richard Vague |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Charles M. Turner III |
+| Stage Manager | Matt Schreiber |
 
 ## Orchestra
 
@@ -267,6 +507,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Executive Consultant | Emanuel Azenberg |
+| General Management | Aged in Wood, Lizbeth Cone, Stephen Kocis |
+| Originally Commissioned by | South Coast Repertory |
+| Playwright | David West Read |
+| Production Management | Brian Lynch, Chris Kluth, Theatretech, Inc. |
+| Production Photography | Carol Rosegg |
+| Set Design | Anna Louizos |
 | playwright | David West Read |
 
 ## Box Office
@@ -300,15 +547,10 @@ The Performers is a romantic comedy set during the Adult Film Awards in Las Vega
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

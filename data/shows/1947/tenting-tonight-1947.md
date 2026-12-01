@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1947-04-02"
       end: "1947-05-10"
@@ -150,6 +150,10 @@ people:
       role: "director"
       name: "Hudson Faussett"
       person_id: "47621"
+    - department: "direction"
+      role: "Director"
+      name: "Hudson Faussett"
+      person_id: "47621"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
@@ -158,8 +162,19 @@ people:
       role: "costume designer"
       name: "Robert Moore"
       person_id: "94564"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Moore"
+      person_id: "94564"
   producers:
     - role: "producer"
+      name: "Saul Fischbein"
+      person_id: "98866"
+    - role: "Producer"
       name: "Saul Fischbein"
       person_id: "98866"
   crew: []
@@ -219,7 +234,7 @@ sources:
 
 # Tenting Tonight
 
-*Original play · opened 02 April 1947 at the Booth Theatre (Broadway), New York*
+*Original play · opened 02 April 1947 at the Booth Theatre, New York*
 
 ## Run
 
@@ -227,11 +242,12 @@ sources:
 | --- | --- |
 | Opened | 1947-04-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-05-10 |
 | Performances | 46 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -265,6 +281,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -273,12 +293,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hudson Faussett |
 | director | Hudson Faussett |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Moore |
+| Scenic Design | John Root |
 | costume designer | Robert Moore |
 | scenic designer | John Root |
 
@@ -286,6 +309,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Saul Fischbein |
 | producer | Saul Fischbein |
 
 ## Stage Crew
@@ -300,6 +324,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank Gould |
 | playwright | Frank Gould |
 
 ## Box Office

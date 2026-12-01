@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-10-06"
-  closing: null
+  closing: "1927-10-22"
 counts:
   previews: null
   performances: 20
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1927-10-06"
-      end: null
+      end: "1927-10-22"
       note: null
   pre_broadway:
     flagged: false
@@ -702,6 +702,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Anita Gordon"
+      person_id: "5118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tango Dancer"
+      performer: "Neville"
+      person_id: "pbp-neville"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patricia O’Connell"
+      person_id: "87078"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -722,6 +743,14 @@ people:
       role: "orchestrator"
       name: "Emil Gerstenberger"
       person_id: "30584"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charles Prince"
+      person_id: "16856"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Emil Gerstenberger"
+      person_id: "30584"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -730,6 +759,18 @@ people:
       role: "director (staging)"
       name: "Sam Forrest"
       person_id: "98082"
+    - department: "direction"
+      role: "Staging"
+      name: "Sam Forrest"
+      person_id: "98082"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dave Bennett"
+      person_id: "21388"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
     - department: "design"
       role: "costume designer"
       name: "Charles LeMaire"
@@ -738,8 +779,15 @@ people:
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
   producers:
     - role: "producer"
+      name: "Alfred E Aarons"
+      person_id: "2924"
+    - role: "Producer"
       name: "Alfred E Aarons"
       person_id: "2924"
   crew: []
@@ -778,7 +826,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -800,7 +847,7 @@ sources:
 
 # My Princess
 
-*Original musical · opened 06 October 1927 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 06 October 1927 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -808,12 +855,13 @@ sources:
 | --- | --- |
 | Opened | 1927-10-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-10-22 |
 | Performances | 20 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -874,6 +922,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jack Irwin |
 | Ensemble | Anita Furman |
 | Ensemble | Anita Gordon |
+| Ensemble | Anita Gordon |
 | Ensemble | Jane Alden |
 | Ensemble | Jean Spiro |
 | Ensemble | Jeanette Creagan |
@@ -892,6 +941,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Olga Marie |
 | Ensemble | Olivia Martin |
 | Ensemble | Patricia O'Connell |
+| Ensemble | Patricia O’Connell |
 | Ensemble | Paulette Winston |
 | Ensemble | Peggy Driscoll |
 | Ensemble | Peggy Gallimore |
@@ -918,6 +968,7 @@ No pre-Broadway engagement recorded.
 | Street Singer | Frank Pandolphi |
 | Tango Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Tango Dancer | Amerique |
+| Tango Dancer | Neville |
 | The Ambassador | Luis Alberni |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -926,10 +977,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Emil Gerstenberger |
+| Musical Director | Charles Prince |
 | bookwriter/lyricist | "i" Dorothy Donnelly |
 | lyricist | Dorothy Donnelly |
 | musical director | Charles Prince |
@@ -939,6 +996,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Albertina Rasch, Dave Bennett |
+| Staging | Sam Forrest |
 | choreographer | Albertina Rasch |
 | director (staging) | Sam Forrest |
 
@@ -946,6 +1005,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | P Dodd Ackerman |
 | costume designer | Charles LeMaire |
 | scenic designer | P Dodd Ackerman |
 
@@ -953,6 +1013,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Alfred E Aarons |
 | producer | Alfred E Aarons |
 
 ## Stage Crew
@@ -965,7 +1026,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Dorothy Donnelly |
+| From A Play | Dorothy Donnelly, Edward Sheldon |
+| Lyrics | Dorothy Donnelly |
+| Music | Sigmund Romberg |
 
 ## Box Office
 
@@ -985,7 +1051,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

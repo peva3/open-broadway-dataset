@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-01-24"
-  closing: null
+  closing: "1929-02-01"
 counts:
   previews: null
   performances: 12
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1929-01-24"
-      end: null
+      end: "1929-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marcus; Peter"
+      performer: "Doan Borup"
+      person_id: "23682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caiphas; Simon Ish Kerioth"
+      performer: "William Courtleigh"
+      person_id: "110434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Akiba; Matthew"
+      performer: "Charles Halton"
+      person_id: "16434"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,8 +178,18 @@ people:
       role: "director (staging)"
       name: "Richard Boleslavsky"
       person_id: "92538"
+    - department: "direction"
+      role: "Staging"
+      name: "Richard Boleslavsky"
+      person_id: "92538"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew: []
@@ -196,7 +227,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -236,12 +266,13 @@ Brooks Atkinson stated in his review in The New York Times, that it was "such a 
 | --- | --- |
 | Opened | 1929-01-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-02-01 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -252,8 +283,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Priest of the Guard | Joseph Redalieu |
+| Akiba; Matthew | Charles Halton |
 | Andrew | Harold Moffet |
 | Caiphas | William Courtleigh |
+| Caiphas; Simon Ish Kerioth | William Courtleigh |
 | First Priest | John O'Meara |
 | Flavius | Charles Henderson |
 | Fourth Priest | Ralph Thomas |
@@ -261,6 +294,7 @@ No pre-Broadway engagement recorded.
 | John | William Challee |
 | Joseph of Arimathea | Robert Barrat |
 | Judas | Basil Rathbone |
+| Marcus; Peter | Doan Borup |
 | Matthew | Charles Halton |
 | Naomi | Dorothy Cumming |
 | Peter | Doan Borup |
@@ -275,6 +309,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -283,6 +321,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Richard Boleslavsky |
 | director (staging) | Richard Boleslavsky |
 
 ## Design
@@ -293,6 +332,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman, William A Brady |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -307,6 +347,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Basil Rathbone, Walter Ferris |
 | playwright | Basil Rathbone |
 
 ## Box Office
@@ -327,7 +368,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

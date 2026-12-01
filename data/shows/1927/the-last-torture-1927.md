@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-01-12"
-  closing: null
+  closing: "1927-01-31"
 counts:
   previews: null
   performances: 0
@@ -22,7 +22,7 @@ venues:
     - name: "Grove Theatre"
       city: "New York"
       start: "1927-01-12"
-      end: null
+      end: "1927-01-31"
       note: null
   pre_broadway:
     flagged: false
@@ -36,6 +36,9 @@ people:
   creative: []
   producers:
     - role: "producer"
+      name: "American Grand Guignol"
+      person_id: "4295"
+    - role: "Producer"
       name: "American Grand Guignol"
       person_id: "4295"
   crew: []
@@ -75,7 +78,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -106,12 +108,13 @@ sources:
 | --- | --- |
 | Opened | 1927-01-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-01-31 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Grove Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -124,6 +127,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -141,6 +148,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | American Grand Guignol |
 | producer | American Grand Guignol |
 
 ## Stage Crew
@@ -155,6 +163,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Georges Renavent |
+| Writer | Jean Bideau |
 | playwright | Jean Bideau |
 
 ## Box Office
@@ -175,7 +185,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

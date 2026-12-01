@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-09-19"
   opening: "1974-09-23"
   closing: "1975-01-04"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1974-09-23"
       end: "1975-01-04"
@@ -268,7 +268,136 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Cigar; Kringelein; Uncle Jocko"
+      performer: "John C Becher"
+      person_id: "57013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boston; Bougeron-Cochon"
+      performer: "Serhij Bohdan"
+      person_id: "99322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarence (and his classic clarinet); Newsboy"
+      performer: "Craig Brown"
+      person_id: "19955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Balloon Girl"
+      performer: "Donna Marie Asbury"
+      person_id: "pbp-donnamarieasbury"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chowsie"
+      performer: "Peewee"
+      person_id: "pbp-peewee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George; Mr. Goldstone"
+      performer: "Don Potter"
+      person_id: "24074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hollywood Blonde; Waitress"
+      performer: "Patricia Richardson"
+      person_id: "87099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phil; Pop"
+      performer: "Ed Riley"
+      person_id: "26624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mazeppa; Miss Cratchitt"
+      performer: "Gloria Rossi"
+      person_id: "41130"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Rose"
+      performer: "Mary Louise Wilson"
+      person_id: "76021"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Cratchitt"
+      performer: "Sally Cooke"
+      person_id: "97908"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby June; Baby Louise"
+      performer: "Donna Marie Asbury"
+      person_id: "pbp-donnamarieasbury"
+      covers: null
+      start: null
+      end: null
+    - character: "Tulsa"
+      performer: "Steven Gelfer"
+      person_id: "101649"
+      covers: null
+      start: null
+      end: null
+    - character: "June"
+      performer: "Jan Neuberger"
+      person_id: "52423"
+      covers: null
+      start: null
+      end: null
+    - character: "Pop; Uncle Jocko; Weber"
+      performer: "Don Potter"
+      person_id: "24074"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise"
+      performer: "Patricia Richardson"
+      person_id: "87099"
+      covers: null
+      start: null
+      end: null
+    - character: "Cigar; Herbie"
+      performer: "Ed Riley"
+      person_id: "26624"
+      covers: null
+      start: null
+      end: null
+    - character: "Kringelein; Mr. Goldstone"
+      performer: "Charles Rule"
+      person_id: "16922"
+      covers: null
+      start: null
+      end: null
+    - character: "George"
+      performer: "Richard J Sabellico"
+      person_id: "92846"
+      covers: null
+      start: null
+      end: null
+    - character: "Electra; Mazeppa; Tessie Tura"
+      performer: "Bonnie Walker"
+      person_id: "12453"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -292,6 +421,18 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Ginzler"
+      person_id: "94155"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -304,6 +445,22 @@ people:
       role: "choreographer (recreation)"
       name: "\"i\" Robert Tucker"
       person_id: "94910"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "direction"
+      role: "Original Broadway Director"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Original Choreography"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Choreography Reproduction"
+      name: "Robert Tucker"
+      person_id: "94909"
     - department: "design"
       role: "poster designer"
       name: "Hilary Knight"
@@ -324,10 +481,42 @@ people:
       role: "lighting designer"
       name: "Robert Randolph"
       person_id: "94704"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Miss Lansbury's Hair Styles"
+      name: "Vincent Prestia"
+      person_id: "107458"
   producers:
     - role: "producer"
       name: "Edgar Lansbury"
       person_id: "26920"
+    - role: "Producer"
+      name: "Barry M Brown"
+      person_id: "8562"
+    - role: "Producer"
+      name: "Edgar Lansbury"
+      person_id: "26920"
+    - role: "Producer"
+      name: "Fritz Holt"
+      person_id: "37199"
+    - role: "Producer"
+      name: "Joseph Beruh"
+      person_id: "59423"
   crew:
     - role: "production stage manager"
       name: "Kathleen A Sullivan"
@@ -336,6 +525,15 @@ people:
       name: "Moose Peting"
       person_id: "81770"
     - role: "assistant stage manager"
+      name: "Serhij Bohdan"
+      person_id: "99322"
+    - role: "Production Stage Manager"
+      name: "Kathleen A Sullivan"
+      person_id: "62431"
+    - role: "Stage Manager"
+      name: "Moose Peting"
+      person_id: "81770"
+    - role: "Assistant Stage Manager"
       name: "Serhij Bohdan"
       person_id: "99322"
   orchestra: []
@@ -414,11 +612,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -443,7 +639,7 @@ sources:
 
 # Gypsy
 
-*Revival musical · opened 23 September 1974 at the Winter Garden Theatre (Broadway), New York*
+*Revival musical · opened 23 September 1974 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -456,12 +652,13 @@ It is frequently considered one of the crowning achievements of the mid-twentiet
 | Field | Value |
 | --- | --- |
 | Opened | 1974-09-23 |
-| Previewed from | — |
+| Previewed from | 1974-09-19 |
+| Previews | unknown |
 | Closed | 1975-01-04 |
 | Performances | 120 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -476,11 +673,17 @@ No pre-Broadway engagement recorded.
 | Baby June | Bonnie Langford |
 | Baby Louise | Lisa Peluso |
 | Balloon Girl | Donna Elio |
+| Balloon Girl | Donna Marie Asbury |
+| Boston; Bougeron-Cochon | Serhij Bohdan |
 | Bougeron-Cochon | Serhij Bohdan |
 | Chowsie | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Chowsie | Peewee |
 | Cigar | John C Becher |
+| Cigar; Kringelein; Uncle Jocko | John C Becher |
+| Clarence (and his classic clarinet); Newsboy | Craig Brown |
 | Electra | Sally Cooke |
 | George | Don Potter |
+| George; Mr. Goldstone | Don Potter |
 | Gigolo | Edith Ann |
 | Herbie | Rex Robbins |
 | Hollywood Blonde | Jan Neuberger |
@@ -488,11 +691,13 @@ No pre-Broadway engagement recorded.
 | Hollywood Blonde | Marilyn Olson |
 | Hollywood Blonde | Pat Cody |
 | Hollywood Blonde | Patricia Richardson |
+| Hollywood Blonde; Waitress | Patricia Richardson |
 | June | Maureen Moore |
 | L.A. | David Lawson |
 | Little Rock | Jay Smith |
 | Louise | Zan Charisse |
 | Maid | Bonnie Walker |
+| Mazeppa; Miss Cratchitt | Gloria Rossi |
 | Miss Cratchitt | Gloria Rossi |
 | Newsboy | Craig Brown |
 | Newsboy | Anthony Marciona |
@@ -500,6 +705,7 @@ No pre-Broadway engagement recorded.
 | Newsboy | Sean Rule |
 | Pastey | Richard J Sabellico |
 | Phil | Ed Riley |
+| Phil; Pop | Ed Riley |
 | Rose | Angela Lansbury |
 | San Diego | Dennis Karr |
 | Tessie Tura | Mary Louise Wilson |
@@ -511,12 +717,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baby June; Baby Louise | Donna Marie Asbury | Understudy/Swing |
+| Cigar; Herbie | Ed Riley | Understudy/Swing |
+| Electra; Mazeppa; Tessie Tura | Bonnie Walker | Understudy/Swing |
+| George | Richard J Sabellico | Understudy/Swing |
+| June | Jan Neuberger | Understudy/Swing |
+| Kringelein; Mr. Goldstone | Charles Rule | Understudy/Swing |
+| Louise | Patricia Richardson | Understudy/Swing |
+| Miss Cratchitt | Sally Cooke | Understudy/Swing |
+| Pop; Uncle Jocko; Weber | Don Potter | Understudy/Swing |
+| Rose | Mary Louise Wilson | Understudy/Swing |
+| Tulsa | Steven Gelfer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Robert Ginzler, Sid Ramin |
+| Musical Director | Milton Rosenstock |
 | composer | Jule Styne |
 | dance music arranger | John Kander |
 | lyricist | Stephen Sondheim |
@@ -527,6 +751,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography Reproduction | Robert Tucker |
+| Director | Arthur Laurents |
+| Original Broadway Director | Jerome Robbins |
+| Original Choreography | Jerome Robbins |
 | choreographer | Jerome Robbins |
 | choreographer (recreation) | "i" Robert Tucker |
 | director | Arthur Laurents |
@@ -535,6 +763,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Lighting Design | Robert Randolph |
+| Miss Lansbury's Hair Styles | Vincent Prestia |
+| Scenic Design | Robert Randolph |
+| Sound Design | Jack Mann |
 | costume designer | Raoul Pène+Du+Bois |
 | costume designer (additional) | "ii" Robert Mackintosh |
 | lighting designer | Robert Randolph |
@@ -545,6 +778,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Casting | Amos Abrams |
+| Company Manager | Charles Willard |
+| General Manager | Marvin A Krauss |
+| General Press Representative | The Merlin Group, Ltd. |
+| Producer | Barry M Brown, Edgar Lansbury, Fritz Holt, Joseph Beruh |
 | advertising | Matthew Serino |
 | company manager | Charles Willard |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -555,6 +794,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Serhij Bohdan |
+| Production Stage Manager | Kathleen A Sullivan |
+| Stage Manager | Moose Peting |
 | assistant stage manager | Serhij Bohdan |
 | production stage manager | Kathleen A Sullivan |
 | stage manager | Moose Peting |
@@ -567,6 +809,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Arthur Laurents |
+| Dance Arrangements | John Kander |
+| Dance Captain | Bonnie Walker |
+| Lyrics | Stephen Sondheim |
+| Miss Lansbury's costumes designed | Robert Mackintosh |
+| Music | Jule Styne |
+| Musical Coordinator | Earl Shendell |
+| Photographer | Martha Swope |
+| Poster Design | Hilary Knight |
+| Suggested By The Memoirs | Gypsy Rose Lee |
 | assistant to mr. du bois | David Toser |
 | assistant to mr. laurents | Robert W Pitman |
 | associate to barry m. brown and fritz holt | Amos Abrams |
@@ -609,14 +861,13 @@ On the last day of the booking, the star stripper in the burlesque show is arres
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

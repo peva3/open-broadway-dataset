@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1948-02-24"
       end: "1948-03-06"
@@ -79,6 +79,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miss Julia Tesman"
+      performer: "Marion Evensen"
+      person_id: "74039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hedda Tesman"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -91,10 +105,24 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
       name: "Louis J Singer"
       person_id: "69132"
+    - role: "Producer"
+      name: "Louis J Singer"
+      person_id: "69132"
+    - role: "Producer"
+      name: "American Repertory Theater"
+      person_id: "pbp-americanrepertorytheater"
   crew: []
   orchestra: []
   replacements: []
@@ -155,7 +183,7 @@ sources:
 
 # Hedda Gabler
 
-*Revival play · opened 24 February 1948 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 24 February 1948 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -169,11 +197,12 @@ Hedda's married name is Hedda Tesman; Gabler is her maiden name. On the subject 
 | --- | --- |
 | Opened | 1948-02-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-03-06 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -188,7 +217,9 @@ No pre-Broadway engagement recorded.
 | Eilert Lovborg | Efrem Zimbalist Jr. |
 | George Tesman | Robert Emhardt |
 | Hedda Tesman | Eva Le Gallienne |
+| Hedda Tesman | Eva LeGallienne |
 | Judge Brack | Herbert Berghof |
+| Miss Julia Tesman | Marion Evensen |
 | Miss Julia Tesman | Marion Evenson |
 | Thea Elvsted | Emily McNair |
 
@@ -197,6 +228,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -210,6 +245,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Scenic Design | Watson Barratt |
 | costume designer | Helene Pons |
 | scenic designer | Watson Barratt |
 
@@ -217,6 +254,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | American Repertory Theater, Louis J Singer |
 | producer | Louis J Singer |
 
 ## Stage Crew
@@ -231,6 +269,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Margaret Webster |
+| Translation | Eva LeGallienne |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 | production supervisor | Margaret Webster |
 

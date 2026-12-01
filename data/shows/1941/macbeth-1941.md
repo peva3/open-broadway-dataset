@@ -323,6 +323,7 @@ sources:
 | --- | --- |
 | Opened | 1941-11-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-02-28 |
 | Performances | 131 |
 | Intermissions | 0 |
@@ -372,6 +373,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-09-30"
   opening: "2002-10-24"
   closing: "2005-12-11"
 counts:
@@ -226,10 +226,248 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Desmond Richardson"
+      person_id: "23187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ian Carney"
+      person_id: "pbp-iancarney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Lemenager"
+      person_id: "83527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant O'Leary/Drill Sergeant"
+      performer: "Scott Wise"
+      person_id: "99089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kurt Froman"
+      person_id: "64215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Piano/Lead Vocals"
+      performer: "Michael Cavanaugh"
+      person_id: "78528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Darren Holden"
+      person_id: "21325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony [at certain performances]; Ensemble"
+      performer: "David Gomez"
+      person_id: "21780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stuart Capps"
+      person_id: "101815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brenda [at certain performances]; Ensemble"
+      performer: "Holly Ireland"
+      person_id: "pbp-hollyireland"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Oriada Islami"
+      person_id: "pbp-oriadaislami"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Karine Plantadit"
+      person_id: "61873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie [at certain performances]"
+      performer: "William Marrie"
+      person_id: "111126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ron Todorowski"
+      person_id: "95701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rasta Thomas"
+      person_id: "pbp-rastathomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ted Banfalvi"
+      person_id: "pbp-tedbanfalvi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judy [at certain performances]"
+      performer: "Dana Stackpole"
+      person_id: "20816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Meg Paul"
+      person_id: "77946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mabel Modrono"
+      person_id: "pbp-mabelmodrono"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Piano/Lead Vocals [at certain performances]"
+      performer: "Wade Preston"
+      person_id: "108755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Karine Plantadit"
+      person_id: "61873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ron DeJesus"
+      person_id: "pbp-rondejesus"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "keyboard / alternate piano"
       performer: "Wade Preston"
       person_id: "108755"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Eddie"
+      performer: "Andrew Allagree"
+      person_id: "4636"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Aliane Baquerot"
+      person_id: "3115"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Laurie Kanyok"
+      person_id: "65192"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Eddie"
+      performer: "William Marrie"
+      person_id: "111126"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Judy"
+      performer: "Meg Paul"
+      person_id: "77946"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Eddie"
+      performer: "Lawrence Rabson"
+      person_id: "65369"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Judy"
+      performer: "Dana Stackpole"
+      person_id: "20816"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Sergeant O'Leary/Drill Sergeant"
+      performer: "John J Todd"
+      person_id: "57820"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony"
+      performer: "Ron DeJesus"
+      person_id: "pbp-rondejesus"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony"
+      performer: "David Gomez"
+      person_id: "21780"
+      covers: null
+      start: null
+      end: null
+    - character: "Brenda"
+      performer: "Karine Plantadit"
+      person_id: "61873"
+      covers: null
+      start: null
+      end: null
+    - character: "Brenda"
+      performer: "Holly Ireland"
+      person_id: "pbp-hollyireland"
+      covers: null
+      start: null
+      end: null
+    - character: "James"
+      performer: "Scott Fowler"
+      person_id: "98974"
+      covers: null
+      start: null
+      end: null
+    - character: "James"
+      performer: "Alexander Brady"
+      person_id: "2585"
       covers: null
       start: null
       end: null
@@ -248,6 +486,18 @@ people:
       role: "orchestrator (additional orchestrations)"
       name: "Stuart Malina"
       person_id: "101850"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Billy Joel"
+      person_id: "11548"
+    - department: "music"
+      role: "Additional Musical Arrangements and Orchestrations"
+      name: "Stuart Malina"
+      person_id: "101850"
+    - department: "music"
+      role: "Assistant Musical Supervisor"
+      name: "David Rosenthal"
+      person_id: "22214"
     - department: "direction"
       role: "assistant choreographer"
       name: "Scott Wise"
@@ -256,6 +506,22 @@ people:
       role: "director"
       name: "Twyla Tharp"
       person_id: "106328"
+    - department: "direction"
+      role: "Director"
+      name: "Twyla Tharp"
+      person_id: "106328"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Twyla Tharp"
+      person_id: "106328"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Scott Wise"
+      person_id: "99089"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Scott Wise"
+      person_id: "99089"
     - department: "design"
       role: "sound designer"
       name: "Brian Ruggles"
@@ -308,10 +574,112 @@ people:
       role: "costume designer"
       name: "Suzy Benzinger"
       person_id: "102414"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Suzy Benzinger"
+      person_id: "102414"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ruggles"
+      person_id: "12941"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "MAC Cosmetics"
+      person_id: "70888"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Patrick Eichler"
+      person_id: "87172"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "David Swayze"
+      person_id: "pbp-davidswayze"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Rory Powers"
+      person_id: "95897"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Associate Lighting Designer/Automated Lighting"
+      name: "Aland Henderson"
+      person_id: "1974"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Amy Solomon"
+      person_id: "4438"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Emily Beck"
+      person_id: "30667"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Michelle Habeck"
+      person_id: "79423"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Thomas Hague"
+      person_id: "pbp-thomashague"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Keith Parham"
+      person_id: "63009"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Janet Smith"
+      person_id: "52948"
   producers:
     - role: "producer"
       name: "James L Nederlander"
       person_id: "51770"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Hal Luftig"
+      person_id: "42913"
+    - role: "Producer"
+      name: "Scott Nederlander"
+      person_id: "99031"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Executive Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
   crew:
     - role: "assistant stage manager"
       name: "Gregory Victor"
@@ -322,6 +690,15 @@ people:
     - role: "production stage manager"
       name: "Tom Bartlett"
       person_id: "105289"
+    - role: "Production Stage Manager"
+      name: "Thomas A Bartlett"
+      person_id: "104319"
+    - role: "Stage Manager"
+      name: "Kim Vernace"
+      person_id: "63829"
+    - role: "Assistant Stage Manager"
+      name: "Gregory Victor"
+      person_id: "42015"
   orchestra:
     - instrument: "trumpet"
       performer: "Barry Danielian"
@@ -351,7 +728,195 @@ people:
       performer: "Michael Cavanaugh"
       person_id: "78528"
       chair: null
-  replacements: []
+    - instrument: "Bass/Back-up Vocals"
+      performer: "Greg Smith"
+      person_id: "41911"
+      chair: null
+    - instrument: "Classical Piano Performance"
+      performer: "Stuart Malina"
+      person_id: "101850"
+      chair: null
+    - instrument: "Drums"
+      performer: "Chuck Bürgi"
+      person_id: "18205"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Dennis Delgaudio"
+      person_id: "23025"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Wade Preston"
+      person_id: "108755"
+      chair: null
+    - instrument: "Lead Sax/Percussion"
+      performer: "John Scarpulla"
+      person_id: "58508"
+      chair: null
+    - instrument: "Leader/Guitar"
+      performer: "Tommy Byrnes"
+      person_id: "pbp-tommybyrnes"
+      chair: null
+    - instrument: "Piano"
+      performer: "Michael Cavanaugh"
+      person_id: "78528"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Scott Kreitzer"
+      person_id: "99008"
+      chair: null
+    - instrument: "Trombone/Whistler/Vocals"
+      performer: "Kevin Osborne"
+      person_id: "63694"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Barry Danielian"
+      person_id: "8521"
+      chair: null
+    - instrument: "Keyboard Arrangements"
+      performer: "David Rosenthal"
+      person_id: "22214"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Meg Paul"
+      person_id: "77946"
+      character: "Brenda"
+    - role: "Replacement Performer"
+      name: "David Gomez"
+      person_id: "21780"
+      character: "Eddie"
+    - role: "Replacement Performer"
+      name: "Ted Banfalvi"
+      person_id: "pbp-tedbanfalvi"
+      character: "Eddie; Swing; Sergeant O'Leary/Drill Sergeant"
+    - role: "Replacement Performer"
+      name: "Darren Gibson"
+      person_id: "21323"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kristine Bendul"
+      person_id: "64179"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Matt Loehr"
+      person_id: "76600"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "RJ Durell"
+      person_id: "90789"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Davis Robertson"
+      person_id: "pbp-davisrobertson"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Marc Mann"
+      person_id: "pbp-marcmann"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Shawn Stevens"
+      person_id: "pbp-shawnstevens"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Tiger Martina"
+      person_id: "pbp-tigermartina"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Todd Eric Allen"
+      person_id: "pbp-toddericallen"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Cody Green"
+      person_id: "19250"
+      character: "Ensemble; Eddie; James; Tony"
+    - role: "Replacement Performer"
+      name: "Henry Haid"
+      person_id: "pbp-henryhaid"
+      character: "Ensemble; Piano/Lead Vocals"
+    - role: "Replacement Performer"
+      name: "Michael Balderrama"
+      person_id: "78437"
+      character: "Ensemble; Sergeant O'Leary/Drill Sergeant; Tony"
+    - role: "Replacement Performer"
+      name: "Timothy W Bish"
+      person_id: "105109"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Brian Letendre"
+      person_id: "12895"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Christopher Body"
+      person_id: "pbp-christopherbody"
+      character: "Ensemble; Swing; Eddie; James; Tony"
+    - role: "Replacement Performer"
+      name: "Eric Otto"
+      person_id: "31221"
+      character: "Ensemble; Swing; James"
+    - role: "Replacement Performer"
+      name: "Philip Gardner"
+      person_id: "pbp-philipgardner"
+      character: "Ensemble; Swing; Sergeant O'Leary/Drill Sergeant"
+    - role: "Replacement Performer"
+      name: "Darren Holden"
+      person_id: "21325"
+      character: "Piano/Lead Vocals"
+    - role: "Replacement Performer"
+      name: "Paul Castree"
+      person_id: "87505"
+      character: "Piano/Lead Vocals"
+    - role: "Replacement Performer"
+      name: "Jessica Walker"
+      person_id: "55209"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Justin Peck"
+      person_id: "61592"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Kurt Froman"
+      person_id: "64215"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Lisa Gajda"
+      person_id: "67984"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Travis Kelley"
+      person_id: "pbp-traviskelley"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Carolyn Doherty"
+      person_id: "15000"
+      character: "Swing; Brenda"
+    - role: "Replacement Performer"
+      name: "Lorin Latarro"
+      person_id: "68668"
+      character: "Swing; Brenda"
+    - role: "Replacement Performer"
+      name: "Marty Lawson"
+      person_id: "75419"
+      character: "Swing; Eddie"
+    - role: "Replacement Performer"
+      name: "Ron Todorowski"
+      person_id: "95701"
+      character: "Swing; Eddie"
+    - role: "Replacement Performer"
+      name: "Charlie Neshyba Hodges"
+      person_id: "17225"
+      character: "Swing; Eddie; James"
+    - role: "Replacement Performer"
+      name: "Stuart Capps"
+      person_id: "101815"
+      character: "Swing; James; Sergeant O'Leary/Drill Sergeant; Tony"
+    - role: "Replacement Performer"
+      name: "Mabel Modrono"
+      person_id: "pbp-mabelmodrono"
+      character: "Swing; Judy"
+    - role: "Replacement Performer"
+      name: "Ian Carney"
+      person_id: "pbp-iancarney"
+      character: "Swing; Tony"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-10-06"
@@ -1366,11 +1931,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1399,7 +1962,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2002-10-24 |
-| Previewed from | — |
+| Previewed from | 2002-09-30 |
+| Previews | unknown |
 | Closed | 2005-12-11 |
 | Performances | 1,303 |
 | Intermissions | 1 |
@@ -1417,11 +1981,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Brenda | Elizabeth Parkinson |
 | Brenda | Holly Cruikshank |
+| Brenda [at certain performances]; Ensemble | Holly Ireland |
 | Eddie | William Marrie |
 | Eddie | John Selya |
+| Eddie [at certain performances] | William Marrie |
 | Ensemble | Alexander Brady |
 | Ensemble | Jill Nicklaus |
 | Ensemble | Karine Bageot |
+| Ensemble | Karine Plantadit |
 | Ensemble | Mark Arvin |
 | Ensemble | Melissa Downey |
 | Ensemble | Pascale Faye |
@@ -1429,9 +1996,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rod McCune |
 | Ensemble | "i" Ron Dejesus |
 | Ensemble | Scott Fowler |
+| Ensemble | Ron DeJesus |
 | James | Benjamin G Bowman |
 | Judy | Dana Stackpole |
 | Judy | Ashley Tuttle |
+| Judy [at certain performances] | Dana Stackpole |
 | Lead Vocals | Wade Preston |
 | Lead Vocals | Michael Cavanaugh |
 | Performer | Aliane Baquerot |
@@ -1440,9 +2009,26 @@ No pre-Broadway engagement recorded.
 | Performer | Laurie Kanyok |
 | Performer | Lawrence Rabson |
 | Performer | Meg Paul |
+| Piano/Lead Vocals | Michael Cavanaugh |
+| Piano/Lead Vocals [at certain performances] | Wade Preston |
 | Sergeant O'Leary | Scott Wise |
+| Sergeant O'Leary/Drill Sergeant | Scott Wise |
 | Tony | David Gomez |
 | Tony | Keith Roberts |
+| Tony [at certain performances]; Ensemble | David Gomez |
+| Unnamed role | Stuart Capps |
+| Unnamed role | Darren Holden |
+| Unnamed role | Desmond Richardson |
+| Unnamed role | Karine Plantadit |
+| Unnamed role | Kurt Froman |
+| Unnamed role | Meg Paul |
+| Unnamed role | Nancy Lemenager |
+| Unnamed role | Ron Todorowski |
+| Unnamed role | Ian Carney |
+| Unnamed role | Mabel Modrono |
+| Unnamed role | Oriada Islami |
+| Unnamed role | Rasta Thomas |
+| Unnamed role | Ted Banfalvi |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -1450,12 +2036,69 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Brenda | Karine Plantadit | Understudy/Swing |
+| Brenda | Holly Ireland | Understudy/Swing |
+| James | Alexander Brady | Understudy/Swing |
+| James | Scott Fowler | Understudy/Swing |
+| Swing | Aliane Baquerot | Understudy/Swing |
+| Swing | Laurie Kanyok | Understudy/Swing |
+| Swing; Eddie | William Marrie | Understudy/Swing |
+| Swing; Eddie | Andrew Allagree | Understudy/Swing |
+| Swing; Eddie | Lawrence Rabson | Understudy/Swing |
+| Swing; Judy | Dana Stackpole | Understudy/Swing |
+| Swing; Judy | Meg Paul | Understudy/Swing |
+| Swing; Sergeant O'Leary/Drill Sergeant | John J Todd | Understudy/Swing |
+| Tony | David Gomez | Understudy/Swing |
+| Tony | Ron DeJesus | Understudy/Swing |
 | keyboard / alternate piano | Wade Preston | keyboard / alternate piano |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brenda | Meg Paul | Replacement Performer |
+| Eddie | David Gomez | Replacement Performer |
+| Eddie; Swing; Sergeant O'Leary/Drill Sergeant | Ted Banfalvi | Replacement Performer |
+| Ensemble | Darren Gibson | Replacement Performer |
+| Ensemble | Kristine Bendul | Replacement Performer |
+| Ensemble | Matt Loehr | Replacement Performer |
+| Ensemble | RJ Durell | Replacement Performer |
+| Ensemble | Davis Robertson | Replacement Performer |
+| Ensemble | Marc Mann | Replacement Performer |
+| Ensemble | Shawn Stevens | Replacement Performer |
+| Ensemble | Tiger Martina | Replacement Performer |
+| Ensemble | Todd Eric Allen | Replacement Performer |
+| Ensemble; Eddie; James; Tony | Cody Green | Replacement Performer |
+| Ensemble; Piano/Lead Vocals | Henry Haid | Replacement Performer |
+| Ensemble; Sergeant O'Leary/Drill Sergeant; Tony | Michael Balderrama | Replacement Performer |
+| Ensemble; Swing | Timothy W Bish | Replacement Performer |
+| Ensemble; Swing | Brian Letendre | Replacement Performer |
+| Ensemble; Swing; Eddie; James; Tony | Christopher Body | Replacement Performer |
+| Ensemble; Swing; James | Eric Otto | Replacement Performer |
+| Ensemble; Swing; Sergeant O'Leary/Drill Sergeant | Philip Gardner | Replacement Performer |
+| Piano/Lead Vocals | Darren Holden | Replacement Performer |
+| Piano/Lead Vocals | Paul Castree | Replacement Performer |
+| Swing | Jessica Walker | Replacement Performer |
+| Swing | Justin Peck | Replacement Performer |
+| Swing | Kurt Froman | Replacement Performer |
+| Swing | Lisa Gajda | Replacement Performer |
+| Swing | Travis Kelley | Replacement Performer |
+| Swing; Brenda | Carolyn Doherty | Replacement Performer |
+| Swing; Brenda | Lorin Latarro | Replacement Performer |
+| Swing; Eddie | Marty Lawson | Replacement Performer |
+| Swing; Eddie | Ron Todorowski | Replacement Performer |
+| Swing; Eddie; James | Charlie Neshyba Hodges | Replacement Performer |
+| Swing; James; Sergeant O'Leary/Drill Sergeant; Tony | Stuart Capps | Replacement Performer |
+| Swing; Judy | Mabel Modrono | Replacement Performer |
+| Swing; Tony | Ian Carney | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Musical Arrangements and Orchestrations | Stuart Malina |
+| Assistant Musical Supervisor | David Rosenthal |
+| Music Orchestrations | Billy Joel |
 | lyricist | Billy Joel |
 | orchestrator | Billy Joel |
 | orchestrator (additional orchestrations) | Stuart Malina |
@@ -1464,6 +2107,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Scott Wise |
+| Assistant Director | Scott Wise |
+| Choreographer | Twyla Tharp |
+| Director | Twyla Tharp |
 | assistant choreographer | Scott Wise |
 | director | Twyla Tharp |
 
@@ -1471,6 +2118,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Mitchell Bloom |
+| Assistant Lighting Designer | Hilary Manners, Karen Spahn, Keith Parham, Michelle Habeck, Thomas Hague |
+| Assistant Set Designer | Emily Beck |
+| Assistant Sound Designer | Janet Smith |
+| Associate Costume Designer | Rory Powers |
+| Associate Hair Designer | Amy Solomon |
+| Associate Lighting Designer | Jeanne Koenig |
+| Associate Lighting Designer/Automated Lighting | Aland Henderson |
+| Associate Set Designer | David Swayze |
+| Costume Design | Suzy Benzinger |
+| Hair Design | Paul Huntley |
+| Lighting Design | Donald Holder |
+| Make-Up Design | MAC Cosmetics, Patrick Eichler |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Brian Ruggles, Peter Fitzgerald |
 | assistant costume designer | Mitchell Bloom |
 | assistant lighting designer | Karen Spahn |
 | assistant scenic designer | Emily Beck |
@@ -1489,6 +2151,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Jason Ferguson, Shelley Ott |
+| Casting | Jay Binder, Sarah Prosser |
+| Company Manager | Sean Free |
+| Dance Press Representation | Ellen Jacobs |
+| Executive Producer | Emanuel Azenberg |
+| General Manager | Abbie M Strassler |
+| General Press Representative | Barlow Hartman |
+| Marketing | TMG - The Marketing Group |
+| Press Assistant | Leslie Papa |
+| Press Representative | Bill Coyle, John Barlow, Michael Hartman |
+| Producer | Clear Channel Entertainment, Hal Luftig, James L Nederlander, Scott Nederlander, Terry Allen Kramer |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Shelley Ott |
 | casting | Sarah Prosser |
@@ -1502,6 +2176,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Gregory Victor |
+| Production Stage Manager | Thomas A Bartlett |
+| Stage Manager | Kim Vernace |
 | assistant stage manager | Gregory Victor |
 | production stage manager | Tom Bartlett |
 | stage manager | Kim Vernace |
@@ -1510,6 +2187,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Role | Person |
 | --- | --- |
+| Bass/Back-up Vocals | Greg Smith |
+| Classical Piano Performance | Stuart Malina |
+| Drums | Chuck Bürgi |
+| Guitar | Dennis Delgaudio |
+| Keyboard | Wade Preston |
+| Keyboard Arrangements | David Rosenthal |
+| Lead Sax/Percussion | John Scarpulla |
+| Leader/Guitar | Tommy Byrnes |
+| Piano | Michael Cavanaugh |
+| Saxophone | Scott Kreitzer |
+| Trombone/Whistler/Vocals | Kevin Osborne |
+| Trumpet | Barry Danielian |
 | bass | Greg Smith |
 | drums | Chuck Bürgi |
 | guitar | Dennis Delgaudio |
@@ -1522,6 +2211,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Role | Person |
 | --- | --- |
+| Classical Pieces Recorded and Produced by | David Rosenthal |
+| Conception | Twyla Tharp |
+| Dance Captain | Meg Paul, Rod McCune |
+| Dance Supervisor | Stacy Caddell |
+| Drill Instruction | Stephan Wolfert |
+| Lyrics | Billy Joel |
+| Music | Billy Joel |
+| Music Copying | John Leonard |
+| Musical Consultant | Tommy Byrnes |
+| Musical Continuity & Supervision | Stuart Malina |
+| Musical Coordinator | John Miller |
+| Photographer | Joan Marcus |
+| Production Associate | Ginger Montel, Jesse Huot |
+| Research/Historian | Gregory Victor |
+| Synthesizer Programmer | David Rosenthal |
+| Technical Supervisor | Brian Lynch, Theatretech, Inc. |
 | conceiver | Twyla Tharp |
 | dance captain | Meg Paul |
 | dance supervisor | Stacy Caddell |
@@ -1580,13 +2285,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

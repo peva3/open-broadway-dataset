@@ -13,7 +13,7 @@ dates:
   opening: "1969-10-30"
   closing: "1969-11-01"
 counts:
-  previews: null
+  previews: 4
   performances: 4
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Jeff Dolan"
+      performer: "Dale Helward"
+      person_id: "20520"
+      covers: null
+      start: null
+      end: null
+    - character: "Brian Palmer; T.V. Repairman"
+      performer: "Howard Fischer"
+      person_id: "47406"
+      covers: null
+      start: null
+      end: null
+    - character: "Angela Palmer"
+      performer: "Michaele Myers"
+      person_id: "79321"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice"
+      performer: "Judith Searle"
+      person_id: "60737"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jack Ragotzy"
+      person_id: "50581"
+    - department: "direction"
+      role: "Director"
       name: "Jack Ragotzy"
       person_id: "50581"
     - department: "design"
@@ -102,6 +130,18 @@ people:
       role: "lighting designer"
       name: "Robert Randolph"
       person_id: "94704"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
   producers:
     - role: "producer"
       name: "Elliot Martin Productions"
@@ -109,11 +149,23 @@ people:
     - role: "associate producer"
       name: "Samuel Bronstein"
       person_id: "98308"
+    - role: "Producer"
+      name: "Elliot Martin Productions"
+      person_id: "30058"
+    - role: "Producer"
+      name: "Michael Ellis"
+      person_id: "78632"
   crew:
     - role: "production stage manager"
       name: "Harry Young"
       person_id: "44530"
     - role: "stage manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+    - role: "Production Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "Stage Manager"
       name: "Howard Fischer"
       person_id: "47406"
   orchestra: []
@@ -147,12 +199,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -179,6 +229,7 @@ sources:
 | --- | --- |
 | Opened | 1969-10-30 |
 | Previewed from | — |
+| Previews | 4 |
 | Closed | 1969-11-01 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -207,7 +258,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice | Judith Searle | Understudy/Swing |
+| Angela Palmer | Michaele Myers | Understudy/Swing |
+| Brian Palmer; T.V. Repairman | Howard Fischer | Understudy/Swing |
+| Jeff Dolan | Dale Helward | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -217,12 +277,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jack Ragotzy |
 | director | Jack Ragotzy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Robert Randolph |
+| Scenic Design | Robert Randolph |
 | costume designer | Jane Greenwood |
 | lighting designer | Robert Randolph |
 
@@ -230,6 +294,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Helen Richards |
+| General Manager | Al Goldin |
+| Press Representative | Mary Bryant |
+| Producer | Elliot Martin Productions, Michael Ellis |
 | advertising | Ingram Ash |
 | associate producer | Samuel Bronstein |
 | company manager | Helen Richards |
@@ -242,6 +311,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Harry Young |
+| Stage Manager | Howard Fischer |
 | production stage manager | Harry Young |
 | stage manager | Howard Fischer |
 
@@ -253,6 +324,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sumner Arthur Long |
 | assistant to miss greenwood | Hugh Sherrer |
 | assistant to mr. randolph | Tom Scott |
 | playwright | Sumner Arthur Long |
@@ -276,7 +348,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -284,7 +355,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

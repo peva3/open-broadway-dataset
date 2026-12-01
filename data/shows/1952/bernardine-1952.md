@@ -163,12 +163,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jean Cantrick"
+      performer: "Camilla DeWitt"
+      person_id: "14063"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - department: "direction"
+      role: "Director"
       name: "Guthrie McClintic"
       person_id: "42299"
     - department: "design"
@@ -179,8 +190,23 @@ people:
       role: "costume designer"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Robert Lloyd"
+      person_id: "58444"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Robert Lloyd"
+      person_id: "58444"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
+      name: "Irving L Jacobs"
+      person_id: "48771"
+    - role: "Producer"
       name: "Irving L Jacobs"
       person_id: "48771"
   crew:
@@ -190,6 +216,12 @@ people:
     - role: "production stage manager"
       name: "Windsor Lewis"
       person_id: "111919"
+    - role: "Production Stage Manager"
+      name: "Windsor Lewis"
+      person_id: "111919"
+    - role: "Stage Manager"
+      name: "John Trelfall"
+      person_id: "58693"
   orchestra: []
   replacements: []
 box_office:
@@ -261,6 +293,7 @@ Bernardine is a play by Mary Chase. It premiered at the Playhouse Theatre on Bro
 | --- | --- |
 | Opened | 1952-10-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-02-28 |
 | Performances | 157 |
 | Intermissions | 0 |
@@ -286,6 +319,7 @@ No pre-Broadway engagement recorded.
 | George Friedelhauser | Frank Valenza |
 | Helen | Peggy Cass |
 | Jean Cantrick | Camilla De Witt |
+| Jean Cantrick | Camilla DeWitt |
 | Last Straw | Harmon Van Doren |
 | Leonard Carney | Girard Gillen |
 | Marvin Griner | Fred Baker |
@@ -302,6 +336,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -310,12 +348,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | director | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | John Robert Lloyd |
+| Scenic Design | John Robert Lloyd |
 | costume designer | Noel Taylor |
 | lighting designer | John Robert Lloyd |
 
@@ -323,6 +365,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joseph Harris |
+| Press Representative | Arthur Cantor, John L Toohey |
+| Producer | Irving L Jacobs |
 | company manager | Joseph Harris |
 | press representative | John L Toohey |
 | producer | Irving L Jacobs |
@@ -331,6 +376,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Windsor Lewis |
+| Stage Manager | John Trelfall |
 | production stage manager | Windsor Lewis |
 | stage manager | John Trelfall |
 
@@ -342,6 +389,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Mary Chase |
 | assistant to mr. lloyd | Kenneth Lloyd Mapes |
 | playwright | Mary Chase |
 

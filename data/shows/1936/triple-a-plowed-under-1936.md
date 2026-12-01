@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-03-14"
-  closing: null
+  closing: "1936-05-02"
 counts:
   previews: null
   performances: 85
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1936-03-14"
-      end: null
+      end: "1936-05-02"
       note: null
   pre_broadway:
     flagged: false
@@ -66,18 +66,37 @@ people:
       role: "composer (incidental music)"
       name: "Lee Wainer"
       person_id: "65759"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Lee Wainer"
+      person_id: "65759"
     - department: "direction"
       role: "director"
       name: "Joseph Losey"
       person_id: "59780"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Losey"
+      person_id: "59780"
+    - department: "direction"
+      role: "Director"
+      name: "H Gordon Graham"
+      person_id: "42600"
     - department: "design"
       role: "scenic designer"
+      name: "Hjalmer Hermanson"
+      person_id: "47097"
+    - department: "design"
+      role: "Scenic Design"
       name: "Hjalmer Hermanson"
       person_id: "47097"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Living Newspaper Unit of the Federal Theatre Project of the WPA"
+      person_id: "pbp-livingnewspaperunitofthefederaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -113,7 +132,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -152,12 +170,13 @@ Triple-A Plowed Under is a Living Newspaper play produced by the Federal Theatre
 | --- | --- |
 | Opened | 1936-03-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-05-02 |
 | Performances | 85 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -178,28 +197,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Lee Wainer |
 | composer (incidental music) | Lee Wainer |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | H Gordon Graham, Joseph Losey |
 | director | Joseph Losey |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Hjalmer Hermanson |
 | scenic designer | Hjalmer Hermanson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Living Newspaper Unit of the Federal Theatre Project of the WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -214,6 +241,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dramatization | Arthur Arent |
+| Production Supervisor | John Brennan, Morris Watson, Ned Glass |
+| Sketch Writing Supervisor | Howard Cushman, Morris Watson |
 | production supervisor | Morris Watson |
 
 ## Box Office
@@ -234,7 +264,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

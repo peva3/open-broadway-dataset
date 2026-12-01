@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-04-09"
   opening: "1984-05-01"
   closing: "1984-06-09"
 counts:
-  previews: null
+  previews: 19
   performances: 40
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1984-05-01"
       end: "1984-06-09"
@@ -86,7 +86,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "James Tyrone, Jr.; T. Stedman Harder"
+      performer: "Donald Gantry"
+      person_id: "24250"
+      covers: null
+      start: null
+      end: null
+    - character: "Phil Hogan"
+      performer: "George Hall"
+      person_id: "38858"
+      covers: null
+      start: null
+      end: null
+    - character: "Josie Hogan"
+      performer: "Giulia Pagano"
+      person_id: "40687"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike Hogan"
+      performer: "Michael Tolaydo"
+      person_id: "79234"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,8 +118,16 @@ people:
       role: "composer (incidental music)"
       name: "Stephen Endelman"
       person_id: "101256"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Stephen Endelman"
+      person_id: "101256"
     - department: "direction"
       role: "director"
+      name: "David Leveaux"
+      person_id: "21986"
+    - department: "direction"
+      role: "Director"
       name: "David Leveaux"
       person_id: "21986"
     - department: "design"
@@ -114,10 +146,32 @@ people:
       role: "assistant lighting designer"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Brien Vehey"
+      person_id: "12996"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brien Vehey"
+      person_id: "12996"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
   crew:
     - role: "stage manager"
       name: "Philip Cusack"
@@ -125,6 +179,12 @@ people:
     - role: "production stage manager"
       name: "Sally J Jacobs"
       person_id: "97938"
+    - role: "Production Stage Manager"
+      name: "Sally Jacobs"
+      person_id: "97939"
+    - role: "Stage Manager"
+      name: "Philip Cusack"
+      person_id: "89695"
   orchestra: []
   replacements: []
 box_office:
@@ -216,11 +276,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -245,7 +302,7 @@ sources:
 
 # A Moon for the Misbegotten
 
-*Revival play · opened 01 May 1984 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 01 May 1984 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -256,12 +313,13 @@ A Moon for the Misbegotten is a play in four acts by Eugene O'Neill. The play is
 | Field | Value |
 | --- | --- |
 | Opened | 1984-05-01 |
-| Previewed from | — |
+| Previewed from | 1984-04-09 |
+| Previews | 19 |
 | Closed | 1984-06-09 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -285,24 +343,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| James Tyrone, Jr.; T. Stedman Harder | Donald Gantry | Understudy/Swing |
+| Josie Hogan | Giulia Pagano | Understudy/Swing |
+| Mike Hogan | Michael Tolaydo | Understudy/Swing |
+| Phil Hogan | George Hall | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Stephen Endelman |
 | composer (incidental music) | Stephen Endelman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | David Leveaux |
 | director | David Leveaux |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Susan A White |
+| Costume Design | Brien Vehey |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | Brien Vehey |
 | assistant lighting designer | Susan A White |
 | lighting designer | Marc B Weiss |
 | logo designer | Frank Verlizzo |
@@ -312,6 +385,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Jason La Padura, Stanley Soble |
+| Company Manager | Max Allentuck |
+| General Manager | Robert Kamlot |
+| General Press Representative | Bill Evans &amp; Associates |
+| Producer | Emanuel Azenberg, The Shubert Organization |
 | advertising | Inc. Serino Coyne |
 | company manager | Max Allentuck |
 | general manager | Robert Kamlot |
@@ -321,6 +400,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Sally Jacobs |
+| Stage Manager | Philip Cusack |
 | production stage manager | Sally J Jacobs |
 | stage manager | Philip Cusack |
 
@@ -332,6 +413,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| An early version was performed at | Riverside Studios |
+| Technical Supervisor | Theatrical Services, Inc. |
+| This production originated at | American Repertory Theater |
+| Writer | Eugene O'Neill |
 | logo design | Frank Verlizzo |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -366,14 +451,12 @@ The four-act play ends with James Tyrone leaving for New York to handle his moth
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mario Cavaradossi"
+      performer: "Pvt. Eugene Conley"
+      person_id: "pbp-pvteugeneconley"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -112,8 +119,20 @@ people:
       role: "musical director"
       name: "Laszlo Halasz"
       person_id: "64841"
+    - department: "music"
+      role: "Musical Director"
+      name: "Laszlo Halasz"
+      person_id: "64841"
+    - department: "music"
+      role: "Composer"
+      name: "Giacomo Puccini"
+      person_id: "40407"
     - department: "direction"
       role: "director (staging)"
+      name: "Leopold Sachse"
+      person_id: "66569"
+    - department: "direction"
+      role: "Staging"
       name: "Leopold Sachse"
       person_id: "66569"
   producers: []
@@ -190,6 +209,7 @@ La Tosca is set in Rome on 17 June 1800 following the French victory in the Batt
 | --- | --- |
 | Opened | 1945-09-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-11-04 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -213,6 +233,7 @@ No pre-Broadway engagement recorded.
 | Floria Tosca | Dorothy Sarnoff |
 | Gaoler | Allen Winston |
 | Mario Cavaradossi | Eugene Conley |
+| Mario Cavaradossi | Pvt. Eugene Conley |
 | Sciarrone | Arthur Newman |
 | Spoletta | Hubert Norville |
 
@@ -222,10 +243,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Giacomo Puccini |
+| Musical Director | Laszlo Halasz |
 | composer | Giacomo Puccini |
 | musical director | Laszlo Halasz |
 
@@ -233,6 +260,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Leopold Sachse |
 | director (staging) | Leopold Sachse |
 
 ## Design
@@ -255,6 +283,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | Giuseppe Giacosa, Victorien Sardou |
 | bookwriter | Victorien Sardou |
 | librettist | Luigi Illica |
 

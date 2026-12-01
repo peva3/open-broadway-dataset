@@ -65,12 +65,145 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Giulianna"
+      performer: "Camila Ashland"
+      person_id: "14056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wolf"
+      performer: "Alan Bergmann"
+      person_id: "1764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke's Soldier"
+      performer: "Richard Casey"
+      person_id: "92583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorenzo"
+      performer: "Alfred Drake"
+      person_id: "2918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giorgio"
+      performer: "Robert Drivas"
+      person_id: "94004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pombo"
+      performer: "Herbert Edelman"
+      person_id: "46585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sebastiano"
+      performer: "Ivor Francis"
+      person_id: "49162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlo"
+      performer: "William Hansen"
+      person_id: "110801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria"
+      performer: "Carmen Mathews"
+      person_id: "14632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gino"
+      performer: "Frank Nastasi"
+      person_id: "35803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Filippo"
+      performer: "David Opatoshu"
+      person_id: "22113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonio"
+      performer: "Jerome Raphel"
+      person_id: "54835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura"
+      performer: "Louise Sorel"
+      person_id: "69626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Van Miessen"
+      performer: "Fritz Weaver"
+      person_id: "37218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ricardo"
+      performer: "Leigh Wharton"
+      person_id: "pbp-leighwharton"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Maria"
+      performer: "Camila Ashland"
+      person_id: "14056"
+      covers: null
+      start: null
+      end: null
+    - character: "Van Miessen"
+      performer: "Alan Bergmann"
+      person_id: "1764"
+      covers: null
+      start: null
+      end: null
+    - character: "Filippo"
+      performer: "Ivor Francis"
+      person_id: "49162"
+      covers: null
+      start: null
+      end: null
+    - character: "Lorenzo"
+      performer: "Mal Throne"
+      person_id: "71734"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Arthur Penn"
+      person_id: "7233"
+    - department: "direction"
+      role: "Staging"
       name: "Arthur Penn"
       person_id: "7233"
     - department: "design"
@@ -81,8 +214,23 @@ people:
       role: "lighting designer"
       name: "David Hays"
       person_id: "21829"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
       name: "Alexander H Cohen"
       person_id: "2633"
   crew:
@@ -92,6 +240,12 @@ people:
     - role: "production stage manager"
       name: "Paul Leaf"
       person_id: "87777"
+    - role: "Production Stage Manager"
+      name: "Paul Leaf"
+      person_id: "87777"
+    - role: "Stage Manager"
+      name: "George Quick"
+      person_id: "39271"
   orchestra: []
   replacements: []
 box_office:
@@ -123,12 +277,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -155,6 +307,7 @@ sources:
 | --- | --- |
 | Opened | 1963-02-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-02-16 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -170,17 +323,41 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Antonio | Jerome Raphel |
+| Carlo | William Hansen |
+| Duke's Soldier | Richard Casey |
+| Filippo | David Opatoshu |
+| Gino | Frank Nastasi |
+| Giorgio | Robert Drivas |
+| Giulianna | Camila Ashland |
+| Laura | Louise Sorel |
+| Lorenzo | Alfred Drake |
+| Maria | Carmen Mathews |
 | Performer | Camila Ashland |
 | Performer | David Opatoshu |
 | Performer | Alfred Drake |
 | Performer | Fritz Weaver |
 | Performer | Herbert Edelman |
+| Pombo | Herbert Edelman |
+| Ricardo | Leigh Wharton |
+| Sebastiano | Ivor Francis |
+| Van Miessen | Fritz Weaver |
+| Wolf | Alan Bergmann |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Filippo | Ivor Francis | Understudy/Swing |
+| Lorenzo | Mal Throne | Understudy/Swing |
+| Maria | Camila Ashland | Understudy/Swing |
+| Van Miessen | Alan Bergmann | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -190,12 +367,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Penn |
 | director (staging) | Arthur Penn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | David Hays |
 
@@ -203,6 +384,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Roy A Somlyo |
+| General Press Representative | David P Rothenberg |
+| Producer | Alexander H Cohen |
 | general manager | Roy A Somlyo |
 | producer | Alexander H Cohen |
 
@@ -210,6 +394,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Paul Leaf |
+| Stage Manager | George Quick |
 | production stage manager | Paul Leaf |
 | stage manager | George Quick |
 
@@ -221,6 +407,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jack Richardson |
 | playwright | Jack Richardson |
 
 ## Box Office
@@ -242,7 +429,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -250,7 +436,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

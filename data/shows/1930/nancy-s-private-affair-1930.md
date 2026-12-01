@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-01-13"
-  closing: null
+  closing: "1930-05-01"
 counts:
   previews: null
   performances: 136
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1930-01-13"
-      end: null
+      end: "1930-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Norah"
+      performer: "Julia Cobb"
+      person_id: "60928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peggy Preston"
+      performer: "Marion Grant"
+      person_id: "74069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Jane Preston"
+      performer: "Beatrice Terry"
+      person_id: "8899"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,7 +122,14 @@ people:
       role: "director (staging)"
       name: "Myron C Fagan"
       person_id: "83154"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Myron C Fagan"
+      person_id: "83154"
+  producers:
+    - role: "Producer"
+      name: "Myron C Fagan"
+      person_id: "83154"
   crew: []
   orchestra: []
   replacements: []
@@ -138,7 +166,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -168,12 +195,13 @@ sources:
 | --- | --- |
 | Opened | 1930-01-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-05-01 |
 | Performances | 136 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -186,10 +214,13 @@ No pre-Broadway engagement recorded.
 | Billy Ross | Stanley Ridges |
 | Donald Gibson | Lester Vail |
 | Henri | Albert Ferro |
+| Mrs. Jane Preston | Beatrice Terry |
 | Mrs. Jane Preston | "ii" Beatrice Terry |
 | Nancy Gibson | Minna Gombel |
+| Norah | Julia Cobb |
 | Norah | Julie Cobb |
 | Peggy Preston | Marian Grant |
+| Peggy Preston | Marion Grant |
 | Sally Lee | Diantha Pattison |
 | Sir Guy Harrington | Gavin Muir |
 
@@ -199,6 +230,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -207,6 +242,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Myron C Fagan |
 | director (staging) | Myron C Fagan |
 
 ## Design
@@ -215,7 +251,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Myron C Fagan |
 
 ## Stage Crew
 
@@ -229,6 +267,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Myron C Fagan |
 | playwright | Myron C Fagan |
 
 ## Box Office
@@ -249,7 +288,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

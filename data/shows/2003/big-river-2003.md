@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-07-01"
   opening: "2003-07-24"
   closing: "2003-09-21"
 counts:
@@ -191,7 +191,173 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble; Tom Sawyer"
+      performer: "Michael Arden"
+      person_id: "78420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andy; Ben Rogers; Ensemble; Puppeteer; Ronald Robinson; Voice of Sheriff Bell; Voice of Young Fool"
+      performer: "Scott Barnhardt"
+      person_id: "98932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Ensemble; Preacher; Voice of Duke; Voice of First Man; Voice of Judge"
+      performer: "Walter Charles"
+      person_id: "108975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice's Daughter; Ensemble; Slave"
+      performer: "Christina Ellison Dunams"
+      person_id: "17859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Voice of Sally; Widow Douglas"
+      performer: "Gina Ferrall"
+      person_id: "40584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Miss Watson; Sally Phelps"
+      performer: "Phyllis Frelich"
+      person_id: "90041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mark Twain; Voice of Huck"
+      performer: "Daniel Jenkins"
+      person_id: "20959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; King; Pap; Voice of Silas"
+      performer: "Lyle Kanouse"
+      person_id: "70340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donald Robinson; Ensemble; Jo Harper; Lafe"
+      performer: "Rod Keller"
+      person_id: "95258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke; Ensemble; Pap"
+      performer: "Troy Kotsur"
+      person_id: "106231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Second Man; Voice of Dick Simon; Voice of Hank; Voice of Harvey Wilkes"
+      performer: "Drew McVety"
+      person_id: "25827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick Simon; Ensemble; Hank; Sheriff Bell; Young Fool"
+      performer: "Ryan Schlect"
+      person_id: "97557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; First Man; Harvey Wilkes; Judge Thatcher; Silas Phelps"
+      performer: "Iosif Schneiderman"
+      person_id: "48344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice; Ensemble; Slave; Voice of Alice's Daughter"
+      performer: "Gwen Stewart"
+      person_id: "42419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mary Jane Wilkes; Voice of Joanna Wilkes; Voice of Miss Watson"
+      performer: "Melissa van+der+Schyff"
+      person_id: "78120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Joanna Wilkes"
+      performer: "Alexandria Wailes"
+      person_id: "2785"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby; Ensemble; Joanna Wilkes; Mary Jane Wilkes; Voice of Joanna Wilkes; Voice of Miss Watson; Voice of Sally; Widow Douglas"
+      performer: "Catherine Brunell"
+      person_id: "15319"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby; Jim; Slave"
+      performer: "David Aron Damane"
+      person_id: "21504"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby; Andy; Ben Rogers; Donald Robinson; Ensemble; Jo Harper; Lafe; Puppeteer; Ronald Robinson; Voice of Sheriff Bell; Voice of Young Fool"
+      performer: "Kevin Massey"
+      person_id: "63671"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby; Doctor; Ensemble; King; Pap Finn; Preacher; Second Man; Voice of Dick Simon; Voice of Duke; Voice of First Man; Voice of Hank; Voice of Harvey Wilkes; Voice of Judge; Voice of Silas"
+      performer: "George McDaniel"
+      person_id: "39111"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby; Dick Simon; Ensemble; First Man; Hank; Harvey Wilkes; Huckleberry Finn; Judge Thatcher; Sheriff Bell; Silas Phelps; Young Fool"
+      performer: "Guthrie Nutter"
+      person_id: "42300"
+      covers: null
+      start: null
+      end: null
+    - character: "Mark Twain"
+      performer: "Drew McVety"
+      person_id: "25827"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Watson; Sally Phelps"
+      performer: "Alexandria Wailes"
+      person_id: "2785"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom Sawyer"
+      performer: "Rod Keller"
+      person_id: "95258"
+      covers: null
+      start: null
+      end: null
+    - character: "Duke; Pap Finn"
+      performer: "Ryan Schlect"
+      person_id: "97557"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -201,6 +367,14 @@ people:
       person_id: "95426"
     - department: "music"
       role: "musical director"
+      name: "Steven Landau"
+      person_id: "101672"
+    - department: "music"
+      role: "Musical Director"
+      name: "Steven Landau"
+      person_id: "101672"
+    - department: "music"
+      role: "Conductor"
       name: "Steven Landau"
       person_id: "101672"
     - department: "direction"
@@ -223,6 +397,58 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Jeff Calhoun"
+      person_id: "54150"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jeff Calhoun"
+      person_id: "54150"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Coy Middlebrook"
+      person_id: "19919"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Coy Middlebrook"
+      person_id: "19919"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "hair and wig designer"
       name: "Carol F Doran"
@@ -259,6 +485,58 @@ people:
       role: "scenic designer"
       name: "Ray Klausen"
       person_id: "91556"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ray Klausen"
+      person_id: "91556"
+    - department: "design"
+      role: "Costume Design"
+      name: "David R Zyla"
+      person_id: "22173"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael Gilliam"
+      person_id: "78699"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Design"
+      name: "Carol F Doran"
+      person_id: "14715"
+    - department: "design"
+      role: "Wig Design"
+      name: "Carol F Doran"
+      person_id: "14715"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Randall Parsons"
+      person_id: "91301"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Caroline Quiroga"
+      person_id: "14954"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Brian J Bustos"
+      person_id: "12878"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Janet Smith"
+      person_id: "52948"
+    - department: "design"
+      role: "Assistant Hair Designer"
+      name: "Joyce Ann Litrell"
+      person_id: "60479"
+    - department: "design"
+      role: "Assistant Wig Designer"
+      name: "Joyce Ann Litrell"
+      person_id: "60479"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -266,6 +544,12 @@ people:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Producer"
+      name: "Deaf West Theatre"
+      person_id: "22553"
   crew:
     - role: "stage manager"
       name: "C Scott Crawford"
@@ -273,7 +557,37 @@ people:
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Peter Hanson"
+      person_id: "89208"
+    - role: "Assistant Stage Manager"
+      name: "C Scott Crawford"
+      person_id: "13838"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Steven Landau"
+      person_id: "101672"
+      chair: null
+    - instrument: "Acoustic Bass"
+      performer: "Dave Phillips"
+      person_id: "21435"
+      chair: null
+    - instrument: "Banjo/Guitar/Dobro/Mandolin/Harmonica"
+      performer: "Gordon Titcomb"
+      person_id: "41362"
+      chair: null
+    - instrument: "Fiddle/Mandolin"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
+      chair: null
+    - instrument: "Guitar/Dobro/Banjo/Mandolin"
+      performer: "Greg Utzig"
+      person_id: "41919"
+      chair: null
+    - instrument: "Percussion/Dulcimer"
+      performer: "Frank Pagano"
+      person_id: "35831"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -393,12 +707,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -436,7 +747,8 @@ Based on Mark Twain's classic 1884 novel, Adventures of Huckleberry Finn, it fea
 | Field | Value |
 | --- | --- |
 | Opened | 2003-07-24 |
-| Previewed from | — |
+| Previewed from | 2003-07-01 |
+| Previews | unknown |
 | Closed | 2003-09-21 |
 | Performances | 67 |
 | Intermissions | 1 |
@@ -453,9 +765,24 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alice's Daughter | Christina Ellison Dunams |
+| Alice's Daughter; Ensemble; Slave | Christina Ellison Dunams |
+| Alice; Ensemble; Slave; Voice of Alice's Daughter | Gwen Stewart |
+| Andy; Ben Rogers; Ensemble; Puppeteer; Ronald Robinson; Voice of Sheriff Bell; Voice of Young Fool | Scott Barnhardt |
+| Dick Simon; Ensemble; Hank; Sheriff Bell; Young Fool | Ryan Schlect |
 | Doctor | Walter Charles |
+| Doctor; Ensemble; Preacher; Voice of Duke; Voice of First Man; Voice of Judge | Walter Charles |
+| Donald Robinson; Ensemble; Jo Harper; Lafe | Rod Keller |
+| Duke; Ensemble; Pap | Troy Kotsur |
 | Ensemble | Gina Ferrall |
 | Ensemble | Ryan Schlect |
+| Ensemble; First Man; Harvey Wilkes; Judge Thatcher; Silas Phelps | Iosif Schneiderman |
+| Ensemble; Joanna Wilkes | Alexandria Wailes |
+| Ensemble; King; Pap; Voice of Silas | Lyle Kanouse |
+| Ensemble; Mary Jane Wilkes; Voice of Joanna Wilkes; Voice of Miss Watson | Melissa van+der+Schyff |
+| Ensemble; Miss Watson; Sally Phelps | Phyllis Frelich |
+| Ensemble; Second Man; Voice of Dick Simon; Voice of Hank; Voice of Harvey Wilkes | Drew McVety |
+| Ensemble; Tom Sawyer | Michael Arden |
+| Ensemble; Voice of Sally; Widow Douglas | Gina Ferrall |
 | Harvey Wilkes | Iosif Schneiderman |
 | Huckleberry Finn | Tyrone Giordano |
 | Huckleberry Finn | Guthrie Nutter |
@@ -464,6 +791,7 @@ No pre-Broadway engagement recorded.
 | Joanna Wilkes | Alexandria Wailes |
 | King | Lyle Kanouse |
 | Mark Twain | Daniel H Jenkins |
+| Mark Twain; Voice of Huck | Daniel Jenkins |
 | Mary Jane Wilkes | Catherine Brunell |
 | Pap | Troy Kotsur |
 | Ronald Robinson | Kevin Massey |
@@ -480,12 +808,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Duke; Pap Finn | Ryan Schlect | Understudy/Swing |
+| Mark Twain | Drew McVety | Understudy/Swing |
+| Miss Watson; Sally Phelps | Alexandria Wailes | Understudy/Swing |
+| Standby; Andy; Ben Rogers; Donald Robinson; Ensemble; Jo Harper; Lafe; Puppeteer; Ronald Robinson; Voice of Sheriff Bell; Voice of Young Fool | Kevin Massey | Understudy/Swing |
+| Standby; Dick Simon; Ensemble; First Man; Hank; Harvey Wilkes; Huckleberry Finn; Judge Thatcher; Sheriff Bell; Silas Phelps; Young Fool | Guthrie Nutter | Understudy/Swing |
+| Standby; Doctor; Ensemble; King; Pap Finn; Preacher; Second Man; Voice of Dick Simon; Voice of Duke; Voice of First Man; Voice of Hank; Voice of Harvey Wilkes; Voice of Judge; Voice of Silas | George McDaniel | Understudy/Swing |
+| Standby; Ensemble; Joanna Wilkes; Mary Jane Wilkes; Voice of Joanna Wilkes; Voice of Miss Watson; Voice of Sally; Widow Douglas | Catherine Brunell | Understudy/Swing |
+| Standby; Jim; Slave | David Aron Damane | Understudy/Swing |
+| Tom Sawyer | Rod Keller | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Steven Landau |
+| Musical Director | Steven Landau |
 | lyricist | Roger Miller |
 | musical director | Steven Landau |
 
@@ -493,6 +837,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Coy Middlebrook |
+| Associate Director | Coy Middlebrook |
+| Choreographer | Jeff Calhoun |
+| Director | Jeff Calhoun |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | assistant to the director | Dan Dinero |
 | choreographer | Jeff Calhoun |
 | roundabout associate artistic director | Scott Ellis |
@@ -503,6 +860,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Brian J Bustos, Caroline Quiroga |
+| Assistant Hair Designer | Joyce Ann Litrell |
+| Assistant Lighting Designer | John Viesta |
+| Assistant Set Designer | Randall Parsons |
+| Assistant Sound Designer | Janet Smith |
+| Assistant Wig Designer | Joyce Ann Litrell |
+| Costume Design | David R Zyla |
+| Hair Design | Carol F Doran |
+| Lighting Design | Michael Gilliam |
+| Scenic Design | Ray Klausen |
+| Sound Design | Peter Fitzgerald |
+| Wig Design | Carol F Doran |
 | assistant costume designer | Caroline Quiroga |
 | assistant lighting designer | John Viesta |
 | assistant scenic designer | Randall Parsons |
@@ -517,6 +886,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate General Manager | Greg Backstrom |
+| Company Manager | Jean Haring |
+| General Manager | Don Scott Cooper |
+| General Press Representative | Aperture Public Relations |
+| Los Angeles Casting | Amy Lieberman, Bruce H Newberg |
+| Press Representative | Adrian Bryan Brown, Jessica Johnson, Matt Polk |
+| Producer | Deaf West Theatre, Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Greg Backstrom |
 | company manager | Jean Haring |
@@ -530,17 +908,39 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | C Scott Crawford |
+| Production Stage Manager | Peter Hanson |
 | production stage manager | Peter Hanson |
 | stage manager | C Scott Crawford |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Acoustic Bass | Dave Phillips |
+| Banjo/Guitar/Dobro/Mandolin/Harmonica | Gordon Titcomb |
+| Fiddle/Mandolin | Cenovia Cummins |
+| Guitar/Dobro/Banjo/Mandolin | Greg Utzig |
+| Percussion/Dulcimer | Frank Pagano |
+| Piano | Steven Landau |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| ASL Captain | Alexandria Wailes |
+| ASL Master | Anthony Natale, Betsy Ford |
+| Adapted from the Novel by | Mark Twain |
+| Book | William Hauptman |
+| Dance Captain | Rod Keller |
+| Head ASL Master | Freda Norman, Linda Bove |
+| In Association with | Center Theatre Group |
+| Lyrics | Roger Miller |
+| Music | Roger Miller |
+| Musical Coordinator | John Miller |
+| Photographer | Joan Marcus |
+| Roundabout Technical Supervisor | Steve Beers |
+| Special Musical Arrangements | Steven Landau |
 | bookwriter | William Hauptman |
 | musical coordinator | John Miller |
 | production photographer | Joan Marcus |
@@ -592,13 +992,9 @@ The King and Duke reappear to dragoon Huck into their next escapade. While Jim i
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

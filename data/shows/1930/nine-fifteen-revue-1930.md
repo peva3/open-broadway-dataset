@@ -176,8 +176,23 @@ people:
       role: "choreographer"
       name: "Leon Leonidoff"
       person_id: "66236"
+    - department: "direction"
+      role: "Staging"
+      name: "Alexander Leftwich"
+      person_id: "2653"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Busby Berkeley"
+      person_id: "13591"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Leon Leonidoff"
+      person_id: "66236"
   producers:
     - role: "producer"
+      name: "Ruth Selwyn"
+      person_id: "97409"
+    - role: "Producer"
       name: "Ruth Selwyn"
       person_id: "97409"
   crew: []
@@ -245,6 +260,7 @@ sources:
 | --- | --- |
 | Opened | 1930-02-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-02-15 |
 | Performances | 7 |
 | Intermissions | 1 |
@@ -286,6 +302,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -294,6 +314,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Busby Berkeley, Leon Leonidoff |
+| Staging | Alexander Leftwich |
 | choreographer | Leon Leonidoff |
 | director (staging) | Alexander Leftwich |
 
@@ -305,6 +327,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Ruth Selwyn |
 | producer | Ruth Selwyn |
 
 ## Stage Crew

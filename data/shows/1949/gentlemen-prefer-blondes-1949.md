@@ -464,7 +464,380 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Shirl Conway"
+      person_id: "99871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gus Esmond"
+      performer: "John McCauley"
+      person_id: "58096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill, a dancer"
+      performer: "Peter Birch"
+      person_id: "89028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis Lemanteur, his son"
+      performer: "Howard Morris"
+      person_id: "47490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "As Himself"
+      performer: "Charles \"Honi\" Coles"
+      person_id: "pbp-charleshonicoles"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "As Himself"
+      performer: "Cholly Atkins"
+      person_id: "17656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Headwaiter; Taxi Driver"
+      performer: "Kazimir Kokic"
+      person_id: "62924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Suzanne Ames"
+      person_id: "102297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Florence Baum"
+      person_id: "33932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Bill Bradley"
+      person_id: "11051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deck Steward; Singing Ensemble"
+      performer: "Bob Burkhardt"
+      person_id: "11949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Angela Castle"
+      person_id: "4945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Joan Coburn"
+      person_id: "55867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Charles Basile"
+      person_id: "15957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Rex Cooper"
+      person_id: "92311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Frank"
+      performer: "Robert Cooper"
+      person_id: "93909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Steward; Singing Ensemble"
+      performer: "Jerry Craig"
+      person_id: "54907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Maitre d'Hotel"
+      performer: "Crandall Diehl"
+      person_id: "20013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Singing Ensemble"
+      performer: "William Diehl"
+      person_id: "110498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl; Sun Bather"
+      performer: "Pat Donohue"
+      person_id: "86787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Flower Girl; Dancing Ensemble"
+      performer: "Nicole France"
+      person_id: "84777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Aristide J Ginoulias"
+      person_id: "6548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Pauline Goddard"
+      person_id: "88257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Leon, a valet"
+      performer: "Peter Holmes"
+      person_id: "89228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Patty Ann Jackson"
+      person_id: "87382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deck Walker; Show Girl"
+      performer: "Fran Keegan"
+      person_id: "34490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; The Tenor"
+      performer: "William Krach"
+      person_id: "111012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Alicia Krug"
+      person_id: "3531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "John Laverty"
+      person_id: "57957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deck Steward; Singing Ensemble"
+      performer: "Shelton Lewis"
+      person_id: "99743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Mary Martinet"
+      person_id: "76067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Ellen McCown"
+      person_id: "29974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Candy Montgomery"
+      person_id: "14146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pierre, a steward; Singing Ensemble"
+      performer: "Robert Neukum"
+      person_id: "94589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Caren Preiss"
+      person_id: "14193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; Zizi"
+      performer: "Judy Sinclair"
+      person_id: "60815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Olympic; Singing Ensemble"
+      performer: "Curt Stafford"
+      person_id: "20120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deck Walker; Show Girl"
+      performer: "Junior Standish"
+      person_id: "pbp-juniorstandish"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Evelyn Taylor"
+      person_id: "33016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Norma Thornton"
+      person_id: "85342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Lucille Udovick"
+      person_id: "69962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "David Vogel"
+      person_id: "22384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Polly Ward"
+      person_id: "90321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Prue Ward"
+      person_id: "90468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Beverly Weston"
+      person_id: "10975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; George"
+      performer: "Eddie Weston"
+      person_id: "26832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl; Sun Bather"
+      performer: "Marjorie Winters"
+      person_id: "74523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Helen Wood"
+      person_id: "45709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifi; Singing Ensemble"
+      performer: "Hope Zee"
+      person_id: "47261"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Henry Spofford"
+      performer: "George S Irving"
+      person_id: "39347"
+      covers: null
+      start: null
+      end: null
+    - character: "Josephus Gage"
+      performer: "Curt Stafford"
+      person_id: "20120"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorothy Shaw"
+      performer: "Joan Coburn"
+      person_id: "55867"
+      covers: null
+      start: null
+      end: null
+    - character: "Gloria Stark"
+      performer: "Evelyn Taylor"
+      person_id: "33016"
+      covers: null
+      start: null
+      end: null
+    - character: "Taxi Driver"
+      performer: "Bill Bradley"
+      person_id: "11051"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -492,6 +865,10 @@ people:
       role: "dance music arranger"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -500,6 +877,14 @@ people:
       role: "director (staging)"
       name: "John C Wilson"
       person_id: "57054"
+    - department: "direction"
+      role: "Staging"
+      name: "John C Wilson"
+      person_id: "57054"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Agnes de+Mille"
+      person_id: "1397"
     - department: "design"
       role: "costume designer"
       name: "Miles White"
@@ -512,7 +897,21 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
-  producers: []
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+  producers:
+    - role: "Producer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - role: "Producer"
+      name: "Herman Levin"
+      person_id: "46811"
   crew:
     - role: "general stage manager"
       name: "Frank Coletti"
@@ -523,8 +922,49 @@ people:
     - role: "stage manager"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "General Stage Manager"
+      name: "Frank Coletti"
+      person_id: "35308"
+    - role: "Stage Manager"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Assistant Stage Manager"
+      name: "Richard Smith"
+      person_id: "93159"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jay Harnick"
+      person_id: "53285"
+      character: "Deck Steward; Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Lucille Udovick"
+      person_id: "69962"
+      character: "Lady Phyllis Beekman"
+    - role: "Replacement Performer"
+      name: "Bibi Osterwald"
+      person_id: "11000"
+      character: "Lorelei Lee"
+    - role: "Replacement Performer"
+      name: "Eddie Weston"
+      person_id: "26832"
+      character: "Louis Lemanteur"
+    - role: "Replacement Performer"
+      name: "Crandall Diehl"
+      person_id: "20013"
+      character: "Mr. Esmond, Sr."
+    - role: "Replacement Performer"
+      name: "Alicia Krug"
+      person_id: "3531"
+      character: "Mrs. Ella Spofford"
+    - role: "Replacement Performer"
+      name: "William Diehl"
+      person_id: "110498"
+      character: "Robert Lemanteur"
+    - role: "Replacement Performer"
+      name: "Beth Douglas"
+      person_id: "pbp-bethdouglas"
+      character: "Singing Ensemble"
 box_office:
   source: null
   first_week: null
@@ -554,11 +994,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -594,6 +1032,7 @@ The musical opened on Broadway in 1949 (running for 740 performances and introdu
 | --- | --- |
 | Opened | 1949-12-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-09-15 |
 | Performances | 740 |
 | Intermissions | 1 |
@@ -609,7 +1048,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Flower Girl; Dancing Ensemble | Nicole France |
 | A Steward | Jerry Craig |
+| A Steward; Singing Ensemble | Jerry Craig |
+| An Olympic; Singing Ensemble | Curt Stafford |
+| As Himself | Cholly Atkins |
+| As Himself | Charles "Honi" Coles |
+| Bill, a dancer | Peter Birch |
 | Dance Team | "Honi" Charles Coles |
 | Dancer | Bill Bradley |
 | Dancer | Charles Basile |
@@ -625,7 +1070,32 @@ No pre-Broadway engagement recorded.
 | Dancer | Prue Ward |
 | Dancer | Rex Cooper |
 | Dancer | Robert Cooper |
+| Dancing Ensemble | Suzanne Ames |
+| Dancing Ensemble | Bill Bradley |
+| Dancing Ensemble | Caren Preiss |
+| Dancing Ensemble | Charles Basile |
+| Dancing Ensemble | Evelyn Taylor |
+| Dancing Ensemble | Florence Baum |
+| Dancing Ensemble | Alicia Krug |
+| Dancing Ensemble | Helen Wood |
+| Dancing Ensemble | John Laverty |
+| Dancing Ensemble | Aristide J Ginoulias |
+| Dancing Ensemble | Mary Martinet |
+| Dancing Ensemble | Norma Thornton |
+| Dancing Ensemble | Patty Ann Jackson |
+| Dancing Ensemble | Pauline Goddard |
+| Dancing Ensemble | Polly Ward |
+| Dancing Ensemble | Prue Ward |
+| Dancing Ensemble | Rex Cooper |
+| Dancing Ensemble; Frank | Robert Cooper |
+| Dancing Ensemble; George | Eddie Weston |
+| Dancing Ensemble; Leon, a valet | Peter Holmes |
+| Dancing Ensemble; Maitre d'Hotel | Crandall Diehl |
 | Deck Steward | Shelton Lewis |
+| Deck Steward; Singing Ensemble | Bob Burkhardt |
+| Deck Steward; Singing Ensemble | Shelton Lewis |
+| Deck Walker; Show Girl | Fran Keegan |
+| Deck Walker; Show Girl | Junior Standish |
 | Dorothy Shaw | Yvonne Adair |
 | Ensemble/Other Roles | Suzanne Ames |
 | Ensemble/Other Roles | Beverly Jane Weston |
@@ -649,39 +1119,77 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Pat Donohue |
 | Ensemble/Other Roles | Peter Birch |
 | Ensemble/Other Roles | Polly Ward |
+| Fifi; Singing Ensemble | Hope Zee |
 | George | Eddie Weston |
 | Gloria Stark | Anita Alvarez |
 | Gus Esmond | Jack McCauley |
+| Gus Esmond | John McCauley |
+| Headwaiter; Taxi Driver | Kazimir Kokic |
 | Henry Spofford | Eric Brotherson |
 | Josephus Gage | George S Irving |
 | Lady Phyllis Beekman | Reta Shaw |
 | Lorelei Lee | Bibi Osterwald |
 | Lorelei Lee | Carol Channing |
 | Louis Lemanteur | Howard Morris |
+| Louis Lemanteur, his son | Howard Morris |
 | Mr. Esmond, Sr. | Irving Mitchell |
 | Mrs. Ella Spofford | Alice Pearce |
 | Pierre | Bob Neukum |
+| Pierre, a steward; Singing Ensemble | Robert Neukum |
+| Policeman; Singing Ensemble | William Diehl |
 | Robert Lemanteur | Mort Marshall |
 | Show Girl | Anna Rita Duffy |
 | Show Girl | Annette Kohl |
 | Show Girl | Marjorie Winters |
+| Show Girl; Sun Bather | Marjorie Winters |
+| Show Girl; Sun Bather | Pat Donohue |
 | Singer | William Diehl |
 | Singer | Curt Stafford |
 | Singer | Ellen McCown |
 | Singer | Hope Zee |
+| Singing Ensemble | Beverly Weston |
+| Singing Ensemble | Candy Montgomery |
+| Singing Ensemble | David Vogel |
+| Singing Ensemble | Ellen McCown |
+| Singing Ensemble | Angela Castle |
+| Singing Ensemble | Joan Coburn |
+| Singing Ensemble | Lucille Udovick |
+| Singing Ensemble; The Tenor | William Krach |
+| Singing Ensemble; Zizi | Judy Sinclair |
 | Sir Francis Beekman | Rex Evans |
+| Unnamed role | Shirl Conway |
 | Zizi | Judy Sinclair |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dorothy Shaw | Joan Coburn | Understudy/Swing |
+| Gloria Stark | Evelyn Taylor | Understudy/Swing |
+| Henry Spofford | George S Irving | Understudy/Swing |
+| Josephus Gage | Curt Stafford | Understudy/Swing |
+| Taxi Driver | Bill Bradley | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Deck Steward; Singing Ensemble | Jay Harnick | Replacement Performer |
+| Lady Phyllis Beekman | Lucille Udovick | Replacement Performer |
+| Lorelei Lee | Bibi Osterwald | Replacement Performer |
+| Louis Lemanteur | Eddie Weston | Replacement Performer |
+| Mr. Esmond, Sr. | Crandall Diehl | Replacement Performer |
+| Mrs. Ella Spofford | Alicia Krug | Replacement Performer |
+| Robert Lemanteur | William Diehl | Replacement Performer |
+| Singing Ensemble | Beth Douglas | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Milton Rosenstock |
 | composer | Jule Styne |
 | dance music arranger | Trude Rittman |
 | lyricist | Leo Robin |
@@ -693,6 +1201,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Agnes de+Mille |
+| Staging | John C Wilson |
 | choreographer | Agnes De Mille |
 | director (staging) | John C Wilson |
 
@@ -700,6 +1210,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Lighting Design | Peggy Clark |
 | costume designer | Miles White |
 | lighting designer | Peggy Clark |
 | production designer | Oliver Smith |
@@ -708,6 +1220,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Philip Adler |
+| Press Representative | Frank Goodman, Peggy Phillips, Richard Maney |
+| Producer | Herman Levin, Oliver Smith |
 | company manager | Alex Cohen |
 | general manager | Philip Adler |
 | press representative | Peggy Phillips |
@@ -716,6 +1231,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Richard Smith |
+| General Stage Manager | Frank Coletti |
+| Stage Manager | Samuel Liff |
 | assistant stage manager | Richard Smith |
 | general stage manager | Frank Coletti |
 | stage manager | Samuel Liff |
@@ -728,6 +1246,19 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the Novel | Anita Loos |
+| Assistant to Miss De Mille | Dania Krupska |
+| Assistant to Mr. White | Frank Thompson |
+| Assistant to Mr. Wilson | Bob Ingham |
+| Book | Anita Loos, Joseph A Fields |
+| Dance Arrangements | Trude Rittman |
+| Lyrics | Leo Robin |
+| Music | Jule Styne |
+| Music Publisher | J. J. Robbins &amp; Sons, Inc. |
+| Musical Arrangements | Don Walker |
+| Orchestra Manager | Morris Stonzek |
+| Production Design | Oliver Smith |
+| Vocal Direction and Arrangements | Hugh Martin |
 | assistant to miss demille | Dania Krupska |
 | assistant to mr. white | Frank Thompson |
 | assistant to mr. wilson | Bob Ingham |
@@ -761,14 +1292,13 @@ The Americans miss the United States ("Homesick Blues") and go home. Lorelei del
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

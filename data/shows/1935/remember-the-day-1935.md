@@ -177,6 +177,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Roberts"
+      performer: "Jane Seymour"
+      person_id: "pbp-janeseymour"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dewey Roberts; Mrs. Roberts"
+      performer: "Frankie Thomas"
+      person_id: "pbp-frankiethomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Keenan Wynn"
+      person_id: "pbp-keenanwynn"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,12 +206,23 @@ people:
       role: "director (staging)"
       name: "Melville Burke"
       person_id: "78147"
+    - department: "direction"
+      role: "Staging"
+      name: "Melville Burke"
+      person_id: "78147"
     - department: "design"
       role: "scenic designer"
       name: "S Syrjala"
       person_id: "97679"
+    - department: "design"
+      role: "Scenic Design"
+      name: "S Syrjala"
+      person_id: "97679"
   producers:
     - role: "producer"
+      name: "Philip Dunning"
+      person_id: "89708"
+    - role: "Producer"
       name: "Philip Dunning"
       person_id: "89708"
   crew: []
@@ -266,6 +298,7 @@ Remember the Day is a 1941 American drama film  directed by Henry King and starr
 | --- | --- |
 | Opened | 1935-09-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 122 |
 | Intermissions | 0 |
@@ -288,6 +321,7 @@ No pre-Broadway engagement recorded.
 | D.R. Roberts | Grant Mills |
 | Dan Hopkins | Russell Hardie |
 | Dewey Roberts | Frank M. Thomas Jr. |
+| Dewey Roberts; Mrs. Roberts | Frankie Thomas |
 | Dorothy | Edna Hagan |
 | Edith Phelps | Martha Hodge |
 | Ellen Talbot | Charita Bauer |
@@ -298,8 +332,10 @@ No pre-Broadway engagement recorded.
 | Mr. Phelps | Charles Walton |
 | Mr. Steel | J Hammond Dailey |
 | Mrs. Roberts | Frank Thomas |
+| Mrs. Roberts | Jane Seymour |
 | Nora Trinell | Francesca Bruning |
 | Reporter | "i" Keenan Wynn |
+| Reporter | Keenan Wynn |
 | Steve Hill | Joe Brown Jr. |
 | Tom | Robert Mayors |
 
@@ -309,6 +345,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -317,18 +357,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Melville Burke |
 | director (staging) | Melville Burke |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | S Syrjala |
 | scenic designer | S Syrjala |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Philip Dunning |
 | producer | Philip Dunning |
 
 ## Stage Crew
@@ -343,6 +386,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Philip Dunning, Philo Higley |
 | playwright | Philo Higley |
 
 ## Box Office

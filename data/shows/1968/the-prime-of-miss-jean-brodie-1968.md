@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-12-26"
   opening: "1968-01-16"
   closing: "1968-12-14"
 counts:
-  previews: null
+  previews: 8
   performances: 379
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1968-01-16"
       end: "1968-12-14"
@@ -191,14 +191,90 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Tudi Wiggins"
+      person_id: "106299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Perry"
+      performer: "Douglass Watson"
+      person_id: "25774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary MacGregor"
+      performer: "K T Baumann"
+      person_id: "61662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McCready; Citizen, Girl Guide, Schoolgirl, etc."
+      performer: "Brooks Morton"
+      person_id: "13096"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jenny"
+      performer: "Jane Actman"
+      person_id: "52448"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss MacKay"
+      performer: "Sheila Coonan"
+      person_id: "99620"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary MacGregor; Monica"
+      performer: "Nora Heflin"
+      person_id: "85191"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Brodie"
+      performer: "Denise Huot"
+      person_id: "22968"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandy; Sister Helena"
+      performer: "Roberta Maxwell"
+      person_id: "95070"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Perry"
+      performer: "Jim Oyster"
+      person_id: "55533"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music composed and arranged"
+      name: "John Cook"
+      person_id: "pbp-johncook"
     - department: "direction"
       role: "director"
       name: "Michael Langham"
       person_id: "78877"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Langham"
+      person_id: "78877"
+    - department: "direction"
+      role: "Managing Director of the Helen Hayes Theatre"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - department: "design"
       role: "costume designer"
       name: "Jane Greenwood"
@@ -211,6 +287,18 @@ people:
       role: "associate designer"
       name: "Paul Trautvetter"
       person_id: "88050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
   producers:
     - role: "assistant to the producer"
       name: "Malcolm Wells"
@@ -219,6 +307,9 @@ people:
       name: "Robert W Dowling"
       person_id: "94942"
     - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
       name: "Robert Whitehead"
       person_id: "94992"
   crew:
@@ -231,8 +322,48 @@ people:
     - role: "assistant stage manager"
       name: "William Webster"
       person_id: "111692"
+    - role: "Production Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "Assistant Stage Manager"
+      name: "William Webster"
+      person_id: "111692"
+    - role: "Second Assistant Stage Manager"
+      name: "Jim Oyster"
+      person_id: "55533"
+    - role: "Stage Manager"
+      name: "Phil King"
+      person_id: "89588"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Deidre Moore"
+      person_id: "22796"
+      character: "Citizen, Girl Guide, Schoolgirl, etc."
+    - role: "Replacement Performer"
+      name: "Jack Knight"
+      person_id: "pbp-jackknight"
+      character: "Citizen, Girl Guide, Schoolgirl, etc."
+    - role: "Replacement Performer"
+      name: "Joanne Moore"
+      person_id: "pbp-joannemoore"
+      character: "Citizen, Girl Guide, Schoolgirl, etc."
+    - role: "Replacement Performer"
+      name: "Janice Mars"
+      person_id: "52993"
+      character: "Citizen, Girl Guide, Schoolgirl, etc.; Miss MacKay; Sister Helena"
+    - role: "Replacement Performer"
+      name: "Jane Hallaren"
+      person_id: "52599"
+      character: "Citizen, Girl Guide, Schoolgirl, etc.; Sandy"
+    - role: "Replacement Performer"
+      name: "Brooks Morton"
+      person_id: "13096"
+      character: "Gordon Lowther"
+    - role: "Replacement Performer"
+      name: "Tudi Wiggins"
+      person_id: "106299"
+      character: "Jean Brodie"
 box_office:
   source: null
   first_week: null
@@ -277,11 +408,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -306,7 +434,7 @@ sources:
 
 # The Prime of Miss Jean Brodie
 
-*Original play · opened 16 January 1968 at the Hayes Theatre, New York*
+*Original play · opened 16 January 1968 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -318,12 +446,13 @@ The Prime of Miss Jean Brodie premiered at the 1969 Cannes Film Festival, where 
 | Field | Value |
 | --- | --- |
 | Opened | 1968-01-16 |
-| Previewed from | — |
+| Previewed from | 1967-12-26 |
+| Previews | 8 |
 | Closed | 1968-12-14 |
 | Performances | 379 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -349,35 +478,65 @@ No pre-Broadway engagement recorded.
 | Gordon Lowther | Joseph Maher |
 | Jean Brodie | Zoe Caldwell |
 | Jenny | Diana Davila |
+| Mary MacGregor | K T Baumann |
 | Mary MacGregor | Kathryn Baumann |
+| McCready; Citizen, Girl Guide, Schoolgirl, etc. | Brooks Morton |
 | Miss Campbell | Sheila Coonan |
 | Miss MacKay | Lennox Milne |
 | Monica | Catherine Burns |
 | Mr. Perry | Douglas Watson |
+| Mr. Perry | Douglass Watson |
 | Sandy | Amy Taubin |
 | Sister Helena | Denise Huot |
 | Teddy Lloyd | Roy Cooper |
+| Unnamed role | Tudi Wiggins |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jean Brodie | Denise Huot | Understudy/Swing |
+| Jenny | Jane Actman | Understudy/Swing |
+| Mary MacGregor; Monica | Nora Heflin | Understudy/Swing |
+| Miss MacKay | Sheila Coonan | Understudy/Swing |
+| Mr. Perry | Jim Oyster | Understudy/Swing |
+| Sandy; Sister Helena | Roberta Maxwell | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Citizen, Girl Guide, Schoolgirl, etc. | Deidre Moore | Replacement Performer |
+| Citizen, Girl Guide, Schoolgirl, etc. | Jack Knight | Replacement Performer |
+| Citizen, Girl Guide, Schoolgirl, etc. | Joanne Moore | Replacement Performer |
+| Citizen, Girl Guide, Schoolgirl, etc.; Miss MacKay; Sister Helena | Janice Mars | Replacement Performer |
+| Citizen, Girl Guide, Schoolgirl, etc.; Sandy | Jane Hallaren | Replacement Performer |
+| Gordon Lowther | Brooks Morton | Replacement Performer |
+| Jean Brodie | Tudi Wiggins | Replacement Performer |
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music composed and arranged | John Cook |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Langham |
+| Managing Director of the Helen Hayes Theatre | Louis A Lotito |
 | director | Michael Langham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | associate designer | Paul Trautvetter |
 | costume designer | Jane Greenwood |
 | lighting designer | Jo Mielziner |
@@ -386,6 +545,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs |
+| Associate Press Representative | Ruth Cage |
+| Casting | Terry Fay |
+| Company Manager | James Walsh |
+| General Manager | Oscar E Olesen |
+| Press Representative | Seymour Krawitz |
+| Producer | Robert Whitehead |
 | advertising | Hy Jacobs |
 | assistant to the producer | Malcolm Wells |
 | associate press representative | Ruth Cage |
@@ -400,6 +566,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Webster |
+| Production Stage Manager | Harry Young |
+| Second Assistant Stage Manager | Jim Oyster |
+| Stage Manager | Phil King |
 | assistant stage manager | William Webster |
 | production stage manager | Harry Young |
 | second assistant stage manager | Jim Oyster |
@@ -412,6 +582,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the novel by | Muriel Spark |
+| Photographer | Friedman-Abeles |
+| Produced in association with | Robert W Dowling |
+| Writer | Jay Presson Allen |
 | assistant to miss greenwood | Richard Fuhrman |
 | production assistant | Doris Blum |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -446,14 +620,12 @@ Sandy, Monica, and Jenny graduate and leave the school. As Sandy departs, her fa
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

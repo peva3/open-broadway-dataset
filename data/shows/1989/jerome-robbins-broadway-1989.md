@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-01-09"
   opening: "1989-02-26"
   closing: "1990-09-01"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1989-02-26"
       end: "1990-09-01"
@@ -464,7 +464,815 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Cigar \"Gypsy\"; Emcee \"On The Town\"; Floy \"High Button Shoes\"; Pa \"High Button Shoes\"; Pseudolus \"A Funny Thing Happened On The Way To The Forum\"; Tevye \"Fiddler on the Roof\"; The Setter (Overture)"
+      performer: "Jason Alexander"
+      person_id: "53102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anita \"West Side Story\"; Company Member of \"...Forum\"; Peter Pan \"Peter Pan\""
+      performer: "Charlotte d'Amboise"
+      person_id: "17405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cleve Asbury"
+      person_id: "19007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Angelo Fraboni"
+      person_id: "5022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff Gardner"
+      person_id: "54175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Childers"
+      person_id: "pbp-christopherchilders"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maureen Moore"
+      person_id: "77080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Rivera"
+      person_id: "52092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kipling Houston"
+      person_id: "pbp-kiplinghouston"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harrison Beal"
+      person_id: "43667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ned Hannah"
+      person_id: "84043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alan Ariano"
+      person_id: "1750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Karen Mason"
+      person_id: "61814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lori Werner"
+      person_id: "68658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Dancer \"Miss Liberty\" / \"Call Me Madam\"; Gaby \"On The Town\"; Tony \"West Side Story\"; Company Member of \"...Forum\""
+      performer: "Robert La Fosse"
+      person_id: "94373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Timid Girl \"Billion Dollar Baby\"; Bathing Beauty \"High Button Shoes\"; Company Member of \"...Forum\"; Electra \"Gypsy\"; Golde \"Fiddler on the Roof\""
+      performer: "Susann Fletcher"
+      person_id: "102229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolores Dolores \"On The Town\"; Fruma-Sarah \"Fiddler on the Roof\"; Mama Crook \"High Button Shoes\"; Royal Singer \"The King and I\"; Shark Girl \"West Side Story\""
+      performer: "Nancy Hess"
+      person_id: "83500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Protean \"A Funny Thing Happened On The Way To The Forum\"; Ozzie \"On The Town\"; Uncle Willy \"High Button Shoes\""
+      performer: "Michael Kubala"
+      person_id: "78866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Dancer \"Miss Liberty\" / \"Call Me Madam\"; Socialite \"Billion Dollar Baby\""
+      performer: "Jane Lanier"
+      person_id: "52648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Protean \"A Funny Thing Happened On The Way To The Forum\"; Jet \"West Side Story\"; King Simon \"The King and I\"; The Fiddler \"Fiddler on the Roof\""
+      performer: "Joey McKneely"
+      person_id: "56662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Dancer \"Miss Liberty\" / \"Call Me Madam\"; Company Member of \"...Forum\""
+      performer: "Luis Perez"
+      person_id: "70137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ma \"High Button Shoes\"; Tessie \"Gypsy\""
+      performer: "Faith Prince"
+      person_id: "33387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty \"High Button Shoes\"; Company Member of \"...Forum\"; Hildy \"On The Town\"; Mazeppa \"Gypsy\"; Overture Singer; Rosalia \"West Side Story\""
+      performer: "Debbie Gravitte"
+      person_id: "22632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Protean \"A Funny Thing Happened On The Way To The Forum\"; Chip \"On The Town\"; Papa Crook \"High Button Shoes\"; Riff \"West Side Story\""
+      performer: "Scott Wise"
+      person_id: "99089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Somewhere\" Soloist \"West Side Story\"; Company Member of \"...Forum\"; Royal Singer \"The King and I\"; Singing Chorus \"High Button Shoes\""
+      performer: "Dorothy Benham"
+      person_id: "24868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bottle Dancer \"Fiddler on the Roof\"; Jet \"West Side Story\"; Royal Dancer \"The King and I\"; Sailor \"On The Town\"; Singing Chorus \"High Button Shoes\"; Younger Generation \"Billion Dollar Baby\""
+      performer: "Christophe Caballero"
+      person_id: "17993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel / George \"The King and I\"; Shark Girl \"West Side Story\""
+      performer: "Irene Cho"
+      person_id: "48413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Propman \"The King and I\"; Shark \"West Side Story\""
+      performer: "Jamie Cohen"
+      person_id: "52340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty \"High Button Shoes\"; Graziella \"West Side Story\"; Royal Dancer \"The King and I\"; Wendy \"Peter Pan\""
+      performer: "Donna Di Meo"
+      person_id: "24438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Singer \"The King and I\"; Shark Girl \"West Side Story\"; Singing Chorus \"High Button Shoes\""
+      performer: "Donna Marie Asbury"
+      person_id: "pbp-donnamarieasbury"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bottle Dancer \"Fiddler on the Roof\"; Cop \"High Button Shoes\"; Royal Dancer \"The King and I\"; Shark \"West Side Story\""
+      performer: "Mark Esposito"
+      person_id: "74624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jet \"West Side Story\"; Older Generation \"Billion Dollar Baby\"; Propman \"The King and I\"; Twin \"High Button Shoes\""
+      performer: "Scott Fowler"
+      person_id: "98974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Collegiate \"Billion Dollar Baby\"; Cop \"High Button Shoes\"; Jet \"West Side Story\"; Propman \"The King and I\""
+      performer: "Angelo Fraboni"
+      person_id: "5022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernardo \"West Side Story\"; Propman \"The King and I\"; Singing Chorus \"High Button Shoes\"; Socialite \"Billion Dollar Baby\""
+      performer: "Nicholas Garr"
+      person_id: "84562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief of Police \"High Button Shoes\"; Company Member of \"...Forum\"; Gangster \"Billion Dollar Baby\"; Jet \"West Side Story\"; Sailor \"On The Town\""
+      performer: "Michael Scott Gregory"
+      person_id: "79154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bootlegger \"Billion Dollar Baby\"; Company Member of \"...Forum\"; Cop \"High Button Shoes\"; Jet \"West Side Story\""
+      performer: "Andrew Grose"
+      person_id: "4711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivy \"On The Town\"; Maria \"West Side Story\"; Twin \"High Button Shoes\""
+      performer: "Alexia Hess"
+      person_id: "2798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty \"High Button Shoes\"; Jet Girl \"West Side Story\"; Royal Singer \"The King and I\""
+      performer: "Louise Hickey"
+      person_id: "69479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cop \"High Button Shoes\"; Jet \"West Side Story\"; Royal Dancer \"The King and I\""
+      performer: "Eric A Hoisington"
+      person_id: "31096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandma Tzeitel \"Fiddler on the Roof\"; Jet Girl \"West Side Story\"; Older Generation \"Billion Dollar Baby\"; Singing Chorus \"High Button Shoes\"; Uncle Thomas \"The King and I\""
+      performer: "Barbara Hoon"
+      person_id: "8254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty \"High Button Shoes\"; Flapper \"Billion Dollar Baby\"; Shark Girl \"West Side Story\"; Topsy \"The King and I\""
+      performer: "JoAnn M Hunter"
+      person_id: "55798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bottle Dancer \"Fiddler on the Roof\"; Gangster \"Billion Dollar Baby\"; Propman \"The King and I\"; Shark \"West Side Story\"; Twin \"High Button Shoes\""
+      performer: "Scott Jovovich"
+      person_id: "99005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company Member of \"...Forum\"; Flapper \"Billion Dollar Baby\"; Jet Girl \"West Side Story\"; Louise \"Gypsy\""
+      performer: "Mary Ann Lamb"
+      person_id: "75541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Cop \"Billion Dollar Baby\"; Company Member of \"...Forum\"; First Workman \"On The Town\"; Shark \"West Side Story\"; Singing Chorus \"High Button Shoes\""
+      performer: "David Lowenstein"
+      person_id: "22010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company Member of \"...Forum\"; Doorman \"Billion Dollar Baby\"; Motel Kamzoil \"Fiddler on the Roof\"; Overture Singer; Shark \"West Side Story\"; Singing Chorus \"High Button Shoes\""
+      performer: "Michael Sutherland Lynch"
+      person_id: "pbp-michaelsutherlandlynch"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bootlegger \"Billion Dollar Baby\"; Cop \"High Button Shoes\"; Shark \"West Side Story\""
+      performer: "Julio Monge"
+      person_id: "61321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Good Time Charlie \"Billion Dollar Baby\"; Jet \"West Side Story\"; Pontdue \"High Button Shoes\"; The Rabbi \"Fiddler on the Roof\""
+      performer: "Troy Myers"
+      person_id: "106233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jet Girl \"West Side Story\"; Royal Dancer \"The King and I\"; Twin \"High Button Shoes\""
+      performer: "Maria Neenan"
+      person_id: "73124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company Member of \"...Forum\"; Jet \"West Side Story\"; Singing Chorus \"High Button Shoes\""
+      performer: "Jack Noseworthy"
+      person_id: "50538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John \"Peter Pan\"; Royal Dancer \"The King and I\"; Shark \"West Side Story\""
+      performer: "Steven Ochoa"
+      person_id: "101693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company Member of \"...Forum\"; Jet \"West Side Story\"; Sailor \"On The Town\"; Singing Chorus \"High Button Shoes\""
+      performer: "Kelly Patterson"
+      person_id: "63102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Propman \"The King and I\"; Shark \"West Side Story\"; Singing Chorus \"High Button Shoes\""
+      performer: "James Rivera"
+      person_id: "52092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company Member of \"...Forum\"; Lazar Wolf \"Fiddler on the Roof\"; Life Guard \"High Button Shoes\""
+      performer: "Tom Alan Robbins"
+      person_id: "105274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bottle Dancer \"Fiddler on the Roof\"; Company Member of \"...Forum\"; Cop \"High Button Shoes\"; Jet \"West Side Story\""
+      performer: "Gregory Schanuel"
+      person_id: "42008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty \"High Button Shoes\"; Royal Dancer \"The King and I\"; Shark Girl \"West Side Story\""
+      performer: "Renée Stork"
+      person_id: "92272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claire \"On The Town\"; Jet Girl \"West Side Story\"; Royal Singer \"The King and I\"; Singing Chorus \"High Button Shoes\""
+      performer: "Mary Ellen Stuart"
+      person_id: "75744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baby Crook \"High Button Shoes\"; Jet Girl \"West Side Story\"; Little Eva \"The King and I\"; Michael \"Peter Pan\"; Younger Generation \"Billion Dollar Baby\""
+      performer: "Linda Talcott"
+      person_id: "67828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty \"High Button Shoes\"; Jet Girl \"West Side Story\"; Royal Singer \"The King and I\"; Singing Chorus \"High Button Shoes\""
+      performer: "Leslie Trayer"
+      person_id: "pbp-leslietrayer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Dancer \"The King and I\"; Shark Girl \"West Side Story\"; Singing Chorus \"High Button Shoes\"; Tzeitel \"Fiddler on the Roof\""
+      performer: "Andi Tyler"
+      person_id: "4511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty \"High Button Shoes\"; Collegiate \"Billion Dollar Baby\"; Royal Dancer \"The King and I\"; Shark Girl \"West Side Story\""
+      performer: "Elaine Wright"
+      person_id: "28936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flapper \"Billion Dollar Baby\"; Fran \"High Button Shoes\"; Narrator \"The King and I\"; Shark Girl \"West Side Story\""
+      performer: "Barbara Yeager"
+      person_id: "8429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jet Girl \"West Side Story\"; Royal Dancer \"The King and I\"; Singing Chorus \"High Button Shoes\""
+      performer: "Alice Yearsley"
+      person_id: "3515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bill Burns"
+      person_id: "11061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jacquie Porter"
+      person_id: "51052"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Chief of Police; Ensemble; Papa Crook"
+      performer: "Richard Amaro"
+      person_id: "92469"
+      covers: null
+      start: null
+      end: null
+    - character: "Chief of Police; Ensemble; Jet; Uncle Willy"
+      performer: "Jeffrey Lee Broadhurst"
+      person_id: "54320"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Bill Brassea"
+      person_id: "11054"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "John MacInnis"
+      person_id: "58035"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Marc Villa"
+      person_id: "72065"
+      covers: null
+      start: null
+      end: null
+    - character: "Gaby; Jet"
+      performer: "Christophe Caballero"
+      person_id: "17993"
+      covers: null
+      start: null
+      end: null
+    - character: "Eliza"
+      performer: "Irene Cho"
+      person_id: "48413"
+      covers: null
+      start: null
+      end: null
+    - character: "Papa Crook"
+      performer: "Jamie Cohen"
+      person_id: "52340"
+      covers: null
+      start: null
+      end: null
+    - character: "2nd Dancer"
+      performer: "Charlotte d'Amboise"
+      person_id: "17405"
+      covers: null
+      start: null
+      end: null
+    - character: "2nd Dancer; Ensemble; Graziella; Ivy; Mama Crook; Twin"
+      performer: "Camille de Ganon"
+      person_id: "14099"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Erin Robbins"
+      person_id: "pbp-erinrobbins"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Scott Spahr"
+      person_id: "99064"
+      covers: null
+      start: null
+      end: null
+    - character: "Topsy"
+      performer: "Donna Di Meo"
+      person_id: "24438"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Andi Tyler"
+      person_id: "4511"
+      covers: null
+      start: null
+      end: null
+    - character: "Electra; Hildy; Mazeppa; Narrator; Rosalia; Singer"
+      performer: "Donna Marie Asbury"
+      person_id: "pbp-donnamarieasbury"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Nancy Ticotin"
+      person_id: "83601"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Donna Marie Asbury"
+      person_id: "pbp-donnamarieasbury"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Deanna D Wells"
+      person_id: "22611"
+      covers: null
+      start: null
+      end: null
+    - character: "3rd Dancer; Tony"
+      performer: "Scott Fowler"
+      person_id: "98974"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Troy Myers"
+      person_id: "106233"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Dancer; Tony"
+      performer: "Angelo Fraboni"
+      person_id: "5022"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble; King Simon; The Rabbi; Uncle Thomas"
+      performer: "Ramon Galindo"
+      person_id: "91245"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Christophe Caballero"
+      person_id: "17993"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mindy Cartwright"
+      person_id: "80226"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble; Uncle Willy"
+      performer: "Gregory Garrison"
+      person_id: "41969"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble; Twin"
+      performer: "Carolyn Goor"
+      person_id: "15011"
+      covers: null
+      start: null
+      end: null
+    - character: "3rd Protean; Ozzie; The Fiddler"
+      performer: "Michael Scott Gregory"
+      person_id: "79154"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Protean; Jet; Riff"
+      performer: "Andrew Grose"
+      person_id: "4711"
+      covers: null
+      start: null
+      end: null
+    - character: "Claire; Ma; Tessie"
+      performer: "Nancy Hess"
+      person_id: "83500"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dorothy Stanley"
+      person_id: "25408"
+      covers: null
+      start: null
+      end: null
+    - character: "Motel Kamzoil"
+      performer: "Eric A Hoisington"
+      person_id: "31096"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby Crook; Michael"
+      performer: "Barbara Hoon"
+      person_id: "8254"
+      covers: null
+      start: null
+      end: null
+    - character: "Eliza; Maria"
+      performer: "JoAnn M Hunter"
+      person_id: "55798"
+      covers: null
+      start: null
+      end: null
+    - character: "3rd Dancer"
+      performer: "Scott Jovovich"
+      person_id: "99005"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Somewhere\" Soloist; Dolores Dolores; Ensemble; Fruma-Sarah; Golde; Mama Crook; Mazeppa; Tessie"
+      performer: "Pamela Khoury"
+      person_id: "86654"
+      covers: null
+      start: null
+      end: null
+    - character: "Lazar Wolf; Pa"
+      performer: "Michael Kubala"
+      person_id: "78866"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tony Roberts"
+      person_id: "105955"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Terrence Mann"
+      person_id: "103492"
+      covers: null
+      start: null
+      end: null
+    - character: "Narrator"
+      performer: "Jane Lanier"
+      person_id: "52648"
+      covers: null
+      start: null
+      end: null
+    - character: "3rd Protean; Lazar Wolf"
+      performer: "David Lowenstein"
+      person_id: "22010"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Protean; Ozzie; Papa Crook"
+      performer: "Michael Sutherland Lynch"
+      person_id: "pbp-michaelsutherlandlynch"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble; Topsy"
+      performer: "Greta Martin"
+      person_id: "42047"
+      covers: null
+      start: null
+      end: null
+    - character: "Chief of Police; Gaby"
+      performer: "Joey McKneely"
+      person_id: "56662"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise; Tzeitel"
+      performer: "Maria Neenan"
+      person_id: "73124"
+      covers: null
+      start: null
+      end: null
+    - character: "2nd Protean; Chip; Grandma Tzeitel; John; Peter Pan"
+      performer: "Jack Noseworthy"
+      person_id: "50538"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Linda Talcott"
+      person_id: "67828"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Leslie Trayer"
+      person_id: "pbp-leslietrayer"
+      covers: null
+      start: null
+      end: null
+    - character: "2nd Protean; 3rd Dancer; Chip; Riff"
+      performer: "Kelly Patterson"
+      person_id: "63102"
+      covers: null
+      start: null
+      end: null
+    - character: "Dolores Dolores"
+      performer: "Faith Prince"
+      person_id: "33387"
+      covers: null
+      start: null
+      end: null
+    - character: "Cigar; Emcee; First Workman; Floy; Pa; Pseudolus; Tevye; The Setter"
+      performer: "Tom Alan Robbins"
+      person_id: "105274"
+      covers: null
+      start: null
+      end: null
+    - character: "Life Guard"
+      performer: "Gregory Schanuel"
+      person_id: "42008"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Gregory Schanuel"
+      person_id: "42008"
+      covers: null
+      start: null
+      end: null
+    - character: "Electra; Fruma-Sarah; Ma"
+      performer: "Mary Ellen Stuart"
+      person_id: "75744"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandma Tzeitel"
+      performer: "Linda Talcott"
+      person_id: "67828"
+      covers: null
+      start: null
+      end: null
+    - character: "Tzeitel"
+      performer: "Leslie Trayer"
+      person_id: "pbp-leslietrayer"
+      covers: null
+      start: null
+      end: null
+    - character: "Angel / George; Eliza; Ensemble; Louise; Maria; Twin; Wendy"
+      performer: "Ellen Troy"
+      person_id: "30019"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "JoAnn M Hunter"
+      person_id: "55798"
+      covers: null
+      start: null
+      end: null
+    - character: "Wendy"
+      performer: "Andi Tyler"
+      person_id: "4511"
+      covers: null
+      start: null
+      end: null
+    - character: "Anita"
+      performer: "Barbara Yeager"
+      person_id: "8429"
+      covers: null
+      start: null
+      end: null
+    - character: "Angel / George; Baby Crook; Ensemble; Little Eva; Michael; Topsy; Uncle Thomas"
+      performer: "Mindy Cartwright"
+      person_id: "80226"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -496,6 +1304,26 @@ people:
       role: "dance music arranger (\"the king and i\")"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Pamela Drews"
+      person_id: "86627"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "William David Brohn"
+      person_id: "110475"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Cynthia Onrubia"
@@ -508,6 +1336,30 @@ people:
       role: "choreographer"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "direction"
+      role: "Director"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Co-Director"
+      name: "Grover Dale"
+      person_id: "42124"
+    - department: "direction"
+      role: "\"West Side Story\" Co-Choreographer"
+      name: "Peter Gennaro"
+      person_id: "89167"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Jerry Mitchell"
+      person_id: "54992"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Cynthia Onrubia"
+      person_id: "20226"
     - department: "design"
       role: "costume designer (\"on the town\")"
       name: "Alvin Colt"
@@ -568,6 +1420,106 @@ people:
       role: "costume designer (\"a funny thing happened on the way to the forum\")"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Production Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Scenic Design (\"Peter Pan,\" \"Broadway at Night\")"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Scenic Design (\"Fiddler on the Roof\")"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Scenic Design (\"The King and I,\" \"Gypsy\")"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Design (\"On The Town,\" \"Billion Dollar Baby,\" \"High Button Shoes,\" \"West Side Story\")"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Scenic Design (\"A Funny Thing Happened On The Way To The Forum\")"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design (\"A Funny Thing Happened On The Way To The Forum\")"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design (\"Peter Pan\", \"Miss Liberty\" and \"Call Me Madam\" (\"Mr. Monotony\"))"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Supervising Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Costume Design (\"On The Town\")"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Costume Design (\"Gypsy\")"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design (\"Billion Dollar Baby,\" \"West Side Story,\" \"The King and I\")"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Costume Design (\"High Button Shoes\")"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Costume Design (\"Fiddler on the Roof\")"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Charles E McCarry"
+      person_id: "16231"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Mary L. Hayes"
+      person_id: "pbp-marylhayes"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Marsha L Eck"
+      person_id: "74950"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "David Finn"
+      person_id: "21734"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -575,6 +1527,21 @@ people:
     - role: "producer"
       name: "Byron Goldman"
       person_id: "13634"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Suntory International Corporation"
+      person_id: "102013"
+    - role: "Producer"
+      name: "Byron Goldman"
+      person_id: "13634"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
   crew:
     - role: "production stage manager"
       name: "Beverley Randolph"
@@ -582,6 +1549,24 @@ people:
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "Production Stage Manager"
+      name: "Beverley Randolph"
+      person_id: "10917"
+    - role: "Stage Manager"
+      name: "Jim Woolley"
+      person_id: "55595"
+    - role: "Production Stage Manager"
+      name: "Clayton Phillips"
+      person_id: "18938"
+    - role: "Stage Manager"
+      name: "Dale Kaufman"
+      person_id: "20525"
+    - role: "Stage Manager"
+      name: "Pamela Singer"
+      person_id: "86685"
+    - role: "Assistant Stage Manager"
+      name: "Joe Konicki"
+      person_id: "pbp-joekonicki"
   orchestra:
     - instrument: "trombone"
       performer: "Dean Plank"
@@ -639,7 +1624,263 @@ people:
       performer: "Wilmer Wise"
       person_id: "111866"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Pamela Drews"
+      person_id: "86627"
+      chair: null
+    - instrument: "Violin"
+      performer: "Robert Chausow"
+      person_id: "pbp-robertchausow"
+      chair: null
+    - instrument: "Bass"
+      performer: "Joe Bongiorno"
+      person_id: "pbp-joebongiorno"
+      chair: null
+    - instrument: "Cello"
+      performer: "Roger Shell"
+      person_id: "95462"
+      chair: null
+    - instrument: "Cello (Principal)"
+      performer: "Lanny Paykin"
+      person_id: "64603"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Richard Hagen"
+      person_id: "92787"
+      chair: null
+    - instrument: "French Horn (Principal)"
+      performer: "Ronald Sell"
+      person_id: "95810"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Joe Passaro"
+      person_id: "56456"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Bruce Bonvissuto"
+      person_id: "13132"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dean Plank"
+      person_id: "22588"
+      chair: null
+    - instrument: "Trombone (Principal)"
+      performer: "Jack Gale"
+      person_id: "50255"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Lorraine Cohen"
+      person_id: "pbp-lorrainecohen"
+      chair: null
+    - instrument: "Trumpet (Lead)"
+      performer: "James Hynes"
+      person_id: "51678"
+      chair: null
+    - instrument: "Trumpet (Lead)"
+      performer: "Wilmer Wise"
+      person_id: "111866"
+      chair: null
+    - instrument: "Viola"
+      performer: "Sarah Adams"
+      person_id: "98677"
+      chair: null
+    - instrument: "Viola (Principal)"
+      performer: "Karl Bargen"
+      person_id: "61877"
+      chair: null
+    - instrument: "Violin"
+      performer: "Dale Stuckenbruck"
+      person_id: "20546"
+      chair: null
+    - instrument: "Violin"
+      performer: "Miohiso Takada"
+      person_id: "80352"
+      chair: null
+    - instrument: "Violin"
+      performer: "Carol Pool"
+      person_id: "pbp-carolpool"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ann Leathers"
+      person_id: "pbp-annleathers"
+      chair: null
+    - instrument: "Violin"
+      performer: "Martin Agee"
+      person_id: "75206"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "John Campo"
+      person_id: "57068"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Alva Hunt"
+      person_id: "4071"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "John J Moses"
+      person_id: "57814"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Dorothy Stanley"
+      person_id: "25408"
+      character: "\"Somewhere\" Soloist"
+    - role: "Replacement Performer"
+      name: "Gregory Schanuel"
+      person_id: "42008"
+      character: "1st Dancer; 1st Protean; Tony"
+    - role: "Replacement Performer"
+      name: "Mark Bove"
+      person_id: "74589"
+      character: "1st Dancer; Bernardo; Life Guard; Papa Crook; Riff"
+    - role: "Replacement Performer"
+      name: "Angelo Fraboni"
+      person_id: "5022"
+      character: "1st Protean"
+    - role: "Replacement Performer"
+      name: "Tina Marie DeLeone"
+      person_id: "105137"
+      character: "2nd Dancer; Ensemble; Grandma Tzeitel; Graziella; Twin"
+    - role: "Replacement Performer"
+      name: "Gregory Garrison"
+      person_id: "41969"
+      character: "2nd Protean; Bottle Dancer; Chip; Jet; Life Guard; Motel Kamzoil; Ozzie; Papa Crook; Pontdue; The Fiddler; Twin"
+    - role: "Replacement Performer"
+      name: "Ned Hannah"
+      person_id: "84043"
+      character: "2nd Protean; Motel Kamzoil"
+    - role: "Replacement Performer"
+      name: "Michael Kubala"
+      person_id: "78866"
+      character: "3rd Dancer"
+    - role: "Replacement Performer"
+      name: "Cleve Asbury"
+      person_id: "19007"
+      character: "3rd Protean"
+    - role: "Replacement Performer"
+      name: "Greta Martin"
+      person_id: "42047"
+      character: "Angel / George; Narrator"
+    - role: "Replacement Performer"
+      name: "Lisa Leguillou"
+      person_id: "68013"
+      character: "Anita; Peter Pan"
+    - role: "Replacement Performer"
+      name: "Pamela Khoury"
+      person_id: "86654"
+      character: "Anita; Rosalia"
+    - role: "Replacement Performer"
+      name: "Ramon Galindo"
+      person_id: "91245"
+      character: "Baby Crook; Bottle Dancer; Michael; The Fiddler"
+    - role: "Replacement Performer"
+      name: "Andrea Leigh Smith"
+      person_id: "4589"
+      character: "Baby Crook; Ensemble; Little Eva; Louise; Michael; Uncle Thomas"
+    - role: "Replacement Performer"
+      name: "James Rivera"
+      person_id: "52092"
+      character: "Bernardo"
+    - role: "Replacement Performer"
+      name: "Troy Myers"
+      person_id: "106233"
+      character: "Bernardo; Riff"
+    - role: "Replacement Performer"
+      name: "Mark S Hoebee"
+      person_id: "74784"
+      character: "Bottle Dancer; Chief of Police; Chip; Ensemble; Papa Crook; Sailor; The Rabbi"
+    - role: "Replacement Performer"
+      name: "Stephen Reed"
+      person_id: "101385"
+      character: "Bottle Dancer; Chief of Police; Ensemble; Sailor; Twin; Uncle Willy"
+    - role: "Replacement Performer"
+      name: "Jim Borstelmann"
+      person_id: "55444"
+      character: "Bottle Dancer; Ensemble; Life Guard; Pontdue; Sailor; Twin; Uncle Willy"
+    - role: "Replacement Performer"
+      name: "Sergio Trujillo"
+      person_id: "99320"
+      character: "Bottle Dancer; King Simon"
+    - role: "Replacement Performer"
+      name: "Marc Villa"
+      person_id: "72065"
+      character: "Chip"
+    - role: "Replacement Performer"
+      name: "Jeff Gardner"
+      person_id: "54175"
+      character: "Cigar; Emcee; First Workman; Floy; Pa; Pseudolus; Tevye; The Setter"
+    - role: "Replacement Performer"
+      name: "Jamie Torcellini"
+      person_id: "52365"
+      character: "Cigar; Emcee; Floy; Pa; Pseudolus; Tevye; The Setter"
+    - role: "Replacement Performer"
+      name: "Leslie Trayer"
+      person_id: "pbp-leslietrayer"
+      character: "Claire; Fruma-Sarah; Ma"
+    - role: "Replacement Performer"
+      name: "Maureen Moore"
+      person_id: "77080"
+      character: "Electra; Peter Pan"
+    - role: "Replacement Performer"
+      name: "Alan Ariano"
+      person_id: "1750"
+      character: "First Workman"
+    - role: "Replacement Performer"
+      name: "John MacInnis"
+      person_id: "58035"
+      character: "Gaby; Ozzie"
+    - role: "Replacement Performer"
+      name: "Christopher Childers"
+      person_id: "pbp-christopherchilders"
+      character: "Gaby; Tony"
+    - role: "Replacement Performer"
+      name: "Karen Mason"
+      person_id: "61814"
+      character: "Golde"
+    - role: "Replacement Performer"
+      name: "Mindy Cartwright"
+      person_id: "80226"
+      character: "Grandma Tzeitel"
+    - role: "Replacement Performer"
+      name: "Nancy Ticotin"
+      person_id: "83601"
+      character: "Hildy; Mama Crook"
+    - role: "Replacement Performer"
+      name: "Carolyn Goor"
+      person_id: "15011"
+      character: "Ivy; Narrator; Tzeitel"
+    - role: "Replacement Performer"
+      name: "Bill Brassea"
+      person_id: "11054"
+      character: "Jet; John; The Fiddler"
+    - role: "Replacement Performer"
+      name: "David Lowenstein"
+      person_id: "22010"
+      character: "Pa; Tevye; The Setter"
+    - role: "Replacement Performer"
+      name: "Andi Tyler"
+      person_id: "4511"
+      character: "Rosalia"
+    - role: "Replacement Performer"
+      name: "Nancy Hess"
+      person_id: "83500"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Scott Jovovich"
+      person_id: "99005"
+      character: "Twin"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1989-01-15"
@@ -1073,11 +2314,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1104,7 +2343,7 @@ sources:
 
 # Jerome Robbins' Broadway
 
-*Original revue · opened 26 February 1989 at the Imperial Theatre (Broadway), New York*
+*Original revue · opened 26 February 1989 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -1115,12 +2354,13 @@ Jerome Robbins' Broadway is an anthology comprising musical numbers from shows t
 | Field | Value |
 | --- | --- |
 | Opened | 1989-02-26 |
-| Previewed from | — |
+| Previewed from | 1989-01-09 |
+| Previews | unknown |
 | Closed | 1990-09-01 |
 | Performances | 633 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -1132,19 +2372,56 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Somewhere" Soloist | Dorothy Benham |
+| "Somewhere" Soloist "West Side Story"; Company Member of "...Forum"; Royal Singer "The King and I"; Singing Chorus "High Button Shoes" | Dorothy Benham |
 | 1st Dancer | Luis Perez |
+| 1st Dancer "Miss Liberty" / "Call Me Madam"; Company Member of "...Forum" | Luis Perez |
 | 1st Protean | Scott Wise |
+| 1st Protean "A Funny Thing Happened On The Way To The Forum"; Chip "On The Town"; Papa Crook "High Button Shoes"; Riff "West Side Story" | Scott Wise |
+| 2nd Dancer "Miss Liberty" / "Call Me Madam"; Socialite "Billion Dollar Baby" | Jane Lanier |
+| 2nd Protean "A Funny Thing Happened On The Way To The Forum"; Jet "West Side Story"; King Simon "The King and I"; The Fiddler "Fiddler on the Roof" | Joey McKneely |
+| 3rd Dancer "Miss Liberty" / "Call Me Madam"; Gaby "On The Town"; Tony "West Side Story"; Company Member of "...Forum" | Robert La Fosse |
 | 3rd Protean | Michael Kubala |
+| 3rd Protean "A Funny Thing Happened On The Way To The Forum"; Ozzie "On The Town"; Uncle Willy "High Button Shoes" | Michael Kubala |
+| A Cop "Billion Dollar Baby"; Company Member of "...Forum"; First Workman "On The Town"; Shark "West Side Story"; Singing Chorus "High Button Shoes" | David Lowenstein |
+| A Timid Girl "Billion Dollar Baby"; Bathing Beauty "High Button Shoes"; Company Member of "...Forum"; Electra "Gypsy"; Golde "Fiddler on the Roof" | Susann Fletcher |
+| Angel / George "The King and I"; Shark Girl "West Side Story" | Irene Cho |
+| Anita "West Side Story"; Company Member of "...Forum"; Peter Pan "Peter Pan" | Charlotte d'Amboise |
+| Baby Crook "High Button Shoes"; Jet Girl "West Side Story"; Little Eva "The King and I"; Michael "Peter Pan"; Younger Generation "Billion Dollar Baby" | Linda Talcott |
 | Bathing Beauty | Susann Fletcher |
 | Bathing Beauty | Debbie Shapiro |
 | Bathing Beauty | Elaine Wright |
 | Bathing Beauty | Louise Hickey |
 | Bathing Beauty | Renée Stork |
+| Bathing Beauty "High Button Shoes"; Collegiate "Billion Dollar Baby"; Royal Dancer "The King and I"; Shark Girl "West Side Story" | Elaine Wright |
+| Bathing Beauty "High Button Shoes"; Company Member of "...Forum"; Hildy "On The Town"; Mazeppa "Gypsy"; Overture Singer; Rosalia "West Side Story" | Debbie Gravitte |
+| Bathing Beauty "High Button Shoes"; Flapper "Billion Dollar Baby"; Shark Girl "West Side Story"; Topsy "The King and I" | JoAnn M Hunter |
+| Bathing Beauty "High Button Shoes"; Graziella "West Side Story"; Royal Dancer "The King and I"; Wendy "Peter Pan" | Donna Di Meo |
+| Bathing Beauty "High Button Shoes"; Jet Girl "West Side Story"; Royal Singer "The King and I" | Louise Hickey |
+| Bathing Beauty "High Button Shoes"; Jet Girl "West Side Story"; Royal Singer "The King and I"; Singing Chorus "High Button Shoes" | Leslie Trayer |
+| Bathing Beauty "High Button Shoes"; Royal Dancer "The King and I"; Shark Girl "West Side Story" | Renée Stork |
+| Bernardo "West Side Story"; Propman "The King and I"; Singing Chorus "High Button Shoes"; Socialite "Billion Dollar Baby" | Nicholas Garr |
+| Bootlegger "Billion Dollar Baby"; Company Member of "...Forum"; Cop "High Button Shoes"; Jet "West Side Story" | Andrew Grose |
+| Bootlegger "Billion Dollar Baby"; Cop "High Button Shoes"; Shark "West Side Story" | Julio Monge |
 | Bottle Dancer | Greg Schanuel |
+| Bottle Dancer "Fiddler on the Roof"; Company Member of "...Forum"; Cop "High Button Shoes"; Jet "West Side Story" | Gregory Schanuel |
+| Bottle Dancer "Fiddler on the Roof"; Cop "High Button Shoes"; Royal Dancer "The King and I"; Shark "West Side Story" | Mark Esposito |
+| Bottle Dancer "Fiddler on the Roof"; Gangster "Billion Dollar Baby"; Propman "The King and I"; Shark "West Side Story"; Twin "High Button Shoes" | Scott Jovovich |
+| Bottle Dancer "Fiddler on the Roof"; Jet "West Side Story"; Royal Dancer "The King and I"; Sailor "On The Town"; Singing Chorus "High Button Shoes"; Younger Generation "Billion Dollar Baby" | Christophe Caballero |
+| Chief of Police "High Button Shoes"; Company Member of "...Forum"; Gangster "Billion Dollar Baby"; Jet "West Side Story"; Sailor "On The Town" | Michael Scott Gregory |
+| Cigar "Gypsy"; Emcee "On The Town"; Floy "High Button Shoes"; Pa "High Button Shoes"; Pseudolus "A Funny Thing Happened On The Way To The Forum"; Tevye "Fiddler on the Roof"; The Setter (Overture) | Jason Alexander |
+| Claire "On The Town"; Jet Girl "West Side Story"; Royal Singer "The King and I"; Singing Chorus "High Button Shoes" | Mary Ellen Stuart |
+| Collegiate "Billion Dollar Baby"; Cop "High Button Shoes"; Jet "West Side Story"; Propman "The King and I" | Angelo Fraboni |
 | Company Member of "...Forum" | Tom Robbins |
 | Company Member of "...Forum" | Andrew Grose |
+| Company Member of "...Forum"; Doorman "Billion Dollar Baby"; Motel Kamzoil "Fiddler on the Roof"; Overture Singer; Shark "West Side Story"; Singing Chorus "High Button Shoes" | Michael Sutherland Lynch |
+| Company Member of "...Forum"; Flapper "Billion Dollar Baby"; Jet Girl "West Side Story"; Louise "Gypsy" | Mary Ann Lamb |
+| Company Member of "...Forum"; Jet "West Side Story"; Sailor "On The Town"; Singing Chorus "High Button Shoes" | Kelly Patterson |
+| Company Member of "...Forum"; Jet "West Side Story"; Singing Chorus "High Button Shoes" | Jack Noseworthy |
+| Company Member of "...Forum"; Lazar Wolf "Fiddler on the Roof"; Life Guard "High Button Shoes" | Tom Alan Robbins |
 | Cop | Eric A Hoisington |
+| Cop "High Button Shoes"; Jet "West Side Story"; Royal Dancer "The King and I" | Eric A Hoisington |
 | Dolores Dolores | Nancy Hess |
+| Dolores Dolores "On The Town"; Fruma-Sarah "Fiddler on the Roof"; Mama Crook "High Button Shoes"; Royal Singer "The King and I"; Shark Girl "West Side Story" | Nancy Hess |
 | Doorman | Michael Lynch |
 | Eliza | Susan Kikuchi |
 | Ensemble | Camille de Ganon |
@@ -1159,22 +2436,35 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ramon Galindo |
 | Ensemble | Richard Amaro |
 | First Workman | David Lowenstein |
+| Flapper "Billion Dollar Baby"; Fran "High Button Shoes"; Narrator "The King and I"; Shark Girl "West Side Story" | Barbara Yeager |
 | Fran | Barbara Yeager |
+| Good Time Charlie "Billion Dollar Baby"; Jet "West Side Story"; Pontdue "High Button Shoes"; The Rabbi "Fiddler on the Roof" | Troy Myers |
+| Grandma Tzeitel "Fiddler on the Roof"; Jet Girl "West Side Story"; Older Generation "Billion Dollar Baby"; Singing Chorus "High Button Shoes"; Uncle Thomas "The King and I" | Barbara Hoon |
 | Graziella | Donna Di Meo |
+| Ivy "On The Town"; Maria "West Side Story"; Twin "High Button Shoes" | Alexia Hess |
 | Jet | Angelo H Fraboni |
 | Jet | Michael Scott Gregory |
+| Jet "West Side Story"; Older Generation "Billion Dollar Baby"; Propman "The King and I"; Twin "High Button Shoes" | Scott Fowler |
 | Jet Girl | Leslie Trayer Harvey |
 | Jet Girl | Barbara Hoon |
+| Jet Girl "West Side Story"; Royal Dancer "The King and I"; Singing Chorus "High Button Shoes" | Alice Yearsley |
+| Jet Girl "West Side Story"; Royal Dancer "The King and I"; Twin "High Button Shoes" | Maria Neenan |
+| John "Peter Pan"; Royal Dancer "The King and I"; Shark "West Side Story" | Steven Ochoa |
 | Louise | Mary Ann Lamb |
+| Ma "High Button Shoes"; Tessie "Gypsy" | Faith Prince |
 | Maria | Alexia Hess |
 | Michael | Linda Talcott |
 | Older Generation | Scott Fowler |
 | Peter Pan | Charlotte d'Amboise |
+| Propman "The King and I"; Shark "West Side Story" | Jamie Cohen |
+| Propman "The King and I"; Shark "West Side Story"; Singing Chorus "High Button Shoes" | James Rivera |
 | Pseudolus | Jason Alexander |
 | Royal Dancer | Christophe Caballero |
 | Royal Dancer | Alice Yearsley |
 | Royal Dancer | Mark Esposito |
+| Royal Dancer "The King and I"; Shark Girl "West Side Story"; Singing Chorus "High Button Shoes"; Tzeitel "Fiddler on the Roof" | Andi Tyler |
 | Royal Singer | Mary Ellen Stuart |
+| Royal Singer "The King and I"; Shark Girl "West Side Story"; Singing Chorus "High Button Shoes" | Donna Marie Asbury |
 | Sailor | Kelly Patterson |
 | Shark | Steve Ochoa |
 | Shark | Jamie Cohen |
@@ -1193,17 +2483,138 @@ No pre-Broadway engagement recorded.
 | Twin | Maria Neenan |
 | Twin | Scott Jovovich |
 | Tzeitel | Andi Tyler |
+| Unnamed role | Bill Burns |
+| Unnamed role | Alan Ariano |
+| Unnamed role | Cleve Asbury |
+| Unnamed role | Harrison Beal |
+| Unnamed role | Angelo Fraboni |
+| Unnamed role | Jacquie Porter |
+| Unnamed role | James Rivera |
+| Unnamed role | Jeff Gardner |
+| Unnamed role | Karen Mason |
+| Unnamed role | Lori Werner |
+| Unnamed role | Maureen Moore |
+| Unnamed role | Ned Hannah |
+| Unnamed role | Christopher Childers |
+| Unnamed role | Kipling Houston |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Somewhere" Soloist; Dolores Dolores; Ensemble; Fruma-Sarah; Golde; Mama Crook; Mazeppa; Tessie | Pamela Khoury | Understudy/Swing |
+| 1st Dancer; Tony | Angelo Fraboni | Understudy/Swing |
+| 1st Protean; Jet; Riff | Andrew Grose | Understudy/Swing |
+| 1st Protean; Ozzie; Papa Crook | Michael Sutherland Lynch | Understudy/Swing |
+| 2nd Dancer | Charlotte d'Amboise | Understudy/Swing |
+| 2nd Dancer; Ensemble; Graziella; Ivy; Mama Crook; Twin | Camille de Ganon | Understudy/Swing |
+| 2nd Protean; 3rd Dancer; Chip; Riff | Kelly Patterson | Understudy/Swing |
+| 2nd Protean; Chip; Grandma Tzeitel; John; Peter Pan | Jack Noseworthy | Understudy/Swing |
+| 3rd Dancer | Scott Jovovich | Understudy/Swing |
+| 3rd Dancer; Tony | Scott Fowler | Understudy/Swing |
+| 3rd Protean; Lazar Wolf | David Lowenstein | Understudy/Swing |
+| 3rd Protean; Ozzie; The Fiddler | Michael Scott Gregory | Understudy/Swing |
+| Angel / George; Baby Crook; Ensemble; Little Eva; Michael; Topsy; Uncle Thomas | Mindy Cartwright | Understudy/Swing |
+| Angel / George; Eliza; Ensemble; Louise; Maria; Twin; Wendy | Ellen Troy | Understudy/Swing |
+| Anita | Barbara Yeager | Understudy/Swing |
+| Baby Crook; Michael | Barbara Hoon | Understudy/Swing |
+| Chief of Police; Ensemble; Jet; Uncle Willy | Jeffrey Lee Broadhurst | Understudy/Swing |
+| Chief of Police; Ensemble; Papa Crook | Richard Amaro | Understudy/Swing |
+| Chief of Police; Gaby | Joey McKneely | Understudy/Swing |
+| Cigar; Emcee; First Workman; Floy; Pa; Pseudolus; Tevye; The Setter | Tom Alan Robbins | Understudy/Swing |
+| Claire; Ma; Tessie | Nancy Hess | Understudy/Swing |
+| Dolores Dolores | Faith Prince | Understudy/Swing |
+| Electra; Fruma-Sarah; Ma | Mary Ellen Stuart | Understudy/Swing |
+| Electra; Hildy; Mazeppa; Narrator; Rosalia; Singer | Donna Marie Asbury | Understudy/Swing |
+| Eliza | Irene Cho | Understudy/Swing |
+| Eliza; Maria | JoAnn M Hunter | Understudy/Swing |
+| Ensemble; King Simon; The Rabbi; Uncle Thomas | Ramon Galindo | Understudy/Swing |
+| Ensemble; Topsy | Greta Martin | Understudy/Swing |
+| Ensemble; Twin | Carolyn Goor | Understudy/Swing |
+| Ensemble; Uncle Willy | Gregory Garrison | Understudy/Swing |
+| Gaby; Jet | Christophe Caballero | Understudy/Swing |
+| Grandma Tzeitel | Linda Talcott | Understudy/Swing |
+| Lazar Wolf; Pa | Michael Kubala | Understudy/Swing |
+| Life Guard | Gregory Schanuel | Understudy/Swing |
+| Louise; Tzeitel | Maria Neenan | Understudy/Swing |
+| Motel Kamzoil | Eric A Hoisington | Understudy/Swing |
+| Narrator | Jane Lanier | Understudy/Swing |
+| Papa Crook | Jamie Cohen | Understudy/Swing |
+| Topsy | Donna Di Meo | Understudy/Swing |
+| Tzeitel | Leslie Trayer | Understudy/Swing |
+| Understudy/Swing | Terrence Mann | Understudy/Swing |
+| Understudy/Swing | Tony Roberts | Understudy/Swing |
+| Understudy/Swing | Troy Myers | Understudy/Swing |
+| Understudy/Swing | Bill Brassea | Understudy/Swing |
+| Understudy/Swing | Christophe Caballero | Understudy/Swing |
+| Understudy/Swing | Deanna D Wells | Understudy/Swing |
+| Understudy/Swing | Dorothy Stanley | Understudy/Swing |
+| Understudy/Swing | Gregory Schanuel | Understudy/Swing |
+| Understudy/Swing | Andi Tyler | Understudy/Swing |
+| Understudy/Swing | JoAnn M Hunter | Understudy/Swing |
+| Understudy/Swing | John MacInnis | Understudy/Swing |
+| Understudy/Swing | Linda Talcott | Understudy/Swing |
+| Understudy/Swing | Marc Villa | Understudy/Swing |
+| Understudy/Swing | Mindy Cartwright | Understudy/Swing |
+| Understudy/Swing | Nancy Ticotin | Understudy/Swing |
+| Understudy/Swing | Scott Spahr | Understudy/Swing |
+| Understudy/Swing | Donna Marie Asbury | Understudy/Swing |
+| Understudy/Swing | Erin Robbins | Understudy/Swing |
+| Understudy/Swing | Leslie Trayer | Understudy/Swing |
+| Wendy | Andi Tyler | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Somewhere" Soloist | Dorothy Stanley | Replacement Performer |
+| 1st Dancer; 1st Protean; Tony | Gregory Schanuel | Replacement Performer |
+| 1st Dancer; Bernardo; Life Guard; Papa Crook; Riff | Mark Bove | Replacement Performer |
+| 1st Protean | Angelo Fraboni | Replacement Performer |
+| 2nd Dancer; Ensemble; Grandma Tzeitel; Graziella; Twin | Tina Marie DeLeone | Replacement Performer |
+| 2nd Protean; Bottle Dancer; Chip; Jet; Life Guard; Motel Kamzoil; Ozzie; Papa Crook; Pontdue; The Fiddler; Twin | Gregory Garrison | Replacement Performer |
+| 2nd Protean; Motel Kamzoil | Ned Hannah | Replacement Performer |
+| 3rd Dancer | Michael Kubala | Replacement Performer |
+| 3rd Protean | Cleve Asbury | Replacement Performer |
+| Angel / George; Narrator | Greta Martin | Replacement Performer |
+| Anita; Peter Pan | Lisa Leguillou | Replacement Performer |
+| Anita; Rosalia | Pamela Khoury | Replacement Performer |
+| Baby Crook; Bottle Dancer; Michael; The Fiddler | Ramon Galindo | Replacement Performer |
+| Baby Crook; Ensemble; Little Eva; Louise; Michael; Uncle Thomas | Andrea Leigh Smith | Replacement Performer |
+| Bernardo | James Rivera | Replacement Performer |
+| Bernardo; Riff | Troy Myers | Replacement Performer |
+| Bottle Dancer; Chief of Police; Chip; Ensemble; Papa Crook; Sailor; The Rabbi | Mark S Hoebee | Replacement Performer |
+| Bottle Dancer; Chief of Police; Ensemble; Sailor; Twin; Uncle Willy | Stephen Reed | Replacement Performer |
+| Bottle Dancer; Ensemble; Life Guard; Pontdue; Sailor; Twin; Uncle Willy | Jim Borstelmann | Replacement Performer |
+| Bottle Dancer; King Simon | Sergio Trujillo | Replacement Performer |
+| Chip | Marc Villa | Replacement Performer |
+| Cigar; Emcee; First Workman; Floy; Pa; Pseudolus; Tevye; The Setter | Jeff Gardner | Replacement Performer |
+| Cigar; Emcee; Floy; Pa; Pseudolus; Tevye; The Setter | Jamie Torcellini | Replacement Performer |
+| Claire; Fruma-Sarah; Ma | Leslie Trayer | Replacement Performer |
+| Electra; Peter Pan | Maureen Moore | Replacement Performer |
+| First Workman | Alan Ariano | Replacement Performer |
+| Gaby; Ozzie | John MacInnis | Replacement Performer |
+| Gaby; Tony | Christopher Childers | Replacement Performer |
+| Golde | Karen Mason | Replacement Performer |
+| Grandma Tzeitel | Mindy Cartwright | Replacement Performer |
+| Hildy; Mama Crook | Nancy Ticotin | Replacement Performer |
+| Ivy; Narrator; Tzeitel | Carolyn Goor | Replacement Performer |
+| Jet; John; The Fiddler | Bill Brassea | Replacement Performer |
+| Pa; Tevye; The Setter | David Lowenstein | Replacement Performer |
+| Rosalia | Andi Tyler | Replacement Performer |
+| Singer | Nancy Hess | Replacement Performer |
+| Twin | Scott Jovovich | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Pamela Drews |
+| Conductor | Paul Gemignani |
+| Music Orchestrator | Sid Ramin, William David Brohn |
+| Musical Director | Paul Gemignani |
 | assistant conductor | Pamela Drews |
 | composer | Jule Styne |
 | composer (incidental music) | Scott Frankel |
@@ -1216,6 +2627,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| "West Side Story" Co-Choreographer | Peter Gennaro |
+| Assistant to the Choreographer | Cynthia Onrubia, Jerry Mitchell |
+| Choreographer | Jerome Robbins |
+| Co-Director | Grover Dale |
+| Director | Jerome Robbins |
 | assistant to the choreographer | Cynthia Onrubia |
 | choreographer | Jerome Robbins |
 | director (co-director) | Grover Dale |
@@ -1224,6 +2640,27 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Marsha L Eck, Mary L. Hayes, Richard Schurkamp |
+| Assistant Lighting Design | David Finn |
+| Assistant Scenic Design | Atkin Pace, Charles E McCarry, Thomas Peter Sarr |
+| Costume Design ("A Funny Thing Happened On The Way To The Forum") | Tony Walton |
+| Costume Design ("Billion Dollar Baby," "West Side Story," "The King and I") | Irene Sharaff |
+| Costume Design ("Fiddler on the Roof") | Patricia Zipprodt |
+| Costume Design ("Gypsy") | Raoul Pène+Du+Bois |
+| Costume Design ("High Button Shoes") | Miles White |
+| Costume Design ("On The Town") | Alvin Colt |
+| Costume Design ("Peter Pan", "Miss Liberty" and "Call Me Madam" ("Mr. Monotony")) | Joseph G Aulisi |
+| Hair Design | J Roy Helland |
+| Lighting Design | Jennifer Tipton |
+| Make-Up Design | J Roy Helland |
+| Production Scenic Designer | Robin Wagner |
+| Scenic Design ("A Funny Thing Happened On The Way To The Forum") | Tony Walton |
+| Scenic Design ("Fiddler on the Roof") | Boris Aronson |
+| Scenic Design ("On The Town," "Billion Dollar Baby," "High Button Shoes," "West Side Story") | Oliver Smith |
+| Scenic Design ("Peter Pan," "Broadway at Night") | Robin Wagner |
+| Scenic Design ("The King and I," "Gypsy") | Jo Mielziner |
+| Sound Design | Otts Munderloh |
+| Supervising Costume Designer | Joseph G Aulisi |
 | assistant costume designer | Richard Schurkamp |
 | assistant lighting designer | David Finn |
 | assistant scenic designer | Thomas Peter Sarr |
@@ -1244,6 +2681,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant General Manager | Abby Evans |
+| Casting | Jay Binder |
+| Company Manager | Brian Dunbar |
+| General Manager | Leonard Soloway |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Press Representative | Bert Fink |
+| Producer | Byron Goldman, Emanuel Azenberg, Roger Berlind, Suntory International Corporation, The Shubert Organization |
 | advertising | Inc. Serino Coyne |
 | assistant general manager | Abby Evans |
 | casting | Jay Binder |
@@ -1257,6 +2702,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joe Konicki |
+| Production Stage Manager | Beverley Randolph, Clayton Phillips |
+| Stage Manager | Dale Kaufman, Jim Woolley, Pamela Singer |
 | production stage manager | Beverley Randolph |
 | stage manager | Jim Woolley |
 
@@ -1264,6 +2712,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Joe Bongiorno |
+| Cello | Roger Shell |
+| Cello (Principal) | Lanny Paykin |
+| French Horn | Richard Hagen |
+| French Horn (Principal) | Ronald Sell |
+| Keyboard | Pamela Drews |
+| Percussion | Joe Passaro |
+| Trombone | Bruce Bonvissuto, Dean Plank |
+| Trombone (Principal) | Jack Gale |
+| Trumpet | Dominic Derasse, Lorraine Cohen |
+| Trumpet (Lead) | James Hynes, Wilmer Wise |
+| Viola | Sarah Adams |
+| Viola (Principal) | Karl Bargen |
+| Violin | Ann Leathers, Carol Pool, Dale Stuckenbruck, Martin Agee, Miohiso Takada, Robert Chausow |
+| Woodwinds | Alva Hunt, John Campo, John J Moses, Les Scott, Rick Heckman |
 | bass | Joseph Bongiorno |
 | cello | Roger Shell |
 | cello (principal) | Lanny Paykin |
@@ -1283,6 +2746,51 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| "Fiddler on the Roof" based on stories by | Sholom Aleichem |
+| "Fiddler on the Roof" by arrangement with | Arnold Perl |
+| "Gypsy" suggested by the Memoirs of | Gypsy Rose Lee |
+| "High Button Shoes" inspired by the comedies of | Mack Sennett |
+| "On The Town" and "West Side Story" based on ideas | Jerome Robbins |
+| "The King and I" based upon the novel "Anna and the King of Siam" | Margaret Landon |
+| Additional text ("A Funny Thing Happened On The Way To The Forum") | Burt Shevelove, Larry Gelbart |
+| Additional text ("Fiddler on the Roof") | Joseph Stein |
+| Additional text ("Gypsy," "West Side Story") | Arthur Laurents |
+| Additional text ("High Button Shoes") | Stephen Longstreet |
+| Additional text ("On The Town," "Billion Dollar Baby") | Adolph Green, Betty Comden |
+| Additional text ("Peter Pan") | James M Barrie |
+| Additional text ("The King and I") | Oscar Hammerstein II |
+| Assistant to Mr. Munderloh | Serge Ossorguine |
+| Assistant to Oliver Smith | Campbell Baird |
+| Concert Master | Robert Chausow |
+| Dance Arrangements ("A Funny Thing Happened On The Way To The Forum," "Fiddler on the Roof") | Betty Walberg |
+| Dance Arrangements ("Miss Liberty" and "Call Me Madam" ("Mr. Monotony")) | Genevieve Pitot |
+| Dance Arrangements ("The King and I") | Trude Rittman |
+| Dance Captain | George Russell, Joe Konicki, Luis Perez, Susan Kikuchi |
+| Drum Set | Michael Berkowitz |
+| Featured Songs ("A Funny Thing Happened On The Way To The Forum") | Stephen Sondheim |
+| Featured Songs ("Billion Dollar Baby") | Morton Gould |
+| Featured Songs ("Fiddler on the Roof") | Jerry Bock |
+| Featured Songs ("Gypsy," "High Button Shoes," "Peter Pan") | Jule Styne |
+| Featured Songs ("Look Ma, I'm Dancin'") | Hugh Martin |
+| Featured Songs ("Miss Liberty" and "Call Me Madam" ("Mr. Monotony")) | Irving Berlin |
+| Featured Songs ("On The Town," "West Side Story") | Leonard Bernstein |
+| Featured Songs ("Peter Pan") | Mark Charlap |
+| Featured Songs ("The King and I") | Richard Rodgers |
+| Featured Songs with Lyrics ("A Funny Thing Happened On The Way To The Forum," "Gypsy," "West Side Story") | Stephen Sondheim |
+| Featured Songs with Lyrics ("Fiddler on the Roof") | Sheldon Harnick |
+| Featured Songs with Lyrics ("High Button Shoes") | Sammy Cahn |
+| Featured Songs with Lyrics ("Look Ma, I'm Dancin'") | Hugh Martin |
+| Featured Songs with Lyrics ("Miss Liberty" and "Call Me Madam" ("Mr. Monotony")) | Irving Berlin |
+| Featured Songs with Lyrics ("On The Town," "Billion Dollar Baby," "Peter Pan") | Adolph Green, Betty Comden |
+| Featured Songs with Lyrics ("Peter Pan") | Carolyn Leigh |
+| Featured Songs with Lyrics ("The King and I") | Oscar Hammerstein II |
+| Flying | Flying by Foy |
+| Music Contractor | Ronald Sell |
+| Music continuity | Scott Frankel |
+| Photographer | Martha Swope and Associates |
+| Produced in Association with | PACE Theatrical Group, Inc. |
+| Production Supervisor | Charles Blackwell |
+| Technical Supervisor | Theatrical Services, Inc. |
 | assistant to mr. aulisi | Douglas C Petitjean |
 | assistant to mr. munderloh | Serge Ossorguine |
 | assistant to oliver smith | Campbell Baird |
@@ -1340,13 +2848,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

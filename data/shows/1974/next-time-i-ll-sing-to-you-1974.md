@@ -13,7 +13,7 @@ dates:
   opening: "1974-01-02"
   closing: "1974-01-11"
 counts:
-  previews: null
+  previews: 1
   performances: 2
   intermissions: 0
 runtime_minutes: null
@@ -58,12 +58,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hermit"
+      performer: "Jared Sakren"
+      person_id: "53071"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Marian Seldes"
+      person_id: "73238"
+    - department: "direction"
+      role: "Director"
       name: "Marian Seldes"
       person_id: "73238"
     - department: "design"
@@ -74,12 +85,26 @@ people:
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Costume Design"
+      name: "John David Ridge"
+      person_id: "57233"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Margot Harley"
       person_id: "72877"
+    - role: "Producer"
+      name: "City Center"
+      person_id: "pbp-citycenter"
   crew:
     - role: "production stage manager"
+      name: "Peter B Mumford"
+      person_id: "89005"
+    - role: "Production Stage Manager"
       name: "Peter B Mumford"
       person_id: "89005"
   orchestra: []
@@ -145,6 +170,7 @@ sources:
 | --- | --- |
 | Opened | 1974-01-02 |
 | Previewed from | — |
+| Previews | 1 |
 | Closed | 1974-01-11 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -161,6 +187,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Dust | Norman Snow |
+| Hermit | Jared Sakren |
 | Lizzie | Patti LuPone |
 | Meff | Benjamin Hendrickson |
 | Rudge | David Schramm |
@@ -171,6 +198,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -179,12 +210,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Marian Seldes |
 | director | Marian Seldes |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John David Ridge |
+| Lighting Design | Martin Aronstein |
 | costume designer | John David Ridge |
 | lighting designer | Martin Aronstein |
 
@@ -192,6 +226,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | City Center |
 | press representative | Sol Jacobson |
 | producer | Margot Harley |
 
@@ -199,6 +235,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter B Mumford |
 | production stage manager | Peter B Mumford |
 
 ## Orchestra
@@ -209,6 +246,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by | Margot Harley |
+| Writer | James Saunders |
 | playwright | James Saunders |
 
 ## Box Office

@@ -457,6 +457,272 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"The Old Park Bench\" Singer; \"Toscanini, Stokowski and Me\" Assistant"
+      performer: "Larry Adler"
+      person_id: "64634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Cabby's Serenade\" Singer; \"The Old Park Bench\" Singer; \"Toscanini, Stokowski and Me\" Assistant; Art Lover; Dr. Gillespie; First Gravedigger; Park Stroller; The Valet"
+      performer: "Peanuts Bohn"
+      person_id: "88345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Latin Tune, A Manhattan Moon, and You Dancer; \"A Latin Tune, A Manhattan Moon, and You Singer; \"Crazy as a Loon\" Singer/Dancer; \"Old Jitterbug\" Dancer; \"Old Jitterbug\" Singer; \"Raffles\" Dancer; \"Rhett, Scarlett & Ashley\" Singer; \"This is Winter\" Dancer; The Tiger; Thirsty Man"
+      performer: "Ray Bolger"
+      person_id: "91473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Latin Tune, A Manhattan Moon, and You Dancer; \"A Latin Tune, A Manhattan Moon, and You Singer; \"I'll Applaud You With My Feet\" Singer/Dancer; \"Look Out For My Heart\" Dancer; \"Raffles\" Dancer"
+      performer: "Betty Bruce"
+      person_id: "10510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bird Lover; The Morelli Singers"
+      performer: "Martha Burnett"
+      person_id: "75051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bird Lover; Park Stroller; The Morelli Singers"
+      performer: "Imogen Carpenter"
+      person_id: "48179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Rhett, Scarlett & Ashley\" Singer; Art Lover; Juliet; She; Thirsty Woman"
+      performer: "Ilka Chase"
+      person_id: "48140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Playgoer; The Interloper"
+      performer: "Maude Davis"
+      person_id: "76951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Raffles\" Dancer; Dancing Young Man"
+      performer: "Fred Deming"
+      person_id: "36378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Rhett, Scarlett & Ashley\" Singer; \"Toscanini, Stokowski and Me\" Conductor; Clifton Fadiman; Dr. Kildare; Guide; McSwindle; Mulligan; The Fugitive"
+      performer: "Jimmy Durante"
+      person_id: "55655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Latin Tune, A Manhattan Moon, and You Dancer; \"Clear Out of This World\" Dancer; \"Look Out For My Heart\" Dancer; \"This Is Spring\" Dancer; \"This is Winter\" Dancer"
+      performer: "Hugh Ellsworth"
+      person_id: "47658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bird Lover; Park Stroller; The Morelli Singers"
+      performer: "Esta Elman"
+      person_id: "31723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Clear Out of This World\" Singer; \"Look Out For My Heart\" Singer; \"This Is Spring\" Singer; \"This is Winter\" Singer; The Girl"
+      performer: "Jane Froman"
+      person_id: "52575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Cabby's Serenade\" Singer; \"The Old Park Bench\" Singer; \"Toscanini, Stokowski and Me\" Assistant; A Salesman; Art Lover; Dr. Christian; The Cop; The Valet; Tybalt"
+      performer: "Jackie Gleason"
+      person_id: "50797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Cabby's Serenade\" Singer; \"The Old Park Bench\" Singer; Art Lover"
+      performer: "Emmett Kelly"
+      person_id: "30961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bird Lover; Park Stroller; The Morelli Singers"
+      performer: "Lynn Lawrence"
+      person_id: "70448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billings; Dr. Bush; He"
+      performer: "John McAuley"
+      person_id: "58090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Latin Tune, A Manhattan Moon, and You Dancer; \"Clear Out of This World\" Dancer; \"Old Jitterbug\" Dancer; \"Raffles\" Dancer; \"This Is Spring\" Dancer; \"This is Winter\" Dancer"
+      performer: "Margery Moore"
+      person_id: "72786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Performer"
+      performer: "La Motte Dodson"
+      person_id: "64446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Cabby's Serenade\" Singer; \"The Old Park Bench\" Singer; \"Toscanini, Stokowski and Me\" Assistant; Art Lover; Commissioner; Park Attendant; The Valet; White"
+      performer: "Hal Neiman"
+      person_id: "42920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Virginia O'Brien"
+      person_id: "107983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Crazy as a Loon\" Singer/Dancer; \"Old Jitterbug\" Dancer; \"Old Jitterbug\" Singer"
+      performer: "Sunnie O'Dea"
+      person_id: "101991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Young Lady"
+      performer: "Jane Petri"
+      person_id: "52716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Young Man"
+      performer: "Jerome Robbins"
+      person_id: "54836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Art Lover; Bootblack"
+      performer: "Arnold Saint Subber"
+      person_id: "6740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Clear Out of This World\" Singer; \"Look Out For My Heart\" Singer; Art Lover; Dr. Watson; Park Stroller; The Boy"
+      performer: "Robert Shackleton"
+      person_id: "94796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Raffles\" Dancer; \"The Cabby's Serenade\" Singer; Dancing Young Man; Park Stroller"
+      performer: "Bob Sidney"
+      person_id: "12150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bird Lover; Park Stroller; The Morelli Singers"
+      performer: "Aileen Stone"
+      person_id: "1472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bird Lover; Park Stroller; The Morelli Singers"
+      performer: "Frances Tannehill"
+      person_id: "34842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Latin Tune, A Manhattan Moon, and You Dancer; \"Clear Out of This World\" Dancer; \"Raffles\" Dancer; \"This Is Spring\" Dancer; \"This is Winter\" Dancer"
+      performer: "Daphne Vane"
+      person_id: "21247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Cabby's Serenade\" Singer; \"The Old Park Bench\" Singer; \"Toscanini, Stokowski and Me\" Assistant; Art Lover; Dr. Cyclops; The Valet"
+      performer: "Sid Walker"
+      person_id: "100047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Raffles\" Dancer; Dancing Young Man"
+      performer: "Donald Weissmuller"
+      person_id: "24400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy Thompson"
+      performer: "Blondie"
+      person_id: "pbp-blondie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "F.P.A"
+      performer: "Jiggs"
+      person_id: "pbp-jiggs"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar Levant"
+      performer: "Louie"
+      person_id: "pbp-louie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Sheridan"
+      performer: "Patsy"
+      person_id: "pbp-patsy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy Rose Lee"
+      performer: "Percy"
+      person_id: "pbp-percy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Kieran"
+      performer: "Slats"
+      person_id: "pbp-slats"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -481,6 +747,22 @@ people:
       role: "conductor"
       name: "John McManus"
       person_id: "58129"
+    - department: "music"
+      role: "Conductor"
+      name: "John L McManus"
+      person_id: "57928"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Anthony R Morelli"
+      person_id: "6245"
     - department: "direction"
       role: "director (book direction)"
       name: "Edward Duryea Dowling"
@@ -493,19 +775,48 @@ people:
       role: "choreographer"
       name: "George Balanchine"
       person_id: "38332"
+    - department: "direction"
+      role: "Staging"
+      name: "Frederick De Cordova"
+      person_id: "36901"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
     - department: "design"
       role: "scenic designer"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Edward D Dowling"
+      person_id: "27799"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Costume Design"
       name: "Nat Karson"
       person_id: "83728"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew:
     - role: "stage manager"
       name: "Chet O'Brien"
       person_id: "17575"
     - role: "assistant stage manager"
+      name: "Leslie Vines"
+      person_id: "66788"
+    - role: "Stage Manager"
+      name: "Chet O'Brien"
+      person_id: "17575"
+    - role: "Assistant Stage Manager"
       name: "Leslie Vines"
       person_id: "66788"
   orchestra: []
@@ -581,6 +892,7 @@ Despite the star power of Durante and Bolger, Keep Off the Grass did not receive
 | --- | --- |
 | Opened | 1940-05-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-06-29 |
 | Performances | 44 |
 | Intermissions | 1 |
@@ -596,8 +908,16 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "A Latin Tune, A Manhattan Moon, and You Dancer; "A Latin Tune, A Manhattan Moon, and You Singer; "Crazy as a Loon" Singer/Dancer; "Old Jitterbug" Dancer; "Old Jitterbug" Singer; "Raffles" Dancer; "Rhett, Scarlett & Ashley" Singer; "This is Winter" Dancer; The Tiger; Thirsty Man | Ray Bolger |
+| "A Latin Tune, A Manhattan Moon, and You Dancer; "A Latin Tune, A Manhattan Moon, and You Singer; "I'll Applaud You With My Feet" Singer/Dancer; "Look Out For My Heart" Dancer; "Raffles" Dancer | Betty Bruce |
+| "A Latin Tune, A Manhattan Moon, and You Dancer; "Clear Out of This World" Dancer; "Look Out For My Heart" Dancer; "This Is Spring" Dancer; "This is Winter" Dancer | Hugh Ellsworth |
+| "A Latin Tune, A Manhattan Moon, and You Dancer; "Clear Out of This World" Dancer; "Old Jitterbug" Dancer; "Raffles" Dancer; "This Is Spring" Dancer; "This is Winter" Dancer | Margery Moore |
+| "A Latin Tune, A Manhattan Moon, and You Dancer; "Clear Out of This World" Dancer; "Raffles" Dancer; "This Is Spring" Dancer; "This is Winter" Dancer | Daphne Vane |
 | "A Latin Tune, A Manhattan Moon, and You Singer | Ray Bolger |
 | "Clear Out of This World" Dancer | Hugh Ellsworth |
+| "Clear Out of This World" Singer; "Look Out For My Heart" Singer; "This Is Spring" Singer; "This is Winter" Singer; The Girl | Jane Froman |
+| "Clear Out of This World" Singer; "Look Out For My Heart" Singer; Art Lover; Dr. Watson; Park Stroller; The Boy | Robert Shackleton |
+| "Crazy as a Loon" Singer/Dancer; "Old Jitterbug" Dancer; "Old Jitterbug" Singer | Sunnie O'Dea |
 | "I'll Applaud You With My Feet" Singer/Dancer | Betty Bruce |
 | "Look Out For My Heart" Fencer | Joanna de Tuscan |
 | "Look Out For My Heart" Fencer | Bela de Tuscan |
@@ -606,16 +926,37 @@ No pre-Broadway engagement recorded.
 | "Raffles" Dancer | Fred Deming |
 | "Raffles" Dancer | Henry Dick |
 | "Raffles" Dancer | Margery Moore |
+| "Raffles" Dancer; "The Cabby's Serenade" Singer; Dancing Young Man; Park Stroller | Bob Sidney |
+| "Raffles" Dancer; Dancing Young Man | Donald Weissmuller |
+| "Raffles" Dancer; Dancing Young Man | Fred Deming |
+| "Rhett, Scarlett & Ashley" Singer; "Toscanini, Stokowski and Me" Conductor; Clifton Fadiman; Dr. Kildare; Guide; McSwindle; Mulligan; The Fugitive | Jimmy Durante |
+| "Rhett, Scarlett & Ashley" Singer; Art Lover; Juliet; She; Thirsty Woman | Ilka Chase |
 | "The Cabby's Serenade" Singer | Emmett Kelly |
 | "The Cabby's Serenade" Singer | Peanuts Bohn |
+| "The Cabby's Serenade" Singer; "The Old Park Bench" Singer; "Toscanini, Stokowski and Me" Assistant; A Salesman; Art Lover; Dr. Christian; The Cop; The Valet; Tybalt | Jackie Gleason |
+| "The Cabby's Serenade" Singer; "The Old Park Bench" Singer; "Toscanini, Stokowski and Me" Assistant; Art Lover; Commissioner; Park Attendant; The Valet; White | Hal Neiman |
+| "The Cabby's Serenade" Singer; "The Old Park Bench" Singer; "Toscanini, Stokowski and Me" Assistant; Art Lover; Dr. Cyclops; The Valet | Sid Walker |
+| "The Cabby's Serenade" Singer; "The Old Park Bench" Singer; "Toscanini, Stokowski and Me" Assistant; Art Lover; Dr. Gillespie; First Gravedigger; Park Stroller; The Valet | Peanuts Bohn |
+| "The Cabby's Serenade" Singer; "The Old Park Bench" Singer; Art Lover | Emmett Kelly |
 | "The Old Park Bench" Singer | Larry Adler |
+| "The Old Park Bench" Singer; "Toscanini, Stokowski and Me" Assistant | Larry Adler |
 | "This Is Spring" Singer | Jane Froman |
 | "This is Winter" Dancer | Daphne Vane |
 | "Toscanini, Stokowski and Me" Conductor | Jimmy Durante |
+| Ann Sheridan | Patsy |
 | Announcer | La Motte Dodson |
+| Announcer; Performer | La Motte Dodson |
 | Art Lover | Subber |
+| Art Lover; Bootblack | Arnold Saint Subber |
 | Billings | John McAuley |
+| Billings; Dr. Bush; He | John McAuley |
 | Bird Lover | Aileen Stone |
+| Bird Lover; Park Stroller; The Morelli Singers | Aileen Stone |
+| Bird Lover; Park Stroller; The Morelli Singers | Esta Elman |
+| Bird Lover; Park Stroller; The Morelli Singers | Frances Tannehill |
+| Bird Lover; Park Stroller; The Morelli Singers | Imogen Carpenter |
+| Bird Lover; Park Stroller; The Morelli Singers | Lynn Lawrence |
+| Bird Lover; The Morelli Singers | Martha Burnett |
 | Commissioner | Hal Neiman |
 | Dancing Young Lady | Billie Bernice |
 | Dancing Young Lady | Gloria Clare |
@@ -623,6 +964,7 @@ No pre-Broadway engagement recorded.
 | Dancing Young Lady | Harriet Clarke |
 | Dancing Young Lady | Helen Devlin |
 | Dancing Young Lady | Jane Gray Petri |
+| Dancing Young Lady | Jane Petri |
 | Dancing Young Lady | Ann Lass |
 | Dancing Young Lady | June Le Roy |
 | Dancing Young Lady | June Leroy |
@@ -633,22 +975,30 @@ No pre-Broadway engagement recorded.
 | Dancing Young Lady | Mimi Walthers |
 | Dancing Young Lady | Peggy Gallimore |
 | Dancing Young Lady | Peggy Littlejohn |
+| Dancing Young Man | Jerome Robbins |
 | Dancing Young Man | Jerry Robbins |
 | Dancing Young Man | Jerry Shepherd |
 | Dancing Young Man | John Coy |
 | Dancing Young Man | Lee Tannen |
 | Dancing Young Man | Ray Arnett |
+| Dorothy Thompson | Blondie |
 | Dr. Cyclops | Sid Walker |
+| F.P.A | Jiggs |
+| Gypsy Rose Lee | Percy |
+| John Kieran | Slats |
 | Juliet | Ilka Chase |
+| Oscar Levant | Louie |
 | Park Stroller | Bob Sidney |
 | Park Stroller | Esta Elman |
 | Park Stroller | Imogen Carpenter |
 | Park Stroller | Lynn Lawrence |
 | Performer | The Toreadors |
 | Performer | Virginia O'Brien |
+| Performer | Virginia O'Brien |
 | Performer | Jose Limon |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Playgoer | Maude Davis |
+| Playgoer; The Interloper | Maude Davis |
 | The Boy | Robert Shackleton |
 | The Lecturer | Nan Rae |
 | The Morelli Singers | Sylvia Stone |
@@ -664,10 +1014,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | John L McManus |
+| Orchestrator | Don Walker, Hans Spialek |
+| Vocal Arrangements | Anthony R Morelli |
 | composer | Jimmy McHugh |
 | conductor | John McManus |
 | lyricist | Al Dubin |
@@ -678,6 +1035,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Balanchine |
+| Staging | Frederick De Cordova |
 | choreographer | George Balanchine |
 | director (book direction) | Edward Duryea Dowling |
 | director (stage director) | Fred De Cordova |
@@ -686,12 +1045,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nat Karson |
+| Lighting Design | Edward D Dowling |
+| Scenic Design | Nat Karson |
 | scenic designer | Nat Karson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John J Garrity |
+| General Press Representative | CP Greneker |
+| Press Representative | Reuben Rabinovitch |
+| Producer | Messrs Shubert |
 | company manager | John J Garrity |
 | general press representative | C P Greneker |
 | press representative | Reuben Rabinovitch |
@@ -701,6 +1067,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Leslie Vines |
+| Stage Manager | Chet O'Brien |
 | assistant stage manager | Leslie Vines |
 | stage manager | Chet O'Brien |
 
@@ -712,6 +1080,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Direction of Book | Edward D Dowling |
+| Lyrics | Al Dubin, Howard Dietz |
+| Miss O'Brien's Arrangements | Arthur Wilson |
+| Music | Jimmy McHugh |
+| Sketches | Alan Lipscott, Mort Lewis, Panama &amp; Frank, Parke Levy, S Jay Kaufman |
 | assistant to mr. balancine | Edward Sinclair |
 | bookwriter | Alan Lipscott |
 

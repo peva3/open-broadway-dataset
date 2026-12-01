@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-11-01"
   opening: "1965-11-03"
   closing: "1965-11-03"
 counts:
-  previews: null
+  previews: 2
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -79,7 +79,121 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Deedee Dinehart"
+      performer: "Judith Barcroft"
+      person_id: "60669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ramesh Ramru"
+      performer: "Don Calfa"
+      person_id: "pbp-doncalfa"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar Davenport"
+      performer: "JD Cannon"
+      person_id: "49880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lyn Hoyt"
+      performer: "Esther Jane Coryell"
+      person_id: "pbp-estherjanecoryell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kelly Lewis"
+      performer: "Marian Hailey"
+      person_id: "73206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruce Barrett"
+      performer: "Van Johnson"
+      person_id: "106678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeff"
+      performer: "Rick Lenz"
+      person_id: "93335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger MacDougall"
+      performer: "Richard Mulligan"
+      person_id: "92997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Grindell"
+      performer: "Ruth Newton"
+      person_id: "97341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Lynch"
+      performer: "Paul Sorvino"
+      person_id: "88004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Junior"
+      performer: "Robert H. Wiensko"
+      person_id: "pbp-roberthwiensko"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Lucia Barrett"
+      performer: "Marian Winters"
+      person_id: "73256"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Kelly Lewis"
+      performer: "Judith Barcroft"
+      person_id: "60669"
+      covers: null
+      start: null
+      end: null
+    - character: "Junior"
+      performer: "Don Calfa"
+      person_id: "pbp-doncalfa"
+      covers: null
+      start: null
+      end: null
+    - character: "Roger MacDougall"
+      performer: "Rick Lenz"
+      person_id: "93335"
+      covers: null
+      start: null
+      end: null
+    - character: "Lyn Hoyt; Senator Lucia Barrett"
+      performer: "Ruth Newton"
+      person_id: "97341"
+      covers: null
+      start: null
+      end: null
+    - character: "Bruce Barrett"
+      performer: "Robert H. Wiensko"
+      person_id: "pbp-roberthwiensko"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -89,6 +203,10 @@ people:
       person_id: "1989"
     - department: "direction"
       role: "director"
+      name: "Ronny Graham"
+      person_id: "95883"
+    - department: "direction"
+      role: "Director"
       name: "Ronny Graham"
       person_id: "95883"
     - department: "design"
@@ -103,12 +221,30 @@ people:
       role: "lighting designer"
       name: "John Harvey"
       person_id: "57667"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
   crew:
     - role: "production stage manager"
+      name: "Wally Peterson"
+      person_id: "108881"
+    - role: "Production Stage Manager"
       name: "Wally Peterson"
       person_id: "108881"
   orchestra: []
@@ -142,12 +278,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -173,7 +306,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1965-11-03 |
-| Previewed from | — |
+| Previewed from | 1965-11-01 |
+| Previews | 2 |
 | Closed | 1965-11-03 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -189,6 +323,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bruce Barrett | Van Johnson |
+| Deedee Dinehart | Judith Barcroft |
+| Jeff | Rick Lenz |
+| Junior | Robert H. Wiensko |
+| Kelly Lewis | Marian Hailey |
+| Lyn Hoyt | Esther Jane Coryell |
+| Mrs. Grindell | Ruth Newton |
+| Officer Lynch | Paul Sorvino |
+| Oscar Davenport | JD Cannon |
 | Performer | Van Johnson |
 | Performer | Judith Barcroft |
 | Performer | Marian Hailey |
@@ -196,12 +339,25 @@ No pre-Broadway engagement recorded.
 | Performer | Paul Sorvino |
 | Performer | Richard Mulligan |
 | Performer | Rick Lenz |
+| Ramesh Ramru | Don Calfa |
+| Roger MacDougall | Richard Mulligan |
+| Senator Lucia Barrett | Marian Winters |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bruce Barrett | Robert H. Wiensko | Understudy/Swing |
+| Junior | Don Calfa | Understudy/Swing |
+| Kelly Lewis | Judith Barcroft | Understudy/Swing |
+| Lyn Hoyt; Senator Lucia Barrett | Ruth Newton | Understudy/Swing |
+| Roger MacDougall | Rick Lenz | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -213,12 +369,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ronny Graham |
 | director | Ronny Graham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Lighting Design | John Harvey |
+| Scenic Design | Eldon Elder |
 | costume designer | Florence Klotz |
 | lighting designer | John Harvey |
 | scenic designer | Eldon Elder |
@@ -227,12 +387,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bob Pasoli, Fred Weterick, Mary Bryant |
+| Producer | Elliot Martin |
 | producer | Elliot Martin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Wally Peterson |
 | production stage manager | Wally Peterson |
 
 ## Orchestra
@@ -243,6 +406,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Title song | Albert A Beach, Larry Grossman |
+| Writer | Eleanor Harris Howard, Helen McAvity |
 | playwright | Helen McAvity |
 
 ## Box Office
@@ -263,8 +428,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -272,7 +435,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -91,6 +91,9 @@ people:
     - role: "producer"
       name: "Fortune Gallo"
       person_id: "34460"
+    - role: "Producer"
+      name: "Fortune Gallo"
+      person_id: "34460"
   crew: []
   orchestra: []
   replacements: []
@@ -164,6 +167,7 @@ La Tosca is set in Rome on 17 June 1800 following the French victory in the Batt
 | --- | --- |
 | Opened | 1946-05-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-05-06 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -193,6 +197,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -211,6 +219,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Fortune Gallo |
 | producer | Fortune Gallo |
 
 ## Stage Crew
@@ -225,6 +234,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | Giuseppe Giacosa, Luigi Illica, Victorien Sardou |
+| Music | Giacomo Puccini |
 | bookwriter | Victorien Sardou |
 | librettist | Luigi Illica |
 

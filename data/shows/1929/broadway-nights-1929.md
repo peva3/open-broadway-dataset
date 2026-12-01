@@ -660,6 +660,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Ann Davis"
+      person_id: "5237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boots McAllister; Ensemble"
+      performer: "Ruth Gormly"
+      person_id: "97180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Chester Hale"
+      person_id: "17544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Manager; The Book Seller"
+      performer: "Ray King"
+      person_id: "91553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Three Baggage Men"
+      performer: "King, King and King"
+      person_id: "pbp-kingkingandking"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Girl Friend"
+      performer: "Lillian Lane"
+      person_id: "67438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Rockwell"
+      performer: "Dr. Rockwell"
+      person_id: "pbp-drrockwell"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -676,6 +725,10 @@ people:
       role: "composer"
       name: "Sam Timberg"
       person_id: "98217"
+    - department: "music"
+      role: "Lyricist"
+      name: "Moe Jaffe"
+      person_id: "81458"
     - department: "direction"
       role: "choreographer"
       name: "Chester Hale"
@@ -684,6 +737,18 @@ people:
       role: "director"
       name: "Stanley Logan"
       person_id: "100915"
+    - department: "direction"
+      role: "Director"
+      name: "Stanley Logan"
+      person_id: "100915"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Busby Berkeley"
+      person_id: "13591"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Chester Hale"
+      person_id: "17544"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -692,10 +757,25 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "George Barbier"
+      person_id: "38341"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew: []
   orchestra: []
   replacements: []
@@ -769,6 +849,7 @@ Broadway Nights is a lost 1927 American silent romantic drama film directed by J
 | --- | --- |
 | Opened | 1929-07-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-08-17 |
 | Performances | 40 |
 | Intermissions | 0 |
@@ -784,8 +865,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Boots McAllister; Ensemble | Ruth Gormly |
 | Doris Williams | Ethel Dunton |
 | Dr. Rockwell | Rockwell |
+| Dr. Rockwell | Dr. Rockwell |
 | Duckey Stevens | George Dobbs |
 | Elvira Snodgrass | Madeline Meredith |
 | Ensemble | Sylvia Green |
@@ -829,6 +912,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Hilda Peterson |
 | Ensemble | Inez Goetz |
 | Ensemble | Iris Worthington |
+| Ensemble | Ann Davis |
 | Ensemble | Jay Tully |
 | Ensemble | Jeanne Walton |
 | Ensemble | Julie Tiedgens |
@@ -856,6 +940,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rita Owen |
 | Ensemble | Ruth Gormly |
 | Ensemble | Sam Raynor |
+| Ensemble; The Girl Friend | Lillian Lane |
 | Flo DeForrest | Laura Lee |
 | Joe White | Joe Phillips |
 | Kay | Kay Simmons |
@@ -864,14 +949,17 @@ No pre-Broadway engagement recorded.
 | Mr. Cain | Frank Gaby |
 | Mr. Finkbinder | Harry Welsh |
 | Mrs. Wentworth | Mary Manson |
+| Performer | Chester Hale |
 | Singer | Harry Stockwell |
 | Singer | Margaret Merle |
+| Stage Manager; The Book Seller | Ray King |
 | The Author | Eddie Shubert |
 | The Book Seller | Ray King |
 | The Composer | Hoyt Meredith |
 | The Gambler | Archie Foulke |
 | The Girl Friend | Lillian Lane |
 | Three Baggage Men | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Three Baggage Men | King, King and King |
 | Two Porters | Martin Brothers |
 | Wilbur Scrump | Harry Conley |
 
@@ -881,10 +969,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Moe Jaffe |
 | composer | Sam Timberg |
 | lyricist | Moe Jaffe |
 | musical director | John McManus |
@@ -893,6 +986,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Busby Berkeley, Chester Hale |
+| Director | Stanley Logan |
 | choreographer | Chester Hale |
 | director | Stanley Logan |
 
@@ -900,6 +995,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps, George Barbier |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -907,6 +1004,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -921,6 +1019,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Edgar Smith |
+| Featuring Songs by | J Fred Coots, Phil Svigals, Ralph Erwin |
+| Featuring Songs with Lyrics by | Clifford Grey, J Keirn Brennan, Joseph Young, Samuel M. Lewis |
+| Music | Lee David, Maurice Rubens, Sam Timberg |
 | bookwriter | Edgar Smith |
 
 ## Box Office

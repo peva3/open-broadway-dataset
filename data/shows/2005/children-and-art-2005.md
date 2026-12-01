@@ -996,6 +996,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Jennifer Babiak"
+      person_id: "pbp-jenniferbabiak"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Erick Buckley"
+      person_id: "31326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kevin Lane Dearinger"
+      person_id: "63661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Barry Humphries"
+      person_id: "8542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rosena M Hill+Jackson"
+      person_id: "96317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mitchell Jarvis"
+      person_id: "81197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Broadway Star Chorus"
+      person_id: "pbp-thebroadwaystarchorus"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Young People's Chorus of New York City"
+      person_id: "pbp-theyoungpeopleschorusofnewyorkcity"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Brandon Sean Wardell"
+      person_id: "12671"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -1016,6 +1079,46 @@ people:
       role: "composer"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kevin Stites"
+      person_id: "63724"
+    - department: "music"
+      role: "Conductor"
+      name: "Kevin Stites"
+      person_id: "63724"
+    - department: "music"
+      role: "The Young People's Chorus of New York City Music Director"
+      name: "Francisco Nunez"
+      person_id: "pbp-francisconunez"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Wayne Barker"
+      person_id: "109587"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Brad Haak"
+      person_id: "12570"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Laura Karpman"
+      person_id: "pbp-laurakarpman"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Dave Siegel"
+      person_id: "21448"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Mat Eisenstein"
+      person_id: "76504"
     - department: "direction"
       role: "assistant choreographer"
       name: "Collette Simmons"
@@ -1024,8 +1127,24 @@ people:
       role: "director"
       name: "Richard Maltby Jr."
       person_id: "92949"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Maltby Jr."
+      person_id: "92949"
+    - department: "direction"
+      role: "Choreographic Advisor"
+      name: "Lisa Shriver"
+      person_id: "68054"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Collette Simmons"
+      person_id: "19370"
     - department: "design"
       role: "assistant lighting designer"
+      name: "Cecilia Durbin"
+      person_id: "15663"
+    - department: "design"
+      role: "Assistant Lighting Design"
       name: "Cecilia Durbin"
       person_id: "15663"
   producers:
@@ -1035,11 +1154,80 @@ people:
     - role: "artistic producer"
       name: "Young Playwrights Inc"
       person_id: "112325"
+    - role: "Producer"
+      name: "Richard Maltby Jr."
+      person_id: "92949"
+    - role: "Artistic Producer"
+      name: "Young Playwrights Inc"
+      person_id: "112325"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Producer"
+      name: "Sheri M. Goldhirsch"
+      person_id: "pbp-sherimgoldhirsch"
+    - role: "Producer"
+      name: "Kevin Stites"
+      person_id: "63724"
   crew:
     - role: "production stage manager"
       name: "Mark Dobrow"
       person_id: "74617"
     - role: "stage manager"
+      name: "Rachel Wolff"
+      person_id: "90886"
+    - role: "Production Stage Manager"
+      name: "Mark Dobrow"
+      person_id: "74617"
+    - role: "Stage Manager"
+      name: "Samuel-Moses Jones"
+      person_id: "pbp-samuelmosesjones"
+    - role: "Stage Manager"
+      name: "Mary Kathryn Flynt"
+      person_id: "75948"
+    - role: "Stage Manager"
+      name: "Bart Kahn"
+      person_id: "8618"
+    - role: "Stage Manager"
+      name: "Larry Baker"
+      person_id: "64642"
+    - role: "Stage Manager"
+      name: "Sherry Cohen"
+      person_id: "99814"
+    - role: "Stage Manager"
+      name: "Susan Davison"
+      person_id: "pbp-susandavison"
+    - role: "Stage Manager"
+      name: "Valerie Lau Kee"
+      person_id: "106605"
+    - role: "Stage Manager"
+      name: "Chad Lewis"
+      person_id: "pbp-chadlewis"
+    - role: "Stage Manager"
+      name: "Kenneth J McGee"
+      person_id: "63364"
+    - role: "Stage Manager"
+      name: "Kerry B. Riffle"
+      person_id: "pbp-kerrybriffle"
+    - role: "Stage Manager"
+      name: "Renee Rimland"
+      person_id: "pbp-reneerimland"
+    - role: "Stage Manager"
+      name: "Charlene Speyerer"
+      person_id: "15846"
+    - role: "Stage Manager"
+      name: "Matthew Aaron Stern"
+      person_id: "76652"
+    - role: "Stage Manager"
+      name: "James Valletti"
+      person_id: "52241"
+    - role: "Stage Manager"
+      name: "Angelique Villegas"
+      person_id: "pbp-angeliquevillegas"
+    - role: "Stage Manager"
+      name: "Michael Wilhoite"
+      person_id: "79293"
+    - role: "Stage Manager"
       name: "Rachel Wolff"
       person_id: "90886"
   orchestra:
@@ -1082,6 +1270,138 @@ people:
     - instrument: "trumpet"
       performer: "Timothy Schadt"
       person_id: "105097"
+      chair: null
+    - instrument: "Violin"
+      performer: "Martin Agee"
+      person_id: "75206"
+      chair: null
+    - instrument: "Bass"
+      performer: "Peter Donovan"
+      person_id: "89116"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Seiver"
+      person_id: "pbp-sarahseiver"
+      chair: null
+    - instrument: "Cello"
+      performer: "Clay C Ruede"
+      person_id: "18892"
+      chair: null
+    - instrument: "Cello"
+      performer: "Charles duChateau"
+      person_id: "17185"
+      chair: null
+    - instrument: "Drums / Percussion"
+      performer: "Billy Miller"
+      person_id: "11581"
+      chair: null
+    - instrument: "Drums / Percussion"
+      performer: "Damien Bassman"
+      person_id: "20582"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Theresa MacDonnell"
+      person_id: "104246"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Lawrence DiBello"
+      person_id: "65282"
+      chair: null
+    - instrument: "Harp"
+      performer: "Barbara Biggers"
+      person_id: "8141"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Paul Raiman"
+      person_id: "87927"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Vincent DellaRocca"
+      person_id: "107409"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Leslie Scott"
+      person_id: "66763"
+      chair: null
+    - instrument: "Reeds"
+      performer: "David Young"
+      person_id: "22448"
+      chair: null
+    - instrument: "Reeds"
+      performer: "John J Moses"
+      person_id: "57814"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jeffrey Nelson"
+      person_id: "54332"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Timothy Schadt"
+      person_id: "105097"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Robert Millikan"
+      person_id: "pbp-robertmillikan"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Viola"
+      performer: "Maxine Roach"
+      person_id: "77505"
+      chair: null
+    - instrument: "Viola"
+      performer: "Alison Gordon"
+      person_id: "pbp-alisongordon"
+      chair: null
+    - instrument: "Viola"
+      performer: "Jessica Troy"
+      person_id: "55207"
+      chair: null
+    - instrument: "Violin"
+      performer: "Max Moston"
+      person_id: "pbp-maxmoston"
+      chair: null
+    - instrument: "Violin"
+      performer: "Eric DeGioia"
+      person_id: "31140"
+      chair: null
+    - instrument: "Violin"
+      performer: "Pauline Kim"
+      person_id: "pbp-paulinekim"
+      chair: null
+    - instrument: "Violin"
+      performer: "Nina Evtuhov"
+      person_id: "pbp-ninaevtuhov"
+      chair: null
+    - instrument: "Violin"
+      performer: "Conrad Harris"
+      person_id: "19497"
+      chair: null
+    - instrument: "Violin"
+      performer: "Debbie Lim"
+      person_id: "22635"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rick Dolan"
+      person_id: "93315"
+      chair: null
+    - instrument: "Violin"
+      performer: "Belinda Whitney"
+      person_id: "9025"
+      chair: null
+    - instrument: "Violin"
+      performer: "Dale Stuckenbruck"
+      person_id: "20546"
       chair: null
   replacements: []
 box_office:
@@ -1144,6 +1464,7 @@ sources:
 | --- | --- |
 | Opened | 2005-03-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2005-03-21 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -1172,6 +1493,7 @@ No pre-Broadway engagement recorded.
 | Performer | Bill Daelin Gross |
 | Performer | Yuka Takara |
 | Performer | Blake Hammond |
+| Performer | Brandon Sean Wardell |
 | Performer | Brandon Wardell |
 | Performer | Brian Stokes Mitchell |
 | Performer | Brian d'Arcy James |
@@ -1198,6 +1520,7 @@ No pre-Broadway engagement recorded.
 | Performer | Elena Shaddow |
 | Performer | Ellery Beggs |
 | Performer | Eric Buckley |
+| Performer | Erick Buckley |
 | Performer | Evan D'Angeles |
 | Performer | Evan Lubeck |
 | Performer | Alice Ripley |
@@ -1238,6 +1561,7 @@ No pre-Broadway engagement recorded.
 | Performer | Ken Krugman |
 | Performer | Kenneth Lonergan |
 | Performer | Kevin Dearinger |
+| Performer | Kevin Lane Dearinger |
 | Performer | Kevin Vortmann |
 | Performer | Kim Varhola |
 | Performer | Kristen Egan |
@@ -1274,11 +1598,13 @@ No pre-Broadway engagement recorded.
 | Performer | BD Wong |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Mitch Jarvis |
+| Performer | Mitchell Jarvis |
 | Performer | Barbara Cook |
 | Performer | Nat Chandler |
 | Performer | Neil Patrick Harris |
 | Performer | Nicole Sterling |
 | Performer | Nikki Renee Daniels |
+| Performer | Barry Humphries |
 | Performer | Patti LuPone |
 | Performer | Becky Ann Baker |
 | Performer | Becky Baxter Foard |
@@ -1294,9 +1620,13 @@ No pre-Broadway engagement recorded.
 | Performer | Rod Thomas |
 | Performer | Rommy Sandhu |
 | Performer | Rosena M. Hill |
+| Performer | Rosena M Hill+Jackson |
 | Performer | Sarah Pfisterer |
 | Performer | Sarah Solie |
 | Performer | Scott Watanabe |
+| Performer | Jennifer Babiak |
+| Performer | The Broadway Star Chorus |
+| Performer | The Young People's Chorus of New York City |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -1304,10 +1634,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Mat Eisenstein |
+| Conductor | Kevin Stites |
+| Musical Director | Kevin Stites |
+| Orchestrations | Brad Haak, Dave Siegel, Larry Hochman, Laura Karpman, Michael Starobin, Wayne Barker |
+| The Young People's Chorus of New York City Music Director | Francisco Nunez |
 | composer | Stephen Sondheim |
 | conductor | Kevin Stites |
 | orchestrator | Michael Starobin |
@@ -1317,6 +1656,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Collette Simmons |
+| Choreographic Advisor | Lisa Shriver |
+| Director | Richard Maltby Jr. |
 | assistant choreographer | Collette Simmons |
 | director | Richard Maltby Jr. |
 
@@ -1324,12 +1666,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Cecilia Durbin |
 | assistant lighting designer | Cecilia Durbin |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Artistic Producer | Young Playwrights Inc |
+| Associate General Manager | Kim Sellon |
+| Executive Producer | Joey Parnes |
+| Press Representative | Jeremy Shaffer |
+| Producer | Kevin Stites, Richard Maltby Jr., Sheri M. Goldhirsch |
 | artistic producer | Young Playwrights Inc |
 | executive producer | Joey Parnes |
 | press representative | Jeremy Shaffer |
@@ -1338,6 +1686,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mark Dobrow |
+| Stage Manager | Angelique Villegas, Bart Kahn, Chad Lewis, Charlene Speyerer, James Valletti, Kenneth J McGee, Kerry B. Riffle, Larry Baker, Mary Kathryn Flynt, Matthew Aaron Stern, Michael Wilhoite, Rachel Wolff, Renee Rimland, Samuel-Moses Jones, Sherry Cohen, Susan Davison, Valerie Lau Kee |
 | production stage manager | Mark Dobrow |
 | stage manager | Rachel Wolff |
 
@@ -1345,6 +1695,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Peter Donovan |
+| Cello | Charles duChateau, Clay C Ruede, Sarah Seiver |
+| Drums / Percussion | Billy Miller, Damien Bassman |
+| French Horn | Lawrence DiBello, Theresa MacDonnell |
+| Harp | Barbara Biggers |
+| Keyboard | Paul Raiman |
+| Reeds | David Young, John J Moses, Leslie Scott, Mark Thrasher, Vincent DellaRocca |
+| Trombone | Jeffrey Nelson, Keith O'Quinn |
+| Trumpet | Don Downs, Robert Millikan, Timothy Schadt |
+| Viola | Alison Gordon, Jessica Troy, Maxine Roach |
+| Violin | Belinda Whitney, Conrad Harris, Dale Stuckenbruck, Debbie Lim, Eric DeGioia, Martin Agee, Max Moston, Nina Evtuhov, Pauline Kim, Rick Dolan |
 | bass | Peter Donovan |
 | cello | Sarah J Seiver |
 | drums / percussion | Billy Miller |
@@ -1360,6 +1721,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Concert Master | Martin Agee |
+| Costume Consultant | Janine McCabe |
+| Lighting Consultant | Jeanne Koenig |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Music Contractor | Martin Agee |
+| Rehearsal Pianist | Annbritt duChateau, Brad Haak, Paul Raiman |
+| Set Consultant | Peter Eastman |
+| Sound Consultant | Scott Stauffer |
+| Technical Supervisor | Drew Siccardi |
 | costume consultant | Janine McCabe |
 | music contractor | Martin Agee |
 | rehearsal pianist | Paul Raiman |

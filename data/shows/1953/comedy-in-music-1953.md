@@ -37,6 +37,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Victor Borge"
+      person_id: "107135"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -45,8 +52,14 @@ people:
     - role: "producer"
       name: "Harry D Squires"
       person_id: "43886"
+    - role: "Producer"
+      name: "Harry D Squires"
+      person_id: "43886"
   crew:
     - role: "stage manager"
+      name: "Lester Hamilton"
+      person_id: "66833"
+    - role: "Stage Manager"
       name: "Lester Hamilton"
       person_id: "66833"
   orchestra: []
@@ -120,6 +133,7 @@ Comedy in Music is an original Broadway comedy by Victor Borge, with no addition
 | --- | --- |
 | Opened | 1953-10-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-01-21 |
 | Performances | 849 |
 | Intermissions | 1 |
@@ -136,12 +150,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Performer | Victor Borge |
+| Unnamed role | Victor Borge |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -159,6 +178,10 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Irving Squires |
+| Press Representative | Harvey B Sabinson, Karl N Bernstein |
+| Press Representative on tour | Alan Edelson |
+| Producer | Harry D Squires |
 | general manager | Irving Squires |
 | press representative | Harvey B Sabinson |
 | producer | Harry D Squires |
@@ -167,6 +190,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Lester Hamilton |
 | stage manager | Lester Hamilton |
 
 ## Orchestra
@@ -177,6 +201,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Victor Borge |
 | bookwriter (dialogue) | Victor Borge |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "special"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-11-22"
-  closing: null
+  closing: "1932-12-10"
 counts:
   previews: null
   performances: 24
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1932-11-22"
-      end: null
+      end: "1932-12-10"
       note: null
   pre_broadway:
     flagged: false
@@ -43,6 +43,9 @@ people:
   creative: []
   producers:
     - role: "producer"
+      name: "James F Reilly"
+      person_id: "51498"
+    - role: "Producer"
       name: "James F Reilly"
       person_id: "51498"
   crew: []
@@ -81,7 +84,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -103,7 +105,7 @@ sources:
 
 # Cornelia Otis Skinner
 
-*Original special · opened 22 November 1932 at the Lyceum Theatre (Broadway), New York*
+*Original special · opened 22 November 1932 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -111,12 +113,13 @@ sources:
 | --- | --- |
 | Opened | 1932-11-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-12-10 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -134,6 +137,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -150,6 +157,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James F Reilly |
 | producer | James F Reilly |
 
 ## Stage Crew
@@ -164,6 +172,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Cornelia Otis Skinner |
 | playwright | Cornelia Otis Skinner |
 
 ## Box Office
@@ -184,7 +193,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1940-06-03"
       end: "1940-06-08"
@@ -191,6 +191,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Buckram"
+      performer: "Albert G Andrews"
+      person_id: "2083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foresight"
+      performer: "Dudley Digges"
+      person_id: "82681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Address During Intermission; Angelica; Epilogue"
+      performer: "Cornelia Otis Skinner"
+      person_id: "19808"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,16 +220,35 @@ people:
       role: "composer (incidental music)"
       name: "Macklin Marrow"
       person_id: "71208"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Macklin Marrow"
+      person_id: "71208"
     - department: "direction"
       role: "director (staging)"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "direction"
+      role: "Staging"
       name: "Robert Edmond Jones"
       person_id: "94044"
     - department: "design"
       role: "costume designer"
       name: "Millia Davenport"
       person_id: "79970"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Costume Design"
+      name: "Millia Davenport"
+      person_id: "79970"
   producers:
     - role: "producer"
+      name: "The Players"
+      person_id: "103866"
+    - role: "Producer"
       name: "The Players"
       person_id: "103866"
   crew: []
@@ -271,7 +311,7 @@ sources:
 
 # Love for Love
 
-*Revival play · opened 03 June 1940 at the Hudson Theatre (Broadway), New York*
+*Revival play · opened 03 June 1940 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -283,11 +323,12 @@ Love for Love is a Restoration comedy written by English playwright William Cong
 | --- | --- |
 | Opened | 1940-06-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-06-08 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -299,8 +340,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Address During Intermission | Cornelia Otis Skinner |
+| Address During Intermission; Angelica; Epilogue | Cornelia Otis Skinner |
 | Ben | Bobby Clark |
 | Buckram | A G Andrews |
+| Buckram | Albert G Andrews |
+| Foresight | Dudley Digges |
 | Foresight | Dudley Digges |
 | Jeremy | Romney Brent |
 | Miss Prue | Dorothy Gish |
@@ -328,28 +372,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Macklin Marrow |
 | composer (incidental music) | Macklin Marrow |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Edmond Jones |
 | director (staging) | Robert Edmond Jones |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Millia Davenport |
+| Scenic Design | Robert Edmond Jones |
 | costume designer | Millia Davenport |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Players |
 | producer | The Players |
 
 ## Stage Crew
@@ -364,6 +417,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Congreve |
+| Writer of Prologue and Epilogue | Charles Hanson Towne |
 | playwright | William Congreve |
 
 ## Box Office

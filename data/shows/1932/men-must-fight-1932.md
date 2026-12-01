@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-10-14"
-  closing: null
+  closing: "1932-11-12"
 counts:
   previews: null
   performances: 35
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1932-10-14"
-      end: null
+      end: "1932-11-12"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "José"
+      performer: "Edgar Barrier"
+      person_id: "26877"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,14 +122,25 @@ people:
       role: "director (staging)"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Sircom"
+      person_id: "7309"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Joseph P. Bickerton, Jr."
+      person_id: "pbp-josephpbickertonjr"
   crew: []
   orchestra: []
   replacements: []
@@ -158,7 +176,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -184,7 +201,7 @@ sources:
 
 # Men Must Fight
 
-*Original play · opened 14 October 1932 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 14 October 1932 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -197,12 +214,13 @@ Men Must Fight is a science fiction military political movie set in the then-fut
 | --- | --- |
 | Opened | 1932-10-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-11-12 |
 | Performances | 35 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -215,6 +233,7 @@ No pre-Broadway engagement recorded.
 | Albert | J Malcolm Dunn |
 | Edwin Seward | Gilbert Emery |
 | Evelyn Clyde | Lauralee Skinner |
+| José | Edgar Barrier |
 | Laura Seward | Janet Beecher |
 | Lieut. Chase | Kent Smith |
 | Madame Seward | Alma Kruger |
@@ -230,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -238,18 +261,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Sircom |
 | director (staging) | Arthur Sircom |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Joseph P. Bickerton, Jr. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -264,6 +290,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Reginald Lawrence, S K Lauren |
 | playwright | Reginald Lawrence |
 
 ## Box Office
@@ -287,7 +314,6 @@ War breaks out. Privately, Edward informs his wife that the war is going badly b
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-05-12"
   opening: "1966-05-21"
   closing: "1966-06-25"
 counts:
-  previews: null
+  previews: 10
   performances: 41
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1966-05-21"
       end: "1966-06-25"
@@ -352,6 +352,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ivor Morgan"
+      performer: "Brian Avery"
+      person_id: "12798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Griffith"
+      performer: "Ivor Emmanuel"
+      person_id: "49161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Huw Morgan"
+      performer: "Frank Griso"
+      person_id: "35514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gwillym Morgan"
+      performer: "Laurence Naismith"
+      person_id: "65133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Owen Morgan"
+      performer: "Harry Theyard"
+      person_id: "44449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Steven Boockvor"
+      person_id: "101628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sterling Clark"
+      person_id: "101448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Peter Falzone"
+      person_id: "89136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paymaster; Singer"
+      performer: "Jay Gregory"
+      person_id: "53282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Mary Nettum"
+      person_id: "76144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Michael Quinn"
+      person_id: "pbp-michaelquinn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Maggie Task"
+      person_id: "71653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "School Teacher; Singer"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mimi B Wallace"
+      person_id: "80165"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -364,6 +462,14 @@ people:
       role: "musical director"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "choreographer"
       name: "Donald McKayle"
@@ -372,6 +478,14 @@ people:
       role: "director"
       name: "Gerald Freedman"
       person_id: "39870"
+    - department: "direction"
+      role: "Director"
+      name: "Gerald Freedman"
+      person_id: "39870"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donald McKayle"
+      person_id: "24327"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -384,6 +498,18 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -391,8 +517,17 @@ people:
     - role: "producer (in association with)"
       name: "Joseph Wishy"
       person_id: "60115"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
   crew:
     - role: "production stage manager"
+      name: "George Thorn"
+      person_id: "39476"
+    - role: "Production Stage Manager"
+      name: "Jake Hamilton"
+      person_id: "51093"
+    - role: "Production Stage Manager"
       name: "George Thorn"
       person_id: "39476"
   orchestra: []
@@ -429,7 +564,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -454,7 +588,7 @@ sources:
 
 # A Time for Singing
 
-*Original musical · opened 21 May 1966 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 21 May 1966 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -469,12 +603,13 @@ Ken Mandelbaum argued that A Time for Singing …
 | Field | Value |
 | --- | --- |
 | Opened | 1966-05-21 |
-| Previewed from | — |
+| Previewed from | 1966-05-12 |
+| Previews | 10 |
 | Closed | 1966-06-25 |
 | Performances | 41 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -492,21 +627,31 @@ No pre-Broadway engagement recorded.
 | Child | Janice Notaro |
 | Child | Laura Michaels |
 | Child | Paul Dwyer |
+| Child | Peter Falzone |
 | Cyfartha Lewis | George Matthews |
 | Dai Bando | John Call |
+| Dancer | Sterling Clark |
+| Dancer | Steven Boockvor |
 | Dancer | Bruce Becker |
 | Dancer | Carolyn Dyer |
 | Dancer | Mary Ehara |
+| Dancer | Mimi B Wallace |
 | Dancer | Mimi Wallace |
 | Dancer | Patricia Mount |
 | Dancer | Rodney Griffin |
 | Dancer | Roger Briant |
 | Dancer | Sandra Brewer |
 | Davey Morgan | Gene Rupert |
+| David Griffith | Ivor Emmanuel |
 | Evan Morgan | Philip Proctor |
+| Gwillym Morgan | Laurence Naismith |
+| Huw Morgan | Frank Griso |
 | Ianto Morgan | George Hearn |
 | Iestyn Evans | David O'Brien |
+| Ivor Morgan | Brian Avery |
 | Mr. Evans | John Malcolm |
+| Owen Morgan | Harry Theyard |
+| Paymaster; Singer | Jay Gregory |
 | Performer | Sterling Clark |
 | Performer | Steven Boockvor |
 | Performer | Brian Avery |
@@ -516,6 +661,7 @@ No pre-Broadway engagement recorded.
 | Performer | Laurence Naismith |
 | Performer | Maggie Task |
 | Performer | Peter Falzone |
+| School Teacher; Singer | David Thomas |
 | Singer | Zona Kennedy |
 | Singer | Constance Moffit |
 | Singer | "ii" David Thomas |
@@ -525,12 +671,15 @@ No pre-Broadway engagement recorded.
 | Singer | Jay Gregory |
 | Singer | Ann Tell |
 | Singer | Joyce O'Neil |
+| Singer | Maggie Task |
 | Singer | Maggie Worth |
 | Singer | Mari Nettum |
 | Singer | Marian Haraldson |
+| Singer | Mary Nettum |
 | Singer | "ii" Michael Quinn |
 | Singer | Reid Klein |
 | Singer | Robert Carle |
+| Singer | Michael Quinn |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -538,10 +687,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Don Walker |
+| Musical Director | Jay Blackton |
 | musical director | Jay Blackton |
 | orchestrator | Don Walker |
 
@@ -549,6 +704,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Donald McKayle |
+| Director | Gerald Freedman |
 | choreographer | Donald McKayle |
 | director | Gerald Freedman |
 
@@ -556,6 +713,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Ming Cho Lee |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Ming Cho Lee |
@@ -564,6 +724,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Roy A Somlyo |
+| General Press Representative | James D Proctor, Robert Larkin |
+| Producer | Alexander H Cohen |
 | general manager | Roy A Somlyo |
 | producer | Alexander H Cohen |
 | producer (in association with) | Joseph Wishy |
@@ -572,6 +735,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | George Thorn, Jake Hamilton |
 | production stage manager | George Thorn |
 
 ## Orchestra
@@ -582,6 +746,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "How Green Was My Valley" | Richard Llewellyn |
+| Book | Gerald Freedman, John Morris |
+| Lyrics | Gerald Freedman, John Morris |
+| Music | John Morris |
+| Produced in association with | Joseph Wishy |
+| Production Supervisor | Jerry Adler |
 | production associate | Hildy Parks |
 | production supervisor | Jerry Adler |
 | source material (based on novel) | Richard Llewellyn |
@@ -604,7 +774,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

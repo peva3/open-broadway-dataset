@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1952-02-08"
       end: "1952-02-09"
@@ -157,6 +157,14 @@ people:
       role: "director (staging)"
       name: "Alfred L Golden"
       person_id: "2996"
+    - department: "direction"
+      role: "Staging"
+      name: "Alfred Golden"
+      person_id: "2944"
+    - department: "direction"
+      role: "Staging"
+      name: "Roger Clark"
+      person_id: "pbp-rogerclark"
     - department: "design"
       role: "scenic designer"
       name: "Charles Elson"
@@ -165,12 +173,26 @@ people:
       role: "costume designer"
       name: "Michi Weglyn"
       person_id: "79461"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michi Weglyn"
+      person_id: "79461"
   producers:
     - role: "producer (in association with)"
       name: "Lloyd Isler"
       person_id: "68240"
+    - role: "Producer"
+      name: "Roger Clark"
+      person_id: "pbp-rogerclark"
   crew:
     - role: "general stage manager"
+      name: "Peter Xantho"
+      person_id: "89490"
+    - role: "General Stage Manager"
       name: "Peter Xantho"
       person_id: "89490"
   orchestra: []
@@ -232,7 +254,7 @@ sources:
 
 # Collector's Item
 
-*Original play · opened 08 February 1952 at the Booth Theatre (Broadway), New York*
+*Original play · opened 08 February 1952 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -255,11 +277,12 @@ Collector's Item (play), a 1952 Broadway play featuring Erik Rhodes
 | --- | --- |
 | Opened | 1952-02-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-02-09 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -294,6 +317,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -302,12 +329,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alfred Golden, Roger Clark |
 | director (staging) | Alfred L Golden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Michi Weglyn |
+| Scenic Design | Charles Elson |
 | costume designer | Michi Weglyn |
 | scenic designer | Charles Elson |
 
@@ -315,12 +345,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Roger Clark |
 | producer (in association with) | Lloyd Isler |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | Peter Xantho |
 | general stage manager | Peter Xantho |
 
 ## Orchestra
@@ -331,6 +363,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Alfred Golden, Lillian Day |
 | playwright | Alfred Golden |
 
 ## Box Office

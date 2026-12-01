@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-05-28"
   opening: "1976-06-27"
   closing: "1976-08-29"
 counts:
-  previews: null
+  previews: 33
   performances: 73
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1976-06-27"
       end: "1976-08-29"
@@ -184,7 +184,161 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Melba Snyder"
+      performer: "Dixie Carter"
+      person_id: "23650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey Evans"
+      performer: "Christopher Chadman"
+      person_id: "18039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edward Villella"
+      person_id: "28354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eleanor Parker"
+      person_id: "29127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gladys Bumps"
+      performer: "Janie Sell"
+      person_id: "53017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gail"
+      performer: "Gail Benedict"
+      person_id: "37504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Murphy"
+      performer: "Murphy Cross"
+      person_id: "83011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Waldo the Waiter"
+      performer: "Denny Martin Flinn"
+      person_id: "23095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Spears"
+      performer: "Harold Gary"
+      person_id: "43284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debbie; Ensemble"
+      performer: "Deborah Geffner"
+      person_id: "22680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Marilu"
+      performer: "Marilu Henner"
+      person_id: "73808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gent"
+      performer: "David Hodo"
+      person_id: "21851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Victor"
+      performer: "Michael Leeds"
+      person_id: "78889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Rosamond"
+      performer: "Rosamond Lynn"
+      person_id: "96007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delivery Boy; Ensemble"
+      performer: "Kenn Scalice"
+      person_id: "63276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Terri; The Kid"
+      performer: "Terri Treas"
+      person_id: "103507"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Lisa Brown"
+      person_id: "67964"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Richard Dodd"
+      person_id: "92666"
+      covers: null
+      start: null
+      end: null
+    - character: "Linda English"
+      performer: "Gail Benedict"
+      person_id: "37504"
+      covers: null
+      start: null
+      end: null
+    - character: "Commissioner O'Brien; Louis"
+      performer: "Austin Colyer"
+      person_id: "7779"
+      covers: null
+      start: null
+      end: null
+    - character: "Ludlow Lowell; Mike Spears"
+      performer: "Ralph Farnworth"
+      person_id: "91056"
+      covers: null
+      start: null
+      end: null
+    - character: "Gladys Bumps"
+      performer: "Marilu Henner"
+      person_id: "73808"
+      covers: null
+      start: null
+      end: null
+    - character: "Melba Snyder"
+      performer: "Rosamond Lynn"
+      person_id: "96007"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -194,6 +348,22 @@ people:
       person_id: "38009"
     - department: "music"
       role: "orchestrator"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Musical Director"
+      name: "Scott Oakley"
+      person_id: "99033"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Scott Oakley"
+      person_id: "99033"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gene Palumbo"
+      person_id: "38009"
+    - department: "music"
+      role: "Music Orchestrations"
       name: "Michael Gibson"
       person_id: "78695"
     - department: "direction"
@@ -208,6 +378,14 @@ people:
       role: "assistant to the artistic director"
       name: "Pat McCorkle"
       person_id: "86830"
+    - department: "direction"
+      role: "Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Margo Sappington"
+      person_id: "72861"
     - department: "design"
       role: "costume designer"
       name: "Arthur Boccia"
@@ -224,14 +402,39 @@ people:
       role: "lighting designer"
       name: "Ron Wallace"
       person_id: "95705"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John J. Moore"
+      person_id: "pbp-johnjmoore"
+    - department: "design"
+      role: "Costume Design"
+      name: "Arthur Boccia"
+      person_id: "6865"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ron Wallace"
+      person_id: "95705"
+    - department: "design"
+      role: "Hair Design"
+      name: "Robert Fernandez"
+      person_id: "pbp-robertfernandez"
   producers:
     - role: "producer"
       name: "Theodore Mann"
       person_id: "104166"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
   orchestra: []
   replacements: []
 box_office:
@@ -263,11 +466,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -290,7 +490,7 @@ sources:
 
 # Pal Joey
 
-*Revival musical · opened 27 June 1976 at the Circle in the Square (Broadway), New York*
+*Revival musical · opened 27 June 1976 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -302,12 +502,13 @@ The original 1940 Broadway production was directed by George Abbott and starred 
 | Field | Value |
 | --- | --- |
 | Opened | 1976-06-27 |
-| Previewed from | — |
+| Previewed from | 1976-05-28 |
+| Previews | 33 |
 | Closed | 1976-08-29 |
 | Performances | 73 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -320,23 +521,39 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Commissioner O'Brien | Ralph Farnworth |
 | Debbie | Deborah Geffner |
+| Debbie; Ensemble | Deborah Geffner |
+| Delivery Boy; Ensemble | Kenn Scalice |
 | Ensemble | David Hodo |
 | Ensemble | Kenn Scalice |
 | Ensemble | Marilu Henner |
 | Ensemble | Rosamond Lynn |
+| Ensemble; Gail | Gail Benedict |
+| Ensemble; Gent | David Hodo |
+| Ensemble; Marilu | Marilu Henner |
+| Ensemble; Murphy | Murphy Cross |
+| Ensemble; Rosamond | Rosamond Lynn |
+| Ensemble; Terri; The Kid | Terri Treas |
+| Ensemble; Victor | Michael Leeds |
+| Ensemble; Waldo the Waiter | Denny Martin Flinn |
 | Ernest | Austin Colyer |
 | Gail | Gail Benedict |
 | Gladys | Janie Sell |
+| Gladys Bumps | Janie Sell |
 | Joey | Christopher Chadman |
+| Joey Evans | Christopher Chadman |
 | Kid | Terri Treas |
 | Linda English | Boni Enten |
 | Louis | Adam Petroski |
 | Ludlow Lowell | Joe Sirola |
 | Melba | Dixie Carter |
+| Melba Snyder | Dixie Carter |
 | Mike | Harold Gary |
+| Mike Spears | Harold Gary |
 | Murphy | Murphy Cross |
 | Performer | Lisa Brown |
 | Performer | Richard Dodd |
+| Unnamed role | Edward Villella |
+| Unnamed role | Eleanor Parker |
 | Vera Simpson | Joan Copeland |
 | Victor | Michael Leeds |
 | Waldo the Waiter | Denny Martin Flinn |
@@ -345,12 +562,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Commissioner O'Brien; Louis | Austin Colyer | Understudy/Swing |
+| Gladys Bumps | Marilu Henner | Understudy/Swing |
+| Linda English | Gail Benedict | Understudy/Swing |
+| Ludlow Lowell; Mike Spears | Ralph Farnworth | Understudy/Swing |
+| Melba Snyder | Rosamond Lynn | Understudy/Swing |
+| Swing | Lisa Brown | Understudy/Swing |
+| Swing | Richard Dodd | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Scott Oakley |
+| Music Orchestrations | Michael Gibson |
+| Musical Director | Gene Palumbo, Scott Oakley |
 | musical director | Gene Palumbo |
 | orchestrator | Michael Gibson |
 
@@ -358,6 +590,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Margo Sappington |
+| Director | Theodore Mann |
 | assistant to the artistic director | Pat McCorkle |
 | assistant to the managing director | Alan Wasser |
 | choreographer | Margo Sappington |
@@ -366,6 +600,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Arthur Boccia |
+| Hair Design | Robert Fernandez |
+| Lighting Design | Ron Wallace |
+| Scenic Design | John J. Moore |
 | costume designer | Arthur Boccia |
 | hair designer | Roberto Fernandez |
 | lighting designer | Ron Wallace |
@@ -375,6 +613,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Circle in the Square General Press Representative | Merle Debuskey |
+| Circle in the Square Press Representative | Susan L Schulman |
+| Company Manager | William Conn |
+| Producer | Circle in the Square |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | William Conn |
 | press | Susan L Schulman |
@@ -384,6 +627,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Randall Brooks |
+| Stage Manager | James Bernardi |
 | stage manager | Randall Brooks |
 
 ## Orchestra
@@ -394,6 +639,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Dance Arrangements | Scott Oakley |
+| Book | John O'Hara |
+| Dance Captain | Denny Martin Flinn |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
+| Musical Coordinator | Earl Shendell |
+| Photographer | Inge Morath |
 | dance captain | Denny Martin Flinn |
 | musical coordinator | Earl Shendell |
 | production photographer | Inge Morath |
@@ -423,15 +675,13 @@ The chorus girls and singers from the old club have relocated to "Chez Joey", wh
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

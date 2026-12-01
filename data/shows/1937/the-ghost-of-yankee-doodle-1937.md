@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-11-22"
-  closing: null
+  closing: "1938-01-01"
 counts:
   previews: null
   performances: 48
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1937-11-22"
-      end: null
+      end: "1938-01-01"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "James Madison Clevenger"
+      performer: "Dudley Digges"
+      person_id: "82681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr Miller"
+      performer: "Howard A Roberts"
+      person_id: "47344"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,14 +178,25 @@ people:
       role: "director (staging)"
       name: "John Cromwell"
       person_id: "57187"
+    - department: "direction"
+      role: "Staging"
+      name: "John Cromwell"
+      person_id: "57187"
     - department: "design"
       role: "scenic designer"
       name: "Thompson"
       person_id: "112104"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -208,7 +233,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -238,12 +262,13 @@ sources:
 | --- | --- |
 | Opened | 1937-11-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-01-01 |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -257,7 +282,9 @@ No pre-Broadway engagement recorded.
 | Buck Anson | Donald Black |
 | Burke | Lloyd Gough |
 | Doris Garrison | Kathleen Comegys |
+| Dr Miller | Howard A Roberts |
 | Dr. Miller | Howard Roberts |
+| James Madison Clevenger | Dudley Digges |
 | James Madison Clevenger | Dudley Digges |
 | Joan Garrison | Barbara Robbins |
 | John Garrison | Frank Conroy |
@@ -278,6 +305,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -286,18 +317,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Cromwell |
 | director (staging) | John Cromwell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Woodman Thompson |
 | scenic designer | Thompson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -312,6 +346,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervision | Lawrence Langner, Theresa Helburn |
+| Writer | Sidney Howard |
 | playwright | Sidney Howard |
 | production supervisor | Lawrence Langner |
 
@@ -333,7 +369,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

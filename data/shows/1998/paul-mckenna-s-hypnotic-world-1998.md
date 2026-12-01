@@ -40,11 +40,24 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
   producers:
     - role: "producer"
       name: "The Nederlander Organization"
       person_id: "103852"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Producer"
+      name: "The Nederlander Organization"
+      person_id: "103852"
+    - role: "Associate Producer"
+      name: "Clare Staples"
+      person_id: "pbp-clarestaples"
   crew: []
   orchestra: []
   replacements: []
@@ -110,6 +123,7 @@ sources:
 | --- | --- |
 | Opened | 1998-03-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1998-04-27 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -133,13 +147,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Roundabout Artistic Director | Todd Haimes |
 
 ## Design
 
@@ -149,6 +169,11 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Associate Producer | Clare Staples |
+| General Manager | Maria Di Dia |
+| General Press Representative | Peter Cromarty |
+| Producer | Roundabout Theatre Company, The Nederlander Organization |
 | general manager | Maria Di Dia |
 | press representative | Peter Cromarty |
 | producer | The Nederlander Organization |
@@ -165,6 +190,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Ellis Island Entertainment, Sam Ellis |
+| Technical Manager | Graham Robinson |
 | production supervisor | Ellis Island Entertainment |
 
 ## Box Office

@@ -65,6 +65,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Pinkie Johnstone"
+      person_id: "90224"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -73,12 +80,24 @@ people:
       role: "director"
       name: "John Gielgud"
       person_id: "57551"
+    - department: "direction"
+      role: "Director"
+      name: "John Gielgud"
+      person_id: "100351"
     - department: "design"
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
     - department: "design"
       role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
   producers:
@@ -88,6 +107,12 @@ people:
     - role: "producer (by arrangement with)"
       name: "Ltd. H.m. Tennent"
       person_id: "42811"
+    - role: "Producer"
+      name: "Frederick Brisson"
+      person_id: "36879"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "production stage manager"
       name: "Fred Hebert"
@@ -98,8 +123,33 @@ people:
     - role: "stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "Fred Hebert"
+      person_id: "36442"
+    - role: "Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Assistant Stage Manager"
+      name: "William Bruce"
+      person_id: "110311"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Nigel McKeand"
+      person_id: "pbp-nigelmckeand"
+      character: "Clive Harrington"
+    - role: "Replacement Performer"
+      name: "Linda Libera"
+      person_id: "pbp-lindalibera"
+      character: "Pamela Harrington"
+    - role: "Replacement Performer"
+      name: "Guy Spaull"
+      person_id: "42378"
+      character: "Stanley Harrington"
+    - role: "Replacement Performer"
+      name: "Jared Allen"
+      person_id: "pbp-jaredallen"
+      character: "Walter Langer"
 box_office:
   source: null
   first_week: null
@@ -185,6 +235,7 @@ Five Finger Exercise, produced in 1958, is the first play written by Peter Shaff
 | --- | --- |
 | Opened | 1959-12-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-10-01 |
 | Performances | 337 |
 | Intermissions | 0 |
@@ -204,6 +255,7 @@ No pre-Broadway engagement recorded.
 | Louise Harrington | Jessica Tandy |
 | Pamela Harrington | Juliet Mills |
 | Stanley Harrington | Roland Culver |
+| Unnamed role | Pinkie Johnstone |
 | Walter Langer | Michael Bryant |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -211,6 +263,15 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Clive Harrington | Nigel McKeand | Replacement Performer |
+| Pamela Harrington | Linda Libera | Replacement Performer |
+| Stanley Harrington | Guy Spaull | Replacement Performer |
+| Walter Langer | Jared Allen | Replacement Performer |
 
 ## Music
 
@@ -220,12 +281,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Gielgud |
 | director | John Gielgud |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Oliver Smith |
 | lighting designer | Tharon Musser |
 | scenic designer | Oliver Smith |
 
@@ -233,6 +297,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Morton Gottlieb |
+| Press Associate | Mae Lyons, Reginald Denenholz, Walter Alford |
+| Press Representative | William Fields |
+| Press Secretary | Jane Tupper |
+| Producer | Frederick Brisson, The Playwrights' Company |
 | company manager | Morton Gottlieb |
 | press associate | Mae Lyons |
 | press representative | William Fields |
@@ -243,6 +312,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Bruce |
+| Production Stage Manager | Fred Hebert |
+| Stage Manager | William Dodds |
 | assistant stage manager | William Bruce |
 | production stage manager | Fred Hebert |
 | stage manager | William Dodds |
@@ -255,6 +327,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Smith | William Pitkin |
+| Miss Tandy\'s clothes executed | Ray Diffen |
+| Produced by Arrangement with | H.M. Tennent, Ltd. |
+| Writer | Peter Shaffer |
 | assistant to mr. smith | William Pitkin |
 | playwright | Peter Shaffer |
 | production assistant | Michael Mabry |

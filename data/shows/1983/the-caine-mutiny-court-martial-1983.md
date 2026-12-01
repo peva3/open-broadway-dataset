@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-04-15"
   opening: "1983-05-05"
   closing: "1983-11-06"
 counts:
-  previews: null
+  previews: 20
   performances: 216
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1983-05-05"
       end: "1983-11-06"
@@ -163,7 +163,78 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Philip Bosco"
+      person_id: "89670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Moriarty"
+      person_id: "79002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Court; Officer of the Caine at hotel"
+      performer: "Clinton Allmon"
+      person_id: "19151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Court; Officer of the Caine at hotel"
+      performer: "Chad Burton"
+      person_id: "15764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Court; Officer of the Caine at hotel"
+      performer: "Sam Coppola"
+      person_id: "98062"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lt. (Jr. Grade) Willis Seward Keith; Lt. Thomas Keefer"
+      performer: "Clinton Allmon"
+      person_id: "19151"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Com. John Challee; Signalman Third Class Junius Urban; Stenographer"
+      performer: "Richard Arbolino"
+      person_id: "92476"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Randolph Southard; Dr. Forrest Lundeen"
+      performer: "Sam Coppola"
+      person_id: "98062"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Com. Philip Francis Queeg"
+      performer: "Geoffrey Horne"
+      person_id: "38200"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Barney Greenwald"
+      performer: "Michael Moriarty"
+      person_id: "79002"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Bird"
+      performer: "Tom Paliferro"
+      person_id: "105548"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -175,6 +246,22 @@ people:
       role: "circle in the square public relations director"
       name: "Merle Debuskey"
       person_id: "78261"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Sherman"
+      person_id: "7298"
+    - department: "direction"
+      role: "Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "costume designer"
       name: "David Murin"
@@ -187,6 +274,18 @@ people:
       role: "lighting designer"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Murin"
+      person_id: "22088"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -194,6 +293,15 @@ people:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Original Producer"
+      name: "The Hartman Theatre"
+      person_id: "pbp-thehartmantheatre"
   crew:
     - role: "stage manager"
       name: "Jace Alexander"
@@ -201,8 +309,34 @@ people:
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
+    - role: "Production Stage Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Stage Manager"
+      name: "Jace Alexander"
+      person_id: "50033"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Chad Burton"
+      person_id: "15764"
+      character: "Captain Blakely"
+    - role: "Replacement Performer"
+      name: "James Widdoes"
+      person_id: "52300"
+      character: "Lt. Stephen Maryk"
+    - role: "Replacement Performer"
+      name: "Joe Namath"
+      person_id: "pbp-joenamath"
+      character: "Lt. Stephen Maryk"
+    - role: "Replacement Performer"
+      name: "D. B. Sweeney"
+      person_id: "pbp-dbsweeney"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Scott Burkholder"
+      person_id: "98942"
+      character: "Signalman Third Class Junius Urban"
 box_office:
   source: null
   first_week: null
@@ -247,11 +381,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -276,7 +407,7 @@ sources:
 
 # The Caine Mutiny Court-Martial
 
-*Revival play · opened 05 May 1983 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 05 May 1983 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -289,12 +420,13 @@ The play covers only the court-martial itself. Like jurors at a trial, the audie
 | Field | Value |
 | --- | --- |
 | Opened | 1983-05-05 |
-| Previewed from | — |
+| Previewed from | 1983-04-15 |
+| Previews | 20 |
 | Closed | 1983-11-06 |
 | Performances | 216 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -320,16 +452,38 @@ No pre-Broadway engagement recorded.
 | Member of the Court | Daniel Davin |
 | Member of the Court | Oliver Dixon |
 | Member of the Court | Sam Coppola |
+| Member of the Court; Officer of the Caine at hotel | Chad Burton |
+| Member of the Court; Officer of the Caine at hotel | Clinton Allmon |
+| Member of the Court; Officer of the Caine at hotel | Sam Coppola |
 | Officer of the Caine at hotel | Clinton Allmon |
 | Orderly | Richard Arbolino |
 | Signalman Third Class Junius Urban | Jace Alexander |
 | Stenographer | Tom Paliferro |
+| Unnamed role | Michael Moriarty |
+| Unnamed role | Philip Bosco |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Randolph Southard; Dr. Forrest Lundeen | Sam Coppola | Understudy/Swing |
+| Dr. Bird | Tom Paliferro | Understudy/Swing |
+| Lt. (Jr. Grade) Willis Seward Keith; Lt. Thomas Keefer | Clinton Allmon | Understudy/Swing |
+| Lt. Barney Greenwald | Michael Moriarty | Understudy/Swing |
+| Lt. Com. John Challee; Signalman Third Class Junius Urban; Stenographer | Richard Arbolino | Understudy/Swing |
+| Lt. Com. Philip Francis Queeg | Geoffrey Horne | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Blakely | Chad Burton | Replacement Performer |
+| Lt. Stephen Maryk | James Widdoes | Replacement Performer |
+| Lt. Stephen Maryk | Joe Namath | Replacement Performer |
+| Performer | D. B. Sweeney | Replacement Performer |
+| Signalman Third Class Junius Urban | Scott Burkholder | Replacement Performer |
 
 ## Music
 
@@ -339,6 +493,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Arthur Sherman |
+| Managing Director | Paul Libin |
+| Public Relations Director | Merle Debuskey |
 | circle in the square public relations director | Merle Debuskey |
 | director | Arthur Sherman |
 
@@ -346,6 +504,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Murin |
+| Lighting Design | Richard Nelson |
+| Scenic Design | John Falabella |
 | costume designer | David Murin |
 | lighting designer | Richard Nelson |
 | scenic designer | John Falabella |
@@ -354,6 +515,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Lynn Kressel |
+| Company Manager | William Conn |
+| Original Producer | The Hartman Theatre |
+| Press Representative | David Roggensack |
+| Producer | Circle in the Square, The John F. Kennedy Center for the Performing Arts |
 | advertising | Ash  LeDonne |
 | casting | Lynn Kressel |
 | circle in the square press representative | David Roggensack |
@@ -365,6 +532,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Ritchie |
+| Stage Manager | Jace Alexander |
 | production stage manager | Michael F Ritchie |
 | stage manager | Jace Alexander |
 
@@ -376,6 +545,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Herman Wouk |
 | playwright | Herman Wouk |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -403,14 +573,12 @@ The action takes place in The General Court-Martial Room of the Twelfth Naval Di
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

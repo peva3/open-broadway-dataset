@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1945-05-23"
       end: "1945-06-30"
@@ -87,12 +87,23 @@ people:
       role: "director (staging)"
       name: "John Haggott"
       person_id: "57634"
+    - department: "direction"
+      role: "Staging"
+      name: "John Haggott"
+      person_id: "57634"
     - department: "design"
       role: "scenic designer"
       name: "Lee Simonson"
       person_id: "65733"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lee Simonson"
+      person_id: "65733"
   producers:
     - role: "producer"
+      name: "Harry Bloomfield"
+      person_id: "43772"
+    - role: "Producer"
       name: "Harry Bloomfield"
       person_id: "43772"
   crew: []
@@ -152,7 +163,7 @@ sources:
 
 # Foxhole in the Parlor
 
-*Original play · opened 23 May 1945 at the Booth Theatre (Broadway), New York*
+*Original play · opened 23 May 1945 at the Booth Theatre, New York*
 
 ## Run
 
@@ -160,11 +171,12 @@ sources:
 | --- | --- |
 | Opened | 1945-05-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-06-30 |
 | Performances | 45 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -189,6 +201,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -197,18 +213,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Haggott |
 | director (staging) | John Haggott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Harry Bloomfield |
 | producer | Harry Bloomfield |
 
 ## Stage Crew
@@ -223,6 +242,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elsa Shelley |
 | playwright | Elsa Shelley |
 
 ## Box Office

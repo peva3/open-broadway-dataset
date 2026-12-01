@@ -240,6 +240,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Skating direction"
+      performer: "May Judels"
+      person_id: "77686"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -252,6 +259,10 @@ people:
       role: "lyricist"
       name: "James Littlefield"
       person_id: "51820"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Mendoza"
+      person_id: "22056"
     - department: "direction"
       role: "choreographer"
       name: "Catherine Littlefield"
@@ -260,6 +271,18 @@ people:
       role: "director (staging)"
       name: "Catherine Littlefield"
       person_id: "15412"
+    - department: "direction"
+      role: "Staging"
+      name: "Catherine Littlefield"
+      person_id: "15412"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Catherine Littlefield"
+      person_id: "15412"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dorothie Littlefield"
+      person_id: "24829"
     - department: "design"
       role: "costume designer"
       name: "Billy Livingston"
@@ -272,8 +295,38 @@ people:
       role: "lighting designer"
       name: "Eugene Braun"
       person_id: "32321"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bruno Maine"
+      person_id: "13280"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lou Eisele"
+      person_id: "68881"
+    - department: "design"
+      role: "Costume Design"
+      name: "Billy Livingston"
+      person_id: "11564"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kathryn Kuhn"
+      person_id: "62645"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Eugene Braun"
+      person_id: "32321"
   producers:
     - role: "producer"
+      name: "Arthur M Wirtz"
+      person_id: "7161"
+    - role: "Producer"
+      name: "Sonja Henie"
+      person_id: "pbp-sonjahenie"
+    - role: "Producer"
       name: "Arthur M Wirtz"
       person_id: "7161"
   crew: []
@@ -341,6 +394,7 @@ sources:
 | --- | --- |
 | Opened | 1947-05-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-04-03 |
 | Performances | 422 |
 | Intermissions | 0 |
@@ -386,6 +440,7 @@ No pre-Broadway engagement recorded.
 | Performer | Nola Fairbanks |
 | Performer | Paul Castle |
 | Performer | Richard Craig |
+| Skating direction | May Judels |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -393,10 +448,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | David Mendoza |
 | lyricist | James Littlefield |
 | musical director | David Mendoza |
 
@@ -404,6 +464,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Catherine Littlefield, Dorothie Littlefield |
+| Staging | Catherine Littlefield |
 | choreographer | Catherine Littlefield |
 | director (staging) | Catherine Littlefield |
 
@@ -411,6 +473,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Billy Livingston, Kathryn Kuhn, Lou Eisele |
+| Lighting Design | Eugene Braun |
+| Scenic Design | Bruno Maine, Edward Gilbert |
 | costume designer | Billy Livingston |
 | lighting designer | Eugene Braun |
 | scenic designer | Bruno Maine |
@@ -419,6 +484,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur M Wirtz, Sonja Henie |
 | producer | Arthur M Wirtz |
 
 ## Stage Crew
@@ -433,6 +499,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | James Littlefield, John Fortis |
+| Music | James Littlefield, John Fortis |
+| Production Supervisor | William H Burke |
+| Skating Direction | May Judels |
 | production supervisor | William H Burke |
 
 ## Box Office

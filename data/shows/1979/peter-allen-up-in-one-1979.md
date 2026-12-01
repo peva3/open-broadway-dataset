@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-05-18"
   opening: "1979-05-23"
   closing: "1979-07-01"
 counts:
@@ -72,6 +72,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Background Vocalist"
+      performer: "Corky Hale Stoller"
+      person_id: "pbp-corkyhalestoller"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -88,6 +95,14 @@ people:
       role: "music arranger"
       name: "Marc Shaiman"
       person_id: "72057"
+    - department: "music"
+      role: "Musical Director"
+      name: "Marc Shaiman"
+      person_id: "72057"
+    - department: "music"
+      role: "Composer"
+      name: "Lionello Casucci"
+      person_id: "67943"
     - department: "direction"
       role: "choreographer"
       name: "Betsy Haug"
@@ -98,6 +113,18 @@ people:
       person_id: "20012"
     - department: "direction"
       role: "assistant director"
+      name: "Neil Meron"
+      person_id: "84152"
+    - department: "direction"
+      role: "Director"
+      name: "Craig Zadan"
+      person_id: "20012"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Betsy Haug"
+      person_id: "10389"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Neil Meron"
       person_id: "84152"
     - department: "design"
@@ -116,6 +143,30 @@ people:
       role: "sound designer"
       name: "Thomas Morse"
       person_id: "104668"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Projection Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles Suppon"
+      person_id: "17026"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
   producers:
     - role: "producer (original producer)"
       name: "Dee Anthony"
@@ -124,6 +175,15 @@ people:
       name: "Ron Delsener"
       person_id: "95614"
     - role: "executive producer"
+      name: "Vince Mauro"
+      person_id: "107381"
+    - role: "Producer"
+      name: "Ron Delsener"
+      person_id: "95614"
+    - role: "Original Producer"
+      name: "Dee Anthony"
+      person_id: "22760"
+    - role: "Executive Producer"
       name: "Vince Mauro"
       person_id: "107381"
   crew: []
@@ -162,7 +222,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -190,7 +250,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1979-05-23 |
-| Previewed from | — |
+| Previewed from | 1979-05-18 |
+| Previews | unknown |
 | Closed | 1979-07-01 |
 | Performances | 46 |
 | Intermissions | 1 |
@@ -210,6 +271,7 @@ No pre-Broadway engagement recorded.
 | Background Vocalist | Corky Hale |
 | Background Vocalist | Janis Cercone |
 | Background Vocalist | Louis Cortelezzi |
+| Background Vocalist | Corky Hale Stoller |
 | Performer | Lenora Nemetz |
 | Performer | Peter Allen |
 
@@ -219,10 +281,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Lionello Casucci |
+| Musical Director | Marc Shaiman |
 | composer/lyricist | Lionello Casucci |
 | lyricist | Adrienne Anderson |
 | music arranger | Marc Shaiman |
@@ -231,6 +299,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Neil Meron |
+| Choreographer | Betsy Haug |
+| Director | Craig Zadan |
 | assistant director | Neil Meron |
 | choreographer | Betsy Haug |
 | director | Craig Zadan |
@@ -239,6 +310,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles Suppon |
+| Lighting Design | Marilyn Rennagel |
+| Projection Design | Douglas W Schmidt, Wendall K Harrington |
+| Scenic Design | Douglas W Schmidt |
+| Sound Design | Thomas Morse |
 | costume designer | Charles Suppon |
 | lighting designer | Marilyn Rennagel |
 | projection designer | Douglas W Schmidt |
@@ -248,6 +324,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate General Manager | Gary Gunas |
+| Company Manager | Sam Pagliaro |
+| Executive Producer | Vince Mauro |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Hunt / Pucci Associates |
+| Original Producer | Dee Anthony |
+| Producer | Ron Delsener |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Gary Gunas |
 | company manager | Sam Pagliaro |
@@ -269,6 +353,22 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Music Material | Adrienne Anderson, Marsha Malamet |
+| Additional Musical Material | Carole Bayer Sager |
+| Additional material | Bruce Vilanch |
+| Additional musical material | Dean Pitchford, Jeff Barry, Marvin Hamlisch |
+| Conception | Craig Zadan, Peter Allen |
+| Featured Songs | Irving Berlin, Irving Caesar |
+| Music | Peter Allen |
+| Music Arrangements | Marc Shaiman |
+| Musical Coordinator | Earl Shendell |
+| Photographer | Roger Greenawalt |
+| Playbill And Poster Art Costume | Scooter |
+| Poster Art | Ron Lieberman |
+| Production Crew | Gregory Connell |
+| Production Supervisor | Janet Beroza |
+| Special arrangements | Marvin Hamlisch |
+| Voice of Leon | Vernon Gersch |
 | additional material | Bruce Vilanch |
 | additional material (music) | Carole Bayer Sager |
 | conceiver | Craig Zadan |
@@ -297,7 +397,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

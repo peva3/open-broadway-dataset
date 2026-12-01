@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-11-01"
   opening: "2005-12-01"
   closing: "2008-02-24"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "2005-12-01"
       end: "2008-02-24"
@@ -282,7 +282,329 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Fantasia Barrino"
+      person_id: "33469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kenita R Miller"
+      person_id: "63268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeannette Bayardelle"
+      person_id: "54064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Zonya Love"
+      person_id: "pbp-zonyalove"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "NaTasha Yvette Williams"
+      person_id: "83277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chaka Khan"
+      person_id: "pbp-chakakhan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "LaKisha Jones"
+      person_id: "pbp-lakishajones"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alton Fitzgerald White"
+      person_id: "4057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Angela Robinson"
+      person_id: "4986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chaz Lamar Shepherd"
+      person_id: "pbp-chazlamarshepherd"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "BeBe Winans"
+      person_id: "8708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Darlesia Cearcy"
+      person_id: "21302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Montego Glover"
+      person_id: "81746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Church Lady/Doris; Ensemble"
+      performer: "Kimberly Ann Harris"
+      person_id: "63839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charlotte Crossley"
+      person_id: "17286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Yolanda Wyns"
+      person_id: "pbp-yolandawyns"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Church Lady/Jarene; Daisy; Ensemble"
+      performer: "Maia Nkenge Wilson"
+      person_id: "71680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leilani N. Bryant"
+      person_id: "pbp-leilaninbryant"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Church Lady/Darlene; Ensemble"
+      performer: "Virginia Ann Woodruff"
+      person_id: "107782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rosena M Hill+Jackson"
+      person_id: "96317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Teresa Stanley"
+      person_id: "pbp-teresastanley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ol' Mister; Ensemble"
+      performer: "Lou Myers"
+      person_id: "68917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Doug Eskew"
+      person_id: "25578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Marshall"
+      person_id: "64748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Church Soloist; Ensemble"
+      performer: "Carol Dennis"
+      person_id: "14706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby; Ensemble"
+      performer: "James Brown III"
+      person_id: "51260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Preacher; Prison Guard; Ensemble"
+      performer: "Doug Eskew"
+      person_id: "25578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Older Olivia; Ensemble"
+      performer: "Bahiyah Hibah"
+      person_id: "8076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mister Daughter; Young Olivia; Henrietta; Young Celie; Ensemble"
+      performer: "Zipporah G Gatling"
+      person_id: "112601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mister Daughter; Chief's Daughter; Young Nettie; Ensemble"
+      performer: "Chantylla Johnson"
+      person_id: "15815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Older Adam; Ensemble"
+      performer: "Grasan Kingsberry"
+      person_id: "41843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pa; Grady; Ensemble"
+      performer: "JC Montgomery"
+      person_id: "49877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief; Buster; Ensemble"
+      performer: "Nathaniel Stampley"
+      person_id: "83977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Harpo; Young Adam; Ensemble"
+      performer: "Leon G. Thomas III"
+      person_id: "pbp-leongthomasiii"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Celie; Nettie"
+      performer: "Jeannette Bayardelle"
+      person_id: "54064"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Bobby Daye"
+      person_id: "12268"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Stephanie Guiland Brown"
+      person_id: "101139"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Corinne McFarlane"
+      person_id: "19776"
+      covers: null
+      start: null
+      end: null
+    - character: "Celie; Nettie"
+      performer: "Kenita R Miller"
+      person_id: "63268"
+      covers: null
+      start: null
+      end: null
+    - character: "Shug Avery"
+      performer: "Anika Ellis"
+      person_id: "5065"
+      covers: null
+      start: null
+      end: null
+    - character: "Shug Avery"
+      performer: "Angela Robinson"
+      person_id: "4986"
+      covers: null
+      start: null
+      end: null
+    - character: "Sofia"
+      performer: "Carol Dennis"
+      person_id: "14706"
+      covers: null
+      start: null
+      end: null
+    - character: "Sofia"
+      performer: "Kimberly Ann Harris"
+      person_id: "63839"
+      covers: null
+      start: null
+      end: null
+    - character: "Mister"
+      performer: "Charles Gray"
+      person_id: "16370"
+      covers: null
+      start: null
+      end: null
+    - character: "Mister"
+      performer: "JC Montgomery"
+      person_id: "49877"
+      covers: null
+      start: null
+      end: null
+    - character: "Harpo"
+      performer: "James Brown III"
+      person_id: "51260"
+      covers: null
+      start: null
+      end: null
+    - character: "Harpo"
+      performer: "Nathaniel Stampley"
+      person_id: "83977"
+      covers: null
+      start: null
+      end: null
+    - character: "Squeak"
+      performer: "Francesca Harper"
+      person_id: "34908"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -310,6 +632,34 @@ people:
       role: "conductor"
       name: "Linda Twine"
       person_id: "67833"
+    - department: "music"
+      role: "Music Director"
+      name: "Linda Twine"
+      person_id: "67833"
+    - department: "music"
+      role: "Conductor"
+      name: "Linda Twine"
+      person_id: "67833"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Joseph Joubert"
+      person_id: "59705"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Kevin Stites"
+      person_id: "63724"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Kevin Stites"
+      person_id: "63724"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Daryl Waters"
+      person_id: "21371"
     - department: "direction"
       role: "choreographer"
       name: "Donald Byrd"
@@ -330,6 +680,26 @@ people:
       role: "assistant to the choreographer"
       name: "Ruthlyn Salomons"
       person_id: "97517"
+    - department: "direction"
+      role: "Director"
+      name: "Gary Griffin"
+      person_id: "37706"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donald Byrd"
+      person_id: "24190"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Nona Lloyd"
+      person_id: "85149"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Ruthlyn Salomons"
+      person_id: "97517"
+    - department: "direction"
+      role: "Fight Director"
+      name: "J Steven White"
+      person_id: "49773"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -378,6 +748,70 @@ people:
       role: "costume designer"
       name: "Paul Tazewell"
       person_id: "88040"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Michael McAleer"
+      person_id: "78950"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Mark T Simpson"
+      person_id: "74817"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Yoshinori Tanokura"
+      person_id: "112317"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Dennis Ballard"
+      person_id: "22999"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Christine Field"
+      person_id: "17921"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Jacob A Climer"
+      person_id: "50861"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Benjamin Travis"
+      person_id: "9453"
   producers:
     - role: "producer (world premiere)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -385,6 +819,60 @@ people:
     - role: "producer"
       name: "Adam Zotovich"
       person_id: "841"
+    - role: "Producer"
+      name: "Oprah Winfrey"
+      person_id: "pbp-oprahwinfrey"
+    - role: "Lead Producer"
+      name: "Scott Sanders"
+      person_id: "99053"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Quincy Jones"
+      person_id: "pbp-quincyjones"
+    - role: "Producer"
+      name: "Creative Battery"
+      person_id: "20024"
+    - role: "Producer"
+      name: "Anna Fantaci"
+      person_id: "pbp-annafantaci"
+    - role: "Producer"
+      name: "Cheryl Lachowicz"
+      person_id: "pbp-cheryllachowicz"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "David Lowy"
+      person_id: "pbp-davidlowy"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Gary Winnick"
+      person_id: "37787"
+    - role: "Producer"
+      name: "Jan Kallish"
+      person_id: "52400"
+    - role: "Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Producer"
+      name: "Bob Weinstein"
+      person_id: "12176"
+    - role: "Producer"
+      name: "Harvey Weinstein"
+      person_id: "44605"
+    - role: "Producer"
+      name: "Andrew Asnes"
+      person_id: "4639"
+    - role: "Producer"
+      name: "Adam Zotovich"
+      person_id: "841"
+    - role: "Producer"
+      name: "Todd Johnson"
+      person_id: "pbp-toddjohnson"
   crew:
     - role: "stage manager"
       name: "Glynn David Turner"
@@ -398,6 +886,27 @@ people:
     - role: "production manager"
       name: "Patrick Sullivan"
       person_id: "87261"
+    - role: "Production Manager"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Production Manager"
+      name: "Patrick Sullivan"
+      person_id: "87261"
+    - role: "Production Stage Manager"
+      name: "Kristen Harris"
+      person_id: "64135"
+    - role: "Stage Manager"
+      name: "Glynn David Turner"
+      person_id: "41180"
+    - role: "Assistant Stage Manager"
+      name: "Neveen Mahmoud"
+      person_id: "84467"
+    - role: "Production Stage Manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+    - role: "Assistant Stage Manager"
+      name: "Kelly Stillwell"
+      person_id: "63109"
   orchestra:
     - instrument: "bass"
       performer: "Ben Brown"
@@ -439,7 +948,247 @@ people:
       performer: "Steve Bargonetti"
       person_id: "101475"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Joseph Joubert"
+      person_id: "59705"
+      chair: null
+    - instrument: "Bass"
+      performer: "Benjamin Franklin Brown"
+      person_id: "9396"
+      chair: null
+    - instrument: "Cello"
+      performer: "Clay C Ruede"
+      person_id: "18892"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Damien Bassman"
+      person_id: "20582"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Buddy Williams"
+      person_id: "13446"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Steve Bargonetti"
+      person_id: "101475"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Shelton Becton"
+      person_id: "99739"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Larry Farrell"
+      person_id: "64691"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jason Jackson"
+      person_id: "53139"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Kamau Adilifu"
+      person_id: "pbp-kamauadilifu"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Brian O'Flaherty"
+      person_id: "12923"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Barry Danielian"
+      person_id: "8521"
+      chair: null
+    - instrument: "Viola"
+      performer: "David Creswell"
+      person_id: "21644"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mineko Yajima"
+      person_id: "80233"
+      chair: null
+    - instrument: "Violin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Lawrence Feldman"
+      person_id: "65291"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Jay Brandford"
+      person_id: "pbp-jaybrandford"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Todrick Hall"
+      person_id: "pbp-todrickhall"
+      character: "Bobby; Ensemble; Harpo"
+    - role: "Replacement Performer"
+      name: "Daniel J Watts"
+      person_id: "20953"
+      character: "Bobby; Ensemble; Swing; Older Adam"
+    - role: "Replacement Performer"
+      name: "Gavin Gregory"
+      person_id: "pbp-gavingregory"
+      character: "Buster; Chief; Ensemble; Harpo"
+    - role: "Replacement Performer"
+      name: "Darlesia Cearcy"
+      person_id: "21302"
+      character: "Celie"
+    - role: "Replacement Performer"
+      name: "Saycon Sengbloh"
+      person_id: "98898"
+      character: "Celie; Nettie"
+    - role: "Replacement Performer"
+      name: "Kitra Williams"
+      person_id: "pbp-kitrawilliams"
+      character: "Church Soloist; Ensemble"
+    - role: "Replacement Performer"
+      name: "Kenya Unique Massey"
+      person_id: "63535"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Rosena M Hill+Jackson"
+      person_id: "96317"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Leilani N. Bryant"
+      person_id: "pbp-leilaninbryant"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ruby E. Crawford"
+      person_id: "pbp-rubyecrawford"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Chauncey Jenkins"
+      person_id: "pbp-chaunceyjenkins"
+      character: "Ensemble; Bobby; Swing"
+    - role: "Replacement Performer"
+      name: "Marla McReynolds"
+      person_id: "pbp-marlamcreynolds"
+      character: "Ensemble; Ensemble; Older Olivia"
+    - role: "Replacement Performer"
+      name: "James Harkness"
+      person_id: "51620"
+      character: "Ensemble; Harpo; Ol' Mister; Mister"
+    - role: "Replacement Performer"
+      name: "Zipporah G Gatling"
+      person_id: "112601"
+      character: "Ensemble; Henrietta; Mister Daughter; Young Celie; Young Olivia"
+    - role: "Replacement Performer"
+      name: "Sima Bissette"
+      person_id: "pbp-simabissette"
+      character: "Ensemble; Henrietta; Mister Daughter; Young Celie; Young Olivia"
+    - role: "Replacement Performer"
+      name: "Jenny Mollet"
+      person_id: "pbp-jennymollet"
+      character: "Ensemble; Henrietta; Mister Daughter; Young Celie; Young Olivia; Swing; Young Adam; Young Harpo"
+    - role: "Replacement Performer"
+      name: "Doug Eskew"
+      person_id: "25578"
+      character: "Ensemble; Mister; Ol' Mister"
+    - role: "Replacement Performer"
+      name: "Marion Willis"
+      person_id: "74246"
+      character: "Ensemble; Older Adam; Swing"
+    - role: "Replacement Performer"
+      name: "Francesca Harper"
+      person_id: "34908"
+      character: "Ensemble; Shug Avery; Squeak"
+    - role: "Replacement Performer"
+      name: "Charlotte Crossley"
+      person_id: "17286"
+      character: "Ensemble; Sofia"
+    - role: "Replacement Performer"
+      name: "LaKisha Jones"
+      person_id: "pbp-lakishajones"
+      character: "Ensemble; Sofia"
+    - role: "Replacement Performer"
+      name: "Stephanie Guiland Brown"
+      person_id: "101139"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Teresa Stanley"
+      person_id: "pbp-teresastanley"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "LaTrisa A Coleman"
+      person_id: "64475"
+      character: "Ensemble; Swing; Nettie"
+    - role: "Replacement Performer"
+      name: "Yolanda Wyns"
+      person_id: "pbp-yolandawyns"
+      character: "Ensemble; Swing; Sofia"
+    - role: "Replacement Performer"
+      name: "Shelby Braxton-Brooks"
+      person_id: "pbp-shelbybraxtonbrooks"
+      character: "Ensemble; Swing; Squeak"
+    - role: "Replacement Performer"
+      name: "Jordan D. Bratton"
+      person_id: "pbp-jordandbratton"
+      character: "Ensemble; Young Adam; Young Harpo"
+    - role: "Replacement Performer"
+      name: "Ricky Smith"
+      person_id: "pbp-rickysmith"
+      character: "Ensemble; Young Adam; Young Harpo"
+    - role: "Replacement Performer"
+      name: "JC Montgomery"
+      person_id: "49877"
+      character: "Harpo"
+    - role: "Replacement Performer"
+      name: "Bahiyah Hibah"
+      person_id: "8076"
+      character: "Nettie"
+    - role: "Replacement Performer"
+      name: "Montego Glover"
+      person_id: "81746"
+      character: "Nettie; Celie"
+    - role: "Replacement Performer"
+      name: "Charles Gray"
+      person_id: "16370"
+      character: "Ol' Mister; Ensemble; Mister"
+    - role: "Replacement Performer"
+      name: "Levensky Smith"
+      person_id: "66911"
+      character: "Older Adam; Ensemble"
+    - role: "Replacement Performer"
+      name: "Timothy George Anderson"
+      person_id: "105056"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Darius Crenshaw"
+      person_id: "21276"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Eric L Christian"
+      person_id: "31185"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Guy Fortt"
+      person_id: "pbp-guyfortt"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Kemba Shannon"
+      person_id: "pbp-kembashannon"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Deidra H. Brooks"
+      person_id: "pbp-deidrahbrooks"
+      character: "Swing; Shug Avery"
+    - role: "Replacement Performer"
+      name: "LaVon Fisher Wilson"
+      person_id: "64480"
+      character: "Swing; Sofia"
+    - role: "Replacement Performer"
+      name: "Ashley Renée Jordan"
+      person_id: "pbp-ashleyreneejordan"
+      character: "Swing; Young Adam; Young Harpo"
+    - role: "Replacement Performer"
+      name: "Corinne McFarlane"
+      person_id: "19776"
+      character: "Young Adam; Young Harpo"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2005-11-06"
@@ -1238,11 +1987,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1268,7 +2015,7 @@ sources:
 
 # The Color Purple
 
-*Original musical · opened 01 December 2005 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 01 December 2005 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -1281,12 +2028,13 @@ A film adaptation of the musical was released on December 25, 2023.
 | Field | Value |
 | --- | --- |
 | Opened | 2005-12-01 |
-| Previewed from | — |
+| Previewed from | 2005-11-01 |
+| Previews | unknown |
 | Closed | 2008-02-24 |
 | Performances | 910 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -1297,12 +2045,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bobby; Ensemble | James Brown III |
 | Celie | LaChanze |
 | Chief | Nathaniel Stampley |
 | Chief's Daughter | Chantylla Johnson |
+| Chief; Buster; Ensemble | Nathaniel Stampley |
 | Church Lady/Darlene | Virginia Ann Woodruff |
+| Church Lady/Darlene; Ensemble | Virginia Ann Woodruff |
+| Church Lady/Doris; Ensemble | Kimberly Ann Harris |
 | Church Lady/Jarene | Maia Nkenge Wilson |
+| Church Lady/Jarene; Daisy; Ensemble | Maia Nkenge Wilson |
 | Church Soloist | Carol Dennis |
+| Church Soloist; Ensemble | Carol Dennis |
 | Ensemble | Charles Gray |
 | Ensemble | Doug Eskew |
 | Ensemble | Francesca Harper |
@@ -1320,30 +2074,127 @@ No pre-Broadway engagement recorded.
 | Harpo | Brandon Victor Dixon |
 | Henrietta | Zipporah G Gatling |
 | Mister | Kingsley Leggs |
+| Mister Daughter; Chief's Daughter; Young Nettie; Ensemble | Chantylla Johnson |
+| Mister Daughter; Young Olivia; Henrietta; Young Celie; Ensemble | Zipporah G Gatling |
 | Nettie | Renee Elise Goldsberry |
+| Ol' Mister; Ensemble | Lou Myers |
+| Older Adam; Ensemble | Grasan Kingsberry |
+| Older Olivia; Ensemble | Bahiyah Hibah |
 | Pa | J C Montgomery |
 | Pa | JC Montgomery |
+| Pa; Grady; Ensemble | JC Montgomery |
 | Performer | Stephanie Guiland Brown |
 | Performer | Bobby Daye |
 | Performer | Corinne McFarlane |
 | Performer | Eric L Christian |
 | Performer | Jeannette I Bayardelle |
+| Preacher; Prison Guard; Ensemble | Doug Eskew |
 | Shug Avery | Elisabeth Withers Mendes |
 | Sofia | Felicia P Fields |
 | Squeak | Krisha A Marcano |
 | Squeak | Krisha Marcano |
+| Unnamed role | Charlotte Crossley |
+| Unnamed role | Darlesia Cearcy |
+| Unnamed role | Doug Eskew |
+| Unnamed role | Fantasia Barrino |
+| Unnamed role | Alton Fitzgerald White |
+| Unnamed role | Angela Robinson |
+| Unnamed role | Jeannette Bayardelle |
+| Unnamed role | Kenita R Miller |
+| Unnamed role | Larry Marshall |
+| Unnamed role | Montego Glover |
+| Unnamed role | NaTasha Yvette Williams |
+| Unnamed role | BeBe Winans |
+| Unnamed role | Rosena M Hill+Jackson |
+| Unnamed role | Chaka Khan |
+| Unnamed role | Chaz Lamar Shepherd |
+| Unnamed role | LaKisha Jones |
+| Unnamed role | Leilani N. Bryant |
+| Unnamed role | Teresa Stanley |
+| Unnamed role | Yolanda Wyns |
+| Unnamed role | Zonya Love |
 | Young Harpo | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Young Harpo; Young Adam; Ensemble | Leon G. Thomas III |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Celie; Nettie | Kenita R Miller | Understudy/Swing |
+| Harpo | James Brown III | Understudy/Swing |
+| Harpo | Nathaniel Stampley | Understudy/Swing |
+| Mister | Charles Gray | Understudy/Swing |
+| Mister | JC Montgomery | Understudy/Swing |
+| Shug Avery | Angela Robinson | Understudy/Swing |
+| Shug Avery | Anika Ellis | Understudy/Swing |
+| Sofia | Carol Dennis | Understudy/Swing |
+| Sofia | Kimberly Ann Harris | Understudy/Swing |
+| Squeak | Francesca Harper | Understudy/Swing |
+| Swing | Stephanie Guiland Brown | Understudy/Swing |
+| Swing | Bobby Daye | Understudy/Swing |
+| Swing | Corinne McFarlane | Understudy/Swing |
+| Swing; Celie; Nettie | Jeannette Bayardelle | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bobby; Ensemble; Harpo | Todrick Hall | Replacement Performer |
+| Bobby; Ensemble; Swing; Older Adam | Daniel J Watts | Replacement Performer |
+| Buster; Chief; Ensemble; Harpo | Gavin Gregory | Replacement Performer |
+| Celie | Darlesia Cearcy | Replacement Performer |
+| Celie; Nettie | Saycon Sengbloh | Replacement Performer |
+| Church Soloist; Ensemble | Kitra Williams | Replacement Performer |
+| Ensemble | Kenya Unique Massey | Replacement Performer |
+| Ensemble | Rosena M Hill+Jackson | Replacement Performer |
+| Ensemble | Leilani N. Bryant | Replacement Performer |
+| Ensemble | Ruby E. Crawford | Replacement Performer |
+| Ensemble; Bobby; Swing | Chauncey Jenkins | Replacement Performer |
+| Ensemble; Ensemble; Older Olivia | Marla McReynolds | Replacement Performer |
+| Ensemble; Harpo; Ol' Mister; Mister | James Harkness | Replacement Performer |
+| Ensemble; Henrietta; Mister Daughter; Young Celie; Young Olivia | Zipporah G Gatling | Replacement Performer |
+| Ensemble; Henrietta; Mister Daughter; Young Celie; Young Olivia | Sima Bissette | Replacement Performer |
+| Ensemble; Henrietta; Mister Daughter; Young Celie; Young Olivia; Swing; Young Adam; Young Harpo | Jenny Mollet | Replacement Performer |
+| Ensemble; Mister; Ol' Mister | Doug Eskew | Replacement Performer |
+| Ensemble; Older Adam; Swing | Marion Willis | Replacement Performer |
+| Ensemble; Shug Avery; Squeak | Francesca Harper | Replacement Performer |
+| Ensemble; Sofia | Charlotte Crossley | Replacement Performer |
+| Ensemble; Sofia | LaKisha Jones | Replacement Performer |
+| Ensemble; Swing | Stephanie Guiland Brown | Replacement Performer |
+| Ensemble; Swing | Teresa Stanley | Replacement Performer |
+| Ensemble; Swing; Nettie | LaTrisa A Coleman | Replacement Performer |
+| Ensemble; Swing; Sofia | Yolanda Wyns | Replacement Performer |
+| Ensemble; Swing; Squeak | Shelby Braxton-Brooks | Replacement Performer |
+| Ensemble; Young Adam; Young Harpo | Jordan D. Bratton | Replacement Performer |
+| Ensemble; Young Adam; Young Harpo | Ricky Smith | Replacement Performer |
+| Harpo | JC Montgomery | Replacement Performer |
+| Nettie | Bahiyah Hibah | Replacement Performer |
+| Nettie; Celie | Montego Glover | Replacement Performer |
+| Ol' Mister; Ensemble; Mister | Charles Gray | Replacement Performer |
+| Older Adam; Ensemble | Levensky Smith | Replacement Performer |
+| Swing | Timothy George Anderson | Replacement Performer |
+| Swing | Darius Crenshaw | Replacement Performer |
+| Swing | Eric L Christian | Replacement Performer |
+| Swing | Guy Fortt | Replacement Performer |
+| Swing | Kemba Shannon | Replacement Performer |
+| Swing; Shug Avery | Deidra H. Brooks | Replacement Performer |
+| Swing; Sofia | LaVon Fisher Wilson | Replacement Performer |
+| Swing; Young Adam; Young Harpo | Ashley Renée Jordan | Replacement Performer |
+| Young Adam; Young Harpo | Corinne McFarlane | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Joseph Joubert |
+| Conductor | Linda Twine |
+| Dance Music Arrangements | Daryl Waters |
+| Incidental Music Arrangements | Kevin Stites |
+| Music Director | Linda Twine |
+| Music Supervisor | Kevin Stites |
+| Orchestrations | Jonathan Tunick |
 | composer/lyricist | Allee Willis |
 | conductor | Linda Twine |
 | dance music arranger | Daryl Waters |
@@ -1355,6 +2206,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Choreographer | Ruthlyn Salomons |
+| Associate Director | Nona Lloyd |
+| Choreographer | Donald Byrd |
+| Director | Gary Griffin |
+| Fight Director | J Steven White |
 | assistant to the choreographer | Ruthlyn Salomons |
 | associate director | Nona Lloyd |
 | choreographer | Donald Byrd |
@@ -1365,6 +2221,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Christine Field, Dennis Ballard |
+| Assistant Lighting Designer | Benjamin Travis |
+| Assistant Scenic Designer | Yoshinori Tanokura |
+| Assistant to the Costume Designer | Jacob A Climer |
+| Associate Costume Designer | Michael McAleer |
+| Associate Lighting Designer | Jen Schriever, Mark T Simpson |
+| Associate Scenic Designer | Eric Renschler |
+| Associate Sound Designer | Jason Strangfeld |
+| Costume Design | Paul Tazewell |
+| Hair Design | Charles G LaPointe |
+| Lighting Design | Brian MacDevitt |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Jon Weston |
 | assistant costume designer | Christine Field |
 | assistant lighting designer | Benjamin Travis |
 | associate costume designer | Michael McAleer |
@@ -1382,6 +2252,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Doug Gaeta, Elizabeth M Talmadge |
+| Casting | Bernard Telsey |
+| Company Manager | Kimberly Kelley, Tony Magner |
+| General Manager | Amy Jacobs, Nina Lannan Associates |
+| General Press Representative | Barlow Hartman |
+| Lead Producer | Scott Sanders |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Carol R Fineman, John Barlow, Kevin Robak, Leslie Papa, Michael Hartman, Wayne Wolfe |
+| Producer | Adam Zotovich, Andrew Asnes, Anna Fantaci, Bob Weinstein, Cheryl Lachowicz, Creative Battery, David Lowy, Gary Winnick, Harvey Weinstein, Independent Presenters Network, Jan Kallish, Nederlander Presentations Inc, Oprah Winfrey, Quincy Jones, Roy Furman, Stephanie P McClelland, Todd Johnson |
+| Website Design & Online Marketing Strategy | Situation Interactive |
 | advertising | Inc. Spotco |
 | assistant company manager | Doug Gaeta |
 | company manager | Kimberly Kelley |
@@ -1396,6 +2277,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kelly Stillwell, Neveen Mahmoud |
+| Production Manager | Arthur P Siccardi, Patrick Sullivan |
+| Production Stage Manager | Kristen Harris, Lisa Dawn Cave |
+| Stage Manager | Glynn David Turner |
 | assistant stage manager | Kelly Stillwell |
 | production manager | Patrick Sullivan |
 | production stage manager | Kristen Harris |
@@ -1405,6 +2290,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Benjamin Franklin Brown |
+| Cello | Clay C Ruede |
+| Drums/Percussion | Buddy Williams, Damien Bassman |
+| Guitar | Steve Bargonetti |
+| Keyboards | Joseph Joubert, Shelton Becton |
+| Trombone | Jason Jackson, Larry Farrell |
+| Trumpet | Barry Danielian, Brian O'Flaherty, Kamau Adilifu |
+| Viola | David Creswell |
+| Violin | Mineko Yajima, Paul Woodiel |
+| Woodwinds | Jay Brandford, Lawrence Feldman, Les Scott |
 | bass | Ben Brown |
 | cello | Clay C Ruede |
 | drums/percussion | Buddy Williams |
@@ -1420,6 +2315,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | Joseph Joubert |
+| Assistant Dance Captain | Jamal Story, Kemba Shannon |
+| Based on the Motion Picture by | Amblin Entertainment Inc, Warner Brothers Theatre Ventures |
+| Book | Marsha Norman |
+| Dance Captain | Jamal Story, Stephanie Guiland Brown |
+| Dialect Coach | Deborah Hecht |
+| Fight Captain | James Brown III |
+| Lyrics | Allee Willis, Brenda Russell, Stephen Bray |
+| Music | Allee Willis, Brenda Russell, Stephen Bray |
+| Music Coordinator | Seymour Red Press |
+| Music Copyist | Emily Grishman Music Preparation |
+| Original Author | Alice Walker |
+| Original Production | Alliance Theatre |
+| Photographer | Joan Marcus, Paul Kolnik |
+| Synthesizer Programmer | Bruce Samuels |
 | book writer | Marsha Norman |
 | bookwriter | Regina Taylor |
 | copyist | Emily Grishman Music Preparation |
@@ -1491,12 +2401,9 @@ In 1932, Shug brings her lover Grady over for Easter. After learning the extent 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

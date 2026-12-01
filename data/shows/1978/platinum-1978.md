@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-11-02"
   opening: "1978-11-12"
   closing: "1978-12-10"
 counts:
@@ -122,7 +122,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Alan Fairmont; Minky"
+      performer: "Jonathan Freeman"
+      person_id: "59132"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jeff Leff"
+      performer: "Ronnie B Baker"
+      person_id: "95849"
+      covers: null
+      start: null
+      end: null
+    - character: "Schultz"
+      performer: "Jonathan Freeman"
+      person_id: "59132"
+      covers: null
+      start: null
+      end: null
+    - character: "Avery; Crystal Mason; Damita; Robin"
+      performer: "Wenndy Leigh Mackenzie"
+      person_id: "109722"
+      covers: null
+      start: null
+      end: null
+    - character: "Dan Danger"
+      performer: "Tony Schultz"
+      person_id: "105963"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -134,6 +165,18 @@ people:
       role: "composer"
       name: "Gary William Friedman"
       person_id: "37785"
+    - department: "music"
+      role: "Musical Director"
+      name: "Fred Thaler"
+      person_id: "36664"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jimmie Haskell"
+      person_id: "55615"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Fred Thaler"
+      person_id: "36664"
     - department: "direction"
       role: "assistant choreographer"
       name: "Damita Jo Freeman"
@@ -142,6 +185,18 @@ people:
       role: "director/choreographer"
       name: "Joe Layton"
       person_id: "56380"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Damita Jo Freeman"
+      person_id: "20585"
     - department: "design"
       role: "costume designer"
       name: "Bob Mackie"
@@ -162,10 +217,46 @@ people:
       role: "sound designer"
       name: "Steve Woolley"
       person_id: "101610"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bob Mackie"
+      person_id: "12077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Sound Design"
+      name: "Paramount Sound"
+      person_id: "pbp-paramountsound"
+    - department: "design"
+      role: "Sound Design"
+      name: "Steve Woolley"
+      person_id: "101610"
+    - department: "design"
+      role: "Hair Design"
+      name: "Joe Tubens"
+      person_id: "56528"
   producers:
     - role: "producer"
       name: "Gladys Rackmil"
       person_id: "40857"
+    - role: "Producers' Associate"
+      name: "Amos Abrams"
+      person_id: "4319"
+    - role: "Producer"
+      name: "Gladys Nederlander"
+      person_id: "40848"
+    - role: "Producer"
+      name: "Fritz Holt"
+      person_id: "37199"
+    - role: "Producer"
+      name: "Barry M Brown"
+      person_id: "8562"
   crew:
     - role: "stage manager"
       name: "Charles Collins"
@@ -173,6 +264,15 @@ people:
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "Production Stage Manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "Stage Manager"
+      name: "Charles Collins"
+      person_id: "16101"
+    - role: "Assistant Stage Manager"
+      name: "Bonnie Walker"
+      person_id: "12453"
   orchestra: []
   replacements: []
 box_office:
@@ -234,11 +334,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -276,7 +374,8 @@ Set in a Hollywood recording studio, it centers on Lila Halliday, a star of 1940
 | Field | Value |
 | --- | --- |
 | Opened | 1978-11-12 |
-| Previewed from | — |
+| Previewed from | 1978-11-02 |
+| Previews | unknown |
 | Closed | 1978-12-10 |
 | Performances | 33 |
 | Intermissions | 1 |
@@ -293,6 +392,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alan Fairmont | Jonathan Freeman |
+| Alan Fairmont; Minky | Jonathan Freeman |
 | Avery | Avery Sommers |
 | Boris | John Hammil |
 | Christine | Christine Faith |
@@ -310,12 +410,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Avery; Crystal Mason; Damita; Robin | Wenndy Leigh Mackenzie | Understudy/Swing |
+| Dan Danger | Tony Schultz | Understudy/Swing |
+| Jeff Leff | Ronnie B Baker | Understudy/Swing |
+| Schultz | Jonathan Freeman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Fred Thaler, Jimmie Haskell |
+| Musical Director | Fred Thaler |
 | composer | Gary William Friedman |
 | music arranger | Fred Thaler |
 
@@ -323,6 +434,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Damita Jo Freeman |
+| Choreographer | Joe Layton |
+| Director | Joe Layton |
 | assistant choreographer | Damita Jo Freeman |
 | director/choreographer | Joe Layton |
 
@@ -330,6 +444,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bob Mackie |
+| Hair Design | Joe Tubens |
+| Lighting Design | John Gleason |
+| Scenic Design | David Hays |
+| Sound Design | Paramount Sound, Steve Woolley |
 | costume designer | Bob Mackie |
 | hair designer | Joe Tubens |
 | lighting designer | John Gleason |
@@ -340,6 +459,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Amos Abrams |
+| Company Manager | Sam Pagliaro |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | Jan Greenberg, Shirley Herz |
+| Producer | Barry M Brown, Fritz Holt, Gladys Nederlander |
+| Producers' Associate | Amos Abrams |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Amos Abrams |
 | company manager | Sam Pagliaro |
@@ -351,6 +477,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bonnie Walker |
+| Production Stage Manager | Frank Hartenstein |
+| Stage Manager | Charles Collins |
 | production stage manager | Frank Hartenstein |
 | stage manager | Charles Collins |
 
@@ -362,6 +491,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On An Original Idea | Will Holt |
+| Book | Bruce Vilanch, Will Holt |
+| Dance Captain | Bonnie Walker |
+| Lyrics | Will Holt |
+| Multi-Media Design | Sheppard Kerman |
+| Music | Gary William Friedman |
+| Music Arrangements | Fred Thaler, Gary William Friedman, Jimmie Haskell |
+| Note: earlier script | Louis LaRusso II |
+| Originally Titled "Sunset" And Performed At | The Studio Arena Theatre |
+| Photographer | Martha Swope |
 | bookwriter | Bruce Vilanch |
 | dance captain | Bonnie Walker |
 | production photographer | Martha Swope |
@@ -392,15 +531,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

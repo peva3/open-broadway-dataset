@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2012-12-11"
   opening: "2013-01-10"
   closing: "2013-03-03"
 counts:
-  previews: null
+  previews: 34
   performances: 61
   intermissions: 0
 runtime_minutes: null
@@ -58,7 +58,39 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Juliana"
+      performer: "Laurie Metcalf"
+      person_id: "65196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bill Pullman"
+      person_id: "11245"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ian; The Man"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Juliana"
+      performer: "Henny Russell"
+      person_id: "45887"
+      covers: null
+      start: null
+      end: null
+    - character: "The Woman"
+      performer: "Danielle Slavick"
+      person_id: "pbp-danielleslavick"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -86,6 +118,34 @@ people:
       role: "producer (associate artistic director, mcc theater)"
       name: "William Cantler"
       person_id: "110356"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Peter Duchan"
+      person_id: "pbp-peterduchan"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Jerry Patch"
+      person_id: "55004"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
     - department: "design"
       role: "costume designer"
       name: "David Zinn"
@@ -106,6 +166,58 @@ people:
       role: "projection designer"
       name: "William Cusick"
       person_id: "110456"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Video & Projection Design"
+      name: "William Cusick"
+      person_id: "110456"
+    - department: "design"
+      role: "Make-Up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Joshua Reid"
+      person_id: "60369"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Jonathan Weiss"
+      person_id: "59220"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jacob A Climer"
+      person_id: "50861"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Chris Thielking"
+      person_id: "pbp-christhielking"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Kathleen Donnelly"
+      person_id: "pbp-kathleendonnelly"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -122,7 +234,34 @@ people:
     - role: "producer"
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
-  crew: []
+    - role: "MTC Artistic Line Producer"
+      name: "Lisa McNulty"
+      person_id: "68030"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "MTC Artistic Producer"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+  crew:
+    - role: "MTC Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "MTC Associate Production Manager"
+      name: "Bethany Weinstein Stewert"
+      person_id: "pbp-bethanyweinsteinstewert"
+    - role: "Production Stage Manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "Stage Manager"
+      name: "Kelly Beaulieu"
+      person_id: "63071"
+    - role: "Stage Manager"
+      name: "Catherine Lynch"
+      person_id: "pbp-catherinelynch"
   orchestra: []
   replacements: []
 box_office:
@@ -228,13 +367,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -271,7 +406,8 @@ The Other Place is a play by American playwright Sharr White. The play premiered
 | Field | Value |
 | --- | --- |
 | Opened | 2013-01-10 |
-| Previewed from | — |
+| Previewed from | 2012-12-11 |
+| Previews | 34 |
 | Closed | 2013-03-03 |
 | Performances | 61 |
 | Intermissions | 0 |
@@ -288,15 +424,25 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ian | Daniel Stern |
+| Juliana | Laurie Metcalf |
 | Juliana Smithton | Laurie Metcalf |
 | The Man | John Schiappa |
 | The Woman | Zoe Perry |
+| Unnamed role | Bill Pullman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ian; The Man | Tony Carlin | Understudy/Swing |
+| Juliana | Henny Russell | Understudy/Swing |
+| The Woman | Danielle Slavick | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -306,6 +452,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Peter Duchan |
+| Director | Joe Mantello |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Director of Artistic Development | Jerry Patch |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | casting director | David Caparelliotis |
 | director | Joe Mantello |
 | producer (artistic director, manhattan theatre club) | Lynne Meadow |
@@ -317,6 +470,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Jacob A Climer, Sarah Laux |
+| Assistant Lighting Designer | Chris Thielking |
+| Assistant Projection Designer | Kathleen Donnelly |
+| Associate Projection Designer | Jonathan Weiss |
+| Associate Sound Designer | Joshua Reid |
+| Costume Design | David Zinn |
+| Lighting Design | Justin Townsend |
+| Make-Up Designer | Angelina Avallone |
+| Original Music & Sound Design | Fitz Patton |
+| Scenic Design | Edward Pierce, Eugene Lee |
+| Video & Projection Design | William Cusick |
 | costume designer | David Zinn |
 | lighting designer | Justin Townsend |
 | projection designer | William Cusick |
@@ -327,6 +491,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Caparelliotis Casting, Telsey + Company |
+| Company Manager | Erin Moeller |
+| General Press Representative | Aperture Public Relations |
+| MTC Artistic Line Producer | Lisa McNulty |
+| MTC Artistic Producer | Mandy Greenfield |
+| MTC Associate General Manager | Lindsey Sag |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
+| Producer | Manhattan+Theatre+Club |
 | producer | Manhattan+Theatre+Club |
 | producer (by arrangement with) | MCC Theater |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
@@ -335,7 +510,12 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| MTC Associate Production Manager | Bethany Weinstein Stewert |
+| MTC Production Manager | Joshua Helman |
+| Production Stage Manager | Barclay Stiff |
+| Stage Manager | Catherine Lynch, Kelly Beaulieu |
 
 ## Orchestra
 
@@ -345,6 +525,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| <i>The Other Place</i> was Initially Developed in Association with | Matt Olin |
+| Playwright | Sharr White |
+| Produced by Special Arrangement with | MCC Theater |
+| Production Photographer | Joan Marcus |
+| Production Support Provided by | Alfred P. Sloan Foundation |
+| World Premiere on March 11, 2011 at | MCC Theater |
 | playwright | Sharr White |
 
 ## Box Office
@@ -385,14 +571,9 @@ Eventually Juliana actually visits the other place and encounters the current ow
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

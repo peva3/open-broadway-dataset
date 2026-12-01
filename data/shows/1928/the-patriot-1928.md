@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-01-19"
-  closing: null
+  closing: "1928-01-31"
 counts:
   previews: null
   performances: 12
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1928-01-19"
-      end: null
+      end: "1928-01-31"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Grand Duke Alexander"
+      performer: "John Gielgud"
+      person_id: "100351"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,7 +150,14 @@ people:
       role: "director (staging)"
       name: "Gilbert Miller"
       person_id: "40491"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Gilbert Miller"
+      person_id: "40491"
+  producers:
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew: []
   orchestra: []
   replacements: []
@@ -179,7 +193,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -206,7 +219,7 @@ sources:
 
 # The Patriot
 
-*Original play · opened 19 January 1928 at the Majestic Theatre (Broadway), New York*
+*Original play · opened 19 January 1928 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -219,12 +232,13 @@ The original Drury Lane cast included John Mills as Cosimo De Medici, Benjamin H
 | --- | --- |
 | Opened | 1928-01-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-01-31 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -243,6 +257,7 @@ No pre-Broadway engagement recorded.
 | Count Valerian Zuboff | Lumsden Hare |
 | General Talyzin | Reginald Carrington |
 | Grand Duke Alexander | John Gielgud |
+| Grand Duke Alexander | John Gielgud |
 | Ivan | Bernard Savage |
 | Major Muravieff | Frank Elliott |
 | Paul I, Tsar of Russia | Lyn Harding |
@@ -256,6 +271,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -264,6 +283,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gilbert Miller |
 | director (staging) | Gilbert Miller |
 
 ## Design
@@ -272,7 +292,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Gilbert Miller |
 
 ## Stage Crew
 
@@ -286,6 +308,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material (from the German) | Alfred Neumann |
+| Writer | Ashley Dukes |
 | playwright | Ashley Dukes |
 
 ## Box Office
@@ -306,7 +330,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

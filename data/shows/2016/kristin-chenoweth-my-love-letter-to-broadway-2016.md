@@ -45,16 +45,84 @@ people:
       role: "music director"
       name: "Mary Mitchell Campbell"
       person_id: "76121"
+    - department: "music"
+      role: "Conductor"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Damien Bassman"
+      person_id: "20582"
     - department: "direction"
       role: "director"
       name: "Richard Jay Alexander"
       person_id: "92855"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Jay Alexander"
+      person_id: "92855"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Bissinger"
+      person_id: "93774"
+    - department: "design"
+      role: "Costume Design"
+      name: "Christian Siriano"
+      person_id: "pbp-christiansiriano"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Matt Berman"
+      person_id: "76551"
+    - department: "design"
+      role: "Sound Design"
+      name: "Matt Berman"
+      person_id: "76551"
+    - department: "design"
+      role: "Sound Design"
+      name: "Matt Kraus"
+      person_id: "76594"
   producers:
     - role: "producer"
       name: "James L Nederlander"
       person_id: "51770"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+  crew:
+    - role: "Stage Manager"
+      name: "Matt Berman"
+      person_id: "76551"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Rocky Noel"
+      person_id: "pbp-rockynoel"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Mary Mitchell Campbell"
+      person_id: "76121"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Damien Bassman"
+      person_id: "20582"
+      chair: null
+    - instrument: "Violin"
+      performer: "Justin Smith"
+      person_id: "61600"
+      chair: null
+    - instrument: "Cello"
+      performer: "Summer Boggess"
+      person_id: "101984"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Eric B Davis"
+      person_id: "31106"
+      chair: null
+    - instrument: "Bass"
+      performer: "Brian Hamm"
+      person_id: "12865"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -97,9 +165,8 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -136,6 +203,7 @@ Kristin Chenoweth: My Love Letter to Broadway is a 2016 musical revue-style conc
 | --- | --- |
 | Opened | 2016-11-02 |
 | Previewed from | 2016-11-02 |
+| Previews | unknown |
 | Closed | 2016-11-13 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -159,39 +227,71 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Music Director | Damien Bassman |
+| Conductor | Mary Mitchell Campbell |
 | music director | Mary Mitchell Campbell |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Jay Alexander |
 | director | Richard Jay Alexander |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Christian Siriano |
+| Lighting Design | Matt Berman |
+| Scenic Design | Robert Bissinger |
+| Sound Design | Matt Berman, Matt Kraus |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| General Manager | Chris Aniello, Live Wire Theatrical, Robert Ahrens |
+| Producer | James L Nederlander |
 | producer | James L Nederlander |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Rocky Noel |
+| Stage Manager | Matt Berman |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Brian Hamm |
+| Cello | Summer Boggess |
+| Drums/Percussion | Damien Bassman |
+| Guitar | Eric B Davis |
+| Piano | Mary Mitchell Campbell |
+| Violin | Justin Smith |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Material | Marco Pennette |
+| Arrangements | Mary Mitchell Campbell |
+| Music Direction | Mary Mitchell Campbell |
+| Photographer | Gian Andrea Di Stefano |
+| Public Relations | Charlie Roina, Jill Fritzo, Jill Fritzo PR |
 
 ## Box Office
 
@@ -224,9 +324,8 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

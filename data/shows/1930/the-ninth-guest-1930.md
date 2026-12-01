@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-08-25"
-  closing: null
+  closing: "1930-10-25"
 counts:
   previews: null
   performances: 72
@@ -22,7 +22,7 @@ venues:
     - name: "Eltinge 42nd Street Theatre"
       city: "New York"
       start: "1930-08-25"
-      end: null
+      end: "1930-10-25"
       note: null
   pre_broadway:
     flagged: false
@@ -101,6 +101,10 @@ people:
       role: "director (staging)"
       name: "Owen Davis"
       person_id: "86400"
+    - department: "direction"
+      role: "Staging"
+      name: "Owen Davis"
+      person_id: "86400"
   producers:
     - role: "producer"
       name: "A H Woods"
@@ -108,6 +112,12 @@ people:
     - role: "producer (by arrangement with)"
       name: "S M Biddell"
       person_id: "97644"
+    - role: "Producer"
+      name: "A H Woods"
+      person_id: "211"
+    - role: "Associated Producer"
+      name: "Sidney M Biddell"
+      person_id: "100126"
   crew: []
   orchestra: []
   replacements: []
@@ -143,7 +153,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -182,12 +191,13 @@ The film is an adaptation of the 1930 Broadway play The Ninth Guest by Owen Davi
 | --- | --- |
 | Opened | 1930-08-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-10-25 |
 | Performances | 72 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Eltinge 42nd Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -213,6 +223,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -221,6 +235,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Owen Davis |
 | director (staging) | Owen Davis |
 
 ## Design
@@ -231,6 +246,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Sidney M Biddell |
+| Producer | A H Woods |
 | producer | A H Woods |
 | producer (by arrangement with) | S M Biddell |
 
@@ -246,6 +263,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Owen Davis |
 | playwright | Owen Davis |
 
 ## Box Office
@@ -270,7 +288,6 @@ After his admission, Henry allows the surviving Jean and James to depart before 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

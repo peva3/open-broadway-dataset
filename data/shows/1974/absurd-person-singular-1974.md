@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-10-01"
   opening: "1974-10-08"
   closing: "1976-03-06"
 counts:
-  previews: null
+  previews: 7
   performances: 591
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,84 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Dalton Dearborn"
+      person_id: "pbp-daltondearborn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Shyre"
+      person_id: "87987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carol Lynley"
+      person_id: "14774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betsy von Furstenberg"
+      person_id: "10407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Fritz Weaver"
+      person_id: "37218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sheila MacRae"
+      person_id: "99644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Curt Dawson"
+      person_id: "20106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marilyn Clark"
+      person_id: "73820"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Geoffrey; Ronald; Sidney"
+      performer: "Wayne Carson"
+      person_id: "109591"
+      covers: null
+      start: null
+      end: null
+    - character: "Eva; Jane; Marion"
+      performer: "Marilyn Clark"
+      person_id: "73820"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Eric Thompson"
+      person_id: "31268"
+    - department: "direction"
+      role: "Director"
       name: "Eric Thompson"
       person_id: "31268"
     - department: "design"
@@ -110,6 +182,22 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Design"
+      name: "Levino Verna"
+      person_id: "66916"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Michael of New York"
+      person_id: "pbp-michaelofnewyork"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -117,6 +205,12 @@ people:
     - role: "producer (in association with)"
       name: "Michael Codron"
       person_id: "78543"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
     - role: "production stage manager"
       name: "Frederic de Wilde"
@@ -124,8 +218,26 @@ people:
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Stage Manager"
+      name: "Wayne Carson"
+      person_id: "109591"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Naomi Riordan"
+      person_id: "83684"
+      character: "Eva; Jane"
+    - role: "Replacement Performer"
+      name: "Martha Randall"
+      person_id: "75152"
+      character: "Marion"
+    - role: "Replacement Performer"
+      name: "Dalton Dearborn"
+      person_id: "pbp-daltondearborn"
+      character: "Ronald"
 box_office:
   source: null
   first_week: null
@@ -200,11 +312,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -241,7 +350,8 @@ Absurd Person Singular is a 1972 play by Alan Ayckbourn. Divided into three acts
 | Field | Value |
 | --- | --- |
 | Opened | 1974-10-08 |
-| Previewed from | — |
+| Previewed from | 1974-10-01 |
+| Previews | 7 |
 | Closed | 1976-03-06 |
 | Performances | 591 |
 | Intermissions | 0 |
@@ -265,12 +375,31 @@ No pre-Broadway engagement recorded.
 | Ronald | Wayne Carson |
 | Ronald | Richard Kiley |
 | Sidney | Larry Blyden |
+| Unnamed role | Betsy von Furstenberg |
+| Unnamed role | Carol Lynley |
+| Unnamed role | Curt Dawson |
+| Unnamed role | Fritz Weaver |
+| Unnamed role | Marilyn Clark |
+| Unnamed role | Paul Shyre |
+| Unnamed role | Sheila MacRae |
+| Unnamed role | Dalton Dearborn |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Eva; Jane; Marion | Marilyn Clark | Understudy/Swing |
+| Geoffrey; Ronald; Sidney | Wayne Carson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Eva; Jane | Naomi Riordan | Replacement Performer |
+| Marion | Martha Randall | Replacement Performer |
+| Ronald | Dalton Dearborn | Replacement Performer |
 
 ## Music
 
@@ -280,12 +409,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eric Thompson |
 | director | Eric Thompson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Levino Verna |
+| Hair Designer | Michael of New York |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Edward Burbridge |
 | costume designer | Levino Verna |
 | hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Thomas Skelton |
@@ -295,6 +429,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
+| Casting | Terry Fay |
+| General Manager | Victor Samrock |
+| Press Representative | Joe Wolhandler |
+| Producer | The John F. Kennedy Center for the Performing Arts, The Theatre Guild |
 | advertising | Hy Jacobs |
 | casting | Terry Fay |
 | general manager | Victor Samrock |
@@ -306,6 +445,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frederic de Wilde |
+| Stage Manager | Wayne Carson |
 | production stage manager | Frederic de Wilde |
 | stage manager | Wayne Carson |
 
@@ -317,6 +458,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Michael Codron |
+| Production Crew | Eva Langner, Lola Langner |
+| Writer | Alan Ayckbourn |
 | playwright | Alan Ayckbourn |
 | production assistant | Eva Langner |
 | production assistant to mr. skelton | Robert Cohn |
@@ -348,15 +492,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

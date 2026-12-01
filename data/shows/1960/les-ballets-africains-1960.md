@@ -38,6 +38,9 @@ people:
     - role: "producer"
       name: "Luben Vichey"
       person_id: "69725"
+    - role: "Producer"
+      name: "Luben Vichey"
+      person_id: "69725"
   crew: []
   orchestra: []
   replacements: []
@@ -105,6 +108,7 @@ sources:
 | --- | --- |
 | Opened | 1960-09-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-10-22 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -124,6 +128,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -140,6 +148,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Luben Vichey |
 | producer | Luben Vichey |
 
 ## Stage Crew

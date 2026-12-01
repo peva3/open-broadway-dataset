@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-01-31"
   opening: "1974-02-14"
   closing: "1974-03-17"
 counts:
-  previews: null
+  previews: 11
   performances: 37
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1974-02-14"
       end: "1974-03-17"
@@ -184,7 +184,148 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Hustler; Old Bob"
+      performer: "Frank Adu"
+      person_id: "35164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Laura Carlton"
+      performer: "Marilyn Coleman"
+      person_id: "73821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Harris; Voice"
+      performer: "Jean Du Shon"
+      person_id: "53525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Candy; Mrs. Copeland"
+      performer: "Gloria Edwards"
+      person_id: "41052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rico"
+      performer: "Dick Anthony Williams"
+      person_id: "23437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Make-up; Phyllis"
+      performer: "Starletta DuPois"
+      person_id: "101000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cab Driver; Slim"
+      performer: "Steve Laws"
+      person_id: "101540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pete; Tate"
+      performer: "Ron Rayford"
+      person_id: "95678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coach; White Cop"
+      performer: "Bill Wintersole"
+      person_id: "11324"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Rico"
+      performer: "Frank Adu"
+      person_id: "35164"
+      covers: null
+      start: null
+      end: null
+    - character: "George; Joe"
+      performer: "Harris David"
+      person_id: "43645"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Harris"
+      performer: "Starletta DuPois"
+      person_id: "101000"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Laura Carlton"
+      performer: "Jean Du Shon"
+      person_id: "53525"
+      covers: null
+      start: null
+      end: null
+    - character: "Candy; Mrs. Copeland"
+      performer: "Sheilah Goldsmith"
+      person_id: "99662"
+      covers: null
+      start: null
+      end: null
+    - character: "Slim"
+      performer: "Kirk Kirksey"
+      person_id: "63928"
+      covers: null
+      start: null
+      end: null
+    - character: "Old Bob"
+      performer: "Steve Laws"
+      person_id: "101540"
+      covers: null
+      start: null
+      end: null
+    - character: "Make-up"
+      performer: "Debbie Morgan"
+      person_id: "22637"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim Aaron"
+      performer: "Garrett Morris"
+      person_id: "37636"
+      covers: null
+      start: null
+      end: null
+    - character: "Melvin"
+      performer: "Ron Rayford"
+      person_id: "95678"
+      covers: null
+      start: null
+      end: null
+    - character: "Steve Carlton"
+      performer: "Herbert Rice"
+      person_id: "46699"
+      covers: null
+      start: null
+      end: null
+    - character: "Tate"
+      performer: "Lonny Stevens"
+      person_id: "68496"
+      covers: null
+      start: null
+      end: null
+    - character: "Mae Harris"
+      performer: "Berlinda Tolbert"
+      person_id: "9548"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -200,6 +341,14 @@ people:
       role: "director"
       name: "Michael Schultz"
       person_id: "79149"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Schultz"
+      person_id: "79149"
+    - department: "direction"
+      role: "NYSF Casting Director"
+      name: "Mary Goldberg"
+      person_id: "75810"
     - department: "design"
       role: "costume designer"
       name: "Judy Dearing"
@@ -212,6 +361,22 @@ people:
       role: "scenic designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Graphic Designer"
+      name: "Susan Frank"
+      person_id: "102088"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -225,6 +390,15 @@ people:
     - role: "producer (in association with)"
       name: "Woodie King Jr."
       person_id: "112103"
+    - role: "Consultant to the Producer"
+      name: "Novella Nelson"
+      person_id: "85563"
+    - role: "Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
+    - role: "Associate Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "nysf production manager"
       name: "Andrew Mihok"
@@ -238,6 +412,18 @@ people:
     - role: "nysf at lincoln center production manager"
       name: "Ron Abbott"
       person_id: "95595"
+    - role: "NYSF at Lincoln Center Production Manager"
+      name: "Ron Abbott"
+      person_id: "95595"
+    - role: "NYSF Production Manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "Production Stage Manager"
+      name: "D W Koehler"
+      person_id: "20376"
+    - role: "Stage Manager"
+      name: "Fred Seagraves"
+      person_id: "36631"
   orchestra: []
   replacements: []
 box_office:
@@ -270,7 +456,7 @@ awards:
     result: "nominated"
     recipient: "Dick Anthony Williams"
     recipient_type: "person"
-    person_id: null
+    person_id: "23437"
     productions:
       - "What the Wine-Sellers Buy"
     production_ids:
@@ -299,12 +485,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -325,19 +508,20 @@ sources:
 
 # What the Wine-Sellers Buy
 
-*Original play · opened 14 February 1974 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 14 February 1974 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1974-02-14 |
-| Previewed from | — |
+| Previewed from | 1974-01-31 |
+| Previews | 11 |
 | Closed | 1974-03-17 |
 | Performances | 37 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -350,22 +534,31 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bill | Herbert Rice |
 | Black Cop | Garrett Morris |
+| Cab Driver; Slim | Steve Laws |
+| Candy; Mrs. Copeland | Gloria Edwards |
 | Coach | Bill Wintersole |
+| Coach; White Cop | Bill Wintersole |
 | Francis | Berlinda Tolbert |
 | George | Kirk Kirksey |
 | Helen | Debbie Morgan |
 | Hunt | Harris David |
+| Hustler; Old Bob | Frank Adu |
 | Jim Aaron | Sonny Jim Gaines |
 | Joe | Ray Vitte |
 | Mae Harris | Loretta Greene |
 | Make-up | Starletta Depaur |
+| Make-up; Phyllis | Starletta DuPois |
 | Marilyn | Sheilah Goldsmith |
 | Melvin | Lonny Stevens |
 | Mrs. Copeland | Gloria Edwards |
+| Mrs. Harris; Voice | Jean Du Shon |
 | Mrs. Laura Carlton | Marilyn B Coleman |
+| Mrs. Laura Carlton | Marilyn Coleman |
 | Old Bob | Frank Adu |
+| Pete; Tate | Ron Rayford |
 | Red | Kyle Duncan |
 | Rico | Dick A Williams |
+| Rico | Dick Anthony Williams |
 | Slim | Steve Laws |
 | Steve Carlton | Glynn Turman |
 | Tate | Ron Rayford |
@@ -375,7 +568,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Candy; Mrs. Copeland | Sheilah Goldsmith | Understudy/Swing |
+| George; Joe | Harris David | Understudy/Swing |
+| Jim Aaron | Garrett Morris | Understudy/Swing |
+| Mae Harris | Berlinda Tolbert | Understudy/Swing |
+| Make-up | Debbie Morgan | Understudy/Swing |
+| Melvin | Ron Rayford | Understudy/Swing |
+| Mrs. Harris | Starletta DuPois | Understudy/Swing |
+| Mrs. Laura Carlton | Jean Du Shon | Understudy/Swing |
+| Old Bob | Steve Laws | Understudy/Swing |
+| Rico | Frank Adu | Understudy/Swing |
+| Slim | Kirk Kirksey | Understudy/Swing |
+| Steve Carlton | Herbert Rice | Understudy/Swing |
+| Tate | Lonny Stevens | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -385,6 +596,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Schultz |
+| NYSF Casting Director | Mary Goldberg |
 | assistant to the director | Aketa Jamal |
 | director | Michael Schultz |
 | nysf casting director | Mary Goldberg |
@@ -393,6 +606,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Judy Dearing |
+| Graphic Designer | Susan Frank |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Santo Loquasto |
 | costume designer | Judy Dearing |
 | lighting designer | Martin Aronstein |
 | scenic designer | Santo Loquasto |
@@ -401,6 +618,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Associate Producer | Bernard Gersten |
+| Company Manager | Patricia Carney |
+| Consultant to the Producer | Novella Nelson |
+| NYSF General Manager | David Black |
+| NYSF General Press Representative | Merle Debuskey |
+| NYSF at Lincoln Center General Manager | Robert Kamlot |
+| Press Representative | Faith Geer |
+| Producer | New York Shakespeare Festival |
 | advertising | Don Josephson |
 | assistant to the producer | Gail Merrifield |
 | associate producer | Bernard Gersten |
@@ -416,6 +642,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| NYSF Production Manager | Andrew Mihok |
+| NYSF at Lincoln Center Production Manager | Ron Abbott |
+| Production Stage Manager | D W Koehler |
+| Stage Manager | Fred Seagraves |
 | nysf at lincoln center production manager | Ron Abbott |
 | nysf production manager | Andrew Mihok |
 | production stage manager | D W Koehler |
@@ -429,6 +659,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Edward Burbridge |
+| Music Consultant | Herbert Harris |
+| NYSF Production Supervisor | David Eidenberg |
+| Photographer | George E Joseph |
+| Produced in association with | Woodie King |
+| Writer | Ron Milner |
 | assistant to miss dearing | Eugene Davis Caron |
 | assistant to mr. loquasto | Edward Pisoni |
 | associate to mr. aronstein | Lawrence Metzler |
@@ -463,15 +699,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

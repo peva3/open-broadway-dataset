@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Playhouse"
       city: "New York"
       start: "1951-03-18"
       end: "1951-04-03"
@@ -45,14 +45,39 @@ people:
       role: "director"
       name: "Louis Jouvet"
       person_id: "69143"
+    - department: "direction"
+      role: "Director"
+      name: "Louis Jouvet"
+      person_id: "69143"
+    - department: "direction"
+      role: "Executive Director"
+      name: "Jean Dalrymple"
+      person_id: "53503"
     - department: "design"
       role: "costume designer"
+      name: "Christian Berard"
+      person_id: "17806"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Christian Berard"
+      person_id: "17806"
+    - department: "design"
+      role: "Costume Design"
       name: "Christian Berard"
       person_id: "17806"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Executive Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
+    - role: "Producer"
+      name: "La Compagnie Dramatique Francaise de Tourness"
+      person_id: "pbp-lacompagniedramatiquefrancaisedetourness"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
   crew: []
   orchestra: []
   replacements: []
@@ -113,7 +138,7 @@ sources:
 
 # The School for Wives
 
-*Original play · opened 18 March 1951 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 18 March 1951 at the ANTA Playhouse, New York*
 
 ## Summary
 
@@ -125,11 +150,12 @@ The School for Wives (French: L'école des femmes; pronounced [lekɔl de fam]) i
 | --- | --- |
 | Opened | 1951-03-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-04-03 |
 | Performances | 22 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Playhouse, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -148,6 +174,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -156,18 +186,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Louis Jouvet |
+| Executive Director | Jean Dalrymple |
 | director | Louis Jouvet |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Christian Berard |
+| Scenic Design | Christian Berard |
 | costume designer | Christian Berard |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Executive Producer | Alfred De Liagre, Jr. |
+| Producer | La Compagnie Dramatique Francaise de Tourness, The American National Theatre and Academy |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -182,6 +218,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Molière |
 | playwright | Molière |
 
 ## Box Office

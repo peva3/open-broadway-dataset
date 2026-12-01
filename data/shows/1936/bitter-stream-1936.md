@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-03-30"
-  closing: null
+  closing: "1936-05-01"
 counts:
   previews: null
   performances: 61
@@ -22,7 +22,7 @@ venues:
     - name: "Civic Repertory Theatre"
       city: "New York"
       start: "1936-03-30"
-      end: null
+      end: "1936-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -247,6 +247,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Don Abacchio; Prison Guard"
+      performer: "Malcolm Lee Beggs"
+      person_id: "71772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pelino; Santo"
+      performer: "Carlos Conte"
+      person_id: "14501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosalia; Maid"
+      performer: "Millicent Green"
+      person_id: "79983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Losurdo"
+      performer: "Robert Harris"
+      person_id: "pbp-robertharris"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goriano; Farmer From Sulmona"
+      performer: "Harry Levian"
+      person_id: "44177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elvira"
+      performer: "Lili Valenty"
+      person_id: "67228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Berardo"
+      performer: "Albert Dekker"
+      person_id: "2062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angelina; The Promoter's Wife"
+      performer: "Marjorie Wood"
+      person_id: "74525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blackshirt; Farmer From Sulmona"
+      performer: "Franklin Heller"
+      person_id: "36174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Promoter"
+      performer: "Sidney Packer"
+      person_id: "100141"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -255,14 +325,29 @@ people:
       role: "director (staging)"
       name: "Charles Freidman"
       person_id: "16309"
+    - department: "direction"
+      role: "Staging"
+      name: "Jacob Ben Ami"
+      person_id: "50863"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles Freidman"
+      person_id: "16309"
     - department: "design"
       role: "scenic designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Scenic Design"
       name: "Cleon Throckmorton"
       person_id: "19001"
   producers:
     - role: "producer"
       name: "Union"
       person_id: "103934"
+    - role: "Producer"
+      name: "The Theatre Union"
+      person_id: "pbp-thetheatreunion"
   crew: []
   orchestra: []
   replacements: []
@@ -299,7 +384,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -329,12 +413,13 @@ sources:
 | --- | --- |
 | Opened | 1936-03-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-05-01 |
 | Performances | 61 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Civic Repertory Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -345,13 +430,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Angelina | Marjorie Wood |
+| Angelina; The Promoter's Wife | Marjorie Wood |
 | Baldissera | Frank Conlan |
+| Berardo | Albert Dekker |
 | Berardo | Albert Van Dekker |
 | Blackshirt | Jerry Sylvan |
+| Blackshirt; Farmer From Sulmona | Franklin Heller |
 | Della Croce | Walter Beck |
 | Don Abacchio | Malcolm Lee Beggs |
+| Don Abacchio; Prison Guard | Malcolm Lee Beggs |
 | Don Circonstantza | Lee J Cobb |
 | Elvira | Lili Eisenlohr Valenty |
+| Elvira | Lili Valenty |
 | Ensemble | Billy Dunkley |
 | Ensemble | Edward Mann |
 | Ensemble | Harry Davis |
@@ -360,16 +450,21 @@ No pre-Broadway engagement recorded.
 | Ensemble | Regina Kahn |
 | Ensemble | Rolla Normund |
 | Ensemble | Sam Gordon |
+| Ensemble; Promoter | Sidney Packer |
 | Farmer | PA Xantho |
 | Farmer From Sulmona | Franklin Heller |
 | Fillipo | Sydney Mason |
 | Goriano | Harry Levian |
+| Goriano; Farmer From Sulmona | Harry Levian |
 | Inspector | Manart Kippen |
 | Lisabetta | Hester Sondergaard |
 | Losurdo | "ii" Robert Harris |
+| Losurdo | Robert Harris |
 | Maid | Millicent Green |
 | Michel Zompa | Charles Jordan |
+| Pelino; Santo | Carlos Conte |
 | Promoter | Sidney Packer |
+| Rosalia; Maid | Millicent Green |
 | Santo | Carlo Conte |
 | Scarpone | Vincent Sherman |
 | Soreanera | Frances Bavier |
@@ -382,6 +477,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -390,18 +489,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles Freidman, Jacob Ben Ami |
 | director (staging) | Charles Freidman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Union |
 | producer | Union |
 
 ## Stage Crew
@@ -416,6 +518,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material ("Fontamara") | Ignazio Silone |
+| Writer | Victor Wolfson |
 | playwright | Victor Wolfson |
 
 ## Box Office
@@ -436,7 +540,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

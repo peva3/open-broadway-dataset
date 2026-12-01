@@ -107,7 +107,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Estate Agent"
+      performer: "Bill Becker"
+      person_id: "11037"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth"
+      performer: "Kathleen Heaney"
+      person_id: "62491"
+      covers: null
+      start: null
+      end: null
+    - character: "Herbert"
+      performer: "Robert Moberly"
+      person_id: "94556"
+      covers: null
+      start: null
+      end: null
+    - character: "Dubois; Shatov"
+      performer: "Maggie Task"
+      person_id: "71653"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -119,6 +143,10 @@ people:
       role: "casting director"
       name: "Terry Fay"
       person_id: "103537"
+    - department: "direction"
+      role: "Director"
+      name: "Noel Willman"
+      person_id: "85116"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
@@ -131,6 +159,22 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Hair Stylist"
+      name: "Charles LoPresto"
+      person_id: "16654"
   producers:
     - role: "assistant to the producer"
       name: "Doris Blum"
@@ -138,11 +182,26 @@ people:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Konrad Matthaei"
+      person_id: "64098"
   crew:
     - role: "production stage manager"
       name: "Ben Strobach"
       person_id: "9311"
     - role: "stage manager"
+      name: "Bill Becker"
+      person_id: "11037"
+    - role: "Production Stage Manager"
+      name: "Ben Strobach"
+      person_id: "9311"
+    - role: "Stage Manager"
       name: "Bill Becker"
       person_id: "11037"
   orchestra: []
@@ -191,11 +250,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -233,6 +290,7 @@ A Matter of Gravity is a play by Enid Bagnold.
 | --- | --- |
 | Opened | 1976-02-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1976-04-10 |
 | Performances | 79 |
 | Intermissions | 0 |
@@ -264,7 +322,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dubois; Shatov | Maggie Task | Understudy/Swing |
+| Elizabeth | Kathleen Heaney | Understudy/Swing |
+| Estate Agent | Bill Becker | Understudy/Swing |
+| Herbert | Robert Moberly | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -274,6 +341,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Noel Willman |
 | casting director | Terry Fay |
 | director | Noel Willman |
 
@@ -281,6 +349,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Hair Stylist | Charles LoPresto |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Ben Edwards |
 | costume designer | Jane Greenwood |
 | lighting designer | Thomas Skelton |
 | scenic designer | Ben Edwards |
@@ -289,6 +361,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting | Terry Fay |
+| Company Manager | David Hedges |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Seymour Krawitz |
+| Press Associate | Patricia Krawitz |
+| Producer | Konrad Matthaei, Robert Whitehead, Roger L Stevens |
 | advertising | Lawrence Weiner And Associates |
 | assistant to the producer | Doris Blum |
 | company manager | David Hedges |
@@ -301,6 +380,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Strobach |
+| Stage Manager | Bill Becker |
 | production stage manager | Ben Strobach |
 | stage manager | Bill Becker |
 
@@ -312,6 +393,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Skelton | Shirley Prendergast |
+| Photographer | Sy Freedman |
+| Production Assistant | Katharine Allentuck, Mark Potter |
+| Writer | Enid Bagnold |
 | assistant to miss greenwood | James Corry |
 | assistant to mr. edwards | Christina Weppner |
 | assistant to mr. skelton | Shirley Prendergast |
@@ -345,14 +430,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

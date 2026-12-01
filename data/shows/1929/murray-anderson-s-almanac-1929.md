@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Erlanger's Theatre"
+      city: "New York"
+      start: "1929-08-14"
+      end: "1929-10-12"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Erlanger Theatre"
-        city: "Philadelphia"
-        start: "1929-08-14"
-        end: "1929-10-12"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -205,6 +205,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Anita"
+      person_id: "pbp-anita"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,8 +220,23 @@ people:
       role: "director"
       name: "Harry Ruskin"
       person_id: "44359"
+    - department: "direction"
+      role: "Director"
+      name: "Harry Ruskin"
+      person_id: "44359"
+    - department: "direction"
+      role: "Director"
+      name: "John Murray Anderson"
+      person_id: "58216"
+    - department: "direction"
+      role: "Director"
+      name: "William Holbrook"
+      person_id: "110863"
   producers:
     - role: "producer"
+      name: "Almanack Theatrical Corporation"
+      person_id: "3988"
+    - role: "Producer"
       name: "Almanack Theatrical Corporation"
       person_id: "3988"
   crew: []
@@ -249,12 +271,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -263,7 +283,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -281,7 +300,7 @@ sources:
 
 # Murray Anderson's Almanac
 
-*Revue · opened 14 August 1929 at the Erlanger Theatre, Philadelphia*
+*Revue · opened 14 August 1929 at the Erlanger's Theatre, New York*
 
 ## Summary
 
@@ -299,20 +318,17 @@ The cast members were Trixie Friganza, Jimmy Savo, Roy Atwell, Eleanor Shaler, W
 | --- | --- |
 | Opened | 1929-08-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-10-12 |
 | Performances | 69 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Erlanger's Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Erlanger Theatre | Philadelphia | 1929-08-14 | 1929-10-12 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -343,12 +359,17 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Rita Glynde |
 | Ensemble | Roy Atwell |
 | Ensemble | Roy Rice |
+| Ensemble | Anita |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -358,6 +379,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harry Ruskin, John Murray Anderson, William Holbrook |
 | director | Harry Ruskin |
 
 ## Design
@@ -368,6 +390,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Almanack Theatrical Corporation |
 | producer | Almanack Theatrical Corporation |
 
 ## Stage Crew
@@ -382,6 +405,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Harry Ruskin, John McGowan, Noel Coward, Paul Gerard Smith, Peter Arno, Ronald Jeans |
+| Lyrics | Jack Yellen |
+| Music | Henry Sullivan, Milton Ager |
+| Writer | Anna Wynne, Rube Goldberg |
 | bookwriter | Anna Wynne |
 
 ## Box Office
@@ -403,7 +430,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -412,9 +438,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

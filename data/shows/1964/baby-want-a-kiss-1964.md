@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-04-06"
   opening: "1964-04-19"
   closing: "1964-08-22"
 counts:
-  previews: null
+  previews: 16
   performances: 148
   intermissions: 0
 runtime_minutes: null
@@ -58,7 +58,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Barney (A Dog)"
+      performer: "Patrick"
+      person_id: "87137"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Emil"
+      performer: "JR Crawford"
+      person_id: "49979"
+      covers: null
+      start: null
+      end: null
+    - character: "Edward"
+      performer: "Will Hare"
+      person_id: "109975"
+      covers: null
+      start: null
+      end: null
+    - character: "Mavis"
+      performer: "Alexandra Holland"
+      person_id: "pbp-alexandraholland"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -66,6 +91,14 @@ people:
       role: "director"
       name: "Frank Corsaro"
       person_id: "35331"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Corsaro"
+      person_id: "35331"
+    - department: "direction"
+      role: "Fencing Choreography"
+      name: "Guy Burton"
+      person_id: "pbp-guyburton"
     - department: "design"
       role: "lighting designer"
       name: "David Hays"
@@ -74,8 +107,23 @@ people:
       role: "costume designer"
       name: "Peter Harvey"
       person_id: "89213"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Harvey"
+      person_id: "89213"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peter Harvey"
+      person_id: "89213"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
   producers:
     - role: "producer"
+      name: "The Actors Studio"
+      person_id: "103662"
+    - role: "Producer"
       name: "The Actors Studio"
       person_id: "103662"
   crew:
@@ -85,6 +133,12 @@ people:
     - role: "production stage manager"
       name: "Richard Blofson"
       person_id: "92533"
+    - role: "Production Stage Manager"
+      name: "Richard Blofson"
+      person_id: "92533"
+    - role: "Stage Manager"
+      name: "JR Crawford"
+      person_id: "49979"
   orchestra: []
   replacements: []
 box_office:
@@ -116,12 +170,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -147,7 +198,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1964-04-19 |
-| Previewed from | — |
+| Previewed from | 1964-04-06 |
+| Previews | 16 |
 | Closed | 1964-08-22 |
 | Performances | 148 |
 | Intermissions | 0 |
@@ -164,6 +216,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Barney | Patrick |
+| Barney (A Dog) | Patrick |
 | Edward | James Costigan |
 | Emil | Paul Newman |
 | Mavis | Joanne Woodward |
@@ -172,7 +225,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Edward | Will Hare | Understudy/Swing |
+| Emil | JR Crawford | Understudy/Swing |
+| Mavis | Alexandra Holland | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -182,12 +243,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Corsaro |
+| Fencing Choreography | Guy Burton |
 | director | Frank Corsaro |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Peter Harvey |
+| Lighting Design | David Hays |
+| Scenic Design | Peter Harvey |
 | costume designer | Peter Harvey |
 | lighting designer | David Hays |
 
@@ -195,6 +261,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Arthur Waxman |
+| Press Representative | Judith S Davidson, Samuel Lurie, Stanley F. Kaminsky |
+| Producer | The Actors Studio |
 | press representative | Judith S Davidson |
 | producer | The Actors Studio |
 
@@ -202,6 +271,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Richard Blofson |
+| Stage Manager | JR Crawford |
 | production stage manager | Richard Blofson |
 | stage manager | JR Crawford |
 
@@ -213,6 +284,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James Costigan |
 | playwright | James Costigan |
 
 ## Box Office
@@ -233,8 +305,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -242,7 +312,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -80,12 +80,27 @@ people:
       role: "director (staging)"
       name: "Nathan Sherman"
       person_id: "83947"
+    - department: "direction"
+      role: "Staging"
+      name: "Jor Marcy"
+      person_id: "pbp-jormarcy"
     - department: "design"
       role: "scenic designer"
       name: "Samuel L Tabor"
       person_id: "98372"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Walter Street"
+      person_id: "pbp-walterstreet"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel L Tabor"
+      person_id: "98372"
   producers:
     - role: "producer"
+      name: "Mark Newman"
+      person_id: "74749"
+    - role: "Producer"
       name: "Mark Newman"
       person_id: "74749"
   crew: []
@@ -154,6 +169,7 @@ sources:
 | --- | --- |
 | Opened | 1934-04-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -182,6 +198,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -190,18 +210,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jor Marcy |
 | director (staging) | Nathan Sherman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Samuel L Tabor, Walter Street |
 | scenic designer | Samuel L Tabor |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Mark Newman |
 | producer | Mark Newman |
 
 ## Stage Crew
@@ -214,7 +237,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Jor Marcy |
 
 ## Box Office
 

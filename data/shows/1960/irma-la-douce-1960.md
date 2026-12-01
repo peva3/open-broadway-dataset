@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1960-09-28"
   opening: "1960-09-29"
   closing: "1961-12-31"
 counts:
@@ -170,7 +170,129 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Denis Quilley"
+      person_id: "pbp-denisquilley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gendarme, Prisoner and Irma's Admirer; M. Bougne; Second Warder"
+      performer: "George Del Monte"
+      person_id: "38592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gendarme, Prisoner and Irma's Admirer"
+      performer: "Michael Fesco"
+      person_id: "78659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Counsel for the Prosecution; Gendarme, Prisoner and Irma's Admirer; Third Warder"
+      performer: "Rico Froehlich"
+      person_id: "93389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Client; Gendarme, Prisoner and Irma's Admirer"
+      performer: "Eddie Gasper"
+      person_id: "26738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Priest; An Usher; First Warder; Gendarme, Prisoner and Irma's Admirer"
+      performer: "Elliott Gould"
+      person_id: "30074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Gendarme; Gendarme, Prisoner and Irma's Admirer"
+      performer: "Byron Mitchell"
+      person_id: "13647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Tax Inspector; Counsel for the Defense; Gendarme, Prisoner and Irma's Admirer"
+      performer: "Rudy Tronto"
+      person_id: "96830"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Irma-La-Douce"
+      performer: "Virginia Vestoff"
+      person_id: "108056"
+      covers: null
+      start: null
+      end: null
+    - character: "Nestor-Le-Fripe"
+      performer: "Stuart Damon"
+      person_id: "101819"
+      covers: null
+      start: null
+      end: null
+    - character: "Persil-Le-Noir"
+      performer: "George Del Monte"
+      person_id: "38592"
+      covers: null
+      start: null
+      end: null
+    - character: "Police Inspector"
+      performer: "Rico Froehlich"
+      person_id: "93389"
+      covers: null
+      start: null
+      end: null
+    - character: "Counsel for the Defense; Roberto-Les-Diams"
+      performer: "Eddie Gasper"
+      person_id: "26738"
+      covers: null
+      start: null
+      end: null
+    - character: "A Client; A Priest; An Honest Man; Court Gendarme; First Warder"
+      performer: "Murray Gitlin"
+      person_id: "83035"
+      covers: null
+      start: null
+      end: null
+    - character: "Counsel for the Prosecution; Polyte-Le-Mou"
+      performer: "Elliott Gould"
+      person_id: "30074"
+      covers: null
+      start: null
+      end: null
+    - character: "Bob-Le-Hotu"
+      performer: "George S Irving"
+      person_id: "39347"
+      covers: null
+      start: null
+      end: null
+    - character: "A Tax Inspector; M. Bougne; Second Warder"
+      performer: "Angelo Mango"
+      person_id: "5026"
+      covers: null
+      start: null
+      end: null
+    - character: "Frangipane; Third Warder"
+      performer: "Byron Mitchell"
+      person_id: "13647"
+      covers: null
+      start: null
+      end: null
+    - character: "Jojo-Les-Yeux-Sales"
+      performer: "Rudy Tronto"
+      person_id: "96830"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -202,6 +324,34 @@ people:
       role: "orchestrator (additional orchestrations)"
       name: "Robert Ginzler"
       person_id: "94155"
+    - department: "music"
+      role: "Musical Director"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Andre Popp"
+      person_id: "4549"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Dance Music"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Bert Waller"
+      person_id: "9929"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
     - department: "direction"
       role: "assistant to the director"
       name: "Frank Stevens"
@@ -218,6 +368,14 @@ people:
       role: "assistant to the choreographer"
       name: "Tom Panko"
       person_id: "105550"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Brook"
+      person_id: "89048"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Onna White"
+      person_id: "86080"
     - department: "design"
       role: "lighting designer"
       name: "Joe Davis"
@@ -226,6 +384,18 @@ people:
       role: "scenic designer"
       name: "Rolf Gerard"
       person_id: "95537"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rolf Gerard"
+      person_id: "95537"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rolf Gerard"
+      person_id: "95537"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Joe Davis"
+      person_id: "56287"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -236,6 +406,9 @@ people:
     - role: "producer (by arrangement with)"
       name: "Henry Hall"
       person_id: "46166"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
   crew:
     - role: "general stage manager"
       name: "Ben Janney"
@@ -246,8 +419,27 @@ people:
     - role: "assistant stage manager"
       name: "John Ray"
       person_id: "58410"
+    - role: "General Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Stage Manager"
+      name: "David Clive"
+      person_id: "21622"
+    - role: "Assistant Stage Manager"
+      name: "John Ray"
+      person_id: "58410"
+    - role: "Assistant Stage Manager"
+      name: "Angelo Mango"
+      person_id: "5026"
+    - role: "Stage Manager"
+      name: "Harold Stone"
+      person_id: "43444"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ben Gillespie"
+      person_id: "9190"
+      character: "Gendarme, Prisoner and Irma's Admirer"
 box_office:
   source: null
   first_week: null
@@ -323,7 +515,7 @@ awards:
     result: "nominated"
     recipient: "Stanley Lebowsky"
     recipient_type: "person"
-    person_id: null
+    person_id: "100910"
     productions:
       - "Irma La Douce"
     production_ids:
@@ -382,11 +574,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -422,7 +612,8 @@ Irma la douce ([iʁ.ma la dus], "Irma the Sweet") is a 1956 French musical with 
 | Field | Value |
 | --- | --- |
 | Opened | 1960-09-29 |
-| Previewed from | — |
+| Previewed from | 1960-09-28 |
+| Previews | unknown |
 | Closed | 1961-12-31 |
 | Performances | 524 |
 | Intermissions | 1 |
@@ -439,15 +630,22 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Client | Eddie Gasper |
+| A Client; Gendarme, Prisoner and Irma's Admirer | Eddie Gasper |
+| A Priest; An Usher; First Warder; Gendarme, Prisoner and Irma's Admirer | Elliott Gould |
 | A Tax Inspector | Rudy Tronto |
+| A Tax Inspector; Counsel for the Defense; Gendarme, Prisoner and Irma's Admirer | Rudy Tronto |
 | An Honest Man | Joe Rocco |
 | Bob-Le-Hotu | Clive Revill |
+| Counsel for the Prosecution; Gendarme, Prisoner and Irma's Admirer; Third Warder | Rico Froehlich |
+| Court Gendarme; Gendarme, Prisoner and Irma's Admirer | Byron Mitchell |
 | Ensemble/Other Roles | Michael Fesco |
 | First Warder | Murray Gitlin |
 | Frangipane | Stuart Damon |
 | Gendarme, Prisoner and Irma's Admirer | Byron Mitchell |
 | Gendarme, Prisoner and Irma's Admirer | Elliott Gould |
+| Gendarme, Prisoner and Irma's Admirer | Michael Fesco |
 | Gendarme, Prisoner and Irma's Admirer | Rico Froehlich |
+| Gendarme, Prisoner and Irma's Admirer; M. Bougne; Second Warder | George Del Monte |
 | Irma-La-Douce | Virginia Vestoff |
 | Irma-La-Douce | Elizabeth Seal |
 | Jojo-Les-Yeux-Sales | Zack Matalon |
@@ -458,17 +656,42 @@ No pre-Broadway engagement recorded.
 | Police Inspector | George S Irving |
 | Polyte-Le-Mou | Fred Gwynne |
 | Roberto-Les-Diams | Aric Lavie |
+| Unnamed role | Denis Quilley |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Client; A Priest; An Honest Man; Court Gendarme; First Warder | Murray Gitlin | Understudy/Swing |
+| A Tax Inspector; M. Bougne; Second Warder | Angelo Mango | Understudy/Swing |
+| Bob-Le-Hotu | George S Irving | Understudy/Swing |
+| Counsel for the Defense; Roberto-Les-Diams | Eddie Gasper | Understudy/Swing |
+| Counsel for the Prosecution; Polyte-Le-Mou | Elliott Gould | Understudy/Swing |
+| Frangipane; Third Warder | Byron Mitchell | Understudy/Swing |
+| Irma-La-Douce | Virginia Vestoff | Understudy/Swing |
+| Jojo-Les-Yeux-Sales | Rudy Tronto | Understudy/Swing |
+| Nestor-Le-Fripe | Stuart Damon | Understudy/Swing |
+| Persil-Le-Noir | George Del Monte | Understudy/Swing |
+| Police Inspector | Rico Froehlich | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gendarme, Prisoner and Irma's Admirer | Ben Gillespie | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Robert Ginzler |
+| Assistant Conductor | Donald Pippin |
+| Dance Music | John Kander |
+| Musical Director | Stanley Lebowsky |
+| Orchestrations | Andre Popp |
+| Vocal Arrangements | Bert Waller, Stanley Lebowsky |
 | assistant conductor | Don Pippin |
 | composer | Marguerite Monnot |
 | dance music | John Kander |
@@ -481,6 +704,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Onna White |
+| Director | Peter Brook |
 | assistant to the choreographer | Tom Panko |
 | assistant to the director | Frank Stevens |
 | choreographer | Onna White |
@@ -490,6 +715,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rolf Gerard |
+| Lighting Design | Joe Davis |
+| Scenic Design | Rolf Gerard |
 | lighting designer | Joe Davis |
 | scenic designer | Rolf Gerard |
 
@@ -497,6 +725,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Casting | Michael Shurtleff |
+| Casting Assistant | Robert Schear |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
+| Press Representative | Ben Washer, Frank Goodman |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | casting | Michael Shurtleff |
 | company manager | Vince McKnight |
@@ -510,6 +745,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Angelo Mango, John Ray |
+| General Stage Manager | Ben Janney |
+| Stage Manager | David Clive, Harold Stone |
 | assistant stage manager | John Ray |
 | general stage manager | Ben Janney |
 | stage manager | David Clive |
@@ -522,6 +760,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| English book | David Heneker, Julian More, Monty Norman |
+| English lyrics | David Heneker, Julian More, Monty Norman |
+| Music | Marguerite Monnot |
+| Music Contractor | Morris Stonzek |
+| Original book | Alexandre Breffort |
+| Original lyrics | Alexandre Breffort |
+| Produced by Arrangement with | Henry Hall |
+| Produced in Association with | Donald Albery, H.M. Tennent, Ltd. |
+| Production Supervisor | Neil C Hartley |
 | bookwriter (original french version) | Alexandre Breffort |
 | music contractor | Morris Stonzek |
 | production supervisor | Neil Hartley |
@@ -557,14 +804,13 @@ Irma La Douce is a successful prostitute in Paris. A poor law student, Nestor le
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

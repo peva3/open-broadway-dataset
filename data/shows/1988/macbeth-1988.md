@@ -13,7 +13,7 @@ dates:
   opening: "1988-04-21"
   closing: "1988-06-26"
 counts:
-  previews: null
+  previews: 8
   performances: 77
   intermissions: 0
 runtime_minutes: null
@@ -429,6 +429,7 @@ sources:
 | --- | --- |
 | Opened | 1988-04-21 |
 | Previewed from | — |
+| Previews | 8 |
 | Closed | 1988-06-26 |
 | Performances | 77 |
 | Intermissions | 0 |
@@ -480,6 +481,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

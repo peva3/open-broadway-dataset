@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "New York City Center"
+    - name: "46th Street Theatre"
       city: "New York"
       start: "1960-05-23"
       end: "1960-06-01"
@@ -401,6 +401,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Maude"
+      performer: "Carol Brice"
+      person_id: "14677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woody Mahoney"
+      performer: "William Biff McGuire"
+      person_id: "110256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Og"
+      performer: "Howard Morris"
+      person_id: "47490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Deputy; Singer"
+      performer: "Don Grey"
+      person_id: "23979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Geologist; Singer"
+      performer: "Robert Guillaume"
+      person_id: "94181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Passion Pilgrim Gospeleer; Singer"
+      performer: "Tiger Haynes"
+      person_id: "104897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Geologist; Singer"
+      performer: "Barney Johnston"
+      person_id: "8466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Passion Pilgrim Gospeleer; Singer"
+      performer: "Jerry Laws"
+      person_id: "54963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ronald S Lee"
+      person_id: "95807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Sharecropper; Singer"
+      performer: "John McCurry"
+      person_id: "58106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff"
+      performer: "Thomas McElhany"
+      person_id: "104638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Deputy; Singer"
+      performer: "Larry Mitchell"
+      person_id: "64755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Sharecropper; Singer"
+      performer: "Knute Sullivan"
+      person_id: "64089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Alyce Webb"
+      person_id: "4137"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -413,6 +511,18 @@ people:
       role: "musical director"
       name: "Max Meth"
       person_id: "77372"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "choreographer"
       name: "Herbert Ross"
@@ -425,6 +535,18 @@ people:
       role: "choreographer (co-choreographer)"
       name: "Peter Conlow"
       person_id: "89075"
+    - department: "direction"
+      role: "Director"
+      name: "Herbert Ross"
+      person_id: "46704"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Herbert Ross"
+      person_id: "46704"
+    - department: "direction"
+      role: "Co-Choreographer"
+      name: "Peter Conlow"
+      person_id: "89075"
     - department: "design"
       role: "lighting designer"
       name: "Howard Bay"
@@ -433,10 +555,25 @@ people:
       role: "costume designer"
       name: "Stanley Simmons"
       person_id: "100957"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stanley Simmons"
+      person_id: "100957"
   producers:
     - role: "producer"
       name: "John F Herman"
       person_id: "57414"
+    - role: "Producer"
+      name: "New York City Center Light Opera Company"
+      person_id: "pbp-newyorkcitycenterlightoperacompany"
   crew:
     - role: "stage manager"
       name: "Chet O'Brien"
@@ -444,6 +581,12 @@ people:
     - role: "production stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "Production Stage Manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "Stage Manager"
+      name: "Chet O'Brien"
+      person_id: "17575"
   orchestra: []
   replacements: []
 box_office:
@@ -502,7 +645,7 @@ sources:
 
 # Finian's Rainbow
 
-*Revival musical · opened 23 May 1960 at the New York City Center, New York*
+*Revival musical · opened 23 May 1960 at the 46th Street Theatre, New York*
 
 ## Summary
 
@@ -515,11 +658,12 @@ An elderly Irishman, Finian McLonergan, moves to the southern United States with
 | --- | --- |
 | Opened | 1960-05-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-06-01 |
 | Performances | 27 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | New York City Center, New York |
+| Broadway theatre | 46th Street Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -531,6 +675,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Deputy | Don Grey |
+| 1st Deputy; Singer | Don Grey |
+| 1st Geologist; Singer | Barney Johnston |
+| 1st Passion Pilgrim Gospeleer; Singer | Jerry Laws |
+| 1st Sharecropper; Singer | John McCurry |
+| 2nd Deputy; Singer | Larry Mitchell |
+| 2nd Geologist; Singer | Robert Guillaume |
+| 2nd Sharecropper; Singer | Knute Sullivan |
+| 3rd Passion Pilgrim Gospeleer; Singer | Tiger Haynes |
 | Buzz Collins | Eddie Bruce |
 | Dancer | Wakefield Poole |
 | Dancer | Carmen Morales |
@@ -549,6 +701,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Paul Olsen |
 | Dancer | Ron Schwinn |
 | Dancer | Ronald Lee |
+| Dancer | Ronald S Lee |
 | Dancer | Sally Lee |
 | Dancer | Sandra Roveta |
 | Diane | Patty Austin |
@@ -557,13 +710,17 @@ No pre-Broadway engagement recorded.
 | First Sharecropper | John McCurry |
 | Henry | Michael Darden |
 | Howard | Jim McMillan |
+| Maude | Carol Brice |
 | Mr. Robust | Edgar Daniels |
 | Mr. Shears | Joe Ross |
+| Og | Howard Morris |
 | Og (A Leprechaun) | Howard Morris |
+| Performer | Alyce Webb |
 | Sam | Arthur Garrison |
 | Second Passion Pilgrim Gospeller | Bill Glover |
 | Senator Billboard Rawkins | Sorrell Booke |
 | Sharon McLonergan | Jeannie Carson |
+| Sheriff | Thomas McElhany |
 | Sheriff | Tom McElhany |
 | Singer | Stephanie Reynolds |
 | Singer | Beverly Jane Welch |
@@ -583,6 +740,7 @@ No pre-Broadway engagement recorded.
 | Susan Mahoney | Anita Alvarez |
 | Third Passion Pilgrim Gospeller | Tiger Haynes |
 | Woody Mahoney | Biff McGuire |
+| Woody Mahoney | William Biff McGuire |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -590,10 +748,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Don Walker, Robert Russell Bennett |
+| Musical Director | Max Meth |
 | musical director | Max Meth |
 | orchestrator | Don Walker |
 
@@ -601,6 +765,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Herbert Ross |
+| Co-Choreographer | Peter Conlow |
+| Director | Herbert Ross |
 | choreographer | Herbert Ross |
 | choreographer (co-choreographer) | Peter Conlow |
 | director/choreographer | "ii" Herbert Ross |
@@ -609,6 +776,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stanley Simmons |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Stanley Simmons |
 | lighting designer | Howard Bay |
 
@@ -616,6 +786,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press | Tom Trenkle |
+| Producer | New York City Center Light Opera Company |
 | press representative | Tom Trenkle |
 | producer | John F Herman |
 
@@ -623,6 +795,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Herman Shapiro |
+| Stage Manager | Chet O'Brien |
 | production stage manager | Herman Shapiro |
 | stage manager | Chet O'Brien |
 
@@ -634,6 +808,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | EY Harburg, Fred Saidy |
+| Lyrics | EY Harburg |
+| Music | Burton Lane |
+| Transferred from | City Center |
 | adaptation | "US" Charlotte Moore |
 
 ## Box Office

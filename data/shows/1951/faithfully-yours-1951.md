@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1951-10-18"
       end: "1951-12-15"
@@ -100,12 +100,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Peter Wilson"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas O. Harding"
+      performer: "Bob Cummings"
+      person_id: "11968"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Richard Whorf"
+      person_id: "93261"
+    - department: "direction"
+      role: "Director"
       name: "Richard Whorf"
       person_id: "93261"
     - department: "design"
@@ -120,8 +138,23 @@ people:
       role: "scenic designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
+      name: "Barbara Barondess MacLean"
+      person_id: "8125"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Duwico"
+      person_id: "pbp-duwico"
   producers:
     - role: "producer"
+      name: "Richard W Krakauer"
+      person_id: "93230"
+    - role: "Producer"
       name: "Richard W Krakauer"
       person_id: "93230"
   crew:
@@ -129,6 +162,9 @@ people:
       name: "Harry Anderson"
       person_id: "43719"
     - role: "production stage manager"
+      name: "Harry Howell"
+      person_id: "44065"
+    - role: "Production Stage Manager"
       name: "Harry Howell"
       person_id: "44065"
   orchestra: []
@@ -186,7 +222,7 @@ sources:
 
 # Faithfully Yours
 
-*Original play · opened 18 October 1951 at the Walter Kerr Theatre, New York*
+*Original play · opened 18 October 1951 at the Coronet Theatre, New York*
 
 ## Run
 
@@ -194,11 +230,12 @@ sources:
 | --- | --- |
 | Opened | 1951-10-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-12-15 |
 | Performances | 68 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -211,11 +248,13 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Betty | Eileen Erskine |
 | Dr. Peter Wilson | Philip Bourneuf |
+| Dr. Peter Wilson | Philip Bourneuf |
 | Gracie | Florence Sundstrom |
 | Joyce | Beverly Whitney |
 | Miss Parker | Doreen Lang |
 | Stokes | Victor Wood |
 | Susan | Marguerite Gould |
+| Thomas O. Harding | Bob Cummings |
 | Thomas O. Harding | Robert Cummings |
 | Vera | Barbara Barondess MacLean |
 | Vivian Harding | Ann Sothern |
@@ -226,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,12 +277,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Whorf |
 | director | Richard Whorf |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Barbara Barondess MacLean |
+| Lighting Design | Duwico |
+| Scenic Design | Paul Morrison |
 | costume designer | Barbara Barondess MacLean |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Paul Morrison |
@@ -248,6 +295,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Clarence Taylor |
+| General Manager | Paul Vroom |
+| Press Representative | Anne Sloper |
+| Producer | Richard W Krakauer |
 | company manager | Clarence Taylor |
 | general manager | Paul Vroom |
 | press representative | Anne Sloper |
@@ -257,6 +308,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Harry Howell |
 | assistant stage manager | Harry Anderson |
 | production stage manager | Harry Howell |
 
@@ -268,6 +320,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Morrison | Richard Burns |
+| Writer | Ladislaus Bush Fekete, Mary Helen Fay |
 | assistant to mr. morrison | Richard Burns |
 | assistant to mr. whorf | Sally Ann Bianchi |
 | playwright | Mary Helen Fay |

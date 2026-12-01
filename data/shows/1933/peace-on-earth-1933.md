@@ -310,6 +310,111 @@ people:
       start: null
       end: null
       note: null
+    - character: "Biff Morris; Flynn"
+      performer: "Donald Black"
+      person_id: "24176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max; Radio Announcer; Stephen Hamill"
+      performer: "John Boruff"
+      person_id: "56933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Murdoch; Primo; The District Attorney"
+      performer: "John Brown"
+      person_id: "56976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marjorie Howard; Mary Bonner"
+      performer: "Allace Carroll"
+      person_id: "3647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dean Walker; The Judge"
+      performer: "Charles Esdale"
+      person_id: "16258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Wilcox; Ryan"
+      performer: "Earl Ford"
+      person_id: "26378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Messenger"
+      performer: "John Garfield"
+      person_id: "57526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Peters; The Guard"
+      performer: "Fred Herrick"
+      person_id: "36447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike; The Cop"
+      performer: "David Lesan"
+      person_id: "21985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Murdoch"
+      performer: "James Macdonald"
+      person_id: "51852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lena; Miss Ellen Bancroft"
+      performer: "Caroline Newcomb"
+      person_id: "14939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann; Radio Announcer"
+      performer: "Mara Tartar"
+      person_id: "71961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kemmerich; Policeman"
+      performer: "Jack Williams"
+      person_id: "90513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Miller"
+      performer: "Clement Wilenchick"
+      person_id: "18975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Owens"
+      performer: "Maurice Wells"
+      person_id: "77249"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -318,17 +423,52 @@ people:
       role: "director (staging)"
       name: "Robert B Sinclair"
       person_id: "93721"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert B Sinclair"
+      person_id: "93721"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Michael Blankfort"
+      person_id: "78473"
     - department: "design"
       role: "scenic designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Scenic Design"
       name: "Cleon Throckmorton"
       person_id: "19001"
   producers:
     - role: "producer"
       name: "Union"
       person_id: "103934"
+    - role: "Producer"
+      name: "The Theatre Union"
+      person_id: "pbp-thetheatreunion"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Frank Tweddell"
+      person_id: "36030"
+      character: "Bill Prentice"
+    - role: "Replacement Performer"
+      name: "Charles P Thompson"
+      person_id: "16819"
+      character: "Harry Boynton; Speed"
+    - role: "Replacement Performer"
+      name: "Alven Dexter"
+      person_id: "4078"
+      character: "John Andrews"
+    - role: "Replacement Performer"
+      name: "Hilda Reis"
+      person_id: "47021"
+      character: "Laurie Owens"
+    - role: "Replacement Performer"
+      name: "Abner Biberman"
+      person_id: "597"
+      character: "The Guard"
 box_office:
   source: null
   first_week: null
@@ -391,6 +531,7 @@ sources:
 | --- | --- |
 | Opened | 1933-11-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-03-17 |
 | Performances | 126 |
 | Intermissions | 0 |
@@ -407,11 +548,16 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ann | Mara Tartar |
+| Ann; Radio Announcer | Mara Tartar |
 | Biff Morris | Donald Black |
+| Biff Morris; Flynn | Donald Black |
 | Bishop Parkes | Thomas Coffin Cooke |
 | Bob Peters | Fred Herrick |
+| Bob Peters; The Guard | Fred Herrick |
+| Charlie Wilcox; Ryan | Earl Ford |
 | Company Guard | Paul Stein |
 | Dean Walker | Charles Esdale |
+| Dean Walker; The Judge | Charles Esdale |
 | Ensemble | Sigmund Salomon |
 | Ensemble | W Washington |
 | Ensemble | Carl Carlsen |
@@ -426,14 +572,23 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ralph Steves |
 | Fenning | David Kerman |
 | Fred Miller | Victor Killian |
+| Fred Miller | Clement Wilenchick |
 | Harry Boynton | Charles Thompson |
 | Henry Murdoch | "ii" James Macdonald |
+| Henry Murdoch | James Macdonald |
+| Henry Murdoch; Primo; The District Attorney | John Brown |
 | Jo Owens | Ethel Intropidi |
 | John Andrews | Alvin Dexter |
+| Kemmerich; Policeman | Jack Williams |
 | Krauss | Frank Tweddell |
 | Laurie Owens | Julia Colin |
 | Lena | Caroline Newcombe |
+| Lena; Miss Ellen Bancroft | Caroline Newcomb |
+| Marjorie Howard; Mary Bonner | Allace Carroll |
 | Mary Bonner | Allace Carroll |
+| Max; Radio Announcer; Stephen Hamill | John Boruff |
+| Mike; The Cop | David Lesan |
+| Peter Owens | Maurice Wells |
 | Peter Owens | Robert Keith |
 | Policeman | Jack Williams |
 | President Howard | Halliam Bosworth |
@@ -444,6 +599,7 @@ No pre-Broadway engagement recorded.
 | Stephen Hamill | John Boruff |
 | The Cop | David Lesan |
 | The District Attorney | John Brown |
+| The Messenger | John Garfield |
 | The Messenger | Jules Garfield |
 | Walter McCracken | Clyde Franklin |
 
@@ -453,6 +609,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bill Prentice | Frank Tweddell | Replacement Performer |
+| Harry Boynton; Speed | Charles P Thompson | Replacement Performer |
+| John Andrews | Alven Dexter | Replacement Performer |
+| Laurie Owens | Hilda Reis | Replacement Performer |
+| The Guard | Abner Biberman | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -461,18 +627,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Michael Blankfort |
+| Staging | Robert B Sinclair |
 | director (staging) | Robert B Sinclair |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Union |
 | producer | Union |
 
 ## Stage Crew
@@ -487,6 +657,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Albert Maltz, George Sklar |
 | playwright | George Sklar |
 
 ## Box Office

@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-10-02"
   opening: "1990-10-18"
   closing: "1991-12-01"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1990-10-18"
       end: "1991-12-01"
@@ -135,7 +135,72 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Rozz Morehead"
+      person_id: "96692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lillias White"
+      person_id: "67599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Ti Moune"
+      performer: "Afi Bijou"
+      person_id: "1252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ibijoke Akinola"
+      person_id: "47974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Stovall"
+      person_id: "52183"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Papa Ge"
+      performer: "Gerry McIntyre"
+      person_id: "40117"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Ti Moune"
+      performer: "Desiree Scott"
+      person_id: "23174"
+      covers: null
+      start: null
+      end: null
+    - character: "Agwe; Armand; Daniel; Tonton Julian"
+      performer: "Keith Tyrone"
+      person_id: "63030"
+      covers: null
+      start: null
+      end: null
+    - character: "Asaka; Erzulie; Mama Euralie"
+      performer: "Fuschia Walker"
+      person_id: "37244"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrea; Ti Moune"
+      performer: "PaSean Wilson"
+      person_id: "86529"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -151,6 +216,22 @@ people:
       role: "musical director"
       name: "Steve Marzullo"
       person_id: "101550"
+    - department: "music"
+      role: "Musical Director"
+      name: "Steve Marzullo"
+      person_id: "101550"
+    - department: "music"
+      role: "Conductor"
+      name: "Steve Marzullo"
+      person_id: "101550"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Stephen Flaherty"
+      person_id: "101263"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
     - department: "direction"
       role: "choreographer"
       name: "Graciela Daniele"
@@ -159,6 +240,22 @@ people:
       role: "associate choreographer"
       name: "Willie Rosario"
       person_id: "111775"
+    - department: "direction"
+      role: "Director"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Willie Rosario"
+      person_id: "111775"
+    - department: "direction"
+      role: "Musical Theatre Program Director for Playwrights Horizons"
+      name: "Ira Weitzman"
+      person_id: "48377"
     - department: "design"
       role: "lighting designer"
       name: "Allen Lee Hughes"
@@ -171,10 +268,38 @@ people:
       role: "sound designer"
       name: "Scott Lehrer"
       person_id: "99012"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Loy Arcenas"
+      person_id: "69701"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
   producers:
     - role: "producer (in association with)"
       name: "Playwrights Horizons"
       person_id: "90253"
+    - role: "Producer"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Capital Cities / ABC Inc."
+      person_id: "pbp-capitalcitiesabcinc"
+    - role: "Producer"
+      name: "Suntory International Corporation"
+      person_id: "102013"
   crew:
     - role: "stage manager"
       name: "Fred Tyson"
@@ -185,8 +310,25 @@ people:
     - role: "assistant stage manager"
       name: "PaSean Wilson"
       person_id: "86529"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Leslie Loeb"
+      person_id: "66721"
+    - role: "Stage Manager"
+      name: "Fred Tyson"
+      person_id: "36676"
+    - role: "Assistant Stage Manager"
+      name: "PaSean Wilson"
+      person_id: "86529"
+  orchestra:
+    - instrument: "Percussion Concepts"
+      performer: "Norbert Goldberg"
+      person_id: "85242"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Harriett D Foy"
+      person_id: "43612"
+      character: "Mama Euralie"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1990-10-07"
@@ -640,12 +782,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -671,7 +810,7 @@ sources:
 
 # Once On This Island
 
-*Original musical · opened 18 October 1990 at the Booth Theatre (Broadway), New York*
+*Original musical · opened 18 October 1990 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -684,12 +823,13 @@ A Disney film adaptation is currently in development for Disney+.
 | Field | Value |
 | --- | --- |
 | Opened | 1990-10-18 |
-| Previewed from | — |
+| Previewed from | 1990-10-02 |
+| Previews | unknown |
 | Closed | 1991-12-01 |
 | Performances | 469 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -706,6 +846,7 @@ No pre-Broadway engagement recorded.
 | Asaka | Kecia Lewis |
 | Daniel | Jerry Dixon |
 | Erzulie | Andrea Frierson |
+| Little Ti Moune | Afi Bijou |
 | Little Ti Moune | Afi McClendon |
 | Little Ti Moune | Desiree Scott |
 | Mama Euralie | Fuschia Walker |
@@ -715,17 +856,37 @@ No pre-Broadway engagement recorded.
 | Ti Moune | PaSean Wilson |
 | Tonton Julian | Ellis E Williams |
 | Tonton Julian | Keith Tyrone |
+| Unnamed role | Ibijoke Akinola |
+| Unnamed role | James Stovall |
+| Unnamed role | Lillias White |
+| Unnamed role | Rozz Morehead |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agwe; Armand; Daniel; Tonton Julian | Keith Tyrone | Understudy/Swing |
+| Andrea; Ti Moune | PaSean Wilson | Understudy/Swing |
+| Asaka; Erzulie; Mama Euralie | Fuschia Walker | Understudy/Swing |
+| Little Ti Moune | Desiree Scott | Understudy/Swing |
+| Papa Ge | Gerry McIntyre | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mama Euralie | Harriett D Foy | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Steve Marzullo |
+| Music Orchestrations | Michael Starobin |
+| Musical Director | Steve Marzullo |
+| Vocal Arrangements | Stephen Flaherty |
 | musical director | Steve Marzullo |
 | orchestrator | Michael Starobin |
 | vocal music arranger | Stephen Flaherty |
@@ -734,6 +895,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Willie Rosario |
+| Choreographer | Graciela Daniele |
+| Director | Graciela Daniele |
+| Musical Theatre Program Director for Playwrights Horizons | Ira Weitzman |
 | associate choreographer | Willie Rosario |
 | choreographer | Graciela Daniele |
 
@@ -741,6 +906,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Judy Dearing |
+| Lighting Design | Allen Lee Hughes |
+| Scenic Design | Loy Arcenas |
+| Sound Design | Scott Lehrer |
 | costume designer | Judy Dearing |
 | lighting designer | Allen Lee Hughes |
 | sound designer | Scott Lehrer |
@@ -749,6 +918,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Alan Filderman, Daniel Swee |
+| Company Manager | Florie Seery |
+| General Manager | James Walsh |
+| General Press Representative | Philip Rinaldi |
+| Producer | Capital Cities / ABC Inc., James Walsh, Suntory International Corporation, The Shubert Organization |
 | advertising | Inc. Serino Coyne |
 | casting | Daniel Swee |
 | company manager | Florie Seery |
@@ -759,18 +934,32 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | PaSean Wilson |
+| Production Stage Manager | Leslie Loeb |
+| Stage Manager | Fred Tyson |
 | assistant stage manager | PaSean Wilson |
 | production stage manager | Leslie Loeb |
 | stage manager | Fred Tyson |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Percussion Concepts | Norbert Goldberg |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Based on the novel <i>My Love, My Love</i> | Rosa Guy |
+| Book | Lynn Ahrens |
+| Dance Arrangements | Stephen Flaherty |
+| Dance Captain | Gerry McIntyre |
+| Lyrics | Lynn Ahrens |
+| Music | Stephen Flaherty |
+| Music Copying | Emily Grishman |
+| Musical Coordinator | Seymour Red Press |
+| Produced in Association with | Playwrights Horizons |
 | dance captain | Gerry McIntyre |
 | music copyist | Emily Grishman |
 | musical coordinator | "Red" Seymour Press |
@@ -825,13 +1014,9 @@ Ti Moune travels across the island ("Waiting for Life (Reprise)"), and the story
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

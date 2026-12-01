@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-02-18"
   opening: "1992-03-17"
   closing: "1992-08-02"
 counts:
-  previews: null
+  previews: 33
   performances: 159
   intermissions: 0
 runtime_minutes: null
@@ -72,12 +72,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Gerardo Escobar"
+      performer: "David Goewey"
+      person_id: "21777"
+      covers: null
+      start: null
+      end: null
+    - character: "Paulina Salas"
+      performer: "Lizbeth MacKay"
+      person_id: "68167"
+      covers: null
+      start: null
+      end: null
+    - character: "Roberto Miranda"
+      performer: "Jimmie Ray Weeks"
+      person_id: "55624"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "direction"
+      role: "Director"
       name: "Mike Nichols"
       person_id: "79625"
     - department: "design"
@@ -104,6 +126,30 @@ people:
       role: "scenic designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Sorce"
+      person_id: "105622"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Larry Gruber"
+      person_id: "64710"
   producers:
     - role: "producer (in association with)"
       name: "Bonnie Timmermann"
@@ -114,11 +160,38 @@ people:
     - role: "associate producer"
       name: "Susan MacNair"
       person_id: "102138"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Gladys Nederlander"
+      person_id: "40848"
+    - role: "Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Associate Producer"
+      name: "Hal Luftig"
+      person_id: "42913"
+    - role: "Associate Producer"
+      name: "Ron Kastner"
+      person_id: "95636"
+    - role: "Associate Producer"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Associate Producer"
+      name: "Susan MacNair"
+      person_id: "102138"
   crew:
     - role: "production stage manager"
       name: "Anne Keefe"
       person_id: "5847"
     - role: "stage manager"
+      name: "Steven Shaw"
+      person_id: "101708"
+    - role: "Production Stage Manager"
+      name: "Anne Keefe"
+      person_id: "5847"
+    - role: "Stage Manager"
       name: "Steven Shaw"
       person_id: "101708"
   orchestra: []
@@ -286,11 +359,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -329,7 +399,8 @@ The world premiere was performed at the Royal Court Theatre in London on 9 July 
 | Field | Value |
 | --- | --- |
 | Opened | 1992-03-17 |
-| Previewed from | — |
+| Previewed from | 1992-02-18 |
+| Previews | 33 |
 | Closed | 1992-08-02 |
 | Performances | 159 |
 | Intermissions | 0 |
@@ -356,7 +427,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gerardo Escobar | David Goewey | Understudy/Swing |
+| Paulina Salas | Lizbeth MacKay | Understudy/Swing |
+| Roberto Miranda | Jimmie Ray Weeks | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -366,12 +445,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mike Nichols |
 | director | Mike Nichols |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Larry Gruber |
+| Associate Lighting Design | Peggy Eisenhauer |
+| Costume Design | Ann Roth |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Tony Walton |
+| Sound Design | Tom Sorce |
 | assistant scenic designer | Larry Gruber |
 | associate lighting designer | Peggy Eisenhauer |
 | costume designer | Ann Roth |
@@ -383,6 +469,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Associate Producer | Hal Luftig, Peter Lawrence, Ron Kastner, Susan MacNair |
+| Company Manager | Ron Gubin |
+| General Manager | Leonard Soloway |
+| Press Representative | Bill Evans, Susan L Schulman |
+| Producer | Frederick Zollo, Gladys Nederlander, Roger Berlind |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Susan MacNair |
 | company manager | Ron Gubin |
@@ -395,6 +487,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Anne Keefe |
+| Stage Manager | Steven Shaw |
 | production stage manager | Anne Keefe |
 | stage manager | Steven Shaw |
 
@@ -406,6 +500,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Bonnie Timmermann, Thom Mount |
+| Writer | Ariel Dorfman |
 | playwright | Ariel Dorfman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -449,13 +545,9 @@ The play then skips forward in time, and the audience sees Paulina and Gerardo a
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

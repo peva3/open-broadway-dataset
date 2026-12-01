@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-12-27"
   opening: "1975-01-03"
   closing: "1975-01-11"
 counts:
-  previews: null
+  previews: 3
   performances: 11
   intermissions: 0
 runtime_minutes: null
@@ -44,12 +44,63 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dean Potter"
+      performer: "Gar Campbell"
+      person_id: "pbp-garcampbell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Eren"
+      performer: "Lance Larsen"
+      person_id: "64559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doc Trane"
+      performer: "Dennis Redfield"
+      person_id: "pbp-dennisredfield"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Cutter"
+      performer: "Jack Rowe"
+      person_id: "50621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maston Kantaylis"
+      performer: "Michael Stefani"
+      person_id: "pbp-michaelstefani"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Maston Kantaylis; Tom Eren"
+      performer: "Michael Hawkins"
+      person_id: "pbp-michaelhawkins"
+      covers: null
+      start: null
+      end: null
+    - character: "Dean Potter; Doc Trane; Jack Cutter"
+      performer: "Dan Plucinski"
+      person_id: "pbp-danplucinski"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jerome Guardino"
+      person_id: "54800"
+    - department: "direction"
+      role: "Director"
       name: "Jerome Guardino"
       person_id: "54800"
     - department: "design"
@@ -71,8 +122,23 @@ people:
     - role: "associate producer"
       name: "Terrence Shank"
       person_id: "103497"
+    - role: "Producer"
+      name: "Jon Voight"
+      person_id: "59072"
+    - role: "Producer"
+      name: "Susan Bloom"
+      person_id: "pbp-susanbloom"
+    - role: "Producer"
+      name: "Elmer and Jalmia"
+      person_id: "pbp-elmerandjalmia"
+    - role: "Associate Producer"
+      name: "Terrence Shank"
+      person_id: "103497"
   crew:
     - role: "production stage manager"
+      name: "Robert Vandergriff"
+      person_id: "94924"
+    - role: "Stage Manager"
       name: "Robert Vandergriff"
       person_id: "94924"
   orchestra: []
@@ -106,12 +172,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -137,7 +200,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1975-01-03 |
-| Previewed from | — |
+| Previewed from | 1974-12-27 |
+| Previews | 3 |
 | Closed | 1975-01-11 |
 | Performances | 11 |
 | Intermissions | 0 |
@@ -153,14 +217,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Dean Potter | Gar Campbell |
+| Doc Trane | Dennis Redfield |
+| Jack Cutter | Jack Rowe |
+| Maston Kantaylis | Michael Stefani |
 | Performer | Jack Rowe |
 | Performer | Lance Larsen |
+| Tom Eren | Lance Larsen |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dean Potter; Doc Trane; Jack Cutter | Dan Plucinski | Understudy/Swing |
+| Maston Kantaylis; Tom Eren | Michael Hawkins | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -170,6 +246,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jerome Guardino |
 | director | Jerome Guardino |
 
 ## Design
@@ -184,6 +261,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Terrence Shank |
+| Press Representative | Betty Lee Hunt Associates, Inc., Stanley F. Kaminsky |
+| Producer | Elmer and Jalmia, Jon Voight, Susan Bloom |
 | associate producer | Terrence Shank |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Jon Voight |
@@ -192,6 +272,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Robert Vandergriff |
 | production stage manager | Robert Vandergriff |
 
 ## Orchestra
@@ -202,6 +283,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Sara Brook |
+| Lighting Supervisor | Ken Billington |
+| Production and Special Effects | Russell Pyle |
+| Scenery Supervisor | Stuart Wurtzel |
+| Writer | Lance Larsen |
 | playwright | Lance Larsen |
 
 ## Box Office
@@ -222,8 +308,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -231,7 +315,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

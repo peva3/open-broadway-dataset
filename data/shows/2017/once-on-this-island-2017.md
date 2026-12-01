@@ -14,12 +14,12 @@ dates:
   closing: "2019-01-06"
 counts:
   previews: null
-  performances: 0
+  performances: 458
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "2017-12-03"
       end: "2019-01-06"
@@ -170,7 +170,158 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Loren Lott"
+      person_id: "68542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tamyra Gray"
+      person_id: "pbp-tamyragray"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rodrick Covington"
+      person_id: "95328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Norm Lewis"
+      person_id: "85263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michelle Williams"
+      person_id: "79455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cassondra James"
+      person_id: "15285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Darlesia Cearcy"
+      person_id: "21302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Boise Holmes"
+      person_id: "pbp-boiseholmes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrea; Storyteller"
+      performer: "Alysha Deslorieux"
+      person_id: "4148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Armand; Storyteller"
+      performer: "David Jennings"
+      person_id: "21888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Beauxhommes\" Narrator; Storyteller"
+      performer: "Darlesia Cearcy"
+      person_id: "21302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Beauxhommes\" Narrator; Storyteller"
+      performer: "Rodrick Covington"
+      person_id: "95328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beauxhomme; Storyteller"
+      performer: "Grasan Kingsberry"
+      person_id: "41843"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ti Moune"
+      performer: "Alysha Deslorieux"
+      person_id: "4148"
+      covers: null
+      start: null
+      end: null
+    - character: "Ti Moune; Asaka; Andrea"
+      performer: "Loren Lott"
+      person_id: "68542"
+      covers: null
+      start: null
+      end: null
+    - character: "Daniel; Armand"
+      performer: "Tyler Hardwick"
+      person_id: "106345"
+      covers: null
+      start: null
+      end: null
+    - character: "Daniel"
+      performer: "Grasan Kingsberry"
+      person_id: "41843"
+      covers: null
+      start: null
+      end: null
+    - character: "Agwe; Tonton Julian"
+      performer: "David Jennings"
+      person_id: "21888"
+      covers: null
+      start: null
+      end: null
+    - character: "Agwe; Tonton Julian; Papa Ge; Armand"
+      performer: "T+Oliver Reid"
+      person_id: "102823"
+      covers: null
+      start: null
+      end: null
+    - character: "Asaka; Mama Euralie"
+      performer: "Aurelia Williams"
+      person_id: "7763"
+      covers: null
+      start: null
+      end: null
+    - character: "Erzulie; Mama Euralie"
+      performer: "Darlesia Cearcy"
+      person_id: "21302"
+      covers: null
+      start: null
+      end: null
+    - character: "Erzulie; Andrea"
+      performer: "Cassondra James"
+      person_id: "15285"
+      covers: null
+      start: null
+      end: null
+    - character: "Papa Ge"
+      performer: "Rodrick Covington"
+      person_id: "95328"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -186,6 +337,50 @@ people:
       role: "orchestrator"
       name: "Michael Starobin"
       person_id: "79203"
+    - department: "music"
+      role: "Conductor"
+      name: "Alvin Hough Jr."
+      person_id: "4097"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Javier Diaz"
+      person_id: "53220"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Ted Arthur"
+      person_id: "pbp-tedarthur"
+    - department: "music"
+      role: "Original Vocal Arrangements"
+      name: "Stephen Flaherty"
+      person_id: "101263"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Chris Fenwick"
+      person_id: "17703"
+    - department: "music"
+      role: "Music Director"
+      name: "Alvin Hough Jr."
+      person_id: "4097"
+    - department: "music"
+      role: "Orchestrations"
+      name: "AnnMarie Milazzo"
+      person_id: "5475"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Javier Diaz"
+      person_id: "53220"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Haley Bennett"
+      person_id: "pbp-haleybennett"
+    - department: "music"
+      role: "Assistant Vocal Arranger"
+      name: "Haley Bennett"
+      person_id: "pbp-haleybennett"
     - department: "direction"
       role: "choreographer"
       name: "Camille A Brown"
@@ -202,6 +397,30 @@ people:
       role: "assistant director"
       name: "Nikki M James"
       person_id: "84847"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Arden"
+      person_id: "78420"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Camille A Brown"
+      person_id: "14073"
+    - department: "direction"
+      role: "Associate Director"
+      name: "David Nathan Perlow"
+      person_id: "22094"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Nikki M James"
+      person_id: "84847"
+    - department: "direction"
+      role: "Associate Choreography"
+      name: "Rickey Tripp"
+      person_id: "93371"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Catherine Foster"
+      person_id: "15369"
     - department: "design"
       role: "vocal designer"
       name: "Ann Marie Milazzo"
@@ -222,6 +441,54 @@ people:
       role: "sound designer"
       name: "Peter Hylenski"
       person_id: "89234"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Dane Laffrey"
+      person_id: "20838"
+    - department: "design"
+      role: "Costume Design"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Co-Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Co-Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair/Wig and Make-up Design"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jungah Han"
+      person_id: "pbp-jungahhan"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Christopher Vergara"
+      person_id: "18167"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Greg Solomon"
+      person_id: "pbp-gregsolomon"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Aaron Tacy"
+      person_id: "pbp-aarontacy"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Justin Stasiw"
+      person_id: "pbp-justinstasiw"
   producers:
     - role: "producer"
       name: "Jeff Wise"
@@ -232,9 +499,161 @@ people:
     - role: "associate producer"
       name: "Valerie Novakoff"
       person_id: "106619"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Carl Daikeler"
+      person_id: "pbp-carldaikeler"
+    - role: "Producer"
+      name: "Roy Putrino"
+      person_id: "pbp-royputrino"
+    - role: "Producer"
+      name: "Broadway Strategic Return Fund"
+      person_id: "pbp-broadwaystrategicreturnfund"
+    - role: "Producer"
+      name: "Sandi Moran"
+      person_id: "pbp-sandimoran"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "H. Richard Hopper"
+      person_id: "pbp-hrichardhopper"
+    - role: "Producer"
+      name: "Diego Kolankowsky"
+      person_id: "pbp-diegokolankowsky"
+    - role: "Producer"
+      name: "Brian Cromwell Smith"
+      person_id: "12826"
+    - role: "Producer"
+      name: "Ron Kastner"
+      person_id: "95636"
+    - role: "Producer"
+      name: "Rob Kolson"
+      person_id: "pbp-robkolson"
+    - role: "Producer"
+      name: "Judith Manocherian/Kevin Lyle"
+      person_id: "pbp-judithmanocheriankevinlyle"
+    - role: "Producer"
+      name: "Jay Alix/Una Jackman/Jeff Wise"
+      person_id: "pbp-jayalixunajackmanjeffwise"
+    - role: "Producer"
+      name: "Witzend Productions/Jeff Grove/Wishnie-Strasberg"
+      person_id: "pbp-witzendproductionsjeffgrovewishniestrasberg"
+    - role: "Producer"
+      name: "Mark Ferris/Michelle RIley/Marie Stevenson"
+      person_id: "pbp-markferrismichellerileymariestevenson"
+    - role: "Producer"
+      name: "Silva Theatrical Group/Jesse McKendry/Dr. Mojgan Fajiram"
+      person_id: "pbp-silvatheatricalgroupjessemckendrydrmojganfajiram"
+    - role: "Producer"
+      name: "Conor Bagley/Brendan C. Tetro/Invisible Wall Productions"
+      person_id: "pbp-conorbagleybrendanctetroinvisiblewallproductions"
+    - role: "Producer"
+      name: "Silverwalport Productions/Tyler Mount/Ushkowitzlatimer Productions"
+      person_id: "pbp-silverwalportproductionstylermountushkowitzlatimerproduction"
+    - role: "Producer"
+      name: "Deitric Johnson/Steven Mulligan/Reilly Hickey"
+      person_id: "pbp-deitricjohnsonstevenmulliganreillyhickey"
+    - role: "Producer"
+      name: "The Harbert Family/Keith Cromwell/Red Mountain Theatre Company"
+      person_id: "pbp-theharbertfamilykeithcromwellredmountaintheatrecompany"
+    - role: "Producer"
+      name: "42nd.Club/The Yonnone Family/Island Productions"
+      person_id: "pbp-42ndclubtheyonnonefamilyislandproductions"
+    - role: "Associate Producer"
+      name: "Kayla Greenspan"
+      person_id: "62916"
+    - role: "Associate Producer"
+      name: "Valerie Novakoff"
+      person_id: "106619"
+  crew:
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Justin Scribner"
+      person_id: "61599"
+    - role: "Stage Manager"
+      name: "Mary Kathryn Flynt"
+      person_id: "75948"
+    - role: "Stage Manager"
+      name: "Kenneth J McGee"
+      person_id: "63364"
+    - role: "Stage Manager"
+      name: "Anne McPherson"
+      person_id: "pbp-annemcpherson"
+    - role: "Assistant Stage Manager"
+      name: "Anne McPherson"
+      person_id: "pbp-annemcpherson"
+    - role: "Assistant Stage Manager"
+      name: "Sarah G. Harris"
+      person_id: "pbp-sarahgharris"
+    - role: "Assistant Stage Manager"
+      name: "Angela F. Kiessel"
+      person_id: "pbp-angelafkiessel"
+  orchestra:
+    - instrument: "Keyboard/Melodica/Hand Percussion"
+      performer: "Alvin Hough Jr."
+      person_id: "4097"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Javier Diaz"
+      person_id: "53220"
+      chair: null
+    - instrument: "Flute"
+      performer: "Cassondra James"
+      person_id: "15285"
+      chair: null
+    - instrument: "Guitar/Mandolin"
+      performer: "Hidayat Honari"
+      person_id: "pbp-hidayathonari"
+      chair: null
+    - instrument: "Bass"
+      performer: "Irio O'Farrill Jr."
+      person_id: "48605"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ximone Rose"
+      person_id: "pbp-ximonerose"
+      character: "\"Beauxhommes\" Narrator; Storyteller; Asaka"
+    - role: "Replacement Performer"
+      name: "Allan K. Washington"
+      person_id: "pbp-allankwashington"
+      character: "\"Beauxhommes\" Narrator; Storyteller; Papa Ge"
+    - role: "Replacement Performer"
+      name: "Cicily Daniels"
+      person_id: "18257"
+      character: "\"Beauxhommes” Narrator; Storyteller; Asaka; Erzulie; Mama Euralie"
+    - role: "Replacement Performer"
+      name: "Anna Uzele"
+      person_id: "5719"
+      character: "Andrea; Storyteller; Ti Moune"
+    - role: "Replacement Performer"
+      name: "Daniel Yearwood"
+      person_id: "21100"
+      character: "Beauxhomme; Storyteller; Daniel"
+    - role: "Replacement Performer"
+      name: "Juliet Benn"
+      person_id: "pbp-julietbenn"
+      character: "Little Girl"
+    - role: "Replacement Performer"
+      name: "Anthony Wayne"
+      person_id: "6280"
+      character: "Storyteller"
+    - role: "Replacement Performer"
+      name: "Courtnee Carter"
+      person_id: "pbp-courtneecarter"
+      character: "Storyteller; Ti Moune"
+    - role: "Replacement Performer"
+      name: "Adam Hyndman"
+      person_id: "pbp-adamhyndman"
+      character: "Storyteller; “Beauxhommes” Narrator"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-11-12"
@@ -688,12 +1107,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -719,7 +1135,7 @@ sources:
 
 # Once On This Island
 
-*Revival musical · opened 03 December 2017 at the Circle in the Square (Broadway), New York*
+*Revival musical · opened 03 December 2017 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -733,11 +1149,12 @@ A Disney film adaptation is currently in development for Disney+.
 | --- | --- |
 | Opened | 2017-12-03 |
 | Previewed from | 2017-11-09 |
+| Previews | unknown |
 | Closed | 2019-01-06 |
-| Performances | unknown |
+| Performances | 458 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -748,10 +1165,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "Beauxhommes" Narrator; Storyteller | Darlesia Cearcy |
+| "Beauxhommes" Narrator; Storyteller | Rodrick Covington |
 | Agwe | Quentin Earl Darrington |
 | Andrea | Alysha Deslorieux |
+| Andrea; Storyteller | Alysha Deslorieux |
 | Armand | David Jennings |
+| Armand; Storyteller | David Jennings |
 | Asaka | Alex Newell |
+| Beauxhomme; Storyteller | Grasan Kingsberry |
 | Daniel | Isaac Powell |
 | Erzulie | Lea Salonga |
 | Little Girl | Emerson Davis |
@@ -768,17 +1190,59 @@ No pre-Broadway engagement recorded.
 | Storyteller | Rodrick Covington |
 | Ti Moune | Hailey Kilgore |
 | Tonton Julian | Phillip Boykin |
+| Unnamed role | Cassondra James |
+| Unnamed role | Darlesia Cearcy |
+| Unnamed role | Loren Lott |
+| Unnamed role | Michelle Williams |
+| Unnamed role | Norm Lewis |
+| Unnamed role | Rodrick Covington |
+| Unnamed role | Boise Holmes |
+| Unnamed role | Tamyra Gray |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agwe; Tonton Julian | David Jennings | Understudy/Swing |
+| Agwe; Tonton Julian; Papa Ge; Armand | T+Oliver Reid | Understudy/Swing |
+| Asaka; Mama Euralie | Aurelia Williams | Understudy/Swing |
+| Daniel | Grasan Kingsberry | Understudy/Swing |
+| Daniel; Armand | Tyler Hardwick | Understudy/Swing |
+| Erzulie; Andrea | Cassondra James | Understudy/Swing |
+| Erzulie; Mama Euralie | Darlesia Cearcy | Understudy/Swing |
+| Papa Ge | Rodrick Covington | Understudy/Swing |
+| Ti Moune | Alysha Deslorieux | Understudy/Swing |
+| Ti Moune; Asaka; Andrea | Loren Lott | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Beauxhommes" Narrator; Storyteller; Asaka | Ximone Rose | Replacement Performer |
+| "Beauxhommes" Narrator; Storyteller; Papa Ge | Allan K. Washington | Replacement Performer |
+| "Beauxhommes” Narrator; Storyteller; Asaka; Erzulie; Mama Euralie | Cicily Daniels | Replacement Performer |
+| Andrea; Storyteller; Ti Moune | Anna Uzele | Replacement Performer |
+| Beauxhomme; Storyteller; Daniel | Daniel Yearwood | Replacement Performer |
+| Little Girl | Juliet Benn | Replacement Performer |
+| Storyteller | Anthony Wayne | Replacement Performer |
+| Storyteller; Ti Moune | Courtnee Carter | Replacement Performer |
+| Storyteller; “Beauxhommes” Narrator | Adam Hyndman | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Haley Bennett, Javier Diaz |
+| Assistant Conductor | Ted Arthur |
+| Assistant Vocal Arranger | Haley Bennett |
+| Associate Conductor | Javier Diaz |
+| Conductor | Alvin Hough Jr. |
+| Music Director | Alvin Hough Jr. |
+| Music Supervisor | Chris Fenwick |
+| Orchestrations | AnnMarie Milazzo, Michael Starobin |
+| Original Vocal Arrangements | Stephen Flaherty |
 | music director | Alvin Hough Jr. |
 | music supervisor | Chris Fenwick |
 | orchestrator | Michael Starobin |
@@ -787,6 +1251,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Catherine Foster |
+| Assistant Director | Nikki M James |
+| Associate Choreography | Rickey Tripp |
+| Associate Director | David Nathan Perlow |
+| Choreographer | Camille A Brown |
+| Director | Michael Arden |
 | assistant director | Nikki M James |
 | associate director | David Nathan Perlow |
 | choreographer | Camille A Brown |
@@ -796,6 +1266,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Aaron Tacy |
+| Assistant Scenic Designer | Jungah Han |
+| Associate Costume Designer | Christopher Vergara |
+| Associate Lighting Designer | Greg Solomon |
+| Associate Scenic Designer | Tim McMath |
+| Associate Sound Designer | Justin Stasiw |
+| Co-Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Costume Design | Clint Ramos |
+| Hair/Wig and Make-up Design | Cookie Jordan |
+| Scenic Design | Dane Laffrey |
+| Sound Design | Peter Hylenski |
 | costume designer | Clint Ramos |
 | lighting designer | Jules Fisher |
 | set designer | Dane Laffrey |
@@ -806,6 +1287,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | AKA |
+| Associate Company Manager | Frank Wright II, Weiyi Liang |
+| Associate General Manager | Robert E. Schneider |
+| Associate Producer | Kayla Greenspan, Valerie Novakoff |
+| Casting | Craig Burns, Telsey + Company |
+| Company Manager | Jesse White, Margaret Skoglund |
+| General Manager | DTE Management, Ryan Conway |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Imani Punch, Jackie Green |
+| Producer | 42nd.Club/The Yonnone Family/Island Productions, Brian Cromwell Smith, Broadway Strategic Return Fund, Caiola Productions, Carl Daikeler, Conor Bagley/Brendan C. Tetro/Invisible Wall Productions, Deitric Johnson/Steven Mulligan/Reilly Hickey, Diego Kolankowsky, H. Richard Hopper, Hunter Arnold, Jay Alix/Una Jackman/Jeff Wise, Judith Manocherian/Kevin Lyle, Ken Davenport, Mark Ferris/Michelle RIley/Marie Stevenson, Rob Kolson, Ron Kastner, Roy Putrino, Sandi Moran, Silva Theatrical Group/Jesse McKendry/Dr. Mojgan Fajiram, Silverwalport Productions/Tyler Mount/Ushkowitzlatimer Productions, The Harbert Family/Keith Cromwell/Red Mountain Theatre Company, Witzend Productions/Jeff Grove/Wishnie-Strasberg |
 | associate producer | Kayla Greenspan, Valerie Novakoff |
 | casting agent | Craig Burns CSA |
 | general manager | DTE Management |
@@ -813,16 +1304,40 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Angela F. Kiessel, Anne McPherson, Sarah G. Harris |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Justin Scribner |
+| Stage Manager | Anne McPherson, Kenneth J McGee, Mary Kathryn Flynt |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Irio O'Farrill Jr. |
+| Flute | Cassondra James |
+| Guitar/Mandolin | Hidayat Honari |
+| Keyboard/Melodica/Hand Percussion | Alvin Hough Jr. |
+| Percussion | Javier Diaz |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| "Found" Instrument Design | Bash the Trash, John Bertles |
+| Additional Maketing | DTE Agency |
+| Associate Special Effects | Bohdan Bushel |
+| Based on the novel "My Love, My Love" by | Rosa Guy |
+| Book | Lynn Ahrens |
+| Dance Captain | T+Oliver Reid |
+| Dialect Coach | Dawn-Elin Fraser |
+| Lyrics | Lynn Ahrens |
+| Maketing | Walker International Communications Group |
+| Music | Stephen Flaherty |
+| Music Coordinator | John Miller |
+| Music Copying | Adriana Grace, Emily Grishman Music Preparation |
+| Synth Programmer | Randy Cohen |
 | source material (based on novel) | Rosa Guy |
 
 ## Box Office
@@ -872,13 +1387,9 @@ Ti Moune travels across the island ("Waiting for Life (Reprise)"), and the story
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

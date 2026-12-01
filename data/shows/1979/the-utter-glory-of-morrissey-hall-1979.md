@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-05-03"
   opening: "1979-05-13"
   closing: "1979-05-13"
 counts:
-  previews: null
+  previews: 7
   performances: 1
   intermissions: 1
 runtime_minutes: null
@@ -212,7 +212,112 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Julia Faysle"
+      performer: "Celeste Holm"
+      person_id: "15706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Delmonde"
+      performer: "Taina Elg"
+      person_id: "102938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth Wilkins"
+      performer: "Marilyn Caskey"
+      person_id: "73815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teresa Winkle"
+      performer: "Laurie Franks"
+      person_id: "65184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Becky McSpadden"
+      person_id: "8985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Haverfield"
+      performer: "Polly Pen"
+      person_id: "90302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carswell"
+      performer: "Mary Saunders"
+      person_id: "76241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dale"
+      performer: "Jill P Rose"
+      person_id: "55401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary"
+      performer: "Lauren Shub"
+      person_id: "65095"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Foresta Studley; Miss Newton"
+      performer: "Willi Burke"
+      person_id: "110142"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Hill; Mr. Osgood; Mr. Weyburn; Richard Tidewell"
+      performer: "Jonathan Arterton"
+      person_id: "59093"
+      covers: null
+      start: null
+      end: null
+    - character: "Julia Faysle"
+      performer: "Patricia Falkenhain"
+      person_id: "86975"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice; Angela; Frances; Helen; Marjorie; Mary"
+      performer: "Mary Garripoli"
+      person_id: "75799"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth Wilkins; Mrs. Delmonde; Teresa Winkle"
+      performer: "Karen Gibson"
+      person_id: "61782"
+      covers: null
+      start: null
+      end: null
+    - character: "Boody; Carswell; Dale; Dickerson; Haverfield; Vickers"
+      performer: "Polly Pen"
+      person_id: "90302"
+      covers: null
+      start: null
+      end: null
+    - character: "Frances"
+      performer: "Lauren Shub"
+      person_id: "65095"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -236,8 +341,28 @@ people:
       role: "associate conductor"
       name: "Woody Kessler"
       person_id: "112116"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Lesko"
+      person_id: "57977"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Woody Kessler"
+      person_id: "112116"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Russell Warner"
+      person_id: "97010"
     - department: "direction"
       role: "director"
+      name: "Nagle Jackson"
+      person_id: "83324"
+    - department: "direction"
+      role: "Director"
       name: "Nagle Jackson"
       person_id: "83324"
     - department: "design"
@@ -256,6 +381,26 @@ people:
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Graden"
+      person_id: "21785"
+    - department: "design"
+      role: "Sound Design"
+      name: "Charles Bellin"
+      person_id: "15966"
+    - department: "design"
+      role: "Hair Design"
+      name: "Vincent"
+      person_id: "81087"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -269,6 +414,21 @@ people:
     - role: "associate producer"
       name: "Sandy Stern"
       person_id: "98560"
+    - role: "Producer"
+      name: "Arthur Whitelaw"
+      person_id: "7390"
+    - role: "Producer"
+      name: "Albert Selden"
+      person_id: "2236"
+    - role: "Producer"
+      name: "H. Ridgely Bullock"
+      person_id: "pbp-hridgelybullock"
+    - role: "Associate Producer"
+      name: "Sandy Stern"
+      person_id: "98560"
+    - role: "Original Producer"
+      name: "McCarter Theatre"
+      person_id: "pbp-mccartertheatre"
   crew:
     - role: "stage manager"
       name: "Bryan Young"
@@ -279,6 +439,15 @@ people:
     - role: "production stage manager"
       name: "Mark S Krause"
       person_id: "74785"
+    - role: "Production Stage Manager"
+      name: "Mark S Krause"
+      person_id: "74785"
+    - role: "Stage Manager"
+      name: "Bryan Young"
+      person_id: "13320"
+    - role: "Assistant Stage Manager"
+      name: "Gail Pearson"
+      person_id: "37531"
   orchestra: []
   replacements: []
 box_office:
@@ -310,11 +479,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -348,7 +514,8 @@ The Utter Glory of Morrissey Hall is a musical with music and lyrics by Clark Ge
 | Field | Value |
 | --- | --- |
 | Opened | 1979-05-13 |
-| Previewed from | — |
+| Previewed from | 1979-05-03 |
+| Previews | 7 |
 | Closed | 1979-05-13 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -367,17 +534,25 @@ No pre-Broadway engagement recorded.
 | Alice | Cynthia Parva |
 | Angela | Bonnie Hellman |
 | Boody | Adrienne Alexander |
+| Carswell | Mary Saunders |
 | Charles Hill | John Gallogly |
+| Dale | Jill P Rose |
 | Dickerson | Kate Kelly |
+| Elizabeth Wilkins | Marilyn Caskey |
 | Foresta Studley | Willi Burke |
 | Foresta Studley | Patricia Falkenhain |
 | Frances | Dawn Jeffory |
+| Haverfield | Polly Pen |
 | Helen | Mary Garripoli |
+| Helen | Becky McSpadden |
+| Julia Faysle | Celeste Holm |
 | Marjorie | Anne Kaye |
+| Mary | Lauren Shub |
 | Miss Newton | Karen Gibson |
 | Mr. Osgood | Jonathan Arterton |
 | Mr. Osgood | Robert Lanchester |
 | Mr. Weyburn | John Wardwell |
+| Mrs. Delmonde | Taina Elg |
 | Performer | Taina Elg |
 | Performer | Celeste Holm |
 | Performer | Jill P Rose |
@@ -389,18 +564,34 @@ No pre-Broadway engagement recorded.
 | Performer | Becky McSpadden |
 | Performer | Polly Pen |
 | Richard Tidewell | Willard Beckham |
+| Teresa Winkle | Laurie Franks |
 | Vickers | Gina Franz |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice; Angela; Frances; Helen; Marjorie; Mary | Mary Garripoli | Understudy/Swing |
+| Boody; Carswell; Dale; Dickerson; Haverfield; Vickers | Polly Pen | Understudy/Swing |
+| Charles Hill; Mr. Osgood; Mr. Weyburn; Richard Tidewell | Jonathan Arterton | Understudy/Swing |
+| Elizabeth Wilkins; Mrs. Delmonde; Teresa Winkle | Karen Gibson | Understudy/Swing |
+| Foresta Studley; Miss Newton | Willi Burke | Understudy/Swing |
+| Frances | Lauren Shub | Understudy/Swing |
+| Julia Faysle | Patricia Falkenhain | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Woody Kessler |
+| Music Orchestrations | Jay Blackton, Russell Warner |
+| Musical Director | John Lesko |
 | associate conductor | Woody Kessler |
 | composer | Clark Gesner |
 | dance music arranger | Allen Cohen |
@@ -411,12 +602,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Nagle Jackson |
 | director | Nagle Jackson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Graden |
+| Hair Design | Vincent |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
+| Sound Design | Charles Bellin |
 | costume designer | David Graden |
 | hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Howard Bay |
@@ -426,6 +623,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate Producer | Sandy Stern |
+| Casting | Elizabeth R Woodman |
+| General Manager | Jack Schlissel, Jay Kingwill |
+| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
+| Original Producer | McCarter Theatre |
+| Producer | Albert Selden, Arthur Whitelaw, H. Ridgely Bullock |
 | advertising | Jon Wilner |
 | associate producer | Sandy Stern |
 | casting | Elizabeth R Woodman |
@@ -439,6 +643,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Gail Pearson |
+| Production Stage Manager | Mark S Krause |
+| Stage Manager | Bryan Young |
 | assistant stage manager | Gail Pearson |
 | production stage manager | Mark S Krause |
 | stage manager | Bryan Young |
@@ -451,6 +658,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Clark Gesner, Nagle Jackson |
+| Dance Arrangements | Allen Cohen |
+| Dialect Coach | Joan White |
+| Lyrics | Clark Gesner |
+| Music | Clark Gesner |
+| Musical Numbers and Dances Staged | Buddy Schwab |
+| Produced in Association with | Marc Howard |
 | bookwriter | Nagle Jackson |
 | dialect coach | Joan White |
 | theatre owner / operator | The Messrs Nederlander |
@@ -480,15 +694,13 @@ Soon, however, life at Morrisey Hall has gone back to normal. The Sixth Form gra
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -44,6 +44,160 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Kate Nelligan"
+      person_id: "62097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Swoosie Kurtz"
+      person_id: "102441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stockard Channing"
+      person_id: "101777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Polly Bergen"
+      person_id: "90276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth McGovern"
+      person_id: "29676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Montgomery"
+      person_id: "29684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jane Curtin"
+      person_id: "52526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Marchand"
+      person_id: "83537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lynn Redgrave"
+      person_id: "70465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elaine Stritch"
+      person_id: "28929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Makepiece Ladd III"
+      performer: "Jason Robards Jr."
+      person_id: "53181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Foxworth"
+      person_id: "94121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cliff Robertson"
+      person_id: "19045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Fritz Weaver"
+      person_id: "37218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edward Herrmann"
+      person_id: "27968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Timothy Hutton"
+      person_id: "105068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Treat Williams"
+      person_id: "106114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Thomas"
+      person_id: "93194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Vaughn"
+      person_id: "94927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Rubinstein"
+      person_id: "58464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Clark"
+      person_id: "57127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Dukes"
+      person_id: "21685"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -52,16 +206,39 @@ people:
       role: "director"
       name: "John Tillinger"
       person_id: "58682"
+    - department: "direction"
+      role: "Director"
+      name: "John Tillinger"
+      person_id: "58682"
     - department: "design"
       role: "lighting designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Lighting Design"
       name: "Dennis Parichy"
       person_id: "23065"
   producers:
     - role: "producer"
       name: "Thomas Viertel"
       person_id: "104792"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Tom Viertel"
+      person_id: "105659"
+    - role: "Producer"
+      name: "Steven Baruch"
+      person_id: "pbp-stevenbaruch"
+    - role: "Producer"
+      name: "Richard Frankel"
+      person_id: "pbp-richardfrankel"
   crew:
     - role: "production stage manager"
+      name: "William H Lang"
+      person_id: "110756"
+    - role: "Production Stage Manager"
       name: "William H Lang"
       person_id: "110756"
   orchestra: []
@@ -197,6 +374,7 @@ The play is a performance favorite for busy name actors, for it requires little 
 | --- | --- |
 | Opened | 1989-10-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1990-01-21 |
 | Performances | 96 |
 | Intermissions | 0 |
@@ -213,13 +391,39 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Andrew Makepiece Ladd III | Jason Robards |
+| Andrew Makepiece Ladd III | Jason Robards Jr. |
 | Melissa Gardner | Colleen Dewhurst |
+| Unnamed role | Stockard Channing |
+| Unnamed role | Swoosie Kurtz |
+| Unnamed role | Timothy Hutton |
+| Unnamed role | Treat Williams |
+| Unnamed role | Cliff Robertson |
+| Unnamed role | David Dukes |
+| Unnamed role | Edward Herrmann |
+| Unnamed role | Elaine Stritch |
+| Unnamed role | Elizabeth McGovern |
+| Unnamed role | Elizabeth Montgomery |
+| Unnamed role | Fritz Weaver |
+| Unnamed role | Jane Curtin |
+| Unnamed role | John Clark |
+| Unnamed role | John Rubinstein |
+| Unnamed role | Kate Nelligan |
+| Unnamed role | Lynn Redgrave |
+| Unnamed role | Nancy Marchand |
+| Unnamed role | Polly Bergen |
+| Unnamed role | Richard Thomas |
+| Unnamed role | Robert Foxworth |
+| Unnamed role | Robert Vaughn |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -229,18 +433,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Tillinger |
 | director | John Tillinger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Dennis Parichy |
 | lighting designer | Dennis Parichy |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Linda Wright |
+| Company Manager | Kim Sellon |
+| General Manager | Marc Routh, Richard Frankel Productions |
+| General Press Representative | The Joshua Ellis Office |
+| Producer | Richard Frankel, Roger L Stevens, Steven Baruch, Tom Viertel |
 | advertising | Inc. Serino Coyne |
 | casting | Linda Wright |
 | company manager | Kim Sellon |
@@ -252,6 +464,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William H Lang |
 | production stage manager | William H Lang |
 
 ## Orchestra
@@ -262,6 +475,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Originally Presented | The Long Wharf Theatre |
+| Photographer | Anita Shevett, Steve Shevett |
+| Scenic Consultant | John Lee Beatty |
+| Writer | AR Gurney |
 | playwright | AR Gurney |
 | production photographer | Steve Shevett |
 | scenic consultant | John Lee Beatty |

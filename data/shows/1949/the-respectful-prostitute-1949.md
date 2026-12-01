@@ -7,14 +7,14 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1949-12-23"
-  closing: null
+  closing: "1950-02-01"
 counts:
   previews: null
-  performances: 0
+  performances: 272
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -22,7 +22,7 @@ venues:
     - name: "Selwyn Theatre"
       city: "New York"
       start: "1949-12-23"
-      end: null
+      end: "1950-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -101,6 +101,10 @@ people:
       role: "director"
       name: "Loy Nilson"
       person_id: "69703"
+    - department: "direction"
+      role: "Director"
+      name: "Loy Nilson"
+      person_id: "69703"
   producers: []
   crew: []
   orchestra: []
@@ -137,7 +141,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +181,13 @@ Sartre's play is believed to have been based on the infamous Scottsboro case, in
 | --- | --- |
 | Opened | 1949-12-23 |
 | Previewed from | — |
-| Closed | open-ended |
-| Performances | unknown |
+| Previews | unknown |
+| Closed | 1950-02-01 |
+| Performances | 272 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Selwyn Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -209,6 +213,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -217,6 +225,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Loy Nilson |
 | director | Loy Nilson |
 
 ## Design
@@ -239,6 +248,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jean Paul Sartre |
 | playwright | Jean Paul Sartre |
 
 ## Box Office
@@ -279,7 +289,6 @@ Lizzie opens the door and Fred comes in. During the conversation, Fred hears a n
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

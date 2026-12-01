@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-02-17"
-  closing: null
+  closing: "1930-03-22"
 counts:
   previews: null
   performances: 41
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "National Theatre"
+    - name: "49th Street Theatre"
       city: "New York"
       start: "1930-02-17"
-      end: null
+      end: "1930-03-22"
       note: null
   pre_broadway:
     flagged: false
@@ -45,7 +45,17 @@ people:
       role: "director"
       name: "FC Coppicus"
       person_id: "33319"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "FC Coppicus"
+      person_id: "33319"
+  producers:
+    - role: "Producer"
+      name: "FC Coppicus"
+      person_id: "33319"
+    - role: "Producer"
+      name: "China Institute of America"
+      person_id: "pbp-chinainstituteofamerica"
   crew: []
   orchestra: []
   replacements: []
@@ -82,7 +92,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -104,7 +113,7 @@ sources:
 
 # Mei Lan-fang
 
-*Unknown · opened 17 February 1930 at the National Theatre, New York*
+*Unknown · opened 17 February 1930 at the 49th Street Theatre, New York*
 
 ## Run
 
@@ -112,12 +121,13 @@ sources:
 | --- | --- |
 | Opened | 1930-02-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-03-22 |
 | Performances | 41 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | National Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | 49th Street Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -135,6 +145,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -143,6 +157,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | FC Coppicus |
 | director | FC Coppicus |
 
 ## Design
@@ -151,7 +166,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | China Institute of America, FC Coppicus |
 
 ## Stage Crew
 
@@ -183,7 +200,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

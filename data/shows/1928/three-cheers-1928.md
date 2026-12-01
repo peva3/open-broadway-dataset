@@ -597,6 +597,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Fred Stone"
+      person_id: "82707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Blanche O'Donohoe"
+      person_id: "11835"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -617,6 +631,10 @@ people:
       role: "composer"
       name: "Raymond Hubbell"
       person_id: "91723"
+    - department: "music"
+      role: "Musical Director"
+      name: "George Hirst"
+      person_id: "38894"
     - department: "direction"
       role: "choreographer"
       name: "Mary Read"
@@ -625,6 +643,18 @@ people:
       role: "director (staging)"
       name: "RH Burnside"
       person_id: "90787"
+    - department: "direction"
+      role: "Staging"
+      name: "RH Burnside"
+      person_id: "90787"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dave Bennett"
+      person_id: "21388"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Mary Read"
+      person_id: "76199"
     - department: "design"
       role: "costume designer"
       name: "Charles LeMaire"
@@ -633,8 +663,23 @@ people:
       role: "scenic designer"
       name: "Sheldon K Viele"
       person_id: "99682"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Sheldon K Viele"
+      person_id: "99682"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
+      name: "Charles Dillingham"
+      person_id: "16177"
+    - role: "Producer"
       name: "Charles Dillingham"
       person_id: "16177"
   crew: []
@@ -712,6 +757,7 @@ The cast headlined Dorothy Stone as Princess Sylvia and Will Rogers (substitutin
 | --- | --- |
 | Opened | 1928-10-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-04-13 |
 | Performances | 210 |
 | Intermissions | 0 |
@@ -738,6 +784,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Vera O'Brien |
 | Ensemble | Wilbur Reviere |
 | Ensemble | Winthrop Wayne |
+| Ensemble | Blanche O'Donohoe |
 | Ensemble | Blanche O'Donohue |
 | Ensemble | Bub Baldwin |
 | Ensemble | Charles Conkling |
@@ -806,6 +853,7 @@ No pre-Broadway engagement recorded.
 | Spike | Edward Allan |
 | The Duke | Oscar Ragland |
 | The Mayor | William Torpey |
+| Unnamed role | Fred Stone |
 | Wellington Westland | Ralph Thomson |
 | Zazia | Phyllis Rae |
 
@@ -815,10 +863,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | George Hirst |
 | composer | Raymond Hubbell |
 | composer (additional music) | Leslie Sarony |
 | lyricist | Anne Caldwell |
@@ -828,6 +881,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Dave Bennett, Mary Read |
+| Staging | RH Burnside |
 | choreographer | Mary Read |
 | director (staging) | RH Burnside |
 
@@ -835,6 +890,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire |
+| Scenic Design | Raymond Sovey, Sheldon K Viele |
 | costume designer | Charles LeMaire |
 | scenic designer | Sheldon K Viele |
 
@@ -842,6 +899,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Dillingham |
 | producer | Charles Dillingham |
 
 ## Stage Crew
@@ -854,7 +912,14 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Lyrics | Buddy DeSylva |
+| Additional Music | Leslie Sarony, Ray Henderson |
+| Additional lyrics | Lew Brown |
+| Book | Anne Caldwell, RH Burnside |
+| Lyrics | Anne Caldwell |
+| Music | Raymond Hubbell |
 
 ## Box Office
 

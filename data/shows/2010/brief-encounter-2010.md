@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-09-10"
   opening: "2010-09-28"
   closing: "2011-01-02"
 counts:
-  previews: null
+  previews: 21
   performances: 119
   intermissions: 0
 runtime_minutes: null
@@ -93,7 +93,33 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Albert; Fred"
+      performer: "Joseph Alessi"
+      person_id: "59382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill; Ensemble"
+      performer: "Damon Daunno"
+      person_id: "20586"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Albert; Fred; Stanley"
+      performer: "Damon Daunno"
+      person_id: "20586"
+      covers: null
+      start: null
+      end: null
+    - character: "Alec"
+      performer: "Gabriel Ebert"
+      person_id: "37432"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -101,6 +127,10 @@ people:
       role: "composer (original music)"
       name: "Stu Barker"
       person_id: "101800"
+    - department: "music"
+      role: "U.S. Musical Director"
+      name: "Andy Einhorn"
+      person_id: "4862"
     - department: "direction"
       role: "roundabout director of marketing & sales promotion"
       name: "David B Steffen"
@@ -121,6 +151,46 @@ people:
       role: "associate director"
       name: "Wes Grantom"
       person_id: "109733"
+    - department: "direction"
+      role: "Director"
+      name: "Emma Rice"
+      person_id: "30894"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Wes Grantom"
+      person_id: "109733"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "projection designer"
       name: "Jon Driscoll"
@@ -141,11 +211,45 @@ people:
       role: "sound designer"
       name: "Simon N Baker"
       person_id: "100293"
+    - department: "design"
+      role: "Costume Design"
+      name: "Neil Murray"
+      person_id: "84155"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Malcolm Rippeth"
+      person_id: "71785"
+    - department: "design"
+      role: "Sound Design"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Projection Design"
+      name: "Gemma Carrington"
+      person_id: "pbp-gemmacarrington"
+    - department: "design"
+      role: "Projection Design"
+      name: "Jon Driscoll"
+      person_id: "59025"
+    - department: "design"
+      role: "Associate Designer"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
   producers:
     - role: "producer (in association with)"
       name: "Dafydd Rogers"
       person_id: "20414"
     - role: "producer (original)"
+      name: "The Kneehigh Theatre"
+      person_id: "103815"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Original Producer"
       name: "The Kneehigh Theatre"
       person_id: "103815"
   crew:
@@ -155,8 +259,18 @@ people:
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "Production Stage Manager"
+      name: "Peter Hanson"
+      person_id: "89208"
+    - role: "Stage Manager"
+      name: "Jon Krause"
+      person_id: "59039"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Carly Street"
+      person_id: "14583"
+      character: "Beryl; Laura; Myrtle"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-09-12"
@@ -287,7 +401,7 @@ awards:
     result: "nominated"
     recipient: "Simon Baker"
     recipient_type: "person"
-    person_id: null
+    person_id: "100271"
     productions:
       - "Brief Encounter"
     production_ids:
@@ -300,11 +414,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -345,7 +456,8 @@ Many critics, historians, and scholars cite the film as one of the greatest of a
 | Field | Value |
 | --- | --- |
 | Opened | 2010-09-28 |
-| Previewed from | — |
+| Previewed from | 2010-09-10 |
+| Previews | 21 |
 | Closed | 2011-01-02 |
 | Performances | 119 |
 | Intermissions | 0 |
@@ -362,9 +474,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Albert | Joseph Alessi |
+| Albert; Fred | Joseph Alessi |
 | Alec | Tristan Sturrock |
 | Beryl | Dorothy Atkinson |
 | Bill | Damon Daunno |
+| Bill; Ensemble | Damon Daunno |
 | Laura | Hannah Yelland |
 | Musician | Edward Jay |
 | Musician | Adam Pleeth |
@@ -375,18 +489,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albert; Fred; Stanley | Damon Daunno | Understudy/Swing |
+| Alec | Gabriel Ebert | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beryl; Laura; Myrtle | Carly Street | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| U.S. Musical Director | Andy Einhorn |
 | composer (original music) | Stu Barker |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Wes Grantom |
+| Director | Emma Rice |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | associate director | Wes Grantom |
 | director | Emma Rice |
 | roundabout associate artistic director | Scott Ellis |
@@ -397,6 +531,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Designer | Michael Clark |
+| Associate Lighting Designer | Daniel L. Walker |
+| Costume Design | Neil Murray |
+| Lighting Design | Malcolm Rippeth |
+| Projection Design | Gemma Carrington, Jon Driscoll |
+| Sound Design | Simon Baker |
 | associate scenic designer | Michael Clark |
 | costume designer | Neil Murray |
 | lighting designer | Malcolm Rippeth |
@@ -407,6 +547,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Denise Cooper |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Original Producer | The Kneehigh Theatre |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
+| U.K. Casting | Sam Jones |
+| U.S. Casting | Jim Carnahan, Stephen Kopel |
 | casting (u.k.) | Sam Jones |
 | casting (u.s.) | Stephen Kopel |
 | company manager | Denise Cooper |
@@ -419,6 +569,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter Hanson |
+| Stage Manager | Jon Krause |
 | production stage manager | Peter Hanson |
 | stage manager | Jon Krause |
 
@@ -430,6 +582,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Actors appeared with the permission of | Actors' Equity Association |
+| Adapted from the play <i>Still Life</i> and the screenplay of <i>Brief Encounter</i>, both by | Noel Coward |
+| Adaptor | Emma Rice |
+| Dialect Coach | Stephen Gabis |
+| Original Music | Stu Barker |
+| Photographer | Carol Rosegg |
+| Playwright | Noel Coward |
+| Produced in Association with | Cineworld, Dafydd Rogers, David Pugh |
+| Roundabout Literary Manager | Jill Rafson |
+| Roundabout Technical Supervisor | Steve Beers |
+| Set Design | Neil Murray |
 | adaptor | Emma Rice |
 | playwright | Noel Coward |
 | technical supervisor | Steve Beers |
@@ -483,13 +646,9 @@ A parallel subplot involves the interactions of the station and refreshment room
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

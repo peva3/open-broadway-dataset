@@ -100,6 +100,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Flight Lieutenant GrahamTeddy"
+      performer: "Alec Guinness"
+      person_id: "2391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess SkrezevinskyDoris"
+      performer: "Dorothy Patten"
+      person_id: "25320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. MillerMaudie"
+      performer: "Helena Pickard"
+      person_id: "45749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant MillerDusty"
+      performer: "Gerald Savory"
+      person_id: "39939"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,12 +136,23 @@ people:
       role: "director"
       name: "Margaret Webster"
       person_id: "72713"
+    - department: "direction"
+      role: "Director"
+      name: "Margaret Webster"
+      person_id: "72713"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
   crew: []
@@ -188,6 +227,7 @@ Flare Path is a play by Terence Rattigan, written in 1941 and first staged in 19
 | --- | --- |
 | Opened | 1942-12-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-01-02 |
 | Performances | 14 |
 | Intermissions | 0 |
@@ -204,14 +244,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Countess Skrezevinsky | Dorothy Patten |
+| Countess SkrezevinskyDoris | Dorothy Patten |
 | Flight Lieutenant Graham | Alec Guinness |
+| Flight Lieutenant GrahamTeddy | Alec Guinness |
 | Flying Officer Count Skrezevinsky | Alexander Ivo |
 | Mrs. Miller | Helena Pickard |
+| Mrs. MillerMaudie | Helena Pickard |
 | Mrs. Oakes | Cynthia Latham |
 | Patricia Graham | Nancy Kelly |
 | Percy | Jackie Kelk |
 | Peter Kyle | Arthur Margetson |
 | Sergeant Miller | Gerald Savory |
+| Sergeant MillerDusty | Gerald Savory |
 | Squadron-Leader Swanson | Reynolds Denniston |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -219,6 +263,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -228,18 +276,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Margaret Webster |
 | director | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Gilbert Miller |
 | producer | Gilbert Miller |
 
 ## Stage Crew
@@ -254,6 +305,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Terence Rattigan |
 | playwright | Terence Rattigan |
 
 ## Box Office

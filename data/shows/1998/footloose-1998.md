@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-10-06"
   opening: "1998-10-22"
   closing: "2000-07-02"
 counts:
@@ -310,7 +310,255 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Reverend Shaw Moore"
+      performer: "Stephen Lee Anderson"
+      person_id: "101322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Martin Vidnovic"
+      person_id: "75384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Gordon Murray"
+      person_id: "75813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Wooten"
+      person_id: "53211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Orfeh +"
+      person_id: "86125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anika Noni Rose"
+      person_id: "5067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Teresa Marie Sanchez"
+      person_id: "pbp-teresamariesanchez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christian Borle"
+      person_id: "17807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty Blast; Irene"
+      performer: "Robin Baxter"
+      person_id: "95118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Katie Harvey"
+      person_id: "pbp-katieharvey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kathleen Marsh"
+      person_id: "pbp-kathleenmarsh"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jenn Gambatese"
+      person_id: "54410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal Clark; Saloon Keeper"
+      performer: "John Deyle"
+      person_id: "57271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Darrin Baker"
+      person_id: "21337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doreen; Eleanor Dunbar"
+      performer: "Donna Lee Marshall"
+      person_id: "24455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cop; Country Fiddler"
+      performer: "Nick Sullivan"
+      person_id: "84720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Travis"
+      performer: "Bryant Carroll"
+      person_id: "13323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Garvin"
+      performer: "Paul Castree"
+      person_id: "87505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bickle; Ensemble"
+      performer: "Hunter Foster"
+      person_id: "47803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy Bob; Ensemble; Jeter"
+      performer: "Artie Harris"
+      person_id: "7421"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Lyle; Travis"
+      performer: "Ben Cameron"
+      person_id: "9153"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Cop; Country Fiddler"
+      performer: "Sean Haythe"
+      person_id: "99138"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Paige Hinton"
+      person_id: "86567"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ariel Moore; Eleanor Dunbar; Ethel McCormack; Lulu Warnicker; Urleen"
+      performer: "Jeanine Meyers"
+      person_id: "53918"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Betty Blast; Irene; Rusty; Wendy Jo"
+      performer: "Orfeh +"
+      person_id: "86125"
+      covers: null
+      start: null
+      end: null
+    - character: "Chuck Cranston; Ren McCormack"
+      performer: "Jim Ambler"
+      person_id: "55432"
+      covers: null
+      start: null
+      end: null
+    - character: "Eleanor Dunbar; Ethel McCormack; Lulu Warnicker; Vi Moore"
+      performer: "Susan Bigelow"
+      person_id: "102033"
+      covers: null
+      start: null
+      end: null
+    - character: "Willard Hewitt"
+      performer: "Paul Castree"
+      person_id: "87505"
+      covers: null
+      start: null
+      end: null
+    - character: "Coach Dunbar; Cop; Country Fiddler; Principal Clark; Reverend Shaw Moore; Saloon Keeper; Wes Warnicker"
+      performer: "Rick Crom"
+      person_id: "93314"
+      covers: null
+      start: null
+      end: null
+    - character: "Chuck Cranston; Coach Dunbar; Ren McCormack"
+      performer: "Hunter Foster"
+      person_id: "47803"
+      covers: null
+      start: null
+      end: null
+    - character: "Wendy Jo"
+      performer: "Kristen Leigh Gorski"
+      person_id: "64138"
+      covers: null
+      start: null
+      end: null
+    - character: "Lyle; Travis"
+      performer: "Jamie Gustis"
+      person_id: "52343"
+      covers: null
+      start: null
+      end: null
+    - character: "Willard Hewitt"
+      performer: "Artie Harris"
+      person_id: "7421"
+      covers: null
+      start: null
+      end: null
+    - character: "Reverend Shaw Moore"
+      performer: "John Hillner"
+      person_id: "57727"
+      covers: null
+      start: null
+      end: null
+    - character: "Rusty"
+      performer: "Lori Holmes"
+      person_id: "68644"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Blast; Irene; Vi Moore"
+      performer: "Donna Lee Marshall"
+      person_id: "24455"
+      covers: null
+      start: null
+      end: null
+    - character: "Ariel Moore; Urleen"
+      performer: "Katharine Leonard"
+      person_id: "62169"
+      covers: null
+      start: null
+      end: null
+    - character: "Principal Clark; Saloon Keeper; Wes Warnicker"
+      performer: "Nick Sullivan"
+      person_id: "84720"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -338,6 +586,38 @@ people:
       role: "composer"
       name: "Tom Snow"
       person_id: "105621"
+    - department: "music"
+      role: "Music Director"
+      name: "Doug Katsaros"
+      person_id: "25589"
+    - department: "music"
+      role: "Conductor"
+      name: "Doug Katsaros"
+      person_id: "25589"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Joseph Baker"
+      person_id: "59403"
+    - department: "music"
+      role: "Conductor"
+      name: "Lon Hoyt"
+      person_id: "68464"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Doug Katsaros"
+      person_id: "25589"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Doug Katsaros"
+      person_id: "25589"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Joseph Baker"
+      person_id: "59403"
     - department: "direction"
       role: "choreographer"
       name: "AC Ciulla"
@@ -354,6 +634,18 @@ people:
       role: "director"
       name: "Walter Bobbie"
       person_id: "108942"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Bobbie"
+      person_id: "108942"
+    - department: "direction"
+      role: "Choreographer"
+      name: "AC Ciulla"
+      person_id: "389"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Andrew Goldberg"
+      person_id: "4706"
     - department: "design"
       role: "assistant lighting designer"
       name: "Brian Monahan"
@@ -390,6 +682,54 @@ people:
       role: "assistant costume designer"
       name: "Veronica Worts"
       person_id: "107047"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Ross Ringo"
+      person_id: "96416"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Veronica Worts"
+      person_id: "107047"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Brian Monahan"
+      person_id: "12916"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Bonnie McCoy"
+      person_id: "12435"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Neno Russell"
+      person_id: "84416"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Michael Stein"
+      person_id: "79206"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jon Kusner"
+      person_id: "59040"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Kai Harada"
+      person_id: "61692"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -400,6 +740,39 @@ people:
     - role: "producer (in association with)"
       name: "City Entertainment"
       person_id: "90900"
+    - role: "Executive Producer"
+      name: "Dodger Management Group"
+      person_id: "23691"
+    - role: "Executive Producer"
+      name: "Sally Campbell Morse"
+      person_id: "97900"
+    - role: "Executive Producer"
+      name: "Robert C Strickstein"
+      person_id: "93838"
+    - role: "Executive Producer"
+      name: "Amy Blumberg"
+      person_id: "pbp-amyblumberg"
+    - role: "Executive Producer"
+      name: "Diana A. Brown"
+      person_id: "pbp-dianaabrown"
+    - role: "Executive Producer"
+      name: "Staci Levine"
+      person_id: "100754"
+    - role: "Executive Producer"
+      name: "Tim Hawkins"
+      person_id: "104951"
+    - role: "Producer"
+      name: "Endemol Theatre Productions"
+      person_id: "pbp-endemoltheatreproductions"
+    - role: "Dodger Endemol Theatricals Lead Producer"
+      name: "Matt Olin"
+      person_id: "pbp-mattolin"
+    - role: "Associate Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Associate Producer"
+      name: "Radio City Music Hall Productions"
+      person_id: "pbp-radiocitymusichallproductions"
   crew:
     - role: "stage manager"
       name: "Dale Kaufman"
@@ -407,6 +780,18 @@ people:
     - role: "assistant stage manager"
       name: "J Philip Bassett"
       person_id: "49691"
+    - role: "Production Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Stage Manager"
+      name: "Dale Kaufman"
+      person_id: "20525"
+    - role: "Assistant Stage Manager"
+      name: "J Philip Bassett"
+      person_id: "49691"
+    - role: "Assistant Stage Manager"
+      name: "Gregory Victor"
+      person_id: "42015"
   orchestra:
     - instrument: "guitar"
       performer: "Bob Rose"
@@ -440,7 +825,151 @@ people:
       performer: "Vince Fay"
       person_id: "107379"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Doug Katsaros"
+      person_id: "25589"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Joseph Baker"
+      person_id: "59403"
+      chair: null
+    - instrument: "Bass"
+      performer: "Vince Fay"
+      person_id: "107379"
+      chair: null
+    - instrument: "Cello"
+      performer: "Stephanie Cummins"
+      person_id: "101128"
+      chair: null
+    - instrument: "Drums"
+      performer: "Clint de Ganon"
+      person_id: "19149"
+      chair: null
+    - instrument: "Guitar, Mandolin, Harmonica, Lap Steel Guitar"
+      performer: "John Benthal"
+      person_id: "56892"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Bob Rose"
+      person_id: "12137"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Mark Sherman"
+      person_id: "74800"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Tim Ries"
+      person_id: "104991"
+      chair: null
+    - instrument: "Violin"
+      performer: "Kenny Kosek"
+      person_id: "63498"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jason Wooten"
+      person_id: "53211"
+      character: "Bickle; Ensemble; Ren McCormack"
+    - role: "Replacement Performer"
+      name: "Michael Seelbach"
+      person_id: "79158"
+      character: "Bickle; Ensemble; Ren McCormack"
+    - role: "Replacement Performer"
+      name: "Sean Haythe"
+      person_id: "99138"
+      character: "Coach Dunbar"
+    - role: "Replacement Performer"
+      name: "Jamie Gustis"
+      person_id: "52343"
+      character: "Cowboy Bob; Ensemble; Jeter"
+    - role: "Replacement Performer"
+      name: "Lori Holmes"
+      person_id: "68644"
+      character: "Eleanor Dunbar"
+    - role: "Replacement Performer"
+      name: "Teri DiGianfelice"
+      person_id: "103468"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Carolyn Ockert Haythe"
+      person_id: "15052"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Curtis Holbrook"
+      person_id: "20133"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Bradley Jay Madison"
+      person_id: "pbp-bradleyjaymadison"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Karl Wahl"
+      person_id: "pbp-karlwahl"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Tanya Nieves"
+      person_id: "pbp-tanyanieves"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Casey Miles Good"
+      person_id: "15243"
+      character: "Ensemble; Chuck Cranston"
+    - role: "Replacement Performer"
+      name: "Matthew Morrison"
+      person_id: "76741"
+      character: "Ensemble; Chuck Cranston"
+    - role: "Replacement Performer"
+      name: "Sean Dooley"
+      person_id: "pbp-seandooley"
+      character: "Ensemble; Garvin; Garvin; Willard Hewitt"
+    - role: "Replacement Performer"
+      name: "Timothy Quinlan"
+      person_id: "105091"
+      character: "Ensemble; Lyle; Chuck Cranston; Ren McCormack; Willard Hewitt"
+    - role: "Replacement Performer"
+      name: "Asmeret Ghebremichael"
+      person_id: "7506"
+      character: "Ensemble; Rusty; Urleen; Wendy Jo"
+    - role: "Replacement Performer"
+      name: "Michelle Kittrell"
+      person_id: "79426"
+      character: "Ensemble; Swing; Ariel Moore; Rusty"
+    - role: "Replacement Performer"
+      name: "Donna Lee Marshall"
+      person_id: "24455"
+      character: "Ethel McCormack"
+    - role: "Replacement Performer"
+      name: "Luther Creek"
+      person_id: "70246"
+      character: "Lyle; Willard Hewitt"
+    - role: "Replacement Performer"
+      name: "Robert Boles"
+      person_id: "pbp-robertboles"
+      character: "Reverend Shaw Moore"
+    - role: "Replacement Performer"
+      name: "Jason Davies"
+      person_id: "pbp-jasondavies"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Teresa Marie Sanchez"
+      person_id: "pbp-teresamariesanchez"
+      character: "Swing; Ariel Moore; Rusty; Urleen"
+    - role: "Replacement Performer"
+      name: "Andrew Hubbard"
+      person_id: "pbp-andrewhubbard"
+      character: "Swing; Lyle; Travis"
+    - role: "Replacement Performer"
+      name: "Ipsita Paul"
+      person_id: "48347"
+      character: "Swing; Wendy Jo"
+    - role: "Replacement Performer"
+      name: "Meredith Akins"
+      person_id: "78229"
+      character: "Swing; Wendy Jo"
+    - role: "Replacement Performer"
+      name: "Bryant Carroll"
+      person_id: "13323"
+      character: "Willard Hewitt"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1998-10-11"
@@ -984,11 +1513,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1025,7 +1552,8 @@ Footloose is a 1998 musical based on the 1984 film of the same name. The music i
 | Field | Value |
 | --- | --- |
 | Opened | 1998-10-22 |
-| Previewed from | — |
+| Previewed from | 1998-10-06 |
+| Previews | unknown |
 | Closed | 2000-07-02 |
 | Performances | 709 |
 | Intermissions | 1 |
@@ -1043,10 +1571,15 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ariel Moore | Jennifer Laura Thompson |
 | Betty Blast/Irene | Robin Baxter |
+| Betty Blast; Irene | Robin Baxter |
 | Bickle | Hunter Foster |
+| Bickle; Ensemble | Hunter Foster |
 | Chuck Cranston | Billy Hartung |
 | Coach Dunbar | John Hillner |
 | Cop/Country Fiddler | Nick Sullivan |
+| Cop; Country Fiddler | Nick Sullivan |
+| Cowboy Bob; Ensemble; Jeter | Artie Harris |
+| Doreen; Eleanor Dunbar | Donna Lee Marshall |
 | Eleanor Dunbar | Susan Bigelow |
 | Eleanor Dunbar | Donna Lee Marshall |
 | Ensemble | Billy Angell |
@@ -1062,6 +1595,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ron Todorowski |
 | Ensemble | Sean Haythe |
 | Ensemble | Serena Soffer |
+| Ensemble; Garvin | Paul Castree |
+| Ensemble; Travis | Bryant Carroll |
 | Ethel McCormack | Catherine Cox |
 | Jeter | Artie Harris |
 | Lulu Warnicker | Catherine Campbell |
@@ -1072,10 +1607,23 @@ No pre-Broadway engagement recorded.
 | Performer | Paige Hinton |
 | Performer | Ben Cameron |
 | Principal Clark/Saloon Keeper | John Deyle |
+| Principal Clark; Saloon Keeper | John Deyle |
 | Ren McCormack | Jeremy Kushnier |
 | Rev. Shaw Moore | Stephen Lee Anderson |
+| Reverend Shaw Moore | Stephen Lee Anderson |
 | Rusty | Stacy Francis |
 | Saloon Keeper | Rick Crom |
+| Unnamed role | Christian Borle |
+| Unnamed role | Darrin Baker |
+| Unnamed role | Anika Noni Rose |
+| Unnamed role | Jason Wooten |
+| Unnamed role | Jenn Gambatese |
+| Unnamed role | Martin Vidnovic |
+| Unnamed role | Mary Gordon Murray |
+| Unnamed role | Orfeh + |
+| Unnamed role | Kathleen Marsh |
+| Unnamed role | Katie Harvey |
+| Unnamed role | Teresa Marie Sanchez |
 | Urleen | Kathy Deitch |
 | Vi Moore | Dee Hoty |
 | Wendy Jo | Rosalind Brown |
@@ -1086,12 +1634,69 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ariel Moore; Urleen | Katharine Leonard | Understudy/Swing |
+| Betty Blast; Irene; Vi Moore | Donna Lee Marshall | Understudy/Swing |
+| Chuck Cranston; Coach Dunbar; Ren McCormack | Hunter Foster | Understudy/Swing |
+| Chuck Cranston; Ren McCormack | Jim Ambler | Understudy/Swing |
+| Coach Dunbar; Cop; Country Fiddler; Principal Clark; Reverend Shaw Moore; Saloon Keeper; Wes Warnicker | Rick Crom | Understudy/Swing |
+| Eleanor Dunbar; Ethel McCormack; Lulu Warnicker; Vi Moore | Susan Bigelow | Understudy/Swing |
+| Lyle; Travis | Jamie Gustis | Understudy/Swing |
+| Principal Clark; Saloon Keeper; Wes Warnicker | Nick Sullivan | Understudy/Swing |
+| Reverend Shaw Moore | John Hillner | Understudy/Swing |
+| Rusty | Lori Holmes | Understudy/Swing |
+| Swing | Paige Hinton | Understudy/Swing |
+| Swing; Ariel Moore; Eleanor Dunbar; Ethel McCormack; Lulu Warnicker; Urleen | Jeanine Meyers | Understudy/Swing |
+| Swing; Betty Blast; Irene; Rusty; Wendy Jo | Orfeh + | Understudy/Swing |
+| Swing; Cop; Country Fiddler | Sean Haythe | Understudy/Swing |
+| Swing; Lyle; Travis | Ben Cameron | Understudy/Swing |
+| Wendy Jo | Kristen Leigh Gorski | Understudy/Swing |
+| Willard Hewitt | Artie Harris | Understudy/Swing |
+| Willard Hewitt | Paul Castree | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bickle; Ensemble; Ren McCormack | Jason Wooten | Replacement Performer |
+| Bickle; Ensemble; Ren McCormack | Michael Seelbach | Replacement Performer |
+| Coach Dunbar | Sean Haythe | Replacement Performer |
+| Cowboy Bob; Ensemble; Jeter | Jamie Gustis | Replacement Performer |
+| Eleanor Dunbar | Lori Holmes | Replacement Performer |
+| Ensemble | Teri DiGianfelice | Replacement Performer |
+| Ensemble | Carolyn Ockert Haythe | Replacement Performer |
+| Ensemble | Curtis Holbrook | Replacement Performer |
+| Ensemble | Bradley Jay Madison | Replacement Performer |
+| Ensemble | Karl Wahl | Replacement Performer |
+| Ensemble | Tanya Nieves | Replacement Performer |
+| Ensemble; Chuck Cranston | Casey Miles Good | Replacement Performer |
+| Ensemble; Chuck Cranston | Matthew Morrison | Replacement Performer |
+| Ensemble; Garvin; Garvin; Willard Hewitt | Sean Dooley | Replacement Performer |
+| Ensemble; Lyle; Chuck Cranston; Ren McCormack; Willard Hewitt | Timothy Quinlan | Replacement Performer |
+| Ensemble; Rusty; Urleen; Wendy Jo | Asmeret Ghebremichael | Replacement Performer |
+| Ensemble; Swing; Ariel Moore; Rusty | Michelle Kittrell | Replacement Performer |
+| Ethel McCormack | Donna Lee Marshall | Replacement Performer |
+| Lyle; Willard Hewitt | Luther Creek | Replacement Performer |
+| Reverend Shaw Moore | Robert Boles | Replacement Performer |
+| Swing | Jason Davies | Replacement Performer |
+| Swing; Ariel Moore; Rusty; Urleen | Teresa Marie Sanchez | Replacement Performer |
+| Swing; Lyle; Travis | Andrew Hubbard | Replacement Performer |
+| Swing; Wendy Jo | Ipsita Paul | Replacement Performer |
+| Swing; Wendy Jo | Meredith Akins | Replacement Performer |
+| Willard Hewitt | Bryant Carroll | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Joseph Baker |
+| Conductor | Doug Katsaros, Lon Hoyt |
+| Dance Music Arrangements | Joseph Baker |
+| Music Director | Doug Katsaros |
+| Musical Supervisor | Doug Katsaros |
+| Orchestrations | Danny Troob |
+| Vocal Arrangements | Doug Katsaros |
 | associate conductor | Joseph Baker |
 | composer | Tom Snow |
 | composer/lyricist (additional) | Jim Steinman |
@@ -1103,6 +1708,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Andrew Goldberg |
+| Choreographer | AC Ciulla |
+| Director | Walter Bobbie |
 | assistant director | Andrew Goldberg |
 | assistant to the choreographer | Paige Hinton |
 | choreographer | AC Ciulla |
@@ -1112,6 +1720,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Bonnie McCoy, Michael Stein, Neno Russell |
+| Assistant Lighting Design | Jon Kusner |
+| Assistant Sound Design | Kai Harada |
+| Associate Costume Design | Veronica Worts |
+| Associate Lighting Design | Brian Monahan |
+| Costume Design | Toni Leslie James |
+| Hair & Wig Design | Ross Ringo |
+| Lighting Design | Ken Billington |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Tony Meola |
 | assistant costume designer | Veronica Worts |
 | assistant lighting designer | Brian Monahan |
 | assistant scenic designer | Eric Renschler |
@@ -1126,6 +1744,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Marney Andersen |
+| Associate Producer | Radio City Music Hall Productions, The John F. Kennedy Center for the Performing Arts |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Sandra Carlson |
+| Dodger Endemol Theatricals Lead Producer | Matt Olin |
+| Executive Producer | Amy Blumberg, Diana A. Brown, Dodger Management Group, Robert C Strickstein, Sally Campbell Morse, Staci Levine, Tim Hawkins |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Dodger Marketing |
+| Marketing Consultant | Margery Singer |
+| Press Associate | Amy Jacobs, Jackie Green, Susanne Tighe |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Jackie Green, Michael Hartman, Susanne Tighe |
+| Producer | Endemol Theatre Productions |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Marney Andersen |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1141,6 +1772,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Gregory Victor, J Philip Bassett |
+| Production Stage Manager | Steven Beckler |
+| Stage Manager | Dale Kaufman |
 | assistant stage manager | J Philip Bassett |
 | stage manager | Dale Kaufman |
 
@@ -1148,6 +1782,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Vince Fay |
+| Cello | Stephanie Cummins |
+| Drums | Clint de Ganon |
+| Guitar, Mandolin, Harmonica, Lap Steel Guitar | John Benthal |
+| Guitars | Bob Rose |
+| Keyboards | Doug Katsaros, Joseph Baker |
+| Percussion | Mark Sherman |
+| Reeds | Tim Ries |
+| Violin | Kenny Kosek |
 | bass | Vince Fay |
 | cello | Stephanie Cummins |
 | drums | Clint de Ganon |
@@ -1161,6 +1804,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Numbers | Eric Carmen, Jim Steinman, Kenny Loggins, Sammy Hagar |
+| Additional lyrics | Kenny Loggins |
+| Automated Light Programmer | Warren Flynn |
+| Based on the Original Screenplay | Dean Pitchford |
+| Dance Captain | Paige Hinton |
+| Lyrics | Dean Pitchford |
+| Management Associate | Robert C Strickstein, Robert Pullen, Sally Campbell Morse, Staci Levine, Tim Hawkins |
+| Music | Tom Snow |
+| Music Preparation | Miller Music Services |
+| Musical Coordinator | John Miller |
+| Photographer | Joan Marcus |
+| Production Supervisor | Steven Beckler |
+| Rehearsal Pianist | Lon Hoyt |
+| Stage Adaptation | Dean Pitchford, Walter Bobbie |
+| Synthesizer Programming | Joseph Baker |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | bookwriter | Dean Pitchford |
 | management associate | Robert C Strickstein |
 | musical coordinator | John Miller |
@@ -1212,12 +1871,9 @@ After school the next day, Ariel, Rusty, Wendy Jo, and Urleen do their homework 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

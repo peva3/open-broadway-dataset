@@ -177,6 +177,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Frontiersman; Colonel Humphrey"
+      performer: "John Stephen"
+      person_id: "58607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Knox"
+      performer: "Joseph Byron Totten"
+      person_id: "59453"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -187,6 +201,10 @@ people:
       person_id: "100841"
     - department: "direction"
       role: "director (staging)"
+      name: "Shepard Traube"
+      person_id: "99749"
+    - department: "direction"
+      role: "Staging"
       name: "Shepard Traube"
       person_id: "99749"
     - department: "design"
@@ -201,10 +219,32 @@ people:
       role: "scenic designer"
       name: "William Kellam"
       person_id: "110979"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Kellam"
+      person_id: "110979"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Ward"
+      person_id: "105819"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Moe Hack"
+      person_id: "81456"
   producers:
     - role: "producer"
       name: "Rowland Stebbins"
       person_id: "96456"
+    - role: "Producer"
+      name: "Rowland Stebbins"
+      person_id: "96456"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew: []
   orchestra: []
   replacements: []
@@ -277,6 +317,7 @@ The Patriots is a play written in a prologue and three acts by Sidney Kingsley i
 | --- | --- |
 | Opened | 1943-12-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-12-25 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -296,9 +337,11 @@ No pre-Broadway engagement recorded.
 | Butler | Paul Mosnar |
 | Captain | Matthew Ayres |
 | Colonel Humphrey | John Stephen |
+| Frontiersman; Colonel Humphrey | John Stephen |
 | George Washington | Cecil Humphreys |
 | George Washington Lafayette | Theodore Leavitt |
 | Henry Knox | Joe Byron Totten |
+| Henry Knox | Joseph Byron Totten |
 | Jacob | William C Tubbs |
 | James Madison | Ross Matthew |
 | James Monroe | John Boyd |
@@ -320,6 +363,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -330,12 +377,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Shepard Traube |
 | director (staging) | Shepard Traube |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff, Toni Ward |
+| Lighting Design | Moe Hack |
+| Scenic Design | William Kellam |
 | costume designer | Toni Ward |
 | lighting designer | Moe Hack |
 | scenic designer | William Kellam |
@@ -344,6 +395,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Rowland Stebbins, The Playwrights' Company |
 | producer | Rowland Stebbins |
 
 ## Stage Crew
@@ -356,7 +408,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Sidney Kingsley |
 
 ## Box Office
 

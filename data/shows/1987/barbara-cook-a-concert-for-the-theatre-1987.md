@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-04-02"
   opening: "1987-04-15"
   closing: "1987-04-26"
 counts:
-  previews: null
+  previews: 13
   performances: 13
   intermissions: 1
 runtime_minutes: null
@@ -77,6 +77,22 @@ people:
       role: "lighting designer"
       name: "Richard Winkler"
       person_id: "93268"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fred Miller"
+      person_id: "36557"
   producers:
     - role: "producer"
       name: "Jerry Kravat"
@@ -84,6 +100,15 @@ people:
     - role: "producer (in association with)"
       name: "Perry B Granoff"
       person_id: "88926"
+    - role: "Producer"
+      name: "Jerry Kravat"
+      person_id: "54958"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
   crew:
     - role: "stage manager"
       name: "Jane E Cooper"
@@ -91,6 +116,12 @@ people:
     - role: "production stage manager"
       name: "Martin Herzer"
       person_id: "75273"
+    - role: "Production Stage Manager"
+      name: "Martin Herzer"
+      person_id: "75273"
+    - role: "Stage Manager"
+      name: "Jane E Cooper"
+      person_id: "52546"
   orchestra: []
   replacements: []
 box_office:
@@ -145,7 +176,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -174,7 +204,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1987-04-15 |
-| Previewed from | — |
+| Previewed from | 1987-04-02 |
+| Previews | 13 |
 | Closed | 1987-04-26 |
 | Performances | 13 |
 | Intermissions | 1 |
@@ -198,6 +229,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -216,6 +251,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph G Aulisi |
+| Lighting Design | Richard Winkler |
+| Scenic Design | John Falabella |
+| Sound Design | Fred Miller |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Richard Winkler |
 | scenic designer | John Falabella |
@@ -225,6 +264,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Attisano Levine, Inc. |
+| Company Manager | Bruce Birkenhead |
+| General Manager | Leonard Soloway |
+| General Press Representative | Bill Evans &amp; Associates |
+| Producer | Emanuel Azenberg, Jerry Kravat, The Shubert Organization |
 | advertising | Inc. Attisano Levine |
 | company manager | Bruce Birkenhead |
 | general manager | Leonard Soloway |
@@ -236,6 +280,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Martin Herzer |
+| Stage Manager | Jane E Cooper |
 | production stage manager | Martin Herzer |
 | stage manager | Jane E Cooper |
 
@@ -247,6 +293,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conducted | Wally Harper |
+| Featured Songs | Arthur Schwartz, Ben Bernie, Doris Tauber, Harold Arlen, Harry Nilsson, Irving Berlin, Janis Ian, Jerry Bock, Ken Casey, Laura Nyro, Leonard Bernstein, Maceo Pinkard, Melissa Manchester, Michael Leonard, Noel Coward, Paul Zakrzewski, Richard Rodgers, Rupert Holmes, Stephen Sondheim, Walter Donaldson, William Tracy |
+| Featured Songs with Lyrics | Adolph Green, Betty Comden, Carole Bayer Sager, Gus Kahn, Herbert Martin, Howard Dietz, Johnny Mercer, Lorenz Hart, Oscar Hammerstein II, Sheldon Harnick |
+| Lyrics for original songs | David Zippel |
+| Music Arrangements | Wally Harper |
+| Original songs composed | Wally Harper |
+| Produced in association with | Perry B Granoff |
+| Technical Supervisor | Theatrical Services, Inc. |
 | music contractor | John Beal |
 | technical supervisor | Inc. Theatrical Services |
 
@@ -281,7 +335,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

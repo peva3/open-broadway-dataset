@@ -177,6 +177,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Policeman; Third Porter"
+      performer: "Fred Baker"
+      person_id: "36298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georges, a page at the Hotel Paradiso"
+      performer: "James Bernard"
+      person_id: "pbp-jamesbernard"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martina barrister"
+      performer: "Douglas Byng"
+      person_id: "25640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maxime, Cot's nephew"
+      performer: "Carleton Carpenter"
+      person_id: "14452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tabua professor"
+      performer: "James Coco"
+      person_id: "51342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cotan architect"
+      performer: "John Emery"
+      person_id: "57390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Porter; Policeman"
+      performer: "Roy Johnson"
+      person_id: "96556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bonifacea builder"
+      performer: "Bert Lahr"
+      person_id: "9880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcelle, the wife of Cot"
+      performer: "Angela Lansbury"
+      person_id: "4963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Porter; Policeman"
+      performer: "Neil Laurence"
+      person_id: "84139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victoire, the maid"
+      performer: "Sondra Lee"
+      person_id: "100513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angelique, the wife of Boniface"
+      performer: "Vera Pearce"
+      person_id: "106921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anniello, Manager of Hotel Paradiso"
+      performer: "Ronald Radd"
+      person_id: "95796"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -189,8 +280,20 @@ people:
       role: "director"
       name: "Peter Glenville"
       person_id: "89174"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Glenville"
+      person_id: "89174"
     - department: "design"
       role: "costume designer"
+      name: "Osbert Lancaster"
+      person_id: "86191"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Osbert Lancaster"
+      person_id: "86191"
+    - department: "design"
+      role: "Costume Design"
       name: "Osbert Lancaster"
       person_id: "86191"
   producers:
@@ -203,6 +306,24 @@ people:
     - role: "associate producer"
       name: "Will Lester Productions"
       person_id: "109997"
+    - role: "Producer"
+      name: "Richard Meyers"
+      person_id: "92984"
+    - role: "Producer"
+      name: "Julius Fleischmann"
+      person_id: "61341"
+    - role: "Producer"
+      name: "Charles Bowden"
+      person_id: "15994"
+    - role: "Producer"
+      name: "Richard Barr"
+      person_id: "92496"
+    - role: "Producer"
+      name: "H. Ridgely Bullock"
+      person_id: "pbp-hridgelybullock"
+    - role: "Associate Producer"
+      name: "Will Lester Productions"
+      person_id: "109997"
   crew:
     - role: "production stage manager"
       name: "Edmund Baylies"
@@ -211,6 +332,15 @@ people:
       name: "Fred Baker"
       person_id: "36298"
     - role: "assistant stage manager"
+      name: "Neil Laurence"
+      person_id: "84139"
+    - role: "Production Stage Manager"
+      name: "Edmund Baylies"
+      person_id: "27278"
+    - role: "Stage Manager"
+      name: "Fred Baker"
+      person_id: "36298"
+    - role: "Assistant Stage Manager"
       name: "Neil Laurence"
       person_id: "84139"
   orchestra: []
@@ -284,6 +414,7 @@ Alec Guinness reprised the role he had played in the London West End theatre pro
 | --- | --- |
 | Opened | 1957-04-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-07-13 |
 | Performances | 108 |
 | Intermissions | 0 |
@@ -302,23 +433,36 @@ No pre-Broadway engagement recorded.
 | A Duke | Horace Cooper |
 | A Lady | Lucille Benson |
 | Angelique | Vera Pearce |
+| Angelique, the wife of Boniface | Vera Pearce |
 | Anniello | Ronald Radd |
+| Anniello, Manager of Hotel Paradiso | Ronald Radd |
 | Boniface | Bert Lahr |
+| Bonifacea builder | Bert Lahr |
 | Cot | John Emery |
+| Cotan architect | John Emery |
+| First Porter; Policeman | Neil Laurence |
+| Fourth Porter; Policeman | Roy Johnson |
 | Georges | "i" James Bernard |
+| Georges, a page at the Hotel Paradiso | James Bernard |
 | Marcelle | Angela Lansbury |
+| Marcelle, the wife of Cot | Angela Lansbury |
 | Marguerite | Nancy Devlin |
 | Martin | Douglas Byng |
+| Martina barrister | Douglas Byng |
 | Maxime | Carleton Carpenter |
+| Maxime, Cot's nephew | Carleton Carpenter |
 | Paquerette | Patricia Fay |
 | Pervenche | Helen Quarrier |
 | Police Inspector Boucard | George Tyne |
 | Policeman | Neil Laurence |
 | Policeman | Roy Johnson |
+| Policeman; Third Porter | Fred Baker |
 | Second Porter | Mark Lang |
 | Tabu | James Coco |
+| Tabua professor | James Coco |
 | Third Porter | Fred Baker |
 | Victoire | Sondra Lee |
+| Victoire, the maid | Sondra Lee |
 | Violette | Joan Ellen Caine |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -326,6 +470,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -337,18 +485,27 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Glenville |
 | director | Peter Glenville |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Osbert Lancaster |
+| Scenic Design | Osbert Lancaster |
 | costume designer | Osbert Lancaster |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Associate Producer | Will Lester Productions |
+| General Manager | Charles Mooney, Edward A Blatt |
+| Press Assistant | Howard Atlee |
+| Press Representative | Marian Byram, Phyllis Perlman |
+| Producer | Charles Bowden, H. Ridgely Bullock, Julius Fleischmann, Richard Barr, Richard Meyers |
 | advertising | Fred Golden |
 | associate producer | Will Lester Productions |
 | general manager | Charles Mooney |
@@ -361,6 +518,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Neil Laurence |
+| Production Stage Manager | Edmund Baylies |
+| Stage Manager | Fred Baker |
 | assistant stage manager | Neil Laurence |
 | production stage manager | Edmund Baylies |
 | stage manager | Fred Baker |
@@ -373,6 +533,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Peter Glenville |
+| Music Arrangements | Lester Lanin |
+| Produced arrangement with | H.M. Tennent, Ltd., Hardy Smith |
+| Writer | Georges Feydeau, Maurice Desvallierès |
 | playwright | Maurice Desvallierès |
 
 ## Box Office

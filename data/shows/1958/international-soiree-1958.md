@@ -44,15 +44,32 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Patachou"
+      person_id: "pbp-patachou"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Jo Basile"
+      person_id: "55753"
   producers:
     - role: "producer"
       name: "Arthur Lesser"
       person_id: "7143"
-  crew: []
+    - role: "Producer"
+      name: "Arthur Lesser"
+      person_id: "7143"
+  crew:
+    - role: "Stage Manager"
+      name: "Milton Stern"
+      person_id: "80149"
   orchestra: []
   replacements: []
 box_office:
@@ -91,7 +108,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -117,6 +133,7 @@ sources:
 | --- | --- |
 | Opened | 1958-03-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-03-29 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -134,6 +151,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Performer | Hiram Sherman |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Patachou |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -141,9 +159,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Conductor | Jo Basile |
 
 ## Direction and Choreography
 
@@ -157,11 +181,16 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Herman Light |
+| General Press Representative | Irvin Dorfman, Jane Randall, Nat N Dorfman |
+| Producer | Arthur Lesser |
 | producer | Arthur Lesser |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Milton Stern |
 
 ## Orchestra
 
@@ -169,7 +198,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| English Commentary | Arthur Lesser |
 
 ## Box Office
 
@@ -192,7 +223,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

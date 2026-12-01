@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-12-04"
   opening: "1974-12-05"
   closing: "1975-01-12"
 counts:
-  previews: null
+  previews: 2
   performances: 45
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1974-12-05"
       end: "1975-01-12"
@@ -142,12 +142,64 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Cool; James; Jenks; Martin; Max Harkaway; Mr. Solomon Isaacs"
+      performer: "Stephen Gordon"
+      person_id: "101279"
+      covers: null
+      start: null
+      end: null
+    - character: "Grace Harkaway"
+      performer: "Marion Lines"
+      person_id: "74122"
+      covers: null
+      start: null
+      end: null
+    - character: "Mark Meddle"
+      performer: "Douglas Anderson"
+      person_id: "25626"
+      covers: null
+      start: null
+      end: null
+    - character: "Dazzle"
+      performer: "Andy Mulligan"
+      person_id: "4892"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Gay Spanker"
+      performer: "Sue Nicholls"
+      person_id: "101940"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Courtly"
+      performer: "Tom Owen"
+      person_id: "105546"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Harcourt Courtly"
+      performer: "Anthony Pedley"
+      person_id: "6236"
+      covers: null
+      start: null
+      end: null
+    - character: "Martin; Mr. Adolphus Spanker"
+      performer: "Leon Sinden"
+      person_id: "66275"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Ronald Eyre"
+      person_id: "95751"
+    - department: "direction"
+      role: "Director"
       name: "Ronald Eyre"
       person_id: "95751"
     - department: "design"
@@ -162,6 +214,22 @@ people:
       role: "lighting designer"
       name: "Robert Ornbo"
       person_id: "94623"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alan Tagg"
+      person_id: "1944"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Walker"
+      person_id: "22395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Stennett"
+      person_id: "pbp-michaelstennett"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Ornbo"
+      person_id: "94623"
   producers:
     - role: "producer (by arrangement with)"
       name: "Eddie Kulukundis"
@@ -169,11 +237,26 @@ people:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Eddie Kulukundis"
+      person_id: "26769"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
   crew:
     - role: "production stage manager"
       name: "John Wallbank"
       person_id: "58775"
     - role: "stage manager"
+      name: "Michael Cass Jones"
+      person_id: "78526"
+    - role: "Production Stage Manager"
+      name: "John Wallbank"
+      person_id: "58775"
+    - role: "Stage Manager"
       name: "Michael Cass Jones"
       person_id: "78526"
   orchestra: []
@@ -237,11 +320,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -266,7 +346,7 @@ sources:
 
 # London Assurance
 
-*Revival play · opened 05 December 1974 at the Palace Theatre (Broadway), New York*
+*Revival play · opened 05 December 1974 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -277,12 +357,13 @@ London Assurance (originally titled Out of Town) is a five-act comedy co-authore
 | Field | Value |
 | --- | --- |
 | Opened | 1974-12-05 |
-| Previewed from | — |
+| Previewed from | 1974-12-04 |
+| Previews | 2 |
 | Closed | 1975-01-12 |
 | Performances | 45 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -314,7 +395,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charles Courtly | Tom Owen | Understudy/Swing |
+| Cool; James; Jenks; Martin; Max Harkaway; Mr. Solomon Isaacs | Stephen Gordon | Understudy/Swing |
+| Dazzle | Andy Mulligan | Understudy/Swing |
+| Grace Harkaway | Marion Lines | Understudy/Swing |
+| Lady Gay Spanker | Sue Nicholls | Understudy/Swing |
+| Mark Meddle | Douglas Anderson | Understudy/Swing |
+| Martin; Mr. Adolphus Spanker | Leon Sinden | Understudy/Swing |
+| Sir Harcourt Courtly | Anthony Pedley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -324,12 +418,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ronald Eyre |
 | director | Ronald Eyre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Walker, Michael Stennett |
+| Lighting Design | Robert Ornbo |
+| Scenic Design | Alan Tagg |
 | costume designer | David Walker |
 | lighting designer | Robert Ornbo |
 | scenic designer | Alan Tagg |
@@ -338,6 +436,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Nelle Nugent |
+| Press | Anne Obert Weinberg |
+| Press Representative | Ellen Levene, Marilynn LeVine, Michael Alpert Public Relations, Warren Knowlton |
+| Producer | Eddie Kulukundis, James M Nederlander, Roger L Stevens |
 | general manager | Nelle Nugent |
 | press representative | Anne Obert Weinberg |
 | producer | Roger L Stevens |
@@ -347,6 +449,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Wallbank |
+| Stage Manager | Michael Cass Jones |
 | production stage manager | John Wallbank |
 | stage manager | Michael Cass Jones |
 
@@ -358,6 +462,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Ronald Eyre |
+| Produced by Arrangement with | Eddie Kulukundis, The Royal Shakespeare Company |
+| Writer | Dion Boucicault |
 | playwright | Dion Boucicault |
 
 ## Box Office
@@ -393,14 +500,12 @@ Max prevents the duel and Grace insists on going through with the marriage to Si
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

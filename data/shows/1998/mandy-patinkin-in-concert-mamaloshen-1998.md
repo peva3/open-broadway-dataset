@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1998-10-13"
-  closing: null
+  closing: "1998-11-07"
 counts:
   previews: null
   performances: 28
@@ -22,7 +22,7 @@ venues:
     - name: "Belasco Theatre"
       city: "New York"
       start: "1998-10-13"
-      end: null
+      end: "1998-11-07"
       note: null
   pre_broadway:
     flagged: false
@@ -45,6 +45,10 @@ people:
       role: "music arranger"
       name: "Eric Stern"
       person_id: "31258"
+    - department: "direction"
+      role: "Production Director/Lighting Design"
+      name: "Eric Cornwell"
+      person_id: "31135"
     - department: "design"
       role: "lighting designer"
       name: "Eric Cornwell"
@@ -53,10 +57,21 @@ people:
       role: "sound designer"
       name: "Otts Munderloh"
       person_id: "86389"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Endemol Theatre Productions"
+      person_id: "pbp-endemoltheatreproductions"
   crew: []
   orchestra:
     - instrument: "piano"
@@ -64,6 +79,22 @@ people:
       person_id: "65415"
       chair: null
     - instrument: "violin"
+      performer: "Saeka Matsuyama"
+      person_id: "97806"
+      chair: null
+    - instrument: "Piano"
+      performer: "Paul Ford"
+      person_id: "87607"
+      chair: null
+    - instrument: "Piano"
+      performer: "Lawrence Yurman"
+      person_id: "65415"
+      chair: null
+    - instrument: "Piano"
+      performer: "Eric Stern"
+      person_id: "31258"
+      chair: null
+    - instrument: "Violin"
       performer: "Saeka Matsuyama"
       person_id: "97806"
       chair: null
@@ -120,7 +151,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
@@ -151,12 +181,13 @@ sources:
 | --- | --- |
 | Opened | 1998-10-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1998-11-07 |
 | Performances | 28 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -174,6 +205,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -182,12 +217,16 @@ No understudies, standbys or swings recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Director/Lighting Design | Eric Cornwell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Eric Renschler |
+| Sound Design | Otts Munderloh |
 | lighting designer | Eric Cornwell |
 | sound designer | Otts Munderloh |
 
@@ -195,6 +234,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Staci Levine |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Margery Singer |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Susanne Tighe |
+| Producer | Endemol Theatre Productions |
 | advertising | Inc. Serino Coyne |
 | company manager | Staci Levine |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -209,6 +254,8 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Piano | Eric Stern, Lawrence Yurman, Paul Ford |
+| Violin | Saeka Matsuyama |
 | piano | Lawrence Yurman |
 | violin | Saeka Matsuyama |
 
@@ -216,6 +263,8 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Management | Dodger Management Group |
+| Musical Arrangements | Eric Stern, Paul Ford |
 | scenic consultant | Eric Renschler |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -250,7 +299,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.

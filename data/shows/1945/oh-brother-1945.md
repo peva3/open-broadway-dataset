@@ -114,6 +114,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Amelia Broadwell"
+      performer: "Catherine Calhoun Doucet"
+      person_id: "15327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Craddock"
+      performer: "F Hugh Herbert"
+      person_id: "33206"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,12 +136,26 @@ people:
       role: "director"
       name: "Bretaigne Windust"
       person_id: "12773"
+    - department: "direction"
+      role: "Director"
+      name: "Bretaigne Windust"
+      person_id: "12773"
     - department: "design"
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
   producers:
     - role: "producer"
+      name: "Peter Warren"
+      person_id: "89466"
+    - role: "Producer"
+      name: "Maximilian Becker"
+      person_id: "pbp-maximilianbecker"
+    - role: "Producer"
       name: "Peter Warren"
       person_id: "89466"
   crew: []
@@ -195,6 +223,7 @@ sources:
 | --- | --- |
 | Opened | 1945-06-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-07-07 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -211,7 +240,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Allen Kilmer | Don Gibson |
+| Amelia Broadwell | Catherine Calhoun Doucet |
 | Amelia Broadwell | Catherine Doucet |
+| Charles Craddock | F Hugh Herbert |
 | Charles Craddock | Hugh Herbert |
 | Connie Rowland | Jutta Wolfe |
 | Ethel Shores | Eva Condon |
@@ -229,6 +260,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -237,18 +272,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bretaigne Windust |
 | director | Bretaigne Windust |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Samuel Leve |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Maximilian Becker, Peter Warren |
 | producer | Peter Warren |
 
 ## Stage Crew
@@ -263,6 +301,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jacques Deval |
 | playwright | Jacques Deval |
 
 ## Box Office

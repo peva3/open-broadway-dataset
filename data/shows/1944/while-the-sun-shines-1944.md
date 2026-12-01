@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1944-09-19"
       end: "1944-10-21"
@@ -87,12 +87,23 @@ people:
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Edward Gilbert"
       person_id: "27913"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
   producers:
     - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
   crew: []
@@ -155,7 +166,7 @@ sources:
 
 # While the Sun Shines
 
-*Original play · opened 19 September 1944 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 19 September 1944 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -167,11 +178,12 @@ While the Sun Shines is a comedy play by the British writer Terence Rattigan whi
 | --- | --- |
 | Opened | 1944-09-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-10-21 |
 | Performances | 39 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -196,6 +208,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -204,18 +220,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Edward Gilbert |
 | scenic designer | Edward Gilbert |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Max Gordon |
 | producer | Max Gordon |
 
 ## Stage Crew
@@ -230,6 +249,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Terence Rattigan |
 | playwright | Terence Rattigan |
 
 ## Box Office

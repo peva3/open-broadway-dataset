@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-11-26"
   opening: "2004-12-16"
   closing: "2005-01-23"
 counts:
-  previews: null
+  previews: 23
   performances: 45
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "2004-12-16"
       end: "2005-01-23"
@@ -170,7 +170,62 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Errand Boy"
+      performer: "P J Verhoest"
+      person_id: "86468"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Malaprop"
+      performer: "Barbara Caruso"
+      person_id: "8168"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Jack Absolute; Errand Boy; Footman"
+      performer: "David Furr"
+      person_id: "21748"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Anthony Absolute; Sir Lucius O'Trigger; Thomas"
+      performer: "Malcolm Ingram"
+      person_id: "71767"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Lucius O'Trigger"
+      performer: "David Manis"
+      person_id: "22029"
+      covers: null
+      start: null
+      end: null
+    - character: "Errand Boy; Footman; Julia; Lucy"
+      performer: "Laura Odeh"
+      person_id: "64986"
+      covers: null
+      start: null
+      end: null
+    - character: "Bob Acres; David; Fag"
+      performer: "Jim Stanek"
+      person_id: "55562"
+      covers: null
+      start: null
+      end: null
+    - character: "Fag; Faulkland"
+      performer: "David Christopher Wells"
+      person_id: "21617"
+      covers: null
+      start: null
+      end: null
+    - character: "Footman; Lucy; Lydia Lanquish"
+      performer: "Sarah Zimmerman"
+      person_id: "98828"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -198,6 +253,34 @@ people:
       role: "choreographer"
       name: "Seán Curran"
       person_id: "99396"
+    - department: "direction"
+      role: "Director"
+      name: "Mark Lamos"
+      person_id: "74697"
+    - department: "direction"
+      role: "Choreography"
+      name: "Seán Curran"
+      person_id: "99396"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Evan Cabnet"
+      person_id: "32698"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Andrew Flatt"
+      person_id: "4698"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "assistant costume designer"
       name: "Anne Kenney"
@@ -238,7 +321,49 @@ people:
       role: "sound designer"
       name: "Scott Stauffer"
       person_id: "99066"
-  producers: []
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Stauffer"
+      person_id: "99066"
+    - department: "design"
+      role: "Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Mick Smith"
+      person_id: "79474"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Josh Bender Dubiel"
+      person_id: "60286"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Anne Kenney"
+      person_id: "5848"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Chris Akins"
+      person_id: "17668"
+  producers:
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "assistant stage manager"
       name: "Claudia Lynch"
@@ -249,7 +374,47 @@ people:
     - role: "stage manager"
       name: "Michael McGoff"
       person_id: "78968"
-  orchestra: []
+    - role: "LCT Associate Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Stage Manager"
+      name: "Michael McGoff"
+      person_id: "78968"
+    - role: "Assistant Stage Manager"
+      name: "Claudia Lynch"
+      person_id: "18849"
+  orchestra:
+    - instrument: "Cello"
+      performer: "Richard Locker"
+      person_id: "pbp-richardlocker"
+      chair: null
+    - instrument: "Flute"
+      performer: "Brian Miller"
+      person_id: "12914"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Theresa MacDonnell"
+      person_id: "104246"
+      chair: null
+    - instrument: "Harpsichord"
+      performer: "Joe Thaikin"
+      person_id: "pbp-joethaikin"
+      chair: null
+    - instrument: "Oboe"
+      performer: "Lynne Cohen"
+      person_id: "70493"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Wayne duMaine"
+      person_id: "109633"
+      chair: null
+    - instrument: "Violin"
+      performer: "Belinda Whitney"
+      person_id: "9025"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -354,12 +519,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -385,7 +546,7 @@ sources:
 
 # The Rivals
 
-*Revival play · opened 16 December 2004 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 16 December 2004 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -398,12 +559,13 @@ The play was not well received at its premiere and was taken off after a single 
 | Field | Value |
 | --- | --- |
 | Opened | 2004-12-16 |
-| Previewed from | — |
+| Previewed from | 2004-11-26 |
+| Previews | 23 |
 | Closed | 2005-01-23 |
 | Performances | 45 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -418,6 +580,7 @@ No pre-Broadway engagement recorded.
 | Boy | P J Verhoest |
 | Captain Jack Absolute | Matt Letscher |
 | David | David Manis |
+| Errand Boy | P J Verhoest |
 | Fag | James Urbaniak |
 | Faulkland | Jim True Frost |
 | Footman | David Christopher Wells |
@@ -439,7 +602,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bob Acres; David; Fag | Jim Stanek | Understudy/Swing |
+| Captain Jack Absolute; Errand Boy; Footman | David Furr | Understudy/Swing |
+| Errand Boy; Footman; Julia; Lucy | Laura Odeh | Understudy/Swing |
+| Fag; Faulkland | David Christopher Wells | Understudy/Swing |
+| Footman; Lucy; Lydia Lanquish | Sarah Zimmerman | Understudy/Swing |
+| Mrs. Malaprop | Barbara Caruso | Understudy/Swing |
+| Sir Anthony Absolute; Sir Lucius O'Trigger; Thomas | Malcolm Ingram | Understudy/Swing |
+| Sir Lucius O'Trigger | David Manis | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -449,6 +625,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Evan Cabnet |
+| Choreography | Seán Curran |
+| Director | Mark Lamos |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Andrew Flatt |
 | assistant director | Evan Cabnet |
 | choreographer | Seán Curran |
 | director | Mark Lamos |
@@ -460,6 +643,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Anne Kenney |
+| Assistant Lighting Design | Chris Akins |
+| Associate Lighting Design | Mick Smith |
+| Associate Sound Design | Josh Bender Dubiel |
+| Costume Design | Jess Goldstein |
+| Lighting Design | Peter Kaczorowski |
+| Make-up Design | Angelina Avallone |
+| Sound Design | Scott Stauffer |
+| Wig Design | Charles G LaPointe |
 | assistant costume designer | Anne Kenney |
 | assistant lighting designer | Chris Akins |
 | associate lighting designer | Mick Smith |
@@ -475,6 +667,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Josh Lowenthal |
+| Company Manager | Matthew Markoff |
+| LCT Assistant General Manager | Melanie Weinraub |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| Producer | Lincoln Center Theater |
 | associate company manager | Josh Lowenthal |
 | company manager | Matthew Markoff |
 | lct general manager | Adam Siegel |
@@ -484,18 +684,43 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Claudia Lynch |
+| LCT Associate Production Manager | Paul Smithyman |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Michael McGoff |
 | assistant stage manager | Claudia Lynch |
 | lct production manager | Jeff Hamlin |
 | stage manager | Michael McGoff |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Cello | Richard Locker |
+| Flute | Brian Miller |
+| French Horn | Theresa MacDonnell |
+| Harpsichord | Joe Thaikin |
+| Oboe | Lynne Cohen |
+| Trumpet | Wayne duMaine |
+| Violin | Belinda Whitney |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Design | Yoshinori Tanokura |
+| Associate Set Design | Eric Renschler |
+| Contractor | John Miller |
+| Dance Captain | Sarah Zimmerman |
+| Dialect Coach | Elizabeth Smith |
+| LCT Dramaturg | Anne Cattaneo |
+| Music Arrangements | Robert Waldman |
+| Original Music | Robert Waldman |
+| Period Movement Coach | Thomas Baird |
+| Photographer | Joan Marcus |
+| Production Staff | Peter Jay Sharp |
+| Set Design | John Lee Beatty |
+| Writer | Richard Brinsley Sheridan |
 | dance captain | Sarah Zimmerman |
 | dialect coach | Elizabeth A Smith |
 | lct dramaturg | Anne Cattaneo |
@@ -549,13 +774,8 @@ David informs Mrs Malaprop, Lydia, Julia and Sir Anthony of the duel and they al
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

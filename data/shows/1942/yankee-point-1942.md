@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Coast Guard"
+      performer: "John Forsythe"
+      person_id: "90519"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,12 +129,26 @@ people:
       role: "director"
       name: "John Cromwell"
       person_id: "57187"
+    - department: "direction"
+      role: "Director"
+      name: "John Cromwell"
+      person_id: "57187"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "Marie Louise Elkins"
+      person_id: "73579"
+    - role: "Producer"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "Producer"
       name: "Marie Louise Elkins"
       person_id: "73579"
   crew: []
@@ -195,6 +216,7 @@ sources:
 | --- | --- |
 | Opened | 1942-11-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-12-12 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -213,6 +235,7 @@ No pre-Broadway engagement recorded.
 | Bob Adams | John Cromwell |
 | Captain Trueman | Donald McClelland |
 | Coast Guard | John Forsythe |
+| Coast Guard | John Forsythe |
 | Doctor Nickerson | James Todd |
 | George Fitch | Richard Rudi |
 | Jeremy Adams | Dorothy Gilchrist |
@@ -229,6 +252,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -237,18 +264,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Cromwell |
 | director | John Cromwell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Edward Choate, Marie Louise Elkins |
 | producer | Marie Louise Elkins |
 
 ## Stage Crew
@@ -263,6 +293,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Gladys Hurlbut |
 | playwright | Gladys Hurlbut |
 
 ## Box Office

@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-03-01"
   opening: "2008-04-03"
   closing: "2010-08-22"
 counts:
   previews: null
-  performances: 0
+  performances: 996
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "2008-04-03"
       end: "2010-08-22"
@@ -310,7 +310,356 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Laura Marie Duncan"
+      person_id: "64966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laura Osnes"
+      person_id: "64988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William Michals"
+      person_id: "111181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Pittsinger"
+      person_id: "pbp-davidpittsinger"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrew Samonsky"
+      person_id: "4792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eric Anderson"
+      person_id: "31100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ngana"
+      performer: "Laurissa Romain"
+      person_id: "pbp-laurissaromain"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Murphy Guyer"
+      person_id: "83012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christian Delcroix"
+      person_id: "17815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matt Caplan"
+      person_id: "76557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ensign Cora MacRae"
+      performer: "Becca Ayers"
+      person_id: "8961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Seabee Morton Wise"
+      performer: "Genson Blimline"
+      person_id: "38163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Petty Officer Hamilton Steves"
+      performer: "Charlie Brady"
+      person_id: "17200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Radio Operator Bob McCaffrey"
+      performer: "Matt Caplan"
+      person_id: "76557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sailor Kenneth Johnson"
+      performer: "Christian Carter"
+      person_id: "17809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Henry"
+      performer: "Helmar Augustus Cooper"
+      person_id: "45861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Seabee Johnny Noonan"
+      performer: "Jeremy Davis"
+      person_id: "54724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ensign Connie Walewska"
+      performer: "Margot de+la+Barre"
+      person_id: "72900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Seaman Tom O'Brien"
+      performer: "Mike Evariste"
+      person_id: "79589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ensign Janet MacGregor"
+      performer: "Laura Griffith"
+      person_id: "64916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lt. Genevieve Marshall"
+      performer: "Lisa Howard"
+      person_id: "67996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bloody Mary's Assistant; Ensemble"
+      performer: "MaryAnn Hu"
+      person_id: "76367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Seaman Thomas Hassinger"
+      performer: "Zachary James"
+      person_id: "112475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Seabee Billy Whitmore"
+      performer: "Robert Lenzi"
+      person_id: "94408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ensign Sue Yaeger"
+      performer: "Garrett Long"
+      person_id: "37633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Seabee Richard West"
+      performer: "Nick Mayo"
+      person_id: "84690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lt. Buzz Adams"
+      performer: "George Merrick"
+      person_id: "39129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bloody Mary's Assistant; Ensemble"
+      performer: "Kimber Monroe"
+      person_id: "63834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bloody Mary's Assistant; Ensemble"
+      performer: "Emily Morales"
+      person_id: "30753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lieutenant Eustis Carmichael"
+      performer: "Andrew Samonsky"
+      person_id: "4792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Seaman James Hayes"
+      performer: "Jerold E Solomon"
+      person_id: "54776"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Ensign Dinah Murphy; Liat"
+      performer: "Wendi Bergamini"
+      person_id: "109679"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Radio Operator Bob McCaffrey; Yeoman Herbert Quale"
+      performer: "Grady McLeod Bowman"
+      person_id: "41753"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Darius Nichols"
+      person_id: "21279"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Radio Operator Bob McCaffrey; Yeoman Herbert Quale"
+      performer: "George Psomas"
+      person_id: "39264"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensign Nellie Forbush"
+      performer: "Laura Marie Duncan"
+      person_id: "64966"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensign Nellie Forbush"
+      performer: "Garrett Long"
+      person_id: "37633"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerome; Ngana"
+      performer: "Kimber Monroe"
+      person_id: "63834"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry"
+      performer: "Christian Carter"
+      person_id: "17809"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry"
+      performer: "Mike Evariste"
+      person_id: "79589"
+      covers: null
+      start: null
+      end: null
+    - character: "Bloody Mary"
+      performer: "MaryAnn Hu"
+      person_id: "76367"
+      covers: null
+      start: null
+      end: null
+    - character: "Bloody Mary"
+      performer: "Lisa Howard"
+      person_id: "67996"
+      covers: null
+      start: null
+      end: null
+    - character: "Liat"
+      performer: "Emily Morales"
+      person_id: "30753"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain George Brackett; Luther Billis"
+      performer: "Victor W Hawks"
+      person_id: "107261"
+      covers: null
+      start: null
+      end: null
+    - character: "Lieutenant Eustis Carmichael; Lt. Buzz Adams; Luther Billis"
+      performer: "Nick Mayo"
+      person_id: "84690"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain George Brackett; Stewpot"
+      performer: "Genson Blimline"
+      person_id: "38163"
+      covers: null
+      start: null
+      end: null
+    - character: "Stewpot"
+      performer: "Jeremy Davis"
+      person_id: "54724"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Joseph Cable"
+      performer: "Robert Lenzi"
+      person_id: "94408"
+      covers: null
+      start: null
+      end: null
+    - character: "Cmdr. William Harbison; Lt. Joseph Cable"
+      performer: "Andrew Samonsky"
+      person_id: "4792"
+      covers: null
+      start: null
+      end: null
+    - character: "Professor"
+      performer: "Matt Caplan"
+      person_id: "76557"
+      covers: null
+      start: null
+      end: null
+    - character: "Cmdr. William Harbison; Professor"
+      performer: "George Merrick"
+      person_id: "39129"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensign Dinah Murphy"
+      performer: "Laura Griffith"
+      person_id: "64916"
+      covers: null
+      start: null
+      end: null
+    - character: "Lieutenant Eustis Carmichael; Lt. Buzz Adams"
+      performer: "Charlie Brady"
+      person_id: "17200"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -338,6 +687,38 @@ people:
       role: "dance and incidental music arranger"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Conductor"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Fred Lassen"
+      person_id: "36510"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Charles duChateau"
+      person_id: "17185"
+    - department: "music"
+      role: "Conductor"
+      name: "Fred Lassen"
+      person_id: "36510"
+    - department: "music"
+      role: "Conductor"
+      name: "James Moore"
+      person_id: "51931"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Dance and Incidental Music Arrangements"
+      name: "Trude Rittman"
+      person_id: "106238"
     - department: "direction"
       role: "director"
       name: "Bartlett Sher"
@@ -362,6 +743,42 @@ people:
       role: "assistant director"
       name: "Sarna Lapine"
       person_id: "98842"
+    - department: "direction"
+      role: "Original Stage Production Director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Director"
+      name: "Bartlett Sher"
+      person_id: "8630"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Christopher Gattelli"
+      person_id: "18077"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Joe Langworth"
+      person_id: "56375"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Sarna Lapine"
+      person_id: "98842"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "assistant sound designer"
       name: "Bridget O'Connor"
@@ -410,11 +827,76 @@ people:
       role: "hair and wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Lawrence S King"
+      person_id: "65379"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Holly Cain"
+      person_id: "47139"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Court Watson"
+      person_id: "19887"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Bridget O'Connor"
+      person_id: "12989"
   producers:
     - role: "producer (in association with)"
       name: "Bob Boyett"
       person_id: "11941"
     - role: "lct musical theatre associate producer"
+      name: "Ira Weitzman"
+      person_id: "48377"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "LCT Musical Theater Associate Producer"
       name: "Ira Weitzman"
       person_id: "48377"
   crew:
@@ -430,6 +912,27 @@ people:
     - role: "production stage manager"
       name: "Rolt Smith"
       person_id: "95559"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Associate Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "Production Stage Manager"
+      name: "Michael Brunner"
+      person_id: "78496"
+    - role: "Assistant Stage Manager"
+      name: "David Sugarman"
+      person_id: "22327"
+    - role: "Assistant Stage Manager"
+      name: "Samantha Greene"
+      person_id: "pbp-samanthagreene"
+    - role: "Production Stage Manager"
+      name: "Rolt Smith"
+      person_id: "95559"
+    - role: "Assistant Stage Manager"
+      name: "Dana Williams"
+      person_id: "20823"
   orchestra:
     - instrument: "drums/percussion"
       performer: "Bill Lanham"
@@ -487,7 +990,283 @@ people:
       performer: "Todd Palmer"
       person_id: "105245"
       chair: null
-  replacements: []
+    - instrument: "Cello"
+      performer: "Charles duChateau"
+      person_id: "17185"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Belinda Whitney"
+      person_id: "9025"
+      chair: null
+    - instrument: "Violin"
+      performer: "Belinda Whitney"
+      person_id: "9025"
+      chair: null
+    - instrument: "Bass"
+      performer: "Lisa Stokes Chin"
+      person_id: "68059"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Damian Primis"
+      person_id: "20579"
+      chair: null
+    - instrument: "Cello"
+      performer: "Peter Sachon"
+      person_id: "89408"
+      chair: null
+    - instrument: "Cello"
+      performer: "Caryl Paisner"
+      person_id: "15221"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Shari Hoffman"
+      person_id: "pbp-sharihoffman"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Todd Palmer"
+      person_id: "105245"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Bill Lanham"
+      person_id: "11183"
+      chair: null
+    - instrument: "Flute/Piccolo"
+      performer: "Liz Mann"
+      person_id: "68134"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Shelagh Abate"
+      person_id: "pbp-shelaghabate"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Robert Carlisle"
+      person_id: "pbp-robertcarlisle"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Chris Komer"
+      person_id: "17728"
+      chair: null
+    - instrument: "Harp"
+      performer: "Grace Paradise"
+      person_id: "41657"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Matt Dine"
+      person_id: "pbp-mattdine"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mike Boschen"
+      person_id: "79572"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mark Patterson"
+      person_id: "74757"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Wayne duMaine"
+      person_id: "109633"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Gareth Flowers"
+      person_id: "37591"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "Tuba"
+      performer: "Marcus Rojas"
+      person_id: "72234"
+      chair: null
+    - instrument: "Viola"
+      performer: "David Blinn"
+      person_id: "21553"
+      chair: null
+    - instrument: "Viola"
+      performer: "David Creswell"
+      person_id: "21644"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rena Isbin"
+      person_id: "pbp-renaisbin"
+      chair: null
+    - instrument: "Violin"
+      performer: "Karl Kawahara"
+      person_id: "61900"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katherine Livolsi-Landau"
+      person_id: "pbp-katherinelivolsilandau"
+      chair: null
+    - instrument: "Violin"
+      performer: "Lisa Matricardi"
+      person_id: "pbp-lisamatricardi"
+      chair: null
+    - instrument: "Violin"
+      performer: "Michael Nicholas"
+      person_id: "79013"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jim Tsao"
+      person_id: "pbp-jimtsao"
+      chair: null
+    - instrument: "Violin"
+      performer: "Antoine Silverman"
+      person_id: "6293"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Daniel Grabois"
+      person_id: "pbp-danielgrabois"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Kelly Peral"
+      person_id: "63103"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Nathan Mayland"
+      person_id: "pbp-nathanmayland"
+      chair: null
+    - instrument: "Tuba"
+      performer: "Andrew Rodgers"
+      person_id: "pbp-andrewrodgers"
+      chair: null
+    - instrument: "Violin"
+      performer: "Louise Owen"
+      person_id: "69572"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "LaMae Caparas"
+      person_id: "64470"
+      character: "Bloody Mary's Assistant; Ensemble"
+    - role: "Replacement Performer"
+      name: "Deborah Lew"
+      person_id: "22696"
+      character: "Bloody Mary's Assistant; Ensemble; Liat"
+    - role: "Replacement Performer"
+      name: "Genson Blimline"
+      person_id: "38163"
+      character: "Cmdr. William Harbison, U.S.N."
+    - role: "Replacement Performer"
+      name: "William Michals"
+      person_id: "111181"
+      character: "Emile de Becque"
+    - role: "Replacement Performer"
+      name: "Christopher Carl"
+      person_id: "pbp-christophercarl"
+      character: "Emile de Becque"
+    - role: "Replacement Performer"
+      name: "Eric Anderson"
+      person_id: "31100"
+      character: "Ensemble; Captain George Brackett, U.S.N."
+    - role: "Replacement Performer"
+      name: "Ana Maria Andricain"
+      person_id: "4467"
+      character: "Ensemble; Ensign Connie Walewska"
+    - role: "Replacement Performer"
+      name: "Marla Mindelle"
+      person_id: "74866"
+      character: "Ensemble; Ensign Cora MacRae"
+    - role: "Replacement Performer"
+      name: "Samantha Shafer"
+      person_id: "98255"
+      character: "Ensemble; Ensign Janet MacGregor"
+    - role: "Replacement Performer"
+      name: "Wendi Bergamini"
+      person_id: "109679"
+      character: "Ensemble; Ensign Janet MacGregor; Ensign Dinah Murphy; Ensign Nellie Forbush"
+    - role: "Replacement Performer"
+      name: "Rob Gallagher"
+      person_id: "pbp-robgallagher"
+      character: "Ensemble; Lieutenant Eustis Carmichael; Cmdr. William Harbison, U.S.N.; Emile de Becque"
+    - role: "Replacement Performer"
+      name: "Liz McCartney"
+      person_id: "68135"
+      character: "Ensemble; Lt. Genevieve Marshall; Bloody Mary"
+    - role: "Replacement Performer"
+      name: "Taylor Frey"
+      person_id: "103134"
+      character: "Ensemble; Petty Officer Hamilton Steeves; Lt. Buzz Adams; Lt. Eustis Carmichael; Lt. Joseph Cable"
+    - role: "Replacement Performer"
+      name: "Peter Lockyer"
+      person_id: "89301"
+      character: "Ensemble; Radio Operator Bob McCaffrey; Lt. Joseph Cable, U.S.M.C."
+    - role: "Replacement Performer"
+      name: "Michael Arnold"
+      person_id: "78423"
+      character: "Ensemble; Seabee Johnny Noonan; Stewpot"
+    - role: "Replacement Performer"
+      name: "Todd Cerveris"
+      person_id: "105219"
+      character: "Ensemble; Seabee Morton Wise; Captain George Brackett, U.S.N.; Stewpot"
+    - role: "Replacement Performer"
+      name: "Matt Wall"
+      person_id: "76639"
+      character: "Ensemble; Seabee Morton Wise; Captain George Brackett, U.S.N.; Stewpot"
+    - role: "Replacement Performer"
+      name: "Craig Bennett"
+      person_id: "19952"
+      character: "Ensemble; Seaman Thomas Hassinger"
+    - role: "Replacement Performer"
+      name: "Alfie Parker, Jr."
+      person_id: "pbp-alfieparkerjr"
+      character: "Ensemble; Seaman Tom O'Brien; Henry"
+    - role: "Replacement Performer"
+      name: "Jason Michael Snow"
+      person_id: "53162"
+      character: "Ensemble; Yeoman Herbert Quale; Professor"
+    - role: "Replacement Performer"
+      name: "Becca Ayers"
+      person_id: "8961"
+      character: "Ensign Cora MacRae; Ensign Janet MacGregor; Ensign Dinah Murphy; Ensemble; Swing; Ensign Dinah Murphy"
+    - role: "Replacement Performer"
+      name: "Garrett Long"
+      person_id: "37633"
+      character: "Ensign Dinah Murphy"
+    - role: "Replacement Performer"
+      name: "Sarah Solie"
+      person_id: "98803"
+      character: "Ensign Dinah Murphy; Swing"
+    - role: "Replacement Performer"
+      name: "Margot de+la+Barre"
+      person_id: "72900"
+      character: "Liat"
+    - role: "Replacement Performer"
+      name: "Lucia Spina"
+      person_id: "69771"
+      character: "Lt. Genevieve Marshall; Bloody Mary"
+    - role: "Replacement Performer"
+      name: "Charlie Brady"
+      person_id: "17200"
+      character: "Lt. Joseph Cable, U.S.M.C."
+    - role: "Replacement Performer"
+      name: "George Merrick"
+      person_id: "39129"
+      character: "Luther Billis"
+    - role: "Replacement Performer"
+      name: "Branch Fields"
+      person_id: "pbp-branchfields"
+      character: "Petty Officer Hamilton Steves"
+    - role: "Replacement Performer"
+      name: "Eric L Christian"
+      person_id: "31185"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Correy West"
+      person_id: "pbp-correywest"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jacqueline Bayne"
+      person_id: "pbp-jacquelinebayne"
+      character: "Swing; Ensign Dinah Murphy"
+    - role: "Replacement Performer"
+      name: "Greg Roderick"
+      person_id: "pbp-gregroderick"
+      character: "Swing; Radio Operator Bob McCaffrey; Yeoman Herbert Quale"
+    - role: "Replacement Performer"
+      name: "Julie Foldesi"
+      person_id: "61171"
+      character: "Swing; Yeomen Herbert Quale; Ensign Dinah Murphy"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2008-03-02"
@@ -1166,11 +1945,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -1194,7 +1971,7 @@ sources:
 
 # South Pacific
 
-*Revival musical · opened 03 April 2008 at the Vivian Beaumont Theatre, New York*
+*Revival musical · opened 03 April 2008 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -1206,12 +1983,13 @@ The plot centers on an American nurse stationed on a South Pacific island during
 | Field | Value |
 | --- | --- |
 | Opened | 2008-04-03 |
-| Previewed from | — |
+| Previewed from | 2008-03-01 |
+| Previews | unknown |
 | Closed | 2010-08-22 |
-| Performances | unknown |
+| Performances | 996 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -1225,6 +2003,9 @@ No pre-Broadway engagement recorded.
 | Bloody Mary | Loretta Ables Sayre |
 | Bloody Mary's Assistant | Kimber Monroe |
 | Bloody Mary's Assistant | MaryAnn Hu |
+| Bloody Mary's Assistant; Ensemble | Emily Morales |
+| Bloody Mary's Assistant; Ensemble | Kimber Monroe |
+| Bloody Mary's Assistant; Ensemble | MaryAnn Hu |
 | Captain George Brackett, U.S.N. | Skipp Sudduth |
 | Cmdr. William Harbison, U.S.N. | Sean Cullen |
 | Emile de Becque | Paulo Szot |
@@ -1237,6 +2018,24 @@ No pre-Broadway engagement recorded.
 | Ensemble | Matt Caplan |
 | Ensemble | Nick Mayo |
 | Ensemble | Robert Lenzi |
+| Ensemble; Ensign Connie Walewska | Margot de+la+Barre |
+| Ensemble; Ensign Cora MacRae | Becca Ayers |
+| Ensemble; Ensign Janet MacGregor | Laura Griffith |
+| Ensemble; Ensign Sue Yaeger | Garrett Long |
+| Ensemble; Henry | Helmar Augustus Cooper |
+| Ensemble; Lieutenant Eustis Carmichael | Andrew Samonsky |
+| Ensemble; Lt. Buzz Adams | George Merrick |
+| Ensemble; Lt. Genevieve Marshall | Lisa Howard |
+| Ensemble; Petty Officer Hamilton Steves | Charlie Brady |
+| Ensemble; Radio Operator Bob McCaffrey | Matt Caplan |
+| Ensemble; Sailor Kenneth Johnson | Christian Carter |
+| Ensemble; Seabee Billy Whitmore | Robert Lenzi |
+| Ensemble; Seabee Johnny Noonan | Jeremy Davis |
+| Ensemble; Seabee Morton Wise | Genson Blimline |
+| Ensemble; Seabee Richard West | Nick Mayo |
+| Ensemble; Seaman James Hayes | Jerold E Solomon |
+| Ensemble; Seaman Thomas Hassinger | Zachary James |
+| Ensemble; Seaman Tom O'Brien | Mike Evariste |
 | Ensign Connie Walewska | Margot de+la+Barre |
 | Ensign Cora MacRae | Becca Ayers |
 | Ensign Dinah Murphy | Laura Marie Duncan |
@@ -1248,6 +2047,7 @@ No pre-Broadway engagement recorded.
 | Lt. Joseph Cable, U.S.M.C. | Matthew Morrison |
 | Luther Billis | Danny Burstein |
 | Ngana | "Lala" Laurissa Romain |
+| Ngana | Laurissa Romain |
 | Performer | Wendi Bergamini |
 | Performer | Darius Nichols |
 | Performer | George Psomas |
@@ -1261,18 +2061,94 @@ No pre-Broadway engagement recorded.
 | Seaman Thomas Hassinger | Zachary James |
 | Seaman Tom O'Brien | Mike Evariste |
 | Stewpot | Victor W Hawks |
+| Unnamed role | William Michals |
+| Unnamed role | Christian Delcroix |
+| Unnamed role | Eric Anderson |
+| Unnamed role | Andrew Samonsky |
+| Unnamed role | Laura Marie Duncan |
+| Unnamed role | Laura Osnes |
+| Unnamed role | Matt Caplan |
+| Unnamed role | Murphy Guyer |
+| Unnamed role | David Pittsinger |
 | Yeoman Herbert Quale | Christian Delcroix |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bloody Mary | Lisa Howard | Understudy/Swing |
+| Bloody Mary | MaryAnn Hu | Understudy/Swing |
+| Captain George Brackett; Luther Billis | Victor W Hawks | Understudy/Swing |
+| Captain George Brackett; Stewpot | Genson Blimline | Understudy/Swing |
+| Cmdr. William Harbison; Lt. Joseph Cable | Andrew Samonsky | Understudy/Swing |
+| Cmdr. William Harbison; Professor | George Merrick | Understudy/Swing |
+| Ensign Dinah Murphy | Laura Griffith | Understudy/Swing |
+| Ensign Nellie Forbush | Garrett Long | Understudy/Swing |
+| Ensign Nellie Forbush | Laura Marie Duncan | Understudy/Swing |
+| Henry | Christian Carter | Understudy/Swing |
+| Henry | Mike Evariste | Understudy/Swing |
+| Jerome; Ngana | Kimber Monroe | Understudy/Swing |
+| Liat | Emily Morales | Understudy/Swing |
+| Lieutenant Eustis Carmichael; Lt. Buzz Adams | Charlie Brady | Understudy/Swing |
+| Lieutenant Eustis Carmichael; Lt. Buzz Adams; Luther Billis | Nick Mayo | Understudy/Swing |
+| Lt. Joseph Cable | Robert Lenzi | Understudy/Swing |
+| Professor | Matt Caplan | Understudy/Swing |
+| Stewpot | Jeremy Davis | Understudy/Swing |
+| Swing | Darius Nichols | Understudy/Swing |
+| Swing; Ensign Dinah Murphy; Liat | Wendi Bergamini | Understudy/Swing |
+| Swing; Radio Operator Bob McCaffrey; Yeoman Herbert Quale | George Psomas | Understudy/Swing |
+| Swing; Radio Operator Bob McCaffrey; Yeoman Herbert Quale | Grady McLeod Bowman | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bloody Mary's Assistant; Ensemble | LaMae Caparas | Replacement Performer |
+| Bloody Mary's Assistant; Ensemble; Liat | Deborah Lew | Replacement Performer |
+| Cmdr. William Harbison, U.S.N. | Genson Blimline | Replacement Performer |
+| Emile de Becque | William Michals | Replacement Performer |
+| Emile de Becque | Christopher Carl | Replacement Performer |
+| Ensemble; Captain George Brackett, U.S.N. | Eric Anderson | Replacement Performer |
+| Ensemble; Ensign Connie Walewska | Ana Maria Andricain | Replacement Performer |
+| Ensemble; Ensign Cora MacRae | Marla Mindelle | Replacement Performer |
+| Ensemble; Ensign Janet MacGregor | Samantha Shafer | Replacement Performer |
+| Ensemble; Ensign Janet MacGregor; Ensign Dinah Murphy; Ensign Nellie Forbush | Wendi Bergamini | Replacement Performer |
+| Ensemble; Lieutenant Eustis Carmichael; Cmdr. William Harbison, U.S.N.; Emile de Becque | Rob Gallagher | Replacement Performer |
+| Ensemble; Lt. Genevieve Marshall; Bloody Mary | Liz McCartney | Replacement Performer |
+| Ensemble; Petty Officer Hamilton Steeves; Lt. Buzz Adams; Lt. Eustis Carmichael; Lt. Joseph Cable | Taylor Frey | Replacement Performer |
+| Ensemble; Radio Operator Bob McCaffrey; Lt. Joseph Cable, U.S.M.C. | Peter Lockyer | Replacement Performer |
+| Ensemble; Seabee Johnny Noonan; Stewpot | Michael Arnold | Replacement Performer |
+| Ensemble; Seabee Morton Wise; Captain George Brackett, U.S.N.; Stewpot | Todd Cerveris | Replacement Performer |
+| Ensemble; Seabee Morton Wise; Captain George Brackett, U.S.N.; Stewpot | Matt Wall | Replacement Performer |
+| Ensemble; Seaman Thomas Hassinger | Craig Bennett | Replacement Performer |
+| Ensemble; Seaman Tom O'Brien; Henry | Alfie Parker, Jr. | Replacement Performer |
+| Ensemble; Yeoman Herbert Quale; Professor | Jason Michael Snow | Replacement Performer |
+| Ensign Cora MacRae; Ensign Janet MacGregor; Ensign Dinah Murphy; Ensemble; Swing; Ensign Dinah Murphy | Becca Ayers | Replacement Performer |
+| Ensign Dinah Murphy | Garrett Long | Replacement Performer |
+| Ensign Dinah Murphy; Swing | Sarah Solie | Replacement Performer |
+| Liat | Margot de+la+Barre | Replacement Performer |
+| Lt. Genevieve Marshall; Bloody Mary | Lucia Spina | Replacement Performer |
+| Lt. Joseph Cable, U.S.M.C. | Charlie Brady | Replacement Performer |
+| Luther Billis | George Merrick | Replacement Performer |
+| Petty Officer Hamilton Steves | Branch Fields | Replacement Performer |
+| Swing | Eric L Christian | Replacement Performer |
+| Swing | Correy West | Replacement Performer |
+| Swing; Ensign Dinah Murphy | Jacqueline Bayne | Replacement Performer |
+| Swing; Radio Operator Bob McCaffrey; Yeoman Herbert Quale | Greg Roderick | Replacement Performer |
+| Swing; Yeomen Herbert Quale; Ensign Dinah Murphy | Julie Foldesi | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Charles duChateau |
+| Associate Conductor | Fred Lassen |
+| Conductor | Fred Lassen, James Moore, Ted Sperling |
+| Dance and Incidental Music Arrangements | Trude Rittman |
+| Musical Director | Ted Sperling |
+| Orchestrations | Robert Russell Bennett |
 | assistant conductor | Charles duChateau |
 | composer | Richard Rodgers |
 | conductor | Ted Sperling |
@@ -1284,6 +2160,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Sarna Lapine |
+| Associate Choreographer | Joe Langworth |
+| Director | Bartlett Sher |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Linda Mason Ross |
+| Musical Staging | Christopher Gattelli |
+| Original Stage Production Director | Joshua Logan |
 | assistant director | Sarna Lapine |
 | associate choreographer | Joe Langworth |
 | choreographer (musical staging) | Christopher Gattelli |
@@ -1295,6 +2180,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Court Watson, David Newell, Holly Cain |
+| Assistant Lighting Designer | Caroline Chao |
+| Assistant Set Designer | Mikiko Suzuki MacAdams |
+| Assistant Sound Designer | Bridget O'Connor |
+| Associate Lighting Designer | Karen Spahn |
+| Associate Set Designer | Lawrence S King |
+| Associate Sound Designer | Leon Rothenberg |
+| Costume Design | Catherine Zuber |
+| Lighting Design | Donald Holder |
+| Make-Up Design | Cookie Jordan |
+| Sound Design | Scott Lehrer |
+| Wig and Hair Design | Tom Watson |
 | assistant costume designer | Court Watson |
 | assistant lighting designer | Caroline Chao |
 | assistant scenic designer | Mikiko Suzuki |
@@ -1312,6 +2209,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Daniel Hoyos, Jessica Perlmeter Cochrane |
+| Associate General Manager | Jessica Niebanck |
+| Casting | Telsey + Company |
+| Company Manager | Jessica Perlmeter Cochrane, Josh Lowenthal, Matthew Markoff |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Musical Theater Associate Producer | Ira Weitzman |
+| LCT Press Associate | Barbara Carroll |
+| Producer | Lincoln Center Theater |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Daniel Hoyos |
 | associate general manager | Jessica Niebanck |
@@ -1326,6 +2234,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Dana Williams, David Sugarman, Samantha Greene |
+| Associate Production Manager | Paul Smithyman |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Michael Brunner, Rolt Smith |
 | assistant stage manager | Dana Williams |
 | assistant stage manager (replacement) | Paul J Smith |
 | lct production manager | Jeff Hamlin |
@@ -1335,6 +2247,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Lisa Stokes Chin |
+| Bassoon | Damian Primis |
+| Cello | Caryl Paisner, Charles duChateau, Peter Sachon |
+| Clarinet | Shari Hoffman, Todd Palmer |
+| Concertmaster | Belinda Whitney |
+| Drums/Percussion | Bill Lanham |
+| Flute/Piccolo | Liz Mann |
+| French Horn | Chris Komer, Daniel Grabois, Robert Carlisle, Shelagh Abate |
+| Harp | Grace Paradise |
+| Oboe/English Horn | Kelly Peral, Matt Dine |
+| Trombone | Mark Patterson, Mike Boschen, Nathan Mayland |
+| Trumpet | Dominic Derasse, Gareth Flowers, Wayne duMaine |
+| Tuba | Andrew Rodgers, Marcus Rojas |
+| Viola | David Blinn, David Creswell |
+| Violin | Antoine Silverman, Belinda Whitney, Jim Tsao, Karl Kawahara, Katherine Livolsi-Landau, Lisa Matricardi, Louise Owen, Michael Nicholas, Rena Isbin |
 | bass | Lisa Stokes Chin |
 | bass trombone | Mike Boschen |
 | bassoon | Damian Primis |
@@ -1354,6 +2281,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | George Psomas, Grady McLeod Bowman, Margot de+la+Barre |
+| Based on <i>Tales of the South Pacific</i> by | James A Michener |
+| Book | Joshua Logan, Oscar Hammerstein II |
+| Dance Captain | George Psomas, Wendi Bergamini |
+| In Association with | Bob Boyett |
+| Lyrics | Oscar Hammerstein II |
+| Music | Richard Rodgers |
+| Music Copyist | Emily Grishman Music Preparation |
+| Musical Coordinator | David Lai |
+| Photographer | Joan Marcus |
+| Production Staff | Actors' Equity Association |
+| Rehearsal Pianist | Jonathan Rose |
+| Set Design | Michael Yeargan |
+| Vocal Coach | Deborah Hecht |
 | assistant dance captain | George Psomas |
 | bookwriter | Joshua Logan |
 | concert master | Belinda Whitney |
@@ -1401,13 +2342,10 @@ Cable's mission is to land on a Japanese-held island and report on Japanese ship
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

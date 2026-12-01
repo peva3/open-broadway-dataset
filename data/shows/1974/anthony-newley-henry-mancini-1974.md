@@ -48,12 +48,39 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Conductor for Mr. Newley"
+      name: "Ian Fraser"
+      person_id: "47915"
     - department: "design"
       role: "lighting designer"
       name: "Jerry Grollnek"
       person_id: "54937"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jerry Grollnek"
+      person_id: "54937"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jerry Grollnek"
+      person_id: "54937"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Barso"
+      person_id: "pbp-patbarso"
+    - department: "design"
+      role: "Uris Theatre Lighting Design"
+      name: "Jane Reisman"
+      person_id: "52726"
+    - department: "design"
+      role: "Sound Design"
+      name: "Pat Barso"
+      person_id: "pbp-patbarso"
   producers:
     - role: "producer"
+      name: "The Nederlander Organization"
+      person_id: "103852"
+    - role: "Producer"
       name: "The Nederlander Organization"
       person_id: "103852"
   crew: []
@@ -121,6 +148,7 @@ sources:
 | --- | --- |
 | Opened | 1974-10-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1974-11-10 |
 | Performances | 15 |
 | Intermissions | 1 |
@@ -145,9 +173,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Conductor for Mr. Newley | Ian Fraser |
 
 ## Direction and Choreography
 
@@ -157,12 +191,19 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Jerry Grollnek, Pat Barso |
+| Sound Design | Jerry Grollnek, Pat Barso |
+| Uris Theatre Lighting Design | Jane Reisman |
 | lighting designer | Jerry Grollnek |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Leonard A Mulhern |
+| Press Assistant | Anne Obert Weinberg, Warren Knowlton |
+| Press Representative | Ellen Levene, Marilynn LeVine, Michael Alpert Public Relations |
+| Producer | The Nederlander Organization |
 | general manager | Leonard A Mulhern |
 | press assistant | Anne Obert Weinberg |
 | press representative | Marilynn LeVine |
@@ -180,6 +221,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featured Songs ("Baby Elephant Walk," "Mr. Lucky," "Peter Gunn," and ballads) | Henry Mancini |
+| Featuring "Love's Theme" | Barry White |
+| Featuring "T.S.O.P." | Kenneth Gamble, Leon Huff |
+| Featuring songs composed | Anthony Newley, Leslie Bricusse |
+| Featuring the Love Theme from "Romeo and Juliet" | Nino Rota |
+| Featuring the Overture from "Tommy" by | Pete Townshend |
+| Orchestra Supervision | Mel Rodnon |
+| Uris Theatre Set Designed by | Neil Peter Jampolis |
 | assistant to mr. mulhern | David Relyea |
 | theatre owner / operator | Gerald Oestreicher |
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-11-18"
   opening: "1981-11-19"
   closing: "1982-03-13"
 counts:
-  previews: null
+  previews: 3
   performances: 126
   intermissions: 0
 runtime_minutes: null
@@ -86,7 +86,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Cara Varnum"
+      performer: "Ludi Claire"
+      person_id: "70071"
+      covers: null
+      start: null
+      end: null
+    - character: "Robin Bird"
+      performer: "Corinne Neuchateau"
+      person_id: "19778"
+      covers: null
+      start: null
+      end: null
+    - character: "Glen Dabrinsky; Serge Barrescu"
+      performer: "Pat Santino"
+      person_id: "86862"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,8 +112,16 @@ people:
       role: "musical supervisor"
       name: "David Krane"
       person_id: "21932"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "David Krane"
+      person_id: "21932"
     - department: "direction"
       role: "director"
+      name: "Noel Willman"
+      person_id: "85116"
+    - department: "direction"
+      role: "Director"
       name: "Noel Willman"
       person_id: "85116"
     - department: "design"
@@ -110,6 +136,18 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -117,6 +155,12 @@ people:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
   crew:
     - role: "production stage manager"
       name: "Ben Strobach"
@@ -127,8 +171,29 @@ people:
     - role: "stage manager"
       name: "Valentine Mayer"
       person_id: "106562"
+    - role: "Production Stage Manager"
+      name: "Ben Strobach"
+      person_id: "9311"
+    - role: "Stage Manager"
+      name: "Val Mayer"
+      person_id: "106533"
+    - role: "Assistant Stage Manager"
+      name: "Sally Lapiduss"
+      person_id: "97949"
   orchestra:
     - instrument: "violin consultant"
+      performer: "Louis Gabowitz"
+      person_id: "69083"
+      chair: null
+    - instrument: "Miss Hepburn's Piano Teacher and Piano Consultant"
+      performer: "Laura Fratti"
+      person_id: "pbp-laurafratti"
+      chair: null
+    - instrument: "Miss Loudon's Violin Teacher"
+      performer: "Elvira Morgenstern"
+      person_id: "pbp-elviramorgenstern"
+      chair: null
+    - instrument: "Violin Consultant"
       performer: "Louis Gabowitz"
       person_id: "69083"
       chair: null
@@ -177,11 +242,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -220,7 +282,8 @@ Thompson wrote the teleplay for and directed a CBS production that originally ai
 | Field | Value |
 | --- | --- |
 | Opened | 1981-11-19 |
-| Previewed from | — |
+| Previewed from | 1981-11-18 |
+| Previews | 3 |
 | Closed | 1982-03-13 |
 | Performances | 126 |
 | Intermissions | 0 |
@@ -249,24 +312,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cara Varnum | Ludi Claire | Understudy/Swing |
+| Glen Dabrinsky; Serge Barrescu | Pat Santino | Understudy/Swing |
+| Robin Bird | Corinne Neuchateau | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | David Krane |
 | musical supervisor | David Krane |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Noel Willman |
 | director | Noel Willman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Ben Edwards |
 | costume designer | Jane Greenwood |
 | lighting designer | Thomas Skelton |
 | scenic designer | Ben Edwards |
@@ -275,6 +351,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting | Terry Fay |
+| Company Manager | David Hedges |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Patricia Krawitz |
+| Producer | Robert Whitehead, Roger L Stevens |
 | advertising | Lawrence Weiner And Associates |
 | casting | Terry Fay |
 | company manager | David Hedges |
@@ -288,6 +371,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Sally Lapiduss |
+| Production Stage Manager | Ben Strobach |
+| Stage Manager | Val Mayer |
 | assistant stage manager | Sally Lapiduss |
 | production stage manager | Ben Strobach |
 | stage manager | Valentine Mayer |
@@ -296,12 +382,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Miss Hepburn's Piano Teacher and Piano Consultant | Laura Fratti |
+| Miss Loudon's Violin Teacher | Elvira Morgenstern |
+| Violin Consultant | Louis Gabowitz |
 | violin consultant | Louis Gabowitz |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Cover Photo | John Bryson |
+| Music Arrangements | David Krane |
+| Produced in Association with | Center Theatre Group |
+| Writer | Ernest Thompson |
 | assistant to miss greenwood | Eduardo Sicangco |
 | assistant to mr. skelton | Craig Miller |
 | assistant to mr. stevens | Jean Bankier |
@@ -333,14 +426,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

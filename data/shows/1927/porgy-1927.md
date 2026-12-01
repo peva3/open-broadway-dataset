@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-10-10"
-  closing: null
+  closing: "1928-08-01"
 counts:
   previews: null
   performances: 367
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1927-10-10"
-      end: null
+      end: "1928-08-01"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Serena"
+      performer: "Rose McClendon"
+      person_id: "96187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Hayes L Pryor"
+      person_id: "44683"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,10 +185,17 @@ people:
       role: "director"
       name: "Rouben Mamoulian"
       person_id: "96432"
+    - department: "direction"
+      role: "Director"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -210,7 +231,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -251,12 +271,13 @@ The play is the basis of the libretto of the opera Porgy and Bess (1935).
 | --- | --- |
 | Opened | 1927-10-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-08-01 |
 | Performances | 367 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -276,12 +297,14 @@ No pre-Broadway engagement recorded.
 | Lily | Dorothy Paul |
 | Maria | Georgette Harvey |
 | Mingo | Richard Huey |
+| Peter | Hayes L Pryor |
 | Peter | Hayes Pryor |
 | Policeman | Hugh Rennie |
 | Policeman | Maurice McRae |
 | Porgy | Frank Wilson |
 | Robbins | Lloyd Gray |
 | Serena | Rose MacClendon |
+| Serena | Rose McClendon |
 | Sporting Life | Percy Verwayne |
 | The Coroner | Garrett Minturn |
 | The Crab Man | Leigh Whipper |
@@ -292,6 +315,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -300,6 +327,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rouben Mamoulian |
 | director | Rouben Mamoulian |
 
 ## Design
@@ -310,6 +338,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -324,6 +353,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Set Design | Cleon Throckmorton |
+| Writer | Dorothy Heyward, DuBose Heyward |
 | playwright | Dorothy Heyward |
 
 ## Box Office
@@ -344,7 +375,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

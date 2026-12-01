@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1960-11-30"
   opening: "1960-12-01"
   closing: "1960-12-17"
 counts:
-  previews: null
+  previews: 1
   performances: 20
   intermissions: 0
 runtime_minutes: null
@@ -184,12 +184,89 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Convalescent Soldier"
+      performer: "James Duncan"
+      person_id: "51431"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Doctor Clive; Father Curran"
+      performer: "Norman Barrs"
+      person_id: "85358"
+      covers: null
+      start: null
+      end: null
+    - character: "Brigid Mary Mangan"
+      performer: "Helena Carroll"
+      person_id: "45722"
+      covers: null
+      start: null
+      end: null
+    - character: "British Soldier; Dennis Walsh; Patch Keegan"
+      performer: "James Duncan"
+      person_id: "51431"
+      covers: null
+      start: null
+      end: null
+    - character: "Shelagh Mangan; Sister Servant"
+      performer: "Beulah Garrick"
+      person_id: "10896"
+      covers: null
+      start: null
+      end: null
+    - character: "Sergeant Reynolds"
+      performer: "Roger Hamilton"
+      person_id: "95392"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Barbara"
+      performer: "Mary Ann Hoxworth"
+      person_id: "75537"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Theresa"
+      performer: "Susan McClintock"
+      person_id: "102145"
+      covers: null
+      start: null
+      end: null
+    - character: "Convalescent Soldier; Pvt. Wigan; Sergeant Peale"
+      performer: "Scott Middleton"
+      person_id: "99027"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Kenneth Boyd"
+      performer: "Roy Pritchard"
+      person_id: "96604"
+      covers: null
+      start: null
+      end: null
+    - character: "Bertie; Tom Phinney"
+      performer: "Jamie Ross"
+      person_id: "52360"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Martha Kevin"
+      performer: "Joyce Sullivan"
+      person_id: "60560"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - department: "direction"
+      role: "Director"
       name: "Herman Shumlin"
       person_id: "46845"
     - department: "design"
@@ -208,8 +285,35 @@ people:
       role: "assistant scenic designer"
       name: "Richard Casler"
       person_id: "92584"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Associate Designer to Jo Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Richard Casler"
+      person_id: "92584"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "George Sullivan"
+      person_id: "39451"
   producers:
     - role: "producer"
+      name: "Mildred Freed Alberg"
+      person_id: "79759"
+    - role: "Producer"
       name: "Mildred Freed Alberg"
       person_id: "79759"
   crew:
@@ -219,6 +323,15 @@ people:
     - role: "assistant stage manager"
       name: "Roy Pritchard"
       person_id: "96604"
+    - role: "Production Stage Manager"
+      name: "Howard Whitfield"
+      person_id: "47567"
+    - role: "Assistant Stage Manager"
+      name: "Roy Pritchard"
+      person_id: "96604"
+    - role: "Assistant Stage Manager"
+      name: "Scott Middleton"
+      person_id: "99027"
   orchestra: []
   replacements: []
 box_office:
@@ -250,11 +363,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -292,7 +402,8 @@ Little Moon of Alban (1964 film), an American television play
 | Field | Value |
 | --- | --- |
 | Opened | 1960-12-01 |
-| Previewed from | — |
+| Previewed from | 1960-11-30 |
+| Previews | 1 |
 | Closed | 1960-12-17 |
 | Performances | 20 |
 | Intermissions | 0 |
@@ -312,6 +423,7 @@ No pre-Broadway engagement recorded.
 | Black and Tan | Roy Pritchard |
 | Brigid Mary Mangan | Julie Harris |
 | British Soldier | Scott Middleton |
+| Convalescent Soldier | James Duncan |
 | Convalescent Soldier | James Retter Duncan |
 | Dennis Walsh | Robert Redford |
 | Doctor Clive | Eric Christmas |
@@ -335,7 +447,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bertie; Tom Phinney | Jamie Ross | Understudy/Swing |
+| Brigid Mary Mangan | Helena Carroll | Understudy/Swing |
+| British Soldier; Dennis Walsh; Patch Keegan | James Duncan | Understudy/Swing |
+| Convalescent Soldier; Pvt. Wigan; Sergeant Peale | Scott Middleton | Understudy/Swing |
+| Doctor Clive; Father Curran | Norman Barrs | Understudy/Swing |
+| Lt. Kenneth Boyd | Roy Pritchard | Understudy/Swing |
+| Sergeant Reynolds | Roger Hamilton | Understudy/Swing |
+| Shelagh Mangan; Sister Servant | Beulah Garrick | Understudy/Swing |
+| Sister Barbara | Mary Ann Hoxworth | Understudy/Swing |
+| Sister Martha Kevin | Joyce Sullivan | Understudy/Swing |
+| Sister Theresa | Susan McClintock | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -345,12 +473,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herman Shumlin |
 | director | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | George Sullivan |
+| Assistant Scenic Design | Richard Casler |
+| Associate Designer to Jo Mielziner | John Harvey |
+| Costume Design | Noel Taylor |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | assistant costume designer | George Sullivan |
 | assistant scenic designer | Richard Casler |
 | costume designer | Noel Taylor |
@@ -360,6 +495,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Consultant | Tom Hughes Sand |
+| Company Manager | Richard Skinner |
+| General Manager | Herman Bernstein |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | David Powers, Lila Glaser King, Ted Goldsmith |
+| Producer | Mildred Freed Alberg |
 | casting consultant | Tom H Sand |
 | company manager | Richard Skinner |
 | general manager | Herman Bernstein |
@@ -371,6 +512,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Roy Pritchard, Scott Middleton |
+| Production Stage Manager | Howard Whitfield |
 | assistant stage manager | Roy Pritchard |
 | production stage manager | Howard Whitfield |
 
@@ -382,6 +525,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James Costigan |
 | playwright | James Costigan |
 | production assistant | Bruce W Stark |
 | theatre owner / operator | The Shubert Organization |
@@ -404,8 +548,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -413,7 +555,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

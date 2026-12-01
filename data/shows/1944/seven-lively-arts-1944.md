@@ -639,7 +639,146 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "\"Pas de Deux\" Dancer; \"Scene de Ballet\" Dancer; Mr. Manningham"
+      performer: "Anton Dolin"
+      person_id: "6319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Drink\" Singer; \"Fragonard in Pink\"; Mr. Clarence Day; The Patient; The Stagehand"
+      performer: "Bert Lahr"
+      person_id: "9880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Dancin' to a Jungle Drum\" Singer; \"Fragonard in Pink\"; \"When I Was a Little Cuckoo\" Singer; Lady Agatha Pendleton; Mrs. Manningham; The Customer"
+      performer: "Beatrice Lillie"
+      person_id: "8829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Pas de Deux\" Dancer; \"Scene de Ballet\" Dancer"
+      performer: "Alicia Markova"
+      person_id: "3534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Soldier; Dude Lester; The Agent; The Box Office Man"
+      performer: "Michael Barrett"
+      person_id: "78447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hence It Don't Make Sense\" Singer; \"Is It The Girl?\" Singer; \"Wow-ohh-wolf!\" Singer; Movie Actress"
+      performer: "Dolores Gray"
+      person_id: "23809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Chateris; Jeeter Lester; The Doctor; The Manager; The Producer"
+      performer: "Albert J Carroll"
+      person_id: "2123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hence It Don't Make Sense\" Dancer; Tap Dancer; The Boy in \"Ev'ry Time We Say Goodbye; Toreador Dancer"
+      performer: "Jere McMahon"
+      person_id: "54695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hence It Don't Make Sense\" Singer; \"Wow-ohh-wolf!\" Singer; Stage Actress; The Girl in \"Only Another Boy and Girl\""
+      performer: "Mary Roche"
+      person_id: "76219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hence It Don't Make Sense\" Dancer; \"Hence It Don't Make Sense\" Singer; The Nurse; The Secretary"
+      performer: "Billie Worth"
+      person_id: "11441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hence It Don't Make Sense\" Singer; \"The Band Started Swinging a Song\" Singer; \"Wow-ohh-wolf!\" Singer; Painter; The Girl in \"Ev'ry Time We Say Goodbye\""
+      performer: "Nan Wynn"
+      person_id: "pbp-nanwynn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Jean Nathan; Singer"
+      performer: "Robert Austin"
+      person_id: "93708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Radio Singer; The Maid"
+      performer: "Paula Bane"
+      person_id: "88114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rose Marie Elliot"
+      person_id: "96173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Soldier; Corps de Ballet"
+      performer: "Edward Hackett"
+      person_id: "27947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Solider; Corps de Ballet"
+      performer: "Thomas Kenny"
+      person_id: "104584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Carleton; Mrs. Day"
+      performer: "Dennie Moore"
+      person_id: "22993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Man in the Line"
+      performer: "King Ross"
+      person_id: "pbp-kingross"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Frahngee-Pahnee\" Singer; Playwright; The Boy in \"Only Another Boy and Girl\""
+      performer: "William Tabbert"
+      person_id: "111581"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Helen Gallagher"
+      person_id: "45199"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -659,6 +798,14 @@ people:
       role: "choral director"
       name: "\"iii\" Robert Shaw"
       person_id: "94805"
+    - department: "music"
+      role: "Choral Director"
+      name: "Robert Shaw"
+      person_id: "94803"
+    - department: "music"
+      role: "Conductor"
+      name: "Maurice Abravanel"
+      person_id: "77094"
     - department: "direction"
       role: "choreographer"
       name: "Anton Dolin"
@@ -679,6 +826,22 @@ people:
       role: "publicity director"
       name: "Wolfe Kaufman"
       person_id: "112078"
+    - department: "direction"
+      role: "Staging"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Jack Donohue"
+      person_id: "50203"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Anton Dolin"
+      person_id: "6319"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Wolfe Kaufman"
+      person_id: "112078"
     - department: "design"
       role: "costume designer"
       name: "Mary Grant"
@@ -687,7 +850,22 @@ people:
       role: "scenic designer"
       name: "Norman Bel Geddes"
       person_id: "85359"
-  producers: []
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mary Grant"
+      person_id: "75818"
+  producers:
+    - role: "Producer"
+      name: "Billy Rose"
+      person_id: "pbp-billyrose"
   crew:
     - role: "general stage manager"
       name: "Frank Hall"
@@ -698,8 +876,45 @@ people:
     - role: "stage manager"
       name: "RO Brooks"
       person_id: "90799"
+    - role: "General Stage Manager"
+      name: "Frank Hall"
+      person_id: "35527"
+    - role: "Stage Manager"
+      name: "RO Brooks"
+      person_id: "90799"
+    - role: "Assistant Stage Manager"
+      name: "George Hunter"
+      person_id: "38918"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Nina Frenkin"
+      person_id: "84928"
+      character: "Corps de Ballet"
+    - role: "Replacement Performer"
+      name: "Frances Spelvin"
+      person_id: "pbp-francesspelvin"
+      character: "Lady Carleton; Mrs. Day"
+    - role: "Replacement Performer"
+      name: "Helen Bennett"
+      person_id: "45003"
+      character: "Lady of Fashion"
+    - role: "Replacement Performer"
+      name: "Joe La Plante"
+      person_id: "pbp-joelaplante"
+      character: "Man on Stilts"
+    - role: "Replacement Performer"
+      name: "Donald Rose"
+      person_id: "24364"
+      character: "Page Boy"
+    - role: "Replacement Performer"
+      name: "Jimmy Dutton"
+      person_id: "55656"
+      character: "Page Boy"
+    - role: "Replacement Performer"
+      name: "Charles Franklin Beck"
+      person_id: "pbp-charlesfranklinbeck"
+      character: "Page Boy"
 box_office:
   source: null
   first_week: null
@@ -729,11 +944,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -774,6 +987,7 @@ The Seven Lively Arts (Dalí), 1944 and 1957 series of paintings by Salvador Dal
 | --- | --- |
 | Opened | 1944-12-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-05-12 |
 | Performances | 183 |
 | Intermissions | 1 |
@@ -794,14 +1008,29 @@ No pre-Broadway engagement recorded.
 | "Billy Rose Buys the Metropolitan Opera House!" Performer | Morey Feld |
 | "Billy Rose Buys the Metropolitan Opera House!" Performer | Red Norvo |
 | "Billy Rose Buys the Metropolitan Opera House!" Performer | Benny Goodman |
+| "Dancin' to a Jungle Drum" Singer; "Fragonard in Pink"; "When I Was a Little Cuckoo" Singer; Lady Agatha Pendleton; Mrs. Manningham; The Customer | Beatrice Lillie |
+| "Drink" Singer; "Fragonard in Pink"; Mr. Clarence Day; The Patient; The Stagehand | Bert Lahr |
 | "Fragonard in Pink" | Bert Lahr |
+| "Frahngee-Pahnee" Singer; Playwright; The Boy in "Only Another Boy and Girl" | William Tabbert |
+| "Hence It Don't Make Sense" Dancer; "Hence It Don't Make Sense" Singer; The Nurse; The Secretary | Billie Worth |
+| "Hence It Don't Make Sense" Dancer; Tap Dancer; The Boy in "Ev'ry Time We Say Goodbye; Toreador Dancer | Jere McMahon |
 | "Hence It Don't Make Sense" Singer | Dolores Gray |
+| "Hence It Don't Make Sense" Singer; "Is It The Girl?" Singer; "Wow-ohh-wolf!" Singer; Movie Actress | Dolores Gray |
+| "Hence It Don't Make Sense" Singer; "The Band Started Swinging a Song" Singer; "Wow-ohh-wolf!" Singer; Painter; The Girl in "Ev'ry Time We Say Goodbye" | Nan Wynn |
+| "Hence It Don't Make Sense" Singer; "Wow-ohh-wolf!" Singer; Stage Actress; The Girl in "Only Another Boy and Girl" | Mary Roche |
+| "Pas de Deux" Dancer; "Scene de Ballet" Dancer | Alicia Markova |
+| "Pas de Deux" Dancer; "Scene de Ballet" Dancer; Mr. Manningham | Anton Dolin |
 | "Scene de Ballet" Dancer | Alicia Markova |
 | "Scene de Ballet" Dancer | Anton Dolin |
 | "The Band Started Swinging a Song" Singer | "i" Nan Wynn |
 | "Wow-ohh-wolf!" Singer | Mary Roche |
+| 1st Solider; Corps de Ballet | Thomas Kenny |
+| 2nd Soldier; Corps de Ballet | Edward Hackett |
 | 3rd Soldier | "ii" Michael Barrett |
+| 3rd Soldier; Dude Lester; The Agent; The Box Office Man | Michael Barrett |
 | A Man in the Line | Ross |
+| A Man in the Line | King Ross |
+| Colonel Chateris; Jeeter Lester; The Doctor; The Manager; The Producer | Albert J Carroll |
 | Corps de Ballet | Bettina Rosay |
 | Corps de Ballet | Thomas Kenny |
 | Corps de Ballet | Virginia Barnes |
@@ -829,8 +1058,10 @@ No pre-Broadway engagement recorded.
 | Corps de Ballet | Ray Johnson |
 | Corps de Ballet | Richard Martin |
 | George Jean Nathan | Robert Austin |
+| George Jean Nathan; Singer | Robert Austin |
 | Lady Agatha Pendleton | Beatrice Lillie |
 | Lady Carleton | Dennie Moore |
+| Lady Carleton; Mrs. Day | Dennie Moore |
 | Lady of Fashion | Susan Blanchard |
 | Lady of Fashion | Temple Texas |
 | Lady of Fashion | Truly Barbara |
@@ -849,8 +1080,10 @@ No pre-Broadway engagement recorded.
 | Page Boy | Dickie Millard |
 | Page Boy | Marty Miller |
 | Page Boy | Barry Laffin |
+| Performer | Rose Marie Elliot |
 | Playwright | Bill Tabbert |
 | Radio Singer | Paula Bane |
+| Radio Singer; The Maid | Paula Bane |
 | Singer | Stella Hughes |
 | Singer | Vincent Henry |
 | Singer | William Utely |
@@ -881,12 +1114,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Helen Gallagher | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Corps de Ballet | Nina Frenkin | Replacement Performer |
+| Lady Carleton; Mrs. Day | Frances Spelvin | Replacement Performer |
+| Lady of Fashion | Helen Bennett | Replacement Performer |
+| Man on Stilts | Joe La Plante | Replacement Performer |
+| Page Boy | Donald Rose | Replacement Performer |
+| Page Boy | Jimmy Dutton | Replacement Performer |
+| Page Boy | Charles Franklin Beck | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Robert Shaw |
+| Conductor | Maurice Abravanel |
 | choral director | "iii" Robert Shaw |
 | composer/lyricist | Cole Porter |
 | conductor | Maurice Abravanel |
@@ -896,6 +1145,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Anton Dolin |
+| Musical Staging | Jack Donohue |
+| Publicity Director | Wolfe Kaufman |
+| Staging | Hassard Short |
 | choreographer | Anton Dolin |
 | choreographer (musical staging) | Jack Donohue |
 | director (sketches director) | Philip Loeb |
@@ -906,6 +1159,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mary Grant |
+| Lighting Design | Hassard Short |
+| Scenic Design | Norman Bel Geddes |
 | costume designer | Mary Grant |
 | scenic designer | Norman Bel Geddes |
 
@@ -913,12 +1169,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Robert Milford |
+| Producer | Billy Rose |
 | general manager | Robert Milford |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | George Hunter |
+| General Stage Manager | Frank Hall |
+| Stage Manager | RO Brooks |
 | assistant stage manager | George Hunter |
 | general stage manager | Frank Hall |
 | stage manager | RO Brooks |
@@ -931,6 +1192,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballet Music | Igor Stravinsky |
+| Book | Ben Hecht, George S Kaufman |
+| Direction of Sketches | Philip Loeb |
+| Lyrics | Cole Porter |
+| Miss Lillie's Sketches | Moss Hart |
+| Modern Gown Design | Valentina |
+| Music | Cole Porter |
+| Music Arrangement | Hans Spialek, Robert Russell Bennett, Ted Royal |
+| Music Contractor | Morris Stonzek |
+| Technical Consultant | Carlton Winckler |
 | assistant to hassard short | William Strahlman |
 | assistant to jack donohue | Bettye Jenkins |
 | assistant to mr. rose | Helen Schrank |
@@ -957,7 +1228,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -965,7 +1235,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

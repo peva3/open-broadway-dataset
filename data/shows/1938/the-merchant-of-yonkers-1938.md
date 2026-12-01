@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-12-28"
-  closing: null
+  closing: "1939-01-28"
 counts:
   previews: null
   performances: 39
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1938-12-28"
-      end: null
+      end: "1939-01-28"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cornelius Hackl"
+      performer: "Thomas Ewell"
+      person_id: "104450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Cabman"
+      performer: "Edward Nannary"
+      person_id: "28167"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,12 +164,23 @@ people:
       role: "director (staging)"
       name: "Max Reinhardt"
       person_id: "77388"
+    - department: "direction"
+      role: "Staging"
+      name: "Max Reinhardt"
+      person_id: "77388"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
   producers:
     - role: "producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - role: "Producer"
       name: "Herman Shumlin"
       person_id: "46845"
   crew: []
@@ -193,7 +218,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -232,12 +256,13 @@ The Merchant of Yonkers is a 1938 play by Thornton Wilder.
 | --- | --- |
 | Opened | 1938-12-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-01-28 |
 | Performances | 39 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -248,10 +273,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Cabman | Edward F Nannary |
+| A Cabman | Edward Nannary |
 | A Cook | Maida Reade |
 | Ambrose Kemper | Bartlett Robinson |
 | August | Peter Struwel |
 | Barnaby Tucker | John Call |
+| Cornelius Hackl | Thomas Ewell |
 | Cornelius Hackl | Tom Ewell |
 | Ermengarde | Frances Harison |
 | Gertrude | Carrie Weller |
@@ -270,6 +297,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -278,18 +309,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Max Reinhardt |
 | director (staging) | Max Reinhardt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Herman Shumlin |
 | producer | Herman Shumlin |
 
 ## Stage Crew
@@ -304,6 +338,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a Comedy by | Johann Nestroy |
+| Writer | Thornton Wilder |
 | playwright | Thornton Wilder |
 
 ## Box Office
@@ -324,7 +360,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

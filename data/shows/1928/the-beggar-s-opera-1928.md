@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-03-28"
-  closing: null
+  closing: "1928-04-01"
 counts:
   previews: null
   performances: 36
@@ -22,7 +22,7 @@ venues:
     - name: "48th Street Theatre"
       city: "New York"
       start: "1928-03-28"
-      end: null
+      end: "1928-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -164,6 +164,15 @@ people:
     - role: "producer"
       name: "JC Duff"
       person_id: "49870"
+    - role: "Producer"
+      name: "James C Duff"
+      person_id: "51279"
+    - role: "Associated Producer"
+      name: "Morris Green"
+      person_id: "81858"
+    - role: "Associated Producer"
+      name: "Al Jones"
+      person_id: "1610"
   crew: []
   orchestra: []
   replacements: []
@@ -199,7 +208,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -239,12 +247,13 @@ The piece …
 | --- | --- |
 | Opened | 1928-03-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-04-01 |
 | Performances | 36 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | 48th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -278,6 +287,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -296,6 +309,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Al Jones, Morris Green |
+| Producer | James C Duff |
 | producer | JC Duff |
 | producer (in association with) | A L Jones |
 
@@ -309,7 +324,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | John Gay |
 
 ## Box Office
 
@@ -333,7 +350,6 @@ Meanwhile, Polly visits Lucy to try to reach an agreement, but Lucy tries to poi
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

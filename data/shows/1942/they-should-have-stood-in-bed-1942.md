@@ -163,6 +163,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Cooper"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al Hartman"
+      performer: "Grant Richards"
+      person_id: "90505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Man"
+      performer: "Martin Ritt"
+      person_id: "89529"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,8 +192,16 @@ people:
       role: "director"
       name: "Luther Adler"
       person_id: "70244"
+    - department: "direction"
+      role: "Director"
+      name: "Luther Adler"
+      person_id: "70244"
     - department: "design"
       role: "scenic designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
       name: "Samuel Leve"
       person_id: "98375"
   producers:
@@ -182,6 +211,12 @@ people:
     - role: "producer"
       name: "Sam H Grisman"
       person_id: "98097"
+    - role: "Producer"
+      name: "Sam H Grisman"
+      person_id: "98097"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
   crew: []
   orchestra: []
   replacements: []
@@ -247,6 +282,7 @@ sources:
 | --- | --- |
 | Opened | 1942-02-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-02-21 |
 | Performances | 11 |
 | Intermissions | 0 |
@@ -264,6 +300,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Policeman | Robert Williams |
 | Al Hartman | Grant Richards |
+| Al Hartman | Grant Richards |
 | Announcer | Randolph Preston |
 | Barney Snedeker | Jack Gilford |
 | First Man | George Matthews |
@@ -275,9 +312,11 @@ No pre-Broadway engagement recorded.
 | Killer Kane | Tony Canzoneri |
 | Mike Gilroy | William Foran |
 | Mr. Cooper | Le Roi Operti |
+| Mr. Cooper | LeRoi Operti |
 | Peggy Chatfield | Katherine Meskill |
 | Referee | Arnold Spector |
 | Sam Simpkins | Sanford Meisner |
+| Second Man | Martin Ritt |
 | Second Man | Martin Ritt |
 | Third Man | Norman Budd |
 | Vivian Lowe | Florence Sundstrom |
@@ -288,6 +327,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -296,18 +339,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Luther Adler |
 | director | Luther Adler |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Samuel Leve |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Alexander H Cohen, Sam H Grisman |
 | producer | Sam H Grisman |
 | producer (in association with) | Alexander H Cohen |
 
@@ -323,6 +369,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | David Shaw, Frank Tarloff, Leo Rifkin |
 | playwright | Frank Tarloff |
 
 ## Box Office

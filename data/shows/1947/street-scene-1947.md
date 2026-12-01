@@ -328,6 +328,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Maurice Abravanel"
+      person_id: "77094"
     - department: "direction"
       role: "choreographer"
       name: "Anna Sokolow"
@@ -336,11 +340,37 @@ people:
       role: "director (staging)"
       name: "Charles Friedman"
       person_id: "16313"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles Friedman"
+      person_id: "16313"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Anna Sokolow"
+      person_id: "5696"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+  producers:
+    - role: "Producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew: []
   orchestra: []
   replacements: []
@@ -397,7 +427,7 @@ awards:
     result: "won"
     recipient: "Kurt Weill"
     recipient_type: "person"
-    person_id: null
+    person_id: "64241"
     productions:
       - "Street Scene"
     production_ids:
@@ -463,6 +493,7 @@ Street photography
 | --- | --- |
 | Opened | 1947-01-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-05-17 |
 | Performances | 148 |
 | Intermissions | 1 |
@@ -527,14 +558,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Maurice Abravanel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Musical Staging | Anna Sokolow |
+| Staging | Charles Friedman |
 | choreographer | Anna Sokolow |
 | director (staging) | Charles Friedman |
 
@@ -542,11 +581,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Dwight Deere Wiman, The Playwrights' Company |
 
 ## Stage Crew
 
@@ -558,7 +602,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Based on the Play by | Elmer Rice |
+| Book | Elmer Rice |
+| Lyrics | Langston Hughes |
+| Music | Kurt Weill |
 
 ## Box Office
 

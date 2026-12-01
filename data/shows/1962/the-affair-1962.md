@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-09-19"
   opening: "1962-09-20"
   closing: "1962-12-29"
 counts:
-  previews: null
+  previews: 2
   performances: 116
   intermissions: 0
 runtime_minutes: null
@@ -156,12 +156,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "G.H. Winslow, M.A.; M. H. L. Gay, M.A., F.B.A., Hon. Litt.D."
+      performer: "C Stafford Dickens"
+      person_id: "13842"
+      covers: null
+      start: null
+      end: null
+    - character: "Donald Howard, Ph.D.; Julian Skeffington, Sc.D."
+      performer: "JS Good"
+      person_id: "49990"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Lewis Eliot, K.B.E., M.A."
+      performer: "Kenneth Mars"
+      person_id: "63401"
+      covers: null
+      start: null
+      end: null
+    - character: "Laura Howard; Margaret Eliot"
+      performer: "Sloane Shelton"
+      person_id: "100420"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John Fernald"
+      person_id: "57443"
+    - department: "direction"
+      role: "Director"
       name: "John Fernald"
       person_id: "57443"
     - department: "design"
@@ -172,12 +200,39 @@ people:
       role: "costume designer"
       name: "Ramse Mostoller"
       person_id: "91267"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ramse Mostoller"
+      person_id: "91267"
   producers:
     - role: "producer"
       name: "Henry Sherek"
       person_id: "46376"
+    - role: "Producer"
+      name: "Bonard Productions"
+      person_id: "12371"
+    - role: "Producer"
+      name: "Henry Sherek"
+      person_id: "46376"
   crew:
     - role: "stage manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Production Stage Manager"
+      name: "Martin Fried"
+      person_id: "75252"
+    - role: "Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
   orchestra: []
@@ -211,11 +266,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -250,7 +302,8 @@ This novel was also adapted for Australian TV in 1965.
 | Field | Value |
 | --- | --- |
 | Opened | 1962-09-20 |
-| Previewed from | — |
+| Previewed from | 1962-09-19 |
+| Previews | 2 |
 | Closed | 1962-12-29 |
 | Performances | 116 |
 | Intermissions | 0 |
@@ -289,7 +342,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Donald Howard, Ph.D.; Julian Skeffington, Sc.D. | JS Good | Understudy/Swing |
+| G.H. Winslow, M.A.; M. H. L. Gay, M.A., F.B.A., Hon. Litt.D. | C Stafford Dickens | Understudy/Swing |
+| Laura Howard; Margaret Eliot | Sloane Shelton | Understudy/Swing |
+| Sir Lewis Eliot, K.B.E., M.A. | Kenneth Mars | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -299,12 +361,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Fernald |
 | director | John Fernald |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ramse Mostoller |
+| Lighting Design | Eldon Elder |
+| Scenic Design | Eldon Elder |
 | costume designer | Ramse Mostoller |
 | scenic designer | Eldon Elder |
 
@@ -312,12 +378,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard Seader |
+| General Manager | Morton Gottlieb |
+| General Press Representative | Dorothy Ross |
+| Producer | Bonard Productions, Henry Sherek |
 | producer | Henry Sherek |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Martin Fried |
+| Stage Manager | Mitchell Erickson, Warren Crane |
 | stage manager | Mitchell Erickson |
 
 ## Orchestra
@@ -328,6 +400,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | C. P. Snow |
+| Writer | Ronald Millar |
 | playwright | Ronald Millar |
 
 ## Box Office
@@ -348,15 +422,13 @@ A group of professors at Cambridge University try to hire an old colleague back 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

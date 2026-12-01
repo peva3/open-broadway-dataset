@@ -143,12 +143,23 @@ people:
       role: "director"
       name: "Rodney Hale"
       person_id: "95311"
+    - department: "direction"
+      role: "Director"
+      name: "Rodney Hale"
+      person_id: "95311"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
   producers:
     - role: "producer"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "Producer"
       name: "Lucia Victor"
       person_id: "69772"
   crew: []
@@ -224,6 +235,7 @@ The set designs were by Arne Lundborg. The show was a critical and popular succe
 | --- | --- |
 | Opened | 1943-06-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-07-03 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -261,6 +273,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -269,18 +285,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rodney Hale |
 | director | Rodney Hale |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Lucia Victor |
 | producer | Lucia Victor |
 
 ## Stage Crew
@@ -295,6 +314,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bella Spewack, Sam Spewack |
 | playwright | Bella Spewack |
 
 ## Box Office

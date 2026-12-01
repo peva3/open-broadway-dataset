@@ -654,6 +654,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Richard"
+      performer: "Bob Burton"
+      person_id: "11951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Pete"
+      performer: "Frank Daley"
+      person_id: "35351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harold Desverney"
+      person_id: "43252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Tom"
+      performer: "Ken Pulsifer"
+      person_id: "63218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie; Ensemble"
+      performer: "Vincent Simonin"
+      person_id: "107472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "J. De Witt Spencer"
+      person_id: "pbp-jdewittspencer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pepita Padilla"
+      performer: "Vanessi"
+      person_id: "pbp-vanessi"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -670,12 +719,32 @@ people:
       role: "lyricist"
       name: "\"ii\" William Rose"
       person_id: "111414"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Lannin"
+      person_id: "87772"
+    - department: "music"
+      role: "Musical Director"
+      name: "Nicholas Kempner"
+      person_id: "84584"
     - department: "direction"
       role: "director"
       name: "Frank M Gillespie"
       person_id: "35699"
     - department: "direction"
       role: "choreographer"
+      name: "LeRoy Prinz"
+      person_id: "65462"
+    - department: "direction"
+      role: "Director"
+      name: "RH Burnside"
+      person_id: "90787"
+    - department: "direction"
+      role: "Director"
+      name: "Frank M Gillespie"
+      person_id: "35699"
+    - department: "direction"
+      role: "Choreographer"
       name: "LeRoy Prinz"
       person_id: "65462"
     - department: "design"
@@ -686,8 +755,23 @@ people:
       role: "costume designer"
       name: "Mabel E Johnston"
       person_id: "70978"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frank E Gates"
+      person_id: "35413"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward A Morange"
+      person_id: "27645"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mabel E Johnston"
+      person_id: "70978"
   producers:
     - role: "producer"
+      name: "Vincent Youmans"
+      person_id: "107487"
+    - role: "Producer"
       name: "Vincent Youmans"
       person_id: "107487"
   crew: []
@@ -755,6 +839,7 @@ sources:
 | --- | --- |
 | Opened | 1929-10-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-11-16 |
 | Performances | 36 |
 | Intermissions | 1 |
@@ -774,6 +859,7 @@ No pre-Broadway engagement recorded.
 | Carlos Zarega | John Haynes |
 | Carolyn | Kitty Coleman |
 | Charlie | Vincent Simonin |
+| Charlie; Ensemble | Vincent Simonin |
 | Emma Lou Randolph | Mayo Methot |
 | Ensemble | Snippy Mason |
 | Ensemble | Beth Meredith |
@@ -803,6 +889,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Halle Howard |
 | Ensemble | Hamilton McLean |
 | Ensemble | Harold Des Verney |
+| Ensemble | Harold Desverney |
 | Ensemble | Harriet Williams |
 | Ensemble | Helen Newton |
 | Ensemble | Helen Wallace |
@@ -847,6 +934,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rita Garcia |
 | Ensemble | Roberta Kent |
 | Ensemble | S H Gray |
+| Ensemble | J. De Witt Spencer |
+| Ensemble; Pete | Frank Daley |
+| Ensemble; Richard | Bob Burton |
+| Ensemble; Tom | Ken Pulsifer |
 | Ida May | Letha Burson |
 | Jim Brent | Allan Prior |
 | Judge Totheridge | Walter C Kelly |
@@ -855,6 +946,7 @@ No pre-Broadway engagement recorded.
 | Lijah | Lois Deppe |
 | Mazie Brown | Maude Eburne |
 | Pepita Padilla | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Pepita Padilla | Vanessi |
 | Pete | Frank Daley |
 | Phil Randolph | Billy Taylor |
 | Richard | Bob Burton |
@@ -866,10 +958,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Nicholas Kempner, Paul Lannin |
 | composer | Vincent Youmans |
 | lyricist | "ii" William Rose |
 | musical director | Paul Lannin |
@@ -878,6 +975,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | LeRoy Prinz |
+| Director | Frank M Gillespie, RH Burnside |
 | choreographer | LeRoy Prinz |
 | director | Frank M Gillespie |
 
@@ -885,6 +984,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mabel E Johnston |
+| Scenic Design | Edward A Morange, Frank E Gates |
 | costume designer | Mabel E Johnston |
 | scenic designer | E A Morange |
 
@@ -892,6 +993,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Vincent Youmans |
 | producer | Vincent Youmans |
 
 ## Stage Crew
@@ -904,7 +1006,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | John Wells, William Carey Duncan |
+| Lyrics | Edward Eliscu, William Rose |
+| Music | Vincent Youmans |
 
 ## Box Office
 

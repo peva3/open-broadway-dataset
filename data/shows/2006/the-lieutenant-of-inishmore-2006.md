@@ -9,24 +9,24 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-04-19"
   opening: "2006-05-03"
   closing: "2006-09-03"
 counts:
-  previews: null
+  previews: 16
   performances: 142
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Lyceum Theatre"
+      city: "New York"
+      start: "2006-05-03"
+      end: "2006-09-03"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Lyceum Theatre"
-        city: "London"
-        start: "2006-05-03"
-        end: "2006-09-03"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -93,7 +93,53 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jordan Bridges"
+      person_id: "pbp-jordanbridges"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jerzy Gwiazdowski"
+      person_id: "pbp-jerzygwiazdowski"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Wilson Barnes"
+      person_id: "22425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Denham"
+      person_id: "18057"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Donny; Christy"
+      performer: "John Ahlin"
+      person_id: "56746"
+      covers: null
+      start: null
+      end: null
+    - character: "Padraic; Joey; Davey; James; Christy"
+      performer: "Brian Avers"
+      person_id: "12797"
+      covers: null
+      start: null
+      end: null
+    - character: "Mairead"
+      performer: "Cristin Milioti"
+      person_id: "20051"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -113,6 +159,14 @@ people:
       role: "director"
       name: "Wilson Milam"
       person_id: "111890"
+    - department: "direction"
+      role: "Director"
+      name: "Wilson Milam"
+      person_id: "111890"
+    - department: "direction"
+      role: "Fight Director"
+      name: "J David Brimmer"
+      person_id: "49359"
     - department: "design"
       role: "assistant lighting designer"
       name: "Dale Knoth"
@@ -145,6 +199,38 @@ people:
       role: "costume designer"
       name: "Theresa Squire"
       person_id: "104267"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theresa Squire"
+      person_id: "104267"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael Chybowski"
+      person_id: "78536"
+    - department: "design"
+      role: "Sound Design"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Renee Mariotti"
+      person_id: "92211"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Dale Knoth"
+      person_id: "20528"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Ryan Powers"
+      person_id: "97555"
   producers:
     - role: "associate producer"
       name: "Braun McFarlane Productions"
@@ -152,6 +238,39 @@ people:
     - role: "producer"
       name: "Randall L Wreghitt"
       person_id: "91297"
+    - role: "Producer"
+      name: "Randall L Wreghitt"
+      person_id: "91297"
+    - role: "Producer"
+      name: "Dede Harris"
+      person_id: "pbp-dedeharris"
+    - role: "Producer"
+      name: "Atlantic Theater Company"
+      person_id: "pbp-atlantictheatercompany"
+    - role: "Producer"
+      name: "David Lehrer"
+      person_id: "pbp-davidlehrer"
+    - role: "Producer"
+      name: "Harriet Newman Leve"
+      person_id: "43578"
+    - role: "Producer"
+      name: "Ron Nicynski"
+      person_id: "pbp-ronnicynski"
+    - role: "Producer"
+      name: "Zavelson Meyrelles Greiner Group"
+      person_id: "pbp-zavelsonmeyrellesgreinergroup"
+    - role: "Producer"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "Producer"
+      name: "Redfern Goldman Productions"
+      person_id: "pbp-redferngoldmanproductions"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Associate Producer"
+      name: "Braun McFarlane Productions"
+      person_id: "12691"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -159,8 +278,22 @@ people:
     - role: "stage manager"
       name: "Freda Farrell"
       person_id: "36726"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Assistant Stage Manager"
+      name: "Freda Farrell"
+      person_id: "36726"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jordan Bridges"
+      person_id: "pbp-jordanbridges"
+      character: "Brendan"
+    - role: "Replacement Performer"
+      name: "David Wilson Barnes"
+      person_id: "22425"
+      character: "James"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-04-23"
@@ -364,17 +497,11 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "non-new-york-venue"
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -398,7 +525,7 @@ sources:
 
 # The Lieutenant of Inishmore
 
-*Original play · opened 03 May 2006 at the Lyceum Theatre, London*
+*Original play · opened 03 May 2006 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -409,21 +536,18 @@ The Lieutenant of Inishmore  is a black comedy by Martin McDonagh, in which the 
 | Field | Value |
 | --- | --- |
 | Opened | 2006-05-03 |
-| Previewed from | — |
+| Previewed from | 2006-04-19 |
+| Previews | 16 |
 | Closed | 2006-09-03 |
 | Performances | 142 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Lyceum Theatre | London | 2006-05-03 | 2006-09-03 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -438,12 +562,27 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Mairead | Cristin Milioti |
 | Mairead | Alison Pill |
 | Padraic | David Wilmot |
+| Unnamed role | Christopher Denham |
+| Unnamed role | David Wilson Barnes |
+| Unnamed role | Jerzy Gwiazdowski |
+| Unnamed role | Jordan Bridges |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Donny; Christy | John Ahlin | Understudy/Swing |
+| Mairead | Cristin Milioti | Understudy/Swing |
+| Padraic; Joey; Davey; James; Christy | Brian Avers | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brendan | Jordan Bridges | Replacement Performer |
+| James | David Wilson Barnes | Replacement Performer |
 
 ## Music
 
@@ -456,6 +595,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Wilson Milam |
+| Fight Director | J David Brimmer |
 | director | Wilson Milam |
 | fight director | J David Brimmer |
 
@@ -463,6 +604,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Renee Mariotti |
+| Assistant Lighting Designer | Dale Knoth |
+| Assistant Set Designer | Lauren Alvarez, Nancy Thun |
+| Assistant Sound Designer | Ryan Powers |
+| Costume Design | Theresa Squire |
+| Lighting Design | Michael Chybowski |
+| Sound Design | Obadiah Eaves |
 | assistant costume designer | Renee Mariotti |
 | assistant lighting designer | Dale Knoth |
 | assistant scenic designer | Nancy Thun |
@@ -476,6 +624,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Braun McFarlane Productions |
+| Casting | Pat McCorkle |
+| Company Manager | Thom Clay |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Aperture Public Relations |
+| Marketing | HHC Marketing |
+| Press Representative | Chris Boneau, Heath Schwartz, Susanne Tighe |
+| Producer | Atlantic Theater Company, David Lehrer, Dede Harris, Harriet Newman Leve, Morton Swinsky, Randall L Wreghitt, Redfern Goldman Productions, Ron Nicynski, Ruth Hendel, Zavelson Meyrelles Greiner Group |
 | advertising | Inc. Spotco |
 | associate producer | Braun McFarlane Productions |
 | casting | Pat McCorkle |
@@ -489,6 +646,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Freda Farrell |
+| Production Stage Manager | James Harker |
 | production manager | Aurora Productions |
 | stage manager | Freda Farrell |
 
@@ -500,6 +659,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Arrangements | Andrew Ranken |
+| Dialect Coach | Stephen Gabis |
+| Fight Captain | Jeff Binder |
+| Music | Matt McKenzie |
+| Originally Produced by Special Arrangement with | Dede Harris, Randall L Wreghitt |
+| Originally Produced on February 27th, 2006 | Atlantic Theater Company |
+| Playwright | Martin McDonagh |
+| Production Management | Aurora Productions |
+| Production Photographer | Monique Carboni |
+| Set Design | Scott Pask |
 | dialect coach | Stephen Gabis |
 | fight captain | Jeff Binder |
 | playwright | Martin McDonagh |
@@ -547,15 +716,9 @@ In Ireland in 1993, the Northern Ireland peace process is taking its faltering f
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
-
-Flags: `non-new-york-venue`, `no-understudies`
 
 ## Sources
 

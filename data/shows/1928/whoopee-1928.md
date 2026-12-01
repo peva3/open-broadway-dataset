@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-12-04"
-  closing: null
+  closing: "1929-11-23"
 counts:
   previews: null
   performances: 407
@@ -23,7 +23,7 @@ venues:
     - name: "New Amsterdam Theatre"
       city: "New York"
       start: "1928-12-04"
-      end: null
+      end: "1929-11-23"
       note: null
   pre_broadway:
     flagged: false
@@ -710,6 +710,293 @@ people:
       start: null
       end: null
       note: null
+    - character: "Estelle; Ziegfeld Glorified Girl"
+      performer: "Jean Ackerman"
+      person_id: "53403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mable; Ziegfeld Glorified Girl"
+      performer: "Josephine Adair"
+      person_id: "60128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanor; Pearl"
+      performer: "Olive Brady"
+      person_id: "85828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Black Eagle"
+      performer: "Chief Caupolican"
+      person_id: "pbp-chiefcaupolican"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virginia; Ziegfeld Glorified Girl"
+      performer: "Myrna Darby"
+      person_id: "83148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucille; Ziegfeld Glorified Girl"
+      performer: "Muriel Finley"
+      person_id: "82927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty; Ziegfeld Glorified Girl"
+      performer: "Gladys Glad"
+      person_id: "40780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Brand Iron\" Edwards; Comulo"
+      performer: "James P Houston"
+      person_id: "52009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harriet Underwood"
+      performer: "Mary Jane"
+      person_id: "pbp-maryjane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe; Morton"
+      performer: "Bob Rice"
+      person_id: "12129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Carson; Tejou; Timothy Sloane"
+      performer: "Jack Shaw"
+      person_id: "50649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice; Ziegfeld Glorified Girl"
+      performer: "Adele Smith"
+      person_id: "1046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gyspy Joe Dancer; Ziegfeld Glorified Girl"
+      performer: "Mabel Baade"
+      person_id: "70921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gyspy Joe Dancer; Ziegfeld Glorified Girl"
+      performer: "Elsie Behrens"
+      person_id: "30298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gyspy Joe Dancer; Ziegfeld Glorified Girl"
+      performer: "Ann Brown"
+      person_id: "5203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gyspy Joe Dancer; Modernistic Ballet; Ziegfeld Glorified Girl"
+      performer: "Dorothy Brown"
+      person_id: "24901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gyspy Joe Dancer; Ziegfeld Glorified Girl"
+      performer: "Marie Conway"
+      person_id: "73394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gyspy Joe Dancer; Ziegfeld Glorified Girl"
+      performer: "Mary Coyle"
+      person_id: "75686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gyspy Joe Dancer; Modernistic Ballet; Ziegfeld Glorified Girl"
+      performer: "Madeline Dunbar"
+      person_id: "71306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble; Stetson Boy Dancer"
+      performer: "Buddy Ebsen"
+      person_id: "13419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble; Stetson Boy Dancer"
+      performer: "Harold Ettos"
+      person_id: "43267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gyspy Joe Dancer; Modernistic Ballet; Ziegfeld Glorified Girl"
+      performer: "Dorothy Flood"
+      person_id: "25077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gyspy Joe Dancer; Ziegfeld Glorified Girl"
+      performer: "Muriel Gray"
+      person_id: "82934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble; Stetson Boy Dancer"
+      performer: "Tom Hughes"
+      person_id: "105449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gyspy Joe Dancer; Modernistic Ballet; Ziegfeld Glorified Girl"
+      performer: "Elenor Hunt"
+      person_id: "29269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Jack James"
+      person_id: "pbp-jackjames"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gyspy Joe Dancer; Ziegfeld Glorified Girl"
+      performer: "Louise Joyce"
+      person_id: "69502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gyspy Joe Dancer; Ziegfeld Glorified Girl"
+      performer: "Wynne Lark"
+      person_id: "112172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble; Stetson Boy Dancer"
+      performer: "Jack Lewis"
+      person_id: "50423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gyspy Joe Dancer; Modernistic Ballet; Ziegfeld Glorified Girl"
+      performer: "Olga Loft"
+      person_id: "85764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gyspy Joe Dancer; Ziegfeld Glorified Girl"
+      performer: "Elaine Mann"
+      person_id: "28904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble; Stetson Boy Dancer"
+      performer: "Chas Mayon"
+      person_id: "17425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gyspy Joe Dancer; Ziegfeld Glorified Girl"
+      performer: "Gwendolyn Milne"
+      person_id: "42446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble; Stetson Boy Dancer"
+      performer: "Joe Minitello"
+      person_id: "56431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gyspy Joe Dancer; Ziegfeld Glorified Girl"
+      performer: "Pat O'Day"
+      person_id: "86845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gyspy Joe Dancer; Modernistic Ballet; Ziegfeld Glorified Girl"
+      performer: "Agnes O'Laughlin"
+      person_id: "1358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gyspy Joe Dancer; Modernistic Ballet; Ziegfeld Glorified Girl"
+      performer: "Lillian Ostrum"
+      person_id: "67500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gyspy Joe Dancer; Ziegfeld Glorified Girl"
+      performer: "Connie Owens"
+      person_id: "19465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gyspy Joe Dancer; Ziegfeld Glorified Girl"
+      performer: "Rita Riecker"
+      person_id: "93533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gyspy Joe Dancer; Modernistic Ballet; Ziegfeld Glorified Girl"
+      performer: "Marion Roberts"
+      person_id: "74183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble; Stetson Boy Dancer"
+      performer: "Gil White"
+      person_id: "40453"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -726,6 +1013,10 @@ people:
       role: "composer"
       name: "Walter Donaldson"
       person_id: "109020"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gustave Salzer"
+      person_id: "42279"
     - department: "direction"
       role: "choreographer"
       name: "Seymour Felix"
@@ -734,6 +1025,18 @@ people:
       role: "director"
       name: "William Anthony McGuire"
       person_id: "110182"
+    - department: "direction"
+      role: "Dialogue Staging"
+      name: "William Anthony McGuire"
+      person_id: "110182"
+    - department: "direction"
+      role: "Director"
+      name: "Seymour Felix"
+      person_id: "99370"
+    - department: "direction"
+      role: "Dance and Ensemble Staging"
+      name: "Seymour Felix"
+      person_id: "99370"
     - department: "design"
       role: "costume designer"
       name: "John Harkrider"
@@ -742,10 +1045,21 @@ people:
       role: "scenic designer"
       name: "Joseph Urban"
       person_id: "60074"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Harkrider"
+      person_id: "57660"
   producers:
     - role: "producer"
       name: "Florenz Ziegfeld Jr."
       person_id: "34331"
+    - role: "Producer"
+      name: "Florenz Ziegfeld Jr."
+      person_id: "82703"
   crew: []
   orchestra: []
   replacements: []
@@ -781,7 +1095,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -819,12 +1132,13 @@ Whoopee! is a 1928 musical comedy play with a book based on Owen Davis's play, T
 | --- | --- |
 | Opened | 1928-12-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-11-23 |
 | Performances | 407 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | New Amsterdam Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -834,11 +1148,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "Brand Iron" Edwards; Comulo | James P Houston |
+| Alice; Ziegfeld Glorified Girl | Adele Smith |
 | An Indian | Edouard Grobe |
 | Andy Nab | Will H Philbrick |
+| Betty; Ziegfeld Glorified Girl | Gladys Glad |
 | Black Eagle | Caupolican |
+| Black Eagle | Chief Caupolican |
 | Chester Underwood | Albert Hackett |
 | Comulo | James P Houston |
+| Eleanor; Pearl | Olive Brady |
+| Estelle; Ziegfeld Glorified Girl | Jean Ackerman |
 | Gentleman of the Ensemble | Tom Leventhal |
 | Gentleman of the Ensemble | Waldo Roberts |
 | Gentleman of the Ensemble | Bob Forte |
@@ -856,6 +1176,14 @@ No pre-Broadway engagement recorded.
 | Gentleman of the Ensemble | Joe Minitello |
 | Gentleman of the Ensemble | Matt Webster |
 | Gentleman of the Ensemble | Sam Bunin |
+| Gentleman of the Ensemble | Jack James |
+| Gentleman of the Ensemble; Stetson Boy Dancer | Tom Hughes |
+| Gentleman of the Ensemble; Stetson Boy Dancer | Buddy Ebsen |
+| Gentleman of the Ensemble; Stetson Boy Dancer | Chas Mayon |
+| Gentleman of the Ensemble; Stetson Boy Dancer | Gil White |
+| Gentleman of the Ensemble; Stetson Boy Dancer | Harold Ettos |
+| Gentleman of the Ensemble; Stetson Boy Dancer | Jack Lewis |
+| Gentleman of the Ensemble; Stetson Boy Dancer | Joe Minitello |
 | Gyspy Joe Dancer | Wynne Lark |
 | Gyspy Joe Dancer | Bobbe Weeks |
 | Gyspy Joe Dancer | Agnes Ayres |
@@ -866,16 +1194,42 @@ No pre-Broadway engagement recorded.
 | Gyspy Joe Dancer | Marie Conway |
 | Gyspy Joe Dancer | Muriel Gray |
 | Gyspy Joe Dancer | Pat O'Day |
+| Gyspy Joe Dancer; Modernistic Ballet; Ziegfeld Glorified Girl | Agnes O'Laughlin |
+| Gyspy Joe Dancer; Modernistic Ballet; Ziegfeld Glorified Girl | Dorothy Brown |
+| Gyspy Joe Dancer; Modernistic Ballet; Ziegfeld Glorified Girl | Dorothy Flood |
+| Gyspy Joe Dancer; Modernistic Ballet; Ziegfeld Glorified Girl | Elenor Hunt |
+| Gyspy Joe Dancer; Modernistic Ballet; Ziegfeld Glorified Girl | Lillian Ostrum |
+| Gyspy Joe Dancer; Modernistic Ballet; Ziegfeld Glorified Girl | Madeline Dunbar |
+| Gyspy Joe Dancer; Modernistic Ballet; Ziegfeld Glorified Girl | Marion Roberts |
+| Gyspy Joe Dancer; Modernistic Ballet; Ziegfeld Glorified Girl | Olga Loft |
+| Gyspy Joe Dancer; Ziegfeld Glorified Girl | Wynne Lark |
+| Gyspy Joe Dancer; Ziegfeld Glorified Girl | Connie Owens |
+| Gyspy Joe Dancer; Ziegfeld Glorified Girl | Elaine Mann |
+| Gyspy Joe Dancer; Ziegfeld Glorified Girl | Elsie Behrens |
+| Gyspy Joe Dancer; Ziegfeld Glorified Girl | Gwendolyn Milne |
+| Gyspy Joe Dancer; Ziegfeld Glorified Girl | Ann Brown |
+| Gyspy Joe Dancer; Ziegfeld Glorified Girl | Louise Joyce |
+| Gyspy Joe Dancer; Ziegfeld Glorified Girl | Mabel Baade |
+| Gyspy Joe Dancer; Ziegfeld Glorified Girl | Marie Conway |
+| Gyspy Joe Dancer; Ziegfeld Glorified Girl | Mary Coyle |
+| Gyspy Joe Dancer; Ziegfeld Glorified Girl | Muriel Gray |
+| Gyspy Joe Dancer; Ziegfeld Glorified Girl | Pat O'Day |
+| Gyspy Joe Dancer; Ziegfeld Glorified Girl | Rita Riecker |
 | Harriet Underwood | "i" Mary Jane |
+| Harriet Underwood | Mary Jane |
 | Henry Williams | Eddie Cantor |
 | Indian | Edourd Grobe |
 | Irene | Katherine Burke |
 | Jack | Jack Gifford |
 | Jerome Underwood | Spencer Charters |
+| Jim Carson; Tejou; Timothy Sloane | Jack Shaw |
 | Joe | Bob Rice |
+| Joe; Morton | Bob Rice |
 | Judson Morgan | Louis Morrell |
 | Leslie Daw | Ruth Etting |
+| Lucille; Ziegfeld Glorified Girl | Muriel Finley |
 | Ma-ta-pe | Sylvia Adam |
+| Mable; Ziegfeld Glorified Girl | Josephine Adair |
 | Mary Custer | Ethel Shutta |
 | Modernistic Ballet | Dorothy Flood |
 | Modernistic Ballet | Marion Roberts |
@@ -892,6 +1246,7 @@ No pre-Broadway engagement recorded.
 | Tejou | Jack Shaw |
 | The Padre | Frank Colleti |
 | Virginia | Myrna Darby |
+| Virginia; Ziegfeld Glorified Girl | Myrna Darby |
 | Vivian | Freda Mierse |
 | Wanenis | Paul Gregory |
 | Yolandi | Tamara Geva |
@@ -938,10 +1293,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Gustave Salzer |
 | composer | Walter Donaldson |
 | lyricist | Gus Kahn |
 | musical director | Gustave Salzer |
@@ -950,6 +1310,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance and Ensemble Staging | Seymour Felix |
+| Dialogue Staging | William Anthony McGuire |
+| Director | Seymour Felix |
 | choreographer | Seymour Felix |
 | director | William Anthony McGuire |
 
@@ -957,6 +1320,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Harkrider |
+| Scenic Design | Joseph Urban |
 | costume designer | John Harkrider |
 | scenic designer | Joseph Urban |
 
@@ -964,6 +1329,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Florenz Ziegfeld Jr. |
 | producer | Florenz Ziegfeld Jr. |
 
 ## Stage Crew
@@ -978,6 +1344,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | William Anthony McGuire |
+| Lyrics | Gus Kahn |
+| Music | Walter Donaldson |
+| Source Material (from "The Nervous Wreck") | Owen Davis |
 | bookwriter | William Anthony McGuire |
 | source material (based on play) | Owen Davis |
 
@@ -1000,7 +1370,6 @@ Sheriff Bob Wells and the daughter of a rancher Sally Morgan are getting married
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

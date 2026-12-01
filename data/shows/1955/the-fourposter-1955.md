@@ -52,6 +52,14 @@ people:
       role: "director (staging)"
       name: "José Ferrer"
       person_id: "60417"
+    - department: "direction"
+      role: "Staging"
+      name: "José Ferrer"
+      person_id: "60417"
+    - department: "direction"
+      role: "General Costume Director"
+      name: "Grace Houston"
+      person_id: "41564"
     - department: "design"
       role: "costume designer"
       name: "Lucinda Ballard"
@@ -60,15 +68,32 @@ people:
       role: "scenic designer"
       name: "S Syrjala"
       person_id: "97679"
+    - department: "design"
+      role: "Scenic Design"
+      name: "S Syrjala"
+      person_id: "97679"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew:
     - role: "production stage manager"
       name: "Buford Armitage"
       person_id: "13456"
     - role: "stage manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "Production Stage Manager"
+      name: "Buford Armitage"
+      person_id: "13456"
+    - role: "Stage Manager"
       name: "Herman Shapiro"
       person_id: "46844"
   orchestra: []
@@ -143,6 +168,7 @@ After a pre-London tour, it opened in the West End in 1950. A Broadway productio
 | --- | --- |
 | Opened | 1955-01-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-01-16 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -167,6 +193,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -175,12 +205,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Costume Director | Grace Houston |
+| Staging | José Ferrer |
 | director (staging) | José Ferrer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Scenic Design | S Syrjala |
 | costume designer | Lucinda Ballard |
 | scenic designer | S Syrjala |
 
@@ -188,12 +222,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Buford Armitage |
+| Stage Manager | Herman Shapiro |
 | production stage manager | Buford Armitage |
 | stage manager | Herman Shapiro |
 
@@ -205,6 +242,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jan De+Hartog |
 | playwright | Jan De+Hartog |
 
 ## Box Office

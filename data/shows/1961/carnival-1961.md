@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-04-12"
   opening: "1961-04-13"
   closing: "1963-01-05"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Imperial Theatre"
+      city: "New York"
+      start: "1961-04-13"
+      end: "1963-01-05"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "National Theatre"
-        city: "Washington"
-        start: "1961-04-13"
-        end: "1963-01-05"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -289,7 +289,194 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Julia Migenes"
+      person_id: "60999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wendy Waring"
+      person_id: "109716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mimi Turque"
+      person_id: "80197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Watson"
+      person_id: "102218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carla Alberghetti"
+      person_id: "pbp-carlaalberghetti"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anita Gillette"
+      person_id: "5116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jane Kean"
+      person_id: "52638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kaye Ballard"
+      person_id: "62903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rudy Tronto"
+      person_id: "96830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carrot Top; Horrible Henry; Margueritte; Paul Berthalet; Renardo"
+      performer: "Jerry Orbach"
+      person_id: "55001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ed Ames"
+      person_id: "26522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blue Bird; Harem Girl"
+      performer: "Nicole Barth"
+      person_id: "84768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bear Girl; Blue Bird"
+      performer: "Jennifer Billingsley"
+      person_id: "54503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aerialist; Stilt-Walker"
+      performer: "Dean Crane"
+      person_id: "22562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clown"
+      performer: "Bob Dixon"
+      person_id: "11975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blue Bird; Harem Girl"
+      performer: "Iva March"
+      person_id: "49084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miguelito; Roustabout"
+      performer: "George Marcy"
+      person_id: "39089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blue Bird; Harem Girl"
+      performer: "Beti Seay"
+      person_id: "10370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Strongman"
+      performer: "Pat Tolson"
+      person_id: "86875"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lili"
+      performer: "Anita Gillette"
+      person_id: "5116"
+      covers: null
+      start: null
+      end: null
+    - character: "Roustabout"
+      performer: "Alvin Beam"
+      person_id: "4085"
+      covers: null
+      start: null
+      end: null
+    - character: "The Incomparable Rosalie"
+      performer: "Carvel Carter"
+      person_id: "15204"
+      covers: null
+      start: null
+      end: null
+    - character: "Carrot Top; Horrible Henry; Margueritte; Paul Berthalet; Renardo"
+      performer: "Igors Gavon"
+      person_id: "48113"
+      covers: null
+      start: null
+      end: null
+    - character: "Princess Olga"
+      performer: "Paula Lloyd"
+      person_id: "88153"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Glass"
+      performer: "Peter Lombard"
+      person_id: "89302"
+      covers: null
+      start: null
+      end: null
+    - character: "Marco the Magnificent"
+      performer: "George Marcy"
+      person_id: "39089"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacquot"
+      performer: "Michel Moinot"
+      person_id: "79357"
+      covers: null
+      start: null
+      end: null
+    - character: "Grobert; Mr. Schlegel"
+      performer: "Wood Romoff"
+      person_id: "112099"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -313,6 +500,22 @@ people:
       role: "vocal music arranger"
       name: "Saul Schechtman"
       person_id: "98875"
+    - department: "music"
+      role: "Musical Director"
+      name: "Saul Schechtman"
+      person_id: "98875"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Myron Roman"
+      person_id: "83163"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Saul Schechtman"
+      person_id: "98875"
     - department: "direction"
       role: "associate choreographer"
       name: "Gene Bayliss"
@@ -321,12 +524,43 @@ people:
       role: "director/choreographer"
       name: "Gower Champion"
       person_id: "41384"
+    - department: "direction"
+      role: "Director"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Gene Bayliss"
+      person_id: "37900"
     - department: "design"
       role: "costume designer"
       name: "Freddy Wittop"
       person_id: "36774"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Designer and Supervisor of Magic and Illusion"
+      name: "Roy Benson"
+      person_id: "96489"
   producers:
     - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
       name: "David Merrick"
       person_id: "22057"
   crew:
@@ -336,8 +570,41 @@ people:
     - role: "assistant stage manager"
       name: "Pat Tolson"
       person_id: "86875"
+    - role: "Stage Manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "Assistant Stage Manager"
+      name: "Pat Tolson"
+      person_id: "86875"
+    - role: "Assistant Stage Manager"
+      name: "C K Alexander"
+      person_id: "13772"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Leni Anders"
+      person_id: "pbp-lenianders"
+      character: "Blue Bird; Harem Girl"
+    - role: "Replacement Performer"
+      name: "C K Alexander"
+      person_id: "13772"
+      character: "Grobert; Mr. Schlegel"
+    - role: "Replacement Performer"
+      name: "Wendy Waring"
+      person_id: "109716"
+      character: "Gypsy; Lili"
+    - role: "Replacement Performer"
+      name: "Adriane Rogers"
+      person_id: "1189"
+      character: "Princess Olga"
+    - role: "Replacement Performer"
+      name: "Gene Bigelow"
+      person_id: "pbp-genebigelow"
+      character: "Strongman"
+    - role: "Replacement Performer"
+      name: "Christine Bartel"
+      person_id: "17892"
+      character: "The Incomparable Rosalie"
 box_office:
   source: null
   first_week: null
@@ -472,18 +739,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -504,7 +766,7 @@ sources:
 
 # Carnival!
 
-*Original musical · opened 13 April 1961 at the National Theatre, Washington*
+*Original musical · opened 13 April 1961 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -515,31 +777,35 @@ Carnival  is a musical, originally produced by David Merrick on Broadway in 1961
 | Field | Value |
 | --- | --- |
 | Opened | 1961-04-13 |
-| Previewed from | — |
+| Previewed from | 1961-04-12 |
+| Previews | unknown |
 | Closed | 1963-01-05 |
 | Performances | 719 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| National Theatre | Washington | 1961-04-13 | 1963-01-05 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| Aerialist; Stilt-Walker | Dean Crane |
 | Band | C B Bernard |
 | Band | CB Bernard |
 | Band | Peter Lombard |
+| Bear Girl; Blue Bird | Jennifer Billingsley |
 | Blue Bird | Beti Seay |
 | Blue Bird | Jennifer Billingsley |
+| Blue Bird; Harem Girl | Beti Seay |
+| Blue Bird; Harem Girl | Iva March |
+| Blue Bird; Harem Girl | Nicole Barth |
+| Carrot Top; Horrible Henry; Margueritte; Paul Berthalet; Renardo | Jerry Orbach |
+| Clown | Bob Dixon |
 | Clown | Harry Lee Rogers |
 | Clowns | Bob Dixon |
 | Cyclist | Bob Murray |
@@ -557,6 +823,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Jugglers | Martin Brothers |
 | Lili | Anna Maria Alberghetti |
 | Marco the Magnificent | James Mitchell |
+| Miguelito; Roustabout | George Marcy |
 | Mr. Schlegel | Woody Romoff |
 | Mr. Schlegel | Henry Lascoe |
 | Princess Olga | Luba Lisa |
@@ -570,19 +837,55 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Roustabout | Johnny Nola |
 | Stilt-Walker | Dean Crane |
 | Strong Man | Pat Tolson |
+| Strongman | Pat Tolson |
 | The Incomparable Rosalie | Kaye Ballard |
+| Unnamed role | Susan Watson |
+| Unnamed role | Wendy Waring |
+| Unnamed role | Ed Ames |
+| Unnamed role | Anita Gillette |
+| Unnamed role | Jane Kean |
+| Unnamed role | Julia Migenes |
+| Unnamed role | Kaye Ballard |
+| Unnamed role | Mimi Turque |
+| Unnamed role | Rudy Tronto |
+| Unnamed role | Carla Alberghetti |
 | Wardrobe Mistress | Carvel Carter |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carrot Top; Horrible Henry; Margueritte; Paul Berthalet; Renardo | Igors Gavon | Understudy/Swing |
+| Dr. Glass | Peter Lombard | Understudy/Swing |
+| Grobert; Mr. Schlegel | Wood Romoff | Understudy/Swing |
+| Jacquot | Michel Moinot | Understudy/Swing |
+| Lili | Anita Gillette | Understudy/Swing |
+| Marco the Magnificent | George Marcy | Understudy/Swing |
+| Princess Olga | Paula Lloyd | Understudy/Swing |
+| Roustabout | Alvin Beam | Understudy/Swing |
+| The Incomparable Rosalie | Carvel Carter | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Blue Bird; Harem Girl | Leni Anders | Replacement Performer |
+| Grobert; Mr. Schlegel | C K Alexander | Replacement Performer |
+| Gypsy; Lili | Wendy Waring | Replacement Performer |
+| Princess Olga | Adriane Rogers | Replacement Performer |
+| Strongman | Gene Bigelow | Replacement Performer |
+| The Incomparable Rosalie | Christine Bartel | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Myron Roman |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | Saul Schechtman |
+| Vocal Arrangements | Saul Schechtman |
 | assistant conductor | Myron Roman |
 | composer | Bob Merrill |
 | dance music arranger | Peter Howard |
@@ -593,6 +896,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Gene Bayliss |
+| Choreographer | Gower Champion |
+| Director | Gower Champion |
 | associate choreographer | Gene Bayliss |
 | director/choreographer | Gower Champion |
 
@@ -600,12 +906,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Freddy Wittop |
+| Designer and Supervisor of Magic and Illusion | Roy Benson |
+| Lighting Design | Will Steven Armstrong |
+| Scenic Design | Will Steven Armstrong |
 | costume designer | Freddy Wittop |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Casting | Michael Shurtleff |
+| Company Manager | Richard Grayson |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | David Powers |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | casting | Michael Shurtleff |
 | company manager | Richard Grayson |
@@ -618,6 +935,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | C K Alexander, Pat Tolson |
+| Stage Manager | Charles Blackwell |
 | assistant stage manager | Pat Tolson |
 | stage manager | Charles Blackwell |
 
@@ -629,6 +948,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on material by | Helen Deutsch |
+| Book | Michael Stewart |
+| Coiffures | Michel Kazan |
+| Dance Arrangements | Peter Howard |
+| Dance Captain | Buff Shurr |
+| Lyrics | Bob Merrill |
+| Music | Bob Merrill |
+| Music Contractor | Morris Stonzek |
+| Originally based upon a story entitled "The Seven Souls of Clement O'Reilly" by | Paul Gallico |
+| Production Supervisor | Neil C Hartley |
+| Puppets Created and Supervised | Tom Tichenor |
 | assistant to mr. armstrong | Lloyd Burlingame |
 | assistant to mr. wittop | Mary McKinley |
 | bookwriter | Michael Stewart |
@@ -677,16 +1007,13 @@ The next day, the circus travels to a new town ("The Grand Imperial Cirque De �
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

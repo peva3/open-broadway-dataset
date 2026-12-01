@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Coronet Theatre"
+      city: "New York"
+      start: "1950-04-27"
+      end: "1950-11-25"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Coronet Theatre"
-        city: "Los Angeles"
-        start: "1950-04-27"
-        end: "1950-11-25"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -163,7 +163,109 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "\"A Senate Investigation\" Performer; \"Les Ballets\" Performer; \"Maha the Great\" Performer; \"Mister Proggle\" Performer; \"Prologue\" Performer; \"Roller Derby\" Perfomer; \"Symbol of Fire\" Dancer; \"The Plot Is Always The Same\" Thespian; \"You Can't Take It With You\" Performer"
+      performer: "Grace Hartman"
+      person_id: "41549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Senate Investigation\" Performer; \"Back at the Palace\" Performer; \"Les Ballets\" Performer; \"Maha the Great\" Performer; \"Mister Proggle\" Performer; \"Prologue\" Performer; \"Roller Derby\" Perfomer; \"Symbol of Fire\" Dancer; \"The Plot Is Always The Same\" Thespian"
+      performer: "Paul Hartman"
+      person_id: "87675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Senate Investigation\" Performer; \"Back at the Palace\" Performer; \"Maha the Great\" Performer; \"Roller Derby\" Perfomer; \"Spring Has Come\" Performer; \"The Plot Is Always The Same\" Thespian; \"You Can't Take It With You\" Performer; Artist"
+      performer: "Jack Albertson"
+      person_id: "50041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Senate Investigation\" Performer; \"Spring Has Come\" Performer; \"The Ballet Isn't Ballet Any More\" Performer; \"The Plot Is Always The Same\" Thespian; \"Tough On Love\" Performer; \"You Can't Take It With You\" Performer"
+      performer: "Patricia Bright"
+      person_id: "86933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Spring Has Come\" Performer; \"The Plot Is Always The Same\" Thespian; \"Washington Square\" Dancer"
+      performer: "Dorothy Jarnac"
+      person_id: "25167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Darn It, Baby, That's Love\" Performer; \"Les Ballets\" Performer; \"Maha Roger\" Performer; \"Maha the Great\" Performer; \"Spring Has Come\" Performer; \"Symbol of Fire\" Dancer; \"The Plot Is Always The Same\" Thespian; \"Tickets, Please!\" Performer"
+      performer: "Bill Norvas"
+      person_id: "11227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Senate Investigation\" Performer; \"Les Ballets\" Performer"
+      performer: "Roger Price"
+      person_id: "95448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Les Ballets\" Performer; \"Maha Roger\" Performer; \"Maha the Great\" Performer; \"Spring Has Come\" Performer; \"The Plot Is Always The Same\" Thespian; \"Tickets, Please!\" Performer"
+      performer: "The Upstarts"
+      person_id: "103947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Restless\" Dancer; \"Spring Has Come\" Performer; \"Symbol of Fire\" Dancer; \"The Plot Is Always The Same\" Thespian; Good Humor Man"
+      performer: "Tommy Wonder"
+      person_id: "105778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Maha the Great\" Performer; \"Prologue\" Performer; \"The Moment I Looked Into Your Eyes\" Performer; \"The Plot Is Always The Same\" Thespian"
+      performer: "Mildred Hughes"
+      person_id: "79783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Restless\" Singer; \"The Plot Is Always The Same\" Thespian"
+      performer: "Midge Parker"
+      person_id: "79515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Symbol of Fire\" Singer; \"The Moment I Looked Into Your Eyes\" Performer; \"The Plot Is Always The Same\" Thespian; \"Washington Square\" Singer"
+      performer: "Stuart Wade"
+      person_id: "101877"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Perry Bruskin"
+      person_id: "88929"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "J Lloyd"
+      person_id: "49598"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Beverly Tassoni"
+      person_id: "10967"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -183,6 +285,22 @@ people:
       role: "orchestrator"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Conductor"
+      name: "Phil Ingalls"
+      person_id: "89583"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Phil Ingalls"
+      person_id: "89583"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Harold Hastings"
+      person_id: "43306"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Bob Scheerer"
@@ -195,6 +313,14 @@ people:
       role: "director"
       name: "Mervyn Nelson"
       person_id: "78319"
+    - department: "direction"
+      role: "Director"
+      name: "Mervyn Nelson"
+      person_id: "78319"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Joan Mann"
+      person_id: "55969"
     - department: "design"
       role: "sound designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -207,8 +333,23 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peggy Morrison"
+      person_id: "88638"
+    - department: "design"
+      role: "Sound Design"
+      name: "Masque Sound Engineering Company"
+      person_id: "pbp-masquesoundengineeringcompany"
   producers:
     - role: "producer"
+      name: "Arthur Klein"
+      person_id: "7114"
+    - role: "Producer"
       name: "Arthur Klein"
       person_id: "7114"
   crew:
@@ -218,6 +359,12 @@ people:
     - role: "stage manager"
       name: "Ted Luce"
       person_id: "103241"
+    - role: "Stage Manager"
+      name: "Ted Luce"
+      person_id: "103241"
+    - role: "Assistant Stage Manager"
+      name: "Harold Prince"
+      person_id: "43400"
   orchestra: []
   replacements: []
 box_office:
@@ -249,20 +396,15 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -280,7 +422,7 @@ sources:
 
 # Tickets, Please!
 
-*Original revue · opened 27 April 1950 at the Coronet Theatre, Los Angeles*
+*Original revue · opened 27 April 1950 at the Coronet Theatre, New York*
 
 ## Summary
 
@@ -293,34 +435,43 @@ It first played on Broadway at the Coronet Theatre from April 27, 1950 to Novemb
 | --- | --- |
 | Opened | 1950-04-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-11-25 |
 | Performances | 245 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Coronet Theatre | Los Angeles | 1950-04-27 | 1950-11-25 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | "A Senate Investigation" Performer | Roger Price |
+| "A Senate Investigation" Performer; "Back at the Palace" Performer; "Les Ballets" Performer; "Maha the Great" Performer; "Mister Proggle" Performer; "Prologue" Performer; "Roller Derby" Perfomer; "Symbol of Fire" Dancer; "The Plot Is Always The Same" Thespian | Paul Hartman |
+| "A Senate Investigation" Performer; "Back at the Palace" Performer; "Maha the Great" Performer; "Roller Derby" Perfomer; "Spring Has Come" Performer; "The Plot Is Always The Same" Thespian; "You Can't Take It With You" Performer; Artist | Jack Albertson |
+| "A Senate Investigation" Performer; "Les Ballets" Performer | Roger Price |
+| "A Senate Investigation" Performer; "Les Ballets" Performer; "Maha the Great" Performer; "Mister Proggle" Performer; "Prologue" Performer; "Roller Derby" Perfomer; "Symbol of Fire" Dancer; "The Plot Is Always The Same" Thespian; "You Can't Take It With You" Performer | Grace Hartman |
+| "A Senate Investigation" Performer; "Spring Has Come" Performer; "The Ballet Isn't Ballet Any More" Performer; "The Plot Is Always The Same" Thespian; "Tough On Love" Performer; "You Can't Take It With You" Performer | Patricia Bright |
 | "Darn It, Baby, That's Love" Performer | Dee Arlen |
+| "Darn It, Baby, That's Love" Performer; "Les Ballets" Performer; "Maha Roger" Performer; "Maha the Great" Performer; "Spring Has Come" Performer; "Symbol of Fire" Dancer; "The Plot Is Always The Same" Thespian; "Tickets, Please!" Performer | Bill Norvas |
 | "Les Ballets" Performer | The Upstarts |
+| "Les Ballets" Performer; "Maha Roger" Performer; "Maha the Great" Performer; "Spring Has Come" Performer; "The Plot Is Always The Same" Thespian; "Tickets, Please!" Performer | The Upstarts |
+| "Maha the Great" Performer; "Prologue" Performer; "The Moment I Looked Into Your Eyes" Performer; "The Plot Is Always The Same" Thespian | Mildred Hughes |
 | "Prologue" Performer | Paul Hartman |
 | "Restless" Dancer | Tommy Wonder |
+| "Restless" Dancer; "Spring Has Come" Performer; "Symbol of Fire" Dancer; "The Plot Is Always The Same" Thespian; Good Humor Man | Tommy Wonder |
+| "Restless" Singer; "The Plot Is Always The Same" Thespian | Midge Parker |
 | "Roller Derby" Perfomer | Grace Hartman |
+| "Spring Has Come" Performer; "The Plot Is Always The Same" Thespian; "Washington Square" Dancer | Dorothy Jarnac |
 | "Symbol of Fire" Dancer | Larry Kert |
 | "Symbol of Fire" Dancer | Ronnie Edwards |
 | "Symbol of Fire" Singer | Stuart Wade |
+| "Symbol of Fire" Singer; "The Moment I Looked Into Your Eyes" Performer; "The Plot Is Always The Same" Thespian; "Washington Square" Singer | Stuart Wade |
 | "The Ballet Isn't Ballet Any More" Performer | Patricia Bright |
 | "The Moment I Looked Into Your Eyes" Performer | Mildred Hughes |
 | "The Plot Is Always The Same" Thespian | Dorothy Jarnac |
@@ -336,12 +487,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Beverly Tassoni | Understudy/Swing |
+| Understudy | J Lloyd | Understudy/Swing |
+| Understudy | Perry Bruskin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Phil Ingalls |
+| Incidental Music | Harold Hastings, Phil Ingalls |
+| Orchestrations | Ted Royal |
 | composer/lyricist | Joan Edwards |
 | conductor | Phil Ingalls |
 | lyricist | Mel Tolkin |
@@ -351,6 +513,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Joan Mann |
+| Director | Mervyn Nelson |
 | assistant to the choreographer | Bob Scheerer |
 | choreographer | Joan Mann |
 | director | Mervyn Nelson |
@@ -359,6 +523,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Peggy Morrison |
+| Scenic Design | Ralph Alswang |
+| Sound Design | Masque Sound Engineering Company |
 | costume designer | Peggy Morrison |
 | scenic designer | Ralph Alswang |
 | sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -367,6 +534,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Charles Harris |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Harvey B Sabinson |
+| Producer | Arthur Klein |
 | general manager | Charles Harris |
 | general press representative | Karl Bernstein |
 | press representative | Harvey B Sabinson |
@@ -376,6 +547,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Harold Prince |
+| Stage Manager | Ted Luce |
 | assistant stage manager | Harold Smith Prince |
 | stage manager | Ted Luce |
 
@@ -387,6 +560,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | H Clay Warnick, Joan Edwards, Lucille Kallen, Lyn Duddy, Mel Tolkin |
+| Music | H Clay Warnick, Joan Edwards, Lucille Kallen, Lyn Duddy, Mel Tolkin |
+| Orchestra Personnel Manager | Harold Hastings |
+| Sketches | Edmund Rice, Harry Herrmann, Jack Roche, Ted Luce |
 | orchestra personnel manager | Hal Hastings |
 | sketches | Jack Roche |
 | theatre owner / operator | Anthony Brady Farrell |
@@ -410,17 +587,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

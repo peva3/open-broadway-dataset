@@ -87,10 +87,20 @@ people:
       role: "director (staging)"
       name: "Ralph McBane"
       person_id: "91121"
+    - department: "direction"
+      role: "Staging"
+      name: "Ralph McBane"
+      person_id: "91121"
   producers:
     - role: "producer"
       name: "Robert Gross"
       person_id: "94179"
+    - role: "Producer"
+      name: "Robert Gross"
+      person_id: "94179"
+    - role: "Producer"
+      name: "Fred Fisher"
+      person_id: "36399"
   crew: []
   orchestra: []
   replacements: []
@@ -157,6 +167,7 @@ sources:
 | --- | --- |
 | Opened | 1932-09-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -186,6 +197,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -194,6 +209,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ralph McBane |
 | director (staging) | Ralph McBane |
 
 ## Design
@@ -204,6 +220,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Fred Fisher, Robert Gross |
 | producer | Robert Gross |
 
 ## Stage Crew
@@ -218,6 +235,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Cecil Lewis |
 | playwright | Cecil Lewis |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1954-06-02"
-  closing: null
+  closing: "1954-08-08"
 counts:
   previews: null
   performances: 79
@@ -22,7 +22,7 @@ venues:
     - name: "City Center"
       city: "New York"
       start: "1954-06-02"
-      end: null
+      end: "1954-08-08"
       note: null
   pre_broadway:
     flagged: false
@@ -387,6 +387,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Enoch Snow"
+      performer: "Donald Blackey"
+      person_id: "24177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arminy Livermore; Townsperson"
+      performer: "Marilyn Bladd"
+      person_id: "73811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Policeman; Principal; Townsperson"
+      performer: "Russell Goodwin"
+      person_id: "96950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enoch Snow, Jr.; Townsperson"
+      performer: "James Martindale"
+      person_id: "51871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boatswain; Carnival Boy"
+      performer: "Robert Pagent"
+      person_id: "94634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; June Girl"
+      performer: "Mavis Ray"
+      person_id: "77282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Policeman; Townsperson"
+      performer: "William W Reynolds"
+      person_id: "111654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Bigelow"
+      performer: "Chris Robinson"
+      person_id: "pbp-chrisrobinson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -403,6 +459,10 @@ people:
       role: "composer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - department: "music"
+      role: "Musical Director"
+      name: "Julius Rudel"
+      person_id: "61356"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -415,6 +475,18 @@ people:
       role: "director"
       name: "William Hammerstein"
       person_id: "110796"
+    - department: "direction"
+      role: "Director"
+      name: "William Hammerstein"
+      person_id: "110796"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Agnes de+Mille"
+      person_id: "1397"
+    - department: "direction"
+      role: "Re-Staging"
+      name: "Robert Pagent"
+      person_id: "94634"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -427,10 +499,25 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Boyt"
+      person_id: "56949"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Center Light Opera Company"
+      person_id: "pbp-newyorkcitycenterlightoperacompany"
   crew:
     - role: "stage manager"
       name: "Hans Sondheimer"
@@ -438,262 +525,28 @@ people:
     - role: "production stage manager"
       name: "Lucia Victor"
       person_id: "69772"
+    - role: "Production Stage Manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "Stage Manager"
+      name: "Hans Sondheimer"
+      person_id: "43125"
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1994-02-20"
-  last_week: "1995-01-15"
-  weeks: 48
-  total_gross: 19796097
-  total_attendance: 378972
-  total_performances: 337
-  average_ticket: 52.24
-  average_capacity_pct: 94.5
-  best_week: "1995-01-01"
-  best_week_gross: 529154
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1994-02-20"
-      gross: 124453
-      attendance: 3097
-      capacity_pct: 96.48
-      performances: 0
-    - week: "1994-02-27"
-      gross: 280169
-      attendance: 7616
-      capacity_pct: 88.97
-      performances: 0
-    - week: "1994-03-06"
-      gross: 237022
-      attendance: 6964
-      capacity_pct: 81.36
-      performances: 0
-    - week: "1994-03-13"
-      gross: 310760
-      attendance: 8054
-      capacity_pct: 94.09
-      performances: 0
-    - week: "1994-03-20"
-      gross: 330874
-      attendance: 8195
-      capacity_pct: 95.74
-      performances: 0
-    - week: "1994-03-27"
-      gross: 332641
-      attendance: 7383
-      capacity_pct: 86.25
-      performances: 5
-    - week: "1994-04-03"
-      gross: 350049
-      attendance: 8035
-      capacity_pct: 93.87
-      performances: 8
-    - week: "1994-04-10"
-      gross: 352946
-      attendance: 8459
-      capacity_pct: 98.82
-      performances: 8
-    - week: "1994-04-17"
-      gross: 370992
-      attendance: 8433
-      capacity_pct: 98.52
-      performances: 8
-    - week: "1994-04-24"
-      gross: 190404
-      attendance: 4217
-      capacity_pct: 98.53
-      performances: 4
-    - week: "1994-05-01"
-      gross: 410542
-      attendance: 8457
-      capacity_pct: 98.8
-      performances: 8
-    - week: "1994-05-08"
-      gross: 466626
-      attendance: 8331
-      capacity_pct: 97.32
-      performances: 8
-    - week: "1994-05-15"
-      gross: 469750
-      attendance: 8322
-      capacity_pct: 97.22
-      performances: 8
-    - week: "1994-05-22"
-      gross: 479137
-      attendance: 8365
-      capacity_pct: 97.72
-      performances: 8
-    - week: "1994-05-29"
-      gross: 466688
-      attendance: 8224
-      capacity_pct: 96.07
-      performances: 8
-    - week: "1994-06-05"
-      gross: 464810
-      attendance: 8393
-      capacity_pct: 98.05
-      performances: 8
-    - week: "1994-06-12"
-      gross: 476319
-      attendance: 8460
-      capacity_pct: 98.83
-      performances: 8
-    - week: "1994-06-19"
-      gross: 493078
-      attendance: 8470
-      capacity_pct: 98.95
-      performances: 8
-    - week: "1994-06-26"
-      gross: 500065
-      attendance: 8502
-      capacity_pct: 99.32
-      performances: 8
-    - week: "1994-07-03"
-      gross: 491268
-      attendance: 8488
-      capacity_pct: 99.16
-      performances: 8
-    - week: "1994-07-10"
-      gross: 470069
-      attendance: 8371
-      capacity_pct: 97.79
-      performances: 8
-    - week: "1994-07-17"
-      gross: 481568
-      attendance: 8471
-      capacity_pct: 98.96
-      performances: 8
-    - week: "1994-07-24"
-      gross: 486987
-      attendance: 8509
-      capacity_pct: 99.4
-      performances: 8
-    - week: "1994-07-31"
-      gross: 476227
-      attendance: 8502
-      capacity_pct: 99.32
-      performances: 8
-    - week: "1994-08-07"
-      gross: 469760
-      attendance: 8493
-      capacity_pct: 99.22
-      performances: 8
-    - week: "1994-08-14"
-      gross: 474151
-      attendance: 8512
-      capacity_pct: 99.44
-      performances: 8
-    - week: "1994-08-21"
-      gross: 475478
-      attendance: 8507
-      capacity_pct: 99.38
-      performances: 8
-    - week: "1994-08-28"
-      gross: 458174
-      attendance: 8466
-      capacity_pct: 98.9
-      performances: 8
-    - week: "1994-09-04"
-      gross: 420876
-      attendance: 8143
-      capacity_pct: 95.13
-      performances: 8
-    - week: "1994-09-11"
-      gross: 371340
-      attendance: 7291
-      capacity_pct: 85.18
-      performances: 8
-    - week: "1994-09-18"
-      gross: 385291
-      attendance: 7317
-      capacity_pct: 85.48
-      performances: 8
-    - week: "1994-09-25"
-      gross: 433036
-      attendance: 8093
-      capacity_pct: 94.54
-      performances: 8
-    - week: "1994-10-02"
-      gross: 417309
-      attendance: 7836
-      capacity_pct: 91.54
-      performances: 8
-    - week: "1994-10-09"
-      gross: 441164
-      attendance: 8139
-      capacity_pct: 95.08
-      performances: 8
-    - week: "1994-10-16"
-      gross: 420445
-      attendance: 7803
-      capacity_pct: 91.16
-      performances: 8
-    - week: "1994-10-23"
-      gross: 419605
-      attendance: 7798
-      capacity_pct: 91.1
-      performances: 8
-    - week: "1994-10-30"
-      gross: 409291
-      attendance: 7813
-      capacity_pct: 91.27
-      performances: 8
-    - week: "1994-11-06"
-      gross: 400937
-      attendance: 7602
-      capacity_pct: 88.81
-      performances: 8
-    - week: "1994-11-13"
-      gross: 389372
-      attendance: 7351
-      capacity_pct: 85.88
-      performances: 8
-    - week: "1994-11-20"
-      gross: 380423
-      attendance: 7199
-      capacity_pct: 84.1
-      performances: 8
-    - week: "1994-11-27"
-      gross: 460369
-      attendance: 8270
-      capacity_pct: 96.61
-      performances: 8
-    - week: "1994-12-04"
-      gross: 409979
-      attendance: 7533
-      capacity_pct: 88.0
-      performances: 8
-    - week: "1994-12-11"
-      gross: 437095
-      attendance: 8140
-      capacity_pct: 95.09
-      performances: 8
-    - week: "1994-12-18"
-      gross: 398339
-      attendance: 7630
-      capacity_pct: 89.14
-      performances: 8
-    - week: "1994-12-25"
-      gross: 377000
-      attendance: 7477
-      capacity_pct: 87.35
-      performances: 8
-    - week: "1995-01-01"
-      gross: 529154
-      attendance: 8527
-      capacity_pct: 99.61
-      performances: 8
-    - week: "1995-01-08"
-      gross: 434500
-      attendance: 8257
-      capacity_pct: 96.46
-      performances: 8
-    - week: "1995-01-15"
-      gross: 469565
-      attendance: 8457
-      capacity_pct: 98.8
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Carousel (musical)"
   url: "https://en.wikipedia.org/wiki/Carousel_%28musical%29"
@@ -710,11 +563,12 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -731,9 +585,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Carousel
@@ -751,12 +602,13 @@ Following the spectacular success of the first Rodgers and Hammerstein musical, 
 | --- | --- |
 | Opened | 1954-06-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1954-08-08 |
 | Performances | 79 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | City Center, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -767,8 +619,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Policeman | Russell Goodwin |
+| 1st Policeman; Principal; Townsperson | Russell Goodwin |
+| 2nd Policeman; Townsperson | William W Reynolds |
 | Arminy Livermore | Marilyn Bladd |
+| Arminy Livermore; Townsperson | Marilyn Bladd |
 | Billy Bigelow | "ii" Chris Robinson |
+| Billy Bigelow | Chris Robinson |
+| Boatswain; Carnival Boy | Robert Pagent |
 | Captain | Boris Aplon |
 | Carnival Boy | Robert Pagent |
 | Carrie Pipperidge | Barbara Cook |
@@ -788,8 +645,11 @@ No pre-Broadway engagement recorded.
 | Dancer | Philip Salem |
 | Dancer | Ruby Herndon |
 | Dancer | Rudy Jenkins |
+| Dancer; June Girl | Mavis Ray |
 | David Bascombe | Stanley Carlson |
 | Enoch Snow | Don Blackey |
+| Enoch Snow | Donald Blackey |
+| Enoch Snow, Jr.; Townsperson | James Martindale |
 | Hannah Bentley | Dusty Worrall |
 | Heavenly Friend | Jay Velie |
 | Jigger Craigin | John Conte |
@@ -824,10 +684,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Julius Rudel |
 | composer | Richard Rodgers |
 | lyricist | Oscar Hammerstein II |
 | musical director | Julius Rudel |
@@ -836,6 +701,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Agnes de+Mille |
+| Director | William Hammerstein |
+| Re-Staging | Robert Pagent |
 | assistant to the director | Michael Shurtleff |
 | choreographer | Agnes De Mille |
 | director | William Hammerstein |
@@ -844,6 +712,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Boyt |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Smith |
 | costume designer | John Boyt |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -852,12 +723,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Center Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Lucia Victor |
+| Stage Manager | Hans Sondheimer |
 | production stage manager | Lucia Victor |
 | stage manager | Hans Sondheimer |
 
@@ -869,25 +743,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On "Liliom" By | Ferenc Molnár |
+| Book | Oscar Hammerstein II |
+| Book Adaptation | Benjamin F Glazer |
+| Lyrics | Oscar Hammerstein II |
+| Music | Richard Rodgers |
 | source material (based on play) | Ferenc Molnár |
 | source material (translation) | Benjamin F Glazer |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 48 |
-| First report | 1994-02-20 |
-| Last report | 1995-01-15 |
-| Total gross | $19,796,097 |
-| Paid attendance | 378,972 |
-| Reported performances | 337 |
-| Average ticket | $52.24 |
-| Average capacity | 94.5% |
-| Best week | 1995-01-01 · $529,154 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -910,18 +776,17 @@ As they wait, Jigger and Billy gamble with cards. They stake their shares of the
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Carousel (musical)](https://en.wikipedia.org/wiki/Carousel_%28musical%29) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -7,26 +7,26 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-12-25"
-  closing: null
+  closing: "1937-10-02"
 counts:
   previews: null
   performances: 236
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1936-12-25"
+      end: "1937-10-02"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1936-12-25"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -352,6 +352,209 @@ people:
       start: null
       end: null
       note: null
+    - character: "Aunt Ophelia; Desdemona; Mrs. Smith; Niesa; Supporting Cast; Sybil Hutchins; Tatiana"
+      performer: "Vera Allen"
+      person_id: "106819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"By Strauss\" Performer; \"Casanova\" Performer; \"Long As You've Got Your Health\" Performer; \"Now\" Performer; \"The Show Goes On\" Performer; \"The Show is On\" Performer; Eliza"
+      performer: "Gracie Barrie"
+      person_id: "41741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fan Dancer; Page Girl; Supporting Cast; The Broth"
+      performer: "Hazel Boffinger"
+      person_id: "44712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Parade Night\" Performers; The Angels of the Show"
+      performer: "Roy Campbell's Continentals"
+      person_id: "96496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny; Juliet; Mrs. Jackson; Supporting Cast"
+      performer: "Marie Carroll"
+      person_id: "73376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pierre; Simon Legree; The Grand Duke"
+      performer: "Andre Charise"
+      person_id: "4524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Casanova's Secretary; Lawyer Marks"
+      performer: "Hugh Ellsworth"
+      person_id: "47658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Spirit of '76; The Three Witches"
+      performer: "Peggy Gallimore"
+      person_id: "88562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Burlesque\" Announcer; \"Strawcuffsky\" Performer; Al Fleegle; Flyde Twitch; John Gielgud; Mr. Higgins; Prime Minister; Shakespeare"
+      performer: "Reginald Gardiner"
+      person_id: "92040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Now\" Dancer; Casanova"
+      performer: "Paul Haakon"
+      person_id: "87662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Three Witches; Topsy"
+      performer: "Pearl Harris"
+      person_id: "88377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Casanova's Mistress; Second Girl"
+      performer: "Jerrie Koban"
+      person_id: "54872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Epilogue\" Performer; \"Song of the Woodman\" Performer; \"Woof\" Performer; A Critic; Bert Larrimore; Mihael; Putty Nose; Ronald Taylor"
+      performer: "Bert Lahr"
+      person_id: "9880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Buy Yourself a Balloon\" Performer; \"Epilogue\" Performer; \"Josephine Waters\" Performer; A Strip Teaser; Go Go Benuti; Mlle. Leonore; Mrs. Slemp; Treasurer"
+      performer: "Beatrice Lillie"
+      person_id: "8829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"By Strauss\" Dancer; \"Little Old Lady\" Performer; \"Long as You've Got Your Health\" Dancer; \"What Has He Got?\" Performer"
+      performer: "Mitzi Mayfair"
+      person_id: "81237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Burlesque\" Announcer; A Visitor; Al Fleegle; Flyde Twitch; John Gielgud; Shakespeare"
+      performer: "John McCauley"
+      person_id: "58096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cleopatra; The Spirit of '76"
+      performer: "Marion Murray"
+      person_id: "74158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brutus; Irate Gentleman"
+      performer: "Gifford Nash"
+      person_id: "40428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Josephine Waters\" Performer; Uncle Tom"
+      performer: "Fred Nay"
+      person_id: "36568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Little Old Lady\" Performer; \"Long as You've Got Your Health\" Dancer; \"What Has He Got?\" Performer; Malcolm St. Clair"
+      performer: "Charles Walters"
+      person_id: "17119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gildenstern; The Cardinal; Warren Bruce"
+      performer: "Mortimer O'Brien"
+      person_id: "81918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Romeo; Sir Walter Raleigh"
+      performer: "Paul Owen"
+      person_id: "87890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fan Dancer"
+      performer: "Mary Philips"
+      person_id: "76179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Josephine Waters\" Performer; Casanova's Valet; Marc Antony"
+      performer: "Mischa Pompianov"
+      person_id: "80464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crunch; Gielgud's Valet; Major Domo; Mr. Brentwood; Mr. Jackson; Shylock; Skeggs; The Producer"
+      performer: "Ralph Riggs"
+      person_id: "91162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"By Strauss\" Performer; \"Now\" Performer; \"Parade Night\" Performer"
+      performer: "Robert Shafer"
+      person_id: "94797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Now\" Dancer; Little Eva; Ophelia; The Modern Girl"
+      performer: "Evelyn Thawl"
+      person_id: "33017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alphonse; Chloe; Rosencranz; Stage Manager; The Doge of Venice; \"Josephine Waters\" Performer"
+      performer: "Williem Van Loon"
+      person_id: "111791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fan Bearer"
+      performer: "Duke Williams"
+      person_id: "pbp-dukewilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -376,12 +579,40 @@ people:
       role: "lyricist"
       name: "Lorenz Hart"
       person_id: "68556"
+    - department: "music"
+      role: "Conductor"
+      name: "Gordon Jenkins"
+      person_id: "41298"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Gordon Jenkins"
+      person_id: "41298"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "direction"
       role: "director (sketches director)"
       name: "Edward Clarke Lilley"
       person_id: "27770"
     - department: "direction"
       role: "choreographer (\"casanova\")"
+      name: "Harry Losee"
+      person_id: "44189"
+    - department: "direction"
+      role: "Staging"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Alton"
+      person_id: "93688"
+    - department: "direction"
+      role: "Choreographer (\"Casanova\")"
       name: "Harry Losee"
       person_id: "44189"
     - department: "design"
@@ -392,6 +623,12 @@ people:
     - role: "producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -424,14 +661,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -440,7 +674,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -453,7 +686,7 @@ sources:
 
 # The Show is On
 
-*Original revue · opened 25 December 1936 at the Winter Garden Theatre, London*
+*Original revue · opened 25 December 1936 at the Winter Garden Theatre, New York*
 
 ## Run
 
@@ -461,47 +694,69 @@ sources:
 | --- | --- |
 | Opened | 1936-12-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-10-02 |
 | Performances | 236 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Winter Garden Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1936-12-25 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| "Burlesque" Announcer; "Strawcuffsky" Performer; Al Fleegle; Flyde Twitch; John Gielgud; Mr. Higgins; Prime Minister; Shakespeare | Reginald Gardiner |
+| "Burlesque" Announcer; A Visitor; Al Fleegle; Flyde Twitch; John Gielgud; Shakespeare | John McCauley |
 | "Buy Yourself a Balloon" Performer | Beatrice Lillie |
+| "Buy Yourself a Balloon" Performer; "Epilogue" Performer; "Josephine Waters" Performer; A Strip Teaser; Go Go Benuti; Mlle. Leonore; Mrs. Slemp; Treasurer | Beatrice Lillie |
+| "By Strauss" Dancer; "Little Old Lady" Performer; "Long as You've Got Your Health" Dancer; "What Has He Got?" Performer | Mitzi Mayfair |
 | "By Strauss" Performer | Gracie Barrie |
 | "By Strauss" Performer | Robert Shafer |
+| "By Strauss" Performer; "Casanova" Performer; "Long As You've Got Your Health" Performer; "Now" Performer; "The Show Goes On" Performer; "The Show is On" Performer; Eliza | Gracie Barrie |
+| "By Strauss" Performer; "Now" Performer; "Parade Night" Performer | Robert Shafer |
+| "Epilogue" Performer; "Song of the Woodman" Performer; "Woof" Performer; A Critic; Bert Larrimore; Mihael; Putty Nose; Ronald Taylor | Bert Lahr |
 | "Josephine Waters" Performer | Gene Ashley |
 | "Josephine Waters" Performer | Mischa Pompianov |
+| "Josephine Waters" Performer; Casanova's Valet; Marc Antony | Mischa Pompianov |
+| "Josephine Waters" Performer; Uncle Tom | Fred Nay |
+| "Little Old Lady" Performer; "Long as You've Got Your Health" Dancer; "What Has He Got?" Performer; Malcolm St. Clair | Charles Walters |
 | "Now" Dancer | Evelyn Thawl |
+| "Now" Dancer; Casanova | Paul Haakon |
+| "Now" Dancer; Little Eva; Ophelia; The Modern Girl | Evelyn Thawl |
 | "Parade Night" Performer | Roy Campbell's Continentals |
+| "Parade Night" Performers; The Angels of the Show | Roy Campbell's Continentals |
 | A Critic | Bert Lahr |
 | A Visitor | Jack McCauley |
 | Alphonse | Williem Van Loon |
+| Alphonse; Chloe; Rosencranz; Stage Manager; The Doge of Venice; "Josephine Waters" Performer | Williem Van Loon |
+| Aunt Ophelia; Desdemona; Mrs. Smith; Niesa; Supporting Cast; Sybil Hutchins; Tatiana | Vera Allen |
+| Brutus; Irate Gentleman | Gifford Nash |
 | Caesar's Ghost | Harry Rogue |
 | Casanova | Paul Haakon |
 | Casanova's Maid | Mildred Webb |
 | Casanova's Major Domo | Kenneth Bostock |
+| Casanova's Mistress; Second Girl | Jerrie Koban |
 | Casanova's Secretary | Hugh Ellsworth |
+| Casanova's Secretary; Lawyer Marks | Hugh Ellsworth |
+| Cleopatra; The Spirit of '76 | Marion Murray |
+| Crunch; Gielgud's Valet; Major Domo; Mr. Brentwood; Mr. Jackson; Shylock; Skeggs; The Producer | Ralph Riggs |
 | Fan Bearer | Williams |
+| Fan Bearer | Duke Williams |
 | Fan Dancer | Dorothy Daly |
 | Fan Dancer | Jean Moorehead |
 | Fan Dancer | Marion Allen |
+| Fan Dancer | Mary Philips |
 | Fan Dancer | Mary Phillips |
 | Fan Dancer | Sherry Stuart |
+| Fan Dancer; Page Girl; Supporting Cast; The Broth | Hazel Boffinger |
+| Fanny; Juliet; Mrs. Jackson; Supporting Cast | Marie Carroll |
 | First Girl | Jane Lane |
+| Gildenstern; The Cardinal; Warren Bruce | Mortimer O'Brien |
 | Irate Gentleman | Gifford Nash |
 | John Gielgud | Reginald Gardiner |
 | Madame Pompadour | Irene Kelly |
@@ -511,8 +766,10 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Othello | Richard Satterfield |
 | Performer | Marie Carroll |
 | Performer | Mitzi Mayfair |
+| Pierre; Simon Legree; The Grand Duke | Andre Charise |
 | Queen Elizabeth | Gertrude Medwin |
 | Romeo | Paul Owen |
+| Romeo; Sir Walter Raleigh | Paul Owen |
 | Second Girl | Jerrie Koban |
 | Supporting Cast | Vera Allen |
 | The Broth | Hazel Boffinger |
@@ -521,9 +778,11 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | The Grand Duke | Andre Charise |
 | The Spirit of '76 | Doris Donaldson |
 | The Spirit of '76 | Marion Murray |
+| The Spirit of '76; The Three Witches | Peggy Gallimore |
 | The Three Witches | June McNulty |
 | The Three Witches | Pearl Harris |
 | The Three Witches | Peggy Gallimore |
+| The Three Witches; Topsy | Pearl Harris |
 | Third Girl | Helen Ecklund |
 | Uncle Tom | Fred Nay |
 
@@ -533,10 +792,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Hans Spialek, Robert Russell Bennett |
+| Conductor | Gordon Jenkins |
+| Orchestrations | Gordon Jenkins |
 | composer | Arthur Schwartz |
 | composer (additional music) | Arthur Schwartz |
 | conductor | Gordon Jenkins |
@@ -547,6 +813,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Alton |
+| Choreographer ("Casanova") | Harry Losee |
+| Staging | Vincente Minnelli |
 | choreographer ("casanova") | Harry Losee |
 | director (sketches director) | Edward Clarke Lilley |
 
@@ -560,6 +829,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Messrs Shubert |
 
 ## Stage Crew
@@ -574,6 +844,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Mr. Gielgud Passes By" | Moss Hart |
+| Additional Lyrics | EY Harburg, Herman Hupfeld, Howard Dietz, Ira Gershwin, Lorenz Hart, Norman Zeno, Stanley Adams |
+| Additional Music | Arthur Schwartz, George Gershwin, Harold Arlen, Herman Hupfeld, Hoagy Carmichael, Richard Rodgers, Will Irwin |
+| Conception | Vincente Minnelli |
+| Lyrics | Ted Fetter |
+| Music | Vernon Duke |
+| Production Design | Vincente Minnelli |
+| Sketch Direction | Edward Clarke Lilley |
+| Sketches | David Freedman |
 | bookwriter | Vincente Minnelli |
 
 ## Box Office
@@ -594,9 +873,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -605,9 +882,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

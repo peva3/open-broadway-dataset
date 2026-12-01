@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1944-11-21"
       end: "1945-11-17"
@@ -142,12 +142,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Margaret"
+      performer: "Mrs. Priestly Morrison"
+      person_id: "pbp-mrspriestlymorrison"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Staging"
       name: "George S Kaufman"
       person_id: "39348"
     - department: "design"
@@ -166,12 +177,42 @@ people:
       role: "costume designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Albert Alloy"
+      person_id: "1997"
+    - department: "design"
+      role: "Hair Design"
+      name: "Charles of the Ritz"
+      person_id: "pbp-charlesoftheritz"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Charles of the Ritz"
+      person_id: "pbp-charlesoftheritz"
+    - department: "design"
+      role: "Wig Design"
+      name: "Alfred Barris"
+      person_id: "2867"
   producers:
     - role: "producer"
       name: "Max Gordon"
       person_id: "77337"
+    - role: "Producer"
+      name: "Max Gordon"
+      person_id: "77337"
   crew:
     - role: "stage manager"
+      name: "Barbara Adams"
+      person_id: "8104"
+    - role: "Stage Manager"
       name: "Barbara Adams"
       person_id: "8104"
   orchestra: []
@@ -233,7 +274,7 @@ sources:
 
 # The Late George Apley
 
-*Original play · opened 21 November 1944 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 21 November 1944 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -247,11 +288,12 @@ The narrative begins in the early 1930s. Wealthy Bostonian John Apley engages a 
 | --- | --- |
 | Opened | 1944-11-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-11-17 |
 | Performances | 384 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -276,6 +318,7 @@ No pre-Broadway engagement recorded.
 | Julian H. Dole | Howard St John |
 | Lydia Leyton | Ivy Troutman |
 | Margaret | Priestly Morrison |
+| Margaret | Mrs. Priestly Morrison |
 | Roger Newcombe | Percy Waram |
 | Wilson | Byron Russell |
 
@@ -285,6 +328,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -293,12 +340,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stewart Chaney |
+| Hair Design | Charles of the Ritz |
+| Lighting Design | Albert Alloy |
+| Make-Up Design | Charles of the Ritz |
+| Scenic Design | Stewart Chaney |
+| Wig Design | Alfred Barris |
 | costume designer | Stewart Chaney |
 | hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Albert Alloy |
@@ -308,6 +362,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Kenneth Gray |
+| Casting | Myra Hampton Streger |
+| General Manager | Ben A Boyar |
+| Press Representative | John Peter Toohey |
+| Producer | Max Gordon |
 | advertising | Kenneth Gray |
 | casting | Myra Hampton Streger |
 | general manager | Ben A Boyar |
@@ -318,6 +377,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Barbara Adams |
 | stage manager | Barbara Adams |
 
 ## Orchestra
@@ -328,6 +388,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Pulitzer Prize-winning Novel | John P Marquand |
+| Writer | George S Kaufman, John P Marquand |
 | playwright | John P Marquand |
 
 ## Box Office

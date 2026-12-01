@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-01-13"
   opening: "1992-01-27"
   closing: "1992-02-01"
 counts:
-  previews: null
+  previews: 16
   performances: 7
   intermissions: 0
 runtime_minutes: null
@@ -58,12 +58,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Yvette"
+      performer: "Susan Cella"
+      person_id: "102054"
+      covers: null
+      start: null
+      end: null
+    - character: "Benny"
+      performer: "Daniel Oreskes"
+      person_id: "21029"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John Ferraro"
+      person_id: "57446"
+    - department: "direction"
+      role: "Director"
       name: "John Ferraro"
       person_id: "57446"
     - department: "design"
@@ -82,10 +98,32 @@ people:
       role: "sound designer"
       name: "Raymond D Schilke"
       person_id: "91695"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Loren Sherman"
+      person_id: "68543"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Design"
+      name: "Raymond Schilke"
+      person_id: "pbp-raymondschilke"
   producers:
     - role: "producer"
       name: "Inc. Weissman Productions"
       person_id: "109646"
+    - role: "Producer"
+      name: "Weissman Productions, Inc."
+      person_id: "pbp-weissmanproductionsinc"
+    - role: "Producer"
+      name: "Roger Alan Gindi"
+      person_id: "95340"
   crew:
     - role: "stage manager"
       name: "Dan Hild"
@@ -93,6 +131,12 @@ people:
     - role: "production stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "Production Stage Manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "Stage Manager"
+      name: "Dan Hild"
+      person_id: "20662"
   orchestra: []
   replacements: []
 box_office:
@@ -139,11 +183,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -171,7 +212,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1992-01-27 |
-| Previewed from | — |
+| Previewed from | 1992-01-13 |
+| Previews | 16 |
 | Closed | 1992-02-01 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -196,7 +238,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Benny | Daniel Oreskes | Understudy/Swing |
+| Yvette | Susan Cella | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -206,12 +255,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Ferraro |
 | director | John Ferraro |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Dennis Parichy |
+| Scenic Design | Loren Sherman |
+| Sound Design | Raymond Schilke |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Dennis Parichy |
 | scenic designer | Loren Sherman |
@@ -221,6 +275,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Pat McCorkle |
+| Company Manager | Peter Bogyo |
+| General Manager | Gindi Theatrical Management |
+| General Press Representative | Shirley Herz |
+| Producer | Roger Alan Gindi, Weissman Productions, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Pat McCorkle |
 | company manager | Peter Bogyo |
@@ -232,6 +292,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Karen Armstrong |
+| Stage Manager | Dan Hild |
 | production stage manager | Karen Armstrong |
 | stage manager | Dan Hild |
 
@@ -243,6 +305,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced under the auspices of | The Broadway Alliance |
+| Writer | Abraham Tetenbaum |
 | playwright | Abraham Tetenbaum |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -277,15 +341,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

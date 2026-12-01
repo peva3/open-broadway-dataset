@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-03-27"
   opening: "2001-04-26"
   closing: "2001-05-13"
 counts:
@@ -247,7 +247,117 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Doc Robinson; Pap"
+      performer: "Stephen Lee Anderson"
+      person_id: "101322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susie Rogers"
+      performer: "Élan Luz Rivera"
+      person_id: "pbp-elanluzrivera"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Doc Robinson; Gideon Temple; Injun Joe; Judge Thatcher; Lanyard Bellamy; Pap"
+      performer: "Patrick Boll"
+      person_id: "87149"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ben Rogers; Joe Harper"
+      performer: "Michael Burton"
+      person_id: "78507"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Doc Robinson; Gideon Temple; Lanyard Bellamy; Lemuel Dobbins; Muff Potter; Pap; Reverend Sprague"
+      performer: "John Herrera"
+      person_id: "57712"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Amy Lawrence; Becky Thatcher"
+      performer: "Kate Reinders"
+      person_id: "62115"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Elise Santora"
+      person_id: "29440"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Thatcher"
+      performer: "Richard Poe"
+      person_id: "93046"
+      covers: null
+      start: null
+      end: null
+    - character: "Lemuel Dobbins; Reverend Sprague"
+      performer: "Stephen Lee Anderson"
+      person_id: "101322"
+      covers: null
+      start: null
+      end: null
+    - character: "Sid Sawyer"
+      performer: "Pierce Cravens"
+      person_id: "90141"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Polly; Widow Douglas"
+      performer: "Stacia Fernandez"
+      person_id: "100755"
+      covers: null
+      start: null
+      end: null
+    - character: "Huckleberry Finn"
+      performer: "Joe Gallagher"
+      person_id: "56322"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom Sawyer"
+      performer: "Blake Hackler"
+      person_id: "11713"
+      covers: null
+      start: null
+      end: null
+    - character: "Becky Thatcher"
+      performer: "Nikki M James"
+      person_id: "84847"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom Sawyer"
+      performer: "Erik J McCormack"
+      person_id: "31343"
+      covers: null
+      start: null
+      end: null
+    - character: "Widow Douglas"
+      performer: "Amy Jo Phillips"
+      person_id: "4382"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Polly"
+      performer: "Sally Wilfert"
+      person_id: "98002"
+      covers: null
+      start: null
+      end: null
+    - character: "Huckleberry Finn"
+      performer: "Tommar Wilson"
+      person_id: "105700"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -267,6 +377,26 @@ people:
       role: "musical director"
       name: "Paul Gemignani"
       person_id: "87628"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Nicholas Archer"
+      person_id: "84531"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Incidental Music"
+      name: "David Krane"
+      person_id: "21932"
     - department: "direction"
       role: "assistant director"
       name: "Darren Katz"
@@ -291,6 +421,30 @@ people:
       role: "director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Choreographer"
+      name: "David Marques"
+      person_id: "22039"
+    - department: "direction"
+      role: "Additional Choreography"
+      name: "Jodi Moccia"
+      person_id: "56192"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Rommy Sandhu"
+      person_id: "95588"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Darren Katz"
+      person_id: "21326"
+    - department: "direction"
+      role: "Assistant Fight Director"
+      name: "David DeBesse"
+      person_id: "21665"
     - department: "design"
       role: "costume designer"
       name: "\"i\" Anthony Powell"
@@ -347,8 +501,80 @@ people:
       role: "associate costume designer"
       name: "Scott Traugott"
       person_id: "99074"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Heidi Ettinger"
+      person_id: "44926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anthony Powell"
+      person_id: "6241"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Lewis Mead"
+      person_id: "67042"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Wig Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Douglas Cox"
+      person_id: "25653"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Curtis Wallin"
+      person_id: "20147"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Cory Ching"
+      person_id: "19853"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Michele Disco"
+      person_id: "79377"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Charles Vorce"
+      person_id: "17086"
   producers:
     - role: "producer"
+      name: "WattDobie Productions"
+      person_id: "109572"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Producer"
       name: "WattDobie Productions"
       person_id: "109572"
   crew:
@@ -361,6 +587,15 @@ people:
     - role: "assistant stage manager"
       name: "Scott Rollison"
       person_id: "99049"
+    - role: "Production Manager"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Stage Manager"
+      name: "David Hyslop"
+      person_id: "21874"
+    - role: "Assistant Stage Manager"
+      name: "Scott Taylor Rollison"
+      person_id: "99072"
   orchestra:
     - instrument: "percussion"
       performer: "Charles Descarfino"
@@ -409,6 +644,82 @@ people:
     - instrument: "viola"
       performer: "Shelly Holland Moritz"
       person_id: "99734"
+      chair: null
+    - instrument: "Bass"
+      performer: "Kermit Driscoll"
+      person_id: "63553"
+      chair: null
+    - instrument: "Cello"
+      performer: "Deborah Assaael"
+      person_id: "22661"
+      chair: null
+    - instrument: "Drums"
+      performer: "Larry Lelli"
+      person_id: "64743"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Lawrence DiBello"
+      person_id: "65282"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Gordon Titcomb"
+      person_id: "41362"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Greg Utzig"
+      person_id: "41919"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Andrew Schwartz"
+      person_id: "4794"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Charles Descarfino"
+      person_id: "16169"
+      chair: null
+    - instrument: "Piano"
+      performer: "Paul Ford"
+      person_id: "87607"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dean Plank"
+      person_id: "22588"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Phil Granger"
+      person_id: "89578"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Hiro Noguchi"
+      person_id: "47088"
+      chair: null
+    - instrument: "Viola"
+      performer: "Shelley Holland Moritz"
+      person_id: "99715"
+      chair: null
+    - instrument: "Violin"
+      performer: "Andrea Andros"
+      person_id: "pbp-andreaandros"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jonathan Kass"
+      person_id: "pbp-jonathankass"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Kelly Peral"
+      person_id: "63103"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Scott Shachter"
+      person_id: "99058"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Thomas Sefcovic"
+      person_id: "104750"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Martha Hyde"
+      person_id: "pbp-marthahyde"
       chair: null
   replacements: []
 box_office:
@@ -504,11 +815,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -546,7 +855,8 @@ The musical is the story of a fourteen-year-old boy growing up in the heartland 
 | Field | Value |
 | --- | --- |
 | Opened | 2001-04-26 |
-| Previewed from | — |
+| Previewed from | 2001-03-27 |
+| Previews | unknown |
 | Closed | 2001-05-13 |
 | Performances | 21 |
 | Intermissions | 1 |
@@ -567,6 +877,7 @@ No pre-Broadway engagement recorded.
 | Aunt Polly | Linda Purl |
 | Becky Thatcher | Kristen Bell |
 | Ben Rogers | Tommar Wilson |
+| Doc Robinson; Pap | Stephen Lee Anderson |
 | George Bellamy | Joe Gallagher |
 | Gideon Temple | Ric Stoneback |
 | Huckleberry Finn | Jim Poulos |
@@ -591,6 +902,7 @@ No pre-Broadway engagement recorded.
 | Sally Bellamy | Stacia Fernandez |
 | Sereny Harper | Donna Lee Marshall |
 | Sid Sawyer | Marshall Pailet |
+| Susie Rogers | Élan Luz Rivera |
 | Tom Sawyer | Joshua Park |
 | Widow Douglas | Jane Connell |
 
@@ -598,12 +910,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aunt Polly | Sally Wilfert | Understudy/Swing |
+| Aunt Polly; Widow Douglas | Stacia Fernandez | Understudy/Swing |
+| Becky Thatcher | Nikki M James | Understudy/Swing |
+| Huckleberry Finn | Tommar Wilson | Understudy/Swing |
+| Huckleberry Finn | Joe Gallagher | Understudy/Swing |
+| Judge Thatcher | Richard Poe | Understudy/Swing |
+| Lemuel Dobbins; Reverend Sprague | Stephen Lee Anderson | Understudy/Swing |
+| Sid Sawyer | Pierce Cravens | Understudy/Swing |
+| Swing | Elise Santora | Understudy/Swing |
+| Swing; Amy Lawrence; Becky Thatcher | Kate Reinders | Understudy/Swing |
+| Swing; Ben Rogers; Joe Harper | Michael Burton | Understudy/Swing |
+| Swing; Doc Robinson; Gideon Temple; Injun Joe; Judge Thatcher; Lanyard Bellamy; Pap | Patrick Boll | Understudy/Swing |
+| Swing; Doc Robinson; Gideon Temple; Lanyard Bellamy; Lemuel Dobbins; Muff Potter; Pap; Reverend Sprague | John Herrera | Understudy/Swing |
+| Tom Sawyer | Blake Hackler | Understudy/Swing |
+| Tom Sawyer | Erik J McCormack | Understudy/Swing |
+| Widow Douglas | Amy Jo Phillips | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Nicholas Archer |
+| Conductor | Paul Gemignani |
+| Incidental Music | David Krane |
+| Music Orchestrations | Michael Starobin |
+| Musical Director | Paul Gemignani |
 | associate conductor | Nicholas Archer |
 | lyricist | Don Schlitz |
 | musical director | Paul Gemignani |
@@ -613,6 +951,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Choreography | Jodi Moccia |
+| Assistant Director | Darren Katz |
+| Assistant Fight Director | David DeBesse |
+| Associate Choreographer | Rommy Sandhu |
+| Choreographer | David Marques |
+| Director | Scott Ellis |
 | assistant director | Darren Katz |
 | associate choreographer | Rommy Sandhu |
 | choreographer | David Marques |
@@ -624,6 +968,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Cory Ching |
+| Assistant Lighting Designer | Michele Disco |
+| Assistant Set Designer | Bryan Johnson, Curtis Wallin |
+| Assistant Sound Designer | Charles Vorce |
+| Associate Costume Designer | Scott Traugott |
+| Associate Lighting Designer | Douglas Cox |
+| Associate Set Designer | Richard Jaris |
+| Costume Design | Anthony Powell |
+| Hair Design | David Brian Brown |
+| Lighting Design | Kenneth Posner |
+| Make-up Designer | Randy Houston Mercer |
+| Scenic Design | Heidi Ettinger |
+| Sound Design | Lewis Mead |
+| Wig Design | David Brian Brown |
 | assistant costume designer | Cory Ching |
 | assistant lighting designer | Michele Disco |
 | assistant scenic designer | Curtis Wallin |
@@ -643,6 +1001,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Shelley Ott |
+| Casting | Jim Carnahan |
+| Company Manager | Sean Free |
+| Developmental Casting | Bernard Telsey |
+| General Manager | Devin Keudell |
+| General Press Representative | Aperture Public Relations |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs |
+| Producer | James L Nederlander, James M Nederlander, Nederlander Presentations Inc, WattDobie Productions |
 | advertising | Inc. Spotco |
 | associate company manager | Shelley Ott |
 | company manager | Sean Free |
@@ -656,6 +1024,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Scott Taylor Rollison |
+| Production Manager | Arthur P Siccardi |
+| Stage Manager | David Hyslop |
 | assistant stage manager | Scott Rollison |
 | production manager | Arthur Siccardi |
 | stage manager | David Hyslop |
@@ -664,6 +1035,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Kermit Driscoll |
+| Cello | Deborah Assaael |
+| Drums | Larry Lelli |
+| French Horn | Lawrence DiBello |
+| Guitar | Andrew Schwartz, Gordon Titcomb, Greg Utzig |
+| Percussion | Charles Descarfino |
+| Piano | Paul Ford |
+| Trombone | Dean Plank |
+| Trumpet | Hiro Noguchi, Phil Granger |
+| Viola | Shelley Holland Moritz |
+| Violin | Andrea Andros, Jonathan Kass |
+| Woodwind | Kelly Peral, Martha Hyde, Scott Shachter, Thomas Sefcovic |
 | bass | Kermit Driscoll |
 | cello | Deborah Assaael |
 | drums | Larry Lelli |
@@ -681,6 +1064,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | Mark Twain |
+| Book | Ken Ludwig |
+| Concert Mistress | Marilyn Reynolds |
+| Dance Arrangements | David Krane |
+| Dance Captain | Elise Santora |
+| Dialect Coach | Kate Wilson |
+| Dulcimer | Erik J McCormack |
+| Fiddle | Blake Hackler |
+| Fight Direction | Rick Sordelet |
+| House Contractor | Phil Granger |
+| Lyrics | Don Schlitz |
+| Music | Don Schlitz |
+| Music Copying | Miller Music Services |
+| Musical Coordinator | Ronald Sell |
+| Photographer | Joan Marcus |
+| Production Supervisor | Beverley Randolph |
+| Special Effects | Chic Silber |
+| Synthesizer | Nicholas Archer |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Theatrical Services, Inc. |
 | automated lighting programmer | Paul J Sonnleitner |
 | bookwriter | Ken Ludwig |
 | dance captain | Elise Santora |
@@ -741,12 +1144,9 @@ At the annual town picnic the festivities start with the exploration of McDougal
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-12-26"
   opening: "1972-01-03"
   closing: "1972-01-15"
 counts:
-  previews: null
+  previews: 9
   performances: 16
   intermissions: 0
 runtime_minutes: null
@@ -184,12 +184,48 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Asst. Commissioner; Second Bellboy"
+      performer: "Tom Alway"
+      person_id: "105276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean; Second Commissioner"
+      performer: "Wyman Pendleton"
+      person_id: "112153"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Pontagnac; Roubillon"
+      performer: "John Cutts"
+      person_id: "57201"
+      covers: null
+      start: null
+      end: null
+    - character: "Armandine; Lucienne; Ulla"
+      performer: "Jeanette Landis"
+      person_id: "53887"
+      covers: null
+      start: null
+      end: null
+    - character: "Vatelin"
+      performer: "Hamish Robertson"
+      person_id: "43025"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jean Gascon"
+      person_id: "53563"
+    - department: "direction"
+      role: "Director"
       name: "Jean Gascon"
       person_id: "53563"
     - department: "design"
@@ -198,6 +234,14 @@ people:
       person_id: "1757"
     - department: "design"
       role: "lighting designer"
+      name: "Gil Wechsler"
+      person_id: "40452"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alan Barlow"
+      person_id: "1757"
+    - department: "design"
+      role: "Lighting Design"
       name: "Gil Wechsler"
       person_id: "40452"
   producers:
@@ -210,8 +254,14 @@ people:
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
   crew:
     - role: "stage manager"
+      name: "Elspeth Gaylor"
+      person_id: "30461"
+    - role: "Stage Manager"
       name: "Elspeth Gaylor"
       person_id: "30461"
   orchestra: []
@@ -245,12 +295,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -276,7 +323,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1972-01-03 |
-| Previewed from | — |
+| Previewed from | 1971-12-26 |
+| Previews | 9 |
 | Closed | 1972-01-15 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -294,6 +342,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Armandine | Patricia Gage |
 | Asst. Commissioner | Tom Alway |
+| Asst. Commissioner; Second Bellboy | Tom Alway |
 | Clara | Jeanette Landis |
 | Commissioner | Hamish Robertson |
 | Gerome | Joseph Maher |
@@ -303,6 +352,7 @@ No pre-Broadway engagement recorded.
 | Hotel Guest | Luke Wymes |
 | Hotel Guest | Barbara Lester |
 | Hotel Manager | John Cutts |
+| Jean; Second Commissioner | Wyman Pendleton |
 | Lucienne | Roberta Maxwell |
 | Mme. Pinchard | Helen Burns |
 | Mme. Pontignac | Tudi Wiggins |
@@ -319,7 +369,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Armandine; Lucienne; Ulla | Jeanette Landis | Understudy/Swing |
+| Pontagnac; Roubillon | John Cutts | Understudy/Swing |
+| Vatelin | Hamish Robertson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -329,12 +387,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jean Gascon |
 | director | Jean Gascon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Gil Wechsler |
+| Scenic Design | Alan Barlow |
 | lighting designer | Gil Wechsler |
 | scenic designer | Alan Barlow |
 
@@ -342,6 +403,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Lee Solters, Marilynn LeVine |
+| Producer | David Merrick |
 | press representative | Lee Solters |
 | producer | David Merrick |
 | producer (in association with) | Byron Goldman |
@@ -351,6 +414,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Elspeth Gaylor |
 | stage manager | Elspeth Gaylor |
 
 ## Orchestra
@@ -359,7 +423,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book Adaptation | Paxton Whitehead |
+| Book Adaptor | Suzanne Grossman |
+| Produced in association with | Byron Goldman |
+| Writer | Georges Feydeau |
 
 ## Box Office
 
@@ -379,8 +448,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -388,7 +455,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

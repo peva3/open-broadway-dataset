@@ -9,12 +9,12 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-09-23"
   opening: "2010-10-14"
   closing: "2011-01-09"
 counts:
-  previews: null
-  performances: 0
+  previews: 24
+  performances: 101
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -114,7 +114,57 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Marquise-Therese Du Parc"
+      performer: "Lisa Joyce"
+      person_id: "68004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madeline Bejart"
+      performer: "Sally Wingert"
+      person_id: "98004"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Elomire"
+      performer: "Michael Milligan"
+      person_id: "78989"
+      covers: null
+      start: null
+      end: null
+    - character: "Bejart; De Brie; Rene Du Parc; Valere"
+      performer: "Steve Routman"
+      person_id: "101582"
+      covers: null
+      start: null
+      end: null
+    - character: "Valere"
+      performer: "Robert Lonsdale"
+      person_id: "94443"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorine"
+      performer: "Lisa Joyce"
+      person_id: "68004"
+      covers: null
+      start: null
+      end: null
+    - character: "Catherine De Brie; Madeline Bejart; Marquise-Therese Du Parc; The Princess"
+      performer: "Deanne Lorette"
+      person_id: "22619"
+      covers: null
+      start: null
+      end: null
+    - character: "The Princess"
+      performer: "Liza Sadovy"
+      person_id: "68160"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -130,6 +180,18 @@ people:
       role: "director"
       name: "Matthew Warchus"
       person_id: "76790"
+    - department: "direction"
+      role: "Director"
+      name: "Matthew Warchus"
+      person_id: "76790"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Beatrice Terry"
+      person_id: "8899"
+    - department: "direction"
+      role: "Choreographer"
+      name: "SiÃ¢n Williams"
+      person_id: "100366"
     - department: "design"
       role: "associate costume designer"
       name: "Barry Doss"
@@ -162,6 +224,54 @@ people:
       role: "associate lighting designer"
       name: "Ted Mather"
       person_id: "103246"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Design"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Hair Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Barry Doss"
+      person_id: "8525"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ted Mather"
+      person_id: "103246"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Ben Davies"
+      person_id: "pbp-bendavies"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "James Humphrey"
+      person_id: "pbp-jameshumphrey"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Josh Liebert"
+      person_id: "60312"
   producers:
     - role: "producer"
       name: "Bud Martin"
@@ -169,11 +279,47 @@ people:
     - role: "producer (in association with)"
       name: "Richard Winkler"
       person_id: "93268"
+    - role: "Producer"
+      name: "Scott Landis &amp; Sonia Friedman Productions"
+      person_id: "pbp-scottlandisampsoniafriedmanproductions"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "Bob Boyett/Tim Levy"
+      person_id: "pbp-bobboyetttimlevy"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Producer"
+      name: "Dan Frishwasser"
+      person_id: "pbp-danfrishwasser"
+    - role: "Producer"
+      name: "Bud Martin"
+      person_id: "13380"
+    - role: "Producer"
+      name: "Philip Morgaman/Frankie J. Grande"
+      person_id: "pbp-philipmorgamanfrankiejgrande"
+    - role: "Producer"
+      name: "Stephanie P. McClelland/Hagemann-Rosenthal"
+      person_id: "pbp-stephaniepmcclellandhagemannrosenthal"
   crew:
     - role: "production stage manager"
       name: "Ira Mont"
       person_id: "48368"
     - role: "stage manager"
+      name: "Matthew Lacey"
+      person_id: "76722"
+    - role: "Production Stage Manager"
+      name: "Ira Mont"
+      person_id: "48368"
+    - role: "Stage Manager"
       name: "Matthew Lacey"
       person_id: "76722"
   orchestra: []
@@ -316,11 +462,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -359,9 +502,10 @@ La Bête is a 1991 comedy play by American playwright David Hirson. Written in r
 | Field | Value |
 | --- | --- |
 | Opened | 2010-10-14 |
-| Previewed from | — |
+| Previewed from | 2010-09-23 |
+| Previews | 24 |
 | Closed | 2011-01-09 |
-| Performances | unknown |
+| Performances | 101 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
@@ -382,8 +526,10 @@ No pre-Broadway engagement recorded.
 | Dorine | Greta Lee |
 | Elomire | David Hyde Pierce |
 | Madeleine Bejart | Sally Wingert |
+| Madeline Bejart | Sally Wingert |
 | Marquise - Theresa Du Parc | Deanne Lorette |
 | Marquise - Theresa Du Parc | Lisa Joyce |
+| Marquise-Therese Du Parc | Lisa Joyce |
 | Rene Du Parc | Robert Lonsdale |
 | The Princess | Joanna Lumley |
 | Valere | Mark Rylance |
@@ -392,7 +538,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bejart; De Brie; Rene Du Parc; Valere | Steve Routman | Understudy/Swing |
+| Catherine De Brie; Madeline Bejart; Marquise-Therese Du Parc; The Princess | Deanne Lorette | Understudy/Swing |
+| Dorine | Lisa Joyce | Understudy/Swing |
+| Elomire | Michael Milligan | Understudy/Swing |
+| The Princess | Liza Sadovy | Understudy/Swing |
+| Valere | Robert Lonsdale | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -404,6 +561,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Beatrice Terry |
+| Choreographer | SiÃ¢n Williams |
+| Director | Matthew Warchus |
 | associate director | Beatrice Terry |
 | director | Matthew Warchus |
 
@@ -411,6 +571,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Ben Davies, James Humphrey |
+| Assistant Sound Designer | Josh Liebert |
+| Associate Costume Designer | Barry Doss |
+| Associate Lighting Designer | Ted Mather |
+| Associate Scenic Designer | Nancy Thun |
+| Associate Sound Designer | Christopher Cronin |
+| Costume Design | Mark Thompson |
+| Hair Design | Campbell Young Associates |
+| Lighting Design | Hugh Vanstone |
+| Make-Up Design | Campbell Young Associates |
+| Sound Design | Simon Baker |
 | associate costume designer | Barry Doss |
 | associate lighting designer | Ted Mather |
 | associate scenic designer | Nancy Thun |
@@ -424,6 +595,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | John E Gendron |
+| General Press Representative | The Hartman Group |
+| Marketing | Anne Rippey, Type A Marketing |
+| Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto |
+| Producer | Bob Boyett/Tim Levy, Bud Martin, Dan Frishwasser, Max Cooper, Philip Morgaman/Frankie J. Grande, Roger Berlind, Roy Furman, Scott Landis &amp; Sonia Friedman Productions, Stephanie P. McClelland/Hagemann-Rosenthal, TulchinBartner Productions |
+| UK Casting | Lisa Makin |
+| US Casting | Jim Carnahan |
 | advertising | Inc. Spotco |
 | casting | Jim Carnahan |
 | casting (uk) | Lisa Makin |
@@ -440,6 +619,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ira Mont |
+| Stage Manager | Matthew Lacey |
 | production stage manager | Ira Mont |
 | stage manager | Matthew Lacey |
 
@@ -451,6 +632,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Supervisor | Terry King |
+| Joanna Lumley and Mark Rylance appeared with the permission of | Actors' Equity Association |
+| Mask Work | Roddy Maude-Roxby |
+| Original Music | Claire van+Kampen |
+| Photographer | Joan Marcus |
+| Playwright | David Hirson |
+| Produced in Association with | 1001 Nights Productions, Richard Winkler |
+| Production Management | Aurora Productions |
+| Set Design | Mark Thompson |
+| U.K. General Management | Sonia Friedman Productions |
+| US General Management | RichardsCliman Inc |
 | general management assistant | Cesar Hawas |
 | playwright | David Hirson |
 | production photographer | Joan Marcus |
@@ -495,14 +687,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

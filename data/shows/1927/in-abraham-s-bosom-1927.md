@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-09-06"
-  closing: null
+  closing: "1927-11-01"
 counts:
   previews: null
   performances: 88
@@ -22,7 +22,7 @@ venues:
     - name: "Provincetown Playhouse"
       city: "New York"
       start: "1927-09-06"
-      end: null
+      end: "1927-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Neilly McNeill; Neilly McNeill"
+      performer: "Stanley Greene"
+      person_id: "100881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Muh Hack"
+      performer: "Abbie Mitchell Cook"
+      person_id: "523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bud Gaskins"
+      performer: "Frank Wilson"
+      person_id: "36095"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,10 +136,17 @@ people:
       role: "director (staging)"
       name: "Jasper Deeter"
       person_id: "53214"
+    - department: "direction"
+      role: "Staging"
+      name: "Jasper Deeter"
+      person_id: "53214"
   producers:
     - role: "producer"
       name: "Provincetown Playhouse"
       person_id: "90458"
+    - role: "Producer"
+      name: "Provincetown Playhouse Guild Association"
+      person_id: "pbp-provincetownplayhouseguildassociation"
   crew: []
   orchestra: []
   replacements: []
@@ -154,7 +182,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,12 +219,13 @@ In Abraham's Bosom is a play by American dramatist Paul Green. He was based in N
 | --- | --- |
 | Opened | 1927-09-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-11-01 |
 | Performances | 88 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Provincetown Playhouse, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -208,6 +236,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Abraham McCranie | Frank Wilson |
+| Bud Gaskins | Frank Wilson |
 | Colonel McCranie | L Rufus Hill |
 | Douglass McCranie | R J Huey |
 | Eddie Williams | Melvin Greene |
@@ -215,8 +244,10 @@ No pre-Broadway engagement recorded.
 | Lanie Horton | Armithine Lattimer |
 | Lije Hunneycutt | Thomas Mosley |
 | Lonnie McCranie | George Denny |
+| Muh Hack | Abbie Mitchell Cook |
 | Muh Mack | Abbie Mitchell |
 | Neilly McNeill | Stanley Greene |
+| Neilly McNeill; Neilly McNeill | Stanley Greene |
 | Puny Avery | James Dunmore |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -224,6 +255,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -233,6 +268,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jasper Deeter |
 | director (staging) | Jasper Deeter |
 
 ## Design
@@ -243,6 +279,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Provincetown Playhouse Guild Association |
 | producer | Provincetown Playhouse |
 
 ## Stage Crew
@@ -257,6 +294,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Paul Green |
 | playwright | Paul Green |
 
 ## Box Office
@@ -278,7 +316,6 @@ Abe McCranie is a mixed-race African-American field worker, the son of Colonel M
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

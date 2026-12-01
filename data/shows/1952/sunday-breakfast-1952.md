@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1952-05-28"
       end: "1952-06-08"
@@ -79,6 +79,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "George Decker"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Decker"
+      performer: "Douglass Watson"
+      person_id: "25774"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -91,14 +105,37 @@ people:
       role: "director (staging)"
       name: "Stella Adler"
       person_id: "101030"
+    - department: "direction"
+      role: "Staging"
+      name: "Stella Adler"
+      person_id: "101030"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "direction"
+      role: "Assistant Managing Director"
+      name: "Lewis Allen"
+      person_id: "66985"
     - department: "design"
       role: "costume designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
       name: "Ben Edwards"
       person_id: "9169"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
   crew:
     - role: "assistant stage manager"
       name: "Howard Fischer"
@@ -106,6 +143,12 @@ people:
     - role: "stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Assistant Stage Manager"
+      name: "Howard Fischer"
+      person_id: "47406"
   orchestra: []
   replacements: []
 box_office:
@@ -161,7 +204,7 @@ sources:
 
 # Sunday Breakfast
 
-*Original play · opened 28 May 1952 at the Walter Kerr Theatre, New York*
+*Original play · opened 28 May 1952 at the Coronet Theatre, New York*
 
 ## Run
 
@@ -169,11 +212,12 @@ sources:
 | --- | --- |
 | Opened | 1952-05-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-06-08 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -187,9 +231,11 @@ No pre-Broadway engagement recorded.
 | A State Trooper | Jim Nolan |
 | Anne Decker | Cloris Leachman |
 | George Decker | Anthony Ross |
+| George Decker | Anthony Ross |
 | Martha Decker | Margaret Feury |
 | Mary Jo Decker | Jada Rowland |
 | Mike Decker | Douglas Watson |
+| Mike Decker | Douglass Watson |
 | Stanley Fredricks | Duncan Baldwin |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -197,6 +243,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -206,6 +256,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Managing Director | Lewis Allen |
+| Staging | Stella Adler |
+| Technical Director | Paul Morrison |
 | director (staging) | Stella Adler |
 | technical director | Paul Morrison |
 
@@ -213,12 +266,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | Ben Edwards |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Herbert Barrett |
+| General Manager | Walter Fried |
+| Press Representative | Barry Hyams |
+| Producer | The American National Theatre and Academy |
 | associate press representative | Herbert Barrett |
 | general manager | Walter Fried |
 | press representative | Barry Hyams |
@@ -228,6 +287,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Howard Fischer |
+| Stage Manager | James S Gelb |
 | assistant stage manager | Howard Fischer |
 | stage manager | James Gelb |
 
@@ -239,6 +300,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Emery Rubio, Miriam Balf |
 | playwright | Emery Rubio |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

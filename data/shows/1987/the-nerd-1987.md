@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-03-10"
   opening: "1987-03-22"
   closing: "1988-04-10"
 counts:
-  previews: null
+  previews: 15
   performances: 441
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1987-03-22"
       end: "1988-04-10"
@@ -93,12 +93,55 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Gary Berghoff"
+      person_id: "pbp-garyberghoff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter MacNicol"
+      person_id: "89310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephen Rowe"
+      person_id: "101391"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Axel Hammond; Rick Steadman; Warnock Waldgrave; Willum Cubbert"
+      performer: "Edward Edwards"
+      person_id: "27840"
+      covers: null
+      start: null
+      end: null
+    - character: "Thor Waldgrave"
+      performer: "Jeremy Cummins"
+      person_id: "54721"
+      covers: null
+      start: null
+      end: null
+    - character: "Tansy McGinnis; Clelia Waldgrave"
+      performer: "Caryn West"
+      person_id: "15226"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Charles Nelson Reilly"
+      person_id: "16781"
+    - department: "direction"
+      role: "Director"
       name: "Charles Nelson Reilly"
       person_id: "16781"
     - department: "design"
@@ -121,6 +164,30 @@ people:
       role: "hair designer"
       name: "Vito Mastrogiovanni"
       person_id: "108101"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Deborah Shaw"
+      person_id: "22712"
+    - department: "design"
+      role: "Monster costume designed"
+      name: "Andrew Benepe"
+      person_id: "pbp-andrewbenepe"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Design"
+      name: "Timothy Helgeson"
+      person_id: "105063"
+    - department: "design"
+      role: "Hair Design"
+      name: "Vito Mastrogiovanni"
+      person_id: "108101"
   producers:
     - role: "producer (by arrangement with)"
       name: "AndrÃ© Ptaszynski"
@@ -137,6 +204,36 @@ people:
     - role: "associate producer"
       name: "Yentl Productions"
       person_id: "112261"
+    - role: "Producer"
+      name: "Kevin Dowling"
+      person_id: "pbp-kevindowling"
+    - role: "Producer"
+      name: "Joan Stein"
+      person_id: "56028"
+    - role: "Producer"
+      name: "Melvyn J. Estrin"
+      person_id: "pbp-melvynjestrin"
+    - role: "Producer"
+      name: "Susan R. Rose"
+      person_id: "pbp-susanrrose"
+    - role: "Producer"
+      name: "Gail Berman"
+      person_id: "pbp-gailberman"
+    - role: "Producer"
+      name: "Lynn Dowling"
+      person_id: "pbp-lynndowling"
+    - role: "Original Producer"
+      name: "Milwaukee Repertory Company"
+      person_id: "80163"
+    - role: "Associate Producer"
+      name: "Gintare Sileika Everett"
+      person_id: "pbp-gintaresileikaeverett"
+    - role: "Associate Producer"
+      name: "Allan Matthews"
+      person_id: "pbp-allanmatthews"
+    - role: "Associate Producer"
+      name: "Yentl Productions"
+      person_id: "112261"
   crew:
     - role: "stage manager"
       name: "Daniel R Bauer"
@@ -144,6 +241,12 @@ people:
     - role: "production stage manager"
       name: "Robert T Bennett"
       person_id: "94864"
+    - role: "Production Stage Manager"
+      name: "Robert Bennett"
+      person_id: "93759"
+    - role: "Stage Manager"
+      name: "Daniel R Bauer"
+      person_id: "21045"
   orchestra: []
   replacements: []
 box_office:
@@ -459,11 +562,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -488,7 +588,7 @@ sources:
 
 # The Nerd
 
-*Original play · opened 22 March 1987 at the Hayes Theatre, New York*
+*Original play · opened 22 March 1987 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -499,12 +599,13 @@ The Nerd is a 1981 two-act comedy written by American playwright and actor Larry
 | Field | Value |
 | --- | --- |
 | Opened | 1987-03-22 |
-| Previewed from | — |
+| Previewed from | 1987-03-10 |
+| Previews | 15 |
 | Closed | 1988-04-10 |
 | Performances | 441 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -521,6 +622,9 @@ No pre-Broadway engagement recorded.
 | Tansy McGinnis | Patricia Kalember |
 | Thor Waldgrave | Timmy Geissler |
 | Thor Waldgrave | Jeremy Cummins |
+| Unnamed role | Stephen Rowe |
+| Unnamed role | Peter MacNicol |
+| Unnamed role | Gary Berghoff |
 | Warnock Waldgrave | Wayne Tippit |
 | Warnock Waldgrave | Edward Edwards |
 | Willum Cubbert | Mark Hamill |
@@ -529,7 +633,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Axel Hammond; Rick Steadman; Warnock Waldgrave; Willum Cubbert | Edward Edwards | Understudy/Swing |
+| Tansy McGinnis; Clelia Waldgrave | Caryn West | Understudy/Swing |
+| Thor Waldgrave | Jeremy Cummins | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -539,12 +651,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Nelson Reilly |
 | director | Charles Nelson Reilly |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Deborah Shaw |
+| Hair Design | Vito Mastrogiovanni |
+| Lighting Design | Dennis Parichy |
+| Monster costume designed | Andrew Benepe |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Timothy Helgeson |
 | costume designer | Deborah Shaw |
 | hair designer | Vito Mastrogiovanni |
 | lighting designer | Dennis Parichy |
@@ -555,6 +674,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher / LeDonne / Wilner |
+| Associate Producer | Allan Matthews, Gintare Sileika Everett, Yentl Productions |
+| Casting | Deborah Brown |
+| Company Manager | Susan Gustafson |
+| General Manager | Proscenium Services, Inc, TheatrePop, Inc. |
+| General Press Representative | Adrian Bryan Brown, Joshua Ellis, Reva Cooper |
+| Original Producer | Milwaukee Repertory Company |
+| Producer | Gail Berman, Joan Stein, Kevin Dowling, Lynn Dowling, Melvyn J. Estrin, Susan R. Rose |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Yentl Productions |
 | casting | Deborah Brown |
@@ -570,6 +697,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Bennett |
+| Stage Manager | Daniel R Bauer |
 | production stage manager | Robert T Bennett |
 | stage manager | Daniel R Bauer |
 
@@ -581,6 +710,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Gerry Goodstein |
+| Produced by arrangement with | André Ptaszynski, Bruce Hyman |
+| Produced in association with | F. Harlan Batrus, George A Schapiro, Gina Rogak |
+| Writer | Larry Shue |
 | playwright | Larry Shue |
 | production photographer | Gerry Goodstein |
 | theatre owner / operator | Donald Tick |
@@ -620,14 +753,10 @@ At the climax, Willum finally finds what Tansy calls the "gumption" to order Ric
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

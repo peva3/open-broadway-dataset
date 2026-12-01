@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-03-30"
   opening: "1999-04-11"
   closing: "1999-05-02"
 counts:
-  previews: null
+  previews: 15
   performances: 25
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1999-04-11"
       end: "1999-05-02"
@@ -72,7 +72,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Marlene Dietrich"
+      performer: "Lucy Martin"
+      person_id: "70037"
+      covers: null
+      start: null
+      end: null
+    - character: "Mutti; Vivian"
+      performer: "Becky London"
+      person_id: "8984"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -84,12 +96,32 @@ people:
       role: "composer (additional music)"
       name: "Terry Gilkyson"
       person_id: "103541"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kevin Amos"
+      person_id: "63580"
+    - department: "music"
+      role: "Composer"
+      name: "Kevin Amos"
+      person_id: "63580"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Kevin Amos"
+      person_id: "63580"
     - department: "direction"
       role: "director"
       name: "Sean Mathias"
       person_id: "99150"
     - department: "direction"
       role: "assistant director"
+      name: "Thierry Harcourt"
+      person_id: "104297"
+    - department: "direction"
+      role: "Director"
+      name: "Sean Mathias"
+      person_id: "99150"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Thierry Harcourt"
       person_id: "104297"
     - department: "design"
@@ -112,6 +144,42 @@ people:
       role: "sound designer"
       name: "Peter J Fitzgerald"
       person_id: "89241"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Design"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Jonathan"
+      person_id: "74678"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Projection Design"
+      name: "Shana Lee Anderson"
+      person_id: "pbp-shanaleeanderson"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Randy Hanson"
+      person_id: "pbp-randyhanson"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Janet Smith"
+      person_id: "52948"
   producers:
     - role: "associate producer"
       name: "Alice Chebba Walsh"
@@ -119,6 +187,33 @@ people:
     - role: "producer"
       name: "Ric Wanetik"
       person_id: "92407"
+    - role: "Producer"
+      name: "Ric Wanetik"
+      person_id: "92407"
+    - role: "Producer"
+      name: "Frederic B. Vogel"
+      person_id: "pbp-fredericbvogel"
+    - role: "Associate Producer"
+      name: "Alice Chebba Walsh"
+      person_id: "3197"
+    - role: "Associate Producer"
+      name: "Mary Ellen Glass"
+      person_id: "75738"
+    - role: "Associate Producer"
+      name: "Anne L. Bernstein"
+      person_id: "pbp-annelbernstein"
+    - role: "Associate Producer"
+      name: "Kimberly Vaughn"
+      person_id: "63866"
+    - role: "Associate Producer"
+      name: "Richard Samson"
+      person_id: "pbp-richardsamson"
+    - role: "Associate Producer"
+      name: "Jennifer Lee"
+      person_id: "54560"
+    - role: "Associate Producer"
+      name: "Herbert Goldsmith"
+      person_id: "pbp-herbertgoldsmith"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
@@ -126,7 +221,25 @@ people:
     - role: "stage manager"
       name: "David Sugarman"
       person_id: "22327"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
+      name: "David Sugarman"
+      person_id: "22327"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Kevin Amos"
+      person_id: "63580"
+      chair: null
+    - instrument: "Bass"
+      performer: "Peter Donovan"
+      person_id: "89116"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mary Rowell"
+      person_id: "76233"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -212,12 +325,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -239,19 +348,20 @@ sources:
 
 # Marlene
 
-*Original play · opened 11 April 1999 at the Cort Theatre (Broadway), New York*
+*Original play · opened 11 April 1999 at the Cort Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1999-04-11 |
-| Previewed from | — |
+| Previewed from | 1999-03-30 |
+| Previews | 15 |
 | Closed | 1999-05-02 |
 | Performances | 25 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -273,12 +383,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Marlene Dietrich | Lucy Martin | Understudy/Swing |
+| Mutti; Vivian | Becky London | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Kevin Amos |
+| Incidental Music | Kevin Amos |
+| Musical Director | Kevin Amos |
 | composer (additional music) | Terry Gilkyson |
 | musical director | Kevin Amos |
 
@@ -286,6 +406,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Thierry Harcourt |
+| Director | Sean Mathias |
 | assistant director | Thierry Harcourt |
 | director | Sean Mathias |
 
@@ -293,6 +415,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Sound Designer | Janet Smith, Randy Hanson |
+| Costume Design | David C Woolard |
+| Hair Design | Paul Huntley |
+| Lighting Design | Mark Jonathan |
+| Projection Design | Shana Lee Anderson |
+| Scenic Design | John Arnone |
+| Sound Design | Peter Fitzgerald |
+| Wig Design | Paul Huntley |
 | costume designer | David C Woolard |
 | lighting designer | Mark Jonathan |
 | scenic designer | John Arnone |
@@ -303,6 +433,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Producer | Alice Chebba Walsh, Anne L. Bernstein, Herbert Goldsmith, Jennifer Lee, Kimberly Vaughn, Mary Ellen Glass, Richard Samson |
+| Casting | Ilene Starger |
+| Company Manager | Frank Lott |
+| General Manager | Albert Poland |
+| General Press Representative | James LL Morrison |
+| Marketing | The Karpel Group |
+| Press Representative | Faith Wilson, James LL Morrison |
+| Producer | Frederic B. Vogel, Ric Wanetik |
 | advertising | Grey Entertainment & Media |
 | associate producer | Alice Chebba Walsh |
 | casting | Ilene Starger |
@@ -316,17 +455,32 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | David Sugarman |
 | production stage manager | Arthur Gaffin |
 | stage manager | David Sugarman |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Peter Donovan |
+| Piano | Kevin Amos |
+| Violin | Mary Rowell |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional lyrics | Albert A Beach, Andy Razaf, Cole Porter, Edith Piaf, Frank Loesser, Fredrich Hollaender, Fritz Rotter, Hans Leip, Haven Gillespie, Joseph Gilbert, Pete Seeger, Sammy Lerner, Samuel M Lerner, Terry Gilkyson, Tommie Connor |
+| Additional music | Terry Gilkyson |
+| Additional numbers | Charles Louis Trenet, Cole Porter, Fredrich Hollaender, J Fred Coots, Mischa Spoliansky, Norbert Schultze, Pete Seeger, Peter Kreuder, R. S. Louiguy, Thomas "Fats" Waller |
+| Concert Gown Recreation | Terry Parsons |
+| English lyrics | Jimmy Phillips, Tommy Connor |
+| Musical Contractor | Michael Keller |
+| Photographer | Carol Rosegg |
+| Playwright | Pam Gems |
+| Technical Supervisor | Neil A Mazzella |
 | bookwriter | Pam Gems |
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -369,14 +523,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

@@ -156,12 +156,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "2nd Soldier; American Statesman"
+      performer: "Jonathan Harris"
+      person_id: "59147"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "Incidental Music"
       name: "Kurt Weill"
       person_id: "64241"
     - department: "direction"
@@ -172,6 +183,14 @@ people:
       role: "choreographer"
       name: "Zamira Gon"
       person_id: "112509"
+    - department: "direction"
+      role: "Director"
+      name: "Luther Adler"
+      person_id: "70244"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Zamira Gon"
+      person_id: "112509"
     - department: "design"
       role: "costume designer"
       name: "John Boyt"
@@ -180,16 +199,34 @@ people:
       role: "scenic designer"
       name: "Robert Davison"
       person_id: "93965"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Davison"
+      person_id: "93965"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Boyt"
+      person_id: "56949"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "American League for a Free Palestine"
+      person_id: "pbp-americanleagueforafreepalestine"
   crew:
     - role: "production manager"
       name: "Jules J Leventhal"
       person_id: "60868"
+    - role: "Production Manager"
+      name: "Jules J Leventhal"
+      person_id: "60868"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Luther Adler"
+      person_id: "70244"
+      character: "Tevya"
 box_office:
   source: null
   first_week: null
@@ -258,6 +295,7 @@ A Flag Is Born is a 1946 play that advocated the creation of a homeland for the 
 | --- | --- |
 | Opened | 1946-09-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-12-14 |
 | Performances | 120 |
 | Intermissions | 1 |
@@ -276,6 +314,7 @@ No pre-Broadway engagement recorded.
 | 1st English Statesman | Tom Emlyn Williams |
 | 1st Soldier | Steven Hill |
 | 2nd English Statesman | Jefferson Coates |
+| 2nd Soldier; American Statesman | Jonathan Harris |
 | 3rd Soldier | Harold Gary |
 | American Statesman | Jonathan Harris |
 | David | Marlon Brando |
@@ -298,16 +337,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Tevya | Luther Adler | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Kurt Weill |
 | composer (incidental music) | Kurt Weill |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Zamira Gon |
+| Director | Luther Adler |
 | choreographer | Zamira Gon |
 | director | Luther Adler |
 
@@ -315,6 +363,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Boyt |
+| Scenic Design | Robert Davison |
 | costume designer | John Boyt |
 | scenic designer | Robert Davison |
 
@@ -322,12 +372,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | American League for a Free Palestine |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Jules J Leventhal |
 | production manager | Jules J Leventhal |
 
 ## Orchestra
@@ -338,6 +390,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ben Hecht |
 | playwright | Ben Hecht |
 
 ## Box Office

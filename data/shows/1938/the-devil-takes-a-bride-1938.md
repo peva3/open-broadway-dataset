@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-10-07"
-  closing: null
+  closing: "1938-10-31"
 counts:
   previews: null
   performances: 11
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1938-10-07"
-      end: null
+      end: "1938-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gregory Jaried"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,12 +115,23 @@ people:
       role: "director (staging)"
       name: "John Hayden"
       person_id: "57677"
+    - department: "direction"
+      role: "Staging"
+      name: "John Hayden"
+      person_id: "57677"
     - department: "design"
       role: "scenic designer"
       name: "Lawrence L Goldwasser"
       person_id: "65335"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lawrence L Goldwasser"
+      person_id: "65335"
   producers:
     - role: "producer"
+      name: "Montgomery Ford"
+      person_id: "81751"
+    - role: "Producer"
       name: "Montgomery Ford"
       person_id: "81751"
   crew: []
@@ -152,7 +170,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -174,7 +191,7 @@ sources:
 
 # The Devil Takes a Bride
 
-*Unknown · opened 07 October 1938 at the Cort Theatre (Broadway), New York*
+*Unknown · opened 07 October 1938 at the Cort Theatre, New York*
 
 ## Run
 
@@ -182,12 +199,13 @@ sources:
 | --- | --- |
 | Opened | 1938-10-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-10-31 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -198,6 +216,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | George Rensley Quimby | Louis Hector |
+| Gregory Jaried | Anthony Ross |
 | Gregory Jaried | Anthony Ross |
 | Herbert Vanick Clauson | J Arthur Young |
 | Hermes Bilby | Philip Wood |
@@ -214,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -222,18 +245,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Hayden |
 | director (staging) | John Hayden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lawrence L Goldwasser |
 | scenic designer | Lawrence L Goldwasser |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Montgomery Ford |
 | producer | Montgomery Ford |
 
 ## Stage Crew
@@ -248,6 +274,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Joe Bates Smith |
 | playwright | Joe Bates Smith |
 
 ## Box Office
@@ -268,7 +295,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

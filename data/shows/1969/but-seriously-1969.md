@@ -13,7 +13,7 @@ dates:
   opening: "1969-02-27"
   closing: "1969-03-01"
 counts:
-  previews: null
+  previews: 13
   performances: 4
   intermissions: 0
 runtime_minutes: null
@@ -121,12 +121,131 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Helga"
+      performer: "Lee Billington"
+      person_id: "65567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clinton Evans Keith"
+      performer: "Nicolas Coster"
+      person_id: "84758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley"
+      performer: "Richard Dreyfuss"
+      person_id: "92675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Arnold"
+      performer: "Sally Gracie"
+      person_id: "97925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Arnold"
+      performer: "Steve Gravers"
+      person_id: "101521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vincent"
+      performer: "Louis Guss"
+      person_id: "69103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara Prince"
+      performer: "Jen Jones"
+      person_id: "54394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol London"
+      performer: "Bethel Leslie"
+      person_id: "10366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Harley"
+      performer: "Robert Mandan"
+      person_id: "94486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Man"
+      performer: "Harry Packwood"
+      person_id: "44286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louella Ann Pringle"
+      performer: "Beverly Penberthy"
+      person_id: "10954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter London"
+      performer: "Tom Poston"
+      person_id: "105568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Hon. Newton Prince"
+      performer: "Dick Van Patten"
+      person_id: "23535"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Helga"
+      performer: "Elizabeth Forman"
+      person_id: "pbp-elizabethforman"
+      covers: null
+      start: null
+      end: null
+    - character: "David Harley; Robert Arnold; Walter London"
+      performer: "Michael Kane"
+      person_id: "78831"
+      covers: null
+      start: null
+      end: null
+    - character: "Barbara Prince; Carol London; Helen Arnold; Louella Ann Pringle"
+      performer: "Jodean Russo"
+      person_id: "pbp-jodeanrusso"
+      covers: null
+      start: null
+      end: null
+    - character: "A Young Man; Stanley"
+      performer: "Schorling Schneider"
+      person_id: "pbp-schorlingschneider"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John Allen"
+      person_id: "56762"
+    - department: "direction"
+      role: "Director"
       name: "John Allen"
       person_id: "56762"
     - department: "design"
@@ -141,14 +260,41 @@ people:
       role: "costume designer"
       name: "Pearl Somner"
       person_id: "88413"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Gerald Oestreicher"
       person_id: "39923"
+    - role: "Producer"
+      name: "Gerald Oestreicher"
+      person_id: "39923"
+    - role: "Producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
+    - role: "Producer"
+      name: "Howard Leventhal"
+      person_id: "pbp-howardleventhal"
   crew:
     - role: "production stage manager"
       name: "Burry Frederick"
       person_id: "13534"
+    - role: "Production Stage Manager"
+      name: "Burry Fredrik"
+      person_id: "13535"
+    - role: "Stage Manager"
+      name: "Schorling Schneider"
+      person_id: "pbp-schorlingschneider"
   orchestra: []
   replacements: []
 box_office:
@@ -180,12 +326,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -212,6 +356,7 @@ sources:
 | --- | --- |
 | Opened | 1969-02-27 |
 | Previewed from | — |
+| Previews | 13 |
 | Closed | 1969-03-01 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -227,6 +372,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Young Man | Harry Packwood |
+| Barbara Prince | Jen Jones |
+| Carol London | Bethel Leslie |
+| Clinton Evans Keith | Nicolas Coster |
+| David Harley | Robert Mandan |
+| Helen Arnold | Sally Gracie |
+| Helga | Lee Billington |
+| Louella Ann Pringle | Beverly Penberthy |
 | Performer | Steve Gravers |
 | Performer | Bethel Leslie |
 | Performer | Tom Poston |
@@ -240,12 +393,26 @@ No pre-Broadway engagement recorded.
 | Performer | Richard Dreyfuss |
 | Performer | Robert Mandan |
 | Performer | Sally Gracie |
+| Robert Arnold | Steve Gravers |
+| Stanley | Richard Dreyfuss |
+| The Hon. Newton Prince | Dick Van Patten |
+| Vincent | Louis Guss |
+| Walter London | Tom Poston |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Young Man; Stanley | Schorling Schneider | Understudy/Swing |
+| Barbara Prince; Carol London; Helen Arnold; Louella Ann Pringle | Jodean Russo | Understudy/Swing |
+| David Harley; Robert Arnold; Walter London | Michael Kane | Understudy/Swing |
+| Helga | Elizabeth Forman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -255,12 +422,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Allen |
 | director | John Allen |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Pearl Somner |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Oliver Smith |
 | costume designer | Pearl Somner |
 | lighting designer | Jules Fisher |
 | scenic designer | Oliver Smith |
@@ -269,6 +440,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
+| Producer | Gerald Oestreicher, Howard Leventhal, Joseph Kipness |
 | press representative | Violet Welles |
 | producer | Gerald Oestreicher |
 
@@ -276,6 +449,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Burry Fredrik |
+| Stage Manager | Schorling Schneider |
 | production stage manager | Burry Frederick |
 
 ## Orchestra
@@ -286,6 +461,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Gerald Oestreicher |
+| Writer | Julius J Epstein |
 | playwright | Julius J Epstein |
 
 ## Box Office
@@ -307,7 +484,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -315,7 +491,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

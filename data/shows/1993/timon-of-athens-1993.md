@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-10-19"
   opening: "1993-11-04"
   closing: "1993-12-05"
 counts:
-  previews: null
+  previews: 16
   performances: 39
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1993-11-04"
       end: "1993-12-05"
@@ -275,7 +275,159 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "A Painter; Representative of Isidore's"
+      performer: "Jeffrey Alan Chandler"
+      person_id: "54267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hortensius"
+      performer: "Rick Holmes"
+      person_id: "93331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alcibiades' Officer; Second Masseur"
+      performer: "Jesse L Martin"
+      person_id: "55114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Photographer; Cupid"
+      performer: "Rod McLachlan"
+      person_id: "95265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bandit; Caphis"
+      performer: "Mark Niebuhr"
+      person_id: "74750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Jeweller; Bandit"
+      performer: "Alec Phoenix"
+      person_id: "2396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Poet; Representative of Varro's"
+      performer: "Derek Smith"
+      person_id: "23130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Old Athenian; Bandit; First Masseur"
+      performer: "Michael Stuhlbarg"
+      person_id: "79217"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Second Masseur; Soldier"
+      performer: "Brian Evaret Chandler"
+      person_id: "12848"
+      covers: null
+      start: null
+      end: null
+    - character: "Timandra"
+      performer: "Andi Davis"
+      person_id: "4509"
+      covers: null
+      start: null
+      end: null
+    - character: "Phrynia"
+      performer: "Annette Helde"
+      person_id: "5975"
+      covers: null
+      start: null
+      end: null
+    - character: "A Painter; First Senator; Representative of Isidore's"
+      performer: "Rick Holmes"
+      person_id: "93331"
+      covers: null
+      start: null
+      end: null
+    - character: "Bandit; First Masseur; Ventidius"
+      performer: "Martin Kildare"
+      person_id: "75289"
+      covers: null
+      start: null
+      end: null
+    - character: "Flavius"
+      performer: "Tim MacDonald"
+      person_id: "104966"
+      covers: null
+      start: null
+      end: null
+    - character: "A Photographer; Cupid; Soldier"
+      performer: "Alec Mapa"
+      person_id: "2394"
+      covers: null
+      start: null
+      end: null
+    - character: "Alcibiades"
+      performer: "Jesse L Martin"
+      person_id: "55114"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucius; Second Senator"
+      performer: "Rod McLachlan"
+      person_id: "95265"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucullus; Third Senator"
+      performer: "Mark Niebuhr"
+      person_id: "74750"
+      covers: null
+      start: null
+      end: null
+    - character: "A Poet; Representative of Varro's"
+      performer: "Alec Phoenix"
+      person_id: "2396"
+      covers: null
+      start: null
+      end: null
+    - character: "A Jeweller; A Merchant; Bandit; Hortensius"
+      performer: "Blake Robison"
+      person_id: "11717"
+      covers: null
+      start: null
+      end: null
+    - character: "Apemantus; Sempronius"
+      performer: "Michael Rudko"
+      person_id: "79133"
+      covers: null
+      start: null
+      end: null
+    - character: "Bandit; Caphis; Flaminius; Servilius"
+      performer: "Kevin Shinick"
+      person_id: "63716"
+      covers: null
+      start: null
+      end: null
+    - character: "Timon"
+      performer: "Derek Smith"
+      person_id: "23130"
+      covers: null
+      start: null
+      end: null
+    - character: "Philotus; Soldier"
+      performer: "Michael Wiggins"
+      person_id: "79291"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -283,6 +435,10 @@ people:
       role: "composer (incidental music)"
       name: "Ellington"
       person_id: "25902"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Duke Ellington"
+      person_id: "pbp-dukeellington"
     - department: "direction"
       role: "choreographer"
       name: "George Faison"
@@ -299,6 +455,30 @@ people:
       role: "technical director"
       name: "Robert Parks Johnson"
       person_id: "94637"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Langham"
+      person_id: "78877"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Faison"
+      person_id: "38704"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Marc Vietor"
+      person_id: "pbp-marcvietor"
+    - department: "direction"
+      role: "Fight Staging"
+      name: "BH Barry"
+      person_id: "7994"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Robert Parks Johnson"
+      person_id: "94637"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Fred Walker"
+      person_id: "36696"
     - department: "design"
       role: "costume designer"
       name: "Ann Hould Ward"
@@ -319,11 +499,33 @@ people:
       role: "lighting designer"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas Stein"
+      person_id: "25750"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "Keith Handegord"
+      person_id: "62983"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "executive producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "Producer"
+      name: "National Actors Theatre"
+      person_id: "pbp-nationalactorstheatre"
+    - role: "Executive Producer"
       name: "Manny Kladitis"
       person_id: "71881"
   crew:
@@ -333,6 +535,15 @@ people:
     - role: "production manager"
       name: "Rhys Williams"
       person_id: "92400"
+    - role: "Production Manager"
+      name: "John H. Paull, III"
+      person_id: "pbp-johnhpaulliii"
+    - role: "Production Manager"
+      name: "Rhys Williams"
+      person_id: "92400"
+    - role: "Production Stage Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
   orchestra: []
   replacements: []
 box_office:
@@ -443,11 +654,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -474,7 +682,7 @@ sources:
 
 # Timon of Athens
 
-*Original play · opened 04 November 1993 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 04 November 1993 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -488,12 +696,13 @@ Timon of Athens was originally grouped with the tragedies, but recently some sch
 | Field | Value |
 | --- | --- |
 | Opened | 1993-11-04 |
-| Previewed from | — |
+| Previewed from | 1993-10-19 |
+| Previews | 16 |
 | Closed | 1993-12-05 |
 | Performances | 39 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -505,12 +714,19 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Jeweller | Alec Phoenix |
+| A Jeweller; Bandit | Alec Phoenix |
 | A Merchant | Jerry Lanning |
 | A Painter | Jefrey Alan Chandler |
+| A Painter; Representative of Isidore's | Jeffrey Alan Chandler |
 | A Photographer | Rod McLachlan |
+| A Photographer; Cupid | Rod McLachlan |
+| A Poet; Representative of Varro's | Derek Smith |
 | Alcibiades | Michael Cumpsty |
 | Alcibiades' Officer | Jesse L Martin |
+| Alcibiades' Officer; Second Masseur | Jesse L Martin |
+| An Old Athenian; Bandit; First Masseur | Michael Stuhlbarg |
 | Apemantus | John Franklyn Robbins |
+| Bandit; Caphis | Mark Niebuhr |
 | Caphis | Mark Niebuhr |
 | Citizen | Ted Hoffstatter |
 | Citizen | John Burton Willson |
@@ -525,6 +741,7 @@ No pre-Broadway engagement recorded.
 | Flavius | Jack Ryland |
 | Hortensius | Blake Robison |
 | Hortensius | Richard Holmes |
+| Hortensius | Rick Holmes |
 | Lucius | Michael Lombard |
 | Lucullus | Tom Lacy |
 | Philotus | Brian Evaret Chandler |
@@ -544,18 +761,46 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Jeweller; A Merchant; Bandit; Hortensius | Blake Robison | Understudy/Swing |
+| A Painter; First Senator; Representative of Isidore's | Rick Holmes | Understudy/Swing |
+| A Photographer; Cupid; Soldier | Alec Mapa | Understudy/Swing |
+| A Poet; Representative of Varro's | Alec Phoenix | Understudy/Swing |
+| Alcibiades | Jesse L Martin | Understudy/Swing |
+| Apemantus; Sempronius | Michael Rudko | Understudy/Swing |
+| Bandit; Caphis; Flaminius; Servilius | Kevin Shinick | Understudy/Swing |
+| Bandit; First Masseur; Ventidius | Martin Kildare | Understudy/Swing |
+| Flavius | Tim MacDonald | Understudy/Swing |
+| Lucius; Second Senator | Rod McLachlan | Understudy/Swing |
+| Lucullus; Third Senator | Mark Niebuhr | Understudy/Swing |
+| Philotus; Soldier | Michael Wiggins | Understudy/Swing |
+| Phrynia | Annette Helde | Understudy/Swing |
+| Second Masseur; Soldier | Brian Evaret Chandler | Understudy/Swing |
+| Timandra | Andi Davis | Understudy/Swing |
+| Timon | Derek Smith | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Duke Ellington |
 | composer (incidental music) | Ellington |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Marc Vietor |
+| Choreographer | George Faison |
+| Director | Michael Langham |
+| Fight Staging | BH Barry |
+| Managing Director | Fred Walker |
+| Technical Director | Robert Parks Johnson |
 | assistant director | Mark Vietor |
 | choreographer | George Faison |
 | director | Michael Langham |
@@ -565,6 +810,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Hould Ward |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Douglas Stein |
+| Sound Design | Keith Handegord |
 | costume designer | Ann Hould Ward |
 | lighting designer | Richard Nelson |
 | scenic designer | Douglas Stein |
@@ -575,6 +824,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Elizabeth R Woodman |
+| Company Manager | Brig Berney |
+| Executive Producer | Manny Kladitis |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR |
+| Producer | National Actors Theatre |
 | casting | Elizabeth R Woodman |
 | company manager | Brig Berney |
 | executive producer | Manny Kladitis |
@@ -586,6 +841,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | John H. Paull, III, Rhys Williams |
+| Production Stage Manager | Michael Ritchie |
 | production manager | Rhys Williams |
 | production stage manager | Michael Ritchie |
 
@@ -597,6 +854,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Advisor | Michael Langham |
+| Essence of this production originated and nurtured at | The Stratford Festival of Canada |
+| Founder and Artistic Advisor | Tony Randall |
+| Music Adapted | Stanley Silverman |
+| Production Supervisor | Suzanne Prueter |
+| Special Effects | Gregory Meeh |
+| Technical Supervisor | Technical Theater Services, Ltd. |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 | production supervisor | Suzanne Prueter |
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -647,13 +912,9 @@ Flavius arrives. Flavius asks …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

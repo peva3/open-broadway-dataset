@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1956-12-06"
       end: "1957-11-30"
@@ -450,7 +450,240 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Edith Meiser"
+      person_id: "27143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jan Norris"
+      person_id: "52424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charley; Singer"
+      performer: "Delbert Anderson"
+      person_id: "22834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Robert Bakanic"
+      person_id: "93732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barman; Singer"
+      performer: "Warren J Brown"
+      person_id: "109514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe; Singer"
+      performer: "John Craig"
+      person_id: "57179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam; Singer"
+      performer: "Clifford Fearl"
+      person_id: "19076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph"
+      performer: "Mitchell Gregg"
+      person_id: "81194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick Davis; Singer"
+      performer: "Robert C Held"
+      person_id: "93834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Terence; Wes"
+      performer: "Jim Hutchison"
+      person_id: "55494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Richard Korthaze"
+      person_id: "92889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret; Singer"
+      performer: "Mara Landi"
+      person_id: "71956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. T.; Ship's Officer"
+      performer: "John Leslie"
+      person_id: "57978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Tom"
+      performer: "Eugene Louis"
+      person_id: "32388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albert; Dancer; Freddy"
+      performer: "George Martin"
+      person_id: "39096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daisy"
+      performer: "Moe"
+      person_id: "pbp-moe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Grayson; Singer"
+      performer: "Carl Nicholas"
+      person_id: "14348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Mills; Singer"
+      performer: "Estelle Parsons"
+      person_id: "31796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Adams; Singer"
+      performer: "Seth Riggs"
+      person_id: "99345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sigyn"
+      person_id: "pbp-sigyn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. L.; Singer"
+      performer: "Kelley Stephens"
+      person_id: "63051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Waiter"
+      performer: "Donald Weissmuller"
+      person_id: "24400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Sergeant; Singer"
+      performer: "Marvin Zeller"
+      person_id: "75498"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Joseph; Police Sergeant"
+      performer: "Warren J Brown"
+      person_id: "109514"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Sanford Stewart, Sr."
+      performer: "Madeleine Clive"
+      person_id: "71247"
+      covers: null
+      start: null
+      end: null
+    - character: "Arturo; Barman"
+      performer: "David Collyer"
+      person_id: "21630"
+      covers: null
+      start: null
+      end: null
+    - character: "Maud Foley"
+      performer: "Florence Dunlap"
+      person_id: "34015"
+      covers: null
+      start: null
+      end: null
+    - character: "Albert; Terence; Tom; Waiter"
+      performer: "Clifford Fearl"
+      person_id: "19076"
+      covers: null
+      start: null
+      end: null
+    - character: "Beth Livingstone"
+      performer: "Jane Fischer"
+      person_id: "52568"
+      covers: null
+      start: null
+      end: null
+    - character: "Duke of Granada"
+      performer: "Mitchell Gregg"
+      person_id: "81194"
+      covers: null
+      start: null
+      end: null
+    - character: "Margaret; Mary Mills"
+      performer: "Betty McGuire"
+      person_id: "10728"
+      covers: null
+      start: null
+      end: null
+    - character: "Albert; Terence; Tom; Waiter"
+      performer: "Jim Moore"
+      person_id: "55521"
+      covers: null
+      start: null
+      end: null
+    - character: "Sanford Stewart, Jr."
+      performer: "Seth Riggs"
+      person_id: "99345"
+      covers: null
+      start: null
+      end: null
+    - character: "Albert; Terence; Tom; Waiter"
+      performer: "Harry Watson"
+      person_id: "44503"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. B.; Mrs. D.; Mrs. L."
+      performer: "Helene Whitney"
+      person_id: "45840"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -482,6 +715,34 @@ people:
       role: "orchestrator"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Max Tarr"
+      person_id: "77423"
+    - department: "music"
+      role: "Musical Director"
+      name: "Irving Actman"
+      person_id: "48714"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Joe Glover"
+      person_id: "56331"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Seymour Ginzler"
+      person_id: "99373"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Alex Romero"
@@ -494,6 +755,22 @@ people:
       role: "technical director"
       name: "John Harvey"
       person_id: "57667"
+    - department: "direction"
+      role: "Director"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Alex Romero"
+      person_id: "2538"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "George Martin"
+      person_id: "39096"
+    - department: "direction"
+      role: "Technical Director"
+      name: "John Harvey"
+      person_id: "57667"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -502,7 +779,30 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Hair Styles"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Assistant Designer to Jo Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
+  producers:
+    - role: "Producer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   crew:
     - role: "stage manager"
       name: "John Scott"
@@ -510,8 +810,127 @@ people:
     - role: "production stage manager"
       name: "Robert Downing"
       person_id: "93998"
+    - role: "Production Stage Manager"
+      name: "Robert Downing"
+      person_id: "93998"
+    - role: "Stage Manager"
+      name: "John Scott"
+      person_id: "58522"
+    - role: "Stage Manager"
+      name: "Lo Hardin"
+      person_id: "68270"
+    - role: "Stage Manager"
+      name: "Paul Libin"
+      person_id: "87782"
+    - role: "Stage Manager"
+      name: "Word Baker"
+      person_id: "pbp-wordbaker"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jack Leigh"
+      person_id: "50413"
+      character: "Albert; Dancer; Freddy"
+    - role: "Replacement Performer"
+      name: "Edward Becker"
+      person_id: "27690"
+      character: "Barman; Man Who Looks Like Farouk"
+    - role: "Replacement Performer"
+      name: "Carl Nicholas"
+      person_id: "14348"
+      character: "Charley"
+    - role: "Replacement Performer"
+      name: "Arthur Ulisse"
+      person_id: "7353"
+      character: "Charley; Singer"
+    - role: "Replacement Performer"
+      name: "Sybil Scotford"
+      person_id: "102479"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Al Craine"
+      person_id: "1556"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Cherie Burgess"
+      person_id: "17475"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Gwen Lewis"
+      person_id: "42409"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Jean Mattox"
+      person_id: "53656"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Marcia Hewitt"
+      person_id: "72156"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Nancy Van+Rijn"
+      person_id: "83608"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Jack Warren Konzal"
+      person_id: "pbp-jackwarrenkonzal"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Marc Scott"
+      person_id: "72056"
+      character: "Dancer; Terence"
+    - role: "Replacement Performer"
+      name: "Adolph Sambogna"
+      person_id: "1135"
+      character: "Dancer; Waiter"
+    - role: "Replacement Performer"
+      name: "Bill Richards"
+      person_id: "11253"
+      character: "Dancer; Wes"
+    - role: "Replacement Performer"
+      name: "Clifford Fearl"
+      person_id: "19076"
+      character: "Harry Watson"
+    - role: "Replacement Performer"
+      name: "Mike Rayhill"
+      person_id: "pbp-mikerayhill"
+      character: "Jack Adams; Singer"
+    - role: "Replacement Performer"
+      name: "Jack K. Rains"
+      person_id: "pbp-jackkrains"
+      character: "Joe; Singer"
+    - role: "Replacement Performer"
+      name: "Helene Whitney"
+      person_id: "45840"
+      character: "Margaret"
+    - role: "Replacement Performer"
+      name: "Don Graham"
+      person_id: "23977"
+      character: "Sam; Singer"
+    - role: "Replacement Performer"
+      name: "Eileen Moran"
+      person_id: "28781"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Henry Lawrence"
+      person_id: "46231"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Barbara George"
+      person_id: "8228"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Bonnie Lawrence"
+      person_id: "pbp-bonnielawrence"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Dell Warner"
+      person_id: "pbp-dellwarner"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Richard Korthaze"
+      person_id: "92889"
+      character: "Wes"
 box_office:
   source: null
   first_week: null
@@ -607,11 +1026,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -636,7 +1053,7 @@ sources:
 
 # Happy Hunting
 
-*Original musical · opened 06 December 1956 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 06 December 1956 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -648,11 +1065,12 @@ Happy Hunting is a 1956 musical with a book by Howard Lindsay and Russel Crouse,
 | --- | --- |
 | Opened | 1956-12-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-11-30 |
 | Performances | 412 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -663,10 +1081,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Albert; Dancer; Freddy | George Martin |
 | Arturo | Leon Belasco |
 | Barman | Warren J Brown |
+| Barman; Singer | Warren J Brown |
 | Beth Livingstone | Virginia Gibson |
+| Bob Grayson; Singer | Carl Nicholas |
+| Charley; Singer | Delbert Anderson |
 | Count Carlos | Renato Cibelli |
+| Daisy | Moe |
 | Dancer | Svetlana McLee |
 | Dancer | Betty Carr |
 | Dancer | Wendy Nickerson |
@@ -683,22 +1106,38 @@ No pre-Broadway engagement recorded.
 | Dancer | John Harmon |
 | Dancer | Lowell Purvis |
 | Dancer | Patti Nestor |
+| Dancer | Richard Korthaze |
+| Dancer | Robert Bakanic |
 | Dancer | Roberta Keith |
 | Dancer | Roy Wilson |
+| Dancer | Sigyn |
+| Dancer; Terence; Wes | Jim Hutchison |
+| Dancer; Tom | Eugene Louis |
+| Dancer; Waiter | Donald Weissmuller |
 | Dick Davis | Robert C Held |
+| Dick Davis; Singer | Robert C Held |
 | Duke of Granada | Fernando Lamas |
 | Harry Watson | Gene Wesson |
 | Jack Adams | Seth Riggs |
+| Jack Adams; Singer | Seth Riggs |
+| Joe; Singer | John Craig |
+| Joseph | Mitchell Gregg |
 | Joseph | Mitchell M Gregg |
 | Liz Livingstone | Ethel Merman |
 | Margaret | Mara Landi |
+| Margaret; Singer | Mara Landi |
 | Mary Mills | Estelle Parsons |
+| Mary Mills; Singer | Estelle Parsons |
 | Maud Foley | Mary Finney |
 | Mr. M. | Jay Velie |
 | Mr. T. | John Leslie |
+| Mr. T.; Ship's Officer | John Leslie |
 | Mrs. B. | Florence Dunlap |
 | Mrs. D. | Madeleine Clive |
+| Mrs. L.; Singer | Kelley Stephens |
 | Mrs. Sanford Stewart, Sr. | Olive Templeton |
+| Police Sergeant; Singer | Marvin Zeller |
+| Sam; Singer | Clifford Fearl |
 | Sanford Stewart, Jr. | Gordon Polk |
 | Singer | Betty McGuire |
 | Singer | Carl Nicholas |
@@ -722,18 +1161,68 @@ No pre-Broadway engagement recorded.
 | Singer | Peggy Acheson |
 | Terence | Harry Watson |
 | Tom | James Moore |
+| Unnamed role | Edith Meiser |
+| Unnamed role | Jan Norris |
 | Wes | Jim Hutchison |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albert; Terence; Tom; Waiter | Clifford Fearl | Understudy/Swing |
+| Albert; Terence; Tom; Waiter | Harry Watson | Understudy/Swing |
+| Albert; Terence; Tom; Waiter | Jim Moore | Understudy/Swing |
+| Arturo; Barman | David Collyer | Understudy/Swing |
+| Beth Livingstone | Jane Fischer | Understudy/Swing |
+| Duke of Granada | Mitchell Gregg | Understudy/Swing |
+| Joseph; Police Sergeant | Warren J Brown | Understudy/Swing |
+| Margaret; Mary Mills | Betty McGuire | Understudy/Swing |
+| Maud Foley | Florence Dunlap | Understudy/Swing |
+| Mrs. B.; Mrs. D.; Mrs. L. | Helene Whitney | Understudy/Swing |
+| Mrs. Sanford Stewart, Sr. | Madeleine Clive | Understudy/Swing |
+| Sanford Stewart, Jr. | Seth Riggs | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albert; Dancer; Freddy | Jack Leigh | Replacement Performer |
+| Barman; Man Who Looks Like Farouk | Edward Becker | Replacement Performer |
+| Charley | Carl Nicholas | Replacement Performer |
+| Charley; Singer | Arthur Ulisse | Replacement Performer |
+| Dancer | Sybil Scotford | Replacement Performer |
+| Dancer | Al Craine | Replacement Performer |
+| Dancer | Cherie Burgess | Replacement Performer |
+| Dancer | Gwen Lewis | Replacement Performer |
+| Dancer | Jean Mattox | Replacement Performer |
+| Dancer | Marcia Hewitt | Replacement Performer |
+| Dancer | Nancy Van+Rijn | Replacement Performer |
+| Dancer | Jack Warren Konzal | Replacement Performer |
+| Dancer; Terence | Marc Scott | Replacement Performer |
+| Dancer; Waiter | Adolph Sambogna | Replacement Performer |
+| Dancer; Wes | Bill Richards | Replacement Performer |
+| Harry Watson | Clifford Fearl | Replacement Performer |
+| Jack Adams; Singer | Mike Rayhill | Replacement Performer |
+| Joe; Singer | Jack K. Rains | Replacement Performer |
+| Margaret | Helene Whitney | Replacement Performer |
+| Sam; Singer | Don Graham | Replacement Performer |
+| Singer | Eileen Moran | Replacement Performer |
+| Singer | Henry Lawrence | Replacement Performer |
+| Singer | Barbara George | Replacement Performer |
+| Singer | Bonnie Lawrence | Replacement Performer |
+| Singer | Dell Warner | Replacement Performer |
+| Wes | Richard Korthaze | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Don Walker, Joe Glover, Seymour Ginzler |
+| Assistant Conductor | Max Tarr |
+| Musical Director | Irving Actman, Jay Blackton |
+| Orchestrations | Ted Royal |
 | assistant conductor | Max Tarr |
 | composer | Harold Karr |
 | dance music arranger | Roger Adams |
@@ -746,6 +1235,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Abe Burrows |
+| Musical Staging | Alex Romero, George Martin |
+| Technical Director | John Harvey |
 | assistant choreographer | George Martin |
 | choreographer (musical staging) | Alex Romero |
 | technical director | John Harvey |
@@ -754,6 +1246,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Designer to Jo Mielziner | John Harvey |
+| Costume Design | Irene Sharaff |
+| Hair Styles | Ronald Demann |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Irene Sharaff |
 | scenic designer | Jo Mielziner |
 
@@ -761,6 +1258,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Word Baker |
+| Company Manager | Emmett R Callahan |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein, Leo Freedman, Reginald Denenholz, Walter Alford, William Fields |
+| Producer | Jo Mielziner |
 | company manager | Emmett R Callahan |
 | general manager | Herman Bernstein |
 | press representative | Abner D Klipstein |
@@ -769,6 +1271,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Downing |
+| Stage Manager | John Scott, Lo Hardin, Paul Libin, Word Baker |
 | production stage manager | Robert Downing |
 | stage manager | John Scott |
 
@@ -780,6 +1284,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Irene Sharaff | Patricia Zipprodt |
+| Book | Howard Lindsay, Russel Crouse |
+| Dance Arrangements | Roger Adams |
+| Lyrics | Matt Dubey |
+| Music | Harold Karr |
+| Music Copyist | Carl Pagano |
+| Orchestra Personnel | Sol Gusikoff |
+| Technical Assistant | Harry Kardeman, Ming Cho Lee |
 | assistant to irene sharaff | Patricia Zipprodt |
 | bookwriter | Howard Lindsay |
 | music copyist | Carl Pagano |
@@ -817,13 +1329,12 @@ Back in the States, complications arise when Liz finds herself falling in love w
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

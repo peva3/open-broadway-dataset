@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2024-10-29"
   opening: "2024-10-29"
   closing: "2024-12-29"
 counts:
@@ -29,14 +29,483 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Mate"
+      performer: "John Gallagher Jr."
+      person_id: "57515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Brother"
+      performer: "Stark Sands"
+      person_id: "100994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Brother"
+      performer: "Adrian Blake Enscoe"
+      person_id: "pbp-adrianblakeenscoe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain"
+      performer: "Wayne Duvall"
+      person_id: "109597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Josh Breckenridge"
+      person_id: "60290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hunter Brown"
+      person_id: "pbp-hunterbrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Matt DeAngelis"
+      person_id: "76567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guitar Player; Ensemble"
+      performer: "Cameron Johnson"
+      person_id: "pbp-cameronjohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brandon Kalm"
+      person_id: "12659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rico LeBron"
+      person_id: "pbp-ricolebron"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael J. Mainwaring"
+      person_id: "pbp-michaeljmainwaring"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Orville Mendoza"
+      person_id: "86184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Chase Peacock"
+      person_id: "17433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tyrone L. Robinson"
+      person_id: "pbp-tyronelrobinson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Rowen"
+      person_id: "pbp-davidrowen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Sygar"
+      person_id: "pbp-johnsygar"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "John Michael Finley"
+      person_id: "pbp-johnmichaelfinley"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Robert Pendilla"
+      person_id: "94655"
+      covers: null
+      start: null
+      end: null
+    - character: "Mate"
+      performer: "Hunter Brown"
+      person_id: "pbp-hunterbrown"
+      covers: null
+      start: null
+      end: null
+    - character: "Mate"
+      performer: "Matt DeAngelis"
+      person_id: "76567"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Brother; Little Brother"
+      performer: "Cameron Johnson"
+      person_id: "pbp-cameronjohnson"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Brother; Little Brother"
+      performer: "Brandon Kalm"
+      person_id: "12659"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain"
+      performer: "Orville Mendoza"
+      person_id: "86184"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Brother; Little Brother"
+      performer: "Chase Peacock"
+      person_id: "17433"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain"
+      performer: "Tyrone L. Robinson"
+      person_id: "pbp-tyronelrobinson"
+      covers: null
+      start: null
+      end: null
+    - character: "Guitar Player"
+      performer: "David Rowen"
+      person_id: "pbp-davidrowen"
+      covers: null
+      start: null
+      end: null
+    - character: "Guitar Player"
+      performer: "John Sygar"
+      person_id: "pbp-johnsygar"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
-  orchestra: []
+  creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Will Van+Dyke"
+      person_id: "110057"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matt Deitchman"
+      person_id: "pbp-mattdeitchman"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Brian Usifer"
+      person_id: "12968"
+    - department: "music"
+      role: "Co-Music Arranger and Orchestrator"
+      name: "Brian Usifer"
+      person_id: "12968"
+    - department: "music"
+      role: "Music Director"
+      name: "Will Van+Dyke"
+      person_id: "110057"
+    - department: "music"
+      role: "Co-Music Arranger and Orchestrator"
+      name: "Chris Miller"
+      person_id: "17742"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "Choreography"
+      name: "David Neumann"
+      person_id: "22098"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Jillian Cimini"
+      person_id: "55422"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Alexandre Bleau"
+      person_id: "pbp-alexandrebleau"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Johanna McKeon"
+      person_id: "56696"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Brian Munn"
+      person_id: "pbp-brianmunn"
+    - department: "direction"
+      role: "Artistic Director, Berkeley Repertory Theatre"
+      name: "Johanna Pfaelzer"
+      person_id: "pbp-johannapfaelzer"
+    - department: "direction"
+      role: "Managing Director, Berkeley Repertory Theatre"
+      name: "Tom Parrish"
+      person_id: "pbp-tomparrish"
+    - department: "direction"
+      role: "Artistic Director, Arena Stage"
+      name: "Hana S. Sharif"
+      person_id: "pbp-hanassharif"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rachel Hauck"
+      person_id: "90844"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Hair and Makeup Design"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Mike Kaukl"
+      person_id: "pbp-mikekaukl"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Matthew Buttrey"
+      person_id: "pbp-matthewbuttrey"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Mark Koss"
+      person_id: "pbp-markkoss"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Heather Freedman"
+      person_id: "pbp-heatherfreedman"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Timothy Reed"
+      person_id: "105094"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Emily Schmit"
+      person_id: "pbp-emilyschmit"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Kevin Sweetser"
+      person_id: "pbp-kevinsweetser"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Kevin Kennedy"
+      person_id: "pbp-kevinkennedy"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Brian Rau"
+      person_id: "pbp-brianrau"
+    - department: "design"
+      role: "Associate Hair & Makeup Designer"
+      name: "Sarah Levine"
+      person_id: "pbp-sarahlevine"
+  producers:
+    - role: "Co-Producer"
+      name: "The Avett Brothers"
+      person_id: "pbp-theavettbrothers"
+    - role: "Producer"
+      name: "Matthew Masten"
+      person_id: "pbp-matthewmasten"
+    - role: "Producer"
+      name: "Sean Hudock"
+      person_id: "pbp-seanhudock"
+    - role: "Producer"
+      name: "Madison Wells Live"
+      person_id: "pbp-madisonwellslive"
+    - role: "Producer for Madison Wells Live"
+      name: "Gigi Pritzker"
+      person_id: "pbp-gigipritzker"
+    - role: "Producer for Madison Wells Live"
+      name: "Jamie Forshaw"
+      person_id: "pbp-jamieforshaw"
+    - role: "Producer for Madison Wells Live"
+      name: "Evan Mayer"
+      person_id: "pbp-evanmayer"
+    - role: "Co-Producer"
+      name: "Frank Marshall &amp; Jimmy Buffett"
+      person_id: "pbp-frankmarshallampjimmybuffett"
+    - role: "Co-Producer"
+      name: "Bellanca Smigel Rutter"
+      person_id: "pbp-bellancasmigelrutter"
+    - role: "Co-Producer"
+      name: "Invisible Wall Productions"
+      person_id: "pbp-invisiblewallproductions"
+    - role: "Co-Producer"
+      name: "Louise L. Gund"
+      person_id: "pbp-louiselgund"
+    - role: "Co-Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Co-Producer"
+      name: "Marianne Mills"
+      person_id: "pbp-mariannemills"
+    - role: "Co-Producer"
+      name: "May It Last"
+      person_id: "pbp-mayitlast"
+    - role: "Co-Producer"
+      name: "Creative Partners Productions"
+      person_id: "pbp-creativepartnersproductions"
+    - role: "Co-Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Co-Producer"
+      name: "Fillion Troost Legacy Productions"
+      person_id: "pbp-filliontroostlegacyproductions"
+    - role: "Co-Producer"
+      name: "Meg &amp; John Hauge"
+      person_id: "pbp-megampjohnhauge"
+    - role: "Co-Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Co-Producer"
+      name: "Willette &amp; Manny Klausner"
+      person_id: "pbp-willetteampmannyklausner"
+    - role: "Co-Producer"
+      name: "Jayne Baron Sherman"
+      person_id: "pbp-jaynebaronsherman"
+    - role: "Co-Producer"
+      name: "Swindal &amp; Laczynski"
+      person_id: "pbp-swindalamplaczynski"
+    - role: "Co-Producer"
+      name: "Tokyo Broadcasting System Television"
+      person_id: "pbp-tokyobroadcastingsystemtelevision"
+    - role: "Co-Producer"
+      name: "Takonkiet Viravan"
+      person_id: "102949"
+    - role: "Co-Producer"
+      name: "Catherine Adler &amp; Jonathan Demar"
+      person_id: "pbp-catherineadlerampjonathandemar"
+    - role: "Co-Producer"
+      name: "Kate Cannova &amp; Score 3"
+      person_id: "pbp-katecannovaampscore3"
+    - role: "Co-Producer"
+      name: "Adam Cohen &amp; Dann Fink"
+      person_id: "pbp-adamcohenampdannfink"
+    - role: "Co-Producer"
+      name: "Jonathan Corr &amp; Scott Abrams"
+      person_id: "pbp-jonathancorrampscottabrams"
+    - role: "Co-Producer"
+      name: "Grove Entertainment &amp; Jeremiah J. Harris"
+      person_id: "pbp-groveentertainmentampjeremiahjharris"
+    - role: "Co-Producer"
+      name: "Una Jackman &amp; Jaimie Mayer"
+      person_id: "pbp-unajackmanampjaimiemayer"
+    - role: "Co-Producer"
+      name: "Armstrong-Manocherian"
+      person_id: "pbp-armstrongmanocherian"
+    - role: "Co-Producer"
+      name: "Jeffrey Porter &amp; Bonnie Turen Feld"
+      person_id: "pbp-jeffreyporterampbonnieturenfeld"
+    - role: "Co-Producer"
+      name: "Schroeder Shapiro Productions"
+      person_id: "pbp-schroedershapiroproductions"
+    - role: "Co-Producer"
+      name: "Dolphus Ramseur"
+      person_id: "pbp-dolphusramseur"
+    - role: "Executive Producer, Arena Stage"
+      name: "Edgar Dobie"
+      person_id: "pbp-edgardobie"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+    - role: "Executive Producer"
+      name: "Jillian Robbins"
+      person_id: "55428"
+    - role: "Executive Producer"
+      name: "Zachary Baer"
+      person_id: "pbp-zacharybaer"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Matthew Leiner"
+      person_id: "76726"
+    - role: "Stage Manager"
+      name: "Alice M. Pollitt"
+      person_id: "pbp-alicempollitt"
+    - role: "Assistant Stage Manager"
+      name: "Alexander Allen"
+      person_id: "pbp-alexanderallen"
+    - role: "Assistant Stage Manager"
+      name: "Brian Lynn"
+      person_id: "pbp-brianlynn"
+    - role: "Props Supervisor"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
+    - role: "Props Supervisor"
+      name: "JR Goodman"
+      person_id: "pbp-jrgoodman"
+  orchestra:
+    - instrument: "Piano/Accordion/Harmonica"
+      performer: "Will Van+Dyke"
+      person_id: "110057"
+      chair: null
+    - instrument: "Banjo/Acoustic Guitar"
+      performer: "Matt Deitchman"
+      person_id: "pbp-mattdeitchman"
+      chair: null
+    - instrument: "Drums"
+      performer: "Daniel Berkery"
+      person_id: "pbp-danielberkery"
+      chair: null
+    - instrument: "Acoustic/Electric Guitar"
+      performer: "Kevin Ramessar"
+      person_id: "pbp-kevinramessar"
+      chair: null
+    - instrument: "Acoustic/Electric Bass"
+      performer: "Yuka Tadano"
+      person_id: "pbp-yukatadano"
+      chair: null
+    - instrument: "Violin"
+      performer: "Anna Parks"
+      person_id: "pbp-annaparks"
+      chair: null
+    - instrument: "Viola/Acoustic Guitar"
+      performer: "Caleb Burhans"
+      person_id: "pbp-calebburhans"
+      chair: null
+    - instrument: "Cello"
+      performer: "Allison Seidner"
+      person_id: "3882"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -113,7 +582,7 @@ awards:
     result: "nominated"
     recipient: "Rachel Hauck"
     recipient_type: "person"
-    person_id: null
+    person_id: "90844"
     productions:
       - "Swept Away"
     production_ids:
@@ -127,17 +596,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -166,7 +628,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2024-10-29 |
-| Previewed from | — |
+| Previewed from | 2024-10-29 |
+| Previews | unknown |
 | Closed | 2024-12-29 |
 | Performances | 48 |
 | Intermissions | unknown |
@@ -180,39 +643,141 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Big Brother | Stark Sands |
+| Captain | Wayne Duvall |
+| Ensemble | Brandon Kalm |
+| Ensemble | Chase Peacock |
+| Ensemble | Josh Breckenridge |
+| Ensemble | Matt DeAngelis |
+| Ensemble | Orville Mendoza |
+| Ensemble | David Rowen |
+| Ensemble | Hunter Brown |
+| Ensemble | John Sygar |
+| Ensemble | Michael J. Mainwaring |
+| Ensemble | Rico LeBron |
+| Ensemble | Tyrone L. Robinson |
+| Guitar Player; Ensemble | Cameron Johnson |
+| Little Brother | Adrian Blake Enscoe |
+| Mate | John Gallagher Jr. |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Big Brother; Little Brother | Brandon Kalm | Understudy/Swing |
+| Big Brother; Little Brother | Chase Peacock | Understudy/Swing |
+| Big Brother; Little Brother | Cameron Johnson | Understudy/Swing |
+| Captain | Orville Mendoza | Understudy/Swing |
+| Captain | Tyrone L. Robinson | Understudy/Swing |
+| Guitar Player | David Rowen | Understudy/Swing |
+| Guitar Player | John Sygar | Understudy/Swing |
+| Mate | Matt DeAngelis | Understudy/Swing |
+| Mate | Hunter Brown | Understudy/Swing |
+| Swing | Robert Pendilla | Understudy/Swing |
+| Swing | John Michael Finley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Conductor | Matt Deitchman |
+| Co-Music Arranger and Orchestrator | Brian Usifer, Chris Miller |
+| Conductor | Will Van+Dyke |
+| Music Director | Will Van+Dyke |
+| Music Supervisor | Brian Usifer |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Artistic Director, Arena Stage | Hana S. Sharif |
+| Artistic Director, Berkeley Repertory Theatre | Johanna Pfaelzer |
+| Assistant Choreographer | Brian Munn |
+| Associate Director | Johanna McKeon |
+| Casting Director | Alexandre Bleau, Jillian Cimini, Jim Carnahan |
+| Choreography | David Neumann |
+| Director | Michael Mayer |
+| Managing Director, Berkeley Repertory Theatre | Tom Parrish |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Costume Designer | Heather Freedman |
+| Assistant Lighting Designer | Emily Schmit |
+| Assistant Scenic Designer | Matthew Buttrey |
+| Associate Costume Designer | Mark Koss |
+| Associate Hair & Makeup Designer | Sarah Levine |
+| Associate Lighting Designer | Timothy Reed |
+| Associate Scenic Designer | Mike Kaukl |
+| Associate Sound Designer | Brian Rau, Kevin Kennedy, Kevin Sweetser |
+| Costume Design | Susan Hilferty |
+| Hair and Makeup Design | Susan Hilferty |
+| Lighting Design | Kevin Adams |
+| Scenic Design | Rachel Hauck |
+| Sound Design | John Shivers |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising and Marketing | AKA |
+| Assistant Company Manager | Aidan Butler McDermott |
+| Associate General Manager | Celina Lam, Dylan Glen |
+| Co-Producer | Adam Cohen &amp; Dann Fink, Armstrong-Manocherian, Bellanca Smigel Rutter, Catherine Adler &amp; Jonathan Demar, Creative Partners Productions, David Mirvish, Dolphus Ramseur, Fillion Troost Legacy Productions, Frank Marshall &amp; Jimmy Buffett, Grove Entertainment &amp; Jeremiah J. Harris, Invisible Wall Productions, James L Nederlander, Jayne Baron Sherman, Jeffrey Porter &amp; Bonnie Turen Feld, John Gore Organization, Jonathan Corr &amp; Scott Abrams, Kate Cannova &amp; Score 3, Louise L. Gund, Marianne Mills, May It Last, Meg &amp; John Hauge, Schroeder Shapiro Productions, Swindal &amp; Laczynski, Takonkiet Viravan, The Avett Brothers, Tokyo Broadcasting System Television, Una Jackman &amp; Jaimie Mayer, Willette &amp; Manny Klausner |
+| Company Manager | Brian Tucker |
+| Executive Producer | Jillian Robbins, John Johnson, Sue Wagner, Zachary Baer |
+| Executive Producer, Arena Stage | Edgar Dobie |
+| General Manager | Megan Curren |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Ellie Detweiler, Rick Miramontez, Shea McGovern |
+| Producer | Madison Wells Live, Matthew Masten, Sean Hudock |
+| Producer for Madison Wells Live | Evan Mayer, Gigi Pritzker, Jamie Forshaw |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Alexander Allen, Brian Lynn |
+| Production Stage Manager | Matthew Leiner |
+| Props Supervisor | JR Goodman, Ray Wetmore |
+| Stage Manager | Alice M. Pollitt |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Acoustic/Electric Bass | Yuka Tadano |
+| Acoustic/Electric Guitar | Kevin Ramessar |
+| Banjo/Acoustic Guitar | Matt Deitchman |
+| Cello | Allison Seidner |
+| Drums | Daniel Berkery |
+| Piano/Accordion/Harmonica | Will Van+Dyke |
+| Viola/Acoustic Guitar | Caleb Burhans |
+| Violin | Anna Parks |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Music Coordinator | Anja Wood |
+| Book | John Logan |
+| Dance Captain | Robert Pendilla |
+| General Management | Wagner Johnson Productions |
+| Music Coordinator | Michael Aarons, M² Music |
+| Music Copying | Emily Grishman Music Preparation, Timothy Hanson |
+| Music and Lyrics | The Avett Brothers |
+| Originating Theatre | Arena Stage, Berkeley Repertory Theatre |
+| Production Management | Juniper Street Productions |
+| Synth Programmer | Randy Cohen, Randy Cohen Keyboards |
 
 ## Box Office
 
@@ -251,18 +816,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1940-05-06"
       end: "1940-05-11"
@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jacob Grass"
+      performer: "Royal Beal"
+      person_id: "pbp-royalbeal"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,12 +122,23 @@ people:
       role: "director (staging)"
       name: "Frank Coletti"
       person_id: "35308"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank Coletti"
+      person_id: "35308"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "William Herz"
+      person_id: "110848"
+    - role: "Producer"
       name: "William Herz"
       person_id: "110848"
   crew: []
@@ -180,7 +198,7 @@ sources:
 
 # The Strangler Fig
 
-*Original play · opened 06 May 1940 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 06 May 1940 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -188,11 +206,12 @@ sources:
 | --- | --- |
 | Opened | 1940-05-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-05-11 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -208,6 +227,7 @@ No pre-Broadway engagement recorded.
 | Daniel Lane | William Roselle |
 | Franklin | Dooley Wilson |
 | Jacob Grass | Beal |
+| Jacob Grass | Royal Beal |
 | John Stuart | James Todd |
 | Lydia Vaughn | Edith Meiser |
 | Madeleine Huntington | Madeleine Clive |
@@ -221,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -229,18 +253,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank Coletti |
 | director (staging) | Frank Coletti |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | William Herz |
 | producer | William Herz |
 
 ## Stage Crew
@@ -253,7 +280,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Adaptation | Edith Meiser |
+| Based on a Book | John Stephen Strange |
 
 ## Box Office
 

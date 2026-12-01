@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-03-15"
   opening: "1980-04-03"
   closing: "1981-01-11"
 counts:
-  previews: null
+  previews: 17
   performances: 324
   intermissions: 0
 runtime_minutes: null
@@ -65,12 +65,56 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Dick Latessa"
+      person_id: "23494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bill Macy"
+      person_id: "11198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Valerie Landsberg"
+      person_id: "106604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bernice Massi"
+      person_id: "9755"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Steffy"
+      performer: "Mimi Cozzens"
+      person_id: "80172"
+      covers: null
+      start: null
+      end: null
+    - character: "Libby"
+      performer: "Valerie Landsberg"
+      person_id: "106604"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Herbert Ross"
+      person_id: "46704"
+    - department: "direction"
+      role: "Director"
       name: "Herbert Ross"
       person_id: "46704"
     - department: "design"
@@ -89,6 +133,26 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Women's Hairstyles"
+      name: "Gerry Leddy"
+      person_id: "40115"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Curt Ostermann"
+      person_id: "20118"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -96,6 +160,12 @@ people:
     - role: "producer"
       name: "Emanuel Azenberg"
       person_id: "30525"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Original Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
   crew:
     - role: "stage manager"
       name: "Arlene Grayson"
@@ -103,6 +173,12 @@ people:
     - role: "production stage manager"
       name: "Frank Marino"
       person_id: "35723"
+    - role: "Production Stage Manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "Stage Manager"
+      name: "Arlene Grayson"
+      person_id: "6573"
   orchestra: []
   replacements: []
 box_office:
@@ -149,11 +225,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -190,7 +263,8 @@ I Ought to Be in Pictures is a comedy drama play written by Neil Simon, his 18th
 | Field | Value |
 | --- | --- |
 | Opened | 1980-04-03 |
-| Previewed from | — |
+| Previewed from | 1980-03-15 |
+| Previews | 17 |
 | Closed | 1981-01-11 |
 | Performances | 324 |
 | Intermissions | 0 |
@@ -211,12 +285,23 @@ No pre-Broadway engagement recorded.
 | Libby | Dinah Manoff |
 | Steffy | Joyce Van+Patten |
 | Steffy | Mimi Cozzens |
+| Unnamed role | Valerie Landsberg |
+| Unnamed role | Bill Macy |
+| Unnamed role | Dick Latessa |
+| Unnamed role | Bernice Massi |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Libby | Valerie Landsberg | Understudy/Swing |
+| Steffy | Mimi Cozzens | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -226,12 +311,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herbert Ross |
 | director | Herbert Ross |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Curt Ostermann |
+| Costume Design | Nancy Potts |
+| Lighting Design | Tharon Musser |
+| Scenic Design | David Jenkins |
+| Women's Hairstyles | Gerry Leddy |
 | assistant lighting designer | Curt Ostermann |
 | costume designer | Nancy Potts |
 | lighting designer | Tharon Musser |
@@ -241,6 +332,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
+| Casting | Barry Moss, Julie Hughes, TNI Casting |
+| General Manager | Jose Véga |
+| General Press Representative | Bill Evans, Howard Atlee, Jim Baldassare, Leslie Anderson |
+| Original Producer | Center Theatre Group |
+| Producer | Emanuel Azenberg |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Barry Moss |
 | general manager | Jose Véga |
@@ -252,6 +349,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frank Marino |
+| Stage Manager | Arlene Grayson |
 | production stage manager | Frank Marino |
 | stage manager | Arlene Grayson |
 
@@ -263,6 +362,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Production Property Person | Laura Koch |
+| Technical Supervisor | Arthur P Siccardi |
+| Writer | Neil Simon |
 | playwright | Neil Simon |
 | production photographer | Martha Swope |
 | technical supervisor | Arthur Siccardi |
@@ -292,15 +395,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

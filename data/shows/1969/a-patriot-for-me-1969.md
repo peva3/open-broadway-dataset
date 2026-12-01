@@ -13,13 +13,13 @@ dates:
   opening: "1969-10-06"
   closing: "1969-11-15"
 counts:
-  previews: null
+  previews: 6
   performances: 49
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1969-10-06"
       end: "1969-11-15"
@@ -268,12 +268,241 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Hofburg Guest; Officer; Shepherdess"
+      performer: "Peter Bartlett"
+      person_id: "89015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ferdy; Hofburg Guest"
+      performer: "Alan Brasington"
+      person_id: "1770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hofburg Guest; Lady of Fashion; Officer; Young Man in Cafe"
+      performer: "Warren Burton"
+      person_id: "109479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna; Hofburg Guest"
+      performer: "Madlyn Cates"
+      person_id: "71490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hofburg Guest; Salome"
+      performer: "Peter Colly"
+      person_id: "89074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2d Lt. Victor Jerzabek; Hofburg Guest; Officer; Shepherdess"
+      performer: "Noel Craig"
+      person_id: "85088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flunkey; Lt. Stefan Kovacs"
+      performer: "Michael Goodwin"
+      person_id: "78711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hofburg Guest; Marie Antoinette; Officer"
+      performer: "Carl Jessop"
+      person_id: "14309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Hofburg Guest; Kupfer's Second; Officer; Orthodox Priest; Private"
+      performer: "Tommy Lee Jones"
+      person_id: "pbp-tommyleejones"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hofburg Guest; Passerby; Whore"
+      performer: "Marilyn Joseph"
+      person_id: "73849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adjutant; Hofburg Guest; Little Boy; Private"
+      performer: "John Kramer"
+      person_id: "57905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hofburg Guest; Hotel Waiter; Shepherdess"
+      performer: "Luis Lopez Cepero"
+      person_id: "70130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flunkey; Little girl; Paul"
+      performer: "Christopher Pennock"
+      person_id: "18133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hofburg Guest; Whore"
+      performer: "Hedy Sontag"
+      person_id: "44922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Equestrienne; Hofburg Guest; Hotel Head Waiter; Passerby"
+      performer: "Eugene Stuckmann"
+      person_id: "32454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Balkan Chief; Hofburg Guest; Kupfer's Second; Officer; Private"
+      performer: "Brian Sturdivant"
+      person_id: "12958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steinbauer"
+      performer: "Tom Tammi"
+      person_id: "105632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hofburg Guest; Whore"
+      performer: "Billi Vitali"
+      person_id: "11335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hofburg Guest; Whore"
+      performer: "Inge von Reith"
+      person_id: "48284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hofburg Guest; Tsarina; Waiter at Anna's"
+      performer: "Bryan Young"
+      person_id: "13320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Advocate Jaroslav Kunz"
+      performer: "Ed Zimmermann"
+      person_id: "26653"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Boy; Ferdy; Lady of Fashion; Marie Antoinette"
+      performer: "Peter Bartlett"
+      person_id: "89015"
+      covers: null
+      start: null
+      end: null
+    - character: "2d Lt. Victor Jerzabek"
+      performer: "Warren Burton"
+      person_id: "109479"
+      covers: null
+      start: null
+      end: null
+    - character: "Hotel Head Waiter"
+      performer: "James Dukas"
+      person_id: "51430"
+      covers: null
+      start: null
+      end: null
+    - character: "Shepherdess; Tsarina"
+      performer: "John Handy"
+      person_id: "57653"
+      covers: null
+      start: null
+      end: null
+    - character: "Hotel Waiter; Steinbauer"
+      performer: "Carl Jessop"
+      person_id: "14309"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Stefan Kovacs; Paul"
+      performer: "Tommy Lee Jones"
+      person_id: "pbp-tommyleejones"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Advocate Jaroslav Kunz; Ludwig Max von Kupfer"
+      performer: "John Kramer"
+      person_id: "57905"
+      covers: null
+      start: null
+      end: null
+    - character: "Albrecht; Salome"
+      performer: "Luis Lopez Cepero"
+      person_id: "70130"
+      covers: null
+      start: null
+      end: null
+    - character: "August Siczynski; Maximilian von Taussig"
+      performer: "Christopher Pennock"
+      person_id: "18133"
+      covers: null
+      start: null
+      end: null
+    - character: "Countess Sophia Delyanoff; Hilde"
+      performer: "Hedy Sontag"
+      person_id: "44922"
+      covers: null
+      start: null
+      end: null
+    - character: "Baron von Epp; Col. Mischa Oblensky; Gen. Conrad von Hotzendorf; Lt. Col. Ludwig von Mohl"
+      performer: "Eugene Stuckmann"
+      person_id: "32454"
+      covers: null
+      start: null
+      end: null
+    - character: "Adjutant; Stanitsin; Young Man in Cafe"
+      performer: "Brian Sturdivant"
+      person_id: "12958"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfred Redl"
+      performer: "Ed Zimmermann"
+      person_id: "26653"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Laurence Rosenthal"
+      person_id: "65140"
+    - department: "music"
+      role: "Incidental Music"
       name: "Laurence Rosenthal"
       person_id: "65140"
     - department: "direction"
@@ -284,6 +513,14 @@ people:
       role: "assistant to the director"
       name: "Ronn Forella"
       person_id: "95841"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Glenville"
+      person_id: "89174"
+    - department: "direction"
+      role: "Duel Staging"
+      name: "Rod Colbin"
+      person_id: "95254"
     - department: "design"
       role: "costume designer"
       name: "Freddy Wittop"
@@ -308,6 +545,30 @@ people:
       role: "hair designer"
       name: "Vincent Prestia"
       person_id: "107458"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas R. Hardcastle"
+      person_id: "pbp-thomasrhardcastle"
+    - department: "design"
+      role: "Hair Design"
+      name: "Vincent Prestia"
+      person_id: "107458"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Richard Corson"
+      person_id: "92618"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -318,6 +579,12 @@ people:
     - role: "associate producer"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Producer"
+      name: "David Merrick Arts Foundation"
+      person_id: "pbp-davidmerrickartsfoundation"
+    - role: "Associate Producer"
+      name: "Samuel Liff"
+      person_id: "98381"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
@@ -326,6 +593,15 @@ people:
       name: "Geoffrey Johnson"
       person_id: "38203"
     - role: "assistant stage manager"
+      name: "John Handy"
+      person_id: "57653"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
+      name: "Geoffrey Johnson"
+      person_id: "38203"
+    - role: "Assistant Stage Manager"
       name: "John Handy"
       person_id: "57653"
   orchestra:
@@ -340,6 +616,22 @@ people:
     - instrument: "cello"
       performer: "Ruben Rivera"
       person_id: "96700"
+      chair: null
+    - instrument: "Cello"
+      performer: "Ruben Rivera"
+      person_id: "96700"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Frederick Hand"
+      person_id: "36934"
+      chair: null
+    - instrument: "Violin"
+      performer: "James Carter"
+      person_id: "51319"
+      chair: null
+    - instrument: "Violin"
+      performer: "Eric Lewis"
+      person_id: "31193"
       chair: null
   replacements: []
 box_office:
@@ -401,11 +693,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -429,7 +719,7 @@ sources:
 
 # A Patriot for Me
 
-*Original play · opened 06 October 1969 at the Imperial Theatre (Broadway), New York*
+*Original play · opened 06 October 1969 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -441,11 +731,12 @@ A Patriot for Me is a 1965 play by the English playwright John Osborne, based on
 | --- | --- |
 | Opened | 1969-10-06 |
 | Previewed from | — |
+| Previews | 6 |
 | Closed | 1969-11-15 |
 | Performances | 49 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -457,16 +748,25 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 2d Lt. Victor Jerzabek | Noel Craig |
+| 2d Lt. Victor Jerzabek; Hofburg Guest; Officer; Shepherdess | Noel Craig |
 | Adjutant | John Kramer |
+| Adjutant; Hofburg Guest; Little Boy; Private | John Kramer |
 | Albrecht | John Horn |
 | Alfred Redl | Maximilian Schell |
+| Anna; Hofburg Guest | Madlyn Cates |
 | August Siczynski | Richard Jordan |
+| Balkan Chief; Hofburg Guest; Kupfer's Second; Officer; Private | Brian Sturdivant |
 | Baron von Epp | Dennis King |
 | Boy | Tom Lee Jones |
+| Boy; Hofburg Guest; Kupfer's Second; Officer; Orthodox Priest; Private | Tommy Lee Jones |
 | Col. Mischa Oblensky | Keene Curtis |
 | Countess Sophia Delyanoff | Salome Jens |
+| Equestrienne; Hofburg Guest; Hotel Head Waiter; Passerby | Eugene Stuckmann |
 | Ferdy | Alan Brasington |
+| Ferdy; Hofburg Guest | Alan Brasington |
 | Flunkey | Michael Goodwin |
+| Flunkey; Little girl; Paul | Christopher Pennock |
+| Flunkey; Lt. Stefan Kovacs | Michael Goodwin |
 | Gen. Conrad von Hotzendorf | Stefan Schnabel |
 | Hilde | Mariclare Costello |
 | Hofburg Guest | Eugene Stuckmann |
@@ -475,7 +775,18 @@ No pre-Broadway engagement recorded.
 | Hofburg Guest | Madlyn Cates |
 | Hofburg Guest | Marilyn Joseph |
 | Hofburg Guest | Peter Bartlett |
+| Hofburg Guest; Hotel Waiter; Shepherdess | Luis Lopez Cepero |
+| Hofburg Guest; Lady of Fashion; Officer; Young Man in Cafe | Warren Burton |
+| Hofburg Guest; Marie Antoinette; Officer | Carl Jessop |
+| Hofburg Guest; Officer; Shepherdess | Peter Bartlett |
+| Hofburg Guest; Passerby; Whore | Marilyn Joseph |
+| Hofburg Guest; Salome | Peter Colly |
+| Hofburg Guest; Tsarina; Waiter at Anna's | Bryan Young |
+| Hofburg Guest; Whore | Billi Vitali |
+| Hofburg Guest; Whore | Hedy Sontag |
+| Hofburg Guest; Whore | Inge von Reith |
 | Judge Advocate Jaroslav Kunz | Ed Zimmerman |
+| Judge Advocate Jaroslav Kunz | Ed Zimmermann |
 | Little girl | Christopher Pennock |
 | Lt. Col. Ludwig von Mohl | Staats Cotsworth |
 | Ludwig Max von Kupfer | Jered Barclay |
@@ -485,6 +796,7 @@ No pre-Broadway engagement recorded.
 | Salome | Peter Colly |
 | Shepherdess | John Handy |
 | Stanitsin | James Dukas |
+| Steinbauer | Tom Tammi |
 | Steinbauer | Tom VV Tammi |
 | Waiter at Anna's | Bryan Young |
 | Whore | Billi Vitali |
@@ -495,18 +807,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 2d Lt. Victor Jerzabek | Warren Burton | Understudy/Swing |
+| Adjutant; Stanitsin; Young Man in Cafe | Brian Sturdivant | Understudy/Swing |
+| Albrecht; Salome | Luis Lopez Cepero | Understudy/Swing |
+| Alfred Redl | Ed Zimmermann | Understudy/Swing |
+| August Siczynski; Maximilian von Taussig | Christopher Pennock | Understudy/Swing |
+| Baron von Epp; Col. Mischa Oblensky; Gen. Conrad von Hotzendorf; Lt. Col. Ludwig von Mohl | Eugene Stuckmann | Understudy/Swing |
+| Boy; Ferdy; Lady of Fashion; Marie Antoinette | Peter Bartlett | Understudy/Swing |
+| Countess Sophia Delyanoff; Hilde | Hedy Sontag | Understudy/Swing |
+| Hotel Head Waiter | James Dukas | Understudy/Swing |
+| Hotel Waiter; Steinbauer | Carl Jessop | Understudy/Swing |
+| Judge Advocate Jaroslav Kunz; Ludwig Max von Kupfer | John Kramer | Understudy/Swing |
+| Lt. Stefan Kovacs; Paul | Tommy Lee Jones | Understudy/Swing |
+| Shepherdess; Tsarina | John Handy | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Laurence Rosenthal |
 | composer (incidental music) | Laurence Rosenthal |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Glenville |
+| Duel Staging | Rod Colbin |
 | assistant to the director | Ronn Forella |
 | director | Peter Glenville |
 
@@ -514,6 +847,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Freddy Wittop |
+| Hair Design | Vincent Prestia |
+| Lighting Design | Thomas R Skelton |
+| Make-Up Design | Richard Corson |
+| Scenic Design | Oliver Smith |
+| Sound Design | Thomas R. Hardcastle |
 | costume designer | Freddy Wittop |
 | hair designer | Vincent Prestia |
 | lighting designer | Thomas Skelton |
@@ -525,6 +864,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Associate Producer | Samuel Liff |
+| Company Manager | Richard Highley |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | David Powers |
+| Producer | David Merrick Arts Foundation |
 | advertising | Fred Golden |
 | assistant to the producer | Helen Nickerson |
 | associate producer | Samuel Liff |
@@ -538,6 +884,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Handy |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Geoffrey Johnson |
 | assistant stage manager | John Handy |
 | production stage manager | Alan Hall |
 | stage manager | Geoffrey Johnson |
@@ -546,6 +895,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Cello | Ruben Rivera |
+| Guitar | Frederick Hand |
+| Violin | Eric Lewis, James Carter |
 | cello | Ruben Rivera |
 | guitar | Frederick Hand |
 | violin | Eric Lewis |
@@ -554,6 +906,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Osborne |
 | assistant to mr. wittop | Joseph E Miller |
 | playwright | John Osborne |
 | theatre owner / operator | The Shubert Organization |
@@ -584,12 +937,11 @@ The play depicts Redl, a homosexual in the Austro-Hungarian intelligence service
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

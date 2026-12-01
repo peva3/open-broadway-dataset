@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1970-12-26"
   opening: "1971-01-07"
   closing: "1971-02-20"
 counts:
-  previews: null
+  previews: 13
   performances: 52
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1971-01-07"
       end: "1971-02-20"
@@ -149,12 +149,48 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bellman"
+      performer: "Herb Foster"
+      person_id: "46490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Daniel Sullivan"
+      person_id: "21069"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Christy Mahon"
+      performer: "James Cook"
+      person_id: "51354"
+      covers: null
+      start: null
+      end: null
+    - character: "Pegeen Mike"
+      performer: "Tandy Cronyn"
+      person_id: "103034"
+      covers: null
+      start: null
+      end: null
+    - character: "Widow Quin"
+      performer: "Elizabeth Huddle"
+      person_id: "29616"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John Hirsch"
+      person_id: "57730"
+    - department: "direction"
+      role: "Director"
       name: "John Hirsch"
       person_id: "57730"
     - department: "design"
@@ -165,10 +201,25 @@ people:
       role: "lighting designer"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "production stage manager"
       name: "Frank Bayer"
@@ -176,8 +227,22 @@ people:
     - role: "stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Production Stage Manager"
+      name: "Frank Bayer"
+      person_id: "35210"
+    - role: "Stage Manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+      character: "Bellman"
+    - role: "Replacement Performer"
+      name: "Herb Foster"
+      person_id: "46490"
+      character: "Philly Cullen"
 box_office:
   source: null
   first_week: null
@@ -207,11 +272,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -234,7 +296,7 @@ sources:
 
 # The Playboy of the Western World
 
-*Revival play · opened 07 January 1971 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 07 January 1971 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -246,12 +308,13 @@ The play is known for its use of the poetic, evocative language of Hiberno-Engli
 | Field | Value |
 | --- | --- |
 | Opened | 1971-01-07 |
-| Previewed from | — |
+| Previewed from | 1970-12-26 |
+| Previews | 13 |
 | Closed | 1971-02-20 |
 | Performances | 52 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -262,6 +325,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bellman | Herb Foster |
 | Bellman | Herbert Foster |
 | Christy Mahon | David Birney |
 | Honor Blake | Tandy Cronyn |
@@ -274,6 +338,7 @@ No pre-Broadway engagement recorded.
 | Shawn Keogh | James Blendick |
 | Susan Brady | Susan Sharkey |
 | Townsperson | Dan Sullivan |
+| Townsperson | Daniel Sullivan |
 | Townsperson | James Cook |
 | Townsperson | Macon McCalman |
 | Townsperson | Maury Cooper |
@@ -284,7 +349,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Christy Mahon | James Cook | Understudy/Swing |
+| Pegeen Mike | Tandy Cronyn | Understudy/Swing |
+| Widow Quin | Elizabeth Huddle | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bellman | Daniel Sullivan | Replacement Performer |
+| Philly Cullen | Herb Foster | Replacement Performer |
 
 ## Music
 
@@ -294,12 +370,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Hirsch |
 | director | John Hirsch |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Douglas W Schmidt |
+| Lighting Design | John Gleason |
+| Scenic Design | Douglas W Schmidt |
 | lighting designer | John Gleason |
 | scenic designer | Douglas W Schmidt |
 
@@ -307,12 +387,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frank Bayer |
+| Stage Manager | Patrick Horrigan |
 | production stage manager | Frank Bayer |
 | stage manager | Patrick Horrigan |
 
@@ -324,6 +407,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | John Duffy |
+| Writer | John Millington Synge |
 | playwright | John Millington Synge |
 
 ## Box Office
@@ -345,15 +430,13 @@ Eventually Christy's father, Mahon, who had actually only been  wounded, tracks 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

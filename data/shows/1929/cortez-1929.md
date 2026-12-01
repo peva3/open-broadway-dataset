@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-11-04"
-  closing: null
+  closing: "1929-11-30"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Mansfield Theatre"
       city: "New York"
       start: "1929-11-04"
-      end: null
+      end: "1929-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Steve"
+      performer: "Richard Keith"
+      person_id: "92869"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,8 +171,15 @@ people:
       role: "director (staging)"
       name: "Ira Hards"
       person_id: "48355"
+    - department: "direction"
+      role: "Staging"
+      name: "Ira Hards"
+      person_id: "48355"
   producers:
     - role: "producer"
+      name: "Jack Linder"
+      person_id: "50424"
+    - role: "Producer"
       name: "Jack Linder"
       person_id: "50424"
   crew: []
@@ -203,7 +217,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -242,12 +255,13 @@ Cortez: Or, The Conquest of Mexico is an 1823 historical extravaganza by the Bri
 | --- | --- |
 | Opened | 1929-11-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-11-30 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -275,12 +289,17 @@ No pre-Broadway engagement recorded.
 | Smithers | Edward Kay |
 | Spanish Troubadours | Lipari Trio |
 | Steve | Richard K Keith |
+| Steve | Richard Keith |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -290,6 +309,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ira Hards |
 | director (staging) | Ira Hards |
 
 ## Design
@@ -300,6 +320,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jack Linder |
 | producer | Jack Linder |
 
 ## Stage Crew
@@ -314,6 +335,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Le Roy Clemens, Ralph Murphy |
 | playwright | Ralph Murphy |
 
 ## Box Office
@@ -334,7 +356,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

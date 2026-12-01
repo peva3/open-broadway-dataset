@@ -122,8 +122,24 @@ people:
       role: "director (staging)"
       name: "Marshall Jamison"
       person_id: "74989"
+    - department: "direction"
+      role: "Staging"
+      name: "Marshall Jamison"
+      person_id: "74989"
     - department: "design"
       role: "scenic designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Design"
       name: "Paul Morrison"
       person_id: "87854"
   producers:
@@ -133,8 +149,17 @@ people:
     - role: "producer"
       name: "Richard W Krakauer"
       person_id: "93230"
+    - role: "Producer"
+      name: "Richard W Krakauer"
+      person_id: "93230"
+    - role: "Producer"
+      name: "Randolph Hale"
+      person_id: "91326"
   crew:
     - role: "stage manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "Stage Manager"
       name: "Herman Shapiro"
       person_id: "46844"
   orchestra: []
@@ -208,6 +233,7 @@ directed by Harold S. Bucquet, it is adapted from Paul Osborn's 1938 Broadway hi
 | --- | --- |
 | Opened | 1953-02-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-04-18 |
 | Performances | 78 |
 | Intermissions | 0 |
@@ -242,6 +268,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,18 +280,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Marshall Jamison |
 | director (staging) | Marshall Jamison |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Morrison |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Paul Morrison |
 | scenic designer | Paul Morrison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Paul Vroom |
+| Press Representative | Harvey B Sabinson, Karl N Bernstein |
+| Producer | Randolph Hale, Richard W Krakauer |
 | general manager | Paul Vroom |
 | press representative | Harvey B Sabinson |
 | producer | Richard W Krakauer |
@@ -271,6 +308,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Herman Shapiro |
 | stage manager | Herman Shapiro |
 
 ## Orchestra
@@ -281,6 +319,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On The Novel By | Lawrence Edward Watkin |
+| Produced In Association with | William G. Costin, Jr. |
+| Writer | Paul Osborn |
 | playwright | Paul Osborn |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-01-26"
-  closing: null
+  closing: "1928-04-21"
 counts:
   previews: null
   performances: 326
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1927-01-26"
-      end: null
+      end: "1928-04-21"
       note: null
   pre_broadway:
     flagged: false
@@ -108,8 +108,15 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   producers:
     - role: "producer"
+      name: "The Actors Theatre"
+      person_id: "103663"
+    - role: "Producer"
       name: "The Actors Theatre"
       person_id: "103663"
   crew: []
@@ -147,7 +154,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -173,7 +179,7 @@ sources:
 
 # Saturday's Children
 
-*Original play · opened 26 January 1927 at the Booth Theatre (Broadway), New York*
+*Original play · opened 26 January 1927 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -187,12 +193,13 @@ Saturday's Children was adapted for films of the same name in 1929 and 1940, and
 | --- | --- |
 | Opened | 1927-01-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-04-21 |
 | Performances | 326 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -219,6 +226,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -227,6 +238,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
@@ -237,6 +249,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Actors Theatre |
 | producer | The Actors Theatre |
 
 ## Stage Crew
@@ -251,6 +264,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Maxwell Anderson |
 | playwright | Maxwell Anderson |
 
 ## Box Office
@@ -274,7 +288,6 @@ Act III (A bedroom at Mrs. Gorlik's boarding house on East 33rd Street. About 9p
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

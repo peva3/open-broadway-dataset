@@ -13,13 +13,13 @@ dates:
   opening: "2014-10-23"
   closing: "2015-03-01"
 counts:
-  previews: null
-  performances: 0
+  previews: 27
+  performances: 149
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "2014-10-23"
       end: "2015-03-01"
@@ -72,7 +72,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jory"
+      performer: "Karen Pittman"
+      person_id: "61826"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Emily"
+      performer: "Katya Campbell"
+      person_id: "62798"
+      covers: null
+      start: null
+      end: null
+    - character: "Jory"
+      performer: "Francesca Choy-Kee"
+      person_id: "pbp-francescachoykee"
+      covers: null
+      start: null
+      end: null
+    - character: "Isaac"
+      performer: "Benim Foster"
+      person_id: "9369"
+      covers: null
+      start: null
+      end: null
+    - character: "Amir; Abe"
+      performer: "Piter Marek"
+      person_id: "90239"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -88,6 +119,26 @@ people:
       role: "director"
       name: "Kimberly Senior"
       person_id: "63862"
+    - department: "direction"
+      role: "Director"
+      name: "Kimberly Senior"
+      person_id: "63862"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Nate Silver"
+      person_id: "pbp-natesilver"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Unkledave's Fight House"
+      person_id: "106441"
+    - department: "direction"
+      role: "Fight Director"
+      name: "David Anzuelo"
+      person_id: "pbp-davidanzuelo"
+    - department: "direction"
+      role: "Assistant Fight Director"
+      name: "Jesse Geguzis"
+      person_id: "pbp-jessegeguzis"
     - department: "design"
       role: "costume design"
       name: "Jennifer Von+Mayrhauser"
@@ -100,6 +151,42 @@ people:
       role: "lighting design"
       name: "Ken Posner"
       person_id: "63215"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Leslie Bernstein"
+      person_id: "pbp-lesliebernstein"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Paul Hackenmueller"
+      person_id: "87663"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Makeup & Special Effect Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
   producers:
     - role: "associate producer"
       name: "Gregg Christenson"
@@ -110,7 +197,73 @@ people:
     - role: "producer"
       name: "Richard Winkler"
       person_id: "93268"
-  crew: []
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Jenifer Evans"
+      person_id: "pbp-jeniferevans"
+    - role: "Producer"
+      name: "Amanda Watkins"
+      person_id: "4206"
+    - role: "Producer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - role: "Producer"
+      name: "Rodger Hess"
+      person_id: "95295"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "Jessica Genick"
+      person_id: "pbp-jessicagenick"
+    - role: "Producer"
+      name: "Jonathan Reinis"
+      person_id: "59181"
+    - role: "Producer"
+      name: "Carl Levin/Ashley DeSimone/TNTDynamite Productions"
+      person_id: "pbp-carllevinashleydesimonetntdynamiteproductions"
+    - role: "Producer"
+      name: "Alden &amp; Bergson/Rachel Weinstein"
+      person_id: "pbp-aldenampbergsonrachelweinstein"
+    - role: "Producer"
+      name: "Greenleaf Productions"
+      person_id: "pbp-greenleafproductions"
+    - role: "Producer"
+      name: "Jeremiah J. Harris &amp; Darren P. Deverna"
+      person_id: "pbp-jeremiahjharrisampdarrenpdeverna"
+    - role: "Producer"
+      name: "Steven Suskin"
+      person_id: "101717"
+    - role: "Producer"
+      name: "David Merrick Arts Foundation"
+      person_id: "pbp-davidmerrickartsfoundation"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Associate Producer"
+      name: "Gregg Christenson"
+      person_id: "41932"
+    - role: "Executive Producer"
+      name: "Marisa Sechrest"
+      person_id: "74265"
+  crew:
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Assistant Stage Manager"
+      name: "Laurie Goldfeder"
+      person_id: "65188"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -279,11 +432,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -309,7 +459,7 @@ sources:
 
 # Disgraced
 
-*Original play · opened 23 October 2014 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 23 October 2014 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -322,11 +472,12 @@ The 90-minute play, in one act, is centered on sociopolitical themes such as Isl
 | --- | --- |
 | Opened | 2014-10-23 |
 | Previewed from | 2014-09-27 |
+| Previews | 27 |
 | Closed | 2015-03-01 |
-| Performances | unknown |
+| Performances | 149 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -343,12 +494,22 @@ No pre-Broadway engagement recorded.
 | Isaac | Josh Radnor |
 | Isaac | Benim Foster |
 | Jori | Karen Pittman |
+| Jory | Karen Pittman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amir; Abe | Piter Marek | Understudy/Swing |
+| Emily | Katya Campbell | Understudy/Swing |
+| Isaac | Benim Foster | Understudy/Swing |
+| Jory | Francesca Choy-Kee | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -358,6 +519,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Nate Silver |
+| Assistant Fight Director | Jesse Geguzis |
+| Director | Kimberly Senior |
+| Fight Director | David Anzuelo, Unkledave's Fight House |
 | director | Kimberly Senior |
 | producer (managing director, lincoln center theater) | Adam Siegel |
 | producer (producing artistic director, lincoln center theater) | Andre Bishop |
@@ -366,6 +531,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Leslie Bernstein |
+| Associate Lighting Designer | Paul Hackenmueller |
+| Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Designer | David Sanderson |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Kenneth Posner |
+| Makeup & Special Effect Design | Angelina Avallone |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Jill Bc Du Boff |
 | costume design | Jennifer Von+Mayrhauser |
 | lighting design | Ken Posner |
 | sound design | Jill DuBoff |
@@ -374,6 +548,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Gregg Christenson |
+| Casting | Caparelliotis Casting |
+| Company Manager | Eduardo Castro, Edward J Nelson |
+| Executive Producer | Marisa Sechrest |
+| General Manager | Allan Williams, Foresight Theatrical |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jackie Green |
+| Producer | Alden &amp; Bergson/Rachel Weinstein, Amanda Watkins, Carl Levin/Ashley DeSimone/TNTDynamite Productions, David Merrick Arts Foundation, Greenleaf Productions, Jenifer Evans, Jeremiah J. Harris &amp; Darren P. Deverna, Jessica Genick, Jonathan Reinis, Lincoln Center Theater, Richard Winkler, Rodger Hess, Stephanie P McClelland, Steven Suskin, The Araca Group, The Shubert Organization, TulchinBartner Productions |
+| Strategic Marketing | On the Rialto |
 | associate producer | Gregg Christenson |
 | executive producer | Marisa Sechrest |
 | general manager | Allan Williams |
@@ -381,7 +565,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Laurie Goldfeder |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | William Joseph Barnes |
 
 ## Orchestra
 
@@ -394,6 +582,10 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Danny Ashok is appearing with the support of | Actors' Equity Association |
+| Fight Captain | Karen Pittman |
+| Playwright | Ayad Akhtar |
+| Production Photographer | Joan Marcus |
 | author | Ayad Akhtar |
 | playwright | Ayad Akhtar |
 | set design | John Lee Beatty |
@@ -440,12 +632,8 @@ The play jumps ahead a period of time. Amir is packing his belongings and prepar
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -492,6 +492,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cadet Officer; Ensemble"
+      performer: "Donald Black"
+      person_id: "24176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Robert E. Lee; Cornelius Vanderbilt"
+      performer: "Victor Bozardt"
+      person_id: "107136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Glen Dale"
+      person_id: "40915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Footman; Ensemble"
+      performer: "Neal Frank"
+      person_id: "84011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Colonel Wainwright"
+      performer: "John Gaines"
+      person_id: "57512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Usher; Ensemble"
+      performer: "Robert Harper"
+      person_id: "94213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Piper"
+      performer: "Thomas Whitely"
+      person_id: "104814"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -508,6 +557,10 @@ people:
       role: "lyricist"
       name: "P G Wodehouse"
       person_id: "86454"
+    - department: "music"
+      role: "Musical Director"
+      name: "Al Goodman"
+      person_id: "1586"
     - department: "direction"
       role: "choreographer"
       name: "Carl Hemmer"
@@ -516,6 +569,14 @@ people:
       role: "director (staging)"
       name: "Lewis Morton"
       person_id: "67046"
+    - department: "direction"
+      role: "Staging"
+      name: "Lew Morton"
+      person_id: "66964"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Carl Hemmer"
+      person_id: "14296"
     - department: "design"
       role: "costume designer"
       name: "George Barbier"
@@ -524,10 +585,24 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "George Barbier"
+      person_id: "38341"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
   crew: []
   orchestra: []
   replacements: []
@@ -593,6 +668,7 @@ sources:
 | --- | --- |
 | Opened | 1927-01-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-03-26 |
 | Performances | 96 |
 | Intermissions | 0 |
@@ -610,9 +686,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alice Wainwright | Eileen Van Biene |
 | Butler | John Gaines |
+| Butler; Colonel Wainwright | John Gaines |
 | Cadet Officer | Donald Black |
+| Cadet Officer; Ensemble | Donald Black |
 | Captain Joe Archer | Robert Hobbs |
 | Captain Rex Gurnee | Ralph Errolle |
+| Colonel Robert E. Lee; Cornelius Vanderbilt | Victor Bozardt |
 | Cornelius Vanderbilt | Victor Bozardt |
 | Dolly | Eileen Carmody |
 | Ensemble | Sonintu Syrjala |
@@ -660,6 +739,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robert W Davis |
 | Ensemble | Ruth Johnston |
 | Ensemble | Ruth Ramsey |
+| Footman; Ensemble | Neal Frank |
 | Jenny Lind | Eleanor Painter |
 | Josephine | Violet Carlson |
 | Major-General Gurnee | Lucius Henderson |
@@ -668,11 +748,14 @@ No pre-Broadway engagement recorded.
 | Mrs. Vischer Van Loo | Clara Palmer |
 | Otto Goldschmidt | William Tucker |
 | P.T. Barnum | Tom Wise |
+| Piper | Thomas Whitely |
 | Piper | Thomas Whitley |
 | Signor Belletti | Ivan Dneproff |
 | Stephen Rutherford | Nicholas Joy |
 | Susan | Arline Melburn |
+| Unnamed role | Glen Dale |
 | Usher | Robert Harper |
+| Usher; Ensemble | Robert Harper |
 | Whistler | Harold Woodward |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -681,10 +764,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Al Goodman |
 | composer | Armand Vecsey |
 | lyricist | P G Wodehouse |
 | musical director | Alfred Goodman |
@@ -693,6 +781,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Carl Hemmer |
+| Staging | Lew Morton |
 | choreographer | Carl Hemmer |
 | director (staging) | Lewis Morton |
 
@@ -700,6 +790,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | George Barbier |
+| Scenic Design | Watson Barratt |
 | costume designer | George Barbier |
 | scenic designer | Watson Barratt |
 
@@ -707,6 +799,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -721,6 +814,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Guy Bolton |
+| Lyrics | Clifford Grey, P G Wodehouse |
+| Music | Armand Vecsey |
+| Production Supervisor | JJ Shubert |
 | bookwriter | Guy Bolton |
 | production supervisor | J J Shubert |
 

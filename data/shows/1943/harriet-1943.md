@@ -212,6 +212,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Harriet Beecher Stowe"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elmer Lehr"
+      person_id: "30162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shirley O'Hara"
+      person_id: "99939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Emhardt"
+      person_id: "94055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gene Lyons"
+      person_id: "37984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catharine Beecher"
+      performer: "Jane Seymour"
+      person_id: "pbp-janeseymour"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,8 +262,20 @@ people:
       role: "orchestrator"
       name: "Roland Haas"
       person_id: "95500"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Alexander Haas"
+      person_id: "2634"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Roland Haas"
+      person_id: "95500"
     - department: "direction"
       role: "director (staging)"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "direction"
+      role: "Staging"
       name: "Elia Kazan"
       person_id: "29305"
     - department: "design"
@@ -232,8 +286,19 @@ people:
       role: "scenic designer"
       name: "Lemuel Ayers"
       person_id: "65915"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
   producers:
     - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
   crew:
@@ -243,6 +308,21 @@ people:
     - role: "stage manager"
       name: "John Fearnley"
       person_id: "57436"
+    - role: "Stage Manager"
+      name: "John Fearnley"
+      person_id: "57436"
+    - role: "Assistant Stage Manager"
+      name: "Jacqueline Paige"
+      person_id: "50978"
+    - role: "Assistant Stage Manager"
+      name: "Geoffrey Lumb"
+      person_id: "38209"
+    - role: "Stage Manager"
+      name: "Jacqueline Paige"
+      person_id: "50978"
+    - role: "Assistant Stage Manager"
+      name: "Guy Monypenny"
+      person_id: "pbp-guymonypenny"
   orchestra: []
   replacements: []
 box_office:
@@ -306,6 +386,7 @@ sources:
 | --- | --- |
 | Opened | 1943-03-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-04-01 |
 | Performances | 377 |
 | Intermissions | 0 |
@@ -323,6 +404,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Auntie Zeb | Alberta Perkins |
 | Calvin Stowe | Rhys Williams |
+| Catharine Beecher | Jane Seymour |
 | Celestine | Mildred Taswell |
 | Charles Beecher | Hugh Franklin |
 | Dr. Lyman Beecher | Robert Harrison |
@@ -332,6 +414,7 @@ No pre-Broadway engagement recorded.
 | Georgie Stowe | Joan Tetzel |
 | Haley | Benedict MacQuarrie |
 | Harriet Beecher Stowe | "i" Helen Hayes |
+| Harriet Beecher Stowe | Helen Hayes |
 | Hatty Stowe | Betty Wade |
 | Henry Ward Beecher | Sydney Smith |
 | Isabella Beecher | Harda Klaveness |
@@ -345,6 +428,10 @@ No pre-Broadway engagement recorded.
 | Mrs. Hobbes | Helen Carew |
 | Sukey | Edna Thomas |
 | Thomas Beecher | Gaylord Mason |
+| Unnamed role | Elmer Lehr |
+| Unnamed role | Gene Lyons |
+| Unnamed role | Robert Emhardt |
+| Unnamed role | Shirley O'Hara |
 | William Beecher | Guy Sorel |
 | Young Freddie Stowe | Edmund Abel |
 
@@ -354,22 +441,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Orchestrations | Alexander Haas, Roland Haas |
 | orchestrator | Roland Haas |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Elia Kazan |
 | director (staging) | Elia Kazan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Aline Bernstein |
+| Scenic Design | Lemuel Ayers |
 | costume designer | Aline Bernstein |
 | scenic designer | Lemuel Ayers |
 
@@ -377,6 +472,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harry Essex |
+| General Manager | Harry Fleischman |
+| Press Representative | John L Toohey, Richard Maney |
+| Producer | Gilbert Miller |
 | company manager | Harry Essex |
 | general manager | Harry Fleischman |
 | press representative | John L Toohey |
@@ -386,6 +485,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Geoffrey Lumb, Guy Monypenny, Jacqueline Paige |
+| Stage Manager | Jacqueline Paige, John Fearnley |
 | assistant stage manager | Jacqueline Paige |
 | stage manager | John Fearnley |
 
@@ -397,6 +498,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Arrangements | Alexander Haas, Roland Haas |
+| Writer | Colin Clements, Florence Ryerson |
 | playwright | Florence Ryerson |
 
 ## Box Office

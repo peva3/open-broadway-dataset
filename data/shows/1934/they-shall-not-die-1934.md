@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-02-21"
-  closing: null
+  closing: "1934-04-14"
 counts:
   previews: null
   performances: 62
@@ -22,7 +22,7 @@ venues:
     - name: "Royale Theatre"
       city: "New York"
       start: "1934-02-21"
-      end: null
+      end: "1934-04-14"
       note: null
   pre_broadway:
     flagged: false
@@ -583,6 +583,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lowery; Mr. Lawrence"
+      performer: "Carroll Ashburn"
+      person_id: "15156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Red; Young Man"
+      performer: "Thomas Ewell"
+      person_id: "104450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Travers; Mr. Harrison"
+      performer: "Anthony Douglas Gregory"
+      person_id: "6161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Killian"
+      performer: "Eddie Hodge"
+      person_id: "26752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benson Allen"
+      performer: "Lawrence Hurdle"
+      person_id: "65317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Watson; Mr. Purcell"
+      performer: "Robert J Lawrence"
+      person_id: "94290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charley; Ensemble"
+      performer: "George C Mantell"
+      person_id: "38467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny; Smith"
+      performer: "Hugh Rennie"
+      person_id: "47727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeff Vivian; Jury Commissioner Crocker"
+      performer: "Ralph Sanford"
+      person_id: "91172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk of Court; Constable"
+      performer: "Albert West"
+      person_id: "2283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moore; Mr. Harrison"
+      performer: "Frank Wilson"
+      person_id: "36095"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -591,14 +668,25 @@ people:
       role: "director (staging)"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Staging"
+      name: "Philip Moeller"
+      person_id: "89798"
     - department: "design"
       role: "scenic designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Scenic Design"
       name: "Lee Simonson"
       person_id: "65733"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -635,7 +723,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -665,12 +752,13 @@ sources:
 | --- | --- |
 | Opened | 1934-02-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-04-14 |
 | Performances | 62 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Royale Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -684,15 +772,19 @@ No pre-Broadway engagement recorded.
 | Andy Wood | Joseph Scott |
 | Att'y General Cheney | St Clair Bayfield |
 | Attorney-General Dade | Ben Smith |
+| Benson Allen | Lawrence Hurdle |
 | Benson Allen | Lawrence M Hurdle |
 | Blackie | Frank Woodruff |
 | Captain Kennedy | Frederick Persson |
 | Charley | George C Mantell |
+| Charley; Ensemble | George C Mantell |
 | Circuit Solicitor Slade | Carl Eckstrom |
 | Clerk of Court | Albert West |
+| Clerk of Court; Constable | Albert West |
 | Cooley | William Lynn |
 | Doctor Thomas | George Christie |
 | Doctor Watson | Robert J Lawrence |
+| Doctor Watson; Mr. Purcell | Robert J Lawrence |
 | Ensemble | Vallejo Gantner |
 | Ensemble | Betty Oakwood |
 | Ensemble | William H Malone |
@@ -715,19 +807,25 @@ No pre-Broadway engagement recorded.
 | Ensemble | Phil S Michaels |
 | Ensemble | Ben Vivian |
 | Ensemble | Robert D Phillips |
+| Ensemble; Killian | Eddie Hodge |
+| Frank Travers; Mr. Harrison | Anthony Douglas Gregory |
 | Guard | James Young |
 | Henderson | John L Kearney |
 | Heywood Parsons | Al Stokes |
 | Hillary | Derek Trent |
 | Jackson | C Ellsworth Smith |
 | Jeff Vivian | Ralph Sanford |
+| Jeff Vivian; Jury Commissioner Crocker | Ralph Sanford |
+| Johnny; Smith | Hugh Rennie |
 | Judge | Thurston Hall |
 | Killian | Eddie Hodge |
 | Lewis Collins | Bob Ross |
 | Lowery | Carroll Ashburn |
+| Lowery; Mr. Lawrence | Carroll Ashburn |
 | Lucy Wells | Ruth Gordon |
 | Luther Blakely | Hale Norcross |
 | Moore | Frank Wilson |
+| Moore; Mr. Harrison | Frank Wilson |
 | Morris | Joseph Smalls |
 | Mr. Harrison | Anthony Douglas Gregory |
 | Mr. Parsons | K Browne Cooke |
@@ -741,6 +839,7 @@ No pre-Broadway engagement recorded.
 | Prinicpal Keeper | Charles Henderson |
 | Purcell | Alfred Brown |
 | Red | Tom Ewell |
+| Red; Young Man | Thomas Ewell |
 | Rev. Wendell Jackson | Fred Miller |
 | Roberts | George R Hayes |
 | Rokoff | Louis John Latzer |
@@ -766,6 +865,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -774,18 +877,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Philip Moeller |
 | director (staging) | Philip Moeller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -800,6 +906,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Wexley |
 | playwright | John Wexley |
 
 ## Box Office
@@ -820,7 +927,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

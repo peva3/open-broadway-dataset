@@ -65,6 +65,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Casale"
+      performer: "Luther Adler"
+      person_id: "70244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Augie"
+      performer: "Will Kuluva"
+      person_id: "109994"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -73,12 +87,28 @@ people:
       role: "director"
       name: "Martin Ritt"
       person_id: "75343"
+    - department: "direction"
+      role: "Director"
+      name: "Martin Ritt"
+      person_id: "89529"
     - department: "design"
       role: "lighting designer"
       name: "Howard Bay"
       person_id: "47356"
     - department: "design"
       role: "costume designer"
+      name: "John Boxer"
+      person_id: "56944"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
       name: "John Boxer"
       person_id: "56944"
   producers:
@@ -88,10 +118,22 @@ people:
     - role: "associate producer"
       name: "Michael Abbott"
       person_id: "78405"
+    - role: "Producer"
+      name: "David Susskind"
+      person_id: "22330"
+    - role: "Associate Producer"
+      name: "Michael Abbott"
+      person_id: "78405"
   crew:
     - role: "stage manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "Stage Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Stage Manager"
+      name: "Gilbert Green"
+      person_id: "40475"
   orchestra: []
   replacements: []
 box_office:
@@ -155,6 +197,7 @@ sources:
 | --- | --- |
 | Opened | 1956-11-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-11-17 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -171,8 +214,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anna | Sylvia Sidney |
+| Augie | Will Kuluva |
 | Augie | Luther Adler |
 | Carmen | Jack Klugman |
+| Casale | Luther Adler |
 | George | Carl Low |
 | Joey | Jack Warden |
 
@@ -182,6 +227,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -190,12 +239,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Martin Ritt |
 | director | Martin Ritt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Boxer |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | John Boxer |
 | lighting designer | Howard Bay |
 
@@ -203,6 +256,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Michael Abbott |
+| Press Representative | Arthur Cantor, Gertrude Kirschner, Walrath J. Beach |
+| Producer | David Susskind |
 | associate producer | Michael Abbott |
 | press representative | Arthur Cantor |
 | producer | David Susskind |
@@ -211,6 +267,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Gilbert Green, Jose Véga |
 | stage manager | Jose Véga |
 
 ## Orchestra
@@ -221,6 +278,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Robert Alan Aurthur |
 | playwright | Robert Alan Aurthur |
 
 ## Box Office

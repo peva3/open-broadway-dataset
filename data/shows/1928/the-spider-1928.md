@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-02-27"
-  closing: null
+  closing: "1928-03-01"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Century Theatre"
       city: "New York"
       start: "1928-02-27"
-      end: null
+      end: "1928-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -191,6 +191,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Officer Simpson"
+      performer: "J. Howard"
+      person_id: "pbp-jhoward"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Captain"
+      performer: "Thomas B Findlay"
+      person_id: "104344"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,7 +213,17 @@ people:
       role: "director (staging)"
       name: "Albert Lewis"
       person_id: "2146"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Albert Lewis"
+      person_id: "2146"
+  producers:
+    - role: "Producer"
+      name: "Albert Lewis"
+      person_id: "2146"
+    - role: "Producer"
+      name: "Sam H Harris"
+      person_id: "98098"
   crew: []
   orchestra: []
   replacements: []
@@ -236,7 +260,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -266,12 +289,13 @@ sources:
 | --- | --- |
 | Opened | 1928-02-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-03-01 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Century Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -293,7 +317,9 @@ No pre-Broadway engagement recorded.
 | Officer Jones | W Plunkett |
 | Officer Shayne | Will Warner |
 | Officer Simpson | AJ Howard |
+| Officer Simpson | J. Howard |
 | Officer Thornton | Jack Morgan |
+| The Captain | Thomas B Findlay |
 | The Captain | Thomas Findlay |
 | The Doctor | Arthur Stuart Hull |
 | The Electrician | Jack Bennett |
@@ -311,6 +337,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -319,6 +349,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Albert Lewis |
 | director (staging) | Albert Lewis |
 
 ## Design
@@ -327,7 +358,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Albert Lewis, Sam H Harris |
 
 ## Stage Crew
 
@@ -341,6 +374,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Fulton Oursler, Lowell Brentano |
 | playwright | Fulton Oursler |
 
 ## Box Office
@@ -361,7 +395,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -101,16 +101,40 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "lighting designer"
       name: "Donald Oenslager"
       person_id: "24343"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "Producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - role: "Producer"
+      name: "Stanley Gilkey"
+      person_id: "100877"
   crew:
     - role: "stage manager"
       name: "Charles Forsythe"
       person_id: "16294"
     - role: "assistant stage manager"
+      name: "Gene Sultan"
+      person_id: "38041"
+    - role: "Stage Manager"
+      name: "Charles Forsythe"
+      person_id: "16294"
+    - role: "Assistant Stage Manager"
       name: "Gene Sultan"
       person_id: "38041"
   orchestra: []
@@ -176,6 +200,7 @@ sources:
 | --- | --- |
 | Opened | 1955-10-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-12-31 |
 | Performances | 88 |
 | Intermissions | 0 |
@@ -207,6 +232,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -215,18 +244,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | lighting designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Company Manager | Chandos Sweet |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | Guthrie McClintic, Stanley Gilkey |
+| The Playhouse General Manager | Ben A Boyar |
 | advertising | Fred Golden |
 | company manager | Chandos Sweet |
 | press representative | Sol Jacobson |
@@ -235,6 +272,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Gene Sultan |
+| Stage Manager | Charles Forsythe |
 | assistant stage manager | Gene Sultan |
 | stage manager | Charles Forsythe |
 
@@ -246,6 +285,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Audré |
+| Writer | Edith Sommer |
 | assistant to mr. oenslager | Klaus Holm |
 | playwright | Edith Sommer |
 | production assistant | Gertrude Applebaum |

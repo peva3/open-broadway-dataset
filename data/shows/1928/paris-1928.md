@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-10-08"
-  closing: null
+  closing: "1929-03-23"
 counts:
   previews: null
   performances: 195
@@ -22,7 +22,7 @@ venues:
     - name: "Music Box Theatre"
       city: "New York"
       start: "1928-10-08"
-      end: null
+      end: "1929-03-23"
       note: null
   pre_broadway:
     flagged: false
@@ -98,11 +98,21 @@ people:
       role: "director (staging)"
       name: "W H Gilmore"
       person_id: "108443"
+    - department: "direction"
+      role: "Staging"
+      name: "W H Gilmore"
+      person_id: "108443"
   producers:
     - role: "producer (in association with)"
       name: "E Ray Goetz"
       person_id: "26210"
     - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Associated Producer"
+      name: "E Ray Goetz"
+      person_id: "26210"
+    - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
   crew: []
@@ -140,7 +150,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +187,13 @@ Paris is a musical with the book by Martin Brown, and music and lyrics by Cole P
 | --- | --- |
 | Opened | 1928-10-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-03-23 |
 | Performances | 195 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -208,6 +218,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -218,6 +232,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | W H Gilmore |
 | director (staging) | W H Gilmore |
 
 ## Design
@@ -228,6 +243,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | E Ray Goetz |
+| Producer | Gilbert Miller |
 | producer | Gilbert Miller |
 | producer (in association with) | E Ray Goetz |
 
@@ -241,7 +258,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Martin Brown |
+| Lyrics | Cole Porter, E Ray Goetz |
+| Music | Cole Porter |
 
 ## Box Office
 
@@ -261,7 +282,6 @@ Mrs. Cora Sabot is a domineering and haughty society matriarch who lives in Mass
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

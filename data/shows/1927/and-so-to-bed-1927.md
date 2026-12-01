@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-11-09"
-  closing: null
+  closing: "1928-04-01"
 counts:
   previews: null
   performances: 189
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1927-11-09"
-      end: null
+      end: "1928-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -150,8 +150,18 @@ people:
       role: "director"
       name: "James B Fagan"
       person_id: "51172"
+    - department: "direction"
+      role: "Director"
+      name: "James Bernard Fagan"
+      person_id: "51217"
   producers:
     - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "James Bernard Fagan"
+      person_id: "51217"
+    - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
   crew: []
@@ -189,7 +199,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -216,7 +225,7 @@ sources:
 
 # And So To Bed
 
-*Original play · opened 09 November 1927 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 09 November 1927 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -234,12 +243,13 @@ And So To Bed (play) (1926), by J. B. Fagan
 | --- | --- |
 | Opened | 1927-11-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-04-01 |
 | Performances | 189 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -272,6 +282,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -280,6 +294,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Bernard Fagan |
 | director | James B Fagan |
 
 ## Design
@@ -290,6 +305,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James Bernard Fagan, Lee Shubert |
 | producer | Lee Shubert |
 
 ## Stage Crew
@@ -304,6 +320,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James Bernard Fagan |
 | playwright | JB Fagan |
 
 ## Box Office
@@ -324,7 +341,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

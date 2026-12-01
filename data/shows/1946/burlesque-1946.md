@@ -205,12 +205,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Ann Thomas"
+      person_id: "5445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bell Boy; A Fireman"
+      performer: "Norman Morgan"
+      person_id: "85459"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Arthur Hopkins"
+      person_id: "7072"
+    - department: "direction"
+      role: "Staging"
       name: "Arthur Hopkins"
       person_id: "7072"
     - department: "design"
@@ -221,16 +239,46 @@ people:
       role: "scenic designer"
       name: "Robert Rowe Paddock"
       person_id: "89534"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Rowe Paddock"
+      person_id: "89534"
+    - department: "design"
+      role: "Costume Design"
+      name: "Grace Houston"
+      person_id: "41564"
   producers:
     - role: "producer"
+      name: "Jean Dalrymple"
+      person_id: "53503"
+    - role: "Producer"
       name: "Jean Dalrymple"
       person_id: "53503"
   crew:
     - role: "stage manager"
       name: "Norman Morgan"
       person_id: "85459"
+    - role: "Stage Manager"
+      name: "Norman Morgan"
+      person_id: "85459"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Darin Jennings"
+      person_id: "21268"
+      character: "Bubbles; Sylvia Marco"
+    - role: "Replacement Performer"
+      name: "Dagmar"
+      person_id: "pbp-dagmar"
+      character: "Cuddles"
+    - role: "Replacement Performer"
+      name: "Gail Garber"
+      person_id: "pbp-gailgarber"
+      character: "Gussie"
+    - role: "Replacement Performer"
+      name: "Cindy Adams"
+      person_id: "pbp-cindyadams"
+      character: "Mimi"
 box_office:
   source: null
   first_week: null
@@ -300,6 +348,7 @@ Burlesque was a hit play of the 1927-1928 Broadway season, and had a successful 
 | --- | --- |
 | Opened | 1946-12-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-01-10 |
 | Performances | 439 |
 | Intermissions | 0 |
@@ -316,6 +365,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Bell Boy | Norman Morgan |
+| A Bell Boy; A Fireman | Norman Morgan |
 | Blossom | Ruth Maitland |
 | Bonny | Fay McKenzie |
 | Bonny | Jean Parker |
@@ -340,12 +390,22 @@ No pre-Broadway engagement recorded.
 | Sugar | Ronnie Rogers |
 | Sylvia Marco | Joyce Matthews |
 | Tenor | Santo Scudi |
+| Unnamed role | Ann Thomas |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bubbles; Sylvia Marco | Darin Jennings | Replacement Performer |
+| Cuddles | Dagmar | Replacement Performer |
+| Gussie | Gail Garber | Replacement Performer |
+| Mimi | Cindy Adams | Replacement Performer |
 
 ## Music
 
@@ -355,12 +415,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Hopkins |
 | director (staging) | Arthur Hopkins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Grace Houston |
+| Scenic Design | Robert Rowe Paddock |
 | costume designer | Grace Houston |
 | scenic designer | Robert Rowe Paddock |
 
@@ -368,6 +431,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Arthur Singer |
+| General Manager | Rex Connor |
+| Press Representative | Marian Graham |
+| Producer | Jean Dalrymple |
 | company manager | Arthur Singer |
 | general manager | Rex Connor |
 | press representative | Marian Graham |
@@ -377,6 +444,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Norman Morgan |
 | stage manager | Norman Morgan |
 
 ## Orchestra
@@ -387,6 +455,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dances | Billy Holbrook |
+| Writer | Arthur Hopkins, George Manker Watters |
 | playwright | George Manker Watters |
 | production assistant | Sylvia Friedlander |
 

@@ -436,6 +436,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "James Jolley"
+      person_id: "51718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Blanche O'Donohoe"
+      person_id: "11835"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -448,12 +462,28 @@ people:
       role: "composer"
       name: "Henry Souvaine"
       person_id: "46393"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gene Salzer"
+      person_id: "38032"
     - department: "direction"
       role: "director (staging)"
       name: "Allan Dinehart"
       person_id: "3663"
     - department: "direction"
       role: "choreographer"
+      name: "Raymond Midgley"
+      person_id: "91765"
+    - department: "direction"
+      role: "Staging"
+      name: "Alan Dinehart"
+      person_id: "1800"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Walt Kuhn"
+      person_id: "108896"
+    - department: "direction"
+      role: "Choreographer"
       name: "Raymond Midgley"
       person_id: "91765"
     - department: "design"
@@ -464,10 +494,21 @@ people:
       role: "costume designer"
       name: "Walt Kuhn"
       person_id: "108896"
+    - department: "design"
+      role: "Costume Design"
+      name: "Walt Kuhn"
+      person_id: "108896"
+    - department: "design"
+      role: "Scenic Design"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
   producers:
     - role: "producer"
       name: "Richard Herndon"
       person_id: "92815"
+    - role: "Producer"
+      name: "Richard G Herndon"
+      person_id: "92740"
   crew: []
   orchestra: []
   replacements: []
@@ -533,6 +574,7 @@ sources:
 | --- | --- |
 | Opened | 1927-05-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-09-24 |
 | Performances | 135 |
 | Intermissions | 0 |
@@ -559,6 +601,7 @@ No pre-Broadway engagement recorded.
 | Performer | Woodey Lee Wilson |
 | Performer | Billy Murray |
 | Performer | Blanche Fleming |
+| Performer | Blanche O'Donohoe |
 | Performer | Blanche O'Donohue |
 | Performer | Burt Harger |
 | Performer | Charles H Downz |
@@ -587,6 +630,7 @@ No pre-Broadway engagement recorded.
 | Performer | Jack Edwards |
 | Performer | Jack Lenny |
 | Performer | James Brown |
+| Performer | James Jolley |
 | Performer | James Jolly |
 | Performer | Joe Loomis |
 | Performer | John Picorri |
@@ -613,10 +657,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Gene Salzer |
 | composer | Henry Souvaine |
 | musical director | Gene Salzer |
 
@@ -624,6 +673,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Raymond Midgley, Walt Kuhn |
+| Staging | Alan Dinehart |
 | choreographer | Raymond Midgley |
 | director (staging) | Allan Dinehart |
 
@@ -631,6 +682,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Walt Kuhn |
+| Scenic Design | P Dodd Ackerman |
 | costume designer | Walt Kuhn |
 | scenic designer | P Dodd Ackerman |
 
@@ -638,6 +691,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Richard G Herndon |
 | producer | Richard Herndon |
 
 ## Stage Crew
@@ -652,6 +706,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Howard Dietz, Morrie Ryskind |
+| Lyrics | Howard Dietz, Morrie Ryskind |
+| Music | Henry Souvaine, Jay Gorney |
 | bookwriter | Morrie Ryskind |
 
 ## Box Office

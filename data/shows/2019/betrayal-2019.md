@@ -13,8 +13,8 @@ dates:
   opening: "2019-09-05"
   closing: "2019-12-08"
 counts:
-  previews: null
-  performances: 0
+  previews: 22
+  performances: 109
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -58,7 +58,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Jerry; Robert"
+      performer: "Eddie Arnold"
+      person_id: "26685"
+      covers: null
+      start: null
+      end: null
+    - character: "Emma"
+      performer: "Jesmille Darbouze"
+      person_id: "55066"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert; Jerry; Waiter"
+      performer: "Dylan S. Wallach"
+      person_id: "pbp-dylanswallach"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -66,6 +84,14 @@ people:
       role: "director"
       name: "Jamie Lloyd"
       person_id: "52353"
+    - department: "direction"
+      role: "Director"
+      name: "Jamie Lloyd"
+      person_id: "52353"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jonathan Glew"
+      person_id: "pbp-jonathanglew"
     - department: "design"
       role: "lighting designer"
       name: "Jon Clark"
@@ -78,8 +104,113 @@ people:
       role: "scenic and costume designer"
       name: "Soutra Gilmour"
       person_id: "100654"
-  producers: []
-  crew: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Soutra Gilmour"
+      person_id: "100654"
+    - department: "design"
+      role: "Costume Design"
+      name: "Soutra Gilmour"
+      person_id: "100654"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jon Clark"
+      person_id: "59016"
+    - department: "design"
+      role: "Sound Design and Composition"
+      name: "Ben Ringham"
+      person_id: "9278"
+    - department: "design"
+      role: "Sound Design and Composition"
+      name: "Max Ringham"
+      person_id: "77391"
+    - department: "design"
+      role: "U.K. Associate Designer"
+      name: "Rachel Wingate"
+      person_id: "pbp-rachelwingate"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "U.K. Associate Scenic Designer"
+      name: "Nick Murray"
+      person_id: "pbp-nickmurray"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "U.K. Associate Lighting Designer"
+      name: "Peter Harrison"
+      person_id: "pbp-peterharrison"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Samuels"
+      person_id: "60325"
+    - department: "design"
+      role: "U.K. Assistant Sound Designer"
+      name: "Matt Russell"
+      person_id: "pbp-mattrussell"
+  producers:
+    - role: "Executive Producer"
+      name: "ATG Entertainment"
+      person_id: "pbp-atgentertainment"
+    - role: "Producer"
+      name: "The Jamie Lloyd Company"
+      person_id: "pbp-thejamielloydcompany"
+    - role: "Producer"
+      name: "Benjamin Lowy Productions"
+      person_id: "pbp-benjaminlowyproductions"
+    - role: "Producer"
+      name: "Gavin Kalin Productions"
+      person_id: "pbp-gavinkalinproductions"
+    - role: "Producer"
+      name: "Glass Half Full Productions"
+      person_id: "pbp-glasshalffullproductions"
+    - role: "Co-Producer"
+      name: "Annapurna Theatre"
+      person_id: "pbp-annapurnatheatre"
+    - role: "Co-Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Co-Producer"
+      name: "Burnt Umber Productions"
+      person_id: "13526"
+    - role: "Co-Producer"
+      name: "Rashad V. Chambers"
+      person_id: "pbp-rashadvchambers"
+    - role: "Co-Producer"
+      name: "Eilene Davidson Productions"
+      person_id: "pbp-eilenedavidsonproductions"
+    - role: "Co-Producer"
+      name: "KFF Productions"
+      person_id: "pbp-kffproductions"
+    - role: "Co-Producer"
+      name: "Dominick LaRuffa, Jr."
+      person_id: "pbp-dominicklaruffajr"
+    - role: "Co-Producer"
+      name: "Antonio Marion"
+      person_id: "pbp-antoniomarion"
+    - role: "Co-Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Co-Producer"
+      name: "Smith &amp; Brant Theatricals"
+      person_id: "pbp-smithampbranttheatricals"
+    - role: "Co-Producer"
+      name: "Richard Winkler/Alan Shorr"
+      person_id: "pbp-richardwinkleralanshorr"
+  crew:
+    - role: "U.K. Production Manager"
+      name: "Lloyd Thomas"
+      person_id: "pbp-lloydthomas"
+    - role: "Production Stage Manager"
+      name: "Frank Lombardi"
+      person_id: "35687"
+    - role: "Stage Manager"
+      name: "Diane DiVita"
+      person_id: "23367"
   orchestra: []
   replacements: []
 box_office:
@@ -255,12 +386,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -299,8 +427,9 @@ Inspired by Pinter's clandestine extramarital affair with BBC Television present
 | --- | --- |
 | Opened | 2019-09-05 |
 | Previewed from | 2019-08-14 |
+| Previews | 22 |
 | Closed | 2019-12-08 |
-| Performances | unknown |
+| Performances | 109 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Bernard B. Jacobs Theatre, New York |
@@ -323,7 +452,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Emma | Jesmille Darbouze | Understudy/Swing |
+| Jerry; Robert | Eddie Arnold | Understudy/Swing |
+| Robert; Jerry; Waiter | Dylan S. Wallach | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -333,12 +470,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Jonathan Glew |
+| Director | Jamie Lloyd |
 | director | Jamie Lloyd |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Gina Scherr |
+| Associate Scenic Designer | Michael Carnahan |
+| Associate Sound Designer | Josh Samuels |
+| Costume Design | Soutra Gilmour |
+| Lighting Design | Jon Clark |
+| Scenic Design | Soutra Gilmour |
+| Sound Design and Composition | Ben Ringham, Max Ringham |
+| U.K. Assistant Sound Designer | Matt Russell |
+| U.K. Associate Designer | Rachel Wingate |
+| U.K. Associate Lighting Designer | Peter Harrison |
+| U.K. Associate Scenic Designer | Nick Murray |
 | lighting designer | Jon Clark |
 | scenic and costume designer | Soutra Gilmour |
 | sound design and music | Max Ringham |
@@ -347,11 +497,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Associate General Manager | Edward J Nelson |
+| Casting | Alexandre Bleau, Jim Carnahan, Stuart Burt |
+| Co-Producer | Annapurna Theatre, Antonio Marion, Burnt Umber Productions, Dominick LaRuffa, Jr., Eilene Davidson Productions, Hunter Arnold, KFF Productions, Rashad V. Chambers, Richard Winkler/Alan Shorr, Smith &amp; Brant Theatricals, Stephanie P McClelland |
+| Company Manager | Bruce Klinger |
+| Executive Producer | ATG Entertainment |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Kendall Edwards, Michael Jorgensen, Rick Miramontez |
+| Producer | Benjamin Lowy Productions, Gavin Kalin Productions, Glass Half Full Productions, The Jamie Lloyd Company |
+| U.K. General Manager | Ambassador Theatre Group Productions U.K. |
 | casting | Jim Carnahan |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Frank Lombardi |
+| Stage Manager | Diane DiVita |
+| U.K. Production Manager | Lloyd Thomas |
 
 ## Orchestra
 
@@ -361,6 +526,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | Harold Pinter |
+| Production Management | Aurora Productions |
+| Production Photographer | Marc Brenner |
 | playwright | Harold Pinter |
 
 ## Box Office
@@ -428,13 +596,9 @@ During a party Jerry surprises Emma in her bedroom and declares his love for her
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

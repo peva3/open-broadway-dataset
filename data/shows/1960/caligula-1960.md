@@ -18,7 +18,12 @@ counts:
   intermissions: 0
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "54th Street Theatre"
+      city: "New York"
+      start: "1960-02-16"
+      end: "1960-03-19"
+      note: null
   pre_broadway:
     flagged: false
     engagements: []
@@ -305,6 +310,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cherae"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrician"
+      performer: "Alfred Leberfeld"
+      person_id: "3001"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -313,8 +332,16 @@ people:
       role: "composer (incidental music)"
       name: "David Amram"
       person_id: "21492"
+    - department: "music"
+      role: "Incidental Music"
+      name: "David Amram"
+      person_id: "21492"
     - department: "direction"
       role: "director"
+      name: "Sidney Lumet"
+      person_id: "100125"
+    - department: "direction"
+      role: "Director"
       name: "Sidney Lumet"
       person_id: "100125"
     - department: "design"
@@ -325,10 +352,31 @@ people:
       role: "scenic designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Chandler Cowles"
       person_id: "15796"
+    - role: "Producer"
+      name: "Chandler Cowles"
+      person_id: "15796"
+    - role: "Producer"
+      name: "Charles Bowden"
+      person_id: "15994"
+    - role: "Producer"
+      name: "Ridgely Bullock"
+      person_id: "pbp-ridgelybullock"
   crew:
     - role: "stage manager"
       name: "Richard Casey"
@@ -336,6 +384,12 @@ people:
     - role: "production stage manager"
       name: "Richard Evans"
       person_id: "92697"
+    - role: "Production Stage Manager"
+      name: "Richard Evans"
+      person_id: "92697"
+    - role: "Stage Manager"
+      name: "Richard Casey"
+      person_id: "92583"
   orchestra: []
   replacements: []
 box_office:
@@ -382,12 +436,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "theatre-unknown"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -413,7 +465,7 @@ sources:
 
 # Caligula
 
-*Original play · opened 16 February 1960 at the venue unknown*
+*Original play · opened 16 February 1960 at the 54th Street Theatre, New York*
 
 ## Summary
 
@@ -425,11 +477,12 @@ Caligula is a play written by Albert Camus, begun in 1938 (the date of the first
 | --- | --- |
 | Opened | 1960-02-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-03-19 |
 | Performances | 38 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | unknown |
+| Broadway theatre | 54th Street Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -450,6 +503,7 @@ No pre-Broadway engagement recorded.
 | Caligula | Kenneth Haigh |
 | Cassius | James O'Rear |
 | Cherae | Philip Bourneuf |
+| Cherae | Philip Bourneuf |
 | Darling | Sorrell Booke |
 | Guard | Gene Pellegrini |
 | Helicon | Edward Binns |
@@ -463,6 +517,7 @@ No pre-Broadway engagement recorded.
 | Patrician | Wyley Hancock |
 | Patrician | Al Kavanagh |
 | Patrician | Al Leberfeld |
+| Patrician | Alfred Leberfeld |
 | Patrician | Nick Savian |
 | Scipio | Clifford David |
 | Slave | Garth Pillsbury |
@@ -487,22 +542,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | David Amram |
 | composer (incidental music) | David Amram |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Sidney Lumet |
 | director | Sidney Lumet |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Will Steven Armstrong |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Will Steven Armstrong |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Will Steven Armstrong |
 
@@ -510,6 +574,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Washer, Frank Goodman, Ruth Cage |
+| Producer | Chandler Cowles, Charles Bowden, Ridgely Bullock |
 | press representative | Ben Washer |
 | producer | Chandler Cowles |
 
@@ -517,6 +583,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Richard Evans |
+| Stage Manager | Richard Casey |
 | production stage manager | Richard Evans |
 | stage manager | Richard Casey |
 
@@ -528,6 +596,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Justin O'Brien |
+| Writer | Albert Camus |
 | playwright | Albert Camus |
 
 ## Box Office
@@ -557,14 +627,13 @@ He continues, "But if his truth is to rebel against fate, his faculty is to oppo
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `theatre-unknown`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

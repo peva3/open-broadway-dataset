@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Fulton Theatre"
+    - name: "Playhouse Theatre"
       city: "New York"
       start: "1935-01-30"
       end: "1937-01-09"
@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Carver"
+      performer: "Frank E Camp"
+      person_id: "35410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "James C Lane"
+      person_id: "51284"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,18 +157,33 @@ people:
       role: "composer (incidental music)"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Alexander Haas"
+      person_id: "2634"
     - department: "direction"
       role: "director (staging)"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Staging"
       name: "George Abbott"
       person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
   producers:
     - role: "producer"
       name: "Alex Yokel"
       person_id: "2562"
+    - role: "Producer"
+      name: "Alexander Yokel"
+      person_id: "2729"
   crew:
     - role: "production stage manager"
       name: "J Ascher Smith"
@@ -162,8 +191,66 @@ people:
     - role: "stage manager"
       name: "Nick Wiger"
       person_id: "84727"
+    - role: "Production Stage Manager"
+      name: "J Ascher Smith"
+      person_id: "49260"
+    - role: "Stage Manager"
+      name: "Nick Wiger"
+      person_id: "84727"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jack Arnold"
+      person_id: "50052"
+      character: "Al"
+    - role: "Replacement Performer"
+      name: "Ezra Stone"
+      person_id: "99419"
+      character: "Al"
+    - role: "Replacement Performer"
+      name: "Katherine Squire"
+      person_id: "62391"
+      character: "Audrey Trowbridge"
+    - role: "Replacement Performer"
+      name: "Kay Loring"
+      person_id: "62852"
+      character: "Audrey Trowbridge"
+    - role: "Replacement Performer"
+      name: "Horace McMahon"
+      person_id: "47292"
+      character: "Charlie"
+    - role: "Replacement Performer"
+      name: "Clifford Dunstan"
+      person_id: "19072"
+      character: "Clarence Dobbins"
+    - role: "Replacement Performer"
+      name: "Eddie Craven"
+      person_id: "26715"
+      character: "Eddie"
+    - role: "Replacement Performer"
+      name: "Ross Hertz"
+      person_id: "96397"
+      character: "Frankie"
+    - role: "Replacement Performer"
+      name: "Kathleen Fitz"
+      person_id: "62478"
+      character: "Gloria"
+    - role: "Replacement Performer"
+      name: "Gloria Blondell"
+      person_id: "41028"
+      character: "Hotel Maid"
+    - role: "Replacement Performer"
+      name: "Louise Campbell"
+      person_id: "69378"
+      character: "Hotel Maid"
+    - role: "Replacement Performer"
+      name: "Ruth Lee"
+      person_id: "97272"
+      character: "Mabel"
+    - role: "Replacement Performer"
+      name: "Leonard Doyle"
+      person_id: "66363"
+      character: "Patsy"
 box_office:
   source: null
   first_week: null
@@ -220,7 +307,7 @@ sources:
 
 # Three Men on a Horse
 
-*Play · opened 30 January 1935 at the Fulton Theatre, New York*
+*Play · opened 30 January 1935 at the Playhouse Theatre, New York*
 
 ## Summary
 
@@ -232,11 +319,12 @@ Three Men on a Horse is a three-act farce co-authored by John Cecil Holm and Geo
 | --- | --- |
 | Opened | 1935-01-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-01-09 |
 | Performances | 835 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Fulton Theatre, New York |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -255,11 +343,13 @@ No pre-Broadway engagement recorded.
 | Erwin Trowbridge | William Lynn |
 | Frankie | Teddy Hart |
 | Gloria | Edith Van Cleve |
+| Harry | James C Lane |
 | Harry | James Lane |
 | Hotel Maid | Susan Smithers |
 | Mabel | Shirley Booth |
 | Moses | Richard Huey |
 | Mr. Carver | Frank Camp |
+| Mr. Carver | Frank E Camp |
 | Patsy | Sam Levene |
 | The Tailor | J Ascher Smith |
 
@@ -269,28 +359,53 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Al | Jack Arnold | Replacement Performer |
+| Al | Ezra Stone | Replacement Performer |
+| Audrey Trowbridge | Katherine Squire | Replacement Performer |
+| Audrey Trowbridge | Kay Loring | Replacement Performer |
+| Charlie | Horace McMahon | Replacement Performer |
+| Clarence Dobbins | Clifford Dunstan | Replacement Performer |
+| Eddie | Eddie Craven | Replacement Performer |
+| Frankie | Ross Hertz | Replacement Performer |
+| Gloria | Kathleen Fitz | Replacement Performer |
+| Hotel Maid | Gloria Blondell | Replacement Performer |
+| Hotel Maid | Louise Campbell | Replacement Performer |
+| Mabel | Ruth Lee | Replacement Performer |
+| Patsy | Leonard Doyle | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Alexander Haas |
 | composer (incidental music) | Alexander Haas |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | George Abbott |
 | director (staging) | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lewis Harmon |
+| General Manager | Milton Baron |
+| Press Representative | Bill Doll |
+| Producer | Alexander Yokel |
 | company manager | Lewis Harmon |
 | general manager | Milton Baron |
 | press representative | Bill Doll |
@@ -300,6 +415,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | J Ascher Smith |
+| Stage Manager | Nick Wiger |
 | production stage manager | J Ascher Smith |
 | stage manager | Nick Wiger |
 
@@ -311,6 +428,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Abbott, John Cecil Holm |
 | playwright | John Cecil Holm |
 | theatre owner | Inc. Brady Enterprises |
 

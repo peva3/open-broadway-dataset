@@ -13,7 +13,7 @@ dates:
   opening: "2004-03-04"
   closing: "2004-04-18"
 counts:
-  previews: null
+  previews: 16
   performances: 33
   intermissions: 0
 runtime_minutes: null
@@ -458,6 +458,7 @@ In 1681, after the English Restoration, Nahum Tate produced a revised version wi
 | --- | --- |
 | Opened | 2004-03-04 |
 | Previewed from | — |
+| Previews | 16 |
 | Closed | 2004-04-18 |
 | Performances | 33 |
 | Intermissions | 0 |
@@ -508,6 +509,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

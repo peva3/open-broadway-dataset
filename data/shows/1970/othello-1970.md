@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1970-09-14"
       end: "1970-09-26"
@@ -282,7 +282,74 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lodovico"
+      performer: "Daniel Davis"
+      person_id: "20897"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lodovico"
+      performer: "Paul Corum"
+      person_id: "87527"
+      covers: null
+      start: null
+      end: null
+    - character: "Brabantio"
+      performer: "Bernard Frawley"
+      person_id: "9597"
+      covers: null
+      start: null
+      end: null
+    - character: "Messenger"
+      performer: "Ron Lohse"
+      person_id: "95645"
+      covers: null
+      start: null
+      end: null
+    - character: "Duke of Venice"
+      performer: "Ken Parker"
+      person_id: "63211"
+      covers: null
+      start: null
+      end: null
+    - character: "Emilia"
+      performer: "Mary Ellen Ray"
+      person_id: "75742"
+      covers: null
+      start: null
+      end: null
+    - character: "Soldier"
+      performer: "Tim Riley"
+      person_id: "104992"
+      covers: null
+      start: null
+      end: null
+    - character: "Iago"
+      performer: "Josef Sommer"
+      person_id: "59351"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassio"
+      performer: "John Ventantonio"
+      person_id: "58732"
+      covers: null
+      start: null
+      end: null
+    - character: "Roderigo"
+      performer: "Josef Warik"
+      person_id: "59354"
+      covers: null
+      start: null
+      end: null
+    - character: "Soldier"
+      performer: "Garland Wright"
+      person_id: "37616"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -290,10 +357,26 @@ people:
       role: "composer (incidental music)"
       name: "Conrad Susa"
       person_id: "19513"
+    - department: "music"
+      role: "Musical Director"
+      name: "Conrad Susa"
+      person_id: "19513"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Conrad Susa"
+      person_id: "19513"
     - department: "direction"
       role: "director"
       name: "Michael Kahn"
       person_id: "78828"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Kahn"
+      person_id: "78828"
+    - department: "direction"
+      role: "Duels Staging"
+      name: "Christopher Tanner"
+      person_id: "pbp-christophertanner"
     - department: "design"
       role: "costume designer"
       name: "Jane Greenwood"
@@ -306,6 +389,18 @@ people:
       role: "scenic designer"
       name: "Karl Eigsti"
       person_id: "61887"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -316,10 +411,22 @@ people:
     - role: "executive producer"
       name: "Joseph Verner Reed"
       person_id: "60079"
+    - role: "Managing Producer"
+      name: "Berenice Weiler"
+      person_id: "9529"
+    - role: "Executive Producer"
+      name: "Joseph Verner Reed"
+      person_id: "60079"
   crew:
     - role: "stage manager"
       name: "Nikos Kafkalis"
       person_id: "84878"
+    - role: "Stage Manager"
+      name: "Nikos Kafkalis"
+      person_id: "84878"
+    - role: "Stage Manager"
+      name: "Lo Hardin"
+      person_id: "68270"
   orchestra: []
   replacements: []
 box_office:
@@ -351,11 +458,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -378,7 +483,7 @@ sources:
 
 # Othello
 
-*Revival play · opened 14 September 1970 at the ANTA Washington Square Theatre, New York*
+*Revival play · opened 14 September 1970 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -391,11 +496,12 @@ Othello has been one of Shakespeare's most popular plays, both among playgoers a
 | --- | --- |
 | Opened | 1970-09-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1970-09-26 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -432,6 +538,7 @@ No pre-Broadway engagement recorded.
 | First Messenger | Gary Poe |
 | First Senator | Bernard Frawley |
 | Iago | Lee Richardson |
+| Lodovico | Daniel Davis |
 | Lodovico | Danny Davis |
 | Montano | James Cromwell |
 | Othello | Moses Gunn |
@@ -447,24 +554,46 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brabantio | Bernard Frawley | Understudy/Swing |
+| Cassio | John Ventantonio | Understudy/Swing |
+| Duke of Venice | Ken Parker | Understudy/Swing |
+| Emilia | Mary Ellen Ray | Understudy/Swing |
+| Iago | Josef Sommer | Understudy/Swing |
+| Lodovico | Paul Corum | Understudy/Swing |
+| Messenger | Ron Lohse | Understudy/Swing |
+| Roderigo | Josef Warik | Understudy/Swing |
+| Soldier | Tim Riley | Understudy/Swing |
+| Soldier | Garland Wright | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Conrad Susa |
+| Musical Director | Conrad Susa |
 | composer (incidental music) | Conrad Susa |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Kahn |
+| Duels Staging | Christopher Tanner |
 | director | Michael Kahn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | John Gleason |
+| Scenic Design | Karl Eigsti |
 | costume designer | Jane Greenwood |
 | lighting designer | John Gleason |
 | scenic designer | Karl Eigsti |
@@ -473,6 +602,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Executive Producer | Joseph Verner Reed |
+| General Manager | Berenice Weiler |
+| Managing Producer | Berenice Weiler |
+| Press Associate | Ellen Levene, Reginald Denenholz |
 | executive producer | Joseph Verner Reed |
 | general manager | Berenice Weiler |
 | press associate | Ellen Levene |
@@ -483,6 +616,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Lo Hardin, Nikos Kafkalis |
 | stage manager | Nikos Kafkalis |
 
 ## Orchestra
@@ -493,6 +627,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement With | The American National Theatre and Academy |
+| Production Assistant | Bill Capobiano |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 | production assistant | Bill Capobiano |
 
@@ -525,14 +662,13 @@ Enraged and hurt, Othello resolves to kill his wife and tells Iago to kill Cassi
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-06-17"
   opening: "1995-07-09"
   closing: "1995-08-17"
 counts:
-  previews: null
+  previews: 26
   performances: 45
   intermissions: 0
 runtime_minutes: null
@@ -107,7 +107,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Almady; Sandor Turai"
+      performer: "Jonathan Bustle"
+      person_id: "59108"
+      covers: null
+      start: null
+      end: null
+    - character: "Johann Dwornitschek; Mansky"
+      performer: "George Hosmer"
+      person_id: "38905"
+      covers: null
+      start: null
+      end: null
+    - character: "Albert Adam; Mr. Mell"
+      performer: "Jared Reed"
+      person_id: "53070"
+      covers: null
+      start: null
+      end: null
+    - character: "Ilona Szabo"
+      performer: "Rebecca Wisocky"
+      person_id: "91913"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -123,6 +147,26 @@ people:
       role: "roundabout director of planning and development"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Director"
+      name: "Gloria Muzio"
+      person_id: "41116"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Planning and Development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "hair designer"
       name: "David H Lawrence"
@@ -143,12 +187,38 @@ people:
       role: "scenic designer"
       name: "Stephan Olson"
       person_id: "101110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stephan Olson"
+      person_id: "101110"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
+    - department: "design"
+      role: "Hair Design"
+      name: "David H Lawrence"
+      person_id: "21808"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
+      name: "Denise Yaney"
+      person_id: "22988"
+    - role: "Production Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
   orchestra: []
@@ -231,11 +301,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -285,7 +352,8 @@ The Play's the Thing (radio series), a radio program broadcast on National Publi
 | Field | Value |
 | --- | --- |
 | Opened | 1995-07-09 |
-| Previewed from | — |
+| Previewed from | 1995-06-17 |
+| Previews | 26 |
 | Closed | 1995-08-17 |
 | Performances | 45 |
 | Intermissions | 0 |
@@ -317,7 +385,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albert Adam; Mr. Mell | Jared Reed | Understudy/Swing |
+| Almady; Sandor Turai | Jonathan Bustle | Understudy/Swing |
+| Ilona Szabo | Rebecca Wisocky | Understudy/Swing |
+| Johann Dwornitschek; Mansky | George Hosmer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -327,6 +404,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gloria Muzio |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Director of Planning and Development | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
 | director | Gloria Muzio |
 | roundabout director of marketing | David B Steffen |
 | roundabout director of planning and development | Julia C Levy |
@@ -335,6 +417,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jess Goldstein |
+| Hair Design | David H Lawrence |
+| Lighting Design | Peter Kaczorowski |
+| Scenic Design | Stephan Olson |
+| Sound Design | Douglas J Cuomo |
 | costume designer | Jess Goldstein |
 | hair designer | David H Lawrence |
 | lighting designer | Peter Kaczorowski |
@@ -345,6 +432,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Casting | Pat McCorkle |
+| Company Manager | Denys Baker |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Cindy Valk, Susanne Tighe |
+| Producer | Roundabout Theatre Company |
+| Roundabout Assistant General Manager | Kelly Welch |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Pat McCorkle |
 | company manager | Denys Baker |
@@ -356,6 +451,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Denise Yaney |
 | production stage manager | Denise Yaney |
 
 ## Orchestra
@@ -366,6 +462,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptor | P G Wodehouse |
+| Dramaturg | Jonathan Bernstein |
+| Photographer | Carol Rosegg |
+| Playwright | Ferenc Molnár |
+| Roundabout Artistic Associate | Jim Carnahan |
+| Roundabout Production Supervisor | Jay Adler |
 | playwright | Ferenc Molnár |
 | production supervisor | Jay Adler |
 | roundabout artistic associate | Jim Carnahan |
@@ -402,15 +504,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

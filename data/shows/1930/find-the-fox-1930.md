@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-06-20"
-  closing: null
+  closing: "1930-06-23"
 counts:
   previews: null
   performances: 3
@@ -22,7 +22,7 @@ venues:
     - name: "Wallack's Theatre"
       city: "New York"
       start: "1930-06-20"
-      end: null
+      end: "1930-06-23"
       note: null
   pre_broadway:
     flagged: false
@@ -114,12 +114,29 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mortimer Cooke"
+      performer: "George Gurnie Butler"
+      person_id: "38827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeremiah McLaughlin"
+      performer: "Ben Roberts"
+      person_id: "9279"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "Odin Enterprises"
+      person_id: "85677"
+    - role: "Producer"
       name: "Odin Enterprises"
       person_id: "85677"
   crew: []
@@ -158,7 +175,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -188,12 +204,13 @@ sources:
 | --- | --- |
 | Opened | 1930-06-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-06-23 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Wallack's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -210,10 +227,12 @@ No pre-Broadway engagement recorded.
 | Ike | Bob McClung |
 | Ito | Edward Colebrook |
 | Jeremiah McLaughlin | Ben H Roberts |
+| Jeremiah McLaughlin | Ben Roberts |
 | John Palmer | W H Niemeyer |
 | Mary Turner | Peggy Worth |
 | Miranda Allen | Mae Park |
 | Mortimer Cooke | G Gurnie Butler |
+| Mortimer Cooke | George Gurnie Butler |
 | Ruth Palmer | Nina Walker |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -221,6 +240,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -238,6 +261,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Odin Enterprises |
 | producer | Odin Enterprises |
 
 ## Stage Crew
@@ -252,6 +276,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank Martins |
 | playwright | Frank Martins |
 
 ## Box Office
@@ -272,7 +297,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

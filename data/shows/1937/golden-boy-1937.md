@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-11-04"
-  closing: null
+  closing: "1938-06-04"
 counts:
   previews: null
   performances: 250
@@ -22,7 +22,7 @@ venues:
     - name: "Belasco Theatre"
       city: "New York"
       start: "1937-11-04"
-      end: null
+      end: "1938-06-04"
       note: null
   pre_broadway:
     flagged: false
@@ -163,12 +163,65 @@ people:
       start: null
       end: null
       note: null
+    - character: "Siggie"
+      performer: "John Garfield"
+      person_id: "57526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Will Lee"
+      person_id: "109996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Fuseli"
+      performer: "Elia Kazan"
+      person_id: "29305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sanford Meisner"
+      person_id: "98576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roxy Gottleib"
+      performer: "Robert Lewis"
+      person_id: "94419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Martin Ritt"
+      person_id: "89529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barker"
+      performer: "Karl Malden"
+      person_id: "90527"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Director"
       name: "Harold Clurman"
       person_id: "43235"
     - department: "design"
@@ -179,6 +232,9 @@ people:
     - role: "producer"
       name: "Theatre"
       person_id: "103786"
+    - role: "Producer"
+      name: "The Group Theatre Company"
+      person_id: "pbp-thegrouptheatrecompany"
   crew:
     - role: "stage manager"
       name: "Alan Wolfson"
@@ -189,77 +245,57 @@ people:
     - role: "production manager"
       name: "Michael Gordon"
       person_id: "78712"
+    - role: "Production Manager"
+      name: "Michael Gordon"
+      person_id: "78712"
+    - role: "Stage Manager"
+      name: "Alan Wolfson"
+      person_id: "1968"
+    - role: "Assistant Stage Manager"
+      name: "Martin Ritt"
+      person_id: "89529"
+    - role: "Assistant Stage Manager"
+      name: "Bert Conway"
+      person_id: "9835"
+    - role: "Stage Manager"
+      name: "William Watts"
+      person_id: "111685"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Rustad"
+      person_id: "58469"
+      character: "Barker"
+    - role: "Replacement Performer"
+      name: "Sanford McCauley"
+      person_id: "98575"
+      character: "Drake"
+    - role: "Replacement Performer"
+      name: "William Anderson"
+      person_id: "pbp-williamanderson"
+      character: "Drake"
+    - role: "Replacement Performer"
+      name: "Charles Crisp"
+      person_id: "16126"
+      character: "Driscoll"
+    - role: "Replacement Performer"
+      name: "Rollin Bauer"
+      person_id: "95546"
+      character: "Lewis"
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2012-11-11"
-  last_week: "2013-01-20"
-  weeks: 11
-  total_gross: 3106647
-  total_attendance: 54318
-  total_performances: 53
-  average_ticket: 57.19
-  average_capacity_pct: 66.5
-  best_week: "2013-01-20"
-  best_week_gross: 471181
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2012-11-11"
-      gross: 88644
-      attendance: 1927
-      capacity_pct: 64.88
-      performances: 0
-    - week: "2012-11-18"
-      gross: 186734
-      attendance: 4371
-      capacity_pct: 55.19
-      performances: 0
-    - week: "2012-11-25"
-      gross: 164198
-      attendance: 4459
-      capacity_pct: 56.3
-      performances: 0
-    - week: "2012-12-02"
-      gross: 213174
-      attendance: 5553
-      capacity_pct: 70.11
-      performances: 0
-    - week: "2012-12-09"
-      gross: 222902
-      attendance: 5126
-      capacity_pct: 64.72
-      performances: 5
-    - week: "2012-12-16"
-      gross: 295970
-      attendance: 5329
-      capacity_pct: 67.29
-      performances: 8
-    - week: "2012-12-23"
-      gross: 319723
-      attendance: 4815
-      capacity_pct: 60.8
-      performances: 8
-    - week: "2012-12-30"
-      gross: 396424
-      attendance: 5442
-      capacity_pct: 69.98
-      performances: 8
-    - week: "2013-01-06"
-      gross: 329636
-      attendance: 4884
-      capacity_pct: 62.81
-      performances: 8
-    - week: "2013-01-13"
-      gross: 418061
-      attendance: 5853
-      capacity_pct: 75.27
-      performances: 8
-    - week: "2013-01-20"
-      gross: 471181
-      attendance: 6559
-      capacity_pct: 84.35
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Golden Boy (play)"
   url: "https://en.wikipedia.org/wiki/Golden_Boy_%28play%29"
@@ -276,11 +312,12 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -297,9 +334,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Golden Boy
@@ -316,12 +350,13 @@ Golden Boy is a drama by Clifford Odets. The play was initially produced on Broa
 | --- | --- |
 | Opened | 1937-11-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-06-04 |
 | Performances | 250 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -333,9 +368,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anna | Phoebe Brand |
 | Barker | Mladen Sekulovich |
+| Barker | Karl Malden |
 | Call Boy | Bert Conway |
 | Drake | Charles Crisp |
 | Driscoll | Charles Niemeyer |
+| Eddie Fuseli | Elia Kazan |
 | Eddie Fuselli | Elia Kazan |
 | Frank Bonaparte | John O'Malley |
 | Joe Bonaparte | Luther Adler |
@@ -346,16 +383,31 @@ No pre-Broadway engagement recorded.
 | Mr. Carp | Lee J Cobb |
 | Pepper White | Harry Bratsburg |
 | Roxy Gottleib | Robert Lewis |
+| Roxy Gottleib | Robert Lewis |
 | Sam | Martin Ritt |
+| Sam | Martin Ritt |
+| Siggie | John Garfield |
 | Siggie | Jules Garfield |
 | Tokio | Art Smith |
 | Tom Moody | Roman Bohnen |
+| Unnamed role | Will Lee |
+| Unnamed role | Sanford Meisner |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barker | John Rustad | Replacement Performer |
+| Drake | Sanford McCauley | Replacement Performer |
+| Drake | William Anderson | Replacement Performer |
+| Driscoll | Charles Crisp | Replacement Performer |
+| Lewis | Rollin Bauer | Replacement Performer |
 
 ## Music
 
@@ -365,6 +417,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | director | Harold Clurman |
 
 ## Design
@@ -377,12 +430,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Group Theatre Company |
 | producer | Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bert Conway, Martin Ritt |
+| Production Manager | Michael Gordon |
+| Stage Manager | Alan Wolfson, William Watts |
 | assistant stage manager | Martin Ritt |
 | production manager | Michael Gordon |
 | stage manager | Alan Wolfson |
@@ -395,25 +452,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Clurman | Sanford Meisner |
+| Settings | Mordecai Gorelik |
+| Writer | Clifford Odets |
 | assistant to mr. clurman | Sanford Meisner |
 | playwright | Clifford Odets |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 11 |
-| First report | 2012-11-11 |
-| Last report | 2013-01-20 |
-| Total gross | $3,106,647 |
-| Paid attendance | 54,318 |
-| Reported performances | 53 |
-| Average ticket | $57.19 |
-| Average capacity | 66.5% |
-| Best week | 2013-01-20 · $471,181 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -431,18 +478,17 @@ Six months later, Joe has become a top-ranked prizefighter. He has become disill
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Golden Boy (play)](https://en.wikipedia.org/wiki/Golden_Boy_%28play%29) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

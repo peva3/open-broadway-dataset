@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-02-21"
-  closing: null
+  closing: "1927-03-12"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "George M. Cohan's Theatre"
       city: "New York"
       start: "1927-02-21"
-      end: null
+      end: "1927-03-12"
       note: null
   pre_broadway:
     flagged: false
@@ -184,6 +184,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Bernioff"
+      person_id: "pbp-bernioff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Deenora"
+      person_id: "pbp-deenora"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,6 +206,10 @@ people:
       role: "musical director"
       name: "Gus Salzer"
       person_id: "42211"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gustave Salzer"
+      person_id: "42279"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Walter Brooks"
@@ -200,12 +218,27 @@ people:
       role: "director (staging)"
       name: "William Morrissey"
       person_id: "111207"
+    - department: "direction"
+      role: "Staging"
+      name: "Will Morrissey"
+      person_id: "110018"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Walter Brooks"
+      person_id: "108954"
     - department: "design"
       role: "costume designer"
       name: "Paul Aimes"
       person_id: "87413"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Aimes"
+      person_id: "87413"
   producers:
     - role: "producer"
+      name: "Harry L Cort"
+      person_id: "44141"
+    - role: "Producer"
       name: "Harry L Cort"
       person_id: "44141"
   crew: []
@@ -244,7 +277,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -274,12 +306,13 @@ sources:
 | --- | --- |
 | Opened | 1927-02-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-03-12 |
 | Performances | 24 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | George M. Cohan's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -294,6 +327,8 @@ No pre-Broadway engagement recorded.
 | Camera Man | Matty Fain |
 | Chick | Franker Woods |
 | Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Dancer | Bernioff |
+| Dancer | Deenora |
 | Driver | John Agee |
 | Gambler | Edward Gargan |
 | Greener | Robert G Pitkin |
@@ -318,16 +353,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Gustave Salzer |
 | musical director | Gus Salzer |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Musical Staging | Walter Brooks |
+| Staging | Will Morrissey |
 | choreographer (musical staging) | Walter Brooks |
 | director (staging) | William Morrissey |
 
@@ -335,12 +377,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Aimes |
 | costume designer | Paul Aimes |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Harry L Cort |
 | producer | Harry L Cort |
 
 ## Stage Crew
@@ -355,6 +399,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Edmund Joseph, Will Morrissey |
+| Lyrics | Edmund Joseph, Will Morrissey |
+| Music | Edmund Joseph, Will Morrissey |
 | bookwriter | Edmund Joseph |
 
 ## Box Office
@@ -375,7 +422,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

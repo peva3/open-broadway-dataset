@@ -266,6 +266,7 @@ Streamers is a play by David Rabe. It was included by Harold Bloom in his list o
 | --- | --- |
 | Opened | 1976-04-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1977-06-05 |
 | Performances | 478 |
 | Intermissions | 0 |
@@ -298,6 +299,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

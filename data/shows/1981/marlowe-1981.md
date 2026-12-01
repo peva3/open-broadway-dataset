@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-10-07"
   opening: "1981-10-12"
   closing: "1981-11-15"
 counts:
-  previews: null
+  previews: 8
   performances: 40
   intermissions: 1
 runtime_minutes: null
@@ -170,7 +170,76 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Chorus"
+      performer: "Ken Ard"
+      person_id: "63132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Shakespeare"
+      performer: "Lennie Del Duca, Jr."
+      person_id: "pbp-lenniedelducajr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Tim Tobin"
+      person_id: "105004"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Kathy Jennings"
+      person_id: "62722"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Willie Rosario"
+      person_id: "111775"
+      covers: null
+      start: null
+      end: null
+    - character: "Queen Elizabeth I"
+      performer: "Teri Gibson"
+      person_id: "103471"
+      covers: null
+      start: null
+      end: null
+    - character: "Richard Burbage"
+      performer: "Steve Hall"
+      person_id: "101524"
+      covers: null
+      start: null
+      end: null
+    - character: "William Shakespeare"
+      performer: "Robert Hoshour"
+      person_id: "94265"
+      covers: null
+      start: null
+      end: null
+    - character: "Audrey Walsingham; Emelia Bossano"
+      performer: "Diane Pennington"
+      person_id: "23404"
+      covers: null
+      start: null
+      end: null
+    - character: "Archbishop Parker; Christopher Marlowe; Ingram Frizer"
+      performer: "James Sbano"
+      person_id: "52133"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Townsend"
+      performer: "Tim Tobin"
+      person_id: "105004"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -190,10 +259,46 @@ people:
       role: "vocal music arranger"
       name: "Patrick Jude"
       person_id: "87206"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kinny Landrum"
+      person_id: "63891"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jimmy Horowitz"
+      person_id: "pbp-jimmyhorowitz"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Jimmy Horowitz"
+      person_id: "pbp-jimmyhorowitz"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Larry Fallon"
+      person_id: "64689"
+    - department: "music"
+      role: "Choral Director"
+      name: "Billy Cunningham"
+      person_id: "11492"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Patrick Jude"
+      person_id: "87206"
     - department: "direction"
       role: "director"
       name: "Don Price"
       person_id: "24075"
+    - department: "direction"
+      role: "Director"
+      name: "Don Price"
+      person_id: "24075"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Don Price"
+      person_id: "24075"
+    - department: "direction"
+      role: "Fight Choreography"
+      name: "Peter Moore"
+      person_id: "89342"
     - department: "design"
       role: "scenic designer"
       name: "Cary Chalmers"
@@ -214,6 +319,42 @@ people:
       role: "lighting designer"
       name: "Rick Belzer"
       person_id: "93311"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cary Chalmers"
+      person_id: "15205"
+    - department: "design"
+      role: "Costume Design"
+      name: "Natalie Barth Walker"
+      person_id: "83782"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mitch Acker"
+      person_id: "81161"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rick Belzer"
+      person_id: "93311"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Design"
+      name: "Phyllis Della"
+      person_id: "90032"
+    - department: "design"
+      role: "Miss Mordente's Hair"
+      name: "Hiram Ortiz"
+      person_id: "47086"
+    - department: "design"
+      role: "Miss Mordente's Make-Up"
+      name: "Hiram Ortiz"
+      person_id: "47086"
+    - department: "design"
+      role: "Make-Up Artist"
+      name: "Steve Wang"
+      person_id: "pbp-stevewang"
   producers:
     - role: "producer (in association with)"
       name: "Billy Gaff"
@@ -224,6 +365,18 @@ people:
     - role: "producer (co-producer)"
       name: "Robert R Blume"
       person_id: "94691"
+    - role: "Producer"
+      name: "Tony Conforti"
+      person_id: "105865"
+    - role: "Producer"
+      name: "John Annunziato"
+      person_id: "pbp-johnannunziato"
+    - role: "Co-Producer"
+      name: "Robert R Blume"
+      person_id: "94691"
+    - role: "Associate Producer"
+      name: "Raymond Serra"
+      person_id: "91795"
   crew:
     - role: "production stage manager"
       name: "Alisa Adler"
@@ -232,6 +385,15 @@ people:
       name: "Bo Metzler"
       person_id: "11911"
     - role: "assistant stage manager"
+      name: "Tony Berk"
+      person_id: "105843"
+    - role: "Production Stage Manager"
+      name: "Alisa Adler"
+      person_id: "3572"
+    - role: "Stage Manager"
+      name: "Bo Metzler"
+      person_id: "11911"
+    - role: "Assistant Stage Manager"
       name: "Tony Berk"
       person_id: "105843"
   orchestra: []
@@ -280,11 +442,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -321,7 +480,8 @@ Marlowe is a 1981 musical with a book by Leo Rost, lyrics by Rost and Jimmy Horo
 | Field | Value |
 | --- | --- |
 | Opened | 1981-10-12 |
-| Previewed from | — |
+| Previewed from | 1981-10-07 |
+| Previews | 8 |
 | Closed | 1981-11-15 |
 | Performances | 40 |
 | Intermissions | 1 |
@@ -342,9 +502,11 @@ No pre-Broadway engagement recorded.
 | Audrey Walsingham | Debra Greenfield |
 | Captain Townsend | Steve Hall |
 | Chorus | Teri Gibson |
+| Chorus | Tim Tobin |
 | Chorus | Timothy Tobin |
 | Chorus | Caryn Richmond |
 | Chorus | Diane Pennington |
+| Chorus | Ken Ard |
 | Chorus | Kenneth D Ard |
 | Chorus | Marlène Danielle |
 | Chorus | Renee Dulaney |
@@ -357,17 +519,36 @@ No pre-Broadway engagement recorded.
 | Queen Elizabeth I | Margaret Warncke |
 | Richard Burbage | John Henry Kurtz |
 | William Shakespeare | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| William Shakespeare | Lennie Del Duca, Jr. |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Archbishop Parker; Christopher Marlowe; Ingram Frizer | James Sbano | Understudy/Swing |
+| Audrey Walsingham; Emelia Bossano | Diane Pennington | Understudy/Swing |
+| Captain Townsend | Tim Tobin | Understudy/Swing |
+| Queen Elizabeth I | Teri Gibson | Understudy/Swing |
+| Richard Burbage | Steve Hall | Understudy/Swing |
+| Swing | Willie Rosario | Understudy/Swing |
+| Swing | Kathy Jennings | Understudy/Swing |
+| William Shakespeare | Robert Hoshour | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Billy Cunningham |
+| Music Orchestrations | Jimmy Horowitz |
+| Musical Director | Kinny Landrum |
+| Musical Supervisor | Larry Fallon |
+| Vocal Arrangements | Jimmy Horowitz, Patrick Jude |
 | choral director | Billy Cunningham |
 | musical director | Kinny Landrum |
 | musical supervisor | Larry Fallon |
@@ -377,12 +558,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Don Price |
+| Fight Choreography | Peter Moore |
+| Musical Staging | Don Price |
 | director | Don Price |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Natalie Barth Walker |
+| Hair Design | Phyllis Della |
+| Lighting Design | Mitch Acker, Rick Belzer |
+| Make-Up Artist | Steve Wang |
+| Miss Mordente's Hair | Hiram Ortiz |
+| Miss Mordente's Make-Up | Hiram Ortiz |
+| Scenic Design | Cary Chalmers |
+| Sound Design | Peter Fitzgerald |
 | costume designer | Natalie Walker |
 | hair designer | Phyllis Della |
 | lighting designer | Rick Belzer |
@@ -393,6 +585,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Raymond Serra |
+| Co-Producer | Robert R Blume |
+| Company Manager | Barbara Carrellas |
+| General Manager | Weiler / Miller / Carrellas |
+| Press Representative | Max Eisen |
+| Producer | John Annunziato, Tony Conforti |
 | associate producer | Raymond Serra |
 | company manager | Barbara Carrellas |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -404,6 +602,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Tony Berk |
+| Production Stage Manager | Alisa Adler |
+| Stage Manager | Bo Metzler |
 | assistant stage manager | Tony Berk |
 | production stage manager | Alisa Adler |
 | stage manager | Bo Metzler |
@@ -416,6 +617,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Leo Rost |
+| Dance Captain | Kathy Jennings |
+| Lyrics | Jimmy Horowitz, Leo Rost |
+| Music | Jimmy Horowitz |
+| Photographer | Reed Jenkins |
+| Produced in Association with | Billy Gaff, Howard P. Effron |
+| Production Supervisor | Tony Conforti |
+| Technical Consultant | Mitch Acker |
+| Vocal Consultant | David Sorin Collyer |
 | bookwriter | Leo Rost |
 | dance captain | Kathy Jennings |
 | production associate | Leon Gast |
@@ -448,15 +658,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

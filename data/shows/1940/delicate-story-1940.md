@@ -177,6 +177,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "1st Cristof Child"
+      performer: "Howard Sherman"
+      person_id: "pbp-howardsherman"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,11 +192,25 @@ people:
       role: "director"
       name: "Gilbert Miller"
       person_id: "40491"
+    - department: "direction"
+      role: "Director"
+      name: "Gilbert Miller"
+      person_id: "40491"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
   crew: []
   orchestra: []
   replacements: []
@@ -255,6 +276,7 @@ sources:
 | --- | --- |
 | Opened | 1940-12-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-12-28 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -270,6 +292,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Cristof Child | Howard Sherman |
 | 2nd Cristof Child | Norma Clerc |
 | 3rd Cristof Child | Haldor deBecker |
 | Baron | Arnold Korff |
@@ -298,6 +321,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -306,17 +333,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gilbert Miller |
 | director | Gilbert Miller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Gilbert Miller, Vinton Freedley |
 
 ## Stage Crew
 
@@ -330,6 +361,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Gilbert Miller |
+| Writer | Ferenc Molnár |
 | playwright | Ferenc Molnár |
 
 ## Box Office

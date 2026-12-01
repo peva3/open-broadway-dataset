@@ -198,6 +198,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Head Waiter"
+      performer: "Emil DeVarney"
+      person_id: "30581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron Von Robe"
+      performer: "Albert Hecht"
+      person_id: "2105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abbott; Nigel Druce"
+      performer: "G. P. Huntley, Jr."
+      person_id: "pbp-gphuntleyjr"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,8 +227,18 @@ people:
       role: "director"
       name: "Fritz Feld"
       person_id: "37193"
+    - department: "direction"
+      role: "Director"
+      name: "Fritz Feld"
+      person_id: "37193"
   producers:
     - role: "producer"
+      name: "Carl Reed"
+      person_id: "14362"
+    - role: "Producer"
+      name: "Raymond Moore"
+      person_id: "91767"
+    - role: "Producer"
       name: "Carl Reed"
       person_id: "14362"
   crew: []
@@ -284,6 +315,7 @@ Berlin is a 2009 play by David Hare, in the form of a 55-minute monologue on Ber
 | --- | --- |
 | Opened | 1931-12-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 26 |
 | Intermissions | 0 |
@@ -300,7 +332,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Abbott | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Abbott; Nigel Druce | G. P. Huntley, Jr. |
 | Baron Von Robe | Albert Hayes |
+| Baron Von Robe | Albert Hecht |
 | Bauer | Curtis Karpe |
 | Cloak Room Attendant | Mary Orr |
 | Count Papenfels | Walter Harris |
@@ -312,6 +346,7 @@ No pre-Broadway engagement recorded.
 | Freda | Helena Rapport |
 | Hans | William Howard |
 | Head Waiter | EJ DeVarney |
+| Head Waiter | Emil DeVarney |
 | Hedwig | Aileen Poe |
 | Ilsa Von Wiltsche | Peggy Hovenden |
 | Johann | William Franklyn |
@@ -330,6 +365,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -338,6 +377,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Fritz Feld |
 | director | Fritz Feld |
 
 ## Design
@@ -348,6 +388,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Carl Reed, Raymond Moore |
 | producer | Carl Reed |
 
 ## Stage Crew
@@ -362,6 +403,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Alice Crawford, Valentine Williams |
 | playwright | Valentine Williams |
 
 ## Box Office

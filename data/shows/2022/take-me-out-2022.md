@@ -1,6 +1,6 @@
 ---
 schema_version: 2
-id: "pb-takemeout-2022-03-13"
+id: "bway-333123"
 title: "Take Me Out"
 slug: "take-me-out-2022"
 aliases: []
@@ -9,17 +9,17 @@ production_type: "return engagement"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2022-03-10"
   opening: "2022-04-04"
   closing: "2023-02-05"
 counts:
-  previews: null
+  previews: 30
   performances: 191
-  intermissions: null
+  intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Helen Hayes Theater"
       city: "New York"
       start: "2022-04-04"
       end: "2023-02-05"
@@ -29,15 +29,289 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Davey Battle"
+      performer: "Brandon J Dirden"
+      person_id: "12654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toddy Koovitz"
+      performer: "Carl Lundstedt"
+      person_id: "14331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martinez"
+      performer: "Hiram Delgado"
+      person_id: "47082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mason Marzac"
+      performer: "Jesse Tyler Ferguson"
+      person_id: "55132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Darren Lemming"
+      performer: "Jesse Williams"
+      person_id: "55139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodriguez"
+      performer: "Joel Perez"
+      person_id: "56599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Takeshi Kawabata"
+      performer: "Julian Cihi"
+      person_id: "61059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skipper"
+      performer: "Ken Marks"
+      person_id: "63192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shane Mungitt"
+      performer: "Michael Oberholtzer"
+      person_id: "79030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kippy Sunderstrom"
+      performer: "Patrick J Adams"
+      person_id: "87202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jason Chenier"
+      performer: "Will Harrison"
+      person_id: "109976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martinez; Policeman"
+      performer: "Hiram Delgado"
+      person_id: "47082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skipper; William R. Danziger"
+      performer: "Ken Marks"
+      person_id: "63192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodriguez; Policeman"
+      performer: "Eduardo Ramos"
+      person_id: "pbp-eduardoramos"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jason Chenier"
+      performer: "Tyler Lansing Weaks"
+      person_id: "106346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Darren Lemming"
+      performer: "Jesse Williams"
+      person_id: "55140"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Davey Battle; Darren Lemming"
+      performer: "Ryan Broussard"
+      person_id: "pbp-ryanbroussard"
+      covers: null
+      start: null
+      end: null
+    - character: "Martinez; Rodriguez; Jason Chenier"
+      performer: "Michael Castillejos"
+      person_id: "pbp-michaelcastillejos"
+      covers: null
+      start: null
+      end: null
+    - character: "Takeshi Kawabata"
+      performer: "Lance Takeshi"
+      person_id: "pbp-lancetakeshi"
+      covers: null
+      start: null
+      end: null
+    - character: "Kippy Sunderstrom; Toddy Koovitz; Shane Mungitt"
+      performer: "Stephen Wattrus"
+      person_id: "pbp-stephenwattrus"
+      covers: null
+      start: null
+      end: null
+    - character: "Mason Marzac; Skipper; William R. Danziger"
+      performer: "Tim Wright"
+      person_id: "105013"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jason A. Sparks"
+      person_id: "pbp-jasonasparks"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Sordelet, Inc."
+      person_id: "pbp-sordeletinc"
+    - department: "direction"
+      role: "Director of Marketing & Communications, Second Stage Theater"
+      name: "Laura DiLorenzo"
+      person_id: "pbp-lauradilorenzo"
+    - department: "direction"
+      role: "Director of Finance, Second Stage Theater"
+      name: "Samuel J. Bellinger"
+      person_id: "pbp-samueljbellinger"
+    - department: "direction"
+      role: "Director of Development, Second Stage Theater"
+      name: "Lindsey Forden"
+      person_id: "pbp-lindseyforden"
+    - department: "direction"
+      role: "Director of Artistic Production, Second Stage Theater"
+      name: "Bennett Leak"
+      person_id: "pbp-bennettleak"
+    - department: "direction"
+      role: "Director of Production, Second Stage Theater"
+      name: "Peter Dean"
+      person_id: "pbp-peterdean"
+    - department: "direction"
+      role: "Director of Operations, Second Stage Theater"
+      name: "Jim Joseph"
+      person_id: "pbp-jimjoseph"
+    - department: "direction"
+      role: "Director of Human Resources, Equity, Diversity & Inclusion, Second Stage Theater"
+      name: "Manuel Bejarano"
+      person_id: "pbp-manuelbejarano"
+    - department: "direction"
+      role: "President and Artistic Director, Second Stage Theater"
+      name: "Carole Rothman"
+      person_id: "14878"
+    - department: "direction"
+      role: "Executive Director, Second Stage Theater"
+      name: "Khady Kamara"
+      person_id: "pbp-khadykamara"
+    - department: "direction"
+      role: "Director of Finance, Second Stage Theater"
+      name: "Susan Neiman"
+      person_id: "pbp-susanneiman"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "sound designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "costume designer"
+      name: "Linda Cho"
+      person_id: "67727"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Design"
+      name: "Linda Cho"
+      person_id: "67727"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bray Poor"
+      person_id: "12692"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Kirk Fitzgerald"
+      person_id: "pbp-kirkfitzgerald"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Emma Wilk"
+      person_id: "30924"
+  producers:
+    - role: "Producer"
+      name: "Second Stage Theater"
+      person_id: "99201"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "Stage Manager"
+      name: "Kelly Levy"
+      person_id: "pbp-kellylevy"
+    - role: "Production Props"
+      name: "Dan Brown"
+      person_id: "pbp-danbrown"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Daniel Fredrick"
+      person_id: "pbp-danielfredrick"
+      character: "Kippy Sunderstrom; Toddy Koovitz; Shane Mungitt"
+    - role: "Replacement Performer"
+      name: "Jose Espinosa"
+      person_id: "pbp-joseespinosa"
+      character: "Martinez; Rodriguez; Jason Chenier"
+    - role: "Replacement Performer"
+      name: "James Joseph O'Neil"
+      person_id: "51722"
+      character: "Mason Marzac; Skipper; William R. Danziger"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-03-13"
@@ -198,12 +472,12 @@ box_office:
       capacity_pct: 93.52
       performances: 8
 wikipedia:
-  title: null
-  url: null
-  pageid: null
-  match_score: null
-  summary: null
-  plot: null
+  title: "Take Me Out (play)"
+  url: "https://en.wikipedia.org/wiki/Take_Me_Out_%28play%29"
+  pageid: 1574481
+  match_score: 11
+  summary: "Take Me Out is a play by American playwright Richard Greenberg. After a staging at the Donmar Warehouse in London, it premiered Off-Broadway on September 5, 2002, at the Joseph Papp Public Theater. It made its Broadway debut on February 27, 2003, at the Walter Kerr Theatre, where it ran for 355 performances and won the 2003 Tony Award for Best Play. A Broadway revival opened at the Hayes Theater on April 4, 2022."
+  plot: "Much of the play is set in the locker room of a professional baseball team, and as such has an all-male cast that explores themes of homophobia, racism, class, and masculinity in sports."
   awards_text: null
 awards:
   - id: "tony-2022-best-revival-of-a-play-00"
@@ -217,7 +491,7 @@ awards:
     productions:
       - "Take Me Out"
     production_ids:
-      - "pb-takemeout-2022-03-13"
+      - "bway-333123"
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
@@ -228,11 +502,11 @@ awards:
     result: "won"
     recipient: "Jesse Tyler Ferguson"
     recipient_type: "person"
-    person_id: null
+    person_id: "55132"
     productions:
       - "Take Me Out"
     production_ids:
-      - "pb-takemeout-2022-03-13"
+      - "bway-333123"
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
@@ -243,11 +517,11 @@ awards:
     result: "nominated"
     recipient: "Michael Oberholtzer"
     recipient_type: "person"
-    person_id: null
+    person_id: "79030"
     productions:
       - "Take Me Out"
     production_ids:
-      - "pb-takemeout-2022-03-13"
+      - "bway-333123"
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
@@ -262,7 +536,7 @@ awards:
     productions:
       - "Take Me Out"
     production_ids:
-      - "pb-takemeout-2022-03-13"
+      - "bway-333123"
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
@@ -272,30 +546,25 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
-  - "no-wikipedia-match"
-  - "discovered-from-box-office"
   - "return-engagement"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run is a return engagement of an earlier production with the same title, not a new staging; confirm whether it should share that production's record."
-  - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
-  - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
-  - id: "playbill-weekly"
+  - id: "obd-ibdb-2020"
     fields:
-      - "discovery"
+      - "dates"
       - "venues"
+      - "production_type"
+      - "credits"
       - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -306,19 +575,24 @@ sources:
 
 # Take Me Out
 
-*Return engagement play · opened 04 April 2022 at the Walter Kerr Theatre, New York*
+*Return engagement play · opened 04 April 2022 at the Helen Hayes Theater, New York*
+
+## Summary
+
+Take Me Out is a play by American playwright Richard Greenberg. After a staging at the Donmar Warehouse in London, it premiered Off-Broadway on September 5, 2002, at the Joseph Papp Public Theater. It made its Broadway debut on February 27, 2003, at the Walter Kerr Theatre, where it ran for 355 performances and won the 2003 Tony Award for Best Play. A Broadway revival opened at the Hayes Theater on April 4, 2022.
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2022-04-04 |
-| Previewed from | — |
+| Previewed from | 2022-03-10 |
+| Previews | 30 |
 | Closed | 2023-02-05 |
 | Performances | 191 |
-| Intermissions | unknown |
+| Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Helen Hayes Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -327,11 +601,44 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Darren Lemming | Jesse Williams |
+| Darren Lemming | Jesse Williams |
+| Davey Battle | Brandon J Dirden |
+| Jason Chenier | Tyler Lansing Weaks |
+| Jason Chenier | Will Harrison |
+| Kippy Sunderstrom | Patrick J Adams |
+| Martinez | Hiram Delgado |
+| Martinez; Policeman | Hiram Delgado |
+| Mason Marzac | Jesse Tyler Ferguson |
+| Rodriguez | Joel Perez |
+| Rodriguez; Policeman | Eduardo Ramos |
+| Shane Mungitt | Michael Oberholtzer |
+| Skipper | Ken Marks |
+| Skipper; William R. Danziger | Ken Marks |
+| Takeshi Kawabata | Julian Cihi |
+| Toddy Koovitz | Carl Lundstedt |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Davey Battle; Darren Lemming | Ryan Broussard | Understudy/Swing |
+| Kippy Sunderstrom; Toddy Koovitz; Shane Mungitt | Stephen Wattrus | Understudy/Swing |
+| Martinez; Rodriguez; Jason Chenier | Michael Castillejos | Understudy/Swing |
+| Mason Marzac; Skipper; William R. Danziger | Tim Wright | Understudy/Swing |
+| Takeshi Kawabata | Lance Takeshi | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Kippy Sunderstrom; Toddy Koovitz; Shane Mungitt | Daniel Fredrick | Replacement Performer |
+| Martinez; Rodriguez; Jason Chenier | Jose Espinosa | Replacement Performer |
+| Mason Marzac; Skipper; William R. Danziger | James Joseph O'Neil | Replacement Performer |
 
 ## Music
 
@@ -339,19 +646,58 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Director | Jason A. Sparks |
+| Director | Scott Ellis |
+| Director of Artistic Production, Second Stage Theater | Bennett Leak |
+| Director of Development, Second Stage Theater | Lindsey Forden |
+| Director of Finance, Second Stage Theater | Samuel J. Bellinger, Susan Neiman |
+| Director of Human Resources, Equity, Diversity & Inclusion, Second Stage Theater | Manuel Bejarano |
+| Director of Marketing & Communications, Second Stage Theater | Laura DiLorenzo |
+| Director of Operations, Second Stage Theater | Jim Joseph |
+| Director of Production, Second Stage Theater | Peter Dean |
+| Executive Director, Second Stage Theater | Khady Kamara |
+| Fight Director | Sordelet, Inc. |
+| President and Artistic Director, Second Stage Theater | Carole Rothman |
+| director | Scott Ellis |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Costume Designer | Patrick Bevilacqua |
+| Assistant Lighting Designer | Kirk Fitzgerald |
+| Associate Scenic Designer | Richard Jaris, TJ Greenway |
+| Associate Sound Designer | Emma Wilk |
+| Costume Design | Linda Cho |
+| Lighting Design | Kenneth Posner |
+| Scenic Design | David Rockwell |
+| Sound Design | Bray Poor |
+| costume designer | Linda Cho |
+| lighting designer | Kenneth Posner |
+| scenic designer | David Rockwell |
+| sound designer | Fitz Patton |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | AKA |
+| Associate General Manager | Connor Davis |
+| Casting | Jim Carnahan |
+| Company Manager | Lee Poulin |
+| General Manager, Second Stage Theater | Reed Wilkerson |
+| General Press Representative | Emma Bird, Lauren Duffy, Matt Polk, Polk &amp; Co., Tom D'Ambrosio |
+| Producer | Second Stage Theater |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Props | Dan Brown |
+| Production Stage Manager | Barclay Stiff |
+| Stage Manager | Kelly Levy |
 
 ## Orchestra
 
@@ -359,7 +705,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Fight Captain | Barclay Stiff |
+| Intimacy Consultant | Sordelet, Inc. |
+| Playwright | Richard Greenberg |
+| Production Photographer | Joan Marcus |
+| Vocal Coach | Kate Wilson |
 
 ## Box Office
 
@@ -397,26 +749,20 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Much of the play is set in the locker room of a professional baseball team, and as such has an all-male cast that explores themes of homophobia, racism, class, and masculinity in sports.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run is a return engagement of an earlier production with the same title, not a new staging; confirm whether it should share that production's record.
-- This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
-- The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`, `return-engagement`
+Flags: `return-engagement`
 
 ## Sources
 
-- `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Take Me Out (play)](https://en.wikipedia.org/wiki/Take_Me_Out_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1952-10-17"
       end: "1952-12-28"
@@ -101,8 +101,20 @@ people:
       role: "director"
       name: "Michael Benthall"
       person_id: "78461"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Benthall"
+      person_id: "78461"
+    - department: "direction"
+      role: "Associate Director of the Theatre Guild"
+      name: "Armina Marshall"
+      person_id: "6666"
     - department: "design"
       role: "scenic designer"
+      name: "James Bailey"
+      person_id: "51191"
+    - department: "design"
+      role: "Scenic Design"
       name: "James Bailey"
       person_id: "51191"
   producers:
@@ -112,6 +124,9 @@ people:
     - role: "producer (in association with)"
       name: "Ltd. H.m. Tennent"
       person_id: "42811"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "assistant stage manager"
       name: "Andrew Broughton"
@@ -122,6 +137,15 @@ people:
     - role: "production stage manager"
       name: "Osmund Willson"
       person_id: "86288"
+    - role: "Production Stage Manager"
+      name: "Osmund Willson"
+      person_id: "86288"
+    - role: "Stage Manager"
+      name: "Judith Spearman"
+      person_id: "60740"
+    - role: "Assistant Stage Manager"
+      name: "Andrew Broughton"
+      person_id: "4657"
   orchestra: []
   replacements: []
 box_office:
@@ -180,7 +204,7 @@ sources:
 
 # The Millionairess
 
-*Revival play · opened 17 October 1952 at the Shubert Theatre (Broadway), New York*
+*Revival play · opened 17 October 1952 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -193,11 +217,12 @@ Shaw wrote the play in 1936 expressly for Edith Evans. Evans rejected the role, 
 | --- | --- |
 | Opened | 1952-10-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-12-28 |
 | Performances | 83 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -224,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -232,18 +261,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director of the Theatre Guild | Armina Marshall |
+| Director | Michael Benthall |
 | director | Michael Benthall |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | James Bailey |
 | scenic designer | James Bailey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Casting Representative | Bettina Cerf |
+| Company Manager | Peter Davis |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | The Theatre Guild |
 | company manager | Peter Davis |
 | press representative | Nat Dorfman |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -253,6 +289,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Andrew Broughton |
+| Production Stage Manager | Osmund Willson |
+| Stage Manager | Judith Spearman |
 | assistant stage manager | Andrew Broughton |
 | production stage manager | Osmund Willson |
 | stage manager | Judith Spearman |
@@ -265,6 +304,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Miss Katherine Hepburn's Dresses | Pierre Balmain |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Produced In Association With | H.M. Tennent, Ltd. |
+| Production Assistant | Karl Nielsen |
+| Writer | George Bernard Shaw |
 | orchestra personnel manager | Sol Gusikoff |
 | playwright | George Bernard Shaw |
 | production assistant | Karl Nielsen |

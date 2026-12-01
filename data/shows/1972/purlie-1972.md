@@ -13,7 +13,7 @@ dates:
   opening: "1972-12-27"
   closing: "1973-01-07"
 counts:
-  previews: null
+  previews: 2
   performances: 14
   intermissions: 1
 runtime_minutes: null
@@ -268,7 +268,102 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dancer; Field Hand"
+      performer: "Every Hayes"
+      person_id: "33085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Swing Dancer"
+      performer: "Reggie Jackson"
+      person_id: "91971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Field Hand"
+      performer: "Lonnie McNeil"
+      person_id: "68491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Church Soloist; Singer"
+      performer: "Shirley Monroe"
+      person_id: "99936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Field Hand; Singer"
+      performer: "Ted Ross"
+      person_id: "103269"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lutiebelle"
+      performer: "DeMarest Grey"
+      person_id: "22532"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie"
+      performer: "Joe Hammil"
+      person_id: "56339"
+      covers: null
+      start: null
+      end: null
+    - character: "Lutiebelle"
+      performer: "Ursuline Kairson"
+      person_id: "106474"
+      covers: null
+      start: null
+      end: null
+    - character: "Ol' Cap'n"
+      performer: "Bill Nunnery"
+      person_id: "11229"
+      covers: null
+      start: null
+      end: null
+    - character: "Gitlow"
+      performer: "Ted Ross"
+      person_id: "103269"
+      covers: null
+      start: null
+      end: null
+    - character: "Purlie"
+      performer: "Ra Joe Darby"
+      person_id: "90815"
+      covers: null
+      start: null
+      end: null
+    - character: "Missy"
+      performer: "Barbara Joy"
+      person_id: "8270"
+      covers: null
+      start: null
+      end: null
+    - character: "Gitlow"
+      performer: "Alfred Rage"
+      person_id: "3033"
+      covers: null
+      start: null
+      end: null
+    - character: "Missy"
+      performer: "Beverly G Robnett"
+      person_id: "10933"
+      covers: null
+      start: null
+      end: null
+    - character: "Idella"
+      performer: "Frances Salisbury"
+      person_id: "34814"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -288,6 +383,34 @@ people:
       role: "lyricist"
       name: "Peter Udell"
       person_id: "89451"
+    - department: "music"
+      role: "Conductor"
+      name: "Charles Austin"
+      person_id: "15915"
+    - department: "music"
+      role: "Composer"
+      name: "Gary Geld"
+      person_id: "37699"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Garry Sherman"
+      person_id: "37658"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Garry Sherman"
+      person_id: "37658"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "Garry Sherman"
+      person_id: "37658"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "Luther Henderson"
+      person_id: "70250"
     - department: "direction"
       role: "choreographer"
       name: "Louis Johnson"
@@ -296,6 +419,14 @@ people:
       role: "director"
       name: "Philip Rose"
       person_id: "89832"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Rose"
+      person_id: "89832"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Louis Johnson"
+      person_id: "69140"
     - department: "design"
       role: "sound designer"
       name: "Robert Liftin"
@@ -304,9 +435,27 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+  producers:
+    - role: "Producer"
+      name: "Philip Rose"
+      person_id: "89832"
   crew:
     - role: "stage manager"
+      name: "Lou Rodgers"
+      person_id: "68930"
+    - role: "Stage Manager"
       name: "Lou Rodgers"
       person_id: "68930"
   orchestra: []
@@ -340,11 +489,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -379,6 +526,7 @@ Purlie is a musical with a book by Ossie Davis, Philip Rose, and Peter Udell, ly
 | --- | --- |
 | Opened | 1972-12-27 |
 | Previewed from | — |
+| Previews | 2 |
 | Closed | 1973-01-07 |
 | Performances | 14 |
 | Intermissions | 1 |
@@ -396,6 +544,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Charlie | Douglas Norwick |
 | Charlie | Joe Hammil |
+| Church Soloist; Singer | Shirley Monroe |
 | Dancer | Zelda Pulliam |
 | Dancer | Darlene Blackburn |
 | Dancer | Debbie Palmer |
@@ -407,7 +556,11 @@ No pre-Broadway engagement recorded.
 | Dancer | Lonnie McNeil |
 | Dancer | Raphael Gilbert |
 | Dancer | Robert Martin |
+| Dancer; Field Hand | Every Hayes |
+| Dancer; Field Hand | Lonnie McNeil |
+| Dancer; Swing Dancer | Reggie Jackson |
 | Field Hand | Every Hayes |
+| Field Hand; Singer | Ted Ross |
 | Gitlow | Sherman Hemsley |
 | Idella | Helen Martin |
 | Lutiebelle | Patti Jo |
@@ -433,12 +586,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlie | Joe Hammil | Understudy/Swing |
+| Gitlow | Ted Ross | Understudy/Swing |
+| Gitlow | Alfred Rage | Understudy/Swing |
+| Idella | Frances Salisbury | Understudy/Swing |
+| Lutiebelle | Ursuline Kairson | Understudy/Swing |
+| Lutiebelle | DeMarest Grey | Understudy/Swing |
+| Missy | Beverly G Robnett | Understudy/Swing |
+| Missy | Barbara Joy | Understudy/Swing |
+| Ol' Cap'n | Bill Nunnery | Understudy/Swing |
+| Purlie | Ra Joe Darby | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Arrangements | Garry Sherman, Luther Henderson |
+| Composer | Gary Geld |
+| Conductor | Charles Austin |
+| Music Orchestrations | Garry Sherman, Luther Henderson |
+| Musical Supervisor | Garry Sherman |
 | composer | Gary Geld |
 | conductor | Charles Austin |
 | lyricist | Peter Udell |
@@ -448,6 +621,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Louis Johnson |
+| Director | Philip Rose |
 | choreographer | Louis Johnson |
 | director | Philip Rose |
 
@@ -455,6 +630,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Ben Edwards |
 | lighting designer | Thomas Skelton |
 | sound designer | Robert Liftin |
 
@@ -462,12 +640,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Maurice Turet, Merle Debuskey |
+| Producer | Philip Rose |
 | press representative | Maurice Turet |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Lou Rodgers |
 | stage manager | Lou Rodgers |
 
 ## Orchestra
@@ -478,6 +659,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Purlie Victorious" | Ossie Davis |
+| Book | Ossie Davis, Peter Udell, Philip Rose |
+| Dance Arrangements | Luther Henderson |
+| Lyrics | Peter Udell |
 | music arrangements (additional) | Ray Wright |
 | source material (based on play) | Ossie Davis |
 
@@ -500,14 +685,13 @@ Purlie is set in an era when Jim Crow laws still were in effect in the American 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

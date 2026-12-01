@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-11-15"
-  closing: null
+  closing: "1930-12-13"
 counts:
   previews: null
   performances: 33
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1930-11-15"
-      end: null
+      end: "1930-12-13"
       note: null
   pre_broadway:
     flagged: false
@@ -506,6 +506,125 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Glen Dale"
+      person_id: "40915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deck Steward; Ensemble"
+      performer: "Jester Hairston"
+      person_id: "55319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Freddie Packard"
+      person_id: "36759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Clark; Ensemble; The Devoted Husband's Very Sick Wife"
+      performer: "Iris Hald"
+      person_id: "48611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Banker; Ensemble"
+      performer: "Alicia Parnahay"
+      person_id: "3537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain S.S. Ile de France; Major Domo; Wheel Wilson"
+      performer: "Roy Peck"
+      person_id: "96599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Jones; Antoine; A Tourist; Ship's Officer; The Husband"
+      performer: "J Clifford Rice"
+      person_id: "49332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lem Putt; Pike Peters"
+      performer: "Charles \"Chic\" Sale"
+      person_id: "pbp-charleschicsale"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eileen Dougal"
+      person_id: "pbp-eileendougal"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Wife"
+      performer: "Mlle. Amerique"
+      person_id: "pbp-mlleamerique"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Passenger; Ensemble"
+      performer: "Jimmy Ardell"
+      person_id: "55637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain; Specialty"
+      performer: "Lois Deppe"
+      person_id: "68312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Devoted Husband; Clearwater Band Drummer; Ensemble; The Chemist"
+      performer: "Charles Garland"
+      person_id: "16334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Bartender"
+      performer: "Freddie Packard"
+      person_id: "36759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Trombonist"
+      performer: "Harry Sanger"
+      person_id: "44371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "J. De Witt Spencer"
+      person_id: "pbp-jdewittspencer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Passenger; Ensemble"
+      performer: "Helen Thompson"
+      person_id: "45641"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -522,12 +641,24 @@ people:
       role: "musical director"
       name: "\"ii\" Tom Jones"
       person_id: "105460"
+    - department: "music"
+      role: "Musical Director"
+      name: "Tom Jones"
+      person_id: "105459"
     - department: "direction"
       role: "director"
       name: "Ben Holmes"
       person_id: "9215"
     - department: "direction"
       role: "choreographer"
+      name: "Pal'mere Brandeaux"
+      person_id: "86575"
+    - department: "direction"
+      role: "Director"
+      name: "Ben Holmes"
+      person_id: "9215"
+    - department: "direction"
+      role: "Choreography"
       name: "Pal'mere Brandeaux"
       person_id: "86575"
     - department: "design"
@@ -538,10 +669,36 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bonwitt Teller &amp; Co."
+      person_id: "pbp-bonwitttellerampco"
+    - department: "design"
+      role: "Costume Design"
+      name: "Eaves Costume Company"
+      person_id: "26502"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Marguerite &amp; Strauss"
+      person_id: "pbp-margueriteampstrauss"
+    - department: "design"
+      role: "Costume Design"
+      name: "Schneider &amp; Blythe"
+      person_id: "pbp-schneiderampblythe"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -578,7 +735,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -600,7 +756,7 @@ sources:
 
 # Hello, Paris
 
-*Original musical · opened 15 November 1930 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 15 November 1930 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -608,12 +764,13 @@ sources:
 | --- | --- |
 | Opened | 1930-11-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-12-13 |
 | Performances | 33 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -624,11 +781,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Devoted Husband | Charles Garland |
+| A Devoted Husband; Clearwater Band Drummer; Ensemble; The Chemist | Charles Garland |
+| A Passenger; Ensemble | Helen Thompson |
 | A Tourist | J Clifford Rice |
 | Anita | Olga Markoff |
+| Another Passenger; Ensemble | Jimmy Ardell |
 | Aunt Minnie | Stella Mayhew |
+| Bill Jones; Antoine; A Tourist; Ship's Officer; The Husband | J Clifford Rice |
+| Captain S.S. Ile de France; Major Domo; Wheel Wilson | Roy Peck |
+| Captain; Specialty | Lois Deppe |
 | Clark McGurley | Charles Columbus |
 | Deck Steward | Jester Hairston |
+| Deck Steward; Ensemble | Jester Hairston |
 | Ed Eggars | Nat C Haines |
 | Ensemble | Snippy Mason |
 | Ensemble | Teddy Wood |
@@ -673,14 +837,20 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rosalie Trego |
 | Ensemble | S E Bell |
 | Ensemble | Sharon Lloyd |
+| Ensemble | J. De Witt Spencer |
+| Ensemble; The Bartender | Freddie Packard |
+| Ensemble; The Trombonist | Harry Sanger |
 | Fleurie Capel | Georgie Hayes |
 | Gracie Jones | Mary Adams |
 | Ide Peters | Ethel Wilson |
 | Lady Wolvertress | Claire Hooper |
+| Lem Putt; Pike Peters | Charles "Chic" Sale |
 | Lulu | Riva Reyes |
 | Major Domo | Roy Peck |
 | Marquis De Coudray | Maurice Lapue |
+| Miss Banker; Ensemble | Alicia Parnahay |
 | Miss Clark | Iris Hald |
+| Miss Clark; Ensemble; The Devoted Husband's Very Sick Wife | Iris Hald |
 | Mons. Ville | Ray Honheimer |
 | Newsboy | Don Morrell |
 | Opal Peters | Polly Walker |
@@ -690,7 +860,11 @@ No pre-Broadway engagement recorded.
 | The Donation Collector | Marie Starner |
 | The Lover | Neville Goddard |
 | The Wife | Amerique |
+| The Wife | Mlle. Amerique |
 | Tony | Louis La Granna |
+| Unnamed role | Freddie Packard |
+| Unnamed role | Glen Dale |
+| Unnamed role | Eileen Dougal |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -698,10 +872,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Tom Jones |
 | composer | Russell Tarbox |
 | lyricist | Charles O Locke |
 | musical director | "ii" Tom Jones |
@@ -710,6 +889,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Pal'mere Brandeaux |
+| Director | Ben Holmes |
 | choreographer | Pal'mere Brandeaux |
 | director | Ben Holmes |
 
@@ -717,6 +898,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Eaves Costume Company, Schneider &amp; Blythe |
+| Costume Designer | Bonwitt Teller &amp; Co., Marguerite &amp; Strauss |
+| Scenic Design | Watson Barratt |
 | costume designer | Marguerite  Strauss |
 | scenic designer | Watson Barratt |
 
@@ -724,6 +908,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -738,6 +923,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Numbers | Adrian Samish, Harold Stern, Kenneth Friede |
+| Book | Edgar Smith |
+| Featured Song Lyrics | Henry Dagand |
+| Lyrics | Charles O Locke, Frank Bannister |
+| Music | Maurice Rubens, Russell Tarbox |
+| Source Material | Homer Croy |
 | bookwriter | Edgar Smith |
 
 ## Box Office
@@ -758,7 +949,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

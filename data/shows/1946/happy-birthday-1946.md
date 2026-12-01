@@ -178,6 +178,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Addie"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -198,8 +205,20 @@ people:
       role: "composer (incidental music)"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Conductor"
+      name: "Maurice Lefton"
+      person_id: "77180"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Director"
       name: "Joshua Logan"
       person_id: "60363"
     - department: "design"
@@ -214,10 +233,36 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Sound Design"
+      name: "Harold Burris Meyer"
+      person_id: "43226"
+    - department: "design"
+      role: "Assistant designer to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - role: "Producer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - role: "Producer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
   crew:
     - role: "general stage manager"
       name: "David Gray Jr."
@@ -228,8 +273,21 @@ people:
     - role: "stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "General Stage Manager"
+      name: "David Gray Jr."
+      person_id: "21791"
+    - role: "Stage Manager"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Assistant Stage Manager"
+      name: "Philip Dakin"
+      person_id: "89697"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Myron Speth"
+      person_id: "83165"
+      character: "Manuel"
 box_office:
   source: null
   first_week: null
@@ -260,7 +318,7 @@ awards:
     result: "won"
     recipient: "Helen Hayes"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-helenhayes"
     productions:
       - "Happy Birthday"
     production_ids:
@@ -339,6 +397,7 @@ Happy Birthday is a comedic stage play written by American playwright Anita Loos
 | --- | --- |
 | Opened | 1946-10-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-03-13 |
 | Performances | 563 |
 | Intermissions | 1 |
@@ -355,6 +414,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Addie | "i" Helen Hayes |
+| Addie | Helen Hayes |
 | Bella | Florence Sundstrom |
 | Bert | James Livingston |
 | Dad Malone | Thomas Heaphy |
@@ -382,10 +442,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Manuel | Myron Speth | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Maurice Lefton |
+| Incidental Music | Robert Russell Bennett |
 | composer | Richard Rodgers |
 | composer (incidental music) | Robert Russell Bennett |
 | conductor | Maurice Lefton |
@@ -395,12 +463,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joshua Logan |
 | director | Joshua Logan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant designer to Mr. Mielziner | John Harvey |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
+| Sound Design | Harold Burris Meyer |
 | costume designer | Lucinda Ballard |
 | lighting designer | Jo Mielziner |
 | sound designer | Harold Burris Meyer |
@@ -409,6 +483,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Assistant Casting | Ruth Bedford |
+| Assistant Press Representative | Abner D Klipstein |
+| Casting | John Fearnley |
+| Company Manager | Harry Essex |
+| General Manager | Morris Jacobs |
+| General Press Representative | Michel Mok |
+| Producer | Oscar Hammerstein II, Richard Rodgers |
 | advertising | Lawrence Weiner |
 | assistant press representative | Abner D Klipstein |
 | casting | John Fearnley |
@@ -421,6 +503,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Philip Dakin |
+| General Stage Manager | David Gray Jr. |
+| Stage Manager | Ruth Mitchell |
 | assistant stage manager | Philip Dakin |
 | general stage manager | David Gray Jr. |
 | stage manager | Ruth Mitchell |
@@ -433,6 +518,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featured Songs | Richard Rodgers |
+| Featured Songs with Lyrics | James Livingston, Oscar Hammerstein II |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Writer | Anita Loos |
 | assistant to miss ballard | Frank Thompson |
 | orchestra personnel manager | Sol Gusikoff |
 | playwright | Anita Loos |

@@ -13,8 +13,8 @@ dates:
   opening: "2012-04-22"
   closing: "2012-07-22"
 counts:
-  previews: null
-  performances: 0
+  previews: 23
+  performances: 105
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -100,7 +100,108 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Stanley"
+      performer: "Blair Underwood"
+      person_id: "11701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blanche"
+      performer: "Nicole Ari Parker"
+      person_id: "84766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella"
+      performer: "Daphne Rubin Vega"
+      person_id: "21244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mitch"
+      performer: "Wood Harris"
+      person_id: "112096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eunice"
+      performer: "Amelia Campbell"
+      person_id: "4249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve"
+      performer: "Matthew Saldivar"
+      person_id: "76764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matron"
+      performer: "Rosa Evangelina Arredondo"
+      person_id: "pbp-rosaevangelinaarredondo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mexican Woman/Neighbor"
+      performer: "Carmen DeLavallade"
+      person_id: "14613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Collector"
+      performer: "Aaron Clifton Moten"
+      person_id: "462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pablo Gonzalez"
+      performer: "Jacinto Taras Riddick"
+      person_id: "pbp-jacintotarasriddick"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Count Stovall"
+      person_id: "pbp-countstovall"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Blanche; Stella"
+      performer: "Rosa Evangelina Arredondo"
+      person_id: "pbp-rosaevangelinaarredondo"
+      covers: null
+      start: null
+      end: null
+    - character: "Stanley; Mitch; Steve; Pablo Gonzalez; Doctor"
+      performer: "Morocco Omari"
+      person_id: "pbp-moroccoomari"
+      covers: null
+      start: null
+      end: null
+    - character: "Eunice; Mexican Woman/Neighbor; Matron"
+      performer: "Danielle Lee Greaves"
+      person_id: "21126"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Collector"
+      performer: "J. Mallory-McCree"
+      person_id: "pbp-jmallorymccree"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -112,6 +213,30 @@ people:
       role: "director"
       name: "Emily Mann"
       person_id: "30739"
+    - department: "direction"
+      role: "Director"
+      name: "Emily Mann"
+      person_id: "30739"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jade King Carroll"
+      person_id: "pbp-jadekingcarroll"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Camille A Brown"
+      person_id: "14073"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Shannon Cameron"
+      person_id: "pbp-shannoncameron"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Vocal Director/Dialect Coach"
+      name: "Beth McGuire"
+      person_id: "10317"
     - department: "design"
       role: "lighting designer"
       name: "Edward Pierce"
@@ -128,6 +253,46 @@ people:
       role: "costumes designer"
       name: "Paul Tazewell"
       person_id: "88040"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Nick Francone"
+      person_id: "84663"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sara Jean Tosetti"
+      person_id: "98633"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jonathan Spencer"
+      person_id: "59203"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Danny Erdberg"
+      person_id: "21166"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sarah Cubbage"
+      person_id: "98709"
   producers:
     - role: "producer"
       name: "BET Networks"
@@ -135,9 +300,106 @@ people:
     - role: "associate producer"
       name: "George Williams"
       person_id: "39613"
-  crew: []
+    - role: "Producer"
+      name: "Stephen C. Byrd"
+      person_id: "pbp-stephencbyrd"
+    - role: "Producer"
+      name: "Alia Jones-Harvey"
+      person_id: "pbp-aliajonesharvey"
+    - role: "Producer"
+      name: "Anthony Lacavera"
+      person_id: "pbp-anthonylacavera"
+    - role: "Producer"
+      name: "BET Networks"
+      person_id: "8015"
+    - role: "Producer"
+      name: "Henry G. Jarecki"
+      person_id: "pbp-henrygjarecki"
+    - role: "Producer"
+      name: "Simon Says Entertainment"
+      person_id: "pbp-simonsaysentertainment"
+    - role: "Producer"
+      name: "Dancap Productions, Inc."
+      person_id: "pbp-dancapproductionsinc"
+    - role: "Producer"
+      name: "Linda Davila"
+      person_id: "pbp-lindadavila"
+    - role: "Producer"
+      name: "Patricia &amp; Thomas Bransford"
+      person_id: "pbp-patriciaampthomasbransford"
+    - role: "Producer"
+      name: "Bonnie Comley"
+      person_id: "12408"
+    - role: "Producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
+    - role: "Associate Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Associate Producer"
+      name: "Paulette Martin-Carter"
+      person_id: "pbp-paulettemartincarter"
+    - role: "Associate Producer"
+      name: "Keisha &amp; Troy Dixon"
+      person_id: "pbp-keishaamptroydixon"
+    - role: "Associate Producer"
+      name: "Socrates Marquez"
+      person_id: "pbp-socratesmarquez"
+    - role: "Associate Producer"
+      name: "Randolph Sturrup"
+      person_id: "91340"
+    - role: "Associate Producer"
+      name: "Ellen Krass"
+      person_id: "pbp-ellenkrass"
+    - role: "Associate Producer"
+      name: "Renee Hunter"
+      person_id: "pbp-reneehunter"
+    - role: "Associate Producer"
+      name: "Stephen Valentine"
+      person_id: "pbp-stephenvalentine"
+    - role: "Associate Producer"
+      name: "Walter White"
+      person_id: "109365"
+    - role: "Associate Producer"
+      name: "Jacquie Lee"
+      person_id: "pbp-jacquielee"
+    - role: "Associate Producer"
+      name: "Stephen G. Johnson"
+      person_id: "pbp-stephengjohnson"
+    - role: "Associate Producer"
+      name: "George Williams"
+      person_id: "39613"
+    - role: "Associate Producer"
+      name: "Linden Rhoads"
+      person_id: "pbp-lindenrhoads"
+    - role: "Associate Producer"
+      name: "Antony Detre"
+      person_id: "pbp-antonydetre"
+    - role: "Associate Producer"
+      name: "Consortium Ventures"
+      person_id: "pbp-consortiumventures"
+    - role: "Associate Producer"
+      name: "Jessica Isaacs"
+      person_id: "pbp-jessicaisaacs"
+    - role: "Associate Producer"
+      name: "William Nettles"
+      person_id: "pbp-williamnettles"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Lloyd Davis, Jr."
+      person_id: "pbp-lloyddavisjr"
+    - role: "Assistant Stage Manager"
+      name: "Hilary Austin"
+      person_id: "pbp-hilaryaustin"
+    - role: "House Props"
+      name: "Laura Koch"
+      person_id: "64949"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Teddy Cañez"
+      person_id: "pbp-teddycanez"
+      character: "Steve"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2012-04-08"
@@ -261,12 +523,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -305,8 +564,9 @@ A Streetcar Named Desire is one of Williams' most influential plays. It still ra
 | --- | --- |
 | Opened | 2012-04-22 |
 | Previewed from | 2012-04-03 |
+| Previews | 23 |
 | Closed | 2012-07-22 |
-| Performances | unknown |
+| Performances | 105 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
@@ -320,22 +580,44 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Blanche | Nicole Ari Parker |
 | Blanche Du Bois | Nicole Ari Parker |
+| Doctor | Count Stovall |
+| Eunice | Amelia Campbell |
 | Harold Mitchell | Wood Harris |
+| Matron | Rosa Evangelina Arredondo |
+| Mexican Woman/Neighbor | Carmen DeLavallade |
+| Mitch | Wood Harris |
 | Neighbour | Carmen DeLavallade |
+| Pablo Gonzalez | Jacinto Taras Riddick |
 | Performer | Stovall |
 | Performer | Amelia Campbell |
 | Performer | Aaron Clifton Moten |
 | Performer | Jacino Taras Riddick |
 | Performer | Matthew Saldivar |
+| Stanley | Blair Underwood |
 | Stanley Kowalski | Blair Underwood |
+| Stella | Daphne Rubin Vega |
 | Stella Kowalski | Daphne Rubin Vega |
+| Steve | Matthew Saldivar |
+| Young Collector | Aaron Clifton Moten |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Blanche; Stella | Rosa Evangelina Arredondo | Understudy/Swing |
+| Eunice; Mexican Woman/Neighbor; Matron | Danielle Lee Greaves | Understudy/Swing |
+| Stanley; Mitch; Steve; Pablo Gonzalez; Doctor | Morocco Omari | Understudy/Swing |
+| Young Collector | J. Mallory-McCree | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Steve | Teddy Cañez | Replacement Performer |
 
 ## Music
 
@@ -345,6 +627,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Shannon Cameron |
+| Associate Director | Jade King Carroll |
+| Choreographer | Camille A Brown |
+| Director | Emily Mann |
+| Fight Director | Rick Sordelet |
+| Vocal Director/Dialect Coach | Beth McGuire |
 | choreographer | Camille Brown |
 | director | Emily Mann |
 
@@ -352,6 +640,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Sarah Cubbage |
+| Associate Costume Designer | Sara Jean Tosetti |
+| Associate Lighting Designer | Jonathan Spencer |
+| Associate Scenic Designer | Nick Francone |
+| Associate Sound Designer | Danny Erdberg, Leon Rothenberg |
+| Costume Design | Paul Tazewell |
+| Hair and Wig Design | Charles G LaPointe |
+| Lighting Design | Edward Pierce |
+| Sound Design | Mark Bennett |
 | costumes designer | Paul Tazewell |
 | lighting designer | Edward Pierce |
 | set designer | Eugene Lee |
@@ -361,12 +658,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | AKA |
+| Associate Producer | Antony Detre, Consortium Ventures, Daryl Roth, Ellen Krass, George Williams, Jacquie Lee, Jessica Isaacs, Keisha &amp; Troy Dixon, Linden Rhoads, Paulette Martin-Carter, Randolph Sturrup, Renee Hunter, Socrates Marquez, Stephen G. Johnson, Stephen Valentine, Walter White, William Nettles |
+| Casting | Telsey + Company, William Cantler |
+| Company Manager | Bruce Kagel |
+| General Manager | Roy Gabay |
+| General Press Representative | Springer Associates PR |
+| Group Sales and Marketing | Donna Walker-Kuhne, Walker International Communications Group |
+| Press Representative | Gary Springer, Joe Trentacosta |
+| Producer | Alia Jones-Harvey, Anthony Lacavera, BET Networks, Bonnie Comley, Dancap Productions, Inc., Henry G. Jarecki, Linda Davila, Patricia &amp; Thomas Bransford, Simon Says Entertainment, Stephen C. Byrd, Stewart F Lane |
 | associate producer | George Williams |
 | producer | BET Networks |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Hilary Austin |
+| House Props | Laura Koch |
+| Production Stage Manager | Lloyd Davis, Jr. |
 
 ## Orchestra
 
@@ -376,6 +686,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Terence Blanchard |
+| Playwright | Tennessee Williams |
+| Presented by Special Arrangement with | The University of the South, Sewanee, Tennessee |
+| Produced in Association with | Theatre Venture Inc. |
+| Production Photographer | Ken Howard |
+| Production Supervision | Jake Bell |
+| Set Design | Eugene Lee |
 | playwright | Tennessee Williams |
 
 ## Box Office
@@ -422,13 +739,9 @@ Later, Stanley repeats gossip to Stella from a seedy salesman with contacts in L
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

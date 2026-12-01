@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-04-04"
-  closing: null
+  closing: "1934-04-30"
 counts:
   previews: null
   performances: 5
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1934-04-04"
-      end: null
+      end: "1934-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -108,8 +108,18 @@ people:
       role: "director (staging)"
       name: "Robert Ober"
       person_id: "94618"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Ober"
+      person_id: "94618"
   producers:
     - role: "producer"
+      name: "Henry R Stern"
+      person_id: "46335"
+    - role: "Producer"
+      name: "James Montgomery"
+      person_id: "51930"
+    - role: "Producer"
       name: "Henry R Stern"
       person_id: "46335"
   crew: []
@@ -148,7 +158,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +187,13 @@ sources:
 | --- | --- |
 | Opened | 1934-04-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-04-30 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -210,6 +220,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +232,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Ober |
 | director (staging) | Robert Ober |
 
 ## Design
@@ -228,6 +243,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Henry R Stern, James Montgomery |
 | producer | Henry R Stern |
 
 ## Stage Crew
@@ -240,7 +256,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | John C Brownell |
 
 ## Box Office
 
@@ -260,7 +278,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

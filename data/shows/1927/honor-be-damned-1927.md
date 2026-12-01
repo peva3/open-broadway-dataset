@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-01-26"
-  closing: null
+  closing: "1927-03-01"
 counts:
   previews: null
   performances: 45
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1927-01-26"
-      end: null
+      end: "1927-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -115,8 +115,18 @@ people:
       role: "director (staging)"
       name: "Willard Mack"
       person_id: "110109"
+    - department: "direction"
+      role: "Staging"
+      name: "Willard Mack"
+      person_id: "110109"
   producers:
     - role: "producer (by arrangement with)"
+      name: "David Belasco"
+      person_id: "21533"
+    - role: "Producer"
+      name: "Willard Mack"
+      person_id: "110109"
+    - role: "Arranging Producer"
       name: "David Belasco"
       person_id: "21533"
   crew: []
@@ -155,7 +165,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -185,12 +194,13 @@ sources:
 | --- | --- |
 | Opened | 1927-01-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-03-01 |
 | Performances | 45 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -218,6 +228,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -226,6 +240,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Willard Mack |
 | director (staging) | Willard Mack |
 
 ## Design
@@ -236,6 +251,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Arranging Producer | David Belasco |
+| Producer | Willard Mack |
 | producer (by arrangement with) | David Belasco |
 
 ## Stage Crew
@@ -268,7 +285,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-04-19"
   opening: "1993-05-03"
   closing: "1995-07-01"
 counts:
@@ -185,7 +185,201 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Spider Woman / Aurora"
+      performer: "Chita Rivera"
+      person_id: "17643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maria Conchita Alonso"
+      person_id: "pbp-mariaconchitaalonso"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carol Lawrence"
+      person_id: "14759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vanessa Williams"
+      person_id: "106718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Howard McGillin"
+      person_id: "47485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Juan Chioran"
+      person_id: "pbp-juanchioran"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff Hyslop"
+      person_id: "pbp-jeffhyslop"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brian Stokes Mitchell"
+      person_id: "12956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mimi Turque"
+      person_id: "80197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner Fuentes"
+      performer: "Gary Schwartz"
+      person_id: "37762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vincent D'Elia"
+      person_id: "pbp-vincentdelia"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabriel; Prisoner"
+      performer: "Jerry Christakos"
+      person_id: "54902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amnesty International Observer; Prisoner Emilio"
+      performer: "Joshua Finkel"
+      person_id: "60352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Escaping Prisoner; Partial Swing"
+      performer: "Colton Green"
+      person_id: "19389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aurora's Man; Prisoner"
+      performer: "Keith McDaniel"
+      person_id: "63001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aurora's Man; Prisoner"
+      performer: "Robert Montano"
+      person_id: "94561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aurora's Man; Prisoner"
+      performer: "Dan O'Grady"
+      person_id: "20717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner; Window Dresser at Montoya's"
+      performer: "Aurelio Padron"
+      person_id: "7764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aurora's Man; Prisoner"
+      performer: "Raymond Rodriguez"
+      person_id: "91789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner; Religious Fanatic"
+      performer: "John Norman Thomas"
+      person_id: "58244"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Molina's Mother"
+      performer: "Lorraine Foreman"
+      person_id: "68726"
+      covers: null
+      start: null
+      end: null
+    - character: "Marta; Spider Woman / Aurora"
+      performer: "Dorothy Stanley"
+      person_id: "25408"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Gregory Mitchell"
+      person_id: "41993"
+      covers: null
+      start: null
+      end: null
+    - character: "Molina"
+      performer: "Joshua Finkel"
+      person_id: "60352"
+      covers: null
+      start: null
+      end: null
+    - character: "Valentin"
+      performer: "Philip Hernández"
+      person_id: "89744"
+      covers: null
+      start: null
+      end: null
+    - character: "Warden"
+      performer: "Michael McCormick"
+      person_id: "78958"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabriel"
+      performer: "Dan O'Grady"
+      person_id: "20717"
+      covers: null
+      start: null
+      end: null
+    - character: "Amnesty International Observer; Esteban; Valentin"
+      performer: "Gary Schwartz"
+      person_id: "37762"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcos"
+      performer: "John Norman Thomas"
+      person_id: "58244"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -209,6 +403,42 @@ people:
       role: "conductor"
       name: "Ted Sperling"
       person_id: "103286"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gregory J Dlugos"
+      person_id: "41981"
+    - department: "music"
+      role: "Conductor"
+      name: "Jeffrey Huard"
+      person_id: "54308"
+    - department: "music"
+      role: "Conductor"
+      name: "Gregory J Dlugos"
+      person_id: "41981"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Gregory J Dlugos"
+      person_id: "41981"
+    - department: "music"
+      role: "Conductor"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Jeffrey Saver"
+      person_id: "54344"
+    - department: "music"
+      role: "Dance Music"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Jeffrey Huard"
+      person_id: "54308"
     - department: "direction"
       role: "technical director"
       name: "Don Finlayson"
@@ -233,6 +463,38 @@ people:
       role: "choreographer"
       name: "Vincent Paterson"
       person_id: "107457"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Livent Resident Director"
+      name: "Anne Allan"
+      person_id: "pbp-anneallan"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Vincent Paterson"
+      person_id: "107457"
+    - department: "direction"
+      role: "Additional Choreography"
+      name: "Rob Marshall"
+      person_id: "93609"
+    - department: "direction"
+      role: "Assistant Choreographer for Mr. Paterson"
+      name: "Kim Blank"
+      person_id: "63782"
+    - department: "direction"
+      role: "Assistant Choreographer for Mr. Marshall"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Don Finlayson"
+      person_id: "23960"
+    - department: "direction"
+      role: "Livent Casting Director"
+      name: "Beth Russell"
+      person_id: "10340"
     - department: "design"
       role: "assistant sound designer"
       name: "Chris Jordan"
@@ -277,10 +539,61 @@ people:
       role: "assistant costume designer"
       name: "Robert Jackson"
       person_id: "94297"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jerome Sirlin"
+      person_id: "54844"
+    - department: "design"
+      role: "Projection Design"
+      name: "Jerome Sirlin"
+      person_id: "54844"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Martin Levan"
+      person_id: "75302"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Domingo A Rodriguez"
+      person_id: "23864"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Peter West"
+      person_id: "89473"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Craig Clipper"
+      person_id: "19962"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Robert Jackson"
+      person_id: "94297"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Joseph Saint"
+      person_id: "59990"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Chris Jordan"
+      person_id: "17722"
+    - department: "design"
+      role: "Ms. Williams' Makeup Designer and Artist"
+      name: "Kate Best"
+      person_id: "61989"
   producers:
     - role: "producer"
       name: "Inc. Livent"
       person_id: "68120"
+    - role: "Producer"
+      name: "Livent, Inc."
+      person_id: "pbp-liventinc"
   crew:
     - role: "production stage manager"
       name: "Beverley Randolph"
@@ -291,6 +604,24 @@ people:
     - role: "stage manager"
       name: "Michael Pule"
       person_id: "79082"
+    - role: "Production Stage Manager"
+      name: "Beverley Randolph"
+      person_id: "10917"
+    - role: "Stage Manager"
+      name: "Clayton Phillips"
+      person_id: "18938"
+    - role: "Production Stage Manager"
+      name: "Bonnie Panson"
+      person_id: "12441"
+    - role: "Stage Manager"
+      name: "Michael Pule"
+      person_id: "79082"
+    - role: "Assistant Stage Manager"
+      name: "Dale Kaufman"
+      person_id: "20525"
+    - role: "Assistant Stage Manager"
+      name: "Bonnie Metzgar"
+      person_id: "12436"
   orchestra:
     - instrument: "viola ii"
       performer: "Ann Barak"
@@ -344,7 +675,119 @@ people:
       performer: "Susan Panny"
       person_id: "102156"
       chair: null
-  replacements: []
+    - instrument: "Keyboard II"
+      performer: "Gregory J Dlugos"
+      person_id: "41981"
+      chair: null
+    - instrument: "Viola I"
+      performer: "Susan Follari"
+      person_id: "102086"
+      chair: null
+    - instrument: "1st Trumpet"
+      performer: "Jeffrey Kievit"
+      person_id: "54311"
+      chair: null
+    - instrument: "2nd Trumpet"
+      performer: "Larry Lunetta"
+      person_id: "64746"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Babich"
+      person_id: "56820"
+      chair: null
+    - instrument: "Cello"
+      performer: "Caryl Paisner"
+      person_id: "15221"
+      chair: null
+    - instrument: "Drums"
+      performer: "John Redsecker"
+      person_id: "58415"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kate Dennis"
+      person_id: "pbp-katedennis"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Susan Panny"
+      person_id: "102156"
+      chair: null
+    - instrument: "Keyboard I"
+      performer: "Jeffrey Saver"
+      person_id: "54344"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Mark Sherman"
+      person_id: "74800"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Porter Poindexter"
+      person_id: "90350"
+      chair: null
+    - instrument: "Viola II"
+      performer: "Ann Barak"
+      person_id: "5191"
+      chair: null
+    - instrument: "Viola III"
+      performer: "Maxine Roach"
+      person_id: "77505"
+      chair: null
+    - instrument: "Viola IV"
+      performer: "Katherine Sinsabaugh"
+      person_id: "62385"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Colton Green"
+      person_id: "19389"
+      character: "Amnesty International Observer"
+    - role: "Replacement Performer"
+      name: "Bob Stillman"
+      person_id: "12160"
+      character: "Amnesty International Observer; Prisoner Emilio; Molina"
+    - role: "Replacement Performer"
+      name: "Gregory Mitchell"
+      person_id: "41993"
+      character: "Aurora's Man; Prisoner"
+    - role: "Replacement Performer"
+      name: "Vincent D'Elia"
+      person_id: "pbp-vincentdelia"
+      character: "Esteban"
+    - role: "Replacement Performer"
+      name: "Stephanie Pope"
+      person_id: "101163"
+      character: "Marta; Spider Woman / Aurora"
+    - role: "Replacement Performer"
+      name: "Nancy Hess"
+      person_id: "83500"
+      character: "Marta; Spider Woman / Aurora"
+    - role: "Replacement Performer"
+      name: "Barbara Andres"
+      person_id: "8110"
+      character: "Molina's Mother"
+    - role: "Replacement Performer"
+      name: "David Marques"
+      person_id: "22039"
+      character: "Partial Swing"
+    - role: "Replacement Performer"
+      name: "Darius de Haas"
+      person_id: "21281"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "John Aller"
+      person_id: "56764"
+      character: "Prisoner"
+    - role: "Replacement Performer"
+      name: "Mark Bove"
+      person_id: "74589"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Raymond Rodriguez"
+      person_id: "91789"
+      character: "Tortured Prisoner"
+    - role: "Replacement Performer"
+      name: "Robert Montano"
+      person_id: "94561"
+      character: "Window Dresser at Montoya's"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1993-04-25"
@@ -1063,11 +1506,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1105,7 +1546,8 @@ A film adaptation starring and co-executive produced by Jennifer Lopez and writt
 | Field | Value |
 | --- | --- |
 | Opened | 1993-05-03 |
-| Previewed from | — |
+| Previewed from | 1993-04-19 |
+| Previews | unknown |
 | Closed | 1995-07-01 |
 | Performances | 904 |
 | Intermissions | 1 |
@@ -1121,14 +1563,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Amnesty International Observer; Prisoner Emilio | Joshua Finkel |
 | Aurora's Man | Raymond Rodriguez |
 | Aurora's Man | Robert Montano |
+| Aurora's Man; Prisoner | Dan O'Grady |
+| Aurora's Man; Prisoner | Keith McDaniel |
+| Aurora's Man; Prisoner | Raymond Rodriguez |
+| Aurora's Man; Prisoner | Robert Montano |
 | Ensemble/Other Roles | Colton Green |
 | Ensemble/Other Roles | Gary Schwartz |
 | Ensemble/Other Roles | Joshua Finkel |
 | Ensemble/Other Roles | Aurelio Padron |
+| Escaping Prisoner; Partial Swing | Colton Green |
 | Esteban | Philip Hernández |
 | Gabriel | Jerry Christakos |
+| Gabriel; Prisoner | Jerry Christakos |
 | Marcos | Michael McCormick |
 | Marta | Kirsti Carnahan |
 | Molina | Brent Carver |
@@ -1139,8 +1588,21 @@ No pre-Broadway engagement recorded.
 | Prisoner | Dan O'Grady |
 | Prisoner | John Norman Thomas |
 | Prisoner | Keith McDaniel |
+| Prisoner Fuentes | Gary Schwartz |
+| Prisoner; Religious Fanatic | John Norman Thomas |
+| Prisoner; Window Dresser at Montoya's | Aurelio Padron |
+| Spider Woman / Aurora | Chita Rivera |
 | Spider Woman / Aurora | Dorothy Stanley |
 | Spider Woman/Aurora | Chita Rivera |
+| Unnamed role | Vanessa Williams |
+| Unnamed role | Brian Stokes Mitchell |
+| Unnamed role | Carol Lawrence |
+| Unnamed role | Howard McGillin |
+| Unnamed role | Mimi Turque |
+| Unnamed role | Jeff Hyslop |
+| Unnamed role | Juan Chioran |
+| Unnamed role | Maria Conchita Alonso |
+| Unnamed role | Vincent D'Elia |
 | Valentin | Anthony Crivello |
 | Warden | Herndon Lackey |
 
@@ -1148,12 +1610,46 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amnesty International Observer; Esteban; Valentin | Gary Schwartz | Understudy/Swing |
+| Gabriel | Dan O'Grady | Understudy/Swing |
+| Marcos | John Norman Thomas | Understudy/Swing |
+| Marta; Spider Woman / Aurora | Dorothy Stanley | Understudy/Swing |
+| Molina | Joshua Finkel | Understudy/Swing |
+| Molina's Mother | Lorraine Foreman | Understudy/Swing |
+| Swing | Gregory Mitchell | Understudy/Swing |
+| Valentin | Philip Hernández | Understudy/Swing |
+| Warden | Michael McCormick | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amnesty International Observer | Colton Green | Replacement Performer |
+| Amnesty International Observer; Prisoner Emilio; Molina | Bob Stillman | Replacement Performer |
+| Aurora's Man; Prisoner | Gregory Mitchell | Replacement Performer |
+| Esteban | Vincent D'Elia | Replacement Performer |
+| Marta; Spider Woman / Aurora | Stephanie Pope | Replacement Performer |
+| Marta; Spider Woman / Aurora | Nancy Hess | Replacement Performer |
+| Molina's Mother | Barbara Andres | Replacement Performer |
+| Partial Swing | David Marques | Replacement Performer |
+| Performer | Darius de Haas | Replacement Performer |
+| Prisoner | John Aller | Replacement Performer |
+| Swing | Mark Bove | Replacement Performer |
+| Tortured Prisoner | Raymond Rodriguez | Replacement Performer |
+| Window Dresser at Montoya's | Robert Montano | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Gregory J Dlugos, Jeffrey Saver |
+| Conductor | Gregory J Dlugos, Jeffrey Huard, Ted Sperling |
+| Dance Music | David Krane |
+| Music Orchestrator | Michael Gibson |
+| Musical Director | Gregory J Dlugos |
+| Musical Supervisor | Jeffrey Huard |
 | composer | John Kander |
 | conductor | Ted Sperling |
 | dance music arranger | David Krane |
@@ -1164,6 +1660,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Choreography | Rob Marshall |
+| Assistant Choreographer for Mr. Marshall | Kathleen Marshall |
+| Assistant Choreographer for Mr. Paterson | Kim Blank |
+| Choreographer | Vincent Paterson |
+| Director | Harold Prince |
+| Livent Casting Director | Beth Russell |
+| Livent Resident Director | Anne Allan |
+| Technical Director | Don Finlayson |
 | assistant choreographer (for mr. marshall) | Kathleen Marshall |
 | assistant choreographer (for mr. paterson) | Kim Blank |
 | choreographer | Vincent Paterson |
@@ -1175,6 +1679,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Robert Jackson |
+| Assistant Lighting Design | Joseph Saint |
+| Assistant Scenic Design | Craig Clipper |
+| Assistant Sound Design | Chris Jordan |
+| Associate Costume Design | Domingo A Rodriguez |
+| Associate Lighting Design | Peter West |
+| Costume Design | Florence Klotz |
+| Lighting Design | Howell Binkley |
+| Ms. Williams' Makeup Designer and Artist | Kate Best |
+| Projection Design | Jerome Sirlin |
+| Scenic Design | Jerome Sirlin |
+| Sound Design | Martin Levan |
 | assistant costume designer | Robert Jackson |
 | assistant lighting designer | Joseph Saint |
 | assistant scenic designer | Craig Clipper |
@@ -1191,6 +1707,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Johnson Liff Associates |
+| Company Manager | Alan R Markinson, Jim Brandeberry |
+| General Manager | Frank Scardino |
+| General Press Representative (Canada) | Norman Zaiger |
+| General Press Representative (US) | Mary Bryant |
+| Press Associate | Wayne Wolfe |
+| Producer | Livent, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff  Zerman |
 | company manager | Alan R Markinson |
@@ -1202,6 +1726,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bonnie Metzgar, Dale Kaufman |
+| Production Stage Manager | Beverley Randolph, Bonnie Panson |
+| Stage Manager | Clayton Phillips, Michael Pule |
 | assistant stage manager | Bonnie Metzgar |
 | production stage manager | Beverley Randolph |
 | stage manager | Michael Pule |
@@ -1210,8 +1737,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 1st Trumpet | Jeffrey Kievit |
 | 1st trumpet | Jeffrey Kievit |
+| 2nd Trumpet | Larry Lunetta |
 | 2nd trumpet | Larry Lunetta |
+| Bass | John Babich |
+| Cello | Caryl Paisner |
+| Drums | John Redsecker |
+| French Horn | Kate Dennis, Susan Panny |
+| Keyboard I | Jeffrey Saver |
+| Keyboard II | Gregory J Dlugos |
+| Percussion | Mark Sherman |
+| Trombone | Porter Poindexter |
+| Viola I | Susan Follari |
+| Viola II | Ann Barak |
+| Viola III | Maxine Roach |
+| Viola IV | Katherine Sinsabaugh |
 | bass | John Babich |
 | cello | Caryl Paisner |
 | drums | John Redsecker |
@@ -1228,6 +1769,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Nancy Hess |
+| Assistant to Mr. Prince | Ruth Mitchell |
+| Based on the novel | Manuel Puig |
+| Book | Terrence McNally |
+| Concert Mistress | Susan Follari |
+| Dance Captain | Dan O'Grady, Keith McDaniel |
+| Electronic Music Consultant | Andrew Barrett |
+| Flying Effects | Flying by Foy |
+| Lyrics | Fred Ebb |
+| Music | John Kander |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
+| Musical Coordinator | John Monaco |
+| Photographer | Martha Swope |
+| Reed I | Alva Hunt |
+| Reed II | Mort Silver |
+| Reed III | Rick Heckman |
+| Reed IV | Ken Berger |
+| Rehearsal Pianist | Jason Robert Brown |
+| Technical Supervisor | Christopher C Smith |
 | assistant dance captain | Nancy Hess |
 | assistant to mr. prince | Ruth Mitchell |
 | bookwriter | Terrence McNally |
@@ -1297,12 +1857,9 @@ Molina is allowed a short telephone conversation with his mother, and he announc
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

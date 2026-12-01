@@ -66,14 +66,28 @@ def render_show(
     awards = awards or []
     theatre = theatres.get(show.theatre_id)
     broadway, pre_broadway = _venues(show, theatre)
-    cast, understudies, other = _split_credits(show)
-    flags = _flags(show, theatre, broadway, cast, other, box_office, wiki)
-    gaps = _gaps(show, theatre, broadway, cast, other, box_office, wiki, awards)
+    cast, understudies, replacements, other = _split_credits(show)
+    flags = _flags(show, theatre, broadway, cast, understudies, other, box_office, wiki)
+    gaps = _gaps(show, theatre, broadway, cast, understudies, other, box_office, wiki, awards)
     lines: list[str] = []
 
     lines.extend(
-        _front_matter(show, theatre, broadway, pre_broadway, cast, understudies, other,
-                      flags, gaps, wiki, box_office, people, awards)
+        _front_matter(
+            show,
+            theatre,
+            broadway,
+            pre_broadway,
+            cast,
+            understudies,
+            replacements,
+            other,
+            flags,
+            gaps,
+            wiki,
+            box_office,
+            people,
+            awards,
+        )
     )
     lines.append(f"# {show.title}")
     lines.append("")
@@ -87,6 +101,7 @@ def render_show(
     lines.extend(_pre_broadway_section(show, pre_broadway))
     lines.extend(_cast_table(cast, people))
     lines.extend(_understudy_table(understudies, people))
+    lines.extend(_replacement_table(replacements, people))
     for key in _DEPARTMENT_ORDER:
         lines.extend(_credit_table(key, other.get(key, []), people))
     lines.extend(_box_office_section(box_office))
@@ -131,19 +146,27 @@ def _venues(
 
 def _split_credits(
     show: Show,
-) -> tuple[list[tuple[str, str, str]], list[tuple[str, str, str]], dict[str, list[tuple[str, str]]]]:
+) -> tuple[
+        list[tuple[str, str, str]],
+        list[tuple[str, str, str]],
+        list[tuple[str, str, str]],
+        dict[str, list[tuple[str, str]]],
+    ]:
     cast: list[tuple[str, str, str]] = []
     understudies: list[tuple[str, str, str]] = []
+    replacements: list[tuple[str, str, str]] = []
     other: dict[str, list[tuple[str, str]]] = {}
     for credit in show.credits:
         bucket = department(credit.role)
-        if bucket == "cast":
+        if credit.role.lower().startswith("replacement"):
+            replacements.append((credit.character or "Unnamed role", credit.person_id, credit.role))
+        elif bucket == "cast":
             cast.append((credit.character or "Unnamed role", credit.person_id, credit.role))
         elif bucket == "understudies":
             understudies.append((credit.character or credit.role, credit.person_id, credit.role))
         else:
             other.setdefault(bucket, []).append((credit.role, credit.person_id))
-    return cast, understudies, other
+    return cast, understudies, replacements, other
 
 
 def _public_id(show_id: str) -> str:
@@ -158,6 +181,7 @@ def _front_matter(
     pre_broadway: list[VenueRun],
     cast: list[tuple[str, str, str]],
     understudies: list[tuple[str, str, str]],
+    replacements: list[tuple[str, str, str]],
     other: dict[str, list[tuple[str, str]]],
     flags: list[str],
     gaps: list[str],
@@ -182,7 +206,7 @@ def _front_matter(
             "closing": _iso(show.closing_date),
         },
         "counts": {
-            "previews": None,
+            "previews": show.previews,
             "performances": show.performances,
             "intermissions": show.intermissions,
         },
@@ -233,7 +257,15 @@ def _front_matter(
                 }
                 for role, person_id in other.get("orchestra", [])
             ],
-            "replacements": [],
+            "replacements": [
+                {
+                    "role": role,
+                    "name": _name(people, person_id),
+                    "person_id": person_id,
+                    "character": character,
+                }
+                for character, person_id, role in sorted(replacements)
+            ],
         },
         "box_office": _box_office(box_office),
         "wikipedia": {
@@ -410,6 +442,7 @@ def _run_section(
     rows = [
         ("Opened", _iso(show.opening_date) or "unknown"),
         ("Previewed from", _iso(show.preview_date) or "—"),
+        ("Previews", _thousands(show.previews)),
         ("Closed", _iso(show.closing_date) or "open-ended"),
         ("Performances", _thousands(show.performances)),
         ("Intermissions", str(show.intermissions) if show.intermissions is not None else "unknown"),
@@ -458,6 +491,20 @@ def _cast_table(cast: list[tuple[str, str, str]], people: dict[str, Person]) -> 
         lines.append(f"| {_cell(character)} | {_cell(_name(people, person_id))} |")
     lines.append("")
     lines.append("Roles are alphabetical; the source does not preserve billing order.")
+    lines.append("")
+    return lines
+
+
+def _replacement_table(
+    replacements: list[tuple[str, str, str]], people: dict[str, Person]
+) -> list[str]:
+    lines = ["## Cast Replacements", ""]
+    if not replacements:
+        lines.extend(["No cast replacements recorded.", ""])
+        return lines
+    lines.extend(["| Character | Performer | Credit |", "| --- | --- | --- |"])
+    for character, person_id, role in sorted(replacements):
+        lines.append(f"| {character} | {_name(people, person_id)} | {role} |")
     lines.append("")
     return lines
 
@@ -638,6 +685,7 @@ def _flags(
     theatre: Theatre | None,
     broadway: list[VenueRun],
     cast: list[tuple[str, str, str]],
+    understudies: list[tuple[str, str, str]],
     other: dict[str, list[tuple[str, str]]],
     box_office: BoxOffice | None,
     wiki: WikiMatch | None,
@@ -657,7 +705,7 @@ def _flags(
         flags.append("no-cast")
     if not show.credits:
         flags.append("no-credits")
-    if not other.get("understudies"):
+    if not understudies:
         flags.append("no-understudies")
     if not box_office:
         flags.append("no-box-office")
@@ -675,6 +723,7 @@ def _gaps(
     theatre: Theatre | None,
     broadway: list[VenueRun],
     cast: list[tuple[str, str, str]],
+    understudies: list[tuple[str, str, str]],
     other: dict[str, list[tuple[str, str]]],
     box_office: BoxOffice | None,
     wiki: WikiMatch | None,
@@ -687,13 +736,15 @@ def _gaps(
         gaps.append("No closing date recorded.")
     if show.preview_date is None:
         gaps.append("No preview start recorded; the preview count is also unknown.")
+    elif show.previews is None:
+        gaps.append("Preview start is known but the number of previews is not recorded.")
     if show.performances is None:
         gaps.append("No performance count recorded.")
     if not broadway:
         gaps.append("No verified New York theatre recorded.")
     if not cast:
         gaps.append("No cast credits recorded.")
-    if not other.get("understudies"):
+    if not understudies:
         gaps.append("No understudies, standbys or swings recorded.")
     if not other.get("orchestra"):
         gaps.append("No orchestra players or instruments recorded.")

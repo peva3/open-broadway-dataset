@@ -163,6 +163,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Captain"
+      performer: "Len D Hollister"
+      person_id: "65921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Sheriff"
+      performer: "Edward J McNamara"
+      person_id: "28006"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,12 +185,23 @@ people:
       role: "director (staging)"
       name: "Sam Forrest"
       person_id: "98082"
+    - department: "direction"
+      role: "Staging"
+      name: "Sam Forrest"
+      person_id: "98082"
     - department: "design"
       role: "scenic designer"
       name: "Oden Waller"
       person_id: "85665"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oden Waller"
+      person_id: "85665"
   producers:
     - role: "producer"
+      name: "George M Cohan"
+      person_id: "39064"
+    - role: "Producer"
       name: "George M Cohan"
       person_id: "39064"
   crew: []
@@ -244,6 +269,7 @@ sources:
 | --- | --- |
 | Opened | 1940-05-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-05-18 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -269,12 +295,14 @@ No pre-Broadway engagement recorded.
 | His Son-in-law | John Morny |
 | His Wife | Marie Louise Dana |
 | The Banker | Florenz Ames |
+| The Captain | Len D Hollister |
 | The Captain | Len Hollister |
 | The Coachman | Henry Sherwood |
 | The Cop | George W Smith |
 | The Doctor | John Cherry |
 | The Govenor | McKay Morris |
 | The Italian | Joe Verdi |
+| The Sheriff | Edward J McNamara |
 | The Sheriff | Edward McNamara |
 | The Tavern Keeper | E J Blunkall |
 | The Vagabond | George M Cohan |
@@ -285,6 +313,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -293,18 +325,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sam Forrest |
 | director (staging) | Sam Forrest |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Oden Waller |
 | scenic designer | Oden Waller |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | George M Cohan |
 | producer | George M Cohan |
 
 ## Stage Crew
@@ -319,6 +354,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George M Cohan |
 | playwright | George M Cohan |
 
 ## Box Office

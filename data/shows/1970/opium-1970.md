@@ -45,6 +45,10 @@ people:
       role: "director"
       name: "Ronald Graham"
       person_id: "95760"
+    - department: "direction"
+      role: "Director"
+      name: "Ronald Graham"
+      person_id: "95760"
     - department: "design"
       role: "lighting designer"
       name: "Lloyd Burlingame"
@@ -57,6 +61,18 @@ people:
       role: "scenic designer"
       name: "Roger Cheveley"
       person_id: "95365"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Roger Cheveley"
+      person_id: "95365"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mr. Fish"
+      person_id: "pbp-mrfish"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. Marc Princi"
@@ -64,8 +80,17 @@ people:
     - role: "producer"
       name: "Norman Kean"
       person_id: "85425"
+    - role: "Producer"
+      name: "Preston Fischer"
+      person_id: "90385"
+    - role: "Producer"
+      name: "Norman Kean"
+      person_id: "85425"
   crew:
     - role: "production stage manager"
+      name: "R Derek Swire"
+      person_id: "90648"
+    - role: "Production Stage Manager"
       name: "R Derek Swire"
       person_id: "90648"
   orchestra: []
@@ -131,6 +156,7 @@ sources:
 | --- | --- |
 | Opened | 1970-10-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1970-10-10 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -154,6 +180,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -162,12 +192,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ronald Graham |
 | director | Ronald Graham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mr. Fish |
+| Lighting Design | Lloyd Burlingame |
+| Scenic Design | Roger Cheveley |
 | costume designer | Fish |
 | lighting designer | Lloyd Burlingame |
 | scenic designer | Roger Cheveley |
@@ -176,6 +210,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Marilynn LeVine |
+| Producer | Norman Kean, Preston Fischer |
 | press representative | Harvey B Sabinson |
 | producer | Norman Kean |
 | producer (by arrangement with) | Ltd. Marc Princi |
@@ -184,6 +220,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | R Derek Swire |
 | production stage manager | R Derek Swire |
 
 ## Orchestra
@@ -194,6 +231,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Ronald Graham |
+| From Opium - Journal of a Cure | Jean Cocteau |
+| Produced arrangement with | Marc Princi, Ltd. |
+| Writer | Roc Brynner |
 | playwright | Roc Brynner |
 
 ## Box Office

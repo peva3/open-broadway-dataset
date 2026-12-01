@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-09-28"
   opening: "1976-10-09"
   closing: "1977-02-13"
 counts:
@@ -156,7 +156,55 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Jamie Lockhart"
+      performer: "George Deloy"
+      person_id: "38595"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Harp; Gerry G. Summers; K. K. Pone; Kyle Nunnery; Norman Ogelsby"
+      performer: "Gary Epp"
+      person_id: "37693"
+      covers: null
+      start: null
+      end: null
+    - character: "Clemment Musgrove"
+      performer: "B J Hardin"
+      person_id: "7931"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosamund"
+      performer: "Mary Gordon Murray"
+      person_id: "75813"
+      covers: null
+      start: null
+      end: null
+    - character: "Salome"
+      performer: "Carolyn McCurry"
+      person_id: "15044"
+      covers: null
+      start: null
+      end: null
+    - character: "A Raven; Airie; Goat's Mother; Queenie Brenner"
+      performer: "Melinda Tanner"
+      person_id: "78084"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Harp"
+      performer: "Ernie Sabella"
+      person_id: "31652"
+      covers: null
+      start: null
+      end: null
+    - character: "Goat"
+      performer: "Tom Westerman"
+      person_id: "105672"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -180,6 +228,14 @@ people:
       role: "director"
       name: "Gerald Freedman"
       person_id: "39870"
+    - department: "direction"
+      role: "Director"
+      name: "Gerald Freedman"
+      person_id: "39870"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
     - department: "design"
       role: "lighting designer"
       name: "David F Segal"
@@ -192,11 +248,35 @@ people:
       role: "costume designer"
       name: "Jeanne Button"
       person_id: "53941"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jeanne Button"
+      person_id: "53941"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David F Segal"
+      person_id: "21718"
   producers:
     - role: "producer"
       name: "Michael B Kapon"
       person_id: "78432"
     - role: "associate producer"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+    - role: "Producer"
+      name: "John Houseman"
+      person_id: "57753"
+    - role: "Producer"
+      name: "Margot Harley"
+      person_id: "72877"
+    - role: "Producer"
+      name: "Michael B Kapon"
+      person_id: "78432"
+    - role: "Producer"
       name: "Porter Van Zandt"
       person_id: "90351"
   crew:
@@ -206,6 +286,12 @@ people:
     - role: "production stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
+    - role: "Production Stage Manager"
+      name: "Mary Porter Hall"
+      person_id: "76188"
+    - role: "Stage Manager"
+      name: "Bethe Ward"
+      person_id: "10365"
   orchestra:
     - instrument: "fiddle and mandolin"
       performer: "Alan Kaufman"
@@ -226,6 +312,26 @@ people:
     - instrument: "banjo"
       performer: "Tony Trischka"
       person_id: "105983"
+      chair: null
+    - instrument: "Acoustic and Electric Bass"
+      performer: "Roger Mason"
+      person_id: "95419"
+      chair: null
+    - instrument: "Banjo"
+      performer: "Tony Trischka"
+      person_id: "105983"
+      chair: null
+    - instrument: "Fiddle and Mandolin"
+      performer: "Alan Kaufman"
+      person_id: "1856"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Steve Mandell"
+      person_id: "101543"
+      chair: null
+    - instrument: "Guitar and Fiddle"
+      performer: "Bob Jones"
+      person_id: "12044"
       chair: null
   replacements: []
 box_office:
@@ -302,11 +408,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -341,7 +445,8 @@ The Robber Bridegroom is a musical with a book and lyrics by Alfred Uhry and mus
 | Field | Value |
 | --- | --- |
 | Opened | 1976-10-09 |
-| Previewed from | — |
+| Previewed from | 1976-09-28 |
+| Previews | unknown |
 | Closed | 1977-02-13 |
 | Performances | 145 |
 | Intermissions | 1 |
@@ -380,7 +485,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Raven; Airie; Goat's Mother; Queenie Brenner | Melinda Tanner | Understudy/Swing |
+| Big Harp; Gerry G. Summers; K. K. Pone; Kyle Nunnery; Norman Ogelsby | Gary Epp | Understudy/Swing |
+| Clemment Musgrove | B J Hardin | Understudy/Swing |
+| Goat | Tom Westerman | Understudy/Swing |
+| Jamie Lockhart | George Deloy | Understudy/Swing |
+| Little Harp | Ernie Sabella | Understudy/Swing |
+| Rosamund | Mary Gordon Murray | Understudy/Swing |
+| Salome | Carolyn McCurry | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -394,6 +512,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Donald Saddler |
+| Director | Gerald Freedman |
 | choreographer | Donald Saddler |
 | director | Gerald Freedman |
 
@@ -401,6 +521,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jeanne Button |
+| Lighting Design | David F Segal |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | Jeanne Button |
 | lighting designer | David F Segal |
 | scenic designer | Douglas W Schmidt |
@@ -409,6 +532,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Casting | Johnson Liff Associates |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | The Merlin Group, Ltd. |
+| Press Representative | Sandra Manley |
+| Producer | John Houseman, Margot Harley, Michael B Kapon, Porter Van Zandt |
 | advertising | Mike Mones |
 | associate producer | Porter Van Zandt |
 | casting | Johnson Liff Associates |
@@ -421,6 +550,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mary Porter Hall |
+| Stage Manager | Bethe Ward |
 | production stage manager | Mary Porter Hall |
 | stage manager | Bethe Ward |
 
@@ -428,6 +559,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Acoustic and Electric Bass | Roger Mason |
+| Banjo | Tony Trischka |
+| Fiddle and Mandolin | Alan Kaufman |
+| Guitar | Steve Mandell |
+| Guitar and Fiddle | Bob Jones |
 | acoustic and electric bass | Roger Mason |
 | banjo | Tony Trischka |
 | fiddle and mandolin | Alan Kaufman |
@@ -438,6 +574,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artwork | David Edward Byrd |
+| Based on the novella | Eudora Welty |
+| Book | Alfred Uhry |
+| Fiddle | Evan Stover |
+| Lyrics | Alfred Uhry |
+| Music | Robert Waldman |
+| Music Arrangements | Robert Waldman |
+| Music Consultant | Seymour Red Press |
+| Originally Staged by the Musical Theatre Lab | St. Clement's Church |
+| Produced by Arrangement with | The Acting Company |
 | fiddle | Evan Stover |
 | music consultant | Seymour Press |
 | source material (based on novella) | Eudora Welty |
@@ -475,13 +621,12 @@ Jamie and Rosamund wake up together and she wishes to him that he …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

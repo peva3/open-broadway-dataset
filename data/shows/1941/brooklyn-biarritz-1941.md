@@ -191,6 +191,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Harry; Ice Cream Vendor"
+      performer: "Arthur Marlowe"
+      person_id: "7171"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,12 +206,26 @@ people:
       role: "director (staging)"
       name: "JB Daniels"
       person_id: "49857"
+    - department: "direction"
+      role: "Director"
+      name: "JB Daniels"
+      person_id: "49857"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "Clarence Taylor"
+      person_id: "18657"
+    - role: "Producer"
+      name: "Marie Louise Elkins"
+      person_id: "73579"
+    - role: "Producer"
       name: "Clarence Taylor"
       person_id: "18657"
   crew: []
@@ -272,6 +293,7 @@ sources:
 | --- | --- |
 | Opened | 1941-02-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-03-01 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -295,6 +317,7 @@ No pre-Broadway engagement recorded.
 | Butch | Angi O Poulos |
 | Elliot Berger | Milton Karol |
 | Fred Andrews | Bertram Thorn |
+| Harry; Ice Cream Vendor | Arthur Marlowe |
 | Herman | Michael Artist |
 | Ice Cream Vendor | Arthur Marlowe |
 | John Floherty | Ralph W Chambers |
@@ -317,6 +340,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -325,18 +352,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | JB Daniels |
 | director (staging) | JB Daniels |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Clarence Taylor, Marie Louise Elkins |
 | producer | Clarence Taylor |
 
 ## Stage Crew
@@ -351,6 +381,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Beatrice Alliot, Howard Newman |
 | playwright | Howard Newman |
 
 ## Box Office

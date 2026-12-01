@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-01-29"
   opening: "1982-02-03"
   closing: "1982-05-23"
 counts:
-  previews: null
+  previews: 6
   performances: 126
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1982-02-03"
       end: "1982-05-23"
@@ -156,12 +156,113 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Cecilia Hart"
+      person_id: "15666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Venice; Montano"
+      performer: "Robert Burr"
+      person_id: "93825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cypriot; Servant to Brabantio"
+      performer: "Randy Kovitz"
+      person_id: "91377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of Cyprus; Officer; Senator"
+      performer: "Harry S Murphy"
+      person_id: "44365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cypriot; Servant to Brabantio"
+      performer: "Ellen Newman"
+      person_id: "29985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of Cyprus; Officer; Senator; Servant to Brabantio"
+      performer: "Robert Ousley"
+      person_id: "94627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of Cyprus; Officer; Servant to Brabantio"
+      performer: "Bern Sundstedt"
+      person_id: "9554"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gratiano; Lodovico"
+      performer: "Kim Bemis"
+      person_id: "63781"
+      covers: null
+      start: null
+      end: null
+    - character: "Iago"
+      performer: "Robert Burr"
+      person_id: "93825"
+      covers: null
+      start: null
+      end: null
+    - character: "Gentleman of Cyprus; Montano"
+      performer: "Randy Kovitz"
+      person_id: "91377"
+      covers: null
+      start: null
+      end: null
+    - character: "Brabantio"
+      performer: "Harry S Murphy"
+      person_id: "44365"
+      covers: null
+      start: null
+      end: null
+    - character: "Desdemona; Emilia"
+      performer: "Ellen Newman"
+      person_id: "29985"
+      covers: null
+      start: null
+      end: null
+    - character: "Duke of Venice; Montano"
+      performer: "Robert Ousley"
+      person_id: "94627"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassio; Herald; Roderigo"
+      performer: "Bern Sundstedt"
+      person_id: "9554"
+      covers: null
+      start: null
+      end: null
+    - character: "Othello"
+      performer: "Mel Winkler"
+      person_id: "78030"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Stanley Silverman"
+      person_id: "100953"
+    - department: "music"
+      role: "Incidental Music"
       name: "Stanley Silverman"
       person_id: "100953"
     - department: "direction"
@@ -172,6 +273,14 @@ people:
       role: "director"
       name: "Peter Coe"
       person_id: "89070"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Coe"
+      person_id: "89070"
+    - department: "direction"
+      role: "Fight Staging"
+      name: "BH Barry"
+      person_id: "7994"
     - department: "design"
       role: "scenic designer"
       name: "David Chapman"
@@ -188,6 +297,22 @@ people:
       role: "costume designer"
       name: "Robert Fletcher"
       person_id: "94108"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Chapman"
+      person_id: "21613"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Hair Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -201,6 +326,12 @@ people:
     - role: "producer (by arrangement with)"
       name: "Don Gregory"
       person_id: "23978"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Original Producer"
+      name: "The American Shakespeare Theatre"
+      person_id: "pbp-theamericanshakespearetheatre"
   crew:
     - role: "stage manager"
       name: "Dianne Trulock"
@@ -211,8 +342,37 @@ people:
     - role: "production stage manager"
       name: "Thomas Kelly"
       person_id: "104583"
+    - role: "Production Stage Manager"
+      name: "Thomas A Kelly"
+      person_id: "104325"
+    - role: "Stage Manager"
+      name: "Dianne Trulock"
+      person_id: "23429"
+    - role: "Assistant Stage Manager"
+      name: "Neil Einleger"
+      person_id: "84118"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ellen Newman"
+      person_id: "29985"
+      character: "Bianca"
+    - role: "Replacement Performer"
+      name: "Randy Kovitz"
+      person_id: "91377"
+      character: "Cassio"
+    - role: "Replacement Performer"
+      name: "Jana Schneider"
+      person_id: "52446"
+      character: "Cypriot; Servant to Brabantio; Bianca"
+    - role: "Replacement Performer"
+      name: "Edwin J McDonough"
+      person_id: "28512"
+      character: "Gentleman of Cyprus; Officer; Senator; Servant to Brabantio; Duke of Venice"
+    - role: "Replacement Performer"
+      name: "Stephen Markle"
+      person_id: "101338"
+      character: "Roderigo"
 box_office:
   source: null
   first_week: null
@@ -272,11 +432,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -301,7 +458,7 @@ sources:
 
 # Othello
 
-*Revival play · opened 03 February 1982 at the Winter Garden Theatre (Broadway), New York*
+*Revival play · opened 03 February 1982 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -313,12 +470,13 @@ Othello has been one of Shakespeare's most popular plays, both among playgoers a
 | Field | Value |
 | --- | --- |
 | Opened | 1982-02-03 |
-| Previewed from | — |
+| Previewed from | 1982-01-29 |
+| Previews | 6 |
 | Closed | 1982-05-23 |
 | Performances | 126 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -334,8 +492,14 @@ No pre-Broadway engagement recorded.
 | Cassio | Kelsey Grammer |
 | Cypriot | Ellen Newman |
 | Cypriot | Randy Kovitz |
+| Cypriot; Servant to Brabantio | Ellen Newman |
+| Cypriot; Servant to Brabantio | Randy Kovitz |
 | Desdemona | Dianne Wiest |
+| Duke of Venice; Montano | Robert Burr |
 | Emilia | Aideen O'Kelly |
+| Gentleman of Cyprus; Officer; Senator | Harry S Murphy |
+| Gentleman of Cyprus; Officer; Senator; Servant to Brabantio | Robert Ousley |
+| Gentleman of Cyprus; Officer; Servant to Brabantio | Bern Sundstedt |
 | Gratiano | Richard Dix |
 | Herald | Kim Bemis |
 | Iago | Christopher Plummer |
@@ -347,23 +511,46 @@ No pre-Broadway engagement recorded.
 | Othello | Mel Winkler |
 | Roderigo | Graeme Campbell |
 | Servant to Brabantio | Robert Ousley |
+| Unnamed role | Cecilia Hart |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brabantio | Harry S Murphy | Understudy/Swing |
+| Cassio; Herald; Roderigo | Bern Sundstedt | Understudy/Swing |
+| Desdemona; Emilia | Ellen Newman | Understudy/Swing |
+| Duke of Venice; Montano | Robert Ousley | Understudy/Swing |
+| Gentleman of Cyprus; Montano | Randy Kovitz | Understudy/Swing |
+| Gratiano; Lodovico | Kim Bemis | Understudy/Swing |
+| Iago | Robert Burr | Understudy/Swing |
+| Othello | Mel Winkler | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bianca | Ellen Newman | Replacement Performer |
+| Cassio | Randy Kovitz | Replacement Performer |
+| Cypriot; Servant to Brabantio; Bianca | Jana Schneider | Replacement Performer |
+| Gentleman of Cyprus; Officer; Senator; Servant to Brabantio; Duke of Venice | Edwin J McDonough | Replacement Performer |
+| Roderigo | Stephen Markle | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Stanley Silverman |
 | composer (incidental music) | Stanley Silverman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Coe |
+| Fight Staging | BH Barry |
 | assistant to the director | Elliott Woodruff |
 | director | Peter Coe |
 
@@ -371,6 +558,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Fletcher |
+| Hair Design | Patrik D Moreton |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | David Chapman |
 | costume designer | Robert Fletcher |
 | hair designer | Patrik D Moreton |
 | lighting designer | Marc B Weiss |
@@ -380,6 +571,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | James A Gerald |
+| General Manager | National Artists Management Company |
+| General Press Representative | Seymour Krawitz |
+| Original Producer | The American Shakespeare Theatre |
+| Press Representative | Patricia Krawitz, Robert Larkin |
+| Producer | Barry &amp; Fran Weissler |
 | advertising | Hy Jacobs |
 | casting | Meg Simon |
 | company manager | James A Gerald |
@@ -394,6 +593,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Neil Einleger |
+| Production Stage Manager | Thomas A Kelly |
+| Stage Manager | Dianne Trulock |
 | assistant stage manager | Neil Einleger |
 | production stage manager | Thomas Kelly |
 | stage manager | Dianne Trulock |
@@ -406,6 +608,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Captain | Randy Kovitz |
+| Photographer | Martha Swope |
+| Produced by Arrangement with | Don Gregory |
+| Produced in Association with | CBS |
+| Production Coordinator | Alecia Parker |
+| Vocal and Interpretive Coach | Brendan Barry |
+| Writer | William Shakespeare |
 | assistant to mr. chapman | John Rabolvsky |
 | assistant to mr. fletcher | John Boyt |
 | assistant to mr. weiss | Carol Rubinstein |
@@ -450,14 +659,12 @@ Enraged and hurt, Othello resolves to kill his wife and tells Iago to kill Cassi
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

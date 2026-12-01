@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-02-06"
   opening: "1998-03-12"
   closing: "1999-06-20"
 counts:
-  previews: null
+  previews: 38
   performances: 533
   intermissions: 1
 runtime_minutes: null
@@ -304,7 +304,133 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Captain Georg von Trapp"
+      performer: "Timothy Landfield"
+      person_id: "105077"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Admiral von Schreiber; Baron Elberfeld; Franz; Herr Zeller; Max Detweiler; Nazi Lieutenant"
+      performer: "Tad Ingram"
+      person_id: "102922"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; A Postulant; Baroness Elberfeld; Maria Rainer; Sister Sophia; Ursula"
+      performer: "Betsi Morrison"
+      person_id: "10373"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; A Postulant; Baroness Elberfeld; Sister Margaretta; Ursula"
+      performer: "Margaret Shafer"
+      person_id: "72654"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria Rainer"
+      performer: "Laura Benanti"
+      person_id: "64856"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Georg von Trapp; Herr Zeller"
+      performer: "Matt Loney"
+      person_id: "76601"
+      covers: null
+      start: null
+      end: null
+    - character: "The Mother Abbess"
+      performer: "Jeanne Lehman"
+      person_id: "54002"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother Abbess; Sister Berthe"
+      performer: "Joan Susswein Barber"
+      person_id: "56034"
+      covers: null
+      start: null
+      end: null
+    - character: "Elsa Schraeder"
+      performer: "Kristie Dale Sanders"
+      person_id: "64149"
+      covers: null
+      start: null
+      end: null
+    - character: "Elsa Schraeder"
+      performer: "Kelly Cae Hogan"
+      person_id: "63075"
+      covers: null
+      start: null
+      end: null
+    - character: "Max Detweiler"
+      performer: "Gannon McHale"
+      person_id: "37572"
+      covers: null
+      start: null
+      end: null
+    - character: "Friedrich von Trapp; Kurt von Trapp"
+      performer: "Lou Taylor Pucci"
+      person_id: "68938"
+      covers: null
+      start: null
+      end: null
+    - character: "Liesl von Trapp"
+      performer: "Siri Howard"
+      person_id: "100357"
+      covers: null
+      start: null
+      end: null
+    - character: "Brigitta von Trapp; Louisa von Trapp"
+      performer: "Nora Blackall"
+      person_id: "85174"
+      covers: null
+      start: null
+      end: null
+    - character: "Gretl von Trapp; Marta von Trapp"
+      performer: "Marissa Gould"
+      person_id: "74278"
+      covers: null
+      start: null
+      end: null
+    - character: "Rolf Gruber"
+      performer: "Ben Sheaffer"
+      person_id: "9296"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Margaretta"
+      performer: "Julie Prosser"
+      person_id: "pbp-julieprosser"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Sophia"
+      performer: "Lynn C Pinto"
+      person_id: "70414"
+      covers: null
+      start: null
+      end: null
+    - character: "Franz"
+      performer: "Reno Roop"
+      person_id: "92251"
+      covers: null
+      start: null
+      end: null
+    - character: "Frau Schmidt"
+      performer: "Martha Hawley"
+      person_id: "75095"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Margaretta"
+      performer: "Anne Allgood"
+      person_id: "5770"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -328,6 +454,38 @@ people:
       role: "composer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Rafter"
+      person_id: "79089"
+    - department: "music"
+      role: "Conductor"
+      name: "Michael Rafter"
+      person_id: "79089"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Steven Tyler"
+      person_id: "101724"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "James Baker"
+      person_id: "51192"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "Original Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Jeanine Tesori"
+      person_id: "53921"
+    - department: "music"
+      role: "Original Choral arrangements"
+      name: "Trude Rittman"
+      person_id: "106238"
     - department: "direction"
       role: "associate choreographer"
       name: "Joe Bowerman"
@@ -348,6 +506,30 @@ people:
       role: "assistant director"
       name: "Terry Berliner"
       person_id: "103518"
+    - department: "direction"
+      role: "Director"
+      name: "Susan H Schulman"
+      person_id: "102102"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Lichtefeld"
+      person_id: "78900"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Joe Bowerman"
+      person_id: "56246"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Terry Berliner"
+      person_id: "103518"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Jay Binder"
+      person_id: "53242"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Melissa Rae Mahon"
+      person_id: "78112"
     - department: "design"
       role: "costume designer"
       name: "Catherine Zuber"
@@ -388,6 +570,50 @@ people:
       role: "associate scenic designer"
       name: "Wade Laboissonniere"
       person_id: "108752"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Heidi Ettinger"
+      person_id: "44926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Judy Gailen"
+      person_id: "pbp-judygailen"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Fabio Toblini"
+      person_id: "33355"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Kai Harada"
+      person_id: "61692"
   producers:
     - role: "associate producer"
       name: "James D Stern"
@@ -398,6 +624,27 @@ people:
     - role: "producer"
       name: "Thomas Viertel"
       person_id: "104792"
+    - role: "Producer"
+      name: "Hallmark Entertainment"
+      person_id: "pbp-hallmarkentertainment"
+    - role: "Producer"
+      name: "Tom Viertel"
+      person_id: "105659"
+    - role: "Producer"
+      name: "Steven Baruch"
+      person_id: "pbp-stevenbaruch"
+    - role: "Producer"
+      name: "Richard Frankel"
+      person_id: "pbp-richardfrankel"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Associate Producer"
+      name: "James D Stern"
+      person_id: "51385"
+    - role: "Associate Producer"
+      name: "PACE Theatrical Group, Inc."
+      person_id: "pbp-pacetheatricalgroupinc"
   crew:
     - role: "stage manager"
       name: "Ira Mont"
@@ -406,6 +653,18 @@ people:
       name: "Peter Fulbright"
       person_id: "89162"
     - role: "assistant stage manager"
+      name: "Thom Widmann"
+      person_id: "104316"
+    - role: "Assistant Stage Manager"
+      name: "Joe Bowerman"
+      person_id: "56246"
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Stage Manager"
+      name: "Ira Mont"
+      person_id: "48368"
+    - role: "Assistant Stage Manager"
       name: "Thom Widmann"
       person_id: "104316"
   orchestra:
@@ -457,7 +716,115 @@ people:
       performer: "Steven Tyler"
       person_id: "101724"
       chair: null
-  replacements: []
+    - instrument: "Keyboard / Accordian"
+      performer: "Steven Tyler"
+      person_id: "101724"
+      chair: null
+    - instrument: "Percussion"
+      performer: "James Baker"
+      person_id: "51192"
+      chair: null
+    - instrument: "Violins"
+      performer: "Elizabeth Lim Dutton"
+      person_id: "29655"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bill Ellison"
+      person_id: "11117"
+      chair: null
+    - instrument: "Bass Trombone / Tuba"
+      performer: "Matthew Ingman"
+      person_id: "76713"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Seiver"
+      person_id: "pbp-sarahseiver"
+      chair: null
+    - instrument: "Cellos"
+      performer: "Adam Grabois"
+      person_id: "779"
+      chair: null
+    - instrument: "French Horns"
+      performer: "Leise Anschuetz Paer"
+      person_id: "65867"
+      chair: null
+    - instrument: "French Horns"
+      performer: "Javier Gandara"
+      person_id: "53221"
+      chair: null
+    - instrument: "Guitar / Mandolin / Zither / Autoharp"
+      performer: "Scott Kuney"
+      person_id: "99009"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Dick Clark"
+      person_id: "23449"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "John Dent"
+      person_id: "57263"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Carl Albach"
+      person_id: "pbp-carlalbach"
+      chair: null
+    - instrument: "Viola"
+      performer: "Maxine Roach"
+      person_id: "77505"
+      chair: null
+    - instrument: "Violins"
+      performer: "Karen Milne"
+      person_id: "pbp-karenmilne"
+      chair: null
+    - instrument: "Violins"
+      performer: "Krystof Witek"
+      person_id: "64200"
+      chair: null
+    - instrument: "Violins"
+      performer: "Karl Kawahara"
+      person_id: "61900"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Robert Ingliss"
+      person_id: "94282"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Helen Campo"
+      person_id: "45049"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Jon Manasse"
+      person_id: "59046"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Don McGeen"
+      person_id: "24038"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Meg Tolin"
+      person_id: "77949"
+      character: "A Postulant; Maria Rainer"
+    - role: "Replacement Performer"
+      name: "Hayley Podschun"
+      person_id: "44689"
+      character: "Brigitta von Trapp; Louisa von Trapp"
+    - role: "Replacement Performer"
+      name: "Sylvia Rhyne"
+      person_id: "102711"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Michelle Ríos"
+      person_id: "79449"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Rachel deBenedet"
+      person_id: "90889"
+      character: "Ensemble; Elsa Schraeder; Sister Margaretta"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1998-02-08"
@@ -861,11 +1228,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -903,7 +1267,8 @@ The original Broadway production, starring Mary Martin and Theodore Bikel, opene
 | Field | Value |
 | --- | --- |
 | Opened | 1998-03-12 |
-| Previewed from | — |
+| Previewed from | 1998-02-06 |
+| Previews | 38 |
 | Closed | 1999-06-20 |
 | Performances | 533 |
 | Intermissions | 1 |
@@ -963,12 +1328,52 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brigitta von Trapp; Louisa von Trapp | Nora Blackall | Understudy/Swing |
+| Captain Georg von Trapp | Timothy Landfield | Understudy/Swing |
+| Captain Georg von Trapp; Herr Zeller | Matt Loney | Understudy/Swing |
+| Elsa Schraeder | Kelly Cae Hogan | Understudy/Swing |
+| Elsa Schraeder | Kristie Dale Sanders | Understudy/Swing |
+| Franz | Reno Roop | Understudy/Swing |
+| Frau Schmidt | Martha Hawley | Understudy/Swing |
+| Friedrich von Trapp; Kurt von Trapp | Lou Taylor Pucci | Understudy/Swing |
+| Gretl von Trapp; Marta von Trapp | Marissa Gould | Understudy/Swing |
+| Liesl von Trapp | Siri Howard | Understudy/Swing |
+| Maria Rainer | Laura Benanti | Understudy/Swing |
+| Max Detweiler | Gannon McHale | Understudy/Swing |
+| Mother Abbess; Sister Berthe | Joan Susswein Barber | Understudy/Swing |
+| Rolf Gruber | Ben Sheaffer | Understudy/Swing |
+| Sister Margaretta | Anne Allgood | Understudy/Swing |
+| Sister Margaretta | Julie Prosser | Understudy/Swing |
+| Sister Sophia | Lynn C Pinto | Understudy/Swing |
+| Swing; A Postulant; Baroness Elberfeld; Maria Rainer; Sister Sophia; Ursula | Betsi Morrison | Understudy/Swing |
+| Swing; A Postulant; Baroness Elberfeld; Sister Margaretta; Ursula | Margaret Shafer | Understudy/Swing |
+| Swing; Admiral von Schreiber; Baron Elberfeld; Franz; Herr Zeller; Max Detweiler; Nazi Lieutenant | Tad Ingram | Understudy/Swing |
+| The Mother Abbess | Jeanne Lehman | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Postulant; Maria Rainer | Meg Tolin | Replacement Performer |
+| Brigitta von Trapp; Louisa von Trapp | Hayley Podschun | Replacement Performer |
+| Ensemble | Sylvia Rhyne | Replacement Performer |
+| Ensemble | Michelle Ríos | Replacement Performer |
+| Ensemble; Elsa Schraeder; Sister Margaretta | Rachel deBenedet | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | James Baker |
+| Associate Conductor | Steven Tyler |
+| Conductor | Michael Rafter |
+| Incidental Music Arrangements | Jeanine Tesori |
+| Music Orchestrator | Bruce Coughlin |
+| Musical Director | Michael Rafter |
+| Original Choral arrangements | Trude Rittman |
+| Original Orchestrations | Robert Russell Bennett |
 | composer | Richard Rodgers |
 | conductor | Michael Rafter |
 | dance music arranger | Jeanine Tesori |
@@ -979,6 +1384,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Terry Berliner |
+| Assistant to the Choreographer | Melissa Rae Mahon |
+| Associate Choreographer | Joe Bowerman |
+| Casting Director | Jay Binder |
+| Choreographer | Michael Lichtefeld |
+| Director | Susan H Schulman |
 | assistant director | Terry Berliner |
 | assistant to the choreographer | Melissa Rae Mahon |
 | associate choreographer | Joe Bowerman |
@@ -989,6 +1400,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Fabio Toblini |
+| Assistant Scenic Design | Judy Gailen |
+| Assistant Sound Design | Kai Harada |
+| Associate Lighting Design | David Weiner, Philip S Rosenberg |
+| Associate Scenic Design | Richard Jaris |
+| Costume Design | Catherine Zuber |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Heidi Ettinger |
+| Sound Design | Tony Meola |
 | assistant lighting designer | Paul D Miller |
 | assistant scenic designer | Fabio Toblini |
 | assistant sound designer | Kai Harada |
@@ -1004,6 +1425,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Sandy Block, Serino Coyne, Tina Braun |
+| Assistant Company Manager | Jackie Newman |
+| Associate Producer | James D Stern, PACE Theatrical Group, Inc. |
+| Company Manager | Kathy Lowe |
+| General Manager | Laura Green, Richard Frankel Productions |
+| General Press Representative | Cromarty and Company |
+| Marketing | TMG - The Marketing Group |
+| Press Associate | Alice C. Herrick |
+| Press Representative | Peter Cromarty |
+| Producer | Hallmark Entertainment, Jujamcyn Theaters, Richard Frankel, Steven Baruch, Tom Viertel |
 | advertising | Inc. Serino Coyne |
 | associate producer | James D Stern |
 | company manager | Kathy Lowe |
@@ -1017,6 +1448,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joe Bowerman, Thom Widmann |
+| Production Manager | Peter Fulbright |
+| Stage Manager | Ira Mont |
 | assistant stage manager | Thom Widmann |
 | production manager | Peter Fulbright |
 | stage manager | Ira Mont |
@@ -1025,6 +1459,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Bill Ellison |
+| Bass Trombone / Tuba | Matthew Ingman |
+| Cello | Sarah Seiver |
+| Cellos | Adam Grabois |
+| French Horns | Javier Gandara, Leise Anschuetz Paer |
+| Guitar / Mandolin / Zither / Autoharp | Scott Kuney |
+| Keyboard / Accordian | Steven Tyler |
+| Percussion | James Baker |
+| Trombones | Dick Clark |
+| Trumpets | Carl Albach, John Dent |
+| Viola | Maxine Roach |
+| Violins | Elizabeth Lim Dutton, Karen Milne, Karl Kawahara, Krystof Witek |
+| Woodwinds | Don McGeen, Helen Campo, Jon Manasse, Rick Heckman, Robert Ingliss |
 | bass | Bill Ellison |
 | bass trombone / tuba | Matthew Ingman |
 | cello | Sarah J Seiver |
@@ -1042,6 +1489,51 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| A Postulant | Laura Benanti |
+| Additional Lyrics | Richard Rodgers |
+| Admiral von Schreiber | Reno Roop |
+| Baron Elberfeld | Gannon McHale |
+| Baroness Elberfeld | Martha Hawley |
+| Book | Howard Lindsay, Russel Crouse |
+| Brigitta von Trapp | Tracy Alison Walsh |
+| Captain Georg von Trapp | Michael Siberry |
+| Concert Master | Elizabeth Lim Dutton |
+| Dance Arrangements | Jeanine Tesori |
+| Dance Captain | Joe Bowerman |
+| Dialect Coach | Deborah Hecht |
+| Elsa Schraeder | Jan Maxwell |
+| Ensemble | Ann Brown, Anne Allgood, Ben Sheaffer, Gina Ferrall, Joan Susswein Barber, Julie Prosser, Kelly Cae Hogan, Kristie Dale Sanders, Laura Benanti, Lynn C Pinto, Martha Hawley, Matt Loney, Natalie Hall, Patricia Conolly, Patricia Phillips, Reno Roop, Sara Zelle, Siri Howard |
+| Franz | John Curless |
+| Frau Schmidt | Patricia Conolly |
+| Friedrich von Trapp | Ryan Hopkins |
+| Gretl von Trapp | Ashley Rose Orr |
+| Herr Zeller | Timothy Landfield |
+| Kurt von Trapp | Matthew Ballinger |
+| Liesl von Trapp | Sara Zelle |
+| Louisa von Trapp | Natalie Hall |
+| Lyrics | Oscar Hammerstein II |
+| Maria Rainer | Rebecca Luker |
+| Marta von Trapp | Andrea Bowen |
+| Max Detweiler | Fred Applegate |
+| Music | Richard Rodgers |
+| Music Preparation | Miller Music Services |
+| Musical Coordinator | John Miller |
+| Musician | Ben Sheaffer, Dennis Parlato, Jeanne Lehman, Kay McClelland, Laura Benanti, Lenny Wolpe, Marshall Pailet, Patrick Quinn, Richard Chamberlain, Roxann Parker |
+| Nazi Lieutenant | Matt Loney |
+| Original Dance Arrangements | Trude Rittman |
+| Produced in Association with | Charles Kelman Productions, Inc., Jay Binder, Marc Routh, Robert Halmi, Jr., Simone Genatt Haft, The Rodgers &amp; Hammerstein Organization |
+| Production Supervisor | Beverley Randolph |
+| Promotions | Kathi Iannacone, Leanne Schanzer Promotions, Scott Walton, Scott Walton Communications |
+| Rehearsal Pianist | Antony Geralis |
+| Rolf Gruber | Dashiell Eaves |
+| Sister Berthe | Gina Ferrall |
+| Sister Margaretta | Jeanne Lehman |
+| Sister Sophia | Ann Brown |
+| Suggested by "The Trapp Family Singers" | Maria Augusta Trapp |
+| Technical Supervisor | Tech Production Services, Inc. |
+| The Mother Abbess | Patti Cohenour |
+| The Trio of the Saengerbund of Herwegan | Ann Brown, Gina Ferrall, Joan Susswein Barber |
+| Ursula | Lynn C Pinto |
 | bookwriter | Howard Lindsay |
 | dialect coach | Deborah Hecht |
 | musical coordinator | John Miller |
@@ -1095,12 +1587,8 @@ Max teaches the children how to sing on …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

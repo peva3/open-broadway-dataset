@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1944-04-24"
       end: "1944-04-25"
@@ -156,12 +156,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "General William F. Smith"
+      performer: "Morton DaCosta"
+      person_id: "81930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Philip Kearny; Joel Starbuck"
+      performer: "Kenneth Dana"
+      person_id: "63324"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Wendell K Phillips"
+      person_id: "109671"
+    - department: "direction"
+      role: "Director"
       name: "Wendell K Phillips"
       person_id: "109671"
     - department: "design"
@@ -172,10 +190,28 @@ people:
       role: "scenic designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jack Landau"
+      person_id: "50402"
   producers:
     - role: "producer"
       name: "The Escholiers"
       person_id: "103753"
+    - role: "Producer"
+      name: "The Escholiers"
+      person_id: "103753"
+    - role: "Producer"
+      name: "The Experimental Theatre, Inc."
+      person_id: "pbp-theexperimentaltheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -233,7 +269,7 @@ sources:
 
 # War President
 
-*Original play · opened 24 April 1944 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 24 April 1944 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -241,11 +277,12 @@ sources:
 | --- | --- |
 | Opened | 1944-04-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-04-25 |
 | Performances | 2 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -264,7 +301,9 @@ No pre-Broadway engagement recorded.
 | General George B. McClellan | Alexander Scourby |
 | General Joe Hooker | Joseph Leon |
 | General Philip Kearny | Kenneth Dana |
+| General Philip Kearny; Joel Starbuck | Kenneth Dana |
 | General William F. Smith | Morton Da Costa |
+| General William F. Smith | Morton DaCosta |
 | Horace Greeley | Graham Velsey |
 | Horatio Seymour | Peter Gregg |
 | John Hay | Philip Sand |
@@ -281,6 +320,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -289,12 +332,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Wendell K Phillips |
 | director | Wendell K Phillips |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff |
+| Lighting Design | Jack Landau |
+| Scenic Design | Rose Bogdanoff |
 | lighting designer | Jack Landau |
 | scenic designer | Rose Bogdanoff |
 
@@ -302,6 +349,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Escholiers, The Experimental Theatre, Inc. |
 | producer | The Escholiers |
 
 ## Stage Crew
@@ -314,7 +362,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Nat Sherman |
 
 ## Box Office
 

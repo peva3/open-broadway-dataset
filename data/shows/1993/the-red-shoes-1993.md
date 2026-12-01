@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-11-02"
   opening: "1993-12-16"
   closing: "1993-12-19"
 counts:
@@ -289,7 +289,188 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Roger Rees"
+      person_id: "95455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grisha Ljubov"
+      performer: "George de la Peña"
+      person_id: "pbp-georgedelapena"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victoria Page [Alternate]"
+      performer: "Amy Wilder"
+      person_id: "4455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean-Louis [Alternate]; The Company of The Ballet Lermontov"
+      performer: "Don Bellamy"
+      person_id: "23909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marguerite; The Company of The Ballet Lermontov"
+      performer: "Jamie Chandler Torns"
+      person_id: "52339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James; Jean-Louis; The Company of The Ballet Lermontov"
+      performer: "Scott Fowler"
+      person_id: "98974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Lovat; The Company of The Ballet Lermontov"
+      performer: "Laurie Gamache"
+      person_id: "65186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Hardiman; The Company of The Ballet Lermontov"
+      performer: "Lydia Gaston"
+      person_id: "70295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Livy; The Company of The Ballet Lermontov; The Priest"
+      performer: "Robert Jensen"
+      person_id: "94308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Angel; The Company of The Ballet Lermontov"
+      performer: "Jeff Lander"
+      person_id: "54194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Company of The Ballet Lermontov"
+      performer: "Marie Santell"
+      person_id: "73687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivan Boleslavsky"
+      performer: "Jonathan Sharp"
+      person_id: "59196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Copelias; The Company of The Ballet Lermontov"
+      performer: "Daniel Wright"
+      person_id: "21097"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Kellye Gordon"
+      person_id: "63115"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "James Hadley"
+      person_id: "51606"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Grisha Ljubov; Ivan Boleslavsky"
+      performer: "Alex Sanchez"
+      person_id: "2543"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Catherine Ulissey"
+      person_id: "15472"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Aliceann Wilson"
+      person_id: "3520"
+      covers: null
+      start: null
+      end: null
+    - character: "Ivan Boleslavsky"
+      performer: "Scott Fowler"
+      person_id: "98974"
+      covers: null
+      start: null
+      end: null
+    - character: "Irina Boronskaya; Lady Ottoline Neston"
+      performer: "Laurie Gamache"
+      person_id: "65186"
+      covers: null
+      start: null
+      end: null
+    - character: "Sergei Ratov"
+      performer: "Charles Goff"
+      person_id: "16358"
+      covers: null
+      start: null
+      end: null
+    - character: "Irina Boronskaya"
+      performer: "Nina Goldman"
+      person_id: "84932"
+      covers: null
+      start: null
+      end: null
+    - character: "Boris Lermontov; Dmitri"
+      performer: "Robert Jensen"
+      person_id: "94308"
+      covers: null
+      start: null
+      end: null
+    - character: "Victoria Page"
+      performer: "Christina Johnson"
+      person_id: "17864"
+      covers: null
+      start: null
+      end: null
+    - character: "Marguerite"
+      performer: "Christina Marie Norrup"
+      person_id: "17868"
+      covers: null
+      start: null
+      end: null
+    - character: "Livy"
+      performer: "Oscar Ruge"
+      person_id: "86262"
+      covers: null
+      start: null
+      end: null
+    - character: "Dmitri; Julian Craster; Livy"
+      performer: "James Weatherstone"
+      person_id: "52282"
+      covers: null
+      start: null
+      end: null
+    - character: "Victoria Page"
+      performer: "Amy Wilder"
+      person_id: "4455"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -313,6 +494,26 @@ people:
       role: "orchestrator"
       name: "Sid Ramin"
       person_id: "100038"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Bryan Louiselle"
+      person_id: "13304"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Donald Pippin"
+      person_id: "24351"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Ginger Thatcher"
@@ -329,6 +530,14 @@ people:
       role: "assistant to the director"
       name: "Susana Tubert"
       person_id: "102228"
+    - department: "direction"
+      role: "Director"
+      name: "Stanley Donen"
+      person_id: "100861"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lar Lubovitch"
+      person_id: "64610"
     - department: "design"
       role: "assistant scenic designer"
       name: "Anna Louizos"
@@ -369,6 +578,78 @@ people:
       role: "sound designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Heidi Ettinger"
+      person_id: "44926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Joel Reynolds"
+      person_id: "56605"
+    - department: "design"
+      role: "Principal Associate Lighting Design"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John McKernon"
+      person_id: "58124"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Matthew Bliss"
+      person_id: "pbp-matthewbliss"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Judy Gailen"
+      person_id: "pbp-judygailen"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Marion Kolsby"
+      person_id: "pbp-marionkolsby"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Laura Drawbaugh"
+      person_id: "64892"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jeremy Grody"
+      person_id: "54728"
   producers:
     - role: "producer (in association with)"
       name: "James M Nederlander"
@@ -379,6 +660,15 @@ people:
     - role: "associate producer"
       name: "The Broadway Fund"
       person_id: "103701"
+    - role: "Producer"
+      name: "Martin Starger"
+      person_id: "75371"
+    - role: "Associate Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Associate Producer"
+      name: "The Broadway Fund"
+      person_id: "103701"
   crew:
     - role: "stage manager"
       name: "Frank Lombardi"
@@ -387,6 +677,15 @@ people:
       name: "Martin Gold"
       person_id: "75259"
     - role: "assistant stage manager"
+      name: "Richard Hester"
+      person_id: "92816"
+    - role: "Production Stage Manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Stage Manager"
+      name: "Frank Lombardi"
+      person_id: "35687"
+    - role: "Assistant Stage Manager"
       name: "Richard Hester"
       person_id: "92816"
   orchestra:
@@ -429,6 +728,118 @@ people:
     - instrument: "trombone"
       performer: "Santo Russo"
       person_id: "98592"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Bryan Louiselle"
+      person_id: "13304"
+      chair: null
+    - instrument: "Bass"
+      performer: "Ronald Raffio"
+      person_id: "95798"
+      chair: null
+    - instrument: "Cello"
+      performer: "Eileen Folson"
+      person_id: "28750"
+      chair: null
+    - instrument: "Cello"
+      performer: "Beverly Lauridsen"
+      person_id: "10943"
+      chair: null
+    - instrument: "French Horn"
+      performer: "John Clark"
+      person_id: "57127"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Paul Riggio"
+      person_id: "87942"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Janet Lantz"
+      person_id: "52892"
+      chair: null
+    - instrument: "Harp"
+      performer: "Francesca Corsi"
+      person_id: "34899"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Sande Campbell"
+      person_id: "98442"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Ray Marchica"
+      person_id: "91574"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Hank Jaramillo"
+      person_id: "43049"
+      chair: null
+    - instrument: "Trombone"
+      performer: "David Bergeron"
+      person_id: "pbp-davidbergeron"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Santo Russo"
+      person_id: "98592"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Richard Raffio"
+      person_id: "93068"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Frosk"
+      person_id: "pbp-johnfrosk"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Spencer"
+      person_id: "93164"
+      chair: null
+    - instrument: "Viola"
+      performer: "John Dexter"
+      person_id: "57270"
+      chair: null
+    - instrument: "Violin"
+      performer: "Yuri Vodovoz"
+      person_id: "pbp-yurivodovoz"
+      chair: null
+    - instrument: "Violin"
+      performer: "Maura Giannini"
+      person_id: "pbp-mauragiannini"
+      chair: null
+    - instrument: "Violin"
+      performer: "Blair Lawhead"
+      person_id: "pbp-blairlawhead"
+      chair: null
+    - instrument: "Violin"
+      performer: "Elliot Rosoff"
+      person_id: "30062"
+      chair: null
+    - instrument: "Violin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Kenneth Dybisz"
+      person_id: "pbp-kennethdybisz"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Katherine Fink"
+      person_id: "62253"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Virgil Blackwell"
+      person_id: "pbp-virgilblackwell"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Lawrence Feldman"
+      person_id: "65291"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Joshua Siegel"
+      person_id: "60374"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Eugene Scholtens"
+      person_id: "32440"
       chair: null
   replacements: []
 box_office:
@@ -494,11 +905,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -533,7 +942,8 @@ The Red Shoes is a musical with a book by Marsha Norman, lyrics by Norman and Bo
 | Field | Value |
 | --- | --- |
 | Opened | 1993-12-16 |
-| Previewed from | — |
+| Previewed from | 1993-11-02 |
+| Previews | unknown |
 | Closed | 1993-12-19 |
 | Performances | 5 |
 | Intermissions | 1 |
@@ -551,19 +961,29 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Boris Lermontov | Steve Barton |
 | Dmitri | Charles Goff |
+| Dr. Copelias; The Company of The Ballet Lermontov | Daniel Wright |
 | Grisha Ljubov | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Grisha Ljubov | George de la Peña |
 | Irina Boronskaya | Leslie Browne |
 | Ivan Boleslavsky | Jon Marshall Sharp |
+| Ivan Boleslavsky | Jonathan Sharp |
+| James; Jean-Louis; The Company of The Ballet Lermontov | Scott Fowler |
 | Jean-Louis | Don Bellamy |
+| Jean-Louis [Alternate]; The Company of The Ballet Lermontov | Don Bellamy |
 | Julian Craster | Hugh Panaro |
 | Lady Ottoline Neston | Pamela Burrell |
 | Livy | Robert Jensen |
+| Livy; The Company of The Ballet Lermontov; The Priest | Robert Jensen |
+| Marguerite; The Company of The Ballet Lermontov | Jamie Chandler Torns |
+| Miss Hardiman; The Company of The Ballet Lermontov | Lydia Gaston |
+| Miss Lovat; The Company of The Ballet Lermontov | Laurie Gamache |
 | Performer | Catherine Ulissey |
 | Performer | Alexies Sánchez |
 | Performer | Aliceann Wilson |
 | Performer | James Hadley |
 | Performer | Kellye Gordon |
 | Sergei Ratov | Tad Ingram |
+| The Angel; The Company of The Ballet Lermontov | Jeff Lander |
 | The Company of The Ballet Lermontov | Christina Johnson |
 | The Company of The Ballet Lermontov | Christina Marie Norrup |
 | The Company of The Ballet Lermontov | Daniel Wright |
@@ -579,24 +999,51 @@ No pre-Broadway engagement recorded.
 | The Company of The Ballet Lermontov | Antonia Franceschi |
 | The Company of The Ballet Lermontov | Laurie Gamache |
 | The Company of The Ballet Lermontov | Lydia Gaston |
+| The Company of The Ballet Lermontov | Marie Santell |
 | The Company of The Ballet Lermontov | Marie Santella |
 | The Company of The Ballet Lermontov | Mucuy Bolles |
 | The Company of The Ballet Lermontov | Nina Goldman |
 | The Company of The Ballet Lermontov | Oscar Ruge |
 | The Company of The Ballet Lermontov | Scott Fowler |
+| Unnamed role | Roger Rees |
 | Victoria Page | Amy Wilder |
 | Victoria Page | Margaret Illmann |
+| Victoria Page [Alternate] | Amy Wilder |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Boris Lermontov; Dmitri | Robert Jensen | Understudy/Swing |
+| Dmitri; Julian Craster; Livy | James Weatherstone | Understudy/Swing |
+| Irina Boronskaya | Nina Goldman | Understudy/Swing |
+| Irina Boronskaya; Lady Ottoline Neston | Laurie Gamache | Understudy/Swing |
+| Ivan Boleslavsky | Scott Fowler | Understudy/Swing |
+| Livy | Oscar Ruge | Understudy/Swing |
+| Marguerite | Christina Marie Norrup | Understudy/Swing |
+| Sergei Ratov | Charles Goff | Understudy/Swing |
+| Swing | Catherine Ulissey | Understudy/Swing |
+| Swing | Aliceann Wilson | Understudy/Swing |
+| Swing | James Hadley | Understudy/Swing |
+| Swing | Kellye Gordon | Understudy/Swing |
+| Swing; Grisha Ljubov; Ivan Boleslavsky | Alex Sanchez | Understudy/Swing |
+| Victoria Page | Christina Johnson | Understudy/Swing |
+| Victoria Page | Amy Wilder | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Bryan Louiselle |
+| Music Orchestrations | Sid Ramin, William David Brohn |
+| Musical Director | Donald Pippin |
+| Vocal Arrangements | Donald Pippin |
 | assistant conductor | Bryan Louiselle |
 | composer | Jule Styne |
 | lyricist | Paul Stryker |
@@ -607,6 +1054,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Lar Lubovitch |
+| Director | Stanley Donen |
 | assistant to the choreographer | Ginger Thatcher |
 | assistant to the director | Susana Tubert |
 | choreographer | Lar Lubovitch |
@@ -616,6 +1065,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Laura Drawbaugh |
+| Assistant Lighting Design | Benjamin Pearcy |
+| Assistant Scenic Design | Anna Louizos, Bryan Johnson, Judy Gailen, Marion Kolsby, Matthew Bliss, Richard Jaris |
+| Assistant Sound Design | Jeremy Grody |
+| Associate Lighting Design | John McKernon |
+| Associate Scenic Design | Joel Reynolds |
+| Costume Design | Catherine Zuber |
+| Hair Design | Patrik D Moreton |
+| Lighting Design | Ken Billington |
+| Make-Up Design | Patrik D Moreton |
+| Principal Associate Lighting Design | Jason Kantrowitz |
+| Scenic Design | Heidi Ettinger |
+| Sound Design | Tony Meola |
 | assistant costume designer | Laura Drawbaugh |
 | assistant scenic designer | Anna Louizos |
 | assistant sound designer | Jeremy Grody |
@@ -631,6 +1093,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Jujamcyn Theaters, The Broadway Fund |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Bruce Klinger |
+| General Manager | Robert Kamlot |
+| Press Representative | Frimark &amp; Thibodeau Associates |
+| Producer | Martin Starger |
 | advertising | Inc. Serino Coyne |
 | associate producer | The Broadway Fund |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -644,6 +1113,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Richard Hester |
+| Production Stage Manager | Martin Gold |
+| Stage Manager | Frank Lombardi |
 | assistant stage manager | Richard Hester |
 | production stage manager | Martin Gold |
 | stage manager | Frank Lombardi |
@@ -652,6 +1124,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Ronald Raffio |
+| Cello | Beverly Lauridsen, Eileen Folson |
+| French Horn | Janet Lantz, John Clark, Paul Riggio |
+| Harp | Francesca Corsi |
+| Keyboard | Bryan Louiselle, Sande Campbell |
+| Percussion | Hank Jaramillo, Ray Marchica |
+| Trombone | David Bergeron, Santo Russo |
+| Trumpet | John Frosk, Richard Raffio |
+| Viola | John Dexter, Richard Spencer |
+| Violin | Blair Lawhead, Elliot Rosoff, Maura Giannini, Paul Woodiel, Yuri Vodovoz |
+| Woodwind | Eugene Scholtens, Joshua Siegel, Katherine Fink, Kenneth Dybisz, Lawrence Feldman, Virgil Blackwell |
 | bass | Ronald Raffio |
 | cello | Beverly Lauridsen |
 | french horn | Paul Riggio |
@@ -667,6 +1150,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the film <i>The Red Shoes</i> | Powell-Pressburger |
+| Ballet Arrangements | Gordon Lowry Harrell |
+| Book | Marsha Norman |
+| Dance Arrangements | Gordon Lowry Harrell |
+| Dance Captain | Ginger Thatcher |
+| Dialect Coach | Deborah Hecht |
+| Flying | Flying by Foy |
+| Lyrics | Bob Merrill, Marsha Norman |
+| Music | Jule Styne |
+| Musical Coordinator | Seymour Red Press |
+| Produced in Association with | James M Nederlander, MCA/ Universal |
+| Technical Supervisor | Kenneth G Keneally |
 | ballet and dance arrangements | Gordon Lowry Harrell |
 | dialect coach | Deborah Hecht |
 | musical coordinator | "Red" Seymour Press |
@@ -704,13 +1199,10 @@ In 1921-1922 the Russian Ballet Lermontov company performs in London, Paris and 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

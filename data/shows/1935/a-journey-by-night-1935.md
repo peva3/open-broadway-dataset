@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-04-16"
-  closing: null
+  closing: "1935-04-30"
 counts:
   previews: null
   performances: 7
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1935-04-16"
-      end: null
+      end: "1935-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -254,6 +254,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Otto"
+      performer: "Walter Klavun"
+      person_id: "109157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lisa"
+      performer: "Otis Schaefer"
+      person_id: "86321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franz Urban"
+      performer: "Albert Dekker"
+      person_id: "2062"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -262,14 +283,25 @@ people:
       role: "director (staging)"
       name: "Robert B Sinclair"
       person_id: "93721"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert B Sinclair"
+      person_id: "93721"
     - department: "design"
       role: "scenic designer"
+      name: "Rollo Wayne"
+      person_id: "95554"
+    - department: "design"
+      role: "Scenic Design"
       name: "Rollo Wayne"
       person_id: "95554"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew: []
   orchestra: []
   replacements: []
@@ -306,7 +338,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -328,7 +359,7 @@ sources:
 
 # A Journey By Night
 
-*Original play · opened 16 April 1935 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 16 April 1935 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -336,12 +367,13 @@ sources:
 | --- | --- |
 | Opened | 1935-04-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-04-30 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -357,6 +389,7 @@ No pre-Broadway engagement recorded.
 | Claire | Greta Maren |
 | Director General Manager | Nicholas Joy |
 | Ferdie | Richard Taber |
+| Franz Urban | Albert Dekker |
 | Franz Urban | Albert Van Dekker |
 | Fritz | Fuller Mellish |
 | Guardsman | Hobart Amory |
@@ -373,9 +406,11 @@ No pre-Broadway engagement recorded.
 | Hilda | Mary Murray |
 | Janet Fleming | Jane Buchanan |
 | Julie | Beatrice Swanson |
+| Lisa | Otis Schaefer |
 | Lisa | Otis Schaeffer |
 | Max | Eduardo Ciannelli |
 | Otto | Waldemar Klavun |
+| Otto | Walter Klavun |
 | Police Officer | Joseph McInerney |
 | Policeman | George Barr |
 | Schimke | Jack Hartley |
@@ -390,6 +425,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -398,18 +437,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert B Sinclair |
 | director (staging) | Robert B Sinclair |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Rollo Wayne |
 | scenic designer | Rollo Wayne |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -424,6 +466,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From the German Of | Leo Perutz |
+| Writer | Arthur Goodrich |
 | playwright | Arthur Goodrich |
 
 ## Box Office
@@ -444,7 +488,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

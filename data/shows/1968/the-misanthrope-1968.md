@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1968-10-09"
       end: "1969-04-26"
@@ -107,12 +107,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Célimène"
+      performer: "Christina Pickles"
+      person_id: "17872"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Director"
       name: "Stephen Porter"
       person_id: "101373"
     - department: "design"
@@ -123,12 +134,30 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
   producers:
     - role: "producer"
       name: "APA Phoenix Repertory Company"
       person_id: "450"
+    - role: "Producer"
+      name: "APA Phoenix Repertory Company"
+      person_id: "450"
   crew:
     - role: "stage manager"
+      name: "R Derek Swire"
+      person_id: "90648"
+    - role: "Stage Manager"
       name: "R Derek Swire"
       person_id: "90648"
   orchestra: []
@@ -189,7 +218,7 @@ sources:
 
 # The Misanthrope
 
-*Revival play · opened 09 October 1968 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 09 October 1968 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -203,11 +232,12 @@ Because both Tartuffe and Don Juan, two of Molière's previous plays, had alread
 | --- | --- |
 | Opened | 1968-10-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1969-04-26 |
 | Performances | 86 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -222,6 +252,7 @@ No pre-Broadway engagement recorded.
 | Alceste | Richard Easton |
 | Arsinoe | Betty Miller |
 | Clitandre | Joseph Bird |
+| Célimène | Christina Pickles |
 | Eliante | Patricia Conolly |
 | Guard of the Marshalsea | Michael Durrell |
 | Oronte | Keene Curtis |
@@ -236,6 +267,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -244,12 +279,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Stephen Porter |
 | director | Stephen Porter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | James Tilton |
+| Scenic Design | James Tilton |
 | costume designer | Nancy Potts |
 | scenic designer | James Tilton |
 
@@ -257,12 +296,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | APA Phoenix Repertory Company |
 | producer | APA Phoenix Repertory Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | R Derek Swire |
 | stage manager | R Derek Swire |
 
 ## Orchestra
@@ -273,6 +314,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Richard Wilbur |
+| Writer | Molière |
 | playwright | Molière |
 
 ## Box Office

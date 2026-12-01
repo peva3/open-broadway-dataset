@@ -387,6 +387,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Ed Hall"
+      person_id: "pbp-edhall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Flatfut"
+      performer: "Frank Jackson"
+      person_id: "35608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruth LaMarr"
+      person_id: "97265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Flash Riley"
+      person_id: "51517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Su San"
+      performer: "Dorothy Turner"
+      person_id: "25442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chin Chin; Sheriff"
+      performer: "Al Young"
+      person_id: "pbp-alyoung"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -399,8 +441,24 @@ people:
       role: "lyricist"
       name: "Milton Reddie"
       person_id: "80125"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lorenzo Calduel"
+      person_id: "68561"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Lorenzo Calduel"
+      person_id: "68561"
     - department: "direction"
       role: "director (staging)"
+      name: "Jack Mason"
+      person_id: "50467"
+    - department: "direction"
+      role: "Staging"
+      name: "Cecil Mack"
+      person_id: "pbp-cecilmack"
+    - department: "direction"
+      role: "Staging"
       name: "Jack Mason"
       person_id: "50467"
     - department: "design"
@@ -411,10 +469,32 @@ people:
       role: "scenic designer"
       name: "Victor Zanoff"
       person_id: "107269"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Walter Walden"
+      person_id: "109354"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Victor Zanoff"
+      person_id: "107269"
+    - department: "design"
+      role: "Costume Design"
+      name: "Maxine Jones"
+      person_id: "77486"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alexander Jones"
+      person_id: "2645"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Variety Theatre Unit of The WPA Federal Theatre Project"
+      person_id: "pbp-varietytheatreunitofthewpafederaltheatreproject"
+    - role: "Variety Theatre unit of The WPA Federal Theatre Project Producer"
+      name: "Frank Merlin"
+      person_id: "35770"
   crew: []
   orchestra: []
   replacements: []
@@ -480,6 +560,7 @@ sources:
 | --- | --- |
 | Opened | 1937-07-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-09-01 |
 | Performances | 36 |
 | Intermissions | 0 |
@@ -500,6 +581,7 @@ No pre-Broadway engagement recorded.
 | Bill | Norman Barksdale |
 | Bob | Sherman Dirkson |
 | Bud | Joe Loomis |
+| Chin Chin; Sheriff | Al Young |
 | Dusty | James Green |
 | Ensemble | Viola Smith |
 | Ensemble | Billy Young |
@@ -517,6 +599,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Herbert Brown |
 | Ensemble | J Flashe Riley |
 | Ensemble | James B McRiley |
+| Ensemble | James Flash Riley |
 | Ensemble | Joe Northern |
 | Ensemble | Mabel Hamilton |
 | Ensemble | Nat Wilson |
@@ -525,7 +608,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Bennie Johnson |
 | Ensemble | Roberta Lowery |
 | Ensemble | Ruth La Marr |
+| Ensemble | Ruth LaMarr |
 | Ensemble | Sam Owens |
+| Ensemble | Ed Hall |
+| Ensemble; Flatfut | Frank Jackson |
+| Ensemble; Su San | Dorothy Turner |
 | Ethel | Marion Brantley |
 | Flatfut | Frank Jackson |
 | Gabby | George Booker |
@@ -553,10 +640,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Lorenzo Calduel |
+| Orchestrations | Lorenzo Calduel |
 | lyricist | Milton Reddie |
 | musical director | Lorenzo Calduel |
 
@@ -564,12 +657,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Cecil Mack, Jack Mason |
 | director (staging) | Jack Mason |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alexander Jones, Maxine Jones |
+| Scenic Design | Victor Zanoff, Walter Walden |
 | costume designer | Maxine Jones |
 | scenic designer | Victor Zanoff |
 
@@ -577,6 +673,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Variety Theatre Unit of The WPA Federal Theatre Project |
+| Variety Theatre unit of The WPA Federal Theatre Project Producer | Frank Merlin |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -591,6 +689,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Cecil Mack |
+| Dances And Ensembles | Benny Johnson, Miriam Schiller |
+| Lyrics | Cecil Mack, Milton Reddie |
+| Music | Eubie Blake, Milton Reddie |
 | assistant to mr. calduel | Paul Heinberger |
 
 ## Box Office

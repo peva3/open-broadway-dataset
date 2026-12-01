@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-12-28"
   opening: "1983-01-06"
   closing: "1983-03-27"
 counts:
-  previews: null
+  previews: 11
   performances: 92
   intermissions: 0
 runtime_minutes: null
@@ -170,12 +170,58 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Susan Traherne"
+      performer: "Randy Danson"
+      person_id: "91357"
+      covers: null
+      start: null
+      end: null
+    - character: "Codename Lazar; Mick"
+      performer: "Jeff Allin"
+      person_id: "54136"
+      covers: null
+      start: null
+      end: null
+    - character: "Frenchman #1; John Begley"
+      performer: "Robert Curtis Brown"
+      person_id: "93946"
+      covers: null
+      start: null
+      end: null
+    - character: "Mme. Aung"
+      performer: "Kiya Ann Joyce"
+      person_id: "64062"
+      covers: null
+      start: null
+      end: null
+    - character: "Frenchman #2; Leonard Darwin; Sir Andrew Charleson"
+      performer: "Tom Klunis"
+      person_id: "105471"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice Park; Dorcas Frey; Louise"
+      performer: "Elizabeth Norment"
+      person_id: "29697"
+      covers: null
+      start: null
+      end: null
+    - character: "M. Aung"
+      performer: "Victor Wong"
+      person_id: "107266"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Nick Bicât"
+      person_id: "84644"
+    - department: "music"
+      role: "Incidental Music"
       name: "Nick Bicât"
       person_id: "84644"
     - department: "direction"
@@ -184,6 +230,14 @@ people:
       person_id: "21818"
     - department: "direction"
       role: "nysf technical director"
+      name: "Mervyn Haines Jr."
+      person_id: "78318"
+    - department: "direction"
+      role: "Director"
+      name: "David Hare"
+      person_id: "21818"
+    - department: "direction"
+      role: "NYSF Technical Director"
       name: "Mervyn Haines Jr."
       person_id: "78318"
     - department: "design"
@@ -202,6 +256,22 @@ people:
       role: "scenic designer"
       name: "John Gunter"
       person_id: "57606"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Gunter"
+      person_id: "57606"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Arden Fingerhut"
+      person_id: "6499"
+    - department: "design"
+      role: "Hair Design"
+      name: "Andrew Reese"
+      person_id: "4783"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -209,6 +279,12 @@ people:
     - role: "producer"
       name: "Joseph Papp"
       person_id: "59906"
+    - role: "Producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+    - role: "Original Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
   crew:
     - role: "nysf production manager"
       name: "Andrew Mihok"
@@ -216,6 +292,15 @@ people:
     - role: "production stage manager"
       name: "Michael Chambers"
       person_id: "78531"
+    - role: "NYSF Production Manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "Production Stage Manager"
+      name: "Michael Chambers"
+      person_id: "78531"
+    - role: "Stage Manager"
+      name: "Anne King"
+      person_id: "pbp-anneking"
   orchestra: []
   replacements: []
 box_office:
@@ -307,11 +392,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -348,7 +430,8 @@ Plenty is a play by David Hare, first performed in 1978, about British post-war 
 | Field | Value |
 | --- | --- |
 | Opened | 1983-01-06 |
-| Previewed from | — |
+| Previewed from | 1982-12-28 |
+| Previews | 11 |
 | Closed | 1983-03-27 |
 | Performances | 92 |
 | Intermissions | 0 |
@@ -389,18 +472,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice Park; Dorcas Frey; Louise | Elizabeth Norment | Understudy/Swing |
+| Codename Lazar; Mick | Jeff Allin | Understudy/Swing |
+| Frenchman #1; John Begley | Robert Curtis Brown | Understudy/Swing |
+| Frenchman #2; Leonard Darwin; Sir Andrew Charleson | Tom Klunis | Understudy/Swing |
+| M. Aung | Victor Wong | Understudy/Swing |
+| Mme. Aung | Kiya Ann Joyce | Understudy/Swing |
+| Susan Traherne | Randy Danson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Nick Bicât |
 | composer (incidental music) | Nick Bicât |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | David Hare |
+| NYSF Technical Director | Mervyn Haines Jr. |
 | director | David Hare |
 | nysf technical director | Mervyn Haines Jr. |
 
@@ -408,6 +506,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Hair Design | Andrew Reese |
+| Lighting Design | Arden Fingerhut |
+| Scenic Design | John Gunter |
 | costume designer | Jane Greenwood |
 | hair designer | Andrew Reese |
 | lighting designer | Arden Fingerhut |
@@ -417,6 +519,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Rheba Flegelman |
+| General Manager | Robert Kamlot |
+| NYSF Casting | Rosemarie Tichler |
+| NYSF General Press Representative | Merle Debuskey |
+| Original Producer | New York Shakespeare Festival |
+| Press Representative | Richard Kornberg |
+| Producer | Joseph Papp |
 | company manager | Rheba Flegelman |
 | general manager | Robert Kamlot |
 | nysf casting | Rosemarie Tichler |
@@ -429,6 +538,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| NYSF Production Manager | Andrew Mihok |
+| Production Stage Manager | Michael Chambers |
+| Stage Manager | Anne King |
 | nysf production manager | Andrew Mihok |
 | production stage manager | Michael Chambers |
 
@@ -440,6 +552,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| NYSF Production Supervisor | Jason Steven Cohen |
+| Photographer | Martha Swope, Susan Cook |
+| Sound Consultant | Bill Dreisbach |
+| Writer | David Hare |
 | music | Nick Bicat |
 | nysf production supervisor | Jason Steven Cohen |
 | production photographer | Martha Swope |
@@ -473,15 +589,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

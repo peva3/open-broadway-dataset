@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-12-19"
-  closing: null
+  closing: "1927-12-31"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1927-12-19"
-      end: null
+      end: "1927-12-31"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Madge"
+      performer: "Lillian Wilck"
+      person_id: "67589"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,10 +150,17 @@ people:
       role: "director (staging)"
       name: "Arthur Hurley"
       person_id: "7081"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Hurley"
+      person_id: "7081"
   producers:
     - role: "producer"
       name: "Inc. Pendennis Productions"
       person_id: "88742"
+    - role: "Producer"
+      name: "Pendennis Productions, Inc."
+      person_id: "pbp-pendennisproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -182,7 +196,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -220,12 +233,13 @@ Playing the Game is a 1918 American silent comedy drama film directed by Victor 
 | --- | --- |
 | Opened | 1927-12-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-12-31 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -244,6 +258,7 @@ No pre-Broadway engagement recorded.
 | Jack Winthrop | Byron Hatfield |
 | Louise Loring | Donna Pasedeloup |
 | Madge | Joan Blair |
+| Madge | Lillian Wilck |
 | Malone | Louis Larimore |
 | Margaret | Virginia Morgan |
 | Mrs. Briggs | Caroline Newcomb |
@@ -257,6 +272,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -265,6 +284,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Hurley |
 | director (staging) | Arthur Hurley |
 
 ## Design
@@ -275,6 +295,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Pendennis Productions, Inc. |
 | producer | Inc. Pendennis Productions |
 
 ## Stage Crew
@@ -289,6 +310,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bruce Reynolds |
 | playwright | Bruce Reynolds |
 
 ## Box Office
@@ -309,7 +331,6 @@ As described in a film magazine, believing that killed a professional dancer in 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

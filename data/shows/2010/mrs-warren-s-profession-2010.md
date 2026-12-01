@@ -13,8 +13,8 @@ dates:
   opening: "2010-10-03"
   closing: "2010-11-28"
 counts:
-  previews: null
-  performances: 0
+  previews: 35
+  performances: 65
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -100,7 +100,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Vivie Warren"
+      performer: "Stephanie Janssen"
+      person_id: "101144"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Kitty Warren"
+      performer: "Charlotte Maier"
+      person_id: "17345"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Praed; Reverend Samuel Gardner; Sir George Crofts"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Gardner"
+      performer: "Cary Donaldson"
+      person_id: "15206"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -124,6 +148,54 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Alexander Greenfield"
+      person_id: "2630"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Casting Director"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - department: "direction"
+      role: "Roundabout Director of Marketing and Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "costume designer"
       name: "Catherine Zuber"
@@ -164,7 +236,54 @@ people:
       role: "associate sound designer"
       name: "brandon wolcott"
       person_id: "112665"
-  producers: []
+    - department: "design"
+      role: "Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "brandon wolcott"
+      person_id: "112665"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Nicole Moody"
+      person_id: "84789"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Peter Hoerburger"
+      person_id: "89225"
+  producers:
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -175,6 +294,12 @@ people:
     - role: "production stage manager"
       name: "James FitzSimmons"
       person_id: "51515"
+    - role: "Production Stage Manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "Stage Manager"
+      name: "Bryce McDonald"
+      person_id: "13334"
   orchestra: []
   replacements: []
 box_office:
@@ -270,10 +395,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -310,8 +433,9 @@ Mrs Warren's Profession is a 1893 play by George Bernard Shaw, first performed i
 | --- | --- |
 | Opened | 2010-10-03 |
 | Previewed from | 2010-09-03 |
+| Previews | 35 |
 | Closed | 2010-11-28 |
-| Performances | unknown |
+| Performances | 65 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -340,7 +464,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Frank Gardner | Cary Donaldson | Understudy/Swing |
+| Mr. Praed; Reverend Samuel Gardner; Sir George Crofts | Peter Bradbury | Understudy/Swing |
+| Mrs. Kitty Warren | Charlotte Maier | Understudy/Swing |
+| Vivie Warren | Stephanie Janssen | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -350,6 +483,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Alexander Greenfield |
+| Director | Doug Hughes |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Casting Director | Carrie Gardner |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing and Sales Promotion | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | assistant director | Alexander Greenfield |
 | director | Doug Hughes |
 | roundabout associate artistic director | Scott Ellis |
@@ -360,6 +505,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Nicole Moody |
+| Assistant Lighting Designer | Peter Hoerburger |
+| Assistant Scenic Designer | Jeffrey Hinchee, Lauren Alvarez |
+| Assistant to the Costume Designer | Ryan Park |
+| Associate Scenic Designer | Frank McCullough |
+| Associate Sound Designer | brandon wolcott |
+| Costume Design | Catherine Zuber |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Kenneth Posner |
+| Sound Design | David Van+Tieghem |
 | assistant costume designer | Nicole Moody |
 | assistant lighting designer | Peter Hoerburger |
 | assistant scenic designer | Jeffrey Hinchee |
@@ -375,6 +530,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Carly DiFulvio Allen |
+| General Manager | Rebecca Habel |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Inc. Spotco |
 | casting | Jim Carnahan C.S.A. |
 | company manager | Carly DiFulvio |
@@ -386,6 +549,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James FitzSimmons |
+| Stage Manager | Bryce McDonald |
 | production manager | Aurora Productions |
 | production stage manager | James FitzSimmons |
 | stage manager | Bryce McDonald |
@@ -398,6 +563,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Dialect Coaching | Deborah Hecht |
+| Dialect Consultant | Elizabeth Smith |
+| Original Music | David Van+Tieghem |
+| Photographer | Carol Rosegg |
+| Playwright | George Bernard Shaw |
+| Production Management | Aurora Productions |
+| Production Prop Coordinator | Peter Sarafin |
+| Roundabout Literary Manager | Jill Rafson |
+| Set Design | Scott Pask |
 | dialect consultant | Elizabeth Smith |
 | playwright | George Bernard Shaw |
 | production photographer | Carol Rosegg |
@@ -436,13 +610,10 @@ However, her opinion changes when Vivie discovers that her mother continues to o
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-10-23"
   opening: "1997-11-20"
   closing: "1998-01-04"
 counts:
-  previews: null
+  previews: 31
   performances: 51
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1997-11-20"
       end: "1998-01-04"
@@ -177,12 +177,81 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Pyotr; Guest"
+      performer: "Stuart Zamsky"
+      person_id: "101885"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Nikolai Ivanov"
+      performer: "Thomas Schall"
+      person_id: "104739"
+      covers: null
+      start: null
+      end: null
+    - character: "Mikhail Borkin; Pyotr"
+      performer: "Lawrence Nathanson"
+      person_id: "65361"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Petrovna; Marfusha Babakina"
+      performer: "Susan Wilder"
+      person_id: "102222"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Matvyei Shabyelski; Gavrila"
+      performer: "Evan Thompson"
+      person_id: "32733"
+      covers: null
+      start: null
+      end: null
+    - character: "Yevgeni Lvov"
+      performer: "John Michael Gilbert"
+      person_id: "58156"
+      covers: null
+      start: null
+      end: null
+    - character: "Avdotya Nazarovna; Zinaida Savishna"
+      performer: "Jane Cronin"
+      person_id: "52525"
+      covers: null
+      start: null
+      end: null
+    - character: "Kosykh; Pavel Lebedev"
+      performer: "John Newton"
+      person_id: "58236"
+      covers: null
+      start: null
+      end: null
+    - character: "Sasha"
+      performer: "Joan Buddenhagen"
+      person_id: "55845"
+      covers: null
+      start: null
+      end: null
+    - character: "Guests"
+      performer: "Stuart Zamsky"
+      person_id: "101885"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Robert Waldman"
+      person_id: "94954"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Robert Waldman"
+      person_id: "94954"
+    - department: "music"
+      role: "Incidental Music Arrangements"
       name: "Robert Waldman"
       person_id: "94954"
     - department: "direction"
@@ -201,6 +270,26 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Gerald Gutierrez"
+      person_id: "39886"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing & Special Projects"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "sound designer"
       name: "Aural Fixation"
@@ -221,7 +310,69 @@ people:
       role: "wig designer"
       name: "Paul Huntley"
       person_id: "87708"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Sound Design"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Consultant"
+      name: "Ruth Pongstaphone"
+      person_id: "97361"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Shelley Barclay"
+      person_id: "99706"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Fabio Toblini"
+      person_id: "33355"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Amy Appleyard"
+      person_id: "4332"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Matthew Frey"
+      person_id: "pbp-matthewfrey"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Brian Haynsworth"
+      person_id: "12868"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Christopher Landy"
+      person_id: "pbp-christopherlandy"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Matt Schlofner"
+      person_id: "pbp-mattschlofner"
+  producers:
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "assistant stage manager"
       name: "Deirdre McCrane"
@@ -232,8 +383,21 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Stage Manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "Assistant Stage Manager"
+      name: "Deirdre McCrane"
+      person_id: "22803"
   orchestra:
     - instrument: "composer (incidental music - \"andante cantabile\" from string quartet # 1 in d)"
+      performer: "Peter Ilyich Tchaikovsky"
+      person_id: "89236"
+      chair: null
+    - instrument: "Incidental Music (\"Andante Cantabile\" from String Quartet # 1 in D)"
       performer: "Peter Ilyich Tchaikovsky"
       person_id: "89236"
       chair: null
@@ -337,11 +501,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -363,19 +524,20 @@ sources:
 
 # Ivanov
 
-*Revival production · opened 20 November 1997 at the Vivian Beaumont Theatre, New York*
+*Revival production · opened 20 November 1997 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1997-11-20 |
-| Previewed from | — |
+| Previewed from | 1997-10-23 |
+| Previews | 31 |
 | Closed | 1998-01-04 |
 | Performances | 51 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -404,6 +566,7 @@ No pre-Broadway engagement recorded.
 | Nikolai Ivanov | Kevin Kline |
 | Pavel Lebedev | Max Wright |
 | Pyotr | Stuart Zamsky |
+| Pyotr; Guest | Stuart Zamsky |
 | Sasha | Hope Davis |
 | Yevgeni Lvov | Rob Campbell |
 | Zinaida Savishna | Marian Seldes |
@@ -412,18 +575,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna Petrovna; Marfusha Babakina | Susan Wilder | Understudy/Swing |
+| Avdotya Nazarovna; Zinaida Savishna | Jane Cronin | Understudy/Swing |
+| Count Matvyei Shabyelski; Gavrila | Evan Thompson | Understudy/Swing |
+| Guests | Stuart Zamsky | Understudy/Swing |
+| Kosykh; Pavel Lebedev | John Newton | Understudy/Swing |
+| Mikhail Borkin; Pyotr | Lawrence Nathanson | Understudy/Swing |
+| Nikolai Ivanov | Thomas Schall | Understudy/Swing |
+| Sasha | Joan Buddenhagen | Understudy/Swing |
+| Yevgeni Lvov | John Michael Gilbert | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Robert Waldman |
+| Incidental Music Arrangements | Robert Waldman |
 | composer (incidental music) | Robert Waldman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Gerald Gutierrez |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing & Special Projects | Thomas Cott |
 | director | Gerald Gutierrez |
 | lct casting director | Daniel Swee |
 | lct director of development | Hattie K Jutagir |
@@ -433,6 +617,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Fabio Toblini, Wade Laboissonniere |
+| Assistant Lighting Design | Amy Appleyard, Brian Haynsworth, Christopher Landy, Matthew Frey |
+| Assistant Scenic Design | Shelley Barclay |
+| Assistant Sound Design | Matt Schlofner |
+| Costume Design | Catherine Zuber |
+| Lighting Design | James F Ingalls |
+| Make-Up Consultant | Ruth Pongstaphone |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Aural Fixation |
+| Wig Design | Paul Huntley |
 | costume designer | Catherine Zuber |
 | lighting designer | James F Ingalls |
 | scenic designer | John Lee Beatty |
@@ -443,6 +637,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Assistant Company Manager | Gregory John D'Angelo |
+| Assistant General Manager | Andrew Flatt |
+| Company Manager | Mala Yee Mosher |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | company manager | Mala Mosher |
 | general press representative | Philip Rinaldi |
@@ -452,6 +654,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Deirdre McCrane |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Frank Hartenstein |
 | assistant stage manager | Deirdre McCrane |
 | lct production manager | Jeff Hamlin |
 | stage manager | Frank Hartenstein |
@@ -460,12 +665,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental Music ("Andante Cantabile" from String Quartet # 1 in D) | Peter Ilyich Tchaikovsky |
 | composer (incidental music - "andante cantabile" from string quartet # 1 in d) | Peter Ilyich Tchaikovsky |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| LCT Dramaturg | Anne Cattaneo |
+| Literal Translation | Alex Wilbraham |
+| New Adaptation | David Hare |
+| Original Music | Robert Waldman |
+| Original Music Arrangements | Robert Waldman |
+| Photographer | T Charles Erickson |
+| Playwright | Anton Chekhov |
+| Special Effects | Gregory Meeh |
+| This Version Commissioned and Originally Presented by | The Almeida Theatre |
+| Vocal Consultant | Elizabeth Smith |
 | lct dramaturg | Anne Cattaneo |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -506,13 +722,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

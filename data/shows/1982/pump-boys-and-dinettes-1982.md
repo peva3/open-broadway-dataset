@@ -93,7 +93,54 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "L. M."
+      performer: "Mark Hardwick"
+      person_id: "74651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ronee Blakley"
+      person_id: "pbp-roneeblakley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Margaret Lamée"
+      person_id: "72509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Loudon Wainwright, III"
+      person_id: "pbp-loudonwainwrightiii"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Chapin"
+      person_id: "105330"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Prudie Cupp; Rhetta Cupp"
+      performer: "Rhonda Coullet"
+      person_id: "92393"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie; Jackson; Jim; L. M."
+      performer: "Malcolm Ruhl"
+      person_id: "71786"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -121,8 +168,46 @@ people:
       role: "costume designer"
       name: "Patricia McGourty"
       person_id: "87050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Doug Johnson"
+      person_id: "25588"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Christopher Nowak"
+      person_id: "18128"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia McGourty"
+      person_id: "87050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Fred Buchholz"
+      person_id: "36328"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bill Dreisbach"
+      person_id: "11107"
   producers:
     - role: "producer"
+      name: "Max Weitzenhoffer"
+      person_id: "77435"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Producer"
+      name: "Louis Busch Hager"
+      person_id: "pbp-louisbuschhager"
+    - role: "Producer"
+      name: "Marilyn Strauss"
+      person_id: "73883"
+    - role: "Producer"
+      name: "Kate Studley"
+      person_id: "pbp-katestudley"
+    - role: "Producer"
+      name: "Warner Theatre Productions, Inc."
+      person_id: "pbp-warnertheatreproductionsinc"
+    - role: "Producer"
       name: "Max Weitzenhoffer"
       person_id: "77435"
   crew:
@@ -132,6 +217,12 @@ people:
     - role: "stage manager"
       name: "Mo Donley"
       person_id: "81446"
+    - role: "Stage Manager"
+      name: "Mo Donley"
+      person_id: "81446"
+    - role: "Assistant Stage Manager"
+      name: "Lucia Schliessmann"
+      person_id: "69769"
   orchestra: []
   replacements: []
 box_office:
@@ -178,11 +269,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -219,6 +308,7 @@ Pump Boys and Dinettes is a musical written by a performance group also called P
 | --- | --- |
 | Opened | 1982-02-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1983-06-18 |
 | Performances | 573 |
 | Intermissions | 1 |
@@ -239,16 +329,28 @@ No pre-Broadway engagement recorded.
 | Jackson | John T Foley |
 | Jim | Jim Wann |
 | L. M. | Malcolm Ruhl |
+| L. M. | Mark Hardwick |
 | L.M. | Mark Hardwick |
 | Prudie Cupp | Debra Monk |
 | Rhetta Cupp | Cass Morgan |
 | Rhetta Cupp | Rhonda Coullet |
+| Unnamed role | Tom Chapin |
+| Unnamed role | Margaret Lamée |
+| Unnamed role | Loudon Wainwright, III |
+| Unnamed role | Ronee Blakley |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Eddie; Jackson; Jim; L. M. | Malcolm Ruhl | Understudy/Swing |
+| Prudie Cupp; Rhetta Cupp | Rhonda Coullet | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -265,6 +367,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia McGourty |
+| Lighting Design | Fred Buchholz |
+| Scenic Design | Christopher Nowak, Doug Johnson |
+| Sound Design | Bill Dreisbach |
 | costume designer | Patricia McGourty |
 | lighting designer | Fred Buchholz |
 | scenic designer | Christopher Nowak |
@@ -274,6 +380,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Interart |
+| General Manager | David, Strong, Warner, Inc. |
+| General Press Representative | Hunt / Pucci Associates |
+| Producer | Kate Studley, Louis Busch Hager, Marilyn Strauss, Max Weitzenhoffer, The+Dodgers, Warner Theatre Productions, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -283,6 +393,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lucia Schliessmann |
+| Stage Manager | Mo Donley |
 | assistant stage manager | Lucia Schliessmann |
 | stage manager | Mo Donley |
 
@@ -294,6 +406,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Pump Boys and Dinettes |
+| Conception | Pump Boys and Dinettes |
+| Lyrics | Pump Boys and Dinettes |
+| Music | Pump Boys and Dinettes |
+| Photographer | Susan Cook |
+| Production Coordinator | Sherman Warner |
 | bookwriter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production coordinator | Sherman Warner |
 | production photographer | Susan Cook |
@@ -328,13 +446,12 @@ At the Double Cupp, Rhetta and Prudie sing about wanting tips from their custome
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-11-29"
   opening: "1997-12-08"
   closing: "1998-06-28"
 counts:
-  previews: null
+  previews: 12
   performances: 230
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1997-12-08"
       end: "1998-06-28"
@@ -93,7 +93,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Voice / TV Director"
+      performer: "Martin Rudy"
+      person_id: "75348"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Al Lewis"
+      performer: "Jack Aaron"
+      person_id: "50038"
+      covers: null
+      start: null
+      end: null
+    - character: "Willie Clark"
+      performer: "Martin Rudy"
+      person_id: "75348"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben Silverman"
+      performer: "Stephen Beach"
+      person_id: "101197"
+      covers: null
+      start: null
+      end: null
+    - character: "Registered Nurse; Sketch Nurse"
+      performer: "Anita Dashiell"
+      person_id: "5100"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -101,6 +132,22 @@ people:
       role: "director"
       name: "John Tillinger"
       person_id: "58682"
+    - department: "direction"
+      role: "Director"
+      name: "John Tillinger"
+      person_id: "58682"
+    - department: "direction"
+      role: "National Actors Theatre Founder and Artistic Director"
+      name: "Tony Randall"
+      person_id: "105952"
+    - department: "direction"
+      role: "National Actors Theatre Managing Director"
+      name: "Fred Walker"
+      person_id: "36696"
+    - department: "direction"
+      role: "The Coconut Grove Playhouse Producing Artistic Director"
+      name: "Arnold Mittelman"
+      person_id: "pbp-arnoldmittelman"
     - department: "design"
       role: "scenic designer"
       name: "James Noone"
@@ -117,6 +164,22 @@ people:
       role: "sound designer"
       name: "Richard Fitzgerald"
       person_id: "92720"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kirk Bookman"
+      person_id: "63921"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -127,6 +190,15 @@ people:
     - role: "executive producer"
       name: "Manny Kladitis"
       person_id: "71881"
+    - role: "Producer"
+      name: "National Actors Theatre"
+      person_id: "pbp-nationalactorstheatre"
+    - role: "Executive Producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "Original Producer"
+      name: "The Coconut Grove Playhouse"
+      person_id: "pbp-thecoconutgroveplayhouse"
   crew:
     - role: "production stage manager"
       name: "Anita Ross"
@@ -134,6 +206,12 @@ people:
     - role: "assistant stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "Assistant Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Production Stage Manager"
+      name: "Anita Ross"
+      person_id: "5152"
   orchestra: []
   replacements: []
 box_office:
@@ -319,11 +397,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -348,7 +423,7 @@ sources:
 
 # The Sunshine Boys
 
-*Revival play · opened 08 December 1997 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 08 December 1997 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -359,12 +434,13 @@ The Sunshine Boys is an original two-act play written by Neil Simon that premier
 | Field | Value |
 | --- | --- |
 | Opened | 1997-12-08 |
-| Previewed from | — |
+| Previewed from | 1997-11-29 |
+| Previews | 12 |
 | Closed | 1998-06-28 |
 | Performances | 230 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -383,13 +459,23 @@ No pre-Broadway engagement recorded.
 | Sketch Nurse | Anita Dashiell |
 | Sketch Nurse | Peggy Joyce Crosby |
 | Voice - TV Director | Martin Rudy |
+| Voice / TV Director | Martin Rudy |
 | Willie Clark | Jack Klugman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Al Lewis | Jack Aaron | Understudy/Swing |
+| Ben Silverman | Stephen Beach | Understudy/Swing |
+| Registered Nurse; Sketch Nurse | Anita Dashiell | Understudy/Swing |
+| Willie Clark | Martin Rudy | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -399,12 +485,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Tillinger |
+| National Actors Theatre Founder and Artistic Director | Tony Randall |
+| National Actors Theatre Managing Director | Fred Walker |
+| The Coconut Grove Playhouse Producing Artistic Director | Arnold Mittelman |
 | director | John Tillinger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Kirk Bookman |
+| Scenic Design | James Noone |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Noel Taylor |
 | lighting designer | Kirk Bookman |
 | scenic designer | James Noone |
@@ -414,6 +508,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Deborah Brown |
+| Company Manager | Rick Shulman |
+| Executive Producer | Manny Kladitis |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | SpringerChicoine Public Relations |
+| Original Producer | The Coconut Grove Playhouse |
+| Press Representative | Ann Guzzi, Brooke Olstein, Charles J. Siedenburg, Gary Springer, Shameka Lawrence, Susan Chicoine |
+| Producer | National Actors Theatre |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Deborah Brown |
 | company manager | Rick Shulman |
@@ -427,6 +530,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Mitchell Erickson |
+| Production Stage Manager | Anita Ross |
 | assistant stage manager | Mitchell Erickson |
 | production stage manager | Anita Ross |
 
@@ -438,6 +543,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | Neil Simon |
+| Production Supervisor | Mitchell Erickson |
+| Technical Supervisor | Arthur P Siccardi, Theatrical Services, Inc. |
 | playwright | Neil Simon |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -477,14 +585,10 @@ Neil Simon was inspired by two venerable vaudeville teams. The longevity of "Lew
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

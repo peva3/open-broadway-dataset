@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-09-05"
-  closing: null
+  closing: "1927-11-01"
 counts:
   previews: null
   performances: 72
@@ -22,7 +22,7 @@ venues:
     - name: "Empire Theatre"
       city: "New York"
       start: "1927-09-05"
-      end: null
+      end: "1927-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -296,6 +296,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "First Usher; Mr. Ben Allen"
+      performer: "Guido Alexander"
+      person_id: "42147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gamekeeper's Boy; Old Mrs. Wardle; The Debtor's Granddaughter; The Lady in the Sedan Chair"
+      performer: "Maureen Dillon"
+      person_id: "77065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Trundle; Second Usher"
+      performer: "Malcolm Duffield"
+      person_id: "71755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk of the Court; Martin; The Elderly Gallant"
+      performer: "Claude Gouraud"
+      person_id: "18782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Phunky; Waiter"
+      performer: "Marshall Hale"
+      person_id: "74985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Housekeeper; Mrs. Cluppins"
+      performer: "Ruby Hallier"
+      person_id: "96728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jackson; Mr. Bob Sawyer; The Gentleman in Black"
+      performer: "Basil Hanbury"
+      person_id: "8661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cabman; Mr. Dodson"
+      performer: "Fred Monti"
+      person_id: "36561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Organ Grinder; Roker"
+      performer: "John A Regan"
+      person_id: "56727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coach Guard; Link-Boy; Mr. Justice Starleigh"
+      performer: "Sol Solomon"
+      person_id: "100480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betsy; First Housemaid"
+      performer: "Alice Southern"
+      person_id: "3466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Buzfuz; Tony Weller"
+      performer: "Bruce Winston"
+      person_id: "13269"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -304,8 +388,15 @@ people:
       role: "director"
       name: "Campbell Gullan"
       person_id: "14106"
+    - department: "direction"
+      role: "Director"
+      name: "Campbell Gullan"
+      person_id: "14106"
   producers:
     - role: "producer"
+      name: "Frank C Reilly"
+      person_id: "35271"
+    - role: "Producer"
       name: "Frank C Reilly"
       person_id: "35271"
   crew: []
@@ -344,7 +435,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -374,12 +464,13 @@ sources:
 | --- | --- |
 | Opened | 1927-09-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-11-01 |
 | Performances | 72 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Empire Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -392,11 +483,19 @@ No pre-Broadway engagement recorded.
 | A Poor Debtor | George Spelvin |
 | Augustus Snodgrass, Esq | MacKenzie Ward |
 | Betsy | Alice Southern |
+| Betsy; First Housemaid | Alice Southern |
 | Butler | Albert Somers |
+| Cabman; Mr. Dodson | Fred Monti |
 | Carol Singers | Dickens Trio |
 | Chairbearer | Henry Waters |
 | Chairbearer | Arthur Hains |
+| Clerk of the Court; Martin; The Elderly Gallant | Claude Gouraud |
 | Coach Guard | Sol Solomon |
+| Coach Guard; Link-Boy; Mr. Justice Starleigh | Sol Solomon |
+| First Usher; Mr. Ben Allen | Guido Alexander |
+| Gamekeeper's Boy; Old Mrs. Wardle; The Debtor's Granddaughter; The Lady in the Sedan Chair | Maureen Dillon |
+| Housekeeper; Mrs. Cluppins | Ruby Hallier |
+| Jackson; Mr. Bob Sawyer; The Gentleman in Black | Basil Hanbury |
 | Joe | Maxime Pomada |
 | Mary | Marie Paxton |
 | Miss Arabella Allen | Sheelagh Hayes |
@@ -407,19 +506,23 @@ No pre-Broadway engagement recorded.
 | Mr. Ben Allen | Guido Alexander |
 | Mr. Dodson | Fred Monti |
 | Mr. Perker | John Rogers |
+| Mr. Phunky; Waiter | Marshall Hale |
 | Mr. Skimpin | Edward Jephson |
 | Mr. Trundle | Malcolm Duffield |
+| Mr. Trundle; Second Usher | Malcolm Duffield |
 | Mr. Wardle | Walter Edwin |
 | Mrs. Cluppins | Ruby Hallier |
 | Mrs. Martha Bardell | Katherine Stewart |
 | Mrs. Sanders | Pauline Porter |
 | Nathaniel Winkle, Esq | Ralph Bunker |
 | Old Mrs. Wardle | Maureen Dillon |
+| Organ Grinder; Roker | John A Regan |
 | Roker | John A Regan |
 | Sam Weller | Charles McNaughton |
 | Samuel Pickwick, Esq | John Cumberland |
 | Second Housemaid | Josephine Dunn |
 | Sergeant Buzfuz | Bruce Winston |
+| Sergeant Buzfuz; Tony Weller | Bruce Winston |
 | Sergeant Snubbin | Frank Andrews |
 | Stable-Boy | Tom McKay |
 | The 'Ead "Ostler at the White Hart | Edward Garbett |
@@ -434,6 +537,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -442,6 +549,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Campbell Gullan |
 | director | Campbell Gullan |
 
 ## Design
@@ -452,6 +560,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Frank C Reilly |
 | producer | Frank C Reilly |
 
 ## Stage Crew
@@ -466,6 +575,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Cosmo Hamilton, Frank C Reilly |
+| from "The Pickwick Papers", | Charles Dickens |
 | playwright | Frank C Reilly |
 
 ## Box Office
@@ -486,7 +597,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,22 +7,22 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-01-29"
   opening: "2002-02-17"
-  closing: null
+  closing: "2002-04-14"
 counts:
-  previews: null
+  previews: 23
   performances: 65
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2002-02-17"
-      end: null
+      end: "2002-04-14"
       note: null
   pre_broadway:
     flagged: false
@@ -49,12 +49,44 @@ people:
       role: "make-up designer"
       name: "Russell Cappellino"
       person_id: "96929"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Matt Berman"
+      person_id: "76551"
+    - department: "design"
+      role: "Sound Design"
+      name: "Matt Berman"
+      person_id: "76551"
+    - department: "design"
+      role: "Hair Design"
+      name: "Russell Cappellino"
+      person_id: "96929"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Russell Cappellino"
+      person_id: "96929"
   producers:
     - role: "producer"
       name: "USA OSTAR Theatricals"
       person_id: "106380"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "M. Beverly Bartner"
+      person_id: "pbp-mbeverlybartner"
+    - role: "Producer"
+      name: "USA OSTAR Theatricals"
+      person_id: "106380"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Matt Berman"
+      person_id: "76551"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Billy Goldenberg"
+      person_id: "11523"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -143,11 +175,7 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -167,20 +195,21 @@ sources:
 
 # Bea Arthur on Broadway
 
-*Original revue · opened 17 February 2002 at the Booth Theatre (Broadway), New York*
+*Original revue · opened 17 February 2002 at the Booth Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2002-02-17 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 2002-01-29 |
+| Previews | 23 |
+| Closed | 2002-04-14 |
 | Performances | 65 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -198,6 +227,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,6 +243,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Hair Design | Russell Cappellino |
+| Lighting Design | Matt Berman |
+| Make-Up Design | Russell Cappellino |
+| Sound Design | Matt Berman |
 | lighting designer | Matt Berman |
 | make-up designer | Russell Cappellino |
 
@@ -217,6 +254,13 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Sean Free |
+| General Manager | James Triner, Stuart Thompson Productions |
+| General Press Representative | Barlow Hartman |
+| Marketing | Leanne Schanzer |
+| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
+| Producer | Daryl Roth, M. Beverly Bartner, USA OSTAR Theatricals |
 | advertising | Inc. Spotco |
 | company manager | Sean Free |
 | general manager | James Triner |
@@ -226,16 +270,28 @@ No direction and choreography credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Matt Berman |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano | Billy Goldenberg |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Conceived in Collaboration with | Charles Randolph Wright |
+| Conception | Bea Arthur, Billy Goldenberg |
+| Costume Consultant | Jane Greenwood |
+| Creative Assistant | Eva Charney |
+| Photographer | Joan Marcus |
+| Production Consultant | Mark Waldrop, Richard Maltby Jr. |
+| Scenic Consultant | Ray Klausen |
+| Technical Supervisor | O'Donovan &amp; Bradford |
 | costume consultant | Jane Greenwood |
 | pianist | Billy Goldenberg |
 | production consultant | Mark Waldrop |
@@ -275,11 +331,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

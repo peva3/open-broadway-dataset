@@ -93,12 +93,47 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Betsy Dean"
+      performer: "Sandra Church"
+      person_id: "98470"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Connie McDougal; Mary Dean"
+      performer: "Ludi Claire"
+      person_id: "70071"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul Gattalin"
+      performer: "Robert Drew"
+      person_id: "94001"
+      covers: null
+      start: null
+      end: null
+    - character: "Henri Berchat; Joe McDougal; Robert Dean"
+      performer: "Alan Furlan"
+      person_id: "1821"
+      covers: null
+      start: null
+      end: null
+    - character: "Betsy Dean; Margaret Dean"
+      performer: "Emily Horsley"
+      person_id: "pbp-emilyhorsley"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Shepard Traube"
+      person_id: "99749"
+    - department: "direction"
+      role: "Director"
       name: "Shepard Traube"
       person_id: "99749"
     - department: "design"
@@ -109,12 +144,33 @@ people:
       role: "scenic designer"
       name: "John Robert Lloyd"
       person_id: "58444"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Robert Lloyd"
+      person_id: "58444"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Robert Lloyd"
+      person_id: "58444"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+  producers:
+    - role: "Producer"
+      name: "Shepard Traube"
+      person_id: "99749"
   crew:
     - role: "production stage manager"
       name: "Leonard Auerbach"
       person_id: "66337"
     - role: "stage manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "Leonard Auerbach"
+      person_id: "66337"
+    - role: "Stage Manager"
       name: "William Dodds"
       person_id: "110504"
   orchestra: []
@@ -148,11 +204,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -188,6 +242,7 @@ Holiday for Lovers is a 1957 play written by Ronald Alexander. It opened on Broa
 | --- | --- |
 | Opened | 1957-02-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-05-11 |
 | Performances | 100 |
 | Intermissions | 0 |
@@ -204,6 +259,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Betsy Church | Sandra Church |
+| Betsy Dean | Sandra Church |
 | Connie McDougal | Audrey Christie |
 | Henri Berchat | Rene Paul |
 | Joe McDougal | George Mathews |
@@ -217,7 +273,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Betsy Dean; Margaret Dean | Emily Horsley | Understudy/Swing |
+| Connie McDougal; Mary Dean | Ludi Claire | Understudy/Swing |
+| Henri Berchat; Joe McDougal; Robert Dean | Alan Furlan | Understudy/Swing |
+| Paul Gattalin | Robert Drew | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -227,12 +292,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Shepard Traube |
 | director | Shepard Traube |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Lighting Design | John Robert Lloyd |
+| Scenic Design | John Robert Lloyd |
 | costume designer | Helene Pons |
 | scenic designer | John Robert Lloyd |
 
@@ -240,12 +309,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Joe Roth |
+| Press Representative | George Ross, Madelin Blitzstein |
+| Producer | Shepard Traube |
 | press representative | George Ross |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Leonard Auerbach |
+| Stage Manager | William Dodds |
 | production stage manager | Leonard Auerbach |
 | stage manager | William Dodds |
 
@@ -257,6 +331,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ronald Alexander |
 | playwright | Ronald Alexander |
 
 ## Box Office
@@ -278,7 +353,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -286,7 +360,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

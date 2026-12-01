@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bascot"
+      performer: "Charles D Yuro"
+      person_id: "16144"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,6 +108,12 @@ people:
     - role: "producer"
       name: "Walter Hartwig"
       person_id: "109098"
+    - role: "Producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Producer"
+      name: "The Manhattan Little Theatre Club, Inc."
+      person_id: "pbp-themanhattanlittletheatreclubinc"
   crew: []
   orchestra: []
   replacements: []
@@ -175,6 +188,7 @@ The play was a popular success for Arliss, and developed a loyal following. It b
 | --- | --- |
 | Opened | 1927-05-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-05-03 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -191,6 +205,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bascot | Charles D'Yuro |
+| Bascot | Charles D Yuro |
 | Disraeli | John H Brown |
 | Flooks | Julius Sobelmann |
 | Hugh Meyers | Emanuel Berliner |
@@ -205,6 +220,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -222,6 +241,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Manhattan Little Theatre Club, Inc., Walter Hartwig |
 | producer | Walter Hartwig |
 
 ## Stage Crew
@@ -236,6 +256,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Louis N Parker |
 | playwright | Louis N Parker |
 
 ## Box Office

@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1951-11-01"
+      end: "1952-10-04"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1951-11-01"
-        end: "1952-10-04"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -436,7 +436,254 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dancer; Sales Girl"
+      performer: "Florence Baum"
+      person_id: "33932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Model; Singer"
+      performer: "Marian Burke"
+      person_id: "73187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Singer"
+      performer: "Dean Campbell"
+      person_id: "22558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Singer; Stagehand"
+      performer: "Donald Covert"
+      person_id: "24212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bubble Girl; Elevator Operator; Singer"
+      performer: "Sara Dillon"
+      person_id: "98620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Singer"
+      performer: "Herbert Fields"
+      person_id: "46593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer; Featured Dancer"
+      performer: "Joan Fields"
+      person_id: "55901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Passing Girl; Singer"
+      performer: "Mary Harmon"
+      person_id: "75838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Singer; TV Technician"
+      performer: "Ken Harvey"
+      person_id: "63162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juggler; Singer"
+      performer: "Claude Heater"
+      person_id: "18785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Sales Girl; Script Girl"
+      performer: "Eve Hebert"
+      person_id: "32765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer; Miss Pillsbury; Singer"
+      performer: "Betsy Holland"
+      person_id: "10393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer; Singer"
+      performer: "BJ Keating"
+      person_id: "8002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Kole"
+      person_id: "94356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer; Dr. Leroy; Singer"
+      performer: "Douglas Luther"
+      person_id: "25705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Singer"
+      performer: "Don McKay"
+      person_id: "24042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted (Sport) Morgan"
+      performer: "Ted"
+      person_id: "pbp-ted"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Model; The Magician's Assistant"
+      performer: "Basha Regis"
+      person_id: "8652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Team; Tommy"
+      performer: "Bob Scheerer"
+      person_id: "12141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer; Singer"
+      performer: "Laurel Shelby"
+      person_id: "65056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; The Widow"
+      performer: "Judy Sinclair"
+      person_id: "60815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Sales Girl"
+      performer: "Joy Skylar"
+      person_id: "60468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Bubbles\"; Dancer"
+      performer: "Gloria Smith"
+      person_id: "41136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Team; Dancer; Sales Girl"
+      performer: "Polly Ward"
+      person_id: "90321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bubble Girl; Singer"
+      performer: "Beverly Weston"
+      person_id: "10975"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Danny"
+      performer: "Dan Brennan"
+      person_id: "20602"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerry Biffle"
+      performer: "Jack Albertson"
+      person_id: "50041"
+      covers: null
+      start: null
+      end: null
+    - character: "Cliff Lane"
+      performer: "Dean Campbell"
+      person_id: "22558"
+      covers: null
+      start: null
+      end: null
+    - character: "Walter"
+      performer: "Donald Covert"
+      person_id: "24212"
+      covers: null
+      start: null
+      end: null
+    - character: "Russ Wiswell"
+      performer: "Louis De+Mangus"
+      person_id: "69039"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Peters"
+      performer: "Sara Dillon"
+      person_id: "98620"
+      covers: null
+      start: null
+      end: null
+    - character: "Moe; Pinky"
+      performer: "Ed Hanley"
+      person_id: "26572"
+      covers: null
+      start: null
+      end: null
+    - character: "Vic Davis"
+      performer: "Ken Harvey"
+      person_id: "63162"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy"
+      performer: "Hal Loman"
+      person_id: "42912"
+      covers: null
+      start: null
+      end: null
+    - character: "Featured Dancer"
+      performer: "George Marci"
+      person_id: "39088"
+      covers: null
+      start: null
+      end: null
+    - character: "Featured Dancer"
+      performer: "Gloria Smith"
+      person_id: "41136"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Dillon"
+      performer: "Hope Zee"
+      person_id: "47261"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -452,11 +699,49 @@ people:
       role: "dance music arranger"
       name: "Lee Pockriss"
       person_id: "65705"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements and Direction"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Donohue"
+      person_id: "50203"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ron Feitcher"
+      person_id: "pbp-ronfeitcher"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+  producers:
+    - role: "Producer"
+      name: "Paula Stone"
+      person_id: "88184"
+    - role: "Producer"
+      name: "Michael Sloane"
+      person_id: "pbp-michaelsloane"
   crew:
     - role: "stage manager"
       name: "Danny Brennan"
@@ -465,6 +750,15 @@ people:
       name: "Fred Hebert"
       person_id: "36442"
     - role: "assistant stage manager"
+      name: "Louis De+Mangus"
+      person_id: "69039"
+    - role: "Production Stage Manager"
+      name: "Fred Hebert"
+      person_id: "36442"
+    - role: "Stage Manager"
+      name: "Danny Brennan"
+      person_id: "21150"
+    - role: "Assistant Stage Manager"
       name: "Louis De+Mangus"
       person_id: "69039"
   orchestra: []
@@ -513,18 +807,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -545,7 +834,7 @@ sources:
 
 # Top Banana
 
-*Original musical · opened 01 November 1951 at the Winter Garden Theatre, London*
+*Original musical · opened 01 November 1951 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -557,30 +846,32 @@ Top Banana is a musical with music and lyrics by Johnny Mercer and book by Hy Kr
 | --- | --- |
 | Opened | 1951-11-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-10-04 |
 | Performances | 350 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1951-11-01 | 1952-10-04 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| "Bubbles"; Dancer | Gloria Smith |
 | A Man | Johnny Trama |
+| A Passing Girl; Singer | Mary Harmon |
 | Announcer | Dean Campbell |
+| Announcer; Singer | Dean Campbell |
 | Betty Dillon | Hope Zee |
 | Betty Dillon | Rose Marie |
 | Bubble Girl | Beverly Weston |
+| Bubble Girl; Elevator Operator; Singer | Sara Dillon |
+| Bubble Girl; Singer | Beverly Weston |
 | Bubbles | Gloria Smith |
 | Cliff Lane | Lindy Doherty |
 | Customer | Betsy Holland |
@@ -588,6 +879,13 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Customer | Joan Fields |
 | Customer | B J Keating |
 | Customer | BJ Keating |
+| Customer; Dr. Leroy; Singer | Douglas Luther |
+| Customer; Featured Dancer | Joan Fields |
+| Customer; Miss Pillsbury; Singer | Betsy Holland |
+| Customer; Singer | Laurel Shelby |
+| Customer; Singer | BJ Keating |
+| Dance Team; Dancer; Sales Girl | Polly Ward |
+| Dance Team; Tommy | Bob Scheerer |
 | Dancer | Thelma Tadlock |
 | Dancer | Vivian Smith |
 | Dancer | Walter Stane |
@@ -601,19 +899,29 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | Joy Skylar |
 | Dancer | Ken Urmston |
 | Dancer | Nikki Cellini |
+| Dancer; Sales Girl | Florence Baum |
+| Dancer; Sales Girl | Joy Skylar |
+| Dancer; Sales Girl; Script Girl | Eve Hebert |
 | Danny | Dan Brennan |
 | Danny | Ed Hanley |
 | Danny | Eddie Hanley |
 | Dr. LeRoy | Doug Luther |
 | Featured Dancer | Hal Loman |
 | Jerry Biffle | Phil Silvers |
+| Juggler; Singer | Claude Heater |
 | Model | Marion Burke |
 | Model | Basha Regis |
+| Model; Singer | Marian Burke |
+| Model; The Magician's Assistant | Basha Regis |
 | Moe | Herbie Faye |
 | Mr. Parker | Bradford Hatton |
 | Photographer | Donald Covert |
 | Photographer | Herb Fields |
 | Photographer | Ken Harvey |
+| Photographer; Singer | Don McKay |
+| Photographer; Singer | Herbert Fields |
+| Photographer; Singer; Stagehand | Donald Covert |
+| Photographer; Singer; TV Technician | Ken Harvey |
 | Pinky | Joey Faye |
 | Russ Wiswell | Zachary A Charles |
 | Russ Wiswell | Louis De+Mangus |
@@ -627,9 +935,12 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Singer | Laurel Shelby |
 | Singer | Marian Burke |
 | Singer | Mary Harmon |
+| Singer | Robert Kole |
 | Singer | Sara Dillon |
+| Singer; The Widow | Judy Sinclair |
 | Stagehand | Don Covert |
 | Ted (Sport) Morgan | "Sport" Ted Morgan |
+| Ted (Sport) Morgan | Ted |
 | Tommy | Bob Scheerer |
 | Vic Davis | Jack Albertson |
 | Walter | Walter Dare Wahi |
@@ -639,30 +950,60 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Betty Dillon | Hope Zee | Understudy/Swing |
+| Cliff Lane | Dean Campbell | Understudy/Swing |
+| Danny | Dan Brennan | Understudy/Swing |
+| Featured Dancer | George Marci | Understudy/Swing |
+| Featured Dancer | Gloria Smith | Understudy/Swing |
+| Jerry Biffle | Jack Albertson | Understudy/Swing |
+| Moe; Pinky | Ed Hanley | Understudy/Swing |
+| Russ Wiswell | Louis De+Mangus | Understudy/Swing |
+| Sally Peters | Sara Dillon | Understudy/Swing |
+| Tommy | Hal Loman | Understudy/Swing |
+| Vic Davis | Ken Harvey | Understudy/Swing |
+| Walter | Donald Covert | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Harold Hastings |
+| Orchestrations | Don Walker |
+| Vocal Arrangements and Direction | Hugh Martin |
 | dance music arranger | Lee Pockriss |
 | lyricist | Johnny Mercer |
 | musical director | Hugh Martin |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Ron Feitcher |
+| Director | Jack Donohue |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joe Roth |
+| General Manager | Harry Zevin |
+| General Press Representative | Bill Doll |
+| Producer | Michael Sloane, Paula Stone |
 | company manager | Joe Roth |
 | general manager | Harry Zevin |
 | general press representative | Bill Doll |
@@ -671,6 +1012,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Louis De+Mangus |
+| Production Stage Manager | Fred Hebert |
+| Stage Manager | Danny Brennan |
 | assistant stage manager | Louis De+Mangus |
 | production stage manager | Fred Hebert |
 | stage manager | Danny Brennan |
@@ -683,6 +1027,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | HS Kraft |
+| Featured Songs | Bill Finnigan |
+| Lyrics | Johnny Mercer |
+| Music | Johnny Mercer |
+| Orchestra Personnel Manager | Meyer Davis |
 | bookwriter | Hy S Kraft |
 | orchestra personnel manager | Meyer Davis |
 
@@ -714,15 +1063,12 @@ When it seems that his whole world will cave in, Jerry's sponsor comes up with a
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

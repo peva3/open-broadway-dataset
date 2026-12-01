@@ -13,13 +13,13 @@ dates:
   opening: "2019-09-15"
   closing: "2020-01-04"
 counts:
-  previews: null
-  performances: 0
+  previews: 10
+  performances: 113
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2019-09-15"
       end: "2020-01-04"
@@ -45,6 +45,14 @@ people:
       role: "director"
       name: "Andrew O'Connor"
       person_id: "4770"
+    - department: "direction"
+      role: "Director"
+      name: "Andy Nyman"
+      person_id: "pbp-andynyman"
+    - department: "direction"
+      role: "Director"
+      name: "Andrew O'Connor"
+      person_id: "4770"
     - department: "design"
       role: "lighting designer"
       name: "Ben Stanton"
@@ -61,11 +69,92 @@ people:
       role: "scenic designer"
       name: "Takeshi Kata"
       person_id: "102947"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Takeshi Kata"
+      person_id: "102947"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Projection Design"
+      name: "Caite Hevner"
+      person_id: "13967"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jungah Han"
+      person_id: "pbp-jungahhan"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Adam Honoré"
+      person_id: "pbp-adamhonore"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Brian Pacelli"
+      person_id: "pbp-brianpacelli"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "ien DeNio"
+      person_id: "pbp-iendenio"
   producers:
     - role: "producer"
       name: "Jeffrey Seller"
       person_id: "54348"
-  crew: []
+    - role: "Producer"
+      name: "Derren Brown"
+      person_id: "23150"
+    - role: "Producer"
+      name: "Andrew O'Connor"
+      person_id: "4770"
+    - role: "Producer"
+      name: "J.J. Abrams"
+      person_id: "pbp-jjabrams"
+    - role: "Producer"
+      name: "Thomas Kail"
+      person_id: "104579"
+    - role: "Producer"
+      name: "Jeffrey Seller"
+      person_id: "54348"
+    - role: "Producer"
+      name: "Michael Vine"
+      person_id: "pbp-michaelvine"
+    - role: "Producer"
+      name: "Paul Sandler"
+      person_id: "pbp-paulsandler"
+    - role: "Producer"
+      name: "Vaudeville NY Limited"
+      person_id: "pbp-vaudevillenylimited"
+    - role: "Producer"
+      name: "Atlantic Theater Company"
+      person_id: "pbp-atlantictheatercompany"
+    - role: "Producer"
+      name: "Mirvish Productions"
+      person_id: "pbp-mirvishproductions"
+    - role: "Producer"
+      name: "Spencer B. Ross"
+      person_id: "pbp-spencerbross"
+    - role: "Producer"
+      name: "Oliver Roth"
+      person_id: "pbp-oliverroth"
+    - role: "Executive Producer"
+      name: "Maggie Brohn"
+      person_id: "71617"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Cynthia Cahill"
+      person_id: "20184"
+    - role: "Stage Manager"
+      name: "Stephen Milosevich"
+      person_id: "101349"
   orchestra: []
   replacements: []
 box_office:
@@ -187,7 +276,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -207,7 +295,7 @@ sources:
 
 # Derren Brown: Secret
 
-*Original play · opened 15 September 2019 at the Cort Theatre (Broadway), New York*
+*Original play · opened 15 September 2019 at the Cort Theatre, New York*
 
 ## Run
 
@@ -215,11 +303,12 @@ sources:
 | --- | --- |
 | Opened | 2019-09-15 |
 | Previewed from | 2019-09-06 |
+| Previews | 10 |
 | Closed | 2020-01-04 |
-| Performances | unknown |
+| Performances | 113 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -238,6 +327,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -246,12 +339,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Andrew O'Connor, Andy Nyman |
 | director | Andrew O'Connor |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Projection Design | Brian Pacelli |
+| Associate Lighting Design | Adam Honoré |
+| Associate Scenic Design | Jungah Han, Mikiko Suzuki MacAdams |
+| Associate Sound Design | ien DeNio |
+| Lighting Design | Ben Stanton |
+| Projection Design | Caite Hevner |
+| Scenic Design | Takeshi Kata |
+| Sound Design | Jill Bc Du Boff |
 | lighting designer | Ben Stanton |
 | projection designer | Caite Hevner |
 | scenic designer | Takeshi Kata |
@@ -261,12 +363,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Assistant General Manager | Dylan Pager |
+| Company Manager | James Viggiano |
+| Executive Producer | Maggie Brohn |
+| General Press Representative | Rubenstein |
+| Press Representative | Alexis Reynolds, Amy Jacobs, Juliana Hannett, Nicole Suder |
+| Producer | Andrew O'Connor, Atlantic Theater Company, Derren Brown, J.J. Abrams, Jeffrey Seller, Michael Vine, Mirvish Productions, Oliver Roth, Paul Sandler, Spencer B. Ross, Thomas Kail, Vaudeville NY Limited |
 | general manager | Baseline Theatrical |
 | producer | Jeffrey Seller |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Cynthia Cahill |
+| Stage Manager | Stephen Milosevich |
 
 ## Orchestra
 
@@ -276,6 +388,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | Baseline Theatrical, Nick Lugo |
+| Production Video | Adam Bishop |
+| Social Media | Marathon Digital, Xavior Spade |
+| Technical Supervision | Hudson Theatrical Associates |
+| Writer | Andrew O'Connor, Andy Nyman, Derren Brown |
 | author | Andrew O'Connor |
 
 ## Box Office
@@ -311,7 +428,6 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

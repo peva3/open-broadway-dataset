@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-11-17"
-  closing: null
+  closing: "1931-04-01"
 counts:
   previews: null
   performances: 184
@@ -22,7 +22,7 @@ venues:
     - name: "Chanin's 46th Street Theatre"
       city: "New York"
       start: "1930-11-17"
-      end: null
+      end: "1931-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -352,6 +352,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lady"
+      performer: "Marian Bonnell"
+      person_id: "73185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Moss &amp; Fontana"
+      person_id: "pbp-mossampfontana"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -368,12 +382,24 @@ people:
       role: "musical director"
       name: "William Daly"
       person_id: "110464"
+    - department: "music"
+      role: "Musical Director"
+      name: "William Daly"
+      person_id: "110464"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander Leftwich"
       person_id: "2653"
     - department: "direction"
       role: "choreographer"
+      name: "Danny Dare"
+      person_id: "21156"
+    - department: "direction"
+      role: "Staging"
+      name: "Alexander Leftwich"
+      person_id: "2653"
+    - department: "direction"
+      role: "Choreographer"
       name: "Danny Dare"
       person_id: "21156"
     - department: "design"
@@ -384,7 +410,18 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Reynolds"
+      person_id: "52087"
+  producers:
+    - role: "Producer"
+      name: "Billy Rose"
+      person_id: "pbp-billyrose"
   crew:
     - role: "assistant stage manager"
       name: "Charles Williams"
@@ -392,6 +429,12 @@ people:
     - role: "stage manager"
       name: "Edward Saulspaugh"
       person_id: "28272"
+    - role: "Stage Manager"
+      name: "Edward Saulspaugh"
+      person_id: "28272"
+    - role: "Assistant Stage Manager"
+      name: "Charles Williams"
+      person_id: "17161"
   orchestra: []
   replacements: []
 box_office:
@@ -426,7 +469,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -472,12 +514,13 @@ Sweet and Low (TV series), a 1959 Australian television series
 | --- | --- |
 | Opened | 1930-11-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-04-01 |
 | Performances | 184 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Chanin's 46th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -509,6 +552,7 @@ No pre-Broadway engagement recorded.
 | Lady | Arline Baber |
 | Lady | Loretta Flushing |
 | Lady | Lucille Osborne |
+| Lady | Marian Bonnell |
 | Lady | Marion Bonnell |
 | Lady | Mildred Tully |
 | Lady | Muriel Markert |
@@ -533,6 +577,7 @@ No pre-Broadway engagement recorded.
 | Performer | Paula Trueman |
 | Performer | Roger Davis |
 | Performer | Shirley Richards |
+| Performer | Moss &amp; Fontana |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -540,10 +585,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | William Daly |
 | composer | Harry Warren |
 | lyricist | Ira Gershwin |
 | musical director | William Daly |
@@ -552,6 +602,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Danny Dare |
+| Staging | Alexander Leftwich |
 | choreographer | Danny Dare |
 | director (staging) | Alexander Leftwich |
 
@@ -559,6 +611,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Reynolds |
+| Scenic Design | Jo Mielziner |
 | costume designer | James Reynolds |
 | scenic designer | Jo Mielziner |
 
@@ -566,6 +620,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Al Spink Jr. |
+| Press Representative | John Harkins |
+| Producer | Billy Rose |
 | general manager | Al Spink Jr. |
 | press representative | John Harkins |
 
@@ -573,6 +630,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Charles Williams |
+| Stage Manager | Edward Saulspaugh |
 | assistant stage manager | Charles Williams |
 | stage manager | Edward Saulspaugh |
 
@@ -584,6 +643,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Dances | Busby Berkeley |
+| Featured Song Lyrics | Ballard MacDonald, Billy Rose, Edward Eliscu, Ira Gershwin, Malcolm McComb |
+| Featured Songs | Charlotte Kent, Dana Suesse, George M Cohan, Harry Archer, Harry Warren, Joseph Meyer, Louis Alter, Oscar Levant, Philip Charig, Vivian Ellis, William C. K. Irwin |
+| Sketches | David Freedman |
 | bookwriter | David Freedman |
 
 ## Box Office
@@ -604,7 +667,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

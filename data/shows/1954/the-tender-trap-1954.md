@@ -94,6 +94,10 @@ people:
       role: "director"
       name: "Michael Gordon"
       person_id: "78712"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Gordon"
+      person_id: "78712"
     - department: "design"
       role: "costume designer"
       name: "Anna Hill Johnstone"
@@ -102,8 +106,23 @@ people:
       role: "lighting designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
   producers:
     - role: "producer"
+      name: "Clinton Wilder"
+      person_id: "19179"
+    - role: "Producer"
       name: "Clinton Wilder"
       person_id: "19179"
   crew:
@@ -113,6 +132,12 @@ people:
     - role: "stage manager"
       name: "Robert Downing"
       person_id: "93998"
+    - role: "Stage Manager"
+      name: "Robert Downing"
+      person_id: "93998"
+    - role: "Assistant Stage Manager"
+      name: "Peter Turgeon"
+      person_id: "89450"
   orchestra: []
   replacements: []
 box_office:
@@ -184,6 +209,7 @@ The play's original Broadway performance was produced by Clinton Wilder, staged 
 | --- | --- |
 | Opened | 1954-10-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-01-08 |
 | Performances | 102 |
 | Intermissions | 0 |
@@ -214,6 +240,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -222,12 +252,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Gordon |
 | director | Michael Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Anna Hill Johnstone |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Paul Morrison |
 | costume designer | Anna Hill Johnstone |
 | lighting designer | Paul Morrison |
 
@@ -235,6 +269,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Walter Fried |
+| Press Representative | Ben Kornzweig |
+| Producer | Clinton Wilder |
 | general manager | Walter Fried |
 | press representative | Ben Kornzweig |
 | producer | Clinton Wilder |
@@ -243,6 +280,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Peter Turgeon |
+| Stage Manager | Robert Downing |
 | assistant stage manager | Peter Turgeon |
 | stage manager | Robert Downing |
 
@@ -254,6 +293,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Max Shulman, Robert Paul Smith |
 | playwright | Robert Paul Smith |
 | theatre owner / operator | Select Theatres Corporation |
 

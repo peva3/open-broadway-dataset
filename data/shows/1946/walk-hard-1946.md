@@ -156,6 +156,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Becky"
+      performer: "Jacqueline Ghant Andre"
+      person_id: "50954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George the Bellhop"
+      performer: "Leslie Julian Jones"
+      person_id: "66710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Bobby; Hotel Clerk"
+      performer: "Richard Kraft"
+      person_id: "92890"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,11 +185,26 @@ people:
       role: "director (staging)"
       name: "Gilbert Weiss"
       person_id: "40513"
+    - department: "direction"
+      role: "Staging"
+      name: "Gustav Blum"
+      person_id: "42246"
+    - department: "direction"
+      role: "Staging"
+      name: "Gilbert Weiss"
+      person_id: "40513"
     - department: "design"
       role: "scenic designer"
       name: "John Wenger"
       person_id: "58811"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Wenger"
+      person_id: "58811"
+  producers:
+    - role: "Producer"
+      name: "Gustav Blum"
+      person_id: "42246"
   crew: []
   orchestra: []
   replacements: []
@@ -243,6 +279,7 @@ The film was released in North America on December 21, 2007 by Sony …
 | --- | --- |
 | Opened | 1946-03-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-03-31 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -260,11 +297,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Andy Whitman | Maxwell Glanville |
 | Announcer | Richard Kraft |
+| Announcer; Bobby; Hotel Clerk | Richard Kraft |
 | Bartender | John Hewitt |
 | Becky | Jacqueline Andre |
+| Becky | Jacqueline Ghant Andre |
 | Charlie | Maurice Lisby |
 | Dorothy | Miriam Pullen |
 | George | Leslie Julian Jones |
+| George the Bellhop | Leslie Julian Jones |
 | Happy | Howard Augusta |
 | Lady Friend | Fiona O'Shiel |
 | Larry Batcheller | Mickey Walker |
@@ -283,6 +323,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -291,17 +335,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gilbert Weiss, Gustav Blum |
 | director (staging) | Gilbert Weiss |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Wenger |
 | scenic designer | John Wenger |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Gustav Blum |
 
 ## Stage Crew
 
@@ -313,7 +361,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Adaptation | Abram Hill |
+| Adapted from the Novel "Walk Hard-Talk Aloud" | Len Zinberg |
 
 ## Box Office
 

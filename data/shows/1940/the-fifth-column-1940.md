@@ -184,12 +184,51 @@ people:
       start: null
       end: null
       note: null
+    - character: "First Waiter; Hotel Electrician"
+      performer: "Sid Cassel"
+      person_id: "100024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Prowler; A Thin Officer; Second Waiter"
+      performer: "John Gerard"
+      person_id: "57544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Sentry; Another Assault Guard"
+      performer: "Raoul Henry"
+      person_id: "91407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Signaler; Another Soldier"
+      performer: "Henry Levin"
+      person_id: "46242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Artilleryman; An Assault Guard; Another Sentry"
+      performer: "Michael Sage"
+      person_id: "79143"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Lee Strasberg"
+      person_id: "65741"
+    - department: "direction"
+      role: "Staging"
       name: "Lee Strasberg"
       person_id: "65741"
     - department: "design"
@@ -200,10 +239,21 @@ people:
       role: "costume designer"
       name: "Paul Du+Pont"
       person_id: "87569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -269,6 +319,7 @@ sources:
 | --- | --- |
 | Opened | 1940-03-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-05-18 |
 | Performances | 87 |
 | Intermissions | 0 |
@@ -287,9 +338,13 @@ No pre-Broadway engagement recorded.
 | A General from Germany | William F Schoeller |
 | A Man in Civilian Clothes | David Leonard |
 | A Prowler | John Gerard |
+| A Prowler; A Thin Officer; Second Waiter | John Gerard |
 | A Sentry | Raoul Henry |
+| A Sentry; Another Assault Guard | Raoul Henry |
+| A Signaler; Another Soldier | Henry Levin |
 | A Soldier from New York | Wendell K Phillips |
 | An Artilleryman | Michael Sage |
+| An Artilleryman; An Assault Guard; Another Sentry | Michael Sage |
 | Anita | Lenore Ulric |
 | Another Assault Guard | Fred Catania |
 | Another Assault Guard | Peter Knego |
@@ -298,6 +353,7 @@ No pre-Broadway engagement recorded.
 | Dorothy Bridges | Katherine Locke |
 | Doyle | Charles Jordan |
 | First Waiter | Sid Cassel |
+| First Waiter; Hotel Electrician | Sid Cassel |
 | Holt | Philip Lewis |
 | Hotel Manager | Emil Boreo |
 | Max | Lee J Cobb |
@@ -313,6 +369,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -321,12 +381,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lee Strasberg |
 | director (staging) | Lee Strasberg |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Du+Pont |
+| Scenic Design | Howard Bay |
 | costume designer | Paul Du+Pont |
 | scenic designer | Howard Bay |
 
@@ -334,6 +397,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -348,6 +412,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Benjamin F Glazer |
+| Adapted from a Play | Ernest Hemingway |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
 | production supervisor | Lawrence Langner |
 
 ## Box Office

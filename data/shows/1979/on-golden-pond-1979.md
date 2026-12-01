@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-02-21"
   opening: "1979-02-28"
   closing: "1979-06-16"
 counts:
-  previews: null
+  previews: 5
   performances: 126
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Ben Slack"
+      person_id: "9300"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ethel Thayer"
+      performer: "Helen Harrelson"
+      person_id: "45260"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Ray"
+      performer: "Eric Brown"
+      person_id: "31121"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Ray; Charles Martin; Norman Thayer, Jr."
+      performer: "Bryan Clark"
+      person_id: "13290"
+      covers: null
+      start: null
+      end: null
+    - character: "Chelsea Thayer Wayne"
+      performer: "Judith Elizabeth Lowry"
+      person_id: "60690"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -110,6 +141,14 @@ people:
       person_id: "19949"
     - department: "direction"
       role: "hudson guild theatre associate director"
+      name: "David Kerry Heefner"
+      person_id: "21914"
+    - department: "direction"
+      role: "Director"
+      name: "Craig Anderson"
+      person_id: "19949"
+    - department: "direction"
+      role: "Hudson Guild Theatre Associate Director"
       name: "David Kerry Heefner"
       person_id: "21914"
     - department: "design"
@@ -124,15 +163,46 @@ people:
       role: "scenic designer"
       name: "Steven Rubin"
       person_id: "101702"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Steven Rubin"
+      person_id: "101702"
+    - department: "design"
+      role: "Costume Design"
+      name: "Steven Rubin"
+      person_id: "101702"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Rapkin"
+      person_id: "22182"
   producers:
     - role: "producer"
       name: "Greer Garson"
       person_id: "41871"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
+      name: "Greer Garson"
+      person_id: "41871"
+    - role: "Original Producer"
+      name: "The Hudson Guild Theatre"
+      person_id: "pbp-thehudsonguildtheatre"
   crew:
     - role: "production stage manager"
       name: "Daniel Miller Morris"
       person_id: "21010"
     - role: "stage manager"
+      name: "Judith Elizabeth Lowry"
+      person_id: "60690"
+    - role: "Production Stage Manager"
+      name: "Daniel Morris"
+      person_id: "21012"
+    - role: "Stage Manager"
       name: "Judith Elizabeth Lowry"
       person_id: "60690"
   orchestra: []
@@ -181,11 +251,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -222,7 +289,8 @@ The play was adapted into the 1981 award-winning film of the same name starring 
 | Field | Value |
 | --- | --- |
 | Opened | 1979-02-28 |
-| Previewed from | — |
+| Previewed from | 1979-02-21 |
+| Previews | 5 |
 | Closed | 1979-06-16 |
 | Performances | 126 |
 | Intermissions | 0 |
@@ -248,12 +316,22 @@ No pre-Broadway engagement recorded.
 | Ethel Thayer | Frances Sternhagen |
 | Ethel Thayer | Helen Harrelson |
 | Norman Thayer, Jr. | Tom Aldredge |
+| Unnamed role | Ben Slack |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy Ray | Eric Brown | Understudy/Swing |
+| Billy Ray; Charles Martin; Norman Thayer, Jr. | Bryan Clark | Understudy/Swing |
+| Chelsea Thayer Wayne | Judith Elizabeth Lowry | Understudy/Swing |
+| Ethel Thayer | Helen Harrelson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -263,6 +341,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Craig Anderson |
+| Hudson Guild Theatre Associate Director | David Kerry Heefner |
 | director | Craig Anderson |
 | hudson guild theatre associate director | David Kerry Heefner |
 
@@ -270,6 +350,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Steven Rubin |
+| Lighting Design | Craig Miller |
+| Scenic Design | Steven Rubin |
+| Sound Design | David Rapkin |
 | lighting designer | Craig Miller |
 | scenic designer | Steven Rubin |
 | sound designer | David S Rapkin |
@@ -278,6 +362,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Company Manager | James Fiore |
+| General Manager | Cantor +Garson Productions, Harvey Elliott |
+| General Press Representative | Kevin Patterson |
+| Original Producer | The Hudson Guild Theatre |
+| Press Representative | C George Willard |
+| Producer | Arthur Cantor, Greer Garson |
 | advertising | Ash  LeDonne |
 | company manager | Jim Fiore |
 | general manager | Cantor +Garson Productions |
@@ -288,6 +379,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Daniel Morris |
+| Stage Manager | Judith Elizabeth Lowry |
 | production stage manager | Daniel Miller Morris |
 | stage manager | Judith Elizabeth Lowry |
 
@@ -299,6 +392,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Coordinator | Louis D Pietig |
+| Writer | Ernest Thompson |
 | playwright | Ernest Thompson |
 | production coordinator | Louis D Pietig |
 
@@ -339,14 +434,12 @@ Norman and Ethel are packing to leave for the winter. Chelsea calls, and they ag
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

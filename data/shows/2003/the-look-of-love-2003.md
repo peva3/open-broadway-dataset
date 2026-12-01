@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-04-04"
   opening: "2003-05-04"
   closing: "2003-06-15"
 counts:
@@ -121,7 +121,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Swing"
+      performer: "Allyson Turner"
+      person_id: "3908"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Eric Jordan Young"
+      person_id: "31177"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -149,6 +161,26 @@ people:
       role: "associate conductor"
       name: "Sue Anschutz"
       person_id: "101905"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "Conductor"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Sue Anschutz"
+      person_id: "101905"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Philip Fortenberry"
+      person_id: "89715"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Sebesky"
+      person_id: "24103"
     - department: "direction"
       role: "choreographer"
       name: "Ann Reinking"
@@ -173,6 +205,58 @@ people:
       role: "director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ann Reinking"
+      person_id: "5393"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Debra McWaters"
+      person_id: "22739"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Evan Cabnet"
+      person_id: "32698"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -213,6 +297,54 @@ people:
       role: "assistant sound designer"
       name: "T J McEvoy"
       person_id: "102803"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair Design"
+      name: "Carole Morales"
+      person_id: "14874"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Hagen Linss"
+      person_id: "42845"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Michael Auzsura"
+      person_id: "pbp-michaelauzsura"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Mark T Simpson"
+      person_id: "74817"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Gregg Carville"
+      person_id: "pbp-greggcarville"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "T J McEvoy"
+      person_id: "102803"
   producers:
     - role: "associate producer"
       name: "Jim David"
@@ -220,6 +352,12 @@ people:
     - role: "producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Associate Producer"
+      name: "Jim David"
+      person_id: "55469"
   crew:
     - role: "production stage manager"
       name: "Lori M Doyle"
@@ -230,7 +368,72 @@ people:
     - role: "stage manager"
       name: "Tamlyn Freund Yerkes"
       person_id: "103014"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Lori M Doyle"
+      person_id: "68648"
+    - role: "Stage Manager"
+      name: "Tamlyn Freund"
+      person_id: "103013"
+    - role: "Assistant Stage Manager"
+      name: "Michael Sisolak"
+      person_id: "79184"
+  orchestra:
+    - instrument: "Keyboard 2"
+      performer: "Sue Anschutz"
+      person_id: "101905"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Philip Fortenberry"
+      person_id: "89715"
+      chair: null
+    - instrument: "Bass"
+      performer: "Benjamin Franklin Brown"
+      person_id: "9396"
+      chair: null
+    - instrument: "Drums"
+      performer: "Dave Ratajczak"
+      person_id: "21438"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Steve Benson"
+      person_id: "101483"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bill Hayes"
+      person_id: "11148"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Jon Owens"
+      person_id: "59053"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Matthew Peterson"
+      person_id: "76753"
+      chair: null
+    - instrument: "Violins"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Violins"
+      performer: "Ella Rutkovsky"
+      person_id: "29871"
+      chair: null
+    - instrument: "Violins"
+      performer: "Jonathan Dinklage"
+      person_id: "59119"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Chuck Wilson"
+      person_id: "18236"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Kenneth Dybisz"
+      person_id: "pbp-kennethdybisz"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -315,12 +518,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -356,7 +556,8 @@ The Look of Love is a musical revue of the songs of Burt Bacharach and Hal David
 | Field | Value |
 | --- | --- |
 | Opened | 2003-05-04 |
-| Previewed from | — |
+| Previewed from | 2003-04-04 |
+| Previews | unknown |
 | Closed | 2003-06-15 |
 | Performances | 49 |
 | Intermissions | 1 |
@@ -390,12 +591,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Eric Jordan Young | Understudy/Swing |
+| Swing | Allyson Turner | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Philip Fortenberry |
+| Associate Conductor | Sue Anschutz |
+| Conductor | David Loud |
+| Music Orchestrations | Don Sebesky |
+| Musical Director | David Loud |
 | assistant conductor | Philip Fortenberry |
 | associate conductor | Sue Anschutz |
 | composer | Burt Bacharach |
@@ -407,6 +620,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Evan Cabnet |
+| Associate Choreographer | Debra McWaters |
+| Choreographer | Ann Reinking |
+| Director | Scott Ellis |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | assistant to the choreographer | Darren Gibson |
 | associate choreographer | Debra McWaters |
 | choreographer | Ann Reinking |
@@ -418,6 +644,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Brian Russman |
+| Assistant Lighting Designer | Gregg Carville, Mark T Simpson |
+| Assistant Scenic Designer | Michael Auzsura, Shoko Kambara |
+| Assistant Sound Designer | T J McEvoy |
+| Costume Design | Martin Pakledinaz |
+| Hair Design | Carole Morales |
+| Lighting Design | Howell Binkley |
+| Make-Up Design | Hagen Linss |
+| Scenic Design | Derek McLane |
+| Sound Design | Brian Ronan |
 | assistant costume designer | Brian Russman |
 | assistant lighting designer | Mark T Simpson |
 | assistant scenic designer | Shoko Kambara |
@@ -433,6 +669,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate Producer | Jim David |
+| Company Manager | Laura Janik Cronin |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Dennis Crowley, Kara Greenberg, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Jim David |
 | company manager | Laura Janik Cronin |
@@ -446,18 +690,40 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Michael Sisolak |
+| Production Stage Manager | Lori M Doyle |
+| Stage Manager | Tamlyn Freund |
 | assistant stage manager | Michael Sisolak |
 | production stage manager | Lori M Doyle |
 | stage manager | Tamlyn Freund Yerkes |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Benjamin Franklin Brown |
+| Drums | Dave Ratajczak |
+| Guitar | Steve Benson |
+| Keyboard 1 | Philip Fortenberry |
+| Keyboard 2 | Sue Anschutz |
+| Percussion | Bill Hayes |
+| Trumpets | Jon Owens, Matthew Peterson |
+| Violins | Ella Rutkovsky, Jonathan Dinklage, Paul Woodiel |
+| Woodwinds | Chuck Wilson, Kenneth Dybisz, Mark Thrasher |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant to Ann Reinking | Chase Brock, Darren Gibson |
+| Conception | Ann Reinking, David Loud, David Thompson, Scott Ellis |
+| Lyrics | Hal David |
+| Music | Burt Bacharach |
+| Music Arrangements | David Loud |
+| Music Copying | Kaye Houston Music |
+| Musical Coordinator | John Miller |
+| Special Promotions | Scott Walton |
+| Technical Supervisor | Larry Morley |
 | assistant to mr. pakledinaz | Janine McCabe |
 | conceiver | David Thompson |
 | music copyist | Kaye Houston Music |
@@ -496,15 +762,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

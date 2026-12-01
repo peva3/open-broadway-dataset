@@ -10,11 +10,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-01-15"
   opening: "1986-01-23"
   closing: "1986-02-01"
 counts:
-  previews: null
+  previews: 9
   performances: 13
   intermissions: 1
 runtime_minutes: null
@@ -73,7 +73,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Standby"
+      performer: "Jeanne Lehman"
+      person_id: "54002"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby"
+      performer: "Michael Maguire"
+      person_id: "78928"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -93,6 +105,18 @@ people:
       role: "musical director"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "music"
+      role: "Musical Director"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "direction"
+      role: "Director"
+      name: "David Kernan"
+      person_id: "21913"
+    - department: "direction"
+      role: "Additional Staging"
+      name: "Irving Davies"
+      person_id: "48737"
     - department: "design"
       role: "costume designer"
       name: "Christine Robinson"
@@ -113,6 +137,26 @@ people:
       role: "sound designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Colin Pigott"
+      person_id: "pbp-colinpigott"
+    - department: "design"
+      role: "Costume Design"
+      name: "Christine Robinson"
+      person_id: "17969"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Design"
+      name: "Gerry Leddy"
+      person_id: "40115"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -123,6 +167,15 @@ people:
     - role: "producer (by arrangement with)"
       name: "Peter Wilson"
       person_id: "89482"
+    - role: "Associate Producer"
+      name: "Harvey Elliott"
+      person_id: "44561"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
+      name: "Bonnie Nelson Schwartz"
+      person_id: "12439"
   crew:
     - role: "stage manager"
       name: "Kenneth L Peck"
@@ -130,6 +183,12 @@ people:
     - role: "production stage manager"
       name: "Robert Schear"
       person_id: "94783"
+    - role: "Production Stage Manager"
+      name: "Robert Schear"
+      person_id: "94783"
+    - role: "Stage Manager"
+      name: "Kenneth L Peck"
+      person_id: "63380"
   orchestra: []
   replacements: []
 box_office:
@@ -191,11 +250,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -225,7 +281,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1986-01-23 |
-| Previewed from | — |
+| Previewed from | 1986-01-15 |
+| Previews | 9 |
 | Closed | 1986-02-01 |
 | Performances | 13 |
 | Intermissions | 1 |
@@ -252,12 +309,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | Jeanne Lehman | Understudy/Swing |
+| Standby | Michael Maguire | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Peter Howard |
 | assistant conductor | Arnold Gross |
 | composer | Jerome Kern |
 | music arranger | Chris Walker |
@@ -265,12 +330,20 @@ No understudies, standbys or swings recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Staging | Irving Davies |
+| Director | David Kernan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Christine Robinson |
+| Hair Design | Gerry Leddy |
+| Lighting Design | Ken Billington |
+| Scenic Design | Colin Pigott |
+| Sound Design | Tony Meola |
 | costume designer | Christine Robinson |
 | hair designer | Gerry Leddy |
 | lighting designer | Ken Billington |
@@ -281,6 +354,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Associate Producer | Harvey Elliott |
+| Company Manager | Harvey Elliott |
+| General Manager | Harvey Elliott |
+| Press Representative | Arthur Cantor Associates, Ken Mandlebaum |
+| Producer | Arthur Cantor, Bonnie Nelson Schwartz |
 | advertising | The Golden Group |
 | company manager | Harvey Elliott |
 | press representative | Ken Mandlebaum |
@@ -291,6 +370,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Schear |
+| Stage Manager | Kenneth L Peck |
 | production stage manager | Robert Schear |
 | stage manager | Kenneth L Peck |
 
@@ -302,6 +383,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Dick Vosburgh |
+| Conception | David Kernan |
+| Featured Songs with Lyrics | Bernard Dougall, Buddy DeSylva, Dorothy Fields, EY Harburg, Gus Kahn, Herbert Reynolds, Ira Gershwin, Jimmy McHugh, Johnny Mercer, Oscar Hammerstein II, Otto Harbach, P G Wodehouse |
+| Music | Jerome Kern |
+| Music Arrangements | Barry Booth, Chris Walker, Clive Chaplin, Jonathan Cohen, Peter Howard |
+| Photographer | Martha Swope |
+| Produced by arrangement with | Peter Wilson, Showpeople |
 | bookwriter | Dick Vosburgh |
 | conceiver | David Kernan |
 | production associate | Eric Friedheim |
@@ -345,14 +433,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-10-18"
-  closing: null
+  closing: "1934-10-20"
 counts:
   previews: null
   performances: 4
@@ -22,7 +22,7 @@ venues:
     - name: "Maxine Elliott's Theatre"
       city: "New York"
       start: "1934-10-18"
-      end: null
+      end: "1934-10-20"
       note: null
   pre_broadway:
     flagged: false
@@ -128,7 +128,27 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jose Aguilar"
+      performer: "Charles La+Torre"
+      person_id: "16607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Hipper"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "A Janitor"
+      performer: "Hume Cronyn"
+      person_id: "47793"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,12 +156,23 @@ people:
       role: "director (staging)"
       name: "\"ii\" Alan Williams"
       person_id: "1964"
+    - department: "direction"
+      role: "Staging"
+      name: "Alan Williams"
+      person_id: "1963"
     - department: "design"
       role: "scenic designer"
       name: "Louis Bromberg"
       person_id: "69005"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Louis Bromberg"
+      person_id: "69005"
   producers:
     - role: "producer"
+      name: "Marian T Carter"
+      person_id: "73249"
+    - role: "Producer"
       name: "Marian T Carter"
       person_id: "73249"
   crew: []
@@ -176,13 +207,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -210,12 +238,13 @@ sources:
 | --- | --- |
 | Opened | 1934-10-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-10-20 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Maxine Elliott's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -235,7 +264,9 @@ No pre-Broadway engagement recorded.
 | Helen Tyson | Katherine Squire |
 | Jerry Duggan | Clyde Franklin |
 | Jim Hipper | Meredith |
+| Jim Hipper | Burgess Meredith |
 | Joel Lambert | John Boyd |
+| Jose Aguilar | Charles La+Torre |
 | Marie Aguilar | Lisa Berenda |
 | Orange Juice Manager | Edward Forbes |
 | Unnamed role | Carlos La Torre |
@@ -244,7 +275,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Janitor | Hume Cronyn | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -254,18 +291,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alan Williams |
 | director (staging) | "ii" Alan Williams |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Louis Bromberg |
 | scenic designer | Louis Bromberg |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Marian T Carter |
 | producer | Marian T Carter |
 
 ## Stage Crew
@@ -280,6 +320,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Crump |
 | playwright | John Crump |
 
 ## Box Office
@@ -300,9 +341,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -311,7 +350,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

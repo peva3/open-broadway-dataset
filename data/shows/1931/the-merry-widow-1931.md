@@ -8,26 +8,26 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-09-07"
-  closing: null
+  closing: "1932-03-05"
 counts:
   previews: null
   performances: 32
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Erlanger's Theatre"
+      city: "New York"
+      start: "1931-09-07"
+      end: "1932-03-05"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Erlanger Theatre"
-        city: "Philadelphia"
-        start: "1931-09-07"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -318,6 +318,111 @@ people:
       start: null
       end: null
       note: null
+    - character: "Zo-Zo; Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Frances Baviello"
+      person_id: "34543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Danilo"
+      performer: "Donald Brian"
+      person_id: "24180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Camille de Jolidon"
+      performer: "Roy Cropper"
+      person_id: "96504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zu-Zu; Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Dhenise Delehante"
+      person_id: "23228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga"
+      performer: "Dean Dickens"
+      person_id: "22565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frou-Frou; Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Dorothy Duncan"
+      person_id: "25046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Popoff"
+      performer: "Hal Ford"
+      person_id: "42884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Head Waiter; Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Walter Franklyn"
+      person_id: "109064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clo-Clo; Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Therese Hyle"
+      person_id: "104278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marquis Cascada"
+      performer: "Sano Marco"
+      person_id: "98584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sapho; Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Frances Moore"
+      person_id: "34760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sonia"
+      performer: "Manilla Powers"
+      person_id: "71865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lo-Lo; Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Olga Schumacher"
+      person_id: "85797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fi-Fi; Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Theo Van Tassell"
+      person_id: "104090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nova Kovich"
+      performer: "William White"
+      person_id: "111704"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -334,15 +439,34 @@ people:
       role: "musical director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Kroll"
+      person_id: "69156"
     - department: "direction"
       role: "director (staging)"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "direction"
+      role: "Staging"
       name: "Milton Aborn"
       person_id: "80047"
     - department: "design"
       role: "scenic designer"
       name: "Brooks Costume Company"
       person_id: "13092"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Charles Baatz"
+      person_id: "15936"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Brooks Costume Company"
+      person_id: "13092"
+  producers:
+    - role: "Producer"
+      name: "The Civic Light Opera Company"
+      person_id: "pbp-theciviclightoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -375,13 +499,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -389,7 +510,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -407,7 +527,7 @@ sources:
 
 # The Merry Widow
 
-*Revival musical · opened 07 September 1931 at the Erlanger Theatre, Philadelphia*
+*Revival musical · opened 07 September 1931 at the Erlanger's Theatre, New York*
 
 ## Summary
 
@@ -420,26 +540,27 @@ The operetta has enjoyed extraordinary international success since its 1905 prem
 | --- | --- |
 | Opened | 1931-09-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-03-05 |
 | Performances | 32 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Erlanger's Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Erlanger Theatre | Philadelphia | 1931-09-07 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| Camille de Jolidon | Roy Cropper |
+| Clo-Clo; Guest, Servant, Marsovian Dancing Men, Marsovian T | Therese Hyle |
+| Fi-Fi; Guest, Servant, Marsovian Dancing Men, Marsovian T | Theo Van Tassell |
 | Frou-Frou | Dorothy Duncan |
+| Frou-Frou; Guest, Servant, Marsovian Dancing Men, Marsovian T | Dorothy Duncan |
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | Siegfried Langer |
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | Sigmund Glukoff |
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | Sylvia Gans |
@@ -465,10 +586,15 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | Otis Holwerk |
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | Rudy Glaisek |
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | Serge Ury |
+| Head Waiter; Guest, Servant, Marsovian Dancing Men, Marsovian T | Walter Franklyn |
 | Khadja | Edward Orchard |
+| Lo-Lo; Guest, Servant, Marsovian Dancing Men, Marsovian T | Olga Schumacher |
 | Margot | Mary Moss |
+| Marquis Cascada | Sano Marco |
 | Natalie | Ruth Altman |
 | Nish | Will Philbrick |
+| Nova Kovich | William White |
+| Olga | Dean Dickens |
 | Performer | Therese Hyle |
 | Performer | William White |
 | Performer | Dean Dickens |
@@ -477,9 +603,15 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Manilla Powers |
 | Performer | Roy Cropper |
 | Performer | Sano Marco |
+| Popoff | Hal Ford |
+| Prince Danilo | Donald Brian |
 | Raoul de St. Brioche | Milton Tully |
+| Sapho; Guest, Servant, Marsovian Dancing Men, Marsovian T | Frances Moore |
 | Sonia | Alice MacKenzie |
+| Sonia | Manilla Powers |
+| Zo-Zo; Guest, Servant, Marsovian Dancing Men, Marsovian T | Frances Baviello |
 | Zu-Zu | Dhenise Delehante |
+| Zu-Zu; Guest, Servant, Marsovian Dancing Men, Marsovian T | Dhenise Delehante |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -487,10 +619,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Kroll |
 | composer | Franz Lehár |
 | lyricist | Adrian Ross |
 | musical director | Louis Kroll |
@@ -499,17 +636,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Brooks Costume Company, Charles Baatz |
 | scenic designer | Brooks Costume Company |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | The Civic Light Opera Company |
 
 ## Stage Crew
 
@@ -523,6 +664,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Leo Stein, Victor Leon |
+| Music | Franz Lehár |
+| Source Material | Henri Meilhac |
 | bookwriter | Leo Stein |
 | lyrics (english) | Adrian Ross |
 
@@ -544,9 +688,7 @@ The operetta originally had no overture. Lehár wrote one for the 400th performa
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -554,9 +696,8 @@ The operetta originally had no overture. Lehár wrote one for the 400th performa
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

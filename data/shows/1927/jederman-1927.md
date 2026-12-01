@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-12-07"
-  closing: null
+  closing: "1927-12-31"
 counts:
   previews: null
   performances: 14
@@ -22,7 +22,7 @@ venues:
     - name: "Century Theatre"
       city: "New York"
       start: "1927-12-07"
-      end: null
+      end: "1927-12-31"
       note: null
   pre_broadway:
     flagged: false
@@ -177,6 +177,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Male Guest; Retainer of Everyman's Mother"
+      performer: "Othmar Biegler"
+      person_id: "86309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Tillie Losch"
+      person_id: "104912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cook; The Devil"
+      performer: "Ernst Matray"
+      person_id: "31666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lean Cousin; Poor Neighbor"
+      performer: "Hans Moser"
+      person_id: "43116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Guest; Retainer"
+      performer: "Erich Schilling"
+      person_id: "31324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Death; The Devil"
+      performer: "Vladimir Sokoloff"
+      person_id: "108275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fellowship (Gutergesell); Messenger"
+      performer: "Hermann Thimig"
+      person_id: "46868"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -189,6 +238,12 @@ people:
     - role: "producer"
       name: "Max Reinhardt"
       person_id: "77388"
+    - role: "Producer"
+      name: "Max Reinhardt"
+      person_id: "77388"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew: []
   orchestra: []
   replacements: []
@@ -225,7 +280,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -255,12 +309,13 @@ sources:
 | --- | --- |
 | Opened | 1927-12-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-12-31 |
 | Performances | 14 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Century Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -272,7 +327,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Chorister | Hans Thimig |
 | Cook | Ernst Matray |
+| Cook; The Devil | Ernst Matray |
 | Death | Vladimir Sokoloff |
+| Death; The Devil | Vladimir Sokoloff |
 | Debtor | Eduard Von Winterstein |
 | Debtor's Wife | Johanna Terwin Moissi |
 | Everyman (Jederman) | Alexander Moissi |
@@ -280,13 +337,18 @@ No pre-Broadway engagement recorded.
 | Faith | Lili Darvas |
 | Fat Cousin | Otto Wallburg |
 | Fellowship (Gutergesell) | Hermann Thimig |
+| Fellowship (Gutergesell); Messenger | Hermann Thimig |
 | Good-Deeds | Maria Solveg |
+| Lady | Tillie Losch |
 | Lady | Tilly Losch |
 | Lady | Elizabeth Alexandrowa |
 | Lady | Rosamond Pinchot |
 | Lean Cousin | Hans Moser |
+| Lean Cousin; Poor Neighbor | Hans Moser |
 | Lechery | Dagny Servaes |
 | Male Guest | Othmar Biegler |
+| Male Guest; Retainer | Erich Schilling |
+| Male Guest; Retainer of Everyman's Mother | Othmar Biegler |
 | Mammon | Arnold Korff |
 | Retainer | Erich Schilling |
 | Steward (Vogt) | Harald Kreutzberg |
@@ -297,6 +359,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -316,6 +382,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Gilbert Miller, Max Reinhardt |
 | producer | Max Reinhardt |
 
 ## Stage Crew
@@ -330,6 +397,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Einar Nilson |
+| Writer | Hugo Von Hofmannstahl |
 | playwright | Hugo Von Hofmannstahl |
 
 ## Box Office
@@ -350,7 +419,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

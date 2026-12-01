@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-10-24"
-  closing: null
+  closing: "1929-12-01"
 counts:
   previews: null
   performances: 51
@@ -22,7 +22,7 @@ venues:
     - name: "Irish Theatre"
       city: "New York"
       start: "1929-10-24"
-      end: null
+      end: "1929-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -198,6 +198,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "4th Soldier; Teddy Foran"
+      performer: "Ralph Cullinan"
+      person_id: "91036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Soldier; Kevin Kearney"
+      performer: "John Ferris"
+      person_id: "57447"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,10 +220,17 @@ people:
       role: "director"
       name: "Miceal Breathnach"
       person_id: "78396"
+    - department: "direction"
+      role: "Director"
+      name: "Miceal Breathnach"
+      person_id: "78396"
   producers:
     - role: "producer"
       name: "Inc. Irish Theatre"
       person_id: "48646"
+    - role: "Producer"
+      name: "Irish Theatre, Inc."
+      person_id: "pbp-irishtheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -245,7 +266,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -283,12 +303,13 @@ The Silver Tassie is a four-act Expressionist play about the First World War, wr
 | --- | --- |
 | Opened | 1929-10-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-12-01 |
 | Performances | 51 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Irish Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -302,10 +323,12 @@ No pre-Broadway engagement recorded.
 | 1st Soldier | James Metcalfe |
 | 1st Stretcher-Bearer | Pendleton Harrison |
 | 2nd Casualty | Leonard Austin |
+| 2nd Soldier; Kevin Kearney | John Ferris |
 | 2nd Stretcher-Bearer | Harry Wallace |
 | 3rd Soldier | Ned Lane |
 | 3rd Stretcher-Bearer | John Wynne |
 | 4th Soldier | Ralph Cullinan |
+| 4th Soldier; Teddy Foran | Ralph Cullinan |
 | 4th Stretcher-Bearer | Dajalna Montana |
 | Barney Bagnal | David Keating |
 | Harry Heegan, DCM | Sherling Oliver |
@@ -329,6 +352,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -337,6 +364,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Miceal Breathnach |
 | director | Miceal Breathnach |
 
 ## Design
@@ -347,6 +375,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Irish Theatre, Inc. |
 | producer | Inc. Irish Theatre |
 
 ## Stage Crew
@@ -361,6 +390,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sean O'Casey |
 | playwright | Sean O'Casey |
 
 ## Box Office
@@ -387,7 +417,6 @@ The play's study of Harry’s loss of many of his life’s hopes during and afte
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

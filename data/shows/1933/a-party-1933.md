@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-08-23"
-  closing: null
+  closing: "1933-09-30"
 counts:
   previews: null
   performances: 45
@@ -22,7 +22,7 @@ venues:
     - name: "Playhouse Theatre"
       city: "New York"
       start: "1933-08-23"
-      end: null
+      end: "1933-09-30"
       note: null
   pre_broadway:
     flagged: false
@@ -247,18 +247,46 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. MacDonald"
+      performer: "Mrs. Patrick Campbell"
+      person_id: "pbp-mrspatrickcampbell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at the Party"
+      performer: "Helena Glenn"
+      person_id: "45733"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Anthony John"
+      person_id: "pbp-anthonyjohn"
     - department: "design"
       role: "scenic designer"
+      name: "Livingston Platt"
+      person_id: "68124"
+    - department: "design"
+      role: "Scenic Design"
       name: "Livingston Platt"
       person_id: "68124"
   producers:
     - role: "producer"
       name: "Samuel Nirdlinger"
       person_id: "98396"
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Producer"
+      name: "Sam Nixon"
+      person_id: "98166"
   crew: []
   orchestra: []
   replacements: []
@@ -295,7 +323,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -325,12 +352,13 @@ sources:
 | --- | --- |
 | Opened | 1933-08-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-09-30 |
 | Performances | 45 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Playhouse Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -355,6 +383,7 @@ No pre-Broadway engagement recorded.
 | Guest at the Party | Elizabeth Dewing |
 | Guest at the Party | Florence Pierson |
 | Guest at the Party | Helen Glenn |
+| Guest at the Party | Helena Glenn |
 | Guest at the Party | Arthur Porter |
 | Guest at the Party | Mary Heberden |
 | Harley Angel | Reginald Carrington |
@@ -367,6 +396,7 @@ No pre-Broadway engagement recorded.
 | Miranda Clayfoot | Lora Baxter |
 | Mrs. Lynch | Jane Corcoran |
 | Mrs. MacDonald | Patrick Campbell |
+| Mrs. MacDonald | Mrs. Patrick Campbell |
 | Mrs. Mumford | Nelly Malcolm |
 | Powys | Wilfred Jessop |
 | Sir Philip Bay-Clender | Edward Crandall |
@@ -378,24 +408,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Anthony John |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Livingston Platt |
 | scenic designer | Livingston Platt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Sam Nixon, William A Brady |
 | producer | Samuel Nirdlinger |
 
 ## Stage Crew
@@ -410,6 +448,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ivor Novello |
 | playwright | Ivor Novello |
 
 ## Box Office
@@ -430,7 +469,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

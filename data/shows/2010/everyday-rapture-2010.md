@@ -9,12 +9,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-04-19"
   opening: "2010-04-29"
   closing: "2010-07-11"
 counts:
   previews: null
-  performances: 0
+  performances: 85
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -72,7 +72,33 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mennonette"
+      performer: "Lindsay Mendez"
+      person_id: "67859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mennonette"
+      performer: "Betsy Wolfe"
+      person_id: "10406"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Riley Costello"
+      person_id: "93410"
+      covers: null
+      start: null
+      end: null
+    - character: "Mennonette"
+      performer: "Natalie Weiss"
+      person_id: "83860"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -88,6 +114,22 @@ people:
       role: "music arranger"
       name: "Tom Kitt"
       person_id: "105470"
+    - department: "music"
+      role: "Musical Director"
+      name: "Marco Paguia"
+      person_id: "72206"
+    - department: "music"
+      role: "Conductor"
+      name: "Marco Paguia"
+      person_id: "72206"
+    - department: "music"
+      role: "Orchestrations & Arrangements"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Michael Rafter"
+      person_id: "79089"
     - department: "direction"
       role: "assistant director"
       name: "Austin Regan"
@@ -112,6 +154,50 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michele Lynch"
+      person_id: "79385"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Eric Sean Fogel"
+      person_id: "31250"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Austin Regan"
+      person_id: "7799"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director Of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -164,6 +250,66 @@ people:
       role: "costume designer"
       name: "Tom Broecker"
       person_id: "105310"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tom Broecker"
+      person_id: "105310"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ashley Hanson"
+      person_id: "7479"
+    - department: "design"
+      role: "Sound Design"
+      name: "Kurt Fischer"
+      person_id: "64212"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Projection Design"
+      name: "Darrel Maloney"
+      person_id: "21308"
+    - department: "design"
+      role: "Hair Design"
+      name: "John Barrett"
+      person_id: "56848"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Jonathan Collins"
+      person_id: "59113"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "David Withrow"
+      person_id: "22429"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Sporer"
+      person_id: "505"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Dan Scully"
+      person_id: "20743"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Make-Up"
+      name: "Tiffany Hicks"
+      person_id: "104887"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -171,6 +317,12 @@ people:
     - role: "producer (original)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Original Producer"
+      name: "Second Stage Theater"
+      person_id: "99201"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -181,6 +333,15 @@ people:
     - role: "production stage manager"
       name: "Richard C Rauscher"
       person_id: "92569"
+    - role: "Production Stage Manager"
+      name: "Richard Rauscher"
+      person_id: "93074"
+    - role: "Stage Manager"
+      name: "Bryce McDonald"
+      person_id: "13334"
+    - role: "Stage Manager"
+      name: "Francesca Russell"
+      person_id: "34916"
   orchestra:
     - instrument: "bass"
       performer: "Brian Hamm"
@@ -197,6 +358,26 @@ people:
     - instrument: "guitar"
       performer: "John Benthal"
       person_id: "56892"
+      chair: null
+    - instrument: "Piano"
+      performer: "Marco Paguia"
+      person_id: "72206"
+      chair: null
+    - instrument: "Bass"
+      performer: "Brian Hamm"
+      person_id: "12865"
+      chair: null
+    - instrument: "Drums"
+      performer: "Clint de Ganon"
+      person_id: "19149"
+      chair: null
+    - instrument: "Guitar"
+      performer: "John Benthal"
+      person_id: "56892"
+      chair: null
+    - instrument: "Violin/Guitar"
+      performer: "Joe Brent"
+      person_id: "56248"
       chair: null
   replacements: []
 box_office:
@@ -317,11 +498,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -359,9 +538,10 @@ Everyday Rapture is a musical with a book written by Sherie Rene Scott and Dick 
 | Field | Value |
 | --- | --- |
 | Opened | 2010-04-29 |
-| Previewed from | — |
+| Previewed from | 2010-04-19 |
+| Previews | unknown |
 | Closed | 2010-07-11 |
-| Performances | unknown |
+| Performances | 85 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -375,6 +555,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Mennonette | Betsy Wolfe |
+| Mennonette | Lindsay Mendez |
 | Performer | Betsy Wolfe |
 | Performer | Eamon Foley |
 | Performer | Lindsay Mendez |
@@ -386,12 +568,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mennonette | Natalie Weiss | Understudy/Swing |
+| Understudy | Riley Costello | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Marco Paguia |
+| Music Supervisor | Michael Rafter |
+| Musical Director | Marco Paguia |
+| Orchestrations & Arrangements | Tom Kitt |
 | conductor | Marco Paguia |
 | music arranger | Tom Kitt |
 | musical supervisor | Michael Rafter |
@@ -400,6 +593,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Austin Regan |
+| Associate Choreographer | Eric Sean Fogel |
+| Choreographer | Michele Lynch |
+| Director | Michael Mayer |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director Of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | assistant director | Austin Regan |
 | associate choreographer | Eric Sean Fogel |
 | choreographer | Michele Lynch |
@@ -411,6 +615,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Craig Stelzenmuller |
+| Associate Costume Designer | David Withrow |
+| Associate Lighting Designer | Aaron Sporer, Paul Toben |
+| Associate Projection Designer | Dan Scully |
+| Associate Set Designer | Jonathan Collins |
+| Associate Sound Designer | Drew Levy |
+| Costume Design | Tom Broecker |
+| Hair Design | John Barrett |
+| Lighting Design | Kevin Adams |
+| Make-Up | Tiffany Hicks |
+| Projection Design | Darrel Maloney |
+| Sound Design | Ashley Hanson, Brian Ronan, Kurt Fischer |
 | assistant lighting designer | Craig Stelzenmuller |
 | associate costume designer | David Withrow |
 | associate lighting designer | Paul Toben |
@@ -429,6 +645,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Jim Carnahan |
+| Advertising | SpotCo |
+| Company Manager | Carly DiFulvio Allen |
+| General Manager | Rebecca Habel |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Original Casting | Melcap Casting |
+| Original Producer | Second Stage Theater |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Inc. Spotco |
 | casting (additional) | Jim Carnahan C.S.A. |
 | casting (original) | Melcap Casting |
@@ -444,6 +671,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Richard Rauscher |
+| Stage Manager | Bryce McDonald, Francesca Russell |
 | production manager | Aurora Productions |
 | production stage manager | Richard C Rauscher |
 | stage manager | Bryce McDonald |
@@ -452,6 +681,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Brian Hamm |
+| Drums | Clint de Ganon |
+| Guitar | John Benthal |
+| Piano | Marco Paguia |
+| Violin/Guitar | Joe Brent |
 | bass | Brian Hamm |
 | drums | Clint de Ganon |
 | guitar | John Benthal |
@@ -461,6 +695,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Co-Author | Dick Scanlan, Sherie Rene Scott |
+| Dance Captain | Lindsay Mendez |
+| Magic Consultant | Steve Cuiffo |
+| Music Coordinator | Michael Keller |
+| Music Copying | Colleen Darnall |
+| Photographer | Joan Marcus |
+| Production Management | Aurora Productions |
+| Set Design | Christine Jones |
+| Synthesizer Programmer | Randy Cohen |
 | bookwriter | Sherie Rene Scott |
 | dance captain | Lindsay Mendez |
 | magic consultant | Steve Cuiffo |
@@ -508,13 +751,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

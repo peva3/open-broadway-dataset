@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-10-07"
-  closing: null
+  closing: "1929-11-16"
 counts:
   previews: null
   performances: 49
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1929-10-07"
-      end: null
+      end: "1929-11-16"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sister's Husband"
+      performer: "Herbert Biberman"
+      person_id: "46530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna"
+      performer: "Alice Brady"
+      person_id: "3166"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,10 +129,17 @@ people:
       role: "director (staging)"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Staging"
+      name: "Philip Moeller"
+      person_id: "89798"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -155,7 +176,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -185,12 +205,13 @@ sources:
 | --- | --- |
 | Opened | 1929-10-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-11-16 |
 | Performances | 49 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -202,6 +223,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Guard | Charles C Leatherbee |
 | Anna | Alice Brady |
+| Anna | Alice Brady |
 | Another Guard | Robert Norton |
 | First Prisoner | Claude Rains |
 | Karl | Otto Kruger |
@@ -209,6 +231,7 @@ No pre-Broadway engagement recorded.
 | Marie's Sister | Gale Sondergaard |
 | Richard | Frank Conroy |
 | Second Prisoner | Philip Leigh |
+| Sister's Husband | Herbert Biberman |
 | Sister's Husband | Herbert J Biberman |
 | Sister's Husband | Larry Fletcher |
 
@@ -218,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -226,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Philip Moeller |
 | director (staging) | Philip Moeller |
 
 ## Design
@@ -236,6 +264,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -250,6 +279,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | Ruth Langner |
+| Writer | Leonhard Frank |
 | playwright | Leonhard Frank |
 
 ## Box Office
@@ -270,7 +301,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

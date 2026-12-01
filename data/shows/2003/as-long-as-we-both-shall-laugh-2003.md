@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-02-23"
   opening: "2003-04-07"
   closing: "2003-05-26"
 counts:
-  previews: null
+  previews: 9
   performances: 15
   intermissions: 0
 runtime_minutes: null
@@ -53,6 +53,46 @@ people:
       role: "roundabout director of artistic development / casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jennifer Werner"
+      person_id: "54624"
+    - department: "direction"
+      role: "Roundabout Casting Director"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "sound designer"
       name: "Fitz Patton"
@@ -65,12 +105,39 @@ people:
       role: "costume designer"
       name: "Robin L McGee"
       person_id: "95148"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robin L McGee"
+      person_id: "95148"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mike Baldassari"
+      person_id: "79566"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
   producers:
     - role: "associate producer"
       name: "Grant Niman"
       person_id: "41819"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Creative Producer"
+      name: "David Hirschi"
+      person_id: "pbp-davidhirschi"
+    - role: "Associate Producer"
+      name: "Lovely Jewsbury"
+      person_id: "pbp-lovelyjewsbury"
+    - role: "Associate Producer"
+      name: "Grant Niman"
+      person_id: "41819"
   crew:
     - role: "production stage manager"
+      name: "Jay Adler"
+      person_id: "53230"
+    - role: "Production Stage Manager"
       name: "Jay Adler"
       person_id: "53230"
   orchestra: []
@@ -177,7 +244,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -206,7 +272,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2003-04-07 |
-| Previewed from | — |
+| Previewed from | 2003-02-23 |
+| Previews | 9 |
 | Closed | 2003-05-26 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -230,6 +297,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -238,6 +309,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jennifer Werner |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Casting Director | Jim Carnahan |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | choreographer | Jennifer Werner |
 | roundabout director of artistic development / casting | Jim Carnahan |
 | roundabout director of marketing | David B Steffen |
@@ -246,6 +327,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robin L McGee |
+| Lighting Design | Mike Baldassari |
+| Sound Design | Fitz Patton |
 | costume designer | Robin L McGee |
 | lighting designer | Mike Baldassari |
 | sound designer | Fitz Patton |
@@ -254,6 +338,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate Producer | Grant Niman, Lovely Jewsbury |
+| Creative Producer | David Hirschi |
+| General Manager | Catharine Guiher |
+| General Press Representative | Aperture Public Relations |
+| Marketing Consultant | HHC Marketing |
+| Press Representative | Adrian Bryan Brown, Dennis Crowley, Kara Greenberg, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | associate producer | Grant Niman |
 | general manager | Catharine Guiher |
 | general press representative | Boneau  Bryan Brown |
@@ -264,6 +357,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jay Adler |
 | production stage manager | Jay Adler |
 
 ## Orchestra
@@ -274,6 +368,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Acting Coach | Ivana Chubbuck |
+| Creative Consultant | Buzz Nutley, Jeffrey Sweet, Jimmy Brogan |
+| Creator and Writer | Yakov Smirnoff |
+| Production Consultant | BT McNicholl |
+| Scenic Consultant | Eric Renschler |
 | creative consultant | Jeffrey Sweet |
 | playwright | Yakov Smirnoff |
 | presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -311,7 +410,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

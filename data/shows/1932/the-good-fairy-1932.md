@@ -86,6 +86,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lu"
+      performer: "Ada May"
+      person_id: "pbp-adamay"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Metz"
+      performer: "Thomas Braidon"
+      person_id: "104370"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,12 +108,26 @@ people:
       role: "director (staging)"
       name: "Lionel Bevans"
       person_id: "67899"
+    - department: "direction"
+      role: "Staging"
+      name: "Lionel Bevans"
+      person_id: "67899"
     - department: "design"
       role: "scenic designer"
       name: "Joseph Urban"
       person_id: "60074"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
   producers:
     - role: "producer"
+      name: "O E Wee"
+      person_id: "85604"
+    - role: "Producer"
+      name: "Jules J Leventhal"
+      person_id: "60868"
+    - role: "Producer"
       name: "O E Wee"
       person_id: "85604"
   crew: []
@@ -175,6 +203,7 @@ Ferenc Molnár wrote The Good Fairy, originally A jó tündér, in 1930. The Eng
 | --- | --- |
 | Opened | 1932-11-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 68 |
 | Intermissions | 0 |
@@ -191,11 +220,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Dr. Metz | Thomas A Braidon |
+| Dr. Metz | Thomas Braidon |
 | Dr. Sporum | Charles A Francis |
 | Karoline | Hilda Plowright |
 | Konrad | Robert T Haines |
 | Law Clerk | John Lynds |
 | Lu | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Lu | Ada May |
 | The Head Waiter | John Eldredge |
 | Underwaiter | Salo Douday |
 
@@ -205,6 +236,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -213,18 +248,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lionel Bevans |
 | director (staging) | Lionel Bevans |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Joseph Urban |
 | scenic designer | Joseph Urban |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jules J Leventhal, O E Wee |
 | producer | O E Wee |
 
 ## Stage Crew
@@ -239,6 +277,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | Jane Hinton |
+| Writer | Ferenc Molnár |
 | playwright | Ferenc Molnár |
 
 ## Box Office

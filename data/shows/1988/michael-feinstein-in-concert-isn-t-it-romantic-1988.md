@@ -7,11 +7,11 @@ aliases: []
 show_type: "concert"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1988-10-05"
-  closing: null
+  closing: "1988-11-06"
 counts:
   previews: null
   performances: 39
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1988-10-05"
-      end: null
+      end: "1988-11-06"
       note: null
   pre_broadway:
     flagged: false
@@ -53,8 +53,44 @@ people:
       role: "orchestrator (additional orchestrations)"
       name: "John Oddo"
       person_id: "58267"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joel Silberman"
+      person_id: "56616"
+    - department: "music"
+      role: "Conductor"
+      name: "Joel Silberman"
+      person_id: "56616"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ian Finkel"
+      person_id: "47913"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Joseph Gianono"
+      person_id: "59615"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Pete Levin"
+      person_id: "pbp-petelevin"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Johnny Mandel"
+      person_id: "pbp-johnnymandel"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "John Oddo"
+      person_id: "58267"
     - department: "direction"
       role: "director (staging)"
+      name: "Christopher Chadman"
+      person_id: "18039"
+    - department: "direction"
+      role: "Staging"
       name: "Christopher Chadman"
       person_id: "18039"
     - department: "design"
@@ -69,8 +105,26 @@ people:
       role: "sound designer"
       name: "Daryl Bornstein"
       person_id: "21359"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Design"
+      name: "Daryl Bornstein"
+      person_id: "21359"
   producers:
     - role: "producer"
+      name: "Jonathan Scharer"
+      person_id: "59192"
+    - role: "Producer"
+      name: "Ron Delsener"
+      person_id: "95614"
+    - role: "Producer"
       name: "Jonathan Scharer"
       person_id: "59192"
   crew:
@@ -80,6 +134,12 @@ people:
     - role: "production manager"
       name: "Sam Ellis"
       person_id: "98076"
+    - role: "Production Manager"
+      name: "Sam Ellis"
+      person_id: "98076"
+    - role: "Production Stage Manager"
+      name: "Kenneth Cox"
+      person_id: "63316"
   orchestra:
     - instrument: "drums"
       performer: "Dave Ratajczak"
@@ -94,6 +154,26 @@ people:
       person_id: "56860"
       chair: null
     - instrument: "woodwinds"
+      performer: "Ralph Olsen"
+      person_id: "91147"
+      chair: null
+    - instrument: "Piano"
+      performer: "Joel Silberman"
+      person_id: "56616"
+      chair: null
+    - instrument: "Bass"
+      performer: "David Finck"
+      person_id: "21731"
+      chair: null
+    - instrument: "Drums"
+      performer: "Dave Ratajczak"
+      person_id: "21438"
+      chair: null
+    - instrument: "Guitar"
+      performer: "John Basile"
+      person_id: "56860"
+      chair: null
+    - instrument: "Woodwinds"
       performer: "Ralph Olsen"
       person_id: "91147"
       chair: null
@@ -155,7 +235,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -177,7 +256,7 @@ sources:
 
 # Michael Feinstein in Concert: "Isn't It Romantic"
 
-*Original concert · opened 05 October 1988 at the Booth Theatre (Broadway), New York*
+*Original concert · opened 05 October 1988 at the Booth Theatre, New York*
 
 ## Run
 
@@ -185,12 +264,13 @@ sources:
 | --- | --- |
 | Opened | 1988-10-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1988-11-06 |
 | Performances | 39 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -208,10 +288,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | John Oddo, Johnny Mandel, Joseph Gianono, Larry Hochman, Pete Levin |
+| Conductor | Joel Silberman |
+| Music Orchestrations | Ian Finkel |
+| Musical Director | Joel Silberman |
 | conductor | Joel Silberman |
 | orchestrator | Ian Finkel |
 | orchestrator (additional orchestrations) | John Oddo |
@@ -220,12 +308,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Christopher Chadman |
 | director (staging) | Christopher Chadman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Beverly Emmons |
+| Scenic Design | Andrew Jackness |
+| Sound Design | Daryl Bornstein |
 | lighting designer | Beverly Emmons |
 | scenic designer | Andrew Jackness |
 | sound designer | Daryl Bornstein |
@@ -234,6 +326,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| General Manager | David, Strong, Warner, Inc. |
+| General Press Representative | The Joshua Ellis Office |
+| Press Representative | Adrian Bryan Brown, Jackie Green |
+| Producer | Jonathan Scharer, Ron Delsener |
 | advertising | LeDonne  Wilner |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -243,6 +340,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Sam Ellis |
+| Production Stage Manager | Kenneth Cox |
 | production manager | Sam Ellis |
 | production stage manager | Kenneth Cox |
 
@@ -250,6 +349,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | David Finck |
+| Drums | Dave Ratajczak |
+| Guitar | John Basile |
+| Piano | Joel Silberman |
+| Woodwinds | Ralph Olsen |
 | bass | David Finck |
 | drums | Dave Ratajczak |
 | guitar | John Basile |
@@ -259,6 +363,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Manager | C. Winston Simone |
+| Production Supervisor | Christopher Chadman |
+| Special Arrangements | Joel Silberman, Stan Freeman |
+| Special Material | Bruce Vilanch |
+| Xylophone | Ian Finkel |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -292,7 +401,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

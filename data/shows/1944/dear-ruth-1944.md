@@ -100,6 +100,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Michael Road"
+      person_id: "79114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Otis Bigelow"
+      person_id: "86311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Augusta Dabney"
+      person_id: "7685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anthony Carr"
+      person_id: "pbp-anthonycarr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Helen MacKellar"
+      person_id: "45395"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,23 +143,47 @@ people:
       role: "music arranger"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "music"
+      role: "Conductor"
+      name: "Alexander Haas"
+      person_id: "2634"
     - department: "direction"
       role: "director"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "direction"
+      role: "Director"
       name: "Moss Hart"
       person_id: "81986"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
       name: "Joseph M Hyman"
       person_id: "59794"
+    - role: "Producer"
+      name: "Joseph M Hyman"
+      person_id: "59794"
+    - role: "Producer"
+      name: "Bernard Hart"
+      person_id: "9612"
   crew:
     - role: "stage manager"
       name: "Paul Roberts"
       person_id: "87946"
     - role: "assistant stage manager"
+      name: "Sterling Mace"
+      person_id: "101455"
+    - role: "Stage Manager"
+      name: "Paul Roberts"
+      person_id: "87946"
+    - role: "Assistant Stage Manager"
       name: "Sterling Mace"
       person_id: "101455"
   orchestra: []
@@ -198,6 +257,7 @@ Dear Ruth is a successful 1944 Broadway play written by Norman Krasna. It ran fo
 | --- | --- |
 | Opened | 1944-12-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-07-27 |
 | Performances | 680 |
 | Intermissions | 0 |
@@ -223,6 +283,11 @@ No pre-Broadway engagement recorded.
 | Mrs. Edith Wilkins | Phyllis Povah |
 | Ruth Wilkins | Virginia Gilmore |
 | Sgt. Chuck Vincent | Richard McCracken |
+| Unnamed role | Helen MacKellar |
+| Unnamed role | Augusta Dabney |
+| Unnamed role | Michael Road |
+| Unnamed role | Otis Bigelow |
+| Unnamed role | Anthony Carr |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -230,28 +295,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Alexander Haas |
 | music arranger | Alexander Haas |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Moss Hart |
 | director | Moss Hart |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| General Manager | Al Goldin |
+| Press Representative | Mary Ward, Michel Mok |
+| Producer | Bernard Hart, Joseph M Hyman |
 | advertising | Lawrence Weiner |
 | general manager | Al Goldin |
 | press representative | Mary Ward |
@@ -261,6 +337,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Sterling Mace |
+| Stage Manager | Paul Roberts |
 | assistant stage manager | Sterling Mace |
 | stage manager | Paul Roberts |
 
@@ -272,6 +350,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Bianca Stroock |
+| Music Arrangement | Alexander Haas |
+| Writer | Norman Krasna |
 | costume supervisor | Bianca Stroock |
 | playwright | Norman Krasna |
 | theatre owner / operator | Gilbert Miller |

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-12-25"
-  closing: null
+  closing: "1935-01-05"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1934-12-25"
-      end: null
+      end: "1935-01-05"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A German Assistant Hotel Manager"
+      performer: "Frederick De Cordova"
+      person_id: "36901"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,8 +108,16 @@ people:
       role: "director (staging)"
       name: "Clifford Brooke"
       person_id: "19059"
+    - department: "direction"
+      role: "Staging"
+      name: "Clifford Brooke"
+      person_id: "19059"
     - department: "design"
       role: "scenic designer"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Scenic Designer"
       name: "John Root"
       person_id: "58457"
   producers:
@@ -110,6 +125,9 @@ people:
       name: "DW Lederman"
       person_id: "20401"
     - role: "producer"
+      name: "Harold K Berg"
+      person_id: "43332"
+    - role: "Producer"
       name: "Harold K Berg"
       person_id: "43332"
   crew: []
@@ -148,7 +166,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +195,13 @@ sources:
 | --- | --- |
 | Opened | 1934-12-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-01-05 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -194,6 +212,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A German Assistant Hotel Manager | Fred De Cordova |
+| A German Assistant Hotel Manager | Frederick De Cordova |
 | A German Waiter | Walter Crane |
 | Amy Minton | Spring Byington |
 | Basil Gainsborough | Harry Green |
@@ -209,6 +228,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -217,18 +240,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Clifford Brooke |
 | director (staging) | Clifford Brooke |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Harold K Berg |
 | producer | Harold K Berg |
 | producer (in association with) | DW Lederman |
 
@@ -244,6 +270,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | DW Lederman |
+| Writer | Sarah B Smith, Viola Brothers Shore |
 | playwright | Sarah B Smith |
 
 ## Box Office
@@ -264,7 +292,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1954-05-13"
       end: "1956-11-24"
@@ -303,7 +303,104 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Stephen Douglass"
+      person_id: "101249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Poopsie; Singer"
+      performer: "Rae Allen"
+      person_id: "90908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie"
+      performer: "Ralph W Chambers"
+      person_id: "91214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Helper; Singer"
+      performer: "Jack Drummond"
+      person_id: "50208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe; Singer"
+      performer: "Ralph Farnworth"
+      person_id: "91056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Ford"
+      person_id: "90518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Eddie"
+      performer: "Jim Hutchison"
+      person_id: "55494"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Hasler; Pop"
+      performer: "Ralph W Chambers"
+      person_id: "91214"
+      covers: null
+      start: null
+      end: null
+    - character: "Salesman"
+      performer: "John Ford"
+      person_id: "90518"
+      covers: null
+      start: null
+      end: null
+    - character: "2nd Helper"
+      performer: "Eric Kristen"
+      person_id: "31184"
+      covers: null
+      start: null
+      end: null
+    - character: "Mae"
+      performer: "Mara Landi"
+      person_id: "71956"
+      covers: null
+      start: null
+      end: null
+    - character: "Gladys"
+      performer: "Shirley MacLaine"
+      person_id: "99932"
+      covers: null
+      start: null
+      end: null
+    - character: "Hines"
+      performer: "Stanley Prager"
+      person_id: "100933"
+      covers: null
+      start: null
+      end: null
+    - character: "Brenda"
+      performer: "Mary Roche"
+      person_id: "76219"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie"
+      performer: "Gordon Woodburn"
+      person_id: "41372"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -323,6 +420,18 @@ people:
       role: "dance music arranger"
       name: "Roger Adams"
       person_id: "95337"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "Musical Director"
+      name: "Philip Ingalls"
+      person_id: "pbp-philipingalls"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "choreographer"
       name: "Bob Fosse"
@@ -331,20 +440,174 @@ people:
       role: "director"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Bob Fosse"
+      person_id: "11992"
     - department: "design"
       role: "scenic designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Design"
       name: "Lemuel Ayers"
       person_id: "65915"
   producers:
     - role: "producer"
       name: "Harold S Prince"
       person_id: "43416"
+    - role: "Producer"
+      name: "Frederick Brisson"
+      person_id: "36879"
+    - role: "Producer"
+      name: "Robert E Griffith"
+      person_id: "94023"
+    - role: "Producer"
+      name: "Harold Prince"
+      person_id: "43400"
   crew:
     - role: "stage manager"
       name: "Dennis Murray"
       person_id: "23058"
+    - role: "Stage Manager"
+      name: "Jean Barrere"
+      person_id: "53430"
+    - role: "Stage Manager"
+      name: "Fred Hebert"
+      person_id: "36442"
+    - role: "Stage Manager"
+      name: "Dennis Murray"
+      person_id: "23058"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Ford"
+      person_id: "90518"
+      character: "1st Helper"
+    - role: "Replacement Performer"
+      name: "Jim Hutchison"
+      person_id: "55494"
+      character: "2nd Helper"
+    - role: "Replacement Performer"
+      name: "Julie Wilson"
+      person_id: "61255"
+      character: "Babe Williams"
+    - role: "Replacement Performer"
+      name: "Patricia Marshall"
+      person_id: "87043"
+      character: "Babe Williams"
+    - role: "Replacement Performer"
+      name: "Mary Stanton"
+      person_id: "76264"
+      character: "Brenda; Babe Williams"
+    - role: "Replacement Performer"
+      name: "Betty Buday"
+      person_id: "10515"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Bill Sumner"
+      person_id: "11299"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Doris Lorenz"
+      person_id: "24715"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Alton Ruff"
+      person_id: "4060"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Phil Gerard"
+      person_id: "89575"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Charlene Hargrove"
+      person_id: "pbp-charlenehargrove"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Cordelia Ware"
+      person_id: "pbp-cordeliaware"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Jack Warren Konzal"
+      person_id: "pbp-jackwarrenkonzal"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Lynda Lynch"
+      person_id: "70378"
+      character: "Dancer; Gladys"
+    - role: "Replacement Performer"
+      name: "Carmen Alvarez"
+      person_id: "14601"
+      character: "Dancer; Poopsie"
+    - role: "Replacement Performer"
+      name: "Ken Leroy"
+      person_id: "63185"
+      character: "Dancer; Worker"
+    - role: "Replacement Performer"
+      name: "Helen Gallagher"
+      person_id: "45199"
+      character: "Gladys"
+    - role: "Replacement Performer"
+      name: "Gordon Woodburn"
+      person_id: "41372"
+      character: "Joe"
+    - role: "Replacement Performer"
+      name: "Ruth Gillette"
+      person_id: "97170"
+      character: "Mabel"
+    - role: "Replacement Performer"
+      name: "Patricia Marand"
+      person_id: "87041"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Fred Hillebrand"
+      person_id: "36449"
+      character: "Salesman"
+    - role: "Replacement Performer"
+      name: "Deedy Irwin"
+      person_id: "22782"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Jack Matthews"
+      person_id: "50473"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Michele Burke"
+      person_id: "79375"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Basha Regis"
+      person_id: "8652"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Colleen O'Connor"
+      person_id: "19362"
+      character: "Singer; Mabel"
+    - role: "Replacement Performer"
+      name: "Delbert Anderson"
+      person_id: "22834"
+      character: "Singer; Prez"
+    - role: "Replacement Performer"
+      name: "Art Carroll"
+      person_id: "6781"
+      character: "Singer; Sid Sorokin"
+    - role: "Replacement Performer"
+      name: "Frank Derbas"
+      person_id: "35383"
+      character: "Worker"
 box_office:
   source: null
   first_week: null
@@ -434,11 +697,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -463,7 +724,7 @@ sources:
 
 # The Pajama Game
 
-*Original musical · opened 13 May 1954 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 13 May 1954 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -478,11 +739,12 @@ The original West End production opened at the London Coliseum on October 13, 19
 | --- | --- |
 | Opened | 1954-05-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-11-24 |
 | Performances | 1,063 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -493,11 +755,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Helper; Singer | Jack Drummond |
 | 2nd Helper | Buzz Miller |
 | 2nd Helper | Erik Kristen |
 | Babe Williams | Janis Paige |
 | Brenda | Marion Colby |
 | Charlie | Ralph Chambers |
+| Charlie | Ralph W Chambers |
 | Dancer | Carmen Alvarez |
 | Dancer | Dale Moreda |
 | Dancer | Eric Kristen |
@@ -509,13 +773,16 @@ No pre-Broadway engagement recorded.
 | Dancer | Ben Vargas |
 | Dancer | Robert Evans |
 | Dancer | Shirley MacLaine |
+| Dancer; Eddie | Jim Hutchison |
 | Eddie | Jim Hutchison |
 | Gladys | Carol Haney |
 | Hasler | Ralph Dunn |
 | Hines | Eddie Foy Jr. |
+| Joe; Singer | Ralph Farnworth |
 | Mabel | Reta Shaw |
 | Mae | Thelma Pelish |
 | Poopsie | Rae Allen |
+| Poopsie; Singer | Rae Allen |
 | Pop | William David |
 | Prez | Stanley Prager |
 | Salesman | Jack Waldron |
@@ -528,21 +795,68 @@ No pre-Broadway engagement recorded.
 | Singer | Mara Landi |
 | Singer | Mary Roche |
 | Singer | Mary Stanton |
+| Singer | John Ford |
 | Singer | Ralph Farnworth |
 | Singer | Rudy Adamo |
 | Singer | Sara Dillon |
+| Unnamed role | Stephen Douglass |
 | Worker | Peter Gennaro |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 2nd Helper | Eric Kristen | Understudy/Swing |
+| Brenda | Mary Roche | Understudy/Swing |
+| Charlie | Gordon Woodburn | Understudy/Swing |
+| Gladys | Shirley MacLaine | Understudy/Swing |
+| Hasler; Pop | Ralph W Chambers | Understudy/Swing |
+| Hines | Stanley Prager | Understudy/Swing |
+| Mae | Mara Landi | Understudy/Swing |
+| Salesman | John Ford | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Helper | John Ford | Replacement Performer |
+| 2nd Helper | Jim Hutchison | Replacement Performer |
+| Babe Williams | Julie Wilson | Replacement Performer |
+| Babe Williams | Patricia Marshall | Replacement Performer |
+| Brenda; Babe Williams | Mary Stanton | Replacement Performer |
+| Dancer | Betty Buday | Replacement Performer |
+| Dancer | Bill Sumner | Replacement Performer |
+| Dancer | Doris Lorenz | Replacement Performer |
+| Dancer | Alton Ruff | Replacement Performer |
+| Dancer | Phil Gerard | Replacement Performer |
+| Dancer | Charlene Hargrove | Replacement Performer |
+| Dancer | Cordelia Ware | Replacement Performer |
+| Dancer | Jack Warren Konzal | Replacement Performer |
+| Dancer; Gladys | Lynda Lynch | Replacement Performer |
+| Dancer; Poopsie | Carmen Alvarez | Replacement Performer |
+| Dancer; Worker | Ken Leroy | Replacement Performer |
+| Gladys | Helen Gallagher | Replacement Performer |
+| Joe | Gordon Woodburn | Replacement Performer |
+| Mabel | Ruth Gillette | Replacement Performer |
+| Performer | Patricia Marand | Replacement Performer |
+| Salesman | Fred Hillebrand | Replacement Performer |
+| Singer | Deedy Irwin | Replacement Performer |
+| Singer | Jack Matthews | Replacement Performer |
+| Singer | Michele Burke | Replacement Performer |
+| Singer | Basha Regis | Replacement Performer |
+| Singer; Mabel | Colleen O'Connor | Replacement Performer |
+| Singer; Prez | Delbert Anderson | Replacement Performer |
+| Singer; Sid Sorokin | Art Carroll | Replacement Performer |
+| Worker | Frank Derbas | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Don Walker |
+| Musical Director | Harold Hastings, Philip Ingalls |
 | dance music arranger | Roger Adams |
 | lyricist | Jerry Ross |
 | musical director | Hal Hastings |
@@ -552,6 +866,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Bob Fosse |
+| Director | George Abbott, Jerome Robbins |
 | choreographer | Bob Fosse |
 | director | Jerome Robbins |
 
@@ -559,12 +875,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lemuel Ayers |
+| Scenic Design | Lemuel Ayers |
 | scenic designer | Lemuel Ayers |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Casting | Judith Abbott, Mary Wharton |
+| Company Manager | Richard Horner |
+| General Manager | Carl Fisher |
+| Press Representative | Howard Newman, Reuben Rabinovitch |
+| Producer | Frederick Brisson, Harold Prince, Robert E Griffith |
 | casting | Mary Wharton |
 | company manager | Richard Horner |
 | general manager | Carl Fisher |
@@ -575,6 +898,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Dennis Murray, Fred Hebert, Jean Barrere |
 | stage manager | Dennis Murray |
 
 ## Orchestra
@@ -585,6 +909,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel "7 1/2 Cents" | Richard Bissell |
+| Book | George Abbott, Richard Bissell |
+| Dance Arrangements | Roger Adams |
+| Lyrics | Jerry Ross, Richard Adler |
+| Music | Jerry Ross, Richard Adler |
+| Music Contractor | Sol Gusikoff |
 | assistant to mr. ayers (costumes) | Frank Thompson |
 | assistant to mr. ayers (scenery) | Robert O'Hearn |
 | assistant to mr. fosse | Zoya Leporska |
@@ -626,13 +956,12 @@ Back at the factory, the girls reassure Hines, who is personally offended by the
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

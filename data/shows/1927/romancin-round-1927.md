@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-10-03"
-  closing: null
+  closing: "1927-10-22"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1927-10-03"
-      end: null
+      end: "1927-10-22"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lieut. \"Bud\" Monarhan, U.S.N."
+      performer: "Charles W Ritchie"
+      person_id: "17187"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,8 +143,15 @@ people:
       role: "director"
       name: "CT Davis"
       person_id: "13938"
+    - department: "direction"
+      role: "Director"
+      name: "CT Davis"
+      person_id: "13938"
   producers:
     - role: "producer"
+      name: "L Lawrence Weber"
+      person_id: "64357"
+    - role: "Producer"
       name: "L Lawrence Weber"
       person_id: "64357"
   crew: []
@@ -176,7 +190,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -206,12 +219,13 @@ sources:
 | --- | --- |
 | Opened | 1927-10-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-10-22 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -230,6 +244,7 @@ No pre-Broadway engagement recorded.
 | George Spelvin | Francis Herbert |
 | Gunner's Mate James Dade, U.S.N. | Theodore Westman |
 | Lieut. "Bud" Monarhan, U.S.N | Charles Ritchie |
+| Lieut. "Bud" Monarhan, U.S.N. | Charles W Ritchie |
 | Lieut. Commander Ralph Hanscomb, U.S.N | Fleming Ward |
 | Neena Dobson | Helen MacKellar |
 | Phillip Dobson | Matt Hanley |
@@ -242,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | CT Davis |
 | director | CT Davis |
 
 ## Design
@@ -260,6 +280,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | L Lawrence Weber |
 | producer | L Lawrence Weber |
 
 ## Stage Crew
@@ -274,6 +295,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Conrad Westervelt |
 | playwright | Conrad Westervelt |
 
 ## Box Office
@@ -294,7 +316,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -124,6 +124,7 @@ Quiet City, a video game developed by Increpare Games
 | --- | --- |
 | Opened | 1939-04-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-04-23 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -146,6 +147,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -175,7 +180,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music | Aaron Copland |
 
 ## Box Office
 

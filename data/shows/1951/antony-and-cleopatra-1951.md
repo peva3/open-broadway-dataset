@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1951-12-20"
   opening: "1951-12-20"
   closing: "1952-04-13"
 counts:
@@ -310,6 +310,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Clown; Pirate"
+      performer: "Timothy Bateson"
+      person_id: "105033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant to Cleopatra; Soldier"
+      performer: "John Dearth"
+      person_id: "57255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sentry to Antony; Soldier"
+      performer: "John Dunbar"
+      person_id: "57326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant to Cleopatra; Nubian Messenger"
+      performer: "Cy Grant"
+      person_id: "20161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sentry to Antony; Soldier"
+      performer: "Paul Homer"
+      person_id: "87699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sentry to Caesar; Soldier; Soldier of Caesar"
+      performer: "Oliver Hunter"
+      person_id: "85976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate; Soldier"
+      performer: "Colin Kemball"
+      person_id: "19325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger; Sentry to Antony"
+      performer: "Alec McCowen"
+      person_id: "2395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant to Cleopatra; Pirate"
+      performer: "Terence Owen"
+      person_id: "103425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Soldier; Sentry to Antony"
+      performer: "Anthony Pelly"
+      person_id: "6238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant to Cleopatra; Pirate; Sentry to Caesar; Soldier"
+      performer: "Clifford Williams"
+      person_id: "19124"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -326,6 +403,14 @@ people:
       role: "composer"
       name: "Mark Bennett"
       person_id: "74580"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jacques Singer"
+      person_id: "51041"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Herbert Menges"
+      person_id: "46674"
     - department: "direction"
       role: "director"
       name: "Michael Benthall"
@@ -334,6 +419,18 @@ people:
       role: "director (stage director)"
       name: "Rosemary Hill"
       person_id: "96281"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Benthall"
+      person_id: "78461"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Rosemary Hill"
+      person_id: "96281"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Clement McCallin"
+      person_id: "pbp-clementmccallin"
     - department: "design"
       role: "costume designer"
       name: "Audrey Cruddas"
@@ -342,11 +439,18 @@ people:
       role: "scenic designer"
       name: "Roger Furse"
       person_id: "95381"
+    - department: "design"
+      role: "Costume Design"
+      name: "Audrey Cruddas"
+      person_id: "7606"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
   crew:
@@ -359,6 +463,15 @@ people:
     - role: "assistant stage manager"
       name: "Jessie Barclay"
       person_id: "55224"
+    - role: "Production Manager"
+      name: "David Kentish"
+      person_id: "21911"
+    - role: "Stage Manager"
+      name: "Anthony Pelly"
+      person_id: "6238"
+    - role: "Stage Manager"
+      name: "Terence Owen"
+      person_id: "103425"
   orchestra: []
   replacements: []
 box_office:
@@ -393,7 +506,7 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -430,7 +543,8 @@ Many consider Shakespeare's Cleopatra, whom Enobarbus describes as having "infin
 | Field | Value |
 | --- | --- |
 | Opened | 1951-12-20 |
-| Previewed from | — |
+| Previewed from | 1951-12-20 |
+| Previews | unknown |
 | Closed | 1952-04-13 |
 | Performances | 66 |
 | Intermissions | 0 |
@@ -455,9 +569,14 @@ No pre-Broadway engagement recorded.
 | Attendant to Cleopatra | Jessie Barclay |
 | Attendant to Cleopatra | Jill Welchman |
 | Attendant to Cleopatra | Renee Goddard |
+| Attendant to Cleopatra; Nubian Messenger | Cy Grant |
+| Attendant to Cleopatra; Pirate | Terence Owen |
+| Attendant to Cleopatra; Pirate; Sentry to Caesar; Soldier | Clifford Williams |
+| Attendant to Cleopatra; Soldier | John Dearth |
 | Charmian | Katharine Blake |
 | Cleopatra | Vivien Leigh |
 | Clown | Timothy Bateson |
+| Clown; Pirate | Timothy Bateson |
 | Diomedes | Robert Beaumont |
 | Dolabella | Dan Cunningham |
 | Enobarbus | Harry Andrews |
@@ -468,17 +587,23 @@ No pre-Broadway engagement recorded.
 | Maecenas | Jack Melford |
 | Mardian | Harold Kasket |
 | Menas | Max Gardiner |
+| Messenger; Sentry to Antony | Alec McCowen |
 | Nubian Messenger | Cy Grant |
 | Octavia | Elizabeth Kentish |
 | Octavius Caesar | Robert Helpmann |
 | Old Soldier | Anthony Pelly |
+| Old Soldier; Sentry to Antony | Anthony Pelly |
 | Philo Canidius | David Greene |
 | Pirate | Terence Owen |
+| Pirate; Soldier | Colin Kemball |
 | Pompey | Niall MacGinnis |
 | Scarus Dercetas | Patrick Troughton |
 | Sentry to Antony | Alec McCowen |
 | Sentry to Antony | John Dunbar |
+| Sentry to Antony; Soldier | John Dunbar |
+| Sentry to Antony; Soldier | Paul Homer |
 | Sentry to Caesar | Clifford Williams |
+| Sentry to Caesar; Soldier; Soldier of Caesar | Oliver Hunter |
 | Soldier | Colin Kemball |
 | Soldier | David Orr |
 | Soldier | John Dearth |
@@ -493,10 +618,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Herbert Menges |
+| Musical Director | Jacques Singer |
 | composer | Mark Bennett |
 | composer (incidental music) | Herbert Menges |
 | musical director | Jacques Singer |
@@ -505,6 +636,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Benthall |
+| Fight Director | Clement McCallin |
+| Stage Director | Rosemary Hill |
 | director | Michael Benthall |
 | director (stage director) | Rosemary Hill |
 
@@ -512,6 +646,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Audrey Cruddas |
 | costume designer | Audrey Cruddas |
 | scenic designer | Roger Furse |
 
@@ -519,6 +654,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ben A Boyar |
+| General Manager | Morton Gottlieb |
+| Producer | Gilbert Miller |
 | company manager | Ben Boyar |
 | general manager | Morton Gottlieb |
 | producer | Gilbert Miller |
@@ -528,6 +666,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | David Kentish |
+| Stage Manager | Anthony Pelly, Terence Owen |
 | assistant stage manager | Jessie Barclay |
 | production manager | David Kentish |
 | stage manager | Anthony Pelly |
@@ -540,6 +680,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Orchestra Manager | Morris Stonzek |
+| Produced by Arrangement With | Laurence Olivier Productions, Ltd. |
+| Swordplay | Clement McCallin |
+| Writer | William Shakespeare |
 | orchestra manager | Morris Stonzek |
 
 ## Box Office
@@ -570,7 +714,7 @@ On the eve of the battle, Antony's soldiers hear strange portents, which they in
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

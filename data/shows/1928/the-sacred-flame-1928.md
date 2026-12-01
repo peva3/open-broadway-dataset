@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-19"
-  closing: null
+  closing: "1928-12-10"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1928-11-19"
-      end: null
+      end: "1928-12-10"
       note: null
   pre_broadway:
     flagged: false
@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Maurice Tabret"
+      performer: "Robert Harris"
+      person_id: "pbp-robertharris"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,7 +101,17 @@ people:
       role: "director (staging)"
       name: "Gilbert Miller"
       person_id: "40491"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Gilbert Miller"
+      person_id: "40491"
+  producers:
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
+      name: "Messmore Kendall"
+      person_id: "78336"
   crew: []
   orchestra: []
   replacements: []
@@ -130,7 +147,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -169,12 +185,13 @@ The play, written as three acts, is unique within the total of Maugham's list of
 | --- | --- |
 | Opened | 1928-11-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-12-10 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -189,6 +206,7 @@ No pre-Broadway engagement recorded.
 | Dr. Harvester | Stanley Logan |
 | Major Liconda | Hubert Harben |
 | Maurice Tabret | "ii" Robert Harris |
+| Maurice Tabret | Robert Harris |
 | Mrs. Tabret | Mary Jerrold |
 | Nurse Wayland | Clare Eames |
 | Stella Tabret | Casha Pringle |
@@ -199,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -207,6 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gilbert Miller |
 | director (staging) | Gilbert Miller |
 
 ## Design
@@ -215,7 +238,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Gilbert Miller, Messmore Kendall |
 
 ## Stage Crew
 
@@ -229,6 +254,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | W Somerset Maugham |
 | playwright | W Somerset Maugham |
 
 ## Box Office
@@ -253,7 +279,6 @@ After this revelation, the play ends as Nurse Wayland asks Dr. Harvester to sign
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -129,6 +129,10 @@ people:
       role: "director"
       name: "Kenyon Nicholson"
       person_id: "63539"
+    - department: "direction"
+      role: "Director"
+      name: "Kenyon Nicholson"
+      person_id: "63539"
     - department: "design"
       role: "costume designer"
       name: "Helene Pons"
@@ -137,8 +141,19 @@ people:
       role: "scenic designer"
       name: "Horton O'Neill"
       person_id: "47334"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Horton O'Neill"
+      person_id: "47334"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "Producer"
       name: "Edward Choate"
       person_id: "27764"
   crew: []
@@ -206,6 +221,7 @@ sources:
 | --- | --- |
 | Opened | 1940-12-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-01-18 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -241,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -249,12 +269,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Kenyon Nicholson |
 | director | Kenyon Nicholson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Scenic Design | Horton O'Neill |
 | costume designer | Helene Pons |
 | scenic designer | Horton O'Neill |
 
@@ -262,6 +285,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Edward Choate |
 | producer | Edward Choate |
 
 ## Stage Crew
@@ -276,6 +300,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles Robinson, Kenyon Nicholson |
 | playwright | Charles Robinson |
 
 ## Box Office

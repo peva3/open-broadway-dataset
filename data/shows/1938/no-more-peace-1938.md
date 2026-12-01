@@ -168,6 +168,10 @@ people:
       role: "director (staging)"
       name: "Charles Hopkins"
       person_id: "16485"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles Hopkins"
+      person_id: "82668"
     - department: "design"
       role: "costume designer"
       name: "Ben Edwards"
@@ -176,7 +180,25 @@ people:
       role: "scenic designer"
       name: "Lester Lang"
       person_id: "66839"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lester Lang"
+      person_id: "66839"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+  producers:
+    - role: "Producer"
+      name: "Charles Hopkins"
+      person_id: "82668"
+    - role: "Producer"
+      name: "Federal Theatre Project of The WPA"
+      person_id: "pbp-federaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -242,6 +264,7 @@ sources:
 | --- | --- |
 | Opened | 1938-01-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1938-02-12 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -282,6 +305,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -292,18 +319,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles Hopkins |
 | director (staging) | Charles Hopkins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ben Edwards |
+| Lighting Design | Feder |
+| Scenic Design | Lester Lang |
 | costume designer | Ben Edwards |
 | scenic designer | Lester Lang |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Charles Hopkins, Federal Theatre Project of The WPA |
 
 ## Stage Crew
 
@@ -317,6 +350,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | W H Auden |
+| Translation | Edward Crankshaw |
+| Writer | Ernst Toller |
 | playwright | Ernst Toller |
 
 ## Box Office

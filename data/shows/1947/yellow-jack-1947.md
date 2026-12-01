@@ -226,6 +226,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Carlos Finlay"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orderly"
+      performer: "Frederic Hunter"
+      person_id: "36807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "O'Hara"
+      performer: "Arthur P Keegan"
+      person_id: "7222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orderly"
+      performer: "James Rafferty"
+      person_id: "90514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jesse W. Lazear"
+      performer: "Alfred Ryder"
+      person_id: "90486"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -238,14 +273,25 @@ people:
       role: "director"
       name: "Martin Ritt"
       person_id: "75343"
+    - department: "direction"
+      role: "Director"
+      name: "Martin Ritt"
+      person_id: "89529"
     - department: "design"
       role: "scenic designer"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Scenic Design"
       name: "Wolfgang Roth"
       person_id: "112085"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "American Repertory Theater"
+      person_id: "pbp-americanrepertorytheater"
   crew: []
   orchestra: []
   replacements: []
@@ -320,6 +366,7 @@ The play opened at the opulent Martin Beck Theatre on March 6, 1934, and ran for
 | --- | --- |
 | Opened | 1947-02-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-03-15 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -342,22 +389,27 @@ No pre-Broadway engagement recorded.
 | Busch | Eli Wallach |
 | Colonel Tory | John Straub |
 | Dr. Carlos Finlay | Philip Bourneuf |
+| Dr. Carlos Finlay | Philip Bourneuf |
 | James Carroll | Victor Jory |
+| Jesse W. Lazear | Alfred Ryder |
 | Jesse W. Lazear | Alfred Ryder |
 | Major Cartwright | Angus Cairns |
 | McClelland | William Windom |
 | Miss Blake | Anne Jackson |
 | O'Hara | Arthur Keegan |
+| O'Hara | Arthur P Keegan |
 | Orderly | Thomas Grace |
 | Orderly | Walter Neal |
 | Orderly | Will Davis |
 | Orderly | Don Allen |
 | Orderly | Fred Hunter |
+| Orderly | Frederic Hunter |
 | Orderly | Gerald McCormack |
 | Orderly | James Rafferty |
 | Orderly | John Behney |
 | Orderly | Michel Corhan |
 | Orderly | Bart Henderson |
+| Orderly | James Rafferty |
 | Orderly | Robert Leser |
 | Roger P. Ames | Emery Battis |
 | Walter Reed | Raymond Greenleaf |
@@ -370,6 +422,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -380,18 +436,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Martin Ritt |
 | director | Martin Ritt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Wolfgang Roth |
 | scenic designer | Wolfgang Roth |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | American Repertory Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -406,6 +465,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Arrangements | Lehman Engel |
+| Writer | Sidney Howard |
+| Written in Collaboration with | Paul De Kruif |
 | playwright | Sidney Howard |
 
 ## Box Office

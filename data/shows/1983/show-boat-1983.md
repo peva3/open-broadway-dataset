@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-04-19"
   opening: "1983-04-24"
   closing: "1983-06-26"
 counts:
-  previews: null
+  previews: 5
   performances: 73
   intermissions: 1
 runtime_minutes: null
@@ -388,7 +388,294 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble"
+      performer: "Vanessa Ayers"
+      person_id: "106708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie; Ensemble"
+      performer: "PL Brown"
+      person_id: "86515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Kim"
+      performer: "Karen Culliver"
+      person_id: "61769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Olivia Detante"
+      person_id: "86017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Radio Announcer"
+      performer: "Hal Douglas"
+      person_id: "42880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Merwin Foard"
+      person_id: "78322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joe Garcia"
+      person_id: "56323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barker; Ensemble; Jeb"
+      performer: "James Gedge"
+      person_id: "51554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Gray"
+      person_id: "78726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Old Sport; Young Man with Guitar"
+      performer: "Larry Hansen"
+      person_id: "64716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barker; Ensemble; Jake; Mahoney"
+      performer: "Randy Hansen"
+      person_id: "91368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jim; Vallon"
+      performer: "Jacob Mark Hopkin"
+      person_id: "50887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; La Belle Fatima"
+      performer: "Lynda Karen"
+      person_id: "70375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly; Ensemble"
+      performer: "Dale Kristien"
+      person_id: "20529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Pete"
+      performer: "Glenn Martin"
+      person_id: "40979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mother Superior"
+      performer: "Linda Milani"
+      person_id: "67798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lottie"
+      performer: "Gloria Parker"
+      person_id: "41123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dennis Perren"
+      person_id: "23069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Veronica Rhodes"
+      person_id: "107043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Landlady; Old Lady on the Levee"
+      performer: "Mary Rocco"
+      person_id: "76218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Molly Wassermann"
+      person_id: "81575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Backwoodsman; Barker; Ensemble"
+      performer: "Lewis White"
+      person_id: "67070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wardell Woodard"
+      person_id: "109453"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Parthy Ann Hawks"
+      performer: "Lizabeth Pritchett"
+      person_id: "68162"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Ed Battle"
+      person_id: "26529"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Barker; Jeb; Old Sport; Young Man with Guitar"
+      performer: "Tom Garrett"
+      person_id: "105399"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Kim; Lottie"
+      performer: "Suzanne Ishee"
+      person_id: "102346"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; La Belle Fatima"
+      performer: "Jeane July"
+      person_id: "53852"
+      covers: null
+      start: null
+      end: null
+    - character: "Queenie"
+      performer: "Vanessa Ayers"
+      person_id: "106708"
+      covers: null
+      start: null
+      end: null
+    - character: "Dolly"
+      performer: "Joanna Beck"
+      person_id: "56077"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "PL Brown"
+      person_id: "86515"
+      covers: null
+      start: null
+      end: null
+    - character: "Magnolia; Young Kim"
+      performer: "Karen Culliver"
+      person_id: "61769"
+      covers: null
+      start: null
+      end: null
+    - character: "Cap'n Andy"
+      performer: "Richard Dix"
+      person_id: "92664"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother Superior"
+      performer: "Kim Fairchild"
+      person_id: "63791"
+      covers: null
+      start: null
+      end: null
+    - character: "Backwoodsman; Jake"
+      performer: "James Gedge"
+      person_id: "51554"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank; Mahoney"
+      performer: "Larry Hansen"
+      person_id: "64716"
+      covers: null
+      start: null
+      end: null
+    - character: "Magnolia"
+      performer: "Dale Kristien"
+      person_id: "20529"
+      covers: null
+      start: null
+      end: null
+    - character: "Landlady; Old Lady on the Levee"
+      performer: "Linda Milani"
+      person_id: "67798"
+      covers: null
+      start: null
+      end: null
+    - character: "Julie"
+      performer: "Gloria Parker"
+      person_id: "41123"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie"
+      performer: "Dennis Perren"
+      person_id: "23069"
+      covers: null
+      start: null
+      end: null
+    - character: "Gaylord Ravenal"
+      performer: "Wayne Turnage"
+      person_id: "109625"
+      covers: null
+      start: null
+      end: null
+    - character: "Pete; Steve"
+      performer: "Robert Vincent"
+      person_id: "94933"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim; Vallon; Windy"
+      performer: "Lewis White"
+      person_id: "67070"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellie"
+      performer: "Carrie Wilder"
+      person_id: "15148"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -420,6 +707,14 @@ people:
       role: "lyricist (additional)"
       name: "P G Wodehouse"
       person_id: "86454"
+    - department: "music"
+      role: "Conductor"
+      name: "Jack Everly"
+      person_id: "50231"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Michael Battistelli"
+      person_id: "78454"
     - department: "direction"
       role: "fight director"
       name: "Conal O'Brien"
@@ -432,6 +727,18 @@ people:
       role: "director"
       name: "Michael Kahn"
       person_id: "78828"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Kahn"
+      person_id: "78828"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dorothy Danner"
+      person_id: "24987"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Conal O'Brien"
+      person_id: "19415"
     - department: "design"
       role: "scenic designer"
       name: "Herbert Senn"
@@ -448,6 +755,26 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Costume Design"
+      name: "Molly Maginnis"
+      person_id: "81545"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -458,6 +785,24 @@ people:
     - role: "producer"
       name: "James M Nederlander"
       person_id: "51839"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "The Denver Center for the Performing Arts"
+      person_id: "pbp-thedenvercenterfortheperformingarts"
+    - role: "Executive Producer"
+      name: "Robert A Buckley"
+      person_id: "93662"
+    - role: "Executive Producer"
+      name: "Douglas Urbanski"
+      person_id: "25757"
+    - role: "Original Producer"
+      name: "The Houston Grand Opera"
+      person_id: "pbp-thehoustongrandopera"
   crew:
     - role: "stage manager"
       name: "Amy Pell"
@@ -468,7 +813,20 @@ people:
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Stage Manager"
+      name: "Amy Pell"
+      person_id: "4416"
+    - role: "Assistant Stage Manager"
+      name: "Fred Tyson"
+      person_id: "36676"
+  orchestra:
+    - instrument: "Bass"
+      performer: "Bill Ellison"
+      person_id: "11117"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -544,12 +902,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -586,7 +940,8 @@ The musical was first produced in 1927 by Florenz Ziegfeld. The premiere of Show
 | Field | Value |
 | --- | --- |
 | Opened | 1983-04-24 |
-| Previewed from | — |
+| Previewed from | 1983-04-19 |
+| Previews | 5 |
 | Closed | 1983-06-26 |
 | Performances | 73 |
 | Intermissions | 1 |
@@ -602,24 +957,46 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Backwoodsman; Barker; Ensemble | Lewis White |
+| Barker; Ensemble; Jake; Mahoney | Randy Hansen |
+| Barker; Ensemble; Jeb | James Gedge |
 | Cap'n Andy | Donald O'Connor |
 | Charlie | PL Brown |
+| Charlie; Ensemble | PL Brown |
 | Dolly | Dale Kristien |
+| Dolly; Ensemble | Dale Kristien |
 | Ellie | Paige O'Hara |
+| Ensemble | Vanessa Ayers |
+| Ensemble | Veronica Rhodes |
+| Ensemble | Wardell Woodard |
 | Ensemble | Carrie Wilder |
 | Ensemble | Cheryl Freeman |
+| Ensemble | Dennis Perren |
 | Ensemble | Alton Spencer |
 | Ensemble | James Gedge |
 | Ensemble | Joanna Beck |
+| Ensemble | Joe Garcia |
 | Ensemble | Kim Fairchild |
 | Ensemble | Larry Hansen |
 | Ensemble | Leonard Piggee |
 | Ensemble | Lewis White |
 | Ensemble | Lynda Karen |
 | Ensemble | Mary Rocco |
+| Ensemble | Merwin Foard |
+| Ensemble | Michael Gray |
 | Ensemble | Michael Pierre Dean |
+| Ensemble | Molly Wassermann |
+| Ensemble | Olivia Detante |
 | Ensemble | Randy Morgan |
 | Ensemble | Robert Vincent |
+| Ensemble; Jim; Vallon | Jacob Mark Hopkin |
+| Ensemble; Kim | Karen Culliver |
+| Ensemble; La Belle Fatima | Lynda Karen |
+| Ensemble; Landlady; Old Lady on the Levee | Mary Rocco |
+| Ensemble; Lottie | Gloria Parker |
+| Ensemble; Mother Superior | Linda Milani |
+| Ensemble; Old Sport; Young Man with Guitar | Larry Hansen |
+| Ensemble; Pete | Glenn Martin |
 | Frank | Paul Keith |
 | Gaylord Ravenal | Ron Raines |
 | Jake | Randy Hansen |
@@ -642,6 +1019,7 @@ No pre-Broadway engagement recorded.
 | Performer | Ed Battle |
 | Performer | Jeane July |
 | Queenie | Karla Burns |
+| Radio Announcer | Hal Douglas |
 | Radio Announcer's Voice | Hal Douglas |
 | Steve | Wayne Turnage |
 | Vallon | Jacob Mark Hopkin |
@@ -658,12 +1036,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Backwoodsman; Jake | James Gedge | Understudy/Swing |
+| Cap'n Andy | Richard Dix | Understudy/Swing |
+| Charlie | Dennis Perren | Understudy/Swing |
+| Dolly | Joanna Beck | Understudy/Swing |
+| Ellie | Carrie Wilder | Understudy/Swing |
+| Frank; Mahoney | Larry Hansen | Understudy/Swing |
+| Gaylord Ravenal | Wayne Turnage | Understudy/Swing |
+| Jim; Vallon; Windy | Lewis White | Understudy/Swing |
+| Joe | PL Brown | Understudy/Swing |
+| Julie | Gloria Parker | Understudy/Swing |
+| Landlady; Old Lady on the Levee | Linda Milani | Understudy/Swing |
+| Magnolia | Dale Kristien | Understudy/Swing |
+| Magnolia; Young Kim | Karen Culliver | Understudy/Swing |
+| Mother Superior | Kim Fairchild | Understudy/Swing |
+| Parthy Ann Hawks | Lizabeth Pritchett | Understudy/Swing |
+| Pete; Steve | Robert Vincent | Understudy/Swing |
+| Queenie | Vanessa Ayers | Understudy/Swing |
+| Swing | Ed Battle | Understudy/Swing |
+| Swing; Barker; Jeb; Old Sport; Young Man with Guitar | Tom Garrett | Understudy/Swing |
+| Swing; Kim; Lottie | Suzanne Ishee | Understudy/Swing |
+| Swing; La Belle Fatima | Jeane July | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Michael Battistelli |
+| Conductor | Jack Everly |
 | assistant conductor | Michael Battistelli |
 | composer | Jerome Kern |
 | composer/lyricist (additional) | Joseph E Howard |
@@ -676,6 +1082,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Dorothy Danner |
+| Director | Michael Kahn |
+| Fight Director | Conal O'Brien |
 | choreographer | Dorothy Danner |
 | director | Michael Kahn |
 | fight director | Conal O'Brien |
@@ -684,6 +1093,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Molly Maginnis |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Helen Pond, Herbert Senn |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Molly Maginnis |
 | lighting designer | Thomas Skelton |
 | scenic designer | Herbert Senn |
@@ -693,6 +1106,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Martin Cohen |
+| Executive Producer | Douglas Urbanski, Robert A Buckley |
+| General Manager | Buckley &amp; Urbanski |
+| General Press Representative | Marilynn LeVine Public Relations |
+| Original Producer | The Houston Grand Opera |
+| Producer | James M Nederlander, The Denver Center for the Performing Arts, The John F. Kennedy Center for the Performing Arts |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Martin Cohen |
@@ -706,18 +1127,31 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Fred Tyson |
+| Production Stage Manager | Warren Crane |
+| Stage Manager | Amy Pell |
 | assistant stage manager | Fred Tyson |
 | production stage manager | Warren Crane |
 | stage manager | Amy Pell |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Bill Ellison |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Based on the novel <i>Show Boat</i> | Edna Ferber |
+| Book | Oscar Hammerstein II |
+| Dance Captain | Joanna Beck |
+| Dialogue Coach | Tim Monich |
+| Historical Advisor | Miles Kreuger |
+| Lyrics | Oscar Hammerstein II |
+| Lyrics for "Bill" | P G Wodehouse |
+| Music | Jerome Kern |
 | dance captain | Joanna Beck |
 | source material (based on novel) | Edna Ferber |
 | theatre owner / operator | Gerald Oestreicher |
@@ -752,14 +1186,11 @@ Ravenal returns and asks for passage on the boat. Andy hires him as the new lead
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

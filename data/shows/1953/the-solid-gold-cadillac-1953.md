@@ -156,6 +156,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Edward L. McKeever; Edward L. McKeever"
+      performer: "Loring Smith"
+      person_id: "68673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dwight Brookfield"
+      performer: "Mark Allen"
+      person_id: "74562"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -168,6 +182,10 @@ people:
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "sound designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -176,8 +194,19 @@ people:
       role: "scenic designer"
       name: "Edward Gilbert"
       person_id: "27913"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Sound Design"
+      name: "Masque Sound Engineering Company"
+      person_id: "pbp-masquesoundengineeringcompany"
   producers:
     - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
   crew:
@@ -190,8 +219,32 @@ people:
     - role: "production stage manager"
       name: "Joseph Olney"
       person_id: "59894"
+    - role: "Production Stage Manager"
+      name: "Joseph Olney"
+      person_id: "59894"
+    - role: "Stage Manager"
+      name: "Carl Judd"
+      person_id: "14315"
+    - role: "Assistant Stage Manager"
+      name: "Howard Adelman"
+      person_id: "47346"
+    - role: "Assistant Stage Manager"
+      name: "Kelly McCormick"
+      person_id: "63096"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ruth Miller"
+      person_id: "97324"
+      character: "A Woman"
+    - role: "Replacement Performer"
+      name: "Kelly McCormick"
+      person_id: "63096"
+      character: "I. N. S."
+    - role: "Replacement Performer"
+      name: "Ruth McDevitt"
+      person_id: "97314"
+      character: "Mrs. Laura Partridge"
 box_office:
   source: null
   first_week: null
@@ -260,6 +313,7 @@ The Solid Gold Cadillac is a 1956 American comedy film directed by Richard Quine
 | --- | --- |
 | Opened | 1953-11-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-02-12 |
 | Performances | 526 |
 | Intermissions | 0 |
@@ -279,8 +333,10 @@ No pre-Broadway engagement recorded.
 | Alfred Metcalfe | Wendell K Phillips |
 | Bill Parker | Henry Norell |
 | Clifford Snell | Henry Jones |
+| Dwight Brookfield | Mark Allen |
 | Dwight Brookfield | "I" Mark Allen |
 | Edward L. McKeever | Loring Smith |
+| Edward L. McKeever; Edward L. McKeever | Loring Smith |
 | Estelle Evans | Lorraine MacMartin |
 | I. N. S. | Howard Adelman |
 | Mark Jenkins | Jack Ruth |
@@ -300,6 +356,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Woman | Ruth Miller | Replacement Performer |
+| I. N. S. | Kelly McCormick | Replacement Performer |
+| Mrs. Laura Partridge | Ruth McDevitt | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -308,6 +372,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | assistant to the director | Ann Noyes |
 | director (staging) | George S Kaufman |
 
@@ -315,6 +380,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Edward Gilbert |
+| Sound Design | Masque Sound Engineering Company |
 | scenic designer | Edward Gilbert |
 | sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -322,6 +389,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Irvin Dorfman |
+| Company Manager | Clifford Hayman |
+| General Manager | Al Goldin |
+| Press Representative | Nat N Dorfman |
+| Producer | Max Gordon |
 | associate press representative | Irvin Dorfman |
 | company manager | Clifford Hayman |
 | general manager | Al Goldin |
@@ -332,6 +404,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Howard Adelman, Kelly McCormick |
+| Production Stage Manager | Joseph Olney |
+| Stage Manager | Carl Judd |
 | assistant stage manager | Howard Adelman |
 | production stage manager | Joseph Olney |
 | stage manager | Carl Judd |
@@ -344,6 +419,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George S Kaufman, Howard Teichmann |
 | playwright | Howard Teichmann |
 | theatre owner / operator | The Shubert Organization |
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1950-02-15"
       end: "1950-07-29"
@@ -128,12 +128,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy"
+      performer: "Polly Rowles"
+      person_id: "90311"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Olive Stacey"
+      person_id: "85918"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Dennis Weaver"
+      person_id: "23089"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Daniel Mann"
+      person_id: "20996"
+    - department: "direction"
+      role: "Director"
       name: "Daniel Mann"
       person_id: "20996"
     - department: "design"
@@ -144,11 +166,29 @@ people:
       role: "costume designer"
       name: "Lucille Little"
       person_id: "69912"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucille Little"
+      person_id: "69912"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "associate producer"
+      name: "Phyllis Anderson"
+      person_id: "89997"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Associate Producer"
       name: "Phyllis Anderson"
       person_id: "89997"
   crew:
@@ -158,6 +198,12 @@ people:
     - role: "stage manager"
       name: "Philip S Barry"
       person_id: "89836"
+    - role: "Stage Manager"
+      name: "Philip S Barry"
+      person_id: "89836"
+    - role: "Assistant Stage Manager"
+      name: "Paul Krauss"
+      person_id: "87761"
   orchestra: []
   replacements: []
 box_office:
@@ -219,11 +265,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -248,7 +292,7 @@ sources:
 
 # Come Back, Little Sheba
 
-*Original play · opened 15 February 1950 at the Booth Theatre (Broadway), New York*
+*Original play · opened 15 February 1950 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -260,11 +304,12 @@ Come Back, Little Sheba is a 1950 play by the American dramatist William Inge. I
 | --- | --- |
 | Opened | 1950-02-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-07-29 |
 | Performances | 190 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -294,7 +339,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Dennis Weaver | Understudy/Swing |
+| Understudy | Olive Stacey | Understudy/Swing |
+| Understudy | Polly Rowles | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -304,12 +357,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Daniel Mann |
 | director | Daniel Mann |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucille Little |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Lucille Little |
 | lighting designer | Howard Bay |
 
@@ -317,6 +374,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Phyllis Anderson |
+| Company Manager | Max A Meyer |
+| Press Representative | Frank Goodman, Peggy Phillips, Richard Maney |
+| Producer | The Theatre Guild |
 | associate producer | Phyllis Anderson |
 | company manager | Max A Meyer |
 | press representative | Peggy Phillips |
@@ -326,6 +387,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Paul Krauss |
+| Stage Manager | Philip S Barry |
 | assistant stage manager | Paul Krauss |
 | stage manager | Philip S Barry |
 
@@ -337,6 +400,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
+| Writer | William Inge |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office
@@ -369,13 +434,12 @@ The title refers to Lola's missing dog, who disappeared before the play's openin
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

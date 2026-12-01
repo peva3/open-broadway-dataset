@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-11-26"
   opening: "1982-12-15"
   closing: "1982-12-26"
 counts:
-  previews: null
+  previews: 23
   performances: 13
   intermissions: 0
 runtime_minutes: null
@@ -107,12 +107,54 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Marco; Television News Commentator [Recorded Voice]"
+      performer: "Tony Cummings"
+      person_id: "105870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aerobic Dance Instructor [Recorded Voice]"
+      performer: "B J Ward"
+      person_id: "7938"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Scott"
+      performer: "Tony Cummings"
+      person_id: "105870"
+      covers: null
+      start: null
+      end: null
+    - character: "Marco"
+      performer: "Donald E Fischer"
+      person_id: "24229"
+      covers: null
+      start: null
+      end: null
+    - character: "Connie; Nadine"
+      performer: "Hallie Foote"
+      person_id: "42993"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben; Sal"
+      performer: "Gordon Rigsby"
+      person_id: "41344"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Martin Charnin"
+      person_id: "75230"
+    - department: "direction"
+      role: "Director"
       name: "Martin Charnin"
       person_id: "75230"
     - department: "design"
@@ -135,6 +177,26 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gropman"
+      person_id: "21800"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "Chuck London"
+      person_id: "18221"
+    - department: "design"
+      role: "Hair Design"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -142,6 +204,15 @@ people:
     - role: "producer"
       name: "Harry Saltzman"
       person_id: "44369"
+    - role: "Producer"
+      name: "Harry Saltzman"
+      person_id: "44369"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
+      name: "Warner Theatre Productions, Inc."
+      person_id: "pbp-warnertheatreproductionsinc"
   crew:
     - role: "stage manager"
       name: "Edward R Fitzgerald"
@@ -149,6 +220,12 @@ people:
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "Production Stage Manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "Stage Manager"
+      name: "Ed Fitzgerald"
+      person_id: "26559"
   orchestra: []
   replacements: []
 box_office:
@@ -180,12 +257,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -211,7 +285,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1982-12-15 |
-| Previewed from | — |
+| Previewed from | 1982-11-26 |
+| Previews | 23 |
 | Closed | 1982-12-26 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -228,10 +303,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aerobic Dance Instructor | B J Ward |
+| Aerobic Dance Instructor [Recorded Voice] | B J Ward |
 | Ben | John McMartin |
 | Connie | Tracy Brooks Swope |
 | Joe | Donald E Fischer |
 | Lillian | Angela Lansbury |
+| Marco; Television News Commentator [Recorded Voice] | Tony Cummings |
 | Nadine | Sally Stark |
 | Sal | Theodore Sorel |
 | Scott | Anthony Shaw |
@@ -243,7 +320,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben; Sal | Gordon Rigsby | Understudy/Swing |
+| Connie; Nadine | Hallie Foote | Understudy/Swing |
+| Marco | Donald E Fischer | Understudy/Swing |
+| Scott | Tony Cummings | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -253,12 +339,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Martin Charnin |
 | director | Martin Charnin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Lyn Quiyou |
+| Lighting Design | Richard Nelson |
+| Scenic Design | David Gropman |
+| Sound Design | Chuck London |
 | costume designer | Theoni V Aldredge |
 | hair designer | Lyn Quiyou |
 | lighting designer | Richard Nelson |
@@ -269,6 +361,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Company Manager | Harvey Elliott |
+| General Manager | Alan Wasser |
+| General Press Representative | Arthur Cantor Associates |
+| Producer | Arthur Cantor, Harry Saltzman, Warner Theatre Productions, Inc. |
 | advertising | Ash  LeDonne |
 | general manager | Alan Wasser |
 | general press representative | Arthur Cantor Associates |
@@ -279,6 +376,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frank Hartenstein |
+| Stage Manager | Ed Fitzgerald |
 | production stage manager | Frank Hartenstein |
 | stage manager | Edward R Fitzgerald |
 
@@ -290,6 +389,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Jay Presson Allen |
+| From a play by | Jean Pierre Gredy, Pierre Barillet |
+| Produced in Association with | Center Theatre Group |
 | production associate | Harvey Elliott |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -311,8 +413,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -320,7 +420,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-03-29"
   opening: "1979-04-08"
   closing: "1979-04-21"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "St. James Theatre"
+      city: "New York"
+      start: "1979-04-08"
+      end: "1979-04-21"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Kennedy Center [Eisenhower Theatre]"
-        city: "Washington"
-        start: "1979-04-08"
-        end: "1979-04-21"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -254,7 +254,117 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble; Father Tommaso"
+      performer: "Frank Bouley"
+      person_id: "35236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mildred Karzinski"
+      performer: "Kita Bouroff"
+      person_id: "pbp-kitabouroff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gia Campbell"
+      performer: "Josie de+Guzman"
+      person_id: "60408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Laura Klein"
+      person_id: "pbp-lauraklein"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Signora Bernardi"
+      performer: "Judy Sabo"
+      person_id: "60812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Katherine Smith"
+      performer: "Caryl Tenney"
+      person_id: "15223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Father Federico"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Salvatore"
+      performer: "Ian Michael Towers"
+      person_id: "47948"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Carlton Smith; Walter Braddock"
+      performer: "Frank Bouley"
+      person_id: "35236"
+      covers: null
+      start: null
+      end: null
+    - character: "Flo Braddock"
+      performer: "Kita Bouroff"
+      person_id: "pbp-kitabouroff"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayor Nunzio Manzoni"
+      performer: "Marc Jordan"
+      person_id: "72013"
+      covers: null
+      start: null
+      end: null
+    - character: "Gia Campbell"
+      performer: "Debra Matthews"
+      person_id: "22738"
+      covers: null
+      start: null
+      end: null
+    - character: "Roberto Bonafaccio"
+      performer: "Michael Rivera"
+      person_id: "79113"
+      covers: null
+      start: null
+      end: null
+    - character: "Vittorio Bruno"
+      performer: "Howard Ross"
+      person_id: "47525"
+      covers: null
+      start: null
+      end: null
+    - character: "Katherine Smith; Mildred Karzinski; Rosa"
+      performer: "Judy Sabo"
+      person_id: "60812"
+      covers: null
+      start: null
+      end: null
+    - character: "Signora Carmelina Campbell"
+      performer: "Lorraine Serabian"
+      person_id: "68760"
+      covers: null
+      start: null
+      end: null
+    - character: "Bellini; Steve Karzinski"
+      performer: "Charles Spoerri"
+      person_id: "16997"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -286,6 +396,22 @@ people:
       role: "orchestrator"
       name: "Hershy Kay"
       person_id: "46901"
+    - department: "music"
+      role: "Musical Director"
+      name: "Don Jennings"
+      person_id: "23997"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Fred Manzella"
+      person_id: "36536"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Maurice Levine"
+      person_id: "77183"
     - department: "direction"
       role: "director"
       name: "José Ferrer"
@@ -294,14 +420,53 @@ people:
       role: "choreographer"
       name: "Peter Gennaro"
       person_id: "89167"
+    - department: "direction"
+      role: "Director"
+      name: "José Ferrer"
+      person_id: "60417"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Peter Gennaro"
+      person_id: "89167"
     - department: "design"
       role: "costume designer"
       name: "Donald Brooks"
       person_id: "24181"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Sound Design"
+      name: "John McClure"
+      person_id: "58098"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "J. W. Fisher"
+      person_id: "pbp-jwfisher"
+    - role: "Producer"
+      name: "Joan Cullman"
+      person_id: "pbp-joancullman"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Whitehead-Stevens"
+      person_id: "pbp-whiteheadstevens"
   crew:
     - role: "assistant stage manager"
       name: "Donnis Honeycutt"
@@ -312,7 +477,20 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Jay Adler"
+      person_id: "53230"
+    - role: "Assistant Stage Manager"
+      name: "Donnis Honeycutt"
+      person_id: "24501"
+  orchestra:
+    - instrument: "Drums"
+      performer: "Ted Sommer"
+      person_id: "103284"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -358,18 +536,12 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -390,7 +562,7 @@ sources:
 
 # Carmelina
 
-*Original musical · opened 08 April 1979 at the Kennedy Center [Eisenhower Theatre], Washington*
+*Original musical · opened 08 April 1979 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -401,21 +573,18 @@ Carmelina  is a musical with a book by Joseph Stein and Alan Jay Lerner, lyrics 
 | Field | Value |
 | --- | --- |
 | Opened | 1979-04-08 |
-| Previewed from | — |
+| Previewed from | 1979-03-29 |
+| Previews | unknown |
 | Closed | 1979-04-21 |
 | Performances | 17 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Kennedy Center [Eisenhower Theatre] | Washington | 1979-04-08 | 1979-04-21 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -436,9 +605,17 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Michael Lane |
 | Ensemble | Morgan Richardson |
 | Ensemble | Ramon Galindo |
+| Ensemble | Laura Klein |
+| Ensemble; Father Federico | David Thomas |
+| Ensemble; Father Tommaso | Frank Bouley |
+| Ensemble; Katherine Smith | Caryl Tenney |
+| Ensemble; Mildred Karzinski | Kita Bouroff |
+| Ensemble; Salvatore | Ian Michael Towers |
+| Ensemble; Signora Bernardi | Judy Sabo |
 | Father Tommaso | Frank Bouley |
 | Flo Braddock | Virginia Martin |
 | Gia Campbell | Debra Matthews |
+| Gia Campbell | Josie de+Guzman |
 | Gia Campbell | Jossie de Guzman |
 | Katherine Smith | Caryl Tenney |
 | Mayor Nunzio Manzoni | Gonzalo Madurga |
@@ -458,12 +635,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bellini; Steve Karzinski | Charles Spoerri | Understudy/Swing |
+| Carlton Smith; Walter Braddock | Frank Bouley | Understudy/Swing |
+| Flo Braddock | Kita Bouroff | Understudy/Swing |
+| Gia Campbell | Debra Matthews | Understudy/Swing |
+| Katherine Smith; Mildred Karzinski; Rosa | Judy Sabo | Understudy/Swing |
+| Mayor Nunzio Manzoni | Marc Jordan | Understudy/Swing |
+| Roberto Bonafaccio | Michael Rivera | Understudy/Swing |
+| Signora Carmelina Campbell | Lorraine Serabian | Understudy/Swing |
+| Vittorio Bruno | Howard Ross | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Fred Manzella |
+| Musical Director | Don Jennings |
+| Orchestrator | Hershy Kay |
+| Vocal Arrangements | Maurice Levine |
 | assistant conductor | Fred Manzella |
 | composer | Burton Lane |
 | dance music arranger | David Krane |
@@ -476,6 +671,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Peter Gennaro |
+| Director | José Ferrer |
 | choreographer | Peter Gennaro |
 | director | José Ferrer |
 
@@ -483,12 +680,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Donald Brooks |
+| Lighting Design | Feder |
+| Scenic Design | Oliver Smith |
+| Sound Design | John McClure |
 | costume designer | Donald Brooks |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting | Terry Fay |
+| Company Manager | David Hedges |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | J. W. Fisher, Joan Cullman, Jujamcyn Theaters, Roger L Stevens, Whitehead-Stevens |
 | advertising | Lawrence Weiner And Associates |
 | casting | Terry Fay |
 | company manager | David Hedges |
@@ -500,18 +707,29 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Donnis Honeycutt |
+| Production Stage Manager | William Dodds |
+| Stage Manager | Jay Adler |
 | assistant stage manager | Donnis Honeycutt |
 | production stage manager | William Dodds |
 | stage manager | Jay Adler |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Drums | Ted Sommer |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Alan Jay Lerner, Joseph Stein |
+| Dance Arrangements | David Krane |
+| Dance Captain | Liza Gennaro |
+| Lyrics | Alan Jay Lerner |
+| Music | Burton Lane |
+| Music Contractor | Harvey Estrin |
 | bookwriter | Joseph Stein |
 | dance captain | Liza Gennaro |
 | music contractor | Harvey Estrin |
@@ -541,16 +759,12 @@ Based on the 1968 film Buona Sera, Mrs. Campbell, it focuses on an Italian woman
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

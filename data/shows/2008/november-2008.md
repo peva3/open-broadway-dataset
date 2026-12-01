@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-12-20"
   opening: "2008-01-17"
   closing: "2008-07-13"
 counts:
-  previews: null
+  previews: 33
   performances: 205
   intermissions: 1
 runtime_minutes: null
@@ -93,7 +93,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Turkey Guy"
+      performer: "Ethan Phillips"
+      person_id: "31919"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Charles Smith"
+      performer: "Richard Kline"
+      person_id: "92881"
+      covers: null
+      start: null
+      end: null
+    - character: "Clarice Bernstein"
+      performer: "Amy Hohn"
+      person_id: "4376"
+      covers: null
+      start: null
+      end: null
+    - character: "Archer Brown; Turkey Guy"
+      performer: "Greg Stuhr"
+      person_id: "41915"
+      covers: null
+      start: null
+      end: null
+    - character: "Dwight Grackle"
+      performer: "Victor Talmadge"
+      person_id: "107250"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -103,6 +134,14 @@ people:
       person_id: "56401"
     - department: "direction"
       role: "assistant director"
+      name: "Stephanie Yankwitt"
+      person_id: "101181"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Stephanie Yankwitt"
       person_id: "101181"
     - department: "design"
@@ -133,6 +172,34 @@ people:
       role: "scenic designer"
       name: "Scott Pask"
       person_id: "99036"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Laura Bauer"
+      person_id: "64853"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Ladies' Wigs"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Men's Wigs"
+      name: "Martial Corneville"
+      person_id: "75200"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Bobby Tilley"
+      person_id: "12345"
   producers:
     - role: "producer"
       name: "Barry Weisbord"
@@ -140,11 +207,68 @@ people:
     - role: "assistant producer"
       name: "Noah Himmelstein"
       person_id: "85057"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Bat-Barry Productions"
+      person_id: "pbp-batbarryproductions"
+    - role: "Producer"
+      name: "Michael Cohl"
+      person_id: "pbp-michaelcohl"
+    - role: "Producer"
+      name: "Ergo Entertainment"
+      person_id: "pbp-ergoentertainment"
+    - role: "Producer"
+      name: "Michael Filerman"
+      person_id: "78660"
+    - role: "Producer"
+      name: "Ronald Frankel"
+      person_id: "pbp-ronaldfrankel"
+    - role: "Producer"
+      name: "Barbara &amp; Buddy Freitag"
+      person_id: "pbp-barbaraampbuddyfreitag"
+    - role: "Producer"
+      name: "James Fuld Jr."
+      person_id: "51533"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "JK Productions"
+      person_id: "pbp-jkproductions"
+    - role: "Producer"
+      name: "Harold Thau"
+      person_id: "43450"
+    - role: "Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Producer"
+      name: "Ted Snowdon"
+      person_id: "103282"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Assistant Producer"
+      name: "Noah Himmelstein"
+      person_id: "85057"
   crew:
     - role: "production stage manager"
       name: "Jill Cordle"
       person_id: "55376"
     - role: "stage manager"
+      name: "Neil Krasnow"
+      person_id: "84137"
+    - role: "Production Stage Manager"
+      name: "Jill Cordle"
+      person_id: "55376"
+    - role: "Stage Manager"
       name: "Neil Krasnow"
       person_id: "84137"
   orchestra: []
@@ -342,11 +466,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -385,7 +506,8 @@ November is a play written by David Mamet which premiered on Broadway in 2008.
 | Field | Value |
 | --- | --- |
 | Opened | 2008-01-17 |
-| Previewed from | — |
+| Previewed from | 2007-12-20 |
+| Previews | 33 |
 | Closed | 2008-07-13 |
 | Performances | 205 |
 | Intermissions | 1 |
@@ -410,12 +532,22 @@ No pre-Broadway engagement recorded.
 | Clarice Bernstein | Laurie Metcalf |
 | Dwight Grackle | Victor Talmadge |
 | Dwight Grackle | Michael Nichols |
+| Turkey Guy | Ethan Phillips |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Archer Brown; Turkey Guy | Greg Stuhr | Understudy/Swing |
+| Charles Smith | Richard Kline | Understudy/Swing |
+| Clarice Bernstein | Amy Hohn | Understudy/Swing |
+| Dwight Grackle | Victor Talmadge | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -425,6 +557,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Stephanie Yankwitt |
+| Director | Joe Mantello |
 | assistant director | Stephanie Yankwitt |
 | director | Joe Mantello |
 
@@ -432,6 +566,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Bobby Tilley |
+| Associate Lighting Design | Philip S Rosenberg |
+| Costume Design | Laura Bauer |
+| Ladies' Wigs | Paul Huntley |
+| Lighting Design | Paul Gallo |
+| Men's Wigs | Martial Corneville |
+| Scenic Design | Scott Pask |
 | assistant costume designer | Bobby Tilley |
 | assistant scenic designer | Jeffrey Hinchee |
 | associate lighting designer | Philip S Rosenberg |
@@ -444,6 +585,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Producer | Noah Himmelstein |
+| Casting | Telsey + Company |
+| Company Manager | Bruce Klinger |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing | TMG - The Marketing Group |
+| Producer | Barbara &amp; Buddy Freitag, Bat-Barry Productions, Ergo Entertainment, Harold Thau, JAM Theatricals, JK Productions, James Fuld Jr., Jamie deRoy, Jeffrey Richards, Jerry Frankel, Michael Cohl, Michael Filerman, Ronald Frankel, Roy Furman, Ted Snowdon, Wendy Federman |
+| Website Design/Internet Marketing | Situation Interactive |
 | advertising | Inc. Serino Coyne |
 | assistant producer | Noah Himmelstein |
 | casting | Inc. Bernard Telsey Casting |
@@ -459,6 +609,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jill Cordle |
+| Stage Manager | Neil Krasnow |
 | production stage manager | Jill Cordle |
 | stage manager | Neil Krasnow |
 
@@ -470,6 +622,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Design | Jeffrey Hinchee, Orit Jacoby Carroll |
+| Photographer | Scott Landis |
+| Playwright | David Mamet |
+| Technical Supervisor | Hudson Theatrical Associates |
 | playwright | David Mamet |
 | production photographer | Scott Landis |
 | technical supervision | Hudson Theatrical Associates |
@@ -513,14 +669,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

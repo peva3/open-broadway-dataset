@@ -13,8 +13,8 @@ dates:
   opening: "2009-10-25"
   closing: "2009-11-01"
 counts:
-  previews: null
-  performances: 0
+  previews: 25
+  performances: 9
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -72,7 +72,65 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Blanche Morton"
+      performer: "Jessica Hecht"
+      person_id: "55166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laurie Morton"
+      performer: "Gracie Lawrence"
+      person_id: "pbp-gracielawrence"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Eugene Morris Jerome"
+      performer: "Noah Robbins"
+      person_id: "85063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nora Morton"
+      performer: "Alexandra Socha"
+      person_id: "2764"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jack Jerome"
+      performer: "Adam Grupper"
+      person_id: "783"
+      covers: null
+      start: null
+      end: null
+    - character: "Stanley Jerome"
+      performer: "Jürgen Hooper"
+      person_id: "pbp-jurgenhooper"
+      covers: null
+      start: null
+      end: null
+    - character: "Blanche"
+      performer: "Finnerty Steeves"
+      person_id: "pbp-finnertysteeves"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Eugene Morris Jerome"
+      performer: "Coby Getzug"
+      person_id: "pbp-cobygetzug"
+      covers: null
+      start: null
+      end: null
+    - character: "Nora Morton; Laurie Morton"
+      performer: "Bridget Megan Clark"
+      person_id: "pbp-bridgetmeganclark"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -80,6 +138,14 @@ people:
       role: "director"
       name: "David Cromer"
       person_id: "21645"
+    - department: "direction"
+      role: "Director"
+      name: "David Cromer"
+      person_id: "21645"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Michael Padden"
+      person_id: "79042"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -96,14 +162,94 @@ people:
       role: "sound designer"
       name: "Joshua Schmidt"
       person_id: "60371"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Josh Schmidt"
+      person_id: "60326"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Jennifer Moeller"
+      person_id: "54570"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Peter Hoerburger"
+      person_id: "89225"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Stollings"
+      person_id: "22320"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "David Koch"
+      person_id: "21925"
   producers:
     - role: "producer"
       name: "Ben Sprecher"
       person_id: "9303"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Ira Pittelman"
+      person_id: "48369"
+    - role: "Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Ben Sprecher"
+      person_id: "9303"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Scott Landis"
+      person_id: "99011"
+    - role: "Associate Producer"
+      name: "Sheila Steinberg"
+      person_id: "pbp-sheilasteinberg"
   crew:
     - role: "production stage manager"
       name: "Barclay Stiff"
       person_id: "8440"
+    - role: "Stage Manager"
+      name: "Brandon Kahn"
+      person_id: "12658"
   orchestra: []
   replacements: []
 box_office:
@@ -159,10 +305,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -201,8 +345,9 @@ Brighton Beach Memoirs premiered in December 1982. In 1983, it received the New 
 | --- | --- |
 | Opened | 2009-10-25 |
 | Previewed from | 2009-10-02 |
+| Previews | 25 |
 | Closed | 2009-11-01 |
-| Performances | unknown |
+| Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Nederlander Theatre, New York |
@@ -217,17 +362,31 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Blanche | Jessica Hecht |
+| Blanche Morton | Jessica Hecht |
 | Eugene Jerome | Noah Robbins |
 | Jack Jerome | Dennis Boutsikaris |
 | Kate Jerome | Laurie Metcalf |
+| Laurie Morton | Gracie Lawrence |
 | Nora | Alexandra Socha |
+| Nora Morton | Alexandra Socha |
 | Stanley Jerome | Santino Fontana |
+| Young Eugene Morris Jerome | Noah Robbins |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Blanche | Finnerty Steeves | Understudy/Swing |
+| Jack Jerome | Adam Grupper | Understudy/Swing |
+| Nora Morton; Laurie Morton | Bridget Megan Clark | Understudy/Swing |
+| Stanley Jerome | Jürgen Hooper | Understudy/Swing |
+| Young Eugene Morris Jerome | Coby Getzug | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -237,12 +396,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Michael Padden |
+| Director | David Cromer |
 | director | David Cromer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Kacie Hultgren |
+| Assistant Sound Designer | David Koch |
+| Associate Costume Designer | Jennifer Moeller |
+| Associate Lighting Designer | Peter Hoerburger |
+| Associate Sound Designer | David Stollings |
+| Costume Design | Jane Greenwood |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Brian MacDevitt |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Fitz Patton, Josh Schmidt |
 | costume designer | Jane Greenwood |
 | lighting designer | Brian MacDevitt |
 | scenic designer | John Lee Beatty |
@@ -252,6 +423,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Chelsea Salyer |
+| Associate Producer | Sheila Steinberg |
+| Casting | Jack Bowdan, Jay Binder |
+| General Manager | John E Gendron |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Chris Boneau, Jim Byk, Kelly Guiod |
+| Producer | Ben Sprecher, Emanuel Azenberg, Ira Pittelman, Jeffrey A. Sine, Max Cooper, Roy Furman, Ruth Hendel, Scott Landis, Scott M. Delman, Wendy Federman |
 | advertising | Inc. Serino Coyne |
 | casting | Jay Binder |
 | general manager | Iron Man Productions |
@@ -262,6 +442,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Brandon Kahn |
 | production stage manager | Barclay Stiff |
 
 ## Orchestra
@@ -272,6 +453,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Stephen Gabis |
+| Playwright | Neil Simon |
+| Production Supervisor | Barclay Stiff |
+| Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
 | playwright | Neil Simon |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -306,14 +491,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -219,12 +219,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancing Witch; Hattie Heffner"
+      performer: "Peggy Ann Holmes"
+      person_id: "88474"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music"
+      name: "Walter Hendl"
+      person_id: "pbp-walterhendl"
     - department: "direction"
       role: "director (staging)"
+      name: "Robert E Perry"
+      person_id: "94032"
+    - department: "direction"
+      role: "Staging"
       name: "Robert E Perry"
       person_id: "94032"
     - department: "design"
@@ -235,10 +250,25 @@ people:
       role: "costume designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew: []
   orchestra: []
   replacements: []
@@ -315,6 +345,7 @@ After a rewrite by Richardson's cousin, William Berney, it was presented at the 
 | --- | --- |
 | Opened | 1945-03-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-12-15 |
 | Performances | 318 |
 | Intermissions | 0 |
@@ -337,6 +368,7 @@ No pre-Broadway engagement recorded.
 | Dancing Witch | Jinx Heffelfinger |
 | Dancing Witch | Lil Liandre |
 | Dancing Witch | Marguerite De Anguera |
+| Dancing Witch; Hattie Heffner | Peggy Ann Holmes |
 | Edna Summey | Millicent Coleman |
 | Floyd Allen | Conrad Janis |
 | Greeny Gorman | Dorothy Lambert |
@@ -364,20 +396,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music | Walter Hendl |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert E Perry |
 | director (staging) | Robert E Perry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Peggy Clark |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | costume designer | Peggy Clark |
 | scenic designer | George Jenkins |
 
@@ -385,6 +427,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -399,6 +442,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | John Huntington |
+| Writer | Howard Richardson, William Berney |
 | playwright | Howard Richardson |
 | production supervisor | John Huntington |
 

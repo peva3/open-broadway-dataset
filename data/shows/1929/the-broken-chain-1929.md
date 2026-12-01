@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-02-19"
-  closing: null
+  closing: "1929-03-01"
 counts:
   previews: null
   performances: 29
@@ -22,7 +22,7 @@ venues:
     - name: "Maxine Elliott's Theatre"
       city: "New York"
       start: "1929-02-19"
-      end: null
+      end: "1929-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -212,6 +212,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Razele"
+      performer: "Sara Biala"
+      person_id: "98606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Woman"
+      performer: "Elaine Fay"
+      person_id: "pbp-elainefay"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Batlon"
+      performer: "Douglas B Krantzor"
+      person_id: "25628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Old Man; Second Stranger"
+      performer: "Martin Noble"
+      person_id: "75329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Hassid; Stranger"
+      performer: "John Pote"
+      person_id: "58357"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,8 +255,15 @@ people:
       role: "director"
       name: "Mark Schweid"
       person_id: "74796"
+    - department: "direction"
+      role: "Director"
+      name: "Mark Schweid"
+      person_id: "74796"
   producers:
     - role: "producer"
+      name: "Jacob A Weiser"
+      person_id: "50862"
+    - role: "Producer"
       name: "Jacob A Weiser"
       person_id: "50862"
   crew: []
@@ -260,7 +302,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -290,12 +331,13 @@ sources:
 | --- | --- |
 | Opened | 1929-02-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-03-01 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Maxine Elliott's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -306,10 +348,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Hassid | John Pote |
+| A Hassid; Stranger | John Pote |
 | A Mother | Joy Douglas |
 | A Woman | Dorothy Raymond |
 | A Young Husband | Walter Geer |
 | A Young Wife | Sara Floyd |
+| An Old Man; Second Stranger | Martin Noble |
 | An Old Woman | Virginia Gregori |
 | Benjamin | Alan Lowe |
 | Beryl | Seldon Bennett |
@@ -323,13 +367,16 @@ No pre-Broadway engagement recorded.
 | Joseph | Harry Moss |
 | Mordecai | Eduard Franz |
 | Noah | Maurice Cass |
+| Razele | Sara Biala |
 | Razele | Sarah Biala |
 | Reb Velvele Slomner | Frank Mcglynn |
 | Samuel | Jess Sidney |
 | Second Batlon | Ralph Adams |
 | Second Stranger | Martin Noble |
 | Second Woman | Elaine Faye |
+| Second Woman | Elaine Fay |
 | Shifra | Angela Jacobs |
+| Third Batlon | Douglas B Krantzor |
 | Third Batlon | Douglas Krantzor |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -337,6 +384,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -346,6 +397,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mark Schweid |
 | director | Mark Schweid |
 
 ## Design
@@ -356,6 +408,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jacob A Weiser |
 | producer | Jacob A Weiser |
 
 ## Stage Crew
@@ -370,6 +423,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William J Perlman |
 | playwright | William J Perlman |
 
 ## Box Office
@@ -390,7 +444,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

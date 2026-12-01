@@ -13,7 +13,7 @@ dates:
   opening: "1968-12-18"
   closing: "1968-12-21"
 counts:
-  previews: null
+  previews: 3
   performances: 4
   intermissions: 0
 runtime_minutes: null
@@ -51,12 +51,63 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bud"
+      performer: "William Bogert"
+      person_id: "110270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly"
+      performer: "Jill Clayburgh"
+      person_id: "55374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman Slovaski"
+      performer: "Fred Kareman"
+      person_id: "36488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horse Johnson"
+      performer: "Jack Klugman"
+      person_id: "50388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Connie"
+      performer: "Kathleen Maguire"
+      person_id: "62514"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Connie; Dolly"
+      performer: "Elizabeth Farley"
+      person_id: "29562"
+      covers: null
+      start: null
+      end: null
+    - character: "Bud; Clint Barlowe; Herman Slovaski"
+      performer: "Gene Williams"
+      person_id: "pbp-genewilliams"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "George Morrison"
+      person_id: "39155"
+    - department: "direction"
+      role: "Director"
       name: "George Morrison"
       person_id: "39155"
     - department: "design"
@@ -71,14 +122,47 @@ people:
       role: "lighting designer"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert D Mitchell"
+      person_id: "93952"
+    - department: "design"
+      role: "Costume Design"
+      name: "Domingo A Rodriguez"
+      person_id: "23864"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
   producers:
     - role: "producer"
       name: "Gene Persson"
       person_id: "38016"
+    - role: "Producer"
+      name: "Gene Persson"
+      person_id: "38016"
+    - role: "Producer"
+      name: "Orin Lehman"
+      person_id: "86136"
+    - role: "Producer"
+      name: "Jay Harnick"
+      person_id: "53285"
+    - role: "Producer"
+      name: "Cora Gay Carr"
+      person_id: "pbp-coragaycarr"
   crew:
     - role: "stage manager"
       name: "Jack Leigh"
       person_id: "50413"
+    - role: "Production Stage Manager"
+      name: "Jack Leigh"
+      person_id: "50413"
+    - role: "Stage Manager"
+      name: "Jack Leigh"
+      person_id: "50413"
+    - role: "Stage Manager"
+      name: "Gene Williams"
+      person_id: "pbp-genewilliams"
   orchestra: []
   replacements: []
 box_office:
@@ -110,12 +194,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -142,6 +224,7 @@ sources:
 | --- | --- |
 | Opened | 1968-12-18 |
 | Previewed from | — |
+| Previews | 3 |
 | Closed | 1968-12-21 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -157,6 +240,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bud | William Bogert |
+| Connie | Kathleen Maguire |
+| Dolly | Jill Clayburgh |
+| Herman Slovaski | Fred Kareman |
+| Horse Johnson | Jack Klugman |
 | Performer | Jack Klugman |
 | Performer | Jill Clayburgh |
 | Performer | Kathleen Maguire |
@@ -165,7 +253,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bud; Clint Barlowe; Herman Slovaski | Gene Williams | Understudy/Swing |
+| Connie; Dolly | Elizabeth Farley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -175,12 +270,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Morrison |
 | director | George Morrison |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Domingo A Rodriguez |
+| Lighting Design | Roger Morgan |
+| Scenic Design | Robert D Mitchell |
 | costume designer | Domingo Rodriguez |
 | lighting designer | Roger Morgan |
 | scenic designer | Robert D Mitchell |
@@ -189,12 +288,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Harry Nigro, Harvey B Sabinson, Lee Solters |
+| Producer | Cora Gay Carr, Gene Persson, Jay Harnick, Orin Lehman |
 | producer | Gene Persson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jack Leigh |
+| Stage Manager | Gene Williams, Jack Leigh |
 | stage manager | Jack Leigh |
 
 ## Orchestra
@@ -205,6 +308,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Douglas Taylor |
 | playwright | Douglas Taylor |
 
 ## Box Office
@@ -226,7 +330,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -234,7 +337,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

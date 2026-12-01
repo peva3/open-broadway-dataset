@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-12-27"
-  closing: null
+  closing: "1939-01-07"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1938-12-27"
-      end: null
+      end: "1939-01-07"
       note: null
   pre_broadway:
     flagged: false
@@ -87,12 +87,23 @@ people:
       role: "director (staging)"
       name: "Leo Bulgakov"
       person_id: "66044"
+    - department: "direction"
+      role: "Staging"
+      name: "Leo Bulgakov"
+      person_id: "66044"
     - department: "design"
       role: "scenic designer"
       name: "Louis Kennel"
       person_id: "69152"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Louis Kennel"
+      person_id: "69152"
   producers:
     - role: "producer"
+      name: "Contemporary Stage"
+      person_id: "19646"
+    - role: "Producer"
       name: "Contemporary Stage"
       person_id: "19646"
   crew: []
@@ -131,7 +142,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -161,12 +171,13 @@ sources:
 | --- | --- |
 | Opened | 1938-12-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-01-07 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -190,6 +201,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -198,18 +213,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Leo Bulgakov |
 | director (staging) | Leo Bulgakov |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Louis Kennel |
 | scenic designer | Louis Kennel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Contemporary Stage |
 | producer | Contemporary Stage |
 
 ## Stage Crew
@@ -224,6 +242,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Doris Frankel |
 | playwright | Doris Frankel |
 
 ## Box Office
@@ -244,7 +263,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

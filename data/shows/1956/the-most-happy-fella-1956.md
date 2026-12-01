@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1956-05-03"
       end: "1957-12-14"
@@ -395,7 +395,236 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Neighbor; Waitress"
+      performer: "Myrna Aaron"
+      person_id: "83147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors"
+      performer: "Arthur Arney"
+      person_id: "6825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Neighbor"
+      performer: "Helon Blount"
+      person_id: "45867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors"
+      performer: "Theodora Brandon"
+      person_id: "104099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Neighbor"
+      performer: "Bob Daley"
+      person_id: "11970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors"
+      performer: "Thelma Dare"
+      person_id: "104018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors"
+      performer: "Lanier Davis"
+      person_id: "64599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Neighbor"
+      performer: "Henry Director"
+      person_id: "46090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; The Bus Driver"
+      performer: "Ralph Farnworth"
+      person_id: "91056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Neighbor; Waitress"
+      performer: "Beverly Gaines"
+      person_id: "10934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Clem"
+      performer: "Alan Gilbert"
+      person_id: "1823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; The Priest"
+      performer: "Russell Goodwin"
+      person_id: "96950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; The Brakeman"
+      performer: "Norris Greer"
+      person_id: "85538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Waitress"
+      performer: "Marlyn Greer"
+      person_id: "74894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al; All the Neighbors and All the Neighbors' Neighbors"
+      performer: "Roy Lazarus"
+      person_id: "96568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Waitress"
+      performer: "Martha Mathes"
+      person_id: "75127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors"
+      performer: "Carolyn Maye"
+      person_id: "15041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Country Girl; Waitress"
+      performer: "Meri Miller"
+      person_id: "78247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Max"
+      performer: "Louis Polacek"
+      person_id: "69226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Neighbor"
+      performer: "Hunter Ross"
+      person_id: "47810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; City Boy"
+      performer: "John Sharpe"
+      person_id: "58541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Neighbor's Lady"
+      performer: "Lillian Shelby"
+      person_id: "67538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors"
+      performer: "Toba Sherwood"
+      person_id: "105178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Neighbor's Lady"
+      performer: "Marjorie Smith"
+      person_id: "74495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Neighbor's Lady"
+      performer: "Lois Van Pelt"
+      person_id: "68387"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "The Doctor"
+      performer: "Ken Ayers"
+      person_id: "63134"
+      covers: null
+      start: null
+      end: null
+    - character: "Cleo"
+      performer: "Helon Blount"
+      person_id: "45867"
+      covers: null
+      start: null
+      end: null
+    - character: "Ciccio"
+      performer: "Ralph Farnworth"
+      person_id: "91056"
+      covers: null
+      start: null
+      end: null
+    - character: "The Cashier"
+      performer: "Walter Kelvin"
+      person_id: "109148"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosabella"
+      performer: "Carolyn Maye"
+      person_id: "15041"
+      covers: null
+      start: null
+      end: null
+    - character: "Gussie; Tessie"
+      performer: "Barbara Myers"
+      person_id: "8335"
+      covers: null
+      start: null
+      end: null
+    - character: "Giuseppe; The Postman"
+      performer: "Louis Polacek"
+      person_id: "69226"
+      covers: null
+      start: null
+      end: null
+    - character: "Marie"
+      performer: "Lillian Shelby"
+      person_id: "67538"
+      covers: null
+      start: null
+      end: null
+    - character: "Pasquale"
+      performer: "Ted Thurston"
+      person_id: "103295"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -415,6 +644,14 @@ people:
       role: "assistant conductor"
       name: "Sam Farber"
       person_id: "98077"
+    - department: "music"
+      role: "Orchestra and choral direction"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "choreographer"
       name: "Dania Krupska"
@@ -423,6 +660,14 @@ people:
       role: "director (staging)"
       name: "Joseph Anthony"
       person_id: "59389"
+    - department: "direction"
+      role: "Staging"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dania Krupska"
+      person_id: "20848"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -435,8 +680,26 @@ people:
       role: "2nd assistant designer to mr. mielziner"
       name: "Ming Cho Lee"
       person_id: "80250"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
+      name: "Lynn Loesser"
+      person_id: "70450"
+    - role: "Producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
       name: "Lynn Loesser"
       person_id: "70450"
   crew:
@@ -449,8 +712,67 @@ people:
     - role: "stage manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "Stage Manager"
+      name: "Henri Caubisens"
+      person_id: "45897"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stuart Hodes"
+      person_id: "101836"
+      character: "All the Neighbors and All the Neighbors' Neighbors"
+    - role: "Replacement Performer"
+      name: "Thelma Scott"
+      person_id: "104064"
+      character: "All the Neighbors and All the Neighbors' Neighbors"
+    - role: "Replacement Performer"
+      name: "Tony Gardell"
+      person_id: "105890"
+      character: "All the Neighbors and All the Neighbors' Neighbors"
+    - role: "Replacement Performer"
+      name: "Tony Rossi"
+      person_id: "105958"
+      character: "All the Neighbors and All the Neighbors' Neighbors"
+    - role: "Replacement Performer"
+      name: "Hal Norman"
+      person_id: "42921"
+      character: "All the Neighbors and All the Neighbors' Neighbors"
+    - role: "Replacement Performer"
+      name: "James Schlader"
+      person_id: "52135"
+      character: "All the Neighbors and All the Neighbors' Neighbors"
+    - role: "Replacement Performer"
+      name: "Joyce L Foss"
+      person_id: "60526"
+      character: "All the Neighbors and All the Neighbors' Neighbors"
+    - role: "Replacement Performer"
+      name: "Marcella Dodge"
+      person_id: "72109"
+      character: "All the Neighbors and All the Neighbors' Neighbors"
+    - role: "Replacement Performer"
+      name: "Nancy Davis"
+      person_id: "83455"
+      character: "All the Neighbors and All the Neighbors' Neighbors"
+    - role: "Replacement Performer"
+      name: "Ann Sparkman"
+      person_id: "pbp-annsparkman"
+      character: "All the Neighbors and All the Neighbors' Neighbors"
+    - role: "Replacement Performer"
+      name: "Jack Irwin"
+      person_id: "50352"
+      character: "All the Neighbors and All the Neighbors' Neighbors; Joe"
+    - role: "Replacement Performer"
+      name: "Lanier Davis"
+      person_id: "64599"
+      character: "Clem"
+    - role: "Replacement Performer"
+      name: "Billy Harris"
+      person_id: "11530"
+      character: "Gussie"
+    - role: "Replacement Performer"
+      name: "Richard Hermany"
+      person_id: "92814"
+      character: "Jake"
 box_office:
   source: null
   first_week: null
@@ -572,11 +894,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -601,7 +921,7 @@ sources:
 
 # The Most Happy Fella
 
-*Original musical · opened 03 May 1956 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 03 May 1956 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -614,11 +934,12 @@ It was broadcast in a live telecast of The Ed Sullivan Show on Sunday, October 2
 | --- | --- |
 | Opened | 1956-05-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-12-14 |
 | Performances | 676 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -629,9 +950,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Al; All the Neighbors and All the Neighbors' Neighbors | Roy Lazarus |
 | All the Neighbors and All the Neighbors' Neighbors | Betsy Bridge |
+| All the Neighbors and All the Neighbors' Neighbors | Thelma Dare |
+| All the Neighbors and All the Neighbors' Neighbors | Theodora Brandon |
+| All the Neighbors and All the Neighbors' Neighbors | Toba Sherwood |
 | All the Neighbors and All the Neighbors' Neighbors | Walter Kelvin |
 | All the Neighbors and All the Neighbors' Neighbors | Beverly Gaines |
+| All the Neighbors and All the Neighbors' Neighbors | Carolyn Maye |
 | All the Neighbors and All the Neighbors' Neighbors | Alan Gilbert |
 | All the Neighbors and All the Neighbors' Neighbors | Evans Thornton |
 | All the Neighbors and All the Neighbors' Neighbors | Genevieve Owens |
@@ -640,7 +966,9 @@ No pre-Broadway engagement recorded.
 | All the Neighbors and All the Neighbors' Neighbors | Hunter Ross |
 | All the Neighbors and All the Neighbors' Neighbors | Jerry Kurland |
 | All the Neighbors and All the Neighbors' Neighbors | Ken Ayers |
+| All the Neighbors and All the Neighbors' Neighbors | Lanier Davis |
 | All the Neighbors and All the Neighbors' Neighbors | Lillian Shelby |
+| All the Neighbors and All the Neighbors' Neighbors | Arthur Arney |
 | All the Neighbors and All the Neighbors' Neighbors | Lois Van Pelt |
 | All the Neighbors and All the Neighbors' Neighbors | Louis Polacek |
 | All the Neighbors and All the Neighbors' Neighbors | Arthur Partington |
@@ -648,6 +976,24 @@ No pre-Broadway engagement recorded.
 | All the Neighbors and All the Neighbors' Neighbors | Myrna Aaron |
 | All the Neighbors and All the Neighbors' Neighbors | Patti Schmidt |
 | All the Neighbors and All the Neighbors' Neighbors | Richard Hermany |
+| All the Neighbors and All the Neighbors' Neighbors; City Boy | John Sharpe |
+| All the Neighbors and All the Neighbors' Neighbors; Clem | Alan Gilbert |
+| All the Neighbors and All the Neighbors' Neighbors; Country Girl; Waitress | Meri Miller |
+| All the Neighbors and All the Neighbors' Neighbors; Max | Louis Polacek |
+| All the Neighbors and All the Neighbors' Neighbors; Neighbor | Bob Daley |
+| All the Neighbors and All the Neighbors' Neighbors; Neighbor | Helon Blount |
+| All the Neighbors and All the Neighbors' Neighbors; Neighbor | Henry Director |
+| All the Neighbors and All the Neighbors' Neighbors; Neighbor | Hunter Ross |
+| All the Neighbors and All the Neighbors' Neighbors; Neighbor's Lady | Lillian Shelby |
+| All the Neighbors and All the Neighbors' Neighbors; Neighbor's Lady | Lois Van Pelt |
+| All the Neighbors and All the Neighbors' Neighbors; Neighbor's Lady | Marjorie Smith |
+| All the Neighbors and All the Neighbors' Neighbors; Neighbor; Waitress | Beverly Gaines |
+| All the Neighbors and All the Neighbors' Neighbors; Neighbor; Waitress | Myrna Aaron |
+| All the Neighbors and All the Neighbors' Neighbors; The Brakeman | Norris Greer |
+| All the Neighbors and All the Neighbors' Neighbors; The Bus Driver | Ralph Farnworth |
+| All the Neighbors and All the Neighbors' Neighbors; The Priest | Russell Goodwin |
+| All the Neighbors and All the Neighbors' Neighbors; Waitress | Marlyn Greer |
+| All the Neighbors and All the Neighbors' Neighbors; Waitress | Martha Mathes |
 | Cleo | Susan Johnson |
 | Country Girl | Meri Miller |
 | Ensemble/Other Roles | Thelma Dare |
@@ -686,12 +1032,43 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ciccio | Ralph Farnworth | Understudy/Swing |
+| Cleo | Helon Blount | Understudy/Swing |
+| Giuseppe; The Postman | Louis Polacek | Understudy/Swing |
+| Gussie; Tessie | Barbara Myers | Understudy/Swing |
+| Marie | Lillian Shelby | Understudy/Swing |
+| Pasquale | Ted Thurston | Understudy/Swing |
+| Rosabella | Carolyn Maye | Understudy/Swing |
+| The Cashier | Walter Kelvin | Understudy/Swing |
+| The Doctor | Ken Ayers | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| All the Neighbors and All the Neighbors' Neighbors | Stuart Hodes | Replacement Performer |
+| All the Neighbors and All the Neighbors' Neighbors | Thelma Scott | Replacement Performer |
+| All the Neighbors and All the Neighbors' Neighbors | Tony Gardell | Replacement Performer |
+| All the Neighbors and All the Neighbors' Neighbors | Tony Rossi | Replacement Performer |
+| All the Neighbors and All the Neighbors' Neighbors | Hal Norman | Replacement Performer |
+| All the Neighbors and All the Neighbors' Neighbors | James Schlader | Replacement Performer |
+| All the Neighbors and All the Neighbors' Neighbors | Joyce L Foss | Replacement Performer |
+| All the Neighbors and All the Neighbors' Neighbors | Marcella Dodge | Replacement Performer |
+| All the Neighbors and All the Neighbors' Neighbors | Nancy Davis | Replacement Performer |
+| All the Neighbors and All the Neighbors' Neighbors | Ann Sparkman | Replacement Performer |
+| All the Neighbors and All the Neighbors' Neighbors; Joe | Jack Irwin | Replacement Performer |
+| Clem | Lanier Davis | Replacement Performer |
+| Gussie | Billy Harris | Replacement Performer |
+| Jake | Richard Hermany | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Don Walker |
+| Orchestra and choral direction | Herbert Greene |
 | assistant conductor | Sam Farber |
 | lyricist | Frank Loesser |
 | musical director | Herbert Greene |
@@ -701,6 +1078,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Dania Krupska |
+| Staging | Joseph Anthony |
 | choreographer | Dania Krupska |
 | director (staging) | Joseph Anthony |
 
@@ -709,6 +1088,9 @@ No understudies, standbys or swings recorded.
 | Role | Person |
 | --- | --- |
 | 2nd assistant designer to mr. mielziner | Ming Cho Lee |
+| Costume Design | Motley |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jo Mielziner |
 
@@ -716,6 +1098,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joseph Harris |
+| General Manager | Max Allentuck |
+| Press Representative | Arthur Cantor, Robert Ganshaw |
+| Producer | Kermit Bloomgarden, Lynn Loesser |
 | company manager | Joseph Harris |
 | general manager | Max Allentuck |
 | press representative | Robert Ganshaw |
@@ -725,6 +1111,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Henri Caubisens |
 | assistant stage manager | Arthur Rubin |
 | production stage manager | Henri Caubisens |
 | stage manager | Terence Little |
@@ -737,6 +1124,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "They Knew What They Wanted" by | Sidney Howard |
+| Book | Frank Loesser |
+| Lyrics | Frank Loesser |
+| Music | Frank Loesser |
+| Musical Contractor | Al Nano |
 | assistant to miss krupska | Arthur Partington |
 | music contractor | Al Nano |
 | source material (based on film) | Sidney Howard |
@@ -780,13 +1172,12 @@ In Tony's barn a short time later, Cleo hints to Herman that she may be leaving 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

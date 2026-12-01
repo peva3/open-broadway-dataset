@@ -226,6 +226,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Boutourlinsky"
+      performer: "Jack Palance"
+      person_id: "pbp-jackpalance"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -238,6 +245,10 @@ people:
       role: "director"
       name: "Halstead Welles"
       person_id: "42999"
+    - department: "direction"
+      role: "Director"
+      name: "Halstead Welles"
+      person_id: "42999"
     - department: "design"
       role: "scenic designer"
       name: "Lawrence Goldwasser"
@@ -246,10 +257,34 @@ people:
       role: "costume designer"
       name: "Mildred Sutherland"
       person_id: "79897"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lawrence L Goldwasser"
+      person_id: "65335"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lawrence L Goldwasser"
+      person_id: "65335"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mildred Sutherland"
+      person_id: "79897"
   producers:
     - role: "producer"
       name: "Cheryl Crawford"
       person_id: "17495"
+    - role: "Producer"
+      name: "The Experimental Theatre, Inc."
+      person_id: "pbp-theexperimentaltheatreinc"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
+      name: "T Edward Hambleton"
+      person_id: "102772"
   crew: []
   orchestra: []
   replacements: []
@@ -315,6 +350,7 @@ sources:
 | --- | --- |
 | Opened | 1948-03-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-03-19 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -346,6 +382,7 @@ No pre-Broadway engagement recorded.
 | Miss Wampsey | Philippa Bevans |
 | Mr. Avery | Gregory Robins |
 | Mr. Boutourlinsky | Walter J Palance |
+| Mr. Boutourlinsky | Jack Palance |
 | Mr. Chanter | Harrison Dowd |
 | Mr. Fisk | Philip Borneuf |
 | Mr. Prince | Leon Askin |
@@ -365,6 +402,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -375,12 +416,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Halstead Welles |
 | director | Halstead Welles |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mildred Sutherland |
+| Lighting Design | Lawrence L Goldwasser |
+| Scenic Design | Lawrence L Goldwasser |
 | costume designer | Mildred Sutherland |
 | scenic designer | Lawrence Goldwasser |
 
@@ -388,6 +433,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Cheryl Crawford, T Edward Hambleton, The American National Theatre and Academy, The Experimental Theatre, Inc. |
 | producer | Cheryl Crawford |
 
 ## Stage Crew
@@ -402,6 +448,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Calliope Music | Lehman Engel |
+| Music | Lorenzo Fuller |
+| Writer | Halstead Welles |
 | playwright | Halstead Welles |
 
 ## Box Office

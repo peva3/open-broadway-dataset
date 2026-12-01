@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1968-01-09"
       end: "1968-06-22"
@@ -72,6 +72,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Queen Marguerite"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,6 +87,14 @@ people:
       role: "composer (incidental music)"
       name: "Conrad Susa"
       person_id: "19513"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Conrad Susa"
+      person_id: "19513"
+    - department: "direction"
+      role: "Director"
+      name: "Ellis Rabb"
+      person_id: "30110"
     - department: "design"
       role: "lighting designer"
       name: "James Tilton"
@@ -92,14 +107,41 @@ people:
       role: "scenic designer"
       name: "Rouben Ter Arutunian"
       person_id: "96433"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James Tilton"
+      person_id: "52223"
   producers:
     - role: "producer"
       name: "Ellis Rabb"
       person_id: "30110"
+    - role: "Producer"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - role: "Producer"
+      name: "APA Phoenix Repertory Company"
+      person_id: "450"
   crew:
     - role: "stage manager"
       name: "R Derek Swire"
       person_id: "90648"
+    - role: "Stage Manager"
+      name: "R Derek Swire"
+      person_id: "90648"
+    - role: "Stage Manager"
+      name: "Harley Hackett"
+      person_id: "43184"
+    - role: "Stage Manager"
+      name: "Nikos Kafkalis"
+      person_id: "84878"
   orchestra: []
   replacements: []
 box_office:
@@ -155,7 +197,7 @@ sources:
 
 # Exit the King
 
-*Original play · opened 09 January 1968 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 09 January 1968 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -163,11 +205,12 @@ sources:
 | --- | --- |
 | Opened | 1968-01-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1968-06-22 |
 | Performances | 47 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -183,6 +226,7 @@ No pre-Broadway engagement recorded.
 | Juliette | Pamela Payton Wright |
 | King Berenger | Richard Easton |
 | Queen Marguerite | Eva Le Gallienne |
+| Queen Marguerite | Eva LeGallienne |
 | Queen Marie | Patricia Conolly |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -191,20 +235,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Conrad Susa |
 | composer (incidental music) | Conrad Susa |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Ellis Rabb |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | James Tilton |
+| Scenic Design | Rouben Ter Arutunian |
 | costume designer | Nancy Potts |
 | lighting designer | James Tilton |
 | scenic designer | Rouben Ter Arutunian |
@@ -213,12 +267,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | APA Phoenix Repertory Company, Ellis Rabb |
 | producer | Ellis Rabb |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Harley Hackett, Nikos Kafkalis, R Derek Swire |
 | stage manager | R Derek Swire |
 
 ## Orchestra
@@ -229,6 +285,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Donald Watson |
+| Writer | Eugene Ionesco |
 | playwright | Eugene Ionesco |
 
 ## Box Office

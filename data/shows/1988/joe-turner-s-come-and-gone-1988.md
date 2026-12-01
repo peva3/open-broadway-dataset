@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-03-18"
   opening: "1988-03-27"
   closing: "1988-06-26"
 counts:
-  previews: null
+  previews: 11
   performances: 105
   intermissions: 0
 runtime_minutes: null
@@ -135,7 +135,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Reuben Scott"
+      performer: "Richard Parnell Habersham"
+      person_id: "93033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bynum Walker"
+      performer: "Ed Hall"
+      person_id: "pbp-edhall"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bynum Walker; Seth Holly"
+      performer: "Robinson Frank Adu"
+      person_id: "95202"
+      covers: null
+      start: null
+      end: null
+    - character: "Rutherford Selig"
+      performer: "Lanny Flaherty"
+      person_id: "64602"
+      covers: null
+      start: null
+      end: null
+    - character: "Zonia Loomis"
+      performer: "Chrisse Jackson"
+      person_id: "17791"
+      covers: null
+      start: null
+      end: null
+    - character: "Bertha Holly; Martha Pentecost; Mattie Campbell; Molly Cunningham"
+      performer: "Ernestine Jackson"
+      person_id: "31617"
+      covers: null
+      start: null
+      end: null
+    - character: "Reuben Scott"
+      performer: "Kimble Joyner"
+      person_id: "63869"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -143,8 +187,20 @@ people:
       role: "musical director"
       name: "Dwight Andrews"
       person_id: "25966"
+    - department: "music"
+      role: "Musical Director"
+      name: "Dwight D Andrews"
+      person_id: "25972"
     - department: "direction"
       role: "director"
+      name: "Lloyd Richards"
+      person_id: "68260"
+    - department: "direction"
+      role: "Director"
+      name: "Lloyd Richards"
+      person_id: "68260"
+    - department: "direction"
+      role: "Artistic Director"
       name: "Lloyd Richards"
       person_id: "68260"
     - department: "design"
@@ -159,6 +215,18 @@ people:
       role: "scenic designer"
       name: "Scott Bradley"
       person_id: "98937"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Bradley"
+      person_id: "98937"
+    - department: "design"
+      role: "Costume Design"
+      name: "Pamela Peterson"
+      person_id: "86671"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael Giannitti"
+      person_id: "78694"
   producers:
     - role: "associate producer"
       name: "Jeffrey Steiner"
@@ -169,6 +237,24 @@ people:
     - role: "producer (in association with)"
       name: "Yale Repertory Theatre"
       person_id: "112215"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
+      name: "Vy Higginsen"
+      person_id: "pbp-vyhigginsen"
+    - role: "Producer"
+      name: "Ken Wydro"
+      person_id: "63251"
+    - role: "Associate Producer"
+      name: "Jeffrey Steiner"
+      person_id: "54355"
+    - role: "Associate Producer"
+      name: "Kery Davis"
+      person_id: "pbp-kerydavis"
+    - role: "Associate Producer"
+      name: "Charles Grantham"
+      person_id: "pbp-charlesgrantham"
   crew:
     - role: "stage manager"
       name: "Elliott Woodruff"
@@ -176,6 +262,12 @@ people:
     - role: "production stage manager"
       name: "Karen L Carpenter"
       person_id: "61800"
+    - role: "Production Stage Manager"
+      name: "Karen L Carpenter"
+      person_id: "61800"
+    - role: "Stage Manager"
+      name: "Elliott Woodruff"
+      person_id: "30093"
   orchestra: []
   replacements: []
 box_office:
@@ -297,11 +389,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -338,7 +427,8 @@ Joe Turner's Come and Gone is a play by American playwright August Wilson. It is
 | Field | Value |
 | --- | --- |
 | Opened | 1988-03-27 |
-| Previewed from | — |
+| Previewed from | 1988-03-18 |
+| Previews | 11 |
 | Closed | 1988-06-26 |
 | Performances | 105 |
 | Intermissions | 0 |
@@ -356,6 +446,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bertha Holly | L Scott Caldwell |
 | Bynum Walker | Robinson Frank Adu |
+| Bynum Walker | Ed Hall |
 | Herald Loomis | Delroy Lindo |
 | Jeremy Furlow | Bo Rucker |
 | Martha Pentecost | Angela Bassett |
@@ -364,6 +455,7 @@ No pre-Broadway engagement recorded.
 | Molly Cunningham | Kimberly Scott |
 | Reuben Mercer | Kimble Joyner |
 | Reuben Mercer | Richard Parnell Habersham |
+| Reuben Scott | Richard Parnell Habersham |
 | Rutherford Selig | Lanny Flaherty |
 | Rutherford Selig | Raynor Scheine |
 | Seth Holly | Mel Winkler |
@@ -374,24 +466,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bertha Holly; Martha Pentecost; Mattie Campbell; Molly Cunningham | Ernestine Jackson | Understudy/Swing |
+| Bynum Walker; Seth Holly | Robinson Frank Adu | Understudy/Swing |
+| Reuben Scott | Kimble Joyner | Understudy/Swing |
+| Rutherford Selig | Lanny Flaherty | Understudy/Swing |
+| Zonia Loomis | Chrisse Jackson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Dwight D Andrews |
 | musical director | Dwight Andrews |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Lloyd Richards |
+| Director | Lloyd Richards |
 | director | Lloyd Richards |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Pamela Peterson |
+| Lighting Design | Michael Giannitti |
+| Scenic Design | Scott Bradley |
 | costume designer | Pamela Peterson |
 | lighting designer | Michael Giannitti |
 | scenic designer | Scott Bradley |
@@ -400,6 +508,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Charles Grantham, Jeffrey Steiner, Kery Davis |
+| Casting | Simon &amp; Kumin Casting, Inc. |
+| Company Manager | Mitchell Brower |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Jeffrey Richards |
+| Producer | Elliot Martin, Ken Wydro, Vy Higginsen |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Jeffrey Steiner |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -413,6 +528,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Karen L Carpenter |
+| Stage Manager | Elliott Woodruff |
 | production stage manager | Karen L Carpenter |
 | stage manager | Elliott Woodruff |
 
@@ -424,6 +541,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Originally presented as a staged reading at the 1984 National Playwrights Conference | The Eugene O'Neill Memorial Theatre Center |
+| Produced in Association with | Yale Repertory Theatre |
+| Writer | August Wilson |
 | playwright | August Wilson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -456,15 +576,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

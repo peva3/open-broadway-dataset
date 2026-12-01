@@ -13,8 +13,8 @@ dates:
   opening: "2009-04-30"
   closing: "2009-07-12"
 counts:
-  previews: null
-  performances: 0
+  previews: 32
+  performances: 84
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -86,7 +86,33 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Boy [Alternate]"
+      performer: "Cameron Clifford"
+      person_id: "14039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy [Alternate]"
+      performer: "Matthew Schechter"
+      person_id: "76766"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Estragon; Pozzo"
+      performer: "John Ahlin"
+      person_id: "56746"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucky; Vladimir"
+      performer: "Anthony Newfield"
+      person_id: "6221"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -114,6 +140,50 @@ people:
       role: "assistant director"
       name: "Wes Grantom"
       person_id: "109733"
+    - department: "direction"
+      role: "Director"
+      name: "Anthony Page"
+      person_id: "6228"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Wes Grantom"
+      person_id: "109733"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director Of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "sound designer"
       name: "Dan Moses Schreier"
@@ -150,6 +220,54 @@ people:
       role: "hair and wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Jenny Sawyers"
+      person_id: "54673"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Anya Klepikov"
+      person_id: "pbp-anyaklepikov"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Keri Thibodeau"
+      person_id: "63548"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -157,6 +275,9 @@ people:
     - role: "producer (by arrangement with)"
       name: "Elizabeth McCann"
       person_id: "29672"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "stage manager"
       name: "Jon Krause"
@@ -164,6 +285,12 @@ people:
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "Production Stage Manager"
+      name: "Peter Hanson"
+      person_id: "89208"
+    - role: "Stage Manager"
+      name: "Jon Krause"
+      person_id: "59039"
   orchestra: []
   replacements: []
 box_office:
@@ -314,10 +441,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -357,8 +482,9 @@ In Waiting for Godot, the two main characters, Vladimir (Didi) and Estragon (Gog
 | --- | --- |
 | Opened | 2009-04-30 |
 | Previewed from | 2009-04-03 |
+| Previews | 32 |
 | Closed | 2009-07-12 |
-| Performances | unknown |
+| Performances | 84 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Studio 54, New York |
@@ -374,6 +500,8 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Boy | Cameron Clifford |
 | Boy | Matthew Schechter |
+| Boy [Alternate] | Cameron Clifford |
+| Boy [Alternate] | Matthew Schechter |
 | Estragon | John Ahlin |
 | Estragon | Nathan Lane |
 | Lucky | John Glover |
@@ -385,7 +513,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Estragon; Pozzo | John Ahlin | Understudy/Swing |
+| Lucky; Vladimir | Anthony Newfield | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -395,6 +530,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Wes Grantom |
+| Director | Anthony Page |
+| Fight Director | Thomas Schall |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director Of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | assistant director | Wes Grantom |
 | director | Anthony Page |
 | fight director | Thomas Schall |
@@ -406,6 +552,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Keri Thibodeau |
+| Assistant to the Costume Designer | Anya Klepikov |
+| Associate Costume Designer | MaryAnn D Smith |
+| Associate Set Designer | Jenny Sawyers |
+| Associate Sound Designer | David Bullard |
+| Costume Design | Jane Greenwood |
+| Hair Design | Tom Watson |
+| Lighting Design | Peter Kaczorowski |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Dan Moses Schreier |
+| Wig Design | Tom Watson |
 | assistant lighting designer | Keri Thibodeau |
 | assistant scenic designer | Jenny Sawyers |
 | associate costume designer | MaryAnn D Smith |
@@ -420,6 +578,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Denise Cooper |
+| General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
+| Interactive Marketing | Situation Interactive |
+| Producer | Roundabout Theatre Company |
+| Roundabout Casting Associate | Kate Boka |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Inc. Spotco |
 | company manager | Denise Cooper |
 | general press representative | Boneau  Bryan Brown |
@@ -432,6 +597,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter Hanson |
+| Stage Manager | Jon Krause |
 | production stage manager | Peter Hanson |
 | stage manager | Jon Krause |
 
@@ -443,6 +610,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Literary Manager | Jill Rafson |
+| Playwright | Samuel Beckett |
+| Produced by Special Arrangement with | Elizabeth I McCann |
+| Production Photographer | Joan Marcus |
+| Properties Coordinator | Kathy FabianPropstar |
+| Roundabout Technical Supervisor | Steve Beers |
 | playwright | Samuel Beckett |
 | production photographer | Nigel Parry |
 | roundabout technical supervisor | Steve Beers |
@@ -491,12 +664,9 @@ Soon after, the boy reappears to again report that Godot will not be coming toni
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

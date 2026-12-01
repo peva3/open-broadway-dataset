@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1970-04-15"
   opening: "1970-04-26"
   closing: "1972-01-01"
 counts:
@@ -233,7 +233,232 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Cynthia Harris"
+      person_id: "20204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Audrey Johnson"
+      person_id: "pbp-audreyjohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stanley Grover"
+      person_id: "100885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carol Richards"
+      person_id: "14811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lee Goodman"
+      person_id: "65616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Wallace"
+      person_id: "39584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kenneth Cory"
+      person_id: "pbp-kennethcory"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marian Hailey"
+      person_id: "73206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Cunningham"
+      person_id: "57197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Kert"
+      person_id: "64733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gary Krawford"
+      person_id: "37727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles Braswell"
+      person_id: "16004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kenneth Kimmins"
+      person_id: "63374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alice Cannon"
+      person_id: "3185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charlotte Frazier"
+      person_id: "17306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Priscilla Lopez"
+      person_id: "90430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brenda Thomson"
+      person_id: "pbp-brendathomson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Annie McGreevey"
+      person_id: "6063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jane A. Johnston"
+      person_id: "pbp-janeajohnston"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vivian Blaine"
+      person_id: "108125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jane Russell"
+      person_id: "52742"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Joanne"
+      performer: "Sandra Deel"
+      person_id: "98474"
+      covers: null
+      start: null
+      end: null
+    - character: "Joanne"
+      performer: "Jessica James"
+      person_id: "55172"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert"
+      performer: "Larry Kert"
+      person_id: "64733"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenny; Marta; Susan"
+      performer: "Alice Cannon"
+      person_id: "3185"
+      covers: null
+      start: null
+      end: null
+    - character: "David; Harry; Larry; Paul; Peter"
+      performer: "Robert Carle"
+      person_id: "93851"
+      covers: null
+      start: null
+      end: null
+    - character: "April; Jenny; Susan"
+      performer: "Charlotte Frazier"
+      person_id: "17306"
+      covers: null
+      start: null
+      end: null
+    - character: "Amy; Sarah"
+      performer: "Audre Johnston"
+      person_id: "7583"
+      covers: null
+      start: null
+      end: null
+    - character: "Kathy"
+      performer: "Priscilla Lopez"
+      person_id: "90430"
+      covers: null
+      start: null
+      end: null
+    - character: "David; Paul; Peter"
+      performer: "James O'Sullivan"
+      person_id: "51992"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry; Larry"
+      performer: "Robert Roman"
+      person_id: "94751"
+      covers: null
+      start: null
+      end: null
+    - character: "April; Kathy"
+      performer: "Virginia Sandifur"
+      person_id: "108018"
+      covers: null
+      start: null
+      end: null
+    - character: "Kathy; Marta; Susan"
+      performer: "Marilyn Saunders"
+      person_id: "73877"
+      covers: null
+      start: null
+      end: null
+    - character: "Amy; Sarah"
+      performer: "Dona D Vaughn"
+      person_id: "24146"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -257,6 +482,22 @@ people:
       role: "dance music arranger"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Arnold Gross"
+      person_id: "6711"
+    - department: "music"
+      role: "Musical Director"
+      name: "Arthur Wagner"
+      person_id: "7374"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "associate choreographer"
       name: "Bob Avian"
@@ -265,6 +506,18 @@ people:
       role: "choreographer (musical staging)"
       name: "Michael Bennett"
       person_id: "78460"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Bob Avian"
+      person_id: "11920"
     - department: "design"
       role: "projection designer"
       name: "Boris Aronson"
@@ -285,6 +538,38 @@ people:
       role: "hair designer"
       name: "Roberto Vega"
       person_id: "95106"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Projection Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "DD Ryan"
+      person_id: "20389"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Ornbo"
+      person_id: "94623"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair Design"
+      name: "Roberto Vega"
+      person_id: "95106"
+    - department: "design"
+      role: "Miss Stritch's hair"
+      name: "Mr. Vincent"
+      person_id: "pbp-mrvincent"
+    - department: "design"
+      role: "Miss Stritch's make-up"
+      name: "Mr. Vincent"
+      person_id: "pbp-mrvincent"
   producers:
     - role: "producer"
       name: "Harold Prince"
@@ -292,6 +577,9 @@ people:
     - role: "producer (in association with)"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "Producer"
+      name: "Harold Prince"
+      person_id: "43400"
   crew:
     - role: "production stage manager"
       name: "Ben Strobach"
@@ -299,8 +587,28 @@ people:
     - role: "stage manager"
       name: "Fritz Holt"
       person_id: "37199"
+    - role: "Production Stage Manager"
+      name: "James Bronson"
+      person_id: "51256"
+    - role: "Stage Manager"
+      name: "Fritz Holt"
+      person_id: "37199"
+    - role: "Production Stage Manager"
+      name: "Ben Strobach"
+      person_id: "9311"
+    - role: "Stage Manager"
+      name: "Bob Burland"
+      person_id: "11950"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Sheila Smith"
+      person_id: "99652"
+      character: "Joanne"
+    - role: "Replacement Performer"
+      name: "John Cunningham"
+      person_id: "57197"
+      character: "Robert"
 box_office:
   source: null
   first_week: null
@@ -555,11 +863,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -595,7 +901,8 @@ Company is a musical with music and lyrics by Stephen Sondheim and book by Georg
 | Field | Value |
 | --- | --- |
 | Opened | 1970-04-26 |
-| Previewed from | — |
+| Previewed from | 1970-04-15 |
+| Previews | unknown |
 | Closed | 1972-01-01 |
 | Performances | 705 |
 | Intermissions | 1 |
@@ -640,17 +947,62 @@ No pre-Broadway engagement recorded.
 | Sarah | Barbara Barrie |
 | Susan | Charlotte Frazier |
 | Susan | Merle Louise |
+| Unnamed role | Stanley Grover |
+| Unnamed role | Vivian Blaine |
+| Unnamed role | Carol Richards |
+| Unnamed role | Charles Braswell |
+| Unnamed role | Charlotte Frazier |
+| Unnamed role | Cynthia Harris |
+| Unnamed role | Alice Cannon |
+| Unnamed role | Gary Krawford |
+| Unnamed role | George Wallace |
+| Unnamed role | Jane Russell |
+| Unnamed role | John Cunningham |
+| Unnamed role | Annie McGreevey |
+| Unnamed role | Kenneth Kimmins |
+| Unnamed role | Larry Kert |
+| Unnamed role | Lee Goodman |
+| Unnamed role | Marian Hailey |
+| Unnamed role | Priscilla Lopez |
+| Unnamed role | Audrey Johnson |
+| Unnamed role | Brenda Thomson |
+| Unnamed role | Jane A. Johnston |
+| Unnamed role | Kenneth Cory |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amy; Sarah | Dona D Vaughn | Understudy/Swing |
+| Amy; Sarah | Audre Johnston | Understudy/Swing |
+| April; Jenny; Susan | Charlotte Frazier | Understudy/Swing |
+| April; Kathy | Virginia Sandifur | Understudy/Swing |
+| David; Harry; Larry; Paul; Peter | Robert Carle | Understudy/Swing |
+| David; Paul; Peter | James O'Sullivan | Understudy/Swing |
+| Harry; Larry | Robert Roman | Understudy/Swing |
+| Jenny; Marta; Susan | Alice Cannon | Understudy/Swing |
+| Joanne | Jessica James | Understudy/Swing |
+| Joanne | Sandra Deel | Understudy/Swing |
+| Kathy | Priscilla Lopez | Understudy/Swing |
+| Kathy; Marta; Susan | Marilyn Saunders | Understudy/Swing |
+| Robert | Larry Kert | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Joanne | Sheila Smith | Replacement Performer |
+| Robert | John Cunningham | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Arnold Gross |
+| Music Orchestrations | Jonathan Tunick |
+| Musical Director | Arthur Wagner, Harold Hastings |
 | assistant conductor | Arnold Gross |
 | composer | Stephen Sondheim |
 | dance music arranger | Wally Harper |
@@ -661,6 +1013,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Bob Avian |
+| Director | Harold Prince |
+| Musical Staging | Michael Bennett |
 | associate choreographer | Bob Avian |
 | choreographer (musical staging) | Michael Bennett |
 
@@ -668,6 +1023,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | DD Ryan |
+| Hair Design | Roberto Vega |
+| Lighting Design | Robert Ornbo |
+| Miss Stritch's hair | Mr. Vincent |
+| Miss Stritch's make-up | Mr. Vincent |
+| Projection Design | Boris Aronson |
+| Scenic Design | Boris Aronson |
+| Sound Design | Jack Mann |
 | costume designer | DD Ryan |
 | hair designer | Roberto Vega |
 | lighting designer | Robert Ornbo |
@@ -678,6 +1041,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Joanna Merlin |
+| Company Manager | John Caruso |
+| General Manager | Carl Fisher |
+| Press Representative | Mary Bryant, Meg Gordean, Sadie Stein, Stanley F Kamkinsky, Susan L Schulman |
+| Producer | Harold Prince |
 | advertising | Ingram Ash |
 | casting | Joanna Merlin |
 | company manager | John Caruso |
@@ -690,6 +1059,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Strobach, James Bronson |
+| Stage Manager | Bob Burland, Fritz Holt |
 | production stage manager | Ben Strobach |
 | stage manager | Fritz Holt |
 
@@ -701,6 +1072,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | George Furth |
+| Dance Arrangements | Wally Harper |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Music Preparation | Al Miller, Mathilde Pincus |
+| Music published | Tommy Valando |
+| Produced in association with | Ruth Mitchell |
+| Production Supervisor | Ruth Mitchell |
 | assistant to mr. ornbo | William H Batchelder |
 | assistant to mr. prince | Annette Brafman Meyers |
 | bookwriter | George Furth |
@@ -744,14 +1123,13 @@ In the early 1990s, Furth and Sondheim revised the libretto, cutting and alterin
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

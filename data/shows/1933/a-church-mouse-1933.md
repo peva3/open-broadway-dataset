@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-06-26"
-  closing: null
+  closing: "1933-07-01"
 counts:
   previews: null
   performances: 9
@@ -22,7 +22,7 @@ venues:
     - name: "Mansfield Theatre"
       city: "New York"
       start: "1933-06-26"
-      end: null
+      end: "1933-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -87,12 +87,27 @@ people:
       role: "director (staging)"
       name: "Robert Lively"
       person_id: "94431"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Lively"
+      person_id: "94431"
+    - department: "direction"
+      role: "Staging"
+      name: "Jack Barnes"
+      person_id: "50063"
     - department: "design"
       role: "scenic designer"
       name: "George Allgier"
       person_id: "38286"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Allgier"
+      person_id: "38286"
   producers:
     - role: "producer"
+      name: "Chamberlain Brown"
+      person_id: "15789"
+    - role: "Producer"
       name: "Chamberlain Brown"
       person_id: "15789"
   crew: []
@@ -131,7 +146,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -161,12 +175,13 @@ sources:
 | --- | --- |
 | Opened | 1933-06-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-07-01 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -190,6 +205,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -198,18 +217,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jack Barnes, Robert Lively |
 | director (staging) | Robert Lively |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | George Allgier |
 | scenic designer | George Allgier |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Chamberlain Brown |
 | producer | Chamberlain Brown |
 
 ## Stage Crew
@@ -224,6 +246,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ladislaus Fodor |
 | playwright | Jarahal |
 
 ## Box Office
@@ -244,7 +267,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

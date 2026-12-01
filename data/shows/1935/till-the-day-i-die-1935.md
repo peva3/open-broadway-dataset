@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-03-26"
-  closing: null
+  closing: "1935-07-01"
 counts:
   previews: null
   performances: 136
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1935-03-26"
-      end: null
+      end: "1935-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -205,6 +205,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Baum; Other Prisoner"
+      performer: "Elia Kazan"
+      person_id: "29305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Detective; Zeltner"
+      performer: "David Kortchmar"
+      person_id: "21927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Detective; 3rd Orderly"
+      performer: "Gerrit Kraber"
+      person_id: "40092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Orderly; Arno"
+      performer: "Samuel Roland"
+      person_id: "98409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Orderly; Another Orderly"
+      performer: "Harry Stone"
+      person_id: "44429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dane Clark"
+      person_id: "20832"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,10 +255,17 @@ people:
       role: "director (staging)"
       name: "Cheryl Crawford"
       person_id: "17495"
+    - department: "direction"
+      role: "Staging"
+      name: "Cheryl Crawford"
+      person_id: "17495"
   producers:
     - role: "producer"
       name: "Theatre"
       person_id: "103786"
+    - role: "Producer"
+      name: "The Group Theatre Company"
+      person_id: "pbp-thegrouptheatrecompany"
   crew: []
   orchestra: []
   replacements: []
@@ -252,7 +301,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -291,12 +339,13 @@ Till the Day I Die is a play by Clifford Odets performed on Broadway in 1935.
 | --- | --- |
 | Opened | 1935-03-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-07-01 |
 | Performances | 136 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -306,13 +355,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Detective; 3rd Orderly | Gerrit Kraber |
 | 1st Orderly | Samuel Roland |
+| 1st Orderly; Arno | Samuel Roland |
 | 2nd Detective | David Kortchmar |
+| 2nd Detective; Zeltner | David Kortchmar |
+| 2nd Orderly; Another Orderly | Harry Stone |
 | 3rd Orderly | Gerrit Kraber |
 | 4th Orderly | Abner Biberman |
 | Adolph | Herbert Ratner |
 | Another Orderly | Harry Stone |
 | Baum | Elia Kazan |
+| Baum; Other Prisoner | Elia Kazan |
 | Boy | Wendell K Phillips |
 | Captain Schlegel | Lewis Leverett |
 | Detective Popper | Lee J Cobb |
@@ -324,6 +378,7 @@ No pre-Broadway engagement recorded.
 | Major Duhring | Roman Bohnen |
 | Martin | Robert Lewis |
 | Other Prisoner | Paul Morrison |
+| Performer | Dane Clark |
 | Schlupp | Russell Collins |
 | Secretary | George Heller |
 | Stieglitz | Lee Martin |
@@ -338,6 +393,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -346,6 +405,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Cheryl Crawford |
 | director (staging) | Cheryl Crawford |
 
 ## Design
@@ -356,6 +416,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Group Theatre Company |
 | producer | Theatre |
 
 ## Stage Crew
@@ -370,6 +431,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Clifford Odets |
 | playwright | Clifford Odets |
 
 ## Box Office
@@ -390,7 +452,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

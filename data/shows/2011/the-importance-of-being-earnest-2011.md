@@ -13,8 +13,8 @@ dates:
   opening: "2011-01-13"
   closing: "2011-07-03"
 counts:
-  previews: null
-  performances: 0
+  previews: 30
+  performances: 189
   intermissions: 2
 runtime_minutes: null
 venues:
@@ -121,7 +121,86 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jayne Houdyshell"
+      person_id: "53388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Canon Chasuble"
+      performer: "Paxton Whitehead"
+      person_id: "88339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brian Murray"
+      person_id: "12918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Worthing"
+      performer: "David Furr"
+      person_id: "21748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lane"
+      performer: "Paul O’Brien"
+      person_id: "87892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gwendolen Fairfax"
+      performer: "Sara Topham"
+      person_id: "98672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jessie Austrian"
+      person_id: "55222"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Algernon Moncrieff; John Worthing"
+      performer: "Sean Arbuckle"
+      person_id: "99113"
+      covers: null
+      start: null
+      end: null
+    - character: "Cecily Cardew; Gwendolen Fairfax"
+      performer: "Amanda Leigh Cobb"
+      person_id: "4187"
+      covers: null
+      start: null
+      end: null
+    - character: "Lane; Merriman; Servant"
+      performer: "Colin McPhillamy"
+      person_id: "19332"
+      covers: null
+      start: null
+      end: null
+    - character: "Rev. Canon Chasuble"
+      performer: "Paul O’Brien"
+      person_id: "87892"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Bracknell; Miss Prism"
+      performer: "Sandra Shipley"
+      person_id: "98513"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -149,6 +228,46 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Brian Bedford"
+      person_id: "12802"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Robert Beard"
+      person_id: "93751"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing and Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -189,10 +308,57 @@ people:
       role: "associate sound designer"
       name: "Will Pickens"
       person_id: "110030"
+    - department: "design"
+      role: "Costume Design"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Duane Schuler"
+      person_id: "25869"
+    - department: "design"
+      role: "Sound Design"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Devon Painter"
+      person_id: "23208"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Justin Partier"
+      person_id: "61588"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Will Pickens"
+      person_id: "110030"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Shana Burns"
+      person_id: "pbp-shanaburns"
   producers:
     - role: "producer (original)"
       name: "The+Stratford+Shakespeare+Festival"
       person_id: "103927"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -203,8 +369,28 @@ people:
     - role: "production stage manager"
       name: "Robyn Henry"
       person_id: "95214"
+    - role: "Production Stage Manager"
+      name: "Robyn Henry"
+      person_id: "95214"
+    - role: "Stage Manager"
+      name: "Bryce McDonald"
+      person_id: "13334"
+    - role: "Production Stage Manager"
+      name: "Bryce McDonald"
+      person_id: "13334"
+    - role: "Stage Manager"
+      name: "Sara Cox Bradley"
+      person_id: "pbp-saracoxbradley"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Richard Gallagher"
+      person_id: "92748"
+      character: "Algernon Moncrieff; John Worthing; Servant"
+    - role: "Replacement Performer"
+      name: "Jeff Hayenga"
+      person_id: "54182"
+      character: "Lane; Merriman; Rev. Canon Chasuble"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-12-19"
@@ -418,10 +604,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -462,8 +646,9 @@ The successful opening night marked the climax of Wilde's career but was followe
 | --- | --- |
 | Opened | 2011-01-13 |
 | Previewed from | 2010-12-17 |
+| Previews | 30 |
 | Closed | 2011-07-03 |
-| Performances | unknown |
+| Performances | 189 |
 | Intermissions | 2 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -480,22 +665,42 @@ No pre-Broadway engagement recorded.
 | Algernon Moncrieff | Santino Fontana |
 | Algernon Moncrieff | Sean Arbuckle |
 | Cecily Cardew | Charlotte Parry |
+| Gwendolen Fairfax | Sara Topham |
 | Honorable Gwendolyn Fairfax | Sara Topham |
+| John Worthing | David Furr |
 | John Worthing, J.P. | David Furr |
 | Lady Bracknell | Brian Bedford |
 | Lady Bracknell | Sandra Shipley |
 | Lane | Paul O'Brien |
+| Lane | Paul O’Brien |
 | Merriman | Tim MacDonald |
 | Miss Prism | Dana Ivey |
+| Rev. Canon Chasuble | Paxton Whitehead |
 | Reverend Canon Chasuble, D.D. | Paxton Whitehead |
 | Servant | Colin McPhillamy |
 | Servant | Amanda Leigh Cobb |
+| Unnamed role | Brian Murray |
+| Unnamed role | Jayne Houdyshell |
+| Unnamed role | Jessie Austrian |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Algernon Moncrieff; John Worthing | Sean Arbuckle | Understudy/Swing |
+| Cecily Cardew; Gwendolen Fairfax | Amanda Leigh Cobb | Understudy/Swing |
+| Lady Bracknell; Miss Prism | Sandra Shipley | Understudy/Swing |
+| Lane; Merriman; Servant | Colin McPhillamy | Understudy/Swing |
+| Rev. Canon Chasuble | Paul O’Brien | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Algernon Moncrieff; John Worthing; Servant | Richard Gallagher | Replacement Performer |
+| Lane; Merriman; Rev. Canon Chasuble | Jeff Hayenga | Replacement Performer |
 
 ## Music
 
@@ -507,6 +712,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Robert Beard |
+| Director | Brian Bedford |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing and Sales Promotion | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | assistant director | Robert Beard |
 | director | Brian Bedford |
 | roundabout associate artistic director | Scott Ellis |
@@ -517,6 +732,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Rachel Nemec, Shana Burns |
+| Associate Costume Designer | Devon Painter |
+| Associate Lighting Designer | Justin Partier |
+| Associate Set Designer | Michael Carnahan |
+| Associate Sound Designer | Will Pickens |
+| Costume Design | Desmond Heeley |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Duane Schuler |
+| Make-Up Design | Angelina Avallone |
+| Sound Design | Drew Levy |
 | assistant scenic designer | Rachel Nemec |
 | associate costume designer | Devon Painter |
 | associate lighting designer | Justin Partier |
@@ -532,6 +757,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Carrie Gardner, Jim Carnahan, Kate Boka |
+| Company Manager | Carly DiFulvio Allen |
+| General Manager | Rebecca Habel |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Inc. Spotco |
 | casting | Jim Carnahan C.S.A. |
 | company manager | Carly DiFulvio |
@@ -544,6 +778,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bryce McDonald, Robyn Henry |
+| Stage Manager | Bryce McDonald, Sara Cox Bradley |
 | production manager | Aurora Productions |
 | production stage manager | Robyn Henry |
 | stage manager | Bryce McDonald |
@@ -556,6 +792,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Consultant | Elizabeth Smith |
+| Original Music | Berthold Carrière |
+| Original Presenter | The+Stratford+Shakespeare+Festival |
+| Photographer | Joan Marcus |
+| Playwright | Oscar Wilde |
+| Production Management | Aurora Productions |
+| Production Prop Coordinator | Peter Sarafin |
+| Set Design | Desmond Heeley |
 | dialect consultant | Elizabeth Smith |
 | playwright | Oscar Wilde |
 | production photographer | Joan Marcus |
@@ -600,12 +844,9 @@ The play is set in "The Present" (1895 at the time of the premiere).
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "New York City Center"
+    - name: "City Center"
       city: "New York"
       start: "1963-01-30"
       end: "1963-02-10"
@@ -422,7 +422,99 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Meg Brockie"
+      performer: "Anne Fraser"
+      person_id: "pbp-annefraser"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sword Dancer"
+      performer: "Frank Andre"
+      person_id: "35177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sword Dancer"
+      performer: "Loren Hightower"
+      person_id: "68541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandy Dean; Singer"
+      performer: "William Kennedy"
+      person_id: "110984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Diana Lee Nielsen"
+      person_id: "23295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sword Dancer; Dancer"
+      performer: "Paul Olson"
+      person_id: "87885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Julie Sargant"
+      person_id: "61239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mona Tritsch"
+      person_id: "81629"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Harry Beaton"
+      performer: "Frank Andre"
+      person_id: "35177"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Albright"
+      performer: "Robert Carle"
+      person_id: "93851"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Dalrymple"
+      performer: "William Kennedy"
+      person_id: "110984"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeff Douglas"
+      performer: "Vernon Lusby"
+      person_id: "107011"
+      covers: null
+      start: null
+      end: null
+    - character: "Meg Brockie"
+      performer: "Marilyne Mason"
+      person_id: "73886"
+      covers: null
+      start: null
+      end: null
+    - character: "Fiona MacLaren"
+      performer: "Jamie Thomas"
+      person_id: "52364"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -442,6 +534,10 @@ people:
       role: "orchestrator"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Conductor"
+      name: "Julius Rudel"
+      person_id: "61356"
     - department: "direction"
       role: "choreographer"
       name: "Agnes de+Mille"
@@ -454,6 +550,14 @@ people:
       role: "director (staging)"
       name: "John Fearnley"
       person_id: "57436"
+    - department: "direction"
+      role: "Staging"
+      name: "John Fearnley"
+      person_id: "57436"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "James Jamieson"
+      person_id: "51710"
     - department: "design"
       role: "lighting designer"
       name: "Peggy Clark"
@@ -462,10 +566,25 @@ people:
       role: "costume designer"
       name: "Stanley Simmons"
       person_id: "100957"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Center Light Opera Company"
+      person_id: "pbp-newyorkcitycenterlightoperacompany"
   crew:
     - role: "stage manager"
       name: "Bill Field"
@@ -473,6 +592,12 @@ people:
     - role: "production stage manager"
       name: "Chet O'Brien"
       person_id: "17575"
+    - role: "Production Stage Manager"
+      name: "Chet O'Brien"
+      person_id: "17575"
+    - role: "Stage Manager"
+      name: "Bill Field"
+      person_id: "11125"
   orchestra: []
   replacements: []
 box_office:
@@ -549,11 +674,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -578,7 +701,7 @@ sources:
 
 # Brigadoon
 
-*Revival musical · opened 30 January 1963 at the New York City Center, New York*
+*Revival musical · opened 30 January 1963 at the City Center, New York*
 
 ## Summary
 
@@ -591,11 +714,12 @@ The original production opened at the Ziegfeld Theatre on Broadway in 1947 and r
 | --- | --- |
 | Opened | 1963-01-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-02-10 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | New York City Center, New York |
+| Broadway theatre | City Center, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -615,6 +739,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Virginia Allen |
 | Dancer | Charles McCraw |
 | Dancer | Dennis Cole |
+| Dancer | Diana Lee Nielsen |
 | Dancer | Diana Lee Nielson |
 | Dancer | Dorothy Scott |
 | Dancer | Esther Villavicencio |
@@ -627,6 +752,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Lucia Lambert |
 | Dancer | Mavis Ray |
 | Dancer | Mona Jo Tritsch |
+| Dancer | Mona Tritsch |
 | Dancer | Robert Bishop |
 | Dancer | Robert Charles Bishop |
 | Fiona MacLaren | Sally Ann Howes |
@@ -636,7 +762,9 @@ No pre-Broadway engagement recorded.
 | Jean MacLaren | Virginia Bosler |
 | Jeff Douglas | Russell Nype |
 | Maggie Anderson | Jenny Workman |
+| Meg Brockie | Anne Fraser |
 | Mr. Lundie | John C Becher |
+| Sandy Dean; Singer | William Kennedy |
 | Singer | Betsy Hepburn |
 | Singer | Betty Jane Schwering |
 | Singer | William Kennedy |
@@ -648,6 +776,7 @@ No pre-Broadway engagement recorded.
 | Singer | Jamie Thomas |
 | Singer | Jane Schwerting |
 | Singer | Jerry Crawford |
+| Singer | Julie Sargant |
 | Singer | Julie Sargent |
 | Singer | Lynn Wendell |
 | Singer | Marilyne Mason |
@@ -658,21 +787,36 @@ No pre-Broadway engagement recorded.
 | Singer | Robert Lenn |
 | Sword Dancer | Vernon Lusby |
 | Sword Dancer | Charles McGraw |
+| Sword Dancer | Frank Andre |
+| Sword Dancer | Loren Hightower |
 | Sword Dancer | Arthur Hutchinson |
 | Sword Dancer | Paul Olson |
 | Sword Dancer | Ben Gillespie |
+| Sword Dancer; Dancer | Paul Olson |
 | Tommy Albright | Peter Palmer |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlie Dalrymple | William Kennedy | Understudy/Swing |
+| Fiona MacLaren | Jamie Thomas | Understudy/Swing |
+| Harry Beaton | Frank Andre | Understudy/Swing |
+| Jeff Douglas | Vernon Lusby | Understudy/Swing |
+| Meg Brockie | Marilyne Mason | Understudy/Swing |
+| Tommy Albright | Robert Carle | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Julius Rudel |
 | composer | Frederick Loewe |
 | conductor | Julius Rudel |
 | orchestrator | Ted Royal |
@@ -682,6 +826,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Choreographer | James Jamieson |
+| Staging | John Fearnley |
 | assistant to the choreographer | James Jamieson |
 | choreographer | Agnes de+Mille |
 | director (staging) | John Fearnley |
@@ -690,6 +836,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stanley Simmons |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | costume designer | Stanley Simmons |
 | lighting designer | Peggy Clark |
 
@@ -697,6 +846,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Diane Judge |
+| Producer | New York City Center Light Opera Company |
 | press representative | Diane Judge |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -704,6 +855,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Chet O'Brien |
+| Stage Manager | Bill Field |
 | production stage manager | Chet O'Brien |
 | stage manager | Bill Field |
 
@@ -715,6 +868,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Alan Jay Lerner |
+| Dances and Musical Numbers Staged | Agnes de+Mille |
+| Lyrics | Alan Jay Lerner |
+| Music | Frederick Loewe |
 | bookwriter | Alan Jay Lerner |
 
 ## Box Office
@@ -748,13 +905,12 @@ The group leaves to go to the wedding, which opens with the clans coming in from
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

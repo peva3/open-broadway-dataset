@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-05-16"
-  closing: null
+  closing: "1932-05-21"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "George M. Cohan's Theatre"
       city: "New York"
       start: "1932-05-16"
-      end: null
+      end: "1932-05-21"
       note: null
   pre_broadway:
     flagged: false
@@ -366,6 +366,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pedro; Waiter at \"The Blue Dove\""
+      performer: "Arthur Marlowe"
+      person_id: "7171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diablo's Follower"
+      performer: "Tom Green"
+      person_id: "pbp-tomgreen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pancho; Waiter at \"The Blue Dove\""
+      performer: "Andrew Keller"
+      person_id: "4734"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -382,12 +403,32 @@ people:
       role: "composer"
       name: "William Heagney"
       person_id: "110833"
+    - department: "music"
+      role: "Musical Director"
+      name: "Fred Hoff"
+      person_id: "36452"
+    - department: "music"
+      role: "Orchestration"
+      name: "Irving Schloss"
+      person_id: "48801"
+    - department: "music"
+      role: "Orchestration"
+      name: "Roy Webb"
+      person_id: "96648"
     - department: "direction"
       role: "director"
       name: "Horace Sinclair"
       person_id: "47303"
     - department: "direction"
       role: "choreographer"
+      name: "Vaughn Godfrey"
+      person_id: "106761"
+    - department: "direction"
+      role: "Director"
+      name: "Horace Sinclair"
+      person_id: "47303"
+    - department: "direction"
+      role: "Choreographer"
       name: "Vaughn Godfrey"
       person_id: "106761"
     - department: "design"
@@ -398,8 +439,23 @@ people:
       role: "scenic designer"
       name: "Carlo Studios"
       person_id: "14490"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Carlo Studios"
+      person_id: "14490"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bertha Beres"
+      person_id: "9965"
+    - department: "design"
+      role: "Costume Design"
+      name: "Eaves Costume Company"
+      person_id: "26502"
   producers:
     - role: "producer"
+      name: "Hyman Adler"
+      person_id: "47842"
+    - role: "Producer"
       name: "Hyman Adler"
       person_id: "47842"
   crew: []
@@ -437,7 +493,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -483,12 +538,13 @@ There You Are may refer to:
 | --- | --- |
 | Opened | 1932-05-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-05-21 |
 | Performances | 8 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | George M. Cohan's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -515,6 +571,7 @@ No pre-Broadway engagement recorded.
 | Dancer at 'The Blue Dove" | Rosalind Rensing |
 | Diablo's Follower | "i" Tom Green |
 | Diablo's Follower | Jose Spiro |
+| Diablo's Follower | Tom Green |
 | Dick Longwood | Robert Capron |
 | Don Jose Gomez | Joseph Lertora |
 | Friar | Juan Perez |
@@ -531,11 +588,13 @@ No pre-Broadway engagement recorded.
 | Lloyd Emerson | Roy Cropper |
 | Musician | Leon Sabater |
 | Musician | Louis Napolis |
+| Pancho; Waiter at "The Blue Dove" | Andrew Keller |
 | Pasquale Costeo | Adrian Rosely |
 | Peasant | William Dunn |
 | Peasant | David Tulin |
 | Peasant | Gwilym Williams |
 | Peasant | Armundi Muzzi |
+| Pedro; Waiter at "The Blue Dove" | Arthur Marlowe |
 | Peggy Hastings | Peggy O'Connor |
 | Peon | Edwardo Salvo |
 | Peon | Marvin Briggs |
@@ -553,10 +612,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Fred Hoff |
+| Orchestration | Irving Schloss, Roy Webb |
 | composer | William Heagney |
 | musical director | Fred Hoff |
 | orchestrator | Roy Webb |
@@ -565,6 +630,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Vaughn Godfrey |
+| Director | Horace Sinclair |
 | choreographer | Vaughn Godfrey |
 | director | Horace Sinclair |
 
@@ -572,6 +639,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bertha Beres, Eaves Costume Company |
+| Scenic Design | Carlo Studios |
 | costume designer | Bertha Beres |
 | scenic designer | Carlo Studios |
 
@@ -579,6 +648,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Hyman Adler |
 | producer | Hyman Adler |
 
 ## Stage Crew
@@ -593,6 +663,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Carl Bartfield |
+| Lyrics | Tom Connell, William Heagney |
+| Music | William Heagney |
+| Production Supervisor | Hyman Adler |
 | bookwriter | Carl Bartfield |
 
 ## Box Office
@@ -613,7 +687,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

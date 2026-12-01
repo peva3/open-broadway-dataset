@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1958-11-04"
       end: "1958-12-06"
@@ -38,20 +38,48 @@ people:
       role: "musical director"
       name: "A P Koposov"
       person_id: "303"
+    - department: "music"
+      role: "Musical Director"
+      name: "A P Koposov"
+      person_id: "303"
     - department: "direction"
       role: "choreographer"
+      name: "Nahezhda Nadezhdina"
+      person_id: "83325"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Nahezhda Nadezhdina"
+      person_id: "83325"
+    - department: "direction"
+      role: "Artistic Director of the Beryozka Russian Dance Company"
       name: "Nahezhda Nadezhdina"
       person_id: "83325"
     - department: "design"
       role: "costume designer"
       name: "Lyubov Silich"
       person_id: "70540"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lyubov Silich"
+      person_id: "70540"
   producers:
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Assistant Producer"
+      name: "Maria Klementieva"
+      person_id: "pbp-mariaklementieva"
+    - role: "Assistant Producer"
+      name: "Tamara Lukianova"
+      person_id: "pbp-tamaralukianova"
   crew:
     - role: "stage manager"
+      name: "Gene Perlowin"
+      person_id: "38015"
+    - role: "Stage Manager"
       name: "Gene Perlowin"
       person_id: "38015"
   orchestra: []
@@ -111,7 +139,7 @@ sources:
 
 # Beryozka Russian Dance Company
 
-*Original special · opened 04 November 1958 at the Broadway Theatre (Broadway), New York*
+*Original special · opened 04 November 1958 at the Broadway Theatre, New York*
 
 ## Run
 
@@ -119,11 +147,12 @@ sources:
 | --- | --- |
 | Opened | 1958-11-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-12-06 |
 | Performances | 34 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -138,28 +167,40 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | A P Koposov |
 | musical director | A P Koposov |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director of the Beryozka Russian Dance Company | Nahezhda Nadezhdina |
+| Choreographer | Nahezhda Nadezhdina |
 | choreographer | Nahezhda Nadezhdina |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lyubov Silich |
 | costume designer | Lyubov Silich |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant Producer | Maria Klementieva, Tamara Lukianova |
+| Company Manager | George A Perper |
+| Press Representative | Martin Feinstein, Michael Sweeley |
+| Producer | S Hurok |
 | company manager | George A Perper |
 | press representative | Michael Sweeley |
 | producer | S Hurok |
@@ -168,6 +209,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Gene Perlowin |
 | stage manager | Gene Perlowin |
 
 ## Orchestra

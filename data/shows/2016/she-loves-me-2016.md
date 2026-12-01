@@ -15,7 +15,7 @@ dates:
   closing: "2016-07-10"
 counts:
   previews: null
-  performances: 0
+  performances: 293
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -171,7 +171,167 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Amalia Balash"
+      performer: "Laura Benanti"
+      person_id: "64856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georg Nowack"
+      performer: "Zachary Levi"
+      person_id: "112477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steven Kodaly"
+      performer: "Gavin Creel"
+      person_id: "37808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Maraczek"
+      performer: "Byron Jennings"
+      person_id: "13638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ladislav Sipos"
+      performer: "Michael McGrath"
+      person_id: "78970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom McGowan"
+      person_id: "105508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ilona Ritter"
+      performer: "Jane Krakowski"
+      person_id: "52646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Headwaiter"
+      performer: "Peter Bartlett"
+      person_id: "89015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arpad Laszlo"
+      performer: "Nicholas Barasch"
+      person_id: "84533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Customer; Ensemble"
+      performer: "Cameron Adams"
+      person_id: "14034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Customer; Ensemble"
+      performer: "Alison Cimmet"
+      person_id: "3586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Busboy; Ensemble"
+      performer: "Michael Fatica"
+      person_id: "78651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "5th Customer; Ensemble"
+      performer: "Gina Ferrall"
+      person_id: "40584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "4th Customer; Ensemble"
+      performer: "Jenifer Foote"
+      person_id: "54407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Customer; Ensemble"
+      performer: "Laura Shoop"
+      person_id: "65010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keller; Ensemble"
+      performer: "Jim Walton"
+      person_id: "55585"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Preston Truman Boyd"
+      person_id: "90393"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Sara Edwards"
+      person_id: "98621"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Maraczek; Headwaiter"
+      performer: "Jim Walton"
+      person_id: "55585"
+      covers: null
+      start: null
+      end: null
+    - character: "Steven Kodaly"
+      performer: "Benjamin Eakeley"
+      person_id: "9387"
+      covers: null
+      start: null
+      end: null
+    - character: "Georg Nowack; Ladislav Sipos"
+      performer: "Andrew Kober"
+      person_id: "4740"
+      covers: null
+      start: null
+      end: null
+    - character: "Amalia Balash"
+      performer: "Laura Shoop"
+      person_id: "65010"
+      covers: null
+      start: null
+      end: null
+    - character: "Ilona Ritter"
+      performer: "Alison Cimmet"
+      person_id: "3586"
+      covers: null
+      start: null
+      end: null
+    - character: "Arpad Laszlo; Busboy"
+      performer: "Justin Bowen"
+      person_id: "61560"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -191,6 +351,34 @@ people:
       role: "lyricist"
       name: "Sheldon Harnick"
       person_id: "99680"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Mark Mitchell"
+      person_id: "74734"
+    - department: "music"
+      role: "1st Assistant Conductor"
+      name: "Paul Pizzuti"
+      person_id: "87914"
+    - department: "music"
+      role: "Dance Arrangements and Incidental Music"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -211,6 +399,54 @@ people:
       role: "choreographer"
       name: "Warren Carlyle"
       person_id: "109480"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Adams Associate Artistic Director, Roundabout Theatre Company"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Warren Carlyle"
+      person_id: "109480"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Stephen Nachamie"
+      person_id: "101354"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Jason A. Sparks"
+      person_id: "pbp-jasonasparks"
+    - department: "direction"
+      role: "Associate Managing Director"
+      name: "Steve Dow"
+      person_id: "101508"
+    - department: "direction"
+      role: "Director of Development, Roundabout Theatre Company"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Founding Director, Roundabout Theatre Company"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Director of Marketing & Audience Development, Roundabout Theatre Company"
+      name: "Robert Sweibel"
+      person_id: "pbp-robertsweibel"
+    - department: "direction"
+      role: "Artistic Director, Roundabout Theatre Company"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Managing Director, Roundabout Theatre Company"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Executive Director, Roundabout Theatre Company"
+      name: "Julia C Levy"
+      person_id: "60922"
     - department: "design"
       role: "lighting design"
       name: "Don Holder"
@@ -223,6 +459,54 @@ people:
       role: "sound designer"
       name: "Jon Weston"
       person_id: "59075"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jeff Mahshie"
+      person_id: "54199"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Christian McCulloch"
+      person_id: "pbp-christianmcculloch"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Mike Riggs"
+      person_id: "pbp-mikeriggs"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jennifer A. Jacob"
+      person_id: "pbp-jenniferajacob"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jacob Chasman-Beck"
+      person_id: "pbp-jacobchasmanbeck"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Josh Millican"
+      person_id: "pbp-joshmillican"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -230,9 +514,99 @@ people:
     - role: "producer (general manager, roundabout theatre company)"
       name: "Sydney Beers"
       person_id: "102516"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Executive Producer"
+      name: "Sydney Beers"
+      person_id: "102516"
+  crew:
+    - role: "Production Props"
+      name: "Denise J. Grillo"
+      person_id: "pbp-denisejgrillo"
+    - role: "Production Stage Manager"
+      name: "Scott Taylor Rollison"
+      person_id: "99072"
+    - role: "Stage Manager"
+      name: "Zac Chandler"
+      person_id: "pbp-zacchandler"
+    - role: "Assistant Stage Manager"
+      name: "Alexandra Hall"
+      person_id: "2750"
+  orchestra:
+    - instrument: "Keyboard/Accordion"
+      performer: "Mark Mitchell"
+      person_id: "74734"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Paul Pizzuti"
+      person_id: "87914"
+      chair: null
+    - instrument: "Flute/Alto Flute/Piccolo"
+      performer: "Kathleen Nester"
+      person_id: "62537"
+      chair: null
+    - instrument: "Clarinet/Flute/Piccolo"
+      performer: "Eric Weidman"
+      person_id: "31282"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Diane Lesser"
+      person_id: "pbp-dianelesser"
+      chair: null
+    - instrument: "Bassoon/Clarinet/Flute"
+      performer: "Don McGeen"
+      person_id: "24038"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Judy Yin-Chi Lee"
+      person_id: "pbp-judyyinchilee"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Dent"
+      person_id: "57263"
+      chair: null
+    - instrument: "Harp/Small Keyboard"
+      performer: "Jennifer Hoult"
+      person_id: "54543"
+      chair: null
+    - instrument: "Violin/Concert Mistress"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sean Carney"
+      person_id: "99117"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Brice"
+      person_id: "92553"
+      chair: null
+    - instrument: "Cello"
+      performer: "Roger Shell"
+      person_id: "95462"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Taylor Williams"
+      person_id: "103146"
+      chair: null
+    - instrument: "Assistant Keyboard Programmer"
+      performer: "Jeremy King"
+      person_id: "pbp-jeremyking"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Preston Truman Boyd"
+      person_id: "90393"
+      character: "Steven Kodaly"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-02-21"
@@ -486,12 +860,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -530,8 +901,9 @@ The musical premiered on Broadway in 1963 and ran for 301 performances, was prod
 | --- | --- |
 | Opened | 2016-03-17 |
 | Previewed from | 2016-02-19 |
+| Previews | unknown |
 | Closed | 2016-07-10 |
-| Performances | unknown |
+| Performances | 293 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Studio 54, New York |
@@ -545,8 +917,16 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Customer; Ensemble | Alison Cimmet |
+| 2nd Customer; Ensemble | Cameron Adams |
+| 3rd Customer; Ensemble | Laura Shoop |
+| 4th Customer; Ensemble | Jenifer Foote |
+| 5th Customer; Ensemble | Gina Ferrall |
 | Amalia | Laura Benanti |
+| Amalia Balash | Laura Benanti |
 | Arpad | Nicholas Barasch |
+| Arpad Laszlo | Nicholas Barasch |
+| Busboy; Ensemble | Michael Fatica |
 | Ensemble | Cameron Adams |
 | Ensemble | Alison Cimmet |
 | Ensemble | Gina Ferrall |
@@ -560,22 +940,52 @@ No pre-Broadway engagement recorded.
 | Ensemble | Benjamin Eakeley |
 | Ensemble | Sara Edwards |
 | Georg | Zachary Levi |
+| Georg Nowack | Zachary Levi |
 | Head Waiter | Peter Bartlett |
+| Headwaiter | Peter Bartlett |
 | Ilona | Jane Krakowski |
+| Ilona Ritter | Jane Krakowski |
+| Keller; Ensemble | Jim Walton |
 | Kodaly | Gavin Creel |
+| Ladislav Sipos | Michael McGrath |
 | Maraczek | Byron Jennings |
+| Mr. Maraczek | Byron Jennings |
 | Sipos | Michael McGrath |
+| Steven Kodaly | Gavin Creel |
+| Unnamed role | Tom McGowan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amalia Balash | Laura Shoop | Understudy/Swing |
+| Arpad Laszlo; Busboy | Justin Bowen | Understudy/Swing |
+| Georg Nowack; Ladislav Sipos | Andrew Kober | Understudy/Swing |
+| Ilona Ritter | Alison Cimmet | Understudy/Swing |
+| Mr. Maraczek; Headwaiter | Jim Walton | Understudy/Swing |
+| Steven Kodaly | Benjamin Eakeley | Understudy/Swing |
+| Swing | Preston Truman Boyd | Understudy/Swing |
+| Swing | Sara Edwards | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Steven Kodaly | Preston Truman Boyd | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| 1st Assistant Conductor | Paul Pizzuti |
+| Additional Orchestrations | Larry Hochman |
+| Associate Conductor | Mark Mitchell |
+| Conductor | Paul Gemignani |
+| Dance Arrangements and Incidental Music | David Krane |
+| Musical Director | Paul Gemignani |
+| Orchestrations | Larry Hochman |
 | composer | Jerry Bock |
 | dance arrangements and incidental music | David Krane |
 | lyricist | Sheldon Harnick |
@@ -585,6 +995,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Adams Associate Artistic Director, Roundabout Theatre Company | Scott Ellis |
+| Artistic Director, Roundabout Theatre Company | Todd Haimes |
+| Assistant Choreographer | Jason A. Sparks |
+| Associate Director | Stephen Nachamie |
+| Associate Managing Director | Steve Dow |
+| Choreographer | Warren Carlyle |
+| Director | Scott Ellis |
+| Director of Development, Roundabout Theatre Company | Lynne Gugenheim Gregory |
+| Director of Marketing & Audience Development, Roundabout Theatre Company | Robert Sweibel |
+| Executive Director, Roundabout Theatre Company | Julia C Levy |
+| Founding Director, Roundabout Theatre Company | Gene Feist |
+| Managing Director, Roundabout Theatre Company | Harold Wolpert |
 | choreographer | Warren Carlyle |
 | director | Scott Ellis |
 | producer (artistic director, roundabout theatre company) | Todd Haimes |
@@ -595,6 +1017,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Jennifer A. Jacob |
+| Assistant Lighting Designer | Jacob Chasman-Beck |
+| Assistant Sound Designer | Josh Millican |
+| Associate Lighting Designer | Mike Riggs |
+| Associate Set Designer | Richard Jaris, TJ Greenway |
+| Associate Sound Designer | Jason Strangfeld |
+| Costume Design | Jeff Mahshie |
+| Hair and Wig Design | David Brian Brown |
+| Lighting Design | Donald Holder |
+| Make-up Design | Christian McCulloch |
+| Sound Design | Jon Weston |
 | costume design | Jeff Mahshie |
 | lighting design | Don Holder |
 | sound designer | Jon Weston |
@@ -603,21 +1036,59 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Jim Carnahan, Stephen Kopel |
+| Company Manager | Roseanna Sharrow |
+| Executive Producer | Sydney Beers |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
 | producer | Roundabout Theatre Company |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Alexandra Hall |
+| Production Props | Denise J. Grillo |
+| Production Stage Manager | Scott Taylor Rollison |
+| Stage Manager | Zac Chandler |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Keyboard Programmer | Jeremy King |
+| Associate Keyboard Programmer | Taylor Williams |
+| Bass | John Beal |
+| Bassoon/Clarinet/Flute | Don McGeen |
+| Cello | Roger Shell |
+| Clarinet/Flute/Piccolo | Eric Weidman |
+| Drums/Percussion | Paul Pizzuti |
+| Flute/Alto Flute/Piccolo | Kathleen Nester |
+| French Horn | Judy Yin-Chi Lee |
+| Harp/Small Keyboard | Jennifer Hoult |
+| Keyboard Programmer | Randy Cohen |
+| Keyboard/Accordion | Mark Mitchell |
+| Oboe/English Horn | Diane Lesser |
+| Trumpet | John Dent |
+| Viola | Richard Brice |
+| Violin | Sean Carney |
+| Violin/Concert Mistress | Sylvia D'Avanzo |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Based on a play by | Miklos Laszlo |
+| Book | Joe Masteroff |
+| Dance Captain | Jenifer Foote |
+| Lyrics | Sheldon Harnick |
+| Music | Jerry Bock |
+| Music Copying | Emily Grishman Music Preparation, Katharine Edmonds |
+| Set Design | David Rockwell |
+| Technical Supervisor | Steve Beers |
 | bookwriter | Joe Masteroff |
 | musical direction | Paul Gemignani |
 | set design | David Rockwell |
@@ -672,13 +1143,9 @@ Mr. Maraczek's private investigator enters the shop and tells him that Kodaly is
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

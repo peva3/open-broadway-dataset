@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1958-04-29"
       end: "1958-05-31"
@@ -107,12 +107,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Guard; Overseer"
+      performer: "Jack Betts"
+      person_id: "50080"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Anthony Quayle"
+      person_id: "6243"
+    - department: "direction"
+      role: "Director"
       name: "Anthony Quayle"
       person_id: "6243"
     - department: "design"
@@ -127,8 +138,26 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
+    - role: "Producer"
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
@@ -136,6 +165,12 @@ people:
       name: "Keene Curtis"
       person_id: "62943"
     - role: "stage manager"
+      name: "Richard Blofson"
+      person_id: "92533"
+    - role: "Production Stage Manager"
+      name: "Keene Curtis"
+      person_id: "62943"
+    - role: "Stage Manager"
       name: "Richard Blofson"
       person_id: "92533"
   orchestra: []
@@ -193,7 +228,7 @@ sources:
 
 # The Firstborn
 
-*Original play · opened 29 April 1958 at the Walter Kerr Theatre, New York*
+*Original play · opened 29 April 1958 at the Coronet Theatre, New York*
 
 ## Run
 
@@ -201,11 +236,12 @@ sources:
 | --- | --- |
 | Opened | 1958-04-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-05-31 |
 | Performances | 38 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -216,6 +252,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Guard; Overseer | Jack Betts |
 | Aaron | Michael Strong |
 | Anath Bithiah | Katharine Cornell |
 | Kef | Chris Gampel |
@@ -234,6 +271,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,12 +283,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Anthony Quayle |
 | director | Anthony Quayle |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Fletcher |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Boris Aronson |
 | costume designer | Robert Fletcher |
 | lighting designer | Tharon Musser |
 | scenic designer | Boris Aronson |
@@ -256,6 +301,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | William Fields |
+| Producer | Katharine Cornell, Roger L Stevens |
 | press representative | William Fields |
 | producer | Roger L Stevens |
 
@@ -263,6 +310,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Keene Curtis |
+| Stage Manager | Richard Blofson |
 | production stage manager | Keene Curtis |
 | stage manager | Richard Blofson |
 
@@ -274,6 +323,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featured Songs | Leonard Bernstein |
+| Writer | Christopher Fry |
 | playwright | Christopher Fry |
 
 ## Box Office

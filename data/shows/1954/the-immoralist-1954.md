@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1954-02-01"
   opening: "1954-02-08"
   closing: "1954-05-01"
 counts:
-  previews: null
+  previews: 8
   performances: 96
   intermissions: 0
 runtime_minutes: null
@@ -93,12 +93,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bachir"
+      performer: "James Dean"
+      person_id: "pbp-jamesdean"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Daniel Mann"
+      person_id: "20996"
+    - department: "direction"
+      role: "Director"
       name: "Daniel Mann"
       person_id: "20996"
     - department: "design"
@@ -113,7 +124,22 @@ people:
       role: "scenic designer"
       name: "George Jenkins"
       person_id: "38939"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Abe Feder"
+      person_id: "99410"
+  producers:
+    - role: "Producer"
+      name: "Billy Rose"
+      person_id: "pbp-billyrose"
   crew:
     - role: "stage manager"
       name: "Lucia Victor"
@@ -121,8 +147,21 @@ people:
     - role: "assistant stage manager"
       name: "Richard Grayson"
       person_id: "92775"
+    - role: "Stage Manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "Assistant Stage Manager"
+      name: "Richard Grayson"
+      person_id: "92775"
+    - role: "Assistant Stage Manager"
+      name: "Bob Ullman"
+      person_id: "12171"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Phillip Pine"
+      person_id: "89929"
+      character: "Bachir"
 box_office:
   source: null
   first_week: null
@@ -155,7 +194,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -190,7 +228,8 @@ The Immoralist is a play written by Augustus and Ruth Goetz based on the novel o
 | Field | Value |
 | --- | --- |
 | Opened | 1954-02-08 |
-| Previewed from | — |
+| Previewed from | 1954-02-01 |
+| Previews | 8 |
 | Closed | 1954-05-01 |
 | Performances | 96 |
 | Intermissions | 0 |
@@ -207,6 +246,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bachir | "i" James Dean |
+| Bachir | James Dean |
 | Bocage | Charles Dingle |
 | Dolit | Bill Gunn |
 | Dr. Garrin | Paul Huber |
@@ -222,6 +262,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bachir | Phillip Pine | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -230,12 +276,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Daniel Mann |
 | director | Daniel Mann |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Abe Feder |
+| Scenic Design | George Jenkins |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Abe Feder |
 | scenic designer | George Jenkins |
@@ -244,6 +294,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Irving Cooper |
+| National Press Representative | Bill Doll |
+| Producer | Billy Rose |
 | associate press representative | Robert Ullman |
 | business manager | Irving Cooper |
 | national press representative | Bill Doll |
@@ -252,6 +305,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bob Ullman, Richard Grayson |
+| Stage Manager | Lucia Victor |
 | assistant stage manager | Richard Grayson |
 | stage manager | Lucia Victor |
 
@@ -263,6 +318,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel | Andre Gide |
+| Writer | Augustus Goetz, Ruth Goetz |
 | playwright | Ruth Goetz |
 | theatre operator | Magoro Operating Corporation |
 | theatre owner | The Shubert Organization |
@@ -285,7 +342,6 @@ A gay archaeologist marries partly in hope of curbing his homosexual instincts. 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

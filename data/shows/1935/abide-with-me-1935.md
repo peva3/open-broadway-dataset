@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-11-21"
-  closing: null
+  closing: "1935-12-01"
 counts:
   previews: null
   performances: 36
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1935-11-21"
-      end: null
+      end: "1935-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -87,8 +87,16 @@ people:
       role: "director (staging)"
       name: "John Hayden"
       person_id: "57677"
+    - department: "direction"
+      role: "Staging"
+      name: "John Hayden"
+      person_id: "57677"
     - department: "design"
       role: "scenic designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Scenic Design"
       name: "P Dodd Ackerman"
       person_id: "86450"
   producers:
@@ -98,6 +106,15 @@ people:
     - role: "producer"
       name: "Malcolm L Pearson"
       person_id: "71769"
+    - role: "Producer"
+      name: "Donald E. Baruch"
+      person_id: "pbp-donaldebaruch"
+    - role: "Producer"
+      name: "Malcolm L Pearson"
+      person_id: "71769"
+    - role: "Associated Producer"
+      name: "A.H. Woods, Ltd."
+      person_id: "pbp-ahwoodsltd"
   crew: []
   orchestra: []
   replacements: []
@@ -133,7 +150,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -172,12 +188,13 @@ Abide with Me is a 1935 play by American playwright Clare Boothe Luce. Other mai
 | --- | --- |
 | Opened | 1935-11-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-12-01 |
 | Performances | 36 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -201,6 +218,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -209,18 +230,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Hayden |
 | director (staging) | John Hayden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | A.H. Woods, Ltd. |
+| Producer | Donald E. Baruch, Malcolm L Pearson |
 | producer | Malcolm L Pearson |
 | producer (in association with) | Ltd. A.h. Woods |
 
@@ -234,7 +259,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Clare Boothe Luce |
 
 ## Box Office
 
@@ -254,7 +281,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-03-01"
   opening: "1978-03-05"
   closing: "1978-07-09"
 counts:
-  previews: null
+  previews: 5
   performances: 147
   intermissions: 1
 runtime_minutes: null
@@ -304,7 +304,179 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble"
+      performer: "Richard Ammon"
+      person_id: "92470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Horse"
+      performer: "Carole Banninger"
+      person_id: "14855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Judge"
+      performer: "Bill Bateman"
+      person_id: "11036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Evans"
+      person_id: "21713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Goeddertz"
+      person_id: "16357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mrs. Rose"
+      performer: "Marilyn Hudgins"
+      person_id: "73845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minnie Fay"
+      performer: "Alix Korey"
+      person_id: "3629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Deborah Moldow"
+      person_id: "22704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Randy Morgan"
+      person_id: "91384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mark Waldrop"
+      person_id: "74833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Janyce Nyman"
+      person_id: "53048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jacqueline Payne"
+      person_id: "50979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Horse"
+      performer: "Debra Pigliavento"
+      person_id: "22744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Theresa Rakov"
+      person_id: "104259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Clerk; Ensemble"
+      performer: "Randolph Riscol"
+      person_id: "91334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Barbara Ann Thompson"
+      person_id: "8113"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Horace Vandergelder"
+      performer: "John Anania"
+      person_id: "56773"
+      covers: null
+      start: null
+      end: null
+    - character: "Minnie Fay"
+      performer: "K T Baumann"
+      person_id: "61662"
+      covers: null
+      start: null
+      end: null
+    - character: "Cornelius Hackl"
+      performer: "Michael C Booker"
+      person_id: "78513"
+      covers: null
+      start: null
+      end: null
+    - character: "Barnaby Tucker"
+      performer: "Kyle Cittadin"
+      person_id: "64255"
+      covers: null
+      start: null
+      end: null
+    - character: "Ambrose Kemper"
+      performer: "Rob Draper"
+      person_id: "93593"
+      covers: null
+      start: null
+      end: null
+    - character: "Irene Molloy"
+      performer: "Deborah Moldow"
+      person_id: "22704"
+      covers: null
+      start: null
+      end: null
+    - character: "Rudolph"
+      performer: "Randy Morgan"
+      person_id: "91384"
+      covers: null
+      start: null
+      end: null
+    - character: "Ermengarde"
+      performer: "Jacqueline Payne"
+      person_id: "50979"
+      covers: null
+      start: null
+      end: null
+    - character: "Ernestina"
+      performer: "Theresa Rakov"
+      person_id: "104259"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Rose"
+      performer: "Barbara Ann Thompson"
+      person_id: "8113"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -328,6 +500,18 @@ people:
       role: "associate conductor"
       name: "Patrick Holland"
       person_id: "87199"
+    - department: "music"
+      role: "Musical Director"
+      name: "John L DeMain"
+      person_id: "57920"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Patrick Holland"
+      person_id: "87199"
+    - department: "music"
+      role: "Dance and Incidental Music Arrangements"
+      name: "Peter Howard"
+      person_id: "89231"
     - department: "direction"
       role: "choreographer"
       name: "Jack Craig"
@@ -336,6 +520,18 @@ people:
       role: "director"
       name: "Lucia Victor"
       person_id: "69772"
+    - department: "direction"
+      role: "Director"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - department: "direction"
+      role: "Original production directed and choreographed"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jack Craig"
+      person_id: "50163"
     - department: "design"
       role: "costume designer"
       name: "Freddy Wittop"
@@ -348,6 +544,22 @@ people:
       role: "wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -355,6 +567,15 @@ people:
     - role: "associate producer"
       name: "Robert A Buckley"
       person_id: "93662"
+    - role: "Associate Producer"
+      name: "Robert A Buckley"
+      person_id: "93662"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "The Houston Grand Opera"
+      person_id: "pbp-thehoustongrandopera"
   crew:
     - role: "assistant stage manager"
       name: "Judith Binus"
@@ -365,6 +586,15 @@ people:
     - role: "stage manager"
       name: "TL Boston"
       person_id: "102893"
+    - role: "Production Stage Manager"
+      name: "Pat Tolson"
+      person_id: "86875"
+    - role: "Stage Manager"
+      name: "TL Boston"
+      person_id: "102893"
+    - role: "Assistant Stage Manager"
+      name: "Judith Binus"
+      person_id: "60673"
   orchestra: []
   replacements: []
 box_office:
@@ -411,11 +641,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -452,7 +679,8 @@ Hello, Dolly! debuted at the Fisher Theater in Detroit on November 18, 1963, dir
 | Field | Value |
 | --- | --- |
 | Opened | 1978-03-05 |
-| Previewed from | — |
+| Previewed from | 1978-03-01 |
+| Previews | 5 |
 | Closed | 1978-07-09 |
 | Performances | 147 |
 | Intermissions | 1 |
@@ -471,19 +699,30 @@ No pre-Broadway engagement recorded.
 | Ambrose Kemper | Michael C Booker |
 | Barnaby Tucker | Robert Lydiard |
 | Cornelius Hackl | Lee Roy Reams |
+| Court Clerk; Ensemble | Randolph Riscol |
+| Ensemble | Theresa Rakov |
 | Ensemble | Tom Garrett |
 | Ensemble | Bill Bateman |
+| Ensemble | Charles Goeddertz |
 | Ensemble | Charlie Goeddertz |
+| Ensemble | David Evans |
+| Ensemble | Deborah Moldow |
 | Ensemble | Debra Pigliavento |
 | Ensemble | Diane Abrams |
 | Ensemble | Don Edward Detrick |
 | Ensemble | Alex MacKay |
 | Ensemble | Holly Cruikshank |
+| Ensemble | Jacqueline Payne |
 | Ensemble | James Homan |
+| Ensemble | Janyce Nyman |
 | Ensemble | JoEla Flood |
 | Ensemble | Kyle Cittadin |
 | Ensemble | Marilyn Hudgins |
+| Ensemble | Mark Waldrop |
+| Ensemble | Barbara Ann Thompson |
 | Ensemble | Randolph Riscol |
+| Ensemble | Randy Morgan |
+| Ensemble | Richard Ammon |
 | Ensemble | Richard Dodd |
 | Ensemble | Richard Maxon |
 | Ensemble | Rob Draper |
@@ -497,12 +736,17 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Barbara Ann Thompson |
 | Ensemble/Other Roles | Randy Morgan |
 | Ensemble/Other Roles | Richard Ammon |
+| Ensemble; Horse | Carole Banninger |
+| Ensemble; Horse | Debra Pigliavento |
+| Ensemble; Judge | Bill Bateman |
+| Ensemble; Mrs. Rose | Marilyn Hudgins |
 | Ermengarde | K T Baumann |
 | Ernestina | P J Nelson |
 | Horace Vandergelder | Eddie Bracken |
 | Horse | Carole Banninger |
 | Irene Molloy | Florence Lacey |
 | Minnie Fay | Alexandra Korey |
+| Minnie Fay | Alix Korey |
 | Mrs. Dolly Gallagher Levi | Carol Channing |
 | Rudolph | John Anania |
 | Swing Dancer | Bubba Rambo |
@@ -512,12 +756,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ambrose Kemper | Rob Draper | Understudy/Swing |
+| Barnaby Tucker | Kyle Cittadin | Understudy/Swing |
+| Cornelius Hackl | Michael C Booker | Understudy/Swing |
+| Ermengarde | Jacqueline Payne | Understudy/Swing |
+| Ernestina | Theresa Rakov | Understudy/Swing |
+| Horace Vandergelder | John Anania | Understudy/Swing |
+| Irene Molloy | Deborah Moldow | Understudy/Swing |
+| Minnie Fay | K T Baumann | Understudy/Swing |
+| Mrs. Rose | Barbara Ann Thompson | Understudy/Swing |
+| Rudolph | Randy Morgan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Patrick Holland |
+| Dance and Incidental Music Arrangements | Peter Howard |
+| Musical Director | John L DeMain |
 | associate conductor | Patrick Holland |
 | composer/lyricist (additional) | Charles Strouse |
 | conductor | Jack Everly |
@@ -528,6 +790,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jack Craig |
+| Director | Lucia Victor |
+| Original production directed and choreographed | Gower Champion |
 | choreographer | Jack Craig |
 | director | Lucia Victor |
 
@@ -535,6 +800,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Freddy Wittop |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Oliver Smith |
+| Wig Design | Paul Huntley |
 | costume designer | Freddy Wittop |
 | lighting designer | Martin Aronstein |
 | wig designer | Paul Huntley |
@@ -543,6 +812,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate Producer | Robert A Buckley |
+| Casting | Julie Hughes, TNI Casting |
+| Company Manager | Morry Efron |
+| General Manager | Robert A Buckley, Schlissel &amp; Kingwill, Inc. |
+| General Press Representative | Solters &amp; Roskin, Inc. |
+| Producer | James M Nederlander, The Houston Grand Opera |
 | advertising | Ash  LeDonne |
 | associate producer | Robert A Buckley |
 | casting | Julie Hughes |
@@ -554,6 +830,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Judith Binus |
+| Production Stage Manager | Pat Tolson |
+| Stage Manager | TL Boston |
 | assistant stage manager | Judith Binus |
 | production stage manager | Pat Tolson |
 | stage manager | TL Boston |
@@ -566,6 +845,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the original play | Thornton Wilder |
+| Book | Michael Stewart |
+| Conducted | Jack Everly |
+| Dance Captain | Ron Crofoot |
+| Lyrics | Jerry Herman |
+| Music | Jerry Herman |
+| Produced In Conjunction | Charles Lowe Productions, Inc. |
+| Production Supervisor | Jerry Herman |
 | bookwriter | Michael Stewart |
 | dance captain | Ron Crofoot |
 | production supervisor | Jerry Herman |
@@ -596,14 +883,12 @@ Sources: Tams-Witmark Guide to Musical Theatre Masterworks Broadway
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

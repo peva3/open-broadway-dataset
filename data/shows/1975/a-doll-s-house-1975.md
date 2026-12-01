@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-02-21"
   opening: "1975-03-05"
   closing: "1975-04-20"
 counts:
-  previews: null
+  previews: 14
   performances: 54
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1975-03-05"
       end: "1975-04-20"
@@ -142,7 +142,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Torvald Helmer"
+      performer: "Drew Snyder"
+      person_id: "25835"
+      covers: null
+      start: null
+      end: null
+    - character: "Nora Helmer"
+      performer: "Virginia Vestoff"
+      person_id: "108056"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Rank; Nils Krogstad"
+      performer: "James Gallery"
+      person_id: "51543"
+      covers: null
+      start: null
+      end: null
+    - character: "Kristine Linde"
+      performer: "Zina Jasper"
+      person_id: "112596"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne-Marie; Helene"
+      performer: "Sloane Shelton"
+      person_id: "100420"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -162,6 +192,22 @@ people:
       role: "director"
       name: "Tormod Skagestad"
       person_id: "106015"
+    - department: "direction"
+      role: "Director"
+      name: "Tormod Skagestad"
+      person_id: "106015"
+    - department: "direction"
+      role: "Tarantella choreographed"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "NYSF Technical Director"
+      name: "Mervyn Haines Jr."
+      person_id: "78318"
+    - department: "direction"
+      role: "NYSF Casting Director"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
     - department: "design"
       role: "hair and wig designer"
       name: "J Roy Helland"
@@ -178,6 +224,26 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Graphic Designer"
+      name: "Susan Frank"
+      person_id: "102088"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -188,6 +254,15 @@ people:
     - role: "assistant to the producer"
       name: "Gail Merrifield"
       person_id: "37529"
+    - role: "Consultant to the Producer"
+      name: "Novella Nelson"
+      person_id: "85563"
+    - role: "Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
+    - role: "Associate Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "nysf production manager"
       name: "Andrew Mihok"
@@ -199,6 +274,18 @@ people:
       name: "D W Koehler"
       person_id: "20376"
     - role: "assistant stage manager"
+      name: "Michael Chambers"
+      person_id: "78531"
+    - role: "NYSF Production Manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "Production Stage Manager"
+      name: "Barnett Epstein"
+      person_id: "8454"
+    - role: "Stage Manager"
+      name: "D W Koehler"
+      person_id: "20376"
+    - role: "Assistant Stage Manager"
       name: "Michael Chambers"
       person_id: "78531"
   orchestra: []
@@ -247,11 +334,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -276,7 +360,7 @@ sources:
 
 # A Doll's House
 
-*Revival play · opened 05 March 1975 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 05 March 1975 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -290,12 +374,13 @@ The title of the play is most commonly translated as A Doll's House, though some
 | Field | Value |
 | --- | --- |
 | Opened | 1975-03-05 |
-| Previewed from | — |
+| Previewed from | 1975-02-21 |
+| Previews | 14 |
 | Closed | 1975-04-20 |
 | Performances | 54 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -327,7 +412,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anne-Marie; Helene | Sloane Shelton | Understudy/Swing |
+| Dr. Rank; Nils Krogstad | James Gallery | Understudy/Swing |
+| Kristine Linde | Zina Jasper | Understudy/Swing |
+| Nora Helmer | Virginia Vestoff | Understudy/Swing |
+| Torvald Helmer | Drew Snyder | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -337,6 +432,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tormod Skagestad |
+| NYSF Casting Director | Rosemarie Tichler |
+| NYSF Technical Director | Mervyn Haines Jr. |
+| Tarantella choreographed | Donald Saddler |
 | assistant to the choreographer | Arthur Faria |
 | director | Tormod Skagestad |
 | nysf casting director | Rosemarie Tichler |
@@ -346,6 +445,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Graphic Designer | Susan Frank |
+| Hair and Wig Design | J Roy Helland |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Santo Loquasto |
 | costume designer | Theoni V Aldredge |
 | hair and wig designer | J Roy Helland |
 | lighting designer | Martin Aronstein |
@@ -355,6 +459,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Associate Producer | Bernard Gersten |
+| Company Manager | Patricia Carney |
+| Consultant to the Producer | Novella Nelson |
+| NYSF General Manager | David Black |
+| NYSF General Press Representative | Merle Debuskey |
+| NYSF at Lincoln Center General Manager | Robert Kamlot |
+| Press Assistant | Sally Campbell Morse |
+| Press Representative | Faith Geer |
+| Producer | New York Shakespeare Festival |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producer | Gail Merrifield |
 | associate producer | Bernard Gersten |
@@ -370,6 +484,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Michael Chambers |
+| NYSF Production Manager | Andrew Mihok |
+| Production Stage Manager | Barnett Epstein |
+| Stage Manager | D W Koehler |
 | assistant stage manager | Michael Chambers |
 | nysf production manager | Andrew Mihok |
 | production stage manager | Barnett Epstein |
@@ -383,6 +501,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant | Dan Leigh |
+| Book Adaptation | Christopher Hampton |
+| Music Consultant | Herbert Harris |
+| Photographer | George E Joseph |
+| Writer | Henrik Ibsen |
 | assistant to mr. aronstein | Larry Metzler |
 | assistant to mr. loquasto | Edward Pisoni |
 | assistant to ms. aldredge | Hilary Rosenfeld |
@@ -419,14 +542,12 @@ Dr. Rank then arrives. Nora teases him and builds up to ask him for a favour, bu
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

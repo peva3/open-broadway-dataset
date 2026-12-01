@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-12-08"
   opening: "1994-12-15"
   closing: "1995-01-01"
 counts:
-  previews: null
+  previews: 8
   performances: 20
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1994-12-15"
       end: "1995-01-01"
@@ -58,12 +58,42 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bertha Bumiller; Elmer Watkins; Ike Thompson; Inita Goodwin; Joe Bob Lipsey; Leonard Childers; Pearl Burras; Phoebe Burkhalter; R. R. Snavely; Sheriff Givens; Thurston Wheelis"
+      performer: "Joe Sears"
+      person_id: "56505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arles Struvie; Charlene Bumiller; Didi Snavely; Dixie Deberry; Farley Burkhalter; Garland Poteet; Helen Bedd; Jody Bumiller; Petey Fisk; Stanley Bumiller; Vera Carp"
+      performer: "Jaston Williams"
+      person_id: "53219"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Arles Struvie; Charlene Bumiller; Didi Snavely; Dixie Deberry; Farley Burkhalter; Garland Poteet; Helen Bedd; Jody Bumiller; Petey Fisk; Stanley Bumiller; Vera Carp"
+      performer: "Greg Currie"
+      person_id: "41878"
+      covers: null
+      start: null
+      end: null
+    - character: "Bertha Bumiller; Elmer Watkins; Ike Thompson; Inita Goodwin; Joe Bob Lipsey; Leonard Childers; Pearl Burras; Phoebe Burkhalter; R. R. Snavely; Sheriff Givens; Thurston Wheelis"
+      performer: "Tim Mateer"
+      person_id: "104968"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Ed Howard"
+      person_id: "26581"
+    - department: "direction"
+      role: "Director"
       name: "Ed Howard"
       person_id: "26581"
     - department: "design"
@@ -82,10 +112,32 @@ people:
       role: "scenic designer"
       name: "Loren Sherman"
       person_id: "68543"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Loren Sherman"
+      person_id: "68543"
+    - department: "design"
+      role: "Costume Design"
+      name: "Linda Fisher"
+      person_id: "67744"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Judy Rasmuson"
+      person_id: "60809"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ken Huncovsky"
+      person_id: "63170"
   producers:
     - role: "producer"
       name: "Charles H Duggan"
       person_id: "16399"
+    - role: "Producer"
+      name: "Charles H Duggan"
+      person_id: "16399"
+    - role: "Producer"
+      name: "Drew Dennett"
+      person_id: "pbp-drewdennett"
   crew:
     - role: "production manager"
       name: "J A Reedquist"
@@ -94,6 +146,15 @@ people:
       name: "Peter A Still"
       person_id: "88992"
     - role: "assistant stage manager"
+      name: "Robert Tolaro"
+      person_id: "94901"
+    - role: "Production Manager"
+      name: "J A Reedquist"
+      person_id: "49229"
+    - role: "Production Stage Manager"
+      name: "Peter A Still"
+      person_id: "88992"
+    - role: "Assistant Stage Manager"
       name: "Robert Tolaro"
       person_id: "94901"
   orchestra: []
@@ -161,11 +222,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -192,7 +250,7 @@ sources:
 
 # A Tuna Christmas
 
-*Original play · opened 15 December 1994 at the Booth Theatre (Broadway), New York*
+*Original play · opened 15 December 1994 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -206,12 +264,13 @@ The play continues to be regularly performed across the country to positive revi
 | Field | Value |
 | --- | --- |
 | Opened | 1994-12-15 |
-| Previewed from | — |
+| Previewed from | 1994-12-08 |
+| Previews | 8 |
 | Closed | 1995-01-01 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -223,7 +282,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Arles Struvie | Jaston Williams |
+| Arles Struvie; Charlene Bumiller; Didi Snavely; Dixie Deberry; Farley Burkhalter; Garland Poteet; Helen Bedd; Jody Bumiller; Petey Fisk; Stanley Bumiller; Vera Carp | Jaston Williams |
 | Bertha Bumiller | Joe Sears |
+| Bertha Bumiller; Elmer Watkins; Ike Thompson; Inita Goodwin; Joe Bob Lipsey; Leonard Childers; Pearl Burras; Phoebe Burkhalter; R. R. Snavely; Sheriff Givens; Thurston Wheelis | Joe Sears |
 | Dixie Deberry | Greg Currie |
 | Joe Bob Lipsey | Tim Mateer |
 
@@ -231,7 +292,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arles Struvie; Charlene Bumiller; Didi Snavely; Dixie Deberry; Farley Burkhalter; Garland Poteet; Helen Bedd; Jody Bumiller; Petey Fisk; Stanley Bumiller; Vera Carp | Greg Currie | Understudy/Swing |
+| Bertha Bumiller; Elmer Watkins; Ike Thompson; Inita Goodwin; Joe Bob Lipsey; Leonard Childers; Pearl Burras; Phoebe Burkhalter; R. R. Snavely; Sheriff Givens; Thurston Wheelis | Tim Mateer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -241,12 +309,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ed Howard |
 | director | Ed Howard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Linda Fisher |
+| Lighting Design | Judy Rasmuson |
+| Scenic Design | Loren Sherman |
+| Sound Design | Ken Huncovsky |
 | costume designer | Linda Fisher |
 | lighting designer | Judy Rasmuson |
 | scenic designer | Loren Sherman |
@@ -256,6 +329,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Carla McQueen |
+| General Manager | Marvin A Krauss, Shyrl Ponder |
+| Press Representative | Pete Sanders, The Pete Sanders Group |
+| Producer | Charles H Duggan, Drew Dennett |
 | advertising | Inc. Serino Coyne |
 | company manager | Carla McQueen |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -266,6 +344,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert Tolaro |
+| Production Manager | J A Reedquist |
+| Production Stage Manager | Peter A Still |
 | assistant stage manager | Robert Tolaro |
 | production manager | J A Reedquist |
 | production stage manager | Peter A Still |
@@ -278,6 +359,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ed Howard, Jaston Williams, Joe Sears |
 | playwright | Jaston Williams |
 | production associate | Shyrl Ponder |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -319,13 +401,9 @@ The plot of A Tuna Christmas centers on the town's annual Christmas Yard Display
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

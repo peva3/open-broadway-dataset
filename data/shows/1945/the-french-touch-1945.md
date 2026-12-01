@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1945-12-08"
       end: "1946-01-05"
@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Giselle Roublard; Giselle Roublard"
+      performer: "Jacqueline Dalya"
+      person_id: "50941"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,12 +164,27 @@ people:
       role: "director"
       name: "Rene Claire"
       person_id: "92146"
+    - department: "direction"
+      role: "Director"
+      name: "Rene Claire"
+      person_id: "92146"
     - department: "design"
       role: "lighting designer"
       name: "George Jenkins"
       person_id: "38939"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
+      name: "Herbert H Harris"
+      person_id: "46618"
+    - role: "Producer"
       name: "Herbert H Harris"
       person_id: "46618"
   crew:
@@ -170,6 +192,12 @@ people:
       name: "Joseph Olney"
       person_id: "59894"
     - role: "assistant stage manager"
+      name: "Stewart Stern"
+      person_id: "101764"
+    - role: "Stage Manager"
+      name: "Joseph Olney"
+      person_id: "59894"
+    - role: "Assistant Stage Manager"
       name: "Stewart Stern"
       person_id: "101764"
   orchestra: []
@@ -227,7 +255,7 @@ sources:
 
 # The French Touch
 
-*Original play · opened 08 December 1945 at the Cort Theatre (Broadway), New York*
+*Original play · opened 08 December 1945 at the Cort Theatre, New York*
 
 ## Run
 
@@ -235,11 +263,12 @@ sources:
 | --- | --- |
 | Opened | 1945-12-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-01-05 |
 | Performances | 33 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -254,6 +283,7 @@ No pre-Broadway engagement recorded.
 | Felix Von Brenner | John Wengraf |
 | Georgette | Louise Kelley |
 | Giselle Roublard | Jacqueline Dalya |
+| Giselle Roublard; Giselle Roublard | Jacqueline Dalya |
 | Henri | Jerome Thor |
 | Jacqueline Carlier | Arlene Francis |
 | Madeleine | Sara Strengell |
@@ -274,6 +304,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -282,18 +316,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rene Claire |
 | director | Rene Claire |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | lighting designer | George Jenkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joseph Moss |
+| General Manager | Edward Choate |
+| Press Representative | Mary March |
+| Producer | Herbert H Harris |
 | company manager | Joseph Moss |
 | general manager | Edward Choate |
 | press representative | Mary March |
@@ -303,6 +344,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Stewart Stern |
+| Stage Manager | Joseph Olney |
 | assistant stage manager | Stewart Stern |
 | stage manager | Joseph Olney |
 
@@ -314,6 +357,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jerome Chodorov, Joseph A Fields |
 | playwright | Joseph A Fields |
 
 ## Box Office

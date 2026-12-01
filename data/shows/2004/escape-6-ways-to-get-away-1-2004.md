@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "2004-12-06"
       end: "2004-12-06"
@@ -42,14 +42,45 @@ people:
       role: "composer"
       name: "Jack Feldman"
       person_id: "50237"
+    - department: "direction"
+      role: "\"and the will becomes a garden again\" and \"Madagascar\" Director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "\"Stand-Up\" Director"
+      name: "Erica Gould"
+      person_id: "pbp-ericagould"
+    - department: "direction"
+      role: "MCC Theater Artistic Director"
+      name: "Robert LuPone"
+      person_id: "94456"
+    - department: "direction"
+      role: "MCC Theater Artistic Director"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - department: "direction"
+      role: "MCC Theater Associate Artistic Director"
+      name: "William Cantler"
+      person_id: "110356"
+    - department: "direction"
+      role: "MCC Theater Executive Director"
+      name: "John G. Schultz"
+      person_id: "pbp-johngschultz"
     - department: "design"
       role: "lighting designer"
+      name: "Paul Whitaker"
+      person_id: "88085"
+    - department: "design"
+      role: "Lighting Design"
       name: "Paul Whitaker"
       person_id: "88085"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "MCC Theater"
+      person_id: "70890"
   crew: []
   orchestra: []
   replacements: []
@@ -109,7 +140,7 @@ sources:
 
 # Escape: 6 Ways to Get Away (1)
 
-*Original other · opened 06 December 2004 at the Circle in the Square (Broadway), New York*
+*Original other · opened 06 December 2004 at the Circle in the Square Theatre, New York*
 
 ## Run
 
@@ -117,11 +148,12 @@ sources:
 | --- | --- |
 | Opened | 2004-12-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2004-12-06 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -136,6 +168,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -145,18 +181,27 @@ No understudies, standbys or swings recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| "Stand-Up" Director | Erica Gould |
+| "and the will becomes a garden again" and "Madagascar" Director | Doug Hughes |
+| MCC Theater Artistic Director | Bernard Telsey, Robert LuPone |
+| MCC Theater Associate Artistic Director | William Cantler |
+| MCC Theater Executive Director | John G. Schultz |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Paul Whitaker |
 | lighting designer | Paul Whitaker |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Casting | Telsey + Company |
+| Producer | MCC Theater |
 | casting | Inc. Bernard Telsey Casting |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -172,6 +217,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Madagascar" Writer | John Guare |
+| "My Beautiful Goddamn City" Writer | Jon Robin Baitz |
+| "Stand Up" Writer | Neil LaBute |
+| "and the will becomes a garden again" Writer | Tim Blake Nelson |
+| Excerpt from "Miami" Writer | Wendy Wasserstein |
+| Lyrics for "Miami" | Bruce Sussman |
+| Music for "Miami" | Jack Feldman |
 | bookwriter | Wendy Wasserstein |
 | playwright | Tim Blake Nelson |
 

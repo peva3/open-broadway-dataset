@@ -115,14 +115,29 @@ people:
       role: "director (staging)"
       name: "John Van+Druten"
       person_id: "58724"
+    - department: "direction"
+      role: "Staging"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "design"
       role: "scenic designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Design"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
   crew: []
   orchestra: []
   replacements: []
@@ -196,6 +211,7 @@ Produced by Alfred de Liagre Jr, staged by the author, with scenic design by Ste
 | --- | --- |
 | Opened | 1947-10-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-12-20 |
 | Performances | 69 |
 | Intermissions | 0 |
@@ -229,6 +245,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -237,18 +257,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Van+Druten |
 | director (staging) | John Van+Druten |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Alfred De Liagre, Jr. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -263,6 +287,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Van+Druten |
 | playwright | John Van+Druten |
 
 ## Box Office

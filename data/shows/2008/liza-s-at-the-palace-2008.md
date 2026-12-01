@@ -14,12 +14,12 @@ dates:
   closing: "2009-01-04"
 counts:
   previews: null
-  performances: 0
+  performances: 22
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "2008-12-03"
       end: "2009-01-04"
@@ -37,14 +37,102 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Johnny Rodgers"
+      person_id: "pbp-johnnyrodgers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cortes Alexander"
+      person_id: "pbp-cortesalexander"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jim Caruso"
+      person_id: "pbp-jimcaruso"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tiger Martina"
+      person_id: "pbp-tigermartina"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Michael Berkowitz"
+      person_id: "pbp-michaelberkowitz"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ned Ginsburg"
+      person_id: "pbp-nedginsburg"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Marvin Hamlisch"
+      person_id: "75467"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Sonny Kompanek"
+      person_id: "pbp-sonnykompanek"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Artie Schroek"
+      person_id: "pbp-artieschroek"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Billy Stritch"
+      person_id: "11622"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Billy Stritch"
+      person_id: "11622"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Billy Stritch"
+      person_id: "11622"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Torrie Zito"
+      person_id: "106016"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Kay Thompson"
+      person_id: "62890"
     - department: "direction"
       role: "director"
       name: "Ron Lewis"
       person_id: "95643"
+    - department: "direction"
+      role: "Director"
+      name: "Ron Lewis"
+      person_id: "95643"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ron Lewis"
+      person_id: "95643"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Tiger Martina"
+      person_id: "pbp-tigermartina"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -65,6 +153,26 @@ people:
       role: "assistant scenic designer"
       name: "Robert F Wolin"
       person_id: "94082"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ray Klausen"
+      person_id: "91556"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Matt Berman"
+      person_id: "76551"
+    - department: "design"
+      role: "Sound Design"
+      name: "Matt Kraus"
+      person_id: "76594"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Robert F Wolin"
+      person_id: "94082"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Bob Hanlon"
+      person_id: "pbp-bobhanlon"
   producers:
     - role: "executive producer"
       name: "Gary Labriola"
@@ -72,8 +180,77 @@ people:
     - role: "producer"
       name: "\"i\" John Scher"
       person_id: "58511"
-  crew: []
-  orchestra: []
+    - role: "Musical Producer"
+      name: "Phil Ramone"
+      person_id: "89613"
+    - role: "Producer"
+      name: "John Scher"
+      person_id: "pbp-johnscher"
+    - role: "Producer"
+      name: "Metropolitan Talent Presents"
+      person_id: "pbp-metropolitantalentpresents"
+    - role: "Producer"
+      name: "Jubilee Time Productions"
+      person_id: "pbp-jubileetimeproductions"
+    - role: "Executive Producer"
+      name: "Gary Labriola"
+      person_id: "37728"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Matt Berman"
+      person_id: "76551"
+    - role: "Assistant Stage Manager"
+      name: "Rocky Noel"
+      person_id: "pbp-rockynoel"
+  orchestra:
+    - instrument: "Drums"
+      performer: "Michael Berkowitz"
+      person_id: "pbp-michaelberkowitz"
+      chair: null
+    - instrument: "Bass"
+      performer: "Chip Jackson"
+      person_id: "pbp-chipjackson"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Bill Washer"
+      person_id: "11314"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Rick Cutler"
+      person_id: "pbp-rickcutler"
+      chair: null
+    - instrument: "Percussion"
+      performer: "David Nyberg"
+      person_id: "22109"
+      chair: null
+    - instrument: "Piano"
+      performer: "Billy Stritch"
+      person_id: "11622"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Ed Xiques"
+      person_id: "26650"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Frank Perowsky"
+      person_id: "pbp-frankperowsky"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Chuck Wilson"
+      person_id: "18236"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dan Levine"
+      person_id: "20684"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dave Trigg"
+      person_id: "21456"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Ross Konikoff"
+      person_id: "pbp-rosskonikoff"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -133,8 +310,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -159,7 +334,7 @@ sources:
 
 # Liza's at The Palace...!
 
-*Other concert · opened 03 December 2008 at the Palace Theatre (Broadway), New York*
+*Other concert · opened 03 December 2008 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -173,11 +348,12 @@ The first act included a revised version of a vaudeville tribute her mother once
 | --- | --- |
 | Opened | 2008-12-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2009-01-04 |
-| Performances | unknown |
+| Performances | 22 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -189,6 +365,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Performer | Liza Minnelli |
+| Performer | Cortes Alexander |
+| Performer | Jim Caruso |
+| Performer | Johnny Rodgers |
+| Performer | Tiger Martina |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -196,20 +376,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Conductor | Michael Berkowitz |
+| Musical Supervisor | Billy Stritch |
+| Orchestrations | Artie Schroek, Billy Stritch, Don Sebesky, Marvin Hamlisch, Ned Ginsburg, Ralph Burns, Sonny Kompanek, Torrie Zito |
+| Vocal Arrangements | Billy Stritch, Kay Thompson |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Tiger Martina |
+| Choreographer | Ron Lewis |
+| Director | Ron Lewis |
 | director | Ron Lewis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Robert F Wolin |
+| Assistant Sound Designer | Bob Hanlon |
+| Lighting Design | Matt Berman |
+| Scenic Design | Ray Klausen |
+| Sound Design | Matt Kraus |
 | assistant scenic designer | Robert F Wolin |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Matthew Berman |
@@ -220,20 +417,47 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Petrina Moritz |
+| Executive Producer | Gary Labriola |
+| Marketing | HHC Marketing |
+| Musical Producer | Phil Ramone |
+| Press Representative | Alice Cromarty, Peter Cromarty |
+| Producer | John Scher, Jubilee Time Productions, Metropolitan Talent Presents |
 | executive producer | Gary Labriola |
 | producer | "i" John Scher |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Rocky Noel |
+| Production Stage Manager | Matt Berman |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Chip Jackson |
+| Drums | Michael Berkowitz |
+| Guitar | Bill Washer |
+| Keyboards | Rick Cutler |
+| Percussion | David Nyberg |
+| Piano | Billy Stritch |
+| Saxophone | Chuck Wilson, Ed Xiques, Frank Perowsky |
+| Trombone | Dan Levine |
+| Trumpet | Dave Trigg, Ross Konikoff |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Material | David Zippel |
+| Dance Captain | Tiger Martina |
+| General Management | Niko Companies, Ltd. |
+| Music Arrangements | Artie Schroek, Billy Stritch, Don Sebesky, Marvin Hamlisch, Ned Ginsburg, Ralph Burns, Sonny Kompanek, Torrie Zito |
+| Music Contractor | Ross Konikoff |
+| Music Preparation | Chelsea Music Services, Inc. |
+| Technical Supervisor | Fred Gallo Jr. |
 
 ## Box Office
 
@@ -268,8 +492,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

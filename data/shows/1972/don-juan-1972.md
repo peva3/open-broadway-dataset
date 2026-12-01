@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-12-05"
   opening: "1972-12-11"
   closing: "1973-01-13"
 counts:
-  previews: null
+  previews: 7
   performances: 22
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1972-12-11"
       end: "1973-01-13"
@@ -156,7 +156,96 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Gusman; La Violette"
+      performer: "Clyde Burton"
+      person_id: "19199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M. Dimanche; Poor Man"
+      performer: "James Greene"
+      person_id: "51580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte"
+      performer: "Charlotte Moore"
+      person_id: "pbp-charlottemoore"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Ramee; Robber"
+      performer: "Robert Phelps"
+      person_id: "94664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ragotin; Robber"
+      performer: "Thomas A Stewart"
+      person_id: "104329"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Pierrot"
+      performer: "Clyde Burton"
+      person_id: "19199"
+      covers: null
+      start: null
+      end: null
+    - character: "Don Carlos"
+      performer: "Peter Friedman"
+      person_id: "89159"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlotte; Matherine"
+      performer: "Bonnie Gallup"
+      person_id: "12415"
+      covers: null
+      start: null
+      end: null
+    - character: "Commander; Robber"
+      performer: "Robert Ginty"
+      person_id: "94154"
+      covers: null
+      start: null
+      end: null
+    - character: "Ragotin"
+      performer: "Robert Ginzler"
+      person_id: "94155"
+      covers: null
+      start: null
+      end: null
+    - character: "Don Juan"
+      performer: "Curt Karibalis"
+      person_id: "20112"
+      covers: null
+      start: null
+      end: null
+    - character: "Don Alonso; Don Luis; Gusman; La Violette"
+      performer: "Robert Phelps"
+      person_id: "94664"
+      covers: null
+      start: null
+      end: null
+    - character: "M. Dimanche; Poor Man"
+      performer: "Thomas A Stewart"
+      person_id: "104329"
+      covers: null
+      start: null
+      end: null
+    - character: "Dona Elvira; Veiled Woman"
+      performer: "Ellen Tovatt"
+      person_id: "30018"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -164,10 +253,26 @@ people:
       role: "composer (incidental music)"
       name: "Conrad Susa"
       person_id: "19513"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Conrad Susa"
+      person_id: "19513"
     - department: "direction"
       role: "director"
       name: "Stephen Porter"
       person_id: "101373"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Produced by New Phoenix Repertory Co. (T. Edward Hambleton, Michael Montel: managing directors; Harold Prince, Stephen Porter: artistic directors); <br> Directed"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Fight Sequence Staging"
+      name: "David Dukes"
+      person_id: "21685"
     - department: "design"
       role: "scenic designer"
       name: "John Jay Moore"
@@ -180,6 +285,18 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John J. Moore"
+      person_id: "pbp-johnjmoore"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -188,8 +305,18 @@ people:
     - role: "production stage manager"
       name: "Daniel Freudenberger"
       person_id: "20925"
+    - role: "Production Stage Manager"
+      name: "Daniel Freudenberger"
+      person_id: "20925"
+    - role: "Production Stage Manager"
+      name: "Anne Sullivan"
+      person_id: "pbp-annesullivan"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert Ginty"
+      person_id: "94154"
+      character: "La Ramee; La Violette; Ragotin"
 box_office:
   source: null
   first_week: null
@@ -219,11 +346,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -246,7 +370,7 @@ sources:
 
 # Don Juan
 
-*Revival play · opened 11 December 1972 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 11 December 1972 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -259,12 +383,13 @@ By linguistic extension, from the name of …
 | Field | Value |
 | --- | --- |
 | Opened | 1972-12-11 |
-| Previewed from | — |
+| Previewed from | 1972-12-05 |
+| Previews | 7 |
 | Closed | 1973-01-13 |
 | Performances | 22 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -276,6 +401,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Charlotte | "US" Charlotte Moore |
+| Charlotte | Charlotte Moore |
 | Commander | Peter Friedman |
 | Don Alonso | Curt Karibalis |
 | Don Carlos | David Dukes |
@@ -283,11 +409,15 @@ No pre-Broadway engagement recorded.
 | Don Luis | Bill Moor |
 | Dona Elvira | Katherine Helmond |
 | Gusman | Clyde Burton |
+| Gusman; La Violette | Clyde Burton |
 | La Ramee | Robert Phelps |
+| La Ramee; Robber | Robert Phelps |
+| M. Dimanche; Poor Man | James Greene |
 | Matherine | Marilyn Sokol |
 | Pierrot | John Glover |
 | Poor Man | James Greene |
 | Ragotin | Robert Ginzler |
+| Ragotin; Robber | Thomas A Stewart |
 | Robber | Thomas A Stewart |
 | Robber | Robert Ginty |
 | Sganarelle | John McMartin |
@@ -298,24 +428,47 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlotte; Matherine | Bonnie Gallup | Understudy/Swing |
+| Commander; Robber | Robert Ginty | Understudy/Swing |
+| Don Alonso; Don Luis; Gusman; La Violette | Robert Phelps | Understudy/Swing |
+| Don Carlos | Peter Friedman | Understudy/Swing |
+| Don Juan | Curt Karibalis | Understudy/Swing |
+| Dona Elvira; Veiled Woman | Ellen Tovatt | Understudy/Swing |
+| M. Dimanche; Poor Man | Thomas A Stewart | Understudy/Swing |
+| Pierrot | Clyde Burton | Understudy/Swing |
+| Ragotin | Robert Ginzler | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| La Ramee; La Violette; Ragotin | Robert Ginty | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Conrad Susa |
 | composer (incidental music) | Conrad Susa |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Stephen Porter |
+| Fight Sequence Staging | David Dukes |
+| Produced by New Phoenix Repertory Co. (T. Edward Hambleton, Michael Montel: managing directors; Harold Prince, Stephen Porter: artistic directors); <br> Directed | Stephen Porter |
 | director | Stephen Porter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | Tharon Musser |
+| Scenic Design | John J. Moore |
 | costume designer | Nancy Potts |
 | lighting designer | Tharon Musser |
 | scenic designer | John Jay Moore |
@@ -324,6 +477,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Dan Langan |
 | press representative | Dan Langan |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -331,6 +485,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Anne Sullivan, Daniel Freudenberger |
 | production stage manager | Daniel Freudenberger |
 
 ## Orchestra
@@ -341,6 +496,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Stephen Porter |
+| Writer | Molière |
 | playwright | Molière |
 
 ## Box Office
@@ -362,15 +519,13 @@ His life is also punctuated with violence and gambling, and in most versions he 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

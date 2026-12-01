@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-09-12"
   opening: "1996-10-10"
   closing: "1996-11-17"
 counts:
-  previews: null
+  previews: 30
   performances: 46
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1996-10-10"
       end: "1996-11-17"
@@ -100,7 +100,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jack; Policeman; Special Witness"
+      performer: "Eric Thal"
+      person_id: "31267"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Reverend Davidson; Senator Harry McCrea"
+      performer: "Michael Arkin"
+      person_id: "78421"
+      covers: null
+      start: null
+      end: null
+    - character: "Bridget McCrea"
+      performer: "Cynthia Darlow"
+      person_id: "20195"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack; Justin; Policeman; Special Witness"
+      performer: "Bill Dawes"
+      person_id: "11099"
+      covers: null
+      start: null
+      end: null
+    - character: "Lulu"
+      performer: "Felicity LaFortune"
+      person_id: "33592"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -120,6 +151,34 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Garland Wright"
+      person_id: "37616"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Sari Ketter"
+      person_id: "pbp-sariketter"
+    - department: "direction"
+      role: "Fight Director"
+      name: "David S Leong"
+      person_id: "22237"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -136,10 +195,48 @@ people:
       role: "costume designer"
       name: "Susan Hilferty"
       person_id: "102108"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Projections"
+      name: "Bo G Eriksson"
+      person_id: "11910"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "David Kutos"
+      person_id: "21941"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "John-Paul Szczepanski"
+      person_id: "pbp-johnpaulszczepanski"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Alan Rowand"
+      person_id: "pbp-alanrowand"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "stage manager"
       name: "Dianne Trulock"
@@ -150,6 +247,18 @@ people:
     - role: "assistant stage manager"
       name: "Hare"
       person_id: "112063"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Stage Manager"
+      name: "Dianne Trulock"
+      person_id: "23429"
+    - role: "Assistant Stage Manager"
+      name: "Wm. Hare"
+      person_id: "pbp-wmhare"
+    - role: "Assistant Stage Manager"
+      name: "Bob E Gasper"
+      person_id: "11978"
   orchestra: []
   replacements: []
 box_office:
@@ -231,11 +340,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -256,19 +362,20 @@ sources:
 
 # Sex and Longing
 
-*Original play · opened 10 October 1996 at the Cort Theatre (Broadway), New York*
+*Original play · opened 10 October 1996 at the Cort Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1996-10-10 |
-| Previewed from | — |
+| Previewed from | 1996-09-12 |
+| Previews | 30 |
 | Closed | 1996-11-17 |
 | Performances | 46 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -282,6 +389,7 @@ No pre-Broadway engagement recorded.
 | Bridget McCrea | Cynthia Darlow |
 | Bridget McCrea | Dana Ivey |
 | Jack | Eric Thal |
+| Jack; Policeman; Special Witness | Eric Thal |
 | Justin | Jay Goede |
 | Lulu | Sigourney Weaver |
 | Lulu | Felicity LaFortune |
@@ -294,7 +402,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bridget McCrea | Cynthia Darlow | Understudy/Swing |
+| Jack; Justin; Policeman; Special Witness | Bill Dawes | Understudy/Swing |
+| Lulu | Felicity LaFortune | Understudy/Swing |
+| Reverend Davidson; Senator Harry McCrea | Michael Arkin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -304,6 +421,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Sari Ketter |
+| Director | Garland Wright |
+| Fight Director | David S Leong |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | director | Garland Wright |
 | lct casting director | Daniel Swee |
 | lct director of development | Hattie K Jutagir |
@@ -313,6 +437,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | John-Paul Szczepanski |
+| Assistant Sound Design | Alan Rowand |
+| Associate Scenic Design | David Kutos |
+| Costume Design | Susan Hilferty |
+| Lighting Design | Brian MacDevitt |
+| Projections | Bo G Eriksson |
+| Scenic Design | John Arnone |
+| Sound Design | John Gromada |
 | costume designer | Susan Hilferty |
 | lighting designer | Brian MacDevitt |
 | scenic designer | John Arnone |
@@ -322,6 +454,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Assistant General Manager | Andrew Flatt |
+| Associate Company Manager | Maia Yee |
+| Company Manager | Rheba Flegelman |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | company manager | Rheba Flegelman |
 | general press representative | Philip+Rinaldi+Publicity |
@@ -332,6 +472,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bob E Gasper, Wm. Hare |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Dianne Trulock |
 | assistant stage manager | Hare |
 | lct production manager | Jeff Hamlin |
 | stage manager | Dianne Trulock |
@@ -344,6 +487,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Dramaturg | Anne Cattaneo |
+| Photographer | Joan Marcus |
+| Special Effects | Gregory Meeh |
+| Vocal / Dialect Coach | Elizabeth Smith |
+| Writer | Christopher Durang |
 | lct dramaturg | Anne Cattaneo |
 | playwright | Christopher Durang |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -379,15 +527,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

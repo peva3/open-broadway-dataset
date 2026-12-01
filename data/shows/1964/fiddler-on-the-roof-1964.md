@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-09-17"
   opening: "1964-09-22"
   closing: "1972-07-02"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1964-09-22"
       end: "1972-07-02"
@@ -353,7 +353,918 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Luther Adler"
+      person_id: "70244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Lipson"
+      person_id: "87787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jan Peerce"
+      person_id: "pbp-janpeerce"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harry Goz"
+      person_id: "44000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jerry Jarrett"
+      person_id: "54951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Herschel Bernardi"
+      person_id: "46890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dolores Wilson"
+      person_id: "23842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rae Allen"
+      person_id: "90908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Martha Schlamme"
+      person_id: "75157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maria Karnilova"
+      person_id: "73099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laura Stuart"
+      person_id: "65023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peg Murray"
+      person_id: "88454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mimi Randolph"
+      person_id: "pbp-mimirandolph"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Helen Verbit"
+      person_id: "45668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Florence Stanley"
+      person_id: "34264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ruth Jaroslow"
+      person_id: "97237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gordon Gray"
+      person_id: "pbp-gordongray"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Zaslow"
+      person_id: "79310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Morse"
+      person_id: "92994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leonard Frey"
+      person_id: "66374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joe Masiell"
+      person_id: "56411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peggy Longo"
+      person_id: "pbp-peggylongo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kelly Wood"
+      person_id: "63114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tanya Everett"
+      person_id: "103060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Boris Aplon"
+      person_id: "12474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Marin"
+      person_id: "87811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Judith Smiley"
+      person_id: "pbp-judithsmiley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mimi Turque"
+      person_id: "80197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rosalind Harris"
+      person_id: "pbp-rosalindharris"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Felice Camargo"
+      person_id: "pbp-felicecamargo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ann Marisse"
+      person_id: "5351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bette Midler"
+      person_id: "10420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joanna Merlin"
+      person_id: "56093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hodel; Hodel"
+      performer: "Julia Migenes"
+      person_id: "60999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Hufford"
+      person_id: "102110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adrienne Barbeau"
+      person_id: "1209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Royce Lenelle"
+      person_id: "96676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Marklin"
+      person_id: "pbp-petermarklin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John C Attle"
+      person_id: "57011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Garfield"
+      person_id: "21758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Don Lawrence"
+      person_id: "24020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Don Atkinson"
+      person_id: "23904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Louis W Waldon"
+      person_id: "69303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John-Michael Savaige"
+      person_id: "pbp-johnmichaelsavaige"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Petro"
+      person_id: "79063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clarence Hoffman"
+      person_id: "18622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joseph Sullivan"
+      person_id: "60047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bill Bugh"
+      person_id: "pbp-billbugh"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frank Coppola"
+      person_id: "35328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Lober"
+      person_id: "22000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barry Ball"
+      person_id: "pbp-barryball"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kip Andrews"
+      person_id: "63893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shloime"
+      performer: "John C Attle"
+      person_id: "57011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dan Tylor"
+      person_id: "20760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandma Tzeitel"
+      performer: "Sue Babel"
+      person_id: "101906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jan Myers"
+      person_id: "pbp-janmyers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Faye Menken"
+      person_id: "pbp-fayemenken"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anna Perez"
+      person_id: "pbp-annaperez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yitzuk"
+      performer: "Sammy Bayes"
+      person_id: "98269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Glen McClaskey"
+      person_id: "40929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pat Matera"
+      person_id: "86827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marc Scott"
+      person_id: "72056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Ross"
+      person_id: "64789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sasha"
+      performer: "Robert Aberdeen"
+      person_id: "pbp-robertaberdeen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Aberdeen"
+      person_id: "pbp-robertaberdeen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Fred Weiss"
+      person_id: "pbp-fredweiss"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Samuel D. Ratcliffe"
+      person_id: "pbp-samueldratcliffe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wallace Munro"
+      person_id: "108844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duvidel; Grandma Tzeitel"
+      performer: "Duane Bodin"
+      person_id: "25856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Gillespie"
+      person_id: "9190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sammy Bayes"
+      person_id: "98269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ken Leroy"
+      person_id: "63185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Robert D Currie"
+      person_id: "93951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Reuben Schafer"
+      person_id: "92293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Masters"
+      person_id: "22045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maralyn Nell"
+      person_id: "pbp-maralynnell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James McDonald"
+      person_id: "51890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stanley Soble"
+      person_id: "100963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Label"
+      performer: "Tony Gardell"
+      person_id: "105890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tony Gardell"
+      person_id: "105890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Victor Pieran"
+      person_id: "pbp-victorpieran"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yankel"
+      performer: "Ross Gifford"
+      person_id: "96394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dan Jasin"
+      person_id: "20673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carlos Gorbea"
+      person_id: "14511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yakov"
+      performer: "Thom Koutsoukos"
+      person_id: "104310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ed Linderman"
+      person_id: "26592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Allan Gruet"
+      person_id: "3672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Baruch Lumet"
+      person_id: "8648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edward Edwards"
+      person_id: "27840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mitchell Jason"
+      person_id: "81198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maurice Brenner"
+      person_id: "77106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Naomi Riseman"
+      person_id: "83685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charlet Oberley"
+      person_id: "pbp-charletoberley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jill Harmon"
+      person_id: "pbp-jillharmon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Judith Doren"
+      person_id: "60684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carolyn Mignini"
+      person_id: "15048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rivka"
+      performer: "Irene Paris"
+      person_id: "48525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ann C Davies"
+      person_id: "5210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ann Tell"
+      person_id: "5443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leslie Silvia"
+      person_id: "pbp-lesliesilvia"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Renee Tetro"
+      person_id: "pbp-reneetetro"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pamela Greene"
+      person_id: "pbp-pamelagreene"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maureen Polye"
+      person_id: "pbp-maureenpolye"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pia Zadora"
+      person_id: "90136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles Rule"
+      person_id: "16922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roger Brown"
+      person_id: "pbp-rogerbrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Del Franklin"
+      person_id: "pbp-delfranklin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sol Frieder"
+      person_id: "100466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marta Heflin"
+      person_id: "75025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harriet Slaughter"
+      person_id: "43594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Zvee Scooler"
+      person_id: "112651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Fyvush Finkel"
+      person_id: "37251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Phyllis Wallach"
+      person_id: "90117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yussel"
+      performer: "Mitch Thomas"
+      person_id: "81175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mel Auston"
+      person_id: "77999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ken Henley"
+      person_id: "63163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Allan Byrns"
+      person_id: "3653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shandel"
+      performer: "Helen Verbit"
+      person_id: "45668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elaine Kussack"
+      person_id: "28895"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Nachum"
+      performer: "John C Attle"
+      person_id: "57011"
+      covers: null
+      start: null
+      end: null
+    - character: "Bielke; Shprintze"
+      performer: "Sue Babel"
+      person_id: "101906"
+      covers: null
+      start: null
+      end: null
+    - character: "The Fiddler"
+      performer: "Sammy Bayes"
+      person_id: "98269"
+      covers: null
+      start: null
+      end: null
+    - character: "Fyedka"
+      performer: "Robert Aberdeen"
+      person_id: "pbp-robertaberdeen"
+      covers: null
+      start: null
+      end: null
+    - character: "Avram; Rabbi"
+      performer: "Maurice Edwards"
+      person_id: "77135"
+      covers: null
+      start: null
+      end: null
+    - character: "Motel; Perchik"
+      performer: "Leonard Frey"
+      person_id: "66374"
+      covers: null
+      start: null
+      end: null
+    - character: "Mendel"
+      performer: "Danny Kasin"
+      person_id: "21181"
+      covers: null
+      start: null
+      end: null
+    - character: "Hodel"
+      performer: "Sandra Kazan"
+      person_id: "98487"
+      covers: null
+      start: null
+      end: null
+    - character: "Mordcha"
+      performer: "Thom Koutsoukos"
+      person_id: "104310"
+      covers: null
+      start: null
+      end: null
+    - character: "Chava"
+      performer: "Sharon Lerit"
+      person_id: "99533"
+      covers: null
+      start: null
+      end: null
+    - character: "Lazar Wolf; Tevye"
+      performer: "Paul Lipson"
+      person_id: "87787"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandma Tzeitel"
+      performer: "Sylvia Mann"
+      person_id: "102687"
+      covers: null
+      start: null
+      end: null
+    - character: "Fruma-Sarah; Tzeitel"
+      performer: "Irene Paris"
+      person_id: "48525"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -373,6 +1284,22 @@ people:
       role: "lyricist"
       name: "Sheldon Harnick"
       person_id: "99680"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Greene"
+      person_id: "80080"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charles Jaffe"
+      person_id: "16530"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Milton Greene"
+      person_id: "80080"
     - department: "direction"
       role: "director/choreographer"
       name: "Jerome Robbins"
@@ -385,6 +1312,14 @@ people:
       role: "assistant to the choreographer"
       name: "Tom Abbott"
       person_id: "105270"
+    - department: "direction"
+      role: "Director"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -401,8 +1336,27 @@ people:
       role: "costume designer"
       name: "Patricia Zipprodt"
       person_id: "87134"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Hair Design"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
   producers:
     - role: "producer"
+      name: "Harold Prince"
+      person_id: "43400"
+    - role: "Producer"
       name: "Harold Prince"
       person_id: "43400"
   crew:
@@ -415,8 +1369,187 @@ people:
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "Production Stage Manager"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Stage Manager"
+      name: "James Bronson"
+      person_id: "51256"
+    - role: "Stage Manager"
+      name: "Jay B Jacobson"
+      person_id: "53237"
+    - role: "Stage Manager"
+      name: "Paul Waigner"
+      person_id: "88071"
+    - role: "Assistant Stage Manager"
+      name: "Robert D Currie"
+      person_id: "93951"
+    - role: "Assistant Stage Manager"
+      name: "David Wolf"
+      person_id: "22431"
+    - role: "Assistant Stage Manager"
+      name: "Steve Bohm"
+      person_id: "101485"
+    - role: "Stage Manager"
+      name: "Edmund Baylies"
+      person_id: "27278"
+    - role: "Assistant Stage Manager"
+      name: "Edward Preston"
+      person_id: "28222"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "John C Attle"
+      person_id: "57011"
+      character: "Avram; Motel"
+    - role: "Replacement Performer"
+      name: "David Masters"
+      person_id: "22045"
+      character: "Avram; Rabbi"
+    - role: "Replacement Performer"
+      name: "Reuben Schafer"
+      person_id: "92293"
+      character: "Avram; Rabbi"
+    - role: "Replacement Performer"
+      name: "Phyllis Wallach"
+      person_id: "90117"
+      character: "Bielke; Shprintze"
+    - role: "Replacement Performer"
+      name: "Faye McDonald"
+      person_id: "pbp-fayemcdonald"
+      character: "Bielke; Shprintze"
+    - role: "Replacement Performer"
+      name: "Faye Menken"
+      person_id: "pbp-fayemenken"
+      character: "Bielke; Shprintze"
+    - role: "Replacement Performer"
+      name: "Felice Camargo"
+      person_id: "pbp-felicecamargo"
+      character: "Chava"
+    - role: "Replacement Performer"
+      name: "Jennie Blackton"
+      person_id: "pbp-jennieblackton"
+      character: "Chava"
+    - role: "Replacement Performer"
+      name: "Jill Harmon"
+      person_id: "pbp-jillharmon"
+      character: "Chava"
+    - role: "Replacement Performer"
+      name: "Ross Gifford"
+      person_id: "96394"
+      character: "Constable"
+    - role: "Replacement Performer"
+      name: "Bette Midler"
+      person_id: "10420"
+      character: "Fruma-Sarah; Tzeitel"
+    - role: "Replacement Performer"
+      name: "Ann C Davies"
+      person_id: "5210"
+      character: "Fruma-Sarah; Tzeitel"
+    - role: "Replacement Performer"
+      name: "Gretchen Evans"
+      person_id: "pbp-gretchenevans"
+      character: "Fruma-Sarah; Tzeitel"
+    - role: "Replacement Performer"
+      name: "Bill Bugh"
+      person_id: "pbp-billbugh"
+      character: "Fyedka"
+    - role: "Replacement Performer"
+      name: "Fred Weiss"
+      person_id: "pbp-fredweiss"
+      character: "Fyedka"
+    - role: "Replacement Performer"
+      name: "Helen Verbit"
+      person_id: "45668"
+      character: "Golde; Yente"
+    - role: "Replacement Performer"
+      name: "Laura Stuart"
+      person_id: "65023"
+      character: "Golde; Yente"
+    - role: "Replacement Performer"
+      name: "Lee Arthur"
+      person_id: "65552"
+      character: "Grandma Tzeitel"
+    - role: "Replacement Performer"
+      name: "Tanny McDonald"
+      person_id: "103053"
+      character: "Hodel"
+    - role: "Replacement Performer"
+      name: "Christine Jacobs"
+      person_id: "pbp-christinejacobs"
+      character: "Hodel"
+    - role: "Replacement Performer"
+      name: "Victoria Wyndham"
+      person_id: "pbp-victoriawyndham"
+      character: "Hodel"
+    - role: "Replacement Performer"
+      name: "Harry Goz"
+      person_id: "44000"
+      character: "Lazar Wolf; Tevye"
+    - role: "Replacement Performer"
+      name: "Jerry Jarrett"
+      person_id: "54951"
+      character: "Lazar Wolf; Tevye"
+    - role: "Replacement Performer"
+      name: "Dan Jasin"
+      person_id: "20673"
+      character: "Mendel"
+    - role: "Replacement Performer"
+      name: "Glen McClaskey"
+      person_id: "40929"
+      character: "Mendel"
+    - role: "Replacement Performer"
+      name: "Peter DeNicola"
+      person_id: "89106"
+      character: "Mendel"
+    - role: "Replacement Performer"
+      name: "Tony Gardell"
+      person_id: "105890"
+      character: "Mordcha"
+    - role: "Replacement Performer"
+      name: "James McDonald"
+      person_id: "51890"
+      character: "Motel"
+    - role: "Replacement Performer"
+      name: "Dan Tylor"
+      person_id: "20760"
+      character: "Nachum"
+    - role: "Replacement Performer"
+      name: "Thom Koutsoukos"
+      person_id: "104310"
+      character: "Perchik"
+    - role: "Replacement Performer"
+      name: "Ed Linderman"
+      person_id: "26592"
+      character: "Perchik"
+    - role: "Replacement Performer"
+      name: "John Bartholomew"
+      person_id: "pbp-johnbartholomew"
+      character: "Perchik"
+    - role: "Replacement Performer"
+      name: "Charlet Oberley"
+      person_id: "pbp-charletoberley"
+      character: "Shandel"
+    - role: "Replacement Performer"
+      name: "David Lober"
+      person_id: "22000"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Carlos Gorbea"
+      person_id: "14511"
+      character: "The Fiddler"
+    - role: "Replacement Performer"
+      name: "Larry Ross"
+      person_id: "64789"
+      character: "The Fiddler"
+    - role: "Replacement Performer"
+      name: "Pat Matera"
+      person_id: "86827"
+      character: "The Fiddler"
+    - role: "Replacement Performer"
+      name: "Roger Briant"
+      person_id: "95358"
+      character: "The Fiddler"
 box_office:
   source: null
   first_week: null
@@ -598,11 +1731,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -627,7 +1758,7 @@ sources:
 
 # Fiddler on the Roof
 
-*Original musical · opened 22 September 1964 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 22 September 1964 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -639,12 +1770,13 @@ The original Broadway production of the show, which opened in 1964, was the firs
 | Field | Value |
 | --- | --- |
 | Opened | 1964-09-22 |
-| Previewed from | — |
+| Previewed from | 1964-09-17 |
+| Previews | unknown |
 | Closed | 1972-07-02 |
 | Performances | 3,242 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -663,11 +1795,15 @@ No pre-Broadway engagement recorded.
 | Chava | Tanya Everett |
 | Constable | Joseph Sullivan |
 | Duvidel | Duane Bodin |
+| Duvidel; Grandma Tzeitel | Duane Bodin |
 | Fruma-Sarah | Carol Sawyer |
 | Fyedka | Joe Ponazecki |
 | Golde | Maria Karnilova |
+| Grandma Tzeitel | Sue Babel |
 | Hershel | Louis Genevrino |
 | Hodel | Julia Migenes |
+| Hodel; Hodel | Julia Migenes |
+| Label | Tony Gardell |
 | Lazar Wolf | Michael Granger |
 | Mendel | Danny Kasin |
 | Mendel | Leonard Frey |
@@ -678,13 +1814,123 @@ No pre-Broadway engagement recorded.
 | Nachum | Maurice Edwards |
 | Perchik | Bert Convy |
 | Rabbi | Gluck Sandor |
+| Rivka | Irene Paris |
+| Sasha | Robert Aberdeen |
 | Schmeril | Dan Jasin |
+| Shandel | Helen Verbit |
+| Shloime | John C Attle |
 | Shprintze | Marilyn Rogers |
 | Sima | Peff Modelski |
 | Surcha | Sarah Felcher |
 | Tevye | Zero Mostel |
 | The Fiddler | Gino Conforti |
 | Tzeitel | Joanna Merlin |
+| Unnamed role | Sol Frieder |
+| Unnamed role | Stanley Soble |
+| Unnamed role | Susan Hufford |
+| Unnamed role | Tanya Everett |
+| Unnamed role | Bette Midler |
+| Unnamed role | Tony Gardell |
+| Unnamed role | Wallace Munro |
+| Unnamed role | Zvee Scooler |
+| Unnamed role | Adrienne Barbeau |
+| Unnamed role | Boris Aplon |
+| Unnamed role | Carlos Gorbea |
+| Unnamed role | Carolyn Mignini |
+| Unnamed role | Charles Rule |
+| Unnamed role | Clarence Hoffman |
+| Unnamed role | Dan Jasin |
+| Unnamed role | Dan Tylor |
+| Unnamed role | David Garfield |
+| Unnamed role | David Lober |
+| Unnamed role | David Masters |
+| Unnamed role | Dolores Wilson |
+| Unnamed role | Don Atkinson |
+| Unnamed role | Don Lawrence |
+| Unnamed role | Ed Linderman |
+| Unnamed role | Edward Edwards |
+| Unnamed role | Elaine Kussack |
+| Unnamed role | Florence Stanley |
+| Unnamed role | Frank Coppola |
+| Unnamed role | Allan Byrns |
+| Unnamed role | Allan Gruet |
+| Unnamed role | Fyvush Finkel |
+| Unnamed role | Glen McClaskey |
+| Unnamed role | Harriet Slaughter |
+| Unnamed role | Harry Goz |
+| Unnamed role | Helen Verbit |
+| Unnamed role | Herschel Bernardi |
+| Unnamed role | James McDonald |
+| Unnamed role | Ann C Davies |
+| Unnamed role | Ann Marisse |
+| Unnamed role | Ann Tell |
+| Unnamed role | Jerry Jarrett |
+| Unnamed role | Joanna Merlin |
+| Unnamed role | Joe Masiell |
+| Unnamed role | John C Attle |
+| Unnamed role | Joseph Sullivan |
+| Unnamed role | Judith Doren |
+| Unnamed role | Kelly Wood |
+| Unnamed role | Ken Henley |
+| Unnamed role | Ken Leroy |
+| Unnamed role | Kip Andrews |
+| Unnamed role | Larry Ross |
+| Unnamed role | Laura Stuart |
+| Unnamed role | Leonard Frey |
+| Unnamed role | Louis W Waldon |
+| Unnamed role | Luther Adler |
+| Unnamed role | Marc Scott |
+| Unnamed role | Maria Karnilova |
+| Unnamed role | Marta Heflin |
+| Unnamed role | Martha Schlamme |
+| Unnamed role | Maurice Brenner |
+| Unnamed role | Mel Auston |
+| Unnamed role | Michael Petro |
+| Unnamed role | Michael Zaslow |
+| Unnamed role | Mimi Turque |
+| Unnamed role | Mitchell Jason |
+| Unnamed role | Naomi Riseman |
+| Unnamed role | Baruch Lumet |
+| Unnamed role | Pat Matera |
+| Unnamed role | Paul Lipson |
+| Unnamed role | Paul Marin |
+| Unnamed role | Peg Murray |
+| Unnamed role | Phyllis Wallach |
+| Unnamed role | Pia Zadora |
+| Unnamed role | Rae Allen |
+| Unnamed role | Ben Gillespie |
+| Unnamed role | Reuben Schafer |
+| Unnamed role | Richard Morse |
+| Unnamed role | Royce Lenelle |
+| Unnamed role | Ruth Jaroslow |
+| Unnamed role | Sammy Bayes |
+| Unnamed role | Anna Perez |
+| Unnamed role | Barry Ball |
+| Unnamed role | Bill Bugh |
+| Unnamed role | Charlet Oberley |
+| Unnamed role | Del Franklin |
+| Unnamed role | Faye Menken |
+| Unnamed role | Felice Camargo |
+| Unnamed role | Fred Weiss |
+| Unnamed role | Gordon Gray |
+| Unnamed role | Jan Myers |
+| Unnamed role | Jan Peerce |
+| Unnamed role | Jill Harmon |
+| Unnamed role | John-Michael Savaige |
+| Unnamed role | Judith Smiley |
+| Unnamed role | Leslie Silvia |
+| Unnamed role | Maralyn Nell |
+| Unnamed role | Maureen Polye |
+| Unnamed role | Mimi Randolph |
+| Unnamed role | Pamela Greene |
+| Unnamed role | Peggy Longo |
+| Unnamed role | Peter Marklin |
+| Unnamed role | Renee Tetro |
+| Unnamed role | Robert Aberdeen |
+| Unnamed role | Roger Brown |
+| Unnamed role | Rosalind Harris |
+| Unnamed role | Samuel D. Ratcliffe |
+| Unnamed role | Victor Pieran |
 | Villager | Sue Babel |
 | Villager | Thom Koutsoukos |
 | Villager | Tony Gardell |
@@ -694,24 +1940,89 @@ No pre-Broadway engagement recorded.
 | Villager | Mitch Thomas |
 | Villager | Robert Berdeen |
 | Villager | Robert Currie |
+| Villager | Robert D Currie |
 | Villager | Ross Gifford |
 | Villager | Sammy Bayes |
 | Villager | Sandra Kazan |
 | Villager | Sharon Lerit |
 | Vladimir | Tom Abbott |
+| Yakov | Thom Koutsoukos |
+| Yankel | Ross Gifford |
 | Yente | Bea Arthur |
 | Yente | Beatrice Arthur |
+| Yitzuk | Sammy Bayes |
+| Yussel | Mitch Thomas |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Avram; Rabbi | Maurice Edwards | Understudy/Swing |
+| Bielke; Shprintze | Sue Babel | Understudy/Swing |
+| Chava | Sharon Lerit | Understudy/Swing |
+| Fruma-Sarah; Tzeitel | Irene Paris | Understudy/Swing |
+| Fyedka | Robert Aberdeen | Understudy/Swing |
+| Grandma Tzeitel | Sylvia Mann | Understudy/Swing |
+| Hodel | Sandra Kazan | Understudy/Swing |
+| Lazar Wolf; Tevye | Paul Lipson | Understudy/Swing |
+| Mendel | Danny Kasin | Understudy/Swing |
+| Mordcha | Thom Koutsoukos | Understudy/Swing |
+| Motel; Perchik | Leonard Frey | Understudy/Swing |
+| Nachum | John C Attle | Understudy/Swing |
+| The Fiddler | Sammy Bayes | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Avram; Motel | John C Attle | Replacement Performer |
+| Avram; Rabbi | David Masters | Replacement Performer |
+| Avram; Rabbi | Reuben Schafer | Replacement Performer |
+| Bielke; Shprintze | Phyllis Wallach | Replacement Performer |
+| Bielke; Shprintze | Faye McDonald | Replacement Performer |
+| Bielke; Shprintze | Faye Menken | Replacement Performer |
+| Chava | Felice Camargo | Replacement Performer |
+| Chava | Jennie Blackton | Replacement Performer |
+| Chava | Jill Harmon | Replacement Performer |
+| Constable | Ross Gifford | Replacement Performer |
+| Fruma-Sarah; Tzeitel | Bette Midler | Replacement Performer |
+| Fruma-Sarah; Tzeitel | Ann C Davies | Replacement Performer |
+| Fruma-Sarah; Tzeitel | Gretchen Evans | Replacement Performer |
+| Fyedka | Bill Bugh | Replacement Performer |
+| Fyedka | Fred Weiss | Replacement Performer |
+| Golde; Yente | Helen Verbit | Replacement Performer |
+| Golde; Yente | Laura Stuart | Replacement Performer |
+| Grandma Tzeitel | Lee Arthur | Replacement Performer |
+| Hodel | Tanny McDonald | Replacement Performer |
+| Hodel | Christine Jacobs | Replacement Performer |
+| Hodel | Victoria Wyndham | Replacement Performer |
+| Lazar Wolf; Tevye | Harry Goz | Replacement Performer |
+| Lazar Wolf; Tevye | Jerry Jarrett | Replacement Performer |
+| Mendel | Dan Jasin | Replacement Performer |
+| Mendel | Glen McClaskey | Replacement Performer |
+| Mendel | Peter DeNicola | Replacement Performer |
+| Mordcha | Tony Gardell | Replacement Performer |
+| Motel | James McDonald | Replacement Performer |
+| Nachum | Dan Tylor | Replacement Performer |
+| Perchik | Thom Koutsoukos | Replacement Performer |
+| Perchik | Ed Linderman | Replacement Performer |
+| Perchik | John Bartholomew | Replacement Performer |
+| Shandel | Charlet Oberley | Replacement Performer |
+| Swing | David Lober | Replacement Performer |
+| The Fiddler | Carlos Gorbea | Replacement Performer |
+| The Fiddler | Larry Ross | Replacement Performer |
+| The Fiddler | Pat Matera | Replacement Performer |
+| The Fiddler | Roger Briant | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Don Walker |
+| Musical Director | Charles Jaffe, Milton Greene |
+| Vocal Arrangements | Milton Greene |
 | composer | Jerry Bock |
 | dance music arranger | Betty Walberg |
 | lyricist | Sheldon Harnick |
@@ -721,6 +2032,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jerome Robbins |
+| Director | Jerome Robbins |
 | assistant to the choreographer | Tom Abbott |
 | assistant to the director | Richard Altman |
 | director/choreographer | Jerome Robbins |
@@ -729,6 +2042,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | D Rusty Bonaccorso |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Boris Aronson |
 | costume designer | Patricia Zipprodt |
 | hair designer | D Rusty Bonaccorso |
 | lighting designer | Jean Rosenthal |
@@ -738,6 +2055,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Jack Leigh, Joanna Merlin, Shirley Rich |
+| Company Manager | Clarence Jacobson, Warren O'Hara |
+| General Manager | Carl Fisher |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | Harold Prince |
 | advertising | Ingram Ash |
 | casting | Shirley Rich |
 | company manager | Warren O'Hara |
@@ -749,6 +2072,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Wolf, Edward Preston, Robert D Currie, Steve Bohm |
+| Production Stage Manager | Ruth Mitchell |
+| Stage Manager | Edmund Baylies, James Bronson, Jay B Jacobson, Paul Waigner |
 | assistant stage manager | David Wolf |
 | production stage manager | Ruth Mitchell |
 | stage manager | Paul Waigner |
@@ -761,6 +2087,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on stories by | Sholom Aleichem |
+| Book | Joseph Stein |
+| Copyist Supervisor | Mathilde Pincus |
+| Dance Arrangements | Betty Walberg |
+| Dance Captain | Kip Andrews, Sammy Bayes, Steve Bohm |
+| Lyrics | Sheldon Harnick |
+| Music | Jerry Bock |
 | assistant to miss zipprodt | Albert Wolsky |
 | assistant to mr. aronson | Lisa Jalowetz |
 | assistant to mr. prince | Annette Brafman Meyers |
@@ -806,14 +2139,13 @@ In bed with Golde, Tevye pretends to be waking from a nightmare. Golde offers to
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

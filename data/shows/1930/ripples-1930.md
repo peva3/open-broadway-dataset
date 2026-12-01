@@ -597,6 +597,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Millicent"
+      performer: "Peggy Bancroft"
+      person_id: "88482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joe Carroll"
+      person_id: "56268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lollipop"
+      performer: "Colonel Casper"
+      person_id: "pbp-colonelcasper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Prince Ludwig"
+      person_id: "pbp-princeludwig"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Little Billie Sheer"
+      performer: "Paul Paulus"
+      person_id: "87900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rip"
+      performer: "Fred Stone"
+      person_id: "82707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Grace Van Noy"
+      person_id: "pbp-marygracevannoy"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -621,6 +670,18 @@ people:
       role: "director (staging)"
       name: "William Anthony McGuire"
       person_id: "110182"
+    - department: "direction"
+      role: "Staging"
+      name: "William Anthony McGuire"
+      person_id: "110182"
+    - department: "direction"
+      role: "Choreographer"
+      name: "William Holbrook"
+      person_id: "110863"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Mary Read"
+      person_id: "76199"
     - department: "design"
       role: "costume designer"
       name: "James Reynolds"
@@ -629,8 +690,23 @@ people:
       role: "scenic designer"
       name: "Joseph Urban"
       person_id: "60074"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Reynolds"
+      person_id: "52087"
   producers:
     - role: "producer"
+      name: "Charles Dillingham"
+      person_id: "16177"
+    - role: "Producer"
       name: "Charles Dillingham"
       person_id: "16177"
   crew: []
@@ -709,6 +785,7 @@ The plot concerns Rip (Fred Stone), who is the great-great-grandson of the origi
 | --- | --- |
 | Opened | 1930-02-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-03-29 |
 | Performances | 55 |
 | Intermissions | 0 |
@@ -757,6 +834,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ann East |
 | Ensemble | Ann Horace |
 | Ensemble | Jean Wayne |
+| Ensemble | Joe Carroll |
 | Ensemble | "ii" Joe Carroll |
 | Ensemble | Anna May Dennehy |
 | Ensemble | Kathleen Gue |
@@ -786,11 +864,16 @@ No pre-Broadway engagement recorded.
 | Ensemble | Roslyn Smith |
 | Ensemble | Ruth Farrar |
 | Ensemble | Sally Anderson |
+| Ensemble | Mary Grace Van Noy |
+| Ensemble | Prince Ludwig |
+| Ensemble; Little Billie Sheer | Paul Paulus |
+| Ensemble; Millicent | Peggy Bancroft |
 | Herman Dutcher | Arthur Cunningham |
 | Honus | William Kerschell |
 | Jane Martin | Kathryn Hereford |
 | John Pillsbury | Andrew Tombes |
 | Lollipop | Casper |
+| Lollipop | Colonel Casper |
 | Malcolm Fairman | Edward Allen |
 | Mary Willoughby | Paula Stone |
 | Millicent | Peggy Bancroft |
@@ -798,6 +881,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Sterling | Pearl Hight |
 | Mrs. Willoughby | Fred Stone |
 | Richard Willoughby | Charles Collins |
+| Rip | Fred Stone |
 | Rip | Fred Stone |
 | Ripples | Dorothy Stone |
 | Sergeant Banner | Charles Mast |
@@ -812,6 +896,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -824,6 +912,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Mary Read, William Holbrook |
+| Staging | William Anthony McGuire |
 | choreographer | Mary Read |
 | director (staging) | William Anthony McGuire |
 
@@ -831,6 +921,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire, James Reynolds |
+| Scenic Design | Joseph Urban |
 | costume designer | James Reynolds |
 | scenic designer | Joseph Urban |
 
@@ -838,6 +930,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Dillingham |
 | producer | Charles Dillingham |
 
 ## Stage Crew
@@ -852,6 +945,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | William Anthony McGuire |
+| Lyrics | Graham John, Irving Caesar |
+| Music | Albert Sirmay, Oscar Levant |
 | bookwriter | William Anthony McGuire |
 
 ## Box Office

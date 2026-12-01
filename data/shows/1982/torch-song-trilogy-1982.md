@@ -107,7 +107,91 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jonathan Hadary"
+      person_id: "59144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard DeFabees"
+      person_id: "92652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Garrison"
+      person_id: "21761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Sevra"
+      person_id: "94794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Raymond Baker"
+      person_id: "91665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Ratray"
+      person_id: "89393"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Arnold Beckoff"
+      performer: "Richard DeFabees"
+      person_id: "92652"
+      covers: null
+      start: null
+      end: null
+    - character: "Ed"
+      performer: "Peter Ratray"
+      person_id: "89393"
+      covers: null
+      start: null
+      end: null
+    - character: "Laurel"
+      performer: "Susan Edwards"
+      person_id: "102078"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Beckoff"
+      performer: "Sylvia Kauders"
+      person_id: "102669"
+      covers: null
+      start: null
+      end: null
+    - character: "Alan; David"
+      performer: "Christopher Stryker"
+      person_id: "18157"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Blues"
+      performer: "Diane Tarleton"
+      person_id: "23411"
+      covers: null
+      start: null
+      end: null
+    - character: "Keyboard understudy"
+      performer: "Scott Oakley"
+      person_id: "99033"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -119,6 +203,14 @@ people:
       role: "music arranger"
       name: "Ned Levy"
       person_id: "84049"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ned Levy"
+      person_id: "84049"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Ada Janik"
+      person_id: "690"
     - department: "direction"
       role: "assistant director"
       name: "Judy Thomas"
@@ -127,6 +219,14 @@ people:
       role: "director"
       name: "Peter Pope"
       person_id: "89382"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Pope"
+      person_id: "89382"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Judy Thomas"
+      person_id: "60817"
     - department: "design"
       role: "hair designer"
       name: "Andre Tavernise"
@@ -143,6 +243,22 @@ people:
       role: "lighting designer"
       name: "Scott Pinkney"
       person_id: "99038"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mardi Philips"
+      person_id: "72249"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Scott Pinkney"
+      person_id: "99038"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Design"
+      name: "Andre Tavernise"
+      person_id: "4557"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -153,6 +269,24 @@ people:
     - role: "producer"
       name: "Kenneth Waissman"
       person_id: "63471"
+    - role: "Producer"
+      name: "Kenneth Waissman"
+      person_id: "63471"
+    - role: "Producer"
+      name: "Martin Markinson"
+      person_id: "pbp-martinmarkinson"
+    - role: "Producer"
+      name: "Lawrence Lane"
+      person_id: "pbp-lawrencelane"
+    - role: "Producer"
+      name: "John Glines"
+      person_id: "pbp-johnglines"
+    - role: "Associate Producer"
+      name: "Howard Perloff"
+      person_id: "47508"
+    - role: "Original Producer"
+      name: "The Glines"
+      person_id: "pbp-theglines"
   crew:
     - role: "assistant stage manager"
       name: "Billie McBride"
@@ -160,8 +294,46 @@ people:
     - role: "production stage manager"
       name: "Herb Vogler"
       person_id: "46505"
+    - role: "Production Stage Manager"
+      name: "Herb Vogler"
+      person_id: "46505"
+    - role: "Assistant Stage Manager"
+      name: "Billie McBride"
+      person_id: "11394"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Craig Sheffer"
+      person_id: "pbp-craigsheffer"
+      character: "Alan"
+    - role: "Replacement Performer"
+      name: "Jeffrey Rogers"
+      person_id: "pbp-jeffreyrogers"
+      character: "Alan; David"
+    - role: "Replacement Performer"
+      name: "Donald Corren"
+      person_id: "24211"
+      character: "Arnold Beckoff"
+    - role: "Replacement Performer"
+      name: "Philip Astor"
+      person_id: "pbp-philipastor"
+      character: "Arnold Beckoff"
+    - role: "Replacement Performer"
+      name: "Matthew Vipond"
+      person_id: "pbp-matthewvipond"
+      character: "David"
+    - role: "Replacement Performer"
+      name: "Chevi Colton"
+      person_id: "17579"
+      character: "Mrs. Beckoff"
+    - role: "Replacement Performer"
+      name: "Barbara Barrie"
+      person_id: "8126"
+      character: "Mrs. Beckoff"
+    - role: "Replacement Performer"
+      name: "Grant Shaud"
+      person_id: "41823"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -221,11 +393,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -263,6 +433,7 @@ Torch Song Trilogy is a collection of three plays by Harvey Fierstein rendered i
 | --- | --- |
 | Opened | 1982-06-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1985-05-19 |
 | Performances | 1,222 |
 | Intermissions | 0 |
@@ -289,17 +460,46 @@ No pre-Broadway engagement recorded.
 | Laurel | Diane Tarleton |
 | Mrs. Beckoff | Sylvia Kauders |
 | Mrs. Beckoff | Estelle Getty |
+| Unnamed role | David Garrison |
+| Unnamed role | Jonathan Hadary |
+| Unnamed role | Peter Ratray |
+| Unnamed role | Raymond Baker |
+| Unnamed role | Richard DeFabees |
+| Unnamed role | Robert Sevra |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alan; David | Christopher Stryker | Understudy/Swing |
+| Arnold Beckoff | Richard DeFabees | Understudy/Swing |
+| Ed | Peter Ratray | Understudy/Swing |
+| Keyboard understudy | Scott Oakley | Keyboard understudy |
+| Lady Blues | Diane Tarleton | Understudy/Swing |
+| Laurel | Susan Edwards | Understudy/Swing |
+| Mrs. Beckoff | Sylvia Kauders | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alan | Craig Sheffer | Replacement Performer |
+| Alan; David | Jeffrey Rogers | Replacement Performer |
+| Arnold Beckoff | Donald Corren | Replacement Performer |
+| Arnold Beckoff | Philip Astor | Replacement Performer |
+| David | Matthew Vipond | Replacement Performer |
+| Mrs. Beckoff | Chevi Colton | Replacement Performer |
+| Mrs. Beckoff | Barbara Barrie | Replacement Performer |
+| Performer | Grant Shaud | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Ada Janik |
+| Musical Director | Ned Levy |
 | composer (incidental music) | Ada Janik |
 | music arranger | Ned Levy |
 
@@ -307,6 +507,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Judy Thomas |
+| Director | Peter Pope |
 | assistant director | Judy Thomas |
 | director | Peter Pope |
 
@@ -314,6 +516,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mardi Philips |
+| Hair Design | Andre Tavernise |
+| Lighting Design | Scott Pinkney |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Mardi Philips |
 | hair designer | Andre Tavernise |
 | lighting designer | Scott Pinkney |
@@ -323,6 +529,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Howard Perloff |
+| Casting | Hughes / Moss Casting |
+| General Manager | Edward H Davis, Theatre Now, Inc. |
+| Original Producer | The Glines |
+| Press Representative | Hunt / Pucci Associates |
+| Producer | John Glines, Kenneth Waissman, Lawrence Lane, Martin Markinson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Howard Perloff |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -335,6 +548,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Billie McBride |
+| Production Stage Manager | Herb Vogler |
 | assistant stage manager | Billie McBride |
 | production stage manager | Herb Vogler |
 
@@ -346,6 +561,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Ned Levy |
+| Produced in Association with | Betty Lee Hunt, Donald Tick, Maria Cristina Pucci |
+| Stage Design | Bill Stabile |
+| Technical Supervisor | Jeremiah J Harris |
+| World Premiere in 1978 | La+Mama Experimental+Theatre+Club |
+| Writer | Harvey Fierstein |
 | playwright | Harvey Fierstein |
 | technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | Donald Tick |
@@ -376,14 +597,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

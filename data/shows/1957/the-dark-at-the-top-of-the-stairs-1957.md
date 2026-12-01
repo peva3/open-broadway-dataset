@@ -114,12 +114,41 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sammy Goldenbaum"
+      performer: "Tim Everett"
+      person_id: "104940"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Punky Givens; Sammy Goldenbaum"
+      performer: "Anthony Ray"
+      person_id: "6249"
+      covers: null
+      start: null
+      end: null
+    - character: "Sonny Flood"
+      performer: "Jonathan Shawn"
+      person_id: "59197"
+      covers: null
+      start: null
+      end: null
+    - character: "Flirt Conroy; Reenie Flood"
+      performer: "Tuesday Weld"
+      person_id: "106302"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "direction"
+      role: "Director"
       name: "Elia Kazan"
       person_id: "29305"
     - department: "design"
@@ -134,8 +163,26 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
+    - role: "Producer"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - role: "Producer"
       name: "Arnold Saint Subber"
       person_id: "6740"
   crew:
@@ -151,8 +198,24 @@ people:
     - role: "production manager"
       name: "Selma Tamber"
       person_id: "99254"
+    - role: "Production Stage Manager"
+      name: "Burry Fredrik"
+      person_id: "13535"
+    - role: "Stage Manager"
+      name: "Bernard Pollock"
+      person_id: "9667"
+    - role: "Assistant Stage Manager"
+      name: "Anthony Ray"
+      person_id: "6249"
+    - role: "Production Manager"
+      name: "Selma Tamber"
+      person_id: "99254"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Sandy Dennis"
+      person_id: "98536"
+      character: "Flirt Conroy; Reenie Flood"
 box_office:
   source: null
   first_week: null
@@ -257,11 +320,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -298,6 +359,7 @@ The Dark at the Top of the Stairs is a 1957 play by William Inge about family co
 | --- | --- |
 | Opened | 1957-12-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-01-17 |
 | Performances | 468 |
 | Intermissions | 0 |
@@ -323,6 +385,7 @@ No pre-Broadway engagement recorded.
 | Reenie Flood | Tuesday Weld |
 | Reenie Flood | Judith Robinson |
 | Rubin Flood | Pat Hingle |
+| Sammy Goldenbaum | Tim Everett |
 | Sammy Goldenbaum | Timmy Everett |
 | Sonny Flood | Charles Saari |
 
@@ -330,7 +393,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Flirt Conroy; Reenie Flood | Tuesday Weld | Understudy/Swing |
+| Punky Givens; Sammy Goldenbaum | Anthony Ray | Understudy/Swing |
+| Sonny Flood | Jonathan Shawn | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Flirt Conroy; Reenie Flood | Sandy Dennis | Replacement Performer |
 
 ## Music
 
@@ -340,12 +413,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elia Kazan |
 | director | Elia Kazan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Ben Edwards |
 | costume designer | Lucinda Ballard |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Ben Edwards |
@@ -354,6 +431,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| General Manager | C Edwin Knill |
+| Press Representative | Bernard Simon, David Powers, Harvey B Sabinson, Jay Russell |
+| Producer | Arnold Saint Subber, Elia Kazan |
 | advertising | Ingram Ash |
 | general manager | C Edwin Knill |
 | press representative | Bernard Simon |
@@ -363,6 +444,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Anthony Ray |
+| Production Manager | Selma Tamber |
+| Production Stage Manager | Burry Fredrik |
+| Stage Manager | Bernard Pollock |
 | assistant stage manager | Anthony Ray |
 | production manager | Selma Tamber |
 | production stage manager | Burry Fredrik |
@@ -376,6 +461,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Inge |
 | playwright | William Inge |
 | theatre owner / operator | J J Shubert |
 
@@ -408,13 +494,12 @@ The drama centers on Cora Flood, the wife of traveling salesman Rubin Flood. Aft
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

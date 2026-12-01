@@ -19,15 +19,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Adelphi Theatre"
+      city: "New York"
+      start: "1944-11-07"
+      end: "1944-11-18"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Adelphi Theatre"
-        city: "London"
-        start: "1944-11-07"
-        end: "1944-11-18"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -404,6 +404,10 @@ people:
       role: "director (staging)"
       name: "RH Burnside"
       person_id: "90787"
+    - department: "direction"
+      role: "Staging"
+      name: "RH Burnside"
+      person_id: "90787"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -412,8 +416,22 @@ people:
       role: "scenic designer"
       name: "Studios"
       person_id: "106436"
+    - department: "design"
+      role: "Scenic Design"
+      name: "United Studios"
+      person_id: "pbp-unitedstudios"
+    - department: "design"
+      role: "Costume Design"
+      name: "Veronica"
+      person_id: "pbp-veronica"
   producers:
     - role: "producer"
+      name: "The Shuberts"
+      person_id: "103909"
+    - role: "Producer"
+      name: "RH Burnside"
+      person_id: "90787"
+    - role: "Producer"
       name: "The Shuberts"
       person_id: "103909"
   crew: []
@@ -448,13 +466,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -463,7 +479,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -476,7 +491,7 @@ sources:
 
 # Robin Hood
 
-*Revival musical · opened 07 November 1944 at the Adelphi Theatre, London*
+*Revival musical · opened 07 November 1944 at the Adelphi Theatre, New York*
 
 ## Run
 
@@ -484,20 +499,17 @@ sources:
 | --- | --- |
 | Opened | 1944-11-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-11-18 |
 | Performances | 15 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Adelphi Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Adelphi Theatre | London | 1944-11-07 | 1944-11-18 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -561,6 +573,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -572,12 +588,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | RH Burnside |
 | director (staging) | RH Burnside |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Veronica |
+| Scenic Design | United Studios |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Studios |
 
@@ -585,6 +604,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | RH Burnside, The Shuberts |
 | producer | The Shuberts |
 
 ## Stage Crew
@@ -597,7 +617,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | Reginald De Koven |
+| Music | Reginald De Koven |
+| Writer | Harry B Smith |
 
 ## Box Office
 
@@ -618,7 +642,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -627,9 +650,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -464,6 +464,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rev. Romney; Ensemble in Prologues and Epilogue"
+      performer: "Donald Barrie"
+      person_id: "24172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albert Hazlett; Bill Doyle; Ensemble in Prologues and Epilogue"
+      performer: "James J Coyle"
+      person_id: "51688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria; Ensemble"
+      performer: "Agnes Gildea"
+      person_id: "1315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gerrit Smith; Ensemble in Prologues and Epilogue"
+      performer: "Leslie Hunt"
+      person_id: "66702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph Waldo Emerson; Ensemble in Prologues and Epilogue"
+      performer: "Alan MacAteer"
+      person_id: "1870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Cook; Ensemble in Prologues and Epilogue"
+      performer: "David Palmer"
+      person_id: "22120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Lloyd Garrison; Ensemble in Prologues and Epilogue"
+      performer: "Lewis Paul"
+      person_id: "67050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly Thompson; Ensemble in Prologues and Epilogue"
+      performer: "Robin Radin"
+      person_id: "95170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drury Doyle; Ensemble in Prologues and Epilogue"
+      performer: "Cortell Ramey"
+      person_id: "19849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aaron Stevens; First Sheriff"
+      performer: "Charles P Thompson"
+      person_id: "16819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Tidd; Dutch Sherman"
+      performer: "Philip Woodward"
+      person_id: "89876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble in Prologues and Epilogue; Second Sheriff"
+      performer: "Richard Huett"
+      person_id: "92833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ann Peters"
+      person_id: "pbp-annpeters"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -476,14 +567,29 @@ people:
       role: "director (staging)"
       name: "Vincent Sherman"
       person_id: "107470"
+    - department: "direction"
+      role: "Staging"
+      name: "Vincent Sherman"
+      person_id: "107470"
+    - department: "direction"
+      role: "Choreography"
+      name: "Georgie Graham"
+      person_id: "39791"
     - department: "design"
       role: "scenic designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
       name: "Howard Bay"
       person_id: "47356"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Federal Theatre Project of The WPA"
+      person_id: "pbp-federaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -549,6 +655,7 @@ sources:
 | --- | --- |
 | Opened | 1936-05-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1936-07-25 |
 | Performances | 72 |
 | Intermissions | 0 |
@@ -564,15 +671,20 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Aaron Stevens; First Sheriff | Charles P Thompson |
+| Albert Hazlett; Bill Doyle; Ensemble in Prologues and Epilogue | James J Coyle |
 | August Bondi | Mony Ash |
 | Bill Doyle | James J Coyle |
 | Bill Larkin | Curtis Parker |
 | Captain Hugh Forbes | William Burbridge |
 | Captain Hugh Forbes | Margery Christian |
 | Charles Tidd | Philip Woodward |
+| Charles Tidd; Dutch Sherman | Philip Woodward |
 | David Thoreau | Lee Hillery |
 | Dolly Thompson | Robin Radin |
+| Dolly Thompson; Ensemble in Prologues and Epilogue | Robin Radin |
 | Drury Doyle | Cortell Ramey |
+| Drury Doyle; Ensemble in Prologues and Epilogue | Cortell Ramey |
 | Ensemble | Agnes Delano |
 | Ensemble | Agnes Gildea |
 | Ensemble | Florence Warren |
@@ -588,6 +700,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ora Day |
 | Ensemble | Peter White |
 | Ensemble | Ruth Forst |
+| Ensemble | Ann Peters |
 | Ensemble in Prologues and Epilogue | Brandt Peters |
 | Ensemble in Prologues and Epilogue | Alan MacAteer |
 | Ensemble in Prologues and Epilogue | Aldeah Wise |
@@ -603,35 +716,46 @@ No pre-Broadway engagement recorded.
 | Ensemble in Prologues and Epilogue | Arthur W Shackett |
 | Ensemble in Prologues and Epilogue | Richard Huett |
 | Ensemble in Prologues and Epilogue | Rose Cooper |
+| Ensemble in Prologues and Epilogue; Second Sheriff | Richard Huett |
 | First Sheriff | Charles P Thompson |
 | Frank Sandborn | Herbert Rudley |
 | Frederick Brown | Edward Segal |
 | Gerrit Smith | Leslie Hunt |
+| Gerrit Smith; Ensemble in Prologues and Epilogue | Leslie Hunt |
 | Jason Brown | William Triest |
 | Joe | Philip Hilton |
 | John Brown | Grover Burgess |
 | John Cook | David Palmer |
+| John Cook; Ensemble in Prologues and Epilogue | David Palmer |
 | John Kagi | Arthur Spencer |
 | Joshua Larkin | R Henry Handon |
 | Manny Buell | Sidney Vereker |
+| Maria; Ensemble | Agnes Gildea |
 | Mary Brown | Lida MacMillan |
 | Mr. Hickey | Horace Casselberry |
 | Mrs. Kagi | Ruth Marcusson |
 | Oliver Brown | Joseph Pevney |
 | Owen Brown | Michael Cisney |
+| Ralph Waldo Emerson; Ensemble in Prologues and Epilogue | Alan MacAteer |
 | Rev. Romney | Donald Barrie |
+| Rev. Romney; Ensemble in Prologues and Epilogue | Donald Barrie |
 | Ruth Scott | Mary Morrison |
 | Salmon Brown | George Ward |
 | Shields Green | George Whittington |
 | Slave Mother | Gant Mitchell |
 | Slave Woman | Ringgold Watts |
 | Watson Brown | Anthony Heathe |
+| William Lloyd Garrison; Ensemble in Prologues and Epilogue | Lewis Paul |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -641,6 +765,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Georgie Graham |
+| Staging | Vincent Sherman |
 | choreographer | Georgie Graham |
 | director (staging) | Vincent Sherman |
 
@@ -648,12 +774,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Federal Theatre Project of The WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -668,6 +796,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Michael Blankfort, Michael Gold |
 | playwright | Michael Gold |
 
 ## Box Office

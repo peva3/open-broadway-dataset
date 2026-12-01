@@ -13,13 +13,13 @@ dates:
   opening: "1968-11-14"
   closing: "1969-02-15"
 counts:
-  previews: null
+  previews: 4
   performances: 72
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1968-11-14"
       end: "1969-02-15"
@@ -310,12 +310,94 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Meg"
+      performer: "Ruth Attaway"
+      person_id: "97046"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur"
+      performer: "Frank Bayer"
+      person_id: "35210"
+      covers: null
+      start: null
+      end: null
+    - character: "Kemp"
+      performer: "James Cook"
+      person_id: "51354"
+      covers: null
+      start: null
+      end: null
+    - character: "Susanna"
+      performer: "Leslie Graves"
+      person_id: "66693"
+      covers: null
+      start: null
+      end: null
+    - character: "Heming"
+      performer: "Douglas Hayle"
+      person_id: "25685"
+      covers: null
+      start: null
+      end: null
+    - character: "Berry; Gilbert; Richards"
+      performer: "Robert Levine"
+      person_id: "94416"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne"
+      performer: "Marilyn Lightstone"
+      person_id: "73851"
+      covers: null
+      start: null
+      end: null
+    - character: "Pope"
+      performer: "Robert Molock"
+      person_id: "94559"
+      covers: null
+      start: null
+      end: null
+    - character: "Hodges; Old John; Roche"
+      performer: "William Myers"
+      person_id: "111219"
+      covers: null
+      start: null
+      end: null
+    - character: "Will"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandells"
+      performer: "Robert Stattel"
+      person_id: "94840"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenny"
+      performer: "Barbette Tweed"
+      person_id: "8434"
+      covers: null
+      start: null
+      end: null
+    - character: "Fulk"
+      performer: "Ronald Weyand"
+      person_id: "95822"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Richard Peaslee"
+      person_id: "93038"
+    - department: "music"
+      role: "Incidental Music"
       name: "Richard Peaslee"
       person_id: "93038"
     - department: "direction"
@@ -326,6 +408,10 @@ people:
       role: "assistant to the director"
       name: "Linda Gerber"
       person_id: "67749"
+    - department: "direction"
+      role: "Director"
+      name: "Gene Frankel"
+      person_id: "37940"
     - department: "design"
       role: "scenic designer"
       name: "David Hays"
@@ -338,10 +424,25 @@ people:
       role: "costume designer"
       name: "Patricia Quinn Stuart"
       person_id: "87092"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Quinn Stuart"
+      person_id: "87092"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "stage manager"
       name: "Frank Bayer"
@@ -352,6 +453,18 @@ people:
     - role: "production stage manager"
       name: "Ronald Schaeffer"
       person_id: "95809"
+    - role: "Production Stage Manager"
+      name: "Ronald Schaeffer"
+      person_id: "95809"
+    - role: "Stage Manager"
+      name: "Frank Bayer"
+      person_id: "35210"
+    - role: "Assistant Stage Manager"
+      name: "Barnett Epstein"
+      person_id: "8454"
+    - role: "Assistant Stage Manager"
+      name: "Martin Herzer"
+      person_id: "75273"
   orchestra: []
   replacements: []
 box_office:
@@ -383,11 +496,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -410,7 +521,7 @@ sources:
 
 # A Cry of Players
 
-*Original play · opened 14 November 1968 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 14 November 1968 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -422,11 +533,12 @@ A Cry of Players  is a drama by William Gibson, first performed in 1968, that po
 | --- | --- |
 | Opened | 1968-11-14 |
 | Previewed from | — |
+| Previews | 4 |
 | Closed | 1969-02-15 |
 | Performances | 72 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -482,18 +594,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anne | Marilyn Lightstone | Understudy/Swing |
+| Arthur | Frank Bayer | Understudy/Swing |
+| Berry; Gilbert; Richards | Robert Levine | Understudy/Swing |
+| Fulk | Ronald Weyand | Understudy/Swing |
+| Heming | Douglas Hayle | Understudy/Swing |
+| Hodges; Old John; Roche | William Myers | Understudy/Swing |
+| Jenny | Barbette Tweed | Understudy/Swing |
+| Kemp | James Cook | Understudy/Swing |
+| Meg | Ruth Attaway | Understudy/Swing |
+| Pope | Robert Molock | Understudy/Swing |
+| Sandells | Robert Stattel | Understudy/Swing |
+| Susanna | Leslie Graves | Understudy/Swing |
+| Will | Robert Phalen | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Richard Peaslee |
 | composer (incidental music) | Richard Peaslee |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Gene Frankel |
 | assistant to the director | Linda Gerber |
 | director | Gene Frankel |
 
@@ -501,6 +633,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Quinn Stuart |
+| Lighting Design | John Gleason |
+| Scenic Design | David Hays |
 | costume designer | Patricia Quinn Stuart |
 | lighting designer | John Gleason |
 | scenic designer | David Hays |
@@ -509,12 +644,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Barnett Epstein, Martin Herzer |
+| Production Stage Manager | Ronald Schaeffer |
+| Stage Manager | Frank Bayer |
 | assistant stage manager | Martin Herzer |
 | production stage manager | Ronald Schaeffer |
 | stage manager | Frank Bayer |
@@ -527,6 +666,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Sound Effects | Gary Harris |
+| Vocal Coach | Herbert Kaplan, Roland Gagnon |
+| Writer | William Gibson |
 | assistant to mr. gleason | Spencer Mosse |
 | assistant to mr. hays | Doug Schmidt |
 | playwright | William Gibson |
@@ -551,14 +693,13 @@ The plot is a fictionalized or dramatized version of William Shakespeare's young
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

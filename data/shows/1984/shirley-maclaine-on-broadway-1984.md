@@ -13,7 +13,7 @@ dates:
   opening: "1984-04-19"
   closing: "1984-05-27"
 counts:
-  previews: null
+  previews: 1
   performances: 46
   intermissions: 1
 runtime_minutes: null
@@ -72,7 +72,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Swing"
+      performer: "Gary Flannery"
+      person_id: "37695"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -88,12 +94,28 @@ people:
       role: "composer"
       name: "Marvin Hamlisch"
       person_id: "75467"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jack French"
+      person_id: "50251"
     - department: "direction"
       role: "choreographer"
       name: "Alan Johnson"
       person_id: "1852"
     - department: "direction"
       role: "technical director"
+      name: "George Boyd"
+      person_id: "38409"
+    - department: "direction"
+      role: "Staging"
+      name: "Alan Johnson"
+      person_id: "1852"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Alan Johnson"
+      person_id: "1852"
+    - department: "direction"
+      role: "Technical Director"
       name: "George Boyd"
       person_id: "38409"
     - department: "design"
@@ -108,8 +130,32 @@ people:
       role: "costume designer"
       name: "Pete Menefee"
       person_id: "88980"
+    - department: "design"
+      role: "Costume Design"
+      name: "Pete Menefee"
+      person_id: "88980"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jeffrey Schissler"
+      person_id: "54346"
   producers:
     - role: "executive producer"
+      name: "Irving Squires"
+      person_id: "48807"
+    - role: "Producer"
+      name: "Michael Flowers"
+      person_id: "pbp-michaelflowers"
+    - role: "Producer"
+      name: "Guber / Gross Productions"
+      person_id: "pbp-gubergrossproductions"
+    - role: "Producer"
+      name: "The Nederlander Organization"
+      person_id: "103852"
+    - role: "Executive Producer"
       name: "Irving Squires"
       person_id: "48807"
   crew: []
@@ -123,6 +169,18 @@ people:
       person_id: "58586"
       chair: null
     - instrument: "keyboards"
+      performer: "Rick Marvin"
+      person_id: "93341"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Smith"
+      person_id: "58571"
+      chair: null
+    - instrument: "Drums"
+      performer: "John Spooner"
+      person_id: "58586"
+      chair: null
+    - instrument: "Keyboards"
       performer: "Rick Marvin"
       person_id: "93341"
       chair: null
@@ -156,12 +214,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -188,6 +244,7 @@ sources:
 | --- | --- |
 | Opened | 1984-04-19 |
 | Previewed from | — |
+| Previews | 1 |
 | Closed | 1984-05-27 |
 | Performances | 46 |
 | Intermissions | 1 |
@@ -214,12 +271,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Gary Flannery | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Jack French |
 | composer | Marvin Hamlisch |
 | lyricist | Christopher Adler |
 | musical director | Jack French |
@@ -228,6 +292,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Alan Johnson |
+| Staging | Alan Johnson |
+| Technical Director | George Boyd |
 | choreographer | Alan Johnson |
 | technical director | George Boyd |
 
@@ -235,6 +302,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Jeffrey Schissler |
+| Costume Design | Pete Menefee |
+| Lighting Design | Ken Billington |
 | associate lighting designer | Jeffrey Schissler |
 | costume designer | Pete Menefee |
 | lighting designer | Ken Billington |
@@ -243,6 +313,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Bill Hofstetter, Triton Advertising |
+| Company Manager | Steve Marquard |
+| Company Manager for Shirley MacLaine | Michael Flowers |
+| Executive Producer | Irving Squires |
+| General Press Representative | Mark Goldstaub Public Relations |
+| Press Assistant | Phil Butler, Will Pharls |
+| Press Associate | Patt Dale |
+| Producer | Guber / Gross Productions, Michael Flowers, The Nederlander Organization |
 | advertising | Bill Hofstetter |
 | company manager | Steve Marquard |
 | executive producer | Irving Squires |
@@ -258,6 +336,9 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | John Smith |
+| Drums | John Spooner |
+| Keyboards | Rick Marvin |
 | bass | John Smith |
 | drums | John Spooner |
 | keyboards | Rick Marvin |
@@ -266,6 +347,15 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Buz Kohan |
+| Additional Numbers | Larry Grossman |
+| Dance Captain | Mark Reina |
+| Lyrics | Christopher Adler |
+| Music | Marvin Hamlisch |
+| Music Contractor | Earl Shendell |
+| Personal Management | Mort Viner |
+| Photographer | Jay Thompson, Martha Swope |
+| Technical Consultant | Peter Mavoides |
 | dance captain | Mark Reina |
 | music contractor | Earl Shendell |
 | production photographer | Jay Thompson |
@@ -291,7 +381,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -299,7 +388,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

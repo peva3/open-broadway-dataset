@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-04-30"
   opening: "1980-05-08"
   closing: "1980-05-11"
 counts:
-  previews: null
+  previews: 9
   performances: 5
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1980-05-08"
       end: "1980-05-11"
@@ -156,12 +156,53 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Elaine"
+      performer: "Crissy Wilzak"
+      person_id: "pbp-crissywilzak"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Denver Cody; Phil Alexander; Sid Ball; Sonny Silver"
+      performer: "Mickey Deems"
+      person_id: "79480"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Browning; Danny"
+      performer: "Jeff Keller"
+      person_id: "54188"
+      covers: null
+      start: null
+      end: null
+    - character: "Garry Allen; Gus Mizzy; Hal St. Denis; Mr. Lang; Tambi Rothman"
+      performer: "James Lockhart"
+      person_id: "51822"
+      covers: null
+      start: null
+      end: null
+    - character: "B. B. Gunn"
+      performer: "Reynaldo Rey"
+      person_id: "92344"
+      covers: null
+      start: null
+      end: null
+    - character: "Delores; Elaine"
+      performer: "Melodie Somers"
+      person_id: "78127"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Carl Reiner"
+      person_id: "14364"
+    - department: "direction"
+      role: "Director"
       name: "Carl Reiner"
       person_id: "14364"
     - department: "design"
@@ -180,10 +221,35 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
   producers:
     - role: "producer"
       name: "Joseph P Harris"
       person_id: "59899"
+    - role: "Producer"
+      name: "Paramount Pictures Corporation"
+      person_id: "86722"
+    - role: "Producer"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Producer"
+      name: "Ira Bernstein"
+      person_id: "48351"
   crew:
     - role: "production stage manager"
       name: "Ed Aldridge"
@@ -194,6 +260,15 @@ people:
     - role: "stage manager"
       name: "Victoria Merrill"
       person_id: "107303"
+    - role: "Production Stage Manager"
+      name: "Edwin Aldridge"
+      person_id: "28422"
+    - role: "Stage Manager"
+      name: "Victoria Merrill"
+      person_id: "107303"
+    - role: "Assistant Stage Manager"
+      name: "James Lockhart"
+      person_id: "51822"
   orchestra: []
   replacements: []
 box_office:
@@ -225,12 +300,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -249,19 +321,20 @@ sources:
 
 # The Roast
 
-*Original play · opened 08 May 1980 at the Winter Garden Theatre (Broadway), New York*
+*Original play · opened 08 May 1980 at the Winter Garden Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1980-05-08 |
-| Previewed from | — |
+| Previewed from | 1980-04-30 |
+| Previews | 9 |
 | Closed | 1980-05-11 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -280,6 +353,7 @@ No pre-Broadway engagement recorded.
 | Delores | Becky Gonzalez |
 | Denver Cody | David Huddleston |
 | Elaine | Crissy Wilza |
+| Elaine | Crissy Wilzak |
 | Garry Allen | Joe Silver |
 | Gus Mizzy | Bill Macy |
 | Hal St. Denis | John Arch Carter |
@@ -295,7 +369,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| B. B. Gunn | Reynaldo Rey | Understudy/Swing |
+| Charles Browning; Danny | Jeff Keller | Understudy/Swing |
+| Delores; Elaine | Melodie Somers | Understudy/Swing |
+| Denver Cody; Phil Alexander; Sid Ball; Sonny Silver | Mickey Deems | Understudy/Swing |
+| Garry Allen; Gus Mizzy; Hal St. Denis; Mr. Lang; Tambi Rothman | James Lockhart | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -305,12 +389,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Carl Reiner |
 | director | Carl Reiner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Lighting Design | Tharon Musser |
+| Scenic Design | William Ritman |
+| Sound Design | Otts Munderloh |
 | costume designer | Alvin Colt |
 | lighting designer | Tharon Musser |
 | scenic designer | William Ritman |
@@ -320,6 +409,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Business Manager | Peter T Kulok |
+| General Press Representative | Solters / Roskin / Friedman, Inc. |
+| Press Representative | Kevin Patterson, Merrill Gaskin, Milly Schoenbaum |
+| Producer | Ira Bernstein, Joseph Harris, Paramount Pictures Corporation |
 | advertising | Ash  LeDonne |
 | business manager | Peter T Kulok |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -329,6 +423,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Lockhart |
+| Production Stage Manager | Edwin Aldridge |
+| Stage Manager | Victoria Merrill |
 | assistant stage manager | James Lockhart |
 | production stage manager | Ed Aldridge |
 | stage manager | Victoria Merrill |
@@ -341,6 +438,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Garry Marshall, Jerry Belson |
 | playwright | Garry Marshall |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -362,8 +460,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -371,7 +467,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

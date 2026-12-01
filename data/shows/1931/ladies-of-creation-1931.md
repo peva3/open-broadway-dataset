@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-09-08"
-  closing: null
+  closing: "1931-11-07"
 counts:
   previews: null
   performances: 72
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1931-09-08"
-      end: null
+      end: "1931-11-07"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sam Hannigan"
+      performer: "John Litel"
+      person_id: "57988"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,8 +108,15 @@ people:
       role: "director (staging)"
       name: "Gladys Unger"
       person_id: "40882"
+    - department: "direction"
+      role: "Staging"
+      name: "Gladys Unger"
+      person_id: "40882"
   producers:
     - role: "producer"
+      name: "Raymond Moore"
+      person_id: "91767"
+    - role: "Producer"
       name: "Raymond Moore"
       person_id: "91767"
   crew: []
@@ -141,7 +155,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -163,7 +176,7 @@ sources:
 
 # Ladies of Creation
 
-*Original play · opened 08 September 1931 at the Cort Theatre (Broadway), New York*
+*Original play · opened 08 September 1931 at the Cort Theatre, New York*
 
 ## Run
 
@@ -171,12 +184,13 @@ sources:
 | --- | --- |
 | Opened | 1931-09-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-11-07 |
 | Performances | 72 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -193,6 +207,7 @@ No pre-Broadway engagement recorded.
 | Mr. Dinkle | Fred Stewart |
 | Orme Willington | Charles Trowbridge |
 | Sam Hannigan | John B Litel |
+| Sam Hannigan | John Litel |
 | Sibyl Vanderlyn | Chrystal Herne |
 | Tessie Wade | Paula Trueman |
 
@@ -202,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,6 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gladys Unger |
 | director (staging) | Gladys Unger |
 
 ## Design
@@ -220,6 +240,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Raymond Moore |
 | producer | Raymond Moore |
 
 ## Stage Crew
@@ -234,6 +255,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Gladys Unger |
 | playwright | Gladys Unger |
 
 ## Box Office
@@ -254,7 +276,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

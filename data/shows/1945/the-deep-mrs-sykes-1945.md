@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1945-03-19"
       end: "1945-05-19"
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Mazoni"
+      performer: "Thomas McElhany"
+      person_id: "104638"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,12 +143,26 @@ people:
       role: "director (staging)"
       name: "George Kelly"
       person_id: "38959"
+    - department: "direction"
+      role: "Staging"
+      name: "George Kelly"
+      person_id: "38959"
     - department: "design"
       role: "scenic designer"
       name: "Eleanor Farrington"
       person_id: "29038"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eleanor Farrington"
+      person_id: "29038"
   producers:
     - role: "producer"
+      name: "Barbara Payne"
+      person_id: "8349"
+    - role: "Producer"
+      name: "Stanley Gilkey"
+      person_id: "100877"
+    - role: "Producer"
       name: "Barbara Payne"
       person_id: "8349"
   crew: []
@@ -201,7 +222,7 @@ sources:
 
 # The Deep Mrs. Sykes
 
-*Original play · opened 19 March 1945 at the Booth Theatre (Broadway), New York*
+*Original play · opened 19 March 1945 at the Booth Theatre, New York*
 
 ## Run
 
@@ -209,11 +230,12 @@ sources:
 | --- | --- |
 | Opened | 1945-03-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-05-19 |
 | Performances | 72 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -230,6 +252,7 @@ No pre-Broadway engagement recorded.
 | Ethel | Gwen Anderson |
 | May | Charlotte Keane |
 | Mr. Manzoni | Tom McElhany |
+| Mr. Mazoni | Thomas McElhany |
 | Mr. Sykes | Neil Hamilton |
 | Mr. Taylor | Grandon Rhodes |
 | Mrs. Fentriss | Jean Dixon |
@@ -245,6 +268,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -253,18 +280,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Kelly |
 | director (staging) | George Kelly |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Eleanor Farrington |
 | scenic designer | Eleanor Farrington |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Barbara Payne, Stanley Gilkey |
 | producer | Barbara Payne |
 
 ## Stage Crew
@@ -279,6 +309,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Kelly |
 | playwright | George Kelly |
 
 ## Box Office

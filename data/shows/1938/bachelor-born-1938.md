@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-01-25"
-  closing: null
+  closing: "1939-01-07"
 counts:
   previews: null
   performances: 400
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1938-01-25"
-      end: null
+      end: "1939-01-07"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Edward Fielding"
+      person_id: "27878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Edmund Ovington; Rev. Edmund Ovington"
+      performer: "Philip Tonge"
+      person_id: "89862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Produced in Association with"
+      performer: "Ruth Selwyn"
+      person_id: "97409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phillip De Pourville"
+      performer: "Stephen Ker Appleby"
+      person_id: "101311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Travers; Assistant Stage Manager"
+      performer: "William Packer"
+      person_id: "111285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chris Faringdon"
+      performer: "Jan Sterling"
+      person_id: "52432"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,8 +199,16 @@ people:
       role: "director (staging)"
       name: "Frederick Leister"
       person_id: "36969"
+    - department: "direction"
+      role: "Staging"
+      name: "Frederick Leister"
+      person_id: "36969"
     - department: "design"
       role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -168,6 +218,9 @@ people:
     - role: "producer (in association with)"
       name: "Ruth Selwyn"
       person_id: "97409"
+    - role: "Producer"
+      name: "Milton Shubert"
+      person_id: "80139"
   crew:
     - role: "assistant stage manager"
       name: "William Packer"
@@ -175,8 +228,19 @@ people:
     - role: "stage manager"
       name: "William Stone"
       person_id: "111543"
+    - role: "Stage Manager"
+      name: "William Stone"
+      person_id: "111543"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Marcella Swanson"
+      person_id: "72119"
+      character: "Barbara Fane"
+    - role: "Replacement Performer"
+      name: "Richard Temple"
+      person_id: "93190"
+      character: "Frank Hastings"
 box_office:
   source: null
   first_week: null
@@ -210,7 +274,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -239,12 +302,13 @@ sources:
 | --- | --- |
 | Opened | 1938-01-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-01-07 |
 | Performances | 400 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -260,16 +324,22 @@ No pre-Broadway engagement recorded.
 | "Pop" | Gary McCully |
 | Barbara Fane | Phoebe Foster |
 | Charles Donkin | Frederick Leister |
+| Chris Faringdon | Jan Sterling |
 | Chris Faringdon | Jane Sterling |
 | Ellen | Sally Fitzpatrick |
 | Flossie Nightingale | Arthur Gould Porter |
 | Frank Hastings | Aubrey Mather |
 | Matron | Josephine Brown |
 | Philip De Pourville | Stephen Ker Appleby |
+| Phillip De Pourville | Stephen Ker Appleby |
+| Produced in Association with | Ruth Selwyn |
 | Rev. Edmund Ovington | Philip Tonge |
+| Rev. Edmund Ovington; Rev. Edmund Ovington | Philip Tonge |
 | Rosemary Faringdon | Helen Trenholme |
 | Sir Berkeley Nightingale | Francis Compton |
 | Travers | William Packer |
+| Travers; Assistant Stage Manager | William Packer |
+| Unnamed role | Edward Fielding |
 | Victor Beamish | Gavin Muir |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -277,6 +347,13 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barbara Fane | Marcella Swanson | Replacement Performer |
+| Frank Hastings | Richard Temple | Replacement Performer |
 
 ## Music
 
@@ -286,18 +363,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frederick Leister |
 | director (staging) | Frederick Leister |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Carl Hunt |
+| General Manager | Edward Choate |
+| Producer | Milton Shubert |
 | company manager | Carl Hunt |
 | general manager | Edward Choate |
 | producer | Milton Shubert |
@@ -307,6 +389,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | William Stone |
 | assistant stage manager | William Packer |
 | stage manager | William Stone |
 
@@ -318,6 +401,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ian Hay |
 | playwright | Ian Hay |
 | theatre owner / operator | The Shubert Organization |
 
@@ -339,7 +423,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

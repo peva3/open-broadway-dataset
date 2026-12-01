@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-10-07"
   opening: "1987-10-14"
   closing: "1988-10-29"
 counts:
-  previews: null
+  previews: 7
   performances: 437
   intermissions: 0
 runtime_minutes: null
@@ -72,12 +72,62 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Lisa Emery"
+      person_id: "67980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Scott Glenn"
+      person_id: "98979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eric Roberts"
+      person_id: "31236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lonny Price"
+      person_id: "68495"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Anna Mann"
+      performer: "Lisa Emery"
+      person_id: "67980"
+      covers: null
+      start: null
+      end: null
+    - character: "Burton; Larry"
+      performer: "Randy Kovitz"
+      person_id: "91377"
+      covers: null
+      start: null
+      end: null
+    - character: "Pale"
+      performer: "Cotter Smith"
+      person_id: "19873"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Peter Kater"
+      person_id: "89264"
+    - department: "music"
+      role: "Incidental Music"
       name: "Peter Kater"
       person_id: "89264"
     - department: "direction"
@@ -86,6 +136,14 @@ people:
       person_id: "75007"
     - department: "direction"
       role: "fight director"
+      name: "Randy Kovitz"
+      person_id: "91377"
+    - department: "direction"
+      role: "Director"
+      name: "Marshall W Mason"
+      person_id: "75007"
+    - department: "direction"
+      role: "Fight Director"
       name: "Randy Kovitz"
       person_id: "91377"
     - department: "design"
@@ -104,6 +162,30 @@ people:
       role: "sound designer"
       name: "Stewart Werner"
       person_id: "101766"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Laura Crow"
+      person_id: "64883"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Design"
+      name: "Chuck London Media"
+      person_id: "pbp-chucklondonmedia"
+    - department: "design"
+      role: "Sound Design"
+      name: "Stewart Werner"
+      person_id: "101766"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Mike Baldassari"
+      person_id: "79566"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -114,6 +196,30 @@ people:
     - role: "producer"
       name: "Max Weitzenhoffer"
       person_id: "77435"
+    - role: "Producer"
+      name: "James B Freydberg"
+      person_id: "51173"
+    - role: "Producer"
+      name: "Stephen Graham"
+      person_id: "pbp-stephengraham"
+    - role: "Producer"
+      name: "Susan Quint Gallin"
+      person_id: "pbp-susanquintgallin"
+    - role: "Producer"
+      name: "Max Weitzenhoffer"
+      person_id: "77435"
+    - role: "Associate Producer"
+      name: "Maggie Lear"
+      person_id: "pbp-maggielear"
+    - role: "Associate Producer"
+      name: "Harold Reed"
+      person_id: "43408"
+    - role: "Original Producer"
+      name: "The Circle Repertory Company"
+      person_id: "pbp-thecirclerepertorycompany"
+    - role: "Original Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
   crew:
     - role: "assistant stage manager"
       name: "Jody Boese"
@@ -121,6 +227,12 @@ people:
     - role: "production stage manager"
       name: "Mary Michele Miner"
       person_id: "76115"
+    - role: "Production Stage Manager"
+      name: "Mary Michele Miner"
+      person_id: "76115"
+    - role: "Assistant Stage Manager"
+      name: "Jody Boese"
+      person_id: "56201"
   orchestra: []
   replacements: []
 box_office:
@@ -461,11 +573,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -503,7 +612,8 @@ Burn This (stylized as Burn/This for the 2019 revival) is a play by Lanford Wils
 | Field | Value |
 | --- | --- |
 | Opened | 1987-10-14 |
-| Previewed from | — |
+| Previewed from | 1987-10-07 |
+| Previews | 7 |
 | Closed | 1988-10-29 |
 | Performances | 437 |
 | Intermissions | 0 |
@@ -525,23 +635,38 @@ No pre-Broadway engagement recorded.
 | Larry | Lou Liberatore |
 | Pale | Cotter Smith |
 | Pale | John Malkovich |
+| Unnamed role | Eric Roberts |
+| Unnamed role | Lisa Emery |
+| Unnamed role | Lonny Price |
+| Unnamed role | Scott Glenn |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna Mann | Lisa Emery | Understudy/Swing |
+| Burton; Larry | Randy Kovitz | Understudy/Swing |
+| Pale | Cotter Smith | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Peter Kater |
 | composer (incidental music) | Peter Kater |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Marshall W Mason |
+| Fight Director | Randy Kovitz |
 | director | Marshall W Mason |
 | fight director | Randy Kovitz |
 
@@ -549,6 +674,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Mike Baldassari |
+| Costume Design | Laura Crow |
+| Lighting Design | Dennis Parichy |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Chuck London Media, Stewart Werner |
 | costume designer | Laura Crow |
 | lighting designer | Dennis Parichy |
 | scenic designer | John Lee Beatty |
@@ -558,6 +688,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Harold Reed, Maggie Lear |
+| General Manager | Fremont Associates |
+| General Press Representative | Shirley+Herz+Associates |
+| Original Producer | Center Theatre Group, The Circle Repertory Company |
+| Producer | James B Freydberg, Max Weitzenhoffer, Stephen Graham, Susan Quint Gallin |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Harold Reed |
 | general manager | Inc. Fremont Associates |
@@ -570,6 +706,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jody Boese |
+| Production Stage Manager | Mary Michele Miner |
 | assistant stage manager | Jody Boese |
 | production stage manager | Mary Michele Miner |
 
@@ -581,6 +719,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Lanford Wilson |
 | music | Peter Kater |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -623,13 +763,9 @@ The play begins shortly after the funeral of Robbie, a young, gay dancer who dro
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

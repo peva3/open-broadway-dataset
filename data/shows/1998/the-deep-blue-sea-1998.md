@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-02-28"
   opening: "1998-03-26"
   closing: "1998-05-10"
 counts:
-  previews: null
+  previews: 29
   performances: 61
   intermissions: 0
 runtime_minutes: null
@@ -114,7 +114,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ann Welch (Philip's wife)"
+      performer: "Vivienne Benesch"
+      person_id: "108239"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Hester Collyer; Mrs. Elton"
+      performer: "Jennifer Harmon"
+      person_id: "54538"
+      covers: null
+      start: null
+      end: null
+    - character: "William Collyer; Mr. Miller"
+      performer: "Doug Stender"
+      person_id: "25612"
+      covers: null
+      start: null
+      end: null
+    - character: "Frederick Page"
+      performer: "Rick Holmes"
+      person_id: "93331"
+      covers: null
+      start: null
+      end: null
+    - character: "Philip Welch; Jackie Jackson"
+      performer: "Brian Umiker"
+      person_id: "12967"
+      covers: null
+      start: null
+      end: null
+    - character: "Ann Welch"
+      performer: "Kate Hampton"
+      person_id: "62049"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -130,6 +167,38 @@ people:
       role: "director"
       name: "Mark Lamos"
       person_id: "74697"
+    - department: "direction"
+      role: "Director"
+      name: "Mark Lamos"
+      person_id: "74697"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Trent Jones"
+      person_id: "pbp-trentjones"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Michael Curry"
+      person_id: "78569"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development and Public Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "costume designer"
       name: "Jane Greenwood"
@@ -142,10 +211,29 @@ people:
       role: "lighting designer"
       name: "Robert Wierzel"
       person_id: "94997"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Wierzel"
+      person_id: "94997"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Brian Webb"
+      person_id: "12969"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production manager"
       name: "Glenn Merwede"
@@ -153,6 +241,15 @@ people:
     - role: "production stage manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "Production Manager"
+      name: "Glenn Merwede"
+      person_id: "40983"
+    - role: "Production Stage Manager"
+      name: "Jay Adler"
+      person_id: "53230"
+    - role: "Assistant Stage Manager"
+      name: "Lori Lundquist"
+      person_id: "68646"
   orchestra: []
   replacements: []
 box_office:
@@ -243,11 +340,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -284,7 +378,8 @@ Prior to Rattigan's coding of his relationship with Morgan into the heterosexual
 | Field | Value |
 | --- | --- |
 | Opened | 1998-03-26 |
-| Previewed from | — |
+| Previewed from | 1998-02-28 |
+| Previews | 29 |
 | Closed | 1998-05-10 |
 | Performances | 61 |
 | Intermissions | 0 |
@@ -302,6 +397,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ann Welch | Vivienne Benesch |
 | Ann Welch | Kate Hampton |
+| Ann Welch (Philip's wife) | Vivienne Benesch |
 | Frederick Page | David Conrad |
 | Hester Collyer | Blythe Danner |
 | Hester Collyer | Jennifer Harmon |
@@ -317,7 +413,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ann Welch | Kate Hampton | Understudy/Swing |
+| Frederick Page | Rick Holmes | Understudy/Swing |
+| Hester Collyer; Mrs. Elton | Jennifer Harmon | Understudy/Swing |
+| Philip Welch; Jackie Jackson | Brian Umiker | Understudy/Swing |
+| William Collyer; Mr. Miller | Doug Stender | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -327,6 +433,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Trent Jones |
+| Director | Mark Lamos |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development and Public Affairs | Julia C Levy |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Founding Director | Gene Feist |
+| Technical Director | Michael Curry |
 | director | Mark Lamos |
 | roundabout director of development / public affairs | Julia C Levy |
 | roundabout director of marketing | David B Steffen |
@@ -335,6 +449,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Scenic Design | Brian Webb |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Robert Wierzel |
+| Scenic Design | John Arnone |
 | costume designer | Jane Greenwood |
 | lighting designer | Robert Wierzel |
 | scenic designer | John Arnone |
@@ -343,6 +461,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Assistant General Manager | Jason P McLaughlin |
+| Business Manager | Laurie F Stone |
+| Company Manager | Peilin Choy |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Erin Dunn |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Peilin Choy |
 | general manager | Ellen Richard |
@@ -354,6 +480,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lori Lundquist |
+| Production Manager | Glenn Merwede |
+| Production Stage Manager | Jay Adler |
 | production manager | Glenn Merwede |
 | production stage manager | Jay Adler |
 
@@ -365,6 +494,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Ms. Greenwood | Ilona Somogyi |
+| Dialect Coach | Tim Monich |
+| Playwright | Terence Rattigan |
+| Roundabout Artistic Associate | Jim Carnahan |
+| Sound Effects | Dan Wojnar |
 | dialect coach | Tim Monich |
 | playwright | Terence Rattigan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -401,14 +535,10 @@ By the end of the day, Hester is brought to a hard decision to live, partly thro
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-02-02"
-  closing: null
+  closing: "1928-04-07"
 counts:
   previews: null
   performances: 494
@@ -22,7 +22,7 @@ venues:
     - name: "Ziegfeld Theatre"
       city: "New York"
       start: "1927-02-02"
-      end: null
+      end: "1928-04-07"
       note: null
   pre_broadway:
     flagged: false
@@ -940,6 +940,111 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dolly"
+      performer: "Ada May"
+      person_id: "pbp-adamay"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conchita; Ensemble"
+      performer: "Marion Benda"
+      person_id: "73966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lolita"
+      performer: "Peggy Blake"
+      person_id: "88489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Al Clair"
+      person_id: "pbp-alclair"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grim Gomez"
+      performer: "Fred Dalton"
+      person_id: "36367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margarita; Ensemble"
+      performer: "Myrna Darby"
+      person_id: "83148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Santiago; Ensemble"
+      performer: "Kay English"
+      person_id: "62831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Raquel; Ensemble"
+      performer: "Gladys Glad"
+      person_id: "40780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Davalos"
+      performer: "Alfred P James"
+      person_id: "3024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Baxter"
+      person_id: "38355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Enrique Joselito Esteban"
+      performer: "Vincent Serrano"
+      person_id: "107468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rio Rita"
+      performer: "Ethelind Terry"
+      person_id: "32248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juanita; Ensemble"
+      performer: "Dorothy Wegman"
+      person_id: "25479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Lovett"
+      performer: "Robert Woolsey"
+      person_id: "95015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Camille"
+      person_id: "pbp-camille"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -952,6 +1057,14 @@ people:
       role: "musical director"
       name: "Oscar Bradley"
       person_id: "86209"
+    - department: "music"
+      role: "Musical Director"
+      name: "Oscar Bradley"
+      person_id: "86209"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Frank Parry"
+      person_id: "35840"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -960,6 +1073,18 @@ people:
       role: "director (staging)"
       name: "John Harwood"
       person_id: "57668"
+    - department: "direction"
+      role: "Staging"
+      name: "John Harwood"
+      person_id: "57668"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sammy Lee"
+      person_id: "98282"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
     - department: "design"
       role: "costume designer"
       name: "John W Harkrider"
@@ -968,12 +1093,31 @@ people:
       role: "scenic designer"
       name: "Joseph Urban"
       person_id: "60074"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Harkrider"
+      person_id: "57660"
   producers:
     - role: "producer"
       name: "Florenz Ziegfeld Jr."
       person_id: "34331"
+    - role: "Producer"
+      name: "Florenz Ziegfeld Jr."
+      person_id: "82703"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "At the Piano"
+      performer: "Constance Mering"
+      person_id: "pbp-constancemering"
+      chair: null
+    - instrument: "At the Piano"
+      performer: "Muriel Pollock"
+      person_id: "82978"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -1007,10 +1151,8 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -1047,12 +1189,13 @@ The musical was made into a film in 1929, Rio Rita, starring Bebe Daniels and Jo
 | --- | --- |
 | Opened | 1927-02-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-04-07 |
 | Performances | 494 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Ziegfeld Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -1064,7 +1207,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Carmen | Helen C Clive |
 | Chick Bean | Bert Wheeler |
+| Conchita; Ensemble | Marion Benda |
 | Davalos | Alf James |
+| Davalos | Alfred P James |
+| Dolly | Ada May |
+| Ed Lovett | Robert Woolsey |
 | El Patron | Juan Villasana |
 | Ensemble | Suzanne Conroy |
 | Ensemble | Theresa Hyle |
@@ -1175,10 +1322,16 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rosemary Ryder |
 | Ensemble | Rosemary Wallace |
 | Ensemble | Bernice Varden |
+| Ensemble | Camille |
 | Escamillo | Pedro Rubin |
+| General Enrique Joselito Esteban | Vincent Serrano |
+| Grim Gomez | Fred Dalton |
 | Jim | J Harold Murray |
+| Juanita; Ensemble | Dorothy Wegman |
 | Katie Bean | Noel Francis |
+| Lolita | Peggy Blake |
 | Margarita | Myrna Darby |
+| Margarita; Ensemble | Myrna Darby |
 | Montezuma's Daughter | Katherine Burke |
 | Performer | Vincent Serrano |
 | Performer | Dorothy Wegman |
@@ -1189,9 +1342,14 @@ No pre-Broadway engagement recorded.
 | Performer | Peggy Blake |
 | Performer | Robert Woolsey |
 | Raquel | Gladys Glad |
+| Raquel; Ensemble | Gladys Glad |
+| Reporter | Al Clair |
+| Rio Rita | Ethelind Terry |
 | Roberto Ferguson | Walter Petrie |
+| Santiago; Ensemble | Kay English |
 | Sergeant McGinn | Harry Ratcliffe |
 | Sergeant Wilkins | Donald Douglas |
+| Unnamed role | George Baxter |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -1199,10 +1357,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Oscar Bradley |
+| Orchestrator | Frank Parry |
 | musical director | Oscar Bradley |
 | orchestrator | Frank Parry |
 
@@ -1210,6 +1374,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Albertina Rasch, Sammy Lee |
+| Staging | John Harwood |
 | choreographer | Albertina Rasch |
 | director (staging) | John Harwood |
 
@@ -1217,6 +1383,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Harkrider |
+| Scenic Design | Joseph Urban |
 | costume designer | John W Harkrider |
 | scenic designer | Joseph Urban |
 
@@ -1224,6 +1392,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Florenz Ziegfeld Jr. |
 | producer | Florenz Ziegfeld Jr. |
 
 ## Stage Crew
@@ -1232,12 +1401,18 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| At the Piano | Constance Mering, Muriel Pollock |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Frederick A. Thompson, Guy Bolton |
+| Lyrics | Joseph McCarthy |
+| Music | Harry Tierney |
+| Production Supervisor | Florenz Ziegfeld Jr. |
 | bookwriter | Fred Thompson |
 | production supervisor | Florenz Ziegfeld Jr. |
 
@@ -1262,10 +1437,8 @@ Amid all of this intrigue, Chick Bean, a soap salesman, and Dolly, an American c
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.

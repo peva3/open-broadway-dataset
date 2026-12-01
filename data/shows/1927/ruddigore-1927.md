@@ -8,11 +8,11 @@ aliases:
 show_type: "opera"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-05-20"
-  closing: null
+  closing: "1927-06-04"
 counts:
   previews: null
   performances: 19
@@ -23,7 +23,7 @@ venues:
     - name: "Cosmopolitan Theatre"
       city: "New York"
       start: "1927-05-20"
-      end: null
+      end: "1927-06-04"
       note: null
   pre_broadway:
     flagged: false
@@ -360,6 +360,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ghost of Sir Conrad Murgatroyd; Chorus"
+      performer: "Hugh Sorenson"
+      person_id: "47736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Sir Desmond Murgatroyd; Chorus"
+      performer: "Noel Harlan"
+      person_id: "85098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Sir Gilbert Murgatroyd; Chorus"
+      performer: "Donald Black"
+      person_id: "24176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Sir Joseph Murgatroyd; Chorus"
+      performer: "John Russell"
+      person_id: "58467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Sir Lionel Murgatroyd; Chorus"
+      performer: "Henry Riebeselle"
+      person_id: "46347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Sir Mervyn Murgatroyd; Chorus"
+      performer: "Paul Shorran"
+      person_id: "87985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Sir Roderic Murgatroyd"
+      performer: "Herbert Waterous"
+      person_id: "82734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Sir Rupert Murgatroyd; Chorus"
+      performer: "Robert Willard"
+      person_id: "95001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth Bence; Chorus"
+      performer: "Juliet Buell"
+      person_id: "61270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zorah; Chorus"
+      performer: "Ruth Ramsey"
+      person_id: "97366"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -376,15 +446,34 @@ people:
       role: "bookwriter/lyricist"
       name: "William S Gilbert"
       person_id: "111432"
+    - department: "music"
+      role: "Choral Director"
+      name: "Harry Gilbert"
+      person_id: "43988"
+    - department: "music"
+      role: "Conductor"
+      name: "Max Hirschfeld"
+      person_id: "77348"
     - department: "direction"
       role: "director"
+      name: "Charles Jones"
+      person_id: "16535"
+    - department: "direction"
+      role: "Director"
       name: "Charles Jones"
       person_id: "16535"
     - department: "design"
       role: "scenic designer"
       name: "Rollo Wayne"
       person_id: "95554"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rollo Wayne"
+      person_id: "95554"
+  producers:
+    - role: "Producer"
+      name: "Lawrence J Anhalt"
+      person_id: "65322"
   crew: []
   orchestra: []
   replacements: []
@@ -421,7 +510,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -451,12 +539,13 @@ sources:
 | --- | --- |
 | Opened | 1927-05-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-06-04 |
 | Performances | 19 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Cosmopolitan Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -502,17 +591,27 @@ No pre-Broadway engagement recorded.
 | Chorus | Rose Host |
 | Chorus | Sally Coakley |
 | Dame Hannah | Dorothy Pilzer |
+| Ghost of Sir Conrad Murgatroyd; Chorus | Hugh Sorenson |
 | Ghost of Sir Desmond Murgatroyd | Noel Harlan |
+| Ghost of Sir Desmond Murgatroyd; Chorus | Noel Harlan |
+| Ghost of Sir Gilbert Murgatroyd; Chorus | Donald Black |
+| Ghost of Sir Joseph Murgatroyd; Chorus | John Russell |
 | Ghost of Sir Lionel Murgatroyd | Henry Riebeselle |
+| Ghost of Sir Lionel Murgatroyd; Chorus | Henry Riebeselle |
+| Ghost of Sir Mervyn Murgatroyd; Chorus | Paul Shorran |
 | Ghost of Sir Roderic Murgatroyd | Herbert Waterous |
+| Ghost of Sir Roderic Murgatroyd | Herbert Waterous |
+| Ghost of Sir Rupert Murgatroyd; Chorus | Robert Willard |
 | Mad Margaret | Sarah M Edwards |
 | Old Adam Goodheart | Harvey Howard |
 | Richard Dauntless | Craig Campbell |
 | Robin Oakapple | Alexander Clark |
 | Rose Maybud | Violet Carlson |
 | Ruth | Juliet Buell |
+| Ruth Bence; Chorus | Juliet Buell |
 | Sir Despard Murgatroyd | William Danforth |
 | Zorah | Ruth Ramsey |
+| Zorah; Chorus | Ruth Ramsey |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -520,10 +619,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Harry Gilbert |
+| Conductor | Max Hirschfeld |
 | bookwriter/lyricist | William S Gilbert |
 | choral director | Harry Gilbert |
 | conductor | Max Hirschfeld |
@@ -532,17 +637,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Jones |
 | director | Charles Jones |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Rollo Wayne |
 | scenic designer | Rollo Wayne |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Lawrence J Anhalt |
 
 ## Stage Crew
 
@@ -556,6 +665,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
+| Production Supervisor | Lawrence J Anhalt |
 | librettist | W S Gilbert |
 | production supervisor | Lawrence J Anhalt |
 
@@ -577,7 +689,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

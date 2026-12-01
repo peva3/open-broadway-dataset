@@ -79,12 +79,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marcia Elder"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "George Schaefer"
+      person_id: "39374"
+    - department: "direction"
+      role: "Staging"
       name: "George Schaefer"
       person_id: "39374"
     - department: "design"
@@ -95,12 +106,33 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul C McGuire"
+      person_id: "87494"
   producers:
     - role: "producer"
       name: "John Huntington"
       person_id: "57772"
+    - role: "Producer"
+      name: "John Huntington"
+      person_id: "57772"
   crew:
     - role: "production stage manager"
+      name: "Bette Simone"
+      person_id: "10423"
+    - role: "Production Stage Manager"
+      name: "John Edward Friend"
+      person_id: "pbp-johnedwardfriend"
+    - role: "Production Stage Manager"
       name: "Bette Simone"
       person_id: "10423"
   orchestra: []
@@ -166,6 +198,7 @@ sources:
 | --- | --- |
 | Opened | 1955-02-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-03-05 |
 | Performances | 36 |
 | Intermissions | 0 |
@@ -186,6 +219,7 @@ No pre-Broadway engagement recorded.
 | Edith Summers | Jean Gillespie |
 | Hattie Carew | Frieda Altman |
 | Marcia Elder | Eva Le Gallienne |
+| Marcia Elder | Eva LeGallienne |
 | Orville Greenstead | Parker Fennelly |
 | Sam Wilson | Frank Tweddell |
 
@@ -195,6 +229,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -203,12 +241,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Schaefer |
 | director (staging) | George Schaefer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul C McGuire |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Paul McGuire |
 | scenic designer | Ralph Alswang |
 
@@ -216,12 +258,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Huntington |
 | producer | John Huntington |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bette Simone, John Edward Friend |
 | production stage manager | Bette Simone |
 
 ## Orchestra
@@ -232,6 +276,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From The Novel By | Mildred Walker |
+| Writer | John Cecil Holm |
 | playwright | John Cecil Holm |
 
 ## Box Office

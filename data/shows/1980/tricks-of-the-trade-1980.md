@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-10-29"
   opening: "1980-11-06"
   closing: "1980-11-06"
 counts:
-  previews: null
+  previews: 9
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -72,7 +72,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Dr. Augustus Browning; Howard; Paul"
+      performer: "Lloyd Battista"
+      person_id: "68212"
+      covers: null
+      start: null
+      end: null
+    - character: "Diana Woods"
+      performer: "Breon Gorman"
+      person_id: "12770"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -80,6 +92,14 @@ people:
       role: "composer (incidental music)"
       name: "Charles Fox"
       person_id: "16300"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Charles Fox"
+      person_id: "16300"
+    - department: "direction"
+      role: "Director"
+      name: "Gilbert Cates"
+      person_id: "40460"
     - department: "design"
       role: "costume designer"
       name: "Albert Wolsky"
@@ -92,6 +112,22 @@ people:
       role: "lighting designer"
       name: "Peter Dohanos"
       person_id: "89112"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Dohanos"
+      person_id: "89112"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Dohanos"
+      person_id: "89112"
+    - department: "design"
+      role: "Costume Design"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Berger"
+      person_id: "89026"
   producers:
     - role: "producer"
       name: "Gilbert Cates"
@@ -99,6 +135,12 @@ people:
     - role: "producer (in association with)"
       name: "Matthew Alexander"
       person_id: "76654"
+    - role: "Producer"
+      name: "Gilbert Cates"
+      person_id: "40460"
+    - role: "Original Producer"
+      name: "C. B."
+      person_id: "pbp-cb"
   crew:
     - role: "stage manager"
       name: "Carlos Gorbea"
@@ -106,6 +148,12 @@ people:
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "Production Stage Manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Stage Manager"
+      name: "Carlos Gorbea"
+      person_id: "14511"
   orchestra: []
   replacements: []
 box_office:
@@ -137,12 +185,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -168,7 +213,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1980-11-06 |
-| Previewed from | — |
+| Previewed from | 1980-10-29 |
+| Previews | 9 |
 | Closed | 1980-11-06 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -195,22 +241,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Diana Woods | Breon Gorman | Understudy/Swing |
+| Dr. Augustus Browning; Howard; Paul | Lloyd Battista | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Charles Fox |
 | composer (incidental music) | Charles Fox |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Gilbert Cates |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Albert Wolsky |
+| Lighting Design | Peter Dohanos |
+| Scenic Design | Peter Dohanos |
+| Sound Design | Peter Berger |
 | costume designer | Albert Wolsky |
 | lighting designer | Peter Dohanos |
 | sound designer | Peter Berger |
@@ -219,6 +279,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Casting Consultant | Lynn Kressel |
+| Company Manager | Sally Campbell Morse |
+| General Manager | Paul Libin |
+| General Press Representative | Merle Debuskey |
+| Original Producer | C. B. |
+| Press Representative | Leo Stern |
+| Producer | Gilbert Cates |
 | advertising | Jon Wilner |
 | casting consultant | Lynn Kressel |
 | company manager | Sally Campbell |
@@ -232,6 +300,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Martin Gold |
+| Stage Manager | Carlos Gorbea |
 | production stage manager | Martin Gold |
 | stage manager | Carlos Gorbea |
 
@@ -243,6 +313,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Jay Thompson |
+| Produced in Association with | Matthew Alexander |
+| Writer | Sidney Michaels |
 | playwright | Sidney Michaels |
 | production associate | Tom Folino |
 | production photographer | Jay Thompson |
@@ -266,8 +339,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -275,7 +346,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

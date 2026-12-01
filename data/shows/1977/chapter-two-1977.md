@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-11-29"
   opening: "1977-12-04"
   closing: "1979-12-09"
 counts:
-  previews: null
+  previews: 7
   performances: 857
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1977-12-04"
       end: "1979-12-09"
@@ -79,12 +79,91 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Marilyn Redfield"
+      person_id: "pbp-marilynredfield"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robin Strasser"
+      person_id: "pbp-robinstrasser"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dick Latessa"
+      person_id: "23494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Zavaglia"
+      person_id: "93282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Groh"
+      person_id: "21799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laurence Luckinbill"
+      person_id: "65130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Browning"
+      person_id: "102044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Delphi Harrington"
+      person_id: "22897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Faye Medwick"
+      performer: "Jeanne DeBaer"
+      person_id: "53959"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jennie Malone"
+      performer: "Andrea Adler"
+      person_id: "4562"
+      covers: null
+      start: null
+      end: null
+    - character: "George Schneider; Leo Schneider"
+      performer: "Dick Latessa"
+      person_id: "23494"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Herbert Ross"
+      person_id: "46704"
+    - department: "direction"
+      role: "Director"
       name: "Herbert Ross"
       person_id: "46704"
     - department: "design"
@@ -99,6 +178,18 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Emanuel Azenberg"
@@ -106,6 +197,9 @@ people:
     - role: "assistant to the producer"
       name: "Leslie Butler"
       person_id: "66662"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
   crew:
     - role: "production stage manager"
       name: "David Taylor"
@@ -113,8 +207,36 @@ people:
     - role: "stage manager"
       name: "Lani Sundsten"
       person_id: "64597"
+    - role: "Production Stage Manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "Stage Manager"
+      name: "Lani Sundsten"
+      person_id: "64597"
+    - role: "Production Stage Manager"
+      name: "David Taylor"
+      person_id: "22335"
+    - role: "Stage Manager"
+      name: "Beverley Randolph"
+      person_id: "10917"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Beverly Ballard"
+      person_id: "10920"
+      character: "Faye Medwick; Jennie Malone"
+    - role: "Replacement Performer"
+      name: "Debra Mooney"
+      person_id: "22742"
+      character: "Faye Medwick; Jennie Malone"
+    - role: "Replacement Performer"
+      name: "George Guidall"
+      person_id: "38825"
+      character: "George Schneider; Leo Schneider"
+    - role: "Replacement Performer"
+      name: "Robert Silver"
+      person_id: "94816"
+      character: "George Schneider; Leo Schneider"
 box_office:
   source: null
   first_week: null
@@ -204,11 +326,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -234,7 +353,7 @@ sources:
 
 # Chapter Two
 
-*Original play · opened 04 December 1977 at the Imperial Theatre (Broadway), New York*
+*Original play · opened 04 December 1977 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -245,12 +364,13 @@ Chapter Two is a semi-autobiographical play by Neil Simon. The play premiered on
 | Field | Value |
 | --- | --- |
 | Opened | 1977-12-04 |
-| Previewed from | — |
+| Previewed from | 1977-11-29 |
+| Previews | 7 |
 | Closed | 1979-12-09 |
 | Performances | 857 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -262,18 +382,39 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Faye Medwick | Jean DeBaer |
+| Faye Medwick | Jeanne DeBaer |
 | Faye Medwick | Ann Wedgeworth |
 | George Schneider | Judd Hirsch |
 | Jennie Malone | Andrea Adler |
 | Jennie Malone | Anita Gillette |
 | Leo Schneider | Cliff Gorman |
 | Leo Schneider | Dick Latessa |
+| Unnamed role | Susan Browning |
+| Unnamed role | David Groh |
+| Unnamed role | Delphi Harrington |
+| Unnamed role | Dick Latessa |
+| Unnamed role | Laurence Luckinbill |
+| Unnamed role | Richard Zavaglia |
+| Unnamed role | Marilyn Redfield |
+| Unnamed role | Robin Strasser |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| George Schneider; Leo Schneider | Dick Latessa | Understudy/Swing |
+| Jennie Malone | Andrea Adler | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Faye Medwick; Jennie Malone | Beverly Ballard | Replacement Performer |
+| Faye Medwick; Jennie Malone | Debra Mooney | Replacement Performer |
+| George Schneider; Leo Schneider | George Guidall | Replacement Performer |
+| George Schneider; Leo Schneider | Robert Silver | Replacement Performer |
 
 ## Music
 
@@ -283,12 +424,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herbert Ross |
 | director | Herbert Ross |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Tharon Musser |
+| Scenic Design | William Ritman |
 | costume designer | Noel Taylor |
 | lighting designer | Tharon Musser |
 | scenic designer | William Ritman |
@@ -297,6 +442,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Leo K Cohen, Susan Bell |
+| General Manager | Jose Véga |
+| Press Representative | Bill Evans, Howard Atlee |
+| Producer | Emanuel Azenberg |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producer | Leslie Butler |
 | casting | Barry Moss |
@@ -309,6 +460,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Charles Blackwell, David Taylor |
+| Stage Manager | Beverley Randolph, Lani Sundsten |
 | production stage manager | David Taylor |
 | stage manager | Lani Sundsten |
 
@@ -320,6 +473,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Master Propertyman | Laura Koch |
+| Photographer | Martha Swope |
+| Production Supervisor | Martin Herzer |
+| World Premiere | Center Theatre Group |
+| Writer | Neil Simon |
 | assistant to mr. ritman | Carole Lee Carroll |
 | assistant to mr. ross | Tony Elmaleh |
 | assistant to mr. taylor | Lawrence Friedman |
@@ -356,15 +514,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

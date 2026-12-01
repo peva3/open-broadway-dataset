@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-04-22"
-  closing: null
+  closing: "1937-04-24"
 counts:
   previews: null
   performances: 4
@@ -22,7 +22,7 @@ venues:
     - name: "John Golden Theatre"
       city: "New York"
       start: "1937-04-22"
-      end: null
+      end: "1937-04-24"
       note: null
   pre_broadway:
     flagged: false
@@ -135,12 +135,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ambassador; Call Boy"
+      performer: "Arnaud De Bordes"
+      person_id: "6676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Nurse; The Young Lady"
+      performer: "Sandra Kostner"
+      person_id: "98490"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Dickson Morgan"
+      person_id: "23558"
+    - department: "direction"
+      role: "Staging"
       name: "Dickson Morgan"
       person_id: "23558"
     - department: "design"
@@ -151,8 +169,22 @@ people:
       role: "costume designer"
       name: "Ellis Porter"
       person_id: "30109"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ellis Porter"
+      person_id: "30109"
   producers:
     - role: "producer"
+      name: "Irving Schachtel"
+      person_id: "48799"
+    - role: "Producer"
+      name: "Jack Quigley"
+      person_id: "50576"
+    - role: "Producer"
       name: "Irving Schachtel"
       person_id: "48799"
   crew: []
@@ -190,7 +222,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -229,12 +260,13 @@ A curtain call (often known as a walkdown or a final bow) occurs at the end of a
 | --- | --- |
 | Opened | 1937-04-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-04-24 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -247,6 +279,7 @@ No pre-Broadway engagement recorded.
 | Alberto | Brewster Board |
 | Alesandro Casella | Auguste Aramini |
 | Ambassador | Arnaud De Bordes |
+| Ambassador; Call Boy | Arnaud De Bordes |
 | Anna | Michelette Burani |
 | Antonio Sebastiano | Guido Nadzo |
 | Doctor Conti | Mortimer Weldon |
@@ -257,6 +290,7 @@ No pre-Broadway engagement recorded.
 | Reno Rizzo | Selena Royle |
 | Sister | Frances Reinhart |
 | The Interne | Tommy Mudell |
+| The Nurse; The Young Lady | Sandra Kostner |
 | The Princess | Marie Curtis |
 | The Young Lady | Sandra Kostner |
 
@@ -266,6 +300,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -274,12 +312,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Dickson Morgan |
 | director (staging) | Dickson Morgan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ellis Porter |
+| Scenic Design | Cleon Throckmorton |
 | costume designer | Ellis Porter |
 | scenic designer | Cleon Throckmorton |
 
@@ -287,6 +328,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Irving Schachtel, Jack Quigley |
 | producer | Irving Schachtel |
 
 ## Stage Crew
@@ -301,6 +343,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | LeRoy Bailey |
 | playwright | Le Roy Bailey |
 
 ## Box Office
@@ -321,7 +364,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

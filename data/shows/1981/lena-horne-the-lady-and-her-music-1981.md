@@ -7,13 +7,13 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-04-30"
   opening: "1981-05-12"
-  closing: null
+  closing: "1982-06-30"
 counts:
-  previews: null
+  previews: 13
   performances: 333
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Nederlander Theatre"
       city: "New York"
       start: "1981-05-12"
-      end: null
+      end: "1982-06-30"
       note: null
   pre_broadway:
     flagged: false
@@ -72,7 +72,47 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Lena Horne"
+      person_id: "65943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clare Bathé"
+      person_id: "pbp-clarebathe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vondie Curtis Hall"
+      person_id: "108297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tyra Ferrell"
+      person_id: "106358"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "[Alternate]"
+      performer: "Deborah Lynn Bridges"
+      person_id: "22697"
+      covers: null
+      start: null
+      end: null
+    - character: "[Alternate]"
+      performer: "Peter Oliver Norman"
+      person_id: "89365"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -84,8 +124,24 @@ people:
       role: "musical director"
       name: "Harold Wheeler"
       person_id: "43476"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Conductor"
+      name: "Coleridge Taylor Perkinson"
+      person_id: "19281"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Linda Twine"
+      person_id: "67833"
     - department: "direction"
       role: "director (staging)"
+      name: "Arthur Faria"
+      person_id: "6989"
+    - department: "direction"
+      role: "Staging"
       name: "Arthur Faria"
       person_id: "6989"
     - department: "design"
@@ -108,6 +164,26 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gropman"
+      person_id: "21800"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Sound Design"
+      name: "Robert Maybaum"
+      person_id: "94508"
+    - department: "design"
+      role: "Hair Design"
+      name: "Phyllis Della"
+      person_id: "90032"
   producers:
     - role: "producer"
       name: "Fred Walker"
@@ -115,6 +191,15 @@ people:
     - role: "producer (in association with)"
       name: "Sherman Sneed"
       person_id: "99799"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Michael Frazier"
+      person_id: "78674"
+    - role: "Producer"
+      name: "Fred Walker"
+      person_id: "36696"
   crew:
     - role: "stage manager"
       name: "Jack Gianino"
@@ -122,12 +207,46 @@ people:
     - role: "production stage manager"
       name: "Joe Lorden"
       person_id: "56387"
+    - role: "Production Stage Manager"
+      name: "Joe Lorden"
+      person_id: "56387"
+    - role: "Stage Manager"
+      name: "Jack Gianino"
+      person_id: "50267"
   orchestra:
     - instrument: "bass - lena's trio"
       performer: "Bob Cranshaw"
       person_id: "11965"
       chair: null
-  replacements: []
+    - instrument: "Bass - Lena's Trio"
+      performer: "Bob Cranshaw"
+      person_id: "11965"
+      chair: null
+    - instrument: "Drums - Lena's Trio"
+      performer: "Grady Tate"
+      person_id: "41756"
+      chair: null
+    - instrument: "Guitar - Lena's Trio"
+      performer: "Steve Bargonetti"
+      person_id: "101475"
+      chair: null
+    - instrument: "Miss Horne's Wardrobe"
+      performer: "Georgio Sant'Angelo"
+      person_id: "pbp-georgiosantangelo"
+      chair: null
+    - instrument: "Miss Horne's appearance by arrangement with"
+      performer: "Sherman Sneed"
+      person_id: "99799"
+      chair: null
+    - instrument: "Miss Horne's appearance by arrangement with"
+      performer: "Ralph Harris"
+      person_id: "91078"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Julia Lema"
+      person_id: "60984"
+      character: "Understudy"
 box_office:
   source: null
   first_week: null
@@ -157,13 +276,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -188,13 +303,14 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1981-05-12 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1981-04-30 |
+| Previews | 13 |
+| Closed | 1982-06-30 |
 | Performances | 333 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Nederlander Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -210,17 +326,33 @@ No pre-Broadway engagement recorded.
 | Performer | Deborah Lynn Bridges |
 | Performer | Lena Horne |
 | Performer | Peter Oliver Norman |
+| Unnamed role | Tyra Ferrell |
+| Unnamed role | Vondie Curtis Hall |
+| Unnamed role | Lena Horne |
+| Unnamed role | Clare Bathé |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| [Alternate] | Deborah Lynn Bridges | [Alternate] |
+| [Alternate] | Peter Oliver Norman | [Alternate] |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Julia Lema | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Linda Twine |
+| Conductor | Coleridge Taylor Perkinson |
+| Musical Director | Harold Wheeler |
 | conductor | Coleridge Taylor Perkinson |
 | musical director | Harold Wheeler |
 
@@ -228,12 +360,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Faria |
 | director (staging) | Arthur Faria |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stanley Simmons |
+| Hair Design | Phyllis Della |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | David Gropman |
+| Sound Design | Robert Maybaum |
 | costume designer | Stanley Simmons |
 | hair designer | Phyllis Della |
 | lighting designer | Thomas Skelton |
@@ -244,6 +382,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | Sheila R Phillips |
+| General Manager | James Walsh |
+| General Press Representative | Joshua Ellis, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
+| Producer | Fred Walker, James M Nederlander, Michael Frazier |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Sheila R Phillips |
 | general manager | James Walsh |
@@ -255,6 +398,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Joe Lorden |
+| Stage Manager | Jack Gianino |
 | production stage manager | Joe Lorden |
 | stage manager | Jack Gianino |
 
@@ -262,12 +407,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass - Lena's Trio | Bob Cranshaw |
+| Drums - Lena's Trio | Grady Tate |
+| Guitar - Lena's Trio | Steve Bargonetti |
+| Miss Horne's Wardrobe | Georgio Sant'Angelo |
+| Miss Horne's appearance by arrangement with | Ralph Harris, Sherman Sneed |
 | bass - lena's trio | Bob Cranshaw |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Dance Captain | Peter Oliver Norman |
+| Music Consultant | Luther Henderson |
+| Musician | Cecil Bridgewater, Craig S. Harris, Frank Gordon, Glenn Drewes, Harold Vick, J.D. Parran, Jr., Jack Jeffers, Julema, Julia Lema, Lance K. Hardy, Linda Twine, Mort Silver, Peter Gordon, Roger Rosenberg, Warren Smith |
+| Photographer | Martha Swope |
+| Produced in Association with | Jack Lawrence, Sherman Sneed |
 | dance captain | Peter Oliver Norman |
 | musician | Harold Vick |
 | production assistant | Brenda Braxton |
@@ -292,16 +447,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

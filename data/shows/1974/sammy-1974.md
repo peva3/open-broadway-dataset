@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1974-04-23"
-  closing: null
+  closing: "1974-05-04"
 counts:
   previews: null
   performances: 14
@@ -22,7 +22,7 @@ venues:
     - name: "Uris Theatre"
       city: "New York"
       start: "1974-04-23"
-      end: null
+      end: "1974-05-04"
       note: null
   pre_broadway:
     flagged: false
@@ -44,6 +44,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Freda Payne"
+      person_id: "pbp-fredapayne"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -52,8 +59,19 @@ people:
       role: "conductor"
       name: "George Rhodes"
       person_id: "39309"
+    - department: "music"
+      role: "Conductor"
+      name: "George Rhodes"
+      person_id: "39309"
+    - department: "direction"
+      role: "Director"
+      name: "Darrell Giddens"
+      person_id: "pbp-darrellgiddens"
   producers:
     - role: "producer"
+      name: "The Nederlander Organization"
+      person_id: "103852"
+    - role: "Producer"
       name: "The Nederlander Organization"
       person_id: "103852"
   crew: []
@@ -92,7 +110,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -122,12 +139,13 @@ sources:
 | --- | --- |
 | Opened | 1974-04-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1974-05-04 |
 | Performances | 14 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Uris Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -139,6 +157,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Performer | Nicholas Brothers |
 | Performer | Sammy Davis Jr. |
+| Performer | Freda Payne |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -146,15 +165,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | George Rhodes |
 | conductor | George Rhodes |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Darrell Giddens |
 
 ## Design
 
@@ -164,6 +190,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Anne Obert Weinberg, Ellen Levene, Michael Alpert |
+| Press Representative | Anne Obert Weinberg, Ellen Levene, Michael Alpert |
+| Producer | The Nederlander Organization |
 | press representative | Anne Obert Weinberg |
 | producer | The Nederlander Organization |
 
@@ -177,7 +206,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Produced in association with | Sy Marsh |
 
 ## Box Office
 
@@ -197,7 +228,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

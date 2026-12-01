@@ -450,6 +450,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Denny"
+      performer: "Jimmy Lydon"
+      person_id: "55676"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -458,8 +465,16 @@ people:
       role: "composer (incidental music)"
       name: "Hans Bruno Meyer"
       person_id: "43092"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Hans Bruno Meyer"
+      person_id: "43092"
     - department: "direction"
       role: "director (staging)"
+      name: "Leo Bulgakov"
+      person_id: "66044"
+    - department: "direction"
+      role: "Staging"
       name: "Leo Bulgakov"
       person_id: "66044"
     - department: "design"
@@ -470,10 +485,25 @@ people:
       role: "scenic designer"
       name: "Walter Walden"
       person_id: "109354"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Walter Walden"
+      person_id: "109354"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mary Merrill"
+      person_id: "76110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Federal Theatre Project of The WPA"
+      person_id: "pbp-federaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -539,6 +569,7 @@ sources:
 | --- | --- |
 | Opened | 1938-03-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1938-11-05 |
 | Performances | 161 |
 | Intermissions | 0 |
@@ -561,6 +592,7 @@ No pre-Broadway engagement recorded.
 | Colonel Rutledge | Gustave Gordon |
 | David Rutledge | Robert Miller |
 | Denny | Jimmie Lydon |
+| Denny | Jimmy Lydon |
 | Denton Offut | Paul Byron |
 | Dr. Allen | Henry Buckler |
 | Emory Potter | Robert Robson |
@@ -621,22 +653,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Hans Bruno Meyer |
 | composer (incidental music) | Hans Bruno Meyer |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Leo Bulgakov |
 | director (staging) | Leo Bulgakov |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mary Merrill |
+| Lighting Design | Feder |
+| Scenic Design | Walter Walden |
 | costume designer | Mary Merrill |
 | scenic designer | Walter Walden |
 
@@ -644,6 +685,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Federal Theatre Project of The WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -658,6 +700,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Morris Ankrum |
+| Writer | Ellsworth Prouty Conkle |
 | playwright | Ellsworth Prouty Conkle |
 | production supervisor | Morris Ankrum |
 

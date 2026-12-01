@@ -10,24 +10,24 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-02-07"
   opening: "1980-02-14"
   closing: "1980-11-30"
 counts:
-  previews: null
+  previews: 8
   performances: 333
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Minskoff Theatre"
+      city: "New York"
+      start: "1980-02-14"
+      end: "1980-11-30"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Kennedy Center [Opera House]"
-        city: "Washington"
-        start: "1980-02-14"
-        end: "1980-11-30"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -346,7 +346,116 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Gee-Tar"
+      performer: "George Russell"
+      person_id: "39341"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Action; Riff"
+      performer: "William Mead"
+      person_id: "pbp-williammead"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Nancy Butchko"
+      person_id: "83433"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Snowboy"
+      performer: "Richard Caceres"
+      person_id: "92570"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Baby John; Mouth Piece; Snowboy"
+      performer: "Tim O'Keefe"
+      person_id: "104980"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Deal; Riff"
+      performer: "Cleve Asbury"
+      person_id: "19007"
+      covers: null
+      start: null
+      end: null
+    - character: "Doc; Schrank"
+      performer: "John Bentley"
+      person_id: "56893"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria"
+      performer: "Harolyn Blackwell"
+      person_id: "43495"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony"
+      performer: "Stephen Bogardus"
+      person_id: "101205"
+      covers: null
+      start: null
+      end: null
+    - character: "Anybodys"
+      performer: "Nancy Louise Chismar"
+      person_id: "83532"
+      covers: null
+      start: null
+      end: null
+    - character: "Anita; Rosalia"
+      performer: "Marlène Danielle"
+      person_id: "74903"
+      covers: null
+      start: null
+      end: null
+    - character: "A-Rab"
+      performer: "Mark Fotopoulos"
+      person_id: "74632"
+      covers: null
+      start: null
+      end: null
+    - character: "Action; Gladhand"
+      performer: "Reed Jones"
+      person_id: "91948"
+      covers: null
+      start: null
+      end: null
+    - character: "Chino"
+      performer: "Mark Morales"
+      person_id: "74736"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernardo"
+      performer: "Michael Rivera"
+      person_id: "79113"
+      covers: null
+      start: null
+      end: null
+    - character: "Krupke"
+      performer: "Jake Turner"
+      person_id: "51107"
+      covers: null
+      start: null
+      end: null
+    - character: "Graziella"
+      performer: "Frankie Wade"
+      person_id: "36152"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria"
+      performer: "Chris Wheeler"
+      person_id: "17783"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -370,6 +479,30 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "John L DeMain"
+      person_id: "57920"
+    - department: "music"
+      role: "Musical Director"
+      name: "Don Jennings"
+      person_id: "23997"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "James Stenborg"
+      person_id: "52177"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Irwin Kostal"
+      person_id: "48834"
     - department: "direction"
       role: "director (book)"
       name: "Gerald Freedman"
@@ -386,6 +519,30 @@ people:
       role: "choreographer (co-choreographer)"
       name: "Peter Gennaro"
       person_id: "89167"
+    - department: "direction"
+      role: "Director"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Book Co-Director"
+      name: "Gerald Freedman"
+      person_id: "39870"
+    - department: "direction"
+      role: "Co-Choreographer"
+      name: "Peter Gennaro"
+      person_id: "89167"
+    - department: "direction"
+      role: "Choreography Reproduced with the Assistance of"
+      name: "Tom Abbott"
+      person_id: "105270"
+    - department: "direction"
+      role: "Choreography Reproduced with the Assistance of"
+      name: "Lee Theodore"
+      person_id: "65748"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -402,6 +559,22 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
   producers:
     - role: "associate producer"
       name: "Allan Tessler"
@@ -415,6 +588,27 @@ people:
     - role: "producer (in association with)"
       name: "Zev Bufman"
       person_id: "112585"
+    - role: "Producer"
+      name: "Gladys Nederlander"
+      person_id: "40848"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Associate Producer"
+      name: "Allan Tessler"
+      person_id: "3719"
+    - role: "Associate Producer"
+      name: "Steven Jacobson"
+      person_id: "pbp-stevenjacobson"
+    - role: "Associate Producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
+    - role: "Executive Producer"
+      name: "Ruth Mitchell"
+      person_id: "97326"
   crew:
     - role: "assistant stage manager"
       name: "Arlene Grayson"
@@ -425,8 +619,25 @@ people:
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Production Stage Manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+    - role: "Stage Manager"
+      name: "Brenna Krupa"
+      person_id: "12747"
+    - role: "Assistant Stage Manager"
+      name: "Arlene Grayson"
+      person_id: "6573"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Mary Elizabeth Mastrantonio"
+      person_id: "75727"
+      character: "Maria"
+    - role: "Replacement Performer"
+      name: "John Sloman"
+      person_id: "58569"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -501,18 +712,12 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -533,7 +738,7 @@ sources:
 
 # West Side Story
 
-*Revival musical · opened 14 February 1980 at the Kennedy Center [Opera House], Washington*
+*Revival musical · opened 14 February 1980 at the Minskoff Theatre, New York*
 
 ## Summary
 
@@ -546,21 +751,18 @@ The original 1957 Broadway production, directed and choreographed by Robbins, ma
 | Field | Value |
 | --- | --- |
 | Opened | 1980-02-14 |
-| Previewed from | — |
+| Previewed from | 1980-02-07 |
+| Previews | 8 |
 | Closed | 1980-11-30 |
 | Performances | 333 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Minskoff Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Kennedy Center [Opera House] | Washington | 1980-02-14 | 1980-11-30 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -583,6 +785,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Estella | Marlène Danielle |
 | Francisca | Harolyn Blackwell |
 | Gee-Tar | G Russell Weilandich |
+| Gee-Tar | George Russell |
 | Gladhand | Jake Turner |
 | Graziella | Georganna Mills |
 | Indio | Darryl Tribble |
@@ -616,12 +819,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A-Rab | Mark Fotopoulos | Understudy/Swing |
+| Action; Gladhand | Reed Jones | Understudy/Swing |
+| Action; Riff | William Mead | Understudy/Swing |
+| Anita; Rosalia | Marlène Danielle | Understudy/Swing |
+| Anybodys | Nancy Louise Chismar | Understudy/Swing |
+| Bernardo | Michael Rivera | Understudy/Swing |
+| Big Deal; Riff | Cleve Asbury | Understudy/Swing |
+| Chino | Mark Morales | Understudy/Swing |
+| Doc; Schrank | John Bentley | Understudy/Swing |
+| Graziella | Frankie Wade | Understudy/Swing |
+| Krupke | Jake Turner | Understudy/Swing |
+| Maria | Chris Wheeler | Understudy/Swing |
+| Maria | Harolyn Blackwell | Understudy/Swing |
+| Swing | Nancy Butchko | Understudy/Swing |
+| Swing; Baby John; Mouth Piece; Snowboy | Tim O'Keefe | Understudy/Swing |
+| Swing; Snowboy | Richard Caceres | Understudy/Swing |
+| Tony | Stephen Bogardus | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Maria | Mary Elizabeth Mastrantonio | Replacement Performer |
+| Performer | John Sloman | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | James Stenborg |
+| Music Orchestrations | Irwin Kostal, Leonard Bernstein, Sid Ramin |
+| Musical Director | Don Jennings, John L DeMain |
 | assistant musical director | Jim Stenborg |
 | composer | Leonard Bernstein |
 | lyricist | Stephen Sondheim |
@@ -632,6 +863,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Co-Director | Gerald Freedman |
+| Choreographer | Jerome Robbins |
+| Choreography Reproduced with the Assistance of | Lee Theodore, Tom Abbott |
+| Co-Choreographer | Peter Gennaro |
+| Director | Jerome Robbins |
 | choreographer | Jerome Robbins |
 | choreographer (co-choreographer) | Peter Gennaro |
 | choreographer (recreation) | Lee Theodore |
@@ -641,6 +877,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Smith |
+| Sound Design | Jack Mann |
 | costume designer | Irene Sharaff |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -650,6 +890,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Lawrence Weiner, Lawrence Weiner And Associates |
+| Associate Producer | Allan Tessler, Steven Jacobson, Stewart F Lane |
+| Casting | Barry Moss, Julie Hughes, TNI Casting |
+| Company Manager | Michael Lonergan |
+| Executive Producer | Ruth Mitchell |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Hunt / Pucci Associates |
+| Press Representative | Clarence Alsopp, Jim Sapp |
+| Producer | Gladys Nederlander, James M Nederlander, The John F. Kennedy Center for the Performing Arts |
 | advertising | Ash  LeDonne |
 | associate producer | Allan Tessler |
 | casting | Barry Moss |
@@ -664,6 +913,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Arlene Grayson |
+| Production Stage Manager | Patrick Horrigan |
+| Stage Manager | Brenna Krupa |
 | assistant stage manager | Arlene Grayson |
 | production stage manager | Patrick Horrigan |
 | stage manager | Brenna Krupa |
@@ -676,6 +928,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Arthur Laurents |
+| Conception | Jerome Robbins |
+| Costumes Executed | Barbara Matera |
+| Dance Captain | Richard Caceres |
+| Lighting Executed | Nananne Porcher |
+| Lyrics | Stephen Sondheim |
+| Music | Leonard Bernstein |
+| Music Contractor | Paul Gemignani |
+| NOI Directing Intern | Stephen Helper |
+| Photographer | Martha Swope, Roger Greenawalt |
+| Produced in Association With | Zev Buffman |
+| Scenery Executed | Theatre Techniques, Inc. |
 | bookwriter | Arthur Laurents |
 | dance captain | Richard Caceres |
 | lighting (execution) | Nananne Porcher |
@@ -716,16 +980,12 @@ The next day, Maria is in a very happy mood at the bridal shop, as she anticipat
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

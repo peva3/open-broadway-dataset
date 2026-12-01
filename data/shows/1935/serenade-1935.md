@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-03-01"
-  closing: null
+  closing: "1935-03-17"
 counts:
   previews: null
   performances: 0
@@ -22,7 +22,7 @@ venues:
     - name: "Adelphi Theatre"
       city: "New York"
       start: "1935-03-01"
-      end: null
+      end: "1935-03-17"
       note: null
   pre_broadway:
     flagged: false
@@ -42,14 +42,28 @@ people:
       role: "choreographer"
       name: "George Balanchine"
       person_id: "38332"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
     - department: "design"
       role: "costume designer"
+      name: "Paul Tchelichew"
+      person_id: "88041"
+    - department: "design"
+      role: "Costume Design"
       name: "Paul Tchelichew"
       person_id: "88041"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Jolson Theatre Musical Comedy Company"
+      person_id: "pbp-jolsontheatremusicalcomedycompany"
+    - role: "Producer"
+      name: "The American Ballet Company"
+      person_id: "pbp-theamericanballetcompany"
   crew: []
   orchestra: []
   replacements: []
@@ -86,7 +100,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -126,12 +139,13 @@ In music, a serenade (; also sometimes called a serenata, from the Italian) is a
 | --- | --- |
 | Opened | 1935-03-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-03-17 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Adelphi Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -145,6 +159,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -155,18 +173,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Balanchine |
 | choreographer | George Balanchine |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Tchelichew |
 | costume designer | Paul Tchelichew |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jolson Theatre Musical Comedy Company, The American Ballet Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -179,7 +200,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music | Peter Ilyich Tchaikovsky |
 
 ## Box Office
 
@@ -199,7 +222,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

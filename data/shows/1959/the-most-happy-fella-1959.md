@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "New York City Center"
+    - name: "City Center"
       city: "New York"
       start: "1959-02-10"
       end: "1959-02-22"
@@ -374,6 +374,160 @@ people:
       start: null
       end: null
       note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Clem"
+      performer: "Kenny Adams"
+      person_id: "63488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Country Girl; Waitress"
+      performer: "Jessica Albright"
+      person_id: "55145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors"
+      performer: "Lorrie Bentley"
+      person_id: "68774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Neighbor"
+      performer: "Mary Sue Berry"
+      person_id: "76280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors"
+      performer: "Jan Canada"
+      person_id: "52381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; The Priest"
+      performer: "Fred Conway"
+      person_id: "36354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Ciccio"
+      performer: "Michael Davis"
+      person_id: "78590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Neighbor's Lady"
+      performer: "Terry DeLiva"
+      person_id: "103530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Neighbor"
+      performer: "John Dorrin"
+      person_id: "57294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; City Boy"
+      performer: "Garold Gardner"
+      person_id: "37623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Neighbor; Waitress"
+      performer: "Gloria Kaye"
+      person_id: "41086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors"
+      performer: "Bob LaCrosse"
+      person_id: "12059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al; All the Neighbors and All the Neighbors' Neighbors; Neighbor"
+      performer: "Roy Lazarus"
+      person_id: "96568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Waitress"
+      performer: "Kitty Malone"
+      person_id: "64029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Max; Train Conductor"
+      performer: "Win Mayo"
+      person_id: "111916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Waitress"
+      performer: "Sherry McCutcheon"
+      person_id: "99828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; The Brakeman"
+      performer: "Sheldon Ossosky"
+      person_id: "99687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Neighbor"
+      performer: "Barbara Saxby"
+      person_id: "8375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Clem"
+      performer: "James Schlader"
+      person_id: "52135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Waitress"
+      performer: "Sybil Scotford"
+      person_id: "102479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Neighbor's Lady"
+      performer: "Maggie Task"
+      person_id: "71653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Neighbor"
+      performer: "George Zima"
+      person_id: "39638"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -386,6 +540,10 @@ people:
       role: "lyricist"
       name: "Frank Loesser"
       person_id: "35685"
+    - department: "music"
+      role: "Musical Director"
+      name: "Abba Bogin"
+      person_id: "513"
     - department: "direction"
       role: "choreographer (recreation)"
       name: "Arthur Partington"
@@ -398,6 +556,14 @@ people:
       role: "art director"
       name: "Watson Barrett"
       person_id: "109570"
+    - department: "direction"
+      role: "Original Choreography"
+      name: "Dania Krupska"
+      person_id: "20848"
+    - department: "direction"
+      role: "Choreography Re-Staging"
+      name: "Arthur Partington"
+      person_id: "7227"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -406,10 +572,25 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Center Light Opera Company"
+      person_id: "pbp-newyorkcitycenterlightoperacompany"
   crew:
     - role: "stage manager"
       name: "Bert Wood"
@@ -417,6 +598,12 @@ people:
     - role: "production stage manager"
       name: "Chet O'Brien"
       person_id: "17575"
+    - role: "Production Stage Manager"
+      name: "Chet O'Brien"
+      person_id: "17575"
+    - role: "Stage Manager"
+      name: "Bert Wood"
+      person_id: "9941"
   orchestra: []
   replacements: []
 box_office:
@@ -449,7 +636,7 @@ awards:
     result: "nominated"
     recipient: "Edward Flynn"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-edwardflynn"
     productions:
       - "The Most Happy Fella - City Center Revival"
     production_ids:
@@ -492,7 +679,7 @@ sources:
 
 # The Most Happy Fella
 
-*Revival musical · opened 10 February 1959 at the New York City Center, New York*
+*Revival musical · opened 10 February 1959 at the City Center, New York*
 
 ## Summary
 
@@ -505,11 +692,12 @@ It was broadcast in a live telecast of The Ed Sullivan Show on Sunday, October 2
 | --- | --- |
 | Opened | 1959-02-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-02-22 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | New York City Center, New York |
+| Broadway theatre | City Center, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -520,7 +708,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Al; All the Neighbors and All the Neighbors' Neighbors; Neighbor | Roy Lazarus |
 | All the Neighbors and All the Neighbors' Neighbors | Bettye Jenkins |
+| All the Neighbors and All the Neighbors' Neighbors | Bob LaCrosse |
 | All the Neighbors and All the Neighbors' Neighbors | Del Horstmann |
 | All the Neighbors and All the Neighbors' Neighbors | Fred Conway |
 | All the Neighbors and All the Neighbors' Neighbors | Garold Gardner |
@@ -528,8 +718,10 @@ No pre-Broadway engagement recorded.
 | All the Neighbors and All the Neighbors' Neighbors | Jack McCann |
 | All the Neighbors and All the Neighbors' Neighbors | Jack McMinn |
 | All the Neighbors and All the Neighbors' Neighbors | James Senn |
+| All the Neighbors and All the Neighbors' Neighbors | Jan Canada |
 | All the Neighbors and All the Neighbors' Neighbors | Jeanne Schlegel |
 | All the Neighbors and All the Neighbors' Neighbors | Jessica Albright |
+| All the Neighbors and All the Neighbors' Neighbors | Lorrie Bentley |
 | All the Neighbors and All the Neighbors' Neighbors | Mary Anne Heitzig |
 | All the Neighbors and All the Neighbors' Neighbors | Mary Sue Berry |
 | All the Neighbors and All the Neighbors' Neighbors | Michael Scrittorale |
@@ -537,6 +729,24 @@ No pre-Broadway engagement recorded.
 | All the Neighbors and All the Neighbors' Neighbors | Roy Lazarus |
 | All the Neighbors and All the Neighbors' Neighbors | Shelia Swenson |
 | All the Neighbors and All the Neighbors' Neighbors | Sherry McCutcheon |
+| All the Neighbors and All the Neighbors' Neighbors; Ciccio | Michael Davis |
+| All the Neighbors and All the Neighbors' Neighbors; City Boy | Garold Gardner |
+| All the Neighbors and All the Neighbors' Neighbors; Clem | James Schlader |
+| All the Neighbors and All the Neighbors' Neighbors; Clem | Kenny Adams |
+| All the Neighbors and All the Neighbors' Neighbors; Country Girl; Waitress | Jessica Albright |
+| All the Neighbors and All the Neighbors' Neighbors; Max; Train Conductor | Win Mayo |
+| All the Neighbors and All the Neighbors' Neighbors; Neighbor | George Zima |
+| All the Neighbors and All the Neighbors' Neighbors; Neighbor | John Dorrin |
+| All the Neighbors and All the Neighbors' Neighbors; Neighbor | Mary Sue Berry |
+| All the Neighbors and All the Neighbors' Neighbors; Neighbor | Barbara Saxby |
+| All the Neighbors and All the Neighbors' Neighbors; Neighbor's Lady | Terry DeLiva |
+| All the Neighbors and All the Neighbors' Neighbors; Neighbor's Lady | Maggie Task |
+| All the Neighbors and All the Neighbors' Neighbors; Neighbor; Waitress | Gloria Kaye |
+| All the Neighbors and All the Neighbors' Neighbors; The Brakeman | Sheldon Ossosky |
+| All the Neighbors and All the Neighbors' Neighbors; The Priest | Fred Conway |
+| All the Neighbors and All the Neighbors' Neighbors; Waitress | Sybil Scotford |
+| All the Neighbors and All the Neighbors' Neighbors; Waitress | Kitty Malone |
+| All the Neighbors and All the Neighbors' Neighbors; Waitress | Sherry McCutcheon |
 | Ciccio | Michael Davis |
 | Clem | James Schlader |
 | Cleo | Libi Staiger |
@@ -576,10 +786,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Abba Bogin |
 | lyricist | Frank Loesser |
 | musical director | Abba Bogin |
 
@@ -587,6 +802,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography Re-Staging | Arthur Partington |
+| Original Choreography | Dania Krupska |
 | art director | Watson Barrett |
 | choreographer (recreation) | Arthur Partington |
 | director | Dania Krupska |
@@ -595,6 +812,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Ruth Morley |
 | scenic designer | Jo Mielziner |
 
@@ -602,6 +822,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Tom Trenkle |
+| Producer | New York City Center Light Opera Company |
 | press representative | Tom Trenkle |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -609,6 +831,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Chet O'Brien |
+| Stage Manager | Bert Wood |
 | production stage manager | Chet O'Brien |
 | stage manager | Bert Wood |
 
@@ -620,6 +844,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Art Direction | Watson Barratt |
+| Entire production directed and supervised | Dania Krupska |
+| Libretto | Frank Loesser |
+| Lyrics | Frank Loesser |
+| Music | Frank Loesser |
+| Technical Crew | Edward Flynn |
 | source material (based on film) | Sidney Howard |
 
 ## Box Office

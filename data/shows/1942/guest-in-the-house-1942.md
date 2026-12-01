@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Aunt Martha Proctor"
+      performer: "Katherine Emmett"
+      person_id: "62248"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,12 +143,26 @@ people:
       role: "director (staging)"
       name: "Reginald Denham"
       person_id: "92035"
+    - department: "direction"
+      role: "Staging"
+      name: "Reginald Denham"
+      person_id: "92035"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Stephen Ames"
+      person_id: "101190"
+    - role: "Producer"
+      name: "Paul Ames"
+      person_id: "pbp-paulames"
+    - role: "Producer"
       name: "Stephen Ames"
       person_id: "101190"
   crew: []
@@ -209,6 +230,7 @@ sources:
 | --- | --- |
 | Opened | 1942-02-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-07-04 |
 | Performances | 153 |
 | Intermissions | 0 |
@@ -226,6 +248,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ann Proctor | Louise Campbell |
 | Aunt Martha Proctor | Katherine Emmet |
+| Aunt Martha Proctor | Katherine Emmett |
 | Cam Tracy | J Robert Breton |
 | Dan Proctor | William Prince |
 | Douglas Proctor | Leon Ames |
@@ -245,6 +268,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -253,18 +280,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Paul Ames, Stephen Ames |
 | producer | Stephen Ames |
 
 ## Stage Crew
@@ -279,6 +309,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Story | Katherine Albert |
+| Writer | Dale Eunson, Hagar Wilde |
 | playwright | Hagar Wilde |
 
 ## Box Office

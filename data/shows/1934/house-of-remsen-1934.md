@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-04-02"
-  closing: null
+  closing: "1934-04-28"
 counts:
   previews: null
   performances: 34
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1934-04-02"
-      end: null
+      end: "1934-04-28"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Laura Remsen; Vivienne Remsen"
+      performer: "Francesca Bruning"
+      person_id: "34895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Remsen"
+      performer: "James Kirkwood"
+      person_id: "51756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leslie Stokes"
+      performer: "Albert Dekker"
+      person_id: "2062"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,11 +157,22 @@ people:
       role: "director (staging)"
       name: "Nicholas Soussanin"
       person_id: "84617"
+    - department: "direction"
+      role: "Staging"
+      name: "Nicholas Soussanin"
+      person_id: "84617"
     - department: "design"
       role: "scenic designer"
       name: "Vail Studios"
       person_id: "106521"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Vail Scenic Construction Co."
+      person_id: "pbp-vailscenicconstructionco"
+  producers:
+    - role: "Producer"
+      name: "Nicholas Soussanin"
+      person_id: "84617"
   crew: []
   orchestra: []
   replacements: []
@@ -177,7 +209,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -207,12 +238,13 @@ sources:
 | --- | --- |
 | Opened | 1934-04-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-04-28 |
 | Performances | 34 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -222,6 +254,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Arthur Remsen | James Kirkwood |
 | Arthur Remsen | "ii" James Kirkwood |
 | Charles Langdon | Houston Richards |
 | Clara Collins | Leota Diesel |
@@ -230,6 +263,8 @@ No pre-Broadway engagement recorded.
 | Harriett Langdon | Ellen Lowe |
 | John Crooks | Karl Swenson |
 | Laura Remsen | Francesca Bruning |
+| Laura Remsen; Vivienne Remsen | Francesca Bruning |
+| Leslie Stokes | Albert Dekker |
 | Leslie Stokes | Albert Van Dekker |
 | Lona Banner | Virginia Curley |
 | Mabel Crooks | Julia Bruner |
@@ -243,6 +278,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -251,17 +290,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Nicholas Soussanin |
 | director (staging) | Nicholas Soussanin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Vail Scenic Construction Co. |
 | scenic designer | Vail Studios |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Nicholas Soussanin |
 
 ## Stage Crew
 
@@ -275,6 +318,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Marie Baumer, Nicholas Soussanin, William J Perlman |
 | playwright | Nicholas Soussanin |
 
 ## Box Office
@@ -295,7 +339,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

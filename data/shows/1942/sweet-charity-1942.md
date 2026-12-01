@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miss Beulah Ogilvie"
+      performer: "Jane Seymour"
+      person_id: "pbp-janeseymour"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,12 +171,23 @@ people:
       role: "director"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
   producers:
     - role: "producer"
+      name: "Alfred Bloomingdale"
+      person_id: "2876"
+    - role: "Producer"
       name: "Alfred Bloomingdale"
       person_id: "2876"
   crew: []
@@ -245,6 +263,7 @@ The musical premiered on Broadway in 1966, where it was nominated for nine Tony 
 | --- | --- |
 | Opened | 1942-12-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-01-02 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -264,6 +283,7 @@ No pre-Broadway engagement recorded.
 | Harry Trott | Philip Loeb |
 | John Dexter | John Kirk |
 | Jonathan Bates | Harlan Briggs |
+| Miss Beulah Ogilvie | Jane Seymour |
 | Mr. Beasley | Hans F Robert |
 | Mr. Hogarth | Leslie Litomy |
 | Mr. Merritt | John Adair |
@@ -285,6 +305,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -293,18 +317,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | director | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Alfred Bloomingdale |
 | producer | Alfred Bloomingdale |
 
 ## Stage Crew
@@ -319,6 +346,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Irving Brecher, Manuel Seff |
 | playwright | Manuel Seff |
 
 ## Box Office

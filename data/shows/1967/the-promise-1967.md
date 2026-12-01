@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-11-03"
   opening: "1967-11-14"
   closing: "1967-12-02"
 counts:
-  previews: null
+  previews: 12
   performances: 23
   intermissions: 0
 runtime_minutes: null
@@ -72,12 +72,41 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Marat (Marik)"
+      performer: "Ian McShane"
+      person_id: "47946"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lika"
+      performer: "Nancy Acly"
+      person_id: "83406"
+      covers: null
+      start: null
+      end: null
+    - character: "Leonidik"
+      performer: "DeVeren Bookwalter"
+      person_id: "22540"
+      covers: null
+      start: null
+      end: null
+    - character: "Marat (Marik)"
+      performer: "Leon Russom"
+      person_id: "66267"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Frank Hauser"
+      person_id: "35547"
+    - department: "direction"
+      role: "Director"
       name: "Frank Hauser"
       person_id: "35547"
     - department: "design"
@@ -88,8 +117,25 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Producer"
+      name: "Helen Bonfils"
+      person_id: "45023"
+    - role: "Producer"
+      name: "Peter Bridge"
+      person_id: "89045"
+    - role: "Producer"
       name: "Morton Gottlieb"
       person_id: "81933"
   crew:
@@ -97,6 +143,12 @@ people:
       name: "Warren Crane"
       person_id: "109491"
     - role: "stage manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
   orchestra: []
@@ -130,12 +182,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -161,7 +210,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1967-11-14 |
-| Previewed from | — |
+| Previewed from | 1967-11-03 |
+| Previews | 12 |
 | Closed | 1967-12-02 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -183,12 +233,21 @@ No pre-Broadway engagement recorded.
 | Lika | Nancy Acly |
 | Marat | Ian McShane |
 | Marat | Leon Russom |
+| Marat (Marik) | Ian McShane |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Leonidik | DeVeren Bookwalter | Understudy/Swing |
+| Lika | Nancy Acly | Understudy/Swing |
+| Marat (Marik) | Leon Russom | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -198,12 +257,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Hauser |
 | director | Frank Hauser |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Tharon Musser |
+| Scenic Design | William Ritman |
 | lighting designer | Tharon Musser |
 | scenic designer | William Ritman |
 
@@ -211,6 +273,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Dorothy Ross |
+| Producer | Helen Bonfils, Morton Gottlieb, Peter Bridge |
 | press representative | Dorothy Ross |
 | producer | Morton Gottlieb |
 
@@ -218,6 +282,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Warren Crane |
+| Stage Manager | Wayne Carson |
 | production stage manager | Warren Crane |
 | stage manager | Wayne Carson |
 
@@ -229,6 +295,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Ariadne Nicolaeff |
+| Writer | Aleksei Arbuzov |
 | playwright | Aleksei Arbuzov |
 
 ## Box Office
@@ -249,8 +317,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -258,7 +324,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

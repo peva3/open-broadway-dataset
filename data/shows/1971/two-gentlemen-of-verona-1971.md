@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-11-13"
   opening: "1971-12-01"
   closing: "1973-05-20"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1971-12-01"
       end: "1973-05-20"
@@ -269,7 +269,191 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Silvia"
+      performer: "Jonelle Allen"
+      person_id: "59224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hattie Winston"
+      person_id: "44657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Samuel E Wright"
+      person_id: "98331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joe Morton"
+      person_id: "56436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Marshall"
+      person_id: "64748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carlos Cestero"
+      person_id: "pbp-carloscestero"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chris Sarandon"
+      person_id: "17769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Verona and Milan"
+      performer: "Loretta Abbott"
+      person_id: "68579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Verona and Milan"
+      performer: "Paul DeJohn"
+      person_id: "87548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Verona and Milan"
+      performer: "Nancy Denning"
+      person_id: "83459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Verona and Milan"
+      performer: "Arthur Erickson"
+      person_id: "6982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Verona and Milan; Vissi D'Amore"
+      performer: "Georgyn Geetlein"
+      person_id: "39842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Verona and Milan; Member of Quartet; Milkmaid"
+      performer: "Sheila Gibbs"
+      person_id: "99628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Verona and Milan"
+      performer: "Edward Henkel"
+      person_id: "27966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Verona and Milan"
+      performer: "Jane Jaffe"
+      person_id: "52630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Verona and Milan; Member of Quartet"
+      performer: "Signa Joy"
+      person_id: "100219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Verona and Milan; Member of Quartet"
+      performer: "Kenneth Lowry"
+      person_id: "63393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Verona and Milan; Member of Quartet"
+      performer: "Sakinah Mahammud"
+      person_id: "pbp-sakinahmahammud"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thurio; Vissi D'Amore"
+      performer: "Frank O'Brien"
+      person_id: "35815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crab"
+      performer: "Phineas"
+      person_id: "pbp-phineas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Verona and Milan"
+      performer: "Madeleine Swift"
+      person_id: "71279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonio; Tavern Host"
+      performer: "Frederic Warriner"
+      person_id: "36842"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lucetta"
+      performer: "Stockard Channing"
+      person_id: "101777"
+      covers: null
+      start: null
+      end: null
+    - character: "Eglamour"
+      performer: "Jeff Goldblum"
+      person_id: "54177"
+      covers: null
+      start: null
+      end: null
+    - character: "Duke of Milan; Speed"
+      performer: "Don Jay"
+      person_id: "23996"
+      covers: null
+      start: null
+      end: null
+    - character: "Silvia"
+      performer: "Signa Joy"
+      person_id: "100219"
+      covers: null
+      start: null
+      end: null
+    - character: "Tavern Host; Antonio; Launce"
+      performer: "Phil Leeds"
+      person_id: "89594"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -285,6 +469,14 @@ people:
       role: "associate conductor"
       name: "Thomas Pierson"
       person_id: "104705"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Thomas Pierson"
+      person_id: "104705"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Harold Wheeler"
+      person_id: "43476"
     - department: "direction"
       role: "choreographer (additional choreography)"
       name: "Dennis Nahat"
@@ -299,6 +491,22 @@ people:
       person_id: "78024"
     - department: "direction"
       role: "assistant to the director"
+      name: "Nora Dunfee"
+      person_id: "85184"
+    - department: "direction"
+      role: "Director"
+      name: "Mel Shapiro"
+      person_id: "78024"
+    - department: "direction"
+      role: "Additional Musical Staging"
+      name: "Dennis Nahat"
+      person_id: "23059"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jean Erdman"
+      person_id: "53538"
+    - department: "direction"
+      role: "Assistant to the Director"
       name: "Nora Dunfee"
       person_id: "85184"
     - department: "design"
@@ -321,11 +529,41 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lawrence Metzler"
+      person_id: "65355"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "Hair Design"
+      name: "Nino Raffaello"
+      person_id: "85010"
+    - department: "design"
+      role: "Assistant Designer"
+      name: "John Kasarda"
+      person_id: "57861"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "associate producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
+    - role: "Associate Producer"
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
@@ -341,6 +579,18 @@ people:
     - role: "production stage manager"
       name: "R Derek Swire"
       person_id: "90648"
+    - role: "Production Stage Manager"
+      name: "R Derek Swire"
+      person_id: "90648"
+    - role: "Stage Manager"
+      name: "D W Koehler"
+      person_id: "20376"
+    - role: "Assistant Stage Manager"
+      name: "Anthony Neely"
+      person_id: "6220"
+    - role: "NYSF Production Manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
   orchestra:
     - instrument: "cello"
       performer: "Avron Coleman"
@@ -390,7 +640,151 @@ people:
       performer: "Skippy Schipani"
       person_id: "100396"
       chair: null
-  replacements: []
+    - instrument: "Guitar, Mandolin and Bass"
+      performer: "Everett Barksdale"
+      person_id: "33053"
+      chair: null
+    - instrument: "Trombone"
+      performer: "William Campbell"
+      person_id: "110354"
+      chair: null
+    - instrument: "Cello"
+      performer: "Avron Coleman"
+      person_id: "7864"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Ray Copeland"
+      person_id: "pbp-raycopeland"
+      chair: null
+    - instrument: "Viola"
+      performer: "Jean Dupouy"
+      person_id: "53526"
+      chair: null
+    - instrument: "Bass"
+      performer: "Gordon Edwards"
+      person_id: "41273"
+      chair: null
+    - instrument: "First Violin"
+      performer: "Fima Fidelman"
+      person_id: "33759"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Richard Harris"
+      person_id: "92797"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Thaddeus Jones"
+      person_id: "pbp-thaddeusjones"
+      chair: null
+    - instrument: "Mandolin, Classic Guitar and Bass Violin"
+      performer: "Scott Kuney"
+      person_id: "99009"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Billy Nichols"
+      person_id: "11592"
+      chair: null
+    - instrument: "Drums"
+      performer: "Bernard Purdie"
+      person_id: "9670"
+      chair: null
+    - instrument: "Second Violin"
+      performer: "Skippy Schipani"
+      person_id: "100396"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Gerry Thomas"
+      person_id: "40128"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "David Tofani"
+      person_id: "22350"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Christopher Cox"
+      person_id: "18046"
+      character: "Citizen of Verona and Milan"
+    - role: "Replacement Performer"
+      name: "Craig Richard Nelson"
+      person_id: "19989"
+      character: "Citizen of Verona and Milan"
+    - role: "Replacement Performer"
+      name: "Larry Giroux"
+      person_id: "64705"
+      character: "Citizen of Verona and Milan"
+    - role: "Replacement Performer"
+      name: "Larry Marshall"
+      person_id: "64748"
+      character: "Citizen of Verona and Milan"
+    - role: "Replacement Performer"
+      name: "Arnetia Walker"
+      person_id: "6684"
+      character: "Citizen of Verona and Milan"
+    - role: "Replacement Performer"
+      name: "Buena Rivera"
+      person_id: "pbp-buenarivera"
+      character: "Citizen of Verona and Milan"
+    - role: "Replacement Performer"
+      name: "Gregory V. Karliss"
+      person_id: "pbp-gregoryvkarliss"
+      character: "Citizen of Verona and Milan"
+    - role: "Replacement Performer"
+      name: "M.J. Quinn"
+      person_id: "pbp-mjquinn"
+      character: "Citizen of Verona and Milan"
+    - role: "Replacement Performer"
+      name: "Robbee Fian"
+      person_id: "pbp-robbeefian"
+      character: "Citizen of Verona and Milan"
+    - role: "Replacement Performer"
+      name: "Stanton Edghill"
+      person_id: "pbp-stantonedghill"
+      character: "Citizen of Verona and Milan"
+    - role: "Replacement Performer"
+      name: "Wendy Mansfield"
+      person_id: "pbp-wendymansfield"
+      character: "Citizen of Verona and Milan"
+    - role: "Replacement Performer"
+      name: "Taro Meyer"
+      person_id: "103101"
+      character: "Citizen of Verona and Milan; Lucetta"
+    - role: "Replacement Performer"
+      name: "Tiger Haynes"
+      person_id: "104897"
+      character: "Duke of Milan"
+    - role: "Replacement Performer"
+      name: "Elwoodson Williamson"
+      person_id: "30507"
+      character: "Duke of Milan"
+    - role: "Replacement Performer"
+      name: "Ellwoodson Williams"
+      person_id: "pbp-ellwoodsonwilliams"
+      character: "Duke of Milan"
+    - role: "Replacement Performer"
+      name: "Ed Linderman"
+      person_id: "26592"
+      character: "Eglamour"
+    - role: "Replacement Performer"
+      name: "Stockard Channing"
+      person_id: "101777"
+      character: "Julia"
+    - role: "Replacement Performer"
+      name: "Carol Jean Lewis"
+      person_id: "14744"
+      character: "Lucetta"
+    - role: "Replacement Performer"
+      name: "Sheila Gibbs"
+      person_id: "99628"
+      character: "Lucetta"
+    - role: "Replacement Performer"
+      name: "David Thomas"
+      person_id: "pbp-davidthomas"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Chelsey Uxbridge"
+      person_id: "pbp-chelseyuxbridge"
+      character: "Thurio"
 box_office:
   source: null
   first_week: null
@@ -495,11 +889,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -523,7 +915,7 @@ sources:
 
 # Two Gentlemen of Verona
 
-*Original musical · opened 01 December 1971 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 01 December 1971 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -535,12 +927,13 @@ The original Broadway production, in 1971, won the Tony Awards for Best Musical 
 | Field | Value |
 | --- | --- |
 | Opened | 1971-12-01 |
-| Previewed from | — |
+| Previewed from | 1971-11-13 |
+| Previews | unknown |
 | Closed | 1973-05-20 |
 | Performances | 614 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -553,6 +946,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Antonio | Frederic Warriner |
 | Antonio | Phil Leeds |
+| Antonio; Tavern Host | Frederic Warriner |
 | Citizen of Verona & Milan | Edward Henkel |
 | Citizen of Verona & Milan | Georgyn Geetlein |
 | Citizen of Verona & Milan | Jane Jaffe |
@@ -567,11 +961,24 @@ No pre-Broadway engagement recorded.
 | Citizen of Verona and Milan | Christopher Alden |
 | Citizen of Verona and Milan | Albert Insinnia |
 | Citizen of Verona and Milan | Douglas Brickhouse |
+| Citizen of Verona and Milan | Edward Henkel |
+| Citizen of Verona and Milan | Jane Jaffe |
 | Citizen of Verona and Milan | Jeff Goldblum |
+| Citizen of Verona and Milan | Loretta Abbott |
+| Citizen of Verona and Milan | Arthur Erickson |
+| Citizen of Verona and Milan | Madeleine Swift |
+| Citizen of Verona and Milan | Nancy Denning |
 | Citizen of Verona and Milan | Otis Sallid |
+| Citizen of Verona and Milan | Paul DeJohn |
 | Citizen of Verona and Milan | Richard De Russo |
 | Citizen of Verona and Milan | Roger Briant |
+| Citizen of Verona and Milan; Member of Quartet | Signa Joy |
+| Citizen of Verona and Milan; Member of Quartet | Kenneth Lowry |
+| Citizen of Verona and Milan; Member of Quartet | Sakinah Mahammud |
+| Citizen of Verona and Milan; Member of Quartet; Milkmaid | Sheila Gibbs |
+| Citizen of Verona and Milan; Vissi D'Amore | Georgyn Geetlein |
 | Crab | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Crab | Phineas |
 | Duke of Milan | Don Jay |
 | Duke of Milan | Norman Matlock |
 | Eglamour | Alvin Lum |
@@ -581,21 +988,63 @@ No pre-Broadway engagement recorded.
 | Member of Quartet | La La Brooks |
 | Milkmaid | Sheila Gibbs |
 | Proteus | Raul Julia |
+| Silvia | Jonelle Allen |
 | Speed | Jose Perez |
 | Sylvia | Jonelle Allen |
 | Thurio | Frank O'Brien |
+| Thurio; Vissi D'Amore | Frank O'Brien |
+| Unnamed role | Chris Sarandon |
+| Unnamed role | Hattie Winston |
+| Unnamed role | Joe Morton |
+| Unnamed role | Larry Marshall |
+| Unnamed role | Samuel E Wright |
+| Unnamed role | Carlos Cestero |
 | Valentine | Clifton Davis |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Duke of Milan; Speed | Don Jay | Understudy/Swing |
+| Eglamour | Jeff Goldblum | Understudy/Swing |
+| Lucetta | Stockard Channing | Understudy/Swing |
+| Silvia | Signa Joy | Understudy/Swing |
+| Tavern Host; Antonio; Launce | Phil Leeds | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Citizen of Verona and Milan | Christopher Cox | Replacement Performer |
+| Citizen of Verona and Milan | Craig Richard Nelson | Replacement Performer |
+| Citizen of Verona and Milan | Larry Giroux | Replacement Performer |
+| Citizen of Verona and Milan | Larry Marshall | Replacement Performer |
+| Citizen of Verona and Milan | Arnetia Walker | Replacement Performer |
+| Citizen of Verona and Milan | Buena Rivera | Replacement Performer |
+| Citizen of Verona and Milan | Gregory V. Karliss | Replacement Performer |
+| Citizen of Verona and Milan | M.J. Quinn | Replacement Performer |
+| Citizen of Verona and Milan | Robbee Fian | Replacement Performer |
+| Citizen of Verona and Milan | Stanton Edghill | Replacement Performer |
+| Citizen of Verona and Milan | Wendy Mansfield | Replacement Performer |
+| Citizen of Verona and Milan; Lucetta | Taro Meyer | Replacement Performer |
+| Duke of Milan | Tiger Haynes | Replacement Performer |
+| Duke of Milan | Elwoodson Williamson | Replacement Performer |
+| Duke of Milan | Ellwoodson Williams | Replacement Performer |
+| Eglamour | Ed Linderman | Replacement Performer |
+| Julia | Stockard Channing | Replacement Performer |
+| Lucetta | Carol Jean Lewis | Replacement Performer |
+| Lucetta | Sheila Gibbs | Replacement Performer |
+| Performer | David Thomas | Replacement Performer |
+| Thurio | Chelsey Uxbridge | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Thomas Pierson |
+| Musical Supervisor | Harold Wheeler |
 | associate conductor | Thomas Pierson |
 | composer | Galt MacDermot |
 | musical supervisor | Harold Wheeler |
@@ -604,6 +1053,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Musical Staging | Dennis Nahat |
+| Assistant to the Director | Nora Dunfee |
+| Choreographer | Jean Erdman |
+| Director | Mel Shapiro |
 | assistant to the director | Nora Dunfee |
 | choreographer | Jean Erdman |
 | choreographer (additional choreography) | Dennis Nahat |
@@ -613,6 +1066,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Designer | John Kasarda |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Nino Raffaello |
+| Lighting Design | Lawrence Metzler |
+| Scenic Design | Ming Cho Lee |
+| Sound Design | Jack Shearing |
 | costume designer | Theoni V Aldredge |
 | hair designer | Nino Raffaello |
 | lighting designer | Lawrence Metzler |
@@ -623,6 +1082,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Associate Producer | Bernard Gersten |
+| Company Manager | Michael Brandman |
+| General Manager | Emanuel Azenberg, Eugene V Wolsk |
+| NYSF Associate Press Representative | Bob Ullman |
+| NYSF Casting | Jeanne Hepple, Vincent Gugleotti Jr. |
+| NYSF Press Representative | Merle Debuskey |
+| Press Representative | Faith Geer |
+| Producer | New York Shakespeare Festival |
 | advertising | Don Josephson |
 | associate producer | Bernard Gersten |
 | company manager | Michael Brandman |
@@ -637,6 +1105,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Anthony Neely |
+| NYSF Production Manager | Andrew Mihok |
+| Production Stage Manager | R Derek Swire |
+| Stage Manager | D W Koehler |
 | assistant stage manager | Anthony Neely |
 | nysf production manager | Andrew Mihok |
 | production stage manager | R Derek Swire |
@@ -646,6 +1118,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Gordon Edwards |
+| Cello | Avron Coleman |
+| Drums | Bernard Purdie |
+| First Violin | Fima Fidelman |
+| Guitar | Billy Nichols |
+| Guitar, Mandolin and Bass | Everett Barksdale |
+| Mandolin, Classic Guitar and Bass Violin | Scott Kuney |
+| Saxophone | David Tofani |
+| Second Violin | Skippy Schipani |
+| Trombone | Richard Harris, William Campbell |
+| Trumpet | Gerry Thomas, Ray Copeland, Thaddeus Jones |
+| Viola | Jean Dupouy |
 | bass | Gordon Edwards |
 | cello | Avron Coleman |
 | drums | Bernard Purdie |
@@ -663,6 +1147,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play | William Shakespeare |
+| Book Adaptation | John Guare |
+| Book Adaptor | Mel Shapiro |
+| Chorus Captain | Kenneth Lowry |
+| Conga | David Earl Johnson, Norman Pride |
+| Dance Captain | Edward Henkel |
+| Lyrics | John Guare |
+| Marimba | Gordon Gottlieb |
+| Music | Galt MacDermot |
+| Music Publisher | Chappell &amp; Co. Inc. |
+| Orchestra Manager | Herbert Harris |
 | assistant to theoni v. aldredge | Nancy Adzima |
 | bookwriter (adaptation) | Mel Shapiro |
 | dance captain | Edward Henkel |
@@ -700,13 +1195,12 @@ By then, the Duke, Proteus, and Thurio, along with the disguised Julia, organize
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

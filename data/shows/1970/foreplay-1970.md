@@ -37,6 +37,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rich"
+      performer: "Alan Castner"
+      person_id: "1781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neil"
+      performer: "Sam Stoneburner"
+      person_id: "98210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice"
+      performer: "Tara Tyson"
+      person_id: "pbp-taratyson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter"
+      performer: "Donn Whyte"
+      person_id: "24427"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -45,15 +73,30 @@ people:
       role: "director"
       name: "Nicholas Rock"
       person_id: "84607"
+    - department: "direction"
+      role: "Director"
+      name: "Nicholas Rock"
+      person_id: "84607"
     - department: "design"
       role: "scenic designer"
+      name: "Leo B Meyer"
+      person_id: "66033"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leo B Meyer"
+      person_id: "66033"
+    - department: "design"
+      role: "Lighting Design"
       name: "Leo B Meyer"
       person_id: "66033"
   producers:
     - role: "producer"
       name: "Ltd. Sweet Alice"
       person_id: "102439"
-  crew: []
+  crew:
+    - role: "Production Stage Manager"
+      name: "Clint Jakeman"
+      person_id: "19144"
   orchestra: []
   replacements: []
 box_office:
@@ -91,7 +134,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -128,6 +170,7 @@ It serves as a critical phase in sexual encounters that heightens emotional inti
 | --- | --- |
 | Opened | 1970-12-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1971-01-10 |
 | Performances | 38 |
 | Intermissions | 0 |
@@ -143,13 +186,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alice | Tara Tyson |
+| Neil | Sam Stoneburner |
 | Performer | Sam Stoneburner |
+| Rich | Alan Castner |
+| Walter | Donn Whyte |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -159,23 +210,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Nicholas Rock |
 | director | Nicholas Rock |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Leo B Meyer |
+| Scenic Design | Leo B Meyer |
 | scenic designer | Leo B Meyer |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Betty Lee Hunt Associates, Inc., Harriett Trachtenberg, Henry Luhrman |
 | producer | Ltd. Sweet Alice |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Clint Jakeman |
 
 ## Orchestra
 
@@ -185,6 +242,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by | Sweet Alice, Ltd. |
+| Writer | Robert Lane |
 | playwright | Robert Lane |
 
 ## Box Office
@@ -208,7 +267,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

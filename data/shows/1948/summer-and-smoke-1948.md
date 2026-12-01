@@ -157,8 +157,16 @@ people:
       role: "composer (incidental music)"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "direction"
       role: "director (staging)"
+      name: "Margo Jones"
+      person_id: "72855"
+    - department: "direction"
+      role: "Staging"
       name: "Margo Jones"
       person_id: "72855"
     - department: "design"
@@ -169,12 +177,30 @@ people:
       role: "costume designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+  producers:
+    - role: "Producer"
+      name: "Margo Jones"
+      person_id: "72855"
   crew:
     - role: "assistant stage manager"
       name: "Dan Levin"
       person_id: "20683"
     - role: "stage manager"
+      name: "Henri Caubisens"
+      person_id: "45897"
+    - role: "Stage Manager"
       name: "Henri Caubisens"
       person_id: "45897"
   orchestra: []
@@ -272,6 +298,7 @@ Summer and Smoke is a two-part, thirteen-scene play by Tennessee Williams, compl
 | --- | --- |
 | Opened | 1948-10-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-01-01 |
 | Performances | 102 |
 | Intermissions | 0 |
@@ -311,22 +338,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Paul Bowles |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Margo Jones |
 | director (staging) | Margo Jones |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Jo Mielziner |
 
@@ -334,6 +370,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Morry Efron |
+| General Manager | Manning Gurian |
+| Press Representative | Sol Jacobson |
+| Producer | Margo Jones |
 | company manager | Morry Efron |
 | general manager | Manning Gurian |
 | press representative | Sol Jacobson |
@@ -342,6 +382,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Henri Caubisens |
 | assistant stage manager | Dan Levin |
 | stage manager | Henri Caubisens |
 
@@ -353,6 +394,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Mielziner | John Harvey |
+| Writer | Tennessee Williams |
 | assistant to mr. mielziner | John Harvey |
 | playwright | Tennessee Williams |
 | production assistant | Ethel Winant |

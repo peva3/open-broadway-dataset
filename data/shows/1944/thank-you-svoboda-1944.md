@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Josef"
+      performer: "Frank Conlan"
+      person_id: "35316"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,12 +150,27 @@ people:
       role: "director"
       name: "H S Kraft"
       person_id: "42715"
+    - department: "direction"
+      role: "Director"
+      name: "HS Kraft"
+      person_id: "42821"
+    - department: "direction"
+      role: "Director"
+      name: "Moe Hack"
+      person_id: "81456"
     - department: "design"
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
   producers:
     - role: "producer"
+      name: "Milton Baron"
+      person_id: "80052"
+    - role: "Producer"
       name: "Milton Baron"
       person_id: "80052"
   crew: []
@@ -216,6 +238,7 @@ sources:
 | --- | --- |
 | Opened | 1944-03-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-03-04 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -235,6 +258,7 @@ No pre-Broadway engagement recorded.
 | Doctor Burian | John McGovern |
 | Hugo | Whitford Kane |
 | Josef | Francis Conlan |
+| Josef | Frank Conlan |
 | Mary | Adrienne Gessner |
 | Mr. Hanoi | Len Mence |
 | Mr. Novotny | Donald Keyes |
@@ -253,6 +277,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -261,18 +289,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | HS Kraft, Moe Hack |
 | director | H S Kraft |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Samuel Leve |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Milton Baron |
 | producer | Milton Baron |
 
 ## Stage Crew
@@ -285,7 +316,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Source Material | John Pen |
+| Writer | HS Kraft |
 
 ## Box Office
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-10-09"
-  closing: null
+  closing: "1929-06-29"
 counts:
   previews: null
   performances: 303
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1928-10-09"
-      end: null
+      end: "1929-06-29"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miss Clark"
+      performer: "Olga C Hansen"
+      person_id: "85734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Overbeck"
+      performer: "Suzanne Jackson"
+      person_id: "102348"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,8 +185,19 @@ people:
       role: "director"
       name: "Arthur Hurley"
       person_id: "7081"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Graham"
+      person_id: "59624"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Hurley"
+      person_id: "7081"
   producers:
     - role: "producer"
+      name: "Crosby Gaige"
+      person_id: "20060"
+    - role: "Producer"
       name: "Crosby Gaige"
       person_id: "20060"
   crew: []
@@ -210,7 +235,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -250,12 +274,13 @@ The play and the novel were made into the 1930 film The Little Accident starring
 | --- | --- |
 | Opened | 1928-10-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-06-29 |
 | Performances | 303 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -276,11 +301,13 @@ No pre-Broadway engagement recorded.
 | Katie | Madelaine Barr |
 | Lucinda Overbeck | Katherine Carrington |
 | Madge Ferris | Elvia Enders |
+| Miss Clark | Olga C Hansen |
 | Miss Clark | Olga Hanson |
 | Miss Hemingway | Elizabeth Bruce |
 | Monica Case | Patricia Barclay |
 | Mrs. Case | Clare Woodbury |
 | Mrs. Overbeck | Susanne Jackson |
+| Mrs. Overbeck | Suzanne Jackson |
 | Norman Overbeck | Thomas Mitchell |
 | Rev. Doctor Gifford | Harry Forsman |
 | Rudolpho Amendelaro | Adrian Rosely |
@@ -291,6 +318,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -299,6 +330,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Hurley, Joseph Graham |
 | director | Arthur Hurley |
 
 ## Design
@@ -309,6 +341,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Crosby Gaige |
 | producer | Crosby Gaige |
 
 ## Stage Crew
@@ -323,6 +356,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Floyd Dell, Thomas Mitchell |
 | playwright | Thomas Mitchell |
 
 ## Box Office
@@ -343,7 +377,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

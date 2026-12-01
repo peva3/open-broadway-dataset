@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-06-09"
-  closing: null
+  closing: "1927-06-18"
 counts:
   previews: null
   performances: 12
@@ -22,7 +22,7 @@ venues:
     - name: "Chanin's 46th Street Theatre"
       city: "New York"
       start: "1927-06-09"
-      end: null
+      end: "1927-06-18"
       note: null
   pre_broadway:
     flagged: false
@@ -108,6 +108,9 @@ people:
     - role: "producer"
       name: "John Tuerk"
       person_id: "58702"
+    - role: "Producer"
+      name: "John Tuerk"
+      person_id: "58702"
   crew: []
   orchestra: []
   replacements: []
@@ -143,7 +146,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -182,12 +184,13 @@ Mayo's comedy was made into two silent films,  Baby Mine (1917),  Madge Kennedy'
 | --- | --- |
 | Opened | 1927-06-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-06-18 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Chanin's 46th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -214,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -230,6 +237,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Tuerk |
 | producer | John Tuerk |
 
 ## Stage Crew
@@ -244,6 +252,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Margaret Mayo |
 | playwright | Margaret Mayo |
 
 ## Box Office
@@ -264,7 +273,6 @@ Baby Mine is a farce comedy about young newlyweds, Zoie and Alfred Hardy, who ha
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

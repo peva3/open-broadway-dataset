@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-03-30"
   opening: "1976-04-12"
   closing: "1976-05-02"
 counts:
-  previews: null
+  previews: 15
   performances: 13
   intermissions: 0
 runtime_minutes: null
@@ -177,14 +177,85 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Banjo, Autoharp, Harmonica"
+      performer: "Arthur Miller"
+      person_id: "7189"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Edith Varney; Mrs. Varney"
+      performer: "Gwendolyn Brown"
+      person_id: "42430"
+      covers: null
+      start: null
+      end: null
+    - character: "Benton Arrelsford"
+      performer: "Frederick Coffin"
+      person_id: "36893"
+      covers: null
+      start: null
+      end: null
+    - character: "Lieutenant Foray"
+      performer: "Joe Grifasi"
+      person_id: "56336"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry Dumont; Lieutenant Maxwell"
+      performer: "Jeffrey Jones"
+      person_id: "54310"
+      covers: null
+      start: null
+      end: null
+    - character: "Caroline Mitford"
+      performer: "Ann McDonough"
+      person_id: "5353"
+      covers: null
+      start: null
+      end: null
+    - character: "Lieutenant Allison; Major General Harrison Randolph"
+      performer: "Moultrie Patten"
+      person_id: "81989"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Thorne"
+      performer: "Rex Robbins"
+      person_id: "92332"
+      covers: null
+      start: null
+      end: null
+    - character: "Wilfred Varney"
+      performer: "Stuart Warmflash"
+      person_id: "101880"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director"
       name: "Daniel Freudenberger"
       person_id: "20925"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Freudenberger"
+      person_id: "20925"
+    - department: "direction"
+      role: "Phoenix Theatre Producing Director"
+      name: "Daniel Freudenberger"
+      person_id: "20925"
+    - department: "direction"
+      role: "Phoenix Theatre Executive Director"
+      name: "Marilyn S Miller"
+      person_id: "73876"
     - department: "design"
       role: "costume designer"
       name: "Clifford Capone"
@@ -201,10 +272,33 @@ people:
       role: "hair designer"
       name: "Lyn Quiyou"
       person_id: "70367"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
+      name: "Clifford Capone"
+      person_id: "19063"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Rapkin"
+      person_id: "22182"
+    - department: "design"
+      role: "Hair Design"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Phoenix Theatre"
+      person_id: "103864"
   crew:
     - role: "stage manager"
       name: "Jonathan Penzner"
@@ -212,6 +306,15 @@ people:
     - role: "production manager"
       name: "Robert Beard"
       person_id: "93751"
+    - role: "Production Manager"
+      name: "Robert Beard"
+      person_id: "93751"
+    - role: "Stage Manager"
+      name: "Jonathan Penzner"
+      person_id: "59176"
+    - role: "Stage Manager"
+      name: "Peter DeNicola"
+      person_id: "89106"
   orchestra: []
   replacements: []
 box_office:
@@ -243,12 +346,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -274,7 +374,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1976-04-12 |
-| Previewed from | — |
+| Previewed from | 1976-03-30 |
+| Previews | 15 |
 | Closed | 1976-05-02 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -290,6 +391,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Banjo, Autoharp, Harmonica | Arthur Miller |
 | Banjo, Autoharp, Harmonica | "ii" Arthur Miller |
 | Benton Arrelsford | Charles Kimbrough |
 | Captain Thorne | John Lithgow |
@@ -316,22 +418,45 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Benton Arrelsford | Frederick Coffin | Understudy/Swing |
+| Captain Thorne | Rex Robbins | Understudy/Swing |
+| Caroline Mitford | Ann McDonough | Understudy/Swing |
+| Edith Varney; Mrs. Varney | Gwendolyn Brown | Understudy/Swing |
+| Henry Dumont; Lieutenant Maxwell | Jeffrey Jones | Understudy/Swing |
+| Lieutenant Allison; Major General Harrison Randolph | Moultrie Patten | Understudy/Swing |
+| Lieutenant Foray | Joe Grifasi | Understudy/Swing |
+| Wilfred Varney | Stuart Warmflash | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Arthur Miller |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Daniel Freudenberger |
+| Phoenix Theatre Executive Director | Marilyn S Miller |
+| Phoenix Theatre Producing Director | Daniel Freudenberger |
 | director | Daniel Freudenberger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Clifford Capone |
+| Hair Design | Lyn Quiyou |
+| Lighting Design | James Tilton |
+| Scenic Design | James Tilton |
+| Sound Design | David Rapkin |
 | costume designer | Clifford Capone |
 | hair designer | Lyn Quiyou |
 | lighting designer | James Tilton |
@@ -341,6 +466,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Bonnie Golub |
+| General Manager | Marilyn S Miller |
+| Press Representative | Gifford / Wallace, Inc. |
+| Producer | The Phoenix Theatre |
 | advertising | Ash  LeDonne |
 | casting | Bonnie Golub |
 | general manager | Marilyn S Miller |
@@ -351,6 +481,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Robert Beard |
+| Stage Manager | Jonathan Penzner, Peter DeNicola |
 | production manager | Robert Beard |
 | stage manager | Jonathan Penzner |
 
@@ -362,6 +494,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Gillette |
 | playwright | William Gillette |
 
 ## Box Office
@@ -382,8 +515,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -391,7 +522,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

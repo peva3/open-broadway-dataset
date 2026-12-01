@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-12-27"
-  closing: null
+  closing: "1938-12-31"
 counts:
   previews: null
   performances: 7
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1938-12-27"
-      end: null
+      end: "1938-12-31"
       note: null
   pre_broadway:
     flagged: false
@@ -163,12 +163,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Colonel Stanhope; Jarvis"
+      performer: "Richard Aherne"
+      person_id: "92461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Millengen; Harrington"
+      performer: "Francis Swann"
+      person_id: "35087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Melbourne"
+      performer: "Beatrice Terry"
+      person_id: "8899"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "William Kilcullen"
+      person_id: "110997"
+    - department: "direction"
+      role: "Staging"
       name: "William Kilcullen"
       person_id: "110997"
     - department: "design"
@@ -179,7 +204,18 @@ people:
       role: "scenic designer"
       name: "Nicholas Yellenti"
       person_id: "84631"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucielle Samuels"
+      person_id: "69791"
+  producers:
+    - role: "Producer"
+      name: "William Kilcullen"
+      person_id: "110997"
   crew: []
   orchestra: []
   replacements: []
@@ -216,7 +252,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -238,7 +273,7 @@ sources:
 
 # Bright Rebel
 
-*Original play · opened 27 December 1938 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 27 December 1938 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -246,12 +281,13 @@ sources:
 | --- | --- |
 | Opened | 1938-12-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-12-31 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -264,12 +300,15 @@ No pre-Broadway engagement recorded.
 | Annabelle Milbanke | Francesca Bruning |
 | Augusta Leigh | Ann Loring |
 | Colonel Stanhope | Richard Aherne |
+| Colonel Stanhope; Jarvis | Richard Aherne |
 | Dr. Lee Mann | Henry Vincent |
+| Dr. Millengen; Harrington | Francis Swann |
 | Fletcher | Robert Vivian |
 | Harrington | Francis Swann |
 | John Cam Hobhouse | Maurice Manson |
 | Lady Caroline Lamb | Janice Hanford |
 | Lady Jersey | Dana Dale |
+| Lady Melbourne | Beatrice Terry |
 | Lady Melbourne | "ii" Beatrice Terry |
 | Lady Oxford | Helena Glenn |
 | Lord Byron | John Cromwell |
@@ -287,6 +326,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -295,18 +338,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William Kilcullen |
 | director (staging) | William Kilcullen |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucielle Samuels |
+| Scenic Design | Nicholas Yellenti |
 | costume designer | Lucielle Samuels |
 | scenic designer | Nicholas Yellenti |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | William Kilcullen |
 
 ## Stage Crew
 
@@ -320,6 +368,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Stanley Young |
 | playwright | Stanley Young |
 
 ## Box Office
@@ -340,7 +389,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

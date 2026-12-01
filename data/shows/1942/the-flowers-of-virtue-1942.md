@@ -156,12 +156,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Trinidad Perez"
+      performer: "Thomas Gomez"
+      person_id: "104488"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - department: "direction"
+      role: "Director"
       name: "Marc Connelly"
       person_id: "71990"
     - department: "design"
@@ -172,8 +183,19 @@ people:
       role: "costume designer"
       name: "Joseph Fretwell III"
       person_id: "59602"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph Fretwell III"
+      person_id: "59602"
   producers:
     - role: "producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
       name: "Cheryl Crawford"
       person_id: "17495"
   crew: []
@@ -251,6 +273,7 @@ The Flowers of Virtue opened on January 19, 1942, at the National Theatre in Was
 | --- | --- |
 | Opened | 1942-02-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-02-07 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -283,6 +306,7 @@ No pre-Broadway engagement recorded.
 | Third Orijista | Kumar Goshal |
 | Tomasina | Maria Morales |
 | Tona | Carmelita Fortson |
+| Trinidad Perez | Thomas Gomez |
 | Trinidad Perez | S Thomas Gomez |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -290,6 +314,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -299,12 +327,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Marc Connelly |
 | director | Marc Connelly |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph Fretwell III |
+| Scenic Design | Donald Oenslager |
 | costume designer | Joseph Fretwell III |
 | scenic designer | Donald Oenslager |
 
@@ -312,6 +343,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Cheryl Crawford |
 | producer | Cheryl Crawford |
 
 ## Stage Crew
@@ -326,6 +358,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Marc Connelly |
 | playwright | Marc Connelly |
 
 ## Box Office

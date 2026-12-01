@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-02-25"
-  closing: null
+  closing: "1930-03-01"
 counts:
   previews: null
   performances: 5
@@ -22,7 +22,7 @@ venues:
     - name: "Waldorf Theatre"
       city: "New York"
       start: "1930-02-25"
-      end: null
+      end: "1930-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Madame Arkadina; Nina"
+      performer: "Mary Morris"
+      person_id: "76129"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,63 +136,26 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Leo Bulgakov Theatre Associates, Inc."
+      person_id: "pbp-leobulgakovtheatreassociatesinc"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1992-11-22"
-  last_week: "1993-01-10"
-  weeks: 8
-  total_gross: 790509
-  total_attendance: 33938
-  total_performances: 49
-  average_ticket: 23.29
-  average_capacity_pct: 58.4
-  best_week: "1992-12-06"
-  best_week_gross: 127206
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1992-11-22"
-      gross: 100579
-      attendance: 4797
-      capacity_pct: 66.04
-      performances: 0
-    - week: "1992-11-29"
-      gross: 111978
-      attendance: 4462
-      capacity_pct: 61.43
-      performances: 1
-    - week: "1992-12-06"
-      gross: 127206
-      attendance: 5566
-      capacity_pct: 76.62
-      performances: 8
-    - week: "1992-12-13"
-      gross: 94162
-      attendance: 4090
-      capacity_pct: 56.31
-      performances: 8
-    - week: "1992-12-20"
-      gross: 84113
-      attendance: 3535
-      capacity_pct: 48.66
-      performances: 8
-    - week: "1992-12-27"
-      gross: 56799
-      attendance: 2350
-      capacity_pct: 32.35
-      performances: 8
-    - week: "1993-01-03"
-      gross: 97818
-      attendance: 4015
-      capacity_pct: 55.27
-      performances: 8
-    - week: "1993-01-10"
-      gross: 117854
-      attendance: 5123
-      capacity_pct: 70.53
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "The Seagull"
   url: "https://en.wikipedia.org/wiki/The_Seagull"
@@ -202,12 +172,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -224,9 +195,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # The Seagull
@@ -245,12 +213,13 @@ The opening night of the first production was a famous failure. Vera Komissarzhe
 | --- | --- |
 | Opened | 1930-02-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-03-01 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Waldorf Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -264,6 +233,7 @@ No pre-Broadway engagement recorded.
 | Dr. Dorn | Carroll Ashburn |
 | Konstantin Treplev | Lewis Leverett |
 | Madame Arkadina | Mary Morris |
+| Madame Arkadina; Nina | Mary Morris |
 | Masha | Dorothy Yokel |
 | Medvedenko | Ian Wolfe |
 | Nina | Barbara Bulgakova |
@@ -279,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -296,6 +270,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Leo Bulgakov Theatre Associates, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -308,24 +283,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Anton Chekhov |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 8 |
-| First report | 1992-11-22 |
-| Last report | 1993-01-10 |
-| Total gross | $790,509 |
-| Paid attendance | 33,938 |
-| Reported performances | 49 |
-| Average ticket | $23.29 |
-| Average capacity | 58.4% |
-| Best week | 1992-12-06 · $127,206 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -352,19 +316,18 @@ It is winter two years later, in the drawing room that has been …
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Seagull](https://en.wikipedia.org/wiki/The_Seagull) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

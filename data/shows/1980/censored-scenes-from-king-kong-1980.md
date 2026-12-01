@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-02-26"
   opening: "1980-03-06"
   closing: "1980-03-09"
 counts:
-  previews: null
+  previews: 11
   performances: 5
   intermissions: 1
 runtime_minutes: null
@@ -107,7 +107,39 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "The Voice of The Producer"
+      performer: "Nicky Mieholes"
+      person_id: "84739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "S. K. Vogel; S. L. Vogel; Sauvage Sagar; Vincenzo Chiaruggi"
+      performer: "Peter Riegert"
+      person_id: "89401"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Walter Wilma"
+      performer: "Kenny Brawner"
+      person_id: "63492"
+      covers: null
+      start: null
+      end: null
+    - character: "Deborah; Iris"
+      performer: "Candy Darling"
+      person_id: "14144"
+      covers: null
+      start: null
+      end: null
+    - character: "Benchgelter; S. K. Vogel; S. L. Vogel; Sauvage Sagar; Stephen; Vincenzo Chiaruggi"
+      performer: "Ron Fassler"
+      person_id: "95622"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -119,12 +151,24 @@ people:
       role: "musical supervisor"
       name: "Keith Herrmann"
       person_id: "62985"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Keith Herrmann"
+      person_id: "62985"
     - department: "direction"
       role: "director"
       name: "Colin Bucksey"
       person_id: "19300"
     - department: "direction"
       role: "choreographer"
+      name: "David Toguri"
+      person_id: "22351"
+    - department: "direction"
+      role: "Director"
+      name: "Colin Bucksey"
+      person_id: "19300"
+    - department: "direction"
+      role: "Choreographer"
       name: "David Toguri"
       person_id: "22351"
     - department: "design"
@@ -143,6 +187,30 @@ people:
       role: "sound designer"
       name: "Robert Kerzman"
       person_id: "94346"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mike Porter"
+      person_id: "79631"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "Robert Kerzman"
+      person_id: "94346"
+    - department: "design"
+      role: "Wig Design"
+      name: "Charles LoPresto"
+      person_id: "16654"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Esther Teller"
+      person_id: "31897"
   producers:
     - role: "producer"
       name: "Michael White"
@@ -150,11 +218,26 @@ people:
     - role: "associate producer"
       name: "Robert S Fishko"
       person_id: "94768"
+    - role: "Producer"
+      name: "Michael White"
+      person_id: "79289"
+    - role: "Producer"
+      name: "Eddie Kulukundis"
+      person_id: "26769"
+    - role: "Associate Producer"
+      name: "Robert S Fishko"
+      person_id: "94768"
   crew:
     - role: "assistant stage manager"
       name: "Candy Darling"
       person_id: "14144"
     - role: "production stage manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "Assistant Stage Manager"
+      name: "Candy Darling"
+      person_id: "14144"
+    - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
   orchestra: []
@@ -188,12 +271,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -219,7 +299,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1980-03-06 |
-| Previewed from | — |
+| Previewed from | 1980-02-26 |
+| Previews | 11 |
 | Closed | 1980-03-09 |
 | Performances | 5 |
 | Intermissions | 1 |
@@ -240,8 +321,10 @@ No pre-Broadway engagement recorded.
 | Iris | Candy Darling |
 | Iris | Carrie Fisher |
 | S. K. Vogel | Ron Fassler |
+| S. K. Vogel; S. L. Vogel; Sauvage Sagar; Vincenzo Chiaruggi | Peter Riegert |
 | Stephen | Stephen Collins |
 | The Voice of The Author | Pete Flasher |
+| The Voice of The Producer | Nicky Mieholes |
 | Vincenzo Chiaruggi | Peter Riegert |
 | Voice of the Producer | Nicky Mieholes |
 | Walter Wilma | Edward Love |
@@ -251,12 +334,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Benchgelter; S. K. Vogel; S. L. Vogel; Sauvage Sagar; Stephen; Vincenzo Chiaruggi | Ron Fassler | Understudy/Swing |
+| Deborah; Iris | Candy Darling | Understudy/Swing |
+| Walter Wilma | Kenny Brawner | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Keith Herrmann |
 | bookwriter/lyricist | Howard Schuman |
 | musical supervisor | Keith Herrmann |
 
@@ -264,6 +356,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | David Toguri |
+| Director | Colin Bucksey |
 | choreographer | David Toguri |
 | director | Colin Bucksey |
 
@@ -271,6 +365,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Richard Nelson |
+| Make-Up Design | Esther Teller |
+| Scenic Design | Mike Porter |
+| Sound Design | Robert Kerzman |
+| Wig Design | Charles LoPresto |
 | make-up designer | Esther Teller |
 | scenic designer | Mike Porter |
 | sound designer | Robert Kerzman |
@@ -280,6 +380,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate Producer | Robert S Fishko |
+| Casting | Lois Planco |
+| General Manager | Harris Goldman |
+| General Press Representative | Elizabeth Rodman, Front Page Enterprises |
+| Producer | Eddie Kulukundis, Michael White |
 | advertising | Ash  LeDonne |
 | associate producer | Robert S Fishko |
 | casting | Lois Planco |
@@ -291,6 +397,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Candy Darling |
+| Production Stage Manager | Steven Zweigbaum |
 | assistant stage manager | Candy Darling |
 | production stage manager | Steven Zweigbaum |
 
@@ -302,6 +410,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Howard Schuman |
+| Dance Captain | Candy Darling |
+| Dialect Coach | Elizabeth Smith |
+| Graphic Design | William Ricco |
+| Lyrics | Howard Schuman |
+| Music | Andy Roberts |
 | dialect coach | Elizabeth Smith |
 | graphic design | William Ricco |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -324,8 +438,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -333,7 +445,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

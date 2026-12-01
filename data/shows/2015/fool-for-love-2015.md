@@ -13,8 +13,8 @@ dates:
   opening: "2015-10-08"
   closing: "2015-12-06"
 counts:
-  previews: null
-  performances: 0
+  previews: 25
+  performances: 75
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -58,7 +58,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "The Old Man"
+      performer: "Conan McCarty"
+      person_id: "19417"
+      covers: null
+      start: null
+      end: null
+    - character: "May"
+      performer: "Amelia McClain"
+      person_id: "4268"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie; Martin"
+      performer: "Aaron Roman Weiner"
+      person_id: "pbp-aaronromanweiner"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -78,6 +96,42 @@ people:
       role: "producer (artistic director, williamstown theatre festival)"
       name: "Mandy Greenfield"
       person_id: "71853"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Aukin"
+      person_id: "20858"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jaki Bradley"
+      person_id: "pbp-jakibradley"
+    - department: "direction"
+      role: "Assistant Fight Director"
+      name: "Alexis Black"
+      person_id: "pbp-alexisblack"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Play Development"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "Artistic Director, Williamstown Theatre Festival"
+      name: "Mandy Greenfield"
+      person_id: "71853"
     - department: "design"
       role: "costume designer"
       name: "Anita Yavich"
@@ -94,6 +148,42 @@ people:
       role: "sound designer"
       name: "Ryan Rumery"
       person_id: "97556"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Dane Laffrey"
+      person_id: "20838"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anita Yavich"
+      person_id: "5165"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ryan Rumery"
+      person_id: "97556"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Scott Tedmon-Jones"
+      person_id: "pbp-scotttedmonjones"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Kirk Fitzgerald"
+      person_id: "pbp-kirkfitzgerald"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "M. Florian Staab"
+      person_id: "pbp-mflorianstaab"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Christine Meyers"
+      person_id: "pbp-christinemeyers"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jenny O'Donnell"
+      person_id: "pbp-jennyodonnell"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -104,6 +194,18 @@ people:
     - role: "producer (in association with)"
       name: "Williamstown Theatre Festival"
       person_id: "111746"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "MTC Associate Artistic Producer"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - role: "MTC Line Producer"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
   crew:
     - role: "stage manager"
       name: "Colleen M Sherry"
@@ -111,6 +213,21 @@ people:
     - role: "production stage manager"
       name: "Kyle Gates"
       person_id: "64266"
+    - role: "Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "Associate Production Manager"
+      name: "Bethany Weinstein Stewert"
+      person_id: "pbp-bethanyweinsteinstewert"
+    - role: "Assistant Production Manager"
+      name: "Steven Dalton"
+      person_id: "pbp-stevendalton"
+    - role: "Production Stage Manager"
+      name: "Kyle Gates"
+      person_id: "64266"
+    - role: "Stage Manager"
+      name: "Colleen M Sherry"
+      person_id: "19360"
   orchestra: []
   replacements: []
 box_office:
@@ -206,10 +323,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -247,8 +362,9 @@ The play is part of a quintet which includes Shepard's Family Trilogy: Curse of 
 | --- | --- |
 | Opened | 2015-10-08 |
 | Previewed from | 2015-09-15 |
+| Previews | 25 |
 | Closed | 2015-12-06 |
-| Performances | unknown |
+| Performances | 75 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -271,7 +387,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Eddie; Martin | Aaron Roman Weiner | Understudy/Swing |
+| May | Amelia McClain | Understudy/Swing |
+| The Old Man | Conan McCarty | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -281,6 +405,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Williamstown Theatre Festival | Mandy Greenfield |
+| Assistant Director | Jaki Bradley |
+| Assistant Fight Director | Alexis Black |
+| Director | Daniel Aukin |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Director of Artistic Operations | Amy Gilkes Loe |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Play Development | Elizabeth Rothman |
 | director | Daniel Aukin |
 | movement and fight choreographer | David S Leong |
 | producer (artistic director, manhattan theatre club) | Lynne Meadow |
@@ -290,6 +423,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Christine Meyers, Jenny O'Donnell |
+| Associate Lighting Designer | Kirk Fitzgerald |
+| Associate Scenic Designer | Scott Tedmon-Jones |
+| Associate Sound Designer | M. Florian Staab |
+| Costume Design | Anita Yavich |
+| Lighting Design | Justin Townsend |
+| Scenic Design | Dane Laffrey |
+| Sound Design | Ryan Rumery |
 | costume designer | Anita Yavich |
 | lighting designer | Justin Townsend |
 | scenic designer | Dane Laffrey |
@@ -299,6 +440,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Nancy Piccione |
+| Company Manager | Erin Moeller |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| MTC Associate Artistic Producer | Stephen M Kaus |
+| MTC Executive Producer | Barry Grove |
+| MTC Line Producer | Nicki Hunter |
+| Original Casting | Calleri Casting |
+| Press Representative | Aaron Meier, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Producer | Manhattan+Theatre+Club |
 | casting | Calleri Casting |
 | producer | Manhattan+Theatre+Club |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
@@ -308,6 +459,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Production Manager | Steven Dalton |
+| Associate Production Manager | Bethany Weinstein Stewert |
+| Production Manager | Joshua Helman |
+| Production Stage Manager | Kyle Gates |
+| Stage Manager | Colleen M Sherry |
 | production stage manager | Kyle Gates |
 | stage manager | Colleen M Sherry |
 
@@ -319,6 +475,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Movement and Fights | David S Leong |
+| Playwright | Sam Shepard |
+| Produced in association with | The Williamstown Theatre Festival |
+| Vocal Coach | Deborah Hecht |
 | playwright | Sam Shepard |
 
 ## Box Office
@@ -352,13 +512,10 @@ The "fools" in the play are battling lovers at a run-down Mojave Desert motel. M
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

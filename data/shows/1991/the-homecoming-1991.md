@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-10-09"
   opening: "1991-10-27"
   closing: "1991-12-08"
 counts:
-  previews: null
+  previews: 23
   performances: 49
   intermissions: 0
 runtime_minutes: null
@@ -96,6 +96,30 @@ people:
       role: "technical director"
       name: "Mitch Christenson"
       person_id: "81162"
+    - department: "direction"
+      role: "Director"
+      name: "Gordon Edelstein"
+      person_id: "41272"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Mitch Christenson"
+      person_id: "81162"
+    - department: "direction"
+      role: "Roundabout Director of Press and Marketing"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Producing Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "scenic designer"
       name: "John Arnone"
@@ -112,8 +136,27 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Philip Campanella"
+      person_id: "89678"
   producers:
     - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
@@ -121,6 +164,12 @@ people:
       name: "Kathy J Faul"
       person_id: "62721"
     - role: "stage manager"
+      name: "Matthew T Mundinger"
+      person_id: "76783"
+    - role: "Production Stage Manager"
+      name: "Kathy J Faul"
+      person_id: "62721"
+    - role: "Stage Manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
   orchestra: []
@@ -181,7 +230,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -219,7 +267,8 @@ Set in North London, the play has six characters. Five of these are men of the s
 | Field | Value |
 | --- | --- |
 | Opened | 1991-10-27 |
-| Previewed from | — |
+| Previewed from | 1991-10-09 |
+| Previews | 23 |
 | Closed | 1991-12-08 |
 | Performances | 49 |
 | Intermissions | 0 |
@@ -248,6 +297,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -256,6 +309,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gordon Edelstein |
+| Roundabout Director of Development | Julia C Levy |
+| Roundabout Director of Press and Marketing | Joshua Ellis |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Producing Director | Todd Haimes |
+| Technical Director | Mitch Christenson |
 | director | Gordon Edelstein |
 | fight director | David Leong |
 | roundabout director of developmen | Julia C Levy |
@@ -266,6 +325,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Ivey Long |
+| Lighting Design | Peter Kaczorowski |
+| Scenic Design | John Arnone |
+| Sound Design | Philip Campanella |
 | costume designer | William Ivey Long |
 | lighting designer | Peter Kaczorowski |
 | scenic designer | John Arnone |
@@ -275,6 +338,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Casting | McCorkleCole Casting |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Grey Entertainment & Media |
 | casting | McCorkleCole Casting |
 | producer | Roundabout Theatre Company |
@@ -284,6 +351,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Kathy J Faul |
+| Stage Manager | Matthew T Mundinger |
 | production stage manager | Kathy J Faul |
 | stage manager | Matthew T Mundinger |
 
@@ -295,6 +364,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Elizabeth Smith |
+| Fight Direction | David S Leong |
+| Writer | Harold Pinter |
 | dialect coach | Elizabeth Smith |
 | playwright | Harold Pinter |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -331,7 +403,6 @@ Much sexual tension occurs as Ruth teases Teddy's brothers and father, and the m
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-10-10"
   opening: "1967-10-12"
   closing: "1967-10-22"
 counts:
-  previews: null
+  previews: 3
   performances: 13
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1967-10-12"
       end: "1967-10-22"
@@ -48,10 +48,19 @@ people:
     - role: "producer"
       name: "Ltd. Nicholas Vanoff"
       person_id: "84623"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
+      name: "Nicholas Vanoff, Ltd."
+      person_id: "pbp-nicholasvanoffltd"
   crew:
     - role: "production stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "Production Stage Manager"
+      name: "Paul Foley"
+      person_id: "87606"
   orchestra: []
   replacements: []
 box_office:
@@ -86,7 +95,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -111,7 +119,7 @@ sources:
 
 # By George
 
-*Original play · opened 12 October 1967 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 12 October 1967 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -123,12 +131,13 @@ The play was profiled in the William Goldman book The Season: A Candid Look at B
 | Field | Value |
 | --- | --- |
 | Opened | 1967-10-12 |
-| Previewed from | — |
+| Previewed from | 1967-10-10 |
+| Previews | 3 |
 | Closed | 1967-10-22 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -147,6 +156,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -163,6 +176,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Arthur Solomon |
+| Producer | Arthur Cantor, Nicholas Vanoff, Ltd. |
 | press representative | Artie Solomon |
 | producer | Ltd. Nicholas Vanoff |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -171,6 +186,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Paul Foley |
 | production stage manager | Paul A Foley |
 
 ## Orchestra
@@ -181,6 +197,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the non-theatrical works of | George Bernard Shaw |
+| Produced in association with | Santa Fe Productions, Inc. |
+| Writer | Michael Voysey |
 | playwright | Michael Voysey |
 
 ## Box Office
@@ -201,7 +220,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

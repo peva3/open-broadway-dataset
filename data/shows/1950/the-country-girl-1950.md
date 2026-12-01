@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1950-11-10"
       end: "1951-06-02"
@@ -100,12 +100,42 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Michael Howard"
+      person_id: "78780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Naomi Riordan"
+      person_id: "83684"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bernie Dodd; Frank Elgin; Phil Cook"
+      performer: "Gilbert Green"
+      person_id: "40475"
+      covers: null
+      start: null
+      end: null
+    - character: "Georgie Elgin; Nancy Stoddard"
+      performer: "Osna Palmer"
+      person_id: "86289"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "direction"
+      role: "Staging"
       name: "Clifford Odets"
       person_id: "19101"
     - department: "design"
@@ -116,6 +146,18 @@ people:
       role: "lighting designer"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
   producers:
     - role: "producer"
       name: "Dwight Deere Wiman"
@@ -123,12 +165,31 @@ people:
     - role: "producer (original producer)"
       name: "Lee Strasberg"
       person_id: "65741"
+    - role: "Original Producer"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - role: "Producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Original Producer"
+      name: "Lee Strasberg"
+      person_id: "65741"
   crew:
     - role: "stage manager"
       name: "John E Sola"
       person_id: "57357"
+    - role: "Stage Manager"
+      name: "John E Sola"
+      person_id: "57357"
+    - role: "Stage Manager"
+      name: "Tony Albert"
+      person_id: "105831"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Michael Howard"
+      person_id: "78780"
+      character: "Larry; Paul Unger"
 box_office:
   source: null
   first_week: null
@@ -192,11 +253,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -222,7 +281,7 @@ sources:
 
 # The Country Girl
 
-*Original play · opened 10 November 1950 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 10 November 1950 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -241,11 +300,12 @@ The Country Girls,   Edna O'Brien's first novel  1960
 | --- | --- |
 | Opened | 1950-11-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-06-02 |
 | Performances | 236 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -266,12 +326,23 @@ No pre-Broadway engagement recorded.
 | Paul Unger | Joseph Sullivan |
 | Phil Cook | Louis Veda Quince |
 | Ralph | Tony Albert |
+| Unnamed role | Michael Howard |
+| Unnamed role | Naomi Riordan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernie Dodd; Frank Elgin; Phil Cook | Gilbert Green | Understudy/Swing |
+| Georgie Elgin; Nancy Stoddard | Osna Palmer | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Larry; Paul Unger | Michael Howard | Replacement Performer |
 
 ## Music
 
@@ -281,12 +352,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Clifford Odets |
 | director (staging) | Clifford Odets |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Anna Hill Johnstone |
+| Lighting Design | Boris Aronson |
+| Scenic Design | Boris Aronson |
 | costume designer | Anna Hill Johnstone |
 | lighting designer | Boris Aronson |
 
@@ -294,6 +369,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Forrest C Haring, John H. Del Bondio |
+| Original Producer | Clifford Odets, Lee Strasberg |
+| Press Representative | Tom Weatherly |
+| Producer | Dwight Deere Wiman |
 | press representative | Tom Weatherly |
 | producer | Dwight Deere Wiman |
 | producer (original producer) | Lee Strasberg |
@@ -302,6 +381,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | John E Sola, Tony Albert |
 | stage manager | John E Sola |
 
 ## Orchestra
@@ -312,6 +392,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Aronson | Lisa Jalowetz |
+| Assistant to Mr. Odets | Peter Kass |
+| Assistant to Mr. Wiman | Lina Abarbanell |
+| Production Supervisor | Forrest C Haring |
+| Writer | Clifford Odets |
 | assistant to mr. aronson | Lisa Jalowetz |
 | assistant to mr. odets | Peter Kass |
 | assistant to mr. wiman | Lina Abarbanell |
@@ -346,14 +431,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

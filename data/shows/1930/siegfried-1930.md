@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-10-20"
-  closing: null
+  closing: "1931-03-01"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Civic Repertory Theatre"
       city: "New York"
       start: "1930-10-20"
-      end: null
+      end: "1931-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Patchkoffer; Schumann"
+      performer: "Howard Da Silva"
+      person_id: "47388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Genevieve"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kratz; Orderly"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,10 +192,17 @@ people:
       role: "director (staging)"
       name: "Eva Le Gallienne"
       person_id: "32623"
+    - department: "direction"
+      role: "Staging"
+      name: "Eva LeGallienne"
+      person_id: "32624"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Civic Repertory Theatre, Inc."
+      person_id: "pbp-civicrepertorytheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -210,7 +238,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -248,12 +275,13 @@ Siegfried  is a play written in 1928 by French dramatist Jean Giraudoux, adapted
 | --- | --- |
 | Opened | 1930-10-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-03-01 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Civic Repertory Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -268,11 +296,14 @@ No pre-Broadway engagement recorded.
 | General Ledinger | Paul Leyssac |
 | General von Waldorf | Walter Beck |
 | Genevieve | Eva Le Gallienne |
+| Genevieve | Eva LeGallienne |
 | Jacques de Fongeloy | Robert H Gordon |
 | Keller | Joseph Kramm |
 | Kratz | Meredith |
+| Kratz; Orderly | Burgess Meredith |
 | Meyer | Robert Ross |
 | Mr. Patchkoffer | Howard Da Silva |
+| Mr. Patchkoffer; Schumann | Howard Da Silva |
 | Mrs. Hopeful | Agnes McCarthy |
 | Mrs. Patchkoffer | Edith Lane |
 | Muck | Harold Moulton |
@@ -289,6 +320,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -297,6 +332,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Eva LeGallienne |
 | director (staging) | Eva Le Gallienne |
 
 ## Design
@@ -307,6 +343,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Civic Repertory Theatre, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -321,6 +358,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Jean Giraudoux |
+| Writer | Philip Carr |
 | playwright | Philip Carr |
 
 ## Box Office
@@ -341,7 +380,6 @@ We are introduced to Siegfried as the new national hero of Germany, an amnesiac 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

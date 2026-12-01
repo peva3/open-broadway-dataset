@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1951-05-23"
-  closing: null
+  closing: "1951-06-03"
 counts:
   previews: null
   performances: 10
@@ -22,7 +22,7 @@ venues:
     - name: "City Center"
       city: "New York"
       start: "1951-05-23"
-      end: null
+      end: "1951-06-03"
       note: null
   pre_broadway:
     flagged: false
@@ -240,12 +240,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pittaluga"
+      performer: "Rock Rogers"
+      person_id: "pbp-rockrogers"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "George Schaefer"
+      person_id: "39374"
+    - department: "direction"
+      role: "Staging"
       name: "George Schaefer"
       person_id: "39374"
     - department: "design"
@@ -256,10 +267,21 @@ people:
       role: "costume designer"
       name: "Emeline C Roche"
       person_id: "30543"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew: []
   orchestra: []
   replacements: []
@@ -295,7 +317,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -333,12 +354,13 @@ Idiot's Delight is a 1936 Pulitzer-Prize-winning play written by American playwr
 | --- | --- |
 | Opened | 1951-05-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1951-06-03 |
 | Performances | 10 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | City Center, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -374,6 +396,7 @@ No pre-Broadway engagement recorded.
 | Musician | Michael DuChesne |
 | Musician | Phil Salomon |
 | Pittaluga | Rogers |
+| Pittaluga | Rock Rogers |
 | Quillery | Emmett Rogers |
 | Shirley | Irene Dailey |
 | Signor Rossi | John Weaver |
@@ -385,6 +408,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -393,12 +420,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Schaefer |
 | director (staging) | George Schaefer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Scenic Design | Eldon Elder |
 | costume designer | Emeline C Roche |
 | scenic designer | Eldon Elder |
 
@@ -406,6 +436,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -420,6 +451,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Robert E Sherwood |
 | playwright | Robert E Sherwood |
 
 ## Box Office
@@ -440,7 +472,6 @@ The play takes place in the Hotel Monte Gabriel in the Italian Alps during 24 ho
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

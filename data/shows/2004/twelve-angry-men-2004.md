@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-10-01"
   opening: "2004-10-28"
   closing: "2005-05-15"
 counts:
-  previews: null
+  previews: 32
   performances: 228
   intermissions: 0
 runtime_minutes: null
@@ -149,7 +149,129 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Juror Nine"
+      performer: "Tom Aldredge"
+      person_id: "105275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror One"
+      performer: "Mark Blum"
+      person_id: "74587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror Three"
+      performer: "Philip Bosco"
+      person_id: "89670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Foxworth"
+      person_id: "94121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror Eleven"
+      performer: "Larry Bryggman"
+      person_id: "64657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Byron Jennings"
+      person_id: "13638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror Six"
+      performer: "Robert Clohessy"
+      person_id: "93889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror Ten"
+      performer: "Peter Friedman"
+      person_id: "89159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror Eight"
+      performer: "Boyd Gaines"
+      person_id: "12539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror Two"
+      performer: "Kevin Geer"
+      person_id: "63639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror Five"
+      performer: "Michael Mastro"
+      person_id: "78943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror Seven"
+      performer: "John Pankow"
+      person_id: "58297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror Four"
+      performer: "James Rebhorn"
+      person_id: "52076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror Twelve"
+      performer: "Adam Trese"
+      person_id: "834"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Juror Seven; Juror Six; Juror Ten"
+      performer: "Matte Osian"
+      person_id: "76649"
+      covers: null
+      start: null
+      end: null
+    - character: "Juror Eight; Juror One; Juror Twelve"
+      performer: "Karl Kenzler"
+      person_id: "61902"
+      covers: null
+      start: null
+      end: null
+    - character: "Juror Nine; Juror Three; Juror Two"
+      performer: "Terry Layman"
+      person_id: "103566"
+      covers: null
+      start: null
+      end: null
+    - character: "Guard; Juror Eleven; Juror Five; Juror Four"
+      performer: "Guy Paul"
+      person_id: "42363"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -165,6 +287,54 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Gwynn MacDonald"
+      person_id: "42475"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "scenic designer"
       name: "Allen Moyer"
@@ -201,8 +371,39 @@ people:
       role: "assistant scenic designer"
       name: "Warren Karp"
       person_id: "109519"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Palazzo"
+      person_id: "87894"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Dale Knoth"
+      person_id: "20528"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Mike Farfalla"
+      person_id: "79592"
   producers:
     - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
@@ -215,6 +416,18 @@ people:
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Stage Manager"
+      name: "Leslie C Lyter"
+      person_id: "66664"
+    - role: "Production Stage Manager"
+      name: "Leslie C Lyter"
+      person_id: "66664"
+    - role: "Stage Manager"
+      name: "Jonathan Donahue"
+      person_id: "59121"
   orchestra: []
   replacements: []
 box_office:
@@ -456,11 +669,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -490,7 +700,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2004-10-28 |
-| Previewed from | — |
+| Previewed from | 2004-10-01 |
+| Previews | 32 |
 | Closed | 2005-05-15 |
 | Performances | 228 |
 | Intermissions | 0 |
@@ -522,13 +733,36 @@ No pre-Broadway engagement recorded.
 | Juror #7 | John Pankow |
 | Juror #8 | Boyd Gaines |
 | Juror #9 | Tom Aldredge |
+| Juror Eight | Boyd Gaines |
+| Juror Eleven | Larry Bryggman |
+| Juror Five | Michael Mastro |
+| Juror Four | James Rebhorn |
+| Juror Nine | Tom Aldredge |
+| Juror One | Mark Blum |
+| Juror Seven | John Pankow |
+| Juror Six | Robert Clohessy |
+| Juror Ten | Peter Friedman |
+| Juror Three | Philip Bosco |
+| Juror Twelve | Adam Trese |
+| Juror Two | Kevin Geer |
+| Unnamed role | Byron Jennings |
+| Unnamed role | Robert Foxworth |
 | Voice of the Judge | Robert Prosky |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Guard; Juror Eleven; Juror Five; Juror Four | Guy Paul | Understudy/Swing |
+| Juror Eight; Juror One; Juror Twelve | Karl Kenzler | Understudy/Swing |
+| Juror Nine; Juror Three; Juror Two | Terry Layman | Understudy/Swing |
+| Juror Seven; Juror Six; Juror Ten | Matte Osian | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -538,6 +772,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Gwynn MacDonald |
+| Director | Scott Ellis |
+| Fight Director | Rick Sordelet |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | assistant director | Gwynn MacDonald |
 | roundabout associate artistic director | Scott Ellis |
 | roundabout director of marketing | David B Steffen |
@@ -546,6 +792,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Tracy Christensen |
+| Assistant Lighting Designer | Dale Knoth |
+| Assistant Set Designer | Warren Karp |
+| Assistant Sound Designer | Mike Farfalla |
+| Costume Design | Michael Krass |
+| Lighting Design | Paul Palazzo |
+| Sound Design | Brian Ronan |
 | assistant costume designer | Tracy Christensen |
 | assistant lighting designer | Dale Knoth |
 | assistant scenic designer | Warren Karp |
@@ -560,6 +813,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Casting | Mele Nagler |
+| Company Manager | Denys Baker |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jessica Johnson, Joe Perrotta, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout Associate General Manager | Jean Haring |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Jean Haring |
 | casting | Mele Nagler |
@@ -572,6 +833,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Leslie C Lyter, Roy Harris |
+| Stage Manager | Jonathan Donahue, Leslie C Lyter |
 | house manager | LaConya Robinson |
 | production stage manager | Roy Harris |
 | stage manager | Leslie C Lyter |
@@ -584,6 +847,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Music | John Gromada |
+| Photographer | Joan Marcus |
+| Playwright | Reginald Rose |
+| Roundabout Technical Supervisor | Steve Beers |
+| Set Design | Allen Moyer |
 | playwright | Reginald Rose |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |
@@ -628,14 +896,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

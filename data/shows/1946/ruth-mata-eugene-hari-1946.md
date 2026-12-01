@@ -37,6 +37,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Mata &amp; Hari"
+      person_id: "pbp-mataamphari"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -45,6 +52,9 @@ people:
     - role: "producer"
       name: "Mata  Hari"
       person_id: "76510"
+    - role: "Producer"
+      name: "Mata &amp; Hari"
+      person_id: "pbp-mataamphari"
   crew: []
   orchestra: []
   replacements: []
@@ -110,6 +120,7 @@ sources:
 | --- | --- |
 | Opened | 1946-12-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-04-13 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -126,12 +137,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Performer | Mata  Hari |
+| Performer | Mata &amp; Hari |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -149,6 +165,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Mata &amp; Hari |
 | producer | Mata  Hari |
 
 ## Stage Crew

@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-09-04"
   opening: "1973-09-05"
   closing: "1973-09-16"
 counts:
-  previews: null
+  previews: 1
   performances: 15
   intermissions: 1
 runtime_minutes: null
@@ -325,7 +325,55 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Neri"
+      performer: "Ruby Greene"
+      person_id: "96726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kita Bouroff"
+      person_id: "pbp-kitabouroff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Don Coleman"
+      person_id: "pbp-doncoleman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lt. Davergne"
+      performer: "Kent Cottam"
+      person_id: "63520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hadji"
+      performer: "Richard Ensslen"
+      person_id: "92696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mindar"
+      performer: "Nicholas Scarpinati"
+      person_id: "84613"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mindar"
+      performer: "Bill Collins"
+      person_id: "11081"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -345,12 +393,32 @@ people:
       role: "director"
       name: "Henry Butler"
       person_id: "46032"
+    - department: "direction"
+      role: "Director"
+      name: "Henry Butler"
+      person_id: "46032"
+    - department: "direction"
+      role: "Choreographer"
+      name: "David Nillo"
+      person_id: "22103"
     - department: "design"
       role: "scenic designer"
       name: "Clarke Dunham"
       person_id: "18736"
     - department: "design"
       role: "costume designer"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Costume Design"
       name: "Sara Brook"
       person_id: "98610"
   producers:
@@ -360,11 +428,20 @@ people:
     - role: "producer"
       name: "Moe Septee"
       person_id: "81460"
+    - role: "Producer"
+      name: "Moe Septee"
+      person_id: "81460"
   crew:
     - role: "production stage manager"
       name: "Lee Murray"
       person_id: "65687"
     - role: "stage manager"
+      name: "Patricia Drylie"
+      person_id: "86970"
+    - role: "Production Stage Manager"
+      name: "Lee Murray"
+      person_id: "65687"
+    - role: "Stage Manager"
       name: "Patricia Drylie"
       person_id: "86970"
   orchestra: []
@@ -398,11 +475,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -438,7 +512,8 @@ The story is a version of plots such as The Scarlet Pimpernel, Zorro and later S
 | Field | Value |
 | --- | --- |
 | Opened | 1973-09-05 |
-| Previewed from | — |
+| Previewed from | 1973-09-04 |
+| Previews | 1 |
 | Closed | 1973-09-16 |
 | Performances | 15 |
 | Intermissions | 1 |
@@ -484,12 +559,18 @@ No pre-Broadway engagement recorded.
 | Ensemble | Berdeen Pigorsh |
 | Ensemble | Ronald De Felice |
 | Ensemble | Sandra Mannis |
+| Ensemble | Don Coleman |
+| Ensemble | Kita Bouroff |
+| Ensemble; Hadji | Richard Ensslen |
+| Ensemble; Lt. Davergne | Kent Cottam |
+| Ensemble; Mindar | Nicholas Scarpinati |
 | General Birabeau | Shepperd Strudwick |
 | Hadji | Dick Ensslen |
 | Hassi | Mandingo Shaka |
 | Lt. Davergne | Kent Cottam |
 | Margot Vonvalet | Christopher Callen |
 | Mindar | Nicholas Scarpinati |
+| Neri | Ruby Greene |
 | Neri | Ruby Greene Aspinall |
 | Palace Guard | Frederick Sampson III |
 | Pierre Birabeau | David Cryer |
@@ -501,7 +582,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mindar | Bill Collins | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -514,6 +601,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | David Nillo |
+| Director | Henry Butler |
 | choreographer | David Nillo |
 | director | Henry Butler |
 
@@ -521,6 +610,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sara Brook |
+| Lighting Design | Clarke Dunham |
+| Scenic Design | Clarke Dunham |
 | costume designer | Sara Brook |
 | scenic designer | Clarke Dunham |
 
@@ -528,6 +620,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Betty Lee Hunt Associates, Inc., Ellen Levene |
+| Producer | Moe Septee |
 | press representative | Ellen Levene |
 | producer | Moe Septee |
 | producer (in association with) | Jack L Wolgin |
@@ -536,6 +630,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Lee Murray |
+| Stage Manager | Patricia Drylie |
 | production stage manager | Lee Murray |
 | stage manager | Patricia Drylie |
 
@@ -547,6 +643,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Frank Mandel, Oscar Hammerstein II, Otto Harbach |
+| Dance Arrangements | Dorothea Freitag |
+| Featured Songs with Lyrics | Edward Smith |
+| Lyrics | Frank Mandel, Oscar Hammerstein II, Otto Harbach |
+| Music | Sigmund Romberg |
+| Produced in association with | Jack L Wolgin, Victor Potamkin |
 | bookwriter | Frank Mandel |
 
 ## Box Office
@@ -568,15 +670,13 @@ Margot tells Pierre that she secretly yearns to be swept into the arms of some b
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

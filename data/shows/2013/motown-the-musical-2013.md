@@ -9,12 +9,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2013-03-11"
   opening: "2013-04-14"
   closing: "2015-01-18"
 counts:
-  previews: null
-  performances: 0
+  previews: 37
+  performances: 738
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -317,7 +317,67 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Swing"
+      performer: "Preston W. Dugger III"
+      person_id: "90395"
+      covers: null
+      start: null
+      end: null
+    - character: "Partial Swing"
+      performer: "Wilkie Ferguson III"
+      person_id: "109913"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Diana Ross"
+      performer: "Dionne Figgins"
+      person_id: "23634"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Crystal Joy"
+      person_id: "20079"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Smokey Robinson; Marvin Gaye"
+      performer: "Jarran Muse"
+      person_id: "53087"
+      covers: null
+      start: null
+      end: null
+    - character: "Berry Gordy"
+      performer: "Julius Thomas III"
+      person_id: "61364"
+      covers: null
+      start: null
+      end: null
+    - character: "Berry Gordy"
+      performer: "Donald Webber Jr."
+      person_id: "24399"
+      covers: null
+      start: null
+      end: null
+    - character: "Diana Ross"
+      performer: "Ariana DeBose"
+      person_id: "6521"
+      covers: null
+      start: null
+      end: null
+    - character: "Smokey Robinson"
+      performer: "Nicholas Christopher"
+      person_id: "84545"
+      covers: null
+      start: null
+      end: null
+    - character: "Marvin Gaye"
+      performer: "Maurice Murphy"
+      person_id: "77203"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -345,6 +405,30 @@ people:
       role: "dance music arranger"
       name: "Zane Mark"
       person_id: "112516"
+    - department: "music"
+      role: "Music Director"
+      name: "Joseph Joubert"
+      person_id: "59705"
+    - department: "music"
+      role: "Conductor"
+      name: "Joseph Joubert"
+      person_id: "59705"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jason Michael Webb"
+      person_id: "53163"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ethan Popp"
+      person_id: "31920"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Bryan Crook"
+      person_id: "13292"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Zane Mark"
+      person_id: "112516"
     - department: "direction"
       role: "assistant choreographer"
       name: "Brian H Brooks"
@@ -361,6 +445,26 @@ people:
       role: "associate director"
       name: "Schele Williams"
       person_id: "98907"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Randolph Wright"
+      person_id: "16877"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Patricia Wilcox"
+      person_id: "87128"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Warren Adams"
+      person_id: "pbp-warrenadams"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Schele Williams"
+      person_id: "98907"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Brian H Brooks"
+      person_id: "12862"
     - department: "design"
       role: "associate lighting designer"
       name: "Aaron Spivey"
@@ -421,6 +525,106 @@ people:
       role: "assistant scenic designer"
       name: "Sarah Muxlow"
       person_id: "98776"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emilio Sosa"
+      person_id: "30660"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Projection Design"
+      name: "Daniel Brodie"
+      person_id: "20870"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Cathy Parrott"
+      person_id: "15524"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "Associate to the Hair Designer"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Associate Make-Up Designer"
+      name: "Elias Aguirre"
+      person_id: "29310"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Stephen Edwards"
+      person_id: "101252"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Miriam Grill"
+      person_id: "pbp-miriamgrill"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Emily Inglis"
+      person_id: "pbp-emilyinglis"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Sarah Wreede"
+      person_id: "pbp-sarahwreede"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sarah Sophia Lidz"
+      person_id: "98805"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Aileen Abercrombie"
+      person_id: "1445"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Will Lowry"
+      person_id: "pbp-willlowry"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Hannelore Williams"
+      person_id: "pbp-hannelorewilliams"
+    - department: "design"
+      role: "Assistant to the Hair Designer"
+      name: "Gretchen Androsavich"
+      person_id: "42058"
   producers:
     - role: "producer"
       name: "Doug Morris"
@@ -428,6 +632,18 @@ people:
     - role: "executive producer"
       name: "Nina Lannan"
       person_id: "84947"
+    - role: "Producer"
+      name: "Berry Gordy"
+      person_id: "9809"
+    - role: "Executive Producer"
+      name: "Nina Lannan"
+      person_id: "84947"
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Producer"
+      name: "Doug Morris"
+      person_id: "25600"
   crew:
     - role: "assistant stage manager"
       name: "Cody Renard Richard"
@@ -441,6 +657,27 @@ people:
     - role: "stage manager"
       name: "Matthew Lacey"
       person_id: "76722"
+    - role: "Production Stage Manager"
+      name: "Julia P Jones"
+      person_id: "61008"
+    - role: "Stage Manager"
+      name: "Matthew Lacey"
+      person_id: "76722"
+    - role: "Assistant Stage Manager"
+      name: "Amber Dickerson"
+      person_id: "pbp-amberdickerson"
+    - role: "Assistant Stage Manager"
+      name: "Cody Renard Richard"
+      person_id: "19253"
+    - role: "Production Stage Manager"
+      name: "Mary Macleod"
+      person_id: "76042"
+    - role: "Assistant Stage Manager"
+      name: "Mary Macleod"
+      person_id: "76042"
+    - role: "Stage Manager"
+      name: "Joe Bowerman"
+      person_id: "56246"
   orchestra:
     - instrument: "keyboard 2"
       performer: "Alvin Hough"
@@ -490,7 +727,247 @@ people:
       performer: "Todd Groves"
       person_id: "105229"
       chair: null
-  replacements: []
+    - instrument: "Keyboard 1"
+      performer: "Jason Michael Webb"
+      person_id: "53163"
+      chair: null
+    - instrument: "Bass"
+      performer: "Luico Hopper"
+      person_id: "70104"
+      chair: null
+    - instrument: "Cello"
+      performer: "Amy Ralske"
+      person_id: "4419"
+      chair: null
+    - instrument: "Drums"
+      performer: "Buddy Williams"
+      person_id: "13446"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Kenny Brescia"
+      person_id: "63493"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Bobby Baxmeyer"
+      person_id: "pbp-bobbybaxmeyer"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Alvin Hough Jr."
+      person_id: "4097"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Gary Seligson"
+      person_id: "37764"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Roger Squitero"
+      person_id: "95465"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Todd Groves"
+      person_id: "105229"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Jack Bashkow"
+      person_id: "50067"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Alden Banta"
+      person_id: "2356"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Bruce Eidem"
+      person_id: "13161"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jason Jackson"
+      person_id: "53139"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Chudoba"
+      person_id: "57121"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Brian Pareschi"
+      person_id: "12928"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sean Carney"
+      person_id: "99117"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Orlando Wells"
+      person_id: "86155"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Michael Migliore"
+      person_id: "pbp-michaelmigliore"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Lisa Nicole Wilkerson"
+      person_id: "68036"
+      character: "Anna Gordy, Marvelette"
+    - role: "Replacement Performer"
+      name: "Afra Hines"
+      person_id: "1255"
+      character: "Claudette Robinson, Billie Jean Brown, Marvelette"
+    - role: "Replacement Performer"
+      name: "Rickey Tripp"
+      person_id: "93371"
+      character: "Contour, Eddie Holland; Swing"
+    - role: "Replacement Performer"
+      name: "Gerald Avery"
+      person_id: "39848"
+      character: "Contour, Hitsville Employee"
+    - role: "Replacement Performer"
+      name: "Rod Harrelson"
+      person_id: "95256"
+      character: "Contour, Hitsville Employee; Swing"
+    - role: "Replacement Performer"
+      name: "Daniel J Watts"
+      person_id: "20953"
+      character: "Contour; Eddie Holland"
+    - role: "Replacement Performer"
+      name: "Mykal Kilgore"
+      person_id: "pbp-mykalkilgore"
+      character: "Dennis Edwards, Miracle, Jr. Walker, Commodore; Marvin Gaye"
+    - role: "Replacement Performer"
+      name: "Crystal Joy"
+      person_id: "20079"
+      character: "Edna Anderson, Martha Reeves, Chattie Hattie"
+    - role: "Replacement Performer"
+      name: "Allison Semmes"
+      person_id: "3883"
+      character: "Florence Ballard; Diana Ross"
+    - role: "Replacement Performer"
+      name: "Sabrina Sloan"
+      person_id: "97742"
+      character: "Florence Ballard; Suzanne de Passe; Diana Ross"
+    - role: "Replacement Performer"
+      name: "Jaquez"
+      person_id: "pbp-jaquez"
+      character: "Four Top, Contour, Jackson 5, Georgie Woods; Jr. Walker All Star; Swing"
+    - role: "Replacement Performer"
+      name: "Darius Crenshaw"
+      person_id: "21276"
+      character: "Four Top, Contour, Jackson 5, Georgie Woods; Jr. Walker All Star; Temptation, Robert Gordy, Contour, Jackson 5"
+    - role: "Replacement Performer"
+      name: "Jevon McFerrin"
+      person_id: "pbp-jevonmcferrin"
+      character: "Four Top, Norman Whitfield; Smokey Robinson"
+    - role: "Replacement Performer"
+      name: "Aaron Kaburick"
+      person_id: "485"
+      character: "Jackie Wilson Manager, Harold Noveck, Studio Head"
+    - role: "Replacement Performer"
+      name: "Donald Webber Jr."
+      person_id: "24399"
+      character: "Lamont Dozier, David Ruffin, Jackson 5, Jermaine Jackson, Miller London, Pip; Berry Gordy"
+    - role: "Replacement Performer"
+      name: "Tracy McDowell"
+      person_id: "pbp-tracymcdowell"
+      character: "Landlady, Teena Marie"
+    - role: "Replacement Performer"
+      name: "Raven McRae"
+      person_id: "91453"
+      character: "Marvelette, French Announcer"
+    - role: "Replacement Performer"
+      name: "Ryan Shaw"
+      person_id: "pbp-ryanshaw"
+      character: "Marvin Gaye"
+    - role: "Replacement Performer"
+      name: "Angela Wildflower Polk"
+      person_id: "pbp-angelawildflowerpolk"
+      character: "Mary Wells, Mother Gordy, Vandella"
+    - role: "Replacement Performer"
+      name: "Syndee Winters"
+      person_id: "pbp-syndeewinters"
+      character: "Mary Wells, Mother Gordy, Vandella"
+    - role: "Replacement Performer"
+      name: "Tiffany Evariste"
+      person_id: "pbp-tiffanyevariste"
+      character: "Mary Wilson"
+    - role: "Replacement Performer"
+      name: "Dwayne Cooper"
+      person_id: "pbp-dwaynecooper"
+      character: "Melvin Franklin, Miracle, Commodore; Swing"
+    - role: "Replacement Performer"
+      name: "Jesse Nager"
+      person_id: "55123"
+      character: "Smokey Robinson"
+    - role: "Replacement Performer"
+      name: "Dana Marie Ingraham"
+      person_id: "20801"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "David Josefsberg"
+      person_id: "21896"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jamie LaVerdiere"
+      person_id: "52352"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Krisha Marcano"
+      person_id: "64121"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Marcus Paul James"
+      person_id: "72233"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Sasha Hutchings"
+      person_id: "98853"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Moeisha McGill"
+      person_id: "pbp-moeishamcgill"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Brittney Johnson"
+      person_id: "13033"
+      character: "Swing; Diana Ross"
+    - role: "Replacement Performer"
+      name: "Nik Walker"
+      person_id: "84833"
+      character: "Swing; Marvin Gaye"
+    - role: "Replacement Performer"
+      name: "Tyler Hardwick"
+      person_id: "106345"
+      character: "Temptation, Magnificent Montague, Commodore; Smokey Robinson"
+    - role: "Replacement Performer"
+      name: "Dashaun Young"
+      person_id: "pbp-dashaunyoung"
+      character: "Temptation, Mickey Stevenson, Martin Luther King Jr., Commodore; Berry Gordy"
+    - role: "Replacement Performer"
+      name: "Justin Prescott"
+      person_id: "61593"
+      character: "Temptation, Robert Gordy, Contour, Jackson 5"
+    - role: "Replacement Performer"
+      name: "Desmond Newson"
+      person_id: "pbp-desmondnewson"
+      character: "Temptation, Robert Gordy, Contour, Jackson 5"
+    - role: "Replacement Performer"
+      name: "Darius Kaleb"
+      person_id: "pbp-dariuskaleb"
+      character: "Young Berry Gordy, Michael Jackson, Stevie Wonder"
+    - role: "Replacement Performer"
+      name: "Nathaniel Cullors"
+      person_id: "pbp-nathanielcullors"
+      character: "Young Berry Gordy, Michael Jackson, Stevie Wonder"
+    - role: "Replacement Performer"
+      name: "Prince George Maynard"
+      person_id: "pbp-princegeorgemaynard"
+      character: "Young Berry Gordy, Michael Jackson, Stevie Wonder"
+    - role: "Replacement Performer"
+      name: "Samuel Pickens"
+      person_id: "pbp-samuelpickens"
+      character: "Young Berry Gordy, Michael Jackson, Stevie Wonder"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2013-03-17"
@@ -1065,11 +1542,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1098,9 +1572,10 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2013-04-14 |
-| Previewed from | — |
+| Previewed from | 2013-03-11 |
+| Previews | 37 |
 | Closed | 2015-01-18 |
-| Performances | unknown |
+| Performances | 738 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Lunt-Fontanne Theatre, New York |
@@ -1160,12 +1635,73 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Berry Gordy | Donald Webber Jr. | Understudy/Swing |
+| Berry Gordy | Julius Thomas III | Understudy/Swing |
+| Diana Ross | Ariana DeBose | Understudy/Swing |
+| Marvin Gaye | Maurice Murphy | Understudy/Swing |
+| Partial Swing | Wilkie Ferguson III | Understudy/Swing |
+| Smokey Robinson | Nicholas Christopher | Understudy/Swing |
+| Swing | Crystal Joy | Understudy/Swing |
+| Swing | Preston W. Dugger III | Understudy/Swing |
+| Swing; Diana Ross | Dionne Figgins | Understudy/Swing |
+| Swing; Smokey Robinson; Marvin Gaye | Jarran Muse | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna Gordy, Marvelette | Lisa Nicole Wilkerson | Replacement Performer |
+| Claudette Robinson, Billie Jean Brown, Marvelette | Afra Hines | Replacement Performer |
+| Contour, Eddie Holland; Swing | Rickey Tripp | Replacement Performer |
+| Contour, Hitsville Employee | Gerald Avery | Replacement Performer |
+| Contour, Hitsville Employee; Swing | Rod Harrelson | Replacement Performer |
+| Contour; Eddie Holland | Daniel J Watts | Replacement Performer |
+| Dennis Edwards, Miracle, Jr. Walker, Commodore; Marvin Gaye | Mykal Kilgore | Replacement Performer |
+| Edna Anderson, Martha Reeves, Chattie Hattie | Crystal Joy | Replacement Performer |
+| Florence Ballard; Diana Ross | Allison Semmes | Replacement Performer |
+| Florence Ballard; Suzanne de Passe; Diana Ross | Sabrina Sloan | Replacement Performer |
+| Four Top, Contour, Jackson 5, Georgie Woods; Jr. Walker All Star; Swing | Jaquez | Replacement Performer |
+| Four Top, Contour, Jackson 5, Georgie Woods; Jr. Walker All Star; Temptation, Robert Gordy, Contour, Jackson 5 | Darius Crenshaw | Replacement Performer |
+| Four Top, Norman Whitfield; Smokey Robinson | Jevon McFerrin | Replacement Performer |
+| Jackie Wilson Manager, Harold Noveck, Studio Head | Aaron Kaburick | Replacement Performer |
+| Lamont Dozier, David Ruffin, Jackson 5, Jermaine Jackson, Miller London, Pip; Berry Gordy | Donald Webber Jr. | Replacement Performer |
+| Landlady, Teena Marie | Tracy McDowell | Replacement Performer |
+| Marvelette, French Announcer | Raven McRae | Replacement Performer |
+| Marvin Gaye | Ryan Shaw | Replacement Performer |
+| Mary Wells, Mother Gordy, Vandella | Angela Wildflower Polk | Replacement Performer |
+| Mary Wells, Mother Gordy, Vandella | Syndee Winters | Replacement Performer |
+| Mary Wilson | Tiffany Evariste | Replacement Performer |
+| Melvin Franklin, Miracle, Commodore; Swing | Dwayne Cooper | Replacement Performer |
+| Smokey Robinson | Jesse Nager | Replacement Performer |
+| Swing | Dana Marie Ingraham | Replacement Performer |
+| Swing | David Josefsberg | Replacement Performer |
+| Swing | Jamie LaVerdiere | Replacement Performer |
+| Swing | Krisha Marcano | Replacement Performer |
+| Swing | Marcus Paul James | Replacement Performer |
+| Swing | Sasha Hutchings | Replacement Performer |
+| Swing | Moeisha McGill | Replacement Performer |
+| Swing; Diana Ross | Brittney Johnson | Replacement Performer |
+| Swing; Marvin Gaye | Nik Walker | Replacement Performer |
+| Temptation, Magnificent Montague, Commodore; Smokey Robinson | Tyler Hardwick | Replacement Performer |
+| Temptation, Mickey Stevenson, Martin Luther King Jr., Commodore; Berry Gordy | Dashaun Young | Replacement Performer |
+| Temptation, Robert Gordy, Contour, Jackson 5 | Justin Prescott | Replacement Performer |
+| Temptation, Robert Gordy, Contour, Jackson 5 | Desmond Newson | Replacement Performer |
+| Young Berry Gordy, Michael Jackson, Stevie Wonder | Darius Kaleb | Replacement Performer |
+| Young Berry Gordy, Michael Jackson, Stevie Wonder | Nathaniel Cullors | Replacement Performer |
+| Young Berry Gordy, Michael Jackson, Stevie Wonder | Prince George Maynard | Replacement Performer |
+| Young Berry Gordy, Michael Jackson, Stevie Wonder | Samuel Pickens | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jason Michael Webb |
+| Conductor | Joseph Joubert |
+| Dance Music Arrangements | Zane Mark |
+| Music Director | Joseph Joubert |
+| Orchestrations | Bryan Crook, Ethan Popp |
 | associate conductor | Jason Michael Webb |
 | dance music arranger | Zane Mark |
 | lyricist (additional lyrics) | Syreeta Wright |
@@ -1177,6 +1713,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Brian H Brooks |
+| Associate Director | Schele Williams |
+| Choreographer | Patricia Wilcox, Warren Adams |
+| Director | Charles Randolph Wright |
 | assistant choreographer | Brian H Brooks |
 | associate director | Schele Williams |
 | choreographer | Patricia Wilcox |
@@ -1186,6 +1726,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Aileen Abercrombie, Robert J Martin, Sarah Sophia Lidz |
+| Assistant Lighting Designer | Ken Elliott |
+| Assistant Projection Designer | Hannelore Williams |
+| Assistant Scenic Designer | Amanda Stephens |
+| Assistant to the Costume Designer | Will Lowry |
+| Assistant to the Hair Designer | Gretchen Androsavich |
+| Assistant to the Scenic Designer | Emily Inglis, Miriam Grill, Sarah Wreede, Stephen Edwards |
+| Associate Costume Designer | Cathy Parrott |
+| Associate Lighting Designer | Aaron Spivey |
+| Associate Make-Up Designer | Elias Aguirre |
+| Associate Scenic Designer | Rod Lemmond |
+| Associate Sound Designer | Keith Caggiano |
+| Associate to the Hair Designer | Leah J Loukas |
+| Costume Design | Emilio Sosa |
+| Hair & Wig Design | Charles G LaPointe |
+| Lighting Design | Natasha Katz |
+| Make-Up Design | J Jared Janas |
+| Projection Design | Daniel Brodie |
+| Scenic Design | David Korins |
+| Sound Design | Peter Hylenski |
 | assistant costume designer | Robert J Martin |
 | assistant lighting designer | Ken Elliott |
 | assistant scenic designer | Sarah Muxlow |
@@ -1206,6 +1766,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Assistant Company Manager | Johnny Lloyd |
+| Associate Company Manager | Michelle Tamagawa |
+| Associate General Manager | David Roth, Nathan Gehan |
+| Casting | Bethany Knox, Telsey + Company |
+| Company Manager | Megan Curren, Michelle Tamagawa, Nathan Gehan |
+| Executive Producer | Nina Lannan |
+| General Press Representative | Aperture Public Relations |
+| Marketing Outreach | Marcia Pendelton, Walk Tall Girl Productions |
+| Press Representative | Adrian Bryan Brown, Joe Perrotta, Michael Strassheim |
+| Producer | Berry Gordy, Doug Morris, Kevin McCollum |
 | associate company manager | Michelle H Tamagawa |
 | associate general manager | "ii" David Roth |
 | casting | Bethany Knox C.S.A. |
@@ -1221,6 +1792,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Amber Dickerson, Cody Renard Richard, Mary Macleod |
+| Production Stage Manager | Julia P Jones, Mary Macleod |
+| Stage Manager | Joe Bowerman, Matthew Lacey |
 | assistant stage manager | Cody Renard Richard |
 | production manager | David Benken |
 | production stage manager | Julia P Jones |
@@ -1230,6 +1804,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Luico Hopper |
+| Cello | Amy Ralske |
+| Drums | Buddy Williams |
+| Guitar | Bobby Baxmeyer, Kenny Brescia |
+| Keyboard 1 | Jason Michael Webb |
+| Keyboard 2 | Alvin Hough Jr. |
+| Keyboard Programmer | Randy Cohen |
+| Percussion | Gary Seligson, Roger Squitero |
+| Reeds | Alden Banta, Jack Bashkow, Michael Migliore, Todd Groves |
+| Trombone | Bruce Eidem, Jason Jackson |
+| Trumpet | Brian Pareschi, John Chudoba |
+| Violin | Sean Carney |
+| Violin/Viola | Orlando Wells |
 | bass | Luico Hopper |
 | cello | Amy Ralske |
 | drums | Buddy Williams |
@@ -1247,6 +1834,59 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | Bryan Crook |
+| Anna Gordy, Marvelette | Tiffany Evariste |
+| Arrangements | Ethan Popp |
+| Assistant Dance Captain | Darius Crenshaw, Dionne Figgins, Jaquez, Preston W. Dugger III |
+| Barney Ales | Dominic Nolfi |
+| Based upon the book <i>To Be Loved: The Music, The Magic, The Memories of Motown</i> by | Berry Gordy |
+| Berry Gordy | Brandon Victor Dixon |
+| Book | Berry Gordy |
+| Claudette Robinson, Billie Jean Brown, Marvelette | Sasha Hutchings |
+| Contour, Eddie Holland | Daniel J Watts |
+| Contour, Hitsville Employee | Jamal Story |
+| Creative Consultant | Christie Burton |
+| Dance Captain | Afra Hines, Dionne Figgins, Jamal Story |
+| Dennis Edwards, Miracle, Jr. Walker, Commodore | Maurice Murphy |
+| Diana Ross | Valisia LeKae |
+| Ed Sullivan, Shelly Berger, Dudley Buell | John Jellison |
+| Edna Anderson, Martha Reeves, Chattie Hattie | Saycon Sengbloh |
+| Ensemble | Lauren Lim Jackson |
+| Esther Gordy, Lula Hardaway, Gladys Knight | Marva Hicks |
+| Florence Ballard | Sydney Morton |
+| Four Top, Contour, Jackson 5, Georgie Woods | Grasan Kingsberry |
+| Four Top, Norman Whitfield | Nicholas Christopher |
+| General Management | Bespoke Theatricals |
+| Gwen Gordy, Vandella, Gladys Horton, Cindy Birdsong | Rebecca E Covington |
+| Jackie Wilson Manager, Harold Noveck, Studio Head | Michael Arnold |
+| Jackie Wilson, Four Top, Contour, Brian Holland, Jackson 5, Rick James | Eric LaJuan Summers |
+| Jr. Walker All Star | Wilkie Ferguson III |
+| Lamont Dozier, David Ruffin, Jackson 5, Jermaine Jackson, Miller London, Pip | Julius Thomas III |
+| Landlady, Teena Marie | Morgan James |
+| Marvelette, French Announcer | Marielys Molina |
+| Marvin Gaye | Bryan Terrell Clark |
+| Mary Wells, Mother Gordy, Vandella | N'Kenge |
+| Mary Wilson | Ariana DeBose |
+| Melvin Franklin, Miracle, Commodore | Jawan M Jackson |
+| Music Coordinator | Michael Keller |
+| Music Preparation | Emily Grishman Music Preparation |
+| Music Supervision | Ethan Popp |
+| Music by Arrangement with | SonyATV+Music+Publishing |
+| Musician | Felicia Boswell, Josh Tower, Krystal Joy Brown |
+| Online/Digital Interactive | SpotCo |
+| Pop Gordy, Commodore, Pip | Milton Craig Nealy |
+| Production Management | David Benken, Rose Palombo |
+| Production Photographer | Joan Marcus |
+| Roger Campbell, Tom Clay, Pirate DJ | Timothy J Alex |
+| Script Consultant | David Goldsmith, Dick Scanlan |
+| Smokey Robinson | Charl Brown |
+| Stevie Wonder, Levi Stubbs, Miracle, Pip | Ryan Shaw |
+| Suzanne de Passe | Andrea Dora |
+| Technical Supervisor | David Benken |
+| Temptation, Magnificent Montague, Commodore | Jesse Nager |
+| Temptation, Robert Gordy, Contour, Jackson 5 | Ephraim Sykes |
+| Temptation, Wiley, Mickey Stevenson, Martin Luther King Jr., Commodore | Donald Webber Jr. |
+| Young Berry Gordy, Michael Jackson, Stevie Wonder | Jibreel Mawry, Raymond Luke Jr. |
 | bookwriter | Berry Gordy |
 | creative consultant | Christie Burton |
 | dance captain | Jamal Story |
@@ -1298,13 +1938,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

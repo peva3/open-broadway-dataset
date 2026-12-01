@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-04-22"
-  closing: null
+  closing: "1929-05-01"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "49th Street Theatre"
       city: "New York"
       start: "1929-04-22"
-      end: null
+      end: "1929-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jeff; Jimmie McGuire"
+      performer: "Herbert Ashton"
+      person_id: "46518"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,8 +122,15 @@ people:
       role: "director"
       name: "Herbert Ashton"
       person_id: "46518"
+    - department: "direction"
+      role: "Director"
+      name: "Herbert Ashton"
+      person_id: "46518"
   producers:
     - role: "producer"
+      name: "Roy Walling"
+      person_id: "96647"
+    - role: "Producer"
       name: "Roy Walling"
       person_id: "96647"
   crew: []
@@ -155,7 +169,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -185,12 +198,13 @@ sources:
 | --- | --- |
 | Opened | 1929-04-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-05-01 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 49th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -203,6 +217,7 @@ No pre-Broadway engagement recorded.
 | Betty Strange | Mary Wall |
 | Jack Harold | Harold Webster |
 | Jeff | Herbert Ashton |
+| Jeff; Jimmie McGuire | Herbert Ashton |
 | Jimmie McGuire | Herbert Ashton Jr. |
 | Marguerite Strange | Jane Marbury |
 | Maria Stewart | Teresa Dale |
@@ -218,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -226,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herbert Ashton |
 | director | Herbert Ashton |
 
 ## Design
@@ -236,6 +256,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Roy Walling |
 | producer | Roy Walling |
 
 ## Stage Crew
@@ -248,7 +269,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Herbert Ashton |
 
 ## Box Office
 
@@ -268,7 +291,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

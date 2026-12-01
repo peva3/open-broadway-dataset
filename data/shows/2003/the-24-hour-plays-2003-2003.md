@@ -184,6 +184,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lewis"
+      performer: "muMs da Schemer"
+      person_id: "pbp-mumsdaschemer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of Mr. Dugan; Max"
+      performer: "Ned Eisenberg"
+      person_id: "84039"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -216,10 +230,41 @@ people:
       role: "director (\"pleasure\")"
       name: "Scott Schwartz"
       person_id: "99057"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Schwartz"
+      person_id: "99057"
+    - department: "direction"
+      role: "Director"
+      name: "Barry Edelstein"
+      person_id: "8527"
+    - department: "direction"
+      role: "Director"
+      name: "Nick Philippou"
+      person_id: "84697"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Pugliese"
+      person_id: "35867"
+    - department: "direction"
+      role: "Director"
+      name: "Ethan McSweeny"
+      person_id: "31917"
+    - department: "direction"
+      role: "Director"
+      name: "Sarah Bisman"
+      person_id: "98691"
+    - department: "direction"
+      role: "Director"
+      name: "Annie Dorsen"
+      person_id: "6031"
   producers:
     - role: "producer"
       name: "24 Hour Company"
       person_id: "83"
+    - role: "Producer"
+      name: "The 24 Hour Plays"
+      person_id: "pbp-the24hourplays"
   crew: []
   orchestra: []
   replacements: []
@@ -285,6 +330,7 @@ sources:
 | --- | --- |
 | Opened | 2003-09-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2003-09-15 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -313,6 +359,7 @@ No pre-Broadway engagement recorded.
 | Jodi | Wendy Grantham |
 | Larry | Sam Rockwell |
 | Lewis | Craig Grant |
+| Lewis | muMs da Schemer |
 | Lily | Catherine Kellner |
 | Mark | Griffin Dunne |
 | Mercedes | Brooke Shields |
@@ -322,12 +369,17 @@ No pre-Broadway engagement recorded.
 | Ricky | Justin Long |
 | Sam | Liev Schreiber |
 | Voice of Mr. Dugan | Ned Eisenberg |
+| Voice of Mr. Dugan; Max | Ned Eisenberg |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -337,6 +389,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Annie Dorsen, Barry Edelstein, Ethan McSweeny, Frank Pugliese, Nick Philippou, Sarah Bisman, Scott Schwartz |
 | assistant director ("sleep deprived") | Sarah Bisman |
 | director ("a long story") | Frank Pugliese |
 | director ("crazy eights") | Nick Philippou |
@@ -353,6 +406,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The 24 Hour Plays |
 | producer | 24 Hour Company |
 
 ## Stage Crew
@@ -367,6 +421,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Christopher Shinn, David Lindsay Abaire, Diana Son, Emily Genao, Matthew Barber, Nicole Burdette, Warren Leight |
 | playwright | Diana Son |
 
 ## Box Office

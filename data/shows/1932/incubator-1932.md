@@ -170,6 +170,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jimmie"
+      performer: "Frank J Collins"
+      person_id: "35594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miles"
+      performer: "Warren McCullom"
+      person_id: "109530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Martin"
+      performer: "Eda Von Buelow"
+      person_id: "26674"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,8 +199,18 @@ people:
       role: "director (staging)"
       name: "George Burton"
       person_id: "38445"
+    - department: "direction"
+      role: "Staging"
+      name: "George Burton"
+      person_id: "38445"
   producers:
     - role: "producer"
+      name: "Arthur Edison"
+      person_id: "6970"
+    - role: "Producer"
+      name: "George Burton"
+      person_id: "38445"
+    - role: "Producer"
       name: "Arthur Edison"
       person_id: "6970"
   crew: []
@@ -248,6 +279,7 @@ sources:
 | --- | --- |
 | Opened | 1932-11-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -276,8 +308,11 @@ No pre-Broadway engagement recorded.
 | Jamison | Leslie King |
 | Jew | Muni Diamond |
 | Jimmie | Frank Collins |
+| Jimmie | Frank J Collins |
 | Miles | Warren McCollum |
+| Miles | Warren McCullom |
 | Mrs. Dalton | Marie D Shotwell |
+| Mrs. Martin | Eda Von Buelow |
 | Mrs. Martin | Eeda Von Buelow |
 | Mrs. Morton | Claire Devine |
 | Olsen | Vincent York |
@@ -290,6 +325,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -298,6 +337,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Burton |
 | director (staging) | George Burton |
 
 ## Design
@@ -308,6 +348,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Edison, George Burton |
 | producer | Arthur Edison |
 
 ## Stage Crew
@@ -322,6 +363,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Lyman, Roman Bohnen |
 | playwright | John Lyman |
 
 ## Box Office

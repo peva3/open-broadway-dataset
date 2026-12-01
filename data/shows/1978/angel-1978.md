@@ -10,11 +10,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-05-04"
   opening: "1978-05-10"
   closing: "1978-05-13"
 counts:
-  previews: null
+  previews: 6
   performances: 5
   intermissions: 1
 runtime_minutes: null
@@ -213,7 +213,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Eliza Gant; Madame Victoria"
+      performer: "Ann Gardner"
+      person_id: "5273"
+      covers: null
+      start: null
+      end: null
+    - character: "W. O. Gant"
+      performer: "Peter Walker"
+      person_id: "89464"
+      covers: null
+      start: null
+      end: null
+    - character: "Eugene Gant; Mr. Farrell"
+      performer: "Dennis Cooley"
+      person_id: "23017"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben Gant; Jake Clatt"
+      performer: "Paul Myrvold"
+      person_id: "87864"
+      covers: null
+      start: null
+      end: null
+    - character: "Florry Mangle; Helen Gant; Laura James"
+      performer: "Leoni Norton"
+      person_id: "66493"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Brown; Mrs. Fatty Pert"
+      performer: "Laura Waterbury"
+      person_id: "65033"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -225,6 +261,18 @@ people:
       role: "composer"
       name: "Gary Geld"
       person_id: "37699"
+    - department: "music"
+      role: "Musical Director"
+      name: "William Cox"
+      person_id: "110437"
+    - department: "music"
+      role: "Composer"
+      name: "Gary Geld"
+      person_id: "37699"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "director"
       name: "Philip Rose"
@@ -233,6 +281,14 @@ people:
       role: "choreographer"
       name: "\"i\" Robert Tucker"
       person_id: "94910"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Rose"
+      person_id: "89832"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Tucker"
+      person_id: "94909"
     - department: "design"
       role: "lighting designer"
       name: "John Gleason"
@@ -249,10 +305,38 @@ people:
       role: "costume designer"
       name: "Pearl Somner"
       person_id: "88413"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Design"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Hair Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
   producers:
     - role: "associate producer"
       name: "Karen Wald"
       person_id: "61851"
+    - role: "Producer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - role: "Producer"
+      name: "Ellen Madison"
+      person_id: "29964"
+    - role: "Associate Producer"
+      name: "Karen Wald"
+      person_id: "61851"
+    - role: "Associate Producer"
+      name: "Norman Main"
+      person_id: "pbp-normanmain"
   crew:
     - role: "stage manager"
       name: "Arturo E Porazzi"
@@ -263,6 +347,15 @@ people:
     - role: "production stage manager"
       name: "Steve Zweigbaum"
       person_id: "101613"
+    - role: "Production Stage Manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "Stage Manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "Assistant Stage Manager"
+      name: "Paul Myrvold"
+      person_id: "87864"
   orchestra: []
   replacements: []
 box_office:
@@ -309,11 +402,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -353,7 +443,8 @@ The musical was savaged by the critics, and closed on May 13 after only five per
 | Field | Value |
 | --- | --- |
 | Opened | 1978-05-10 |
-| Previewed from | — |
+| Previewed from | 1978-05-04 |
+| Previews | 6 |
 | Closed | 1978-05-13 |
 | Performances | 5 |
 | Intermissions | 1 |
@@ -400,12 +491,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben Gant; Jake Clatt | Paul Myrvold | Understudy/Swing |
+| Eliza Gant; Madame Victoria | Ann Gardner | Understudy/Swing |
+| Eugene Gant; Mr. Farrell | Dennis Cooley | Understudy/Swing |
+| Florry Mangle; Helen Gant; Laura James | Leoni Norton | Understudy/Swing |
+| Miss Brown; Mrs. Fatty Pert | Laura Waterbury | Understudy/Swing |
+| W. O. Gant | Peter Walker | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Gary Geld |
+| Music Orchestrations | Don Walker |
+| Musical Director | William Cox |
 | composer | Gary Geld |
 | orchestrator | Don Walker |
 
@@ -413,6 +518,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Tucker |
+| Director | Philip Rose |
 | choreographer | "i" Robert Tucker |
 | director | Philip Rose |
 
@@ -420,6 +527,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Pearl Somner |
+| Hair Design | Patrik D Moreton |
+| Lighting Design | John Gleason |
+| Scenic Design | Ming Cho Lee |
 | costume designer | Pearl Somner |
 | hair designer | Patrik D Moreton |
 | lighting designer | John Gleason |
@@ -429,6 +540,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino &amp; Associates |
+| Associate Producer | Karen Wald, Norman Main |
+| Casting | Lynda Watson |
+| Company Manager | Charles Willard |
+| General Manager | Helen Richards |
+| General Press Representative | Merle Debuskey |
+| Press | Leo Stern |
+| Producer | Ellen Madison, Philip Rose |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Karen Wald |
 | casting | Lynda Watson |
@@ -441,6 +560,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Paul Myrvold |
+| Production Stage Manager | Steven Zweigbaum |
+| Stage Manager | Arturo E Porazzi |
 | assistant stage manager | Paul Myrvold |
 | production stage manager | Steve Zweigbaum |
 | stage manager | Arturo E Porazzi |
@@ -453,6 +575,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On The Novel "Look Homeward, Angel" | Thomas Wolfe |
+| Book | Ketti Frings, Peter Udell |
+| Dance Arrangements | William Cox |
+| Dance Captain | Rebecca Seay |
+| From the Pulitzer Prize winning play | Ketti Frings |
+| Lyrics | Peter Udell |
+| Musical Coordinator | Earl Shendell |
+| Originally Presented | Northstage |
+| Shoe Coordinator | Pat Gefke |
+| Technical Advisor | Mitch Miller |
 | bookwriter | Peter Udell |
 | dance captain | Rebecca Seay |
 | musical coordinator | Earl Shendell |
@@ -485,15 +617,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

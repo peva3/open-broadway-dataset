@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-12-23"
-  closing: null
+  closing: "1936-01-04"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1935-12-23"
-      end: null
+      end: "1936-01-04"
       note: null
   pre_broadway:
     flagged: false
@@ -268,6 +268,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Friar John; Sampson"
+      performer: "David Orrick"
+      person_id: "22116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benvolio"
+      performer: "Tyrone Power"
+      person_id: "pbp-tyronepower"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mercutio; Chorus"
+      performer: "Ralph Richardson"
+      person_id: "91161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frederick A. Thompson"
+      person_id: "pbp-frederickathompson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Old Man; Apothecary"
+      performer: "Joseph Roeder"
+      person_id: "59970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Roerick"
+      person_id: "111408"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -284,111 +326,50 @@ people:
       role: "choreographer"
       name: "Martha Graham"
       person_id: "75091"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - department: "direction"
+      role: "Choreography"
+      name: "Martha Graham"
+      person_id: "75091"
     - department: "design"
       role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
     - role: "producer"
       name: "Katharine Cornell"
       person_id: "62156"
+    - role: "Producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2013-08-25"
-  last_week: "2013-12-08"
-  weeks: 16
-  total_gross: 6208798
-  total_attendance: 84914
-  total_performances: 93
-  average_ticket: 73.12
-  average_capacity_pct: 55.7
-  best_week: "2013-09-01"
-  best_week_gross: 489143
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2013-08-25"
-      gross: 207375
-      attendance: 2390
-      capacity_pct: 91.22
-      performances: 0
-    - week: "2013-09-01"
-      gross: 489143
-      attendance: 6527
-      capacity_pct: 70.69
-      performances: 0
-    - week: "2013-09-08"
-      gross: 442142
-      attendance: 6227
-      capacity_pct: 67.44
-      performances: 0
-    - week: "2013-09-15"
-      gross: 471807
-      attendance: 8010
-      capacity_pct: 75.91
-      performances: 0
-    - week: "2013-09-22"
-      gross: 471441
-      attendance: 7495
-      capacity_pct: 71.03
-      performances: 5
-    - week: "2013-09-29"
-      gross: 450894
-      attendance: 6030
-      capacity_pct: 57.15
-      performances: 8
-    - week: "2013-10-06"
-      gross: 366705
-      attendance: 5108
-      capacity_pct: 48.41
-      performances: 8
-    - week: "2013-10-13"
-      gross: 470744
-      attendance: 5832
-      capacity_pct: 55.27
-      performances: 8
-    - week: "2013-10-20"
-      gross: 447953
-      attendance: 5619
-      capacity_pct: 53.25
-      performances: 8
-    - week: "2013-10-27"
-      gross: 363076
-      attendance: 4382
-      capacity_pct: 41.53
-      performances: 8
-    - week: "2013-11-03"
-      gross: 331348
-      attendance: 4847
-      capacity_pct: 45.93
-      performances: 8
-    - week: "2013-11-10"
-      gross: 343802
-      attendance: 4480
-      capacity_pct: 42.46
-      performances: 8
-    - week: "2013-11-17"
-      gross: 323734
-      attendance: 4102
-      capacity_pct: 38.87
-      performances: 8
-    - week: "2013-11-24"
-      gross: 312045
-      attendance: 4000
-      capacity_pct: 37.91
-      performances: 8
-    - week: "2013-12-01"
-      gross: 329489
-      attendance: 4003
-      capacity_pct: 37.94
-      performances: 8
-    - week: "2013-12-08"
-      gross: 387100
-      attendance: 5862
-      capacity_pct: 55.55
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Romeo and Juliet"
   url: "https://en.wikipedia.org/wiki/Romeo_and_Juliet"
@@ -405,12 +386,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -427,9 +409,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Romeo and Juliet
@@ -448,12 +427,13 @@ Shakespeare's use of poetic dramatic structure (including effects such as switch
 | --- | --- |
 | Opened | 1935-12-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-01-04 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -465,11 +445,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Abraham | Grant Gordon |
 | An Old Man | Joseph Roeder |
+| An Old Man; Apothecary | Joseph Roeder |
 | Balthasar | Shelton Earp |
 | Benvolio | Tyrone Power Jr. |
+| Benvolio | Tyrone Power |
 | Capulet | Charles Dalton |
 | Chorus | Ralph Richardson |
 | Ensemble | William Roehrick |
+| Ensemble | William Roerick |
 | Ensemble | Charlotte Fitch |
 | Ensemble | Albert Allen |
 | Ensemble | Evelyn Abbott |
@@ -483,13 +466,16 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lois Jameson |
 | Ensemble | Richard Graham |
 | Ensemble | Ruth March |
+| Ensemble | Frederick A. Thompson |
 | Escalus | Reynolds Evans |
 | Friar John | David Orrick |
+| Friar John; Sampson | David Orrick |
 | Friar Laurence | Charles Waldron |
 | Gregory | Robert Champlain |
 | Juliet | Katharine Cornell |
 | Lady Capulet | Irby Marshall |
 | Lady Montague | Alice John |
+| Mercutio; Chorus | Ralph Richardson |
 | Montague | Arthur Chatterton |
 | Nurse to Juliet | Florence Reed |
 | Officer | Carl Allan |
@@ -504,6 +490,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -514,6 +504,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Martha Graham |
+| Staging | Guthrie McClintic |
 | choreographer | Martha Graham |
 | director (staging) | Guthrie McClintic |
 
@@ -521,12 +513,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Katharine Cornell |
 | producer | Katharine Cornell |
 
 ## Stage Crew
@@ -541,25 +536,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fencing | George Santelli |
+| Writer | William Shakespeare |
 | adaptation | Rob Barron |
 | music | Jonathan Sanborn |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 16 |
-| First report | 2013-08-25 |
-| Last report | 2013-12-08 |
-| Total gross | $6,208,798 |
-| Paid attendance | 84,914 |
-| Reported performances | 93 |
-| Average ticket | $73.12 |
-| Average capacity | 55.7% |
-| Best week | 2013-09-01 · $489,143 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -581,19 +565,18 @@ Friar John, however, is unable to deliver the message about Juliet to Romeo beca
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Romeo and Juliet](https://en.wikipedia.org/wiki/Romeo_and_Juliet) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

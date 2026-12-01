@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-03-20"
   opening: "1996-03-31"
   closing: "1996-05-26"
 counts:
-  previews: null
+  previews: 13
   performances: 65
   intermissions: 0
 runtime_minutes: null
@@ -163,7 +163,117 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Fairy; Tom Snout"
+      performer: "Howard Crossley"
+      person_id: "47385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hippolyta; Titania"
+      performer: "Lindsay Duncan"
+      person_id: "67851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fairy; Robin Starveling"
+      performer: "Robert Gillespie"
+      person_id: "94151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oberon; Theseus"
+      performer: "Alex Jennings"
+      person_id: "2501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fairy; Peter Quince"
+      performer: "John Kane"
+      person_id: "57858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fairy; Francis Flute"
+      performer: "Mark Letheren"
+      person_id: "74706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philostrate; Puck"
+      performer: "Finbar Lynch"
+      person_id: "33763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fairy; Snug the Joiner"
+      performer: "Kenn Sabberton"
+      person_id: "63275"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Oberon; Theseus"
+      performer: "Kevin Robert Doyle"
+      person_id: "63707"
+      covers: null
+      start: null
+      end: null
+    - character: "Hippolyta; Titania"
+      performer: "Emily Button"
+      person_id: "30675"
+      covers: null
+      start: null
+      end: null
+    - character: "Philostrate; Puck"
+      performer: "Kenn Sabberton"
+      person_id: "63275"
+      covers: null
+      start: null
+      end: null
+    - character: "Egeus; Nick Bottom"
+      performer: "Howard Crossley"
+      person_id: "47385"
+      covers: null
+      start: null
+      end: null
+    - character: "Hermia"
+      performer: "Ann Hasson"
+      person_id: "5289"
+      covers: null
+      start: null
+      end: null
+    - character: "Lysander"
+      performer: "Mark Letheren"
+      person_id: "74706"
+      covers: null
+      start: null
+      end: null
+    - character: "Demetrius; Snug; Tom Snout"
+      performer: "Darren Roberts"
+      person_id: "21334"
+      covers: null
+      start: null
+      end: null
+    - character: "First Fairy; Helena; Hippolyta; Titania"
+      performer: "Jane Colenutt"
+      person_id: "52513"
+      covers: null
+      start: null
+      end: null
+    - character: "Francis Flute; Peter Quince; Robin Starveling"
+      performer: "Tim Griggs"
+      person_id: "104947"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -175,12 +285,24 @@ people:
       role: "composer"
       name: "William Penn"
       person_id: "111303"
+    - department: "music"
+      role: "Composer"
+      name: "Ilona Sekacz"
+      person_id: "48151"
     - department: "direction"
       role: "director"
       name: "Adrian Noble"
       person_id: "1170"
     - department: "direction"
       role: "assistant director"
+      name: "Piers Ibbotson"
+      person_id: "90199"
+    - department: "direction"
+      role: "Director"
+      name: "Adrian Noble"
+      person_id: "1170"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Piers Ibbotson"
       person_id: "90199"
     - department: "design"
@@ -195,6 +317,30 @@ people:
       role: "sound designer"
       name: "Paul Slocombe"
       person_id: "87994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Chris Parry"
+      person_id: "17754"
+    - department: "design"
+      role: "U.S. Sound Design"
+      name: "Duncan Edwards"
+      person_id: "25927"
+    - department: "design"
+      role: "Sound Design"
+      name: "Paul Slocombe"
+      person_id: "87994"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Joe Saint"
+      person_id: "pbp-joesaint"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -202,6 +348,24 @@ people:
     - role: "producer"
       name: "James L Nederlander"
       person_id: "51770"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Original Producer"
+      name: "The Royal Shakespeare Company"
+      person_id: "pbp-theroyalshakespearecompany"
   crew:
     - role: "production stage manager"
       name: "Eric Lumsden"
@@ -212,6 +376,18 @@ people:
     - role: "stage manager"
       name: "Kate Vinnicombe"
       person_id: "62137"
+    - role: "RSC Production Manager"
+      name: "Geoff Locker"
+      person_id: "38173"
+    - role: "RSC Production Stage Manager"
+      name: "Eric Lumsden"
+      person_id: "31197"
+    - role: "Stage Manager"
+      name: "Kate Vinnicombe"
+      person_id: "62137"
+    - role: "Assistant Stage Manager"
+      name: "CA Clark"
+      person_id: "13882"
   orchestra: []
   replacements: []
 box_office:
@@ -322,11 +498,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -364,7 +537,8 @@ A Midsummer Night's Dream is a comedy play written by William Shakespeare betwee
 | Field | Value |
 | --- | --- |
 | Opened | 1996-03-31 |
-| Previewed from | — |
+| Previewed from | 1996-03-20 |
+| Previews | 13 |
 | Closed | 1996-05-26 |
 | Performances | 65 |
 | Intermissions | 0 |
@@ -389,11 +563,19 @@ No pre-Broadway engagement recorded.
 | Fairy | Jane Colenutt |
 | Fairy | John Kane |
 | Fairy | Mark Letheren |
+| Fairy; Francis Flute | Mark Letheren |
+| Fairy; Peter Quince | John Kane |
+| Fairy; Robin Starveling | Robert Gillespie |
+| Fairy; Snug the Joiner | Kenn Sabberton |
+| Fairy; Tom Snout | Howard Crossley |
 | First Fairy | Ann Hasson |
 | Helena | Emily Raymond |
 | Hermia | Monica Dolan |
+| Hippolyta; Titania | Lindsay Duncan |
 | Lysander | Daniel Evans |
 | Nick Bottom | Desmond Barrit |
+| Oberon; Theseus | Alex Jennings |
+| Philostrate; Puck | Finbar Lynch |
 | Puck | Barry Lynch |
 | Robin Starveling | Robert Gillespie |
 | Snug | Kenn Sabberton |
@@ -404,12 +586,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Demetrius; Snug; Tom Snout | Darren Roberts | Understudy/Swing |
+| Egeus; Nick Bottom | Howard Crossley | Understudy/Swing |
+| First Fairy; Helena; Hippolyta; Titania | Jane Colenutt | Understudy/Swing |
+| Francis Flute; Peter Quince; Robin Starveling | Tim Griggs | Understudy/Swing |
+| Hermia | Ann Hasson | Understudy/Swing |
+| Hippolyta; Titania | Emily Button | Understudy/Swing |
+| Lysander | Mark Letheren | Understudy/Swing |
+| Oberon; Theseus | Kevin Robert Doyle | Understudy/Swing |
+| Philostrate; Puck | Kenn Sabberton | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Ilona Sekacz |
 | composer | William Penn |
 | composer (incidental music) | Ilona Sekacz |
 
@@ -417,6 +614,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Piers Ibbotson |
+| Director | Adrian Noble |
 | assistant director | Piers Ibbotson |
 | director | Adrian Noble |
 
@@ -424,6 +623,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Joe Saint |
+| Costume Design | Anthony Ward |
+| Lighting Design | Chris Parry |
+| Scenic Design | Anthony Ward |
+| Sound Design | Paul Slocombe |
+| U.S. Sound Design | Duncan Edwards |
 | lighting designer | Chris Parry |
 | scenic designer | Anthony Ward |
 | sound designer | Paul Slocombe |
@@ -432,6 +637,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Assistant Company Manager | Kirsten Durbrow |
+| Company Manager | Diana L Fairbanks |
+| General Manager | Roy Gabay |
+| Original Producer | The Royal Shakespeare Company |
+| Producer | Carole Shorenstein Hays, Elizabeth I McCann, James L Nederlander, Terry Allen Kramer, The John F. Kennedy Center for the Performing Arts |
+| RSC Marketing (Development) | Michael Simmons |
+| U.S. Tour General Press Representative | Aperture Public Relations |
+| U.S. Tour Press Representative | Adrian Bryan Brown, Bob Fennell, Cindy Valk |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Diana L Fairbanks |
 | general manager | Roy Gabay |
@@ -442,6 +656,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | CA Clark |
+| RSC Production Manager | Geoff Locker |
+| RSC Production Stage Manager | Eric Lumsden |
+| Stage Manager | Kate Vinnicombe |
 | production manager | Geoff Locker |
 | production stage manager | Eric Lumsden |
 | stage manager | Kate Vinnicombe |
@@ -454,6 +672,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Voice Work | Andrew Wade, Barbara Houseman |
+| Movement | Sue Lefton |
+| Playwright | William Shakespeare |
+| Principal Sponsor of the RSC | Allied Domecq |
+| Production Supervisor | Alan Hall |
+| Promotions | Aperture Public Relations |
+| RSC Tour Manager | Charles Evans |
 | adaptation | Caca Rosset |
 | music | Michael Philip Ward |
 | playwright | William Shakespeare |
@@ -500,13 +725,9 @@ Most of the action occurs in the woodland realm of Fairyland, under the light of
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

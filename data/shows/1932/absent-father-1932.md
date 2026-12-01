@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Riggs"
+      performer: "Alexander F Frank"
+      person_id: "2613"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,12 +101,26 @@ people:
       role: "director (staging)"
       name: "Lionel Bevans"
       person_id: "67899"
+    - department: "direction"
+      role: "Staging"
+      name: "Lionel Bevans"
+      person_id: "67899"
     - department: "design"
       role: "scenic designer"
       name: "Nicholas Yellenti"
       person_id: "84631"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
   producers:
     - role: "producer"
+      name: "Joseph Levitt"
+      person_id: "59768"
+    - role: "Producer"
+      name: "James E Kenney"
+      person_id: "51447"
+    - role: "Producer"
       name: "Joseph Levitt"
       person_id: "59768"
   crew: []
@@ -168,6 +189,7 @@ sources:
 | --- | --- |
 | Opened | 1932-10-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 88 |
 | Intermissions | 0 |
@@ -190,6 +212,7 @@ No pre-Broadway engagement recorded.
 | Larry | Joseph Cotten |
 | Oliver | Clyde Fillmore |
 | Ollie | Edward Crandall |
+| Riggs | Alexander F Frank |
 | Riggs | Alexander Frank |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -197,6 +220,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -206,18 +233,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lionel Bevans |
 | director (staging) | Lionel Bevans |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Nicholas Yellenti |
 | scenic designer | Nicholas Yellenti |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | James E Kenney, Joseph Levitt |
 | producer | Joseph Levitt |
 
 ## Stage Crew
@@ -232,6 +262,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Francis DeWitt |
 | playwright | Francis DeWitt |
 
 ## Box Office

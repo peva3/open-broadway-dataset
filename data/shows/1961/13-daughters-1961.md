@@ -9,18 +9,18 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-03-01"
   opening: "1961-03-02"
   closing: "1961-03-25"
 counts:
-  previews: null
+  previews: 1
   performances: 28
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "3/1/1961 - 3/25/1961 54th Street Theatre"
-      city: null
+    - name: "54th Street Theatre"
+      city: "New York"
       start: "1961-03-02"
       end: "1961-03-25"
       note: null
@@ -408,6 +408,216 @@ people:
       start: null
       end: null
       note: null
+    - character: "Guard; Servant"
+      performer: "Jose Ahumada"
+      person_id: "59296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Minnie Lou"
+      performer: "Jeanne Armin"
+      person_id: "53926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Jane"
+      performer: "Diana Brill"
+      person_id: "pbp-dianabrill"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor; Singer"
+      performer: "Irving Barnes"
+      person_id: "48719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor's Wife; Singer"
+      performer: "Lynn Barrett"
+      person_id: "70406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chanter; Dancer; Young Kahuna"
+      performer: "Keola Beamer"
+      person_id: "63541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; May"
+      performer: "Connie Burnett"
+      person_id: "19435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Child"
+      performer: "Steve Curry"
+      person_id: "101506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Child"
+      performer: "Delphino De Arco"
+      person_id: "22905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Desdemona"
+      performer: "Shirley de Burgh"
+      person_id: "99974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Anthony De Vecchi"
+      person_id: "6157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Susie"
+      performer: "Constance Di Giovanni"
+      person_id: "19545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Millie Lee"
+      performer: "Gloria Gabriel"
+      person_id: "41062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor's Wife; Singer"
+      performer: "Doris Galiber"
+      person_id: "24682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Sally"
+      performer: "Vivian Hernandez"
+      person_id: "108159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Servant"
+      performer: "Bill Jason"
+      person_id: "11168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mana"
+      performer: "Ed Kenney"
+      person_id: "26585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Child"
+      performer: "Miki Lamont"
+      person_id: "79667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cora; Dancer"
+      performer: "Jo Anne Leeds"
+      person_id: "55748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keoki"
+      performer: "George Lipton"
+      person_id: "39042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor; Singer"
+      performer: "Jack Mathers"
+      person_id: "50469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Scott"
+      performer: "Konrad Matthaei"
+      person_id: "64098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor's Wife; Singer"
+      performer: "Veronica McCormick"
+      person_id: "107037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor; Kahuna; Singer"
+      performer: "Paul Michael"
+      person_id: "87844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor; Singer"
+      performer: "Jack Murray"
+      person_id: "50522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Maude"
+      performer: "Karen Lynn Reed"
+      person_id: "61811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Child"
+      performer: "Augie Rios"
+      person_id: "7663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Child"
+      performer: "Ado Sato"
+      person_id: "1104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor's Wife; Singer"
+      performer: "Kelli Scott"
+      person_id: "63062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mary"
+      performer: "Nikki Sowinski"
+      person_id: "84853"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -432,6 +642,22 @@ people:
       role: "orchestrator (additional orchestrations)"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Pembroke Davenport"
+      person_id: "88741"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Joe Glover"
+      person_id: "56331"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Pembroke Davenport"
+      person_id: "88741"
     - department: "direction"
       role: "director"
       name: "Billy Matthews"
@@ -444,6 +670,14 @@ people:
       role: "choreographer"
       name: "Rod Alexander"
       person_id: "95248"
+    - department: "direction"
+      role: "Director"
+      name: "Billy Matthews"
+      person_id: "11573"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rod Alexander"
+      person_id: "95248"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -452,12 +686,34 @@ people:
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "Jack H Silverman"
       person_id: "50295"
+    - role: "Producer"
+      name: "Jack H Silverman"
+      person_id: "50295"
   crew:
     - role: "stage manager"
+      name: "Joseph Dooley"
+      person_id: "59549"
+    - role: "Stage Manager"
       name: "Joseph Dooley"
       person_id: "59549"
   orchestra: []
@@ -524,7 +780,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -550,7 +805,7 @@ sources:
 
 # 13 Daughters
 
-*Original musical · opened 02 March 1961 at the 3/1/1961 - 3/25/1961 54th Street Theatre*
+*Original musical · opened 02 March 1961 at the 54th Street Theatre, New York*
 
 ## Summary
 
@@ -561,12 +816,13 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1961-03-02 |
-| Previewed from | — |
+| Previewed from | 1961-03-01 |
+| Previews | 1 |
 | Closed | 1961-03-25 |
 | Performances | 28 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | 3/1/1961 - 3/25/1961 54th Street Theatre |
+| Broadway theatre | 54th Street Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -581,15 +837,25 @@ No pre-Broadway engagement recorded.
 | Boy | Steve Curry |
 | Boy | Delphino De Arco |
 | Boy | Augie Rios |
+| Boy; Child | Steve Curry |
+| Boy; Child | Ado Sato |
+| Boy; Child | Delphino De Arco |
+| Boy; Child | Augie Rios |
+| Boy; Child | Miki Lamont |
 | Cecilia | Isabelle Farrell |
 | Chanter | Keola Beamer |
+| Chanter; Dancer; Young Kahuna | Keola Beamer |
 | Child | Vivian Hernandez |
 | Child | Ado Sato |
 | Child | Constance Di Giovanni |
 | Child | Karen Lynn Reed |
 | Child | Miki Lamont |
+| Child; Maude | Karen Lynn Reed |
+| Child; Sally | Vivian Hernandez |
+| Child; Susie | Constance Di Giovanni |
 | Chun | Don Ameche |
 | Cora | Jo Anne Leeds |
+| Cora; Dancer | Jo Anne Leeds |
 | Dancer | Blair Hammond |
 | Dancer | Candy Recla |
 | Dancer | Carlos Bas |
@@ -598,25 +864,45 @@ No pre-Broadway engagement recorded.
 | Dancer | Humberto D'Elia |
 | Dancer | Jeanne Armin |
 | Dancer | Jerome Michael |
+| Dancer | Anthony De Vecchi |
 | Dancer | Antony De Vecci |
 | Dancer | Mary Zahn |
 | Dancer | Michael Maurer |
 | Dancer | Mitchell Nutick |
 | Dancer | Roger Le Page |
 | Dancer | Shirley de Burgh |
+| Dancer; Desdemona | Shirley de Burgh |
+| Dancer; Jane | Diana Brill |
+| Dancer; Mary | Nikki Sowinski |
+| Dancer; May | Connie Burnett |
+| Dancer; Millie Lee | Gloria Gabriel |
+| Dancer; Minnie Lou | Jeanne Armin |
+| David Scott | Konrad Matthaei |
 | David Scott, Attorney General | Konrad Matthaei |
 | Emmaloa | Monica Boyar |
 | Governor | Jack Mathers |
 | Governor | Jack Murray |
 | Governor's Wife | Lynn Barrett |
+| Governor's Wife; Singer | Veronica McCormick |
+| Governor's Wife; Singer | Doris Galiber |
+| Governor's Wife; Singer | Kelli Scott |
+| Governor's Wife; Singer | Lynn Barrett |
+| Governor; Kahuna; Singer | Paul Michael |
+| Governor; Singer | Irving Barnes |
+| Governor; Singer | Jack Mathers |
+| Governor; Singer | Jack Murray |
+| Guard; Servant | Bill Jason |
+| Guard; Servant | Jose Ahumada |
 | Isabel | Gina Viglione |
 | Jacques | Richard Tone |
 | Jane | Diana Baffa |
 | Kahuna | Paul Michael |
 | Kamakia | Honey Sanders |
+| Keoki | George Lipton |
 | Keoki, King of Hawaii | George Lipton |
 | Kinau | Sylvia Syms |
 | Malia | Diana Corto |
+| Mana | Ed Kenney |
 | Mana, Prince of Hawaii | Ed Kenney |
 | Mary | Nikki Sowinski |
 | May | Connie Burnett |
@@ -638,10 +924,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Robert Russell Bennett |
+| Music Orchestrations | Joe Glover |
+| Musical Director | Pembroke Davenport |
+| Vocal Arrangements | Pembroke Davenport |
 | composer | Eaton Magoon Jr. |
 | dance music arranger | Bob Atwood |
 | musical director | Pembroke Davenport |
@@ -652,6 +946,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Rod Alexander |
+| Director | Billy Matthews |
 | assistant to the choreographer and hawaiian consultant | Nona Beamer |
 | choreographer | Rod Alexander |
 | director | Billy Matthews |
@@ -660,6 +956,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Hair Design | Ronald Demann |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | costume designer | Alvin Colt |
 | hair designer | Ronald De Mann |
 
@@ -667,6 +967,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Phillip Bloom |
+| Producer | Jack H Silverman |
 | press representative | Phillip Bloom |
 | producer | Jack H Silverman |
 
@@ -674,6 +976,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Joseph Dooley |
 | stage manager | Joseph Dooley |
 
 ## Orchestra
@@ -684,6 +987,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Book Material | Leon Tokatyan |
+| Book | Eaton Magoon Jr. |
+| Dance Arrangements | Robert Atwood |
+| Lyrics | Eaton Magoon Jr. |
+| Music | Eaton Magoon Jr. |
+| Production Supervisor | Carl Sawyer |
 | bookwriter (addional material) | Leon Tokatyan |
 | production supervisor | Carl Sawyer |
 | settings/lighting | George Jenkins |
@@ -713,7 +1022,6 @@ Set in 19th-century Hawaii, the plot involves a Chinese merchant, Chun, and a Ha
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

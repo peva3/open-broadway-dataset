@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-04-30"
   opening: "1982-05-06"
   closing: "1982-05-30"
 counts:
-  previews: null
+  previews: 7
   performances: 29
   intermissions: 0
 runtime_minutes: null
@@ -83,12 +83,28 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Adrian Hall"
+      person_id: "1160"
     - department: "design"
       role: "scenic designer"
       name: "Eugene Lee"
       person_id: "32381"
     - department: "design"
       role: "costume designer"
+      name: "William Lane"
+      person_id: "111034"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Design"
       name: "William Lane"
       person_id: "111034"
   producers:
@@ -98,6 +114,15 @@ people:
     - role: "producer"
       name: "Dorothy Cullman"
       person_id: "24974"
+    - role: "Associate Producer"
+      name: "Harvey Elliott"
+      person_id: "44561"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
+      name: "Dorothy Cullman"
+      person_id: "24974"
   crew:
     - role: "assistant stage manager"
       name: "Ken Bryant"
@@ -105,6 +130,12 @@ people:
     - role: "production stage manager"
       name: "Robert Crawley"
       person_id: "93930"
+    - role: "Production Stage Manager"
+      name: "Robert Crawley"
+      person_id: "93930"
+    - role: "Assistant Stage Manager"
+      name: "Ken Bryant"
+      person_id: "63143"
   orchestra: []
   replacements: []
 box_office:
@@ -154,7 +185,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -191,7 +221,8 @@ The Hothouse (1958/1980) is a full-length tragicomedy written by Harold Pinter i
 | Field | Value |
 | --- | --- |
 | Opened | 1982-05-06 |
-| Previewed from | — |
+| Previewed from | 1982-04-30 |
+| Previews | 7 |
 | Closed | 1982-05-30 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -221,18 +252,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Adrian Hall |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Lane |
+| Lighting Design | Eugene Lee |
+| Scenic Design | Eugene Lee |
 | costume designer | William Lane |
 | scenic designer | Eugene Lee |
 
@@ -240,6 +280,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Interart, Michael DeLuise |
+| Associate Producer | Harvey Elliott |
+| Company Manager | Harvey Elliott |
+| General Manager | Harvey Elliott |
+| General Press Representative | Arthur Cantor Associates |
+| Producer | Arthur Cantor, Dorothy Cullman |
 | advertising | Michael DeLuise |
 | company manager | Harvey Elliott |
 | general press representative | Arthur Cantor Associates |
@@ -250,6 +296,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ken Bryant |
+| Production Stage Manager | Robert Crawley |
 | assistant stage manager | Ken Bryant |
 | production stage manager | Robert Crawley |
 
@@ -261,6 +309,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| American Premiere in March 1982 | Trinity Square Repertory Company |
+| Produced in Association with | Adrian Hall |
+| Writer | Harold Pinter |
 | playwright | Harold Pinter |
 
 ## Box Office
@@ -289,7 +340,6 @@ Gibbs informs a higher-up, Lobb, that he is the sole survivor, except for Lamb, 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

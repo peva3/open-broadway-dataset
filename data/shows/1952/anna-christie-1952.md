@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "City Center"
       city: "New York"
       start: "1952-01-23"
       end: "1952-02-02"
@@ -107,6 +107,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mat Burke"
+      performer: "Kevin Mccarthy"
+      person_id: "99437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Postman; First Longshoreman"
+      performer: "Arthur O'Connell"
+      person_id: "7210"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,16 +129,34 @@ people:
       role: "director (staging)"
       name: "Michael Gordon"
       person_id: "78712"
+    - department: "direction"
+      role: "Staging"
+      name: "Michael Gordon"
+      person_id: "78712"
     - department: "design"
       role: "costume designer"
+      name: "Emeline C Roche"
+      person_id: "30543"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
+    - department: "design"
+      role: "Costume Design"
       name: "Emeline C Roche"
       person_id: "30543"
   producers:
     - role: "producer"
       name: "Harald Bromley"
       person_id: "43151"
+    - role: "Producer"
+      name: "Harald Bromley"
+      person_id: "43151"
   crew:
     - role: "production manager"
+      name: "Billy Matthews"
+      person_id: "11573"
+    - role: "Production Manager"
       name: "Billy Matthews"
       person_id: "11573"
   orchestra: []
@@ -185,7 +217,7 @@ sources:
 
 # Anna Christie
 
-*Revival play · opened 23 January 1952 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 23 January 1952 at the City Center, New York*
 
 ## Summary
 
@@ -197,11 +229,12 @@ Anna Christie is a play in four acts by Eugene O'Neill. It made its Broadway deb
 | --- | --- |
 | Opened | 1952-01-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-02-02 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | City Center, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -215,6 +248,7 @@ No pre-Broadway engagement recorded.
 | A Longshoreman | Ely Segall |
 | A Longshoreman | Matt Resnick |
 | A Postman | Arthur O'Connell |
+| A Postman; First Longshoreman | Arthur O'Connell |
 | Anna Christopherson | Celeste Holm |
 | Chris Christopherson | Art Smith |
 | Johnny-the-Priest | Frank Rowan |
@@ -222,6 +256,7 @@ No pre-Broadway engagement recorded.
 | Larry | Jerry Paris |
 | Marthy Owen | Grace Valentine |
 | Mat Burke | Kevin McCarthy |
+| Mat Burke | Kevin Mccarthy |
 | Sailor | Lou Gilbert |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -229,6 +264,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -238,24 +277,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Michael Gordon |
 | director (staging) | Michael Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Scenic Design | Emeline C Roche |
 | costume designer | Emeline C Roche |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Harald Bromley |
 | producer | Harald Bromley |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Billy Matthews |
 | production manager | Billy Matthews |
 
 ## Orchestra
@@ -266,6 +310,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 
 ## Box Office

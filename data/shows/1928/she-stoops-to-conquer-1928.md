@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-05-14"
-  closing: null
+  closing: "1928-05-26"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Erlanger's Theatre"
       city: "New York"
       start: "1928-05-14"
-      end: null
+      end: "1928-05-26"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Hardcastle"
+      performer: "Mrs. Leslie Carter"
+      person_id: "pbp-mrslesliecarter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeremy; Slang"
+      performer: "George Tawde"
+      person_id: "39469"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,8 +164,15 @@ people:
       role: "director (staging)"
       name: "William Seymour"
       person_id: "111481"
+    - department: "direction"
+      role: "Staging"
+      name: "William Seymour"
+      person_id: "111481"
   producers:
     - role: "producer"
+      name: "George C Tyler"
+      person_id: "38477"
+    - role: "Producer"
       name: "George C Tyler"
       person_id: "38477"
   crew: []
@@ -189,7 +210,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -228,12 +248,13 @@ The play was originally titled Mistakes of a Night and its events take place in 
 | --- | --- |
 | Opened | 1928-05-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-05-26 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Erlanger's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -250,9 +271,11 @@ No pre-Broadway engagement recorded.
 | Diggory | O P Heggie |
 | George Hastings | Horace Braham |
 | Jeremy | George Tawde |
+| Jeremy; Slang | George Tawde |
 | Kate Hardcastle | Fay Bainter |
 | Mat Muggins | John D Saymour |
 | Mrs. Hardcastle | Leslie Carter |
+| Mrs. Hardcastle | Mrs. Leslie Carter |
 | Sir Charles Marlow | Lawrence D'Rosay |
 | Squire Hardcastle | Lyn Harding |
 | Stingo | Thomas Coffin Cooke |
@@ -266,6 +289,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -274,6 +301,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William Seymour |
 | director (staging) | William Seymour |
 
 ## Design
@@ -284,6 +312,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George C Tyler |
 | producer | George C Tyler |
 
 ## Stage Crew
@@ -298,6 +327,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Oliver Goldsmith |
 | playwright | Oliver Goldsmith |
 
 ## Box Office
@@ -326,7 +356,6 @@ Tony and Constance enter, followed by Hastings and Mrs. Hardcastle. Constance ma
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

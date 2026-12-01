@@ -149,12 +149,146 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Kaarlo Valkonen; Dr. Kaarlo Valkonen"
+      performer: "Alfred Lunt"
+      person_id: "3008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ilma; Ilma"
+      performer: "Charva Chester"
+      person_id: "17421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Erik Valkonen; Erik Valkonen"
+      performer: "Montgomery Clift"
+      person_id: "81750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Ziemssen; Dr. Ziemssen"
+      performer: "Maurice Colbourne"
+      person_id: "77121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Robert Downing"
+      person_id: "93998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donald Fox"
+      person_id: "24243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John O'Connor"
+      person_id: "58250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kaatri Alquist; Kaatri Alquist"
+      performer: "Elisabeth Fraser"
+      person_id: "29395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Gichner; Ben Gichner"
+      performer: "Thomas Gomez"
+      person_id: "104488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Waldemar; Uncle Waldemar"
+      performer: "Sydney Greenstreet"
+      person_id: "102541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Gosden; Sergeant Gosden"
+      performer: "Claude Horton"
+      person_id: "18788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Olmstead; Frank Olmstead"
+      performer: "William LeMassena"
+      person_id: "111054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Ralph Nelson"
+      person_id: "91139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Rutkowski; Major Rutkowski"
+      performer: "Edward Raquello"
+      person_id: "28238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lempi; Lempi"
+      performer: "Phyllis Thaxter"
+      person_id: "90114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gus Shuman"
+      performer: "Brooks West"
+      person_id: "13100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ralph Nelson"
+      person_id: "91139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave Corween; Dave Corween"
+      performer: "Richard Whorf"
+      person_id: "93261"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Alfred Lunt"
+      person_id: "3008"
+    - department: "direction"
+      role: "Staging"
+      name: "Alfred Lunt"
+      person_id: "3008"
+    - department: "direction"
+      role: "Director"
       name: "Alfred Lunt"
       person_id: "3008"
     - department: "design"
@@ -165,10 +299,24 @@ people:
       role: "scenic designer"
       name: "Richard Whorf"
       person_id: "93261"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard Whorf"
+      person_id: "93261"
+    - department: "design"
+      role: "Costume Design"
+      name: "Valentina"
+      person_id: "pbp-valentina"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
       name: "Charva Chester"
@@ -176,6 +324,15 @@ people:
     - role: "assistant stage manager"
       name: "Ralph Nelson"
       person_id: "91139"
+    - role: "Stage Manager"
+      name: "Charva Chester"
+      person_id: "17421"
+    - role: "Assistant Stage Manager"
+      name: "Ralph Nelson"
+      person_id: "91139"
+    - role: "Assistant Stage Manager"
+      name: "Robert Downing"
+      person_id: "93998"
   orchestra: []
   replacements: []
 box_office:
@@ -247,6 +404,7 @@ There Shall Be No Night is a three-act play written by the American playwright R
 | --- | --- |
 | Opened | 1940-09-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-11-02 |
 | Performances | 66 |
 | Intermissions | 0 |
@@ -263,28 +421,50 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ben Gichner | Thomas Gomez |
+| Ben Gichner; Ben Gichner | Thomas Gomez |
 | Dave Corween | Richard Whorf |
+| Dave Corween; Dave Corween | Richard Whorf |
 | Dr. Kaarlo Valkonen | Alfred Lunt |
+| Dr. Kaarlo Valkonen; Dr. Kaarlo Valkonen | Alfred Lunt |
 | Dr. Ziemssen | Maurice Colbourne |
+| Dr. Ziemssen; Dr. Ziemssen | Maurice Colbourne |
 | Erik Valkonen | Montgomery Clift |
+| Erik Valkonen; Erik Valkonen | Montgomery Clift |
 | Frank Olmstead | William LeMassena |
+| Frank Olmstead; Frank Olmstead | William LeMassena |
+| Gus Shuman | Brooks West |
 | Gus Shuman | Ralph Nelson |
 | Ilma | Charva Chester |
+| Ilma; Ilma | Charva Chester |
 | Joe Burnett | Charles Ansley |
 | Kaatri Alquist | Elisabeth Fraser |
+| Kaatri Alquist; Kaatri Alquist | Elisabeth Fraser |
 | Lempi | Phyllis Thaxter |
+| Lempi; Lempi | Phyllis Thaxter |
 | Major Rutkowski | Edward Raquello |
+| Major Rutkowski; Major Rutkowski | Edward Raquello |
 | Miranda Valkonen | Lynn Fontanne |
 | Photographer | Donald Fox |
 | Photographer | John O'Connor |
+| Photographer | Ralph Nelson |
+| Photographer | Robert Downing |
 | Sergeant Gosden | Claude Horton |
+| Sergeant Gosden; Sergeant Gosden | Claude Horton |
 | Uncle Waldemar | Sydney Greenstreet |
+| Uncle Waldemar; Uncle Waldemar | Sydney Greenstreet |
+| Unnamed role | Donald Fox |
+| Unnamed role | John O'Connor |
+| Unnamed role | Ralph Nelson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -294,12 +474,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alfred Lunt |
+| Staging | Alfred Lunt |
 | director | Alfred Lunt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Valentina |
+| Scenic Design | Richard Whorf |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Richard Whorf |
 
@@ -307,6 +491,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Company Manager | Lawrence Farrell |
+| Press | William Fields |
+| Producer | The Playwrights' Company, The Theatre Guild |
 | business manager | Victor Samrock |
 | company manager | Lawrence Farrell |
 | press representative | William Fields |
@@ -316,6 +504,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ralph Nelson, Robert Downing |
+| Stage Manager | Charva Chester |
 | assistant stage manager | Ralph Nelson |
 | stage manager | Charva Chester |
 
@@ -327,6 +517,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Robert E Sherwood |
 | playwright | Robert E Sherwood |
 | theatre owner / operator | AH Pincus |
 

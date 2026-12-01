@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-05-05"
-  closing: null
+  closing: "1927-06-18"
 counts:
   previews: null
   performances: 52
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1927-05-05"
-      end: null
+      end: "1927-06-18"
       note: null
   pre_broadway:
     flagged: false
@@ -65,6 +65,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hastings"
+      performer: "Victor Kilian"
+      person_id: "107189"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -73,8 +80,15 @@ people:
       role: "director (staging)"
       name: "Frank S Merlin"
       person_id: "35925"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank S Merlin"
+      person_id: "35925"
   producers:
     - role: "producer"
+      name: "Robert Rockmore"
+      person_id: "94745"
+    - role: "Producer"
       name: "Robert Rockmore"
       person_id: "94745"
   crew: []
@@ -113,7 +127,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -143,12 +156,13 @@ sources:
 | --- | --- |
 | Opened | 1927-05-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-06-18 |
 | Performances | 52 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -158,6 +172,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Hastings | Victor Kilian |
 | Hastings | Victor Killian |
 | Henry | Frank Horton |
 | Phillipa Callender | Patricia Barron |
@@ -170,6 +185,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -178,6 +197,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank S Merlin |
 | director (staging) | Frank S Merlin |
 
 ## Design
@@ -188,6 +208,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Robert Rockmore |
 | producer | Robert Rockmore |
 
 ## Stage Crew
@@ -202,6 +223,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank S Merlin |
 | playwright | Frank S Merlin |
 
 ## Box Office
@@ -222,7 +244,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

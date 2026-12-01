@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-09-15"
-  closing: null
+  closing: "1927-09-30"
 counts:
   previews: null
   performances: 12
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1927-09-15"
-      end: null
+      end: "1927-09-30"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Flora Calvert"
+      performer: "Mildred McLeod"
+      person_id: "79824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Farley"
+      performer: "Raymond Walburn"
+      person_id: "91818"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,7 +143,14 @@ people:
       role: "director (staging)"
       name: "David Burton"
       person_id: "21577"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "David Burton"
+      person_id: "21577"
+  producers:
+    - role: "Producer"
+      name: "David Burton"
+      person_id: "21577"
   crew: []
   orchestra: []
   replacements: []
@@ -166,7 +187,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -196,12 +216,13 @@ sources:
 | --- | --- |
 | Opened | 1927-09-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-09-30 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -214,9 +235,11 @@ No pre-Broadway engagement recorded.
 | Barbara Brittan | Anne Morrison |
 | Ben Brittan | Richard Sterling |
 | Bob Farley | Ray Walburn |
+| Bob Farley | Raymond Walburn |
 | Butler at the Calverts' | George Roberts |
 | David Emery | Harold Hendee |
 | Flora Calvert | Mildred MacLeod |
+| Flora Calvert | Mildred McLeod |
 | Jack Sylvester | Robert Ames |
 | Jessie Emery | Dorothy Libaire |
 | Lydia Farley | Mona Kingsley |
@@ -231,6 +254,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -239,6 +266,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | David Burton |
 | director (staging) | David Burton |
 
 ## Design
@@ -247,7 +275,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | David Burton |
 
 ## Stage Crew
 
@@ -261,6 +291,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Owen Davis |
 | playwright | Owen Davis |
 
 ## Box Office
@@ -281,7 +312,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-04-17"
   opening: "1965-04-29"
   closing: "1965-05-01"
 counts:
-  previews: null
+  previews: 12
   performances: 4
   intermissions: 0
 runtime_minutes: null
@@ -69,19 +69,47 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Elaine Perry"
+      person_id: "28916"
     - department: "design"
       role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
       name: "Jane Greenwood"
       person_id: "52592"
   producers:
     - role: "producer"
       name: "Elaine Perry"
       person_id: "28916"
+    - role: "Producer"
+      name: "Elaine Perry"
+      person_id: "28916"
+    - role: "Producer"
+      name: "Ben Edwards"
+      person_id: "9169"
   crew:
     - role: "production stage manager"
       name: "John Drew Devereaux"
       person_id: "57310"
     - role: "stage manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+    - role: "Production Stage Manager"
+      name: "John Drew Devereaux"
+      person_id: "57310"
+    - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
   orchestra: []
@@ -119,7 +147,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -146,7 +173,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1965-04-29 |
-| Previewed from | — |
+| Previewed from | 1965-04-17 |
+| Previews | 12 |
 | Closed | 1965-05-01 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -174,24 +202,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Elaine Perry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Jane Greenwood |
+| Lighting Designer | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Jane Greenwood |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | Ben Edwards, Elaine Perry |
 | press representative | Sol Jacobson |
 | producer | Elaine Perry |
 
@@ -199,6 +238,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Drew Devereaux |
+| Stage Manager | Wayne Carson |
 | production stage manager | John Drew Devereaux |
 | stage manager | Wayne Carson |
 
@@ -210,6 +251,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Evan Hunter |
 | playwright | Evan Hunter |
 
 ## Box Office
@@ -230,7 +272,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

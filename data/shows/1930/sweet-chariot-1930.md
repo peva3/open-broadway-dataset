@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-10-23"
-  closing: null
+  closing: "1930-10-31"
 counts:
   previews: null
   performances: 3
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1930-10-23"
-      end: null
+      end: "1930-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -128,12 +128,36 @@ people:
       start: null
       end: null
       note: null
+    - character: "King"
+      performer: "Alec Lovejoy"
+      person_id: "2393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Negro"
+      performer: "Hubert Brown"
+      person_id: "47595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Worker"
+      performer: "Clara Smith"
+      person_id: "pbp-clarasmith"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "Michael Mindlin"
+      person_id: "78992"
+    - role: "Producer"
       name: "Michael Mindlin"
       person_id: "78992"
   crew: []
@@ -172,7 +196,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -202,12 +225,13 @@ sources:
 | --- | --- |
 | Opened | 1930-10-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-10-31 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -218,15 +242,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Worker | Clara Quinn Smith |
+| A Worker | Clara Smith |
 | Delia | Vivian Baber |
 | First Negro | Dixie Reid |
 | First White Man | Victor Esker |
 | Futch | Harrison Blackburn |
+| King | Alec Lovejoy |
 | King | Alex Lovejoy |
 | Lola | Fredi Washington |
 | Marius Harvey | Frank Wilson |
 | Peter | Billy Andrews |
 | Port Officer | Clay Cody |
+| Second Negro | Hubert Brown |
 | Second Negro | Hubert Browne |
 | Second White Man | George Dreyden |
 | Ship's Captain | Martin Mallory |
@@ -237,6 +264,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -254,6 +285,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Michael Mindlin |
 | producer | Michael Mindlin |
 
 ## Stage Crew
@@ -268,6 +300,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Robert Wilder |
 | playwright | Robert Wilder |
 
 ## Box Office
@@ -288,7 +321,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

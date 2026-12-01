@@ -87,6 +87,10 @@ people:
       role: "director"
       name: "Norris Houghton"
       person_id: "85540"
+    - department: "direction"
+      role: "Director"
+      name: "Norris Houghton"
+      person_id: "85540"
     - department: "design"
       role: "make-up designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -95,11 +99,22 @@ people:
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Charles of the Ritz"
+      person_id: "pbp-charlesoftheritz"
   producers:
     - role: "producer (in association with)"
       name: "David Merrick"
       person_id: "22057"
     - role: "producer"
+      name: "Irving L Jacobs"
+      person_id: "48771"
+    - role: "Producer"
       name: "Irving L Jacobs"
       person_id: "48771"
   crew:
@@ -109,8 +124,22 @@ people:
     - role: "stage manager"
       name: "Peter Xantho"
       person_id: "89490"
+    - role: "Stage Manager"
+      name: "Peter Xantho"
+      person_id: "89490"
+    - role: "Assistant Stage Manager"
+      name: "Peter Hobbs"
+      person_id: "89222"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Russ Brown"
+      person_id: "96900"
+      character: "Clutterbuck"
+    - role: "Replacement Performer"
+      name: "Joe Verdi"
+      person_id: "56531"
+      character: "Waiter"
 box_office:
   source: null
   first_week: null
@@ -172,6 +201,7 @@ sources:
 | --- | --- |
 | Opened | 1949-12-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-06-10 |
 | Performances | 218 |
 | Intermissions | 0 |
@@ -201,6 +231,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Clutterbuck | Russ Brown | Replacement Performer |
+| Waiter | Joe Verdi | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -209,12 +246,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Norris Houghton |
 | director | Norris Houghton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Make-Up Design | Charles of the Ritz |
+| Scenic Design | Samuel Leve |
 | make-up designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Samuel Leve |
 
@@ -222,6 +262,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joseph Harris |
+| Press Representative | Frank Goodman, Peggy Phillips, Richard Maney |
+| Producer | Irving L Jacobs |
 | company manager | Joseph Harris |
 | press representative | Peggy Phillips |
 | producer | Irving L Jacobs |
@@ -231,6 +274,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Peter Hobbs |
+| Stage Manager | Peter Xantho |
 | assistant stage manager | Peter Hobbs |
 | stage manager | Peter Xantho |
 
@@ -242,6 +287,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costumes Supervisor | Alvin Colt |
+| Produced In Association with | David Merrick |
+| Writer | Benn W Levy |
 | costumes supervisor | Alvin Colt |
 | playwright | Benn W Levy |
 | theatre operator | Bernard Klawans |

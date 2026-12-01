@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-03-31"
-  closing: null
+  closing: "1934-04-01"
 counts:
   previews: null
   performances: 17
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1934-03-31"
-      end: null
+      end: "1934-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nancy Devore"
+      performer: "Ann Butler"
+      person_id: "pbp-annbutler"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,11 +101,21 @@ people:
       role: "director (staging)"
       name: "John Nicholson"
       person_id: "58238"
+    - department: "direction"
+      role: "Staging"
+      name: "John Nicholson"
+      person_id: "58238"
     - department: "design"
       role: "scenic designer"
       name: "Amend Studios"
       person_id: "4285"
-  producers: []
+  producers:
+    - role: "Producer"
+      name: "John Nicholson"
+      person_id: "58238"
+    - role: "Producer"
+      name: "Ned Brown"
+      person_id: "pbp-nedbrown"
   crew: []
   orchestra: []
   replacements: []
@@ -135,7 +152,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -165,12 +181,13 @@ sources:
 | --- | --- |
 | Opened | 1934-03-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-04-01 |
 | Performances | 17 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -184,6 +201,7 @@ No pre-Broadway engagement recorded.
 | Chuck McAffee | Charles Harrison |
 | Henry Rowland | George Pembroke |
 | Miss Rutherford | Almira Seasons |
+| Nancy Devore | Ann Butler |
 | Pookeelocodeekasomoko | Will H Philbrick |
 | Ramona St. Clair | Sally Starr |
 | Richard I. Mason | Burford Hampden |
@@ -195,6 +213,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -203,6 +225,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Nicholson |
 | director (staging) | John Nicholson |
 
 ## Design
@@ -213,7 +236,9 @@ No music credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | John Nicholson, Ned Brown |
 
 ## Stage Crew
 
@@ -227,6 +252,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Leo F Reardon |
 | playwright | Leo F Reardon |
 
 ## Box Office
@@ -247,7 +273,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

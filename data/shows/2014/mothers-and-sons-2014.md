@@ -13,8 +13,8 @@ dates:
   opening: "2014-03-24"
   closing: "2014-06-22"
 counts:
-  previews: null
-  performances: 0
+  previews: 33
+  performances: 104
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -79,7 +79,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Katharine Gerard"
+      performer: "Caitlin O’Connell"
+      person_id: "13982"
+      covers: null
+      start: null
+      end: null
+    - character: "Cal Porter; Will Ogden"
+      performer: "David Christopher Wells"
+      person_id: "21617"
+      covers: null
+      start: null
+      end: null
+    - character: "Bud Ogden-Porter"
+      performer: "Alex Ammerman"
+      person_id: "2450"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -95,6 +113,14 @@ people:
       role: "assistant director"
       name: "Sr?a Vasiljevi?"
       person_id: "100722"
+    - department: "direction"
+      role: "Director"
+      name: "Sheryl Kaller"
+      person_id: "99846"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Srda Vasiljevic"
+      person_id: "pbp-srdavasiljevic"
     - department: "design"
       role: "lighting design"
       name: "Jeff Croiter"
@@ -111,11 +137,110 @@ people:
       role: "sound design"
       name: "Nevin Steinberg"
       person_id: "84483"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Design"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Rob Ross"
+      person_id: "93623"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Palmer Hefferan"
+      person_id: "86579"
   producers:
     - role: "producer"
       name: "Paula Wagner"
       person_id: "88193"
-  crew: []
+    - role: "Producer"
+      name: "Tom Kirdahy"
+      person_id: "pbp-tomkirdahy"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Paula Wagner"
+      person_id: "88193"
+    - role: "Producer"
+      name: "Debbie Bisno"
+      person_id: "22628"
+    - role: "Producer"
+      name: "Barbara Freitag"
+      person_id: "8222"
+    - role: "Producer"
+      name: "Loraine Alterman Boyle"
+      person_id: "pbp-lorainealtermanboyle"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Paul Boskind"
+      person_id: "pbp-paulboskind"
+    - role: "Producer"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "Producer"
+      name: "LAMS Productions, Inc."
+      person_id: "pbp-lamsproductionsinc"
+    - role: "Producer"
+      name: "Mark Lee &amp; Ed Filipowski"
+      person_id: "pbp-markleeampedfilipowski"
+    - role: "Producer"
+      name: "Roberta Pereira"
+      person_id: "95076"
+    - role: "Producer"
+      name: "Corey Brunish"
+      person_id: "pbp-coreybrunish"
+    - role: "Producer"
+      name: "Brisa Trinchero"
+      person_id: "pbp-brisatrinchero"
+    - role: "Producer"
+      name: "Sanford Robertson"
+      person_id: "98578"
+    - role: "Producer"
+      name: "Tom Smedes"
+      person_id: "105618"
+    - role: "Producer"
+      name: "Peter Stern"
+      person_id: "89438"
+    - role: "Producer"
+      name: "Jack Thomas"
+      person_id: "50702"
+    - role: "Producer"
+      name: "Susan Dietz"
+      person_id: "pbp-susandietz"
+  crew:
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
+      name: "Bethany Russell"
+      person_id: "10363"
   orchestra: []
   replacements: []
 box_office:
@@ -266,12 +391,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -309,8 +431,9 @@ Mothers and Sons is a play by Terrence McNally, which is a follow-up to his prev
 | --- | --- |
 | Opened | 2014-03-24 |
 | Previewed from | 2014-02-23 |
+| Previews | 33 |
 | Closed | 2014-06-22 |
-| Performances | unknown |
+| Performances | 104 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
@@ -336,7 +459,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bud Ogden-Porter | Alex Ammerman | Understudy/Swing |
+| Cal Porter; Will Ogden | David Christopher Wells | Understudy/Swing |
+| Katharine Gerard | Caitlin O’Connell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -346,6 +477,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Srda Vasiljevic |
+| Director | Sheryl Kaller |
 | assistant director | Sr?a Vasiljevi? |
 | director | Sheryl Kaller |
 | producer (producing director, bucks county playhouse) | Jed Bernstein |
@@ -354,6 +487,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Designer | Palmer Hefferan |
+| Associate Costume Designer | China Lee |
+| Associate Lighting Designer | Rob Ross |
+| Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Designer | Jason Crystal |
+| Costume Design | Jess Goldstein |
+| Lighting Design | Jeff Croiter |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Nevin Steinberg |
 | costume design | Jess Goldstein |
 | lighting design | Jeff Croiter |
 | scenic design | John Lee Beatty |
@@ -363,6 +505,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | SpotCo |
+| Casting | The TRC Company |
+| Company Manager | Edward J Nelson |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | DTE Agency |
+| Press Representative | Andy Snyder, Michael Jorgensen, Rick Miramontez, Scott Braun |
+| Producer | Barbara Freitag, Brisa Trinchero, Corey Brunish, Debbie Bisno, Hunter Arnold, Jack Thomas, Ken Davenport, LAMS Productions, Inc., Loraine Alterman Boyle, Mark Lee &amp; Ed Filipowski, Paul Boskind, Paula Wagner, Peter Stern, Roberta Pereira, Roy Furman, Sanford Robertson, Susan Dietz, Tom Kirdahy, Tom Smedes |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
 | press representative | OM Co |
@@ -370,7 +520,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | James Harker |
+| Stage Manager | Bethany Russell |
 
 ## Orchestra
 
@@ -380,6 +533,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Originating Theatre | Bucks County Playhouse |
+| Playwright | Terrence McNally |
+| Production Photographer | Joan Marcus |
+| Technical Supervisor | Hudson Theatrical Associates |
 | playwright | Terrence McNally |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -421,13 +578,9 @@ The play takes place 20 years after the events in McNally's 1990 television play
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

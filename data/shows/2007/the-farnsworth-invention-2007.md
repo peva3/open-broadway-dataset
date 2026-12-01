@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-10-15"
   opening: "2007-12-03"
   closing: "2008-03-02"
 counts:
-  previews: null
+  previews: 34
   performances: 104
   intermissions: 0
 runtime_minutes: null
@@ -184,7 +184,162 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lizette Sarnoff; Mary Pickford; Others"
+      performer: "Nadia Bowers"
+      person_id: "83291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cliff Gardner; Others; Pem's Father"
+      performer: "Kyle Fabel"
+      person_id: "64265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Atkins; Douglas Fairbanks; Others; Russian Officer; Walter Gifford"
+      performer: "Maurice Godin"
+      person_id: "77153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Others; Young Philo T. Farnsowrth"
+      performer: "Christian McCarthy Johansen"
+      person_id: "17832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Analyst; Others; Wilkins"
+      performer: "Aaron Krohn"
+      person_id: "486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Everson; Others; Vladimir Zworykin"
+      performer: "Bruce McKenzie"
+      person_id: "13219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Others; Young David Sarnoff"
+      performer: "Malcolm Morano"
+      person_id: "71778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Others; Stan Willis"
+      performer: "Spencer Moses"
+      person_id: "100686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leslie Gorrell; Others"
+      performer: "Michael Mulheren"
+      person_id: "79006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Jim Harbord; Justin Tolman; Others"
+      performer: "Jim Ortlieb"
+      person_id: "55531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Houston Control; Lippincott; Others; Sarnoff's Father; Schenck; Simms"
+      performer: "Michael Pemberton"
+      person_id: "79057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty; Others"
+      performer: "Katharine Powell"
+      person_id: "62173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harlan Honn; Lennox; Others; Radio Announcer"
+      performer: "Steve Rosen"
+      person_id: "101580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Others; Russian Officer; William Crocker"
+      performer: "James Sutorius"
+      person_id: "52191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes Farnsworth; Mina Edison; Others; Pem's Mother; Sarnoff's Mother"
+      performer: "Margot White"
+      person_id: "72897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Others; Pem Farnsworth"
+      performer: "Alexandra Wilson"
+      person_id: "2771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Others; Wachtel"
+      performer: "William Youmans"
+      person_id: "111739"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "David Sarnoff"
+      performer: "Steve Rosen"
+      person_id: "101580"
+      covers: null
+      start: null
+      end: null
+    - character: "Cliff Gardner; Others; Pem's Father; Philo T. Farnsworth; Wachtel"
+      performer: "Spencer Moses"
+      person_id: "100686"
+      covers: null
+      start: null
+      end: null
+    - character: "Analyst; Doctor; Houston Control; Jim Harbord; Justin Tolman; Leslie Gorrell; Lippincott; Others; Russian Officer; Sarnoff's Father; Simms; Wilkins; William Crocker"
+      performer: "Brian Russell"
+      person_id: "12942"
+      covers: null
+      start: null
+      end: null
+    - character: "Atkins; Douglas Fairbanks; George Everson; Harlan Honn; Lennox; Others; Radio Announcer; Vladimir Zworykin; Walter Gifford"
+      performer: "Aaron Krohn"
+      person_id: "486"
+      covers: null
+      start: null
+      end: null
+    - character: "Others; Stan Willis; Young David Sarnoff; Young Philo T. Farnsowrth"
+      performer: "Javier Picayo"
+      person_id: "53224"
+      covers: null
+      start: null
+      end: null
+    - character: "Agnes Farnsworth; Betty; Lizette Sarnoff; Mary Pickford; Mina Edison; Others; Pem Farnsworth; Pem's Mother; Sarnoff's Mother"
+      performer: "Kate MacCluggage"
+      person_id: "62076"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -204,6 +359,22 @@ people:
       role: "fight director"
       name: "Steve Rankin"
       person_id: "101574"
+    - department: "direction"
+      role: "Director"
+      name: "Des McAnuff"
+      person_id: "23162"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Daisy Walker"
+      person_id: "20497"
+    - department: "direction"
+      role: "La Jolla Playhouse Artistic Director"
+      name: "Christopher Ashley"
+      person_id: "18005"
+    - department: "direction"
+      role: "La Jolla Playhouse Managing Director"
+      name: "Steven B. Libman"
+      person_id: "pbp-stevenblibman"
     - department: "design"
       role: "assistant lighting designer"
       name: "Amanda Zieve"
@@ -252,6 +423,58 @@ people:
       role: "sound designer"
       name: "Walter Trarbach"
       person_id: "109339"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Klara Zieglerova"
+      person_id: "64068"
+    - department: "design"
+      role: "Costume Design"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Co-Sound Design"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Hair Design"
+      name: "Mark Adam Rampmeyer"
+      person_id: "74553"
+    - department: "design"
+      role: "Wig Design"
+      name: "Mark Adam Rampmeyer"
+      person_id: "74553"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Robert John Andrusko"
+      person_id: "94313"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Mark T Simpson"
+      person_id: "74817"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Ashley Hanson"
+      person_id: "7479"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sarah Sophia Turner"
+      person_id: "98806"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Amanda Zieve"
+      person_id: "4210"
   producers:
     - role: "producer (in association with)"
       name: "Frederick Zollo"
@@ -268,6 +491,39 @@ people:
     - role: "producer"
       name: "Steven Spielberg"
       person_id: "101713"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Executive Producer"
+      name: "Sally Campbell Morse"
+      person_id: "97900"
+    - role: "Associate Producer"
+      name: "Lauren Mitchell"
+      person_id: "65083"
+    - role: "Producer"
+      name: "Steven Spielberg"
+      person_id: "101713"
+    - role: "Producer"
+      name: "Rabbit Ears, LLC"
+      person_id: "pbp-rabbitearsllc"
+    - role: "Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Producer"
+      name: "Aubrey Dan"
+      person_id: "pbp-aubreydan"
+    - role: "Producer"
+      name: "Dancap Productions, Inc."
+      person_id: "pbp-dancapproductionsinc"
+    - role: "Producer"
+      name: "Latitude Link"
+      person_id: "pbp-latitudelink"
+    - role: "Producer"
+      name: "The Pelican Group"
+      person_id: "pbp-thepelicangroup"
   crew:
     - role: "production stage manager"
       name: "Frank Hartenstein"
@@ -276,6 +532,15 @@ people:
       name: "Kelly Martindale"
       person_id: "63094"
     - role: "assistant stage manager"
+      name: "Stephanie Atlan"
+      person_id: "101116"
+    - role: "Production Stage Manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "Stage Manager"
+      name: "Kelly A Martindale"
+      person_id: "63068"
+    - role: "Assistant Stage Manager"
       name: "Stephanie Atlan"
       person_id: "101116"
   orchestra: []
@@ -408,11 +673,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -448,7 +710,8 @@ The Farnsworth Invention is a stage play by Aaron Sorkin adapted from an unprodu
 | Field | Value |
 | --- | --- |
 | Opened | 2007-12-03 |
-| Previewed from | — |
+| Previewed from | 2007-10-15 |
+| Previews | 34 |
 | Closed | 2008-03-02 |
 | Performances | 104 |
 | Intermissions | 0 |
@@ -465,11 +728,22 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Agnes Farnsworth | Margot White |
+| Agnes Farnsworth; Mina Edison; Others; Pem's Mother; Sarnoff's Mother | Margot White |
+| Analyst; Others; Wilkins | Aaron Krohn |
+| Atkins; Douglas Fairbanks; Others; Russian Officer; Walter Gifford | Maurice Godin |
+| Betty; Others | Katharine Powell |
 | Cliff Gardner | Kyle Fabel |
+| Cliff Gardner; Others; Pem's Father | Kyle Fabel |
 | David Sarnoff | Hank Azaria |
+| Doctor; Jim Harbord; Justin Tolman; Others | Jim Ortlieb |
 | George Everson | Bruce McKenzie |
+| George Everson; Others; Vladimir Zworykin | Bruce McKenzie |
+| Harlan Honn; Lennox; Others; Radio Announcer | Steve Rosen |
+| Houston Control; Lippincott; Others; Sarnoff's Father; Schenck; Simms | Michael Pemberton |
 | Justin Tolman | Jim Ortlieb |
+| Leslie Gorrell; Others | Michael Mulheren |
 | Lizette Sarnoff | Kate MacCluggage |
+| Lizette Sarnoff; Mary Pickford; Others | Nadia Bowers |
 | Others | Spencer Moses |
 | Others | Alexandra Wilson |
 | Others | Aaron Krohn |
@@ -477,6 +751,12 @@ No pre-Broadway engagement recorded.
 | Others | Katharine Powell |
 | Others | Maurice Godin |
 | Others | Nadia Bowers |
+| Others; Pem Farnsworth | Alexandra Wilson |
+| Others; Russian Officer; William Crocker | James Sutorius |
+| Others; Stan Willis | Spencer Moses |
+| Others; Wachtel | William Youmans |
+| Others; Young David Sarnoff | Malcolm Morano |
+| Others; Young Philo T. Farnsowrth | Christian McCarthy Johansen |
 | Philo T. Farnsworth | Jimmi Simpson |
 | Radio Announcer | Steve Rosen |
 | Russian Officer | Michael Mulheren |
@@ -491,7 +771,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes Farnsworth; Betty; Lizette Sarnoff; Mary Pickford; Mina Edison; Others; Pem Farnsworth; Pem's Mother; Sarnoff's Mother | Kate MacCluggage | Understudy/Swing |
+| Analyst; Doctor; Houston Control; Jim Harbord; Justin Tolman; Leslie Gorrell; Lippincott; Others; Russian Officer; Sarnoff's Father; Simms; Wilkins; William Crocker | Brian Russell | Understudy/Swing |
+| Atkins; Douglas Fairbanks; George Everson; Harlan Honn; Lennox; Others; Radio Announcer; Vladimir Zworykin; Walter Gifford | Aaron Krohn | Understudy/Swing |
+| Cliff Gardner; Others; Pem's Father; Philo T. Farnsworth; Wachtel | Spencer Moses | Understudy/Swing |
+| David Sarnoff | Steve Rosen | Understudy/Swing |
+| Others; Stan Willis; Young David Sarnoff; Young Philo T. Farnsowrth | Javier Picayo | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -503,6 +794,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Daisy Walker |
+| Director | Des McAnuff |
+| La Jolla Playhouse Artistic Director | Christopher Ashley |
+| La Jolla Playhouse Managing Director | Steven B. Libman |
 | assistant director | Daisy Walker |
 | director | Des McAnuff |
 | fight director | Steve Rankin |
@@ -511,6 +806,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Sarah Sophia Turner |
+| Assistant Lighting Design | Amanda Zieve |
+| Associate Costume Design | Matthew Pachtman |
+| Associate Lighting Design | Mark T Simpson |
+| Associate Scenic Design | Robert John Andrusko |
+| Associate Sound Design | Ashley Hanson |
+| Co-Sound Design | Tony Smolenski IV |
+| Costume Design | David C Woolard |
+| Hair Design | Mark Adam Rampmeyer |
+| Lighting Design | Howell Binkley |
+| Scenic Design | Klara Zieglerova |
+| Sound Design | Walter Trarbach |
+| Wig Design | Mark Adam Rampmeyer |
 | assistant costume designer | Sarah Sophia Turner |
 | assistant lighting designer | Amanda Zieve |
 | associate costume designer | Matthew Pachtman |
@@ -528,6 +836,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant General Manager | Dean A Carpenter |
+| Associate General Manager | Jennifer F Vaughan |
+| Associate Producer | Lauren Mitchell |
+| Company Manager | Jennifer Hindman Kemp |
+| East Coast Casting | The TRC Company |
+| Executive Producer | Sally Campbell Morse |
+| General Manager | Dodger Management Group |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Dodger Marketing |
+| Press Representative | Adrian Bryan Brown, Heath Schwartz, Susanne Tighe |
+| Producer | Aubrey Dan, Dancap Productions, Inc., Frederick Zollo, Jeffrey A. Sine, Latitude Link, Rabbit Ears, LLC, Steven Spielberg, The Pelican Group, The+Dodgers |
+| West Coast Casting | Sharon Bialy, Sherry Thomas |
 | advertising | Inc. Serino Coyne |
 | assistant general manager | Dean A Carpenter |
 | associate general manager | Jennifer F Vaughan |
@@ -547,6 +868,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Stephanie Atlan |
+| Production Stage Manager | Frank Hartenstein |
+| Stage Manager | Kelly A Martindale |
 | assistant stage manager | Stephanie Atlan |
 | production stage manager | Frank Hartenstein |
 | stage manager | Kelly Martindale |
@@ -559,6 +883,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Stephen Gabis |
+| Fight Direction | Steve Rankin |
+| Movement | Lisa Shriver |
+| Music | Andrew Lippa |
+| Originally presented in the "Page to Stage" Program | LaJolla Playhouse |
+| Photographer | Joan Marcus |
+| Playwright | Aaron Sorkin |
+| Production Dramaturg | Adam Greenfield |
+| Promotions | HHC Marketing |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | dialect coach | Stephen Gabis |
 | movement and protocol | Lisa Shriver |
 | production assistant | Alissa Zulvergold |
@@ -607,14 +941,10 @@ Cocker and a lawyer he hired inform Farnsworth of Zworykin's breakthrough and te
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

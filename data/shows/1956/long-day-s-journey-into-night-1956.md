@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1956-11-07"
       end: "1958-03-29"
@@ -86,10 +86,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Albert Morgenstern"
+      person_id: "2179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Tyrone, Jr."
+      performer: "Jason Robards Jr."
+      person_id: "53181"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Edmund Tyrone; James Tyrone, Jr."
+      performer: "Albert Morgenstern"
+      person_id: "2179"
+      covers: null
+      start: null
+      end: null
+    - character: "Cathleen; Mary Cavan Tyrone"
+      performer: "Ruth Nelson"
+      person_id: "97338"
+      covers: null
+      start: null
+      end: null
+    - character: "James Tyrone"
+      performer: "Ford Rainey"
+      person_id: "34418"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "José Quintero"
+      person_id: "60421"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -102,10 +138,31 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "José Quintero"
       person_id: "60421"
+    - role: "Producer"
+      name: "José Quintero"
+      person_id: "60421"
+    - role: "Producer"
+      name: "Leigh Connell"
+      person_id: "65803"
+    - role: "Producer"
+      name: "Theodore Mann"
+      person_id: "104166"
   crew:
     - role: "production stage manager"
       name: "Elliot Martin"
@@ -113,8 +170,22 @@ people:
     - role: "stage manager"
       name: "George Petrarca"
       person_id: "39241"
+    - role: "Production Stage Manager"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Stage Manager"
+      name: "George Petrarca"
+      person_id: "39241"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Richard Rust"
+      person_id: "pbp-richardrust"
+      character: "Edmund Tyrone"
+    - role: "Replacement Performer"
+      name: "Lon Clark"
+      person_id: "68461"
+      character: "James Tyrone, Jr."
 box_office:
   source: null
   first_week: null
@@ -175,7 +246,7 @@ awards:
     result: "nominated"
     recipient: "Jason Robards, Jr."
     recipient_type: "person"
-    person_id: "53179"
+    person_id: null
     productions:
       - "Long Day's Journey Into Night"
     production_ids:
@@ -249,11 +320,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -278,7 +347,7 @@ sources:
 
 # Long Day's Journey Into Night
 
-*Original play · opened 07 November 1956 at the Hayes Theatre, New York*
+*Original play · opened 07 November 1956 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -292,11 +361,12 @@ A Moon for the Misbegotten is a sequel to the play.
 | --- | --- |
 | Opened | 1956-11-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-03-29 |
 | Performances | 390 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -313,14 +383,27 @@ No pre-Broadway engagement recorded.
 | James Tyrone | Ford Rainey |
 | James Tyrone | Fredric March |
 | James Tyrone, Jr. | Jason Robards Jr. |
+| James Tyrone, Jr. | Jason Robards Jr. |
 | Mary Cavan Tyrone | Florence Eldridge |
 | Mary Cavan Tyrone | Ruth Nelson |
+| Unnamed role | Albert Morgenstern |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cathleen; Mary Cavan Tyrone | Ruth Nelson | Understudy/Swing |
+| Edmund Tyrone; James Tyrone, Jr. | Albert Morgenstern | Understudy/Swing |
+| James Tyrone | Ford Rainey | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Edmund Tyrone | Richard Rust | Replacement Performer |
+| James Tyrone, Jr. | Lon Clark | Replacement Performer |
 
 ## Music
 
@@ -328,12 +411,17 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | José Quintero |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Tharon Musser |
+| Scenic Design | David Hays |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Tharon Musser |
 | scenic designer | David Hays |
@@ -342,6 +430,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Lawrence Weiner |
+| General Manager | Irving Cooper |
+| Press Representative | Arthur Cantor, Louis Sheaffer, Ted Goldsmith |
+| Producer | José Quintero, Leigh Connell, Theodore Mann |
 | advertising representative | Lawrence Weiner |
 | general manager | Irving Cooper |
 | press representative | Louis Sheaffer |
@@ -351,6 +443,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Elliot Martin |
+| Stage Manager | George Petrarca |
 | production stage manager | Elliot Martin |
 | stage manager | George Petrarca |
 
@@ -362,6 +456,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Soundman | Thomas Fitzgerald |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 
 ## Box Office
@@ -403,13 +499,12 @@ Mary speaks of her frustration with their summer home, its impermanence and shab
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

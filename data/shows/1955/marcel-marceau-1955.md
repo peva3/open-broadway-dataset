@@ -66,8 +66,20 @@ people:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Phoenix Theatre Company"
+      person_id: "pbp-thephoenixtheatrecompany"
+    - role: "Producer"
+      name: "Ronald A. Wilford Associates, Inc."
+      person_id: "pbp-ronaldawilfordassociatesinc"
+    - role: "Producer"
+      name: "Jean de Rigault"
+      person_id: "pbp-jeanderigault"
   crew:
     - role: "production stage manager"
+      name: "Robert Woods"
+      person_id: "95014"
+    - role: "Production Stage Manager"
       name: "Robert Woods"
       person_id: "95014"
   orchestra: []
@@ -133,6 +145,7 @@ sources:
 | --- | --- |
 | Opened | 1955-09-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-10-16 |
 | Performances | 32 |
 | Intermissions | 0 |
@@ -159,6 +172,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -175,12 +192,16 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard Skinner |
+| Press Representative | Ben Kornzweig, Robert Ganshaw |
+| Producer | Jean de Rigault, Ronald A. Wilford Associates, Inc., The Phoenix Theatre Company |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Woods |
 | production stage manager | Robert Woods |
 
 ## Orchestra
@@ -189,7 +210,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Produced in Association With | The Phoenix Theatre Company |
 
 ## Box Office
 

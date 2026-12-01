@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1932-12-07"
       end: "1933-03-18"
@@ -352,6 +352,167 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"Can Can/That's Life\" performer; \"End of a Perfect Night\" performer; Andrew; Sourdough, a Miner; Sport Cardini; The Dictator"
+      performer: "Bobby Clark"
+      person_id: "12259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Dancer; Specialty Dancer"
+      performer: "Kay Lazell"
+      person_id: "62848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"End of a Perfect Night\" performer; \"Quel Bijou\" performer; Frisco Fanny; Mrs. George Buckingham; Nancy Fixit; Penelope Goldfarb"
+      performer: "Beatrice Lillie"
+      person_id: "8829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Can Can/That's Life\" performer; A Bartender; Boris, his secretary; The Late Comer"
+      performer: "Paul McCullough"
+      person_id: "87829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble; \"Babs\" Huneker; \"Announcement\" performer"
+      performer: "Polly Porter"
+      person_id: "90305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Speciality Dancer"
+      performer: "Mary Grace Van Noy"
+      person_id: "pbp-marygracevannoy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commissar from the Volga; \"A Penny For Your Thoughts\" performer; \"Speaking of Love\" performer; \"Unaccustomed As I Am\" performer; \"Where Have We Met Before\" performer"
+      performer: "Donald Burr"
+      person_id: "24188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Slosh; The Bearded Stranger"
+      performer: "Owen Coll"
+      person_id: "86396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Boots\" Kaplan; \"Off Again, On Again\" performer; \"Where Have We Met Before\" performer"
+      performer: "Patricia Dorn"
+      person_id: "86969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Bread; \"Nonchalant\" dancer; \"Saturday Night\" dancer; \"Speaking of Love\" performer; A Maid in \"The Girl Friend\""
+      performer: "Dorothy Fitzgibbon"
+      person_id: "25074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Actress; Lady Slosh; Windsor's Wife; \"Off Again, On Again\" performer"
+      performer: "Katherine Hall"
+      person_id: "62268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. George Buckingham; Stacy Updegradd; \"Time and Tide\" performer; \"Where Have We Met Before\" performer"
+      performer: "John Hundley"
+      person_id: "57770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Gus Windsor; Commissar; Miner"
+      performer: "Leslie McCloud"
+      person_id: "66730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"April in Paris\" dancer; \"Saturday Night\" dancer"
+      performer: "Jerome Andrews"
+      person_id: "54782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miner; Red Guard"
+      performer: "William Culloo"
+      person_id: "110453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Nonchalant\" dancer; \"Saturday Night\" dancer; \"Speaking of Love\" performer"
+      performer: "Dave Fitzgibbon"
+      person_id: "21404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commissar; Miner; Policeman"
+      performer: "Douglas Gerard"
+      person_id: "25671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commissar; Miner; Policeman"
+      performer: "Lloyd Harris"
+      person_id: "68234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"April in Paris\" performer; \"Nonchalant\" performer; \"Off Again, On Again\" performer; \"Saturday Night\" performer; \"Unaccustomed As I Am\" performer; A Maid in \"Mayfair\""
+      performer: "Evelyn Hoey"
+      person_id: "32905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commissar; Miner"
+      performer: "Stephen Irving"
+      person_id: "101295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miner; Red Guard"
+      performer: "Serge Krasnoff"
+      person_id: "99285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Penny For Your Thoughts\" performer; Specialty Performer"
+      performer: "Sunnie O'Dea"
+      person_id: "101991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"April in Paris dancer; \"Saturday Night\" dancer"
+      performer: "Albertina Vitak"
+      person_id: "2328"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -368,6 +529,18 @@ people:
       role: "musical director"
       name: "Nicholas Kempner"
       person_id: "84584"
+    - department: "music"
+      role: "Musical Director"
+      name: "Nicholas Kempner"
+      person_id: "84584"
+    - department: "music"
+      role: "Orchestration"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestration"
+      name: "Conrad Salinger"
+      person_id: "19510"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -380,12 +553,31 @@ people:
       role: "technical director"
       name: "Thomas Farrar"
       person_id: "104464"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Thomas Farrar"
+      person_id: "104464"
+    - department: "direction"
+      role: "Assistant Technical Director"
+      name: "John Fallon"
+      person_id: "pbp-johnfallon"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
+      name: "Courtney Burr"
+      person_id: "19901"
+    - role: "Producer"
       name: "Courtney Burr"
       person_id: "19901"
   crew:
@@ -395,6 +587,15 @@ people:
     - role: "stage manager"
       name: "Murray Jay Queen"
       person_id: "83041"
+    - role: "Stage Manager"
+      name: "Murray Jay Queen"
+      person_id: "83041"
+    - role: "Assistant Stage Manager"
+      name: "William Culloo"
+      person_id: "110453"
+    - role: "Assistant Stage Manager"
+      name: "Irving Gordon"
+      person_id: "48750"
   orchestra: []
   replacements: []
 box_office:
@@ -454,7 +655,7 @@ sources:
 
 # Walk a Little Faster
 
-*Original revue · opened 07 December 1932 at the St. James Theatre (Broadway), New York*
+*Original revue · opened 07 December 1932 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -466,11 +667,12 @@ Walk a Little Faster is a musical revue with sketches by S. J. Perelman and Robe
 | --- | --- |
 | Opened | 1932-12-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-03-18 |
 | Performances | 119 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -482,20 +684,36 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "A Penny For Your Thoughts" performer | Donald Burr |
+| "A Penny For Your Thoughts" performer; Specialty Performer | Sunnie O'Dea |
 | "Announcement" performer | Polly Porter |
 | "April in Paris dancer | Jerome Andrews |
+| "April in Paris dancer; "Saturday Night" dancer | Albertina Vitak |
+| "April in Paris" dancer; "Saturday Night" dancer | Jerome Andrews |
+| "April in Paris" performer; "Nonchalant" performer; "Off Again, On Again" performer; "Saturday Night" performer; "Unaccustomed As I Am" performer; A Maid in "Mayfair" | Evelyn Hoey |
 | "Boots" Kaplan | Patricia Dorn |
+| "Boots" Kaplan; "Off Again, On Again" performer; "Where Have We Met Before" performer | Patricia Dorn |
+| "Can Can/That's Life" performer; "End of a Perfect Night" performer; Andrew; Sourdough, a Miner; Sport Cardini; The Dictator | Bobby Clark |
+| "Can Can/That's Life" performer; A Bartender; Boris, his secretary; The Late Comer | Paul McCullough |
 | "End of a Perfect Night" performer | Beatrice Lillie |
+| "End of a Perfect Night" performer; "Quel Bijou" performer; Frisco Fanny; Mrs. George Buckingham; Nancy Fixit; Penelope Goldfarb | Beatrice Lillie |
 | "Nonchalant" dancer | Dorothy Fitzgibbon |
+| "Nonchalant" dancer; "Saturday Night" dancer; "Speaking of Love" performer | Dave Fitzgibbon |
 | "Off Again, On Again" performer | Katherine Hall |
 | "Saturday Night" dancer | Dave Fitzgibbon |
 | "Saturday Night" dancer | Albertina Vitak |
 | "Time and Tide" performer | John Hundley |
 | "Unaccustomed As I Am" performer | Evelyn Hoey |
 | "Where Have We Met Before" performer | Sue Hicks |
+| Alice Bread; "Nonchalant" dancer; "Saturday Night" dancer; "Speaking of Love" performer; A Maid in "The Girl Friend" | Dorothy Fitzgibbon |
+| An Actress; Lady Slosh; Windsor's Wife; "Off Again, On Again" performer | Katherine Hall |
 | Andrew | Bobby Clark |
+| Butler; Gus Windsor; Commissar; Miner | Leslie McCloud |
 | Commissar | Leslie McLeod |
 | Commissar | Lloyd Harris |
+| Commissar from the Volga; "A Penny For Your Thoughts" performer; "Speaking of Love" performer; "Unaccustomed As I Am" performer; "Where Have We Met Before" performer | Donald Burr |
+| Commissar; Miner | Stephen Irving |
+| Commissar; Miner; Policeman | Douglas Gerard |
+| Commissar; Miner; Policeman | Lloyd Harris |
 | Lady of the Ensemble | Sunny Reddy |
 | Lady of the Ensemble | Tina Marie Jensen |
 | Lady of the Ensemble | Wanda Wood |
@@ -510,8 +728,13 @@ No pre-Broadway engagement recorded.
 | Lady of the Ensemble | Bee Sullivan |
 | Lady of the Ensemble | Ruth Cunliffe |
 | Lady of the Ensemble | Ruth Porter |
+| Lady of the Ensemble; "Babs" Huneker; "Announcement" performer | Polly Porter |
+| Lord Slosh; The Bearded Stranger | Owen Coll |
 | Miner | Stephen Irving |
 | Miner | William Culloo |
+| Miner; Red Guard | William Culloo |
+| Miner; Red Guard | Serge Krasnoff |
+| Mr. George Buckingham; Stacy Updegradd; "Time and Tide" performer; "Where Have We Met Before" performer | John Hundley |
 | Policeman | Douglas Gerard |
 | Red Guard | Serge Krasnoff |
 | Speciality Dancer | Virginia Allen |
@@ -524,6 +747,8 @@ No pre-Broadway engagement recorded.
 | Speciality Dancer | Barbara Williams |
 | Speciality Dancer | Nona O'Tera |
 | Speciality Dancer | Rose Tyrrel |
+| Speciality Dancer | Mary Grace Van Noy |
+| Specialty Dancer; Specialty Dancer | Kay Lazell |
 | Specialty Performer | Sunnie O'Dea |
 | The Bearded Stranger | Owen Coll |
 | The Late Comer | Paul McCullough |
@@ -534,10 +759,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Nicholas Kempner |
+| Orchestration | Conrad Salinger, Robert Russell Bennett |
 | lyricist | E Y Harburg |
 | musical director | Nicholas Kempner |
 | orchestrator | Conrad Salinger |
@@ -546,6 +777,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Technical Director | John Fallon |
+| Choreographer | Albertina Rasch |
+| Technical Director | Thomas Farrar |
 | choreographer | Albertina Rasch |
 | director (book direction) | E M Woolley |
 | technical director | Thomas Farrar |
@@ -554,12 +788,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kiviette |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Leon Spachner |
+| Press Representative | Marc Lachmann |
+| Producer | Courtney Burr |
 | general manager | Leon Spachner |
 | press representative | Marc Lachmann |
 | producer | Courtney Burr |
@@ -568,6 +806,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Irving Gordon, William Culloo |
+| Stage Manager | Murray Jay Queen |
 | assistant stage manager | Irving Gordon |
 | stage manager | Murray Jay Queen |
 
@@ -579,6 +819,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Robert MacGunigle, SJ Perelman |
+| Book Direction | Monty Woolley |
+| Conception and Design | Boris Aronson |
+| Lyrics | EY Harburg |
+| Music | Vernon Duke |
 | bookwriter | S J Perelman |
 | sketches | SJ Perelman |
 

@@ -58,6 +58,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Statue"
+      performer: "Cedric Hardwicke"
+      person_id: "100346"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -66,12 +73,22 @@ people:
       role: "director"
       name: "Charles Laughton"
       person_id: "16624"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Laughton"
+      person_id: "16624"
   producers:
     - role: "producer"
       name: "Paul Gregory"
       person_id: "87649"
+    - role: "Producer"
+      name: "Paul Gregory"
+      person_id: "87649"
   crew:
     - role: "stage manager"
+      name: "Robert Gist"
+      person_id: "94156"
+    - role: "Stage Manager"
       name: "Robert Gist"
       person_id: "94156"
   orchestra: []
@@ -137,6 +154,7 @@ sources:
 | --- | --- |
 | Opened | 1952-04-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-05-24 |
 | Performances | 66 |
 | Intermissions | 0 |
@@ -156,12 +174,17 @@ No pre-Broadway engagement recorded.
 | Don Juan | Charles Boyer |
 | Donna Ana | Agnes Moorehead |
 | The Statue | Cedric Hardwicke |
+| The Statue | Cedric Hardwicke |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -171,6 +194,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Laughton |
 | director | Charles Laughton |
 
 ## Design
@@ -181,6 +205,11 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Edward Choate |
+| Company Manager | Helen Richards |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Harvey B Sabinson |
+| Producer | Paul Gregory |
 | business manager | Edward Choate |
 | company manager | Helen Richards |
 | general press representative | Karl Bernstein |
@@ -191,6 +220,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Robert Gist |
 | stage manager | Robert Gist |
 
 ## Orchestra
@@ -201,6 +231,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Miss Morehead's gown | Walter Plunkett |
+| Tour Manager | Dorothy Olney, Julian Olney |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 | theatre owner / operator | Select Operating Corporation |
 

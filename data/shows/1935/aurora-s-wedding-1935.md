@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-03-20"
-  closing: null
+  closing: "1935-03-22"
 counts:
   previews: null
   performances: 0
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1935-03-20"
-      end: null
+      end: "1935-03-22"
       note: null
   pre_broadway:
     flagged: false
@@ -33,6 +33,13 @@ people:
     - character: "Performer"
       performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Company of the Ballet Russe"
+      person_id: "pbp-thecompanyoftheballetrusse"
       billing: null
       start: null
       end: null
@@ -49,6 +56,14 @@ people:
       role: "choreographer"
       name: "Léonide Massine"
       person_id: "70543"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Léonide Massine"
+      person_id: "70543"
+    - department: "direction"
+      role: "After the Choreography by"
+      name: "Petipa"
+      person_id: "pbp-petipa"
     - department: "design"
       role: "costume designer"
       name: "Alexandre Benois"
@@ -57,10 +72,24 @@ people:
       role: "scenic designer"
       name: "Leon Bakst"
       person_id: "66170"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leon Bakst"
+      person_id: "66170"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alexandre Benois"
+      person_id: "2773"
   producers:
     - role: "producer"
       name: "Russe"
       person_id: "103676"
+    - role: "Producer"
+      name: "The Ballet Russe"
+      person_id: "pbp-theballetrusse"
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
   crew: []
   orchestra: []
   replacements: []
@@ -97,7 +126,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -119,7 +147,7 @@ sources:
 
 # Aurora's Wedding
 
-*Original musical · opened 20 March 1935 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 20 March 1935 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -127,12 +155,13 @@ sources:
 | --- | --- |
 | Opened | 1935-03-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-03-22 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -143,12 +172,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | The Company of the Ballet Russe |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -160,12 +194,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| After the Choreography by | Petipa |
+| Choreographer | Léonide Massine |
 | choreographer | Léonide Massine |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alexandre Benois |
+| Scenic Design | Leon Bakst |
 | costume designer | Alexandre Benois |
 | scenic designer | Leon Bakst |
 
@@ -173,6 +211,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | S Hurok, The Ballet Russe |
 | producer | Russe |
 
 ## Stage Crew
@@ -185,7 +224,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music | Peter Ilyich Tchaikovsky |
 
 ## Box Office
 
@@ -205,7 +246,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

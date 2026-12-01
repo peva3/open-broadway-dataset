@@ -59,12 +59,50 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Arthur Shafman International, Ltd."
+      person_id: "pbp-arthurshafmaninternationalltd"
   crew:
     - role: "production stage manager"
       name: "Nancy T Finn"
       person_id: "83599"
+    - role: "Stage Manager"
+      name: "Nancy T Finn"
+      person_id: "83599"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Louis Gilbert"
+      person_id: "69093"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Brian Muehl"
+      person_id: "pbp-brianmuehl"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Dominique Weibel"
+      person_id: "pbp-dominiqueweibel"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Donald VanHorn"
+      person_id: "pbp-donaldvanhorn"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Jack Honor"
+      person_id: "pbp-jackhonor"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Jakob Bentsen"
+      person_id: "pbp-jakobbentsen"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "James Greiner"
+      person_id: "pbp-jamesgreiner"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Pilar Garciá"
+      person_id: "pbp-pilargarcia"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -134,6 +172,7 @@ Mummenschanz is a Swiss mask theater troupe who perform in a surreal mask- and p
 | --- | --- |
 | Opened | 1977-03-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1980-04-20 |
 | Performances | 1,326 |
 | Intermissions | 0 |
@@ -159,6 +198,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Louis Gilbert | Replacement Performer |
+| Performer | Brian Muehl | Replacement Performer |
+| Performer | Dominique Weibel | Replacement Performer |
+| Performer | Donald VanHorn | Replacement Performer |
+| Performer | Jack Honor | Replacement Performer |
+| Performer | Jakob Bentsen | Replacement Performer |
+| Performer | James Greiner | Replacement Performer |
+| Performer | Pilar Garciá | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -175,6 +227,10 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Interart, Michael DeLuise |
+| General Manager | Christopher Dunlop, Joseph Harris |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | Arthur Shafman International, Ltd. |
 | advertising | Michael DeLuise |
 | general manager | Joseph Harris |
 | general press representative | Jeffrey Richards Associates |
@@ -184,6 +240,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Nancy T Finn |
 | production stage manager | Nancy T Finn |
 
 ## Orchestra
@@ -194,6 +251,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Creator | André Bossard, Bernie Schürch, Floriana Frassatoetto |
+| Manager | Don Joslyn, John Scott |
+| Production Advisor | Richard G. Miller |
+| Production Supervisor | Christopher Dunlop |
 | production supervisor | Christopher Dunlop |
 
 ## Box Office

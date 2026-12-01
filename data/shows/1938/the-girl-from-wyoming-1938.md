@@ -184,6 +184,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marcy Desmond"
+      performer: "George Petrie"
+      person_id: "90503"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,14 +199,28 @@ people:
       role: "director (staging)"
       name: "Robert Ross"
       person_id: "94755"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Ross"
+      person_id: "94755"
     - department: "design"
       role: "scenic designer"
+      name: "Eugene B Dunkel"
+      person_id: "32307"
+    - department: "design"
+      role: "Scenic Design"
       name: "Eugene B Dunkel"
       person_id: "32307"
   producers:
     - role: "producer"
       name: "John Krimsky"
       person_id: "57909"
+    - role: "Producer"
+      name: "John Krimsky"
+      person_id: "57909"
+    - role: "Producer"
+      name: "Jerrold Krimsky"
+      person_id: "54874"
   crew: []
   orchestra: []
   replacements: []
@@ -265,6 +286,7 @@ sources:
 | --- | --- |
 | Opened | 1938-10-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-01-22 |
 | Performances | 86 |
 | Intermissions | 0 |
@@ -297,6 +319,7 @@ No pre-Broadway engagement recorded.
 | Cow Hand | Jack Riley |
 | Cow Hand | Norman Barcliff |
 | Marcy Desmond | George Petrie |
+| Marcy Desmond | George Petrie |
 | Mrs. Longwood | Nellie Thorne |
 | Pedro | James Russo |
 | Sheriff Peters | Billy M Greene |
@@ -309,6 +332,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -317,18 +344,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Ross |
 | director (staging) | Robert Ross |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Eugene B Dunkel |
 | scenic designer | Eugene B Dunkel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jerrold Krimsky, John Krimsky |
 | producer | John Krimsky |
 
 ## Stage Crew
@@ -341,7 +371,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | John Van+Antwerp |
+| Music | John Van+Antwerp |
 
 ## Box Office
 

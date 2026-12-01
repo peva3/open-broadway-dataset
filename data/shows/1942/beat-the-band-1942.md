@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1942-10-14"
-  closing: null
+  closing: "1942-12-12"
 counts:
   previews: null
   performances: 67
@@ -22,7 +22,7 @@ venues:
     - name: "46th Street Theatre"
       city: "New York"
       start: "1942-10-14"
-      end: null
+      end: "1942-12-12"
       note: null
   pre_broadway:
     flagged: false
@@ -170,6 +170,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bell Girl; Dancing Girl"
+      performer: "Doris Dowling"
+      person_id: "24659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Manager"
+      performer: "Clifford Dunstan"
+      person_id: "19072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doorman"
+      performer: "James C Lane"
+      person_id: "51284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Detective"
+      performer: "Marc Platt"
+      person_id: "72040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Damon Dillingham's Band; Drummer"
+      performer: "Leonard Sues"
+      person_id: "66463"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -182,8 +217,20 @@ people:
       role: "composer"
       name: "Johnny Green"
       person_id: "58935"
+    - department: "music"
+      role: "Music Orchestration"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "choreographer"
+      name: "David Lichine"
+      person_id: "21990"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Choreographer"
       name: "David Lichine"
       person_id: "21990"
     - department: "design"
@@ -194,8 +241,19 @@ people:
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Freddy Wittop"
+      person_id: "36774"
   producers:
     - role: "producer"
+      name: "George Abbott"
+      person_id: "38274"
+    - role: "Producer"
       name: "George Abbott"
       person_id: "38274"
   crew: []
@@ -233,7 +291,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -272,12 +329,13 @@ Beat the Band is a musical in two acts with music by Johnny Green, lyrics by Geo
 | --- | --- |
 | Opened | 1942-10-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1942-12-12 |
 | Performances | 67 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | 46th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -288,14 +346,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Band Girl | Evelyn Brooks |
+| Bell Girl; Dancing Girl | Doris Dowling |
 | Buster da Costa | Romo Vincent |
 | Damon Dillingham | Jack Whiting |
+| Damon Dillingham's Band; Drummer | Leonard Sues |
 | Dancing Girl | Doris Dowling |
 | Don Domingo | Averell Harris |
+| Doorman | James C Lane |
 | Doorman | James Lane |
 | Drummer | Leonard Sues |
 | First Detective | Brian Connaught |
 | Hotel Manager | Cliff Dunstan |
+| Hotel Manager | Clifford Dunstan |
 | Hotel Owner | John Clarke |
 | Hugo Dillingham | Jerry Lester |
 | Mamita | Juanita Juarez |
@@ -303,6 +365,7 @@ No pre-Broadway engagement recorded.
 | Princess | Eunice Healey |
 | Princess | Eunice Healy |
 | Querida | Susan Miller |
+| Second Detective | Marc Platt |
 | Second Detective | "ii" Marc Platt |
 | Trumpet Player | Johnny Mack |
 | Veronica | Joan Caulfield |
@@ -314,10 +377,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestration | Don Walker |
 | composer | Johnny Green |
 | orchestrator | Don Walker |
 
@@ -325,12 +393,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | David Lichine |
+| Director | George Abbott |
 | choreographer | David Lichine |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Freddy Wittop |
+| Scenic Design | Samuel Leve |
 | costume designer | Freddy Wittop |
 | scenic designer | Samuel Leve |
 
@@ -338,6 +410,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George Abbott |
 | producer | George Abbott |
 
 ## Stage Crew
@@ -350,7 +423,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | George Abbott, George Marion Jr. |
+| Lyrics | George Marion Jr. |
+| Music | John W Green |
 
 ## Box Office
 
@@ -370,7 +447,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

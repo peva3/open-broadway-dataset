@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1939-12-25"
       end: "1940-05-04"
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nancy Holmes"
+      performer: "Jan Sterling"
+      person_id: "52432"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,11 +143,22 @@ people:
       role: "director (staging)"
       name: "Robert Henderson"
       person_id: "94239"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Henderson"
+      person_id: "94239"
     - department: "design"
       role: "scenic designer"
       name: "Karl Amend"
       person_id: "61876"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl O Amend"
+      person_id: "61923"
+  producers:
+    - role: "Producer"
+      name: "Robert Henderson"
+      person_id: "94239"
   crew: []
   orchestra: []
   replacements: []
@@ -201,7 +219,7 @@ sources:
 
 # When We Are Married
 
-*Original play · opened 25 December 1939 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 25 December 1939 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -213,11 +231,12 @@ When We Are Married is a three-act play by the English dramatist J. B. Priestley
 | --- | --- |
 | Opened | 1939-12-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-05-04 |
 | Performances | 156 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -239,6 +258,7 @@ No pre-Broadway engagement recorded.
 | Lottie Grady | Leona Powers |
 | Maria Helliwell | Alice Fleming |
 | Mrs. Northrup | Alison Skipworth |
+| Nancy Holmes | Jan Sterling |
 | Nancy Holmes | Jane Sterling |
 | Ruby Birtle | Sally O'Neil |
 | The Rev. Clement Mercer | Henry Mowbray |
@@ -249,6 +269,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -257,17 +281,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Henderson |
 | director (staging) | Robert Henderson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Karl O Amend |
 | scenic designer | Karl Amend |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Robert Henderson |
 
 ## Stage Crew
 
@@ -281,6 +309,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | JB Priestley |
 | playwright | JB Priestley |
 
 ## Box Office

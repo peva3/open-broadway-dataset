@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1956-02-08"
       end: "1957-05-25"
@@ -115,6 +115,14 @@ people:
       role: "composer (incidental music)"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "direction"
+      role: "Director"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -123,8 +131,23 @@ people:
       role: "lighting designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - role: "Producer"
       name: "Joshua Logan"
       person_id: "60363"
   crew:
@@ -137,8 +160,26 @@ people:
     - role: "production stage manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "Production Stage Manager"
+      name: "Neil C Hartley"
+      person_id: "84107"
+    - role: "Stage Manager"
+      name: "David Ford"
+      person_id: "21736"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ruth Masters"
+      person_id: "97303"
+      character: "The Canasta Player"
+    - role: "Replacement Performer"
+      name: "Patricia Benoit"
+      person_id: "86923"
+      character: "The Daughter"
+    - role: "Replacement Performer"
+      name: "Vergel Cook"
+      person_id: "106957"
+      character: "The Friend"
 box_office:
   source: null
   first_week: null
@@ -284,7 +325,7 @@ sources:
 
 # Middle of the Night
 
-*Original play · opened 08 February 1956 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 08 February 1956 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -306,11 +347,12 @@ Middle of the Night (film), a 1959 film based on the play
 | --- | --- |
 | Opened | 1956-02-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-05-25 |
 | Performances | 477 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -339,20 +381,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| The Canasta Player | Ruth Masters | Replacement Performer |
+| The Daughter | Patricia Benoit | Replacement Performer |
+| The Friend | Vergel Cook | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Lehman Engel |
 | composer (incidental music) | Lehman Engel |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Joshua Logan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jo Mielziner |
 
@@ -360,6 +416,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Consultant | Abe Newborn, Martin Baum |
+| General Manager | Walter Fried |
+| Press Representative | Abner D Klipstein, Frank Goodman, Leo Freedman |
+| Producer | Joshua Logan |
 | casting consultant | Abe Newborn |
 | press representative | Abner D Klipstein |
 | producer | Joshua Logan |
@@ -368,6 +428,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Neil C Hartley |
+| Stage Manager | David Ford |
 | master carpenter | Larry Bland |
 | production stage manager | Neil Hartley |
 | stage manager | David Ford |
@@ -380,6 +442,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Paddy Chayefsky |
 | assistant to mr. logan | Joseph Curtis |
 | assistant to mr. mielziner | John Harvey |
 | playwright | Paddy Chayefsky |

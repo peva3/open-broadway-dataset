@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-04-16"
   opening: "1997-04-30"
   closing: "1997-06-29"
 counts:
-  previews: null
+  previews: 14
   performances: 72
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Cool; Max Harkaway; Sir Harcourt Courtly"
+      performer: "Robin Chadwick"
+      person_id: "95124"
+      covers: null
+      start: null
+      end: null
+    - character: "Mark Meddle; Mr. Adolphus Spanker; Richard Dazzle"
+      performer: "Andrew Weems"
+      person_id: "4820"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Courtly"
+      performer: "Robert Neill"
+      person_id: "94586"
+      covers: null
+      start: null
+      end: null
+    - character: "Martin; Mr. Solomon Isaacs"
+      performer: "Matthew Schneck"
+      person_id: "76767"
+      covers: null
+      start: null
+      end: null
+    - character: "Grace Harkaway; Pert"
+      performer: "Victoria Beavan"
+      person_id: "107274"
+      covers: null
+      start: null
+      end: null
+    - character: "James"
+      performer: "Michael Coté"
+      person_id: "pbp-michaelcote"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -148,6 +184,30 @@ people:
       role: "technical director"
       name: "Michael Curry"
       person_id: "78568"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Dowling"
+      person_id: "56302"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Michael Curry"
+      person_id: "78569"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development and Public Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "lighting designer"
       name: "Blake Burba"
@@ -168,10 +228,33 @@ people:
       role: "hair and wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Blake Burba"
+      person_id: "11708"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Robert Kaplowitz"
+      person_id: "94328"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "stage manager"
       name: "Charles Kindl"
@@ -179,6 +262,12 @@ people:
     - role: "production stage manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "Production Stage Manager"
+      name: "Jay Adler"
+      person_id: "53230"
+    - role: "Stage Manager"
+      name: "Charles Kindl"
+      person_id: "16567"
   orchestra: []
   replacements: []
 box_office:
@@ -309,11 +398,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -351,7 +437,8 @@ London Assurance (originally titled Out of Town) is a five-act comedy co-authore
 | Field | Value |
 | --- | --- |
 | Opened | 1997-04-30 |
-| Previewed from | — |
+| Previewed from | 1997-04-16 |
+| Previews | 14 |
 | Closed | 1997-06-29 |
 | Performances | 72 |
 | Intermissions | 0 |
@@ -386,7 +473,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charles Courtly | Robert Neill | Understudy/Swing |
+| Cool; Max Harkaway; Sir Harcourt Courtly | Robin Chadwick | Understudy/Swing |
+| Grace Harkaway; Pert | Victoria Beavan | Understudy/Swing |
+| James | Michael Coté | Understudy/Swing |
+| Mark Meddle; Mr. Adolphus Spanker; Richard Dazzle | Andrew Weems | Understudy/Swing |
+| Martin; Mr. Solomon Isaacs | Matthew Schneck | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -396,6 +494,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joe Dowling |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Development and Public Affairs | Julia C Levy |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Founding Director | Gene Feist |
+| Technical Director | Michael Curry |
 | director | Joe Dowling |
 | roundabout director of development / public affairs | Julia C Levy |
 | roundabout director of marketing | David B Steffen |
@@ -405,6 +509,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | Robert Kaplowitz |
+| Costume Design | Catherine Zuber |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Blake Burba |
+| Sound Design | Mark Bennett |
 | costume designer | Catherine Zuber |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Blake Burba |
@@ -415,6 +524,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Casting | Pat McCorkle |
+| Company Manager | Denys Baker |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Erin Dunn, Paula Wenger |
+| Producer | Roundabout Theatre Company |
+| Roundabout Business Manager | Amy McPherson |
+| Roundabout Casting | Jim Carnahan |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Pat McCorkle |
 | company manager | Denys Baker |
@@ -426,6 +544,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jay Adler |
+| Stage Manager | Charles Kindl |
 | production stage manager | Jay Adler |
 | stage manager | Charles Kindl |
 
@@ -437,6 +557,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Design | Antje Ellermann |
+| Assistant to Miss Zuber | Fabio Toblini |
+| Assistant to Mr. Burba | Eric Chenault |
+| Assistant to Mr. Dowling | Douglas Mercer |
+| Photographer | Joan Marcus |
+| Playwright | Dion Boucicault |
+| Roundabout Artistic Associate | Jim Carnahan |
+| Set Design | Derek McLane |
 | playwright | Dion Boucicault |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -487,13 +615,9 @@ Max prevents the duel and Grace insists on going through with the marriage to Si
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-08-22"
-  closing: null
+  closing: "1927-10-01"
 counts:
   previews: null
   performances: 64
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1927-08-22"
-      end: null
+      end: "1927-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -108,10 +108,17 @@ people:
       role: "director (staging)"
       name: "Ira Hards"
       person_id: "48355"
+    - department: "direction"
+      role: "Staging"
+      name: "Ira Hards"
+      person_id: "48355"
   producers:
     - role: "producer"
       name: "Henry B. Harris"
       person_id: "82730"
+    - role: "Producer"
+      name: "René Harris"
+      person_id: "pbp-reneharris"
   crew: []
   orchestra: []
   replacements: []
@@ -148,7 +155,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -170,7 +176,7 @@ sources:
 
 # Blood Money
 
-*Original play · opened 22 August 1927 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 22 August 1927 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -178,12 +184,13 @@ sources:
 | --- | --- |
 | Opened | 1927-08-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-10-01 |
 | Performances | 64 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -210,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ira Hards |
 | director (staging) | Ira Hards |
 
 ## Design
@@ -228,6 +240,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | René Harris |
 | producer | Henry B. Harris |
 
 ## Stage Crew
@@ -242,6 +255,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From A Story By | H. H. Van Loan |
+| Writer | George Middleton |
 | playwright | George Middleton |
 
 ## Box Office
@@ -262,7 +277,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

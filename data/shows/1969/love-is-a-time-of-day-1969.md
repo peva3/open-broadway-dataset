@@ -13,7 +13,7 @@ dates:
   opening: "1969-12-22"
   closing: "1969-12-27"
 counts:
-  previews: null
+  previews: 16
   performances: 8
   intermissions: 0
 runtime_minutes: null
@@ -52,12 +52,31 @@ people:
       role: "director"
       name: "Bernard Thomas"
       person_id: "9700"
+    - department: "direction"
+      role: "Director"
+      name: "Bernard Thomas"
+      person_id: "9700"
     - department: "design"
       role: "costume designer"
       name: "Lloyd Burlingame"
       person_id: "68218"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer"
+      name: "Shepherd Productions"
+      person_id: "99752"
+    - role: "Producer"
       name: "Shepherd Productions"
       person_id: "99752"
   crew:
@@ -65,6 +84,12 @@ people:
       name: "Chuck Stockton"
       person_id: "18230"
     - role: "assistant stage manager"
+      name: "Paul Thorne"
+      person_id: "88043"
+    - role: "Production Stage Manager"
+      name: "Chuck Stockton"
+      person_id: "18230"
+    - role: "Assistant Stage Manager"
       name: "Paul Thorne"
       person_id: "88043"
   orchestra: []
@@ -130,6 +155,7 @@ sources:
 | --- | --- |
 | Opened | 1969-12-22 |
 | Previewed from | — |
+| Previews | 16 |
 | Closed | 1969-12-27 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -154,6 +180,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -162,18 +192,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bernard Thomas |
 | director | Bernard Thomas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lloyd Burlingame |
+| Lighting Design | Lloyd Burlingame |
+| Scenic Design | Lloyd Burlingame |
 | costume designer | Lloyd Burlingame |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| General Manager | William Craver |
+| Press Representative | Merle Debuskey |
+| Producer | Shepherd Productions |
 | advertising | Fred Golden |
 | general manager | William Craver |
 | press associate | MJ Boyer |
@@ -184,6 +222,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Paul Thorne |
+| Production Stage Manager | Chuck Stockton |
 | assistant stage manager | Paul Thorne |
 | production stage manager | Chuck Stockton |
 
@@ -195,6 +235,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Patrick |
 | playwright | John Patrick |
 
 ## Box Office

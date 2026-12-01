@@ -128,6 +128,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Bored Woman"
+      performer: "Elizabeth Ashley"
+      person_id: "29488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George (the Waiter at Le Toit aux Porcs)"
+      performer: "Martin Miller"
+      person_id: "75321"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,8 +150,16 @@ people:
       role: "conductor"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "music"
+      role: "Conductor"
+      name: "Alexander Haas"
+      person_id: "2634"
     - department: "direction"
       role: "director"
+      name: "Murray MacDonald"
+      person_id: "83048"
+    - department: "direction"
+      role: "Director"
       name: "Murray MacDonald"
       person_id: "83048"
     - department: "design"
@@ -152,6 +174,22 @@ people:
       role: "scenic designer"
       name: "Roger Ramsdell"
       person_id: "95453"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Roger K Furse"
+      person_id: "95403"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Roger Ramsdell"
+      person_id: "95453"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Hair Design"
+      name: "Charles of the Ritz"
+      person_id: "pbp-charlesoftheritz"
   producers:
     - role: "producer"
       name: "Herman Shumlin"
@@ -159,6 +197,12 @@ people:
     - role: "producer (in association with)"
       name: "Laurence Olivier"
       person_id: "65137"
+    - role: "Producer"
+      name: "Leland Hayward"
+      person_id: "65886"
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
   crew:
     - role: "assistant stage manager"
       name: "Anne Stevenson"
@@ -169,6 +213,15 @@ people:
     - role: "stage manager"
       name: "Terence Owen"
       person_id: "103425"
+    - role: "Production Stage Manager"
+      name: "George Desmond"
+      person_id: "38601"
+    - role: "Stage Manager"
+      name: "Terence Owen"
+      person_id: "103425"
+    - role: "Assistant Stage Manager"
+      name: "Anne Stevenson"
+      person_id: "5921"
   orchestra: []
   replacements: []
 box_office:
@@ -240,6 +293,7 @@ Daphne Laureola is a comic play by James Bridie about a young Polish refugee's i
 | --- | --- |
 | Opened | 1950-09-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-11-04 |
 | Performances | 56 |
 | Intermissions | 0 |
@@ -256,11 +310,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Bored Man | Ireland Wood |
+| A Bored Woman | Elizabeth Ashley |
 | A Bored Woman | "ii" Elizabeth Ashley |
 | Bill WishforTh | Robin Lloyd |
 | Bob Kentish | Alexander Harris |
 | Ernest Piaste | John Van Dreelen |
 | George | Martin Miller |
+| George (the Waiter at Le Toit aux Porcs) | Martin Miller |
 | Helen Willis | Eileen O'Hara |
 | Lady Pitts | Edith Evans |
 | Maisie MacArthur | Joyce Linden |
@@ -276,22 +332,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Alexander Haas |
 | conductor | Alexander Haas |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Murray MacDonald |
 | director | Murray MacDonald |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Hair Design | Charles of the Ritz |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Roger K Furse, Roger Ramsdell |
 | hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Ralph Alswang |
 | scenic designer | Roger Ramsdell |
@@ -300,6 +365,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward A Blatt |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein, Bob Ullman, Leo Freedman |
+| Producer | Herman Shumlin, Leland Hayward |
 | company manager | Edward Blatt |
 | general manager | Herman Bernstein |
 | press representative | Robert Ullman |
@@ -310,6 +379,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Anne Stevenson |
+| Production Stage Manager | George Desmond |
+| Stage Manager | Terence Owen |
 | assistant stage manager | Anne Stevenson |
 | production stage manager | George Desmond |
 | stage manager | Terence Owen |
@@ -322,6 +394,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dame Edith Evans' dresses | Molyneux |
+| Furs | David Stark |
+| Produced in association with | Laurence Olivier |
+| Writer | James Bridie |
 | playwright | James Bridie |
 | theatre owner / operator | Lee Shubert |
 

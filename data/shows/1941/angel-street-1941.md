@@ -65,6 +65,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Jetti Preminger"
+      person_id: "55332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Emery"
+      person_id: "57390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ferdi Hoffman"
+      person_id: "33661"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -73,12 +94,34 @@ people:
       role: "director (staging)"
       name: "Shepard Traube"
       person_id: "99749"
+    - department: "direction"
+      role: "Staging"
+      name: "Shepard Traube"
+      person_id: "99749"
     - department: "design"
       role: "costume designer"
       name: "Lemuel Ayers"
       person_id: "65915"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer (in association with)"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "Shepard Traube"
+      person_id: "99749"
+    - role: "Associated Producer"
       name: "Alexander H Cohen"
       person_id: "2633"
   crew:
@@ -88,6 +131,12 @@ people:
     - role: "stage manager"
       name: "Arthur Ebbets"
       person_id: "6967"
+    - role: "Stage Manager"
+      name: "Arthur Ebbets"
+      person_id: "6967"
+    - role: "Assistant Stage Manager"
+      name: "Lester Austin"
+      person_id: "pbp-lesteraustin"
   orchestra: []
   replacements: []
 box_office:
@@ -164,6 +213,7 @@ Angel Street, London
 | --- | --- |
 | Opened | 1941-12-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-12-30 |
 | Performances | 1,295 |
 | Intermissions | 0 |
@@ -184,12 +234,19 @@ No pre-Broadway engagement recorded.
 | Mrs. Manningham | Judith Evelyn |
 | Nancy | Elizabeth Eustis |
 | Rough | Leo G Carroll |
+| Unnamed role | Ferdi Hoffman |
+| Unnamed role | Jetti Preminger |
+| Unnamed role | John Emery |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -199,18 +256,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Shepard Traube |
 | director (staging) | Shepard Traube |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lemuel Ayers |
+| Lighting Design | Feder |
+| Scenic Design | Lemuel Ayers |
 | costume designer | Lemuel Ayers |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Alexander H Cohen |
+| Company Manager | George Zorn |
+| General Manager | Leonard Field, Mack Hilliard |
+| Press Representative | Arthur J Levy, Peggy Phillips |
+| Producer | Shepard Traube |
 | company manager | George Zorn |
 | general manager | Leonard Field |
 | press representative | J D Proctor |
@@ -220,6 +286,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lester Austin |
+| Stage Manager | Arthur Ebbets |
 | assistant stage manager | Allan Frank |
 | stage manager | Arthur Ebbets |
 
@@ -231,6 +299,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Judith Evelyn's Costume | Helene Pons |
+| Writer | Patrick Hamilton |
 | playwright | Patrick Hamilton |
 | theatre operator | Magoro Operating Corporation |
 | theatre owner / operator | The Shubert Organization |

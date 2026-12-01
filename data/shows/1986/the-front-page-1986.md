@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-10-31"
   opening: "1986-11-23"
   closing: "1987-01-11"
 counts:
-  previews: null
+  previews: 28
   performances: 57
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1986-11-23"
       end: "1987-01-11"
@@ -205,7 +205,57 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "A Policeman; Tony"
+      performer: "Patrick Garner"
+      person_id: "87180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mollie Malloy"
+      performer: "Deirdre O’Connell"
+      person_id: "22808"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mollie Malloy; Peggy Grant"
+      performer: "Amanda Carlin"
+      person_id: "4170"
+      covers: null
+      start: null
+      end: null
+    - character: "Jennie; Mrs. Grant"
+      performer: "Anita Dangler"
+      person_id: "5098"
+      covers: null
+      start: null
+      end: null
+    - character: "Carl; Earl Williams; Frank; Mr. Pincus"
+      performer: "Patrick Garner"
+      person_id: "87180"
+      covers: null
+      start: null
+      end: null
+    - character: "Endicott; McCue; Murphy; Wilson"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      covers: null
+      start: null
+      end: null
+    - character: "Bensinger; Kruger; Schwartz; Tony"
+      performer: "Richard Peterson"
+      person_id: "93040"
+      covers: null
+      start: null
+      end: null
+    - character: "A Policeman; Diamond Louis; Hildy Johnson; Woodenshoes Eichorn"
+      performer: "Michael Rothhaar"
+      person_id: "79130"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -221,6 +271,22 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Barbara Groves"
+      person_id: "8237"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Gregory Mosher"
+      person_id: "41996"
     - department: "design"
       role: "poster designer"
       name: "James McMullan"
@@ -245,10 +311,32 @@ people:
       role: "special effects designer"
       name: "Ltd. Zeller International"
       person_id: "112558"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "production stage manager"
       name: "George Darveris"
@@ -256,6 +344,15 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "George Darveris"
+      person_id: "38575"
+    - role: "Deck Stage Manager"
+      name: "Chet Leaming"
+      person_id: "17573"
   orchestra: []
   replacements: []
 box_office:
@@ -371,11 +468,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -402,7 +496,7 @@ sources:
 
 # The Front Page
 
-*Revival play · opened 23 November 1986 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 23 November 1986 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -413,12 +507,13 @@ The Front Page is a Broadway comedy about newspaper reporters on the police beat
 | Field | Value |
 | --- | --- |
 | Opened | 1986-11-23 |
-| Previewed from | — |
+| Previewed from | 1986-10-31 |
+| Previews | 28 |
 | Closed | 1987-01-11 |
 | Performances | 57 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -430,6 +525,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Policeman | Richard Peterson |
+| A Policeman; Tony | Patrick Garner |
 | A Woman | Amanda Carlin |
 | Bensinger | Jeff Weiss |
 | Carl | Michael Rothhaar |
@@ -442,6 +538,7 @@ No pre-Broadway engagement recorded.
 | Kruger | Ronn Carroll |
 | McCue | Trey Wilson |
 | Mollie Malloy | Deirdre O'Connell |
+| Mollie Malloy | Deirdre O’Connell |
 | Mr. Pincus | Bill McCutcheon |
 | Mrs. Grant | Beverly May |
 | Mrs. Grant | Anita Dangler |
@@ -459,7 +556,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Policeman; Diamond Louis; Hildy Johnson; Woodenshoes Eichorn | Michael Rothhaar | Understudy/Swing |
+| Bensinger; Kruger; Schwartz; Tony | Richard Peterson | Understudy/Swing |
+| Carl; Earl Williams; Frank; Mr. Pincus | Patrick Garner | Understudy/Swing |
+| Endicott; McCue; Murphy; Wilson | Philip LeStrange | Understudy/Swing |
+| Jennie; Mrs. Grant | Anita Dangler | Understudy/Swing |
+| Mollie Malloy; Peggy Grant | Amanda Carlin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -469,6 +577,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jerry Zaks |
+| LCT Artistic Director | Gregory Mosher |
+| LCT Director of Development | Barbara Groves |
+| LCT Director of Marketing | Thomas Cott |
 | director | Jerry Zaks |
 | lct director of development | Barbara M Groves |
 | lct director of marketing | Thomas Cott |
@@ -477,6 +589,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Willa Kim |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Tony Walton |
+| Sound Design | Otts Munderloh |
 | costume designer | Willa Kim |
 | lighting designer | Paul Gallo |
 | poster designer | James McMullan |
@@ -488,6 +604,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Casting | Billy Hopkins, Risa Bramon |
+| Company Manager | Lynn Landis |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
+| Marketing | Ziff Marketing |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | casting | Billy Hopkins |
 | company manager | Lynn Landis |
@@ -500,6 +624,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Deck Stage Manager | Chet Leaming |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | George Darveris |
 | lct production manager | Jeff Hamlin |
 | production stage manager | George Darveris |
 
@@ -511,6 +638,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Joseph Busheme |
+| Set Decoration | Vaughan Edwards |
+| Special Effects | Zeller International, Ltd. |
+| Writer | Ben Hecht, Charles MacArthur |
 | assistant to ms. kim | Allison Todd |
 | playwright | Charles MacArthur |
 | production supervisor | Joseph Busheme |
@@ -553,13 +684,9 @@ The play's single set is the dingy press room of Chicago's Criminal Courts Build
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

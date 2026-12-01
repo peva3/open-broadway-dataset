@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-06-17"
   opening: "1976-06-22"
   closing: "1977-09-04"
 counts:
@@ -128,7 +128,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy"
+      performer: "Kerin Blair"
+      person_id: "63549"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Bob Garrett"
+      person_id: "11996"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Michael Hoit"
+      person_id: "78770"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Kitty Rea"
+      person_id: "64044"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -144,8 +168,20 @@ people:
       role: "musical director"
       name: "Steve Reinhardt"
       person_id: "101576"
+    - department: "music"
+      role: "Musical Director"
+      name: "Stephen Reinhardt"
+      person_id: "101386"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Shaffer"
+      person_id: "87979"
     - department: "direction"
       role: "director"
+      name: "John Michael Tebelak"
+      person_id: "58887"
+    - department: "direction"
+      role: "Director"
       name: "John Michael Tebelak"
       person_id: "58887"
     - department: "design"
@@ -160,6 +196,18 @@ people:
       role: "costume designer"
       name: "Susan Tsu"
       person_id: "102211"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Tsu"
+      person_id: "102211"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Spencer Mosse"
+      person_id: "100687"
+    - department: "design"
+      role: "Sound Design"
+      name: "Robert Minor"
+      person_id: "94553"
   producers:
     - role: "associate producer"
       name: "Charles Haid"
@@ -170,8 +218,32 @@ people:
     - role: "producer"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Producer"
+      name: "Edgar Lansbury"
+      person_id: "26920"
+    - role: "Producer"
+      name: "Stuart Duncan"
+      person_id: "pbp-stuartduncan"
+    - role: "Producer"
+      name: "Joseph Beruh"
+      person_id: "59423"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Associate Producer"
+      name: "Charles Haid"
+      person_id: "16427"
+    - role: "Original Producer"
+      name: "La+Mama Experimental+Theatre+Club"
+      person_id: "64444"
   crew:
     - role: "assistant stage manager"
+      name: "Kitty Rea"
+      person_id: "64044"
+    - role: "Stage Manager"
+      name: "Michael J Frank"
+      person_id: "78791"
+    - role: "Assistant Stage Manager"
       name: "Kitty Rea"
       person_id: "64044"
   orchestra:
@@ -191,7 +263,47 @@ people:
       performer: "Paul Shaffer"
       person_id: "87979"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Paul Shaffer"
+      person_id: "87979"
+      chair: null
+    - instrument: "Bass"
+      performer: "Chris Warwin"
+      person_id: "17781"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Mark Zeray"
+      person_id: "74851"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Michael Redding"
+      person_id: "79099"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Tony Hoty"
+      person_id: "105905"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Marilyn Pasekoff"
+      person_id: "73866"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Patti Mariano"
+      person_id: "87356"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Jeremy Sage"
+      person_id: "pbp-jeremysage"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "John-Ann Washington"
+      person_id: "pbp-johnannwashington"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Sonia Manzano"
+      person_id: "pbp-soniamanzano"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -236,11 +348,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -277,7 +387,8 @@ Several cast albums have been released over the years. "Day by Day", from the or
 | Field | Value |
 | --- | --- |
 | Opened | 1976-06-22 |
-| Previewed from | — |
+| Previewed from | 1976-06-17 |
+| Previews | unknown |
 | Closed | 1977-09-04 |
 | Performances | 527 |
 | Intermissions | 1 |
@@ -312,12 +423,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Bob Garrett | Understudy/Swing |
+| Understudy | Kerin Blair | Understudy/Swing |
+| Understudy | Kitty Rea | Understudy/Swing |
+| Understudy | Michael Hoit | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Tony Hoty | Replacement Performer |
+| Performer | Marilyn Pasekoff | Replacement Performer |
+| Performer | Patti Mariano | Replacement Performer |
+| Performer | Jeremy Sage | Replacement Performer |
+| Performer | John-Ann Washington | Replacement Performer |
+| Performer | Sonia Manzano | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Paul Shaffer |
+| Musical Director | Stephen Reinhardt |
 | composer (additional) | Peggy Gordon |
 | lyricist (additional) | Stephen Schwartz |
 | musical director | Steve Reinhardt |
@@ -326,12 +455,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Michael Tebelak |
 | director | John Michael Tebelak |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Susan Tsu |
+| Lighting Design | Spencer Mosse |
+| Sound Design | Robert Minor |
 | costume designer | Susan Tsu |
 | lighting designer | Spencer Mosse |
 | sound designer | Robert Minor |
@@ -340,6 +473,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Associate Producer | Charles Haid |
+| Company Manager | Gail Bell |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | Gifford / Wallace, Inc. |
+| Original Producer | La+Mama Experimental+Theatre+Club |
+| Producer | Edgar Lansbury, Joseph Beruh, Stuart Duncan, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Charles Haid |
 | company manager | Gail Galvani Bell |
@@ -353,12 +493,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kitty Rea |
+| Stage Manager | Michael J Frank |
 | assistant stage manager | Kitty Rea |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | Chris Warwin |
+| Guitar | Mark Zeray |
+| Keyboards | Paul Shaffer |
+| Percussion | Michael Redding |
 | bass | Chris Warwin |
 | guitar | Mark Zeray |
 | keyboards | Paul Shaffer |
@@ -368,6 +514,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artwork | David Edward Byrd |
+| Based Upon the Gospel According To | St Matthew |
+| Concept | John Michael Tebelak |
+| Executive Supervisor | Al J Isaac, Gary Gunas |
+| Lyrics for "By My Side" | Jay Hamburger |
+| Music | Stephen Schwartz |
+| Music Published | New Cadenza Music Corp., New York Times Publishing Co. |
+| Music Publisher | New York Times Publishing Co. |
+| Music for "By My Side" | Peggy Gordon |
+| Musical Coordinator | Earl Shendell |
+| New Lyrics | Stephen Schwartz |
+| Opened May 17, 1971 | Cherry Lane Theatre |
+| Photographer | Sy Friedman |
+| Production Coordinator | Bob Skerry, Ron Bunker |
+| Production Supervisor | Nina Faso |
 | conceiver | John Michael Tebelak |
 | musical coordinator | Earl Shendell |
 | production coordinator | Bob Skerry |
@@ -408,13 +569,12 @@ In an antiphonic chorus, the cast recites the Beatitudes. Judas directs the fina
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

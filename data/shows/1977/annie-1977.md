@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-04-08"
   opening: "1977-04-21"
   closing: "1983-01-02"
 counts:
@@ -205,7 +205,553 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Lynn Kearney"
+      person_id: "pbp-lynnkearney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kathryn Boule"
+      person_id: "pbp-kathrynboule"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lauren Mitchell"
+      person_id: "65083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Bracken Phillips"
+      person_id: "75617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard J Sabellico"
+      person_id: "92846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Guy Stroman"
+      person_id: "42384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gary Beach"
+      person_id: "37674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dolores Wilson"
+      person_id: "23842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ruth Kobart"
+      person_id: "97255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betty Hutton"
+      person_id: "10648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marcia Lewis"
+      person_id: "72167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alice Ghostley"
+      person_id: "3278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "June Havoc"
+      person_id: "61434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shelley Bruce"
+      person_id: "99710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Diana Barrows"
+      person_id: "23246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sarah Jessica Parker"
+      person_id: "98746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Allison Smith"
+      person_id: "pbp-allisonsmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alyson Kirk"
+      person_id: "4152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Conrad John Schuck"
+      person_id: "19499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rhodes Reason"
+      person_id: "pbp-rhodesreason"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harve Presnell"
+      person_id: "44549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Keene Curtis"
+      person_id: "62943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kia Joy Goodwin"
+      person_id: "63754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennine Babo"
+      person_id: "pbp-jenninebabo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kim Fedena"
+      person_id: "pbp-kimfedena"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tiffany Blake"
+      person_id: "pbp-tiffanyblake"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephanie Vine"
+      person_id: "pbp-stephanievine"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Star to Be; Bonnie Boylan; Cecile; Ensemble; Perkins; Sophie, the Kettle"
+      performer: "Laurie Beechman"
+      person_id: "65175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shelly Burch"
+      person_id: "99729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Beth McVey"
+      person_id: "10320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Janet Aldrich"
+      person_id: "52824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chris Jamison"
+      person_id: "17721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dorothy Andres"
+      person_id: "pbp-dorothyandres"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roxanne Dundish"
+      person_id: "pbp-roxannedundish"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tara Kennedy"
+      person_id: "103082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Karen Schleifer"
+      person_id: "pbp-karenschleifer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nicole Nowicki"
+      person_id: "pbp-nicolenowicki"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lily St. Regis"
+      performer: "Barbara Erwin"
+      person_id: "8209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rita Rudner"
+      person_id: "93539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dorothy Stanley"
+      person_id: "25408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Annie McGreevey"
+      person_id: "6063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julie Stevens"
+      person_id: "61243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Caroline Daly"
+      person_id: "pbp-carolinedaly"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hally McGehean"
+      person_id: "42998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jenn Thompson"
+      person_id: "54415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Penny Marie Chaney"
+      person_id: "pbp-pennymariechaney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stacey Lynn Brass"
+      person_id: "100743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sherry Dundish"
+      person_id: "pbp-sherrydundish"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Randall Ann Brooks"
+      person_id: "pbp-randallannbrooks"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donna Graham"
+      person_id: "24448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Becky Snyder"
+      person_id: "pbp-beckysnyder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Martha Byrne"
+      person_id: "pbp-marthabyrne"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laura Baker"
+      person_id: "pbp-laurabaker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jodi Ford"
+      person_id: "pbp-jodiford"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kathy-Jo Kelly"
+      person_id: "pbp-kathyjokelly"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "F.D.R.; Harry"
+      performer: "Raymond Thorne"
+      person_id: "91810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dog Catcher; Ensemble; Honor Guard; Jimmy Johnson"
+      performer: "Steven Boockvor"
+      person_id: "101628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drake; Ensemble"
+      performer: "Edwin Bordo"
+      person_id: "28438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Connie Boylan; Ensemble; Mrs. Pugh"
+      performer: "Edie Cowan"
+      person_id: "26976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert Healy; Dog Catcher; Ensemble; H.V. Kaltenborn's Voice; Hull"
+      performer: "Donald Craig"
+      person_id: "24213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Justice Brandeis; Lt. Ward; Morgenthau"
+      performer: "Richard Ensslen"
+      person_id: "92696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fred McCracken; Hopkins"
+      performer: "Bob Freschi"
+      person_id: "11993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bundles McCloskey; Ensemble; Ickes; Sound Effects Man"
+      performer: "James Hosbein"
+      person_id: "51665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; NBC Page"
+      performer: "Mari McMinn"
+      person_id: "73044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandy"
+      performer: "Sandy"
+      person_id: "pbp-sandy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annette; Ensemble; Ronnie Boylan"
+      performer: "Penny Worth"
+      person_id: "88791"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Annie"
+      performer: "Kristen Vigard"
+      person_id: "64145"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Don Bonnell"
+      person_id: "23915"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandy"
+      performer: "Arf"
+      person_id: "pbp-arf"
+      covers: null
+      start: null
+      end: null
+    - character: "Rooster Hannigan"
+      performer: "Steven Boockvor"
+      person_id: "101628"
+      covers: null
+      start: null
+      end: null
+    - character: "Molly"
+      performer: "Shelley Bruce"
+      person_id: "99710"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily St. Regis"
+      performer: "Edie Cowan"
+      person_id: "26976"
+      covers: null
+      start: null
+      end: null
+    - character: "F.D.R.; Harry"
+      performer: "Donald Craig"
+      person_id: "24213"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert Healy; Drake"
+      performer: "Bob Freschi"
+      person_id: "11993"
+      covers: null
+      start: null
+      end: null
+    - character: "July"
+      performer: "Donna Graham"
+      person_id: "24448"
+      covers: null
+      start: null
+      end: null
+    - character: "Grace Farrell"
+      performer: "Mari McMinn"
+      person_id: "73044"
+      covers: null
+      start: null
+      end: null
+    - character: "Duffy; Kate; Pepper; Tessie"
+      performer: "Janine Ruane"
+      person_id: "53024"
+      covers: null
+      start: null
+      end: null
+    - character: "Oliver Warbucks"
+      performer: "Raymond Thorne"
+      person_id: "91810"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Hannigan"
+      performer: "Penny Worth"
+      person_id: "88791"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Mimi B Wallace"
+      person_id: "80165"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -229,12 +775,40 @@ people:
       role: "orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Musical Director"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Robert Billig"
+      person_id: "93771"
+    - department: "music"
+      role: "Musical Director"
+      name: "Arnold Gross"
+      person_id: "6711"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Arthur Wagner"
+      person_id: "7374"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "direction"
       role: "director"
       name: "Martin Charnin"
       person_id: "75230"
     - department: "direction"
       role: "choreographer"
+      name: "Peter Gennaro"
+      person_id: "89167"
+    - department: "direction"
+      role: "Director"
+      name: "Martin Charnin"
+      person_id: "75230"
+    - department: "direction"
+      role: "Choreographer"
       name: "Peter Gennaro"
       person_id: "89167"
     - department: "design"
@@ -253,6 +827,22 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Judy Rasmuson"
+      person_id: "60809"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ted Azar"
+      person_id: "103171"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -263,6 +853,30 @@ people:
     - role: "producer (in association with)"
       name: "Peter Crane"
       person_id: "89083"
+    - role: "Producer"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - role: "Producer"
+      name: "Irwin Meyer"
+      person_id: "48836"
+    - role: "Producer"
+      name: "Stephen R. Friedman"
+      person_id: "pbp-stephenrfriedman"
+    - role: "Producer"
+      name: "Lewis Allen"
+      person_id: "66985"
+    - role: "Producer"
+      name: "Alvin Nederlander Associates, Inc."
+      person_id: "pbp-alvinnederlanderassociatesinc"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "Icarus Productions"
+      person_id: "47976"
+    - role: "Original Producer"
+      name: "The Goodspeed Opera House"
+      person_id: "pbp-thegoodspeedoperahouse"
   crew:
     - role: "stage manager"
       name: "Jack Timmers"
@@ -273,8 +887,134 @@ people:
     - role: "assistant stage manager"
       name: "Patrick O'Leary"
       person_id: "87239"
+    - role: "Production Stage Manager"
+      name: "Janet Beroza"
+      person_id: "52833"
+    - role: "Stage Manager"
+      name: "Jack Timmers"
+      person_id: "50707"
+    - role: "Assistant Stage Manager"
+      name: "Patrick O'Leary"
+      person_id: "87239"
+    - role: "Assistant Stage Manager"
+      name: "Roy Meachum"
+      person_id: "pbp-roymeachum"
+    - role: "Stage Manager"
+      name: "Patrick O'Leary"
+      person_id: "87239"
+    - role: "Assistant Stage Manager"
+      name: "Sally Hassenfelt"
+      person_id: "97930"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ann Ungar"
+      person_id: "pbp-annungar"
+      character: "Annette; Ensemble; Ronnie Boylan; Miss Hannigan"
+    - role: "Replacement Performer"
+      name: "Shelley Bruce"
+      person_id: "99710"
+      character: "Annie"
+    - role: "Replacement Performer"
+      name: "Becky Snyder"
+      person_id: "pbp-beckysnyder"
+      character: "Annie"
+    - role: "Replacement Performer"
+      name: "Tiffany Blake"
+      person_id: "pbp-tiffanyblake"
+      character: "Annie"
+    - role: "Replacement Performer"
+      name: "Timothy Jecko"
+      person_id: "pbp-timothyjecko"
+      character: "Apple Seller; Ensemble; Howe; Jimmy Johnson; Drake"
+    - role: "Replacement Performer"
+      name: "John Deyle"
+      person_id: "57271"
+      character: "Bert Healy"
+    - role: "Replacement Performer"
+      name: "Richard Ensslen"
+      person_id: "92696"
+      character: "Bert Healy; F.D.R."
+    - role: "Replacement Performer"
+      name: "Donna Thomason"
+      person_id: "pbp-donnathomason"
+      character: "Bonnie Boylan; Ensemble; Mrs. Greer; Grace Farrell"
+    - role: "Replacement Performer"
+      name: "R. Martin Klein"
+      person_id: "pbp-rmartinklein"
+      character: "Bundles McCloskey; Ensemble; Ickes; Sound Effects Man"
+    - role: "Replacement Performer"
+      name: "Marianne Sanazaro"
+      person_id: "pbp-mariannesanazaro"
+      character: "Cecile; Connie Boylan; Ensemble"
+    - role: "Replacement Performer"
+      name: "Richard Walker"
+      person_id: "93235"
+      character: "Dog Catcher; Ensemble; Hull; Bert Healy"
+    - role: "Replacement Performer"
+      name: "Larry Ross"
+      person_id: "64789"
+      character: "Dog Catcher; Honor Guard; Ensemble; Rooster Hannigan"
+    - role: "Replacement Performer"
+      name: "Kim Fedena"
+      person_id: "pbp-kimfedena"
+      character: "Duffy; July; Kate; Pepper; Tessie"
+    - role: "Replacement Performer"
+      name: "Laura Kerr"
+      person_id: "pbp-laurakerr"
+      character: "Duffy; July; Kate; Pepper; Tessie"
+    - role: "Replacement Performer"
+      name: "Don Bonnell"
+      person_id: "23915"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "David Brummel"
+      person_id: "21567"
+      character: "Ensemble; Howe; Jimmy Johnson; Drake"
+    - role: "Replacement Performer"
+      name: "Jane Robertson"
+      person_id: "52732"
+      character: "Ensemble; Lily St. Regis"
+    - role: "Replacement Performer"
+      name: "Henrietta Valor"
+      person_id: "45964"
+      character: "Ensemble; Mrs. Pugh; NBC Page; Perkins; Miss Hannigan"
+    - role: "Replacement Performer"
+      name: "Lola Powers"
+      person_id: "pbp-lolapowers"
+      character: "Ensemble; Mrs. Pugh; NBC Page; Perkins; Miss Hannigan"
+    - role: "Replacement Performer"
+      name: "Beth McVey"
+      person_id: "10320"
+      character: "Lily St. Regis"
+    - role: "Replacement Performer"
+      name: "Tara Kennedy"
+      person_id: "103082"
+      character: "Molly"
+    - role: "Replacement Performer"
+      name: "Sherry Dundish"
+      person_id: "pbp-sherrydundish"
+      character: "Molly"
+    - role: "Replacement Performer"
+      name: "Aileen Quinn"
+      person_id: "1465"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Joy Merri"
+      person_id: "pbp-joymerri"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Loren Kaufman"
+      person_id: "pbp-lorenkaufman"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Stephanie Vine"
+      person_id: "pbp-stephanievine"
+      character: "Swing; Duffy; July; Kate; Pepper; Tessie"
+    - role: "Replacement Performer"
+      name: "Roy Meachum"
+      person_id: "pbp-roymeachum"
+      character: "Swing; F.D.R."
 box_office:
   source: null
   first_week: null
@@ -454,11 +1194,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -494,7 +1232,8 @@ Annie is a musical with music by Charles Strouse, lyrics by Martin Charnin, and 
 | Field | Value |
 | --- | --- |
 | Opened | 1977-04-21 |
-| Previewed from | — |
+| Previewed from | 1977-04-08 |
+| Previews | unknown |
 | Closed | 1983-01-02 |
 | Performances | 2,377 |
 | Intermissions | 1 |
@@ -510,14 +1249,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Star to Be; Bonnie Boylan; Cecile; Ensemble; Perkins; Sophie, the Kettle | Laurie Beechman |
+| Annette; Ensemble; Ronnie Boylan | Penny Worth |
 | Annie | Andrea McArdle |
 | Annie | Kristen Vigard |
+| Bert Healy; Dog Catcher; Ensemble; H.V. Kaltenborn's Voice; Hull | Donald Craig |
+| Bundles McCloskey; Ensemble; Ickes; Sound Effects Man | James Hosbein |
 | Cecille | Laurie Beechman |
+| Connie Boylan; Ensemble; Mrs. Pugh | Edie Cowan |
+| Dog Catcher; Ensemble; Honor Guard; Jimmy Johnson | Steven Boockvor |
 | Drake | Edwin Bordo |
+| Drake; Ensemble | Edwin Bordo |
 | Duffy | Donna Graham |
 | Ensemble | Edie Cowan |
 | Ensemble | James Hosbein |
 | Ensemble | Barbara Erwin |
+| Ensemble; Fred McCracken; Hopkins | Bob Freschi |
+| Ensemble; Justice Brandeis; Lt. Ward; Morgenthau | Richard Ensslen |
+| Ensemble; Lily St. Regis | Barbara Erwin |
+| Ensemble; NBC Page | Mari McMinn |
+| F.D.R.; Harry | Raymond Thorne |
 | Fred McCracken | Bob Freschi |
 | Grace Farrell | Sandy Faison |
 | Harry | Raymond Thorne |
@@ -534,18 +1285,122 @@ No pre-Broadway engagement recorded.
 | Performer | Don Bonnell |
 | Ronnie Boylan | Penny Worth |
 | Rooster Hannigan | Robert Fitch |
+| Sandy | Sandy |
 | Tessie | Diana Barrows |
+| Unnamed role | Stacey Lynn Brass |
+| Unnamed role | Tara Kennedy |
+| Unnamed role | Beth McVey |
+| Unnamed role | Betty Hutton |
+| Unnamed role | Chris Jamison |
+| Unnamed role | Conrad John Schuck |
+| Unnamed role | Diana Barrows |
+| Unnamed role | Dolores Wilson |
+| Unnamed role | Donna Graham |
+| Unnamed role | Dorothy Stanley |
+| Unnamed role | Alice Ghostley |
+| Unnamed role | Gary Beach |
+| Unnamed role | Alyson Kirk |
+| Unnamed role | Guy Stroman |
+| Unnamed role | Hally McGehean |
+| Unnamed role | Harve Presnell |
+| Unnamed role | Janet Aldrich |
+| Unnamed role | Jenn Thompson |
+| Unnamed role | Annie McGreevey |
+| Unnamed role | Julie Stevens |
+| Unnamed role | June Havoc |
+| Unnamed role | Keene Curtis |
+| Unnamed role | Kia Joy Goodwin |
+| Unnamed role | Lauren Mitchell |
+| Unnamed role | Marcia Lewis |
+| Unnamed role | Mary Bracken Phillips |
+| Unnamed role | Richard J Sabellico |
+| Unnamed role | Rita Rudner |
+| Unnamed role | Ruth Kobart |
+| Unnamed role | Sarah Jessica Parker |
+| Unnamed role | Shelley Bruce |
+| Unnamed role | Shelly Burch |
+| Unnamed role | Allison Smith |
+| Unnamed role | Becky Snyder |
+| Unnamed role | Caroline Daly |
+| Unnamed role | Dorothy Andres |
+| Unnamed role | Jennine Babo |
+| Unnamed role | Jodi Ford |
+| Unnamed role | Karen Schleifer |
+| Unnamed role | Kathryn Boule |
+| Unnamed role | Kathy-Jo Kelly |
+| Unnamed role | Kim Fedena |
+| Unnamed role | Laura Baker |
+| Unnamed role | Lynn Kearney |
+| Unnamed role | Martha Byrne |
+| Unnamed role | Nicole Nowicki |
+| Unnamed role | Penny Marie Chaney |
+| Unnamed role | Randall Ann Brooks |
+| Unnamed role | Rhodes Reason |
+| Unnamed role | Roxanne Dundish |
+| Unnamed role | Sherry Dundish |
+| Unnamed role | Stephanie Vine |
+| Unnamed role | Tiffany Blake |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie | Kristen Vigard | Understudy/Swing |
+| Bert Healy; Drake | Bob Freschi | Understudy/Swing |
+| Duffy; Kate; Pepper; Tessie | Janine Ruane | Understudy/Swing |
+| Ensemble | Mimi B Wallace | Understudy/Swing |
+| F.D.R.; Harry | Donald Craig | Understudy/Swing |
+| Grace Farrell | Mari McMinn | Understudy/Swing |
+| July | Donna Graham | Understudy/Swing |
+| Lily St. Regis | Edie Cowan | Understudy/Swing |
+| Miss Hannigan | Penny Worth | Understudy/Swing |
+| Molly | Shelley Bruce | Understudy/Swing |
+| Oliver Warbucks | Raymond Thorne | Understudy/Swing |
+| Rooster Hannigan | Steven Boockvor | Understudy/Swing |
+| Sandy | Arf | Understudy/Swing |
+| Swing | Don Bonnell | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annette; Ensemble; Ronnie Boylan; Miss Hannigan | Ann Ungar | Replacement Performer |
+| Annie | Shelley Bruce | Replacement Performer |
+| Annie | Becky Snyder | Replacement Performer |
+| Annie | Tiffany Blake | Replacement Performer |
+| Apple Seller; Ensemble; Howe; Jimmy Johnson; Drake | Timothy Jecko | Replacement Performer |
+| Bert Healy | John Deyle | Replacement Performer |
+| Bert Healy; F.D.R. | Richard Ensslen | Replacement Performer |
+| Bonnie Boylan; Ensemble; Mrs. Greer; Grace Farrell | Donna Thomason | Replacement Performer |
+| Bundles McCloskey; Ensemble; Ickes; Sound Effects Man | R. Martin Klein | Replacement Performer |
+| Cecile; Connie Boylan; Ensemble | Marianne Sanazaro | Replacement Performer |
+| Dog Catcher; Ensemble; Hull; Bert Healy | Richard Walker | Replacement Performer |
+| Dog Catcher; Honor Guard; Ensemble; Rooster Hannigan | Larry Ross | Replacement Performer |
+| Duffy; July; Kate; Pepper; Tessie | Kim Fedena | Replacement Performer |
+| Duffy; July; Kate; Pepper; Tessie | Laura Kerr | Replacement Performer |
+| Ensemble | Don Bonnell | Replacement Performer |
+| Ensemble; Howe; Jimmy Johnson; Drake | David Brummel | Replacement Performer |
+| Ensemble; Lily St. Regis | Jane Robertson | Replacement Performer |
+| Ensemble; Mrs. Pugh; NBC Page; Perkins; Miss Hannigan | Henrietta Valor | Replacement Performer |
+| Ensemble; Mrs. Pugh; NBC Page; Perkins; Miss Hannigan | Lola Powers | Replacement Performer |
+| Lily St. Regis | Beth McVey | Replacement Performer |
+| Molly | Tara Kennedy | Replacement Performer |
+| Molly | Sherry Dundish | Replacement Performer |
+| Swing | Aileen Quinn | Replacement Performer |
+| Swing | Joy Merri | Replacement Performer |
+| Swing | Loren Kaufman | Replacement Performer |
+| Swing; Duffy; July; Kate; Pepper; Tessie | Stephanie Vine | Replacement Performer |
+| Swing; F.D.R. | Roy Meachum | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Arthur Wagner, Robert Billig |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | Arnold Gross, Peter Howard |
 | assistant conductor | Arthur Wagner |
 | composer | Charles Strouse |
 | dance music arranger | Peter Howard |
@@ -556,6 +1411,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Peter Gennaro |
+| Director | Martin Charnin |
 | choreographer | Peter Gennaro |
 | director | Martin Charnin |
 
@@ -563,6 +1420,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Ted Azar |
+| Lighting Design | Judy Rasmuson |
+| Scenic Design | David Mitchell |
 | costume designer | Theoni V Aldredge |
 | hair designer | Ted Azar |
 | lighting designer | Judy Rasmuson |
@@ -572,6 +1433,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Assistant Company Manager | Steven H David |
+| Casting | Peter Cereghetti |
+| Company Manager | Douglas C Baker, Drew Murphy |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | David Powers |
+| Original Producer | The Goodspeed Opera House |
+| Producer | Alvin Nederlander Associates, Inc., Icarus Productions, Irwin Meyer, Lewis Allen, Mike Nichols, Stephen R. Friedman, The John F. Kennedy Center for the Performing Arts |
 | advertising | Ash  LeDonne |
 | assistant company manager | Steven H David |
 | casting | Peter Cereghetti |
@@ -586,6 +1455,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Patrick O'Leary, Roy Meachum, Sally Hassenfelt |
+| Production Stage Manager | Janet Beroza |
+| Stage Manager | Jack Timmers, Patrick O'Leary |
 | assistant stage manager | Patrick O'Leary |
 | production stage manager | Janet Beroza |
 | stage manager | Jack Timmers |
@@ -598,6 +1470,23 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Gatchell & Neufeld | Steven H David |
+| Assistant to Mr. Gennaro | Mary Jane Houdina |
+| Assistant to Mr. Mitchell | Ray Recht |
+| Assistant to Mrs. Aldredge | Donna Tomas |
+| Based on "Little Orphan Annie" | Harold Gray |
+| Book | Thomas Meehan |
+| Dance Arrangements | Peter Howard |
+| Dance Captain | Don Bonnell, Mary Jane Houdina |
+| Lyrics | Martin Charnin |
+| Music | Charles Strouse |
+| Music Preparation | Thomas Brown |
+| Produced in Association with | Peter Crane |
+| Production Photographer | Martha Swope |
+| Production Supervisor | Jerry Adler |
+| Sandy and Arf's Owner | Bill Berloni |
+| Technical Coordinator | Arthur P Siccardi |
+| Training Supervisor for Sandy and Arf | Capt. Haggerty |
 | bookwriter | Thomas Meehan |
 | dance captain | Mary Jane Houdina |
 | music preparation | Thomas P Brown |
@@ -650,14 +1539,13 @@ Warbucks …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

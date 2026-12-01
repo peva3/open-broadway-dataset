@@ -13,13 +13,13 @@ dates:
   opening: "1994-06-22"
   closing: "1994-06-25"
 counts:
-  previews: null
+  previews: 1
   performances: 5
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1994-06-22"
       end: "1994-06-25"
@@ -53,12 +53,27 @@ people:
       role: "lighting designer"
       name: "Richard Winkler"
       person_id: "93268"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Norbert U Kolb"
+      person_id: "85247"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - department: "design"
+      role: "Sound Design"
+      name: "Cynthia J Hawkins"
+      person_id: "20209"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
   crew:
     - role: "production stage manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+    - role: "Production Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
   orchestra: []
@@ -121,7 +136,7 @@ sources:
 
 # Ian McKellen: A Knight Out at the Lyceum
 
-*Original production · opened 22 June 1994 at the Lyceum Theatre (Broadway), New York*
+*Original production · opened 22 June 1994 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -129,11 +144,12 @@ sources:
 | --- | --- |
 | Opened | 1994-06-22 |
 | Previewed from | 1994-06-21 |
+| Previews | 1 |
 | Closed | 1994-06-25 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -152,6 +168,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -164,6 +184,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Richard Winkler |
+| Scenic Design | Norbert U Kolb |
+| Sound Design | Cynthia J Hawkins |
 | lighting designer | Richard Winkler |
 | scenic designer | Norbert U Kolb |
 | sound designer | Cynthia J Hawkins |
@@ -172,6 +195,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Company Manager | Richard Grayson |
+| General Manager | Joann Swanson, Richard Martini |
+| General Press Representative | Peter Cromarty |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Richard Grayson |
 | general manager | Joann Swanson |
@@ -182,6 +209,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Patrick Horrigan |
 | production stage manager | Patrick Horrigan |
 
 ## Orchestra
@@ -192,6 +220,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Devised especially for The Cultural Festival of Gay Games IV | Ian McKellen |
+| Ian McKellen's Assistant | Mig Kimpton |
+| Technical Supervisor | Christopher C Smith |
 | technical supervisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -73,13 +73,31 @@ people:
       role: "director (staging)"
       name: "Gant Gaither"
       person_id: "37574"
+    - department: "direction"
+      role: "Staging"
+      name: "Gant Gaither"
+      person_id: "37574"
     - department: "design"
       role: "costume designer"
       name: "Jack Landau"
       person_id: "50402"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jack Landau"
+      person_id: "50402"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jack Landau"
+      person_id: "50402"
+  producers:
+    - role: "Producer"
+      name: "Gant Gaither"
+      person_id: "37574"
   crew:
     - role: "stage manager"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Stage Manager"
       name: "Samuel Liff"
       person_id: "98381"
   orchestra: []
@@ -145,6 +163,7 @@ sources:
 | --- | --- |
 | Opened | 1952-02-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-02-24 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -172,6 +191,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -180,22 +203,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gant Gaither |
 | director (staging) | Gant Gaither |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jack Landau |
+| Scenic Design | Jack Landau |
 | costume designer | Jack Landau |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Gant Gaither |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Samuel Liff |
 | stage manager | Samuel Liff |
 
 ## Orchestra
@@ -206,6 +235,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musician | Cy Coleman and Trio |
+| Writer | Lexford Richards |
 | musician | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | playwright | Lexford Richards |
 

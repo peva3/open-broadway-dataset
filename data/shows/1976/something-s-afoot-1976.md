@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-05-15"
   opening: "1976-05-27"
   closing: "1976-07-18"
 counts:
-  previews: null
+  previews: 13
   performances: 61
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1976-05-27"
       end: "1976-07-18"
@@ -128,7 +128,59 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Nigel Rancour"
+      performer: "Gary Beach"
+      person_id: "37674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geoffrey"
+      performer: "Willard Beckham"
+      person_id: "110079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Grace Manley-Prowe"
+      performer: "Liz Sheridan"
+      person_id: "68144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clive"
+      performer: "Sel Vitella"
+      person_id: "99215"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Hope Langdon; Lettie"
+      performer: "Meg Bussert"
+      person_id: "77939"
+      covers: null
+      start: null
+      end: null
+    - character: "Clive; Col. Gillweather; Dr. Grayburn"
+      performer: "Bryan Hull"
+      person_id: "13300"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Grace Manley-Prowe; Miss Tweed"
+      performer: "Lu Leonard"
+      person_id: "69710"
+      covers: null
+      start: null
+      end: null
+    - character: "Geoffrey; Nigel Rancour"
+      performer: "Sal Mistretta"
+      person_id: "97834"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -160,8 +212,24 @@ people:
       role: "orchestrator"
       name: "Peter M Larson"
       person_id: "89307"
+    - department: "music"
+      role: "Musical Director"
+      name: "Buster Davis"
+      person_id: "13598"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Peter Larson"
+      person_id: "89288"
     - department: "direction"
       role: "director"
+      name: "Tony Tanner"
+      person_id: "105978"
+    - department: "direction"
+      role: "Director"
+      name: "Tony Tanner"
+      person_id: "105978"
+    - department: "direction"
+      role: "Choreographer"
       name: "Tony Tanner"
       person_id: "105978"
     - department: "design"
@@ -176,6 +244,22 @@ people:
       role: "costume designer"
       name: "Walter Watson"
       person_id: "109362"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard Seger"
+      person_id: "93137"
+    - department: "design"
+      role: "Costume Design"
+      name: "Walter Watson"
+      person_id: "109362"
+    - department: "design"
+      role: "Costume Design"
+      name: "Clifford Capone"
+      person_id: "19063"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Winkler"
+      person_id: "93268"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -183,6 +267,18 @@ people:
     - role: "producer"
       name: "John Mason Kirby"
       person_id: "58076"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Dasha Epstein"
+      person_id: "21373"
+    - role: "Producer"
+      name: "John Mason Kirby"
+      person_id: "58076"
+    - role: "Original Producer"
+      name: "The Goodspeed Opera House"
+      person_id: "pbp-thegoodspeedoperahouse"
   crew:
     - role: "stage manager"
       name: "Marilyn Wilt"
@@ -190,7 +286,17 @@ people:
     - role: "production stage manager"
       name: "Robert V Straus"
       person_id: "94920"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Robert V Straus"
+      person_id: "94920"
+    - role: "Stage Manager"
+      name: "Marilyn Wilt"
+      person_id: "73885"
+  orchestra:
+    - instrument: "Drums"
+      performer: "Ted Sommer"
+      person_id: "103284"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -221,12 +327,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -248,7 +350,7 @@ sources:
 
 # Something's Afoot
 
-*Original musical · opened 27 May 1976 at the Lyceum Theatre (Broadway), New York*
+*Original musical · opened 27 May 1976 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -259,12 +361,13 @@ Something's Afoot is a musical that spoofs detective stories, mainly the works o
 | Field | Value |
 | --- | --- |
 | Opened | 1976-05-27 |
-| Previewed from | — |
+| Previewed from | 1976-05-15 |
+| Previews | 13 |
 | Closed | 1976-07-18 |
 | Performances | 61 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -275,16 +378,20 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Clive | Sel Vitella |
 | Col. Gillweather | Gary Gage |
 | Dr. Grayburn | Bryan Hull |
 | Dr. Grayburn | Jack Schmidt |
 | Flint | Marc Jordan |
+| Geoffrey | Willard Beckham |
 | Geoffrey | Sal Mistretta |
 | Hope Langdon | Barbara Heuman |
+| Lady Grace Manley-Prowe | Liz Sheridan |
 | Lettie | Meg Bussert |
 | Lettie | Neva Small |
 | Miss Tweed | Tessie O'Shea |
 | Miss Tweed | Lu Leonard |
+| Nigel Rancour | Gary Beach |
 | Performer | Willard Beckham |
 | Performer | Gary Beach |
 | Performer | Liz Sheridan |
@@ -294,12 +401,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Clive; Col. Gillweather; Dr. Grayburn | Bryan Hull | Understudy/Swing |
+| Geoffrey; Nigel Rancour | Sal Mistretta | Understudy/Swing |
+| Hope Langdon; Lettie | Meg Bussert | Understudy/Swing |
+| Lady Grace Manley-Prowe; Miss Tweed | Lu Leonard | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Peter Larson |
+| Musical Director | Buster Davis |
 | bookwriter/composer/lyricist | David Vos |
 | composer | Davis Vos |
 | composer (additional music) | Ed Linderman |
@@ -312,12 +430,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Tony Tanner |
+| Director | Tony Tanner |
 | director | Tony Tanner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Clifford Capone, Walter Watson |
+| Lighting Design | Richard Winkler |
+| Scenic Design | Richard Seger |
 | costume designer | Walter Watson |
 | lighting designer | Richard Winkler |
 | scenic designer | Richard Seger |
@@ -326,6 +449,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Michael DeLuise, The Blaine Thompson Agency |
+| Company Manager | Robert Frissell |
+| General Manager | Marvin A Krauss |
+| General Press Representative | The Merlin Group, Ltd. |
+| Original Producer | The Goodspeed Opera House |
+| Press Representative | Cheryl Sue Dolby, Harriett Trachtenberg |
+| Producer | Dasha Epstein, Emanuel Azenberg, John Mason Kirby |
 | advertising | Michael DeLuise |
 | company manager | Robert Frissell |
 | general manager | Marvin A Krauss |
@@ -338,17 +468,30 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert V Straus |
+| Stage Manager | Marilyn Wilt |
 | production stage manager | Robert V Straus |
 | stage manager | Marilyn Wilt |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Drums | Ted Sommer |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional music | Ed Linderman |
+| Book | Davis Vos, James McDonald, Robert Gerlach |
+| Dance Captain | Sal Mistretta |
+| Lyrics | Davis Vos, James McDonald, Robert Gerlach |
+| Music | Davis Vos, James McDonald, Robert Gerlach |
+| Music Preparation Supervisor | Mathilde Pincus |
+| Musical Coordinator | Earl Shendell |
+| Photographer | Ken Howard |
+| Production Assistant | Pete Sanders |
 | dance captain | Sal Mistretta |
 | music preparation supervisor | Mathilde Pincus |
 | musical coordinator | Earl Shendell |
@@ -379,15 +522,12 @@ Lettie panics at the mounting pile of bodies in the library and the survivors de
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-09-22"
-  closing: null
+  closing: "1927-10-16"
 counts:
   previews: null
   performances: 28
@@ -22,7 +22,7 @@ venues:
     - name: "Klaw Theatre"
       city: "New York"
       start: "1927-09-22"
-      end: null
+      end: "1927-10-16"
       note: null
   pre_broadway:
     flagged: false
@@ -240,6 +240,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Madame Hyacinthe"
+      performer: "Princess Matchabelli"
+      person_id: "pbp-princessmatchabelli"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jose"
+      performer: "Jay Mondaaye"
+      person_id: "53324"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -248,10 +262,17 @@ people:
       role: "director (staging)"
       name: "Benrimo"
       person_id: "9508"
+    - department: "direction"
+      role: "Staging"
+      name: "J. Harry Benrimo"
+      person_id: "pbp-jharrybenrimo"
   producers:
     - role: "producer"
       name: "Richard Herndon"
       person_id: "92815"
+    - role: "Producer"
+      name: "Richard G Herndon"
+      person_id: "92740"
   crew: []
   orchestra: []
   replacements: []
@@ -288,7 +309,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -318,12 +338,13 @@ sources:
 | --- | --- |
 | Opened | 1927-09-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-10-16 |
 | Performances | 28 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Klaw Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -340,10 +361,12 @@ No pre-Broadway engagement recorded.
 | Eve | Eva Franklin |
 | Golondrina | Natacha Rambova |
 | Jacinta | Helen Chandler |
+| Jose | Jay Mondaaye |
 | Jose | Jay Mondaye |
 | Jules | Edward Ferguson |
 | Madame Fourmet | Pauline March |
 | Madame Hyacinthe | Matchabelli |
+| Madame Hyacinthe | Princess Matchabelli |
 | Madame La Grange | Rita Vale |
 | Mlle. Collette | Palma Rita |
 | Mlle. Du Bois | Mabel Williams |
@@ -370,6 +393,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -378,6 +405,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | J. Harry Benrimo |
 | director (staging) | Benrimo |
 
 ## Design
@@ -388,6 +416,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Richard G Herndon |
 | producer | Richard Herndon |
 
 ## Stage Crew
@@ -402,6 +431,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Kenneth Perkins, Samuel Shipman |
 | playwright | Samuel Shipman |
 
 ## Box Office
@@ -422,7 +452,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

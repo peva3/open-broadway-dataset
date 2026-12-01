@@ -163,6 +163,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fisherman # 2; Mr. Derby"
+      performer: "Sydney Boyd"
+      person_id: "102521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fisherman # 3; Mr. Harris"
+      performer: "Ross Chetwynd"
+      person_id: "96386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fisherman # 1; Mr. Bregstocke"
+      performer: "Joseph Foley"
+      person_id: "59595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fisherman # 4; Mr. Trevetha"
+      performer: "Fred Stewart"
+      person_id: "36652"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -175,6 +203,10 @@ people:
       role: "director"
       name: "Robert Lewis"
       person_id: "94418"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Lewis"
+      person_id: "94419"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -183,11 +215,22 @@ people:
       role: "costume designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
   producers:
     - role: "producer (in association with)"
       name: "George Somnes"
       person_id: "39418"
     - role: "producer"
+      name: "Paul Feigay"
+      person_id: "87600"
+    - role: "Producer"
       name: "Paul Feigay"
       person_id: "87600"
   crew: []
@@ -262,6 +305,7 @@ Land's End is a stage thriller in three acts set in Cornwall in the mid-1930s, b
 | --- | --- |
 | Opened | 1946-12-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-12-14 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -280,7 +324,11 @@ No pre-Broadway engagement recorded.
 | Derek Tregonny | Walter Coy |
 | Dr. Gregory | Horace Cooper |
 | Ellen Pascoe | Helen Craig |
+| Fisherman # 1; Mr. Bregstocke | Joseph Foley |
+| Fisherman # 2; Mr. Derby | Sydney Boyd |
 | Fisherman # 3 | Ross Chetwynd |
+| Fisherman # 3; Mr. Harris | Ross Chetwynd |
+| Fisherman # 4; Mr. Trevetha | Fred Stewart |
 | Grandmother Tregonny | Minnie Dupree |
 | Kitchen Boy | Michael Feigay |
 | Lize | Amelia Romano |
@@ -303,6 +351,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -313,12 +365,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Lewis |
 | director | Robert Lewis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff |
+| Scenic Design | Donald Oenslager |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Donald Oenslager |
 
@@ -326,6 +381,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Paul Feigay |
 | producer | Paul Feigay |
 | producer (in association with) | George Somnes |
 
@@ -341,6 +397,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel by | Mary Ellen Chase |
+| Music | Paul Bowles |
+| Writer | Thomas Job |
 | playwright | Thomas Job |
 
 ## Box Office

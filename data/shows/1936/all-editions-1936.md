@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-12-22"
-  closing: null
+  closing: "1937-01-09"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1936-12-22"
-      end: null
+      end: "1937-01-09"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rollo Heppleworth"
+      performer: "Frank Dae"
+      person_id: "35350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarence Class"
+      performer: "Walter Greaza"
+      person_id: "109081"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,12 +157,23 @@ people:
       role: "director (staging)"
       name: "Clyde North"
       person_id: "19220"
+    - department: "direction"
+      role: "Staging"
+      name: "Clyde North"
+      person_id: "19220"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
   producers:
     - role: "producer"
+      name: "Juliana Morgan"
+      person_id: "61121"
+    - role: "Producer"
       name: "Juliana Morgan"
       person_id: "61121"
   crew: []
@@ -187,7 +212,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -217,12 +241,13 @@ sources:
 | --- | --- |
 | Opened | 1936-12-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-01-09 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -234,6 +259,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bernie Head | Jerry Sloane |
 | Carlotta | Ruth Holden |
+| Clarence Class | Walter Greaza |
 | Clarence Class | Walter N Greaza |
 | Danny Dowd | Albert Bergh |
 | Dot Melrose | Nancy Evans |
@@ -244,6 +270,7 @@ No pre-Broadway engagement recorded.
 | Page | Eric Udo |
 | Radio Actor | Carrington Lewis |
 | Radio Actress | Claire Nolte |
+| Rollo Heppleworth | Frank Dae |
 | Rollo Heppleworth | Franklyn Dae |
 | Spike Hennessy | Joseph Vitale |
 | The Rhinoceros | John Ravold |
@@ -254,6 +281,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -262,18 +293,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Clyde North |
 | director (staging) | Clyde North |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Juliana Morgan |
 | producer | Juliana Morgan |
 
 ## Stage Crew
@@ -288,6 +322,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles Washburn, Clyde North |
 | playwright | Charles Washburn |
 
 ## Box Office
@@ -308,7 +343,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

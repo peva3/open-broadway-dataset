@@ -282,6 +282,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gentleman of the Ensemble; Leland"
+      performer: "Hugh Ellsworth"
+      person_id: "47658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Rich Traveler"
+      performer: "Jack Gilchrist"
+      person_id: "50270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble; Mimi's Assistant"
+      performer: "Dorothea Jackson"
+      person_id: "24807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Ship's Captain"
+      performer: "Joey Ray"
+      person_id: "56668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble; The Girl"
+      performer: "Zynaid Spencer"
+      person_id: "112662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lissa; Peasant Vendor"
+      performer: "Leona Stephens"
+      person_id: "66328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mimi Chester"
+      performer: "Tamara"
+      person_id: "pbp-tamara"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An American; An American in Paris"
+      performer: "Jack Williams"
+      person_id: "90513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -302,12 +358,36 @@ people:
       role: "composer (additional music)"
       name: "Sammy Fain"
       person_id: "98276"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Maurice DePackh"
+      person_id: "77127"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Claude Austin"
+      person_id: "pbp-claudeaustin"
     - department: "direction"
       role: "director (staging)"
       name: "Bertram Robinson"
       person_id: "10089"
     - department: "direction"
       role: "choreographer"
+      name: "Marjery Fielding"
+      person_id: "74303"
+    - department: "direction"
+      role: "Director"
+      name: "Bertram Robinson"
+      person_id: "10089"
+    - department: "direction"
+      role: "Choreographer"
       name: "Marjery Fielding"
       person_id: "74303"
     - department: "design"
@@ -318,7 +398,18 @@ people:
       role: "scenic designer"
       name: "Nat Karson"
       person_id: "83728"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+  producers:
+    - role: "Producer"
+      name: "Alice Alexander"
+      person_id: "3121"
   crew: []
   orchestra: []
   replacements: []
@@ -393,6 +484,7 @@ The interpolated song "I'll Be Seeing You", written by Irving Kahal and Sammy Fa
 | --- | --- |
 | Opened | 1938-01-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1938-01-15 |
 | Performances | 15 |
 | Intermissions | 1 |
@@ -409,7 +501,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | An American | Jack Williams |
+| An American; An American in Paris | Jack Williams |
 | Bomboski | Leonard Elliott |
+| Butler; Rich Traveler | Jack Gilchrist |
+| Butler; Ship's Captain | Joey Ray |
 | Comptesse De Marco | Dorothy Maris |
 | Flora Baldwin | Leona Powers |
 | Gentleman of the Ensemble | William Cope |
@@ -420,6 +515,7 @@ No pre-Broadway engagement recorded.
 | Gentleman of the Ensemble | James Cushman |
 | Gentleman of the Ensemble | Nelson Barclift |
 | Gentleman of the Ensemble | Robert Gompers |
+| Gentleman of the Ensemble; Leland | Hugh Ellsworth |
 | James Withington | Milton Parson |
 | Jeff Doane | Guy Robertson |
 | Josie Huggins | Blanche Ring |
@@ -436,9 +532,13 @@ No pre-Broadway engagement recorded.
 | Lady of the Ensemble | Frances Holmes |
 | Lady of the Ensemble | Ginger Dixon |
 | Lady of the Ensemble | Maude Carroll |
+| Lady of the Ensemble; Mimi's Assistant | Dorothea Jackson |
+| Lady of the Ensemble; The Girl | Zynaid Spencer |
 | Leland | Hugh Ellsworth |
 | Lissa | Leona Stephens |
+| Lissa; Peasant Vendor | Leona Stephens |
 | Mimi Chester | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Mimi Chester | Tamara |
 | Phil Doane | Henry Arthur |
 | Rich Traveler | Jack Gilchrist |
 | Ship's Captain | Joey Ray |
@@ -451,10 +551,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Max Meth |
+| Orchestrations | Claude Austin, Hans Spialek, Maurice DePackh |
 | composer | Fabian Storey |
 | composer (additional music) | Sammy Fain |
 | musical director | Max Meth |
@@ -464,6 +570,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Marjery Fielding |
+| Director | Bertram Robinson |
 | choreographer | Marjery Fielding |
 | director (staging) | Bertram Robinson |
 
@@ -471,12 +579,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Scenic Design | Nat Karson |
 | costume designer | Miles White |
 | scenic designer | Nat Karson |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Alice Alexander |
 
 ## Stage Crew
 
@@ -490,6 +602,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional dialogue | Alan Lipscott, Parke Levy |
+| Additional lyrics | Irving Kahal |
+| Additional music | Sammy Fain |
+| Ballet Music and Interlude | Fabian Storey |
+| Book | Marianne Brown Waters |
+| Lyrics | Marianne Brown Waters |
+| Music | Brad Greene |
+| Production Supervisor | Alice Alexander |
 | production supervisor | Alice Alexander |
 
 ## Box Office

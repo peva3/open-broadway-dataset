@@ -7,22 +7,22 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-03-10"
   opening: "1979-03-25"
-  closing: null
+  closing: "1979-04-29"
 counts:
-  previews: null
+  previews: 17
   performances: 41
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1979-03-25"
-      end: null
+      end: "1979-04-29"
       note: null
   pre_broadway:
     flagged: false
@@ -226,7 +226,120 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bailiff; Sailor; Sergeant Smith"
+      performer: "Raymond Barry"
+      person_id: "91667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hobo; Marine"
+      performer: "Richard Jay Alexander"
+      person_id: "92855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newsboy; Ragman; Sailor"
+      performer: "Lee Mathis"
+      person_id: "65668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Judge F. W. Charles; Lieutenant Edwards"
+      performer: "Vincent Duke Milana"
+      person_id: "107417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cub Reporter; Sailor; Swabbie"
+      performer: "Dennis Stewart"
+      person_id: "23084"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Guard; Judge F. W. Charles; Lieutenant Edwards; Press"
+      performer: "Raymond Barry"
+      person_id: "91667"
+      covers: null
+      start: null
+      end: null
+    - character: "Della Barrios; Lupe Reyna"
+      performer: "Julie Carmen"
+      person_id: "61148"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice Bloomfield"
+      performer: "Gela Jacobson"
+      person_id: "37874"
+      covers: null
+      start: null
+      end: null
+    - character: "Cub Reporter; Rafas; Rudy Reyna; Smiley Torres"
+      performer: "Richard Jay Alexander"
+      person_id: "92855"
+      covers: null
+      start: null
+      end: null
+    - character: "Bertha Villareal; Elena Torres"
+      performer: "Michele Mais"
+      person_id: "79388"
+      covers: null
+      start: null
+      end: null
+    - character: "Joey Castro; Marine; Sailor; Swabbie"
+      performer: "Luis Manuel"
+      person_id: "70131"
+      covers: null
+      start: null
+      end: null
+    - character: "Bailiff; Sergeant Smith"
+      performer: "Lee Mathis"
+      person_id: "65668"
+      covers: null
+      start: null
+      end: null
+    - character: "Dolores Reyna"
+      performer: "Angela Moya"
+      person_id: "4975"
+      covers: null
+      start: null
+      end: null
+    - character: "George Shearer"
+      performer: "Vincent Duke Milana"
+      person_id: "107417"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry Reyna"
+      performer: "Tony Plana"
+      person_id: "105947"
+      covers: null
+      start: null
+      end: null
+    - character: "El Pachuco; Enrique Reyna"
+      performer: "Geno Silva"
+      person_id: "38161"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Roberts"
+      performer: "Dennis Stewart"
+      person_id: "23084"
+      covers: null
+      start: null
+      end: null
+    - character: "Newsboy"
+      performer: "Lewis Whitlock"
+      person_id: "67071"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -242,6 +355,10 @@ people:
       role: "music arranger"
       name: "Daniel Valdez"
       person_id: "21085"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Dan Kuramota"
+      person_id: "20679"
     - department: "direction"
       role: "assistant director"
       name: "Jack Bender"
@@ -252,6 +369,22 @@ people:
       person_id: "70147"
     - department: "direction"
       role: "technical director"
+      name: "Robert Routolo"
+      person_id: "94759"
+    - department: "direction"
+      role: "Director"
+      name: "Luis Valdez"
+      person_id: "70147"
+    - department: "direction"
+      role: "Choreographic Sequences"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jack Bender"
+      person_id: "50073"
+    - department: "direction"
+      role: "Technical Director"
       name: "Robert Routolo"
       person_id: "94759"
     - department: "design"
@@ -270,6 +403,26 @@ people:
       role: "hair designer"
       name: "Ron De Mann"
       person_id: "95612"
+    - department: "design"
+      role: "Scenic Design Concept"
+      name: "Roberto Morales"
+      person_id: "pbp-robertomorales"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peter J Hall"
+      person_id: "89242"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dawn Chiang"
+      person_id: "22479"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -277,10 +430,22 @@ people:
     - role: "producer (in association with)"
       name: "Lou Adler"
       person_id: "68862"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
     - role: "production stage manager"
       name: "Milt Commons"
       person_id: "80041"
+    - role: "Production Stage Manager"
+      name: "Milt Commons"
+      person_id: "80041"
+    - role: "Stage Manager"
+      name: "Bethe Ward"
+      person_id: "10365"
   orchestra: []
   replacements: []
 box_office:
@@ -327,13 +492,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -354,20 +515,21 @@ sources:
 
 # Zoot Suit
 
-*Original production · opened 25 March 1979 at the Winter Garden Theatre (Broadway), New York*
+*Original production · opened 25 March 1979 at the Winter Garden Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1979-03-25 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1979-03-10 |
+| Previews | 17 |
+| Closed | 1979-04-29 |
 | Performances | 41 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Winter Garden Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -379,9 +541,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alice Bloomfield | Karen Hensel |
 | Bailiff | Raymond Barry |
+| Bailiff; Sailor; Sergeant Smith | Raymond Barry |
 | Bertha Villareal | Angela Moya |
 | Blondie | Helena Andreyko |
 | Cholo | Luis Manuel |
+| Cub Reporter; Sailor; Swabbie | Dennis Stewart |
 | Della Barrios | Rose Portillo |
 | Dolores Reyna | Lupe Ontiveros |
 | El Pachuco | Edward James Olmos |
@@ -389,15 +553,18 @@ No pre-Broadway engagement recorded.
 | Enrique Reyna | Abel Franco |
 | George Shearer | Charles Aidman |
 | Guard | Vincent Duke Milana |
+| Guard; Judge F. W. Charles; Lieutenant Edwards | Vincent Duke Milana |
 | Guera | Gela Jacobson |
 | Henry Reyna | Daniel Valdez |
 | Hoba | Michele Mais |
 | Hobo | Richard Jay Alexander |
+| Hobo; Marine | Richard Jay Alexander |
 | Joey Castro | Mike Gomez |
 | Little Blue | Darlene Bryan |
 | Lupe Reyna | Roberta Delgado Esparza |
 | Manchuka | Kim Miyori |
 | Newsboy | Lee Mathis |
+| Newsboy; Ragman; Sailor | Lee Mathis |
 | Press | Arthur Hammer |
 | Rafas | Miguel Delgado |
 | Rudy Reyna | Tony Plana |
@@ -410,12 +577,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice Bloomfield | Gela Jacobson | Understudy/Swing |
+| Bailiff; Sergeant Smith | Lee Mathis | Understudy/Swing |
+| Bertha Villareal; Elena Torres | Michele Mais | Understudy/Swing |
+| Cub Reporter; Rafas; Rudy Reyna; Smiley Torres | Richard Jay Alexander | Understudy/Swing |
+| Della Barrios; Lupe Reyna | Julie Carmen | Understudy/Swing |
+| Dolores Reyna | Angela Moya | Understudy/Swing |
+| El Pachuco; Enrique Reyna | Geno Silva | Understudy/Swing |
+| George Shearer | Vincent Duke Milana | Understudy/Swing |
+| Guard; Judge F. W. Charles; Lieutenant Edwards; Press | Raymond Barry | Understudy/Swing |
+| Henry Reyna | Tony Plana | Understudy/Swing |
+| Joey Castro; Marine; Sailor; Swabbie | Luis Manuel | Understudy/Swing |
+| Newsboy | Lewis Whitlock | Understudy/Swing |
+| Tommy Roberts | Dennis Stewart | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Dan Kuramota |
 | composer | Daniel Valdez |
 | music arranger | Daniel Valdez |
 | orchestrator (additional orchestrations) | Dan Kuramota |
@@ -424,6 +610,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jack Bender |
+| Choreographic Sequences | Patricia Birch |
+| Director | Luis Valdez |
+| Technical Director | Robert Routolo |
 | assistant director | Jack Bender |
 | director | Luis Valdez |
 | technical director | Robert Routolo |
@@ -432,6 +622,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Peter J Hall |
+| Hair Design | Ronald Demann |
+| Lighting Design | Dawn Chiang |
+| Scenic Design Concept | Roberto Morales |
+| Sound Design | Abe Jacob |
 | costume designer | Peter J Hall |
 | hair designer | Ron De Mann |
 | lighting designer | Dawn Chiang |
@@ -441,6 +636,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Johnson Liff Associates |
+| Company Manager | Leo K Cohen |
+| General Manager | Max Allentuck |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Owen Levy |
+| Producer | Center Theatre Group, The Shubert Organization |
 | advertising | Ash  LeDonne |
 | casting | Johnson Liff Associates |
 | company manager | Leo K Cohen |
@@ -454,6 +656,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Milt Commons |
+| Stage Manager | Bethe Ward |
 | production stage manager | Milt Commons |
 
 ## Orchestra
@@ -464,6 +668,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Lalo Guerrero |
+| Music | Daniel Valdez, Lalo Guerrero |
+| Music Arrangements | Dan Kuramota, Daniel Valdez |
+| Musical Coordinator | Earl Shendell |
+| Musical Sequences and Production | Daniel Valdez |
+| Originally Commissioned and Produced | Center Theatre Group |
+| Poster Illustration | Ignacio Gomez |
+| Produced in Association with | Lou Adler |
+| Production Associate | Kenneth S Brecher |
+| Settings and Design Concept | Thomas A Walsh |
+| Writer | Luis Valdez |
 | musical coordinator | Earl Shendell |
 | playwright | Luis Valdez |
 | production associate | Kenneth S Brecher |
@@ -492,16 +707,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

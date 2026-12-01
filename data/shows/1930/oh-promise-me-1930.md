@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-11-24"
-  closing: null
+  closing: "1931-03-01"
 counts:
   previews: null
   performances: 145
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1930-11-24"
-      end: null
+      end: "1931-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -171,12 +171,27 @@ people:
       role: "director (staging)"
       name: "Bertrand Robinson"
       person_id: "10104"
+    - department: "direction"
+      role: "Staging"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "direction"
+      role: "Staging"
+      name: "Bertrand Robinson"
+      person_id: "10104"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
   producers:
     - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+    - role: "Producer"
       name: "Sam H Harris"
       person_id: "98098"
   crew:
@@ -184,6 +199,12 @@ people:
       name: "Joseph Holicky"
       person_id: "59674"
     - role: "assistant stage manager"
+      name: "Matthew Crowley"
+      person_id: "76676"
+    - role: "Stage Manager"
+      name: "Joseph M Holicky"
+      person_id: "59793"
+    - role: "Assistant Stage Manager"
       name: "Matthew Crowley"
       person_id: "76676"
   orchestra: []
@@ -221,7 +242,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -250,12 +270,13 @@ sources:
 | --- | --- |
 | Opened | 1930-11-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-03-01 |
 | Performances | 145 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -291,6 +312,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -299,18 +324,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Bertrand Robinson, Howard Lindsay |
 | director (staging) | Bertrand Robinson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Morris Jacobs |
+| General Press Representative | John Peter Toohey |
+| Producer | Sam H Harris |
 | general manager | Morris Jacobs |
 | general press representative | John Peter Toohey |
 | producer | Sam H Harris |
@@ -319,6 +349,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Matthew Crowley |
+| Stage Manager | Joseph M Holicky |
 | assistant stage manager | Matthew Crowley |
 | stage manager | Joseph Holicky |
 
@@ -330,6 +362,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bertrand Robinson, Howard Lindsay |
 | playwright | Bertrand Robinson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -351,7 +384,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

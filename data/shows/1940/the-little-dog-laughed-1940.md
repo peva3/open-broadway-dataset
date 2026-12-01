@@ -111,6 +111,7 @@ The original Off-Broadway and Broadway productions received positive reviews by 
 | --- | --- |
 | Opened | 1940-08-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-08-24 |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -129,6 +130,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

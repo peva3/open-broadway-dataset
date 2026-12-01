@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1998-01-13"
       end: "1998-01-25"
@@ -45,8 +45,24 @@ people:
       role: "musical director"
       name: "\"Budd\" James Ellison"
       person_id: "51119"
+    - department: "music"
+      role: "Musical Director"
+      name: "James \"Budd\" Ellison"
+      person_id: "pbp-jamesbuddellison"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Nathaniel Wilkie"
+      person_id: "pbp-nathanielwilkie"
     - department: "design"
       role: "sound designer"
+      name: "Stage One Productions"
+      person_id: "100777"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Stage One Productions"
+      person_id: "100777"
+    - department: "design"
+      role: "Sound Design"
       name: "Stage One Productions"
       person_id: "100777"
   producers:
@@ -56,8 +72,45 @@ people:
     - role: "executive producer"
       name: "L Armstead Edwards"
       person_id: "64300"
+    - role: "Producer"
+      name: "987 Kiss FM"
+      person_id: "93"
+    - role: "Producer"
+      name: "Chesapeake Concerts, Inc"
+      person_id: "pbp-chesapeakeconcertsinc"
+    - role: "Executive Producer"
+      name: "L Armstead Edwards"
+      person_id: "64300"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "Background Vocalist / Keyboards"
+      performer: "Charles Buie"
+      person_id: "pbp-charlesbuie"
+      chair: null
+    - instrument: "Background Vocalist / Keyboards"
+      performer: "John Stanley"
+      person_id: "58595"
+      chair: null
+    - instrument: "Background Vocalist / Keyboards"
+      performer: "Anthony Williams"
+      person_id: "pbp-anthonywilliams"
+      chair: null
+    - instrument: "Bass"
+      performer: "Manuel Yanes"
+      person_id: "pbp-manuelyanes"
+      chair: null
+    - instrument: "Drums"
+      performer: "John Paris"
+      person_id: "pbp-johnparis"
+      chair: null
+    - instrument: "Guitar"
+      performer: "James Smith"
+      person_id: "52159"
+      chair: null
+    - instrument: "Percussionist"
+      performer: "Jose Rossy"
+      person_id: "pbp-joserossy"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -103,7 +156,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -124,7 +176,7 @@ sources:
 
 # Patti La Belle on Broadway
 
-*Original special · opened 13 January 1998 at the St. James Theatre (Broadway), New York*
+*Original special · opened 13 January 1998 at the St. James Theatre, New York*
 
 ## Run
 
@@ -132,11 +184,12 @@ sources:
 | --- | --- |
 | Opened | 1998-01-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1998-01-25 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -155,10 +208,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Nathaniel Wilkie |
+| Musical Director | James "Budd" Ellison |
 | musical director | "Budd" James Ellison |
 
 ## Direction and Choreography
@@ -169,12 +228,20 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Stage One Productions |
+| Sound Design | Stage One Productions |
 | sound designer | Stage One Productions |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Sammy Ledbetter |
+| Executive Producer | L Armstead Edwards |
+| General Manager | Jeffrey Chrzczon, Niko Companies, Ltd. |
+| General Press Consultant | Irene Gandy, Jeffrey Richards Associates |
+| General Press Representative | W &amp; W Public Relations |
+| Producer | 987 Kiss FM, Chesapeake Concerts, Inc |
 | executive producer | L Armstead Edwards |
 | producer | 987 Kiss FM |
 
@@ -184,12 +251,19 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Background Vocalist / Keyboards | Anthony Williams, Charles Buie, John Stanley |
+| Bass | Manuel Yanes |
+| Drums | John Paris |
+| Guitar | James Smith |
+| Percussionist | Jose Rossy |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Ms. LaBelle's Costumes | Michael Harrell |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -225,7 +299,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

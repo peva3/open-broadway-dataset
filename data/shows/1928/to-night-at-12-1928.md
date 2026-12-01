@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1928-11-13"
       end: null
@@ -129,8 +129,15 @@ people:
       role: "director (staging)"
       name: "Melville Burke"
       person_id: "78147"
+    - department: "direction"
+      role: "Staging"
+      name: "Melville Burke"
+      person_id: "78147"
   producers:
     - role: "producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - role: "Producer"
       name: "Herman Shumlin"
       person_id: "46845"
   crew: []
@@ -191,7 +198,7 @@ sources:
 
 # To-Night at 12
 
-*Original play · opened 13 November 1928 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 13 November 1928 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -199,11 +206,12 @@ sources:
 | --- | --- |
 | Opened | 1928-11-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 60 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -234,6 +242,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,6 +254,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Melville Burke |
 | director (staging) | Melville Burke |
 
 ## Design
@@ -252,6 +265,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Herman Shumlin |
 | producer | Herman Shumlin |
 
 ## Stage Crew
@@ -266,6 +280,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Owen Davis |
 | playwright | Owen Davis |
 
 ## Box Office

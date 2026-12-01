@@ -7,26 +7,26 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-12-02"
-  closing: null
+  closing: "1933-12-30"
 counts:
   previews: null
   performances: 25
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Apollo Theatre"
+      city: "New York"
+      start: "1933-12-02"
+      end: "1933-12-30"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Apollo Theatre"
-        city: "London"
-        start: "1933-12-02"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -121,6 +121,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Pike Davis' Continental Orchestra"
+      person_id: "pbp-pikedaviscontinentalorchestra"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Worthy &amp; Thompson"
+      person_id: "pbp-worthyampthompson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -137,14 +151,25 @@ people:
       role: "director (staging)"
       name: "Lew Leslie"
       person_id: "66955"
+    - department: "direction"
+      role: "Staging"
+      name: "Lew Leslie"
+      person_id: "66955"
     - department: "design"
       role: "scenic designer"
+      name: "Mabel A Buell"
+      person_id: "70908"
+    - department: "design"
+      role: "Scenic Design"
       name: "Mabel A Buell"
       person_id: "70908"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Sepia Guild Players"
+      person_id: "pbp-sepiaguildplayers"
   crew: []
   orchestra: []
   replacements: []
@@ -177,13 +202,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -192,7 +214,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -210,7 +231,7 @@ sources:
 
 # Blackbirds of 1933
 
-*Original musical · opened 02 December 1933 at the Apollo Theatre, London*
+*Original musical · opened 02 December 1933 at the Apollo Theatre, New York*
 
 ## Summary
 
@@ -223,20 +244,17 @@ The musical features music and lyrics by Mann Holiner, Alberta Nichols, Ned Wash
 | --- | --- |
 | Opened | 1933-12-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-12-30 |
 | Performances | 25 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Apollo Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Apollo Theatre | London | 1933-12-02 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -255,12 +273,18 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Kathryn Perry |
 | Performer | Lionel Monagas |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Pike Davis' Continental Orchestra |
+| Performer | Worthy &amp; Thompson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -273,18 +297,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lew Leslie |
 | director (staging) | Lew Leslie |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Mabel A Buell |
 | scenic designer | Mabel A Buell |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Sepia Guild Players |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -299,6 +326,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Lew Leslie, Mann Holiner, Nat N Dorfman |
+| Lyrics | Alberta Nichols, Joseph Young, Mann Holiner, Ned Washington, Victor Young |
+| Music | Alberta Nichols, Joseph Young, Mann Holiner, Ned Washington, Victor Young |
 | bookwriter | Lew Leslie |
 
 ## Box Office
@@ -319,9 +349,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -330,9 +358,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

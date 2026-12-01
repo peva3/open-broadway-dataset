@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-12-17"
   opening: "1991-12-19"
   closing: "1991-12-29"
 counts:
-  previews: null
+  previews: 2
   performances: 14
   intermissions: 0
 runtime_minutes: null
@@ -45,6 +45,10 @@ people:
       role: "lighting designer"
       name: "Fred Allen"
       person_id: "36285"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Fred Allen"
+      person_id: "36285"
   producers:
     - role: "associate producer"
       name: "Creation Entertainment"
@@ -52,7 +56,19 @@ people:
     - role: "producer"
       name: "Terri+and+Timothy Childs"
       person_id: "103509"
-  crew: []
+    - role: "Associate Producer"
+      name: "Kate Elliott"
+      person_id: "62027"
+    - role: "Producer"
+      name: "Timothy Childs"
+      person_id: "105040"
+    - role: "Associate Producer"
+      name: "Creation Entertainment"
+      person_id: "20023"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Kate Elliott"
+      person_id: "62027"
   orchestra: []
   replacements: []
 box_office:
@@ -97,10 +113,8 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -127,7 +141,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1991-12-19 |
-| Previewed from | — |
+| Previewed from | 1991-12-17 |
+| Previews | 2 |
 | Closed | 1991-12-29 |
 | Performances | 14 |
 | Intermissions | 0 |
@@ -151,6 +166,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -163,12 +182,18 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Fred Allen |
 | lighting designer | Fred Allen |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Creation Entertainment, Kate Elliott |
+| General Manager | Gatchell &amp; Neufeld, Ltd., Nina Lannan |
+| General Press Representative | Aperture Public Relations |
+| Producer | Timothy Childs |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Joanne Heyman |
 | associate producer | Creation Entertainment |
@@ -178,7 +203,9 @@ No direction and choreography credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Kate Elliott |
 
 ## Orchestra
 
@@ -188,6 +215,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted | Patrick Stewart |
+| Writer | Charles Dickens |
 | playwright | Charles Dickens |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -222,10 +251,8 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

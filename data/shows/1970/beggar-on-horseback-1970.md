@@ -13,13 +13,13 @@ dates:
   opening: "1970-05-14"
   closing: "1970-06-27"
 counts:
-  previews: null
+  previews: 13
   performances: 52
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1970-05-14"
       end: "1970-06-27"
@@ -163,7 +163,254 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Gladys Cady"
+      performer: "Cherry Davis"
+      person_id: "17481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neil McRae"
+      performer: "Leonard Frey"
+      person_id: "66374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry"
+      performer: "Les \"Bubba\" Gaines"
+      person_id: "pbp-lesbubbagaines"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Cady"
+      performer: "Jay Garner"
+      person_id: "53274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Cady"
+      performer: "Tresa Hughes"
+      person_id: "106122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Albert Rice"
+      performer: "William Biff McGuire"
+      person_id: "110256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Homer Cady"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cynthia Mason"
+      performer: "Susan Watson"
+      person_id: "102218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Candy Vendor"
+      performer: "Luis Avalos"
+      person_id: "70118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person in Neil's Dream"
+      performer: "José Barrera"
+      person_id: "pbp-josebarrera"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person in Neil's Dream"
+      performer: "John Beecher"
+      person_id: "56878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person in Neil's Dream"
+      performer: "Roger Braun"
+      person_id: "95357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person in Neil's Dream"
+      performer: "Tommy Breslin"
+      person_id: "105717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Poet"
+      performer: "Bob Daley"
+      person_id: "11970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guide"
+      performer: "Ralph Drischell"
+      person_id: "91046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Flower Girl"
+      performer: "Dorothy Frank"
+      person_id: "25089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Novelist"
+      performer: "Ray Fry"
+      person_id: "91512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Flower Girl"
+      performer: "Elaine Handel"
+      person_id: "28880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Policeman"
+      performer: "Robert Keesler"
+      person_id: "94334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Bobby Lee"
+      person_id: "12301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newsboy"
+      performer: "Clark Lewis"
+      person_id: "pbp-clarklewis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person in Neil's Dream"
+      performer: "Peter Oliver Norman"
+      person_id: "89365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Train Vendor"
+      performer: "Art Ostrin"
+      person_id: "6793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Flower Girl"
+      performer: "Michon Peacock"
+      person_id: "79466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person in Neil's Dream"
+      performer: "Charles Pegues"
+      person_id: "pbp-charlespegues"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newsboy"
+      performer: "Arthur Sellers"
+      person_id: "pbp-arthursellers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Policeman"
+      performer: "Raymond Singer"
+      person_id: "91798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Hey"
+      performer: "Barbara Spiegel"
+      person_id: "8393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person in Neil's Dream"
+      performer: "Vickie Thomas"
+      person_id: "107117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss You"
+      performer: "Beryl Towbin"
+      person_id: "10129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Juror"
+      performer: "Robert Weil"
+      person_id: "94978"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Neil McRae"
+      performer: "John Beecher"
+      person_id: "56878"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Cady"
+      performer: "Elaine Handel"
+      person_id: "28880"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Cady"
+      performer: "Robert Keesler"
+      person_id: "94334"
+      covers: null
+      start: null
+      end: null
+    - character: "Cynthia Mason"
+      performer: "Barbara Spiegel"
+      person_id: "8393"
+      covers: null
+      start: null
+      end: null
+    - character: "Gladys Cady"
+      performer: "Beryl Towbin"
+      person_id: "10129"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -171,19 +418,59 @@ people:
       role: "composer (incidental music)"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "music"
+      role: "Musical Director"
+      name: "Abba Bogin"
+      person_id: "513"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Stanley Silverman"
+      person_id: "100953"
+    - department: "music"
+      role: "Incidental Music"
+      name: "John Lahr"
+      person_id: "57940"
     - department: "direction"
       role: "director"
+      name: "John Hirsch"
+      person_id: "57730"
+    - department: "direction"
+      role: "Director"
       name: "John Hirsch"
       person_id: "57730"
     - department: "design"
       role: "costume designer"
       name: "Michael Annals"
       person_id: "78419"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  crew: []
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Tim Ward"
+      person_id: "105009"
+    - role: "Stage Manager"
+      name: "Barnett Epstein"
+      person_id: "8454"
+    - role: "Stage Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
   orchestra: []
   replacements: []
 box_office:
@@ -215,13 +502,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -244,7 +528,7 @@ sources:
 
 # Beggar on Horseback
 
-*Revival play · opened 14 May 1970 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 14 May 1970 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -258,11 +542,12 @@ The original Broadway production opened on February 12, …
 | --- | --- |
 | Opened | 1970-05-14 |
 | Previewed from | — |
+| Previews | 13 |
 | Closed | 1970-06-27 |
 | Performances | 52 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -273,6 +558,28 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Flower Girl | Dorothy Frank |
+| A Flower Girl | Elaine Handel |
+| A Flower Girl | Michon Peacock |
+| A Juror | Robert Weil |
+| A Novelist | Ray Fry |
+| A Poet | Bob Daley |
+| A Policeman | Raymond Singer |
+| A Policeman | Robert Keesler |
+| Candy Vendor | Luis Avalos |
+| Cynthia Mason | Susan Watson |
+| Dr. Albert Rice | William Biff McGuire |
+| Gladys Cady | Cherry Davis |
+| Guide | Ralph Drischell |
+| Homer Cady | Robert Phalen |
+| Jerry | Les "Bubba" Gaines |
+| Miss Hey | Barbara Spiegel |
+| Miss You | Beryl Towbin |
+| Mr. Cady | Jay Garner |
+| Mrs. Cady | Tresa Hughes |
+| Neil McRae | Leonard Frey |
+| Newsboy | Arthur Sellers |
+| Newsboy | Clark Lewis |
 | Performer | Beryl Towbin |
 | Performer | Susan Watson |
 | Performer | Tommy Breslin |
@@ -292,40 +599,69 @@ No pre-Broadway engagement recorded.
 | Performer | Ray Fry |
 | Performer | Robert Phalen |
 | Performer | Robert Weil |
+| Person in Neil's Dream | Tommy Breslin |
+| Person in Neil's Dream | Vickie Thomas |
+| Person in Neil's Dream | John Beecher |
+| Person in Neil's Dream | Peter Oliver Norman |
+| Person in Neil's Dream | Roger Braun |
+| Person in Neil's Dream | Charles Pegues |
+| Person in Neil's Dream | José Barrera |
+| Singer | Bobby Lee |
+| Train Vendor | Art Ostrin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cynthia Mason | Barbara Spiegel | Understudy/Swing |
+| Gladys Cady | Beryl Towbin | Understudy/Swing |
+| Mr. Cady | Robert Keesler | Understudy/Swing |
+| Mrs. Cady | Elaine Handel | Understudy/Swing |
+| Neil McRae | John Beecher | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | John Lahr, Stanley Silverman |
+| Musical Director | Abba Bogin |
 | composer (incidental music) | Stanley Silverman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | John Hirsch |
 | director | John Hirsch |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Michael Annals |
+| Lighting Design | John Gleason |
+| Scenic Design | Michael Annals |
 | costume designer | Michael Annals |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Tim Ward |
+| Stage Manager | Barbara Mae Phillips, Barnett Epstein |
 
 ## Orchestra
 
@@ -335,6 +671,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Movement Sequences | Marvin Gordon |
+| Writer | George S Kaufman, Marc Connelly |
 | playwright | George S Kaufman |
 
 ## Box Office
@@ -356,16 +694,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

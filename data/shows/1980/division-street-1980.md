@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-09-20"
   opening: "1980-10-08"
   closing: "1980-10-25"
 counts:
-  previews: null
+  previews: 21
   performances: 21
   intermissions: 0
 runtime_minutes: null
@@ -128,12 +128,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Chris"
+      performer: "Raymond Baker"
+      person_id: "91665"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty"
+      performer: "Stephen Burks"
+      person_id: "101216"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Bruchinski"
+      performer: "Barbara Meek"
+      person_id: "8320"
+      covers: null
+      start: null
+      end: null
+    - character: "Dianah; Nadja"
+      performer: "Joy Rinaldi"
+      person_id: "60465"
+      covers: null
+      start: null
+      end: null
+    - character: "Yovan"
+      performer: "George Touliatos"
+      person_id: "39491"
+      covers: null
+      start: null
+      end: null
+    - character: "Roger; Sal"
+      performer: "Stephen Van Benschoten"
+      person_id: "101424"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Tom Moore"
+      person_id: "105521"
+    - department: "direction"
+      role: "Director"
       name: "Tom Moore"
       person_id: "105521"
     - department: "design"
@@ -148,6 +188,18 @@ people:
       role: "costume designer"
       name: "Robert Blackman"
       person_id: "93777"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Funicello"
+      person_id: "91065"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Blackman"
+      person_id: "93777"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -158,11 +210,38 @@ people:
     - role: "associate producer"
       name: "William P Wingate"
       person_id: "111284"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Original Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Producer"
+      name: "Gordon Davidson"
+      person_id: "41263"
+    - role: "Associate Producer"
+      name: "William P Wingate"
+      person_id: "111284"
+    - role: "Associate Producer"
+      name: "Kenneth S Brecher"
+      person_id: "63438"
   crew:
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "stage manager"
+      name: "Mary Michele Miner"
+      person_id: "76115"
+    - role: "Production Stage Manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "Stage Manager"
       name: "Mary Michele Miner"
       person_id: "76115"
   orchestra: []
@@ -196,12 +275,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -227,7 +303,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1980-10-08 |
-| Previewed from | — |
+| Previewed from | 1980-09-20 |
+| Previews | 21 |
 | Closed | 1980-10-25 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -262,7 +339,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Betty | Stephen Burks | Understudy/Swing |
+| Chris | Raymond Baker | Understudy/Swing |
+| Dianah; Nadja | Joy Rinaldi | Understudy/Swing |
+| Mrs. Bruchinski | Barbara Meek | Understudy/Swing |
+| Roger; Sal | Stephen Van Benschoten | Understudy/Swing |
+| Yovan | George Touliatos | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -272,12 +360,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tom Moore |
 | director | Tom Moore |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Blackman |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Ralph Funicello |
 | costume designer | Robert Blackman |
 | lighting designer | Martin Aronstein |
 | scenic designer | Ralph Funicello |
@@ -286,6 +378,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate General Manager | Linda Cohen |
+| Associate Producer | Kenneth S Brecher, William P Wingate |
+| Casting | Johnson Liff Associates |
+| General Manager | Jose Véga |
+| Original Producer | Center Theatre Group |
+| Press Representative | Bill Evans, Howard Atlee |
+| Producer | Center Theatre Group, Emanuel Azenberg, Gordon Davidson, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Linda Cohen |
 | associate producer | William P Wingate |
@@ -299,6 +399,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Franklin Keysar |
+| Stage Manager | Mary Michele Miner |
 | production stage manager | Franklin Keysar |
 | stage manager | Mary Michele Miner |
 
@@ -310,6 +412,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Sound Consultant | Thomas Morse |
+| Technical Supervisor | Arthur P Siccardi |
+| Writer | Steve Tesich |
 | playwright | Steve Tesich |
 | sound consultant | Thomas Morse |
 | technical supervisor | Arthur Siccardi |
@@ -333,8 +438,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -342,7 +445,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

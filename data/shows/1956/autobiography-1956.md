@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1956-10-02"
       end: "1956-10-06"
@@ -49,16 +49,49 @@ people:
       role: "music arranger"
       name: "Dorothea Freitag"
       person_id: "24805"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kurt Adler"
+      person_id: "pbp-kurtadler"
     - department: "direction"
       role: "choreographer"
       name: "Irene Hawthorne"
       person_id: "48462"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Irene Hawthorne"
+      person_id: "48462"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Irene Hawthorne"
+      person_id: "48462"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Hawthorne"
+      person_id: "48462"
+  producers:
+    - role: "Producer"
+      name: "Irene Hawthorne"
+      person_id: "48462"
   crew:
     - role: "stage manager"
       name: "Charles Bellin"
       person_id: "15966"
-  orchestra: []
+    - role: "Props created and executed by"
+      name: "Irene Hawthorne"
+      person_id: "48462"
+    - role: "Stage Manager"
+      name: "Charles Bellin"
+      person_id: "15966"
+  orchestra:
+    - instrument: "Guitar"
+      performer: "Steve Newberry"
+      person_id: "pbp-stevenewberry"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Joe Venuto"
+      person_id: "pbp-joevenuto"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -95,7 +128,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -113,7 +145,7 @@ sources:
 
 # Autobiography
 
-*Original special · opened 02 October 1956 at the Booth Theatre (Broadway), New York*
+*Original special · opened 02 October 1956 at the Booth Theatre, New York*
 
 ## Run
 
@@ -121,11 +153,12 @@ sources:
 | --- | --- |
 | Opened | 1956-10-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-10-06 |
 | Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -144,10 +177,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Kurt Adler |
 | composer | Dorothea Freitag |
 | music arranger | Dorothea Freitag |
 
@@ -155,32 +193,48 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Irene Hawthorne |
+| Director | Irene Hawthorne |
 | choreographer | Irene Hawthorne |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Irene Hawthorne |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward Woods |
+| Press Representative | Robert Ganshaw |
+| Producer | Irene Hawthorne |
 | press representative | Robert Ganshaw |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Props created and executed by | Irene Hawthorne |
+| Stage Manager | Charles Bellin |
 | stage manager | Charles Bellin |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Guitar | Steve Newberry |
+| Percussion | Joe Venuto |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Music | Dorothea Freitag |
+| Music Arrangements | Dorothea Freitag |
+| Pianist | Dorothea Freitag, Kurt Adler, Lucy Brown |
+| Writer | Irene Hawthorne |
 | playwright | Irene Hawthorne |
 
 ## Box Office
@@ -203,7 +257,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

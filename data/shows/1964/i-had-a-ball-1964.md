@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1964-12-15"
+      end: "1965-06-12"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Forrest Theatre"
-        city: "Philadelphia"
-        start: "1964-12-15"
-        end: "1965-06-12"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -338,7 +338,99 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ma Maloney"
+      performer: "Rosetta LeNoire"
+      person_id: "96322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morocco"
+      performer: "Morocco"
+      person_id: "pbp-morocco"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe The Muzzler"
+      performer: "Jack Wakefield"
+      person_id: "50722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Keith"
+      person_id: "64732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Osaka"
+      performer: "Conrad Yama"
+      person_id: "19516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Lifeguard"
+      performer: "Marty Allen"
+      person_id: "75407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bob D Bernard"
+      person_id: "11969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Herbert Fields"
+      person_id: "46593"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Brooks; Stan The Shpieler"
+      performer: "Charles Braswell"
+      person_id: "16004"
+      covers: null
+      start: null
+      end: null
+    - character: "Ma Maloney"
+      performer: "Miriamne Burton"
+      person_id: "80455"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeannie"
+      performer: "Lispet Nelson"
+      person_id: "68087"
+      covers: null
+      start: null
+      end: null
+    - character: "Addie; Morocco"
+      performer: "June Eve Story"
+      person_id: "61420"
+      covers: null
+      start: null
+      end: null
+    - character: "Gimlet"
+      performer: "Herbert Surface"
+      person_id: "46736"
+      covers: null
+      start: null
+      end: null
+    - character: "George Osaka; Officer Millhauser"
+      performer: "John Wheeler"
+      person_id: "58825"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -358,6 +450,18 @@ people:
       role: "assistant musical director"
       name: "Rene Wiegert"
       person_id: "92169"
+    - department: "music"
+      role: "Musical Director"
+      name: "Pembroke Davenport"
+      person_id: "88741"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Pembroke Davenport"
+      person_id: "88741"
     - department: "direction"
       role: "director"
       name: "Lloyd Richards"
@@ -368,6 +472,18 @@ people:
       person_id: "86080"
     - department: "direction"
       role: "assistant choreographer"
+      name: "Tom Panko"
+      person_id: "105550"
+    - department: "direction"
+      role: "Director"
+      name: "Lloyd Richards"
+      person_id: "68260"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Onna White"
+      person_id: "86080"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "Tom Panko"
       person_id: "105550"
     - department: "design"
@@ -382,8 +498,27 @@ people:
       role: "lighting designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
+    - role: "Producer"
       name: "Joseph Kipness"
       person_id: "59728"
   crew:
@@ -396,8 +531,47 @@ people:
     - role: "stage manager"
       name: "Nathan Caldwell Jr."
       person_id: "83911"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Nathan Caldwell Jr."
+      person_id: "83911"
+    - role: "Assistant Stage Manager"
+      name: "Bob D Bernard"
+      person_id: "11969"
+    - role: "Production Stage Manager"
+      name: "Jerry Adler"
+      person_id: "54877"
+    - role: "Assistant Stage Manager"
+      name: "Marty Allen"
+      person_id: "75407"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Trudy Carson"
+      person_id: "106251"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Curtis Hood"
+      person_id: "20135"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Paul Berné"
+      person_id: "87458"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Herbert Surface"
+      person_id: "46736"
+      character: "Joe The Muzzler"
+    - role: "Replacement Performer"
+      name: "June Eve Story"
+      person_id: "61420"
+      character: "Ma Maloney"
+    - role: "Replacement Performer"
+      name: "Janet Moody Morris"
+      person_id: "pbp-janetmoodymorris"
+      character: "Singer"
 box_office:
   source: null
   first_week: null
@@ -442,18 +616,14 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -474,7 +644,7 @@ sources:
 
 # I Had a Ball
 
-*Original musical · opened 15 December 1964 at the Forrest Theatre, Philadelphia*
+*Original musical · opened 15 December 1964 at the Martin Beck Theatre, New York*
 
 ## Summary
 
@@ -486,20 +656,17 @@ I Had a Ball is a musical with a book by Jerome Chodorov and music and lyrics by
 | --- | --- |
 | Opened | 1964-12-15 |
 | Previewed from | 1964-12-08 |
+| Previews | unknown |
 | Closed | 1965-06-12 |
 | Performances | 199 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Forrest Theatre | Philadelphia | 1964-12-15 | 1965-06-12 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -511,6 +678,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Child | Gina Kaye |
 | Child | Sheldon Golomb |
 | Dancer | Bob Bernard |
+| Dancer | Bob D Bernard |
 | Dancer | Doria Avila |
 | Dancer | Edward J Heim |
 | Dancer | Alice Shanahan |
@@ -525,18 +693,24 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | Ray Gilbert |
 | Dancer | Sandra Lein |
 | Dancer | Scott Hunter |
+| Dancer; Lifeguard | Marty Allen |
 | Garside | Buddy Hackett |
+| George Osaka | Conrad Yama |
 | George Osaka (The Alley Gang) | Conrad Yama |
 | Gimlet | Al Nesor |
 | Jeannie | Karen Morrow |
 | Jimmy | Nathaniel Jones |
+| Joe The Muzzler | Jack Wakefield |
 | Joe The Muzzler (The Alley Gang) | Jack Wakefield |
+| Ma Maloney | Rosetta LeNoire |
 | Ma Maloney (The Alley Gang) | Rosetta LeNoire |
 | Morocco | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Morocco | Morocco |
 | Officer Millhauser | Ted Thurston |
 | Singer | Eugene Edwards |
 | Singer | Herb Fields |
 | Singer | Herb Surface |
+| Singer | Herbert Fields |
 | Singer | "ii" Herbert Fields |
 | Singer | Herbert Surface |
 | Singer | Jacque Dean |
@@ -549,17 +723,39 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Singer | Murray Goldkind |
 | Singer | Shirley Leinwand |
 | Stan The Shpieler | Richard Kiley |
+| Unnamed role | Larry Keith |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Addie; Morocco | June Eve Story | Understudy/Swing |
+| Brooks; Stan The Shpieler | Charles Braswell | Understudy/Swing |
+| George Osaka; Officer Millhauser | John Wheeler | Understudy/Swing |
+| Gimlet | Herbert Surface | Understudy/Swing |
+| Jeannie | Lispet Nelson | Understudy/Swing |
+| Ma Maloney | Miriamne Burton | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | Trudy Carson | Replacement Performer |
+| Dancer | Curtis Hood | Replacement Performer |
+| Dancer | Paul Berné | Replacement Performer |
+| Joe The Muzzler | Herbert Surface | Replacement Performer |
+| Ma Maloney | June Eve Story | Replacement Performer |
+| Singer | Janet Moody Morris | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | Pembroke Davenport |
+| Vocal Arrangements | Pembroke Davenport |
 | assistant musical director | Rene Wiegert |
 | lyricist | Jack Lawrence |
 | musical director | Pembroke Davenport |
@@ -569,6 +765,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Tom Panko |
+| Choreographer | Onna White |
+| Director | Lloyd Richards |
 | assistant choreographer | Tom Panko |
 | choreographer | Onna White |
 | director | Lloyd Richards |
@@ -577,6 +776,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Hair Design | Ronald Demann |
+| Lighting Design | Will Steven Armstrong |
+| Scenic Design | Will Steven Armstrong |
 | assistant to the designer | Robert Darling |
 | hair designer | Ronald De Mann |
 | lighting designer | Will Steven Armstrong |
@@ -585,6 +788,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Assistant Press Representative | Paul Solomon |
+| Company Manager | Sam Handelsman |
+| General Manager | Philip Adler |
+| Press Representative | Frank Goodman, Martin Shwartz, Robert Ganshaw |
+| Producer | Joseph Kipness |
 | advertising | Lawrence Weiner And Associates |
 | assistant press representative | Paul Solomon |
 | company manager | SM Handelsman |
@@ -596,6 +805,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bob D Bernard, Marty Allen |
+| Production Stage Manager | Jerry Adler, Mortimer V Halpern |
+| Stage Manager | Nathan Caldwell Jr. |
 | assistant stage manager | Bob Bernard |
 | production stage manager | Mortimer Halpern |
 | stage manager | Nathan Caldwell Jr. |
@@ -608,6 +820,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Jerome Chodorov |
+| Dance Arrangements | Luther Henderson |
+| Dance Captain | Marty Allen |
+| Head Copyist | Thomas Brown |
+| Lyrics | Jack Lawrence, Stan Freeman |
+| Music | Jack Lawrence, Stan Freeman |
+| Orchestra Personnel Manager | Morris Stonzek |
+| Technical Consultant | Jules Fischer |
 | bookwriter | Jerome Chodorov |
 | dance captain | Marty Allen |
 | orchestra personnel manager | Morris Stonzek |
@@ -638,16 +858,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

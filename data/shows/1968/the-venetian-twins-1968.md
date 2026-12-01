@@ -29,7 +29,112 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Brighella"
+      performer: "Omero Antonutti"
+      person_id: "pbp-omeroantonutti"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Constable"
+      performer: "Enrico Ardizzone"
+      person_id: "pbp-enricoardizzone"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable; Footman"
+      performer: "Marcello Aste"
+      person_id: "pbp-marcelloaste"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Balanzoni"
+      performer: "Mario Bardella"
+      person_id: "pbp-mariobardella"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tiburzio"
+      performer: "Luigi Carubbi"
+      person_id: "pbp-luigicarubbi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florino"
+      performer: "Giovanni De Lellis"
+      person_id: "pbp-giovannidelellis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter"
+      performer: "Gianni Fenzi"
+      person_id: "pbp-giannifenzi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colombina"
+      performer: "Margherita Guzzinati"
+      person_id: "pbp-margheritaguzzinati"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tonino; Zanetto"
+      performer: "Alberto Lionello"
+      person_id: "pbp-albertolionello"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable"
+      performer: "Vittorio Melloni"
+      person_id: "pbp-vittoriomelloni"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pancrazio"
+      performer: "Camillo Milli"
+      person_id: "pbp-camillomilli"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosaura"
+      performer: "Silvia Monelli"
+      person_id: "pbp-silviamonelli"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatrice"
+      performer: "Lucilla Morlacchi"
+      person_id: "pbp-lucillamorlacchi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lelio"
+      performer: "Eros Pagni"
+      person_id: "pbp-erospagni"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arlecchino"
+      performer: "Giancarlo Zanetti"
+      person_id: "pbp-giancarlozanetti"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -42,6 +147,18 @@ people:
       role: "director"
       name: "Ivo Chiesa"
       person_id: "49153"
+    - department: "direction"
+      role: "Director"
+      name: "Luigi Squarzina"
+      person_id: "pbp-luigisquarzina"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Gianfranco Padovani"
+      person_id: "pbp-gianfrancopadovani"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gianfranco Padovani"
+      person_id: "pbp-gianfrancopadovani"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -49,10 +166,25 @@ people:
     - role: "producer"
       name: "Arthur Cantor"
       person_id: "6901"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
+      name: "Zenon R. Mocarski, Inc."
+      person_id: "pbp-zenonrmocarskiinc"
+    - role: "Original Producer"
+      name: "The Theatre of Genoa"
+      person_id: "pbp-thetheatreofgenoa"
   crew:
     - role: "production stage manager"
       name: "William Chambers"
       person_id: "110378"
+    - role: "Production Stage Manager"
+      name: "William Chambers"
+      person_id: "110378"
+    - role: "Stage Manager"
+      name: "Giorgio Catani"
+      person_id: "pbp-giorgiocatani"
   orchestra: []
   replacements: []
 box_office:
@@ -84,12 +216,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -128,6 +258,7 @@ It was performed by Il Teatro Stabile of Genoa at the 1965 Edinburgh Internation
 | --- | --- |
 | Opened | 1968-05-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1968-06-23 |
 | Performances | 32 |
 | Intermissions | 0 |
@@ -141,11 +272,33 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Arlecchino | Giancarlo Zanetti |
+| Beatrice | Lucilla Morlacchi |
+| Brighella | Omero Antonutti |
+| Chief Constable | Enrico Ardizzone |
+| Colombina | Margherita Guzzinati |
+| Constable | Vittorio Melloni |
+| Constable; Footman | Marcello Aste |
+| Dr. Balanzoni | Mario Bardella |
+| Florino | Giovanni De Lellis |
+| Lelio | Eros Pagni |
+| Pancrazio | Camillo Milli |
+| Porter | Gianni Fenzi |
+| Rosaura | Silvia Monelli |
+| Tiburzio | Luigi Carubbi |
+| Tonino; Zanetto | Alberto Lionello |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -157,16 +310,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Luigi Squarzina |
 | director | Ivo Chiesa |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Gianfranco Padovani |
+| Scenic Design | Gianfranco Padovani |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Arthur Solomon |
+| Original Producer | The Theatre of Genoa |
+| Producer | Arthur Cantor, Zenon R. Mocarski, Inc. |
 | producer | Arthur Cantor |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -174,6 +334,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Chambers |
+| Stage Manager | Giorgio Catani |
 | production stage manager | William Chambers |
 
 ## Orchestra
@@ -184,6 +346,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Giancarlo Chiarmello |
+| Writer | Carlo Goldoni |
 | playwright | Carlo Goldoni |
 
 ## Box Office
@@ -205,7 +369,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -214,7 +377,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

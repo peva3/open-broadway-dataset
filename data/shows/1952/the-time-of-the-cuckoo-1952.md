@@ -149,12 +149,72 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Bethel Leslie"
+      person_id: "10366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giovanna"
+      performer: "Sylvia Gassell"
+      person_id: "102654"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "June Yaeger"
+      performer: "Janet De Gore"
+      person_id: "52851"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. McIlhenney"
+      performer: "Howard Fischer"
+      person_id: "47406"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. McIlhenny; Signora Fiora"
+      performer: "Anne Hegira"
+      person_id: "5833"
+      covers: null
+      start: null
+      end: null
+    - character: "Mauro"
+      performer: "James Lacirignola"
+      person_id: "51778"
+      covers: null
+      start: null
+      end: null
+    - character: "Renato Di Rossi"
+      performer: "Rino Negri"
+      person_id: "93427"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie Yaeger; Vito"
+      performer: "Stephen Pluta"
+      person_id: "101372"
+      covers: null
+      start: null
+      end: null
+    - character: "Leona Samish"
+      performer: "Connie Sawyer"
+      person_id: "19471"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Director"
       name: "Harold Clurman"
       person_id: "43235"
     - department: "design"
@@ -165,10 +225,28 @@ people:
       role: "costume designer"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Walter Fried"
+      person_id: "109066"
   crew:
     - role: "assistant stage manager"
       name: "Howard H Fischer"
@@ -176,6 +254,12 @@ people:
     - role: "stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Assistant Stage Manager"
+      name: "Howard H Fischer"
+      person_id: "47422"
   orchestra: []
   replacements: []
 box_office:
@@ -222,11 +306,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -266,6 +348,7 @@ The play was adapted for the screen under the title Summertime (starring Kathari
 | --- | --- |
 | Opened | 1952-10-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-05-30 |
 | Performances | 263 |
 | Intermissions | 0 |
@@ -283,6 +366,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Eddie Yaeger | Donald Murphy |
 | Giovanna | Silva Gaselli |
+| Giovanna | Sylvia Gassell |
 | June Yaeger | Geraldine Brooks |
 | June Yaeger | Janet De Gore |
 | Leona Samish | Connie Sawyer |
@@ -296,6 +380,7 @@ No pre-Broadway engagement recorded.
 | Renato Di Rossi | Rino Negri |
 | Signora Fiora | Anne Hegira |
 | Signora Fiora | Lydia St Clair |
+| Unnamed role | Bethel Leslie |
 | Vito | Stephen Pluta |
 | Vito | Ruggero Romor |
 
@@ -303,7 +388,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Eddie Yaeger; Vito | Stephen Pluta | Understudy/Swing |
+| June Yaeger | Janet De Gore | Understudy/Swing |
+| Leona Samish | Connie Sawyer | Understudy/Swing |
+| Mauro | James Lacirignola | Understudy/Swing |
+| Mr. McIlhenney | Howard Fischer | Understudy/Swing |
+| Mrs. McIlhenny; Signora Fiora | Anne Hegira | Understudy/Swing |
+| Renato Di Rossi | Rino Negri | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -313,12 +410,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | director | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | Helene Pons |
 | scenic designer | Ben Edwards |
 
@@ -326,6 +427,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Martin Schwartz |
+| Casting | Terry Fay |
+| Company Manager | Thomas V Bodkin |
+| General Manager | Oscar E Olesen |
+| Press Representative | Barry Hyams |
+| Producer | Robert Whitehead, Walter Fried |
 | associate press representative | Martin Shwartz |
 | casting | Terry Fay |
 | company manager | Thomas Bodkin |
@@ -337,6 +444,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Howard H Fischer |
+| Stage Manager | James S Gelb |
 | assistant stage manager | Howard H Fischer |
 | stage manager | James Gelb |
 
@@ -348,6 +457,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Associate | Virginia Bolen |
+| Speech Consultant | Dr. Simon R. Mitchneck |
+| Writer | Arthur Laurents |
 | assistant to mr. clurman | Lewis Allen |
 | playwright | Arthur Laurents |
 | production associate | Virginia Bolen |
@@ -379,14 +491,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-01-11"
-  closing: null
+  closing: "1939-02-25"
 counts:
   previews: null
   performances: 53
@@ -22,7 +22,7 @@ venues:
     - name: "Broadhurst Theatre"
       city: "New York"
       start: "1939-01-11"
-      end: null
+      end: "1939-02-25"
       note: null
   pre_broadway:
     flagged: false
@@ -157,12 +157,23 @@ people:
       role: "director (staging)"
       name: "Glen Byam Shaw"
       person_id: "40912"
+    - department: "direction"
+      role: "Staging"
+      name: "Glen Byam Shaw"
+      person_id: "40912"
     - department: "design"
       role: "scenic designer"
       name: "Gladys E Calthrop"
       person_id: "40763"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
   producers:
     - role: "producer"
+      name: "John C Wilson"
+      person_id: "57054"
+    - role: "Producer"
       name: "John C Wilson"
       person_id: "57054"
   crew: []
@@ -200,7 +211,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -239,12 +249,13 @@ The play depicts the relationships between three generations of a large family. 
 | --- | --- |
 | Opened | 1939-01-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-02-25 |
 | Performances | 53 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -278,6 +289,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -286,18 +301,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Glen Byam Shaw |
 | director (staging) | Glen Byam Shaw |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Gladys E Calthrop |
 | scenic designer | Gladys E Calthrop |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | John C Wilson |
 | producer | John C Wilson |
 
 ## Stage Crew
@@ -312,6 +330,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dodie Smith |
 | playwright | Dodie Smith |
 
 ## Box Office
@@ -334,7 +353,6 @@ The fourth generation – or can we have lost count and this is the fifth? – r
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

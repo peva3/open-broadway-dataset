@@ -191,12 +191,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Black"
+      performer: "Mathilde Baring"
+      person_id: "76526"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Sawyer Falk"
+      person_id: "98892"
+    - department: "direction"
+      role: "Director"
       name: "Sawyer Falk"
       person_id: "98892"
     - department: "design"
@@ -207,8 +218,23 @@ people:
       role: "costume designer"
       name: "Grace Houston"
       person_id: "41564"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Grace Houston"
+      person_id: "41564"
   producers:
     - role: "producer"
+      name: "Sherman S Krellberg"
+      person_id: "99798"
+    - role: "Producer"
       name: "Sherman S Krellberg"
       person_id: "99798"
   crew: []
@@ -276,6 +302,7 @@ sources:
 | --- | --- |
 | Opened | 1945-09-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-10-01 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -303,6 +330,7 @@ No pre-Broadway engagement recorded.
 | Mr. Smith | Lester Lonergan Jr. |
 | Mr. White | Robert Gardet |
 | Mrs. Black | Mathilda Baring |
+| Mrs. Black | Mathilde Baring |
 | Mrs. Brown | Ruth Saville |
 | Mrs. Green | Florence Beresford |
 | Mrs. Hansen | Grace Mills |
@@ -321,6 +349,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -329,12 +361,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sawyer Falk |
 | director | Sawyer Falk |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Grace Houston |
+| Lighting Design | Albert R Johnson |
+| Scenic Design | Albert R Johnson |
 | costume designer | Grace Houston |
 | scenic designer | Albert R Johnson |
 
@@ -342,6 +378,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Sherman S Krellberg |
 | producer | Sherman S Krellberg |
 
 ## Stage Crew
@@ -356,6 +393,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dan Totheroh |
 | playwright | Dan Totheroh |
 
 ## Box Office

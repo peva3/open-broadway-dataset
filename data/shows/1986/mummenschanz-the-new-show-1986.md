@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1986-06-17"
       end: "1986-10-26"
@@ -38,6 +38,10 @@ people:
       role: "lighting designer"
       name: "Beverly Emmons"
       person_id: "10931"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -45,6 +49,9 @@ people:
     - role: "producer (in association with)"
       name: "Ltd. Mummenschanz"
       person_id: "82875"
+    - role: "Producer"
+      name: "ICM Artists"
+      person_id: "pbp-icmartists"
   crew: []
   orchestra: []
   replacements: []
@@ -200,7 +207,7 @@ sources:
 
 # Mummenschanz: "The New Show"
 
-*Original production · opened 17 June 1986 at the Hayes Theatre, New York*
+*Original production · opened 17 June 1986 at the Helen Hayes Theatre, New York*
 
 ## Run
 
@@ -208,11 +215,12 @@ sources:
 | --- | --- |
 | Opened | 1986-06-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1986-10-26 |
 | Performances | 152 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -227,6 +235,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -239,12 +251,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Beverly Emmons |
 | lighting designer | Beverly Emmons |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | ICM Artists |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Ltd. Mummenschanz |
 
@@ -258,7 +272,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Produced in association with | Mummenschanz, Ltd. |
 
 ## Box Office
 

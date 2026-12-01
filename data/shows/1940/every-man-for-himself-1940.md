@@ -170,6 +170,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Officer"
+      performer: "Carl Payne"
+      person_id: "pbp-carlpayne"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Humphrey Harrison"
+      performer: "Grant Richards"
+      person_id: "90505"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,11 +192,25 @@ people:
       role: "director"
       name: "Arthur Ripley"
       person_id: "7260"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Ripley"
+      person_id: "7260"
     - department: "design"
       role: "scenic designer"
       name: "Ernest Glover"
       person_id: "31497"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ernest Glover"
+      person_id: "31497"
+  producers:
+    - role: "Producer"
+      name: "Arthur Hutchinson"
+      person_id: "7082"
+    - role: "Producer"
+      name: "Arthur Ripley"
+      person_id: "7260"
   crew: []
   orchestra: []
   replacements: []
@@ -248,6 +276,7 @@ sources:
 | --- | --- |
 | Opened | 1940-12-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-12-11 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -270,6 +299,7 @@ No pre-Broadway engagement recorded.
 | Grogan | Charles A Hughes |
 | Helen | Margaret Tallichet |
 | Humphrey Harrison | Grant Richards |
+| Humphrey Harrison | Grant Richards |
 | Janey | Beryl Vaughan |
 | Little Boy | Billy Curtis |
 | Man | Martin Myers |
@@ -277,6 +307,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Lane | Gerry Brent |
 | Mrs. Rumsey | Jeanne Seel |
 | Officer | Carl Payne II |
+| Officer | Carl Payne |
 | Rittenhoff | Wally Maher |
 | Sneeden | David Hoffman |
 | Wally Britt | Lee Tracy |
@@ -290,6 +321,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -298,17 +333,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Ripley |
 | director | Arthur Ripley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Ernest Glover |
 | scenic designer | Ernest Glover |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Arthur Hutchinson, Arthur Ripley |
 
 ## Stage Crew
 
@@ -322,6 +361,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Milton Lazarus |
 | playwright | Milton Lazarus |
 
 ## Box Office

@@ -198,6 +198,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. 12; Sleeping Drunk"
+      performer: "Courtney Burr"
+      person_id: "19901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Thorstein; Second Customer"
+      performer: "Frederic Cornell"
+      person_id: "36791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George; Mr. 10"
+      performer: "Walter Craig"
+      person_id: "108995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Committee; Quiz Master"
+      performer: "Blair Cutting"
+      person_id: "11694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. 11; Pomeroy"
+      performer: "Anthony Grey"
+      person_id: "6174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Interviewer; Pilot"
+      performer: "Clark Howat"
+      person_id: "18712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jo Light; Medical Examiner"
+      performer: "Don Peters"
+      person_id: "24066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Customer; John B. Sherman"
+      performer: "Ford Rainey"
+      person_id: "34418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant; Guard; Police Committee"
+      performer: "Frank Richards"
+      person_id: "35896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arnold"
+      performer: "Lexford Richards"
+      person_id: "67084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary; Young Lover"
+      performer: "Penelope Sack"
+      person_id: "88759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Max; Young Lover"
+      performer: "Robert Wark"
+      person_id: "94962"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,8 +290,20 @@ people:
       role: "director"
       name: "Brett Warren"
       person_id: "12786"
+    - department: "direction"
+      role: "Director"
+      name: "Brett Warren"
+      person_id: "12786"
     - department: "design"
       role: "scenic designer"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Lighting Design"
       name: "Wolfgang Roth"
       person_id: "112085"
   producers:
@@ -217,6 +313,9 @@ people:
     - role: "producer"
       name: "Incorporated"
       person_id: "103985"
+    - role: "Original Producer"
+      name: "The Experimental Theatre, Inc."
+      person_id: "pbp-theexperimentaltheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -282,6 +381,7 @@ sources:
 | --- | --- |
 | Opened | 1947-02-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-02-16 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -298,27 +398,39 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 4-F | Haskell Coffin |
+| Announcer; Max; Young Lover | Robert Wark |
 | Arnold | Lex Richards |
+| Arnold | Lexford Richards |
+| Attendant; Guard; Police Committee | Frank Richards |
 | Baritone | Billy Rollo |
 | Brown Hat | Will Kuluva |
 | Eddie | Martin Balsam |
 | Felina | Beatrice Straight |
 | First Customer | Ford Rainey |
+| First Customer; John B. Sherman | Ford Rainey |
 | Flashy Page | John Jordan |
 | George | Walter Craig |
+| George; Mr. 10 | Walter Craig |
 | Housewife | Winifred Cushing |
+| Interviewer; Pilot | Clark Howat |
 | Jo Light | Don Peters |
+| Jo Light; Medical Examiner | Don Peters |
 | Madam Endor | Frieda Altman |
 | Maggie | Dorothy Patterson |
 | Max | Robert Wark |
 | Michael | Edmond Le Comte |
 | Miss Queen | Margaret Barker |
 | Mr. 11 | Anthony Grey |
+| Mr. 11; Pomeroy | Anthony Grey |
+| Mr. 12; Sleeping Drunk | Courtney Burr |
 | Mrs. Mead | Octavia Kenmore |
 | Pilot | Clark Howat |
 | Police Committee | Frank Richards |
+| Police Committee; Quiz Master | Blair Cutting |
+| Professor Thorstein; Second Customer | Frederic Cornell |
 | Quiz Master | Blair Cutting |
 | Second Customer | Frederic Cornell |
+| Secretary; Young Lover | Penelope Sack |
 | Sleeping Drunk | Courtney Burr |
 | Young Lover | Penelope Sack |
 
@@ -328,6 +440,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -336,18 +452,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Brett Warren |
 | director | Brett Warren |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Wolfgang Roth |
+| Scenic Design | Wolfgang Roth |
 | scenic designer | Wolfgang Roth |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Original Producer | The Experimental Theatre, Inc. |
 | producer | Incorporated |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -363,6 +483,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A Production Under the Sponsorship of | The American National Theatre and Academy |
+| Writer | John Finch |
 | playwright | John Finch |
 
 ## Box Office

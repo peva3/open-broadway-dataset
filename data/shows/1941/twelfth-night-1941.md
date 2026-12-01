@@ -167,15 +167,41 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Joseph R. Wood, Jr."
+      person_id: "pbp-josephrwoodjr"
     - department: "direction"
       role: "director"
+      name: "George Shdanoff"
+      person_id: "39394"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Chekhov"
+      person_id: "78535"
+    - department: "direction"
+      role: "Director"
       name: "George Shdanoff"
       person_id: "39394"
     - department: "design"
       role: "scenic designer"
       name: "Michael Chekhov"
       person_id: "78535"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Chekhov"
+      person_id: "78535"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Chekhov"
+      person_id: "78535"
+  producers:
+    - role: "Producer"
+      name: "Michael Chekhov"
+      person_id: "78535"
+    - role: "Producer"
+      name: "The Chekhov Theater Players"
+      person_id: "pbp-thechekhovtheaterplayers"
   crew: []
   orchestra: []
   replacements: []
@@ -249,6 +275,7 @@ The play expanded on the musical interludes and riotous disorder expected of the
 | --- | --- |
 | Opened | 1941-12-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-12-13 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -290,25 +317,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Joseph R. Wood, Jr. |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | George Shdanoff, Michael Chekhov |
 | director | George Shdanoff |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Michael Chekhov |
+| Scenic Design | Michael Chekhov |
 | scenic designer | Michael Chekhov |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Michael Chekhov, The Chekhov Theater Players |
 
 ## Stage Crew
 
@@ -322,6 +360,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

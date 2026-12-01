@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-01-28"
   opening: "1966-02-03"
   closing: "1966-03-13"
 counts:
-  previews: null
+  previews: 5
   performances: 46
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1966-02-03"
       end: "1966-03-13"
@@ -86,7 +86,112 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Johanna"
+      performer: "Carolyn Coates"
+      person_id: "14994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Werner"
+      performer: "Edward Winter"
+      person_id: "28393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leni"
+      performer: "Priscilla Pointer"
+      person_id: "90438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Father"
+      performer: "George Coulouris"
+      person_id: "38546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frantz"
+      performer: "Tom Rosqui"
+      person_id: "105591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The S.S."
+      performer: "James Dukas"
+      person_id: "51430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant S.S."
+      performer: "Louis Zorich"
+      person_id: "69312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heinrich"
+      performer: "Robert Haswell"
+      person_id: "94227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Klages"
+      performer: "David Sullivan"
+      person_id: "22328"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Johanna"
+      performer: "Beatrice Manley"
+      person_id: "8837"
+      covers: null
+      start: null
+      end: null
+    - character: "Werner"
+      performer: "Robert Stattel"
+      person_id: "94840"
+      covers: null
+      start: null
+      end: null
+    - character: "Leni"
+      performer: "Erica Yohn"
+      person_id: "31315"
+      covers: null
+      start: null
+      end: null
+    - character: "The Father"
+      performer: "Robert Haswell"
+      person_id: "94227"
+      covers: null
+      start: null
+      end: null
+    - character: "Frantz"
+      performer: "Stacy Keach"
+      person_id: "100766"
+      covers: null
+      start: null
+      end: null
+    - character: "Heinrich; S.S."
+      performer: "Louis Zorich"
+      person_id: "69312"
+      covers: null
+      start: null
+      end: null
+    - character: "Klages"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,6 +199,18 @@ people:
       role: "director"
       name: "Herbert Blau"
       person_id: "46532"
+    - department: "direction"
+      role: "Director"
+      name: "Herbert Blau"
+      person_id: "46532"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Jose Sevilla"
+      person_id: "pbp-josesevilla"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Alan Mandel"
+      person_id: "1872"
     - department: "design"
       role: "costume designer"
       name: "Deirdre Cartier"
@@ -106,14 +223,45 @@ people:
       role: "scenic designer"
       name: "Robin Wagner"
       person_id: "95189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Deirdre Cartier"
+      person_id: "22798"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Design"
+      name: "Charles Gross"
+      person_id: "16376"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "production stage manager"
       name: "James Kershaw"
       person_id: "51750"
+    - role: "Production Stage Manager"
+      name: "James Kershaw"
+      person_id: "51750"
+    - role: "Stage Manager"
+      name: "Russell McGrath"
+      person_id: "pbp-russellmcgrath"
+    - role: "Stage Manager"
+      name: "Tim Ward"
+      person_id: "105009"
+    - role: "Stage Manager"
+      name: "David Sullivan"
+      person_id: "22328"
   orchestra: []
   replacements: []
 box_office:
@@ -145,11 +293,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -172,7 +317,7 @@ sources:
 
 # The Condemned of Altona
 
-*Original play · opened 03 February 1966 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 03 February 1966 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -183,12 +328,13 @@ The Condemned of Altona (French: Les Séquestrés d'Altona) is a play written by
 | Field | Value |
 | --- | --- |
 | Opened | 1966-02-03 |
-| Previewed from | — |
+| Previewed from | 1966-01-28 |
+| Previews | 5 |
 | Closed | 1966-03-13 |
 | Performances | 46 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -199,6 +345,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Assistant S.S. | Louis Zorich |
+| Frantz | Tom Rosqui |
+| Heinrich | Robert Haswell |
+| Johanna | Carolyn Coates |
+| Klages | David Sullivan |
+| Leni | Priscilla Pointer |
 | Performer | Tom Rosqui |
 | Performer | Carolyn Coates |
 | Performer | Edward Winter |
@@ -207,12 +359,27 @@ No pre-Broadway engagement recorded.
 | Performer | Louis Zorich |
 | Performer | Priscilla Pointer |
 | Performer | Robert Haswell |
+| The Father | George Coulouris |
+| The S.S. | James Dukas |
+| Werner | Edward Winter |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Frantz | Stacy Keach | Understudy/Swing |
+| Heinrich; S.S. | Louis Zorich | Understudy/Swing |
+| Johanna | Beatrice Manley | Understudy/Swing |
+| Klages | Robert Phalen | Understudy/Swing |
+| Leni | Erica Yohn | Understudy/Swing |
+| The Father | Robert Haswell | Understudy/Swing |
+| Werner | Robert Stattel | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -222,12 +389,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herbert Blau |
+| Managing Director | Alan Mandel |
+| Technical Director | Jose Sevilla |
 | director | Herbert Blau |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Deirdre Cartier |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Robin Wagner |
+| Sound Design | Charles Gross |
 | costume designer | Deirdre Cartier |
 | lighting designer | Martin Aronstein |
 | scenic designer | Robin Wagner |
@@ -236,12 +410,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Stanley Gilkey |
+| Press Representative | Barry Hyams, Susan Bloch |
+| Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Kershaw |
+| Stage Manager | David Sullivan, Russell McGrath, Tim Ward |
 | production stage manager | James Kershaw |
 
 ## Orchestra
@@ -252,6 +431,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Justin O'Brien |
+| Writer | Jean Paul Sartre |
 | playwright | Jean Paul Sartre |
 
 ## Box Office
@@ -272,15 +453,13 @@ Sartre summarizes the plot in the program notes of the play: "A family of big Ge
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

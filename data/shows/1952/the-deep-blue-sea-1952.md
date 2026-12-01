@@ -94,12 +94,30 @@ people:
       role: "director"
       name: "Frith Banbury"
       person_id: "37188"
+    - department: "direction"
+      role: "Director"
+      name: "Frith Banbury"
+      person_id: "37188"
     - department: "design"
       role: "scenic designer"
       name: "Charles Elson"
       person_id: "16252"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Charles Elson"
+      person_id: "16252"
   producers:
     - role: "producer"
+      name: "John C Wilson"
+      person_id: "57054"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
+    - role: "Producer"
       name: "John C Wilson"
       person_id: "57054"
   crew:
@@ -109,6 +127,12 @@ people:
     - role: "stage manager"
       name: "William Chambers"
       person_id: "110378"
+    - role: "Stage Manager"
+      name: "William Chambers"
+      person_id: "110378"
+    - role: "Assistant Stage Manager"
+      name: "Henry Beckman"
+      person_id: "46008"
   orchestra: []
   replacements: []
 box_office:
@@ -180,6 +204,7 @@ Prior to Rattigan's coding of his relationship with Morgan into the heterosexual
 | --- | --- |
 | Opened | 1952-11-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-02-28 |
 | Performances | 132 |
 | Intermissions | 0 |
@@ -210,6 +235,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,18 +247,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frith Banbury |
 | director | Frith Banbury |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Charles Elson |
+| Scenic Design | Charles Elson |
 | scenic designer | Charles Elson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | C Edwin Knill |
+| Press Representative | Ben Washer |
+| Producer | Alfred De Liagre, Jr., John C Wilson |
 | general manager | C Edwin Knill |
 | press representative | Ben Washer |
 | producer | John C Wilson |
@@ -238,6 +273,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Henry Beckman |
+| Stage Manager | William Chambers |
 | assistant stage manager | Henry Beckman |
 | stage manager | William Chambers |
 
@@ -249,6 +286,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Assistant | William Clow |
+| Writer | Terence Rattigan |
 | playwright | Terence Rattigan |
 | production assistant | William Clow |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

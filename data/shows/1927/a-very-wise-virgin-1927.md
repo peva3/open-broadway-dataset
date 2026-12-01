@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-06-02"
-  closing: null
+  closing: "1927-06-30"
 counts:
   previews: null
   performances: 20
@@ -22,7 +22,7 @@ venues:
     - name: "Bijou Theatre"
       city: "New York"
       start: "1927-06-02"
-      end: null
+      end: "1927-06-30"
       note: null
   pre_broadway:
     flagged: false
@@ -87,6 +87,9 @@ people:
     - role: "producer"
       name: "Sam Janney"
       person_id: "98117"
+    - role: "Producer"
+      name: "Sam Janney"
+      person_id: "98117"
   crew: []
   orchestra: []
   replacements: []
@@ -123,7 +126,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -153,12 +155,13 @@ sources:
 | --- | --- |
 | Opened | 1927-06-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-06-30 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Bijou Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -182,6 +185,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -198,6 +205,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Sam Janney |
 | producer | Sam Janney |
 
 ## Stage Crew
@@ -212,6 +220,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sam Janney |
 | playwright | Sam Janney |
 
 ## Box Office
@@ -232,7 +241,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

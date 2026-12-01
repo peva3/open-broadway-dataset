@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-05-15"
-  closing: null
+  closing: "1936-07-04"
 counts:
   previews: null
   performances: 50
@@ -22,7 +22,7 @@ venues:
     - name: "Manhattan Theatre"
       city: "New York"
       start: "1936-05-15"
-      end: null
+      end: "1936-07-04"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miss Donovan"
+      performer: "Edna A Crawford"
+      person_id: "27362"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,14 +129,39 @@ people:
       role: "director (staging)"
       name: "Halstead Welles"
       person_id: "42999"
+    - department: "direction"
+      role: "Staging"
+      name: "Lucius Moore Cook"
+      person_id: "69987"
+    - department: "direction"
+      role: "Staging"
+      name: "Agnes Morgan"
+      person_id: "1355"
+    - department: "direction"
+      role: "Staging"
+      name: "Halstead Welles"
+      person_id: "42999"
     - department: "design"
       role: "scenic designer"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+    - department: "design"
+      role: "Scenic Design"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
   producers:
     - role: "producer"
       name: "Edward Goodman"
       person_id: "27920"
+    - role: "Producer"
+      name: "Helen Arthur"
+      person_id: "44979"
+    - role: "Producer"
+      name: "Edward Goodman"
+      person_id: "27920"
+    - role: "Producer"
+      name: "Popular Price Theatre of the Federal Theatre Project of the WPA"
+      person_id: "pbp-popularpricetheatreofthefederaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -166,7 +198,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -196,12 +227,13 @@ sources:
 | --- | --- |
 | Opened | 1936-05-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-07-04 |
 | Performances | 50 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Manhattan Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -218,6 +250,7 @@ No pre-Broadway engagement recorded.
 | Laura Stevens | Marjorie Brown |
 | Lucille Brown | Olive Stanton |
 | Martin Peterson | Robert Bruce |
+| Miss Donovan | Edna A Crawford |
 | Miss Donovan | Edna Archer Crawford |
 | Policeman | Jon Lormer |
 | Stanley Prescott | Edward Forbes |
@@ -230,6 +263,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -238,18 +275,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Agnes Morgan, Halstead Welles, Lucius Moore Cook |
 | director (staging) | Halstead Welles |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Edward Goodman, Helen Arthur, Popular Price Theatre of the Federal Theatre Project of the WPA |
 | producer | Edward Goodman |
 
 ## Stage Crew
@@ -264,6 +304,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Milo Hastings, Orrie Lashin |
 | playwright | Orrie Lashin |
 
 ## Box Office
@@ -284,7 +325,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

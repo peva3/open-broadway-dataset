@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-10-09"
   opening: "2001-12-02"
   closing: "2002-02-10"
 counts:
-  previews: null
+  previews: 53
   performances: 67
   intermissions: 0
 runtime_minutes: null
@@ -45,6 +45,10 @@ people:
       role: "director"
       name: "Peter Askin"
       person_id: "89004"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Askin"
+      person_id: "89004"
     - department: "design"
       role: "associate lighting designer"
       name: "Ben Stanton"
@@ -53,8 +57,19 @@ people:
       role: "lighting designer"
       name: "Kevin Adams"
       person_id: "63579"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ben Stanton"
+      person_id: "9304"
   producers:
     - role: "producer"
+      name: "Tate Entertainment Group"
+      person_id: "103110"
+    - role: "Producer"
       name: "Tate Entertainment Group"
       person_id: "103110"
   crew:
@@ -64,6 +79,9 @@ people:
     - role: "production stage manager"
       name: "Todd Grove"
       person_id: "105228"
+    - role: "Production Stage Manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
   orchestra: []
   replacements: []
 box_office:
@@ -188,7 +206,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -217,7 +234,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2001-12-02 |
-| Previewed from | — |
+| Previewed from | 2001-10-09 |
+| Previews | 53 |
 | Closed | 2002-02-10 |
 | Performances | 67 |
 | Intermissions | 0 |
@@ -241,6 +259,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -249,12 +271,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Askin |
 | director | Peter Askin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Ben Stanton |
+| Lighting Design | Kevin Adams |
 | associate lighting designer | Ben Stanton |
 | lighting designer | Kevin Adams |
 
@@ -262,6 +287,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Associate General Manager | Paul Morer |
+| Company Manager | Jonathan Shulman |
+| General Manager | Entertainment Production Group |
+| General Press Representative | Bill Evans &amp; Associates |
+| Marketing | The Karpel Group |
+| Personal Publicity for Mr. Leguizamo | Ina Treciokas, Lisa Kussell |
+| Press Representative | Jim Randolph, Terry M. Lilly |
+| Producer | Tate Entertainment Group |
 | advertising | Jim Weiner |
 | associate general manager | Paul Morer Productions |
 | company manager | Jonathan Shulman |
@@ -274,6 +308,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Pat Sosnow |
 | production stage manager | Todd Grove |
 | stage manager | Pat Sosnow |
 
@@ -285,6 +320,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Material | Rob Tannenbaum |
+| Contributing Editor | Stephen Chbosky |
+| Costume Consultant | Santiago |
+| Music Consultant | Tony Touch |
+| Sound Consultant | T Richard Fitzgerald |
+| Writer | John Leguizamo |
 | additional material | Rob Tattenbaum |
 | costume consultant | Santiago |
 | music consultant | Tony Touch |
@@ -323,7 +364,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

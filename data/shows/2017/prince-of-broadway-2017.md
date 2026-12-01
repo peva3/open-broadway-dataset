@@ -13,8 +13,8 @@ dates:
   opening: "2017-08-24"
   closing: "2017-10-29"
 counts:
-  previews: null
-  performances: 0
+  previews: 23
+  performances: 76
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -93,7 +93,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Performer"
+      performer: "Bryonha Marie"
+      person_id: "pbp-bryonhamarie"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Rosena M Hill+Jackson"
+      person_id: "96317"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Quentin Oliver Lee"
+      person_id: "90591"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Eric Santagata"
+      person_id: "31242"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Emma Stratton"
+      person_id: "pbp-emmastratton"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -105,6 +136,50 @@ people:
       role: "arranger"
       name: "Jason Robert Brown"
       person_id: "53182"
+    - department: "music"
+      role: "Conductor"
+      name: "Fred Lassen"
+      person_id: "36510"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "James Sampliner"
+      person_id: "52125"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jason Robert Brown"
+      person_id: "53182"
+    - department: "music"
+      role: "Musical Director"
+      name: "Fred Lassen"
+      person_id: "36510"
+    - department: "music"
+      role: "Associate Orchestrator"
+      name: "Sam Davis"
+      person_id: "98068"
+    - department: "music"
+      role: "Associate Orchestrator"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Associate Orchestrator"
+      name: "Charlie Rosen"
+      person_id: "17233"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "James Sampliner"
+      person_id: "52125"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Michael B. Nelson"
+      person_id: "pbp-michaelbnelson"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Nolan Livesay"
+      person_id: "pbp-nolanlivesay"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Jason Livesay"
+      person_id: "pbp-jasonlivesay"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -117,6 +192,58 @@ people:
       role: "co-director, choreographer"
       name: "Susan Stroman"
       person_id: "102201"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Co-Direction and Choreography"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Casting Director"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Daniel Kutner"
+      person_id: "pbp-danielkutner"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "James Gray"
+      person_id: "51578"
+    - department: "direction"
+      role: "Director of Production, Manhattan Theatre Club"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - department: "direction"
+      role: "Director of Artistic Operations, Manhattan Theatre Club"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "Director of Marketing, Manhattan Theatre Club"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "Director of Casting, Manhattan Theatre Club"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "Associate Artistic Director, Manhattan Theatre Club"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - department: "direction"
+      role: "Director of Play Development, Manhattan Theatre Club"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "Director of Development, Manhattan Theatre Club"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "Artistic Director, Manhattan Theatre Club"
+      name: "Lynne Meadow"
+      person_id: "70508"
     - department: "design"
       role: "scenic and projection designer"
       name: "Beowulf Boritt"
@@ -133,6 +260,62 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic and Projection Design"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Associate Projections Designer/Assistant Set Designer"
+      name: "Christopher Ash"
+      person_id: "18004"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Thomas M Beall"
+      person_id: "104618"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joe Doran"
+      person_id: "pbp-joedoran"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Josh Millican"
+      person_id: "pbp-joshmillican"
+    - department: "design"
+      role: "Associate Hair & Wig Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Makeup Designer"
+      name: "Carole Barone"
+      person_id: "pbp-carolebarone"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -143,8 +326,99 @@ people:
     - role: "producer"
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
-  crew: []
-  orchestra: []
+    - role: "Line Producer, Manhattan Theatre Club"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Executive Producer, Manhattan Theatre Club"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "Originating Producer"
+      name: "Umeda Arts Theater"
+      person_id: "pbp-umedaartstheater"
+    - role: "Originating Producer"
+      name: "Tokyo Broadcasting System Intl., Inc."
+      person_id: "pbp-tokyobroadcastingsystemintlinc"
+    - role: "Originating Producer"
+      name: "Amuse Inc"
+      person_id: "4329"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Gregory T. Livoti"
+      person_id: "pbp-gregorytlivoti"
+    - role: "Stage Manager"
+      name: "David H Lurie"
+      person_id: "21810"
+    - role: "Stage Manager"
+      name: "Libby Unsworth"
+      person_id: "pbp-libbyunsworth"
+  orchestra:
+    - instrument: "Piano"
+      performer: "James Sampliner"
+      person_id: "52125"
+      chair: null
+    - instrument: "Trumpet 1"
+      performer: "Dylan Schwab"
+      person_id: "26006"
+      chair: null
+    - instrument: "Trumpet 2"
+      performer: "Shawn Edmonds"
+      person_id: "pbp-shawnedmonds"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Karl Lyden"
+      person_id: "pbp-karllyden"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Judy Yin-Chi Lee"
+      person_id: "pbp-judyyinchilee"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Jamie Eblen"
+      person_id: "pbp-jamieeblen"
+      chair: null
+    - instrument: "Bass"
+      performer: "Randy Landau"
+      person_id: "91378"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Hidayat Honari"
+      person_id: "pbp-hidayathonari"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Hiroko Taguchi"
+      person_id: "47090"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katherine Livolsi-Landau"
+      person_id: "pbp-katherinelivolsilandau"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Jason Mellow"
+      person_id: "pbp-jasonmellow"
+      chair: null
+    - instrument: "Cello"
+      performer: "Mairi Dorman Phaneuf"
+      person_id: "71707"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Taylor Williams"
+      person_id: "103146"
+      chair: null
+    - instrument: "Assistant Keyboard Programmer"
+      performer: "Jeremy King"
+      person_id: "pbp-jeremyking"
+      chair: null
+    - instrument: "Assistant Keyboard Programmer"
+      performer: "Enrico de Trizio"
+      person_id: "pbp-enricodetrizio"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -239,12 +513,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -283,8 +553,9 @@ The musical premiered in October 2015 in Japan and made its Broadway debut on Au
 | --- | --- |
 | Opened | 2017-08-24 |
 | Previewed from | 2017-08-03 |
+| Previews | 23 |
 | Closed | 2017-10-29 |
-| Performances | unknown |
+| Performances | 76 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -307,17 +578,33 @@ No pre-Broadway engagement recorded.
 | Performer | Kaley Ann Voorhees |
 | Performer | Karen Ziemba |
 | Performer | Michael Xavier |
+| Performer | Bryonha Marie |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Eric Santagata | Understudy/Swing |
+| Understudy | Quentin Oliver Lee | Understudy/Swing |
+| Understudy | Rosena M Hill+Jackson | Understudy/Swing |
+| Understudy | Emma Stratton | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | James Sampliner, Jason Livesay, Michael B. Nelson, Nolan Livesay |
+| Associate Conductor | James Sampliner |
+| Associate Orchestrator | Charlie Rosen, Larry Blank, Sam Davis |
+| Conductor | Fred Lassen |
+| Musical Director | Fred Lassen |
+| Orchestrations | Jason Robert Brown |
 | arranger | Jason Robert Brown |
 | musical director | Fred Lassen |
 
@@ -325,6 +612,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Manhattan Theatre Club | Lynne Meadow |
+| Associate Artistic Director, Manhattan Theatre Club | Stephen M Kaus |
+| Associate Choreographer | James Gray |
+| Associate Director | Daniel Kutner |
+| Casting Director | The TRC Company |
+| Co-Direction and Choreography | Susan Stroman |
+| Director | Harold Prince |
+| Director of Artistic Operations, Manhattan Theatre Club | Amy Gilkes Loe |
+| Director of Casting, Manhattan Theatre Club | Nancy Piccione |
+| Director of Development, Manhattan Theatre Club | Lynne Randall |
+| Director of Marketing, Manhattan Theatre Club | Debra Waxman Pilla |
+| Director of Play Development, Manhattan Theatre Club | Elizabeth Rothman |
+| Director of Production, Manhattan Theatre Club | Joshua Helman |
 | co-director, choreographer | Susan Stroman |
 | director | Harold Prince |
 | producer (artistic director, manhattan theatre club) | Lynne Meadow |
@@ -333,6 +633,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Makeup Designer | Carole Barone |
+| Assistant Sound Designer | Josh Millican |
+| Associate Costume Designer | Thomas M Beall |
+| Associate Hair & Wig Designer | Giovanna Calabretta |
+| Associate Lighting Designer | Joe Doran, Ryan O'Gara |
+| Associate Projections Designer/Assistant Set Designer | Christopher Ash |
+| Associate Scenic Designer | Alexis Distler |
+| Costume Design | William Ivey Long |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Howell Binkley |
+| Make-up Design | Angelina Avallone |
+| Scenic and Projection Design | Beowulf Boritt |
+| Sound Design | Jon Weston |
 | costume designer | William Ivey Long |
 | lighting designer | Howell Binkley |
 | scenic and projection designer | Beowulf Boritt |
@@ -342,6 +655,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Robert Carroll |
+| Executive Producer, Manhattan Theatre Club | Barry Grove |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| Line Producer, Manhattan Theatre Club | Nicki Hunter |
+| Originating Producer | Amuse Inc, Tokyo Broadcasting System Intl., Inc., Umeda Arts Theater |
+| Press Representative | Amy Kass, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Producer | Manhattan+Theatre+Club |
 | casting | Tara Rubin |
 | general manager | Florie Seery |
 | producer | Manhattan+Theatre+Club |
@@ -350,16 +672,50 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Gregory T. Livoti |
+| Stage Manager | David H Lurie, Libby Unsworth |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Keyboard Programmer | Enrico de Trizio, Jeremy King |
+| Associate Keyboard Programmer | Taylor Williams |
+| Bass | Randy Landau |
+| Cello | Mairi Dorman Phaneuf |
+| Concertmaster | Hiroko Taguchi |
+| Drums/Percussion | Jamie Eblen |
+| French Horn | Judy Yin-Chi Lee |
+| Guitar | Hidayat Honari |
+| Keyboard Programmer | Randy Cohen |
+| Piano | James Sampliner |
+| Trombone | Karl Lyden |
+| Trumpet 1 | Dylan Schwab |
+| Trumpet 2 | Shawn Edmonds |
+| Violin | Katherine Livolsi-Landau |
+| Violin/Viola | Jason Mellow |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Arrangements | Jason Robert Brown |
+| Book | David Thompson |
+| Creative Consultant | Jeffrey Seller |
+| Dance Captain | Eric Santagata |
+| Featuring material by | Adolph Green, Alfred Uhry, Andrew Lloyd+Webber, Arthur Laurents, Betty Comden, Charles Hart, Charles Strouse, Cy Coleman, David Newman, Douglass Wallop, Fred Ebb, George Abbott, George Furth, Hugh Wheeler, James Goldman, Jason Robert Brown, Jerome Kern, Jerry Bock, Jerry Ross, Joe Masteroff, John Kander, Joseph Stein, Lee Adams, Leonard Bernstein, Mike Batt, Oscar Hammerstein II, Richard Adler, Richard Bissell, Richard Stilgoe, Robert Benton, Robert Russell, Sheldon Harnick, Stephen Sondheim, Terrence McNally, Tim Rice |
+| Music Coordinator | Michael Aarons, Michael Keller |
+| Music Copyist | John Blane |
+| Music Supervision | Jason Robert Brown |
+| New Songs | Jason Robert Brown |
+| Produced by special arrangement with | Gorgeous Entertainment |
+| Producing Fund Partner | James L Nederlander, John Gore Organization, Kumiko Yoshii, The Shubert Organization |
+| Production Photographer | Matthew Murphy |
+| Reed 1 | Dustyn Richardson |
+| Reed 2 | Neil Johnson |
+| Reed 3 | Alex Hamlin |
 | bookwriter | David Thompson |
 | creative consultant | Jeffrey Seller |
 
@@ -394,15 +750,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

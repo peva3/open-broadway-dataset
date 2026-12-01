@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Telson"
+      performer: "Fothringham Lysons"
+      person_id: "pbp-fothringhamlysons"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,11 +136,29 @@ people:
       role: "director (staging)"
       name: "H C Potter"
       person_id: "42541"
+    - department: "direction"
+      role: "Staging"
+      name: "H C Potter"
+      person_id: "42541"
     - department: "design"
       role: "scenic designer"
       name: "Rollo Wayne"
       person_id: "95554"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rollo Wayne"
+      person_id: "95554"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mary Merrill"
+      person_id: "76110"
+  producers:
+    - role: "Producer"
+      name: "H C Potter"
+      person_id: "42541"
+    - role: "Producer"
+      name: "George Haight"
+      person_id: "38855"
   crew: []
   orchestra: []
   replacements: []
@@ -200,6 +225,7 @@ sources:
 | --- | --- |
 | Opened | 1933-09-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 143 |
 | Intermissions | 0 |
@@ -226,6 +252,7 @@ No pre-Broadway engagement recorded.
 | Mr. Chase | George R Taylor |
 | Rip Van Bret | Richard Kendrick |
 | Telson | A. C. Fothringham Lysons |
+| Telson | Fothringham Lysons |
 | Victoria Van Bret | Mary Morris |
 | William | George H Quinby |
 
@@ -235,6 +262,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -243,17 +274,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | H C Potter |
 | director (staging) | H C Potter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Mary Merrill, Rollo Wayne |
 | scenic designer | Rollo Wayne |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | George Haight, H C Potter |
 
 ## Stage Crew
 
@@ -267,6 +302,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elizabeth McFadden |
 | playwright | Elizabeth McFadden |
 
 ## Box Office

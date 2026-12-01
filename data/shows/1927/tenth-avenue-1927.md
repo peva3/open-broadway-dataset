@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-08-15"
-  closing: null
+  closing: "1927-10-01"
 counts:
   previews: null
   performances: 88
@@ -22,7 +22,7 @@ venues:
     - name: "Eltinge 42nd Street Theatre"
       city: "New York"
       start: "1927-08-15"
-      end: null
+      end: "1927-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ed Burton"
+      performer: "Purnell Pratt"
+      person_id: "90482"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,6 +108,9 @@ people:
     - role: "producer"
       name: "Inc. Lexington Productions"
       person_id: "67090"
+    - role: "Producer"
+      name: "Lexington Productions, Inc."
+      person_id: "pbp-lexingtonproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -137,7 +147,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -167,12 +176,13 @@ sources:
 | --- | --- |
 | Opened | 1927-08-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-10-01 |
 | Performances | 88 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Eltinge 42nd Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -187,6 +197,7 @@ No pre-Broadway engagement recorded.
 | Carl Fink | Gregory Ratoff |
 | Curly Neff | Frank McHugh |
 | Ed Burton | Purnell B Pratt |
+| Ed Burton | Purnell Pratt |
 | Elzy Everetts | William Boyd |
 | Guy Peters | Frank Morgan |
 | Lyla Mason | Edna Hibbard |
@@ -197,6 +208,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -214,6 +229,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lexington Productions, Inc. |
 | producer | Inc. Lexington Productions |
 
 ## Stage Crew
@@ -228,6 +244,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John McGowan, Lloyd Griscom |
 | playwright | Lloyd Griscom |
 
 ## Box Office
@@ -248,7 +265,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

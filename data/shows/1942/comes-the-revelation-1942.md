@@ -185,12 +185,26 @@ people:
       role: "director"
       name: "Herman Rosten"
       person_id: "46840"
+    - department: "direction"
+      role: "Director"
+      name: "Herman Rosten"
+      person_id: "46840"
     - department: "design"
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
+      name: "Richard Karlan"
+      person_id: "92864"
+    - role: "Producer"
+      name: "John Morris Chanin"
+      person_id: "58198"
+    - role: "Producer"
       name: "Richard Karlan"
       person_id: "92864"
   crew: []
@@ -258,6 +272,7 @@ sources:
 | --- | --- |
 | Opened | 1942-05-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-05-27 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -301,6 +316,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -309,18 +328,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herman Rosten |
 | director | Herman Rosten |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Ralph Alswang |
 | scenic designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | John Morris Chanin, Richard Karlan |
 | producer | Richard Karlan |
 
 ## Stage Crew
@@ -335,6 +357,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Louis Vittes |
 | playwright | Louis Vittes |
 
 ## Box Office

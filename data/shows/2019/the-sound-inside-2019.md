@@ -13,8 +13,8 @@ dates:
   opening: "2019-10-17"
   closing: "2020-01-12"
 counts:
-  previews: null
-  performances: 0
+  previews: 37
+  performances: 100
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -58,7 +58,26 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Christopher"
+      performer: "Will Hochman"
+      person_id: "pbp-willhochman"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bella"
+      performer: "Monette Magrath"
+      person_id: "81636"
+      covers: null
+      start: null
+      end: null
+    - character: "Christopher"
+      performer: "Joshua Chessin Yudin"
+      person_id: "60345"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -66,6 +85,18 @@ people:
       role: "director"
       name: "David Cromer"
       person_id: "21645"
+    - department: "direction"
+      role: "Director"
+      name: "David Cromer"
+      person_id: "21645"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Bryn Herdrich"
+      person_id: "pbp-brynherdrich"
+    - department: "direction"
+      role: "Artistic Director, Williamstown Theatre Festival"
+      name: "Mandy Greenfield"
+      person_id: "71853"
     - department: "design"
       role: "projection designer"
       name: "Aaron Rhyne"
@@ -86,8 +117,144 @@ people:
       role: "lighting designer"
       name: "Heather Gilbert"
       person_id: "44856"
-  producers: []
-  crew: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alexander Woodward"
+      person_id: "2724"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Hyman"
+      person_id: "21873"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Heather Gilbert"
+      person_id: "44856"
+    - department: "design"
+      role: "Projection Design"
+      name: "Aaron Rhyne"
+      person_id: "497"
+    - department: "design"
+      role: "Music and Sound Design"
+      name: "Daniel Kluger"
+      person_id: "20970"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Gabriel Firestone"
+      person_id: "pbp-gabrielfirestone"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Ashley Rose Horton"
+      person_id: "pbp-ashleyrosehorton"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Valerie Insardi"
+      person_id: "pbp-valerieinsardi"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Nick Graci"
+      person_id: "pbp-nickgraci"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Liebert"
+      person_id: "60312"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Beth Lake"
+      person_id: "pbp-bethlake"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Lee Kinney"
+      person_id: "pbp-leekinney"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Nevada Lozano"
+      person_id: "pbp-nevadalozano"
+  producers:
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Rebecca Gold"
+      person_id: "91869"
+    - role: "Producer"
+      name: "Evamere Entertainment"
+      person_id: "pbp-evamereentertainment"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Salman and Vienn Al-Rashid"
+      person_id: "pbp-salmanandviennalrashid"
+    - role: "Producer"
+      name: "Spencer B. Ross"
+      person_id: "pbp-spencerbross"
+    - role: "Producer"
+      name: "Filmnation Entertainment/Faliro House"
+      person_id: "pbp-filmnationentertainmentfalirohouse"
+    - role: "Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "Mark S. Golub &amp; David S. Golub"
+      person_id: "pbp-marksgolubampdavidsgolub"
+    - role: "Producer"
+      name: "Ken Greiner"
+      person_id: "pbp-kengreiner"
+    - role: "Producer"
+      name: "Gemini Theatrical Investors LLC"
+      person_id: "pbp-geminitheatricalinvestorsllc"
+    - role: "Producer"
+      name: "Scott H. Mauro"
+      person_id: "pbp-scotthmauro"
+    - role: "Producer"
+      name: "Jayne Baron Sherman"
+      person_id: "pbp-jaynebaronsherman"
+    - role: "Producer"
+      name: "Czekaj Productions"
+      person_id: "pbp-czekajproductions"
+    - role: "Producer"
+      name: "Wendy Morgan-Hunter"
+      person_id: "pbp-wendymorganhunter"
+    - role: "Producer"
+      name: "Kristin Foster"
+      person_id: "pbp-kristinfoster"
+    - role: "Producer"
+      name: "Jacob Soroken Porter"
+      person_id: "50904"
+    - role: "Producer"
+      name: "The Williamstown Theatre Festival"
+      person_id: "pbp-thewilliamstowntheatrefestival"
+    - role: "Associate Producer"
+      name: "Haley McIntosh"
+      person_id: "pbp-haleymcintosh"
+    - role: "Producer"
+      name: "Iris Smith"
+      person_id: "48637"
+    - role: "Producer"
+      name: "Brian Anthony Moreland"
+      person_id: "pbp-briananthonymoreland"
+    - role: "Producer"
+      name: "Sonia Mudbhatkal"
+      person_id: "pbp-soniamudbhatkal"
+  crew:
+    - role: "Production Manager"
+      name: "James E. Cleveland"
+      person_id: "pbp-jamesecleveland"
+    - role: "Assistant Production Manager"
+      name: "Michael Gurdo"
+      person_id: "pbp-michaelgurdo"
+    - role: "Production Stage Manager"
+      name: "Richard A. Hodge"
+      person_id: "pbp-richardahodge"
+    - role: "Stage Manager"
+      name: "Ashley-Rose Galligan"
+      person_id: "pbp-ashleyrosegalligan"
   orchestra: []
   replacements: []
 box_office:
@@ -298,12 +465,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -343,8 +507,9 @@ International stagings include a 2025 production at Circa Theatre in Wellington 
 | --- | --- |
 | Opened | 2019-10-17 |
 | Previewed from | 2019-09-14 |
+| Previews | 37 |
 | Closed | 2020-01-12 |
-| Performances | unknown |
+| Performances | 100 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Studio 54, New York |
@@ -362,12 +527,20 @@ No pre-Broadway engagement recorded.
 | Bella | Monette Magrath |
 | Christopher | William Hochman |
 | Christopher | Joshua Chessin Yudin |
+| Christopher | Will Hochman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bella | Monette Magrath | Understudy/Swing |
+| Christopher | Joshua Chessin Yudin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -377,12 +550,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Williamstown Theatre Festival | Mandy Greenfield |
+| Associate Director | Bryn Herdrich |
+| Director | David Cromer |
 | director | David Cromer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Designer | Nevada Lozano |
+| Associate Costume Designer | Ashley Rose Horton |
+| Associate Lighting Designer | Valerie Insardi |
+| Associate Projection Designer | Nick Graci |
+| Associate Scenic Designer | Gabriel Firestone |
+| Associate Sound Designer | Beth Lake, Josh Liebert, Lee Kinney |
+| Costume Design | David Hyman |
+| Lighting Design | Heather Gilbert |
+| Music and Sound Design | Daniel Kluger |
+| Projection Design | Aaron Rhyne |
+| Scenic Design | Alexander Woodward |
 | costume designer | David Hyman |
 | lighting designer | Heather Gilbert |
 | projection designer | Aaron Rhyne |
@@ -391,11 +578,26 @@ No music credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Ashlyn Smith |
+| Associate Producer | Haley McIntosh |
+| Casting | Karyn Casl, Telsey + Company, William Cantler |
+| Company Manager | Bobby Driggers |
+| General Manager | RCI Theatricals |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Jessica Johnson, Matt Polk, Molly Wyatt |
+| Producer | Brian Anthony Moreland, Caiola Productions, Czekaj Productions, Eric Falkenstein, Evamere Entertainment, Filmnation Entertainment/Faliro House, Gemini Theatrical Investors LLC, Iris Smith, Jacob Soroken Porter, Jane Bergère, Jayne Baron Sherman, Jeffrey Richards, Ken Greiner, Kristin Foster, Lincoln Center Theater, Mark S. Golub &amp; David S. Golub, Rebecca Gold, Salman and Vienn Al-Rashid, Scott H. Mauro, Sonia Mudbhatkal, Spencer B. Ross, The Williamstown Theatre Festival, Wendy Morgan-Hunter |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Production Manager | Michael Gurdo |
+| Production Manager | James E. Cleveland |
+| Production Stage Manager | Richard A. Hodge |
+| Stage Manager | Ashley-Rose Galligan |
 
 ## Orchestra
 
@@ -405,6 +607,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | Adam Rapp |
+| Production Photographer | Jeremy Daniel |
+| Production Supervision | SenovvA |
+| Technical Supervision | Hudson Theatrical Associates |
 | playwright | Adam Rapp |
 
 ## Box Office
@@ -449,14 +655,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

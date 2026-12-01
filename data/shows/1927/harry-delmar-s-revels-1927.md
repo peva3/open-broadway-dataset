@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-11-28"
-  closing: null
+  closing: "1928-03-01"
 counts:
   previews: null
   performances: 112
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1927-11-28"
-      end: null
+      end: "1928-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Helen Eby Rock"
+      person_id: "45157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Chester Hale"
+      person_id: "17544"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -170,6 +184,12 @@ people:
       person_id: "55683"
   producers:
     - role: "producer"
+      name: "Harry Delmar"
+      person_id: "43903"
+    - role: "Producer"
+      name: "Samuel Baerwitz"
+      person_id: "pbp-samuelbaerwitz"
+    - role: "Producer"
       name: "Harry Delmar"
       person_id: "43903"
   crew: []
@@ -207,7 +227,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -234,7 +253,7 @@ sources:
 
 # Harry Delmar's Revels
 
-*Original revue · opened 28 November 1927 at the Shubert Theatre (Broadway), New York*
+*Original revue · opened 28 November 1927 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -246,12 +265,13 @@ Harry Delmar's Revels was a Broadway revue that ran from Nov 28, 1927 - Mar 1928
 | --- | --- |
 | Opened | 1927-11-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-03-01 |
 | Performances | 112 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -265,12 +285,14 @@ No pre-Broadway engagement recorded.
 | Performer | William Gaston |
 | Performer | Winnie Lightner |
 | Performer | Carolyn Nolte |
+| Performer | Chester Hale |
 | Performer | Chester Hale Girls |
 | Performer | Dick Lancaster |
 | Performer | Dorothea James |
 | Performer | E Mercedes |
 | Performer | Frank Fay |
 | Performer | Glen Dale |
+| Performer | Helen Eby Rock |
 | Performer | Helyn Eby Rock |
 | Performer | Hugh Cameron |
 | Performer | Ivan Triesault |
@@ -285,6 +307,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -305,6 +331,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Harry Delmar, Samuel Baerwitz |
 | producer | Harry Delmar |
 
 ## Stage Crew
@@ -319,6 +346,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | William K Wells |
+| Lyrics | Ballard MacDonald, Billy Rose |
+| Music | Jesse Greer, Jimmy Monaco, Lester Lee |
 | bookwriter | William K Wells |
 
 ## Box Office
@@ -339,7 +369,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

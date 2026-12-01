@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1957-02-14"
       end: "1957-02-16"
@@ -129,12 +129,32 @@ people:
       role: "composer (incidental music)"
       name: "Francis Poulenc"
       person_id: "35064"
+    - department: "music"
+      role: "Conductor"
+      name: "Pierre Boulez"
+      person_id: "90155"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Francis Poulenc"
+      person_id: "35064"
     - department: "direction"
       role: "director"
       name: "Jean Louis Barrault"
       person_id: "53829"
+    - department: "direction"
+      role: "Director"
+      name: "Jean Louis Barrault"
+      person_id: "53829"
     - department: "design"
       role: "costume designer"
+      name: "Maurice Brianchon"
+      person_id: "77107"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Maurice Brianchon"
+      person_id: "77107"
+    - department: "design"
+      role: "Costume Design"
       name: "Maurice Brianchon"
       person_id: "77107"
   producers:
@@ -144,10 +164,19 @@ people:
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
   crew:
     - role: "production stage manager"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "Production Stage Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Stage Manager for Compagnie Renaud - Barrault"
+      name: "Jean Salerno"
+      person_id: "pbp-jeansalerno"
   orchestra: []
   replacements: []
 box_office:
@@ -207,7 +236,7 @@ sources:
 
 # Intermezzo
 
-*Original play · opened 14 February 1957 at the Winter Garden Theatre (Broadway), New York*
+*Original play · opened 14 February 1957 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -219,11 +248,12 @@ In music, an intermezzo (, Italian pronunciation: [interˈmɛddzo], plural form:
 | --- | --- |
 | Opened | 1957-02-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-02-16 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -254,28 +284,43 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Pierre Boulez |
+| Incidental Music | Francis Poulenc |
 | composer (incidental music) | Francis Poulenc |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Jean Louis Barrault |
 | director | Jean Louis Barrault |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Maurice Brianchon |
+| Scenic Design | Maurice Brianchon |
 | costume designer | Maurice Brianchon |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Associate Press Representative | Michael Sweeley |
+| Company Manager | James S Miller |
+| General Manager of Compagnie Renaud - Barrault | C. Leonard |
+| General Press Representative | Martin Feinstein |
+| Producer | S Hurok |
 | advertising | Lawrence Weiner |
 | associate press representative | Michael Sweeley |
 | company manager | James S Miller |
@@ -287,6 +332,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Marvin A Krauss |
+| Stage Manager for Compagnie Renaud - Barrault | Jean Salerno |
 | production stage manager | Marvin A Krauss |
 
 ## Orchestra
@@ -297,6 +344,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Cover drawing | Raoul Dufy |
+| Produced by Arrangement with | Government of the French Republic |
+| Scenic Consultant | Wolfgang Roth |
+| Tour Manager for Compagnie Renaud - Barrault | Marcel Karsenty |
+| Writer | Jean Giraudoux |
 | playwright | Jean Giraudoux |
 | scenic consultant | Wolfgang Roth |
 | theatre owner / operator | The Shubert Organization |

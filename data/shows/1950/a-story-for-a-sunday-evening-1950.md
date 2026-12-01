@@ -73,8 +73,16 @@ people:
       role: "composer (incidental music)"
       name: "Leighton Tiffault"
       person_id: "65828"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Leighton Tiffault"
+      person_id: "65828"
     - department: "direction"
       role: "director"
+      name: "Paul Crabtree"
+      person_id: "87529"
+    - department: "direction"
+      role: "Director"
       name: "Paul Crabtree"
       person_id: "87529"
     - department: "design"
@@ -89,8 +97,30 @@ people:
       role: "scenic designer"
       name: "Theodore Cooper"
       person_id: "104127"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Theodore Cooper"
+      person_id: "104127"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Theodore Cooper"
+      person_id: "104127"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Montgomery"
+      person_id: "87058"
+    - department: "design"
+      role: "Sound Design"
+      name: "Masque Sound Engineering Company"
+      person_id: "pbp-masquesoundengineeringcompany"
   producers:
     - role: "producer"
+      name: "Milo Thomas"
+      person_id: "80036"
+    - role: "Producer"
+      name: "Trio Productions"
+      person_id: "pbp-trioproductions"
+    - role: "Producer"
       name: "Milo Thomas"
       person_id: "80036"
   crew:
@@ -100,7 +130,20 @@ people:
     - role: "assistant stage manager"
       name: "Marvin A Krauss"
       person_id: "75455"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Buford Armitage"
+      person_id: "13456"
+    - role: "Assistant Stage Manager"
+      name: "Thomas J King"
+      person_id: "104557"
+    - role: "Assistant Stage Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+  orchestra:
+    - instrument: "Organist"
+      performer: "Ray O'Brien"
+      person_id: "pbp-rayobrien"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -137,7 +180,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -163,6 +205,7 @@ sources:
 | --- | --- |
 | Opened | 1950-11-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-11-25 |
 | Performances | 11 |
 | Intermissions | 0 |
@@ -190,22 +233,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Leighton Tiffault |
 | composer (incidental music) | Leighton Tiffault |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Crabtree |
 | director | Paul Crabtree |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Montgomery |
+| Lighting Design | Theodore Cooper |
+| Scenic Design | Theodore Cooper |
+| Sound Design | Masque Sound Engineering Company |
 | costume designer | Patricia Montgomery |
 | scenic designer | Theodore Cooper |
 | sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -214,6 +267,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Clarence Gray |
+| General Manager | Buford Armitage |
+| Press Representative | Saul Richman |
+| Producer | Milo Thomas, Trio Productions |
 | company manager | Clarence Gray |
 | press representative | Saul Richman |
 | producer | Milo Thomas |
@@ -222,17 +279,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Marvin A Krauss, Thomas J King |
+| Production Stage Manager | Buford Armitage |
 | assistant stage manager | Marvin A Krauss |
 | production stage manager | Buford Armitage |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Organist | Ray O'Brien |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Writer | Paul Crabtree |
 | playwright | Paul Crabtree |
 | theatre owner / operator | The Shubert Organization |
 
@@ -256,7 +318,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

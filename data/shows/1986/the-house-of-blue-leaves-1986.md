@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1986-04-29"
       end: "1987-03-15"
@@ -128,7 +128,85 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "El Dorado Bartender; M.P."
+      performer: "Ian Blackman"
+      person_id: "47899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christine Baranski"
+      person_id: "17891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "El Dorado Bartender; White Man"
+      performer: "Peter J Downing"
+      person_id: "89240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patricia Clarkson"
+      person_id: "86949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Mahoney"
+      person_id: "58050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Wallace"
+      person_id: "50725"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ronnie Shaughnessy"
+      performer: "Ian Blackman"
+      person_id: "47899"
+      covers: null
+      start: null
+      end: null
+    - character: "Head Nun"
+      performer: "Jane Cecil"
+      person_id: "52507"
+      covers: null
+      start: null
+      end: null
+    - character: "M.P."
+      performer: "Peter J Downing"
+      person_id: "89240"
+      covers: null
+      start: null
+      end: null
+    - character: "Artie Shaughnessy; Billy Einhorn; White Man"
+      performer: "Brian Evers"
+      person_id: "12849"
+      covers: null
+      start: null
+      end: null
+    - character: "Bananas Shaughnessy; Little Nun; Second Nun"
+      performer: "Kathleen McKiernan"
+      person_id: "62523"
+      covers: null
+      start: null
+      end: null
+    - character: "Bunny Flingus; Corrinna Stroller"
+      performer: "Melodie Somers"
+      person_id: "78127"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -140,6 +218,18 @@ people:
       role: "director"
       name: "Jerry Zaks"
       person_id: "55057"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Barbara Groves"
+      person_id: "8237"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Gregory Mosher"
+      person_id: "41996"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -164,10 +254,42 @@ people:
       role: "scenic designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Original Producer in NYC"
+      name: "Warren Lyons"
+      person_id: "109525"
+    - role: "Original Producer in NYC"
+      name: "Betty Ann Besch"
+      person_id: "pbp-bettyannbesch"
   crew:
     - role: "lct production manager"
       name: "Jeff Hamlin"
@@ -178,7 +300,23 @@ people:
     - role: "assistant stage manager"
       name: "Peter J Downing"
       person_id: "89240"
-  orchestra: []
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "Kate Stewart"
+      person_id: "62131"
+    - role: "Assistant Stage Manager"
+      name: "Peter J Downing"
+      person_id: "89240"
+    - role: "Production Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+  orchestra:
+    - instrument: "Piano Music Arrangements and Recordings"
+      performer: "Rusty Magee"
+      person_id: "pbp-rustymagee"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -463,12 +601,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -495,7 +630,7 @@ sources:
 
 # The House of Blue Leaves
 
-*Original play · opened 29 April 1986 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 29 April 1986 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -507,11 +642,12 @@ The House of Blue Leaves is a play by American playwright John Guare which premi
 | --- | --- |
 | Opened | 1986-04-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1987-03-15 |
 | Performances | 398 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -528,12 +664,18 @@ No pre-Broadway engagement recorded.
 | Bunny Flingus | Stockard Channing |
 | Corrinna Stroller | Julie Hagerty |
 | Corrinna Stroller | Melodie Somers |
+| El Dorado Bartender; M.P. | Ian Blackman |
+| El Dorado Bartender; White Man | Peter J Downing |
 | Head Nun | Patricia Falkenhain |
 | Little Nun | Ann Talman |
 | M.P. | Ian Blackman |
 | Ronnie Shaughnessy | Ben Stiller |
 | Second Nun | Jane Cecil |
 | Second Nun | Kathleen McKiernan |
+| Unnamed role | Christine Baranski |
+| Unnamed role | Jack Wallace |
+| Unnamed role | John Mahoney |
+| Unnamed role | Patricia Clarkson |
 | White Man | Brian Evers |
 | White Man | Peter J Downing |
 
@@ -541,7 +683,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Artie Shaughnessy; Billy Einhorn; White Man | Brian Evers | Understudy/Swing |
+| Bananas Shaughnessy; Little Nun; Second Nun | Kathleen McKiernan | Understudy/Swing |
+| Bunny Flingus; Corrinna Stroller | Melodie Somers | Understudy/Swing |
+| Head Nun | Jane Cecil | Understudy/Swing |
+| M.P. | Peter J Downing | Understudy/Swing |
+| Ronnie Shaughnessy | Ian Blackman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -551,6 +704,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jerry Zaks |
+| LCT Artistic Director | Gregory Mosher |
+| LCT Director of Development | Barbara Groves |
 | director | Jerry Zaks |
 | lct director of development | Barbara M Groves |
 
@@ -558,6 +714,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Hair Design | J Roy Helland |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Tony Walton |
+| Sound Design | Aural Fixation |
 | costume designer | Ann Roth |
 | hair designer | J Roy Helland |
 | lighting designer | Paul Gallo |
@@ -569,6 +730,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Casting | Billy Hopkins |
+| Company Manager | Lynn Landis |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
+| Marketing | Ziff Marketing |
+| Original Producer in NYC | Betty Ann Besch, Warren Lyons |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | casting | Billy Hopkins |
 | company manager | Lynn Landis |
@@ -581,18 +751,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Peter J Downing |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Kate Stewart, Steven Beckler |
 | assistant stage manager | Peter J Downing |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Kate Stewart |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano Music Arrangements and Recordings | Rusty Magee |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Featured Songs | John Guare |
+| Featured Songs with Lyrics | John Guare |
+| Original Presenter in NYC | Truck and Warehouse Theater |
+| Writer | John Guare |
 | playwright | John Guare |
 
 ## Box Office
@@ -640,13 +819,9 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

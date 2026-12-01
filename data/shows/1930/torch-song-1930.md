@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-08-27"
-  closing: null
+  closing: "1930-11-01"
 counts:
   previews: null
   performances: 87
@@ -22,7 +22,7 @@ venues:
     - name: "Plymouth Theatre"
       city: "New York"
       start: "1930-08-27"
-      end: null
+      end: "1930-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -136,89 +136,31 @@ people:
       role: "director (staging)"
       name: "Arthur Hopkins"
       person_id: "7072"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Hopkins"
+      person_id: "7072"
+  producers:
+    - role: "Producer"
+      name: "Arthur Hopkins"
+      person_id: "7072"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2018-10-14"
-  last_week: "2019-01-06"
-  weeks: 13
-  total_gross: 3140494
-  total_attendance: 47853
-  total_performances: 77
-  average_ticket: 65.63
-  average_capacity_pct: 79.5
-  best_week: "2018-11-11"
-  best_week_gross: 290584
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2018-10-14"
-      gross: 238956
-      attendance: 3498
-      capacity_pct: 86.01
-      performances: 0
-    - week: "2018-10-21"
-      gross: 258729
-      attendance: 3849
-      capacity_pct: 82.24
-      performances: 0
-    - week: "2018-10-28"
-      gross: 214462
-      attendance: 4058
-      capacity_pct: 86.71
-      performances: 0
-    - week: "2018-11-04"
-      gross: 213342
-      attendance: 4387
-      capacity_pct: 93.74
-      performances: 5
-    - week: "2018-11-11"
-      gross: 290584
-      attendance: 4082
-      capacity_pct: 87.22
-      performances: 8
-    - week: "2018-11-18"
-      gross: 259249
-      attendance: 3914
-      capacity_pct: 83.63
-      performances: 8
-    - week: "2018-11-25"
-      gross: 235679
-      attendance: 4321
-      capacity_pct: 92.33
-      performances: 8
-    - week: "2018-12-02"
-      gross: 220458
-      attendance: 3041
-      capacity_pct: 64.98
-      performances: 8
-    - week: "2018-12-09"
-      gross: 230878
-      attendance: 3232
-      capacity_pct: 69.06
-      performances: 8
-    - week: "2018-12-16"
-      gross: 239418
-      attendance: 3170
-      capacity_pct: 67.74
-      performances: 8
-    - week: "2018-12-23"
-      gross: 217970
-      attendance: 2992
-      capacity_pct: 63.93
-      performances: 8
-    - week: "2018-12-30"
-      gross: 244596
-      attendance: 3309
-      capacity_pct: 70.71
-      performances: 8
-    - week: "2019-01-06"
-      gross: 276173
-      attendance: 4000
-      capacity_pct: 85.47
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: null
   url: null
@@ -235,13 +177,14 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -254,9 +197,6 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Torch Song
@@ -269,12 +209,13 @@ sources:
 | --- | --- |
 | Opened | 1930-08-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-11-01 |
 | Performances | 87 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Plymouth Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -305,6 +246,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -313,6 +258,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Hopkins |
 | director (staging) | Arthur Hopkins |
 
 ## Design
@@ -321,7 +267,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Arthur Hopkins |
 
 ## Stage Crew
 
@@ -335,24 +283,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Kenyon Nicholson |
 | playwright | Kenyon Nicholson |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 13 |
-| First report | 2018-10-14 |
-| Last report | 2019-01-06 |
-| Total gross | $3,140,494 |
-| Paid attendance | 47,853 |
-| Reported performances | 77 |
-| Average ticket | $65.63 |
-| Average capacity | 79.5% |
-| Best week | 2018-11-11 · $290,584 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -368,19 +304,18 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

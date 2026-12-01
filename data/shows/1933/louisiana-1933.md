@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-02-27"
-  closing: null
+  closing: "1933-03-01"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "48th Street Theatre"
       city: "New York"
       start: "1933-02-27"
-      end: null
+      end: "1933-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -324,6 +324,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Brother Zumee; Voodoo Dancer"
+      performer: "James Davis"
+      person_id: "51398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Flat Rock Baptist Church; Voodoo Dancer"
+      performer: "Marie Remsen"
+      person_id: "73671"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -332,10 +346,20 @@ people:
       role: "director (staging)"
       name: "Samuel J Park"
       person_id: "98356"
+    - department: "direction"
+      role: "Staging"
+      name: "Samuel John Park"
+      person_id: "98360"
   producers:
     - role: "producer"
       name: "George L Miller"
       person_id: "38988"
+    - role: "Producer"
+      name: "George L Miller"
+      person_id: "38988"
+    - role: "Producer"
+      name: "The Negro Theatre Guild"
+      person_id: "pbp-thenegrotheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -372,7 +396,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -402,12 +425,13 @@ sources:
 | --- | --- |
 | Opened | 1933-02-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-03-01 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 48th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -423,6 +447,7 @@ No pre-Broadway engagement recorded.
 | Brother Dunson | AB Comatheire |
 | Brother Zero | Fred Bonny |
 | Brother Zumee | James Davis |
+| Brother Zumee; Voodoo Dancer | James Davis |
 | Deacon August | Paul Johnson |
 | Ebenezer | Lionel Monagas |
 | Marcon | Pedro Lopez |
@@ -443,6 +468,7 @@ No pre-Broadway engagement recorded.
 | Member of the Flat Rock Baptist Church | Marie Remsen |
 | Member of the Flat Rock Baptist Church | Marion Hughes |
 | Member of the Flat Rock Baptist Church | Pauline Freeman |
+| Member of the Flat Rock Baptist Church; Voodoo Dancer | Marie Remsen |
 | Myrtle Simpson | Edna Barr |
 | Sister Gaghan | Ruth Morrison |
 | Sister Knight | Alberta Perkins |
@@ -466,6 +492,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -474,6 +504,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Samuel John Park |
 | director (staging) | Samuel J Park |
 
 ## Design
@@ -484,6 +515,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George L Miller, The Negro Theatre Guild |
 | producer | George L Miller |
 
 ## Stage Crew
@@ -498,6 +530,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | J Augustus Smith |
 | playwright | J Augustus Smith |
 
 ## Box Office
@@ -518,7 +551,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

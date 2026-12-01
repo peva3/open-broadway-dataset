@@ -37,6 +37,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Nanci Griffith"
+      person_id: "83401"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -45,6 +52,15 @@ people:
     - role: "producer"
       name: "\"i\" John Scher"
       person_id: "58511"
+    - role: "Producer"
+      name: "John Scher"
+      person_id: "pbp-johnscher"
+    - role: "Producer"
+      name: "Jim Koplik"
+      person_id: "pbp-jimkoplik"
+    - role: "Producer"
+      name: "Metropolitan Entertainment Group"
+      person_id: "pbp-metropolitanentertainmentgroup"
   crew: []
   orchestra:
     - instrument: "bass, cello, vocals"
@@ -72,6 +88,38 @@ people:
       person_id: "83401"
       chair: null
     - instrument: "percussion"
+      performer: "Pat McInerney"
+      person_id: "86833"
+      chair: null
+    - instrument: "Bass"
+      performer: "Ron de la Vega"
+      person_id: "pbp-rondelavega"
+      chair: null
+    - instrument: "Cello"
+      performer: "Ron de la Vega"
+      person_id: "pbp-rondelavega"
+      chair: null
+    - instrument: "Drums"
+      performer: "Fran Breen"
+      person_id: "34485"
+      chair: null
+    - instrument: "Electric Guitar"
+      performer: "Doug Lancio"
+      person_id: "25593"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Lee Satterfield"
+      person_id: "65723"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Nanci Griffith"
+      person_id: "83401"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "James Hooker"
+      person_id: "51660"
+      chair: null
+    - instrument: "Percussion"
       performer: "Pat McInerney"
       person_id: "86833"
       chair: null
@@ -137,6 +185,7 @@ sources:
 | --- | --- |
 | Opened | 1994-11-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1994-11-05 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -152,6 +201,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Performer | Nanci Griffith |
 | Performer - Vocals, Guitar | Nanci Griffith |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -159,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -176,6 +230,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Elizabeth I McCann, Roy Gabay |
+| Producer | Jim Koplik, John Scher, Metropolitan Entertainment Group |
 | general manager | Elizabeth I McCann |
 | producer | "i" John Scher |
 
@@ -187,6 +243,13 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Ron de la Vega |
+| Cello | Ron de la Vega |
+| Drums | Fran Breen |
+| Electric Guitar | Doug Lancio |
+| Guitar | Lee Satterfield, Nanci Griffith |
+| Keyboard | James Hooker |
+| Percussion | Pat McInerney |
 | bass, cello, vocals | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | drums | Fran Breen |
 | electric guitar | Doug Lancio |
@@ -199,6 +262,8 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Mando | Lee Satterfield |
+| Vocals | James Hooker, Lee Satterfield, Nanci Griffith, Ron de la Vega |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

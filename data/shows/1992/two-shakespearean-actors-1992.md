@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-12-17"
   opening: "1992-01-16"
   closing: "1992-02-09"
 counts:
-  previews: null
+  previews: 33
   performances: 29
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1992-01-16"
       end: "1992-02-09"
@@ -219,12 +219,133 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "William Charles Macready"
+      performer: "Brian Bedford"
+      person_id: "12802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Bradshaw"
+      performer: "Michael Butler"
+      person_id: "78509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scott"
+      performer: "Jeffrey Alan Chandler"
+      person_id: "54267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Jones; Ensemble"
+      performer: "David Andrew Macdonald"
+      person_id: "21496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Pope"
+      performer: "Le Clanché du Rand"
+      person_id: "pbp-leclanchedurand"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "James Bridges"
+      performer: "Ben Bodé"
+      person_id: "9144"
+      covers: null
+      start: null
+      end: null
+    - character: "John Ryder"
+      performer: "Alan Brasington"
+      person_id: "1770"
+      covers: null
+      start: null
+      end: null
+    - character: "Edwin Forrest"
+      performer: "Michael Butler"
+      person_id: "78509"
+      covers: null
+      start: null
+      end: null
+    - character: "Williams Charles Macready"
+      performer: "Jeffrey Alan Chandler"
+      person_id: "54267"
+      covers: null
+      start: null
+      end: null
+    - character: "Frederick Wemyss; Washington Irving"
+      performer: "Richard Clarke"
+      person_id: "92600"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Jane Bass"
+      performer: "Hope Davis"
+      person_id: "47233"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Blakely; Tilton"
+      performer: "Mitchell Edmonds"
+      person_id: "81189"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter Arnold; Thomas Fisher"
+      performer: "David Andrew Macdonald"
+      person_id: "21496"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Anne Holland; Miss Helen Burton; Miss Wemyss"
+      performer: "Katie MacNichol"
+      person_id: "62768"
+      covers: null
+      start: null
+      end: null
+    - character: "Scott"
+      performer: "James Murtaugh"
+      person_id: "51954"
+      covers: null
+      start: null
+      end: null
+    - character: "Agnes Robertson; Catherine Forrest; Mrs. Pope"
+      performer: "Susan Pellegrino"
+      person_id: "102158"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Clark; George Bradshaw; John Sefton; Mr. Chippindale; Robert Jones"
+      performer: "Thomas Schall"
+      person_id: "104739"
+      covers: null
+      start: null
+      end: null
+    - character: "Dion Boucicault"
+      performer: "Graham Winton"
+      person_id: "41791"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "orchestrator"
+      name: "Bob James"
+      person_id: "12039"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Bob James"
+      person_id: "12039"
+    - department: "music"
+      role: "Incidental Music"
       name: "Bob James"
       person_id: "12039"
     - department: "direction"
@@ -243,6 +364,26 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Gregory Mosher"
+      person_id: "41996"
+    - department: "direction"
+      role: "Royal Shakespeare Company Artistic Director"
+      name: "Terry Hands"
+      person_id: "103543"
     - department: "design"
       role: "scenic designer"
       name: "David Jenkins"
@@ -263,10 +404,39 @@ people:
       role: "lighting designer"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jeff Ladman"
+      person_id: "54192"
+    - department: "design"
+      role: "Projection Design"
+      name: "Gregory Meeh"
+      person_id: "41991"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "First Producer"
+      name: "The Royal Shakespeare Company"
+      person_id: "pbp-theroyalshakespearecompany"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
@@ -277,6 +447,18 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
+      name: "Deborah Clelland"
+      person_id: "22671"
+    - role: "Assistant Stage Manager"
+      name: "Eric Eligator"
+      person_id: "pbp-ericeligator"
   orchestra: []
   replacements: []
 box_office:
@@ -423,11 +605,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -450,19 +629,20 @@ sources:
 
 # Two Shakespearean Actors
 
-*Original play · opened 16 January 1992 at the Cort Theatre (Broadway), New York*
+*Original play · opened 16 January 1992 at the Cort Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1992-01-16 |
-| Previewed from | — |
+| Previewed from | 1991-12-17 |
+| Previews | 33 |
 | Closed | 1992-02-09 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -482,6 +662,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Thomas Schall |
 | Ensemble | Katie MacNichol |
 | Frederick Wemyss | Bill Moor |
+| George Bradshaw | Michael Butler |
 | George Bradshaw | "ii" Michael Butler |
 | James Bridges | Tim MacDonald |
 | John Ryder | Željko Ivanek |
@@ -493,30 +674,59 @@ No pre-Broadway engagement recorded.
 | Mr. Blakely | Richard Clarke |
 | Mr. Chippindale | Mitchell Edmonds |
 | Mrs. Pope | Le+ClanchÃ© du+Rand |
+| Mrs. Pope | Le Clanché du Rand |
 | Peter Arnold | Ben Bodé |
 | Robert Jones | David Andrew Macdonald |
+| Robert Jones; Ensemble | David Andrew Macdonald |
+| Scott | Jeffrey Alan Chandler |
 | Scott | Jeffrey Allan Chandler |
 | Thomas Fisher | Graham Winton |
 | Tilton | Tom Lacy |
 | Washington Irving | Tom Aldredge |
+| William Charles Macready | Brian Bedford |
 | Williams Charles Macready | Brian Bedford |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes Robertson; Catherine Forrest; Mrs. Pope | Susan Pellegrino | Understudy/Swing |
+| Charles Clark; George Bradshaw; John Sefton; Mr. Chippindale; Robert Jones | Thomas Schall | Understudy/Swing |
+| Dion Boucicault | Graham Winton | Understudy/Swing |
+| Edwin Forrest | Michael Butler | Understudy/Swing |
+| Frederick Wemyss; Washington Irving | Richard Clarke | Understudy/Swing |
+| James Bridges | Ben Bodé | Understudy/Swing |
+| John Ryder | Alan Brasington | Understudy/Swing |
+| Miss Anne Holland; Miss Helen Burton; Miss Wemyss | Katie MacNichol | Understudy/Swing |
+| Miss Jane Bass | Hope Davis | Understudy/Swing |
+| Mr. Blakely; Tilton | Mitchell Edmonds | Understudy/Swing |
+| Peter Arnold; Thomas Fisher | David Andrew Macdonald | Understudy/Swing |
+| Scott | James Murtaugh | Understudy/Swing |
+| Williams Charles Macready | Jeffrey Alan Chandler | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Bob James |
+| Music Orchestrations | Bob James |
 | orchestrator | Bob James |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Jack O'Brien |
+| LCT Artistic Director | Gregory Mosher |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
+| Royal Shakespeare Company Artistic Director | Terry Hands |
 | director | Jack O'Brien |
 | fight director | Steve Rankin |
 | lct director of development | Hattie K Jutagir |
@@ -526,6 +736,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Jules Fisher |
+| Projection Design | Gregory Meeh |
+| Scenic Design | David Jenkins |
+| Sound Design | Jeff Ladman |
 | costume designer | Jane Greenwood |
 | lighting designer | Jules Fisher |
 | scenic designer | David Jenkins |
@@ -536,6 +751,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Casting | Billy Hopkins, Risa Bramon |
+| Company Manager | Bruce Klinger |
+| First Producer | The Royal Shakespeare Company |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | casting | Billy Hopkins |
 | company manager | Bruce Klinger |
@@ -547,6 +770,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Eric Eligator |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Deborah Clelland |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Alan Hall |
 | stage manager | Deborah Clelland |
@@ -559,6 +786,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Tim Monich |
+| Fight Direction | Steve Rankin |
+| LCT Dramaturg | Anne Cattaneo |
+| Special Effects | Gregory Meeh |
+| Writer | Richard Nelson |
 | dialect coach | Tim Monich |
 | lct dramaturg | Anne Cattaneo |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -604,14 +836,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

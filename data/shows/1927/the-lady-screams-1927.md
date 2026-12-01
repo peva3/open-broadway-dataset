@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-05-02"
-  closing: null
+  closing: "1927-05-07"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Selwyn Theatre"
       city: "New York"
       start: "1927-05-02"
-      end: null
+      end: "1927-05-07"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Richard Gordon"
+      performer: "W D Hepenstall"
+      person_id: "108374"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,8 +129,15 @@ people:
       role: "director"
       name: "Edward Broadley"
       person_id: "27725"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Broadley"
+      person_id: "27725"
   producers:
     - role: "producer"
+      name: "Charles J Mulligan"
+      person_id: "16521"
+    - role: "Producer"
       name: "Charles J Mulligan"
       person_id: "16521"
   crew: []
@@ -162,7 +176,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,12 +205,13 @@ sources:
 | --- | --- |
 | Opened | 1927-05-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-05-07 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Selwyn Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -215,6 +229,7 @@ No pre-Broadway engagement recorded.
 | Michael | Ralph Cullinan |
 | Mrs. West | Eleanor Daniels |
 | Officer Holmes | Allan Tower |
+| Richard Gordon | W D Hepenstall |
 | Richard Gordon | W D Heppenstal |
 | Robert Irwin | Grant Mills |
 | Ruth Harrison | Dana Desboro |
@@ -226,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Broadley |
 | director | Edward Broadley |
 
 ## Design
@@ -244,6 +264,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles J Mulligan |
 | producer | Charles J Mulligan |
 
 ## Stage Crew
@@ -258,6 +279,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Everett Chantler |
 | playwright | Everett Chantler |
 
 ## Box Office
@@ -278,7 +300,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -400,6 +400,7 @@ Shakespeare's use of poetic dramatic structure (including effects such as switch
 | --- | --- |
 | Opened | 1951-03-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-04-21 |
 | Performances | 49 |
 | Intermissions | 0 |
@@ -458,6 +459,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

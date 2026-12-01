@@ -143,8 +143,16 @@ people:
       role: "director"
       name: "MP Wamboldt"
       person_id: "70881"
+    - department: "direction"
+      role: "Director"
+      name: "MP Wamboldt"
+      person_id: "70881"
     - department: "design"
       role: "scenic designer"
+      name: "Sylvia Hamburger"
+      person_id: "102657"
+    - department: "design"
+      role: "Scenic Design"
       name: "Sylvia Hamburger"
       person_id: "102657"
   producers:
@@ -152,6 +160,9 @@ people:
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Producer"
       name: "Walter Hartwig"
       person_id: "109098"
   crew: []
@@ -219,6 +230,7 @@ sources:
 | --- | --- |
 | Opened | 1930-05-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-05-15 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -256,6 +268,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -264,18 +280,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | MP Wamboldt |
 | director | MP Wamboldt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Sylvia Hamburger |
 | scenic designer | Sylvia Hamburger |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Walter Hartwig |
 | producer | Walter Hartwig |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -291,6 +310,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | The Manhattan Little Theatre Club, Inc. |
+| Writer | Mary Aldis |
 | playwright | Mary Aldis |
 
 ## Box Office

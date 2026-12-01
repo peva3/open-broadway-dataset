@@ -13,13 +13,13 @@ dates:
   opening: "2010-04-26"
   closing: "2010-07-11"
 counts:
-  previews: null
+  previews: 13
   performances: 88
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2010-04-26"
       end: "2010-07-11"
@@ -114,7 +114,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Cory"
+      performer: "Chris Chalk"
+      person_id: "17684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Raynell [Alternate]"
+      performer: "Eden Duncan Smith"
+      person_id: "26858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Raynell [Alternate]"
+      performer: "SaCha Stewart Coleman"
+      person_id: "97730"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Troy Maxson"
+      performer: "Keith Randolph Smith"
+      person_id: "63014"
+      covers: null
+      start: null
+      end: null
+    - character: "Rose"
+      performer: "Roslyn Ruff"
+      person_id: "96371"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabriel; Jim Bono"
+      performer: "Michael Genet"
+      person_id: "78690"
+      covers: null
+      start: null
+      end: null
+    - character: "Cory; Lyons"
+      performer: "Jason Dirden"
+      person_id: "53116"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -134,6 +179,18 @@ people:
       role: "associate director"
       name: "Todd Kreidler"
       person_id: "105237"
+    - department: "direction"
+      role: "Director"
+      name: "Kenny Leon"
+      person_id: "63500"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Todd Kreidler"
+      person_id: "105237"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -174,11 +231,64 @@ people:
       role: "assistant scenic designer"
       name: "Yoki Lai"
       person_id: "112282"
+    - department: "design"
+      role: "Costume Design"
+      name: "Constanza Romero"
+      person_id: "19637"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jenny Sawyers"
+      person_id: "54673"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Katie Irish"
+      person_id: "62761"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Nick Borisjuk"
+      person_id: "84646"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Yoki Lai"
+      person_id: "112282"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Aaron Parsekian"
+      person_id: "494"
   producers:
     - role: "associate producer"
       name: "Constanza Romero"
       person_id: "19637"
     - role: "producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Associate Producer"
+      name: "Constanza Romero"
+      person_id: "19637"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
       name: "Scott Rudin"
       person_id: "99051"
   crew:
@@ -191,6 +301,12 @@ people:
     - role: "production stage manager"
       name: "Narda E Alcorn"
       person_id: "83700"
+    - role: "Production Stage Manager"
+      name: "Narda Alcorn"
+      person_id: "83699"
+    - role: "Stage Manager"
+      name: "Michael P Zaleski"
+      person_id: "79040"
   orchestra: []
   replacements: []
 box_office:
@@ -436,10 +552,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -466,7 +580,7 @@ sources:
 
 # Fences
 
-*Revival play · opened 26 April 2010 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 26 April 2010 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -478,11 +592,12 @@ Fences is a 1985 play by the American playwright August Wilson. Set in the 1950s
 | --- | --- |
 | Opened | 2010-04-26 |
 | Previewed from | 2010-04-14 |
+| Previews | 13 |
 | Closed | 2010-07-11 |
 | Performances | 88 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -494,6 +609,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Corey | Chris Chalk |
+| Cory | Chris Chalk |
 | Gabriel | Michael Genet |
 | Gabriel | Mykelti Williamson |
 | Jim Bono | Stephen McKinley+Henderson |
@@ -501,6 +617,8 @@ No pre-Broadway engagement recorded.
 | Lyons | Russell Hornsby |
 | Raynell | Eden Duncan Smith |
 | Raynell | SaCha Stewart Coleman |
+| Raynell [Alternate] | Eden Duncan Smith |
+| Raynell [Alternate] | SaCha Stewart Coleman |
 | Rose | Viola Davis |
 | Rose | Roslyn Ruff |
 | Troy Maxson | Denzel Washington |
@@ -510,7 +628,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cory; Lyons | Jason Dirden | Understudy/Swing |
+| Gabriel; Jim Bono | Michael Genet | Understudy/Swing |
+| Rose | Roslyn Ruff | Understudy/Swing |
+| Troy Maxson | Keith Randolph Smith | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -522,6 +649,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Todd Kreidler |
+| Director | Kenny Leon |
+| Fight Director | Rick Sordelet |
 | associate director | Todd Kreidler |
 | director | Kenny Leon |
 | fight director | Rick Sordelet |
@@ -530,6 +660,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Aaron Parsekian |
+| Assistant Scenic Designer | Antje Ellermann, Yoki Lai |
+| Associate Costume Designer | Katie Irish |
+| Associate Lighting Designer | Jen Schriever |
+| Associate Scenic Designer | Jenny Sawyers |
+| Associate Sound Designer | Nick Borisjuk |
+| Costume Design | Constanza Romero |
+| Lighting Design | Brian MacDevitt |
+| Sound Design | ACME Sound Partners |
+| Wig Design | Charles G LaPointe |
 | assistant lighting designer | Aaron Parsekian |
 | assistant scenic designer | Yoki Lai |
 | associate costume designer | Katie Irish |
@@ -545,6 +685,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Constanza Romero |
+| Casting | Melcap Casting |
+| Company Manager | Chris Morey |
+| Marketing | Walk Tall Girl Productions |
+| Press Representative | Aperture Public Relations, Chris Boneau, Heath Schwartz, Kelly Guiod |
+| Producer | Carole Shorenstein Hays, Scott Rudin |
 | advertising | Inc. Spotco |
 | associate producer | Constanza Romero |
 | casting | Melcap Casting |
@@ -558,6 +705,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Narda Alcorn |
+| Stage Manager | Michael P Zaleski |
 | production manager | Aurora Productions |
 | production stage manager | Narda E Alcorn |
 | stage manager | Michael P Zaleski |
@@ -570,6 +719,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Captain | Chris Chalk |
+| General Management | David Turner, Stuart Thompson Productions |
+| Original Music | Branford Marsalis |
+| Photographer | Joan Marcus |
+| Playwright | August Wilson |
+| Production Management | Aurora Productions |
+| Set Design | Santo Loquasto |
 | fight captain | Chris Chalk |
 | playwright | August Wilson |
 | production photographer | Joan Marcus |
@@ -626,12 +782,9 @@ Seven years later, Troy has died. Cory comes home for a visit from the military 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

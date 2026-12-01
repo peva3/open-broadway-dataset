@@ -107,6 +107,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "David Sheiner"
+      person_id: "22275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Poston"
+      person_id: "105568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Tolan"
+      person_id: "79233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Kaye"
+      performer: "Harry Clark"
+      person_id: "pbp-harryclark"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -119,6 +147,10 @@ people:
       role: "assistant to the director"
       name: "Lillian Drazek"
       person_id: "67349"
+    - department: "direction"
+      role: "Director"
+      name: "George Axelrod"
+      person_id: "38314"
     - department: "design"
       role: "scenic designer"
       name: "Oliver Smith"
@@ -127,11 +159,25 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "Jule Styne"
       person_id: "60836"
     - role: "associate producer"
+      name: "Sylvia Herscher"
+      person_id: "102660"
+    - role: "Producer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - role: "Associate Producer"
       name: "Sylvia Herscher"
       person_id: "102660"
   crew:
@@ -144,8 +190,24 @@ people:
     - role: "stage manager"
       name: "Michael Wettach"
       person_id: "79287"
+    - role: "Production Stage Manager"
+      name: "David Kanter"
+      person_id: "21898"
+    - role: "Stage Manager"
+      name: "Pat Chandler"
+      person_id: "86773"
+    - role: "Stage Manager"
+      name: "Michael Wettach"
+      person_id: "79287"
+    - role: "Assistant Stage Manager"
+      name: "Howard Austen"
+      person_id: "47353"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Harold Gary"
+      person_id: "43284"
+      character: "Harry Kaye"
 box_office:
   source: null
   first_week: null
@@ -216,6 +278,7 @@ The 1957 film Will Success Spoil Rock Hunter? utilized the title of the play and
 | --- | --- |
 | Opened | 1955-10-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-11-10 |
 | Performances | 444 |
 | Intermissions | 0 |
@@ -238,16 +301,26 @@ No pre-Broadway engagement recorded.
 | Bronk Brannigan | William Thourlby |
 | George MacCauley | Orson Bean |
 | Harry Kaye | "i" Harry Clark |
+| Harry Kaye | Harry Clark |
 | Irving LaSalle | Martin Gabel |
 | Masseur | Lew Gallo |
 | Michael Freeman | Walter Matthau |
 | Rita Marlowe | Jayne Mansfield |
+| Unnamed role | Tom Poston |
+| Unnamed role | David Sheiner |
+| Unnamed role | Michael Tolan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Harry Kaye | Harold Gary | Replacement Performer |
 
 ## Music
 
@@ -257,6 +330,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Axelrod |
 | assistant to the director | Lillian Drazek |
 | director | George Axelrod |
 
@@ -264,6 +338,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | lighting designer | Peggy Clark |
 | scenic designer | Oliver Smith |
 
@@ -271,6 +347,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Associate Producer | Sylvia Herscher |
+| Business Manager | Michael Goldreyer |
+| Company Manager | Jesse Long |
+| Press Representative | John L Toohey, Max Gendel |
+| Producer | Jule Styne |
 | advertising | Lawrence Weiner |
 | associate producer | Sylvia Herscher |
 | business manager | Michael Goldreyer |
@@ -282,6 +364,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Howard Austen |
+| Production Stage Manager | David Kanter |
+| Stage Manager | Michael Wettach, Pat Chandler |
 | assistant stage manager | Howard Austen |
 | production stage manager | David Kanter |
 | stage manager | Michael Wettach |
@@ -294,6 +379,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Axelrod |
 | playwright | George Axelrod |
 | theatre owner / operator | The Shubert Organization |
 

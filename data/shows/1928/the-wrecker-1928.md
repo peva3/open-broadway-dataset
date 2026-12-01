@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-02-27"
-  closing: null
+  closing: "1928-04-01"
 counts:
   previews: null
   performances: 40
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1928-02-27"
-      end: null
+      end: "1928-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -145,12 +145,25 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "Guy Bates Post"
+      person_id: "42308"
   producers:
     - role: "producer"
       name: "Guy Bates Post"
       person_id: "42308"
     - role: "producer (by arrangement with)"
+      name: "Harry I Cohen"
+      person_id: "44077"
+    - role: "Producer"
+      name: "Guy Bates Post"
+      person_id: "42308"
+    - role: "Arranging Producer"
+      name: "E.J. Carroll"
+      person_id: "pbp-ejcarroll"
+    - role: "Arranging Producer"
       name: "Harry I Cohen"
       person_id: "44077"
   crew: []
@@ -188,7 +201,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -215,7 +227,7 @@ sources:
 
 # The Wrecker
 
-*Original play · opened 27 February 1928 at the Cort Theatre (Broadway), New York*
+*Original play · opened 27 February 1928 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -229,12 +241,13 @@ The play was adapted as a film under the same title released in 1929. It feature
 | --- | --- |
 | Opened | 1928-02-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-04-01 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -267,13 +280,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Guy Bates Post |
 
 ## Design
 
@@ -283,6 +302,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Arranging Producer | E.J. Carroll, Harry I Cohen |
+| Producer | Guy Bates Post |
 | producer | Guy Bates Post |
 | producer (by arrangement with) | Harry I Cohen |
 
@@ -298,6 +319,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arnold Ridley, Bernard Merivale |
 | playwright | Arnold Ridley |
 
 ## Box Office
@@ -318,7 +340,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

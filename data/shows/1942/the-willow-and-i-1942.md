@@ -107,12 +107,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Kirkland Todd; Robin Todd"
+      performer: "Gregory Peck"
+      person_id: "41998"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Donald Blackwell"
+      person_id: "24178"
+    - department: "direction"
+      role: "Director"
       name: "Donald Blackwell"
       person_id: "24178"
     - department: "design"
@@ -123,8 +134,25 @@ people:
       role: "scenic designer"
       name: "Lemuel Ayers"
       person_id: "65915"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
   producers:
     - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
+      name: "Donald Blackwell"
+      person_id: "24178"
+    - role: "Producer"
+      name: "Raymond Curtis"
+      person_id: "91694"
+    - role: "Producer"
       name: "David Merrick"
       person_id: "22057"
   crew: []
@@ -192,6 +220,7 @@ sources:
 | --- | --- |
 | Opened | 1942-12-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-01-02 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -212,6 +241,7 @@ No pre-Broadway engagement recorded.
 | Dr. Oliver | Robert S Harrison |
 | Dr. Trubee | Francis Compton |
 | Duke Todd | Alec Englander |
+| Kirkland Todd; Robin Todd | Gregory Peck |
 | Mabel | Pauline Myers |
 | Mara Sutro | Martha Scott |
 | Millie Sutro | Cora Witherspoon |
@@ -225,6 +255,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -233,12 +267,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Donald Blackwell |
 | director | Donald Blackwell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Aline Bernstein |
+| Scenic Design | Lemuel Ayers |
 | costume designer | Aline Bernstein |
 | scenic designer | Lemuel Ayers |
 
@@ -246,6 +283,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | David Merrick, Donald Blackwell, Raymond Curtis |
 | producer | David Merrick |
 
 ## Stage Crew
@@ -260,6 +298,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Patrick |
 | playwright | John Patrick |
 
 ## Box Office

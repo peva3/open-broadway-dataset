@@ -10,17 +10,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-03-19"
   opening: "1976-03-25"
   closing: "1977-02-20"
 counts:
-  previews: null
+  previews: 7
   performances: 377
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1976-03-25"
       end: "1977-02-20"
@@ -332,7 +332,283 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dancing Ensemble; Flower Girl"
+      performer: "Drusilla Ross"
+      person_id: "pbp-drusillaross"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant; Singing Ensemble"
+      performer: "Sonja Anderson"
+      person_id: "100550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Sally Benoit"
+      person_id: "97889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Jeremy Blanton"
+      person_id: "54712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry; Lord Boxington; Zoltan Karpathy"
+      performer: "John Clarkson"
+      person_id: "57130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Bartender; Footman; Servant; Singing Ensemble"
+      performer: "Kevin Lane Dearinger"
+      person_id: "63661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "David Evans"
+      person_id: "21713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Second Bartender; Singing Ensemble"
+      performer: "Clifford Fearl"
+      person_id: "19076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant; Singing Ensemble"
+      performer: "Lynn Fitzpatrick"
+      person_id: "70431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queen of Transylvania; Servant; Singing Ensemble"
+      performer: "Karen Gibson"
+      person_id: "61782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flunkey; Singing Ensemble; Third Cockney"
+      performer: "William James"
+      person_id: "110947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chauffeur; Dancing Ensemble"
+      performer: "Jack Karcher"
+      person_id: "50367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Busker; Dancing Ensemble"
+      performer: "Debra Lyman"
+      person_id: "22736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Cockney; Singing Ensemble"
+      performer: "Kevin Marcum"
+      person_id: "63670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Richard Maxon"
+      person_id: "92968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Mari McMinn"
+      person_id: "73044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Cynthia Meryl"
+      person_id: "20221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ambassador; Jamie"
+      performer: "Richard Neilson"
+      person_id: "93004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Footman; Fourth Cockney; Singing Ensemble"
+      performer: "Stan Page"
+      person_id: "100800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant; Singing Ensemble"
+      performer: "Vickie Patik"
+      person_id: "107116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Busker; Dancing Ensemble"
+      performer: "Stan Picus"
+      person_id: "100802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Busker; Dancing Ensemble"
+      performer: "Ernie Pysher"
+      person_id: "31650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Catherine Rice"
+      person_id: "15447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Richard Schneider"
+      person_id: "93126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable; Dancing Ensemble"
+      performer: "Timothy Smith"
+      person_id: "105104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Cockney; Singing Ensemble"
+      performer: "Jack Starkey"
+      person_id: "50679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Mrs. Higgins' Maid"
+      performer: "Sonja Stuart"
+      person_id: "100554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Bonnie Walker"
+      person_id: "12453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Boxington; Mrs. Hopkins"
+      performer: "Margaretta Warwick"
+      person_id: "72742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zoltan Karpathy"
+      performer: "Ian Sullivan"
+      person_id: "47960"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Henry Higgins"
+      performer: "Patrick Horgan"
+      person_id: "87200"
+      covers: null
+      start: null
+      end: null
+    - character: "Eliza Doolittle"
+      performer: "Vickie Patik"
+      person_id: "107116"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfred P. Doolittle"
+      performer: "John Clarkson"
+      person_id: "57130"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Eynsford-Hill"
+      performer: "Karen Gibson"
+      person_id: "61782"
+      covers: null
+      start: null
+      end: null
+    - character: "Freddy Eynsford-Hill"
+      performer: "William James"
+      person_id: "110947"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry; Zoltan Karpathy"
+      performer: "Kevin Marcum"
+      person_id: "63670"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Hopkins"
+      performer: "Cynthia Meryl"
+      person_id: "20221"
+      covers: null
+      start: null
+      end: null
+    - character: "Colonel Pickering"
+      performer: "Richard Neilson"
+      person_id: "93004"
+      covers: null
+      start: null
+      end: null
+    - character: "Jamie"
+      performer: "Stan Page"
+      person_id: "100800"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Higgins"
+      performer: "Eleanor Phelps"
+      person_id: "29131"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Pearce"
+      performer: "Margaretta Warwick"
+      person_id: "72742"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -360,6 +636,10 @@ people:
       role: "dance music arranger"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Musical Director"
+      name: "Theodore Saidenberg"
+      person_id: "104191"
     - department: "direction"
       role: "choreographer"
       name: "Hanya Holm"
@@ -368,6 +648,18 @@ people:
       role: "director"
       name: "Jerry Adler"
       person_id: "54877"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Adler"
+      person_id: "54877"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Crandall Diehl"
+      person_id: "20013"
+    - department: "direction"
+      role: "Choreography Based On The Original"
+      name: "Hanya Holm"
+      person_id: "43141"
     - department: "design"
       role: "costume designer"
       name: "Cecil Beaton"
@@ -384,8 +676,23 @@ people:
       role: "hair designer"
       name: "Ray Iagnocco"
       person_id: "91545"
+    - department: "design"
+      role: "Costume Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ray Iagnocco"
+      person_id: "91545"
   producers:
     - role: "producer"
+      name: "Herman Levin"
+      person_id: "46811"
+    - role: "Producer"
       name: "Herman Levin"
       person_id: "46811"
   crew:
@@ -398,8 +705,61 @@ people:
     - role: "assistant stage manager"
       name: "Robert O'Rourke"
       person_id: "94616"
+    - role: "Production Stage Manager"
+      name: "Nicholas Russiyan"
+      person_id: "84610"
+    - role: "Stage Manager"
+      name: "Alisa Adler"
+      person_id: "3572"
+    - role: "Assistant Stage Manager"
+      name: "Robert O'Rourke"
+      person_id: "94616"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Eric Brotherson"
+      person_id: "31120"
+      character: "Ambassador; Jamie"
+    - role: "Replacement Performer"
+      name: "Ken Henley"
+      person_id: "63163"
+      character: "Busker; Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Laurel van der Linde"
+      person_id: "pbp-laurelvanderlinde"
+      character: "Busker; Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Terri Treas"
+      person_id: "103507"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Nancy Lynch"
+      person_id: "83533"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Jean Busada"
+      person_id: "pbp-jeanbusada"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Michael Heather"
+      person_id: "pbp-michaelheather"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Jackie Elliott"
+      person_id: "pbp-jackieelliott"
+      character: "Dancing Ensemble; Mrs. Higgins' Maid"
+    - role: "Replacement Performer"
+      name: "Kathi-Jo Hubner"
+      person_id: "pbp-kathijohubner"
+      character: "Dancing Ensemble; Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Joyce Worsley"
+      person_id: "60569"
+      character: "Mrs. Hopkins"
+    - role: "Replacement Performer"
+      name: "Kris Karlowski"
+      person_id: "64115"
+      character: "Servant; Singing Ensemble"
 box_office:
   source: null
   first_week: null
@@ -459,11 +819,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -488,7 +845,7 @@ sources:
 
 # My Fair Lady
 
-*Revival musical · opened 25 March 1976 at the St. James Theatre (Broadway), New York*
+*Revival musical · opened 25 March 1976 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -500,12 +857,13 @@ The musical's 1956 Broadway production was a notable critical and popular succes
 | Field | Value |
 | --- | --- |
 | Opened | 1976-03-25 |
-| Previewed from | — |
+| Previewed from | 1976-03-19 |
+| Previews | 7 |
 | Closed | 1977-02-20 |
 | Performances | 377 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -518,16 +876,33 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alfred P. Doolittle | George Rose |
 | Ambassador | Richard Neilson |
+| Ambassador; Jamie | Richard Neilson |
+| Busker; Dancing Ensemble | Stan Picus |
+| Busker; Dancing Ensemble | Debra Lyman |
+| Busker; Dancing Ensemble | Ernie Pysher |
+| Butler; Second Bartender; Singing Ensemble | Clifford Fearl |
 | Chauffeur | Jack Karcher |
+| Chauffeur; Dancing Ensemble | Jack Karcher |
 | Colonel Pickering | Robert Coote |
+| Constable; Dancing Ensemble | Timothy Smith |
 | Dancing Ensemble | Stan Picus |
 | Dancing Ensemble | Timothy Smith |
+| Dancing Ensemble | Bonnie Walker |
+| Dancing Ensemble | Catherine Rice |
+| Dancing Ensemble | David Evans |
 | Dancing Ensemble | "ii" David Evans |
 | Dancing Ensemble | Debra Lyman |
 | Dancing Ensemble | Gina Ramsel |
+| Dancing Ensemble | Jeremy Blanton |
+| Dancing Ensemble | Mari McMinn |
 | Dancing Ensemble | Marie Berry |
 | Dancing Ensemble | Richard Ammon |
+| Dancing Ensemble | Richard Maxon |
+| Dancing Ensemble | Richard Schneider |
 | Dancing Ensemble | Rick Schneider |
+| Dancing Ensemble | Sally Benoit |
+| Dancing Ensemble; Flower Girl | Drusilla Ross |
+| Dancing Ensemble; Mrs. Higgins' Maid | Sonja Stuart |
 | Eliza Doolittle | Christine Andreas |
 | Ensemble/Other Roles | Sonja Anderson |
 | Ensemble/Other Roles | Sonja Stuart |
@@ -542,34 +917,76 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Mari McMinn |
 | Ensemble/Other Roles | Richard Maxon |
 | Ensemble/Other Roles | Sally Benoit |
+| First Bartender; Footman; Servant; Singing Ensemble | Kevin Lane Dearinger |
 | First Cockney | Kevin Marcum |
+| First Cockney; Singing Ensemble | Kevin Marcum |
 | Flunkey | William James |
+| Flunkey; Singing Ensemble; Third Cockney | William James |
+| Footman; Fourth Cockney; Singing Ensemble | Stan Page |
 | Freddy Eynsford-Hill | Jerry Lanning |
 | Harry | John Clarkson |
+| Harry; Lord Boxington; Zoltan Karpathy | John Clarkson |
 | Henry Higgins | Ian Richardson |
 | Henry Higgins | Patrick Horgan |
 | Lady Boxington | Margaretta Warwick |
+| Lady Boxington; Mrs. Hopkins | Margaretta Warwick |
 | Mrs. Eynsford-Hill | Eleanor Phelps |
 | Mrs. Higgins | Brenda Forbes |
 | Mrs. Pearce | Sylvia O'Brien |
 | Performer | Nancy Dussault |
 | Queen of Transylvania | Karen Gibson |
+| Queen of Transylvania; Servant; Singing Ensemble | Karen Gibson |
+| Second Cockney; Singing Ensemble | Jack Starkey |
 | Servant | Vickie Patik |
 | Servant | Lynn Fitzpatrick |
+| Servant; Singing Ensemble | Sonja Anderson |
+| Servant; Singing Ensemble | Vickie Patik |
+| Servant; Singing Ensemble | Lynn Fitzpatrick |
 | Singing Ensemble | Stan Page |
+| Singing Ensemble | Cynthia Meryl |
 | Singing Ensemble | Alyson Bristol |
 | Singing Ensemble | Kevin Lane Dearinger |
+| Zoltan Karpathy | Ian Sullivan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alfred P. Doolittle | John Clarkson | Understudy/Swing |
+| Colonel Pickering | Richard Neilson | Understudy/Swing |
+| Eliza Doolittle | Vickie Patik | Understudy/Swing |
+| Freddy Eynsford-Hill | William James | Understudy/Swing |
+| Harry; Zoltan Karpathy | Kevin Marcum | Understudy/Swing |
+| Henry Higgins | Patrick Horgan | Understudy/Swing |
+| Jamie | Stan Page | Understudy/Swing |
+| Mrs. Eynsford-Hill | Karen Gibson | Understudy/Swing |
+| Mrs. Higgins | Eleanor Phelps | Understudy/Swing |
+| Mrs. Hopkins | Cynthia Meryl | Understudy/Swing |
+| Mrs. Pearce | Margaretta Warwick | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ambassador; Jamie | Eric Brotherson | Replacement Performer |
+| Busker; Dancing Ensemble | Ken Henley | Replacement Performer |
+| Busker; Dancing Ensemble | Laurel van der Linde | Replacement Performer |
+| Dancing Ensemble | Terri Treas | Replacement Performer |
+| Dancing Ensemble | Nancy Lynch | Replacement Performer |
+| Dancing Ensemble | Jean Busada | Replacement Performer |
+| Dancing Ensemble | Michael Heather | Replacement Performer |
+| Dancing Ensemble; Mrs. Higgins' Maid | Jackie Elliott | Replacement Performer |
+| Dancing Ensemble; Singing Ensemble | Kathi-Jo Hubner | Replacement Performer |
+| Mrs. Hopkins | Joyce Worsley | Replacement Performer |
+| Servant; Singing Ensemble | Kris Karlowski | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Theodore Saidenberg |
 | composer | Frederick Loewe |
 | dance music arranger | Trude Rittman |
 | lyricist | Alan Jay Lerner |
@@ -581,6 +998,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Crandall Diehl |
+| Choreography Based On The Original | Hanya Holm |
+| Director | Jerry Adler |
 | choreographer | Hanya Holm |
 | director | Jerry Adler |
 
@@ -588,6 +1008,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Cecil Beaton |
+| Hair Design | Ray Iagnocco |
+| Lighting Design | John Gleason |
 | costume designer | Cecil Beaton |
 | hair designer | Ray Iagnocco |
 | lighting designer | John Gleason |
@@ -597,6 +1020,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting | Geri Windsor and Associates |
+| Company Manager | Malcolm Allen |
+| General Manager | Philip Adler |
+| General Press Representative | Seymour Krawitz |
+| Producer | Herman Levin |
 | advertising | Lawrence Weiner And Associates |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Malcolm Allen |
@@ -608,6 +1037,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert O'Rourke |
+| Production Stage Manager | Nicholas Russiyan |
+| Stage Manager | Alisa Adler |
 | assistant stage manager | Robert O'Rourke |
 | production stage manager | Nicholas Russiyan |
 | stage manager | Alisa Jill Adler |
@@ -620,6 +1052,19 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from "Pygmalion" by | George Bernard Shaw |
+| Book | Alan Jay Lerner |
+| Dance Arrangements | Trude Rittman |
+| Dance Captain | Bonnie Walker |
+| Direction based on the original | Moss Hart |
+| Lyrics | Alan Jay Lerner |
+| Millinery | Lucy Buonavista |
+| Music | Frederick Loewe |
+| Music Arrangements | Philip J Lang, Robert Russell Bennett |
+| Photographer | Sy Friedman |
+| Produced On The Screen | Gabriel Pascal |
+| Production Design | Oliver Smith |
+| Special Costume Assistant | W Robert LaVine |
 | dance captain | Bonnie Walker |
 | production photographer | Sy Friedman |
 | source material (based on play) | George Bernard Shaw |
@@ -660,14 +1105,12 @@ Higgins despondently visits his mother's house, where he finds Eliza. Eliza decl
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

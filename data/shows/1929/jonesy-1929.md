@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-04-09"
-  closing: null
+  closing: "1929-07-01"
 counts:
   previews: null
   performances: 96
@@ -22,7 +22,7 @@ venues:
     - name: "Bijou Theatre"
       city: "New York"
       start: "1929-04-09"
-      end: null
+      end: "1929-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Wilbur Jones"
+      performer: "Gene Raymond"
+      person_id: "38023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Policeman; Another Plumber"
+      performer: "Edward Racey"
+      person_id: "28235"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,7 +136,14 @@ people:
       role: "director"
       name: "Earle Boothe"
       person_id: "26464"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Earle Boothe"
+      person_id: "26464"
+  producers:
+    - role: "Producer"
+      name: "Earle Boothe"
+      person_id: "26464"
   crew: []
   orchestra: []
   replacements: []
@@ -159,7 +180,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -189,12 +209,13 @@ sources:
 | --- | --- |
 | Opened | 1929-04-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-07-01 |
 | Performances | 96 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Bijou Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -205,6 +226,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Plumber | Robert Crozier |
+| A Policeman; Another Plumber | Edward Racey |
 | Anne Jones | Eloise Keeler |
 | Another Plumber | Edward Racey |
 | Billy Morgan | Jack Mead |
@@ -215,6 +237,7 @@ No pre-Broadway engagement recorded.
 | Mr. Silverberg | Seldon Bennett |
 | Mrs. Henry Jones | Spring Byington |
 | Stanley Jackson | Percy Moore |
+| Wilbur Jones | Gene Raymond |
 | Wilbur Jones | Raymond Guion |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -222,6 +245,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -231,6 +258,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Earle Boothe |
 | director | Earle Boothe |
 
 ## Design
@@ -239,7 +267,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Earle Boothe |
 
 ## Stage Crew
 
@@ -253,6 +283,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Anne Morrison, John Peter Toohey |
 | playwright | John Peter Toohey |
 
 ## Box Office
@@ -273,7 +304,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

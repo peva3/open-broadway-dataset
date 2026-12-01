@@ -212,12 +212,51 @@ people:
       start: null
       end: null
       note: null
+    - character: "Court Clerk; The Neopolitan Prince"
+      performer: "Richard Astor"
+      person_id: "92480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonio"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Venice; Prince of Aragon"
+      performer: "Robert Fletcher"
+      person_id: "94108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Clerk; The German Baron"
+      performer: "Raymond Johnson"
+      person_id: "91737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Clerk; The English Lord"
+      performer: "Kevin Riley"
+      person_id: "63706"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "William Brooks"
+      person_id: "110304"
+    - department: "music"
+      role: "Musical Director"
       name: "William Brooks"
       person_id: "110304"
     - department: "direction"
@@ -228,14 +267,37 @@ people:
       role: "choreographer"
       name: "Todd Bolender"
       person_id: "105216"
+    - department: "direction"
+      role: "Staging"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Todd Bolender"
+      person_id: "105216"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Richard Baldridge"
+      person_id: "92488"
     - department: "design"
       role: "costume designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Design"
       name: "Lemuel Ayers"
       person_id: "65915"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Drama Company"
+      person_id: "pbp-newyorkcitydramacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -310,6 +372,7 @@ The play contains two famous speeches, that of Shylock, "Hath not a Jew eyes?" o
 | --- | --- |
 | Opened | 1953-03-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-03-15 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -326,16 +389,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Antonio | Philip Bourneuf |
+| Antonio | Philip Bourneuf |
 | Balthazar | Albert Duclos |
 | Bassanio | Paul Stevens |
 | Court Clerk | Kevin Riley |
 | Court Clerk | Raymond Johnson |
+| Court Clerk; The English Lord | Kevin Riley |
+| Court Clerk; The German Baron | Raymond Johnson |
+| Court Clerk; The Neopolitan Prince | Richard Astor |
 | Dancer | Stanley Zompakos |
 | Dancer | John Mandia |
 | Dancer | Marie Pelus |
 | Dancer | Barbara Milberg |
 | Dancer | Barbara Walczak |
 | Dancer | Beatrice Tompkins |
+| Duke of Venice; Prince of Aragon | Robert Fletcher |
 | Gratiano | James Daly |
 | Jessica | Felicia Montealegre |
 | Launcelot Gobbo | Frank Corsaro |
@@ -358,16 +426,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | William Brooks |
 | musical director | William Brooks |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Richard Baldridge |
+| Choreographer | Todd Bolender |
+| Staging | Albert Marre |
 | choreographer | Todd Bolender |
 | director (staging) | Albert Marre |
 
@@ -375,12 +451,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lemuel Ayers |
+| Scenic Design | Lemuel Ayers |
 | costume designer | Lemuel Ayers |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Drama Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -395,6 +474,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

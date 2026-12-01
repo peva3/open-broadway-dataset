@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1940-09-11"
       end: "1941-02-01"
@@ -436,6 +436,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"Concho\""
+      performer: "Bert Gordon"
+      person_id: "pbp-bertgordon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lone Rider"
+      performer: "Al Jolson"
+      person_id: "pbp-aljolson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Old Man\" Hawkins; Radio Ace"
+      performer: "Marty Drake"
+      person_id: "75410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Dudette; Rita"
+      performer: "\"Jinx\" Falkenburg"
+      person_id: "15"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Shep\" Martin; Radio Ace"
+      performer: "Joe Stoner"
+      person_id: "56521"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -460,6 +495,14 @@ people:
       role: "vocal music arranger"
       name: "Joseph J Lilley"
       person_id: "59689"
+    - department: "music"
+      role: "Musical Director"
+      name: "Al Goodman"
+      person_id: "1586"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Joseph J Lilley"
+      person_id: "59689"
     - department: "direction"
       role: "choreographer"
       name: "Catherine Littlefield"
@@ -468,14 +511,43 @@ people:
       role: "director"
       name: "Edgar J MacGregor"
       person_id: "26915"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Catherine Littlefield"
+      person_id: "15412"
     - department: "design"
       role: "scenic designer"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "George Hale"
       person_id: "38857"
+    - role: "Producer"
+      name: "George Hale"
+      person_id: "38857"
+    - role: "Producer"
+      name: "Al Jolson"
+      person_id: "pbp-aljolson"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew: []
   orchestra: []
   replacements: []
@@ -536,7 +608,7 @@ sources:
 
 # Hold on to Your Hats
 
-*Original musical · opened 11 September 1940 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 11 September 1940 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -549,11 +621,12 @@ The cast included Jolson, Martha Raye, Jinx Falkenburg, Arnold Moss, Jack Whitin
 | --- | --- |
 | Opened | 1940-09-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-02-01 |
 | Performances | 158 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -565,10 +638,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Concho" | "i" Bert Gordon |
+| "Concho" | Bert Gordon |
 | "Dinky" | Russ Brown |
 | "Lon" | George Church |
 | "Old Man" Hawkins | Marty Drake |
+| "Old Man" Hawkins; Radio Ace | Marty Drake |
+| "Shep" Martin; Radio Ace | Joe Stoner |
 | "Slim" | Gil Lamb |
+| 1st Dudette; Rita | "Jinx" Falkenburg |
 | 2nd Dudette | Joyce Matthews |
 | 3rd Dudette | Dorothea Pinto |
 | Dancing Boy | Bill Rettie |
@@ -603,6 +680,7 @@ No pre-Broadway engagement recorded.
 | Dudette | Jean Ellis |
 | Dudette | Ruthe Reid |
 | Fernando | Arnold Moss |
+| Lone Rider | Al Jolson |
 | Luis | Sid Cassel |
 | Mamie | Martha Raye |
 | Pedro | Will Kuluva |
@@ -629,10 +707,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Al Goodman |
+| Vocal Arrangements | Joseph J Lilley |
 | composer | Burton Lane |
 | lyricist | EY Harburg |
 | music arranger | Hans Spialek |
@@ -643,6 +727,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Catherine Littlefield |
+| Director | Edgar MacGregor |
 | choreographer | Catherine Littlefield |
 | director | Edgar J MacGregor |
 
@@ -650,12 +736,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Lighting Design | Feder |
+| Scenic Design | Raoul Pène+Du+Bois |
 | scenic designer | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Al Jolson, George Hale, Messrs Shubert |
 | producer | George Hale |
 
 ## Stage Crew
@@ -668,7 +758,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Eddie Davis, Guy Bolton, Matt Brooks |
+| Lyrics | EY Harburg |
+| Music | Burton Lane |
+| Musical Arrangements | Hans Spialek |
+| Production Supervisor | George Hale |
 
 ## Box Office
 

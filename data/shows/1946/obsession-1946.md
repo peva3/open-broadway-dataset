@@ -52,6 +52,10 @@ people:
       role: "director (staging)"
       name: "Reginald Denham"
       person_id: "92035"
+    - department: "direction"
+      role: "Staging"
+      name: "Reginald Denham"
+      person_id: "92035"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -60,6 +64,18 @@ people:
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Adrian"
+      person_id: "pbp-adrian"
   producers:
     - role: "producer"
       name: "Homer Curran"
@@ -67,6 +83,9 @@ people:
     - role: "producer (in association with)"
       name: "Howard Young"
       person_id: "47575"
+    - role: "Producer"
+      name: "Homer Curran"
+      person_id: "47177"
   crew: []
   orchestra: []
   replacements: []
@@ -132,6 +151,7 @@ sources:
 | --- | --- |
 | Opened | 1946-10-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-10-26 |
 | Performances | 31 |
 | Intermissions | 0 |
@@ -156,6 +176,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -164,12 +188,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Adrian |
+| Lighting Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Stewart Chaney |
 
@@ -177,6 +205,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Homer Curran |
 | producer | Homer Curran |
 | producer (in association with) | Howard Young |
 
@@ -192,6 +221,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Jane Hinton |
+| Produced in Association with | Howard Young, Russell Lewis |
+| Writer | Louis Verneuil |
 | playwright | Louis Verneuil |
 
 ## Box Office

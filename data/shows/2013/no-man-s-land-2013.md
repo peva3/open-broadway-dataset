@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2013-10-31"
   opening: "2013-11-24"
   closing: "2014-03-29"
 counts:
-  previews: null
-  performances: 0
+  previews: 15
+  performances: 68
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2013-11-24"
       end: "2014-03-29"
@@ -72,7 +72,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Spooner; Hirst"
+      performer: "Joel Leffert"
+      person_id: "56592"
+      covers: null
+      start: null
+      end: null
+    - character: "Foster; Briggs"
+      performer: "Colin Ryan"
+      person_id: "19338"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -88,6 +100,18 @@ people:
       role: "director"
       name: "Sean Mathias"
       person_id: "99150"
+    - department: "direction"
+      role: "Director"
+      name: "Sean Mathias"
+      person_id: "99150"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Andrew Britt"
+      person_id: "4656"
+    - department: "direction"
+      role: "Choreographic Movement"
+      name: "Lorin Latarro"
+      person_id: "68668"
     - department: "design"
       role: "associate projection designer"
       name: "Caite Hevner"
@@ -124,11 +148,73 @@ people:
       role: "projection designer"
       name: "Zachary G Borovay"
       person_id: "112474"
+    - department: "design"
+      role: "Scenic and Costume Design"
+      name: "Stephen Brimson Lewis"
+      person_id: "101212"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Projection Design"
+      name: "Zachary Borovay"
+      person_id: "pbp-zacharyborovay"
+    - department: "design"
+      role: "Hair & Make-up Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Caite Hevner"
+      person_id: "13967"
   producers:
     - role: "producer"
       name: "Elizabeth Williams"
       person_id: "29807"
     - role: "associate producer"
+      name: "Kevin Emrick"
+      person_id: "63635"
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "NOMANGO Productions"
+      person_id: "pbp-nomangoproductions"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Elizabeth Williams"
+      person_id: "29807"
+    - role: "Producer"
+      name: "Jack M. Dalgleish"
+      person_id: "pbp-jackmdalgleish"
+    - role: "Associate Producer"
       name: "Kevin Emrick"
       person_id: "63635"
   crew:
@@ -141,6 +227,18 @@ people:
     - role: "production stage manager"
       name: "William Joseph Barnes"
       person_id: "110967"
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Stage Manager"
+      name: "Laurie Goldfeder"
+      person_id: "65188"
+    - role: "Production Stage Manager"
+      name: "Laurie Goldfeder"
+      person_id: "65188"
+    - role: "Stage Manager"
+      name: "Michelle Heller"
+      person_id: "pbp-michelleheller"
   orchestra: []
   replacements: []
 box_office:
@@ -172,11 +270,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -200,7 +295,7 @@ sources:
 
 # No Man's Land
 
-*Revival play · opened 24 November 2013 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 24 November 2013 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -211,12 +306,13 @@ No Man's Land is a play by Harold Pinter written in 1974 and first produced and 
 | Field | Value |
 | --- | --- |
 | Opened | 2013-11-24 |
-| Previewed from | — |
+| Previewed from | 2013-10-31 |
+| Previews | 15 |
 | Closed | 2014-03-29 |
-| Performances | unknown |
+| Performances | 68 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -238,7 +334,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Foster; Briggs | Colin Ryan | Understudy/Swing |
+| Spooner; Hirst | Joel Leffert | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -250,6 +353,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Andrew Britt |
+| Choreographic Movement | Lorin Latarro |
+| Director | Sean Mathias |
 | assistant director | Andrew Britt |
 | director | Sean Mathias |
 
@@ -257,6 +363,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | China Lee |
+| Associate Lighting Designer | Gina Scherr |
+| Associate Projection Designer | Caite Hevner |
+| Associate Scenic Designer | Paul Weimer |
+| Associate Sound Designer | Christopher Cronin |
+| Hair & Make-up Design | Tom Watson |
+| Lighting Design | Peter Kaczorowski |
+| Original Music & Sound Design | Michael Bodeen, Rob Milburn |
+| Projection Design | Zachary Borovay |
+| Scenic and Costume Design | Stephen Brimson Lewis |
 | associate costume designer | China Lee |
 | associate lighting designer | Gina Scherr |
 | associate projection designer | Caite Hevner |
@@ -271,6 +387,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Kevin Emrick |
+| Casting | Ilene Starger, Zoe E Rotter |
+| Company Manager | Megan Curren |
+| General Press Representative | Aperture Public Relations |
+| Marketing | SpotCo |
+| Press Representative | Adrian Bryan Brown, Christine Olver, Susanne Tighe |
+| Producer | Elizabeth Williams, Jack M. Dalgleish, Jon B Platt, NOMANGO Productions, Stuart Thompson |
 | advertising | Inc. Spotco |
 | associate producer | Kevin Emrick |
 | casting | Ilene Starger C.S.A. |
@@ -284,6 +408,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Laurie Goldfeder, William Joseph Barnes |
+| Stage Manager | Laurie Goldfeder, Michelle Heller |
 | production manager | Aurora Productions |
 | production stage manager | William Joseph Barnes |
 | stage manager | Laurie Goldfeder |
@@ -296,6 +422,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Action Coordinator | Christian Kelly Sordelet |
+| Dialect Consultant | Elizabeth Smith |
+| General Management | Marshall B Purdy, Stuart Thompson Productions |
+| Ian McKellen is appearing with the permission of | Actors' Equity Association |
+| Originally produced in August 2013 by | Berkeley Repertory Theatre |
+| Playwright | Harold Pinter |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | action coordinator | Christian Kelly Sordelet |
 | dialect consultant | Elizabeth A Smith |
 | digital outreach & website | Kyle Yong |
@@ -321,8 +455,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -330,7 +462,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

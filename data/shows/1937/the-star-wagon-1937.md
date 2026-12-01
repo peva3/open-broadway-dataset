@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-09-29"
-  closing: null
+  closing: "1938-04-09"
 counts:
   previews: null
   performances: 223
@@ -22,7 +22,7 @@ venues:
     - name: "Empire Theatre"
       city: "New York"
       start: "1937-09-29"
-      end: null
+      end: "1938-04-09"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Stephen Minch"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Trelfall"
+      person_id: "58693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Raymond Parker"
+      person_id: "91778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Keenan Wynn"
+      person_id: "pbp-keenanwynn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Reiger"
+      performer: "Edmond O'Brien"
+      person_id: "89518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Victor Rankin"
+      person_id: "pbp-victorrankin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angela; Herb Woman"
+      performer: "Muriel Starr"
+      person_id: "82994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barry Kelley"
+      person_id: "8551"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,15 +220,30 @@ people:
       role: "musical director"
       name: "Albert Pearl"
       person_id: "2191"
+    - department: "music"
+      role: "Musical Director"
+      name: "Albert Pearl"
+      person_id: "2191"
     - department: "direction"
       role: "director (staging)"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - department: "direction"
+      role: "Staging"
       name: "Guthrie McClintic"
       person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "Producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   crew:
     - role: "assistant stage manager"
       name: "Alan Anderson"
@@ -180,6 +251,12 @@ people:
     - role: "stage manager"
       name: "James Neilson"
       person_id: "51964"
+    - role: "Stage Manager"
+      name: "James Neilson"
+      person_id: "51964"
+    - role: "Assistant Stage Manager"
+      name: "Alan Anderson"
+      person_id: "1747"
   orchestra: []
   replacements: []
 box_office:
@@ -214,7 +291,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -251,12 +327,13 @@ The Star-Wagon was a 1937 Broadway drama written by Maxwell Anderson, produced a
 | --- | --- |
 | Opened | 1937-09-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-04-09 |
 | Performances | 223 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Empire Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -269,6 +346,7 @@ No pre-Broadway engagement recorded.
 | 1st Thug | Barry Kelley |
 | 2nd Thug | Charles Forrester |
 | Angela | Muriel Starr |
+| Angela; Herb Woman | Muriel Starr |
 | Apfel | Howard Freeman |
 | Christabel | Evelyn Abbott |
 | Della | Edith Smith |
@@ -282,8 +360,15 @@ No pre-Broadway engagement recorded.
 | Oglethorpe | William Garner |
 | Park | Whitner Bissell |
 | Paul Reiger | Edmund O'Brien |
+| Paul Reiger | Edmond O'Brien |
 | Ripple | Alan Anderson |
 | Stephen Minch | Meredith |
+| Stephen Minch | Burgess Meredith |
+| Unnamed role | John Trelfall |
+| Unnamed role | Barry Kelley |
+| Unnamed role | Raymond Parker |
+| Unnamed role | Keenan Wynn |
+| Unnamed role | Victor Rankin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -291,28 +376,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Albert Pearl |
 | musical director | Albert Pearl |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William G Tisdale |
+| General Manager | Stanley Gilkey |
+| Press Representative | Richard Maney |
+| Producer | Guthrie McClintic |
 | company manager | William G Tisdale |
 | general manager | Stanley Gilkey |
 | press representative | Richard Maney |
@@ -321,6 +417,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alan Anderson |
+| Stage Manager | James Neilson |
 | assistant stage manager | Alan Anderson |
 | stage manager | James Neilson |
 
@@ -332,6 +430,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Maxwell Anderson |
 | assistant to mr. mielziner | Walter Jagemann |
 | playwright | Maxwell Anderson |
 | theatre owner / operator | Inc. Charles Frohman |
@@ -354,7 +453,6 @@ A fantasy of time-travel. The setting is manufacturing town in Eastern Ohio at w
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

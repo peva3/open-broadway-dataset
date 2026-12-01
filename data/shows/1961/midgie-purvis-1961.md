@@ -164,16 +164,36 @@ people:
       role: "composer (incidental music)"
       name: "Sol Kaplan"
       person_id: "100470"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Sol Kaplan"
+      person_id: "100470"
     - department: "direction"
       role: "director"
       name: "Meredith"
       person_id: "13490"
+    - department: "direction"
+      role: "Director"
+      name: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
     - department: "design"
       role: "lighting designer"
       name: "Ben Edwards"
       person_id: "9169"
     - department: "design"
       role: "costume designer"
+      name: "Guy Kent"
+      person_id: "42343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
       name: "Guy Kent"
       person_id: "42343"
   producers:
@@ -183,11 +203,20 @@ people:
     - role: "producer (in association with)"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
   crew:
     - role: "production stage manager"
       name: "Edmund Baylies"
       person_id: "27278"
     - role: "stage manager"
+      name: "William Callan"
+      person_id: "110349"
+    - role: "Production Stage Manager"
+      name: "Edmund Baylies"
+      person_id: "27278"
+    - role: "Stage Manager"
       name: "William Callan"
       person_id: "110349"
   orchestra: []
@@ -278,6 +307,7 @@ Midgie Purvis is a comedic stage play written by American playwright Mary Chase.
 | --- | --- |
 | Opened | 1961-02-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-02-18 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -318,22 +348,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Sol Kaplan |
 | composer (incidental music) | Sol Kaplan |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Burgess Meredith |
 | director | Meredith |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Guy Kent |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | Guy Kent |
 | lighting designer | Ben Edwards |
 
@@ -341,6 +380,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Anne Woll, Martin Shwartz, Richard Maney |
+| Producer | Robert Whitehead |
 | press representative | Anne Woll |
 | producer | Robert Whitehead |
 | producer (in association with) | Roger L Stevens |
@@ -349,6 +390,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Edmund Baylies |
+| Stage Manager | William Callan |
 | production stage manager | Edmund Baylies |
 | stage manager | William Callan |
 
@@ -360,6 +403,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Alfred R. Glancy, Jr., Roger L Stevens |
+| Writer | Mary Chase |
 | playwright | Mary Chase |
 
 ## Box Office

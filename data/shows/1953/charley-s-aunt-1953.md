@@ -122,6 +122,14 @@ people:
       role: "director (staging)"
       name: "José Ferrer"
       person_id: "60417"
+    - department: "direction"
+      role: "Staging"
+      name: "José Ferrer"
+      person_id: "60417"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jess Kimmel"
+      person_id: "55080"
     - department: "design"
       role: "costume designer"
       name: "Emeline Roche"
@@ -130,15 +138,28 @@ people:
       role: "production designer"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew:
     - role: "production stage manager"
       name: "Buford Armitage"
       person_id: "13456"
     - role: "stage manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "Production Stage Manager"
+      name: "Buford Armitage"
+      person_id: "13456"
+    - role: "Stage Manager"
       name: "Herman Shapiro"
       person_id: "46844"
   orchestra: []
@@ -213,6 +234,7 @@ The play was also a success on Broadway in 1893, and in Paris, where it had furt
 | --- | --- |
 | Opened | 1953-12-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-01-04 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -247,6 +269,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -255,12 +281,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jess Kimmel |
+| Staging | José Ferrer |
 | director (staging) | José Ferrer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
 | costume designer | Emeline Roche |
 | production designer | Raoul Pène+Du+Bois |
 
@@ -268,12 +297,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Buford Armitage |
+| Stage Manager | Herman Shapiro |
 | production stage manager | Buford Armitage |
 | stage manager | Herman Shapiro |
 
@@ -285,6 +317,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| In charge of the production | Jean Dalrymple |
+| Production Design | Raoul Pène+Du+Bois |
+| Writer | Brandon Thomas |
 | playwright | Brandon Thomas |
 
 ## Box Office

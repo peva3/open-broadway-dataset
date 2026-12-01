@@ -13,13 +13,13 @@ dates:
   opening: "2011-12-08"
   closing: "2012-02-26"
 counts:
-  previews: null
-  performances: 0
+  previews: 24
+  performances: 93
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2011-12-08"
       end: "2012-02-26"
@@ -79,7 +79,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Spoon (Kent) LeVay"
+      performer: "Dulé Hill"
+      person_id: "25919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flip (Harold) LeVay"
+      performer: "Mekhi Phifer"
+      person_id: "77995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe LeVay"
+      performer: "Ruben Santiago Hudson"
+      person_id: "96701"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Joe LeVay"
+      performer: "Jerome Preston Bates"
+      person_id: "54833"
+      covers: null
+      start: null
+      end: null
+    - character: "Spoon (Kent) LeVay; Flip (Harold) LeVay"
+      performer: "Don Guillory"
+      person_id: "23983"
+      covers: null
+      start: null
+      end: null
+    - character: "Kimber"
+      performer: "Gretchen Hall"
+      person_id: "pbp-gretchenhall"
+      covers: null
+      start: null
+      end: null
+    - character: "Cheryl; Taylor"
+      performer: "Zakiya Young"
+      person_id: "112505"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,6 +132,14 @@ people:
       role: "director"
       name: "Kenny Leon"
       person_id: "63500"
+    - department: "direction"
+      role: "Director"
+      name: "Kenny Leon"
+      person_id: "63500"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kamilah Forbes"
+      person_id: "61729"
     - department: "design"
       role: "lighting designer"
       name: "Beverly Emmons"
@@ -103,6 +156,46 @@ people:
       role: "sound designer"
       name: "Inc. Sound Associates"
       person_id: "100647"
+    - department: "design"
+      role: "Costume Design"
+      name: "Reggie Ray"
+      person_id: "91975"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Gregory Bazemore"
+      person_id: "pbp-gregorybazemore"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Evan Adamson"
+      person_id: "pbp-evanadamson"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Greg Guarnaccia"
+      person_id: "41884"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Judith Daitsman"
+      person_id: "pbp-judithdaitsman"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Megan Henninger"
+      person_id: "77960"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Richard Gross"
+      person_id: "pbp-richardgross"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Maggie Dick"
+      person_id: "pbp-maggiedick"
   producers:
     - role: "associate producer"
       name: "ERIKA ROSE"
@@ -113,7 +206,67 @@ people:
     - role: "producer"
       name: "Matthew Watley"
       person_id: "76792"
-  crew: []
+    - role: "Producer"
+      name: "Alicia Keys"
+      person_id: "pbp-aliciakeys"
+    - role: "Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Producer"
+      name: "Samuel Nappi"
+      person_id: "pbp-samuelnappi"
+    - role: "Producer"
+      name: "Reuben Cannon"
+      person_id: "pbp-reubencannon"
+    - role: "Producer"
+      name: "Charles Salameno"
+      person_id: "16942"
+    - role: "Producer"
+      name: "Huntington Theatre Company"
+      person_id: "pbp-huntingtontheatrecompany"
+    - role: "Producer"
+      name: "Dan Frishwasser"
+      person_id: "pbp-danfrishwasser"
+    - role: "Producer"
+      name: "Catherine Schreiber"
+      person_id: "15458"
+    - role: "Producer"
+      name: "Jay H. Harris"
+      person_id: "pbp-jayhharris"
+    - role: "Producer"
+      name: "Joe Sirola"
+      person_id: "56511"
+    - role: "Producer"
+      name: "Daveed D. Frazier"
+      person_id: "pbp-daveeddfrazier"
+    - role: "Producer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - role: "Producer"
+      name: "Sharon A. Carr"
+      person_id: "pbp-sharonacarr"
+    - role: "Producer"
+      name: "Patricia R. Klausner"
+      person_id: "pbp-patriciarklausner"
+    - role: "Producer"
+      name: "Rick Danzansky"
+      person_id: "pbp-rickdanzansky"
+    - role: "Associate Producer"
+      name: "Sarahbeth Grossman"
+      person_id: "pbp-sarahbethgrossman"
+    - role: "Associate Producer"
+      name: "Michael Maso"
+      person_id: "pbp-michaelmaso"
+    - role: "Associate Producer"
+      name: "ERIKA ROSE"
+      person_id: "26330"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Robert Bennett"
+      person_id: "93759"
+    - role: "Assistant Stage Manager"
+      name: "lark hackshaw"
+      person_id: "pbp-larkhackshaw"
   orchestra: []
   replacements: []
 box_office:
@@ -234,12 +387,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -265,7 +415,7 @@ sources:
 
 # Stick Fly
 
-*Original play · opened 08 December 2011 at the Cort Theatre (Broadway), New York*
+*Original play · opened 08 December 2011 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -277,11 +427,12 @@ Stick Fly is a 2006 play written by Lydia R. Diamond.
 | --- | --- |
 | Opened | 2011-12-08 |
 | Previewed from | 2011-11-18 |
+| Previews | 24 |
 | Closed | 2012-02-26 |
-| Performances | unknown |
+| Performances | 93 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -293,10 +444,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Cheryl | Condola Rashad |
+| Flip (Harold) LeVay | Mekhi Phifer |
 | Flip Levay | Mekhi Phifer |
 | Joe Levay | Ruben Santiago Hudson |
+| Joe LeVay | Ruben Santiago Hudson |
 | Kent "Spoon" Levay | Dulé Hill |
 | Kimber | Rosie Benton |
+| Spoon (Kent) LeVay | Dulé Hill |
 | Taylor | Tracie Thoms |
 | Taylor | Zakiya Young |
 
@@ -304,7 +458,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cheryl; Taylor | Zakiya Young | Understudy/Swing |
+| Joe LeVay | Jerome Preston Bates | Understudy/Swing |
+| Kimber | Gretchen Hall | Understudy/Swing |
+| Spoon (Kent) LeVay; Flip (Harold) LeVay | Don Guillory | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -314,12 +477,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Kamilah Forbes |
+| Director | Kenny Leon |
 | director | Kenny Leon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Maggie Dick, Richard Gross |
+| Associate Lighting Designer | Greg Guarnaccia, Judith Daitsman |
+| Associate Set Designer | Evan Adamson |
+| Associate Sound Designer | Megan Henninger |
+| Costume Design | Reggie Ray |
+| Hair Designer | Gregory Bazemore |
+| Lighting Design | Beverly Emmons |
+| Sound Design | Peter Fitzgerald |
 | costume designer | Reggie Ray |
 | lighting designer | Beverly Emmons |
 | scenic designer | David Gallo |
@@ -329,6 +502,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Associate Producer | ERIKA ROSE, Michael Maso, Sarahbeth Grossman |
+| Casting | Melcap Casting |
+| Company Manager | Bobby Driggers, Chris Morey |
+| General Manager | Peter Bogyo |
+| General Press Representative | Aperture Public Relations |
+| Marketing & Promotions | Walker International Communications Group |
+| Press Representative | Chris Boneau, Emily Meagher, Heath Schwartz |
+| Producer | Alicia Keys, Catherine Schreiber, Charles Salameno, Dan Frishwasser, Daveed D. Frazier, Huntington Theatre Company, Jay H. Harris, Joe Sirola, Mark Thompson, Nelle Nugent, Patricia R. Klausner, Reuben Cannon, Rick Danzansky, Samuel Nappi, Sharon A. Carr |
 | associate producer | ERIKA ROSE |
 | general press representative | Boneau  Bryan Brown |
 | producer | Matthew Watley |
@@ -336,7 +518,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | lark hackshaw |
+| Production Stage Manager | Robert Bennett |
 
 ## Orchestra
 
@@ -346,6 +531,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Music | Alicia Keys |
+| Playwright | Lydia R Diamond |
+| Produced in Association with | Cato and Nicole June, Eric Falkenstein, Howard Kagan, Kenneth Teaton, Matthew and Shawna Watley |
+| Production Management | Aurora Productions |
+| Production Photography | Richard Termine |
+| Set Design | David Gallo |
+| Special Promotions | Jeffrey Solis |
+| Voice Coach | Kate Wilson |
+| Website & Social Media | Bay+Bridge+Productions |
 | playwright | Lydia R Diamond |
 
 ## Box Office
@@ -385,13 +579,9 @@ The show takes place at the LeVay Home, in Edgartown, as it is a point of conten
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

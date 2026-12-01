@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1949-07-07"
       end: "1949-09-10"
@@ -364,17 +364,47 @@ people:
       role: "orchestrator"
       name: "Ramon Bastida"
       person_id: "91240"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ramon Bastida"
+      person_id: "91240"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ramon Bastida"
+      person_id: "91240"
     - department: "direction"
       role: "choreographer"
+      name: "Daniel Cordoba"
+      person_id: "20882"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Cordoba"
+      person_id: "20882"
+    - department: "direction"
+      role: "Choreographer"
       name: "Daniel Cordoba"
       person_id: "20882"
     - department: "design"
       role: "scenic designer"
       name: "Luis Marquez"
       person_id: "70132"
-  producers: []
+    - department: "design"
+      role: "Costume Design"
+      name: "Daniel Cordoba"
+      person_id: "20882"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Luis Marquez"
+      person_id: "70132"
+  producers:
+    - role: "Producer"
+      name: "Daniel Cordoba"
+      person_id: "20882"
   crew:
     - role: "stage manager"
+      name: "Miguel del Castillo"
+      person_id: "79560"
+    - role: "Stage Manager"
       name: "Miguel del Castillo"
       person_id: "79560"
   orchestra: []
@@ -432,7 +462,7 @@ sources:
 
 # Cabalgata
 
-*Original special · opened 07 July 1949 at the Broadway Theatre (Broadway), New York*
+*Original special · opened 07 July 1949 at the Broadway Theatre, New York*
 
 ## Run
 
@@ -440,11 +470,12 @@ sources:
 | --- | --- |
 | Opened | 1949-07-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-09-10 |
 | Performances | 76 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -508,10 +539,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Ramon Bastida |
+| Orchestrations | Ramon Bastida |
 | composer | Ramon Bastida |
 | orchestrator | Ramon Bastida |
 
@@ -519,22 +556,29 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Daniel Cordoba |
+| Director | Daniel Cordoba |
 | choreographer | Daniel Cordoba |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Daniel Cordoba |
+| Scenic Design | Luis Marquez |
 | scenic designer | Luis Marquez |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Daniel Cordoba |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Miguel del Castillo |
 | stage manager | Miguel del Castillo |
 
 ## Orchestra
@@ -545,6 +589,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Ramon Bastida |
+| Music Arrangements | Ramon Bastida |
+| Presenter | S Hurok |
 | presenter | S Hurok |
 
 ## Box Office

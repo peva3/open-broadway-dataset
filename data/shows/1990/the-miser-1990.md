@@ -13,13 +13,13 @@ dates:
   opening: "1990-10-11"
   closing: "1990-12-30"
 counts:
-  previews: null
+  previews: 23
   performances: 93
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1990-10-11"
       end: "1990-12-30"
@@ -142,7 +142,56 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Maitre Simon; Officer's Assistant"
+      performer: "Bill Buell"
+      person_id: "11058"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "La Fleche; Maitre Jacques"
+      performer: "Bill Buell"
+      person_id: "11058"
+      covers: null
+      start: null
+      end: null
+    - character: "Anselme; Police Officer"
+      performer: "Joseph Jamrog"
+      person_id: "59695"
+      covers: null
+      start: null
+      end: null
+    - character: "Harpagon"
+      performer: "John MacKay"
+      person_id: "58036"
+      covers: null
+      start: null
+      end: null
+    - character: "Dame Claude; Frosine"
+      performer: "Lucy Martin"
+      person_id: "70037"
+      covers: null
+      start: null
+      end: null
+    - character: "Elise; Marianne"
+      performer: "Jennifer Roblin"
+      person_id: "54593"
+      covers: null
+      start: null
+      end: null
+    - character: "Cleante; Valere"
+      performer: "Willis Sparks"
+      person_id: "111812"
+      covers: null
+      start: null
+      end: null
+    - character: "Brindavoine; La Merluche; Maitre Simon; Officer's Assistant"
+      performer: "John Tyrrell"
+      person_id: "58709"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -150,6 +199,18 @@ people:
       role: "director"
       name: "Stephen Porter"
       person_id: "101373"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Producing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "assistant to the costume designer"
       name: "Charlotte Yetman"
@@ -182,10 +243,33 @@ people:
       role: "assistant to the lighting designer"
       name: "Steven Rust"
       person_id: "101703"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Morgan"
+      person_id: "51938"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gail Brassard"
+      person_id: "37509"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mary Jo Dondlinger"
+      person_id: "75923"
+    - department: "design"
+      role: "Hair Design"
+      name: "Cynthia Demand"
+      person_id: "20196"
+    - department: "design"
+      role: "Assistant to the Set Designer"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "assistant stage manager"
       name: "Alex Scott"
@@ -193,6 +277,12 @@ people:
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
+    - role: "Production Stage Manager"
+      name: "Wm. Hare"
+      person_id: "pbp-wmhare"
+    - role: "Assistant Stage Manager"
+      name: "Alex Scott"
+      person_id: "2545"
   orchestra: []
   replacements: []
 box_office:
@@ -313,11 +403,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -344,7 +432,7 @@ sources:
 
 # The Miser
 
-*Revival play · opened 11 October 1990 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 11 October 1990 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -358,11 +446,12 @@ The characters break the fourth wall by speaking to the audience, though the oth
 | --- | --- |
 | Opened | 1990-10-11 |
 | Previewed from | — |
+| Previews | 23 |
 | Closed | 1990-12-30 |
 | Performances | 93 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -384,6 +473,7 @@ No pre-Broadway engagement recorded.
 | La Fleche | Adam Redfield |
 | La Merluche | Joseph Jamrog |
 | Maitre Jacques | John Christopher Jones |
+| Maitre Simon; Officer's Assistant | Bill Buell |
 | Marianne | Tracy Sallows |
 | Officer's Assistant | Bill Buell |
 | Officer's Assistant | John Tyrrell |
@@ -394,7 +484,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anselme; Police Officer | Joseph Jamrog | Understudy/Swing |
+| Brindavoine; La Merluche; Maitre Simon; Officer's Assistant | John Tyrrell | Understudy/Swing |
+| Cleante; Valere | Willis Sparks | Understudy/Swing |
+| Dame Claude; Frosine | Lucy Martin | Understudy/Swing |
+| Elise; Marianne | Jennifer Roblin | Understudy/Swing |
+| Harpagon | John MacKay | Understudy/Swing |
+| La Fleche; Maitre Jacques | Bill Buell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -404,12 +506,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Stephen Porter |
+| Producing Director | Paul Libin |
 | director | Stephen Porter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Set Designer | Ted LeFevre |
+| Costume Design | Gail Brassard |
+| Hair Design | Cynthia Demand |
+| Lighting Design | Mary Jo Dondlinger |
+| Scenic Design | James Morgan |
 | assistant to scenic designer | Steven Perry |
 | assistant to the costume designer | Charlotte Yetman |
 | assistant to the lighting designer | Steven Rust |
@@ -423,6 +533,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Susan Elrod |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Susan Chicoine |
+| Producer | Circle in the Square |
 | advertising | The Golden Group |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Susan Elrod |
@@ -434,6 +550,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alex Scott |
+| Production Stage Manager | Wm. Hare |
 | assistant stage manager | Alex Scott |
 | production stage manager | Hare |
 
@@ -445,6 +563,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | John Wood |
+| Voice and Speech Consultant | KC Ligon |
+| Writer | Molière |
 | playwright | Molière |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -493,12 +614,9 @@ Harpagon sees Cléante kissing Mariane's hand and suspects that something is hap
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

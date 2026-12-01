@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1937-12-28"
       end: null
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rev. Barnabas Harpie"
+      performer: "Thomas Gomez"
+      person_id: "104488"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,12 +129,35 @@ people:
       role: "composer (incidental music)"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "direction"
+      role: "Staging"
+      name: "Richard Carlson"
+      person_id: "92579"
+    - department: "direction"
+      role: "Staging"
+      name: "Elsa Moses"
+      person_id: "30256"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Boris Aronson"
+      person_id: "12475"
   producers:
     - role: "producer"
+      name: "Elsa Moses"
+      person_id: "30256"
+    - role: "Producer"
       name: "Elsa Moses"
       person_id: "30256"
   crew: []
@@ -188,7 +218,7 @@ sources:
 
 # Western Waters
 
-*Unknown · opened 28 December 1937 at the Hudson Theatre (Broadway), New York*
+*Unknown · opened 28 December 1937 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -196,11 +226,12 @@ sources:
 | --- | --- |
 | Opened | 1937-12-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -222,6 +253,7 @@ No pre-Broadway engagement recorded.
 | Josiah Cutler | Thomas Chalmers |
 | Kaintuck | Van Heflin |
 | Penelope | Joan Wheeler |
+| Rev. Barnabas Harpie | Thomas Gomez |
 | Rev. Barnabus Harpie | S Thomas Gomez |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -230,26 +262,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Lehman Engel |
 | composer (incidental music) | Lehman Engel |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Elsa Moses, Richard Carlson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Boris Aronson |
+| Scenic Design | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Elsa Moses |
 | producer | Elsa Moses |
 
 ## Stage Crew
@@ -264,6 +306,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Richard Carlson |
 | playwright | Richard Carlson |
 
 ## Box Office

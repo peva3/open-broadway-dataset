@@ -254,7 +254,132 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Agent Branton"
+      performer: "Joseph Cassidy"
+      person_id: "59480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agent Cod"
+      performer: "Timothy McCuen Piggee"
+      person_id: "105083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agent Dollar"
+      performer: "Brandon Sean Wardell"
+      person_id: "12671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Aleksandr Ivan Pevec"
+      person_id: "pbp-aleksandrivanpevec"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cheryl Ann; Ensemble"
+      performer: "Rachelle Rak"
+      person_id: "90894"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Frank Abagnale, Jr."
+      performer: "Jay Armstrong Johnson"
+      person_id: "53235"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Sara Andreas"
+      person_id: "98600"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Agent Carl Hanratty; Roger Strong"
+      performer: "Will Erat"
+      person_id: "109950"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Nick Kenkel"
+      person_id: "84677"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kristin Piro"
+      person_id: "64166"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Abagnale, Jr."
+      performer: "Brandon Sean Wardell"
+      person_id: "12671"
+      covers: null
+      start: null
+      end: null
+    - character: "Agent Carl Hanratty"
+      performer: "Joseph Cassidy"
+      person_id: "59480"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Abagnale, Sr."
+      performer: "Bob Gaynor"
+      person_id: "11999"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Abagnale, Sr.; Roger Strong"
+      performer: "Michael X Martin"
+      person_id: "79304"
+      covers: null
+      start: null
+      end: null
+    - character: "Paula Abagnale"
+      performer: "Rachelle Rak"
+      person_id: "90894"
+      covers: null
+      start: null
+      end: null
+    - character: "Paula Abagnale"
+      performer: "Angie Schworer"
+      person_id: "5039"
+      covers: null
+      start: null
+      end: null
+    - character: "Brenda Strong"
+      performer: "Alex Ellis"
+      person_id: "2480"
+      covers: null
+      start: null
+      end: null
+    - character: "Brenda Strong"
+      performer: "Katie Webber"
+      person_id: "62777"
+      covers: null
+      start: null
+      end: null
+    - character: "Carol Strong"
+      performer: "Jennifer Frankel"
+      person_id: "54524"
+      covers: null
+      start: null
+      end: null
+    - character: "Carol Strong"
+      performer: "Lisa Gajda"
+      person_id: "67984"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -270,6 +395,26 @@ people:
       role: "lyricist"
       name: "Scott Wittman"
       person_id: "99090"
+    - department: "music"
+      role: "Music Director"
+      name: "John McDaniel"
+      person_id: "58107"
+    - department: "music"
+      role: "Conductor"
+      name: "John McDaniel"
+      person_id: "58107"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Lon Hoyt"
+      person_id: "68464"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Marc Shaiman"
+      person_id: "72057"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Larry Blank"
+      person_id: "64649"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -286,6 +431,38 @@ people:
       role: "associate director"
       name: "Matt Lenz"
       person_id: "76598"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerry Mitchell"
+      person_id: "54992"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Matt Lenz"
+      person_id: "76598"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Joey Pizzi"
+      person_id: "56667"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Nick Kenkel"
+      person_id: "84677"
+    - department: "direction"
+      role: "5th Avenue Theatre Executive Producer and Artistic Director"
+      name: "David Armstrong"
+      person_id: "21501"
+    - department: "direction"
+      role: "5th Avenue Theatre Managing Director"
+      name: "Bernadine Griffin"
+      person_id: "9564"
+    - department: "direction"
+      role: "5th Avenue Theatre Producing Director"
+      name: "Bill Berry"
+      person_id: "11042"
     - department: "design"
       role: "associate lighting designer"
       name: "Aaron Spivey"
@@ -326,6 +503,78 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Wig & Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Andrew Keister"
+      person_id: "4733"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Associate Hair & Wig Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Associate Hair & Wig Designer"
+      name: "Edward J Wilson"
+      person_id: "28014"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Ann Bartek"
+      person_id: "pbp-annbartek"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Charles Corcoran"
+      person_id: "16117"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Todd Ivins"
+      person_id: "pbp-toddivins"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Kathleen Dobbins"
+      person_id: "62466"
   producers:
     - role: "associate producer"
       name: "Brian Smith"
@@ -339,6 +588,75 @@ people:
     - role: "producer (world premiere)"
       name: "The 5th Avenue Theatre (david Armstrong"
       person_id: "103658"
+    - role: "Producer"
+      name: "Margo Lion"
+      person_id: "72856"
+    - role: "Producer"
+      name: "Hal Luftig"
+      person_id: "42913"
+    - role: "Producer"
+      name: "Stacey Mindich"
+      person_id: "100745"
+    - role: "Producer"
+      name: "Yasuhiro Kawana"
+      person_id: "112247"
+    - role: "Producer"
+      name: "Zeilinger Productions"
+      person_id: "112536"
+    - role: "Producer"
+      name: "The Rialto Group"
+      person_id: "pbp-therialtogroup"
+    - role: "Producer, The Rialto Group"
+      name: "Carl Moellenberg"
+      person_id: "pbp-carlmoellenberg"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Michael Watt"
+      person_id: "79281"
+    - role: "Producer"
+      name: "Barbara &amp; Buddy Freitag"
+      person_id: "pbp-barbaraampbuddyfreitag"
+    - role: "Producer"
+      name: "Jay and Cindy Gutterman"
+      person_id: "pbp-jayandcindygutterman"
+    - role: "Producer"
+      name: "Pittsburgh CLO"
+      person_id: "pbp-pittsburghclo"
+    - role: "Producer"
+      name: "Elizabeth Williams"
+      person_id: "29807"
+    - role: "Producer"
+      name: "Johnny Roscoe Productions"
+      person_id: "pbp-johnnyroscoeproductions"
+    - role: "Producer"
+      name: "Van Dean"
+      person_id: "pbp-vandean"
+    - role: "Producer"
+      name: "Fakston Productions"
+      person_id: "pbp-fakstonproductions"
+    - role: "Producer"
+      name: "Solshay Productions"
+      person_id: "pbp-solshayproductions"
+    - role: "Producer"
+      name: "Patty Baker"
+      person_id: "pbp-pattybaker"
+    - role: "Producer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - role: "Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Producer"
+      name: "Warren Trepp"
+      person_id: "109555"
+    - role: "Associate Producer"
+      name: "Brian Smith"
+      person_id: "12955"
+    - role: "Associate Producer"
+      name: "T. Rick Hayashi"
+      person_id: "pbp-trickhayashi"
   crew:
     - role: "stage manager"
       name: "Andrea O Saraffian"
@@ -346,6 +664,15 @@ people:
     - role: "production stage manager"
       name: "Rolt Smith"
       person_id: "95559"
+    - role: "Production Stage Manager"
+      name: "Rolt Smith"
+      person_id: "95559"
+    - role: "Stage Manager"
+      name: "Andrea Saraffian"
+      person_id: "4600"
+    - role: "Assistant Stage Manager"
+      name: "Lisa Ann Chernoff"
+      person_id: "pbp-lisaannchernoff"
   orchestra:
     - instrument: "trombone"
       performer: "Alan Ferber"
@@ -390,6 +717,70 @@ people:
     - instrument: "bass"
       performer: "Vincent Fay"
       person_id: "107420"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Lon Hoyt"
+      person_id: "68464"
+      chair: null
+    - instrument: "Bass"
+      performer: "Vince Fay"
+      person_id: "107379"
+      chair: null
+    - instrument: "Cello"
+      performer: "Clay C Ruede"
+      person_id: "18892"
+      chair: null
+    - instrument: "Drums"
+      performer: "Clint de Ganon"
+      person_id: "19149"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Larry Saltzman"
+      person_id: "64790"
+      chair: null
+    - instrument: "Keyboard/Guitar"
+      performer: "Brian Koonin"
+      person_id: "12891"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Jason Sherbundy"
+      person_id: "53188"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Joe Passaro"
+      person_id: "56456"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Alan Ferber"
+      person_id: "1811"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dave Trigg"
+      person_id: "21456"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Trevor Neumann"
+      person_id: "106146"
+      chair: null
+    - instrument: "Violin"
+      performer: "Belinda Whitney"
+      person_id: "9025"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Alden Banta"
+      person_id: "2356"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Todd Groves"
+      person_id: "105229"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Synthlink LLC"
+      person_id: "pbp-synthlinkllc"
       chair: null
   replacements: []
 box_office:
@@ -610,10 +1001,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -652,6 +1042,7 @@ After a tryout musical performance in Seattle in 2009, Catch Me If You Can opene
 | --- | --- |
 | Opened | 2011-04-10 |
 | Previewed from | 2011-03-11 |
+| Previews | unknown |
 | Closed | 2011-09-04 |
 | Performances | 166 |
 | Intermissions | 1 |
@@ -668,10 +1059,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Agent Branton | Joe Cassidy |
+| Agent Branton | Joseph Cassidy |
 | Agent Carl Hanratty | Norbert Leo Butz |
+| Agent Cod | Timothy McCuen Piggee |
+| Agent Dollar | Brandon Sean Wardell |
 | Agent Dollar | Brandon Wardell |
 | Brenda Strong | Kerry Butler |
 | Carol Strong | Linda Hart |
+| Cheryl Ann; Ensemble | Rachelle Rak |
 | Ensemble | Timothy McCuen Piggee |
 | Ensemble | Bob Gaynor |
 | Ensemble | Candace Marie Woods |
@@ -690,6 +1085,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rachelle Rak |
 | Ensemble | Sabrina Sloan |
 | Ensemble | Sarrah Strimel |
+| Ensemble | Aleksandr Ivan Pevec |
 | Frank Abagnale, Jr. | Aaron Tveit |
 | Frank Abagnale, Jr. | Jay Armstrong Johnson |
 | Frank Abagnale, Sr. | Tom Wopat |
@@ -704,12 +1100,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agent Carl Hanratty | Joseph Cassidy | Understudy/Swing |
+| Brenda Strong | Alex Ellis | Understudy/Swing |
+| Brenda Strong | Katie Webber | Understudy/Swing |
+| Carol Strong | Jennifer Frankel | Understudy/Swing |
+| Carol Strong | Lisa Gajda | Understudy/Swing |
+| Frank Abagnale, Jr. | Brandon Sean Wardell | Understudy/Swing |
+| Frank Abagnale, Jr. | Jay Armstrong Johnson | Understudy/Swing |
+| Frank Abagnale, Sr. | Bob Gaynor | Understudy/Swing |
+| Frank Abagnale, Sr.; Roger Strong | Michael X Martin | Understudy/Swing |
+| Paula Abagnale | Angie Schworer | Understudy/Swing |
+| Paula Abagnale | Rachelle Rak | Understudy/Swing |
+| Swing | Kristin Piro | Understudy/Swing |
+| Swing | Nick Kenkel | Understudy/Swing |
+| Swing | Sara Andreas | Understudy/Swing |
+| Swing; Agent Carl Hanratty; Roger Strong | Will Erat | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Lon Hoyt |
+| Conductor | John McDaniel |
+| Music Director | John McDaniel |
+| Orchestrations | Larry Blank, Marc Shaiman |
 | conductor | John McDaniel |
 | lyricist | Scott Wittman |
 | orchestrator | Marc Shaiman |
@@ -718,6 +1138,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 5th Avenue Theatre Executive Producer and Artistic Director | David Armstrong |
+| 5th Avenue Theatre Managing Director | Bernadine Griffin |
+| 5th Avenue Theatre Producing Director | Bill Berry |
+| Associate Choreographer | Joey Pizzi, Nick Kenkel |
+| Associate Director | Matt Lenz |
+| Choreographer | Jerry Mitchell |
+| Director | Jack O'Brien |
 | associate choreographer | Joey Pizzi |
 | associate director | Matt Lenz |
 | choreographer | Jerry Mitchell |
@@ -727,6 +1154,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Rachel Attridge |
+| Assistant Lighting Designer | Kathleen Dobbins |
+| Assistant Set Designer | Ann Bartek, Charles Corcoran, Richard Jaris, Todd Ivins |
+| Associate Costume Designer | Martha Bromelmeier |
+| Associate Hair & Wig Designer | Edward J Wilson, Giovanna Calabretta |
+| Associate Lighting Designer | Aaron Spivey |
+| Associate Set Designer | Todd Potter |
+| Associate Sound Designer | Andrew Keister, Walter Trarbach |
+| Costume Design | William Ivey Long |
+| Lighting Design | Kenneth Posner |
+| Scenic Design | David Rockwell |
+| Sound Design | Steve Canyon Kennedy |
+| Wig & Hair Design | Paul Huntley |
 | associate costume designer | Martha Bromelmeier |
 | associate hair and wig designer | Edward J Wilson |
 | associate lighting designer | Aaron Spivey |
@@ -742,6 +1182,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Katrina Elliott |
+| Associate Producer | Brian Smith, T. Rick Hayashi |
+| Casting | Telsey + Company |
+| Company Manager | James Lawson |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | The Hartman Group |
+| Marketing | SpotCo |
+| Online Marketing | Situation Interactive |
+| Press Representative | Alyssa Hart, Leslie Papa, Michael Hartman |
+| Producer | Barbara &amp; Buddy Freitag, Elizabeth Williams, Fakston Productions, Hal Luftig, Jay and Cindy Gutterman, Johnny Roscoe Productions, Margo Lion, Michael Watt, Nederlander Presentations Inc, Patty Baker, Pittsburgh CLO, Richard Winkler, Solshay Productions, Stacey Mindich, The Araca Group, The Rialto Group, Van Dean, Warren Trepp, Yasuhiro Kawana, Zeilinger Productions |
+| Producer, The Rialto Group | Carl Moellenberg |
 | advertising | Inc. Spotco |
 | associate producer | Brian Smith |
 | casting | Telsey + Company |
@@ -756,6 +1208,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lisa Ann Chernoff |
+| Production Stage Manager | Rolt Smith |
+| Stage Manager | Andrea Saraffian |
 | production stage manager | Rolt Smith |
 | stage manager | Andrea O Saraffian |
 
@@ -763,6 +1218,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Vince Fay |
+| Cello | Clay C Ruede |
+| Drums | Clint de Ganon |
+| Guitar | Larry Saltzman |
+| Keyboard Programmer | Synthlink LLC |
+| Keyboard/Guitar | Brian Koonin |
+| Keyboards | Jason Sherbundy, Lon Hoyt |
+| Percussion | Joe Passaro |
+| Trombone | Alan Ferber |
+| Trumpet | Dave Trigg, Trevor Neumann |
+| Violin | Belinda Whitney |
+| Woodwinds | Alden Banta, Rick Heckman, Todd Groves |
 | bass | Vincent Fay |
 | cello | Clay Reude |
 | drums | Clint de Ganon |
@@ -779,6 +1246,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Arrangements | Marc Shaiman |
+| Based on the Motion Picture by | DreamWorks |
+| Book | Terrence McNally |
+| Concert Master | Rick Dolan |
+| Dance Captain | Nick Kenkel |
+| Lyrics | Marc Shaiman, Scott Wittman |
+| Music | Marc Shaiman |
+| Music Coordinator | John Miller |
+| Music Preparation Services | JoAnn Kane Music Service |
+| Originating Theatre | The 5th Avenue Theatre |
+| Photographer | Joan Marcus |
+| Produced in Association with | Amuse Inc, Barry Feirstein, Cathy Chernoff, Jamie deRoy, Joan Stein, Jon Murray, Kate Lear, Loraine Alterman Boyle, Matthew &amp; Joseph Deitch, Paula Herold, Rainerio J. Reyes, Remmel T. Dickinson, Rodney Rigby, Stephanie P McClelland, The 5th Avenue Theatre |
+| Rehearsal Pianist | Jason Sherbundy, Seth Farber |
+| Technical Supervisor | Christopher C Smith |
 | bookwriter | Terrence McNally |
 | concert master | Rick Dolan |
 | production assistant | Carly J Price |
@@ -836,11 +1317,9 @@ Hanratty is still searching for Frank, going through missing person reports ("Li
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

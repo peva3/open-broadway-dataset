@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-02-03"
-  closing: null
+  closing: "1930-05-01"
 counts:
   previews: null
   performances: 114
@@ -22,7 +22,7 @@ venues:
     - name: "Plymouth Theatre"
       city: "New York"
       start: "1930-02-03"
-      end: null
+      end: "1930-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pierre; Pierre"
+      performer: "Pierre D'Ennery"
+      person_id: "90159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marta"
+      performer: "Anna Lubow"
+      person_id: "5610"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,7 +136,14 @@ people:
       role: "director (staging)"
       name: "Arthur Hopkins"
       person_id: "7072"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Hopkins"
+      person_id: "7072"
+  producers:
+    - role: "Producer"
+      name: "Arthur Hopkins"
+      person_id: "7072"
   crew: []
   orchestra: []
   replacements: []
@@ -159,7 +180,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -189,12 +209,13 @@ sources:
 | --- | --- |
 | Opened | 1930-02-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-05-01 |
 | Performances | 114 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Plymouth Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -212,9 +233,11 @@ No pre-Broadway engagement recorded.
 | Les Crawford | Donald Ogden Stewart |
 | Liz Crawford | Corinne Ross |
 | Lyman Patterson | George MacQuarrie |
+| Marta | Anna Lubow |
 | Marta | Anne Lubow |
 | Mrs. Jaffrey | Ada Potter |
 | Pierre | Pierre D'Ennery |
+| Pierre; Pierre | Pierre D'Ennery |
 | Sara Jaffrey | Hope Williams |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -222,6 +245,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -231,6 +258,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Hopkins |
 | director (staging) | Arthur Hopkins |
 
 ## Design
@@ -239,7 +267,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Arthur Hopkins |
 
 ## Stage Crew
 
@@ -253,6 +283,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Donald Ogden Stewart |
 | playwright | Donald Ogden Stewart |
 
 ## Box Office
@@ -273,7 +304,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

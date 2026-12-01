@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1947-02-04"
       end: "1948-02-07"
@@ -97,12 +97,28 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "design"
       role: "lighting designer"
       name: "Frederick Fox"
       person_id: "36919"
     - department: "design"
       role: "costume designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
       name: "Lucinda Ballard"
       person_id: "69975"
   producers:
@@ -112,6 +128,12 @@ people:
     - role: "producer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - role: "Producer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - role: "Producer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
   crew: []
   orchestra: []
   replacements: []
@@ -197,7 +219,7 @@ sources:
 
 # John Loves Mary
 
-*Original play · opened 04 February 1947 at the Booth Theatre (Broadway), New York*
+*Original play · opened 04 February 1947 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -209,11 +231,12 @@ John Loves Mary is a 1949 comedy film directed by David Butler and written by He
 | --- | --- |
 | Opened | 1947-02-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-02-07 |
 | Performances | 423 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -240,18 +263,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Joshua Logan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | costume designer | Lucinda Ballard |
 | lighting designer | Frederick Fox |
 
@@ -259,6 +291,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Oscar Hammerstein II, Richard Rodgers |
 | producer | Richard Rodgers |
 | producer (in association with) | Joshua Logan |
 
@@ -274,6 +307,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Joshua Logan |
+| Writer | Norman Krasna |
 | playwright | Norman Krasna |
 
 ## Box Office

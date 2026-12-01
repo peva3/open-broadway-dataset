@@ -1409,6 +1409,1007 @@ people:
       start: null
       end: null
       note: null
+    - character: "Radio Announcer; Choral Group"
+      performer: "Sgt. John Ademy"
+      person_id: "pbp-sgtjohnademy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sid Green"
+      performer: "Cpl. Jerry Hilliard Adler"
+      person_id: "pbp-cpljerryhilliardadler"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Payne"
+      performer: "Cpl. Edward Ashley"
+      person_id: "pbp-cpledwardashley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mayor"
+      performer: "Capt. Sidney Bassler"
+      person_id: "pbp-captsidneybassler"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Minister"
+      performer: "Richard Beach"
+      person_id: "92508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Blakely"
+      performer: "Don Beddoe"
+      person_id: "pbp-donbeddoe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Jordan"
+      performer: "Capt. Raye Bidwell"
+      person_id: "pbp-captrayebidwell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Jules Hudson"
+      performer: "Whitner Bissell"
+      person_id: "109799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick Talbert"
+      performer: "Sgt. David Calvin"
+      person_id: "pbp-sgtdavidcalvin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gordon Cantrell"
+      performer: "Ira Cirker"
+      person_id: "48352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chaplain"
+      performer: "Cpl. Fred Cotton"
+      person_id: "pbp-cplfredcotton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allan Ross"
+      performer: "Marc Daniels"
+      person_id: "71993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Michaelson"
+      performer: "Tom Dillon"
+      person_id: "105357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Russell Chandler; Ensemble"
+      performer: "Cpl. Russell  W. Drewes"
+      person_id: "pbp-cplrussellwdrewes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milton Benson"
+      performer: "Pvt. Michael Duane"
+      person_id: "pbp-pvtmichaelduane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sid Marshall; Choral Group"
+      performer: "David Durston"
+      person_id: "99416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Larsen"
+      performer: "Pvt. John Elliott"
+      person_id: "pbp-pvtjohnelliott"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A. L. Simpson"
+      performer: "Sgt. Gilbert Frye"
+      person_id: "pbp-sgtgilbertfrye"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gordon Williams; Choral Group; Ensemble"
+      performer: "Hayes Gordon"
+      person_id: "90507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Cassidy"
+      performer: "Pvt. Bert Hicks"
+      person_id: "pbp-pvtberthicks"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Rayburn"
+      performer: "1st Lt. George Hoffmann"
+      person_id: "pbp-1stltgeorgehoffmann"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave Anderson"
+      performer: "Sgt. Rune Hultman"
+      person_id: "pbp-sgtrunehultman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Slater"
+      performer: "Sgt. Frank Kane"
+      person_id: "pbp-sgtfrankkane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. McCarthy"
+      performer: "Pvt. Paul Kaye"
+      person_id: "pbp-pvtpaulkaye"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gilbert Paxton"
+      performer: "Pvt. John R. Kearney"
+      person_id: "pbp-pvtjohnrkearney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Kelly"
+      performer: "Ray McDonald"
+      person_id: "91578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mack Hall"
+      performer: "Pfc. Edward McMahon"
+      person_id: "pbp-pfcedwardmcmahon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Morse"
+      performer: "Pvt. Ray Merrill"
+      person_id: "pbp-pvtraymerrill"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain McIntyre"
+      performer: "Gary Merrill"
+      person_id: "90501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Browning"
+      performer: "Pvt. Barry Mitchell"
+      person_id: "pbp-pvtbarrymitchell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Ried"
+      performer: "Pvt. Kent  Morrison"
+      person_id: "pbp-pvtkentmorrison"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Gregg"
+      performer: "Pvt. William Nash"
+      person_id: "pbp-pvtwilliamnash"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick Bush"
+      performer: "Pvt. Cy  Perkins"
+      person_id: "pbp-pvtcyperkins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Everett"
+      performer: "Sgt. Edward Reardon"
+      person_id: "pbp-sgtedwardreardon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mark Walton; Choral Group"
+      performer: "Donald Richards"
+      person_id: "24359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Glenn Barrows"
+      performer: "Archie Robbins"
+      person_id: "82648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al Black; Choral Group"
+      performer: "Danny Scholl"
+      person_id: "21203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal Regan; Choral Group"
+      performer: "John Tyers"
+      person_id: "90522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lee"
+      performer: "Sgt. Victor Young"
+      person_id: "pbp-sgtvictoryoung"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Pvt. John Andes"
+      person_id: "pbp-pvtjohnandes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Cpl. Richard Annis"
+      person_id: "pbp-cplrichardannis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Edward Ashley"
+      person_id: "pbp-mrsedwardashley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Cpl. Etienne Bauer"
+      person_id: "pbp-cpletiennebauer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Barbara Williams"
+      person_id: "8421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Ken Black"
+      person_id: "63140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pvt. Robert Blakeman"
+      person_id: "pbp-pvtrobertblakeman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Robert I. Braun"
+      person_id: "pbp-mrsrobertibraun"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Sgt. Horace Brynolfson"
+      person_id: "pbp-sgthoracebrynolfson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pfc. Thomas Burdick"
+      person_id: "pbp-pfcthomasburdick"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pfc. James Burke"
+      person_id: "pbp-pfcjamesburke"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. William Cahan"
+      person_id: "pbp-mrswilliamcahan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cpl. Robert Cantell"
+      person_id: "pbp-cplrobertcantell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Sgt. Frank Chamberlin"
+      person_id: "pbp-sgtfrankchamberlin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pfc. Dick Chandlee"
+      person_id: "pbp-pfcdickchandlee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Tom Charlesworth"
+      person_id: "105331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Thomas Charlesworth"
+      person_id: "pbp-mrsthomascharlesworth"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group"
+      performer: "Pvt. Eugene Conley"
+      person_id: "pbp-pvteugeneconley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Mario Lanza"
+      person_id: "73926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sgt. Howard Cranford"
+      person_id: "pbp-sgthowardcranford"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Mark Daniels"
+      person_id: "pbp-mrsmarkdaniels"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "SSgt Frank Davis"
+      person_id: "97717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Pfc. John Deane"
+      person_id: "pbp-pfcjohndeane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Milton Douglas"
+      person_id: "pbp-mrsmiltondouglas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Milton Douglas"
+      person_id: "82783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Michael Duane"
+      person_id: "pbp-mrsmichaelduane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pvt. George Edwards"
+      person_id: "pbp-pvtgeorgeedwards"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Frank Egan"
+      person_id: "85"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. James Engler"
+      person_id: "pbp-mrsjamesengler"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cpl. Tommy  Farrell"
+      person_id: "pbp-cpltommyfarrell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Abe Feder"
+      person_id: "pbp-mrsabefeder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Arthur Finne"
+      person_id: "pbp-mrsarthurfinne"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Pvt. Arthur Finne"
+      person_id: "pbp-pvtarthurfinne"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "John Ford"
+      person_id: "90518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Sgt. D.J. Fradenburg"
+      person_id: "pbp-sgtdjfradenburg"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Sgt. Carl Fredrickson"
+      person_id: "pbp-sgtcarlfredrickson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Gilbert Frye"
+      person_id: "pbp-mrsgilbertfrye"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pvt. Dave Gaber"
+      person_id: "pbp-pvtdavegaber"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "SSgt Gordon Gaines"
+      person_id: "97718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Cpl. Charles Gavek"
+      person_id: "pbp-cplcharlesgavek"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Thomas Grace"
+      person_id: "104490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Thomas Grace"
+      person_id: "pbp-mrsthomasgrace"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pvt. A. L. Green"
+      person_id: "pbp-pvtalgreen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pfc. John  Green"
+      person_id: "pbp-pfcjohngreen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Sgt. George Griffin"
+      person_id: "pbp-sgtgeorgegriffin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Dick Hogan"
+      person_id: "pbp-mrsdickhogan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Cpl. Donald Hultgren"
+      person_id: "pbp-cpldonaldhultgren"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pvt. Milton Hultgren"
+      person_id: "pbp-pvtmiltonhultgren"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pfc. Alan Jason"
+      person_id: "pbp-pfcalanjason"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. William Justice"
+      person_id: "pbp-mrswilliamjustice"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pvt. William Justice"
+      person_id: "pbp-pvtwilliamjustice"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Herman Kantor"
+      person_id: "pbp-mrshermankantor"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Paul Kaye"
+      person_id: "pbp-mrspaulkaye"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Alfred Kunz"
+      person_id: "2993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Stuart Langley"
+      person_id: "pbp-mrsstuartlangley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Chapman; Choral Group"
+      performer: "Stuart Langley"
+      person_id: "101847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Larmore"
+      person_id: "51787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Cpl. John Lawler"
+      person_id: "pbp-cpljohnlawler"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group"
+      performer: "Pvt. John Macmillan"
+      person_id: "pbp-pvtjohnmacmillan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. John Macmillan"
+      person_id: "pbp-mrsjohnmacmillan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Pvt. Louis J. Magyar"
+      person_id: "pbp-pvtlouisjmagyar"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pfc. James Mattingly"
+      person_id: "pbp-pfcjamesmattingly"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pfc. Robert Mauch"
+      person_id: "pbp-pfcrobertmauch"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pfc. William Mauch"
+      person_id: "pbp-pfcwilliammauch"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Edward McMahon"
+      person_id: "pbp-mrsedwardmcmahon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Norman Mendelson"
+      person_id: "pbp-mrsnormanmendelson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Pfc. Norman M. Mendelson"
+      person_id: "pbp-pfcnormanmmendelson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Gary Merrill"
+      person_id: "pbp-mrsgarymerrill"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. William Neil"
+      person_id: "pbp-mrswilliamneil"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group"
+      performer: "Cpl. Eugene Nelson"
+      person_id: "pbp-cpleugenenelson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Cpl. James Polack"
+      person_id: "pbp-cpljamespolack"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Sgt. Jack Proctor"
+      person_id: "pbp-sgtjackproctor"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "James Rafferty"
+      person_id: "90514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Sgt. Salvatore Randazzo"
+      person_id: "pbp-sgtsalvatorerandazzo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Earl Redding"
+      person_id: "26424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ellanora Needles"
+      person_id: "pbp-ellanoraneedles"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Carroll Riddle"
+      person_id: "pbp-mrscarrollriddle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "1st Lt. Carroll C. Riddle"
+      person_id: "pbp-1stltcarrollcriddle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Archie Robbins"
+      person_id: "pbp-mrsarchierobbins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Rose"
+      person_id: "94753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Pvt. Emanuel Rosenberg"
+      person_id: "pbp-pvtemanuelrosenberg"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pfc. David Scott"
+      person_id: "pbp-pfcdavidscott"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Sgt. Wilbur Sheibels"
+      person_id: "pbp-sgtwilbursheibels"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Pfc. Douglas Sibole"
+      person_id: "pbp-pfcdouglassibole"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pvt. Dan Stanley"
+      person_id: "pbp-pvtdanstanley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Pvt. Robert Stevens"
+      person_id: "pbp-pvtrobertstevens"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Julian Stockdale"
+      person_id: "pbp-mrsjulianstockdale"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pvt. Julian Stockdale"
+      person_id: "pbp-pvtjulianstockdale"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Claude Stroud"
+      person_id: "pbp-mrsclaudestroud"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cpl. Frederick Sullivan"
+      person_id: "pbp-cplfredericksullivan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Elliot Sullivan"
+      person_id: "pbp-mrselliotsullivan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cpl. David Sureck"
+      person_id: "pbp-cpldavidsureck"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pfc. Forrest Thompson"
+      person_id: "pbp-pfcforrestthompson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pfc. James Thompson"
+      person_id: "pbp-pfcjamesthompson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Kenneth Utt"
+      person_id: "89528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Pvt. Howard Vanderberg"
+      person_id: "pbp-pvthowardvanderberg"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Pvt. George Wainwright"
+      person_id: "pbp-pvtgeorgewainwright"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Cpl. Finley Walker"
+      person_id: "pbp-cplfinleywalker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Sgt. Fred Weisberg"
+      person_id: "pbp-sgtfredweisberg"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Sgt. Frank Whitmore"
+      person_id: "pbp-sgtfrankwhitmore"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mrs. Robert Willey"
+      person_id: "pbp-mrsrobertwilley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pvt. Jack Willey"
+      person_id: "pbp-pvtjackwilley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Ensemble"
+      performer: "Cpl. Joseph Williams"
+      person_id: "pbp-cpljosephwilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sgt. Jerome Zimmerman"
+      person_id: "pbp-sgtjeromezimmerman"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -1437,6 +2438,38 @@ people:
       role: "assistant musical director"
       name: "MSgt Norman Leyden"
       person_id: "70886"
+    - department: "music"
+      role: "Choral Director"
+      name: "Leonard De Paur"
+      person_id: "87"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Norman Leyden"
+      person_id: "pbp-normanleyden"
+    - department: "music"
+      role: "Conductor"
+      name: "David Rose"
+      person_id: "69708"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Crawford"
+      person_id: "pbp-robertcrawford"
+    - department: "music"
+      role: "Composer"
+      name: "Carmen Dragon"
+      person_id: "pbp-carmendragon"
+    - department: "music"
+      role: "Composer"
+      name: "Franz Gruber"
+      person_id: "pbp-franzgruber"
+    - department: "music"
+      role: "Composer"
+      name: "Joseph Mohr"
+      person_id: "pbp-josephmohr"
+    - department: "music"
+      role: "Incidental Music"
+      name: "David Rose"
+      person_id: "69708"
     - department: "direction"
       role: "publicity director"
       name: "Bill Doll"
@@ -1445,6 +2478,18 @@ people:
       role: "director"
       name: "Moss Hart"
       person_id: "81986"
+    - department: "direction"
+      role: "Director"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Bill Doll"
+      person_id: "11105"
+    - department: "direction"
+      role: "Executive Director of the Army Air Forces Show"
+      name: "Lt. Col. Dudley S. Dean"
+      person_id: "pbp-ltcoldudleysdean"
     - department: "design"
       role: "assistant lighting designer"
       name: "SSgt Ralph Alswang"
@@ -1461,10 +2506,29 @@ people:
       role: "costume designer"
       name: "Howard Shoup"
       person_id: "99430"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sgt. Howard Shoup"
+      person_id: "pbp-sgthowardshoup"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Abe Feder"
+      person_id: "99410"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The U.S. Army Air Forces"
+      person_id: "pbp-theusarmyairforces"
   crew:
     - role: "production manager"
       name: "Irving P. Lazar"
@@ -1478,10 +2542,50 @@ people:
     - role: "assistant stage manager"
       name: "Irving Pincus"
       person_id: "99431"
+    - role: "Production Manager"
+      name: "Irving Paul Lazar"
+      person_id: "pbp-irvingpaullazar"
+    - role: "Production Manager"
+      name: "1st. Lt. Benjamin Landis"
+      person_id: "pbp-1stltbenjaminlandis"
+    - role: "Stage Manager"
+      name: "Jerome Whyte"
+      person_id: "90515"
+    - role: "1st Assistant Stage Manager"
+      name: "Charles Atkin"
+      person_id: "99413"
+    - role: "Assistant Stage Manager"
+      name: "Herman Kantor"
+      person_id: "82735"
+    - role: "Assistant Stage Manager"
+      name: "Emery Battis"
+      person_id: "30564"
+    - role: "Assistant Stage Manager"
+      name: "Gant Gaither"
+      person_id: "37574"
+    - role: "Assistant Stage Manager"
+      name: "Pvt. Alfred Moscowitz"
+      person_id: "pbp-pvtalfredmoscowitz"
+    - role: "Assistant Stage Manager"
+      name: "Sgt. Irving Pincus"
+      person_id: "pbp-sgtirvingpincus"
+    - role: "Assistant Stage Manager"
+      name: "Pvt. Russell Hinchliffe"
+      person_id: "pbp-pvtrussellhinchliffe"
+    - role: "Assistant Stage Manager"
+      name: "Pvt. Martin Mellon"
+      person_id: "pbp-pvtmartinmellon"
+    - role: "Assistant Stage Manager"
+      name: "Pvt. Alfred Ashley"
+      person_id: "pbp-pvtalfredashley"
   orchestra:
     - instrument: "assistant to sgt. harry horner"
       performer: "John Blankenchip"
       person_id: "89524"
+      chair: null
+    - instrument: "Technical Assistant to Sgt. Harry Horner"
+      performer: "Robert Rowe Paddock"
+      person_id: "89534"
       chair: null
   replacements: []
 box_office:
@@ -1544,6 +2648,7 @@ sources:
 | --- | --- |
 | Opened | 1943-11-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-05-20 |
 | Performances | 212 |
 | Intermissions | 1 |
@@ -1560,17 +2665,25 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A. L. Simpson | Gilbert Frye |
+| A. L. Simpson | Sgt. Gilbert Frye |
 | Adams | Karl Malden |
 | Al Black | SSgt Danny Scholl |
+| Al Black; Choral Group | Danny Scholl |
 | Allan Ross | Mark Daniels |
+| Allan Ross | Marc Daniels |
 | Barker | George Petrie |
 | Bob Chapman | Stuart Langley |
+| Bob Chapman; Choral Group | Stuart Langley |
 | Bobby Grills | Barry Nelson |
 | Captain Elkton | Grant Richards |
 | Captain McIntyre | Gary Merrill |
+| Captain McIntyre | Gary Merrill |
 | Captain Payne | Edward Ashley |
+| Captain Payne | Cpl. Edward Ashley |
 | Captain Speer | Henry Rowland |
+| Chaplain | Cpl. Fred Cotton |
 | Charles Jordan | Raye Bidwell |
+| Charles Jordan | Capt. Raye Bidwell |
 | Choral Group | Charles Gavek |
 | Choral Group | Don Richards |
 | Choral Group | Earl Redding |
@@ -1594,19 +2707,70 @@ No pre-Broadway engagement recorded.
 | Choral Group | D.j. Fradenburg |
 | Choral Group | Frank Chamberlin |
 | Choral Group | Horace Brynolfson |
+| Choral Group | Cpl. Eugene Nelson |
+| Choral Group | Pvt. Eugene Conley |
+| Choral Group | Pvt. John Macmillan |
+| Choral Group; Ensemble | Tom Charlesworth |
+| Choral Group; Ensemble | Earl Redding |
+| Choral Group; Ensemble | Alfred Kunz |
+| Choral Group; Ensemble | Ken Black |
+| Choral Group; Ensemble | Mario Lanza |
+| Choral Group; Ensemble | Milton Douglas |
+| Choral Group; Ensemble | Frank Egan |
+| Choral Group; Ensemble | Kenneth Utt |
+| Choral Group; Ensemble | James Rafferty |
+| Choral Group; Ensemble | John Ford |
+| Choral Group; Ensemble | SSgt Frank Davis |
+| Choral Group; Ensemble | SSgt Gordon Gaines |
+| Choral Group; Ensemble | Cpl. Charles Gavek |
+| Choral Group; Ensemble | Cpl. Donald Hultgren |
+| Choral Group; Ensemble | Cpl. Etienne Bauer |
+| Choral Group; Ensemble | Cpl. Finley Walker |
+| Choral Group; Ensemble | Cpl. James Polack |
+| Choral Group; Ensemble | Cpl. John Lawler |
+| Choral Group; Ensemble | Cpl. Joseph Williams |
+| Choral Group; Ensemble | Cpl. Richard Annis |
+| Choral Group; Ensemble | Pfc. Douglas Sibole |
+| Choral Group; Ensemble | Pfc. John Deane |
+| Choral Group; Ensemble | Pfc. Norman M. Mendelson |
+| Choral Group; Ensemble | Pvt. Arthur Finne |
+| Choral Group; Ensemble | Pvt. Emanuel Rosenberg |
+| Choral Group; Ensemble | Pvt. George Wainwright |
+| Choral Group; Ensemble | Pvt. Howard Vanderberg |
+| Choral Group; Ensemble | Pvt. John Andes |
+| Choral Group; Ensemble | Pvt. Louis J. Magyar |
+| Choral Group; Ensemble | Pvt. Robert Stevens |
+| Choral Group; Ensemble | Sgt. Carl Fredrickson |
+| Choral Group; Ensemble | Sgt. D.J. Fradenburg |
+| Choral Group; Ensemble | Sgt. Frank Chamberlin |
+| Choral Group; Ensemble | Sgt. Frank Whitmore |
+| Choral Group; Ensemble | Sgt. Fred Weisberg |
+| Choral Group; Ensemble | Sgt. George Griffin |
+| Choral Group; Ensemble | Sgt. Horace Brynolfson |
+| Choral Group; Ensemble | Sgt. Jack Proctor |
+| Choral Group; Ensemble | Sgt. Salvatore Randazzo |
+| Choral Group; Ensemble | Sgt. Wilbur Sheibels |
 | Colonel Blakely | Donald Beddoe |
+| Colonel Blakely | Don Beddoe |
 | Colonel Gibney | Philip Bourneuf |
 | Colonel Ross | Damian O'Flynn |
 | Corporal Regan | John Tyers |
+| Corporal Regan; Choral Group | John Tyers |
 | Danny (Pinky) Scariano | Don Taylor |
 | Dave Anderson | Rune Hultman |
+| Dave Anderson | Sgt. Rune Hultman |
+| David Michaelson | Tom Dillon |
 | David Michaelson | Thomas Dillon |
 | Dick Talbert | David Calvin |
+| Dick Talbert | Sgt. David Calvin |
 | Doctor Baker | Lee J Cobb |
 | Dorothy Ross | Phyllis Avery |
+| Ed Ried | Pvt. Kent  Morrison |
 | Ed Slater | Frank Kane |
+| Ed Slater | Sgt. Frank Kane |
 | Eddie Borden | Kenneth Forbes |
 | Ensemble | T5 Jay Hyde |
+| Ensemble | Thomas Grace |
 | Ensemble | David Sureck |
 | Ensemble | Donald Hultgren |
 | Ensemble | Etienne Bauer |
@@ -1623,6 +2787,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Florence Aquino |
 | Ensemble | Helen Eastman |
 | Ensemble | James Keogan |
+| Ensemble | James Larmore |
 | Ensemble | Joan Black |
 | Ensemble | Katherine Eames |
 | Ensemble | Laura Walker |
@@ -1658,6 +2823,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | William Cahan |
 | Ensemble | William Justice |
 | Ensemble | William Neil |
+| Ensemble | Barbara Williams |
 | Ensemble | Frank Egan |
 | Ensemble | Alan Jason |
 | Ensemble | Arthur Ross |
@@ -1693,6 +2859,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | William Justice |
 | Ensemble | Ramon Blackburn |
 | Ensemble | Robert Nash |
+| Ensemble | Robert Rose |
 | Ensemble | Carl Fredrickson |
 | Ensemble | Frank Whitmore |
 | Ensemble | Fred Weisberg |
@@ -1704,57 +2871,138 @@ No pre-Broadway engagement recorded.
 | Ensemble | Thomas Grace |
 | Ensemble | Wilbur Sheibels |
 | Ensemble | Shirley Chambers |
+| Ensemble | 1st Lt. Carroll C. Riddle |
+| Ensemble | Cpl. David Sureck |
+| Ensemble | Cpl. Frederick Sullivan |
+| Ensemble | Cpl. Robert Cantell |
+| Ensemble | Cpl. Tommy  Farrell |
+| Ensemble | Ellanora Needles |
+| Ensemble | Mrs. Abe Feder |
+| Ensemble | Mrs. Archie Robbins |
+| Ensemble | Mrs. Arthur Finne |
+| Ensemble | Mrs. Carroll Riddle |
+| Ensemble | Mrs. Claude Stroud |
+| Ensemble | Mrs. Dick Hogan |
+| Ensemble | Mrs. Edward Ashley |
+| Ensemble | Mrs. Edward McMahon |
+| Ensemble | Mrs. Elliot Sullivan |
+| Ensemble | Mrs. Gary Merrill |
+| Ensemble | Mrs. Gilbert Frye |
+| Ensemble | Mrs. Herman Kantor |
+| Ensemble | Mrs. James Engler |
+| Ensemble | Mrs. John Macmillan |
+| Ensemble | Mrs. Julian Stockdale |
+| Ensemble | Mrs. Mark Daniels |
+| Ensemble | Mrs. Michael Duane |
+| Ensemble | Mrs. Milton Douglas |
+| Ensemble | Mrs. Norman Mendelson |
+| Ensemble | Mrs. Paul Kaye |
+| Ensemble | Mrs. Robert I. Braun |
+| Ensemble | Mrs. Robert Willey |
+| Ensemble | Mrs. Stuart Langley |
+| Ensemble | Mrs. Thomas Charlesworth |
+| Ensemble | Mrs. Thomas Grace |
+| Ensemble | Mrs. William Cahan |
+| Ensemble | Mrs. William Justice |
+| Ensemble | Mrs. William Neil |
+| Ensemble | Pfc. Alan Jason |
+| Ensemble | Pfc. David Scott |
+| Ensemble | Pfc. Dick Chandlee |
+| Ensemble | Pfc. Forrest Thompson |
+| Ensemble | Pfc. James Burke |
+| Ensemble | Pfc. James Mattingly |
+| Ensemble | Pfc. James Thompson |
+| Ensemble | Pfc. John  Green |
+| Ensemble | Pfc. Robert Mauch |
+| Ensemble | Pfc. Thomas Burdick |
+| Ensemble | Pfc. William Mauch |
+| Ensemble | Pvt. A. L. Green |
+| Ensemble | Pvt. Dan Stanley |
+| Ensemble | Pvt. Dave Gaber |
+| Ensemble | Pvt. George Edwards |
+| Ensemble | Pvt. Jack Willey |
+| Ensemble | Pvt. Julian Stockdale |
+| Ensemble | Pvt. Milton Hultgren |
+| Ensemble | Pvt. Robert Blakeman |
+| Ensemble | Pvt. William Justice |
+| Ensemble | Sgt. Howard Cranford |
+| Ensemble | Sgt. Jerome Zimmerman |
 | Frankie Davis | Dick Hogan |
 | Fred Cassidy | Bert Hicks |
+| Fred Cassidy | Pvt. Bert Hicks |
 | Fred Kelly | Ray Mcdonald |
+| Fred Kelly | Ray McDonald |
 | George Morse | Ray Merrill |
+| George Morse | Pvt. Ray Merrill |
+| Gilbert Paxton | Pvt. John R. Kearney |
 | Gleason | Martin Ritt |
 | Glenn Barrows | Archie Robbins |
+| Glenn Barrows | Archie Robbins |
 | Gordon Cantrell | Ira Cirker |
+| Gordon Cantrell | Ira Cirker |
+| Gordon Williams; Choral Group; Ensemble | Hayes Gordon |
 | Harry Preston | Jack Slate |
 | Helen | Elisabeth Fraser |
 | Henry Larsen | John Elliott |
+| Henry Larsen | Pvt. John Elliott |
 | Irving Miller | Edmond O'Brien |
 | Jack Browning | Barry Mitchell |
+| Jack Browning | Pvt. Barry Mitchell |
 | Jane | Jean McCoy |
 | Jerry Ellison | Walter Reed |
 | Jim Gardner | Robert Willey |
 | Lee | Victor Young |
+| Lee | Sgt. Victor Young |
 | Leo Nadler | Don Hanmer |
 | Lt. Johnson | William Neil |
 | Lt. Jules Hudson | Whitner Bissell |
+| Lt. Jules Hudson | Whitner Bissell |
 | Lt. McCarthy | Paul Kaye |
+| Lt. McCarthy | Pvt. Paul Kaye |
+| Lt. Rayburn | 1st Lt. George Hoffmann |
 | Lt. Reynolds | Gilbert Herman |
 | Lt. Sperry | Ray Middleton |
 | Lt. Stevens | Michael Harvey |
 | Lt. Thompson | George Reeves |
 | Mack Hall | Edward Mcmahon |
+| Mack Hall | Pfc. Edward McMahon |
 | Major Burke | William Marshall |
 | Major Halper | Alan Baxter |
+| Mark Walton; Choral Group | Donald Richards |
 | Miguel Lopez | SSgt Sascha Brastoff |
 | Milhauser | Alfred Ryder |
 | Milton Benson | Michael Duane |
+| Milton Benson | Pvt. Michael Duane |
 | Miss Aldridge | Mary Cooper |
 | Mr. Gardner | Anthony Ross |
 | Mr. Grills | Joseph Meyer |
 | Mrs. Gardner | Laura Pierpont |
 | Mrs. Grills | Genevieve Frizzell |
 | Mrs. Ross | Virginia Hammond |
+| Nick Bush | Pvt. Cy  Perkins |
 | O'Brien | Peter Lind Hayes |
 | Paul Conway | Jack Powell |
 | Peter Clark | Harry Lewis |
 | Radio Announcer | John Ademy |
+| Radio Announcer; Choral Group | Sgt. John Ademy |
 | Ronny Meade | Kevin Mccarthy |
 | Russ Coleman | Zeke Manners |
+| Russell Chandler; Ensemble | Cpl. Russell  W. Drewes |
 | Ruth | Olive Deering |
 | Sally | Mary Lenhardt |
 | Sam Preston | Henry Slate |
 | Sergeant Casey | Elliot Sullivan |
 | Sergeant Everett | Edward Reardon |
+| Sergeant Everett | Sgt. Edward Reardon |
+| Sid Green | Cpl. Jerry Hilliard Adler |
 | Sid Marshall | David Durston |
+| Sid Marshall; Choral Group | David Durston |
 | The Mayor | Sidney Bassler |
+| The Mayor | Capt. Sidney Bassler |
+| The Minister | Richard Beach |
 | The Minister | Richard Beach |
 | Tommy Gregg | William Nash |
+| Tommy Gregg | Pvt. William Nash |
 | Whitey | Red Buttons |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -1763,10 +3011,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Norman Leyden |
+| Choral Director | Leonard De Paur |
+| Composer | Carmen Dragon, Franz Gruber, Joseph Mohr, Robert Crawford |
+| Conductor | David Rose |
+| Incidental Music | David Rose |
 | assistant musical director | MSgt Norman Leyden |
 | choral director | Leonard De Paur |
 | conductor | David Rose |
@@ -1778,6 +3035,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Moss Hart |
+| Executive Director of the Army Air Forces Show | Lt. Col. Dudley S. Dean |
+| Publicity Director | Bill Doll |
 | director | Moss Hart |
 | publicity director | Bill Doll |
 
@@ -1785,6 +3045,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Ralph Alswang |
+| Costume Design | Sgt. Howard Shoup |
+| Lighting Design | Abe Feder |
+| Scenic Design | Harry Horner |
 | assistant lighting designer | SSgt Ralph Alswang |
 | costume designer | Howard Shoup |
 | lighting designer | Abe Feder |
@@ -1794,6 +3058,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Company Manager | Paul Vroom |
+| Company Manager | Sgt. Sidney Goldman |
+| General Press Representative | Joseph Heidt |
+| Press Representative | Abner D Klipstein |
+| Producer | The U.S. Army Air Forces |
 | assistant company manager | Paul Vroom |
 | company manager | Sidney Goldman |
 | general press representative | Joseph Heidt |
@@ -1804,7 +3073,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 1st Assistant Stage Manager | Charles Atkin |
 | 1st assistant stage manager | Charles Atkin |
+| Assistant Stage Manager | Emery Battis, Gant Gaither, Herman Kantor, Pvt. Alfred Ashley, Pvt. Alfred Moscowitz, Pvt. Martin Mellon, Pvt. Russell Hinchliffe, Sgt. Irving Pincus |
+| Production Manager | 1st. Lt. Benjamin Landis, Irving Paul Lazar |
+| Stage Manager | Jerome Whyte |
 | assistant stage manager | Irving Pincus |
 | production manager | Irving P. Lazar |
 | stage manager | Jerome Whyte |
@@ -1813,12 +3086,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Technical Assistant to Sgt. Harry Horner | Robert Rowe Paddock |
 | assistant to sgt. harry horner | John Blankenchip |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Musical Arrangements | David Rose |
+| Photographer | S/Sgt. Philip Ellison, Sgt. David Wurzel |
+| Theatre Operator | Select Theatres Corporation |
+| Writer | Moss Hart |
 | bookwriter | Moss Hart |
 | production photographer | David Wurzel |
 | theatre operator | Select Theatres Corporation |

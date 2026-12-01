@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Ambassador Theatre"
+    - name: "New Amsterdam Theatre"
       city: "New York"
       start: "1933-11-18"
       end: "1934-07-21"
@@ -521,6 +521,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "M. Leroux"
+      performer: "Edwin Jerome"
+      person_id: "28516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Kent"
+      performer: "Ray Middleton"
+      person_id: "99438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stephanie"
+      performer: "Tamara"
+      person_id: "pbp-tamara"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bartender"
+      performer: "William Torpey"
+      person_id: "111612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Flower Girl; Mannequin"
+      performer: "Virginia Whitmore"
+      person_id: "108076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of Alpha Beta Pi"
+      performer: "Bob Barrett"
+      person_id: "11926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Singer at Cafe Russe"
+      performer: "George Djimos"
+      person_id: "38615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of Alpha Beta Pi"
+      performer: "Jack Douglas"
+      person_id: "50204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of Alpha Beta Pi"
+      performer: "Vernon Hammer"
+      person_id: "107003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of Alpha Beta Pi"
+      performer: "John Peters"
+      person_id: "58334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of Alpha Beta Pi"
+      performer: "Jim Ryan"
+      person_id: "55547"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -533,6 +610,18 @@ people:
       role: "musical director"
       name: "Victor Baravalle"
       person_id: "107128"
+    - department: "music"
+      role: "Musical Director"
+      name: "Victor Baravelle"
+      person_id: "107129"
+    - department: "music"
+      role: "Conductor"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "director"
       name: "Hassard Short"
@@ -541,11 +630,34 @@ people:
       role: "choreographer"
       name: "John Lonergan"
       person_id: "57998"
+    - department: "direction"
+      role: "Uncredited Director"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jose Limon"
+      person_id: "59310"
     - department: "design"
       role: "lighting designer"
       name: "[uncredited]"
       person_id: "112663"
-  producers: []
+    - department: "design"
+      role: "Uncredited Lighting Design"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+  producers:
+    - role: "Producer"
+      name: "Max Gordon"
+      person_id: "77337"
   crew:
     - role: "stage manager"
       name: "Frank Hall"
@@ -553,8 +665,29 @@ people:
     - role: "assistant stage manager"
       name: "William Torpey"
       person_id: "111612"
+    - role: "Stage Manager"
+      name: "Frank Hall"
+      person_id: "35527"
+    - role: "Assistant Stage Manager"
+      name: "George Djimos"
+      person_id: "38615"
+    - role: "Assistant Stage Manager"
+      name: "William Torpey"
+      person_id: "111612"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Nonie Dale"
+      person_id: "85160"
+      character: "Debutante"
+    - role: "Replacement Performer"
+      name: "Arden Kendrick"
+      person_id: "6500"
+      character: "Mannequin"
+    - role: "Replacement Performer"
+      name: "Peggy Fish"
+      person_id: "88552"
+      character: "Mannequin"
 box_office:
   source: null
   first_week: null
@@ -612,7 +745,7 @@ sources:
 
 # Roberta
 
-*Original musical · opened 18 November 1933 at the Ambassador Theatre, New York*
+*Original musical · opened 18 November 1933 at the New Amsterdam Theatre, New York*
 
 ## Summary
 
@@ -624,11 +757,12 @@ Roberta is a musical from 1933 with music by Jerome Kern, and lyrics and book by
 | --- | --- |
 | Opened | 1933-11-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-07-21 |
 | Performances | 295 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Ambassador Theatre, New York |
+| Broadway theatre | New Amsterdam Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -668,10 +802,12 @@ No pre-Broadway engagement recorded.
 | Huckleberry Haines | Bob Hope |
 | Huckleberry Haines' Orchestra | California Collegians |
 | John Kent | Raymond E Middleton |
+| John Kent | Ray Middleton |
 | Ladislaw | William Hain |
 | Lord Henry Delves | Sydney Greenstreet |
 | Luella | Nayan Pearce |
 | M. Leroux | Ed Jerome |
+| M. Leroux | Edwin Jerome |
 | Mannequin | Tania Sania |
 | Mannequin | Virginia Whitmore |
 | Mannequin | Catherine Laughlin |
@@ -693,10 +829,15 @@ No pre-Broadway engagement recorded.
 | Mannequin | Sally Bynum |
 | Mannequin | Sandra Walters |
 | Marie | Mavis Walsh |
+| Member of Alpha Beta Pi | Vernon Hammer |
+| Member of Alpha Beta Pi | Bob Barrett |
 | Member of Alpha Beta Pi | Bob Gray |
 | Member of Alpha Beta Pi | Buddy Hertelle |
+| Member of Alpha Beta Pi | Jack Douglas |
+| Member of Alpha Beta Pi | Jim Ryan |
 | Member of Alpha Beta Pi | "ii" Jim Ryan |
 | Member of Alpha Beta Pi | John Muccio |
+| Member of Alpha Beta Pi | John Peters |
 | Member of Alpha Beta Pi | Leon Alton |
 | Member of Alpha Beta Pi | Michael Alvarez |
 | Member of Alpha Beta Pi | Bert Doughty |
@@ -707,8 +848,12 @@ No pre-Broadway engagement recorded.
 | Singer at Cafe Russe | George Djimos |
 | Sophie Teale | Helen Gray |
 | Stephanie | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Stephanie | Tamara |
+| The Bartender | William Torpey |
 | The Buyer | Gretchen Sherman |
+| The Flower Girl; Mannequin | Virginia Whitmore |
 | The Proprietor of Cafe Russe | Stanislaw Sarmatoff |
+| The Singer at Cafe Russe | George Djimos |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -716,10 +861,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Debutante | Nonie Dale | Replacement Performer |
+| Mannequin | Arden Kendrick | Replacement Performer |
+| Mannequin | Peggy Fish | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Max Meth |
+| Musical Director | Victor Baravelle |
+| Orchestrations | Robert Russell Bennett |
 | conductor | Max Meth |
 | musical director | Victor Baravalle |
 
@@ -727,6 +883,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jose Limon |
+| Uncredited Director | Hassard Short |
 | choreographer | John Lonergan |
 | director | Hassard Short |
 
@@ -734,12 +892,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kiviette |
+| Scenic Design | Clark Robinson |
+| Uncredited Lighting Design | Hassard Short |
 | lighting designer | [uncredited] |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Ben A Boyar |
+| Press Representative | Howard S Benedict |
+| Producer | Max Gordon |
 | general manager | Ben A Boyar |
 | press representative | Howard S Benedict |
 
@@ -747,6 +911,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | George Djimos, William Torpey |
+| Stage Manager | Frank Hall |
 | assistant stage manager | William Torpey |
 | stage manager | Frank Hall |
 
@@ -758,6 +924,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Otto Harbach |
+| Furs Designs | Max Koch |
+| Gown Design | Madame Tafel |
+| Lyrics | Otto Harbach |
+| Music | Jerome Kern |
+| Source Material (from the novel "Gowns by Roberta") | Alice Duer Miller |
 | bookwriter | Otto Harbach |
 | costumes (additional) | Tafel |
 | source material (based on novel) | Alice Duer Miller |

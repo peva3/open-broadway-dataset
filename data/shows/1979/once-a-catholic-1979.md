@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-10-02"
   opening: "1979-10-10"
   closing: "1979-10-14"
 counts:
-  previews: null
+  previews: 9
   performances: 6
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1979-10-10"
       end: "1979-10-14"
@@ -156,12 +156,59 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mother Thomas Aquinas"
+      performer: "Patricia Falkenhain"
+      person_id: "86975"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mary Flanagan; Mary Hennessey; Mary Murphy; Mary O'Grady"
+      performer: "Linda Beckett"
+      person_id: "67717"
+      covers: null
+      start: null
+      end: null
+    - character: "Cuthbert; Derek"
+      performer: "Maxwell Caulfield"
+      person_id: "77524"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary McGinty"
+      performer: "Joyce Cohen"
+      person_id: "60499"
+      covers: null
+      start: null
+      end: null
+    - character: "Father Mullarkey; Mr. Emmanuelli"
+      performer: "Patrick Farrelly"
+      person_id: "87176"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Gallagher; Mary Mooney"
+      performer: "Christine Mitchell"
+      person_id: "17950"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother Basil; Mother Peter; Mother Thomas Aquinas"
+      performer: "Liz Sheridan"
+      person_id: "68144"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Mike Ockrent"
+      person_id: "79629"
+    - department: "direction"
+      role: "Director"
       name: "Mike Ockrent"
       person_id: "79629"
     - department: "design"
@@ -176,6 +223,18 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Adshead"
+      person_id: "86912"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer"
       name: "Eddie Kulukundis"
@@ -186,6 +245,12 @@ people:
     - role: "producer (in association with)"
       name: "Leon Becker"
       person_id: "66175"
+    - role: "Producer"
+      name: "Doris Cole Abrahams"
+      person_id: "pbp-doriscoleabrahams"
+    - role: "Producer"
+      name: "Eddie Kulukundis"
+      person_id: "26769"
   crew:
     - role: "stage manager"
       name: "Audrey Koran"
@@ -196,6 +261,15 @@ people:
     - role: "production stage manager"
       name: "Robert Vandergriff"
       person_id: "94924"
+    - role: "Production Stage Manager"
+      name: "Robert Vandergriff"
+      person_id: "94924"
+    - role: "Stage Manager"
+      name: "Audrey Koran"
+      person_id: "7626"
+    - role: "Assistant Stage Manager"
+      name: "Linda Beckett"
+      person_id: "67717"
   orchestra: []
   replacements: []
 box_office:
@@ -227,11 +301,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -255,7 +326,7 @@ sources:
 
 # Once a Catholic
 
-*Original play · opened 10 October 1979 at the Hayes Theatre, New York*
+*Original play · opened 10 October 1979 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -269,12 +340,13 @@ In 2009, it was revived by the LOST Theatre Company, Upstairs at the Gatehouse, 
 | Field | Value |
 | --- | --- |
 | Opened | 1979-10-10 |
-| Previewed from | — |
+| Previewed from | 1979-10-02 |
+| Previews | 9 |
 | Closed | 1979-10-14 |
 | Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -302,13 +374,25 @@ No pre-Broadway engagement recorded.
 | Mother Peter | Liz Sheridan |
 | Mother Peter | Rachel Roberts |
 | Mother Thomas Aquinas | Pat Falkenhain |
+| Mother Thomas Aquinas | Patricia Falkenhain |
 | Mr. Emmanuelli | Joseph Leon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cuthbert; Derek | Maxwell Caulfield | Understudy/Swing |
+| Father Mullarkey; Mr. Emmanuelli | Patrick Farrelly | Understudy/Swing |
+| Mary Flanagan; Mary Hennessey; Mary Murphy; Mary O'Grady | Linda Beckett | Understudy/Swing |
+| Mary Gallagher; Mary Mooney | Christine Mitchell | Understudy/Swing |
+| Mary McGinty | Joyce Cohen | Understudy/Swing |
+| Mother Basil; Mother Peter; Mother Thomas Aquinas | Liz Sheridan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -318,12 +402,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mike Ockrent |
 | director | Mike Ockrent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Adshead |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | William Ritman |
 | costume designer | Patricia Adshead |
 | lighting designer | Marc B Weiss |
 | scenic designer | William Ritman |
@@ -332,6 +420,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | Douglas C Baker |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Alpert  LeVine, Mark Goldstaub |
+| Producer | Doris Cole Abrahams, Eddie Kulukundis |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Douglas C Baker |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -344,6 +437,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Linda Beckett |
+| Production Stage Manager | Robert Vandergriff |
+| Stage Manager | Audrey Koran |
 | assistant stage manager | Linda Beckett |
 | production stage manager | Robert Vandergriff |
 | stage manager | Audrey Koran |
@@ -356,6 +452,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| First Presented | The Royal Court Theatre |
+| Photographer | Martha Swope |
+| Poster art and graphics | Dean Yeagle |
+| Produced by Arrangement with | Albion Productions, Knightsbridge Theatrical Productions, Oscar Lewenstein, SRO Productions, Ltd. |
+| Produced in Association with | Leon Becker |
+| Writer | Mary O'Malley |
 | playwright | Mary O'Malley |
 | production photographer | Martha Swope |
 
@@ -377,8 +479,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -386,7 +486,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

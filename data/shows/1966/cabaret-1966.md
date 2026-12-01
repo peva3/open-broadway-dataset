@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-11-02"
   opening: "1966-11-20"
   closing: "1969-09-06"
 counts:
@@ -275,7 +275,348 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "John Cunningham"
+      person_id: "57197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ken Kercheval"
+      person_id: "63176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Kert"
+      person_id: "64733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Voskovec"
+      person_id: "39529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Penny Fuller"
+      person_id: "88778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tandy Cronyn"
+      person_id: "103034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anita Gillette"
+      person_id: "5116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Melissa Hart"
+      person_id: "78102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Despo"
+      person_id: "pbp-despo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peg Murray"
+      person_id: "88454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Willis"
+      person_id: "102224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Martin Ross"
+      person_id: "75347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mara Landi"
+      person_id: "71956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rhoda Gemignani"
+      person_id: "92377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Reinholt"
+      person_id: "39305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby (Kit Kat Boy)"
+      performer: "Jere Admire"
+      person_id: "54689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frenchie (Kit Kat Girl)"
+      performer: "Barbara Alston"
+      person_id: "8107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender"
+      performer: "Ray Baron"
+      person_id: "91468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ken Sherber"
+      person_id: "63231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "German Sailor"
+      performer: "Bruce Becker"
+      person_id: "13125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ray Chabeau"
+      person_id: "91479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Curtis Hood"
+      person_id: "20135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bill Allsbrook"
+      person_id: "11023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tod A. Miller"
+      person_id: "pbp-todamiller"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ralph Nelson"
+      person_id: "91139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Doug Spingler"
+      person_id: "25611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maitre D'"
+      performer: "Frank Bouley"
+      person_id: "35236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Texas (Kit Kat Girl)"
+      performer: "Kathie Dalton"
+      person_id: "62427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bonnie Walker"
+      person_id: "12453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herr Erdmann"
+      performer: "Sol Frieder"
+      person_id: "100466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria (Kit Kat Girl)"
+      performer: "Patricia Gosling"
+      person_id: "pbp-patriciagosling"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frau Wendel"
+      performer: "Mara Landi"
+      person_id: "71956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chevi Colton"
+      person_id: "17579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lorraine Serabian"
+      person_id: "68760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Erica Yohn"
+      person_id: "31315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor (Kit Kat Boy)"
+      performer: "Bert Michaels"
+      person_id: "9897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greta"
+      performer: "Jayme Mylroie"
+      person_id: "53378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fritzie (Kit Kat Girl)"
+      performer: "Marianne Selbert"
+      person_id: "73290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ray Baron"
+      person_id: "91468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosie (Kit Kat Girl)"
+      performer: "Bonnie Walker"
+      person_id: "12453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lulu (Kit Kat Girl)"
+      performer: "Lynn Winn"
+      person_id: "70483"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sally Bowles"
+      performer: "Penny Fuller"
+      person_id: "88778"
+      covers: null
+      start: null
+      end: null
+    - character: "Herr Schultz"
+      performer: "Sol Frieder"
+      person_id: "100466"
+      covers: null
+      start: null
+      end: null
+    - character: "Ernst Ludwig"
+      performer: "John Herbert"
+      person_id: "57707"
+      covers: null
+      start: null
+      end: null
+    - character: "Fraulein Kost"
+      performer: "Mara Landi"
+      person_id: "71956"
+      covers: null
+      start: null
+      end: null
+    - character: "Master of Ceremonies"
+      performer: "Bert Michaels"
+      person_id: "9897"
+      covers: null
+      start: null
+      end: null
+    - character: "Fraulein Schneider"
+      performer: "Peg Murray"
+      person_id: "88454"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Bowles"
+      performer: "Jayme Mylroie"
+      person_id: "53378"
+      covers: null
+      start: null
+      end: null
+    - character: "Clifford Bradshaw"
+      performer: "George Reinholt"
+      person_id: "39305"
+      covers: null
+      start: null
+      end: null
+    - character: "Clifford Bradshaw"
+      performer: "Edward Winter"
+      person_id: "28393"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -299,10 +640,30 @@ people:
       role: "composer"
       name: "John Kander"
       person_id: "57857"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Forman"
+      person_id: "pbp-michaelforman"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "choreographer"
       name: "Ronald Field"
       person_id: "95752"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ron Field"
+      person_id: "95623"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -319,6 +680,22 @@ people:
       role: "costume designer"
       name: "Patricia Zipprodt"
       person_id: "87134"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Hair Design"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
   producers:
     - role: "producer"
       name: "Harold Prince"
@@ -326,6 +703,9 @@ people:
     - role: "producer (in association with)"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "Producer"
+      name: "Harold Prince"
+      person_id: "43400"
   crew:
     - role: "stage manager"
       name: "James Bronson"
@@ -333,8 +713,50 @@ people:
     - role: "assistant stage manager"
       name: "Tom Stone"
       person_id: "105627"
+    - role: "Production Stage Manager"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Stage Manager"
+      name: "James Bronson"
+      person_id: "51256"
+    - role: "Stage Manager"
+      name: "Edwin Aldridge"
+      person_id: "28422"
+    - role: "Assistant Stage Manager"
+      name: "Nicholas Rinaldi"
+      person_id: "84606"
+    - role: "Assistant Stage Manager"
+      name: "Tom Stone"
+      person_id: "105627"
+    - role: "Assistant Stage Manager"
+      name: "Edwin Aldridge"
+      person_id: "28422"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Chevi Colton"
+      person_id: "17579"
+      character: "Fraulein Kost"
+    - role: "Replacement Performer"
+      name: "Despo"
+      person_id: "pbp-despo"
+      character: "Fraulein Schneider"
+    - role: "Replacement Performer"
+      name: "Carol Perea"
+      person_id: "14798"
+      character: "Kit Kat Girl"
+    - role: "Replacement Performer"
+      name: "Robert Scherkenbach"
+      person_id: "pbp-robertscherkenbach"
+      character: "Master of Ceremonies"
+    - role: "Replacement Performer"
+      name: "Anita Gillette"
+      person_id: "5116"
+      character: "Sally Bowles"
+    - role: "Replacement Performer"
+      name: "Judy MacMurdo"
+      person_id: "pbp-judymacmurdo"
+      character: "Sally Bowles"
 box_office:
   source: null
   first_week: null
@@ -440,7 +862,7 @@ awards:
     result: "won"
     recipient: "Ron Field"
     recipient_type: "person"
-    person_id: null
+    person_id: "95623"
     productions:
       - "Cabaret"
     production_ids:
@@ -529,11 +951,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -571,7 +991,8 @@ The original Broadway production opened on November 20, 1966, at the Broadhurst 
 | Field | Value |
 | --- | --- |
 | Opened | 1966-11-20 |
-| Previewed from | — |
+| Previewed from | 1966-11-02 |
+| Previews | unknown |
 | Closed | 1969-09-06 |
 | Performances | 1,165 |
 | Intermissions | 1 |
@@ -587,7 +1008,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bartender | Ray Baron |
 | Bobby | Jere Admire |
+| Bobby (Kit Kat Boy) | Jere Admire |
 | Clifford Bradshaw | George Reinholt |
 | Clifford Bradshaw | Bert Convy |
 | Custom Official | Howard Kahl |
@@ -605,34 +1028,96 @@ No pre-Broadway engagement recorded.
 | Ernst Ludwig | Edward Winter |
 | Felix | Robert Sharp |
 | Frau Kruger | Miriam Lehmann Haupt |
+| Frau Wendel | Mara Landi |
 | Fraulein Kost | Peg Murray |
 | Fraulein Schneider | Lotte Lenya |
+| Frenchie (Kit Kat Girl) | Barbara Alston |
+| Fritzie (Kit Kat Girl) | Marianne Selbert |
 | German Sailor | Steven Boockvor |
+| German Sailor | Bruce Becker |
 | German Sailor | Ed Nolfi |
 | German Sailor | Roger Briant |
+| Greta | Jayme Mylroie |
+| Herr Erdmann | Sol Frieder |
 | Herr Schultz | Jack Gilford |
 | Herr Wendel | Eugene Morgan |
+| Lulu (Kit Kat Girl) | Lynn Winn |
+| Maitre D' | Frank Bouley |
 | Maria | Pat Gosling |
+| Maria (Kit Kat Girl) | Patricia Gosling |
 | Master of Ceremonies | Joel Grey |
 | Max | John Herbert |
 | One of "Two Ladies" | Mary Ehara |
 | One of "Two Ladies" | Rita O'Connor |
 | Performer | Carlos Gorbea |
+| Rosie (Kit Kat Girl) | Bonnie Walker |
 | Sally Bowles | Jill Haworth |
 | Sally Bowles | Penny Fuller |
 | Telephone Girl | Tresha Kelly |
 | Texas | Kathie Dalton |
+| Texas (Kit Kat Girl) | Kathie Dalton |
+| Unnamed role | Susan Willis |
+| Unnamed role | Tandy Cronyn |
+| Unnamed role | Bill Allsbrook |
+| Unnamed role | Bonnie Walker |
+| Unnamed role | Chevi Colton |
+| Unnamed role | Curtis Hood |
+| Unnamed role | Doug Spingler |
+| Unnamed role | Erica Yohn |
+| Unnamed role | George Reinholt |
+| Unnamed role | George Voskovec |
+| Unnamed role | Anita Gillette |
+| Unnamed role | John Cunningham |
+| Unnamed role | Ken Kercheval |
+| Unnamed role | Ken Sherber |
+| Unnamed role | Larry Kert |
+| Unnamed role | Lorraine Serabian |
+| Unnamed role | Mara Landi |
+| Unnamed role | Martin Ross |
+| Unnamed role | Melissa Hart |
+| Unnamed role | Peg Murray |
+| Unnamed role | Penny Fuller |
+| Unnamed role | Ralph Nelson |
+| Unnamed role | Ray Baron |
+| Unnamed role | Ray Chabeau |
+| Unnamed role | Rhoda Gemignani |
+| Unnamed role | Despo |
+| Unnamed role | Tod A. Miller |
+| Victor (Kit Kat Boy) | Bert Michaels |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Clifford Bradshaw | Edward Winter | Understudy/Swing |
+| Clifford Bradshaw | George Reinholt | Understudy/Swing |
+| Ernst Ludwig | John Herbert | Understudy/Swing |
+| Fraulein Kost | Mara Landi | Understudy/Swing |
+| Fraulein Schneider | Peg Murray | Understudy/Swing |
+| Herr Schultz | Sol Frieder | Understudy/Swing |
+| Master of Ceremonies | Bert Michaels | Understudy/Swing |
+| Sally Bowles | Jayme Mylroie | Understudy/Swing |
+| Sally Bowles | Penny Fuller | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Fraulein Kost | Chevi Colton | Replacement Performer |
+| Fraulein Schneider | Despo | Replacement Performer |
+| Kit Kat Girl | Carol Perea | Replacement Performer |
+| Master of Ceremonies | Robert Scherkenbach | Replacement Performer |
+| Sally Bowles | Anita Gillette | Replacement Performer |
+| Sally Bowles | Judy MacMurdo | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Don Walker |
+| Musical Director | Harold Hastings, Michael Forman |
 | composer | John Kander |
 | dance music arranger | David Baker |
 | lyricist | Fred Ebb |
@@ -643,12 +1128,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ron Field |
+| Director | Harold Prince |
 | choreographer | Ronald Field |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | D Rusty Bonaccorso |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Boris Aronson |
 | costume designer | Patricia Zipprodt |
 | hair designer | D Rusty Bonaccorso |
 | lighting designer | Jean Rosenthal |
@@ -658,6 +1149,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Shirley Rich |
+| Company Manager | Warren O'Hara |
+| General Manager | Carl Fisher |
+| Press Representative | Ellen Levene, Mary Bryant |
+| Producer | Harold Prince |
 | advertising | Ingram Ash |
 | assistant press representative | Leslie Coven |
 | casting | Shirley Rich |
@@ -671,6 +1168,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Edwin Aldridge, Nicholas Rinaldi, Tom Stone |
+| Production Stage Manager | Ruth Mitchell |
+| Stage Manager | Edwin Aldridge, James Bronson |
 | assistant stage manager | Tom Stone |
 | stage manager | James Bronson |
 
@@ -682,6 +1182,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on stories | Christopher Isherwood |
+| Based on the play "I Am a Camera" by | John Van+Druten |
+| Book | Joe Masteroff |
+| Dance Arrangements | David Baker |
+| Dance Captain | Bonnie Walker, Bruce Becker, Steven Boockvor |
+| Kit Kat Band | Janice Mink, Maryann Burns, Nancy Powers, Viola Smith |
+| Lyrics | Fred Ebb |
+| Music | John Kander |
+| Produced in association with | Ruth Mitchell |
 | assistant to miss. rosenthal | William H Batchelder |
 | bookwriter | Joe Masteroff |
 | dance captain | Bonnie Walker |
@@ -728,14 +1237,13 @@ At Fräulein Schneider and Herr Schultz's engagement party, Cliff arrives and de
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

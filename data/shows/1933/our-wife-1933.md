@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-03-02"
-  closing: null
+  closing: "1933-03-18"
 counts:
   previews: null
   performances: 20
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1933-03-02"
-      end: null
+      end: "1933-03-18"
       note: null
   pre_broadway:
     flagged: false
@@ -94,8 +94,18 @@ people:
       role: "director (staging)"
       name: "Edward C Lilley"
       person_id: "27744"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
   producers:
     - role: "producer"
+      name: "Abe H Halle"
+      person_id: "561"
+    - role: "Producer"
+      name: "Thomas J. R. Brotherton"
+      person_id: "pbp-thomasjrbrotherton"
+    - role: "Producer"
       name: "Abe H Halle"
       person_id: "561"
   crew: []
@@ -134,7 +144,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -156,7 +165,7 @@ sources:
 
 # Our Wife
 
-*Original play · opened 02 March 1933 at the Booth Theatre (Broadway), New York*
+*Original play · opened 02 March 1933 at the Booth Theatre, New York*
 
 ## Run
 
@@ -164,12 +173,13 @@ sources:
 | --- | --- |
 | Opened | 1933-03-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-03-18 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -194,6 +204,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,6 +216,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Clarke Lilley |
 | director (staging) | Edward C Lilley |
 
 ## Design
@@ -212,6 +227,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Abe H Halle, Thomas J. R. Brotherton |
 | producer | Abe H Halle |
 
 ## Stage Crew
@@ -226,6 +242,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lillian Day, Lyon Mearson |
 | playwright | Lyon Mearson |
 
 ## Box Office
@@ -246,7 +263,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

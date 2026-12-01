@@ -121,6 +121,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"All Er Nothin'\" Performer"
+      performer: "Joel Blum"
+      person_id: "56565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Wonderful Guy\" Performer"
+      performer: "Liz Callaway"
+      person_id: "68128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Oh, What a Beautiful Mornin'\" Performer"
+      performer: "Doug LaBrecque"
+      person_id: "pbp-douglabrecque"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Something Wonderful\" Performer"
+      performer: "Audra McDonald"
+      person_id: "7581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"All Er Nothin'\" Performer"
+      performer: "Dorothy Stanley"
+      person_id: "25408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Host"
+      performer: "Ted Chapin"
+      person_id: "pbp-tedchapin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Remarks"
+      performer: "Garth Drabinsky"
+      person_id: "pbp-garthdrabinsky"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -133,6 +182,14 @@ people:
       role: "composer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - department: "music"
+      role: "Musical Director"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "Musical Director"
+      name: "Catherine Matejka"
+      person_id: "15420"
   producers:
     - role: "producer"
       name: "Bert Fink"
@@ -143,6 +200,12 @@ people:
     - role: "producer (in association with)"
       name: "Inc. Livent"
       person_id: "68120"
+    - role: "Producer"
+      name: "The Rodgers and Hammerstein Theatre Library"
+      person_id: "pbp-therodgersandhammersteintheatrelibrary"
+    - role: "Producer"
+      name: "Bert Fink"
+      person_id: "9850"
   crew: []
   orchestra: []
   replacements: []
@@ -223,6 +286,7 @@ Something Wonderful, a novel by Judith McNaught
 | --- | --- |
 | Opened | 1995-07-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1995-07-12 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -239,11 +303,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "A Cockeyed Optimist" Performer | Maureen McGovern |
+| "A Wonderful Guy" Performer | Liz Callaway |
+| "All Er Nothin'" Performer | Dorothy Stanley |
+| "All Er Nothin'" Performer | Joel Blum |
 | "All the Things You Are" Performer | Jonathan Dokuchitz |
 | "Can I Forget You?" Performer | Rebecca Luker |
 | "Oh, What a Beautiful Mornin'" Performer | Jesse Langston |
+| "Oh, What a Beautiful Mornin'" Performer | Doug LaBrecque |
+| "Something Wonderful" Performer | Audra McDonald |
 | "Stan' Up and Fight" Performer | Michel Bell |
 | Host | Theodore S Chapin |
+| Host | Ted Chapin |
 | Performer | Dorothy Stanley |
 | Performer | Joel Blum |
 | Performer | Liz Callaway |
@@ -251,6 +321,7 @@ No pre-Broadway engagement recorded.
 | Remarks | William Hammerstein |
 | Remarks | Garth H Drabinsky |
 | Remarks | Schuyler G Chapin |
+| Remarks | Garth Drabinsky |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -258,10 +329,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Catherine Matejka, Eric Stern |
 | composer | Richard Rodgers |
 | musical director | Eric Stern |
 
@@ -277,6 +353,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Bert Fink, The Rodgers and Hammerstein Theatre Library |
 | producer | Bert Fink |
 | producer (in association with) | "U.S." Livent Inc., Inc. Livent |
 
@@ -292,6 +369,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featured Songs | Georges Bizet, Jerome Kern, Richard Rodgers |
+| Lyrics | Oscar Hammerstein II |
+| Produced in Association with | Livent, Inc. |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

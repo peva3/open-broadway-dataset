@@ -146,16 +146,34 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Hopkins"
+      person_id: "7072"
     - department: "design"
       role: "scenic designer"
       name: "Thompson"
       person_id: "112104"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
+    - department: "design"
+      role: "Costume Design"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
   producers:
     - role: "producer"
       name: "Arthur Hopkins"
       person_id: "7072"
+    - role: "Producer"
+      name: "Arthur Hopkins"
+      person_id: "7072"
   crew:
     - role: "stage manager"
+      name: "Paul Porter"
+      person_id: "87919"
+    - role: "Stage Manager"
       name: "Paul Porter"
       person_id: "87919"
   orchestra: []
@@ -233,6 +251,7 @@ The Magnificent Yankee (1965 film), adapted by Robert Hartung, and directed by G
 | --- | --- |
 | Opened | 1946-01-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-06-08 |
 | Performances | 159 |
 | Intermissions | 0 |
@@ -271,24 +290,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Arthur Hopkins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Woodman Thompson |
+| Scenic Design | Woodman Thompson |
 | scenic designer | Thompson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Max Siegel |
+| Press Representative | Anne Woll, Richard Maney |
+| Producer | Arthur Hopkins |
 | company manager | Max Siegel |
 | press representative | Anne Woll |
 | producer | Arthur Hopkins |
@@ -297,6 +327,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Paul Porter |
 | stage manager | Paul Porter |
 
 ## Orchestra
@@ -307,6 +338,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Emmet Lavery |
 | playwright | Emmet Lavery |
 | theatre owner / operator | Magoro Operating Corporation |
 

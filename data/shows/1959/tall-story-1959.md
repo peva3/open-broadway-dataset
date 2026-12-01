@@ -226,6 +226,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Marion Brash"
+      person_id: "pbp-marionbrash"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bob Lynn Jr."
+      person_id: "12074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edward Nayor"
+      person_id: "28169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herb; Wyman"
+      performer: "Jeff Harris"
+      person_id: "54181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Redford"
+      person_id: "94714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grant"
+      performer: "Charles K. Robinson, Jr."
+      person_id: "pbp-charleskrobinsonjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Kutney"
+      person_id: "pbp-richardkutney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wayne Tippit"
+      person_id: "109624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Giardineri"
+      performer: "Ralph Stantley"
+      person_id: "91190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Arny Freeman"
+      person_id: "6764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simpson; Walter"
+      performer: "Wayne Tippit"
+      person_id: "109624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "President Harmon Nagel"
+      performer: "Robert Wright"
+      person_id: "95018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harry Holcombe"
+      person_id: "44053"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -238,6 +329,10 @@ people:
       role: "director (staging)"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Staging"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "lighting designer"
       name: "George Jenkins"
@@ -246,8 +341,26 @@ people:
       role: "costume designer"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
+      name: "Robert Weiner"
+      person_id: "94979"
+    - role: "Producer"
+      name: "Emmett Rogers"
+      person_id: "30968"
+    - role: "Producer"
       name: "Robert Weiner"
       person_id: "94979"
   crew:
@@ -260,6 +373,15 @@ people:
     - role: "production stage manager"
       name: "Michael Thoma"
       person_id: "79226"
+    - role: "Production Stage Manager"
+      name: "Michael Thoma"
+      person_id: "79226"
+    - role: "Stage Manager"
+      name: "Richard Franchot"
+      person_id: "92729"
+    - role: "Stage Manager"
+      name: "Edward Nayor"
+      person_id: "28169"
   orchestra: []
   replacements: []
 box_office:
@@ -348,6 +470,7 @@ The film is a farcical social satire of American campus life, making fun of the 
 | --- | --- |
 | Opened | 1959-01-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-05-22 |
 | Performances | 108 |
 | Intermissions | 0 |
@@ -375,20 +498,33 @@ No pre-Broadway engagement recorded.
 | Fred Jensen | Hazen Gifford |
 | Frieda Jensen | Patricia Finch |
 | Grant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Grant | Charles K. Robinson, Jr. |
 | Hazel | Janet Fox |
+| Herb; Wyman | Jeff Harris |
 | Joe | Donald Dawson |
 | June Ryder | Nina Wilcox |
 | Mary | Sherry Lafollette |
 | Mike Giardineri | Ralph Stanley |
+| Mike Giardineri | Ralph Stantley |
 | Myers | Bob Lynn Jr. |
 | Myra Solomon | Marian Winters |
 | Nancy | Joyce Bulifant |
+| President Harmon Nagel | Robert Wright |
 | President Harmon Nagel | Robert Wright |
 | Professor Charles Osman | Marc Connelly |
 | Professor Leon Solomon | Hans Conried |
 | Ray Blent | Robert Elston |
 | Sandy Hardy | Mason Adams |
 | Simpson | Wayne Tippit |
+| Simpson; Walter | Wayne Tippit |
+| Unnamed role | Wayne Tippit |
+| Unnamed role | Bob Lynn Jr. |
+| Unnamed role | Edward Nayor |
+| Unnamed role | Harry Holcombe |
+| Unnamed role | Arny Freeman |
+| Unnamed role | Robert Redford |
+| Unnamed role | Marion Brash |
+| Unnamed role | Richard Kutney |
 | Wesley Davis | Jamie Smith |
 | Wyman | Jeff Harris |
 
@@ -397,6 +533,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -408,12 +548,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | costume designer | Noel Taylor |
 | lighting designer | George Jenkins |
 
@@ -421,6 +565,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, Ingram Ash |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein, Lewis Harmon, Sol Jacobson |
+| Producer | Emmett Rogers, Robert Weiner |
 | advertising | Fred Golden |
 | general manager | Herman Bernstein |
 | press representative | Abner D Klipstein |
@@ -430,6 +578,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Thoma |
+| Stage Manager | Edward Nayor, Richard Franchot |
 | assistant stage manager | Edmund Williams |
 | production stage manager | Michael Thoma |
 | stage manager | Edward Nayor |
@@ -442,6 +592,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featured Songs | Ben G. Allen, Jerry Teifer, Joe Hornsby |
+| Music Arrangements | Edward Thomas |
+| Suggested by the novel "The Homecoming Game" by | Howard Nemerov |
+| Writer | Howard Lindsay, Russel Crouse |
 | assistant to mr. jenkins | William Wallace Bellin |
 | assistant to mr. taylor | George Sullivan |
 | playwright | Howard Lindsay |

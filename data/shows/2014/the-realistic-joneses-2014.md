@@ -13,20 +13,20 @@ dates:
   opening: "2014-04-06"
   closing: "2014-07-06"
 counts:
-  previews: null
-  performances: 0
+  previews: 27
+  performances: 105
   intermissions: 0
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Lyceum Theatre"
+      city: "New York"
+      start: "2014-04-06"
+      end: "2014-07-06"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Lyceum Theatre"
-        city: "London"
-        start: "2014-04-06"
-        end: "2014-07-06"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -58,7 +58,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Jennifer Jones; Pony Jones"
+      performer: "Anney Giobbe"
+      person_id: "pbp-anneygiobbe"
+      covers: null
+      start: null
+      end: null
+    - character: "John Jones; Bob Jones"
+      performer: "Antony Hagopian"
+      person_id: "6391"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -74,6 +86,18 @@ people:
       role: "producer (managing director, yale repertory theatre)"
       name: "Victoria Nolan"
       person_id: "107308"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Gold"
+      person_id: "98086"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Osheen Jones"
+      person_id: "pbp-osheenjones"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
     - department: "design"
       role: "scenic design"
       name: "David Zinn"
@@ -90,6 +114,46 @@ people:
       role: "lighting design"
       name: "Mark Barton"
       person_id: "74573"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kaye Voyce"
+      person_id: "62912"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Barton"
+      person_id: "74573"
+    - department: "design"
+      role: "Sound Design"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Hair and Make-up Stylist"
+      name: "Jason Hayes"
+      person_id: "53128"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Amy Jean Wright"
+      person_id: "pbp-amyjeanwright"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "G Benjamin Swope"
+      person_id: "37270"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Will Pickens"
+      person_id: "110030"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Tess James"
+      person_id: "pbp-tessjames"
   producers:
     - role: "associate producer"
       name: "PJ Miller"
@@ -100,7 +164,103 @@ people:
     - role: "producer (in association with)"
       name: "Yale Repertory Theatre"
       person_id: "112215"
-  crew: []
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Stacey Mindich"
+      person_id: "100745"
+    - role: "Producer"
+      name: "Susan Quint Gallin"
+      person_id: "pbp-susanquintgallin"
+    - role: "Producer"
+      name: "Mary Lu Roffe"
+      person_id: "pbp-maryluroffe"
+    - role: "Producer"
+      name: "Andy Sandberg"
+      person_id: "pbp-andysandberg"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "William Berlind"
+      person_id: "pbp-williamberlind"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "CandyWendyJamie Productions"
+      person_id: "pbp-candywendyjamieproductions"
+    - role: "Producer"
+      name: "Amy Danis"
+      person_id: "4353"
+    - role: "Producer"
+      name: "Mark Johannes"
+      person_id: "pbp-markjohannes"
+    - role: "Producer"
+      name: "Finn Moellenberg Productions"
+      person_id: "pbp-finnmoellenbergproductions"
+    - role: "Producer"
+      name: "Angelina Fiordellisi"
+      person_id: "5010"
+    - role: "Producer"
+      name: "Jay Franke"
+      person_id: "pbp-jayfranke"
+    - role: "Producer"
+      name: "Trish Whitehurst"
+      person_id: "pbp-trishwhitehurst"
+    - role: "Producer"
+      name: "Daniel Wallace"
+      person_id: "21090"
+    - role: "Producer"
+      name: "Dennis Grimaldi"
+      person_id: "23037"
+    - role: "Producer"
+      name: "Margot Astrachan"
+      person_id: "pbp-margotastrachan"
+    - role: "Producer"
+      name: "Hello Entertainment"
+      person_id: "pbp-helloentertainment"
+    - role: "Producer"
+      name: "Meg Herman"
+      person_id: "pbp-megherman"
+    - role: "Producer"
+      name: "John Mara, Jr."
+      person_id: "pbp-johnmarajr"
+    - role: "Producer"
+      name: "Bellanca Smigel Rutter"
+      person_id: "pbp-bellancasmigelrutter"
+    - role: "Producer"
+      name: "Rob Hinderliter"
+      person_id: "pbp-robhinderliter"
+    - role: "Producer"
+      name: "Dominick LaRuffa, Jr."
+      person_id: "pbp-dominicklaruffajr"
+    - role: "Producer"
+      name: "Ken Mahoney"
+      person_id: "pbp-kenmahoney"
+    - role: "Producer"
+      name: "Will Trice"
+      person_id: "110056"
+    - role: "Associate Producer"
+      name: "Michael Crea"
+      person_id: "78554"
+    - role: "Associate Producer"
+      name: "PJ Miller"
+      person_id: "86525"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Jill Cordle"
+      person_id: "55376"
+    - role: "Stage Manager"
+      name: "Morgan R Holbrook"
+      person_id: "81807"
   orchestra: []
   replacements: []
 box_office:
@@ -216,19 +376,13 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "non-new-york-venue"
-  - "no-understudies"
+flags: []
 gaps:
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -249,7 +403,7 @@ sources:
 
 # The Realistic Joneses
 
-*Original play · opened 06 April 2014 at the Lyceum Theatre, London*
+*Original play · opened 06 April 2014 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -261,20 +415,17 @@ The Realistic Joneses is a play by Will Eno. It opened on Broadway in 2014 after
 | --- | --- |
 | Opened | 2014-04-06 |
 | Previewed from | 2014-03-13 |
+| Previews | 27 |
 | Closed | 2014-07-06 |
-| Performances | unknown |
+| Performances | 105 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Lyceum Theatre | London | 2014-04-06 | 2014-07-06 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -289,7 +440,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jennifer Jones; Pony Jones | Anney Giobbe | Understudy/Swing |
+| John Jones; Bob Jones | Antony Hagopian | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -299,6 +457,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Osheen Jones |
+| Casting Director | Daniel Swee |
+| Director | Sam Gold |
 | director | Sam Gold |
 | producer (artistic director, yale repertory theatre) | James Bundy |
 | producer (managing director, yale repertory theatre) | Victoria Nolan |
@@ -307,6 +468,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Tess James |
+| Associate Costume Designer | Amy Jean Wright |
+| Associate Lighting Designer | G Benjamin Swope |
+| Associate Set Designer | Tim McMath |
+| Associate Sound Designer | Will Pickens |
+| Costume Design | Kaye Voyce |
+| Hair and Make-up Stylist | Jason Hayes |
+| Lighting Design | Mark Barton |
+| Scenic Design | David Zinn |
+| Sound Design | Leon Rothenberg |
 | costume design | Kaye Voyce |
 | lighting design | Mark Barton |
 | scenic design | David Zinn |
@@ -316,6 +487,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Steve Dow |
+| Associate Producer | Michael Crea, PJ Miller |
+| Company Manager | Lizbeth Cone |
+| General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing | Broadway's+Best+Shows |
+| Marketing/Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
+| Producer | Amy Danis, Andy Sandberg, Angelina Fiordellisi, Bellanca Smigel Rutter, Caiola Productions, CandyWendyJamie Productions, Daniel Wallace, Dennis Grimaldi, Dominick LaRuffa, Jr., Finn Moellenberg Productions, Hello Entertainment, JAM Theatricals, Jay Franke, Jeffrey Richards, Jerry Frankel, John Mara, Jr., Ken Mahoney, Margot Astrachan, Mark Johannes, Mary Lu Roffe, Meg Herman, Rob Hinderliter, Scott M. Delman, Stacey Mindich, Susan Quint Gallin, Trish Whitehurst, Will Trice, William Berlind |
 | associate producer | PJ Miller |
 | casting | Daniel Swee |
 | general manager | Bespoke Theatricals |
@@ -324,7 +503,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Jill Cordle |
+| Stage Manager | Morgan R Holbrook |
 
 ## Orchestra
 
@@ -334,6 +516,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Commissioned by and Premiered at | Yale Repertory Theatre |
+| General Management | Bespoke Theatricals |
+| Playwright | Will Eno |
+| Produced in Association with | Yale Repertory Theatre |
+| Production Photographer | Joan Marcus |
+| Prop Supervisor | Kathy FabianPropstar |
+| Technical Supervisor | Hudson Theatrical Associates |
 | playwright | Will Eno |
 
 ## Box Office
@@ -367,17 +556,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
-
-Flags: `non-new-york-venue`, `no-understudies`
 
 ## Sources
 

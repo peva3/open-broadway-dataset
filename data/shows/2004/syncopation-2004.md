@@ -108,6 +108,7 @@ flags:
   - "no-box-office"
 gaps:
   - "No closing date recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -148,6 +149,7 @@ A hemiola (the equivalent Latin term is sesquialtera) can also be considered as 
 | --- | --- |
 | Opened | 2004-10-01 |
 | Previewed from | 2004-10-02 |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -171,6 +173,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -230,6 +236,7 @@ No plot summary recorded.
 ## Data Gaps
 
 - No closing date recorded.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

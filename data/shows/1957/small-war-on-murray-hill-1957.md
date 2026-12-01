@@ -212,12 +212,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sergeant Galway"
+      performer: "Elliot Sullivan"
+      person_id: "90498"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "direction"
+      role: "Director"
       name: "Garson Kanin"
       person_id: "37660"
     - department: "design"
@@ -228,14 +239,34 @@ people:
       role: "costume designer"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "stage manager"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - role: "Stage Manager"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+    - role: "Stage Manager"
+      name: "Warner LeRoy"
+      person_id: "109461"
+    - role: "Stage Manager"
+      name: "William Strange"
+      person_id: "111547"
   orchestra: []
   replacements: []
 box_office:
@@ -339,6 +370,7 @@ sources:
 | --- | --- |
 | Opened | 1957-01-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-01-12 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -377,6 +409,7 @@ No pre-Broadway engagement recorded.
 | Samuel Judah | Francis Compton |
 | Sentry | Bill Becker |
 | Sergeant Galway | Elliot Sullivan |
+| Sergeant Galway | Elliot Sullivan |
 | Soldier | Warner LeRoy |
 | Soldier | Leo Bloom |
 | Susan Lindley | Patricia Bosworth |
@@ -387,6 +420,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -395,12 +432,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Garson Kanin |
 | director | Garson Kanin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Scenic Design | Boris Aronson |
 | costume designer | Irene Sharaff |
 | scenic designer | Boris Aronson |
 
@@ -408,6 +448,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ben Rosenberg |
+| Press Representative | Reginald Denenholz, Ted Goldsmith, William Fields |
+| Producer | The Playwrights' Company |
 | press representative | Ted Goldsmith |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -415,6 +458,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Porter Van Zandt, Warner LeRoy, William Strange |
 | stage manager | Porter Van Zandt |
 
 ## Orchestra
@@ -425,6 +469,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Sharaff | Ann Roth |
+| Writer | Robert E Sherwood |
 | assistant to miss sharaff | Ann Roth |
 | assistant to mr. aronson | Robert Randolph |
 | assistant to mr. kanin | Kip Good |

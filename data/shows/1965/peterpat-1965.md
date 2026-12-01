@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-12-29"
   opening: "1965-01-06"
   closing: "1965-01-23"
 counts:
-  previews: null
+  previews: 9
   performances: 21
   intermissions: 0
 runtime_minutes: null
@@ -58,7 +58,26 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Peter"
+      performer: "Richy Shawn"
+      person_id: "93306"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Peter"
+      performer: "Ben Keller"
+      person_id: "9230"
+      covers: null
+      start: null
+      end: null
+    - character: "Pat"
+      performer: "Nancy Pinkerton"
+      person_id: "83566"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -70,12 +89,28 @@ people:
       role: "director"
       name: "Joe Layton"
       person_id: "56380"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Layton"
+      person_id: "56380"
     - department: "design"
       role: "scenic designer"
       name: "David Hays"
       person_id: "21829"
     - department: "design"
       role: "costume designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
       name: "Fred Voelpel"
       person_id: "36679"
   producers:
@@ -85,6 +120,15 @@ people:
     - role: "producer"
       name: "Norman Twain"
       person_id: "85512"
+    - role: "Producer"
+      name: "Norman Twain"
+      person_id: "85512"
+    - role: "Producer"
+      name: "Peter S Katz"
+      person_id: "89407"
+    - role: "Associate Producer"
+      name: "Joseph H Shoctor"
+      person_id: "59640"
   crew:
     - role: "production stage manager"
       name: "Del Hughes"
@@ -92,7 +136,17 @@ people:
     - role: "assistant stage manager"
       name: "Peter Gumeny"
       person_id: "89195"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "Assistant Stage Manager"
+      name: "Peter Gumeny"
+      person_id: "89195"
+  orchestra:
+    - instrument: "Organist"
+      performer: "Louise Rush"
+      person_id: "pbp-louiserush"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -123,13 +177,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -154,7 +204,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1965-01-06 |
-| Previewed from | — |
+| Previewed from | 1964-12-29 |
+| Previews | 9 |
 | Closed | 1965-01-23 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -174,12 +225,20 @@ No pre-Broadway engagement recorded.
 | Pat | Nancy Pinkerton |
 | Peter | Dick Shawn |
 | Peter | Ben Keller |
+| Peter | Richy Shawn |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Pat | Nancy Pinkerton | Understudy/Swing |
+| Peter | Ben Keller | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -191,12 +250,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joe Layton |
 | director | Joe Layton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Fred Voelpel |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Fred Voelpel |
 | scenic designer | David Hays |
 
@@ -204,6 +267,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Associate Producer | Joseph H Shoctor |
+| General Manager | Sherman Gross |
+| Press Representative | Merle Debuskey, Seymour Krawitz |
+| Producer | Norman Twain, Peter S Katz |
 | advertising | Fred Golden |
 | associate producer | Joseph H Shoctor |
 | general manager | Sherman Gross |
@@ -214,17 +282,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Peter Gumeny |
+| Production Stage Manager | Del Hughes |
 | assistant stage manager | Peter Gumeny |
 | production stage manager | Del Hughes |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Organist | Louise Rush |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Featured Songs | Walter Marks |
+| Music Arrangements | Walter Marks |
+| Writer | Enid Rudd |
 | playwright | Enid Rudd |
 
 ## Box Office
@@ -245,16 +320,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

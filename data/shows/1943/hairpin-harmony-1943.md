@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1943-10-01"
+      end: "1943-10-02"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "National Theatre"
-        city: "Washington"
-        start: "1943-10-01"
-        end: "1943-10-02"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cobalt; Looseknit"
+      performer: "Smiles &amp; Smiles"
+      person_id: "pbp-smilesampsmiles"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,8 +164,16 @@ people:
       role: "orchestrator"
       name: "Arthur Norris"
       person_id: "7206"
+    - department: "music"
+      role: "Orchestration"
+      name: "Arthur Norris"
+      person_id: "7206"
     - department: "direction"
       role: "director"
+      name: "Dora Maugham"
+      person_id: "24542"
+    - department: "direction"
+      role: "Director"
       name: "Dora Maugham"
       person_id: "24542"
     - department: "design"
@@ -173,8 +188,23 @@ people:
       role: "lighting designer"
       name: "Jeannette Hackett"
       person_id: "54082"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mahieu"
+      person_id: "pbp-mahieu"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeannette Hackett"
+      person_id: "54082"
   producers:
     - role: "producer"
+      name: "Harold Orlob"
+      person_id: "43392"
+    - role: "Producer"
       name: "Harold Orlob"
       person_id: "43392"
   crew: []
@@ -207,6 +237,54 @@ people:
       performer: "Thelma Fitch"
       person_id: "104026"
       chair: null
+    - instrument: "Violin"
+      performer: "Esther Rabiroff"
+      person_id: "pbp-estherrabiroff"
+      chair: null
+    - instrument: "Violin"
+      performer: "Esther Shure"
+      person_id: "31886"
+      chair: null
+    - instrument: "Harp and Viola"
+      performer: "Suzanne Sprecher"
+      person_id: "102389"
+      chair: null
+    - instrument: "Bass"
+      performer: "Thelma Fitch"
+      person_id: "104026"
+      chair: null
+    - instrument: "Drums and Violin"
+      performer: "Julia Goldman"
+      person_id: "60956"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "L'Ana Hyams"
+      person_id: "pbp-lanahyams"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Muriel Burns"
+      person_id: "pbp-murielburns"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Nadine Winstead"
+      person_id: "83317"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Leona May Smith"
+      person_id: "66313"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Elvira Rohl"
+      person_id: "pbp-elvirarohl"
+      chair: null
+    - instrument: "Piano"
+      performer: "Rochelle Kritchmar"
+      person_id: "95234"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Elaine Fitch"
+      person_id: "28868"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -237,13 +315,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -251,7 +327,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -264,7 +339,7 @@ sources:
 
 # Hairpin Harmony
 
-*Original musical · opened 01 October 1943 at the National Theatre, Washington*
+*Original musical · opened 01 October 1943 at the National Theatre, New York*
 
 ## Run
 
@@ -272,20 +347,17 @@ sources:
 | --- | --- |
 | Opened | 1943-10-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-10-02 |
 | Performances | 3 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | National Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| National Theatre | Washington | 1943-10-01 | 1943-10-02 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -295,6 +367,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Bill Heller | Lennie Kent |
 | Buddy Roc | Ving Merlin |
 | Chet Warren | Gil Johnson |
+| Cobalt; Looseknit | Smiles &amp; Smiles |
 | Evelyn | Karen Conrad |
 | Howard Swift | Carlyle Blackwell |
 | Inspector | David Leonard |
@@ -315,22 +388,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Orchestration | Arthur Norris |
 | orchestrator | Arthur Norris |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Dora Maugham |
 | director | Dora Maugham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mahieu |
+| Lighting Design | Jeannette Hackett |
+| Scenic Design | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jeannette Hackett |
 | scenic designer | Donald Oenslager |
@@ -339,6 +421,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Harold Orlob |
 | producer | Harold Orlob |
 
 ## Stage Crew
@@ -349,6 +432,14 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Thelma Fitch |
+| Drums and Violin | Julia Goldman |
+| Harp and Viola | Suzanne Sprecher |
+| Piano | Rochelle Kritchmar |
+| Saxophone | L'Ana Hyams, Muriel Burns, Nadine Winstead |
+| Trombone | Elaine Fitch |
+| Trumpet | Elvira Rohl, Leona May Smith |
+| Violin | Esther Rabiroff, Esther Shure |
 | bass | Thelma Fitch |
 | drums and violin | Julia Goldman |
 | harp and viola | Suzanne Sprecher |
@@ -361,6 +452,10 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Harold Orlob |
+| Lyrics | Harold Orlob |
+| Music | Harold Orlob |
+| Production Supervisor | Mack Hilliard |
 | bookwriter | Harold Orlob |
 | production supervisor | Mack Hilliard |
 | saxaphone | Nadine Winstead |
@@ -384,7 +479,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -392,9 +486,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

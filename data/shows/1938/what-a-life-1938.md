@@ -191,24 +191,57 @@ people:
       start: null
       end: null
       note: null
+    - character: "Henry Aldrich"
+      performer: "Ezra Stone"
+      person_id: "99419"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
   producers:
     - role: "producer"
+      name: "George Abbott"
+      person_id: "38274"
+    - role: "Producer"
       name: "George Abbott"
       person_id: "38274"
   crew:
     - role: "stage manager"
       name: "George W Smith"
       person_id: "39569"
+    - role: "Stage Manager"
+      name: "George W Smith"
+      person_id: "39569"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Sarah Burton"
+      person_id: "98696"
+      character: "Miss Wheeler"
+    - role: "Replacement Performer"
+      name: "Irving Morrow"
+      person_id: "48787"
+      character: "Mr. Nelson"
+    - role: "Replacement Performer"
+      name: "Inge Hardison"
+      person_id: "48281"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -280,6 +313,7 @@ The play was copyrighted on July 7, 1936, under the title Enter to Learn. After 
 | --- | --- |
 | Opened | 1938-04-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-07-08 |
 | Performances | 538 |
 | Intermissions | 0 |
@@ -299,6 +333,7 @@ No pre-Broadway engagement recorded.
 | Bill | Eddie Bracken |
 | George Bigelow | James Corner |
 | Gertie | Elena Salvatore |
+| Henry Aldrich | Ezra Stone |
 | Henry Aldrich | Ezra Stone |
 | Mary | Butterfly McQueen |
 | Miss Eggleston | Maidel Turner |
@@ -325,24 +360,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Miss Wheeler | Sarah Burton | Replacement Performer |
+| Mr. Nelson | Irving Morrow | Replacement Performer |
+| Performer | Inge Hardison | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Carl Fisher |
+| Press Representative | Barclay McCarty |
+| Producer | George Abbott |
 | business manager | Carl Fisher |
 | press representative | Barclay McCarty |
 | producer | George Abbott |
@@ -351,6 +400,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | George W Smith |
 | stage manager | George W Smith |
 
 ## Orchestra
@@ -361,6 +411,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Clifford Goldsmith |
 | playwright | Clifford Goldsmith |
 | production assistant | Ezra Stone |
 | theatre owner / operator | Bernard Klawans |

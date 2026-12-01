@@ -198,12 +198,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Kasen"
+      performer: "Charles W Ritchie"
+      person_id: "17187"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Clifford Brooke"
+      person_id: "19059"
+    - department: "direction"
+      role: "Staging"
       name: "Clifford Brooke"
       person_id: "19059"
   producers:
@@ -213,6 +224,12 @@ people:
     - role: "producer"
       name: "George C Tyler"
       person_id: "38477"
+    - role: "Producer"
+      name: "George C Tyler"
+      person_id: "38477"
+    - role: "Associated Producer"
+      name: "Erlanger Productions, Inc."
+      person_id: "pbp-erlangerproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -279,6 +296,7 @@ sources:
 | --- | --- |
 | Opened | 1930-11-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -305,6 +323,7 @@ No pre-Broadway engagement recorded.
 | Judith | Adelaide Prince |
 | Junior Baird | Eddie Wragge |
 | Kasen | Charles Ritchie |
+| Kasen | Charles W Ritchie |
 | Lemler | Sam Silverbush |
 | Lillian Baird | Betty Hanna |
 | Maid | Jeanne Wardley |
@@ -325,6 +344,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -333,6 +356,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Clifford Brooke |
 | director (staging) | Clifford Brooke |
 
 ## Design
@@ -343,6 +367,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Erlanger Productions, Inc. |
+| Producer | George C Tyler |
 | producer | George C Tyler |
 | producer (in association with) | Inc. Erlanger Productions |
 
@@ -358,6 +384,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Edmond Fleg |
+| Writer | Winthrop Ames |
 | playwright | Winthrop Ames |
 
 ## Box Office

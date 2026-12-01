@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1933-01-20"
       end: "1933-02-25"
@@ -576,10 +576,89 @@ people:
       start: null
       end: null
       note: null
+    - character: "Girl; Lady of the Ensemble"
+      performer: "Betty Hamilton"
+      person_id: "10626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ilse Bauer"
+      performer: "Josephine Huston"
+      person_id: "60204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another College Student; Gentleman of the Ensemble"
+      performer: "William Lilling"
+      person_id: "111077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna; Lady of the Ensemble"
+      performer: "Wilma Roeloff"
+      person_id: "111854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McCarthy"
+      performer: "Harry Shannon"
+      person_id: "44388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Eve Farrell"
+      person_id: "32762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schuhpladlers"
+      performer: "Joe Gerhei"
+      person_id: "56325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schuhpladlers"
+      performer: "Hans Kiendl"
+      person_id: "43110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Efim Vitis"
+      person_id: "28698"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Earl Busby"
+      person_id: "26356"
+    - department: "music"
+      role: "Orchestration"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestration"
+      name: "William Daly"
+      person_id: "110464"
+    - department: "music"
+      role: "Orchestration"
+      name: "Adolph Deutsch"
+      person_id: "1118"
     - department: "direction"
       role: "choreographer"
       name: "Georgie Hale"
@@ -592,11 +671,37 @@ people:
       role: "director (book direction)"
       name: "\"i\" John Mcgowan"
       person_id: "58119"
+    - department: "direction"
+      role: "Production Staging"
+      name: "Vinton Freedley"
+      person_id: "107518"
+    - department: "direction"
+      role: "Musical Numbers Staging"
+      name: "George Hale"
+      person_id: "38857"
+    - department: "direction"
+      role: "Book Director"
+      name: "John McGowan"
+      person_id: "pbp-johnmcgowan"
     - department: "design"
       role: "costume designer"
       name: "Robert Ten Eyck"
       person_id: "94885"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Wenger"
+      person_id: "58811"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Ten Eyck"
+      person_id: "94885"
+  producers:
+    - role: "Producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
+    - role: "Producer"
+      name: "Alex A Aarons"
+      person_id: "2565"
   crew: []
   orchestra: []
   replacements: []
@@ -658,7 +763,7 @@ sources:
 
 # Pardon My English
 
-*Original musical · opened 20 January 1933 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 20 January 1933 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -670,11 +775,12 @@ Pardon My English is a musical with a book by Herbert Fields and Morrie Ryskind,
 | --- | --- |
 | Opened | 1933-01-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-02-25 |
 | Performances | 43 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -686,6 +792,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anna | Wilma Roeloff |
+| Anna; Lady of the Ensemble | Wilma Roeloff |
+| Another College Student; Gentleman of the Ensemble | William Lilling |
 | College Student | Robert Spencer |
 | Commissioner Bauer | Jack Pearl |
 | Dr. Richard Carter | Gerald Oliver Smith |
@@ -697,6 +805,7 @@ No pre-Broadway engagement recorded.
 | Gentleman of the Ensemble | Albert Amato |
 | Gentleman of the Ensemble | Don Cortez |
 | Gentleman of the Ensemble | Eddie Ryan |
+| Gentleman of the Ensemble | Efim Vitis |
 | Gentleman of the Ensemble | Efin Vitis |
 | Gentleman of the Ensemble | Eugene Ashley |
 | Gentleman of the Ensemble | Gordon Cross |
@@ -714,8 +823,10 @@ No pre-Broadway engagement recorded.
 | Gentleman of the Ensemble | Beau Tilden |
 | Gentleman of the Ensemble | Raymond Hitchkock |
 | Gerry Martin | Barbara Newberry |
+| Girl; Lady of the Ensemble | Betty Hamilton |
 | Gita | Lyda Roberti |
 | Heinrich | Jack Carver |
+| Ilse Bauer | Josephine Huston |
 | Inn-Keeper | George Shields |
 | Johnny Stewart | Carl Randall |
 | Karl | John Cortez |
@@ -728,6 +839,7 @@ No pre-Broadway engagement recorded.
 | Lady of the Ensemble | Edith Nelson |
 | Lady of the Ensemble | Elsie Neal |
 | Lady of the Ensemble | Eva Farrell |
+| Lady of the Ensemble | Eve Farrell |
 | Lady of the Ensemble | Gene Brady |
 | Lady of the Ensemble | Gloria Pierre |
 | Lady of the Ensemble | Helen Hannan |
@@ -749,6 +861,7 @@ No pre-Broadway engagement recorded.
 | Lady of the Ensemble | Rosil Benda |
 | Lady of the Ensemble | Ruth Marshal |
 | Magda | Ruth Urban |
+| McCarthy | Harry Shannon |
 | McCarthy | Harry T Shannon |
 | Michael Bramleigh | George Givot |
 | Mr. Preston | Tony Blair |
@@ -758,6 +871,8 @@ No pre-Broadway engagement recorded.
 | Schuhpladler | Joe Gerhei |
 | Schuhpladler | Mack Gassi |
 | Schuhpladlers | Alex Atzenbeck |
+| Schuhpladlers | Hans Kiendl |
+| Schuhpladlers | Joe Gerhei |
 | Schuhpladlers | Joe Wagner |
 | Schuhpladlers | Mack Gassl |
 | Schuhpladlers | Max Seidl |
@@ -770,14 +885,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Earl Busby |
+| Orchestration | Adolph Deutsch, Robert Russell Bennett, William Daly |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Book Director | John McGowan |
+| Musical Numbers Staging | George Hale |
+| Production Staging | Vinton Freedley |
 | choreographer | Georgie Hale |
 | director (book direction) | "i" John Mcgowan |
 | director (book) | Jack McGowan |
@@ -786,11 +911,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Ten Eyck |
+| Scenic Design | John Wenger |
 | costume designer | Robert Ten Eyck |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Alex A Aarons, Vinton Freedley |
 
 ## Stage Crew
 
@@ -804,6 +933,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Herbert Fields |
+| Lyrics | Ira Gershwin |
+| Music | George Gershwin |
 | bookwriter | Morrie Ryskind |
 | settings | John Wenger |
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-10-03"
   opening: "1966-10-05"
   closing: "1967-04-01"
 counts:
-  previews: null
+  previews: 7
   performances: 205
   intermissions: 0
 runtime_minutes: null
@@ -72,12 +72,35 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "June Buckridge (Sister George)"
+      performer: "Beryl Reid"
+      person_id: "10127"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Madame Xenia; Mrs. Mercy Croft"
+      performer: "Paddy Croft"
+      person_id: "86545"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice \"Childie\" McNaught"
+      performer: "Anne Murray"
+      person_id: "5887"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Val May"
+      person_id: "106532"
+    - department: "direction"
+      role: "Director"
       name: "Val May"
       person_id: "106532"
   producers:
@@ -87,6 +110,12 @@ people:
     - role: "producer"
       name: "Morton Gottlieb"
       person_id: "81933"
+    - role: "Producer"
+      name: "Helen Bonfils"
+      person_id: "45023"
+    - role: "Producer"
+      name: "Morton Gottlieb"
+      person_id: "81933"
   crew:
     - role: "stage manager"
       name: "Anne Murray"
@@ -94,6 +123,12 @@ people:
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Stage Manager"
+      name: "Anne Murray"
+      person_id: "5887"
   orchestra: []
   replacements: []
 box_office:
@@ -170,11 +205,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -211,7 +243,8 @@ The Killing of Sister George is a 1964 play by Frank Marcus that was later adapt
 | Field | Value |
 | --- | --- |
 | Opened | 1966-10-05 |
-| Previewed from | — |
+| Previewed from | 1966-10-03 |
+| Previews | 7 |
 | Closed | 1967-04-01 |
 | Performances | 205 |
 | Intermissions | 0 |
@@ -230,6 +263,7 @@ No pre-Broadway engagement recorded.
 | Alice "Childie" McNaught | Eileen Atkins |
 | Alice "Childie" McNaught | Anne Murray |
 | June Buckridge | Beryl Reid |
+| June Buckridge (Sister George) | Beryl Reid |
 | Madame Xenia | Polly Rowles |
 | Mrs. Mercy Croft | Lally Bowers |
 | Mrs. Mercy Croft | Paddy Croft |
@@ -238,7 +272,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice "Childie" McNaught | Anne Murray | Understudy/Swing |
+| Madame Xenia; Mrs. Mercy Croft | Paddy Croft | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -248,6 +289,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Val May |
 | director | Val May |
 
 ## Design
@@ -258,6 +300,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Helen Bonfils, Morton Gottlieb |
 | producer | Morton Gottlieb |
 | producer (by arrangement with) | Bernard Delfont |
 
@@ -265,6 +308,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Warren Crane |
+| Stage Manager | Anne Murray |
 | production stage manager | Warren Crane |
 | stage manager | Anne Murray |
 
@@ -276,6 +321,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by arrangement with | Bernard Delfont, Michael Codron |
+| Writer | Frank Marcus |
 | playwright | Frank Marcus |
 
 ## Box Office
@@ -304,15 +351,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

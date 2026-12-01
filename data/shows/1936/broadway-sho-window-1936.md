@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1936-04-12"
       end: "1936-04-24"
@@ -325,6 +325,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Armida"
+      person_id: "pbp-armida"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joe Cook"
+      person_id: "56279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hal Ford"
+      person_id: "42884"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -341,6 +362,10 @@ people:
       role: "composer (additional music)"
       name: "Richard Lewine"
       person_id: "92920"
+    - department: "music"
+      role: "Orchestration"
+      name: "Arthur Gutman"
+      person_id: "7037"
     - department: "direction"
       role: "choreographer"
       name: "Bill Powers"
@@ -349,6 +374,14 @@ people:
       role: "director (staging)"
       name: "Gus Edwards"
       person_id: "42180"
+    - department: "direction"
+      role: "Staging"
+      name: "Gus Edwards"
+      person_id: "42180"
+    - department: "direction"
+      role: "Choreography"
+      name: "Bill Powers"
+      person_id: "11244"
     - department: "design"
       role: "scenic designer"
       name: "Clark Robinson"
@@ -357,7 +390,18 @@ people:
       role: "costume designer"
       name: "William Weaver"
       person_id: "111687"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Weaver"
+      person_id: "111687"
+  producers:
+    - role: "Producer"
+      name: "Gus Edwards"
+      person_id: "42180"
   crew: []
   orchestra: []
   replacements: []
@@ -415,7 +459,7 @@ sources:
 
 # Broadway Sho-Window
 
-*Original revue · opened 12 April 1936 at the Broadway Theatre (Broadway), New York*
+*Original revue · opened 12 April 1936 at the Broadway Theatre, New York*
 
 ## Run
 
@@ -423,11 +467,12 @@ sources:
 | --- | --- |
 | Opened | 1936-04-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1936-04-24 |
 | Performances | 28 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -449,10 +494,12 @@ No pre-Broadway engagement recorded.
 | Performer | Fabello's Orchestra |
 | Performer | Gerald Phillips |
 | Performer | Gretchen Kimmel |
+| Performer | Hal Ford |
 | Performer | Hal Forde |
 | Performer | Haline Frances |
 | Performer | Jay Golden |
 | Performer | Ann Metzger |
+| Performer | Joe Cook |
 | Performer | Joe Cook Jr. |
 | Performer | Joe Dorris |
 | Performer | Larry Rich Jr. |
@@ -465,6 +512,7 @@ No pre-Broadway engagement recorded.
 | Performer | Rosalind Golden |
 | Performer | Ruth Ambrose |
 | Performer | Selma Marlowe |
+| Performer | Armida |
 | Sixteen Sweet Sixteens | Bertrice Grey |
 | Sixteen Sweet Sixteens | Bobette Walker |
 | Sixteen Sweet Sixteens | Aileen Barry |
@@ -487,10 +535,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Orchestration | Arthur Gutman |
 | composer | Gus Edwards |
 | composer (additional music) | Richard Lewine |
 | orchestrator | Arthur Gutman |
@@ -499,6 +552,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Bill Powers |
+| Staging | Gus Edwards |
 | choreographer | Bill Powers |
 | director (staging) | Gus Edwards |
 
@@ -506,12 +561,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Weaver |
+| Scenic Design | Clark Robinson |
 | costume designer | William Weaver |
 | scenic designer | Clark Robinson |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Gus Edwards |
 
 ## Stage Crew
 
@@ -525,6 +584,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Howard Johnson, Ted Fetter |
+| Additional Music | Leo Edwards, Richard Lewine |
+| Lyrics | Eugene Conrad |
+| Music | Gus Edwards |
+| Sketches | Eugene Conrad |
 | bookwriter | Eugene Conrad |
 
 ## Box Office

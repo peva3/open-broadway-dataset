@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-10-15"
-  closing: null
+  closing: "1937-08-01"
 counts:
   previews: null
   performances: 356
@@ -22,7 +22,7 @@ venues:
     - name: "Plymouth Theatre"
       city: "New York"
       start: "1936-10-15"
-      end: null
+      end: "1937-08-01"
       note: null
   pre_broadway:
     flagged: false
@@ -135,16 +135,38 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Graham Thorpe"
+      person_id: "pbp-grahamthorpe"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - department: "direction"
+      role: "General Stage Director"
+      name: "Lewis Allen"
+      person_id: "66985"
     - department: "design"
       role: "production designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
   crew:
@@ -152,6 +174,12 @@ people:
       name: "Elbert Gruver"
       person_id: "28950"
     - role: "assistant stage manager"
+      name: "John Fearnley"
+      person_id: "57436"
+    - role: "Stage Manager"
+      name: "Elbert Gruver"
+      person_id: "28950"
+    - role: "Assistant Stage Manager"
       name: "John Fearnley"
       person_id: "57436"
   orchestra: []
@@ -189,7 +217,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -218,12 +245,13 @@ sources:
 | --- | --- |
 | Opened | 1936-10-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-08-01 |
 | Performances | 356 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Plymouth Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -248,6 +276,7 @@ No pre-Broadway engagement recorded.
 | Martelleau | Aristides de Leoni |
 | Olga | Irina Feodorova |
 | Prince Mikail Alexandrovitch | John Halliday |
+| Unnamed role | Graham Thorpe |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -255,24 +284,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Gilbert Miller |
+| General Stage Director | Lewis Allen |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | production designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Alan Attwater |
+| General Manager | Harry Fleischman |
+| Press Representative | Bernard Simon |
+| Producer | Gilbert Miller |
 | company manager | Alan Attwater |
 | general manager | Harry Fleischman |
 | press representative | Bernard Simon |
@@ -282,6 +323,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Fearnley |
+| Stage Manager | Elbert Gruver |
 | assistant stage manager | John Fearnley |
 | stage manager | Elbert Gruver |
 
@@ -293,6 +336,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| English Adaptation | Robert E Sherwood |
+| Orchestra and Arrangements | Alexander Haas |
+| Theatre Owner / Operator | The Plymouth Theatre Corporation |
+| Writer | Jacques Deval |
 | playwright | Jacques Deval |
 | theatre owner / operator | Plymouth Theatre Corporation |
 
@@ -314,7 +361,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

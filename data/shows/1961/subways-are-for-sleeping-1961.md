@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-12-25"
   opening: "1961-12-27"
   closing: "1962-06-23"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1961-12-27"
       end: "1962-06-23"
@@ -331,7 +331,153 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mac; Photographer; Sleeper; Teenager"
+      performer: "John Sharpe"
+      person_id: "58541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gus Holt; Sleeper"
+      performer: "Cy Young"
+      person_id: "20168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Model"
+      performer: "Diane Ball"
+      person_id: "23339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Delivery Boy; Dancer; Teenager"
+      performer: "Michael Bennett"
+      person_id: "78460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Model"
+      performer: "Sari Clymas"
+      person_id: "98836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freddie; Singer; Sleeper"
+      performer: "Bob Gorman"
+      person_id: "12007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. Edward Sykes; Mr. Barney; Singer; Social Worker"
+      performer: "Joe Hill"
+      person_id: "56346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lancelot Zuckerman"
+      performer: "Horase"
+      person_id: "pbp-horase"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Pilsudski; Relief Doorman; Singer; Station Guard"
+      performer: "Robert Howard"
+      person_id: "94267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eugene Kelton"
+      person_id: "pbp-eugenekelton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill; Joe; Singer"
+      performer: "Anthony Saverino"
+      person_id: "6260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mary Tompkins"
+      performer: "Dean Taliaferro"
+      person_id: "22598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack; Max Hillman; Sleeper"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Drunk; Dancer"
+      performer: "Jim Weiss"
+      person_id: "55589"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Angela McKay"
+      performer: "Dawn Nickerson"
+      person_id: "22490"
+      covers: null
+      start: null
+      end: null
+    - character: "Mac; Photographer; Sleeper"
+      performer: "Joel Craig"
+      person_id: "56570"
+      covers: null
+      start: null
+      end: null
+    - character: "Gus Holt; Sleeper"
+      performer: "Stokey Gray"
+      person_id: "101782"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Pitman"
+      performer: "Joe Hill"
+      person_id: "56346"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill; Joe; Sleeper"
+      performer: "Robert Howard"
+      person_id: "94267"
+      covers: null
+      start: null
+      end: null
+    - character: "Myra Blake"
+      performer: "Ruth Shepard"
+      person_id: "97414"
+      covers: null
+      start: null
+      end: null
+    - character: "Martha Vail"
+      performer: "Dean Taliaferro"
+      person_id: "22598"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Smith"
+      performer: "Cy Young"
+      person_id: "20168"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -355,6 +501,14 @@ people:
       role: "orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "direction"
       role: "associate choreographer"
       name: "Marc Breaux"
@@ -363,12 +517,43 @@ people:
       role: "director/choreographer"
       name: "Michael Kidd"
       person_id: "78848"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Marc Breaux"
+      person_id: "71984"
+    - department: "direction"
+      role: "Assistant Casting Director"
+      name: "Alan Shayne"
+      person_id: "1930"
     - department: "design"
       role: "costume designer"
       name: "Freddy Wittop"
       person_id: "36774"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "Freddy Wittop"
+      person_id: "36774"
   producers:
     - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
       name: "David Merrick"
       person_id: "22057"
   crew:
@@ -381,8 +566,35 @@ people:
     - role: "assistant stage manager"
       name: "Lawrence Pool"
       person_id: "65367"
+    - role: "Production Stage Manager"
+      name: "Howard Whitfield"
+      person_id: "47567"
+    - role: "Stage Manager"
+      name: "Joe Calvan"
+      person_id: "56263"
+    - role: "Assistant Stage Manager"
+      name: "Lawrence Pool"
+      person_id: "65367"
+    - role: "Production Stage Manager"
+      name: "Joe Calvan"
+      person_id: "56263"
+    - role: "Stage Manager"
+      name: "Warren Brown"
+      person_id: "109476"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert Howard"
+      person_id: "94267"
+      character: "Max Hillman"
+    - role: "Replacement Performer"
+      name: "Anthony Saverino"
+      person_id: "6260"
+      character: "Max Hillman; Sleeper"
+    - role: "Replacement Performer"
+      name: "Betty Munro"
+      person_id: "pbp-bettymunro"
+      character: "Singer"
 box_office:
   source: null
   first_week: null
@@ -457,11 +669,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -486,7 +696,7 @@ sources:
 
 # Subways Are for Sleeping
 
-*Original musical · opened 27 December 1961 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 27 December 1961 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -498,12 +708,13 @@ The musical was inspired by an article about subway homelessness in the March 19
 | Field | Value |
 | --- | --- |
 | Opened | 1961-12-27 |
-| Previewed from | — |
+| Previewed from | 1961-12-25 |
+| Previews | unknown |
 | Closed | 1962-06-23 |
 | Performances | 205 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -515,9 +726,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Delivery Boy | Michael Bennett |
+| A Delivery Boy; Dancer; Teenager | Michael Bennett |
+| A Drunk; Dancer | Jim Weiss |
 | Angela McKay | Carol Lawrence |
 | Angela McKay | Dawn Nickerson |
 | Bill | Anthony Saverino |
+| Bill; Joe; Singer | Anthony Saverino |
 | Charlie Smith | Orson Bean |
 | Dancer | Ted Forlow |
 | Dancer | Valerie Harper |
@@ -534,12 +748,23 @@ No pre-Broadway engagement recorded.
 | Dancer | Ron Stratton |
 | Dancer | Sandra Roveta |
 | Dancer | Sari Clymas |
+| Dancer | Eugene Kelton |
+| Dancer; Mary Tompkins | Dean Taliaferro |
+| Dancer; Model | Diane Ball |
+| Dancer; Model | Sari Clymas |
 | Drunk | Jim Weiss |
+| Freddie; Singer; Sleeper | Bob Gorman |
 | Gus Holt | Cy Young |
+| Gus Holt; Sleeper | Cy Young |
 | Harry Shelby | Eugene R Wood |
 | J. Edward Sykes | Joe Hill |
+| J. Edward Sykes; Mr. Barney; Singer; Social Worker | Joe Hill |
+| Jack; Max Hillman; Sleeper | Gene Varrone |
 | Lancelot Zuckerman | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Lancelot Zuckerman | Horase |
 | Lt. Pilsudski | Robert Howard |
+| Lt. Pilsudski; Relief Doorman; Singer; Station Guard | Robert Howard |
+| Mac; Photographer; Sleeper; Teenager | John Sharpe |
 | Martha Vail | Phyllis Newman |
 | Mary Tompkins | Dean Taliaferro |
 | Mr. Pitman | Gordon Connell |
@@ -562,12 +787,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angela McKay | Dawn Nickerson | Understudy/Swing |
+| Bill; Joe; Sleeper | Robert Howard | Understudy/Swing |
+| Charlie Smith | Cy Young | Understudy/Swing |
+| Gus Holt; Sleeper | Stokey Gray | Understudy/Swing |
+| Mac; Photographer; Sleeper | Joel Craig | Understudy/Swing |
+| Martha Vail | Dean Taliaferro | Understudy/Swing |
+| Mr. Pitman | Joe Hill | Understudy/Swing |
+| Myra Blake | Ruth Shepard | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Max Hillman | Robert Howard | Replacement Performer |
+| Max Hillman; Sleeper | Anthony Saverino | Replacement Performer |
+| Singer | Betty Munro | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | Milton Rosenstock |
 | composer | Jule Styne |
 | dance music arranger | Peter Howard |
 | lyricist | Adolph Green |
@@ -578,6 +822,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Casting Director | Alan Shayne |
+| Associate Choreographer | Marc Breaux |
+| Choreographer | Michael Kidd |
+| Director | Michael Kidd |
 | associate choreographer | Marc Breaux |
 | director/choreographer | Michael Kidd |
 
@@ -585,12 +833,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Freddy Wittop |
+| Lighting Design | Will Steven Armstrong |
+| Scenic Design | Will Steven Armstrong |
 | costume designer | Freddy Wittop |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Casting | Michael Shurtleff |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | Lila Glaser King |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | casting | Michael Shurtleff |
 | company manager | Vince McKnight |
@@ -603,6 +861,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lawrence Pool |
+| Production Stage Manager | Howard Whitfield, Joe Calvan |
+| Stage Manager | Joe Calvan, Warren Brown |
 | assistant stage manager | Lawrence Pool |
 | production stage manager | Howard Whitfield |
 | stage manager | Joe Calvan |
@@ -615,6 +876,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Armstrong | Lloyd Burlingame |
+| Assistant to Mr. Wittop | Mary McKinley |
+| Book | Adolph Green, Betty Comden |
+| Dance Arrangements | Peter Howard |
+| Dance Captain | John Sharpe |
+| Lyrics | Adolph Green, Betty Comden |
+| Music | Jule Styne |
+| Music Contractor | Morris Stonzek |
+| Suggested by the book of | Edmund G Love |
 | assistant to mr. armstrong | Lloyd Burlingame |
 | assistant to mr. wittop | Mary McKinley |
 | dance captain | John Sharpe |
@@ -649,14 +919,13 @@ Angie McKay is a magazine writer assigned to write a story about a group of well
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

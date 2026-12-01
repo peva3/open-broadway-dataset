@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1968-07-02"
       end: "1968-07-14"
@@ -121,12 +121,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cléante"
+      performer: "Gérard Guillaumat"
+      person_id: "42492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valère"
+      performer: "Michel Rulh"
+      person_id: "79362"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Claude Lochy"
+      person_id: "18793"
+    - department: "music"
+      role: "Incidental Music"
       name: "Claude Lochy"
       person_id: "18793"
     - department: "direction"
@@ -137,14 +155,33 @@ people:
       role: "director"
       name: "Roger Planchon"
       person_id: "95445"
+    - department: "direction"
+      role: "Director"
+      name: "Roger Planchon"
+      person_id: "95445"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jacques Rosner"
+      person_id: "51038"
     - department: "design"
       role: "scenic designer"
+      name: "René Allio"
+      person_id: "92258"
+    - department: "design"
+      role: "Scenic Design"
+      name: "René Allio"
+      person_id: "92258"
+    - department: "design"
+      role: "Costume Design"
       name: "René Allio"
       person_id: "92258"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Compagnie du Théâtre de la Cité de Villeurbanne"
+      person_id: "pbp-compagniedutheatredelacitedevilleurbanne"
   crew: []
   orchestra: []
   replacements: []
@@ -205,7 +242,7 @@ sources:
 
 # Tartuffe
 
-*Revival play · opened 02 July 1968 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 02 July 1968 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -218,11 +255,12 @@ The play was first performed in 1664 in three acts, but the text of it has been 
 | --- | --- |
 | Opened | 1968-07-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1968-07-14 |
 | Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -233,6 +271,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Cléante | Gérard Guillaumat |
 | Damis | Claude Brasseur |
 | Dorine | Françoise Seigner |
 | Elmire | Nelly Borgeaud |
@@ -246,6 +285,7 @@ No pre-Broadway engagement recorded.
 | Tartuffe | Michel Auclair |
 | Unnamed role | Gérard Guillaumat |
 | Unnamed role | Michel Rulh |
+| Valère | Michel Rulh |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -253,16 +293,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Claude Lochy |
 | composer (incidental music) | Claude Lochy |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Jacques Rosner |
+| Director | Roger Planchon |
 | associate director | Jacques Rosner |
 | director | Roger Planchon |
 
@@ -270,12 +317,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | René Allio |
+| Scenic Design | René Allio |
 | scenic designer | René Allio |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | Compagnie du Théâtre de la Cité de Villeurbanne |
 | press representative | Sol Jacobson |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -291,6 +342,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Molière |
 | playwright | Molière |
 
 ## Box Office

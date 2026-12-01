@@ -107,19 +107,109 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Kate Morgan"
+      person_id: "62092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Will Geer"
+      person_id: "109957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ellen Andrews"
+      person_id: "29894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Rose"
+      person_id: "94753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Augusta Wallace"
+      person_id: "7707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leora Thatcher"
+      person_id: "66576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Bessie Rice; Sister Bessie Rice"
+      performer: "Vinnie Phillips"
+      person_id: "107515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William Bishop"
+      person_id: "110259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ashley Cooper"
+      person_id: "pbp-ashleycooper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Del Hughes"
+      person_id: "22821"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Anthony Brown"
+      person_id: "6135"
     - department: "design"
       role: "scenic designer"
+      name: "Robert Redington Sharpe"
+      person_id: "94715"
+    - department: "design"
+      role: "Scenic Design"
       name: "Robert Redington Sharpe"
       person_id: "94715"
   producers:
     - role: "producer"
       name: "Harry H Oshrin"
       person_id: "44017"
-  crew: []
+    - role: "Producer"
+      name: "Jack Kirkland"
+      person_id: "50385"
+    - role: "Producer"
+      name: "Anthony Brown"
+      person_id: "6135"
+    - role: "Producer"
+      name: "Harry H Oshrin"
+      person_id: "44017"
+  crew:
+    - role: "Stage Manager"
+      name: "Del Hughes"
+      person_id: "22821"
   orchestra: []
   replacements: []
 box_office:
@@ -157,7 +247,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -192,6 +281,7 @@ Tobacco Road is a play by Jack Kirkland first performed in 1933, based on the 19
 | --- | --- |
 | Opened | 1942-09-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-10-03 |
 | Performances | 34 |
 | Intermissions | 0 |
@@ -218,6 +308,16 @@ No pre-Broadway engagement recorded.
 | Lov Bensey | Joe Silver |
 | Pearl | Sondra Johnson |
 | Sister Bessie Rice | Vinnie Phillips |
+| Sister Bessie Rice; Sister Bessie Rice | Vinnie Phillips |
+| Unnamed role | Will Geer |
+| Unnamed role | William Bishop |
+| Unnamed role | Del Hughes |
+| Unnamed role | Ellen Andrews |
+| Unnamed role | Kate Morgan |
+| Unnamed role | Leora Thatcher |
+| Unnamed role | Augusta Wallace |
+| Unnamed role | Robert Rose |
+| Unnamed role | Ashley Cooper |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -225,31 +325,43 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Anthony Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Robert Redington Sharpe |
 | scenic designer | Robert Redington Sharpe |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Philip Adler |
+| Press Representative | Michael Goldreyer |
+| Producer | Anthony Brown, Harry H Oshrin, Jack Kirkland |
 | company manager | Philip Adler |
 | press representative | Michael Goldreyer |
 | producer | Harry H Oshrin |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Del Hughes |
 
 ## Orchestra
 
@@ -259,6 +371,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | Erskine Caldwell |
+| Writer | Jack Kirkland |
 | playwright | Jack Kirkland |
 
 ## Box Office
@@ -282,7 +396,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

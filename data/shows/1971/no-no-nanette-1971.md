@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-01-06"
   opening: "1971-01-19"
   closing: "1973-02-03"
 counts:
-  previews: null
+  previews: 14
   performances: 861
   intermissions: 1
 runtime_minutes: null
@@ -367,7 +367,88 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Betty Brown"
+      performer: "Loni Ackerman"
+      person_id: "68476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nanette's Friend"
+      performer: "Susan Ohman"
+      person_id: "102154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nanette's Friend"
+      performer: "Linda Rose"
+      person_id: "pbp-lindarose"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Pauline"
+      performer: "Dorothy Claire"
+      person_id: "24948"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy Smith"
+      performer: "Ted Tiller"
+      person_id: "103296"
+      covers: null
+      start: null
+      end: null
+    - character: "Sue Smith"
+      performer: "Betty Wragge"
+      person_id: "10871"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Early"
+      performer: "Roger Braun"
+      person_id: "95357"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom Trainor"
+      performer: "Kenneth Carr"
+      person_id: "63307"
+      covers: null
+      start: null
+      end: null
+    - character: "Nanette"
+      performer: "Kathy Conry"
+      person_id: "62712"
+      covers: null
+      start: null
+      end: null
+    - character: "Winnie Winslow"
+      performer: "Gwen Hillier"
+      person_id: "42405"
+      covers: null
+      start: null
+      end: null
+    - character: "Flora Latham"
+      performer: "Dottie Lester"
+      person_id: "25555"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucille Early"
+      performer: "Pat Lysinger"
+      person_id: "86820"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Brown"
+      performer: "Linda Rose"
+      person_id: "pbp-lindarose"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -387,12 +468,52 @@ people:
       role: "assistant conductor"
       name: "Woody Kessler"
       person_id: "112116"
+    - department: "music"
+      role: "Musical Director"
+      name: "Buster Davis"
+      person_id: "13598"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Charles H Coleman"
+      person_id: "16392"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Woody Kessler"
+      person_id: "112116"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Vocal Arrangements by"
+      name: "Buster Davis"
+      person_id: "13598"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Donald Saddler"
       person_id: "24365"
     - department: "direction"
       role: "assistant to the choreographer"
+      name: "Mary Ann Niles"
+      person_id: "75546"
+    - department: "direction"
+      role: "Director"
+      name: "Burt Shevelove"
+      person_id: "13562"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "Asst. to the Choreographer"
       name: "Mary Ann Niles"
       person_id: "75546"
     - department: "design"
@@ -407,6 +528,14 @@ people:
       role: "production designer"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Shearing"
+      person_id: "50650"
   producers:
     - role: "producer"
       name: "Ltd. Pyxidium"
@@ -424,8 +553,76 @@ people:
     - role: "stage manager"
       name: "Robert Schear"
       person_id: "94783"
-  orchestra: []
-  replacements: []
+    - role: "Production Manager"
+      name: "May Muth"
+      person_id: "77741"
+    - role: "Stage Manager"
+      name: "Robert Schear"
+      person_id: "94783"
+    - role: "Assistant Stage Manager"
+      name: "John H. Lowe III"
+      person_id: "pbp-johnhloweiii"
+    - role: "Stage Manager"
+      name: "John H. Lowe III"
+      person_id: "pbp-johnhloweiii"
+  orchestra:
+    - instrument: "At the Twin Pianos"
+      performer: "Colston and Clements"
+      person_id: "pbp-colstonandclements"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Scooter Teague"
+      person_id: "98920"
+      character: "Billy Early"
+    - role: "Replacement Performer"
+      name: "Sandra O'Neill"
+      person_id: "pbp-sandraoneill"
+      character: "Flora Latham"
+    - role: "Replacement Performer"
+      name: "Benny Baker"
+      person_id: "9492"
+      character: "Jimmy Smith"
+    - role: "Replacement Performer"
+      name: "Cindi Bulak"
+      person_id: "18259"
+      character: "Nanette's Friend"
+    - role: "Replacement Performer"
+      name: "Frank Newell"
+      person_id: "35808"
+      character: "Nanette's Friend"
+    - role: "Replacement Performer"
+      name: "Shelly Rann"
+      person_id: "99737"
+      character: "Nanette's Friend"
+    - role: "Replacement Performer"
+      name: "Dana Swenson"
+      person_id: "pbp-danaswenson"
+      character: "Nanette's Friend"
+    - role: "Replacement Performer"
+      name: "James Robinson"
+      person_id: "pbp-jamesrobinson"
+      character: "Nanette's Friend"
+    - role: "Replacement Performer"
+      name: "Mike Mitchell"
+      person_id: "pbp-mikemitchell"
+      character: "Nanette's Friend; Tom Trainor"
+    - role: "Replacement Performer"
+      name: "Barbara Heuman"
+      person_id: "8252"
+      character: "Nanette; Nanette"
+    - role: "Replacement Performer"
+      name: "Martha Raye"
+      person_id: "75154"
+      character: "Pauline"
+    - role: "Replacement Performer"
+      name: "Joy Hodges"
+      person_id: "60450"
+      character: "Sue Smith"
+    - role: "Replacement Performer"
+      name: "Penny Singleton"
+      person_id: "pbp-pennysingleton"
+      character: "Sue Smith"
 box_office:
   source: null
   first_week: null
@@ -545,12 +742,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -587,7 +780,8 @@ A popular myth holds that the show was financed by selling baseball's Boston Red
 | Field | Value |
 | --- | --- |
 | Opened | 1971-01-19 |
-| Previewed from | — |
+| Previewed from | 1971-01-06 |
+| Previews | 14 |
 | Closed | 1973-02-03 |
 | Performances | 861 |
 | Intermissions | 1 |
@@ -603,6 +797,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Betty Brown | Loni Ackerman |
 | Betty Brown | Loni Zoe Ackerman |
 | Billy Early | Bobby Van |
 | Flora Latham | K C Townsend |
@@ -613,6 +808,7 @@ No pre-Broadway engagement recorded.
 | Nanette | Carole Demas |
 | Nanette's Friend | Sonja Stuart |
 | Nanette's Friend | Sue Ohman |
+| Nanette's Friend | Susan Ohman |
 | Nanette's Friend | Bob Becker |
 | Nanette's Friend | Cheryl Locke |
 | Nanette's Friend | Christine Cox |
@@ -645,6 +841,7 @@ No pre-Broadway engagement recorded.
 | Nanette's Friend | Ron Schwinn |
 | Nanette's Friend | Sayra Hummel |
 | Nanette's Friend | Scott Hunter |
+| Nanette's Friend | Linda Rose |
 | Pauline | Dorothy Claire |
 | Pauline | Patsy Kelly |
 | Sue Smith | Betty Wragge |
@@ -656,12 +853,46 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Betty Brown | Linda Rose | Understudy/Swing |
+| Billy Early | Roger Braun | Understudy/Swing |
+| Flora Latham | Dottie Lester | Understudy/Swing |
+| Jimmy Smith | Ted Tiller | Understudy/Swing |
+| Lucille Early | Pat Lysinger | Understudy/Swing |
+| Nanette | Kathy Conry | Understudy/Swing |
+| Pauline | Dorothy Claire | Understudy/Swing |
+| Sue Smith | Betty Wragge | Understudy/Swing |
+| Tom Trainor | Kenneth Carr | Understudy/Swing |
+| Winnie Winslow | Gwen Hillier | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy Early | Scooter Teague | Replacement Performer |
+| Flora Latham | Sandra O'Neill | Replacement Performer |
+| Jimmy Smith | Benny Baker | Replacement Performer |
+| Nanette's Friend | Cindi Bulak | Replacement Performer |
+| Nanette's Friend | Frank Newell | Replacement Performer |
+| Nanette's Friend | Shelly Rann | Replacement Performer |
+| Nanette's Friend | Dana Swenson | Replacement Performer |
+| Nanette's Friend | James Robinson | Replacement Performer |
+| Nanette's Friend; Tom Trainor | Mike Mitchell | Replacement Performer |
+| Nanette; Nanette | Barbara Heuman | Replacement Performer |
+| Pauline | Martha Raye | Replacement Performer |
+| Sue Smith | Joy Hodges | Replacement Performer |
+| Sue Smith | Penny Singleton | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Charles H Coleman, Woody Kessler |
+| Incidental Music | Luther Henderson |
+| Music Orchestrations | Ralph Burns |
+| Musical Director | Buster Davis |
+| Vocal Arrangements by | Buster Davis |
 | assistant conductor | Woody Kessler |
 | composer | Vincent Youmans |
 | dance music arranger | Luther Henderson |
@@ -671,6 +902,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Asst. to the Choreographer | Mary Ann Niles |
+| Choreographer | Donald Saddler |
+| Director | Burt Shevelove |
+| Musical Staging | Donald Saddler |
 | assistant to the choreographer | Mary Ann Niles |
 | choreographer (musical staging) | Donald Saddler |
 
@@ -678,6 +913,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Jules Fisher |
+| Sound Design | Jack Shearing |
 | lighting designer | Jules Fisher |
 | production designer | Raoul Pène+Du+Bois |
 | sound designer | Jack Shearing |
@@ -686,6 +923,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant Company Manager | James Mennen |
+| Casting | Buster Davis |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Merle Debuskey |
+| Press Associate | Faith Geer |
+| Press Representative | MJ Boyer |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | James Mennen |
 | assistant to the producer | Steve Beckler |
@@ -700,18 +944,42 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John H. Lowe III |
+| Production Manager | May Muth |
+| Stage Manager | John H. Lowe III, Robert Schear |
 | assistant stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | May Muth |
 | stage manager | Robert Schear |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| At the Twin Pianos | Colston and Clements |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Beach Ball Instructor | Ernestine Mercer |
+| Book | Frank Mandel, Otto Harbach |
+| Book Adaptation | Burt Shevelove |
+| Copyist | Lilette Hindin |
+| Costume Assistant | David Toser |
+| Dance Arrangements | Luther Henderson |
+| Dance Captain | Bob Becker |
+| Lyrics | Irving Caesar, Otto Harbach |
+| Music | Vincent Youmans |
+| Music Consultant | Robert Lissauer |
+| Music Contractor | Morris Stonzek |
+| Principals' Coiffures | Vidal Sassoon |
+| Produced by | Pyxidium, Ltd. |
+| Production Design | Raoul Pène+Du+Bois |
+| Production Supervisor | Busby Berkeley |
+| Revival originally conceived for production | Harry Rigby |
+| Scenic Assistant | Mason Arvold |
+| Tap Supervisor | Mary Ann Niles, Ted Cappy |
+| The Berkeley Girls' Coiffures | Bruce Steier |
 | adaptation | Burt Shevelove |
 | copyist | Lilette Hindin |
 | costume assistant | David Toser |
@@ -764,14 +1032,11 @@ Billy tries to call Lucille on the telephone, but she refuses to answer. Flora, 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

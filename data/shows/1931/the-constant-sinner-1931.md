@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-09-14"
-  closing: null
+  closing: "1931-11-07"
 counts:
   previews: null
   performances: 64
@@ -22,7 +22,7 @@ venues:
     - name: "Royale Theatre"
       city: "New York"
       start: "1931-09-14"
-      end: null
+      end: "1931-11-07"
       note: null
   pre_broadway:
     flagged: false
@@ -282,6 +282,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cokey Jenny; Ensemble"
+      performer: "Adele Gilbert"
+      person_id: "990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonard Colton; Defense Attorney"
+      performer: "Paul Huber"
+      person_id: "87705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective-Sergeant"
+      performer: "Joseph M Holicky"
+      person_id: "59793"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -290,6 +311,9 @@ people:
     - role: "producer"
       name: "Inc. Constant Productions"
       person_id: "19625"
+    - role: "Producer"
+      name: "Constant Productions, Inc."
+      person_id: "pbp-constantproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -326,7 +350,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -356,12 +379,13 @@ sources:
 | --- | --- |
 | Opened | 1931-09-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-11-07 |
 | Performances | 64 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Royale Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -378,8 +402,10 @@ No pre-Broadway engagement recorded.
 | Bellhop | James Dunmore |
 | Buck | Ralph Sanford |
 | Clara | Ollie Burgoyne |
+| Cokey Jenny; Ensemble | Adele Gilbert |
 | Defense Attorney | Paul Huber |
 | Detective-Sergeant | Joseph Holicky |
+| Detective-Sergeant | Joseph M Holicky |
 | Ensemble | Billy Kohut |
 | Ensemble | Billy Rapp |
 | Ensemble | Christine Wagner |
@@ -399,6 +425,7 @@ No pre-Broadway engagement recorded.
 | Harry | Donald Kirke |
 | Headwaiter | Lorenzo Tucker |
 | Joe Malone | Walter Glass |
+| Leonard Colton; Defense Attorney | Paul Huber |
 | Liverlips | Robert Rains |
 | Liza | Trixie Smith |
 | Lou | Jack McKee |
@@ -413,6 +440,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -430,6 +461,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Constant Productions, Inc. |
 | producer | Inc. Constant Productions |
 
 ## Stage Crew
@@ -444,6 +476,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Mae West |
 | playwright | Mae West |
 
 ## Box Office
@@ -464,7 +497,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-04-18"
   opening: "1972-04-30"
   closing: "1972-05-13"
 counts:
-  previews: null
+  previews: 14
   performances: 16
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1972-04-30"
       end: "1972-05-13"
@@ -135,6 +135,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Evelyn Dorn; Gloria Steinem; Henrietta Schockney; Interviewer"
+      performer: "Maureen Anderman"
+      person_id: "77056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Football Coach; Gov. Pat Brown; Lyndon B. Johnson; Nixon Aide; Sam Rayburn; Sen. Knowland; Spiro Agnew"
+      performer: "Robert Blackburn"
+      person_id: "93776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Nixon; Ensemble; Hubert Humphrey; Nikita S. Khrushchev; Pres. Diem; Pvt. Meadlo; Southern Senator"
+      performer: "Chet Carlin"
+      person_id: "17569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonial; Eisenhower Aide & Caddie; Ensemble; Soldier"
+      performer: "Robert Christian"
+      person_id: "93879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adlai E. Stevenson; Barry Goldwater; Dr. Hutschnecker; Drama Coach; Eisenhower Caddie; Ensemble; Harry S. Truman; Howard K. Smith; Noah Diettrich"
+      performer: "George Hall"
+      person_id: "38858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hannah Nixon; Pat Nixon"
+      performer: "Dorothy Dorian James"
+      person_id: "25036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Campaign Manager; Campaign Worker; Eisenhower; Ensemble; Frank Nixon; Herbert Klein; Lt. Calley; Reporter"
+      performer: "William Knight"
+      person_id: "111007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Harriet Palmer Hudspeth; Interpreter; Jessamyn West; Martha Mitchell; Splendid Girl; Tricia Nixon"
+      performer: "Susan Sarandon"
+      person_id: "102183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dana Smith; Ensemble; Frank Waters; Franklin D. Roosevelt; Jerry Voorhis; Kennedy; Student; Thomas E. Dewey"
+      performer: "Alex Wipf"
+      person_id: "2558"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,12 +206,24 @@ people:
       role: "orchestrator"
       name: "Charles Gross"
       person_id: "16376"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Charles Gross"
+      person_id: "16376"
     - department: "direction"
       role: "director"
       name: "Edwin Sherin"
       person_id: "28576"
     - department: "direction"
       role: "publicity director"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - department: "direction"
+      role: "Director"
+      name: "Edwin Sherin"
+      person_id: "28576"
+    - department: "direction"
+      role: "Publicity Director"
       name: "Samuel J Friedman"
       person_id: "98353"
     - department: "design"
@@ -179,6 +254,30 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "Projection Consultant"
+      name: "William H Batchelder"
+      person_id: "110724"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Robert O'Bradovich"
+      person_id: "94606"
   producers:
     - role: "associate producer"
       name: "George Platt"
@@ -186,6 +285,12 @@ people:
     - role: "producer"
       name: "Hillard Elkins"
       person_id: "47061"
+    - role: "Producer"
+      name: "Hillard Elkins"
+      person_id: "47061"
+    - role: "Associate Producer"
+      name: "George Platt"
+      person_id: "39251"
   crew:
     - role: "stage manager"
       name: "John Actman"
@@ -193,6 +298,12 @@ people:
     - role: "assistant stage manager"
       name: "Victor Straus"
       person_id: "107248"
+    - role: "Assistant Stage Manager"
+      name: "Victor Straus"
+      person_id: "107248"
+    - role: "Stage Manager"
+      name: "John Actman"
+      person_id: "56735"
   orchestra: []
   replacements: []
 box_office:
@@ -228,7 +339,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -248,19 +358,20 @@ sources:
 
 # An Evening With Richard Nixon and...
 
-*Original play · opened 30 April 1972 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 30 April 1972 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1972-04-30 |
-| Previewed from | — |
+| Previewed from | 1972-04-18 |
+| Previews | 14 |
 | Closed | 1972-05-13 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -272,11 +383,20 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adlai E. Stevenson | George Hall |
+| Adlai E. Stevenson; Barry Goldwater; Dr. Hutschnecker; Drama Coach; Eisenhower Caddie; Ensemble; Harry S. Truman; Howard K. Smith; Noah Diettrich | George Hall |
+| Campaign Manager; Campaign Worker; Eisenhower; Ensemble; Frank Nixon; Herbert Klein; Lt. Calley; Reporter | William Knight |
+| Colonial; Eisenhower Aide & Caddie; Ensemble; Soldier | Robert Christian |
 | Con | Humbert Allen Astredo |
+| Dana Smith; Ensemble; Frank Waters; Franklin D. Roosevelt; Jerry Voorhis; Kennedy; Student; Thomas E. Dewey | Alex Wipf |
 | Don Nixon | Chet Carlin |
+| Don Nixon; Ensemble; Hubert Humphrey; Nikita S. Khrushchev; Pres. Diem; Pvt. Meadlo; Southern Senator | Chet Carlin |
 | Dwight D. Eisenhower | Philip Sterling |
 | Eisenhower | William Knight |
 | Ensemble | Robert Christian |
+| Ensemble; Evelyn Dorn; Gloria Steinem; Henrietta Schockney; Interviewer | Maureen Anderman |
+| Ensemble; Football Coach; Gov. Pat Brown; Lyndon B. Johnson; Nixon Aide; Sam Rayburn; Sen. Knowland; Spiro Agnew | Robert Blackburn |
+| Ensemble; Hannah Nixon; Pat Nixon | Dorothy Dorian James |
+| Ensemble; Harriet Palmer Hudspeth; Interpreter; Jessamyn West; Martha Mitchell; Splendid Girl; Tricia Nixon | Susan Sarandon |
 | Football Coach | Robert Blackburn |
 | George Washington | Stephen D Newman |
 | Gloria Steinem | Maureen Anderman |
@@ -293,16 +413,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Charles Gross |
 | orchestrator | Charles Gross |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Edwin Sherin |
+| Publicity Director | Samuel J Friedman |
 | director | Edwin Sherin |
 | publicity director | Samuel J Friedman |
 
@@ -310,6 +437,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph G Aulisi |
+| Lighting Design | H R Poindexter |
+| Make-Up Design | Robert O'Bradovich |
+| Projection Consultant | William H Batchelder |
+| Scenic Design | William Ritman |
+| Sound Design | Jack Shearing |
 | costume designer | Joseph G Aulisi |
 | lighting designer | H R Poindexter |
 | make-up designer | Robert O'Bradovich |
@@ -322,6 +455,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Associate Producer | George Platt |
+| Company Manager | G Warren McClane |
+| General Manager | Bill Liberman |
+| Press Representative | Samuel J Friedman |
+| Producer | Hillard Elkins |
 | advertising | Matthew Serino |
 | associate producer | George Platt |
 | company manager | G Warren McClane |
@@ -332,6 +471,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Victor Straus |
+| Stage Manager | John Actman |
 | assistant stage manager | Victor Straus |
 | stage manager | John Actman |
 
@@ -343,6 +484,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Mask Design | Jane Stein |
+| Music Arrangements | Charles Gross |
+| Production Supervisor | Michael Thoma |
+| Visuals | Marjorie Morris |
+| Writer | Gore Vidal |
 | playwright | Gore Vidal |
 | production supervisor | Michael Thoma |
 
@@ -364,7 +510,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

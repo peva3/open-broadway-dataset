@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-02-14"
   opening: "1966-02-17"
   closing: "1966-07-02"
 counts:
-  previews: null
+  previews: 4
   performances: 157
   intermissions: 0
 runtime_minutes: null
@@ -184,12 +184,90 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Court Usher"
+      performer: "C Stafford Dickens"
+      person_id: "13842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spectator and Court Personnel"
+      performer: "Alexander Reed"
+      person_id: "2687"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Percy"
+      performer: "John Clark"
+      person_id: "57127"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Justice Osborne"
+      performer: "C Stafford Dickens"
+      person_id: "13842"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Gregory"
+      performer: "Katherine Hynes"
+      person_id: "62296"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheila Larkin"
+      performer: "Dorothy James"
+      person_id: "25163"
+      covers: null
+      start: null
+      end: null
+    - character: "Clerk of the Court; Court Usher"
+      performer: "Arthur Marlowe"
+      person_id: "7171"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Naylor; Sir Peter Crossman"
+      performer: "Tom McDermott"
+      person_id: "105505"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Wimborne; Policeman; Prison Officer"
+      performer: "Jim Oyster"
+      person_id: "55533"
+      covers: null
+      start: null
+      end: null
+    - character: "Major Hugh Maitland"
+      performer: "Peter Pagan"
+      person_id: "89370"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Milburn; Superintendent Eley"
+      performer: "Alexander Reed"
+      person_id: "2687"
+      covers: null
+      start: null
+      end: null
+    - character: "Hamish Gillespie"
+      performer: "Walter Thomson"
+      person_id: "109332"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Reginald Denham"
+      person_id: "92035"
+    - department: "direction"
+      role: "Director"
       name: "Reginald Denham"
       person_id: "92035"
     - department: "design"
@@ -198,6 +276,14 @@ people:
       person_id: "89534"
     - department: "design"
       role: "lighting designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -210,6 +296,15 @@ people:
     - role: "producer (by arrangement with)"
       name: "Peter Saunders"
       person_id: "89416"
+    - role: "Producer"
+      name: "Jay Julien"
+      person_id: "53297"
+    - role: "Producer"
+      name: "André Gouldston"
+      person_id: "pbp-andregouldston"
+    - role: "Associate Producer"
+      name: "Anthony Parella"
+      person_id: "6230"
   crew:
     - role: "stage manager"
       name: "Arthur Marlowe"
@@ -220,6 +315,15 @@ people:
     - role: "production stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "Production Stage Manager"
+      name: "Paul Foley"
+      person_id: "87606"
+    - role: "Stage Manager"
+      name: "Arthur Marlowe"
+      person_id: "7171"
+    - role: "Assistant Stage Manager"
+      name: "Jim Oyster"
+      person_id: "55533"
   orchestra: []
   replacements: []
 box_office:
@@ -251,11 +355,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -289,7 +390,8 @@ Hostile Witness is a 1968 British courtroom drama film based on a play by Jack R
 | Field | Value |
 | --- | --- |
 | Opened | 1966-02-17 |
-| Previewed from | — |
+| Previewed from | 1966-02-14 |
+| Previews | 4 |
 | Closed | 1966-07-02 |
 | Performances | 157 |
 | Intermissions | 0 |
@@ -308,6 +410,7 @@ No pre-Broadway engagement recorded.
 | Charles Milburn | Norman Barrs |
 | Clerk of the Court | Walter Thomson |
 | Court Usher | Stafford Dickens |
+| Court Usher | C Stafford Dickens |
 | Dr. Wimborne | Peter Pagan |
 | Hamish Gillespie | Edgar Daniels |
 | Lady Gregory | Margot Stevenson |
@@ -323,6 +426,7 @@ No pre-Broadway engagement recorded.
 | Spectator and Court Personnel | Tom McDermott |
 | Spectator and Court Personnel | Dorothy James |
 | Spectator and Court Personnel | Alex Reed |
+| Spectator and Court Personnel | Alexander Reed |
 | Spectator and Court Personnel | Jim Oyster |
 | Spectator and Court Personnel | Katherine Hynes |
 | Spectator and Court Personnel | Robert Murch |
@@ -332,7 +436,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charles Milburn; Superintendent Eley | Alexander Reed | Understudy/Swing |
+| Clerk of the Court; Court Usher | Arthur Marlowe | Understudy/Swing |
+| Dr. Wimborne; Policeman; Prison Officer | Jim Oyster | Understudy/Swing |
+| Hamish Gillespie | Walter Thomson | Understudy/Swing |
+| Lady Gregory | Katherine Hynes | Understudy/Swing |
+| Major Hugh Maitland | Peter Pagan | Understudy/Swing |
+| Mr. Justice Osborne | C Stafford Dickens | Understudy/Swing |
+| Mr. Naylor; Sir Peter Crossman | Tom McDermott | Understudy/Swing |
+| Percy | John Clark | Understudy/Swing |
+| Sheila Larkin | Dorothy James | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -342,12 +461,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Reginald Denham |
 | director | Reginald Denham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | assistant to the designer | Robert Rowe Paddock |
 | lighting designer | Ralph Alswang |
 
@@ -355,6 +477,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Anthony Parella |
+| Company Manager | Paul Groll |
+| General Manager | Norman Maibaum |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Bob Ullman, Leo Stern |
+| Producer | André Gouldston, Jay Julien |
 | associate producer | Anthony Parella |
 | company manager | Paul Groll |
 | general manager | Norman Maibaum |
@@ -367,6 +495,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jim Oyster |
+| Production Stage Manager | Paul Foley |
+| Stage Manager | Arthur Marlowe |
 | assistant stage manager | Jim Oyster |
 | production stage manager | Paul A Foley |
 | stage manager | Arthur Marlowe |
@@ -379,6 +510,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by arrangement with | Peter Saunders |
+| Writer | Jack Roffey |
 | playwright | Jack Roffey |
 
 ## Box Office
@@ -399,15 +532,13 @@ A distinguished barrister finds himself on the wrong side of the law when accuse
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

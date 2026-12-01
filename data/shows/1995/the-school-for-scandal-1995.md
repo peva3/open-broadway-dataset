@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-11-14"
   opening: "1995-11-19"
   closing: "1995-12-17"
 counts:
-  previews: null
+  previews: 7
   performances: 33
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1995-11-19"
       end: "1995-12-17"
@@ -219,7 +219,90 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Charles' Friend; Sneerwell Servant"
+      performer: "Kevin Shinick"
+      person_id: "63716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moses; Snake"
+      performer: "Norman Snow"
+      person_id: "85496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Oliver Surface"
+      performer: "Theodore Sorel"
+      person_id: "104196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Benjamin Backbite"
+      performer: "Matt Bradford Sullivan"
+      person_id: "pbp-mattbradfordsullivan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Jennifer Chambers"
+      person_id: "pbp-jenniferchambers"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Careless; Joseph's Servant; Sneerwell Servant"
+      performer: "Matthew Edwards"
+      person_id: "76685"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Teazle; Mrs. Candour"
+      performer: "Leslie Geraci"
+      person_id: "66689"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Crabtree"
+      performer: "Allen Gilmore"
+      person_id: "3766"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Teazle's Maid; Maria"
+      performer: "Heather Randall"
+      person_id: "44885"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles' Friend; Moses; Rowley"
+      performer: "Derek Meader"
+      person_id: "23125"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Harry Bumper; Trip"
+      performer: "Matt Bradford Sullivan"
+      person_id: "pbp-mattbradfordsullivan"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Benjamin Backbite; Snake"
+      performer: "Richard Topol"
+      person_id: "93205"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Surface; Joseph Surface"
+      performer: "Ray Virta"
+      person_id: "91643"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -227,10 +310,38 @@ people:
       role: "composer (incidental music)"
       name: "Robert Waldman"
       person_id: "94954"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Waldman"
+      person_id: "94954"
     - department: "direction"
       role: "director"
       name: "Gerald Freedman"
       person_id: "39870"
+    - department: "direction"
+      role: "Director"
+      name: "Gerald Freedman"
+      person_id: "39870"
+    - department: "direction"
+      role: "Great Lakes Theater Festival Artistic Director"
+      name: "Gerald Freedman"
+      person_id: "39870"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Patrick McBride"
+      person_id: "pbp-patrickmcbride"
+    - department: "direction"
+      role: "NAT Founder and Artistic Director"
+      name: "Tony Randall"
+      person_id: "105952"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Fred Walker"
+      person_id: "36696"
+    - department: "direction"
+      role: "The Acting Company Producing Director"
+      name: "Margot Harley"
+      person_id: "72877"
     - department: "design"
       role: "scenic designer"
       name: "Douglas W Schmidt"
@@ -247,6 +358,30 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mary Jo Dondlinger"
+      person_id: "75923"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Michael Sharpe"
+      person_id: "79166"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Liz Shapiro"
+      person_id: "pbp-lizshapiro"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -263,11 +398,26 @@ people:
     - role: "executive producer"
       name: "Manny Kladitis"
       person_id: "71881"
+    - role: "Producer"
+      name: "National Actors Theatre"
+      person_id: "pbp-nationalactorstheatre"
+    - role: "Associate Producer"
+      name: "John Miller Stephany"
+      person_id: "58166"
+    - role: "Executive Producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
   crew:
     - role: "production stage manager"
       name: "Maureen F Gibson"
       person_id: "77067"
     - role: "stage manager"
+      name: "Richard Costabile"
+      person_id: "92620"
+    - role: "Production Stage Manager"
+      name: "Maureen F Gibson"
+      person_id: "77067"
+    - role: "Stage Manager"
       name: "Richard Costabile"
       person_id: "92620"
   orchestra: []
@@ -325,11 +475,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -354,7 +501,7 @@ sources:
 
 # The School for Scandal
 
-*Revival play · opened 19 November 1995 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 19 November 1995 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -365,12 +512,13 @@ The School for Scandal is a comedy of manners written by the Anglo-Irish playwri
 | Field | Value |
 | --- | --- |
 | Opened | 1995-11-19 |
-| Previewed from | — |
+| Previewed from | 1995-11-14 |
+| Previews | 7 |
 | Closed | 1995-12-17 |
 | Performances | 33 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -385,6 +533,7 @@ No pre-Broadway engagement recorded.
 | Charles Surface | Tom Hewitt |
 | Charles' Friend | Anthony M Brown |
 | Charles' Friend | Matthew Edwards |
+| Charles' Friend; Sneerwell Servant | Kevin Shinick |
 | Joseph Surface | Simon Jones |
 | Joseph's Servant | Derek Meader |
 | Lady Sneerwell | Mary Lou Rosato |
@@ -392,6 +541,7 @@ No pre-Broadway engagement recorded.
 | Lady Teazle's Maid | Leslie Geraci |
 | Maria | Heather Harlan |
 | Maria | Megan Dodds |
+| Moses; Snake | Norman Snow |
 | Mr. Crabtree | Philip Goodwin |
 | Mrs. Candour | Jennifer Harmon |
 | Rowley | Ron Randell |
@@ -401,9 +551,12 @@ No pre-Broadway engagement recorded.
 | Servant | Katherine De Boda |
 | Servant | Mark C Tafoya |
 | Servant | Mony Damevsky |
+| Servant | Jennifer Chambers |
 | Sir Benjamin Backbite | Matt Sullivan |
+| Sir Benjamin Backbite | Matt Bradford Sullivan |
 | Sir Harry Bumper | Allen Gilmore |
 | Sir Oliver Surface | Ted Sorel |
+| Sir Oliver Surface | Theodore Sorel |
 | Sir Peter Teazle | Tony Randall |
 | Snake | Norman Snow |
 | Sneerwell Servant | Kevin Shinick |
@@ -413,24 +566,50 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Careless; Joseph's Servant; Sneerwell Servant | Matthew Edwards | Understudy/Swing |
+| Charles Surface; Joseph Surface | Ray Virta | Understudy/Swing |
+| Charles' Friend; Moses; Rowley | Derek Meader | Understudy/Swing |
+| Lady Teazle's Maid; Maria | Heather Randall | Understudy/Swing |
+| Lady Teazle; Mrs. Candour | Leslie Geraci | Understudy/Swing |
+| Mr. Crabtree | Allen Gilmore | Understudy/Swing |
+| Sir Benjamin Backbite; Snake | Richard Topol | Understudy/Swing |
+| Sir Harry Bumper; Trip | Matt Bradford Sullivan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Robert Waldman |
 | composer (incidental music) | Robert Waldman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Patrick McBride |
+| Director | Gerald Freedman |
+| Great Lakes Theater Festival Artistic Director | Gerald Freedman |
+| Managing Director | Fred Walker |
+| NAT Founder and Artistic Director | Tony Randall |
+| The Acting Company Producing Director | Margot Harley |
 | director | Gerald Freedman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Liz Shapiro |
+| Assistant to the Costume Designer | Michael Sharpe |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Mary Jo Dondlinger |
+| Scenic Design | Douglas W Schmidt |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Mary Jo Dondlinger |
 | scenic designer | Douglas W Schmidt |
@@ -440,6 +619,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | John Miller Stephany |
+| Company Manager | David R Richards |
+| Executive Producer | Manny Kladitis |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR |
+| Press Representative | Ann Guzzi, Candi Adams, John Springer |
+| Producer | National Actors Theatre |
 | associate producer | John Miller Stephany |
 | company manager | David R Richards |
 | executive producer | Manny Kladitis |
@@ -453,6 +639,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Maureen F Gibson |
+| Stage Manager | Richard Costabile |
 | production stage manager | Maureen F Gibson |
 | stage manager | Richard Costabile |
 
@@ -464,6 +652,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | Richard Brinsley Sheridan |
+| Produced by Special Arrangement with | The Acting Company |
+| Produced in Association with | Great Lakes Theater Festival |
+| Production Supervisor | Arthur P Siccardi |
+| Voice, Speech and Period Movement | Cindia Huppeler |
 | playwright | Richard Brinsley Sheridan |
 | production supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -508,14 +701,10 @@ Scene II: Sir Oliver (as Mr. Premium) arrives with Moses at Charles' house. Whil
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -142,10 +142,21 @@ people:
       start: null
       end: null
       note: null
+    - character: "William Lundeman"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Paul Czinner"
+      person_id: "87531"
     - department: "design"
       role: "scenic designer"
       name: "Charles Elson"
@@ -154,8 +165,22 @@ people:
       role: "costume designer"
       name: "Natalie Barth Walker"
       person_id: "83782"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Costume Design"
+      name: "Natalie Barth Walker"
+      person_id: "83782"
   producers:
     - role: "producer"
+      name: "C P Jaeger"
+      person_id: "13813"
+    - role: "Producer"
+      name: "Paul Czinner"
+      person_id: "87531"
+    - role: "Producer"
       name: "C P Jaeger"
       person_id: "13813"
   crew: []
@@ -223,6 +248,7 @@ sources:
 | --- | --- |
 | Opened | 1948-04-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-05-15 |
 | Performances | 31 |
 | Intermissions | 0 |
@@ -254,6 +280,7 @@ No pre-Broadway engagement recorded.
 | Sheila Vane | Arlene Francis |
 | Walter Fowler | John Carradine |
 | William Lundeman | Anthony Ross |
+| William Lundeman | Anthony Ross |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -261,18 +288,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Paul Czinner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Natalie Barth Walker |
+| Scenic Design | Charles Elson |
 | costume designer | Natalie Barth Walker |
 | scenic designer | Charles Elson |
 
@@ -280,6 +315,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | C P Jaeger, Paul Czinner |
 | producer | C P Jaeger |
 
 ## Stage Crew
@@ -294,6 +330,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Louis Paul |
 | playwright | Louis Paul |
 
 ## Box Office

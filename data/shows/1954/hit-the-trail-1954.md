@@ -289,7 +289,71 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Murph"
+      performer: "Robert Wright"
+      person_id: "95018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Michael King"
+      person_id: "58158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Waiter"
+      performer: "Rene Miville"
+      person_id: "92158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Waiter"
+      performer: "Jack Purcell"
+      person_id: "50575"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Willie"
+      performer: "John Michael King"
+      person_id: "58158"
+      covers: null
+      start: null
+      end: null
+    - character: "Aggie July"
+      performer: "Michelle Reiner"
+      person_id: "79446"
+      covers: null
+      start: null
+      end: null
+    - character: "Joan"
+      performer: "Martha Rich"
+      person_id: "75155"
+      covers: null
+      start: null
+      end: null
+    - character: "Miller"
+      performer: "James Schlader"
+      person_id: "52135"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucy Vernay"
+      performer: "Eileen Shawley"
+      person_id: "28807"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerry"
+      performer: "Buff Shurr"
+      person_id: "13455"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -309,6 +373,18 @@ people:
       role: "composer"
       name: "Frederico Valerio"
       person_id: "37111"
+    - department: "music"
+      role: "Musical Director"
+      name: "Arthur Norris"
+      person_id: "7206"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Arthur Norris"
+      person_id: "7206"
     - department: "direction"
       role: "director"
       name: "Charles W. Christenberry Jr."
@@ -317,12 +393,39 @@ people:
       role: "choreographer"
       name: "Gene Baylies"
       person_id: "37899"
+    - department: "direction"
+      role: "Director"
+      name: "Charles W. Christenberry Jr."
+      person_id: "17093"
+    - department: "direction"
+      role: "Director"
+      name: "Byrie Carr"
+      person_id: "pbp-byriecarr"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gene Baylies"
+      person_id: "37899"
     - department: "design"
       role: "lighting designer"
       name: "Leo Kerz"
       person_id: "66098"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michi"
+      person_id: "pbp-michi"
   producers:
     - role: "producer"
+      name: "Elizabeth Miele"
+      person_id: "29678"
+    - role: "Producer"
       name: "Elizabeth Miele"
       person_id: "29678"
   crew:
@@ -332,6 +435,15 @@ people:
     - role: "production stage manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "Production Stage Manager"
+      name: "Neil C Hartley"
+      person_id: "84107"
+    - role: "Stage Manager"
+      name: "Philip E.Schrager"
+      person_id: "pbp-philipeschrager"
+    - role: "Stage Manager"
+      name: "John Moorehead"
+      person_id: "58191"
   orchestra: []
   replacements: []
 box_office:
@@ -363,12 +475,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -395,6 +505,7 @@ sources:
 | --- | --- |
 | Opened | 1954-12-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-12-04 |
 | Performances | 4 |
 | Intermissions | 1 |
@@ -424,11 +535,13 @@ No pre-Broadway engagement recorded.
 | Dancer | Paul Gannon |
 | Dancer | Robert Bakanic |
 | Dancer | Sandy Bozoki |
+| Dancer; Waiter | Jack Purcell |
 | Jerry | Donn Driver |
 | Joan | Diana Drake |
 | Lucy Vernay | Eileen Shawley |
 | Lucy Vernay | Irra Petina |
 | Miller | Charles G Martin |
+| Murph | Robert Wright |
 | Murph | Robert Wright |
 | Murph | "ii" Robert Wright |
 | Singer | Dolores Micheline |
@@ -436,6 +549,7 @@ No pre-Broadway engagement recorded.
 | Singer | Irene Carroll |
 | Singer | Iris Sinding |
 | Singer | James Schlader |
+| Singer | John Michael King |
 | Singer | Josephine Annunciata |
 | Singer | Lois Van Pelt |
 | Singer | Martha Rich |
@@ -446,18 +560,33 @@ No pre-Broadway engagement recorded.
 | Singer | Peggy Kinard |
 | Singer | Rene Miville |
 | Singer | Robert Price |
+| Singer; Waiter | Rene Miville |
 | Willie | Fred Lightner |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aggie July | Michelle Reiner | Understudy/Swing |
+| Jerry | Buff Shurr | Understudy/Swing |
+| Joan | Martha Rich | Understudy/Swing |
+| Lucy Vernay | Eileen Shawley | Understudy/Swing |
+| Miller | James Schlader | Understudy/Swing |
+| Willie | John Michael King | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Arthur Norris |
+| Orchestrations | Don Walker |
+| Vocal Arrangements | Arthur Norris |
 | composer | Frederico Valerio |
 | lyricist | Elizabeth Miele |
 | orchestrator | Don Walker |
@@ -467,6 +596,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Gene Baylies |
+| Director | Byrie Carr, Charles W. Christenberry Jr. |
 | choreographer | Gene Baylies |
 | director | Charles W. Christenberry Jr. |
 
@@ -474,12 +605,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Michi |
+| Lighting Design | Leo Kerz |
+| Scenic Design | Leo Kerz |
 | lighting designer | Leo Kerz |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Ben A Boyar |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | Elizabeth Miele |
 | general manager | Ben A Boyar |
 | press representative | Irvin Dorfman |
 | producer | Elizabeth Miele |
@@ -488,6 +625,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Neil C Hartley |
+| Stage Manager | John Moorehead, Philip E.Schrager |
 | production stage manager | Neil Hartley |
 | stage manager | John Moorehead |
 
@@ -499,6 +638,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Frank O'Neill |
+| Lyrics | Elizabeth Miele |
+| Music | Frederico Valerio |
+| Music Copyist | Mathilde Pincus |
 | music copyist | Mathilde Pincus |
 | theatre owner / operator | Anthony Brady Farrell |
 
@@ -521,7 +664,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -529,7 +671,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

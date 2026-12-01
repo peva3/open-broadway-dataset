@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-02-24"
   opening: "1972-03-07"
   closing: "1972-03-07"
 counts:
-  previews: null
+  previews: 13
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -121,12 +121,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Helen Giles"
+      performer: "Valerie French"
+      person_id: "106594"
+      covers: null
+      start: null
+      end: null
+    - character: "Susan Collins"
+      performer: "Susan Alpern"
+      person_id: "102021"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Karl Yaeger; Philip Collins"
+      performer: "Philip Cusack"
+      person_id: "89695"
+      covers: null
+      start: null
+      end: null
+    - character: "Mark Collins"
+      performer: "Brian Hall"
+      person_id: "12864"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby Collins"
+      performer: "Michael Kelley"
+      person_id: "78842"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joseph Hardy"
+      person_id: "59653"
+    - department: "direction"
+      role: "Director"
       name: "Joseph Hardy"
       person_id: "59653"
     - department: "design"
@@ -141,6 +175,22 @@ people:
       role: "hair designer"
       name: "Romaine Greene"
       person_id: "95574"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Hair Design"
+      name: "Romaine Green"
+      person_id: "95573"
   producers:
     - role: "producer"
       name: "Arthur Whitelaw"
@@ -148,6 +198,12 @@ people:
     - role: "producer (in association with)"
       name: "Ben Gerard"
       person_id: "9189"
+    - role: "Producer"
+      name: "Arthur Whitelaw"
+      person_id: "7390"
+    - role: "Producer"
+      name: "Seth Harrison"
+      person_id: "99337"
   crew:
     - role: "stage manager"
       name: "Philip Cusack"
@@ -155,6 +211,12 @@ people:
     - role: "production stage manager"
       name: "Victor Straus"
       person_id: "107248"
+    - role: "Production Stage Manager"
+      name: "Victor Straus"
+      person_id: "107248"
+    - role: "Stage Manager"
+      name: "Philip Cusack"
+      person_id: "89695"
   orchestra: []
   replacements: []
 box_office:
@@ -186,11 +248,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -225,7 +284,8 @@ It was performed at the Ritz Theatre on March 7, 1972, after thirteen previews b
 | Field | Value |
 | --- | --- |
 | Opened | 1972-03-07 |
-| Previewed from | — |
+| Previewed from | 1972-02-24 |
+| Previews | 13 |
 | Closed | 1972-03-07 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -259,7 +319,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bobby Collins | Michael Kelley | Understudy/Swing |
+| Dr. Karl Yaeger; Philip Collins | Philip Cusack | Understudy/Swing |
+| Helen Giles | Valerie French | Understudy/Swing |
+| Mark Collins | Brian Hall | Understudy/Swing |
+| Susan Collins | Susan Alpern | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -269,12 +339,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Hardy |
 | director | Joseph Hardy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Hair Design | Romaine Green |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Ann Roth |
 | hair designer | Romaine Greene |
 | scenic designer | Jo Mielziner |
@@ -283,6 +358,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Business Manager | Michael Kasdan |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Max Eisen |
+| Press Representative | Milly Schoenbaum |
+| Producer | Arthur Whitelaw, Seth Harrison |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | business manager | Michael Kasdan |
 | general manager | Marvin A Krauss |
@@ -295,6 +376,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Victor Straus |
+| Stage Manager | Philip Cusack |
 | production stage manager | Victor Straus |
 | stage manager | Philip Cusack |
 
@@ -306,6 +389,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Ben Gerard |
+| Writer | Jack Horrigan |
 | assistant to miss roth | Robert Pusilo |
 | playwright | Jack Horrigan |
 | theatre owner | Richard Scott Smith |
@@ -329,15 +414,13 @@ Philip and Evelyn Collins, parents of preteens Mark, Bobby and Susan, attend a n
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

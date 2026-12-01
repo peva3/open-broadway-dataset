@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-11-05"
   opening: "1980-11-17"
   closing: "1981-02-08"
 counts:
-  previews: null
+  previews: 14
   performances: 96
   intermissions: 0
 runtime_minutes: null
@@ -72,12 +72,41 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Zakes Mokae"
+      person_id: "112504"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Piet Bezuidenhout"
+      performer: "Baxter Harris"
+      person_id: "8697"
+      covers: null
+      start: null
+      end: null
+    - character: "Gladys Bezuidenhout"
+      performer: "Linda McGuire"
+      person_id: "67795"
+      covers: null
+      start: null
+      end: null
+    - character: "Steve Daniels"
+      performer: "Zakes Mokae"
+      person_id: "112504"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Athol Fugard"
+      person_id: "7539"
+    - department: "direction"
+      role: "Director"
       name: "Athol Fugard"
       person_id: "7539"
     - department: "design"
@@ -92,6 +121,18 @@ people:
       role: "lighting designer"
       name: "William Armstrong"
       person_id: "110189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William Armstrong"
+      person_id: "110189"
   producers:
     - role: "executive producer"
       name: "Ashton Springer"
@@ -102,11 +143,29 @@ people:
     - role: "producer (in association with)"
       name: "Yale Repertory Theatre"
       person_id: "112215"
+    - role: "Producer"
+      name: "Jay J. Cohen"
+      person_id: "pbp-jayjcohen"
+    - role: "Producer"
+      name: "Richard Press"
+      person_id: "93056"
+    - role: "Producer"
+      name: "Louis Busch Hager Associates, Inc."
+      person_id: "pbp-louisbuschhagerassociatesinc"
+    - role: "Executive Producer"
+      name: "Ashton Springer"
+      person_id: "7500"
   crew:
     - role: "production stage manager"
       name: "Laurence Rothenberg"
       person_id: "65141"
     - role: "stage manager"
+      name: "Neal Ann Stephens"
+      person_id: "84000"
+    - role: "Production Stage Manager"
+      name: "Laurence Rothenberg"
+      person_id: "65141"
+    - role: "Stage Manager"
       name: "Neal Ann Stephens"
       person_id: "84000"
   orchestra: []
@@ -155,11 +214,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -197,7 +253,8 @@ The play was first performed in the U.S. at Yale University in 1980, in a produc
 | Field | Value |
 | --- | --- |
 | Opened | 1980-11-17 |
-| Previewed from | — |
+| Previewed from | 1980-11-05 |
+| Previews | 14 |
 | Closed | 1981-02-08 |
 | Performances | 96 |
 | Intermissions | 0 |
@@ -219,12 +276,21 @@ No pre-Broadway engagement recorded.
 | Piet Bezuidenhout | Baxter Harris |
 | Steve Daniels | Zakes Mokae |
 | Steve Daniels | James Earl Jones |
+| Unnamed role | Zakes Mokae |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gladys Bezuidenhout | Linda McGuire | Understudy/Swing |
+| Piet Bezuidenhout | Baxter Harris | Understudy/Swing |
+| Steve Daniels | Zakes Mokae | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -234,12 +300,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Athol Fugard |
 | director | Athol Fugard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Susan Hilferty |
+| Lighting Design | William Armstrong |
+| Scenic Design | Michael Yeargan |
 | costume designer | Susan Hilferty |
 | lighting designer | William Armstrong |
 | scenic designer | Michael H Yeargan |
@@ -248,6 +318,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | Stephanie S Hughley |
+| Executive Producer | Ashton Springer |
+| General Manager | Theatre Management Associates, Inc. |
+| General Press Representative | Max Eisen |
+| Press Representative | Irene Gandy |
+| Producer | Jay J. Cohen, Louis Busch Hager Associates, Inc., Richard Press |
 | advertising | Lawrence Weiner And Associates |
 | casting | Meg Simon |
 | company manager | Stephanie S Hughley |
@@ -262,6 +340,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Laurence Rothenberg |
+| Stage Manager | Neal Ann Stephens |
 | production stage manager | Laurence Rothenberg |
 | stage manager | Neal Ann Stephens |
 
@@ -273,6 +353,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Gerry Goodstein |
+| Produced in Association with | Yale Repertory Theatre |
+| Production Supervisor | Ray Cook |
+| Writer | Athol Fugard |
 | playwright | Athol Fugard |
 | production photographer | Gerry Goodstein |
 | production supervisor | Ray Cook |
@@ -301,15 +385,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

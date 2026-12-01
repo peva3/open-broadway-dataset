@@ -38,10 +38,17 @@ people:
       role: "director"
       name: "Robert Breen"
       person_id: "93794"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Breen"
+      person_id: "93794"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
   crew: []
   orchestra: []
   replacements: []
@@ -109,6 +116,7 @@ sources:
 | --- | --- |
 | Opened | 1950-01-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-01-29 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -128,6 +136,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -136,6 +148,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Breen |
 | director | Robert Breen |
 
 ## Design
@@ -146,6 +159,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The American National Theatre and Academy |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew

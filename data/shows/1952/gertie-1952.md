@@ -87,6 +87,10 @@ people:
       role: "director (staging)"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Staging"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -95,9 +99,23 @@ people:
       role: "costume designer"
       name: "Hazel Roy"
       person_id: "44804"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hazel Roy"
+      person_id: "44804"
+  producers:
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
   crew:
     - role: "stage manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "Stage Manager"
       name: "Lucia Victor"
       person_id: "69772"
   orchestra: []
@@ -163,6 +181,7 @@ sources:
 | --- | --- |
 | Opened | 1952-01-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-02-02 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -192,6 +211,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -200,23 +223,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Hazel Roy |
+| Scenic Design | William and Jean Eckart |
 | costume designer | Hazel Roy |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Herman Shumlin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Lucia Victor |
 | stage manager | Lucia Victor |
 
 ## Orchestra
@@ -227,6 +256,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Enid Bagnold |
 | playwright | Enid Bagnold |
 
 ## Box Office

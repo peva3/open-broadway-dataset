@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-08-27"
-  closing: null
+  closing: "1932-04-09"
 counts:
   previews: null
   performances: 300
@@ -22,7 +22,7 @@ venues:
     - name: "Earl Carroll Theatre"
       city: "New York"
       start: "1931-08-27"
-      end: null
+      end: "1932-04-09"
       note: null
   pre_broadway:
     flagged: false
@@ -695,6 +695,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "George Bailey"
+      person_id: "pbp-georgebailey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Enrique do los Ruelos"
+      person_id: "pbp-enriquedolosruelos"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Frank B Miller"
+      person_id: "35190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Al Norman"
+      person_id: "pbp-alnorman"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -719,6 +747,14 @@ people:
       role: "composer (additional music)"
       name: "Vincent Rose"
       person_id: "107464"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ray Kavanaugh"
+      person_id: "91551"
+    - department: "music"
+      role: "Orchestration"
+      name: "Domenico Savino"
+      person_id: "23862"
     - department: "direction"
       role: "director"
       name: "Earl Carroll"
@@ -731,6 +767,18 @@ people:
       role: "choreographer"
       name: "George Hale"
       person_id: "38857"
+    - department: "direction"
+      role: "Director"
+      name: "Earl Carroll"
+      person_id: "26358"
+    - department: "direction"
+      role: "Staging"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Hale"
+      person_id: "38857"
     - department: "design"
       role: "scenic designer"
       name: "Hugh Willoughby"
@@ -739,7 +787,26 @@ people:
       role: "special effects designer"
       name: "Teuber"
       person_id: "90453"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "design"
+      role: "Costume Design"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Hugh Willoughby"
+      person_id: "47753"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+  producers:
+    - role: "Producer"
+      name: "Earl Carroll"
+      person_id: "26358"
   crew: []
   orchestra: []
   replacements: []
@@ -776,7 +843,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -806,12 +872,13 @@ sources:
 | --- | --- |
 | Opened | 1931-08-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-04-09 |
 | Performances | 300 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Earl Carroll Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -856,6 +923,7 @@ No pre-Broadway engagement recorded.
 | Performer | Alice Kerwin |
 | Performer | Ferne McAllister |
 | Performer | Florence Ward |
+| Performer | Frank B Miller |
 | Performer | Alie Sellier |
 | Performer | Frank Miller |
 | Performer | Frank Mitchell |
@@ -916,6 +984,9 @@ No pre-Broadway engagement recorded.
 | Performer | Rosemary Murphy |
 | Performer | Samuel Brown |
 | Performer | Shirley Parshall |
+| Performer | Al Norman |
+| Performer | Enrique do los Ruelos |
+| Performer | George Bailey |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -923,10 +994,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Ray Kavanaugh |
+| Orchestration | Domenico Savino |
 | composer | Burton Lane |
 | composer (additional music) | Vincent Rose |
 | lyricist | Harold Adamson |
@@ -937,6 +1014,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Hale |
+| Director | Earl Carroll |
+| Staging | Edgar MacGregor |
 | choreographer | George Hale |
 | director | Earl Carroll |
 | director (staging) | Edgar MacGregor |
@@ -945,12 +1025,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire, Vincente Minnelli |
+| Scenic Design | Hugh Willoughby, Vincente Minnelli |
 | scenic designer | Hugh Willoughby |
 | special effects designer | Teuber |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Earl Carroll |
 
 ## Stage Crew
 
@@ -964,6 +1048,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Cliff Friend, Jack Meskill, Max Lief, Nathaniel Lief, Raymond Klages, Vincent Rose |
+| Additional Music | Burton Lane, Cliff Friend, Hyman Grossman, Jack Meskill, Maurice Ravel, Raymond Klages, Vincent Rose |
+| Ballets | Gluck Sandor |
+| Book | Eddie Welch, Ralph Spence |
+| Conception and Assembly | Earl Carroll |
+| Featured Songs | Larry Besson |
+| Lyrics | Harold Adamson |
+| Special Effects | Professor Tax Teuber |
 | bookwriter | Eddie Welch |
 
 ## Box Office
@@ -984,7 +1076,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

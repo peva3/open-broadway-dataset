@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-11-16"
-  closing: null
+  closing: "1936-04-18"
 counts:
   previews: null
   performances: 233
@@ -23,7 +23,7 @@ venues:
     - name: "Hippodrome Theatre"
       city: "New York"
       start: "1935-11-16"
-      end: null
+      end: "1936-04-18"
       note: null
   pre_broadway:
     flagged: false
@@ -465,6 +465,111 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chief of Police"
+      performer: "Donald Black"
+      person_id: "24176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mickey Considine"
+      performer: "Gloria Grafton"
+      person_id: "41072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sweeney; Razorback"
+      performer: "Gene Greenlaw"
+      person_id: "37954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matthew Mulligan"
+      performer: "William J McCarthy"
+      person_id: "110924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Jellico"
+      performer: "A P Kaye"
+      person_id: "302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flanagan; Razorback"
+      performer: "Henry La Marr"
+      person_id: "46224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Ball"
+      performer: "Bob Lawrence"
+      person_id: "12066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McCarthy; Razorback"
+      performer: "Walter Lewis"
+      person_id: "109175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Takayama"
+      person_id: "pbp-takayama"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Barbette"
+      person_id: "pbp-barbette"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Auctioneer"
+      performer: "Willard Dashiell"
+      person_id: "110086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Razorback"
+      performer: "Larry Douglas"
+      person_id: "64682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Artist"
+      performer: "Tom Lomas"
+      person_id: "105490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Dr. Ostermeier's \"Doheos\""
+      person_id: "pbp-drostermeiersdoheos"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "The Stonelys"
+      person_id: "pbp-thestonelys"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -473,11 +578,42 @@ people:
       role: "lyricist"
       name: "Richard Rodgers"
       person_id: "93093"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "John Murray Anderson"
+      person_id: "58216"
+    - department: "direction"
+      role: "Choreography"
+      name: "Marjery Fielding"
+      person_id: "74303"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Allan K Foster"
+      person_id: "3682"
     - department: "design"
       role: "costume designer"
       name: "James Reynolds"
       person_id: "52087"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Reynolds"
+      person_id: "52087"
+  producers:
+    - role: "Producer"
+      name: "Billy Rose"
+      person_id: "pbp-billyrose"
   crew: []
   orchestra: []
   replacements: []
@@ -513,7 +649,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -552,12 +687,13 @@ Jumbo is a musical produced by Billy Rose, with music and lyrics by Richard Rodg
 | --- | --- |
 | Opened | 1935-11-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-04-18 |
 | Performances | 233 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Hippodrome Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -568,6 +704,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Poodles" | Poodles Hanneford |
+| Auctioneer | Willard Dashiell |
+| Chief of Police | Donald Black |
 | Circus Specialty | The Kimris |
 | Circus Specialty | The Nazfys |
 | Circus Specialty | The Stonleys |
@@ -597,13 +735,24 @@ No pre-Broadway engagement recorded.
 | Circus Specialty | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Circus Specialty | Minnie LaPell |
 | Circus Specialty | Olivette Tyana |
+| Circus Specialty | Barbette |
+| Circus Specialty | Dr. Ostermeier's "Doheos" |
+| Circus Specialty | Takayama |
+| Circus Specialty | The Stonelys |
 | Claudius B. Bowers | Jimmy Durante |
+| First Artist | Tom Lomas |
 | First Razorback | Ray Miller |
+| Flanagan; Razorback | Henry La Marr |
 | John A. Considine | Arthur Sinclair |
 | Jumbo | Big Rosie |
 | Little Girl | Sybil Elaine |
 | Matt Mulligan, Jr. | Donald Novis |
 | Matthew Mulligan | WJ McCarthy |
+| Matthew Mulligan | William J McCarthy |
+| McCarthy; Razorback | Walter Lewis |
+| Mickey Considine | Gloria Grafton |
+| Mr. Ball | Bob Lawrence |
+| Mr. Jellico | A P Kaye |
 | Mr. Piper | Philip Wood |
 | Performer | Tom Lomas |
 | Performer | W J McCarthy |
@@ -620,6 +769,7 @@ No pre-Broadway engagement recorded.
 | Razorback | Jack Leslie |
 | Razorback | Jack Phillips |
 | Razorback | Julius Johnson |
+| Razorback | Larry Douglas |
 | Razorback | Lipman Duckat |
 | Razorback | Lynn Eldredge |
 | Razorback | Robert Johnson |
@@ -628,6 +778,7 @@ No pre-Broadway engagement recorded.
 | Second Artist | Fred Spear |
 | Second Razorback | Dave Adams |
 | Sweeney | Gene Greenlaw |
+| Sweeney; Razorback | Gene Greenlaw |
 | United States Marshal | George Watts |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -635,6 +786,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -644,17 +799,25 @@ No understudies, standbys or swings recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Allan K Foster |
+| Choreography | Marjery Fielding |
+| Director | George Abbott, John Murray Anderson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Reynolds, Raoul Pène+Du+Bois |
+| Scenic Design | Albert R Johnson |
 | costume designer | James Reynolds |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Billy Rose |
 
 ## Stage Crew
 
@@ -668,6 +831,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| 35-Foot Puppet Design | Remo Bufano |
+| Book | Ben Hecht, Charles MacArthur |
+| Lyrics | Lorenz Hart, Richard Rodgers |
+| Music | Lorenz Hart, Richard Rodgers |
 | bookwriter | Charles MacArthur |
 | puppets | Remo Bufano |
 
@@ -689,7 +856,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

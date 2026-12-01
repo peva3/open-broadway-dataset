@@ -13,8 +13,8 @@ dates:
   opening: "2016-01-14"
   closing: "2016-03-06"
 counts:
-  previews: null
-  performances: 0
+  previews: 31
+  performances: 67
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -114,7 +114,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dotty Otley"
+      performer: "Andrea Martin"
+      person_id: "4593"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Selsdon Mowbray"
+      performer: "Bill Buell"
+      person_id: "11058"
+      covers: null
+      start: null
+      end: null
+    - character: "Frederick Fellowes; Tim Allgood"
+      performer: "Jonathan Fielding"
+      person_id: "59129"
+      covers: null
+      start: null
+      end: null
+    - character: "Brooke Ashton; Poppy Norton-Taylor"
+      performer: "Meredith Forlenza"
+      person_id: "78231"
+      covers: null
+      start: null
+      end: null
+    - character: "Dotty Otley; Belinda Blair"
+      performer: "Pippa Pearthree"
+      person_id: "90233"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -134,6 +165,46 @@ people:
       role: "producer (artistic director, roundabout theatre company)"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Jeremy Herrin"
+      person_id: "54730"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Michael Perlman"
+      person_id: "pbp-michaelperlman"
+    - department: "direction"
+      role: "Associate Managing Director"
+      name: "Steve Dow"
+      person_id: "101508"
+    - department: "direction"
+      role: "Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Director of Marketing & Audience Development"
+      name: "Robert Sweibel"
+      person_id: "pbp-robertsweibel"
+    - department: "direction"
+      role: "Artistic Director, Roundabout Theatre Company"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Managing Director, Roundabout Theatre Company"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Executive Director, Roundabout Theatre Company"
+      name: "Julia C Levy"
+      person_id: "60922"
     - department: "design"
       role: "sound designer"
       name: "Christopher Cronin"
@@ -154,6 +225,42 @@ people:
       role: "hair & wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Grace Laubacher"
+      person_id: "pbp-gracelaubacher"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Tess James"
+      person_id: "pbp-tessjames"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Liebert"
+      person_id: "60312"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Joseph S. Blaha"
+      person_id: "pbp-josephsblaha"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -161,12 +268,25 @@ people:
     - role: "producer (general manager, roundabout theatre company)"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
       name: "Linda Marvel"
       person_id: "67791"
+    - role: "Production Stage Manager"
+      name: "Linda Marvel"
+      person_id: "67791"
+    - role: "Stage Manager"
+      name: "Chris Zaccardi"
+      person_id: "17787"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Amelia McClain"
+      person_id: "4268"
+      character: "Brooke Ashton; Poppy Norton-Taylor"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-12-20"
@@ -335,10 +455,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -379,8 +497,9 @@ It takes its title from the theatrical stage direction indicating sounds coming 
 | --- | --- |
 | Opened | 2016-01-14 |
 | Previewed from | 2015-12-17 |
+| Previews | 31 |
 | Closed | 2016-03-06 |
-| Performances | unknown |
+| Performances | 67 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -397,6 +516,7 @@ No pre-Broadway engagement recorded.
 | Belinda Blair | Kate Jennings Grant |
 | Brooke Ashton | Megan Hilty |
 | Dotty | Andrea Martin |
+| Dotty Otley | Andrea Martin |
 | Dotty Otley | Pippa Pearthree |
 | Frederick Fellowes | Jeremy Shamos |
 | Frederick Fellowes | Jonathan Fielding |
@@ -411,7 +531,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brooke Ashton; Poppy Norton-Taylor | Meredith Forlenza | Understudy/Swing |
+| Dotty Otley; Belinda Blair | Pippa Pearthree | Understudy/Swing |
+| Frederick Fellowes; Tim Allgood | Jonathan Fielding | Understudy/Swing |
+| Selsdon Mowbray | Bill Buell | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brooke Ashton; Poppy Norton-Taylor | Amelia McClain | Replacement Performer |
 
 ## Music
 
@@ -421,6 +552,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adams Associate Artistic Director | Scott Ellis |
+| Artistic Director, Roundabout Theatre Company | Todd Haimes |
+| Associate Director | Michael Perlman |
+| Associate Managing Director | Steve Dow |
+| Director | Jeremy Herrin |
+| Director of Development | Lynne Gugenheim Gregory |
+| Director of Marketing & Audience Development | Robert Sweibel |
+| Executive Director, Roundabout Theatre Company | Julia C Levy |
+| Founding Director | Gene Feist |
+| Managing Director, Roundabout Theatre Company | Harold Wolpert |
 | director | Jeremy Herrin |
 | producer (artistic director, roundabout theatre company) | Todd Haimes |
 | producer (executive director, roundabout theatre company) | Julia C Levy |
@@ -430,6 +571,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Joseph S. Blaha |
+| Associate Hair and Wig Design | Giovanna Calabretta |
+| Associate Lighting Designer | Tess James |
+| Associate Set Designer | Grace Laubacher |
+| Associate Sound Designer | Josh Liebert |
+| Costume Design | Michael Krass |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Jane Cox |
+| Sound Design | Christopher Cronin |
 | costume designer | Michael Krass |
 | hair & wig designer | Paul Huntley |
 | lighting designer | Jane Cox |
@@ -440,6 +590,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Jim Carnahan, Stephen Kopel |
+| Company Manager | Carly DiFulvio Allen |
+| General Manager | Denise Cooper |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
 | producer | Roundabout Theatre Company |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
 
@@ -447,6 +604,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Linda Marvel |
+| Stage Manager | Chris Zaccardi |
 | production stage manager | Linda Marvel |
 
 ## Orchestra
@@ -457,6 +616,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Comedy Stunt Coordinator | Lorenzo Pisoni |
+| Dialect Consultant | Elizabeth Smith |
+| Original Music | Todd Almond |
+| Playwright | Michael Frayn |
+| Production Management | Aurora Productions |
+| Production Properties Supervisor | Kate Lundell |
+| Set Design | Derek McLane |
 | comedy stunt coordinator | Lorenzo Pisoni |
 | dialect consultant | Elizabeth Smith |
 | original music | Todd Almond |
@@ -509,12 +675,9 @@ Much of the comedy emerges from the subtle variations in each version as charact
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

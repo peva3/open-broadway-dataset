@@ -156,6 +156,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Translation of prologue"
+      performer: "Lewis Sydenham"
+      person_id: "pbp-lewissydenham"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ariadne; The Primadonna"
+      performer: "Ella Flesch"
+      person_id: "29840"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -168,6 +182,10 @@ people:
       role: "director (staging)"
       name: "Leopold Sachse"
       person_id: "66569"
+    - department: "direction"
+      role: "Staging"
+      name: "Leopold Sachse"
+      person_id: "66569"
     - department: "design"
       role: "scenic designer"
       name: "HA Condell"
@@ -176,10 +194,21 @@ people:
       role: "costume designer"
       name: "Paul Engel"
       person_id: "87585"
+    - department: "design"
+      role: "Scenic Design"
+      name: "HA Condell"
+      person_id: "42755"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Engel"
+      person_id: "87585"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Center Light Opera Company"
+      person_id: "pbp-newyorkcitycenterlightoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -246,6 +275,7 @@ sources:
 | --- | --- |
 | Opened | 1946-10-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -262,6 +292,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | An Officer | Lawrence Harwood |
+| Ariadne; The Primadonna | Ella Flesch |
 | Bacchus | Vasso Argyris |
 | Brighella | Nathaniel Sprinzena |
 | Composer | Polyna Stoska |
@@ -276,6 +307,7 @@ No pre-Broadway engagement recorded.
 | Scaramuccio | Hubert Norville |
 | The Primadonna | Ella Flesch |
 | The Tenor | Irwin Dillon |
+| Translation of prologue | Lewis Sydenham |
 | Truffaldin | Paul Dennis |
 | Wigmaker | Grant Garnell |
 | Zerbinetta | Virginia MacWatters |
@@ -285,6 +317,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -296,12 +332,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Leopold Sachse |
 | director (staging) | Leopold Sachse |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Engel |
+| Scenic Design | HA Condell |
 | costume designer | Paul Engel |
 | scenic designer | HA Condell |
 
@@ -309,6 +348,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Center Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -323,6 +363,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | Hugo Von Hofmannstahl |
+| Music | Richard Strauss |
+| Translation of Prologue | Lewis Sydenham |
 | librettist | Hugo Von Hofmannstahl |
 
 ## Box Office

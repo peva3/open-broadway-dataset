@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-02-23"
   opening: "2002-03-14"
   closing: "2002-06-15"
 counts:
@@ -212,7 +212,68 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Abigail Barclay"
+      performer: "Elena Shaddow"
+      person_id: "29259"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Mark Arvin"
+      person_id: "74568"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Lisa Gajda"
+      person_id: "67984"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Laura Griffith"
+      person_id: "64916"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Drew Taylor"
+      person_id: "25836"
+      covers: null
+      start: null
+      end: null
+    - character: "J.J. Hunsecker"
+      performer: "Allen Fitzpatrick"
+      person_id: "3761"
+      covers: null
+      start: null
+      end: null
+    - character: "Rita"
+      performer: "Jill Nicklaus"
+      person_id: "55396"
+      covers: null
+      start: null
+      end: null
+    - character: "Dallas"
+      performer: "Eric Sciotto"
+      person_id: "31248"
+      covers: null
+      start: null
+      end: null
+    - character: "Susan"
+      performer: "Elena Shaddow"
+      person_id: "29259"
+      covers: null
+      start: null
+      end: null
+    - character: "Sidney"
+      performer: "Frank Vlastnik"
+      person_id: "36048"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -236,6 +297,26 @@ people:
       role: "orchestrator"
       name: "William David Brohn"
       person_id: "110475"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jeffrey Huard"
+      person_id: "54308"
+    - department: "music"
+      role: "Conductor"
+      name: "Jeffrey Huard"
+      person_id: "54308"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Ron Melrose"
+      person_id: "95652"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Joel Fram"
+      person_id: "56577"
+    - department: "music"
+      role: "Orchestrations"
+      name: "William David Brohn"
+      person_id: "110475"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Wheeldon"
@@ -256,6 +337,26 @@ people:
       role: "director"
       name: "Nicholas Hytner"
       person_id: "84579"
+    - department: "direction"
+      role: "Director"
+      name: "Nicholas Hytner"
+      person_id: "84579"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Christopher Wheeldon"
+      person_id: "18174"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Jodi Moccia"
+      person_id: "56192"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Drew Barr"
+      person_id: "25813"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Mark Deklin"
+      person_id: "74612"
     - department: "design"
       role: "scenic designer"
       name: "Bob Crowley"
@@ -304,6 +405,98 @@ people:
       role: "sound designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Rosalind Coombes"
+      person_id: "95974"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Zhanna Gurvich"
+      person_id: "112587"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Sarah Lambert"
+      person_id: "pbp-sarahlambert"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Rachel Short Janocko"
+      person_id: "pbp-rachelshortjanocko"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Nancy Winters"
+      person_id: "83625"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "East Egg Entertainment Chairman"
+      name: "Michael Fuchs"
+      person_id: "78679"
   producers:
     - role: "producer (in association with)"
       name: "Allen Spivak"
@@ -314,6 +507,45 @@ people:
     - role: "producer"
       name: "Harvey Weinstein"
       person_id: "44605"
+    - role: "Producer"
+      name: "Ernest Lehman"
+      person_id: "31532"
+    - role: "Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Producer"
+      name: "David Brown"
+      person_id: "21566"
+    - role: "Producer"
+      name: "Marty Bell"
+      person_id: "pbp-martybell"
+    - role: "Producer"
+      name: "Martin Richards"
+      person_id: "75342"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Joan Cullman"
+      person_id: "pbp-joancullman"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "East of Doheny"
+      person_id: "pbp-eastofdoheny"
+    - role: "Producer"
+      name: "Bob Weinstein"
+      person_id: "12176"
+    - role: "Producer"
+      name: "Harvey Weinstein"
+      person_id: "44605"
+    - role: "Executive Producer"
+      name: "Beth Williams"
+      person_id: "10352"
+    - role: "Executive Producer"
+      name: "East Egg Entertainment"
+      person_id: "pbp-easteggentertainment"
   crew:
     - role: "production manager"
       name: "Juniper Street Productions"
@@ -324,6 +556,18 @@ people:
     - role: "stage manager"
       name: "Richard Hester"
       person_id: "92816"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Stage Manager"
+      name: "Richard Hester"
+      person_id: "92816"
+    - role: "Assistant Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Assistant Stage Manager"
+      name: "Michelle Bosch"
+      person_id: "79412"
   orchestra:
     - instrument: "percussion"
       performer: "\"ii\" Bill Hayes"
@@ -365,7 +609,83 @@ people:
       performer: "Steve Bartosik"
       person_id: "101478"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "Ron Melrose"
+      person_id: "95652"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Joel Fram"
+      person_id: "56577"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Douglas Purviance"
+      person_id: "25732"
+      chair: null
+    - instrument: "Cello"
+      performer: "Clay C Ruede"
+      person_id: "18892"
+      chair: null
+    - instrument: "Drums"
+      performer: "Steve Bartosik"
+      person_id: "101478"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Roger Wendt"
+      person_id: "95471"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bill Hayes"
+      person_id: "11148"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ronald Jannelli"
+      person_id: "95771"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Kenneth Dybisz"
+      person_id: "pbp-kennethdybisz"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ted Nash"
+      person_id: "103255"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Dennis Anderson"
+      person_id: "22995"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Randall Andos"
+      person_id: "pbp-randallandos"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mike Davis"
+      person_id: "79583"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Larry Lunetta"
+      person_id: "64746"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Robert Millikan"
+      person_id: "pbp-robertmillikan"
+      chair: null
+    - instrument: "Piano Vocal Score Preparation"
+      performer: "Jennifer Giering"
+      person_id: "pbp-jennifergiering"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Deborah Leamy"
+      person_id: "22694"
+      character: "Ensemble"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-02-24"
@@ -584,11 +904,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -627,7 +945,8 @@ It was a critical and commercial failure.
 | Field | Value |
 | --- | --- |
 | Opened | 2002-03-14 |
-| Previewed from | — |
+| Previewed from | 2002-02-23 |
+| Previews | unknown |
 | Closed | 2002-06-15 |
 | Performances | 109 |
 | Intermissions | 1 |
@@ -644,6 +963,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Abigail Barclay | Elena L Shaddow |
+| Abigail Barclay | Elena Shaddow |
 | Billy Van Cleve | Michael Paternostro |
 | Cathedral Soloist | Kate Chapman |
 | Charlotte Von Habsburg | Michelle Kittrell |
@@ -674,12 +994,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dallas | Eric Sciotto | Understudy/Swing |
+| J.J. Hunsecker | Allen Fitzpatrick | Understudy/Swing |
+| Rita | Jill Nicklaus | Understudy/Swing |
+| Sidney | Frank Vlastnik | Understudy/Swing |
+| Susan | Elena Shaddow | Understudy/Swing |
+| Swing | Drew Taylor | Understudy/Swing |
+| Swing | Laura Griffith | Understudy/Swing |
+| Swing | Lisa Gajda | Understudy/Swing |
+| Swing | Mark Arvin | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Deborah Leamy | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Joel Fram |
+| Associate Conductor | Ron Melrose |
+| Conductor | Jeffrey Huard |
+| Musical Director | Jeffrey Huard |
+| Orchestrations | William David Brohn |
 | associate conductor | Ron Melrose |
 | composer | Marvin Hamlisch |
 | conductor | Jeffrey Huard |
@@ -690,6 +1031,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Drew Barr |
+| Associate Choreographer | Jodi Moccia |
+| Choreographer | Christopher Wheeldon |
+| Director | Nicholas Hytner |
+| Fight Director | Mark Deklin |
 | assistant director | Drew Barr |
 | associate choreographer | Jodi Moccia |
 | choreographer | Christopher Wheeldon |
@@ -700,6 +1046,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Brian Russman, Robert J Martin |
+| Assistant Lighting Designer | Daniel L. Walker |
+| Assistant Scenic Designer | Antje Ellermann, Nancy Winters, Paul Weimer, Rachel Nemec, Rachel Short Janocko, Rosalind Coombes, Sarah Lambert, Ted LeFevre, Zhanna Gurvich |
+| Associate Costume Designer | Scott Traugott |
+| Associate Lighting Designer | Jeffrey Whitsett |
+| Associate Scenic Designer | Larry Gruber |
+| Associate Sound Designer | Kai Harada |
+| Costume Design | Bob Crowley |
+| East Egg Entertainment Chairman | Michael Fuchs |
+| Hair Design | David Brian Brown |
+| Lighting Design | Natasha Katz |
+| Make-Up Design | Naomi Donne |
+| Scenic Design | Bob Crowley |
+| Sound Design | Tony Meola |
 | assistant costume designer | Brian Russman |
 | assistant scenic designer | Nancy Winters |
 | associate costume designer | Scott Traugott |
@@ -717,6 +1077,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Connie Yung |
+| Casting | Mark Simon |
+| Company Manager | Lane Marsh |
+| Executive Producer | Beth Williams, East Egg Entertainment |
+| General Manager | Alan Wasser Associates, Allan Williams |
+| Marketing | Keith Hurd, TMG - The Marketing Group |
+| Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Wayne Wolfe |
+| Producer | Bob Boyett, Bob Weinstein, Clear Channel Entertainment, David Brown, East of Doheny, Ernest Lehman, Harvey Weinstein, Joan Cullman, Martin Richards, Marty Bell, Roy Furman |
 | advertising | Inc. Spotco |
 | associate company manager | Connie Yung |
 | casting | Mark Simon Casting C.S.A. |
@@ -733,6 +1102,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Michael J Passaro, Michelle Bosch |
+| Production Manager | Juniper Street Productions |
+| Stage Manager | Richard Hester |
 | assistant stage manager | Michael J Passaro |
 | production manager | Juniper Street Productions |
 | stage manager | Richard Hester |
@@ -741,6 +1113,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | John Beal |
+| Bass Trombone | Douglas Purviance |
+| Cello | Clay C Ruede |
+| Drums | Steve Bartosik |
+| French Horn | Roger Wendt |
+| Keyboard 2 | Joel Fram |
+| Percussion | Bill Hayes |
+| Piano | Ron Melrose |
+| Piano Vocal Score Preparation | Jennifer Giering |
+| Reeds | Charles Pillow, Dennis Anderson, Kenneth Dybisz, Ronald Jannelli, Ted Nash |
+| Trombone | Mike Davis, Randall Andos |
+| Trumpet | Larry Lunetta, Robert Millikan |
 | bass | John Beal |
 | bass trombone | Douglas Purviance |
 | cello | Clay C Ruede |
@@ -756,6 +1140,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Mark Arvin |
+| Based on the Motion Picture by | MGM/United Artists Home Entertainment Group, Inc. |
+| Based on the Novella and Screenplay by | Ernest Lehman |
+| Based on the Screenplay by | Clifford Odets |
+| Book | John Guare |
+| Dance Arrangements | Ron Melrose |
+| Dance Captain | Jamie Chandler Torns |
+| East Egg Entertainment President | Marty Bell |
+| Fight Captain | Mark Arvin |
+| In Association with | Allen Spivak, Larry Magid, The Producer Circle Company |
+| Lyrics | Craig Carnelia |
+| Music | Marvin Hamlisch |
+| Music Assistant | Jen Bender |
+| Music Copying | Larry H. Abel |
+| Musical Coordinator | Michael Keller |
+| Photographer | Paul Kolnik |
+| Production Supervisor | Peter von+Mayrhauser |
+| Special Effects | Chic Silber, Sunshine Scenic Studios |
 | bookwriter | John Guare |
 | dance captain | Jamie Chandler Torns |
 | fight captain | Mark Arvin |
@@ -812,13 +1214,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

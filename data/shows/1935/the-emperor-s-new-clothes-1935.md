@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-06-02"
-  closing: null
+  closing: "1935-07-01"
 counts:
   previews: null
   performances: 63
@@ -22,7 +22,7 @@ venues:
     - name: "Adelphi Theatre"
       city: "New York"
       start: "1935-06-02"
-      end: null
+      end: "1935-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -42,14 +42,36 @@ people:
       role: "director"
       name: "Turner Bullock"
       person_id: "106318"
+    - department: "direction"
+      role: "Director"
+      name: "Turner Bullock"
+      person_id: "106318"
+    - department: "direction"
+      role: "Choreography"
+      name: "Sylvia Manning"
+      person_id: "102689"
     - department: "design"
       role: "scenic designer"
+      name: "Andrei Hudiakoff"
+      person_id: "4626"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Andrei Hudiakoff"
+      person_id: "4626"
+    - department: "design"
+      role: "Costume Design"
       name: "Andrei Hudiakoff"
       person_id: "4626"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Children's Unit of the Federal Theatre Project of the WPA"
+      person_id: "pbp-childrensunitofthefederaltheatreprojectofthewpa"
+    - role: "Producer"
+      name: "Federal Theatre Project of The WPA"
+      person_id: "pbp-federaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -87,7 +109,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -118,12 +139,13 @@ sources:
 | --- | --- |
 | Opened | 1935-06-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-07-01 |
 | Performances | 63 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Adelphi Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -137,6 +159,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -145,6 +171,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Sylvia Manning |
+| Director | Turner Bullock |
 | choreographer | Sylvia Manning |
 | director | Turner Bullock |
 
@@ -152,12 +180,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Andrei Hudiakoff |
+| Scenic Design | Andrei Hudiakoff |
 | scenic designer | Andrei Hudiakoff |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Children's Unit of the Federal Theatre Project of the WPA, Federal Theatre Project of The WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -172,6 +203,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Hans Christian Andersen |
+| Writer | Charlotte Chorpenning |
 | playwright | Charlotte Chorpenning |
 
 ## Box Office
@@ -192,7 +225,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

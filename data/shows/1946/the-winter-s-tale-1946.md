@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1946-01-15"
       end: "1946-02-16"
@@ -233,6 +233,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cleomenes"
+      performer: "Charles Atkin"
+      person_id: "99413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emilia"
+      performer: "Genevieve Frizzell"
+      person_id: "38101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polixenes"
+      performer: "David Powell"
+      person_id: "pbp-davidpowell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Victor R Beecroft"
+      person_id: "107221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archidamus; Keeper of the Jail"
+      performer: "Michael Bey"
+      person_id: "78468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Autolycus; Prologue"
+      performer: "Romney Brent"
+      person_id: "95589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dion; Time"
+      performer: "Philip Huston"
+      person_id: "89749"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -249,11 +298,37 @@ people:
       role: "choreographer"
       name: "William Bales"
       person_id: "110218"
+    - department: "direction"
+      role: "Director"
+      name: "B Iden Payne"
+      person_id: "7928"
+    - department: "direction"
+      role: "Director"
+      name: "Romney Brent"
+      person_id: "95589"
+    - department: "direction"
+      role: "Choreographer"
+      name: "William Bales"
+      person_id: "110218"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+  producers:
+    - role: "Producer"
+      name: "Romney Brent"
+      person_id: "95589"
+    - role: "Producer"
+      name: "Theatre Guild Shakespearean Company"
+      person_id: "pbp-theatreguildshakespeareancompany"
   crew: []
   orchestra: []
   replacements: []
@@ -314,7 +389,7 @@ sources:
 
 # The Winter's Tale
 
-*Revival play · opened 15 January 1946 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 15 January 1946 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -327,11 +402,12 @@ The play has been intermittently popular, having been revived in productions and
 | --- | --- |
 | Opened | 1946-01-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-02-16 |
 | Performances | 39 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -350,16 +426,21 @@ No pre-Broadway engagement recorded.
 | 3rd Lord | Frank Leslie |
 | Antigonus | Charles A Francis |
 | Archidamus | Michael Bey |
+| Archidamus; Keeper of the Jail | Michael Bey |
 | Autolycus | Romney Brent |
+| Autolycus; Prologue | Romney Brent |
 | Camillo | Colin Keith Johnston |
+| Cleomenes | Charles Atkin |
 | Cleomenes | Charles Atkin |
 | Clown | Kurt Richards |
 | Dancing Ewe | Lili Mann |
 | Dancing Horseman | Buster Burnell |
 | Dancing Horseman | Jules Racine |
 | Dancing Ram | James Starbuck |
+| Dion; Time | Philip Huston |
 | Dorcas | Jo Van Fleet |
 | Emilia | Genevieve Frizell |
+| Emilia | Genevieve Frizzell |
 | Florizel | Robert Duke |
 | Hermione | Jessie Royce Landis |
 | Leontes | Henry Daniell |
@@ -369,7 +450,9 @@ No pre-Broadway engagement recorded.
 | Paulina | Florence Reed |
 | Perdita | Geraldine Stroock |
 | Polixenes | "ii" David Powell |
+| Polixenes | David Powell |
 | Servant | Victor Beecroft |
+| Servant | Victor R Beecroft |
 | Time | Philip Huston |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -377,6 +460,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -388,6 +475,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | William Bales |
+| Director | B Iden Payne, Romney Brent |
 | choreographer | William Bales |
 | director | B Iden Payne |
 
@@ -395,11 +484,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Romney Brent, Theatre Guild Shakespearean Company |
 
 ## Stage Crew
 
@@ -413,6 +506,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Anthony Bernard, Leo Russotto |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 | production supervisor | Lawrence Langner |
 

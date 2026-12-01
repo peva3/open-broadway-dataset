@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1939-11-02"
       end: "1939-11-04"
@@ -289,6 +289,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marathon Couple"
+      performer: "Archer King"
+      person_id: "6444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barker"
+      performer: "Sid Stone"
+      person_id: "100046"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -297,12 +311,27 @@ people:
       role: "director (staging)"
       name: "Lee Strasberg"
       person_id: "65741"
+    - department: "direction"
+      role: "Staging"
+      name: "Lee Strasberg"
+      person_id: "65741"
     - department: "design"
       role: "scenic designer"
       name: "Robert Edmond Jones"
       person_id: "94044"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
   producers:
     - role: "producer"
+      name: "Lewis E Gensler"
+      person_id: "67013"
+    - role: "Producer"
       name: "Lewis E Gensler"
       person_id: "67013"
   crew: []
@@ -362,7 +391,7 @@ sources:
 
 # Summer Night
 
-*Original play · opened 02 November 1939 at the St. James Theatre (Broadway), New York*
+*Original play · opened 02 November 1939 at the St. James Theatre, New York*
 
 ## Run
 
@@ -370,11 +399,12 @@ sources:
 | --- | --- |
 | Opened | 1939-11-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-11-04 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -385,6 +415,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Barker | Sid Stone |
 | Barker | Sidney Stone |
 | Bartender | Clancy Cooper |
 | Blanche Cooper | Helen Flint |
@@ -403,6 +434,7 @@ No pre-Broadway engagement recorded.
 | Marathon Couple | Stephen Roberts |
 | Marathon Couple | Dortha Brinsfield |
 | Marathon Couple | Eric Efron |
+| Marathon Couple | Archer King |
 | Marathon Couple | Archie King |
 | Marathon Couple | Martin Greene |
 | Marathon Couple | Peter Leeds |
@@ -429,6 +461,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -437,18 +473,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lee Strasberg |
 | director (staging) | Lee Strasberg |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Robert Edmond Jones |
+| Scenic Design | Robert Edmond Jones |
 | scenic designer | Robert Edmond Jones |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Lewis E Gensler |
 | producer | Lewis E Gensler |
 
 ## Stage Crew
@@ -463,6 +503,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Benjamin F Glazer, Vicki Baum |
 | playwright | Vicki Baum |
 
 ## Box Office

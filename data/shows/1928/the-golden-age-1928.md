@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Mechanician"
+      performer: "Donald Gallaher"
+      person_id: "76446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Silver Cloud"
+      performer: "George F Marion"
+      person_id: "38695"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,8 +122,15 @@ people:
       role: "director (staging)"
       name: "Lester Lonergan"
       person_id: "66844"
+    - department: "direction"
+      role: "Staging"
+      name: "Lester Lonergan"
+      person_id: "66844"
   producers:
     - role: "producer"
+      name: "John Tuerk"
+      person_id: "58702"
+    - role: "Producer"
       name: "John Tuerk"
       person_id: "58702"
   crew: []
@@ -185,6 +206,7 @@ The Golden Age is a 1985 play written by Australian writer and playwright Louis 
 | --- | --- |
 | Opened | 1928-04-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -200,6 +222,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Chief Silver Cloud | George F Marion |
 | Chief Silver Cloud | George Marion |
 | Clifford Barnes | David Landau |
 | Elmer Barnes | John Anthony |
@@ -207,6 +230,7 @@ No pre-Broadway engagement recorded.
 | Little Cliff | Warren McCullom |
 | Margaret Barnes | Selene Johnson |
 | Peggy Barnes | Leila Frost |
+| The Mechanician | Donald Gallaher |
 | The Mechanician | Donald Gallaher |
 | The Pilot | Walton Butterfield |
 | The Stranger | Warren William |
@@ -217,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -225,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lester Lonergan |
 | director (staging) | Lester Lonergan |
 
 ## Design
@@ -235,6 +264,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Tuerk |
 | producer | John Tuerk |
 
 ## Stage Crew
@@ -249,6 +279,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charlton Andrews, Lester Lonergan |
 | playwright | Lester Lonergan |
 
 ## Box Office

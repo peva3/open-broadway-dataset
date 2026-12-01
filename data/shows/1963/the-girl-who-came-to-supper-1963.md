@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-12-05"
   opening: "1963-12-08"
   closing: "1964-03-14"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1963-12-08"
       end: "1964-03-14"
@@ -359,7 +359,105 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Queen Mother"
+      performer: "Irene Brown"
+      person_id: "48401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Tony Morelli"
+      performer: "Jack Eddleman"
+      person_id: "50218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessie Maynard; Singer"
+      performer: "Marian Haraldson"
+      person_id: "73208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Girl; Singer"
+      performer: "Donna Monroe"
+      person_id: "24470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Lady Sunningdale"
+      performer: "Ilona Murai"
+      person_id: "48149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Bruce Payton"
+      person_id: "13231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Girl; Singer"
+      performer: "Ruth Shepard"
+      person_id: "97414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Violetta Vines"
+      performer: "Maggie Worth"
+      person_id: "71660"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Grand Duke Charles"
+      performer: "David Brooks"
+      person_id: "21565"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Morgan"
+      performer: "Dran Seitz"
+      person_id: "25807"
+      covers: null
+      start: null
+      end: null
+    - character: "Ada Cockle"
+      performer: "Kellie Brytt"
+      person_id: "63064"
+      covers: null
+      start: null
+      end: null
+    - character: "Colonel Hofmann"
+      performer: "Robert Fitch"
+      person_id: "94102"
+      covers: null
+      start: null
+      end: null
+    - character: "Queen Mother"
+      performer: "Lucie Lancaster"
+      person_id: "69785"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter Northbrook"
+      performer: "Peter Pagan"
+      person_id: "89370"
+      covers: null
+      start: null
+      end: null
+    - character: "King Nicholas III"
+      performer: "Mike Toles"
+      person_id: "79649"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -379,16 +477,47 @@ people:
       role: "orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Jay Blackton"
+      person_id: "53245"
     - department: "direction"
       role: "director (staging)"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Staging"
       name: "Joe Layton"
       person_id: "56380"
     - department: "design"
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
+      name: "Herman Levin"
+      person_id: "46811"
+    - role: "Producer"
       name: "Herman Levin"
       person_id: "46811"
   crew:
@@ -398,6 +527,12 @@ people:
     - role: "production stage manager"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Production Stage Manager"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Stage Manager"
+      name: "Jerry Adler"
+      person_id: "54877"
   orchestra: []
   replacements: []
 box_office:
@@ -474,11 +609,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -503,7 +636,7 @@ sources:
 
 # The Girl Who Came to Supper
 
-*Original musical · opened 08 December 1963 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 08 December 1963 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -514,12 +647,13 @@ The Girl Who Came to Supper is a musical with a book by Harry Kurnitz and music 
 | Field | Value |
 | --- | --- |
 | Opened | 1963-12-08 |
-| Previewed from | — |
+| Previewed from | 1963-12-05 |
+| Previews | unknown |
 | Closed | 1964-03-14 |
 | Performances | 112 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -551,16 +685,22 @@ No pre-Broadway engagement recorded.
 | Dancer | Sandy Leeds |
 | Dancer | Scott Ray |
 | Dancer | Sheila Forbes |
+| Dancer; Lady Sunningdale | Ilona Murai |
+| First Girl; Singer | Donna Monroe |
 | Grand Duke Charles | David Brooks |
 | Grand Duke Charles | José Ferrer |
+| Jessie Maynard; Singer | Marian Haraldson |
 | King Nicholas III | Sean Scully |
 | Major-Domo | Carey Nairnes |
 | Mary Morgan | Dran Seitz |
 | Mary Morgan | Florence Henderson |
 | Mr. Grimes | Peter Pagan |
 | Peter Northbrook | Roderick Cook |
+| Queen Mother | Irene Brown |
 | Queen Mother | Irene Browne |
+| Second Girl; Singer | Ruth Shepard |
 | Simka | Murray Adler |
+| Singer | Bruce Payton |
 | Singer | Bruce Peyton |
 | Singer | Carol Glade |
 | Singer | Dell Hanley |
@@ -576,18 +716,35 @@ No pre-Broadway engagement recorded.
 | Singer | Mitchell Taylor |
 | Singer | Barney Johnston |
 | Singer | Ruth Shepard |
+| Singer; Tony Morelli | Jack Eddleman |
+| Singer; Violetta Vines | Maggie Worth |
 | Violetta Vines | Maggie Worth |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ada Cockle | Kellie Brytt | Understudy/Swing |
+| Colonel Hofmann | Robert Fitch | Understudy/Swing |
+| Grand Duke Charles | David Brooks | Understudy/Swing |
+| King Nicholas III | Mike Toles | Understudy/Swing |
+| Mary Morgan | Dran Seitz | Understudy/Swing |
+| Peter Northbrook | Peter Pagan | Understudy/Swing |
+| Queen Mother | Lucie Lancaster | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Robert Russell Bennett |
+| Musical Director | Jay Blackton |
+| Vocal Arrangements | Jay Blackton |
 | composer | Noel Coward |
 | dance music arranger | Genevieve Pitot |
 | orchestrator | Robert Russell Bennett |
@@ -597,18 +754,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Joe Layton |
 | director (staging) | Joe Layton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | lighting designer | Peggy Clark |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Martin Shwartz, Richard Maney |
+| Producer | Herman Levin |
 | press representative | Martin Shwartz |
 | producer | Herman Levin |
 
@@ -616,6 +779,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Samuel Liff |
+| Stage Manager | Jerry Adler |
 | production stage manager | Samuel Liff |
 | stage manager | Jerry Adler |
 
@@ -627,6 +792,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play <i>The Sleeping Prince</i> | Terence Rattigan |
+| Book | Harry Kurnitz |
+| Dance Arrangements | Genevieve Pitot |
+| Lyrics | Noel Coward |
+| Music | Noel Coward |
 | assistant to mr. layton | Wakefield Poole |
 | bookwriter | Harry Kurnitz |
 | costumes | Irene Sharaff |
@@ -658,14 +828,13 @@ The story is set in 1911 London at the time of George V's coronation. American-b
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

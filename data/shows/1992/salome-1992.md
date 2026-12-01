@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-05-25"
   opening: "1992-06-28"
   closing: "1992-07-29"
 counts:
-  previews: null
+  previews: 15
   performances: 19
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1992-06-28"
       end: "1992-07-29"
@@ -198,7 +198,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Salome"
+      performer: "Sheryl Lee"
+      person_id: "pbp-sheryllee"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Herod Antipas"
+      performer: "Emilio Del Pozo"
+      person_id: "30655"
+      covers: null
+      start: null
+      end: null
+    - character: "Jokanaan"
+      performer: "Neil Maffin"
+      person_id: "84141"
+      covers: null
+      start: null
+      end: null
+    - character: "Herodias; Salome"
+      performer: "Molly Price"
+      person_id: "81559"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -206,6 +231,14 @@ people:
       role: "composer (incidental music)"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Richard Peaslee"
+      person_id: "93038"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Hamza el Din"
+      person_id: "pbp-hamzaeldin"
     - department: "direction"
       role: "circle in the square director of development"
       name: "Craig Raia"
@@ -218,6 +251,26 @@ people:
       role: "director"
       name: "Robert Allan Ackerman"
       person_id: "93684"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Allan Ackerman"
+      person_id: "93684"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lar Lubovitch"
+      person_id: "64610"
+    - department: "direction"
+      role: "Circle in the Square Director of Development"
+      name: "Craig Raia"
+      person_id: "19986"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Robert A Buckley"
+      person_id: "93662"
     - department: "design"
       role: "lighting designer"
       name: "Arden Fingerhut"
@@ -230,10 +283,29 @@ people:
       role: "scenic designer"
       name: "Zack Brown"
       person_id: "112489"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Costume Design"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Arden Fingerhut"
+      person_id: "6499"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fox and Perla"
+      person_id: "34477"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "Joe Lorden"
@@ -241,6 +313,15 @@ people:
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
+    - role: "Production Stage Manager"
+      name: "Wm. Hare"
+      person_id: "pbp-wmhare"
+    - role: "Stage Manager"
+      name: "Jack Gianino"
+      person_id: "50267"
+    - role: "Stage Manager"
+      name: "Joe Lorden"
+      person_id: "56387"
   orchestra: []
   replacements: []
 box_office:
@@ -272,11 +353,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -299,7 +377,7 @@ sources:
 
 # Salome
 
-*Revival play · opened 28 June 1992 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 28 June 1992 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -311,12 +389,13 @@ The first production was in Paris in 1896. Because the play depicted biblical ch
 | Field | Value |
 | --- | --- |
 | Opened | 1992-06-28 |
-| Previewed from | — |
+| Previewed from | 1992-05-25 |
+| Previews | 15 |
 | Closed | 1992-07-29 |
 | Performances | 19 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -344,6 +423,7 @@ No pre-Broadway engagement recorded.
 | Manasseh | Mark Wilson |
 | Naaman | Dennis P Huggins |
 | Salome | "I" Sheryl Lee |
+| Salome | Sheryl Lee |
 | Second Jew | Kermit Brown |
 | Second Nazarene | Alan Nebelthau |
 | Second Soldier | Neil Maffin |
@@ -356,18 +436,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Herod Antipas | Emilio Del Pozo | Understudy/Swing |
+| Herodias; Salome | Molly Price | Understudy/Swing |
+| Jokanaan | Neil Maffin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Hamza el Din, Richard Peaslee |
 | composer (incidental music) | Richard Peaslee |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Choreographer | Lar Lubovitch |
+| Circle in the Square Director of Development | Craig Raia |
+| Director | Robert Allan Ackerman |
+| Managing Director | Robert A Buckley |
 | choreographer | Lar Lubovitch |
 | circle in the square director of development | Craig Raia |
 | director | Robert Allan Ackerman |
@@ -376,6 +470,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Zack Brown |
+| Lighting Design | Arden Fingerhut |
+| Scenic Design | Zack Brown |
+| Sound Design | Fox and Perla |
 | lighting designer | Arden Fingerhut |
 | scenic designer | Zack Brown |
 | sound designer | Fox and Perla |
@@ -384,6 +482,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting | Alycia Aumuller, Judy Henderson |
+| Company Manager | Susan Elrod |
+| Press Agent | Maria Somma |
+| Producer | Circle in the Square |
 | advertising | The Golden Group |
 | casting | Judy Henderson |
 | company manager | Susan Elrod |
@@ -393,6 +496,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Wm. Hare |
+| Stage Manager | Jack Gianino, Joe Lorden |
 | production stage manager | Hare |
 | stage manager | Joe Lorden |
 
@@ -404,6 +509,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Vocal Coach | Andrea Haring |
+| Writer | Oscar Wilde |
 | playwright | Oscar Wilde |
 
 ## Box Office
@@ -429,15 +536,13 @@ Herod, frightened and appalled at Salome's behaviour, orders the soldiers, "Tuez
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

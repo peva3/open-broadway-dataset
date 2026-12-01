@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-01-25"
-  closing: null
+  closing: "1927-05-14"
 counts:
   previews: null
   performances: 127
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1927-01-25"
-      end: null
+      end: "1927-05-14"
       note: null
   pre_broadway:
     flagged: false
@@ -632,12 +632,93 @@ people:
       start: null
       end: null
       note: null
+    - character: "Paquita; Ensemble"
+      performer: "Aida DeMaris"
+      person_id: "1417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Tillinghast; Tillie Dupont"
+      performer: "Lotta Fanning"
+      person_id: "68795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chinese Girl; Ensemble"
+      performer: "Peggy Frawley"
+      person_id: "88556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bandit; Phil"
+      performer: "David Herblin"
+      person_id: "21839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mac"
+      performer: "John L Kearney"
+      person_id: "57925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom; Ensemble"
+      performer: "Harry Long"
+      person_id: "44185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chinese Girl; Ensemble"
+      performer: "Dolly Pross"
+      person_id: "23773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minnie Fletcher; Miss Matteson"
+      performer: "Joy Sutphen"
+      person_id: "60471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chinese Girl; Ensemble"
+      performer: "Eleanor Sweet"
+      person_id: "29176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wing Sing; Ensemble"
+      performer: "Charles Wheeler"
+      person_id: "17150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abe Levy; Ensemble"
+      performer: "Ronald Wyse"
+      person_id: "95827"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Raymond Hubbell"
+      person_id: "91723"
+    - department: "music"
+      role: "Musical Director"
       name: "Raymond Hubbell"
       person_id: "91723"
     - department: "direction"
@@ -648,6 +729,18 @@ people:
       role: "choreographer"
       name: "Ralph Reader"
       person_id: "91157"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Dickey"
+      person_id: "87557"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Mary Read"
+      person_id: "76199"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ralph Reader"
+      person_id: "91157"
     - department: "design"
       role: "scenic designer"
       name: "Joseph Urban"
@@ -656,8 +749,19 @@ people:
       role: "costume designer"
       name: "Mabel E Johnston"
       person_id: "70978"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mabel E Johnston"
+      person_id: "70978"
   producers:
     - role: "producer"
+      name: "Gene Buck"
+      person_id: "37905"
+    - role: "Producer"
       name: "Gene Buck"
       person_id: "37905"
   crew: []
@@ -696,7 +800,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -718,7 +821,7 @@ sources:
 
 # Yours Truly
 
-*Musical · opened 25 January 1927 at the Shubert Theatre (Broadway), New York*
+*Musical · opened 25 January 1927 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -726,12 +829,13 @@ sources:
 | --- | --- |
 | Opened | 1927-01-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-05-14 |
 | Performances | 127 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -742,11 +846,16 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Bowery Rose | Hilda Ferguson |
+| Abe Levy; Ensemble | Ronald Wyse |
 | Bandit | David Herblin |
+| Bandit; Phil | David Herblin |
 | Bonzolino | Victor Casmore |
 | Chang | Greek Evans |
 | Chinese Girl | Eleanor Sweet |
 | Chinese Girl | Peggy Frawley |
+| Chinese Girl; Ensemble | Dolly Pross |
+| Chinese Girl; Ensemble | Eleanor Sweet |
+| Chinese Girl; Ensemble | Peggy Frawley |
 | Cynthia Jones | Inez Van Horn |
 | Diana | Irene Dunne |
 | Dinty Moore | Harry Kelly |
@@ -804,9 +913,11 @@ No pre-Broadway engagement recorded.
 | Jimmie | Jimmie McCallion |
 | Joey Ling | Jack Stanley |
 | Mac | John Kearney |
+| Mac | John L Kearney |
 | Mary Stillwell | Marion Harris |
 | Mike | Edgar Nelson |
 | Minnie Fletcher | Joy Sutphen |
+| Minnie Fletcher; Miss Matteson | Joy Sutphen |
 | Miss Blydenburgh | Beatrice Hughes |
 | Miss Buskminster | Lelia McGuire |
 | Miss Fairweather | Katherine Sacker |
@@ -818,15 +929,19 @@ No pre-Broadway engagement recorded.
 | Miss Southworth | Evelyn Lawrence |
 | Miss Stuyvesant | Adele Smith |
 | Miss Tillinghast | Lotta Fanning |
+| Miss Tillinghast; Tillie Dupont | Lotta Fanning |
 | Miss Wadsworth | Olga Brounoff |
 | Old 'Pop' | Earl Van Horn |
 | Paquita | Aida DeMaris |
+| Paquita; Ensemble | Aida DeMaris |
 | Ruth | Audrey Berry |
 | Scats | Ina Williams |
 | Shuffling Bill | Jack Squires |
+| Tom; Ensemble | Harry Long |
 | Truly | Leon Errol |
 | What Her Name | Anastasia Reilly |
 | Who's This | Geneva Mitchell |
+| Wing Sing; Ensemble | Charles Wheeler |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -834,16 +949,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Raymond Hubbell |
 | musical director | Raymond Hubbell |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Mary Read, Ralph Reader |
+| Director | Paul Dickey |
 | choreographer | Ralph Reader |
 | director | Paul Dickey |
 
@@ -851,6 +973,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mabel E Johnston |
+| Scenic Design | Joseph Urban |
 | costume designer | Mabel E Johnston |
 | scenic designer | Joseph Urban |
 
@@ -858,6 +982,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Gene Buck |
 | producer | Gene Buck |
 
 ## Stage Crew
@@ -870,7 +995,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Clyde North |
+| Lyrics | Anne Caldwell |
+| Music | Raymond Hubbell |
+| Production Supervisor | Gene Buck |
 
 ## Box Office
 
@@ -890,7 +1020,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

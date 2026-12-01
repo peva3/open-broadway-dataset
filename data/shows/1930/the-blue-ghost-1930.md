@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-03-10"
-  closing: null
+  closing: "1930-06-01"
 counts:
   previews: null
   performances: 112
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1930-03-10"
-      end: null
+      end: "1930-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -79,6 +79,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Frank Host"
+      performer: "King Calder"
+      person_id: "pbp-kingcalder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Stranger"
+      performer: "Stephen Clark"
+      person_id: "pbp-stephenclark"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,8 +101,15 @@ people:
       role: "director"
       name: "\"ii\" Stephen Clark"
       person_id: "101224"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Clark"
+      person_id: "pbp-stephenclark"
   producers:
     - role: "producer"
+      name: "Jimmie Cooper"
+      person_id: "55609"
+    - role: "Producer"
       name: "Jimmie Cooper"
       person_id: "55609"
   crew: []
@@ -127,7 +148,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -157,12 +177,13 @@ sources:
 | --- | --- |
 | Opened | 1930-03-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-06-01 |
 | Performances | 112 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -175,16 +196,22 @@ No pre-Broadway engagement recorded.
 | Dr. De Former | Bernard J McOwen |
 | Florence Waller | Lyle Stackpole |
 | Frank Host | Calder |
+| Frank Host | King Calder |
 | Inspector Wise | Douglas Congrove |
 | Jasper | Nate Busby |
 | Mr. Gray | Leslie King |
 | The Stranger | "ii" Stephen Clark |
+| The Stranger | Stephen Clark |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -194,6 +221,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Stephen Clark |
 | director | "ii" Stephen Clark |
 
 ## Design
@@ -204,6 +232,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jimmie Cooper |
 | producer | Jimmie Cooper |
 
 ## Stage Crew
@@ -218,6 +247,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bernard J McOwen, J P Riewerts |
 | playwright | J P Riewerts |
 
 ## Box Office
@@ -238,7 +268,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

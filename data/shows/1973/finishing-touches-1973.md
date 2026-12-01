@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-02-06"
   opening: "1973-02-08"
   closing: "1973-06-30"
 counts:
-  previews: null
+  previews: 2
   performances: 164
   intermissions: 0
 runtime_minutes: null
@@ -121,12 +121,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Kevin Cooper; Steve Cooper"
+      performer: "Brian Brownlee"
+      person_id: "12808"
+      covers: null
+      start: null
+      end: null
+    - character: "Fred Whitten; Jeff Cooper"
+      performer: "Michael Fairman"
+      person_id: "78649"
+      covers: null
+      start: null
+      end: null
+    - character: "Katy Cooper"
+      performer: "Martha Randall"
+      person_id: "75152"
+      covers: null
+      start: null
+      end: null
+    - character: "Hughie Cooper"
+      performer: "Kevin Smith"
+      person_id: "63719"
+      covers: null
+      start: null
+      end: null
+    - character: "Elsie Ketchum; Felicia Andrayson"
+      performer: "Marsha Wishusen"
+      person_id: "74963"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "direction"
+      role: "Director"
       name: "Joseph Anthony"
       person_id: "59389"
     - department: "design"
@@ -137,15 +171,39 @@ people:
       role: "costume designer"
       name: "Jane Greenwood"
       person_id: "52592"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
   crew:
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
     - role: "stage manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
   orchestra: []
@@ -179,12 +237,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -210,7 +265,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1973-02-08 |
-| Previewed from | — |
+| Previewed from | 1973-02-06 |
+| Previews | 2 |
 | Closed | 1973-06-30 |
 | Performances | 164 |
 | Intermissions | 0 |
@@ -244,7 +300,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Elsie Ketchum; Felicia Andrayson | Marsha Wishusen | Understudy/Swing |
+| Fred Whitten; Jeff Cooper | Michael Fairman | Understudy/Swing |
+| Hughie Cooper | Kevin Smith | Understudy/Swing |
+| Katy Cooper | Martha Randall | Understudy/Swing |
+| Kevin Cooper; Steve Cooper | Brian Brownlee | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -254,12 +320,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Anthony |
 | director | Joseph Anthony |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | Jane Greenwood |
 | scenic designer | Ben Edwards |
 
@@ -267,6 +337,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Terry Fay |
+| Company Manager | James Walsh |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Seymour Krawitz |
+| Producer | Robert Whitehead, Roger L Stevens |
 | casting | Terry Fay |
 | company manager | James Walsh |
 | general manager | Oscar E Olesen |
@@ -277,6 +352,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frederic de Wilde |
+| Stage Manager | Wayne Carson |
 | production stage manager | Frederic de Wilde |
 | stage manager | Wayne Carson |
 
@@ -288,6 +365,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Assistant | Bill Becker |
+| Writer | Jean Kerr |
 | assistant to mr. stevens | Jean Bankier |
 | assistant to mr. whitehead | Doris Blum |
 | playwright | Jean Kerr |
@@ -311,8 +390,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -320,7 +397,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

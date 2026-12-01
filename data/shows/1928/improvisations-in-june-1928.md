@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-03-05"
-  closing: null
+  closing: "1928-03-31"
 counts:
   previews: null
   performances: 14
@@ -22,7 +22,7 @@ venues:
     - name: "Civic Repertory Theatre"
       city: "New York"
       start: "1928-03-05"
-      end: null
+      end: "1928-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Princess Orloff"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Officer; Third Servant"
+      performer: "Neil Cornell"
+      person_id: "84113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Officer; Second Servant"
+      performer: "Walter Tupper Jones"
+      person_id: "109341"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,10 +143,17 @@ people:
       role: "director"
       name: "Eva Le Gallienne"
       person_id: "32623"
+    - department: "direction"
+      role: "Director"
+      name: "Eva LeGallienne"
+      person_id: "32624"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Civic Repertory Theatre, Inc."
+      person_id: "pbp-civicrepertorytheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -162,7 +190,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,12 +219,13 @@ sources:
 | --- | --- |
 | Opened | 1928-03-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-03-31 |
 | Performances | 14 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Civic Repertory Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -210,13 +238,16 @@ No pre-Broadway engagement recorded.
 | Adam Zappe, Improvisator | Egon Brecher |
 | Elkin, Secretary to Samuel Mill | J Edward Bromberg |
 | First Officer | Walter Tupper Jones |
+| First Officer; Second Servant | Walter Tupper Jones |
 | First Servant | Harold Moulton |
 | Ian Mill | John Eldridge |
 | Majordomo | Paul Leyssac |
 | Olga | Josephine Hutchinson |
 | Princess Orloff | Eva Le Gallienne |
+| Princess Orloff | Eva LeGallienne |
 | Samuel Mill | Walter Beck |
 | Second Officer | Neil Cornell |
+| Second Officer; Third Servant | Neil Cornell |
 | Tompkinov | Donald Cameron |
 | Varley, Physician to Samuel Mill | Sayre Crawley |
 
@@ -226,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eva LeGallienne |
 | director | Eva Le Gallienne |
 
 ## Design
@@ -244,6 +280,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Civic Repertory Theatre, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -258,6 +295,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | Susanne Behn |
+| Writer | Max Mohr |
 | playwright | Max Mohr |
 
 ## Box Office
@@ -278,7 +317,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

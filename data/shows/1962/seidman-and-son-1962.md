@@ -79,12 +79,198 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Morris Seidman"
+      performer: "Sam Levene"
+      person_id: "98139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophie Seidman"
+      performer: "Frances Chaney"
+      person_id: "34569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Sowolska"
+      performer: "Yafa Lerner"
+      person_id: "pbp-yafalerner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold Seidman"
+      performer: "Stewart Moss"
+      person_id: "pbp-stewartmoss"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry Kogen"
+      performer: "Morgan Sterne"
+      person_id: "81812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura Menken"
+      performer: "Nancy Wickwire"
+      person_id: "83620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosenzweig"
+      performer: "Hy Anzell"
+      person_id: "47826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constancia"
+      performer: "Marian Carr"
+      person_id: "pbp-mariancarr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janice"
+      performer: "Janice Carson"
+      person_id: "52976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sidney"
+      performer: "John Crowther"
+      person_id: "pbp-johncrowther"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilenski"
+      performer: "Vincent Gardenia"
+      person_id: "107424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Karp"
+      performer: "Martin Garner"
+      person_id: "75256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenny Seidman"
+      performer: "Alberta Grant"
+      person_id: "2307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Weintraub's Voice; Shelley"
+      performer: "Sunny Harnett"
+      person_id: "pbp-sunnyharnett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Magnuson"
+      performer: "Mitchell Jason"
+      person_id: "81198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leo"
+      performer: "Alfred Leberfeld"
+      person_id: "3001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doreen"
+      performer: "Diana Muldaur"
+      person_id: "23306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tina"
+      performer: "Mercedes Ospina"
+      person_id: "pbp-mercedesospina"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edme"
+      performer: "Edme Van Dyke"
+      person_id: "pbp-edmevandyke"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Kelley"
+      performer: "Audrey Ward"
+      person_id: "7656"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Morris Seidman"
+      performer: "Mitchell Jason"
+      person_id: "81198"
+      covers: null
+      start: null
+      end: null
+    - character: "Laura Menken"
+      performer: "Diana Muldaur"
+      person_id: "23306"
+      covers: null
+      start: null
+      end: null
+    - character: "Larry Kogen; Mr. Magnuson; Rosenzweig"
+      performer: "Loy Nilson"
+      person_id: "69703"
+      covers: null
+      start: null
+      end: null
+    - character: "Constancia; Sophie Seidman"
+      performer: "Audrey Ward"
+      person_id: "7656"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenny Seidman"
+      performer: "Janice Carson"
+      person_id: "52976"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold Seidman"
+      performer: "John Crowther"
+      person_id: "pbp-johncrowther"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Karp; Wilenski"
+      performer: "Alfred Leberfeld"
+      person_id: "3001"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Carmen Capalbo"
+      person_id: "14604"
+    - department: "direction"
+      role: "Director"
       name: "Carmen Capalbo"
       person_id: "14604"
     - department: "design"
@@ -95,7 +281,28 @@ people:
     - role: "producer"
       name: "Joel W Schenker"
       person_id: "56628"
-  crew: []
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
+      name: "Joel Schenker"
+      person_id: "56611"
+    - role: "Producer"
+      name: "Michael Kanin"
+      person_id: "78832"
+    - role: "Associate Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+    - role: "Stage Manager"
+      name: "Loy Nilson"
+      person_id: "69703"
+    - role: "Assistant Stage Manager"
+      name: "Alfred Leberfeld"
+      person_id: "3001"
   orchestra: []
   replacements: []
 box_office:
@@ -127,13 +334,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -170,6 +374,7 @@ Moll also wrote two sequel novels, Mr. Seidman and the Geisha (1962), and The Pe
 | --- | --- |
 | Opened | 1962-10-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-04-20 |
 | Performances | 216 |
 | Intermissions | 0 |
@@ -185,6 +390,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Constancia | Marian Carr |
+| Doreen | Diana Muldaur |
+| Edme | Edme Van Dyke |
+| Harold Seidman | Stewart Moss |
+| Helen Sowolska | Yafa Lerner |
+| Janice | Janice Carson |
+| Jenny Seidman | Alberta Grant |
+| Larry Kogen | Morgan Sterne |
+| Laura Menken | Nancy Wickwire |
+| Leo | Alfred Leberfeld |
+| Miss Kelley | Audrey Ward |
+| Miss Weintraub's Voice; Shelley | Sunny Harnett |
+| Morris Seidman | Sam Levene |
+| Mr. Karp | Martin Garner |
+| Mr. Magnuson | Mitchell Jason |
 | Performer | Vincent Gardenia |
 | Performer | Diana Muldaur |
 | Performer | Frances Chaney |
@@ -192,12 +412,29 @@ No pre-Broadway engagement recorded.
 | Performer | Mitchell Jason |
 | Performer | Nancy Wickwire |
 | Performer | Sam Levene |
+| Rosenzweig | Hy Anzell |
+| Sidney | John Crowther |
+| Sophie Seidman | Frances Chaney |
+| Tina | Mercedes Ospina |
+| Wilenski | Vincent Gardenia |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Constancia; Sophie Seidman | Audrey Ward | Understudy/Swing |
+| Harold Seidman | John Crowther | Understudy/Swing |
+| Jenny Seidman | Janice Carson | Understudy/Swing |
+| Larry Kogen; Mr. Magnuson; Rosenzweig | Loy Nilson | Understudy/Swing |
+| Laura Menken | Diana Muldaur | Understudy/Swing |
+| Morris Seidman | Mitchell Jason | Understudy/Swing |
+| Mr. Karp; Wilenski | Alfred Leberfeld | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -207,6 +444,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Carmen Capalbo |
 | director | Carmen Capalbo |
 
 ## Design
@@ -219,11 +457,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Elliot Martin |
+| Company Manager | Robert Alex Baron |
+| General Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | Joel Schenker, Michael Kanin, The Theatre Guild |
 | producer | Joel W Schenker |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Alfred Leberfeld |
+| Production Stage Manager | Karl Nielsen |
+| Stage Manager | Loy Nilson |
 
 ## Orchestra
 
@@ -233,6 +479,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Elick Moll |
+| Production Design | William Pitkin |
+| Writer | Elick Moll |
 | playwright | Elick Moll |
 
 ## Box Office
@@ -254,16 +503,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

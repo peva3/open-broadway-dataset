@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Faust"
+      performer: "Pvt. Eugene Conley"
+      person_id: "pbp-pvteugeneconley"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -105,6 +112,14 @@ people:
       role: "conductor"
       name: "Paolo Giaquinto"
       person_id: "86717"
+    - department: "music"
+      role: "Conductor"
+      name: "Emerson Buckley"
+      person_id: "pbp-emersonbuckley"
+    - department: "music"
+      role: "Conductor"
+      name: "Paolo Giaquinto"
+      person_id: "86717"
     - department: "direction"
       role: "director"
       name: "G S Eyssell"
@@ -113,11 +128,22 @@ people:
       role: "director (staging)"
       name: "Mario Valle"
       person_id: "73940"
+    - department: "direction"
+      role: "Director"
+      name: "G S Eyssell"
+      person_id: "37370"
+    - department: "direction"
+      role: "Staging"
+      name: "Mario Valle"
+      person_id: "73940"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Fortune Gallo"
+      person_id: "34460"
+    - role: "Producer"
       name: "Fortune Gallo"
       person_id: "34460"
   crew: []
@@ -185,6 +211,7 @@ sources:
 | --- | --- |
 | Opened | 1944-04-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-05-04 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -201,6 +228,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Faust | Eugene Conley |
+| Faust | Pvt. Eugene Conley |
 | Marguerite | Mary Henderson |
 | Martha | Lydia Edwards |
 | Martha | Philine Falco |
@@ -216,10 +244,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Emerson Buckley, Paolo Giaquinto |
 | composer | Charles Gounod |
 | conductor | Paolo Giaquinto |
 
@@ -227,6 +260,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | G S Eyssell |
+| Staging | Mario Valle |
 | director | G S Eyssell |
 | director (staging) | Mario Valle |
 
@@ -238,6 +273,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Fortune Gallo |
 | producer | Fortune Gallo |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -251,7 +287,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music | Charles Gounod |
 
 ## Box Office
 

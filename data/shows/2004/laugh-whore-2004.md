@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-10-12"
   opening: "2004-10-24"
   closing: "2005-01-02"
 counts:
-  previews: null
+  previews: 13
   performances: 66
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2004-10-24"
       end: "2005-01-02"
@@ -49,6 +49,26 @@ people:
       role: "music arranger"
       name: "Tom Kitt"
       person_id: "105470"
+    - department: "music"
+      role: "Musical Director"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Conductor"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Dixon"
+      person_id: "54916"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Jerry Dixon"
+      person_id: "54916"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Tom Kitt"
+      person_id: "105470"
     - department: "direction"
       role: "assistant director"
       name: "Jerry Dixon"
@@ -59,6 +79,14 @@ people:
       person_id: "56401"
     - department: "direction"
       role: "choreographer (musical staging)"
+      name: "Lisa Leguillou"
+      person_id: "68013"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Musical Staging"
       name: "Lisa Leguillou"
       person_id: "68013"
     - department: "design"
@@ -81,6 +109,34 @@ people:
       role: "sound designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jenny Sawyers"
+      person_id: "54673"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Scott Davis"
+      person_id: "98954"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Pamela Kupper"
+      person_id: "86657"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Ryan Powers"
+      person_id: "97555"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -88,6 +144,9 @@ people:
     - role: "producer (in association with)"
       name: "Jonathan Burkhart"
       person_id: "59105"
+    - role: "Producer"
+      name: "Showtime Networks Inc."
+      person_id: "pbp-showtimenetworksinc"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -98,6 +157,15 @@ people:
     - role: "production stage manager"
       name: "William Joseph Barnes"
       person_id: "110967"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Stage Manager"
+      name: "Jon Krause"
+      person_id: "59039"
   orchestra:
     - instrument: "drums"
       performer: "Damien Bassman"
@@ -108,6 +176,22 @@ people:
       person_id: "20655"
       chair: null
     - instrument: "guitar"
+      performer: "Michael Aarons"
+      person_id: "78404"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Tom Kitt"
+      person_id: "105470"
+      chair: null
+    - instrument: "Bass"
+      performer: "Dan Grennes"
+      person_id: "20655"
+      chair: null
+    - instrument: "Drums"
+      performer: "Damien Bassman"
+      person_id: "20582"
+      chair: null
+    - instrument: "Guitar"
       performer: "Michael Aarons"
       person_id: "78404"
       chair: null
@@ -204,7 +288,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -225,19 +308,20 @@ sources:
 
 # Laugh Whore
 
-*Original play · opened 24 October 2004 at the Cort Theatre (Broadway), New York*
+*Original play · opened 24 October 2004 at the Cort Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2004-10-24 |
-| Previewed from | — |
+| Previewed from | 2004-10-12 |
+| Previews | 13 |
 | Closed | 2005-01-02 |
 | Performances | 66 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -256,10 +340,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerry Dixon |
+| Conductor | Tom Kitt |
+| Music Supervisor | Jerry Dixon |
+| Musical Director | Tom Kitt |
+| Orchestrator | Tom Kitt |
 | composer (additional music) | Harold Lubin |
 | music arranger | Tom Kitt |
 
@@ -267,6 +360,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joe Mantello |
+| Musical Staging | Lisa Leguillou |
 | assistant director | Jerry Dixon |
 | choreographer (musical staging) | Lisa Leguillou |
 | director | Joe Mantello |
@@ -275,6 +370,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Pamela Kupper, Scott Davis |
+| Assistant Scenic Designer | Jenny Sawyers |
+| Assistant Sound Designer | Ryan Powers |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Sound Design | Tony Meola |
 | assistant lighting designer | Pamela Kupper |
 | assistant scenic designer | Jenny Sawyers |
 | assistant sound designer | Ryan Powers |
@@ -285,6 +385,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Bruce Klinger |
+| General Manager | Roy Gabay |
+| General Press Representative | The Pete Sanders Group |
+| Marketing | HHC Marketing |
+| Press Representative | Glenna Freedman, Jim Mannino, Pete Sanders |
+| Producer | Showtime Networks Inc. |
 | advertising | Inc. Spotco |
 | company manager | Bruce Klinger |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -295,6 +402,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | William Joseph Barnes |
+| Stage Manager | Jon Krause |
 | production manager | Aurora Productions |
 | production stage manager | William Joseph Barnes |
 | stage manager | Jon Krause |
@@ -303,6 +413,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Dan Grennes |
+| Drums | Damien Bassman |
+| Guitar | Michael Aarons |
+| Keyboards | Tom Kitt |
 | bass | Dan Grennes |
 | drums | Damien Bassman |
 | guitar | Michael Aarons |
@@ -311,6 +425,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Music | Harold Lubin, Mario Cantone |
+| In Association with | Jonathan Burkhart |
+| Lyrics | Harold Lubin, Jerry Dixon, Mario Cantone |
+| Music Arrangements | Jerry Dixon, Tom Kitt |
+| Set Design | Robert Brill |
+| Stylist | Rochelle Joseph |
+| Writer | Mario Cantone |
 | assistant to mr. brill | Dustin O'Neill |
 | assistant to mr. mantello | Jeffery Self |
 | playwright | Mario Cantone |
@@ -348,7 +469,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

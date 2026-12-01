@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Douglass Watson"
+      person_id: "25774"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,8 +157,16 @@ people:
       role: "composer (incidental music)"
       name: "Tom Eastwood"
       person_id: "105372"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Tom Eastwood"
+      person_id: "105372"
     - department: "direction"
       role: "director"
+      name: "George Devine"
+      person_id: "38603"
+    - department: "direction"
+      role: "Director"
       name: "George Devine"
       person_id: "38603"
     - department: "design"
@@ -162,6 +177,14 @@ people:
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -172,6 +195,18 @@ people:
     - role: "producer"
       name: "Malcolm Wells"
       person_id: "71793"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
+    - role: "Producer"
+      name: "Malcolm Wells"
+      person_id: "71793"
+    - role: "Producer"
+      name: "Daniel Blum"
+      person_id: "pbp-danielblum"
+    - role: "Associate Producer"
+      name: "Don LaSusa"
+      person_id: "24016"
   crew:
     - role: "assistant stage manager"
       name: "Bill Penn"
@@ -182,6 +217,15 @@ people:
     - role: "production stage manager"
       name: "Howard Whitfield"
       person_id: "47567"
+    - role: "Production Stage Manager"
+      name: "Howard Whitfield"
+      person_id: "47567"
+    - role: "Stage Manager"
+      name: "Fred Baker"
+      person_id: "36298"
+    - role: "Assistant Stage Manager"
+      name: "Bill Penn"
+      person_id: "11238"
   orchestra: []
   replacements: []
 box_office:
@@ -214,7 +258,7 @@ awards:
     result: "nominated"
     recipient: "Motley"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-motley"
     productions:
       - "Look Back in Anger"
       - "Look Homeward, Angel"
@@ -281,6 +325,7 @@ The scandalous trick and the frank language have for much of the …
 | --- | --- |
 | Opened | 1957-11-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-01-04 |
 | Performances | 45 |
 | Intermissions | 0 |
@@ -312,6 +357,7 @@ No pre-Broadway engagement recorded.
 | Old Lady Squeamish | Cynthia Latham |
 | Parson | David Vaughan |
 | Sir Jasper Fidget | Ernest Thesiger |
+| Unnamed role | Douglass Watson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -319,22 +365,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Tom Eastwood |
 | composer (incidental music) | Tom Eastwood |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | George Devine |
 | director | George Devine |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Scenic Design | Motley |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -342,6 +396,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Don LaSusa |
+| Company Manager | Leonard Field |
+| General Manager | Victor Samrock |
+| Press Assistant | Mae Lyons |
+| Press Associate | John L Toohey, Reginald Denenholz, Walter Alford |
+| Press Representative | William Fields |
+| Producer | Daniel Blum, Malcolm Wells, The Playwrights' Company |
 | associate producer | Don LaSusa |
 | company manager | Leonard Field |
 | general manager | Victor Samrock |
@@ -355,6 +416,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bill Penn |
+| Production Stage Manager | Howard Whitfield |
+| Stage Manager | Fred Baker |
 | assistant stage manager | Bill Penn |
 | production stage manager | Howard Whitfield |
 | stage manager | Fred Baker |
@@ -367,6 +431,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Personnel Manager | Morris Stonzek |
+| Pianist | John Cooke |
+| Production Supervisor | Motley |
+| Writer | William Wycherley |
 | assistant to motley | Betty Coe Armstrong |
 | pianist | John Cooke |
 | playwright | William Wycherley |

@@ -233,6 +233,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Townsperson"
+      performer: "Robert F Simon"
+      person_id: "94080"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -241,16 +248,34 @@ people:
       role: "director"
       name: "Robert Lewis"
       person_id: "94418"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Lewis"
+      person_id: "94419"
     - department: "design"
       role: "costume designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Costume Design"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
     - role: "producer"
       name: "Lars Nordenson"
       person_id: "64833"
+    - role: "Producer"
+      name: "Lars Nordenson"
+      person_id: "64833"
   crew:
     - role: "production stage manager"
+      name: "Robert F Simon"
+      person_id: "94080"
+    - role: "Production Stage Manager"
       name: "Robert F Simon"
       person_id: "94080"
   orchestra: []
@@ -325,6 +350,7 @@ Set against the backdrop of a community grappling with economic and environmenta
 | --- | --- |
 | Opened | 1950-12-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-01-27 |
 | Performances | 36 |
 | Intermissions | 0 |
@@ -366,6 +392,7 @@ No pre-Broadway engagement recorded.
 | Townsperson | Barbara Ames |
 | Townsperson | Paul Fitzpatrick |
 | Townsperson | Richard Purcell |
+| Townsperson | Robert F Simon |
 | Townsperson | Robert Simon |
 | Townsperson | Rod Steiger |
 | Townsperson | Salem Ludwig |
@@ -376,6 +403,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -384,24 +415,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Lewis |
 | director | Robert Lewis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Aline Bernstein |
+| Scenic Design | Aline Bernstein |
 | costume designer | Aline Bernstein |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Lars Nordenson |
 | producer | Lars Nordenson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert F Simon |
 | production stage manager | Robert F Simon |
 
 ## Orchestra
@@ -412,6 +448,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Arthur Miller |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 
 ## Box Office

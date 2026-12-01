@@ -289,10 +289,39 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Argentinita"
+      person_id: "pbp-argentinita"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hoffman"
+      person_id: "pbp-hoffman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al White Beauty"
+      performer: "Pinto"
+      person_id: "pbp-pinto"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "Clifford Fischer"
+      person_id: "19077"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frank W Stevens"
+      person_id: "36063"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -300,7 +329,13 @@ people:
     - role: "producer"
       name: "Clifford C Fischer"
       person_id: "19062"
-  crew: []
+    - role: "Producer"
+      name: "Clifford C Fischer"
+      person_id: "19062"
+  crew:
+    - role: "Stage Manager"
+      name: "Joe Hess"
+      person_id: "56343"
   orchestra: []
   replacements: []
 box_office:
@@ -339,7 +374,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -365,6 +399,7 @@ sources:
 | --- | --- |
 | Opened | 1942-05-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-06-20 |
 | Performances | 48 |
 | Intermissions | 0 |
@@ -396,6 +431,7 @@ No pre-Broadway engagement recorded.
 | Al White Beauty | Paddy Barker |
 | Al White Beauty | Rita Berry |
 | Al White Beauty | Ruth Josephs |
+| Al White Beauty | Pinto |
 | Performer | The Bricklayers |
 | Performer | The Six Willys |
 | Performer | Walter O'Keefe |
@@ -417,6 +453,8 @@ No pre-Broadway engagement recorded.
 | Performer | Phil Romano's Orchestra |
 | Performer | Pilar Lopez |
 | Performer | Benigno Medina |
+| Performer | Argentinita |
+| Performer | Hoffman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -424,28 +462,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Clifford Fischer |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | Frank W Stevens |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Clifford C Fischer |
 | producer | Clifford C Fischer |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Joe Hess |
 
 ## Orchestra
 
@@ -455,6 +504,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement With | Lee Shubert |
+| Produced by Arrangement with | JJ Shubert |
 | playwright | Clifford C Fischer |
 
 ## Box Office
@@ -478,7 +529,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

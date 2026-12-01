@@ -79,12 +79,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Angus"
+      performer: "Joseph F Sweeney"
+      person_id: "59585"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Benn W Levy"
+      person_id: "9463"
+    - department: "direction"
+      role: "Staging"
       name: "Benn W Levy"
       person_id: "9463"
     - department: "design"
@@ -95,12 +106,29 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer"
       name: "Kermit Bloomgarden"
       person_id: "63551"
+    - role: "Producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
   crew:
     - role: "production stage manager"
+      name: "Leonard Patrick"
+      person_id: "66432"
+    - role: "Production Stage Manager"
+      name: "Leonard Patrick"
+      person_id: "66432"
+    - role: "Stage Manager"
       name: "Leonard Patrick"
       person_id: "66432"
   orchestra: []
@@ -166,6 +194,7 @@ sources:
 | --- | --- |
 | Opened | 1950-10-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-11-04 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -185,6 +214,7 @@ No pre-Broadway engagement recorded.
 | Clementine Pinney | Ethel Griffies |
 | Edgar Cameron | Edmon Ryan |
 | Minerva Pinney | Marsha Hunt |
+| Mr. Angus | Joseph F Sweeney |
 | Mr. Angus | Joseph Sweeney |
 | P. Walter Landis | Philip Coolidge |
 | Wanda Mankiewicz | Judith Parrish |
@@ -195,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -203,12 +237,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Benn W Levy |
 | director (staging) | Benn W Levy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ben Edwards |
+| Scenic Design | Ralph Alswang |
 | costume designer | Ben Edwards |
 | scenic designer | Ralph Alswang |
 
@@ -216,6 +253,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jack Schlissel |
+| General Manager | Max Allentuck |
+| Press Representative | James D Proctor, Peggy Phillips |
+| Producer | Kermit Bloomgarden |
 | company manager | Jack Schlissel |
 | general manager | Max Allentuck |
 | press representative | James D Proctor |
@@ -225,6 +266,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Leonard Patrick |
+| Stage Manager | Leonard Patrick |
 | production stage manager | Leonard Patrick |
 
 ## Orchestra
@@ -235,6 +278,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | Arnaud D'Usseau, James Gow |
+| Production Supervisor | Del Hughes |
 | playwright | James Gow |
 | production supervisor | Del Hughes |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

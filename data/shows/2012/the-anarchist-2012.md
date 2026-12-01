@@ -13,8 +13,8 @@ dates:
   opening: "2012-12-02"
   closing: "2012-12-16"
 counts:
-  previews: null
-  performances: 0
+  previews: 23
+  performances: 17
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -44,7 +44,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy"
+      performer: "Gordana Rashovich"
+      person_id: "41233"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -52,6 +58,18 @@ people:
       role: "director"
       name: "David Mamet"
       person_id: "22027"
+    - department: "direction"
+      role: "Director"
+      name: "David Mamet"
+      person_id: "22027"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Justin Fair"
+      person_id: "pbp-justinfair"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Eli Linnetz"
+      person_id: "pbp-elilinnetz"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -64,11 +82,106 @@ people:
       role: "costume designer"
       name: "Patrizia von+Brandenstein"
       person_id: "87287"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Patrizia von+Brandenstein"
+      person_id: "87287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patrizia von+Brandenstein"
+      person_id: "87287"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Wilburn Bonnell"
+      person_id: "109849"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Fredda Slavin"
+      person_id: "36744"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Aileen Abercrombie"
+      person_id: "1445"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Ken Wills"
+      person_id: "pbp-kenwills"
   producers:
     - role: "producer"
       name: "Will Trice"
       person_id: "110056"
-  crew: []
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Howard &amp; Janet Kagan"
+      person_id: "pbp-howardampjanetkagan"
+    - role: "Producer"
+      name: "Catherine Schreiber"
+      person_id: "15458"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "Jay and Cindy Gutterman"
+      person_id: "pbp-jayandcindygutterman"
+    - role: "Producer"
+      name: "Cathy Chernoff"
+      person_id: "pbp-cathychernoff"
+    - role: "Producer"
+      name: "Max's Kansas City Co."
+      person_id: "pbp-maxskansascityco"
+    - role: "Producer"
+      name: "Kit Seidel"
+      person_id: "pbp-kitseidel"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Amy &amp; Phil Mickelson"
+      person_id: "pbp-amyampphilmickelson"
+    - role: "Producer"
+      name: "James Fuld Jr."
+      person_id: "51533"
+    - role: "Producer"
+      name: "Carlos Arana"
+      person_id: "pbp-carlosarana"
+    - role: "Producer"
+      name: "Bard Theatricals"
+      person_id: "pbp-bardtheatricals"
+    - role: "Producer"
+      name: "Will Trice"
+      person_id: "110056"
+    - role: "Assistant Producer"
+      name: "Michael Crea"
+      person_id: "78554"
+    - role: "Assistant Producer"
+      name: "PJ Miller"
+      person_id: "86525"
+  crew:
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Stage Manager"
+      name: "Chris Zaccardi"
+      person_id: "17787"
+    - role: "Props Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
   orchestra: []
   replacements: []
 box_office:
@@ -124,12 +237,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -165,8 +275,9 @@ The Anarchist is a two-person play by David Mamet that opened on Broadway in 201
 | --- | --- |
 | Opened | 2012-12-02 |
 | Previewed from | 2012-11-13 |
+| Previews | 23 |
 | Closed | 2012-12-16 |
-| Performances | unknown |
+| Performances | 17 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
@@ -187,7 +298,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Gordana Rashovich | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -197,12 +314,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Eli Linnetz, Justin Fair |
+| Director | David Mamet |
 | director | David Mamet |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Aileen Abercrombie |
+| Assistant Scenic Designer | Fredda Slavin |
+| Assistant to the Lighting Designer | Ken Wills |
+| Associate Lighting Designer | Wilburn Bonnell |
+| Costume Design | Patrizia von+Brandenstein |
+| Lighting Design | Jeff Croiter |
+| Make-up Design | Angelina Avallone |
+| Scenic Design | Patrizia von+Brandenstein |
 | costume designer | Patrizia von+Brandenstein |
 | lighting designer | Jeff Croiter |
 | make-up designer | Angelina Avallone |
@@ -211,12 +338,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Producer | Michael Crea, PJ Miller |
+| Casting | Sharon Bialy, Sherry Thomas, Telsey + Company, William Cantler |
+| Company Manager | Jennifer Hindman Kemp |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing Service | Broadway's+Best+Shows |
+| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Laura Kaplow-Goldman, Thomas Raynor |
+| Producer | Amy &amp; Phil Mickelson, Bard Theatricals, Broadway+Across+America, Caiola Productions, Carlos Arana, Catherine Schreiber, Cathy Chernoff, Howard &amp; Janet Kagan, JAM Theatricals, James Fuld Jr., Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Kit Seidel, Max's Kansas City Co., Will Trice |
 | general manager richards / climan, inc. | Tamar Climan |
 | producer | Will Trice |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | William Joseph Barnes |
+| Props Coordinator | Kathy FabianPropstar |
+| Stage Manager | Chris Zaccardi |
 
 ## Orchestra
 
@@ -224,7 +364,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Playwright | David Mamet |
+| Production Photographer | Brigitte Lacombe, Joan Marcus |
+| Technical Supervision | Hudson Theatrical Associates |
 
 ## Box Office
 
@@ -257,14 +401,10 @@ The play is set in the office of a prison parole review officer who is seen ques
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

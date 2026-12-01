@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-03-08"
-  closing: null
+  closing: "1937-04-01"
 counts:
   previews: null
   performances: 48
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1937-03-08"
-      end: null
+      end: "1937-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -205,6 +205,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Patsy"
+      performer: "Colonel"
+      person_id: "pbp-colonel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Menzies, K.C."
+      performer: "John Hoyt"
+      person_id: "57761"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,14 +227,25 @@ people:
       role: "director (staging)"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Staging"
+      name: "Philip Moeller"
+      person_id: "89798"
     - department: "design"
       role: "scenic designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Design"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -257,7 +282,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -287,12 +311,13 @@ sources:
 | --- | --- |
 | Opened | 1937-03-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-04-01 |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -320,8 +345,10 @@ No pre-Broadway engagement recorded.
 | Mr. Burdon | Roger Livesey |
 | Mr. Fraser | Louis Hector |
 | Mr. Menzies, K.C. | John Hoysradt |
+| Mr. Menzies, K.C. | John Hoyt |
 | Mrs. Honoria Flanagan | Sara Allgood |
 | Patsy | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Patsy | Colonel |
 | Policeman | Herbert Standing Jr. |
 | Stenographer | Jack Burley |
 | The Judge | Leo G Carroll |
@@ -334,6 +361,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -342,18 +373,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Philip Moeller |
 | director (staging) | Philip Moeller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -368,6 +402,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | James Bridie |
+| Writer | Bruno Frank |
 | playwright | Bruno Frank |
 
 ## Box Office
@@ -388,7 +424,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

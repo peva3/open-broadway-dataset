@@ -59,6 +59,9 @@ def test_generate_writes_one_file_and_tolerates_missing_enrichment(tmp_path):
             "--wiki", str(tmp_path / "absent-index.json"),
             "--grosses", str(tmp_path / "absent-grosses.csv"),
             "--playbill", str(tmp_path / "absent-playbill"),
+            "--vault", str(tmp_path / "absent-entries.json"),
+            "--credits", str(tmp_path / "absent-credits"),
+            "--dramanerds", str(tmp_path / "absent-dramanerds"),
         ]
     )
     assert code == 0
@@ -103,7 +106,10 @@ def test_generate_merges_wikipedia_and_box_office(tmp_path):
     code = main(
         ["generate", "--data", str(data), "--out", str(out),
          "--wiki", str(index), "--grosses", str(grosses), "--id", "7129",
-         "--playbill", str(tmp_path / "absent-playbill")]
+         "--playbill", str(tmp_path / "absent-playbill"),
+         "--vault", str(tmp_path / "absent-entries.json"),
+         "--credits", str(tmp_path / "absent-credits"),
+         "--dramanerds", str(tmp_path / "absent-dramanerds")]
     )
     assert code == 0
     text = next(out.rglob("*.md")).read_text(encoding="utf-8")
@@ -143,6 +149,9 @@ def test_never_opened_production_is_undated_and_has_no_box_office(tmp_path):
             "--wiki", str(tmp_path / "absent-index.json"),
             "--grosses", str(grosses),
             "--playbill", str(tmp_path / "absent-playbill"),
+            "--vault", str(tmp_path / "absent-entries.json"),
+            "--credits", str(tmp_path / "absent-credits"),
+            "--dramanerds", str(tmp_path / "absent-dramanerds"),
         ]
     )
     assert code == 0

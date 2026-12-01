@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1964-11-18"
       end: "1965-11-27"
@@ -58,7 +58,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Doris W."
+      performer: "Rose Gregorio"
+      person_id: "96120"
+      covers: null
+      start: null
+      end: null
+    - character: "F. Sherman"
+      performer: "Robert Moore"
+      person_id: "94564"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -70,8 +82,16 @@ people:
       role: "composer (incidental music)"
       name: "Mark Lawrence"
       person_id: "74701"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Mark Lawrence"
+      person_id: "74701"
     - department: "direction"
       role: "director"
+      name: "Arthur Storch"
+      person_id: "7327"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Storch"
       person_id: "7327"
     - department: "design"
@@ -86,12 +106,55 @@ people:
       role: "associate designer"
       name: "Paul Trautvetter"
       person_id: "88050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Projection Design"
+      name: "Anatole Kovarsky"
+      person_id: "pbp-anatolekovarsky"
+    - department: "design"
+      role: "Associate Designer"
+      name: "Paul Trautvetter"
+      person_id: "88050"
+    - department: "design"
+      role: "Assistant Designer"
+      name: "Jack Lindsay"
+      person_id: "50425"
+    - department: "design"
+      role: "Assistant Designer"
+      name: "Chris Thee"
+      person_id: "pbp-christhee"
   producers:
     - role: "producer"
       name: "Philip Rose"
       person_id: "89832"
+    - role: "Producer"
+      name: "Pat Fowler"
+      person_id: "86794"
+    - role: "Producer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - role: "Producer"
+      name: "Seven Arts Productions"
+      person_id: "99358"
   crew:
     - role: "production stage manager"
+      name: "Leonard Auerbach"
+      person_id: "66337"
+    - role: "Miss Sand's wardrobe"
+      name: "Hannah Troy, Inc."
+      person_id: "pbp-hannahtroyinc"
+    - role: "Production Stage Manager"
       name: "Leonard Auerbach"
       person_id: "66337"
   orchestra: []
@@ -140,10 +203,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -168,7 +230,7 @@ sources:
 
 # The Owl and the Pussycat
 
-*Original play · opened 18 November 1964 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 18 November 1964 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -180,11 +242,12 @@ The Owl and the Pussycat is a 1970 American romantic comedy film directed by Her
 | --- | --- |
 | Opened | 1964-11-18 |
 | Previewed from | 1964-11-12 |
+| Previews | unknown |
 | Closed | 1965-11-27 |
 | Performances | 427 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -204,12 +267,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Doris W. | Rose Gregorio | Understudy/Swing |
+| F. Sherman | Robert Moore | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Mark Lawrence |
 | composer (incidental music) | Mark Lawrence |
 | music arranger | Mark L Productions |
 
@@ -217,12 +288,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Storch |
 | director | Arthur Storch |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Designer | Chris Thee, Jack Lindsay |
+| Associate Designer | Paul Trautvetter |
+| Costume Design | Florence Klotz |
+| Lighting Design | Jo Mielziner |
+| Projection Design | Anatole Kovarsky |
+| Scenic Design | Jo Mielziner |
 | associate designer | Paul Trautvetter |
 | costume designer | Florence Klotz |
 | lighting designer | Jo Mielziner |
@@ -231,6 +309,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| General Manager | Walter Fried |
+| Press Representative | Merle Debuskey, Seymour Krawitz |
+| Producer | Pat Fowler, Philip Rose, Seven Arts Productions |
 | advertising | Ingram Ash |
 | general manager | Walter Fried |
 | press representative | Seymour Krawitz |
@@ -240,6 +322,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Miss Sand's wardrobe | Hannah Troy, Inc. |
+| Production Stage Manager | Leonard Auerbach |
 | production stage manager | Leonard Auerbach |
 
 ## Orchestra
@@ -250,6 +334,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Mark L. Enterprises, Norman Paris |
+| Writer | Bill Manhoff |
 | playwright | Bill Manhoff |
 | theatre owner / operator | Inc. Anta |
 
@@ -282,13 +368,13 @@ Kicked out of the townhouse and no longer high, Doris and a frustrated Felix, ca
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

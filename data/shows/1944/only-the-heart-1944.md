@@ -73,14 +73,29 @@ people:
       role: "director"
       name: "Mary Hunter"
       person_id: "75890"
+    - department: "direction"
+      role: "Director"
+      name: "Mary Hunter"
+      person_id: "75890"
     - department: "design"
       role: "costume designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
       name: "Frederick Fox"
       person_id: "36919"
   producers:
     - role: "producer"
       name: "American Actors Theatre"
       person_id: "4289"
+    - role: "Producer"
+      name: "The American Actors Theatre"
+      person_id: "pbp-theamericanactorstheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -146,6 +161,7 @@ sources:
 | --- | --- |
 | Opened | 1944-04-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-05-13 |
 | Performances | 47 |
 | Intermissions | 0 |
@@ -173,6 +189,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -181,18 +201,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mary Hunter |
 | director | Mary Hunter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | costume designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The American Actors Theatre |
 | producer | American Actors Theatre |
 
 ## Stage Crew
@@ -207,6 +231,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Horton Foote |
 | playwright | Horton Foote |
 
 ## Box Office

@@ -108,11 +108,25 @@ people:
       role: "director (staging)"
       name: "James Whale"
       person_id: "52290"
+    - department: "direction"
+      role: "Staging"
+      name: "James Whale"
+      person_id: "52290"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Whale"
+      person_id: "52290"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
       person_id: "40491"
     - role: "producer (by arrangement with)"
+      name: "Maurice Browne"
+      person_id: "77109"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Associated Producer"
       name: "Maurice Browne"
       person_id: "77109"
   crew: []
@@ -188,6 +202,7 @@ The play was first performed at the Apollo Theatre in London by the Incorporated
 | --- | --- |
 | Opened | 1929-03-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-05-17 |
 | Performances | 485 |
 | Intermissions | 0 |
@@ -220,6 +235,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -228,16 +247,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | James Whale |
 | director (staging) | James Whale |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | James Whale |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Maurice Browne |
+| General Manager | Lodewick Vroom |
+| Producer | Gilbert Miller |
 | general manager | Lodewick Vroom |
 | producer | Gilbert Miller |
 | producer (by arrangement with) | Maurice Browne |
@@ -254,6 +279,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | R C Sherriff |
 | playwright | R C Sherriff |
 
 ## Box Office

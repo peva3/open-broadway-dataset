@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-01-26"
-  closing: null
+  closing: "1938-10-01"
 counts:
   previews: null
   performances: 274
@@ -22,7 +22,7 @@ venues:
     - name: "John Golden Theatre"
       city: "New York"
       start: "1938-01-26"
-      end: null
+      end: "1938-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Very Rev. Thomas Canon Skerritt"
+      performer: "Cedric Hardwicke"
+      person_id: "100346"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -112,6 +119,10 @@ people:
       role: "director"
       name: "Peter Godfrey"
       person_id: "89175"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Godfrey"
+      person_id: "89175"
     - department: "design"
       role: "scenic designer"
       name: "David M Twachtman"
@@ -120,12 +131,26 @@ people:
       role: "costume designer"
       name: "Helene Pons"
       person_id: "45824"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "David M Twachtman"
+      person_id: "22020"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+  producers:
+    - role: "Producer"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
   crew:
     - role: "assistant stage manager"
       name: "Julia Dorn"
       person_id: "60937"
     - role: "general stage manager"
+      name: "Ronald Hammond"
+      person_id: "95765"
+    - role: "General Stage Manager"
       name: "Ronald Hammond"
       person_id: "95765"
   orchestra: []
@@ -162,7 +187,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -200,12 +224,13 @@ Shadow and Substance is a four-act play written in 1937 by Paul Vincent Carroll.
 | --- | --- |
 | Opened | 1938-01-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-10-01 |
 | Performances | 274 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -225,12 +250,17 @@ No pre-Broadway engagement recorded.
 | Rosie Violet | Almira Sessions |
 | Thomasina Concannon | Valerie Cossart |
 | Very Rev. Thomas Canon Skerritt | Cedric Hardwicke |
+| Very Rev. Thomas Canon Skerritt | Cedric Hardwicke |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -240,6 +270,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Godfrey |
 | art director | James C Scully |
 | director | Peter Godfrey |
 
@@ -247,6 +278,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Scenic Design | David M Twachtman |
 | costume designer | Helene Pons |
 | scenic designer | David M Twachtman |
 
@@ -254,12 +287,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Representative | Saul Abraham |
+| Press Representative | Leo Freedman |
+| Producer | Eddie Dowling |
 | press representative | Leo Freedman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | Ronald Hammond |
 | assistant stage manager | Julia Dorn |
 | general stage manager | Ronald Hammond |
 
@@ -271,6 +308,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Art Direction | James C Scully |
+| Writer | Paul Vincent Carroll |
 | playwright | Paul Vincent Carroll |
 
 ## Box Office
@@ -291,7 +330,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

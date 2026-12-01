@@ -102,6 +102,10 @@ people:
       role: "director"
       name: "Jack Garfein"
       person_id: "50260"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Garfein"
+      person_id: "50260"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -114,8 +118,23 @@ people:
       role: "lighting designer"
       name: "Lee Watson"
       person_id: "65761"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kenn Barr"
+      person_id: "63272"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lee Watson"
+      person_id: "65761"
   producers:
     - role: "producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
       name: "Cheryl Crawford"
       person_id: "17495"
   crew:
@@ -125,7 +144,17 @@ people:
     - role: "assistant stage manager"
       name: "Lou Antonio"
       person_id: "68867"
-  orchestra: []
+    - role: "Stage Manager"
+      name: "Irving Buchman"
+      person_id: "48726"
+    - role: "Assistant Stage Manager"
+      name: "Lou Antonio"
+      person_id: "68867"
+  orchestra:
+    - instrument: "Trumpeter"
+      performer: "Bob Manso"
+      person_id: "pbp-bobmanso"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -161,7 +190,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -197,6 +225,7 @@ sources:
 | --- | --- |
 | Opened | 1956-11-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-01-05 |
 | Performances | 56 |
 | Intermissions | 0 |
@@ -227,6 +256,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -238,12 +271,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jack Garfein |
 | director | Jack Garfein |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kenn Barr |
+| Lighting Design | Lee Watson |
+| Scenic Design | Boris Aronson |
 | costume designer | Kenn Barr |
 | lighting designer | Lee Watson |
 | scenic designer | Boris Aronson |
@@ -252,6 +289,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Arthur Waxman |
+| General Manager | Samuel H Schwartz |
+| General Press Representative | Ben Washer |
+| Press Representative | Howard Newman |
+| Producer | Cheryl Crawford |
 | company manager | Arthur Waxman |
 | general manager | Samuel H Schwartz |
 | general press representative | Ben Washer |
@@ -262,17 +304,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lou Antonio |
+| Stage Manager | Irving Buchman |
 | assistant stage manager | Lou Antonio |
 | stage manager | Irving Buchman |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Trumpeter | Bob Manso |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Featured Music for the song "Girls of Summer" | Stephen Sondheim |
+| Writer | N Richard Nash |
 | assistant to mr. aronson | Lisa Jalowetz |
 | playwright | N Richard Nash |
 | production assistant | Sylvia Drulie |
@@ -297,7 +345,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

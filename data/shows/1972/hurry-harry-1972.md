@@ -10,11 +10,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-10-05"
   opening: "1972-10-12"
   closing: "1972-10-13"
 counts:
-  previews: null
+  previews: 9
   performances: 2
   intermissions: 1
 runtime_minutes: null
@@ -94,6 +94,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chorus Boy; Deuteronomy; Nick; Not-So-Grand Lama; Witch Doctor; Writer"
+      performer: "Lou Criscuolo"
+      person_id: "68876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Boy; Exodus; Grand Lama; Native No. 1; Stavos; Winston; Writer"
+      performer: "Robert Darnell"
+      person_id: "93960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Melina; Native No. 2; Starlet"
+      performer: "Donna Liggitt Forbes"
+      person_id: "24457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy; Helena; Native No. 4; Not-So-Grand Lama; Writer"
+      performer: "Randee Heller"
+      person_id: "91310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Boy; Genesis; Marco; Native No. 5; Not-So-Grand Lama; Writer"
+      performer: "Jack Landron"
+      person_id: "50403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief; Chorus Boy; Dr. Krauss; Harrison Fairchild III; Not-So-Grand Lama; Town Drunk; Uncle Larry"
+      performer: "Phil Leeds"
+      person_id: "89594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harrison Fairchild IV"
+      performer: "Samuel D. Ratcliffe"
+      person_id: "pbp-samueldratcliffe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mama; Native No. 3; Not-So-Grand Lama; Patience Fairchild; Star; Writer"
+      performer: "Liz Sheridan"
+      person_id: "68144"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -114,6 +170,22 @@ people:
       role: "musical supervisor"
       name: "Lee Norris"
       person_id: "65690"
+    - department: "music"
+      role: "Musical Director"
+      name: "Arthur Azenzer"
+      person_id: "6832"
+    - department: "music"
+      role: "Composer"
+      name: "Bill Weeden"
+      person_id: "11317"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Lee Norris"
+      person_id: "65690"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Lee Norris"
+      person_id: "65690"
     - department: "direction"
       role: "choreographer"
       name: "Gerald Teijelo"
@@ -122,6 +194,14 @@ people:
       role: "director"
       name: "Jeremiah Morris"
       person_id: "54706"
+    - department: "direction"
+      role: "Director"
+      name: "Jeremiah Morris"
+      person_id: "54706"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gerald Teijelo"
+      person_id: "39949"
     - department: "design"
       role: "scenic designer"
       name: "Fred Voelpel"
@@ -134,10 +214,28 @@ people:
       role: "costume designer"
       name: "Sara Brook"
       person_id: "98610"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Peter Grad"
       person_id: "89184"
+    - role: "Producer"
+      name: "Peter Grad"
+      person_id: "89184"
+    - role: "Associate Producer"
+      name: "Ed Lewis"
+      person_id: "pbp-edlewis"
   crew:
     - role: "stage manager"
       name: "Harvey Landa"
@@ -145,6 +243,12 @@ people:
     - role: "production stage manager"
       name: "Victor Straus"
       person_id: "107248"
+    - role: "Production Stage Manager"
+      name: "Victor Straus"
+      person_id: "107248"
+    - role: "Stage Manager"
+      name: "Harvey Landa"
+      person_id: "44581"
   orchestra: []
   replacements: []
 box_office:
@@ -180,7 +284,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -207,7 +310,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1972-10-12 |
-| Previewed from | — |
+| Previewed from | 1972-10-05 |
+| Previews | 9 |
 | Closed | 1972-10-13 |
 | Performances | 2 |
 | Intermissions | 1 |
@@ -223,9 +327,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Chief; Chorus Boy; Dr. Krauss; Harrison Fairchild III; Not-So-Grand Lama; Town Drunk; Uncle Larry | Phil Leeds |
 | Chorus Boy | Jack Landron |
+| Chorus Boy; Deuteronomy; Nick; Not-So-Grand Lama; Witch Doctor; Writer | Lou Criscuolo |
+| Chorus Boy; Exodus; Grand Lama; Native No. 1; Stavos; Winston; Writer | Robert Darnell |
+| Chorus Boy; Genesis; Marco; Native No. 5; Not-So-Grand Lama; Writer | Jack Landron |
+| Gypsy; Helena; Native No. 4; Not-So-Grand Lama; Writer | Randee Heller |
 | Harrison Fairchild IV | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Harrison Fairchild IV | Samuel D. Ratcliffe |
+| Mama; Native No. 3; Not-So-Grand Lama; Patience Fairchild; Star; Writer | Liz Sheridan |
 | Melina | Donna Liggitt Forbes |
+| Melina; Native No. 2; Starlet | Donna Liggitt Forbes |
 | Muffy Weathersford | Mary Bracken Phillips |
 | Native No. 1 | Robert Darnell |
 | Nick | Lou Criscuolo |
@@ -239,10 +351,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Bill Weeden |
+| Music Orchestrations | Lee Norris |
+| Musical Director | Arthur Azenzer |
+| Musical Supervisor | Lee Norris |
 | composer | Bill Weeden |
 | lyricist | David Finkle |
 | musical director | Arthur Azenzer |
@@ -252,6 +372,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Gerald Teijelo |
+| Director | Jeremiah Morris |
 | choreographer | Gerald Teijelo |
 | director | Jeremiah Morris |
 
@@ -259,6 +381,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sara Brook |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Fred Voelpel |
 | costume designer | Sara Brook |
 | lighting designer | Martin Aronstein |
 | scenic designer | Fred Voelpel |
@@ -267,6 +392,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Ed Lewis |
+| Press Representative | Harvey B Sabinson, Lee Solters, Marilynn LeVine |
+| Producer | Peter Grad |
 | press representative | Lee Solters |
 | producer | Peter Grad |
 
@@ -274,6 +402,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Victor Straus |
+| Stage Manager | Harvey Landa |
 | production stage manager | Victor Straus |
 | stage manager | Harvey Landa |
 
@@ -285,6 +415,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Jeremiah Morris |
+| Lyrics | David Finkle |
+| Writer | Lee Kalcheim, Susan Perkis |
 | bookwriter | Susan Perkis |
 
 ## Box Office
@@ -305,7 +438,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

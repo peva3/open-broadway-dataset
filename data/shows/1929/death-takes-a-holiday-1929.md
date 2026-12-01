@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-12-26"
-  closing: null
+  closing: "1930-05-31"
 counts:
   previews: null
   performances: 180
@@ -22,7 +22,7 @@ venues:
     - name: "Ethel Barrymore Theatre"
       city: "New York"
       start: "1929-12-26"
-      end: null
+      end: "1930-05-31"
       note: null
   pre_broadway:
     flagged: false
@@ -129,8 +129,15 @@ people:
       role: "director (staging)"
       name: "Lawrence Marston"
       person_id: "65348"
+    - department: "direction"
+      role: "Staging"
+      name: "Lawrence Marston"
+      person_id: "65348"
   producers:
     - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
   crew: []
@@ -168,7 +175,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -206,12 +212,13 @@ Death Takes a Holiday is a 1934 American pre-Code romantic drama film directed b
 | --- | --- |
 | Opened | 1929-12-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-05-31 |
 | Performances | 180 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -241,6 +248,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -249,6 +260,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lawrence Marston |
 | director (staging) | Lawrence Marston |
 
 ## Design
@@ -259,6 +271,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Shubert |
 | producer | Lee Shubert |
 
 ## Stage Crew
@@ -273,6 +286,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Walter Ferris |
+| Writer | Alberto Casella |
 | playwright | Alberto Casella |
 
 ## Box Office
@@ -294,7 +309,6 @@ Death is torn between seeking his own happiness or sacrificing it so that Grazia
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

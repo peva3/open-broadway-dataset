@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-04-07"
-  closing: null
+  closing: "1927-04-30"
 counts:
   previews: null
   performances: 20
@@ -22,7 +22,7 @@ venues:
     - name: "Provincetown Playhouse"
       city: "New York"
       start: "1927-04-07"
-      end: null
+      end: "1927-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -247,12 +247,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Imre Szabo"
+      performer: "Joseph Macauley"
+      person_id: "59802"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "James Light"
+      person_id: "51810"
+    - department: "direction"
+      role: "Staging"
       name: "James Light"
       person_id: "51810"
   producers:
@@ -262,6 +273,12 @@ people:
     - role: "producer"
       name: "The Provincetown Players"
       person_id: "103883"
+    - role: "Producer"
+      name: "The Provincetown Players"
+      person_id: "103883"
+    - role: "Associated Producer"
+      name: "Horace Liveright"
+      person_id: "47289"
   crew: []
   orchestra: []
   replacements: []
@@ -297,7 +314,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -338,12 +354,13 @@ Realizing that this notion alone was not quite sufficient to carry a play, Egri 
 | --- | --- |
 | Opened | 1927-04-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-04-30 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Provincetown Playhouse, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -372,6 +389,7 @@ No pre-Broadway engagement recorded.
 | Gossip | Barbara Benedict |
 | Ilona | Mary Fowler |
 | Imre Szabo | Joseph Macaulay |
+| Imre Szabo | Joseph Macauley |
 | Mrs. Kotlack | Rebekah Kennett |
 | Otto | David Belbridge |
 | Pedestrian | Edward Franz |
@@ -391,6 +409,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -399,6 +421,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | James Light |
 | director (staging) | James Light |
 
 ## Design
@@ -409,6 +432,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Horace Liveright |
+| Producer | The Provincetown Players |
 | producer | The Provincetown Players |
 | producer (in association with) | Horace Liveright |
 
@@ -424,6 +449,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | Gustav Davidson |
+| Writer | Lajos N Egri |
 | playwright | Lajos N Egri |
 
 ## Box Office
@@ -444,7 +471,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

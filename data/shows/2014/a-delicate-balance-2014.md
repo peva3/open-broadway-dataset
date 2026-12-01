@@ -13,8 +13,8 @@ dates:
   opening: "2014-11-20"
   closing: "2015-02-22"
 counts:
-  previews: null
-  performances: 0
+  previews: 36
+  performances: 108
   intermissions: 2
 runtime_minutes: null
 venues:
@@ -72,7 +72,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Tobias; Harry"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      covers: null
+      start: null
+      end: null
+    - character: "Julia"
+      performer: "Stephanie Janssen"
+      person_id: "101144"
+      covers: null
+      start: null
+      end: null
+    - character: "Agnes; Edna"
+      performer: "Laurie Kennedy"
+      person_id: "65193"
+      covers: null
+      start: null
+      end: null
+    - character: "Claire; Edna"
+      performer: "Deirdre Madigan"
+      person_id: "22802"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -80,6 +104,14 @@ people:
       role: "director"
       name: "Pam MacKinnon"
       person_id: "86599"
+    - department: "direction"
+      role: "Director"
+      name: "Pam MacKinnon"
+      person_id: "86599"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Hondo Weiss-Richmond"
+      person_id: "pbp-hondoweissrichmond"
     - department: "design"
       role: "costume design"
       name: "Ann Roth"
@@ -92,6 +124,62 @@ people:
       role: "scenic design"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair, Wigs & Makeup Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Hair, Wigs & Make-Up Designer"
+      name: "Campbell Young"
+      person_id: "14109"
+    - department: "design"
+      role: "Hair, Wigs & Make-Up Designer"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Makeup Designer"
+      name: "Sheri Kornhaber"
+      person_id: "pbp-sherikornhaber"
+    - department: "design"
+      role: "Ms. Close's Hair & Wig Design"
+      name: "Martial Corneville"
+      person_id: "75200"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jisun Kim"
+      person_id: "55734"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sarah Cubbage"
+      person_id: "98709"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Robert Denton"
+      person_id: "pbp-robertdenton"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Neumann"
+      person_id: "2527"
   producers:
     - role: "producer"
       name: "Jhett Tolentino"
@@ -99,7 +187,79 @@ people:
     - role: "executive producer"
       name: "Sue Wagner"
       person_id: "101953"
-  crew: []
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "William Berlind"
+      person_id: "pbp-williamberlind"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Heni Koenigsberg"
+      person_id: "pbp-henikoenigsberg"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Joan Raffe &amp; Jhett Tolentino"
+      person_id: "pbp-joanraffeampjhetttolentino"
+    - role: "Producer"
+      name: "Catherine &amp; Fred Adler"
+      person_id: "pbp-catherineampfredadler"
+    - role: "Producer"
+      name: "David Merrick Arts Foundation"
+      person_id: "pbp-davidmerrickartsfoundation"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -109,7 +269,11 @@ people:
       performer: "Robert E Wankel"
       person_id: "94036"
       chair: null
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert Emmet Lunney"
+      person_id: "94057"
+      character: "Tobias"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-10-26"
@@ -228,11 +392,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -270,8 +431,9 @@ The uneasy existence of upper-middle-class suburbanites Agnes and Tobias and the
 | --- | --- |
 | Opened | 2014-11-20 |
 | Previewed from | 2014-10-20 |
+| Previews | 36 |
 | Closed | 2015-02-22 |
-| Performances | unknown |
+| Performances | 108 |
 | Intermissions | 2 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
@@ -296,7 +458,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes; Edna | Laurie Kennedy | Understudy/Swing |
+| Claire; Edna | Deirdre Madigan | Understudy/Swing |
+| Julia | Stephanie Janssen | Understudy/Swing |
+| Tobias; Harry | Jack Davidson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Tobias | Robert Emmet Lunney | Replacement Performer |
 
 ## Music
 
@@ -306,12 +479,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Hondo Weiss-Richmond |
+| Director | Pam MacKinnon |
 | director | Pam MacKinnon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Matthew Pachtman, Sarah Cubbage |
+| Associate Lighting Designer | Robert Denton |
+| Associate Scenic Designer | Jisun Kim |
+| Associate Sound Designer | Alex Neumann |
+| Costume Design | Ann Roth |
+| Hair, Wigs & Make-Up Designer | Campbell Young, Luc Verschueren |
+| Hair, Wigs & Makeup Design | Campbell Young Associates |
+| Lighting Design | Brian MacDevitt |
+| Makeup Designer | Sheri Kornhaber |
+| Ms. Close's Hair & Wig Design | Martial Corneville |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Scott Lehrer |
 | costume design | Ann Roth |
 | lighting design | Brian MacDevitt |
 | scenic design | Santo Loquasto |
@@ -320,12 +507,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Mike McLinden |
+| Casting | Heidi Griffiths |
+| Casting Associate | Kate Murray |
+| Company Manager | Penelope Daulton |
+| Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Press Representative | Amanda Kaus, Philip Rinaldi |
+| Producer | Catherine &amp; Fred Adler, Daryl Roth, David Merrick Arts Foundation, Eli Bush, Elizabeth I McCann, Heni Koenigsberg, Joan Raffe &amp; Jhett Tolentino, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, The Araca Group, The Shubert Organization, TulchinBartner Productions, William Berlind |
 | executive producer | Sue Wagner |
 | producer | Jhett Tolentino |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Roy Harris |
+| Stage Manager | Denise Yaney |
 
 ## Orchestra
 
@@ -338,6 +537,11 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Deborah Hecht |
+| Fight Consultant | Thomas Schall |
+| Playwright | Edward Albee |
+| Production Management | Aurora Productions |
+| Production Photographer | Brigitte Lacombe |
 | playwright | Edward Albee |
 
 ## Box Office
@@ -371,14 +575,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

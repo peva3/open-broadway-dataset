@@ -13,13 +13,13 @@ dates:
   opening: "2019-10-01"
   closing: "2019-11-29"
 counts:
-  previews: null
-  performances: 0
+  previews: 26
+  performances: 72
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "2019-10-01"
       end: "2019-11-29"
@@ -163,7 +163,147 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "President Lyndon Baines Johnson"
+      performer: "Brian Cox"
+      person_id: "12824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Martin Luther King Jr."
+      performer: "Grantham Coleman"
+      person_id: "41838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. James Z. Appel; Richard J. Daley; General Earle Wheeler"
+      performer: "Marc Kudisch"
+      person_id: "72019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert F. Kennedy"
+      performer: "Bryce Pinkham"
+      person_id: "13335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sen. Everett Dirksen; \"Deke\" Deloach; Colonel Al Lingo; Clark Clifford"
+      performer: "Frank Wood"
+      person_id: "36102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stokely Carmichael; John Lewis"
+      performer: "Marchánt Davis"
+      person_id: "72139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adam Walkinsky; Gen. William Westmoreland; Seymore Trammel; Stanley Levison; Gardner Ackley"
+      performer: "Brian Dykstra"
+      person_id: "12846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gov. George Wallace; Sheriff Jim Clark; Norman Morrison; Richard Nixon"
+      performer: "David Garrison"
+      person_id: "21761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Ralph Abernathy; Rep. Adam Clayton Powell"
+      performer: "Ty Jones"
+      person_id: "106333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Bevel; Jimmie Lee Jackson"
+      performer: "Christopher Livingston"
+      person_id: "18108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pat Nixon; Sheriff's Auxiliary"
+      performer: "Angela Pierce"
+      person_id: "4981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert McNamara; Rep. Wilbur Mills"
+      performer: "Matthew Rauch"
+      person_id: "76759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coretta Scott King; Sally Childress"
+      performer: "Nikkole Salter"
+      person_id: "84855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Moses; Rev. Dobynes; Hosea Williams; Marquette Frye"
+      performer: "Tramell Tillman"
+      person_id: "106095"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "President Lyndon Baines Johnson"
+      performer: "Brian Dykstra"
+      person_id: "12846"
+      covers: null
+      start: null
+      end: null
+    - character: "Rev. Martin Luther King Jr."
+      performer: "Tramell Tillman"
+      person_id: "106095"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert F. Kennedy; Hubert Humphrey; Robert McNamara; Rep. Wilbur Mills"
+      performer: "Ted Deasy"
+      person_id: "103195"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Bird Johnson; Pat Nixon; Sheriff's Auxiliary"
+      performer: "Nancy Rodriguez"
+      person_id: "83583"
+      covers: null
+      start: null
+      end: null
+    - character: "Coretta Scott King; Sally Childress"
+      performer: "Robyn Kerr"
+      person_id: "95217"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. James Z. Appel; Richard J. Daley; General Earle Wheeler; J. Edgar Hoover; Sen. Everett Dirksen; \"Deke\" Deloach; Colonel Al Lingo; Clark Clifford; Richard Nixon; Gov. George Wallace; Sheriff Jim Clark; Norman Morrison; Adam Walinsky; Gen. William Westmoreland; Seymore Trammel; Stanley Levison; Gardner Ackley"
+      performer: "Christopher McHale"
+      person_id: "18118"
+      covers: null
+      start: null
+      end: null
+    - character: "Stokely Carmichael; John Lewis; James Bevel; Jimmie Lee Jackson; Rev. Ralph Abernathy; Rev. Adam Clayton Powell; Bob Moses; Rev. Dobynes; Hosea Williams; Marquette Frye"
+      performer: "JaBen Early"
+      person_id: "pbp-jabenearly"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -175,6 +315,26 @@ people:
       role: "director"
       name: "Bill Rauch"
       person_id: "11246"
+    - department: "direction"
+      role: "Director"
+      name: "Bill Rauch"
+      person_id: "11246"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Garrett Allen"
+      person_id: "pbp-garrettallen"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Unkledave's Fight House"
+      person_id: "106441"
+    - department: "direction"
+      role: "Fight Director"
+      name: "David Anzuelo"
+      person_id: "pbp-davidanzuelo"
+    - department: "direction"
+      role: "Assistant Fight Director"
+      name: "Gerardo Rodriguez"
+      person_id: "pbp-gerardorodriguez"
     - department: "design"
       role: "set designer"
       name: "David Korins"
@@ -191,8 +351,113 @@ people:
       role: "projection designer"
       name: "Victoria Sagady"
       person_id: "107312"
-  producers: []
-  crew: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Linda Cho"
+      person_id: "67727"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Projection Design"
+      name: "Victoria Sagady"
+      person_id: "107312"
+    - department: "design"
+      role: "Sound Design"
+      name: "Paul James Prendergast"
+      person_id: "87721"
+    - department: "design"
+      role: "Sound Design"
+      name: "Marc Salzberg"
+      person_id: "72053"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Justin West"
+      person_id: "pbp-justinwest"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Javier Amerijerias"
+      person_id: "pbp-javieramerijerias"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sydney Gallas"
+      person_id: "pbp-sydneygallas"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Porter"
+      person_id: "pbp-aaronporter"
+    - department: "design"
+      role: "Associate Projections Designer"
+      name: "Ruey Horng Sun"
+      person_id: "pbp-rueyhorngsun"
+  producers:
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Louise L. Gund"
+      person_id: "pbp-louiselgund"
+    - role: "Producer"
+      name: "Rebecca Gold"
+      person_id: "91869"
+    - role: "Producer"
+      name: "Jayne Baron Sherman"
+      person_id: "pbp-jaynebaronsherman"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Cynthia Stroum"
+      person_id: "pbp-cynthiastroum"
+    - role: "Producer"
+      name: "Jennifer Manocherian/Judith Manocherian"
+      person_id: "pbp-jennifermanocherianjudithmanocherian"
+    - role: "Producer"
+      name: "Palitz Wiesenfeld Productions"
+      person_id: "pbp-palitzwiesenfeldproductions"
+    - role: "Producer"
+      name: "Mark Pigott KBE. KStJ"
+      person_id: "pbp-markpigottkbekstj"
+    - role: "Producer"
+      name: "Ted Snowdon"
+      person_id: "103282"
+    - role: "Producer"
+      name: "Marianne Mills"
+      person_id: "pbp-mariannemills"
+    - role: "Producer"
+      name: "Franklin Theatrical"
+      person_id: "pbp-franklintheatrical"
+    - role: "Producer"
+      name: "DeRoy-Schmookler Productions"
+      person_id: "pbp-deroyschmooklerproductions"
+    - role: "Producer"
+      name: "ShadowCatcher Entertainment"
+      person_id: "pbp-shadowcatcherentertainment"
+    - role: "Producer"
+      name: "Jacob Soroken Porter"
+      person_id: "50904"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "Associate Producer"
+      name: "Haley McIntosh"
+      person_id: "pbp-haleymcintosh"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Jennifer Rae Moore"
+      person_id: "54587"
+    - role: "Assistant Stage Manager"
+      name: "Lisa Ann Chernoff"
+      person_id: "pbp-lisaannchernoff"
   orchestra: []
   replacements: []
 box_office:
@@ -288,12 +553,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -318,7 +580,7 @@ sources:
 
 # The Great Society
 
-*Revival play · opened 01 October 2019 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 01 October 2019 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -334,11 +596,12 @@ The Great Society (play) by Robert Schenkkan, a follow-up to All the Way (play),
 | --- | --- |
 | Opened | 2019-10-01 |
 | Previewed from | 2019-09-06 |
+| Previews | 26 |
 | Closed | 2019-11-29 |
-| Performances | unknown |
+| Performances | 72 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -350,30 +613,56 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adam Walinsky | Brian Dykstra |
+| Adam Walkinsky; Gen. William Westmoreland; Seymore Trammel; Stanley Levison; Gardner Ackley | Brian Dykstra |
 | Bob Moses | Tramell Tillman |
+| Bob Moses; Rev. Dobynes; Hosea Williams; Marquette Frye | Tramell Tillman |
 | Coretta Scott King | Nikkole Salter |
+| Coretta Scott King; Sally Childress | Nikkole Salter |
+| Dr. James Z. Appel; Richard J. Daley; General Earle Wheeler | Marc Kudisch |
 | Ensemble | Ted Deasy |
 | Ensemble | Robyn Kerr |
+| Gov. George Wallace; Sheriff Jim Clark; Norman Morrison; Richard Nixon | David Garrison |
 | Hubert Humphrey | Richard Thomas |
 | J. Edgar Hoover | Gordon Clapp |
 | James Bevel | Christopher Livingston |
+| James Bevel; Jimmie Lee Jackson | Christopher Livingston |
 | Ladybird Johnson | Barbara Garrick |
 | LBJ | Brian Cox |
 | Martin Luther King Jr. | Grantham Coleman |
 | Pat Nixon | Angela Pierce |
+| Pat Nixon; Sheriff's Auxiliary | Angela Pierce |
+| President Lyndon Baines Johnson | Brian Cox |
+| Rev. Martin Luther King Jr. | Grantham Coleman |
+| Rev. Ralph Abernathy; Rep. Adam Clayton Powell | Ty Jones |
 | Reverend Ralph Abernathy | Ty Jones |
 | Richard J. Daley | Marc Kudisch |
 | Richard Nixon | David Garrison |
+| Robert F. Kennedy | Bryce Pinkham |
 | Robert McNamara | Matthew Rauch |
+| Robert McNamara; Rep. Wilbur Mills | Matthew Rauch |
+| Sen. Everett Dirksen; "Deke" Deloach; Colonel Al Lingo; Clark Clifford | Frank Wood |
 | Senator Everett Dirksen | Frank Wood |
 | Senator Robert F. Kennedy | Bryce Pinkham |
 | Stokely Carmichael | Marchánt Davis |
+| Stokely Carmichael; John Lewis | Marchánt Davis |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Coretta Scott King; Sally Childress | Robyn Kerr | Understudy/Swing |
+| Dr. James Z. Appel; Richard J. Daley; General Earle Wheeler; J. Edgar Hoover; Sen. Everett Dirksen; "Deke" Deloach; Colonel Al Lingo; Clark Clifford; Richard Nixon; Gov. George Wallace; Sheriff Jim Clark; Norman Morrison; Adam Walinsky; Gen. William Westmoreland; Seymore Trammel; Stanley Levison; Gardner Ackley | Christopher McHale | Understudy/Swing |
+| Lady Bird Johnson; Pat Nixon; Sheriff's Auxiliary | Nancy Rodriguez | Understudy/Swing |
+| President Lyndon Baines Johnson | Brian Dykstra | Understudy/Swing |
+| Rev. Martin Luther King Jr. | Tramell Tillman | Understudy/Swing |
+| Robert F. Kennedy; Hubert Humphrey; Robert McNamara; Rep. Wilbur Mills | Ted Deasy | Understudy/Swing |
+| Stokely Carmichael; John Lewis; James Bevel; Jimmie Lee Jackson; Rev. Ralph Abernathy; Rev. Adam Clayton Powell; Bob Moses; Rev. Dobynes; Hosea Williams; Marquette Frye | JaBen Early | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -385,12 +674,27 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Garrett Allen |
+| Assistant Fight Director | Gerardo Rodriguez |
+| Director | Bill Rauch |
+| Fight Director | David Anzuelo, Unkledave's Fight House |
 | director | Bill Rauch |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Javier Amerijerias |
+| Associate Costume Designer | Sydney Gallas |
+| Associate Lighting Designer | Aaron Porter |
+| Associate Projections Designer | Ruey Horng Sun |
+| Associate Scenic Designer | Justin West |
+| Costume Design | Linda Cho |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | David Weiner |
+| Projection Design | Victoria Sagady |
+| Scenic Design | David Korins |
+| Sound Design | Marc Salzberg, Paul James Prendergast |
 | costume designer | Linda Cho |
 | lighting designer | David Weiner |
 | projection designer | Victoria Sagady |
@@ -398,11 +702,25 @@ No understudies, standbys or swings recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Annie Schroeder |
+| Associate Producer | Haley McIntosh |
+| Casting | Daniel Swee |
+| Casting Associate | Camille Hickman |
+| Company Manager | Michael Altbaum |
+| Digital Marketing | AKA |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Jeffrey Fauver, Lauren Duffy, Lauren Murphy, Matt Polk |
+| Producer | Cynthia Stroum, DeRoy-Schmookler Productions, Franklin Theatrical, Jacob Soroken Porter, Jayne Baron Sherman, Jeffrey Richards, Jennifer Manocherian/Judith Manocherian, Lincoln Center Theater, Louise L. Gund, Marianne Mills, Mark Pigott KBE. KStJ, Palitz Wiesenfeld Productions, Rebecca Gold, ShadowCatcher Entertainment, Stephanie P McClelland, Ted Snowdon |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Lisa Ann Chernoff |
+| Production Stage Manager | Jennifer Rae Moore |
 
 ## Orchestra
 
@@ -412,6 +730,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Community Outreach | Irene Gandy |
+| Dialect Coach | Dawn-Elin Fraser |
+| Fight Captain | Ty Jones |
+| General Management | RCI Theatricals |
+| Music | Paul James Prendergast |
+| Playwright | Robert Schenkkan |
+| Production Photographer | Matthew Murphy |
+| Technical Supervision | Hudson Theatrical Associates |
 | playwright | Robert Schenkkan |
 
 ## Box Office
@@ -445,15 +771,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

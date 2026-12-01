@@ -13,7 +13,7 @@ dates:
   opening: "1950-05-31"
   closing: "1950-06-17"
 counts:
-  previews: null
+  previews: 2
   performances: 21
   intermissions: 0
 runtime_minutes: null
@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Fisher"
+      performer: "Jane Seymour"
+      person_id: "pbp-janeseymour"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,16 +101,37 @@ people:
       role: "director"
       name: "Martin Manulis"
       person_id: "75312"
+    - department: "direction"
+      role: "Director"
+      name: "Martin Manulis"
+      person_id: "75312"
     - department: "design"
       role: "costume designer"
+      name: "Beulah Frankel"
+      person_id: "10895"
+    - department: "design"
+      role: "Costume Design"
+      name: "Beulah Frankel"
+      person_id: "10895"
+    - department: "design"
+      role: "Lighting Design"
       name: "Beulah Frankel"
       person_id: "10895"
   producers:
     - role: "producer"
       name: "Derrick Lynn Thomas"
       person_id: "23158"
+    - role: "Producer"
+      name: "David Heilweil"
+      person_id: "pbp-davidheilweil"
+    - role: "Producer"
+      name: "Derrick Lynn Thomas"
+      person_id: "23158"
   crew:
     - role: "stage manager"
+      name: "Clem Egolf"
+      person_id: "18954"
+    - role: "Stage Manager"
       name: "Clem Egolf"
       person_id: "18954"
   orchestra: []
@@ -177,6 +205,7 @@ The Show-Off is a 1924 stage play by George Kelly about a working-class North Ph
 | --- | --- |
 | Opened | 1950-05-31 |
 | Previewed from | — |
+| Previews | 2 |
 | Closed | 1950-06-17 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -200,12 +229,17 @@ No pre-Broadway engagement recorded.
 | Mr. Fisher | Walter Cartwright |
 | Mr. Gill | Howard Wendell |
 | Mr. Rogers | Dudley Sadler |
+| Mrs. Fisher | Jane Seymour |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -215,24 +249,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Martin Manulis |
 | director | Martin Manulis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Beulah Frankel |
+| Lighting Design | Beulah Frankel |
 | costume designer | Beulah Frankel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | David Heilweil, Derrick Lynn Thomas |
 | producer | Derrick Lynn Thomas |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Clem Egolf |
 | stage manager | Clem Egolf |
 
 ## Orchestra
@@ -243,6 +282,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Kelly |
 | playwright | George Kelly |
 
 ## Box Office

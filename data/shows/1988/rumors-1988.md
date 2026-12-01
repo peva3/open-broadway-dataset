@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-11-08"
   opening: "1988-11-17"
   closing: "1990-02-24"
 counts:
-  previews: null
+  previews: 8
   performances: 535
   intermissions: 0
 runtime_minutes: null
@@ -121,12 +121,124 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Lisa Emery"
+      person_id: "67980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kandis Chappell"
+      person_id: "61733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kathleen Marsh"
+      person_id: "pbp-kathleenmarsh"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dan Desmond"
+      person_id: "20633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dick Latessa"
+      person_id: "23494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Glenn Cooper"
+      performer: "Ken Howard"
+      person_id: "63167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Timothy Landfield"
+      person_id: "105077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lawrence Linville"
+      person_id: "65343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Greg Mulvaney"
+      person_id: "pbp-gregmulvaney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Levine"
+      person_id: "92918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alice Playten"
+      person_id: "3428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Veronica Hamel"
+      person_id: "pbp-veronicahamel"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ken Gorman; Lenny Ganz; Welch"
+      performer: "Gibby Brand"
+      person_id: "40419"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassie Cooper; Chris Gorman; Pudney"
+      performer: "Kandis Chappell"
+      person_id: "61733"
+      covers: null
+      start: null
+      end: null
+    - character: "Claire Ganz; Cookie Cusack"
+      performer: "Cynthia Darlow"
+      person_id: "20195"
+      covers: null
+      start: null
+      end: null
+    - character: "Ernie Cusack; Glenn Cooper"
+      performer: "Timothy Landfield"
+      person_id: "105077"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "direction"
+      role: "Director"
       name: "Gene Saks"
       person_id: "38031"
     - department: "design"
@@ -145,6 +257,22 @@ people:
       role: "scenic designer"
       name: "Tony Straiges"
       person_id: "105972"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -152,12 +280,31 @@ people:
     - role: "producer"
       name: "Emanuel Azenberg"
       person_id: "30525"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Original Producer"
+      name: "The Old Globe Theatre"
+      person_id: "pbp-theoldglobetheatre"
   crew:
     - role: "production stage manager"
       name: "Peter Lawrence"
       person_id: "89290"
+    - role: "Production Stage Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Stage Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Stage Manager"
+      name: "John Brigleb"
+      person_id: "56967"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Chuck Cooper"
+      person_id: "18209"
+      character: "Welch"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1988-11-13"
@@ -541,11 +688,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -583,7 +727,8 @@ Rumors is a farcical play by Neil Simon that premiered in 1988.
 | Field | Value |
 | --- | --- |
 | Opened | 1988-11-17 |
-| Previewed from | — |
+| Previewed from | 1988-11-08 |
+| Previews | 8 |
 | Closed | 1990-02-24 |
 | Performances | 535 |
 | Intermissions | 0 |
@@ -606,10 +751,22 @@ No pre-Broadway engagement recorded.
 | Cookie Cusack | Joyce Van+Patten |
 | Ernie Cusack | Timothy Landfield |
 | Ernie Cusack | Andre Gregory |
+| Glenn Cooper | Ken Howard |
 | Glenn Cooper | "i" Ken Howard |
 | Ken Gorman | Mark Nelson |
 | Lenny Ganz | Ron Leibman |
 | Pudney | Cynthia Darlow |
+| Unnamed role | Timothy Landfield |
+| Unnamed role | Dan Desmond |
+| Unnamed role | Dick Latessa |
+| Unnamed role | Alice Playten |
+| Unnamed role | Kandis Chappell |
+| Unnamed role | Lawrence Linville |
+| Unnamed role | Lisa Emery |
+| Unnamed role | Richard Levine |
+| Unnamed role | Greg Mulvaney |
+| Unnamed role | Kathleen Marsh |
+| Unnamed role | Veronica Hamel |
 | Welch | Charles Brown |
 | Welch | Gibby Brand |
 
@@ -617,7 +774,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cassie Cooper; Chris Gorman; Pudney | Kandis Chappell | Understudy/Swing |
+| Claire Ganz; Cookie Cusack | Cynthia Darlow | Understudy/Swing |
+| Ernie Cusack; Glenn Cooper | Timothy Landfield | Understudy/Swing |
+| Ken Gorman; Lenny Ganz; Welch | Gibby Brand | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Welch | Chuck Cooper | Replacement Performer |
 
 ## Music
 
@@ -627,12 +795,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gene Saks |
 | director | Gene Saks |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph G Aulisi |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Tony Straiges |
+| Sound Design | Thomas Morse |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Tharon Musser |
 | scenic designer | Tony Straiges |
@@ -642,6 +815,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Jay Binder |
+| Company Manager | Leslie Butler |
+| General Press Representative | Bill Evans &amp; Associates |
+| Original Producer | The Old Globe Theatre |
+| Producer | Emanuel Azenberg |
 | advertising | Inc. Serino Coyne |
 | casting | Jay Binder |
 | company manager | Leslie Butler |
@@ -653,6 +832,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter Lawrence |
+| Stage Manager | John Brigleb, Peter Lawrence |
 | production stage manager | Peter Lawrence |
 
 ## Orchestra
@@ -663,6 +844,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Consultant | Jose Véga |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Neil Simon |
 | consultant | Jose Véga |
 | playwright | Neil Simon |
 | technical supervisor | Inc. Theatrical Services |
@@ -709,13 +893,9 @@ As the guests finish dinner, the Cusacks and the Coopers have finally been infor
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

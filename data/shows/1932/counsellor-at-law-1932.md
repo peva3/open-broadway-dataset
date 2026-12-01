@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-09-12"
-  closing: null
+  closing: "1933-05-27"
 counts:
   previews: null
   performances: 120
@@ -22,7 +22,7 @@ venues:
     - name: "Plymouth Theatre"
       city: "New York"
       start: "1932-09-12"
-      end: null
+      end: "1933-05-27"
       note: null
   pre_broadway:
     flagged: false
@@ -233,6 +233,111 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lillian Larue"
+      performer: "Dorothy Dodge"
+      person_id: "25025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sue Moore"
+      person_id: "101938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zedorah Chapman"
+      performer: "Gladys Feldman"
+      person_id: "40770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Doris Underwood"
+      person_id: "24763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Simon; A Postman"
+      performer: "Ned Glass"
+      person_id: "84041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herbert Howard Weinberg"
+      performer: "Marvin Kline"
+      person_id: "75470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harry Mervis"
+      person_id: "44240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Regina Gordon"
+      performer: "Anna Kostant"
+      person_id: "5592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ann Teeman"
+      person_id: "5442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie Green"
+      performer: "Constance McKay"
+      person_id: "19585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dorothy Day"
+      person_id: "24997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cora Simon"
+      performer: "Louise Prussing"
+      person_id: "69584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Servoss"
+      person_id: "76246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Susskind"
+      performer: "Lester Salkow"
+      person_id: "76472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Garfield"
+      person_id: "57526"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -241,14 +346,35 @@ people:
       role: "director (staging)"
       name: "Elmer Rice"
       person_id: "30168"
+    - department: "direction"
+      role: "Staging"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
-  producers: []
-  crew: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "Producer"
+      name: "Elmer Rice"
+      person_id: "30168"
+  crew:
+    - role: "Stage Manager"
+      name: "Elmer Brown"
+      person_id: "30147"
+    - role: "Assistant Stage Manager"
+      name: "Victor Wolfson"
+      person_id: "107265"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "James Mullin"
+      person_id: "51950"
+      character: "A Postman"
 box_office:
   source: null
   first_week: null
@@ -281,11 +407,9 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -319,12 +443,13 @@ Counsellor at Law is a 1933 American pre-Code drama film directed by William Wyl
 | --- | --- |
 | Opened | 1932-09-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-05-27 |
 | Performances | 120 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Plymouth Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -341,34 +466,55 @@ No pre-Broadway engagement recorded.
 | A Woman | Jane Hamilton |
 | An Errand Boy | Buddy Proctor |
 | Arthur Sandler | Conway Washburne |
+| Bessie Green | Constance McKay |
 | Bessie Green | Dorothy Day |
 | Charles McFadden | J Hammond Dailey |
+| Cora Simon | Louise Prussing |
 | Cora Simon | Mary Servoss |
 | David Simon | Ned Glass |
+| David Simon; A Postman | Ned Glass |
 | Dorothy Dwight | June Cox |
 | Francis Clark Baird | Elmer Brown |
 | George Simon | Paul Muni |
 | Goldie Rindskopf | Angela Jacobs |
 | Harry Becker | Martin Wolfson |
 | Henry Susskind | Jules Garfield |
+| Henry Susskind | Lester Salkow |
 | Herbert Howard Weinberg | Harry Mervis |
+| Herbert Howard Weinberg | Marvin Kline |
 | Johann Breitstein | John M Qualen |
 | John P. Tedesco | Sam Bonnell |
 | Lena Simon | Jennie Moscowitz |
 | Lillian Larue | Sue Moore |
+| Lillian Larue | Dorothy Dodge |
 | Peter J. Malone | T H Manning |
 | Regina Gordon | Ann Teeman |
+| Regina Gordon | Anna Kostant |
 | Richard Dwight, Jr. | David Vivian |
 | Rigby Crayfield | John Crump |
 | Roy Darwin | Jack Leslie |
 | Sarah Becker | Malka Kornstein |
+| Unnamed role | Sue Moore |
+| Unnamed role | Doris Underwood |
+| Unnamed role | Dorothy Day |
+| Unnamed role | Harry Mervis |
+| Unnamed role | Ann Teeman |
+| Unnamed role | John Garfield |
+| Unnamed role | Mary Servoss |
 | Zedorah Chapman | Doris Underwood |
+| Zedorah Chapman | Gladys Feldman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Postman | James Mullin | Replacement Performer |
 
 ## Music
 
@@ -378,21 +524,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Elmer Rice |
 | director (staging) | Elmer Rice |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Business Manager | Francis X Hope |
+| General Press Representative | Phyllis Perlman |
+| Producer | Elmer Rice |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Victor Wolfson |
+| Stage Manager | Elmer Brown |
 
 ## Orchestra
 
@@ -402,6 +557,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elmer Rice |
 | playwright | Elmer Rice |
 
 ## Box Office
@@ -422,11 +578,9 @@ The story focuses on several days in a critical juncture in the life of George S
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

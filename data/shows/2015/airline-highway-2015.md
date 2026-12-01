@@ -13,8 +13,8 @@ dates:
   opening: "2015-04-23"
   closing: "2015-06-07"
 counts:
-  previews: null
-  performances: 0
+  previews: 25
+  performances: 53
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -135,7 +135,63 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Wayne"
+      performer: "Scott Jaeck"
+      person_id: "99000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Leslie C Hendrix"
+      person_id: "66663"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bait Boy"
+      performer: "Todd D'Amour"
+      person_id: "105220"
+      covers: null
+      start: null
+      end: null
+    - character: "Zoe"
+      performer: "Shannon Eagen"
+      person_id: "99490"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Ruby"
+      performer: "Venida Evans"
+      person_id: "106803"
+      covers: null
+      start: null
+      end: null
+    - character: "Francis; Wayne"
+      performer: "Joe Forbrich"
+      person_id: "56319"
+      covers: null
+      start: null
+      end: null
+    - character: "Tanya"
+      performer: "Leslie C Hendrix"
+      person_id: "66663"
+      covers: null
+      start: null
+      end: null
+    - character: "Sissy Na Na; Terry"
+      performer: "Sekou Laidlow"
+      person_id: "99213"
+      covers: null
+      start: null
+      end: null
+    - character: "Krista"
+      performer: "Toni Martin"
+      person_id: "105804"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -151,6 +207,46 @@ people:
       role: "fight director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Mike Wartella"
+      person_id: "pbp-mikewartella"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Chicago Fight Choreography"
+      name: "Matt Hawkins"
+      person_id: "pbp-matthawkins"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Play Development"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
     - department: "design"
       role: "costume design"
       name: "David Zinn"
@@ -167,6 +263,42 @@ people:
       role: "scenic design"
       name: "Scott Pask"
       person_id: "99036"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Makeup Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Justin Hall"
+      person_id: "61571"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Andrew Rovner"
+      person_id: "pbp-andrewrovner"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -174,11 +306,38 @@ people:
     - role: "producer"
       name: "Steppenwolf Theatre Company"
       person_id: "101445"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Producer"
+      name: "Steppenwolf Theatre Company"
+      person_id: "101445"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "MTC Artistic Line Producer"
+      name: "Barclay Stiff"
+      person_id: "8440"
   crew:
     - role: "production stage manager"
       name: "Diane DiVita"
       person_id: "23367"
     - role: "stage manager"
+      name: "Stephen Ravet"
+      person_id: "101380"
+    - role: "MTC Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "MTC Production Manager"
+      name: "Bethany Weinstein Stewert"
+      person_id: "pbp-bethanyweinsteinstewert"
+    - role: "Assistant Production Manager"
+      name: "Steven Dalton"
+      person_id: "pbp-stevendalton"
+    - role: "Production Stage Manager"
+      name: "Diane DiVita"
+      person_id: "23367"
+    - role: "Stage Manager"
       name: "Stephen Ravet"
       person_id: "101380"
   orchestra: []
@@ -321,10 +480,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -363,8 +520,9 @@ Airline Highway is an American play, written by Lisa D'Amour and set in New Orle
 | --- | --- |
 | Opened | 2015-04-23 |
 | Previewed from | 2015-04-01 |
+| Previews | 25 |
 | Closed | 2015-06-07 |
-| Performances | unknown |
+| Performances | 53 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -383,6 +541,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Toni Martin |
 | Ensemble | Venida Evans |
 | Ensemble | Joe Forbrich |
+| Ensemble | Leslie C Hendrix |
 | Ensemble | Leslie Hendrix |
 | Ensemble | Sekou Laidlow |
 | Ensemble | Shannon Eagen |
@@ -392,13 +551,26 @@ No pre-Broadway engagement recorded.
 | Sissy Na Na | K Todd Freeman |
 | Tanya | Julie White |
 | Terry | Tim Edward Rhoze |
+| Wayne | Scott Jaeck |
 | Zoe | Carolyn Braver |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bait Boy | Todd D'Amour | Understudy/Swing |
+| Francis; Wayne | Joe Forbrich | Understudy/Swing |
+| Krista | Toni Martin | Understudy/Swing |
+| Miss Ruby | Venida Evans | Understudy/Swing |
+| Sissy Na Na; Terry | Sekou Laidlow | Understudy/Swing |
+| Tanya | Leslie C Hendrix | Understudy/Swing |
+| Zoe | Shannon Eagen | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -408,6 +580,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Mike Wartella |
+| Chicago Fight Choreography | Matt Hawkins |
+| Director | Joe Mantello |
+| Fight Director | Thomas Schall |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Director of Artistic Operations | Amy Gilkes Loe |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Play Development | Elizabeth Rothman |
 | director | Joe Mantello |
 | fight director | Thomas Schall |
 | producer (artistic director, manhattan theatre club) | Lynne Meadow |
@@ -416,6 +598,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Designer | Andrew Rovner |
+| Associate Costume Designer | Justin Hall |
+| Associate Lighting Designer | Yael Lubetzky |
+| Associate Scenic Designer | Jerome Martin |
+| Costume Design | David Zinn |
+| Lighting Design | Japhy Weideman |
+| Makeup Designer | Angelina Avallone |
+| Scenic Design | Scott Pask |
+| Sound Design | Fitz Patton |
 | costume design | David Zinn |
 | lighting design | Japhy Weideman |
 | original music and sound design | Fitz Patton |
@@ -425,6 +616,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Lindsey Sag |
+| Company Manager | Erin Moeller |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| MTC Artistic Line Producer | Barclay Stiff |
+| MTC Executive Producer | Barry Grove |
+| New York Casting | Caparelliotis Casting |
+| Original Casting | Erica Daniels |
+| Press Representative | Aaron Meier, Chris Boneau, Emily Meagher, Michelle Farabaugh |
+| Producer | Manhattan+Theatre+Club, Steppenwolf Theatre Company |
 | casting | Caparelliotis Casting |
 | general manager (manhattan theatre club) | Florie Seery |
 | original casting | Erica Daniels |
@@ -435,6 +637,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Production Manager | Steven Dalton |
+| MTC Production Manager | Bethany Weinstein Stewert, Joshua Helman |
+| Production Stage Manager | Diane DiVita |
+| Stage Manager | Stephen Ravet |
 | production stage manager | Diane DiVita |
 | stage manager | Stephen Ravet |
 
@@ -446,6 +652,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Eva Breneman |
+| Original Music | Fitz Patton |
+| Playwright | Lisa D'Amour |
+| Production Photographer | Joan Marcus |
+| Properties Supervisor | Scott Laule |
+| Vocal Coach | Eva Breneman |
 | playwright | Lisa D'Amour |
 
 ## Box Office
@@ -488,12 +700,9 @@ Airline Highway takes place in the parking lot of The Hummingbird Motel, off the
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

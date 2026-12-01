@@ -150,8 +150,16 @@ people:
       role: "director"
       name: "Cedric Hardwicke"
       person_id: "100346"
+    - department: "direction"
+      role: "Director"
+      name: "Cedric Hardwicke"
+      person_id: "100346"
     - department: "design"
       role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
   producers: []
@@ -231,6 +239,7 @@ Following the production of Sheppey, Maugham publicly declared that he would wri
 | --- | --- |
 | Opened | 1944-04-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-05-06 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -269,6 +278,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -277,12 +290,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cedric Hardwicke |
 | director | Cedric Hardwicke |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
@@ -301,6 +316,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Presenter | Jacques Chambrun |
+| Writer | W Somerset Maugham |
 | playwright | W Somerset Maugham |
 | presenter | Jacques Chambrun |
 

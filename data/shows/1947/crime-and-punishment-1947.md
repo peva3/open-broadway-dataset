@@ -331,12 +331,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rodion Romanitch Raskolnikoff"
+      performer: "John Gielgud"
+      person_id: "100351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Priest"
+      performer: "Sandy Campbell"
+      person_id: "98533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Stuart"
+      person_id: "pbp-marystuart"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Theodore Komisarjevsky"
+      person_id: "104156"
+    - department: "direction"
+      role: "Director"
       name: "Theodore Komisarjevsky"
       person_id: "104156"
     - department: "design"
@@ -351,6 +376,18 @@ people:
       role: "scenic designer"
       name: "Paul Sherriff"
       person_id: "87981"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Sherriff"
+      person_id: "87981"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Forrest Thayer"
+      person_id: "34450"
   producers:
     - role: "associate producer"
       name: "Bea Lawrence"
@@ -358,6 +395,15 @@ people:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Oliver Rea"
+      person_id: "85990"
+    - role: "Associate Producer"
+      name: "Bea Lawrence"
+      person_id: "8715"
   crew:
     - role: "assistant stage manager"
       name: "Paton Price"
@@ -365,6 +411,15 @@ people:
     - role: "stage manager"
       name: "Paul Morrison"
       person_id: "87854"
+    - role: "Stage Manager"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - role: "Assistant Stage Manager"
+      name: "Jeffrey Potter"
+      person_id: "54335"
+    - role: "Assistant Stage Manager"
+      name: "Paton Price"
+      person_id: "86899"
   orchestra: []
   replacements: []
 box_office:
@@ -438,6 +493,7 @@ The play was performed by the Arden Theatre Company in Philadelphia in 2006 and 
 | --- | --- |
 | Opened | 1947-12-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-01-24 |
 | Performances | 40 |
 | Intermissions | 0 |
@@ -471,6 +527,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | "i" Mary Stuart |
 | Ensemble | Niels Miller |
 | Ensemble | Robert Pastene |
+| Ensemble | Mary Stuart |
+| Ensemble; Priest | Sandy Campbell |
 | Ex-Soldier | Michael Arshansky |
 | Fomitch | Richard Hayes |
 | Government Clerk | David Elliott |
@@ -488,6 +546,7 @@ No pre-Broadway engagement recorded.
 | Priest | Sandy Campbell |
 | Pulcheria Alexandrovna | Alice John |
 | Rodion Romanitch Raskolnikoff | John Gielgud |
+| Rodion Romanitch Raskolnikoff | John Gielgud |
 | Simon Zaharitch Marmeldoff | Sanford Meisner |
 | Sonia | Dolly Haas |
 | Street Vendor | Howard Fischer |
@@ -503,6 +562,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -511,12 +574,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Theodore Komisarjevsky |
 | director | Theodore Komisarjevsky |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Forrest Thayer |
+| Costume Design | Lester Polakov |
+| Scenic Design | Paul Sherriff |
 | assistant costume designer | Forrest Thayer |
 | costume designer | Lester Polakov |
 | scenic designer | Paul Sherriff |
@@ -525,6 +592,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Associate Producer | Bea Lawrence |
+| Business Manager | Edward Choate |
+| General Press Representative | Barry Hyams |
+| Press Representative | Lorella Val Mery |
+| Producer | Oliver Rea, Robert Whitehead |
 | advertising | Lawrence Weiner |
 | associate producer | Bea Lawrence |
 | business manager | Edward Choate |
@@ -536,6 +609,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jeffrey Potter, Paton Price |
+| Stage Manager | Paul Morrison |
 | assistant stage manager | Paton Price |
 | stage manager | Paul Morrison |
 
@@ -547,6 +622,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Crime and Punishment" | Fyodor Mikhaylovitch Dostoyevsky |
+| Writer | Rodney Ackland |
 | playwright | Fyodor Mikhaylovitch Dostoyevsky |
 | production associate | Virginia Bolen |
 | theatre owner / operator | The Shubert Organization |

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-09-21"
-  closing: null
+  closing: "1937-01-09"
 counts:
   previews: null
   performances: 127
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1936-09-21"
-      end: null
+      end: "1937-01-09"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Waiter; Bruno"
+      performer: "Robert Bordoni"
+      person_id: "93787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chester Miller"
+      person_id: "17557"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,8 +129,16 @@ people:
       role: "director (staging)"
       name: "George Kelly"
       person_id: "38959"
+    - department: "direction"
+      role: "Staging"
+      name: "George Kelly"
+      person_id: "38959"
     - department: "design"
       role: "scenic designer"
+      name: "Norman Rock"
+      person_id: "85481"
+    - department: "design"
+      role: "Scenic Design"
       name: "Norman Rock"
       person_id: "85481"
   producers:
@@ -126,6 +148,15 @@ people:
     - role: "producer"
       name: "Lee Shubert"
       person_id: "65730"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Associated Producer"
+      name: "Homer Curran"
+      person_id: "47177"
+    - role: "Associated Producer"
+      name: "Joseph M Gaites"
+      person_id: "59791"
   crew:
     - role: "assistant stage manager"
       name: "Chester Miller"
@@ -133,6 +164,12 @@ people:
     - role: "stage manager"
       name: "Ned Crawford"
       person_id: "84038"
+    - role: "Stage Manager"
+      name: "Ned Crawford"
+      person_id: "84038"
+    - role: "Assistant Stage Manager"
+      name: "Chester Miller"
+      person_id: "17557"
   orchestra: []
   replacements: []
 box_office:
@@ -168,7 +205,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -197,12 +233,13 @@ sources:
 | --- | --- |
 | Opened | 1936-09-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-01-09 |
 | Performances | 127 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -223,12 +260,18 @@ No pre-Broadway engagement recorded.
 | Mr. Omansetter | William Brisbane |
 | Mr. Wall | Phillip Reed |
 | Stage Door Man | William H Turner |
+| Unnamed role | Chester Miller |
+| Waiter; Bruno | Robert Bordoni |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -238,18 +281,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Kelly |
 | director (staging) | George Kelly |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Norman Rock |
 | scenic designer | Norman Rock |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Homer Curran, Joseph M Gaites |
+| Producer | Lee Shubert |
 | producer | Lee Shubert |
 | producer (in association with) | Joseph M Gaites |
 
@@ -257,6 +304,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Chester Miller |
+| Stage Manager | Ned Crawford |
 | assistant stage manager | Chester Miller |
 | stage manager | Ned Crawford |
 
@@ -268,6 +317,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Kelly |
 | playwright | George Kelly |
 
 ## Box Office
@@ -288,7 +338,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

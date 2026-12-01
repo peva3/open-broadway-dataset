@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-03-10"
-  closing: null
+  closing: "1931-04-01"
 counts:
   previews: null
   performances: 39
@@ -22,7 +22,7 @@ venues:
     - name: "New Yorker Theatre"
       city: "New York"
       start: "1931-03-10"
-      end: null
+      end: "1931-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Uriah Fogg"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,7 +136,14 @@ people:
       role: "director (staging)"
       name: "Edward Sargent Brown"
       person_id: "28271"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Sargent Brown"
+      person_id: "28271"
+  producers:
+    - role: "Producer"
+      name: "Edward Sargent Brown"
+      person_id: "28271"
   crew: []
   orchestra: []
   replacements: []
@@ -166,7 +180,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -196,12 +209,13 @@ sources:
 | --- | --- |
 | Opened | 1931-03-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-04-01 |
 | Performances | 39 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | New Yorker Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -224,12 +238,17 @@ No pre-Broadway engagement recorded.
 | Pokey | Lon Carter |
 | Toby Rumple | George W Williams |
 | Uriah Fogg | Le Roi Operti |
+| Uriah Fogg | LeRoi Operti |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -239,6 +258,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Sargent Brown |
 | director (staging) | Edward Sargent Brown |
 
 ## Design
@@ -247,7 +267,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Edward Sargent Brown |
 
 ## Stage Crew
 
@@ -261,6 +283,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Roger Wheeler |
 | playwright | Roger Wheeler |
 
 ## Box Office
@@ -281,7 +304,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

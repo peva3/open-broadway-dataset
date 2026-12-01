@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-07-21"
-  closing: null
+  closing: "1931-10-03"
 counts:
   previews: null
   performances: 87
@@ -22,7 +22,7 @@ venues:
     - name: "George M. Cohan's Theatre"
       city: "New York"
       start: "1931-07-21"
-      end: null
+      end: "1931-10-03"
       note: null
   pre_broadway:
     flagged: false
@@ -450,6 +450,118 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miss Straight; Otto K. Attelbury's Daughter; \"The First Lady of the Land\"; A Girl about Town; The Wife"
+      performer: "Lee Brody"
+      person_id: "65575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Otto K. Attelbury; Proprietor; The Lover"
+      performer: "Jack Hazzard"
+      person_id: "50323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cornelius Swaggerbilt; Mr. Coe; Believe It or Not; The Man; The Patient"
+      performer: "Percy Helton"
+      person_id: "88862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slit-throat McGillicuddy; \"(Just) Begging for Love\"; \"Do As You Like\"(Do What You Like); \"I Want to Chisel in on Your Heart\""
+      performer: "George Murphy"
+      person_id: "39167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Campbell; Herman; A Customer; The Doctor"
+      performer: "Edgar Nelson"
+      person_id: "26936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Fenway; \"Das Lied ist aus\"(Don't Ask Me Why); \"Hot Moonlight\""
+      performer: "William Oneal"
+      person_id: "111270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Coe; Otto K. Attelbury's Daughter; The Nurse"
+      performer: "Margot Riley"
+      person_id: "72891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifi; You Were Perfectly Fine"
+      performer: "Virginia Smith"
+      person_id: "108030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Opening"
+      performer: "John Boyle"
+      person_id: "56947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"I Want to Chisel in on Your Heart\" (reprise); In the Dressing Room; Man about Town; Opening"
+      performer: "Heywood Broun"
+      person_id: "46935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"(I'm Just a) Doorstep Baby; \"Chirp Chirp\"; \"How's Your Uncle?\"; Believe It or Not"
+      performer: "Frances Dewey"
+      person_id: "34595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"(Let's Go) Out in the Open Air\"; \"My Heart's a Banjo\"; Believe It or Not"
+      performer: "Bobby Gillette"
+      person_id: "12281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Chirp Chirp\"; \"How's Your Uncle?\"; You Were Perfectly Fine"
+      performer: "Al Gold"
+      person_id: "pbp-algold"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"(Just) Begging for Love\"; \"Do As You Like\"(Do What You Like); \"I Want to Chisel in on Your Heart\""
+      performer: "Julie Johnson"
+      person_id: "61199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "In the Dressing Room; The Visitor"
+      performer: "Edward J McNamara"
+      person_id: "28006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Richard Neely"
+      person_id: "93003"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -466,6 +578,18 @@ people:
       role: "orchestrator"
       name: "Ross"
       person_id: "63884"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harry Archer"
+      person_id: "43723"
+    - department: "music"
+      role: "Orchestration"
+      name: "Frank E Barry"
+      person_id: "35409"
+    - department: "music"
+      role: "Orchestration"
+      name: "King Ross"
+      person_id: "pbp-kingross"
     - department: "direction"
       role: "director (dialogue director)"
       name: "Theodore Hammerstein"
@@ -478,11 +602,33 @@ people:
       role: "scenic designer"
       name: "Henry Dreyfuss"
       person_id: "46095"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Henry Dreyfuss"
+      person_id: "46095"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Henry Dreyfuss"
+      person_id: "46095"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
       name: "Heywood Broun"
       person_id: "46935"
     - role: "producer (in association with)"
+      name: "Milton Raison"
+      person_id: "80124"
+    - role: "Producer"
+      name: "Heywood Broun"
+      person_id: "46935"
+    - role: "Associated Producer"
       name: "Milton Raison"
       person_id: "80124"
   crew: []
@@ -521,7 +667,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -551,12 +696,13 @@ sources:
 | --- | --- |
 | Opened | 1931-07-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-10-03 |
 | Performances | 87 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | George M. Cohan's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -567,22 +713,36 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "(I'm Just a) Doorstep Baby | Frances Dewey |
+| "(I'm Just a) Doorstep Baby; "Chirp Chirp"; "How's Your Uncle?"; Believe It or Not | Frances Dewey |
 | "(Just) Begging for Love" | George Murphy |
+| "(Just) Begging for Love"; "Do As You Like"(Do What You Like); "I Want to Chisel in on Your Heart" | Julie Johnson |
 | "(Let's Go) Out in the Open Air" | Imogene Coca |
+| "(Let's Go) Out in the Open Air"; "My Heart's a Banjo"; Believe It or Not | Bobby Gillette |
+| "Chirp Chirp"; "How's Your Uncle?"; You Were Perfectly Fine | Al Gold |
 | "Hot Moonlight" | William O'Neal |
 | "I Want to Chisel in on Your Heart" | "ii" Julie Johnson |
 | "I Want to Chisel in on Your Heart" (reprise) | Lela Manors |
 | "I Want to Chisel in on Your Heart" (reprise) | Lila Manor |
+| "I Want to Chisel in on Your Heart" (reprise); In the Dressing Room; Man about Town; Opening | Heywood Broun |
 | "Muchacha" | Frances Nevins |
 | "Shoulders" | Taylor Gordon |
 | A Girl about Town | Lee Brody |
 | Believe It or Not | Bobby Gillette |
+| Cornelius Swaggerbilt; Mr. Coe; Believe It or Not; The Man; The Patient | Percy Helton |
 | Dr. Campbell | Edgar Nelson |
+| Dr. Campbell; Herman; A Customer; The Doctor | Edgar Nelson |
+| Dr. Fenway; "Das Lied ist aus"(Don't Ask Me Why); "Hot Moonlight" | William Oneal |
 | Fifi | Virginia Smith |
+| Fifi; You Were Perfectly Fine | Virginia Smith |
 | In the Dressing Room | Edward J McNamara |
 | In the Dressing Room | Heywood Broun |
+| In the Dressing Room; The Visitor | Edward J McNamara |
+| Miss Straight; Otto K. Attelbury's Daughter; "The First Lady of the Land"; A Girl about Town; The Wife | Lee Brody |
+| Mrs. Coe; Otto K. Attelbury's Daughter; The Nurse | Margot Riley |
+| Opening | John Boyle |
 | Opening | Johnny Boyle |
 | Otto K. Attelbury's Daughter | Margot Riley |
+| Otto K. Attelbury; Proprietor; The Lover | Jack Hazzard |
 | Performer | Tom Jordan |
 | Performer | Vida Manuel |
 | Performer | Winnie Turner |
@@ -623,7 +783,9 @@ No pre-Broadway engagement recorded.
 | Performer | Morris Tepper |
 | Performer | Nellie Mayer |
 | Performer | Nora Puntin |
+| Performer | Richard Neely |
 | Performer | Rose Armand |
+| Slit-throat McGillicuddy; "(Just) Begging for Love"; "Do As You Like"(Do What You Like); "I Want to Chisel in on Your Heart" | George Murphy |
 | The Lover | Jack Hazzard |
 | The Patient | Percy Helton |
 
@@ -633,10 +795,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Harry Archer |
+| Orchestration | Frank E Barry, King Ross |
 | composer | Alexander Williams |
 | musical director | Harry Archer |
 | orchestrator | Ross |
@@ -651,6 +819,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire, Kiviette |
+| Lighting Design | Henry Dreyfuss |
+| Scenic Design | Henry Dreyfuss |
 | costume designer | Charles LeMaire |
 | scenic designer | Henry Dreyfuss |
 
@@ -658,6 +829,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Milton Raison |
+| Producer | Heywood Broun |
 | producer | Heywood Broun |
 | producer (in association with) | Milton Raison |
 
@@ -671,7 +844,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Dorothy Parker, EB White, Edward J McNamara, H I Phillips, Heywood Broun, Jack Hazzard, Milton Lazarus, Nunnally Johnson, Peter Arno, S M Herzig |
+| Dances | John Boyle |
+| Dialogue Direction | Theodore Hammerstein |
+| Lyrics | Alexander Williams, Armin Robinson, Dorothy Fields, EY Harburg, Ira Gershwin, Irving Berlin, Joseph Young, Leo Robin, Max Lief, Muriel Pollock, Nathaniel Lief, Walter Reisch |
+| Music | Alexander Williams, Ann Ronell, Herbert Goode, Irving Berlin, Jay Gorney, Jimmy McHugh, Joseph Meyer, Michael H Cleary, Muriel Pollock, Philip Chagrig, Robert Stolz, Vernon Duke |
 
 ## Box Office
 
@@ -691,7 +870,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

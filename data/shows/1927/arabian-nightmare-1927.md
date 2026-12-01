@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-01-10"
-  closing: null
+  closing: "1927-01-31"
 counts:
   previews: null
   performances: 24
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1927-01-10"
-      end: null
+      end: "1927-01-31"
       note: null
   pre_broadway:
     flagged: false
@@ -122,6 +122,9 @@ people:
     - role: "producer"
       name: "Clarke Painter"
       person_id: "18738"
+    - role: "Producer"
+      name: "Clarke Painter"
+      person_id: "18738"
   crew: []
   orchestra: []
   replacements: []
@@ -158,7 +161,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -180,7 +182,7 @@ sources:
 
 # Arabian Nightmare
 
-*Original play · opened 10 January 1927 at the Cort Theatre (Broadway), New York*
+*Original play · opened 10 January 1927 at the Cort Theatre, New York*
 
 ## Run
 
@@ -188,12 +190,13 @@ sources:
 | --- | --- |
 | Opened | 1927-01-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-01-31 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -222,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -238,6 +245,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Clarke Painter |
 | producer | Clarke Painter |
 
 ## Stage Crew
@@ -252,6 +260,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | David Tearle, Dominick Colaizzi |
 | playwright | David Tearle |
 
 ## Box Office
@@ -272,7 +281,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

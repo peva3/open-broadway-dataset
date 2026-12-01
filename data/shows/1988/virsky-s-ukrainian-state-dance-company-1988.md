@@ -7,14 +7,14 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1988-01-12"
-  closing: null
+  closing: "1988-01-24"
 counts:
   previews: null
-  performances: 0
+  performances: 16
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -22,7 +22,7 @@ venues:
     - name: "Mark Hellinger Theatre"
       city: "New York"
       start: "1988-01-12"
-      end: null
+      end: "1988-01-24"
       note: null
   pre_broadway:
     flagged: false
@@ -38,14 +38,44 @@ people:
       role: "director"
       name: "Miroslav Vantukh"
       person_id: "80459"
+    - department: "direction"
+      role: "Director"
+      name: "Miroslav Vantukh"
+      person_id: "80459"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Miroslav Vantukh"
+      person_id: "80459"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Boris Chernousov"
+      person_id: "pbp-borischernousov"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Evgeni Averyanov"
+      person_id: "pbp-evgeniaveryanov"
     - department: "design"
       role: "costume designer"
       name: "Anatoli Petritsky"
       person_id: "4492"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anatoli Petritsky"
+      person_id: "4492"
+    - department: "design"
+      role: "Costume Design"
+      name: "Fedor Nirod"
+      person_id: "pbp-fedornirod"
   producers:
     - role: "producer"
       name: "James M Nederlander"
       person_id: "51839"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "ICM Artists"
+      person_id: "pbp-icmartists"
   crew: []
   orchestra: []
   replacements: []
@@ -83,7 +113,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -114,12 +143,13 @@ sources:
 | --- | --- |
 | Opened | 1988-01-12 |
 | Previewed from | — |
-| Closed | open-ended |
-| Performances | unknown |
+| Previews | unknown |
+| Closed | 1988-01-24 |
+| Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mark Hellinger Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -133,6 +163,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -141,18 +175,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Boris Chernousov, Evgeni Averyanov, Miroslav Vantukh |
+| Director | Miroslav Vantukh |
 | director | Miroslav Vantukh |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Anatoli Petritsky, Fedor Nirod |
 | costume designer | Anatoli Petritsky |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | ICM Artists, James M Nederlander |
 | producer | James M Nederlander |
 
 ## Stage Crew
@@ -185,7 +223,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

@@ -103,6 +103,7 @@ sources:
 | --- | --- |
 | Opened | 1949-09-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-10-15 |
 | Performances | 51 |
 | Intermissions | 1 |
@@ -121,6 +122,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

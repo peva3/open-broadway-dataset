@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-05-01"
-  closing: null
+  closing: "1929-07-13"
 counts:
   previews: null
   performances: 93
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1929-05-01"
-      end: null
+      end: "1929-07-13"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Albert J Carroll"
+      person_id: "2123"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -155,11 +162,25 @@ people:
       role: "choreographer"
       name: "Dave Gould"
       person_id: "21406"
+    - department: "direction"
+      role: "Staging"
+      name: "Agnes Morgan"
+      person_id: "1355"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dave Gould"
+      person_id: "21406"
   producers:
     - role: "producer"
       name: "Inc. Actors-Managers"
       person_id: "644"
     - role: "producer (in association with)"
+      name: "Paul F Moss"
+      person_id: "87592"
+    - role: "Producer"
+      name: "Actors-Managers, Inc."
+      person_id: "pbp-actorsmanagersinc"
+    - role: "Associated Producer"
       name: "Paul F Moss"
       person_id: "87592"
   crew: []
@@ -198,7 +219,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -220,7 +240,7 @@ sources:
 
 # Grand Street Follies [1929]
 
-*Original musical · opened 01 May 1929 at the Booth Theatre (Broadway), New York*
+*Original musical · opened 01 May 1929 at the Booth Theatre, New York*
 
 ## Run
 
@@ -228,12 +248,13 @@ sources:
 | --- | --- |
 | Opened | 1929-05-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-07-13 |
 | Performances | 93 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -245,6 +266,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ensemble | Blaine Cordner |
 | Ensemble | Albert Carroll |
+| Ensemble | Albert J Carroll |
 | Ensemble | Dorothy Dands |
 | Ensemble | Edla Frankau |
 | Ensemble | George Heller |
@@ -265,6 +287,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -276,6 +302,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Dave Gould |
+| Staging | Agnes Morgan |
 | choreographer | Dave Gould |
 | director (staging) | Agnes Morgan |
 
@@ -287,6 +315,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Paul F Moss |
+| Producer | Actors-Managers, Inc. |
 | producer | Inc. Actors-Managers |
 | producer (in association with) | Paul F Moss |
 
@@ -300,7 +330,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Numbers | Serge Walter, William C. K. Irwin |
+| Book | Agnes Morgan |
+| Lyrics | Agnes Morgan |
+| Music | Arthur Schwartz, Max Ewing |
 
 ## Box Office
 
@@ -320,7 +355,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

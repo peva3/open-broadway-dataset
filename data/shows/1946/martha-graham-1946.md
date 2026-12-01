@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1946-01-21"
-  closing: null
+  closing: "1946-02-01"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Plymouth Theatre"
       city: "New York"
       start: "1946-01-21"
-      end: null
+      end: "1946-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -42,8 +42,23 @@ people:
       role: "scenic designer"
       name: "Philip Stapp"
       person_id: "89854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Isamu Noguchi"
+      person_id: "49019"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Philip Stapp"
+      person_id: "89854"
+    - department: "design"
+      role: "Costume Design"
+      name: "Edythe Gilfond"
+      person_id: "28651"
   producers:
     - role: "producer"
+      name: "Martha Graham"
+      person_id: "75091"
+    - role: "Producer"
       name: "Martha Graham"
       person_id: "75091"
   crew: []
@@ -83,7 +98,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -114,12 +128,13 @@ sources:
 | --- | --- |
 | Opened | 1946-01-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1946-02-01 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Plymouth Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -133,6 +148,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -145,6 +164,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Edythe Gilfond |
+| Scenic Design | Isamu Noguchi, Philip Stapp |
 | costume designer | Edythe Gilfond |
 | scenic designer | Philip Stapp |
 
@@ -152,6 +173,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Martha Graham |
 | producer | Martha Graham |
 
 ## Stage Crew
@@ -184,7 +206,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

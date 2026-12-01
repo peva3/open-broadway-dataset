@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-04-30"
   opening: "1985-05-08"
   closing: "1986-01-04"
 counts:
-  previews: null
+  previews: 10
   performances: 277
   intermissions: 0
 runtime_minutes: null
@@ -93,7 +93,60 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Keir Dullea"
+      person_id: "62951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cliff Gorman"
+      person_id: "19035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles Repole"
+      person_id: "16894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Reed"
+      person_id: "94717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chuck"
+      performer: "Nick Wyman"
+      person_id: "84730"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Heather"
+      performer: "Sarah Daly"
+      person_id: "98711"
+      covers: null
+      start: null
+      end: null
+    - character: "Chuck; Guy"
+      performer: "Peter Flint"
+      person_id: "89146"
+      covers: null
+      start: null
+      end: null
+    - character: "Arnie; George; Lennie"
+      performer: "David Rogers"
+      person_id: "22205"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -105,6 +158,10 @@ people:
       role: "assistant to the director"
       name: "Peter Flint"
       person_id: "89146"
+    - department: "direction"
+      role: "Director"
+      name: "Morton DaCosta"
+      person_id: "81930"
     - department: "design"
       role: "lighting designer"
       name: "Craig Miller"
@@ -117,10 +174,41 @@ people:
       role: "sound designer"
       name: "Robert Kerzman"
       person_id: "94346"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "Sound Design"
+      name: "Robert Kerzman"
+      person_id: "94346"
   producers:
     - role: "producer (in association with)"
       name: "Richard G Wolff"
       person_id: "92744"
+    - role: "Producer"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Producer"
+      name: "Lynne Stuart"
+      person_id: "70518"
+    - role: "Producer"
+      name: "Multi Production Partnership"
+      person_id: "pbp-multiproductionpartnership"
+    - role: "Producer"
+      name: "Hinks Shimberg"
+      person_id: "47078"
+    - role: "Producer"
+      name: "Gold 'N Gay Productions"
+      person_id: "pbp-goldngayproductions"
   crew:
     - role: "stage manager"
       name: "Amy Richards"
@@ -128,8 +216,26 @@ people:
     - role: "production stage manager"
       name: "Elliott Woodruff"
       person_id: "30093"
+    - role: "Production Stage Manager"
+      name: "Elliott Woodruff"
+      person_id: "30093"
+    - role: "Stage Manager"
+      name: "Amy Richards"
+      person_id: "4423"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert Ott Boyle"
+      person_id: "94625"
+      character: "Arnie; George"
+    - role: "Replacement Performer"
+      name: "Ben Lemon"
+      person_id: "pbp-benlemon"
+      character: "Chuck"
+    - role: "Replacement Performer"
+      name: "John LaGioia"
+      person_id: "57938"
+      character: "Lennie"
 box_office:
   source: null
   first_week: null
@@ -159,11 +265,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -208,7 +311,8 @@ Doubles may also refer to:
 | Field | Value |
 | --- | --- |
 | Opened | 1985-05-08 |
-| Previewed from | — |
+| Previewed from | 1985-04-30 |
+| Previews | 10 |
 | Closed | 1986-01-04 |
 | Performances | 277 |
 | Intermissions | 0 |
@@ -226,6 +330,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Arnie | Austin Pendleton |
 | Chuck | Nicholas Wyman |
+| Chuck | Nick Wyman |
 | George | Tony Roberts |
 | George | David Rogers |
 | Guy | John Cullum |
@@ -233,12 +338,28 @@ No pre-Broadway engagement recorded.
 | Lennie | Ron Leibman |
 | Tennis Player | Peter Flint |
 | Tennis Player | Sarah Daly |
+| Unnamed role | Charles Repole |
+| Unnamed role | Cliff Gorman |
+| Unnamed role | Keir Dullea |
+| Unnamed role | Robert Reed |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arnie; George; Lennie | David Rogers | Understudy/Swing |
+| Chuck; Guy | Peter Flint | Understudy/Swing |
+| Heather | Sarah Daly | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arnie; George | Robert Ott Boyle | Replacement Performer |
+| Chuck | Ben Lemon | Replacement Performer |
+| Lennie | John LaGioia | Replacement Performer |
 
 ## Music
 
@@ -248,6 +369,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Morton DaCosta |
 | assistant to the director | Peter Flint |
 | director | Morton Da Costa |
 
@@ -255,6 +377,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Fletcher |
+| Lighting Design | Craig Miller |
+| Scenic Design | Robert Fletcher |
+| Sound Design | Robert Kerzman |
 | lighting designer | Craig Miller |
 | scenic designer | Robert Fletcher |
 | sound designer | Robert Kerzman |
@@ -263,6 +389,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| General Manager | Lynne Stuart, Richard Horner, Richard Horner Associates, Ltd. |
+| General Press Representative | Richard P Pheneger |
+| Producer | Gold 'N Gay Productions, Hinks Shimberg, Lynne Stuart, Multi Production Partnership, Richard Horner |
 | advertising | The Golden Group |
 | general manager | Lynne Stuart |
 | general press representative | Richard P Pheneger |
@@ -272,6 +402,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Elliott Woodruff |
+| Stage Manager | Amy Richards |
 | production stage manager | Elliott Woodruff |
 | stage manager | Amy Richards |
 
@@ -283,6 +415,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Jujamcyn Theaters, Richard G Wolff |
+| Writer | David Wiltse |
 | playwright | David Wiltse |
 
 ## Box Office
@@ -303,8 +437,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -312,7 +444,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

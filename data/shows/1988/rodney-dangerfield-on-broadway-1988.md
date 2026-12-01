@@ -7,14 +7,14 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1988-02-02"
-  closing: null
+  closing: "1988-02-14"
 counts:
   previews: null
-  performances: 0
+  performances: 12
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -22,7 +22,7 @@ venues:
     - name: "Mark Hellinger Theatre"
       city: "New York"
       start: "1988-02-02"
-      end: null
+      end: "1988-02-14"
       note: null
   pre_broadway:
     flagged: false
@@ -56,12 +56,22 @@ people:
       role: "production designer"
       name: "Steven A Cohen"
       person_id: "101614"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
   producers:
     - role: "producer"
       name: "James M Nederlander"
       person_id: "51839"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
   crew:
     - role: "stage manager"
+      name: "James Pentecost"
+      person_id: "52023"
+    - role: "Stage Manager"
       name: "James Pentecost"
       person_id: "52023"
   orchestra: []
@@ -99,7 +109,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -128,12 +137,13 @@ sources:
 | --- | --- |
 | Opened | 1988-02-02 |
 | Previewed from | — |
-| Closed | open-ended |
-| Performances | unknown |
+| Previews | unknown |
+| Closed | 1988-02-14 |
+| Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mark Hellinger Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -152,6 +162,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -164,6 +178,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Sound Design | Peter Fitzgerald |
 | production designer | Steven A Cohen |
 | sound designer | Peter Fitzgerald |
 
@@ -171,6 +186,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher / LeDonne / Wilner |
+| General Manager | Gary Gunas, Joey Parnes, Marvin A. Krauss Associates |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | James M Nederlander |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Joey Parnes |
 | general press representative | Jeffrey Richards Associates |
@@ -180,6 +199,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | James Pentecost |
 | stage manager | James Pentecost |
 
 ## Orchestra
@@ -190,6 +210,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Design | Steven A Cohen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -210,7 +231,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1947-01-21"
       end: "1947-09-27"
@@ -415,6 +415,174 @@ people:
       start: null
       end: null
       note: null
+    - character: "Singing Girl"
+      performer: "Alice Arnold"
+      person_id: "3132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter; Singing Boy"
+      performer: "Richard Benson"
+      person_id: "92519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Grl"
+      performer: "Bernice Brady"
+      person_id: "9727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Bruce Cartwright"
+      person_id: "13141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hans; Singing Boy"
+      performer: "Phil Crosbie"
+      person_id: "89559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ambassador; Singing Boy"
+      performer: "Louis De+Mangus"
+      person_id: "69039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ambassador; Singing Boy"
+      performer: "Robert Feyti"
+      person_id: "94094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Jim Hawthorne"
+      person_id: "55487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Gertrude Hild"
+      person_id: "40257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant; Singing Boy"
+      performer: "Raynor Howell"
+      person_id: "91832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hon. Butterfield Slingsby"
+      performer: "Anthony Kemble Cooper"
+      person_id: "6194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Grl"
+      performer: "Jeanne Lewis"
+      person_id: "54003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Ella Mayer"
+      person_id: "29859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Nora Neal"
+      person_id: "85205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Laurent; Singing Boy"
+      performer: "Tom Perkins"
+      person_id: "105560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant; Singing Boy"
+      performer: "Robert Reeves"
+      person_id: "94719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Grl"
+      performer: "Ingrid Secretan"
+      person_id: "48300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Lillian Shelley"
+      person_id: "67539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Grl"
+      performer: "Sally Sorvo"
+      person_id: "97987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Grl"
+      performer: "Jeanette Tannan"
+      person_id: "53905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Grl"
+      performer: "Aura Vainio"
+      person_id: "7756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "John Ward"
+      person_id: "58785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Marjorie Wellock"
+      person_id: "74519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Sgt. Frank Whitmore"
+      person_id: "pbp-sgtfrankwhitmore"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -431,6 +599,14 @@ people:
       role: "composer"
       name: "Victor Herbert"
       person_id: "107173"
+    - department: "music"
+      role: "Musical Director"
+      name: "Edwin McArthur"
+      person_id: "28542"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harry S Levant"
+      person_id: "44364"
     - department: "direction"
       role: "director"
       name: "John F Kennedy"
@@ -443,8 +619,28 @@ people:
       role: "choreographer"
       name: "Theodore Adolphus"
       person_id: "104110"
+    - department: "direction"
+      role: "Vocal Director"
+      name: "Pembroke Davenport"
+      person_id: "88741"
+    - department: "direction"
+      role: "Director"
+      name: "John Kennedy"
+      person_id: "57874"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Theodore Adolphus"
+      person_id: "104110"
     - department: "design"
       role: "costume designer"
+      name: "Michael Lucyk"
+      person_id: "78916"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Costume Design"
       name: "Michael Lucyk"
       person_id: "78916"
   producers:
@@ -454,6 +650,12 @@ people:
     - role: "producer"
       name: "Paula Stone"
       person_id: "88184"
+    - role: "Producer"
+      name: "Paula Stone"
+      person_id: "88184"
+    - role: "Producer"
+      name: "Michael Sloane"
+      person_id: "pbp-michaelsloane"
   crew:
     - role: "stage manager"
       name: "Fred Hebert"
@@ -461,8 +663,30 @@ people:
     - role: "production stage manager"
       name: "Milton Stern"
       person_id: "80149"
+    - role: "Production Stage Manager"
+      name: "Milton Stern"
+      person_id: "80149"
+    - role: "Stage Manager"
+      name: "Fred Hebert"
+      person_id: "36442"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Alma Lee"
+      person_id: "pbp-almalee"
+      character: "Dancing Grl"
+    - role: "Replacement Performer"
+      name: "Ken Arnold"
+      person_id: "pbp-kenarnold"
+      character: "Hans"
+    - role: "Replacement Performer"
+      name: "Arnold Knippenburg"
+      person_id: "pbp-arnoldknippenburg"
+      character: "Singing Boy"
+    - role: "Replacement Performer"
+      name: "Wilbur Nelson"
+      person_id: "pbp-wilburnelson"
+      character: "Singing Boy"
 box_office:
   source: null
   first_week: null
@@ -519,7 +743,7 @@ sources:
 
 # Sweethearts
 
-*Revival musical · opened 21 January 1947 at the Shubert Theatre (Broadway), New York*
+*Revival musical · opened 21 January 1947 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -531,11 +755,12 @@ Sweethearts is an operetta or musical play in two acts with music by Victor Herb
 | --- | --- |
 | Opened | 1947-01-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-09-27 |
 | Performances | 288 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -547,8 +772,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adolphus | John Anania |
+| Ambassador; Singing Boy | Louis De+Mangus |
+| Ambassador; Singing Boy | Robert Feyti |
 | Baron Petrus Von Tromp | Paul Best |
 | Captain Laurent | Tom Perkins |
+| Captain Laurent; Singing Boy | Tom Perkins |
 | Corinne | Nony Franklin |
 | Dame Lucy | Marjorie Gateson |
 | Dancer | Bruce Cartwright |
@@ -559,19 +787,29 @@ No pre-Broadway engagement recorded.
 | Dancer | Aura Vainio |
 | Dancer | Bernice Brady |
 | Dancer | Sally Sorvo |
+| Dancing Boy | Bruce Cartwright |
 | Dancing Boy | James Russell |
+| Dancing Boy | John Ward |
 | Dancing Boy | Peter Holmes |
 | Dancing Grl | Virginia Barnes |
 | Dancing Grl | Connie Wege |
 | Dancing Grl | Dorothea Weidner |
+| Dancing Grl | Ingrid Secretan |
+| Dancing Grl | Jeanette Tannan |
+| Dancing Grl | Jeanne Lewis |
 | Dancing Grl | Marie Louise Forsythe |
+| Dancing Grl | Aura Vainio |
 | Dancing Grl | Olivia Cardone |
+| Dancing Grl | Bernice Brady |
+| Dancing Grl | Sally Sorvo |
 | Doreen | Marcia James |
 | Eileen | Janet Medlin |
 | Gretchen | Eva Soltesz |
+| Hans; Singing Boy | Phil Crosbie |
 | Hilda | Muriel Bruenig |
 | Hom. Butterfield Slingsby | Anthony Kemble Cooper |
 | Homberg | Cornell MacNeil |
+| Hon. Butterfield Slingsby | Anthony Kemble Cooper |
 | Kathleen | Martha Emma Watson |
 | Liane | June Knight |
 | Lt. Karl | Robert Shackleton |
@@ -580,6 +818,9 @@ No pre-Broadway engagement recorded.
 | Nadine | Gloria Lind |
 | Pauline | Betty Ann Busch |
 | Peasant | Robert Reeves |
+| Peasant; Singing Boy | Raynor Howell |
+| Peasant; Singing Boy | Robert Reeves |
+| Peter; Singing Boy | Richard Benson |
 | Prima Ballerina | Janice Cioffi |
 | Prince Franz | Mark Dawson |
 | Singer | Ella Mayer |
@@ -594,11 +835,19 @@ No pre-Broadway engagement recorded.
 | Singer | Frank Whitmore |
 | Singing Boy | Charles Wood |
 | Singing Boy | Edward Cameron Wellman |
+| Singing Boy | Jim Hawthorne |
 | Singing Boy | Phil Crosbie |
 | Singing Boy | Raynor Howell |
 | Singing Boy | Robert Feyti |
+| Singing Boy | Sgt. Frank Whitmore |
+| Singing Girl | Ella Mayer |
+| Singing Girl | Alice Arnold |
 | Singing Girl | Florence Gault |
+| Singing Girl | Gertrude Hild |
 | Singing Girl | La Vernn Yotti |
+| Singing Girl | Lillian Shelley |
+| Singing Girl | Marjorie Wellock |
+| Singing Girl | Nora Neal |
 | Singing Girl | Peggy Gavan |
 | Sylvia | Mary Roche |
 
@@ -608,10 +857,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancing Grl | Alma Lee | Replacement Performer |
+| Hans | Ken Arnold | Replacement Performer |
+| Singing Boy | Arnold Knippenburg | Replacement Performer |
+| Singing Boy | Wilbur Nelson | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Edwin McArthur, Harry S Levant |
 | composer | Victor Herbert |
 | musical director | Edwin McArthur |
 | musical director (vocal) | Pembroke Davenport |
@@ -620,6 +879,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Theodore Adolphus |
+| Director | John Kennedy |
+| Vocal Director | Pembroke Davenport |
 | choreographer | Theodore Adolphus |
 | director | John F Kennedy |
 | director (staging) | John Kennedy |
@@ -628,12 +890,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Michael Lucyk |
+| Scenic Design | Peter Wolf |
 | costume designer | Michael Lucyk |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Company Manager | James S Miller |
+| General Manager | Ben F Stein |
+| Press Representative | Zac Freedman |
+| Producer | Michael Sloane, Paula Stone |
 | advertising | Lawrence Weiner |
 | company manager | James S Miller |
 | general manager | Ben F Stein |
@@ -645,6 +914,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Milton Stern |
+| Stage Manager | Fred Hebert |
 | production stage manager | Milton Stern |
 | stage manager | Fred Hebert |
 
@@ -656,6 +927,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Arrangements | Robert Russell Bennett |
+| Assistant Vocal Coach | Miriam Brunner |
+| Ballet Music Compiled | Boris Kogan |
+| Costumes | Veronica |
+| Lyrics | Robert B Smith |
+| Music | Victor Herbert |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Original Book | Fred De+Gresac, Harry B Smith |
+| Presented by Special Arrangement with | Tams-Witmark Music Library, Inc. |
+| Revision | John Cecil Holm |
 | bookwriter | Harry B Smith |
 | music arrangements | Robert Russell Bennett |
 | orchestra personnel manager | Sol Gusikoff |

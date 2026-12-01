@@ -7,14 +7,14 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: "2018-03-12"
   opening: "2018-04-08"
-  closing: null
+  closing: "2020-03-11"
 counts:
   previews: null
-  performances: 0
+  performances: 833
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -22,7 +22,7 @@ venues:
     - name: "August Wilson Theatre"
       city: "New York"
       start: "2018-04-08"
-      end: null
+      end: "2020-03-11"
       note: null
   pre_broadway:
     flagged: false
@@ -240,7 +240,243 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Sabrina Carpenter"
+      person_id: "pbp-sabrinacarpenter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Reneé Rapp"
+      person_id: "pbp-reneerapp"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gretchen Wieners"
+      performer: "Ashley Park"
+      person_id: "7486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Krystina Alabado"
+      person_id: "64199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laura Leigh Turner"
+      person_id: "pbp-lauraleighturner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Olivia Kaufmann"
+      person_id: "pbp-oliviakaufmann"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chad Burris"
+      person_id: "pbp-chadburris"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Heron; Ms. Norbury; Mrs. George"
+      performer: "Kerry Butler"
+      person_id: "63562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Catherine Brunell"
+      person_id: "15319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Simard"
+      person_id: "54604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cameron Dallas"
+      person_id: "pbp-camerondallas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ezra Knight"
+      person_id: "33119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stephanie Lynn Bissonnette"
+      person_id: "pbp-stephanielynnbissonnette"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tyler Kimble; Ensemble"
+      performer: "Ben Cook"
+      person_id: "9159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Art Student; Ensemble"
+      performer: "DeMarius R. Copes"
+      person_id: "pbp-demariusrcopes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Art Student; Ensemble"
+      performer: "Kevin Csolak"
+      person_id: "63623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coach Carr; Mathletes Moderator; Ensemble"
+      performer: "Myles McHale"
+      person_id: "83106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marwan Jitla; Art Student; Ensemble"
+      performer: "Nikhil Saboo"
+      person_id: "pbp-nikhilsaboo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Heron; Ensemble"
+      performer: "Brendon Stimson"
+      person_id: "12746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kamille Upshaw-Darrington"
+      person_id: "pbp-kamilleupshawdarrington"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Janis Sarkisian; Cady Heron; Mrs. Heron; Ms. Norbury; Mrs. George; Gretchen Wieners"
+      performer: "Tee Boyich"
+      person_id: "103371"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Kevin Gnapoor"
+      performer: "Chris Medlin"
+      person_id: "17739"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Brittany Nicholas"
+      person_id: "13029"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Cady Heron"
+      performer: "Becca Petersen"
+      person_id: "8965"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Iain Young"
+      person_id: "47890"
+      covers: null
+      start: null
+      end: null
+    - character: "Damian Hubbard"
+      performer: "DeMarius R. Copes"
+      person_id: "pbp-demariusrcopes"
+      covers: null
+      start: null
+      end: null
+    - character: "Damian Hubbard; Mr. Duvall"
+      performer: "Brendon Stimson"
+      person_id: "12746"
+      covers: null
+      start: null
+      end: null
+    - character: "Janis Sarkisian"
+      performer: "Riza Takahashi"
+      person_id: "93572"
+      covers: null
+      start: null
+      end: null
+    - character: "Janis Sarkisian"
+      performer: "Gianna Yanelli"
+      person_id: "40414"
+      covers: null
+      start: null
+      end: null
+    - character: "Cady Heron; Regina George; Karen Smith"
+      performer: "Jonalyn Saxer"
+      person_id: "59085"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Heron; Ms. Norbury; Mrs. George"
+      performer: "Devon Hadsell"
+      person_id: "23206"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Duvall"
+      performer: "Myles McHale"
+      person_id: "83106"
+      covers: null
+      start: null
+      end: null
+    - character: "Gretchen Wieners; Karen Smith"
+      performer: "Zurin Villanueva"
+      person_id: "112649"
+      covers: null
+      start: null
+      end: null
+    - character: "Kevin Gnapoor"
+      performer: "Nikhil Saboo"
+      person_id: "pbp-nikhilsaboo"
+      covers: null
+      start: null
+      end: null
+    - character: "Aaron Samuels"
+      performer: "Kevin Csolak"
+      person_id: "63623"
+      covers: null
+      start: null
+      end: null
+    - character: "Aaron Samuels"
+      performer: "Curtis Holland"
+      person_id: "20134"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -260,10 +496,62 @@ people:
       role: "lyricist"
       name: "Nell Benjamin"
       person_id: "84197"
+    - department: "music"
+      role: "Conductor"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Meg Zervoulis"
+      person_id: "pbp-megzervoulis"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Elizabeth Doran"
+      person_id: "pbp-elizabethdoran"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Jeff Richmond"
+      person_id: "54217"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Orchestrations"
+      name: "John Clancy"
+      person_id: "57126"
+    - department: "music"
+      role: "Dance and Incidental Music Arrangements"
+      name: "Glen Kelly"
+      person_id: "40925"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Natalie Tenenbaum"
+      person_id: "pbp-natalietenenbaum"
     - department: "direction"
       role: "director/choreographer"
       name: "Casey Nicholaw"
       person_id: "15244"
+    - department: "direction"
+      role: "Director"
+      name: "Casey Nicholaw"
+      person_id: "15244"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Casey Nicholaw"
+      person_id: "15244"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Casey Hushion"
+      person_id: "15237"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "John MacInnis"
+      person_id: "58035"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
     - department: "design"
       role: "video designer"
       name: "Adam Young"
@@ -292,6 +580,70 @@ people:
       role: "set designer"
       name: "Scott Pask"
       person_id: "99036"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair Design"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Milagros Medina Cerdeira"
+      person_id: "79680"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Stephen Davan"
+      person_id: "101239"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Gabriel Firestone"
+      person_id: "pbp-gabrielfirestone"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Tricia Barsamian"
+      person_id: "106162"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "AC Gottlieb"
+      person_id: "pbp-acgottlieb"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jon Goldman"
+      person_id: "59031"
+    - department: "design"
+      role: "Associate Video Designer"
+      name: "Ash J Woodward"
+      person_id: "7456"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Cody Spencer"
+      person_id: "19254"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Mike Tracey"
+      person_id: "pbp-miketracey"
   producers:
     - role: "associate producer"
       name: "Caroline Maroney"
@@ -302,12 +654,238 @@ people:
     - role: "producer"
       name: "Stuart Thompson"
       person_id: "101874"
+    - role: "Producer"
+      name: "Paramount Pictures Corporation"
+      person_id: "86722"
+    - role: "Producer"
+      name: "Lorne Michaels"
+      person_id: "68708"
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "Sonia Friedman"
+      person_id: "pbp-soniafriedman"
+    - role: "Producer"
+      name: "Marisa Sechrest"
+      person_id: "74265"
+    - role: "Producer"
+      name: "Ars Nova"
+      person_id: "pbp-arsnova"
+    - role: "Producer"
+      name: "Berlind Productions"
+      person_id: "pbp-berlindproductions"
+    - role: "Producer"
+      name: "Steve Burke"
+      person_id: "pbp-steveburke"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Robert Greenblatt"
+      person_id: "94173"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "Benjamin Lowy &amp; Adrian Salpeter"
+      person_id: "pbp-benjaminlowyampadriansalpeter"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Christine Schwarzman"
+      person_id: "pbp-christineschwarzman"
+    - role: "Producer"
+      name: "Universal Theatrical Group"
+      person_id: "pbp-universaltheatricalgroup"
+    - role: "Executive Producer"
+      name: "David Turner"
+      person_id: "22366"
+    - role: "Associate Producer"
+      name: "Micah Frank"
+      person_id: "78393"
+    - role: "Associate Producer"
+      name: "Caroline Maroney"
+      person_id: "14932"
   crew:
     - role: "production stage manager"
       name: "Holly Coombs"
       person_id: "47140"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Holly R. Coombs"
+      person_id: "pbp-hollyrcoombs"
+    - role: "Stage Manager"
+      name: "McKenzie Murphy"
+      person_id: "pbp-mckenziemurphy"
+    - role: "Assistant Stage Manager"
+      name: "Lauren Juengel"
+      person_id: "pbp-laurenjuengel"
+    - role: "Stage Manager"
+      name: "Lauren Juengel"
+      person_id: "pbp-laurenjuengel"
+    - role: "Assistant Stage Manager"
+      name: "Samantha Preiss"
+      person_id: "pbp-samanthapreiss"
+  orchestra:
+    - instrument: "Trumpet"
+      performer: "Matt Owens"
+      person_id: "pbp-mattowens"
+      chair: null
+    - instrument: "Trombone"
+      performer: "James Rogers"
+      person_id: "pbp-jamesrogers"
+      chair: null
+    - instrument: "Drums"
+      performer: "Jon Epcar"
+      person_id: "pbp-jonepcar"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Shane Shanahan"
+      person_id: "pbp-shaneshanahan"
+      chair: null
+    - instrument: "Guitar 1"
+      performer: "Ben Butler"
+      person_id: "pbp-benbutler"
+      chair: null
+    - instrument: "Guitar 2"
+      performer: "Matt Beck"
+      person_id: "pbp-mattbeck"
+      chair: null
+    - instrument: "Bass"
+      performer: "Benjamin Campbell"
+      person_id: "pbp-benjamincampbell"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Monica K. Davis"
+      person_id: "pbp-monicakdavis"
+      chair: null
+    - instrument: "Cello/Librarian"
+      performer: "Summer Boggess"
+      person_id: "101984"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Caleb Burhans"
+      person_id: "pbp-calebburhans"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Brendon Stimson"
+      person_id: "12746"
+      character: "Aaron Samuels"
+    - role: "Replacement Performer"
+      name: "Kevin Cosculluela"
+      person_id: "pbp-kevincosculluela"
+      character: "Art Student; Ensemble"
+    - role: "Replacement Performer"
+      name: "Pascal Pastrana"
+      person_id: "pbp-pascalpastrana"
+      character: "Art Student; Ensemble"
+    - role: "Replacement Performer"
+      name: "Daryl Tofa"
+      person_id: "pbp-daryltofa"
+      character: "Art Student; Ensemble; Martin Jitla; Kevin Gnapoor"
+    - role: "Replacement Performer"
+      name: "Daniel Switzer"
+      person_id: "pbp-danielswitzer"
+      character: "Art Student; Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Darius Barnes"
+      person_id: "21275"
+      character: "Art Student; Ensemble; Swing; Damian Hubbard"
+    - role: "Replacement Performer"
+      name: "Jake Swain"
+      person_id: "pbp-jakeswain"
+      character: "Art Student; Ensemble; Tyler Kimble; Aaron Samuels"
+    - role: "Replacement Performer"
+      name: "Danielle Wade"
+      person_id: "pbp-daniellewade"
+      character: "Cady Heron; Janis Sarkisian; Mrs. George; Mrs. Heron; Ms. Norbury"
+    - role: "Replacement Performer"
+      name: "Olivia Kaufmann"
+      person_id: "pbp-oliviakaufmann"
+      character: "Cady Heron; Janis Sarkisian; Mrs. George; Mrs. Heron; Ms. Norbury"
+    - role: "Replacement Performer"
+      name: "Teddy Toye"
+      person_id: "103360"
+      character: "Coach Carr; Ensemble; Mathletes Moderator"
+    - role: "Replacement Performer"
+      name: "Iain Young"
+      person_id: "47890"
+      character: "Damian Hubbard"
+    - role: "Replacement Performer"
+      name: "Morgan Harrison"
+      person_id: "pbd-morganharrison"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Christine Shepard"
+      person_id: "pbp-christineshepard"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Sasha Hollinger"
+      person_id: "pbp-sashahollinger"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Lily Kaufmann"
+      person_id: "pbp-lilykaufmann"
+      character: "Ensemble; Janis Sarkisian"
+    - role: "Replacement Performer"
+      name: "Becca Petersen"
+      person_id: "8965"
+      character: "Ensemble; Karen Smith"
+    - role: "Replacement Performer"
+      name: "Tovi Wayne"
+      person_id: "pbp-toviwayne"
+      character: "Ensemble; Mr. Heron"
+    - role: "Replacement Performer"
+      name: "Drew Redington"
+      person_id: "25832"
+      character: "Ensemble; Mr. Heron; Damian Hubbard"
+    - role: "Replacement Performer"
+      name: "Bria Jené Williams"
+      person_id: "pbp-briajenewilliams"
+      character: "Ensemble; Ms. Duvall"
+    - role: "Replacement Performer"
+      name: "Ixchel Cuellar"
+      person_id: "pbp-ixchelcuellar"
+      character: "Ensemble; Swing; Janis Sarkisian"
+    - role: "Replacement Performer"
+      name: "Devon Hadsell"
+      person_id: "23206"
+      character: "Gretchen Wieners; Karen Smith"
+    - role: "Replacement Performer"
+      name: "Ashley De La Rosa"
+      person_id: "pbp-ashleydelarosa"
+      character: "Gretchen Wieners; Regina George"
+    - role: "Replacement Performer"
+      name: "Cailen Fu"
+      person_id: "pbp-cailenfu"
+      character: "Gretchen Wieners; Regina George"
+    - role: "Replacement Performer"
+      name: "Curtis Holland"
+      person_id: "20134"
+      character: "Mr. Duvall"
+    - role: "Replacement Performer"
+      name: "Maria Briggs"
+      person_id: "pbp-mariabriggs"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Patrick Garr"
+      person_id: "pbp-patrickgarr"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Aaron Alcaraz"
+      person_id: "pbp-aaronalcaraz"
+      character: "Swing; Kevin Gnapoor"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-03-18"
@@ -1031,12 +1609,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No closing date recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1075,12 +1650,13 @@ Directed and choreographed by Casey Nicholaw, and produced by Lorne Michaels, th
 | --- | --- |
 | Opened | 2018-04-08 |
 | Previewed from | 2018-03-12 |
-| Closed | open-ended |
-| Performances | unknown |
+| Previews | unknown |
+| Closed | 2020-03-11 |
+| Performances | 833 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | August Wilson Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -1091,7 +1667,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aaron Samuels | Kyle Selig |
+| Art Student; Ensemble | Kevin Csolak |
+| Art Student; Ensemble | DeMarius R. Copes |
 | Cady Heron | Erika Henningsen |
+| Coach Carr; Mathletes Moderator; Ensemble | Myles McHale |
 | Damian Hubbard | Grey Henson |
 | Ensemble | Stephanie Bissonnette |
 | Ensemble | Zurin Villanueva |
@@ -1108,29 +1687,100 @@ No pre-Broadway engagement recorded.
 | Ensemble | Becca Petersen |
 | Ensemble | Ben Cook |
 | Ensemble | Riza Takahashi |
+| Ensemble | Kamille Upshaw-Darrington |
+| Ensemble | Stephanie Lynn Bissonnette |
 | Gretchen Weiners | Tee Boyich |
 | Gretchen Weiners | Ashley Park |
+| Gretchen Wieners | Ashley Park |
 | Janis Sarkisian | Barrett Wilbert Weed |
 | Karen Smith | Kate Rockwell |
 | Kevin Gnapoor | Cheech Manohar |
+| Marwan Jitla; Art Student; Ensemble | Nikhil Saboo |
 | Mr. Duvall | Rick Younger |
+| Mr. Heron; Ensemble | Brendon Stimson |
+| Mrs. Heron; Ms. Norbury; Mrs. George | Kerry Butler |
 | Ms. Norbury | Kerry Butler |
 | Performer | Talya Groves |
 | Performer | Brittany Nicholas |
 | Performer | Chris Medlin |
 | Performer | Iain Young |
 | Regina George | Taylor Louderman |
+| Tyler Kimble; Ensemble | Ben Cook |
+| Unnamed role | Catherine Brunell |
+| Unnamed role | Ezra Knight |
+| Unnamed role | Jennifer Simard |
+| Unnamed role | Krystina Alabado |
+| Unnamed role | Cameron Dallas |
+| Unnamed role | Chad Burris |
+| Unnamed role | Laura Leigh Turner |
+| Unnamed role | Olivia Kaufmann |
+| Unnamed role | Reneé Rapp |
+| Unnamed role | Sabrina Carpenter |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aaron Samuels | Curtis Holland | Understudy/Swing |
+| Aaron Samuels | Kevin Csolak | Understudy/Swing |
+| Cady Heron; Regina George; Karen Smith | Jonalyn Saxer | Understudy/Swing |
+| Damian Hubbard | DeMarius R. Copes | Understudy/Swing |
+| Damian Hubbard; Mr. Duvall | Brendon Stimson | Understudy/Swing |
+| Gretchen Wieners; Karen Smith | Zurin Villanueva | Understudy/Swing |
+| Janis Sarkisian | Gianna Yanelli | Understudy/Swing |
+| Janis Sarkisian | Riza Takahashi | Understudy/Swing |
+| Janis Sarkisian; Cady Heron; Mrs. Heron; Ms. Norbury; Mrs. George; Gretchen Wieners | Tee Boyich | Understudy/Swing |
+| Kevin Gnapoor | Nikhil Saboo | Understudy/Swing |
+| Mr. Duvall | Myles McHale | Understudy/Swing |
+| Mrs. Heron; Ms. Norbury; Mrs. George | Devon Hadsell | Understudy/Swing |
+| Swing | Brittany Nicholas | Understudy/Swing |
+| Swing | Iain Young | Understudy/Swing |
+| Swing; Cady Heron | Becca Petersen | Understudy/Swing |
+| Swing; Kevin Gnapoor | Chris Medlin | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aaron Samuels | Brendon Stimson | Replacement Performer |
+| Art Student; Ensemble | Kevin Cosculluela | Replacement Performer |
+| Art Student; Ensemble | Pascal Pastrana | Replacement Performer |
+| Art Student; Ensemble; Martin Jitla; Kevin Gnapoor | Daryl Tofa | Replacement Performer |
+| Art Student; Ensemble; Swing | Daniel Switzer | Replacement Performer |
+| Art Student; Ensemble; Swing; Damian Hubbard | Darius Barnes | Replacement Performer |
+| Art Student; Ensemble; Tyler Kimble; Aaron Samuels | Jake Swain | Replacement Performer |
+| Cady Heron; Janis Sarkisian; Mrs. George; Mrs. Heron; Ms. Norbury | Danielle Wade | Replacement Performer |
+| Cady Heron; Janis Sarkisian; Mrs. George; Mrs. Heron; Ms. Norbury | Olivia Kaufmann | Replacement Performer |
+| Coach Carr; Ensemble; Mathletes Moderator | Teddy Toye | Replacement Performer |
+| Damian Hubbard | Iain Young | Replacement Performer |
+| Ensemble | Morgan Harrison | Replacement Performer |
+| Ensemble | Christine Shepard | Replacement Performer |
+| Ensemble | Sasha Hollinger | Replacement Performer |
+| Ensemble; Janis Sarkisian | Lily Kaufmann | Replacement Performer |
+| Ensemble; Karen Smith | Becca Petersen | Replacement Performer |
+| Ensemble; Mr. Heron | Tovi Wayne | Replacement Performer |
+| Ensemble; Mr. Heron; Damian Hubbard | Drew Redington | Replacement Performer |
+| Ensemble; Ms. Duvall | Bria Jené Williams | Replacement Performer |
+| Ensemble; Swing; Janis Sarkisian | Ixchel Cuellar | Replacement Performer |
+| Gretchen Wieners; Karen Smith | Devon Hadsell | Replacement Performer |
+| Gretchen Wieners; Regina George | Ashley De La Rosa | Replacement Performer |
+| Gretchen Wieners; Regina George | Cailen Fu | Replacement Performer |
+| Mr. Duvall | Curtis Holland | Replacement Performer |
+| Swing | Maria Briggs | Replacement Performer |
+| Swing | Patrick Garr | Replacement Performer |
+| Swing; Kevin Gnapoor | Aaron Alcaraz | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Elizabeth Doran, Meg Zervoulis |
+| Conductor | Mary Mitchell Campbell |
+| Dance and Incidental Music Arrangements | Glen Kelly |
+| Orchestrations | John Clancy |
+| Vocal Arrangements | Jeff Richmond, Mary Mitchell Campbell, Natalie Tenenbaum |
 | composer | Jeff Richmond |
 | lyricist | Nell Benjamin |
 | music director | Mary Mitchell Campbell |
@@ -1140,12 +1790,32 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | John MacInnis |
+| Associate Director | Casey Hushion |
+| Choreographer | Casey Nicholaw |
+| Director | Casey Nicholaw |
+| Fight Director | Thomas Schall |
 | director/choreographer | Casey Nicholaw |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | AC Gottlieb |
+| Assistant Lighting Designer | Jon Goldman |
+| Assistant Scenic Designer | Gabriel Firestone, Stephen Davan |
+| Assistant Sound Designer | Mike Tracey |
+| Associate Costume Designer | Tricia Barsamian |
+| Associate Lighting Designer | Joel Shier |
+| Associate Scenic Designer | Orit Jacoby Carroll |
+| Associate Sound Designer | Cody Spencer |
+| Associate Video Designer | Ash J Woodward |
+| Costume Design | Gregg Barnes |
+| Hair Design | Josh Marquette |
+| Lighting Design | Kenneth Posner |
+| Make-Up Design | Milagros Medina Cerdeira |
+| Scenic Design | Scott Pask |
+| Sound Design | Brian Ronan |
 | costume designer | Gregg Barnes |
 | hair designer | Josh Marquette |
 | lighting designer | Kenneth Posner |
@@ -1158,6 +1828,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Associate Company Manager | Alexa Bishop, Brittany Weber |
+| Associate Producer | Caroline Maroney, Micah Frank |
+| Casting | Bethany Knox, Telsey + Company |
+| Company Manager | Adam Jackson, Brittany Weber, Daniel Hoyos |
+| Digital Marketing | Situation Interactive |
+| Executive Producer | David Turner |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Heath Schwartz, Michelle Farabaugh |
+| Producer | Ars Nova, Benjamin Lowy &amp; Adrian Salpeter, Berlind Productions, Christine Schwarzman, JAM Theatricals, James L Nederlander, John Gore Organization, Lorne Michaels, Marisa Sechrest, Paramount Pictures Corporation, Robert Greenblatt, Roy Furman, Ruth Hendel, Scott M. Delman, Sonia Friedman, Steve Burke, Stuart Thompson, Universal Theatrical Group |
 | associate producer | Caroline Maroney |
 | casting | Bethany Knox C.S.A. |
 | executive producer | David Turner |
@@ -1168,16 +1848,50 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lauren Juengel, Samantha Preiss |
+| Production Stage Manager | Holly R. Coombs |
+| Stage Manager | Lauren Juengel, McKenzie Murphy |
 | production stage manager | Holly Coombs |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Benjamin Campbell |
+| Cello/Librarian | Summer Boggess |
+| Drums | Jon Epcar |
+| Guitar 1 | Ben Butler |
+| Guitar 2 | Matt Beck |
+| Percussion | Shane Shanahan |
+| Trombone | James Rogers |
+| Trumpet | Matt Owens |
+| Violin/Viola | Caleb Burhans, Monica K. Davis |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Abelton Live/Max Systems Programmer | Christopher D. Petti |
+| Assistant Dance Captain | Becca Petersen, Iain Young |
+| Based on the film Mean Girls | Paramount Pictures Corporation |
+| Book | Tina Fey |
+| Co-Video Design | Adam Young, Finn Ross |
+| Dance Captain | Becca Petersen, Brendon Stimson |
+| Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
+| Fight Captain | Chris Medlin, Iain Young |
+| General Management | Adam J Miller, Rebecca Habel, Thompson Turner Productions |
+| Key 1 | Natalie Tenenbaum |
+| Key 2 | Elizabeth Doran, Meg Zervoulis |
+| Key 3 | Mary Mitchell Campbell |
+| Lyrics | Nell Benjamin |
+| Music | Jeff Richmond |
+| Music Coordinator | Howard Joines |
+| Music Copying | Alden Terry, Emily Grishman, Emily Grishman Music Preparation |
+| Music Direction | Mary Mitchell Campbell |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus, Mary Ellen Matthews |
+| Reed 1 | Steven Kenyon |
+| Reed 2 | Jack Bashkow, Neil Johnson |
 | additional music arrangements | Jeff Richmond |
 | bookwriter | Tina Fey |
 | music coordinator | Howard Joines |
@@ -1235,13 +1949,9 @@ After the winter break, Cady is the new "Queen Bee", leading Karen and Gretchen 
 
 ## Data Gaps
 
-- No closing date recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

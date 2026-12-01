@@ -45,12 +45,25 @@ people:
       role: "lighting designer"
       name: "Leo B Meyer"
       person_id: "66033"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leo B Meyer"
+      person_id: "66033"
   producers:
     - role: "producer"
       name: "Greer Garson"
       person_id: "41871"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
+      name: "Greer Garson"
+      person_id: "41871"
   crew:
     - role: "production stage manager"
+      name: "Larry Bussard"
+      person_id: "64660"
+    - role: "Production Stage Manager"
       name: "Larry Bussard"
       person_id: "64660"
   orchestra: []
@@ -116,6 +129,7 @@ sources:
 | --- | --- |
 | Opened | 1981-05-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1981-05-31 |
 | Performances | 22 |
 | Intermissions | 0 |
@@ -139,6 +153,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -151,12 +169,18 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Leo B Meyer |
 | lighting designer | Leo B Meyer |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Company Manager | Arthur Cantor |
+| General Manager | Harvey Elliott |
+| Press Representative | Arthur Cantor Associates, Arthur Solomon |
+| Producer | Arthur Cantor, Greer Garson |
 | advertising | Jon Wilner |
 | general manager | Harvey Elliott |
 | press representative | Arthur Solomon |
@@ -166,6 +190,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Larry Bussard |
 | production stage manager | Larry Bussard |
 
 ## Orchestra

@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-10-09"
-  closing: null
+  closing: "1928-10-31"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Hampden's Theatre"
       city: "New York"
       start: "1928-10-09"
-      end: null
+      end: "1928-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -324,6 +324,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Assaji; An Old Leper"
+      performer: "Thomas Gomez"
+      person_id: "104488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Purna; Radha"
+      performer: "Evelyn Goodrich"
+      person_id: "32886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vappa; Another Astrologer"
+      performer: "Gordon Hart"
+      person_id: "41290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queen Maya; Sujata"
+      performer: "Mabel Moore"
+      person_id: "71054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ormuzd"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Devadatta, Prince of Koli"
+      performer: "Lou Polan"
+      person_id: "68924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Asita; Mohanna"
+      performer: "William Sauter"
+      person_id: "111455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nautch Girl"
+      performer: "Isabel Stuart Hill"
+      person_id: "48943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Monk; Merchant"
+      performer: "Joseph Milton"
+      person_id: "59857"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -336,7 +399,18 @@ people:
       role: "director (staging)"
       name: "Walter Hampden"
       person_id: "109095"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Walter Hampden"
+      person_id: "109095"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ruth St Denis"
+      person_id: "97426"
+  producers:
+    - role: "Producer"
+      name: "Walter Hampden"
+      person_id: "109095"
   crew: []
   orchestra: []
   replacements: []
@@ -373,7 +447,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -403,12 +476,13 @@ sources:
 | --- | --- |
 | Opened | 1928-10-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-10-31 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Hampden's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -421,15 +495,19 @@ No pre-Broadway engagement recorded.
 | A Citizen | Edwin Ross Jr. |
 | A Hermit | Jan Lindermann |
 | A Hillman | M D'Arcy |
+| A Monk; Merchant | Joseph Milton |
 | A Page | Omar Le Gant |
 | An Attendant | William Thornton |
 | An Old Leper | S Thomas Gomez |
 | An Outcaste Woman | Kate Mayhew |
 | Ananda | Charles Quigley |
 | Another Astrologer | Gordon Hart |
+| Asita; Mohanna | William Sauter |
+| Assaji; An Old Leper | Thomas Gomez |
 | Bhadya | Franklin Salisbury |
 | Channa | Ernest Rowan |
 | Chitra | Eleanor Mish |
+| Devadatta, Prince of Koli | Lou Polan |
 | Devadatta, Prince of Koli | Louis Polan |
 | Draupadi | Caroline Meade |
 | Gunga | Beatrice Maude |
@@ -444,18 +522,23 @@ No pre-Broadway engagement recorded.
 | Nautch Girl | Sri Ragini |
 | Nautch Girl | Harriet Ingersoll |
 | Nautch Girl | Isabel S Hill |
+| Nautch Girl | Isabel Stuart Hill |
 | Nautch Girl | Anne Mitchell |
 | Noble | Forrest Gains |
 | Noble | Norbert Cameron |
 | Ormuzd | Le Roi Operti |
+| Ormuzd | LeRoi Operti |
 | Prajapati | Judith Lowry |
 | Purna | Evelyn Goodrich |
+| Purna; Radha | Evelyn Goodrich |
 | Queen Maya | Mabel Moore |
+| Queen Maya; Sujata | Mabel Moore |
 | Rahula | Freddie Stange |
 | Shivamangala | C Norman Hammond |
 | Siddartha, Prince of the Sakyas | Walter Hampden |
 | Soldiers | Francis Dears |
 | Soldiers | Philip Jones |
+| Vappa; Another Astrologer | Gordon Hart |
 | Visvamitra | Cecil Yapp |
 | Water Bearer | Stephen Irving |
 | Water Bearer | Richard Lawrence |
@@ -467,6 +550,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -475,6 +562,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ruth St Denis |
+| Staging | Walter Hampden |
 | choreographer | Ruth St Denis |
 | director (staging) | Walter Hampden |
 
@@ -484,7 +573,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Walter Hampden |
 
 ## Stage Crew
 
@@ -498,6 +589,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Georgina Jones Walton |
 | playwright | Georgina Jones Walton |
 
 ## Box Office
@@ -518,7 +610,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

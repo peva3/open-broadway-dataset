@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-11-18"
-  closing: null
+  closing: "1927-12-01"
 counts:
   previews: null
   performances: 22
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "American Laboratory"
+    - name: "American Laboratory Theatre"
       city: "New York"
       start: "1927-11-18"
-      end: null
+      end: "1927-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Don Pedro"
+      performer: "Robert Gordon"
+      person_id: "pbp-robertgordon"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,47 +171,34 @@ people:
       role: "director (staging)"
       name: "Richard Boleslavsky"
       person_id: "92538"
+    - department: "direction"
+      role: "Staging"
+      name: "Richard Boleslavsky"
+      person_id: "92538"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Four American Laboratory Theatre Company"
+      person_id: "pbp-thefouramericanlaboratorytheatrecompany"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2026-11-01"
-  last_week: "2026-11-22"
-  weeks: 4
-  total_gross: 7124656
-  total_attendance: 37652
-  total_performances: 5
-  average_ticket: 189.22
-  average_capacity_pct: 100.2
-  best_week: "2026-11-15"
-  best_week_gross: 2352287
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2026-11-01"
-      gross: 358262
-      attendance: 1503
-      capacity_pct: 100.0
-      performances: 0
-    - week: "2026-11-08"
-      gross: 2340819
-      attendance: 12050
-      capacity_pct: 100.22
-      performances: 0
-    - week: "2026-11-15"
-      gross: 2352287
-      attendance: 12040
-      capacity_pct: 100.13
-      performances: 0
-    - week: "2026-11-22"
-      gross: 2073288
-      attendance: 12059
-      capacity_pct: 100.29
-      performances: 5
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Much Ado About Nothing"
   url: "https://en.wikipedia.org/wiki/Much_Ado_About_Nothing"
@@ -221,12 +215,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -244,14 +239,11 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Much Ado About Nothing
 
-*Revival play · opened 18 November 1927 at the American Laboratory, New York*
+*Revival play · opened 18 November 1927 at the American Laboratory Theatre, New York*
 
 ## Summary
 
@@ -265,12 +257,13 @@ Through "noting" (sounding like "nothing" and meaning gossip, rumour, overhearin
 | --- | --- |
 | Opened | 1927-11-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-12-01 |
 | Performances | 22 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | American Laboratory, New York |
-| Status | open-ended |
+| Broadway theatre | American Laboratory Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -289,6 +282,7 @@ No pre-Broadway engagement recorded.
 | Dogberry | Thomas Hayes |
 | Don John | Herbert V Gellendre |
 | Don Pedro | "i" Robert Gordon |
+| Don Pedro | Robert Gordon |
 | Friar Francis | Robert Parsons |
 | Hero | Martha Johnson |
 | Leonato | Joaquin Souther |
@@ -305,6 +299,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -313,6 +311,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Richard Boleslavsky |
 | director (staging) | Richard Boleslavsky |
 
 ## Design
@@ -323,6 +322,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Four American Laboratory Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -337,23 +337,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 4 |
-| First report | 2026-11-01 |
-| Last report | 2026-11-22 |
-| Total gross | $7,124,656 |
-| Paid attendance | 37,652 |
-| Reported performances | 5 |
-| Average ticket | $189.22 |
-| Average capacity | 100.2% |
-| Best week | 2026-11-15 · $2,352,287 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -369,20 +358,19 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Much Ado About Nothing](https://en.wikipedia.org/wiki/Much_Ado_About_Nothing) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

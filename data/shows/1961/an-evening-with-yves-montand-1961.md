@@ -45,8 +45,20 @@ people:
       role: "conductor"
       name: "Bob Castella"
       person_id: "11957"
+    - department: "music"
+      role: "Conductor"
+      name: "Bob Castella"
+      person_id: "11957"
+    - department: "direction"
+      role: "Staging"
+      name: "Yves Montand"
+      person_id: "112367"
     - department: "design"
       role: "lighting designer"
+      name: "Yves Montand"
+      person_id: "112367"
+    - department: "design"
+      role: "Lighting Design"
       name: "Yves Montand"
       person_id: "112367"
   producers:
@@ -59,8 +71,14 @@ people:
     - role: "producer (in association with)"
       name: "Inc. Salle Productions"
       person_id: "97850"
+    - role: "Producer"
+      name: "Norman Granz"
+      person_id: "85410"
   crew:
     - role: "stage manager"
+      name: "John Effrat"
+      person_id: "57372"
+    - role: "Production Stage Manager"
       name: "John Effrat"
       person_id: "57372"
   orchestra:
@@ -83,6 +101,30 @@ people:
     - instrument: "accordion"
       performer: "Robert Creash"
       person_id: "93931"
+      chair: null
+    - instrument: "Accordion"
+      performer: "Robert Creash"
+      person_id: "93931"
+      chair: null
+    - instrument: "Bass"
+      performer: "Al Hall"
+      person_id: "pbp-alhall"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Edmund Hall"
+      person_id: "27311"
+      chair: null
+    - instrument: "Drums"
+      performer: "Charles Persip"
+      person_id: "16830"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jim Hall"
+      person_id: "55484"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Morty Trautman"
+      person_id: "81963"
       chair: null
   replacements: []
 box_office:
@@ -145,6 +187,7 @@ sources:
 | --- | --- |
 | Opened | 1961-10-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-12-16 |
 | Performances | 55 |
 | Intermissions | 1 |
@@ -168,26 +211,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Bob Castella |
 | conductor | Bob Castella |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Yves Montand |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Yves Montand |
 | lighting designer | Yves Montand |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Roy A Somlyo |
+| Press Representative | Martin Shwartz, Richard Maney |
+| Producer | Norman Granz |
 | general manager | Roy A Somlyo |
 | press | Martin Shwartz |
 | producer | Norman Granz |
@@ -197,12 +251,19 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Effrat |
 | stage manager | John Effrat |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Accordion | Robert Creash |
+| Bass | Al Hall |
+| Clarinet | Edmund Hall |
+| Drums | Charles Persip |
+| Guitar | Jim Hall |
+| Trombone | Morty Trautman |
 | accordion | Robert Creash |
 | clarinet | Edmund Hall |
 | drums | Charles Persip |
@@ -211,7 +272,40 @@ No direction and choreography credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| "Barbara" poem | Jacques Prévert |
+| "Battling Joe" lyrics | Jean Guigo |
+| "Battling Joe" music | Louis Gaste |
+| "C'est A L'aube" lyrics | Flavien Monod |
+| "C'est A L'aube" music | Philippe Gerard |
+| "Dis-Moi Jo" lyrics | Jean Cosmos |
+| "Dis-Moi Jo" music | Henri Crolla |
+| "Flamenco of Paris" music and lyrics | Leo Ferre |
+| "Gilet Raye" and "Le Carrosse" lyrics | Henri Contet |
+| "Gilet Raye" music | R. S. Louiguy |
+| "I've Grown Accustomed To Her Face" lyrics | Alan Jay Lerner |
+| "I've Grown Accustomed To Her Face" music | Frederick Loewe |
+| "Il Fait Des....Le Fanatique Du Jazz" music | Edouard Chekle |
+| "Je Suis Venu A Pieds" and "A Paris" music and lyrics | Francis Lemarque |
+| "Just in Time" Music | Jule Styne |
+| "Just in Time" lyrics | Adolph Green, Betty Comden |
+| "La Marie Vison" lyrics | Roger Varnay |
+| "La Marie Vison" music | Marc Heyral |
+| "La Tete A L'ombre" music and lyrics | Paul Misraki |
+| "Les Grands Boulevards" lyrics | Jacques Plante |
+| "Les Grands Boulevards" music | Norbert Glanzberg |
+| "Mais Qu'est-ce Que J'ai?" and "Il Fait Des....Le Fanatique Du Jazz" lyrics | Edith Piaf |
+| "Mais Qu'est-ce Que J'ai?" music | Henri Betti |
+| "Planter Cafe" lyrics | Eddy Marnay |
+| "Planter Cafe" music | Emil Stern |
+| "Sous Le Ciel De Paris" lyrics | Jean Drejac |
+| "Sous Le Ciel De Paris" music | Hubert Giraud |
+| "Un Garcon Dansait" and "Le Chef D'Orchestre Est Amoureuz" music | Georges Liferman |
+| "Une Demoiselle Sur Une Balancoire" and "Le Carosse" music | Mireille |
+| "Une Demoiselle Sur Une Balancoire" lyrics | Jean Nohain |
+| Produced in Association with | Alexander H Cohen, Jacques Canetti, Salle Productions |
+| Un Garcon Dansait" and "Le Chef D'Orchestre Est Amoureuz" lyrics | Jacques Mareuil |
 
 ## Box Office
 

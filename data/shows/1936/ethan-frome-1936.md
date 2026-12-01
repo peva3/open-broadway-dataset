@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-01-21"
-  closing: null
+  closing: "1936-05-02"
 counts:
   previews: null
   performances: 120
@@ -22,7 +22,7 @@ venues:
     - name: "National Theatre"
       city: "New York"
       start: "1936-01-21"
-      end: null
+      end: "1936-05-02"
       note: null
   pre_broadway:
     flagged: false
@@ -205,6 +205,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dennis Eady"
+      performer: "Thomas Ewell"
+      person_id: "104450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Starkfield"
+      performer: "Virginia Franck"
+      person_id: "107874"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,12 +227,27 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
   crew:
@@ -228,6 +257,15 @@ people:
     - role: "stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "Stage Manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+    - role: "Assistant Stage Manager"
+      name: "George Djimos"
+      person_id: "38615"
+    - role: "Assistant Stage Manager"
+      name: "Don Wayne"
+      person_id: "24136"
   orchestra: []
   replacements: []
 box_office:
@@ -263,7 +301,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -292,12 +329,13 @@ sources:
 | --- | --- |
 | Opened | 1936-01-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-05-02 |
 | Performances | 120 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | National Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -310,6 +348,7 @@ No pre-Broadway engagement recorded.
 | A Young Man | Oliver Barbour |
 | Citizen of Starkfield | Tom Tempest |
 | Citizen of Starkfield | Virgilia Chew |
+| Citizen of Starkfield | Virginia Franck |
 | Citizen of Starkfield | Virginia Frank |
 | Citizen of Starkfield | William Morris |
 | Citizen of Starkfield | Catherine Carey |
@@ -322,6 +361,7 @@ No pre-Broadway engagement recorded.
 | Citizen of Starkfield | Arthur Rosen |
 | Citizen of Starkfield | Pam Lawrence |
 | Citizen of Starkfield | Beatrice Graham |
+| Dennis Eady | Thomas Ewell |
 | Dennis Eady | Tom Ewell |
 | Ed Varnum | Charles Henderson |
 | Ethan Frome | Raymond Massey |
@@ -339,6 +379,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -347,18 +391,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Albert A Cohen |
+| General Manager | Ben A Boyer |
+| Press Representative | Max Gendel, Ted Goldsmith |
+| Producer | Max Gordon |
 | company manager | Albert A Cohen |
 | general manager | Ben A Boyer |
 | press representative | Ted Goldsmith |
@@ -368,6 +419,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Don Wayne, George Djimos |
+| Stage Manager | Karl Nielsen |
 | assistant stage manager | Don Wayne |
 | stage manager | Karl Nielsen |
 
@@ -379,6 +432,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material, Novel | Edith Wharton |
+| Source Material, Previous Dramatization | Lowell Barrington |
+| Writer | Donald Davis, Owen Davis |
 | playwright | Owen Davis |
 
 ## Box Office
@@ -399,7 +455,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

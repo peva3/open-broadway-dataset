@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Imperial Theatre"
+      city: "New York"
+      start: "1937-02-04"
+      end: "1937-05-01"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "National Theatre"
-        city: "Washington"
-        start: "1937-02-04"
-        end: "1937-05-01"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -415,6 +415,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hortense; Mr. Linker"
+      performer: "Mary Jane Barrett"
+      person_id: "75900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lackey; Boy"
+      performer: "Wesley Bender"
+      person_id: "109741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jung-Stilling; Mr. Linker"
+      performer: "George Dobbs"
+      person_id: "38616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Hahn; Dr. Bauer"
+      performer: "Wheeler Dryden"
+      person_id: "109782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess Hahn; Mrs. Thorne"
+      performer: "Edith King"
+      person_id: "27110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Benson; Engelbach"
+      performer: "William Newgord"
+      person_id: "111234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guide; Postillion"
+      performer: "Fred Sherman"
+      person_id: "36635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Larry Douglas"
+      person_id: "64682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Katherine von den Knesebeck"
+      person_id: "pbp-katherinevondenknesebeck"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -431,6 +494,18 @@ people:
       role: "orchestrator"
       name: "William Challis"
       person_id: "110376"
+    - department: "music"
+      role: "Musical Director"
+      name: "Hilding Anderson"
+      person_id: "47050"
+    - department: "music"
+      role: "Orchestration"
+      name: "Hilding Anderson"
+      person_id: "47050"
+    - department: "music"
+      role: "Orchestration"
+      name: "William Challis"
+      person_id: "110376"
     - department: "direction"
       role: "choreographer"
       name: "Chester Hale"
@@ -439,6 +514,14 @@ people:
       role: "director (staging)"
       name: "Hassard Short"
       person_id: "44615"
+    - department: "direction"
+      role: "Staging"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Choreography"
+      name: "Chester Hale"
+      person_id: "17544"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
@@ -447,13 +530,31 @@ people:
       role: "costume designer"
       name: "William Weaver"
       person_id: "111687"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Weaver"
+      person_id: "111687"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Todd Bolender"
+      person_id: "105216"
+      character: "Dancer"
 box_office:
   source: null
   first_week: null
@@ -483,13 +584,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -498,7 +597,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -511,7 +609,7 @@ sources:
 
 # Frederika
 
-*Original musical · opened 04 February 1937 at the National Theatre, Washington*
+*Original musical · opened 04 February 1937 at the Imperial Theatre, New York*
 
 ## Run
 
@@ -519,26 +617,24 @@ sources:
 | --- | --- |
 | Opened | 1937-02-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-05-01 |
 | Performances | 95 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| National Theatre | Washington | 1937-02-04 | 1937-05-01 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Arthur Benson | William Newgord |
+| Arthur Benson; Engelbach | William Newgord |
 | Boy | Ted Daniels |
 | Boy | Walter Lewis |
 | Boy | Wesley Bender |
@@ -547,9 +643,12 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Boy | Gene Greenlaw |
 | Boy | George Sampson |
 | Boy | Jack Phillips |
+| Boy | Larry Douglas |
 | Boy | Lipman Duckat |
 | Boy | Roger Gerry |
 | Captain Knebel | Arthur Vinton |
+| Count Hahn; Dr. Bauer | Wheeler Dryden |
+| Countess Hahn; Mrs. Thorne | Edith King |
 | Countess Scholl | Ulita Torgerson |
 | Dancer | Sonny Quinn |
 | Dancer | Todd Bolender |
@@ -577,12 +676,17 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Girl | Mary Rhodes |
 | Girl | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Girl | Patricia Caron |
+| Girl | Katherine von den Knesebeck |
 | Goethe | Dennis King |
 | Guide | Fred Sherman |
+| Guide; Postillion | Fred Sherman |
 | Herr Gruenwald | Earl McDonald |
+| Hortense; Mr. Linker | Mary Jane Barrett |
 | Jessica Thorne | Mildred Schroeder |
 | Jung-Stilling | George Dobbs |
+| Jung-Stilling; Mr. Linker | George Dobbs |
 | Karl August | Ralph Magelssen |
+| Lackey; Boy | Wesley Bender |
 | Lenz | Ernest Truex |
 | Liselotte | Diana Gaylen |
 | Magda Brion | Rose Winter |
@@ -600,10 +704,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | Todd Bolender | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Hilding Anderson |
+| Orchestration | Hilding Anderson, William Challis |
 | composer | Franz Lehár |
 | lyricist | Fritz Löhner Beda |
 | orchestrator | William Challis |
@@ -612,6 +724,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Chester Hale |
+| Staging | Hassard Short |
 | choreographer | Chester Hale |
 | director (staging) | Hassard Short |
 
@@ -619,6 +733,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Weaver |
+| Scenic Design | Watson Barratt |
 | costume designer | William Weaver |
 | scenic designer | Watson Barratt |
 
@@ -626,6 +742,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -638,7 +755,15 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| American Adaptation | Edward Eliscu |
+| Arrangement, Trio Dance, Acts 1 and 2 | George Dobbs |
+| Lyrics | Edward Eliscu |
+| Music | Franz Lehár |
+| Original German Libretto | Fritz Löhner Beda, Ludwig Herzer |
+| Production Supervisor | Hassard Short |
+| Writer | Franz Lehár |
 
 ## Box Office
 
@@ -659,7 +784,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -668,9 +792,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

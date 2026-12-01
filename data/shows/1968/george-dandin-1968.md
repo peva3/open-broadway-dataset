@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1968-06-27"
       end: "1968-07-14"
@@ -107,12 +107,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Angélique"
+      performer: "Danièle Lebrun"
+      person_id: "21137"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Claude Lochy"
+      person_id: "18793"
+    - department: "music"
+      role: "Incidental Music"
       name: "Claude Lochy"
       person_id: "18793"
     - department: "direction"
@@ -123,14 +134,29 @@ people:
       role: "director"
       name: "Roger Planchon"
       person_id: "95445"
+    - department: "direction"
+      role: "Director"
+      name: "Roger Planchon"
+      person_id: "95445"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jacques Rosner"
+      person_id: "51038"
     - department: "design"
       role: "scenic designer"
+      name: "René Allio"
+      person_id: "92258"
+    - department: "design"
+      role: "Scenic Design"
       name: "René Allio"
       person_id: "92258"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Compagnie du Théâtre de la Cité de Villeurbanne"
+      person_id: "pbp-compagniedutheatredelacitedevilleurbanne"
   crew: []
   orchestra: []
   replacements: []
@@ -188,7 +214,7 @@ sources:
 
 # George Dandin
 
-*Revival play · opened 27 June 1968 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 27 June 1968 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
@@ -196,11 +222,12 @@ sources:
 | --- | --- |
 | Opened | 1968-06-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1968-07-14 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -211,6 +238,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Angélique | Danièle Lebrun |
 | Claudine | Julia Dancourt |
 | Clitandre | Gérard Guillaumat |
 | Colin | Michel Robin |
@@ -229,16 +257,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Claude Lochy |
 | composer (incidental music) | Claude Lochy |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Jacques Rosner |
+| Director | Roger Planchon |
 | associate director | Jacques Rosner |
 | director | Roger Planchon |
 
@@ -246,12 +281,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | René Allio |
 | scenic designer | René Allio |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | Compagnie du Théâtre de la Cité de Villeurbanne |
 | press representative | Sol Jacobson |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -267,6 +305,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Molière |
 | playwright | Molière |
 
 ## Box Office

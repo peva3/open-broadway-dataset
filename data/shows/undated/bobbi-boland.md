@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "never-opened"
 dates:
-  preview_start: null
+  preview_start: "2003-11-04"
   opening: null
   closing: "2003-11-09"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: null
       end: "2003-11-09"
@@ -93,7 +93,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "George McGowan; Sam White"
+      performer: "Richard Hughes"
+      person_id: "92835"
+      covers: null
+      start: null
+      end: null
+    - character: "Roger Boland"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Kim McGowan; Susan Johnson"
+      performer: "Margot White"
+      person_id: "72897"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -103,6 +121,14 @@ people:
       person_id: "21711"
     - department: "direction"
       role: "assistant director"
+      name: "Kappy Kilburn"
+      person_id: "61739"
+    - department: "direction"
+      role: "Director"
+      name: "David Esbjornson"
+      person_id: "21711"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Kappy Kilburn"
       person_id: "61739"
     - department: "design"
@@ -133,7 +159,53 @@ people:
       role: "hair and wig designer"
       name: "Paul Huntley"
       person_id: "87708"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Design"
+      name: "Elizabeth Hope Clancy"
+      person_id: "29609"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Kilgore"
+      person_id: "57885"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Hair Supervisor"
+      name: "Marty Kopulsky"
+      person_id: "75418"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Valerie Marcus Ramshur"
+      person_id: "106616"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Aaron Copp"
+      person_id: "464"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+  producers:
+    - role: "Producer"
+      name: "Joyce Johnson"
+      person_id: "60524"
+    - role: "Original Producer in New York City"
+      name: "Laine Valentino"
+      person_id: "pbp-lainevalentino"
   crew:
     - role: "production stage manager"
       name: "David Hyslop"
@@ -144,6 +216,15 @@ people:
     - role: "production manager"
       name: "Gene O'Donovan"
       person_id: "38003"
+    - role: "Production Manager"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "Production Stage Manager"
+      name: "David Hyslop"
+      person_id: "21874"
+    - role: "Stage Manager"
+      name: "Deirdre McCrane"
+      person_id: "22803"
   orchestra: []
   replacements: []
 box_office:
@@ -177,12 +258,10 @@ recordings: []
 flags:
   - "never-opened"
   - "missing-opening-date"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No opening date in the seed source."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -205,7 +284,7 @@ sources:
 
 # Bobbi Boland
 
-*Original play · opened date unknown at the Cort Theatre (Broadway), New York*
+*Original play · opened date unknown at the Cort Theatre, New York*
 
 ## Summary
 
@@ -216,12 +295,13 @@ Bobbi Boland is a play by Nancy Hasty which premiered Off-Broadway at the Arclig
 | Field | Value |
 | --- | --- |
 | Opened | unknown |
-| Previewed from | — |
+| Previewed from | 2003-11-04 |
+| Previews | unknown |
 | Closed | 2003-11-09 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | never-opened |
 
 ## Pre-Broadway
@@ -246,7 +326,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| George McGowan; Sam White | Richard Hughes | Understudy/Swing |
+| Kim McGowan; Susan Johnson | Margot White | Understudy/Swing |
+| Roger Boland | Tony Carlin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -256,6 +344,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Kappy Kilburn |
+| Director | David Esbjornson |
 | assistant director | Kappy Kilburn |
 | director | David Esbjornson |
 
@@ -263,6 +353,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Valerie Marcus Ramshur |
+| Assistant Lighting Designer | Aaron Copp |
+| Assistant Scenic Designer | Frank McCullough |
+| Assistant Sound Designer | Tony Smolenski IV |
+| Costume Design | Elizabeth Hope Clancy |
+| Hair Supervisor | Marty Kopulsky |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Howell Binkley |
+| Scenic Design | John Arnone |
+| Sound Design | John Kilgore |
 | assistant lighting designer | Aaron Copp |
 | costume designer | Elizabeth Hope Clancy |
 | hair and wig designer | Paul Huntley |
@@ -275,6 +375,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Pat McCorkle |
+| Company Manager | Penelope Daulton |
+| General Manager | Lisa M Poyer, Robert Cole Productions, Inc. |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | The Nancy Richards Group |
+| Original Producer in New York City | Laine Valentino |
+| Press Representative | Carrie Friedman, Don Summa, Rick Miramontez, Tom D'Ambrosio |
+| Producer | Joyce Johnson |
 | advertising | Inc. Spotco |
 | casting | Ltd. Mccorkle Casting |
 | company manager | Penelope Daulton |
@@ -286,6 +395,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Gene O'Donovan |
+| Production Stage Manager | David Hyslop |
+| Stage Manager | Deirdre McCrane |
 | production manager | Gene O'Donovan |
 | production stage manager | David Hyslop |
 | stage manager | Deirdre McCrane |
@@ -298,6 +410,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Deborah Hecht |
+| Pageant Consultant | Ann Willis Ratray |
+| Photographer | Joan Marcus |
+| Writer | Nancy Hasty |
 | dialect coach | Deborah Hecht |
 | pageant consultant | Ann Willis Ratray |
 | playwright | Nancy Hasty |
@@ -326,15 +442,14 @@ The drama heightens because Roger does love his wife, even though he knows he is
 ## Data Gaps
 
 - No opening date in the seed source.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `never-opened`, `missing-opening-date`, `no-understudies`, `no-box-office`
+Flags: `never-opened`, `missing-opening-date`, `no-box-office`
 
 ## Sources
 

@@ -184,7 +184,61 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Swing"
+      performer: "Aurelia Michael"
+      person_id: "7761"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Bruce Sudano; Neil Bogart; Sommelier; Gunther; Andrew Gaines; Doctor"
+      performer: "Jody Reynard"
+      person_id: "56210"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Disco Donna"
+      performer: "Kim Steele"
+      person_id: "63826"
+      covers: null
+      start: null
+      end: null
+    - character: "Diva Donna"
+      performer: "Christina Acosta Robinson"
+      person_id: "17854"
+      covers: null
+      start: null
+      end: null
+    - character: "Disco Donna"
+      performer: "Afra Hines"
+      person_id: "1255"
+      covers: null
+      start: null
+      end: null
+    - character: "Duckling Donna"
+      performer: "Kimberly Dodson"
+      person_id: "63844"
+      covers: null
+      start: null
+      end: null
+    - character: "Duckling Donna"
+      performer: "Wonu Ogunfowora"
+      person_id: "112092"
+      covers: null
+      start: null
+      end: null
+    - character: "Bruce Sudano; Neil Bogart; Sommelier; Gunther"
+      performer: "Drew Wildman Foster"
+      person_id: "pbp-drewwildmanfoster"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrew Gaines; Doctor"
+      performer: "Harris Matthew"
+      person_id: "pbp-harrismatthew"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -196,6 +250,30 @@ people:
       role: "music supervisor"
       name: "Ron Melrose"
       person_id: "95652"
+    - department: "music"
+      role: "Conductor"
+      name: "Taylor Peckham"
+      person_id: "pbp-taylorpeckham"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Debra Barsha"
+      person_id: "pbp-debrabarsha"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ron Melrose"
+      person_id: "95652"
+    - department: "music"
+      role: "Music Director"
+      name: "Victoria Theodore"
+      person_id: "pbp-victoriatheodore"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Bill Brendle"
+      person_id: "pbp-billbrendle"
+    - department: "music"
+      role: "Associate Music Supervisor"
+      name: "Taylor Peckham"
+      person_id: "pbp-taylorpeckham"
     - department: "direction"
       role: "producer (artistic director, la jolla playhouse)"
       name: "Christopher Ashley"
@@ -212,6 +290,26 @@ people:
       role: "choreographer"
       name: "Sergio Trujillo"
       person_id: "99320"
+    - department: "direction"
+      role: "Director"
+      name: "Des McAnuff"
+      person_id: "23162"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sergio Trujillo"
+      person_id: "99320"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Michael Bello"
+      person_id: "pbp-michaelbello"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Katherine Roarty"
+      person_id: "pbp-katherineroarty"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Steve Rankin"
+      person_id: "101574"
     - department: "design"
       role: "sound designer"
       name: "Gareth Owen"
@@ -232,6 +330,70 @@ people:
       role: "projection designer"
       name: "Sean Nieuwenhuis"
       person_id: "99160"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Projection Design"
+      name: "Sean Nieuwenhuis"
+      person_id: "99160"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gareth Owen"
+      person_id: "37598"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Makeup Designer"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Justin Humphres"
+      person_id: "pbp-justinhumphres"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sue Makkoo"
+      person_id: "pbp-suemakkoo"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Desiree Hatfield Buckley"
+      person_id: "pbp-desireehatfieldbuckley"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Rebecca Freund"
+      person_id: "pbp-rebeccafreund"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Lisa Zinni"
+      person_id: "68067"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joe Doran"
+      person_id: "pbp-joedoran"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Liebert"
+      person_id: "60312"
+    - department: "design"
+      role: "Associate Wig & Hair Designer"
+      name: "Ashley Rae Callahan"
+      person_id: "pbp-ashleyraecallahan"
   producers:
     - role: "executive producer"
       name: "Dana Sherman"
@@ -242,9 +404,144 @@ people:
     - role: "producer"
       name: "Lawrence S Toppall"
       person_id: "65381"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Electronic Music Producer"
+      name: "Bill Brendle"
+      person_id: "pbp-billbrendle"
+    - role: "Producer"
+      name: "Tommy Mottola"
+      person_id: "pbp-tommymottola"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Producer"
+      name: "Steven A. &amp; Alexandra Cohen"
+      person_id: "pbp-stevenaampalexandracohen"
+    - role: "Producer"
+      name: "Thalía Sodi"
+      person_id: "pbp-thaliasodi"
+    - role: "Producer"
+      name: "Courtney Sachs"
+      person_id: "pbp-courtneysachs"
+    - role: "Producer"
+      name: "Ollawood Productions"
+      person_id: "pbp-ollawoodproductions"
+    - role: "Producer"
+      name: "Lawrence S Toppall"
+      person_id: "65381"
+    - role: "Producer"
+      name: "Rodney Rigby"
+      person_id: "95318"
+    - role: "Producer"
+      name: "Morris Goldfarb"
+      person_id: "pbp-morrisgoldfarb"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Universal Music Group"
+      person_id: "106437"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Executive Producer"
+      name: "Dana Sherman"
+      person_id: "20810"
+    - role: "Creative Producer"
+      name: "Lauren Mitchell"
+      person_id: "65083"
+    - role: "Originating Producer"
+      name: "LaJolla Playhouse"
+      person_id: "64469"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Andrew Neal"
+      person_id: "4769"
+    - role: "Stage Manager"
+      name: "Lucy Kennedy"
+      person_id: "pbp-lucykennedy"
+    - role: "Assistant Stage Manager"
+      name: "Samantha Preiss"
+      person_id: "pbp-samanthapreiss"
+    - role: "Production Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Assistant Stage Manager"
+      name: "Ayisha Hunt"
+      person_id: "pbp-ayishahunt"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Taylor Peckham"
+      person_id: "pbp-taylorpeckham"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Debra Barsha"
+      person_id: "pbp-debrabarsha"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Courtnee Roze"
+      person_id: "pbp-courtneeroze"
+      chair: null
+    - instrument: "Drums"
+      performer: "Rosa Avila"
+      person_id: "pbp-rosaavila"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Victoria Theodore"
+      person_id: "pbp-victoriatheodore"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Michelle Marie Nestor"
+      person_id: "pbp-michellemarienestor"
+      chair: null
+    - instrument: "Bass"
+      performer: "Sherisse Rogers"
+      person_id: "pbp-sherisserogers"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Jeremy King"
+      person_id: "pbp-jeremyking"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Taylor Williams"
+      person_id: "103146"
+      chair: null
+    - instrument: "Assistant Keyboard Programmer"
+      performer: "Tim Crook"
+      person_id: "pbp-timcrook"
+      chair: null
+    - instrument: "Assistant Keyboard Programmer"
+      performer: "Sam Starobin"
+      person_id: "pbp-samstarobin"
+      chair: null
+    - instrument: "Assistant Keyboard Programmer"
+      performer: "Jeffrey Roberts"
+      person_id: "pbp-jeffreyroberts"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Wonu Ogunfowora"
+      person_id: "112092"
+      character: "Disco Donna"
+    - role: "Replacement Performer"
+      name: "Anissa Felix"
+      person_id: "5073"
+      character: "Diva Donna"
+    - role: "Replacement Performer"
+      name: "Kaye Tuckerman"
+      person_id: "pbp-kayetuckerman"
+      character: "Don Engel; Ensemble; Pete Bellotte"
+    - role: "Replacement Performer"
+      name: "Katherine Roarty"
+      person_id: "pbp-katherineroarty"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Kristin Yancy"
+      person_id: "pbp-kristinyancy"
+      character: "Swing; Disco Donna"
+    - role: "Replacement Performer"
+      name: "Judith Franklin"
+      person_id: "60695"
+      character: "Swing; Diva Donna"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-04-01"
@@ -503,12 +800,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -548,6 +842,7 @@ The musical made its premiere at the La Jolla Playhouse in November 2017 and ope
 | --- | --- |
 | Opened | 2018-04-23 |
 | Previewed from | 2018-03-28 |
+| Previews | unknown |
 | Closed | 2018-12-30 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -590,12 +885,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrew Gaines; Doctor | Harris Matthew | Understudy/Swing |
+| Bruce Sudano; Neil Bogart; Sommelier; Gunther | Drew Wildman Foster | Understudy/Swing |
+| Disco Donna | Afra Hines | Understudy/Swing |
+| Diva Donna | Christina Acosta Robinson | Understudy/Swing |
+| Duckling Donna | Wonu Ogunfowora | Understudy/Swing |
+| Duckling Donna | Kimberly Dodson | Understudy/Swing |
+| Swing | Aurelia Michael | Understudy/Swing |
+| Swing; Bruce Sudano; Neil Bogart; Sommelier; Gunther; Andrew Gaines; Doctor | Jody Reynard | Understudy/Swing |
+| Swing; Disco Donna | Kim Steele | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Disco Donna | Wonu Ogunfowora | Replacement Performer |
+| Diva Donna | Anissa Felix | Replacement Performer |
+| Don Engel; Ensemble; Pete Bellotte | Kaye Tuckerman | Replacement Performer |
+| Swing | Katherine Roarty | Replacement Performer |
+| Swing; Disco Donna | Kristin Yancy | Replacement Performer |
+| Swing; Diva Donna | Judith Franklin | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Debra Barsha |
+| Associate Music Supervisor | Taylor Peckham |
+| Conductor | Taylor Peckham |
+| Music Director | Victoria Theodore |
+| Orchestrations | Bill Brendle, Ron Melrose |
 | composer & lyricist | Donna Summer |
 | music supervisor | Ron Melrose |
 
@@ -603,6 +924,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Katherine Roarty |
+| Assistant Director | Michael Bello |
+| Choreographer | Sergio Trujillo |
+| Director | Des McAnuff |
+| Fight Director | Steve Rankin |
 | choreographer | Sergio Trujillo |
 | director | Des McAnuff |
 | producer (artistic director, la jolla playhouse) | Christopher Ashley |
@@ -612,6 +938,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Desiree Hatfield Buckley, Lisa Zinni, Rebecca Freund |
+| Associate Costume Designer | Sue Makkoo |
+| Associate Lighting Designer | Joe Doran, Ryan O'Gara |
+| Associate Scenic Designer | Justin Humphres |
+| Associate Sound Designer | Josh Liebert |
+| Associate Wig & Hair Designer | Ashley Rae Callahan |
+| Costume Design | Paul Tazewell |
+| Lighting Design | Howell Binkley |
+| Makeup Designer | Joe Dulude II |
+| Projection Design | Sean Nieuwenhuis |
+| Scenic Design | Robert Brill |
+| Sound Design | Gareth Owen |
+| Wig and Hair Design | Charles G LaPointe |
 | costume designer | Paul Tazewell |
 | lighting designer | Howell Binkley |
 | projection designer | Sean Nieuwenhuis |
@@ -622,6 +961,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Associate Company Manager | Kelly Ann Gray |
+| Casting | The TRC Company |
+| Company Manager | Miguel Ortiz |
+| Creative Producer | Lauren Mitchell |
+| Electronic Music Producer | Bill Brendle |
+| Executive Producer | Dana Sherman |
+| General Press Representative | Aperture Public Relations |
+| Originating Producer | LaJolla Playhouse |
+| Press Representative | Adrian Bryan Brown, Melissa Cohen, Susanne Tighe |
+| Producer | Courtney Sachs, James L Nederlander, John Gore Organization, Lawrence S Toppall, Morris Goldfarb, Ollawood Productions, Rodney Rigby, Steven A. &amp; Alexandra Cohen, Thalía Sodi, The+Dodgers, Tommy Mottola, Universal Music Group |
 | executive producer | Dana Sherman |
 | general manager | Dodger Management Group |
 | producer | Lawrence S Toppall |
@@ -629,16 +979,78 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Ayisha Hunt, Samantha Preiss |
+| Production Stage Manager | Andrew Neal, Beverly Jenkins |
+| Stage Manager | Lucy Kennedy |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Keyboard Programmer | Jeffrey Roberts, Sam Starobin, Tim Crook |
+| Associate Keyboard Programmer | Jeremy King, Taylor Williams |
+| Bass | Sherisse Rogers |
+| Drums | Rosa Avila |
+| Guitar | Michelle Marie Nestor |
+| Keyboard | Debra Barsha, Taylor Peckham, Victoria Theodore |
+| Percussion | Courtnee Roze |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| "To Turn the Stone" Soloist | Afra Hines |
+| Adult Dara | Christina Acosta Robinson |
+| Adult Mary Ellen | Anissa Felix |
+| Amanda | Kimberly Dodson |
+| Andrew Gaines | Ken Robinson |
+| Arrangements | Ron Melrose |
+| Assistant Dance Captain | Aurelia Michael |
+| Bob | Rebecca Riker |
+| Book | Colman Domingo, Des McAnuff, Robert Cary |
+| Brian | Drew Wildman Foster |
+| Brooklyn | Wonu Ogunfowora |
+| Bruce Sudano | Jared Zirilli |
+| Creative Consultant for Disco/Hustle | Maria Torres |
+| Dance Captain | Jenny Laroche |
+| David Geffen | Mackenzie Bell |
+| Detective | Mackenzie Bell |
+| Dialect Coach | Charley Layton |
+| Disco Donna | Ariana DeBose |
+| Diva Donna | LaChanze |
+| Doctor | Ken Robinson |
+| Don Engel | Kendal Hartse |
+| Duckling Donna | Storm Lever |
+| Ensemble | Afra Hines, Angelica Beliard, Anissa Felix, Christina Acosta Robinson, Drew Wildman Foster, Harris Matthew, Jenny Laroche, Jessica Rush, Kaleigh Cronin, Kendal Hartse, Kimberly Dodson, Mackenzie Bell, Rebecca Riker, Wonu Ogunfowora |
+| Fight Captain | Drew Wildman Foster |
+| General Management | Dodger Management Group |
+| Giorgio Moroder | Kaleigh Cronin |
+| Gunther | Aaron Krohn |
+| Helmuth Sommer | Drew Wildman Foster |
+| Joyce Bogart | Jessica Rush |
+| Maid | Afra Hines |
+| Mary Gaines | LaChanze |
+| Michael | Afra Hines |
+| Mimi | Storm Lever |
+| Music Coordinator | John Miller |
+| Music Preparation | Anixter Rice Music Services |
+| Music Supervision | Ron Melrose |
+| Neil Bogart | Aaron Krohn |
+| Norman Brokaw | Jenny Laroche |
+| Pastor | Harris Matthew |
+| Pete Bellotte | Kendal Hartse |
+| Production Photographer | Joan Marcus |
+| Production Supervisor | Richard Hester |
+| Promotions | Red Rising Marketing |
+| Sommelier | Aaron Krohn |
+| Songs by | Donna Summer, Giorgio Moroder, Paul Jabara |
+| Story Consultant | Bruce Sudano |
+| Synthesizer Programmer | Randy Cohen |
+| Technical Supervision | Hudson Theatrical Associates |
+| Young Dara | Kimberly Dodson |
+| Young Mary Ellen | Wonu Ogunfowora |
 | bookwriter | Des McAnuff |
 
 ## Box Office
@@ -679,14 +1091,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

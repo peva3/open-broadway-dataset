@@ -128,6 +128,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lavinia"
+      performer: "Jacqueline Ghant Andre"
+      person_id: "50954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucinda Lawrence"
+      performer: "Nancy Carroll"
+      person_id: "pbp-nancycarroll"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily Bland"
+      performer: "Jean Alexander"
+      person_id: "pbp-jeanalexander"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,12 +157,27 @@ people:
       role: "director"
       name: "Julie Berns"
       person_id: "61142"
+    - department: "direction"
+      role: "Director"
+      name: "Julie Berns"
+      person_id: "61142"
     - department: "design"
       role: "scenic designer"
       name: "Leo Kerz"
       person_id: "66098"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leo Kerz"
+      person_id: "66098"
   producers:
     - role: "producer"
+      name: "David Kay"
+      person_id: "21904"
+    - role: "Producer"
       name: "David Kay"
       person_id: "21904"
   crew: []
@@ -209,6 +245,7 @@ sources:
 | --- | --- |
 | Opened | 1948-11-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-11-20 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -229,11 +266,14 @@ No pre-Broadway engagement recorded.
 | Dick Lawrence | Robert White |
 | Edward Lawrence | Herschel Bentley |
 | Emily Bland | Jean Pugsley |
+| Emily Bland | Jean Alexander |
 | Henry Wheeler | St Clair Bayfield |
 | Jack Warren | Stiano Braggiotti |
 | Joe Keneaghan | Ted Plummer |
 | Lavinia | Jacqueline Andre |
+| Lavinia | Jacqueline Ghant Andre |
 | Lucinda Lawrence | "i" Nancy Carroll |
+| Lucinda Lawrence | Nancy Carroll |
 | Milton Rubin | Richy Shawn |
 | Mrs. Rubin | Molly Picon |
 | Sarah Louise | Margaret Draper |
@@ -245,6 +285,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -253,18 +297,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Julie Berns |
 | director | Julie Berns |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Leo Kerz |
+| Scenic Design | Leo Kerz |
 | scenic designer | Leo Kerz |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | David Kay |
 | producer | David Kay |
 
 ## Stage Crew
@@ -279,6 +327,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Julie Berns |
 | playwright | Julie Berns |
 
 ## Box Office

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-11-01"
   opening: "1972-11-14"
   closing: "1972-12-02"
 counts:
-  previews: null
+  previews: 13
   performances: 23
   intermissions: 0
 runtime_minutes: null
@@ -107,7 +107,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Evelyn, TV Hostess; Sister Cecelia"
+      performer: "Joan Pape"
+      person_id: "56001"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mildred Wild"
+      performer: "Doris Roberts"
+      person_id: "24745"
+      covers: null
+      start: null
+      end: null
+    - character: "Bertha Gale; Evelyn, TV Hostess; Helen Wild; Miss Manley; Sister Cecelia"
+      performer: "Anita Dangler"
+      person_id: "5098"
+      covers: null
+      start: null
+      end: null
+    - character: "Carrol Chatham; Louis Garibaldi; Warren, TV Host"
+      performer: "Bill McIntyre"
+      person_id: "11208"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -115,6 +140,14 @@ people:
       role: "director"
       name: "Jeff Bleckner"
       person_id: "54142"
+    - department: "direction"
+      role: "Director"
+      name: "Jeff Bleckner"
+      person_id: "54142"
+    - department: "direction"
+      role: "Special choreography"
+      name: "Edward Roll"
+      person_id: "28256"
     - department: "design"
       role: "costume designer"
       name: "Carrie F Robbins"
@@ -127,6 +160,22 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Hair styles"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer"
       name: "James B McKenzie"
@@ -134,6 +183,12 @@ people:
     - role: "assistant to the producer"
       name: "Linda Ford"
       person_id: "67745"
+    - role: "Producer"
+      name: "James B McKenzie"
+      person_id: "51178"
+    - role: "Producer"
+      name: "Spofford J. Beadle"
+      person_id: "pbp-spoffordjbeadle"
   crew:
     - role: "assistant stage manager"
       name: "Bill McIntyre"
@@ -141,6 +196,12 @@ people:
     - role: "stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "Stage Manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "Assistant Stage Manager"
+      name: "Bill McIntyre"
+      person_id: "11208"
   orchestra: []
   replacements: []
 box_office:
@@ -172,12 +233,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -203,7 +261,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1972-11-14 |
-| Previewed from | — |
+| Previewed from | 1972-11-01 |
+| Previews | 13 |
 | Closed | 1972-12-02 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -221,6 +280,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bertha Gale | Florence Stanley |
 | Carrol Chatham | Neil Flanagan |
+| Evelyn, TV Hostess; Sister Cecelia | Joan Pape |
 | Helen Wild | Elizabeth Wilson |
 | Helen Wild | Anita Dangler |
 | Louis Garibaldi | Pat Corley |
@@ -235,7 +295,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bertha Gale; Evelyn, TV Hostess; Helen Wild; Miss Manley; Sister Cecelia | Anita Dangler | Understudy/Swing |
+| Carrol Chatham; Louis Garibaldi; Warren, TV Host | Bill McIntyre | Understudy/Swing |
+| Mildred Wild | Doris Roberts | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -245,12 +313,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jeff Bleckner |
+| Special choreography | Edward Roll |
 | director | Jeff Bleckner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carrie F Robbins |
+| Hair styles | Ernest Adler |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Santo Loquasto |
 | costume designer | Carrie F Robbins |
 | lighting designer | Thomas Skelton |
 | scenic designer | Santo Loquasto |
@@ -259,6 +333,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| General Manager | Ralph Roseman |
+| General Press Representative | Solters / Sabinson / Roskin Inc. |
+| Press Representative | Sandra Manley |
+| Producer | James B McKenzie, Spofford J. Beadle |
 | advertising | Blaine Thompson |
 | assistant to the producer | Linda Ford |
 | general manager | Ralph Roseman |
@@ -270,6 +349,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bill McIntyre |
+| Stage Manager | Frank Hartenstein |
 | assistant stage manager | Bill McIntyre |
 | stage manager | Frank Hartenstein |
 
@@ -281,6 +362,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Bert Andrews |
+| Special music arrangements | Rudolph Bennett |
+| Special sound | James Reichert |
+| Writer | Paul Zindel |
 | assistant to miss robbins | Karen Roston |
 | assistant to mr. loquasto | Leigh Rand |
 | assistant to mr. skelton | Mark Kruger |
@@ -305,8 +390,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -314,7 +397,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

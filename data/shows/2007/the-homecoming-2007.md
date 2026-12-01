@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-12-04"
   opening: "2007-12-16"
   closing: "2008-04-13"
 counts:
-  previews: null
+  previews: 15
   performances: 137
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2007-12-16"
       end: "2008-04-13"
@@ -93,7 +93,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Max; Sam"
+      performer: "Jarlath Conroy"
+      person_id: "53078"
+      covers: null
+      start: null
+      end: null
+    - character: "Ruth"
+      performer: "Francesca Faridany"
+      person_id: "34904"
+      covers: null
+      start: null
+      end: null
+    - character: "Joey; Lenny; Teddy"
+      performer: "Creighton James"
+      person_id: "20026"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -103,6 +121,18 @@ people:
       person_id: "60342"
     - department: "direction"
       role: "fight director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Joshua Brody"
+      person_id: "60342"
+    - department: "direction"
+      role: "Fight Director"
       name: "Rick Sordelet"
       person_id: "93359"
     - department: "design"
@@ -145,6 +175,34 @@ people:
       role: "assistant scenic designer"
       name: "Tristan Jeffers"
       person_id: "106197"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Anne Kenney"
+      person_id: "5848"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Bridget O'Connor"
+      person_id: "12989"
   producers:
     - role: "assistant producer"
       name: "Ben West"
@@ -155,6 +213,51 @@ people:
     - role: "producer (in association with)"
       name: "Joseph Piacentile"
       person_id: "59917"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Ergo Entertainment"
+      person_id: "pbp-ergoentertainment"
+    - role: "Producer"
+      name: "Barbara Freitag"
+      person_id: "8222"
+    - role: "Producer"
+      name: "Buddy Freitag"
+      person_id: "pbp-buddyfreitag"
+    - role: "Producer"
+      name: "Michael Gardner"
+      person_id: "pbp-michaelgardner"
+    - role: "Producer"
+      name: "Herbert Goldsmith"
+      person_id: "pbp-herbertgoldsmith"
+    - role: "Producer"
+      name: "Terry Schnuck"
+      person_id: "103583"
+    - role: "Producer"
+      name: "Harold Thau"
+      person_id: "43450"
+    - role: "Producer"
+      name: "Michael Filerman"
+      person_id: "78660"
+    - role: "Producer"
+      name: "Lynne Peyser"
+      person_id: "70513"
+    - role: "Producer"
+      name: "Ronald Frankel"
+      person_id: "pbp-ronaldfrankel"
+    - role: "Producer"
+      name: "David Jaroslawicz"
+      person_id: "pbp-davidjaroslawicz"
+    - role: "Assistant Producer"
+      name: "Mark Barber"
+      person_id: "pbp-markbarber"
   crew:
     - role: "stage manager"
       name: "Denise Yaney"
@@ -162,6 +265,12 @@ people:
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
   orchestra: []
   replacements: []
 box_office:
@@ -332,11 +441,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -363,7 +469,7 @@ sources:
 
 # The Homecoming
 
-*Revival play · opened 16 December 2007 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 16 December 2007 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -375,12 +481,13 @@ Set in North London, the play has six characters. Five of these are men of the s
 | Field | Value |
 | --- | --- |
 | Opened | 2007-12-16 |
-| Previewed from | — |
+| Previewed from | 2007-12-04 |
+| Previews | 15 |
 | Closed | 2008-04-13 |
 | Performances | 137 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -405,7 +512,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Joey; Lenny; Teddy | Creighton James | Understudy/Swing |
+| Max; Sam | Jarlath Conroy | Understudy/Swing |
+| Ruth | Francesca Faridany | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -415,6 +530,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Joshua Brody |
+| Director | Daniel Sullivan |
+| Fight Director | Rick Sordelet |
 | assistant director | Joshua Brody |
 | fight director | Rick Sordelet |
 
@@ -422,6 +540,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | Bridget O'Connor |
+| Associate Costume Design | Anne Kenney |
+| Associate Lighting Design | Aaron Spivey |
+| Associate Sound Design | Christopher Cronin |
+| Costume Design | Jess Goldstein |
+| Lighting Design | Kenneth Posner |
+| Sound Design | John Gromada |
 | assistant scenic designer | Tristan Jeffers |
 | assistant sound designer | Bridget O'Connor |
 | associate costume designer | Anne Kenney |
@@ -437,6 +562,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Producer | Mark Barber |
+| Casting | Telsey + Company |
+| Company Manager | Daniel Kuney |
+| General Manager | Albert Poland |
+| Marketing | HHC Marketing |
+| Press Representative | Elon Rutberg, Irene Gandy, Jeffrey Richards Associates, Judith Hansen, Noah Himmelstein, Rachel Murch |
+| Producer | Barbara Freitag, Buddy Freitag, David Jaroslawicz, Ergo Entertainment, Harold Thau, Herbert Goldsmith, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Lynne Peyser, Michael Filerman, Michael Gardner, Ronald Frankel, Terry Schnuck |
 | advertising | Inc. Serino Coyne |
 | assistant producer | Ben West |
 | company manager | Daniel Kuney |
@@ -451,6 +584,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Roy Harris |
+| Stage Manager | Denise Yaney |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
 
@@ -462,6 +597,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Design | Tristan Jeffers |
+| Associate Set Design | Nick Francone |
+| Dialect Coach | Elizabeth Smith |
+| Photographer | Scott Landis |
+| Playwright | Harold Pinter |
+| Produced in Association with | Joseph Piacentile |
+| Properties Coordinator | Kathy FabianPropstar |
+| Set Design | Eugene Lee |
+| Special Promotions | TMG - The Marketing Group |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | associate technical supervisor | Sam Ellis |
 | dialect coach | Elizabeth Smith |
 | playwright | Harold Pinter |
@@ -511,13 +656,9 @@ Much sexual tension occurs as Ruth teases Teddy's brothers and father, and the m
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

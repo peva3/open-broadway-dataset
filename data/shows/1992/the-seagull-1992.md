@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-11-17"
   opening: "1992-11-29"
   closing: "1993-01-10"
 counts:
-  previews: null
+  previews: 15
   performances: 49
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1992-11-29"
       end: "1993-01-10"
@@ -205,7 +205,67 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Madame Arkadina; Polina"
+      performer: "Delphi Harrington"
+      person_id: "22897"
+      covers: null
+      start: null
+      end: null
+    - character: "Servant"
+      performer: "Emily Baer"
+      person_id: "30663"
+      covers: null
+      start: null
+      end: null
+    - character: "Servant"
+      performer: "Ted Baunson"
+      person_id: "103174"
+      covers: null
+      start: null
+      end: null
+    - character: "Konstantin Treplev"
+      performer: "Bill Camp"
+      person_id: "11069"
+      covers: null
+      start: null
+      end: null
+    - character: "Servant"
+      performer: "Roslyn Cohn"
+      person_id: "96363"
+      covers: null
+      start: null
+      end: null
+    - character: "Medvedenko; The Cook; Yakov"
+      performer: "William Leone"
+      person_id: "111067"
+      covers: null
+      start: null
+      end: null
+    - character: "Masha"
+      performer: "Elizabeth Marvel"
+      person_id: "29670"
+      covers: null
+      start: null
+      end: null
+    - character: "Shamrayev; Sorin"
+      performer: "Rand Mitchell"
+      person_id: "91279"
+      covers: null
+      start: null
+      end: null
+    - character: "Trigorin"
+      performer: "Tom Stechschulte"
+      person_id: "105624"
+      covers: null
+      start: null
+      end: null
+    - character: "Nina"
+      performer: "Daisy White"
+      person_id: "20499"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -213,8 +273,16 @@ people:
       role: "composer (incidental music)"
       name: "Peter Kater"
       person_id: "89264"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Peter Kater"
+      person_id: "89264"
     - department: "direction"
       role: "director"
+      name: "Marshall W Mason"
+      person_id: "75007"
+    - department: "direction"
+      role: "Director"
       name: "Marshall W Mason"
       person_id: "75007"
     - department: "design"
@@ -237,6 +305,30 @@ people:
       role: "sound designer"
       name: "Stewart Werner"
       person_id: "101766"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Design"
+      name: "Laura Crow"
+      person_id: "64883"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "Stewart Werner"
+      person_id: "101766"
+    - department: "design"
+      role: "Sound Design"
+      name: "Chuck London"
+      person_id: "18221"
+    - department: "design"
+      role: "Hair Design"
+      name: "Robert Fama"
+      person_id: "94086"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -244,6 +336,12 @@ people:
     - role: "executive producer"
       name: "Manny Kladitis"
       person_id: "71881"
+    - role: "Executive Producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "Producer"
+      name: "National Actors Theatre"
+      person_id: "pbp-nationalactorstheatre"
   crew:
     - role: "stage manager"
       name: "Glen Gardali"
@@ -251,6 +349,15 @@ people:
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
+      name: "John M Atherlay"
+      person_id: "58015"
+    - role: "Stage Manager"
+      name: "Glen Gardali"
+      person_id: "40919"
   orchestra: []
   replacements: []
 box_office:
@@ -321,11 +428,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -350,7 +454,7 @@ sources:
 
 # The Seagull
 
-*Revival play · opened 29 November 1992 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 29 November 1992 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -363,12 +467,13 @@ The opening night of the first production was a famous failure. Vera Komissarzhe
 | Field | Value |
 | --- | --- |
 | Opened | 1992-11-29 |
-| Previewed from | — |
+| Previewed from | 1992-11-17 |
+| Previews | 15 |
 | Closed | 1993-01-10 |
 | Performances | 49 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -409,24 +514,46 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Konstantin Treplev | Bill Camp | Understudy/Swing |
+| Madame Arkadina; Polina | Delphi Harrington | Understudy/Swing |
+| Masha | Elizabeth Marvel | Understudy/Swing |
+| Medvedenko; The Cook; Yakov | William Leone | Understudy/Swing |
+| Nina | Daisy White | Understudy/Swing |
+| Servant | Ted Baunson | Understudy/Swing |
+| Servant | Emily Baer | Understudy/Swing |
+| Servant | Roslyn Cohn | Understudy/Swing |
+| Shamrayev; Sorin | Rand Mitchell | Understudy/Swing |
+| Trigorin | Tom Stechschulte | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Peter Kater |
 | composer (incidental music) | Peter Kater |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Marshall W Mason |
 | director | Marshall W Mason |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Laura Crow |
+| Hair Design | Robert Fama |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Marjorie Kellogg |
+| Sound Design | Chuck London, Stewart Werner |
 | costume designer | Laura Crow |
 | hair designer | Robert Fama |
 | lighting designer | Richard Nelson |
@@ -437,6 +564,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Georgianne Walken, Sheila Jaffe |
+| Executive Producer | Manny Kladitis |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR |
+| N.A.T. Advertising | Ziff Marketing |
+| Producer | National Actors Theatre |
 | casting | Georgianne Walken |
 | executive producer | Manny Kladitis |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -447,6 +580,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Harker |
+| Stage Manager | Glen Gardali, John M Atherlay |
 | production stage manager | James Harker |
 | stage manager | Glen Gardali |
 
@@ -458,6 +593,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Bonnie Panson |
+| Technical Advisor | Christopher C Smith |
+| Translator | David French |
+| Writer | Anton Chekhov |
 | production supervisor | Bonnie Panson |
 | speech consultant | Robert Williams |
 | technical advisor | Christopher C Smith |
@@ -505,14 +644,10 @@ It is winter two years later, in the drawing room that has been …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

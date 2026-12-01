@@ -142,6 +142,244 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Mary McNamee"
+      person_id: "76098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Virginia Dunning"
+      person_id: "107856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elaine Ivans"
+      person_id: "28887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Norman Miller"
+      person_id: "85456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cecil Clovelly"
+      person_id: "15575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles Collier"
+      person_id: "pbp-charlescollier"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gene Fuller"
+      person_id: "pbp-genefuller"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harvey Collins"
+      person_id: "pbp-harveycollins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie"
+      performer: "Timothy Lynn Kearse"
+      person_id: "105080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ruth McArthur"
+      person_id: "pbp-ruthmcarthur"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Margaret Randall"
+      person_id: "72619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barbara Barton"
+      person_id: "8127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wallis Clark"
+      person_id: "108865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Grace Grinnell"
+      person_id: "pbp-gracegrinnell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jacquelin Daniels"
+      person_id: "pbp-jacquelindaniels"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kathleen McLean"
+      person_id: "pbp-kathleenmclean"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Cooper"
+      person_id: "pbp-bencooper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Wells"
+      person_id: "pbp-paulwells"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Anderson"
+      person_id: "21493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Dimond"
+      person_id: "50196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tommy Dineen"
+      person_id: "pbp-tommydineen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Grinnell"
+      person_id: "pbp-johngrinnell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Frank"
+      person_id: "21739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Garden"
+      person_id: "pbp-davidgarden"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Teddy Casey"
+      person_id: "103332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Donnelly"
+      person_id: "pbp-robertdonnelly"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Dreyfuss"
+      person_id: "78610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jim Christie"
+      person_id: "pbp-jimchristie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Artie Quinn"
+      person_id: "pbp-artiequinn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lily Cahill"
+      person_id: "67642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gertrude Beach"
+      person_id: "40169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pamela Gillespie"
+      person_id: "pbp-pamelagillespie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marianne Byer"
+      person_id: "pbp-mariannebyer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ellen Humphrey"
+      person_id: "pbp-ellenhumphrey"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -154,12 +392,31 @@ people:
       role: "director (staging)"
       name: "Bretaigne Windust"
       person_id: "12773"
+    - department: "direction"
+      role: "Staging"
+      name: "Bretaigne Windust"
+      person_id: "12773"
+    - department: "direction"
+      role: "Production Director"
+      name: "AH Van Buren"
+      person_id: "407"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
+      name: "Oscar Serlin"
+      person_id: "86268"
+    - role: "Producer"
       name: "Oscar Serlin"
       person_id: "86268"
   crew:
@@ -169,6 +426,21 @@ people:
     - role: "assistant stage manager"
       name: "Raymond Moorhead"
       person_id: "91768"
+    - role: "Executive Stage Manager"
+      name: "AH Van Buren"
+      person_id: "407"
+    - role: "Stage Manager"
+      name: "Cecil Clovelly"
+      person_id: "15575"
+    - role: "Assistant Stage Manager"
+      name: "Donald Frank"
+      person_id: "pbp-donaldfrank"
+    - role: "Assistant Stage Manager"
+      name: "Raymond Moorhead"
+      person_id: "91768"
+    - role: "Stage Manager"
+      name: "Charles Collier"
+      person_id: "pbp-charlescollier"
   orchestra: []
   replacements: []
 box_office:
@@ -240,6 +512,7 @@ Life with Father is a 1939 play by Howard Lindsay and Russel Crouse, adapted fro
 | --- | --- |
 | Opened | 1939-11-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-07-12 |
 | Performances | 3,224 |
 | Intermissions | 0 |
@@ -265,10 +538,44 @@ No pre-Broadway engagement recorded.
 | Harlan | Larry Robinson |
 | John | Richard Simon |
 | Maggie | Timothy Kearse |
+| Maggie | Timothy Lynn Kearse |
 | Margaret | Dorothy Bernard |
 | Mary Skinner | Teresa Wright |
 | Nora | Nellie Burt |
 | The Rev. Dr. Lloyd | Richard Sterling |
+| Unnamed role | Teddy Casey |
+| Unnamed role | Virginia Dunning |
+| Unnamed role | Wallis Clark |
+| Unnamed role | Cecil Clovelly |
+| Unnamed role | David Anderson |
+| Unnamed role | David Frank |
+| Unnamed role | Elaine Ivans |
+| Unnamed role | Gertrude Beach |
+| Unnamed role | Jack Dimond |
+| Unnamed role | Lily Cahill |
+| Unnamed role | Margaret Randall |
+| Unnamed role | Mary McNamee |
+| Unnamed role | Michael Dreyfuss |
+| Unnamed role | Barbara Barton |
+| Unnamed role | Norman Miller |
+| Unnamed role | Artie Quinn |
+| Unnamed role | Ben Cooper |
+| Unnamed role | Charles Collier |
+| Unnamed role | David Garden |
+| Unnamed role | Ellen Humphrey |
+| Unnamed role | Gene Fuller |
+| Unnamed role | Grace Grinnell |
+| Unnamed role | Harvey Collins |
+| Unnamed role | Jacquelin Daniels |
+| Unnamed role | Jim Christie |
+| Unnamed role | John Grinnell |
+| Unnamed role | Kathleen McLean |
+| Unnamed role | Marianne Byer |
+| Unnamed role | Pamela Gillespie |
+| Unnamed role | Paul Wells |
+| Unnamed role | Robert Donnelly |
+| Unnamed role | Ruth McArthur |
+| Unnamed role | Tommy Dineen |
 | Vinnie | Dorothy Stickney |
 | Whitney | Raymond Roe |
 
@@ -278,6 +585,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -286,6 +597,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Director | AH Van Buren |
+| Staging | Bretaigne Windust |
 | director (staging) | Bretaigne Windust |
 | production director | AH Van Buren |
 
@@ -293,12 +606,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Walter Fried |
+| General Manager | Harry D Kline |
+| General Press Representative | Harry Forwood |
+| Producer | Oscar Serlin |
 | business manager | Walter Fried |
 | general manager | Harry D Kline |
 | general press representative | Harry Forwood |
@@ -308,6 +627,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Donald Frank, Raymond Moorhead |
+| Executive Stage Manager | AH Van Buren |
+| Stage Manager | Cecil Clovelly, Charles Collier |
 | assistant stage manager | Raymond Moorhead |
 | stage manager | Cecil Clovelly |
 
@@ -319,6 +641,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on Stories by | Clarence Day |
+| Dramatization | Howard Lindsay, Russel Crouse |
+| Production Advisor | Katherine B. Day |
 | bookwriter | Howard Lindsay |
 | theatre owner / operator | Al Hayman |
 

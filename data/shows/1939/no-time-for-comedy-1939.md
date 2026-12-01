@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-04-17"
-  closing: null
+  closing: "1939-09-30"
 counts:
   previews: null
   performances: 185
@@ -22,7 +22,7 @@ venues:
     - name: "Ethel Barrymore Theatre"
       city: "New York"
       start: "1939-04-17"
-      end: null
+      end: "1939-09-30"
       note: null
   pre_broadway:
     flagged: false
@@ -79,12 +79,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Francis Lederer"
+      person_id: "35040"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - department: "direction"
+      role: "Staging"
       name: "Guthrie McClintic"
       person_id: "42299"
     - department: "design"
@@ -95,12 +106,25 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Katharine Cornell"
       person_id: "62156"
+    - role: "Producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "stage manager"
+      name: "James Neilson"
+      person_id: "51964"
+    - role: "Stage Manager"
       name: "James Neilson"
       person_id: "51964"
   orchestra: []
@@ -137,7 +161,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -174,12 +197,13 @@ No Time for Comedy is a 1940 American comedy-drama film based on the play of the
 | --- | --- |
 | Opened | 1939-04-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-09-30 |
 | Performances | 185 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -196,12 +220,17 @@ No pre-Broadway engagement recorded.
 | Makepeace Lovell | Robert Flemyng |
 | Philo Smith | John Williams |
 | Robert | Peter Robinson |
+| Unnamed role | Francis Lederer |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -211,12 +240,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Jo Mielziner |
 
@@ -224,6 +255,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Company Manager | Alan Attwater, Francis Robinson |
+| Press Representative | William Fields |
+| Producer | Katharine Cornell, The Playwrights' Company |
 | business manager | Victor Samrock |
 | company manager | Francis Robinson |
 | press representative | William Fields |
@@ -233,6 +268,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | James Neilson |
 | stage manager | James Neilson |
 
 ## Orchestra
@@ -243,6 +279,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | SN Behrman |
 | playwright | SN Behrman |
 | theatre owner / operator | Barrymore Theatre Corporation |
 
@@ -266,7 +303,6 @@ The Way of the World is a flop, with audiences laughing at unintentionally funny
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1969-10-23"
+      end: "1970-01-03"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1969-10-23"
-        end: "1970-01-03"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -268,7 +268,301 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Secretary; Singer"
+      performer: "Barbara Andres"
+      person_id: "8110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Process Server; Singer"
+      performer: "John D Anthony"
+      person_id: "57203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis Xavier Aloysius O'Toole; Singer"
+      performer: "Edward Becker"
+      person_id: "27690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Photographer"
+      performer: "Andy Bew"
+      person_id: "pbp-andybew"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Doorman"
+      performer: "Steven Boockvor"
+      person_id: "101628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bonnie; Dancer; Miss Queens"
+      performer: "Cindi Bulak"
+      person_id: "18259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Christopher Chadman"
+      person_id: "18039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Austin Colyer"
+      person_id: "7779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Girl in Fur Coat; Miss Brooklyn"
+      performer: "Carol Conte"
+      person_id: "14696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Miss Richmond"
+      performer: "Nancy Dalton"
+      person_id: "83452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Miss Bronx"
+      performer: "Andrea Duda"
+      person_id: "4576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Gini Eastwood"
+      person_id: "40624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "David Evans"
+      person_id: "21713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Singer"
+      performer: "Herbert Fields"
+      person_id: "46593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonio Viscelli; Singer"
+      performer: "Paul Forrest"
+      person_id: "87608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Stage Manager"
+      performer: "Gary Gendell"
+      person_id: "37700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Barbara Gregory"
+      person_id: "pbp-barbaragregory"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Al Smith; Singer"
+      performer: "Peggy Hewett"
+      person_id: "88582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moe; Politician; Singer"
+      performer: "Del Horstmann"
+      person_id: "22820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Scott Hunter"
+      person_id: "98993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Politician; Singer"
+      performer: "Ben Laney"
+      person_id: "9239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Stanislaus Kazimir Wojeciezkowski"
+      performer: "Henry F Lawrence"
+      person_id: "46112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Mary Louise"
+      person_id: "76012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passerby; Singer"
+      performer: "Sandi McCreadie"
+      person_id: "98453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Band Vocalist; Politician; Singer"
+      performer: "Joe McGrath"
+      person_id: "56420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Saundra McPherson"
+      person_id: "98880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Miss Manhattan"
+      performer: "Sally Neal"
+      person_id: "97962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Reporter"
+      performer: "Frank Newell"
+      person_id: "35808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Izzy; Singer; Tailor"
+      performer: "Carl Nicholas"
+      person_id: "14348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Harold Pierson"
+      person_id: "43397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eileen Shannon"
+      person_id: "28806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Photographer"
+      performer: "Tony Stevens"
+      person_id: "105971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Claire Theiss"
+      person_id: "pbp-clairetheiss"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Monica Tiller"
+      person_id: "81669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Pat Trott"
+      person_id: "86876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Roberta Vatske"
+      person_id: "pbp-robertavatske"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jimmy Walker"
+      performer: "Danny Meehan"
+      person_id: "21193"
+      covers: null
+      start: null
+      end: null
+    - character: "Allie Walker; Mrs. Compton"
+      performer: "Barbara Andres"
+      person_id: "8110"
+      covers: null
+      start: null
+      end: null
+    - character: "Charley Hand"
+      performer: "Joe McGrath"
+      person_id: "56420"
+      covers: null
+      start: null
+      end: null
+    - character: "Al Smith"
+      performer: "Stanley Simmonds"
+      person_id: "100955"
+      covers: null
+      start: null
+      end: null
+    - character: "Texas Guinan"
+      performer: "Claire Theiss"
+      person_id: "pbp-clairetheiss"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim Hines"
+      performer: "Evan Thompson"
+      person_id: "32733"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Compton"
+      performer: "Roberta Vatske"
+      person_id: "pbp-robertavatske"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -284,6 +578,14 @@ people:
       role: "composer/lyricist"
       name: "Patti Jacob"
       person_id: "87350"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Vocal arrangements"
+      name: "Milton Rosenstock"
+      person_id: "80129"
     - department: "direction"
       role: "director"
       name: "Joseph Anthony"
@@ -292,6 +594,18 @@ people:
       role: "choreographer"
       name: "Peter Gennaro"
       person_id: "89167"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Peter Gennaro"
+      person_id: "89167"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "William Guske"
+      person_id: "110720"
     - department: "design"
       role: "assistant to the designer"
       name: "David Guthrie"
@@ -304,6 +618,26 @@ people:
       role: "costume designer"
       name: "W Robert LaVine"
       person_id: "108582"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "W Robert LaVine"
+      person_id: "108582"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Projection Design"
+      name: "Charles E Hoefler"
+      person_id: "16225"
+    - department: "design"
+      role: "Projection Design"
+      name: "James Hamilton"
+      person_id: "51615"
   producers:
     - role: "producer (in association with)"
       name: "Don Saxon"
@@ -311,6 +645,12 @@ people:
     - role: "producer"
       name: "Jack L Warner"
       person_id: "50397"
+    - role: "Producer"
+      name: "Jack L Warner"
+      person_id: "50397"
+    - role: "Associate Producer"
+      name: "Samuel Bronstein"
+      person_id: "98308"
   crew:
     - role: "assistant stage manager"
       name: "Ellen Wittman"
@@ -318,6 +658,18 @@ people:
     - role: "stage manager"
       name: "Michael Sinclair"
       person_id: "79182"
+    - role: "Production Stage Manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Stage Manager"
+      name: "Michael Sinclair"
+      person_id: "79182"
+    - role: "Assistant Stage Manager"
+      name: "Jeanna Belkin"
+      person_id: "53923"
+    - role: "Assistant Stage Manager"
+      name: "Ellen Wittman"
+      person_id: "30026"
   orchestra: []
   replacements: []
 box_office:
@@ -364,19 +716,14 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -397,7 +744,7 @@ sources:
 
 # Jimmy
 
-*Original musical · opened 23 October 1969 at the Winter Garden Theatre, London*
+*Original musical · opened 23 October 1969 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -410,20 +757,17 @@ Jimmy had a brief Broadway run from October 1969 to January 1970, starring Frank
 | --- | --- |
 | Opened | 1969-10-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1970-01-03 |
 | Performances | 84 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1969-10-23 | 1970-01-03 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -431,12 +775,34 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | --- | --- |
 | Al Smith | William Griffis |
 | Allie Walker | Julie Wilson |
+| Antonio Viscelli; Singer | Paul Forrest |
+| Band Vocalist; Politician; Singer | Joe McGrath |
 | Betty Compton | Anita Gillette |
+| Bonnie; Dancer; Miss Queens | Cindi Bulak |
 | Charley Hand | Evan Thompson |
+| Dancer | Christopher Chadman |
+| Dancer | David Evans |
+| Dancer | Eileen Shannon |
+| Dancer | Harold Pierson |
+| Dancer | Monica Tiller |
+| Dancer | Pat Trott |
+| Dancer | Saundra McPherson |
+| Dancer | Scott Hunter |
+| Dancer; Doorman | Steven Boockvor |
+| Dancer; Girl in Fur Coat; Miss Brooklyn | Carol Conte |
+| Dancer; Miss Bronx | Andrea Duda |
+| Dancer; Miss Manhattan | Sally Neal |
+| Dancer; Miss Richmond | Nancy Dalton |
+| Dancer; Photographer | Tony Stevens |
+| Dancer; Photographer | Andy Bew |
+| Dancer; Reporter | Frank Newell |
+| Dancer; Stage Manager | Gary Gendell |
 | Doorman | Steven Boockvor |
 | Doorman | Steven Broockvor |
 | Edward Duryea Dowling | Larry Douglas |
 | Francis Xavier Aloysius O'Toole | Edward Becker |
+| Francis Xavier Aloysius O'Toole; Singer | Edward Becker |
+| Izzy; Singer; Tailor | Carl Nicholas |
 | Jim Hines | Jack Collins |
 | Jimmy Walker | Frank Gorshin |
 | Lawrence Horatio Fink | Stanley Simmonds |
@@ -446,18 +812,32 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Miss Queens | Cindi Bulak |
 | Miss Richmond | Nancy Dalton |
 | Moe | Del Horstmann |
+| Moe; Politician; Singer | Del Horstmann |
 | Mrs. Al Smith | Peggy Hewett |
+| Mrs. Al Smith; Singer | Peggy Hewett |
 | Mrs. Compton | Sibyl Bowan |
 | Passerby | Sandi McCreadie |
+| Passerby; Singer | Sandi McCreadie |
 | Photographer | Tony Stevens |
 | Policeman | Herb Fields |
+| Policeman; Politician; Singer | Ben Laney |
+| Policeman; Singer | Herbert Fields |
 | Politician | Joseph McGrath |
 | Politician | Ben Laney |
 | Process Server | John D Anthony |
+| Process Server; Singer | John D Anthony |
 | Recorded Impersonations | Dwight Weist |
 | Recorded Impersonations | John J Weis |
 | Reporter | Frank Newell |
 | Secretary | Barbara Andres |
+| Secretary; Singer | Barbara Andres |
+| Singer | Gini Eastwood |
+| Singer | Mary Louise |
+| Singer | Austin Colyer |
+| Singer | Barbara Gregory |
+| Singer | Claire Theiss |
+| Singer | Roberta Vatske |
+| Singer; Stanislaus Kazimir Wojeciezkowski | Henry F Lawrence |
 | Stage Manager | Gary Gendell |
 | Stanislaus Kazimir Wojeciezkowski | Henry Lawrence |
 | Tailor | Carl Nicholas |
@@ -468,12 +848,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Al Smith | Stanley Simmonds | Understudy/Swing |
+| Allie Walker; Mrs. Compton | Barbara Andres | Understudy/Swing |
+| Betty Compton | Roberta Vatske | Understudy/Swing |
+| Charley Hand | Joe McGrath | Understudy/Swing |
+| Jim Hines | Evan Thompson | Understudy/Swing |
+| Jimmy Walker | Danny Meehan | Understudy/Swing |
+| Texas Guinan | Claire Theiss | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Milton Rosenstock |
+| Vocal arrangements | Milton Rosenstock |
 | composer/lyricist | Patti Jacob |
 | lyricist | Patti Jacob |
 | musical director | Milton Rosenstock |
@@ -482,6 +876,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | William Guske |
+| Choreographer | Peter Gennaro |
+| Director | Joseph Anthony |
 | choreographer | Peter Gennaro |
 | director | Joseph Anthony |
 
@@ -489,6 +886,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | W Robert LaVine |
+| Lighting Design | Peggy Clark |
+| Projection Design | Charles E Hoefler, James Hamilton |
+| Scenic Design | Oliver Smith |
 | assistant to the designer | David Guthrie |
 | costume designer | W Robert LaVine |
 | lighting designer | Peggy Clark |
@@ -497,6 +898,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Samuel Bronstein |
+| Company Manager | G Warren McClane |
+| General Manager | Al Goldin |
+| Press Representative | Marvin Kohn |
+| Producer | Jack L Warner |
 | company manager | G Warren McClane |
 | general manager | Al Goldin |
 | press representative | Marvin Kohn |
@@ -507,6 +913,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ellen Wittman, Jeanna Belkin |
+| Production Stage Manager | Bill Ross |
+| Stage Manager | Michael Sinclair |
 | assistant stage manager | Ellen Wittman |
 | stage manager | Michael Sinclair |
 
@@ -518,6 +927,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate in association with | Harry Mayer |
+| Based on "Beau James" | Gene Fowler |
+| Book | Melville Shavelson |
+| Cats Trainer and Handler | Dawn Animal Agency, Inc. |
+| Dance Captain | David Evans |
+| Dance arrangements | John Berkman |
+| Lyrics | Bill Jacob, Patti Jacob |
+| Music | Bill Jacob, Patti Jacob |
+| Music Arrangements | Jack Andrews |
+| Produced in association with | Don Saxon |
 | bookwriter | Melville Shavelson |
 | dance captain | "ii" David Evans |
 | source material (based on book) | Gene Fowler |
@@ -547,16 +966,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

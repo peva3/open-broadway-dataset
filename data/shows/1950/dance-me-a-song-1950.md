@@ -247,7 +247,253 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "\"Finale\" Performer; \"Glee Club\" Performer; \"It's The Weather\" Dancer; \"It's The Weather\" Singer; Child; Dancing Ensemble; Servant"
+      performer: "Francine Bond"
+      person_id: "34941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's The Weather\" Dancer; Dancing Ensemble; Servant"
+      performer: "Carmina Cansino"
+      person_id: "14650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; \"Glee Club\" Performer; Counterman; Dufo's Friend; Idiot Servant; Uncle"
+      performer: "Wally Cox"
+      person_id: "108869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; \"It's The Weather\" Singer; Bates; Boy in \"Dance Me A Song\"; Cowboy; Driller; The Rake"
+      performer: "Cliff Ferre"
+      person_id: "19031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; \"It's The Weather\" Dancer; \"It's The Weather\" Singer; Adam; Boy in \"Dance Me A Song\"; Dufo; Harpo Marx"
+      performer: "Bob Fosse"
+      person_id: "11992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; \"I'm the Girl\" Singer; \"Lilac Wine\" Singer; Woman"
+      performer: "Hope Foye"
+      person_id: "47236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; Child; Dancing Ensemble; Servant"
+      performer: "Marilyn Gennaro"
+      person_id: "73834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; \"Hello From Hollywood\" Performer; Buck; Crone"
+      performer: "Lee Goodman"
+      person_id: "65616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; \"It's The Weather\" Dancer; \"Lilac Wine\" Dancer; Dancing Ensemble; Matilda; Sleeping Beauty"
+      performer: "June Graham"
+      person_id: "61429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; \"Love\" Singer; Cook"
+      performer: "Babe Hines"
+      person_id: "8024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; \"It's The Weather\" Dancer; Blonde Maiden; Dancing Ensemble; Servant"
+      performer: "Marian Horosko"
+      person_id: "73211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; \"Glee Club\" Performer; \"Hello From Hollywood\" Performer; Bobbie; Knight; Mad Scientist; Son"
+      performer: "James Kirkwood"
+      person_id: "51756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; \"Glee Club\" Performer; Girl in \"One Is A Lonely Number\""
+      performer: "Heidi Krall"
+      person_id: "44928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Servant"
+      performer: "Don Little"
+      person_id: "24023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; Grandmother; Marion"
+      performer: "Marion Lorne"
+      person_id: "74127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; \"It's The Weather\" Dancer; Child; Dancing Ensemble; George Washington; Servant"
+      performer: "Dusty McCaffrey"
+      person_id: "25957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; Girl in \"Dance Me A Song\"; Girl in \"Paper!\"; Lynn; Nellie"
+      performer: "Joan McCracken"
+      person_id: "55980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; \"Glee Club\" Performer; \"It's The Weather\" Singer; Customer; Farmer; Frankenstein; Judoee; Newspaper Boy; Tilpin"
+      performer: "William Biff McGuire"
+      person_id: "110256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; \"Glee Club\" Performer; \"It's The Weather\" Dancer; \"It's The Weather\" Singer; A Visitor; Dancing Ensemble; Phone Man; Policeman; Servant"
+      performer: "Scott Merrill"
+      person_id: "99025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; \"It's The Weather\" Dancer; Dancing Ensemble; Mr. McIntosh; Servant"
+      performer: "Douglas Moppert"
+      person_id: "25718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's The Weather\" Dancer; \"It's The Weather\" Singer; Eve; Hilda"
+      performer: "Mary Ann Niles"
+      person_id: "75546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; \"It's The Weather\" Singer; Girl in \"Documentary\"; Mother; The Serpent; Vampire"
+      performer: "Tina Prescott"
+      person_id: "105143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; \"Glee Club\" Performer; Chairman; Mad Professor; Narrator; Salesman; Son-in-law"
+      performer: "Erik Rhodes"
+      person_id: "31349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; \"Glee Club\" Performer; Cora Cox; Wife"
+      performer: "Cynthia Rogers"
+      person_id: "20232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; \"Glee Club\" Performer; Alfred; Boy in \"One Is A Lonely Number\"; Mason; Son"
+      performer: "Alan Ross"
+      person_id: "1919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; \"It's The Weather\" Dancer; \"Lilac Wine\" Dancer; Boy Friend; Drunkard; Owner; Taxi Driver"
+      performer: "Donald Saddler"
+      person_id: "24365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; Boy in \"Dance Me A Song\"; Boy in \"My Little Dog Has Ego\"; Butler; City Slicker; Cowboy; Son"
+      performer: "Bob Scheerer"
+      person_id: "12141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dog in \"Average Family\"; Dog in \"My Little Dog Has Ego\""
+      performer: "Silver"
+      person_id: "pbp-silver"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; Highboy"
+      performer: "Robert B Sola"
+      person_id: "93723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Performer; \"Glee Club\" Performer; Girl in \"Texas\"; Judoer; Secretary; Sister Kate"
+      performer: "Ann Thomas"
+      person_id: "5445"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Carmina Cansino"
+      person_id: "14650"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "June Graham"
+      person_id: "61429"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Don Little"
+      person_id: "24023"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Dusty McCaffrey"
+      person_id: "25957"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Scott Merrill"
+      person_id: "99025"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Cynthia Rogers"
+      person_id: "20232"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -255,6 +501,10 @@ people:
       role: "composer"
       name: "James Shelton"
       person_id: "52147"
+    - department: "music"
+      role: "Musical Director"
+      name: "Tony Cabot"
+      person_id: "pbp-tonycabot"
     - department: "direction"
       role: "director"
       name: "James Shelton"
@@ -267,6 +517,18 @@ people:
       role: "choreographer"
       name: "Robert Sidney"
       person_id: "94814"
+    - department: "direction"
+      role: "Director"
+      name: "James Shelton"
+      person_id: "52147"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Joan Mann"
+      person_id: "55969"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Sidney"
+      person_id: "99439"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -279,6 +541,22 @@ people:
       role: "assistant to dwight deere wiman"
       name: "Lina Abarbanell"
       person_id: "67695"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Assistant Designer to Jo Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer"
       name: "Dwight Deere Wiman"
@@ -286,6 +564,9 @@ people:
     - role: "producer (in association with)"
       name: "Robert Ross"
       person_id: "94755"
+    - role: "Producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
   crew:
     - role: "general stage manager"
       name: "John E Sola"
@@ -296,6 +577,15 @@ people:
     - role: "stage manager"
       name: "Tony Albert"
       person_id: "105831"
+    - role: "General Stage Manager"
+      name: "John E Sola"
+      person_id: "57357"
+    - role: "Stage Manager"
+      name: "Tony Albert"
+      person_id: "105831"
+    - role: "Assistant Stage Manager"
+      name: "Robert B Sola"
+      person_id: "93723"
   orchestra: []
   replacements: []
 box_office:
@@ -327,12 +617,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -359,6 +647,7 @@ sources:
 | --- | --- |
 | Opened | 1950-01-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-02-18 |
 | Performances | 35 |
 | Intermissions | 1 |
@@ -381,6 +670,32 @@ No pre-Broadway engagement recorded.
 | "Finale" Performer | Marilyn Gennaro |
 | "Finale" Performer | Marion Lorne |
 | "Finale" Performer | Robert B Sola |
+| "Finale" Performer; "Glee Club" Performer; "Hello From Hollywood" Performer; Bobbie; Knight; Mad Scientist; Son | James Kirkwood |
+| "Finale" Performer; "Glee Club" Performer; "It's The Weather" Dancer; "It's The Weather" Singer; A Visitor; Dancing Ensemble; Phone Man; Policeman; Servant | Scott Merrill |
+| "Finale" Performer; "Glee Club" Performer; "It's The Weather" Dancer; "It's The Weather" Singer; Child; Dancing Ensemble; Servant | Francine Bond |
+| "Finale" Performer; "Glee Club" Performer; "It's The Weather" Singer; Customer; Farmer; Frankenstein; Judoee; Newspaper Boy; Tilpin | William Biff McGuire |
+| "Finale" Performer; "Glee Club" Performer; Alfred; Boy in "One Is A Lonely Number"; Mason; Son | Alan Ross |
+| "Finale" Performer; "Glee Club" Performer; Chairman; Mad Professor; Narrator; Salesman; Son-in-law | Erik Rhodes |
+| "Finale" Performer; "Glee Club" Performer; Cora Cox; Wife | Cynthia Rogers |
+| "Finale" Performer; "Glee Club" Performer; Counterman; Dufo's Friend; Idiot Servant; Uncle | Wally Cox |
+| "Finale" Performer; "Glee Club" Performer; Girl in "One Is A Lonely Number" | Heidi Krall |
+| "Finale" Performer; "Glee Club" Performer; Girl in "Texas"; Judoer; Secretary; Sister Kate | Ann Thomas |
+| "Finale" Performer; "Hello From Hollywood" Performer; Buck; Crone | Lee Goodman |
+| "Finale" Performer; "I'm the Girl" Singer; "Lilac Wine" Singer; Woman | Hope Foye |
+| "Finale" Performer; "It's The Weather" Dancer; "It's The Weather" Singer; Adam; Boy in "Dance Me A Song"; Dufo; Harpo Marx | Bob Fosse |
+| "Finale" Performer; "It's The Weather" Dancer; "Lilac Wine" Dancer; Boy Friend; Drunkard; Owner; Taxi Driver | Donald Saddler |
+| "Finale" Performer; "It's The Weather" Dancer; "Lilac Wine" Dancer; Dancing Ensemble; Matilda; Sleeping Beauty | June Graham |
+| "Finale" Performer; "It's The Weather" Dancer; Blonde Maiden; Dancing Ensemble; Servant | Marian Horosko |
+| "Finale" Performer; "It's The Weather" Dancer; Child; Dancing Ensemble; George Washington; Servant | Dusty McCaffrey |
+| "Finale" Performer; "It's The Weather" Dancer; Dancing Ensemble; Mr. McIntosh; Servant | Douglas Moppert |
+| "Finale" Performer; "It's The Weather" Singer; Bates; Boy in "Dance Me A Song"; Cowboy; Driller; The Rake | Cliff Ferre |
+| "Finale" Performer; "It's The Weather" Singer; Girl in "Documentary"; Mother; The Serpent; Vampire | Tina Prescott |
+| "Finale" Performer; "Love" Singer; Cook | Babe Hines |
+| "Finale" Performer; Boy in "Dance Me A Song"; Boy in "My Little Dog Has Ego"; Butler; City Slicker; Cowboy; Son | Bob Scheerer |
+| "Finale" Performer; Child; Dancing Ensemble; Servant | Marilyn Gennaro |
+| "Finale" Performer; Girl in "Dance Me A Song"; Girl in "Paper!"; Lynn; Nellie | Joan McCracken |
+| "Finale" Performer; Grandmother; Marion | Marion Lorne |
+| "Finale" Performer; Highboy | Robert B Sola |
 | "Glee Club" Performer | Cynthia Rogers |
 | "Glee Club" Performer | Ann Thomas |
 | "Hello From Hollywood" Performer | Jimmy Kirkwood |
@@ -388,12 +703,16 @@ No pre-Broadway engagement recorded.
 | "It's The Weather" Dancer | Dusty McCaffrey |
 | "It's The Weather" Dancer | June Graham |
 | "It's The Weather" Dancer | Mary Ann Niles |
+| "It's The Weather" Dancer; "It's The Weather" Singer; Eve; Hilda | Mary Ann Niles |
+| "It's The Weather" Dancer; Dancing Ensemble; Servant | Carmina Cansino |
 | "It's The Weather" Singer | Bob Fosse |
 | Blonde Maiden | Marian Horosko |
 | Buck | Lee Goodman |
 | Cook | Babe Hines |
 | Cowboy | Bob Scheerer |
 | Dancing Ensemble | Francine Bond |
+| Dancing Ensemble; Servant | Don Little |
+| Dog in "Average Family"; Dog in "My Little Dog Has Ego" | Silver |
 | Dog in "My Little Dog Has Ego" | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Drunkard | Donald Saddler |
 | Girl in "One Is A Lonely Number" | Heidi Krall |
@@ -410,18 +729,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Carmina Cansino | Understudy/Swing |
+| Understudy | Cynthia Rogers | Understudy/Swing |
+| Understudy | Don Little | Understudy/Swing |
+| Understudy | Dusty McCaffrey | Understudy/Swing |
+| Understudy | June Graham | Understudy/Swing |
+| Understudy | Scott Merrill | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Tony Cabot |
 | composer | James Shelton |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Joan Mann |
+| Choreographer | Robert Sidney |
+| Director | James Shelton |
 | assistant director | Joan Mann |
 | choreographer | Robert Sidney |
 | director | James Shelton |
@@ -430,6 +764,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Designer to Jo Mielziner | John Harvey |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | assistant to dwight deere wiman | Lina Abarbanell |
 | costume designer | Irene Sharaff |
 | lighting designer | Jo Mielziner |
@@ -438,6 +776,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Forrest C Haring, John H. Del Bondio |
+| Press Representative | Tom Weatherly |
+| Producer | Dwight Deere Wiman |
 | business manager | Forrest C Haring |
 | press representative | Tom Weatherly |
 | producer | Dwight Deere Wiman |
@@ -447,6 +788,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert B Sola |
+| General Stage Manager | John E Sola |
+| Stage Manager | Tony Albert |
 | assistant stage manager | Robert B Sola |
 | general stage manager | John E Sola |
 | stage manager | Tony Albert |
@@ -459,6 +803,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Numbers | Albert Hague, Bug Gregg, Herman Hupfeld, Maurice Valency |
+| Lyrics | James Shelton |
+| Music | James Shelton |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Produced In Association With | Robert Ross |
+| Sketches | George Oppenheimer, James Kirkwood, James Shelton, Lee Goodman, Marya Mannes, Robert Anderson, Vincente Minnelli, Wally Cox |
 | orchestra personnel manager | Sol Gusikoff |
 
 ## Box Office
@@ -480,7 +830,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -488,7 +837,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

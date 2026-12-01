@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1940-03-23"
       end: "1940-04-06"
@@ -184,6 +184,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gardenia"
+      performer: "Maude Russell"
+      person_id: "77015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Lonesome Walls\" Singer"
+      performer: "Anne Brown"
+      person_id: "pbp-annebrown"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -200,11 +214,22 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Perry Watkins"
       person_id: "88952"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Perry Watkins"
+      person_id: "88952"
+  producers:
+    - role: "Producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   crew: []
   orchestra: []
   replacements: []
@@ -266,7 +291,7 @@ sources:
 
 # Mamba's Daughters
 
-*Original production · opened 23 March 1940 at the Broadway Theatre (Broadway), New York*
+*Original production · opened 23 March 1940 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -278,11 +303,12 @@ Mamba's Daughters (ISBN 1570030421) is a 1929 novel written by DuBose Heyward an
 | --- | --- |
 | Opened | 1940-03-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-04-06 |
 | Performances | 17 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -293,12 +319,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "Lonesome Walls" Singer | Anne Brown |
 | Clerk of the Court | John Kerr |
 | Davey | Al Stokes |
 | Dolly | Alberta Hunter |
 | Drayton | Canada Lee |
 | Eva | Edna Waters |
 | Gardenia | Maud Russell |
+| Gardenia | Maude Russell |
 | Gilley Bluton | Willie Bryant |
 | Hagar | Ethel Waters |
 | Lissa | Fredi Washington |
@@ -322,6 +350,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -333,17 +365,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Perry Watkins |
 | scenic designer | Perry Watkins |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Guthrie McClintic |
 
 ## Stage Crew
 
@@ -355,7 +391,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Featured Songs | Jerome Kern |
+| From the Novel | DuBose Heyward |
+| Writer | Dorothy Heyward, DuBose Heyward |
 
 ## Box Office
 

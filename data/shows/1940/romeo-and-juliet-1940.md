@@ -310,6 +310,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nurse to Juliet"
+      performer: "Dame May Whitty"
+      person_id: "pbp-damemaywhitty"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mercutio"
+      performer: "Edmond O'Brien"
+      person_id: "89518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page to Tybalt; Watchman"
+      performer: "Ralph Brooke"
+      person_id: "91016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Collier; Surgeon"
+      performer: "Oliver Cliff"
+      person_id: "85954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Escalus"
+      performer: "Wilton Graff"
+      person_id: "111907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Friar; Apothecary"
+      performer: "Earle Grey"
+      person_id: "26472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page to Mercutio; Watchman"
+      performer: "Ted Huish"
+      person_id: "103223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friar John; Old Capulet; Watchman"
+      performer: "Morton L Stevens"
+      person_id: "81939"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -322,12 +378,36 @@ people:
       role: "composer"
       name: "Michael Friedman"
       person_id: "78676"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Laurence Olivier"
+      person_id: "65137"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Alexander Steinert"
+      person_id: "2707"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Ernst Matray"
       person_id: "31666"
     - department: "direction"
       role: "assistant director"
+      name: "Robert Ross"
+      person_id: "94755"
+    - department: "direction"
+      role: "Director"
+      name: "Laurence Olivier"
+      person_id: "65137"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Ernst Matray"
+      person_id: "31666"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Maria Matray"
+      person_id: "pbp-mariamatray"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Robert Ross"
       person_id: "94755"
     - department: "design"
@@ -338,8 +418,23 @@ people:
       role: "lighting designer"
       name: "Robert Edmond Jones"
       person_id: "94044"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
   producers:
     - role: "producer"
+      name: "Laurence Olivier"
+      person_id: "65137"
+    - role: "Producer"
       name: "Laurence Olivier"
       person_id: "65137"
   crew:
@@ -352,6 +447,18 @@ people:
     - role: "2nd assistant stage manager"
       name: "Ted Huish"
       person_id: "103223"
+    - role: "Stage Manager"
+      name: "Albert Ward"
+      person_id: "2277"
+    - role: "1st Assistant Stage Manager"
+      name: "Ralph Simone"
+      person_id: "91179"
+    - role: "2nd Assistant Stage Manager"
+      name: "Ted Huish"
+      person_id: "103223"
+    - role: "3rd Assistant Stage Manager"
+      name: "Robert Busch"
+      person_id: "93828"
   orchestra: []
   replacements: []
 box_office:
@@ -424,6 +531,7 @@ Shakespeare's use of poetic dramatic structure (including effects such as switch
 | --- | --- |
 | Opened | 1940-05-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-06-08 |
 | Performances | 36 |
 | Intermissions | 0 |
@@ -441,8 +549,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Child | Virginia Burchfield |
 | A Collier | Oliver Cliff |
+| A Collier; Surgeon | Oliver Cliff |
 | A Cook | Nancie B Marsland |
 | A Fourth Woman | Mary Kane |
+| A Friar; Apothecary | Earle Grey |
 | A Third Woman | Patricia Knight |
 | Abraham | Robert Busch |
 | Apothecary | Earle Grey |
@@ -451,21 +561,27 @@ No pre-Broadway engagement recorded.
 | Capulet | Halliwell Hobbes |
 | Chief Officer of the Town | Walter Brooke |
 | Chorus | Wilton Graff |
+| Chorus; Escalus | Wilton Graff |
 | Church-going Woman | Clara Speer |
 | Church-going Woman | Nan Merriman |
 | First Peace Officer | Charles Prescott |
 | Friar John | Morton L Stevens |
+| Friar John; Old Capulet; Watchman | Morton L Stevens |
 | Friar Laurence | Alexander Knox |
 | Gregory | Joseph Tomes |
 | Juliet | Vivien Leigh |
 | Lady Capulet | Katherine Warren |
 | Lady Montague | Barbara Horder |
 | Mercutio | Edmond O'Brien |
+| Mercutio | Edmond O'Brien |
 | Montague | Ben Webster |
 | Nurse to Juliet | May Whitty |
+| Nurse to Juliet | Dame May Whitty |
 | Page to Benvolio | Ralph Grayson |
 | Page to Mercutio | Ted Huish |
+| Page to Mercutio; Watchman | Ted Huish |
 | Page to Paris | Brant Gorman |
+| Page to Tybalt; Watchman | Ralph Brooke |
 | Paris | Frank Downing |
 | Performer | Joan Shepard |
 | Peter | Raymond Johnson |
@@ -486,10 +602,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Alexander Steinert, Laurence Olivier |
 | composer | Michael Friedman |
 | composer (incidental music) | Alexander Steinert |
 
@@ -497,6 +618,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Robert Ross |
+| Director | Laurence Olivier |
+| Musical Staging | Ernst Matray, Maria Matray |
 | assistant director | Robert Ross |
 | choreographer (musical staging) | Ernst Matray |
 
@@ -504,6 +628,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Robert Edmond Jones |
+| Scenic Design | Motley |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Robert Edmond Jones |
 
@@ -511,6 +638,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Lewis J Deak |
+| Press Representative | John L Toohey, Richard Maney |
+| Producer | Laurence Olivier |
 | general manager | Lewis J Deak |
 | press representative | John L Toohey |
 | producer | Laurence Olivier |
@@ -519,8 +649,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 1st Assistant Stage Manager | Ralph Simone |
 | 1st assistant stage manager | Ralph Simone |
+| 2nd Assistant Stage Manager | Ted Huish |
 | 2nd assistant stage manager | Ted Huish |
+| 3rd Assistant Stage Manager | Robert Busch |
+| Stage Manager | Albert Ward |
 | stage manager | Albert Ward |
 
 ## Orchestra
@@ -531,6 +665,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Duels | Cornel Wilde |
+| Production Design | Laurence Olivier |
+| Technical Scenic Advisor | Norman Rock |
+| Writer | William Shakespeare |
 | adaptation | Rob Barron |
 | music | Jonathan Sanborn |
 

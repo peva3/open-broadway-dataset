@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1969-05-12"
       end: "1969-05-17"
@@ -45,8 +45,15 @@ people:
       role: "lighting designer"
       name: "David F Segal"
       person_id: "21718"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David F Segal"
+      person_id: "21718"
   producers:
     - role: "producer"
+      name: "Richard M Kagan"
+      person_id: "92938"
+    - role: "Producer"
       name: "Richard M Kagan"
       person_id: "92938"
   crew: []
@@ -106,7 +113,7 @@ sources:
 
 # The World's a Stage
 
-*Original production · opened 12 May 1969 at the Lyceum Theatre (Broadway), New York*
+*Original production · opened 12 May 1969 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -114,11 +121,12 @@ sources:
 | --- | --- |
 | Opened | 1969-05-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1969-05-17 |
 | Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -137,6 +145,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -149,12 +161,15 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | David F Segal |
 | lighting designer | David F Segal |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Kornzweig |
+| Producer | Richard M Kagan |
 | press representative | Ben Kornzweig |
 | producer | Richard M Kagan |
 

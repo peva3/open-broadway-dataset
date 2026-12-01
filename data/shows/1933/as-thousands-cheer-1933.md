@@ -345,6 +345,279 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"Majestic Sails at Midnight\" Singer; Aimee Semple MacPherson; Mrs. Andrews; Mrs. Fisher; Mrs. Hoover; Mrs. John D. Rockefeller, Jr.; Mrs. Williams; Queen Mary"
+      performer: "Helen Broderick"
+      person_id: "45032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Her Easter Bonnet\" Singer; \"How's Chances?\" Singer; \"Not For All the Rice in China\" Singer; \"Our Wedding Day\" Singer; \"The Funnies\" Singer; Aggie; Joan Crawford; Williams' Daughter"
+      performer: "Marilyn Miller"
+      person_id: "73863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Her Easter Bonnet\" Singer; \"How's Chances?\" Singer; \"Not For All the Rice in China\" Singer; \"Our Wedding Day\" Singer; Douglas Fairbanks, Jr.; Henry Perlmutter; John D. Rockefeller, Sr.; Mahatma Gandhi; Mons. Peppiton"
+      performer: "Clifton Webb"
+      person_id: "19138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Heat Wave Hits New York\" Singer; \"I've Got Harlem on My Mind\" Singer; \"Supper Time\" Singer; \"To Be Or Not To Be\" Singer; Ella; Josephine Baker; Woman"
+      performer: "Ethel Waters"
+      person_id: "32224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Majestic Sails at Midnight\" Singer; John D. Rockefeller, Jr.; King George; Mr. Andrews; Mr. Hoover; Mr. Williams; Will Hays; Window Cleaner"
+      performer: "Leslie Adams"
+      person_id: "66637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Usher"
+      performer: "Jack Barnes"
+      person_id: "50063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Girl"
+      performer: "Jeanette Bradley"
+      person_id: "53861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Usher"
+      performer: "Robert Castaine"
+      person_id: "93863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Weidman Dancer"
+      performer: "Debby Coleman"
+      person_id: "22648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Children"
+      performer: "Peggy Cornell"
+      person_id: "88519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Majestic Sails at Midnight\" Singer; Baker's Secretary; Children; Editor; Radio Announcer; Second Reporter"
+      performer: "Jerome Cowan"
+      person_id: "54791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Usher"
+      performer: "Arthur Craig"
+      person_id: "6934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Girl"
+      performer: "Dorothy Dodd"
+      person_id: "25024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Girl"
+      performer: "Elsie Duffy"
+      person_id: "30326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Girl"
+      performer: "Helen Ericson"
+      person_id: "45167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Majestic Sails at Midnight\" Singer; Counterman; Langley; Rockefeller Reporter; The Prime Minister"
+      performer: "Hal Ford"
+      person_id: "42884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Children; The Prince of Wales"
+      performer: "Thomas Hamilton"
+      person_id: "104515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie; Man"
+      performer: "Hamtree Harrington"
+      person_id: "43030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Camera Man; Prince Donatelli; Usher"
+      performer: "Jay Hunter"
+      person_id: "53290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Heat Wave Hits New York\" Dancer; \"Lonely Heart\" Dancer; \"Revolt in Cuba\" Dancer; Charles Weidman Dancer"
+      performer: "Letitia Ide"
+      person_id: "66892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Heat Wave Hits New York\" Dancer; \"Lonely Heart\" Dancer; \"Revolt in Cuba\" Dancer; Charles Weidman Dancer"
+      performer: "Jose Limon"
+      person_id: "59310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Usher"
+      performer: "Fred Mayon"
+      person_id: "36543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Girl"
+      performer: "Irene McBride"
+      person_id: "48506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Katherine Mulowney"
+      person_id: "62349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Girl"
+      performer: "Jeanette Mundell"
+      person_id: "53895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Camera Man; Children; First Reporter; Prince DeLuneville; Second Bellboy"
+      performer: "Harold Murray"
+      person_id: "43383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Prince Hohenstein; Usher"
+      performer: "Chester O'Brien"
+      person_id: "17559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Usher"
+      performer: "Mortimer O'Brien"
+      person_id: "81918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Fourth Reporter; Usher"
+      performer: "John Perkins"
+      person_id: "58328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Prince Austerliebe"
+      performer: "Paul Pierce"
+      person_id: "87908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Girl"
+      performer: "Toni Sorel"
+      person_id: "105812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Lonely Heart\" Singer; \"Majestic Sails at Midnight\" Singer; Reporter"
+      performer: "Harry Stockwell"
+      person_id: "44428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Camera Man; First Bellboy; Native Messenger; Third Reporter; Usher"
+      performer: "Ward Tallmon"
+      person_id: "109443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Girl"
+      performer: "Lucille Taylor"
+      person_id: "69959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; The Lackey"
+      performer: "Harold Voeth"
+      person_id: "43462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Usher"
+      performer: "Jack Voeth"
+      person_id: "50721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Girl"
+      performer: "Elsa Walbridge"
+      person_id: "30277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Girl"
+      performer: "Teddy West"
+      person_id: "103366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Weidman Dancer"
+      performer: "Paula Yasgour"
+      person_id: "88197"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -353,8 +626,40 @@ people:
       role: "orchestrator"
       name: "Russell Wooding"
       person_id: "97012"
+    - department: "music"
+      role: "Musical Director"
+      name: "Frank Tours"
+      person_id: "36025"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Adolph Deutsch"
+      person_id: "1118"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Frank Tours"
+      person_id: "36025"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ed Powell"
+      person_id: "26615"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Russell Wooding"
+      person_id: "97012"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Helmy Kresa"
+      person_id: "45865"
     - department: "direction"
       role: "choreographer"
+      name: "Charles Weidman"
+      person_id: "17134"
+    - department: "direction"
+      role: "Staging"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Choreographer"
       name: "Charles Weidman"
       person_id: "17134"
     - department: "design"
@@ -365,8 +670,23 @@ people:
       role: "lighting designer"
       name: "Hassard Short"
       person_id: "44615"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
   producers:
     - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+    - role: "Producer"
       name: "Sam H Harris"
       person_id: "98098"
   crew:
@@ -374,6 +694,12 @@ people:
       name: "E John Kennedy"
       person_id: "26140"
     - role: "assistant stage manager"
+      name: "J Victor Whyte"
+      person_id: "49798"
+    - role: "Stage Manager"
+      name: "E John Kennedy"
+      person_id: "26140"
+    - role: "Assistant Stage Manager"
       name: "J Victor Whyte"
       person_id: "49798"
   orchestra: []
@@ -446,6 +772,7 @@ As Thousands Cheer is a revue with a book by Moss Hart and music and lyrics by I
 | --- | --- |
 | Opened | 1933-09-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-09-08 |
 | Performances | 400 |
 | Intermissions | 1 |
@@ -462,29 +789,68 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Heat Wave Hits New York" Dancer | Letitia Ide |
+| "Heat Wave Hits New York" Dancer; "Lonely Heart" Dancer; "Revolt in Cuba" Dancer; Charles Weidman Dancer | Jose Limon |
+| "Heat Wave Hits New York" Dancer; "Lonely Heart" Dancer; "Revolt in Cuba" Dancer; Charles Weidman Dancer | Letitia Ide |
 | "Heat Wave Hits New York" Singer | Ethel Waters |
+| "Heat Wave Hits New York" Singer; "I've Got Harlem on My Mind" Singer; "Supper Time" Singer; "To Be Or Not To Be" Singer; Ella; Josephine Baker; Woman | Ethel Waters |
+| "Her Easter Bonnet" Singer; "How's Chances?" Singer; "Not For All the Rice in China" Singer; "Our Wedding Day" Singer; "The Funnies" Singer; Aggie; Joan Crawford; Williams' Daughter | Marilyn Miller |
+| "Her Easter Bonnet" Singer; "How's Chances?" Singer; "Not For All the Rice in China" Singer; "Our Wedding Day" Singer; Douglas Fairbanks, Jr.; Henry Perlmutter; John D. Rockefeller, Sr.; Mahatma Gandhi; Mons. Peppiton | Clifton Webb |
 | "Lonely Heart" Dancer | Jose Limon |
+| "Lonely Heart" Singer; "Majestic Sails at Midnight" Singer; Reporter | Harry Stockwell |
+| "Majestic Sails at Midnight" Singer; Aimee Semple MacPherson; Mrs. Andrews; Mrs. Fisher; Mrs. Hoover; Mrs. John D. Rockefeller, Jr.; Mrs. Williams; Queen Mary | Helen Broderick |
+| "Majestic Sails at Midnight" Singer; Baker's Secretary; Children; Editor; Radio Announcer; Second Reporter | Jerome Cowan |
+| "Majestic Sails at Midnight" Singer; Counterman; Langley; Rockefeller Reporter; The Prime Minister | Hal Ford |
+| "Majestic Sails at Midnight" Singer; John D. Rockefeller, Jr.; King George; Mr. Andrews; Mr. Hoover; Mr. Williams; Will Hays; Window Cleaner | Leslie Adams |
 | "Our Wedding Day" Singer | Marilyn Miller |
 | Boy | Ward Tallmon |
 | Boy | Arthur Craig |
+| Boy; Camera Man; First Bellboy; Native Messenger; Third Reporter; Usher | Ward Tallmon |
+| Boy; Camera Man; Prince Donatelli; Usher | Jay Hunter |
+| Boy; Fourth Reporter; Usher | John Perkins |
+| Boy; Prince Austerliebe | Paul Pierce |
+| Boy; Prince Hohenstein; Usher | Chester O'Brien |
+| Boy; The Lackey | Harold Voeth |
+| Boy; Usher | Fred Mayon |
+| Boy; Usher | Jack Barnes |
+| Boy; Usher | Jack Voeth |
+| Boy; Usher | Arthur Craig |
+| Boy; Usher | Mortimer O'Brien |
+| Boy; Usher | Robert Castaine |
 | Bridesmaid | Toni Sorel |
 | Bridesmaid | Elsa Walbridge |
 | Bridesmaid | Jeanette Bradley |
 | Bridesmaid | Jeanette Mundell |
 | Bridesmaid | Lucille Taylor |
+| Bridesmaid; Girl | Teddy West |
+| Bridesmaid; Girl | Toni Sorel |
+| Bridesmaid; Girl | Dorothy Dodd |
+| Bridesmaid; Girl | Elsa Walbridge |
+| Bridesmaid; Girl | Elsie Duffy |
+| Bridesmaid; Girl | Helen Ericson |
+| Bridesmaid; Girl | Irene McBride |
+| Bridesmaid; Girl | Jeanette Bradley |
+| Bridesmaid; Girl | Jeanette Mundell |
+| Bridesmaid; Girl | Lucille Taylor |
+| Camera Man; Children; First Reporter; Prince DeLuneville; Second Bellboy | Harold Murray |
 | Charles Weidman Dancer | William Matons |
+| Charles Weidman Dancer | Debby Coleman |
 | Charles Weidman Dancer | Harry Joyce |
 | Charles Weidman Dancer | Helen Bache |
+| Charles Weidman Dancer | Paula Yasgour |
 | Charles Weidman Dancer | Robert Gorham |
 | Charlie | Hamtree Harrington |
+| Charlie; Man | Hamtree Harrington |
 | Children | Harold Murray |
 | Children | Jerome Cowan |
+| Children | Peggy Cornell |
+| Children; The Prince of Wales | Thomas Hamilton |
 | Fourth Reporter | John Perkins |
 | Girl | Teddy West |
 | Girl | Dorothy Dodd |
 | Girl | Helen Ericson |
 | Girl | Irene McBride |
 | Girl | Katherine Litz |
+| Girl | Katherine Mulowney |
 | Girl | Margaret Sande |
 | King George | Leslie Adams |
 | Mrs. Fisher | Helen Broderick |
@@ -513,22 +879,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Frank Tours |
+| Orchestrations | Adolph Deutsch, Ed Powell, Frank Tours, Helmy Kresa, Russell Wooding |
 | orchestrator | Russell Wooding |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Charles Weidman |
+| Staging | Hassard Short |
 | choreographer | Charles Weidman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Hassard Short |
+| Scenic Design | Albert R Johnson |
 | lighting designer | Hassard Short |
 | scenic designer | Albert R Johnson |
 
@@ -536,6 +913,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William G Norton |
+| Press Representative | John Peter Toohey |
+| Producer | Sam H Harris |
 | company manager | William G Norton |
 | press representative | John Peter Toohey |
 | producer | Sam H Harris |
@@ -544,6 +924,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | J Victor Whyte |
+| Stage Manager | E John Kennedy |
 | assistant stage manager | J Victor Whyte |
 | stage manager | E John Kennedy |
 
@@ -555,6 +937,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Moss Hart |
+| Lyrics | Irving Berlin |
+| Music | Irving Berlin |
 | costumes | Irene Sharaff |
 
 ## Box Office

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-11-11"
   opening: "1980-11-20"
   closing: "1980-11-30"
 counts:
-  previews: null
+  previews: 11
   performances: 12
   intermissions: 0
 runtime_minutes: null
@@ -163,7 +163,108 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Fanny Margolies; Myrna"
+      performer: "Francine Beers"
+      person_id: "34939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarence; Isaac; Jerome; Piano Mover; Waiter"
+      performer: "Donnie Burks"
+      person_id: "24493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doris; Grace; Isabel"
+      performer: "Marilyn Caskey"
+      person_id: "73815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bush; Joe"
+      performer: "David Chandler"
+      person_id: "21611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank; Livermore; Man in Welfare Office; Stanislaus"
+      performer: "Ralph Drischell"
+      person_id: "91046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clayton; Ralph; Sidney Margolies"
+      performer: "Bob Harper"
+      person_id: "12019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandpa; Kapush"
+      performer: "Salem Ludwig"
+      person_id: "97843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Durant; Piano Mover; Sheriff; Toland"
+      performer: "Alan North"
+      person_id: "1900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dugan; Taylor; Tony"
+      performer: "Edward Seamon"
+      person_id: "28280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant; Edie; Jeanette Ramsey; Lucille"
+      performer: "Susan Sharkey"
+      person_id: "102187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bicycle Thief; Piano Mover; Rudy; Ryan; Waiter"
+      performer: "Bill Smitrovich"
+      person_id: "11281"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Rose Baum"
+      performer: "Tresa Hughes"
+      person_id: "106122"
+      covers: null
+      start: null
+      end: null
+    - character: "Bicycle Thief; Clarence; Frank; Isaac; Piano Mover; Rudy; Ryan; Waiter"
+      performer: "Peter Francis James"
+      person_id: "89156"
+      covers: null
+      start: null
+      end: null
+    - character: "Irene; Myrna"
+      performer: "Lil Henderson"
+      person_id: "67184"
+      covers: null
+      start: null
+      end: null
+    - character: "Attendant; Doris; Edie; Grace; Isabel; Jeanette Ramsey; Lucille"
+      performer: "Suzanne Reichard"
+      person_id: "102374"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -171,8 +272,16 @@ people:
       role: "composer (incidental music)"
       name: "Robert Dennis"
       person_id: "93980"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Robert Dennis"
+      person_id: "93980"
     - department: "direction"
       role: "director"
+      name: "Vivian Matalon"
+      person_id: "108185"
+    - department: "direction"
+      role: "Director"
       name: "Vivian Matalon"
       person_id: "108185"
     - department: "design"
@@ -191,6 +300,22 @@ people:
       role: "costume designer"
       name: "Robert Wojewodski"
       person_id: "95009"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Wojewodski"
+      person_id: "95009"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Hair Design"
+      name: "Charles LoPresto"
+      person_id: "16654"
   producers:
     - role: "producer (original producer)"
       name: "Harold Clurman Theater"
@@ -198,6 +323,18 @@ people:
     - role: "producer"
       name: "Herbert Wasserman"
       person_id: "46753"
+    - role: "Producer"
+      name: "Jack Garfein"
+      person_id: "50260"
+    - role: "Producer"
+      name: "Warner Theatre Productions, Inc."
+      person_id: "pbp-warnertheatreproductionsinc"
+    - role: "Producer"
+      name: "Herbert Wasserman"
+      person_id: "46753"
+    - role: "Original Producer"
+      name: "Harold Clurman Theater"
+      person_id: "43236"
   crew:
     - role: "stage manager"
       name: "Jane Neufeld"
@@ -205,6 +342,12 @@ people:
     - role: "production stage manager"
       name: "Robert LoBianco"
       person_id: "94434"
+    - role: "Production Stage Manager"
+      name: "Robert LoBianco"
+      person_id: "94434"
+    - role: "Stage Manager"
+      name: "Jane E Neufeld"
+      person_id: "52548"
   orchestra: []
   replacements: []
 box_office:
@@ -236,11 +379,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -274,7 +414,8 @@ The American Clock is a play by Arthur Miller. The play is about 1930s America d
 | Field | Value |
 | --- | --- |
 | Opened | 1980-11-20 |
-| Previewed from | — |
+| Previewed from | 1980-11-11 |
+| Previews | 11 |
 | Closed | 1980-11-30 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -291,11 +432,22 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Attendant | Susan Sharkey |
+| Attendant; Edie; Jeanette Ramsey; Lucille | Susan Sharkey |
 | Bicycle Thief | Bill Smitrovich |
+| Bicycle Thief; Piano Mover; Rudy; Ryan; Waiter | Bill Smitrovich |
+| Bush; Joe | David Chandler |
+| Clarence; Isaac; Jerome; Piano Mover; Waiter | Donnie Burks |
 | Clayton | Robert Harper |
+| Clayton; Ralph; Sidney Margolies | Bob Harper |
+| Doris; Grace; Isabel | Marilyn Caskey |
+| Dugan; Taylor; Tony | Edward Seamon |
+| Durant; Piano Mover; Sheriff; Toland | Alan North |
 | Fanny Margolies | Francine Beers |
+| Fanny Margolies; Myrna | Francine Beers |
 | Frank | Peter Francis James |
+| Frank; Livermore; Man in Welfare Office; Stanislaus | Ralph Drischell |
 | Grace | Marilyn Caskey |
+| Grandpa; Kapush | Salem Ludwig |
 | Irene | Lil Henderson |
 | Irene | Rosanna Carter |
 | Joe | David Chandler |
@@ -314,24 +466,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Attendant; Doris; Edie; Grace; Isabel; Jeanette Ramsey; Lucille | Suzanne Reichard | Understudy/Swing |
+| Bicycle Thief; Clarence; Frank; Isaac; Piano Mover; Rudy; Ryan; Waiter | Peter Francis James | Understudy/Swing |
+| Irene; Myrna | Lil Henderson | Understudy/Swing |
+| Rose Baum | Tresa Hughes | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Robert Dennis |
 | composer (incidental music) | Robert Dennis |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Vivian Matalon |
 | director | Vivian Matalon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Wojewodski |
+| Hair Design | Charles LoPresto |
+| Lighting Design | Neil Peter Jampolis |
+| Scenic Design | Karl Eigsti |
 | costume designer | Robert Wojewodski |
 | hair designer | Charles LoPresto |
 | lighting designer | Neil Peter Jampolis |
@@ -341,6 +508,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Lynn Kressel |
+| Company Manager | Al J Isaac |
+| General Manager | Jack Schlissel, Jay Kingwill |
+| General Press Representative | Joe Wolhandler |
+| Original Producer | Harold Clurman Theater |
+| Producer | Herbert Wasserman, Jack Garfein, Warner Theatre Productions, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Lynn Kressel |
 | company manager | Al Isaac |
@@ -353,6 +527,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert LoBianco |
+| Stage Manager | Jane E Neufeld |
 | production stage manager | Robert LoBianco |
 | stage manager | Jane Neufeld |
 
@@ -364,6 +540,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Cover Design | Gilbert Lesser |
+| Inspired by <i>Hard Times</i> | Studs Terkel |
+| Produced in May 1980 at | Spoleto Festival USA |
+| Writer | Arthur Miller |
 | playwright | Arthur Miller |
 | theatre operator | The Messrs Nederlander |
 | theatre owner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -386,15 +566,13 @@ The Baum family—father Moe, mother Rose and son Lee are trying to cope during 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

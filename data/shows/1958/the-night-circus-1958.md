@@ -135,12 +135,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Owner/Bartender"
+      performer: "Al Lewis"
+      person_id: "1631"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Frank Corsaro"
+      person_id: "35331"
+    - department: "direction"
+      role: "Director"
       name: "Frank Corsaro"
       person_id: "35331"
     - department: "design"
@@ -155,8 +166,23 @@ people:
       role: "costume designer"
       name: "Patricia Zipprodt"
       person_id: "87134"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lee Watson"
+      person_id: "65761"
   producers:
     - role: "producer"
+      name: "Jay Julien"
+      person_id: "53297"
+    - role: "Producer"
       name: "Jay Julien"
       person_id: "53297"
   crew:
@@ -166,6 +192,15 @@ people:
     - role: "stage manager"
       name: "Robert Hacha"
       person_id: "94196"
+    - role: "Production Stage Manager"
+      name: "Edward Julien"
+      person_id: "28029"
+    - role: "Stage Manager"
+      name: "Robert Hacha"
+      person_id: "94196"
+    - role: "Stage Manager"
+      name: "Peter Collins"
+      person_id: "89073"
   orchestra: []
   replacements: []
 box_office:
@@ -229,6 +264,7 @@ sources:
 | --- | --- |
 | Opened | 1958-12-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-12-06 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -256,6 +292,7 @@ No pre-Broadway engagement recorded.
 | Joy | Ben Gazzara |
 | Lady of the Evening | Patricia Roe |
 | Nellie Milwaukee | Arlene Golonka |
+| Owner/Bartender | Al Lewis |
 | Policeman | Hazen Gifford |
 | The Rock | Bartel La Rue |
 | Waiter | Michael St John |
@@ -266,6 +303,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -274,12 +315,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Corsaro |
 | director | Frank Corsaro |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Lighting Design | Lee Watson |
+| Scenic Design | David Hays |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Lee Watson |
 | scenic designer | David Hays |
@@ -288,6 +333,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Paul Groll |
+| General Manager | Norman Maibaum |
+| Press Representative | Ben Kornzweig, Karl N Bernstein, Robert E Feinberg |
+| Producer | Jay Julien |
 | company manager | Paul Groll |
 | general manager | Norman Maibaum |
 | press representative | Ben Kornzweig |
@@ -297,6 +346,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Edward Julien |
+| Stage Manager | Peter Collins, Robert Hacha |
 | production stage manager | Edward Julien |
 | stage manager | Robert Hacha |
 
@@ -308,6 +359,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Michael V Gazzo |
 | playwright | Michael V Gazzo |
 
 ## Box Office

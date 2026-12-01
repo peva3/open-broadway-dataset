@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-03-03"
   opening: "2008-03-27"
   closing: "2009-01-11"
 counts:
   previews: null
-  performances: 0
+  performances: 332
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "2008-03-27"
       end: "2009-01-11"
@@ -275,7 +275,264 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mazeppa; Miss Cratchitt"
+      performer: "Lenora Nemetz"
+      person_id: "65993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bougeron-Cochon; Georgie; Mr. Goldstone"
+      performer: "Bill Bateman"
+      person_id: "11036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pastey; Uncle Jocko"
+      performer: "Jim Bracchitta"
+      person_id: "55445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baby June; Balloon Girl; Ensemble"
+      performer: "Katie Micha"
+      person_id: "62770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sami Gayle"
+      person_id: "98262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cigar; Pop"
+      performer: "Bill Raymond"
+      person_id: "11247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bill Bateman"
+      person_id: "11036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phil; Weber"
+      performer: "Brian Reddy"
+      person_id: "12936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John James Scacchetti"
+      person_id: "57831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Katie Micha"
+      person_id: "62770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betsy Ann; Ensemble"
+      performer: "Beckley Andrews"
+      person_id: "8970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna Mae; Ensemble"
+      performer: "Nancy Renee Braun"
+      person_id: "83577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Rich Boy; Vladimir"
+      performer: "Kyrian Friedenberg"
+      person_id: "64294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol Ann; Ensemble"
+      performer: "Sarah Marie Hicks"
+      person_id: "98767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; L.A."
+      performer: "Steve Konopelski"
+      person_id: "101536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie; Ensemble; Tap Dancer"
+      performer: "Matthew Lobenhofer"
+      person_id: "76728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes; Ensemble"
+      performer: "Nicole Mangi"
+      person_id: "84788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy Scout; Ensemble"
+      performer: "Andy Richardson"
+      person_id: "4897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Renée; Waitress"
+      performer: "Jessica Rush"
+      person_id: "55201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Marjorie May"
+      performer: "Alicia Sable"
+      person_id: "3540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Kansas"
+      performer: "John James Scacchetti"
+      person_id: "57831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hopalong; Military Boy"
+      performer: "Rider Quentin Stanton"
+      person_id: "93394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Driver; Ensemble; Yonkers"
+      performer: "Pearce Wegener"
+      person_id: "88347"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Rose"
+      performer: "Lenora Nemetz"
+      person_id: "65993"
+      covers: null
+      start: null
+      end: null
+    - character: "Herbie"
+      performer: "Jim Bracchitta"
+      person_id: "55445"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise; Miss Cratchitt"
+      performer: "Jessica Rush"
+      person_id: "55201"
+      covers: null
+      start: null
+      end: null
+    - character: "Dainty June"
+      performer: "Mindy Dougherty"
+      person_id: "80228"
+      covers: null
+      start: null
+      end: null
+    - character: "Pastey; Tulsa"
+      performer: "Pearce Wegener"
+      person_id: "88347"
+      covers: null
+      start: null
+      end: null
+    - character: "Electra; Mazeppa; Miss Cratchitt; Tessie Tura"
+      performer: "Dorothy Stanley"
+      person_id: "25408"
+      covers: null
+      start: null
+      end: null
+    - character: "Georgie; Kansas; L.A.; Pastey; Yonkers; Swing"
+      performer: "Matt Gibson"
+      person_id: "76583"
+      covers: null
+      start: null
+      end: null
+    - character: "Bougeron-Cochon"
+      performer: "John James Scacchetti"
+      person_id: "57831"
+      covers: null
+      start: null
+      end: null
+    - character: "Cigar; Phil; Pop; Uncle Jocko; Weber"
+      performer: "Andrew Boyer"
+      person_id: "4652"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby June; Baby Louise"
+      performer: "Katie Micha"
+      person_id: "62770"
+      covers: null
+      start: null
+      end: null
+    - character: "Cigar"
+      performer: "Bill Bateman"
+      person_id: "11036"
+      covers: null
+      start: null
+      end: null
+    - character: "Agnes; Balloon Girl"
+      performer: "Alicia Sable"
+      person_id: "3540"
+      covers: null
+      start: null
+      end: null
+    - character: "Military Boys"
+      performer: "Kyrian Friedenberg"
+      person_id: "64294"
+      covers: null
+      start: null
+      end: null
+    - character: "Newsboys"
+      performer: "Rider Quentin Stanton"
+      person_id: "93394"
+      covers: null
+      start: null
+      end: null
+    - character: "Kansas; L.A.; Yonkers"
+      performer: "Matty Price"
+      person_id: "76836"
+      covers: null
+      start: null
+      end: null
+    - character: "Renée; Waitress; Swing"
+      performer: "Lisa Rohinsky"
+      person_id: "68051"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -303,6 +560,30 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Conductor"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Jeffrey Harris"
+      person_id: "54299"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jeffrey Harris"
+      person_id: "54299"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Robert Ginzler"
+      person_id: "94155"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -321,6 +602,26 @@ people:
       person_id: "54836"
     - department: "direction"
       role: "assistant choreographer"
+      name: "Roger Preston Smith"
+      person_id: "95447"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "direction"
+      role: "Original Direction and Choreography"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Reproduction Choreographer"
+      name: "Bonnie Walker"
+      person_id: "12453"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Isaac Klein"
+      person_id: "48857"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "Roger Preston Smith"
       person_id: "95447"
     - department: "design"
@@ -379,6 +680,62 @@ people:
       role: "associate lighting designer"
       name: "Ryan O'Gara"
       person_id: "97551"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Youmans"
+      person_id: "52319"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Wig & Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Associate Wig Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Adrienne Kapalko"
+      person_id: "1228"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "David Stollings"
+      person_id: "22320"
   producers:
     - role: "producer"
       name: "Jack Viertel"
@@ -386,6 +743,33 @@ people:
     - role: "producer (based on production)"
       name: "New+York+City+Center+Encores!+Summer+Stars"
       person_id: "84486"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "The RFBV Group"
+      person_id: "103889"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Producer"
+      name: "Ted Hartley"
+      person_id: "pbp-tedhartley"
+    - role: "Producer"
+      name: "Roger Horchow Productions"
+      person_id: "pbp-rogerhorchowproductions"
+    - role: "Producer"
+      name: "David Ian"
+      person_id: "pbp-davidian"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Jack Viertel"
+      person_id: "50719"
   crew:
     - role: "production stage manager"
       name: "Craig Jacobs"
@@ -399,6 +783,21 @@ people:
     - role: "first assistant stage manager"
       name: "Tom Capps"
       person_id: "105321"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Craig Jacobs"
+      person_id: "19971"
+    - role: "Stage Manager"
+      name: "Gary Mickelson"
+      person_id: "37743"
+    - role: "Assistant Stage Manager"
+      name: "Tom Capps"
+      person_id: "105321"
+    - role: "Assistant Stage Manager"
+      name: "Nancy Elizabeth Vest"
+      person_id: "83471"
   orchestra:
     - instrument: "bass"
       performer: "Brian Cassier"
@@ -444,7 +843,163 @@ people:
       performer: "Wayne Goodman"
       person_id: "109599"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Jeffrey Harris"
+      person_id: "54299"
+      chair: null
+    - instrument: "Bass"
+      performer: "Brian Cassier"
+      person_id: "12813"
+      chair: null
+    - instrument: "Cello"
+      performer: "Vivian Israel"
+      person_id: "108165"
+      chair: null
+    - instrument: "Cello"
+      performer: "Peter Prosser"
+      person_id: "89385"
+      chair: null
+    - instrument: "Drums"
+      performer: "Paul Pizzuti"
+      person_id: "87914"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Nancy Billmann"
+      person_id: "83428"
+      chair: null
+    - instrument: "Harp"
+      performer: "Susan Jolles"
+      person_id: "102115"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Thad Wheeler"
+      person_id: "103634"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Wayne Goodman"
+      person_id: "109599"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Robert Fournier"
+      person_id: "pbp-robertfournier"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Bruce Eidem"
+      person_id: "13161"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Tony Kadleck"
+      person_id: "105910"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "James de+la+Garza"
+      person_id: "52324"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Kamau Adilifu"
+      person_id: "pbp-kamauadilifu"
+      chair: null
+    - instrument: "Viola"
+      performer: "Crystal Garner"
+      person_id: "20077"
+      chair: null
+    - instrument: "Viola"
+      performer: "Sally Shumway"
+      person_id: "97985"
+      chair: null
+    - instrument: "Violin"
+      performer: "Fritz Krakowski"
+      person_id: "pbp-fritzkrakowski"
+      chair: null
+    - instrument: "Violin"
+      performer: "Dana Ianculovici"
+      person_id: "20790"
+      chair: null
+    - instrument: "Violin"
+      performer: "Eric DeGioia"
+      person_id: "31140"
+      chair: null
+    - instrument: "Violin"
+      performer: "Marilyn Reynolds"
+      person_id: "73871"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Ralph Olsen"
+      person_id: "91147"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Adam Kolker"
+      person_id: "799"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "John Winder"
+      person_id: "58848"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Dennis Anderson"
+      person_id: "22995"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Edward Salkin"
+      person_id: "28268"
+      chair: null
+    - instrument: "Alto sax/Clarinet/Piccolo/Flute"
+      performer: "Tom Murray"
+      person_id: "105529"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Chudoba"
+      person_id: "57121"
+      chair: null
+    - instrument: "Special Keyboard Arrangements"
+      performer: "Danny Troob"
+      person_id: "21214"
+      chair: null
+    - instrument: "Special Keyboard Arrangements"
+      performer: "Nathan Kelly"
+      person_id: "pbp-nathankelly"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Lisa Rohinsky"
+      person_id: "68051"
+      character: "Agnes; Balloon Girl; Louise"
+    - role: "Replacement Performer"
+      name: "Jaclyn Taylor Ruggiero"
+      person_id: "pbp-jaclyntaylorruggiero"
+      character: "Balloon Girl; Baby Louise"
+    - role: "Replacement Performer"
+      name: "Jacob Clemente"
+      person_id: "pbp-jacobclemente"
+      character: "Boy Scout"
+    - role: "Replacement Performer"
+      name: "Nicole Mangi"
+      person_id: "84788"
+      character: "Dainty June"
+    - role: "Replacement Performer"
+      name: "Andrew Boyer"
+      person_id: "4652"
+      character: "Herbie"
+    - role: "Replacement Performer"
+      name: "Nancy Renee Braun"
+      person_id: "83577"
+      character: "Rene; Waitress"
+    - role: "Replacement Performer"
+      name: "Linda Balgord"
+      person_id: "67716"
+      character: "Rose"
+    - role: "Replacement Performer"
+      name: "Meg Guzulescu"
+      person_id: "77943"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jessica Rush"
+      person_id: "55201"
+      character: "Tessie Tura"
+    - role: "Replacement Performer"
+      name: "Matty Price"
+      person_id: "76836"
+      character: "Tulsa; Uncle Jocko"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2008-03-09"
@@ -803,11 +1358,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -833,7 +1386,7 @@ sources:
 
 # Gypsy
 
-*Revival musical · opened 27 March 2008 at the St. James Theatre (Broadway), New York*
+*Revival musical · opened 27 March 2008 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -846,12 +1399,13 @@ It is frequently considered one of the crowning achievements of the mid-twentiet
 | Field | Value |
 | --- | --- |
 | Opened | 2008-03-27 |
-| Previewed from | — |
+| Previewed from | 2008-03-03 |
+| Previews | unknown |
 | Closed | 2009-01-11 |
-| Performances | unknown |
+| Performances | 332 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -863,18 +1417,33 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Agnes | Nicole Mangi |
+| Agnes; Ensemble | Nicole Mangi |
 | Baby June | Sami Gayle |
+| Baby June; Balloon Girl; Ensemble | Katie Micha |
 | Baby Louise | Emma Rowley |
 | Balloon Girl | Katie Micha |
 | Betsy Ann | Beckley Andrews |
+| Betsy Ann; Ensemble | Beckley Andrews |
 | Bougeron-Cochon | Bill Bateman |
+| Bougeron-Cochon; Georgie; Mr. Goldstone | Bill Bateman |
 | Boy Scout | Andy Richardson |
+| Boy Scout; Ensemble | Andy Richardson |
 | Carol Ann | Sarah Marie Hicks |
+| Carol Ann; Ensemble | Sarah Marie Hicks |
+| Charlie; Ensemble; Tap Dancer | Matthew Lobenhofer |
 | Cigar | Bill Raymond |
+| Cigar; Pop | Bill Raymond |
 | Dainty June | Leigh Ann Larkin |
+| Driver; Ensemble; Yonkers | Pearce Wegener |
 | East St. Louis | Matty Price |
 | Edna Mae | Nancy Renã©e Braun |
+| Edna Mae; Ensemble | Nancy Renee Braun |
 | Electra | Marilyn Caskey |
+| Ensemble; Hopalong; Military Boy | Rider Quentin Stanton |
+| Ensemble; Kansas | John James Scacchetti |
+| Ensemble; L.A. | Steve Konopelski |
+| Ensemble; Marjorie May | Alicia Sable |
+| Ensemble; Rich Boy; Vladimir | Kyrian Friedenberg |
 | Geraldine | Mindy Dougherty |
 | Herbie | Boyd Gaines |
 | Hopalong | Rider Quentin Stanton |
@@ -884,15 +1453,23 @@ No pre-Broadway engagement recorded.
 | Louise | Laura Benanti |
 | Marjorie May | Alicia Sable |
 | Mazeppa | Dorothy Stanley |
+| Mazeppa; Miss Cratchitt | Lenora Nemetz |
 | Miss Cratchitt | Lenora Nemetz |
 | Pastey | Matt Gibson |
+| Pastey; Uncle Jocko | Jim Bracchitta |
 | Phil | Brian Reddy |
+| Phil; Weber | Brian Reddy |
 | Renée | Lisa Rohinsky |
+| Renée; Waitress | Jessica Rush |
 | Rose | Patti LuPone |
 | Tap Dancer | Matthew Lobenhofer |
 | Tessie Tura | Alison Fraser |
 | Tulsa | Tony Yazbeck |
 | Uncle Jocko | Jim Bracchitta |
+| Unnamed role | Bill Bateman |
+| Unnamed role | John James Scacchetti |
+| Unnamed role | Katie Micha |
+| Unnamed role | Sami Gayle |
 | Vladimir | Kyrian Friedenberg |
 | Waitress | Jessica Rush |
 | Weber | Andrew Boyer |
@@ -902,12 +1479,49 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes; Balloon Girl | Alicia Sable | Understudy/Swing |
+| Baby June; Baby Louise | Katie Micha | Understudy/Swing |
+| Bougeron-Cochon | John James Scacchetti | Understudy/Swing |
+| Cigar | Bill Bateman | Understudy/Swing |
+| Cigar; Phil; Pop; Uncle Jocko; Weber | Andrew Boyer | Understudy/Swing |
+| Dainty June | Mindy Dougherty | Understudy/Swing |
+| Electra; Mazeppa; Miss Cratchitt; Tessie Tura | Dorothy Stanley | Understudy/Swing |
+| Georgie; Kansas; L.A.; Pastey; Yonkers; Swing | Matt Gibson | Understudy/Swing |
+| Herbie | Jim Bracchitta | Understudy/Swing |
+| Kansas; L.A.; Yonkers | Matty Price | Understudy/Swing |
+| Louise; Miss Cratchitt | Jessica Rush | Understudy/Swing |
+| Military Boys | Kyrian Friedenberg | Understudy/Swing |
+| Newsboys | Rider Quentin Stanton | Understudy/Swing |
+| Pastey; Tulsa | Pearce Wegener | Understudy/Swing |
+| Renée; Waitress; Swing | Lisa Rohinsky | Understudy/Swing |
+| Rose | Lenora Nemetz | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes; Balloon Girl; Louise | Lisa Rohinsky | Replacement Performer |
+| Balloon Girl; Baby Louise | Jaclyn Taylor Ruggiero | Replacement Performer |
+| Boy Scout | Jacob Clemente | Replacement Performer |
+| Dainty June | Nicole Mangi | Replacement Performer |
+| Herbie | Andrew Boyer | Replacement Performer |
+| Rene; Waitress | Nancy Renee Braun | Replacement Performer |
+| Rose | Linda Balgord | Replacement Performer |
+| Swing | Meg Guzulescu | Replacement Performer |
+| Tessie Tura | Jessica Rush | Replacement Performer |
+| Tulsa; Uncle Jocko | Matty Price | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jeffrey Harris |
+| Associate Musical Director | Jeffrey Harris |
+| Conductor | Patrick Vaccariello |
+| Musical Director | Patrick Vaccariello |
+| Orchestrations | Robert Ginzler, Sid Ramin |
 | associate conductor | Jeffrey Harris |
 | composer | Jule Styne |
 | conductor | Patrick Vaccariello |
@@ -919,6 +1533,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Roger Preston Smith |
+| Assistant Director | Isaac Klein |
+| Director | Arthur Laurents |
+| Original Direction and Choreography | Jerome Robbins |
+| Reproduction Choreographer | Bonnie Walker |
 | assistant choreographer | Roger Preston Smith |
 | assistant director | Isaac Klein |
 | choreographer (original) | Jerome Robbins |
@@ -929,6 +1548,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Amanda Zieve |
+| Assistant Scenic Designer | Adrienne Kapalko |
+| Assistant Sound Designer | David Stollings |
+| Associate Costume Designer | Martha Bromelmeier |
+| Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Designer | Jerome Martin |
+| Associate Sound Designer | David Bullard |
+| Associate Wig Designer | Giovanna Calabretta |
+| Costume Design | Martin Pakledinaz |
+| Lighting Design | Howell Binkley |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | James Youmans |
+| Sound Design | Dan Moses Schreier |
+| Wig & Hair Design | Paul Huntley |
 | assistant lighting designer | Amanda Zieve |
 | assistant scenic designer | Adrienne Kapalko |
 | assistant sound designer | David Stollings |
@@ -948,6 +1581,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Townsend Teague |
+| Casting | Jay Binder |
+| Company Manager | Sammy Ledbetter |
+| General Manager | Laura Green, Richard Frankel Productions |
+| General Press Representative | Barlow Hartman |
+| Press Representative | John Barlow, Melissa Bixler, Michael Hartman, Ryan Ratelle |
+| Producer | David Ian, Debra Black, Jack Viertel, Roger Berlind, Roger Horchow Productions, Roy Furman, Scott Rudin, Ted Hartley, The RFBV Group |
+| Promotions/Marketing | Broadway Print And+Mail |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Townsend Teague |
 | casting | Jay Binder |
@@ -961,6 +1603,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Nancy Elizabeth Vest, Tom Capps |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Craig Jacobs |
+| Stage Manager | Gary Mickelson |
 | assistant stage manager | Nancy Elizabeth Vest |
 | first assistant stage manager | Tom Capps |
 | production stage manager | Craig Jacobs |
@@ -970,6 +1616,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Alto sax/Clarinet/Piccolo/Flute | Tom Murray |
+| Bass | Brian Cassier |
+| Cello | Peter Prosser, Vivian Israel |
+| Drums | Paul Pizzuti |
+| French Horn | Nancy Billmann |
+| Harp | Susan Jolles |
+| Keyboards | Jeffrey Harris |
+| Percussion | Thad Wheeler |
+| Special Keyboard Arrangements | Danny Troob, Nathan Kelly |
+| Trombone | Bruce Eidem, Robert Fournier, Wayne Goodman |
+| Trumpet | James de+la+Garza, John Chudoba, Kamau Adilifu, Tony Kadleck |
+| Viola | Crystal Garner, Sally Shumway |
+| Violin | Dana Ianculovici, Eric DeGioia, Fritz Krakowski, Marilyn Reynolds |
+| Woodwinds | Adam Kolker, Dennis Anderson, Edward Salkin, John Winder, Ralph Olsen |
 | bass | Brian Cassier |
 | cello | Peter Prosser |
 | drums | Paul Pizzuti |
@@ -986,6 +1646,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Martin Pakledinaz | Sarah Cubbage, Tescia Seufferlein |
+| Based on the Presentation by | New York City Center Encores! |
+| Book | Arthur Laurents |
+| Dance Captain | Bill Bateman |
+| Lyrics | Stephen Sondheim |
+| Music | Jule Styne |
+| Music Arrangements | Patrick Vaccariello |
+| Music Preparation/Music Copying | Anixter Rice Music Services |
+| Musical Coordinator | Seymour Red Press |
+| Original Dance Arrangements | John Kander |
+| Photographer | Paul Kolnik |
+| Rehearsal Pianist | Jim Laev |
+| Suggested by the memoirs of | Gypsy Rose Lee |
+| Synthesizer Programmer | Randy Cohen |
+| Technical Supervisor | Juniper Street Productions |
 | bookwriter | Arthur Laurents |
 | dance captain | Bill Bateman |
 | musical coordinator | "Red" Seymour Press |
@@ -1042,12 +1717,9 @@ On the last day of the booking, the star stripper in the burlesque show is arres
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-11-25"
   opening: "1977-12-15"
   closing: "1978-02-19"
 counts:
-  previews: null
+  previews: 23
   performances: 77
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1977-12-15"
       end: "1978-02-19"
@@ -177,12 +177,159 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "English Soldier; Robert de Baudricourt"
+      performer: "Roy Cooper"
+      person_id: "96503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Executioner"
+      performer: "Jim Broaddus"
+      person_id: "55447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Page; Ensemble"
+      performer: "Pendleton Brown"
+      person_id: "88743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchesse de la Trémouille"
+      performer: "Gwendolyn Brown"
+      person_id: "42430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gilles de Rais"
+      performer: "Kenneth Gray"
+      person_id: "63347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Martin Ladvenu; Ensemble"
+      performer: "Nicholas Hormann"
+      person_id: "84577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monseigneur de la Trémouille"
+      performer: "Tom Klunis"
+      person_id: "105471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Page to Dunois; Thomas de Courcelles"
+      performer: "Stephen Lang"
+      person_id: "101319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Canon John D'Estivet; Ensemble"
+      performer: "John Rose"
+      person_id: "pbp-johnrose"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baudricourt's Steward; Ensemble; Page to Warwick"
+      performer: "Armin Shimerman"
+      person_id: "6665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertrand de Poulengey; Ensemble; Stranger"
+      performer: "Peter Van Norden"
+      person_id: "89456"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bertrand de Poulengey; Captain la Hire; Monseigneur de la Trémouille; Stranger"
+      performer: "Jim Broaddus"
+      person_id: "55447"
+      covers: null
+      start: null
+      end: null
+    - character: "Brother Martin Ladvenu"
+      performer: "Pendleton Brown"
+      person_id: "88743"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert de Baudricourt"
+      performer: "Robert Gerringer"
+      person_id: "94146"
+      covers: null
+      start: null
+      end: null
+    - character: "Canon John D'Estivet"
+      performer: "Kenneth Gray"
+      person_id: "63347"
+      covers: null
+      start: null
+      end: null
+    - character: "Duchesse de la Trémouille; Joan"
+      performer: "Sarah Jane Gwillim"
+      person_id: "98829"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter Cauchon; Richard de Beauchamp"
+      performer: "Tom Klunis"
+      person_id: "105471"
+      covers: null
+      start: null
+      end: null
+    - character: "Baudricourt's Steward; The Dauphin"
+      performer: "Stephen Lang"
+      person_id: "101319"
+      covers: null
+      start: null
+      end: null
+    - character: "Chaplain de Stogumber; The Archbishop of Rheims; The Inquisitor"
+      performer: "John Rose"
+      person_id: "pbp-johnrose"
+      covers: null
+      start: null
+      end: null
+    - character: "Dunois"
+      performer: "Ed Setrakian"
+      person_id: "26630"
+      covers: null
+      start: null
+      end: null
+    - character: "English Soldier; Thomas de Courcelles"
+      performer: "Armin Shimerman"
+      person_id: "6665"
+      covers: null
+      start: null
+      end: null
+    - character: "The Executioner"
+      performer: "Peter Van Norden"
+      person_id: "89456"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical supervisor"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - department: "music"
+      role: "Musical Supervisor"
       name: "Earl Shendell"
       person_id: "26438"
     - department: "direction"
@@ -191,6 +338,14 @@ people:
       person_id: "57127"
     - department: "direction"
       role: "circle in the square public relations director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "Director"
+      name: "John Clark"
+      person_id: "57127"
+    - department: "direction"
+      role: "Circle in the Square Public Relations Director"
       name: "Merle Debuskey"
       person_id: "78261"
     - department: "design"
@@ -209,10 +364,29 @@ people:
       role: "costume designer"
       name: "Zack Brown"
       person_id: "112489"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "James Bernardi"
@@ -220,6 +394,12 @@ people:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
   orchestra: []
   replacements: []
 box_office:
@@ -251,11 +431,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -278,7 +455,7 @@ sources:
 
 # Saint Joan
 
-*Revival play · opened 15 December 1977 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 15 December 1977 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -292,12 +469,13 @@ The play reflects Shaw's belief that the people involved in Joan's trial acted a
 | Field | Value |
 | --- | --- |
 | Opened | 1977-12-15 |
-| Previewed from | — |
+| Previewed from | 1977-11-25 |
+| Previews | 23 |
 | Closed | 1978-02-19 |
 | Performances | 77 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -308,19 +486,30 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Baudricourt's Steward; Ensemble; Page to Warwick | Armin Shimerman |
 | Bertrand de Poulengey | Peter Van Norden |
+| Bertrand de Poulengey; Ensemble; Stranger | Peter Van Norden |
+| Brother Martin Ladvenu; Ensemble | Nicholas Hormann |
+| Canon John D'Estivet; Ensemble | John Rose |
 | Captain la Hire | Ed Setrakian |
 | Chaplain de Stogumber | Robert Gerringer |
 | Court Page | Pendleton Brown |
+| Court Page; Ensemble | Pendleton Brown |
+| Duchesse de la Trémouille | Gwendolyn Brown |
 | Dunois | Joseph Bova |
 | English Soldier | Roy Cooper |
+| English Soldier; Robert de Baudricourt | Roy Cooper |
 | Ensemble | Jim Broaddus |
 | Ensemble | "i" John Rose |
 | Ensemble | Armin Shimerman |
 | Ensemble | Nicholas Hormann |
 | Ensemble | Sarah Jane Gwillim |
+| Ensemble; Gilles de Rais | Kenneth Gray |
+| Ensemble; Page to Dunois; Thomas de Courcelles | Stephen Lang |
+| Ensemble; The Executioner | Jim Broaddus |
 | Gilles de Rais | Kenneth Gray |
 | Joan | Lynn Redgrave |
+| Monseigneur de la Trémouille | Tom Klunis |
 | Peter Cauchon | Paul Shyre |
 | Richard de Beauchamp | Philip Bosco |
 | The Archbishop of Rheims | Tom Aldredge |
@@ -334,18 +523,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baudricourt's Steward; The Dauphin | Stephen Lang | Understudy/Swing |
+| Bertrand de Poulengey; Captain la Hire; Monseigneur de la Trémouille; Stranger | Jim Broaddus | Understudy/Swing |
+| Brother Martin Ladvenu | Pendleton Brown | Understudy/Swing |
+| Canon John D'Estivet | Kenneth Gray | Understudy/Swing |
+| Chaplain de Stogumber; The Archbishop of Rheims; The Inquisitor | John Rose | Understudy/Swing |
+| Duchesse de la Trémouille; Joan | Sarah Jane Gwillim | Understudy/Swing |
+| Dunois | Ed Setrakian | Understudy/Swing |
+| English Soldier; Thomas de Courcelles | Armin Shimerman | Understudy/Swing |
+| Peter Cauchon; Richard de Beauchamp | Tom Klunis | Understudy/Swing |
+| Robert de Baudricourt | Robert Gerringer | Understudy/Swing |
+| The Executioner | Peter Van Norden | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Earl Shendell |
 | musical supervisor | Earl Shendell |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Circle in the Square Public Relations Director | Merle Debuskey |
+| Director | John Clark |
 | circle in the square public relations director | Merle Debuskey |
 | director | John Clark |
 
@@ -353,6 +561,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Zack Brown |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | John McLain |
+| Scenic Design | David Jenkins |
 | costume designer | Zack Brown |
 | hair and wig designer | Paul Huntley |
 | lighting designer | John McLain |
@@ -362,6 +574,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Lynn Kressel |
+| Company Manager | William Conn |
+| Press | David Roggensack |
+| Producer | Circle in the Square |
 | casting consultant | Lynn Kressel |
 | company manager | William Conn |
 | press representative | David Roggensack |
@@ -371,6 +587,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Randall Brooks |
+| Stage Manager | James Bernardi |
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 
@@ -382,6 +600,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Poster Art | Barbara Sandler |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -413,15 +634,13 @@ Joan accepts …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

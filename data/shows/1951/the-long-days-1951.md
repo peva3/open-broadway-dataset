@@ -13,7 +13,7 @@ dates:
   opening: "1951-04-20"
   closing: "1951-04-21"
 counts:
-  previews: null
+  previews: 4
   performances: 3
   intermissions: 0
 runtime_minutes: null
@@ -105,12 +105,26 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
   producers:
     - role: "producer"
       name: "Tait Buell"
       person_id: "102939"
+    - role: "Producer"
+      name: "Tait Buell"
+      person_id: "102939"
   crew:
     - role: "stage manager"
+      name: "Gene Parlowin"
+      person_id: "38010"
+    - role: "Stage Manager"
       name: "Gene Parlowin"
       person_id: "38010"
   orchestra: []
@@ -176,6 +190,7 @@ sources:
 | --- | --- |
 | Opened | 1951-04-20 |
 | Previewed from | — |
+| Previews | 4 |
 | Closed | 1951-04-21 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -207,6 +222,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -219,6 +238,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Scenic Design | Eldon Elder |
 | costume designer | Ruth Morley |
 | scenic designer | Eldon Elder |
 
@@ -226,12 +247,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Tait Buell |
 | producer | Tait Buell |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Gene Parlowin |
 | stage manager | Gene Parlowin |
 
 ## Orchestra
@@ -242,6 +265,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Davis Snow |
 | playwright | Davis Snow |
 
 ## Box Office

@@ -101,10 +101,21 @@ people:
       start: null
       end: null
       note: null
+    - character: "Major General Stanley"
+      performer: "Ralph Riggs"
+      person_id: "91162"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "SM Chartock"
+      person_id: "97708"
     - department: "design"
       role: "costume designer"
       name: "Peggy Morrison"
@@ -113,12 +124,30 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peggy Morrison"
+      person_id: "88638"
   producers:
     - role: "producer"
       name: "SM Chartock"
       person_id: "97708"
+    - role: "Producer"
+      name: "SM Chartock"
+      person_id: "97708"
   crew:
     - role: "production manager"
+      name: "Lewis Pierce"
+      person_id: "67051"
+    - role: "Production Manager"
       name: "Lewis Pierce"
       person_id: "67051"
   orchestra: []
@@ -193,6 +222,7 @@ The Pirates of Penzance was the fifth Gilbert and …
 | --- | --- |
 | Opened | 1949-10-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-10-15 |
 | Performances | 8 |
 | Intermissions | 1 |
@@ -214,6 +244,7 @@ No pre-Broadway engagement recorded.
 | Isabel | Marie Petek |
 | Kate | Beverly Janis |
 | Mabel | Kathleen Roche |
+| Major General Stanley | Ralph Riggs |
 | Major-General Stanley | Ralph Riggs |
 | Richard | Joseph Macauley |
 | Ruth | Jean Handzlik |
@@ -225,18 +256,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | SM Chartock |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Peggy Morrison |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Peggy Morrison |
 | scenic designer | Ralph Alswang |
 
@@ -244,12 +284,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | SM Chartock |
 | producer | SM Chartock |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Lewis Pierce |
 | production manager | Lewis Pierce |
 
 ## Orchestra
@@ -260,6 +302,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sir Arthur Sullivan |
+| Writer | W S Gilbert |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-12-04"
-  closing: null
+  closing: "1932-01-02"
 counts:
   previews: null
   performances: 35
@@ -22,7 +22,7 @@ venues:
     - name: "49th Street Theatre"
       city: "New York"
       start: "1931-12-04"
-      end: null
+      end: "1932-01-02"
       note: null
   pre_broadway:
     flagged: false
@@ -290,7 +290,14 @@ people:
       role: "director (staging)"
       name: "Maurice Schwartz"
       person_id: "77224"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Maurice Schwartz"
+      person_id: "77224"
+  producers:
+    - role: "Producer"
+      name: "Maurice Schwartz"
+      person_id: "77224"
   crew: []
   orchestra: []
   replacements: []
@@ -327,7 +334,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -357,12 +363,13 @@ sources:
 | --- | --- |
 | Opened | 1931-12-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-01-02 |
 | Performances | 35 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 49th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -415,6 +422,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -423,6 +434,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Maurice Schwartz |
 | director (staging) | Maurice Schwartz |
 
 ## Design
@@ -431,7 +443,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Maurice Schwartz |
 
 ## Stage Crew
 
@@ -445,6 +459,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Forrest Wilson, William Schack |
+| Writer | Ernst Toller |
 | playwright | Ernst Toller |
 
 ## Box Office
@@ -465,7 +481,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

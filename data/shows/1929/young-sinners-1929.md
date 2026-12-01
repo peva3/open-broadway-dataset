@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-11-28"
-  closing: null
+  closing: "1930-08-01"
 counts:
   previews: null
   performances: 289
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1929-11-28"
-      end: null
+      end: "1930-08-01"
       note: null
   pre_broadway:
     flagged: false
@@ -150,14 +150,25 @@ people:
       role: "director"
       name: "Stanley Logan"
       person_id: "100915"
+    - department: "direction"
+      role: "Director"
+      name: "Stanley Logan"
+      person_id: "100915"
     - department: "design"
       role: "scenic designer"
+      name: "Rollo Wayne"
+      person_id: "95554"
+    - department: "design"
+      role: "Scenic Design"
       name: "Rollo Wayne"
       person_id: "95554"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producers"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew: []
   orchestra: []
   replacements: []
@@ -193,7 +204,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -232,12 +242,13 @@ Young Sinners is a comedic play by Elmer Harris that first premiered at the Moro
 | --- | --- |
 | Opened | 1929-11-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-08-01 |
 | Performances | 289 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -270,6 +281,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -278,18 +293,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Stanley Logan |
 | director | Stanley Logan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Rollo Wayne |
 | scenic designer | Rollo Wayne |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producers | Messrs Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -304,6 +322,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elmer Harris |
 | playwright | Elmer Harris |
 
 ## Box Office
@@ -324,7 +343,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

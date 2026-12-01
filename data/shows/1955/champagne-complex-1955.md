@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1955-04-12"
       end: "1955-04-30"
@@ -63,12 +63,24 @@ people:
       role: "composer"
       name: "Jerry Stevens"
       person_id: "55030"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Stevens"
+      person_id: "55030"
     - department: "direction"
       role: "director (staging)"
       name: "Michael Gordon"
       person_id: "78712"
     - department: "direction"
       role: "publicity director"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - department: "direction"
+      role: "Staging"
+      name: "Michael Gordon"
+      person_id: "78712"
+    - department: "direction"
+      role: "Publicity Director"
       name: "Samuel J Friedman"
       person_id: "98353"
     - department: "design"
@@ -79,6 +91,9 @@ people:
     - role: "producer"
       name: "Gayle Stine"
       person_id: "37852"
+    - role: "Producer"
+      name: "Gayle Stine"
+      person_id: "37852"
   crew:
     - role: "assistant stage manager"
       name: "Peter Eilers"
@@ -86,6 +101,12 @@ people:
     - role: "stage manager"
       name: "Peter Zeisler"
       person_id: "89495"
+    - role: "Stage Manager"
+      name: "Peter Zeisler"
+      person_id: "89495"
+    - role: "Assistant Stage Manager"
+      name: "Peter Eilers"
+      person_id: "89126"
   orchestra: []
   replacements: []
 box_office:
@@ -141,7 +162,7 @@ sources:
 
 # Champagne Complex
 
-*Original play · opened 12 April 1955 at the Cort Theatre (Broadway), New York*
+*Original play · opened 12 April 1955 at the Cort Theatre, New York*
 
 ## Run
 
@@ -149,11 +170,12 @@ sources:
 | --- | --- |
 | Opened | 1955-04-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-04-30 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -174,10 +196,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerry Stevens |
 | composer | Jerry Stevens |
 | music arranger | Frank Beery |
 
@@ -185,6 +212,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Publicity Director | Samuel J Friedman |
+| Staging | Michael Gordon |
 | director (staging) | Michael Gordon |
 | publicity director | Samuel J Friedman |
 
@@ -198,6 +227,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | C Edwin Knill |
+| Producer | Gayle Stine |
 | general manager | C Edwin Knill |
 | producer | Gayle Stine |
 
@@ -205,6 +236,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Peter Eilers |
+| Stage Manager | Peter Zeisler |
 | assistant stage manager | Peter Eilers |
 | stage manager | Peter Zeisler |
 
@@ -216,6 +249,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Frank Beery |
+| Orchestra Supervisor | Jack Eaton |
+| Production Design | Charles Elson |
+| Writer | Leslie Stevens |
 | playwright | "iii" Leslie Stevens |
 | production assistant | Jane Romano |
 

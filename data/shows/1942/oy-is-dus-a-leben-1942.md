@@ -177,6 +177,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Getzel; Jacob P. Adler; Romanian Student"
+      performer: "Boris Auerbach"
+      person_id: "12476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Kessler; Ziggie"
+      performer: "Izidor Casher"
+      person_id: "49207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nadya; Vaschti"
+      performer: "Jennie Casher"
+      person_id: "54446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Misha; Theater"
+      performer: "Leon Gold"
+      person_id: "66213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Comedian; Sigmund Mogilesco"
+      performer: "Sam Kasten"
+      person_id: "98120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Achashverosh; Zalmyn"
+      performer: "David Lubritzky"
+      person_id: "22011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie Thomashefsky; Zelda"
+      performer: "Tillie Rabinowitz"
+      person_id: "104914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvia; Vaizuso"
+      performer: "Esta Saltzman"
+      person_id: "31728"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -197,12 +253,31 @@ people:
       role: "choreographer"
       name: "Lillian Shapero"
       person_id: "67536"
+    - department: "direction"
+      role: "Director"
+      name: "Jacob Kalich"
+      person_id: "50880"
+    - department: "direction"
+      role: "Choreographer"
+      name: "David Lubritzky"
+      person_id: "22011"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lillian Shapero"
+      person_id: "67536"
     - department: "design"
       role: "scenic designer"
       name: "Harry Gordon Bennett"
       person_id: "43998"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Gordon Bennett"
+      person_id: "43998"
   producers:
     - role: "producer"
+      name: "Edwin A Relkin"
+      person_id: "28419"
+    - role: "Producer"
       name: "Edwin A Relkin"
       person_id: "28419"
   crew: []
@@ -270,6 +345,7 @@ sources:
 | --- | --- |
 | Opened | 1942-10-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-02-06 |
 | Performances | 139 |
 | Intermissions | 0 |
@@ -286,17 +362,24 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Comedian | Sam Kasten |
+| A Comedian; Sigmund Mogilesco | Sam Kasten |
 | Achashverosh | David Lubritzky |
+| Achashverosh; Zalmyn | David Lubritzky |
 | Bessie Thomashefsky | Tillie Rabinowitz |
+| Bessie Thomashefsky; Zelda | Tillie Rabinowitz |
 | Boris Thomashefsky | Michael Welinski |
 | Chayeh-Sura | Rebecca Weintraub |
 | David Kessler | Izidor Casher |
+| David Kessler; Ziggie | Izidor Casher |
+| Getzel; Jacob P. Adler; Romanian Student | Boris Auerbach |
 | Jacob P. Adler | Boris Auerbach |
 | Keni Lipzin | Celia Pearson |
 | Misha | Leon Gold |
+| Misha; Theater | Leon Gold |
 | Molly | Molly Picon |
 | Mr. Kay | Jacob Kalich |
 | Mrs. Picon | Dora Weissman |
+| Nadya; Vaschti | Jennie Casher |
 | Rebbitzen | Rosa Greenfield |
 | Refugee Child | Herbert Cohen |
 | Refugee Child | Sam Milman |
@@ -304,6 +387,7 @@ No pre-Broadway engagement recorded.
 | Romanian Policeman | Samuel Mlanock |
 | Rosalia | Anna Appel |
 | Schlome | Charles Cohan |
+| Sylvia; Vaizuso | Esta Saltzman |
 | Vaizuso | Esta Saltzman |
 | Vaschti | Jennie Casher |
 
@@ -312,6 +396,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -324,6 +412,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | David Lubritzky, Lillian Shapero |
+| Director | Jacob Kalich |
 | choreographer | Lillian Shapero |
 | director | Jacob Kalich |
 
@@ -331,12 +421,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Harry Gordon Bennett |
 | scenic designer | Harry Gordon Bennett |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Edwin A Relkin |
 | producer | Edwin A Relkin |
 
 ## Stage Crew
@@ -351,6 +443,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Jacob Jalich |
+| Lyrics | Molly Picon |
+| Music | Joseph Rumshinsky |
 | bookwriter | Jacob Jalich |
 
 ## Box Office

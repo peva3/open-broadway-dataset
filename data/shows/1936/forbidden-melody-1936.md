@@ -317,6 +317,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Butler; Gentleman of the Ensemble"
+      performer: "Tomes Chapman"
+      person_id: "105697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederic; Gentleman of the Ensemble"
+      performer: "Harry Raine"
+      person_id: "44332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Fedovitch; Gentleman of the Ensemble"
+      performer: "Gladstone Waldrip"
+      person_id: "40704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Girl; Lady of the Ensemble"
+      performer: "Dolores Flanders"
+      person_id: "23801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Girl; Lady of the Ensemble"
+      performer: "Muriel Murth"
+      person_id: "82972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Streetwalker; Lady of the Ensemble"
+      performer: "Marie Louise Quevli"
+      person_id: "73583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waiter; Gentleman of the Ensemble"
+      performer: "Herman Williams"
+      person_id: "46856"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -337,12 +386,24 @@ people:
       role: "composer"
       name: "Sigmund Romberg"
       person_id: "100216"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Emmett Dolan"
+      person_id: "94059"
+    - department: "music"
+      role: "Orchestration"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "director (dialogue director)"
       name: "José Ruben"
       person_id: "60423"
     - department: "direction"
       role: "director (staging)"
+      name: "Macklin Megley"
+      person_id: "71209"
+    - department: "direction"
+      role: "Staging"
       name: "Macklin Megley"
       person_id: "71209"
     - department: "design"
@@ -353,8 +414,22 @@ people:
       role: "costume designer"
       name: "Ten Eyck"
       person_id: "103397"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Sergei Soudeikine"
+      person_id: "99304"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ten Eyck"
+      person_id: "103397"
   producers:
     - role: "producer"
+      name: "Jack Kirkland"
+      person_id: "50385"
+    - role: "Producer"
+      name: "Sam H Grisman"
+      person_id: "98097"
+    - role: "Producer"
       name: "Jack Kirkland"
       person_id: "50385"
   crew: []
@@ -429,6 +504,7 @@ La melodía prohibida, translated into English in English reviews as Forbidden M
 | --- | --- |
 | Opened | 1936-11-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1936-11-28 |
 | Performances | 32 |
 | Intermissions | 1 |
@@ -445,15 +521,22 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Girl | Dolores Flanders |
+| A Girl; Lady of the Ensemble | Dolores Flanders |
 | A Policeman | Richard Tolk |
 | A Streetwalker | Marie Louise Quevli |
+| A Streetwalker; Lady of the Ensemble | Marie Louise Quevli |
+| A Waiter; Gentleman of the Ensemble | Herman Williams |
 | Alexis Constantine | Charles Bryant |
 | Another Girl | Muriel Murth |
+| Another Girl; Lady of the Ensemble | Muriel Murth |
+| Butler; Gentleman of the Ensemble | Tomes Chapman |
 | Capt. Fedovitch | Gladstone Waldrip |
+| Capt. Fedovitch; Gentleman of the Ensemble | Gladstone Waldrip |
 | Col. Geza | Arthur Vinton |
 | Dancer | Helen Gray |
 | Doma | Joseph Greenwald |
 | Elene Constantine | Ruby Mercer |
+| Frederic; Gentleman of the Ensemble | Harry Raine |
 | Gentleman of the Ensemble | Tomes Chapman |
 | Gentleman of the Ensemble | William Dunn |
 | Gentleman of the Ensemble | Bruce Barclay |
@@ -492,10 +575,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Robert Emmett Dolan |
+| Orchestration | Don Walker |
 | composer | Sigmund Romberg |
 | lyricist | Otto Harbach |
 | musical director | Robert Emmett Dolan |
@@ -505,6 +594,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Macklin Megley |
 | director (dialogue director) | José Ruben |
 | director (staging) | Macklin Megley |
 
@@ -512,6 +602,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ten Eyck |
+| Scenic Design | Sergei Soudeikine |
 | costume designer | Ten Eyck |
 | scenic designer | Sergei Soudeikine |
 
@@ -519,6 +611,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jack Kirkland, Sam H Grisman |
 | producer | Jack Kirkland |
 
 ## Stage Crew
@@ -531,7 +624,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Otto Harbach |
+| Dialogue Direction | José Ruben |
+| Lyrics | Otto Harbach |
+| Music | Sigmund Romberg |
 
 ## Box Office
 

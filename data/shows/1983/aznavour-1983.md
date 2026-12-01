@@ -66,6 +66,14 @@ people:
       role: "conductor"
       name: "Aldo Frank"
       person_id: "2369"
+    - department: "music"
+      role: "Musical Director"
+      name: "Aldo Frank"
+      person_id: "2369"
+    - department: "music"
+      role: "Conductor"
+      name: "Aldo Frank"
+      person_id: "2369"
     - department: "design"
       role: "poster designer"
       name: "Joe Eula"
@@ -78,8 +86,22 @@ people:
       role: "sound designer"
       name: "Robert Kerzman"
       person_id: "94346"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Maurice Giraud"
+      person_id: "77152"
+    - department: "design"
+      role: "Sound Design"
+      name: "Robert Kerzman"
+      person_id: "94346"
   producers:
     - role: "producer"
+      name: "Lévon Sayan"
+      person_id: "70544"
+    - role: "Producer"
+      name: "Ron Delsener"
+      person_id: "95614"
+    - role: "Producer"
       name: "Lévon Sayan"
       person_id: "70544"
   crew: []
@@ -147,6 +169,7 @@ sources:
 | --- | --- |
 | Opened | 1983-03-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1983-03-26 |
 | Performances | 14 |
 | Intermissions | 1 |
@@ -173,10 +196,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Aldo Frank |
+| Musical Director | Aldo Frank |
 | conductor | Aldo Frank |
 
 ## Direction and Choreography
@@ -187,6 +216,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Maurice Giraud |
+| Sound Design | Robert Kerzman |
 | lighting designer | Maurice Giraud |
 | poster designer | Joe Eula |
 | sound designer | Robert Kerzman |
@@ -195,6 +226,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Concerts on the Green Advertising |
+| General Manager | Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Steven C Callahan |
+| General Press Representative | Milly Schoenbaum, Solters / Roskin / Friedman, Inc., Warren Knowlton |
+| Producer | Lévon Sayan, Ron Delsener |
 | advertising | Concerts on the Green Advertising |
 | general manager | Gary Gunas |
 | general press representative | Milly Schoenbaum |
@@ -212,6 +247,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Contractor | Aldo Frank |
+| Musical Coordinator | Bob Cranshaw |
+| Poster Design | Joe Eula |
 | musical coordinator | Bob Cranshaw |
 | theatre owner / operator | The Messrs Nederlander |
 

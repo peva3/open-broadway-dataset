@@ -219,6 +219,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Francis Clark Baird"
+      performer: "Elmer Brown"
+      person_id: "30147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lena Simon"
+      performer: "Jennie Moscowitz"
+      person_id: "54472"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,8 +241,15 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "John Golden"
+      person_id: "57569"
+    - role: "Producer"
       name: "John Golden"
       person_id: "57569"
   crew: []
@@ -303,6 +324,7 @@ Counsellor at Law is a 1933 American pre-Code drama film directed by William Wyl
 | --- | --- |
 | Opened | 1942-11-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-07-10 |
 | Performances | 258 |
 | Intermissions | 0 |
@@ -329,6 +351,7 @@ No pre-Broadway engagement recorded.
 | Cora Simon | Joan Wetmore |
 | David Simon | Phillip Gordon |
 | Dorothy Dwight | Norma Clerc |
+| Francis Clark Baird | Elmer Brown |
 | Francis Clark Baird | Elmer H Brown |
 | George Simon | Paul Muni |
 | Goldie Rindskopf | Freida Altman |
@@ -338,6 +361,7 @@ No pre-Broadway engagement recorded.
 | Johann Breitstein | Barrie Wanless |
 | John P. Tedesco | Samuel Bonnell |
 | Lena Simon | Jennie Moscovitz |
+| Lena Simon | Jennie Moscowitz |
 | Lillian Larue | Frances Tannehill |
 | Peter J. Malone | John L Kearney |
 | Regina Gordon | Olive Deering |
@@ -352,6 +376,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -364,12 +392,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | John Golden |
 | producer | John Golden |
 
 ## Stage Crew
@@ -384,6 +414,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elmer Rice |
 | playwright | Elmer Rice |
 
 ## Box Office

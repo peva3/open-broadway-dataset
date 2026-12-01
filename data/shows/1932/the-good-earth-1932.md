@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-10-17"
-  closing: null
+  closing: "1932-12-03"
 counts:
   previews: null
   performances: 56
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1932-10-17"
-      end: null
+      end: "1932-12-03"
       note: null
   pre_broadway:
     flagged: false
@@ -240,6 +240,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Rich Man; The Gatekeeper of the House of Hwang"
+      performer: "Homer Barton"
+      person_id: "47173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Peach Vendor; Another Poor Man"
+      performer: "Conrad Cantzen"
+      person_id: "19494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Poor Man"
+      performer: "Albert Hecht"
+      person_id: "2105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Speaker; Stranger"
+      performer: "Vincent Sherman"
+      person_id: "107470"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -248,14 +276,25 @@ people:
       role: "director (staging)"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Staging"
+      name: "Philip Moeller"
+      person_id: "89798"
     - department: "design"
       role: "scenic designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Scenic Design"
       name: "Lee Simonson"
       person_id: "65733"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -291,7 +330,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -331,12 +369,13 @@ A Broadway stage adaptation was produced by the Theatre Guild in 1932, written b
 | --- | --- |
 | Opened | 1932-10-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-12-03 |
 | Performances | 56 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -349,12 +388,15 @@ No pre-Broadway engagement recorded.
 | A Beggar | William Franklin |
 | A Doctor | Mark Schweid |
 | A Peach Vendor | Conrad Cantzen |
+| A Peach Vendor; Another Poor Man | Conrad Cantzen |
 | A Poor Man | Albert Hayes |
+| A Poor Man | Albert Hecht |
 | A Slave | Joan Hathaway |
 | A Slave | Nola Napoli |
 | A Tall Beggar | Harry M Cooke |
 | A Taoist Priest | Philip Wood |
 | A Young Speaker | Vincent Sherman |
+| A Young Speaker; Stranger | Vincent Sherman |
 | Ching | Clyde Franklin |
 | Cuckoo | Marjorie Wood |
 | Lotus | Sabene Newmark |
@@ -369,6 +411,7 @@ No pre-Broadway engagement recorded.
 | The Fool Child | Helen Hoy |
 | The Old Lord | Harold Thomas |
 | The Rich Man | Homer Barton |
+| The Rich Man; The Gatekeeper of the House of Hwang | Homer Barton |
 | Wang Lung | Claude Rains |
 | Wang Lung's Aunt | Jessie Ralph |
 | Wang Lung's Eldest Son | Harry Wood |
@@ -383,6 +426,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -391,18 +438,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Philip Moeller |
 | director (staging) | Philip Moeller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -417,6 +467,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Pearl S Buck |
+| Writer | Donald Davis, Owen Davis |
 | playwright | Owen Davis |
 
 ## Box Office
@@ -443,7 +495,6 @@ Wang Lung and his family move into town and rent the old House of Hwang. Now an 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

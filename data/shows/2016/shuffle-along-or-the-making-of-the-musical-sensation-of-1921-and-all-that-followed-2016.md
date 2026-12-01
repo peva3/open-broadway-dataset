@@ -14,7 +14,7 @@ dates:
   closing: "2016-07-24"
 counts:
   previews: null
-  performances: 0
+  performances: 100
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -268,7 +268,121 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Swing"
+      performer: "Alexandria Bradley"
+      person_id: "2783"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; The Harmony Kings"
+      performer: "CK Edwards"
+      person_id: "13923"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; William Grant Still"
+      performer: "Jason Holley"
+      person_id: "53131"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Lee Howard"
+      person_id: "65633"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Alicia Lundgren"
+      person_id: "3532"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; The Harmony Kings"
+      performer: "Britton Smith"
+      person_id: "13037"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Gertrude Saunders; Florence Mills; Eva; Mattie Wilkes; Madame-Madame"
+      performer: "Zurin Villanueva"
+      person_id: "112649"
+      covers: null
+      start: null
+      end: null
+    - character: "Lottie Gee"
+      performer: "Darlesia Cearcy"
+      person_id: "21302"
+      covers: null
+      start: null
+      end: null
+    - character: "Lottie Gee"
+      performer: "Amber Iman"
+      person_id: "4223"
+      covers: null
+      start: null
+      end: null
+    - character: "F.E. Miller"
+      performer: "JC Montgomery"
+      person_id: "49877"
+      covers: null
+      start: null
+      end: null
+    - character: "Aubrey Lyles"
+      performer: "Arbender J Robinson"
+      person_id: "6434"
+      covers: null
+      start: null
+      end: null
+    - character: "Eubie Blake"
+      performer: "Darius de Haas"
+      person_id: "21281"
+      covers: null
+      start: null
+      end: null
+    - character: "Noble Sissle"
+      performer: "Christian Dante White"
+      person_id: "17813"
+      covers: null
+      start: null
+      end: null
+    - character: "Gertrude Saunders; Florence Mills"
+      performer: "Pamela Yasutake"
+      person_id: "86699"
+      covers: null
+      start: null
+      end: null
+    - character: "Eva; Mattie Wilkes; Madame-Madame"
+      performer: "Janelle Neal"
+      person_id: "52817"
+      covers: null
+      start: null
+      end: null
+    - character: "Sam; Izzy; Carlo; Railroad President; Famous Celebrities; International Emcees"
+      performer: "Leo Ash Evens"
+      person_id: "66032"
+      covers: null
+      start: null
+      end: null
+    - character: "The Harmony Kings"
+      performer: "Phillip Attmore"
+      person_id: "89895"
+      covers: null
+      start: null
+      end: null
+    - character: "The Harmony Kings"
+      performer: "Richard Riaz Yoder"
+      person_id: "93083"
+      covers: null
+      start: null
+      end: null
+    - character: "William Grant Still"
+      performer: "Kendrick Jones"
+      person_id: "63265"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -280,6 +394,30 @@ people:
       role: "musical director"
       name: "Shelton Becton"
       person_id: "99739"
+    - department: "music"
+      role: "Music Director"
+      name: "Shelton Becton"
+      person_id: "99739"
+    - department: "music"
+      role: "Conductor"
+      name: "Shelton Becton"
+      person_id: "99739"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Darryl Ivey"
+      person_id: "pbp-darrylivey"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "Additional Orchestration"
+      name: "Andrew Farber"
+      person_id: "pbp-andrewfarber"
+    - department: "music"
+      role: "Additional Orchestration"
+      name: "Chris Crenshaw"
+      person_id: "pbp-chriscrenshaw"
     - department: "direction"
       role: "producer (producing director, center theatre group)"
       name: "Douglas C Baker"
@@ -300,6 +438,22 @@ people:
       role: "producer (managing director, center theatre group)"
       name: "Stephen D Rountree"
       person_id: "101236"
+    - department: "direction"
+      role: "Director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Savion Glover"
+      person_id: "98884"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Marshall L. Davis Jr."
+      person_id: "pbp-marshallldavisjr"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Awpye Timpo"
+      person_id: "pbp-awpyetimpo"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -316,6 +470,62 @@ people:
       role: "sound designer"
       name: "Scott Lehrer"
       person_id: "99012"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair Design"
+      name: "Mia Neal"
+      person_id: "pbp-mianeal"
+    - department: "design"
+      role: "Makeup Designer"
+      name: "Natalie Young"
+      person_id: "83865"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Evan Adamson"
+      person_id: "pbp-evanadamson"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jisun Kim"
+      person_id: "55734"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ken Elliott"
+      person_id: "63155"
   producers:
     - role: "producer"
       name: "Columbia Live Stage"
@@ -323,9 +533,156 @@ people:
     - role: "executive producer"
       name: "Sue Wagner"
       person_id: "101953"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Columbia Live Stage"
+      person_id: "19393"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "William Berlind"
+      person_id: "pbp-williamberlind"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Heni Koenigsberg"
+      person_id: "pbp-henikoenigsberg"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Color Mad Productions"
+      person_id: "pbp-colormadproductions"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Jay Alix &amp; Una Jackman"
+      person_id: "pbp-jayalixampunajackman"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Sonia Friedman"
+      person_id: "pbp-soniafriedman"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Producer"
+      name: "Spring Sirkin"
+      person_id: "100712"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+  crew:
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+    - role: "Stage Manager"
+      name: "J. Jason Daunter"
+      person_id: "pbp-jjasondaunter"
+    - role: "Assistant Stage Manager"
+      name: "Johnny Milani"
+      person_id: "58959"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Darryl Ivey"
+      person_id: "pbp-darrylivey"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Bill Easley"
+      person_id: "pbp-billeasley"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Mark Gross"
+      person_id: "74642"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Lance Bryant"
+      person_id: "pbp-lancebryant"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Jay Brandford"
+      person_id: "pbp-jaybrandford"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Alphonso Horne"
+      person_id: "pbp-alphonsohorne"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bruce Harris"
+      person_id: "pbp-bruceharris"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jason Jackson"
+      person_id: "53139"
+      chair: null
+    - instrument: "Trombone"
+      performer: "James Burton III"
+      person_id: "51271"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Alvester Garnett"
+      person_id: "4080"
+      chair: null
+    - instrument: "Banjo/Guitar"
+      performer: "Ayodele Maakheru"
+      person_id: "pbp-ayodelemaakheru"
+      chair: null
+    - instrument: "Bass"
+      performer: "Luico Hopper"
+      person_id: "70104"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Andrew Barrett"
+      person_id: "4643"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Zurin Villanueva"
+      person_id: "112649"
+      character: "Church Lady"
+    - role: "Replacement Performer"
+      name: "Janelle Neal"
+      person_id: "52817"
+      character: "Church Lady"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-03-20"
@@ -600,12 +957,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -635,8 +989,9 @@ sources:
 | --- | --- |
 | Opened | 2016-04-28 |
 | Previewed from | 2016-03-15 |
+| Previews | unknown |
 | Closed | 2016-07-24 |
-| Performances | unknown |
+| Performances | 100 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
@@ -689,12 +1044,44 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aubrey Lyles | Arbender J Robinson | Understudy/Swing |
+| Eubie Blake | Darius de Haas | Understudy/Swing |
+| Eva; Mattie Wilkes; Madame-Madame | Janelle Neal | Understudy/Swing |
+| F.E. Miller | JC Montgomery | Understudy/Swing |
+| Gertrude Saunders; Florence Mills | Pamela Yasutake | Understudy/Swing |
+| Lottie Gee | Darlesia Cearcy | Understudy/Swing |
+| Lottie Gee | Amber Iman | Understudy/Swing |
+| Noble Sissle | Christian Dante White | Understudy/Swing |
+| Sam; Izzy; Carlo; Railroad President; Famous Celebrities; International Emcees | Leo Ash Evens | Understudy/Swing |
+| Swing | Alexandria Bradley | Understudy/Swing |
+| Swing | Alicia Lundgren | Understudy/Swing |
+| Swing | Lee Howard | Understudy/Swing |
+| Swing; Gertrude Saunders; Florence Mills; Eva; Mattie Wilkes; Madame-Madame | Zurin Villanueva | Understudy/Swing |
+| Swing; The Harmony Kings | Britton Smith | Understudy/Swing |
+| Swing; The Harmony Kings | CK Edwards | Understudy/Swing |
+| Swing; William Grant Still | Jason Holley | Understudy/Swing |
+| The Harmony Kings | Phillip Attmore | Understudy/Swing |
+| The Harmony Kings | Richard Riaz Yoder | Understudy/Swing |
+| William Grant Still | Kendrick Jones | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Church Lady | Zurin Villanueva | Replacement Performer |
+| Church Lady | Janelle Neal | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestration | Andrew Farber, Chris Crenshaw |
+| Associate Conductor | Darryl Ivey |
+| Conductor | Shelton Becton |
+| Music Director | Shelton Becton |
+| Orchestrations | Daryl Waters |
 | music supervision, arrangements, and orchestrations | Daryl Waters |
 | musical director | Shelton Becton |
 
@@ -702,6 +1089,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Awpye Timpo |
+| Associate Choreographer | Marshall L. Davis Jr. |
+| Choreographer | Savion Glover |
+| Director | George C Wolfe |
 | choreographer | Savion Glover |
 | director | George C Wolfe |
 | producer (artistic director, center theatre group) | Michael Ritchie |
@@ -712,6 +1103,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Ken Elliott |
+| Assistant Scenic Designer | Antje Ellermann |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Vivien Leone |
+| Associate Scenic Designer | Evan Adamson, Jisun Kim |
+| Associate Sound Designer | Alex Neumann |
+| Costume Design | Ann Roth |
+| Hair Design | Mia Neal |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Makeup Designer | Natalie Young |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Scott Lehrer |
 | costume designer | Ann Roth |
 | lighting designer | Jules Fisher |
 | scenic designer | Santo Loquasto |
@@ -721,22 +1124,85 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Aaron Quintana |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Penelope Daulton |
+| Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
+| General Press Representative | DKC/O&amp;M, Philip+Rinaldi+Publicity |
+| Press Representative | Andy Snyder, Jim Byk, Juliana Hannett, Maddy Ransom, Molly Barnett, Rick Miramontez, Scott Braun |
+| Producer | Broadway+Across+America, Center Theatre Group, Color Mad Productions, Columbia Live Stage, Daryl Roth, Eli Bush, Heni Koenigsberg, Independent Presenters Network, Jay Alix &amp; Una Jackman, Jon B Platt, Len Blavatnik, Peter May, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman, Spring Sirkin, The Araca Group, TulchinBartner Productions, William Berlind |
 | executive producer | Sue Wagner |
 | general manager | Joey+Parnes+Productions |
 | producer | Columbia Live Stage |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Johnny Milani |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Lisa Dawn Cave |
+| Stage Manager | J. Jason Daunter |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Banjo/Guitar | Ayodele Maakheru |
+| Bass | Luico Hopper |
+| Drums/Percussion | Alvester Garnett |
+| Keyboard Programmer | Andrew Barrett |
+| Piano | Darryl Ivey |
+| Reeds | Bill Easley, Jay Brandford, Lance Bryant, Mark Gross |
+| Trombone | James Burton III, Jason Jackson |
+| Trumpet | Alphonso Horne, Bruce Harris |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| A Dancin' Boy | Curtis Holland, Joseph Wiggan, Kendrick Jones, Phillip Attmore, Richard Riaz Yoder |
+| A Harmony King | Arbender J Robinson, Christian Dante White, Darius de Haas, JC Montgomery |
+| A Jazz Jasmine | Adrienne Howard, Afra Hines, Brittany Parks, Erin N Moore, Janelle Neal, Karissa Royster, Lisa Latouche, Pamela Yasutake |
+| A Jimtown Flapper | Brittany Parks, Karissa Royster, Lisa Latouche, Pamela Yasutake |
+| An Izzy's Girl | Brittany Parks, Pamela Yasutake |
+| Arrangements | Daryl Waters |
+| Assistant Dance Captain | Alexandria Bradley |
+| Aubrey Lyles | Billy Porter |
+| Book | George C Wolfe |
+| Carlo | Brooks Ashmanskas |
+| Contractor | Seymour Red Press |
+| Dance Captain | Karissa Royster |
+| Dancing Waiter | Curtis Holland, Kendrick Jones |
+| Eubie Blake | Brandon Victor Dixon |
+| Eva | Amber Iman |
+| F.E. Miller | Brian Stokes Mitchell |
+| Famous Celebrities | Brooks Ashmanskas |
+| Florence Mills | Adrienne Warren |
+| General Management | Joey+Parnes+Productions |
+| Gertrude Saunders | Adrienne Warren |
+| Harry Walton | Christian Dante White |
+| International Emcees | Brooks Ashmanskas |
+| Izzy | Brooks Ashmanskas |
+| Li'l Baby C | Curtis Holland |
+| Lottie Gee | Audra McDonald |
+| Lyrics | Eubie Blake, Noble Sissle |
+| Madame-Madame | Amber Iman |
+| Mattie Wilkes | Amber Iman |
+| Music | Eubie Blake, Noble Sissle |
+| Music Coordinator | Seymour Red Press |
+| Music Copying | Emily Grishman |
+| Music Preparation | Emily Grishman, Katharine Edmonds |
+| Music Supervision | Daryl Waters |
+| Noble Sissle | Joshua Henry |
+| Original Book | Aubrey Lyles, FE Miller |
+| Railroad President | Brooks Ashmanskas |
+| Rehearsal & Production Photographer | Devin Alberda, Julieta Cervantes |
+| Sam | Brooks Ashmanskas |
+| Tommy | Arbender J Robinson |
+| Videographer | Harry McFann |
+| William Grant Still | Phillip Attmore |
 | book writer | George C Wolfe |
 | original book | FE Miller |
 | songwriter | Noble Sissle |
@@ -787,14 +1253,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

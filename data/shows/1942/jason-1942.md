@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1942-01-21"
       end: "1942-05-09"
@@ -107,6 +107,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Messenger"
+      performer: "Richard Conte"
+      person_id: "pbp-richardconte"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "EG Marshall"
+      person_id: "26277"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,12 +129,23 @@ people:
       role: "director"
       name: "Samson Raphaelson"
       person_id: "98291"
+    - department: "direction"
+      role: "Director"
+      name: "Samson Raphaelson"
+      person_id: "98291"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
   producers:
     - role: "producer"
+      name: "George Abbott"
+      person_id: "38274"
+    - role: "Producer"
       name: "George Abbott"
       person_id: "38274"
   crew: []
@@ -180,7 +205,7 @@ sources:
 
 # Jason
 
-*Original play · opened 21 January 1942 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 21 January 1942 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -188,11 +213,12 @@ sources:
 | --- | --- |
 | Opened | 1942-01-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-05-09 |
 | Performances | 125 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -207,11 +233,13 @@ No pre-Broadway engagement recorded.
 | George Bronson | Raymond Greenleaf |
 | Lisa Otis | Helen Walker |
 | Messenger | Nicholas Conte |
+| Messenger | Richard Conte |
 | Miss Crane | Ellen Hall |
 | Mr. Kennedy | Tom Tully |
 | Mrs. Kennedy | Edna West |
 | Nick Wiggins | Abraham Knox |
 | Performer | E G Marshall |
+| Performer | EG Marshall |
 | Performer | Alexander Knox |
 | Violet | Eulabelle Moore |
 
@@ -221,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -229,18 +261,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Samson Raphaelson |
 | director | Samson Raphaelson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | George Abbott |
 | producer | George Abbott |
 
 ## Stage Crew
@@ -255,6 +290,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Samson Raphaelson |
 | playwright | Samson Raphaelson |
 
 ## Box Office

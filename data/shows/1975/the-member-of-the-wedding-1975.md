@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-12-26"
   opening: "1975-01-02"
   closing: "1975-01-11"
 counts:
-  previews: null
+  previews: 4
   performances: 12
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1975-01-02"
       end: "1975-01-11"
@@ -135,7 +135,57 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Frankie Addams"
+      performer: "Marybeth Hurt"
+      person_id: "76384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. West"
+      performer: "Charlotte Moore"
+      person_id: "pbp-charlottemoore"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Frankie Addams"
+      performer: "Glenn Close"
+      person_id: "40958"
+      covers: null
+      start: null
+      end: null
+    - character: "John Henry West"
+      performer: "John Dunn"
+      person_id: "57328"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Addams"
+      performer: "Clarence Felder"
+      person_id: "18610"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. West"
+      performer: "Jeanette Landis"
+      person_id: "53887"
+      covers: null
+      start: null
+      end: null
+    - character: "Berenice Sadie Brown"
+      performer: "Marcella Lowery"
+      person_id: "72115"
+      covers: null
+      start: null
+      end: null
+    - character: "Honey Camden Brown; T.T. Williams"
+      performer: "Charles Turner"
+      person_id: "17067"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -143,8 +193,16 @@ people:
       role: "composer (incidental music)"
       name: "Charles Strouse"
       person_id: "17016"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Charles Strouse"
+      person_id: "17016"
     - department: "direction"
       role: "director"
+      name: "Michael Montel"
+      person_id: "78997"
+    - department: "direction"
+      role: "Director"
       name: "Michael Montel"
       person_id: "78997"
     - department: "design"
@@ -159,10 +217,29 @@ people:
       role: "lighting designer"
       name: "Ken Billington"
       person_id: "63139"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas Higgins"
+      person_id: "25689"
+    - department: "design"
+      role: "Costume Design"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Hairstyles designed"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New Phoenix Repertory Co."
+      person_id: "pbp-newphoenixrepertoryco"
   crew:
     - role: "stage manager"
       name: "Elisabeth Seley"
@@ -170,6 +247,15 @@ people:
     - role: "production stage manager"
       name: "Robert Beard"
       person_id: "93751"
+    - role: "Production Stage Manager"
+      name: "Robert Beard"
+      person_id: "93751"
+    - role: "Stage Manager"
+      name: "Jonathan Penzner"
+      person_id: "59176"
+    - role: "Stage Manager"
+      name: "Elisabeth Seley"
+      person_id: "29400"
   orchestra: []
   replacements: []
 box_office:
@@ -201,12 +287,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -225,19 +308,20 @@ sources:
 
 # The Member of the Wedding
 
-*Revival play · opened 02 January 1975 at the Hayes Theatre, New York*
+*Revival play · opened 02 January 1975 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1975-01-02 |
-| Previewed from | — |
+| Previewed from | 1974-12-26 |
+| Previews | 4 |
 | Closed | 1975-01-11 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -251,6 +335,7 @@ No pre-Broadway engagement recorded.
 | Barney MacKean | Tim Wilson |
 | Berenice Sadie Brown | Marge Eliot |
 | Frankie Addams | Mary Beth Hurt |
+| Frankie Addams | Marybeth Hurt |
 | Honey Camden Brown | Ernest Thomas |
 | Janice | Glenn Close |
 | Jarvis | Nicholas Hormann |
@@ -260,6 +345,7 @@ No pre-Broadway engagement recorded.
 | Mr. Addams | George Ede |
 | Mrs. West | "US" Charlotte Moore |
 | Mrs. West | Jeanette Landis |
+| Mrs. West | Charlotte Moore |
 | Sis Laura | Marcella Lowery |
 | T.T. Williams | Charles Turner |
 | T.T. Williams | Fred Morsell |
@@ -268,24 +354,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Berenice Sadie Brown | Marcella Lowery | Understudy/Swing |
+| Frankie Addams | Glenn Close | Understudy/Swing |
+| Honey Camden Brown; T.T. Williams | Charles Turner | Understudy/Swing |
+| John Henry West | John Dunn | Understudy/Swing |
+| Mr. Addams | Clarence Felder | Understudy/Swing |
+| Mrs. West | Jeanette Landis | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Charles Strouse |
 | composer (incidental music) | Charles Strouse |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Montel |
 | director | Michael Montel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Donald Brooks |
+| Hairstyles designed | Lyn Quiyou |
+| Lighting Design | Ken Billington |
+| Scenic Design | Douglas Higgins |
 | costume designer | Donald Brooks |
 | lighting designer | Ken Billington |
 | scenic designer | Douglas Higgins |
@@ -294,6 +397,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Bill Evans |
+| Casting | Donna Sontheimer |
+| General Manager | Marilyn S Miller |
+| Press Representative | Mary Bryant |
+| Producer | New Phoenix Repertory Co. |
 | assistant press representative | Bill Evans |
 | casting | Donna Sontheimer |
 | general manager | Marilyn S Miller |
@@ -304,6 +412,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Beard |
+| Stage Manager | Elisabeth Seley, Jonathan Penzner |
 | production stage manager | Robert Beard |
 | stage manager | Elisabeth Seley |
 
@@ -315,6 +425,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Carson McCullers |
 | playwright | Carson McCullers |
 
 ## Box Office
@@ -335,8 +446,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -344,7 +453,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

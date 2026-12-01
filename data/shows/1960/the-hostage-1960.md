@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1960-09-20"
       end: "1961-01-07"
@@ -149,12 +149,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Vincent O'Connor"
+      person_id: "pbp-vincentoconnor"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Forrest"
+      person_id: "78670"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joan Littlewood"
+      person_id: "55957"
+    - department: "direction"
+      role: "Director"
       name: "Joan Littlewood"
       person_id: "55957"
     - department: "design"
@@ -165,6 +183,18 @@ people:
       role: "costume designer"
       name: "Margaret Bury"
       person_id: "72323"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Margaret Bury"
+      person_id: "72323"
   producers:
     - role: "producer"
       name: "Caroline Burke Swann"
@@ -172,6 +202,12 @@ people:
     - role: "producer (by arrangement with)"
       name: "Ltd. Oscar Lewenstein"
       person_id: "86242"
+    - role: "Producer"
+      name: "Leonard S Field"
+      person_id: "66444"
+    - role: "Producer"
+      name: "Caroline Burke Swann"
+      person_id: "14899"
   crew:
     - role: "stage manager"
       name: "Bernard Pollack"
@@ -179,6 +215,12 @@ people:
     - role: "production stage manager"
       name: "Perry Bruskin"
       person_id: "88929"
+    - role: "Production Stage Manager"
+      name: "Perry Bruskin"
+      person_id: "88929"
+    - role: "Stage Manager"
+      name: "Bernard Pollack"
+      person_id: "9666"
   orchestra: []
   replacements: []
 box_office:
@@ -269,7 +311,7 @@ sources:
 
 # The Hostage
 
-*Original play · opened 20 September 1960 at the Cort Theatre (Broadway), New York*
+*Original play · opened 20 September 1960 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -281,11 +323,12 @@ The Hostage is a 1958 English-language play, with songs, by Irish playwright Bre
 | --- | --- |
 | Opened | 1960-09-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-01-07 |
 | Performances | 127 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -312,6 +355,8 @@ No pre-Broadway engagement recorded.
 | Rio Rita | Dudley Sutton |
 | Russian Sailor | Metro Welles |
 | Teresa | Celia Salkeld |
+| Unnamed role | Michael Forrest |
+| Unnamed role | Vincent O'Connor |
 | Volunteer | Michael Forrest |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -319,6 +364,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -328,12 +377,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joan Littlewood |
 | director | Joan Littlewood |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Margaret Bury |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | costume designer | Margaret Bury |
 | scenic designer | Frederick Fox |
 
@@ -341,6 +394,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Abner D Klipstein, John L Toohey |
+| Producer | Caroline Burke Swann, Leonard S Field |
 | press representative | John L Toohey |
 | producer | Caroline Burke Swann |
 | producer (by arrangement with) | Ltd. Oscar Lewenstein |
@@ -349,6 +404,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Perry Bruskin |
+| Stage Manager | Bernard Pollack |
 | production stage manager | Perry Bruskin |
 | stage manager | Bernard Pollack |
 
@@ -360,6 +417,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | Donald Albery, Oscar Lewenstein |
+| Production Supervisor | Bill Ross |
+| Writer | Brendan Behan |
 | playwright | Brendan Behan |
 | production assistant | Harriet Slaughter |
 

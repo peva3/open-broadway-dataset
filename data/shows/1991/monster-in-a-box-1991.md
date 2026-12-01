@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1991-01-21"
-  closing: null
+  closing: "1991-03-12"
 counts:
   previews: null
   performances: 16
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1991-01-21"
-      end: null
+      end: "1991-03-12"
       note: null
   pre_broadway:
     flagged: false
@@ -53,12 +53,37 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Reneé Shafransky"
+      person_id: "92240"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Gregory Mosher"
+      person_id: "41996"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
   orchestra: []
@@ -96,7 +121,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -117,7 +141,7 @@ sources:
 
 # Monster in a Box
 
-*Original play · opened 21 January 1991 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 21 January 1991 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
@@ -125,12 +149,13 @@ sources:
 | --- | --- |
 | Opened | 1991-01-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1991-03-12 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Vivian Beaumont Theater, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -148,6 +173,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -156,6 +185,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Reneé Shafransky |
+| LCT Artistic Director | Gregory Mosher |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | director | Reneé Shafransky |
 | lct director of development | Hattie K Jutagir |
 | lct director of marketing | Thomas Cott |
@@ -168,6 +201,11 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward J Nelson |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
+| Producer | Lincoln Center Theater |
 | company manager | Edward J Nelson |
 | lct general manager | Steven C Callahan |
 | lct general press representative | Merle Debuskey |
@@ -177,6 +215,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Production Manager | Jeff Hamlin |
 | lct production manager | Jeff Hamlin |
 
 ## Orchestra
@@ -187,6 +226,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Dramaturg | Anne Cattaneo |
+| Writer | Spalding Gray |
 | lct dramaturg | Anne Cattaneo |
 | playwright | Spalding Gray |
 
@@ -208,7 +249,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

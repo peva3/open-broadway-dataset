@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1941-10-09"
       end: "1941-10-25"
@@ -387,6 +387,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Diver; Native Carrier"
+      performer: "Pete Desjardins"
+      person_id: "88969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick; Gateman"
+      performer: "Hugh Diamond"
+      person_id: "47652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boatman; Juan; Four Grand Quartette"
+      performer: "Joe Frederic"
+      person_id: "56320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pedro Gonzales; Vicente"
+      performer: "Gil Galvan"
+      person_id: "40437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary of Mexican Consulate; Male Singer"
+      performer: "Terry La Franconi"
+      person_id: "103562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rani"
+      performer: "Tony Labriola"
+      person_id: "pbp-tonylabriola"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ship's First Officer; Jeeves"
+      performer: "Cyril Smith"
+      person_id: "20277"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -407,6 +456,14 @@ people:
       role: "lyricist"
       name: "Raymond Leveen"
       person_id: "91751"
+    - department: "music"
+      role: "Composer"
+      name: "Marie Grever"
+      person_id: "73492"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Leonard De Paur"
+      person_id: "87"
     - department: "direction"
       role: "choreographer"
       name: "Chester Hale"
@@ -415,14 +472,43 @@ people:
       role: "director"
       name: "Robert Milton"
       person_id: "94552"
+    - department: "direction"
+      role: "Director, Comedy Scenes"
+      name: "William K Wells"
+      person_id: "110976"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Milton"
+      person_id: "94552"
+    - department: "direction"
+      role: "Choreography"
+      name: "Chester Hale"
+      person_id: "17544"
     - department: "design"
       role: "costume designer"
+      name: "John Booth Jr."
+      person_id: "56931"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Costume Design"
       name: "John Booth Jr."
       person_id: "56931"
   producers:
     - role: "producer"
       name: "Clark Robinson"
       person_id: "18727"
+    - role: "Producer"
+      name: "Chester Hale"
+      person_id: "17544"
+    - role: "Producer"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - role: "Producer"
+      name: "John J. Hickey"
+      person_id: "pbp-johnjhickey"
   crew: []
   orchestra: []
   replacements: []
@@ -480,7 +566,7 @@ sources:
 
 # Viva O'Brien
 
-*Original musical · opened 09 October 1941 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 09 October 1941 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -488,11 +574,12 @@ sources:
 | --- | --- |
 | Opened | 1941-10-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-10-25 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -522,10 +609,13 @@ No pre-Broadway engagement recorded.
 | Ballet | Roberta Ogg |
 | Betty Dayton | Ruth Clayton |
 | Boatman | Joe Frederic |
+| Boatman; Juan; Four Grand Quartette | Joe Frederic |
 | Carol Sherwood | Marie Nash |
+| Dick; Gateman | Hugh Diamond |
 | Diver | Betty O'Rourke |
 | Diver | Pete Desjardins |
 | Diver | Ray Twardy |
+| Diver; Native Carrier | Pete Desjardins |
 | Dolores | Tanya Knight |
 | Don Jose O'Brien | Russ Brown |
 | Emilio Morales | Milton Watson |
@@ -543,15 +633,19 @@ No pre-Broadway engagement recorded.
 | Maria | Mara Lopez |
 | Mrs. Sherwood | Ann Dere |
 | Pedro Gonzales | Gil Galvan |
+| Pedro Gonzales; Vicente | Gil Galvan |
 | Professor Sherwood | John Cherry |
 | Ramon | Rudy Williams |
 | Rani | "Oswald" Tony Labriola |
+| Rani | Tony Labriola |
 | Secretary of Mexican Consulate | Terry La Franconi |
+| Secretary of Mexican Consulate; Male Singer | Terry La Franconi |
 | Senora Estrada | Adelina Roatina |
 | Senorita | Deena Clark |
 | Senorita | Diana Johnstone |
 | Senorita | Helena Goudvis |
 | Senorita | Athalia Ponsell |
+| Ship's First Officer; Jeeves | Cyril Smith |
 | Tom | Harold Diamond |
 | Zambrano | James Phillips |
 
@@ -561,10 +655,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Marie Grever |
+| Vocal Arrangements | Leonard De Paur |
 | composer | Marie Grever |
 | lyricist | Raymond Leveen |
 | music arranger | Charles L Cooke |
@@ -574,6 +674,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Chester Hale |
+| Director | Robert Milton |
+| Director, Comedy Scenes | William K Wells |
 | choreographer | Chester Hale |
 | director | Robert Milton |
 
@@ -581,12 +684,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Booth Jr. |
+| Scenic Design | Clark Robinson |
 | costume designer | John Booth Jr. |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Chester Hale, Clark Robinson, John J. Hickey |
 | producer | Clark Robinson |
 
 ## Stage Crew
@@ -601,6 +707,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Eleanor Wells, William K Wells |
+| Lyrics | Raymond Leveen |
+| Musical Arrangements | Charles L Cooke |
 | bookwriter | William K Wells |
 
 ## Box Office

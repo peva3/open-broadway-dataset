@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-09-30"
-  closing: null
+  closing: "1936-10-01"
 counts:
   previews: null
   performances: 5
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1936-09-30"
-      end: null
+      end: "1936-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jed Peters"
+      performer: "Edward Nannary"
+      person_id: "28167"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,12 +164,23 @@ people:
       role: "director (staging)"
       name: "William Schorr"
       person_id: "111463"
+    - department: "direction"
+      role: "Staging"
+      name: "William Schorr"
+      person_id: "111463"
     - department: "design"
       role: "scenic designer"
       name: "S Syrjala"
       person_id: "97679"
+    - department: "design"
+      role: "Scenic Design"
+      name: "S Syrjala"
+      person_id: "97679"
   producers:
     - role: "producer"
+      name: "James R Ullman"
+      person_id: "52056"
+    - role: "Producer"
       name: "James R Ullman"
       person_id: "52056"
   crew: []
@@ -201,7 +219,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -231,12 +248,13 @@ sources:
 | --- | --- |
 | Opened | 1936-09-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-10-01 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -254,6 +272,7 @@ No pre-Broadway engagement recorded.
 | Hank Dever | Marion Willis |
 | Harry Dever | Lynn Root |
 | Jed Peters | Edward F Nannary |
+| Jed Peters | Edward Nannary |
 | Judas Dever | Warren Mills |
 | Mary Dever | Dortha Duckworth |
 | Matthew Dever | Percy Kilbride |
@@ -270,6 +289,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -278,18 +301,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William Schorr |
 | director (staging) | William Schorr |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | S Syrjala |
 | scenic designer | S Syrjala |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | James R Ullman |
 | producer | James R Ullman |
 
 ## Stage Crew
@@ -304,6 +330,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank Fenton, Lynn Root |
 | playwright | Lynn Root |
 
 ## Box Office
@@ -324,7 +351,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

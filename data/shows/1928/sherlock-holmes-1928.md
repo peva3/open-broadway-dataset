@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-02-20"
-  closing: null
+  closing: "1928-03-01"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Cosmopolitan Theatre"
       city: "New York"
       start: "1928-02-20"
-      end: null
+      end: "1928-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Billy"
+      performer: "Gene Raymond"
+      person_id: "38023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Craigin"
+      performer: "Edward E Rose"
+      person_id: "27835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thérèse"
+      performer: "Fritzi Scheff"
+      person_id: "37225"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,10 +192,17 @@ people:
       role: "director (staging)"
       name: "Clifford Brook"
       person_id: "19058"
+    - department: "direction"
+      role: "Staging"
+      name: "Clifford Brooke"
+      person_id: "19059"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Chamberlain Brown Cosmopolitan Artists"
+      person_id: "pbp-chamberlainbrowncosmopolitanartists"
   crew: []
   orchestra: []
   replacements: []
@@ -210,7 +238,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -249,12 +276,13 @@ Sherlock Holmes is a four-act play by William Gillette and Sir Arthur Conan Doyl
 | --- | --- |
 | Opened | 1928-02-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-03-01 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Cosmopolitan Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -267,10 +295,12 @@ No pre-Broadway engagement recorded.
 | "Lightfoot" McTague | Ralph Vincent |
 | Alfred Bassick | H Conway Wingfield |
 | Alice Faulkner | Vivian Martin |
+| Billy | Gene Raymond |
 | Billy | Raymond Guion |
 | Count Von Stahlburg | JH Brewer |
 | Doctor Watson | Stanley Logan |
 | James Larrabee | Fred L Tiden |
+| Jim Craigin | Edward E Rose |
 | Jim Craigin | Edward Rose |
 | John | Robert Linden |
 | John Forman | Philip Heege |
@@ -282,6 +312,7 @@ No pre-Broadway engagement recorded.
 | Sidney Prince | Horace Braham |
 | Sir Edward Leighton | George Alison |
 | Thomas Leary | John Littell |
+| Thérèse | Fritzi Scheff |
 | Unnamed role | Fritzi Scheff |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -289,6 +320,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -298,6 +333,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Clifford Brooke |
 | director (staging) | Clifford Brook |
 
 ## Design
@@ -308,6 +344,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Chamberlain Brown Cosmopolitan Artists |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -322,6 +359,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Conan Doyle, William Gillette |
 | playwright | William Gillette |
 
 ## Box Office
@@ -342,7 +380,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

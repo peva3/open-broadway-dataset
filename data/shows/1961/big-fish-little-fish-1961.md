@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-03-14"
   opening: "1961-03-15"
   closing: "1961-06-10"
 counts:
-  previews: null
+  previews: 1
   performances: 101
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1961-03-15"
       end: "1961-06-10"
@@ -107,7 +107,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "William Baker"
+      performer: "Jason Robards Jr."
+      person_id: "53181"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ronnie Johnson"
+      performer: "Stephen Bolster"
+      person_id: "101206"
+      covers: null
+      start: null
+      end: null
+    - character: "Basil Smythe; Jimmie Luton; Paul Stumpfig"
+      performer: "Pirie MacDonald"
+      person_id: "90235"
+      covers: null
+      start: null
+      end: null
+    - character: "William Baker"
+      performer: "Addison Powell"
+      person_id: "863"
+      covers: null
+      start: null
+      end: null
+    - character: "Edith Maitland; Hilda Rose"
+      performer: "Margot Stevenson"
+      person_id: "72895"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -115,6 +146,10 @@ people:
       role: "director"
       name: "John Gielgud"
       person_id: "57551"
+    - department: "direction"
+      role: "Director"
+      name: "John Gielgud"
+      person_id: "100351"
     - department: "design"
       role: "sound designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -123,6 +158,22 @@ people:
       role: "costume designer"
       name: "Mary Grant"
       person_id: "75818"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mary Grant"
+      person_id: "75818"
+    - department: "design"
+      role: "Sound Design"
+      name: "Masque Sound Engineering Company"
+      person_id: "pbp-masquesoundengineeringcompany"
   producers:
     - role: "producer"
       name: "Ben Edwards"
@@ -130,6 +181,12 @@ people:
     - role: "producer (in association with)"
       name: "Joseph I Levine"
       person_id: "59684"
+    - role: "Producer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - role: "Producer"
+      name: "Lewis Allen"
+      person_id: "66985"
   crew:
     - role: "stage manager"
       name: "Ben Morse"
@@ -137,6 +194,12 @@ people:
     - role: "general stage manager"
       name: "John Maxtone Graham"
       person_id: "58082"
+    - role: "General Stage Manager"
+      name: "John Maxtone Graham"
+      person_id: "58082"
+    - role: "Stage Manager"
+      name: "Ben Morse"
+      person_id: "9261"
   orchestra: []
   replacements: []
 box_office:
@@ -228,11 +291,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -257,7 +317,7 @@ sources:
 
 # Big Fish, Little Fish
 
-*Original play · opened 15 March 1961 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 15 March 1961 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -270,12 +330,13 @@ Big Fish, Little Fish was one of the first Broadway plays to explore frankly the
 | Field | Value |
 | --- | --- |
 | Opened | 1961-03-15 |
-| Previewed from | — |
+| Previewed from | 1961-03-14 |
+| Previews | 1 |
 | Closed | 1961-06-10 |
 | Performances | 101 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -296,13 +357,23 @@ No pre-Broadway engagement recorded.
 | Ronnie Johnson | Stephen Bolster |
 | Ronnie Johnson | George Grizzard |
 | William Baker | Jason Robards Jr. |
+| William Baker | Jason Robards Jr. |
 | William Baker | Addison Powell |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Basil Smythe; Jimmie Luton; Paul Stumpfig | Pirie MacDonald | Understudy/Swing |
+| Edith Maitland; Hilda Rose | Margot Stevenson | Understudy/Swing |
+| Ronnie Johnson | Stephen Bolster | Understudy/Swing |
+| William Baker | Addison Powell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -312,12 +383,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Gielgud |
 | director | John Gielgud |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mary Grant |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
+| Sound Design | Masque Sound Engineering Company |
 | costume designer | Mary Grant |
 | sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -325,6 +401,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Casting | Terry Fay |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | David Powers, Lila Glaser King, Ted Goldsmith |
+| Producer | Ben Edwards, Lewis Allen |
 | advertising | Lawrence Weiner |
 | casting | Terry Fay |
 | general manager | Oscar Olesen |
@@ -337,6 +419,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | John Maxtone Graham |
+| Stage Manager | Ben Morse |
 | general stage manager | John Maxtone Graham |
 | stage manager | Ben Morse |
 
@@ -348,6 +432,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Mr. Allen is producing for | Allen-Hodgdon, Inc. |
+| Produced in Association with | Joseph I Levine |
+| Writer | Hugh Wheeler |
 | assistant to mr. edwards | Robin Wagner |
 | playwright | Hugh Wheeler |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -384,14 +471,12 @@ The Swiss appointment falls through at the last minute. William nevertheless ann
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

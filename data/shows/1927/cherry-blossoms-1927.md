@@ -562,6 +562,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Second Officer; Ensemble"
+      performer: "Dan Douglas"
+      person_id: "20635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "O-Yuki-San; Yo-San"
+      performer: "Desiree Ellinger"
+      person_id: "23167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Shop Girl; Ensemble"
+      performer: "Marie Laval"
+      person_id: "73562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Shop Girl; Ensemble"
+      performer: "Ronnie Madison"
+      person_id: "95869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yo-San; O-Yuki-San"
+      performer: "Helen Norde"
+      person_id: "45490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Goto; Ensemble"
+      performer: "Sylvia Peterson"
+      person_id: "102706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tomotado"
+      performer: "William H Pringle"
+      person_id: "110769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Officer; Ensemble"
+      performer: "El Thompson"
+      person_id: "pbp-elthompson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Geisha Dancer"
+      performer: "Verona"
+      person_id: "pbp-verona"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen Murray"
+      person_id: "pbp-helenmurray"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -578,12 +648,28 @@ people:
       role: "composer"
       name: "Sigmund Romberg"
       person_id: "100216"
+    - department: "music"
+      role: "Musical Director"
+      name: "Al Goodman"
+      person_id: "1586"
     - department: "direction"
       role: "director (staging)"
       name: "Lew Morton"
       person_id: "66964"
     - department: "direction"
       role: "choreographer"
+      name: "Ralph Reader"
+      person_id: "91157"
+    - department: "direction"
+      role: "Staging"
+      name: "Lew Morton"
+      person_id: "66964"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michio Ito"
+      person_id: "79464"
+    - department: "direction"
+      role: "Choreographer"
       name: "Ralph Reader"
       person_id: "91157"
     - department: "design"
@@ -594,10 +680,24 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -663,6 +763,7 @@ sources:
 | --- | --- |
 | Opened | 1927-03-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-05-14 |
 | Performances | 56 |
 | Intermissions | 0 |
@@ -679,6 +780,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Geisha Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| A Geisha Dancer | Verona |
 | Ensemble | Sylvia Peterson |
 | Ensemble | Violet Code |
 | Ensemble | Willard Fry |
@@ -738,6 +840,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ronnie Madison |
 | Ensemble | Rosalind Rensing |
 | Ensemble | Sally King |
+| Ensemble | Helen Murray |
+| First Officer; Ensemble | El Thompson |
+| First Shop Girl; Ensemble | Marie Laval |
 | George Washington Goto | Bernard Gorcey |
 | Imaru | Frederick Kaufman |
 | Jeffrey Fuller | James Marshall |
@@ -745,15 +850,21 @@ No pre-Broadway engagement recorded.
 | Kiku San | Mario Keeler |
 | Larry Fuller | Walter Tenney |
 | Mary Temple | Gladys Baxter |
+| Mrs. Goto; Ensemble | Sylvia Peterson |
 | Ned Hamilton | Howard Marsh |
 | Nogo | Frank Davenport |
 | O-San Dam | Goodie Galloway |
 | O-Yuki-San | Helen Norde |
+| O-Yuki-San; Yo-San | Desiree Ellinger |
+| Second Officer; Ensemble | Dan Douglas |
+| Second Shop Girl; Ensemble | Ronnie Madison |
 | Shimamura | Frank Greene |
 | Stella Maywood | Ann Milburn |
 | The Bonze | Harold Kravitt |
+| Tomotado | William H Pringle |
 | Tomotado | William Pringle |
 | Yo-San | Desiree Ellinger |
+| Yo-San; O-Yuki-San | Helen Norde |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -761,10 +872,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Al Goodman |
 | composer | Sigmund Romberg |
 | lyricist | Harry B Smith |
 | musical director | Alfred Goodman |
@@ -773,6 +889,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Michio Ito, Ralph Reader |
+| Staging | Lew Morton |
 | choreographer | Ralph Reader |
 | director (staging) | Lew Morton |
 
@@ -780,6 +898,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -787,6 +907,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -799,7 +920,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Harry B Smith |
+| Lyrics | Harry B Smith, J Keirn Brennan |
+| Music | Sigmund Romberg, Will Ortman |
+| Source Material (from the play "The Willow Tree") | Harrison Rhodes, J. Harry Benrimo |
 
 ## Box Office
 

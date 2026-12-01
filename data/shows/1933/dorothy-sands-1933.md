@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1933-01-22"
       end: "1933-01-29"
@@ -43,6 +43,9 @@ people:
   creative: []
   producers:
     - role: "producer"
+      name: "James B Pond"
+      person_id: "51183"
+    - role: "Producer"
       name: "James B Pond"
       person_id: "51183"
   crew: []
@@ -102,7 +105,7 @@ sources:
 
 # Dorothy Sands
 
-*Original special · opened 22 January 1933 at the Booth Theatre (Broadway), New York*
+*Original special · opened 22 January 1933 at the Booth Theatre, New York*
 
 ## Run
 
@@ -110,11 +113,12 @@ sources:
 | --- | --- |
 | Opened | 1933-01-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-01-29 |
 | Performances | 2 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -133,6 +137,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -149,6 +157,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James B Pond |
 | producer | James B Pond |
 
 ## Stage Crew
@@ -163,6 +172,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dorothy Sands |
 | playwright | Dorothy Sands |
 
 ## Box Office

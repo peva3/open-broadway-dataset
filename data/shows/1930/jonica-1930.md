@@ -403,6 +403,10 @@ people:
       role: "lyricist"
       name: "William Moll"
       person_id: "111191"
+    - department: "music"
+      role: "Musical Director"
+      name: "Carl C Gray"
+      person_id: "14235"
     - department: "direction"
       role: "choreographer"
       name: "Pal'mere Brandeaux"
@@ -411,6 +415,14 @@ people:
       role: "director (staging)"
       name: "William B Friedlander"
       person_id: "110202"
+    - department: "direction"
+      role: "Staging"
+      name: "William B Friedlander"
+      person_id: "110202"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Pal'mere Brandeaux"
+      person_id: "86575"
     - department: "design"
       role: "costume designer"
       name: "Martha Norden"
@@ -419,7 +431,26 @@ people:
       role: "scenic designer"
       name: "William Hawley"
       person_id: "110828"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Hawley"
+      person_id: "110828"
+    - department: "design"
+      role: "Costume Design"
+      name: "Faye Graham"
+      person_id: "pbp-fayegraham"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martha Norden"
+      person_id: "75140"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hilarie Mahieu &amp; Co."
+      person_id: "pbp-hilariemahieuampco"
+  producers:
+    - role: "Producer"
+      name: "William B Friedlander"
+      person_id: "110202"
   crew: []
   orchestra: []
   replacements: []
@@ -485,6 +516,7 @@ sources:
 | --- | --- |
 | Opened | 1930-04-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-05-10 |
 | Performances | 40 |
 | Intermissions | 0 |
@@ -558,10 +590,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Carl C Gray |
 | composer | Joseph Meyer |
 | lyricist | William Moll |
 | musical director | Carl C Gray |
@@ -570,6 +607,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Pal'mere Brandeaux |
+| Staging | William B Friedlander |
 | choreographer | Pal'mere Brandeaux |
 | director (staging) | William B Friedlander |
 
@@ -577,12 +616,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Faye Graham, Hilarie Mahieu &amp; Co., Martha Norden |
+| Scenic Design | William Hawley |
 | costume designer | Martha Norden |
 | scenic designer | William Hawley |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | William B Friedlander |
 
 ## Stage Crew
 
@@ -596,6 +639,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Dorothy Heyward, Moss Hart |
+| Lyrics | William Moll |
+| Music | Joseph Meyer |
 | bookwriter | Dorothy Heyward |
 
 ## Box Office

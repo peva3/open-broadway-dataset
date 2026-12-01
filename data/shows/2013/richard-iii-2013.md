@@ -9,12 +9,12 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2013-10-19"
   opening: "2013-11-10"
   closing: "2014-02-01"
 counts:
-  previews: null
-  performances: 0
+  previews: 10
+  performances: 31
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -156,7 +156,133 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Clarence/Lord Mayor"
+      performer: "Liam Brennan"
+      person_id: "67103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hastings/Tyrrell"
+      performer: "Paul Chahidi"
+      person_id: "87509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Murderer/Cardinal/Ratcliff /Halberdier"
+      performer: "John Paul Connolly"
+      person_id: "58317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brakenbury/Catesby"
+      performer: "Peter Hamilton Dyer"
+      person_id: "89206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richmond/Duchess of York"
+      performer: "Kurt Egyiawan"
+      person_id: "64211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorset/Bishop of Ely/Guard"
+      performer: "Matt Harrington"
+      person_id: "76586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Edward IV/Stanley"
+      performer: "Colin Hurley"
+      person_id: "19322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rivers/Scrivener/Blunt"
+      performer: "Terry McGinity"
+      person_id: "103573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant/Officer"
+      performer: "Bryan Paterson"
+      person_id: "13309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Murderer/Messenger/Halberdier/Guard"
+      performer: "Jethro Skinner"
+      person_id: "55328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Anne/Grey"
+      performer: "Joseph Timms"
+      person_id: "60060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Edward"
+      performer: "Matthew Schechter"
+      person_id: "76766"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Clarence, Lord Mayor, Rivers, Scrivener, Guard, Cardinal, Ratcliff, Halberdier, Messenger, Guard, Brakenbury"
+      performer: "Tony Ward"
+      person_id: "105988"
+      covers: null
+      start: null
+      end: null
+    - character: "Brakenbury, Tyrrell, Blunt, Dorset, Bishop of Ely, Guard, 1st Murderer, Halberdier, Messenger"
+      performer: "Dominic Brewer"
+      person_id: "23868"
+      covers: null
+      start: null
+      end: null
+    - character: "Hastings, Catesby, Grey"
+      performer: "Jethro Skinner"
+      person_id: "55328"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Anne, Queen Elizabeth, Richmond, 2nd Murderer"
+      performer: "Matt Harrington"
+      person_id: "76586"
+      covers: null
+      start: null
+      end: null
+    - character: "King Edward IV, Stanley"
+      performer: "John Paul Connolly"
+      person_id: "58317"
+      covers: null
+      start: null
+      end: null
+    - character: "Duchess of York, Buckingham"
+      performer: "Terry McGinity"
+      person_id: "103573"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince Edward, Duke of York"
+      performer: "Dylan Clark Marshall"
+      person_id: "26000"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -180,6 +306,26 @@ people:
       role: "director"
       name: "Tim Carroll"
       person_id: "104926"
+    - department: "direction"
+      role: "Director"
+      name: "Tim Carroll"
+      person_id: "104926"
+    - department: "direction"
+      role: "Choreographer"
+      name: "SiÃ¢n Williams"
+      person_id: "100366"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jenny Lord"
+      person_id: "54663"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Jonathan Waller"
+      person_id: "59215"
+    - department: "direction"
+      role: "UK Casting Director"
+      name: "Charlotte Bevan"
+      person_id: "17265"
     - department: "design"
       role: "assistant lighting designer"
       name: "Caroline Chao"
@@ -192,6 +338,18 @@ people:
       role: "lighting designer"
       name: "Stan Pressner"
       person_id: "100804"
+    - department: "design"
+      role: "Designer"
+      name: "Jenny Tiramani"
+      person_id: "54677"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Stan Pressner"
+      person_id: "100804"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Caroline Chao"
+      person_id: "14905"
   producers:
     - role: "producer (original)"
       name: "Shakespeare's+Globe"
@@ -199,6 +357,57 @@ people:
     - role: "producer"
       name: "TulchinBartner Productions"
       person_id: "106307"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Scott Landis"
+      person_id: "99011"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Producer"
+      name: "Norman Tulchin"
+      person_id: "85511"
+    - role: "Producer"
+      name: "Just+For+Laughs+Theatricals"
+      person_id: "61553"
+    - role: "Producer"
+      name: "Glass Half Full Productions"
+      person_id: "pbp-glasshalffullproductions"
+    - role: "Producer"
+      name: "1001 Nights Productions"
+      person_id: "pbp-1001nightsproductions"
+    - role: "Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Producer"
+      name: "Rupert Gavin"
+      person_id: "96874"
+    - role: "Producer"
+      name: "Paula Marie Black"
+      person_id: "pbp-paulamarieblack"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Shakespeare Globe Centre USA"
+      person_id: "pbp-shakespeareglobecentreusa"
+    - role: "Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Producer"
+      name: "Tanya Link"
+      person_id: "pbp-tanyalink"
+    - role: "Producer"
+      name: "Shakespeare Road Productions"
+      person_id: "pbp-shakespeareroadproductions"
+    - role: "Originating Producer"
+      name: "Shakespeare's+Globe"
+      person_id: "99461"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
@@ -209,6 +418,18 @@ people:
     - role: "production manager (uk)"
       name: "Paul Russell"
       person_id: "87959"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
+      name: "Bryan Paterson"
+      person_id: "13309"
+    - role: "Stage Manager"
+      name: "Lee Micklin"
+      person_id: "65673"
+    - role: "Production Stage Manager"
+      name: "Jill Cordle"
+      person_id: "55376"
   orchestra:
     - instrument: "tenor sackbut, bass sackbut, tenor recorder"
       performer: "Edward Hilton"
@@ -217,6 +438,26 @@ people:
     - instrument: "drum, tambourine, baroque timpani"
       performer: "Samuel Budish"
       person_id: "98310"
+      chair: null
+    - instrument: "Alto Sackbut, Tenor Sackbut, Natural Trumpet, Recorders"
+      performer: "Greg Ingles"
+      person_id: "41887"
+      chair: null
+    - instrument: "Drum, Tambourine, Baroque Timpani"
+      performer: "Samuel Budish"
+      person_id: "98310"
+      chair: null
+    - instrument: "Shawms, Curtal, Rauschpfeife, Recorders, Pipe and Tabor, Natural Trumpet, Bagpipes"
+      performer: "Nicholas Perry"
+      person_id: "84599"
+      chair: null
+    - instrument: "Tenor Sackbut, Bass Sackbut, Recorders"
+      performer: "Edward Hilton"
+      person_id: "27973"
+      chair: null
+    - instrument: "Tenor Sackbut, Bass Sackbut, Recorders"
+      performer: "Erik Schmalz"
+      person_id: "pbp-erikschmalz"
       chair: null
   replacements: []
 box_office:
@@ -263,11 +504,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -304,9 +542,10 @@ It is the second longest play in the Shakespearean canon by word count and the f
 | Field | Value |
 | --- | --- |
 | Opened | 2013-11-10 |
-| Previewed from | — |
+| Previewed from | 2013-10-19 |
+| Previews | 10 |
 | Closed | 2014-02-01 |
-| Performances | unknown |
+| Performances | 31 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
@@ -320,7 +559,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Murderer/Cardinal/Ratcliff /Halberdier | John Paul Connolly |
+| 2nd Murderer/Messenger/Halberdier/Guard | Jethro Skinner |
+| Brakenbury/Catesby | Peter Hamilton Dyer |
+| Clarence/Lord Mayor | Liam Brennan |
 | Dorset | Dominic Brewer |
+| Dorset/Bishop of Ely/Guard | Matt Harrington |
 | Duke of Buckingham | Angus Wright |
 | Duke of York | Hayden Signoretti |
 | Edward | Dylan Clark Marshall |
@@ -330,12 +574,19 @@ No pre-Broadway engagement recorded.
 | Guard | Matt Harrington |
 | Halberdier | Jethro Skinner |
 | Halberdier | John Paul Connolly |
+| Hastings/Tyrrell | Paul Chahidi |
+| King Edward IV/Stanley | Colin Hurley |
 | Lady Anne | Joseph Timms |
+| Lady Anne/Grey | Joseph Timms |
 | Lord Hastings | Paul Chahidi |
+| Prince Edward | Matthew Schechter |
 | Queen Elizabeth | Samuel Barnett |
 | Richard III | Mark Rylance |
 | Richmond | Kurt Egyiawan |
+| Richmond/Duchess of York | Kurt Egyiawan |
+| Rivers/Scrivener/Blunt | Terry McGinity |
 | Scrivener | Terry McGinity |
+| Servant/Officer | Bryan Paterson |
 | Sir William Brackenbury | Peter Hamilton Dyer |
 | The Lord Mayor of London | Liam Brennan |
 
@@ -343,7 +594,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brakenbury, Tyrrell, Blunt, Dorset, Bishop of Ely, Guard, 1st Murderer, Halberdier, Messenger | Dominic Brewer | Understudy/Swing |
+| Clarence, Lord Mayor, Rivers, Scrivener, Guard, Cardinal, Ratcliff, Halberdier, Messenger, Guard, Brakenbury | Tony Ward | Understudy/Swing |
+| Duchess of York, Buckingham | Terry McGinity | Understudy/Swing |
+| Hastings, Catesby, Grey | Jethro Skinner | Understudy/Swing |
+| King Edward IV, Stanley | John Paul Connolly | Understudy/Swing |
+| Lady Anne, Queen Elizabeth, Richmond, 2nd Murderer | Matt Harrington | Understudy/Swing |
+| Prince Edward, Duke of York | Dylan Clark Marshall | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -355,6 +618,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Jenny Lord |
+| Choreographer | SiÃ¢n Williams |
+| Director | Tim Carroll |
+| Fight Director | Jonathan Waller |
+| UK Casting Director | Charlotte Bevan |
 | associate director | Jenny Lord |
 | choreographer | SiÃ¢n Williams |
 | director | Tim Carroll |
@@ -364,6 +632,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Caroline Chao |
+| Designer | Jenny Tiramani |
+| Lighting Design | Stan Pressner |
 | assistant lighting designer | Caroline Chao |
 | costume designer | Jenny Tiramani |
 | lighting designer | Stan Pressner |
@@ -372,6 +643,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Company Manager | Lizbeth Cone |
+| General Press Representative | Aperture Public Relations |
+| Originating Producer | Shakespeare's+Globe |
+| Press Representative | Chris Boneau, Jim Byk, Kelly Guiod |
+| Producer | 1001 Nights Productions, Glass Half Full Productions, Jane Bergère, Just+For+Laughs+Theatricals, Max Cooper, Norman Tulchin, Paula Marie Black, Robert G Bartner, Roger Berlind, Rupert Gavin, Scott Landis, Shakespeare Globe Centre USA, Shakespeare Road Productions, Sonia Friedman Productions, Stephanie P McClelland, Tanya Link |
+| US Casting | Jim Carnahan |
 | advertising | Inc. Spotco |
 | casting (uk) | Charlotte Bevan |
 | casting (us) | Jim Carnahan C.S.A. |
@@ -386,6 +664,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Arthur Gaffin, Jill Cordle |
+| Stage Manager | Bryan Paterson, Lee Micklin |
 | production manager (uk) | Paul Russell |
 | production stage manager | Arthur Gaffin |
 | stage manager | Bryan Paterson |
@@ -394,6 +674,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Alto Sackbut, Tenor Sackbut, Natural Trumpet, Recorders | Greg Ingles |
+| Drum, Tambourine, Baroque Timpani | Samuel Budish |
+| Shawms, Curtal, Rauschpfeife, Recorders, Pipe and Tabor, Natural Trumpet, Bagpipes | Nicholas Perry |
+| Tenor Sackbut, Bass Sackbut, Recorders | Edward Hilton, Erik Schmalz |
 | drum, tambourine, baroque timpani | Samuel Budish |
 | tenor sackbut, bass sackbut, tenor recorder | Edward Hilton |
 
@@ -401,6 +685,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Captain | Matt Harrington |
+| Lute, Theorbo, Cittern, Hurdy Gurdy | Arngeir Hauksson, Grant Herreid |
+| Music | Claire van+Kampen |
+| Playwright | William Shakespeare |
+| Shawm, Curtal, Rauschpfeife, Recorders | Kathryn Montoya |
+| Shawms, Curtal, Rauschpfeife, Recorder | Emily Baines |
+| Shawms, Curtal, Rauschpfeife, Recorders | Elizabeth Hardy |
+| Shawms, Curtal, Recorders | Priscilla Herreid |
+| UK General Management | Sonia Friedman Productions |
+| UK General Management for SFP | Diane Benjamin, Fiona Stewart |
+| US General Management | Bespoke Theatricals |
+| US Technical Supervision | Hudson Theatrical Associates |
 | alto sackbut, tenor sackbut, tenor recorder | Greg Ingles |
 | fight captain | Matt Harrington |
 | lute, theorbo, cittern | Arngeir Hauksson |
@@ -443,13 +739,11 @@ Richard asks Buckingham to assassinate the princes, but Buckingham hesitates. Ri
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

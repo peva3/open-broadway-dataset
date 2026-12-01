@@ -115,7 +115,14 @@ people:
       role: "director (staging)"
       name: "George Fawcett"
       person_id: "38709"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "George Fawcett"
+      person_id: "38709"
+  producers:
+    - role: "Producer"
+      name: "George Fawcett"
+      person_id: "38709"
   crew: []
   orchestra: []
   replacements: []
@@ -182,6 +189,7 @@ sources:
 | --- | --- |
 | Opened | 1932-10-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -215,6 +223,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -223,6 +235,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Fawcett |
 | director (staging) | George Fawcett |
 
 ## Design
@@ -231,7 +244,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | George Fawcett |
 
 ## Stage Crew
 
@@ -245,6 +260,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Leonard Ide |
 | playwright | Leonard Ide |
 
 ## Box Office

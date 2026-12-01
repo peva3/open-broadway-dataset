@@ -6,6 +6,7 @@ from broadway_charts.discover import (
     _runs,
     build,
     candidates,
+    merge_cancelled,
     normalise,
     opening_from_text,
 )
@@ -145,6 +146,63 @@ def test_candidates_keeps_a_new_show_when_the_old_one_has_no_closing_date(tmp_pa
     found = candidates(dataset(old), cache)
 
     assert [candidate.title for candidate in found] == ["The Outsiders"]
+
+
+def test_candidates_ignores_a_never_opened_seed_record(tmp_path):
+    cancelled = make_show(
+        title="Six",
+        opening_date=None,
+        closing_date=None,
+        never_opened=True,
+    )
+    cache = write_weeks(tmp_path / "cache", [(date(2021, 10, 3), [entry("SIX")])])
+
+    found = candidates(dataset(cancelled), cache)
+
+    assert [candidate.title for candidate in found] == ["SIX"]
+
+
+def test_merge_cancelled_folds_the_later_run_into_the_seed_record():
+    seed = make_show(
+        id="333248",
+        title="SIX",
+        opening_date=None,
+        closing_date=None,
+        never_opened=True,
+    )
+    later = make_show(
+        id="pb-six-2021-10-03",
+        title="SIX",
+        opening_date=date(2021, 10, 3),
+        closing_date=None,
+        never_opened=False,
+        theatre_name="Brooks Atkinson Theatre",
+    )
+    data = dataset(seed)
+    discovered = {later.id: later}
+
+    assert merge_cancelled(data, discovered) == 1
+    assert discovered == {}
+    assert data.shows["333248"].never_opened is False
+    assert data.shows["333248"].opening_date == date(2021, 10, 3)
+    assert data.shows["333248"].theatre_name == "Brooks Atkinson Theatre"
+
+
+def test_merge_cancelled_accepts_an_expanded_title():
+    seed = make_show(
+        id="333248", title="SIX", opening_date=None, closing_date=None, never_opened=True
+    )
+    later = make_show(
+        id="pb-six-2021-09-19",
+        title="SIX: The Musical",
+        opening_date=date(2021, 10, 3),
+        closing_date=None,
+        never_opened=False,
+    )
+    discovered = {later.id: later}
+
+    assert merge_cancelled(dataset(seed), discovered) == 1
+    assert discovered == {}
 
 
 def test_candidates_separates_runs_of_the_same_title(tmp_path):

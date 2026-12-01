@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-10-19"
   opening: "1976-11-01"
   closing: "1976-11-14"
 counts:
-  previews: null
+  previews: 16
   performances: 16
   intermissions: 0
 runtime_minutes: null
@@ -147,6 +147,10 @@ people:
       role: "composer"
       name: "Ron Eliran"
       person_id: "95619"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Krivoshei"
+      person_id: "21936"
     - department: "direction"
       role: "technical director"
       name: "Frank Treibig"
@@ -155,6 +159,26 @@ people:
       role: "director"
       name: "Jonathan Karmon"
       person_id: "59153"
+    - department: "direction"
+      role: "Director"
+      name: "Jonathan Karmon"
+      person_id: "59153"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jonathan Karmon"
+      person_id: "59153"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Tom Healy"
+      person_id: "pbp-tomhealy"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Frank Treibig"
+      person_id: "36028"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Jim Piotti"
+      person_id: "pbp-jimpiotti"
     - department: "design"
       role: "costume designer"
       name: "Pierre D'Alby"
@@ -167,8 +191,34 @@ people:
       role: "lighting designer"
       name: "William H Batchelder"
       person_id: "110724"
+    - department: "design"
+      role: "Costume Design"
+      name: "Pierre D'Alby"
+      person_id: "90158"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William H Batchelder"
+      person_id: "110724"
+    - department: "design"
+      role: "Sound Design"
+      name: "Sander Hacker"
+      person_id: "98445"
+    - department: "design"
+      role: "Settings and Projections"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Hairstyles"
+      name: "Robert Sachs-Takada"
+      person_id: "pbp-robertsachstakada"
   producers:
     - role: "producer"
+      name: "Norman Kean"
+      person_id: "85425"
+    - role: "Producer"
+      name: "The Yael Company"
+      person_id: "pbp-theyaelcompany"
+    - role: "Producer"
       name: "Norman Kean"
       person_id: "85425"
   crew:
@@ -176,6 +226,12 @@ people:
       name: "Daniel E Early"
       person_id: "20904"
     - role: "stage manager"
+      name: "Karen Winer"
+      person_id: "61853"
+    - role: "Production Stage Manager"
+      name: "Daniel E Early"
+      person_id: "20904"
+    - role: "Stage Manager"
       name: "Karen Winer"
       person_id: "61853"
   orchestra: []
@@ -212,7 +268,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -248,7 +303,8 @@ Don't Step on My Olive Branch is a musical conceived by Jonathan Karmon, with mu
 | Field | Value |
 | --- | --- |
 | Opened | 1976-11-01 |
-| Previewed from | — |
+| Previewed from | 1976-10-19 |
+| Previews | 16 |
 | Closed | 1976-11-14 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -286,10 +342,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | David Krivoshei |
 | composer | Ron Eliran |
 | musical director | David Krivoshei |
 
@@ -297,6 +358,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jonathan Karmon |
+| Director | Jonathan Karmon |
+| Technical Director | Frank Treibig, Jim Piotti, Tom Healy |
 | director | Jonathan Karmon |
 | technical director | Frank Treibig |
 
@@ -304,6 +368,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Pierre D'Alby |
+| Hairstyles | Robert Sachs-Takada |
+| Lighting Design | William H Batchelder |
+| Settings and Projections | James Tilton |
+| Sound Design | Sander Hacker |
 | costume designer | Pierre D'Alby |
 | lighting designer | William H Batchelder |
 | sound designer | Sander Hacker |
@@ -312,6 +381,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Manager | Charles Artesona |
+| General Press Representative | Max Eisen |
+| Press Representative | Barbara Eisen, Irene Gandy |
+| Producer | Norman Kean, The Yael Company |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Charles Artesona |
 | general press representative | Max Eisen |
@@ -322,6 +396,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Daniel E Early |
+| Stage Manager | Karen Winer |
 | production stage manager | Daniel E Early |
 | stage manager | Karen Winer |
 
@@ -333,6 +409,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Harvey Jacobs |
+| Conception | Jonathan Karmon |
+| Lyrics | Ron Eliran |
+| Music | Ron Eliran |
+| Musical Coordinator | Michael Tschudin |
+| Photographer | Martha Swope |
+| Production Supervisor | Sam Stickler |
 | bookwriter | Harvey Jacobs |
 | musical coordinator | Michael Tschudin |
 | production photographer | Martha Swope |
@@ -356,7 +439,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

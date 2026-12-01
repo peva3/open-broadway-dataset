@@ -13,7 +13,7 @@ dates:
   opening: "1996-01-11"
   closing: "1996-02-18"
 counts:
-  previews: null
+  previews: 30
   performances: 52
   intermissions: 0
 runtime_minutes: null
@@ -107,7 +107,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "The Captain"
+      performer: "Frank Langella"
+      person_id: "35664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Ã–stermark"
+      performer: "Tom Beckett"
+      person_id: "105293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nöjd"
+      performer: "Garret Dillahunt"
+      person_id: "37625"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "The Captain; The Pastor"
+      performer: "William Verderber"
+      person_id: "111642"
+      covers: null
+      start: null
+      end: null
+    - character: "Orderly; Nöjd; Doctor Ã–stermark"
+      performer: "Kyle Fabel"
+      person_id: "64265"
+      covers: null
+      start: null
+      end: null
+    - character: "Bertha"
+      performer: "Stephanie A Jones"
+      person_id: "101115"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -127,6 +166,30 @@ people:
       role: "technical director"
       name: "Michael Curry"
       person_id: "78568"
+    - department: "direction"
+      role: "Director"
+      name: "Clifford Williams"
+      person_id: "19124"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Michael Curry"
+      person_id: "78569"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development and Public Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "sound designer"
       name: "John Gromada"
@@ -143,10 +206,33 @@ people:
       role: "costume designer"
       name: "Martin Pakledinaz"
       person_id: "75332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Wigs / Hair"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "stage manager"
       name: "Charles Kindl"
@@ -154,8 +240,18 @@ people:
     - role: "production stage manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "Production Stage Manager"
+      name: "Jay Adler"
+      person_id: "53230"
+    - role: "Stage Manager"
+      name: "Charles Kindl"
+      person_id: "16567"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jonathan Bray"
+      person_id: "59101"
+      character: "Doctor Ã–stermark; Nöjd; The Doctor"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1995-12-17"
@@ -235,11 +331,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -268,6 +362,7 @@ sources:
 | --- | --- |
 | Opened | 1996-01-11 |
 | Previewed from | — |
+| Previews | 30 |
 | Closed | 1996-02-18 |
 | Performances | 52 |
 | Intermissions | 0 |
@@ -285,9 +380,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bertha | Stephanie A Jones |
 | Bertha | Angela Bettis |
+| Doctor Ã–stermark | Tom Beckett |
 | Laura | Gail Strickland |
+| Nöjd | Garret Dillahunt |
 | Old Margaret | Irene Dailey |
 | Orderly | William Verderber |
+| The Captain | Frank Langella |
 | The Cavalry Captain | Frank Langella |
 | The Doctor | Jonathan Bray |
 | The Pastor | Ivar Brogger |
@@ -299,7 +397,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bertha | Stephanie A Jones | Understudy/Swing |
+| Orderly; Nöjd; Doctor Ã–stermark | Kyle Fabel | Understudy/Swing |
+| The Captain; The Pastor | William Verderber | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Doctor Ã–stermark; Nöjd; The Doctor | Jonathan Bray | Replacement Performer |
 
 ## Music
 
@@ -309,6 +417,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Williams |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Development and Public Affairs | Julia C Levy |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Founding Director | Gene Feist |
+| Technical Director | Michael Curry |
 | director | Clifford Williams |
 | director of marketing | David B Steffen |
 | roundabout director of development / public affairs | Julia C Levy |
@@ -318,6 +432,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Martin Pakledinaz |
+| Lighting Design | Kenneth Posner |
+| Scenic Design | John Lee Beatty |
+| Sound Design | John Gromada |
+| Wigs / Hair | Paul Huntley |
 | costume designer | Martin Pakledinaz |
 | lighting designer | Kenneth Posner |
 | scenic designer | John Lee Beatty |
@@ -327,6 +446,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Assistant Business Manager | Bill Sheldon |
+| Assistant General Manager | Kelly Welch |
+| Casting | Pat McCorkle |
+| Company Manager | Denys Baker |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Andy Shearer, Susanne Tighe |
+| Producer | Roundabout Theatre Company |
+| Roundabout Business Manager | Amy McPherson |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Pat McCorkle |
 | company manager | Denys Baker |
@@ -337,6 +466,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jay Adler |
+| Stage Manager | Charles Kindl |
 | production stage manager | Jay Adler |
 | stage manager | Charles Kindl |
 
@@ -348,6 +479,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptor | Richard Nelson |
+| Assistant to Mr. Pakledinaz | Johann A. Stegmeir, Michael Zecker |
+| Playwright | August Strindberg |
+| Production Photographer | Joan Marcus |
+| Roundabout Artistic Associate | Jim Carnahan |
 | playwright | August Strindberg |
 | roundabout artistic associate | Jim Carnahan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -384,14 +520,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-04-06"
   opening: "1992-04-23"
   closing: "1992-04-25"
 counts:
-  previews: null
+  previews: 20
   performances: 4
   intermissions: 0
 runtime_minutes: null
@@ -107,7 +107,65 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Shimada; Toshio Uchiyama"
+      performer: "Mako"
+      person_id: "pbp-mako"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commandant Matsumoto; Samurai"
+      performer: "Ernest Abuba"
+      person_id: "31436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clive Beaumont; Mark Beaumont"
+      performer: "Robert Joy"
+      person_id: "94318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jan Harding; Wisteria Lady"
+      performer: "Tracy Sallows"
+      person_id: "106087"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Denny; Sharyn Beaumont"
+      performer: "Judith Barcroft"
+      person_id: "60669"
+      covers: null
+      start: null
+      end: null
+    - character: "Eric Dawson"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      covers: null
+      start: null
+      end: null
+    - character: "Shimada; Toshio Uchiyama"
+      performer: "Ernest Abuba"
+      person_id: "31436"
+      covers: null
+      start: null
+      end: null
+    - character: "Jan Harding; Wisteria Lady"
+      performer: "Pamela Stewart"
+      person_id: "86688"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy; Clive Beaumont; Commandant Matsumoto; Mark Beaumont; Samurai"
+      performer: "Christopher Taylor"
+      person_id: "18162"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -115,8 +173,16 @@ people:
       role: "composer"
       name: "Ian McDonald"
       person_id: "47941"
+    - department: "music"
+      role: "Composer"
+      name: "Ian McDonald"
+      person_id: "47941"
     - department: "direction"
       role: "director"
+      name: "Simon Phillips"
+      person_id: "100301"
+    - department: "direction"
+      role: "Director"
       name: "Simon Phillips"
       person_id: "100301"
     - department: "design"
@@ -135,6 +201,22 @@ people:
       role: "scenic designer"
       name: "Tony Straiges"
       person_id: "105972"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
   producers:
     - role: "producer"
       name: "Mike Weatherly"
@@ -142,6 +224,21 @@ people:
     - role: "producer (in association with)"
       name: "Sally Sears"
       person_id: "97982"
+    - role: "Producer"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
+    - role: "Producer"
+      name: "Richard Seader"
+      person_id: "93132"
+    - role: "Producer"
+      name: "Furuyama International, Inc."
+      person_id: "pbp-furuyamainternationalinc"
+    - role: "Producer"
+      name: "Ellis Weatherly"
+      person_id: "pbp-ellisweatherly"
+    - role: "Producer"
+      name: "Michael M Weatherly"
+      person_id: "78921"
   crew:
     - role: "stage manager"
       name: "John McNamara"
@@ -149,6 +246,12 @@ people:
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "Production Stage Manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Stage Manager"
+      name: "John C McNamara"
+      person_id: "57037"
   orchestra: []
   replacements: []
 box_office:
@@ -195,11 +298,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -227,7 +327,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1992-04-23 |
-| Previewed from | — |
+| Previewed from | 1992-04-06 |
+| Previews | 20 |
 | Closed | 1992-04-25 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -245,38 +346,58 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Billy | Jon Matthews |
 | Clive Beaumont | Robert Joy |
+| Clive Beaumont; Mark Beaumont | Robert Joy |
 | Commandant Matsumoto | Christopher Taylor |
+| Commandant Matsumoto; Samurai | Ernest Abuba |
 | Denny | Estelle Parsons |
 | Denny | Judith Barcroft |
 | Eric Dawson | Jack Davidson |
 | Eric Dawson | Ben Gazzara |
 | Jan Harding | Tracy Sallows |
+| Jan Harding; Wisteria Lady | Tracy Sallows |
 | Samurai | Ernest Abuba |
 | Sharyn Beaumont | Ellen Burstyn |
+| Shimada; Toshio Uchiyama | Mako |
 | Wisteria Lady | Pamela Stewart |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy; Clive Beaumont; Commandant Matsumoto; Mark Beaumont; Samurai | Christopher Taylor | Understudy/Swing |
+| Denny; Sharyn Beaumont | Judith Barcroft | Understudy/Swing |
+| Eric Dawson | Jack Davidson | Understudy/Swing |
+| Jan Harding; Wisteria Lady | Pamela Stewart | Understudy/Swing |
+| Shimada; Toshio Uchiyama | Ernest Abuba | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Ian McDonald |
 | composer | Ian McDonald |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Simon Phillips |
 | director | Simon Phillips |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Judy Dearing |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Tony Straiges |
+| Sound Design | Peter Fitzgerald |
 | costume designer | Judy Dearing |
 | lighting designer | Richard Nelson |
 | scenic designer | Tony Straiges |
@@ -286,6 +407,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran Advertising, Ltd. |
+| Casting | Elissa Myers, Paul Fouquet |
+| Press Associate | Jim Byk |
+| Press Representative | Keith Sherman &amp; Associates |
+| Producer | Ellis Weatherly, Furuyama International, Inc., Michael M Weatherly, Paul B Berkowsky, Richard Seader |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Elissa Myers |
 | press associate | Joel Dein |
@@ -297,6 +423,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Martin Gold |
+| Stage Manager | John C McNamara |
 | production stage manager | Martin Gold |
 | stage manager | John McNamara |
 
@@ -308,6 +436,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Sally Sears |
+| Technical Supervisor | Peter Fulbright |
+| Writer | Jill Shearer |
 | playwright | Jill Shearer |
 | technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -343,15 +474,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

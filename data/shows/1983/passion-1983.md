@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-05-07"
   opening: "1983-05-15"
   closing: "1983-08-08"
 counts:
-  previews: null
+  previews: 10
   performances: 97
   intermissions: 0
 runtime_minutes: null
@@ -135,12 +135,53 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Company"
+      performer: "Catherine Byers"
+      person_id: "15323"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Agnes; Eleanor; Nell"
+      performer: "Catherine Byers"
+      person_id: "15323"
+      covers: null
+      start: null
+      end: null
+    - character: "James; Jim"
+      performer: "Jonathan Bolt"
+      person_id: "59099"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate"
+      performer: "Lisa Emery"
+      person_id: "67980"
+      covers: null
+      start: null
+      end: null
+    - character: "Company"
+      performer: "Valerie Karasek"
+      person_id: "106603"
+      covers: null
+      start: null
+      end: null
+    - character: "Company"
+      performer: "Ken Kliban"
+      person_id: "63177"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Marshall W Mason"
+      person_id: "75007"
+    - department: "direction"
+      role: "Director"
       name: "Marshall W Mason"
       person_id: "75007"
     - department: "design"
@@ -163,6 +204,30 @@ people:
       role: "sound designer"
       name: "Stewart Werner"
       person_id: "101766"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ron Wallace"
+      person_id: "95705"
+    - department: "design"
+      role: "Sound Design"
+      name: "Chuck London Media"
+      person_id: "pbp-chucklondonmedia"
+    - department: "design"
+      role: "Sound Design"
+      name: "Stewart Werner"
+      person_id: "101766"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -173,11 +238,41 @@ people:
     - role: "associate producer"
       name: "Robert Pesola"
       person_id: "94658"
+    - role: "Producer"
+      name: "Richmond Crinkley"
+      person_id: "pbp-richmondcrinkley"
+    - role: "Producer"
+      name: "Eve Skina"
+      person_id: "32785"
+    - role: "Producer"
+      name: "Tina Chen"
+      person_id: "105123"
+    - role: "Producer"
+      name: "BMP Productions"
+      person_id: "pbp-bmpproductions"
+    - role: "Producer"
+      name: "Martin Markinson"
+      person_id: "pbp-martinmarkinson"
+    - role: "Producer"
+      name: "Mike Merrick"
+      person_id: "79616"
+    - role: "Producer"
+      name: "John Roach"
+      person_id: "58439"
+    - role: "Associate Producer"
+      name: "Robert Pesola"
+      person_id: "94658"
   crew:
     - role: "production stage manager"
       name: "Fred Reinglas"
       person_id: "36607"
     - role: "stage manager"
+      name: "Jody Boese"
+      person_id: "56201"
+    - role: "Production Stage Manager"
+      name: "Fred Reinglas"
+      person_id: "36607"
+    - role: "Stage Manager"
       name: "Jody Boese"
       person_id: "56201"
   orchestra: []
@@ -226,11 +321,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -269,7 +361,8 @@ It was revived at the Leicester Haymarket Theatre in 1984 before transferring to
 | Field | Value |
 | --- | --- |
 | Opened | 1983-05-15 |
-| Previewed from | — |
+| Previewed from | 1983-05-07 |
+| Previews | 10 |
 | Closed | 1983-08-08 |
 | Performances | 97 |
 | Intermissions | 0 |
@@ -289,6 +382,7 @@ No pre-Broadway engagement recorded.
 | Company | Valerie Karasek |
 | Company | William Snovell |
 | Company | CB Toombes |
+| Company | Catherine Byers |
 | Company | Charles Harper |
 | Company | Jonathan Bolt |
 | Company | Ken Kliban |
@@ -305,7 +399,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes; Eleanor; Nell | Catherine Byers | Understudy/Swing |
+| Company | Valerie Karasek | Understudy/Swing |
+| Company | Ken Kliban | Understudy/Swing |
+| James; Jim | Jonathan Bolt | Understudy/Swing |
+| Kate | Lisa Emery | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -315,12 +419,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Marshall W Mason |
 | director | Marshall W Mason |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Ron Wallace |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Chuck London Media, Stewart Werner |
+| Wig Design | Paul Huntley |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Ron Wallace |
 | scenic designer | John Lee Beatty |
@@ -331,6 +441,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Robert Pesola |
+| Casting | Mary Colquhoun |
+| Company Manager | David Hedges |
+| General Manager | Brent Peek Productions |
+| General Press Representative | Hunt / Pucci Associates |
+| Producer | BMP Productions, Eve Skina, John Roach, Martin Markinson, Mike Merrick, Richmond Crinkley, Tina Chen |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Robert Pesola |
 | casting | Mary Colquhoun |
@@ -344,6 +461,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Fred Reinglas |
+| Stage Manager | Jody Boese |
 | production stage manager | Fred Reinglas |
 | stage manager | Jody Boese |
 
@@ -355,6 +474,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Produced by Arrangement with | The Royal Shakespeare Company |
+| Speech Consultant | Elizabeth Smith |
+| Writer | Peter Nichols |
 | playwright | Peter Nichols |
 | production associate | Scott Green |
 | production photographer | Martha Swope |
@@ -385,15 +508,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

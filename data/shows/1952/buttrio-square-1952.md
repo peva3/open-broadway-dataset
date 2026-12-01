@@ -436,6 +436,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dominic; Singer"
+      performer: "Lionel Ames"
+      person_id: "67894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Padre; Singer"
+      performer: "Vincent Barbi"
+      person_id: "107391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Private Webster"
+      performer: "Donald Driver"
+      person_id: "24226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angela; Singer"
+      performer: "Rina Falcone"
+      person_id: "93418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francesca; Singer"
+      performer: "Marie Gibson"
+      person_id: "73478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlo; Singer"
+      performer: "Henry Hamilton"
+      person_id: "46168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Michael King"
+      person_id: "58158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Vittorio"
+      performer: "James MacCracken"
+      person_id: "51847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Burns"
+      performer: "Joe Mantell"
+      person_id: "pbp-joemantell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Maria"
+      performer: "Joan Morton"
+      person_id: "55989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Elizabetta"
+      performer: "Ann Needham"
+      person_id: "5373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Private Whitfield"
+      performer: "George Reeder"
+      person_id: "39301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pietro; Singer"
+      performer: "Ted Thurston"
+      person_id: "103295"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -452,8 +543,32 @@ people:
       role: "lyricist"
       name: "Genovese"
       person_id: "37883"
+    - department: "music"
+      role: "Musical Director"
+      name: "Maurice Levine"
+      person_id: "77183"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Dance Arrangements and Composer"
+      name: "Roger Adams"
+      person_id: "95337"
+    - department: "music"
+      role: "Choral Arrangements and Direction"
+      name: "Maurice Levine"
+      person_id: "77183"
     - department: "direction"
       role: "director"
+      name: "Eugene Loring"
+      person_id: "32387"
+    - department: "direction"
+      role: "Director"
+      name: "Eugene Loring"
+      person_id: "32387"
+    - department: "direction"
+      role: "Choreographer"
       name: "Eugene Loring"
       person_id: "32387"
     - department: "design"
@@ -464,7 +579,25 @@ people:
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sal Anthony"
+      person_id: "97829"
+  producers:
+    - role: "Producer"
+      name: "Gen Genovese"
+      person_id: "pbp-gengenovese"
+    - role: "Producer"
+      name: "Edward Woods"
+      person_id: "28397"
   crew: []
   orchestra: []
   replacements: []
@@ -530,6 +663,7 @@ sources:
 | --- | --- |
 | Opened | 1952-10-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-10-18 |
 | Performances | 7 |
 | Intermissions | 1 |
@@ -545,8 +679,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Angela; Singer | Rina Falcone |
 | Baron D'Alessandro | Ernest Sarracino |
 | Captain Steve Dickson | Lawrence Brooks |
+| Carlo; Singer | Henry Hamilton |
 | Cassio | Orville Sherman |
 | Child | Darryl Richards |
 | Child | Babs Wood |
@@ -569,15 +705,24 @@ No pre-Broadway engagement recorded.
 | Dancer | Marcella Dodge |
 | Dancer | Rudy Mattise |
 | Dancer | Sandra Zell |
+| Dancer; Elizabetta | Ann Needham |
+| Dancer; Maria | Joan Morton |
+| Dancer; Private Webster | Donald Driver |
+| Dancer; Private Whitfield | George Reeder |
+| Dominic; Singer | Lionel Ames |
 | Emelia | Jane Harven |
 | Francesca | Marie Gibson |
+| Francesca; Singer | Marie Gibson |
 | Joan Wellington | Marti Stevens |
 | Marisa D'Alessandro | Lois Hunt |
 | Michelino | David Kurlan |
 | Norina | Charlotte Jones |
 | Padre | Vincent Barbi |
+| Padre; Singer | Vincent Barbi |
 | Pappa Mario | Billy Gilbert |
+| Pietro; Singer | Ted Thurston |
 | Private Burns | "i" Joe Mantell |
+| Private Burns | Joe Mantell |
 | Private Poole | James Tarbutton |
 | Private Webster | Donald Driver |
 | Private Whitfield | George Reeder |
@@ -592,6 +737,7 @@ No pre-Broadway engagement recorded.
 | Singer | Ann DeBella |
 | Singer | Jan Scott |
 | Singer | Joanne Spiller |
+| Singer | John Michael King |
 | Singer | Joseph Tocci |
 | Singer | Joyce Carol |
 | Singer | Lionel Ames |
@@ -601,6 +747,7 @@ No pre-Broadway engagement recorded.
 | Singer | Rina Falcone |
 | Singer | Robert Gilson |
 | Singer | Sara Bettis |
+| Singer; Vittorio | James MacCracken |
 | Tabulator | Leon Daniels |
 | Terry Patterson | Susan Johnson |
 
@@ -610,10 +757,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Arrangements and Direction | Maurice Levine |
+| Dance Arrangements and Composer | Roger Adams |
+| Music Orchestrator | Don Walker |
+| Musical Director | Maurice Levine |
 | composer | Fred Stamer |
 | lyricist | Genovese |
 | orchestrator | Don Walker |
@@ -622,18 +777,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Eugene Loring |
+| Director | Eugene Loring |
 | director | Eugene Loring |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sal Anthony |
+| Lighting Design | Samuel Leve |
+| Scenic Design | Samuel Leve |
 | costume designer | Sal Anthony |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Edward Woods, Gen Genovese |
 
 ## Stage Crew
 
@@ -647,6 +809,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On An Original Story By | Gen Genovese |
+| Based On The Play By | Hal Cranton |
+| Book | Billy Gilbert, Gen Genovese |
+| Lyrics | Gen Genovese |
+| Music | Arthur Jones, Fred Stamer |
 | bookwriter | Billy Gilbert |
 | source material (based on play) | Hal Cranton |
 

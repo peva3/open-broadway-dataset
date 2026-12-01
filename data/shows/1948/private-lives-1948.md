@@ -73,20 +73,38 @@ people:
       role: "director (staging)"
       name: "Martin Manulis"
       person_id: "75312"
+    - department: "direction"
+      role: "Staging"
+      name: "Martin Manulis"
+      person_id: "75312"
     - department: "design"
       role: "scenic designer"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Scenic Design"
       name: "Charles Elson"
       person_id: "16252"
   producers:
     - role: "producer"
       name: "John C Wilson"
       person_id: "57054"
+    - role: "Producer"
+      name: "John C Wilson"
+      person_id: "57054"
   crew:
     - role: "stage manager"
       name: "Charles Bowden"
       person_id: "15994"
+    - role: "Stage Manager"
+      name: "Charles Bowden"
+      person_id: "15994"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Eugenia Rawls"
+      person_id: "32484"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -156,6 +174,7 @@ After touring the British provinces, the play opened the new Phoenix Theatre in 
 | --- | --- |
 | Opened | 1948-10-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-05-07 |
 | Performances | 248 |
 | Intermissions | 0 |
@@ -183,6 +202,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Eugenia Rawls | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -191,18 +216,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Martin Manulis |
 | director (staging) | Martin Manulis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Charles Elson |
 | scenic designer | Charles Elson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Charles Mulligan |
+| General Manager | C Edwin Knill |
+| General Press Representative | Willard Keefe |
+| Press Representative | Frank Goodman, Richard Maney |
+| Producer | John C Wilson |
 | company manager | Charles Mulligan |
 | general manager | C Edwin Knill |
 | general press representative | Willard Keefe |
@@ -213,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Charles Bowden |
 | stage manager | Charles Bowden |
 
 ## Orchestra
@@ -223,6 +256,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 | theatre owner / operator | Select Operating Corporation |
 

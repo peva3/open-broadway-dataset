@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1981-09-22"
+      end: "1981-10-18"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1981-09-22"
-        end: "1981-10-18"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast: []
@@ -42,8 +42,15 @@ people:
       role: "director"
       name: "Twyla Tharp"
       person_id: "106328"
+    - department: "direction"
+      role: "Director"
+      name: "Twyla Tharp"
+      person_id: "106328"
   producers:
     - role: "producer"
+      name: "Twyla Tharp Foundation"
+      person_id: "106329"
+    - role: "Producer"
       name: "Twyla Tharp Foundation"
       person_id: "106329"
   crew: []
@@ -78,14 +85,12 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-cast"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -95,7 +100,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -108,7 +112,7 @@ sources:
 
 # The Catherine Wheel
 
-*Original other · opened 22 September 1981 at the Winter Garden Theatre, London*
+*Original other · opened 22 September 1981 at the Winter Garden Theatre, New York*
 
 ## Run
 
@@ -116,20 +120,17 @@ sources:
 | --- | --- |
 | Opened | 1981-09-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1981-10-18 |
 | Performances | unknown |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1981-09-22 | 1981-10-18 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -138,6 +139,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -149,6 +154,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Twyla Tharp |
 | director | Twyla Tharp |
 
 ## Design
@@ -159,6 +165,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Twyla Tharp Foundation |
 | producer | Twyla Tharp Foundation |
 
 ## Stage Crew
@@ -171,7 +178,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | David Byrne |
+| Music | David Byrne |
 
 ## Box Office
 
@@ -192,7 +202,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
@@ -202,9 +211,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

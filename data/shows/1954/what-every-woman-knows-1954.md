@@ -380,6 +380,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "James Bernard"
+      person_id: "pbp-jamesbernard"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Wylie"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie Wylie"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -388,19 +409,40 @@ people:
       role: "director (staging)"
       name: "John Koenig"
       person_id: "57901"
+    - department: "direction"
+      role: "Staging"
+      name: "John Koenig"
+      person_id: "90520"
     - department: "design"
       role: "costume designer"
       name: "Grace Houston"
       person_id: "41564"
+    - department: "design"
+      role: "Costume Design"
+      name: "Grace Houston"
+      person_id: "41564"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew:
     - role: "production stage manager"
       name: "Buford Armitage"
       person_id: "13456"
     - role: "stage manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "Production Stage Manager"
+      name: "Buford Armitage"
+      person_id: "13456"
+    - role: "Stage Manager"
       name: "Herman Shapiro"
       person_id: "46844"
   orchestra: []
@@ -475,6 +517,7 @@ Written before women's suffrage, the play posits that "every woman knows" she is
 | --- | --- |
 | Opened | 1954-12-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-01-02 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -495,6 +538,7 @@ No pre-Broadway engagement recorded.
 | Bagpiper | James Roche |
 | Charles Venables | John Cromwell |
 | Comtesse de la Briere | Viola Roache |
+| David Wylie | Philip Bourneuf |
 | David Wylie | Philip Bourneuf |
 | Ensemble | Ted Theoharous |
 | Ensemble | Tom Brannum |
@@ -533,12 +577,14 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rosemary Shein |
 | Ensemble | Russell Chase |
 | Ensemble | Sam Gordon |
+| Ensemble | James Bernard |
 | Ensembles | "i" James Bernard |
 | Feikie | Sid Cassel |
 | James Wylie | William Lanteau |
 | John Shand | Kent Smith |
 | Lady Sybil Tenterden | Betsy von Furstenberg |
 | Maggie Wylie | "i" Helen Hayes |
+| Maggie Wylie | Helen Hayes |
 | Manservant | George Cathrey |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -546,6 +592,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -555,24 +605,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Koenig |
 | director (staging) | John Koenig |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Grace Houston |
+| Lighting Design | Feder |
 | costume designer | Grace Houston |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Buford Armitage |
+| Stage Manager | Herman Shapiro |
 | production stage manager | Buford Armitage |
 | stage manager | Herman Shapiro |
 
@@ -584,6 +640,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Selected and Arranged By | Max Marlin |
+| Writer | James M Barrie, John Stix |
 | playwright | James M Barrie |
 
 ## Box Office

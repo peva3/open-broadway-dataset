@@ -10,11 +10,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-10-13"
   opening: "1980-10-23"
   closing: "1981-01-11"
 counts:
-  previews: null
+  previews: 11
   performances: 93
   intermissions: 1
 runtime_minutes: null
@@ -87,7 +87,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "For Mr. Wilson and Mr. Zaks"
+      performer: "Wayne Bryan"
+      person_id: "109590"
+      covers: null
+      start: null
+      end: null
+    - character: "For Miss Mignini and Miss Wright"
+      performer: "Marie King"
+      person_id: "73547"
+      covers: null
+      start: null
+      end: null
+    - character: "For Miss Thigpen"
+      performer: "S Epatha Merkerson"
+      person_id: "97603"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -103,6 +121,26 @@ people:
       role: "conductor"
       name: "Mel Marvin"
       person_id: "78018"
+    - department: "music"
+      role: "Conductor"
+      name: "Mel Marvin"
+      person_id: "78018"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Clay Fullum"
+      person_id: "18899"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Mel Marvin"
+      person_id: "78018"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "John McKinney"
+      person_id: "58125"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "John McKinney"
+      person_id: "58125"
     - department: "direction"
       role: "director"
       name: "Gary Pearle"
@@ -111,6 +149,14 @@ people:
       role: "choreographer (musical staging)"
       name: "Mary Kyte"
       person_id: "75965"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Mary Kyte"
+      person_id: "75965"
+    - department: "direction"
+      role: "Director"
+      name: "Gary Pearle"
+      person_id: "37754"
     - department: "design"
       role: "special effects designer"
       name: "Chic Silber"
@@ -127,6 +173,26 @@ people:
       role: "hair designer"
       name: "Peg Schierholz"
       person_id: "88456"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair Design"
+      name: "Peg Schierholz"
+      person_id: "88456"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -140,6 +206,27 @@ people:
     - role: "producer (in association with)"
       name: "Joan F Tobin"
       person_id: "55899"
+    - role: "Producer"
+      name: "Richmond Crinkley"
+      person_id: "pbp-richmondcrinkley"
+    - role: "Producer"
+      name: "Royal Pardon Productions"
+      person_id: "pbp-royalpardonproductions"
+    - role: "Producer"
+      name: "Ivan Bloch"
+      person_id: "pbp-ivanbloch"
+    - role: "Producer"
+      name: "Larry J. Silva"
+      person_id: "pbp-larryjsilva"
+    - role: "Producer"
+      name: "Eve Skina"
+      person_id: "32785"
+    - role: "Original Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Original Producer"
+      name: "Arena Stage"
+      person_id: "pbp-arenastage"
   crew:
     - role: "stage manager"
       name: "Bonnie Panson"
@@ -150,6 +237,15 @@ people:
     - role: "production stage manager"
       name: "Steve Beckler"
       person_id: "101480"
+    - role: "Production Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Stage Manager"
+      name: "Bonnie Panson"
+      person_id: "12441"
+    - role: "Assistant Stage Manager"
+      name: "Marie King"
+      person_id: "73547"
   orchestra:
     - instrument: "drums/percussion"
       performer: "Bruce Doctor"
@@ -164,6 +260,30 @@ people:
       person_id: "55387"
       chair: null
     - instrument: "woodwinds"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+    - instrument: "Piano"
+      performer: "Mel Marvin"
+      person_id: "78018"
+      chair: null
+    - instrument: "Cello"
+      performer: "Daryl Goldberg"
+      person_id: "21362"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dean Plank"
+      person_id: "22588"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jill Jaffe"
+      person_id: "55387"
+      chair: null
+    - instrument: "Woodwinds"
       performer: "Les Scott"
       person_id: "66611"
       chair: null
@@ -242,11 +362,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -284,7 +401,8 @@ An original cast recording was released by DRG, and the play was staged for tele
 | Field | Value |
 | --- | --- |
 | Opened | 1980-10-23 |
-| Previewed from | — |
+| Previewed from | 1980-10-13 |
+| Previews | 11 |
 | Closed | 1981-01-11 |
 | Performances | 93 |
 | Intermissions | 1 |
@@ -313,12 +431,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| For Miss Mignini and Miss Wright | Marie King | Understudy/Swing |
+| For Miss Thigpen | S Epatha Merkerson | Understudy/Swing |
+| For Mr. Wilson and Mr. Zaks | Wayne Bryan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Clay Fullum |
+| Conductor | Mel Marvin |
+| Music Orchestrations | John McKinney |
+| Vocal Arrangements | John McKinney, Mel Marvin |
 | assistant conductor | Clay Fullum |
 | conductor | Mel Marvin |
 | orchestrator | John McKinney |
@@ -327,6 +457,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gary Pearle |
+| Musical Staging | Mary Kyte |
 | choreographer (musical staging) | Mary Kyte |
 | director | Gary Pearle |
 
@@ -334,6 +466,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jess Goldstein |
+| Hair Design | Peg Schierholz |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Thomas Lynch |
+| Sound Design | Jack Mann |
 | costume designer | Jess Goldstein |
 | hair designer | Peg Schierholz |
 | logo designer | Frederic Marvin |
@@ -343,6 +480,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Deborah Brown |
+| Company Manager | James A Gerald |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Hunt / Pucci Associates |
+| Original Producer | Arena Stage, The American National Theatre and Academy |
+| Producer | Eve Skina, Ivan Bloch, Larry J. Silva, Richmond Crinkley, Royal Pardon Productions |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Deborah Brown |
 | company manager | James A Gerald |
@@ -357,6 +501,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Marie King |
+| Production Stage Manager | Steven Beckler |
+| Stage Manager | Bonnie Panson |
 | assistant stage manager | Marie King |
 | production stage manager | Steve Beckler |
 | stage manager | Bonnie Panson |
@@ -365,6 +512,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Cello | Daryl Goldberg |
+| Drums/Percussion | Bruce Doctor |
+| Piano | Mel Marvin |
+| Trombone | Dean Plank |
+| Violin | Jill Jaffe |
+| Woodwinds | Les Scott |
 | cello | Daryl Goldberg |
 | drums/percussion | Bruce Doctor |
 | violin | Jill Jaffe |
@@ -374,6 +527,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Gary Pearle, Mary Kyte, Mel Marvin |
+| Dance Captain | Wayne Bryan |
+| Featured Songs | Adam Geibel, Alex Rogers, Andrew Sterling, Anna Held, Arthur J Lamb, Artie Matthews, Bert Williams, Chris Smith, Ed Moran, Ethelbert Nevin, George Evans, George M Cohan, George W Walker, Glen MacDonough, Gus Edwards, Harry B Smith, Harry C. Sutton, Harry Von Tilzer, Henry Blossom, Henry J. Sayers, Hughie Cannon, Ida Emerson, J. Fred Helf, J. Will Callahan, James Burris, James Reese Europe, James Weldon Johnson, Jean Lenox, Joe Hayden, John Philip Sousa, Joseph E Howard, Joseph Lamb, Karl Hoschna, Katherine Lee Bates, Kerry Mills, Lee S. Roberts, Reese 'Pree, Ren Shields, Richard H. Buck, Robert Cole, Samuel Ward, Scott Joplin, Shepard N. Edmonds, Theo A. Metz, Theodore M Metz, Thomas P. Westendorf, Victor Herbert, Vincent Bryan, Vincent Scotto, Will D Cobb |
+| Music Arrangements | Mel Marvin |
+| Music Contractor | Dean Plank |
+| Photographer | Roger Greenawalt, Susan Cook |
+| Produced in Association with | Joan F Tobin |
+| Production Coordinator | Brent Peek |
+| Special Effects | Chic Silber |
 | assistant to mr. lynch | Adrianne Lobel |
 | dance captain | Wayne Bryan |
 | music contractor | Dean Plank |
@@ -407,14 +569,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

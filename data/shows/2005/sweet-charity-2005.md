@@ -9,24 +9,24 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-04-11"
   opening: "2005-05-04"
   closing: "2005-12-31"
 counts:
-  previews: null
+  previews: 25
   performances: 279
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Al Hirschfeld Theatre"
+      city: "New York"
+      start: "2005-05-04"
+      end: "2005-12-31"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Orpheum Theatre"
-        city: "Minneapolis"
-        start: "2005-05-04"
-        end: "2005-12-31"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -219,7 +219,159 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Kearran Giovanni"
+      person_id: "62930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wayne Knight"
+      person_id: "109606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rob Bartlett"
+      person_id: "93581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ursula; Ensemble"
+      performer: "Shannon Lewis"
+      person_id: "99494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daddy Johann Sebastian Brubeck; Ensemble"
+      performer: "Rhett G George"
+      person_id: "92367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Quartet"
+      performer: "Todd Anderson"
+      person_id: "105214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Daddy's All-Girl Rhythm Choir"
+      performer: "Joyce Chittick"
+      person_id: "60497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Rosie"
+      performer: "Dylis Croman"
+      person_id: "26009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Daddy's All-Girl Rhythm Choir"
+      performer: "Anika Ellis"
+      person_id: "5065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Quartet"
+      performer: "Bob Gaynor"
+      person_id: "11999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Charlie; Quartet"
+      performer: "Tyler Hanes"
+      person_id: "106344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Daddy's All-Girl Rhythm Choir"
+      performer: "Mylinda Hull"
+      person_id: "83108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Frug Dancer"
+      performer: "Corinne McFadden Herrera"
+      person_id: "pbp-corinnemcfaddenherrera"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Policeman; Manfred; YMCA Receptionist; Quartet"
+      performer: "Timothy Edward Smith"
+      person_id: "105050"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Charity Hope Valentine"
+      performer: "Charlotte d'Amboise"
+      person_id: "17405"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Alexis Ann Carra"
+      person_id: "2801"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Reginald Holden Jennings"
+      person_id: "92045"
+      covers: null
+      start: null
+      end: null
+    - character: "Charity Hope Valentine"
+      performer: "Dylis Croman"
+      person_id: "26009"
+      covers: null
+      start: null
+      end: null
+    - character: "Oscar Lindquist"
+      performer: "Timothy Edward Smith"
+      person_id: "105050"
+      covers: null
+      start: null
+      end: null
+    - character: "Nickie"
+      performer: "Joyce Chittick"
+      person_id: "60497"
+      covers: null
+      start: null
+      end: null
+    - character: "Helene"
+      performer: "Anika Ellis"
+      person_id: "5065"
+      covers: null
+      start: null
+      end: null
+    - character: "Vittorio Vidal"
+      performer: "Bob Gaynor"
+      person_id: "11999"
+      covers: null
+      start: null
+      end: null
+    - character: "Ursula"
+      performer: "Corinne McFadden Herrera"
+      person_id: "pbp-corinnemcfaddenherrera"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -251,6 +403,26 @@ people:
       role: "music and vocal arranger (additional)"
       name: "Michael Rafter"
       person_id: "79089"
+    - department: "music"
+      role: "Music Director"
+      name: "Donald York"
+      person_id: "24412"
+    - department: "music"
+      role: "Conductor"
+      name: "Donald York"
+      person_id: "24412"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "John Samorian"
+      person_id: "58498"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Additional Music and Vocal Arrangements"
+      name: "Michael Rafter"
+      person_id: "79089"
     - department: "direction"
       role: "associate choreographer"
       name: "Corinne McFadden"
@@ -267,6 +439,26 @@ people:
       role: "choreographer"
       name: "Wayne Cilento"
       person_id: "109592"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Bobbie"
+      person_id: "108942"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Wayne Cilento"
+      person_id: "109592"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Marc Bruni"
+      person_id: "71986"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Ted Banfalvi"
+      person_id: "pbp-tedbanfalvi"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Corinne McFadden Herrera"
+      person_id: "pbp-corinnemcfaddenherrera"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -319,6 +511,70 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Charles Pennebaker"
+      person_id: "16828"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Tal Goldin"
+      person_id: "pbp-talgoldin"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Rachel Eichorn"
+      person_id: "90838"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jen Schriever"
+      person_id: "54397"
   producers:
     - role: "executive producer"
       name: "Alecia Parker"
@@ -335,8 +591,35 @@ people:
     - role: "producer (in association with)"
       name: "Sam Feldman"
       person_id: "98078"
+    - role: "Associate Producer"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Executive Producer"
+      name: "Alecia Parker"
+      person_id: "2406"
+    - role: "Associate Producer"
+      name: "Daniel M Posener"
+      person_id: "20989"
   crew:
     - role: "stage manager"
+      name: "Bryan Landrine"
+      person_id: "13303"
+    - role: "Production Stage Manager"
+      name: "David O'Brien"
+      person_id: "22110"
+    - role: "Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Assistant Stage Manager"
+      name: "Stephen R Gruse"
+      person_id: "101378"
+    - role: "Stage Manager"
       name: "Bryan Landrine"
       person_id: "13303"
   orchestra:
@@ -384,7 +667,115 @@ people:
       performer: "Stephanie Cummins"
       person_id: "101128"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "John Samorian"
+      person_id: "58498"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bill Holcomb"
+      person_id: "11160"
+      chair: null
+    - instrument: "Cello"
+      performer: "Stephanie Cummins"
+      person_id: "101128"
+      chair: null
+    - instrument: "Drums"
+      performer: "Dave Ratajczak"
+      person_id: "21438"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Brad Gemeinhardt"
+      person_id: "12566"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Ed Hamilton"
+      person_id: "26571"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Charles Descarfino"
+      person_id: "16169"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Roger Rosenberg"
+      person_id: "95458"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Walt Weiskopf"
+      person_id: "pbp-waltweiskopf"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Tom Christensen"
+      person_id: "pbp-tomchristensen"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Chuck Wilson"
+      person_id: "18236"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jeffrey Nelson"
+      person_id: "54332"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Glenn Drewes"
+      person_id: "40962"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mineko Yajima"
+      person_id: "80233"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jonathan Dinklage"
+      person_id: "59119"
+      chair: null
+    - instrument: "Violin"
+      performer: "Cecelia Hobbs Gardner"
+      person_id: "15554"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Eric Sciotto"
+      person_id: "31248"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Gerrard Carter"
+      person_id: "40081"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "J Elaine Marcos"
+      person_id: "49394"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Joey Dowling"
+      person_id: "56653"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Keith Kühl"
+      person_id: "62993"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Laquet Sharnell Pringle"
+      person_id: "64609"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Nina Lafarga"
+      person_id: "84945"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jonathan Ritter"
+      person_id: "59185"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "James Kinney"
+      person_id: "51754"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2005-04-17"
@@ -648,16 +1039,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "non-new-york-venue"
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -681,7 +1066,7 @@ sources:
 
 # Sweet Charity
 
-*Revival musical · opened 04 May 2005 at the Orpheum Theatre, Minneapolis*
+*Revival musical · opened 04 May 2005 at the Al Hirschfeld Theatre, New York*
 
 ## Summary
 
@@ -693,21 +1078,18 @@ The musical premiered on Broadway in 1966, where it was nominated for nine Tony 
 | Field | Value |
 | --- | --- |
 | Opened | 2005-05-04 |
-| Previewed from | — |
+| Previewed from | 2005-04-11 |
+| Previews | 25 |
 | Closed | 2005-12-31 |
 | Performances | 279 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Al Hirschfeld Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Orpheum Theatre | Minneapolis | 2005-05-04 | 2005-12-31 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -717,6 +1099,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Charity Hope Valentine | Christina Applegate |
 | Charlie | Tyler Hanes |
 | Daddy Johann Sebastian Brubeck | Rhett G George |
+| Daddy Johann Sebastian Brubeck; Ensemble | Rhett G George |
 | Daddy's All-Girl Rhythm Choir | Joyce Chittick |
 | Ensemble | Tim Craskey |
 | Ensemble | Bob Gaynor |
@@ -729,6 +1112,15 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Mylinda Hull |
 | Ensemble | Seth Stewart |
 | Ensemble | Shannon Lewis |
+| Ensemble; Charlie; Quartet | Tyler Hanes |
+| Ensemble; Daddy's All-Girl Rhythm Choir | Anika Ellis |
+| Ensemble; Daddy's All-Girl Rhythm Choir | Joyce Chittick |
+| Ensemble; Daddy's All-Girl Rhythm Choir | Mylinda Hull |
+| Ensemble; Frug Dancer | Corinne McFadden Herrera |
+| Ensemble; Policeman; Manfred; YMCA Receptionist; Quartet | Timothy Edward Smith |
+| Ensemble; Quartet | Todd Anderson |
+| Ensemble; Quartet | Bob Gaynor |
+| Ensemble; Rosie | Dylis Croman |
 | Helene | Krya DaCosta |
 | Helene | Kyra DaCosta |
 | Herman | Ernie Sabella |
@@ -739,18 +1131,51 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Reginald Holden Jennings |
 | Quartet | Todd Anderson |
 | Rosie | Dylis Croman |
+| Unnamed role | Wayne Knight |
+| Unnamed role | Kearran Giovanni |
+| Unnamed role | Rob Bartlett |
+| Ursula; Ensemble | Shannon Lewis |
 | Vittorio Vidal | Paul Schoeffler |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charity Hope Valentine | Charlotte d'Amboise | Understudy/Swing |
+| Charity Hope Valentine | Dylis Croman | Understudy/Swing |
+| Helene | Anika Ellis | Understudy/Swing |
+| Nickie | Joyce Chittick | Understudy/Swing |
+| Oscar Lindquist | Timothy Edward Smith | Understudy/Swing |
+| Swing | Alexis Ann Carra | Understudy/Swing |
+| Swing | Reginald Holden Jennings | Understudy/Swing |
+| Ursula | Corinne McFadden Herrera | Understudy/Swing |
+| Vittorio Vidal | Bob Gaynor | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Eric Sciotto | Replacement Performer |
+| Ensemble | Gerrard Carter | Replacement Performer |
+| Ensemble | J Elaine Marcos | Replacement Performer |
+| Ensemble | Joey Dowling | Replacement Performer |
+| Ensemble | Keith Kühl | Replacement Performer |
+| Ensemble | Laquet Sharnell Pringle | Replacement Performer |
+| Ensemble | Nina Lafarga | Replacement Performer |
+| Performer | Jonathan Ritter | Replacement Performer |
+| Swing | James Kinney | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Music and Vocal Arrangements | Michael Rafter |
+| Associate Conductor | John Samorian |
+| Conductor | Donald York |
+| Music Director | Donald York |
+| Orchestrator | Don Sebesky |
 | associate conductor | John Samorian |
 | composer | Cy Coleman |
 | dance arranger (additional) | Jim Abbott |
@@ -763,6 +1188,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Corinne McFadden Herrera, Ted Banfalvi |
+| Associate Director | Marc Bruni |
+| Choreographer | Wayne Cilento |
+| Director | Walter Bobbie |
 | associate choreographer | Corinne McFadden |
 | associate director | Marc Bruni |
 | choreographer | Wayne Cilento |
@@ -772,6 +1201,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Rachel Attridge |
+| Assistant Lighting Designer | Jen Schriever, Rachel Eichorn |
+| Assistant Scenic Designer | Bryan Johnson, Lauren Alvarez, Tal Goldin |
+| Associate Costume Designer | Martha Bromelmeier |
+| Associate Lighting Designer | Charles Pennebaker |
+| Associate Scenic Designer | Orit Jacoby Carroll |
+| Associate Sound Designer | Tony Smolenski IV |
+| Costume Design | William Ivey Long |
+| Hair Design | Paul Huntley |
+| Lighting Design | Brian MacDevitt |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | Scott Pask |
+| Sound Design | Peter Hylenski |
 | assistant costume designer | Rachel Attridge |
 | assistant lighting designer | Jennifer Schriever |
 | assistant scenic designer | Bryan Johnson |
@@ -790,6 +1232,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Jeff Klein |
+| Associate General Manager | Michael Buchanan |
+| Associate Producer | Daniel M Posener, Jay Binder |
+| Casting | Jay Binder, Laura Stanczyk |
+| Company Manager | Hilary Hamilton |
+| Executive Producer | Alecia Parker |
+| General Manager | BJ Holt |
+| Marketing Manager | Ken Sperr |
+| Press Associate | Dennis Crowley, Ryan Ratelle |
+| Press Representative | Barlow Hartman |
+| Producer | Barry &amp; Fran Weissler, Clear Channel Entertainment |
+| V.P. World Wide Marketing | Scott A Moore |
+| Website/Internet Marketing | Situation Interactive |
 | advertising | Inc. Spotco |
 | assistant company manager | Jeff Klein |
 | associate general manager | "ii" Michael Buchanan |
@@ -809,12 +1265,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Stephen R Gruse |
+| Production Stage Manager | David O'Brien |
+| Stage Manager | Beverly Jenkins, Bryan Landrine |
 | stage manager | Bryan Landrine |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | Bill Holcomb |
+| Cello | Stephanie Cummins |
+| Drums | Dave Ratajczak |
+| French Horn | Brad Gemeinhardt |
+| Guitar | Ed Hamilton |
+| Keyboards | John Samorian |
+| Percussion | Charles Descarfino |
+| Reeds | Chuck Wilson, Roger Rosenberg, Tom Christensen, Walt Weiskopf |
+| Trombone | Jeffrey Nelson, Keith O'Quinn |
+| Trumpet | Don Downs, Glenn Drewes |
+| Violin | Cecelia Hobbs Gardner, Jonathan Dinklage, Mineko Yajima |
 | bass | Bill Holcomb |
 | cello | Stephanie Cummins |
 | drums | David Ratajczak |
@@ -831,6 +1301,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Dance Arrangements | Jim Abbott |
+| Based on an Original Screenplay by | Ennio Flaiano, Federico Fellini, Tullio Pinelli |
+| Book | Neil Simon |
+| Dance Captain | Reginald Holden Jennings |
+| For Clear Channel Entertainment | Jennifer Costello |
+| In Association with | Allen Spivak, Harvey Weinstein, Hazel Feldman, Sam Feldman |
+| Lyrics | Dorothy Fields |
+| Music | Cy Coleman |
+| Music Coordinator | John Miller |
+| Music Copyist | Kaye Houston Music |
+| Produced in Association with | Edwin W Schloss |
+| Production Photography | Paul Kolnik |
+| Production Supervisor | Arthur P Siccardi |
 | bookwriter | Neil Simon |
 | conceiver | Bob Fosse |
 | dance captain | Reginald Holden Jennings |
@@ -885,14 +1368,8 @@ After being trapped in a broken elevator, Oscar and Charity are finally rescued 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
-
-Flags: `non-new-york-venue`, `no-understudies`
 
 ## Sources
 

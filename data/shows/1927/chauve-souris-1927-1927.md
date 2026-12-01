@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-10-10"
-  closing: null
+  closing: "1927-12-17"
 counts:
   previews: null
   performances: 80
@@ -22,7 +22,7 @@ venues:
     - name: "Cosmopolitan Theatre"
       city: "New York"
       start: "1927-10-10"
-      end: null
+      end: "1927-12-17"
       note: null
   pre_broadway:
     flagged: false
@@ -177,6 +177,125 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Mme. Birse"
+      person_id: "pbp-mmebirse"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mr. Dedovitch"
+      person_id: "pbp-mrdedovitch"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mme. Diakonova"
+      person_id: "pbp-mmediakonova"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mme. Efimovskaya"
+      person_id: "pbp-mmeefimovskaya"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mme. Ershova"
+      person_id: "pbp-mmeershova"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mr. Gorodetsky"
+      person_id: "pbp-mrgorodetsky"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mr. Goukovsky"
+      person_id: "pbp-mrgoukovsky"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mme. Gramnotina"
+      person_id: "pbp-mmegramnotina"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mme. Kandaky"
+      person_id: "pbp-mmekandaky"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mme. Karabanova"
+      person_id: "pbp-mmekarabanova"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mme. Kommissarjevskaya"
+      person_id: "pbp-mmekommissarjevskaya"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mr. Kondratieff"
+      person_id: "pbp-mrkondratieff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mr. Lepoukhin"
+      person_id: "pbp-mrlepoukhin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mr. Tcherniavsky"
+      person_id: "pbp-mrtcherniavsky"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mr. Terestchenko"
+      person_id: "pbp-mrterestchenko"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mme. Vladmirskaya"
+      person_id: "pbp-mmevladmirskaya"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mr. Zotoff"
+      person_id: "pbp-mrzotoff"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -193,16 +312,86 @@ people:
       role: "musical director"
       name: "S Koran"
       person_id: "97636"
+    - department: "music"
+      role: "Musical Director"
+      name: "S Koran"
+      person_id: "97636"
     - department: "direction"
       role: "director"
+      name: "Nikita Balieff"
+      person_id: "84837"
+    - department: "direction"
+      role: "Director"
       name: "Nikita Balieff"
       person_id: "84837"
     - department: "design"
       role: "costume designer"
       name: "A Zinovieff"
       person_id: "383"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Sergei Soudeikine"
+      person_id: "99304"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sergei Soudeikine"
+      person_id: "99304"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Dmitry Semyonovitch Stelletsky"
+      person_id: "pbp-dmitrysemyonovitchstelletsky"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dmitry Semyonovitch Stelletsky"
+      person_id: "pbp-dmitrysemyonovitchstelletsky"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mstislaff Valerianovitch Dobuzhinsky"
+      person_id: "pbp-mstislaffvalerianovitchdobuzhinsky"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Geoge Pozhediaeff"
+      person_id: "pbp-geogepozhediaeff"
+    - department: "design"
+      role: "Costume Design"
+      name: "Geoge Pozhediaeff"
+      person_id: "pbp-geogepozhediaeff"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nicholas Benois"
+      person_id: "pbp-nicholasbenois"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nicholas Benois"
+      person_id: "pbp-nicholasbenois"
+    - department: "design"
+      role: "Scenic Design"
+      name: "A Zinovieff"
+      person_id: "383"
+    - department: "design"
+      role: "Costume Design"
+      name: "A Zinovieff"
+      person_id: "383"
+    - department: "design"
+      role: "Scenic Design"
+      name: "R. Dobuzhinsky"
+      person_id: "pbp-rdobuzhinsky"
+    - department: "design"
+      role: "Costume Design"
+      name: "R. Dobuzhinsky"
+      person_id: "pbp-rdobuzhinsky"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Perez Suere"
+      person_id: "pbp-perezsuere"
   producers:
     - role: "producer"
+      name: "Morris Gest"
+      person_id: "81857"
+    - role: "Producer"
+      name: "F Ray Comstock"
+      person_id: "33253"
+    - role: "Producer"
       name: "Morris Gest"
       person_id: "81857"
   crew: []
@@ -241,7 +430,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -271,12 +459,13 @@ sources:
 | --- | --- |
 | Opened | 1927-10-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-12-17 |
 | Performances | 80 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Cosmopolitan Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -307,6 +496,23 @@ No pre-Broadway engagement recorded.
 | Performer | Tcherniavsky |
 | Performer | Terestchenko |
 | Performer | Zotoff |
+| Performer | Mme. Birse |
+| Performer | Mme. Diakonova |
+| Performer | Mme. Efimovskaya |
+| Performer | Mme. Ershova |
+| Performer | Mme. Gramnotina |
+| Performer | Mme. Kandaky |
+| Performer | Mme. Karabanova |
+| Performer | Mme. Kommissarjevskaya |
+| Performer | Mme. Vladmirskaya |
+| Performer | Mr. Dedovitch |
+| Performer | Mr. Gorodetsky |
+| Performer | Mr. Goukovsky |
+| Performer | Mr. Kondratieff |
+| Performer | Mr. Lepoukhin |
+| Performer | Mr. Tcherniavsky |
+| Performer | Mr. Terestchenko |
+| Performer | Mr. Zotoff |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -314,10 +520,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | S Koran |
 | composer | Alexei Archangelsky |
 | music arranger | Alexei Archangelsky |
 | musical director | S Koran |
@@ -326,18 +537,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Nikita Balieff |
 | director | Nikita Balieff |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | A Zinovieff, Dmitry Semyonovitch Stelletsky, Geoge Pozhediaeff, Nicholas Benois, R. Dobuzhinsky, Sergei Soudeikine |
+| Scenic Design | A Zinovieff, Dmitry Semyonovitch Stelletsky, Geoge Pozhediaeff, Mstislaff Valerianovitch Dobuzhinsky, Nicholas Benois, Perez Suere, R. Dobuzhinsky, Sergei Soudeikine |
 | costume designer | A Zinovieff |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | F Ray Comstock, Morris Gest |
 | producer | Morris Gest |
 
 ## Stage Crew
@@ -350,7 +565,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Conception | Nikita Balieff |
+| Featured Songs | Albenitz, Alexander Constantinovitch Glazunoff, Aliabieff, V. Bernardi, Varlamoff |
+| Music | Alexei Archangelsky |
+| Music Arrangements | Alexei Archangelsky |
 
 ## Box Office
 
@@ -370,7 +590,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

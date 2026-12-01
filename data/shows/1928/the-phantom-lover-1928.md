@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-09-04"
-  closing: null
+  closing: "1928-09-30"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "49th Street Theatre"
       city: "New York"
       start: "1928-09-04"
-      end: null
+      end: "1928-09-30"
       note: null
   pre_broadway:
     flagged: false
@@ -72,12 +72,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lieutenant Jean-Marc Marrien"
+      performer: "David Newell"
+      person_id: "22100"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Gustav Blum"
+      person_id: "42246"
+    - department: "direction"
+      role: "Staging"
       name: "Gustav Blum"
       person_id: "42246"
   producers: []
@@ -116,7 +127,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -155,12 +165,13 @@ The film itself is loosely based on the real-life "Phantom Lover" Dan Cheung (kn
 | --- | --- |
 | Opened | 1928-09-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-09-30 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 49th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -172,6 +183,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Servant | Cameron Clemens |
 | Leguerche | Romney Brent |
+| Lieutenant Jean-Marc Marrien | David Newell |
 | Lieutenant Jean-Marc Marrien | "ii" David Newell |
 | Madame Jattefaux | Louise MacKintosh |
 | Mademoiselle Catherine | Edith Barrett |
@@ -183,6 +195,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -191,6 +207,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gustav Blum |
 | director (staging) | Gustav Blum |
 
 ## Design
@@ -211,7 +228,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Source Material ("Oktobertag") | Georg Kaiser |
+| Translation | Adolph E. Meyer, Herman Bernstein |
 
 ## Box Office
 
@@ -239,7 +259,6 @@ When the officials heard that the students tried to popularise Song in their the
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-01-19"
   opening: "1980-02-07"
   closing: "1980-02-09"
 counts:
-  previews: null
+  previews: 21
   performances: 4
   intermissions: 0
 runtime_minutes: null
@@ -156,7 +156,70 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mourner; Removal Man"
+      performer: "Doug Bergman"
+      person_id: "25573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Removal Man"
+      performer: "Val Mayer"
+      person_id: "106533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sunshine Doré"
+      performer: "Nita Novy"
+      person_id: "85036"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Maude"
+      performer: "Paula Trueman"
+      person_id: "88188"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold"
+      performer: "Brian Brownlee"
+      person_id: "12808"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Chasen"
+      performer: "Lynne Rogers"
+      person_id: "70515"
+      covers: null
+      start: null
+      end: null
+    - character: "Priest"
+      performer: "Frank Ammirati"
+      person_id: "35174"
+      covers: null
+      start: null
+      end: null
+    - character: "Gardener; Sergeant Doppel"
+      performer: "Doug Bergman"
+      person_id: "25573"
+      covers: null
+      start: null
+      end: null
+    - character: "Inspector Bernard"
+      performer: "Marc Jordan"
+      person_id: "72013"
+      covers: null
+      start: null
+      end: null
+    - character: "Marie; Nancy Mersch; Sunshine Doré; Sylvie Gazel"
+      performer: "Catherine Bruno"
+      person_id: "15320"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -168,6 +231,10 @@ people:
       role: "director"
       name: "Robert Lewis"
       person_id: "94418"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Lewis"
+      person_id: "94419"
     - department: "design"
       role: "special effects designer"
       name: "Chic Silber"
@@ -188,11 +255,39 @@ people:
       role: "scenic designer"
       name: "Tony Straiges"
       person_id: "105972"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
   producers:
     - role: "producer"
       name: "Max Weitzenhoffer"
       person_id: "77435"
     - role: "producer (in association with)"
+      name: "Nancy Rosenthal"
+      person_id: "83584"
+    - role: "Producer"
+      name: "Frank Milton"
+      person_id: "35778"
+    - role: "Producer"
+      name: "Max Weitzenhoffer"
+      person_id: "77435"
+    - role: "Associate Producer"
+      name: "Courtney Burr"
+      person_id: "19901"
+    - role: "Associate Producer"
       name: "Nancy Rosenthal"
       person_id: "83584"
   crew:
@@ -205,6 +300,15 @@ people:
     - role: "stage manager"
       name: "Valentine Mayer"
       person_id: "106562"
+    - role: "Production Stage Manager"
+      name: "Ben Strobach"
+      person_id: "9311"
+    - role: "Stage Manager"
+      name: "Val Mayer"
+      person_id: "106533"
+    - role: "Assistant Stage Manager"
+      name: "Doug Bergman"
+      person_id: "25573"
   orchestra: []
   replacements: []
 box_office:
@@ -236,12 +340,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -267,7 +368,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1980-02-07 |
-| Previewed from | — |
+| Previewed from | 1980-01-19 |
+| Previews | 21 |
 | Closed | 1980-02-09 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -292,13 +394,16 @@ No pre-Broadway engagement recorded.
 | Maude | Paula Trueman |
 | Mourner | Brian Brownlee |
 | Mourner | Catherine Bruno |
+| Mourner; Removal Man | Doug Bergman |
 | Mrs. Chasen | Lynne Rogers |
 | Mrs. Chasen | Ruth Ford |
 | Nancy Mersch | Nonnie Weaver |
 | Priest | Jack Bittner |
+| Removal Man | Val Mayer |
 | Removal Man | Valentine Mayer |
 | Removal Man | Doug Bergman |
 | Sergeant Doppel | Marc Jordan |
+| Sunshine Doré | Nita Novy |
 | Sylvie Gazel | Denny Dillon |
 | Unnamed role | Nita Novy |
 
@@ -306,7 +411,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gardener; Sergeant Doppel | Doug Bergman | Understudy/Swing |
+| Harold | Brian Brownlee | Understudy/Swing |
+| Inspector Bernard | Marc Jordan | Understudy/Swing |
+| Marie; Nancy Mersch; Sunshine Doré; Sylvie Gazel | Catherine Bruno | Understudy/Swing |
+| Maude | Paula Trueman | Understudy/Swing |
+| Mrs. Chasen | Lynne Rogers | Understudy/Swing |
+| Priest | Frank Ammirati | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -316,6 +433,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Lewis |
 | director | Robert Lewis |
 | technical director | Arthur Siccardi |
 
@@ -323,6 +441,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Lighting Design | Neil Peter Jampolis |
+| Scenic Design | Tony Straiges |
+| Sound Design | Otts Munderloh |
 | costume designer | Florence Klotz |
 | lighting designer | Neil Peter Jampolis |
 | scenic designer | Tony Straiges |
@@ -333,6 +455,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Courtney Burr, Nancy Rosenthal |
+| General Manager | Richard Horner |
+| General Press Representative | Joshua Ellis, Solters &amp; Roskin, Inc. |
+| Press Assistant | Cindy Valk |
+| Press Associate | David LeShay |
+| Press Representative | Tom Trenkle |
+| Producer | Frank Milton, Max Weitzenhoffer |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Malcolm Allen |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -344,6 +474,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Doug Bergman |
+| Production Stage Manager | Ben Strobach |
+| Stage Manager | Val Mayer |
 | assistant stage manager | Doug Bergman |
 | production stage manager | Ben Strobach |
 | stage manager | Valentine Mayer |
@@ -356,6 +489,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Klotz | David Toser |
+| Manager | Malcolm Allen |
+| Music Contractor | John Monaco |
+| Music, Lyrics and Sounds | David Amram |
+| Playwright | Colin Higgins |
+| Scenery Supervisor | Lynn Pecktal |
+| Special Effects | Chic Silber |
+| Technical Coordinator | Arthur P Siccardi |
 | music contractor | John Monaco |
 | playwright | Colin Higgins |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -378,8 +519,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -387,7 +526,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

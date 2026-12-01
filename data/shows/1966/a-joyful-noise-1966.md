@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-11-28"
   opening: "1966-12-15"
   closing: "1966-12-24"
 counts:
-  previews: null
+  previews: 4
   performances: 12
   intermissions: 1
 runtime_minutes: null
@@ -324,7 +324,140 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Freddy (Saw Mill Boys and The Motley Crew)"
+      performer: "Martin Ambrose"
+      person_id: "75209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jaybird (Saw Mill Boys and The Motley Crew)"
+      performer: "Charles Morley"
+      person_id: "16762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailey; Ensemble Dancer"
+      performer: "Jo Jo Smith"
+      person_id: "55763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar (Saw Mill Boys and The Motley Crew)"
+      performer: "Oatis Stephens"
+      person_id: "85639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy (Saw Mill Boys and The Motley Crew); Ensemble Dancer"
+      performer: "Tommy Tune"
+      person_id: "105772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "De Witt (Saw Mill Boys and The Motley Crew)"
+      performer: "Eric Weissberg"
+      person_id: "31283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Director; Ensemble Singer"
+      performer: "Ken Ayers"
+      person_id: "63134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Ensemble Dancer"
+      performer: "Paul Charles"
+      person_id: "87510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Singer; Stage Manager"
+      performer: "Jack Fletcher"
+      person_id: "50243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Ensemble Singer"
+      performer: "Jack Metté"
+      person_id: "50503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Ensemble Dancer"
+      performer: "Scott Pearson"
+      person_id: "99037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Ensemble Dancer"
+      performer: "Alan Peterson"
+      person_id: "1907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Ensemble Dancer"
+      performer: "Barry Preston"
+      person_id: "8584"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Miss Jimmie"
+      performer: "Chris Bocchino"
+      person_id: "17677"
+      covers: null
+      start: null
+      end: null
+    - character: "Brother Locke"
+      performer: "Jack Fletcher"
+      person_id: "50243"
+      covers: null
+      start: null
+      end: null
+    - character: "Shade Motley"
+      performer: "Jack Metté"
+      person_id: "50503"
+      covers: null
+      start: null
+      end: null
+    - character: "John Tom"
+      performer: "Von O'Fallon"
+      person_id: "108291"
+      covers: null
+      start: null
+      end: null
+    - character: "Walter Wishenant"
+      performer: "Darrell Sandeen"
+      person_id: "21318"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenny Lee; Mary Texas"
+      performer: "Jamie Thomas"
+      person_id: "52364"
+      covers: null
+      start: null
+      end: null
+    - character: "Saw Mill Boys"
+      performer: "Tommy Tune"
+      person_id: "105772"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -340,6 +473,10 @@ people:
       role: "musical director"
       name: "Rene Weigert"
       person_id: "92168"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Bill Stegmeyer"
+      person_id: "11291"
     - department: "direction"
       role: "director"
       name: "Edward Padula"
@@ -352,16 +489,56 @@ people:
       role: "choreographer"
       name: "Michael Bennett"
       person_id: "78460"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Padula"
+      person_id: "28192"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Leland Palmer"
+      person_id: "65892"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Jo Jo Smith"
+      person_id: "55763"
     - department: "design"
       role: "costume designer"
       name: "Peter Joseph"
       person_id: "89258"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Wexler"
+      person_id: "89474"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Wexler"
+      person_id: "89474"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peter Joseph"
+      person_id: "89258"
+  producers:
+    - role: "Producer"
+      name: "Edward Padula"
+      person_id: "28192"
+    - role: "Producer"
+      name: "L Slade Brown"
+      person_id: "64400"
   crew:
     - role: "production stage manager"
       name: "Edward Julien"
       person_id: "28029"
     - role: "stage manager"
+      name: "Howard Perloff"
+      person_id: "47508"
+    - role: "Production Stage Manager"
+      name: "Edward Julien"
+      person_id: "28029"
+    - role: "Stage Manager"
       name: "Howard Perloff"
       person_id: "47508"
   orchestra: []
@@ -440,11 +617,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -481,7 +655,8 @@ Based on Mississippi author Borden Deal's 1959 novel The Insolent Breed, the sto
 | Field | Value |
 | --- | --- |
 | Opened | 1966-12-15 |
-| Previewed from | — |
+| Previewed from | 1966-11-28 |
+| Previews | 4 |
 | Closed | 1966-12-24 |
 | Performances | 12 |
 | Intermissions | 1 |
@@ -497,10 +672,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Announcer; Ensemble Singer | Jack Metté |
+| Bailey; Ensemble Dancer | Jo Jo Smith |
 | Bliss Stanley | Swen Swenson |
 | Boy | Scott Pearson |
+| Boy; Ensemble Dancer | Alan Peterson |
+| Boy; Ensemble Dancer | Barry Preston |
+| Boy; Ensemble Dancer | Paul Charles |
+| Boy; Ensemble Dancer | Scott Pearson |
 | Brother Locke | Clifford David |
 | De Witt | Eric Weissberg |
+| De Witt (Saw Mill Boys and The Motley Crew) | Eric Weissberg |
+| Director; Ensemble Singer | Ken Ayers |
 | Ensemble Dancer | Steven Ross |
 | Ensemble Dancer | Susan Donovan |
 | Ensemble Dancer | Tommy Tune |
@@ -527,29 +710,47 @@ No pre-Broadway engagement recorded.
 | Ensemble Singer | Jessica Quinn |
 | Ensemble Singer | Ken Ayers |
 | Ensemble Singer | Linda Theil |
+| Ensemble Singer; Stage Manager | Jack Fletcher |
 | Freddy | Martin Ambrose |
+| Freddy (Saw Mill Boys and The Motley Crew) | Martin Ambrose |
 | Jaybird | Charles Morley |
+| Jaybird (Saw Mill Boys and The Motley Crew) | Charles Morley |
 | Jenny Lee | Susan Watson |
 | John Tom | Von O'Fallon |
 | John Tom | Shawn Campbell |
 | Mary Texas | Karen Morrow |
 | Miss Jimmie | Leland Palmer |
 | Oscar | Oatis Stephens |
+| Oscar (Saw Mill Boys and The Motley Crew) | Oatis Stephens |
 | Sam Fredrickson | Art Wallace |
 | Shade Motley | John Raitt |
 | Stage Manager | Jack Fletcher |
+| Tommy (Saw Mill Boys and The Motley Crew); Ensemble Dancer | Tommy Tune |
 | Walter Wishenant | George Mathews |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brother Locke | Jack Fletcher | Understudy/Swing |
+| Jenny Lee; Mary Texas | Jamie Thomas | Understudy/Swing |
+| John Tom | Von O'Fallon | Understudy/Swing |
+| Miss Jimmie | Chris Bocchino | Understudy/Swing |
+| Saw Mill Boys | Tommy Tune | Understudy/Swing |
+| Shade Motley | Jack Metté | Understudy/Swing |
+| Walter Wishenant | Darrell Sandeen | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Bill Stegmeyer |
 | lyricist | Paul Nassau |
 | musical director | Rene Weigert |
 | orchestrator | Bill Stegmeyer |
@@ -558,6 +759,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Jo Jo Smith, Leland Palmer |
+| Choreographer | Michael Bennett |
+| Director | Edward Padula |
 | assistant choreographer | Jo Jo Smith |
 | choreographer | Michael Bennett |
 | director | Edward Padula |
@@ -566,18 +770,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Peter Joseph |
+| Lighting Design | Peter Wexler |
+| Scenic Design | Peter Wexler |
 | costume designer | Peter Joseph |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | Edward Padula, L Slade Brown |
 | press representative | Sol Jacobson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Edward Julien |
+| Stage Manager | Howard Perloff |
 | production stage manager | Edward Julien |
 | stage manager | Howard Perloff |
 
@@ -589,6 +800,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "The Insolent Breed" by | Borden Deal |
+| Book | Edward Padula |
+| Lyrics | Oscar Brand, Paul Nassau |
+| Music | Oscar Brand, Paul Nassau |
+| Production Supervisor | Jeb Schary |
 | bookwriter | Edward Padula |
 | production supervisor | Jeb Schary |
 | settings/lighting | Peter Wexler |
@@ -621,14 +837,12 @@ Jenny Lee ends up marrying Brother Locke, and Shade goes off to make his fortune
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

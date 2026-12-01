@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Playhouse"
       city: "New York"
       start: "1951-01-07"
       end: "1951-01-20"
@@ -129,14 +129,33 @@ people:
       role: "director"
       name: "Boris Tumarin"
       person_id: "12506"
+    - department: "direction"
+      role: "Director"
+      name: "Boris Tumarin"
+      person_id: "12506"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Breen"
+      person_id: "93794"
     - department: "design"
       role: "costume designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
     - role: "producer (in association with)"
       name: "Lily Turner"
       person_id: "67672"
+    - role: "Producer"
+      name: "Stewart Chaney"
+      person_id: "101745"
   crew: []
   orchestra: []
   replacements: []
@@ -197,7 +216,7 @@ sources:
 
 # The House of Bernarda Alba
 
-*Original production · opened 07 January 1951 at the ANTA Washington Square Theatre, New York*
+*Original production · opened 07 January 1951 at the ANTA Playhouse, New York*
 
 ## Summary
 
@@ -211,11 +230,12 @@ The deliberate exclusion of any male character from the action helps build up th
 | --- | --- |
 | Opened | 1951-01-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-01-20 |
 | Performances | 17 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Playhouse, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -246,6 +266,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -254,18 +278,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Boris Tumarin, Robert Breen |
 | director | Boris Tumarin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | costume designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Stewart Chaney |
 | producer (in association with) | Lily Turner |
 
 ## Stage Crew
@@ -280,6 +308,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Boris Tumarin, Lily Turner, The American National Theatre and Academy |
+| Translator | James Graham Lujan, Richard L. O'Connell |
+| Writer | Federico Garcia Lorca |
 | playwright | Federico Garcia Lorca |
 
 ## Box Office

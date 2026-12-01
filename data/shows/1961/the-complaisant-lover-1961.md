@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-10-31"
   opening: "1961-11-01"
   closing: "1962-01-27"
 counts:
-  previews: null
+  previews: 1
   performances: 101
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Van Droog"
+      performer: "Bert Nelson"
+      person_id: "pbp-bertnelson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Glen Byam Shaw"
+      person_id: "40912"
+    - department: "direction"
+      role: "Staging"
       name: "Glen Byam Shaw"
       person_id: "40912"
     - department: "design"
@@ -102,6 +113,18 @@ people:
       role: "lighting designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. H.m. Tennent"
@@ -109,11 +132,20 @@ people:
     - role: "producer"
       name: "Irene Mayer Selznick"
       person_id: "48505"
+    - role: "Producer"
+      name: "Irene Mayer Selznick"
+      person_id: "48505"
   crew:
     - role: "production stage manager"
       name: "Del Hughes"
       person_id: "22821"
     - role: "stage manager"
+      name: "Eugene Stuckmann"
+      person_id: "32454"
+    - role: "Production Stage Manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "Stage Manager"
       name: "Eugene Stuckmann"
       person_id: "32454"
   orchestra: []
@@ -150,7 +182,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -186,7 +217,8 @@ The Complaisant Lover is a 1959 comedy play by Graham Greene. Consisting of two 
 | Field | Value |
 | --- | --- |
 | Opened | 1961-11-01 |
-| Previewed from | — |
+| Previewed from | 1961-10-31 |
+| Previews | 1 |
 | Closed | 1962-01-27 |
 | Performances | 101 |
 | Intermissions | 0 |
@@ -204,6 +236,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ann Howard | Sandy Dennis |
 | Clive Root | Richard Johnson |
+| Dr. Van Droog | Bert Nelson |
 | Hotel Valet | Gene Wilder |
 | Margaret Howard | Christine Thomas |
 | Mary Rhodes | Googie Withers |
@@ -217,6 +250,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -225,12 +262,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Glen Byam Shaw |
 | director (staging) | Glen Byam Shaw |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Motley |
 | lighting designer | Paul Morrison |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -238,6 +279,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Arthur Cantor |
+| Producer | Irene Mayer Selznick |
 | press representative | Arthur Cantor |
 | producer | Irene Mayer Selznick |
 | producer (in association with) | Ltd. H.m. Tennent |
@@ -246,6 +289,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Del Hughes |
+| Stage Manager | Eugene Stuckmann |
 | production stage manager | Del Hughes |
 | stage manager | Eugene Stuckmann |
 
@@ -257,6 +302,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Donald Albery, F. E. S. Plays, Ltd., H.M. Tennent, Ltd. |
+| Writer | Graham Greene |
 | playwright | Graham Greene |
 
 ## Box Office
@@ -277,7 +324,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

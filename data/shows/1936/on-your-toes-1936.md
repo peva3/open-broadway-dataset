@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1936-04-11"
       end: "1937-01-23"
@@ -436,6 +436,125 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hoofer; Phil Dolan III"
+      performer: "Ray Bolger"
+      person_id: "91473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Zenobia; Strip Tease Girl; Vera Barnova"
+      performer: "Tamara Geva"
+      person_id: "102987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dimitri; Gentleman of the Ballet"
+      performer: "Basil Galahoff"
+      person_id: "8657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phil Dolan II; Gentleman of the Ensemble"
+      performer: "Dave Jones"
+      person_id: "21411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vassilli"
+      performer: "Robert Sidney"
+      person_id: "99439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lola; Lady of the Ballet"
+      performer: "Betty Anne Smith"
+      person_id: "pbp-bettyannesmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mishka; Gentleman of the Ballet"
+      performer: "Valery Streshnev"
+      person_id: "106643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Konstantine Morrosine; Beggar"
+      performer: "Demetrios Vilan"
+      person_id: "22914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waiter; Gentleman of the Ballet; Old Prince"
+      performer: "William Baker"
+      person_id: "110216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ballet"
+      performer: "Edward Brinkmann"
+      person_id: "27724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Boss; Young Prince"
+      performer: "George Church"
+      person_id: "38515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Enes Early"
+      person_id: "31014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Policeman; Gentleman of the Ensemble"
+      performer: "Robert H Forsythe"
+      person_id: "94185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble; Stage Manager"
+      performer: "Harry Peterson"
+      person_id: "44299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Singer"
+      performer: "Guy Stanion"
+      person_id: "42382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Call Boy; Gentleman of the Ensemble; Thug"
+      performer: "Beau Tilden"
+      person_id: "8943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Policeman; Gentleman of the Ensemble"
+      performer: "George Young"
+      person_id: "39635"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -456,6 +575,14 @@ people:
       role: "composer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - department: "music"
+      role: "Conductor"
+      name: "Gene Salzer"
+      person_id: "38032"
+    - department: "music"
+      role: "Orchestration"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "direction"
       role: "director (staging)"
       name: "C Worthington Miner"
@@ -464,12 +591,31 @@ people:
       role: "choreographer"
       name: "George Balanchine"
       person_id: "38332"
+    - department: "direction"
+      role: "Staging"
+      name: "Worthington Miner"
+      person_id: "112130"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew:
@@ -477,6 +623,15 @@ people:
       name: "Edward Mendelsohn"
       person_id: "28137"
     - role: "assistant stage manager"
+      name: "Robert Bentzen"
+      person_id: "93763"
+    - role: "Stage Manager"
+      name: "Edward Mendelsohn"
+      person_id: "28137"
+    - role: "Assistant Stage Manager"
+      name: "Andy Anderson"
+      person_id: "4854"
+    - role: "Assistant Stage Manager"
       name: "Robert Bentzen"
       person_id: "93763"
   orchestra: []
@@ -537,7 +692,7 @@ sources:
 
 # On Your Toes
 
-*Original musical · opened 11 April 1936 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 11 April 1936 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -551,11 +706,12 @@ On Your Toes marked the first time a Broadway musical made dramatic use of class
 | --- | --- |
 | Opened | 1936-04-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-01-23 |
 | Performances | 315 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -567,14 +723,22 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Policeman | Robert H Forsythe |
+| A Policeman; Gentleman of the Ensemble | George Young |
+| A Policeman; Gentleman of the Ensemble | Robert H Forsythe |
+| A Singer | Guy Stanion |
+| A Waiter; Gentleman of the Ballet; Old Prince | William Baker |
 | Anushka | Mae Noble |
 | Beggar | Demetrios Vilan |
+| Big Boss; Young Prince | George Church |
 | Call Boy | Bob Long |
+| Call Boy; Gentleman of the Ensemble; Thug | Beau Tilden |
 | Dimitri | Basil Galahoff |
+| Dimitri; Gentleman of the Ballet | Basil Galahoff |
 | Frankie Frayne | Doris Carson |
 | Gentleman of the Ballet | Valery Streshnev |
 | Gentleman of the Ballet | William Baker |
 | Gentleman of the Ballet | Edward Brinkman |
+| Gentleman of the Ballet | Edward Brinkmann |
 | Gentleman of the Ballet | Fred Danieli |
 | Gentleman of the Ballet | Harold Haskin |
 | Gentleman of the Ballet | Jack Quinn |
@@ -585,6 +749,9 @@ No pre-Broadway engagement recorded.
 | Gentleman of the Ensemble | Henry Dick |
 | Gentleman of the Ensemble | Beau Tilden |
 | Gentleman of the Ensemble | Russ Milton |
+| Gentleman of the Ensemble; Stage Manager | Harry Peterson |
+| Hoofer; Phil Dolan III | Ray Bolger |
+| Konstantine Morrosine; Beggar | Demetrios Vilan |
 | Lady of the Ballet | Ursula Seiler |
 | Lady of the Ballet | Dorothy Denton |
 | Lady of the Ballet | Dorothy Hall |
@@ -602,6 +769,7 @@ No pre-Broadway engagement recorded.
 | Lady of the Ensemble | Dorothy Thomas |
 | Lady of the Ensemble | Drucilla Strain |
 | Lady of the Ensemble | Enes Earley |
+| Lady of the Ensemble | Enes Early |
 | Lady of the Ensemble | Frances Nevins |
 | Lady of the Ensemble | Gloria Franklin |
 | Lady of the Ensemble | Grace Kaye |
@@ -612,14 +780,19 @@ No pre-Broadway engagement recorded.
 | Leon | Harold Haskins |
 | Lil Dolan | Ethel Hampton |
 | Lola | Betty Jane Smith |
+| Lola; Lady of the Ballet | Betty Anne Smith |
+| Mishka; Gentleman of the Ballet | Valery Streshnev |
 | Peggy Porterfield | Luella Gear |
 | Phil Dolan II | Dave Jones |
+| Phil Dolan II; Gentleman of the Ensemble | Dave Jones |
 | Phil Dolan III | Ray Bolger |
+| Princess Zenobia; Strip Tease Girl; Vera Barnova | Tamara Geva |
 | Sergei Alexandrovitch | Monty Woolley |
 | Sidney Cohn | David Morris |
 | Singer | Guy Stanion |
 | Snoopy | William Wadsworth |
 | Thug | Nick Dennis |
+| Vassilli | Robert Sidney |
 | Vassilli | Robert Sidney |
 | Vera Barnova | Tamara Geva |
 | Young Phil Dolan III | Tyrone Kearney |
@@ -631,10 +804,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Gene Salzer |
+| Orchestration | Hans Spialek |
 | composer | Richard Rodgers |
 | conductor | Gene Salzer |
 | lyricist | Lorenz Hart |
@@ -644,6 +823,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Balanchine |
+| Staging | Worthington Miner |
 | choreographer | George Balanchine |
 | director (staging) | C Worthington Miner |
 
@@ -651,12 +832,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | John H. Del Bondio |
+| General Manager | Forrest C Haring |
+| Press Representative | Elise Chisholm |
+| Producer | Dwight Deere Wiman |
 | business manager | JH Del Bondio |
 | general manager | Forrest C Haring |
 | press representative | Elise Chisholm |
@@ -666,6 +853,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Andy Anderson, Robert Bentzen |
+| Stage Manager | Edward Mendelsohn |
 | assistant stage manager | Robert Bentzen |
 | stage manager | Edward Mendelsohn |
 
@@ -677,6 +866,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | George Abbott, Lorenz Hart, Richard Rodgers |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
 | costumes | Irene Sharaff |
 | theatre owner / operator | Imperial Theatre Corporation |
 

@@ -101,6 +101,10 @@ people:
       role: "director (staging)"
       name: "George Schaefer"
       person_id: "39374"
+    - department: "direction"
+      role: "Staging"
+      name: "George Schaefer"
+      person_id: "39374"
     - department: "design"
       role: "costume designer"
       name: "Emeline Roche"
@@ -109,10 +113,21 @@ people:
       role: "scenic designer"
       name: "Peter Wolf"
       person_id: "89484"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew: []
   orchestra: []
   replacements: []
@@ -186,6 +201,7 @@ The Heiress premiered in Los Angeles on October 6, 1949, and was theatrically re
 | --- | --- |
 | Opened | 1950-02-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-02-19 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -217,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -225,12 +245,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Schaefer |
 | director (staging) | George Schaefer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Scenic Design | Peter Wolf |
 | costume designer | Emeline Roche |
 | scenic designer | Peter Wolf |
 
@@ -238,6 +261,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -252,6 +276,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Augustus Goetz, Ruth Goetz |
 | playwright | Ruth Goetz |
 
 ## Box Office

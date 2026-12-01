@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-12-16"
   opening: "1963-12-18"
   closing: "1963-12-28"
 counts:
-  previews: null
+  previews: 2
   performances: 13
   intermissions: 0
 runtime_minutes: null
@@ -100,10 +100,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Rosemary Cotts"
+      performer: "Janice Carson"
+      person_id: "52976"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeff Pringle"
+      performer: "Michael Currie"
+      person_id: "78567"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth Pringle"
+      performer: "Pamela Raymond"
+      person_id: "86675"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Dore Schary"
+      person_id: "24571"
     - department: "design"
       role: "costume designer"
       name: "Helene Pons"
@@ -112,8 +134,23 @@ people:
       role: "scenic designer"
       name: "Marvin Reiss"
       person_id: "75486"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
+      name: "Dore Schary"
+      person_id: "24571"
+    - role: "Producer"
       name: "Dore Schary"
       person_id: "24571"
   crew:
@@ -121,6 +158,12 @@ people:
       name: "Jeb Schary"
       person_id: "54119"
     - role: "stage manager"
+      name: "Louis Kosman"
+      person_id: "69155"
+    - role: "Production Stage Manager"
+      name: "Jeb Schary"
+      person_id: "54119"
+    - role: "Stage Manager"
       name: "Louis Kosman"
       person_id: "69155"
   orchestra: []
@@ -154,11 +197,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -194,7 +234,8 @@ Critic Howard Taubman gave a negative review in The New York Times, writing "One
 | Field | Value |
 | --- | --- |
 | Opened | 1963-12-18 |
-| Previewed from | — |
+| Previewed from | 1963-12-16 |
+| Previews | 2 |
 | Closed | 1963-12-28 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -225,7 +266,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Elizabeth Pringle | Pamela Raymond | Understudy/Swing |
+| Jeff Pringle | Michael Currie | Understudy/Swing |
+| Rosemary Cotts | Janice Carson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -233,12 +282,17 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Dore Schary |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Lighting Design | Marvin Reiss |
+| Scenic Design | Marvin Reiss |
 | costume designer | Helene Pons |
 | scenic designer | Marvin Reiss |
 
@@ -246,6 +300,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Irvin Dorfman, Nat N Dorfman, Ted Goldsmith |
+| Producer | Dore Schary |
 | press representative | Ted Goldsmith |
 | producer | Dore Schary |
 
@@ -253,6 +309,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jeb Schary |
+| Stage Manager | Louis Kosman |
 | production stage manager | Jeb Schary |
 | stage manager | Louis Kosman |
 
@@ -264,6 +322,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Walter Reilly |
+| Writer | Anita Rowe Block |
 | playwright | Anita Rowe Block |
 
 ## Box Office
@@ -284,8 +344,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -293,7 +351,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

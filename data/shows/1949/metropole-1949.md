@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1949-12-06"
       end: "1949-12-07"
@@ -128,12 +128,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ellington"
+      performer: "Royal Dano"
+      person_id: "pbp-royaldano"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanner"
+      performer: "John Glendinning"
+      person_id: "82761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederick M. Hill"
+      performer: "Jane Seymour"
+      person_id: "pbp-janeseymour"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Staging"
       name: "George S Kaufman"
       person_id: "39348"
     - department: "design"
@@ -144,12 +169,26 @@ people:
       role: "scenic designer"
       name: "Edward Gilbert"
       person_id: "27913"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bianca Stroock"
+      person_id: "10996"
   producers:
     - role: "producer"
       name: "Max Gordon"
       person_id: "77337"
+    - role: "Producer"
+      name: "Max Gordon"
+      person_id: "77337"
   crew:
     - role: "stage manager"
+      name: "Randell Henderson"
+      person_id: "91313"
+    - role: "Stage Manager"
       name: "Randell Henderson"
       person_id: "91313"
   orchestra: []
@@ -207,7 +246,7 @@ sources:
 
 # Metropole
 
-*Original play · opened 06 December 1949 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 06 December 1949 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -215,11 +254,12 @@ sources:
 | --- | --- |
 | Opened | 1949-12-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-12-07 |
 | Performances | 2 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -234,9 +274,12 @@ No pre-Broadway engagement recorded.
 | Carpenter | Burton Lewis |
 | Crowell | Reynolds Evans |
 | Ellington | Dano |
+| Ellington | Royal Dano |
+| Fanner | John Glendinning |
 | Fanner | John Glendinning |
 | Frederick M. Hill | Lee Tracy |
 | Frederick M. Hill | Reed Brown Jr. |
+| Frederick M. Hill | Jane Seymour |
 | Furniture Mover | George Cotton |
 | Furniture Mover | Lee Parry |
 | Lois Dantine | Jean Carson |
@@ -251,6 +294,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -259,12 +306,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bianca Stroock |
+| Scenic Design | Edward Gilbert |
 | costume designer | Bianca Stroock |
 | scenic designer | Edward Gilbert |
 
@@ -272,12 +322,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Max Gordon |
 | producer | Max Gordon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Randell Henderson |
 | stage manager | Randell Henderson |
 
 ## Orchestra
@@ -288,6 +340,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Walden |
 | playwright | William Walden |
 
 ## Box Office

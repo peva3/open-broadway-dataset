@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-09-03"
   opening: "1975-09-09"
   closing: "1975-09-13"
 counts:
-  previews: null
+  previews: 7
   performances: 7
   intermissions: 0
 runtime_minutes: null
@@ -212,12 +212,160 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Broadcast Official; Homer"
+      performer: "Norman Michael Chase"
+      person_id: "85455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conveener; Judge"
+      performer: "Joseph C Davies"
+      person_id: "59455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mammoth; Monkey Man"
+      performer: "Denny Dillon"
+      person_id: "23093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drum Majorette; Hester"
+      performer: "Yuye Fernandes"
+      person_id: "112359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conveener; Defeated Candidate"
+      performer: "Douglas Fisher"
+      person_id: "25662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gladys"
+      performer: "Janet Grey"
+      person_id: "pbp-janetgrey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ass't Broadcast Official; Conveener; Telegraph Boy"
+      performer: "Barry Livingston"
+      person_id: "8558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drum Majorette; Miss M. Muse"
+      performer: "Betty Lynd"
+      person_id: "10712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chair Pusher; Dinosaur"
+      performer: "Roi Petersen"
+      person_id: "95479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Conveener; Mr. Tremayne; Professor"
+      performer: "Alexander Reed"
+      person_id: "2687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conveener's Wife; Miss E. Muse"
+      performer: "Eda Seasongood"
+      person_id: "26669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conveener; Doctor; Fred Bailey"
+      performer: "Lee Sherman"
+      person_id: "65729"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Miss E. Muse; Miss T. Muse; Sabina"
+      performer: "Kristina Callahan"
+      person_id: "64172"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry; Telegraph Boy"
+      performer: "Richard DeFabees"
+      person_id: "92652"
+      covers: null
+      start: null
+      end: null
+    - character: "Announcer"
+      performer: "Douglas Fisher"
+      person_id: "25662"
+      covers: null
+      start: null
+      end: null
+    - character: "Fred Bailey; Mr. Fitzpatrick"
+      performer: "J F Hall"
+      person_id: "49406"
+      covers: null
+      start: null
+      end: null
+    - character: "Gladys; Miss M. Muse"
+      performer: "Kate Kellery"
+      person_id: "62064"
+      covers: null
+      start: null
+      end: null
+    - character: "Dinosaur; Mr. Tremayne"
+      performer: "Philip Lindsay"
+      person_id: "89774"
+      covers: null
+      start: null
+      end: null
+    - character: "Mammoth"
+      performer: "Betty Lynd"
+      person_id: "10712"
+      covers: null
+      start: null
+      end: null
+    - character: "Fortune Teller; Hester"
+      performer: "Josephine Nichols"
+      person_id: "60239"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Antrobus"
+      performer: "Alexander Reed"
+      person_id: "2687"
+      covers: null
+      start: null
+      end: null
+    - character: "Ivy; Mrs. Antrobus"
+      performer: "Eda Seasongood"
+      person_id: "26669"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "direction"
+      role: "Director"
       name: "José Quintero"
       person_id: "60421"
     - department: "design"
@@ -236,6 +384,26 @@ people:
       role: "lighting designer"
       name: "Ken Billington"
       person_id: "63139"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Design"
+      name: "Franne Lee"
+      person_id: "36234"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Projection Consultant"
+      name: "Jane Reisman"
+      person_id: "52726"
+    - department: "design"
+      role: "Wigs styled"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -246,6 +414,12 @@ people:
     - role: "producer"
       name: "Ken Marsolais"
       person_id: "63194"
+    - role: "Producer"
+      name: "Ken Marsolais"
+      person_id: "63194"
+    - role: "Associate Producer"
+      name: "Scott / Bloom Productions, Ltd."
+      person_id: "pbp-scottbloomproductionsltd"
   crew:
     - role: "assistant stage manager"
       name: "Betty Lynd"
@@ -256,6 +430,18 @@ people:
     - role: "production stage manager"
       name: "Martin Herzer"
       person_id: "75273"
+    - role: "Production Stage Manager"
+      name: "Martin Herzer"
+      person_id: "75273"
+    - role: "Stage Manager"
+      name: "David Taylor"
+      person_id: "22335"
+    - role: "Assistant Stage Manager"
+      name: "Steven Kelly"
+      person_id: "101667"
+    - role: "Assistant Stage Manager"
+      name: "Betty Lynd"
+      person_id: "10712"
   orchestra: []
   replacements: []
 box_office:
@@ -287,11 +473,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -326,7 +509,8 @@ The phrase used as the title comes from the King James Bible, Job 19:20: "My bon
 | Field | Value |
 | --- | --- |
 | Opened | 1975-09-09 |
-| Previewed from | — |
+| Previewed from | 1975-09-03 |
+| Previews | 7 |
 | Closed | 1975-09-13 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -342,24 +526,36 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Announcer; Conveener; Mr. Tremayne; Professor | Alexander Reed |
 | Ass't Broadcast Official | Barry Livingston |
+| Ass't Broadcast Official; Conveener; Telegraph Boy | Barry Livingston |
 | Broadcast Official | Norman Michael Chase |
+| Broadcast Official; Homer | Norman Michael Chase |
 | Chair Pusher | Philip Lindsay |
+| Chair Pusher; Dinosaur | Roi Petersen |
 | Conveener | Steven Kelly |
 | Conveener | Douglas Fisher |
 | Conveener | J F Hall |
 | Conveener | Joseph C Davies |
 | Conveener | Richard DeFabees |
+| Conveener's Wife; Miss E. Muse | Eda Seasongood |
+| Conveener; Defeated Candidate | Douglas Fisher |
+| Conveener; Doctor; Fred Bailey | Lee Sherman |
+| Conveener; Judge | Joseph C Davies |
 | Dinosaur | Roi Petersen |
 | Doctor | Lee Sherman |
 | Drum Majorette | Kate Kellery |
 | Drum Majorette | Kristina Callahan |
+| Drum Majorette; Hester | Yuye Fernandes |
+| Drum Majorette; Miss M. Muse | Betty Lynd |
 | Fortune Teller | Charlotte Jones |
 | Gladys | Jane Grey |
+| Gladys | Janet Grey |
 | Henry | Steve Railsback |
 | Hester | Yuye Fernandes |
 | Ivy | Gertrude Jeannette |
 | Mammoth | Denny Dillon |
+| Mammoth; Monkey Man | Denny Dillon |
 | Miss E. Muse | Eda Seasongood |
 | Miss M. Muse | Betty Lynd |
 | Miss T. Muse | Josephine Nichols |
@@ -373,7 +569,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Announcer | Douglas Fisher | Understudy/Swing |
+| Dinosaur; Mr. Tremayne | Philip Lindsay | Understudy/Swing |
+| Fortune Teller; Hester | Josephine Nichols | Understudy/Swing |
+| Fred Bailey; Mr. Fitzpatrick | J F Hall | Understudy/Swing |
+| Gladys; Miss M. Muse | Kate Kellery | Understudy/Swing |
+| Henry; Telegraph Boy | Richard DeFabees | Understudy/Swing |
+| Ivy; Mrs. Antrobus | Eda Seasongood | Understudy/Swing |
+| Mammoth | Betty Lynd | Understudy/Swing |
+| Miss E. Muse; Miss T. Muse; Sabina | Kristina Callahan | Understudy/Swing |
+| Mr. Antrobus | Alexander Reed | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -383,12 +594,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Quintero |
 | director | José Quintero |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Franne Lee |
+| Lighting Design | Ken Billington |
+| Projection Consultant | Jane Reisman |
+| Scenic Design | Eugene Lee |
+| Wigs styled | Lyn Quiyou |
 | costume designer | Franne Lee |
 | lighting designer | Ken Billington |
 | projection consultant | Jane Reisman |
@@ -398,6 +615,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Associate Producer | Scott / Bloom Productions, Ltd. |
+| Casting | Terry Fay |
+| General Manager | Leonard Soloway |
+| General Press Representative | Betty Lee Hunt |
+| Producer | Ken Marsolais |
 | advertising | Matthew Serino |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Terry Fay |
@@ -411,6 +634,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Betty Lynd, Steven Kelly |
+| Production Stage Manager | Martin Herzer |
+| Stage Manager | David Taylor |
 | assistant stage manager | Betty Lynd |
 | production stage manager | Martin Herzer |
 | stage manager | David Taylor |
@@ -423,6 +649,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Manager | James Mennen |
+| Produced in Association with | The Kennedy Center Xerox American Bicentennial Theatre |
+| Writer | Thornton Wilder |
 | playwright | Thornton Wilder |
 | theatre owner / operator | The Messrs Nederlander |
 
@@ -450,15 +679,13 @@ The alternate history action ends where it began, with Sabina dusting the living
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

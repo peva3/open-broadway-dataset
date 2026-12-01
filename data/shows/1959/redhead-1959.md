@@ -332,7 +332,120 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Singer"
+      performer: "Mame Dennis"
+      person_id: "pbp-mamedennis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; The Tenor"
+      performer: "Bob Dixon"
+      person_id: "11975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Ruth LaRue; Tilly"
+      performer: "Pat Ferrier"
+      person_id: "86791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "David Gold"
+      person_id: "pbp-davidgold"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inez; Singer"
+      performer: "Bette Graham"
+      person_id: "10416"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jailer"
+      performer: "Kevin Carlisle"
+      person_id: "63606"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfy"
+      performer: "Bob Dixon"
+      person_id: "11975"
+      covers: null
+      start: null
+      end: null
+    - character: "Inez"
+      performer: "Joan Fagan"
+      person_id: "55900"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Charles Willingham"
+      performer: "David Gold"
+      person_id: "pbp-davidgold"
+      covers: null
+      start: null
+      end: null
+    - character: "May"
+      performer: "Dee Harless"
+      person_id: "22767"
+      covers: null
+      start: null
+      end: null
+    - character: "Essie Whimple"
+      performer: "Patti Karr"
+      person_id: "87352"
+      covers: null
+      start: null
+      end: null
+    - character: "Maude Simpson; Sarah Simpson"
+      performer: "Elizabeth Kerr"
+      person_id: "29643"
+      covers: null
+      start: null
+      end: null
+    - character: "George Poppett"
+      performer: "Lee Krieger"
+      person_id: "65646"
+      covers: null
+      start: null
+      end: null
+    - character: "Howard Cavanaugh"
+      performer: "John Lankston"
+      person_id: "57944"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom Baxter"
+      performer: "Jerry LaZarre"
+      person_id: "54960"
+      covers: null
+      start: null
+      end: null
+    - character: "Essie Whimple"
+      performer: "Allyn Ann McLerie"
+      person_id: "3894"
+      covers: null
+      start: null
+      end: null
+    - character: "Tilly"
+      performer: "Liane Plane"
+      person_id: "67129"
+      covers: null
+      start: null
+      end: null
+    - character: "Inspector White"
+      performer: "Shev Rodgers"
+      person_id: "99853"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -352,6 +465,22 @@ people:
       role: "dance music arranger"
       name: "Roger Adams"
       person_id: "95337"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Jay Blackton"
+      person_id: "53245"
     - department: "direction"
       role: "director/choreographer"
       name: "Bob Fosse"
@@ -360,10 +489,26 @@ people:
       role: "associate choreographer"
       name: "Donald McKayle"
       person_id: "24327"
+    - department: "direction"
+      role: "Director of Entire Production"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Entire Production Choreographed"
+      name: "Bob Fosse"
+      person_id: "11992"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Hair Styles"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -371,6 +516,15 @@ people:
     - role: "producer"
       name: "Robert Fryer"
       person_id: "94126"
+    - role: "Producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+    - role: "Producer"
+      name: "Lawrence Carr"
+      person_id: "65265"
+    - role: "Associate Producer"
+      name: "Theatrical Interests Plan, Inc."
+      person_id: "pbp-theatricalinterestsplaninc"
   crew:
     - role: "production manager"
       name: "Robert Linden"
@@ -381,8 +535,82 @@ people:
     - role: "assistant stage manager"
       name: "Walter Rinner"
       person_id: "109282"
+    - role: "Production Manager"
+      name: "Robert Linden"
+      person_id: "94425"
+    - role: "Stage Manager"
+      name: "Ross Bowman"
+      person_id: "96385"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Clifford Fearl"
+      person_id: "19076"
+      character: "Alfy"
+    - role: "Replacement Performer"
+      name: "Curtis Hood"
+      person_id: "20135"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Dorothy Dushock"
+      person_id: "25052"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Mary Burr"
+      person_id: "75637"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "William Guske"
+      person_id: "110720"
+      character: "Dancer; Jailer"
+    - role: "Replacement Performer"
+      name: "Liane Plane"
+      person_id: "67129"
+      character: "Essie Whimple"
+    - role: "Replacement Performer"
+      name: "Elaine King"
+      person_id: "28893"
+      character: "Inez"
+    - role: "Replacement Performer"
+      name: "Iva Withers"
+      person_id: "49087"
+      character: "May"
+    - role: "Replacement Performer"
+      name: "Patricia Wilkes"
+      person_id: "87129"
+      character: "May"
+    - role: "Replacement Performer"
+      name: "Matthew Tobin"
+      person_id: "76785"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Margery Beddow"
+      person_id: "72765"
+      character: "Ruth LaRue; Tilly"
+    - role: "Replacement Performer"
+      name: "Burt Bier"
+      person_id: "13539"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Connie Sharman"
+      person_id: "19473"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Donna Monroe"
+      person_id: "24470"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Pat McEnnis"
+      person_id: "86832"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "David Williams"
+      person_id: "pbp-davidwilliams"
+      character: "Singer; The Tenor"
+    - role: "Replacement Performer"
+      name: "Michael McAloney"
+      person_id: "78951"
+      character: "Sir Charles Willingham"
 box_office:
   source: null
   first_week: null
@@ -532,11 +760,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -573,6 +799,7 @@ Redhead is a musical with music composed by Albert Hague and lyrics by Dorothy F
 | --- | --- |
 | Opened | 1959-02-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-03-19 |
 | Performances | 452 |
 | Intermissions | 1 |
@@ -605,11 +832,14 @@ No pre-Broadway engagement recorded.
 | Dancer | Patti Karr |
 | Dancer | Reby Howells |
 | Dancer | Shirley de Burgh |
+| Dancer | David Gold |
+| Dancer; Ruth LaRue; Tilly | Pat Ferrier |
 | Essie Whimple | Allyn Ann McLerie |
 | Essie Whimple | Gwen Verdon |
 | George Poppett | Leonard Stone |
 | Howard Cavanaugh | William LeMassena |
 | Inez | Bette Graham |
+| Inez; Singer | Bette Graham |
 | Inspector White | Ralph Sumpter |
 | Jailer | Buzz Miller |
 | Maude Simpson | Cynthia Latham |
@@ -626,6 +856,8 @@ No pre-Broadway engagement recorded.
 | Singer | Larry Mitchell |
 | Singer | Lydia Fredericks |
 | Singer | Shev Rodgers |
+| Singer | Mame Dennis |
+| Singer; The Tenor | Bob Dixon |
 | Sir Charles Willingham | Patrick Horgan |
 | Street Performer | Elizabeth Kerr |
 | Street Performer | Elizabeth Kerr |
@@ -636,12 +868,51 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alfy | Bob Dixon | Understudy/Swing |
+| Essie Whimple | Allyn Ann McLerie | Understudy/Swing |
+| Essie Whimple | Patti Karr | Understudy/Swing |
+| George Poppett | Lee Krieger | Understudy/Swing |
+| Howard Cavanaugh | John Lankston | Understudy/Swing |
+| Inez | Joan Fagan | Understudy/Swing |
+| Inspector White | Shev Rodgers | Understudy/Swing |
+| Jailer | Kevin Carlisle | Understudy/Swing |
+| Maude Simpson; Sarah Simpson | Elizabeth Kerr | Understudy/Swing |
+| May | Dee Harless | Understudy/Swing |
+| Sir Charles Willingham | David Gold | Understudy/Swing |
+| Tilly | Liane Plane | Understudy/Swing |
+| Tom Baxter | Jerry LaZarre | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alfy | Clifford Fearl | Replacement Performer |
+| Dancer | Curtis Hood | Replacement Performer |
+| Dancer | Dorothy Dushock | Replacement Performer |
+| Dancer | Mary Burr | Replacement Performer |
+| Dancer; Jailer | William Guske | Replacement Performer |
+| Essie Whimple | Liane Plane | Replacement Performer |
+| Inez | Elaine King | Replacement Performer |
+| May | Iva Withers | Replacement Performer |
+| May | Patricia Wilkes | Replacement Performer |
+| Performer | Matthew Tobin | Replacement Performer |
+| Ruth LaRue; Tilly | Margery Beddow | Replacement Performer |
+| Singer | Burt Bier | Replacement Performer |
+| Singer | Connie Sharman | Replacement Performer |
+| Singer | Donna Monroe | Replacement Performer |
+| Singer | Pat McEnnis | Replacement Performer |
+| Singer; The Tenor | David Williams | Replacement Performer |
+| Sir Charles Willingham | Michael McAloney | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Philip J Lang, Robert Russell Bennett |
+| Musical Director | Jay Blackton |
+| Vocal Arrangements | Jay Blackton |
 | composer | Albert Hague |
 | dance music arranger | Roger Adams |
 | orchestrator | Philip J Lang |
@@ -651,6 +922,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director of Entire Production | Bob Fosse |
+| Entire Production Choreographed | Bob Fosse |
 | associate choreographer | Donald McKayle |
 | director/choreographer | Bob Fosse |
 
@@ -658,12 +931,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Hair Styles | Ronald Demann |
+| Lighting Design | Jean Rosenthal |
 | lighting designer | Jean Rosenthal |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Associate Producer | Theatrical Interests Plan, Inc. |
+| Company Manager | David Lawlor |
+| General Manager | Ben F Stein |
+| Press Representative | Arthur Cantor, Gertrude Kirschner, Tony Geiss |
+| Producer | Lawrence Carr, Robert Fryer |
 | advertising representative | Fred Golden |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | David Lawlor Jr. |
@@ -675,6 +956,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Robert Linden |
+| Stage Manager | Ross Bowman |
 | assistant stage manager | Walter Rinner |
 | production manager | Robert Linden |
 | stage manager | Ross Bowman |
@@ -687,6 +970,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | David Shaw, Dorothy Fields, Herbert Fields, Sidney Sheldon |
+| Dance Arrangements | Roger Adams |
+| Lyrics | Dorothy Fields |
+| Music | Albert Hague |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Production Design | Rouben Ter Arutunian |
 | assistant to mr. ter-arutunian (costumes) | Patton Campbell |
 | assistant to mr. ter-arutunian (scenery) | Klaus Holm |
 | bookwriter | Sidney Sheldon |
@@ -727,13 +1016,12 @@ In Victorian London, the plain Essie Whimple works in the Simpson Sisters Wax Mu
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

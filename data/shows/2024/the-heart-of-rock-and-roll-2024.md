@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2024-03-29"
   opening: "2024-04-22"
   closing: "2024-06-23"
 counts:
@@ -29,14 +29,511 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Bobby Stivic"
+      performer: "Corey Cott"
+      person_id: "19743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cassandra Stone"
+      performer: "McKenzie Kurtz"
+      person_id: "pbp-mckenziekurtz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chuck Stone"
+      performer: "John Dossett"
+      person_id: "57296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wyatt"
+      performer: "Josh Breckenridge"
+      person_id: "60290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Glenn"
+      performer: "F Michael Haynie"
+      person_id: "33239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paige"
+      performer: "Zoe Jensen"
+      person_id: "pbp-zoejensen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roz"
+      performer: "Tamika Lawrence"
+      person_id: "103010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "JJ"
+      performer: "Raymond J Lee"
+      person_id: "91731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eli"
+      performer: "John-Michael Lyles"
+      person_id: "pbp-johnmichaellyles"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Otto Fjord"
+      performer: "Orville Mendoza"
+      person_id: "86184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tucker"
+      performer: "Billy Harrigan Tighe"
+      person_id: "pbp-billyharrigantighe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mike Baerga"
+      person_id: "79565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Undertone; Aerobics Instructor"
+      performer: "Tommy Bracco"
+      person_id: "105716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Metroplex Emcee"
+      performer: "TyNia René Brandon"
+      person_id: "pbp-tyniarenebrandon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Siren; Divorcée Gardener"
+      performer: "Olivia Cece"
+      person_id: "pbp-oliviacece"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Taylor Marie Daniel"
+      person_id: "pbp-taylormariedaniel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Siren"
+      performer: "Autumn Guzzardi"
+      person_id: "7815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Glenn's Mom"
+      performer: "Lindsay Joan"
+      person_id: "pbp-lindsayjoan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hotel Porter; Undertone"
+      performer: "Ross Lekites"
+      person_id: "96402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Siren"
+      performer: "Robin Masella"
+      person_id: "95157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Olaribigbe"
+      person_id: "pbp-michaelolaribigbe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Interviewer; Awards Ceremony Announcer"
+      performer: "Kevin Pariseau"
+      person_id: "63699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Undertone"
+      performer: "Robert Pendilla"
+      person_id: "94655"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Bobby; Glenn; Eli"
+      performer: "Joe Moeller"
+      person_id: "pbp-joemoeller"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jennifer Noble"
+      person_id: "54578"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; JJ; Tucker"
+      performer: "Fredric Rodriguez Odgaard"
+      person_id: "pbp-fredricrodriguezodgaard"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Leah Read"
+      person_id: "pbp-leahread"
+      covers: null
+      start: null
+      end: null
+    - character: "Glenn; JJ; Wyatt"
+      performer: "Tommy Bracco"
+      person_id: "105716"
+      covers: null
+      start: null
+      end: null
+    - character: "Paige; Roz"
+      performer: "TyNia René Brandon"
+      person_id: "pbp-tyniarenebrandon"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassandra; Roz"
+      performer: "Taylor Marie Daniel"
+      person_id: "pbp-taylormariedaniel"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassandra; Paige"
+      performer: "Lindsay Joan"
+      person_id: "pbp-lindsayjoan"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby; Tucker"
+      performer: "Ross Lekites"
+      person_id: "96402"
+      covers: null
+      start: null
+      end: null
+    - character: "Eli"
+      performer: "Michael Olaribigbe"
+      person_id: "pbp-michaelolaribigbe"
+      covers: null
+      start: null
+      end: null
+    - character: "Fjord; Stone"
+      performer: "Kevin Pariseau"
+      person_id: "63699"
+      covers: null
+      start: null
+      end: null
+    - character: "Fjord; Stone; Wyatt"
+      performer: "Robert Pendilla"
+      person_id: "94655"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
-  orchestra: []
+  creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Will Van+Dyke"
+      person_id: "110057"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matt Deitchman"
+      person_id: "pbp-mattdeitchman"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Brian Usifer"
+      person_id: "12968"
+    - department: "music"
+      role: "Music Director"
+      name: "Will Van+Dyke"
+      person_id: "110057"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Marco Paguia"
+      person_id: "72206"
+    - department: "direction"
+      role: "Director"
+      name: "Gordon Greenberg"
+      person_id: "41284"
+    - department: "direction"
+      role: "Choreography"
+      name: "Lorin Latarro"
+      person_id: "68668"
+    - department: "direction"
+      role: "Director of Diversity, Equity and Inclusion"
+      name: "Nicole Johnson"
+      person_id: "pbp-nicolejohnson"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Geoff Packard"
+      person_id: "38174"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Chess Jakobs"
+      person_id: "pbp-chessjakobs"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Michaeljon Slinger"
+      person_id: "79322"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Candace Brown"
+      person_id: "pbp-candacebrown"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Ashley Seldon"
+      person_id: "pbp-ashleyseldon"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Caprio"
+      person_id: "54507"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Hair, Wig & Makeup Design"
+      name: "Nikiya Mathis"
+      person_id: "pbp-nikiyamathis"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Antonio DiBernardo"
+      person_id: "pbp-antoniodibernardo"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Miguel Urbino"
+      person_id: "pbp-miguelurbino"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Brandon McNeel"
+      person_id: "pbp-brandonmcneel"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Michelle Ridley"
+      person_id: "79447"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Heather Neil"
+      person_id: "pbp-heatherneil"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Emma Connelly"
+      person_id: "pbp-emmaconnelly"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ken Wills"
+      person_id: "pbp-kenwills"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Kevin Kennedy"
+      person_id: "pbp-kevinkennedy"
+    - department: "design"
+      role: "Associate Hair & Wig Designer"
+      name: "Shereese Cromartie"
+      person_id: "pbp-shereesecromartie"
+    - department: "design"
+      role: "Associate Hair & Wig Designer"
+      name: "Tinika Sadiku"
+      person_id: "pbp-tinikasadiku"
+    - department: "design"
+      role: "Associate Makeup Designer"
+      name: "Darion Matthews"
+      person_id: "pbp-darionmatthews"
+  producers:
+    - role: "Producer"
+      name: "Tyler Mitchell"
+      person_id: "pbp-tylermitchell"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Kayla Greenspan"
+      person_id: "62916"
+    - role: "Co-Producer"
+      name: "Chuck Schwab"
+      person_id: "pbp-chuckschwab"
+    - role: "Co-Producer"
+      name: "Curt Cronin"
+      person_id: "pbp-curtcronin"
+    - role: "Co-Producer"
+      name: "John Joseph"
+      person_id: "pbp-johnjoseph"
+    - role: "Co-Producer"
+      name: "Gary &amp; Marcia Nelson"
+      person_id: "pbp-garyampmarcianelson"
+    - role: "Co-Producer"
+      name: "Ken Siebel"
+      person_id: "pbp-kensiebel"
+    - role: "Co-Producer"
+      name: "Brad Freeman"
+      person_id: "pbp-bradfreeman"
+    - role: "Co-Producer"
+      name: "Whitney Kiely Moehle"
+      person_id: "pbp-whitneykielymoehle"
+    - role: "Co-Producer"
+      name: "Will Meldman"
+      person_id: "pbp-willmeldman"
+    - role: "Co-Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Co-Producer"
+      name: "Stephens Brothers Productions"
+      person_id: "pbp-stephensbrothersproductions"
+    - role: "Co-Producer"
+      name: "Michael Wilsey Family"
+      person_id: "pbp-michaelwilseyfamily"
+    - role: "Co-Producer"
+      name: "Mickey Gooch, Jr"
+      person_id: "pbp-mickeygoochjr"
+    - role: "Co-Producer"
+      name: "HLX Invest Co"
+      person_id: "pbp-hlxinvestco"
+    - role: "Co-Producer"
+      name: "John Paterakis"
+      person_id: "pbp-johnpaterakis"
+    - role: "Co-Producer"
+      name: "Dagley Pottruck Productions"
+      person_id: "pbp-dagleypottruckproductions"
+    - role: "Co-Producer"
+      name: "Primary Wave Music"
+      person_id: "pbp-primarywavemusic"
+    - role: "Co-Producer"
+      name: "Badlamp Productions"
+      person_id: "pbp-badlampproductions"
+    - role: "Co-Producer"
+      name: "Regina K. Scully"
+      person_id: "pbp-reginakscully"
+    - role: "Co-Producer"
+      name: "Episode Four"
+      person_id: "pbp-episodefour"
+    - role: "Co-Producer"
+      name: "Flim Flam Productions"
+      person_id: "pbp-flimflamproductions"
+    - role: "Co-Producer"
+      name: "Meg Herman"
+      person_id: "pbp-megherman"
+    - role: "Co-Producer"
+      name: "Invisible Wall Productions"
+      person_id: "pbp-invisiblewallproductions"
+    - role: "Co-Producer"
+      name: "Susan Major"
+      person_id: "pbp-susanmajor"
+    - role: "Co-Producer"
+      name: "Huey Lewis"
+      person_id: "pbp-hueylewis"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Justin Scribner"
+      person_id: "61599"
+    - role: "Stage Manager"
+      name: "Sarah G. Harris"
+      person_id: "pbp-sarahgharris"
+    - role: "Assistant Stage Manager"
+      name: "Plato Seto"
+      person_id: "pbp-platoseto"
+    - role: "Rehearsal Stage Manager"
+      name: "Clarissa Marie Ligon"
+      person_id: "pbp-clarissamarieligon"
+    - role: "Production Props Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
+  orchestra:
+    - instrument: "Keyboard 1"
+      performer: "Will Van+Dyke"
+      person_id: "110057"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Matt Deitchman"
+      person_id: "pbp-mattdeitchman"
+      chair: null
+    - instrument: "Guitar 2"
+      performer: "Matt Deitchman"
+      person_id: "pbp-mattdeitchman"
+      chair: null
+    - instrument: "Reeds"
+      performer: "John Scarpulla"
+      person_id: "58508"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Ravi Best"
+      person_id: "91454"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Gina Benalcázar López"
+      person_id: "pbp-ginabenalcazarlopez"
+      chair: null
+    - instrument: "Drums"
+      performer: "Jeffrey Roberts"
+      person_id: "pbp-jeffreyroberts"
+      chair: null
+    - instrument: "Guitar 1"
+      performer: "Nate Brown"
+      person_id: "83884"
+      chair: null
+    - instrument: "Bass"
+      performer: "Vivi Rama"
+      person_id: "pbp-vivirama"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen Keyboards"
+      person_id: "pbp-randycohenkeyboards"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -132,17 +629,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -169,7 +659,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2024-04-22 |
-| Previewed from | — |
+| Previewed from | 2024-03-29 |
+| Previews | unknown |
 | Closed | 2024-06-23 |
 | Performances | 72 |
 | Intermissions | unknown |
@@ -183,39 +674,155 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Bobby Stivic | Corey Cott |
+| Cassandra Stone | McKenzie Kurtz |
+| Chuck Stone | John Dossett |
+| Eli | John-Michael Lyles |
+| Ensemble | Mike Baerga |
+| Ensemble | Michael Olaribigbe |
+| Ensemble | Taylor Marie Daniel |
+| Ensemble; Glenn's Mom | Lindsay Joan |
+| Ensemble; Hotel Porter; Undertone | Ross Lekites |
+| Ensemble; Interviewer; Awards Ceremony Announcer | Kevin Pariseau |
+| Ensemble; Metroplex Emcee | TyNia René Brandon |
+| Ensemble; Siren | Autumn Guzzardi |
+| Ensemble; Siren | Robin Masella |
+| Ensemble; Siren; Divorcée Gardener | Olivia Cece |
+| Ensemble; Undertone | Robert Pendilla |
+| Ensemble; Undertone; Aerobics Instructor | Tommy Bracco |
+| Glenn | F Michael Haynie |
+| JJ | Raymond J Lee |
+| Otto Fjord | Orville Mendoza |
+| Paige | Zoe Jensen |
+| Roz | Tamika Lawrence |
+| Tucker | Billy Harrigan Tighe |
+| Wyatt | Josh Breckenridge |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bobby; Tucker | Ross Lekites | Understudy/Swing |
+| Cassandra; Paige | Lindsay Joan | Understudy/Swing |
+| Cassandra; Roz | Taylor Marie Daniel | Understudy/Swing |
+| Eli | Michael Olaribigbe | Understudy/Swing |
+| Fjord; Stone | Kevin Pariseau | Understudy/Swing |
+| Fjord; Stone; Wyatt | Robert Pendilla | Understudy/Swing |
+| Glenn; JJ; Wyatt | Tommy Bracco | Understudy/Swing |
+| Paige; Roz | TyNia René Brandon | Understudy/Swing |
+| Swing | Jennifer Noble | Understudy/Swing |
+| Swing | Leah Read | Understudy/Swing |
+| Swing; Bobby; Glenn; Eli | Joe Moeller | Understudy/Swing |
+| Swing; JJ; Tucker | Fredric Rodriguez Odgaard | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Conductor | Matt Deitchman |
+| Associate Music Director | Marco Paguia |
+| Conductor | Will Van+Dyke |
+| Music Director | Will Van+Dyke |
+| Orchestrations | Brian Usifer |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Choreographer | Ashley Seldon, Candace Brown |
+| Assistant Director | Chess Jakobs |
+| Associate Choreographer | Michaeljon Slinger |
+| Associate Director | Geoff Packard |
+| Choreography | Lorin Latarro |
+| Director | Gordon Greenberg |
+| Director of Diversity, Equity and Inclusion | Nicole Johnson |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Costume Designer | Emma Connelly, Heather Neil |
+| Assistant Lighting Designer | Ken Elliott |
+| Assistant Scenic Designer | Brandon McNeel, Miguel Urbino |
+| Associate Costume Designer | Michelle Ridley |
+| Associate Hair & Wig Designer | Shereese Cromartie, Tinika Sadiku |
+| Associate Lighting Designer | Ken Wills |
+| Associate Makeup Designer | Darion Matthews |
+| Associate Scenic Designer | Antonio DiBernardo, Erica Hemminger |
+| Associate Sound Designer | Kevin Kennedy |
+| Costume Design | Jennifer Caprio |
+| Hair, Wig & Makeup Design | Nikiya Mathis |
+| Lighting Design | Japhy Weideman |
+| Scenic Design | Derek McLane |
+| Sound Design | John Shivers |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising, Marketing & Website | AKA |
+| Assistant Company Manager | Luca Fontes |
+| Associate General Manager | Cathy Kwon, Kyle Christopher |
+| Casting | Peter Van Dam, The TRC Company |
+| Co-Producer | Badlamp Productions, Brad Freeman, Chuck Schwab, Curt Cronin, Dagley Pottruck Productions, Episode Four, Flim Flam Productions, Gary &amp; Marcia Nelson, HLX Invest Co, Huey Lewis, Invisible Wall Productions, John Joseph, John Paterakis, Ken Siebel, Meg Herman, Michael Wilsey Family, Mickey Gooch, Jr, Nederlander Presentations Inc, Primary Wave Music, Regina K. Scully, Stephens Brothers Productions, Susan Major, Whitney Kiely Moehle, Will Meldman |
+| Company Manager | Claire Trempe |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Gerilyn Shur, Rick Miramontez |
+| Producer | Hunter Arnold, Kayla Greenspan, Tyler Mitchell |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Plato Seto |
+| Production Props Supervisor | Kathy FabianPropstar |
+| Production Stage Manager | Justin Scribner |
+| Rehearsal Stage Manager | Clarissa Marie Ligon |
+| Stage Manager | Sarah G. Harris |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Vivi Rama |
+| Drums | Jeffrey Roberts |
+| Guitar 1 | Nate Brown |
+| Guitar 2 | Matt Deitchman |
+| Keyboard 1 | Will Van+Dyke |
+| Keyboard 2 | Matt Deitchman |
+| Keyboard Programmer | Randy Cohen, Randy Cohen Keyboards |
+| Reeds | John Scarpulla |
+| Trombone | Gina Benalcázar López |
+| Trumpet | Ravi Best |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Ableton and Electronic Drum Programming | Jeffrey Roberts |
+| Arrangements | Brian Usifer |
+| Assistant Dance Captain | Michael Olaribigbe |
+| Associate Music Coordinator | Anja Wood |
+| Book | Jonathan A. Abrams |
+| Dance Captain | Leah Read |
+| General Management | Danielle Karliner Naish, Joe Christopher, RCI Theatricals |
+| Intimacy Coordinator | Ann James |
+| Music & Lyrics | Huey Lewis and the News |
+| Music Coordinator | Michael Aarons, M² Music |
+| Music Copying | Emily Grishman Music Preparation, Timothy Hanson |
+| Music Supervision | Brian Usifer |
+| Originating Theatre | The Old Globe Theatre |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Matthew Murphy |
+| Story | Jonathan A. Abrams, Tyler Mitchell |
 
 ## Box Office
 
@@ -248,11 +855,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -260,7 +863,7 @@ No plot summary recorded.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

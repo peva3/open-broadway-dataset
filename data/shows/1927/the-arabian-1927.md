@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-10-31"
-  closing: null
+  closing: "1927-11-01"
 counts:
   previews: null
   performances: 32
@@ -22,7 +22,7 @@ venues:
     - name: "Eltinge 42nd Street Theatre"
       city: "New York"
       start: "1927-10-31"
-      end: null
+      end: "1927-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ta Urt"
+      performer: "M W Rale"
+      person_id: "70852"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,10 +150,17 @@ people:
       role: "director (staging)"
       name: "Rollo Lloyd"
       person_id: "95552"
+    - department: "direction"
+      role: "Staging"
+      name: "Rollo Lloyd"
+      person_id: "95552"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Barbour, Conrad &amp; Bryant"
+      person_id: "pbp-barbourconradampbryant"
   crew: []
   orchestra: []
   replacements: []
@@ -183,7 +197,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -213,12 +226,13 @@ sources:
 | --- | --- |
 | Opened | 1927-10-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-11-01 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Eltinge 42nd Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -240,6 +254,7 @@ No pre-Broadway engagement recorded.
 | Myrza | Lorayne Carpenter |
 | Nitah | Camelia Campbell |
 | Sharik | John J Burns |
+| Ta Urt | M W Rale |
 | Ta Urt | Michael Rale |
 | Waiter | Richard Ranier |
 | Yezic | Edward Colebrook |
@@ -250,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -258,6 +277,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Rollo Lloyd |
 | director (staging) | Rollo Lloyd |
 
 ## Design
@@ -268,6 +288,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Barbour, Conrad &amp; Bryant |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -282,6 +303,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Gordon Kean |
 | playwright | Gordon Kean |
 
 ## Box Office
@@ -302,7 +324,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

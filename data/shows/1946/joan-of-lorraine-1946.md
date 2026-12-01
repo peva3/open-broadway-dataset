@@ -184,6 +184,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tessie, èe Assistant Stage Manager"
+      performer: "Timothy Lynn Kearse"
+      person_id: "105080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Long"
+      performer: "Kevin Mccarthy"
+      person_id: "99437"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,14 +206,33 @@ people:
       role: "director"
       name: "Margo Jones"
       person_id: "72855"
+    - department: "direction"
+      role: "Director"
+      name: "Margo Jones"
+      person_id: "72855"
     - department: "design"
       role: "lighting designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Lighting Design"
       name: "Lee Simonson"
       person_id: "65733"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "stage manager"
       name: "Alan Anderson"
@@ -207,8 +240,22 @@ people:
     - role: "assistant stage manager"
       name: "Gilmore Bush"
       person_id: "40572"
+    - role: "Stage Manager"
+      name: "Alan Anderson"
+      person_id: "1747"
+    - role: "Assistant Stage Manager"
+      name: "Gilmore Bush"
+      person_id: "40572"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Joanna Roos"
+      person_id: "56102"
+      character: "Miss Sadler"
+    - role: "Replacement Performer"
+      name: "Terese Hayden"
+      person_id: "103463"
+      character: "Tessie, èe Assistant Stage Manager"
 box_office:
   source: null
   first_week: null
@@ -294,6 +341,7 @@ Joan of Lorraine is a 1946 play-within-a-play by Maxwell Anderson.
 | --- | --- |
 | Opened | 1946-11-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-05-10 |
 | Performances | 199 |
 | Intermissions | 0 |
@@ -321,6 +369,7 @@ No pre-Broadway engagement recorded.
 | Kipner | Harry Irvine |
 | Les Ward | Romney Brent |
 | Long | Kevin McCarthy |
+| Long | Kevin Mccarthy |
 | Marie | Lotte Stavisky |
 | Mary Grey | Ingrid Bergman |
 | Miss Reeves | Ann Coray |
@@ -329,6 +378,7 @@ No pre-Broadway engagement recorded.
 | Quirke | Brooks West |
 | Sheppard | Berry Kroeger |
 | Smith | Stephen Roberts |
+| Tessie, èe Assistant Stage Manager | Timothy Lynn Kearse |
 | The Electrician | Peter Hobbs |
 | Unnamed role | Timothy Lynn Kearse |
 
@@ -338,6 +388,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Miss Sadler | Joanna Roos | Replacement Performer |
+| Tessie, èe Assistant Stage Manager | Terese Hayden | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -346,18 +403,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Margo Jones |
 | director | Margo Jones |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lee Simonson |
+| Lighting Design | Lee Simonson |
+| Scenic Design | Lee Simonson |
 | lighting designer | Lee Simonson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Company Manager | William T Blair |
+| Press Representative | Walter Alford, William Fields |
+| Producer | The Playwrights' Company |
 | business manager | Victor Samrock |
 | company manager | William T Blair |
 | press representative | William Fields |
@@ -367,6 +432,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Gilmore Bush |
+| Stage Manager | Alan Anderson |
 | assistant stage manager | Gilmore Bush |
 | stage manager | Alan Anderson |
 

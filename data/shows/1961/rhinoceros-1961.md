@@ -156,12 +156,107 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Alfred Ryder"
+      person_id: "90486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ralph Meeker"
+      person_id: "91123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dolph Sweet"
+      person_id: "23848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William Myers"
+      person_id: "111219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Salem Ludwig"
+      person_id: "97843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Flora Elkins"
+      person_id: "33865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fireman; Grocer"
+      performer: "Dolph Sweet"
+      person_id: "23848"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Berrenger; Dribble; Fireman"
+      performer: "Robert Jacquin"
+      person_id: "94298"
+      covers: null
+      start: null
+      end: null
+    - character: "John"
+      performer: "Joseph Bernard"
+      person_id: "59422"
+      covers: null
+      start: null
+      end: null
+    - character: "Daisy"
+      performer: "Flora Elkins"
+      person_id: "33865"
+      covers: null
+      start: null
+      end: null
+    - character: "Grocer's Wife; Housewife; Mrs. Ochs; Waitress"
+      performer: "Aza Bard"
+      person_id: "7883"
+      covers: null
+      start: null
+      end: null
+    - character: "Logician"
+      performer: "Dolph Sweet"
+      person_id: "23848"
+      covers: null
+      start: null
+      end: null
+    - character: "Logician; Shiftor"
+      performer: "William Myers"
+      person_id: "111219"
+      covers: null
+      start: null
+      end: null
+    - character: "Cafe Proprietor; Mr. Nicklebush; Old Gentleman"
+      performer: "Roland Wood"
+      person_id: "95529"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "direction"
+      role: "Director"
       name: "Joseph Anthony"
       person_id: "59389"
     - department: "design"
@@ -170,6 +265,22 @@ people:
       person_id: "79240"
     - department: "design"
       role: "hair designer"
+      name: "Nino Raffaello"
+      person_id: "85010"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Costume Design"
+      name: "J Michael Travis"
+      person_id: "49640"
+    - department: "design"
+      role: "Hairstyles"
       name: "Nino Raffaello"
       person_id: "85010"
   producers:
@@ -182,6 +293,9 @@ people:
     - role: "assistant to the producer"
       name: "Louise Manning"
       person_id: "69541"
+    - role: "Producer"
+      name: "Leo Kerz"
+      person_id: "66098"
   crew:
     - role: "production stage manager"
       name: "Bill Ross"
@@ -192,8 +306,64 @@ people:
     - role: "assistant stage manager"
       name: "William Putch"
       person_id: "111342"
+    - role: "Production Stage Manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Stage Manager"
+      name: "Ben Ross Berenberg"
+      person_id: "9284"
+    - role: "Stage Manager"
+      name: "Joseph Bernard"
+      person_id: "59422"
+    - role: "Stage Manager"
+      name: "Kenneth Paine"
+      person_id: "63415"
+    - role: "Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Assistant Stage Manager"
+      name: "William Putch"
+      person_id: "111342"
+    - role: "Assistant Stage Manager"
+      name: "C K Alexander"
+      person_id: "13772"
+    - role: "Assistant Stage Manager"
+      name: "William Myers"
+      person_id: "111219"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "William Putch"
+      person_id: "111342"
+      character: "Cafe Proprietor"
+    - role: "Replacement Performer"
+      name: "C K Alexander"
+      person_id: "13772"
+      character: "Cafe Proprietor; John"
+    - role: "Replacement Performer"
+      name: "Dolph Sweet"
+      person_id: "23848"
+      character: "Fireman"
+    - role: "Replacement Performer"
+      name: "Robert Jacquin"
+      person_id: "94298"
+      character: "Grocer"
+    - role: "Replacement Performer"
+      name: "Eulalie Noble"
+      person_id: "32526"
+      character: "Grocer's Wife"
+    - role: "Replacement Performer"
+      name: "Aza Bard"
+      person_id: "7883"
+      character: "Housewife"
+    - role: "Replacement Performer"
+      name: "Will Hussung"
+      person_id: "109982"
+      character: "Mr. Nicklebush"
+    - role: "Replacement Performer"
+      name: "Elisa Loti"
+      person_id: "pbp-elisaloti"
+      character: "Waitress"
 box_office:
   source: null
   first_week: null
@@ -253,11 +423,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -294,6 +462,7 @@ Rhinoceros (French: Rhinocéros) is a play by playwright Eugène Ionesco, writte
 | --- | --- |
 | Opened | 1961-01-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-08-05 |
 | Performances | 240 |
 | Intermissions | 0 |
@@ -313,6 +482,7 @@ No pre-Broadway engagement recorded.
 | Cafe Proprietor | Joseph Bernard |
 | Daisy | Anne Jackson |
 | Dribble | Mike Kellin |
+| Fireman; Grocer | Dolph Sweet |
 | Grocer | Dolph Sweet |
 | Grocer's Wife | Lucille Patton |
 | Housewife | Jane Hoffman |
@@ -326,13 +496,40 @@ No pre-Broadway engagement recorded.
 | Townsperson | William Myers |
 | Townsperson | Robert Jacquin |
 | Townsperson | Roland Wood |
+| Unnamed role | William Myers |
+| Unnamed role | Dolph Sweet |
+| Unnamed role | Flora Elkins |
+| Unnamed role | Alfred Ryder |
+| Unnamed role | Ralph Meeker |
+| Unnamed role | Salem Ludwig |
 | Waitress | Flora Elkins |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Berrenger; Dribble; Fireman | Robert Jacquin | Understudy/Swing |
+| Cafe Proprietor; Mr. Nicklebush; Old Gentleman | Roland Wood | Understudy/Swing |
+| Daisy | Flora Elkins | Understudy/Swing |
+| Grocer's Wife; Housewife; Mrs. Ochs; Waitress | Aza Bard | Understudy/Swing |
+| John | Joseph Bernard | Understudy/Swing |
+| Logician | Dolph Sweet | Understudy/Swing |
+| Logician; Shiftor | William Myers | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cafe Proprietor | William Putch | Replacement Performer |
+| Cafe Proprietor; John | C K Alexander | Replacement Performer |
+| Fireman | Dolph Sweet | Replacement Performer |
+| Grocer | Robert Jacquin | Replacement Performer |
+| Grocer's Wife | Eulalie Noble | Replacement Performer |
+| Housewife | Aza Bard | Replacement Performer |
+| Mr. Nicklebush | Will Hussung | Replacement Performer |
+| Waitress | Elisa Loti | Replacement Performer |
 
 ## Music
 
@@ -342,12 +539,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Anthony |
 | director | Joseph Anthony |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | J Michael Travis |
+| Hairstyles | Nino Raffaello |
+| Lighting Design | Leo Kerz |
+| Scenic Design | Leo Kerz |
 | costume designer | Michael Travis |
 | hair designer | Nino Raffaello |
 
@@ -355,6 +557,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Lawrence Weiner |
+| General Manager | Al Golden, Walter Fried |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | Barry Hyams, David Powers, Lila Glaser King, Ted Goldsmith |
+| Producer | Leo Kerz |
 | advertising | Lawrence Weiner |
 | assistant to the producer | Louise Manning |
 | general manager | Walter Fried |
@@ -367,6 +574,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | C K Alexander, William Myers, William Putch |
+| Production Stage Manager | Bill Ross |
+| Stage Manager | Ben Ross Berenberg, Joseph Bernard, Kenneth Paine, Mortimer V Halpern |
 | assistant stage manager | William Putch |
 | production stage manager | Bill Ross |
 | stage manager | Mortimer Halpern |
@@ -379,6 +589,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Kerz | Louise Manning |
+| Playwright | Eugene Ionesco |
+| Produced in Association with | Seven Arts Associates Corp. |
+| Sound Engineer | Saki Oura |
+| Translator | Derek Prouse |
 | playwright | Eugene Ionesco |
 | theatre owner / operator | The Shubert Organization |
 
@@ -419,13 +634,12 @@ Bérenger slaps Daisy without thinking and then immediately recants. Bérenger e
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

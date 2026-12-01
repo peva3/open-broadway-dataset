@@ -786,6 +786,202 @@ people:
       start: null
       end: null
       note: null
+    - character: "Eve; Soprano/Choir"
+      performer: "Geraldine Gooding"
+      person_id: "39983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles Winter Wood"
+      person_id: "17170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adam; Hezdrel"
+      performer: "Daniel L Haynes"
+      person_id: "20976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlisle; Child"
+      performer: "Charles Hill"
+      person_id: "16475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Head Magician; Tenor/Choir"
+      performer: "Arthur Porter"
+      person_id: "7243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer"
+      performer: "Emory S Richardson"
+      person_id: "30992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy Gambler"
+      performer: "Jazzlips Richardson Jr."
+      person_id: "53401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cain; Babylonian Band"
+      performer: "Thomas Russell"
+      person_id: "104734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Scout; Prophet"
+      performer: "Ivan Sharp"
+      person_id: "49132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Wizard; Babylonian Band"
+      performer: "Carl Shorter"
+      person_id: "14384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William McFarland"
+      person_id: "111149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myrtle; Child; King's Favorite"
+      performer: "Nonie Simmons"
+      person_id: "85162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myrtle; Child"
+      performer: "Alice Snyder"
+      person_id: "3464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ham; High Priest"
+      performer: "J Homer Tutt"
+      person_id: "49514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Randolph; Child"
+      performer: "Lloyd Warren"
+      person_id: "68268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edward Yancey"
+      person_id: "pbp-edwardyancey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cain's Girl; Alto/Choir; King's Favorite"
+      performer: "Benveneta Washington"
+      person_id: "9518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Slender Angel; King's Favorite"
+      performer: "Leona Winkler"
+      person_id: "66331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dinks Thomas"
+      person_id: "23602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abraham; The General"
+      performer: "Charles Winter Wood"
+      person_id: "17170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Arthur Porter"
+      person_id: "7243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Second Boy"
+      performer: "Wilbur Cohen Jr."
+      person_id: "109829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soprano/Choir; Soprano/Choir"
+      performer: "Gertrude De Verney"
+      person_id: "40211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Third Boy"
+      performer: "Roland Jones"
+      person_id: "95505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bass/Choir"
+      performer: "James E Lightfoot"
+      person_id: "51448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alto/Choir; Child; King's Favorite"
+      performer: "Viola Mickens"
+      person_id: "107587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Booker T. Washington, Jr."
+      person_id: "pbp-bookertwashingtonjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; King's Favorite"
+      performer: "Gertrude Wilson"
+      person_id: "40395"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -794,8 +990,24 @@ people:
       role: "choral director"
       name: "Oliver Foster"
       person_id: "85963"
+    - department: "music"
+      role: "Choral Director"
+      name: "Evelyn Burwell"
+      person_id: "pbp-evelynburwell"
+    - department: "music"
+      role: "Choral Director"
+      name: "Oliver Foster"
+      person_id: "85963"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "Hall Johnson"
+      person_id: "42977"
     - department: "direction"
       role: "director (staging)"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - department: "direction"
+      role: "Staging"
       name: "Marc Connelly"
       person_id: "71990"
     - department: "design"
@@ -806,12 +1018,38 @@ people:
     - role: "producer"
       name: "Inc. Laurence Rivers"
       person_id: "65139"
+    - role: "Producer"
+      name: "Laurence Rivers, Inc."
+      person_id: "pbp-laurenceriversinc"
   crew:
     - role: "stage manager"
       name: "Charles Walton"
       person_id: "17120"
+    - role: "Stage Manager"
+      name: "Charles Walton"
+      person_id: "17120"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Richard Henderson"
+      person_id: "92810"
+      character: "Boy Gambler"
+    - role: "Replacement Performer"
+      name: "J. Homer"
+      person_id: "pbp-jhomer"
+      character: "High Priest"
+    - role: "Replacement Performer"
+      name: "Franklin Brown"
+      person_id: "36159"
+      character: "Second Boy"
+    - role: "Replacement Performer"
+      name: "Arthur Porter"
+      person_id: "7243"
+      character: "Second Wizard"
+    - role: "Replacement Performer"
+      name: "Billie Richards"
+      person_id: "pbp-billierichards"
+      character: "Third Boy"
 box_office:
   source: null
   first_week: null
@@ -873,6 +1111,7 @@ sources:
 | --- | --- |
 | Opened | 1935-02-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1935-04-27 |
 | Performances | 71 |
 | Intermissions | 1 |
@@ -890,12 +1129,16 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Candidate Magician | Reginald Fenderson |
 | A Cook | Irene Watts |
+| A Slender Angel; King's Favorite | Leona Winkler |
 | A Stout Angel | Laura Anderson |
 | Aaron | McKinney Reeves |
+| Abraham; The General | Charles Winter Wood |
 | Adam | Daniel L Haynes |
+| Adam; Hezdrel | Daniel L Haynes |
 | Alto/Choir | Willie Mays |
 | Alto/Choir | Myrtle Anderson |
 | Alto/Choir | Olive Ball |
+| Alto/Choir; Child; King's Favorite | Viola Mickens |
 | Angel/Townsperson | Willis Norton |
 | Angel/Townsperson | Earl Gough |
 | Angel/Townsperson | Anna Washington |
@@ -913,10 +1156,15 @@ No pre-Broadway engagement recorded.
 | Bass/Choir | Walter Meadows |
 | Bass/Choir | Frank Horace |
 | Bass/Choir | J E Lightfoot |
+| Bass/Choir | James E Lightfoot |
 | Boy Gambler | Jazzlips Richardson |
+| Boy Gambler | Jazzlips Richardson Jr. |
 | Cain | Thomas Russell |
 | Cain the Sixth | James Fuller |
 | Cain's Girl | Benveneta Washington |
+| Cain's Girl; Alto/Choir; King's Favorite | Benveneta Washington |
+| Cain; Babylonian Band | Thomas Russell |
+| Carlisle; Child | Charles Hill |
 | Child | Theon Lewis |
 | Child | Wilbur Cohen Jr. |
 | Child | Willis Martin |
@@ -933,14 +1181,20 @@ No pre-Broadway engagement recorded.
 | Child | Beatrice Davis |
 | Child | Ruby Davis |
 | Child | Rudolph Williams |
+| Child | Booker T. Washington, Jr. |
+| Child; King's Favorite | Gertrude Wilson |
+| Child; Second Boy | Wilbur Cohen Jr. |
+| Child; Third Boy | Roland Jones |
 | Choir Leader | Roy McKinley |
 | Custard Maker | Randall Homer |
 | Eve | Geraldine Gooding |
+| Eve; Soprano/Choir | Geraldine Gooding |
 | First Boy | Willis Morton |
 | First Cleaner | Florence Fields |
 | First Mammy Angel | Anna Mae Fritz |
 | First Man | Henry Blake |
 | First Scout | Charles Ivan |
+| First Scout; Prophet | Ivan Sharp |
 | First Wizard | George Milton |
 | First Woman | Harriet Hoyt |
 | Flatfoot | Freddie Archibald |
@@ -949,7 +1203,9 @@ No pre-Broadway engagement recorded.
 | Gambler | Harold Hines |
 | Gambler | Richard Emory |
 | Ham | J Homer Tutt |
+| Ham; High Priest | J Homer Tutt |
 | Head Magician | Arthur Porter |
+| Head Magician; Tenor/Choir | Arthur Porter |
 | Isaac | John Charles |
 | Jacob | John McAllister |
 | Japheth | Harry Thompson |
@@ -964,14 +1220,19 @@ No pre-Broadway engagement recorded.
 | Master of Ceremonies | Jack Mann |
 | Moses | Frank Wilson |
 | Mr. Deshee | Charles H Moore |
+| Myrtle; Child | Alice Snyder |
+| Myrtle; Child; King's Favorite | Nonie Simmons |
 | Noah | Morris McKinney |
 | Noah's Wife | Susie Sutton |
 | Officer | Emory Richardson |
+| Officer | Emory S Richardson |
 | Officer | Martin Quinn |
 | Outer Guard | George Brown |
 | Pharaoh | George Randol |
 | Prophet | Ivan Sharp |
+| Randolph; Child | Lloyd Warren |
 | Second Cleaner | Frances Smith |
+| Second Wizard; Babylonian Band | Carl Shorter |
 | Second Woman | Janet Stevens |
 | Shem | Milton J Williams |
 | Soprano/Choir | Bertha Wright |
@@ -982,6 +1243,7 @@ No pre-Broadway engagement recorded.
 | Soprano/Choir | Massie Patterson |
 | Soprano/Choir | Mattie Harris |
 | Soprano/Choir | Nell Hunter |
+| Soprano/Choir; Soprano/Choir | Gertrude De Verney |
 | Tenor/Choir | William McFarland |
 | Tenor/Choir | Carrington Lewis |
 | Tenor/Choir | James Taylor |
@@ -993,6 +1255,11 @@ No pre-Broadway engagement recorded.
 | The Lord | Richard B Harrison |
 | Third Boy | Roland Jones |
 | Third Woman | Alice Geneva |
+| Unnamed role | William McFarland |
+| Unnamed role | Charles Winter Wood |
+| Unnamed role | Dinks Thomas |
+| Unnamed role | Arthur Porter |
+| Unnamed role | Edward Yancey |
 | Voice in Shanty | Mary Frances |
 | Zeba | Edna Mae Harris |
 | Zipporah | Mercedes Gilbert |
@@ -1003,16 +1270,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Boy Gambler | Richard Henderson | Replacement Performer |
+| High Priest | J. Homer | Replacement Performer |
+| Second Boy | Franklin Brown | Replacement Performer |
+| Second Wizard | Arthur Porter | Replacement Performer |
+| Third Boy | Billie Richards | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Arrangements | Hall Johnson |
+| Choral Director | Evelyn Burwell, Oliver Foster |
 | choral director | Oliver Foster |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Marc Connelly |
 | director (staging) | Marc Connelly |
 
 ## Design
@@ -1025,6 +1305,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Clarence Jacobson |
+| Press Representative | Clarence Jacobson |
+| Producer | Laurence Rivers, Inc. |
 | company manager | Clarence Jacobson |
 | producer | Inc. Laurence Rivers |
 
@@ -1032,6 +1315,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Charles Walton |
 | stage manager | Charles Walton |
 
 ## Orchestra
@@ -1042,6 +1326,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Design | Robert Edmond Jones |
+| Source Material (suggested by the Southern sketches "Ol' Man Adam an' His Chillun") | Roark Bradford |
+| Writer | Marc Connelly |
 | bookwriter | Marc Connelly |
 
 ## Box Office

@@ -79,7 +79,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Miranda Bolton; Thankful Mather"
+      performer: "Sally Brophy"
+      person_id: "97897"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,10 +93,18 @@ people:
       role: "music arranger"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Alexander Haas"
+      person_id: "2634"
     - department: "direction"
       role: "director (staging)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "direction"
+      role: "Staging"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
     - department: "design"
       role: "lighting designer"
       name: "Donald Oenslager"
@@ -99,7 +113,26 @@ people:
       role: "costume designer"
       name: "Hattie Carnegie"
       person_id: "44626"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hattie Carnegie"
+      person_id: "44626"
+    - department: "design"
+      role: "Ladies' Gowns designer"
+      name: "John Derro"
+      person_id: "57264"
+  producers:
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
   crew:
     - role: "stage manager"
       name: "Jack Luchsinger"
@@ -107,6 +140,12 @@ people:
     - role: "production stage manager"
       name: "Philip Barry Jr."
       person_id: "89662"
+    - role: "Production Stage Manager"
+      name: "Philip Barry Jr."
+      person_id: "89662"
+    - role: "Stage Manager"
+      name: "Jack Luchsinger"
+      person_id: "50436"
   orchestra: []
   replacements: []
 box_office:
@@ -138,12 +177,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -170,6 +207,7 @@ sources:
 | --- | --- |
 | Opened | 1951-01-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-04-21 |
 | Performances | 126 |
 | Intermissions | 0 |
@@ -197,24 +235,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Miranda Bolton; Thankful Mather | Sally Brophy | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Alexander Haas |
 | music arranger | Alexander Haas |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Alfred De Liagre, Jr. |
 | director (staging) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Hattie Carnegie |
+| Ladies' Gowns designer | John Derro |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Hattie Carnegie |
 | lighting designer | Donald Oenslager |
 
@@ -222,6 +272,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Samuel H Schwartz |
+| Press Representative | Bernard Simon |
+| Producer | Alfred De Liagre, Jr. |
 | general manager | Samuel H Schwartz |
 | press assistant | Robert Ganshaw |
 | press representative | Bernard Simon |
@@ -230,6 +283,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Philip Barry Jr. |
+| Stage Manager | Jack Luchsinger |
 | production stage manager | Philip Barry Jr. |
 | stage manager | Jack Luchsinger |
 
@@ -241,6 +296,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Alexander Haas |
+| Writer | Philip Barry |
 | assistant to mr. oenslager | Eldon Elder |
 | playwright | Philip Barry |
 
@@ -263,7 +320,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -271,7 +327,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

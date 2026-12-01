@@ -7,22 +7,22 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-11-11"
   opening: "1992-11-19"
-  closing: null
+  closing: "1992-12-27"
 counts:
-  previews: null
+  previews: 8
   performances: 45
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1992-11-19"
-      end: null
+      end: "1992-12-27"
       note: null
   pre_broadway:
     flagged: false
@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Adrianne Tolsch"
+      person_id: "pbp-adriannetolsch"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -98,8 +105,16 @@ people:
       role: "musical director"
       name: "Steve Michaels"
       person_id: "101555"
+    - department: "music"
+      role: "Musical Director"
+      name: "Steve Michaels"
+      person_id: "101555"
     - department: "direction"
       role: "director"
+      name: "Sal Richards"
+      person_id: "97837"
+    - department: "direction"
+      role: "Director"
       name: "Sal Richards"
       person_id: "97837"
     - department: "design"
@@ -114,10 +129,31 @@ people:
       role: "sound designer"
       name: "Raymond D Schilke"
       person_id: "91695"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Charles E McCarry"
+      person_id: "16231"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Phil Monat"
+      person_id: "89603"
+    - department: "design"
+      role: "Sound Design"
+      name: "Raymond Schilke"
+      person_id: "pbp-raymondschilke"
   producers:
     - role: "producer"
       name: "Larry Spellman"
       person_id: "64802"
+    - role: "Producer"
+      name: "Michael Frazier"
+      person_id: "78674"
+    - role: "Producer"
+      name: "Larry Spellman"
+      person_id: "64802"
+    - role: "Producer"
+      name: "Don Ravella"
+      person_id: "pbp-donravella"
   crew:
     - role: "stage manager"
       name: "Bern Gautier"
@@ -125,6 +161,12 @@ people:
     - role: "production stage manager"
       name: "Laura Kravets"
       person_id: "64950"
+    - role: "Production Stage Manager"
+      name: "Laura Kravets"
+      person_id: "64950"
+    - role: "Stage Manager"
+      name: "Bern Gautier"
+      person_id: "9552"
   orchestra: []
   replacements: []
 box_office:
@@ -194,8 +236,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -217,20 +257,21 @@ sources:
 
 # 3 from Brooklyn
 
-*Original production · opened 19 November 1992 at the Hayes Theatre, New York*
+*Original production · opened 19 November 1992 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1992-11-19 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1992-11-11 |
+| Previews | 8 |
+| Closed | 1992-12-27 |
 | Performances | 45 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Helen Hayes Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -248,6 +289,7 @@ No pre-Broadway engagement recorded.
 | Performer | Buddy Mantia |
 | Performer | Roslyn Kind |
 | Performer | Sal Richards |
+| Performer | Adrianne Tolsch |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -255,10 +297,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Steve Michaels |
 | lyricist | Steve Michaels |
 | musical director | Steve Michaels |
 
@@ -266,12 +313,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sal Richards |
 | director | Sal Richards |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Phil Monat |
+| Scenic Design | Charles E McCarry |
+| Sound Design | Raymond Schilke |
 | lighting designer | Phil Monat |
 | scenic designer | Charles E McCarry |
 | sound designer | Raymond D Schilke |
@@ -280,6 +331,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Company Manager | Peter Bogyo |
+| General Manager | Michael Frazier |
+| General Press Representative | Judy Jacksina |
+| Producer | Don Ravella, Larry Spellman, Michael Frazier |
 | advertising | Grey Entertainment & Media |
 | company manager | Peter Bogyo |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -290,6 +346,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Laura Kravets |
+| Stage Manager | Bern Gautier |
 | production stage manager | Laura Kravets |
 | stage manager | Bern Gautier |
 
@@ -301,6 +359,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Sal Richards |
+| Lyrics | Sandi Merle, Steve Michaels |
+| Music | Sandi Merle, Steve Michaels |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office
@@ -334,8 +395,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

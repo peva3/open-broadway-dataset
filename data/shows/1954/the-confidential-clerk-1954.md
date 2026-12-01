@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Colby Simpkins"
+      performer: "Douglass Watson"
+      person_id: "25774"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,19 +94,47 @@ people:
       role: "director"
       name: "E Martin Browne"
       person_id: "26178"
+    - department: "direction"
+      role: "Director"
+      name: "E Martin Browne"
+      person_id: "26178"
     - department: "design"
       role: "scenic designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Design"
       name: "Paul Morrison"
       person_id: "87854"
   producers:
     - role: "producer"
       name: "The Producers Theatre"
       person_id: "103880"
+    - role: "Producer"
+      name: "The Producers Theatre"
+      person_id: "103880"
+    - role: "Producer"
+      name: "Henry Sherek"
+      person_id: "46376"
   crew:
     - role: "production stage manager"
       name: "Del Hughes"
       person_id: "22821"
     - role: "assistant stage manager"
+      name: "Stuart Vaughan"
+      person_id: "101876"
+    - role: "Production Stage Manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "Assistant Stage Manager"
       name: "Stuart Vaughan"
       person_id: "101876"
   orchestra: []
@@ -172,6 +207,7 @@ The Confidential Clerk is a comic verse play by T. S. Eliot performed in 1953.
 | --- | --- |
 | Opened | 1954-02-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-05-22 |
 | Performances | 117 |
 | Intermissions | 0 |
@@ -189,6 +225,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | B. Kaghan | Richard Newton |
 | Colby Simpkins | Douglas Watson |
+| Colby Simpkins | Douglass Watson |
 | Eggerson | Newton Blick |
 | Lady Elizabeth Mulhammer | Ina Claire |
 | Lucasta Angel | Joan Greenwood |
@@ -201,6 +238,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -209,18 +250,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | E Martin Browne |
 | director | E Martin Browne |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Morrison |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Paul Morrison |
 | scenic designer | Paul Morrison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Casting | Terry Fay |
+| Company Manager | Thomas V Bodkin |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Barry Hyams |
+| Press | Martin Shwartz |
+| Producer | Henry Sherek, The Producers Theatre |
 | casting | Terry Fay |
 | company manager | Thomas Bodkin |
 | general manager | Oscar E Olesen |
@@ -232,6 +283,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Stuart Vaughan |
+| Production Stage Manager | Del Hughes |
 | assistant stage manager | Stuart Vaughan |
 | production stage manager | Del Hughes |
 
@@ -243,6 +296,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Morrison | Richard Burns |
+| Writer | TS Eliot |
 | assistant to mr. morrison | Richard Burns |
 | playwright | TS Eliot |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

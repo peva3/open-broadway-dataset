@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-02-28"
   opening: "2003-03-27"
   closing: "2003-05-18"
 counts:
@@ -226,7 +226,123 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Marshall"
+      performer: "Mark Bove"
+      person_id: "74589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Tuff Love Levy\""
+      performer: "Nicole Foret Oberleitner"
+      person_id: "pbp-nicoleforetoberleitner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bambi Jo"
+      performer: "Lisa Gajda"
+      person_id: "67984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J.D. Letterlaw"
+      performer: "Justin Greer"
+      person_id: "61569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baby Boy"
+      performer: "Brian Letendre"
+      person_id: "12895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trent Williams"
+      performer: "Barrett Martin"
+      person_id: "8494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbie McQueen"
+      performer: "Kimberly Dawn Neumann"
+      person_id: "63843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luke \"Gator\" Daniels"
+      performer: "Chad L Schiro"
+      person_id: "15771"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Aunt Corene; Jesse"
+      performer: "Adinah Alexander"
+      person_id: "1096"
+      covers: null
+      start: null
+      end: null
+    - character: "Bud; Wes"
+      performer: "Greg Stone"
+      person_id: "41913"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Cara Cooper"
+      person_id: "14171"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jennie Ford"
+      person_id: "54457"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Tyler Hanes"
+      person_id: "106344"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Josh Rhodes"
+      person_id: "60323"
+      covers: null
+      start: null
+      end: null
+    - character: "Uncle Bob"
+      performer: "Mark Bove"
+      person_id: "74589"
+      covers: null
+      start: null
+      end: null
+    - character: "Pam; Sissy"
+      performer: "Nicole Foret Oberleitner"
+      person_id: "pbp-nicoleforetoberleitner"
+      covers: null
+      start: null
+      end: null
+    - character: "Sissy"
+      performer: "Michelle Kittrell"
+      person_id: "79426"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Corene; Pam"
+      performer: "Kimberly Dawn Neumann"
+      person_id: "63843"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -234,6 +350,22 @@ people:
       role: "composer/lyricist"
       name: "Bob Stillman"
       person_id: "12160"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jason Robert Brown"
+      person_id: "53182"
+    - department: "music"
+      role: "Conductor"
+      name: "Jason Robert Brown"
+      person_id: "53182"
+    - department: "music"
+      role: "Conductor"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jason Robert Brown"
+      person_id: "53182"
     - department: "direction"
       role: "assistant choreographer"
       name: "Joey Pizzi"
@@ -258,6 +390,34 @@ people:
       role: "assistant to the director"
       name: "Selda Sahin"
       person_id: "99218"
+    - department: "direction"
+      role: "Director"
+      name: "Lonny Price"
+      person_id: "68495"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Melinda Roy"
+      person_id: "78083"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Chad L Schiro"
+      person_id: "15771"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kyle Davies"
+      person_id: "64260"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Selda Sahin"
+      person_id: "99218"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Joey Pizzi"
+      person_id: "56667"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
     - department: "design"
       role: "projection consultant"
       name: "Elaine J McCarthy"
@@ -294,6 +454,62 @@ people:
       role: "assistant costume designer"
       name: "Shannon Koger"
       person_id: "99493"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Projection Design"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ellis Tillman"
+      person_id: "30114"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Projection Consultant"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
+    - department: "design"
+      role: "Wig Design"
+      name: "Mitch Ely"
+      person_id: "81164"
+    - department: "design"
+      role: "Associate Set & Projections Designer"
+      name: "William Moser"
+      person_id: "111210"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Associate Automated Light Designer"
+      name: "Aland Henderson"
+      person_id: "1974"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Janet Smith"
+      person_id: "52948"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Shannon Koger"
+      person_id: "99493"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Kristina Kloss"
+      person_id: "64173"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
   producers:
     - role: "associate producer"
       name: "Barbara Freitag"
@@ -304,6 +520,15 @@ people:
     - role: "producer (in association with)"
       name: "Peter Fodor"
       person_id: "89151"
+    - role: "Producer"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Associate Producer"
+      name: "Barbara Freitag"
+      person_id: "8222"
   crew:
     - role: "stage manager"
       name: "Heather Fields"
@@ -311,6 +536,15 @@ people:
     - role: "assistant stage manager"
       name: "Neil Krasnow"
       person_id: "84137"
+    - role: "Stage Manager"
+      name: "Heather Fields"
+      person_id: "44855"
+    - role: "Assistant Stage Manager"
+      name: "Neil Krasnow"
+      person_id: "84137"
+    - role: "Assistant Stage Manager"
+      name: "Ron Kidd"
+      person_id: "pbp-ronkidd"
   orchestra:
     - instrument: "drums"
       performer: "Brian Brake"
@@ -327,6 +561,30 @@ people:
     - instrument: "bass"
       performer: "Kermit Driscoll"
       person_id: "63553"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Jason Robert Brown"
+      person_id: "53182"
+      chair: null
+    - instrument: "Bass"
+      performer: "Kermit Driscoll"
+      person_id: "63553"
+      chair: null
+    - instrument: "Drums"
+      performer: "Brian Brake"
+      person_id: "12807"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Gary Sieger"
+      person_id: "37766"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Dave Keyes"
+      person_id: "21413"
+      chair: null
+    - instrument: "Pedal Steel Guitar, Banjo, Electric and Acoustic Guitars"
+      performer: "Gordon Titcomb"
+      person_id: "41362"
       chair: null
   replacements: []
 box_office:
@@ -447,11 +705,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -489,7 +745,8 @@ Urban Cowboy is a musical with a book by Aaron Latham and Phillip Oesterman and 
 | Field | Value |
 | --- | --- |
 | Opened | 2003-03-27 |
-| Previewed from | — |
+| Previewed from | 2003-02-28 |
+| Previews | unknown |
 | Closed | 2003-05-18 |
 | Performances | 60 |
 | Intermissions | 1 |
@@ -505,8 +762,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "Tuff Love Levy" | Nicole Foret Oberleitner |
 | Aunt Corene | Adinah Alexander |
 | Aunt Corene | Sally Mayes |
+| Baby Boy | Brian Letendre |
+| Bambi Jo | Lisa Gajda |
+| Barbie McQueen | Kimberly Dawn Neumann |
 | Bebe "Bubbles" Baker | Michelle Kittrell |
 | Billie "Veruka" Wynette | Kelleia Sheerin |
 | Bud | Greg Stone |
@@ -521,7 +782,10 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Mark Bove |
 | Ensemble/Other Roles | Nicole Baggesen |
 | Ensemble/Other Roles | Barrett Martin |
+| J.D. Letterlaw | Justin Greer |
 | Jesse | Rozz Morehead |
+| Luke "Gator" Daniels | Chad L Schiro |
+| Marshall | Mark Bove |
 | Pam | Jodi Stevens |
 | Performer | Tyler Hanes |
 | Performer | Cara Cooper |
@@ -531,6 +795,7 @@ No pre-Broadway engagement recorded.
 | Sam | Paula Wise |
 | Sissy | Jenn Colella |
 | Travis "Trouble" Williams | Michael Balderrama |
+| Trent Williams | Barrett Martin |
 | Uncle Bob | Leo Burmester |
 | Wes | Marcus Chait |
 
@@ -538,18 +803,43 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aunt Corene; Jesse | Adinah Alexander | Understudy/Swing |
+| Aunt Corene; Pam | Kimberly Dawn Neumann | Understudy/Swing |
+| Bud; Wes | Greg Stone | Understudy/Swing |
+| Pam; Sissy | Nicole Foret Oberleitner | Understudy/Swing |
+| Sissy | Michelle Kittrell | Understudy/Swing |
+| Swing | Tyler Hanes | Understudy/Swing |
+| Swing | Cara Cooper | Understudy/Swing |
+| Swing | Jennie Ford | Understudy/Swing |
+| Swing | Josh Rhodes | Understudy/Swing |
+| Uncle Bob | Mark Bove | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Jason Robert Brown, Tom Kitt |
+| Music Orchestrations | Jason Robert Brown |
+| Musical Director | Jason Robert Brown |
 | composer/lyricist | Bob Stillman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Joey Pizzi |
+| Assistant Director | Kyle Davies |
+| Assistant to the Director | Selda Sahin |
+| Associate Choreographer | Chad L Schiro |
+| Choreographer | Melinda Roy |
+| Director | Lonny Price |
+| Fight Director | Rick Sordelet |
 | assistant choreographer | Joey Pizzi |
 | assistant director | Kyle Davies |
 | assistant to the director | Selda Sahin |
@@ -561,6 +851,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Shannon Koger |
+| Assistant Lighting Designer | Kristina Kloss |
+| Assistant Sound Designer | Jill Bc Du Boff |
+| Associate Automated Light Designer | Aland Henderson |
+| Associate Lighting Designer | Daniel L. Walker |
+| Associate Set & Projections Designer | William Moser |
+| Associate Sound Designer | Janet Smith |
+| Costume Design | Ellis Tillman |
+| Lighting Design | Natasha Katz |
+| Projection Consultant | Elaine J McCarthy |
+| Projection Design | James Noone |
+| Scenic Design | James Noone |
+| Sound Design | Peter Fitzgerald |
+| Wig Design | Mitch Ely |
 | assistant costume designer | Shannon Koger |
 | assistant lighting designer | Kristina Kloss |
 | assistant sound designer | Jill DuBoff |
@@ -575,6 +879,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Advertising Photography | George Holz |
+| Associate Company Manager | Grant A Rice |
+| Associate Producer | Barbara Freitag |
+| Casting | Jack Bowdan, Jay Binder |
+| Company Manager | Sammy Ledbetter |
+| General Manager | Leonard Soloway |
+| General Press Representative | The Pete Sanders Group |
+| Marketing | The Nancy Richards Group |
+| Press Representative | Glenna Freedman, Pete Sanders, Terence Womble |
+| Producer | Chase Mishkin, Leonard Soloway |
 | advertising | Inc. Spotco |
 | advertising photographer | George Holz |
 | associate producer | Barbara Freitag |
@@ -590,6 +905,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Neil Krasnow, Ron Kidd |
+| Stage Manager | Heather Fields |
 | assistant stage manager | Neil Krasnow |
 | stage manager | Heather Fields |
 
@@ -597,6 +914,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Kermit Driscoll |
+| Drums | Brian Brake |
+| Guitar | Gary Sieger |
+| Keyboards | Dave Keyes, Jason Robert Brown |
+| Pedal Steel Guitar, Banjo, Electric and Acoustic Guitars | Gordon Titcomb |
 | bass | Kermit Driscoll |
 | drums | Brian Brake |
 | guitar | Gary Sieger |
@@ -606,6 +928,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Coordinator | Chuck Butler |
+| Based on the film by | Paramount Pictures Corporation |
+| Book | Aaron Latham, Phillip Oesterman |
+| Dance Captain | Chad L Schiro |
+| Electrics Supervisor | Brian Lynch |
+| Featured Songs | Annie L. Roboff, Bob Lee House, Bob Morrison, Bob Stillman, Carl L. Byrd, Charles Daniels, Charlie Hayward, Clint Black, Danny Arena, Dorsey Burnette III, Fred Edwards, James Hayden Nicholas, Jason Robert Brown, Jeff Blumenkrantz, Jerry Chesnut, Jerry Silverstein, Jim Marshall, Lauren Lucas, Luke Reed, Marcus Hummon, Martie Maguire, Patti Ryan, Pevin Byrd-Munoz, R.J. Lange, Rebekka Bremlette, Roger Brown, Ronnie Dunn, Sara Light, Shania Twain, Skip Ewing, Taz DiGregorio, Tom Crain, Tommy Conners, Wanda Mallette, Wayland D. Holyfield |
+| Fiddle | Antoine Silverman |
+| Fight Captain | Justin Greer |
+| In Association with | Barbara Fodor, Peter Fodor |
+| Music Arrangements | Jason Robert Brown |
+| Music Copyist | Chelsea Music Services, Inc. |
+| Musical Coordinator | John Miller |
+| Originally Presented at | The Coconut Grove Playhouse |
+| Production Photography | Paul Kolnik |
+| Production Supervisor | Jeffrey M Markowitz |
+| Properties | Mike Pilipski |
+| Technical Supervisor | Arthur P Siccardi |
 | bookwriter | Phillip Oesterman |
 | dance captain | Chad L Schiro |
 | fiddle | Antoine Silverman |
@@ -657,13 +996,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

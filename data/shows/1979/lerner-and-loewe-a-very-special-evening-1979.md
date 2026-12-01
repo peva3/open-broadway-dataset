@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1979-05-14"
       end: "1979-05-14"
@@ -102,7 +102,7 @@ sources:
 
 # Lerner and Loewe: A Very Special Evening
 
-*Original production · opened 14 May 1979 at the Winter Garden Theatre (Broadway), New York*
+*Original production · opened 14 May 1979 at the Winter Garden Theatre, New York*
 
 ## Run
 
@@ -110,11 +110,12 @@ sources:
 | --- | --- |
 | Opened | 1979-05-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1979-05-14 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -128,6 +129,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -158,7 +163,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | Alan Jay Lerner |
+| Music | Frederick Loewe |
 
 ## Box Office
 

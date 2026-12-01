@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-10-29"
   opening: "1973-11-14"
   closing: "1974-11-30"
 counts:
-  previews: null
+  previews: 18
   performances: 438
   intermissions: 1
 runtime_minutes: null
@@ -52,8 +52,16 @@ people:
       role: "director"
       name: "Jerry Adler"
       person_id: "54877"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Adler"
+      person_id: "54877"
     - department: "design"
       role: "scenic designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Scenic Design"
       name: "Robert Randolph"
       person_id: "94704"
   producers:
@@ -66,11 +74,23 @@ people:
     - role: "assistant to the producer"
       name: "Julie Hughes"
       person_id: "61193"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "Bernard Delfont"
+      person_id: "9581"
   crew:
     - role: "production stage manager"
       name: "Alan Coleridge"
       person_id: "1787"
     - role: "stage manager"
+      name: "Tom Urban"
+      person_id: "105655"
+    - role: "Production Stage Manager"
+      name: "Alan Coleridge"
+      person_id: "1787"
+    - role: "Stage Manager"
       name: "Tom Urban"
       person_id: "105655"
   orchestra: []
@@ -108,7 +128,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -135,7 +154,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1973-11-14 |
-| Previewed from | — |
+| Previewed from | 1973-10-29 |
+| Previews | 18 |
 | Closed | 1974-11-30 |
 | Performances | 438 |
 | Intermissions | 1 |
@@ -160,6 +180,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -168,18 +192,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jerry Adler |
 | director | Jerry Adler |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Robert Randolph |
 | scenic designer | Robert Randolph |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate General Manager | Seymour Herscher |
+| General Manager | Roy A Somlyo |
+| Press Representative | David Powers |
+| Producer | Alexander H Cohen, Bernard Delfont |
 | assistant to the producer | Julie Hughes |
 | associate general manager | Seymour Herscher |
 | general manager | Roy A Somlyo |
@@ -191,6 +221,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Alan Coleridge |
+| Stage Manager | Tom Urban |
 | production stage manager | Alan Coleridge |
 | stage manager | Tom Urban |
 
@@ -202,6 +234,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Film Sequences Directed by | Joe McGrath |
+| Produced in Association with | Hemdale, Ltd. |
+| Writer | Dudley Moore, Peter Cook |
 | playwright | Dudley Moore |
 | production assistant | Jane Tishman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -224,7 +259,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

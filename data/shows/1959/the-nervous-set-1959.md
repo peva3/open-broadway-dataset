@@ -135,6 +135,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Katherine Sloan-Wittiker; Landlady"
+      performer: "Florence Gassner"
+      person_id: "34048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bunny Carwell"
+      performer: "Larry Hagman"
+      person_id: "64713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brad; Irving"
+      performer: "Don Heller"
+      person_id: "23988"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -151,16 +172,39 @@ people:
       role: "musical director"
       name: "Tommy Wolf"
       person_id: "105777"
+    - department: "music"
+      role: "Musical Director"
+      name: "Tommy Wolf"
+      person_id: "105777"
     - department: "direction"
       role: "director"
+      name: "Theodore J Flicker"
+      person_id: "104150"
+    - department: "direction"
+      role: "Director"
       name: "Theodore J Flicker"
       person_id: "104150"
     - department: "design"
       role: "costume designer"
       name: "Theoni Vachlioti Aldredge"
       person_id: "104225"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
   producers:
     - role: "producer"
+      name: "Robert Lantz"
+      person_id: "94388"
+    - role: "Producer"
       name: "Robert Lantz"
       person_id: "94388"
   crew:
@@ -173,6 +217,15 @@ people:
     - role: "production manager"
       name: "Walter Neal"
       person_id: "109225"
+    - role: "Production Manager"
+      name: "Walter Neal"
+      person_id: "109225"
+    - role: "Stage Manager"
+      name: "Allan Mankoff"
+      person_id: "3694"
+    - role: "Assistant Stage Manager"
+      name: "David Sallade"
+      person_id: "22247"
   orchestra: []
   replacements: []
 box_office:
@@ -244,6 +297,7 @@ The Nervous Set is a 1959 Broadway musical, written by Jay Landesman and Theodor
 | --- | --- |
 | Opened | 1959-05-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-05-30 |
 | Performances | 23 |
 | Intermissions | 1 |
@@ -261,13 +315,16 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Brad | Don Heller |
 | Brad | Richard Hayes |
+| Brad; Irving | Don Heller |
 | Bummy Carwell | Larry Hagman |
+| Bunny Carwell | Larry Hagman |
 | Customer | Barry Primus |
 | Danny | Tom Aldredge |
 | Danny's Girl | Elvira Pallas |
 | Henry Calhoun | David Sallade |
 | Jan | Tani Seitz |
 | Joan | Arlene Corwin |
+| Katherine Sloan-Wittiker; Landlady | Florence Gassner |
 | Landlady | Florence Gassner |
 | Max the Millionaire | Gerald Hiken |
 | Rejected Boy | Zale Kessler |
@@ -281,10 +338,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Tommy Wolf |
 | composer | Tommy Wolf |
 | lyricist | Fran Landesman |
 | musical director | Tommy Wolf |
@@ -293,18 +355,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Theodore J Flicker |
 | director | Theodore J Flicker |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Paul Morrison |
 | costume designer | Theoni Vachlioti Aldredge |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Richard Horner |
+| Press Representative | Dorothy Ross |
+| Producer | Robert Lantz |
 | general manager | Richard Horner |
 | press representative | Dorothy Ross |
 | producer | Robert Lantz |
@@ -313,6 +382,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Sallade |
+| Production Manager | Walter Neal |
+| Stage Manager | Allan Mankoff |
 | assistant stage manager | David Sallade |
 | production manager | Walter Neal |
 | stage manager | Allan Mankoff |
@@ -325,6 +397,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel | Jay Landesman |
+| Book | Jay Landesman, Theodore J Flicker |
+| Lyrics | Fran Landesman |
+| Music | Tommy Wolf |
+| Music Arrangements | Tommy Wolf |
 | bookwriter | Jay Landesman |
 | source material (based on novel) | Jay Landesman |
 

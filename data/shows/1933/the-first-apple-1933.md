@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-12-27"
-  closing: null
+  closing: "1934-02-01"
 counts:
   previews: null
   performances: 53
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1933-12-27"
-      end: null
+      end: "1934-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Archie Glenn"
+      performer: "H Dudley Hawley"
+      person_id: "42570"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,12 +108,23 @@ people:
       role: "director (staging)"
       name: "Bela Blau"
       person_id: "9015"
+    - department: "direction"
+      role: "Staging"
+      name: "Bela Blau"
+      person_id: "9015"
     - department: "design"
       role: "scenic designer"
       name: "Arthur P Segal"
       person_id: "7223"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Arthur P Segal"
+      person_id: "7223"
   producers:
     - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
   crew: []
@@ -145,7 +163,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -167,7 +184,7 @@ sources:
 
 # The First Apple
 
-*Original play · opened 27 December 1933 at the Booth Theatre (Broadway), New York*
+*Original play · opened 27 December 1933 at the Booth Theatre, New York*
 
 ## Run
 
@@ -175,12 +192,13 @@ sources:
 | --- | --- |
 | Opened | 1933-12-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-02-01 |
 | Performances | 53 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -190,6 +208,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Archie Glenn | H Dudley Hawley |
 | Archy Glenn | Dudley Hawley |
 | Calvin Barrow | Albert Van Dekker |
 | Evangeline Carson | Nana Bryant |
@@ -206,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -214,18 +237,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Bela Blau |
 | director (staging) | Bela Blau |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Arthur P Segal |
 | scenic designer | Arthur P Segal |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Shubert |
 | producer | Lee Shubert |
 
 ## Stage Crew
@@ -240,6 +266,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lynn Starling |
 | playwright | Lynn Starling |
 
 ## Box Office
@@ -260,7 +287,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

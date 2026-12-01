@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-05-10"
   opening: "1971-05-26"
   closing: "1972-06-24"
 counts:
-  previews: null
+  previews: 16
   performances: 453
   intermissions: 0
 runtime_minutes: null
@@ -156,12 +156,175 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Sandy Baron"
+      person_id: "98528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General; Judges; Mr. Wollenstein; Photographer; Plainclothesman; Sherman Hart; Vampire Priest"
+      performer: "Joe Silver"
+      person_id: "56509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arty; Hitler; Igor; Photographer; Southern Gentleman"
+      performer: "Johnny Armen"
+      person_id: "58904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cop; Juan; Primitive Drummer; Snoopy"
+      performer: "Marker Bloomst"
+      person_id: "74856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nod Out; Sailor; Trumpet"
+      performer: "Vaughn De Forest"
+      person_id: "106757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucille; Matron; Mema; R.C. Lady; Sister Theophane; Southern Lady; Stripper"
+      performer: "Jeannette Ertelt"
+      person_id: "54078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Life\" Reporter; Bass; Cop"
+      performer: "Ernie Furtado"
+      person_id: "31642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nod Out; Trombone"
+      performer: "John Gordon"
+      person_id: "57574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernie; Interviewer; Kiki; Student"
+      performer: "Paul Lieber"
+      person_id: "87783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "D.A.; Eichman; Lenny's Lawyer; Old Leper; Piano"
+      performer: "Warren Meyers"
+      person_id: "109532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nod Out; Reeds; Sailor"
+      performer: "Ron Odrich"
+      person_id: "95666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in Wheel Chair; Little Girl at Pool; Primitive Daughter"
+      performer: "Jody Oliver"
+      person_id: "56208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl Without I.D. Card; Mrs. Hart; Secretary; Singer; Stripper"
+      performer: "Melody Santangelo"
+      person_id: "78134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cop; Drums"
+      performer: "Bill Smith"
+      person_id: "11280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blah, blah Judge; Clubowner; D.A.; Ike; Lenny's Father; Photographer; Primitive Father"
+      performer: "Robert Weil"
+      person_id: "94978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop; Chinese Waiter; Cop; Sophie Tucker; Witch Doctor"
+      performer: "James Wigfall"
+      person_id: "52301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy Woman; Phone Operator; Primitive Daughter; Sally"
+      performer: "Erica Yohn"
+      person_id: "31315"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lenny Bruce"
+      performer: "Johnny Armen"
+      person_id: "58904"
+      covers: null
+      start: null
+      end: null
+    - character: "Girl Without I.D. Card; Gypsy Woman; Mrs. Hart; Phone Operator; Primitve Mother; Sally; Secretary; Singer; Stripper"
+      performer: "Jeannette Ertelt"
+      person_id: "54078"
+      covers: null
+      start: null
+      end: null
+    - character: "Arty; Hitler; Igor; Photographer; Southern Gentleman"
+      performer: "Paul Lieber"
+      person_id: "87783"
+      covers: null
+      start: null
+      end: null
+    - character: "Bishop; Blah, blah Judge; Chinese Waiter; Clubowner; Cop; D.A.; Ike; Lenny's Father; Photographer; Primitive Father; Sophie Tucker; Witch Doctor"
+      performer: "Warren Meyers"
+      person_id: "109532"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucille; Matron; Mema; R.C. Lady; Rusty; Sister Theophane; Southern Lady; Stripper"
+      performer: "Melody Santangelo"
+      person_id: "78134"
+      covers: null
+      start: null
+      end: null
+    - character: "General; Judges; Mr. Wollenstein; Photographer; Plainclothesman; Sherman Hart; Vampire Priest"
+      performer: "Robert Weil"
+      person_id: "94978"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Tom O'Horgan"
+      person_id: "105542"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Tom O'Horgan"
+      person_id: "105542"
+    - department: "direction"
+      role: "Director"
       name: "Tom O'Horgan"
       person_id: "105542"
     - department: "design"
@@ -176,6 +339,18 @@ people:
       role: "scenic designer"
       name: "Robin Wagner"
       person_id: "95189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "executive producer"
       name: "Ivor David Balding"
@@ -183,6 +358,21 @@ people:
     - role: "producer"
       name: "Marvin Worth"
       person_id: "75496"
+    - role: "Producer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - role: "Producer"
+      name: "Marvin Worth"
+      person_id: "75496"
+    - role: "Producer"
+      name: "Michael Butler"
+      person_id: "78509"
+    - role: "Producer"
+      name: "L.B. Co."
+      person_id: "pbp-lbco"
+    - role: "Executive Producer"
+      name: "Ivor David Balding"
+      person_id: "49159"
   crew:
     - role: "first assistant stage manager"
       name: "Frank Marino"
@@ -199,12 +389,101 @@ people:
     - role: "assistant stage manager"
       name: "Victor Lipari"
       person_id: "107199"
+    - role: "Production Manager"
+      name: "Richard Scanga"
+      person_id: "93122"
+    - role: "Production Stage Manager"
+      name: "Galen McKinley"
+      person_id: "37554"
+    - role: "Stage Manager"
+      name: "Marker Bloomst"
+      person_id: "74856"
+    - role: "Production Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
+    - role: "Production Stage Manager"
+      name: "Nicholas Russiyan"
+      person_id: "84610"
+    - role: "First Assistant Stage Manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "Assistant Stage Manager"
+      name: "Victor Lipari"
+      person_id: "107199"
   orchestra:
     - instrument: "assistant to mr. o'horgan"
       performer: "Harvey Milk"
       person_id: "44588"
       chair: null
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Paul Lieber"
+      person_id: "87783"
+      character: "Arty; Hitler; Igor; Photographer; Radio Announcer; Southern Gentleman"
+    - role: "Replacement Performer"
+      name: "Jeannette Ertelt"
+      person_id: "54078"
+      character: "Aunt Mema; Catholic Lady; Nurse"
+    - role: "Replacement Performer"
+      name: "Ernie Furtado"
+      person_id: "31642"
+      character: "Bishop; Blah, blah Judge; Chinese Waiter; Clubowner; Cop; D.A.; Eichman; General; Ike; Judges; Lenny's Father; Lenny's Lawyer; Mr. Wollenstein; Photographer; Piano; Plainclothesman; Sherman Hart; Vampire Priest; Witch Doctor"
+    - role: "Replacement Performer"
+      name: "Robert Molock"
+      person_id: "94559"
+      character: "Bishop; Chinese Waiter; Cop; Witch Doctor; Blah, blah Judge; Clubowner; D.A.; Ike; Lenny's Father; Photographer; Primitive Father"
+    - role: "Replacement Performer"
+      name: "James Wigfall"
+      person_id: "52301"
+      character: "Blah, blah Judge; Clubowner; D.A.; Ike; Lenny's Father; Photographer"
+    - role: "Replacement Performer"
+      name: "Bob Keller"
+      person_id: "12049"
+      character: "Clarinet; Flute; Nod Out; Saxophone"
+    - role: "Replacement Performer"
+      name: "John Gordon"
+      person_id: "57574"
+      character: "Clarinet; Flute; Nod Out; Saxophone; Trumpet"
+    - role: "Replacement Performer"
+      name: "Adam Smith"
+      person_id: "pbp-adamsmith"
+      character: "Cop; Drums"
+    - role: "Replacement Performer"
+      name: "Frank Marino"
+      person_id: "35723"
+      character: "Cop; Juan; Primitive Drummer"
+    - role: "Replacement Performer"
+      name: "Marker Bloomst"
+      person_id: "74856"
+      character: "Cop; Juan; Primitive Drummer"
+    - role: "Replacement Performer"
+      name: "Victor Lipari"
+      person_id: "107199"
+      character: "Cop; Juan; Primitive Drummer; \"Life\" Reporter; Arty; Bass; Cop; Ernie; Hitler; Igor; Interviewer; Nod Out; Photographer; Southern Gentleman; Trombone"
+    - role: "Replacement Performer"
+      name: "Ted Schwartz"
+      person_id: "103274"
+      character: "Ernie; Interviewer; Lenny Bruce"
+    - role: "Replacement Performer"
+      name: "Frank Spieser"
+      person_id: "pbp-frankspieser"
+      character: "Ernie; Interviewer; Lenny Bruce"
+    - role: "Replacement Performer"
+      name: "Mary Mendum"
+      person_id: "pbp-marymendum"
+      character: "Girl Without I.D. Card; Mrs. Hart; Secretary; Singer; Stripper; Girl in Wheel Chair; Rusty"
+    - role: "Replacement Performer"
+      name: "Penelope Milford"
+      person_id: "88754"
+      character: "Girl in Wheel Chair; Girl Without I.D. Card; Lucille; Matron; Mema; Mrs. Hart; R.C. Lady; Secretary; Singer; Sister Theophane; Southern Lady; Stripper"
+    - role: "Replacement Performer"
+      name: "Paula Kauffman"
+      person_id: "88140"
+      character: "Girl in Wheel Chair; Girl Without I.D. Card; Lucille; Matron; Mema; Mrs. Hart; R.C. Lady; Secretary; Singer; Southern Lady; Stripper"
+    - role: "Replacement Performer"
+      name: "Erica Yohn"
+      person_id: "31315"
+      character: "Lenny's Mother Sadie Kitchenberg alias Sally Marr"
 box_office:
   source: null
   first_week: null
@@ -264,11 +543,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -305,7 +581,8 @@ The play's narrative is structured around controversial stand-up comedian Lenny 
 | Field | Value |
 | --- | --- |
 | Opened | 1971-05-26 |
-| Previewed from | — |
+| Previewed from | 1971-05-10 |
+| Previews | 16 |
 | Closed | 1972-06-24 |
 | Performances | 453 |
 | Intermissions | 0 |
@@ -322,12 +599,28 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Life" Reporter | Ernie Furtado |
+| "Life" Reporter; Bass; Cop | Ernie Furtado |
+| Arty; Hitler; Igor; Photographer; Southern Gentleman | Johnny Armen |
+| Bishop; Chinese Waiter; Cop; Sophie Tucker; Witch Doctor | James Wigfall |
+| Blah, blah Judge; Clubowner; D.A.; Ike; Lenny's Father; Photographer; Primitive Father | Robert Weil |
 | Chinese Waiter | James Wigfall |
+| Cop; Drums | Bill Smith |
+| Cop; Juan; Primitive Drummer; Snoopy | Marker Bloomst |
 | D.A. | Warren Meyers |
+| D.A.; Eichman; Lenny's Lawyer; Old Leper; Piano | Warren Meyers |
 | Drums | Bill Smith |
+| Ernie; Interviewer; Kiki; Student | Paul Lieber |
+| General; Judges; Mr. Wollenstein; Photographer; Plainclothesman; Sherman Hart; Vampire Priest | Joe Silver |
+| Girl in Wheel Chair; Little Girl at Pool; Primitive Daughter | Jody Oliver |
+| Girl Without I.D. Card; Mrs. Hart; Secretary; Singer; Stripper | Melody Santangelo |
+| Gypsy Woman; Phone Operator; Primitive Daughter; Sally | Erica Yohn |
 | Kiki | Paul Lieber |
 | Lenny Bruce | Cliff Gorman |
+| Lucille; Matron; Mema; R.C. Lady; Sister Theophane; Southern Lady; Stripper | Jeannette Ertelt |
 | Matron | Jeannette Ertelt |
+| Nod Out; Reeds; Sailor | Ron Odrich |
+| Nod Out; Sailor; Trumpet | Vaughn De Forest |
+| Nod Out; Trombone | John Gordon |
 | Phone Operator | Erica Yohn |
 | Photographer | Joe Silver |
 | Photographer | Robert Weil |
@@ -339,27 +632,63 @@ No pre-Broadway engagement recorded.
 | Stripper | Melody Santangelo |
 | Trombone | John Gordon |
 | Trumpet | Vaughn De Forest |
+| Unnamed role | Sandy Baron |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arty; Hitler; Igor; Photographer; Southern Gentleman | Paul Lieber | Understudy/Swing |
+| Bishop; Blah, blah Judge; Chinese Waiter; Clubowner; Cop; D.A.; Ike; Lenny's Father; Photographer; Primitive Father; Sophie Tucker; Witch Doctor | Warren Meyers | Understudy/Swing |
+| General; Judges; Mr. Wollenstein; Photographer; Plainclothesman; Sherman Hart; Vampire Priest | Robert Weil | Understudy/Swing |
+| Girl Without I.D. Card; Gypsy Woman; Mrs. Hart; Phone Operator; Primitve Mother; Sally; Secretary; Singer; Stripper | Jeannette Ertelt | Understudy/Swing |
+| Lenny Bruce | Johnny Armen | Understudy/Swing |
+| Lucille; Matron; Mema; R.C. Lady; Rusty; Sister Theophane; Southern Lady; Stripper | Melody Santangelo | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arty; Hitler; Igor; Photographer; Radio Announcer; Southern Gentleman | Paul Lieber | Replacement Performer |
+| Aunt Mema; Catholic Lady; Nurse | Jeannette Ertelt | Replacement Performer |
+| Bishop; Blah, blah Judge; Chinese Waiter; Clubowner; Cop; D.A.; Eichman; General; Ike; Judges; Lenny's Father; Lenny's Lawyer; Mr. Wollenstein; Photographer; Piano; Plainclothesman; Sherman Hart; Vampire Priest; Witch Doctor | Ernie Furtado | Replacement Performer |
+| Bishop; Chinese Waiter; Cop; Witch Doctor; Blah, blah Judge; Clubowner; D.A.; Ike; Lenny's Father; Photographer; Primitive Father | Robert Molock | Replacement Performer |
+| Blah, blah Judge; Clubowner; D.A.; Ike; Lenny's Father; Photographer | James Wigfall | Replacement Performer |
+| Clarinet; Flute; Nod Out; Saxophone | Bob Keller | Replacement Performer |
+| Clarinet; Flute; Nod Out; Saxophone; Trumpet | John Gordon | Replacement Performer |
+| Cop; Drums | Adam Smith | Replacement Performer |
+| Cop; Juan; Primitive Drummer | Frank Marino | Replacement Performer |
+| Cop; Juan; Primitive Drummer | Marker Bloomst | Replacement Performer |
+| Cop; Juan; Primitive Drummer; "Life" Reporter; Arty; Bass; Cop; Ernie; Hitler; Igor; Interviewer; Nod Out; Photographer; Southern Gentleman; Trombone | Victor Lipari | Replacement Performer |
+| Ernie; Interviewer; Lenny Bruce | Ted Schwartz | Replacement Performer |
+| Ernie; Interviewer; Lenny Bruce | Frank Spieser | Replacement Performer |
+| Girl Without I.D. Card; Mrs. Hart; Secretary; Singer; Stripper; Girl in Wheel Chair; Rusty | Mary Mendum | Replacement Performer |
+| Girl in Wheel Chair; Girl Without I.D. Card; Lucille; Matron; Mema; Mrs. Hart; R.C. Lady; Secretary; Singer; Sister Theophane; Southern Lady; Stripper | Penelope Milford | Replacement Performer |
+| Girl in Wheel Chair; Girl Without I.D. Card; Lucille; Matron; Mema; Mrs. Hart; R.C. Lady; Secretary; Singer; Southern Lady; Stripper | Paula Kauffman | Replacement Performer |
+| Lenny's Mother Sadie Kitchenberg alias Sally Marr | Erica Yohn | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Tom O'Horgan |
 | composer (incidental music) | Tom O'Horgan |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Tom O'Horgan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Randy Barcelo |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Robin Wagner |
 | costume designer | Randy Barcelo |
 | lighting designer | Jules Fisher |
 | scenic designer | Robin Wagner |
@@ -368,6 +697,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Executive Producer | Ivor David Balding |
+| General Manager | James Walsh |
+| General Press Representative | Gifford / Wallace, Inc. |
+| Producer | Jules Fisher, L.B. Co., Marvin Worth, Michael Butler |
 | advertising | Fred Golden |
 | executive producer | Ivor David Balding |
 | general manager | James Walsh |
@@ -378,6 +712,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Victor Lipari |
+| First Assistant Stage Manager | Frank Marino |
+| Production Manager | Richard Scanga |
+| Production Stage Manager | Galen McKinley, James Bernardi, Nicholas Russiyan |
+| Stage Manager | Marker Bloomst |
 | assistant stage manager | Victor Lipari |
 | first assistant stage manager | Frank Marino |
 | production manager | Richard Scanga |
@@ -394,6 +733,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the life and works of | Lenny Bruce |
+| Writer | Julian Barry |
 | assistant to mr. fisher | Marc B Weiss |
 | assistant to mr. wagner | Robert Yodice |
 | playwright | Julian Barry |
@@ -425,14 +766,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

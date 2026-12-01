@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-09-20"
   opening: "1984-09-25"
   closing: "1984-10-14"
 counts:
-  previews: null
+  previews: 5
   performances: 24
   intermissions: 1
 runtime_minutes: null
@@ -121,7 +121,54 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Daughter"
+      performer: "Evalyn Baron"
+      person_id: "32691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daughter"
+      performer: "Marjorie Berman"
+      person_id: "74322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician Daughter"
+      performer: "Emily Knapp Chatfield"
+      person_id: "30729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician Son"
+      performer: "John S Lionarons"
+      person_id: "58483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah"
+      performer: "Lenka Peterson"
+      person_id: "65965"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Daughter; Sarah"
+      performer: "Eda Seasongood"
+      person_id: "26669"
+      covers: null
+      start: null
+      end: null
+    - character: "Daughter"
+      performer: "Catherine Way"
+      person_id: "15481"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -133,8 +180,32 @@ people:
       role: "orchestrator"
       name: "Michael Fauss"
       person_id: "78652"
+    - department: "music"
+      role: "Musical Director"
+      name: "Barbara Damashek"
+      person_id: "8191"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Fauss"
+      person_id: "78652"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Barbara Damashek"
+      person_id: "8191"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Michael Fauss"
+      person_id: "78652"
     - department: "direction"
       role: "assistant director"
+      name: "Charles Otte"
+      person_id: "16810"
+    - department: "direction"
+      role: "Director"
+      name: "Barbara Damashek"
+      person_id: "8191"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Charles Otte"
       person_id: "16810"
     - department: "design"
@@ -149,8 +220,32 @@ people:
       role: "scenic designer"
       name: "Ursula Belden"
       person_id: "106458"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ursula Belden"
+      person_id: "106458"
+    - department: "design"
+      role: "Costume Design"
+      name: "Elizabeth Palmer"
+      person_id: "29706"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
   producers:
     - role: "producer"
+      name: "Brockman Seawell"
+      person_id: "13047"
+    - role: "Producer"
+      name: "The Denver Center for the Performing Arts"
+      person_id: "pbp-thedenvercenterfortheperformingarts"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
       name: "Brockman Seawell"
       person_id: "13047"
   crew:
@@ -158,6 +253,15 @@ people:
       name: "Bruce A Hoover"
       person_id: "13111"
     - role: "assistant stage manager"
+      name: "Diana M Scott"
+      person_id: "23299"
+    - role: "Assistant Stage Manager"
+      name: "Charles Otte"
+      person_id: "16810"
+    - role: "Production Stage Manager"
+      name: "Bruce A Hoover"
+      person_id: "13111"
+    - role: "Assistant Stage Manager"
       name: "Diana M Scott"
       person_id: "23299"
   orchestra: []
@@ -281,11 +385,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -321,7 +422,8 @@ Quilters is a musical with a book by Molly Newman and Barbara Damashek, and lyri
 | Field | Value |
 | --- | --- |
 | Opened | 1984-09-25 |
-| Previewed from | — |
+| Previewed from | 1984-09-20 |
+| Previews | 5 |
 | Closed | 1984-10-14 |
 | Performances | 24 |
 | Intermissions | 1 |
@@ -338,29 +440,43 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Daughter | Eda Seasongood |
+| Daughter | Evalyn Baron |
 | Daughter | Alma Cuervo |
 | Daughter | Jennifer Parsons |
 | Daughter | Lynn Lobban |
+| Daughter | Marjorie Berman |
 | Daughter | Rosemary McNamara |
 | Musician Daughter | Catherine Way |
+| Musician Daughter | Emily Knapp Chatfield |
 | Musician Daughter | Melanie Sue Harby |
+| Musician Son | John S Lionarons |
 | Musician Son | Joseph A Waterkotte |
 | Performer | Emily Knapp Chatfield |
 | Performer | Evalyn Baron |
 | Performer | John S Lionarons |
 | Performer | Lenka Peterson |
 | Performer | Marjorie Berman |
+| Sarah | Lenka Peterson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Daughter | Catherine Way | Understudy/Swing |
+| Daughter; Sarah | Eda Seasongood | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Barbara Damashek, Michael Fauss |
+| Musical Director | Barbara Damashek, Michael Fauss |
 | lyricist | Barbara Damashek |
 | orchestrator | Michael Fauss |
 
@@ -368,12 +484,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Charles Otte |
+| Director | Barbara Damashek |
 | assistant director | Charles Otte |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Elizabeth Palmer |
+| Lighting Design | Allen Lee Hughes |
+| Scenic Design | Ursula Belden |
 | costume designer | Elizabeth Palmer |
 | lighting designer | Allen Lee Hughes |
 | scenic designer | Ursula Belden |
@@ -382,6 +503,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Susan Bell |
+| General Manager | Robert Buckley Associates |
+| General Press Representative | Patt Dale Associates |
+| Press Representative for Mr. Lawrence | Shirley+Herz+Associates |
+| Producer | Brockman Seawell, The American National Theatre and Academy, The Denver Center for the Performing Arts, The John F. Kennedy Center for the Performing Arts |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Susan Bell |
@@ -393,6 +521,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Charles Otte, Diana M Scott |
+| Production Stage Manager | Bruce A Hoover |
 | assistant stage manager | Diana M Scott |
 | production stage manager | Bruce A Hoover |
 
@@ -404,6 +534,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based upon the book "The Quilters: Women and Domestic Art" | Norma Bradley Allen, Patricia Cooper |
+| Book | Barbara Damashek, Molly Newman |
+| Lyrics | Barbara Damashek |
+| Music | Barbara Damashek |
+| Originally developed and produced | The Denver Center Theatre Company |
+| Photographer | Martha Swope |
 | bookwriter | Molly Newman |
 | production photographer | Martha Swope |
 | theatre owner / operator | Jack Lawrence |
@@ -437,14 +573,12 @@ In the American West, Sarah, a pioneer woman, and six women, who are called her 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

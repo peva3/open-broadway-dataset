@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-11-18"
   opening: "1975-11-25"
   closing: "1976-02-15"
 counts:
-  previews: null
+  previews: 7
   performances: 95
   intermissions: 0
 runtime_minutes: null
@@ -135,7 +135,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Susan Beckerman"
+      performer: "Connie Forslund"
+      person_id: "19449"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sir Percy Shorter"
+      performer: "Leo Leyden"
+      person_id: "66104"
+      covers: null
+      start: null
+      end: null
+    - character: "Dennis; Mr. Purdue; Mr. Shanks"
+      performer: "Tom Everett"
+      person_id: "105378"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Wicksteed; Canon Throbbing"
+      performer: "Stephen D Newman"
+      person_id: "101235"
+      covers: null
+      start: null
+      end: null
+    - character: "Constance Wicksteed; Felicity Rumpers"
+      performer: "Holly Villaire"
+      person_id: "47162"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Rumpers; Mrs. Swabb; Mrs. Wicksteed"
+      performer: "Joyce Worsley"
+      person_id: "60569"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -147,6 +184,14 @@ people:
       role: "choreographer (musical staging)"
       name: "Riggs O'Hara"
       person_id: "93400"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Dunlop"
+      person_id: "35405"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Riggs O'Hara"
+      person_id: "93400"
     - department: "design"
       role: "scenic designer"
       name: "Carl Toms"
@@ -155,10 +200,35 @@ people:
       role: "lighting designer"
       name: "Jennifer Tipton"
       person_id: "54612"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Wig Consultant"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
   producers:
     - role: "producer"
       name: "James M Nederlander"
       person_id: "51839"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Victor Lurie"
+      person_id: "pbp-victorlurie"
+    - role: "Producer"
+      name: "Michael Codron"
+      person_id: "78543"
   crew:
     - role: "production stage manager"
       name: "Frank Bayer"
@@ -166,8 +236,18 @@ people:
     - role: "stage manager"
       name: "Louis Pulvino"
       person_id: "69231"
+    - role: "Production Stage Manager"
+      name: "Frank Bayer"
+      person_id: "35210"
+    - role: "Stage Manager"
+      name: "Louis Pulvino"
+      person_id: "69231"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Tom Everett"
+      person_id: "105378"
+      character: "Mr. Purdue"
 box_office:
   source: null
   first_week: null
@@ -212,11 +292,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -253,7 +330,8 @@ The action revolves around the (generally) thwarted libidos of the principal cha
 | Field | Value |
 | --- | --- |
 | Opened | 1975-11-25 |
-| Previewed from | — |
+| Previewed from | 1975-11-18 |
+| Previews | 7 |
 | Closed | 1976-02-15 |
 | Performances | 95 |
 | Intermissions | 0 |
@@ -284,12 +362,25 @@ No pre-Broadway engagement recorded.
 | Mrs. Wicksteed | Rachel Roberts |
 | Patient | Leo Leyden |
 | Sir Percy Shorter | Ian Trigger |
+| Susan Beckerman | Connie Forslund |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur Wicksteed; Canon Throbbing | Stephen D Newman | Understudy/Swing |
+| Constance Wicksteed; Felicity Rumpers | Holly Villaire | Understudy/Swing |
+| Dennis; Mr. Purdue; Mr. Shanks | Tom Everett | Understudy/Swing |
+| Lady Rumpers; Mrs. Swabb; Mrs. Wicksteed | Joyce Worsley | Understudy/Swing |
+| Sir Percy Shorter | Leo Leyden | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mr. Purdue | Tom Everett | Replacement Performer |
 
 ## Music
 
@@ -299,6 +390,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Dunlop |
+| Musical Staging | Riggs O'Hara |
 | choreographer (musical staging) | Riggs O'Hara |
 | director | Frank Dunlop |
 
@@ -306,6 +399,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carl Toms |
+| Lighting Design | Jennifer Tipton |
+| Scenic Design | Carl Toms |
+| Wig Consultant | Paul Huntley |
 | lighting designer | Jennifer Tipton |
 | scenic designer | Carl Toms |
 
@@ -313,6 +410,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Casting | Feuer &amp; Ritzer |
+| Company Manager | James Turner |
+| General Manager | Nelle Nugent |
+| General Press Representative | Marilynn LeVine, Michael Alpert |
+| Press Representative | Joshua Ellis |
+| Producer | James M Nederlander, Michael Codron, Victor Lurie |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Feuer  Ritzer |
 | company manager | James Turner |
@@ -325,6 +429,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frank Bayer |
+| Stage Manager | Louis Pulvino |
 | production stage manager | Frank Bayer |
 | stage manager | Louis Pulvino |
 
@@ -336,6 +442,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Dorothea Freitag |
+| Music Contractor | Seymour Red Press |
+| Musician | Dorothea Freitag, Judith Martin, Roberta Hankin |
+| Writer | Alan Bennett |
 | music contractor | Seymour Press |
 | musician | Judith Martin |
 | playwright | Alan Bennett |
@@ -368,14 +478,12 @@ Act Two continues the action from the same point. Lady Rumpers removes Felicity,
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-05-13"
   opening: "1980-05-19"
   closing: "1980-08-17"
 counts:
-  previews: null
+  previews: 8
   performances: 104
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1980-05-19"
       end: "1980-08-17"
@@ -172,12 +172,28 @@ people:
       role: "orchestrator"
       name: "Richard Bellis"
       person_id: "92512"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Richard Bellis"
+      person_id: "92512"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Milton Setzer"
+      person_id: "80137"
     - department: "direction"
       role: "assistant to the director"
       name: "Betty Brawley"
       person_id: "10500"
     - department: "direction"
       role: "director"
+      name: "Kevin Carlisle"
+      person_id: "63606"
+    - department: "direction"
+      role: "Director"
+      name: "Kevin Carlisle"
+      person_id: "63606"
+    - department: "direction"
+      role: "Choreographer"
       name: "Kevin Carlisle"
       person_id: "63606"
     - department: "design"
@@ -192,15 +208,43 @@ people:
       role: "costume designer"
       name: "Winn Morton"
       person_id: "111991"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Costume Design"
+      name: "Winn Morton"
+      person_id: "111991"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Magic Production Designer"
+      name: "Jack Hart"
+      person_id: "50311"
   producers:
     - role: "producer"
       name: "Inc. Columbia Artist Theatricals"
       person_id: "19391"
+    - role: "Producer"
+      name: "The Columbia Concerts Corporation"
+      person_id: "pbp-thecolumbiaconcertscorporation"
+    - role: "Producer"
+      name: "Blackstone Magik Enterprises, inc."
+      person_id: "pbp-blackstonemagikenterprisesinc"
   crew:
     - role: "production stage manager"
       name: "Sam Clester"
       person_id: "98058"
     - role: "assistant stage manager"
+      name: "Stephen Nimmer"
+      person_id: "101356"
+    - role: "Production Stage Manager"
+      name: "Sam Clester"
+      person_id: "98058"
+    - role: "Assistant Stage Manager"
       name: "Stephen Nimmer"
       person_id: "101356"
   orchestra: []
@@ -238,7 +282,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -258,19 +301,20 @@ sources:
 
 # Blackstone!
 
-*Original production · opened 19 May 1980 at the Majestic Theatre (Broadway), New York*
+*Original production · opened 19 May 1980 at the Majestic Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1980-05-19 |
-| Previewed from | — |
+| Previewed from | 1980-05-13 |
+| Previews | 8 |
 | Closed | 1980-08-17 |
 | Performances | 104 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -306,10 +350,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Richard Bellis |
+| Musical Supervisor | Milton Setzer |
 | composer (additional music) | Michael Valente |
 | conductor | Milton Setzer |
 | orchestrator | Richard Bellis |
@@ -318,6 +368,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Kevin Carlisle |
+| Director | Kevin Carlisle |
 | assistant to the director | Betty Brawley |
 | director | Kevin Carlisle |
 
@@ -325,6 +377,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Winn Morton |
+| Lighting Design | Martin Aronstein |
+| Magic Production Designer | Jack Hart |
+| Scenic Design | Peter Wolf |
 | costume designer | Winn Morton |
 | lighting designer | Martin Aronstein |
 | magic (production designer) | Jack Hart |
@@ -333,6 +389,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Alpert  LeVine |
+| Producer | Blackstone Magik Enterprises, inc., The Columbia Concerts Corporation |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Hans Hortig |
 | general manager | Inc. Theatre Now |
@@ -343,6 +403,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Stephen Nimmer |
+| Production Stage Manager | Sam Clester |
 | assistant stage manager | Stephen Nimmer |
 | production stage manager | Sam Clester |
 
@@ -354,6 +416,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Music | Michael Valenti |
+| Animal Trainer | Fess Reynolds, Paul Reynolds |
+| Conducted | Milton Setzer |
+| Illusion Supervisor | Bill Smith |
+| Magic Direction | Charles Reynolds |
+| Manager | Hans Hortig |
+| Photographer | Ken Howard |
+| Production Supervisor | Jackie Schrock |
 | magic (direction) | Charles Reynolds |
 | production photographer | Ken Howard |
 | production supervisor | Jackie Schrock |
@@ -378,7 +448,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

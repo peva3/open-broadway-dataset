@@ -100,10 +100,35 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Richard Longman"
+      person_id: "92928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Callifer"
+      performer: "Stanley Lemin"
+      person_id: "pbp-stanleylemin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Callifer"
+      performer: "Dame Sybil Thorndike"
+      person_id: "pbp-damesybilthorndike"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Carmen Capalbo"
+      person_id: "14604"
     - department: "design"
       role: "costume designer"
       name: "Patricia Zipprodt"
@@ -116,8 +141,26 @@ people:
       role: "scenic designer"
       name: "William Pitkin"
       person_id: "111320"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Pitkin"
+      person_id: "111320"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
+      name: "Stanley Chase"
+      person_id: "100854"
+    - role: "Producer"
+      name: "Carmen Capalbo"
+      person_id: "14604"
+    - role: "Producer"
       name: "Stanley Chase"
       person_id: "100854"
   crew:
@@ -125,6 +168,12 @@ people:
       name: "Gene Perlowin"
       person_id: "38015"
     - role: "stage manager"
+      name: "Rome Smith"
+      person_id: "95584"
+    - role: "Production Stage Manager"
+      name: "Gene Perlowin"
+      person_id: "38015"
+    - role: "Stage Manager"
       name: "Rome Smith"
       person_id: "95584"
   orchestra: []
@@ -244,6 +293,7 @@ The Potting Shed is a 1957 play by Graham Greene in three acts. The psychologica
 | --- | --- |
 | Opened | 1957-01-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-06-01 |
 | Performances | 143 |
 | Intermissions | 0 |
@@ -265,10 +315,13 @@ No pre-Broadway engagement recorded.
 | Dr. Kruezer | Rudolph Weiss |
 | Father William Callifer | Frank Conroy |
 | James Callifer | Robert Flemyng |
+| John Callifer | Stanley Lemin |
 | Miss Connolly | Joan Croydon |
 | Mrs. Callifer | Sybil Thorndike |
+| Mrs. Callifer | Dame Sybil Thorndike |
 | Mrs. Potter | Eda Heinemann |
 | Sara Callifer | Leueen MacGrath |
+| Unnamed role | Richard Longman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -276,18 +329,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Carmen Capalbo |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Lighting Design | Peggy Clark |
+| Scenic Design | William Pitkin |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Peggy Clark |
 | scenic designer | William Pitkin |
@@ -296,6 +358,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Norman Maibaum |
+| Press Representative | Bill Doll, Bob Ullman |
+| Producer | Carmen Capalbo, Stanley Chase |
 | press representative | Robert Ullman |
 | producer | Stanley Chase |
 
@@ -303,6 +368,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Gene Perlowin |
+| Stage Manager | Rome Smith |
 | production stage manager | Gene Perlowin |
 | stage manager | Rome Smith |
 
@@ -314,6 +381,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Graham Greene |
 | playwright | Graham Greene |
 
 ## Box Office

@@ -191,6 +191,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fourth Malcombe"
+      performer: "Joseph West"
+      person_id: "pbp-josephwest"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,8 +206,16 @@ people:
       role: "director"
       name: "Myron E Sattler"
       person_id: "83157"
+    - department: "direction"
+      role: "Director"
+      name: "Myron E Sattler"
+      person_id: "83157"
     - department: "design"
       role: "scenic designer"
+      name: "Lionel Gersten Field"
+      person_id: "67942"
+    - department: "design"
+      role: "Scenic Design"
       name: "Lionel Gersten Field"
       person_id: "67942"
   producers:
@@ -208,6 +223,9 @@ people:
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Producer"
       name: "Walter Hartwig"
       person_id: "109098"
   crew: []
@@ -275,6 +293,7 @@ sources:
 | --- | --- |
 | Opened | 1930-05-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-05-06 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -300,6 +319,7 @@ No pre-Broadway engagement recorded.
 | First Malcombe | G Cohn |
 | First Prisoner | Ben Henring |
 | Fourth Malcombe | "ii" Joseph West |
+| Fourth Malcombe | Joseph West |
 | Fourth Prisoner | Harry Singer |
 | Guard | Charles H Weissenbach |
 | Guard | Gilbert D Muhlfelder |
@@ -320,6 +340,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -328,18 +352,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Myron E Sattler |
 | director | Myron E Sattler |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lionel Gersten Field |
 | scenic designer | Lionel Gersten Field |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Walter Hartwig |
 | producer | Walter Hartwig |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -355,6 +382,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | The Manhattan Little Theatre Club, Inc. |
+| Writer | Maxine Finsterwald |
 | playwright | Maxine Finsterwald |
 
 ## Box Office

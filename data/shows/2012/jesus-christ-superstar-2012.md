@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2012-03-01"
   opening: "2012-03-22"
   closing: "2012-07-01"
 counts:
-  previews: null
+  previews: 24
   performances: 116
   intermissions: 0
 runtime_minutes: null
@@ -220,7 +220,129 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jesus Christ"
+      performer: "Paul Alexander Nolan"
+      person_id: "87418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pontius Pilate"
+      performer: "Tom Hewitt"
+      person_id: "105440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary (Martha's Sister)"
+      performer: "Jacqueline Burtney"
+      person_id: "50933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jonah"
+      performer: "Nick Cartell"
+      person_id: "84648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matthew/High Priest"
+      performer: "Mark Cassius"
+      person_id: "74599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James the Lesser/Priest"
+      performer: "Jeremy Kushnier"
+      person_id: "54739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha/Maid by the Fire"
+      performer: "Melissa O’Neil"
+      person_id: "78111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phillip/Soldier with Bullwhip"
+      performer: "Jonathan Winsby"
+      person_id: "59222"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Jesus Christ; Judas Iscariot; Annas"
+      performer: "Nick Cartell"
+      person_id: "84648"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Krista Leis"
+      person_id: "64123"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Matthew Rossoff"
+      person_id: "76763"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Pontius Pilate; King Herod; Caiaphas"
+      performer: "Matt Stokes"
+      person_id: "pbp-mattstokes"
+      covers: null
+      start: null
+      end: null
+    - character: "Jesus Christ; Judas Iscariot; Pontius Pilate"
+      performer: "Jeremy Kushnier"
+      person_id: "54739"
+      covers: null
+      start: null
+      end: null
+    - character: "Jesus Christ"
+      performer: "Jonathan Winsby"
+      person_id: "59222"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Magdalene"
+      performer: "Kaylee Harwood"
+      person_id: "62918"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Magdalene"
+      performer: "Melissa O’Neil"
+      person_id: "78111"
+      covers: null
+      start: null
+      end: null
+    - character: "Pontius Pilate; Caiaphas"
+      performer: "Sandy Winsby"
+      person_id: "98565"
+      covers: null
+      start: null
+      end: null
+    - character: "King Herod"
+      performer: "Mike Nadajewski"
+      person_id: "79624"
+      covers: null
+      start: null
+      end: null
+    - character: "Annas"
+      performer: "Mark Cassius"
+      person_id: "74599"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -244,6 +366,22 @@ people:
       role: "lyricist"
       name: "Tim Rice"
       person_id: "104990"
+    - department: "music"
+      role: "Music Director"
+      name: "Rick Fox"
+      person_id: "93321"
+    - department: "music"
+      role: "Conductor"
+      name: "Rick Fox"
+      person_id: "93321"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matt Gallagher"
+      person_id: "76580"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Sonny Paladino"
+      person_id: "100565"
     - department: "direction"
       role: "associate choreographer"
       name: "Bradley Rapier"
@@ -268,6 +406,34 @@ people:
       role: "assistant choreographer"
       name: "Marc Kimelman"
       person_id: "72016"
+    - department: "direction"
+      role: "Director"
+      name: "Des McAnuff"
+      person_id: "23162"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lisa Shriver"
+      person_id: "68054"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Bradley \"Shooz\" Rapier"
+      person_id: "pbp-bradleyshoozrapier"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Lezlie Wade"
+      person_id: "67097"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Marc Kimelman"
+      person_id: "72016"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Daniel Levinson"
+      person_id: "20983"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Jessica Ludwig"
+      person_id: "55182"
     - department: "design"
       role: "lighting designer"
       name: "Howell Binkley"
@@ -292,6 +458,70 @@ people:
       role: "associate set designer"
       name: "Steven C Kemp"
       person_id: "101634"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Steven Kemp"
+      person_id: "pbp-stevenkemp"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Katie Irish"
+      person_id: "62761"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Andrew Keister"
+      person_id: "4733"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Brandon Kleiman"
+      person_id: "pbp-brandonkleiman"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Angrette McCloskey"
+      person_id: "pbp-angrettemccloskey"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Dustin O'Neill"
+      person_id: "25955"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Angela Kahler"
+      person_id: "pbp-angelakahler"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Jana Hoglund"
+      person_id: "52443"
+    - department: "design"
+      role: "Assistant Video Designer"
+      name: "Davida Tkach"
+      person_id: "pbp-davidatkach"
   producers:
     - role: "producer"
       name: "Dodger Properties"
@@ -302,9 +532,147 @@ people:
     - role: "producer (original)"
       name: "The+Stratford+Shakespeare+Festival"
       person_id: "103927"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Producer"
+      name: "LW Entertainment"
+      person_id: "pbp-lwentertainment"
+    - role: "Producer"
+      name: "Latitude Link"
+      person_id: "pbp-latitudelink"
+    - role: "Producer"
+      name: "Kevin and Tamara Kinsella"
+      person_id: "pbp-kevinandtamarakinsella"
+    - role: "Producer"
+      name: "The Pelican Group"
+      person_id: "pbp-thepelicangroup"
+    - role: "Producer"
+      name: "Anita Waxman"
+      person_id: "5162"
+    - role: "Producer"
+      name: "Joe &amp; Dan Corcoran"
+      person_id: "pbp-joeampdancorcoran"
+    - role: "Producer"
+      name: "Allan Detsky"
+      person_id: "pbp-allandetsky"
+    - role: "Producer"
+      name: "Howard Sokolowski"
+      person_id: "pbp-howardsokolowski"
+    - role: "Producer"
+      name: "David Kassie"
+      person_id: "pbp-davidkassie"
+    - role: "Producer"
+      name: "Jacki Barlia Florin"
+      person_id: "50779"
+    - role: "Producer"
+      name: "Adam Blanshay"
+      person_id: "pbp-adamblanshay"
+    - role: "Producer"
+      name: "Lily Fan"
+      person_id: "pbp-lilyfan"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Rich/Caudwell"
+      person_id: "pbp-richcaudwell"
+    - role: "Producer"
+      name: "Chunsoo Shin"
+      person_id: "18242"
+    - role: "Producer"
+      name: "Roger Coleman"
+      person_id: "pbp-rogercoleman"
+    - role: "Producer"
+      name: "TheatreDreams, Inc."
+      person_id: "pbp-theatredreamsinc"
+    - role: "Original Producer"
+      name: "The+Stratford+Shakespeare+Festival"
+      person_id: "103927"
+    - role: "Associate Producer"
+      name: "Lauren Mitchell"
+      person_id: "65083"
+    - role: "Associate Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Executive Producer"
+      name: "Sally Campbell Morse"
+      person_id: "97900"
+  crew:
+    - role: "Production Manager"
+      name: "Jeff Parvin"
+      person_id: "54211"
+    - role: "Production Stage Manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "Stage Manager"
+      name: "Brian Scott"
+      person_id: "12947"
+    - role: "Assistant Stage Manager"
+      name: "Kelly A Martindale"
+      person_id: "63068"
+  orchestra:
+    - instrument: "Piano/Organ"
+      performer: "Rick Fox"
+      person_id: "93321"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Matt Gallagher"
+      person_id: "76580"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Sonny Paladino"
+      person_id: "100565"
+      chair: null
+    - instrument: "Bass"
+      performer: "Francisco Centeno"
+      person_id: "35115"
+      chair: null
+    - instrument: "Drums"
+      performer: "Clint de Ganon"
+      person_id: "19149"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kate Dennis"
+      person_id: "pbp-katedennis"
+      chair: null
+    - instrument: "French Horn"
+      performer: "William De Vos"
+      person_id: "110484"
+      chair: null
+    - instrument: "Guitar 1"
+      performer: "Kevin Ramessar"
+      person_id: "pbp-kevinramessar"
+      chair: null
+    - instrument: "Guitar 2"
+      performer: "Larry Saltzman"
+      person_id: "64790"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Joe Passaro"
+      person_id: "56456"
+      chair: null
+    - instrument: "Reeds"
+      performer: "David Mann"
+      person_id: "22032"
+      chair: null
+    - instrument: "Trombone/Tuba"
+      performer: "Nathan Mayland"
+      person_id: "pbp-nathanmayland"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dave Trigg"
+      person_id: "21456"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jeff Wilfore"
+      person_id: "pbp-jeffwilfore"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Leo Ash Evens"
+      person_id: "66032"
+      character: "Phillip/Soldier with Bullwhip"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2012-03-04"
@@ -453,13 +821,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -497,7 +860,8 @@ Initially unable to get backing for a stage production, the composers released t
 | Field | Value |
 | --- | --- |
 | Opened | 2012-03-22 |
-| Previewed from | — |
+| Previewed from | 2012-03-01 |
+| Previews | 24 |
 | Closed | 2012-07-01 |
 | Performances | 116 |
 | Intermissions | 0 |
@@ -521,18 +885,26 @@ No pre-Broadway engagement recorded.
 | Esther | Katrina Reynolds |
 | James | Julius Sermonia |
 | James The Lesser | Jeremy Kushnier |
+| James the Lesser/Priest | Jeremy Kushnier |
+| Jesus Christ | Paul Alexander Nolan |
 | Jesus of Nazareth | Paul Nolan |
 | John | Jason Sermonia |
+| Jonah | Nick Cartell |
 | Judas Iscariot | Josh Young |
 | King Herod | Bruce Dow |
 | Martha | Melissa O’Neil |
+| Martha/Maid by the Fire | Melissa O’Neil |
 | Mary | Jacqueline Burtney |
+| Mary (Martha's Sister) | Jacqueline Burtney |
 | Mary Magdalene | Chilina Kennedy |
 | Matthew | Mark Cassius |
+| Matthew/High Priest | Mark Cassius |
 | Performer | Krista Leis |
 | Performer | Matthew Rossoff |
 | Peter | Mike Nadajewski |
 | Phillip | Jonathan Winsby |
+| Phillip/Soldier with Bullwhip | Jonathan Winsby |
+| Pontius Pilate | Tom Hewitt |
 | Pontius Pilate | Brent Carver |
 | Rachel | Laurin Padolina |
 | Ruth | Karen Burthwright |
@@ -545,12 +917,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annas | Mark Cassius | Understudy/Swing |
+| Jesus Christ | Jonathan Winsby | Understudy/Swing |
+| Jesus Christ; Judas Iscariot; Pontius Pilate | Jeremy Kushnier | Understudy/Swing |
+| King Herod | Mike Nadajewski | Understudy/Swing |
+| Mary Magdalene | Kaylee Harwood | Understudy/Swing |
+| Mary Magdalene | Melissa O’Neil | Understudy/Swing |
+| Pontius Pilate; Caiaphas | Sandy Winsby | Understudy/Swing |
+| Swing | Krista Leis | Understudy/Swing |
+| Swing | Matthew Rossoff | Understudy/Swing |
+| Swing; Jesus Christ; Judas Iscariot; Annas | Nick Cartell | Understudy/Swing |
+| Swing; Pontius Pilate; King Herod; Caiaphas | Matt Stokes | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Phillip/Soldier with Bullwhip | Leo Ash Evens | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Sonny Paladino |
+| Associate Conductor | Matt Gallagher |
+| Conductor | Rick Fox |
+| Music Director | Rick Fox |
 | associate conductor | Matt Gallagher |
 | associate musical director | Laura Burton |
 | composer | Andrew Lloyd+Webber |
@@ -561,6 +955,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Marc Kimelman |
+| Assistant Director | Lezlie Wade |
+| Associate Choreographer | Bradley "Shooz" Rapier |
+| Choreographer | Lisa Shriver |
+| Director | Des McAnuff |
+| Director of Marketing | Jessica Ludwig |
+| Fight Director | Daniel Levinson |
 | assistant choreographer | Marc Kimelman |
 | assistant director | Lezlie Wade |
 | associate choreographer | Bradley Rapier |
@@ -572,6 +973,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Angela Kahler |
+| Assistant Lighting Designer | Amanda Zieve |
+| Assistant Set Designer | Angrette McCloskey, Brandon Kleiman, Dustin O'Neill |
+| Assistant Sound Designer | Jana Hoglund |
+| Assistant Video Designer | Davida Tkach |
+| Associate Costume Designer | Katie Irish |
+| Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Designer | Steven Kemp |
+| Associate Sound Designer | Andrew Keister, Walter Trarbach |
+| Costume Design | Paul Tazewell |
+| Lighting Design | Howell Binkley |
+| Scenic Design | Robert Brill |
+| Sound Design | Steve Canyon Kennedy |
 | associate set designer | Steven C Kemp |
 | costume designer | Paul Tazewell |
 | lighting designer | Howell Binkley |
@@ -583,22 +997,67 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Michael Altbaum |
+| Associate General Manager | Flora Johnstone |
+| Associate Producer | Lauren Mitchell, Nederlander Presentations Inc |
+| Company Manager | Kimberly Kelley |
+| Executive Producer | Sally Campbell Morse |
+| National Press Representative | Aperture Public Relations |
+| New York Casting | The TRC Company |
+| Original Producer | The+Stratford+Shakespeare+Festival |
+| Press Representative | Adrian Bryan Brown, Emily Meagher, Susanne Tighe |
+| Producer | Adam Blanshay, Allan Detsky, Anita Waxman, Broadway+Across+America, Chunsoo Shin, David Kassie, Howard Sokolowski, Jacki Barlia Florin, Joe &amp; Dan Corcoran, Kevin and Tamara Kinsella, LW Entertainment, Latitude Link, Lily Fan, Rich/Caudwell, Roger Coleman, The Pelican Group, The+Dodgers, TheatreDreams, Inc. |
+| Senior Associate General Manager | Jennifer F Vaughan |
+| Stratford Casting | Beth Russell |
 | associate producer | Lauren Mitchell |
 | producer | Dodger Properties |
 | producer (original) | The+Stratford+Shakespeare+Festival |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Kelly A Martindale |
+| Production Manager | Jeff Parvin |
+| Production Stage Manager | Frank Hartenstein |
+| Stage Manager | Brian Scott |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Francisco Centeno |
+| Drums | Clint de Ganon |
+| French Horn | Kate Dennis, William De Vos |
+| Guitar 1 | Kevin Ramessar |
+| Guitar 2 | Larry Saltzman |
+| Keyboards | Matt Gallagher, Sonny Paladino |
+| Percussion | Joe Passaro |
+| Piano/Organ | Rick Fox |
+| Reeds | David Mann |
+| Trombone/Tuba | Nathan Mayland |
+| Trumpet | Dave Trigg, Jeff Wilfore |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Krista Leis |
+| Associate Technical Supervisor | John Tiggeloven |
+| Dance Captain | Matthew Rossoff |
+| Fight Captain | Julius Sermonia |
+| General Management | Dodger Management Group |
+| Lyrics | Tim Rice |
+| Music | Andrew Lloyd+Webber |
+| Music Coordinator | John Miller |
+| Music Supervision | Rick Fox |
+| Production Photographer | Joan Marcus |
+| Promotions | Red Rising Marketing |
+| Stunt Coordinator | Simon Fon |
+| Synth Programmer | Greg Diakun |
+| Technical Supervisor | Hudson Theatrical Associates |
+| Video Design | Sean Nieuwenhuis |
 | aerial stunt coordinator | Simon Fon |
 | bookwriter | Tom O'Horgan |
 | dramaturge | Chad Sylvain |
@@ -649,14 +1108,8 @@ The remaining apostles fall asleep as Jesus retreats to the Garden of Gethsemane
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

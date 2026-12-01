@@ -212,6 +212,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marquis de Bombelles"
+      performer: "Benedict MacQuarrie"
+      person_id: "9361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flambeau"
+      performer: "George F Marion"
+      person_id: "38695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie Louise"
+      performer: "Effie Shannon"
+      person_id: "28691"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,10 +241,20 @@ people:
       role: "director (staging)"
       name: "John D Williams"
       person_id: "57219"
+    - department: "direction"
+      role: "Staging"
+      name: "John D Williams"
+      person_id: "57219"
   producers:
     - role: "producer (by arrangement with)"
       name: "Inc. Charles Frohman"
       person_id: "16315"
+    - role: "Producer"
+      name: "John D Williams"
+      person_id: "57219"
+    - role: "Arranging Producer"
+      name: "Charles Frohman"
+      person_id: "16314"
   crew: []
   orchestra: []
   replacements: []
@@ -300,6 +331,7 @@ Arthur Honegger and Jacques Ibert composed an opera in five acts, also with the 
 | --- | --- |
 | Opened | 1927-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -327,14 +359,17 @@ No pre-Broadway engagement recorded.
 | Count Sedlinsky | David Sager |
 | Countess Camerata | Gertrude Davis |
 | Fanny Elssler | Marjorie Vonnegut |
+| Flambeau | George F Marion |
 | Flambeau | George Marion |
 | Foresti | Gordon McCracken |
 | Franz | Hubert Wilke |
 | French Attache at Vienna | Edwin Jerome |
 | General Hartmann | Henry Stillman |
 | Lord Cowley | Raymond Arthur |
+| Marie Louise | Effie Shannon |
 | Marie-Louise | Effie Shannon |
 | Marmont | James M Sullivan |
+| Marquis de Bombelles | Benedict MacQuarrie |
 | Marquis of Bombelles | Benedict MacQuarrie |
 | Metternich | William Courtleigh |
 | Montenegro | Antonio Salerno |
@@ -348,6 +383,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -356,6 +395,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John D Williams |
 | director (staging) | John D Williams |
 
 ## Design
@@ -366,6 +406,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Arranging Producer | Charles Frohman |
+| Producer | John D Williams |
 | producer (by arrangement with) | Inc. Charles Frohman |
 
 ## Stage Crew
@@ -380,6 +422,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | Louis N Parker |
+| Writer | Edmond Rostand |
 | playwright | Edmond Rostand |
 
 ## Box Office

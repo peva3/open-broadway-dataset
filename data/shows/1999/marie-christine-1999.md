@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-10-28"
   opening: "1999-12-02"
   closing: "2000-01-09"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1999-12-02"
       end: "2000-01-09"
@@ -261,7 +261,190 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Marie Christine L'Adrese [Alternate]"
+      performer: "Sherry Boone"
+      person_id: "99812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner #2"
+      performer: "Andrea Frierson"
+      person_id: "4577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Helena; Serpent"
+      performer: "Donna Dunmire"
+      person_id: "24441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celeste; Ensemble"
+      performer: "Lovette George"
+      person_id: "69684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ozelia"
+      performer: "Rosena M Hill+Jackson"
+      person_id: "96317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Joachim; Monsieur Archambeau"
+      performer: "André Garner"
+      person_id: "4840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Monsieur St. Vinson; Osmond"
+      performer: "Jim Weaver"
+      person_id: "55587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatrice; Ensemble"
+      performer: "Joy Lynn Matthews"
+      person_id: "60456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Olivia Parker; Petal"
+      performer: "Janet Metz"
+      person_id: "52918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchess; Ensemble; Grace Parker"
+      performer: "Kim Huber"
+      person_id: "63799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender; Ensemble; Esau Parker"
+      performer: "Peter Samuel"
+      person_id: "89412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bar Patron; Ensemble"
+      performer: "Michael Babin"
+      person_id: "78434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Leary"
+      performer: "Michael McCormick"
+      person_id: "78958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; McMahon"
+      performer: "Mark Lotito"
+      person_id: "74713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Monique L Midgette"
+      person_id: "81676"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Joachim; Monsieur Archambeau; Monsieur St. Vinson; Osmond"
+      performer: "Franz C Alderfer"
+      person_id: "36244"
+      covers: null
+      start: null
+      end: null
+    - character: "Duchess; Helena; Petal"
+      performer: "Ana Maria Andricain"
+      person_id: "4467"
+      covers: null
+      start: null
+      end: null
+    - character: "McMahon"
+      performer: "Michael Babin"
+      person_id: "78434"
+      covers: null
+      start: null
+      end: null
+    - character: "Bartender; Dante Keyes"
+      performer: "Brent Black"
+      person_id: "12753"
+      covers: null
+      start: null
+      end: null
+    - character: "Paris L'Adrese"
+      performer: "André Garner"
+      person_id: "4840"
+      covers: null
+      start: null
+      end: null
+    - character: "Beatrice; Prisoner #1; Prisoner #2; Prisoner #3"
+      performer: "Lovette George"
+      person_id: "69684"
+      covers: null
+      start: null
+      end: null
+    - character: "Lisette"
+      performer: "Rosena M Hill+Jackson"
+      person_id: "96317"
+      covers: null
+      start: null
+      end: null
+    - character: "Marie Christine's Mother; Prisoner #1; Prisoner #2; Prisoner #3"
+      performer: "Joy Lynn Matthews"
+      person_id: "60456"
+      covers: null
+      start: null
+      end: null
+    - character: "Gates"
+      performer: "Michael McCormick"
+      person_id: "78958"
+      covers: null
+      start: null
+      end: null
+    - character: "Magdalena"
+      performer: "Janet Metz"
+      person_id: "52918"
+      covers: null
+      start: null
+      end: null
+    - character: "Celeste; Lisette; Ozelia; Prisoner #1; Prisoner #2; Prisoner #3"
+      performer: "Monique L Midgette"
+      person_id: "81676"
+      covers: null
+      start: null
+      end: null
+    - character: "Leary"
+      performer: "Peter Samuel"
+      person_id: "89412"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean L'Adrese"
+      performer: "Jim Weaver"
+      person_id: "55587"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -273,6 +456,22 @@ people:
       role: "associate conductor"
       name: "Lawrence Yurman"
       person_id: "65415"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Evans"
+      person_id: "21713"
+    - department: "music"
+      role: "Conductor"
+      name: "David Evans"
+      person_id: "21713"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Lawrence Yurman"
+      person_id: "65415"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Donna Dunmire"
@@ -297,6 +496,38 @@ people:
       role: "associate choreographer"
       name: "Willie Rosario"
       person_id: "111775"
+    - department: "direction"
+      role: "Director"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Willie Rosario"
+      person_id: "111775"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Donna Dunmire"
+      person_id: "24441"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Luis Perez"
+      person_id: "70137"
+    - department: "direction"
+      role: "LCT Director of Marketing and Special Projects"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "lighting designer"
       name: "Jules Fisher"
@@ -313,8 +544,67 @@ people:
       role: "costume designer"
       name: "Toni Leslie James"
       person_id: "105802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Chris Barreca"
+      person_id: "17673"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Stauffer"
+      person_id: "99066"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Linda Rice"
+      person_id: "67813"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Sean McMullen"
+      person_id: "pbp-seanmcmullen"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Julianna Haubrich"
+      person_id: "pbp-juliannahaubrich"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Anna Pasquale"
+      person_id: "pbp-annapasquale"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Brian Ranger"
+      person_id: "pbp-brianranger"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Robert Kaplowitz"
+      person_id: "94328"
   producers:
     - role: "lct musical theatre associate producer"
+      name: "Ira Weitzman"
+      person_id: "48377"
+    - role: "Workshop Producer of \"Marie Christine\""
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - role: "Workshop Producer of \"Marie Christine\""
+      name: "Jules Fisher"
+      person_id: "60857"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "LCT Musical Theater Associate Producer"
       name: "Ira Weitzman"
       person_id: "48377"
   crew:
@@ -324,6 +614,18 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Stage Manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "Assistant Stage Manager"
+      name: "Alexis Shorter"
+      person_id: "2820"
+    - role: "Assistant Stage Manager"
+      name: "Casey Aileen Rafter"
+      person_id: "pbp-caseyaileenrafter"
   orchestra:
     - instrument: "trumpet"
       performer: "Brian O'Flaherty"
@@ -360,6 +662,74 @@ people:
     - instrument: "cello"
       performer: "Scott Ballantyne"
       person_id: "98930"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "David Evans"
+      person_id: "21713"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Lawrence Yurman"
+      person_id: "65415"
+      chair: null
+    - instrument: "Bass"
+      performer: "Raymond Kilday"
+      person_id: "91742"
+      chair: null
+    - instrument: "Cello"
+      performer: "Scott Ballantyne"
+      person_id: "98930"
+      chair: null
+    - instrument: "French Horns"
+      performer: "Janet Lantz"
+      person_id: "52892"
+      chair: null
+    - instrument: "French Horns"
+      performer: "Peter Gordon"
+      person_id: "89180"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Raymond Grappone"
+      person_id: "91709"
+      chair: null
+    - instrument: "Percussion / Synthesizer"
+      performer: "Lawrence Spivack"
+      person_id: "65388"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Kamau Adilifu"
+      person_id: "pbp-kamauadilifu"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Brian O'Flaherty"
+      person_id: "12923"
+      chair: null
+    - instrument: "Viola"
+      performer: "Kenneth Burward Hoy"
+      person_id: "63303"
+      chair: null
+    - instrument: "Violins"
+      performer: "Robert Lawrence"
+      person_id: "94397"
+      chair: null
+    - instrument: "Violins"
+      performer: "Maura Giannini"
+      person_id: "pbp-mauragiannini"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Steven Kenyon"
+      person_id: "101668"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "John Winder"
+      person_id: "58848"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "John J Moses"
+      person_id: "57814"
       chair: null
   replacements: []
 box_office:
@@ -520,11 +890,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -550,7 +918,7 @@ sources:
 
 # Marie Christine
 
-*Original opera · opened 02 December 1999 at the Vivian Beaumont Theatre, New York*
+*Original opera · opened 02 December 1999 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -561,12 +929,13 @@ Marie Christine is a musical with music, lyrics, and book by Michael John LaChiu
 | Field | Value |
 | --- | --- |
 | Opened | 1999-12-02 |
-| Previewed from | — |
+| Previewed from | 1999-10-28 |
+| Previews | unknown |
 | Closed | 2000-01-09 |
 | Performances | 42 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -577,14 +946,19 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bar Patron; Ensemble | Michael Babin |
 | Bartender | Peter Samuel |
+| Bartender; Ensemble; Esau Parker | Peter Samuel |
 | Beatrice | Joy Lynn Matthews |
+| Beatrice; Ensemble | Joy Lynn Matthews |
+| Celeste; Ensemble | Lovette George |
 | Chaka (drums) | David Pleasant |
 | Child | Zachary Thornton |
 | Child | Joshua Walter |
 | Child | Powers Pleasant |
 | Dante Keyes | Anthony Crivello |
 | Duchess | Kirn Huber |
+| Duchess; Ensemble; Grace Parker | Kim Huber |
 | Ensemble | Brent Black |
 | Ensemble | Donna Dunmire |
 | Ensemble | Franz C Alderfer |
@@ -593,8 +967,16 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kim Huber |
 | Ensemble | Lovette George |
 | Ensemble | Michael Babin |
+| Ensemble | Monique L Midgette |
 | Ensemble | Monique Midgette |
 | Ensemble | Rosena M. Hill |
+| Ensemble; Helena; Serpent | Donna Dunmire |
+| Ensemble; Joachim; Monsieur Archambeau | André Garner |
+| Ensemble; Leary | Michael McCormick |
+| Ensemble; McMahon | Mark Lotito |
+| Ensemble; Monsieur St. Vinson; Osmond | Jim Weaver |
+| Ensemble; Olivia Parker; Petal | Janet Metz |
+| Ensemble; Ozelia | Rosena M Hill+Jackson |
 | Gates | Shawn Elliott |
 | Jean L'Adrese | Keith Lee Grant |
 | Joachim | André Garner |
@@ -603,11 +985,13 @@ No pre-Broadway engagement recorded.
 | Magdalena | Mary Testa |
 | Marie Christine L'Adrese | Audra McDonald |
 | Marie Christine L'Adrese | Sherry Boone |
+| Marie Christine L'Adrese [Alternate] | Sherry Boone |
 | Marie Christine's Mother | Vivian Reed |
 | McMahon | Mark Lotito |
 | Olivia Parker | Janet Metz |
 | Paris L'Adrese | Darius de Haas |
 | Prisoner #1 | Jennifer Leigh Warren |
+| Prisoner #2 | Andrea Frierson |
 | Prisoner #2 | Andrea Frierson Toney |
 | Prisoner #3 | Mary Bond Davis |
 
@@ -615,12 +999,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bartender; Dante Keyes | Brent Black | Understudy/Swing |
+| Beatrice; Prisoner #1; Prisoner #2; Prisoner #3 | Lovette George | Understudy/Swing |
+| Celeste; Lisette; Ozelia; Prisoner #1; Prisoner #2; Prisoner #3 | Monique L Midgette | Understudy/Swing |
+| Duchess; Helena; Petal | Ana Maria Andricain | Understudy/Swing |
+| Gates | Michael McCormick | Understudy/Swing |
+| Jean L'Adrese | Jim Weaver | Understudy/Swing |
+| Joachim; Monsieur Archambeau; Monsieur St. Vinson; Osmond | Franz C Alderfer | Understudy/Swing |
+| Leary | Peter Samuel | Understudy/Swing |
+| Lisette | Rosena M Hill+Jackson | Understudy/Swing |
+| Magdalena | Janet Metz | Understudy/Swing |
+| Marie Christine's Mother; Prisoner #1; Prisoner #2; Prisoner #3 | Joy Lynn Matthews | Understudy/Swing |
+| McMahon | Michael Babin | Understudy/Swing |
+| Paris L'Adrese | André Garner | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Lawrence Yurman |
+| Conductor | David Evans |
+| Musical Director | David Evans |
+| Orchestrations | Jonathan Tunick |
 | associate conductor | Lawrence Yurman |
 | orchestrator | Jonathan Tunick |
 
@@ -628,6 +1034,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Choreographer | Donna Dunmire |
+| Associate Choreographer | Willie Rosario |
+| Choreographer | Graciela Daniele |
+| Director | Graciela Daniele |
+| Fight Director | Luis Perez |
+| LCT Artistic Director | Andre Bishop |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing and Special Projects | Thomas Cott |
 | assistant to the choreographer | Donna Dunmire |
 | associate choreographer | Willie Rosario |
 | director/choreographer | Graciela Daniele |
@@ -639,6 +1053,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Anna Pasquale, Brian Ranger, Julianna Haubrich, Sean McMullen |
+| Assistant Sound Design | Robert Kaplowitz |
+| Costume Design | Toni Leslie James |
+| Hair and Wig Design | Linda Rice |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Scenic Design | Chris Barreca |
+| Sound Design | Scott Stauffer |
 | costume designer | Toni Leslie James |
 | hair and wig designer | Linda Rice |
 | lighting designer | Jules Fisher |
@@ -648,6 +1069,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Berenter Greenhouse &amp; Webster |
+| Assistant Company Manager | Manjit Kapany |
+| Assistant General Manager | Mala Yee Mosher |
+| Casting | Alan Filderman |
+| Company Manager | Susan Sampliner |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Philip Rinaldi |
+| LCT Musical Theater Associate Producer | Ira Weitzman |
+| Marketing Consultant | Monique Martin |
+| Producer | Lincoln Center Theater |
+| Workshop Producer of "Marie Christine" | Graciela Daniele, Jules Fisher |
 | assistant company manager | Manjit Kapany |
 | casting | Alan Filderman |
 | company manager | Susan Sampliner |
@@ -659,6 +1092,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alexis Shorter, Casey Aileen Rafter |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Arturo E Porazzi |
 | lct production manager | Jeff Hamlin |
 | stage manager | Arturo E Porazzi |
 
@@ -666,6 +1102,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Raymond Kilday |
+| Cello | Scott Ballantyne |
+| French Horns | Janet Lantz, Peter Gordon |
+| Keyboard | David Evans, Lawrence Yurman |
+| Percussion | Raymond Grappone |
+| Percussion / Synthesizer | Lawrence Spivack |
+| Trumpets | Brian O'Flaherty, Kamau Adilifu |
+| Viola | Kenneth Burward Hoy |
+| Violins | Maura Giannini, Robert Lawrence |
+| Woodwinds | John J Moses, John Winder, Rick Heckman, Steven Kenyon |
 | bass | Raymond Kilday |
 | cello | Scott Ballantyne |
 | french horn | Janet Lantz |
@@ -680,6 +1126,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Barreca | Nancy Thun |
+| Assistant to Ms. James | Bonnie McCoy, Veronica Worts |
+| Book | Michael John LaChiusa |
+| Dialect Coach | Deborah Hecht |
+| Dramaturg | Anne Cattaneo |
+| Lyrics | Michael John LaChiusa |
+| Music | Michael John LaChiusa |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | Seymour Red Press |
+| Photographer | Joan Marcus |
+| Rehearsal Pianist | Dan Lipton |
+| Synthesizer Programmer | Bruce Samuels |
+| Vocal Coach | Deborah Hecht |
 | bookwriter | Michael John LaChiusa |
 | music copyist | Emily Grishman Music Preparation |
 | production assistant | Stephen R Gruse |
@@ -734,12 +1193,9 @@ Lisette walks in on the servants gossiping about Dante's imminent departure and 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

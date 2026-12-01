@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-03-22"
   opening: "1967-04-11"
   closing: "1968-01-13"
 counts:
-  previews: null
+  previews: 22
   performances: 320
   intermissions: 1
 runtime_minutes: null
@@ -338,7 +338,207 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Illya"
+      performer: "Melina Mercouri"
+      person_id: "78073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Despo"
+      performer: "Despo"
+      person_id: "pbp-despo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tonio"
+      performer: "Nikos Kourkoulos"
+      person_id: "84880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cassandra; Ensemble"
+      performer: "Gloria Lambert"
+      person_id: "41091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "No Face"
+      performer: "Hal Linden"
+      person_id: "42911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Baseleon"
+      person_id: "78452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vassily"
+      performer: "Joe E Marks"
+      person_id: "56309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Costa; Ensemble"
+      performer: "Thomas Raskin"
+      person_id: "104723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voula; Ensemble"
+      performer: "Lou Rodgers"
+      person_id: "68930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yorgo"
+      performer: "Titos Vandis"
+      person_id: "105172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Joseph Alfasa"
+      person_id: "59383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Workman"
+      performer: "Dom Angelo"
+      person_id: "23850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Playgoer"
+      performer: "Nick Athas"
+      person_id: "84639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Other Girl"
+      performer: "Ann Barry"
+      person_id: "5195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Forward Sailor"
+      performer: "Joseph Corby"
+      person_id: "59503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bodyguard; Ensemble; Little Man"
+      performer: "Gerrit de Beer"
+      person_id: "40093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Kiki"
+      performer: "Sandy Ellen"
+      person_id: "98540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Wife"
+      performer: "Del Green"
+      person_id: "22818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bodyguard; Ensemble"
+      performer: "Harry Kalkanis"
+      person_id: "44107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Timid Sailor"
+      performer: "Robert La Tourneaux"
+      person_id: "94375"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Illya"
+      performer: "Fleury D'Antonakis"
+      person_id: "33814"
+      covers: null
+      start: null
+      end: null
+    - character: "Garbage; Vassily; Waiter"
+      performer: "Joseph Alfasa"
+      person_id: "59383"
+      covers: null
+      start: null
+      end: null
+    - character: "Timid Sailor"
+      performer: "Dom Angelo"
+      person_id: "23850"
+      covers: null
+      start: null
+      end: null
+    - character: "Homer Thrace"
+      performer: "Fred Burrell"
+      person_id: "36332"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain; No Face; Yorgo"
+      performer: "Harold Gary"
+      person_id: "43284"
+      covers: null
+      start: null
+      end: null
+    - character: "Forward Sailor"
+      performer: "Louis Genevrino"
+      person_id: "69090"
+      covers: null
+      start: null
+      end: null
+    - character: "Kiki; Voula"
+      performer: "Del Green"
+      person_id: "22818"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassandra"
+      performer: "Suzanne Horn"
+      person_id: "102344"
+      covers: null
+      start: null
+      end: null
+    - character: "Despo"
+      performer: "Gloria Lambert"
+      person_id: "41091"
+      covers: null
+      start: null
+      end: null
+    - character: "Tonio"
+      performer: "Hal Linden"
+      person_id: "42911"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -362,6 +562,14 @@ people:
       role: "dance music arranger"
       name: "Roger Adams"
       person_id: "95337"
+    - department: "music"
+      role: "Musical Director"
+      name: "Karen Gustafson"
+      person_id: "61786"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
     - department: "direction"
       role: "director"
       name: "Jules Dassin"
@@ -372,6 +580,18 @@ people:
       person_id: "86080"
     - department: "direction"
       role: "assistant choreographer"
+      name: "Tom Panko"
+      person_id: "105550"
+    - department: "direction"
+      role: "Director"
+      name: "Jules Dassin"
+      person_id: "60849"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Onna White"
+      person_id: "86080"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "Tom Panko"
       person_id: "105550"
     - department: "design"
@@ -398,6 +618,30 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Sound Design"
+      name: "Robert Liftin"
+      person_id: "94422"
+    - department: "design"
+      role: "Hair Design"
+      name: "Nino Raffaello"
+      person_id: "85010"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jack Brown"
+      person_id: "50103"
   producers:
     - role: "producer"
       name: "Kermit Bloomgarden"
@@ -405,6 +649,9 @@ people:
     - role: "producer (in association with)"
       name: "Artists"
       person_id: "106430"
+    - role: "Producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
   crew:
     - role: "stage manager"
       name: "Bert Wood"
@@ -415,8 +662,32 @@ people:
     - role: "assistant stage manager"
       name: "Jon De Hart"
       person_id: "59023"
+    - role: "Production Stage Manager"
+      name: "Don Doherty"
+      person_id: "23946"
+    - role: "Stage Manager"
+      name: "Bert Wood"
+      person_id: "9941"
+    - role: "Assistant Stage Manager"
+      name: "Jon De Hart"
+      person_id: "59023"
+    - role: "Assistant Stage Manager"
+      name: "Joseph Alfasa"
+      person_id: "59383"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Charles Dunn"
+      person_id: "16202"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Grant Spradling"
+      person_id: "41828"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Louis Garcia"
+      person_id: "69085"
+      character: "Ensemble"
 box_office:
   source: null
   first_week: null
@@ -536,11 +807,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -576,7 +844,8 @@ Illya Darling is a musical with a book by Jules Dassin, music by Manos Hadjidaki
 | Field | Value |
 | --- | --- |
 | Opened | 1967-04-11 |
-| Previewed from | — |
+| Previewed from | 1967-03-22 |
+| Previews | 22 |
 | Closed | 1968-01-13 |
 | Performances | 320 |
 | Intermissions | 1 |
@@ -593,8 +862,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bodyguard | Harry Kalkanis |
+| Bodyguard; Ensemble | Harry Kalkanis |
+| Bodyguard; Ensemble; Little Man | Gerrit de Beer |
 | Captain | Rudy Bond |
+| Cassandra; Ensemble | Gloria Lambert |
 | Costa | Thomas Raskin |
+| Costa; Ensemble | Thomas Raskin |
+| Despo | Despo |
 | Drama Critic | Fred Burrell |
 | Ensemble | Steven Lardas |
 | Ensemble | Suzanne Horn |
@@ -623,11 +897,21 @@ No pre-Broadway engagement recorded.
 | Ensemble | Nat Horne |
 | Ensemble | Nick Athas |
 | Ensemble | Robert Karl |
+| Ensemble; Forward Sailor | Joseph Corby |
+| Ensemble; Kiki | Sandy Ellen |
+| Ensemble; Playgoer | Nick Athas |
+| Ensemble; The Other Girl | Ann Barry |
+| Ensemble; Timid Sailor | Robert La Tourneaux |
+| Ensemble; Wife | Del Green |
+| Ensemble; Workman | Dom Angelo |
 | Garbage | William Duell |
 | Homer Thrace | Orson Bean |
 | Illya | Fleury D'Antonakis |
+| Illya | Melina Mercouri |
 | Kiki | Sandy Ellen |
 | Musician | Joe Alfasa |
+| Musician | Joseph Alfasa |
+| No Face | Hal Linden |
 | Performer | Titos Vandis |
 | Performer | Hal Linden |
 | Performer | Joe E Marks |
@@ -635,18 +919,44 @@ No pre-Broadway engagement recorded.
 | Performer | Nikos Kourkoulos |
 | The Other Girl | Ann Barry |
 | Timid Sailor | Robert La Tourneaux |
+| Tonio | Nikos Kourkoulos |
+| Unnamed role | Michael Baseleon |
+| Vassily | Joe E Marks |
+| Voula; Ensemble | Lou Rodgers |
 | Waiter | Harold Gary |
+| Yorgo | Titos Vandis |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain; No Face; Yorgo | Harold Gary | Understudy/Swing |
+| Cassandra | Suzanne Horn | Understudy/Swing |
+| Despo | Gloria Lambert | Understudy/Swing |
+| Forward Sailor | Louis Genevrino | Understudy/Swing |
+| Garbage; Vassily; Waiter | Joseph Alfasa | Understudy/Swing |
+| Homer Thrace | Fred Burrell | Understudy/Swing |
+| Illya | Fleury D'Antonakis | Understudy/Swing |
+| Kiki; Voula | Del Green | Understudy/Swing |
+| Timid Sailor | Dom Angelo | Understudy/Swing |
+| Tonio | Hal Linden | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Charles Dunn | Replacement Performer |
+| Ensemble | Grant Spradling | Replacement Performer |
+| Ensemble | Louis Garcia | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Ralph Burns |
+| Musical Director | Karen Gustafson |
 | composer | Manos Hadjidakis |
 | dance music arranger | Roger Adams |
 | lyricist | Joe Darion |
@@ -657,6 +967,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Tom Panko |
+| Choreographer | Onna White |
+| Director | Jules Dassin |
 | assistant choreographer | Tom Panko |
 | choreographer | Onna White |
 | director | Jules Dassin |
@@ -665,6 +978,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Scenic Design | Jack Brown |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Nino Raffaello |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Smith |
+| Sound Design | Robert Liftin |
 | associate scenic designer | Jack Brown |
 | costume designer | Theoni V Aldredge |
 | hair designer | Nino Raffaello |
@@ -676,6 +995,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Associate Press Representative | Lawrence Belling, Max Gendel |
+| Company Manager | Peter Neufeld |
+| General Manager | Max Allentuck |
+| General Press Representative | James D Proctor |
+| Producer | Kermit Bloomgarden |
 | advertising | Ingram Ash |
 | associate press representative | Max Gendel |
 | company manager | Peter Neufeld |
@@ -688,6 +1013,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jon De Hart, Joseph Alfasa |
+| Production Stage Manager | Don Doherty |
+| Stage Manager | Bert Wood |
 | assistant stage manager | Jon De Hart |
 | production stage manager | Don Doherty |
 | stage manager | Bert Wood |
@@ -700,6 +1028,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the movie "Never on Sunday" | Jules Dassin |
+| Book | Jules Dassin |
+| Bouzouki soloist | Harry Lemonopoulos |
+| Dance Arrangements | Roger Adams |
+| Dance Captain | Martin Allen |
+| Lyrics | Joe Darion |
+| Music | Manos Hadjidakis |
+| Orchestra Personnel Manager | Morris Stonzek |
+| Produced in association with | United Artists |
+| Supervising Copyist | Mathilde Pincus |
 | assistant to jean rosenthal | Maxine Glorsky |
 | assistant to theoni aldredge | Albert Wolsky |
 | bookwriter | Jules Dassin |
@@ -737,14 +1075,12 @@ Illya, a carefree prostitute, plies her trade in the port town of Piraeus outsid
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

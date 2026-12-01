@@ -17,7 +17,7 @@ closing the 2021–2026 gap in the production index.
 - [x] Markdown renderer (`render.py`) + role classifier (`roles.py`)
 - [x] CLI: `generate`, `enrich`, `stats`
 - [x] Tests for parsing, matching, rendering, name recovery
-- [x] Generate one data file per production, 1927+ (7,377 files incl. 199 discovered runs)
+- [x] Generate one data file per production, 1927+ (7,366 files incl. 188 discovered runs)
 
 ## Phase 1 — Source inventory and licensing ✅
 
@@ -37,7 +37,7 @@ compiled dataset does not have.
 
 - [x] Seed index of productions with an opening date, 1927-01-01 → 2020 (7,114)
 - [x] Stable ids (`bway-<seed id>`) and file slugs (`<slug>-<year>`)
-- [x] Reconcile the seed's end date (2020) against current Broadway (2026) — 199 runs discovered from weekly box-office reports
+- [x] Reconcile the seed's end date (2020) against current Broadway (2026) — 207 runs discovered, 19 merged back into cancelled seed records, 188 rendered
 - [ ] Verify the *Show Boat* 1927 opening house (seed says National Theatre, Washington DC; opened at the Ziegfeld)
 - [x] Find and merge an authoritative list of openings 2021–2026 (Playbill weekly reports; 24 openings confirmed from article text)
 - [ ] Deduplicate productions that the seed splits or merges (revivals vs. transfers)
@@ -73,7 +73,7 @@ compiled dataset does not have.
 - [x] Compute lifetime gross, average ticket, capacity, attendance per production
 - [x] Mark pre-1990 productions as "no reported grosses" rather than zero
 - [ ] Import potential gross, average and top ticket per week into the weekly series
-- [x] Add 2021–2026 productions discovered in the weekly reports to the index (199 runs)
+- [x] Add 2021–2026 productions discovered in the weekly reports to the index (188 runs)
 
 ## Phase 5b — Tony Awards ✅
 
@@ -86,19 +86,22 @@ compiled dataset does not have.
 - [ ] Link person recipients for discovered 2021+ runs once their cast credits exist
 - [ ] Add other awards (Drama Desk, Olivier, Pulitzer, Grammy) when sources are settled
 
-## Phase 6 — Credits depth ⬜
+## Phase 6 — Credits depth 🔄
 
-- [ ] Understudies/swings: scrape or transcribe from Playbill/IBDB programme pages
-- [ ] Replacement cast dates: derive from opening-night and replacement notices
-- [ ] Orchestra rosters from Playbill credits and pit reports
-- [ ] Crew and department credits from opening-night programmes
-- [ ] Flag every production where depth is still missing
+- [x] Understudies/swings: import Playbill person lists (`type=op` full history for every run)
+- [x] Cast and production-team credits from Playbill, with character and job labels
+- [x] Cast-name fallback from the CC0 Drama Nerds export when no cast credits exist
+- [x] Separate Playbill's main cast list from "Other Cast Replacements"
+- [ ] Replacement cast dates: Playbill notes carry dates, but they are not normalised yet
+- [ ] Orchestra rosters from Playbill music credits and pit reports
+- [ ] Crew and department credits beyond the Playbill production team
+- [x] Flag every production where depth is still missing
 
 ## Phase 7 — Validation and QA 🔄
 
 - [x] Unit tests for CSV parsing, role classification, Wikipedia scoring, gross matching, rendering, CLI
 - [x] YAML front matter parsed back in tests (schema completeness)
-- [x] Full-corpus check: all 7,377 files parse and match `schema/show.schema.json` keys
+- [x] Full-corpus check: all 7,366 files parse and match `schema/show.schema.json` keys
 - [x] Tony record invariants: every rendered award references a rendered production id
 - [ ] Invariants: closing ≥ opening, previews ≤ opening, performances > 0
 - [ ] Theatre must be a New York house for a Broadway production

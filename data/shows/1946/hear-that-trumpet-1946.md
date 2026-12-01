@@ -108,13 +108,27 @@ people:
       role: "director (staging)"
       name: "Arthur Hopkins"
       person_id: "7072"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Hopkins"
+      person_id: "7072"
     - department: "design"
       role: "scenic designer"
       name: "Thompson"
       person_id: "112104"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
+  producers:
+    - role: "Producer"
+      name: "Arthur Hopkins"
+      person_id: "7072"
   crew:
     - role: "stage manager"
+      name: "Edward McHugh"
+      person_id: "28128"
+    - role: "Stage Manager"
       name: "Edward McHugh"
       person_id: "28128"
   orchestra: []
@@ -180,6 +194,7 @@ sources:
 | --- | --- |
 | Opened | 1946-10-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-10-12 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -212,6 +227,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -220,18 +239,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Hopkins |
 | director (staging) | Arthur Hopkins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Woodman Thompson |
 | scenic designer | Thompson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Tom Powers |
+| Press Representative | Richard Maney |
+| Producer | Arthur Hopkins |
 | company manager | Tom Powers |
 | press representative | Richard Maney |
 
@@ -239,6 +263,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Edward McHugh |
 | stage manager | Edward McHugh |
 
 ## Orchestra
@@ -249,6 +274,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Orin Jannings |
 | playwright | Orin Jannings |
 
 ## Box Office

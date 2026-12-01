@@ -681,7 +681,55 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Guard"
+      performer: "Vincent Anderson"
+      person_id: "pbp-vincentanderson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quartette; Singing Boy"
+      performer: "Traverse Crawford"
+      person_id: "106098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quartette; Singing Boy"
+      performer: "Harry Lewis"
+      person_id: "90506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pish-Tush"
+      performer: "James A Lillard"
+      person_id: "51132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quartette; Singing Boy"
+      performer: "Elmaurice Miller"
+      person_id: "30140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Red Cap; Singing Boy"
+      performer: "Vincent Shields"
+      person_id: "107471"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing Orchestrations"
+      performer: "Charles L Cooke"
+      person_id: "16590"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -701,12 +749,31 @@ people:
       role: "choreographer"
       name: "Truly McGee"
       person_id: "106269"
+    - department: "direction"
+      role: "Director"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Truly McGee"
+      person_id: "106269"
     - department: "design"
       role: "scenic designer"
       name: "Nat Karson"
       person_id: "83728"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nat Karson"
+      person_id: "83728"
   producers:
     - role: "producer"
+      name: "Michael Todd"
+      person_id: "79229"
+    - role: "Producer"
       name: "Michael Todd"
       person_id: "79229"
   crew: []
@@ -741,11 +808,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -785,6 +850,7 @@ Hot Mikado, a 1986 musical
 | --- | --- |
 | Opened | 1939-03-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-06-01 |
 | Performances | 85 |
 | Intermissions | 1 |
@@ -823,6 +889,7 @@ No pre-Broadway engagement recorded.
 | Guard | Luther Williams |
 | Guard | Ryan Vincent Anderson |
 | Guard | Samuel Brown |
+| Guard | Vincent Anderson |
 | Jitterbug Boy | Walter Johnson |
 | Jitterbug Boy | Albert Minne |
 | Jitterbug Boy | Eddie Davis |
@@ -840,13 +907,18 @@ No pre-Broadway engagement recorded.
 | Messenger Boy | Freddie Robinson |
 | Nanki-Poo | Bob Parrish |
 | Peep-Bo | Rosetta LeNoire |
+| Pish-Tush | James A Lillard |
 | Pish-Tush | James A Lilliard |
 | Pitti-Sing | Frances Brock |
 | Pooh-Bah | Maurice Ellis |
 | Quartette | Elmaurice Miller |
 | Quartette | Harry Lewis |
 | Quartette | Ortho Gains |
+| Quartette; Singing Boy | Traverse Crawford |
+| Quartette; Singing Boy | Elmaurice Miller |
+| Quartette; Singing Boy | Harry Lewis |
 | Red Cap | Vincent Shields |
+| Red Cap; Singing Boy | Vincent Shields |
 | Singing Boy | Traverse Crawford |
 | Singing Boy | Walter Mosby |
 | Singing Boy | William Barber |
@@ -898,7 +970,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing Orchestrations | Charles L Cooke | Swing Orchestrations |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -911,6 +989,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Truly McGee |
+| Director | Hassard Short |
 | choreographer | Truly McGee |
 | director | Hassard Short |
 
@@ -918,12 +998,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nat Karson |
+| Scenic Design | Nat Karson |
 | scenic designer | Nat Karson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Michael Todd |
 | producer | Michael Todd |
 
 ## Stage Crew
@@ -938,6 +1021,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "The Mikado" | W S Gilbert |
+| Book | W S Gilbert |
+| Lyrics | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | adaptation | William Tracy |
 | music arrangements | Charles L Cooke |
 
@@ -960,7 +1047,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -969,7 +1055,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -87,12 +87,27 @@ people:
       role: "director (staging)"
       name: "Gerald Savory"
       person_id: "39939"
+    - department: "direction"
+      role: "Staging"
+      name: "Gerald Savory"
+      person_id: "39939"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "Courtney Burr"
+      person_id: "19901"
+    - role: "Producer"
       name: "Courtney Burr"
       person_id: "19901"
   crew: []
@@ -175,6 +190,7 @@ Little Brown Jug, a 1941 painting by American Thomas Hart Benton
 | --- | --- |
 | Opened | 1946-03-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-03-09 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -204,6 +220,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -212,18 +232,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gerald Savory |
 | director (staging) | Gerald Savory |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Courtney Burr |
 | producer | Courtney Burr |
 
 ## Stage Crew
@@ -238,6 +262,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Marie Baumer |
 | playwright | Marie Baumer |
 
 ## Box Office

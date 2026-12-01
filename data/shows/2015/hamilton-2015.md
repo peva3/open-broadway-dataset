@@ -226,12 +226,741 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Marquis de Lafayette; Thomas Jefferson"
+      performer: "Daveed Diggs"
+      person_id: "21461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Simon Longnight"
+      person_id: "pbp-simonlongnight"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Colby Lewis"
+      person_id: "pbp-colbylewis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bryson Bruce"
+      person_id: "pbp-brysonbruce"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kyle Scatliffe"
+      person_id: "64277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Monroe Iglehart"
+      person_id: "51929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrew Chappelle"
+      person_id: "4673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Seth Stewart"
+      person_id: "99353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lencia Kebede"
+      person_id: "pbp-lenciakebede"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marja Harmon"
+      person_id: "74298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jisel Soleil Ayon"
+      person_id: "pbp-jiselsoleilayon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephanie Umoh"
+      person_id: "101179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennie Harney-Fleming"
+      person_id: "pbp-jennieharneyfleming"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mandy Gonzalez"
+      person_id: "71852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King George"
+      performer: "Jonathan Groff"
+      person_id: "59143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrew Call"
+      person_id: "4667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Thayne Jasperson"
+      person_id: "103657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Neil Haskell"
+      person_id: "84130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Euan Morton"
+      person_id: "32297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brian d'Arcy James"
+      person_id: "12974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Taran Killam"
+      person_id: "pbp-tarankillam"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rory O'Malley"
+      person_id: "95896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrew Rannells"
+      person_id: "4780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Isaiah Johnson"
+      person_id: "49016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nicholas Christopher"
+      person_id: "84545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tamar Greene"
+      person_id: "pbp-tamargreene"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carvens Lissaint"
+      person_id: "pbp-carvenslissaint"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bryan Terrell Clark"
+      person_id: "13316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peggy Schuyler; Maria Reynolds"
+      performer: "Jasmine Cephas Jones"
+      person_id: "53100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amina Faye"
+      person_id: "pbp-aminafaye"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cherry Torres"
+      person_id: "pbp-cherrytorres"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Yana Perrault"
+      person_id: "112221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julia Estrada"
+      person_id: "pbp-juliaestrada"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aubin Wise"
+      person_id: "pbp-aubinwise"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Judd"
+      person_id: "pbp-elizabethjudd"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joanna A. Jones"
+      person_id: "pbp-joannaajones"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alysha Deslorieux"
+      person_id: "4148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marcus John"
+      person_id: "pbp-marcusjohn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edred Utomi"
+      person_id: "pbp-edredutomi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Trey Curtis"
+      person_id: "pbp-treycurtis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Miguel Cervantes"
+      person_id: "79548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jimmie \"JJ\" Jeter"
+      person_id: "pbp-jimmiejjjeter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ryan Vasquez"
+      person_id: "97569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Austin Scott"
+      person_id: "7800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Luwoye"
+      person_id: "pbp-michaelluwoye"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jevon McFerrin"
+      person_id: "pbp-jevonmcferrin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Javier Muñoz"
+      person_id: "53223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexander Hamilton [at certain performances]"
+      performer: "Javier Muñoz"
+      person_id: "53223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donald Webber Jr."
+      person_id: "24399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Deejay Young"
+      person_id: "pbp-deejayyoung"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jared Dixon"
+      person_id: "pbp-jareddixon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nik Walker"
+      person_id: "84833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jin Ha"
+      person_id: "55725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Daniel Breaker"
+      person_id: "20869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brandon Victor Dixon"
+      person_id: "12675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Austin Smith"
+      person_id: "pbp-austinsmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sydney James Harcourt"
+      person_id: "102546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hercules Mulligan; James Madison"
+      performer: "Okieriete Onaodowan"
+      person_id: "85691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wallace Smith"
+      person_id: "108853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ebrin Stanley"
+      person_id: "pbp-ebrinstanley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chaundre Hall-Broomfield"
+      person_id: "pbp-chaundrehallbroomfield"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Fergie L. Philippe"
+      person_id: "pbp-fergielphilippe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "J Quinton Johnson"
+      person_id: "49699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Laurens; Philip Hamilton"
+      performer: "Anthony Ramos"
+      person_id: "6247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Guzman"
+      person_id: "pbp-davidguzman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rubén J. Carbajal"
+      person_id: "pbp-rubenjcarbajal"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jacob Guzman"
+      person_id: "50873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Daniel Yearwood"
+      person_id: "21100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anthony Lee Medina"
+      person_id: "pbp-anthonyleemedina"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jordan Fisher"
+      person_id: "59253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lauren Mariasoosay"
+      person_id: "pbp-laurenmariasoosay"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Morgan Anita Wood"
+      person_id: "pbp-morgananitawood"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephanie Jae Park"
+      person_id: "101143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Krystal Joy Brown"
+      person_id: "64197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Denee Benton"
+      person_id: "22924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lexi Lawson"
+      person_id: "pbp-lexilawson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip Schuyler; James Reynolds; Doctor; Ensemble"
+      performer: "Sydney James Harcourt"
+      person_id: "102546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel Seabury; Ensemble"
+      performer: "Thayne Jasperson"
+      person_id: "103657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Lee; Ensemble"
+      performer: "Jon Rua"
+      person_id: "59062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Austin Smith"
+      person_id: "pbp-austinsmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Eacker; Ensemble"
+      performer: "Ephraim Sykes"
+      person_id: "31084"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Eliza Hamilton; Angelica Schuyler; Peggy Schuyler; Maria Reynolds"
+      performer: "Alysha Deslorieux"
+      person_id: "4148"
+      covers: null
+      start: null
+      end: null
+    - character: "Aaron Burr"
+      performer: "Bryson Bruce"
+      person_id: "pbp-brysonbruce"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; John Laurens; Philip Hamilton; Marquis de Lafayette; Thomas Jefferson; Hercules Mulligan; James Madison"
+      performer: "Andrew Chappelle"
+      person_id: "4673"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Neil Haskell"
+      person_id: "84130"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Stephanie Klemons"
+      person_id: "101147"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Morgan Marcell"
+      person_id: "81804"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Voltaire Wade Greene"
+      person_id: "108290"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexander Hamilton"
+      performer: "Javier Muñoz"
+      person_id: "53223"
+      covers: null
+      start: null
+      end: null
+    - character: "Aaron Burr; George Washington"
+      performer: "Sydney James Harcourt"
+      person_id: "102546"
+      covers: null
+      start: null
+      end: null
+    - character: "Aaron Burr; George Washington"
+      performer: "Austin Smith"
+      person_id: "pbp-austinsmith"
+      covers: null
+      start: null
+      end: null
+    - character: "John Laurens; Philip Hamilton"
+      performer: "Thayne Jasperson"
+      person_id: "103657"
+      covers: null
+      start: null
+      end: null
+    - character: "Marquis de Lafayette; Thomas Jefferson"
+      performer: "Seth Stewart"
+      person_id: "99353"
+      covers: null
+      start: null
+      end: null
+    - character: "Hercules Mulligan; James Madison"
+      performer: "Ephraim Sykes"
+      person_id: "31084"
+      covers: null
+      start: null
+      end: null
+    - character: "Angelica Schuyler; Eliza Hamilton; Peggy Schuyler; Maria Reynolds"
+      performer: "Emmy Raver Lampman"
+      person_id: "30982"
+      covers: null
+      start: null
+      end: null
+    - character: "Angelica Schuyler"
+      performer: "Betsy Struxness"
+      person_id: "10404"
+      covers: null
+      start: null
+      end: null
+    - character: "Eliza Hamilton"
+      performer: "Carleigh Bettiol"
+      person_id: "14448"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy Schuyler; Maria Reynolds"
+      performer: "Sasha Hutchings"
+      person_id: "98853"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "music director, orchestrator, co-arranger"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "music"
+      role: "Conductor"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Kurt Crowley"
+      person_id: "pbp-kurtcrowley"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Kurt Crowley"
+      person_id: "pbp-kurtcrowley"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "music"
+      role: "Conductor"
+      name: "Roberto Sinha"
+      person_id: "pbp-robertosinha"
+    - department: "music"
+      role: "Conductor"
+      name: "Ian Weinberger"
+      person_id: "pbp-ianweinberger"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Ian Weinberger"
+      person_id: "pbp-ianweinberger"
+    - department: "music"
+      role: "Conductor"
+      name: "Kurt Crowley"
+      person_id: "pbp-kurtcrowley"
+    - department: "music"
+      role: "Conductor"
+      name: "Mike Moise"
+      person_id: "pbp-mikemoise"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Mike Moise"
+      person_id: "pbp-mikemoise"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Mike Moise"
+      person_id: "pbp-mikemoise"
+    - department: "music"
+      role: "Associate Music Supervisor"
+      name: "Matt Gallagher"
+      person_id: "76580"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Patrick Fanning"
+      person_id: "pbp-patrickfanning"
+    - department: "music"
+      role: "Assistant Music Director"
+      name: "Peter van Reesema"
+      person_id: "pbp-petervanreesema"
+    - department: "music"
+      role: "Orchestrations"
       name: "Alex Lacamoire"
       person_id: "2509"
     - department: "direction"
@@ -246,6 +975,46 @@ people:
       role: "director"
       name: "Thomas Kail"
       person_id: "104579"
+    - department: "direction"
+      role: "Director"
+      name: "Thomas Kail"
+      person_id: "104579"
+    - department: "direction"
+      role: "Choreography"
+      name: "Andy Blankenbuehler"
+      person_id: "4859"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Patrick Vassel"
+      person_id: "87268"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Stephanie Klemons"
+      person_id: "101147"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Hannah Ryan"
+      person_id: "pbp-hannahryan"
+    - department: "direction"
+      role: "Supervising Director"
+      name: "Patrick Vassel"
+      person_id: "87268"
+    - department: "direction"
+      role: "Supervising Choreographer"
+      name: "Stephanie Klemons"
+      person_id: "101147"
+    - department: "direction"
+      role: "Resident Choreographer"
+      name: "Stephanie Klemons"
+      person_id: "101147"
+    - department: "direction"
+      role: "Supervising Choreographer"
+      name: "Michael Mindlin"
+      person_id: "78992"
+    - department: "direction"
+      role: "Associate Supervising Choreographer"
+      name: "Michael Balderrama"
+      person_id: "78437"
     - department: "design"
       role: "hair and wig designer"
       name: "Charles G LaPointe"
@@ -266,13 +1035,684 @@ people:
       role: "costume designer"
       name: "Paul Tazewell"
       person_id: "88040"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Angela Kahler"
+      person_id: "pbp-angelakahler"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Associate Wig & Hair Designer"
+      name: "Liz Printz"
+      person_id: "pbp-lizprintz"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Shawn McCulloch"
+      person_id: "pbp-shawnmcculloch"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jennifer Raskopf"
+      person_id: "pbp-jenniferraskopf"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Associate Wig & Hair Designer"
+      name: "Rachael Geier"
+      person_id: "pbp-rachaelgeier"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ryan J. Stofa"
+      person_id: "pbp-ryanjstofa"
   producers:
     - role: "producer"
       name: "The Public Theater"
       person_id: "103884"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Jeffrey Seller"
+      person_id: "54348"
+    - role: "Producer"
+      name: "Sander Jacobs"
+      person_id: "pbp-sanderjacobs"
+    - role: "Producer"
+      name: "Jill Furman"
+      person_id: "pbp-jillfurman"
+    - role: "Producer"
+      name: "The Public Theater"
+      person_id: "103884"
+    - role: "Executive Producer"
+      name: "Maggie Brohn"
+      person_id: "71617"
+  crew:
+    - role: "Production Stage Manager"
+      name: "J Philip Bassett"
+      person_id: "49691"
+    - role: "Stage Manager"
+      name: "Scott Rowen"
+      person_id: "99050"
+    - role: "Assistant Stage Manager"
+      name: "Deanna Weiner"
+      person_id: "pbp-deannaweiner"
+    - role: "Production Stage Manager"
+      name: "Amber White"
+      person_id: "pbp-amberwhite"
+    - role: "Assistant Stage Manager"
+      name: "Amber White"
+      person_id: "pbp-amberwhite"
+    - role: "Production Stage Manager"
+      name: "E. Cameron Holsinger"
+      person_id: "pbp-ecameronholsinger"
+    - role: "Stage Manager"
+      name: "E. Cameron Holsinger"
+      person_id: "pbp-ecameronholsinger"
+    - role: "Production Stage Manager"
+      name: "Saori Yokoo"
+      person_id: "pbp-saoriyokoo"
+    - role: "Stage Manager"
+      name: "Sara Gammage"
+      person_id: "pbp-saragammage"
+    - role: "Stage Manager"
+      name: "Tesia Childs"
+      person_id: "pbp-tesiachilds"
+    - role: "Assistant Stage Manager"
+      name: "Tesia Childs"
+      person_id: "pbp-tesiachilds"
+    - role: "Stage Manager"
+      name: "Raynelle Wright"
+      person_id: "pbp-raynellewright"
+    - role: "Assistant Stage Manager"
+      name: "Raynelle Wright"
+      person_id: "pbp-raynellewright"
+    - role: "Assistant Stage Manager"
+      name: "Josh Blye"
+      person_id: "pbp-joshblye"
+    - role: "Assistant Stage Manager"
+      name: "Janette Braggs"
+      person_id: "pbp-janettebraggs"
+    - role: "Assistant Stage Manager"
+      name: "Trisha Henson"
+      person_id: "106192"
+    - role: "Assistant Stage Manager"
+      name: "Cody Renard Richard"
+      person_id: "19253"
+    - role: "Assistant Stage Manager"
+      name: "Charlene Speyerer"
+      person_id: "15846"
+    - role: "Stage Manager"
+      name: "Deanna Weiner"
+      person_id: "pbp-deannaweiner"
+    - role: "Production Manager"
+      name: "Bridget Van Dyke"
+      person_id: "pbp-bridgetvandyke"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Alex Lacamoire"
+      person_id: "2509"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Kurt Crowley"
+      person_id: "pbp-kurtcrowley"
+      chair: null
+    - instrument: "Drums"
+      performer: "Andres Forero"
+      person_id: "4634"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Benny Reiner"
+      person_id: "pbp-bennyreiner"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Robin Macatangay"
+      person_id: "pbp-robinmacatangay"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Jonathan Dinklage"
+      person_id: "59119"
+      chair: null
+    - instrument: "Violin"
+      performer: "Erin Benim"
+      person_id: "pbp-erinbenim"
+      chair: null
+    - instrument: "Viola/Violin"
+      performer: "Mario Gotoh"
+      person_id: "pbp-mariogotoh"
+      chair: null
+    - instrument: "Cello"
+      performer: "Anja Wood"
+      person_id: "5173"
+      chair: null
+    - instrument: "Bass"
+      performer: "Richard Hammond"
+      person_id: "pbp-richardhammond"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Roberto Sinha"
+      person_id: "pbp-robertosinha"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Ian Weinberger"
+      person_id: "pbp-ianweinberger"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Mike Moise"
+      person_id: "pbp-mikemoise"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Patrick Fanning"
+      person_id: "pbp-patrickfanning"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Michael Piolet"
+      person_id: "pbp-michaelpiolet"
+      chair: null
+    - instrument: "Viola/Violin"
+      performer: "Monica K. Davis"
+      person_id: "pbp-monicakdavis"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Michael Luwoye"
+      person_id: "pbp-michaelluwoye"
+      character: "Aaron Burr"
+    - role: "Replacement Performer"
+      name: "Carvens Lissaint"
+      person_id: "pbp-carvenslissaint"
+      character: "Aaron Burr; George Washington; Marquis de Lafayette; Thomas Jefferson"
+    - role: "Replacement Performer"
+      name: "Andrew Chappelle"
+      person_id: "4673"
+      character: "Aaron Burr; Hercules Mulligan; James Madison; John Laurens; King George; Marquis de Lafayette; Philip Hamilton; Thomas Jefferson; Aaron Burr; King George"
+    - role: "Replacement Performer"
+      name: "Jon Rua"
+      person_id: "59062"
+      character: "Alexander Hamilton"
+    - role: "Replacement Performer"
+      name: "Bryson Bruce"
+      person_id: "pbp-brysonbruce"
+      character: "Alexander Hamilton; George Washington; Marquis de Lafayette; Thomas Jefferson; King George III; George Washington"
+    - role: "Replacement Performer"
+      name: "Jevon McFerrin"
+      person_id: "pbp-jevonmcferrin"
+      character: "Alexander Hamilton; Hercules Mulligan; James Madison; John Laurens; Marquis de Lafayette; Philip Hamilton; Thomas Jefferson"
+    - role: "Replacement Performer"
+      name: "Yana Perrault"
+      person_id: "112221"
+      character: "Angelica Schuyler"
+    - role: "Replacement Performer"
+      name: "Aubin Wise"
+      person_id: "pbp-aubinwise"
+      character: "Angelica Schuyler; Eliza Hamilton"
+    - role: "Replacement Performer"
+      name: "Stephanie Jae Park"
+      person_id: "101143"
+      character: "Angelica Schuyler; Eliza Hamilton; Maria Reynolds; Peggy Schuyler"
+    - role: "Replacement Performer"
+      name: "Jennie Harney-Fleming"
+      person_id: "pbp-jennieharneyfleming"
+      character: "Angelica Schuyler; Eliza Hamilton; Maria Reynolds; Peggy Schuyler"
+    - role: "Replacement Performer"
+      name: "Syndee Winters"
+      person_id: "pbp-syndeewinters"
+      character: "Angelica Schuyler; Eliza Hamilton; Maria Reynolds; Peggy Schuyler"
+    - role: "Replacement Performer"
+      name: "Giuseppe Bausilio"
+      person_id: "40692"
+      character: "Charles Lee; Ensemble"
+    - role: "Replacement Performer"
+      name: "JJ Niemann"
+      person_id: "pbp-jjniemann"
+      character: "Charles Lee; Ensemble"
+    - role: "Replacement Performer"
+      name: "John Michael Fiumara"
+      person_id: "pbp-johnmichaelfiumara"
+      character: "Charles Lee; Ensemble"
+    - role: "Replacement Performer"
+      name: "Rixey Terry"
+      person_id: "pbp-rixeyterry"
+      character: "Charles Lee; Ensemble"
+    - role: "Replacement Performer"
+      name: "Aaron J Albano"
+      person_id: "481"
+      character: "Charles Lee; Ensemble; King George"
+    - role: "Replacement Performer"
+      name: "Will Jewett"
+      person_id: "pbp-willjewett"
+      character: "Charles Lee; Ensemble; King George III"
+    - role: "Replacement Performer"
+      name: "Avery Sobczak"
+      person_id: "pbp-averysobczak"
+      character: "Charles Lee; Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Phil Colgan"
+      person_id: "pbp-philcolgan"
+      character: "Charles Lee; Ensemble; Swing; Universal Swing"
+    - role: "Replacement Performer"
+      name: "Roddy Kennedy"
+      person_id: "pbp-roddykennedy"
+      character: "Charles Lee; Samuel Seabury; Ensemble; Doctor; James Reynolds; Philip Schuyler; Swing"
+    - role: "Replacement Performer"
+      name: "Ryan Vasquez"
+      person_id: "97569"
+      character: "Doctor; Ensemble; James Reynolds; Philip Schuyler; Aaron Burr; Alexander Hamilton; George Washington; Hercules Mulligan; James Madison; Marquis de Lafayette; Thomas Jefferson; Aaron Burr; Alexander Hamilton; George Washington; Thomas Jefferson"
+    - role: "Replacement Performer"
+      name: "Marc delaCruz"
+      person_id: "72071"
+      character: "Doctor; Ensemble; James Reynolds; Philip Schuyler; Aaron Burr; Alexander Hamilton; John Laurens; King George; Marquis de Lafayette; Philip Hamilton; Thomas Jefferson; Aaron Burr; Alexander Hamilton; John Laurens; King George; Philip Hamilton"
+    - role: "Replacement Performer"
+      name: "Alexander Ferguson"
+      person_id: "pbp-alexanderferguson"
+      character: "Doctor; Ensemble; James Reynolds; Philip Schuyler; Aaron Burr; Alexander Hamilton; John Laurens; King George; Philip Hamilton"
+    - role: "Replacement Performer"
+      name: "Donald Webber Jr."
+      person_id: "24399"
+      character: "Doctor; Ensemble; James Reynolds; Philip Schuyler; Aaron Burr; Alexander Hamilton; John Laurens; Marquis de Lafayette; Philip Hamilton; Thomas Jefferson; Aaron Burr; Alexander Hamilton; John Laurens; Marquis de Lafayette; Philip Hamilton; Thomas Jefferson; Hercules Mulligan; James Madison"
+    - role: "Replacement Performer"
+      name: "Trey Curtis"
+      person_id: "pbp-treycurtis"
+      character: "Doctor; Ensemble; James Reynolds; Philip Schuyler; Alexander Hamilton; Hercules Mulligan; James Madison; John Laurens; Marquis de Lafayette; Philip Hamilton; Thomas Jefferson"
+    - role: "Replacement Performer"
+      name: "Gregory Haney"
+      person_id: "41975"
+      character: "Doctor; Ensemble; James Reynolds; Philip Schuyler; Swing"
+    - role: "Replacement Performer"
+      name: "Antuan Magic Raimone"
+      person_id: "pbp-antuanmagicraimone"
+      character: "Doctor; Ensemble; James Reynolds; Philip Schuyler; Swing; Universal Swing"
+    - role: "Replacement Performer"
+      name: "Amina Faye"
+      person_id: "pbp-aminafaye"
+      character: "Eliza Hamilton"
+    - role: "Replacement Performer"
+      name: "Jen Sese"
+      person_id: "54398"
+      character: "Eliza Hamilton; Angelica Schuyler; Peggy Schuyler; Maria Reynolds"
+    - role: "Replacement Performer"
+      name: "Candace Quarrels"
+      person_id: "pbp-candacequarrels"
+      character: "Eliza Hamilton; Angelica Schuyler; Peggy Schuyler; Maria Reynolds"
+    - role: "Replacement Performer"
+      name: "Tanairi Sade Vazquez"
+      person_id: "103031"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Zelig Williams"
+      person_id: "112549"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Daniel Gaymon"
+      person_id: "20928"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Raymond Baynard"
+      person_id: "91669"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Abby Jaros"
+      person_id: "pbp-abbyjaros"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ashley Merritt"
+      person_id: "pbp-ashleymerritt"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Cyndal Gilmore"
+      person_id: "pbp-cyndalgilmore"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Damani Van Rensalier"
+      person_id: "pbp-damanivanrensalier"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Hope Easterbrook"
+      person_id: "pbp-hopeeasterbrook"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Justice Moore"
+      person_id: "pbp-justicemoore"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Justin Dine Bryant"
+      person_id: "pbp-justindinebryant"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Karli Dinardo"
+      person_id: "pbp-karlidinardo"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Lexi Garcia"
+      person_id: "pbp-lexigarcia"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Sabrina Imamura"
+      person_id: "pbp-sabrinaimamura"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Sasha Hollinger"
+      person_id: "pbp-sashahollinger"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Nik Walker"
+      person_id: "84833"
+      character: "Ensemble; Aaron Burr; George Washington; Hercules Mulligan; James Madison"
+    - role: "Replacement Performer"
+      name: "Deon'te Goodman"
+      person_id: "pbp-deontegoodman"
+      character: "Ensemble; Aaron Burr; George Washington; Hercules Mulligan; James Madison"
+    - role: "Replacement Performer"
+      name: "Sean Green, Jr."
+      person_id: "pbp-seangreenjr"
+      character: "Ensemble; Aaron Burr; George Washington; Hercules Mulligan; James Madison"
+    - role: "Replacement Performer"
+      name: "Alex Nicholson"
+      person_id: "pbp-alexnicholson"
+      character: "Ensemble; Aaron Burr; George Washington; Hercules Mulligan; James Madison; Aaron Burr; Hercules Mulligan; James Madison; George Washington; King George III"
+    - role: "Replacement Performer"
+      name: "Colby Lewis"
+      person_id: "pbp-colbylewis"
+      character: "Ensemble; Aaron Burr; George Washington; Marquis de Lafayette; Thomas Jefferson; Hercules Mulligan; James Madison"
+    - role: "Replacement Performer"
+      name: "Jonathan Butler-Duplessis"
+      person_id: "pbp-jonathanbutlerduplessis"
+      character: "Ensemble; Aaron Burr; Hercules Mulligan; James Madison; George Washington; King George III"
+    - role: "Replacement Performer"
+      name: "Raven Thomas"
+      person_id: "pbp-raventhomas"
+      character: "Ensemble; Angelica Schuyler; Eliza Hamilton; Maria Reynolds; Peggy Schuyler"
+    - role: "Replacement Performer"
+      name: "Elizabeth Judd"
+      person_id: "pbp-elizabethjudd"
+      character: "Ensemble; Angelica Schuyler; Eliza Hamilton; Maria Reynolds; Peggy Schuyler; Angelica Schuyler; Eliza Hamilton; Maria Reynolds; Peggy Schuyler"
+    - role: "Replacement Performer"
+      name: "Erin Elizabeth Clemons"
+      person_id: "pbp-erinelizabethclemons"
+      character: "Ensemble; Angelica Schuyler; Eliza Hamilton; Maria Reynolds; Peggy Schuyler; Angelica Schuyler; Eliza Hamilton; Maria Reynolds; Peggy Schuyler"
+    - role: "Replacement Performer"
+      name: "Ta-Tynisa Wilson"
+      person_id: "pbp-tatynisawilson"
+      character: "Ensemble; Angelica Schuyler; Eliza Hamilton; Maria Reynolds; Peggy Schuyler; Angelica Schuyler; Eliza Hamilton; Maria Reynolds; Peggy Schuyler"
+    - role: "Replacement Performer"
+      name: "Julia Estrada"
+      person_id: "pbp-juliaestrada"
+      character: "Ensemble; Angelica Schuyler; Eliza Hamilton; Maria Reynolds; Peggy Schuyler; Angelica Schuyler; Eliza Hamilton; Peggy Schuyler; Maria Reynolds"
+    - role: "Replacement Performer"
+      name: "Cherry Torres"
+      person_id: "pbp-cherrytorres"
+      character: "Ensemble; Angelica Schuyler; Eliza Hamilton; Peggy Schuyler; Maria Reynolds"
+    - role: "Replacement Performer"
+      name: "Erin Ramirez"
+      person_id: "pbp-erinramirez"
+      character: "Ensemble; Angelica Schuyler; Eliza Hamilton; Peggy Schuyler; Maria Reynolds; Eliza Hamilton; Angelica Schuyler; Peggy Schuyler; Maria Reynolds"
+    - role: "Replacement Performer"
+      name: "Reanne Acasio"
+      person_id: "pbp-reanneacasio"
+      character: "Ensemble; Eliza Hamilton; Angelica Schuyler; Peggy Schuyler; Maria Reynolds"
+    - role: "Replacement Performer"
+      name: "Rickey Tripp"
+      person_id: "93371"
+      character: "Ensemble; George Eacker"
+    - role: "Replacement Performer"
+      name: "Preston Mui"
+      person_id: "pbp-prestonmui"
+      character: "Ensemble; George Eacker"
+    - role: "Replacement Performer"
+      name: "Terrance Spencer"
+      person_id: "pbp-terrancespencer"
+      character: "Ensemble; George Eacker"
+    - role: "Replacement Performer"
+      name: "Voltaire Wade Greene"
+      person_id: "108290"
+      character: "Ensemble; George Eacker; Hercules Mulligan; James Madison"
+    - role: "Replacement Performer"
+      name: "Gerald Avery"
+      person_id: "39848"
+      character: "Ensemble; George Eacker; Swing"
+    - role: "Replacement Performer"
+      name: "Tyler McKenzie"
+      person_id: "pbp-tylermckenzie"
+      character: "Ensemble; George Eacker; Universal Swing"
+    - role: "Replacement Performer"
+      name: "Malik Shabazz Kitchen"
+      person_id: "pbp-malikshabazzkitchen"
+      character: "Ensemble; John Laurens; Philip Hamilton"
+    - role: "Replacement Performer"
+      name: "Lauren Boyd"
+      person_id: "pbp-laurenboyd"
+      character: "Ensemble; Maria Reynolds; Peggy Schuyler"
+    - role: "Replacement Performer"
+      name: "Jennifer Geller"
+      person_id: "pbp-jennifergeller"
+      character: "Ensemble; Peggy Schuyler; Maria Reynolds"
+    - role: "Replacement Performer"
+      name: "Lauren Celentano"
+      person_id: "pbp-laurencelentano"
+      character: "Ensemble; Peggy Schuyler; Maria Reynolds"
+    - role: "Replacement Performer"
+      name: "Willie Smith III"
+      person_id: "pbp-williesmithiii"
+      character: "Ensemble; Samuel Seabury; George Eacker; Swing; Universal Swing"
+    - role: "Replacement Performer"
+      name: "Kyle Weiler"
+      person_id: "pbp-kyleweiler"
+      character: "Ensemble; Samuel Seabury; Swing"
+    - role: "Replacement Performer"
+      name: "Robert Walters"
+      person_id: "pbp-robertwalters"
+      character: "Ensemble; Samuel Seabury; Swing"
+    - role: "Replacement Performer"
+      name: "Daniel J Watts"
+      person_id: "20953"
+      character: "Ensemble; Samuel Seabury; Swing; Samuel Seabury"
+    - role: "Replacement Performer"
+      name: "Chloe Campbell"
+      person_id: "17644"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Eliza Ohman"
+      person_id: "29471"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Karla Puno Garcia"
+      person_id: "61943"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Ricardo A Zayas"
+      person_id: "92413"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Shonica Gooden"
+      person_id: "99990"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Kamille Upshaw-Darrington"
+      person_id: "pbp-kamilleupshawdarrington"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Kim Taylor"
+      person_id: "pbp-kimtaylor"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Kyla Bartholomeusz"
+      person_id: "pbp-kylabartholomeusz"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Taylor Broadard"
+      person_id: "pbp-taylorbroadard"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Eean Sherrod Cochran"
+      person_id: "pbp-eeansherrodcochran"
+      character: "Ensemble; Swing; John Laurens; Philip Hamilton; King George"
+    - role: "Replacement Performer"
+      name: "Dharon Jones"
+      person_id: "pbp-dharonjones"
+      character: "George Eacker; Ensemble; John Laurens; Philip Hamilton; Hercules Mulligan; James Madison"
+    - role: "Replacement Performer"
+      name: "Jimmie \"JJ\" Jeter"
+      person_id: "pbp-jimmiejjjeter"
+      character: "George Washington; Aaron Burr; Alexander Hamilton; Hercules Mulligan; James Madison; John Laurens; King George; Marquis de Lafayette; Philip Hamilton; Thomas Jefferson"
+    - role: "Replacement Performer"
+      name: "Desmond Sean Ellington"
+      person_id: "pbp-desmondseanellington"
+      character: "George Washington; Hercules Mulligan; James Madison"
+    - role: "Replacement Performer"
+      name: "Austin Smith"
+      person_id: "pbp-austinsmith"
+      character: "Hercules Mulligan; James Madison"
+    - role: "Replacement Performer"
+      name: "Gregory Treco"
+      person_id: "42014"
+      character: "Hercules Mulligan; James Madison; Aaron Burr; George Washington; Marquis de Lafayette; Thomas Jefferson"
+    - role: "Replacement Performer"
+      name: "Thayne Jasperson"
+      person_id: "103657"
+      character: "King George"
+    - role: "Replacement Performer"
+      name: "Morgan Marcell"
+      person_id: "81804"
+      character: "Maria Reynolds; Peggy Schuyler"
+    - role: "Replacement Performer"
+      name: "Sydney James Harcourt"
+      person_id: "102546"
+      character: "Marquis de Lafayette; Thomas Jefferson"
+    - role: "Replacement Performer"
+      name: "Chibueze Ihuoma"
+      person_id: "pbp-chibuezeihuoma"
+      character: "Philip Schuyler; James Reynolds; Doctor; Ensemble; Alexander Hamilton; Aaron Burr; Marquis de Lafayette; Thomas Jefferson; George Washington"
+    - role: "Replacement Performer"
+      name: "Christian Thompson"
+      person_id: "17838"
+      character: "Philip Schuyler; James Reynolds; Doctor; Ensemble; Alexander Hamilton; Aaron Burr; Marquis de Lafayette; Thomas Jefferson; King George III"
+    - role: "Replacement Performer"
+      name: "Nick Sanchez"
+      person_id: "84709"
+      character: "Philip Schuyler; James Reynolds; Doctor; Ensemble; Alexander Hamilton; Marquis de Lafayette; Aaron Burr; Thomas Jefferson; John Laurens; Philip Hamilton"
+    - role: "Replacement Performer"
+      name: "Sean Harrison Jones"
+      person_id: "pbp-seanharrisonjones"
+      character: "Samuel Seabury; Charles Lee; Ensemble"
+    - role: "Replacement Performer"
+      name: "Neil Haskell"
+      person_id: "84130"
+      character: "Samuel Seabury; Charles Lee; Ensemble; John Laurens; Philip Hamilton; King George III"
+    - role: "Replacement Performer"
+      name: "Eddy Lee"
+      person_id: "pbp-eddylee"
+      character: "Samuel Seabury; Ensemble; George Eacker; Swing; John Laurens; Alexander Hamilton; Philip Hamilton"
+    - role: "Replacement Performer"
+      name: "Lili Froehlich"
+      person_id: "67222"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Mikey Winslow"
+      person_id: "79660"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Samantha Pollino"
+      person_id: "98253"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Alex Larson"
+      person_id: "pbp-alexlarson"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Bella Rusli"
+      person_id: "pbp-bellarusli"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Brandon Hudson"
+      person_id: "pbp-brandonhudson"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Christina Glur"
+      person_id: "pbp-christinaglur"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Elizabeth Racanelli"
+      person_id: "pbp-elizabethracanelli"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Hope Endrenyi"
+      person_id: "pbp-hopeendrenyi"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Johanna Moise"
+      person_id: "pbp-johannamoise"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Mallory Michaellann"
+      person_id: "pbp-mallorymichaellann"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Yossi Chaikin"
+      person_id: "pbp-yossichaikin"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Nicholas Ryan"
+      person_id: "84611"
+      character: "Swing; Aaron Burr; George Washington; Marquis de Lafayette; Thomas Jefferson"
+    - role: "Replacement Performer"
+      name: "David Guzman"
+      person_id: "pbp-davidguzman"
+      character: "Swing; Alexander Hamilton; John Laurens; Philip Hamilton"
+    - role: "Replacement Performer"
+      name: "Adam Ali-Perez"
+      person_id: "pbp-adamaliperez"
+      character: "Swing; John Laurens; Philip Hamilton"
+    - role: "Replacement Performer"
+      name: "Amber Ardolino"
+      person_id: "4219"
+      character: "Swing; Maria Reynolds; Peggy Schuyler"
+    - role: "Replacement Performer"
+      name: "Gabriella Sorrentino"
+      person_id: "pbp-gabriellasorrentino"
+      character: "Swing; Peggy Schuyler; Maria Reynolds"
+    - role: "Replacement Performer"
+      name: "Amanda Braun"
+      person_id: "pbp-amandabraun"
+      character: "Swing; Universal Swing"
+    - role: "Replacement Performer"
+      name: "Desmond Nunn"
+      person_id: "pbp-desmondnunn"
+      character: "Swing; Universal Swing; John Laurens; Philip Hamilton"
+    - role: "Replacement Performer"
+      name: "Francesca Granell"
+      person_id: "34907"
+      character: "Universal Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-07-19"
@@ -3106,13 +4546,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
   - "No closing date recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -3151,6 +4588,7 @@ From its opening, Hamilton received near-universal acclaim. It premiered off-Bro
 | --- | --- |
 | Opened | 2015-08-06 |
 | Previewed from | 2015-07-13 |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -3169,7 +4607,9 @@ No pre-Broadway engagement recorded.
 | Aaron Burr | Leslie Odom Jr. |
 | Alexander Hamilton | Javier Muñoz |
 | Alexander Hamilton | Lin Manuel Miranda |
+| Alexander Hamilton [at certain performances] | Javier Muñoz |
 | Angelica Schuyler | Renee Elise Goldsberry |
+| Charles Lee; Ensemble | Jon Rua |
 | Eliza Hamilton | Phillipa Soo |
 | Ensemble | Sydney James Harcourt |
 | Ensemble | Thayne Jasperson |
@@ -3181,36 +4621,272 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ariana DeBose |
 | Ensemble | Sasha Hutchings |
 | Ensemble | Seth Stewart |
+| Ensemble | Austin Smith |
+| George Eacker; Ensemble | Ephraim Sykes |
 | George Washington | Christopher Jackson |
 | Hercules Mulligan | Okieriete Onaodowan |
+| Hercules Mulligan; James Madison | Okieriete Onaodowan |
+| John Laurens; Philip Hamilton | Anthony Ramos |
+| King George | Jonathan Groff |
 | King George III | Jonathan Groff |
 | Maria Reynolds | Alysha Deslorieux |
 | Maria Reynolds | Jasmine Cephas Jones |
 | Marquis de Lafayette | Ryan Vasquez |
+| Marquis de Lafayette; Thomas Jefferson | Daveed Diggs |
+| Peggy Schuyler; Maria Reynolds | Jasmine Cephas Jones |
 | Performer | Stephanie Klemons |
 | Performer | Voltaire Wade Greene |
 | Performer | Andrew Chappelle |
 | Performer | Morgan Marcell |
 | Performer | Neil Haskell |
+| Philip Schuyler; James Reynolds; Doctor; Ensemble | Sydney James Harcourt |
 | Phillip Hamilton | Anthony Ramos |
+| Samuel Seabury; Ensemble | Thayne Jasperson |
 | Thomas Jefferson | Daveed Diggs |
+| Unnamed role | Stephanie Jae Park |
+| Unnamed role | Stephanie Umoh |
+| Unnamed role | Sydney James Harcourt |
+| Unnamed role | Thayne Jasperson |
+| Unnamed role | Wallace Smith |
+| Unnamed role | Yana Perrault |
+| Unnamed role | Brandon Victor Dixon |
+| Unnamed role | Brian d'Arcy James |
+| Unnamed role | Bryan Terrell Clark |
+| Unnamed role | Daniel Breaker |
+| Unnamed role | Daniel Yearwood |
+| Unnamed role | Denee Benton |
+| Unnamed role | Donald Webber Jr. |
+| Unnamed role | Euan Morton |
+| Unnamed role | Alysha Deslorieux |
+| Unnamed role | Andrew Call |
+| Unnamed role | Andrew Chappelle |
+| Unnamed role | Andrew Rannells |
+| Unnamed role | Isaiah Johnson |
+| Unnamed role | J Quinton Johnson |
+| Unnamed role | Jacob Guzman |
+| Unnamed role | James Monroe Iglehart |
+| Unnamed role | Javier Muñoz |
+| Unnamed role | Jin Ha |
+| Unnamed role | Jordan Fisher |
+| Unnamed role | Krystal Joy Brown |
+| Unnamed role | Kyle Scatliffe |
+| Unnamed role | Mandy Gonzalez |
+| Unnamed role | Marja Harmon |
+| Unnamed role | Austin Scott |
+| Unnamed role | Miguel Cervantes |
+| Unnamed role | Neil Haskell |
+| Unnamed role | Nicholas Christopher |
+| Unnamed role | Nik Walker |
+| Unnamed role | Rory O'Malley |
+| Unnamed role | Ryan Vasquez |
+| Unnamed role | Seth Stewart |
+| Unnamed role | Amina Faye |
+| Unnamed role | Anthony Lee Medina |
+| Unnamed role | Aubin Wise |
+| Unnamed role | Austin Smith |
+| Unnamed role | Bryson Bruce |
+| Unnamed role | Carvens Lissaint |
+| Unnamed role | Chaundre Hall-Broomfield |
+| Unnamed role | Cherry Torres |
+| Unnamed role | Colby Lewis |
+| Unnamed role | David Guzman |
+| Unnamed role | Deejay Young |
+| Unnamed role | Ebrin Stanley |
+| Unnamed role | Edred Utomi |
+| Unnamed role | Elizabeth Judd |
+| Unnamed role | Fergie L. Philippe |
+| Unnamed role | Jared Dixon |
+| Unnamed role | Jennie Harney-Fleming |
+| Unnamed role | Jevon McFerrin |
+| Unnamed role | Jimmie "JJ" Jeter |
+| Unnamed role | Jisel Soleil Ayon |
+| Unnamed role | Joanna A. Jones |
+| Unnamed role | Julia Estrada |
+| Unnamed role | Lauren Mariasoosay |
+| Unnamed role | Lencia Kebede |
+| Unnamed role | Lexi Lawson |
+| Unnamed role | Marcus John |
+| Unnamed role | Michael Luwoye |
+| Unnamed role | Morgan Anita Wood |
+| Unnamed role | Rubén J. Carbajal |
+| Unnamed role | Simon Longnight |
+| Unnamed role | Tamar Greene |
+| Unnamed role | Taran Killam |
+| Unnamed role | Trey Curtis |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aaron Burr | Bryson Bruce | Understudy/Swing |
+| Aaron Burr; George Washington | Sydney James Harcourt | Understudy/Swing |
+| Aaron Burr; George Washington | Austin Smith | Understudy/Swing |
+| Alexander Hamilton | Javier Muñoz | Understudy/Swing |
+| Angelica Schuyler | Betsy Struxness | Understudy/Swing |
+| Angelica Schuyler; Eliza Hamilton; Peggy Schuyler; Maria Reynolds | Emmy Raver Lampman | Understudy/Swing |
+| Eliza Hamilton | Carleigh Bettiol | Understudy/Swing |
+| Eliza Hamilton; Angelica Schuyler; Peggy Schuyler; Maria Reynolds | Alysha Deslorieux | Understudy/Swing |
+| Hercules Mulligan; James Madison | Ephraim Sykes | Understudy/Swing |
+| John Laurens; Philip Hamilton | Thayne Jasperson | Understudy/Swing |
+| Marquis de Lafayette; Thomas Jefferson | Seth Stewart | Understudy/Swing |
+| Peggy Schuyler; Maria Reynolds | Sasha Hutchings | Understudy/Swing |
+| Swing | Stephanie Klemons | Understudy/Swing |
+| Swing | Voltaire Wade Greene | Understudy/Swing |
+| Swing | Morgan Marcell | Understudy/Swing |
+| Swing | Neil Haskell | Understudy/Swing |
+| Swing; John Laurens; Philip Hamilton; Marquis de Lafayette; Thomas Jefferson; Hercules Mulligan; James Madison | Andrew Chappelle | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aaron Burr | Michael Luwoye | Replacement Performer |
+| Aaron Burr; George Washington; Marquis de Lafayette; Thomas Jefferson | Carvens Lissaint | Replacement Performer |
+| Aaron Burr; Hercules Mulligan; James Madison; John Laurens; King George; Marquis de Lafayette; Philip Hamilton; Thomas Jefferson; Aaron Burr; King George | Andrew Chappelle | Replacement Performer |
+| Alexander Hamilton | Jon Rua | Replacement Performer |
+| Alexander Hamilton; George Washington; Marquis de Lafayette; Thomas Jefferson; King George III; George Washington | Bryson Bruce | Replacement Performer |
+| Alexander Hamilton; Hercules Mulligan; James Madison; John Laurens; Marquis de Lafayette; Philip Hamilton; Thomas Jefferson | Jevon McFerrin | Replacement Performer |
+| Angelica Schuyler | Yana Perrault | Replacement Performer |
+| Angelica Schuyler; Eliza Hamilton | Aubin Wise | Replacement Performer |
+| Angelica Schuyler; Eliza Hamilton; Maria Reynolds; Peggy Schuyler | Stephanie Jae Park | Replacement Performer |
+| Angelica Schuyler; Eliza Hamilton; Maria Reynolds; Peggy Schuyler | Jennie Harney-Fleming | Replacement Performer |
+| Angelica Schuyler; Eliza Hamilton; Maria Reynolds; Peggy Schuyler | Syndee Winters | Replacement Performer |
+| Charles Lee; Ensemble | Giuseppe Bausilio | Replacement Performer |
+| Charles Lee; Ensemble | JJ Niemann | Replacement Performer |
+| Charles Lee; Ensemble | John Michael Fiumara | Replacement Performer |
+| Charles Lee; Ensemble | Rixey Terry | Replacement Performer |
+| Charles Lee; Ensemble; King George | Aaron J Albano | Replacement Performer |
+| Charles Lee; Ensemble; King George III | Will Jewett | Replacement Performer |
+| Charles Lee; Ensemble; Swing | Avery Sobczak | Replacement Performer |
+| Charles Lee; Ensemble; Swing; Universal Swing | Phil Colgan | Replacement Performer |
+| Charles Lee; Samuel Seabury; Ensemble; Doctor; James Reynolds; Philip Schuyler; Swing | Roddy Kennedy | Replacement Performer |
+| Doctor; Ensemble; James Reynolds; Philip Schuyler; Aaron Burr; Alexander Hamilton; George Washington; Hercules Mulligan; James Madison; Marquis de Lafayette; Thomas Jefferson; Aaron Burr; Alexander Hamilton; George Washington; Thomas Jefferson | Ryan Vasquez | Replacement Performer |
+| Doctor; Ensemble; James Reynolds; Philip Schuyler; Aaron Burr; Alexander Hamilton; John Laurens; King George; Marquis de Lafayette; Philip Hamilton; Thomas Jefferson; Aaron Burr; Alexander Hamilton; John Laurens; King George; Philip Hamilton | Marc delaCruz | Replacement Performer |
+| Doctor; Ensemble; James Reynolds; Philip Schuyler; Aaron Burr; Alexander Hamilton; John Laurens; King George; Philip Hamilton | Alexander Ferguson | Replacement Performer |
+| Doctor; Ensemble; James Reynolds; Philip Schuyler; Aaron Burr; Alexander Hamilton; John Laurens; Marquis de Lafayette; Philip Hamilton; Thomas Jefferson; Aaron Burr; Alexander Hamilton; John Laurens; Marquis de Lafayette; Philip Hamilton; Thomas Jefferson; Hercules Mulligan; James Madison | Donald Webber Jr. | Replacement Performer |
+| Doctor; Ensemble; James Reynolds; Philip Schuyler; Alexander Hamilton; Hercules Mulligan; James Madison; John Laurens; Marquis de Lafayette; Philip Hamilton; Thomas Jefferson | Trey Curtis | Replacement Performer |
+| Doctor; Ensemble; James Reynolds; Philip Schuyler; Swing | Gregory Haney | Replacement Performer |
+| Doctor; Ensemble; James Reynolds; Philip Schuyler; Swing; Universal Swing | Antuan Magic Raimone | Replacement Performer |
+| Eliza Hamilton | Amina Faye | Replacement Performer |
+| Eliza Hamilton; Angelica Schuyler; Peggy Schuyler; Maria Reynolds | Jen Sese | Replacement Performer |
+| Eliza Hamilton; Angelica Schuyler; Peggy Schuyler; Maria Reynolds | Candace Quarrels | Replacement Performer |
+| Ensemble | Tanairi Sade Vazquez | Replacement Performer |
+| Ensemble | Zelig Williams | Replacement Performer |
+| Ensemble | Daniel Gaymon | Replacement Performer |
+| Ensemble | Raymond Baynard | Replacement Performer |
+| Ensemble | Abby Jaros | Replacement Performer |
+| Ensemble | Ashley Merritt | Replacement Performer |
+| Ensemble | Cyndal Gilmore | Replacement Performer |
+| Ensemble | Damani Van Rensalier | Replacement Performer |
+| Ensemble | Hope Easterbrook | Replacement Performer |
+| Ensemble | Justice Moore | Replacement Performer |
+| Ensemble | Justin Dine Bryant | Replacement Performer |
+| Ensemble | Karli Dinardo | Replacement Performer |
+| Ensemble | Lexi Garcia | Replacement Performer |
+| Ensemble | Sabrina Imamura | Replacement Performer |
+| Ensemble | Sasha Hollinger | Replacement Performer |
+| Ensemble; Aaron Burr; George Washington; Hercules Mulligan; James Madison | Nik Walker | Replacement Performer |
+| Ensemble; Aaron Burr; George Washington; Hercules Mulligan; James Madison | Deon'te Goodman | Replacement Performer |
+| Ensemble; Aaron Burr; George Washington; Hercules Mulligan; James Madison | Sean Green, Jr. | Replacement Performer |
+| Ensemble; Aaron Burr; George Washington; Hercules Mulligan; James Madison; Aaron Burr; Hercules Mulligan; James Madison; George Washington; King George III | Alex Nicholson | Replacement Performer |
+| Ensemble; Aaron Burr; George Washington; Marquis de Lafayette; Thomas Jefferson; Hercules Mulligan; James Madison | Colby Lewis | Replacement Performer |
+| Ensemble; Aaron Burr; Hercules Mulligan; James Madison; George Washington; King George III | Jonathan Butler-Duplessis | Replacement Performer |
+| Ensemble; Angelica Schuyler; Eliza Hamilton; Maria Reynolds; Peggy Schuyler | Raven Thomas | Replacement Performer |
+| Ensemble; Angelica Schuyler; Eliza Hamilton; Maria Reynolds; Peggy Schuyler; Angelica Schuyler; Eliza Hamilton; Maria Reynolds; Peggy Schuyler | Elizabeth Judd | Replacement Performer |
+| Ensemble; Angelica Schuyler; Eliza Hamilton; Maria Reynolds; Peggy Schuyler; Angelica Schuyler; Eliza Hamilton; Maria Reynolds; Peggy Schuyler | Erin Elizabeth Clemons | Replacement Performer |
+| Ensemble; Angelica Schuyler; Eliza Hamilton; Maria Reynolds; Peggy Schuyler; Angelica Schuyler; Eliza Hamilton; Maria Reynolds; Peggy Schuyler | Ta-Tynisa Wilson | Replacement Performer |
+| Ensemble; Angelica Schuyler; Eliza Hamilton; Maria Reynolds; Peggy Schuyler; Angelica Schuyler; Eliza Hamilton; Peggy Schuyler; Maria Reynolds | Julia Estrada | Replacement Performer |
+| Ensemble; Angelica Schuyler; Eliza Hamilton; Peggy Schuyler; Maria Reynolds | Cherry Torres | Replacement Performer |
+| Ensemble; Angelica Schuyler; Eliza Hamilton; Peggy Schuyler; Maria Reynolds; Eliza Hamilton; Angelica Schuyler; Peggy Schuyler; Maria Reynolds | Erin Ramirez | Replacement Performer |
+| Ensemble; Eliza Hamilton; Angelica Schuyler; Peggy Schuyler; Maria Reynolds | Reanne Acasio | Replacement Performer |
+| Ensemble; George Eacker | Rickey Tripp | Replacement Performer |
+| Ensemble; George Eacker | Preston Mui | Replacement Performer |
+| Ensemble; George Eacker | Terrance Spencer | Replacement Performer |
+| Ensemble; George Eacker; Hercules Mulligan; James Madison | Voltaire Wade Greene | Replacement Performer |
+| Ensemble; George Eacker; Swing | Gerald Avery | Replacement Performer |
+| Ensemble; George Eacker; Universal Swing | Tyler McKenzie | Replacement Performer |
+| Ensemble; John Laurens; Philip Hamilton | Malik Shabazz Kitchen | Replacement Performer |
+| Ensemble; Maria Reynolds; Peggy Schuyler | Lauren Boyd | Replacement Performer |
+| Ensemble; Peggy Schuyler; Maria Reynolds | Jennifer Geller | Replacement Performer |
+| Ensemble; Peggy Schuyler; Maria Reynolds | Lauren Celentano | Replacement Performer |
+| Ensemble; Samuel Seabury; George Eacker; Swing; Universal Swing | Willie Smith III | Replacement Performer |
+| Ensemble; Samuel Seabury; Swing | Kyle Weiler | Replacement Performer |
+| Ensemble; Samuel Seabury; Swing | Robert Walters | Replacement Performer |
+| Ensemble; Samuel Seabury; Swing; Samuel Seabury | Daniel J Watts | Replacement Performer |
+| Ensemble; Swing | Chloe Campbell | Replacement Performer |
+| Ensemble; Swing | Eliza Ohman | Replacement Performer |
+| Ensemble; Swing | Karla Puno Garcia | Replacement Performer |
+| Ensemble; Swing | Ricardo A Zayas | Replacement Performer |
+| Ensemble; Swing | Shonica Gooden | Replacement Performer |
+| Ensemble; Swing | Kamille Upshaw-Darrington | Replacement Performer |
+| Ensemble; Swing | Kim Taylor | Replacement Performer |
+| Ensemble; Swing | Kyla Bartholomeusz | Replacement Performer |
+| Ensemble; Swing | Taylor Broadard | Replacement Performer |
+| Ensemble; Swing; John Laurens; Philip Hamilton; King George | Eean Sherrod Cochran | Replacement Performer |
+| George Eacker; Ensemble; John Laurens; Philip Hamilton; Hercules Mulligan; James Madison | Dharon Jones | Replacement Performer |
+| George Washington; Aaron Burr; Alexander Hamilton; Hercules Mulligan; James Madison; John Laurens; King George; Marquis de Lafayette; Philip Hamilton; Thomas Jefferson | Jimmie "JJ" Jeter | Replacement Performer |
+| George Washington; Hercules Mulligan; James Madison | Desmond Sean Ellington | Replacement Performer |
+| Hercules Mulligan; James Madison | Austin Smith | Replacement Performer |
+| Hercules Mulligan; James Madison; Aaron Burr; George Washington; Marquis de Lafayette; Thomas Jefferson | Gregory Treco | Replacement Performer |
+| King George | Thayne Jasperson | Replacement Performer |
+| Maria Reynolds; Peggy Schuyler | Morgan Marcell | Replacement Performer |
+| Marquis de Lafayette; Thomas Jefferson | Sydney James Harcourt | Replacement Performer |
+| Philip Schuyler; James Reynolds; Doctor; Ensemble; Alexander Hamilton; Aaron Burr; Marquis de Lafayette; Thomas Jefferson; George Washington | Chibueze Ihuoma | Replacement Performer |
+| Philip Schuyler; James Reynolds; Doctor; Ensemble; Alexander Hamilton; Aaron Burr; Marquis de Lafayette; Thomas Jefferson; King George III | Christian Thompson | Replacement Performer |
+| Philip Schuyler; James Reynolds; Doctor; Ensemble; Alexander Hamilton; Marquis de Lafayette; Aaron Burr; Thomas Jefferson; John Laurens; Philip Hamilton | Nick Sanchez | Replacement Performer |
+| Samuel Seabury; Charles Lee; Ensemble | Sean Harrison Jones | Replacement Performer |
+| Samuel Seabury; Charles Lee; Ensemble; John Laurens; Philip Hamilton; King George III | Neil Haskell | Replacement Performer |
+| Samuel Seabury; Ensemble; George Eacker; Swing; John Laurens; Alexander Hamilton; Philip Hamilton | Eddy Lee | Replacement Performer |
+| Swing | Lili Froehlich | Replacement Performer |
+| Swing | Mikey Winslow | Replacement Performer |
+| Swing | Samantha Pollino | Replacement Performer |
+| Swing | Alex Larson | Replacement Performer |
+| Swing | Bella Rusli | Replacement Performer |
+| Swing | Brandon Hudson | Replacement Performer |
+| Swing | Christina Glur | Replacement Performer |
+| Swing | Elizabeth Racanelli | Replacement Performer |
+| Swing | Hope Endrenyi | Replacement Performer |
+| Swing | Johanna Moise | Replacement Performer |
+| Swing | Mallory Michaellann | Replacement Performer |
+| Swing | Yossi Chaikin | Replacement Performer |
+| Swing; Aaron Burr; George Washington; Marquis de Lafayette; Thomas Jefferson | Nicholas Ryan | Replacement Performer |
+| Swing; Alexander Hamilton; John Laurens; Philip Hamilton | David Guzman | Replacement Performer |
+| Swing; John Laurens; Philip Hamilton | Adam Ali-Perez | Replacement Performer |
+| Swing; Maria Reynolds; Peggy Schuyler | Amber Ardolino | Replacement Performer |
+| Swing; Peggy Schuyler; Maria Reynolds | Gabriella Sorrentino | Replacement Performer |
+| Swing; Universal Swing | Amanda Braun | Replacement Performer |
+| Swing; Universal Swing; John Laurens; Philip Hamilton | Desmond Nunn | Replacement Performer |
+| Universal Swing | Francesca Granell | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Mike Moise |
+| Assistant Music Director | Peter van Reesema |
+| Associate Conductor | Ian Weinberger, Kurt Crowley, Mike Moise, Patrick Fanning |
+| Associate Music Director | Kurt Crowley |
+| Associate Music Supervisor | Matt Gallagher |
+| Conductor | Alex Lacamoire, Ian Weinberger, Kurt Crowley, Mike Moise, Roberto Sinha |
+| Music Supervisor | Alex Lacamoire |
+| Orchestrations | Alex Lacamoire |
 | music director, orchestrator, co-arranger | Alex Lacamoire |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Stephanie Klemons |
+| Associate Director | Patrick Vassel |
+| Associate Supervising Choreographer | Michael Balderrama |
+| Choreography | Andy Blankenbuehler |
+| Director | Thomas Kail |
+| Resident Choreographer | Stephanie Klemons |
+| Resident Director | Hannah Ryan |
+| Supervising Choreographer | Michael Mindlin, Stephanie Klemons |
+| Supervising Director | Patrick Vassel |
 | associate and supervising director | Patrick Vassel |
 | choreography | Andy Blankenbuehler |
 | director | Thomas Kail |
@@ -3219,6 +4895,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Jennifer Raskopf, Shawn McCulloch |
+| Assistant Lighting Designer | Amanda Zieve, Ryan J. Stofa |
+| Assistant Scenic Designer | Amanda Stephens |
+| Associate Costume Designer | Angela Kahler |
+| Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Designer | Rod Lemmond |
+| Associate Sound Designer | Jason Crystal |
+| Associate Wig & Hair Designer | Liz Printz, Rachael Geier |
+| Costume Design | Paul Tazewell |
+| Hair and Wig Design | Charles G LaPointe |
+| Lighting Design | Howell Binkley |
+| Scenic Design | David Korins |
+| Sound Design | Nevin Steinberg |
 | costume designer | Paul Tazewell |
 | hair and wig designer | Charles G LaPointe |
 | lighting designer | Howell Binkley |
@@ -3229,21 +4918,71 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM, SpotCo |
+| Assistant Company Manager | Kaitlin Fine, Nicole Parlamas |
+| Assistant General Manager | Dana Li |
+| Associate Company Manager | Anna Cortabitarte, Celina Lam, Holli Campbell, Joshua Grace, Justin Gleiberman, Nicole Parlamas |
+| Associate General Manager | Beth Renoni, Dana Li |
+| Casting | Bethany Knox, Telsey + Company |
+| Company Manager | Brig Berney |
+| Executive Producer | Maggie Brohn |
+| General Press Representative | Sam+Rudy+Media+Relations, The Press Room |
+| Press Representative | Christian Heino, Diane Vadnal, Gerilyn Shur, Jim Byk, Joe Trentacosta, Kelly Guiod, Louisa Pancoast, Maddie Greenberg, Miguel Mendiola, Nathan Souza, Nina Ward, Sam Rudy, Shane Marshall Brown |
+| Producer | Jeffrey Seller, Jill Furman, Sander Jacobs, The Public Theater |
 | casting | Telsey + Company |
 | producer | The Public Theater |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Amber White, Charlene Speyerer, Cody Renard Richard, Deanna Weiner, Janette Braggs, Josh Blye, Raynelle Wright, Tesia Childs, Trisha Henson |
+| Production Manager | Bridget Van Dyke |
+| Production Stage Manager | Amber White, E. Cameron Holsinger, J Philip Bassett, Saori Yokoo |
+| Stage Manager | Deanna Weiner, E. Cameron Holsinger, Raynelle Wright, Sara Gammage, Scott Rowen, Tesia Childs |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Richard Hammond |
+| Cello | Anja Wood |
+| Concertmaster | Jonathan Dinklage |
+| Drums | Andres Forero |
+| Guitar | Robin Macatangay |
+| Keyboard | Alex Lacamoire, Ian Weinberger, Kurt Crowley, Mike Moise, Patrick Fanning, Roberto Sinha |
+| Percussion | Benny Reiner, Michael Piolet |
+| Viola/Violin | Mario Gotoh, Monica K. Davis |
+| Violin | Erin Benim |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Ableton Programmer | Scott Wasserman |
+| Arrangements | Alex Lacamoire, Lin Manuel Miranda |
+| Assistant Dance Captain | David Guzman, Eliza Ohman, Karla Puno Garcia, Roddy Kennedy, Voltaire Wade Greene, Willie Smith III |
+| Associate Production Supervisor | Amber White |
+| Associate Synthesizer Programmer | Jeremy King, Taylor Williams, Tim Crook |
+| Book | Lin Manuel Miranda |
+| Dance Captain | Adam Ali-Perez, Chloe Campbell, David Guzman, Desmond Nunn, Eliza Ohman, Gabriella Sorrentino, Karla Puno Garcia, Kim Taylor, Lili Froehlich, Morgan Marcell, Roddy Kennedy, Stephanie Klemons, Voltaire Wade Greene, Yossi Chaikin |
+| Dance Supervisor | Jennifer Jancuska, Michael Mindlin |
+| Dialect Coach | Dawn-Elin Fraser |
+| General Management | Andy Jones, Baseline Theatrical |
+| Inspired by the book <i>Alexander Hamilton</i> by | Ron Chernow |
+| Intimacy Coordinator | Ann James |
+| Lyrics | Lin Manuel Miranda |
+| Music | Lin Manuel Miranda |
+| Music Associate | Wendy Bobbitt Cavett |
+| Music Coordinator | Michael Aarons, Michael Keller |
+| Music Copying | Emily Grishman, Emily Grishman Music Preparation, Katharine Edmonds |
+| Music Direction | Alex Lacamoire, Ian Weinberger, Kurt Crowley, Mike Moise, Roberto Sinha |
+| Production Photographer | Joan Marcus |
+| Production Supervisor | Amber White, J Philip Bassett |
+| Social Media | Marathon Digital |
+| Synthesizer and Drum Programming | Randy Cohen |
+| Technical Supervision | Hudson Theatrical Associates |
+| Universal Music Associate | Matt Gallagher |
 | book, music, lyrics | Lin Manuel Miranda |
 | universal music associate | Matt Gallagher |
 
@@ -3299,13 +5038,9 @@ Hamilton narrates Alexander Hamilton's life in two acts, and details among other
 ## Data Gaps
 
 - No closing date recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

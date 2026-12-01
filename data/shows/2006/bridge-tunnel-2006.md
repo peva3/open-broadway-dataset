@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-01-12"
   opening: "2006-01-26"
   closing: "2006-08-06"
 counts:
-  previews: null
+  previews: 16
   performances: 213
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "2006-01-26"
       end: "2006-08-06"
@@ -49,6 +49,14 @@ people:
       role: "director"
       name: "Tony Taccone"
       person_id: "105977"
+    - department: "direction"
+      role: "Director"
+      name: "Tony Taccone"
+      person_id: "105977"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Steve Colman"
+      person_id: "101501"
     - department: "design"
       role: "sound designer"
       name: "Christopher Cronin"
@@ -73,6 +81,22 @@ people:
       role: "associate lighting designer"
       name: "Sarah Maines"
       person_id: "98763"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Sarah Maines"
+      person_id: "98763"
   producers:
     - role: "producer"
       name: "Boyett Ostar Productions"
@@ -83,8 +107,41 @@ people:
     - role: "associate producer"
       name: "Tom Wirtshafter"
       person_id: "105678"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Michael Alden"
+      person_id: "pbp-michaelalden"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Associate Producer"
+      name: "Tom Wirtshafter"
+      person_id: "105678"
+    - role: "Associate Producer"
+      name: "Jayson Jackson"
+      person_id: "pbp-jaysonjackson"
+    - role: "Associate Producer"
+      name: "Judith Aidoo"
+      person_id: "pbp-judithaidoo"
+    - role: "Associate Producer"
+      name: "Elvera Roussel"
+      person_id: "pbp-elveraroussel"
+    - role: "Originating Producer"
+      name: "The Culture Project"
+      person_id: "103726"
   crew:
     - role: "production stage manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Production Stage Manager"
+      name: "Laurie Goldfeder"
+      person_id: "65188"
+    - role: "Production Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
   orchestra: []
@@ -271,7 +328,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -293,19 +349,20 @@ sources:
 
 # Bridge & Tunnel
 
-*Original play · opened 26 January 2006 at the Hayes Theatre, New York*
+*Original play · opened 26 January 2006 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2006-01-26 |
-| Previewed from | — |
+| Previewed from | 2006-01-12 |
+| Previews | 16 |
 | Closed | 2006-08-06 |
 | Performances | 213 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -324,6 +381,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -332,6 +393,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Steve Colman |
+| Director | Tony Taccone |
 | assistant director | Steve Colman |
 | director | Tony Taccone |
 
@@ -339,6 +402,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Sarah Maines |
+| Lighting Design | Howell Binkley |
+| Scenic Design | David Korins |
+| Sound Design | Christopher Cronin |
 | assistant scenic designer | Lawrence Hutcheson |
 | associate lighting designer | Sarah Maines |
 | associate scenic designer | Rod Lemmond |
@@ -350,6 +417,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Elvera Roussel, Jayson Jackson, Judith Aidoo, Tom Wirtshafter |
+| Company Manager | Chris Morey |
+| Marketing | Marcia Pendelton, Nancy Richards |
+| Originating Producer | The Culture Project |
+| Press Representative | Glenna Freedman, Pete Sanders, Shane Marshall Brown, The Pete Sanders Group |
+| Producer | Bob Boyett, Eric Falkenstein, Michael Alden, Ostar Productions |
 | advertising | Inc. Serino Coyne |
 | associate producer | Tom Wirtshafter |
 | general manager richards / climan, inc. | Tamar Climan |
@@ -362,6 +436,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Beverly Jenkins, Laurie Goldfeder |
 | production stage manager | Beverly Jenkins |
 
 ## Orchestra
@@ -372,6 +447,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Design | Lawrence Hutcheson |
+| Associate Set Design | Rod Lemmond |
+| Developed at | Berkeley Repertory Theatre |
+| General Management | RichardsCliman Inc |
+| Music | Asa Taccone, DJ Rekha |
+| Playwright | Sarah Jones |
+| Production Photography | Paul Kolnik |
+| Technical Supervision | Aurora Productions |
 | playwright | Sarah Jones |
 | production photographer | Paul Kolnik |
 | technical supervisor | Aurora Productions |
@@ -408,7 +491,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-05-25"
-  closing: null
+  closing: "1936-06-01"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "National Theatre"
       city: "New York"
       start: "1936-05-25"
-      end: null
+      end: "1936-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -212,6 +212,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Honorable Jim Hackler, County Chairman"
+      performer: "Charles Coburn"
+      person_id: "82667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sassafras Livingstone"
+      performer: "James Kirkwood"
+      person_id: "51756"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,12 +234,23 @@ people:
       role: "director (staging)"
       name: "Sam Forrest"
       person_id: "98082"
+    - department: "direction"
+      role: "Staging"
+      name: "Sam Forrest"
+      person_id: "98082"
     - department: "design"
       role: "scenic designer"
       name: "W Oden Waller"
       person_id: "108560"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Oden Waller"
+      person_id: "111263"
   producers:
     - role: "producer"
+      name: "The Players"
+      person_id: "103866"
+    - role: "Producer"
       name: "The Players"
       person_id: "103866"
   crew: []
@@ -263,7 +288,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -302,12 +326,13 @@ The County Chairman is a 1903 comedy play by George Ade, which was one of his gr
 | --- | --- |
 | Opened | 1936-05-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-06-01 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | National Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -330,6 +355,7 @@ No pre-Broadway engagement recorded.
 | Glabe Overton | Philip F Borughton |
 | Henry | James La Curto |
 | Honorable Jim Hackler, County Chairman | Charles Coburn |
+| Honorable Jim Hackler, County Chairman | Charles Coburn |
 | Jefferson Briscoe | Jay Fassett |
 | Joseph Whittker | Ben Smith |
 | Jupiter Pettaway | Ben Lackland |
@@ -338,6 +364,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Elias Rigby | Mary Ryan |
 | Mrs. Jefferson Briscoe | Eda Heinemann |
 | Riley Cleaver | Lyster Chambers |
+| Sassafras Livingstone | James Kirkwood |
 | Sassafras Livingstone | "ii" James Kirkwood |
 | Tilford Wheeler | Alexander Kirkland |
 | Uncle Eck Milbury | Parker Fennelly |
@@ -350,6 +377,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -358,18 +389,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sam Forrest |
 | director (staging) | Sam Forrest |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | William Oden Waller |
 | scenic designer | W Oden Waller |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Players |
 | producer | The Players |
 
 ## Stage Crew
@@ -384,6 +418,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Ade |
 | playwright | George Ade |
 
 ## Box Office
@@ -404,7 +439,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

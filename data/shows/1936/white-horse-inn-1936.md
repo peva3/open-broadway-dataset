@@ -1039,6 +1039,118 @@ people:
       start: null
       end: null
       note: null
+    - character: "Baker Kaufman; Singing Ensemble"
+      performer: "John Albert"
+      person_id: "56752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farmer Waldman; Singing Ensemble"
+      performer: "John Barry"
+      person_id: "pbp-johnbarry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zenzi; Child"
+      performer: "Eleanor Bauman"
+      person_id: "28978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farmer Thomas; Singing Ensemble"
+      performer: "Maurice Carr"
+      person_id: "77114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franz; Boy in the Ensemble"
+      performer: "Floyd Cornaby"
+      person_id: "34383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butcher Smith; Singing Ensemble"
+      performer: "Martin Leroy"
+      person_id: "75301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cook's Guide; Serenader"
+      performer: "Albert Mahler"
+      person_id: "2154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Proprietor of The Black Bull; Singing Ensemble"
+      performer: "Anthony Marvin"
+      person_id: "6213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Proprietor of The Golden Beer; Boy in the Ensemble"
+      performer: "Jack Millard"
+      person_id: "50504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pepi"
+      performer: "Mme. Reverelly"
+      person_id: "pbp-mmereverelly"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farmer Christensen; Boy in the Ensemble"
+      performer: "Ed Smith"
+      person_id: "26633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honeymooner; Girl in the Ensemble"
+      performer: "Mary Sutherland"
+      person_id: "76284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Proprietor of Alpine Rose Inn; Singing Ensemble"
+      performer: "Norman Van Emburgh"
+      person_id: "85514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Proprietor of Esplanade Hotel; Singing Ensemble"
+      performer: "Howard Warriner"
+      person_id: "47560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in the Ensemble"
+      performer: "Ed Hall"
+      person_id: "pbp-edhall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "May Muth"
+      person_id: "77741"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -1063,18 +1175,48 @@ people:
       role: "musical director"
       name: "Victor Baravalle"
       person_id: "107128"
+    - department: "music"
+      role: "Musical Director"
+      name: "Victor Baravelle"
+      person_id: "107129"
+    - department: "music"
+      role: "Orchestration"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "direction"
       role: "choreographer"
+      name: "Max Rivers"
+      person_id: "77392"
+    - department: "direction"
+      role: "Director"
+      name: "Erik Charell"
+      person_id: "31334"
+    - department: "direction"
+      role: "Choreography"
       name: "Max Rivers"
       person_id: "77392"
     - department: "design"
       role: "scenic designer"
       name: "Ernst Stern"
       person_id: "31668"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ernst Stern"
+      person_id: "31668"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernst Stern"
+      person_id: "31668"
   producers:
     - role: "producer"
       name: "Inc. Laurence Rivers"
       person_id: "65139"
+    - role: "Producer"
+      name: "Erik Charell"
+      person_id: "31334"
+    - role: "Producer"
+      name: "Laurence Rivers, Inc."
+      person_id: "pbp-laurenceriversinc"
   crew:
     - role: "stage manager"
       name: "Charles Mather"
@@ -1082,6 +1224,21 @@ people:
     - role: "assistant stage manager"
       name: "Richard Whale"
       person_id: "93257"
+    - role: "Stage Manager"
+      name: "Charles Mather"
+      person_id: "16705"
+    - role: "Assistant Stage Manager"
+      name: "Burton McEvilly"
+      person_id: "13582"
+    - role: "Assistant Stage Manager"
+      name: "Richard Whale"
+      person_id: "93257"
+    - role: "Assistant Stage Manager"
+      name: "Jack Voeth"
+      person_id: "50721"
+    - role: "Assistant Stage Manager"
+      name: "Hal Voeth"
+      person_id: "42945"
   orchestra: []
   replacements: []
 box_office:
@@ -1145,6 +1302,7 @@ sources:
 | --- | --- |
 | Opened | 1936-10-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-04-10 |
 | Performances | 223 |
 | Intermissions | 1 |
@@ -1161,6 +1319,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alpine Rose Hotel Porter | Milton Gill |
+| Baker Kaufman; Singing Ensemble | John Albert |
 | Boy in the Ensemble | Sidney Gordon |
 | Boy in the Ensemble | Thomas Blayney |
 | Boy in the Ensemble | William Bull |
@@ -1198,7 +1357,9 @@ No pre-Broadway engagement recorded.
 | Boy in the Ensemble | Mickey Moore |
 | Boy in the Ensemble | Paul Moore |
 | Boy in the Ensemble | Paul Shobat |
+| Boy in the Ensemble | Ed Hall |
 | Butcher Smith | Martin Le Roy |
+| Butcher Smith; Singing Ensemble | Martin Leroy |
 | Captain of the Steamboat | Grover White |
 | Child | Virginia Lodge |
 | Child | Walter Elliott |
@@ -1220,7 +1381,12 @@ No pre-Broadway engagement recorded.
 | Child | Babs Rossiter |
 | Child | Myra Green |
 | Cook's Guide | Albert Mahler |
+| Cook's Guide; Serenader | Albert Mahler |
 | Donald Hutton | Robert Halliday |
+| Farmer Christensen; Boy in the Ensemble | Ed Smith |
+| Farmer Thomas; Singing Ensemble | Maurice Carr |
+| Farmer Waldman; Singing Ensemble | John Barry |
+| Franz; Boy in the Ensemble | Floyd Cornaby |
 | Girl in the Ensemble | Sonia Efron |
 | Girl in the Ensemble | Sonia Sorel |
 | Girl in the Ensemble | Betsy Berkeley |
@@ -1265,16 +1431,22 @@ No pre-Broadway engagement recorded.
 | Hanni | Marie Marion |
 | Head Forester | Oscar Ragland |
 | Honeymooner | Harold Voeth |
+| Honeymooner; Girl in the Ensemble | Mary Sutherland |
 | Katarina Vogelhuber | Kitty Carlisle |
 | Ketterl | Ernst Robert |
 | Leopold | William Gaxton |
 | Miss Katzenjammer | Almira Sessions |
 | Natalie | Carol Stone |
 | Pepi | Reverelly |
+| Pepi | Mme. Reverelly |
 | Piccolo | Tommy Gavin |
 | Professor Hinzelman | Frederick Graham |
+| Proprietor of Alpine Rose Inn; Singing Ensemble | Norman Van Emburgh |
 | Proprietor of Esplanade Hotel | Howard Warriner |
+| Proprietor of Esplanade Hotel; Singing Ensemble | Howard Warriner |
 | Proprietor of The Black Bull | Anthony Marvin |
+| Proprietor of The Black Bull; Singing Ensemble | Anthony Marvin |
+| Proprietor of The Golden Beer; Boy in the Ensemble | Jack Millard |
 | Schoolmaster Pimperl | Nelson Clifford |
 | Singing Ensemble | Alfred Drake |
 | Singing Ensemble | Emily Marsh |
@@ -1293,6 +1465,7 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Arthur Vann |
 | Singing Ensemble | Arthur de+Voss |
 | Singing Ensemble | Maurice Carr |
+| Singing Ensemble | May Muth |
 | Singing Ensemble | Morrie Siegel |
 | Singing Ensemble | Nina Verde |
 | Singing Ensemble | Norman Van Emburgh |
@@ -1304,6 +1477,7 @@ No pre-Broadway engagement recorded.
 | The Shepherd Boy | Willi Lichtenberger |
 | William McGonigle | Billy House |
 | Zenzi | Eleanor Bauman |
+| Zenzi; Child | Eleanor Bauman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -1311,10 +1485,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Victor Baravelle |
+| Orchestration | Hans Spialek |
 | composer | Ralph Benatzky |
 | composer (additional music) | Norman Zeno |
 | composer (additional) | Robert Stolz |
@@ -1325,18 +1505,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Max Rivers |
+| Director | Erik Charell |
 | choreographer | Max Rivers |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernst Stern |
+| Scenic Design | Ernst Stern |
 | scenic designer | Ernst Stern |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | CG Stewart |
+| Press Representative | Beverly Kelly, David Tebet, William Fields |
+| Producer | Erik Charell, Laurence Rivers, Inc. |
 | general manager | CG Stewart |
 | press representative | David Tebet |
 | producer | Inc. Laurence Rivers |
@@ -1345,6 +1532,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Burton McEvilly, Hal Voeth, Jack Voeth, Richard Whale |
+| Stage Manager | Charles Mather |
 | assistant stage manager | Richard Whale |
 | stage manager | Charles Mather |
 
@@ -1356,6 +1545,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | David Freedman |
+| Additional Music | Eric Coates, Jara Benes, Richard Fall |
+| Additional music | Irving Caesar, Norman Zeno, Robert Stolz, Vivian Ellis, Will Irwin |
+| Book | Hans Mueller |
+| Lighting and Special Lighting Effects | Eugene Braun |
+| Lyrics | Irving Caesar |
+| Modern Dress Designs | Irene Sharaff |
+| Music | Ralph Benatsky |
+| Musical Advisor | Adam Gelbtrunk |
+| Suggestion | G. Kandelburg, Oskar Blumenthal |
+| Theatre Owned / Operated | The Rockefellers |
 | assistant to mr. erik charell | Frank Hall |
 | bookwriter | Hans Mueller |
 | theatre owner / operator | The Rockefellers |

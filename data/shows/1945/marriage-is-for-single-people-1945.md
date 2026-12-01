@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1945-11-21"
       end: "1945-11-24"
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Una"
+      performer: "Nancie B Marsland"
+      person_id: "83403"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,12 +129,26 @@ people:
       role: "director"
       name: "Stanley Logan"
       person_id: "100915"
+    - department: "direction"
+      role: "Director"
+      name: "Stanley Logan"
+      person_id: "100915"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "Virginia Kronberg"
+      person_id: "107926"
+    - role: "Producer"
+      name: "Ruth Holden"
+      person_id: "97224"
+    - role: "Producer"
       name: "Virginia Kronberg"
       person_id: "107926"
   crew: []
@@ -187,7 +208,7 @@ sources:
 
 # Marriage Is for Single People
 
-*Original play · opened 21 November 1945 at the Cort Theatre (Broadway), New York*
+*Original play · opened 21 November 1945 at the Cort Theatre, New York*
 
 ## Run
 
@@ -195,11 +216,12 @@ sources:
 | --- | --- |
 | Opened | 1945-11-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-11-24 |
 | Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -221,6 +243,7 @@ No pre-Broadway engagement recorded.
 | Reena Rowe | Anne Francine |
 | Reginald Hecuba | Nicholas Saunders |
 | Spencer Shilling | Robert Sully |
+| Una | Nancie B Marsland |
 | Una | Nancie Halliwell Hobbes |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -228,6 +251,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -237,18 +264,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Stanley Logan |
 | director | Stanley Logan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Ruth Holden, Virginia Kronberg |
 | producer | Virginia Kronberg |
 
 ## Stage Crew
@@ -263,6 +293,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Stanley Richards |
 | playwright | Stanley Richards |
 
 ## Box Office

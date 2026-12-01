@@ -7,26 +7,26 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1940-02-21"
-  closing: null
+  closing: "1940-05-04"
 counts:
   previews: null
   performances: 89
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Little Theatre"
+      city: "New York"
+      start: "1940-02-21"
+      end: "1940-05-04"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Little Theatre"
-        city: "London"
-        start: "1940-02-21"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -231,7 +231,38 @@ people:
       role: "lyricist (additional)"
       name: "Dorothy Fields"
       person_id: "25071"
-  producers: []
+    - department: "music"
+      role: "Musical Director"
+      name: "Hans Herberth"
+      person_id: "43105"
+    - department: "music"
+      role: "Musical Director"
+      name: "George Heinz"
+      person_id: "pbp-georgeheinz"
+    - department: "direction"
+      role: "Staging"
+      name: "Herbert Berghof"
+      person_id: "46528"
+    - department: "direction"
+      role: "Staging"
+      name: "Ezra Stone"
+      person_id: "99419"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lotte Goslar"
+      person_id: "68806"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lester Polakov"
+      person_id: "66863"
+  producers:
+    - role: "Producer"
+      name: "The American Viennese Group, Inc."
+      person_id: "pbp-theamericanviennesegroupinc"
   crew: []
   orchestra:
     - instrument: "violin"
@@ -241,6 +272,22 @@ people:
     - instrument: "accordion"
       performer: "Stanley Forbes"
       person_id: "100872"
+      chair: null
+    - instrument: "Piano"
+      performer: "Hans Herberth"
+      person_id: "43105"
+      chair: null
+    - instrument: "Piano"
+      performer: "George Heinz"
+      person_id: "pbp-georgeheinz"
+      chair: null
+    - instrument: "Accordion"
+      performer: "Stanley Forbes"
+      person_id: "100872"
+      chair: null
+    - instrument: "Violin"
+      performer: "Bert Silving"
+      person_id: "9916"
       chair: null
   replacements: []
 box_office:
@@ -272,14 +319,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -287,7 +331,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -300,7 +343,7 @@ sources:
 
 # Reunion in New York
 
-*Original revue · opened 21 February 1940 at the Little Theatre, London*
+*Original revue · opened 21 February 1940 at the Little Theatre, New York*
 
 ## Run
 
@@ -308,20 +351,17 @@ sources:
 | --- | --- |
 | Opened | 1940-02-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1940-05-04 |
 | Performances | 89 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Little Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Little Theatre | London | 1940-02-21 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -361,24 +401,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | George Heinz, Hans Herberth |
 | composer (additional) | Bert Silving |
 | lyricist (additional) | Dorothy Fields |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Lotte Goslar |
+| Staging | Ezra Stone, Herbert Berghof |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Lester Polakov |
+| Scenic Design | Harry Horner |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | The American Viennese Group, Inc. |
 
 ## Stage Crew
 
@@ -388,6 +441,9 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Accordion | Stanley Forbes |
+| Piano | George Heinz, Hans Herberth |
+| Violin | Bert Silving |
 | accordion | Stanley Forbes |
 | violin | Bert Silving |
 
@@ -395,6 +451,16 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Peter Barry, Stewart Arthur |
+| Additional Music | Bert Silving, M. Cooper Paul |
+| Conception | Lothar Metzl, Werner Michel |
+| Lyrics | Berenece Kazounoff, David Greggory |
+| Lyrics for "Stars in Your Eyes" | Dorothy Fields |
+| Music | André Singer, Werner Michel |
+| Music for "Stars in Your Eyes" | Fritz Kreisler |
+| Production Supervisor | Ezra Stone, Marc Daniels |
+| Sketches | Carl Don, Hans Lefebre, Richard Alma, Richard Holden |
+| Vocal Coach | Arthur Lessac |
 | production supervisor | Ezra Stone |
 | sketches | Hans Lefebre |
 
@@ -416,9 +482,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -426,9 +490,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

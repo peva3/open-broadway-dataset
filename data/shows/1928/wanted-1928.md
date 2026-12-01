@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-07-02"
-  closing: null
+  closing: "1928-07-31"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Wallack's Theatre"
       city: "New York"
       start: "1928-07-02"
-      end: null
+      end: "1928-07-31"
       note: null
   pre_broadway:
     flagged: false
@@ -129,54 +129,28 @@ people:
       role: "director"
       name: "Don Mullally"
       person_id: "24051"
+    - department: "direction"
+      role: "Director"
+      name: "Don Mullally"
+      person_id: "24051"
   producers: []
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2026-10-18"
-  last_week: "2026-11-22"
-  weeks: 6
-  total_gross: 3473328
-  total_attendance: 42431
-  total_performances: 17
-  average_ticket: 81.86
-  average_capacity_pct: 90.5
-  best_week: "2026-11-15"
-  best_week_gross: 711031
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2026-10-18"
-      gross: 451014
-      attendance: 5222
-      capacity_pct: 99.56
-      performances: 0
-    - week: "2026-10-25"
-      gross: 624087
-      attendance: 7840
-      capacity_pct: 93.42
-      performances: 0
-    - week: "2026-11-01"
-      gross: 508919
-      attendance: 6849
-      capacity_pct: 81.61
-      performances: 0
-    - week: "2026-11-08"
-      gross: 517134
-      attendance: 7916
-      capacity_pct: 94.33
-      performances: 1
-    - week: "2026-11-15"
-      gross: 711031
-      attendance: 7419
-      capacity_pct: 88.41
-      performances: 8
-    - week: "2026-11-22"
-      gross: 661143
-      attendance: 7185
-      capacity_pct: 85.62
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: null
   url: null
@@ -193,13 +167,14 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -212,9 +187,6 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Wanted
@@ -227,12 +199,13 @@ sources:
 | --- | --- |
 | Opened | 1928-07-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-07-31 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Wallack's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -262,6 +235,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -270,6 +247,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Don Mullally |
 | director | Don Mullally |
 
 ## Design
@@ -292,23 +270,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Don Mullally |
 | bookwriter | Don Mullally |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 6 |
-| First report | 2026-10-18 |
-| Last report | 2026-11-22 |
-| Total gross | $3,473,328 |
-| Paid attendance | 42,431 |
-| Reported performances | 17 |
-| Average ticket | $81.86 |
-| Average capacity | 90.5% |
-| Best week | 2026-11-15 · $711,031 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -324,19 +291,18 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

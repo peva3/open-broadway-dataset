@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-10-04"
-  closing: null
+  closing: "1934-10-31"
 counts:
   previews: null
   performances: 12
@@ -22,7 +22,7 @@ venues:
     - name: "Plymouth Theatre"
       city: "New York"
       start: "1934-10-04"
-      end: null
+      end: "1934-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -143,12 +143,23 @@ people:
       role: "director (staging)"
       name: "Owen Davis"
       person_id: "86400"
+    - department: "direction"
+      role: "Staging"
+      name: "Owen Davis"
+      person_id: "86400"
     - department: "design"
       role: "scenic designer"
       name: "Rollo Wayne"
       person_id: "95554"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rollo Wayne"
+      person_id: "95554"
   producers:
     - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
   crew: []
@@ -187,7 +198,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -217,12 +227,13 @@ sources:
 | --- | --- |
 | Opened | 1934-10-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-10-31 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Plymouth Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -254,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -262,18 +277,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Owen Davis |
 | director (staging) | Owen Davis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Rollo Wayne |
 | scenic designer | Rollo Wayne |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Shubert |
 | producer | Lee Shubert |
 
 ## Stage Crew
@@ -288,6 +306,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Owen Davis |
 | playwright | Owen Davis |
 
 ## Box Office
@@ -308,7 +327,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

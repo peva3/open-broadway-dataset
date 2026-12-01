@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-03-23"
-  closing: null
+  closing: "1938-06-01"
 counts:
   previews: null
   performances: 112
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1938-03-23"
-      end: null
+      end: "1938-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Boney"
+      performer: "Boney"
+      person_id: "pbp-boney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pheasant"
+      performer: "Ethel Barrymore Colt"
+      person_id: "31939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merlin"
+      performer: "Rex"
+      person_id: "pbp-rex"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,12 +136,23 @@ people:
       role: "director (staging)"
       name: "Stephen Haggard"
       person_id: "101287"
+    - department: "direction"
+      role: "Staging"
+      name: "Stephen Haggard"
+      person_id: "101287"
     - department: "design"
       role: "scenic designer"
       name: "Norris Houghton"
       person_id: "85540"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Norris Houghton"
+      person_id: "85540"
   producers:
     - role: "producer"
+      name: "Victor Payne Jennings"
+      person_id: "107218"
+    - role: "Producer"
       name: "Victor Payne Jennings"
       person_id: "107218"
   crew: []
@@ -159,7 +191,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -181,7 +212,7 @@ sources:
 
 # Whiteoaks
 
-*Unknown · opened 23 March 1938 at the Hudson Theatre (Broadway), New York*
+*Unknown · opened 23 March 1938 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -189,12 +220,13 @@ sources:
 | --- | --- |
 | Opened | 1938-03-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-06-01 |
 | Performances | 112 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -206,9 +238,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Adeline | Ethel Barrymore |
 | Aunt Augusta | Lenore Chippendale |
+| Boney | Boney |
 | Finch | Stephen Haggard |
 | Meg | Olive Reeves Smith |
+| Merlin | Rex |
 | Mr. Patton | Joseph Roeder |
+| Pheasant | Ethel Barrymore Colt |
 | Pheasant | Ethel Colt |
 | Piers | Richard Carlson |
 | Renny | Robert Shayne |
@@ -222,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -230,18 +269,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Stephen Haggard |
 | director (staging) | Stephen Haggard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Norris Houghton |
 | scenic designer | Norris Houghton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Victor Payne Jennings |
 | producer | Victor Payne Jennings |
 
 ## Stage Crew
@@ -256,6 +298,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Whiteoaks of Jalna" | Mazo De La Roche |
+| Writer | Mazo De La Roche |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -276,7 +320,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

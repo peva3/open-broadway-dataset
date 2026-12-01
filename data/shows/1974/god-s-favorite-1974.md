@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-12-03"
   opening: "1974-12-11"
   closing: "1975-03-22"
 counts:
-  previews: null
+  previews: 7
   performances: 116
   intermissions: 0
 runtime_minutes: null
@@ -135,7 +135,56 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ben Benjamin"
+      performer: "Larry Moss"
+      person_id: "64760"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ben Benjamin; Sidney Lipton"
+      performer: "Ken Olfson"
+      person_id: "63208"
+      covers: null
+      start: null
+      end: null
+    - character: "Rose Benjamin"
+      performer: "Jo Flores Chase"
+      person_id: "55755"
+      covers: null
+      start: null
+      end: null
+    - character: "David Benjamin"
+      performer: "Philip Cusack"
+      person_id: "89695"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Benjamin"
+      performer: "Richard Kuss"
+      person_id: "92893"
+      covers: null
+      start: null
+      end: null
+    - character: "Mady"
+      performer: "Mary Rio Lewis"
+      person_id: "76213"
+      covers: null
+      start: null
+      end: null
+    - character: "Morris"
+      performer: "Philip Lindsay"
+      person_id: "89774"
+      covers: null
+      start: null
+      end: null
+    - character: "Sara Benjamin"
+      performer: "Ellen Ruskin"
+      person_id: "30000"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -147,6 +196,14 @@ people:
       role: "director"
       name: "Michael Bennett"
       person_id: "78460"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Bob Avian"
+      person_id: "11920"
     - department: "design"
       role: "hair designer"
       name: "Howard Rodney"
@@ -163,12 +220,40 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Design"
+      name: "Howard Rodney"
+      person_id: "47523"
   producers:
     - role: "producer"
       name: "Eugene V Wolsk"
       person_id: "32461"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
   crew:
     - role: "stage manager"
+      name: "Philip Cusack"
+      person_id: "89695"
+    - role: "Production Stage Manager"
+      name: "Tom Porter"
+      person_id: "105566"
+    - role: "Stage Manager"
       name: "Philip Cusack"
       person_id: "89695"
   orchestra: []
@@ -217,11 +302,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -258,7 +340,8 @@ God's Favorite is a play by Neil Simon, loosely based on the Biblical Book of Jo
 | Field | Value |
 | --- | --- |
 | Opened | 1974-12-11 |
-| Previewed from | — |
+| Previewed from | 1974-12-03 |
+| Previews | 7 |
 | Closed | 1975-03-22 |
 | Performances | 116 |
 | Intermissions | 0 |
@@ -275,6 +358,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ben Benjamin | Ken Olfson |
+| Ben Benjamin | Larry Moss |
 | Ben Benjamin | Lawrence John Moss |
 | David Benjamin | Terry Kiser |
 | David Benjamin | Philip Cusack |
@@ -294,7 +378,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben Benjamin; Sidney Lipton | Ken Olfson | Understudy/Swing |
+| David Benjamin | Philip Cusack | Understudy/Swing |
+| Joe Benjamin | Richard Kuss | Understudy/Swing |
+| Mady | Mary Rio Lewis | Understudy/Swing |
+| Morris | Philip Lindsay | Understudy/Swing |
+| Rose Benjamin | Jo Flores Chase | Understudy/Swing |
+| Sara Benjamin | Ellen Ruskin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -304,6 +400,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Bob Avian |
+| Director | Michael Bennett |
 | assistant director | Bob Avian |
 | director | Michael Bennett |
 
@@ -311,6 +409,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph G Aulisi |
+| Hair Design | Howard Rodney |
+| Lighting Design | Tharon Musser |
+| Scenic Design | William Ritman |
 | costume designer | Joseph G Aulisi |
 | hair designer | Howard Rodney |
 | lighting designer | Tharon Musser |
@@ -320,6 +422,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant General Manager | Douglas C Baker |
+| Assistant Press Representative | Nini Finkelstein |
+| Casting | Shirley Rich |
+| Company Manager | Martin Cohen |
+| General Manager | Jose Véga |
+| General Press Representative | Solters / Sabinson / Roskin Inc. |
+| Press | Bud Westman |
+| Press Representative | Milly Schoenbaum |
+| Producer | Emanuel Azenberg, Eugene V Wolsk |
 | assistant general manager | Douglas C Baker |
 | assistant press representative | Nini Finkelstein |
 | casting | Shirley Rich |
@@ -333,6 +444,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Tom Porter |
+| Stage Manager | Philip Cusack |
 | stage manager | Philip Cusack |
 
 ## Orchestra
@@ -343,6 +456,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Crew | Helen Kira |
+| Production Supervisor | Tom Porter |
+| Writer | Neil Simon |
 | assistant to miss musser | Richard Winkler |
 | assistant to miss rich | Ellie Heller |
 | assistant to mr. rittman | Carole Lee Carroll |
@@ -375,15 +491,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

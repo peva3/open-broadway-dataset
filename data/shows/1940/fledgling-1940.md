@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1940-11-27"
       end: "1940-12-07"
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Kenneth Brede"
+      performer: "John Hoyt"
+      person_id: "57761"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,12 +115,23 @@ people:
       role: "director"
       name: "Heinrich Schnitzler"
       person_id: "44948"
+    - department: "direction"
+      role: "Director"
+      name: "Heinrich Schnitzler"
+      person_id: "44948"
     - department: "design"
       role: "scenic designer"
       name: "Richard Whorf"
       person_id: "93261"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard Whorf"
+      person_id: "93261"
   producers:
     - role: "producer"
+      name: "Otis Chatfield Taylor"
+      person_id: "86312"
+    - role: "Producer"
       name: "Otis Chatfield Taylor"
       person_id: "86312"
   crew: []
@@ -173,7 +191,7 @@ sources:
 
 # Fledgling
 
-*Original play · opened 27 November 1940 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 27 November 1940 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -181,11 +199,12 @@ sources:
 | --- | --- |
 | Opened | 1940-11-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-12-07 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -203,6 +222,7 @@ No pre-Broadway engagement recorded.
 | Hugh Linton | Ralph Morgan |
 | John Forbes | Walter Coy |
 | Kenneth Brede | John Hoysradt |
+| Kenneth Brede | John Hoyt |
 | Miss Harper | Margaret Clifford |
 | Richard Dennis | Tom Powers |
 | Stella Berrick | Lora Baxter |
@@ -213,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -221,18 +245,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Heinrich Schnitzler |
 | director | Heinrich Schnitzler |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Richard Whorf |
 | scenic designer | Richard Whorf |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Otis Chatfield Taylor |
 | producer | Otis Chatfield Taylor |
 
 ## Stage Crew
@@ -247,6 +274,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Follow the Furi" | Eleanor Carroll Chilton |
+| Writer | Eleanor Carroll Chilton, Philip Lewis |
 | playwright | Philip Lewis |
 
 ## Box Office

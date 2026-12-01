@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1954-11-04"
       end: "1956-12-16"
@@ -366,7 +366,267 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Lawrence Tibbett"
+      person_id: "65393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Billy Gilbert"
+      person_id: "11521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "June Roselle"
+      person_id: "pbp-juneroselle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Washburn"
+      person_id: "50732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clown; Sailor"
+      performer: "Herbert Banke"
+      person_id: "46523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer; Oyster Fancier"
+      performer: "Margaret Baxter"
+      person_id: "72291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Colonial Soldier; Moroccan Drummer"
+      performer: "Charles Blackwell"
+      person_id: "15985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Don Braswell"
+      person_id: "23917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lace Vendor; Living Statue"
+      performer: "Betty Carr"
+      person_id: "10530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friend of Charles; Living Statue"
+      performer: "Ronald Cecill"
+      person_id: "95733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aerialist; Friend of Charles"
+      performer: "Dean Crane"
+      person_id: "22562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Friend of Charles"
+      performer: "Michael DeMarco"
+      person_id: "78597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Living Statue; Nanette"
+      performer: "Norma Doggett"
+      person_id: "85284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Living Statue; Priest"
+      performer: "Ray Dorian"
+      person_id: "91504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arab Rug Seller"
+      performer: "Mohammed el Bakkar"
+      person_id: "81469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Pat Finch"
+      person_id: "86792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Sailor; Garage Owner"
+      performer: "Thomas Gleason"
+      person_id: "104485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fisherman"
+      performer: "Michael Gugleotti"
+      person_id: "78737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer"
+      performer: "Lindsay Kirkpatrick"
+      person_id: "67857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Clown"
+      performer: "Mike Mason"
+      person_id: "79613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Living Statue; Marie"
+      performer: "Ellen Matthews"
+      person_id: "29972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clown; Second Mate"
+      performer: "Henry Michel"
+      person_id: "46280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Friend of Charles"
+      performer: "Bill Pope"
+      person_id: "11242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Arab; Sailor"
+      performer: "Michael Scrittorale"
+      person_id: "79156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claudine; Trained Seal"
+      performer: "Tani Seitz"
+      person_id: "103039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claudette; Trained Seal"
+      performer: "Dran Seitz"
+      person_id: "25807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer; Living Statue"
+      performer: "Dolores Smith"
+      person_id: "23834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles; Pony"
+      performer: "Wally Strauss"
+      person_id: "108884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clown; Sailmaker"
+      performer: "Jack Washburn"
+      person_id: "50732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Customer"
+      performer: "Toni Wheelis"
+      person_id: "105820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fisherman; Pony Trainer"
+      performer: "Steve Wiland"
+      person_id: "101608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acolyte"
+      performer: "Gary Wright"
+      person_id: "37788"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Panisse"
+      performer: "C K Alexander"
+      person_id: "13772"
+      covers: null
+      start: null
+      end: null
+    - character: "Arab Singer"
+      performer: "Charles Blackwell"
+      person_id: "15985"
+      covers: null
+      start: null
+      end: null
+    - character: "Fishwife"
+      performer: "Pat Finch"
+      person_id: "86792"
+      covers: null
+      start: null
+      end: null
+    - character: "M. Brun; The Admiral"
+      performer: "Thomas Gleason"
+      person_id: "104485"
+      covers: null
+      start: null
+      end: null
+    - character: "Cesar; Escartifique"
+      performer: "Henry Michel"
+      person_id: "46280"
+      covers: null
+      start: null
+      end: null
+    - character: "Arab Dancing Girl"
+      performer: "Dolores Smith"
+      person_id: "23834"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -386,6 +646,22 @@ people:
       role: "orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Conductor"
+      name: "Pembroke Davenport"
+      person_id: "88741"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "direction"
       role: "publicity director"
       name: "Dick Weaver"
@@ -402,6 +678,18 @@ people:
       role: "director"
       name: "Joshua Logan"
       person_id: "60363"
+    - department: "direction"
+      role: "Director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Helen Tamiris"
+      person_id: "45632"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Dick Weaver"
+      person_id: "23542"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -410,8 +698,42 @@ people:
       role: "make-up designer"
       name: "Ernest Adler"
       person_id: "31438"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Assistant Designer to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Assistant Designer to Mr. Mielziner"
+      name: "Warren Clymer"
+      person_id: "109484"
   producers:
     - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - role: "Producer"
       name: "David Merrick"
       person_id: "22057"
   crew:
@@ -427,8 +749,130 @@ people:
     - role: "stage manager"
       name: "Kermit Kegley"
       person_id: "63554"
+    - role: "Production Manager"
+      name: "Jean Barrere"
+      person_id: "53430"
+    - role: "Stage Manager"
+      name: "Kermit Kegley"
+      person_id: "63554"
+    - role: "Stage Manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "Production Stage Manager"
+      name: "David Kanter"
+      person_id: "21898"
+    - role: "Assistant Stage Manager"
+      name: "Kevin Scott"
+      person_id: "63714"
+    - role: "Assistant Stage Manager"
+      name: "Beau Tilden"
+      person_id: "8943"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Barry Clifford"
+      person_id: "pbp-barryclifford"
+      character: "Acolyte; Cesario"
+    - role: "Replacement Performer"
+      name: "Sybil Scotford"
+      person_id: "102479"
+      character: "Acrobat; Marie"
+    - role: "Replacement Performer"
+      name: "Shawnee Smith"
+      person_id: "99597"
+      character: "Arab Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Mohammed el Bakkar"
+      person_id: "81469"
+      character: "Arab Singer"
+    - role: "Replacement Performer"
+      name: "Warren Galjour"
+      person_id: "109505"
+      character: "Butler; Clown"
+    - role: "Replacement Performer"
+      name: "Daniel Labielle"
+      person_id: "20977"
+      character: "Cesario"
+    - role: "Replacement Performer"
+      name: "Kippy Campbell"
+      person_id: "63906"
+      character: "Cesario"
+    - role: "Replacement Performer"
+      name: "Melinda Mills"
+      person_id: "pbp-melindamills"
+      character: "Claudette"
+    - role: "Replacement Performer"
+      name: "Lynne Broadbent"
+      person_id: "70488"
+      character: "Claudine; Trained Seal"
+    - role: "Replacement Performer"
+      name: "Don Braswell"
+      person_id: "23917"
+      character: "Clown"
+    - role: "Replacement Performer"
+      name: "Kevin Scott"
+      person_id: "63714"
+      character: "Clown; Sailmaker; Marius"
+    - role: "Replacement Performer"
+      name: "Henry Lascoe"
+      person_id: "46228"
+      character: "Escartifique; Panisse"
+    - role: "Replacement Performer"
+      name: "Dulcie Cooper"
+      person_id: "25914"
+      character: "Fish-stall Woman; Honorine"
+    - role: "Replacement Performer"
+      name: "Don Cerulli"
+      person_id: "pbp-doncerulli"
+      character: "Fisherman; Pony Trainer"
+    - role: "Replacement Performer"
+      name: "Jack Beaber"
+      person_id: "50069"
+      character: "Friend of Charles; Living Statue; Priest"
+    - role: "Replacement Performer"
+      name: "Florence Dunlap"
+      person_id: "34015"
+      character: "Honorine"
+    - role: "Replacement Performer"
+      name: "Betty Zollinger"
+      person_id: "10875"
+      character: "Lace Vendor"
+    - role: "Replacement Performer"
+      name: "Michael Scrittorale"
+      person_id: "79156"
+      character: "Living Statue"
+    - role: "Replacement Performer"
+      name: "Ruth Kuzub"
+      person_id: "97263"
+      character: "Living Statue"
+    - role: "Replacement Performer"
+      name: "Jack Washburn"
+      person_id: "50732"
+      character: "Marius"
+    - role: "Replacement Performer"
+      name: "Ellen McCown"
+      person_id: "29974"
+      character: "Michellette"
+    - role: "Replacement Performer"
+      name: "Janet Pavek"
+      person_id: "52924"
+      character: "Mimi; Fanny"
+    - role: "Replacement Performer"
+      name: "Pat Finch"
+      person_id: "86792"
+      character: "Nun"
+    - role: "Replacement Performer"
+      name: "Alan Carney"
+      person_id: "1780"
+      character: "Panisse"
+    - role: "Replacement Performer"
+      name: "Michael Gugleotti"
+      person_id: "78737"
+      character: "Solo Acrobat"
+    - role: "Replacement Performer"
+      name: "Eloise Milton"
+      person_id: "30201"
+      character: "Trained Seal"
 box_office:
   source: null
   first_week: null
@@ -473,11 +917,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -502,7 +944,7 @@ sources:
 
 # Fanny
 
-*Original musical · opened 04 November 1954 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 04 November 1954 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -515,11 +957,12 @@ The musical premiered on Broadway in 1954 and ran for 888 performances, and late
 | --- | --- |
 | Opened | 1954-11-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-12-16 |
 | Performances | 888 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -530,18 +973,38 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Sailor; Garage Owner | Thomas Gleason |
 | Acolyte | Daniel Labielle |
+| Acolyte | Gary Wright |
+| Acrobat; Colonial Soldier; Moroccan Drummer | Charles Blackwell |
+| Acrobat; Customer | Toni Wheelis |
+| Acrobat; Friend of Charles | Bill Pope |
+| Acrobat; Friend of Charles | Michael DeMarco |
+| Acrobat; Living Statue; Priest | Ray Dorian |
 | Aerialist | Dean Crane |
+| Aerialist; Friend of Charles | Dean Crane |
 | An Arab | Michael Scrittorale |
+| An Arab; Sailor | Michael Scrittorale |
 | Arab Dancing Girl | Nejla Ates |
+| Arab Rug Seller | Mohammed el Bakkar |
 | Butler | Mike Mason |
+| Butler; Clown | Mike Mason |
 | Cesar | Ezio Pinza |
 | Cesario | Lloyd Reese |
 | Charles | Wally Strauss |
+| Charles; Pony | Wally Strauss |
+| Claudette; Trained Seal | Dran Seitz |
+| Claudine; Trained Seal | Tani Seitz |
 | Clown | Henry Michel |
+| Clown; Sailmaker | Jack Washburn |
+| Clown; Sailor | Herbert Banke |
+| Clown; Second Mate | Henry Michel |
 | Colonial Soldier | Charles Blackwell |
 | Customer | Toni Wheelis |
+| Customer | Lindsay Kirkpatrick |
 | Customer | Ruth Kuzub |
+| Customer; Living Statue | Dolores Smith |
+| Customer; Oyster Fancier | Margaret Baxter |
 | Ensemble/Other Roles | Steve Wiland |
 | Ensemble/Other Roles | Tom Gleason |
 | Ensemble/Other Roles | Bill Pope |
@@ -561,13 +1024,20 @@ No pre-Broadway engagement recorded.
 | Fanny | Florence Henderson |
 | Fish-stall Woman | Florence Dunlap |
 | Fisherman | Jack Beaber |
+| Fisherman | Michael Gugleotti |
+| Fisherman; Pony Trainer | Steve Wiland |
 | Fishwife | Patricia Finch |
 | Friend of Charles | Michael De Marco |
 | Friend of Charles | Ronald Cecill |
+| Friend of Charles; Living Statue | Ronald Cecill |
 | Honorine | Edna Preston |
 | Lace Vendor | Betty Carr |
+| Lace Vendor; Living Statue | Betty Carr |
 | Living Statue | Ellen Matthews |
+| Living Statue; Marie | Ellen Matthews |
+| Living Statue; Nanette | Norma Doggett |
 | M. Brun | Don McHenry |
+| Maid | Pat Finch |
 | Maori Vendor | Katherine Graves |
 | Marius | William Tabbert |
 | Michellette | Jane House |
@@ -576,19 +1046,66 @@ No pre-Broadway engagement recorded.
 | Nun | Ruth Schumacher |
 | Panisse | Walter Slezak |
 | Panisse | C K Alexander |
+| Sailor | Don Braswell |
 | The Admiral | Gerald Price |
 | Trained Seal | Tani Seitz |
+| Unnamed role | Billy Gilbert |
+| Unnamed role | Jack Washburn |
+| Unnamed role | Lawrence Tibbett |
+| Unnamed role | June Roselle |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arab Dancing Girl | Dolores Smith | Understudy/Swing |
+| Arab Singer | Charles Blackwell | Understudy/Swing |
+| Cesar; Escartifique | Henry Michel | Understudy/Swing |
+| Fishwife | Pat Finch | Understudy/Swing |
+| M. Brun; The Admiral | Thomas Gleason | Understudy/Swing |
+| Panisse | C K Alexander | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Acolyte; Cesario | Barry Clifford | Replacement Performer |
+| Acrobat; Marie | Sybil Scotford | Replacement Performer |
+| Arab Dancing Girl | Shawnee Smith | Replacement Performer |
+| Arab Singer | Mohammed el Bakkar | Replacement Performer |
+| Butler; Clown | Warren Galjour | Replacement Performer |
+| Cesario | Daniel Labielle | Replacement Performer |
+| Cesario | Kippy Campbell | Replacement Performer |
+| Claudette | Melinda Mills | Replacement Performer |
+| Claudine; Trained Seal | Lynne Broadbent | Replacement Performer |
+| Clown | Don Braswell | Replacement Performer |
+| Clown; Sailmaker; Marius | Kevin Scott | Replacement Performer |
+| Escartifique; Panisse | Henry Lascoe | Replacement Performer |
+| Fish-stall Woman; Honorine | Dulcie Cooper | Replacement Performer |
+| Fisherman; Pony Trainer | Don Cerulli | Replacement Performer |
+| Friend of Charles; Living Statue; Priest | Jack Beaber | Replacement Performer |
+| Honorine | Florence Dunlap | Replacement Performer |
+| Lace Vendor | Betty Zollinger | Replacement Performer |
+| Living Statue | Michael Scrittorale | Replacement Performer |
+| Living Statue | Ruth Kuzub | Replacement Performer |
+| Marius | Jack Washburn | Replacement Performer |
+| Michellette | Ellen McCown | Replacement Performer |
+| Mimi; Fanny | Janet Pavek | Replacement Performer |
+| Nun | Pat Finch | Replacement Performer |
+| Panisse | Alan Carney | Replacement Performer |
+| Solo Acrobat | Michael Gugleotti | Replacement Performer |
+| Trained Seal | Eloise Milton | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Pembroke Davenport |
+| Musical Director | Lehman Engel |
+| Orchestrations | Philip J Lang |
+| Vocal Arrangements | Lehman Engel |
 | conductor | Pembroke Davenport |
 | lyricist | Harold Rome |
 | orchestrator | Philip J Lang |
@@ -598,6 +1115,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Helen Tamiris |
+| Director | Joshua Logan |
+| Publicity Director | Dick Weaver |
 | assistant to the director | Joseph Curtis |
 | choreographer | Helen Tamiris |
 | director | Joshua Logan |
@@ -607,6 +1127,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Designer to Mr. Mielziner | John Harvey, Warren Clymer |
+| Costume Design | Alvin Colt |
+| Hair Design | Ernest Adler |
+| Lighting Design | Jo Mielziner |
+| Make-Up Design | Ernest Adler |
+| Scenic Design | Jo Mielziner |
 | costume designer | Alvin Colt |
 | make-up designer | Ernest Adler |
 
@@ -614,6 +1140,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, John Golden |
+| Casting Consultant | Abe Newborn, Martin Baum |
+| General Manager | Jack Schlissel |
+| Press Representative | Robert Hector |
+| Producer | David Merrick, Joshua Logan |
 | advertising | John Golden |
 | casting consultant | Abe Newborn |
 | general manager | Jack Schlissel |
@@ -624,6 +1155,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Beau Tilden, Kevin Scott |
+| Production Manager | Jean Barrere |
+| Production Stage Manager | David Kanter |
+| Stage Manager | Charles Blackwell, Kermit Kegley |
 | assistant stage manager | Beau Tilden |
 | production manager | Jean Barrere |
 | production stage manager | David Kanter |
@@ -637,6 +1172,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the trilogy "Marius," "Fanny" and "Cesar" | Marcel Pagnol |
+| Book | Joshua Logan, SN Behrman |
+| Lyrics | Harold J Rome |
+| Music | Harold J Rome |
+| Music Contractor | Morris Stonzek |
+| Musical Continuity | Trude Rittman |
+| Speech Consultant | Dr. Simon R. Mitchneck |
 | assistant to miss tamaris | Dorothy Etheridge |
 | assistant to mr. colt | Frank Spencer |
 | assistant to mr. mielziner | John Harvey |
@@ -675,13 +1217,12 @@ The role of Acolyte was originated by then-child actor Gary Wright who went on t
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

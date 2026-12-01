@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-09-02"
-  closing: null
+  closing: "1929-10-01"
 counts:
   previews: null
   performances: 64
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1929-09-02"
-      end: null
+      end: "1929-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lieutenant Donaldson"
+      performer: "G. P. Huntley, Jr."
+      person_id: "pbp-gphuntleyjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kiroth"
+      performer: "Lota"
+      person_id: "pbp-lota"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,8 +157,15 @@ people:
       role: "director (staging)"
       name: "Joseph H Graham"
       person_id: "59637"
+    - department: "direction"
+      role: "Staging"
+      name: "Jo Graham"
+      person_id: "55758"
   producers:
     - role: "producer"
+      name: "Lew Cantor"
+      person_id: "66924"
+    - role: "Producer"
       name: "Lew Cantor"
       person_id: "66924"
   crew: []
@@ -182,7 +203,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -220,12 +240,13 @@ Soldiers and Women is a 1930 American pre-Code mystery crime film directed by Ed
 | --- | --- |
 | Opened | 1929-09-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-10-01 |
 | Performances | 64 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -244,7 +265,9 @@ No pre-Broadway engagement recorded.
 | Hendrich Rathje | Edward Fielding |
 | Khitmagars | Frank De Silva |
 | Khitmagars | Sarat Lahiri |
+| Kiroth | Lota |
 | Lieutenant Donaldson | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Lieutenant Donaldson | G. P. Huntley, Jr. |
 | Lieutenant Mason | Reginald Sheffield |
 | Marta | Ruth Rickaby |
 | Surgeon-Major Reynolds | Clifford Walker |
@@ -257,6 +280,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -265,6 +292,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jo Graham |
 | director (staging) | Joseph H Graham |
 
 ## Design
@@ -275,6 +303,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lew Cantor |
 | producer | Lew Cantor |
 
 ## Stage Crew
@@ -289,6 +318,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Tilton, Paul Hervey Fox |
 | playwright | George Tilton |
 
 ## Box Office
@@ -309,7 +339,6 @@ As described in a film review, Captain Clive Branch of the United States Marine 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

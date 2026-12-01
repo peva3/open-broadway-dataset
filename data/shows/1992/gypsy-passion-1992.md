@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: "1992-11-17"
   opening: "1992-11-17"
-  closing: null
+  closing: "1993-01-02"
 counts:
   previews: null
   performances: 55
@@ -22,7 +22,7 @@ venues:
     - name: "Plymouth Theatre"
       city: "New York"
       start: "1992-11-17"
-      end: null
+      end: "1993-01-02"
       note: null
   pre_broadway:
     flagged: false
@@ -128,10 +128,35 @@ people:
       start: null
       end: null
       note: null
+    - character: "Second Generation - Dancer"
+      performer: "Carmen de la Jeroma"
+      person_id: "pbp-carmendelajeroma"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Generation - Singer"
+      performer: "Pepe de la Joaquina"
+      person_id: "pbp-pepedelajoaquina"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Generation - Singer"
+      performer: "Juana la del Pipa"
+      person_id: "pbp-juanaladelpipa"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Manuel Morao"
+      person_id: "71924"
     - department: "direction"
       role: "choreographer"
       name: "Gitanos de Jerez"
@@ -144,6 +169,18 @@ people:
       role: "director (staging)"
       name: "Tomas Rodriquez Pantoja"
       person_id: "105691"
+    - department: "direction"
+      role: "Staging"
+      name: "Tomas Rodriquez Pantoja"
+      person_id: "105691"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gitanos de Jerez"
+      person_id: "40683"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Manuel Morao"
+      person_id: "71924"
     - department: "design"
       role: "scenic designer"
       name: "David Sumner"
@@ -160,11 +197,33 @@ people:
       role: "lighting designer"
       name: "Tom Sturge"
       person_id: "105630"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Sumner"
+      person_id: "22329"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mercedes Muñiz"
+      person_id: "78213"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tom Sturge"
+      person_id: "105630"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
   producers:
     - role: "producer (for the government of andalucia, spain)"
       name: "Andalucia Productions"
       person_id: "4499"
     - role: "producer"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Producer"
+      name: "Andalucia Productions"
+      person_id: "4499"
+    - role: "Producer"
       name: "Roy A Somlyo"
       person_id: "96474"
   crew: []
@@ -237,7 +296,7 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -268,12 +327,13 @@ sources:
 | --- | --- |
 | Opened | 1992-11-17 |
 | Previewed from | 1992-11-17 |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1993-01-02 |
 | Performances | 55 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Plymouth Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -286,13 +346,16 @@ No pre-Broadway engagement recorded.
 | First Generation - Guitarist | Manuel Morao |
 | First Generation - Singer | Lorenzo Galvez |
 | First Generation - Singer | Manuel Moneo |
+| First Generation - Singer | Juana la del Pipa |
 | Second Generation - Dancer | Concha Vargas |
 | Second Generation - Dancer | Juan Antonio Ogalla |
 | Second Generation - Dancer | Antonio el Pipa |
 | Second Generation - Dancer | Sara Baras |
+| Second Generation - Dancer | Carmen de la Jeroma |
 | Second Generation - Guitarist | Antonio Moreno |
 | Second Generation - Guitarist | Luis Moneo |
 | Second Generation - Singer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Second Generation - Singer | Pepe de la Joaquina |
 | Third Generation - Dancer | Estefania Aranda |
 | Third Generation - Dancer | Manuela Nuñez |
 | Third Generation - Dancer | Mercedes Ruiz |
@@ -304,14 +367,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Manuel Morao |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Manuel Morao |
+| Choreographer | Gitanos de Jerez |
+| Staging | Tomas Rodriquez Pantoja |
 | artistic director | Manuel Morao |
 | choreographer | Gitanos de Jerez |
 | director (staging) | Tomas Rodriquez Pantoja |
@@ -320,6 +392,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mercedes Muñiz |
+| Lighting Design | Tom Sturge |
+| Scenic Design | David Sumner |
+| Sound Design | Otts Munderloh |
 | costume designer | Mercedes Muñiz |
 | lighting designer | Tom Sturge |
 | scenic designer | David Sumner |
@@ -329,6 +405,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Great Scott Advertising |
+| Company Manager | Lisa M Poyer |
+| General Manager for Andalucia Productions | Luis Perez |
+| General Press Representative | Max Eisen |
+| Press Representative | Madelon Rosen Solomon |
+| Producer | Andalucia Productions, Roy A Somlyo |
 | advertising | Don Josephson |
 | company manager | Lisa M Poyer |
 | general press representative | Max Eisen |
@@ -348,6 +430,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Carlos Gorbea |
+| Writer | Tomas Rodriquez Pantoja |
 | playwright | Tomas Rodriquez Pantoja |
 | production supervisor | Carlos Gorbea |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -383,7 +467,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

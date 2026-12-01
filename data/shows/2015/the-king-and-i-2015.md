@@ -15,12 +15,12 @@ dates:
   closing: "2016-06-26"
 counts:
   previews: null
-  performances: 0
+  performances: 538
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "2015-04-16"
       end: "2016-06-26"
@@ -367,7 +367,491 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Marin Mazzie"
+      person_id: "73897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Analisa Leaming"
+      person_id: "4477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King of Siam"
+      performer: "Ken Watanabe"
+      person_id: "63246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Daniel Dae Kim"
+      person_id: "pbp-danieldaekim"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hoon Lee"
+      person_id: "47216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jose Llana"
+      person_id: "59311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Orton"
+      performer: "Murphy Guyer"
+      person_id: "83012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rocco Sisto"
+      person_id: "95228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis Leonowens"
+      performer: "Jake Lucas"
+      person_id: "51097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phra Alack; Propman (\"The Small House of Uncle Thomas\" Ballet)"
+      performer: "Marc Oka"
+      person_id: "72035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marc Oka"
+      person_id: "72035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alan Ariano"
+      person_id: "1750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Child"
+      performer: "Adriana Braganza"
+      person_id: "1182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Child"
+      performer: "Amaya Braganza"
+      person_id: "4217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Thomas (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "LaMae Caparas"
+      person_id: "64470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archer (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "Hsin Ping Chang"
+      person_id: "47587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "Andrew Cheng"
+      person_id: "4675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Child"
+      performer: "Lynn Masako Cheng"
+      person_id: "70455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Child"
+      performer: "Olivia Chun"
+      person_id: "86012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Singer (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "Ali Ewoldt"
+      person_id: "3105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fan Dancer; Royal Child"
+      performer: "Ethan Halford Holder"
+      person_id: "31913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel (\"The Small House of Uncle Thomas\" Ballet); George (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "Cole Horibe"
+      person_id: "19270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Singer (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "MaryAnn Hu"
+      person_id: "76367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Child"
+      performer: "James Ignacio"
+      person_id: "51681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Singer (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "Misa Ann Iwama"
+      person_id: "pbp-misaanniwama"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Ying Yaowalak; Royal Child"
+      performer: "Christie Kim"
+      person_id: "17850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Propman (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "Kelvin Moon Loh"
+      person_id: "63125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Topsy (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "Sumie Maeda"
+      person_id: "101981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Propman (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "Paul HeeSang Miller"
+      person_id: "87683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "Rommel Pierre O'Choa"
+      person_id: "95587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Court Dancer; Archer (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "Kristen Faith Oei"
+      person_id: "64133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fan Dancer; Dog (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "Autumn Ogawa"
+      person_id: "7816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Singer (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "Diane Phelan"
+      person_id: "23405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Child"
+      performer: "William Poon"
+      person_id: "111326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Propman (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "Brian Rivera"
+      person_id: "12937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dog (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "Bennyroyce Royon"
+      person_id: "9504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archer (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "Lainie Sakakura"
+      person_id: "64516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Singer (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "Ann Sanders"
+      person_id: "5409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Child"
+      performer: "Ian Saraceni"
+      person_id: "47957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "Atsuhisa Shinomiya"
+      person_id: "7547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Eva (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "Michiko Takemasa"
+      person_id: "79463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Court Dancer; Dog (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "Kei Tsuruharatani"
+      person_id: "62947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon of Legree (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "Christopher Vo"
+      person_id: "18168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Child"
+      performer: "Rocco Wu"
+      person_id: "95229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eliza (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+      performer: "XiaoChuan Xie"
+      person_id: "112192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Child"
+      performer: "Timothy Yang"
+      person_id: "105116"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Anna Leonowens"
+      performer: "Betsy Morgan"
+      person_id: "10399"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Aaron J Albano"
+      person_id: "481"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Billy Bustamante"
+      person_id: "11474"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Uncle Thomas (\"The Small House of Uncle Thomas\" Ballet); Topsy (\"The Small House of Uncle Thomas\" Ballet); Little Eva (\"The Small House of Uncle Thomas\" Ballet)"
+      performer: "Yuki Ozeki"
+      person_id: "112338"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Stephanie Jae Park"
+      person_id: "101143"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Prince Chulalongkorn; Louis Leonowens"
+      performer: "Sam Poon"
+      person_id: "98173"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Leonowens; Lady Thiang"
+      performer: "Ann Sanders"
+      person_id: "5409"
+      covers: null
+      start: null
+      end: null
+    - character: "King of Siam"
+      performer: "Paul Nakauchi"
+      person_id: "87867"
+      covers: null
+      start: null
+      end: null
+    - character: "King of Siam; Kralahome; Captain Orton"
+      performer: "Brian Rivera"
+      person_id: "12937"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Thiang"
+      performer: "Misa Ann Iwama"
+      person_id: "pbp-misaanniwama"
+      covers: null
+      start: null
+      end: null
+    - character: "Tuptim"
+      performer: "Ali Ewoldt"
+      person_id: "3105"
+      covers: null
+      start: null
+      end: null
+    - character: "Tuptim"
+      performer: "Diane Phelan"
+      person_id: "23405"
+      covers: null
+      start: null
+      end: null
+    - character: "Lun Tha"
+      performer: "Kelvin Moon Loh"
+      person_id: "63125"
+      covers: null
+      start: null
+      end: null
+    - character: "Lun Tha"
+      performer: "Paul HeeSang Miller"
+      person_id: "87683"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince Chulalongkorn"
+      performer: "Rocco Wu"
+      person_id: "95229"
+      covers: null
+      start: null
+      end: null
+    - character: "Louis Leonowens"
+      performer: "James Ignacio"
+      person_id: "51681"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Orton"
+      performer: "Edward Baker Duly"
+      person_id: "27680"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Edward Ramsey"
+      performer: "Murphy Guyer"
+      person_id: "83012"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Edward Ramsey; Simon of Legree (\"The Small House of Uncle Thomas\" Ballet)"
+      performer: "Rommel Pierre O'Choa"
+      person_id: "95587"
+      covers: null
+      start: null
+      end: null
+    - character: "Phra Alack; Angel (\"The Small House of Uncle Thomas\" Ballet); George (\"The Small House of Uncle Thomas\" Ballet)"
+      performer: "Andrew Cheng"
+      person_id: "4675"
+      covers: null
+      start: null
+      end: null
+    - character: "Phra Alack"
+      performer: "Cole Horibe"
+      person_id: "19270"
+      covers: null
+      start: null
+      end: null
+    - character: "Princess Ying Yaowalak"
+      performer: "Adriana Braganza"
+      person_id: "1182"
+      covers: null
+      start: null
+      end: null
+    - character: "Princess Ying Yaowalak"
+      performer: "Olivia Chun"
+      person_id: "86012"
+      covers: null
+      start: null
+      end: null
+    - character: "Eliza (\"The Small House of Uncle Thomas\" Ballet)"
+      performer: "LaMae Caparas"
+      person_id: "64470"
+      covers: null
+      start: null
+      end: null
+    - character: "Eliza (\"The Small House of Uncle Thomas\" Ballet)"
+      performer: "Michiko Takemasa"
+      person_id: "79463"
+      covers: null
+      start: null
+      end: null
+    - character: "Angel (\"The Small House of Uncle Thomas\" Ballet); George (\"The Small House of Uncle Thomas\" Ballet)"
+      performer: "Atsuhisa Shinomiya"
+      person_id: "7547"
+      covers: null
+      start: null
+      end: null
+    - character: "Simon of Legree (\"The Small House of Uncle Thomas\" Ballet)"
+      performer: "Kei Tsuruharatani"
+      person_id: "62947"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -387,6 +871,38 @@ people:
       role: "dance and incidental music arrangements"
       name: "Trude Rittmann"
       person_id: "106239"
+    - department: "music"
+      role: "Conductor"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Andrew Resnick"
+      person_id: "4784"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Charles duChateau"
+      person_id: "17185"
+    - department: "music"
+      role: "Conductor"
+      name: "Andrew Resnick"
+      person_id: "4784"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Charles duChateau"
+      person_id: "17185"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Keisuke Ikuma"
+      person_id: "pbp-keisukeikuma"
+    - department: "music"
+      role: "Dance & Incidental Music Arranged by"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "producer (managing director, lincoln center theater)"
       name: "Adam Siegel"
@@ -407,6 +923,46 @@ people:
       role: "original choreography"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "direction"
+      role: "Director"
+      name: "Bartlett Sher"
+      person_id: "8630"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Christopher Gattelli"
+      person_id: "18077"
+    - department: "direction"
+      role: "Original Choreography"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Tyne Rafaeli"
+      person_id: "pbp-tynerafaeli"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Greg Zane"
+      person_id: "41924"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
+    - department: "direction"
+      role: "LCT Producing Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
+    - department: "direction"
+      role: "LCT Managing Director"
+      name: "Adam Siegel"
+      person_id: "824"
+    - department: "direction"
+      role: "LCT Executive Director of Development & Planning"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
     - department: "design"
       role: "costume design"
       name: "Catherine Zuber"
@@ -423,16 +979,382 @@ people:
       role: "sound design"
       name: "Scott Lehrer"
       person_id: "99012"
+    - department: "design"
+      role: "Hair & Wigs"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up"
+      name: "Jon Carter"
+      person_id: "59015"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Associate Make-up Designer"
+      name: "Fiona Mifsud"
+      person_id: "pbp-fionamifsud"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Reid Thompson"
+      person_id: "pbp-reidthompson"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Shawn McCulloch"
+      person_id: "pbp-shawnmcculloch"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Wilberth Gonzalez"
+      person_id: "pbp-wilberthgonzalez"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Rachel K. Levy"
+      person_id: "pbp-rachelklevy"
+    - department: "design"
+      role: "Assistant Hair and Wig Designer"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Assistant Make-up Designer"
+      name: "Genavieve White"
+      person_id: "pbp-genavievewhite"
+    - department: "design"
+      role: "Mindich Chair Musical Theater Associate Producer"
+      name: "Ira Weitzman"
+      person_id: "48377"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Caroline Chao"
+      person_id: "14905"
   producers:
     - role: "producer (produced in association with)"
       name: "Group"
       person_id: "4218"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "production stage manager"
       name: "Jennifer Rae Moore"
       person_id: "54587"
-  orchestra: []
-  replacements: []
+    - role: "Props Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
+    - role: "Associate Props Supervisor"
+      name: "John Estep"
+      person_id: "pbp-johnestep"
+    - role: "Assistant Props Supervisor"
+      name: "Eric Reynolds"
+      person_id: "pbp-ericreynolds"
+    - role: "Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "Production Stage Manager"
+      name: "Jennifer Rae Moore"
+      person_id: "54587"
+    - role: "1st Assistant Stage Manager"
+      name: "Lisa Ann Chernoff"
+      person_id: "pbp-lisaannchernoff"
+    - role: "2nd Assistant Stage Manager"
+      name: "B. Bales Karlin"
+      person_id: "pbp-bbaleskarlin"
+    - role: "2nd Assistant Stage Manager"
+      name: "Katie Stevens"
+      person_id: "pbp-katiestevens"
+    - role: "2nd Assistant Stage Manager"
+      name: "Howard Tilkin"
+      person_id: "pbp-howardtilkin"
+  orchestra:
+    - instrument: "Cello"
+      performer: "Charles duChateau"
+      person_id: "17185"
+      chair: null
+    - instrument: "Flute"
+      performer: "Liz Mann"
+      person_id: "68134"
+      chair: null
+    - instrument: "Flute/Piccolo"
+      performer: "Diva Goodfriend Koven"
+      person_id: "23645"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Keisuke Ikuma"
+      person_id: "pbp-keisukeikuma"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Todd Palmer"
+      person_id: "105245"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Shari Hoffman"
+      person_id: "pbp-sharihoffman"
+      chair: null
+    - instrument: "Clarinet/Bass Clarinet"
+      performer: "Christopher Cullen"
+      person_id: "pbp-christophercullen"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Damian Primis"
+      person_id: "20579"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Lawrence DiBello"
+      person_id: "65282"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Adam Krauthamer"
+      person_id: "800"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Steven Sherts"
+      person_id: "pbp-stevensherts"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Chudoba"
+      person_id: "57121"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jason Covey"
+      person_id: "pbp-jasoncovey"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Wayne duMaine"
+      person_id: "109633"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mark Patterson"
+      person_id: "74757"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Joël Vaïsse"
+      person_id: "pbp-joelvaisse"
+      chair: null
+    - instrument: "Tuba"
+      performer: "Morris Kainuma"
+      person_id: "81866"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Daniel Haskins"
+      person_id: "20943"
+      chair: null
+    - instrument: "Harp"
+      performer: "Grace Paradise"
+      person_id: "41657"
+      chair: null
+    - instrument: "Violin (Concertmaster)"
+      performer: "Belinda Whitney"
+      person_id: "9025"
+      chair: null
+    - instrument: "Violin"
+      performer: "Lisa Matricardi"
+      person_id: "pbp-lisamatricardi"
+      chair: null
+    - instrument: "Violin"
+      performer: "Karl Kawahara"
+      person_id: "61900"
+      chair: null
+    - instrument: "Violin"
+      performer: "Louise Owen"
+      person_id: "69572"
+      chair: null
+    - instrument: "Violin"
+      performer: "Matthew Lehmann"
+      person_id: "76725"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rena Isbin"
+      person_id: "pbp-renaisbin"
+      chair: null
+    - instrument: "Viola"
+      performer: "Liuh Wen Ting"
+      person_id: "68115"
+      chair: null
+    - instrument: "Viola"
+      performer: "Debra Shufelt Dine"
+      person_id: "22746"
+      chair: null
+    - instrument: "Cello"
+      performer: "Peter Sachon"
+      person_id: "89408"
+      chair: null
+    - instrument: "Bass"
+      performer: "Lisa Stokes Chin"
+      person_id: "68059"
+      chair: null
+    - instrument: "Viola"
+      performer: "Mark Holloway"
+      person_id: "pbp-markholloway"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Kei Tsuruharatani"
+      person_id: "62947"
+      character: "Angel (\"The Small House of Uncle Thomas\" Ballet); George (\"The Small House of Uncle Thomas\" Ballet)"
+    - role: "Replacement Performer"
+      name: "Analisa Leaming"
+      person_id: "4477"
+      character: "Anna Leonowens"
+    - role: "Replacement Performer"
+      name: "Emily Stillings"
+      person_id: "pbp-emilystillings"
+      character: "Archer (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+    - role: "Replacement Performer"
+      name: "Erica Wong"
+      person_id: "31314"
+      character: "Archer (\"The Small House of Uncle Thomas\" Ballet); Ensemble; Royal Court Dancer"
+    - role: "Replacement Performer"
+      name: "Stephanie Jae Park"
+      person_id: "101143"
+      character: "Archer (\"The Small House of Uncle Thomas\" Ballet); Ensemble; Tuptim"
+    - role: "Replacement Performer"
+      name: "Kelli Youngman"
+      person_id: "pbp-kelliyoungman"
+      character: "Dog (\"The Small House of Uncle Thomas\" Ballet); Archer (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+    - role: "Replacement Performer"
+      name: "Emilio Ramos"
+      person_id: "pbp-emilioramos"
+      character: "Dog (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+    - role: "Replacement Performer"
+      name: "Nobutaka Mochimaru"
+      person_id: "pbp-nobutakamochimaru"
+      character: "Dog (\"The Small House of Uncle Thomas\" Ballet); Ensemble"
+    - role: "Replacement Performer"
+      name: "Arisa Odaka"
+      person_id: "pbp-arisaodaka"
+      character: "Dog (\"The Small House of Uncle Thomas\" Ballet); Ensemble; Fan Dancer; Little Eva (\"The Small House of Uncle Thomas\" Ballet); Topsy (\"The Small House of Uncle Thomas\" Ballet); Uncle Thomas (\"The Small House of Uncle Thomas\" Ballet)"
+    - role: "Replacement Performer"
+      name: "Korey Buecheler"
+      person_id: "pbp-koreybuecheler"
+      character: "Dog (\"The Small House of Uncle Thomas\" Ballet); Ensemble; Fan Dancer; Little Eva (\"The Small House of Uncle Thomas\" Ballet); Topsy (\"The Small House of Uncle Thomas\" Ballet); Uncle Thomas (\"The Small House of Uncle Thomas\" Ballet)"
+    - role: "Replacement Performer"
+      name: "Yuki Ozeki"
+      person_id: "112338"
+      character: "Eliza (\"The Small House of Uncle Thomas\" Ballet)"
+    - role: "Replacement Performer"
+      name: "Koh Mochizuki"
+      person_id: "pbp-kohmochizuki"
+      character: "Ensemble; Propman (\"The Small House of Uncle Thomas\" Ballet)"
+    - role: "Replacement Performer"
+      name: "Lydia Gaston"
+      person_id: "70295"
+      character: "Ensemble; Royal Singer (\"The Small House of Uncle Thomas\" Ballet)"
+    - role: "Replacement Performer"
+      name: "Misa Ann Iwama"
+      person_id: "pbp-misaanniwama"
+      character: "Ensemble; Royal Singer (\"The Small House of Uncle Thomas\" Ballet); Lady Thiang"
+    - role: "Replacement Performer"
+      name: "Alicia Kaori"
+      person_id: "pbp-aliciakaori"
+      character: "Ensemble; Royal Singer (\"The Small House of Uncle Thomas\" Ballet); Tuptim"
+    - role: "Replacement Performer"
+      name: "Q Lim"
+      person_id: "pbp-qlim"
+      character: "Ensemble; Royal Singer (\"The Small House of Uncle Thomas\" Ballet); Tuptim"
+    - role: "Replacement Performer"
+      name: "Julius Sermonia"
+      person_id: "61360"
+      character: "Ensemble; Simon of Legree (\"The Small House of Uncle Thomas\" Ballet); Lun Tha"
+    - role: "Replacement Performer"
+      name: "Mindy Lai"
+      person_id: "pbp-mindylai"
+      character: "Ensemble; Topsy (\"The Small House of Uncle Thomas\" Ballet)"
+    - role: "Replacement Performer"
+      name: "Hana Colley"
+      person_id: "pbp-hanacolley"
+      character: "Fan Dancer; Royal Child"
+    - role: "Replacement Performer"
+      name: "Alan Ariano"
+      person_id: "1750"
+      character: "Kralahome"
+    - role: "Replacement Performer"
+      name: "Marc Oka"
+      person_id: "72035"
+      character: "Kralahome"
+    - role: "Replacement Performer"
+      name: "MaryAnn Hu"
+      person_id: "76367"
+      character: "Lady Thiang"
+    - role: "Replacement Performer"
+      name: "Autumn Ogawa"
+      person_id: "7816"
+      character: "Little Eva (\"The Small House of Uncle Thomas\" Ballet); Topsy (\"The Small House of Uncle Thomas\" Ballet); Uncle Thomas (\"The Small House of Uncle Thomas\" Ballet)"
+    - role: "Replacement Performer"
+      name: "Billy Bustamante"
+      person_id: "11474"
+      character: "Lun Tha"
+    - role: "Replacement Performer"
+      name: "Kelvin Moon Loh"
+      person_id: "63125"
+      character: "Phra Alack"
+    - role: "Replacement Performer"
+      name: "Aidan Fong"
+      person_id: "pbp-aidanfong"
+      character: "Royal Child"
+    - role: "Replacement Performer"
+      name: "Avery Oliver Espiritu"
+      person_id: "pbp-averyoliverespiritu"
+      character: "Royal Child"
+    - role: "Replacement Performer"
+      name: "Jim Kaplan"
+      person_id: "pbp-jimkaplan"
+      character: "Royal Child"
+    - role: "Replacement Performer"
+      name: "Kasey Youme Lee"
+      person_id: "pbp-kaseyyoumelee"
+      character: "Royal Child"
+    - role: "Replacement Performer"
+      name: "Kitana Rojanatavorn"
+      person_id: "pbp-kitanarojanatavorn"
+      character: "Royal Child"
+    - role: "Replacement Performer"
+      name: "Bonale Fambrini"
+      person_id: "pbp-bonalefambrini"
+      character: "Royal Child; Louis Leonowens; Prince Chulalongkorn"
+    - role: "Replacement Performer"
+      name: "Atsuhisa Shinomiya"
+      person_id: "7547"
+      character: "Royal Court Dancer"
+    - role: "Replacement Performer"
+      name: "Aaron J Albano"
+      person_id: "481"
+      character: "Simon of Legree (\"The Small House of Uncle Thomas\" Ballet)"
+    - role: "Replacement Performer"
+      name: "Rocco Sisto"
+      person_id: "95228"
+      character: "Sir Edward Ramsey"
+    - role: "Replacement Performer"
+      name: "Rocco Wu"
+      person_id: "95229"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Minami Yusui"
+      person_id: "80221"
+      character: "Swing; Little Eva (\"The Small House of Uncle Thomas\" Ballet); Topsy (\"The Small House of Uncle Thomas\" Ballet); Uncle Thomas (\"The Small House of Uncle Thomas\" Ballet)"
+    - role: "Replacement Performer"
+      name: "Bobby Pestka"
+      person_id: "12320"
+      character: "Swing; Phra Alack"
+    - role: "Replacement Performer"
+      name: "Tony Marin"
+      person_id: "pbp-tonymarin"
+      character: "Swing; Prince Chulalongkorn"
+    - role: "Replacement Performer"
+      name: "Christopher Vo"
+      person_id: "18168"
+      character: "Swing; Simon of Legree (\"The Small House of Uncle Thomas\" Ballet)"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-03-15"
@@ -936,11 +1858,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -966,7 +1886,7 @@ sources:
 
 # The King and I
 
-*Revival musical · opened 16 April 2015 at the Vivian Beaumont Theatre, New York*
+*Revival musical · opened 16 April 2015 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -979,11 +1899,12 @@ In 1950, theatrical attorney Fanny Holtzmann was looking for a part for her clie
 | --- | --- |
 | Opened | 2015-04-16 |
 | Previewed from | 2015-03-12 |
+| Previews | unknown |
 | Closed | 2016-06-26 |
-| Performances | unknown |
+| Performances | 538 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -994,7 +1915,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Angel ("The Small House of Uncle Thomas" Ballet); George ("The Small House of Uncle Thomas" Ballet); Ensemble | Cole Horibe |
 | Anna Leonowens | Kelli O'Hara |
+| Archer ("The Small House of Uncle Thomas" Ballet); Ensemble | Hsin Ping Chang |
+| Archer ("The Small House of Uncle Thomas" Ballet); Ensemble | Lainie Sakakura |
+| Captain Orton | Murphy Guyer |
+| Dog ("The Small House of Uncle Thomas" Ballet); Ensemble | Bennyroyce Royon |
+| Eliza ("The Small House of Uncle Thomas" Ballet); Ensemble | XiaoChuan Xie |
 | Ensemble | Stephanie Jae Park |
 | Ensemble | Sumie Maeda |
 | Ensemble | Timothy Yang |
@@ -1033,26 +1960,143 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rocco Wu |
 | Ensemble | Rommel Pierre O'Choa |
 | Ensemble | Sam Poon |
+| Fan Dancer; Dog ("The Small House of Uncle Thomas" Ballet); Ensemble | Autumn Ogawa |
+| Fan Dancer; Royal Child | Ethan Halford Holder |
+| Guard ("The Small House of Uncle Thomas" Ballet); Ensemble | Andrew Cheng |
+| Guard ("The Small House of Uncle Thomas" Ballet); Ensemble | Atsuhisa Shinomiya |
+| Guard ("The Small House of Uncle Thomas" Ballet); Ensemble | Rommel Pierre O'Choa |
+| King of Siam | Ken Watanabe |
 | Kralahome | Paul Nakauchi |
 | Lady Thiang | Ruthie Ann Miles |
+| Little Eva ("The Small House of Uncle Thomas" Ballet); Ensemble | Michiko Takemasa |
 | Louis | Jake Lucas |
+| Louis Leonowens | Jake Lucas |
 | Lun Tha | Conrad Ricamora |
 | Phra Alack | Marc Oka |
+| Phra Alack; Propman ("The Small House of Uncle Thomas" Ballet) | Marc Oka |
 | Prince Chulalongkorn | Jon Viktor Corpuz |
+| Princess Ying Yaowalak; Royal Child | Christie Kim |
+| Propman ("The Small House of Uncle Thomas" Ballet); Ensemble | Brian Rivera |
+| Propman ("The Small House of Uncle Thomas" Ballet); Ensemble | Kelvin Moon Loh |
+| Propman ("The Small House of Uncle Thomas" Ballet); Ensemble | Paul HeeSang Miller |
+| Royal Child | Timothy Yang |
+| Royal Child | William Poon |
+| Royal Child | Adriana Braganza |
+| Royal Child | Amaya Braganza |
+| Royal Child | Ian Saraceni |
+| Royal Child | James Ignacio |
+| Royal Child | Lynn Masako Cheng |
+| Royal Child | Olivia Chun |
+| Royal Child | Rocco Wu |
+| Royal Court Dancer; Archer ("The Small House of Uncle Thomas" Ballet); Ensemble | Kristen Faith Oei |
+| Royal Court Dancer; Dog ("The Small House of Uncle Thomas" Ballet); Ensemble | Kei Tsuruharatani |
+| Royal Singer ("The Small House of Uncle Thomas" Ballet); Ensemble | Diane Phelan |
+| Royal Singer ("The Small House of Uncle Thomas" Ballet); Ensemble | Ali Ewoldt |
+| Royal Singer ("The Small House of Uncle Thomas" Ballet); Ensemble | Ann Sanders |
+| Royal Singer ("The Small House of Uncle Thomas" Ballet); Ensemble | MaryAnn Hu |
+| Royal Singer ("The Small House of Uncle Thomas" Ballet); Ensemble | Misa Ann Iwama |
+| Simon of Legree ("The Small House of Uncle Thomas" Ballet); Ensemble | Christopher Vo |
 | Sir Edward Ramsey | Edward Baker Duly |
 | The King of Siam | Ken Watanabe |
+| Topsy ("The Small House of Uncle Thomas" Ballet); Ensemble | Sumie Maeda |
 | Tuptim | Ashley Park |
+| Uncle Thomas ("The Small House of Uncle Thomas" Ballet); Ensemble | LaMae Caparas |
+| Unnamed role | Alan Ariano |
+| Unnamed role | Analisa Leaming |
+| Unnamed role | Hoon Lee |
+| Unnamed role | Jose Llana |
+| Unnamed role | Marc Oka |
+| Unnamed role | Marin Mazzie |
+| Unnamed role | Rocco Sisto |
+| Unnamed role | Daniel Dae Kim |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angel ("The Small House of Uncle Thomas" Ballet); George ("The Small House of Uncle Thomas" Ballet) | Atsuhisa Shinomiya | Understudy/Swing |
+| Anna Leonowens | Betsy Morgan | Understudy/Swing |
+| Anna Leonowens; Lady Thiang | Ann Sanders | Understudy/Swing |
+| Captain Orton | Edward Baker Duly | Understudy/Swing |
+| Eliza ("The Small House of Uncle Thomas" Ballet) | LaMae Caparas | Understudy/Swing |
+| Eliza ("The Small House of Uncle Thomas" Ballet) | Michiko Takemasa | Understudy/Swing |
+| King of Siam | Paul Nakauchi | Understudy/Swing |
+| King of Siam; Kralahome; Captain Orton | Brian Rivera | Understudy/Swing |
+| Lady Thiang | Misa Ann Iwama | Understudy/Swing |
+| Louis Leonowens | James Ignacio | Understudy/Swing |
+| Lun Tha | Kelvin Moon Loh | Understudy/Swing |
+| Lun Tha | Paul HeeSang Miller | Understudy/Swing |
+| Phra Alack | Cole Horibe | Understudy/Swing |
+| Phra Alack; Angel ("The Small House of Uncle Thomas" Ballet); George ("The Small House of Uncle Thomas" Ballet) | Andrew Cheng | Understudy/Swing |
+| Prince Chulalongkorn | Rocco Wu | Understudy/Swing |
+| Princess Ying Yaowalak | Adriana Braganza | Understudy/Swing |
+| Princess Ying Yaowalak | Olivia Chun | Understudy/Swing |
+| Simon of Legree ("The Small House of Uncle Thomas" Ballet) | Kei Tsuruharatani | Understudy/Swing |
+| Sir Edward Ramsey | Murphy Guyer | Understudy/Swing |
+| Sir Edward Ramsey; Simon of Legree ("The Small House of Uncle Thomas" Ballet) | Rommel Pierre O'Choa | Understudy/Swing |
+| Swing | Stephanie Jae Park | Understudy/Swing |
+| Swing | Billy Bustamante | Understudy/Swing |
+| Swing | Aaron J Albano | Understudy/Swing |
+| Swing; Prince Chulalongkorn; Louis Leonowens | Sam Poon | Understudy/Swing |
+| Swing; Uncle Thomas ("The Small House of Uncle Thomas" Ballet); Topsy ("The Small House of Uncle Thomas" Ballet); Little Eva ("The Small House of Uncle Thomas" Ballet) | Yuki Ozeki | Understudy/Swing |
+| Tuptim | Diane Phelan | Understudy/Swing |
+| Tuptim | Ali Ewoldt | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angel ("The Small House of Uncle Thomas" Ballet); George ("The Small House of Uncle Thomas" Ballet) | Kei Tsuruharatani | Replacement Performer |
+| Anna Leonowens | Analisa Leaming | Replacement Performer |
+| Archer ("The Small House of Uncle Thomas" Ballet); Ensemble | Emily Stillings | Replacement Performer |
+| Archer ("The Small House of Uncle Thomas" Ballet); Ensemble; Royal Court Dancer | Erica Wong | Replacement Performer |
+| Archer ("The Small House of Uncle Thomas" Ballet); Ensemble; Tuptim | Stephanie Jae Park | Replacement Performer |
+| Dog ("The Small House of Uncle Thomas" Ballet); Archer ("The Small House of Uncle Thomas" Ballet); Ensemble | Kelli Youngman | Replacement Performer |
+| Dog ("The Small House of Uncle Thomas" Ballet); Ensemble | Emilio Ramos | Replacement Performer |
+| Dog ("The Small House of Uncle Thomas" Ballet); Ensemble | Nobutaka Mochimaru | Replacement Performer |
+| Dog ("The Small House of Uncle Thomas" Ballet); Ensemble; Fan Dancer; Little Eva ("The Small House of Uncle Thomas" Ballet); Topsy ("The Small House of Uncle Thomas" Ballet); Uncle Thomas ("The Small House of Uncle Thomas" Ballet) | Arisa Odaka | Replacement Performer |
+| Dog ("The Small House of Uncle Thomas" Ballet); Ensemble; Fan Dancer; Little Eva ("The Small House of Uncle Thomas" Ballet); Topsy ("The Small House of Uncle Thomas" Ballet); Uncle Thomas ("The Small House of Uncle Thomas" Ballet) | Korey Buecheler | Replacement Performer |
+| Eliza ("The Small House of Uncle Thomas" Ballet) | Yuki Ozeki | Replacement Performer |
+| Ensemble; Propman ("The Small House of Uncle Thomas" Ballet) | Koh Mochizuki | Replacement Performer |
+| Ensemble; Royal Singer ("The Small House of Uncle Thomas" Ballet) | Lydia Gaston | Replacement Performer |
+| Ensemble; Royal Singer ("The Small House of Uncle Thomas" Ballet); Lady Thiang | Misa Ann Iwama | Replacement Performer |
+| Ensemble; Royal Singer ("The Small House of Uncle Thomas" Ballet); Tuptim | Alicia Kaori | Replacement Performer |
+| Ensemble; Royal Singer ("The Small House of Uncle Thomas" Ballet); Tuptim | Q Lim | Replacement Performer |
+| Ensemble; Simon of Legree ("The Small House of Uncle Thomas" Ballet); Lun Tha | Julius Sermonia | Replacement Performer |
+| Ensemble; Topsy ("The Small House of Uncle Thomas" Ballet) | Mindy Lai | Replacement Performer |
+| Fan Dancer; Royal Child | Hana Colley | Replacement Performer |
+| Kralahome | Alan Ariano | Replacement Performer |
+| Kralahome | Marc Oka | Replacement Performer |
+| Lady Thiang | MaryAnn Hu | Replacement Performer |
+| Little Eva ("The Small House of Uncle Thomas" Ballet); Topsy ("The Small House of Uncle Thomas" Ballet); Uncle Thomas ("The Small House of Uncle Thomas" Ballet) | Autumn Ogawa | Replacement Performer |
+| Lun Tha | Billy Bustamante | Replacement Performer |
+| Phra Alack | Kelvin Moon Loh | Replacement Performer |
+| Royal Child | Aidan Fong | Replacement Performer |
+| Royal Child | Avery Oliver Espiritu | Replacement Performer |
+| Royal Child | Jim Kaplan | Replacement Performer |
+| Royal Child | Kasey Youme Lee | Replacement Performer |
+| Royal Child | Kitana Rojanatavorn | Replacement Performer |
+| Royal Child; Louis Leonowens; Prince Chulalongkorn | Bonale Fambrini | Replacement Performer |
+| Royal Court Dancer | Atsuhisa Shinomiya | Replacement Performer |
+| Simon of Legree ("The Small House of Uncle Thomas" Ballet) | Aaron J Albano | Replacement Performer |
+| Sir Edward Ramsey | Rocco Sisto | Replacement Performer |
+| Swing | Rocco Wu | Replacement Performer |
+| Swing; Little Eva ("The Small House of Uncle Thomas" Ballet); Topsy ("The Small House of Uncle Thomas" Ballet); Uncle Thomas ("The Small House of Uncle Thomas" Ballet) | Minami Yusui | Replacement Performer |
+| Swing; Phra Alack | Bobby Pestka | Replacement Performer |
+| Swing; Prince Chulalongkorn | Tony Marin | Replacement Performer |
+| Swing; Simon of Legree ("The Small House of Uncle Thomas" Ballet) | Christopher Vo | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Charles duChateau, Keisuke Ikuma |
+| Associate Conductor | Andrew Resnick, Charles duChateau |
+| Conductor | Andrew Resnick, Ted Sperling |
+| Dance & Incidental Music Arranged by | Trude Rittman |
+| Orchestrations | Robert Russell Bennett |
 | composer | Richard Rodgers |
 | dance and incidental music arrangements | Trude Rittmann |
 | lyricist | Oscar Hammerstein II |
@@ -1062,6 +2106,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Greg Zane |
+| Associate Director | Tyne Rafaeli |
+| Choreographer | Christopher Gattelli |
+| Director | Bartlett Sher |
+| Director of Marketing | Linda Mason Ross |
+| Fight Director | Thomas Schall |
+| LCT Executive Director of Development & Planning | Hattie K Jutagir |
+| LCT Managing Director | Adam Siegel |
+| LCT Producing Artistic Director | Andre Bishop |
+| Original Choreography | Jerome Robbins |
 | choreography | Christopher Gattelli |
 | director | Bartlett Sher |
 | original choreography | Jerome Robbins |
@@ -1072,6 +2126,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Ryan Park, Shawn McCulloch, Wilberth Gonzalez |
+| Assistant Hair and Wig Designer | Tommy Kurzman |
+| Assistant Lighting Designer | Caroline Chao, Rachel K. Levy |
+| Assistant Make-up Designer | Genavieve White |
+| Assistant Set Designer | Reid Thompson |
+| Associate Lighting Designer | Karen Spahn |
+| Associate Make-up Designer | Fiona Mifsud |
+| Associate Set Designer | Mikiko Suzuki MacAdams |
+| Associate Sound Designer | Alex Neumann |
+| Hair & Wigs | Tom Watson |
+| Make-up | Jon Carter |
+| Mindich Chair Musical Theater Associate Producer | Ira Weitzman |
 | costume design | Catherine Zuber |
 | lighting design | Donald Holder |
 | mindich chair musical theatre associate producer | Ira Weitzman |
@@ -1081,6 +2147,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising, Marketing, Digital | SpotCo |
+| Assistant Company Manager | Jessica Fried |
+| Associate General Manager | Meghan Lantzy |
+| Casting | Abbie Brady-Dalton, Telsey + Company |
+| Company Manager | Matthew Markoff |
+| General Manager | Jessica Niebanck |
+| General Press Agent | Philip Rinaldi |
+| Press Assistant | Alex Hawkins |
+| Press Associate | Amanda Kaus |
+| Producer | Lincoln Center Theater |
 | casting | Telsey + Company |
 | general manager | Jessica Niebanck |
 | producer (produced in association with) | Group |
@@ -1089,16 +2165,58 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 1st Assistant Stage Manager | Lisa Ann Chernoff |
+| 2nd Assistant Stage Manager | B. Bales Karlin, Howard Tilkin, Katie Stevens |
+| Assistant Props Supervisor | Eric Reynolds |
+| Associate Props Supervisor | John Estep |
+| Production Manager | Paul Smithyman |
+| Production Stage Manager | Jennifer Rae Moore |
+| Props Supervisor | Kathy FabianPropstar |
 | production stage manager | Jennifer Rae Moore |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Lisa Stokes Chin |
+| Bassoon | Damian Primis |
+| Cello | Charles duChateau, Peter Sachon |
+| Clarinet | Shari Hoffman, Todd Palmer |
+| Clarinet/Bass Clarinet | Christopher Cullen |
+| Flute | Liz Mann |
+| Flute/Piccolo | Diva Goodfriend Koven |
+| French Horn | Adam Krauthamer, Lawrence DiBello, Steven Sherts |
+| Harp | Grace Paradise |
+| Oboe/English Horn | Keisuke Ikuma |
+| Percussion | Daniel Haskins |
+| Trombone | Joël Vaïsse, Mark Patterson |
+| Trumpet | Jason Covey, John Chudoba, Wayne duMaine |
+| Tuba | Morris Kainuma |
+| Viola | Debra Shufelt Dine, Liuh Wen Ting, Mark Holloway |
+| Violin | Karl Kawahara, Lisa Matricardi, Louise Owen, Matthew Lehmann, Rena Isbin |
+| Violin (Concertmaster) | Belinda Whitney |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Asian Movement Consultant | Jamie H. J. Guan |
+| Assistant Dance Captain | Aaron J Albano, Christopher Vo |
+| Based on the novel <i>Anna and the King of Siam</i> by | Margaret Landon |
+| Book | Oscar Hammerstein II |
+| Costumes | Catherine Zuber |
+| Dance Captain | Yuki Ozeki |
+| Fight Captain | Brian Rivera |
+| Lighting | Donald Holder |
+| Lyrics | Oscar Hammerstein II |
+| Music | Richard Rodgers |
+| Music Coordinator | David Lai |
+| Music Copying | Anne Kaye, Doug Houston, Kaye Houston Music |
+| Music Direction | Ted Sperling |
+| Produced in association with | ATG Entertainment |
+| Sets | Michael Yeargan |
+| Sound | Scott Lehrer |
+| Vocal & Dialect Coach | Deborah Hecht |
 | book and lyrics | Oscar Hammerstein II |
 | music | Richard Rodgers |
 | music direction | Ted Sperling |
@@ -1155,12 +2273,9 @@ In her room, Anna replays the confrontation in her mind, her anger building ("Sh
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-04-02"
   opening: "1980-04-23"
   closing: "1980-04-26"
 counts:
-  previews: null
+  previews: 25
   performances: 6
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Ambassador Theatre"
+    - name: "New Ambassador Theatre"
       city: "New York"
       start: "1980-04-23"
       end: "1980-04-26"
@@ -177,7 +177,108 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Eufemia; Mrs. Berman"
+      performer: "Florence Anglin"
+      person_id: "33907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "D.; Prison Commandante"
+      performer: "Ralph Byers"
+      person_id: "91024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Woman; Carmen"
+      performer: "Stephanie Cotsirilos"
+      person_id: "101126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain; Jose"
+      performer: "Raymundo Hidalgo Gato"
+      person_id: "91831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Woman; Joanne"
+      performer: "Suzanne Toren"
+      person_id: "102395"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Prudencia"
+      performer: "Ruth Nelson"
+      person_id: "97338"
+      covers: null
+      start: null
+      end: null
+    - character: "James Sinclair; Jose"
+      performer: "Ralph Byers"
+      person_id: "91024"
+      covers: null
+      start: null
+      end: null
+    - character: "Elena; Eufemia"
+      performer: "Ivonne Coll"
+      person_id: "49157"
+      covers: null
+      start: null
+      end: null
+    - character: "Natalia"
+      performer: "Stephanie Cotsirilos"
+      person_id: "101126"
+      covers: null
+      start: null
+      end: null
+    - character: "Alvaro; Miguelito"
+      performer: "Raymundo Hidalgo Gato"
+      person_id: "91831"
+      covers: null
+      start: null
+      end: null
+    - character: "Corporal"
+      performer: "Curt Karibalis"
+      person_id: "20112"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Berman; Prudencia"
+      performer: "Vera Lockwood"
+      person_id: "106888"
+      covers: null
+      start: null
+      end: null
+    - character: "Leon; Prison Commandante"
+      performer: "Bernie Passeltiner"
+      person_id: "9793"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy; Bobby; Captain; D."
+      performer: "Arnaldo Santana"
+      person_id: "6675"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Scharf"
+      performer: "David Schramm"
+      person_id: "22256"
+      covers: null
+      start: null
+      end: null
+    - character: "Carmen; Isabel; Peggy Sinclair; Rosita"
+      performer: "Suzanne Toren"
+      person_id: "102395"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -189,6 +290,14 @@ people:
       role: "director"
       name: "Edwin Sherin"
       person_id: "28576"
+    - department: "direction"
+      role: "Director"
+      name: "Edwin Sherin"
+      person_id: "28576"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - department: "design"
       role: "costume designer"
       name: "Florence Klotz"
@@ -209,6 +318,34 @@ people:
       role: "lighting designer"
       name: "Toshiro Ogawa"
       person_id: "106024"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Toshiro Ogawa"
+      person_id: "106024"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "Hair Design"
+      name: "Steve Atha"
+      person_id: "101472"
+    - department: "design"
+      role: "Jane Alexander and Gale Sondergaard's Wigs"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Additional Wigs built"
+      name: "Bob Kelly"
+      person_id: "12050"
   producers:
     - role: "producer (in association with)"
       name: "Allen Litke"
@@ -216,6 +353,18 @@ people:
     - role: "producer"
       name: "Martin Richards"
       person_id: "75342"
+    - role: "Producer"
+      name: "The Producer Circle Company"
+      person_id: "pbp-theproducercirclecompany"
+    - role: "Producer"
+      name: "Martin Richards"
+      person_id: "75342"
+    - role: "Producer"
+      name: "Mary Lea Johnson"
+      person_id: "pbp-maryleajohnson"
+    - role: "Producer"
+      name: "Bill Barnes"
+      person_id: "pbp-billbarnes"
   crew:
     - role: "stage manager"
       name: "Jonathan Penzner"
@@ -223,6 +372,12 @@ people:
     - role: "production stage manager"
       name: "Steve Zweigbaum"
       person_id: "101613"
+    - role: "Production Stage Manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "Stage Manager"
+      name: "Jonathan Penzner"
+      person_id: "59176"
   orchestra: []
   replacements: []
 box_office:
@@ -254,12 +409,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -278,19 +430,20 @@ sources:
 
 # Goodbye Fidel
 
-*Original play · opened 23 April 1980 at the Ambassador Theatre, New York*
+*Original play · opened 23 April 1980 at the New Ambassador Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1980-04-23 |
-| Previewed from | — |
+| Previewed from | 1980-04-02 |
+| Previews | 25 |
 | Closed | 1980-04-26 |
 | Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Ambassador Theatre, New York |
+| Broadway theatre | New Ambassador Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -302,12 +455,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Woman | Stephanie Cotsirilos |
+| 1st Woman; Carmen | Stephanie Cotsirilos |
+| 2nd Woman; Joanne | Suzanne Toren |
 | Alvaro | Lee Richardson |
 | Billy | Curt Karibalis |
 | Bobby | Tony Diaz |
+| Captain; Jose | Raymundo Hidalgo Gato |
 | Chantal | Ivonne Coll |
 | Corporal | Arnaldo Santana |
+| D.; Prison Commandante | Ralph Byers |
 | Elena | Concetta Tomei |
+| Eufemia; Mrs. Berman | Florence Anglin |
 | Isabel | Kathy Bates |
 | James Sinclair | Christopher Cazenove |
 | Joanne | Suzanne Toren |
@@ -327,7 +485,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alvaro; Miguelito | Raymundo Hidalgo Gato | Understudy/Swing |
+| Billy; Bobby; Captain; D. | Arnaldo Santana | Understudy/Swing |
+| Carmen; Isabel; Peggy Sinclair; Rosita | Suzanne Toren | Understudy/Swing |
+| Corporal | Curt Karibalis | Understudy/Swing |
+| Elena; Eufemia | Ivonne Coll | Understudy/Swing |
+| James Sinclair; Jose | Ralph Byers | Understudy/Swing |
+| Leon; Prison Commandante | Bernie Passeltiner | Understudy/Swing |
+| Mr. Scharf | David Schramm | Understudy/Swing |
+| Mrs. Berman; Prudencia | Vera Lockwood | Understudy/Swing |
+| Natalia | Stephanie Cotsirilos | Understudy/Swing |
+| Prudencia | Ruth Nelson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -337,6 +511,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edwin Sherin |
+| Technical Director | Arthur P Siccardi |
 | director | Edwin Sherin |
 | technical director | Arthur Siccardi |
 
@@ -344,6 +520,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Wigs built | Bob Kelly |
+| Costume Design | Florence Klotz |
+| Hair Design | Steve Atha |
+| Jane Alexander and Gale Sondergaard's Wigs | Paul Huntley |
+| Lighting Design | Toshiro Ogawa |
+| Scenic Design | Rouben Ter Arutunian |
+| Sound Design | Jack Shearing |
 | costume designer | Florence Klotz |
 | hair designer | Steve Atha |
 | lighting designer | Toshiro Ogawa |
@@ -354,6 +537,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Faye Bergman, Mervyn Nelson |
+| Company Manager | Leo K Cohen |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Hunt / Pucci Associates |
+| Press Representative | Jim Sapp, Robert Larkin |
+| Producer | Bill Barnes, Martin Richards, Mary Lea Johnson, The Producer Circle Company |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Mervyn Nelson |
 | company manager | Leo K Cohen |
@@ -366,6 +556,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Steven Zweigbaum |
+| Stage Manager | Jonathan Penzner |
 | production stage manager | Steve Zweigbaum |
 | stage manager | Jonathan Penzner |
 
@@ -377,6 +569,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Roger Greenawalt |
+| Produced in Association With | Allen Litke |
+| Produced in Association with | Sam Crothers |
+| Writer | Howard Sackler |
 | playwright | Howard Sackler |
 | production associate | Joel Brykman |
 | production photographer | Roger Greenawalt |
@@ -400,8 +596,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -409,7 +603,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

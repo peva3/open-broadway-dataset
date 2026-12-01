@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-11-26"
-  closing: null
+  closing: "1934-12-01"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Empire Theatre"
       city: "New York"
       start: "1934-11-26"
-      end: null
+      end: "1934-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -72,6 +72,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jeff Dodd"
+      performer: "Walter Greaza"
+      person_id: "109081"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,11 +87,22 @@ people:
       role: "director (staging)"
       name: "Shepard Traube"
       person_id: "99749"
+    - department: "direction"
+      role: "Staging"
+      name: "Shepard Traube"
+      person_id: "99749"
     - department: "design"
       role: "scenic designer"
       name: "Arthur P Segal"
       person_id: "7223"
-  producers: []
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Arthur P Segal"
+      person_id: "7223"
+  producers:
+    - role: "Producer"
+      name: "Shepard Traube"
+      person_id: "99749"
   crew: []
   orchestra: []
   replacements: []
@@ -121,7 +139,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -151,12 +168,13 @@ sources:
 | --- | --- |
 | Opened | 1934-11-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-12-01 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Empire Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -166,6 +184,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Jeff Dodd | Walter Greaza |
 | Jeff Dodd | Walter N Greaza |
 | Lois Dodd | Hortense Alden |
 | Mrs. Dodd | Effie Shannon |
@@ -179,6 +198,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -187,17 +210,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Shepard Traube |
 | director (staging) | Shepard Traube |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Arthur P Segal |
 | scenic designer | Arthur P Segal |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Shepard Traube |
 
 ## Stage Crew
 
@@ -211,6 +238,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Geraldine Emerson |
 | playwright | Geraldine Emerson |
 
 ## Box Office
@@ -231,7 +259,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

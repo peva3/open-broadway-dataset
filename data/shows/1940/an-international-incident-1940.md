@@ -121,6 +121,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. August Schultz; Mrs. Thrush"
+      performer: "Eda Heinemann"
+      person_id: "26664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. G. Hiram Tracy; Mrs. John Wurthering Blackett"
+      performer: "Josephine Hull"
+      person_id: "60202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riley; Smithers"
+      performer: "Arthur Kennedy"
+      person_id: "7110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McClosky; Witherspoon"
+      performer: "Ben Lackland"
+      person_id: "9238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Evadne Martine; Mrs. Burlingame"
+      performer: "Lea Penman"
+      person_id: "65475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jaeger; Reggiani"
+      performer: "Sid Stone"
+      person_id: "100046"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,11 +171,22 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+  producers:
+    - role: "Producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   crew: []
   orchestra: []
   replacements: []
@@ -199,6 +252,7 @@ sources:
 | --- | --- |
 | Opened | 1940-04-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-04-13 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -215,15 +269,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Hank" Rogers | Kent Smith |
+| Jaeger; Reggiani | Sid Stone |
+| McClosky; Witherspoon | Ben Lackland |
+| Miss Evadne Martine; Mrs. Burlingame | Lea Penman |
+| Mrs. August Schultz; Mrs. Thrush | Eda Heinemann |
 | Mrs. Burlingame | Lea Penman |
 | Mrs. Charles Rochester | Ethel Barrymore |
 | Mrs. G. Hiram Tracy | Josephine Hull |
+| Mrs. G. Hiram Tracy; Mrs. John Wurthering Blackett | Josephine Hull |
 | Mrs. Thrush | Eda Heinemann |
 | Ninette | Regine Valdy |
 | Photographer | John Gordon Gage |
 | Photographer | Peter Scott |
 | Photographer | Richard S Bishop |
 | Reggiani | Sidney Stone |
+| Riley; Smithers | Arthur Kennedy |
 | Smithers | Arthur Kennedy |
 | The Right Honorable Charles Albert Clarke-Bates | Cecil Humphreys |
 | Witherspoon | Ben Lackland |
@@ -234,6 +294,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,17 +306,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Guthrie McClintic |
 
 ## Stage Crew
 
@@ -266,6 +334,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Vincent Sheean |
 | playwright | Vincent Sheean |
 
 ## Box Office

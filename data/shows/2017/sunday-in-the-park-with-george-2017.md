@@ -13,13 +13,13 @@ dates:
   opening: "2017-02-23"
   closing: "2017-04-23"
 counts:
-  previews: null
-  performances: 0
+  previews: 11
+  performances: 61
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "2017-02-23"
       end: "2017-04-23"
@@ -184,7 +184,191 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "George"
+      performer: "Jake Gyllenhaal"
+      person_id: "51092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dot; Marie"
+      performer: "Annaleigh Ashford"
+      person_id: "5763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr.; Charles"
+      performer: "Brooks Ashmanskas"
+      person_id: "13086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celeste #2; Elaine"
+      performer: "Jenni Barber"
+      person_id: "54427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boatman; Lee"
+      performer: "Phillip Boykin"
+      person_id: "89899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise; Rayne"
+      performer: "Mattea Conforti"
+      person_id: "76650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yvonne; Naomi"
+      performer: "Erin Davie"
+      person_id: "31372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier; Alex"
+      performer: "Claybourne Elder"
+      person_id: "18919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Lady; Blair"
+      performer: "Penny Fuller"
+      person_id: "88778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis; Billy"
+      performer: "Jordan Gelber"
+      person_id: "59254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jules; Bob"
+      performer: "Robert Sean Leonard"
+      person_id: "94791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs.; Harriet"
+      performer: "Liz McCartney"
+      person_id: "68135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frieda; Betty"
+      performer: "Ruthie Ann Miles"
+      person_id: "97514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celeste #1; Theresa"
+      performer: "Ashley Park"
+      person_id: "7486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse; Samantha"
+      performer: "Jennifer Sanchez"
+      person_id: "54600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franz; Dennis"
+      performer: "David Turner"
+      person_id: "22366"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Yvonne; Naomi; Celeste #2; Elaine; Nurse; Samantha"
+      performer: "Julie Foldesi"
+      person_id: "61171"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Mr.; Charles; Boatman; Lee; Jules; Bob; Franz; Dennis; Soldier; Alex"
+      performer: "Andrew Kober"
+      person_id: "4740"
+      covers: null
+      start: null
+      end: null
+    - character: "George; Franz; Dennis; Soldier; Alex; Louis; Billy"
+      performer: "Max Chernin"
+      person_id: "77309"
+      covers: null
+      start: null
+      end: null
+    - character: "George"
+      performer: "Claybourne Elder"
+      person_id: "18919"
+      covers: null
+      start: null
+      end: null
+    - character: "Dot; Marie"
+      performer: "Jenni Barber"
+      person_id: "54427"
+      covers: null
+      start: null
+      end: null
+    - character: "Dot; Marie"
+      performer: "Ashley Park"
+      person_id: "7486"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr.; Charles; Boatman; Lee; Jules; Bob; Louis; Billy"
+      performer: "Michael McElroy"
+      person_id: "78963"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs.; Harriet; Frieda; Betty; Old Lady; Blair"
+      performer: "MaryAnn Hu"
+      person_id: "76367"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs.; Harriet; Frieda; Betty; Celeste #1; Theresa; Celeste #2; Elaine; Louise; Rayne"
+      performer: "Laura Irion"
+      person_id: "64934"
+      covers: null
+      start: null
+      end: null
+    - character: "Yvonne; Naomi"
+      performer: "Jennifer Sanchez"
+      person_id: "54600"
+      covers: null
+      start: null
+      end: null
+    - character: "Celeste #1; Theresa; Celeste #2; Elaine; Louise; Rayne"
+      performer: "Jaime Rosenstein"
+      person_id: "51077"
+      covers: null
+      start: null
+      end: null
+    - character: "Old Lady; Blair"
+      performer: "Liz McCartney"
+      person_id: "68135"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -200,6 +384,26 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Conductor"
+      name: "Chris Fenwick"
+      person_id: "17703"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Mark Mitchell"
+      person_id: "74734"
+    - department: "music"
+      role: "Music Director"
+      name: "Chris Fenwick"
+      person_id: "17703"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Associate Music Supervisor Director"
+      name: "Mark Mitchell"
+      person_id: "74734"
     - department: "direction"
       role: "musical staging"
       name: "Ann Yee"
@@ -212,6 +416,18 @@ people:
       role: "director"
       name: "Sarna Lapine"
       person_id: "98842"
+    - department: "direction"
+      role: "Director"
+      name: "Sarna Lapine"
+      person_id: "98842"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Ann Yee"
+      person_id: "5472"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Nikhil Mehta"
+      person_id: "pbp-nikhilmehta"
     - department: "design"
       role: "set designer"
       name: "Beowulf Boritt"
@@ -244,6 +460,66 @@ people:
       role: "projection designer"
       name: "Tal Yarden"
       person_id: "102950"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Projections Designer"
+      name: "Tal Yarden"
+      person_id: "102950"
+    - department: "design"
+      role: "Co-Projections Designer"
+      name: "Christopher Ash"
+      person_id: "18004"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Hair & Wig Designer"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Evan Prizant"
+      person_id: "pbp-evanprizant"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ed McCarthy"
+      person_id: "26599"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Michael A. Megliola"
+      person_id: "pbp-michaelamegliola"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Millican"
+      person_id: "pbp-joshmillican"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Ben Truppin-Brown"
+      person_id: "pbp-bentruppinbrown"
+    - department: "design"
+      role: "Assistant Hair/Wig Designer"
+      name: "Robert Miller-Navarre"
+      person_id: "pbp-robertmillernavarre"
   producers:
     - role: "producer (president & ceo, new york city center)"
       name: "Arlene Shuler"
@@ -254,13 +530,120 @@ people:
     - role: "associate producer"
       name: "The Silver Foxes"
       person_id: "103910"
-  crew: []
+    - role: "Producer"
+      name: "ATG Entertainment"
+      person_id: "pbp-atgentertainment"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "Jeffrey Finn"
+      person_id: "54293"
+    - role: "Producer"
+      name: "Jeremiah J. Harris &amp; Darren P. Deverna"
+      person_id: "pbp-jeremiahjharrisampdarrenpdeverna"
+    - role: "Producer"
+      name: "J/K/R/S"
+      person_id: "pbp-jkrs"
+    - role: "Producer"
+      name: "Claire-Bridget Kenwright"
+      person_id: "pbp-clairebridgetkenwright"
+    - role: "Producer"
+      name: "LD Entertainment"
+      person_id: "pbp-ldentertainment"
+    - role: "Producer"
+      name: "Benjamin Lowy &amp; Adrian Salpeter"
+      person_id: "pbp-benjaminlowyampadriansalpeter"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "Jeanine Tesori"
+      person_id: "53921"
+    - role: "Producer"
+      name: "Riva Marker"
+      person_id: "pbp-rivamarker"
+    - role: "Originating Producer"
+      name: "New York City Center"
+      person_id: "pbp-newyorkcitycenter"
+    - role: "Executive Producer"
+      name: "Adam Speers"
+      person_id: "830"
+  crew:
+    - role: "Stage Manager"
+      name: "Stephen Milosevich"
+      person_id: "101349"
+    - role: "Assistant Stage Manager"
+      name: "Kate Croasdale"
+      person_id: "pbp-katecroasdale"
+    - role: "Props Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
   orchestra:
     - instrument: "executive producer (ambassador theatre group)"
       performer: "Adam Speers"
       person_id: "830"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Mark Mitchell"
+      person_id: "74734"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Jeremy Clayton"
+      person_id: "pbp-jeremyclayton"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "James Ercole"
+      person_id: "pbp-jamesercole"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Todd Groves"
+      person_id: "105229"
+      chair: null
+    - instrument: "French Horn"
+      performer: "RJ Kelly"
+      person_id: "90791"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Kory Grossman"
+      person_id: "64106"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Marco Paguia"
+      person_id: "72206"
+      chair: null
+    - instrument: "Harp"
+      performer: "Susan Jolles"
+      person_id: "102115"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sylvia D'Avanso"
+      person_id: "pbp-sylviadavanso"
+      chair: null
+    - instrument: "Violin"
+      performer: "Lisa Matricardi"
+      person_id: "pbp-lisamatricardi"
+      chair: null
+    - instrument: "Viola"
+      performer: "David Blinn"
+      person_id: "21553"
+      chair: null
+    - instrument: "Cello"
+      performer: "Alisa Horn"
+      person_id: "pbp-alisahorn"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bill Ellison"
+      person_id: "11117"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Max Chernin"
+      person_id: "77309"
+      character: "Second Soldier"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-02-12"
@@ -339,11 +722,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -367,7 +747,7 @@ sources:
 
 # Sunday in the Park with George
 
-*Revival musical · opened 23 February 2017 at the Hudson Theatre (Broadway), New York*
+*Revival musical · opened 23 February 2017 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -380,11 +760,12 @@ The musical won the 1985 Pulitzer Prize for Drama, two Tony Awards for design (a
 | --- | --- |
 | Opened | 2017-02-23 |
 | Previewed from | 2017-02-11 |
+| Previews | 11 |
 | Closed | 2017-04-23 |
-| Performances | unknown |
+| Performances | 61 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -396,38 +777,78 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Boatman/Lee | Phillip Boykin |
+| Boatman; Lee | Phillip Boykin |
 | Celeste #1/Theresa | Ashley Park |
+| Celeste #1; Theresa | Ashley Park |
 | Celeste #2/Elaine | Jenni Barber |
+| Celeste #2; Elaine | Jenni Barber |
 | Dot, Marie | Annaleigh Ashford |
+| Dot; Marie | Annaleigh Ashford |
 | Ensemble | Jaime Rosenstein |
 | Ensemble | MaryAnn Hu |
 | Ensemble | Max Chernin |
 | Ensemble | Michael McElroy |
 | Franz/Dennis | David Turner |
+| Franz; Dennis | David Turner |
 | Frieda/Betty | Ruthie Ann Miles |
+| Frieda; Betty | Ruthie Ann Miles |
+| George | Jake Gyllenhaal |
 | Georges Seurat, George | Jake Gyllenhaal |
 | Jules/Bob | Robert Sean Leonard |
+| Jules; Bob | Robert Sean Leonard |
 | Louis/Billy | Jordan Gelber |
+| Louis; Billy | Jordan Gelber |
 | Louise/Rayne | Mattea Conforti |
+| Louise; Rayne | Mattea Conforti |
 | Mr./Charles | Brooks Ashmanskas |
+| Mr.; Charles | Brooks Ashmanskas |
 | Mrs./Harriet | Liz McCartney |
+| Mrs.; Harriet | Liz McCartney |
 | Nurse/Samantha | Jennifer Sanchez |
+| Nurse; Samantha | Jennifer Sanchez |
 | Old Lady/Blair | Penny Fuller |
+| Old Lady; Blair | Penny Fuller |
 | Performer | Andrew Kober |
 | Performer | Julie Foldesi |
 | Soldier/Alex | Claybourne Elder |
+| Soldier; Alex | Claybourne Elder |
 | Yvonne/Naomi | Erin Davie |
+| Yvonne; Naomi | Erin Davie |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Celeste #1; Theresa; Celeste #2; Elaine; Louise; Rayne | Jaime Rosenstein | Understudy/Swing |
+| Dot; Marie | Jenni Barber | Understudy/Swing |
+| Dot; Marie | Ashley Park | Understudy/Swing |
+| George | Claybourne Elder | Understudy/Swing |
+| George; Franz; Dennis; Soldier; Alex; Louis; Billy | Max Chernin | Understudy/Swing |
+| Mr.; Charles; Boatman; Lee; Jules; Bob; Louis; Billy | Michael McElroy | Understudy/Swing |
+| Mrs.; Harriet; Frieda; Betty; Celeste #1; Theresa; Celeste #2; Elaine; Louise; Rayne | Laura Irion | Understudy/Swing |
+| Mrs.; Harriet; Frieda; Betty; Old Lady; Blair | MaryAnn Hu | Understudy/Swing |
+| Old Lady; Blair | Liz McCartney | Understudy/Swing |
+| Swing; Mr.; Charles; Boatman; Lee; Jules; Bob; Franz; Dennis; Soldier; Alex | Andrew Kober | Understudy/Swing |
+| Swing; Yvonne; Naomi; Celeste #2; Elaine; Nurse; Samantha | Julie Foldesi | Understudy/Swing |
+| Yvonne; Naomi | Jennifer Sanchez | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Second Soldier | Max Chernin | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Mark Mitchell |
+| Associate Music Supervisor Director | Mark Mitchell |
+| Conductor | Chris Fenwick |
+| Music Director | Chris Fenwick |
+| Orchestrations | Michael Starobin |
 | lyricist | Stephen Sondheim |
 | music director | Chris Fenwick |
 | orchestrator | Michael Starobin |
@@ -436,6 +857,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Nikhil Mehta |
+| Director | Sarna Lapine |
+| Musical Staging | Ann Yee |
 | director | Sarna Lapine |
 | musical staging | Ann Yee |
 | producer (managing director, new york city center) | Mark Litvin |
@@ -444,6 +868,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Hair/Wig Designer | Robert Miller-Navarre |
+| Assistant Lighting Designer | Michael A. Megliola |
+| Assistant Sound Designer | Ben Truppin-Brown |
+| Associate Costume Designer | Evan Prizant |
+| Associate Lighting Designer | Ed McCarthy |
+| Associate Scenic Designer | Alexis Distler |
+| Associate Sound Designer | Josh Millican |
+| Co-Projections Designer | Christopher Ash |
+| Costume Designer | Clint Ramos |
+| Hair & Wig Designer | Cookie Jordan |
+| Lighting Designer | Ken Billington |
+| Makeup Design | Joe Dulude II |
+| Projections Designer | Tal Yarden |
+| Scenic Designer | Beowulf Boritt |
+| Sound Designer | Kai Harada |
 | co-projection designer | Christopher Ash |
 | costume designer | Clint Ramos |
 | hair and wig designer | Cookie Jordan |
@@ -457,6 +896,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | AKA |
+| Associate General Manager | Ron Gubin |
+| Casting | Carrie Gardner, Stephen Kopel |
+| Company Manager | Holly Sutton, Jolie Gabler |
+| Executive Producer | Adam Speers |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | DKC/O&amp;M |
+| Marketing/ATG | Damien Hewitt |
+| Originating Producer | New York City Center |
+| Press Representative | Chelsea Nachman, Michael Jorgensen, Molly Barnett, Rick Miramontez |
+| Producer | ATG Entertainment, Benjamin Lowy &amp; Adrian Salpeter, Caiola Productions, Carole Shorenstein Hays, Claire-Bridget Kenwright, J/K/R/S, Jeanine Tesori, Jeffrey Finn, Jeremiah J. Harris &amp; Darren P. Deverna, LD Entertainment, Riva Marker, TulchinBartner Productions |
 | associate general manager | Rob Gubin |
 | associate producer | The Silver Foxes |
 | casting | Stephen Kopel |
@@ -466,18 +916,41 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Kate Croasdale |
+| Props Supervisor | Kathy FabianPropstar |
+| Stage Manager | Stephen Milosevich |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | Bill Ellison |
+| Cello | Alisa Horn |
+| French Horn | RJ Kelly |
+| Harp | Susan Jolles |
+| Keyboard | Marco Paguia, Mark Mitchell |
+| Percussion | Kory Grossman |
+| Viola | David Blinn |
+| Violin | Lisa Matricardi, Sylvia D'Avanso |
+| Woodwinds | James Ercole, Jeremy Clayton, Todd Groves |
 | executive producer (ambassador theatre group) | Adam Speers |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Synthesizer Programmer | Jeremy King |
+| Book | James Lapine |
+| Dance Captain | Laura Irion |
+| Music Coordinator | Seymour Red Press |
+| Music Copying | Emily Grishman, Emily Grishman Music Preparation, Katharine Edmonds |
+| Music and Lyrics | Stephen Sondheim |
+| Production Photographer | Matthew Murphy |
+| Production Supervisor | Peter Lawrence |
+| Synthesizer Programmer | Randy Cohen, Randy Cohen Keyboards, Taylor Williams |
+| Technical Supervisor | Hudson Theatrical Associates |
 | bookwriter | James Lapine |
 | general management | Ltd. 101 Productions |
 | music coordinator | Seymour Red Press |
@@ -524,13 +997,9 @@ As the park empties for the evening, George returns. He misses Dot and laments t
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

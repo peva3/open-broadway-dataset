@@ -233,6 +233,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "One of the Prospectors; The Shoe-Lace Peddler"
+      performer: "Maurice Brenner"
+      person_id: "77106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Adolphe Bertaut; One of the Presidents"
+      performer: "Paul Byron"
+      person_id: "87491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Adolphe Bertaut; One of the Prospectors; The Doorman"
+      performer: "William Chambers"
+      person_id: "110378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady; Therese"
+      performer: "Patricia Courtley"
+      person_id: "86957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Presidents; The President"
+      performer: "Clarence Derwent"
+      person_id: "18605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Jadin; Dr. Jadin"
+      performer: "Sandro Giglio"
+      person_id: "98526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Adolphe Bertaut; The Little Man"
+      performer: "Harold Grau"
+      person_id: "43292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Presidents; The Baron"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady; Lady"
+      performer: "Barbara Pond"
+      person_id: "8356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Prospectors; The Prospector"
+      performer: "Vladimir Sokoloff"
+      person_id: "108275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Press Agents; The Sewer-Man"
+      performer: "James Westerfield"
+      person_id: "52288"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -241,10 +318,26 @@ people:
       role: "composer (incidental music)"
       name: "Albert Hague"
       person_id: "2098"
+    - department: "music"
+      role: "Conductor"
+      name: "Alexander Haas"
+      person_id: "2634"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Alexander Haas"
+      person_id: "2634"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Albert Hague"
+      person_id: "2098"
     - department: "direction"
       role: "director"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "direction"
+      role: "Director"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
     - department: "design"
       role: "costume designer"
       name: "Christian Berard"
@@ -253,7 +346,22 @@ people:
       role: "lighting designer"
       name: "Samuel Leve"
       person_id: "98375"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Christian Berard"
+      person_id: "17806"
+    - department: "design"
+      role: "Costume Design"
+      name: "Christian Berard"
+      person_id: "17806"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+  producers:
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
   crew:
     - role: "stage manager"
       name: "Will Gould"
@@ -261,8 +369,33 @@ people:
     - role: "assistant stage manager"
       name: "William Chambers"
       person_id: "110378"
+    - role: "Stage Manager"
+      name: "Will Gould"
+      person_id: "109961"
+    - role: "Assistant Stage Manager"
+      name: "William Chambers"
+      person_id: "110378"
+    - role: "Stage Manager"
+      name: "Edwin Gordon"
+      person_id: "28489"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Kermit Kegley"
+      person_id: "63554"
+      character: "One of the Press Agents"
+    - role: "Replacement Performer"
+      name: "Ralph Roberts"
+      person_id: "91164"
+      character: "One of the Press Agents"
+    - role: "Replacement Performer"
+      name: "Jacques Aubuchon"
+      person_id: "51001"
+      character: "One of the Press Agents; The Sewer-Man"
+    - role: "Replacement Performer"
+      name: "Archie Smith"
+      person_id: "6486"
+      character: "The Deaf Mute"
 box_office:
   source: null
   first_week: null
@@ -349,6 +482,7 @@ The original production was done with Giraudoux's frequent collaborator, actor a
 | --- | --- |
 | Opened | 1948-12-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-01-07 |
 | Performances | 368 |
 | Intermissions | 0 |
@@ -368,17 +502,28 @@ No pre-Broadway engagement recorded.
 | An Adolphe Bertaut | Gilbert Smith |
 | An Adolphe Bertaut | Harold Grau |
 | An Adolphe Bertaut | Paul Byron |
+| An Adolphe Bertaut; One of the Presidents | Paul Byron |
+| An Adolphe Bertaut; One of the Prospectors; The Doorman | William Chambers |
+| An Adolphe Bertaut; The Little Man | Harold Grau |
 | Countess Aurelia | Martita Hunt |
+| Dr. Jadin; Dr. Jadin | Sandro Giglio |
 | Irma | Leora Dana |
 | Lady | Sonia Sorel |
 | Lady | Patricia Courtley |
+| Lady; Lady | Barbara Pond |
+| Lady; Therese | Patricia Courtley |
 | Mlle. Gabrielle | Nydia Westman |
 | Mme. Constance | Estelle Winwood |
 | Mme. Josephine | Doris Rich |
+| One of the Presidents; The Baron | LeRoi Operti |
+| One of the Presidents; The President | Clarence Derwent |
 | One of the Press Agents | James Westerfield |
 | One of the Press Agents | Archie Smith |
 | One of the Press Agents | Sandro Giglio |
+| One of the Press Agents; The Sewer-Man | James Westerfield |
 | One of the Prospectors | Maurice Brenner |
+| One of the Prospectors; The Prospector | Vladimir Sokoloff |
+| One of the Prospectors; The Shoe-Lace Peddler | Maurice Brenner |
 | Paulette | Barbara Pond |
 | Pierre | Alan Shayne |
 | The Baron | Le Roi Operti |
@@ -400,22 +545,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| One of the Press Agents | Kermit Kegley | Replacement Performer |
+| One of the Press Agents | Ralph Roberts | Replacement Performer |
+| One of the Press Agents; The Sewer-Man | Jacques Aubuchon | Replacement Performer |
+| The Deaf Mute | Archie Smith | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Alexander Haas |
+| Incidental Music | Albert Hague, Alexander Haas |
 | composer (incidental music) | Albert Hague |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Alfred De Liagre, Jr. |
 | director | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Christian Berard |
+| Lighting Design | Samuel Leve |
+| Scenic Design | Christian Berard |
 | costume designer | Christian Berard |
 | lighting designer | Samuel Leve |
 
@@ -423,6 +583,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Samuel H Schwartz |
+| Press Assistant | Robert Ganshaw |
+| Press Representative | Bernard Simon, Marjorie Barkentin |
+| Producer | Alfred De Liagre, Jr. |
 | general manager | Samuel H Schwartz |
 | press assistant | Robert Ganshaw |
 | press representative | Bernard Simon |
@@ -431,6 +595,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Chambers |
+| Stage Manager | Edwin Gordon, Will Gould |
 | assistant stage manager | William Chambers |
 | stage manager | Will Gould |
 
@@ -442,6 +608,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Maurice Valency |
+| Music Arrangements | Alexander Haas |
+| Writer | Jean Giraudoux |
 | playwright | Jean Giraudoux |
 | theatre owner / operator | The Shubert Organization |
 

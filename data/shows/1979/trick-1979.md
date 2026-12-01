@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-01-19"
   opening: "1979-02-04"
   closing: "1979-02-11"
 counts:
-  previews: null
+  previews: 19
   performances: 9
   intermissions: 0
 runtime_minutes: null
@@ -65,12 +65,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Andrew Creed; Wallace Barrows"
+      performer: "John Barrett"
+      person_id: "56848"
+      covers: null
+      start: null
+      end: null
+    - character: "Paula Cramer"
+      performer: "Gwyn Gilliss"
+      person_id: "42468"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Larry Cohen"
+      person_id: "64667"
+    - department: "direction"
+      role: "Director"
       name: "Larry Cohen"
       person_id: "64667"
     - department: "design"
@@ -93,11 +109,40 @@ people:
       role: "scenic designer"
       name: "Raymond C Recht"
       person_id: "91684"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ray Recht"
+      person_id: "91603"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marshall S Spiller"
+      person_id: "74998"
+    - department: "design"
+      role: "Hair Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Make-Up Consultant"
+      name: "James M Kabel"
+      person_id: "51836"
   producers:
     - role: "producer"
       name: "Joshua Logan"
       person_id: "60363"
     - role: "associate producer"
+      name: "Sheila Tronn Cooper"
+      person_id: "99657"
+    - role: "Associate Producer"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
+    - role: "Producer"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - role: "Associate Producer"
       name: "Sheila Tronn Cooper"
       person_id: "99657"
   crew:
@@ -110,6 +155,15 @@ people:
     - role: "production stage manager"
       name: "Tom Kelly"
       person_id: "105465"
+    - role: "Production Stage Manager"
+      name: "Thomas A Kelly"
+      person_id: "104325"
+    - role: "Assistant Stage Manager"
+      name: "John Barrett"
+      person_id: "56848"
+    - role: "House Manager"
+      name: "Daniel Melnick"
+      person_id: "21007"
   orchestra: []
   replacements: []
 box_office:
@@ -141,12 +195,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -172,7 +223,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1979-02-04 |
-| Previewed from | — |
+| Previewed from | 1979-01-19 |
+| Previews | 19 |
 | Closed | 1979-02-11 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -198,7 +250,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrew Creed; Wallace Barrows | John Barrett | Understudy/Swing |
+| Paula Cramer | Gwyn Gilliss | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -208,12 +267,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Larry Cohen |
 | director | Larry Cohen |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Judy Dearing |
+| Hair Design | Patrik D Moreton |
+| Lighting Design | Marshall S Spiller |
+| Make-Up Consultant | James M Kabel |
+| Scenic Design | Ray Recht |
 | costume designer | Judy Dearing |
 | hair designer | Patrik D Moreton |
 | lighting designer | Marshall S Spiller |
@@ -224,6 +289,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Interart |
+| Associate Producer | Paul B Berkowsky, Sheila Tronn Cooper |
+| General Manager | Paul B Berkowsky |
+| General Press Representative | The Merlin Group, Ltd. |
+| Press Representative | Beatrice Da Silva, Becky Flora, Glen Gary |
+| Producer | Joshua Logan |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Sheila Tronn Cooper |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -234,6 +305,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Barrett |
+| House Manager | Daniel Melnick |
+| Production Stage Manager | Thomas A Kelly |
 | assistant stage manager | John Barrett |
 | house manager | Daniel Melnick |
 | production stage manager | Tom Kelly |
@@ -246,6 +320,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Graphic Art | Larry Lurin |
+| Sound Effects | Gary Harris |
+| Writer | Larry Cohen |
 | playwright | Larry Cohen |
 
 ## Box Office
@@ -266,8 +343,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -275,7 +350,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

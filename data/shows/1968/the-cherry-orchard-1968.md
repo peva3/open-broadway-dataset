@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1968-03-19"
       end: "1968-06-22"
@@ -163,12 +163,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Servant; Stationmaster"
+      performer: "Kermit Brown"
+      person_id: "63552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harley Hackett"
+      person_id: "43184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Vagrant; Passerby"
+      performer: "Alan Fudge"
+      person_id: "1820"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical supervisor"
+      name: "Conrad Susa"
+      person_id: "19513"
+    - department: "music"
+      role: "Musical Supervisor"
       name: "Conrad Susa"
       person_id: "19513"
     - department: "direction"
@@ -179,6 +204,10 @@ people:
       role: "assistant director"
       name: "Jack O'Brien"
       person_id: "50540"
+    - department: "direction"
+      role: "Director"
+      name: "Eva LeGallienne"
+      person_id: "32624"
     - department: "design"
       role: "lighting designer"
       name: "James Tilton"
@@ -187,12 +216,40 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Wigs Styled"
+      name: "Dorman Allison"
+      person_id: "24782"
   producers:
     - role: "producer"
       name: "APA Phoenix Repertory Company"
       person_id: "450"
+    - role: "Producer"
+      name: "APA Phoenix Repertory Company"
+      person_id: "450"
   crew:
     - role: "stage manager"
+      name: "Harley Hackett"
+      person_id: "43184"
+    - role: "Stage Manager"
+      name: "George Darveris"
+      person_id: "38575"
+    - role: "Stage Manager"
+      name: "Dan Bly"
+      person_id: "20601"
+    - role: "Stage Manager"
       name: "Harley Hackett"
       person_id: "43184"
   orchestra: []
@@ -253,7 +310,7 @@ sources:
 
 # The Cherry Orchard
 
-*Revival play · opened 19 March 1968 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 19 March 1968 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -266,11 +323,12 @@ The play revolves around an aristocratic Russian landowner who returns to her fa
 | --- | --- |
 | Opened | 1968-03-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1968-06-22 |
 | Performances | 38 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -281,6 +339,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Vagrant; Passerby | Alan Fudge |
 | Anya | Pamela Payton Wright |
 | Clerk | Michael Durrell |
 | Dunyasha | Patricia Conolly |
@@ -295,9 +354,11 @@ No pre-Broadway engagement recorded.
 | Passerby | Nikos Kafkalis |
 | Ranevskaya, Lyubov Andreevna | Uta Hagen |
 | Servant | Kermit Brown |
+| Servant; Stationmaster | Kermit Brown |
 | Sharlotta Ivanovna | Nancy Walker |
 | Simeonov-Pishchik, Boris Borisovich | Sydney Walker |
 | Trofimov, Petr Sergeyevich | Richard Easton |
+| Unnamed role | Harley Hackett |
 | Varya | Betty Miller |
 | Yasha | George Pentecost |
 
@@ -307,16 +368,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Conrad Susa |
 | musical supervisor | Conrad Susa |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Eva LeGallienne |
 | assistant director | Jack O'Brien |
 | director | Eva Le Gallienne |
 
@@ -324,6 +391,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | James Tilton |
+| Scenic Design | James Tilton |
+| Wigs Styled | Dorman Allison |
 | costume designer | Nancy Potts |
 | lighting designer | James Tilton |
 
@@ -331,6 +402,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Reginald Denenholz |
+| Producer | APA Phoenix Repertory Company |
 | press representative | Reginald Denenholz |
 | producer | APA Phoenix Repertory Company |
 
@@ -338,6 +411,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Dan Bly, George Darveris, Harley Hackett |
 | stage manager | Harley Hackett |
 
 ## Orchestra
@@ -346,7 +420,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Translator | Eva LeGallienne |
+| Writer | Anton Chekhov |
 
 ## Box Office
 

@@ -198,6 +198,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jacob"
+      performer: "Thomas Patrick Dillon"
+      person_id: "104699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler"
+      performer: "Robert J Lance"
+      person_id: "94289"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -208,6 +222,10 @@ people:
       person_id: "100841"
     - department: "direction"
       role: "director"
+      name: "Shepard Traube"
+      person_id: "99749"
+    - department: "direction"
+      role: "Director"
       name: "Shepard Traube"
       person_id: "99749"
     - department: "design"
@@ -222,8 +240,30 @@ people:
       role: "costume designer"
       name: "Toni Ward"
       person_id: "105819"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Ward"
+      person_id: "105819"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Moe Hack"
+      person_id: "81456"
   producers:
     - role: "producer"
+      name: "Rowland Stebbins"
+      person_id: "96456"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
+    - role: "Producer"
       name: "Rowland Stebbins"
       person_id: "96456"
   crew: []
@@ -298,6 +338,7 @@ The Patriots is a play written in a prologue and three acts by Sidney Kingsley i
 | --- | --- |
 | Opened | 1943-01-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-06-26 |
 | Performances | 173 |
 | Intermissions | 0 |
@@ -315,6 +356,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alexander Hamilton | House Jameson |
 | Anne Randolph | Hope Lange |
+| Butler | Robert J Lance |
 | Butler | Robert Lance |
 | Captain | Byron Russell |
 | Colonel Humphrey | Francis Compton |
@@ -324,6 +366,7 @@ No pre-Broadway engagement recorded.
 | George Washington Lafayette | Jack Lloyd |
 | Henry Knox | Henry Mowbray |
 | Jacob | Thomas Dillon |
+| Jacob | Thomas Patrick Dillon |
 | James Madison | John Souther |
 | James Monroe | Doe Doe Green |
 | James Monroe | Judson Laire |
@@ -344,6 +387,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -354,12 +401,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Shepard Traube |
 | director | Shepard Traube |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff, Toni Ward |
+| Lighting Design | Moe Hack |
+| Scenic Design | Howard Bay |
 | costume designer | Toni Ward |
 | lighting designer | Moe Hack |
 | scenic designer | Howard Bay |
@@ -368,6 +419,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Rowland Stebbins, The Playwrights' Company |
 | producer | Rowland Stebbins |
 
 ## Stage Crew
@@ -380,7 +432,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music | Stanley Bate |
+| Writer | Sidney Kingsley |
 
 ## Box Office
 

@@ -13,13 +13,13 @@ dates:
   opening: "2016-10-10"
   closing: "2017-01-22"
 counts:
-  previews: null
-  performances: 0
+  previews: 18
+  performances: 120
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "2016-10-10"
       end: "2017-01-22"
@@ -52,6 +52,18 @@ people:
       role: "director"
       name: "Alex Timbers"
       person_id: "2555"
+    - department: "direction"
+      role: "Director"
+      name: "Alex Timbers"
+      person_id: "2555"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Ian Unterman"
+      person_id: "47965"
+    - department: "direction"
+      role: "Associate Director/Script Supervisor"
+      name: "Ashley Rodbro"
+      person_id: "pbp-ashleyrodbro"
     - department: "design"
       role: "costume designer"
       name: "Emily Rebholz"
@@ -68,6 +80,50 @@ people:
       role: "set designer"
       name: "Scott Pask"
       person_id: "99036"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jake DeGroot"
+      person_id: "51086"
+    - department: "design"
+      role: "Sound Design"
+      name: "ML Dogg"
+      person_id: "70879"
+    - department: "design"
+      role: "Wig Consultant"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Makeup"
+      name: "Annamarie Tendler Mulaney"
+      person_id: "pbp-annamarietendlermulaney"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Steven Rotramel"
+      person_id: "pbp-stevenrotramel"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Alexander Fabozzi"
+      person_id: "pbp-alexanderfabozzi"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "John Kemp"
+      person_id: "pbp-johnkemp"
   producers:
     - role: "producer"
       name: "Barbara Whitman"
@@ -75,7 +131,55 @@ people:
     - role: "associate producer"
       name: "Tom Casserly"
       person_id: "105326"
-  crew: []
+    - role: "Producer"
+      name: "Patrick Catullo"
+      person_id: "pbp-patrickcatullo"
+    - role: "Producer"
+      name: "Marcia Goldberg"
+      person_id: "72150"
+    - role: "Producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+    - role: "Producer"
+      name: "Marc Platt"
+      person_id: "72040"
+    - role: "Producer"
+      name: "Pierce Cravens"
+      person_id: "90141"
+    - role: "Producer"
+      name: "James G. Kernochan"
+      person_id: "pbp-jamesgkernochan"
+    - role: "Producer"
+      name: "Benjamin Simpson &amp; Joseph Longthorne/Shira Friedman"
+      person_id: "pbp-benjaminsimpsonampjosephlongthorneshirafriedman"
+    - role: "Producer"
+      name: "Triptyk Studios"
+      person_id: "106183"
+    - role: "Producer"
+      name: "Bellanca Smigel Rutter"
+      person_id: "pbp-bellancasmigelrutter"
+    - role: "Producer"
+      name: "Nathan Vernon"
+      person_id: "pbp-nathanvernon"
+    - role: "Producer"
+      name: "Mike Lavoie"
+      person_id: "79609"
+    - role: "Producer"
+      name: "Comedy Central"
+      person_id: "pbp-comedycentral"
+    - role: "Associate Producer"
+      name: "Tom Casserly"
+      person_id: "105326"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
+      name: "Lee Micklin"
+      person_id: "65673"
+    - role: "Stage Manager"
+      name: "Ashley Rodbro"
+      person_id: "pbp-ashleyrodbro"
   orchestra: []
   replacements: []
 box_office:
@@ -202,7 +306,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -222,7 +325,7 @@ sources:
 
 # Oh, Hello on Broadway
 
-*Original play · opened 10 October 2016 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 10 October 2016 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -230,11 +333,12 @@ sources:
 | --- | --- |
 | Opened | 2016-10-10 |
 | Previewed from | 2016-09-23 |
+| Previews | 18 |
 | Closed | 2017-01-22 |
-| Performances | unknown |
+| Performances | 120 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -254,6 +358,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -262,12 +370,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Ian Unterman |
+| Associate Director/Script Supervisor | Ashley Rodbro |
+| Director | Alex Timbers |
 | director | Alex Timbers |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Alexander Fabozzi |
+| Associate Costume Designer | Steven Rotramel |
+| Associate Scenic Designer | Jerome Martin, Lauren Alvarez, Orit Jacoby Carroll |
+| Associate Sound Designer | John Kemp |
+| Lighting Design | Jake DeGroot |
+| Makeup | Annamarie Tendler Mulaney |
+| Scenic Design | Scott Pask |
+| Sound Design | ML Dogg |
+| Wig Consultant | Leah J Loukas |
 | costume designer | Emily Rebholz |
 | lighting designer | Jake DeGroot |
 | set designer | Scott Pask |
@@ -277,13 +397,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Mattea Cogliano-Benedict |
+| Associate General Manager | Danielle Karliner Naish |
+| Associate Producer | Tom Casserly |
+| Company Manager | Tracy Geltman |
+| General Press Representative | Aperture Public Relations |
+| Marketing | The Pekoe Group |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Juliana Hannett |
+| Producer | Barbara Whitman, Bellanca Smigel Rutter, Benjamin Simpson &amp; Joseph Longthorne/Shira Friedman, Comedy Central, James G. Kernochan, Marc Platt, Marcia Goldberg, Mike Lavoie, Nathan Vernon, Patrick Catullo, Pierce Cravens, Triptyk Studios |
 | associate producer | Tom Casserly |
 | general manager | 321 Theatrical Management |
 | producer | Barbara Whitman |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | Ashley Rodbro, Lee Micklin |
 
 ## Orchestra
 
@@ -293,6 +425,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Consultant | Mike Berkowitz |
+| Costume Consultant | Emily Rebholz |
+| General Management | 321 Theatrical Management |
+| Movement Consultant | Patrick McCollum |
+| Nightmare Effect Design | Basil Twist |
+| Playwright | John Mulaney, Nick Kroll |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
+| Production Properties Supervisor | Mike Pilipski |
+| Project Associate | JoEllen Redlingshafer, Richard Carl |
+| Vocal Supervisor | Liz Caplan Vocal Studios, LLC |
 | writer | John Mulaney |
 
 ## Box Office
@@ -328,7 +471,6 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

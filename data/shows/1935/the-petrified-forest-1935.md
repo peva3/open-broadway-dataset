@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-01-07"
-  closing: null
+  closing: "1935-06-29"
 counts:
   previews: null
   performances: 197
@@ -22,7 +22,7 @@ venues:
     - name: "Broadhurst Theatre"
       city: "New York"
       start: "1935-01-07"
-      end: null
+      end: "1935-06-29"
       note: null
   pre_broadway:
     flagged: false
@@ -181,8 +181,16 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Hopkins"
+      person_id: "7072"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -192,8 +200,17 @@ people:
     - role: "producer"
       name: "Gilbert Miller"
       person_id: "40491"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
+      name: "Leslie Howard"
+      person_id: "66701"
   crew:
     - role: "stage manager"
+      name: "Edward McHugh"
+      person_id: "28128"
+    - role: "Stage Manager"
       name: "Edward McHugh"
       person_id: "28128"
   orchestra: []
@@ -230,7 +247,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -269,12 +285,13 @@ This was the breakthrough role for Bogart, and thereafter he abandoned Broadway 
 | --- | --- |
 | Opened | 1935-01-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-06-29 |
 | Performances | 197 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -312,24 +329,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Arthur Hopkins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Frank Perley |
+| Press Representative | Helen Deutsch |
+| Producer | Gilbert Miller, Leslie Howard |
 | company manager | Frank Perley |
 | press representative | Helen Deutsch |
 | producer | Gilbert Miller |
@@ -339,6 +366,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Edward McHugh |
 | stage manager | Edward McHugh |
 
 ## Orchestra
@@ -349,6 +377,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Arthur Hopkins |
+| Writer | Robert E Sherwood |
 | bookwriter | Robert E Sherwood |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -376,7 +406,6 @@ Gramp asks Squier to pass the bottle over, which Gabby nixes. Jackie challenges 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

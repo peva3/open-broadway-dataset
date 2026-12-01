@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-02-28"
   opening: "1975-03-09"
   closing: "1975-03-16"
 counts:
-  previews: null
+  previews: 7
   performances: 9
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1975-03-09"
       end: "1975-03-16"
@@ -156,6 +156,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "C Company"
+      performer: "Steven Boockvor"
+      person_id: "101628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge; OCS Sergeant"
+      performer: "Gene Curty"
+      person_id: "37921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "C Company"
+      performer: "Clark James"
+      person_id: "18716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "C Company; Clergyman"
+      performer: "Jim Litten"
+      person_id: "55506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "C Company"
+      performer: "Jim Patrick McMahon"
+      person_id: "55599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second General"
+      performer: "G Eugene Moose"
+      person_id: "37298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "C Company"
+      performer: "Joseph Pugliese"
+      person_id: "59930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "C Company; Prosecutor"
+      performer: "Burt Rodriguez"
+      person_id: "13561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "C Company; G.I."
+      performer: "Tom Tofel"
+      person_id: "105642"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -168,8 +231,20 @@ people:
       role: "musical director"
       name: "Chuck Strand"
       person_id: "18231"
+    - department: "music"
+      role: "Musical Director"
+      name: "Chuck Strand"
+      person_id: "18231"
     - department: "direction"
       role: "choreographer"
+      name: "Dennis Dennehy"
+      person_id: "23027"
+    - department: "direction"
+      role: "Director"
+      name: "William Martin"
+      person_id: "111129"
+    - department: "direction"
+      role: "Choreographer"
       name: "Dennis Dennehy"
       person_id: "23027"
     - department: "design"
@@ -184,15 +259,43 @@ people:
       role: "lighting designer"
       name: "Ian Calderon"
       person_id: "47902"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frank J Boros"
+      person_id: "35593"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank J Boros"
+      person_id: "35593"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ian Calderon"
+      person_id: "47902"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bill Merrill"
+      person_id: "11211"
   producers:
     - role: "producer"
       name: "Joseph S Kutrzeba"
       person_id: "59986"
+    - role: "Producer"
+      name: "Joseph S Kutrzeba"
+      person_id: "59986"
+    - role: "Producer"
+      name: "Spofford J. Beadle"
+      person_id: "pbp-spoffordjbeadle"
   crew:
     - role: "production stage manager"
       name: "Bruce Hoover"
       person_id: "13186"
     - role: "stage manager"
+      name: "Phillip Moser"
+      person_id: "89923"
+    - role: "Production Stage Manager"
+      name: "Bruce A Hoover"
+      person_id: "13111"
+    - role: "Stage Manager"
       name: "Phillip Moser"
       person_id: "89923"
   orchestra: []
@@ -290,7 +393,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -312,19 +414,20 @@ sources:
 
 # The Lieutenant
 
-*Original opera · opened 09 March 1975 at the Lyceum Theatre (Broadway), New York*
+*Original opera · opened 09 March 1975 at the Lyceum Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1975-03-09 |
-| Previewed from | — |
+| Previewed from | 1975-02-28 |
+| Previews | 7 |
 | Closed | 1975-03-16 |
 | Performances | 9 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -341,16 +444,25 @@ No pre-Broadway engagement recorded.
 | "C" Company | Jim Litten |
 | "C" Company | Jim Patrick McMahon |
 | "C" Company | Joseph Pugliese |
+| C Company | Steven Boockvor |
+| C Company | Clark James |
+| C Company | Jim Patrick McMahon |
+| C Company | Joseph Pugliese |
+| C Company; Clergyman | Jim Litten |
+| C Company; G.I. | Tom Tofel |
+| C Company; Prosecutor | Burt Rodriguez |
 | Captain | Walt Hunter |
 | Chaplain | Don McGrath |
 | Defense Attorney | Gordon Grody |
 | First General | Chet D'Elia |
 | G.I. | Tom Tofel |
+| Judge; OCS Sergeant | Gene Curty |
 | Lieutenant | Eddie Mekka |
 | New Recruit | Alan K Siegel |
 | OCS Sergeant | Gene Curty |
 | Recruiting Sergeant | Joel Powers |
 | Second General | Eugene Moose |
+| Second General | G Eugene Moose |
 | Third General | Danny Taylor |
 | Third Reporter | Jo Speros |
 
@@ -360,10 +472,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Chuck Strand |
 | composer | Chuck Strand |
 | musical director | Chuck Strand |
 
@@ -371,12 +488,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Dennis Dennehy |
+| Director | William Martin |
 | choreographer | Dennis Dennehy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank J Boros |
+| Lighting Design | Ian Calderon |
+| Scenic Design | Frank J Boros |
+| Sound Design | Bill Merrill |
 | costume designer | Frank J Boros |
 | lighting designer | Ian Calderon |
 | sound designer | Bill Merrill |
@@ -385,6 +508,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Alan Eichler, Marilyn Percy |
+| Producer | Joseph S Kutrzeba, Spofford J. Beadle |
 | press representative | Marilyn Percy |
 | producer | Joseph S Kutrzeba |
 
@@ -392,6 +517,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bruce A Hoover |
+| Stage Manager | Phillip Moser |
 | production stage manager | Bruce Hoover |
 | stage manager | Phillip Moser |
 
@@ -403,6 +530,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Chuck Strand, Gene Curty, Nitra Scharfman |
+| Dance Captain | Jim Patrick McMahon |
+| Lyrics | Chuck Strand, Gene Curty, Nitra Scharfman |
+| Music | Chuck Strand, Gene Curty, Nitra Scharfman |
+| Music Arrangements | Chuck Strand, Gus Montero |
 | dance captain | Jim Patrick McMahon |
 
 ## Box Office
@@ -432,7 +564,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

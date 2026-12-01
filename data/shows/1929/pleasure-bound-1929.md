@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1929-02-18"
       end: "1929-06-15"
@@ -590,6 +590,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fourth Girl; Ensemble"
+      performer: "Sheila Burke"
+      person_id: "99618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Girl; Ensemble"
+      performer: "Mary Chandler"
+      person_id: "75663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Girl; Ensemble"
+      performer: "Betty Dair"
+      person_id: "10553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jans; Ensemble"
+      performer: "Dorothy Drum"
+      person_id: "25044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pretty Girl; Ensemble"
+      performer: "Henrietta Livingstone"
+      person_id: "45948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman Pfeiffer; Rudolph Fisher"
+      performer: "Jack Pearl"
+      person_id: "50554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Girl; Ensemble"
+      performer: "Agatha Phillips"
+      person_id: "1268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Revenue Officer"
+      performer: "James Thompson"
+      person_id: "89523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly; Ensemble"
+      performer: "Rosalind Wishon"
+      person_id: "95992"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -614,6 +677,18 @@ people:
       role: "lyricist"
       name: "Nathaniel Lief"
       person_id: "83970"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Stern"
+      person_id: "43441"
+    - department: "music"
+      role: "Orchestration"
+      name: "Archey Bleyer"
+      person_id: "6448"
+    - department: "music"
+      role: "Orchestration"
+      name: "Emil Gerstenberger"
+      person_id: "30584"
     - department: "direction"
       role: "choreographer"
       name: "John Boyle"
@@ -622,6 +697,18 @@ people:
       role: "director (staging)"
       name: "Lew Morton"
       person_id: "66964"
+    - department: "direction"
+      role: "Staging"
+      name: "Lew Morton"
+      person_id: "66964"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Busby Berkeley"
+      person_id: "13591"
+    - department: "direction"
+      role: "Choreographer"
+      name: "John Boyle"
+      person_id: "56947"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -630,10 +717,24 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -691,7 +792,7 @@ sources:
 
 # Pleasure Bound
 
-*Original musical · opened 18 February 1929 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 18 February 1929 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -699,11 +800,12 @@ sources:
 | --- | --- |
 | Opened | 1929-02-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-06-15 |
 | Performances | 136 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -720,6 +822,7 @@ No pre-Broadway engagement recorded.
 | Dancers | Veloz and Yolanda |
 | Detective | George Gilday |
 | Dolly | Rosalind Wishon |
+| Dolly; Ensemble | Rosalind Wishon |
 | Eddie | Chester Herman |
 | Ensemble | Beth Meredith |
 | Ensemble | Betty Borden |
@@ -770,11 +873,16 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rosa Kay |
 | Ensemble | Ruth Parker |
 | Ensemble | Sherry Frayne |
+| First Girl; Ensemble | Betty Dair |
+| First Revenue Officer | James Thompson |
 | First Revenue Officer | James Thompson |
 | Fourth Girl | Sheila Burke |
+| Fourth Girl; Ensemble | Sheila Burke |
 | Herman Pfeiffer | Jack Pearl |
+| Herman Pfeiffer; Rudolph Fisher | Jack Pearl |
 | Homely Girl | Allie Smith |
 | Jans | Dorothy Drum |
+| Jans; Ensemble | Dorothy Drum |
 | Lola Hopkins | Aileen Stanley |
 | Marcella Standish | Betty Bowman |
 | Mazie | Virginia Barrett |
@@ -785,13 +893,16 @@ No pre-Broadway engagement recorded.
 | Pepita | Rosita Morena |
 | Performer | Ralph Locke |
 | Phil Baker | Phil Baker |
+| Pretty Girl; Ensemble | Henrietta Livingstone |
 | Pullman Porter | Frank Jones |
 | Second Girl | Mary Chandler |
+| Second Girl; Ensemble | Mary Chandler |
 | Second Revenue Officer | John Slattery |
 | Senor Alvarez | Paco Moreno |
 | Sheriff | William Bonelli |
 | Specialty | John Humphrey Muldowney |
 | Third Girl | Agatha Phillips |
+| Third Girl; Ensemble | Agatha Phillips |
 | Tito | Tito Carol |
 | Tom Westover | Roy Hoyer |
 
@@ -801,10 +912,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Harold Stern |
+| Orchestration | Archey Bleyer, Emil Gerstenberger |
 | composer | Muriel Pollock |
 | composer (additional music) | Maurice Rubens |
 | lyricist | Nathaniel Lief |
@@ -815,6 +932,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Busby Berkeley, John Boyle |
+| Staging | Lew Morton |
 | choreographer | John Boyle |
 | director (staging) | Lew Morton |
 
@@ -822,6 +941,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -829,6 +950,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -843,6 +965,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Charles Tobias, Irving Kahal, Sid Silvers |
+| Additional Music | Maurice Rubens, Phil Baker |
+| Book | Harold Atteridge |
+| Lyrics | Harold Atteridge, Max Leif, Moe Jaffe, Nathaniel Lief, Sidney Clare |
+| Music | Muriel Pollock |
 | bookwriter | Harold Atteridge |
 
 ## Box Office

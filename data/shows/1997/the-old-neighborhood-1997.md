@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-11-11"
   opening: "1997-11-19"
   closing: "1998-05-10"
 counts:
-  previews: null
+  previews: 11
   performances: 197
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1997-11-19"
       end: "1998-05-10"
@@ -86,7 +86,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Mary McCann"
+      person_id: "76078"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bobby"
+      performer: "Jordan Lage"
+      person_id: "59258"
+      covers: null
+      start: null
+      end: null
+    - character: "Deeny; Jolly"
+      performer: "Mary McCann"
+      person_id: "76078"
+      covers: null
+      start: null
+      end: null
+    - character: "Carl; Joey"
+      performer: "Jim Frangione"
+      person_id: "55480"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,6 +119,22 @@ people:
       role: "director"
       name: "Scott Zigler"
       person_id: "99094"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Zigler"
+      person_id: "99094"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Mark Edlitz"
+      person_id: "pbp-markedlitz"
+    - department: "direction"
+      role: "The American Repertory Theatre Artistic Director"
+      name: "Robert Brustein"
+      person_id: "pbp-robertbrustein"
+    - department: "direction"
+      role: "The American Repertory Theatre Managing Director"
+      name: "Robert J. Orchard"
+      person_id: "pbp-robertjorchard"
     - department: "design"
       role: "costume designer"
       name: "Harriet Voyt"
@@ -106,6 +147,26 @@ people:
       role: "scenic designer"
       name: "Kevin Rigdon"
       person_id: "63705"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "Costume Design"
+      name: "Harriet Voyt"
+      person_id: "43601"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Ambrosone"
+      person_id: "56770"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Linda Ross"
+      person_id: "67818"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Peter West"
+      person_id: "89473"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -113,12 +174,31 @@ people:
     - role: "producer"
       name: "Stuart Thompson"
       person_id: "101874"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Original Producer"
+      name: "American Repertory Theater"
+      person_id: "pbp-americanrepertorytheater"
   crew:
     - role: "production stage manager"
       name: "Richard Hester"
       person_id: "92816"
+    - role: "Production Stage Manager"
+      name: "Richard Hester"
+      person_id: "92816"
+    - role: "Assistant Stage Manager"
+      name: "Tara M. Galvin"
+      person_id: "pbp-taramgalvin"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Kelly Maurer"
+      person_id: "pbp-kellymaurer"
+      character: "Deeny; Jolly"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-11-16"
@@ -277,11 +357,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -307,7 +384,7 @@ sources:
 
 # The Old Neighborhood
 
-*Original play · opened 19 November 1997 at the Booth Theatre (Broadway), New York*
+*Original play · opened 19 November 1997 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -318,12 +395,13 @@ The Old Neighborhood is a play in three parts by David Mamet. It was performed a
 | Field | Value |
 | --- | --- |
 | Opened | 1997-11-19 |
-| Previewed from | — |
+| Previewed from | 1997-11-11 |
+| Previews | 11 |
 | Closed | 1998-05-10 |
 | Performances | 197 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -342,12 +420,23 @@ No pre-Broadway engagement recorded.
 | Joey | Jim Frangione |
 | Jolly | Mary McCann |
 | Jolly | Patti LuPone |
+| Unnamed role | Mary McCann |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bobby | Jordan Lage | Understudy/Swing |
+| Carl; Joey | Jim Frangione | Understudy/Swing |
+| Deeny; Jolly | Mary McCann | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Deeny; Jolly | Kelly Maurer | Replacement Performer |
 
 ## Music
 
@@ -357,12 +446,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Mark Edlitz |
+| Director | Scott Zigler |
+| The American Repertory Theatre Artistic Director | Robert Brustein |
+| The American Repertory Theatre Managing Director | Robert J. Orchard |
 | director | Scott Zigler |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Linda Ross |
+| Assistant Lighting Design | Peter West |
+| Costume Design | Harriet Voyt |
+| Lighting Design | John Ambrosone |
+| Scenic Design | Kevin Rigdon |
 | costume designer | Harriet Voyt |
 | lighting designer | John Ambrosone |
 | scenic designer | Kevin Rigdon |
@@ -371,6 +469,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Laura Richin |
+| Company Manager | Alan R Markinson |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Marketing | FourFront, Inc. |
+| Original Producer | American Repertory Theater |
+| Press Representative | Barbara Carroll, Philip Rinaldi |
+| Producer | Carole Shorenstein Hays, Stuart Thompson |
 | advertising | Inc. Spotco |
 | casting | Laura Richin |
 | company manager | Alan R Markinson |
@@ -384,6 +491,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Tara M. Galvin |
+| Production Stage Manager | Richard Hester |
 | production stage manager | Richard Hester |
 
 ## Orchestra
@@ -394,6 +503,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | David Mamet |
+| Production Photographer | Brigitte Lacombe, Joan Marcus |
+| Production Supervisor | Gene O'Donovan |
+| Technical Supervisor | Aurora Productions |
 | playwright | David Mamet |
 | production supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -429,15 +542,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

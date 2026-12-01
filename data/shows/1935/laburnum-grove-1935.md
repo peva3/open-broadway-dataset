@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-01-14"
-  closing: null
+  closing: "1935-05-01"
 counts:
   previews: null
   performances: 131
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1935-01-14"
-      end: null
+      end: "1935-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sergeant Morris"
+      performer: "George Anderson"
+      person_id: "pbp-georgeanderson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Fletten"
+      performer: "Albert G Andrews"
+      person_id: "2083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Lucy Baxley"
+      performer: "Elizabeth Risdon"
+      person_id: "29731"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,12 +122,26 @@ people:
       role: "director (staging)"
       name: "Lewis Allen"
       person_id: "66985"
+    - department: "direction"
+      role: "Staging"
+      name: "Lewis Allen"
+      person_id: "66985"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
   crew: []
@@ -144,7 +179,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -170,7 +204,7 @@ sources:
 
 # Laburnum Grove
 
-*Original play · opened 14 January 1935 at the Booth Theatre (Broadway), New York*
+*Original play · opened 14 January 1935 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -182,12 +216,13 @@ Laburnum Grove is a comedy-drama play by the British writer J.B. Priestley which
 | --- | --- |
 | Opened | 1935-01-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-05-01 |
 | Performances | 131 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -203,15 +238,22 @@ No pre-Broadway engagement recorded.
 | Harold Russ | Lloyd Gough |
 | Inspector Stack | Reynolds Denniston |
 | Joe Fletten | A G Andrews |
+| Joe Fletten | Albert G Andrews |
 | Mrs. Dorothy Radfern | Molly Pearson |
+| Mrs. Lucy Baxley | Elizabeth Risdon |
 | Mrs.Lucy Baxley | Elizabeth Risdon |
 | Sergeant Morris | "i" George Anderson |
+| Sergeant Morris | George Anderson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -221,18 +263,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lewis Allen |
 | director (staging) | Lewis Allen |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Gilbert Miller, Lee Shubert |
 | producer | Lee Shubert |
 
 ## Stage Crew
@@ -247,6 +292,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | JB Priestley |
 | playwright | JB Priestley |
 
 ## Box Office
@@ -267,7 +313,6 @@ In order to get rid of his sponging relatives, a man declares to them that he is
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

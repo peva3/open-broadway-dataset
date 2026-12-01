@@ -13,13 +13,13 @@ dates:
   opening: "2017-04-18"
   closing: "2017-08-06"
 counts:
-  previews: null
-  performances: 0
+  previews: 15
+  performances: 128
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2017-04-18"
       end: "2017-08-06"
@@ -100,12 +100,135 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Actor"
+      performer: "Katrina Lenk"
+      person_id: "62785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actor"
+      performer: "Mimi Lieber"
+      person_id: "80181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actor"
+      performer: "Max Gordon Moore"
+      person_id: "77338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actor"
+      performer: "Tom Nelis"
+      person_id: "105533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actor"
+      performer: "Steven Rattazzi"
+      person_id: "101699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actor"
+      performer: "Adina Verson"
+      person_id: "1095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarinet, Bass Clarinet, Tin Whistle"
+      performer: "Matt Darriau"
+      person_id: "pbp-mattdarriau"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violin, Mandolin"
+      performer: "Lisa Gutkin"
+      person_id: "pbp-lisagutkin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Accordion, Baritone Ukulele, Percussion"
+      performer: "Aaron Halva"
+      person_id: "477"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Actor; Lemml"
+      performer: "Ben Cherry"
+      person_id: "9157"
+      covers: null
+      start: null
+      end: null
+    - character: "Actor"
+      performer: "Andrea Goss"
+      person_id: "4579"
+      covers: null
+      start: null
+      end: null
+    - character: "Actor"
+      performer: "Eleanor Reissa"
+      person_id: "29144"
+      covers: null
+      start: null
+      end: null
+    - character: "Clarinet, Bass Clarinet, Tin Whistle"
+      performer: "Douglas Wieselman"
+      person_id: "25765"
+      covers: null
+      start: null
+      end: null
+    - character: "Violin, Mandolin"
+      performer: "Zoë Aqua"
+      person_id: "pbp-zoeaqua"
+      covers: null
+      start: null
+      end: null
+    - character: "Accordion, Baritone Ukulele, Percussion"
+      performer: "Uri Sharlin"
+      person_id: "pbp-urisharlin"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "co-composer/co-music director"
+      name: "Aaron Halva"
+      person_id: "477"
+    - department: "music"
+      role: "Co-Music Director"
+      name: "Lisa Gutkin"
+      person_id: "pbp-lisagutkin"
+    - department: "music"
+      role: "Co-Composer"
+      name: "Lisa Gutkin"
+      person_id: "pbp-lisagutkin"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Lisa Gutkin"
+      person_id: "pbp-lisagutkin"
+    - department: "music"
+      role: "Co-Music Director"
+      name: "Aaron Halva"
+      person_id: "477"
+    - department: "music"
+      role: "Co-Composer"
+      name: "Aaron Halva"
+      person_id: "477"
+    - department: "music"
+      role: "Orchestrations"
       name: "Aaron Halva"
       person_id: "477"
     - department: "direction"
@@ -118,6 +241,22 @@ people:
       person_id: "91902"
     - department: "direction"
       role: "fight director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Director"
+      name: "Rebecca Taichman"
+      person_id: "91902"
+    - department: "direction"
+      role: "Choreographer"
+      name: "David Dorfman"
+      person_id: "21674"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Ashley Brooke Monroe"
+      person_id: "pbp-ashleybrookemonroe"
+    - department: "direction"
+      role: "Fight Director"
       name: "Rick Sordelet"
       person_id: "93359"
     - department: "design"
@@ -140,6 +279,54 @@ people:
       role: "projection designer"
       name: "Tal Yarden"
       person_id: "102950"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emily Rebholz"
+      person_id: "30770"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Projection Design"
+      name: "Tal Yarden"
+      person_id: "102950"
+    - department: "design"
+      role: "Sound Design"
+      name: "Matthew Hubbs"
+      person_id: "76708"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Dave Bova"
+      person_id: "21389"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Taísa Malouf"
+      person_id: "pbp-taisamalouf"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Steven Rotramel"
+      person_id: "pbp-stevenrotramel"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Keith Skretch"
+      person_id: "pbp-keithskretch"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Will Pickens"
+      person_id: "110030"
   producers:
     - role: "producer"
       name: "Daryl Roth"
@@ -147,10 +334,85 @@ people:
     - role: "associate producer"
       name: "Actors Theatre"
       person_id: "83982"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Cody Lassen"
+      person_id: "pbp-codylassen"
+    - role: "Producer"
+      name: "Jerry Meyer"
+      person_id: "54990"
+    - role: "Producer"
+      name: "Jay Alix &amp; Una Jackman"
+      person_id: "pbp-jayalixampunajackman"
+    - role: "Producer"
+      name: "Elizabeth Armstrong"
+      person_id: "pbp-elizabetharmstrong"
+    - role: "Producer"
+      name: "Julie Boardman"
+      person_id: "pbp-julieboardman"
+    - role: "Producer"
+      name: "Nicole Eisenberg"
+      person_id: "pbp-nicoleeisenberg"
+    - role: "Producer"
+      name: "Four Star Productions"
+      person_id: "pbp-fourstarproductions"
+    - role: "Producer"
+      name: "Liebowitz/Grossman/Shields Productions"
+      person_id: "pbp-liebowitzgrossmanshieldsproductions"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "Kathleen K Johnson"
+      person_id: "62494"
+    - role: "Producer"
+      name: "Dana M. Lerner"
+      person_id: "pbp-danamlerner"
+    - role: "Producer"
+      name: "Marc David Levine"
+      person_id: "pbp-marcdavidlevine"
+    - role: "Producer"
+      name: "JJ Maley"
+      person_id: "pbp-jjmaley"
+    - role: "Producer"
+      name: "Mano-Horn Productions"
+      person_id: "pbp-manohornproductions"
+    - role: "Producer"
+      name: "Storyboard Entertainment"
+      person_id: "pbp-storyboardentertainment"
+    - role: "Associate Producer"
+      name: "The National Yiddish Theatre – Folksbiene"
+      person_id: "pbp-thenationalyiddishtheatrefolksbiene"
+    - role: "Associate Producer"
+      name: "Adam Hess"
+      person_id: "pbp-adamhess"
+    - role: "Associate Producer"
+      name: "Sharon Fallon"
+      person_id: "99525"
+    - role: "Producer"
+      name: "CoGro Partners"
+      person_id: "pbp-cogropartners"
+    - role: "Producer"
+      name: "Marc Platt"
+      person_id: "72040"
   crew:
     - role: "production stage manager"
       name: "James Latus"
       person_id: "51788"
+    - role: "Production Stage Manager"
+      name: "James Latus"
+      person_id: "51788"
+    - role: "Stage Manager"
+      name: "Amanda Spooner"
+      person_id: "pbp-amandaspooner"
+    - role: "Props Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
   orchestra: []
   replacements: []
 box_office:
@@ -288,7 +550,7 @@ awards:
     result: "won"
     recipient: "Christopher Akerlind"
     recipient_type: "person"
-    person_id: null
+    person_id: "18002"
     productions:
       - "Indecent"
     production_ids:
@@ -316,10 +578,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -346,7 +606,7 @@ sources:
 
 # Indecent
 
-*Original play · opened 18 April 2017 at the Cort Theatre (Broadway), New York*
+*Original play · opened 18 April 2017 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -359,11 +619,12 @@ Indecent was first produced in 2015. It had an Off-Broadway run in 2016, followe
 | --- | --- |
 | Opened | 2017-04-18 |
 | Previewed from | 2017-04-01 |
+| Previews | 15 |
 | Closed | 2017-08-06 |
-| Performances | unknown |
+| Performances | 128 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -374,7 +635,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Accordion, Baritone Ukulele, Percussion | Aaron Halva |
+| Actor | Steven Rattazzi |
+| Actor | Tom Nelis |
+| Actor | Adina Verson |
+| Actor | Katrina Lenk |
+| Actor | Max Gordon Moore |
+| Actor | Mimi Lieber |
 | Asch | Max Gordon Moore |
+| Clarinet, Bass Clarinet, Tin Whistle | Matt Darriau |
 | Esther | Mimi Lieber |
 | Lemml | Richard Topol |
 | Menke | Katrina Lenk |
@@ -384,23 +653,42 @@ No pre-Broadway engagement recorded.
 | Performer | Andrea Goss |
 | Performer | Ben Cherry |
 | Rifkele | Adina Verson |
+| Violin, Mandolin | Lisa Gutkin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Accordion, Baritone Ukulele, Percussion | Uri Sharlin | Understudy/Swing |
+| Actor | Eleanor Reissa | Understudy/Swing |
+| Actor | Andrea Goss | Understudy/Swing |
+| Actor; Lemml | Ben Cherry | Understudy/Swing |
+| Clarinet, Bass Clarinet, Tin Whistle | Douglas Wieselman | Understudy/Swing |
+| Violin, Mandolin | Zoë Aqua | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Co-Composer | Aaron Halva, Lisa Gutkin |
+| Co-Music Director | Aaron Halva, Lisa Gutkin |
+| Orchestrations | Aaron Halva, Lisa Gutkin |
 | co-composer/co-music director | Aaron Halva |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Ashley Brooke Monroe |
+| Choreographer | David Dorfman |
+| Director | Rebecca Taichman |
+| Fight Director | Rick Sordelet |
 | choreographer | David Dorfman |
 | director/co-creator | Rebecca Taichman |
 | fight director | Rick Sordelet |
@@ -409,6 +697,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Steven Rotramel |
+| Associate Lighting Designer | Yael Lubetzky |
+| Associate Projection Designer | Keith Skretch |
+| Associate Scenic Designer | Taísa Malouf |
+| Associate Sound Designer | Will Pickens |
+| Costume Design | Emily Rebholz |
+| Hair and Wig Design | Dave Bova, J Jared Janas |
+| Lighting Design | Christopher Akerlind |
+| Projection Design | Tal Yarden |
+| Scenic Design | Riccardo Hernandez |
+| Sound Design | Matthew Hubbs |
 | costume designer | Emily Rebholz |
 | lighting designer | Chris Akerlind |
 | projection designer | Tal Yarden |
@@ -419,6 +718,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Brian Tucker |
+| Associate Producer | Adam Hess, Sharon Fallon, The National Yiddish Theatre – Folksbiene |
+| Casting | The TRC Company |
+| Company Manager | Lisa M Poyer |
+| General Press Representative | Sam+Rudy+Media+Relations |
+| Marketing | Leanne Schanzer Promotions |
+| Press Representative | Jim Byk, Joe Trentacosta, Miguel Mendiola, Sam Rudy, Shane Marshall Brown |
+| Producer | CoGro Partners, Cody Lassen, Dana M. Lerner, Daryl Roth, Elizabeth Armstrong, Elizabeth I McCann, Four Star Productions, JJ Maley, Jay Alix &amp; Una Jackman, Jerry Meyer, John Gore Organization, Julie Boardman, Kathleen K Johnson, Liebowitz/Grossman/Shields Productions, Mano-Horn Productions, Marc David Levine, Marc Platt, Nicole Eisenberg, Storyboard Entertainment |
 | associate producer | Actors Theatre |
 | casting | Tara Rubin Casting |
 | producer | Daryl Roth |
@@ -427,6 +735,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Latus |
+| Props Supervisor | Kathy FabianPropstar |
+| Stage Manager | Amanda Spooner |
 | production stage manager | James Latus |
 
 ## Orchestra
@@ -437,6 +748,20 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Production Supervisor | Chris Luner |
+| Created by | Paula Vogel, Rebecca Taichman |
+| Dance Captain | Katrina Lenk |
+| Dialect Coach | Stephen Gabis |
+| Fight Captain | Max Gordon Moore |
+| General Management | DR Theatrical Management, Grant A Rice |
+| Music Coordinator | John Miller |
+| Music Copying | Aaron Halva |
+| Playwright | Paula Vogel |
+| Produced in association with | LaJolla Playhouse, Vineyard Theatre, Yale Repertory Theatre |
+| Production Photographer | Carol Rosegg |
+| Production Supervisor | Full Stage Productions, LLC |
+| Yiddish Consultant (Dialect) | Moishe Rosenfeld |
+| Yiddish Consultant (Translations) | Joel Berkowitz |
 | author | Paula Vogel |
 | co-creator | Rebecca Taichman |
 | technical supervisor | Theatersmith Associates LLC |
@@ -484,12 +809,9 @@ In 1952, Asch and Madje are packing up their house in Staten Island to relocate 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

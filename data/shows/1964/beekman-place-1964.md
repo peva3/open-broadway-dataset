@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-10-06"
   opening: "1964-10-08"
   closing: "1964-11-07"
 counts:
-  previews: null
+  previews: 2
   performances: 29
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,74 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Augusta Piper"
+      performer: "Carol Booth"
+      person_id: "14675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mildred Kelsey"
+      performer: "Mary Grace Canfield"
+      person_id: "75815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel Holt"
+      performer: "George Coulouris"
+      person_id: "38546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily Bach-Nielsen"
+      performer: "Leora Dana"
+      person_id: "66575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pamela Piper"
+      performer: "Arlene Francis"
+      person_id: "6570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christian Bach-Nielsen"
+      performer: "Fernand Gravet"
+      person_id: "33697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon Holt"
+      performer: "Laurence Luckinbill"
+      person_id: "65130"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Christian Bach-Nielsen; Samuel Holt"
+      performer: "Rene Paul"
+      person_id: "92160"
+      covers: null
+      start: null
+      end: null
+    - character: "Augusta Piper; Mildred Kelsey"
+      performer: "Kelly Jean Peters"
+      person_id: "63088"
+      covers: null
+      start: null
+      end: null
+    - character: "Emily Bach-Nielsen; Pamela Piper"
+      performer: "Joan Wetmore"
+      person_id: "56059"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -108,6 +175,10 @@ people:
       role: "assistant to the director"
       name: "Fred Hebert"
       person_id: "36442"
+    - department: "direction"
+      role: "Director"
+      name: "Samuel Taylor"
+      person_id: "98426"
     - department: "design"
       role: "costume designer"
       name: "Donald Brooks"
@@ -120,11 +191,41 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jack Brown"
+      person_id: "50103"
   producers:
     - role: "producer"
       name: "Samuel Taylor"
       person_id: "98426"
-  crew: []
+    - role: "Producer"
+      name: "Samuel Taylor"
+      person_id: "98426"
+    - role: "Producer"
+      name: "Stevens Productions, Inc."
+      person_id: "pbp-stevensproductionsinc"
+    - role: "Producer"
+      name: "Bonfils-Seawell Enterprises"
+      person_id: "pbp-bonfilsseawellenterprises"
+    - role: "Associate Producer"
+      name: "Lyn Austin"
+      person_id: "70353"
+    - role: "Associate Producer"
+      name: "Victor Samrock"
+      person_id: "107230"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Charles Forsythe"
+      person_id: "16294"
   orchestra: []
   replacements: []
 box_office:
@@ -156,14 +257,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -188,7 +285,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1964-10-08 |
-| Previewed from | — |
+| Previewed from | 1964-10-06 |
+| Previews | 2 |
 | Closed | 1964-11-07 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -204,6 +302,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Augusta Piper | Carol Booth |
+| Christian Bach-Nielsen | Fernand Gravet |
+| Emily Bach-Nielsen | Leora Dana |
+| Mildred Kelsey | Mary Grace Canfield |
+| Pamela Piper | Arlene Francis |
 | Performer | Carol Booth |
 | Performer | Fernand Gravet |
 | Performer | George Coulouris |
@@ -214,12 +317,22 @@ No pre-Broadway engagement recorded.
 | Performer | Leora Dana |
 | Performer | Mary Grace Canfield |
 | Performer | Rene Paul |
+| Samuel Holt | George Coulouris |
+| Simon Holt | Laurence Luckinbill |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Augusta Piper; Mildred Kelsey | Kelly Jean Peters | Understudy/Swing |
+| Christian Bach-Nielsen; Samuel Holt | Rene Paul | Understudy/Swing |
+| Emily Bach-Nielsen; Pamela Piper | Joan Wetmore | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -229,12 +342,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Samuel Taylor |
 | assistant to the director | Fred Hebert |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Donald Brooks |
+| Lighting Design | Jack Brown |
+| Scenic Design | Oliver Smith |
 | costume designer | Donald Brooks |
 | lighting designer | Jack Brown |
 | scenic designer | Oliver Smith |
@@ -243,12 +360,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Lyn Austin, Victor Samrock |
+| Press Representative | Ben Kornzweig, Frank Goodman |
+| Producer | Bonfils-Seawell Enterprises, Samuel Taylor, Stevens Productions, Inc. |
 | press representative | Ben Kornzweig |
 | producer | Samuel Taylor |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Charles Forsythe |
 
 ## Orchestra
 
@@ -258,6 +380,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Samuel Taylor |
 | playwright | Samuel Taylor |
 
 ## Box Office
@@ -278,17 +401,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

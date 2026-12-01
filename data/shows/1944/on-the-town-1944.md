@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Adelphi Theatre"
+      city: "New York"
+      start: "1944-12-28"
+      end: "1946-02-02"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Adelphi Theatre"
-        city: "London"
-        start: "1944-12-28"
-        end: "1946-02-02"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -415,6 +415,244 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Allyn Ann McLerie"
+      person_id: "3894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marten Sameth"
+      person_id: "75037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Battles"
+      person_id: "56864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ruth Webb"
+      person_id: "97475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joshua Shelley"
+      person_id: "60372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Great Lover; Dance Ensemble"
+      performer: "Ray Harrison"
+      person_id: "91530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Zamah Cunningham"
+      person_id: "112508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician; Singing Ensemble"
+      performer: "Sam Adams"
+      person_id: "98024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Aza Bard"
+      person_id: "7883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Poster"
+      performer: "Lawrence Bolton"
+      person_id: "65253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer (#2); Singing Ensemble; Voice"
+      performer: "Frances Cassard"
+      person_id: "34567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble; Sailor"
+      performer: "Lyle Clark"
+      person_id: "70336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble; Sailor in Blue; Tom"
+      performer: "Richard D'Arcy"
+      person_id: "92638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble; Passerby; Street Sweeper"
+      performer: "Carle Eberle"
+      person_id: "14443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble; Lady in Red"
+      performer: "Malka Farber"
+      person_id: "71806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble; High School Girl; Night Club Patron"
+      performer: "Nelle Fisher"
+      person_id: "84245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble; First Ballet Girl; Girl in Green"
+      performer: "Cyprienne Gabelman"
+      person_id: "20245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Ballet Girl; Dance Ensemble"
+      performer: "Barbara Gaye"
+      person_id: "8227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; Spanish Singer"
+      performer: "Jeanne Gordon"
+      person_id: "53978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Workman; Conductor; Musician; Singing Ensemble; Waiter"
+      performer: "Herbert Greene"
+      person_id: "46612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Jean Handy"
+      person_id: "53580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Singing Ensemble"
+      performer: "Lonny Jackson"
+      person_id: "68494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Singing Ensemble"
+      performer: "Dorothy Johnson"
+      person_id: "25174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flossie's Friend; Singing Ensemble"
+      performer: "Marion Kohler"
+      person_id: "74110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rajah Bimmy; Singing Ensemble"
+      performer: "Robert Lorenz"
+      person_id: "94448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Ballet Girl; Dance Ensemble; Doll Girl"
+      performer: "Allyn Ann McLerie"
+      person_id: "3894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Workman; Announcer; Master of Ceremonies; Singing Ensemble"
+      performer: "Frank Milton"
+      person_id: "35778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble; Girl in Yellow; Shawl Girl"
+      performer: "Lavina Nielsen"
+      person_id: "65225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Dance Ensemble"
+      performer: "Ben Piazza"
+      person_id: "9270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actor; Singing Ensemble; Singing Ensemble; Workman"
+      performer: "Marten Sameth"
+      person_id: "75037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "S. Uperman; Singing Ensemble"
+      performer: "Milton Taubman"
+      person_id: "80152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Singing Ensemble"
+      performer: "Roger Treat"
+      person_id: "95470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Donald Weissmuller"
+      person_id: "24400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andy; Boy; Dance Ensemble"
+      performer: "Frank Westbrook"
+      person_id: "36082"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -427,6 +665,38 @@ people:
       role: "musical director"
       name: "Frank Nowicki"
       person_id: "35813"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Goberman"
+      person_id: "77335"
+    - department: "music"
+      role: "Musical Director"
+      name: "I Frank Nowicki"
+      person_id: "47865"
+    - department: "music"
+      role: "Musical Director"
+      name: "Everett Lee"
+      person_id: "pbp-everettlee"
+    - department: "music"
+      role: "Music Orchestration"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Music Orchestration"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Music Orchestration"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Music Orchestration"
+      name: "Elliott Jacoby"
+      person_id: "30075"
+    - department: "music"
+      role: "Music Orchestration"
+      name: "Ted Royal"
+      person_id: "103270"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -439,6 +709,18 @@ people:
       role: "technical director"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Peggy Clark"
+      person_id: "88510"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -447,10 +729,128 @@ people:
       role: "lighting designer"
       name: "Sam Amdurs"
       person_id: "98025"
-  producers: []
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Sam Amdurs"
+      person_id: "98025"
+  producers:
+    - role: "Producer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - role: "Producer"
+      name: "Paul Feigay"
+      person_id: "87600"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Virginia Miller"
+      person_id: "107970"
+      character: "2nd Ballet Girl"
+    - role: "Replacement Performer"
+      name: "Bill Weaver"
+      person_id: "11315"
+      character: "Andy; Boy; Dance Ensemble"
+    - role: "Replacement Performer"
+      name: "Stuart Allen"
+      person_id: "pbp-stuartallen"
+      character: "Bill Poster"
+    - role: "Replacement Performer"
+      name: "Charles Rhyner"
+      person_id: "pbp-charlesrhyner"
+      character: "Bill Poster; S. Uperman"
+    - role: "Replacement Performer"
+      name: "Bobby Johnson"
+      person_id: "12297"
+      character: "Dance Ensemble"
+    - role: "Replacement Performer"
+      name: "Clara Cordery"
+      person_id: "18470"
+      character: "Dance Ensemble"
+    - role: "Replacement Performer"
+      name: "Jack Kauflin"
+      person_id: "50368"
+      character: "Dance Ensemble"
+    - role: "Replacement Performer"
+      name: "Jean Houloose"
+      person_id: "53596"
+      character: "Dance Ensemble"
+    - role: "Replacement Performer"
+      name: "Lee Morrison"
+      person_id: "65684"
+      character: "Dance Ensemble"
+    - role: "Replacement Performer"
+      name: "Parker Wilson"
+      person_id: "86745"
+      character: "Dance Ensemble"
+    - role: "Replacement Performer"
+      name: "Ruth Riekman"
+      person_id: "97383"
+      character: "Dance Ensemble"
+    - role: "Replacement Performer"
+      name: "Welland Lathrop"
+      person_id: "pbp-wellandlathrop"
+      character: "Dance Ensemble"
+    - role: "Replacement Performer"
+      name: "Helen Franklin"
+      person_id: "pbp-helenfranklin"
+      character: "Dance Ensemble; Doll Girl; Girl in Yellow; Shawl Girl"
+    - role: "Replacement Performer"
+      name: "Henry Sherwood"
+      person_id: "46379"
+      character: "Figment"
+    - role: "Replacement Performer"
+      name: "Lila King"
+      person_id: "67201"
+      character: "Flossie's Friend"
+    - role: "Replacement Performer"
+      name: "Marion Kohler"
+      person_id: "74110"
+      character: "Flossie; Flossie's Friend"
+    - role: "Replacement Performer"
+      name: "Oakley Bailey"
+      person_id: "85638"
+      character: "Policeman; Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Sam Adams"
+      person_id: "98024"
+      character: "Rajah Bimmy"
+    - role: "Replacement Performer"
+      name: "Johnny Stearns"
+      person_id: "58974"
+      character: "S. Uperman"
+    - role: "Replacement Performer"
+      name: "Aza Bard"
+      person_id: "7883"
+      character: "Shawl Girl"
+    - role: "Replacement Performer"
+      name: "Tom Morgan"
+      person_id: "105522"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Van Atkins"
+      person_id: "106662"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Lee Edwards"
+      person_id: "65606"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Kathleen Stanley"
+      person_id: "pbp-kathleenstanley"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Patricia Hosley"
+      person_id: "pbp-patriciahosley"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Regina Owens"
+      person_id: "92002"
+      character: "Spanish Singer"
 box_office:
   source: null
   first_week: null
@@ -480,12 +880,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -493,7 +891,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -511,7 +908,7 @@ sources:
 
 # On the Town
 
-*Original musical · opened 28 December 1944 at the Adelphi Theatre, London*
+*Original musical · opened 28 December 1944 at the Adelphi Theatre, New York*
 
 ## Summary
 
@@ -524,28 +921,33 @@ On the Town was first produced on Broadway in 1944 and was made into a film in 1
 | --- | --- |
 | Opened | 1944-12-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-02-02 |
 | Performances | 462 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Adelphi Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Adelphi Theatre | London | 1944-12-28 | 1946-02-02 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| 2nd Ballet Girl; Dance Ensemble; Doll Girl | Allyn Ann McLerie |
+| 2nd Workman; Announcer; Master of Ceremonies; Singing Ensemble | Frank Milton |
 | 3rd Ballet Girl | Barbara Gaye |
+| 3rd Ballet Girl; Dance Ensemble | Barbara Gaye |
+| 3rd Workman; Conductor; Musician; Singing Ensemble; Waiter | Herbert Greene |
+| Actor; Singing Ensemble; Singing Ensemble; Workman | Marten Sameth |
+| Andy; Boy; Dance Ensemble | Frank Westbrook |
 | Bill Poster | Larry Bolton |
+| Bill Poster | Lawrence Bolton |
 | Boy | Frank Westbrook |
+| Boy; Dance Ensemble | Ben Piazza |
 | Chip | Cris Alexander |
 | Claire DeLoone | Betty Comden |
 | Dance Ensemble | Virginia Miller |
@@ -555,10 +957,19 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dance Ensemble | Frank Neal |
 | Dance Ensemble | Allyn Ann McLerie |
 | Dance Ensemble | James Flash Riley |
+| Dance Ensemble | Jean Handy |
 | Dance Ensemble | John Butler |
 | Dance Ensemble | Malka Farber |
 | Dance Ensemble | Atty Vandenberg |
+| Dance Ensemble | Aza Bard |
 | Dance Ensemble | Royce Wallace |
+| Dance Ensemble; First Ballet Girl; Girl in Green | Cyprienne Gabelman |
+| Dance Ensemble; Girl in Yellow; Shawl Girl | Lavina Nielsen |
+| Dance Ensemble; High School Girl; Night Club Patron | Nelle Fisher |
+| Dance Ensemble; Lady in Red | Malka Farber |
+| Dance Ensemble; Passerby; Street Sweeper | Carle Eberle |
+| Dance Ensemble; Sailor | Lyle Clark |
+| Dance Ensemble; Sailor in Blue; Tom | Richard D'Arcy |
 | Dancing Ensemble | Cyprienne Gabelman |
 | Dancing Ensemble | Jean Handy |
 | Dancing Ensemble | Lyle Clark |
@@ -566,6 +977,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancing Ensemble | Ben Piazza |
 | Figment | Remo Bufano |
 | Flossie | Florence MacMichael |
+| Flossie's Friend; Singing Ensemble | Marion Kohler |
 | Gabey | John Battles |
 | Girl in Yellow | Lavina Nielsen |
 | High School Girl | Nelle Fisher |
@@ -575,13 +987,21 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Lucy Schmeeler | Alice Pearce |
 | Madame Maude P. Dilly | Susan Steell |
 | Master of Ceremonies | Frank Milton |
+| Musician; Singing Ensemble | Sam Adams |
 | Ozzie | Adolph Green |
 | Passerby/Street Sweeper | Carle Eberle |
 | Pitkin W. Bridgework | Robert Chisholm |
 | Policeman | Lonny Jackson |
+| Policeman; Singing Ensemble | Lonny Jackson |
+| Policeman; Singing Ensemble | Roger Treat |
 | Rajah Bimmy | Robert Lorenz |
+| Rajah Bimmy; Singing Ensemble | Robert Lorenz |
+| S. Uperman; Singing Ensemble | Milton Taubman |
 | Sailor | Don Weissmuller |
+| Sailor | Donald Weissmuller |
 | Singer (#2) | Frances Cassard |
+| Singer (#2); Singing Ensemble; Voice | Frances Cassard |
+| Singer; Singing Ensemble | Dorothy Johnson |
 | Singing Ensemble | Dorothy Johnson |
 | Singing Ensemble | Frances Lager |
 | Singing Ensemble | Herbert Greene |
@@ -594,9 +1014,17 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Singing Ensemble | Roger Treat |
 | Singing Ensemble | Sam Adams |
 | Singing Ensemble | Shirley Ann Burton |
+| Singing Ensemble; Spanish Singer | Jeanne Gordon |
 | Spanish Singer | Jeanne Gordon |
 | The Great Lover | Ray Harrison |
+| The Great Lover; Dance Ensemble | Ray Harrison |
 | Tom/Sailor in Blue | Richard D'Arcy |
+| Unnamed role | Zamah Cunningham |
+| Unnamed role | Allyn Ann McLerie |
+| Unnamed role | John Battles |
+| Unnamed role | Joshua Shelley |
+| Unnamed role | Marten Sameth |
+| Unnamed role | Ruth Webb |
 | Workman | Marten Sameth |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -605,10 +1033,43 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 2nd Ballet Girl | Virginia Miller | Replacement Performer |
+| Andy; Boy; Dance Ensemble | Bill Weaver | Replacement Performer |
+| Bill Poster | Stuart Allen | Replacement Performer |
+| Bill Poster; S. Uperman | Charles Rhyner | Replacement Performer |
+| Dance Ensemble | Bobby Johnson | Replacement Performer |
+| Dance Ensemble | Clara Cordery | Replacement Performer |
+| Dance Ensemble | Jack Kauflin | Replacement Performer |
+| Dance Ensemble | Jean Houloose | Replacement Performer |
+| Dance Ensemble | Lee Morrison | Replacement Performer |
+| Dance Ensemble | Parker Wilson | Replacement Performer |
+| Dance Ensemble | Ruth Riekman | Replacement Performer |
+| Dance Ensemble | Welland Lathrop | Replacement Performer |
+| Dance Ensemble; Doll Girl; Girl in Yellow; Shawl Girl | Helen Franklin | Replacement Performer |
+| Figment | Henry Sherwood | Replacement Performer |
+| Flossie's Friend | Lila King | Replacement Performer |
+| Flossie; Flossie's Friend | Marion Kohler | Replacement Performer |
+| Policeman; Singing Ensemble | Oakley Bailey | Replacement Performer |
+| Rajah Bimmy | Sam Adams | Replacement Performer |
+| S. Uperman | Johnny Stearns | Replacement Performer |
+| Shawl Girl | Aza Bard | Replacement Performer |
+| Singing Ensemble | Tom Morgan | Replacement Performer |
+| Singing Ensemble | Van Atkins | Replacement Performer |
+| Singing Ensemble | Lee Edwards | Replacement Performer |
+| Singing Ensemble | Kathleen Stanley | Replacement Performer |
+| Singing Ensemble | Patricia Hosley | Replacement Performer |
+| Spanish Singer | Regina Owens | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestration | Don Walker, Elliott Jacoby, Hershy Kay, Leonard Bernstein, Ted Royal |
+| Musical Director | Everett Lee, I Frank Nowicki, Max Goberman |
 | musical director | Frank Nowicki |
 | orchestrator | Don Walker |
 
@@ -616,6 +1077,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jerome Robbins |
+| Director | George Abbott |
+| Technical Director | Peggy Clark |
 | choreographer | Jerome Robbins |
 | director | George Abbott |
 | technical director | Peggy Clark |
@@ -624,12 +1088,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Lighting Design | Sam Amdurs |
 | costume designer | Alvin Colt |
 | lighting designer | Sam Amdurs |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Oliver Smith, Paul Feigay |
 
 ## Stage Crew
 
@@ -643,6 +1111,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Leonard Bernstein |
+| Based on a Concept | Jerome Robbins |
+| Book | Adolph Green, Betty Comden |
+| Lyrics | Adolph Green, Betty Comden |
+| Music | Leonard Bernstein |
+| Production Design | Oliver Smith |
 | music | Leonard Bernstein |
 | production assistant | Peter Foster |
 | source material (based on idea) | Jerome Robbins |
@@ -674,7 +1148,6 @@ Ozzie accompanies Claire back to her apartment, where he meets Claire's fiancé,
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -682,9 +1155,8 @@ Ozzie accompanies Claire back to her apartment, where he meets Claire's fiancé,
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

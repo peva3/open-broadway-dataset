@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-11-24"
-  closing: null
+  closing: "1932-04-02"
 counts:
   previews: null
   performances: 151
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1931-11-24"
-      end: null
+      end: "1932-04-02"
       note: null
   pre_broadway:
     flagged: false
@@ -86,6 +86,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lu"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Law Clerk"
+      performer: "John Lynds"
+      person_id: "58012"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,11 +108,22 @@ people:
       role: "director (staging)"
       name: "Gilbert Miller"
       person_id: "40491"
+    - department: "direction"
+      role: "Staging"
+      name: "Gilbert Miller"
+      person_id: "40491"
     - department: "design"
       role: "scenic designer"
       name: "Joseph Urban"
       person_id: "60074"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
+  producers:
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew: []
   orchestra: []
   replacements: []
@@ -134,7 +159,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -172,12 +196,13 @@ Ferenc Molnár wrote The Good Fairy, originally A jó tündér, in 1930. The Eng
 | --- | --- |
 | Opened | 1931-11-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-04-02 |
 | Performances | 151 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -192,7 +217,9 @@ No pre-Broadway engagement recorded.
 | Karoline | Ruth Hammond |
 | Konrad | Evelyn Roberts |
 | Law Clerk | Jack Lynds |
+| Law Clerk | John Lynds |
 | Lu | "i" Helen Hayes |
+| Lu | Helen Hayes |
 | The Head Waiter | Paul McGrath |
 | Underwaiter | Salo Douday |
 
@@ -202,6 +229,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,17 +241,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gilbert Miller |
 | director (staging) | Gilbert Miller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Joseph Urban |
 | scenic designer | Joseph Urban |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Gilbert Miller |
 
 ## Stage Crew
 
@@ -234,6 +269,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Jane Hinton |
+| Writer | Ferenc Molnár |
 | playwright | Ferenc Molnár |
 
 ## Box Office
@@ -261,7 +298,6 @@ The manager enters and reads a letter from Ferenc Molnár about how too many pla
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-02-21"
   opening: "1978-02-26"
   closing: "1982-06-13"
 counts:
-  previews: null
+  previews: 6
   performances: 1793
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,112 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sidney Bruhl"
+      performer: "John Wood"
+      person_id: "82765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Cullum"
+      person_id: "57195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Farley Granger"
+      person_id: "33475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick Horgan"
+      person_id: "87200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stacy Keach"
+      person_id: "100766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Reed"
+      person_id: "94717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steve Bassett"
+      person_id: "101479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Daren Kelly"
+      person_id: "21262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael McBride"
+      person_id: "pbp-michaelmcbride"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ernie Townsend"
+      person_id: "31656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Parrish"
+      person_id: "29711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William LeMassena"
+      person_id: "111054"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Helga ten Dorp; Myra Bruhl"
+      performer: "Jan Farrand"
+      person_id: "52387"
+      covers: null
+      start: null
+      end: null
+    - character: "Clifford Anderson"
+      performer: "Ernie Townsend"
+      person_id: "31656"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Robert Moore"
+      person_id: "94564"
+    - department: "direction"
+      role: "Director"
       name: "Robert Moore"
       person_id: "94564"
     - department: "design"
@@ -99,8 +199,26 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
+    - role: "Producer"
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
@@ -110,8 +228,29 @@ people:
     - role: "production stage manager"
       name: "Philip Cusack"
       person_id: "89695"
+    - role: "Production Stage Manager"
+      name: "Philip Cusack"
+      person_id: "89695"
+    - role: "Stage Manager"
+      name: "Lani Sundsten"
+      person_id: "64597"
+    - role: "Stage Manager"
+      name: "Steven Shaw"
+      person_id: "101708"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Michael McBride"
+      person_id: "pbp-michaelmcbride"
+      character: "Clifford Anderson"
+    - role: "Replacement Performer"
+      name: "Patricia Guinan"
+      person_id: "86996"
+      character: "Helga ten Dorp; Myra Bruhl"
+    - role: "Replacement Performer"
+      name: "Donald Barton"
+      person_id: "24173"
+      character: "Sidney Bruhl"
 box_office:
   source: null
   first_week: null
@@ -201,11 +340,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -241,7 +377,8 @@ Deathtrap is a 1978 American play written by Ira Levin with multiple plot twists
 | Field | Value |
 | --- | --- |
 | Opened | 1978-02-26 |
-| Previewed from | — |
+| Previewed from | 1978-02-21 |
+| Previews | 6 |
 | Closed | 1982-06-13 |
 | Performances | 1,793 |
 | Intermissions | 0 |
@@ -264,12 +401,35 @@ No pre-Broadway engagement recorded.
 | Myra Bruhl | Marian Seldes |
 | Porter Milgrim | Richard Woods |
 | Sidney Bruhl | John Wood |
+| Sidney Bruhl | John Wood |
+| Unnamed role | Stacy Keach |
+| Unnamed role | Steve Bassett |
+| Unnamed role | William LeMassena |
+| Unnamed role | Daren Kelly |
+| Unnamed role | Elizabeth Parrish |
+| Unnamed role | Ernie Townsend |
+| Unnamed role | Farley Granger |
+| Unnamed role | John Cullum |
+| Unnamed role | Patrick Horgan |
+| Unnamed role | Robert Reed |
+| Unnamed role | Michael McBride |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Clifford Anderson | Ernie Townsend | Understudy/Swing |
+| Helga ten Dorp; Myra Bruhl | Jan Farrand | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Clifford Anderson | Michael McBride | Replacement Performer |
+| Helga ten Dorp; Myra Bruhl | Patricia Guinan | Replacement Performer |
+| Sidney Bruhl | Donald Barton | Replacement Performer |
 
 ## Music
 
@@ -279,12 +439,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Moore |
 | director | Robert Moore |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | William Ritman |
 | costume designer | Ruth Morley |
 | lighting designer | Marc B Weiss |
 | scenic designer | William Ritman |
@@ -293,6 +457,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Don Josephson, Fred Golden |
+| Company Manager | David Hedges |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Assistant | Bruce Lynn |
+| Producer | Alfred De Liagre, Jr., Roger L Stevens |
 | advertising | Ash  LeDonne |
 | company manager | David Hedges |
 | general manager | Oscar E Olesen |
@@ -304,6 +474,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Philip Cusack |
+| Stage Manager | Lani Sundsten, Steven Shaw |
 | production stage manager | Philip Cusack |
 | stage manager | Lani Sundsten |
 
@@ -315,6 +487,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Logo Art | Frank Verlizzo |
+| Photographer | Sy Friedman |
+| Writer | Ira Levin |
 | assistant to mr. de liagre | Dorothy Spellman |
 | assistant to mr. stevens | Jean Bankier |
 | assistant to robert moore | George Rondo |
@@ -365,14 +540,12 @@ Helga and Porter return to Sidney's den. She envisions what has actually occurre
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

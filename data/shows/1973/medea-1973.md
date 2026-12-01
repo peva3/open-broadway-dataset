@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-01-04"
   opening: "1973-01-17"
   closing: "1973-03-18"
 counts:
-  previews: null
+  previews: 8
   performances: 79
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1973-01-17"
       end: "1973-03-18"
@@ -170,10 +170,45 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Creon; Old Man"
+      performer: "Ron Faber"
+      person_id: "95620"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Aegeus; Creon; Jason; Old Man"
+      performer: "Rob Evan Collins"
+      person_id: "93595"
+      covers: null
+      start: null
+      end: null
+    - character: "Messenger; Old Man"
+      performer: "Bill E Noone"
+      person_id: "11113"
+      covers: null
+      start: null
+      end: null
+    - character: "Medea"
+      performer: "Elaine Sulka"
+      person_id: "28930"
+      covers: null
+      start: null
+      end: null
+    - character: "Nurse"
+      performer: "Florence Tarlow"
+      person_id: "34273"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Choral music"
+      name: "Michael Small"
+      person_id: "pbp-michaelsmall"
     - department: "direction"
       role: "director"
       name: "Minos Volanakis"
@@ -186,6 +221,18 @@ people:
       role: "artistic director"
       name: "Theodore Mann"
       person_id: "104166"
+    - department: "direction"
+      role: "Director"
+      name: "Minos Volanakis"
+      person_id: "80347"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "lighting designer"
       name: "Marc B Weiss"
@@ -198,10 +245,25 @@ people:
       role: "scenic designer"
       name: "Robert D Mitchell"
       person_id: "93952"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert D Mitchell"
+      person_id: "93952"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "Charles Roden"
@@ -209,6 +271,12 @@ people:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
+      name: "Charles Roden"
+      person_id: "16908"
   orchestra: []
   replacements: []
 box_office:
@@ -240,11 +308,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -267,7 +332,7 @@ sources:
 
 # Medea
 
-*Revival play · opened 17 January 1973 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 17 January 1973 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -280,12 +345,13 @@ Medea, along with three other plays, earned Euripides third prize in the City Di
 | Field | Value |
 | --- | --- |
 | Opened | 1973-01-17 |
-| Previewed from | — |
+| Previewed from | 1973-01-04 |
+| Previews | 8 |
 | Closed | 1973-03-18 |
 | Performances | 79 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -310,6 +376,7 @@ No pre-Broadway engagement recorded.
 | Chorus | Marsha Meyers |
 | Chorus | Nancy Zala |
 | Creon | Ron Faber |
+| Creon; Old Man | Ron Faber |
 | Jason | John P Ryan |
 | Medea | Irene Papas |
 | Messenger | Al Freeman Jr. |
@@ -321,16 +388,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aegeus; Creon; Jason; Old Man | Rob Evan Collins | Understudy/Swing |
+| Medea | Elaine Sulka | Understudy/Swing |
+| Messenger; Old Man | Bill E Noone | Understudy/Swing |
+| Nurse | Florence Tarlow | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Choral music | Michael Small |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Minos Volanakis |
+| Managing Director | Paul Libin |
 | artistic director | Theodore Mann |
 | director | Minos Volanakis |
 | managing director | Paul Libin |
@@ -339,6 +420,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | Robert D Mitchell |
 | costume designer | Nancy Potts |
 | lighting designer | Marc B Weiss |
 | scenic designer | Robert D Mitchell |
@@ -347,6 +431,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | William Conn |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Leo Stern |
+| Producer | Circle in the Square |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | William Conn |
 | general press representative | Merle Debuskey |
@@ -357,6 +446,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Randall Brooks |
+| Stage Manager | Charles Roden |
 | production stage manager | Randall Brooks |
 | stage manager | Charles Roden |
 
@@ -368,6 +459,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Minos Volanakis |
+| Electronic environment | Tempi |
+| Production Associate | EJ Oshins |
+| Writer | Euripides |
 | production associate | EJ Oshins |
 
 ## Box Office
@@ -395,15 +490,13 @@ In the next scene a messenger recounts Glauce and Creon's deaths. When the child
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

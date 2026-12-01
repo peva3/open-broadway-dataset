@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-02-14"
   opening: "1975-02-26"
   closing: "1975-04-05"
 counts:
-  previews: null
+  previews: 14
   performances: 47
   intermissions: 1
 runtime_minutes: null
@@ -107,7 +107,50 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Performer"
+      performer: "Harry Chapin"
+      person_id: "pbp-harrychapin"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Alexandra Borrie"
+      person_id: "2737"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Tom Chapin"
+      person_id: "105330"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Mercedes Ellington"
+      person_id: "78205"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Sid Marshall"
+      person_id: "100035"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Ernie Pysher"
+      person_id: "31650"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Lynne Thigpen"
+      person_id: "70520"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -119,6 +162,10 @@ people:
       role: "conductor"
       name: "Stephen Chapin"
       person_id: "101221"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "John Wallace"
+      person_id: "58774"
     - department: "direction"
       role: "choreographer"
       name: "Doug Rogers"
@@ -127,6 +174,18 @@ people:
       role: "director"
       name: "Gene Frankel"
       person_id: "37940"
+    - department: "direction"
+      role: "Director"
+      name: "Gene Frankel"
+      person_id: "37940"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Doug Rogers"
+      person_id: "25607"
+    - department: "direction"
+      role: "Multi-Media Director"
+      name: "Joshua White"
+      person_id: "pbp-joshuawhite"
     - department: "design"
       role: "lighting designer"
       name: "Imero Fiorentino"
@@ -139,6 +198,18 @@ people:
       role: "costume designer"
       name: "Randy Barcelo"
       person_id: "91349"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kert F Lundell"
+      person_id: "63570"
+    - department: "design"
+      role: "Costume Design"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Imero Fiorentino"
+      person_id: "48178"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -146,8 +217,17 @@ people:
     - role: "producer"
       name: "Edgar Lansbury"
       person_id: "26920"
+    - role: "Producer"
+      name: "Edgar Lansbury"
+      person_id: "26920"
+    - role: "Producer"
+      name: "Joseph Beruh"
+      person_id: "59423"
   crew:
     - role: "production stage manager"
+      name: "Herb Vogler"
+      person_id: "46505"
+    - role: "Production Stage Manager"
       name: "Herb Vogler"
       person_id: "46505"
   orchestra:
@@ -178,6 +258,42 @@ people:
     - instrument: "guitars, banjo, harmonica"
       performer: "Tom Chapin"
       person_id: "105330"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Stephen Chapin"
+      person_id: "101221"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Wallace"
+      person_id: "58774"
+      chair: null
+    - instrument: "Cello"
+      performer: "Mike Masters"
+      person_id: "79614"
+      chair: null
+    - instrument: "Drums"
+      performer: "Howie Fields"
+      person_id: "47581"
+      chair: null
+    - instrument: "Guitars, Banjo, Harmonica"
+      performer: "Tom Chapin"
+      person_id: "105330"
+      chair: null
+    - instrument: "Lead Guitar"
+      performer: "Doug Walker"
+      person_id: "25620"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Jim Chapin"
+      person_id: "55459"
+      chair: null
+    - instrument: "Violin"
+      performer: "Harry Cykman"
+      person_id: "43878"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Buzz Brauner"
+      person_id: "13613"
       chair: null
   replacements: []
 box_office:
@@ -239,11 +355,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -280,7 +393,8 @@ Chapin appeared in the mixed–media musical, alongside a cast that included his
 | Field | Value |
 | --- | --- |
 | Opened | 1975-02-26 |
-| Previewed from | — |
+| Previewed from | 1975-02-14 |
+| Previews | 14 |
 | Closed | 1975-04-05 |
 | Performances | 47 |
 | Intermissions | 1 |
@@ -307,17 +421,30 @@ No pre-Broadway engagement recorded.
 | Performer | Kelly Garrett |
 | Performer | Lynne Thigpen |
 | Performer | Mercedes Ellington |
+| Performer | Harry Chapin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Sid Marshall | Understudy/Swing |
+| Understudy | Tom Chapin | Understudy/Swing |
+| Understudy | Alexandra Borrie | Understudy/Swing |
+| Understudy | Ernie Pysher | Understudy/Swing |
+| Understudy | Lynne Thigpen | Understudy/Swing |
+| Understudy | Mercedes Ellington | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | John Wallace |
 | assistant conductor | John Wallace |
 | conductor | Stephen Chapin |
 
@@ -325,6 +452,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Doug Rogers |
+| Director | Gene Frankel |
+| Multi-Media Director | Joshua White |
 | choreographer | Doug Rogers |
 | director | Gene Frankel |
 
@@ -332,6 +462,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Randy Barcelo |
+| Lighting Design | Imero Fiorentino |
+| Scenic Design | Kert F Lundell |
 | costume designer | Randy Barcelo |
 | lighting designer | Imero Fiorentino |
 | scenic designer | Kert F Lundell |
@@ -340,6 +473,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Edgar Lansbury, Joseph Beruh |
 | general press representative | Inc. Gifford / Wallace |
 | producer | Edgar Lansbury |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -348,12 +482,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Herb Vogler |
 | production stage manager | Herb Vogler |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | John Wallace |
+| Cello | Mike Masters |
+| Drums | Howie Fields |
+| Guitars, Banjo, Harmonica | Tom Chapin |
+| Keyboards | Stephen Chapin |
+| Lead Guitar | Doug Walker |
+| Percussion | Jim Chapin |
+| Violin | Harry Cykman |
+| Woodwinds | Buzz Brauner |
 | cello | Mike Masters |
 | drums | Howie Fields |
 | guitars, banjo, harmonica | Tom Chapin |
@@ -364,7 +508,12 @@ No understudies, standbys or swings recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Conducted | Stephen Chapin |
+| Lyrics | Harry Chapin |
+| Music | Harry Chapin |
+| Produced in Association with | The Shubert Organization |
 
 ## Box Office
 
@@ -391,14 +540,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-04-28"
   opening: "1990-05-10"
   closing: "1990-06-17"
 counts:
-  previews: null
+  previews: 13
   performances: 45
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1990-05-10"
       end: "1990-06-17"
@@ -170,6 +170,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tailor; Third Stranger"
+      performer: "Kevin Crawford"
+      person_id: "63622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Dead Body of Ivan Vasilyevich"
+      performer: "Joseph Palmieri"
+      person_id: "59905"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,10 +192,30 @@ people:
       role: "composer (incidental music)"
       name: "Gregory Gobernik"
       person_id: "41972"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Gregory Gobernik"
+      person_id: "41972"
     - department: "direction"
       role: "director"
       name: "Boris A Morozov"
       person_id: "12473"
+    - department: "direction"
+      role: "Director"
+      name: "Boris A Morozov"
+      person_id: "12473"
+    - department: "direction"
+      role: "Movement Director"
+      name: "Mina Yakim"
+      person_id: "80220"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Producing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "scenic designer"
       name: "James Morgan"
@@ -194,10 +228,33 @@ people:
       role: "lighting designer"
       name: "Mary Jo Dondlinger"
       person_id: "75923"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Morgan"
+      person_id: "51938"
+    - department: "design"
+      role: "Scenic Design Based on Original Designs by"
+      name: "Josef Sumbatsivily"
+      person_id: "pbp-josefsumbatsivily"
+    - department: "design"
+      role: "Costume Design Based on Original Designs by"
+      name: "Tatiana Gleboya"
+      person_id: "pbp-tatianagleboya"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mary Jo Dondlinger"
+      person_id: "75923"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Linda Rice"
+      person_id: "67813"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
       name: "Hare"
@@ -205,6 +262,12 @@ people:
     - role: "assistant stage manager"
       name: "Zoya Wyeth"
       person_id: "112642"
+    - role: "Production Stage Manager"
+      name: "Wm. Hare"
+      person_id: "pbp-wmhare"
+    - role: "Assistant Stage Manager"
+      name: "Zoya Kachadurian"
+      person_id: "pbp-zoyakachadurian"
   orchestra: []
   replacements: []
 box_office:
@@ -279,7 +342,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -301,19 +363,20 @@ sources:
 
 # Zoya's Apartment
 
-*Original play · opened 10 May 1990 at the Circle in the Square (Broadway), New York*
+*Original play · opened 10 May 1990 at the Circle in the Square Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1990-05-10 |
-| Previewed from | — |
+| Previewed from | 1990-04-28 |
+| Previews | 13 |
 | Closed | 1990-06-17 |
 | Performances | 45 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -341,7 +404,9 @@ No pre-Broadway engagement recorded.
 | Second Stranger | David Silber |
 | Sepoorakhina | Fiona Davis |
 | Shopping Lady | Talia Paul |
+| Tailor; Third Stranger | Kevin Crawford |
 | The Dead Body of Ivan Vasilyevich | Joe Palmieri |
+| The Dead Body of Ivan Vasilyevich | Joseph Palmieri |
 | Third Stranger | Kevin Crawford |
 | Zoya Denisovna Peltz | Linda Thorson |
 
@@ -351,22 +416,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Gregory Gobernik |
 | composer (incidental music) | Gregory Gobernik |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Boris A Morozov |
+| Movement Director | Mina Yakim |
+| Producing Director | Paul Libin |
 | director | Boris A Morozov |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design Based on Original Designs by | Tatiana Gleboya |
+| Hair and Wig Design | Linda Rice |
+| Lighting Design | Mary Jo Dondlinger |
+| Scenic Design | James Morgan |
+| Scenic Design Based on Original Designs by | Josef Sumbatsivily |
 | hair and wig designer | Linda Rice |
 | lighting designer | Mary Jo Dondlinger |
 | scenic designer | James Morgan |
@@ -375,6 +454,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Susan Elrod |
+| Press Representative | Leo Stern |
+| Producer | Circle in the Square |
+| Senior Press Agent | Merle Debuskey |
 | advertising | The Golden Group |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square press representative | Leo Stern |
@@ -386,6 +471,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Zoya Kachadurian |
+| Production Stage Manager | Wm. Hare |
 | assistant stage manager | Zoya Wyeth |
 | production stage manager | Hare |
 
@@ -397,6 +484,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costumes Realized by | Cynthia Doty |
+| Sound Consultant | Leslie R Ginsberg |
+| Translator | Frank Dwyer, Nicholas Saunders |
+| Writer | Mikhael Bulgakov |
 | sound consultant | Leslie R Ginsberg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -431,7 +522,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

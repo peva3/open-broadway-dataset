@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Benjamin F. Pinkerton"
+      performer: "Pvt. Eugene Conley"
+      person_id: "pbp-pvteugeneconley"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -133,12 +140,28 @@ people:
       role: "musical director"
       name: "Laszlo Halasz"
       person_id: "64841"
+    - department: "music"
+      role: "Musical Director"
+      name: "Laszlo Halasz"
+      person_id: "64841"
+    - department: "music"
+      role: "Composer"
+      name: "Giacomo Puccini"
+      person_id: "40407"
     - department: "direction"
       role: "director (staging)"
       name: "Eugene S Bryden"
       person_id: "32433"
+    - department: "direction"
+      role: "Staging"
+      name: "Eugene S Bryden"
+      person_id: "32433"
     - department: "design"
       role: "scenic designer"
+      name: "HA Condell"
+      person_id: "42755"
+    - department: "design"
+      role: "Scenic Design"
       name: "HA Condell"
       person_id: "42755"
   producers: []
@@ -207,6 +230,7 @@ sources:
 | --- | --- |
 | Opened | 1946-05-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-05-30 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -224,6 +248,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Benjamin F. Pinkerton | Giulio Gari |
 | Benjamin F. Pinkerton | Eugene Conley |
+| Benjamin F. Pinkerton | Pvt. Eugene Conley |
 | Goro | Hubert Norville |
 | Imperial Commissioner | Arthur Newman |
 | Kate Pinkerton | Irene Freyhan |
@@ -242,10 +267,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Giacomo Puccini |
+| Musical Director | Laszlo Halasz |
 | composer | Giacomo Puccini |
 | musical director | Laszlo Halasz |
 
@@ -253,12 +284,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Eugene S Bryden |
 | director (staging) | Eugene S Bryden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | HA Condell |
 | scenic designer | HA Condell |
 
 ## Producing and Management
@@ -277,6 +310,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Book | John Long |
+| Based on the Drama | David Belasco |
 | librettist | Luigi Illica |
 
 ## Box Office

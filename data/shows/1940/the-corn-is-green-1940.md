@@ -198,6 +198,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Gene Ross"
+      person_id: "38028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "J P Wilson"
+      person_id: "49675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Esther Mitchell"
+      person_id: "31869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eva Leonard Boyne"
+      person_id: "32626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick O'Connor"
+      person_id: "87238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bert Kalmar"
+      person_id: "9878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Harris"
+      person_id: "89211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kenneth Clarke"
+      person_id: "63313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Perry Wilson"
+      person_id: "88953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Emlyn Williams"
+      person_id: "105377"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -210,6 +280,10 @@ people:
       role: "assistant to the director"
       name: "Rhys Williams"
       person_id: "92400"
+    - department: "direction"
+      role: "Director"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -218,7 +292,18 @@ people:
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
+  producers:
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
   crew:
     - role: "production stage manager"
       name: "Edward McHugh"
@@ -226,8 +311,30 @@ people:
     - role: "assistant stage manager"
       name: "Marcel Dill"
       person_id: "72076"
+    - role: "Production Stage Manager"
+      name: "Edward McHugh"
+      person_id: "28128"
+    - role: "Assistant Stage Manager"
+      name: "Marcel Dill"
+      person_id: "72076"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jane Van Duser"
+      person_id: "52787"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Josephine Capel"
+      person_id: "60155"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Julia Carlson"
+      person_id: "60925"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Lewis L Russell"
+      person_id: "67036"
+      character: "The Squire"
 box_office:
   source: null
   first_week: null
@@ -296,6 +403,7 @@ The Corn Is Green is a 1938 semi-autobiographical play by Welsh dramatist and ac
 | --- | --- |
 | Opened | 1940-11-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-01-17 |
 | Performances | 477 |
 | Intermissions | 0 |
@@ -334,6 +442,16 @@ No pre-Broadway engagement recorded.
 | Robbart Robbatch | Thomas Lyons |
 | Sarah Pugh | Gwyneth Hughes |
 | The Squire | Edmond Breon |
+| Unnamed role | Tom Emlyn Williams |
+| Unnamed role | Esther Mitchell |
+| Unnamed role | Eva Leonard Boyne |
+| Unnamed role | Gene Ross |
+| Unnamed role | J P Wilson |
+| Unnamed role | Kenneth Clarke |
+| Unnamed role | Patrick O'Connor |
+| Unnamed role | Perry Wilson |
+| Unnamed role | Peter Harris |
+| Unnamed role | Bert Kalmar |
 | Will Hughes | Terence Morgan |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -341,6 +459,15 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Jane Van Duser | Replacement Performer |
+| Ensemble | Josephine Capel | Replacement Performer |
+| Ensemble | Julia Carlson | Replacement Performer |
+| The Squire | Lewis L Russell | Replacement Performer |
 
 ## Music
 
@@ -350,6 +477,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herman Shumlin |
 | assistant to the director | Rhys Williams |
 | director | Herman Shumlin |
 
@@ -357,6 +485,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps |
+| Scenic Design | Howard Bay |
 | costume designer | Ernest Schrapps |
 | scenic designer | Howard Bay |
 
@@ -364,6 +494,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Kermit Bloomgarden |
+| Press Representative | Richard Maney, Ted Goldsmith |
+| Producer | Herman Shumlin |
 | general manager | Kermit Bloomgarden |
 | press representative | Richard Maney |
 
@@ -371,6 +504,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Marcel Dill |
+| Production Stage Manager | Edward McHugh |
 | assistant stage manager | Marcel Dill |
 | production stage manager | Edward McHugh |
 
@@ -382,6 +517,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Emlyn Williams |
 | playwright | Emlyn Williams |
 
 ## Box Office

@@ -45,7 +45,13 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  crew: []
+    - role: "Producer"
+      name: "Bowden, Barr and Bullock"
+      person_id: "pbp-bowdenbarrandbullock"
+  crew:
+    - role: "Stage Manager"
+      name: "Gerald O'Brien"
+      person_id: "39920"
   orchestra: []
   replacements: []
 box_office:
@@ -83,7 +89,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -118,6 +123,7 @@ Ruth Draper (December 2, 1884 – December 30, 1956) was an American actress, dr
 | --- | --- |
 | Opened | 1956-12-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-12-29 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -141,6 +147,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -157,11 +167,16 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward A Blatt |
+| Press Representative | Harriette M. Kahrs, Joseph G Lustig |
+| Producer | Bowden, Barr and Bullock |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Gerald O'Brien |
 
 ## Orchestra
 
@@ -171,6 +186,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ruth Draper |
 | playwright | Ruth Draper |
 
 ## Box Office
@@ -194,7 +210,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

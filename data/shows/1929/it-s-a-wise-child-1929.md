@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-08-06"
-  closing: null
+  closing: "1930-06-28"
 counts:
   previews: null
   performances: 378
@@ -22,7 +22,7 @@ venues:
     - name: "Belasco Theatre"
       city: "New York"
       start: "1929-08-06"
-      end: null
+      end: "1930-06-28"
       note: null
   pre_broadway:
     flagged: false
@@ -108,11 +108,26 @@ people:
       role: "director"
       name: "David Belasco"
       person_id: "21533"
+    - department: "direction"
+      role: "Director"
+      name: "David Belasco"
+      person_id: "21533"
+    - department: "direction"
+      role: "Supervising Art Director"
+      name: "George Hadden"
+      person_id: "38853"
     - department: "design"
       role: "scenic designer"
       name: "Joseph Wickes"
       person_id: "60102"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Wickes"
+      person_id: "60102"
+  producers:
+    - role: "Producer"
+      name: "David Belasco"
+      person_id: "21533"
   crew: []
   orchestra: []
   replacements: []
@@ -149,7 +164,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -179,12 +193,13 @@ sources:
 | --- | --- |
 | Opened | 1929-08-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-06-28 |
 | Performances | 378 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -211,6 +226,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -219,17 +238,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Belasco |
+| Supervising Art Director | George Hadden |
 | director | David Belasco |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Joseph Wickes |
 | scenic designer | Joseph Wickes |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | David Belasco |
 
 ## Stage Crew
 
@@ -243,6 +267,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Laurence E Johnson |
 | playwright | Laurence E Johnson |
 
 ## Box Office
@@ -263,7 +288,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

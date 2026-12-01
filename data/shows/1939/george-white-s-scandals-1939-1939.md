@@ -506,6 +506,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Ray Middleton"
+      person_id: "99438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Williams"
+      person_id: "90513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Kim Loo Sisters"
+      person_id: "pbp-thekimloosisters"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -522,10 +543,38 @@ people:
       role: "lyricist"
       name: "Jack Yellen"
       person_id: "50770"
+    - department: "music"
+      role: "Conductor"
+      name: "Charles Drury"
+      person_id: "16198"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Lew Harris"
+      person_id: "pbp-lewharris"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
     - department: "direction"
       role: "director (dialogue director)"
       name: "William K Wells"
       person_id: "110976"
+    - department: "direction"
+      role: "Staging"
+      name: "George White"
+      person_id: "39604"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George White"
+      person_id: "39604"
     - department: "design"
       role: "scenic designer"
       name: "Albert R Johnson"
@@ -534,7 +583,18 @@ people:
       role: "costume designer"
       name: "Charles Le Maire"
       person_id: "16630"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+  producers:
+    - role: "Producer"
+      name: "George White"
+      person_id: "39604"
   crew: []
   orchestra: []
   replacements: []
@@ -609,6 +669,7 @@ Several dozen of George Gershwin's songs first appeared in the 1920–24 edition
 | --- | --- |
 | Opened | 1939-08-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-12-09 |
 | Performances | 120 |
 | Intermissions | 1 |
@@ -687,11 +748,14 @@ No pre-Broadway engagement recorded.
 | Performer | Peggy Kirk |
 | Performer | Phyllis Dawn |
 | Performer | Prudence Hayes |
+| Performer | Jack Williams |
 | Performer | Ben Blue |
 | Performer | Raymond Middleton |
 | Performer | Rhoda Long |
 | Performer | Rose Marie Magrill |
 | Performer | Ross Wyse Jr. |
+| Performer | Ray Middleton |
+| Performer | The Kim Loo Sisters |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -699,10 +763,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Charles Drury |
+| Orchestrator | Don Walker, Hans Spialek, Lew Harris, Ted Royal |
 | conductor | Charles Drury |
 | lyricist | Jack Yellen |
 | orchestrator | Don Walker |
@@ -711,18 +781,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George White |
+| Staging | George White |
 | director (dialogue director) | William K Wells |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire |
+| Scenic Design | Albert R Johnson |
 | costume designer | Charles Le Maire |
 | scenic designer | Albert R Johnson |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | George White |
 
 ## Stage Crew
 
@@ -736,6 +812,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Herb Magidson |
+| Direction of Dialogue | William K Wells |
+| Lyrics | Jack Yellen |
+| Music | Sammy Fain |
+| Sketches | Eddie Davis, George White, Matt Brooks |
 | sketches | George White |
 
 ## Box Office

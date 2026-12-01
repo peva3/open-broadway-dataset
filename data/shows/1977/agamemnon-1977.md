@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-04-29"
   opening: "1977-05-18"
   closing: "1977-06-19"
 counts:
-  previews: null
+  previews: 14
   performances: 39
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1977-05-18"
       end: "1977-06-19"
@@ -247,7 +247,53 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Aegisthus; Agamemnon"
+      performer: "Jamil Zakkai"
+      person_id: "52371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Cazale"
+      person_id: "pbp-johncazale"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cassandra; Clytemnestra"
+      performer: "Priscilla Smith"
+      person_id: "90441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Jai Oscar St. John"
+      person_id: "pbp-jaioscarstjohn"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Clytemnestra"
+      performer: "Natalie Gray"
+      person_id: "83810"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassandra"
+      performer: "Valois Mickens"
+      person_id: "106659"
+      covers: null
+      start: null
+      end: null
+    - character: "Chorus Leader"
+      performer: "George Touliatos"
+      person_id: "39491"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -267,6 +313,18 @@ people:
       role: "nysf technical director"
       name: "Mervyn Haines Jr."
       person_id: "78318"
+    - department: "direction"
+      role: "Director"
+      name: "Andrei Serban"
+      person_id: "4630"
+    - department: "direction"
+      role: "NYSF Technical Director"
+      name: "Mervyn Haines Jr."
+      person_id: "78318"
+    - department: "direction"
+      role: "NYSF Director of Play Development"
+      name: "Gail Merrifield"
+      person_id: "37529"
     - department: "design"
       role: "scenic designer"
       name: "Douglas W Schmidt"
@@ -283,6 +341,18 @@ people:
       role: "costume designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
   producers:
     - role: "associate producer"
       name: "Bernard Gersten"
@@ -290,6 +360,15 @@ people:
     - role: "producer"
       name: "Joseph Papp"
       person_id: "59906"
+    - role: "Producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+    - role: "Associate Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Original Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
   crew:
     - role: "nysf production manager"
       name: "Andrew Mihok"
@@ -300,8 +379,21 @@ people:
     - role: "stage manager"
       name: "Richard Jakiel"
       person_id: "92850"
+    - role: "NYSF Production Manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "Production Stage Manager"
+      name: "Julia Gillett"
+      person_id: "60955"
+    - role: "Stage Manager"
+      name: "Richard Jakiel"
+      person_id: "92850"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Patrick Ennis-Burke"
+      person_id: "pbp-patrickennisburke"
+      character: "Chorus"
 box_office:
   source: null
   first_week: null
@@ -331,12 +423,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -355,19 +444,20 @@ sources:
 
 # Agamemnon
 
-*Revival play · opened 18 May 1977 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 18 May 1977 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1977-05-18 |
-| Previewed from | — |
+| Previewed from | 1977-04-29 |
+| Previews | 14 |
 | Closed | 1977-06-19 |
 | Performances | 39 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -379,7 +469,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aegisthus | Jamil Zakkai |
+| Aegisthus; Agamemnon | Jamil Zakkai |
 | Cassandra | Priscilla Smith |
+| Cassandra; Clytemnestra | Priscilla Smith |
 | Chorus | Stuart Baker Bergen |
 | Chorus | Suzanne Collins |
 | Chorus | Tom Matsusaka |
@@ -406,15 +498,27 @@ No pre-Broadway engagement recorded.
 | Chorus | Peter Schlosser |
 | Chorus | Rodney Hudson |
 | Chorus | Roger Lawson |
+| Chorus | Jai Oscar St. John |
 | Chorus Leader | George Touliatos |
 | Chorus Leader | George Voskovec |
 | Iphigenia | Diane Lane |
+| Unnamed role | John Cazale |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cassandra | Valois Mickens | Understudy/Swing |
+| Chorus Leader | George Touliatos | Understudy/Swing |
+| Clytemnestra | Natalie Gray | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chorus | Patrick Ennis-Burke | Replacement Performer |
 
 ## Music
 
@@ -424,6 +528,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Andrei Serban |
+| NYSF Director of Play Development | Gail Merrifield |
+| NYSF Technical Director | Mervyn Haines Jr. |
 | assistant to the director | Maude Dinand |
 | director | Andrei Serban |
 | nysf director of play development | Gail Merrifield |
@@ -433,6 +540,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Santo Loquasto |
+| Lighting Design | Jennifer Tipton |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | Santo Loquasto |
 | lighting designer | Jennifer Tipton |
 | poster designer | Paul Davis |
@@ -442,6 +552,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Case &amp; McGrath |
+| Associate Producer | Bernard Gersten |
+| NYSF Casting | Rosemarie Tichler |
+| NYSF General Manager | Robert Kamlot |
+| NYSF General Press Representative | Merle Debuskey |
+| NYSF at Lincoln Center Press Representative | Faith Geer |
+| Original Producer | New York Shakespeare Festival |
+| Producer | Joseph Papp |
 | advertising | Case  McGrath |
 | associate producer | Bernard Gersten |
 | nysf at lincoln center press representative | Faith Geer |
@@ -454,6 +572,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| NYSF Production Manager | Andrew Mihok |
+| Production Stage Manager | Julia Gillett |
+| Stage Manager | Richard Jakiel |
 | nysf production manager | Andrew Mihok |
 | production stage manager | Julia Gillett |
 | stage manager | Richard Jakiel |
@@ -466,6 +587,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Loquasto | Hilary Rosenfeld |
+| Assistant to Mr. Schmidt | Woods Mackintosh |
+| Conception | Andrei Serban, Elizabeth Swados |
+| Managerial Assistant | Roger Alan Gindi |
+| Music | Elizabeth Swados |
+| NYSF Production Supervisor | Jason Steven Cohen |
+| Photographer | George E Joseph |
+| Using fragments of the original Greek and the translation | Edith Hamilton |
+| Writer | Aeschylus |
 | assistant to miss tipton | Tom Rowe |
 | assistant to mr. loquasto | Hilary Rosenfeld |
 | assistant to mr. schmidt | Woods Mackintosh |
@@ -492,8 +622,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -501,7 +629,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

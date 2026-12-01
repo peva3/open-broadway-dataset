@@ -373,6 +373,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nutsy"
+      performer: "Keenan Wynn"
+      person_id: "pbp-keenanwynn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buzz"
+      performer: "Kenneth Forbes"
+      person_id: "89527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieut. Nelson"
+      performer: "Cpl. Leonard A. Patrick"
+      person_id: "pbp-cplleonardapatrick"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Traps"
+      performer: "Cpl. Tommy  Farrell"
+      person_id: "pbp-cpltommyfarrell"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -381,12 +409,29 @@ people:
       role: "director (staging)"
       name: "Bretaigne Windust"
       person_id: "12773"
+    - department: "direction"
+      role: "Staging"
+      name: "Bretaigne Windust"
+      person_id: "12773"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Oscar Serlin"
+      person_id: "86268"
+    - role: "Producer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - role: "Producer"
+      name: "Russel Crouse"
+      person_id: "96912"
+    - role: "Producer"
       name: "Oscar Serlin"
       person_id: "86268"
   crew:
@@ -396,6 +441,15 @@ people:
     - role: "general stage manager"
       name: "Walter Wagner"
       person_id: "109352"
+    - role: "General Stage Manager"
+      name: "Walter Wagner"
+      person_id: "109352"
+    - role: "Assistant Stage Manager"
+      name: "Edward Downes"
+      person_id: "27823"
+    - role: "Assistant Stage Manager"
+      name: "Milton Bronson"
+      person_id: "80057"
   orchestra: []
   replacements: []
 box_office:
@@ -459,6 +513,7 @@ sources:
 | --- | --- |
 | Opened | 1942-09-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-01-02 |
 | Performances | 110 |
 | Intermissions | 0 |
@@ -477,6 +532,7 @@ No pre-Broadway engagement recorded.
 | Anita | Toni Crane |
 | Billy Miller | Billy Koud |
 | Brooklyn | Coby Ruskin |
+| Buzz | Kenneth Forbes |
 | Buzz | Kenneth Forbes |
 | Capt. Adams | Gordon Nelson |
 | Chief of Staff | Harry Bannister |
@@ -503,6 +559,7 @@ No pre-Broadway engagement recorded.
 | Jonesy | Harold Abbey |
 | Judy | Gloria Ingles |
 | Kitty | Kitty Voss |
+| Lieut. Nelson | Cpl. Leonard A. Patrick |
 | Maizie | Marji Beeler |
 | Maj. Daniels | David Kerman |
 | Mess Sergeant | Barry Kelley |
@@ -510,6 +567,7 @@ No pre-Broadway engagement recorded.
 | Mike | Harry De Costa |
 | Mitch | Owen Martin |
 | Nutsy | "i" Keenan Wynn |
+| Nutsy | Keenan Wynn |
 | Pinky | Howard Blaine |
 | Ruthie | Eleanor Boleyn |
 | Sally | Olga Brace |
@@ -520,6 +578,7 @@ No pre-Broadway engagement recorded.
 | Tex | Don Kohler |
 | Tony | Richard Sanders |
 | Traps | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Traps | Cpl. Tommy  Farrell |
 | Virginia | Jacqueline Paige |
 | Warts | Joseph Haworth |
 | Wolf | John Deshay |
@@ -530,6 +589,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -538,18 +601,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Bretaigne Windust |
 | director (staging) | Bretaigne Windust |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Leo Rose |
+| General Manager | Walter Fried |
+| Press | Harry Forwood, John L Toohey |
+| Producer | Howard Lindsay, Oscar Serlin, Russel Crouse |
 | company manager | Leo Rose |
 | general manager | Walter Fried |
 | press representative | John L Toohey |
@@ -559,6 +628,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Edward Downes, Milton Bronson |
+| General Stage Manager | Walter Wagner |
 | assistant stage manager | Edward Downes |
 | general stage manager | Walter Wagner |
 
@@ -570,6 +641,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Assistant | Anna Crouse |
+| Writer | Howard Lindsay, Russel Crouse |
 | assistant to mr. sovey | Anna Hill Johnstone |
 | playwright | Howard Lindsay |
 | production assistant | Anna Erskine |

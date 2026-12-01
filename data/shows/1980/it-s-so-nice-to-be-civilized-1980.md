@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-05-13"
   opening: "1980-06-03"
   closing: "1980-06-08"
 counts:
-  previews: null
+  previews: 23
   performances: 8
   intermissions: 1
 runtime_minutes: null
@@ -212,7 +212,77 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Reverend Williams"
+      performer: "Eugene Edwards"
+      person_id: "32344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Esther Marrow"
+      person_id: "90565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blade"
+      performer: "Danny Strayhorn"
+      person_id: "21210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Juanita Grace Tyler"
+      person_id: "60619"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Reverend Williams"
+      performer: "PL Brown"
+      person_id: "86515"
+      covers: null
+      start: null
+      end: null
+    - character: "LuAnne"
+      performer: "Deborah Burrell"
+      person_id: "22667"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandma"
+      performer: "Jean Cheek"
+      person_id: "53477"
+      covers: null
+      start: null
+      end: null
+    - character: "Blade; Larry; Sharky"
+      performer: "Vondie Curtis Hall"
+      person_id: "108297"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe; Mr. Anderson"
+      performer: "Paul Harman"
+      person_id: "87672"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother"
+      performer: "Allison Reneé Manson"
+      person_id: "3880"
+      covers: null
+      start: null
+      end: null
+    - character: "Mollie"
+      performer: "Esther Marrow"
+      person_id: "90565"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -240,12 +310,40 @@ people:
       role: "assistant conductor"
       name: "William Gregg Hunter"
       person_id: "110709"
+    - department: "music"
+      role: "Musical Director"
+      name: "Coleridge Taylor Perkinson"
+      person_id: "19281"
+    - department: "music"
+      role: "Conductor"
+      name: "Coleridge Taylor Perkinson"
+      person_id: "19281"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "William Gregg Hunter"
+      person_id: "110709"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Danny Holgate"
+      person_id: "21177"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "Tasha Thomas"
+      person_id: "103106"
     - department: "direction"
       role: "director"
       name: "Frank Corsaro"
       person_id: "35331"
     - department: "direction"
       role: "choreographer"
+      name: "Mabel Robinson"
+      person_id: "71090"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Corsaro"
+      person_id: "35331"
+    - department: "direction"
+      role: "Choreographer"
       name: "Mabel Robinson"
       person_id: "71090"
     - department: "design"
@@ -268,10 +366,42 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Charles E Hoefler"
+      person_id: "16225"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Madero"
+      person_id: "91118"
+    - department: "design"
+      role: "Sound Design"
+      name: "Palmer Shannon"
+      person_id: "86582"
+    - department: "design"
+      role: "Hair Design"
+      name: "Phyllis Della"
+      person_id: "90032"
   producers:
     - role: "producer"
       name: "Arnon Milchan"
       person_id: "6761"
+    - role: "Associate Producer"
+      name: "Danny Holgate"
+      person_id: "21177"
+    - role: "Producer"
+      name: "Jay Julien"
+      person_id: "53297"
+    - role: "Producer"
+      name: "Arnon Milchan"
+      person_id: "6761"
+    - role: "Producer"
+      name: "Larry Kalish"
+      person_id: "pbp-larrykalish"
   crew:
     - role: "stage manager"
       name: "Carolyn Greer"
@@ -280,6 +410,15 @@ people:
       name: "Jack Gianino"
       person_id: "50267"
     - role: "assistant stage manager"
+      name: "Paul Harman"
+      person_id: "87672"
+    - role: "Production Stage Manager"
+      name: "Jack Gianino"
+      person_id: "50267"
+    - role: "Stage Manager"
+      name: "Carolyn Greer"
+      person_id: "15014"
+    - role: "Assistant Stage Manager"
       name: "Paul Harman"
       person_id: "87672"
   orchestra: []
@@ -313,12 +452,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -344,7 +480,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1980-06-03 |
-| Previewed from | — |
+| Previewed from | 1980-05-13 |
+| Previews | 23 |
 | Closed | 1980-06-08 |
 | Performances | 8 |
 | Intermissions | 1 |
@@ -361,6 +498,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Blade | Dan Strayhorn |
+| Blade | Danny Strayhorn |
 | Dance Alternate | Steiv Semien |
 | Dance Alternate | Allison Reneé Manson |
 | Dancing Bag Lady | Juanita Grace Tyler |
@@ -371,9 +509,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Dwayne Phelps |
 | Ensemble | Esther Marrow |
 | Ensemble | Jean Cheek |
+| Ensemble | Juanita Grace Tyler |
 | Ensemble | PL Brown |
 | Ensemble | Paul Binotto |
 | Ensemble | Paul Harman |
+| Ensemble | Esther Marrow |
 | Ensemble | Sharon K Brooks |
 | Grandma | Mabel King |
 | Joe | Robert Stoeckle |
@@ -384,6 +524,7 @@ No pre-Broadway engagement recorded.
 | Mother | Deborah Burrell |
 | Mr. Anderson | Stephen Pender |
 | Rev. Williams | Eugene Edwards |
+| Reverend Williams | Eugene Edwards |
 | Sharky | Obba Babatundé |
 | Sissy | Vickie D Chappell |
 
@@ -391,12 +532,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Blade; Larry; Sharky | Vondie Curtis Hall | Understudy/Swing |
+| Grandma | Jean Cheek | Understudy/Swing |
+| Joe; Mr. Anderson | Paul Harman | Understudy/Swing |
+| LuAnne | Deborah Burrell | Understudy/Swing |
+| Mollie | Esther Marrow | Understudy/Swing |
+| Mother | Allison Reneé Manson | Understudy/Swing |
+| Reverend Williams | PL Brown | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | William Gregg Hunter |
+| Choral Arrangements | Tasha Thomas |
+| Conductor | Coleridge Taylor Perkinson |
+| Music Orchestrations | Danny Holgate |
+| Musical Director | Coleridge Taylor Perkinson |
 | assistant conductor | William Gregg Hunter |
 | dance music arranger | Carl Maultsby |
 | lyricist | Micki Grant |
@@ -408,6 +566,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Mabel Robinson |
+| Director | Frank Corsaro |
 | choreographer | Mabel Robinson |
 | director | Frank Corsaro |
 
@@ -415,6 +575,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Hair Design | Phyllis Della |
+| Lighting Design | Charles E Hoefler, Ralph Madero |
+| Sound Design | Palmer Shannon |
 | costume designer | Ruth Morley |
 | hair designer | Phyllis Della |
 | lighting designer | Ralph Madero |
@@ -425,6 +589,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group, The Entertainment Group of J. W. Thompson |
+| Associate Producer | Danny Holgate |
+| Casting | June Archibald |
+| Company Manager | John Larson |
+| General Press Representative | The Merlin Group, Ltd. |
+| Producer | Arnon Milchan, Jay Julien, Larry Kalish |
 | advertising | J Walter Thompson |
 | casting | June Archibald |
 | company manager | John Larson |
@@ -435,6 +605,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Paul Harman |
+| Production Stage Manager | Jack Gianino |
+| Stage Manager | Carolyn Greer |
 | assistant stage manager | Paul Harman |
 | production stage manager | Jack Gianino |
 | stage manager | Carolyn Greer |
@@ -447,6 +620,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a showcase originally produced at | AMAS Musical Theatre, Inc. |
+| Book | Micki Grant |
+| Dance Arrangements | Carl Maultsby |
+| Dance Captain | Steiv Semien |
+| Lyrics | Micki Grant |
+| Music | Micki Grant |
+| Music Contractor | Rudy Stevenson |
+| Photographer | Michael Morse |
+| Scenery and Visuals | Charles E Hoefler |
 | dance captain | Steiv Semien |
 | music contractor | Rudy Stevenson |
 | production photographer | Michael Morse |
@@ -470,8 +652,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -479,7 +659,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

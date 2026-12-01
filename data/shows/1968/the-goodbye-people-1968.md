@@ -13,7 +13,7 @@ dates:
   opening: "1968-12-03"
   closing: "1968-12-07"
 counts:
-  previews: null
+  previews: 16
   performances: 7
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Max Silverman"
+      performer: "Monroe Arnold"
+      person_id: "81687"
+      covers: null
+      start: null
+      end: null
+    - character: "Nancy Scott"
+      performer: "Hildy Brooks"
+      person_id: "47056"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Korman"
+      performer: "Tony Lo Bianco"
+      person_id: "105918"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Herb Gardner"
+      person_id: "46491"
+    - department: "direction"
+      role: "Director"
       name: "Herb Gardner"
       person_id: "46491"
     - department: "design"
@@ -102,12 +124,33 @@ people:
       role: "lighting designer"
       name: "David Hays"
       person_id: "21829"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
   producers:
     - role: "producer"
       name: "Ernest H Martin"
       person_id: "31506"
+    - role: "Producer"
+      name: "Cy Feuer"
+      person_id: "20160"
+    - role: "Producer"
+      name: "Ernest H Martin"
+      person_id: "31506"
   crew:
     - role: "stage manager"
+      name: "Ellen Wittman"
+      person_id: "30026"
+    - role: "Stage Manager"
       name: "Ellen Wittman"
       person_id: "30026"
   orchestra: []
@@ -156,11 +199,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -197,6 +238,7 @@ The Goodbye People is a play by Herb Gardner. The play had a brief run on Broadw
 | --- | --- |
 | Opened | 1968-12-03 |
 | Previewed from | — |
+| Previews | 16 |
 | Closed | 1968-12-07 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -225,7 +267,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur Korman | Tony Lo Bianco | Understudy/Swing |
+| Max Silverman | Monroe Arnold | Understudy/Swing |
+| Nancy Scott | Hildy Brooks | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -235,12 +285,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herb Gardner |
 | director | Herb Gardner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Alvin Colt |
 | lighting designer | David Hays |
 
@@ -248,6 +302,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Faith Geer, Merle Debuskey, Violet Welles |
+| Producer | Cy Feuer, Ernest H Martin |
 | advertising | Violet Welles |
 | producer | Ernest H Martin |
 
@@ -255,6 +311,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Ellen Wittman |
 | stage manager | Ellen Wittman |
 
 ## Orchestra
@@ -265,6 +322,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Porter Van Zandt |
+| Writer | Herb Gardner |
 | playwright | Herb Gardner |
 | production supervisor | Porter Van Zandt |
 
@@ -293,13 +352,12 @@ The dramedy focuses on elderly Max Silverman, who is determined to reopen the Co
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

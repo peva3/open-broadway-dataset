@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-02-08"
-  closing: null
+  closing: "1932-02-27"
 counts:
   previews: null
   performances: 24
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1932-02-08"
-      end: null
+      end: "1932-02-27"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Hammond"
+      performer: "Fothringham Lysons"
+      person_id: "pbp-fothringhamlysons"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,8 +143,15 @@ people:
       role: "director"
       name: "Charles Laughton"
       person_id: "16624"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Laughton"
+      person_id: "16624"
   producers:
     - role: "producer"
+      name: "Jed Harris"
+      person_id: "54127"
+    - role: "Producer"
       name: "Jed Harris"
       person_id: "54127"
   crew: []
@@ -176,7 +190,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -198,7 +211,7 @@ sources:
 
 # The Fatal Alibi
 
-*Original play · opened 08 February 1932 at the Booth Theatre (Broadway), New York*
+*Original play · opened 08 February 1932 at the Booth Theatre, New York*
 
 ## Run
 
@@ -206,12 +219,13 @@ sources:
 | --- | --- |
 | Opened | 1932-02-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-02-27 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -231,6 +245,7 @@ No pre-Broadway engagement recorded.
 | Major Blunt | Kenneth Hunter |
 | Margot | Andree Corday |
 | Mr. Hammond | A. C. Fothringham Lysons |
+| Mr. Hammond | Fothringham Lysons |
 | Mrs. Ackroyd | Effie Shannon |
 | Parker | Donald Randolph |
 | Sir Roger Ackroyd | Lionel Pape |
@@ -242,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Laughton |
 | director | Charles Laughton |
 
 ## Design
@@ -260,6 +280,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jed Harris |
 | producer | Jed Harris |
 
 ## Stage Crew
@@ -274,6 +295,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | John Anderson |
+| Source Material ("The Murder of Roger Ackroyd") | Agatha Christie |
+| Writer | Michael Morton |
 | playwright | Michael Morton |
 
 ## Box Office
@@ -294,7 +318,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

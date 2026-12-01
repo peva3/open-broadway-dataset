@@ -7,13 +7,13 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-03-04"
   opening: "1997-03-20"
-  closing: null
+  closing: "1997-05-11"
 counts:
-  previews: null
+  previews: 19
   performances: 61
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Brooks Atkinson Theatre"
       city: "New York"
       start: "1997-03-20"
-      end: null
+      end: "1997-05-11"
       note: null
   pre_broadway:
     flagged: false
@@ -191,7 +191,123 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Miss Mary"
+      performer: "Yvette Cason"
+      person_id: "112369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jester"
+      performer: "Andre De Shields"
+      person_id: "4528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vy"
+      performer: "Cheryl Freeman"
+      person_id: "17500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev"
+      performer: "Lawrence Hamilton"
+      person_id: "65307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sweets"
+      performer: "Larry Marshall"
+      person_id: "64748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "CC"
+      performer: "Crystal Allen"
+      person_id: "20070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denizen of Harlem"
+      performer: "Ronald \"Cadet\" Bastine"
+      person_id: "pbp-ronaldcadetbastine"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denizen of Harlem"
+      performer: "Frantz Hall"
+      person_id: "36240"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Germaine Goodson"
+      person_id: "40070"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Jester"
+      performer: "Bryan S Haynes"
+      person_id: "13311"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Miss Mary; Vy"
+      performer: "Stacie Precia"
+      person_id: "100760"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Duke"
+      performer: "William Wesley"
+      person_id: "111697"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Liv; Miss Mary; Vy"
+      performer: "Angela Robinson"
+      person_id: "4986"
+      covers: null
+      start: null
+      end: null
+    - character: "Duke; Rev; Sweets"
+      performer: "Alan H Green"
+      person_id: "1831"
+      covers: null
+      start: null
+      end: null
+    - character: "Rev"
+      performer: "Frantz Hall"
+      person_id: "36240"
+      covers: null
+      start: null
+      end: null
+    - character: "Sweets"
+      performer: "Gil P"
+      person_id: "40444"
+      covers: null
+      start: null
+      end: null
+    - character: "Jester"
+      performer: "Lacy Darryl Phillips"
+      person_id: "64487"
+      covers: null
+      start: null
+      end: null
+    - character: "CC"
+      performer: "Wendee Lee Curtis"
+      person_id: "109668"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -211,6 +327,26 @@ people:
       role: "music arranger"
       name: "Luther Henderson"
       person_id: "70250"
+    - department: "music"
+      role: "Musical Director"
+      name: "J Leonard Oxley"
+      person_id: "49592"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "George Caldwell"
+      person_id: "38482"
+    - department: "music"
+      role: "Composer"
+      name: "Duke Ellington"
+      person_id: "pbp-dukeellington"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Luther Henderson"
+      person_id: "70250"
     - department: "direction"
       role: "assistant choreographer"
       name: "Delphine T Mantz"
@@ -227,6 +363,22 @@ people:
       role: "director"
       name: "Sheldon Epps"
       person_id: "99678"
+    - department: "direction"
+      role: "Director"
+      name: "Sheldon Epps"
+      person_id: "99678"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Mercedes Ellington"
+      person_id: "78205"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Delphine T Mantz"
+      person_id: "22904"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Lesley Mazzotta"
+      person_id: "66624"
     - department: "design"
       role: "hair designer"
       name: "Alexis Kelley"
@@ -251,6 +403,38 @@ people:
       role: "assistant scenic designer"
       name: "Peter Yesair"
       person_id: "89492"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Leonard Joy"
+      person_id: "pbp-jamesleonardjoy"
+    - department: "design"
+      role: "Costume Design"
+      name: "Marianna Elliot"
+      person_id: "73268"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Davis"
+      person_id: "pbp-jeffdavis"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jeff Ladman"
+      person_id: "54192"
+    - department: "design"
+      role: "Hair Design"
+      name: "Alexis Kelley"
+      person_id: "2810"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Peter Yesair"
+      person_id: "89492"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Dione H. Lebhar"
+      person_id: "pbp-dionehlebhar"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Christopher Reay"
+      person_id: "pbp-christopherreay"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -264,6 +448,54 @@ people:
     - role: "producer"
       name: "Mike Skipper"
       person_id: "79641"
+    - role: "Producer"
+      name: "Mitchell Maxwell"
+      person_id: "pbp-mitchellmaxwell"
+    - role: "Producer"
+      name: "Eric Nederlander"
+      person_id: "pbp-ericnederlander"
+    - role: "Producer"
+      name: "Victoria Maxwell"
+      person_id: "pbp-victoriamaxwell"
+    - role: "Producer"
+      name: "Thomas Hall"
+      person_id: "pbp-thomashall"
+    - role: "Producer"
+      name: "Hal Luftig"
+      person_id: "42913"
+    - role: "Producer"
+      name: "Bruce Lucker"
+      person_id: "pbp-brucelucker"
+    - role: "Producer"
+      name: "Michael Skipper"
+      person_id: "79186"
+    - role: "Producer"
+      name: "Kery Davis"
+      person_id: "pbp-kerydavis"
+    - role: "Producer"
+      name: "Alan Schuster"
+      person_id: "pbp-alanschuster"
+    - role: "Associate Producer"
+      name: "James L Simon"
+      person_id: "51772"
+    - role: "Associate Producer"
+      name: "Fred H. Krones"
+      person_id: "pbp-fredhkrones"
+    - role: "Associate Producer"
+      name: "Leon Memoli"
+      person_id: "pbp-leonmemoli"
+    - role: "Associate Producer"
+      name: "David Levy"
+      person_id: "21988"
+    - role: "Associate Producer"
+      name: "Nancy Eichorn"
+      person_id: "pbp-nancyeichorn"
+    - role: "Associate Producer"
+      name: "Louis F. Raizin"
+      person_id: "pbp-louisfraizin"
+    - role: "Original Producer"
+      name: "The Old Globe Theatre"
+      person_id: "pbp-theoldglobetheatre"
   crew:
     - role: "stage manager"
       name: "Matthew Aaron Stern"
@@ -274,8 +506,70 @@ people:
     - role: "production stage manager"
       name: "Robert Mark Kalfin"
       person_id: "94496"
-  orchestra: []
-  replacements: []
+    - role: "Production Manager"
+      name: "John H. Paull, III"
+      person_id: "pbp-johnhpaulliii"
+    - role: "Production Manager"
+      name: "Rhys Williams"
+      person_id: "92400"
+    - role: "Production Stage Manager"
+      name: "Robert Mark Kalfin"
+      person_id: "94496"
+    - role: "Stage Manager"
+      name: "Lurie Horns Pfeffer"
+      person_id: "70235"
+    - role: "Stage Manager"
+      name: "Jimmie Lee Smith"
+      person_id: "55618"
+    - role: "Stage Manager"
+      name: "Matthew Aaron Stern"
+      person_id: "76652"
+  orchestra:
+    - instrument: "Piano"
+      performer: "George Caldwell"
+      person_id: "38482"
+      chair: null
+    - instrument: "Bass"
+      performer: "Benjamin Franklin Brown"
+      person_id: "9396"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Brian Grice"
+      person_id: "12861"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Jerome Richardson"
+      person_id: "pbp-jeromerichardson"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Bill Easley"
+      person_id: "pbp-billeasley"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Jimmy Cozier"
+      person_id: "55649"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Britt Woodman"
+      person_id: "13019"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Earl Gardner"
+      person_id: "26380"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Virgil Jones"
+      person_id: "pbp-virgiljones"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Stanton Davis"
+      person_id: "pbp-stantondavis"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Darius Keith Williams"
+      person_id: "21277"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-03-09"
@@ -371,7 +665,7 @@ awards:
     result: "nominated"
     recipient: "André De Shields"
     recipient_type: "person"
-    person_id: null
+    person_id: "4528"
     productions:
       - "Play On!"
     production_ids:
@@ -399,13 +693,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -443,13 +732,14 @@ Premiering at the Old Globe Theatre in San Diego, the production moved to Broadw
 | Field | Value |
 | --- | --- |
 | Opened | 1997-03-20 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1997-03-04 |
+| Previews | 19 |
+| Closed | 1997-05-11 |
 | Performances | 61 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Brooks Atkinson Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -459,20 +749,25 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| CC | Crystal Allen |
 | Denizen of Harlem | Wendee Lee Curtis |
 | Denizen of Harlem | Byron Easley |
 | Denizen of Harlem | Alan H Green |
 | Denizen of Harlem | Erika Vaughn |
 | Denizen of Harlem | Frantz G Hall |
+| Denizen of Harlem | Frantz Hall |
 | Denizen of Harlem | Gil P |
 | Denizen of Harlem | Jacquelyn Bird |
 | Denizen of Harlem | Karen Callaway Williams |
 | Denizen of Harlem | Lacy Darryl Phillips |
 | Denizen of Harlem | Lisa Scialabba |
 | Denizen of Harlem | "Cadet" Ronald Bastine |
+| Denizen of Harlem | Ronald "Cadet" Bastine |
 | Duke | Carl Anderson |
+| Jester | Andre De Shields |
 | Lady Liv | Tonya Pinkins |
 | Lady Liv | Angela Robinson |
+| Miss Mary | Yvette Cason |
 | Performer | Stacie Precia |
 | Performer | William Wesley |
 | Performer | Yvette Cason |
@@ -482,17 +777,42 @@ No pre-Broadway engagement recorded.
 | Performer | Germaine Goodson |
 | Performer | Larry Marshall |
 | Performer | Lawrence Hamilton |
+| Rev | Lawrence Hamilton |
+| Sweets | Larry Marshall |
+| Vy | Cheryl Freeman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| CC | Wendee Lee Curtis | Understudy/Swing |
+| Duke; Rev; Sweets | Alan H Green | Understudy/Swing |
+| Jester | Lacy Darryl Phillips | Understudy/Swing |
+| Lady Liv; Miss Mary; Vy | Angela Robinson | Understudy/Swing |
+| Rev | Frantz Hall | Understudy/Swing |
+| Sweets | Gil P | Understudy/Swing |
+| Swing | Germaine Goodson | Understudy/Swing |
+| Swing; Duke | William Wesley | Understudy/Swing |
+| Swing; Jester | Bryan S Haynes | Understudy/Swing |
+| Swing; Miss Mary; Vy | Stacie Precia | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Darius Keith Williams | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | George Caldwell |
+| Composer | Duke Ellington |
+| Musical Director | J Leonard Oxley |
+| Musical Supervisor | Luther Henderson |
+| Orchestrations | Luther Henderson |
 | assistant conductor | George Caldwell |
 | composer | Ellington |
 | conductor | J Leonard Oxley |
@@ -502,6 +822,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Delphine T Mantz |
+| Choreographer | Mercedes Ellington |
+| Director | Sheldon Epps |
+| Marketing Director | Lesley Mazzotta |
 | assistant choreographer | Delphine T Mantz |
 | choreographer | Mercedes Ellington |
 | director | Sheldon Epps |
@@ -511,6 +835,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Dione H. Lebhar |
+| Assistant Lighting Design | Christopher Reay |
+| Assistant Scenic Design | Peter Yesair |
+| Costume Design | Marianna Elliot |
+| Hair Design | Alexis Kelley |
+| Lighting Design | Jeff Davis |
+| Scenic Design | James Leonard Joy |
+| Sound Design | Jeff Ladman |
 | assistant scenic designer | Peter Yesair |
 | costume designer | Marianna Elliot |
 | hair designer | Alexis Kelley |
@@ -522,6 +854,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Assistant Company Manager | Lauren P Yates |
+| Associate Producer | David Levy, Fred H. Krones, James L Simon, Leon Memoli, Louis F. Raizin, Nancy Eichorn |
+| Casting | Pat McCorkle, Tim Sutton |
+| Company Manager | Susan Sampliner |
+| General Manager | Charlotte W Wilcox |
+| Original Producer | The Old Globe Theatre |
+| Press Associate | Jim Byk |
+| Press Representative | Richard Kornberg &amp; Associates |
+| Producer | Alan Schuster, Bruce Lucker, Eric Nederlander, Hal Luftig, Kery Davis, Michael Skipper, Mitchell Maxwell, Thomas Hall, Victoria Maxwell |
 | advertising | Russek Advertising |
 | associate producer | James L Simon |
 | casting | Tim Sutton |
@@ -536,18 +878,39 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | John H. Paull, III, Rhys Williams |
+| Production Stage Manager | Robert Mark Kalfin |
+| Stage Manager | Jimmie Lee Smith, Lurie Horns Pfeffer, Matthew Aaron Stern |
 | production manager | Rhys Williams |
 | production stage manager | Robert Mark Kalfin |
 | stage manager | Matthew Aaron Stern |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Benjamin Franklin Brown |
+| Percussion | Brian Grice |
+| Piano | George Caldwell |
+| Reeds | Bill Easley, Jerome Richardson, Jimmy Cozier |
+| Trombone | Britt Woodman |
+| Trumpet | Earl Gardner, Stanton Davis, Virgil Jones |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Cheryl L West |
+| Conception | Sheldon Epps |
+| Conducted | J Leonard Oxley |
+| Creative Consultant | Louis Johnson |
+| Creative Historic Consultant | Frankie Manning |
+| Dance Captain | Frantz Hall |
+| Music Arrangements | Luther Henderson |
+| Music Preparation | Duane H. Grant |
+| Musical Coordinator | William Meade |
+| Photographer | Carol Rosegg |
+| Production Supervisor | Technical Theater Services, Ltd. |
 | bookwriter | Cheryl L West |
 | conceiver | Sheldon Epps |
 | creative consultant | Louis Johnson |
@@ -596,14 +959,8 @@ Meanwhile, Jester and several other Cotton Club performers are rebelling against
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

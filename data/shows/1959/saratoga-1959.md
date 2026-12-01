@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1959-12-07"
+      end: "1960-02-13"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1959-12-07"
-        end: "1960-02-13"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -401,11 +401,236 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble; Madame Dulaine"
+      performer: "Beatrice Bushkin"
+      person_id: "8751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Charwoman"
+      performer: "Virginia Capers"
+      person_id: "107822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandmother Dulaine; Mrs. Porcelain"
+      performer: "Natalie Core"
+      person_id: "83796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; M. LaFosse"
+      performer: "Lanier Davis"
+      person_id: "64599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bart Van Steed"
+      performer: "Ray Dooley"
+      person_id: "91503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Julius C Fields"
+      person_id: "61332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Ford"
+      person_id: "90518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Editor; M. Begué; Mr. Gould"
+      performer: "Truman Gaige"
+      person_id: "106273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Haberdashery Clerk"
+      performer: "Frank Green"
+      person_id: "35504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fabric Salesman"
+      performer: "Barney Johnston"
+      person_id: "8466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. LeClerc; Ensemble"
+      performer: "Martha King"
+      person_id: "75108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Maudey"
+      performer: "Brenda Long"
+      person_id: "12722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte Thérèse; Ensemble"
+      performer: "Jeannine Masterson"
+      person_id: "54113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Matthews"
+      person_id: "50473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Carpenter"
+      performer: "Albert Popwell"
+      person_id: "2198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daisy Porcelain; Ensemble"
+      performer: "Gerrianne Raphael"
+      person_id: "40088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Shorty"
+      performer: "Augie Rios"
+      person_id: "7663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Léon; The Drapery Man"
+      performer: "Mark Zeller"
+      person_id: "74850"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Clarissa Van Steed"
+      performer: "Louise Buckley"
+      person_id: "69373"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Porcelain"
+      performer: "Beatrice Bushkin"
+      person_id: "8751"
+      covers: null
+      start: null
+      end: null
+    - character: "Kakou"
+      performer: "Virginia Capers"
+      person_id: "107822"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle Piquery; Mrs. Sophie Bellop"
+      performer: "Natalie Core"
+      person_id: "83796"
+      covers: null
+      start: null
+      end: null
+    - character: "Bart Van Steed"
+      performer: "Lanier Davis"
+      person_id: "64599"
+      covers: null
+      start: null
+      end: null
+    - character: "Clint Maroon"
+      performer: "Ray Dooley"
+      person_id: "91503"
+      covers: null
+      start: null
+      end: null
+    - character: "M. Augustin Haussey; Mr. Bean"
+      performer: "Truman Gaige"
+      person_id: "106273"
+      covers: null
+      start: null
+      end: null
+    - character: "Clio Dulaine"
+      performer: "Gerrianne Raphael"
+      person_id: "40088"
+      covers: null
+      start: null
+      end: null
+    - character: "Cupide"
+      performer: "Sammy Ross"
+      person_id: "98285"
+      covers: null
+      start: null
+      end: null
+    - character: "Daisy Porcelain"
+      performer: "Carol Taylor"
+      person_id: "14834"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
+  creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Jerry Arlen"
+      person_id: "54881"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "direction"
+      role: "Director"
+      name: "Morton DaCosta"
+      person_id: "81930"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ralph Beaumont"
+      person_id: "90999"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Costume Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Hair Stylist"
+      name: "Ronald Demann"
+      person_id: "95743"
+  producers:
+    - role: "Producer"
+      name: "Robert Fryer"
+      person_id: "94126"
   crew:
     - role: "stage manager"
       name: "Duane Camp"
@@ -413,6 +638,21 @@ people:
     - role: "production stage manager"
       name: "Edward Padula"
       person_id: "28192"
+    - role: "Production Stage Manager"
+      name: "Edward Padula"
+      person_id: "28192"
+    - role: "Stage Manager"
+      name: "Duane Camp"
+      person_id: "25859"
+    - role: "Assistant Stage Manager"
+      name: "Merritt Thompson"
+      person_id: "78300"
+    - role: "Assistant Stage Manager"
+      name: "Lanier Davis"
+      person_id: "64599"
+    - role: "Assistant Stage Manager"
+      name: "Louis Kosman"
+      person_id: "69155"
   orchestra: []
   replacements: []
 box_office:
@@ -474,19 +714,14 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -507,7 +742,7 @@ sources:
 
 # Saratoga
 
-*Original musical · opened 07 December 1959 at the Winter Garden Theatre, London*
+*Original musical · opened 07 December 1959 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -522,37 +757,40 @@ The bulk of the financing was provided by NBC and RCA …
 | --- | --- |
 | Opened | 1959-12-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-02-13 |
 | Performances | 80 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1959-12-07 | 1960-02-13 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Bart Van Steed | Warde Donovan |
+| Bart Van Steed | Ray Dooley |
 | Belle Piquery | Odette Myrtil |
+| Charlotte Thérèse; Ensemble | Jeannine Masterson |
 | Child | Wayne Robertson |
 | Child | Linda Wright |
 | Child | Augie Rios |
+| Child; Maudey | Brenda Long |
+| Child; Shorty | Augie Rios |
 | Clarissa Van Steed | Isabella Hoopes |
 | Clarissa Van Steed | Louise Buckley |
 | Clint Maroon | Howard Keel |
 | Clio Dulaine | Carol Lawrence |
 | Cupide | Tun Tun |
 | Cupide | Sammy Ross |
+| Daisy Porcelain; Ensemble | Gerrianne Raphael |
 | Editor | Truman Gaige |
+| Editor; M. Begué; Mr. Gould | Truman Gaige |
 | Ensemble | Socrates Birsky |
 | Ensemble | Betsy Bridge |
 | Ensemble | Vito Durante |
@@ -566,12 +804,14 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Harold Pierson |
 | Ensemble | Ina Kurland |
 | Ensemble | Jack Matthew |
+| Ensemble | Jack Matthews |
 | Ensemble | Jerry Fries |
 | Ensemble | John Blanchard |
 | Ensemble | John Ford |
 | Ensemble | John Pero |
 | Ensemble | Joseph Crawford |
 | Ensemble | José Falcion |
+| Ensemble | Julius C Fields |
 | Ensemble | Julius Fields |
 | Ensemble | Lois Van Pelt |
 | Ensemble | Louis Kosman |
@@ -582,6 +822,15 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Oran Osburn |
 | Ensemble | Beatrice Bushkin |
 | Ensemble | Paul Dixon |
+| Ensemble | John Ford |
+| Ensemble; Fabric Salesman | Barney Johnston |
+| Ensemble; Haberdashery Clerk | Frank Green |
+| Ensemble; Léon; The Drapery Man | Mark Zeller |
+| Ensemble; M. LaFosse | Lanier Davis |
+| Ensemble; Madame Dulaine | Beatrice Bushkin |
+| Ensemble; The Carpenter | Albert Popwell |
+| Ensemble; The Charwoman | Virginia Capers |
+| Grandmother Dulaine; Mrs. Porcelain | Natalie Core |
 | Kakou | Carol Brice |
 | M. Augustin Haussey | Richard Graham |
 | M. LaFosse | Lanier Davis |
@@ -589,6 +838,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Maudey | Brenda Longman |
 | Miss Diggs | Janyce Wagner |
 | Mr. Bean | James Millhollin |
+| Mrs. LeClerc; Ensemble | Martha King |
 | Mrs. Porcelain | Natalie Core |
 | Mrs. Sophie Bellop | Edith King |
 | The Charwoman | Virginia Capers |
@@ -599,24 +849,55 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bart Van Steed | Lanier Davis | Understudy/Swing |
+| Belle Piquery; Mrs. Sophie Bellop | Natalie Core | Understudy/Swing |
+| Clarissa Van Steed | Louise Buckley | Understudy/Swing |
+| Clint Maroon | Ray Dooley | Understudy/Swing |
+| Clio Dulaine | Gerrianne Raphael | Understudy/Swing |
+| Cupide | Sammy Ross | Understudy/Swing |
+| Daisy Porcelain | Carol Taylor | Understudy/Swing |
+| Kakou | Virginia Capers | Understudy/Swing |
+| M. Augustin Haussey; Mr. Bean | Truman Gaige | Understudy/Swing |
+| Mrs. Porcelain | Beatrice Bushkin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Jerry Arlen |
+| Orchestrator | Philip J Lang |
+| Vocal Arrangements | Herbert Greene |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Ralph Beaumont |
+| Director | Morton DaCosta |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Cecil Beaton |
+| Hair Stylist | Ronald Demann |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Cecil Beaton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Arthur Klein, David Lawlor |
+| General Manager | Ben F Stein |
+| General Press Representative | Arthur Cantor |
+| Producer | Robert Fryer |
 | company manager | Arthur Klein |
 | general manager | Ben F Stein |
 | general press representative | Arthur Cantor |
@@ -625,6 +906,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lanier Davis, Louis Kosman, Merritt Thompson |
+| Production Stage Manager | Edward Padula |
+| Stage Manager | Duane Camp |
 | production stage manager | Edward Padula |
 | stage manager | Duane Camp |
 
@@ -636,6 +920,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Saratoga Trunk" by | Edna Ferber |
+| Costume Coordinator | Robert Mackintosh |
+| Dance Arrangements | Genevieve Pitot |
+| Dramatized by | Morton DaCosta |
+| Lyrics | Johnny Mercer |
+| Music | Harold Arlen |
+| Orchestra Personnel Manager | Nat Brown |
 | assistant to mr. beaton | Richard Randolph |
 | assistant to mr. beaumont | Merritt Thompson |
 | assistant to mr. dacosta | Robert Merriman |
@@ -671,16 +962,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

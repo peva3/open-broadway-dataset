@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-01-10"
   opening: "1975-01-20"
   closing: "1976-01-04"
 counts:
-  previews: null
+  previews: 10
   performances: 398
   intermissions: 0
 runtime_minutes: null
@@ -156,12 +156,58 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Carmine Vespucci; Gaetano Proclo"
+      performer: "George Dzundza"
+      person_id: "38639"
+      covers: null
+      start: null
+      end: null
+    - character: "Vivian Proclo"
+      performer: "Vera Lockwood"
+      person_id: "106888"
+      covers: null
+      start: null
+      end: null
+    - character: "Michael Brick"
+      performer: "Bruce Bauer"
+      person_id: "13124"
+      covers: null
+      start: null
+      end: null
+    - character: "Abe"
+      performer: "Richard Boccelli"
+      person_id: "92535"
+      covers: null
+      start: null
+      end: null
+    - character: "Googie Gomez"
+      performer: "Hortensia Colorado"
+      person_id: "47329"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris; Claude Perkins"
+      performer: "John Remme"
+      person_id: "58426"
+      covers: null
+      start: null
+      end: null
+    - character: "Duff; Tiger"
+      performer: "Steve Scott"
+      person_id: "101590"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Robert Drivas"
+      person_id: "94004"
+    - department: "direction"
+      role: "Director"
       name: "Robert Drivas"
       person_id: "94004"
     - department: "design"
@@ -172,8 +218,27 @@ people:
       role: "costume designer"
       name: "Michael H Yeargan"
       person_id: "78740"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lawrence S King"
+      person_id: "65379"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
+      name: "Adela Holzer"
+      person_id: "875"
+    - role: "Producer"
       name: "Adela Holzer"
       person_id: "875"
   crew:
@@ -183,8 +248,38 @@ people:
     - role: "stage manager"
       name: "Steve Beckler"
       person_id: "101480"
+    - role: "Production Stage Manager"
+      name: "Larry Forde"
+      person_id: "64695"
+    - role: "Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Mike Kellin"
+      person_id: "79606"
+      character: "Carmine Vespucci"
+    - role: "Replacement Performer"
+      name: "Robert Drivas"
+      person_id: "94004"
+      character: "Chris"
+    - role: "Replacement Performer"
+      name: "Rik Colitti"
+      person_id: "93403"
+      character: "Claude Perkins"
+    - role: "Replacement Performer"
+      name: "Stubby Kaye"
+      person_id: "101888"
+      character: "Gaetano Proclo"
+    - role: "Replacement Performer"
+      name: "George Dzundza"
+      person_id: "38639"
+      character: "Gaetano Proclo"
+    - role: "Replacement Performer"
+      name: "June Gable"
+      person_id: "61425"
+      character: "Googie Gomez"
 box_office:
   source: null
   first_week: null
@@ -229,11 +324,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -269,7 +361,8 @@ The Ritz is a comedic farce by Terrence McNally. The 1975 Broadway production st
 | Field | Value |
 | --- | --- |
 | Opened | 1975-01-20 |
-| Previewed from | — |
+| Previewed from | 1975-01-10 |
+| Previews | 10 |
 | Closed | 1976-01-04 |
 | Performances | 398 |
 | Intermissions | 0 |
@@ -308,7 +401,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abe | Richard Boccelli | Understudy/Swing |
+| Carmine Vespucci; Gaetano Proclo | George Dzundza | Understudy/Swing |
+| Chris; Claude Perkins | John Remme | Understudy/Swing |
+| Duff; Tiger | Steve Scott | Understudy/Swing |
+| Googie Gomez | Hortensia Colorado | Understudy/Swing |
+| Michael Brick | Bruce Bauer | Understudy/Swing |
+| Vivian Proclo | Vera Lockwood | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carmine Vespucci | Mike Kellin | Replacement Performer |
+| Chris | Robert Drivas | Replacement Performer |
+| Claude Perkins | Rik Colitti | Replacement Performer |
+| Gaetano Proclo | Stubby Kaye | Replacement Performer |
+| Gaetano Proclo | George Dzundza | Replacement Performer |
+| Googie Gomez | June Gable | Replacement Performer |
 
 ## Music
 
@@ -318,12 +430,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Drivas |
 | director | Robert Drivas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Michael Yeargan |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Lawrence S King, Michael Yeargan |
 | costume designer | Michael H Yeargan |
 | lighting designer | Martin Aronstein |
 
@@ -331,6 +447,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ellen Levene, Marilynn LeVine, Michael Alpert Public Relations |
+| Producer | Adela Holzer |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Adela Holzer |
 
@@ -338,6 +456,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Larry Forde |
+| Stage Manager | Steven Beckler |
 | production stage manager | Larry Forde |
 | stage manager | Steve Beckler |
 
@@ -349,6 +469,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Terrence McNally |
 | playwright | Terrence McNally |
 
 ## Box Office
@@ -375,14 +496,12 @@ The farce is set in a gay bathhouse in Manhattan, where unsuspecting businessman
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

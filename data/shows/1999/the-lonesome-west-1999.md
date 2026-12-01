@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-04-19"
   opening: "1999-04-27"
   closing: "1999-06-13"
 counts:
-  previews: null
+  previews: 9
   performances: 55
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1999-04-27"
       end: "1999-06-13"
@@ -58,7 +58,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Coleman Connor; Valene Connor"
+      performer: "Craig Bockhorn"
+      person_id: "19954"
+      covers: null
+      start: null
+      end: null
+    - character: "Father Welsh"
+      performer: "Joey Collins"
+      person_id: "56651"
+      covers: null
+      start: null
+      end: null
+    - character: "Girleen Kelleher"
+      performer: "Kerrie Blaisdell"
+      person_id: "pbp-kerrieblaisdell"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -68,6 +86,10 @@ people:
       person_id: "86546"
     - department: "direction"
       role: "director"
+      name: "Garry Hynes"
+      person_id: "37653"
+    - department: "direction"
+      role: "Director"
       name: "Garry Hynes"
       person_id: "37653"
     - department: "design"
@@ -94,6 +116,30 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Francis O'Connor"
+      person_id: "35061"
+    - department: "design"
+      role: "Costume Design"
+      name: "Francis O'Connor"
+      person_id: "35061"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Peter R Feuchtwanger"
+      person_id: "89389"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -107,6 +153,57 @@ people:
     - role: "associate producer"
       name: "Robert E Lang"
       person_id: "94026"
+    - role: "Producer"
+      name: "Steven M Levy"
+      person_id: "101681"
+    - role: "Producer"
+      name: "Randall L Wreghitt"
+      person_id: "91297"
+    - role: "Producer"
+      name: "Norma Langworthy"
+      person_id: "pbp-normalangworthy"
+    - role: "Producer"
+      name: "Gayle Francis"
+      person_id: "pbp-gaylefrancis"
+    - role: "Producer"
+      name: "Dani Davis"
+      person_id: "pbp-danidavis"
+    - role: "Producer"
+      name: "Jason Howland"
+      person_id: "53134"
+    - role: "Producer"
+      name: "Joan Stein"
+      person_id: "56028"
+    - role: "Producer"
+      name: "Susan Dietz"
+      person_id: "pbp-susandietz"
+    - role: "Producer"
+      name: "Everett King"
+      person_id: "pbp-everettking"
+    - role: "Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Producer"
+      name: "PACE Theatrical Group, Inc."
+      person_id: "pbp-pacetheatricalgroupinc"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Associate Producer"
+      name: "Robert E Lang"
+      person_id: "94026"
+    - role: "Associate Producer"
+      name: "Skylight Productions"
+      person_id: "100407"
+    - role: "Associate Producer"
+      name: "Keith Golke"
+      person_id: "pbp-keithgolke"
+    - role: "Original Producer"
+      name: "The Druid Theatre Company"
+      person_id: "pbp-thedruidtheatrecompany"
+    - role: "Original Producer"
+      name: "The Royal Court Theatre"
+      person_id: "pbp-theroyalcourttheatre"
   crew:
     - role: "production manager"
       name: "Arthur Siccardi"
@@ -117,6 +214,15 @@ people:
     - role: "production stage manager"
       name: "Matthew Silver"
       person_id: "76773"
+    - role: "Production Manager"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Production Stage Manager"
+      name: "Matthew Silver"
+      person_id: "76773"
+    - role: "Stage Manager"
+      name: "Daniel Da Silva"
+      person_id: "20892"
   orchestra: []
   replacements: []
 box_office:
@@ -247,11 +353,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -278,7 +381,7 @@ sources:
 
 # The Lonesome West
 
-*Original production · opened 27 April 1999 at the Lyceum Theatre (Broadway), New York*
+*Original production · opened 27 April 1999 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -289,12 +392,13 @@ The Lonesome West is a play by Martin McDonagh, part of his Connemara trilogy, w
 | Field | Value |
 | --- | --- |
 | Opened | 1999-04-27 |
-| Previewed from | — |
+| Previewed from | 1999-04-19 |
+| Previews | 9 |
 | Closed | 1999-06-13 |
 | Performances | 55 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -314,7 +418,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Coleman Connor; Valene Connor | Craig Bockhorn | Understudy/Swing |
+| Father Welsh | Joey Collins | Understudy/Swing |
+| Girleen Kelleher | Kerrie Blaisdell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -326,12 +438,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Garry Hynes |
 | director | Garry Hynes |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Designer | Peter R Feuchtwanger |
+| Associate Lighting Designer | Marilyn Rennagel |
+| Costume Design | Francis O'Connor |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Francis O'Connor |
+| Sound Design | Paul Arditti |
 | assistant scenic designer | Peter R Feuchtwanger |
 | associate lighting designer | Marilyn Rennagel |
 | costume designer | Francis O'Connor |
@@ -343,6 +462,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Producer | Keith Golke, Robert E Lang, Skylight Productions |
+| Casting | Maureen Hughes |
+| General Manager | Steven M Levy, Victoria Stevenson |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Pro-Marketing |
+| Original Producer | The Druid Theatre Company, The Royal Court Theatre |
+| Press Representative | Adrian Bryan Brown, Chris Boneau, James Sapp, Susanne Tighe |
+| Producer | Clear Channel Entertainment, Dani Davis, Everett King, Gayle Francis, Jason Howland, Joan Stein, Jon B Platt, Norma Langworthy, PACE Theatrical Group, Inc., Randall L Wreghitt, Steven M Levy, Susan Dietz |
+| U.S. Casting | Telsey + Company |
 | advertising | Grey Advertising |
 | associate producer | Robert E Lang |
 | casting | Maureen Hughes |
@@ -357,6 +486,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Arthur P Siccardi |
+| Production Stage Manager | Matthew Silver |
+| Stage Manager | Daniel Da Silva |
 | production manager | Arthur Siccardi |
 | production stage manager | Matthew Silver |
 | stage manager | Dan da Silva |
@@ -369,6 +501,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Music | Paddy Cunneen |
+| Photographer | Joan Marcus |
+| Playwright | Martin McDonagh |
+| Promotions | Pro-Marketing |
+| Special Effects | Gregory Meeh |
 | playwright | Martin McDonagh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -415,13 +552,9 @@ Girleen, a young lady who briefly appears earlier in the story to sell poteen to
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

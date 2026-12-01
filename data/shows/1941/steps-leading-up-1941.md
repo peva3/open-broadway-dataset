@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1941-04-08"
-  closing: null
+  closing: "1941-04-30"
 counts:
   previews: null
   performances: 0
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1941-04-08"
-      end: null
+      end: "1941-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -38,10 +38,17 @@ people:
       role: "director"
       name: "Paul Foley"
       person_id: "87606"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Foley"
+      person_id: "87606"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Experimental Theatre, Inc."
+      person_id: "pbp-theexperimentaltheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -79,7 +86,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -102,7 +108,7 @@ sources:
 
 # Steps Leading Up
 
-*Original play · opened 08 April 1941 at the Cort Theatre (Broadway), New York*
+*Original play · opened 08 April 1941 at the Cort Theatre, New York*
 
 ## Run
 
@@ -110,12 +116,13 @@ sources:
 | --- | --- |
 | Opened | 1941-04-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1941-04-30 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -129,6 +136,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -137,6 +148,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Foley |
 | director | Paul Foley |
 
 ## Design
@@ -147,6 +159,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Experimental Theatre, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -161,6 +174,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Harr |
 | playwright | George Harr |
 
 ## Box Office
@@ -181,7 +195,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-04-28"
-  closing: null
+  closing: "1937-05-01"
 counts:
   previews: null
   performances: 22
@@ -22,7 +22,7 @@ venues:
     - name: "Provincetown Playhouse"
       city: "New York"
       start: "1937-04-28"
-      end: null
+      end: "1937-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -121,12 +121,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Himself"
+      performer: "Toby"
+      person_id: "pbp-toby"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Ellen Van Volkenburg"
+      person_id: "30021"
+    - department: "direction"
+      role: "Staging"
       name: "Ellen Van Volkenburg"
       person_id: "30021"
     - department: "design"
@@ -137,10 +148,21 @@ people:
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mary Merrill"
+      person_id: "76110"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Studio Theatre of the Federal Theatre Project"
+      person_id: "pbp-studiotheatreofthefederaltheatreproject"
   crew: []
   orchestra: []
   replacements: []
@@ -177,7 +199,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -207,12 +228,13 @@ sources:
 | --- | --- |
 | Opened | 1937-04-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-05-01 |
 | Performances | 22 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Provincetown Playhouse, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -226,6 +248,7 @@ No pre-Broadway engagement recorded.
 | Asmoday | Edwin McKenna |
 | Azorah | Maya Riviere |
 | Bandit | David Gnessin |
+| Himself | Toby |
 | Kish | Anne Weiss |
 | Raguel | Claude Thalmore |
 | Sam | William Simmons |
@@ -242,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,12 +277,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ellen Van Volkenburg |
 | director (staging) | Ellen Van Volkenburg |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mary Merrill |
+| Scenic Design | Samuel Leve |
 | costume designer | Mary Merrill |
 | scenic designer | Samuel Leve |
 
@@ -263,6 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Studio Theatre of the Federal Theatre Project |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -277,6 +308,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James Bridie |
 | playwright | James Bridie |
 
 ## Box Office
@@ -297,7 +329,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

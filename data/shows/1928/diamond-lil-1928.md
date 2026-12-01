@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-04-09"
-  closing: null
+  closing: "1929-01-12"
 counts:
   previews: null
   performances: 176
@@ -22,7 +22,7 @@ venues:
     - name: "Royale Theatre"
       city: "New York"
       start: "1928-04-09"
-      end: null
+      end: "1929-01-12"
       note: null
   pre_broadway:
     flagged: false
@@ -254,12 +254,51 @@ people:
       start: null
       end: null
       note: null
+    - character: "Frank Kelly"
+      performer: "David Hughes"
+      person_id: "21867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally"
+      performer: "Lois Holmes"
+      person_id: "68334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Beverly Osborne"
+      person_id: "pbp-beverlyosborne"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steak McGary"
+      performer: "Jo-Jo"
+      person_id: "pbp-jojo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Slumming Party"
+      performer: "Richard Keith"
+      person_id: "92869"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Ira Hards"
+      person_id: "48355"
+    - department: "direction"
+      role: "Staging"
       name: "Ira Hards"
       person_id: "48355"
     - department: "design"
@@ -270,12 +309,32 @@ people:
       role: "costume designer"
       name: "Dolly Tree"
       person_id: "23781"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "August Vimnera Studios"
+      person_id: "7677"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dolly Tree"
+      person_id: "23781"
+  producers:
+    - role: "Producer"
+      name: "Jack Linder"
+      person_id: "50424"
   crew:
     - role: "stage manager"
       name: "Alfred L Rigali"
       person_id: "2998"
     - role: "assistant stage manager"
+      name: "George O'Donnell"
+      person_id: "39190"
+    - role: "Stage Manager"
+      name: "Alfred L Rigali"
+      person_id: "2998"
+    - role: "Assistant Stage Manager"
+      name: "David Hughes"
+      person_id: "21867"
+    - role: "Assistant Stage Manager"
       name: "George O'Donnell"
       person_id: "39190"
   orchestra: []
@@ -312,7 +371,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -351,12 +409,13 @@ Both West and the play were the final performers at the Nixon Theater in Pittsbu
 | --- | --- |
 | Opened | 1928-04-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-01-12 |
 | Performances | 176 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Royale Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -374,6 +433,7 @@ No pre-Broadway engagement recorded.
 | Flo | Helen Vincent |
 | Frances | Marion Day |
 | Frank Kelly | David Hughes |
+| Frank Kelly | David Hughes |
 | Gus Jordan | J Merrill Holmes |
 | Jacobson | Louis Nusbaum |
 | Jim | Mark Linder |
@@ -390,20 +450,28 @@ No pre-Broadway engagement recorded.
 | Member of the Slumming Party | George O'Donnell |
 | Member of the Slumming Party | Adah Sherman |
 | Member of the Slumming Party | Richard K Keith |
+| Member of the Slumming Party | Richard Keith |
 | Mike | Joseph A Barrett |
 | Officer Doheney | James A Kelly |
 | Pete the Duke | Ranald Savery |
 | Ragtime Kelly | Pat Whalen |
 | Rita | Raffaella Ottiano |
+| Sally | Lois Holmes |
 | Sally | Lois Jesson |
 | Skinny Schultz | Clara Cubitt |
+| Steak McGary | Jo-Jo |
 | The Bowery Terror | Joseph Skinner |
+| Unnamed role | Beverly Osborne |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -413,12 +481,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ira Hards |
 | director (staging) | Ira Hards |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Dolly Tree |
+| Scenic Design | August Vimnera Studios |
 | costume designer | Dolly Tree |
 | scenic designer | August Vimnera Studios |
 
@@ -426,6 +497,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Theron Bamberger |
+| General Manager | Jack Linder |
+| Press Representative | Theron Bamberger |
+| Producer | Jack Linder |
 | company manager | Theron Bamberger |
 | general manager | Jack Linder |
 
@@ -433,6 +508,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Hughes, George O'Donnell |
+| Stage Manager | Alfred L Rigali |
 | assistant stage manager | George O'Donnell |
 | stage manager | Alfred L Rigali |
 
@@ -444,6 +521,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Mark Linder |
+| Writer | Mae West |
 | playwright | Mae West |
 
 ## Box Office
@@ -464,7 +543,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

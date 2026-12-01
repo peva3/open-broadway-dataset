@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-03-24"
-  closing: null
+  closing: "1937-01-30"
 counts:
   previews: null
   performances: 300
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1936-03-24"
-      end: null
+      end: "1937-01-30"
       note: null
   pre_broadway:
     flagged: false
@@ -219,6 +219,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pittaluga"
+      performer: "Thomas Gomez"
+      person_id: "104488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Signor Rossi"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Cherry"
+      performer: "Winston Ross"
+      person_id: "112046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gilmore Bush"
+      person_id: "40572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joseph Della Malva"
+      person_id: "pbp-josephdellamalva"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,14 +262,29 @@ people:
       role: "director"
       name: "Bretaigne Windust"
       person_id: "12773"
+    - department: "direction"
+      role: "Director"
+      name: "Bretaigne Windust"
+      person_id: "12773"
+    - department: "direction"
+      role: "Dance Director"
+      name: "Morgan Lewis"
+      person_id: "81801"
     - department: "design"
       role: "scenic designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Scenic Design"
       name: "Lee Simonson"
       person_id: "65733"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
       name: "George Greenberg"
@@ -242,8 +292,25 @@ people:
     - role: "assistant stage manager"
       name: "Tomasso Tittoni"
       person_id: "105694"
+    - role: "Stage Manager"
+      name: "George Greenberg"
+      person_id: "38809"
+    - role: "Assistant Stage Manager"
+      name: "LeRoi Operti"
+      person_id: "65446"
+    - role: "Assistant Stage Manager"
+      name: "Tomasso Tittoni"
+      person_id: "105694"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Georgio Monteverdi"
+      person_id: "pbp-georgiomonteverdi"
+      character: "1st Officer"
+    - role: "Replacement Performer"
+      name: "John Allen"
+      person_id: "56762"
+      character: "3rd Officer"
 box_office:
   source: null
   first_week: null
@@ -276,7 +343,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -301,7 +367,7 @@ sources:
 
 # Idiot's Delight
 
-*Play · opened 24 March 1936 at the Shubert Theatre (Broadway), New York*
+*Play · opened 24 March 1936 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -313,12 +379,13 @@ Idiot's Delight is a 1936 Pulitzer-Prize-winning play written by American playwr
 | --- | --- |
 | Opened | 1936-03-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-01-30 |
 | Performances | 300 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -347,20 +414,32 @@ No pre-Broadway engagement recorded.
 | Harry Van | Alfred Lunt |
 | Irene | Lynn Fontanne |
 | Major | Murry O'Neill |
+| Mr. Cherry | Winston Ross |
 | Mr. Cherry | Bretaigne Windust |
 | Mrs. Cherry | Jean MacIntyre |
+| Pittaluga | Thomas Gomez |
 | Pittaluga | S Thomas Gomez |
 | Quillery | Richard Whorf |
 | Shirley | Jacqueline Paige |
 | Signor Palota | Stephen Sandes |
 | Signor Rossi | Le Roi Operti |
+| Signor Rossi | LeRoi Operti |
 | Signora Rossi | Ernestine De Becker |
+| Unnamed role | Gilmore Bush |
+| Unnamed role | Joseph Della Malva |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Officer | Georgio Monteverdi | Replacement Performer |
+| 3rd Officer | John Allen | Replacement Performer |
 
 ## Music
 
@@ -370,18 +449,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Director | Morgan Lewis |
+| Director | Bretaigne Windust |
 | director | Bretaigne Windust |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lawrence Farrell |
+| Producer | The Theatre Guild |
 | company manager | Lawrence Farrell |
 | producer | Guild |
 
@@ -389,6 +473,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | LeRoi Operti, Tomasso Tittoni |
+| Stage Manager | George Greenberg |
 | assistant stage manager | Tomasso Tittoni |
 | stage manager | George Greenberg |
 
@@ -400,6 +486,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musician | Gerald Kunz, Joseph Knopf, Max Rich |
+| Production Supervisor | Alfred Lunt, Lynn Fontanne |
+| Writer | Robert E Sherwood |
 | musician | Max Rich |
 | playwright | Robert E Sherwood |
 | production supervisor | Alfred Lunt |
@@ -424,7 +513,6 @@ The play takes place in the Hotel Monte Gabriel in the Italian Alps during 24 ho
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

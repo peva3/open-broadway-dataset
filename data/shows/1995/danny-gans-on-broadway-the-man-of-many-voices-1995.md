@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-10-27"
   opening: "1995-11-08"
   closing: "1995-11-12"
 counts:
-  previews: null
+  previews: 11
   performances: 6
   intermissions: 0
 runtime_minutes: null
@@ -49,10 +49,33 @@ people:
       role: "sound designer"
       name: "Tom Nicks"
       person_id: "105535"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Featherstone"
+      person_id: "pbp-johnfeatherstone"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Fred Irish"
+      person_id: "pbp-fredirish"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Norm Schwab"
+      person_id: "85264"
+    - department: "design"
+      role: "Sound Design"
+      name: "On Stage Audio"
+      person_id: "pbp-onstageaudio"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Nicks"
+      person_id: "105535"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Nederlander Organization"
+      person_id: "103852"
   crew: []
   orchestra:
     - instrument: "keyboards, vocals"
@@ -64,6 +87,18 @@ people:
       person_id: "91411"
       chair: null
     - instrument: "keyboards, guitar, vocals"
+      performer: "Tim Manfredi"
+      person_id: "104967"
+      chair: null
+    - instrument: "Drums, Vocals"
+      performer: "Raphael Erardy"
+      person_id: "91411"
+      chair: null
+    - instrument: "Keyboards, Vocals"
+      performer: "Pat Caddick"
+      person_id: "86770"
+      chair: null
+    - instrument: "Keyboards/Guitar, Vocals"
       performer: "Tim Manfredi"
       person_id: "104967"
       chair: null
@@ -110,7 +145,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -139,7 +173,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1995-11-08 |
-| Previewed from | — |
+| Previewed from | 1995-10-27 |
+| Previews | 11 |
 | Closed | 1995-11-12 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -163,6 +198,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -175,6 +214,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Fred Irish, John Featherstone, Norm Schwab |
+| Sound Design | On Stage Audio, Tom Nicks |
 | lighting designer | Norm Schwab |
 | sound designer | Tom Nicks |
 
@@ -182,6 +223,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Company Manager | Steven M Levy |
+| General Manager | Leo K Cohen |
+| General Press Representative | The Pete Sanders Group |
+| Press Representative | Glenna Freedman, Michael Hartman, Pete Sanders |
+| Producer | The Nederlander Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Steven M Levy |
 | general manager | Leo K Cohen |
@@ -196,6 +243,9 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Drums, Vocals | Raphael Erardy |
+| Keyboards, Vocals | Pat Caddick |
+| Keyboards/Guitar, Vocals | Tim Manfredi |
 | drums, vocals | Raphael Erardy |
 | keyboards, guitar, vocals | Tim Manfredi |
 | keyboards, vocals | Pat Caddick |
@@ -204,6 +254,8 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Carol Rosegg |
+| Production Supervisor | Chip Lightman |
 | production supervisor | Chip Lightman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -238,7 +290,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

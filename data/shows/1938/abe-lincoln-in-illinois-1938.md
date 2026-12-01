@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-10-15"
-  closing: null
+  closing: "1939-11-25"
 counts:
   previews: null
   performances: 472
@@ -22,7 +22,7 @@ venues:
     - name: "Plymouth Theatre"
       city: "New York"
       start: "1938-10-15"
-      end: null
+      end: "1939-11-25"
       note: null
   pre_broadway:
     flagged: false
@@ -366,6 +366,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Richard Gaines"
+      person_id: "92746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bab; Cavalry Captain; Militia Captain"
+      performer: "Everett Charlton"
+      person_id: "33058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donner; Feargus"
+      performer: "David Clarke"
+      person_id: "21619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jed; Trum Cogdal"
+      performer: "Harry Levian"
+      person_id: "44177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jasp; Phil"
+      performer: "Kevin Mccarthy"
+      person_id: "99437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Gale"
+      performer: "Howard Sherman"
+      person_id: "pbp-howardsherman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judith; The Lincolns' Maid"
+      performer: "Iris Whitney"
+      person_id: "48642"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -374,14 +423,25 @@ people:
       role: "director (staging)"
       name: "Elmer Rice"
       person_id: "30168"
+    - department: "direction"
+      role: "Staging"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "design"
       role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "stage manager"
       name: "Elmer Brown"
@@ -389,67 +449,135 @@ people:
     - role: "assistant stage manager"
       name: "John Triggs"
       person_id: "58698"
+    - role: "Stage Manager"
+      name: "Elmer Brown"
+      person_id: "30147"
+    - role: "Assistant Stage Manager"
+      name: "John Triggs"
+      person_id: "58698"
+    - role: "Stage Manager"
+      name: "Glenn Coulter"
+      person_id: "40959"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Iris Whitney"
+      person_id: "48642"
+      character: "Aggie Gale; The Edwards' Maid"
+    - role: "Replacement Performer"
+      name: "William Norton"
+      person_id: "111248"
+      character: "Ben Mattling"
+    - role: "Replacement Performer"
+      name: "Thomas Daly"
+      person_id: "104414"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jesse Wynne"
+      person_id: "55144"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Peter Flint"
+      person_id: "89146"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Richard Ross"
+      person_id: "93097"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "David Stevenson"
+      person_id: "pbp-davidstevenson"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "John Corington"
+      person_id: "pbp-johncorington"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Louis Marsh"
+      person_id: "pbp-louismarsh"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Margaret Stallings"
+      person_id: "pbp-margaretstallings"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ted Kral"
+      person_id: "pbp-tedkral"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Robert Fitzsimmons"
+      person_id: "94104"
+      character: "Feargus"
+    - role: "Replacement Performer"
+      name: "Robert Porterfield"
+      person_id: "94676"
+      character: "Jack Armstrong"
+    - role: "Replacement Performer"
+      name: "Wardell Jennings"
+      person_id: "109451"
+      character: "Jasp"
+    - role: "Replacement Performer"
+      name: "Conway Washburn"
+      person_id: "19657"
+      character: "Jed; Trum Cogdal"
+    - role: "Replacement Performer"
+      name: "Grandon Rhodes"
+      person_id: "41797"
+      character: "Joshua Speed"
+    - role: "Replacement Performer"
+      name: "Lewis L Russell"
+      person_id: "67036"
+      character: "Judge Bowling Green"
+    - role: "Replacement Performer"
+      name: "Edward Downes"
+      person_id: "27823"
+      character: "Kavanaugh"
+    - role: "Replacement Performer"
+      name: "Joanna Roos"
+      person_id: "56102"
+      character: "Mary Todd"
+    - role: "Replacement Performer"
+      name: "Marion Rooney"
+      person_id: "74186"
+      character: "Nancy Green"
+    - role: "Replacement Performer"
+      name: "Mary Michael"
+      person_id: "76114"
+      character: "Nancy Green"
+    - role: "Replacement Performer"
+      name: "Paul Nevens"
+      person_id: "87871"
+      character: "Robert Lincoln"
+    - role: "Replacement Performer"
+      name: "Fred Herrick"
+      person_id: "36447"
+      character: "Seth Gale"
+    - role: "Replacement Performer"
+      name: "James Moore"
+      person_id: "51931"
+      character: "Sturveson"
+    - role: "Replacement Performer"
+      name: "Augusta Dabney"
+      person_id: "7685"
+      character: "The Edwards' Maid"
+    - role: "Replacement Performer"
+      name: "Anne Stevenson"
+      person_id: "5921"
+      character: "The Lincolns' Maid"
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1993-11-07"
-  last_week: "1994-01-02"
-  weeks: 9
-  total_gross: 1334845
-  total_attendance: 56646
-  total_performances: 40
-  average_ticket: 23.56
-  average_capacity_pct: 78.0
-  best_week: "1994-01-02"
-  best_week_gross: 342411
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1993-11-07"
-      gross: 59648
-      attendance: 3556
-      capacity_pct: 81.78
-      performances: 0
-    - week: "1993-11-14"
-      gross: 100053
-      attendance: 5944
-      capacity_pct: 78.12
-      performances: 0
-    - week: "1993-11-21"
-      gross: 116510
-      attendance: 6956
-      capacity_pct: 79.99
-      performances: 0
-    - week: "1993-11-28"
-      gross: 110551
-      attendance: 5418
-      capacity_pct: 62.3
-      performances: 0
-    - week: "1993-12-05"
-      gross: 125236
-      attendance: 6161
-      capacity_pct: 70.85
-      performances: 8
-    - week: "1993-12-12"
-      gross: 161537
-      attendance: 7642
-      capacity_pct: 87.88
-      performances: 8
-    - week: "1993-12-19"
-      gross: 163914
-      attendance: 7492
-      capacity_pct: 86.15
-      performances: 8
-    - week: "1993-12-26"
-      gross: 154985
-      attendance: 6046
-      capacity_pct: 69.53
-      performances: 8
-    - week: "1994-01-02"
-      gross: 342411
-      attendance: 7431
-      capacity_pct: 85.45
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Abe Lincoln in Illinois (play)"
   url: "https://en.wikipedia.org/wiki/Abe_Lincoln_in_Illinois_%28play%29"
@@ -466,11 +594,12 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -488,9 +617,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Abe Lincoln in Illinois
@@ -507,12 +633,13 @@ Abe Lincoln in Illinois is a play written by the American playwright Robert E. S
 | --- | --- |
 | Opened | 1938-10-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-11-25 |
 | Performances | 472 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Plymouth Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -525,9 +652,11 @@ No pre-Broadway engagement recorded.
 | Abe Lincoln | Raymond Massey |
 | Aggie Gale | Marion Rooney |
 | Ann Rutledge | Adele Longmire |
+| Bab; Cavalry Captain; Militia Captain | Everett Charlton |
 | Barrick | John Gerard |
 | Ben Mattling | George Christie |
 | Crimmin | Frank Tweddell |
+| Donner; Feargus | David Clarke |
 | Elizabeth Edwards | May Collins |
 | Ensemble | Bette Benfield |
 | Ensemble | Walter Kapp |
@@ -551,9 +680,13 @@ No pre-Broadway engagement recorded.
 | Gobey | Hubert Brown |
 | Jack Armstrong | Howard Da Silva |
 | Jasp | Kevin McCarthy |
+| Jasp; Phil | Kevin Mccarthy |
 | Jed | Harry Levian |
+| Jed; Trum Cogdal | Harry Levian |
+| Jimmy Gale | Howard Sherman |
 | Joshua Speed | Calvin Thomas |
 | Judge Bowling Green | Arthur Griffin |
+| Judith; The Lincolns' Maid | Iris Whitney |
 | Kavanaugh | Glenn Coulter |
 | Mary Todd | Muriel Kirkland |
 | Mentor Graham | Frank Andrews |
@@ -568,6 +701,7 @@ No pre-Broadway engagement recorded.
 | Tad Lincoln | Lloyd Barry |
 | The Edwards' Maid | Dorothy Allan |
 | The Lincolns' Maid | Iris Whitney |
+| Unnamed role | Richard Gaines |
 | William Herndon | Wendell K Phillips |
 | Willie Lincoln | Lex Parrish |
 
@@ -577,6 +711,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aggie Gale; The Edwards' Maid | Iris Whitney | Replacement Performer |
+| Ben Mattling | William Norton | Replacement Performer |
+| Ensemble | Thomas Daly | Replacement Performer |
+| Ensemble | Jesse Wynne | Replacement Performer |
+| Ensemble | Peter Flint | Replacement Performer |
+| Ensemble | Richard Ross | Replacement Performer |
+| Ensemble | David Stevenson | Replacement Performer |
+| Ensemble | John Corington | Replacement Performer |
+| Ensemble | Louis Marsh | Replacement Performer |
+| Ensemble | Margaret Stallings | Replacement Performer |
+| Ensemble | Ted Kral | Replacement Performer |
+| Feargus | Robert Fitzsimmons | Replacement Performer |
+| Jack Armstrong | Robert Porterfield | Replacement Performer |
+| Jasp | Wardell Jennings | Replacement Performer |
+| Jed; Trum Cogdal | Conway Washburn | Replacement Performer |
+| Joshua Speed | Grandon Rhodes | Replacement Performer |
+| Judge Bowling Green | Lewis L Russell | Replacement Performer |
+| Kavanaugh | Edward Downes | Replacement Performer |
+| Mary Todd | Joanna Roos | Replacement Performer |
+| Nancy Green | Marion Rooney | Replacement Performer |
+| Nancy Green | Mary Michael | Replacement Performer |
+| Robert Lincoln | Paul Nevens | Replacement Performer |
+| Seth Gale | Fred Herrick | Replacement Performer |
+| Sturveson | James Moore | Replacement Performer |
+| The Edwards' Maid | Augusta Dabney | Replacement Performer |
+| The Lincolns' Maid | Anne Stevenson | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -585,18 +750,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Elmer Rice |
 | director (staging) | Elmer Rice |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Casting | Jane Broder |
+| Press Representative | Phil Stevenson, William Fields |
+| Producer | The Playwrights' Company |
 | business manager | Victor Samrock |
 | casting | Jane Broder |
 | press representative | Phil Stevenson |
@@ -606,6 +777,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Triggs |
+| Stage Manager | Elmer Brown, Glenn Coulter |
 | assistant stage manager | John Triggs |
 | stage manager | Elmer Brown |
 
@@ -617,26 +790,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Robert E Sherwood |
 | assistant to mr. rice | Paul C Krebs |
 | music | George Fischoff |
 | theatre owner / operator | Plymouth Theatre Corporation |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 9 |
-| First report | 1993-11-07 |
-| Last report | 1994-01-02 |
-| Total gross | $1,334,845 |
-| Paid attendance | 56,646 |
-| Reported performances | 40 |
-| Average ticket | $23.56 |
-| Average capacity | 78.0% |
-| Best week | 1994-01-02 · $342,411 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -652,19 +813,18 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Abe Lincoln in Illinois (play)](https://en.wikipedia.org/wiki/Abe_Lincoln_in_Illinois_%28play%29) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

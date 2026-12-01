@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2012-10-13"
   opening: "2012-11-15"
   closing: "2012-12-09"
 counts:
-  previews: null
+  previews: 31
   performances: 29
   intermissions: 0
 runtime_minutes: null
@@ -184,7 +184,136 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "James Kennedy/Brother Bob"
+      performer: "George Hearn"
+      person_id: "38879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Semple/David Hutton"
+      performer: "Edward Watts"
+      person_id: "28377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold McPherson/Kenneth Ormiston"
+      performer: "Andrew Samonsky"
+      person_id: "4792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mayor Cryer; William Randolph Hearst; Boxing Ring Announcer"
+      performer: "Joseph Dellger"
+      person_id: "59538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Asa Keyes"
+      performer: "Benjamin Howes"
+      person_id: "9411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Louella Parsons"
+      performer: "Elizabeth Ward Land"
+      person_id: "29794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Peggy Rae Wharton"
+      performer: "Alison Luff"
+      person_id: "3599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Charlie Chaplin; Boxer"
+      performer: "Sam Strasfeld"
+      person_id: "98211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Eve; Myrtle"
+      performer: "Billie Wildrick"
+      person_id: "11434"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Robert Semple/David Hutton"
+      performer: "Corey Greenan"
+      person_id: "19746"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Karen Hyland"
+      person_id: "61791"
+      covers: null
+      start: null
+      end: null
+    - character: "Aimee Semple McPherson"
+      performer: "Alison Luff"
+      person_id: "3599"
+      covers: null
+      start: null
+      end: null
+    - character: "Aimee Semple McPherson"
+      performer: "Billie Wildrick"
+      person_id: "11434"
+      covers: null
+      start: null
+      end: null
+    - character: "James Kennedy/Brother Bob"
+      performer: "Joseph Dellger"
+      person_id: "59538"
+      covers: null
+      start: null
+      end: null
+    - character: "James Kennedy/Brother Bob"
+      performer: "Matt Wolfe"
+      person_id: "76644"
+      covers: null
+      start: null
+      end: null
+    - character: "Minnie Kennedy"
+      performer: "Elizabeth Ward Land"
+      person_id: "29794"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert Semple/David Hutton; Harold McPherson/Kenneth Ormiston"
+      performer: "Nick Cartell"
+      person_id: "84648"
+      covers: null
+      start: null
+      end: null
+    - character: "Emma Jo Schaeffer"
+      performer: "Erica Dorfler"
+      person_id: "31294"
+      covers: null
+      start: null
+      end: null
+    - character: "Emma Jo Schaeffer"
+      performer: "Dan'yelle Williamson"
+      person_id: "20777"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold McPherson/Kenneth Ormiston"
+      performer: "Benjamin Howes"
+      person_id: "9411"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -200,6 +329,34 @@ people:
       role: "musical director"
       name: "Joel Fram"
       person_id: "56577"
+    - department: "music"
+      role: "Conductor"
+      name: "Joel Fram"
+      person_id: "56577"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Alvin Hough Jr."
+      person_id: "4097"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Matthew Antonio Perri"
+      person_id: "pbp-matthewantonioperri"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Joel Fram"
+      person_id: "56577"
+    - department: "music"
+      role: "Dance and Incidental Music Arrangements"
+      name: "Sam Davis"
+      person_id: "98068"
+    - department: "music"
+      role: "Additional Vocal Arrangements"
+      name: "Paul Raiman"
+      person_id: "87927"
     - department: "direction"
       role: "director"
       name: "David Armstrong"
@@ -208,6 +365,34 @@ people:
       role: "choreographer"
       name: "Lorin Latarro"
       person_id: "68668"
+    - department: "direction"
+      role: "Director"
+      name: "David Armstrong"
+      person_id: "21501"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lorin Latarro"
+      person_id: "68668"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Stephen Sposito"
+      person_id: "101407"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Barrett Martin"
+      person_id: "8494"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Paul McGill"
+      person_id: "87830"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Ron Piretti"
+      person_id: "95673"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Thomas Mygatt"
+      person_id: "pbp-thomasmygatt"
     - department: "design"
       role: "costume designer"
       name: "Gregory A Poplyk"
@@ -224,6 +409,78 @@ people:
       role: "scenic designer"
       name: "Walt Spangler"
       person_id: "108898"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Walt Spangler"
+      person_id: "108898"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gregory A Poplyk"
+      person_id: "41944"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ken Travis"
+      person_id: "63239"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sara Jean Tosetti"
+      person_id: "98633"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Peter Hoerburger"
+      person_id: "89225"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Melissa Shakun"
+      person_id: "78116"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sarah Cubbage"
+      person_id: "98709"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Justin Hall"
+      person_id: "61571"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Katie Irish"
+      person_id: "62761"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Aaron Mastin"
+      person_id: "pbp-aaronmastin"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Assistant Wig Designer"
+      name: "Edward J Wilson"
+      person_id: "28014"
+    - department: "design"
+      role: "Assistant Make-up Designer"
+      name: "Robert Amodeo"
+      person_id: "93692"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -234,8 +491,92 @@ people:
     - role: "producer"
       name: "The Stand Up Group"
       person_id: "103923"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Betsy &amp; Dick DeVos"
+      person_id: "pbp-betsyampdickdevos"
+    - role: "Producer"
+      name: "Foursquare Foundation"
+      person_id: "pbp-foursquarefoundation"
+    - role: "Producer"
+      name: "Cantinas Ranch Foundation"
+      person_id: "pbp-cantinasranchfoundation"
+    - role: "Producer"
+      name: "The Stand Up Group"
+      person_id: "103923"
+    - role: "Executive Producer"
+      name: "Jeffrey Finn"
+      person_id: "54293"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Amber White"
+      person_id: "pbp-amberwhite"
+    - role: "Stage Manager"
+      name: "Kevin Bertolacci"
+      person_id: "63593"
+    - role: "Assistant Stage Manager"
+      name: "Libby Unsworth"
+      person_id: "pbp-libbyunsworth"
+  orchestra:
+    - instrument: "Keyboard 1"
+      performer: "Alvin Hough Jr."
+      person_id: "4097"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Matthew Antonio Perri"
+      person_id: "pbp-matthewantonioperri"
+      chair: null
+    - instrument: "Bass"
+      performer: "Brian Hamm"
+      person_id: "12865"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Jennifer Wharton"
+      person_id: "54628"
+      chair: null
+    - instrument: "Cello"
+      performer: "Summer Boggess"
+      person_id: "101984"
+      chair: null
+    - instrument: "Drums"
+      performer: "Steve Bartosik"
+      person_id: "101478"
+      chair: null
+    - instrument: "French Horn"
+      performer: "William De Vos"
+      person_id: "110484"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Billy Miller"
+      person_id: "11581"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Vito Chiavuzzo"
+      person_id: "pbp-vitochiavuzzo"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Greg Thymius"
+      person_id: "41918"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Jacqueline Henderson"
+      person_id: "50959"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Matthew Peterson"
+      person_id: "76753"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jeff Wilfore"
+      person_id: "pbp-jeffwilfore"
+      chair: null
+    - instrument: "Violin"
+      performer: "Hiroko Taguchi"
+      person_id: "47090"
+      chair: null
+    - instrument: "Keyboard Programming"
+      performer: "Synthlink LLC"
+      person_id: "pbp-synthlinkllc"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -325,13 +666,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -369,7 +705,8 @@ Scandalous: The Life and Trials of Aimee Semple McPherson is a musical with a bo
 | Field | Value |
 | --- | --- |
 | Opened | 2012-11-15 |
-| Previewed from | — |
+| Previewed from | 2012-10-13 |
+| Previews | 31 |
 | Closed | 2012-12-09 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -405,19 +742,51 @@ No pre-Broadway engagement recorded.
 | Ensemble | Nick Cartell |
 | Ensemble | Benjamin Howes |
 | Ensemble | Sam Strasfeld |
+| Ensemble; Asa Keyes | Benjamin Howes |
+| Ensemble; Charlie Chaplin; Boxer | Sam Strasfeld |
+| Ensemble; Eve; Myrtle | Billie Wildrick |
+| Ensemble; Louella Parsons | Elizabeth Ward Land |
+| Ensemble; Mayor Cryer; William Randolph Hearst; Boxing Ring Announcer | Joseph Dellger |
+| Ensemble; Peggy Rae Wharton | Alison Luff |
+| Harold McPherson/Kenneth Ormiston | Andrew Samonsky |
+| James Kennedy/Brother Bob | George Hearn |
 | Minnie Kennedy | Candy Buckley |
 | Robert Semple | Edward Watts |
+| Robert Semple/David Hutton | Edward Watts |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aimee Semple McPherson | Billie Wildrick | Understudy/Swing |
+| Aimee Semple McPherson | Alison Luff | Understudy/Swing |
+| Emma Jo Schaeffer | Dan'yelle Williamson | Understudy/Swing |
+| Emma Jo Schaeffer | Erica Dorfler | Understudy/Swing |
+| Harold McPherson/Kenneth Ormiston | Benjamin Howes | Understudy/Swing |
+| James Kennedy/Brother Bob | Joseph Dellger | Understudy/Swing |
+| James Kennedy/Brother Bob | Matt Wolfe | Understudy/Swing |
+| Minnie Kennedy | Elizabeth Ward Land | Understudy/Swing |
+| Robert Semple/David Hutton; Harold McPherson/Kenneth Ormiston | Nick Cartell | Understudy/Swing |
+| Swing | Karen Hyland | Understudy/Swing |
+| Swing; Robert Semple/David Hutton | Corey Greenan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Vocal Arrangements | Paul Raiman |
+| Assistant Conductor | Matthew Antonio Perri |
+| Associate Conductor | Alvin Hough Jr. |
+| Conductor | Joel Fram |
+| Dance and Incidental Music Arrangements | Sam Davis |
+| Orchestrations | Bruce Coughlin |
+| Vocal Arrangements | Joel Fram |
 | composer | David Pomeranz |
 | musical director | Joel Fram |
 | orchestrator | Bruce Coughlin |
@@ -426,6 +795,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Choreographer | Paul McGill |
+| Associate Choreographer | Barrett Martin |
+| Associate Director | Stephen Sposito |
+| Choreographer | Lorin Latarro |
+| Director | David Armstrong |
+| Fight Director | Ron Piretti |
+| Marketing Director | Thomas Mygatt |
 | choreographer | Lorin Latarro |
 | director | David Armstrong |
 
@@ -433,6 +809,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Aaron Mastin, Justin Hall, Katie Irish, Sarah Cubbage |
+| Assistant Lighting Designer | Craig Stelzenmuller |
+| Assistant Make-up Designer | Robert Amodeo |
+| Assistant Scenic Designer | Melissa Shakun |
+| Assistant Wig Designer | Edward J Wilson |
+| Associate Costume Designer | Sara Jean Tosetti |
+| Associate Lighting Designer | Aaron Spivey, Peter Hoerburger |
+| Associate Sound Designer | Tony Smolenski IV |
+| Costume Design | Gregory A Poplyk |
+| Hair Design | Paul Huntley |
+| Lighting Design | Natasha Katz |
+| Make-up Design | Angelina Avallone |
+| Scenic Design | Walt Spangler |
+| Sound Design | Ken Travis |
 | costume designer | Gregory A Poplyk |
 | lighting designer | Natasha Katz |
 | scenic designer | Walt Spangler |
@@ -442,22 +832,62 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Daniel Hoyos |
+| Casting | The TRC Company |
+| Company Manager | Cathy Kwon |
+| Executive Producer | Jeffrey Finn |
+| Marketing | Anne Rippey, Type A Marketing |
+| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, The Publicity Office |
+| Producer | Betsy &amp; Dick DeVos, Cantinas Ranch Foundation, Foursquare Foundation, The Stand Up Group |
 | executive producer | Jeffrey Finn |
 | producer | The Stand Up Group |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Libby Unsworth |
+| Production Stage Manager | Amber White |
+| Stage Manager | Kevin Bertolacci |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Brian Hamm |
+| Bass Trombone | Jennifer Wharton |
+| Cello | Summer Boggess |
+| Drums | Steve Bartosik |
+| French Horn | William De Vos |
+| Keyboard 1 | Alvin Hough Jr. |
+| Keyboard 2 | Matthew Antonio Perri |
+| Keyboard Programming | Synthlink LLC |
+| Percussion | Billy Miller |
+| Reeds | Greg Thymius, Jacqueline Henderson, Vito Chiavuzzo |
+| Trumpet | Jeff Wilfore, Matthew Peterson |
+| Violin | Hiroko Taguchi |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Music | Kathie Lee Gifford |
+| Book | Kathie Lee Gifford |
+| Dance Captain | Karen Hyland |
+| Dialect Coach | Stephen Gabis |
+| Digital Outreach & Website | Serino Coyne |
+| General Management | Foresight Theatrical, Mark Shacket |
+| Lyrics | Kathie Lee Gifford |
+| Music | David Friedman, David Pomeranz |
+| Music Coordinator | Howard Joines |
+| Music Copying | Kaye Houston Music |
+| Music Direction | Joel Fram |
+| Original Production | Signature Theatre |
+| Produced in Association with | The 5th Avenue Theatre |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Jeremy Daniel |
 | bookwriter | Kathie Lee Gifford |
 
 ## Box Office
@@ -497,15 +927,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

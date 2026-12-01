@@ -122,8 +122,16 @@ people:
       role: "director"
       name: "Elmer Rice"
       person_id: "30168"
+    - department: "direction"
+      role: "Director"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "design"
       role: "scenic designer"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Scenic Design"
       name: "Lester Polakov"
       person_id: "66863"
   producers:
@@ -135,6 +143,12 @@ people:
       name: "David Clive"
       person_id: "21622"
     - role: "assistant stage manager"
+      name: "Phillip Pruneau"
+      person_id: "89930"
+    - role: "Stage Manager"
+      name: "David Clive"
+      person_id: "21622"
+    - role: "Assistant Stage Manager"
       name: "Phillip Pruneau"
       person_id: "89930"
   orchestra: []
@@ -200,6 +214,7 @@ sources:
 | --- | --- |
 | Opened | 1954-02-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-03-13 |
 | Performances | 30 |
 | Intermissions | 0 |
@@ -234,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,18 +261,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elmer Rice |
 | director | Elmer Rice |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lester Polakov |
 | scenic designer | Lester Polakov |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | John L Toohey, Walter Alford |
+| Company Manager | George Oshrin |
+| General Manager | Victor Samrock |
+| Press Representative | William Fields |
 | associate press representative | John L Toohey |
 | company manager | George Oshrin |
 | general manager | Victor Samrock |
@@ -264,6 +289,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Phillip Pruneau |
+| Stage Manager | David Clive |
 | assistant stage manager | Phillip Pruneau |
 | stage manager | David Clive |
 
@@ -275,6 +302,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by The Playwrights' Company (Maxwell Anderson; S.N. Behrman; Elmer Rice; Robert E. Sherwood; Sidney Howard) | Elmer Rice |
+| Writer | Elmer Rice |
 | playwright | Elmer Rice |
 | production assistant | Malcolm Wells |
 

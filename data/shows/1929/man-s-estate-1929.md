@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-04-01"
-  closing: null
+  closing: "1929-05-18"
 counts:
   previews: null
   performances: 48
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1929-04-01"
-      end: null
+      end: "1929-05-18"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "William P. Jordan"
+      performer: "Dudley Digges"
+      person_id: "82681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph Jordan"
+      performer: "Edward M Favor"
+      person_id: "28096"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,10 +122,17 @@ people:
       role: "director (staging)"
       name: "Dudley Digges"
       person_id: "25879"
+    - department: "direction"
+      role: "Staging"
+      name: "Dudley Digges"
+      person_id: "82681"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -148,7 +169,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +198,13 @@ sources:
 | --- | --- |
 | Opened | 1929-04-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-05-18 |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -199,9 +220,11 @@ No pre-Broadway engagement recorded.
 | Emily Bender | Armina Marshall |
 | Jerry Jordan | Earle Larimore |
 | Joseph Jordan | Edward Favor |
+| Joseph Jordan | Edward M Favor |
 | Minnie Jordan | Elizabeth Patterson |
 | Rev. Dr. Eustace Potter | Louis Veda |
 | Sesaly Blaine | Margalo Gillmore |
+| William P. Jordan | Dudley Digges |
 | William P. Jordan | Dudley Digges |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -209,6 +232,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -218,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Dudley Digges |
 | director (staging) | Dudley Digges |
 
 ## Design
@@ -228,6 +256,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -242,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Beatrice Blackmar, Bruce Gould |
 | playwright | Bruce Gould |
 
 ## Box Office
@@ -262,7 +292,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

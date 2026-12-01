@@ -86,12 +86,51 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chloe; Fusima; The Serpent"
+      performer: "Valerie Bettis"
+      person_id: "106579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cain; Strephon"
+      performer: "Richard Easton"
+      person_id: "92686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eve; Mrs. Lutestring, the Domestic Minister; The Parlor Maid; Zoo"
+      performer: "Faye Emerson"
+      person_id: "33550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adam; Reverend William Haslam; The Archbishop of York; The He-Ancient; Zozim"
+      performer: "Tyrone Power"
+      person_id: "pbp-tyronepower"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barnabas, the Accountant General; Conrad Barnabas; The Elderly Gentleman"
+      performer: "Arthur Treacher"
+      person_id: "7352"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "direction"
+      role: "Director"
       name: "Margaret Webster"
       person_id: "72713"
     - department: "design"
@@ -106,6 +145,18 @@ people:
       role: "costume designer"
       name: "Patricia Zipprodt"
       person_id: "87134"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
   producers:
     - role: "producer (in association with)"
       name: "Arnold Moss"
@@ -113,6 +164,9 @@ people:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "production stage manager"
       name: "Marshall Young"
@@ -120,6 +174,15 @@ people:
     - role: "stage manager"
       name: "William Ball"
       person_id: "110220"
+    - role: "Production Stage Manager"
+      name: "Marshall Young"
+      person_id: "75011"
+    - role: "Stage Manager"
+      name: "William Ball"
+      person_id: "110220"
+    - role: "Stage Manager"
+      name: "M'el Dowd"
+      person_id: "70546"
   orchestra: []
   replacements: []
 box_office:
@@ -191,6 +254,7 @@ All were written during 1918 to 1920 and published simultaneously by Constable (
 | --- | --- |
 | Opened | 1958-03-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-04-19 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -207,9 +271,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adam | Tyrone Power Jr. |
+| Adam; Reverend William Haslam; The Archbishop of York; The He-Ancient; Zozim | Tyrone Power |
+| Barnabas, the Accountant General; Conrad Barnabas; The Elderly Gentleman | Arthur Treacher |
 | Bernard Shaw | Arnold Moss |
 | Cain | Richard Easton |
+| Cain; Strephon | Richard Easton |
+| Chloe; Fusima; The Serpent | Valerie Bettis |
 | Conrad Barnabas | Arthur Treacher |
+| Eve; Mrs. Lutestring, the Domestic Minister; The Parlor Maid; Zoo | Faye Emerson |
 | Fusima | Valerie Bettis |
 | Lilith | M'el Dowd |
 | The Newly-Born | Deirdre Owen |
@@ -221,6 +290,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -229,12 +302,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Margaret Webster |
 | director | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Lighting Design | Marvin Reiss |
+| Scenic Design | Marvin Reiss |
 | costume designer | Patricia Zipprodt |
 | scenic designer | Marvin Reiss |
 | special effects designer | Otto Luening |
@@ -243,6 +320,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Paul Groll |
+| Press Representative | Bernard Simon, Irvin Dorfman, Nat N Dorfman |
+| Producer | The Theatre Guild |
 | press representative | Bernard Simon |
 | producer | Guild |
 | producer (in association with) | Arnold Moss |
@@ -251,6 +331,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Marshall Young |
+| Stage Manager | M'el Dowd, William Ball |
 | production stage manager | Marshall Young |
 | stage manager | William Ball |
 
@@ -262,6 +344,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Electronic Effects Created by | Vladimir Ussachevsky |
+| New Two-act version by | Arnold Moss |
+| Produced in association with | Arnold Moss |
+| Special Effects | Otto Luening |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 
 ## Box Office

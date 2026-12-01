@@ -7,26 +7,26 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "never-opened"
+status: "closed"
 dates:
   preview_start: null
   opening: null
-  closing: null
+  closing: "2025-07-27"
 counts:
   previews: null
-  performances: 0
+  performances: 109
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Todd Haimes Theatre"
+      city: "New York"
+      start: null
+      end: "2025-07-27"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Bucks County Playhouse"
-        city: "New Hope, PA"
-        start: null
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast: []
@@ -64,25 +64,36 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2025-best-revival-of-a-musical-03"
+    award: "tony"
+    year: 2025
+    category: "Best Revival of a Musical"
+    result: "nominated"
+    recipient: "Pirates! The Penzance Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Pirates! The Penzance Musical"
+    production_ids:
+      - "bway-8350"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
 source_material:
   work: null
   author: null
 adaptations: []
 recordings: []
 flags:
-  - "never-opened"
   - "missing-opening-date"
-  - "non-new-york-venue"
   - "no-cast"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No opening date in the seed source."
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -91,8 +102,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -101,11 +110,14 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Pirate
 
-*Original musical · opened date unknown at the Bucks County Playhouse, New Hope, PA*
+*Original musical · opened date unknown at the Todd Haimes Theatre, New York*
 
 ## Run
 
@@ -113,20 +125,17 @@ sources:
 | --- | --- |
 | Opened | unknown |
 | Previewed from | — |
-| Closed | open-ended |
-| Performances | unknown |
+| Previews | unknown |
+| Closed | 2025-07-27 |
+| Performances | 109 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | never-opened |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Todd Haimes Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Bucks County Playhouse | New Hope, PA | — | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -135,6 +144,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -172,7 +185,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2025 | Best Revival of a Musical | Pirates! The Penzance Musical | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -185,9 +204,7 @@ No plot summary recorded.
 ## Data Gaps
 
 - No opening date in the seed source.
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
@@ -196,11 +213,10 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `never-opened`, `missing-opening-date`, `non-new-york-venue`, `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `missing-opening-date`, `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

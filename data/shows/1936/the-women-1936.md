@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-12-26"
-  closing: null
+  closing: "1938-07-01"
 counts:
   previews: null
   performances: 657
@@ -22,7 +22,7 @@ venues:
     - name: "Ethel Barrymore Theatre"
       city: "New York"
       start: "1936-12-26"
-      end: null
+      end: "1938-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -254,6 +254,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Gladys Griswold"
+      person_id: "40791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edith Gresham"
+      person_id: "27078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Nurse; Head Saleswoman"
+      performer: "Lucille Fenton"
+      person_id: "69882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helene; Princess Tamara"
+      performer: "Arlene Francis"
+      person_id: "6570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tanya Sanina"
+      person_id: "103066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Enid Markey"
+      person_id: "31035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Claire Carleton"
+      person_id: "18331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ethel Remey"
+      person_id: "32172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lillian Norton"
+      person_id: "67493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeanne Cooley"
+      person_id: "pbp-jeannecooley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nancy Blake"
+      performer: "Jane Seymour"
+      person_id: "pbp-janeseymour"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Hairdresser"
+      performer: "Mary Stuart"
+      person_id: "pbp-marystuart"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marjorie Dalton"
+      person_id: "74353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jacqueline Susann"
+      person_id: "50988"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -262,12 +360,23 @@ people:
       role: "director (staging)"
       name: "Robert B Sinclair"
       person_id: "93721"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert B Sinclair"
+      person_id: "93721"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
   crew:
@@ -277,92 +386,31 @@ people:
     - role: "stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "Stage Manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+    - role: "Assistant Stage Manager"
+      name: "Bernard Hart"
+      person_id: "9612"
+    - role: "Assistant Stage Manager"
+      name: "Barbara Adams"
+      person_id: "8104"
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2001-10-14"
-  last_week: "2002-01-13"
-  weeks: 14
-  total_gross: 4183178
-  total_attendance: 77827
-  total_performances: 77
-  average_ticket: 53.75
-  average_capacity_pct: 96.2
-  best_week: "2001-12-30"
-  best_week_gross: 364342
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2001-10-14"
-      gross: 167702
-      attendance: 3142
-      capacity_pct: 84.92
-      performances: 0
-    - week: "2001-10-21"
-      gross: 258680
-      attendance: 5115
-      capacity_pct: 86.4
-      performances: 0
-    - week: "2001-10-28"
-      gross: 287892
-      attendance: 5457
-      capacity_pct: 92.18
-      performances: 0
-    - week: "2001-11-04"
-      gross: 275019
-      attendance: 5300
-      capacity_pct: 89.53
-      performances: 0
-    - week: "2001-11-11"
-      gross: 244484
-      attendance: 4678
-      capacity_pct: 79.02
-      performances: 5
-    - week: "2001-11-18"
-      gross: 312457
-      attendance: 5942
-      capacity_pct: 100.37
-      performances: 8
-    - week: "2001-11-25"
-      gross: 325864
-      attendance: 5936
-      capacity_pct: 100.27
-      performances: 8
-    - week: "2001-12-02"
-      gross: 303926
-      attendance: 6014
-      capacity_pct: 101.59
-      performances: 8
-    - week: "2001-12-09"
-      gross: 320549
-      attendance: 6038
-      capacity_pct: 101.99
-      performances: 8
-    - week: "2001-12-16"
-      gross: 302444
-      attendance: 6068
-      capacity_pct: 102.5
-      performances: 8
-    - week: "2001-12-23"
-      gross: 309439
-      attendance: 5935
-      capacity_pct: 100.25
-      performances: 8
-    - week: "2001-12-30"
-      gross: 364342
-      attendance: 6030
-      capacity_pct: 101.86
-      performances: 8
-    - week: "2002-01-06"
-      gross: 355821
-      attendance: 6099
-      capacity_pct: 103.02
-      performances: 8
-    - week: "2002-01-13"
-      gross: 354559
-      attendance: 6073
-      capacity_pct: 102.58
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: null
   url: null
@@ -379,12 +427,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -397,9 +446,6 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # The Women
@@ -412,12 +458,13 @@ sources:
 | --- | --- |
 | Opened | 1936-12-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-07-01 |
 | Performances | 657 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -428,6 +475,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Fitter | Joy Hathaway |
+| A Nurse; Head Saleswoman | Lucille Fenton |
 | Cigarette Girl | Lillian Norton |
 | Countess de Lage | Margaret Douglass |
 | Crystal Allen | Betty Lawford |
@@ -435,9 +483,11 @@ No pre-Broadway engagement recorded.
 | Euphie | Eloise Bennett |
 | Exercise Instructress | Anne Hunter |
 | First Hairdresser | "i" Mary Stuart |
+| First Hairdresser | Mary Stuart |
 | First Model | Beryl Wallace |
 | First Saleswoman | Doris Day |
 | Head Saleswoman | Lucille Fenton |
+| Helene; Princess Tamara | Arlene Francis |
 | Jane | Ann Teeman |
 | Little Mary | Charita Bauer |
 | Lucy | Marjorie Main |
@@ -449,6 +499,7 @@ No pre-Broadway engagement recorded.
 | Miss Watts | Virgilia Chew |
 | Mrs. Morehead | Jessie Busley |
 | Mrs. Wagstaff | Ethel Jackson |
+| Nancy Blake | Jane Seymour |
 | Olga | Ruth Hammond |
 | Pedicurist | Ann Watson |
 | Peggy | Adrienne Marden |
@@ -459,12 +510,26 @@ No pre-Broadway engagement recorded.
 | Second Saleswoman | Jean Rodney |
 | Sylvia | Ilka Chase |
 | Third Saleswoman | Martina Thomas |
+| Unnamed role | Tanya Sanina |
+| Unnamed role | Claire Carleton |
+| Unnamed role | Edith Gresham |
+| Unnamed role | Enid Markey |
+| Unnamed role | Ethel Remey |
+| Unnamed role | Gladys Griswold |
+| Unnamed role | Jacqueline Susann |
+| Unnamed role | Lillian Norton |
+| Unnamed role | Marjorie Dalton |
+| Unnamed role | Jeanne Cooley |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -474,18 +539,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert B Sinclair |
 | director (staging) | Robert B Sinclair |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Albert A Cohen |
+| General Manager | Ben A Boyer |
+| Producer | Max Gordon |
 | company manager | Albert A Cohen |
 | general manager | Ben A Boyer |
 | press representative | Nat Dorfman |
@@ -495,6 +565,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Barbara Adams, Bernard Hart |
+| Stage Manager | Karl Nielsen |
 | assistant stage manager | Bernard Hart |
 | stage manager | Karl Nielsen |
 
@@ -506,26 +578,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costumes Supervisor | John Hambleton |
+| Writer | Clare Boothe Luce |
 | costumes supervisor | John Hambleton |
 | playwright | Clare Boothe Luce |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 14 |
-| First report | 2001-10-14 |
-| Last report | 2002-01-13 |
-| Total gross | $4,183,178 |
-| Paid attendance | 77,827 |
-| Reported performances | 77 |
-| Average ticket | $53.75 |
-| Average capacity | 96.2% |
-| Best week | 2001-12-30 · $364,342 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -541,18 +602,17 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

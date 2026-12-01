@@ -9,24 +9,24 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-07-18"
   opening: "2002-08-15"
   closing: "2009-01-04"
 counts:
   previews: null
-  performances: 0
+  performances: 2642
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Neil Simon Theatre"
+      city: "New York"
+      start: "2002-08-15"
+      end: "2009-01-04"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Fifth Avenue Theatre"
-        city: "Seattle, WA"
-        start: "2002-08-15"
-        end: "2009-01-04"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -268,7 +268,673 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Harvey Fierstein"
+      person_id: "44564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Wendt"
+      person_id: "39597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul C. Vogt"
+      person_id: "pbp-paulcvogt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Blake Hammond"
+      person_id: "11714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bruce Vilanch"
+      person_id: "13256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael McKean"
+      person_id: "78974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Pinette"
+      person_id: "pbp-johnpinette"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marissa Perry"
+      person_id: "74284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shannon Durig"
+      person_id: "pbp-shannondurig"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carly Jibson"
+      person_id: "14580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kathy Brier"
+      person_id: "62708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aubrey O'Day"
+      person_id: "pbp-aubreyoday"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ashley Spencer"
+      person_id: "7490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brynn O'Malley"
+      person_id: "13341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tara Macri"
+      person_id: "pbp-taramacri"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Haylie Duff"
+      person_id: "pbp-haylieduff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Becky Gulsvig"
+      person_id: "8982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jordan Ballard"
+      person_id: "59244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kate Loprest"
+      person_id: "62074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tracy Jai Edwards"
+      person_id: "106075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Darlene Love"
+      person_id: "21297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jenifer Lewis"
+      person_id: "54408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alexa PenaVega"
+      person_id: "pbp-alexapenavega"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Caissie Levy"
+      person_id: "13966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Diana DeGarmo"
+      person_id: "23263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tracy Miller"
+      person_id: "106081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jenn Gambatese"
+      person_id: "54410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Niki Scalera"
+      person_id: "84836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brooke Tansley"
+      person_id: "13077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Birdsong"
+      person_id: "75602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michele Pawk"
+      person_id: "79390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Isabel Keating"
+      person_id: "48910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leah Hocking"
+      person_id: "65494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barbara Walsh"
+      person_id: "8411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Liz Larsen"
+      person_id: "68132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Karen Mason"
+      person_id: "61814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kevin Meaney"
+      person_id: "63681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Rooney"
+      person_id: "pbp-tomrooney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jim J Bullock"
+      person_id: "55498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jerry Mathers"
+      person_id: "pbp-jerrymathers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jere Burns"
+      person_id: "54690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Scolari"
+      person_id: "89426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephen DeRosa"
+      person_id: "101242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Todd Susman"
+      person_id: "pbp-toddsusman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ken Marks"
+      person_id: "63192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ashley Parker Angel"
+      person_id: "pbp-ashleyparkerangel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aaron Tveit"
+      person_id: "506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrew Rannells"
+      person_id: "4780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard H Blake"
+      person_id: "92782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Constantine Rousouli"
+      person_id: "19635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chester Gregory"
+      person_id: "17543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tevin Campbell"
+      person_id: "pbp-tevincampbell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lance Bass"
+      person_id: "pbp-lancebass"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonathan Dokuchitz"
+      person_id: "59120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clarke Thorell"
+      person_id: "18741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Naturi Naughton-Lewis"
+      person_id: "pbp-naturinaughtonlewis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chloe Smith"
+      person_id: "pbp-chloesmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sabrina Reitman"
+      person_id: "pbp-sabrinareitman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nia Imani Soyemi"
+      person_id: "pbp-niaimanisoyemi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aja Maria"
+      person_id: "pbp-ajamaria"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denizen of Baltimore; Duane"
+      performer: "Eric Anthony"
+      person_id: "pbp-ericanthony"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denizen of Baltimore; Shelly"
+      performer: "Shoshana Bean"
+      person_id: "99998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denizen of Baltimore; Gilbert"
+      performer: "Eric Dysart"
+      person_id: "31146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denizen of Baltimore; Sketch"
+      performer: "Adam Fleming"
+      person_id: "774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brenda; Denizen of Baltimore"
+      performer: "Jenn Gambatese"
+      person_id: "54410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denizen of Baltimore; Lorraine"
+      performer: "Danielle Lee Greaves"
+      person_id: "21126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denizen of Baltimore; Fender"
+      performer: "John Hill"
+      person_id: "57724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denizen of Baltimore; Gym Teacher; Matron; Prudy Pingleton"
+      performer: "Jackie Hoffman"
+      person_id: "50805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denizen of Baltimore; Tammy"
+      performer: "Hollie Howard"
+      person_id: "47129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denizen of Baltimore; Lou Ann"
+      performer: "Katharine Leonard"
+      person_id: "62169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denizen of Baltimore; One of The Dynamites"
+      performer: "Kamilah Martin"
+      person_id: "61730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denizen of Baltimore; Thad"
+      performer: "Rashad Naylor"
+      person_id: "91435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denizen of Baltimore; One of The Dynamites"
+      performer: "Judine Hawkins Richárd"
+      person_id: "60660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brad; Denizen of Baltimore"
+      performer: "Peter Matthew Smith"
+      person_id: "89325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denizen of Baltimore; IQ"
+      performer: "Todd Michel Smith"
+      person_id: "105244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denizen of Baltimore; One of The Dynamites"
+      performer: "Shayna Steele"
+      person_id: "99602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denizen of Baltimore; Guard; Harriman F. Spritzer; Mr. Pinky; Principal"
+      performer: "Joel Vig"
+      person_id: "56627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "TV Announcer [Recorded Voice]"
+      performer: "John Waters"
+      person_id: "58794"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Joshua Bergasse"
+      person_id: "60338"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Greg Graham"
+      person_id: "41883"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Brooke Tansley"
+      person_id: "13077"
+      covers: null
+      start: null
+      end: null
+    - character: "Tracy Turnblad; Velma Von Tussle"
+      performer: "Shoshana Bean"
+      person_id: "99998"
+      covers: null
+      start: null
+      end: null
+    - character: "Tracy Turnblad"
+      performer: "Katy Grenfell"
+      person_id: "62794"
+      covers: null
+      start: null
+      end: null
+    - character: "Edna Turnblad; Wilbur Turnblad"
+      performer: "David Greenspan"
+      person_id: "21794"
+      covers: null
+      start: null
+      end: null
+    - character: "Edna Turnblad; Wilbur Turnblad"
+      performer: "Joel Vig"
+      person_id: "56627"
+      covers: null
+      start: null
+      end: null
+    - character: "Velma Von Tussle"
+      performer: "Jackie Hoffman"
+      person_id: "50805"
+      covers: null
+      start: null
+      end: null
+    - character: "Amber Von Tussle; Penny Pingleton"
+      performer: "Hollie Howard"
+      person_id: "47129"
+      covers: null
+      start: null
+      end: null
+    - character: "Amber Von Tussle"
+      performer: "Katharine Leonard"
+      person_id: "62169"
+      covers: null
+      start: null
+      end: null
+    - character: "Motormouth Maybelle"
+      performer: "Danielle Lee Greaves"
+      person_id: "21126"
+      covers: null
+      start: null
+      end: null
+    - character: "Motormouth Maybelle"
+      performer: "Kamilah Martin"
+      person_id: "61730"
+      covers: null
+      start: null
+      end: null
+    - character: "Seaweed J. Stubbs"
+      performer: "Eric Anthony"
+      person_id: "pbp-ericanthony"
+      covers: null
+      start: null
+      end: null
+    - character: "Seaweed J. Stubbs"
+      performer: "Eric Dysart"
+      person_id: "31146"
+      covers: null
+      start: null
+      end: null
+    - character: "Link Larkin"
+      performer: "Adam Fleming"
+      person_id: "774"
+      covers: null
+      start: null
+      end: null
+    - character: "Corny Collins; Link Larkin"
+      performer: "John Hill"
+      person_id: "57724"
+      covers: null
+      start: null
+      end: null
+    - character: "Corny Collins"
+      performer: "Peter Matthew Smith"
+      person_id: "89325"
+      covers: null
+      start: null
+      end: null
+    - character: "Penny Pingleton"
+      performer: "Jenn Gambatese"
+      person_id: "54410"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Inez"
+      performer: "Judine Hawkins Richárd"
+      person_id: "60660"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Inez"
+      performer: "Shayna Steele"
+      person_id: "99602"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -296,6 +962,26 @@ people:
       role: "assistant conductor"
       name: "Seth Farber"
       person_id: "99334"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lon Hoyt"
+      person_id: "68464"
+    - department: "music"
+      role: "Conductor"
+      name: "Lon Hoyt"
+      person_id: "68464"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Keith Cotton"
+      person_id: "pbp-keithcotton"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Seth Farber"
+      person_id: "99334"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Harold Wheeler"
+      person_id: "43476"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -310,6 +996,22 @@ people:
       person_id: "76598"
     - department: "direction"
       role: "associate choreographer"
+      name: "Michele Lynch"
+      person_id: "79385"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerry Mitchell"
+      person_id: "54992"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Matt Lenz"
+      person_id: "76598"
+    - department: "direction"
+      role: "Associate Choreographer"
       name: "Michele Lynch"
       person_id: "79385"
     - department: "design"
@@ -368,6 +1070,70 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Associate Wig and Hair Designer"
+      name: "Amy Solomon"
+      person_id: "4438"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Emily Beck"
+      person_id: "30667"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Robert Bissinger"
+      person_id: "93774"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Laura Oppenheimer"
+      person_id: "64987"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Paul Miller"
+      person_id: "87847"
   producers:
     - role: "associate producer"
       name: "Daniel C Staton"
@@ -378,6 +1144,48 @@ people:
     - role: "producer"
       name: "Tom Viertel"
       person_id: "105659"
+    - role: "Producer"
+      name: "Margo Lion"
+      person_id: "72856"
+    - role: "Producer"
+      name: "Adam Epstein"
+      person_id: "pbp-adamepstein"
+    - role: "Producer"
+      name: "The RFBV Group"
+      person_id: "103889"
+    - role: "Producer"
+      name: "James D Stern"
+      person_id: "51385"
+    - role: "Producer"
+      name: "Douglas L. Meyer"
+      person_id: "pbp-douglaslmeyer"
+    - role: "Producer"
+      name: "Rick Steiner"
+      person_id: "93364"
+    - role: "Producer"
+      name: "Frederic H Mayerson"
+      person_id: "36804"
+    - role: "Producer"
+      name: "Sports and Entertainment Limited"
+      person_id: "pbp-sportsandentertainmentlimited"
+    - role: "Producer"
+      name: "The Gordon/Frost Organization"
+      person_id: "pbp-thegordonfrostorganization"
+    - role: "Producer"
+      name: "New Line Cinema"
+      person_id: "pbp-newlinecinema"
+    - role: "Producer"
+      name: "Elan McAllister"
+      person_id: "pbp-elanmcallister"
+    - role: "Associate Producer"
+      name: "Aspen Group"
+      person_id: "pbp-aspengroup"
+    - role: "Associate Producer"
+      name: "Daniel C Staton"
+      person_id: "20876"
+    - role: "Associate Producer"
+      name: "Rhoda Mayerson"
+      person_id: "92386"
   crew:
     - role: "production stage manager"
       name: "Frank Lombardi"
@@ -385,6 +1193,30 @@ people:
     - role: "assistant stage manager"
       name: "Marisha Ploski"
       person_id: "74269"
+    - role: "Production Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Stage Manager"
+      name: "J Philip Bassett"
+      person_id: "49691"
+    - role: "Assistant Stage Manager"
+      name: "Marisha Ploski"
+      person_id: "74269"
+    - role: "Production Stage Manager"
+      name: "Frank Lombardi"
+      person_id: "35687"
+    - role: "Production Stage Manager"
+      name: "Lois Griffing"
+      person_id: "68329"
+    - role: "Stage Manager"
+      name: "Marisha Ploski"
+      person_id: "74269"
+    - role: "Assistant Stage Manager"
+      name: "Jason Brouillard"
+      person_id: "53109"
+    - role: "Assistant Stage Manager"
+      name: "Thomas J Gates"
+      person_id: "104552"
   orchestra:
     - instrument: "trombone"
       performer: "Birch Johnson"
@@ -434,7 +1266,459 @@ people:
       performer: "\"Wally\" Walter Usiatynski"
       person_id: "108902"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Lon Hoyt"
+      person_id: "68464"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Keith Cotton"
+      person_id: "pbp-keithcotton"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Seth Farber"
+      person_id: "99334"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Hewitt Roth"
+      person_id: "98734"
+      chair: null
+    - instrument: "Drums"
+      performer: "Clint de Ganon"
+      person_id: "19149"
+      chair: null
+    - instrument: "Electric Bass"
+      performer: "Francisco Centeno"
+      person_id: "35115"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Peter Calo"
+      person_id: "89055"
+      chair: null
+    - instrument: "Guitars"
+      performer: "David Spinozza"
+      person_id: "22305"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Walter \"Wally\" Usiatynski"
+      person_id: "pbp-walterwallyusiatynski"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Dave Riekenberg"
+      person_id: "21442"
+      chair: null
+    - instrument: "Reeds"
+      performer: "David Mann"
+      person_id: "22032"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Birch Johnson"
+      person_id: "11648"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Danny Cahn"
+      person_id: "21152"
+      chair: null
+    - instrument: "Violin"
+      performer: "Robert Shaw"
+      person_id: "94803"
+      chair: null
+    - instrument: "Violin"
+      performer: "Carol Pool"
+      person_id: "pbp-carolpool"
+      chair: null
+    - instrument: "Onstage Guitar"
+      performer: "Matthew Morrison"
+      person_id: "76741"
+      chair: null
+    - instrument: "Onstage Harmonica"
+      performer: "Kerry Butler"
+      person_id: "63562"
+      chair: null
+    - instrument: "Onstage Keyboards"
+      performer: "Linda Hart"
+      person_id: "67759"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Jon Herington"
+      person_id: "pbp-jonherington"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Robert Millikan"
+      person_id: "pbp-robertmillikan"
+      chair: null
+    - instrument: "Onstage Guitar"
+      performer: "Constantine Rousouli"
+      person_id: "19635"
+      chair: null
+    - instrument: "Onstage Guitar"
+      performer: "Ashley Parker Angel"
+      person_id: "pbp-ashleyparkerangel"
+      chair: null
+    - instrument: "Onstage Harmonica"
+      performer: "Niki Scalera"
+      person_id: "84836"
+      chair: null
+    - instrument: "Onstage Keyboards"
+      performer: "Michele Pawk"
+      person_id: "79390"
+      chair: null
+    - instrument: "Onstage Keyboards"
+      performer: "Karen Mason"
+      person_id: "61814"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Brooke Tansley"
+      person_id: "13077"
+      character: "Amber Von Tussle; One of The Dynamites; Penny Pingleton"
+    - role: "Replacement Performer"
+      name: "Kasey Marino"
+      person_id: "pbp-kaseymarino"
+      character: "Brad; Denizen of Baltimore; Corny Collins"
+    - role: "Replacement Performer"
+      name: "Joe Abraham"
+      person_id: "pbp-joeabraham"
+      character: "Brad; Denizen of Baltimore; Swing"
+    - role: "Replacement Performer"
+      name: "Alli Mauzey"
+      person_id: "3842"
+      character: "Brenda"
+    - role: "Replacement Performer"
+      name: "Leslie Goddard"
+      person_id: "pbp-lesliegoddard"
+      character: "Brenda; Denizen of Baltimore; Lou Ann; Swing; Penny Pingleton"
+    - role: "Replacement Performer"
+      name: "Gretchen Bieber"
+      person_id: "pbp-gretchenbieber"
+      character: "Brenda; Denizen of Baltimore; Swing; Amber Von Tussle; Gym Teacher; Matron; Prudy Pingleton; Velma Von Tussle"
+    - role: "Replacement Performer"
+      name: "Michelle Kittrell"
+      person_id: "79426"
+      character: "Brenda; Swing; Amber Von Tussle; Penny Pingleton; Velma Von Tussle; Penny Pingleton"
+    - role: "Replacement Performer"
+      name: "Michael Cunio"
+      person_id: "pbp-michaelcunio"
+      character: "Corny Collins; Brad; Denizen of Baltimore; Corny Collins; Guard; Harriman F. Spritzer; Mr. Pinky; Principal; Link Larkin"
+    - role: "Replacement Performer"
+      name: "Travis Robertson"
+      person_id: "pbp-travisrobertson"
+      character: "Denizen of Baltimore; Duane; Seaweed J. Stubbs; One of The Dynamites"
+    - role: "Replacement Performer"
+      name: "Tyrick Wiltez Jones"
+      person_id: "106362"
+      character: "Denizen of Baltimore; Duane; Thad"
+    - role: "Replacement Performer"
+      name: "Tyler Hanes"
+      person_id: "106344"
+      character: "Denizen of Baltimore; Fender; Corny Collins; Guard; Harriman F. Spritzer; Link Larkin; Mr. Pinky; Principal"
+    - role: "Replacement Performer"
+      name: "Andrew Rannells"
+      person_id: "4780"
+      character: "Denizen of Baltimore; Fender; Link Larkin"
+    - role: "Replacement Performer"
+      name: "Daniel Robinson"
+      person_id: "pbp-danielrobinson"
+      character: "Denizen of Baltimore; Fender; Link Larkin; Corny Collins"
+    - role: "Replacement Performer"
+      name: "Arbender J Robinson"
+      person_id: "6434"
+      character: "Denizen of Baltimore; Gilbert; Duane; Seaweed J. Stubbs"
+    - role: "Replacement Performer"
+      name: "Steven Cutts"
+      person_id: "pbp-stevencutts"
+      character: "Denizen of Baltimore; Gilbert; Seaweed J. Stubbs"
+    - role: "Replacement Performer"
+      name: "Kevin Meaney"
+      person_id: "63681"
+      character: "Denizen of Baltimore; Guard; Harriman F. Spritzer; Mr. Pinky; Principal; Edna Turnblad; Wilbur Turnblad"
+    - role: "Replacement Performer"
+      name: "Jim J Bullock"
+      person_id: "55498"
+      character: "Denizen of Baltimore; Guard; Harriman F. Spritzer; Mr. Pinky; Principal; Guard; Mr. Pinky; Principal; Spritzer; Wilbur Turnblad"
+    - role: "Replacement Performer"
+      name: "Julie Halston"
+      person_id: "61182"
+      character: "Denizen of Baltimore; Gym Teacher; Matron; Prudy Pingleton; Velma Von Tussle"
+    - role: "Replacement Performer"
+      name: "Lisa Jolley"
+      person_id: "pbp-lisajolley"
+      character: "Denizen of Baltimore; Gym Teacher; Matron; Prudy Pingleton; Velma Von Tussle"
+    - role: "Replacement Performer"
+      name: "Susan Mosher"
+      person_id: "pbp-susanmosher"
+      character: "Denizen of Baltimore; Gym Teacher; Matron; Prudy Pingleton; Velma Von Tussle"
+    - role: "Replacement Performer"
+      name: "Jesse L. Johnson"
+      person_id: "pbp-jesseljohnson"
+      character: "Denizen of Baltimore; IQ"
+    - role: "Replacement Performer"
+      name: "Jason Snow"
+      person_id: "53190"
+      character: "Denizen of Baltimore; IQ; Swing"
+    - role: "Replacement Performer"
+      name: "Terita Redd"
+      person_id: "103479"
+      character: "Denizen of Baltimore; Lorraine; Motormouth Maybelle; One of The Dynamites"
+    - role: "Replacement Performer"
+      name: "Anne Warren"
+      person_id: "pbp-annewarren"
+      character: "Denizen of Baltimore; Lou Ann; Amber Von Tussle"
+    - role: "Replacement Performer"
+      name: "Kirsten Scott"
+      person_id: "63945"
+      character: "Denizen of Baltimore; Lou Ann; Amber von Tussle"
+    - role: "Replacement Performer"
+      name: "Cameron Adams"
+      person_id: "14034"
+      character: "Denizen of Baltimore; Lou Ann; Brenda; Tammy; Swing; Amber Von Tussle"
+    - role: "Replacement Performer"
+      name: "Leslie McDonel"
+      person_id: "66731"
+      character: "Denizen of Baltimore; Lou Ann; Swing; Amber Von Tussle; Gym Teacher; Matron; Prudy Pingleton; Velma Von Tussle"
+    - role: "Replacement Performer"
+      name: "Gabrielle Reid"
+      person_id: "37472"
+      character: "Denizen of Baltimore; One of The Dynamites"
+    - role: "Replacement Performer"
+      name: "Judine Somerville"
+      person_id: "pbp-judinesomerville"
+      character: "Denizen of Baltimore; One of The Dynamites"
+    - role: "Replacement Performer"
+      name: "Racquel Roberts"
+      person_id: "pbp-racquelroberts"
+      character: "Denizen of Baltimore; One of The Dynamites"
+    - role: "Replacement Performer"
+      name: "Candice Marie Woods"
+      person_id: "14131"
+      character: "Denizen of Baltimore; One of The Dynamites; Little Inez"
+    - role: "Replacement Performer"
+      name: "Iris Burruss"
+      person_id: "pbp-irisburruss"
+      character: "Denizen of Baltimore; One of The Dynamites; Little Inez"
+    - role: "Replacement Performer"
+      name: "Carla J Hargrove"
+      person_id: "14428"
+      character: "Denizen of Baltimore; One of The Dynamites; Little Inez; Motormouth Maybelle"
+    - role: "Replacement Performer"
+      name: "Donna Vivino"
+      person_id: "24487"
+      character: "Denizen of Baltimore; Shelly; Gym Teacher; Matron; Prudy Pingleton; Tracy Turnblad; Velma Von Tussle"
+    - role: "Replacement Performer"
+      name: "Lori Eve Marinacci"
+      person_id: "68642"
+      character: "Denizen of Baltimore; Shelly; Tracy Turnblad"
+    - role: "Replacement Performer"
+      name: "Van Hughes"
+      person_id: "106674"
+      character: "Denizen of Baltimore; Sketch; Corny Collins; Link Larkin"
+    - role: "Replacement Performer"
+      name: "Bryan West"
+      person_id: "13319"
+      character: "Denizen of Baltimore; Sketch; Corny Collins; Link Larkin"
+    - role: "Replacement Performer"
+      name: "Curt Hansen"
+      person_id: "pbp-curthansen"
+      character: "Denizen of Baltimore; Sketch; Link Larkin"
+    - role: "Replacement Performer"
+      name: "Hayley Podschun"
+      person_id: "44689"
+      character: "Denizen of Baltimore; Tammy; Amber Von Tussle; Penny Pingleton"
+    - role: "Replacement Performer"
+      name: "Lindsay Nicole Chambers"
+      person_id: "67861"
+      character: "Denizen of Baltimore; Tammy; Gym Teacher; Matron; Prudy Pingleton; Penny Pingleton"
+    - role: "Replacement Performer"
+      name: "Dwayne Cooper"
+      person_id: "pbp-dwaynecooper"
+      character: "Denizen of Baltimore; Thad"
+    - role: "Replacement Performer"
+      name: "Tommar Wilson"
+      person_id: "105700"
+      character: "Denizen of Baltimore; Thad; Swing; One of The Dynamites; Seaweed J. Stubbs"
+    - role: "Replacement Performer"
+      name: "Kevin Hale"
+      person_id: "pbp-kevinhale"
+      character: "Duane"
+    - role: "Replacement Performer"
+      name: "JP Dougherty"
+      person_id: "49970"
+      character: "Edna Turnblad; Guard; Harriman F. Spritzer; Mr. Pinky; Principal"
+    - role: "Replacement Performer"
+      name: "Ed Romanoff"
+      person_id: "26625"
+      character: "Edna Turnblad; Guard; Harriman F. Spritzer; Mr. Pinky; Principal; Wilbur Turnblad"
+    - role: "Replacement Performer"
+      name: "Scott Davidson"
+      person_id: "pbp-scottdavidson"
+      character: "Edna Turnblad; Guard; Harriman F. Spritzer; Mr. Pinky; Principal; Wilbur Turnblad"
+    - role: "Replacement Performer"
+      name: "John Jeffrey Martin"
+      person_id: "57837"
+      character: "Fender; Corny Collins; Link Larkin"
+    - role: "Replacement Performer"
+      name: "Eric L Christian"
+      person_id: "31185"
+      character: "Gilbert"
+    - role: "Replacement Performer"
+      name: "Willis White"
+      person_id: "111815"
+      character: "Gilbert; Denizen of Baltimore; Duane; Swing"
+    - role: "Replacement Performer"
+      name: "Blake Hammond"
+      person_id: "11714"
+      character: "Guard; Harriman F. Spritzer; Mr. Pinky; Principal; Edna Turnblad; Guard; Harriman F. Spritzer; Mr. Pinky; Principal; Wilbur Turnblad"
+    - role: "Replacement Performer"
+      name: "Danielle Lee Greaves"
+      person_id: "21126"
+      character: "Gym Teacher; Matron; One of The Dynamites"
+    - role: "Replacement Performer"
+      name: "Shoshana Bean"
+      person_id: "99998"
+      character: "Gym Teacher; Matron; Prudy Pingleton"
+    - role: "Replacement Performer"
+      name: "Liz Larsen"
+      person_id: "68132"
+      character: "Gym Teacher; Matron; Prudy Pingleton; Velma Von Tussle"
+    - role: "Replacement Performer"
+      name: "Kenny Morris"
+      person_id: "63504"
+      character: "Harriman F. Spritzer; Mr. Pinky; Principal"
+    - role: "Replacement Performer"
+      name: "Carla Duren"
+      person_id: "14420"
+      character: "Little Inez"
+    - role: "Replacement Performer"
+      name: "Becky Gulsvig"
+      person_id: "8982"
+      character: "Lou Ann"
+    - role: "Replacement Performer"
+      name: "Jackie Seiden"
+      person_id: "50833"
+      character: "Lou Ann; Amber Von Tussle"
+    - role: "Replacement Performer"
+      name: "Charlotte Crossley"
+      person_id: "17286"
+      character: "Motormouth Maybelle"
+    - role: "Replacement Performer"
+      name: "Judine Hawkins Richárd"
+      person_id: "60660"
+      character: "One of The Dynamites"
+    - role: "Replacement Performer"
+      name: "Amanda DeFreitas"
+      person_id: "pbp-amandadefreitas"
+      character: "One of The Dynamites"
+    - role: "Replacement Performer"
+      name: "CJay Philip"
+      person_id: "pbp-cjayphilip"
+      character: "One of The Dynamites; Denizen of Baltimore; Swing; One of The Dynamites"
+    - role: "Replacement Performer"
+      name: "Rashad Naylor"
+      person_id: "91435"
+      character: "One of The Dynamites; Seaweed J. Stubbs"
+    - role: "Replacement Performer"
+      name: "Tracee Beazer"
+      person_id: "106041"
+      character: "One of The Dynamites; Swing; One of The Dynamites; Motormouth Maybelle"
+    - role: "Replacement Performer"
+      name: "Leslie Rodriguez Kritzer"
+      person_id: "pbp-leslierodriguezkritzer"
+      character: "Shelly"
+    - role: "Replacement Performer"
+      name: "Serge Kushnier"
+      person_id: "pbp-sergekushnier"
+      character: "Sketch; Link Larkin"
+    - role: "Replacement Performer"
+      name: "Clyde Alves"
+      person_id: "19197"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jennie Ford"
+      person_id: "54457"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Michael Longoria"
+      person_id: "78912"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Abdul Latif"
+      person_id: "pbp-abdullatif"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Ryan Christopher Chotto"
+      person_id: "pbp-ryanchristopherchotto"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Rusty Mowery"
+      person_id: "97018"
+      character: "Swing; Corny Collins"
+    - role: "Replacement Performer"
+      name: "Peter Matthew Smith"
+      person_id: "89325"
+      character: "Swing; Corny Collins; Guard; Harriman F. Spritzer; Mr. Pinky; Principal"
+    - role: "Replacement Performer"
+      name: "Robbie Roby"
+      person_id: "pbp-robbieroby"
+      character: "Swing; Corny Collins; Guard; Harriman F. Spritzer; Mr. Pinky; Principal"
+    - role: "Replacement Performer"
+      name: "Lindsay Thomas"
+      person_id: "67864"
+      character: "Swing; Gym Teacher; Matron; Prudy Pingleton"
+    - role: "Replacement Performer"
+      name: "Summer Broyhill"
+      person_id: "pbp-summerbroyhill"
+      character: "Swing; Gym Teacher; Matron; Prudy Pingleton; Velma Von Tussle"
+    - role: "Replacement Performer"
+      name: "Nicole Powell"
+      person_id: "84794"
+      character: "Swing; One of The Dynamites"
+    - role: "Replacement Performer"
+      name: "Denosh Bennett"
+      person_id: "pbp-denoshbennett"
+      character: "Swing; One of The Dynamites"
+    - role: "Replacement Performer"
+      name: "Jacqui Polk"
+      person_id: "51051"
+      character: "Swing; Penny Pingleton"
+    - role: "Replacement Performer"
+      name: "Matthew Morgan"
+      person_id: "pbp-matthewmorgan"
+      character: "Swing; Seaweed J. Stubbs"
+    - role: "Replacement Performer"
+      name: "Heather Lindell"
+      person_id: "44874"
+      character: "Tammy"
+    - role: "Replacement Performer"
+      name: "Lauren Kling"
+      person_id: "pbp-laurenkling"
+      character: "Tammy; Brenda; Denizen of Baltimore; Swing; Penny Pingleton"
+    - role: "Replacement Performer"
+      name: "Brooke Engen"
+      person_id: "13068"
+      character: "Tammy; Swing; Amber Von Tussle; Gym Teacher; Matron; Prudy Pingleton"
+    - role: "Replacement Performer"
+      name: "Kathy Brier"
+      person_id: "62708"
+      character: "Tracy Turnblad"
+    - role: "Replacement Performer"
+      name: "Marissa Perry"
+      person_id: "74284"
+      character: "Tracy Turnblad"
+    - role: "Replacement Performer"
+      name: "Annie Funke"
+      person_id: "pbp-anniefunke"
+      character: "Tracy Turnblad"
+    - role: "Replacement Performer"
+      name: "Katrina Rose Dideriksen"
+      person_id: "pbp-katrinarosedideriksen"
+      character: "Tracy Turnblad"
+    - role: "Replacement Performer"
+      name: "Michelle Dowdy"
+      person_id: "pbp-michelledowdy"
+      character: "Tracy Turnblad"
+    - role: "Replacement Performer"
+      name: "Shannon Durig"
+      person_id: "pbp-shannondurig"
+      character: "Tracy Turnblad"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-07-21"
@@ -2348,16 +3632,11 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "non-new-york-venue"
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -2381,7 +3660,7 @@ sources:
 
 # Hairspray
 
-*Original musical · opened 15 August 2002 at the Fifth Avenue Theatre, Seattle, WA*
+*Original musical · opened 15 August 2002 at the Neil Simon Theatre, New York*
 
 ## Summary
 
@@ -2393,21 +3672,18 @@ The musical opened in Seattle in 2002 and moved to Broadway later that year. In 
 | Field | Value |
 | --- | --- |
 | Opened | 2002-08-15 |
-| Previewed from | — |
+| Previewed from | 2002-07-18 |
+| Previews | unknown |
 | Closed | 2009-01-04 |
-| Performances | unknown |
+| Performances | 2,642 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Neil Simon Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Fifth Avenue Theatre | Seattle, WA | 2002-08-15 | 2009-01-04 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -2415,7 +3691,9 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | --- | --- |
 | Amber Von Tussle | Laura Bell Bundy |
 | Brad | Peter Matthew Smith |
+| Brad; Denizen of Baltimore | Peter Matthew Smith |
 | Brenda | Jennifer Gambatese |
+| Brenda; Denizen of Baltimore | Jenn Gambatese |
 | Corny Collins | Clarke Thorell |
 | Denizen of Baltimore | Todd Michel Smith |
 | Denizen of Baltimore | Danielle Lee Greaves |
@@ -2425,6 +3703,21 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Denizen of Baltimore | Adam Fleming |
 | Denizen of Baltimore | Shayna Steele |
 | Denizen of Baltimore | Shoshana Bean |
+| Denizen of Baltimore; Duane | Eric Anthony |
+| Denizen of Baltimore; Fender | John Hill |
+| Denizen of Baltimore; Gilbert | Eric Dysart |
+| Denizen of Baltimore; Guard; Harriman F. Spritzer; Mr. Pinky; Principal | Joel Vig |
+| Denizen of Baltimore; Gym Teacher; Matron; Prudy Pingleton | Jackie Hoffman |
+| Denizen of Baltimore; IQ | Todd Michel Smith |
+| Denizen of Baltimore; Lorraine | Danielle Lee Greaves |
+| Denizen of Baltimore; Lou Ann | Katharine Leonard |
+| Denizen of Baltimore; One of The Dynamites | Judine Hawkins Richárd |
+| Denizen of Baltimore; One of The Dynamites | Kamilah Martin |
+| Denizen of Baltimore; One of The Dynamites | Shayna Steele |
+| Denizen of Baltimore; Shelly | Shoshana Bean |
+| Denizen of Baltimore; Sketch | Adam Fleming |
+| Denizen of Baltimore; Tammy | Hollie Howard |
+| Denizen of Baltimore; Thad | Rashad Naylor |
 | Duane | Eric B Anthony |
 | Edna Turnblad | David Greenspan |
 | Edna Turnblad | Harvey Fierstein |
@@ -2445,6 +3738,67 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Tracy Turnblad | Katy Grenfell |
 | Tracy Turnblad | Marissa Jaret Winokur |
 | TV Announcer | John Waters |
+| TV Announcer [Recorded Voice] | John Waters |
+| Unnamed role | Stephen DeRosa |
+| Unnamed role | Tracy Jai Edwards |
+| Unnamed role | Tracy Miller |
+| Unnamed role | Blake Hammond |
+| Unnamed role | Brooke Tansley |
+| Unnamed role | Bruce Vilanch |
+| Unnamed role | Brynn O'Malley |
+| Unnamed role | Caissie Levy |
+| Unnamed role | Carly Jibson |
+| Unnamed role | Chester Gregory |
+| Unnamed role | Clarke Thorell |
+| Unnamed role | Constantine Rousouli |
+| Unnamed role | Darlene Love |
+| Unnamed role | Diana DeGarmo |
+| Unnamed role | George Wendt |
+| Unnamed role | Harvey Fierstein |
+| Unnamed role | Andrew Rannells |
+| Unnamed role | Isabel Keating |
+| Unnamed role | Aaron Tveit |
+| Unnamed role | Jenifer Lewis |
+| Unnamed role | Jenn Gambatese |
+| Unnamed role | Jere Burns |
+| Unnamed role | Jim J Bullock |
+| Unnamed role | Jonathan Dokuchitz |
+| Unnamed role | Jordan Ballard |
+| Unnamed role | Karen Mason |
+| Unnamed role | Kate Loprest |
+| Unnamed role | Kathy Brier |
+| Unnamed role | Ken Marks |
+| Unnamed role | Kevin Meaney |
+| Unnamed role | Leah Hocking |
+| Unnamed role | Liz Larsen |
+| Unnamed role | Marissa Perry |
+| Unnamed role | Ashley Spencer |
+| Unnamed role | Mary Birdsong |
+| Unnamed role | Michael McKean |
+| Unnamed role | Michele Pawk |
+| Unnamed role | Barbara Walsh |
+| Unnamed role | Niki Scalera |
+| Unnamed role | Peter Scolari |
+| Unnamed role | Becky Gulsvig |
+| Unnamed role | Richard H Blake |
+| Unnamed role | Aja Maria |
+| Unnamed role | Alexa PenaVega |
+| Unnamed role | Ashley Parker Angel |
+| Unnamed role | Aubrey O'Day |
+| Unnamed role | Chloe Smith |
+| Unnamed role | Haylie Duff |
+| Unnamed role | Jerry Mathers |
+| Unnamed role | John Pinette |
+| Unnamed role | Lance Bass |
+| Unnamed role | Naturi Naughton-Lewis |
+| Unnamed role | Nia Imani Soyemi |
+| Unnamed role | Paul C. Vogt |
+| Unnamed role | Sabrina Reitman |
+| Unnamed role | Shannon Durig |
+| Unnamed role | Tara Macri |
+| Unnamed role | Tevin Campbell |
+| Unnamed role | Todd Susman |
+| Unnamed role | Tom Rooney |
 | Velma Von Tussle | Linda Hart |
 | Wilbur Turnblad | Dick Latessa |
 
@@ -2452,12 +3806,131 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amber Von Tussle | Katharine Leonard | Understudy/Swing |
+| Amber Von Tussle; Penny Pingleton | Hollie Howard | Understudy/Swing |
+| Corny Collins | Peter Matthew Smith | Understudy/Swing |
+| Corny Collins; Link Larkin | John Hill | Understudy/Swing |
+| Edna Turnblad; Wilbur Turnblad | David Greenspan | Understudy/Swing |
+| Edna Turnblad; Wilbur Turnblad | Joel Vig | Understudy/Swing |
+| Link Larkin | Adam Fleming | Understudy/Swing |
+| Little Inez | Judine Hawkins Richárd | Understudy/Swing |
+| Little Inez | Shayna Steele | Understudy/Swing |
+| Motormouth Maybelle | Danielle Lee Greaves | Understudy/Swing |
+| Motormouth Maybelle | Kamilah Martin | Understudy/Swing |
+| Penny Pingleton | Jenn Gambatese | Understudy/Swing |
+| Seaweed J. Stubbs | Eric Dysart | Understudy/Swing |
+| Seaweed J. Stubbs | Eric Anthony | Understudy/Swing |
+| Swing | Brooke Tansley | Understudy/Swing |
+| Swing | Greg Graham | Understudy/Swing |
+| Swing | Joshua Bergasse | Understudy/Swing |
+| Tracy Turnblad | Katy Grenfell | Understudy/Swing |
+| Tracy Turnblad; Velma Von Tussle | Shoshana Bean | Understudy/Swing |
+| Velma Von Tussle | Jackie Hoffman | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amber Von Tussle; One of The Dynamites; Penny Pingleton | Brooke Tansley | Replacement Performer |
+| Brad; Denizen of Baltimore; Corny Collins | Kasey Marino | Replacement Performer |
+| Brad; Denizen of Baltimore; Swing | Joe Abraham | Replacement Performer |
+| Brenda | Alli Mauzey | Replacement Performer |
+| Brenda; Denizen of Baltimore; Lou Ann; Swing; Penny Pingleton | Leslie Goddard | Replacement Performer |
+| Brenda; Denizen of Baltimore; Swing; Amber Von Tussle; Gym Teacher; Matron; Prudy Pingleton; Velma Von Tussle | Gretchen Bieber | Replacement Performer |
+| Brenda; Swing; Amber Von Tussle; Penny Pingleton; Velma Von Tussle; Penny Pingleton | Michelle Kittrell | Replacement Performer |
+| Corny Collins; Brad; Denizen of Baltimore; Corny Collins; Guard; Harriman F. Spritzer; Mr. Pinky; Principal; Link Larkin | Michael Cunio | Replacement Performer |
+| Denizen of Baltimore; Duane; Seaweed J. Stubbs; One of The Dynamites | Travis Robertson | Replacement Performer |
+| Denizen of Baltimore; Duane; Thad | Tyrick Wiltez Jones | Replacement Performer |
+| Denizen of Baltimore; Fender; Corny Collins; Guard; Harriman F. Spritzer; Link Larkin; Mr. Pinky; Principal | Tyler Hanes | Replacement Performer |
+| Denizen of Baltimore; Fender; Link Larkin | Andrew Rannells | Replacement Performer |
+| Denizen of Baltimore; Fender; Link Larkin; Corny Collins | Daniel Robinson | Replacement Performer |
+| Denizen of Baltimore; Gilbert; Duane; Seaweed J. Stubbs | Arbender J Robinson | Replacement Performer |
+| Denizen of Baltimore; Gilbert; Seaweed J. Stubbs | Steven Cutts | Replacement Performer |
+| Denizen of Baltimore; Guard; Harriman F. Spritzer; Mr. Pinky; Principal; Edna Turnblad; Wilbur Turnblad | Kevin Meaney | Replacement Performer |
+| Denizen of Baltimore; Guard; Harriman F. Spritzer; Mr. Pinky; Principal; Guard; Mr. Pinky; Principal; Spritzer; Wilbur Turnblad | Jim J Bullock | Replacement Performer |
+| Denizen of Baltimore; Gym Teacher; Matron; Prudy Pingleton; Velma Von Tussle | Julie Halston | Replacement Performer |
+| Denizen of Baltimore; Gym Teacher; Matron; Prudy Pingleton; Velma Von Tussle | Lisa Jolley | Replacement Performer |
+| Denizen of Baltimore; Gym Teacher; Matron; Prudy Pingleton; Velma Von Tussle | Susan Mosher | Replacement Performer |
+| Denizen of Baltimore; IQ | Jesse L. Johnson | Replacement Performer |
+| Denizen of Baltimore; IQ; Swing | Jason Snow | Replacement Performer |
+| Denizen of Baltimore; Lorraine; Motormouth Maybelle; One of The Dynamites | Terita Redd | Replacement Performer |
+| Denizen of Baltimore; Lou Ann; Amber Von Tussle | Anne Warren | Replacement Performer |
+| Denizen of Baltimore; Lou Ann; Amber von Tussle | Kirsten Scott | Replacement Performer |
+| Denizen of Baltimore; Lou Ann; Brenda; Tammy; Swing; Amber Von Tussle | Cameron Adams | Replacement Performer |
+| Denizen of Baltimore; Lou Ann; Swing; Amber Von Tussle; Gym Teacher; Matron; Prudy Pingleton; Velma Von Tussle | Leslie McDonel | Replacement Performer |
+| Denizen of Baltimore; One of The Dynamites | Gabrielle Reid | Replacement Performer |
+| Denizen of Baltimore; One of The Dynamites | Judine Somerville | Replacement Performer |
+| Denizen of Baltimore; One of The Dynamites | Racquel Roberts | Replacement Performer |
+| Denizen of Baltimore; One of The Dynamites; Little Inez | Candice Marie Woods | Replacement Performer |
+| Denizen of Baltimore; One of The Dynamites; Little Inez | Iris Burruss | Replacement Performer |
+| Denizen of Baltimore; One of The Dynamites; Little Inez; Motormouth Maybelle | Carla J Hargrove | Replacement Performer |
+| Denizen of Baltimore; Shelly; Gym Teacher; Matron; Prudy Pingleton; Tracy Turnblad; Velma Von Tussle | Donna Vivino | Replacement Performer |
+| Denizen of Baltimore; Shelly; Tracy Turnblad | Lori Eve Marinacci | Replacement Performer |
+| Denizen of Baltimore; Sketch; Corny Collins; Link Larkin | Van Hughes | Replacement Performer |
+| Denizen of Baltimore; Sketch; Corny Collins; Link Larkin | Bryan West | Replacement Performer |
+| Denizen of Baltimore; Sketch; Link Larkin | Curt Hansen | Replacement Performer |
+| Denizen of Baltimore; Tammy; Amber Von Tussle; Penny Pingleton | Hayley Podschun | Replacement Performer |
+| Denizen of Baltimore; Tammy; Gym Teacher; Matron; Prudy Pingleton; Penny Pingleton | Lindsay Nicole Chambers | Replacement Performer |
+| Denizen of Baltimore; Thad | Dwayne Cooper | Replacement Performer |
+| Denizen of Baltimore; Thad; Swing; One of The Dynamites; Seaweed J. Stubbs | Tommar Wilson | Replacement Performer |
+| Duane | Kevin Hale | Replacement Performer |
+| Edna Turnblad; Guard; Harriman F. Spritzer; Mr. Pinky; Principal | JP Dougherty | Replacement Performer |
+| Edna Turnblad; Guard; Harriman F. Spritzer; Mr. Pinky; Principal; Wilbur Turnblad | Ed Romanoff | Replacement Performer |
+| Edna Turnblad; Guard; Harriman F. Spritzer; Mr. Pinky; Principal; Wilbur Turnblad | Scott Davidson | Replacement Performer |
+| Fender; Corny Collins; Link Larkin | John Jeffrey Martin | Replacement Performer |
+| Gilbert | Eric L Christian | Replacement Performer |
+| Gilbert; Denizen of Baltimore; Duane; Swing | Willis White | Replacement Performer |
+| Guard; Harriman F. Spritzer; Mr. Pinky; Principal; Edna Turnblad; Guard; Harriman F. Spritzer; Mr. Pinky; Principal; Wilbur Turnblad | Blake Hammond | Replacement Performer |
+| Gym Teacher; Matron; One of The Dynamites | Danielle Lee Greaves | Replacement Performer |
+| Gym Teacher; Matron; Prudy Pingleton | Shoshana Bean | Replacement Performer |
+| Gym Teacher; Matron; Prudy Pingleton; Velma Von Tussle | Liz Larsen | Replacement Performer |
+| Harriman F. Spritzer; Mr. Pinky; Principal | Kenny Morris | Replacement Performer |
+| Little Inez | Carla Duren | Replacement Performer |
+| Lou Ann | Becky Gulsvig | Replacement Performer |
+| Lou Ann; Amber Von Tussle | Jackie Seiden | Replacement Performer |
+| Motormouth Maybelle | Charlotte Crossley | Replacement Performer |
+| One of The Dynamites | Judine Hawkins Richárd | Replacement Performer |
+| One of The Dynamites | Amanda DeFreitas | Replacement Performer |
+| One of The Dynamites; Denizen of Baltimore; Swing; One of The Dynamites | CJay Philip | Replacement Performer |
+| One of The Dynamites; Seaweed J. Stubbs | Rashad Naylor | Replacement Performer |
+| One of The Dynamites; Swing; One of The Dynamites; Motormouth Maybelle | Tracee Beazer | Replacement Performer |
+| Shelly | Leslie Rodriguez Kritzer | Replacement Performer |
+| Sketch; Link Larkin | Serge Kushnier | Replacement Performer |
+| Swing | Clyde Alves | Replacement Performer |
+| Swing | Jennie Ford | Replacement Performer |
+| Swing | Michael Longoria | Replacement Performer |
+| Swing | Abdul Latif | Replacement Performer |
+| Swing | Ryan Christopher Chotto | Replacement Performer |
+| Swing; Corny Collins | Rusty Mowery | Replacement Performer |
+| Swing; Corny Collins; Guard; Harriman F. Spritzer; Mr. Pinky; Principal | Peter Matthew Smith | Replacement Performer |
+| Swing; Corny Collins; Guard; Harriman F. Spritzer; Mr. Pinky; Principal | Robbie Roby | Replacement Performer |
+| Swing; Gym Teacher; Matron; Prudy Pingleton | Lindsay Thomas | Replacement Performer |
+| Swing; Gym Teacher; Matron; Prudy Pingleton; Velma Von Tussle | Summer Broyhill | Replacement Performer |
+| Swing; One of The Dynamites | Nicole Powell | Replacement Performer |
+| Swing; One of The Dynamites | Denosh Bennett | Replacement Performer |
+| Swing; Penny Pingleton | Jacqui Polk | Replacement Performer |
+| Swing; Seaweed J. Stubbs | Matthew Morgan | Replacement Performer |
+| Tammy | Heather Lindell | Replacement Performer |
+| Tammy; Brenda; Denizen of Baltimore; Swing; Penny Pingleton | Lauren Kling | Replacement Performer |
+| Tammy; Swing; Amber Von Tussle; Gym Teacher; Matron; Prudy Pingleton | Brooke Engen | Replacement Performer |
+| Tracy Turnblad | Kathy Brier | Replacement Performer |
+| Tracy Turnblad | Marissa Perry | Replacement Performer |
+| Tracy Turnblad | Annie Funke | Replacement Performer |
+| Tracy Turnblad | Katrina Rose Dideriksen | Replacement Performer |
+| Tracy Turnblad | Michelle Dowdy | Replacement Performer |
+| Tracy Turnblad | Shannon Durig | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Seth Farber |
+| Associate Conductor | Keith Cotton |
+| Conductor | Lon Hoyt |
+| Musical Director | Lon Hoyt |
+| Orchestrations | Harold Wheeler |
 | assistant conductor | Seth Farber |
 | composer | Marc Shaiman |
 | lyricist | Scott Wittman |
@@ -2469,6 +3942,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Michele Lynch |
+| Associate Director | Matt Lenz |
+| Choreographer | Jerry Mitchell |
+| Director | Jack O'Brien |
 | assistant director | Matt Lenz |
 | associate choreographer | Michele Lynch |
 | choreographer | Jerry Mitchell |
@@ -2478,6 +3955,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Laura Oppenheimer |
+| Assistant Lighting Designer | Paul Miller |
+| Assistant Set Designer | Emily Beck, Robert Bissinger, Ted LeFevre |
+| Associate Costume Designer | Martha Bromelmeier |
+| Associate Lighting Designer | Philip S Rosenberg |
+| Associate Set Designer | Richard Jaris |
+| Associate Sound Design | John Shivers |
+| Associate Wig and Hair Designer | Amy Solomon |
+| Costume Design | William Ivey Long |
+| Lighting Design | Kenneth Posner |
+| Make-Up Design | Randy Houston Mercer |
+| Scenic Design | David Rockwell |
+| Sound Design | Steve Canyon Kennedy |
+| Wig and Hair Design | Paul Huntley |
 | assistant costume designer | Laura Oppenheimer |
 | assistant lighting designer | Paul Miller |
 | assistant scenic designer | Edmund A. Lefevre Jr. |
@@ -2497,6 +3988,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Tracy Geltman |
+| Associate Company Manager | Aliza Wassner, Tracy Geltman |
+| Associate Producer | Aspen Group, Daniel C Staton, Rhoda Mayerson |
+| Casting | Bernard Telsey, Craig Burns |
+| Company Manager | Aliza Wassner, Marc Borsak, Sammy Ledbetter |
+| General Manager | Laura Green, Richard Frankel Productions |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Press Representative | Alyssa Hart, Carrie Friedman, Don Summa, Richard Kornberg, Rick Miramontez, Tom D'Ambrosio |
+| Producer | Adam Epstein, Douglas L. Meyer, Elan McAllister, Frederic H Mayerson, James D Stern, Margo Lion, New Line Cinema, Rick Steiner, Sports and Entertainment Limited, The Gordon/Frost Organization, The RFBV Group |
+| Promotions/Marketing | TMG - The Marketing Group |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Tracy Geltman |
 | associate company manager | Aliza Wassner |
@@ -2512,6 +4014,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jason Brouillard, Marisha Ploski, Thomas J Gates |
+| Production Stage Manager | Frank Lombardi, Lois Griffing, Steven Beckler |
+| Stage Manager | J Philip Bassett, Marisha Ploski |
 | assistant stage manager | Marisha Ploski |
 | production stage manager | Frank Lombardi |
 
@@ -2519,6 +4024,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Cello | Sarah Hewitt Roth |
+| Drums | Clint de Ganon |
+| Electric Bass | Francisco Centeno |
+| Guitars | David Spinozza, Jon Herington, Peter Calo |
+| Keyboards | Keith Cotton, Lon Hoyt, Seth Farber |
+| Onstage Guitar | Ashley Parker Angel, Constantine Rousouli, Matthew Morrison |
+| Onstage Harmonica | Kerry Butler, Niki Scalera |
+| Onstage Keyboards | Karen Mason, Linda Hart, Michele Pawk |
+| Percussion | Walter "Wally" Usiatynski |
+| Reeds | Dave Riekenberg, David Mann |
+| Trombone | Birch Johnson |
+| Trumpet | Danny Cahn, Robert Millikan |
+| Violin | Carol Pool, Robert Shaw |
 | cello | Sarah Hewitt Roth |
 | drums | Clint de Ganon |
 | electric bass | Francisco Centeno |
@@ -2536,6 +4054,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to David Rockwell | Joanie Schlafer, Michael Dereskewicz |
+| Assistant to William Ivey Long | Donald Sanders |
+| Assistant to William Ivey-Long | Melissa-Anne Blizzard |
+| Associate to David Rockwell | Barry Richards |
+| Based on the New Line Cinema film written and directed by | John Waters |
+| Book | Mark O'Donnell, Thomas Meehan |
+| Consultant | John Waters |
+| Dance Captain | Brooke Engen, Greg Graham, Jason Snow, Joe Abraham, Lindsay Thomas, Michelle Kittrell, Robbie Roby, Rusty Mowery |
+| In Association with | Allan S. Gordon, Bonnie Osher, Clear Channel Entertainment, Dede Harris, John Osher, Kardana Productions |
+| Lyrics | Marc Shaiman, Scott Wittman |
+| Music | Marc Shaiman |
+| Music Arrangements | Marc Shaiman |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | John Miller |
+| Onstage Glockenspiel | Joel Vig, Kevin Meaney |
+| Photographer | Paul Kolnik |
+| Production Supervisor | Steven Beckler |
+| Technical Supervisor | Tech Production Services, Inc. |
+| World Premiere Produced in Seattle, Washington with | The 5th Avenue Theatre |
 | assistant (to david rockwell) | Joanie Schlafer |
 | assistant (to william ivey-long) | Donald Sanders |
 | associate (to david rockwell) | Barry Richards |
@@ -2606,14 +4143,9 @@ After the march, most of the women are locked up in a women's penitentiary ("The
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
-
-Flags: `non-new-york-venue`, `no-understudies`
 
 ## Sources
 

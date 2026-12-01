@@ -240,7 +240,313 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "A Victim; Adam; Announcer; Monsieur Robert; The Waiter"
+      performer: "Robert Dhéry"
+      person_id: "93983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Clary"
+      person_id: "93886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michel Modo"
+      person_id: "79356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Light Soprano; Madame de Mortemouille; The Schoolmistress; Véronique"
+      performer: "Pamela Austin"
+      person_id: "86608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joan Fagan"
+      person_id: "55900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bette Graham"
+      person_id: "10416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Perfomer"
+      performer: "Nancy Baron"
+      person_id: "83421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Liliane Montevecchi"
+      person_id: "67246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ruth Ann Ullom"
+      person_id: "pbp-ruthannullom"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Clown; A Femme Fatale; Acrobatie; Eve; Mademoiselle Colette; Queen of the Strip-Tease; Speakerine"
+      performer: "Colette Brosset"
+      person_id: "19284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Evee Lynn"
+      person_id: "pbp-eveelynn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Ann Niles"
+      person_id: "75546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Deirdre Ottewill"
+      person_id: "pbp-deirdreottewill"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Filing Clerk; A Pickpocket; The Maitre d'Hotel; The Mother; The Passenger"
+      performer: "Roger Caccia"
+      person_id: "95361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frederick O'Brady"
+      person_id: "pbp-frederickobrady"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pierre Tornade"
+      person_id: "pbp-pierretornade"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Femme Fatale; A Lover; A Lover; Air Hostess; The High Priestess; The Secretary; The Wife"
+      performer: "Yvonne Constant"
+      person_id: "112399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sandra Roveta"
+      person_id: "98509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Ballet Moderne Dancer; A Pupil; The Princess"
+      performer: "Genevieve Coulombel"
+      person_id: "38089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sheila Dee"
+      person_id: "pbp-sheiladee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Ballet Moderne Dancer; A Pupil"
+      performer: "Francoise Dally"
+      person_id: "35149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Perfomer"
+      performer: "The Corps de Ballet"
+      person_id: "pbp-thecorpsdeballet"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Perfomer"
+      performer: "The Dugudu Dancers"
+      person_id: "103743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Femme Fatale; A Pupil"
+      performer: "Jill Hougham"
+      person_id: "55385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agent de Police; Florestan; Rider to the Sea; The Major Domo"
+      performer: "Michael Kent"
+      person_id: "78846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clifford Fearl"
+      person_id: "19076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Perfomer"
+      performer: "The Ladies Athenian Choir"
+      person_id: "pbp-theladiesathenianchoir"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Workman; Amsterdam; Johnny Walker; The Tie Vendor; The Ventriloquist"
+      performer: "Jean Lefevre"
+      person_id: "53627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pierre Olaf"
+      person_id: "90181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roger Saget"
+      person_id: "pbp-rogersaget"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edmond Varrato"
+      person_id: "27266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Filing Clerk; A Pickpocket; A Victim; Mobile Squad; Mr. Spratts; The Gendarme; The Serpent"
+      performer: "Jacques Legras"
+      person_id: "51027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Freres Jacques\" performer; Mobile Squad; The Bystander; The Explorer; The Spahi"
+      performer: "Michel Modo"
+      person_id: "79356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Janney"
+      person_id: "9220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Clown; Buster Brown; Master Percy Smith; Mobile Squad; The Daughter's Lover; The Lover; The Prince"
+      performer: "Pierre Olaf"
+      person_id: "90181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Femme Fatale; Dancer; The Witch Girl"
+      performer: "Nicole Parent"
+      person_id: "84791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Butcher; Général Grosfut; The Boss; The Father; The Husband; The Late Diner"
+      performer: "Ross Parker"
+      person_id: "96413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Policeman; A Workman; Mobile Squad; The Attaché; The Curé; The Elevator Attendant"
+      performer: "Henri Pennec"
+      person_id: "45917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Femme Fatale; A Pupil; The Daughter"
+      performer: "Brigitte Peynaud"
+      person_id: "13004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Femme Fatale; A Passer-by; Dancer; Miss Innocent; The Bird Lover"
+      performer: "Mary Reynolds"
+      person_id: "76207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Perfomer"
+      performer: "The Royal Croquettes"
+      person_id: "pbp-theroyalcroquettes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Pupil; Perfomer"
+      performer: "Anna Stroppini"
+      person_id: "5709"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "C K Alexander"
+      person_id: "13772"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Edmond Varrato"
+      person_id: "27266"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -252,15 +558,73 @@ people:
       role: "lyricist"
       name: "Ross Parker"
       person_id: "96413"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gershon Kingsley"
+      person_id: "40131"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Gerard Calvi"
+      person_id: "40027"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Billy Ternent"
+      person_id: "pbp-billyternent"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ronnie Monro"
+      person_id: "pbp-ronniemonro"
     - department: "direction"
       role: "director"
       name: "Alec Shanks"
       person_id: "2398"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Dhéry"
+      person_id: "93983"
+    - department: "direction"
+      role: "Staging"
+      name: "Alec Shanks"
+      person_id: "2398"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Colette Brosset"
+      person_id: "19284"
     - department: "design"
       role: "scenic designer (for \"administration\")"
       name: "Lila de Nobili"
       person_id: "67211"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alec Shanks"
+      person_id: "2398"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Dignmont"
+      person_id: "pbp-dignmont"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Erté"
+      person_id: "pbp-erte"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Henri Pennec"
+      person_id: "45917"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lila de Nobili"
+      person_id: "67211"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Charles Elson"
+      person_id: "16252"
+  producers:
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
   crew:
     - role: "assistant stage manager"
       name: "Hal Halvorsen"
@@ -271,6 +635,18 @@ people:
     - role: "production stage manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "Production Stage Manager"
+      name: "Neil C Hartley"
+      person_id: "84107"
+    - role: "Stage Manager"
+      name: "Howard Stone"
+      person_id: "47546"
+    - role: "Stage Manager"
+      name: "Hal Halvorsen"
+      person_id: "42897"
+    - role: "Assistant Stage Manager"
+      name: "Hal Halvorsen"
+      person_id: "42897"
   orchestra:
     - instrument: "bass"
       performer: "Aaron Juvelier"
@@ -287,6 +663,22 @@ people:
     - instrument: "drums"
       performer: "Stan Krell"
       person_id: "100795"
+      chair: null
+    - instrument: "Bass"
+      performer: "Aaron Juvelier"
+      person_id: "484"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Ernie Mauro"
+      person_id: "31647"
+      chair: null
+    - instrument: "Drums"
+      performer: "Stan Krell"
+      person_id: "100795"
+      chair: null
+    - instrument: "Piano"
+      performer: "Milt Kraus"
+      person_id: "80045"
       chair: null
   replacements: []
 box_office:
@@ -319,7 +711,7 @@ awards:
     result: "nominated"
     recipient: "Gershon Kingsley"
     recipient_type: "person"
-    person_id: null
+    person_id: "40131"
     productions:
       - "La Plume de Ma Tante"
     production_ids:
@@ -363,11 +755,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -407,6 +797,7 @@ It opened on Broadway at the Royale Theater on November 11, 1958 and closed on D
 | --- | --- |
 | Opened | 1958-11-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-12-17 |
 | Performances | 835 |
 | Intermissions | 1 |
@@ -422,18 +813,42 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "Freres Jacques" performer; Mobile Squad; The Bystander; The Explorer; The Spahi | Michel Modo |
 | A Ballet Moderne Dancer | Genevieve Coulombel |
+| A Ballet Moderne Dancer; A Pupil | Francoise Dally |
+| A Ballet Moderne Dancer; A Pupil; The Princess | Genevieve Coulombel |
+| A Butcher; Général Grosfut; The Boss; The Father; The Husband; The Late Diner | Ross Parker |
 | A Clown | Pierre Olaf |
+| A Clown; A Femme Fatale; Acrobatie; Eve; Mademoiselle Colette; Queen of the Strip-Tease; Speakerine | Colette Brosset |
+| A Clown; Buster Brown; Master Percy Smith; Mobile Squad; The Daughter's Lover; The Lover; The Prince | Pierre Olaf |
 | A Femme Fatale | Brigitte Peynaud |
+| A Femme Fatale; A Lover; A Lover; Air Hostess; The High Priestess; The Secretary; The Wife | Yvonne Constant |
+| A Femme Fatale; A Passer-by; Dancer; Miss Innocent; The Bird Lover | Mary Reynolds |
+| A Femme Fatale; A Pupil | Jill Hougham |
+| A Femme Fatale; A Pupil; The Daughter | Brigitte Peynaud |
+| A Femme Fatale; Dancer; The Witch Girl | Nicole Parent |
+| A Filing Clerk; A Pickpocket; A Victim; Mobile Squad; Mr. Spratts; The Gendarme; The Serpent | Jacques Legras |
+| A Filing Clerk; A Pickpocket; The Maitre d'Hotel; The Mother; The Passenger | Roger Caccia |
 | A Lover | Nadine Gorbatcheff |
 | A Passer-by | Mary Reynolds |
+| A Policeman; A Workman; Mobile Squad; The Attaché; The Curé; The Elevator Attendant | Henri Pennec |
 | A Pupil | Claude Perrin |
 | A Pupil | Francoise Dally |
 | A Pupil | Anna Stroppini |
 | A Pupil | Mona Pivar |
+| A Pupil; Perfomer | Anna Stroppini |
 | A Victim | Jacques Legras |
+| A Victim; Adam; Announcer; Monsieur Robert; The Waiter | Robert Dhéry |
+| A Workman; Amsterdam; Johnny Walker; The Tie Vendor; The Ventriloquist | Jean Lefevre |
 | Adam | Robert Dhéry |
+| Agent de Police; Florestan; Rider to the Sea; The Major Domo | Michael Kent |
+| Light Soprano; Madame de Mortemouille; The Schoolmistress; Véronique | Pamela Austin |
 | Mobile Squad | Henri Pennec |
+| Perfomer | The Dugudu Dancers |
+| Perfomer | Nancy Baron |
+| Perfomer | The Corps de Ballet |
+| Perfomer | The Ladies Athenian Choir |
+| Perfomer | The Royal Croquettes |
 | Performer | The Dugudu Dancers |
 | Performer | Croquettes |
 | Performer | Colette Brosset |
@@ -452,17 +867,44 @@ No pre-Broadway engagement recorded.
 | The Spirit of The Night | Coka Brossecola |
 | The Ventriloquist | Jean Lefevre |
 | The Witch Girl | Nicole Parent |
+| Unnamed role | Bette Graham |
+| Unnamed role | Clifford Fearl |
+| Unnamed role | Edmond Varrato |
+| Unnamed role | Joan Fagan |
+| Unnamed role | Liliane Montevecchi |
+| Unnamed role | Mary Ann Niles |
+| Unnamed role | Michel Modo |
+| Unnamed role | Pierre Olaf |
+| Unnamed role | Ben Janney |
+| Unnamed role | Robert Clary |
+| Unnamed role | Sandra Roveta |
+| Unnamed role | Deirdre Ottewill |
+| Unnamed role | Evee Lynn |
+| Unnamed role | Frederick O'Brady |
+| Unnamed role | Pierre Tornade |
+| Unnamed role | Roger Saget |
+| Unnamed role | Ruth Ann Ullom |
+| Unnamed role | Sheila Dee |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | C K Alexander | Understudy/Swing |
+| Swing | Edmond Varrato | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Gershon Kingsley |
+| Orchestrations | Billy Ternent, Gerard Calvi, Ronnie Monro |
 | composer | Gerard Calvi |
 | lyricist | Ross Parker |
 
@@ -470,18 +912,27 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Colette Brosset |
+| Director | Robert Dhéry |
+| Staging | Alec Shanks |
 | director | Alec Shanks |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Charles Elson |
+| Scenic Design | Alec Shanks, Dignmont, Erté, Henri Pennec, Lila de Nobili |
 | scenic designer (for "administration") | Lila de Nobili |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ben A Boyar |
+| General Manager | Jack Schlissel |
+| Press Representative | Frank Goodman, Ruth Cage, Seymour Krawitz |
+| Producer | David Merrick, Joseph Kipness |
 | company manager | Ben Boyar |
 | general manager | Jack Schlissel |
 | press representative | Seymour Krawitz |
@@ -490,6 +941,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Hal Halvorsen |
+| Production Stage Manager | Neil C Hartley |
+| Stage Manager | Hal Halvorsen, Howard Stone |
 | assistant stage manager | Hal Halvorsen |
 | production stage manager | Neil Hartley |
 | stage manager | Howard Stone |
@@ -498,6 +952,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Aaron Juvelier |
+| Clarinet | Ernie Mauro |
+| Drums | Stan Krell |
+| Piano | Milt Kraus |
 | bass | Aaron Juvelier |
 | clarinet | Ernie Mauro |
 | drums | Stan Krell |
@@ -507,6 +965,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Arrangements | Gerard Calvi |
+| Ballet Mistress | Rita Charisse |
+| Book | Robert Dhéry |
+| Dresses designed by | Jacques Estérel |
+| English lyrics by | Ross Parker |
+| French Lyrics by | Francis Blanche |
+| Music | Gerard Calvi |
+| Music Contractor | Morris Stonzek |
+| Orchestra | Domingo Blazes and his Latin-American Orchestra |
+| Originally Produced By | Jack Hylton |
+| Scenery Supervisor | Charles Elson |
+| Speech Consultant | Dr. Simon R. Mitchneck |
+| Written and Devised by | Robert Dhéry |
 | costumes (gowns) | Jacques Estérel |
 | lyrics (english) | Ross Parker |
 | music contractor | Morris Stonzek |
@@ -541,13 +1012,12 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

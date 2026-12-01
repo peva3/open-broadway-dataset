@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-11-19"
-  closing: null
+  closing: "1933-05-06"
 counts:
   previews: null
   performances: 210
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1932-11-19"
-      end: null
+      end: "1933-05-06"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Dorothy Gish"
+      person_id: "25103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marcella Swanson"
+      person_id: "72119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Reverend Gentleman"
+      performer: "Charles Croker King"
+      person_id: "16127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dagmar Hampf"
+      person_id: "20419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Thirsty Gentleman"
+      performer: "Robert Fischer"
+      person_id: "94099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hella Hinrichs"
+      person_id: "pbp-hellahinrichs"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,8 +164,24 @@ people:
       role: "director (stage director)"
       name: "Ronald T Hammond"
       person_id: "95817"
+    - department: "direction"
+      role: "Staging"
+      name: "Basil Dean"
+      person_id: "8655"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Ronald T Hammond"
+      person_id: "95817"
     - department: "design"
       role: "scenic designer"
+      name: "Rollo Wayne"
+      person_id: "95554"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
+    - department: "design"
+      role: "Scenic Design"
       name: "Rollo Wayne"
       person_id: "95554"
   producers:
@@ -133,8 +191,17 @@ people:
     - role: "producer"
       name: "Lee Shubert"
       person_id: "65730"
+    - role: "Associated Producer"
+      name: "Basil Dean"
+      person_id: "8655"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
   crew:
     - role: "stage manager"
+      name: "Oscar Stirling"
+      person_id: "86272"
+    - role: "Stage Manager"
       name: "Oscar Stirling"
       person_id: "86272"
   orchestra: []
@@ -171,7 +238,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -210,12 +276,13 @@ Directed by Basil Dean, it opened at the Lyric Theatre, London, on 6 April 1931,
 | --- | --- |
 | Opened | 1932-11-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-05-06 |
 | Performances | 210 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -232,17 +299,27 @@ No pre-Broadway engagement recorded.
 | The Lady with the Baekeker | Eda Heinemann |
 | The Lady with the Lost Underclothes | Minna Phillips |
 | The Maid | Polly De Loos |
+| The Reverend Gentleman | Charles Croker King |
 | The Reverend Gentleman | Charles H Croker King |
 | The Thirsty Gentleman | Robert C Fischer |
+| The Thirsty Gentleman | Robert Fischer |
 | The Thirsty Lady | Margaret Arrow |
 | The Young Gentleman Living in Sin | Lowell Gilmore |
 | The Young Lady Living in Sin | Patricia Calvert |
+| Unnamed role | Dagmar Hampf |
+| Unnamed role | Dorothy Gish |
+| Unnamed role | Marcella Swanson |
+| Unnamed role | Hella Hinrichs |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -252,18 +329,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Director | Ronald T Hammond |
+| Staging | Basil Dean |
 | director (stage director) | Ronald T Hammond |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Gladys E Calthrop, Rollo Wayne |
 | scenic designer | Rollo Wayne |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Basil Dean |
+| Producer | Lee Shubert |
 | producer | Lee Shubert |
 | producer (in association with) | Basil Dean |
 
@@ -271,6 +353,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Oscar Stirling |
 | stage manager | Oscar Stirling |
 
 ## Orchestra
@@ -279,7 +362,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Special Music Arrangements | Eugene Goosens |
+| Writer | Dodie Smith |
 
 ## Box Office
 
@@ -299,7 +385,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

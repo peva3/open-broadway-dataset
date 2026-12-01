@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-09-17"
   opening: "1964-09-20"
   closing: "1964-09-26"
 counts:
-  previews: null
+  previews: 4
   performances: 8
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1964-09-20"
       end: "1964-09-26"
@@ -51,12 +51,22 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Penny Moore"
+      performer: "Virginia Vincent"
+      person_id: "108057"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Don Appell"
+      person_id: "23902"
+    - department: "direction"
+      role: "Director"
       name: "Don Appell"
       person_id: "23902"
     - department: "design"
@@ -71,6 +81,18 @@ people:
       role: "costume designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert T Williams"
+      person_id: "94871"
+    - department: "design"
+      role: "Costume Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Gerald Oestreicher"
@@ -78,10 +100,19 @@ people:
     - role: "producer (in association with)"
       name: "Idar Productions"
       person_id: "48084"
+    - role: "Producer"
+      name: "Gerald Oestreicher"
+      person_id: "39923"
+    - role: "Producer"
+      name: "Laurence Feldman"
+      person_id: "pbp-laurencefeldman"
   crew:
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
   orchestra: []
   replacements: []
 box_office:
@@ -113,12 +144,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -137,19 +165,20 @@ sources:
 
 # A Girl Could Get Lucky
 
-*Original play · opened 20 September 1964 at the Cort Theatre (Broadway), New York*
+*Original play · opened 20 September 1964 at the Cort Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1964-09-20 |
-| Previewed from | — |
+| Previewed from | 1964-09-17 |
+| Previews | 4 |
 | Closed | 1964-09-26 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -168,7 +197,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Penny Moore | Virginia Vincent | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -178,12 +213,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Don Appell |
 | director | Don Appell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Will Steven Armstrong |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Robert T Williams |
 | costume designer | Will Steven Armstrong |
 | lighting designer | Jules Fisher |
 | scenic designer | Robert T Williams |
@@ -192,6 +231,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll, Midori Tsuji, Shirley Herz |
+| Producer | Gerald Oestreicher, Laurence Feldman |
 | press representative | Midori Tsuji |
 | producer | Gerald Oestreicher |
 | producer (in association with) | Idar Productions |
@@ -200,6 +241,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James S Gelb |
 | production stage manager | James Gelb |
 
 ## Orchestra
@@ -210,6 +252,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Idar Productions |
+| Writer | Don Appell |
 | playwright | Don Appell |
 
 ## Box Office
@@ -230,8 +274,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -239,7 +281,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

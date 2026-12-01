@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-09-13"
-  closing: null
+  closing: "1927-09-30"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Bijou Theatre"
       city: "New York"
       start: "1927-09-13"
-      end: null
+      end: "1927-09-30"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marvelous Morton"
+      performer: "Ajax"
+      person_id: "pbp-ajax"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Diamond"
+      performer: "Lottie Linthicum"
+      person_id: "68839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doc Smalley"
+      performer: "Edward Nannary"
+      person_id: "28167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Population Harry"
+      performer: "Royal C. Stout"
+      person_id: "pbp-royalcstout"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,8 +171,15 @@ people:
       role: "director (staging)"
       name: "Marc Connelly"
       person_id: "71990"
+    - department: "direction"
+      role: "Staging"
+      name: "Marc Connelly"
+      person_id: "71990"
   producers:
     - role: "producer"
+      name: "Philip Goodman"
+      person_id: "89726"
+    - role: "Producer"
       name: "Philip Goodman"
       person_id: "89726"
   crew: []
@@ -183,7 +218,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -213,12 +247,13 @@ sources:
 | --- | --- |
 | Opened | 1927-09-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-09-30 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Bijou Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -231,17 +266,21 @@ No pre-Broadway engagement recorded.
 | Attendant | Frank Butler |
 | Birdo | Spencer Charters |
 | Doc Smalley | Edward F Nannary |
+| Doc Smalley | Edward Nannary |
 | Ed Le Mott | Harold Elliott |
 | Erma | Sarah Enright |
 | Ferderber | Charles Moran |
 | First Policeman | Jess Barrett |
 | Francine Diamond | Anna Thomas |
 | J. Daniel Thompson | George Hassell |
+| Marvelous Morton | Ajax |
 | Mary | Marguerite Churchill |
 | Mrs. Diamond | Lotta Linthicum |
+| Mrs. Diamond | Lottie Linthicum |
 | Mrs. Marshall | Josephine Hull |
 | Murdock | Murray Alper |
 | Population Harry | C. Stout |
+| Population Harry | Royal C. Stout |
 | Second Policeman | James P Houston |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -249,6 +288,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -258,6 +301,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Marc Connelly |
 | director (staging) | Marc Connelly |
 
 ## Design
@@ -268,6 +312,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Philip Goodman |
 | producer | Philip Goodman |
 
 ## Stage Crew
@@ -282,6 +327,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Herman J Mankiewicz, Marc Connelly |
 | playwright | Herman J Mankiewicz |
 
 ## Box Office
@@ -302,7 +348,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-04-24"
   opening: "1972-05-01"
   closing: "1972-05-20"
 counts:
-  previews: null
+  previews: 9
   performances: 24
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1972-05-01"
       end: "1972-05-20"
@@ -135,7 +135,152 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "One of the Hazelnuts; Angela Adams; Pauline"
+      performer: "Candace Cooke"
+      person_id: "14118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Columbia; Mae Verne; One of the Hazelnuts"
+      performer: "Karin Baker"
+      person_id: "61862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hazel Hughes; Josie; Lady Ffenger; Mrs. Callahan; Mrs. Daniel Webster Hepplewhite; The Kaiser"
+      performer: "Mary Jo Catlett"
+      person_id: "75922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doughboy; Mel"
+      performer: "Ronnie DeMarco"
+      person_id: "95856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hattie; Linda; Marianne; Marilyn; One of the Hazelnuts"
+      performer: "Dorothy Frank"
+      person_id: "25089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kimberly Langley; Mrs. Hepplewhite's Mother"
+      performer: "Patti Karr"
+      person_id: "87352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry Lawrence Levy; Stan"
+      performer: "Joe Masiell"
+      person_id: "56411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doughboy; Joe; One of the Keynoters"
+      performer: "Terry Nicholson"
+      person_id: "103575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nelle Harper; One of the Hazelnuts"
+      performer: "Joyce Nolen"
+      person_id: "60542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abigail; Elsie; One of the Keynoters"
+      performer: "Mary Bracken Phillips"
+      person_id: "75617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don; Doughboy; One of the Keynoters"
+      performer: "David Thomé"
+      person_id: "22343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret Adams"
+      performer: "Barbara Williams"
+      person_id: "8421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby; Frank; Frank Gonzales; Officer; One of the Keynoters"
+      performer: "Ronald Young"
+      person_id: "95829"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Linda; Marilyn"
+      performer: "Karin Baker"
+      person_id: "61862"
+      covers: null
+      start: null
+      end: null
+    - character: "Abigail"
+      performer: "Candace Cooke"
+      person_id: "14118"
+      covers: null
+      start: null
+      end: null
+    - character: "Kimberly Langley; Lady Ffenger; Margaret Adams; Mrs. Hepplewhite's Mother"
+      performer: "Dorothy Frank"
+      person_id: "25089"
+      covers: null
+      start: null
+      end: null
+    - character: "Hazel Hughes; Mrs. Daniel Webster Hepplewhite"
+      performer: "Patti Karr"
+      person_id: "87352"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby; Frank; Frank Gonzales; Officer"
+      performer: "Terry Nicholson"
+      person_id: "103575"
+      covers: null
+      start: null
+      end: null
+    - character: "Angela Adams; Columbia; Elsie; Hattie; Josie; Mae Verne; Marianne; Pauline; The Kaiser"
+      performer: "Joyce Nolen"
+      person_id: "60542"
+      covers: null
+      start: null
+      end: null
+    - character: "Stephen Adams Levy"
+      performer: "Jamie Ross"
+      person_id: "52360"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Callahan"
+      performer: "Barbara Williams"
+      person_id: "8421"
+      covers: null
+      start: null
+      end: null
+    - character: "Gregory Adams; Larry Lawrence Levy"
+      performer: "Ronald Young"
+      person_id: "95829"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -155,6 +300,30 @@ people:
       role: "orchestrator"
       name: "Ted Simons"
       person_id: "103280"
+    - department: "music"
+      role: "Musical Director"
+      name: "Rene Wiegert"
+      person_id: "92169"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Arnold Gross"
+      person_id: "6711"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Norman Paris"
+      person_id: "pbp-normanparis"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Arthur Harris"
+      person_id: "7053"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ted Simons"
+      person_id: "103280"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Rene Wiegert"
+      person_id: "92169"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Karin Baker"
@@ -171,12 +340,32 @@ people:
       role: "choreographer"
       name: "Todd Jackson"
       person_id: "105233"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Brown"
+      person_id: "78494"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Todd Jackson"
+      person_id: "105233"
     - department: "design"
       role: "scenic designer"
       name: "David Guthrie"
       person_id: "21804"
     - department: "design"
       role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Guthrie"
+      person_id: "21804"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Guthrie"
+      person_id: "21804"
+    - department: "design"
+      role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
@@ -186,6 +375,9 @@ people:
     - role: "producer (in association with)"
       name: "William L Witt"
       person_id: "111029"
+    - role: "Producer"
+      name: "Bowman Productions"
+      person_id: "12529"
   crew:
     - role: "production stage manager"
       name: "Jack Timmers"
@@ -194,6 +386,15 @@ people:
       name: "Mary Porter Hall"
       person_id: "76188"
     - role: "assistant stage manager"
+      name: "Terry Nicholson"
+      person_id: "103575"
+    - role: "Production Stage Manager"
+      name: "Jack Timmers"
+      person_id: "50707"
+    - role: "Stage Manager"
+      name: "Mary Porter Hall"
+      person_id: "76188"
+    - role: "Assistant Stage Manager"
       name: "Terry Nicholson"
       person_id: "103575"
   orchestra: []
@@ -227,11 +428,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -254,7 +452,7 @@ sources:
 
 # Different Times
 
-*Original musical · opened 01 May 1972 at the ANTA Washington Square Theatre, New York*
+*Original musical · opened 01 May 1972 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -265,12 +463,13 @@ Different Times is a musical with music, lyrics, and book by Michael Brown. It w
 | Field | Value |
 | --- | --- |
 | Opened | 1972-05-01 |
-| Previewed from | — |
+| Previewed from | 1972-04-24 |
+| Previews | 9 |
 | Closed | 1972-05-20 |
 | Performances | 24 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -281,15 +480,28 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Abigail; Elsie; One of the Keynoters | Mary Bracken Phillips |
+| Bobby; Frank; Frank Gonzales; Officer; One of the Keynoters | Ronald Young |
+| Columbia; Mae Verne; One of the Hazelnuts | Karin Baker |
 | Don | David Thomé |
+| Don; Doughboy; One of the Keynoters | David Thomé |
 | Doughboy | Terry Nicholson |
+| Doughboy; Joe; One of the Keynoters | Terry Nicholson |
+| Doughboy; Mel | Ronnie DeMarco |
 | Gregory Adams | Jamie Ross |
+| Hattie; Linda; Marianne; Marilyn; One of the Hazelnuts | Dorothy Frank |
 | Hazel Hughes | Mary Jo Catlett |
+| Hazel Hughes; Josie; Lady Ffenger; Mrs. Callahan; Mrs. Daniel Webster Hepplewhite; The Kaiser | Mary Jo Catlett |
+| Kimberly Langley; Mrs. Hepplewhite's Mother | Patti Karr |
 | Larry Lawrence Levy | Joe Masiell |
+| Larry Lawrence Levy; Stan | Joe Masiell |
 | Linda | Dorothy Frank |
 | Mae Verne | Karin Baker |
+| Margaret Adams | Barbara Williams |
+| Nelle Harper; One of the Hazelnuts | Joyce Nolen |
 | Officer | Ronald Young |
 | One of the Hazelnuts | Joyce Nolen |
+| One of the Hazelnuts; Angela Adams; Pauline | Candace Cooke |
 | One of the Keynoters | Mary Bracken Phillips |
 | Performer | Candace Cooke |
 | Performer | Barbara Williams |
@@ -301,12 +513,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abigail | Candace Cooke | Understudy/Swing |
+| Angela Adams; Columbia; Elsie; Hattie; Josie; Mae Verne; Marianne; Pauline; The Kaiser | Joyce Nolen | Understudy/Swing |
+| Bobby; Frank; Frank Gonzales; Officer | Terry Nicholson | Understudy/Swing |
+| Gregory Adams; Larry Lawrence Levy | Ronald Young | Understudy/Swing |
+| Hazel Hughes; Mrs. Daniel Webster Hepplewhite | Patti Karr | Understudy/Swing |
+| Kimberly Langley; Lady Ffenger; Margaret Adams; Mrs. Hepplewhite's Mother | Dorothy Frank | Understudy/Swing |
+| Linda; Marilyn | Karin Baker | Understudy/Swing |
+| Mrs. Callahan | Barbara Williams | Understudy/Swing |
+| Stephen Adams Levy | Jamie Ross | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Arnold Gross |
+| Music Orchestrations | Arthur Harris, Norman Paris, Ted Simons |
+| Musical Director | Rene Wiegert |
+| Vocal Arrangements | Rene Wiegert |
 | assistant conductor | Arnold Gross |
 | lyricist | Michael Brown |
 | orchestrator | Ted Simons |
@@ -316,6 +546,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Todd Jackson |
+| Director | Michael Brown |
 | assistant to the choreographer | Karin Baker |
 | assistant to the director | Kevin P Norton |
 | choreographer | Todd Jackson |
@@ -325,6 +557,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Guthrie |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | David Guthrie |
 | lighting designer | Martin Aronstein |
 | scenic designer | David Guthrie |
 
@@ -332,6 +567,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Manager | Virigina Snow |
+| Press Assistant | Michael Ewell |
+| Press Representative | David Powers |
+| Producer | Bowman Productions |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the general manager | Audrey Koran |
 | general manager | Virigina Snow |
@@ -344,6 +584,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Terry Nicholson |
+| Production Stage Manager | Jack Timmers |
+| Stage Manager | Mary Porter Hall |
 | assistant stage manager | Terry Nicholson |
 | production stage manager | Jack Timmers |
 | stage manager | Mary Porter Hall |
@@ -356,6 +599,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate to Mr. Aronstein | Lawrence Metzler |
+| Audio | Jack Shearing |
+| Book | Michael Brown |
+| Dance Arrangements | Rene Wiegert |
+| Dance Captain | Todd Jackson |
+| Lyrics | Michael Brown |
+| Music | Michael Brown |
+| Music Contractor | Bernard Karl |
+| Music Preparation | Leslie Abramson |
+| Produced in association with | William J. Gumperz, William L Witt |
 | associate to mr. aronstein | Lawrence Metzler |
 | music contractor | Bernard Karl |
 | music preparation | Leslie Abramson |
@@ -378,15 +631,13 @@ The show follows a Boston family from 1905 to 1970. It covers the decades and th
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

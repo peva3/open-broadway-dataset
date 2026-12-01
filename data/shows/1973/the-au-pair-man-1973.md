@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-12-13"
   opening: "1973-12-27"
   closing: "1974-01-27"
 counts:
-  previews: null
+  previews: 17
   performances: 37
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1973-12-27"
       end: "1974-01-27"
@@ -58,7 +58,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Eugene Hartigan"
+      performer: "Curt Dawson"
+      person_id: "20106"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Rogers"
+      performer: "Betty Miller"
+      person_id: "10739"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -70,6 +82,14 @@ people:
       role: "assistant to the director"
       name: "John High"
       person_id: "57721"
+    - department: "direction"
+      role: "Director"
+      name: "Gerald Freedman"
+      person_id: "39870"
+    - department: "direction"
+      role: "Casting Director for NY Shakespeare Festival"
+      name: "Mary Goldberg"
+      person_id: "75810"
     - department: "design"
       role: "scenic designer"
       name: "John Conklin"
@@ -82,6 +102,26 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Miss Harris\\' hair styles designed"
+      name: "Ray Iagnocco"
+      person_id: "91545"
+    - department: "design"
+      role: "Graphic Designer"
+      name: "Susan Frank"
+      person_id: "102088"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -89,11 +129,29 @@ people:
     - role: "associate producer"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "Consultant to the Producer"
+      name: "Novella Nelson"
+      person_id: "85563"
+    - role: "Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
   crew:
     - role: "production stage manager"
       name: "Dean Compton"
       person_id: "22561"
     - role: "stage manager"
+      name: "John Beven"
+      person_id: "56904"
+    - role: "Production Manager for NY Shakespeare Festival at Lincoln Center"
+      name: "Ron Abbott"
+      person_id: "95595"
+    - role: "Production Manager for NY Shakespeare Festival"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "Production Stage Manager"
+      name: "Dean Compton"
+      person_id: "22561"
+    - role: "Stage Manager"
       name: "John Beven"
       person_id: "56904"
   orchestra: []
@@ -187,12 +245,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -213,19 +268,20 @@ sources:
 
 # The au Pair Man
 
-*Original play · opened 27 December 1973 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 27 December 1973 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1973-12-27 |
-| Previewed from | — |
+| Previewed from | 1973-12-13 |
+| Previews | 17 |
 | Closed | 1974-01-27 |
 | Performances | 37 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -245,7 +301,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Eugene Hartigan | Curt Dawson | Understudy/Swing |
+| Mrs. Rogers | Betty Miller | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -255,6 +318,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director for NY Shakespeare Festival | Mary Goldberg |
+| Director | Gerald Freedman |
 | assistant to the director | John High |
 | director | Gerald Freedman |
 
@@ -262,6 +327,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Graphic Designer | Susan Frank |
+| Lighting Design | Martin Aronstein |
+| Miss Harris\' hair styles designed | Ray Iagnocco |
+| Scenic Design | John Conklin |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Martin Aronstein |
 | scenic designer | John Conklin |
@@ -270,6 +340,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Company Manager for NY Shakespeare Festival at Lincoln Center | Charles Willard |
+| Consultant to the Producer | Novella Nelson |
+| General Manager for NY Shakespeare Festival | David Black |
+| General Manager for NY Shakespeare Festival at Lincoln Center | Robert Kamlot |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Faith Geer |
+| Producer | New York Shakespeare Festival |
 | advertising | Don Josephson |
 | associate producer | Bernard Gersten |
 | general press representative | Merle Debuskey |
@@ -280,6 +358,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager for NY Shakespeare Festival | Andrew Mihok |
+| Production Manager for NY Shakespeare Festival at Lincoln Center | Ron Abbott |
+| Production Stage Manager | Dean Compton |
+| Stage Manager | John Beven |
 | production stage manager | Dean Compton |
 | stage manager | John Beven |
 
@@ -291,6 +373,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | George E Joseph |
+| Production Supervisor for NY Shakespeare Festival | David Eidenberg |
+| Special sound | James Reichert |
+| Writer | Hugh Leonard |
 | assistant to martin aronstein | Lawrence Metzler |
 | assistant to miss aldredge | Hilary Rosenfeld |
 | assistant to mr. conklin | James Singelis |
@@ -324,15 +410,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

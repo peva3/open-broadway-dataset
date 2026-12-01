@@ -13,8 +13,8 @@ dates:
   opening: "2012-03-15"
   closing: "2012-06-02"
 counts:
-  previews: null
-  performances: 0
+  previews: 30
+  performances: 78
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -121,14 +121,98 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Linda Loman"
+      performer: "Linda Emond"
+      person_id: "67741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Biff Loman"
+      performer: "Andrew Garfield"
+      person_id: "4702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Happy Loman"
+      performer: "Finn Wittrock"
+      person_id: "33772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Waiter"
+      performer: "Brad Koed"
+      person_id: "pbp-bradkoed"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Linda Loman"
+      performer: "Kathleen McNenny"
+      person_id: "62526"
+      covers: null
+      start: null
+      end: null
+    - character: "Biff Loman; Happy Loman; Bernard"
+      performer: "Brad Koed"
+      person_id: "pbp-bradkoed"
+      covers: null
+      start: null
+      end: null
+    - character: "Willy Loman"
+      performer: "Glenn Fleshler"
+      person_id: "40965"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben; Charley"
+      performer: "Julian Gamble"
+      person_id: "61074"
+      covers: null
+      start: null
+      end: null
+    - character: "Howard Wagner; Stanley; Second Waiter"
+      performer: "Thomas Michael Hammond"
+      person_id: "104656"
+      covers: null
+      start: null
+      end: null
+    - character: "The Woman; Jenny; Miss Forsythe; Letta"
+      performer: "Meredith Holzman"
+      person_id: "pbp-meredithholzman"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Conductor"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Glen Kelly"
+      person_id: "40925"
     - department: "direction"
       role: "director"
       name: "Mike Nichols"
       person_id: "79625"
+    - department: "direction"
+      role: "Director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kathy Hendrickson"
+      person_id: "pbp-kathyhendrickson"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -145,12 +229,117 @@ people:
       role: "sound designer"
       name: "Scott Lehrer"
       person_id: "99012"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ivana Primorac"
+      person_id: "49142"
+    - department: "design"
+      role: "Scenic Design Preparation"
+      name: "Brian Webb"
+      person_id: "12969"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Will Pickens"
+      person_id: "110030"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Jacob Chasman-Beck"
+      person_id: "pbp-jacobchasmanbeck"
   producers:
     - role: "producer"
       name: "Brian Zeilinger"
       person_id: "12972"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Columbia Pictures"
+      person_id: "19394"
+    - role: "Producer"
+      name: "Jean Doumanian"
+      person_id: "pbp-jeandoumanian"
+    - role: "Producer"
+      name: "Merritt Forrest Baer"
+      person_id: "pbp-merrittforrestbaer"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Carl Moellenberg"
+      person_id: "pbp-carlmoellenberg"
+    - role: "Producer"
+      name: "Zeilinger Productions"
+      person_id: "112536"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Jill Cordle"
+      person_id: "55376"
+    - role: "Stage Manager"
+      name: "Matthew Aaron Stern"
+      person_id: "76652"
+  orchestra:
+    - instrument: "Cello"
+      performer: "Sarah Seiver"
+      person_id: "pbp-sarahseiver"
+      chair: null
+    - instrument: "Clarinet, Bass Clarinet"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
+    - instrument: "Flute, Alto Flute"
+      performer: "Katherine Fink"
+      person_id: "62253"
+      chair: null
+    - instrument: "Trumpet, Flugelhorn"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -365,12 +554,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -408,8 +593,9 @@ Death of a Salesman is a 1949 stage play written by the American playwright Arth
 | --- | --- |
 | Opened | 2012-03-15 |
 | Previewed from | 2012-02-13 |
+| Previews | 30 |
 | Closed | 2012-06-02 |
-| Performances | unknown |
+| Performances | 78 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
@@ -426,13 +612,17 @@ No pre-Broadway engagement recorded.
 | Ben | John Glover |
 | Bernard | Fran Kranz |
 | Biff | Andrew Garfield |
+| Biff Loman | Andrew Garfield |
 | Charley | Bill Camp |
 | Happy | Finn Wittrock |
+| Happy Loman | Finn Wittrock |
 | Howard Wagner | Remy Auberjonois |
 | Jenny | Kathleen McNenny |
 | Letta | Elizabeth Morton |
 | Linda | Linda Emond |
+| Linda Loman | Linda Emond |
 | Miss Forsythe | Stephanie Janssen |
+| Second Waiter | Brad Koed |
 | Stanley | Glenn Fleshler |
 | The Woman | Molly Price |
 | Willy Loman | Philip Seymour Hoffman |
@@ -441,22 +631,50 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben; Charley | Julian Gamble | Understudy/Swing |
+| Biff Loman; Happy Loman; Bernard | Brad Koed | Understudy/Swing |
+| Howard Wagner; Stanley; Second Waiter | Thomas Michael Hammond | Understudy/Swing |
+| Linda Loman | Kathleen McNenny | Understudy/Swing |
+| The Woman; Jenny; Miss Forsythe; Letta | Meredith Holzman | Understudy/Swing |
+| Willy Loman | Glenn Fleshler | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Conductor | David Loud |
+| Music Supervisor | Glen Kelly |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Kathy Hendrickson |
+| Director | Mike Nichols |
+| Fight Director | Thomas Schall |
 | director | Mike Nichols |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Lighting Designer | Jacob Chasman-Beck |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Jen Schriever |
+| Associate Sound Designer | Will Pickens |
+| Costume Design | Ann Roth |
+| Hair & Wig Design | David Brian Brown |
+| Lighting Design | Brian MacDevitt |
+| Make-Up Design | Ivana Primorac |
+| Scenic Design | Jo Mielziner |
+| Scenic Design Preparation | Brian Webb |
+| Sound Design | Scott Lehrer |
 | costume designer | Ann Roth |
 | lighting designer | Brian MacDevitt |
 | scenic designer | Jo Mielziner |
@@ -466,20 +684,38 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Casting | Melcap Casting, Mele Nagler |
+| Company Manager | Jennifer Hindman Kemp |
+| Press Representative | Aperture Public Relations, Chris Boneau, Jim Byk, Kelly Guiod |
+| Producer | Carl Moellenberg, Columbia Pictures, Eli Bush, Jean Doumanian, Jon B Platt, Merritt Forrest Baer, Roger Berlind, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stuart Thompson, Zeilinger Productions |
 | producer | Brian Zeilinger |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Jill Cordle |
+| Stage Manager | Matthew Aaron Stern |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Cello | Sarah Seiver |
+| Clarinet, Bass Clarinet | Mark Thrasher |
+| Flute, Alto Flute | Katherine Fink |
+| Trumpet, Flugelhorn | Don Downs |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| General Management | Patrick Gracey, Stuart Thompson Productions |
+| Original Music | Alex North |
+| Playwright | Arthur Miller |
+| Production Management | Aurora Productions |
+| Vocal Coach | Grace Zandarski |
 | playwright | Arthur Miller |
 
 ## Box Office
@@ -525,13 +761,8 @@ The play takes place in 1949. The setting is the Loman home in Brooklyn, located
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

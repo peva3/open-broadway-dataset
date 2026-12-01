@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pope"
+      performer: "John Lynds"
+      person_id: "58012"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,12 +143,26 @@ people:
       role: "director"
       name: "Ilya Motyleff"
       person_id: "48167"
+    - department: "direction"
+      role: "Director"
+      name: "Ilya Motyleff"
+      person_id: "48167"
     - department: "design"
       role: "scenic designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
   producers:
     - role: "producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "Daly's Theatre Stock Co."
+      person_id: "pbp-dalystheatrestockco"
+    - role: "Producer"
       name: "Alexander H Cohen"
       person_id: "2633"
   crew: []
@@ -209,6 +230,7 @@ sources:
 | --- | --- |
 | Opened | 1941-09-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-10-04 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -237,6 +259,7 @@ No pre-Broadway engagement recorded.
 | Mr. Wilberforce | Steve Colton |
 | Pleasance Ambleton | July Blake |
 | Pope | Jack Lynds |
+| Pope | John Lynds |
 | Sir Gilbert Tracey | Austin Fairman |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -244,6 +267,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -253,18 +280,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ilya Motyleff |
 | director | Ilya Motyleff |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Alexander H Cohen, Daly's Theatre Stock Co. |
 | producer | Alexander H Cohen |
 
 ## Stage Crew
@@ -279,6 +309,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ronald Jeans |
 | playwright | Ronald Jeans |
 
 ## Box Office

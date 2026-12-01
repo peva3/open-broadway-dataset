@@ -534,6 +534,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pauline"
+      performer: "Flavia Arcaro"
+      person_id: "33798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvia"
+      performer: "Gladys Baxter"
+      person_id: "40719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Karl"
+      performer: "Paul Davin"
+      person_id: "87541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coquette; Herald"
+      performer: "Lucyle Keeling"
+      person_id: "70070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Franz"
+      performer: "Charles Massinger"
+      person_id: "16703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Roy Miller"
+      person_id: "96585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liane"
+      performer: "Genevieve Naegele"
+      person_id: "38117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mikel Mikeloviz"
+      performer: "Richard Powell"
+      person_id: "93052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Herald"
+      performer: "Cecelia Stockdale"
+      person_id: "15561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Lorent"
+      performer: "Roland Tudor"
+      person_id: "95521"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -546,11 +616,26 @@ people:
       role: "composer"
       name: "Victor Herbert"
       person_id: "107173"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Kroll"
+      person_id: "69156"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tams"
+      person_id: "pbp-tams"
+  producers:
+    - role: "Producer"
+      name: "Jolson Theatre Musical Comedy Company"
+      person_id: "pbp-jolsontheatremusicalcomedycompany"
   crew: []
   orchestra: []
   replacements: []
@@ -623,6 +708,7 @@ Sweethearts is an operetta or musical play in two acts with music by Victor Herb
 | --- | --- |
 | Opened | 1929-09-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-10-05 |
 | Performances | 17 |
 | Intermissions | 1 |
@@ -641,8 +727,10 @@ No pre-Broadway engagement recorded.
 | Aristide Caniche | Lee Daly |
 | Babette | Edith Artley |
 | Baron Petrus Von Tromp | Detmar Poppen |
+| Captain Lorent | Roland Tudor |
 | Clairette | Mary Thurman |
 | Coquette | Lucyle Keeling |
+| Coquette; Herald | Lucyle Keeling |
 | Disdainful Girl | Frances Baviello |
 | Ensemble | Theresa Masters |
 | Ensemble | Betty Hines |
@@ -691,15 +779,21 @@ No pre-Broadway engagement recorded.
 | Ensemble | Pearl Saunders |
 | Ensemble | Peggy Guilbert |
 | Ensemble | Roy Miller |
+| Ensemble | Roy Miller |
 | Ensemble | Ruth Sharpe |
 | Ensemble | Bernie Sager |
 | Ensemble | Bert Melrose |
+| Ensemble; Herald | Cecelia Stockdale |
 | First Footman | Donald Catlin |
 | Hon. Percy Algernon Slingsby | William J McCarthy |
 | Jeannette | Wee Griffin |
+| Liane | Genevieve Naegele |
 | Lizette | Lisette Braddock |
+| Lt. Karl | Paul Davin |
 | Manette | Ethel Lynne |
+| Mikel Mikeloviz | Richard Powell |
 | Military Girl | Frances Moore |
+| Pauline | Flavia Arcaro |
 | Performer | Charles Massinger |
 | Performer | Flavia Arcaro |
 | Performer | Genevieve Naegele |
@@ -707,7 +801,9 @@ No pre-Broadway engagement recorded.
 | Performer | Paul Davin |
 | Performer | Richard Powell |
 | Performer | Roland Tudor |
+| Prince Franz | Charles Massinger |
 | Second Footman | Bronek Wrobleski |
+| Sylvia | Gladys Baxter |
 | Toinette | Florence Cazelle |
 | Village Belle | Sally Galbreaith |
 
@@ -717,10 +813,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Kroll |
 | composer | Victor Herbert |
 | musical director | Louis Kroll |
 
@@ -728,15 +829,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Tams |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jolson Theatre Musical Comedy Company |
 
 ## Stage Crew
 
@@ -750,6 +856,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Fred De+Gresac, Harry B Smith |
+| Lyrics | Robert B Smith |
+| Music | Victor Herbert |
 | book revisions | John Cecil Holm |
 | bookwriter | Harry B Smith |
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1942-08-18"
-  closing: null
+  closing: "1942-09-06"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Carnegie Hall"
       city: "New York"
       start: "1942-08-18"
-      end: null
+      end: "1942-09-06"
       note: null
   pre_broadway:
     flagged: false
@@ -296,6 +296,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fouchette; Singer"
+      performer: "Carl Nelson"
+      person_id: "14347"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -308,11 +315,22 @@ people:
       role: "composer"
       name: "Sigmund Romberg"
       person_id: "100216"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joseph Tushinsky"
+      person_id: "60072"
     - department: "direction"
       role: "director (staging)"
       name: "John Pierce"
       person_id: "58346"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "John Pierce"
+      person_id: "58346"
+  producers:
+    - role: "Producer"
+      name: "Joseph Tushinsky"
+      person_id: "60072"
   crew: []
   orchestra: []
   replacements: []
@@ -348,7 +366,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -387,12 +404,13 @@ It premiered in Philadelphia in 1927 and played on Broadway in 1928. It spawned 
 | --- | --- |
 | Opened | 1942-08-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1942-09-06 |
 | Performances | 24 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Carnegie Hall, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -406,6 +424,7 @@ No pre-Broadway engagement recorded.
 | Besac | Paul Reed |
 | Captain Paul Duval | Gene Barry |
 | Clotilde Lombaste | Hope Emerson |
+| Fouchette; Singer | Carl Nelson |
 | Jacques | George Mitchell |
 | Julie | Doris Patson |
 | Marianne | Ruby Mercer |
@@ -447,10 +466,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Joseph Tushinsky |
 | composer | Sigmund Romberg |
 | musical director | Joseph Tushinsky |
 
@@ -458,6 +482,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Pierce |
 | director (staging) | John Pierce |
 
 ## Design
@@ -466,7 +491,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Joseph Tushinsky |
 
 ## Stage Crew
 
@@ -480,6 +507,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Frank Mandel, Laurence Schwab, Oscar Hammerstein II |
+| Lyrics | Frank Mandel, Laurence Schwab, Oscar Hammerstein II |
+| Music | Sigmund Romberg |
 | bookwriter | Laurence Schwab |
 
 ## Box Office
@@ -501,7 +531,6 @@ The republic flourishes under Robert's guidance, but Marianne, her pride hurt, a
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-03-24"
-  closing: null
+  closing: "1938-05-01"
 counts:
   previews: null
   performances: 53
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1938-03-24"
-      end: null
+      end: "1938-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -275,6 +275,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Victor Piazza"
+      performer: "Lou Polan"
+      person_id: "68924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alec Jenkins"
+      performer: "Alfred Ryder"
+      person_id: "90486"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -283,10 +297,18 @@ people:
       role: "director (staging)"
       name: "Lee Strasberg"
       person_id: "65741"
+    - department: "direction"
+      role: "Staging"
+      name: "Lee Strasberg"
+      person_id: "65741"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
       person_id: "44060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
   producers:
     - role: "producer"
       name: "Cheryl Crawford"
@@ -294,6 +316,9 @@ people:
     - role: "producer (in association with)"
       name: "John Stillman Jr."
       person_id: "58611"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
   crew: []
   orchestra: []
   replacements: []
@@ -330,7 +355,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -360,12 +384,13 @@ sources:
 | --- | --- |
 | Opened | 1938-03-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-05-01 |
 | Performances | 53 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -375,6 +400,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alec Jenkins | Alfred Ryder |
 | Alec Jenkins | Alfred Ryder |
 | Ann Stalling, R.N. | Elizabeth Young |
 | David Grosh, M.D. | Joaquin Souther |
@@ -409,6 +435,7 @@ No pre-Broadway engagement recorded.
 | Steward | Edward Downes |
 | Superintendent Henry Burns, M.D. | Charles Dingle |
 | Thomas Jefferson Gardy | John Alexander |
+| Victor Piazza | Lou Polan |
 | Victor Piazza | Louis Polan |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -416,6 +443,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -425,18 +456,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lee Strasberg |
 | director (staging) | Lee Strasberg |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Harry Horner |
 | scenic designer | Harry Horner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Cheryl Crawford |
 | producer | Cheryl Crawford |
 | producer (in association with) | John Stillman Jr. |
 
@@ -452,6 +486,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the Book "I Knew 3000 Lunatics" by | Dr. Victor R. Small |
+| Produced in Association with | John Stillman Jr. |
+| Writer | Hardie Albright |
 | playwright | Hardie Albright |
 
 ## Box Office
@@ -472,7 +509,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

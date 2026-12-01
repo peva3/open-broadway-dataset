@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-05-01"
-  closing: null
+  closing: "1934-05-12"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1934-05-01"
-      end: null
+      end: "1934-05-12"
       note: null
   pre_broadway:
     flagged: false
@@ -80,8 +80,15 @@ people:
       role: "director (staging)"
       name: "Percival Vivian"
       person_id: "88830"
+    - department: "direction"
+      role: "Staging"
+      name: "Percival Vivian"
+      person_id: "88830"
   producers:
     - role: "producer"
+      name: "Ida Lublenski Ehrlich"
+      person_id: "48046"
+    - role: "Producer"
       name: "Ida Lublenski Ehrlich"
       person_id: "48046"
   crew: []
@@ -120,7 +127,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -150,12 +156,13 @@ sources:
 | --- | --- |
 | Opened | 1934-05-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-05-12 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -178,6 +185,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -186,6 +197,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Percival Vivian |
 | director (staging) | Percival Vivian |
 
 ## Design
@@ -196,6 +208,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Ida Lublenski Ehrlich |
 | producer | Ida Lublenski Ehrlich |
 
 ## Stage Crew
@@ -210,6 +223,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ida Lublenski Ehrlich |
 | playwright | Ida Lublenski Ehrlich |
 
 ## Box Office
@@ -230,7 +244,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

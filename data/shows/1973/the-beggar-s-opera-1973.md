@@ -7,13 +7,13 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1973-12-23"
-  closing: null
+  closing: "1974-01-11"
 counts:
-  previews: null
+  previews: 2
   performances: 6
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Billy Rose Theatre"
       city: "New York"
       start: "1973-12-23"
-      end: null
+      end: "1974-01-11"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Betty Coaxer; Mrs. Peachum"
+      performer: "Mary Lou Rosato"
+      person_id: "76007"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -172,10 +179,26 @@ people:
       role: "musical director"
       name: "Roland Gagnon"
       person_id: "95495"
+    - department: "music"
+      role: "Musical Director"
+      name: "Roland Gagnon"
+      person_id: "95495"
     - department: "direction"
       role: "director"
       name: "Gene Lesser"
       person_id: "37978"
+    - department: "direction"
+      role: "Director"
+      name: "Gene Lesser"
+      person_id: "37978"
+    - department: "direction"
+      role: "Produced by City Center Acting Company (John Houseman, Artistic Director; Margot Harley, Producing Director; Porter Van Zandt, Executive Director); <br> Produced"
+      name: "John Houseman"
+      person_id: "57753"
+    - department: "direction"
+      role: "Produced by City Center Acting Company (John Houseman, Artistic Director; Margot Harley, Producing Director; Porter Van Zandt, Executive Director); <br> Produced"
+      name: "Margot Harley"
+      person_id: "72877"
     - department: "design"
       role: "costume designer"
       name: "Carrie F Robbins"
@@ -188,12 +211,27 @@ people:
       role: "scenic designer"
       name: "Robert Yodice"
       person_id: "95025"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Yodice"
+      person_id: "95025"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "John Houseman"
       person_id: "57753"
   crew:
     - role: "production stage manager"
+      name: "Peter B Mumford"
+      person_id: "89005"
+    - role: "Production Stage Manager"
       name: "Peter B Mumford"
       person_id: "89005"
   orchestra: []
@@ -230,7 +268,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -269,12 +306,13 @@ The piece …
 | --- | --- |
 | Opened | 1973-12-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | 2 |
+| Closed | 1974-01-11 |
 | Performances | 6 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Billy Rose Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -285,6 +323,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Beggar | Benjamin Hendrickson |
+| Betty Coaxer; Mrs. Peachum | Mary Lou Rosato |
 | Crook-Finger'd Jack | Jared Sakren |
 | Dolly Trull | Leah Chandler |
 | Filch | Norman Snow |
@@ -309,10 +348,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Roland Gagnon |
 | dance music arranger | Elizabeth Keen |
 | lyricist | John Gay |
 | musical director | Roland Gagnon |
@@ -321,12 +365,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gene Lesser |
+| Produced by City Center Acting Company (John Houseman, Artistic Director; Margot Harley, Producing Director; Porter Van Zandt, Executive Director); <br> Produced | John Houseman, Margot Harley |
 | director | Gene Lesser |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carrie F Robbins |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Robert Yodice |
 | costume designer | Carrie F Robbins |
 | lighting designer | Martin Aronstein |
 | scenic designer | Robert Yodice |
@@ -335,6 +384,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Sol Jacobson |
 | press representative | Sol Jacobson |
 | producer | John Houseman |
 
@@ -342,6 +392,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter B Mumford |
 | production stage manager | Peter B Mumford |
 
 ## Orchestra
@@ -350,7 +401,14 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | John Gay |
+| Dance Arrangements | Elizabeth Keen |
+| Lyrics | John Gay |
+| Music | John Gay |
+| Music Arrangements | Roland Gagnon |
+| Production Staff | City Center Acting Company |
 
 ## Box Office
 
@@ -374,7 +432,6 @@ Meanwhile, Polly visits Lucy to try to reach an agreement, but Lucy tries to poi
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

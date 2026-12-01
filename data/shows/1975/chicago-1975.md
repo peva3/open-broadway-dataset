@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-05-12"
   opening: "1975-06-03"
   closing: "1977-08-27"
 counts:
@@ -191,7 +191,129 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Lenora Nemetz"
+      person_id: "65993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Liza Minnelli"
+      person_id: "68158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ann Reinking"
+      person_id: "5393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rex Everhart"
+      person_id: "92318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Korthaze"
+      person_id: "92889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Georgia Creighton"
+      person_id: "39701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alaina Reed"
+      person_id: "1734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Marinos"
+      person_id: "89315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "June"
+      performer: "Candy Brown"
+      person_id: "14141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hunyak"
+      performer: "Graciela Daniele"
+      person_id: "41747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Clerk"
+      performer: "Gary Gendell"
+      person_id: "37700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Fogarty"
+      performer: "Richard Korthaze"
+      person_id: "92889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Go-To-Hell-Kitty"
+      performer: "Charlene Ryan"
+      person_id: "15845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge"
+      performer: "Ron Schwinn"
+      person_id: "95685"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mary Sunshine; Matron"
+      performer: "Marsha Bagwell"
+      person_id: "74941"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxie Hart"
+      performer: "Lenora Nemetz"
+      person_id: "65993"
+      covers: null
+      start: null
+      end: null
+    - character: "Amos Hart"
+      performer: "Richard Korthaze"
+      person_id: "92889"
+      covers: null
+      start: null
+      end: null
+    - character: "Velma Kelly"
+      performer: "Michon Peacock"
+      person_id: "79466"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -219,6 +341,14 @@ people:
       role: "musical director"
       name: "Stanley Lebowsky"
       person_id: "100910"
+    - department: "music"
+      role: "Musical Director"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
     - department: "direction"
       role: "director/choreographer"
       name: "Bob Fosse"
@@ -229,6 +359,18 @@ people:
       person_id: "62608"
     - department: "direction"
       role: "assistant choreographer"
+      name: "Tony Stevens"
+      person_id: "105971"
+    - department: "direction"
+      role: "Director"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "Tony Stevens"
       person_id: "105971"
     - department: "design"
@@ -255,6 +397,30 @@ people:
       role: "scenic designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Design"
+      name: "Romaine Green"
+      person_id: "95573"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "John Kasarda"
+      person_id: "57861"
   producers:
     - role: "producer (in association with)"
       name: "Martin Richards"
@@ -262,6 +428,12 @@ people:
     - role: "producer"
       name: "Robert Fryer"
       person_id: "94126"
+    - role: "Producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+    - role: "Producer"
+      name: "James Cresson"
+      person_id: "51372"
   crew:
     - role: "assistant stage manager"
       name: "Nick Malekos"
@@ -272,8 +444,67 @@ people:
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "Production Stage Manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "Stage Manager"
+      name: "Robert Corpora"
+      person_id: "93913"
+    - role: "Stage Manager"
+      name: "Paul Phillips"
+      person_id: "87907"
+    - role: "Assistant Stage Manager"
+      name: "Nick Malekos"
+      person_id: "84689"
+    - role: "Stage Manager"
+      name: "Craig Jacobs"
+      person_id: "19971"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Joan Bell"
+      person_id: "55824"
+      character: "Annie"
+    - role: "Replacement Performer"
+      name: "Steve Elmore"
+      person_id: "101510"
+      character: "Billy Flynn"
+    - role: "Replacement Performer"
+      name: "Ross Miles"
+      person_id: "96409"
+      character: "Court Clerk"
+    - role: "Replacement Performer"
+      name: "Gina Ramsel"
+      person_id: "40599"
+      character: "Go-To-Hell-Kitty"
+    - role: "Replacement Performer"
+      name: "Fern Fitzgerald"
+      person_id: "pbp-fernfitzgerald"
+      character: "Go-To-Hell-Kitty"
+    - role: "Replacement Performer"
+      name: "Karen Burke"
+      person_id: "61762"
+      character: "June"
+    - role: "Replacement Performer"
+      name: "Peter Marinos"
+      person_id: "89315"
+      character: "Mary Sunshine"
+    - role: "Replacement Performer"
+      name: "Debra Lyman"
+      person_id: "22736"
+      character: "Mona"
+    - role: "Replacement Performer"
+      name: "Mace Barrett"
+      person_id: "71176"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Candace Tovar"
+      person_id: "14124"
+      character: "Roxie Hart"
+    - role: "Replacement Performer"
+      name: "Elaine Cancilla"
+      person_id: "28854"
+      character: "Velma Kelly"
 box_office:
   source: null
   first_week: null
@@ -468,11 +699,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -510,7 +739,8 @@ The ongoing 1996 revival of Chicago is the longest-running show currently on Bro
 | Field | Value |
 | --- | --- |
 | Opened | 1975-06-03 |
-| Previewed from | — |
+| Previewed from | 1975-05-12 |
+| Previews | unknown |
 | Closed | 1977-08-27 |
 | Performances | 936 |
 | Intermissions | 1 |
@@ -530,6 +760,7 @@ No pre-Broadway engagement recorded.
 | Amos Hart | Barney Martin |
 | Annie | Michon Peacock |
 | Billy Flynn | Jerry Orbach |
+| Court Clerk | Gary Gendell |
 | Dance Alternate | Hank Brunjes |
 | Dance Alternate | Monica Tiller |
 | Ensemble/Other Roles | Candy Brown |
@@ -539,7 +770,11 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Richard Korthaze |
 | Ensemble/Other Roles | Ron Schwinn |
 | Fred Casely | Christopher Chadman |
+| Go-To-Hell-Kitty | Charlene Ryan |
 | Harry | Paul Solen |
+| Hunyak | Graciela Daniele |
+| Judge | Ron Schwinn |
+| June | Candy Brown |
 | Liz | Cheryl Clark |
 | Martin Harrison | Michael Vita |
 | Mary Sunshine | M O'Haughey |
@@ -548,18 +783,50 @@ No pre-Broadway engagement recorded.
 | Mona | Pamela Sousa |
 | Roxie Hart | Gwen Verdon |
 | Roxie Hart | Lenora Nemetz |
+| Sergeant Fogarty | Richard Korthaze |
+| Unnamed role | Alaina Reed |
+| Unnamed role | Georgia Creighton |
+| Unnamed role | Ann Reinking |
+| Unnamed role | Lenora Nemetz |
+| Unnamed role | Liza Minnelli |
+| Unnamed role | Peter Marinos |
+| Unnamed role | Rex Everhart |
+| Unnamed role | Richard Korthaze |
 | Velma Kelly | Chita Rivera |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amos Hart | Richard Korthaze | Understudy/Swing |
+| Mary Sunshine; Matron | Marsha Bagwell | Understudy/Swing |
+| Roxie Hart | Lenora Nemetz | Understudy/Swing |
+| Velma Kelly | Michon Peacock | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie | Joan Bell | Replacement Performer |
+| Billy Flynn | Steve Elmore | Replacement Performer |
+| Court Clerk | Ross Miles | Replacement Performer |
+| Go-To-Hell-Kitty | Gina Ramsel | Replacement Performer |
+| Go-To-Hell-Kitty | Fern Fitzgerald | Replacement Performer |
+| June | Karen Burke | Replacement Performer |
+| Mary Sunshine | Peter Marinos | Replacement Performer |
+| Mona | Debra Lyman | Replacement Performer |
+| Performer | Mace Barrett | Replacement Performer |
+| Roxie Hart | Candace Tovar | Replacement Performer |
+| Velma Kelly | Elaine Cancilla | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Ralph Burns |
+| Musical Director | Stanley Lebowsky |
 | assistant conductor | Art Wagner |
 | composer | John Kander |
 | dance music arranger | Peter Howard |
@@ -571,6 +838,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Tony Stevens |
+| Choreographer | Bob Fosse |
+| Director | Bob Fosse |
 | assistant choreographer | Tony Stevens |
 | assistant to the director | Kathryn Doby |
 | director/choreographer | Bob Fosse |
@@ -579,6 +849,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | John Kasarda |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Romaine Green |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Tony Walton |
+| Sound Design | Abe Jacob |
 | assistant scenic designer | John Kasarda |
 | costume designer | Patricia Zipprodt |
 | hair designer | Romaine Green |
@@ -590,6 +866,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Associate to General Managers | Nancy Simmons |
+| Casting Consultant | Michael Shurtleff |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | The Merlin Group, Ltd. |
+| Producer | James Cresson, Robert Fryer |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate to general managers | Nancy Simmons |
 | casting consultant | Michael Shurtleff |
@@ -602,6 +884,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Nick Malekos |
+| Production Stage Manager | Phil Friedman |
+| Stage Manager | Craig Jacobs, Paul Phillips, Robert Corpora |
 | assistant stage manager | Nick Malekos |
 | production stage manager | Phil Friedman |
 | stage manager | Paul Phillips |
@@ -614,6 +899,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artwork logo | Tony Walton |
+| Based on the play "Chicago" | Maurine Dallas Watkins |
+| Book | Bob Fosse, Fred Ebb |
+| Dance Arrangements | Peter Howard |
+| Dance Captain | Graciela Daniele |
+| Lyrics | Fred Ebb |
+| Managerial Associate | Frank Scardino |
+| Music | John Kander |
+| Music Contractor | Mel Rodnon |
+| Music Preparation | Al Miller, Mathilde Pincus |
+| Produced in Association with | Ira Bernstein, Joseph Harris, Martin Richards |
 | bookwriter | Bob Fosse |
 | dance captain | Graciela Daniele |
 | music contractor | Mel Rodnon |
@@ -660,14 +956,13 @@ Velma returns to introduce the opening act, resentful of Roxie's manipulation of
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

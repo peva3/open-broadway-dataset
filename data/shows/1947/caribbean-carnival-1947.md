@@ -296,6 +296,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Buster Brown"
+      person_id: "pbp-busterbrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Duke of Iron"
+      person_id: "pbp-dukeofiron"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -308,8 +322,28 @@ people:
       role: "musical director"
       name: "Ken Macomber"
       person_id: "63189"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ken Macomber"
+      person_id: "63189"
     - department: "direction"
       role: "choreographer"
+      name: "Pearl Primus"
+      person_id: "88397"
+    - department: "direction"
+      role: "Director"
+      name: "Samuel L Manning"
+      person_id: "98370"
+    - department: "direction"
+      role: "Director"
+      name: "Col. John H. Hirschman"
+      person_id: "pbp-coljohnhhirschman"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Claude Marchant"
+      person_id: "18796"
+    - department: "direction"
+      role: "Choreographer"
       name: "Pearl Primus"
       person_id: "88397"
     - department: "design"
@@ -320,8 +354,19 @@ people:
       role: "costume designer"
       name: "Lou Eisele"
       person_id: "68881"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lou Eisele"
+      person_id: "68881"
   producers:
     - role: "producer"
+      name: "Adolph Thenstead"
+      person_id: "1137"
+    - role: "Producer"
       name: "Adolph Thenstead"
       person_id: "1137"
   crew: []
@@ -389,6 +434,7 @@ sources:
 | --- | --- |
 | Opened | 1947-12-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-12-13 |
 | Performances | 11 |
 | Intermissions | 1 |
@@ -442,6 +488,8 @@ No pre-Broadway engagement recorded.
 | Performer | Peggy Bernier Watson |
 | Performer | Bernard Taylor |
 | Performer | Samuel L Manning |
+| Performer | Buster Brown |
+| Performer | Duke of Iron |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -449,10 +497,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Ken Macomber |
 | composer/lyricist | Adolph Thenstead |
 | musical director | Ken Macomber |
 
@@ -460,12 +513,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Claude Marchant, Pearl Primus |
+| Director | Col. John H. Hirschman, Samuel L Manning |
 | choreographer | Pearl Primus |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lou Eisele |
+| Scenic Design | Herbert Brodkin |
 | costume designer | Lou Eisele |
 | scenic designer | Herbert Brodkin |
 
@@ -473,6 +530,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Adolph Thenstead |
 | producer | Adolph Thenstead |
 
 ## Stage Crew
@@ -485,7 +543,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | Adolph Thenstead, Samuel L Manning |
+| Music | Adolph Thenstead, Samuel L Manning |
 
 ## Box Office
 

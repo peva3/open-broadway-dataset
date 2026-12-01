@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-03-25"
-  closing: null
+  closing: "1930-04-01"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1930-03-25"
-      end: null
+      end: "1930-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -101,10 +101,17 @@ people:
       role: "director"
       name: "Elwood F Bostwick"
       person_id: "30503"
+    - department: "direction"
+      role: "Director"
+      name: "Elwood F Bostwick"
+      person_id: "30503"
   producers:
     - role: "producer"
       name: "Inc. E.f. Bostwick"
       person_id: "26273"
+    - role: "Producer"
+      name: "E.F. Bostwick, Inc."
+      person_id: "pbp-efbostwickinc"
   crew: []
   orchestra: []
   replacements: []
@@ -141,7 +148,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -171,12 +177,13 @@ sources:
 | --- | --- |
 | Opened | 1930-03-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-04-01 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -202,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,6 +221,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elwood F Bostwick |
 | director | Elwood F Bostwick |
 
 ## Design
@@ -220,6 +232,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | E.F. Bostwick, Inc. |
 | producer | Inc. E.f. Bostwick |
 
 ## Stage Crew
@@ -234,6 +247,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | H F Maltby |
 | playwright | H F Maltby |
 
 ## Box Office
@@ -254,7 +268,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

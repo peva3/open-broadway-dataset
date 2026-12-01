@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1935-05-09"
       end: "1935-05-12"
@@ -434,6 +434,14 @@ people:
       role: "composer"
       name: "Virgilio Ranzato"
       person_id: "107775"
+    - department: "music"
+      role: "Musical Director"
+      name: "Cesare Sodero"
+      person_id: "15754"
+    - department: "music"
+      role: "Composer"
+      name: "Virgilio Ranzato"
+      person_id: "107775"
     - department: "direction"
       role: "choreographer"
       name: "Alex Yakovleff"
@@ -442,10 +450,25 @@ people:
       role: "director"
       name: "Edison Rice"
       person_id: "26983"
+    - department: "direction"
+      role: "Director"
+      name: "Edison Rice"
+      person_id: "26983"
+    - department: "direction"
+      role: "Guest Director from Italy"
+      name: "Mario Mattoli"
+      person_id: "pbp-mariomattoli"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Alex Yakovleff"
+      person_id: "2561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Permanent Italian Theatre"
+      person_id: "pbp-thepermanentitaliantheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -503,7 +526,7 @@ sources:
 
 # The Land of Bells
 
-*Original musical · opened 09 May 1935 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 09 May 1935 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -511,11 +534,12 @@ sources:
 | --- | --- |
 | Opened | 1935-05-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1935-05-12 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -589,10 +613,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Virgilio Ranzato |
+| Musical Director | Cesare Sodero |
 | composer | Virgilio Ranzato |
 | musical director | Cesare Sodero |
 
@@ -600,6 +630,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Alex Yakovleff |
+| Director | Edison Rice |
+| Guest Director from Italy | Mario Mattoli |
 | choreographer | Alex Yakovleff |
 | director | Edison Rice |
 
@@ -611,6 +644,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Permanent Italian Theatre |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -625,6 +659,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Advisor | Alfredo Gandolfi |
+| Book | Carlo Lombardo |
+| Chorus Mistress | Beatrice Plummer |
+| Lyrics | Carlo Lombardo |
 | bookwriter | Carlo Lombardo |
 
 ## Box Office

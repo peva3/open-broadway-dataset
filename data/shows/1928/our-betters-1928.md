@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-02-20"
-  closing: null
+  closing: "1928-06-09"
 counts:
   previews: null
   performances: 128
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1928-02-20"
-      end: null
+      end: "1928-06-09"
       note: null
   pre_broadway:
     flagged: false
@@ -129,6 +129,10 @@ people:
       role: "director (staging)"
       name: "Reginald Bach"
       person_id: "92018"
+    - department: "direction"
+      role: "Staging"
+      name: "Reginald Bach"
+      person_id: "92018"
   producers:
     - role: "producer (in association with)"
       name: "Gilbert Miller"
@@ -136,6 +140,12 @@ people:
     - role: "producer"
       name: "Messmore Kendall"
       person_id: "78336"
+    - role: "Producer"
+      name: "Messmore Kendall"
+      person_id: "78336"
+    - role: "Associated Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew: []
   orchestra: []
   replacements: []
@@ -171,7 +181,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -211,12 +220,13 @@ It premiered at the Nixon Theatre in Atlantic City, New Jersey before transferri
 | --- | --- |
 | Opened | 1928-02-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-06-09 |
 | Performances | 128 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -246,6 +256,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -254,6 +268,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Reginald Bach |
 | director (staging) | Reginald Bach |
 
 ## Design
@@ -264,6 +279,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Gilbert Miller |
+| Producer | Messmore Kendall |
 | producer | Messmore Kendall |
 | producer (in association with) | Gilbert Miller |
 
@@ -279,6 +296,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | W Somerset Maugham |
 | playwright | W Somerset Maugham |
 
 ## Box Office
@@ -299,7 +317,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "2009-04-24"
       end: "2009-07-25"
@@ -100,7 +100,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Annie"
+      performer: "Cassie Beck"
+      person_id: "15270"
+      covers: null
+      start: null
+      end: null
+    - character: "Norman"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      covers: null
+      start: null
+      end: null
+    - character: "Ruth; Sarah"
+      performer: "Angela Pierce"
+      person_id: "4981"
+      covers: null
+      start: null
+      end: null
+    - character: "Reg; Tom"
+      performer: "Tony Ward"
+      person_id: "105988"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -120,6 +144,18 @@ people:
       role: "director"
       name: "Matthew Warchus"
       person_id: "76790"
+    - department: "direction"
+      role: "Director"
+      name: "Matthew Warchus"
+      person_id: "76790"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Annabel Bolton"
+      person_id: "5744"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Mark Schneider"
+      person_id: "74792"
     - department: "design"
       role: "associate sound designer"
       name: "Christopher Cronin"
@@ -152,6 +188,42 @@ people:
       role: "associate lighting designer"
       name: "Vivien Leone"
       person_id: "108228"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Howe"
+      person_id: "21861"
+    - department: "design"
+      role: "Sound Design"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Sound Design"
+      name: "Autograph"
+      person_id: "pbp-autograph"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Daryl A Stone"
+      person_id: "21358"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
   producers:
     - role: "producer (in association with)"
       name: "Barbara ManocherianJennifer Isaacson"
@@ -162,6 +234,54 @@ people:
     - role: "producer"
       name: "Richard Winkler"
       person_id: "93268"
+    - role: "Original Producer"
+      name: "The Old Vic Theatre"
+      person_id: "pbp-theoldvictheatre"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Steven Baruch"
+      person_id: "pbp-stevenbaruch"
+    - role: "Producer"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "Producer"
+      name: "Richard Frankel"
+      person_id: "pbp-richardfrankel"
+    - role: "Producer"
+      name: "Tom Viertel"
+      person_id: "105659"
+    - role: "Producer"
+      name: "Dede Harris"
+      person_id: "pbp-dedeharris"
+    - role: "Producer"
+      name: "Tulchin/Bartner/Lauren Doll"
+      person_id: "pbp-tulchinbartnerlaurendoll"
+    - role: "Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Harriet Newman Leve"
+      person_id: "43578"
+    - role: "Producer"
+      name: "Probo Productions"
+      person_id: "pbp-proboproductions"
+    - role: "Producer"
+      name: "Douglas Smith"
+      person_id: "pbp-douglassmith"
+    - role: "Producer"
+      name: "Michael Filerman"
+      person_id: "78660"
+    - role: "Producer"
+      name: "Jennifer Manocherian"
+      person_id: "54567"
+    - role: "Producer"
+      name: "Richard Winkler"
+      person_id: "93268"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -170,6 +290,15 @@ people:
       name: "Ira Mont"
       person_id: "48368"
     - role: "stage manager"
+      name: "Julia P Jones"
+      person_id: "61008"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Ira Mont"
+      person_id: "48368"
+    - role: "Stage Manager"
       name: "Julia P Jones"
       person_id: "61008"
   orchestra: []
@@ -203,11 +332,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -226,7 +354,7 @@ sources:
 
 # The Norman Conquests: Table Manners
 
-*Revival play · opened 24 April 2009 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 24 April 2009 at the Circle in the Square Theatre, New York*
 
 ## Run
 
@@ -234,11 +362,12 @@ sources:
 | --- | --- |
 | Opened | 2009-04-24 |
 | Previewed from | 2009-04-08 |
+| Previews | unknown |
 | Closed | 2009-07-25 |
 | Performances | unknown |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -264,7 +393,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie | Cassie Beck | Understudy/Swing |
+| Norman | Peter Bradbury | Understudy/Swing |
+| Reg; Tom | Tony Ward | Understudy/Swing |
+| Ruth; Sarah | Angela Pierce | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -276,6 +414,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Mark Schneider |
+| Associate Director | Annabel Bolton |
+| Director | Matthew Warchus |
 | assistant director | Mark Schneider |
 | associate director | Annabel Bolton |
 | director | Matthew Warchus |
@@ -284,6 +425,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Daryl A Stone |
+| Associate Lighting Designer | Vivien Leone |
+| Associate Set Designer | Paul Weimer |
+| Associate Sound Designer | Christopher Cronin |
+| Costume Design | Rob Howell |
+| Lighting Design | David Howe |
+| Scenic Design | Rob Howell |
+| Sound Design | Autograph, Simon Baker |
 | associate costume designer | Daryl Stone |
 | associate lighting designer | Vivien Leone |
 | associate scenic designer | Paul Weimer |
@@ -297,6 +446,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Townsend Teague |
+| Company Manager | Kathy Lowe |
+| General Press Representative | Aperture Public Relations |
+| New York Casting | Jim Carnahan |
+| Original Casting | Gabrielle Dawes |
+| Original Producer | The Old Vic Theatre |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Jim Byk, Rachel Stange |
+| Producer | Dede Harris, Douglas Smith, Eric Falkenstein, Harriet Newman Leve, Jamie deRoy, Jennifer Manocherian, Marc Routh, Michael Filerman, Probo Productions, Richard Frankel, Richard Winkler, Sonia Friedman Productions, Steven Baruch, Tom Viertel, Tulchin/Bartner/Lauren Doll |
+| Promotions/Marketing | Broadway Print And+Mail |
 | advertising | Inc. Spotco |
 | associate company manager | Townsend Teague |
 | casting (new york) | Jim Carnahan C.S.A. |
@@ -313,6 +472,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Ira Mont |
+| Stage Manager | Julia P Jones |
 | production manager | Aurora Productions |
 | production stage manager | Ira Mont |
 | stage manager | Julia P Jones |
@@ -325,6 +487,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Consultant | Elizabeth Smith |
+| In Association with | Barbara Manocherian, Dan Frishwasser, Jane Dubin, Jennifer Isaacson, Pam Laudenslager, Remmel T. Dickinson, True Love Productions |
+| Music | Gary Yershon |
+| Playwright | Alan Ayckbourn |
+| Production Staff | Actors' Equity Association, Circle in the Square Theatre School |
+| UK General Management | Diane Benjamin |
+| US General Management | Frankel Green Theatrical Management |
+| Video Design | Duncan McLean |
 | dialect consultant | Elizabeth A Smith |
 | playwright | Alan Ayckbourn |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -347,7 +517,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -355,7 +525,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-04-12"
   opening: "2004-05-02"
   closing: "2004-08-29"
 counts:
@@ -219,7 +219,123 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "The Bus; The Dryer"
+      performer: "Chuck Cooper"
+      person_id: "18209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandpa Gellman"
+      performer: "Reathel Bean"
+      person_id: "91845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose Stopnick Gellman"
+      performer: "Veanne Cox"
+      person_id: "106769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Radio"
+      performer: "Marva Hicks"
+      person_id: "75442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Washing Machine"
+      performer: "Capathia Jenkins"
+      person_id: "14157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Radio"
+      performer: "Ramona Keller"
+      person_id: "91258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandma Gellman"
+      performer: "Alice Playten"
+      person_id: "3428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jackie Thibodeaux"
+      performer: "Leon G. Thomas III"
+      person_id: "pbp-leongthomasiii"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Noah Gellman"
+      performer: "Sy Adamowsky"
+      person_id: "102442"
+      covers: null
+      start: null
+      end: null
+    - character: "Emmie Thibodeaux; The Radio"
+      performer: "Shannon Antalan"
+      person_id: "99483"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandma Gellman; Rose Stopnick Gellman"
+      performer: "Susan Goodman"
+      person_id: "102096"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandpa Gellman; Mr. Stopnick"
+      performer: "Donald Grody"
+      person_id: "24257"
+      covers: null
+      start: null
+      end: null
+    - character: "Stuart Gellman"
+      performer: "Adam Heller"
+      person_id: "786"
+      covers: null
+      start: null
+      end: null
+    - character: "Dotty Moffett; The Moon; The Radio"
+      performer: "Vanessa A Jones"
+      person_id: "106706"
+      covers: null
+      start: null
+      end: null
+    - character: "The Radio; The Washing Machine"
+      performer: "Ledisi"
+      person_id: "pbp-ledisi"
+      covers: null
+      start: null
+      end: null
+    - character: "Caroline Thibodeaux"
+      performer: "Adriane Lenox"
+      person_id: "1188"
+      covers: null
+      start: null
+      end: null
+    - character: "The Bus; The Dryer"
+      performer: "Milton Craig Nealy"
+      person_id: "80065"
+      covers: null
+      start: null
+      end: null
+    - character: "Jackie Thibodeaux; Joe Thibodeaux"
+      performer: "Chevon Rutty"
+      person_id: "17580"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -239,6 +355,34 @@ people:
       role: "associate conductor"
       name: "Matthew Sklar"
       person_id: "76775"
+    - department: "music"
+      role: "Musical Director"
+      name: "Linda Twine"
+      person_id: "67833"
+    - department: "music"
+      role: "Conductor"
+      name: "Linda Twine"
+      person_id: "67833"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matthew Sklar"
+      person_id: "76775"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Rick Bassett"
+      person_id: "93309"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Joseph Joubert"
+      person_id: "59705"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Buryl Red"
+      person_id: "13588"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Kimberly Grigsby"
+      person_id: "63848"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -249,6 +393,18 @@ people:
       person_id: "47230"
     - department: "direction"
       role: "assistant to the director"
+      name: "Niegel Smith"
+      person_id: "84805"
+    - department: "direction"
+      role: "Director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Hope Clarke"
+      person_id: "47230"
+    - department: "direction"
+      role: "Assistant to the Director"
       name: "Niegel Smith"
       person_id: "84805"
     - department: "design"
@@ -295,6 +451,58 @@ people:
       role: "associate lighting designer"
       name: "Vivien Leone"
       person_id: "108228"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair Design"
+      name: "Jeffrey Frank"
+      person_id: "54294"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Chad McArver"
+      person_id: "15773"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jenny Sawyers"
+      person_id: "54673"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Valerie Marcus Ramshur"
+      person_id: "106616"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Scott Davis"
+      person_id: "98954"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -302,6 +510,66 @@ people:
     - role: "producer"
       name: "Frederick Zollo"
       person_id: "37103"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "Home Box Office, Inc."
+      person_id: "pbp-homeboxofficeinc"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Freddy De Mann"
+      person_id: "36767"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Elisabeth Morten"
+      person_id: "pbp-elisabethmorten"
+    - role: "Producer"
+      name: "Cheryl Wiesenfeld"
+      person_id: "17520"
+    - role: "Producer"
+      name: "Fox Theatricals"
+      person_id: "34476"
+    - role: "Producer"
+      name: "Jennifer Manocherian"
+      person_id: "54567"
+    - role: "Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Producer"
+      name: "Joan Cullman"
+      person_id: "pbp-joancullman"
+    - role: "Producer"
+      name: "Greg Holland"
+      person_id: "41886"
+    - role: "Producer"
+      name: "Scott Nederlander"
+      person_id: "99031"
+    - role: "Producer"
+      name: "Margo Lion"
+      person_id: "72856"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
   crew:
     - role: "production manager"
       name: "Gene O'Donovan"
@@ -315,8 +583,84 @@ people:
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
-  orchestra: []
-  replacements: []
+    - role: "Production Manager"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "Production Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+    - role: "Stage Manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+    - role: "Assistant Stage Manager"
+      name: "Kevin Bertolacci"
+      person_id: "63593"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Matthew Sklar"
+      person_id: "76775"
+      chair: null
+    - instrument: "Bass"
+      performer: "Benjamin Franklin Brown"
+      person_id: "9396"
+      chair: null
+    - instrument: "Cello"
+      performer: "Anja Wood"
+      person_id: "5173"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Steve Bargonetti"
+      person_id: "101475"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Shane Shanahan"
+      person_id: "pbp-shaneshanahan"
+      chair: null
+    - instrument: "Percussion"
+      performer: "John Clancy"
+      person_id: "57126"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Paul Garment"
+      person_id: "87622"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Stephen Wisner"
+      person_id: "pbp-stephenwisner"
+      chair: null
+    - instrument: "Viola"
+      performer: "David Creswell"
+      person_id: "21644"
+      chair: null
+    - instrument: "Violin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Violin"
+      performer: "Christopher Cardona"
+      person_id: "pbp-christophercardona"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Cheryl Alexander"
+      person_id: "17487"
+      character: "Caroline Thibodeaux"
+    - role: "Replacement Performer"
+      name: "John Jellison"
+      person_id: "57838"
+      character: "Grandpa Gellman; Mr. Stopnick"
+    - role: "Replacement Performer"
+      name: "Corwin Tuggles"
+      person_id: "19852"
+      character: "Jackie Thibodeaux; Joe Thibodeaux"
+    - role: "Replacement Performer"
+      name: "Brandi Chavonne Massey"
+      person_id: "12641"
+      character: "The Radio"
+    - role: "Replacement Performer"
+      name: "Tanesha Gary"
+      person_id: "pbp-taneshagary"
+      character: "The Radio"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2004-04-18"
@@ -477,7 +821,7 @@ awards:
     result: "nominated"
     recipient: "Tony Kushner"
     recipient_type: "person"
-    person_id: null
+    person_id: "105913"
     productions:
       - "Caroline, or Change"
     production_ids:
@@ -535,12 +879,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -578,7 +919,8 @@ The show ran both Off-Broadway and on Broadway as well as in London.
 | Field | Value |
 | --- | --- |
 | Opened | 2004-05-02 |
-| Previewed from | — |
+| Previewed from | 2004-04-12 |
+| Previews | unknown |
 | Closed | 2004-08-29 |
 | Performances | 136 |
 | Intermissions | 1 |
@@ -599,9 +941,12 @@ No pre-Broadway engagement recorded.
 | Dotty Moffett | Chandra Wilson |
 | Emmie Thibodeaux | Anika Noni Rose |
 | Grandma Gellman | Sue Goodman |
+| Grandma Gellman | Alice Playten |
 | Grandpa Gellman | Donald Grody |
+| Grandpa Gellman | Reathel Bean |
 | Jackie Thibodeaux | Chevon Rutty |
 | Jackie Thibodeaux | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Jackie Thibodeaux | Leon G. Thomas III |
 | Joe Thibodeaux | Marcus Carl Franklin |
 | Mr. Stopnick | Larry Keith |
 | Noah Gellman | Sy Adamowsky |
@@ -614,24 +959,55 @@ No pre-Broadway engagement recorded.
 | Performer | Adam Heller |
 | Performer | Ramona Keller |
 | Performer | Reathel Bean |
+| Rose Stopnick Gellman | Veanne Cox |
 | Stuart Gellman | David Costabile |
+| The Bus; The Dryer | Chuck Cooper |
 | The Dryer | Milton Craig Nealy |
 | The Moon | Vanessa A Jones |
 | The Moon | Aisha de+Haas |
 | The Radio | Tracy Nicole Chapman |
 | The Radio | Brandi Chavonne Massey |
+| The Radio | Marva Hicks |
+| The Radio | Ramona Keller |
 | The Radio | Shannon Antalan |
+| The Washing Machine | Capathia Jenkins |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Caroline Thibodeaux | Adriane Lenox | Understudy/Swing |
+| Dotty Moffett; The Moon; The Radio | Vanessa A Jones | Understudy/Swing |
+| Emmie Thibodeaux; The Radio | Shannon Antalan | Understudy/Swing |
+| Grandma Gellman; Rose Stopnick Gellman | Susan Goodman | Understudy/Swing |
+| Grandpa Gellman; Mr. Stopnick | Donald Grody | Understudy/Swing |
+| Jackie Thibodeaux; Joe Thibodeaux | Chevon Rutty | Understudy/Swing |
+| Noah Gellman | Sy Adamowsky | Understudy/Swing |
+| Stuart Gellman | Adam Heller | Understudy/Swing |
+| The Bus; The Dryer | Milton Craig Nealy | Understudy/Swing |
+| The Radio; The Washing Machine | Ledisi | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Caroline Thibodeaux | Cheryl Alexander | Replacement Performer |
+| Grandpa Gellman; Mr. Stopnick | John Jellison | Replacement Performer |
+| Jackie Thibodeaux; Joe Thibodeaux | Corwin Tuggles | Replacement Performer |
+| The Radio | Brandi Chavonne Massey | Replacement Performer |
+| The Radio | Tanesha Gary | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Matthew Sklar |
+| Conductor | Linda Twine |
+| Musical Director | Linda Twine |
+| Musical Supervisor | Kimberly Grigsby |
+| Orchestrator | Buryl Red, Joseph Joubert, Rick Bassett |
 | associate conductor | Matthew Sklar |
 | conductor | Linda Twine |
 | musical supervisor | Kimberly Grigsby |
@@ -641,6 +1017,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Niegel Smith |
+| Choreographer | Hope Clarke |
+| Director | George C Wolfe |
 | assistant to the director | Niegel Smith |
 | choreographer | Hope Clarke |
 | director | George C Wolfe |
@@ -649,6 +1028,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Valerie Marcus Ramshur |
+| Assistant Lighting Designer | Scott Davis |
+| Assistant Scenic Designer | Chad McArver, Jenny Sawyers |
+| Associate Lighting Designer | Vivien Leone |
+| Associate Scenic Designer | Paul Weimer |
+| Associate Sound Designer | Jason Strangfeld |
+| Costume Design | Paul Tazewell |
+| Hair Design | Jeffrey Frank |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Scenic Design | Riccardo Hernandez |
+| Sound Design | Jon Weston |
 | assistant costume designer | Valerie Marcus Ramshur |
 | assistant lighting designer | Scott Davis |
 | assistant scenic designer | Jenny Sawyers |
@@ -665,6 +1055,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Bess Eckstein |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Amy Jacobs, Chris Boneau, Juliana Hannett |
+| Producer | Carole Shorenstein Hays, Cheryl Wiesenfeld, Clear Channel Entertainment, Daryl Roth, Elisabeth Morten, Fox Theatricals, Freddy De Mann, Frederick Zollo, Greg Holland, Home Box Office, Inc., Jane Bergère, Jeffrey A. Sine, Jennifer Manocherian, Joan Cullman, Jujamcyn Theaters, Margo Lion, Roger Berlind, Ruth Hendel, Scott Nederlander, Scott Rudin |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Bess Eckstein |
 | casting | Jordan Thaler |
@@ -679,6 +1077,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kevin Bertolacci |
+| Production Manager | Gene O'Donovan |
+| Production Stage Manager | Rick Steiger |
+| Stage Manager | Lisa Dawn Cave |
 | assistant stage manager | Kevin Bertolacci |
 | production manager | Gene O'Donovan |
 | production stage manager | Rick Steiger |
@@ -686,12 +1088,30 @@ No understudies, standbys or swings recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Benjamin Franklin Brown |
+| Cello | Anja Wood |
+| Guitars | Steve Bargonetti |
+| Keyboards | Matthew Sklar |
+| Percussion | John Clancy, Shane Shanahan |
+| Reeds | Paul Garment, Stephen Wisner |
+| Viola | David Creswell |
+| Violin | Christopher Cardona, Paul Woodiel |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Tony Kushner |
+| Dance Captain | Lisa Dawn Cave |
+| General Management Associate | Caroline Prugh |
+| In Association with | The Public Theater |
+| Lyrics | Tony Kushner |
+| Music | Jeanine Tesori |
+| Music Copyist | Steven M Alper |
+| Musical Coordinator | John Miller |
+| Photographer | Michal Daniel |
 | music copyist | Steven Alper |
 | musical coordinator | John Miller |
 | production photographer | Michal Daniel |
@@ -746,13 +1166,9 @@ At the Chanukah party, Noah educates Emmie about the holiday ("The Chanukah Part
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

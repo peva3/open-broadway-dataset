@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-01-28"
-  closing: null
+  closing: "1931-06-01"
 counts:
   previews: null
   performances: 142
@@ -22,7 +22,7 @@ venues:
     - name: "Maxine Elliott's Theatre"
       city: "New York"
       start: "1931-01-28"
-      end: null
+      end: "1931-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Moto"
+      performer: "Peter Goo Chong"
+      person_id: "89179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl Salter"
+      performer: "Douglass R Dumbrille"
+      person_id: "25772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lena"
+      performer: "Vera Hurst"
+      person_id: "106874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Maid; A Nurse"
+      performer: "Charlotte Orr"
+      person_id: "17360"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -147,18 +175,36 @@ people:
       role: "technical director"
       name: "Peter Davis"
       person_id: "89097"
+    - department: "direction"
+      role: "Staging"
+      name: "Marcel Varneli"
+      person_id: "72097"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Peter Davis"
+      person_id: "89097"
     - department: "design"
       role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
     - role: "producer"
       name: "Lee Shubert"
       person_id: "65730"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
   crew:
     - role: "stage manager"
       name: "Fred Kaufman"
       person_id: "36490"
+    - role: "Stage Manager"
+      name: "Frederick Kaufman"
+      person_id: "36954"
   orchestra: []
   replacements: []
 box_office:
@@ -193,7 +239,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -237,12 +282,13 @@ As You Desire Me (Bill Doggett album), a 1956 album by Bill Doggett featuring th
 | --- | --- |
 | Opened | 1931-01-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-06-01 |
 | Performances | 142 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Maxine Elliott's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -254,17 +300,21 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Doctor | John O'Meara |
 | A Maid | Charlotte Orr |
+| A Maid; A Nurse | Charlotte Orr |
 | A Young Man | Cledge Roberts |
 | Another Woman | Amy Jonap |
 | Another Young Man | Hugh Cairns |
 | Boffi | José Ruben |
 | Bruno Pieri | Brandon Peters |
 | Carl Salter | Douglass Dumbrille |
+| Carl Salter | Douglass R Dumbrille |
 | Inez | Dorothy Day |
 | Lena | Vera G Hurst |
+| Lena | Vera Hurst |
 | Masperi | Mortimer Weldon |
 | Mop | Mary Miner |
 | Moto | Goo Chong |
+| Moto | Peter Goo Chong |
 | Salesio | Philip Leigh |
 | The Unknown One | Judith Anderson |
 
@@ -274,6 +324,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -282,6 +336,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Marcel Varneli |
+| Technical Director | Peter Davis |
 | director (staging) | Marcel Varneli |
 | technical director | Peter Davis |
 
@@ -289,18 +345,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Shubert |
 | producer | Lee Shubert |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Frederick Kaufman |
 | stage manager | Fred Kaufman |
 
 ## Orchestra
@@ -311,6 +370,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation from the Italian | Dmitri Ostrov |
+| Writer | Luigi Pirandello |
 | playwright | Luigi Pirandello |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -332,7 +393,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

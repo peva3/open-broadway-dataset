@@ -8,11 +8,11 @@ aliases:
 show_type: "opera"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1952-11-10"
-  closing: null
+  closing: "1952-11-15"
 counts:
   previews: null
   performances: 8
@@ -23,7 +23,7 @@ venues:
     - name: "Mark Hellinger Theatre"
       city: "New York"
       start: "1952-11-10"
-      end: null
+      end: "1952-11-15"
       note: null
   pre_broadway:
     flagged: false
@@ -120,8 +120,20 @@ people:
       role: "musical director"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Eugene Kusmiak"
+      person_id: "32375"
     - department: "direction"
       role: "director (staging)"
+      name: "SM Chartock"
+      person_id: "97708"
+    - department: "direction"
+      role: "Staging"
       name: "SM Chartock"
       person_id: "97708"
     - department: "design"
@@ -132,7 +144,18 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peggy Morrison"
+      person_id: "88638"
+  producers:
+    - role: "Producer"
+      name: "SM Chartock"
+      person_id: "97708"
   crew: []
   orchestra: []
   replacements: []
@@ -169,7 +192,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -199,12 +221,13 @@ sources:
 | --- | --- |
 | Opened | 1952-11-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1952-11-15 |
 | Performances | 8 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Mark Hellinger Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -232,10 +255,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Eugene Kusmiak |
+| Musical Director | Lehman Engel |
 | assistant conductor | Eugene Kusmiak |
 | musical director | Lehman Engel |
 
@@ -243,18 +272,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | SM Chartock |
 | director (staging) | SM Chartock |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Peggy Morrison |
+| Scenic Design | Ralph Alswang |
 | costume designer | Peggy Morrison |
 | scenic designer | Ralph Alswang |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | SM Chartock |
 
 ## Stage Crew
 
@@ -268,6 +302,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sir Arthur Sullivan |
+| Writer | W S Gilbert |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 | theatre owner / operator | Anthony Brady Farrell |
@@ -290,7 +326,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

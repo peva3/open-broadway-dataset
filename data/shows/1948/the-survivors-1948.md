@@ -156,12 +156,58 @@ people:
       start: null
       end: null
       note: null
+    - character: "Finlay Decker"
+      performer: "EG Marshall"
+      person_id: "26277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Cameron"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane Decker"
+      performer: "Jane Seymour"
+      person_id: "pbp-janeseymour"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcus Hedge"
+      performer: "Edwin Bruce"
+      person_id: "28443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff Bagley"
+      performer: "Thomas Hoier"
+      person_id: "104534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morgan Decker"
+      performer: "Kevin Mccarthy"
+      person_id: "99437"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Martin Gabel"
+      person_id: "75255"
+    - department: "direction"
+      role: "Director"
       name: "Martin Gabel"
       person_id: "75255"
     - department: "design"
@@ -172,8 +218,26 @@ people:
       role: "costume designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
   producers:
     - role: "producer"
+      name: "Bernard Hart"
+      person_id: "9612"
+    - role: "Producer"
+      name: "Martin Gabel"
+      person_id: "75255"
+    - role: "Producer"
       name: "Bernard Hart"
       person_id: "9612"
   crew:
@@ -183,6 +247,12 @@ people:
     - role: "stage manager"
       name: "Robert Payson"
       person_id: "94650"
+    - role: "Stage Manager"
+      name: "Robert Payson"
+      person_id: "94650"
+    - role: "Assistant Stage Manager"
+      name: "Edgar Small"
+      person_id: "26952"
   orchestra: []
   replacements: []
 box_office:
@@ -246,6 +316,7 @@ sources:
 | --- | --- |
 | Opened | 1948-01-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-01-24 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -263,16 +334,22 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alcott | Neil Fitzgerald |
 | Finlay Decker | E G Marshall |
+| Finlay Decker | EG Marshall |
+| Jane Decker | Jane Seymour |
 | Jodine Decker | Hume Cronyn |
 | Leonard Hawkes | Kenneth Tobey |
 | Lucy Dunne | Marianne Stewart |
+| Marcus Hedge | Edwin Bruce |
 | Marcus Hedge | Edwin M Bruce |
 | Morgan Decker | Kevin McCarthy |
+| Morgan Decker | Kevin Mccarthy |
 | Reverend Hoyt | Guy Arbury |
 | Roy Clemens | Russell Collins |
 | Rutson Hedge | Marc Lawrence |
+| Sheriff Bagley | Thomas Hoier |
 | Sheriff Bagley | Tom Hoier |
 | Steve Decker | Richard Basehart |
+| Tom Cameron | Anthony Ross |
 | Tom Cameron | Anthony Ross |
 | Townsperson | Edgar Small |
 | Townsperson | Edith Rand |
@@ -286,6 +363,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -294,12 +375,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Martin Gabel |
 | director | Martin Gabel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff |
+| Lighting Design | Boris Aronson |
+| Scenic Design | Boris Aronson |
 | costume designer | Rose Bogdanoff |
 | lighting designer | Boris Aronson |
 
@@ -307,6 +392,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Robert Hector |
+| Company Manager | Albert A Cohen |
+| General Manager | Al Goldin |
+| General Press Representative | Michel Mok |
+| Producer | Bernard Hart, Martin Gabel |
 | associate press representative | Robert Hector |
 | company manager | Albert A Cohen |
 | general manager | Al Goldin |
@@ -317,6 +407,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Edgar Small |
+| Stage Manager | Robert Payson |
 | assistant stage manager | Edgar Small |
 | stage manager | Robert Payson |
 
@@ -328,6 +420,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Irwin Shaw, Martin Gabel, Peter Viertel |
 | assistant to mr. aronson | Lisa Jalowetz |
 | playwright | Peter Viertel |
 

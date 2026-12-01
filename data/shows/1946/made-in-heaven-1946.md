@@ -13,7 +13,7 @@ dates:
   opening: "1946-10-24"
   closing: "1947-01-11"
 counts:
-  previews: null
+  previews: 9
   performances: 92
   intermissions: 0
 runtime_minutes: null
@@ -122,17 +122,32 @@ people:
       role: "director"
       name: "Martin Manulis"
       person_id: "75312"
+    - department: "direction"
+      role: "Director"
+      name: "Martin Manulis"
+      person_id: "75312"
     - department: "design"
       role: "scenic designer"
+      name: "Lawrence L Goldwasser"
+      person_id: "65335"
+    - department: "design"
+      role: "Scenic Design"
       name: "Lawrence L Goldwasser"
       person_id: "65335"
   producers:
     - role: "producer"
       name: "John Golden"
       person_id: "57569"
+    - role: "Producer"
+      name: "John Golden"
+      person_id: "57569"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Elaine Stritch"
+      person_id: "28929"
+      character: "Miss Crowder"
 box_office:
   source: null
   first_week: null
@@ -195,6 +210,7 @@ sources:
 | --- | --- |
 | Opened | 1946-10-24 |
 | Previewed from | — |
+| Previews | 9 |
 | Closed | 1947-01-11 |
 | Performances | 92 |
 | Intermissions | 0 |
@@ -229,6 +245,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Miss Crowder | Elaine Stritch | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -237,18 +259,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Martin Manulis |
 | director | Martin Manulis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lawrence L Goldwasser |
 | scenic designer | Lawrence L Goldwasser |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | John Golden |
 | producer | John Golden |
 
 ## Stage Crew
@@ -263,6 +288,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hagar Wilde |
 | playwright | Hagar Wilde |
 
 ## Box Office

@@ -129,12 +129,23 @@ people:
       role: "director"
       name: "Allan R Kenward"
       person_id: "3704"
+    - department: "direction"
+      role: "Director"
+      name: "Allan R Kenward"
+      person_id: "3704"
     - department: "design"
       role: "scenic designer"
       name: "Albert R Johnson"
       person_id: "2202"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
   producers:
     - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
   crew: []
@@ -202,6 +213,7 @@ sources:
 | --- | --- |
 | Opened | 1942-12-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-01-02 |
 | Performances | 11 |
 | Intermissions | 0 |
@@ -237,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -245,18 +261,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Allan R Kenward |
 | director | Allan R Kenward |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Albert R Johnson |
 | scenic designer | Albert R Johnson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Shubert |
 | producer | Lee Shubert |
 
 ## Stage Crew
@@ -271,6 +290,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Allan R Kenward |
 | playwright | Allan R Kenward |
 
 ## Box Office

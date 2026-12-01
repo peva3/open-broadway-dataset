@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Scotty Thompson"
+      performer: "Charles P Thompson"
+      person_id: "16819"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,16 +171,31 @@ people:
       role: "composer (incidental music)"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Lewis"
       person_id: "94418"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Lewis"
+      person_id: "94419"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
   producers:
     - role: "producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew: []
@@ -241,6 +263,7 @@ sources:
 | --- | --- |
 | Opened | 1940-04-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-05-04 |
 | Performances | 20 |
 | Intermissions | 0 |
@@ -268,6 +291,7 @@ No pre-Broadway engagement recorded.
 | Night Telegraph Operator | James O'Rear |
 | Pat Borlie | Burl Ives |
 | Rocky Mountain Red | Philip Loeb |
+| Scotty Thompson | Charles P Thompson |
 | Scotty Thompson | Charles Thompson |
 | Steve Corrigan | Jack Lambert |
 | Stumpy | William Sands |
@@ -281,28 +305,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Lehman Engel |
 | composer (incidental music) | Lehman Engel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Lewis |
 | director (staging) | Robert Lewis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Kermit Bloomgarden |
 | producer | Kermit Bloomgarden |
 
 ## Stage Crew
@@ -317,6 +349,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Albert Bein |
 | playwright | Albert Bein |
 
 ## Box Office

@@ -13,8 +13,8 @@ dates:
   opening: "2015-03-08"
   closing: "2015-06-28"
 counts:
-  previews: null
-  performances: 0
+  previews: 22
+  performances: 114
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -156,14 +156,116 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Equerry"
+      performer: "Geoffrey Beevers"
+      person_id: "38181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Cameron; Tony Blair"
+      performer: "Rufus Wright"
+      person_id: "96854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecil Beaton; Bishop; Detective"
+      performer: "Anthony Cochrane"
+      person_id: "6148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Secretary; Archbishop"
+      performer: "Michael Rudko"
+      person_id: "79133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queen's Secretary; Mistress of the Robes"
+      performer: "Henny Russell"
+      person_id: "45887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Callaghan; Bishop; Camera Loader; Policeman; Detective"
+      performer: "Tony Ward"
+      person_id: "105988"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Queen Elizabeth II; Queen's Secretary; Camera Loader"
+      performer: "Tracy Sallows"
+      person_id: "106087"
+      covers: null
+      start: null
+      end: null
+    - character: "Gordon Brown; Harold Wilson; Footman"
+      performer: "Anthony Cochrane"
+      person_id: "6148"
+      covers: null
+      start: null
+      end: null
+    - character: "Winston Churchill; Anthony Eden; Equerry"
+      performer: "Michael Rudko"
+      person_id: "79133"
+      covers: null
+      start: null
+      end: null
+    - character: "John Major; David Cameron; Tony Blair; Cecil Beaton; Footman"
+      performer: "Tony Ward"
+      person_id: "105988"
+      covers: null
+      start: null
+      end: null
+    - character: "Margaret Thatcher; Bobo MacDonald"
+      performer: "Henny Russell"
+      person_id: "45887"
+      covers: null
+      start: null
+      end: null
+    - character: "Private Secretary"
+      performer: "Jason Loughlin"
+      person_id: "53154"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Paul Englishby"
+      person_id: "87587"
     - department: "direction"
       role: "director"
       name: "Stephen Daldry"
       person_id: "101237"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Daldry"
+      person_id: "101237"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Justin Martin"
+      person_id: "pbp-justinmartin"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Devon de Mayo"
+      person_id: "pbp-devondemayo"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "Children's Casting Director"
+      name: "Nora Brennan"
+      person_id: "85175"
     - department: "design"
       role: "production designer"
       name: "Bob Crowley"
@@ -176,6 +278,46 @@ people:
       role: "lighting designer"
       name: "Rick Fisher"
       person_id: "93320"
+    - department: "design"
+      role: "Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Rick Fisher"
+      person_id: "93320"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Hair and Make-Up Designer"
+      name: "Ivana Primorac"
+      person_id: "49142"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Rosalind Coombes"
+      person_id: "95974"
+    - department: "design"
+      role: "UK Associate Costume Designer"
+      name: "Irene Bohan"
+      person_id: "48397"
+    - department: "design"
+      role: "U.S. Associate Costume Designer"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Kristina Kloss"
+      person_id: "64173"
+    - department: "design"
+      role: "UK Associate Lighting Designer"
+      name: "Rob Casey"
+      person_id: "pbp-robcasey"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
   producers:
     - role: "producer"
       name: "Wle"
@@ -183,7 +325,70 @@ people:
     - role: "associate producer"
       name: "Marieke Spencer"
       person_id: "73776"
-  crew: []
+    - role: "Producer"
+      name: "Matthew Byam Shaw"
+      person_id: "76670"
+    - role: "Producer"
+      name: "Robert Fox"
+      person_id: "pbp-robertfox"
+    - role: "Producer"
+      name: "Andy Harries"
+      person_id: "pbp-andyharries"
+    - role: "Producer"
+      name: "Playful Productions"
+      person_id: "pbp-playfulproductions"
+    - role: "Producer"
+      name: "M. Beverly Bartner"
+      person_id: "pbp-mbeverlybartner"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "MSG WLE, LLC"
+      person_id: "pbp-msgwlellc"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Alice Tulchin"
+      person_id: "pbp-alicetulchin"
+    - role: "Associate Producer"
+      name: "Nick Salmon"
+      person_id: "84708"
+    - role: "Associate Producer"
+      name: "Nia Janis"
+      person_id: "pbp-niajanis"
+    - role: "Associate Producer"
+      name: "Marieke Spencer"
+      person_id: "73776"
+    - role: "Associate Producer"
+      name: "Georgia Gatti"
+      person_id: "pbp-georgiagatti"
+  crew:
+    - role: "Production Props Supervisor"
+      name: "Buist Bickley"
+      person_id: "13458"
+    - role: "Production Stage Manager"
+      name: "Jill Cordle"
+      person_id: "55376"
+    - role: "Stage Manager"
+      name: "Morgan R Holbrook"
+      person_id: "81807"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -367,11 +572,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -410,8 +612,9 @@ The Audience is a play by the British playwright and screenwriter Peter Morgan. 
 | --- | --- |
 | Opened | 2015-03-08 |
 | Previewed from | 2015-02-14 |
+| Previews | 22 |
 | Closed | 2015-06-28 |
-| Performances | unknown |
+| Performances | 114 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Gerald Schoenfeld Theatre, New York |
@@ -427,18 +630,24 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anthony Eden | Michael Elwyn |
 | Bobo MacDonald | Tracy Sallows |
+| Cecil Beaton; Bishop; Detective | Anthony Cochrane |
 | David Cameron | Rufus Wright |
+| David Cameron; Tony Blair | Rufus Wright |
 | Detective | Tony Ward |
 | Detective | Anthony Cochrane |
+| Equerry | Geoffrey Beevers |
 | Footman | Graydon Long |
 | Footman | Jason Loughlin |
 | Gordon Brown | Rod McLachlan |
 | Harold Wilson | Richard McCabe |
+| James Callaghan; Bishop; Camera Loader; Policeman; Detective | Tony Ward |
 | John Major | Dylan Baker |
 | Margaret Thatcher | Judith Ivey |
 | Private Secretary | Michael Rudko |
+| Private Secretary; Archbishop | Michael Rudko |
 | Queen Elizabeth II | Helen Mirren |
 | Queen's Secretary | Henny Russell |
+| Queen's Secretary; Mistress of the Robes | Henny Russell |
 | The Queen's Equerry | Geoffrey Beevers |
 | Winston Churchill | Dakin Matthews |
 | Young Elizabeth | Elizabeth Teeter |
@@ -448,22 +657,50 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gordon Brown; Harold Wilson; Footman | Anthony Cochrane | Understudy/Swing |
+| John Major; David Cameron; Tony Blair; Cecil Beaton; Footman | Tony Ward | Understudy/Swing |
+| Margaret Thatcher; Bobo MacDonald | Henny Russell | Understudy/Swing |
+| Private Secretary | Jason Loughlin | Understudy/Swing |
+| Queen Elizabeth II; Queen's Secretary; Camera Loader | Tracy Sallows | Understudy/Swing |
+| Winston Churchill; Anthony Eden; Equerry | Michael Rudko | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Paul Englishby |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Justin Martin |
+| Casting Director | Daniel Swee |
+| Children's Casting Director | Nora Brennan |
+| Director | Stephen Daldry |
+| Resident Director | Devon de Mayo |
 | director | Stephen Daldry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Kristina Kloss |
+| Associate Scenic Designer | Rosalind Coombes |
+| Associate Sound Designer | Tony Smolenski IV |
+| Designer | Bob Crowley |
+| Hair and Make-Up Designer | Ivana Primorac |
+| Lighting Designer | Rick Fisher |
+| Sound Designer | Paul Arditti |
+| U.S. Associate Costume Designer | Nancy Palmatier |
+| UK Associate Costume Designer | Irene Bohan |
+| UK Associate Lighting Designer | Rob Casey |
 | lighting designer | Rick Fisher |
 | production designer | Bob Crowley |
 | sound designer | Paul Arditti |
@@ -472,13 +709,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Associate Producer | Georgia Gatti, Marieke Spencer, Nia Janis, Nick Salmon |
+| Company Manager | Kate Egan |
+| General Manager | Bespoke Theatricals |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod |
+| Producer | Alice Tulchin, Andy Harries, Carole Shorenstein Hays, David Mirvish, Jon B Platt, M. Beverly Bartner, MSG WLE, LLC, Matthew Byam Shaw, Playful Productions, Robert Fox, Scott M. Delman, Scott Rudin, Stephanie P McClelland, The Shubert Organization |
 | associate producer | Marieke Spencer |
 | general manager | Bespoke Theatricals |
 | producer | Wle |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Props Supervisor | Buist Bickley |
+| Production Stage Manager | Jill Cordle |
+| Stage Manager | Morgan R Holbrook |
 
 ## Orchestra
 
@@ -491,6 +739,11 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Animal Trainer | Bill Berloni |
+| Playwright | Peter Morgan |
+| Supervising Dialect Coach | William Conacher |
+| Technical Supervisor | Hudson Theatrical Associates |
+| U.S. Dialect & Vocal Coach | Kate Wilson |
 | music | Paul Englishby |
 | playwright | Peter Morgan |
 
@@ -533,13 +786,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

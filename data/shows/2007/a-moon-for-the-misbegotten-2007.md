@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-03-29"
   opening: "2007-04-09"
   closing: "2007-06-10"
 counts:
-  previews: null
+  previews: 13
   performances: 71
   intermissions: 1
 runtime_minutes: null
@@ -79,7 +79,45 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jim Tyrone"
+      performer: "Kevin Spacey"
+      person_id: "63721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "T Stedman Harder"
+      performer: "Billy Carter"
+      person_id: "11478"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Josie Hogan"
+      performer: "Kati Brazda"
+      person_id: "62742"
+      covers: null
+      start: null
+      end: null
+    - character: "Phil Hogan"
+      performer: "Billy Carter"
+      person_id: "11478"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike Hogan; T Stedman Harder"
+      performer: "Nick Westrate"
+      person_id: "84725"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim Tyrone"
+      performer: "Eugene O'Hare"
+      person_id: "32403"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -93,6 +131,14 @@ people:
       person_id: "47389"
     - department: "direction"
       role: "assistant director"
+      name: "Nathan Curry"
+      person_id: "83912"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Davies"
+      person_id: "47389"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Nathan Curry"
       person_id: "83912"
     - department: "design"
@@ -131,10 +177,86 @@ people:
       role: "sound system designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lynette Mauro"
+      person_id: "70399"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Original London Lighting Design"
+      name: "Paule Constable"
+      person_id: "88198"
+    - department: "design"
+      role: "Sound Design"
+      name: "Christopher Shutt"
+      person_id: "18150"
+    - department: "design"
+      role: "Associate UK Set Designer"
+      name: "Paul Atkinson"
+      person_id: "87436"
+    - department: "design"
+      role: "Associate UK Set Designer"
+      name: "Alistair Turner"
+      person_id: "3622"
+    - department: "design"
+      role: "Associate U.S. Set Designer"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Colin Pink"
+      person_id: "19334"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
   producers:
     - role: "producer"
       name: "Max Weitzenhoffer"
       person_id: "77435"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Producer"
+      name: "Ben Sprecher"
+      person_id: "9303"
+    - role: "Producer"
+      name: "Nica Burns"
+      person_id: "pbp-nicaburns"
+    - role: "Producer"
+      name: "Max Weitzenhoffer"
+      person_id: "77435"
+    - role: "Producer"
+      name: "The Old Vic Theatre"
+      person_id: "pbp-theoldvictheatre"
+    - role: "Producer"
+      name: "Spring Sirkin"
+      person_id: "100712"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Louise Forlenza"
+      person_id: "69446"
+    - role: "Producer"
+      name: "Ian Osborne"
+      person_id: "pbp-ianosborne"
+    - role: "Producer"
+      name: "Thomas S. Perakos"
+      person_id: "pbp-thomassperakos"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
   crew:
     - role: "stage manager"
       name: "Bernita Robinson"
@@ -145,6 +267,12 @@ people:
     - role: "production stage manager"
       name: "Bruce A Hoover"
       person_id: "13111"
+    - role: "Production Stage Manager"
+      name: "Bruce A Hoover"
+      person_id: "13111"
+    - role: "Stage Manager"
+      name: "Bernita Robinson"
+      person_id: "9805"
   orchestra: []
   replacements: []
 box_office:
@@ -245,11 +373,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -287,7 +412,8 @@ A Moon for the Misbegotten is a play in four acts by Eugene O'Neill. The play is
 | Field | Value |
 | --- | --- |
 | Opened | 2007-04-09 |
-| Previewed from | — |
+| Previewed from | 2007-03-29 |
+| Previews | 13 |
 | Closed | 2007-06-10 |
 | Performances | 71 |
 | Intermissions | 1 |
@@ -304,18 +430,29 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | James Tyrone, Jr. | Kevin Spacey |
+| Jim Tyrone | Kevin Spacey |
 | Josie Hogan | Eve Best |
 | Josie Hogan | Kati Brazda |
 | Mike Hogan | Eugene O'Hare |
 | Mike Hogan | Nick Westrate |
 | Phil Hogan | Colm Meaney |
+| T Stedman Harder | Billy Carter |
 | T. Stedman Harder | Billy Carter |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jim Tyrone | Eugene O'Hare | Understudy/Swing |
+| Josie Hogan | Kati Brazda | Understudy/Swing |
+| Mike Hogan; T Stedman Harder | Nick Westrate | Understudy/Swing |
+| Phil Hogan | Billy Carter | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -327,6 +464,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Nathan Curry |
+| Director | Howard Davies |
 | assistant director | Nathan Curry |
 | director | Howard Davies |
 
@@ -334,6 +473,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Daniel L. Walker |
+| Associate Sound Designer | Colin Pink |
+| Associate U.S. Set Designer | Bryan Johnson |
+| Associate UK Set Designer | Alistair Turner, Paul Atkinson |
+| Costume Design | Lynette Mauro |
+| Lighting Design | Mark Henderson |
+| Original London Lighting Design | Paule Constable |
+| Scenic Design | Bob Crowley |
+| Sound Design | Christopher Shutt |
 | associate sound designer | Colin Pink |
 | associate u.s. set designer | Bryan Johnson |
 | associate uk set designer | Alistair Turner |
@@ -348,6 +496,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| American Casting | Amy Schecter, Paul Hardt, Stuart Howard, Stuart Howard Associates Ltd. |
+| Casting | Maggie Lunn |
+| Casting Consultant | Marjorie Martin |
+| Company Manager | Mary Miller |
+| General Manager | Peter Bogyo |
+| General Press Representative | Barlow Hartman, Dennis Crowley, John Barlow, Michael Hartman, Michelle Bergmann |
+| Producer | Ben Sprecher, Elliot Martin, Ian Osborne, James L Nederlander, Louise Forlenza, Max Cooper, Max Weitzenhoffer, Nica Burns, Spring Sirkin, The Old Vic Theatre, Thomas S. Perakos, Wendy Federman |
 | advertising | Inc. Spotco |
 | casting | Maggie Lunn |
 | casting (us) | Stuart Howard |
@@ -360,6 +516,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bruce A Hoover |
+| Stage Manager | Bernita Robinson |
 | production manager | Brian Lynch |
 | production stage manager | Bruce A Hoover |
 | stage manager | Bernita Robinson |
@@ -372,6 +530,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Music | Dominic Muldowney |
+| Original Presenter | The Old Vic Theatre |
+| Originally Produced in London | The Old Vic Theatre |
+| Playwright | Eugene O'Neill |
+| Production Photographer | Lorenzo Agius |
+| Production Staff | Actors' Equity Association |
+| Sound System Design | Carl Casella, T Richard Fitzgerald |
+| Technical Manager | Brian Lynch, Theatretech, Inc. |
 | production photographer | Lorenzo Agius |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -415,13 +581,9 @@ The four-act play ends with James Tyrone leaving for New York to handle his moth
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -268,6 +268,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Tucker; At the Barn Dance"
+      performer: "Molly Berger"
+      person_id: "81520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cy"
+      performer: "Rudolph Anders"
+      person_id: "96784"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -280,8 +294,20 @@ people:
       role: "director"
       name: "Philip Gross"
       person_id: "89730"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Gross"
+      person_id: "89730"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Esther Marofschick"
+      person_id: "31865"
     - department: "design"
       role: "scenic designer"
+      name: "Abraham Schneiderman"
+      person_id: "625"
+    - department: "design"
+      role: "Scenic Design"
       name: "Abraham Schneiderman"
       person_id: "625"
   producers:
@@ -291,8 +317,17 @@ people:
     - role: "producer"
       name: "Walter Hartwig"
       person_id: "109098"
+    - role: "Producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Associated Producer"
+      name: "The Manhattan Little Theatre Club, Inc."
+      person_id: "pbp-themanhattanlittletheatreclubinc"
   crew:
     - role: "stage manager"
+      name: "Monty Miller"
+      person_id: "81757"
+    - role: "Stage Manager"
       name: "Monty Miller"
       person_id: "81757"
   orchestra: []
@@ -358,6 +393,7 @@ sources:
 | --- | --- |
 | Opened | 1930-05-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-05-13 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -396,12 +432,14 @@ No pre-Broadway engagement recorded.
 | Bill the Fiddler | Robert Richman |
 | Charlie Winslow | Sol Berlad |
 | Cy | Robert Davis |
+| Cy | Rudolph Anders |
 | Fayetta | Esther Marofschick |
 | Gene Codner | Samuel Roland |
 | Henry | Herman Offer |
 | Ina Codner | Rae D Negrin |
 | John | Milton Rubin |
 | Ma Codner | Dorothy Fowler Gillam |
+| Mrs. Tucker; At the Barn Dance | Molly Berger |
 | Murray Codner | Mortimer V Halpern |
 | Orrin Codner | John H Brown |
 | Parson Biggs | Emanuel Wieder |
@@ -414,6 +452,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -422,6 +464,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Esther Marofschick |
+| Director | Philip Gross |
 | choreographer | Esther Marofschick |
 | director | Philip Gross |
 
@@ -429,12 +473,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Abraham Schneiderman |
 | scenic designer | Abraham Schneiderman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | The Manhattan Little Theatre Club, Inc. |
+| Producer | Walter Hartwig |
 | producer | Walter Hartwig |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -442,6 +489,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Monty Miller |
 | stage manager | Monty Miller |
 
 ## Orchestra
@@ -452,6 +500,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Wallace A Manheimer |
 | playwright | Wallace A Manheimer |
 
 ## Box Office

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1953-09-24"
       end: "1953-11-28"
@@ -142,12 +142,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Spencer Scott"
+      performer: "Louis Gossett, Jr."
+      person_id: "pbp-louisgossettjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony"
+      performer: "Frederic B. Vogel"
+      person_id: "pbp-fredericbvogel"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John Stix"
+      person_id: "58612"
+    - department: "direction"
+      role: "Director"
       name: "John Stix"
       person_id: "58612"
     - department: "design"
@@ -158,8 +176,22 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
   producers:
     - role: "producer"
+      name: "Thomas Noyes"
+      person_id: "104679"
+    - role: "Producer"
+      name: "Lyn Austin"
+      person_id: "70353"
+    - role: "Producer"
       name: "Thomas Noyes"
       person_id: "104679"
   crew:
@@ -169,6 +201,12 @@ people:
     - role: "production stage manager"
       name: "David Kanter"
       person_id: "21898"
+    - role: "Production Stage Manager"
+      name: "David Kanter"
+      person_id: "21898"
+    - role: "Stage Manager"
+      name: "Charles Pratt Jr."
+      person_id: "16849"
   orchestra: []
   replacements: []
 box_office:
@@ -227,7 +265,7 @@ sources:
 
 # Take a Giant Step
 
-*Original play · opened 24 September 1953 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 24 September 1953 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -240,11 +278,12 @@ The plot concerns a black teenager living in a predominantly white environment a
 | --- | --- |
 | Opened | 1953-09-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-11-28 |
 | Performances | 76 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -269,7 +308,9 @@ No pre-Broadway engagement recorded.
 | Poppy | Helen Martin |
 | Rose | Margaret Williams |
 | Spencer Scott | Louis Gossett |
+| Spencer Scott | Louis Gossett, Jr. |
 | Tony | Fred Vogel |
+| Tony | Frederic B. Vogel |
 | Violet | Pauline Myers |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -277,6 +318,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -286,12 +331,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Stix |
 | director | John Stix |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Scenic Design | Eldon Elder |
 | costume designer | Ruth Morley |
 | scenic designer | Eldon Elder |
 
@@ -299,12 +347,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lyn Austin, Thomas Noyes |
 | producer | Thomas Noyes |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David Kanter |
+| Stage Manager | Charles Pratt Jr. |
 | production stage manager | David Kanter |
 | stage manager | Charles Pratt Jr. |
 
@@ -316,6 +367,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Louis Peterson |
 | playwright | Louis Peterson |
 
 ## Box Office

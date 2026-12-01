@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-02-16"
   opening: "1981-03-01"
   closing: "1983-01-02"
 counts:
@@ -177,7 +177,129 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Performer"
+      performer: "Gregory Hines"
+      person_id: "41977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Phyllis Hyman"
+      person_id: "90057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "P J Benjamin"
+      person_id: "86460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hinton Battle"
+      person_id: "47080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gregg Burge"
+      person_id: "41931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Sophisticated Lady"
+      performer: "Mercedes Ellington"
+      person_id: "78205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mercer Ellington"
+      person_id: "78220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Terri Klausner"
+      person_id: "103504"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "For Miss Baskerville; For Miss Hyman"
+      performer: "Naomi Moody"
+      person_id: "83677"
+      covers: null
+      start: null
+      end: null
+    - character: "For Miss Hyman"
+      performer: "Anita Moore"
+      person_id: "5143"
+      covers: null
+      start: null
+      end: null
+    - character: "For Mr. Hines"
+      performer: "Hinton Battle"
+      person_id: "47080"
+      covers: null
+      start: null
+      end: null
+    - character: "For Mr. Hines"
+      performer: "Gregg Burge"
+      person_id: "41931"
+      covers: null
+      start: null
+      end: null
+    - character: "For Mr. Burge"
+      performer: "Michael Scott Gregory"
+      person_id: "79154"
+      covers: null
+      start: null
+      end: null
+    - character: "For Mr. Benjamin"
+      performer: "Michael Lichtefeld"
+      person_id: "78900"
+      covers: null
+      start: null
+      end: null
+    - character: "For Miss Klausner"
+      performer: "Paula Lynn"
+      person_id: "88157"
+      covers: null
+      start: null
+      end: null
+    - character: "For Miss Jamison; Sophisticated Lady"
+      performer: "Valarie Pettiford"
+      person_id: "106546"
+      covers: null
+      start: null
+      end: null
+    - character: "For Miss Jamison"
+      performer: "Wynonna Smith"
+      person_id: "112176"
+      covers: null
+      start: null
+      end: null
+    - character: "For Mr. Battle; For Mr. Chapman"
+      performer: "T A Stephens"
+      person_id: "102753"
+      covers: null
+      start: null
+      end: null
+    - character: "For Mr. Battle; For Mr. Burge; Sophisticated Gentleman"
+      performer: "Faruma Williams"
+      person_id: "33484"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -201,6 +323,26 @@ people:
       role: "music arranger (additional arrangements)"
       name: "Paul Chihara"
       person_id: "87514"
+    - department: "music"
+      role: "Musical Director"
+      name: "Mercer Ellington"
+      person_id: "78220"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Lloyd Mayers"
+      person_id: "68248"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Al Cohn"
+      person_id: "1552"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Lloyd Mayers"
+      person_id: "68248"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Malcolm Dodds"
+      person_id: "pbp-malcolmdodds"
     - department: "direction"
       role: "associate choreographer"
       name: "Bruce Heath"
@@ -217,6 +359,30 @@ people:
       role: "director"
       name: "Michael Smuin"
       person_id: "79189"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donald McKayle"
+      person_id: "24327"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Smuin"
+      person_id: "79189"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Smuin"
+      person_id: "79189"
+    - department: "direction"
+      role: "Co-Choreography and Tap Choreography"
+      name: "Henry LeTang"
+      person_id: "46233"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Bruce Heath"
+      person_id: "13183"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Mercedes Ellington"
+      person_id: "78205"
     - department: "design"
       role: "hair designer"
       name: "Danny Wintrode"
@@ -237,6 +403,26 @@ people:
       role: "costume designer"
       name: "Willa Kim"
       person_id: "110069"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Danny Wintrode"
+      person_id: "21217"
   producers:
     - role: "producer"
       name: "Louise Westergaard"
@@ -244,6 +430,21 @@ people:
     - role: "producer (in association with)"
       name: "Inc Norzar Production"
       person_id: "85558"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Manny Fox"
+      person_id: "pbp-mannyfox"
+    - role: "Producer"
+      name: "Sondra Gilman"
+      person_id: "pbp-sondragilman"
+    - role: "Producer"
+      name: "Burton L. Litwin"
+      person_id: "pbp-burtonllitwin"
+    - role: "Producer"
+      name: "Louise Westergaard"
+      person_id: "69657"
   crew:
     - role: "stage manager"
       name: "Carlos Gorbea"
@@ -254,6 +455,15 @@ people:
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "Production Stage Manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Stage Manager"
+      name: "Carlos Gorbea"
+      person_id: "14511"
+    - role: "Assistant Stage Manager"
+      name: "Kenneth Hanson"
+      person_id: "63352"
   orchestra:
     - instrument: "trumpet"
       performer: "John Longo"
@@ -263,7 +473,83 @@ people:
       performer: "Richard Pratt"
       person_id: "93055"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "Lloyd Mayers"
+      person_id: "68248"
+      chair: null
+    - instrument: "Drums"
+      performer: "Richard Pratt"
+      person_id: "93055"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Longo"
+      person_id: "58000"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Barry Lee Hall"
+      person_id: "pbp-barryleehall"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Denise DiRenzo"
+      person_id: "22959"
+      character: "For Miss Drake; Sophisticated Lady"
+    - role: "Replacement Performer"
+      name: "Mercedes Ellington"
+      person_id: "78205"
+      character: "For Miss Jamison"
+    - role: "Replacement Performer"
+      name: "Lloyd Culbreath"
+      person_id: "68225"
+      character: "For Mr. Chapman; For Mr. Gregory; Sophisticated Gentleman"
+    - role: "Replacement Performer"
+      name: "Adrian Bailey"
+      person_id: "1153"
+      character: "For Mr. Hines"
+    - role: "Replacement Performer"
+      name: "Jackie Patterson"
+      person_id: "50827"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "T A Stephens"
+      person_id: "102753"
+      character: "Replaced Gary Chapman"
+    - role: "Replacement Performer"
+      name: "Michael Scott Gregory"
+      person_id: "79154"
+      character: "Replaced Gregg Burge"
+    - role: "Replacement Performer"
+      name: "Gary Chapman"
+      person_id: "37680"
+      character: "Replaced Hinton Battle"
+    - role: "Replacement Performer"
+      name: "Donna Drake"
+      person_id: "24440"
+      character: "Replaced Terri Klausner"
+    - role: "Replacement Performer"
+      name: "Jeff Veazey"
+      person_id: "54237"
+      character: "Sophisticated Gentleman"
+    - role: "Replacement Performer"
+      name: "Calvin McRae"
+      person_id: "14022"
+      character: "Sophisticated Gentleman; For Mr. Benjamin; For Mr. Correia"
+    - role: "Replacement Performer"
+      name: "Rick Pessagno"
+      person_id: "93347"
+      character: "Sophisticated Gentleman; For Mr. Benjamin; For Mr. Correia; For Mr. Gregory"
+    - role: "Replacement Performer"
+      name: "D'arcy Phifer"
+      person_id: "20302"
+      character: "Sophisticated Lady"
+    - role: "Replacement Performer"
+      name: "Leslie Dockery"
+      person_id: "66676"
+      character: "Sophisticated Lady"
+    - role: "Replacement Performer"
+      name: "Christina Saffran"
+      person_id: "17876"
+      character: "Sophisticated Lady; For Miss Drake"
 box_office:
   source: null
   first_week: null
@@ -413,11 +699,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -453,7 +737,8 @@ Sophisticated Ladies is a musical revue based on the music of Duke Ellington. Th
 | Field | Value |
 | --- | --- |
 | Opened | 1981-03-01 |
-| Previewed from | — |
+| Previewed from | 1981-02-16 |
+| Previews | unknown |
 | Closed | 1983-01-02 |
 | Performances | 767 |
 | Intermissions | 1 |
@@ -476,13 +761,20 @@ No pre-Broadway engagement recorded.
 | Featured Performer | Mercedes Ellington |
 | Featured Performer | Mercer Ellington |
 | Featured Performer | P J Benjamin |
+| Performer | Terri Klausner |
 | Performer | Valarie Pettiford |
 | Performer | Faruma S Williams |
+| Performer | Gregg Burge |
+| Performer | Gregory Hines |
+| Performer | Hinton Battle |
 | Performer | Anita Moore |
 | Performer | Judith Jamison |
+| Performer | Mercer Ellington |
 | Performer | Naomi Moody |
+| Performer | P J Benjamin |
 | Performer | Phyllis Hyman |
 | Performer | Priscilla Baskerville |
+| Performer; Sophisticated Lady | Mercedes Ellington |
 | Sophisticated Gentleman | T A Stephens |
 | Sophisticated Gentleman | Adrian Bailey |
 | Sophisticated Gentleman | Michael Lichtefeld |
@@ -490,17 +782,54 @@ No pre-Broadway engagement recorded.
 | Sophisticated Lady | Wynonna Smith |
 | Sophisticated Lady | Claudia Asbury |
 | Sophisticated Lady | Paula Lynn |
+| Unnamed role | Phyllis Hyman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| For Miss Baskerville; For Miss Hyman | Naomi Moody | Understudy/Swing |
+| For Miss Hyman | Anita Moore | Understudy/Swing |
+| For Miss Jamison | Wynonna Smith | Understudy/Swing |
+| For Miss Jamison; Sophisticated Lady | Valarie Pettiford | Understudy/Swing |
+| For Miss Klausner | Paula Lynn | Understudy/Swing |
+| For Mr. Battle; For Mr. Burge; Sophisticated Gentleman | Faruma Williams | Understudy/Swing |
+| For Mr. Battle; For Mr. Chapman | T A Stephens | Understudy/Swing |
+| For Mr. Benjamin | Michael Lichtefeld | Understudy/Swing |
+| For Mr. Burge | Michael Scott Gregory | Understudy/Swing |
+| For Mr. Hines | Gregg Burge | Understudy/Swing |
+| For Mr. Hines | Hinton Battle | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| For Miss Drake; Sophisticated Lady | Denise DiRenzo | Replacement Performer |
+| For Miss Jamison | Mercedes Ellington | Replacement Performer |
+| For Mr. Chapman; For Mr. Gregory; Sophisticated Gentleman | Lloyd Culbreath | Replacement Performer |
+| For Mr. Hines | Adrian Bailey | Replacement Performer |
+| Performer | Jackie Patterson | Replacement Performer |
+| Replaced Gary Chapman | T A Stephens | Replacement Performer |
+| Replaced Gregg Burge | Michael Scott Gregory | Replacement Performer |
+| Replaced Hinton Battle | Gary Chapman | Replacement Performer |
+| Replaced Terri Klausner | Donna Drake | Replacement Performer |
+| Sophisticated Gentleman | Jeff Veazey | Replacement Performer |
+| Sophisticated Gentleman; For Mr. Benjamin; For Mr. Correia | Calvin McRae | Replacement Performer |
+| Sophisticated Gentleman; For Mr. Benjamin; For Mr. Correia; For Mr. Gregory | Rick Pessagno | Replacement Performer |
+| Sophisticated Lady | D'arcy Phifer | Replacement Performer |
+| Sophisticated Lady | Leslie Dockery | Replacement Performer |
+| Sophisticated Lady; For Miss Drake | Christina Saffran | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Lloyd Mayers |
+| Musical Director | Mercer Ellington |
+| Orchestrator | Al Cohn |
+| Vocal Arrangements | Lloyd Mayers, Malcolm Dodds |
 | composer | Ellington |
 | lyricist | Gerald Wilson |
 | music arranger (additional arrangements) | Paul Chihara |
@@ -511,6 +840,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Mercedes Ellington |
+| Associate Choreographer | Bruce Heath |
+| Choreographer | Donald McKayle, Michael Smuin |
+| Co-Choreography and Tap Choreography | Henry LeTang |
+| Director | Michael Smuin |
 | assistant choreographer | Mercedes Ellington |
 | associate choreographer | Bruce Heath |
 | choreographer (tap choreography) | Henry LeTang |
@@ -520,6 +854,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Willa Kim |
+| Hair Design | Danny Wintrode |
+| Lighting Design | Jennifer Tipton |
+| Scenic Design | Tony Walton |
+| Sound Design | Otts Munderloh |
 | costume designer | Willa Kim |
 | hair designer | Danny Wintrode |
 | lighting designer | Jennifer Tipton |
@@ -530,6 +869,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Fred Golden, Jon Wilner |
+| Associate General Manager | Steven E Goldstein |
+| Casting | Barry Moss, Julie Hughes, TNI Casting |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Fred Nathan |
+| Press Representative | Eileen McMahon |
+| Producer | Burton L. Litwin, Louise Westergaard, Manny Fox, Roger Berlind, Sondra Gilman |
 | advertising | Jon Wilner |
 | associate general manager | Steven E Goldstein |
 | casting | Barry Moss |
@@ -543,6 +889,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kenneth Hanson |
+| Production Stage Manager | Martin Gold |
+| Stage Manager | Carlos Gorbea |
 | assistant stage manager | Kenneth Hanson |
 | production stage manager | Martin Gold |
 | stage manager | Carlos Gorbea |
@@ -551,6 +900,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Drums | Richard Pratt |
+| Piano | Lloyd Mayers |
+| Trumpet | Barry Lee Hall, John Longo |
 | drums | Richard Pratt |
 | trumpet | John Longo |
 
@@ -558,6 +910,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | Paul Chihara |
+| Associate Manager | Bruce Klinger |
+| Based on the music of | Duke Ellington |
+| Conception | Donald McKayle |
+| Dance Arrangements | Lloyd Mayers |
+| Dance Captain | Claudia Asbury, Valarie Pettiford |
+| Featured Songs | Al Hibbler, Albany "Barney" Bigard, Billy Strayhorn, Don George, Duke Ellington, Ervin Drake, Gerald Wilson, Hans Lengsfelder, Harry Carney, Harry James, Irving Mills, Johnny Hodges, Juan Tizol |
+| Featured Songs with Lyrics | Bill Katz, Bob Russell, John Guare, John Redmond, Johnny Mercer, Lee Gaines, Mack David, Manny Kurtz, Mitchell Parish, Nick Kenny, Paul Francis Webster, R. Thiele, Sid Kuller |
+| Music | Duke Ellington |
+| Music Arrangements | Lloyd Mayers |
+| Music Consultant | Paul Chihara |
+| Music Contractor | Rudy Stevenson |
+| Music Preparation | Al Miller, Mathilde Pincus |
+| Musical Coordinator | Lloyd Mayers |
+| Photographer | Kenn Duncan, Martha Swope |
+| Produced in Association with | Belwin Mills Publishing Corporation, Norzar Productions, Inc. |
+| Vocal Coach | Roy Glover |
 | assistant to mr. walton | Peter Gould |
 | assistant to ms. kim | Bud Santora |
 | assistant to ms. tipton | Allen Lee Hughes |
@@ -602,14 +971,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

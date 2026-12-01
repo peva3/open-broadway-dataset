@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-10-01"
-  closing: null
+  closing: "1931-11-01"
 counts:
   previews: null
   performances: 68
@@ -22,7 +22,7 @@ venues:
     - name: "49th Street Theatre"
       city: "New York"
       start: "1931-10-01"
-      end: null
+      end: "1931-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -212,6 +212,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fauntley; Mr. Gooch; The Ginger Policeman"
+      performer: "J C Aubrey"
+      person_id: "49294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Oglethorpe; A Reporter; Linoleum Man"
+      performer: "Matthew Boulton"
+      person_id: "76665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Effie Longstaffe; Elsie Longstaffe"
+      performer: "Norah Wyn Clare"
+      person_id: "85237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Partlit; Mrs. Oakroyd"
+      performer: "Mildred Cottell"
+      person_id: "79732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Brundit; Summers"
+      performer: "Roy Emerton"
+      person_id: "96521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Nunn; Mr. Tarvin"
+      performer: "Wallace Evennett"
+      person_id: "108822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Dulver; Railway Porter"
+      performer: "Basil Hanbury"
+      person_id: "8661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonard Oakroyd; Professor Miro; A Photographer"
+      performer: "Robert Harrigan"
+      person_id: "94215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joby Jackson; Mr. Pitzner"
+      performer: "Ernest Jay"
+      person_id: "31522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albert Tuggeridge; Jerry Jerningham"
+      performer: "Max Kirby"
+      person_id: "77357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Joe; Mrs. Tarvin"
+      performer: "Isabel Ohmead"
+      person_id: "48931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ridvers; Envelope Man; The Landlord at Tumbleby"
+      performer: "Frank Petley"
+      person_id: "35853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waiter; Landlord of the Crown, Gatford"
+      performer: "James Jolley"
+      person_id: "51718"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,8 +311,15 @@ people:
       role: "director (staging)"
       name: "Julian Wylie"
       person_id: "61118"
+    - department: "direction"
+      role: "Staging"
+      name: "Julian Wylie"
+      person_id: "61118"
   producers:
     - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
   crew: []
@@ -259,7 +357,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -300,12 +397,13 @@ A New York production the same year staged by Julian Wylie lasted for 68 perform
 | --- | --- |
 | Opened | 1931-10-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-11-01 |
 | Performances | 68 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 49th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -316,24 +414,37 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Waiter | James Jolly |
+| A Waiter; Landlord of the Crown, Gatford | James Jolley |
 | Albert Tuggeridge | Max Kirby |
+| Albert Tuggeridge; Jerry Jerningham | Max Kirby |
+| Effie Longstaffe; Elsie Longstaffe | Norah Wyn Clare |
 | Elizabeth Trant | Valerie Taylor |
 | Elsie Longstaffe | Norah Wyn Clare |
 | Ethel Georgia | Marcella Swanson |
 | Fauntley | J C Aubrey |
+| Fauntley; Mr. Gooch; The Ginger Policeman | J C Aubrey |
 | Inigo Jollifant | Hugh Sinclair |
 | Jess Oakroyd | George Carney |
+| Jimmy Nunn; Mr. Tarvin | Wallace Evennett |
 | Joby Jackson | Ernest Jay |
+| Joby Jackson; Mr. Pitzner | Ernest Jay |
+| Joe Brundit; Summers | Roy Emerton |
 | Lady Partlit | Mildred Cottell |
+| Lady Partlit; Mrs. Oakroyd | Mildred Cottell |
 | Leonard Oakroyd | Robert Harrigan |
+| Leonard Oakroyd; Professor Miro; A Photographer | Robert Harrigan |
 | Linoleum Man | Matthew Boulton |
 | Monte Mortimer | James Baber |
 | Morton Mitcham | Henry Hallatt |
+| Mr. Dulver; Railway Porter | Basil Hanbury |
 | Mr. Tarvin | Wallace Evennett |
 | Mrs. Joe | Isabel Ohmead |
+| Mrs. Joe; Mrs. Tarvin | Isabel Ohmead |
 | Mrs. Mounders | Lillian Brennard Tonge |
 | Railway Porter | Basil Hanbury |
 | Ridvers | Frank Petley |
+| Ridvers; Envelope Man; The Landlord at Tumbleby | Frank Petley |
+| Sam Oglethorpe; A Reporter; Linoleum Man | Matthew Boulton |
 | Summers | Roy Emerton |
 | Susie Dean | Vera Lennox |
 | The Dulver Family | Walter Plinge |
@@ -348,6 +459,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -356,6 +471,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Julian Wylie |
 | director (staging) | Julian Wylie |
 
 ## Design
@@ -366,6 +482,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Shubert |
 | producer | Lee Shubert |
 
 ## Stage Crew
@@ -380,6 +497,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | JB Priestley |
+| Writer | Edward Knoblock, JB Priestley |
 | playwright | JB Priestley |
 
 ## Box Office
@@ -400,7 +519,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

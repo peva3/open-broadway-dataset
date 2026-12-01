@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-04-16"
   opening: "1986-04-24"
   closing: "1986-06-29"
 counts:
-  previews: null
+  previews: 10
   performances: 75
   intermissions: 0
 runtime_minutes: null
@@ -52,6 +52,10 @@ people:
       role: "director"
       name: "Peter Hall"
       person_id: "89204"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Hall"
+      person_id: "89204"
     - department: "design"
       role: "production designer"
       name: "John Bury"
@@ -63,6 +67,15 @@ people:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
     - role: "stage manager"
       name: "Amy Pell"
@@ -70,6 +83,12 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Amy Pell"
+      person_id: "4416"
   orchestra: []
   replacements: []
 box_office:
@@ -189,7 +208,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -220,7 +238,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1986-04-24 |
-| Previewed from | — |
+| Previewed from | 1986-04-16 |
+| Previews | 10 |
 | Closed | 1986-06-29 |
 | Performances | 75 |
 | Intermissions | 0 |
@@ -245,6 +264,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -253,6 +276,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Hall |
 | director | Peter Hall |
 
 ## Design
@@ -265,6 +289,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| General Manager | Max Allentuck |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Producer | Robert Whitehead, Roger L Stevens, The Shubert Organization |
 | advertising | Lawrence Weiner And Associates |
 | general manager | Max Allentuck |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -275,6 +303,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Dodds |
+| Stage Manager | Amy Pell |
 | production stage manager | William Dodds |
 | stage manager | Amy Pell |
 
@@ -286,6 +316,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Joan Marcus |
+| Produced in association with | Astramead Ltd., Freeshooter Productions Ltd. |
+| Production Design | John Bury |
+| Writer | Brian Clark |
 | playwright | Brian Clark |
 | production photographer | Joan Marcus |
 | speech consultant | Timothy Monich |
@@ -329,7 +363,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

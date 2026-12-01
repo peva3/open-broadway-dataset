@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-03-11"
   opening: "1963-03-13"
   closing: "1964-03-14"
 counts:
-  previews: null
+  previews: 2
   performances: 419
   intermissions: 0
 runtime_minutes: null
@@ -142,12 +142,53 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Mae Questel"
+      person_id: "71571"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Marlowe; Pike"
+      performer: "Tom Gorman"
+      person_id: "105410"
+      covers: null
+      start: null
+      end: null
+    - character: "Angela; Mrs. Kolowitz"
+      performer: "Iris O'Connor"
+      person_id: "48629"
+      covers: null
+      start: null
+      end: null
+    - character: "Roger"
+      performer: "Charles Randall"
+      person_id: "16876"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Foreman; Mr. Kolowitz"
+      performer: "Shimen Ruskin"
+      person_id: "99862"
+      covers: null
+      start: null
+      end: null
+    - character: "David Kolowitz; Marvin"
+      performer: "Walt Wanderman"
+      person_id: "108899"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "direction"
+      role: "Director"
       name: "Gene Saks"
       person_id: "38031"
     - department: "design"
@@ -161,6 +202,9 @@ people:
     - role: "assistant to the producer"
       name: "Ruth Newton"
       person_id: "97341"
+    - role: "Producer"
+      name: "Morton Gottlieb"
+      person_id: "81933"
   crew:
     - role: "production stage manager"
       name: "Del Hughes"
@@ -168,8 +212,52 @@ people:
     - role: "stage manager"
       name: "Tom Gorman"
       person_id: "105410"
+    - role: "Production Stage Manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "Stage Manager"
+      name: "Pierre Epstein"
+      person_id: "90168"
+    - role: "Production Stage Manager"
+      name: "Iris O'Connor"
+      person_id: "48629"
+    - role: "Stage Manager"
+      name: "Tom Gorman"
+      person_id: "105410"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jeri Archer"
+      person_id: "54766"
+      character: "Angela; Miss B"
+    - role: "Replacement Performer"
+      name: "Bob Spencer"
+      person_id: "12155"
+      character: "Don Baxter; Marvin; Lawyer; Marvin"
+    - role: "Replacement Performer"
+      name: "Arthur Abelson"
+      person_id: "pbp-arthurabelson"
+      character: "Don Darwin; Don Baxter; Don Darwin; Waiter"
+    - role: "Replacement Performer"
+      name: "Marc Yohanna"
+      person_id: "pbp-marcyohanna"
+      character: "Marvin; David Kolowitz"
+    - role: "Replacement Performer"
+      name: "Mae Schoenfeld"
+      person_id: "pbp-maeschoenfeld"
+      character: "Mrs. Kolowitz"
+    - role: "Replacement Performer"
+      name: "Bonnie Bedelia"
+      person_id: "12391"
+      character: "Wanda"
+    - role: "Replacement Performer"
+      name: "Freda Holloway"
+      person_id: "36731"
+      character: "Wanda"
+    - role: "Replacement Performer"
+      name: "Diane Sandre"
+      person_id: "pbp-dianesandre"
+      character: "Wanda"
 box_office:
   source: null
   first_week: null
@@ -214,11 +302,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -258,7 +343,8 @@ The Broadway production opened on March 13, 1963, and ran for over a year. It ma
 | Field | Value |
 | --- | --- |
 | Opened | 1963-03-13 |
-| Previewed from | — |
+| Previewed from | 1963-03-11 |
+| Previews | 2 |
 | Closed | 1964-03-14 |
 | Performances | 419 |
 | Intermissions | 0 |
@@ -288,6 +374,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Kolowitz | Sylvia Sidney |
 | Pike | Charles Randall |
 | Roger | Monroe Arnold |
+| Unnamed role | Mae Questel |
 | Waiter | Shimen Ruskin |
 | Wanda | Barbara Dana |
 
@@ -295,7 +382,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angela; Mrs. Kolowitz | Iris O'Connor | Understudy/Swing |
+| David Kolowitz; Marvin | Walt Wanderman | Understudy/Swing |
+| Marlowe; Pike | Tom Gorman | Understudy/Swing |
+| Mr. Foreman; Mr. Kolowitz | Shimen Ruskin | Understudy/Swing |
+| Roger | Charles Randall | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angela; Miss B | Jeri Archer | Replacement Performer |
+| Don Baxter; Marvin; Lawyer; Marvin | Bob Spencer | Replacement Performer |
+| Don Darwin; Don Baxter; Don Darwin; Waiter | Arthur Abelson | Replacement Performer |
+| Marvin; David Kolowitz | Marc Yohanna | Replacement Performer |
+| Mrs. Kolowitz | Mae Schoenfeld | Replacement Performer |
+| Wanda | Bonnie Bedelia | Replacement Performer |
+| Wanda | Freda Holloway | Replacement Performer |
+| Wanda | Diane Sandre | Replacement Performer |
 
 ## Music
 
@@ -305,6 +411,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gene Saks |
 | director | Gene Saks |
 
 ## Design
@@ -317,6 +424,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Assistant Company Manager | Ronald S Lee |
+| General Manager | Richard Seader |
+| General Press Representative | Dorothy Ross |
+| Press Assistant | Richard O'Brien |
+| Press Associate | Mort Nathanson |
+| Producer | Morton Gottlieb |
 | advertising | Ingram Ash |
 | assistant company manager | Ronald S Lee |
 | assistant to the producer | Ruth Newton |
@@ -330,6 +444,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Del Hughes, Iris O'Connor |
+| Stage Manager | Pierre Epstein, Tom Gorman |
 | production stage manager | Del Hughes |
 | stage manager | Tom Gorman |
 
@@ -341,6 +457,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Carl Reiner |
+| Production Design | Ed Wittstein |
+| Writer | Joseph Stein |
 | playwright | Joseph Stein |
 | theatre owner / operator | Gilbert Miller |
 
@@ -368,15 +487,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-11-07"
   opening: "1963-11-12"
   closing: "1963-12-28"
 counts:
-  previews: null
+  previews: 5
   performances: 54
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Carol Penn; Countess Antonescu"
+      performer: "Beverlee McKinsey"
+      person_id: "10912"
+      covers: null
+      start: null
+      end: null
+    - character: "Basil Anthony"
+      performer: "John Milligan"
+      person_id: "58167"
+      covers: null
+      start: null
+      end: null
+    - character: "David Beeston; Mark L. Harris; Sven Johnson"
+      performer: "Eugene Stuckmann"
+      person_id: "32454"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -108,8 +126,20 @@ people:
       role: "director"
       name: "Michael Benthall"
       person_id: "78461"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Benthall"
+      person_id: "78461"
     - department: "design"
       role: "lighting designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -119,8 +149,17 @@ people:
     - role: "producer"
       name: "Ltd. H.m. Tennent"
       person_id: "42811"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "H.M. Tennent, Ltd."
+      person_id: "pbp-hmtennentltd"
   crew:
     - role: "production stage manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "Stage Manager"
       name: "Herman Shapiro"
       person_id: "46844"
   orchestra: []
@@ -154,11 +193,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -192,7 +228,8 @@ Man and Boy is a play by Terence Rattigan. It was first performed at The Queen's
 | Field | Value |
 | --- | --- |
 | Opened | 1963-11-12 |
-| Previewed from | — |
+| Previewed from | 1963-11-07 |
+| Previews | 5 |
 | Closed | 1963-12-28 |
 | Performances | 54 |
 | Intermissions | 0 |
@@ -223,7 +260,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Basil Anthony | John Milligan | Understudy/Swing |
+| Carol Penn; Countess Antonescu | Beverlee McKinsey | Understudy/Swing |
+| David Beeston; Mark L. Harris; Sven Johnson | Eugene Stuckmann | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -233,18 +278,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Benthall |
 | director | Michael Benthall |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Gino Giglio |
+| General Manager | Roy A Somlyo |
+| Press Representative | David P Rothenberg |
+| Producer | Alexander H Cohen, H.M. Tennent, Ltd. |
 | company manager | Gino Giglio |
 | general manager | Roy A Somlyo |
 | press representative | David P Rothenberg |
@@ -255,6 +307,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Herman Shapiro |
 | production stage manager | Herman Shapiro |
 
 ## Orchestra
@@ -265,6 +318,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association with | Andre Goulston, Gabriel Katzka |
+| Writer | Terence Rattigan |
 | playwright | Terence Rattigan |
 
 ## Box Office
@@ -285,15 +340,13 @@ The play is a study of a ruthless, sociopathic businessman: his inability to lov
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

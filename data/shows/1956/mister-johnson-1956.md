@@ -240,7 +240,130 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble; Uncle"
+      performer: "David Berahzer"
+      person_id: "21540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief; Ensemble"
+      performer: "Percival Borde"
+      person_id: "88818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Policeman"
+      performer: "Clayton Corbin"
+      person_id: "18928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Second Brother"
+      performer: "La Verne French"
+      person_id: "64457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Salch"
+      performer: "Philip Hepburn"
+      person_id: "89743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Petitioner"
+      performer: "Curtis James"
+      person_id: "20136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Earle C. Jones"
+      person_id: "pbp-earlecjones"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Isa"
+      performer: "Harold Nurse"
+      person_id: "43389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audu; Ensemble"
+      performer: "Rai Saunders"
+      person_id: "90967"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Brimah; Moma"
+      performer: "Percival Borde"
+      person_id: "88818"
+      covers: null
+      start: null
+      end: null
+    - character: "Aliu; Mister Johnson"
+      performer: "Clayton Corbin"
+      person_id: "18928"
+      covers: null
+      start: null
+      end: null
+    - character: "Bulteel"
+      performer: "Thayer David"
+      person_id: "103655"
+      covers: null
+      start: null
+      end: null
+    - character: "Adamu"
+      performer: "Curtis James"
+      person_id: "20136"
+      covers: null
+      start: null
+      end: null
+    - character: "Celia"
+      performer: "Anne Meacham"
+      person_id: "5875"
+      covers: null
+      start: null
+      end: null
+    - character: "Bamu; Matumbi"
+      performer: "Pearl Reynolds"
+      person_id: "88403"
+      covers: null
+      start: null
+      end: null
+    - character: "Ajali"
+      performer: "Jay Riley"
+      person_id: "53344"
+      covers: null
+      start: null
+      end: null
+    - character: "Benjamin"
+      performer: "Rai Saunders"
+      person_id: "90967"
+      covers: null
+      start: null
+      end: null
+    - character: "Gollup; Rudbeck"
+      performer: "Alan Shayne"
+      person_id: "1930"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother"
+      performer: "Mary Waithe"
+      person_id: "76320"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -252,6 +375,10 @@ people:
       role: "director"
       name: "Robert Lewis"
       person_id: "94418"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Lewis"
+      person_id: "94419"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -264,7 +391,25 @@ people:
       role: "assistant to the scenic designer"
       name: "Ralph Holmes"
       person_id: "91084"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+  producers:
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
+      name: "Robert Lewis"
+      person_id: "94419"
   crew:
     - role: "assistant stage manager"
       name: "James E Wall"
@@ -272,6 +417,15 @@ people:
     - role: "production stage manager"
       name: "John Effrat"
       person_id: "57372"
+    - role: "Production Stage Manager"
+      name: "John Effrat"
+      person_id: "57372"
+    - role: "Assistant Stage Manager"
+      name: "Alan Shayne"
+      person_id: "1930"
+    - role: "Assistant Stage Manager"
+      name: "James E Wall"
+      person_id: "51458"
   orchestra: []
   replacements: []
 box_office:
@@ -303,11 +457,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -342,6 +494,7 @@ Mister Johnson (1939) is a novel by Joyce Cary. It is the story of a young Niger
 | --- | --- |
 | Opened | 1956-03-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-05-05 |
 | Performances | 44 |
 | Intermissions | 0 |
@@ -361,12 +514,14 @@ No pre-Broadway engagement recorded.
 | Ajali | Brock Peters |
 | Aliu | James E Wall |
 | Audu | Rai Saunders |
+| Audu; Ensemble | Rai Saunders |
 | Bamu | Josephine Premice |
 | Benjamin | John Akar |
 | Brimah | Milton Williams |
 | Bulteel | Lawrence Fletcher |
 | Celia | Gaby Rodgers |
 | Chief | Percival Borde |
+| Chief; Ensemble | Percival Borde |
 | Ensemble | Curtis James |
 | Ensemble | David Berahzer |
 | Ensemble | Esther Liburd |
@@ -374,6 +529,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Louise Gilkes |
 | Ensemble | Mary Waithe |
 | Ensemble | Pearl Reynolds |
+| Ensemble; Isa | Harold Nurse |
+| Ensemble; Petitioner | Curtis James |
+| Ensemble; Policeman | Clayton Corbin |
+| Ensemble; Salch | Philip Hepburn |
+| Ensemble; Second Brother | La Verne French |
+| Ensemble; Uncle | David Berahzer |
 | Girl | Margie James |
 | Gollup | Thayer David |
 | Guard | Geffrey Biddeau |
@@ -382,6 +543,7 @@ No pre-Broadway engagement recorded.
 | Matumbi | Rosetta LeNoire |
 | Mister Johnson | Earle Hyman |
 | Mother | Ruth Attaway |
+| Performer | Earle C. Jones |
 | Policeman | Clayton Corbin |
 | Rudbeck | William Sylvester |
 | Salch | Philip Hepburn |
@@ -392,7 +554,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adamu | Curtis James | Understudy/Swing |
+| Ajali | Jay Riley | Understudy/Swing |
+| Aliu; Mister Johnson | Clayton Corbin | Understudy/Swing |
+| Bamu; Matumbi | Pearl Reynolds | Understudy/Swing |
+| Benjamin | Rai Saunders | Understudy/Swing |
+| Brimah; Moma | Percival Borde | Understudy/Swing |
+| Bulteel | Thayer David | Understudy/Swing |
+| Celia | Anne Meacham | Understudy/Swing |
+| Gollup; Rudbeck | Alan Shayne | Understudy/Swing |
+| Mother | Mary Waithe | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -402,6 +579,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Lewis |
 | assistant director | Pearl Primus |
 | director | Robert Lewis |
 
@@ -409,18 +587,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William and Jean Eckart |
+| Lighting Design | William and Jean Eckart |
+| Scenic Design | William and Jean Eckart |
 | assistant to the costume designer | Betty Coe Armstrong |
 | assistant to the scenic designer | Ralph Holmes |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Joseph Moss |
+| General Press Representative | Ben Washer, Louis Sheaffer |
+| Producer | Cheryl Crawford, Robert Lewis |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alan Shayne, James E Wall |
+| Production Stage Manager | John Effrat |
 | assistant stage manager | James E Wall |
 | production stage manager | John Effrat |
 
@@ -432,6 +619,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | Joyce Cary |
+| Writer | Norman Rosten |
 | playwright | Norman Rosten |
 
 ## Box Office
@@ -457,14 +646,13 @@ The road-building brings Johnson back to Fada. Rudbeck hires him again and Johns
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

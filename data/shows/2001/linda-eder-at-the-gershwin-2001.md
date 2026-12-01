@@ -44,6 +44,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "The Dave Clemmons Choir"
+      person_id: "pbp-thedaveclemmonschoir"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -52,6 +59,26 @@ people:
       role: "orchestrator"
       name: "Kim Scharnberg"
       person_id: "63818"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jeremy Roberts"
+      person_id: "54750"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jeremy Roberts"
+      person_id: "54750"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Kim Scharnberg"
+      person_id: "63818"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Chris Hajian"
+      person_id: "pbp-chrishajian"
+    - department: "direction"
+      role: "Choir Director"
+      name: "Dave Clemmons"
+      person_id: "21395"
     - department: "design"
       role: "assistant lighting designer"
       name: "Ben Stanton"
@@ -60,6 +87,14 @@ people:
       role: "lighting designer"
       name: "Chris Lee"
       person_id: "17731"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Chris Lee"
+      person_id: "17731"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ben Stanton"
+      person_id: "9304"
   producers:
     - role: "producer (in association with)"
       name: "David Hart"
@@ -67,7 +102,22 @@ people:
     - role: "producer"
       name: "Nederlander Productions"
       person_id: "84080"
-  crew: []
+    - role: "Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Executive Producer"
+      name: "David Hart"
+      person_id: "21822"
+  crew:
+    - role: "Production Manager/Sound Engineer"
+      name: "Jeffery Osborne"
+      person_id: "pbp-jefferyosborne"
+    - role: "Assistant Production Manager"
+      name: "Paul Monahan"
+      person_id: "pbp-paulmonahan"
   orchestra:
     - instrument: "trumpet"
       performer: "Barry Danielian"
@@ -105,6 +155,50 @@ people:
       performer: "Stephanie Cummins"
       person_id: "101128"
       chair: null
+    - instrument: "Piano"
+      performer: "Jeremy Roberts"
+      person_id: "54750"
+      chair: null
+    - instrument: "Bass"
+      performer: "David Finck"
+      person_id: "21731"
+      chair: null
+    - instrument: "Cello"
+      performer: "Stephanie Cummins"
+      person_id: "101128"
+      chair: null
+    - instrument: "Drums"
+      performer: "Clint de Ganon"
+      person_id: "19149"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Peter Calo"
+      person_id: "89055"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Billy Jay Stein"
+      person_id: "11545"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Andy Ezrin"
+      person_id: "4863"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Joe Passaro"
+      person_id: "56456"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jim Pugh"
+      person_id: "55539"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Barry Danielian"
+      person_id: "8521"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "David Mann"
+      person_id: "22032"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -141,7 +235,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -167,6 +260,7 @@ sources:
 | --- | --- |
 | Opened | 2001-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2001-12-30 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -184,6 +278,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Performer | Linda Eder |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | The Dave Clemmons Choir |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -191,20 +286,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Jeremy Roberts |
+| Orchestrations | Chris Hajian, Jeremy Roberts, Kim Scharnberg |
 | orchestrator | Kim Scharnberg |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choir Director | Dave Clemmons |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Ben Stanton |
+| Lighting Designer | Chris Lee |
 | assistant lighting designer | Ben Stanton |
 | lighting designer | Chris Lee |
 
@@ -212,18 +317,34 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Thom Clay |
+| Executive Producer | David Hart |
+| Producer | Clear Channel Entertainment, Nederlander Presentations Inc |
 | company manager | Thom Clay |
 | producer | Nederlander Productions |
 | producer (in association with) | David Hart |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Production Manager | Paul Monahan |
+| Production Manager/Sound Engineer | Jeffery Osborne |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | David Finck |
+| Cello | Stephanie Cummins |
+| Drums | Clint de Ganon |
+| Guitar | Peter Calo |
+| Keyboards | Andy Ezrin, Billy Jay Stein |
+| Percussion | Joe Passaro |
+| Piano | Jeremy Roberts |
+| Trombone | Jim Pugh |
+| Trumpet | Barry Danielian |
+| Woodwinds | David Mann |
 | cello | Stephanie Cummins |
 | drums | Clint de Ganon |
 | electric and acoustic bass | David Finck |
@@ -238,6 +359,8 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Preparation | Evan Barker, Peter Miller |
+| Produced in Association with | David Hart |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -260,7 +383,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

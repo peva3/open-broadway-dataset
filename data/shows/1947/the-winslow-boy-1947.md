@@ -115,12 +115,32 @@ people:
       role: "director"
       name: "Glen Byam Shaw"
       person_id: "40912"
+    - department: "direction"
+      role: "Director"
+      name: "Glen Byam Shaw"
+      person_id: "40912"
     - department: "design"
       role: "scenic designer"
       name: "Michael Weight"
       person_id: "79283"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Weight"
+      person_id: "79283"
   producers:
     - role: "producer"
+      name: "John C Wilson"
+      person_id: "57054"
+    - role: "Producer"
+      name: "Atlantis Productions"
+      person_id: "pbp-atlantisproductions"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
+      name: "H.M. Tennent, Ltd."
+      person_id: "pbp-hmtennentltd"
+    - role: "Producer"
       name: "John C Wilson"
       person_id: "57054"
   crew: []
@@ -195,6 +215,7 @@ The Winslow Boy is an English play from 1946 by Terence Rattigan based on an inc
 | --- | --- |
 | Opened | 1947-10-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-05-01 |
 | Performances | 214 |
 | Intermissions | 0 |
@@ -228,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -236,18 +261,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Glen Byam Shaw |
 | director | Glen Byam Shaw |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Michael Weight |
 | scenic designer | Michael Weight |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Atlantis Productions, H.M. Tennent, Ltd., John C Wilson, The Theatre Guild |
 | producer | John C Wilson |
 
 ## Stage Crew
@@ -262,6 +290,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Terence Rattigan |
 | playwright | Terence Rattigan |
 
 ## Box Office

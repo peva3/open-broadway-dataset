@@ -103,6 +103,7 @@ sources:
 | --- | --- |
 | Opened | 1940-11-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-01-12 |
 | Performances | 106 |
 | Intermissions | 0 |
@@ -121,6 +122,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

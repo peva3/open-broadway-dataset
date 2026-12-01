@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-04-22"
-  closing: null
+  closing: "1929-05-20"
 counts:
   previews: null
   performances: 33
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1929-04-22"
-      end: null
+      end: "1929-05-20"
       note: null
   pre_broadway:
     flagged: false
@@ -170,6 +170,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "James Thompson"
+      person_id: "89523"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -182,10 +189,21 @@ people:
       role: "director"
       name: "Eddie Rector"
       person_id: "26805"
+    - department: "direction"
+      role: "Director"
+      name: "Louis Isquith"
+      person_id: "pbp-louisisquith"
+    - department: "direction"
+      role: "Director"
+      name: "Eddie Rector"
+      person_id: "26805"
   producers:
     - role: "producer"
       name: "Louis I Isquith"
       person_id: "69129"
+    - role: "Producer"
+      name: "Louis Isquith"
+      person_id: "pbp-louisisquith"
   crew: []
   orchestra: []
   replacements: []
@@ -222,7 +240,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -244,7 +261,7 @@ sources:
 
 # Messin' Around
 
-*Original musical · opened 22 April 1929 at the Hudson Theatre (Broadway), New York*
+*Original musical · opened 22 April 1929 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -252,12 +269,13 @@ sources:
 | --- | --- |
 | Opened | 1929-04-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-05-20 |
 | Performances | 33 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -286,6 +304,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Bamboo McCarver |
 | Ensemble | Monette Moore |
 | Ensemble | Paul Floyd |
+| Ensemble | James Thompson |
 | Ensemble | Queenie Price |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -293,6 +312,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -304,6 +327,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eddie Rector, Louis Isquith |
 | director | Eddie Rector |
 
 ## Design
@@ -314,6 +338,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Louis Isquith |
 | producer | Louis I Isquith |
 
 ## Stage Crew
@@ -326,7 +351,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | Perry Bradford |
+| Music | James P Johnson |
 
 ## Box Office
 
@@ -346,7 +374,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

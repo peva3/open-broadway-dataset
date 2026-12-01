@@ -13,13 +13,13 @@ dates:
   opening: "1969-02-01"
   closing: "1969-02-01"
 counts:
-  previews: null
+  previews: 13
   performances: 1
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1969-02-01"
       end: "1969-02-01"
@@ -59,10 +59,26 @@ people:
       role: "director"
       name: "Larry Blyden"
       person_id: "64651"
+    - department: "direction"
+      role: "Director"
+      name: "Larry Blyden"
+      person_id: "64651"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
       person_id: "9169"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
   producers:
     - role: "producer (in association with)"
       name: "AVCO Embassy Pictures"
@@ -70,8 +86,14 @@ people:
     - role: "producer"
       name: "Leland Hayward"
       person_id: "65886"
+    - role: "Producer"
+      name: "Leland Hayward"
+      person_id: "65886"
   crew:
     - role: "stage manager"
+      name: "Hal Halvorsen"
+      person_id: "42897"
+    - role: "Stage Manager"
       name: "Hal Halvorsen"
       person_id: "42897"
   orchestra: []
@@ -129,7 +151,7 @@ sources:
 
 # The Mother Lover
 
-*Original play · opened 01 February 1969 at the Booth Theatre (Broadway), New York*
+*Original play · opened 01 February 1969 at the Booth Theatre, New York*
 
 ## Run
 
@@ -137,11 +159,12 @@ sources:
 | --- | --- |
 | Opened | 1969-02-01 |
 | Previewed from | — |
+| Previews | 13 |
 | Closed | 1969-02-01 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -162,6 +185,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -170,18 +197,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Larry Blyden |
 | director | Larry Blyden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | scenic designer | Ben Edwards |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Alan Eichler, Frank Goodman |
+| Producer | Leland Hayward |
 | press representative | Frank Goodman |
 | producer | Leland Hayward |
 | producer (in association with) | AVCO Embassy Pictures |
@@ -190,6 +223,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Hal Halvorsen |
 | stage manager | Hal Halvorsen |
 
 ## Orchestra
@@ -200,6 +234,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | AVCO Embassy Pictures, Joseph E Levine |
+| Writer | Jerome Weisman |
 | playwright | Jerome Weisman |
 
 ## Box Office

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1963-04-17"
       end: "1963-07-06"
@@ -58,12 +58,55 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Cyrenne"
+      performer: "Tammy Grimes"
+      person_id: "103021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ricard"
+      performer: "George Segal"
+      person_id: "39386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Percy"
+      performer: "Edward Woodward"
+      person_id: "28398"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ricard"
+      performer: "Edward Claymore"
+      person_id: "pbp-edwardclaymore"
+      covers: null
+      start: null
+      end: null
+    - character: "Percy"
+      performer: "Leslie Redford"
+      person_id: "66759"
+      covers: null
+      start: null
+      end: null
+    - character: "Cyrenne"
+      performer: "Iva Withers"
+      person_id: "49087"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Donald McWhinnie"
+      person_id: "24332"
+    - department: "direction"
+      role: "Director"
       name: "Donald McWhinnie"
       person_id: "24332"
     - department: "design"
@@ -74,6 +117,14 @@ people:
       role: "lighting designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Vic Symonds"
+      person_id: "107079"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -81,10 +132,19 @@ people:
     - role: "producer (in association with)"
       name: "Michael Codron"
       person_id: "78543"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
   crew:
     - role: "production stage manager"
       name: "Charles Blackwell"
       person_id: "15985"
+    - role: "Production Stage Manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "Stage Manager"
+      name: "Edward Claymore"
+      person_id: "pbp-edwardclaymore"
   orchestra: []
   replacements: []
 box_office:
@@ -116,11 +176,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -143,7 +201,7 @@ sources:
 
 # Rattle of a Simple Man
 
-*Original play · opened 17 April 1963 at the Booth Theatre (Broadway), New York*
+*Original play · opened 17 April 1963 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -156,11 +214,12 @@ A naive Northern man on a trip to London becomes involved with a prostitute.
 | --- | --- |
 | Opened | 1963-04-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-07-06 |
 | Performances | 94 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -171,16 +230,27 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Cyrenne | Tammy Grimes |
+| Percy | Edward Woodward |
 | Performer | Tammy Grimes |
 | Performer | Edward Woodward |
 | Performer | George Segal |
 | Performer | Iva Withers |
+| Ricard | George Segal |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cyrenne | Iva Withers | Understudy/Swing |
+| Percy | Leslie Redford | Understudy/Swing |
+| Ricard | Edward Claymore | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -190,12 +260,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Donald McWhinnie |
 | director (staging) | Donald McWhinnie |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Will Steven Armstrong |
+| Scenic Design | Vic Symonds |
 | lighting designer | Will Steven Armstrong |
 | scenic designer | Vic Symonds |
 
@@ -203,6 +276,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard Highley |
+| General Manager | Jack Schlissel |
+| Press Representative | David Powers, Harry Nigro, Harvey B Sabinson, Lee Solters |
+| Producer | David Merrick |
 | press representative | Lee Solters |
 | producer | David Merrick |
 | producer (in association with) | Michael Codron |
@@ -211,6 +288,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Charles Blackwell |
+| Stage Manager | Edward Claymore |
 | production stage manager | Charles Blackwell |
 
 ## Orchestra
@@ -221,6 +300,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Michael Codron |
+| Production Supervisor | Neil C Hartley |
+| Writer | Charles Dyer |
 | playwright | Charles Dyer |
 
 ## Box Office
@@ -242,14 +324,13 @@ Percy Winthram is a 39-year-old socially inept, anxious virgin who pretends to b
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

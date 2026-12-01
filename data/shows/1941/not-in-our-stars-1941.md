@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1941-04-25"
       end: null
@@ -38,6 +38,9 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Experimental Theatre, Inc."
+      person_id: "pbp-theexperimentaltheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -98,7 +101,7 @@ sources:
 
 # Not in Our Stars
 
-*Original play · opened 25 April 1941 at the Cort Theatre (Broadway), New York*
+*Original play · opened 25 April 1941 at the Cort Theatre, New York*
 
 ## Run
 
@@ -106,11 +109,12 @@ sources:
 | --- | --- |
 | Opened | 1941-04-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -124,6 +128,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -141,6 +149,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Experimental Theatre, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -155,6 +164,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George H Corey |
 | playwright | George H Corey |
 
 ## Box Office

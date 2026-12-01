@@ -13,13 +13,13 @@ dates:
   opening: "2016-10-30"
   closing: "2017-01-08"
 counts:
-  previews: null
-  performances: 0
+  previews: 24
+  performances: 81
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2016-10-30"
       end: "2017-01-08"
@@ -114,7 +114,65 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Madame de Tourvel"
+      performer: "Birgitte Hjort Sørensen"
+      person_id: "pbp-birgittehjortsørensen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cécile Volanges"
+      performer: "Elena Kampouris"
+      person_id: "29242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Émilie"
+      performer: "Katrina Cunningham"
+      person_id: "62784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major-domo"
+      performer: "David T. Patterson"
+      person_id: "pbp-davidtpatterson"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Le Vicomte de Valmont; Major-domo"
+      performer: "Ron Menzel"
+      person_id: "95653"
+      covers: null
+      start: null
+      end: null
+    - character: "La Marquise de Merteuil"
+      performer: "Rachel deBenedet"
+      person_id: "90889"
+      covers: null
+      start: null
+      end: null
+    - character: "Le Chevalier Danceny; Azolan"
+      performer: "David T. Patterson"
+      person_id: "pbp-davidtpatterson"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame de Rosemonde"
+      performer: "Joy Franz"
+      person_id: "60441"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame de Tourvel; Cécile Volanges; Émilie"
+      performer: "Laura Sudduth"
+      person_id: "65024"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -122,10 +180,42 @@ people:
       role: "composer"
       name: "Michael Bruce"
       person_id: "78495"
+    - department: "music"
+      role: "Composer & Music Supervisor"
+      name: "Michael Bruce"
+      person_id: "78495"
+    - department: "music"
+      role: "Associate Music Supervisor"
+      name: "Greg Jarrett"
+      person_id: "pbp-gregjarrett"
     - department: "direction"
       role: "director"
       name: "Josie Rourke"
       person_id: "60404"
+    - department: "direction"
+      role: "Director"
+      name: "Josie Rourke"
+      person_id: "60404"
+    - department: "direction"
+      role: "Movement Director"
+      name: "Lorin Latarro"
+      person_id: "68668"
+    - department: "direction"
+      role: "Movement Director, Original Donmar Production"
+      name: "Arthur Pita"
+      person_id: "7239"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jordan Fein"
+      person_id: "pbp-jordanfein"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Richard Ryan"
+      person_id: "93106"
+    - department: "direction"
+      role: "Associate Fight Director"
+      name: "Ian Rose"
+      person_id: "pbp-ianrose"
     - department: "design"
       role: "hair, wigs, and makeup"
       name: "Campbell Young Associates"
@@ -142,6 +232,42 @@ people:
       role: "set and costume designer"
       name: "Tom Scutt"
       person_id: "105605"
+    - department: "design"
+      role: "Set & Costume Design"
+      name: "Tom Scutt"
+      person_id: "105605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Design"
+      name: "Carolyn Downing"
+      person_id: "15001"
+    - department: "design"
+      role: "Hair, Wigs & Make Up"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Designer UK"
+      name: "David Allen"
+      person_id: "21489"
+    - department: "design"
+      role: "Associate Scenic Designer US"
+      name: "David L. Arsenault"
+      person_id: "pbp-davidlarsenault"
+    - department: "design"
+      role: "Associate Costume Designer US"
+      name: "Daryl A Stone"
+      person_id: "21358"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Travis McHale"
+      person_id: "pbp-travismchale"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
   producers:
     - role: "associate producer"
       name: "Holly Ferguson"
@@ -155,10 +281,67 @@ people:
     - role: "producer (originally produced by)"
       name: "The Donmar Warehouse"
       person_id: "103741"
+    - role: "Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
+    - role: "Producer"
+      name: "Starry Night Entertainment"
+      person_id: "pbp-starrynightentertainment"
+    - role: "Producer"
+      name: "Eric and Marsi Gardiner"
+      person_id: "pbp-ericandmarsigardiner"
+    - role: "Producer"
+      name: "Patty Baker"
+      person_id: "pbp-pattybaker"
+    - role: "Producer"
+      name: "Scott M. Delman/Kenneth Wirth"
+      person_id: "pbp-scottmdelmankennethwirth"
+    - role: "Producer"
+      name: "Susan Edelstein/Eric Falkenstein"
+      person_id: "pbp-susanedelsteinericfalkenstein"
+    - role: "Producer"
+      name: "Jay &amp; Cindy Gutterman/Caiola Productions"
+      person_id: "pbp-jayampcindyguttermancaiolaproductions"
+    - role: "Producer"
+      name: "Marc David Levine/Anita Waxman"
+      person_id: "pbp-marcdavidlevineanitawaxman"
+    - role: "Producer"
+      name: "Big Beach"
+      person_id: "pbp-bigbeach"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Once Upon a Time Productions"
+      person_id: "pbp-onceuponatimeproductions"
+    - role: "Producer"
+      name: "Jenna Segal"
+      person_id: "pbp-jennasegal"
+    - role: "Producer"
+      name: "Darren P. Deverna"
+      person_id: "pbp-darrenpdeverna"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Original Producer"
+      name: "The Donmar Warehouse"
+      person_id: "103741"
+    - role: "Associate Producer"
+      name: "Holly Ferguson"
+      person_id: "47145"
+    - role: "Executive Producer, Donmar"
+      name: "Kate Pakenham"
+      person_id: "62102"
   crew:
     - role: "production stage manager"
       name: "Jane Grey"
       person_id: "52593"
+    - role: "Production Stage Manager"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
+    - role: "Assistant Stage Manager"
+      name: "Chris De+Camillis"
+      person_id: "17695"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -267,10 +450,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -294,7 +475,7 @@ sources:
 
 # Les Liaisons Dangereuses
 
-*Revival play · opened 30 October 2016 at the Booth Theatre (Broadway), New York*
+*Revival play · opened 30 October 2016 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -307,11 +488,12 @@ The play was adapted into the 1988 film Dangerous Liaisons, directed by Stephen 
 | --- | --- |
 | Opened | 2016-10-30 |
 | Previewed from | 2016-10-08 |
+| Previews | 24 |
 | Closed | 2017-01-08 |
-| Performances | unknown |
+| Performances | 81 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -324,6 +506,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Azolan | Josh Salt |
 | Cecile Volanges | Elena Kampouris |
+| Cécile Volanges | Elena Kampouris |
 | Emilie | Katrina Cunningham |
 | Julie | Laura Sudduth |
 | La Marquise de Merteuil | Janet McTeer |
@@ -331,32 +514,62 @@ No pre-Broadway engagement recorded.
 | Le Vicomte de Valmont | Liev Schreiber |
 | Madame de Rosemonde | Mary Beth Peil |
 | Madame de Tourvel | Birgitte Hjort Sorensen |
+| Madame de Tourvel | Birgitte Hjort Sørensen |
 | Madame de Volanges | Ora Jones |
 | Major-domo | David Patterson |
+| Major-domo | David T. Patterson |
 | Victoire | Joy Franz |
+| Émilie | Katrina Cunningham |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| La Marquise de Merteuil | Rachel deBenedet | Understudy/Swing |
+| Le Chevalier Danceny; Azolan | David T. Patterson | Understudy/Swing |
+| Le Vicomte de Valmont; Major-domo | Ron Menzel | Understudy/Swing |
+| Madame de Rosemonde | Joy Franz | Understudy/Swing |
+| Madame de Tourvel; Cécile Volanges; Émilie | Laura Sudduth | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Music Supervisor | Greg Jarrett |
+| Composer & Music Supervisor | Michael Bruce |
 | composer | Michael Bruce |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jordan Fein |
+| Associate Fight Director | Ian Rose |
+| Director | Josie Rourke |
+| Fight Director | Richard Ryan |
+| Movement Director | Lorin Latarro |
+| Movement Director, Original Donmar Production | Arthur Pita |
 | director | Josie Rourke |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer US | Daryl A Stone |
+| Associate Lighting Designer | Travis McHale |
+| Associate Scenic Designer UK | David Allen |
+| Associate Scenic Designer US | David L. Arsenault |
+| Associate Sound Designer | Christopher Cronin |
+| Hair, Wigs & Make Up | Campbell Young Associates |
+| Lighting Design | Mark Henderson |
+| Set & Costume Design | Tom Scutt |
+| Sound Design | Carolyn Downing |
 | hair, wigs, and makeup | Campbell Young Associates |
 | lighting designer | Mark Henderson |
 | set and costume designer | Tom Scutt |
@@ -366,6 +579,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Holly Sutton |
+| Associate General Manager | Ron Gubin |
+| Associate Producer | Holly Ferguson |
+| Casting | Caparelliotis Casting |
+| Casting, Original Donmar Production | Alastair Coomer+CDG |
+| Company Manager | Thom Clay |
+| Executive Producer, Donmar | Kate Pakenham |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Original Producer | The Donmar Warehouse |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Heath Schwartz |
+| Producer | Arielle Tepper, Big Beach, Bob Boyett, Darren P. Deverna, Eric and Marsi Gardiner, Jay &amp; Cindy Gutterman/Caiola Productions, Jenna Segal, Marc David Levine/Anita Waxman, Once Upon a Time Productions, Patty Baker, Scott M. Delman/Kenneth Wirth, Starry Night Entertainment, Susan Edelstein/Eric Falkenstein, The Shubert Organization |
 | associate producer | Holly Ferguson |
 | casting | Alastair Coomer+CDG |
 | donmar executive producer | Kate Pakenham |
@@ -376,6 +602,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Chris De+Camillis |
+| Production Stage Manager | Jane Grey-Jones |
 | production stage manager | Jane Grey |
 
 ## Orchestra
@@ -389,6 +617,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect/Vocal Coach | Kate Wilson |
+| From the novel by | Choderlos de+Laclos |
+| Music Coordinator | Antoine Silverman |
+| Playwright | Christopher Hampton |
+| Production Photographer | Joan Marcus |
+| Production Supervisor | Aurora Productions |
 | adaptation | Christopher Hampton |
 | general management | Ltd. 101 Productions |
 | playwright | Christopher Hampton |
@@ -425,12 +659,9 @@ The plot focuses on the Marquise de Merteuil and the Vicomte de Valmont, rivals 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

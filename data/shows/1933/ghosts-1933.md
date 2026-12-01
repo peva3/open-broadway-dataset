@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-05-23"
-  closing: null
+  closing: "1933-05-31"
 counts:
   previews: null
   performances: 6
@@ -22,7 +22,7 @@ venues:
     - name: "Sutton Show Shop"
       city: "New York"
       start: "1933-05-23"
-      end: null
+      end: "1933-05-31"
       note: null
   pre_broadway:
     flagged: false
@@ -65,6 +65,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Regina Engstrand (Mrs. Alving's maid)"
+      performer: "Joan Cordes"
+      person_id: "55874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Helen Alving (widow of Cpt. Alving, late Chamberlain to the King)"
+      performer: "Hilda Englund"
+      person_id: "46984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacob Engstrand (a carpenter)"
+      performer: "John Ravold"
+      person_id: "58408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oswald Alving (Mrs. Alving's son, a painter)"
+      performer: "Donald Somers"
+      person_id: "24376"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -73,7 +101,14 @@ people:
       role: "director (staging)"
       name: "George H Brennan"
       person_id: "38832"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "George H Brennan"
+      person_id: "38832"
+  producers:
+    - role: "Producer"
+      name: "George H Brennan"
+      person_id: "38832"
   crew: []
   orchestra: []
   replacements: []
@@ -109,7 +144,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -152,12 +186,13 @@ Ibsen disliked the English translator William Archer's use of the word "Ghosts" 
 | --- | --- |
 | Opened | 1933-05-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-05-31 |
 | Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Sutton Show Shop, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -168,16 +203,24 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Jacob Engstrand | John Ravold |
+| Jacob Engstrand (a carpenter) | John Ravold |
 | Mrs. Helen Alving | Hilda Englund |
+| Mrs. Helen Alving (widow of Cpt. Alving, late Chamberlain to the King) | Hilda Englund |
 | Oswald Alving | Donald Somers |
+| Oswald Alving (Mrs. Alving's son, a painter) | Donald Somers |
 | Pastor Manders | Stuart Beebe |
 | Regina Engstrand | Joan Cordes |
+| Regina Engstrand (Mrs. Alving's maid) | Joan Cordes |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -187,6 +230,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George H Brennan |
 | director (staging) | George H Brennan |
 
 ## Design
@@ -195,7 +239,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | George H Brennan |
 
 ## Stage Crew
 
@@ -209,6 +255,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 
 ## Box Office
@@ -229,7 +276,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

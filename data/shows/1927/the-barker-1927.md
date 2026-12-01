@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-01-18"
-  closing: null
+  closing: "1927-07-30"
 counts:
   previews: null
   performances: 221
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1927-01-18"
-      end: null
+      end: "1927-07-30"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hawaiian Trio"
+      performer: "Nakoloilani"
+      person_id: "pbp-nakoloilani"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hawaiian Trio"
+      performer: "Pakalaka"
+      person_id: "pbp-pakalaka"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hawaiian Trio"
+      performer: "Pakuakini"
+      person_id: "pbp-pakuakini"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,11 +157,21 @@ people:
       role: "director (staging)"
       name: "Priestly Morrison"
       person_id: "90400"
+    - department: "direction"
+      role: "Staging"
+      name: "Priestly Morrison"
+      person_id: "90400"
   producers:
     - role: "producer"
       name: "Charles L Wagner"
       person_id: "16603"
     - role: "producer (in association with)"
+      name: "Edgar Selwyn"
+      person_id: "26951"
+    - role: "Producer"
+      name: "Charles L Wagner"
+      person_id: "16603"
+    - role: "Associated Producer"
       name: "Edgar Selwyn"
       person_id: "26951"
   crew: []
@@ -178,7 +209,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -217,12 +247,13 @@ The Broadway play of the same name which opened at the Biltmore Theatre January 
 | --- | --- |
 | Opened | 1927-01-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-07-30 |
 | Performances | 221 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -240,6 +271,9 @@ No pre-Broadway engagement recorded.
 | Doc Rice | Raymond Bramley |
 | Hap Spissell | Al Roberts |
 | Hawaiian Trio | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Hawaiian Trio | Nakoloilani |
+| Hawaiian Trio | Pakalaka |
+| Hawaiian Trio | Pakuakini |
 | Lou | Claudette Colbert |
 | Maw Benson | Florence Gerald |
 | Nifty Miller | Walter Huston |
@@ -253,6 +287,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -261,6 +299,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Priestly Morrison |
 | director (staging) | Priestly Morrison |
 
 ## Design
@@ -271,6 +310,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Edgar Selwyn |
+| Producer | Charles L Wagner |
 | producer | Charles L Wagner |
 | producer (in association with) | Edgar Selwyn |
 
@@ -286,6 +327,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Kenyon Nicholson |
 | playwright | Kenyon Nicholson |
 
 ## Box Office
@@ -312,7 +354,6 @@ Soon after, Nifty receives a postcard from Chicago: Chris is attending law schoo
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

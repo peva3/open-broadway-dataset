@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-02-12"
-  closing: null
+  closing: "1930-06-28"
 counts:
   previews: null
   performances: 215
@@ -22,7 +22,7 @@ venues:
     - name: "Music Box Theatre"
       city: "New York"
       start: "1930-02-12"
-      end: null
+      end: "1930-06-28"
       note: null
   pre_broadway:
     flagged: false
@@ -191,6 +191,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Baroness Pitart-Vergniolles"
+      performer: "Catherine Calhoun Doucet"
+      person_id: "15327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cordier"
+      performer: "Warren McCullom"
+      person_id: "109530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Le Ribonchon; Butler"
+      performer: "Cornelius Vezin"
+      person_id: "19829"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,10 +220,20 @@ people:
       role: "director (staging)"
       name: "Stanley Logan"
       person_id: "100915"
+    - department: "direction"
+      role: "Staging"
+      name: "Stanley Logan"
+      person_id: "100915"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -238,7 +269,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -277,12 +307,13 @@ Topaze is a 1928 comedy play in four acts by the French writer Marcel Pagnol. It
 | --- | --- |
 | Opened | 1930-02-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-06-28 |
 | Performances | 215 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -293,6 +324,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | An Old Man | Alf Helton |
+| Baroness Pitart-Vergniolles | Catherine Calhoun Doucet |
 | Baroness Pitart-Vergniolles | Catherine Doucet |
 | Bertin | James Guiname |
 | Bleriot | Eddie Wragge |
@@ -300,10 +332,12 @@ No pre-Broadway engagement recorded.
 | Butler | Cornelius Vezin |
 | Castel-Bernac | Clarence Derwent |
 | Cordier | Warren McCollum |
+| Cordier | Warren McCullom |
 | Durant-Victor | Freddie Stange |
 | Ernestine Muche | Mildred Mitchell |
 | First Stenographer | Aldeah Wise |
 | Jusserand | George Canto Janis |
+| Le Ribonchon; Butler | Cornelius Vezin |
 | Mentez | Martin Postal |
 | Muche | Hubert Druce |
 | Officer | Cecil Clovelly |
@@ -322,6 +356,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -330,6 +368,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Stanley Logan |
 | director (staging) | Stanley Logan |
 
 ## Design
@@ -340,6 +379,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -354,6 +394,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Benn W Levy |
+| Writer | Marcel Pagnol |
 | playwright | Marcel Pagnol |
 
 ## Box Office
@@ -374,7 +416,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

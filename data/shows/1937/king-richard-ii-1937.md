@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-02-05"
-  closing: null
+  closing: "1937-10-16"
 counts:
   previews: null
   performances: 133
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1937-02-05"
-      end: null
+      end: "1937-10-16"
       note: null
   pre_broadway:
     flagged: false
@@ -233,6 +233,146 @@ people:
       start: null
       end: null
       note: null
+    - character: "Green; Servant to Exton"
+      performer: "Robert K Adams"
+      person_id: "94322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sydney Smith"
+      person_id: "102578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Arthur L Sachs"
+      person_id: "7124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Irene Tedrow"
+      person_id: "48563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lee Baker"
+      person_id: "65554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Emmett Rogers"
+      person_id: "30968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop of Carlisle; Lord Marshal"
+      performer: "Reynolds Evans"
+      person_id: "92347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Kennedy"
+      person_id: "57874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Salisbury; Keeper of the Prison"
+      performer: "Lionel Ince"
+      person_id: "67913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wesley Addy"
+      person_id: "109740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frederic Worlock"
+      person_id: "36845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Surrey; First Herald"
+      performer: "Lawrence Murray"
+      person_id: "65358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Rauber"
+      person_id: "93073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Winston O'Keefe"
+      person_id: "112045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donald Randolph"
+      person_id: "24356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Pierce of Exton; Sir Stephen Scroop"
+      performer: "Donald Randolph"
+      person_id: "24356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Attending On The Queen"
+      performer: "Betty Jenckes"
+      person_id: "10663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Attending On The Queen"
+      performer: "Julia Lathrop"
+      person_id: "60983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Second Gardener"
+      performer: "Philip Truex"
+      person_id: "89864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Of A Band Of Welshmen; Groom of the King's Stable; Second Herald"
+      performer: "Rhys Williams"
+      person_id: "92400"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -241,21 +381,71 @@ people:
       role: "composer (incidental music)"
       name: "Herbert Menges"
       person_id: "46674"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Herbert Menges"
+      person_id: "46674"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Rupert Graves"
+      person_id: "96876"
     - department: "direction"
       role: "director (staging)"
       name: "Margaret Webster"
       person_id: "72713"
+    - department: "direction"
+      role: "Staging"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles Alan"
+      person_id: "15887"
     - department: "design"
       role: "costume designer"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Scenic Design"
       name: "David Ffolkes"
       person_id: "21728"
   producers:
     - role: "producer"
       name: "Robinson Smith"
       person_id: "95207"
+    - role: "Producer"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
+    - role: "Producer"
+      name: "Robinson Smith"
+      person_id: "95207"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Albert G Andrews"
+      person_id: "2083"
+      character: "Gardener"
+    - role: "Replacement Performer"
+      name: "Neal Berry"
+      person_id: "84003"
+      character: "Herald to Mowbray"
+    - role: "Replacement Performer"
+      name: "Wesley Addy"
+      person_id: "109740"
+      character: "Keeper of the Prison"
+    - role: "Replacement Performer"
+      name: "Jessie Dimond"
+      person_id: "55246"
+      character: "Lady Attending on the Queen"
+    - role: "Replacement Performer"
+      name: "Vernon Crane"
+      person_id: "106995"
+      character: "Servant to Exton"
 box_office:
   source: null
   first_week: null
@@ -289,7 +479,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -311,7 +500,7 @@ sources:
 
 # King Richard II
 
-*Play · opened 05 February 1937 at the St. James Theatre (Broadway), New York*
+*Play · opened 05 February 1937 at the St. James Theatre, New York*
 
 ## Run
 
@@ -319,12 +508,13 @@ sources:
 | --- | --- |
 | Opened | 1937-02-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-10-16 |
 | Performances | 133 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | St. James Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -336,33 +526,53 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bagot | Everett Ripley |
 | Bishop of Carlisle | Reynolds Evans |
+| Bishop of Carlisle; Lord Marshal | Reynolds Evans |
 | Bushy | John Halloran |
+| Captain Of A Band Of Welshmen; Groom of the King's Stable; Second Herald | Rhys Williams |
 | Duchess of Gloucester | Irene Tedrow |
 | Duke of Aumerle | Sherling Oliver |
+| Duke of Surrey; First Herald | Lawrence Murray |
 | Duke of York | Lionel Hogarth |
 | Earl of Northumberland | Charles Dalton |
 | Earl of Salisbury | Lionel Ince |
+| Earl of Salisbury; Keeper of the Prison | Lionel Ince |
 | Ensemble | Walter Williams |
 | Ensemble | William Howell |
 | Ensemble | Alfred Paschall |
 | Ensemble | Neal Berry |
 | Ensemble | Samuel Danzig |
+| Ensemble; Second Gardener | Philip Truex |
 | First Herald | Lawrence Murray |
 | Gardener | Whitford Kane |
+| Green; Servant to Exton | Robert K Adams |
 | Groom of the King's Stable | Rhys Williams |
 | Henry Bolingbroke | Ian Keith |
 | Henry Percy | Randolph Edhols |
 | John of Gaunt | Augustin Duncan |
 | King Richard the Second | Maurice Evans |
 | Lady attending on the Queen | Betty Jenckes |
+| Lady Attending On The Queen | Betty Jenckes |
 | Lady attending on the Queen | Julia Lathrop |
+| Lady Attending On The Queen | Julia Lathrop |
 | Lord Ross | Bram Nossen |
 | Lord Willoughby | Stephen Courtleigh |
 | Queen to King Richard | Olive Deering |
 | Second Gardener | Philip Truex |
 | Servant to Exton | Robert K Adams |
 | Sir Pierce of Exton | Donald Randolph |
+| Sir Pierce of Exton; Sir Stephen Scroop | Donald Randolph |
 | Thomas Mowbray | William Post |
+| Unnamed role | Sydney Smith |
+| Unnamed role | Wesley Addy |
+| Unnamed role | Winston O'Keefe |
+| Unnamed role | Donald Randolph |
+| Unnamed role | Emmett Rogers |
+| Unnamed role | Frederic Worlock |
+| Unnamed role | Irene Tedrow |
+| Unnamed role | John Kennedy |
+| Unnamed role | Lee Baker |
+| Unnamed role | Arthur L Sachs |
+| Unnamed role | Richard Rauber |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -370,28 +580,43 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gardener | Albert G Andrews | Replacement Performer |
+| Herald to Mowbray | Neal Berry | Replacement Performer |
+| Keeper of the Prison | Wesley Addy | Replacement Performer |
+| Lady Attending on the Queen | Jessie Dimond | Replacement Performer |
+| Servant to Exton | Vernon Crane | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Herbert Menges, Rupert Graves |
 | composer (incidental music) | Herbert Menges |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles Alan, Margaret Webster |
 | director (staging) | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Ffolkes |
+| Scenic Design | David Ffolkes |
 | costume designer | David Ffolkes |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Eddie Dowling, Robinson Smith |
 | producer | Robinson Smith |
 
 ## Stage Crew
@@ -406,6 +631,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office
@@ -426,7 +652,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

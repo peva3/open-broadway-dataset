@@ -702,6 +702,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Dr. A. Douglas Nelles"
+      person_id: "pbp-dradouglasnelles"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jonathan Anderson"
+      person_id: "59090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gene Berg"
+      person_id: "pbp-geneberg"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "General Senna"
+      person_id: "pbp-generalsenna"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Ice Age Quartet"
+      person_id: "pbp-theiceagequartet"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -722,6 +757,14 @@ people:
       role: "composer"
       name: "Peter De Rose"
       person_id: "89102"
+    - department: "music"
+      role: "Musical Director"
+      name: "Erno Rapee"
+      person_id: "31662"
+    - department: "music"
+      role: "Conductor"
+      name: "David Mendoza"
+      person_id: "22056"
     - department: "direction"
       role: "choreographer"
       name: "Catherine Littlefield"
@@ -734,10 +777,43 @@ people:
       role: "assistant choreographer"
       name: "Robert Linden"
       person_id: "94425"
+    - department: "direction"
+      role: "Director"
+      name: "Leon Leonidoff"
+      person_id: "66236"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Catherine Littlefield"
+      person_id: "15412"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Robert Linden"
+      person_id: "94425"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Costume Design"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
   producers:
     - role: "producer"
       name: "Arthur M Wirtz"
       person_id: "7161"
+    - role: "Producer"
+      name: "Sonja Henie"
+      person_id: "pbp-sonjahenie"
+    - role: "Producer"
+      name: "Arthur M Wirtz"
+      person_id: "7161"
+    - role: "Producer"
+      name: "Sonart Productions Inc."
+      person_id: "pbp-sonartproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -803,6 +879,7 @@ sources:
 | --- | --- |
 | Opened | 1940-10-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-06-15 |
 | Performances | 276 |
 | Intermissions | 1 |
@@ -879,6 +956,7 @@ No pre-Broadway engagement recorded.
 | Performer | Joe Cook |
 | Performer | John Anderson |
 | Performer | John Dunaway |
+| Performer | Jonathan Anderson |
 | Performer | June Forrest |
 | Performer | Kay Corcoran |
 | Performer | Kenny Williams |
@@ -914,6 +992,10 @@ No pre-Broadway engagement recorded.
 | Performer | Bernice Loughborough |
 | Performer | Scott Edwards |
 | Performer | Shirley Barney |
+| Performer | Dr. A. Douglas Nelles |
+| Performer | Gene Berg |
+| Performer | General Senna |
+| Performer | The Ice Age Quartet |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -921,10 +1003,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | David Mendoza |
+| Musical Director | Erno Rapee |
 | composer | Peter De Rose |
 | conductor | David Mendoza |
 | lyricist | Albert Stillman |
@@ -934,18 +1022,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Robert Linden |
+| Choreographer | Catherine Littlefield |
+| Director | Leon Leonidoff |
 | assistant choreographer | Robert Linden |
 | choreographer | Catherine Littlefield |
 | director | Leon Leonidoff |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Norman Bel Geddes |
+| Lighting Design | Norman Bel Geddes |
+| Scenic Design | Norman Bel Geddes |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur M Wirtz, Sonart Productions Inc., Sonja Henie |
 | producer | Arthur M Wirtz |
 
 ## Stage Crew
@@ -960,6 +1056,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Albert Stillman, Mitchell Parish |
+| Music | Fred E. Ahlert, Peter De Rose, Vernon Duke |
 | production | Norman Bel Geddes |
 
 ## Box Office

@@ -52,14 +52,29 @@ people:
       role: "director"
       name: "Alan Schneider"
       person_id: "1926"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Schneider"
+      person_id: "1926"
     - department: "design"
       role: "lighting designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Lighting Design"
       name: "William Ritman"
       person_id: "111395"
   producers:
     - role: "producer"
       name: "1969"
       person_id: "103974"
+    - role: "Producer"
+      name: "Theater 1969"
+      person_id: "pbp-theater1969"
   crew:
     - role: "production stage manager"
       name: "Bruce A Hoover"
@@ -67,6 +82,15 @@ people:
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "Production Stage Manager"
+      name: "Bruce A Hoover"
+      person_id: "13111"
+    - role: "Stage Manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+    - role: "Stage Manager"
+      name: "Curt Dempster"
+      person_id: "20107"
   orchestra: []
   replacements: []
 box_office:
@@ -138,6 +162,7 @@ Winnie, buried to her waist, follows her daily routine and prattles to her husba
 | --- | --- |
 | Opened | 1968-10-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1968-10-26 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -162,6 +187,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -170,24 +199,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Schneider |
 | director | Alan Schneider |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | William Ritman |
+| Scenic Design | William Ritman |
 | lighting designer | William Ritman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Theater 1969 |
 | producer | 1969 |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bruce A Hoover |
+| Stage Manager | Charles Kindl, Curt Dempster |
 | production stage manager | Bruce A Hoover |
 | stage manager | Charles Kindl |
 
@@ -199,6 +234,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Samuel Beckett |
 | playwright | Samuel Beckett |
 
 ## Box Office

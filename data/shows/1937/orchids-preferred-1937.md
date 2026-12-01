@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1937-05-11"
       end: "1937-05-15"
@@ -275,6 +275,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "June"
+      performer: "Joanne"
+      person_id: "pbp-joanne"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Frances Smith"
+      person_id: "34826"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -295,12 +309,28 @@ people:
       role: "orchestrator"
       name: "Paul Sprosty"
       person_id: "88013"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Gress"
+      person_id: "69101"
+    - department: "music"
+      role: "Orchestration"
+      name: "Paul Sprosty"
+      person_id: "88013"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander Leftwich"
       person_id: "2653"
     - department: "direction"
       role: "choreographer"
+      name: "Robert Sanford"
+      person_id: "94777"
+    - department: "direction"
+      role: "Staging"
+      name: "Alexander Leftwich"
+      person_id: "2653"
+    - department: "direction"
+      role: "Choreography"
       name: "Robert Sanford"
       person_id: "94777"
     - department: "design"
@@ -311,8 +341,19 @@ people:
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jenkins"
+      person_id: "82315"
   producers:
     - role: "producer"
+      name: "Charles H Abramson"
+      person_id: "16383"
+    - role: "Producer"
       name: "Charles H Abramson"
       person_id: "16383"
   crew: []
@@ -372,7 +413,7 @@ sources:
 
 # Orchids Preferred
 
-*Original musical · opened 11 May 1937 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 11 May 1937 at the Imperial Theatre, New York*
 
 ## Run
 
@@ -380,11 +421,12 @@ sources:
 | --- | --- |
 | Opened | 1937-05-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-05-15 |
 | Performances | 7 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -399,6 +441,7 @@ No pre-Broadway engagement recorded.
 | Bobbie | James Babbitt |
 | Bubbles Wilson | Eddie Foy Jr. |
 | Chauffeur | Bill Pillick |
+| Chorus | Frances Smith |
 | Doorman | William Chalmers |
 | Dorothy Charters | Verna Long |
 | Dr. Sommers | Bob Borger |
@@ -419,6 +462,7 @@ No pre-Broadway engagement recorded.
 | Hortense Chatfield | Frew Donald |
 | July | Jules Walton |
 | June | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| June | Joanne |
 | Lillian Mahoney | Benay Venuta |
 | Margie | Margie Conradi |
 | Marion Brown | Vicki Cummings |
@@ -437,10 +481,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Gress |
+| Orchestration | Paul Sprosty |
 | bookwriter/lyricist | Frederick Herendeen |
 | composer (additional music) | Henry Russell |
 | musical director | Louis Gress |
@@ -450,6 +500,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Robert Sanford |
+| Staging | Alexander Leftwich |
 | choreographer | Robert Sanford |
 | director (staging) | Alexander Leftwich |
 
@@ -457,6 +509,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jenkins |
+| Scenic Design | Frederick Fox |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Frederick Fox |
 
@@ -464,6 +518,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles H Abramson |
 | producer | Charles H Abramson |
 
 ## Stage Crew
@@ -476,7 +531,14 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Lyrics | Morry Olsen |
+| Additional Music | Henry Russell |
+| Book | Frederick Herendeen |
+| Lyrics | Frederick Herendeen |
+| Music | Dave Stamper |
+| Source Material ("Taxi Fare") | Frederick Herendeen |
 
 ## Box Office
 

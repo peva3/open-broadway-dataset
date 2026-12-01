@@ -409,6 +409,139 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jerry Bonanza"
+      performer: "Don Deleo"
+      person_id: "23945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tony Gardell"
+      person_id: "105890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danny; Singer; Violin Player"
+      performer: "Tony Gardell"
+      person_id: "105890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cigarette Girl; Singer"
+      performer: "Jeri Archer"
+      person_id: "54766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comic; Dancer; Neighbor"
+      performer: "Douglas Deane"
+      person_id: "25657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorine; Dancer; Neighbor"
+      performer: "Helen Gallagher"
+      person_id: "45199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marathon M.C.; Reporter"
+      performer: "Alan Gilbert"
+      person_id: "1823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorine; Dancer"
+      performer: "Virginia Gorski"
+      person_id: "107884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorine; Dancer; Neighbor"
+      performer: "Maria Harriton"
+      person_id: "73094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Fred Hearn"
+      person_id: "36440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Art Leffenbush; Neighbor"
+      performer: "Eddie Hodge"
+      person_id: "26752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor; Singer"
+      performer: "Beverly Hosier"
+      person_id: "10936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor; Policeman"
+      performer: "Howard Lenters"
+      person_id: "47467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorine; Dancer"
+      performer: "Joan Mann"
+      person_id: "55969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorine; Dancer"
+      performer: "Virginia Poe"
+      person_id: "107996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Singer"
+      performer: "Anthony Reed"
+      person_id: "6250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Master of Ceremonies; Rodney Gender"
+      performer: "Richard Sanford"
+      person_id: "93117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Waiter"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorine; Dancer"
+      performer: "Lorraine Todd"
+      person_id: "68763"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -433,6 +566,22 @@ people:
       role: "orchestrator"
       name: "Morton Gould"
       person_id: "81934"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Goberman"
+      person_id: "77335"
+    - department: "music"
+      role: "Music Orchestration"
+      name: "Morton Gould"
+      person_id: "81934"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Allan Small"
+      person_id: "3715"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Anita Alvarez"
@@ -449,6 +598,18 @@ people:
       role: "technical director"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Peggy Clark"
+      person_id: "88510"
     - department: "design"
       role: "lighting designer"
       name: "George Schaff"
@@ -457,7 +618,25 @@ people:
       role: "costume designer"
       name: "Irene Sharaff"
       person_id: "48549"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Schaff"
+      person_id: "39376"
+  producers:
+    - role: "Producer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - role: "Producer"
+      name: "Paul Feigay"
+      person_id: "87600"
   crew:
     - role: "assistant stage manager"
       name: "Dan Sattler"
@@ -465,8 +644,53 @@ people:
     - role: "stage manager"
       name: "Robert Griffith"
       person_id: "94178"
+    - role: "Stage Manager"
+      name: "Robert E Griffith"
+      person_id: "94023"
+    - role: "Assistant Stage Manager"
+      name: "Dan W Sattler"
+      person_id: "20764"
+    - role: "Assistant Stage Manager"
+      name: "Beverly Hume"
+      person_id: "pbp-beverlyhume"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Evelyn Ward"
+      person_id: "33029"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Richard Thomas"
+      person_id: "93194"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "David Thomas"
+      person_id: "pbp-davidthomas"
+      character: "Master of Ceremonies"
+    - role: "Replacement Performer"
+      name: "Thomas Hume"
+      person_id: "104543"
+      character: "Master of Ceremonies; Rodney Gender"
+    - role: "Replacement Performer"
+      name: "Jacqueline Dodge"
+      person_id: "50945"
+      character: "Miss Texas"
+    - role: "Replacement Performer"
+      name: "Joan Mann"
+      person_id: "55969"
+      character: "Neighbor"
+    - role: "Replacement Performer"
+      name: "Stefan Gierasch"
+      person_id: "101015"
+      character: "Newsboy"
+    - role: "Replacement Performer"
+      name: "Rosemary Schaefer"
+      person_id: "96307"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Philip La Torre"
+      person_id: "89764"
+      character: "Violin Player"
 box_office:
   source: null
   first_week: null
@@ -537,6 +761,7 @@ The musical is set on Staten Island and in Atlantic City during the late 1920s. 
 | --- | --- |
 | Opened | 1945-12-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-06-29 |
 | Performances | 220 |
 | Intermissions | 1 |
@@ -552,12 +777,22 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Art Leffenbush; Neighbor | Eddie Hodge |
 | Champ Watson | Danny Daniels |
 | Chorine | Virginia Gorski |
+| Chorine; Dancer | Virginia Gorski |
+| Chorine; Dancer | Virginia Poe |
+| Chorine; Dancer | Joan Mann |
+| Chorine; Dancer | Lorraine Todd |
+| Chorine; Dancer; Neighbor | Helen Gallagher |
+| Chorine; Dancer; Neighbor | Maria Harriton |
 | Cigarette Girl | Jeri Archer |
+| Cigarette Girl; Singer | Jeri Archer |
+| Comic; Dancer; Neighbor | Douglas Deane |
 | Dancer | Virginia Poe |
 | Dancer | Bill Summer |
 | Dancer | Cecille Mann |
+| Dancer | Fred Hearn |
 | Dancer | Fred Hearne |
 | Dancer | Allen Waine |
 | Dancer | Helen Gallagher |
@@ -569,23 +804,30 @@ No pre-Broadway engagement recorded.
 | Dancer | Lucas Aco |
 | Dancer | Arthur Partington |
 | Danny | Tony Gardell |
+| Danny; Singer; Violin Player | Tony Gardell |
 | Dapper Welch | David Burns |
 | Esme | Shirley Van |
 | Georgia Motley | Mitzi Green |
 | J.C. Creasy | Horace Cooper |
 | Jerry Bonanza | Don De Leo |
+| Jerry Bonanza | Don Deleo |
 | M.M. Montague | Robert Chisholm |
 | Ma Jones | Emily Ross |
+| Marathon M.C.; Reporter | Alan Gilbert |
 | Maribelle Jones | Joan McCracken |
+| Master of Ceremonies; Rodney Gender | Richard Sanford |
 | Miss Texas | Althea Elder |
 | Neighbor | Douglas Deane |
 | Neighbor | Eddie Hodge |
 | Neighbor | Howard Lenters |
 | Neighbor | Maria Harriton |
+| Neighbor; Policeman | Howard Lenters |
+| Neighbor; Singer | Beverly Hosier |
 | Newsboy | Douglas Jones |
 | Newsboy | Richard Thomas |
 | Pa Jones | William David |
 | Photographer | Anthony Reed |
+| Photographer; Singer | Anthony Reed |
 | Reporter | Alan Gilbert |
 | Reporter | Alan Gilbert |
 | Rocky (who dances) | James Mitchell |
@@ -604,6 +846,8 @@ No pre-Broadway engagement recorded.
 | Singer | Peggy Anne Ellis |
 | Singer | Philip La Torre |
 | Singer | Ray Morrissey |
+| Singer; Waiter | David Thomas |
+| Unnamed role | Tony Gardell |
 | Waiter | "ii" David Thomas |
 | Watchman | Robert Edwin |
 
@@ -613,10 +857,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | Evelyn Ward | Replacement Performer |
+| Dancer | Richard Thomas | Replacement Performer |
+| Master of Ceremonies | David Thomas | Replacement Performer |
+| Master of Ceremonies; Rodney Gender | Thomas Hume | Replacement Performer |
+| Miss Texas | Jacqueline Dodge | Replacement Performer |
+| Neighbor | Joan Mann | Replacement Performer |
+| Newsboy | Stefan Gierasch | Replacement Performer |
+| Singer | Rosemary Schaefer | Replacement Performer |
+| Violin Player | Philip La Torre | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Allan Small, Philip J Lang |
+| Music Orchestration | Morton Gould |
+| Musical Director | Max Goberman |
 | composer | Morton Gould |
 | lyricist | Adolph Green |
 | musical director | Max Goberman |
@@ -627,6 +888,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jerome Robbins |
+| Director | George Abbott |
+| Technical Director | Peggy Clark |
 | assistant to the choreographer | Anita Alvarez |
 | choreographer | Jerome Robbins |
 | director | George Abbott |
@@ -636,6 +900,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | George Schaff |
+| Scenic Design | Oliver Smith |
 | costume designer | Irene Sharaff |
 | lighting designer | George Schaff |
 
@@ -643,6 +910,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Charles Harris |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Martha Dreiblatt, Thomas Barrows |
+| Producer | Oliver Smith, Paul Feigay |
 | general manager | Charles Harris |
 | general press representative | Karl Bernstein |
 | press representative | Martha Dreiblatt |
@@ -651,6 +922,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Beverly Hume, Dan W Sattler |
+| Stage Manager | Robert E Griffith |
 | assistant stage manager | Dan Sattler |
 | stage manager | Robert Griffith |
 
@@ -662,6 +935,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Adolph Green, Betty Comden |
+| Lyrics | Adolph Green, Betty Comden |
+| Music | Morton Gould |
+| Musical Contractor | Gerald Rudy |
+| Rehearsal Pianist | Trude Rittman |
 | orchestra contractor | Gerald Rudy |
 | rehearsal pianist | Trude Rittman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

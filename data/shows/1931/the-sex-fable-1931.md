@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-10-20"
-  closing: null
+  closing: "1931-10-31"
 counts:
   previews: null
   performances: 33
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1931-10-20"
-      end: null
+      end: "1931-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -212,6 +212,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Countess Polaki"
+      performer: "Mrs. Patrick Campbell"
+      person_id: "pbp-mrspatrickcampbell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabelle Leroy-Gomez"
+      performer: "Helen Haye"
+      person_id: "pbp-helenhaye"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Maharajah"
+      performer: "WW Sinigh"
+      person_id: "108745"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,7 +241,14 @@ people:
       role: "director (staging)"
       name: "Gilbert Miller"
       person_id: "40491"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Gilbert Miller"
+      person_id: "40491"
+  producers:
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew: []
   orchestra: []
   replacements: []
@@ -257,7 +285,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -287,12 +314,13 @@ sources:
 | --- | --- |
 | Opened | 1931-10-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-10-31 |
 | Performances | 33 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -304,6 +332,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 1st American Girl | Constance Trevor |
 | 1st Maharajah | W Wana Singh |
+| 1st Maharajah | WW Sinigh |
 | 2nd American Girl | Consuelo Flowerton |
 | 2nd Maharajah | John Henry |
 | A Page | Jack Kilfeather |
@@ -318,9 +347,11 @@ No pre-Broadway engagement recorded.
 | Christina Leroy-Gomez | Helena D'Algy |
 | Clarisse Leroy-Gomez | Margaret Dale |
 | Countess Polaki | Patrick Campbell |
+| Countess Polaki | Mrs. Patrick Campbell |
 | Dorothy Freeman | Lora Baxter |
 | Inez | Lita Lopez |
 | Isabelle Leroy-Gomez | "i" Helen Haye |
+| Isabelle Leroy-Gomez | Helen Haye |
 | Jimmy Leroy-Gomez | Derek Williams |
 | Jules | EJ DeVarny |
 | Lili Leroy-Gomez | Leona Maricle |
@@ -335,6 +366,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -343,6 +378,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gilbert Miller |
 | director (staging) | Gilbert Miller |
 
 ## Design
@@ -351,7 +387,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Gilbert Miller |
 
 ## Stage Crew
 
@@ -365,6 +403,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| English Text | Jane Hinton |
+| Writer | Edouard Bourdet |
 | playwright | Edouard Bourdet |
 
 ## Box Office
@@ -385,7 +425,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

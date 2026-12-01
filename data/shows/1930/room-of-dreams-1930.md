@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Theodule Emontin"
+      performer: "Frederick Sullivan"
+      person_id: "37062"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,10 +115,17 @@ people:
       role: "director"
       name: "Kenneth Webb"
       person_id: "63474"
+    - department: "direction"
+      role: "Director"
+      name: "Kenneth Webb"
+      person_id: "63474"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York Theatre Assembly"
+      person_id: "pbp-newyorktheatreassembly"
   crew: []
   orchestra: []
   replacements: []
@@ -178,6 +192,7 @@ sources:
 | --- | --- |
 | Opened | 1930-11-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -203,12 +218,17 @@ No pre-Broadway engagement recorded.
 | Marinette | Czara Romanyi |
 | Maxime Delaujan | Walter Greenough |
 | Theodule Emontin | Fred Sullivan |
+| Theodule Emontin | Frederick Sullivan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -218,6 +238,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Kenneth Webb |
 | director | Kenneth Webb |
 
 ## Design
@@ -228,6 +249,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York Theatre Assembly |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -242,6 +264,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Daniel Coxe |
+| Translation | Anne MacDonald, James L. A. Burrell |
+| Writer | Ernest Raoul Weiss |
 | playwright | Ernest Raoul Weiss |
 
 ## Box Office

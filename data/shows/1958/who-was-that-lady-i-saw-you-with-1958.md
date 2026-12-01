@@ -163,6 +163,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "First Tenant; Joe Bendix"
+      performer: "Peter Gumeny"
+      person_id: "89195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary; Third Tenant"
+      performer: "Joan Morgan"
+      person_id: "55987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Blyden"
+      person_id: "64651"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,8 +192,16 @@ people:
       role: "composer (incidental music)"
       name: "Bernard Green"
       person_id: "9606"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Bernard Green"
+      person_id: "9606"
     - department: "direction"
       role: "director"
+      name: "Alex Segal"
+      person_id: "2546"
+    - department: "direction"
+      role: "Director"
       name: "Alex Segal"
       person_id: "2546"
     - department: "design"
@@ -183,8 +212,19 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
   producers:
     - role: "producer"
+      name: "Leland Hayward"
+      person_id: "65886"
+    - role: "Producer"
       name: "Leland Hayward"
       person_id: "65886"
   crew:
@@ -194,6 +234,18 @@ people:
     - role: "production stage manager"
       name: "David Gray Jr."
       person_id: "21791"
+    - role: "Production Stage Manager"
+      name: "David Gray Jr."
+      person_id: "21791"
+    - role: "Stage Manager"
+      name: "Elbert Gruver"
+      person_id: "28950"
+    - role: "Stage Manager"
+      name: "Robert Burr"
+      person_id: "93825"
+    - role: "Stage Manager"
+      name: "Peter Gumeny"
+      person_id: "89195"
   orchestra: []
   replacements: []
 box_office:
@@ -226,7 +278,7 @@ awards:
     result: "nominated"
     recipient: "Thomas Fitzgerald"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-thomasfitzgerald"
     productions:
       - "Who Was That Lady I Saw You With?"
     production_ids:
@@ -274,6 +326,7 @@ sources:
 | --- | --- |
 | Opened | 1958-03-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-08-30 |
 | Performances | 208 |
 | Intermissions | 0 |
@@ -294,6 +347,7 @@ No pre-Broadway engagement recorded.
 | Building Employee | W Edgar Rooney |
 | David Williams | Peter Lind Hayes |
 | Evans | Robert Burr |
+| First Tenant; Joe Bendix | Peter Gumeny |
 | Florence Coogle | Virginia de Luce |
 | Gloria Coogle | Roxanne Arlen |
 | Harry Powell | Roland Winters |
@@ -307,6 +361,8 @@ No pre-Broadway engagement recorded.
 | Schultz | Wallace Rooney |
 | Second Tenant | Pamela Curran |
 | Secretary | Joan Morgan |
+| Secretary; Third Tenant | Joan Morgan |
+| Unnamed role | Larry Blyden |
 | Waiter | Stephen Cheng |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -315,22 +371,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Bernard Green |
 | composer (incidental music) | Bernard Green |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Alex Segal |
 | director | Alex Segal |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Scenic Design | Rouben Ter Arutunian |
 | costume designer | Ruth Morley |
 | scenic designer | Rouben Ter Arutunian |
 
@@ -338,6 +402,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Maurice Winters |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein |
+| Producer | Leland Hayward |
 | press representative | Abner D Klipstein |
 | producer | Leland Hayward |
 
@@ -345,6 +413,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David Gray Jr. |
+| Stage Manager | Elbert Gruver, Peter Gumeny, Robert Burr |
 | production stage manager | David Gray Jr. |
 | stage manager | Bert Gruver |
 
@@ -356,6 +426,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Soundman | Thomas Fitzgerald |
+| Writer | Norman Krasna |
 | playwright | Norman Krasna |
 
 ## Box Office

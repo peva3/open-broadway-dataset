@@ -688,6 +688,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cornish"
+      performer: "Ambrose Costello"
+      person_id: "4234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bostonian"
+      performer: "Al Lee"
+      person_id: "pbp-allee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Dancers"
+      performer: "Lewis &amp; Van"
+      person_id: "pbp-lewisampvan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Blottos"
+      performer: "Mackie &amp; Lavallie"
+      person_id: "pbp-mackieamplavallie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Most Beautiful Girls in the World"
+      performer: "Adeline Martin"
+      person_id: "pbp-adelinemartin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Most Beautiful Girls in the World; Vila"
+      performer: "Villi Milli"
+      person_id: "107362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsie; The Most Beautiful Girls in the World"
+      performer: "Elsie Rossi"
+      person_id: "30423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Winchester"
+      performer: "Phillip M Sheridan"
+      person_id: "89920"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -708,12 +764,43 @@ people:
       role: "composer (additional music)"
       name: "Victor Young"
       person_id: "107268"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ray Kavanaugh"
+      person_id: "91551"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Edward Powell"
+      person_id: "28218"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "direction"
+      role: "Director of Entire Production"
+      name: "Earl Carroll"
+      person_id: "26358"
+    - department: "direction"
+      role: "Dialogue Staging"
+      name: "Burk Symon"
+      person_id: "13491"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brymer"
+      person_id: "pbp-brymer"
+    - department: "design"
+      role: "Scenery Projections"
+      name: "Max Teuber"
+      person_id: "77424"
   producers:
     - role: "producer"
+      name: "Earl Carroll"
+      person_id: "26358"
+    - role: "Producer"
       name: "Earl Carroll"
       person_id: "26358"
   crew: []
@@ -789,6 +876,7 @@ The film is primarily a musical, based on Earl Carroll's long-running Broadway r
 | --- | --- |
 | Opened | 1933-09-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-03-10 |
 | Performances | 207 |
 | Intermissions | 1 |
@@ -804,12 +892,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Bostonian | Al Lee |
 | Another Bostonian | Samuel Shaw |
 | Biggers | William Fay |
 | Billy Slade | Ben Lackland |
 | Charles | Charles Ashley |
+| Cornish | Ambrose Costello |
 | Cornish | Amby Costello |
 | Doris | Mickey Braatz |
+| Elsie; The Most Beautiful Girls in the World | Elsie Rossi |
 | Fred | Wiley Adams |
 | Fred Bernie | James Coughlin |
 | Greeves | Charles G Johnson |
@@ -835,7 +926,9 @@ No pre-Broadway engagement recorded.
 | Siebenkase | Bela Lugosi |
 | Sonya Sonya | Olga Baklanova |
 | The Blottos | Mackie  Lavallie |
+| The Blottos | Mackie &amp; Lavallie |
 | The Dancers | Lewis  Van |
+| The Dancers | Lewis &amp; Van |
 | The Most Beautiful Girls in the World | Sybil Aarons |
 | The Most Beautiful Girls in the World | Sylvia Curry |
 | The Most Beautiful Girls in the World | Betty French |
@@ -890,6 +983,8 @@ No pre-Broadway engagement recorded.
 | The Most Beautiful Girls in the World | Ruth Mann |
 | The Most Beautiful Girls in the World | Ruth Miller |
 | The Most Beautiful Girls in the World | Sari Leone |
+| The Most Beautiful Girls in the World | Adeline Martin |
+| The Most Beautiful Girls in the World; Vila | Villi Milli |
 | The Skater | Paul Gerrish |
 | Tom | Francis X Mahoney |
 | Una Vilon | Una Vilon |
@@ -897,6 +992,7 @@ No pre-Broadway engagement recorded.
 | Walter Buck | Billy House |
 | Williams | F Raymond |
 | Winchester | Phil M Sheridan |
+| Winchester | Phillip M Sheridan |
 | Woods Miller | Woods Miller |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -905,10 +1001,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Ray Kavanaugh |
+| Orchestrations | Edward Powell, Hans Spialek |
 | composer | Richard Myers |
 | composer (additional music) | Victor Young |
 | musical director | Ray Kavanaugh |
@@ -916,18 +1018,24 @@ No understudies, standbys or swings recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Dialogue Staging | Burk Symon |
+| Director of Entire Production | Earl Carroll |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Brymer |
+| Scenery Projections | Max Teuber |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Earl Carroll |
 | producer | Earl Carroll |
 
 ## Stage Crew
@@ -940,7 +1048,16 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Dance Arrangements | Ned McGurn |
+| Additional Dialogue | Eugene Conrad |
+| Additional Lyrics | Herman Hupfeld, Ned Washington, Paul Francis Webster |
+| Additional Music | Herman Hupfeld, John J. Loeb, John W Green, Victor Young |
+| Book | Earl Carroll, Rufus King |
+| Dances | Chester Hale |
+| Lyrics | Edward Heyman |
+| Music | Richard Meyers |
 
 ## Box Office
 

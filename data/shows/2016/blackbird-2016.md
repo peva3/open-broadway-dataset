@@ -13,8 +13,8 @@ dates:
   opening: "2016-03-10"
   closing: "2016-06-11"
 counts:
-  previews: null
-  performances: 0
+  previews: 37
+  performances: 108
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -65,7 +65,26 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "The Girl [uncredited]"
+      performer: "Sophia Anne Caruso"
+      person_id: "100593"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ray"
+      performer: "Tony Ward"
+      person_id: "105988"
+      covers: null
+      start: null
+      end: null
+    - character: "Una"
+      performer: "Jo Armeniox"
+      person_id: "55752"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -73,6 +92,18 @@ people:
       role: "director"
       name: "Joe Mantello"
       person_id: "56401"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Associate Director"
+      name: "David Nathan Perlow"
+      person_id: "22094"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -89,6 +120,42 @@ people:
       role: "scenic designer"
       name: "Scott Pask"
       person_id: "99036"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Evan Adamson"
+      person_id: "pbp-evanadamson"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Robert Denton"
+      person_id: "pbp-robertdenton"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Patrick LaChance"
+      person_id: "87216"
   producers:
     - role: "producer"
       name: "Scott Rudin"
@@ -96,7 +163,64 @@ people:
     - role: "executive producer"
       name: "Sue Wagner"
       person_id: "101953"
-  crew: []
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "William Berlind"
+      person_id: "pbp-williamberlind"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "Jay Alix &amp; Una Jackman"
+      person_id: "pbp-jayalixampunajackman"
+    - role: "Producer"
+      name: "Heni Koenigsberg"
+      person_id: "pbp-henikoenigsberg"
+    - role: "Producer"
+      name: "Stacey Mindich"
+      person_id: "100745"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+  crew:
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Jill Cordle"
+      person_id: "55376"
+    - role: "Stage Manager"
+      name: "Morgan R Holbrook"
+      person_id: "81807"
   orchestra: []
   replacements: []
 box_office:
@@ -267,12 +391,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -311,8 +432,9 @@ David Harrower's Blackbird is not to be confused with the Adam Rapp play of the 
 | --- | --- |
 | Opened | 2016-03-10 |
 | Previewed from | 2016-02-05 |
+| Previews | 37 |
 | Closed | 2016-06-11 |
-| Performances | unknown |
+| Performances | 108 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
@@ -329,6 +451,7 @@ No pre-Broadway engagement recorded.
 | Girl | Sophia Anne Caruso |
 | Ray | Tony Ward |
 | Ray | Jeff Daniels |
+| The Girl [uncredited] | Sophia Anne Caruso |
 | Una | Jo Armeniox |
 | Una | Michelle Williams |
 
@@ -336,7 +459,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ray | Tony Ward | Understudy/Swing |
+| Una | Jo Armeniox | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -346,12 +476,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | David Nathan Perlow |
+| Director | Joe Mantello |
+| Fight Director | Thomas Schall |
 | director | Joe Mantello |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Robert Denton |
+| Associate Scenic Designer | Evan Adamson, Orit Jacoby Carroll |
+| Associate Sound Designer | Patrick LaChance |
+| Costume Design | Ann Roth |
+| Lighting Design | Brian MacDevitt |
+| Scenic Design | Scott Pask |
+| Sound Design | Fitz Patton |
 | costume designer | Ann Roth |
 | lighting designer | Brian MacDevitt |
 | scenic designer | Scott Pask |
@@ -361,12 +502,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Holli Campbell |
+| Casting | Caparelliotis Casting |
+| Company Manager | Megan Curren |
+| Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
+| General Press Representative | DKC/O&amp;M, Philip+Rinaldi+Publicity |
+| Press Representative | Amanda Kaus, Andy Snyder, Ashley Downey, Christopher Pineda, Jim Byk, Juliana Hannett, Maddy Ransom, Meghan Keating, Philip Rinaldi, Rick Miramontez, Scott Braun, Thomas Raynor |
+| Producer | Eli Bush, Heni Koenigsberg, Jay Alix &amp; Una Jackman, Jon B Platt, Len Blavatnik, Peter May, Roger Berlind, Scott M. Delman, Scott Rudin, Stacey Mindich, TulchinBartner Productions, Wendy Federman, William Berlind |
 | executive producer | Sue Wagner |
 | producer | Scott Rudin |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Jill Cordle |
+| Stage Manager | Morgan R Holbrook |
 
 ## Orchestra
 
@@ -376,6 +529,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | Joey+Parnes+Productions |
+| Playwright | David Harrower |
+| Production Photographer | Brigitte Lacombe |
 | playwright | David Harrower |
 
 ## Box Office
@@ -418,13 +574,9 @@ Ray takes Una to the office break room, where the two engage in a long and diffi
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

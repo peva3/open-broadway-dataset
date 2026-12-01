@@ -13,7 +13,7 @@ dates:
   opening: "2012-12-08"
   closing: "2013-01-20"
 counts:
-  previews: null
+  previews: 48
   performances: 92
   intermissions: 1
 runtime_minutes: null
@@ -72,7 +72,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Shelly Levene"
+      performer: "Al Pacino"
+      person_id: "1651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Roma"
+      performer: "Bobby Cannavale"
+      person_id: "12256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baylen"
+      performer: "Murphy Guyer"
+      person_id: "83012"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Shelly Levene; George Aaronow"
+      performer: "Murphy Guyer"
+      person_id: "83012"
+      covers: null
+      start: null
+      end: null
+    - character: "John Williamson; Dave Moss; Richard Roma; James Lingk; Baylen"
+      performer: "CJ Wilson"
+      person_id: "13922"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -80,6 +113,14 @@ people:
       role: "director"
       name: "Daniel Sullivan"
       person_id: "21069"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Rachel Slaven"
+      person_id: "90877"
     - department: "design"
       role: "set designer"
       name: "Eugene Lee"
@@ -92,6 +133,38 @@ people:
       role: "costume designer"
       name: "Jess Goldstein"
       person_id: "55077"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Anthony Stephen Terry"
+      person_id: "6269"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Nick Francone"
+      person_id: "84663"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jennifer Price Fick"
+      person_id: "54586"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "China Lee"
+      person_id: "17620"
   producers:
     - role: "producer"
       name: "Harvey Weinstein"
@@ -102,7 +175,88 @@ people:
     - role: "producer (in association with)"
       name: "RPMedia Company"
       person_id: "90814"
-  crew: []
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "Jay and Cindy Gutterman"
+      person_id: "pbp-jayandcindygutterman"
+    - role: "Producer"
+      name: "Cathy Chernoff"
+      person_id: "pbp-cathychernoff"
+    - role: "Producer"
+      name: "Universal Theatrical Group"
+      person_id: "pbp-universaltheatricalgroup"
+    - role: "Producer"
+      name: "Amy &amp; Phil Mickelson"
+      person_id: "pbp-amyampphilmickelson"
+    - role: "Producer"
+      name: "Patty Baker"
+      person_id: "pbp-pattybaker"
+    - role: "Producer"
+      name: "Mark S. Golub &amp; David S. Golub"
+      person_id: "pbp-marksgolubampdavidsgolub"
+    - role: "Producer"
+      name: "Ken Greiner"
+      person_id: "pbp-kengreiner"
+    - role: "Producer"
+      name: "Meg Herman"
+      person_id: "pbp-megherman"
+    - role: "Producer"
+      name: "Kathleen K Johnson"
+      person_id: "62494"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Harvey Weinstein"
+      person_id: "44605"
+    - role: "Producer"
+      name: "James Fuld Jr."
+      person_id: "51533"
+    - role: "Producer"
+      name: "Kirmser Ponturo Group"
+      person_id: "pbp-kirmserponturogroup"
+    - role: "Producer"
+      name: "Kit Seidel"
+      person_id: "pbp-kitseidel"
+    - role: "Producer"
+      name: "Myla Lerner"
+      person_id: "83100"
+    - role: "Producer"
+      name: "Will Trice"
+      person_id: "110056"
+    - role: "Producer"
+      name: "GFOUR Productions"
+      person_id: "37418"
+    - role: "Associate Producer"
+      name: "RPMedia Company"
+      person_id: "90814"
+    - role: "Assistant Producer"
+      name: "Michael Crea"
+      person_id: "78554"
+    - role: "Assistant Producer"
+      name: "PJ Miller"
+      person_id: "86525"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - role: "Stage Manager"
+      name: "Alex Lyu Volckhausen"
+      person_id: "2514"
+    - role: "Assistant Stage Manager"
+      name: "Deanna Weiner"
+      person_id: "pbp-deannaweiner"
   orchestra: []
   replacements: []
 box_office:
@@ -203,12 +357,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -246,6 +397,7 @@ Glengarry Glen Ross debuted on Broadway on March 25, 1984, at the John Golden Th
 | --- | --- |
 | Opened | 2012-12-08 |
 | Previewed from | 2012-10-16 |
+| Previews | 48 |
 | Closed | 2013-01-20 |
 | Performances | 92 |
 | Intermissions | 1 |
@@ -261,18 +413,28 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Baylen | Murphy Guyer |
 | Dave Moss | John C McGinley |
 | George Aaronow | Richard Schiff |
 | James Lingk | Jeremy Shamos |
 | John Williamson | David Harbour |
+| Richard Roma | Bobby Cannavale |
 | Ricky Roma | Bobby Cannavale |
 | Shelly 'The Machine' Levene | Al Pacino |
+| Shelly Levene | Al Pacino |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| John Williamson; Dave Moss; Richard Roma; James Lingk; Baylen | CJ Wilson | Understudy/Swing |
+| Shelly Levene; George Aaronow | Murphy Guyer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -282,12 +444,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Rachel Slaven |
+| Director | Daniel Sullivan |
 | director | Daniel Sullivan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | China Lee |
+| Assistant Scenic Designer | Jennifer Price Fick, Nick Francone |
+| Associate Lighting Designer | Anthony Stephen Terry |
+| Associate Scenic Designer | Edward Pierce |
+| Costume Design | Jess Goldstein |
+| Lighting Design | James F Ingalls |
+| Scenic Design | Eugene Lee |
 | costume designer | Jess Goldstein |
 | lighting designer | James F Ingalls |
 | set designer | Eugene Lee |
@@ -296,6 +467,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Producer | Michael Crea, PJ Miller |
+| Associate Producer | RPMedia Company |
+| Casting | Telsey + Company, William Cantler |
+| Company Manager | Alexandra Agosta |
+| General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing Service | Broadway's+Best+Shows |
+| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Laura Kaplow-Goldman, Thomas Raynor |
+| Producer | Amy &amp; Phil Mickelson, Caiola Productions, Cathy Chernoff, GFOUR Productions, Harvey Weinstein, JAM Theatricals, James Fuld Jr., Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Kathleen K Johnson, Ken Greiner, Kirmser Ponturo Group, Kit Seidel, Mark S. Golub &amp; David S. Golub, Meg Herman, Myla Lerner, Patty Baker, Stephanie P McClelland, Universal Theatrical Group, Will Trice |
 | assistant producer | PJ Miller |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
@@ -304,7 +484,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Deanna Weiner |
+| Production Stage Manager | Stephen M Kaus |
+| Stage Manager | Alex Lyu Volckhausen |
 
 ## Orchestra
 
@@ -314,6 +498,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | RichardsCliman Inc |
+| Playwright | David Mamet |
+| Production Photographer | Scott Landis |
+| Technical Supervision | Hudson Theatrical Associates |
 | playwright | David Mamet |
 
 ## Box Office
@@ -356,14 +544,10 @@ Roma, unaware of Levene's fate, reveals his true intentions behind the partnersh
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

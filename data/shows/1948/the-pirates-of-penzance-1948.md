@@ -101,22 +101,44 @@ people:
       start: null
       end: null
       note: null
+    - character: "Major General Stanley"
+      performer: "Martyn Green"
+      person_id: "75436"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Isidore Godfrey"
+      person_id: "pbp-isidoregodfrey"
     - department: "direction"
       role: "director"
+      name: "Anna Bethell"
+      person_id: "5504"
+    - department: "direction"
+      role: "Staging"
       name: "Anna Bethell"
       person_id: "5504"
     - department: "design"
       role: "costume designer"
       name: "George Sheringham"
       person_id: "39397"
+    - department: "design"
+      role: "Costume Design"
+      name: "George Sheringham"
+      person_id: "39397"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "D'Oyly Carte Opera Company"
+      person_id: "pbp-doylycarteoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -191,6 +213,7 @@ The Pirates of Penzance was the fifth Gilbert and …
 | --- | --- |
 | Opened | 1948-01-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-03-13 |
 | Performances | 16 |
 | Intermissions | 1 |
@@ -211,6 +234,7 @@ No pre-Broadway engagement recorded.
 | Isabel | Enid Walsh |
 | Kate | Joan Gillingham |
 | Mabel | Helen Roberts |
+| Major General Stanley | Martyn Green |
 | Major-General Stanley | Martyn Green |
 | Ruth | Ella Halman |
 | Samuel | Richard Dunn |
@@ -223,26 +247,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Isidore Godfrey |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Anna Bethell |
 | director | Anna Bethell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | George Sheringham |
 | costume designer | George Sheringham |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | D'Oyly Carte Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -257,6 +290,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sir Arthur Sullivan |
+| Writer | W S Gilbert |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 

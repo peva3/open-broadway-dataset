@@ -100,10 +100,21 @@ people:
       start: null
       end: null
       note: null
+    - character: "Addie"
+      performer: "Abbie Mitchell Cook"
+      person_id: "523"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "costume designer"
       name: "Aline Bernstein"
@@ -112,16 +123,34 @@ people:
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
   producers:
     - role: "producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - role: "Producer"
       name: "Herman Shumlin"
       person_id: "46845"
   crew:
     - role: "production stage manager"
       name: "BD Kranz"
       person_id: "7987"
+    - role: "Production Stage Manager"
+      name: "Ben Kranz"
+      person_id: "9237"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Eugenia Rawls"
+      person_id: "32484"
+      character: "Alexandra Giddens"
 box_office:
   source: null
   first_week: null
@@ -190,6 +219,7 @@ The Little Foxes is a 1939 play by Lillian Hellman, considered a classic of 20th
 | --- | --- |
 | Opened | 1939-02-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-02-03 |
 | Performances | 410 |
 | Intermissions | 0 |
@@ -206,6 +236,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Addie | Abbie Mitchell |
+| Addie | Abbie Mitchell Cook |
 | Alexandra Giddens | Florence Williams |
 | Benjamin Hubbard | Charles Dingle |
 | Birdie Hubbard | Patricia Collinge |
@@ -222,18 +253,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alexandra Giddens | Eugenia Rawls | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Aline Bernstein |
+| Scenic Design | Howard Bay |
 | costume designer | Aline Bernstein |
 | scenic designer | Howard Bay |
 
@@ -241,6 +282,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Kermit Bloomgarden |
+| Press Representative | John L Toohey, Richard Maney |
+| Producer | Herman Shumlin |
 | general manager | Kermit Bloomgarden |
 | press representative | John L Toohey |
 | producer | Herman Shumlin |
@@ -249,6 +293,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Kranz |
 | production stage manager | BD Kranz |
 
 ## Orchestra
@@ -259,6 +304,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lillian Hellman |
 | playwright | Lillian Hellman |
 
 ## Box Office

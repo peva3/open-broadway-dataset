@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-02-03"
   opening: "1967-02-18"
   closing: "1967-02-25"
 counts:
-  previews: null
+  previews: 10
   performances: 9
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1967-02-18"
       end: "1967-02-25"
@@ -44,7 +44,67 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Inga"
+      performer: "Ingrid Thulin"
+      person_id: "48304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Father"
+      performer: "George Gaynes"
+      person_id: "38775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ansgar"
+      performer: "Toralv Maurstad"
+      person_id: "pbp-toralvmaurstad"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karl"
+      performer: "James Olson"
+      person_id: "51996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lars"
+      performer: "William Traylor"
+      person_id: "111620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hazel"
+      performer: "Janet Ward"
+      person_id: "52961"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ansgar; Lars; The Father"
+      performer: "Douglas Easley"
+      person_id: "pbp-douglaseasley"
+      covers: null
+      start: null
+      end: null
+    - character: "Karl"
+      performer: "John Kramer"
+      person_id: "57905"
+      covers: null
+      start: null
+      end: null
+    - character: "Hazel; Inga"
+      performer: "Patricia Sales"
+      person_id: "pbp-patriciasales"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -52,10 +112,22 @@ people:
       role: "composer"
       name: "Michel Legrand"
       person_id: "79352"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Michel Legrand"
+      person_id: "79352"
     - department: "direction"
       role: "director"
       name: "Meredith"
       person_id: "13490"
+    - department: "direction"
+      role: "Director"
+      name: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+    - department: "direction"
+      role: "Associate Director"
+      name: "David Winters"
+      person_id: "22428"
     - department: "design"
       role: "costume designer"
       name: "Bolasni"
@@ -64,6 +136,22 @@ people:
       role: "lighting designer"
       name: "Eldon Elder"
       person_id: "28962"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Design"
+      name: "Saul Bolasni"
+      person_id: "pbp-saulbolasni"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ben Murphree"
+      person_id: "pbp-benmurphree"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -71,8 +159,20 @@ people:
     - role: "producer"
       name: "Nicholas Vanoff"
       person_id: "84622"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
+      name: "Nick Vanoff"
+      person_id: "84723"
   crew:
     - role: "stage manager"
+      name: "William Chambers"
+      person_id: "110378"
+    - role: "Production Manager"
+      name: "Stephen Gardner"
+      person_id: "101271"
+    - role: "Stage Manager"
       name: "William Chambers"
       person_id: "110378"
   orchestra: []
@@ -106,12 +206,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -130,19 +227,20 @@ sources:
 
 # Of Love Remembered
 
-*Original play · opened 18 February 1967 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 18 February 1967 at the ANTA Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1967-02-18 |
-| Previewed from | — |
+| Previewed from | 1967-02-03 |
+| Previews | 10 |
 | Closed | 1967-02-25 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -153,31 +251,52 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Ansgar | Toralv Maurstad |
+| Hazel | Janet Ward |
+| Inga | Ingrid Thulin |
+| Karl | James Olson |
+| Lars | William Traylor |
 | Performer | George Gaynes |
 | Performer | Ingrid Thulin |
+| The Father | George Gaynes |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ansgar; Lars; The Father | Douglas Easley | Understudy/Swing |
+| Hazel; Inga | Patricia Sales | Understudy/Swing |
+| Karl | John Kramer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Michel Legrand |
 | composer | Michel Legrand |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | David Winters |
+| Director | Burgess Meredith |
 | director | Meredith |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Saul Bolasni |
+| Hair Design | Ben Murphree |
+| Lighting Design | Eldon Elder |
+| Scenic Design | Eldon Elder |
 | costume designer | Bolasni |
 | lighting designer | Eldon Elder |
 
@@ -185,6 +304,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
+| Company Manager | Martin Cohen |
+| General Manager | Richard Osorio |
+| General Press Representative | Arthur Solomon, Irene Pinn |
+| Producer | Arthur Cantor, Nick Vanoff |
 | producer | Nicholas Vanoff |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -192,6 +316,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Stephen Gardner |
+| Stage Manager | William Chambers |
 | stage manager | William Chambers |
 
 ## Orchestra
@@ -202,6 +328,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Santa Fe Productions, Inc. |
+| Writer | Arnold Sundgaard |
 | playwright | Arnold Sundgaard |
 
 ## Box Office
@@ -222,8 +350,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -231,7 +357,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

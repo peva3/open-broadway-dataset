@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Carmita"
+      person_id: "pbp-carmita"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,14 +101,36 @@ people:
       role: "lyricist"
       name: "Jean Tranchant"
       person_id: "53779"
+    - department: "music"
+      role: "Orchestra Conductor for Mlle. Boyer"
+      name: "Ira Volpin"
+      person_id: "pbp-iravolpin"
+    - department: "music"
+      role: "Pianist and composer for Mlle. Boyer"
+      name: "Jean Delettre"
+      person_id: "pbp-jeandelettre"
     - department: "design"
       role: "costume designer"
+      name: "Angel Carretero"
+      person_id: "4926"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Angel Carretero"
+      person_id: "4926"
+    - department: "design"
+      role: "Costume Designer"
       name: "Angel Carretero"
       person_id: "4926"
   producers:
     - role: "producer"
       name: "Arch Selwyn"
       person_id: "6442"
+    - role: "Producer"
+      name: "Arch Selwyn"
+      person_id: "6442"
+    - role: "Producer"
+      name: "Harold B. Franklin"
+      person_id: "pbp-haroldbfranklin"
   crew: []
   orchestra: []
   replacements: []
@@ -167,6 +196,7 @@ sources:
 | --- | --- |
 | Opened | 1934-10-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-11-13 |
 | Performances | 44 |
 | Intermissions | 0 |
@@ -190,6 +220,7 @@ No pre-Broadway engagement recorded.
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Nikita Balieff |
 | Performer | Sacre Monte Gypsies |
+| Performer | Carmita |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -197,10 +228,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Orchestra Conductor for Mlle. Boyer | Ira Volpin |
+| Pianist and composer for Mlle. Boyer | Jean Delettre |
 | lyricist | Jean Tranchant |
 
 ## Direction and Choreography
@@ -211,12 +248,15 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Angel Carretero |
+| Scenic Designer | Angel Carretero |
 | costume designer | Angel Carretero |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Arch Selwyn, Harold B. Franklin |
 | producer | Arch Selwyn |
 
 ## Stage Crew
@@ -231,6 +271,23 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Caprice Viennois" and "La Guitana" | Fritz Kreisler |
+| "Cordoba" | Isaac Albéniz |
+| "Valse No. 6" | Frédéric Chopin |
+| Lyrics for "D'amour en amour" | Leo Delievre |
+| Lyrics for "Je ne savias pas" | Maurice Aubret |
+| Lyrics for "Les Gueuses" | Vincent Scotto |
+| Lyrics for "Moi, j\'crache dans l\'eau" | Jean Tranchant |
+| Lyrics for "Parlez-moi d\'amour" | Jean Lenoir |
+| Lyrics for "Si Petite" | Pierre Bayle-Silverman |
+| Lyrics for "Viens danser quant-meme" | Jamblan |
+| Mr. Balieff's vocabulary | Irving Caesar |
+| Music for ""Attends!" and "Parlez-moi d'amour" | Jean Lenoir |
+| Music for "Les Gueuses" | Vincent Scotto |
+| Music for "Moi, j'crache dans l'eau" | Jean Tranchant |
+| Music for "Si petite" | Gaston Claret |
+| Music for "Viens danser...," "D'amour en amour," "Je ne savais pas" & "Parlez-moi..." | Jean Delettre |
+| Pianist for Raphael, Lydia Chailiapine and Vincente Escudero | Boris Kogan |
 | bookwriter | Irving Caesar |
 
 ## Box Office

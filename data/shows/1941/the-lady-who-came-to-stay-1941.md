@@ -93,6 +93,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sadie"
+      performer: "Mrs. James Thornton"
+      person_id: "pbp-mrsjamesthornton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger"
+      performer: "Dick Van Patten"
+      person_id: "23535"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,11 +115,22 @@ people:
       role: "director"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "Producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   crew: []
   orchestra: []
   replacements: []
@@ -171,6 +196,7 @@ sources:
 | --- | --- |
 | Opened | 1941-01-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-01-04 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -192,15 +218,21 @@ No pre-Broadway engagement recorded.
 | Katherine | Beth Merrill |
 | Milly | Mildred Natwick |
 | Phoebe | Evelyn Varden |
+| Roger | Dick Van Patten |
 | Roger | Dickie Van Patten |
 | Roy | Horton Heath |
 | Sadie | James Thornton |
+| Sadie | Mrs. James Thornton |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -210,17 +242,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | director | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Guthrie McClintic |
 
 ## Stage Crew
 
@@ -234,6 +270,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | R.E. Spencer |
+| Writer | Kenneth White |
 | playwright | Kenneth White |
 
 ## Box Office

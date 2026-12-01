@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-10-06"
-  closing: null
+  closing: "1936-11-28"
 counts:
   previews: null
   performances: 63
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1936-10-06"
-      end: null
+      end: "1936-11-28"
       note: null
   pre_broadway:
     flagged: false
@@ -212,6 +212,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Antommarchi"
+      performer: "Joe De Santis"
+      person_id: "56289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Baron Gourgaud"
+      performer: "Joseph Macauley"
+      person_id: "59802"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,12 +234,27 @@ people:
       role: "director (staging)"
       name: "Robert B Sinclair"
       person_id: "93721"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert B Sinclair"
+      person_id: "93721"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
   crew: []
@@ -264,7 +293,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -286,7 +314,7 @@ sources:
 
 # St. Helena
 
-*Unknown · opened 06 October 1936 at the Lyceum Theatre (Broadway), New York*
+*Unknown · opened 06 October 1936 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -294,12 +322,13 @@ sources:
 | --- | --- |
 | Opened | 1936-10-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-11-28 |
 | Performances | 63 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -319,9 +348,11 @@ No pre-Broadway engagement recorded.
 | Count Las Cases | Alan Wheatley |
 | Countess Bertrand | Rosamond Pinchot |
 | Countess Montholon | Kay Strozzi |
+| Dr. Antommarchi | Joe De Santis |
 | Dr. Antommarchi | Joseph De Santis |
 | Dr. O'Meara | Whitford Kane |
 | General Baron Gourgaud | Joseph Macaulay |
+| General Baron Gourgaud | Joseph Macauley |
 | General Count Betrand | Reginald Mason |
 | General Count Montholon | Stephen Ker Appleby |
 | Hortense Bertrand | Joyce Walsh |
@@ -342,6 +373,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -350,18 +385,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert B Sinclair |
 | director (staging) | Robert B Sinclair |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Max Gordon |
 | producer | Max Gordon |
 
 ## Stage Crew
@@ -376,6 +415,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jeanne De Casalis, R C Sherriff |
 | playwright | R C Sherriff |
 
 ## Box Office
@@ -396,7 +436,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

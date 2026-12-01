@@ -107,12 +107,60 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mackenzie Savage"
+      performer: "Charles Ruggles"
+      person_id: "16921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles Robinson"
+      person_id: "16905"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Roger Henderson; Toy"
+      performer: "Jeff Killion"
+      person_id: "54189"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim Dougherty; Mackenzie Savage"
+      performer: "Melville Ruick"
+      person_id: "78157"
+      covers: null
+      start: null
+      end: null
+    - character: "Jessica Poole"
+      performer: "Sandy Smith"
+      person_id: "98559"
+      covers: null
+      start: null
+      end: null
+    - character: "Katharine Dougherty"
+      performer: "Ann Summers"
+      person_id: "pbp-annsummers"
+      covers: null
+      start: null
+      end: null
+    - character: "Biddeford Poole"
+      performer: "Patrick Waddington"
+      person_id: "87269"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Cyril Ritchard"
+      person_id: "20275"
+    - department: "direction"
+      role: "Director"
       name: "Cyril Ritchard"
       person_id: "20275"
     - department: "design"
@@ -123,8 +171,22 @@ people:
       role: "costume designer"
       name: "Edith Head"
       person_id: "27092"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Edith Head"
+      person_id: "27092"
   producers:
     - role: "producer"
+      name: "Frederick Brisson"
+      person_id: "36879"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
+    - role: "Producer"
       name: "Frederick Brisson"
       person_id: "36879"
   crew:
@@ -137,6 +199,15 @@ people:
     - role: "assistant stage manager"
       name: "Jeff Killion"
       person_id: "54189"
+    - role: "Wardrobe Consultant"
+      name: "Suzanne Taylor"
+      person_id: "pbp-suzannetaylor"
+    - role: "Production Stage Manager"
+      name: "Fred Hebert"
+      person_id: "36442"
+    - role: "Stage Manager"
+      name: "Gerald O'Brien"
+      person_id: "39920"
   orchestra: []
   replacements: []
 box_office:
@@ -228,11 +299,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -270,6 +339,7 @@ Astaire was nominated for a Golden Globe award for his performance.
 | --- | --- |
 | Opened | 1958-10-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-11-21 |
 | Performances | 474 |
 | Intermissions | 0 |
@@ -292,16 +362,28 @@ No pre-Broadway engagement recorded.
 | Jim Dougherty | Walter Abel |
 | Jim Dougherty | Melville Ruick |
 | Katharine Dougherty | Cornelia Otis Skinner |
+| Mackenzie Savage | Charles Ruggles |
 | Mackenzie Savage | Charlie Ruggles |
 | Roger Henderson | George Peppard |
 | Toy | Jeff Killion |
 | Toy | Jerry Fujikawa |
+| Unnamed role | Charles Robinson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Biddeford Poole | Patrick Waddington | Understudy/Swing |
+| Jessica Poole | Sandy Smith | Understudy/Swing |
+| Jim Dougherty; Mackenzie Savage | Melville Ruick | Understudy/Swing |
+| Katharine Dougherty | Ann Summers | Understudy/Swing |
+| Roger Henderson; Toy | Jeff Killion | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -311,12 +393,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cyril Ritchard |
 | director | Cyril Ritchard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Edith Head |
+| Lighting Design | Donald Oenslager |
 | costume designer | Edith Head |
 | lighting designer | Donald Oenslager |
 
@@ -324,6 +409,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Company Manager | Ben Rosenberg |
+| Press Associate | Reginald Denenholz, Walter Alford |
+| Press Representative | Mae Lyons, William Fields |
+| Producer | Frederick Brisson, The Playwrights' Company |
 | business manager | Victor Samrock |
 | company manager | Ben Rosenberg |
 | press assistant | Mae Lyons |
@@ -334,6 +424,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Fred Hebert |
+| Stage Manager | Gerald O'Brien |
+| Wardrobe Consultant | Suzanne Taylor |
 | assistant stage manager | Jeff Killion |
 | production stage manager | Fred Hebert |
 | stage manager | Gerald O'Brien |
@@ -346,6 +439,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Design | Donald Oenslager |
+| Writer | Samuel Taylor |
+| Written In Collaboration With | Cornelia Otis Skinner |
 | assistant to mr. oenslager | Klaus Holm |
 | assistant to mr. samrock | Claire Nichtern |
 | playwright | Samuel Taylor |
@@ -383,13 +479,12 @@ Despite Pogo's maneuvers, the wedding goes through. But Pogo has reserved two ai
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

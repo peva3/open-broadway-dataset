@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-11-21"
   opening: "1967-12-07"
   closing: "1968-06-15"
 counts:
-  previews: null
+  previews: 19
   performances: 220
   intermissions: 1
 runtime_minutes: null
@@ -366,7 +366,153 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Barney Martin"
+      person_id: "8468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ted Tiller"
+      person_id: "103296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charley"
+      performer: "Tony Roberts"
+      person_id: "105955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barnard Hughes"
+      person_id: "8451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jones; Singer"
+      performer: "Martin Ambrose"
+      person_id: "75209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judy Evans; Singer"
+      performer: "Patti Davis Suarez"
+      person_id: "pbp-pattidavissuarez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anna Pagan"
+      person_id: "5664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customers' Man; Dancer; Tycoon"
+      performer: "Frank DeSal"
+      person_id: "35375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customers' Man; Nichols; Singer; Tycoon"
+      performer: "Bob Gorman"
+      person_id: "12007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customers' Man; Singer; Tycoon"
+      performer: "John Joy"
+      person_id: "57849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broker; Singer"
+      performer: "Joe McGrath"
+      person_id: "56420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Tycoon; Wally"
+      performer: "Alexander Orfaly"
+      person_id: "2683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Lion"
+      performer: "Ron Schwinn"
+      person_id: "95685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customers' Man; Dancer"
+      performer: "Doug Spingler"
+      person_id: "25611"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Charley"
+      performer: "Lester James"
+      person_id: "66836"
+      covers: null
+      start: null
+      end: null
+    - character: "Senator McFetridge"
+      performer: "Martin Ambrose"
+      person_id: "75209"
+      covers: null
+      start: null
+      end: null
+    - character: "Sue Ellen"
+      performer: "Patricia Cope"
+      person_id: "86955"
+      covers: null
+      start: null
+      end: null
+    - character: "Cynthia"
+      performer: "Leigh Curran"
+      person_id: "65804"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate"
+      performer: "Maria Hero"
+      person_id: "73095"
+      covers: null
+      start: null
+      end: null
+    - character: "Wingate"
+      performer: "Alexander Orfaly"
+      person_id: "2683"
+      covers: null
+      start: null
+      end: null
+    - character: "A. K.; Dr. Gilman"
+      performer: "Stanley Simmonds"
+      person_id: "100955"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Millhauser"
+      performer: "Fran Stevens"
+      person_id: "34500"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -386,12 +532,32 @@ people:
       role: "orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Musical Director"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Peter Howard"
+      person_id: "89231"
     - department: "direction"
       role: "director"
       name: "George Abbott"
       person_id: "38274"
     - department: "direction"
       role: "choreographer"
+      name: "Gillian Lynne"
+      person_id: "40560"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Choreographer"
       name: "Gillian Lynne"
       person_id: "40560"
     - department: "design"
@@ -418,6 +584,22 @@ people:
       role: "costume designer"
       name: "\"ii\" Robert Mackintosh"
       person_id: "94480"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Hair Design"
+      name: "Joe Tubens"
+      person_id: "56528"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -426,6 +608,12 @@ people:
       name: "David Merrick"
       person_id: "22057"
     - role: "associate producer"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
       name: "Samuel Liff"
       person_id: "98381"
   crew:
@@ -438,8 +626,33 @@ people:
     - role: "assistant stage manager"
       name: "Kenneth Porter"
       person_id: "63421"
+    - role: "Production Stage Manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "Stage Manager"
+      name: "Henry Velez"
+      person_id: "46426"
+    - role: "Assistant Stage Manager"
+      name: "Kenneth Porter"
+      person_id: "63421"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Martin Ambrose"
+      person_id: "75209"
+      character: "Bradbury"
+    - role: "Replacement Performer"
+      name: "Lee Wilson"
+      person_id: "65769"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Robert St Clair"
+      person_id: "94833"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Ted Tiller"
+      person_id: "103296"
+      character: "Wingate"
 box_office:
   source: null
   first_week: null
@@ -559,11 +772,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -601,7 +811,8 @@ How Now, Dow Jones, set in Wall Street, follows Kate who announces the Dow Jones
 | Field | Value |
 | --- | --- |
 | Opened | 1967-12-07 |
-| Previewed from | — |
+| Previewed from | 1967-11-21 |
+| Previews | 19 |
 | Closed | 1968-06-15 |
 | Performances | 220 |
 | Intermissions | 1 |
@@ -620,10 +831,16 @@ No pre-Broadway engagement recorded.
 | A. K. | Arthur Hughes |
 | Bradbury | Rex Everhart |
 | Broker | Joe McGrath |
+| Broker; Singer | Joe McGrath |
+| Charley | Tony Roberts |
 | Charley | Anthony Roberts |
 | Charley | Lester James |
 | Customers' Man | Bob Gorman |
 | Customers' Man | Doug Spingler |
+| Customers' Man; Dancer | Doug Spingler |
+| Customers' Man; Dancer; Tycoon | Frank DeSal |
+| Customers' Man; Nichols; Singer; Tycoon | Bob Gorman |
+| Customers' Man; Singer; Tycoon | John Joy |
 | Cynthia | Brenda Vaccaro |
 | Dancer | Yanco Inone |
 | Dancer | Cyndi Howard |
@@ -641,11 +858,14 @@ No pre-Broadway engagement recorded.
 | Dancer | Ron L Steinbeck |
 | Dancer | Ron Schwinn |
 | Dancer | Sally Ransone |
+| Dancer; Lion | Ron Schwinn |
 | Dow | Stanley Simmonds |
 | Dr. Gilman | Sammy Smith |
 | Herbert | James Congdon |
 | Jones | Martin Ambrose |
+| Jones; Singer | Martin Ambrose |
 | Judy Evans | Patti Davis |
+| Judy Evans; Singer | Patti Davis Suarez |
 | Kate | Marlyn Mason |
 | Mrs. Callahan | Lucie Lancaster |
 | Mrs. Harris | Sally De May |
@@ -660,8 +880,13 @@ No pre-Broadway engagement recorded.
 | Singer | Leigh Curran |
 | Singer | Mara Worth |
 | Singer | Maria Hero |
+| Singer; Tycoon; Wally | Alexander Orfaly |
 | Sue Ellen | Jennifer Darling |
 | Tycoon | John Joy |
+| Unnamed role | Ted Tiller |
+| Unnamed role | Anna Pagan |
+| Unnamed role | Barnard Hughes |
+| Unnamed role | Barney Martin |
 | Waiter | Tommy Tune |
 | Wally | Alexander Orfaly |
 | Wingate | Hiram Sherman |
@@ -670,12 +895,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A. K.; Dr. Gilman | Stanley Simmonds | Understudy/Swing |
+| Charley | Lester James | Understudy/Swing |
+| Cynthia | Leigh Curran | Understudy/Swing |
+| Kate | Maria Hero | Understudy/Swing |
+| Mrs. Millhauser | Fran Stevens | Understudy/Swing |
+| Senator McFetridge | Martin Ambrose | Understudy/Swing |
+| Sue Ellen | Patricia Cope | Understudy/Swing |
+| Wingate | Alexander Orfaly | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bradbury | Martin Ambrose | Replacement Performer |
+| Dancer | Lee Wilson | Replacement Performer |
+| Dancer | Robert St Clair | Replacement Performer |
+| Wingate | Ted Tiller | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | Peter Howard |
+| Vocal Arrangements | Peter Howard |
 | composer | Elmer Bernstein |
 | lyricist | Carolyn Leigh |
 | orchestrator | Philip J Lang |
@@ -685,6 +931,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Gillian Lynne |
+| Director | George Abbott |
 | choreographer | Gillian Lynne |
 | director | George Abbott |
 
@@ -692,6 +940,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Mackintosh |
+| Hair Design | Joe Tubens |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Oliver Smith |
 | assistant to the costume designer | Herb Cole |
 | assistant to the lighting designer | Lawrence Metzler |
 | assistant to the scenic designer | Richard Burns |
@@ -703,6 +955,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Associate Producer | Samuel Liff |
+| Casting | Mitchell Erickson |
+| Company Manager | Richard Highley |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | David Powers |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | associate producer | Samuel Liff |
 | casting | Mitchell Erickson |
@@ -717,6 +977,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kenneth Porter |
+| Production Stage Manager | Charles Blackwell |
+| Stage Manager | Henry Velez |
 | assistant stage manager | Kenneth Porter |
 | production stage manager | Charles Blackwell |
 | stage manager | Henry Velez |
@@ -729,6 +992,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Max Shulman |
+| Copyist | Thomas Brown |
+| Dance Captain | Patricia Cope |
+| Lyrics | Carolyn Leigh |
+| Music | Elmer Bernstein |
+| Music Contractor | Morris Stonzek |
+| Musician | Robert Van Hooton |
+| Produced by arrangement with | Edwin H. Morris &amp; Co. |
 | assistant to mr. merrick | Helen Nickerson |
 | bookwriter | Max Shulman |
 | copyist | Thomas Brown |
@@ -764,15 +1035,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

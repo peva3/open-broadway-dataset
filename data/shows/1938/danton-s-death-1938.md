@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-11-02"
-  closing: null
+  closing: "1938-11-19"
 counts:
   previews: null
   performances: 21
@@ -22,7 +22,7 @@ venues:
     - name: "Mercury Theatre"
       city: "New York"
       start: "1938-11-02"
-      end: null
+      end: "1938-11-19"
       note: null
   pre_broadway:
     flagged: false
@@ -295,7 +295,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -333,12 +332,13 @@ Danton's Death (Dantons Tod) was the first play written by Georg Büchner, set d
 | --- | --- |
 | Opened | 1938-11-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-11-19 |
 | Performances | 21 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mercury Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -385,6 +385,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -438,7 +442,6 @@ The play follows the story of Georges Danton, a leader of the French Revolution,
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

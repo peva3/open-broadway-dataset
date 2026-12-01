@@ -79,6 +79,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Recorded Voice"
+      performer: "Raymond Gram Swing"
+      person_id: "91708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Recorded Voice"
+      performer: "Lowell Thomas"
+      person_id: "69699"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,16 +101,30 @@ people:
       role: "director"
       name: "Rose Franken"
       person_id: "96105"
+    - department: "direction"
+      role: "Director"
+      name: "Rose Franken"
+      person_id: "96105"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
     - role: "producer"
       name: "William Brown Meloney"
       person_id: "110309"
+    - role: "Producer"
+      name: "William Brown Meloney"
+      person_id: "110309"
   crew:
     - role: "stage manager"
+      name: "Robert Champlain"
+      person_id: "93868"
+    - role: "Stage Manager"
       name: "Robert Champlain"
       person_id: "93868"
   orchestra: []
@@ -162,6 +190,7 @@ sources:
 | --- | --- |
 | Opened | 1944-10-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-05-12 |
 | Performances | 253 |
 | Intermissions | 0 |
@@ -184,12 +213,18 @@ No pre-Broadway engagement recorded.
 | Performer | Lowell Thomas |
 | Performer | Raymond Gram Swing |
 | Peter Gray | Lili Darvas |
+| Recorded Voice | Lowell Thomas |
+| Recorded Voice | Raymond Gram Swing |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -199,18 +234,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rose Franken |
 | director | Rose Franken |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Leo Freedman |
+| Producer | William Brown Meloney |
 | press representative | Leo Freedman |
 | producer | William Brown Meloney |
 
@@ -218,6 +257,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Robert Champlain |
 | stage manager | Robert Champlain |
 
 ## Orchestra
@@ -228,6 +268,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Bianca Stroock |
+| Production Associate | Buford Armitage, Peter Davis |
+| Production Crew | Ruth Champlain |
+| Women's Clothes | Hattie Carnegie |
+| Writer | Rose Franken |
 | assistant to mr. sovey | Johnnie Johnstone |
 | costume supervisor | Bianca Stroock |
 | playwright | Rose Franken |

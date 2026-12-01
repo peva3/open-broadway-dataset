@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-02-08"
-  closing: null
+  closing: "1928-05-05"
 counts:
   previews: null
   performances: 101
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1928-02-08"
-      end: null
+      end: "1928-05-05"
       note: null
   pre_broadway:
     flagged: false
@@ -359,6 +359,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Countess D'Exmore; Ensemble"
+      performer: "Claire Hooper"
+      person_id: "18360"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -375,16 +382,35 @@ people:
       role: "musical director"
       name: "John L McManus"
       person_id: "57928"
+    - department: "music"
+      role: "Musical Director"
+      name: "John L McManus"
+      person_id: "57928"
     - department: "direction"
       role: "choreographer"
+      name: "Ralph Reader"
+      person_id: "91157"
+    - department: "direction"
+      role: "Director"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Choreographer"
       name: "Ralph Reader"
       person_id: "91157"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barrett"
       person_id: "109570"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer"
+      name: "Hassard Short"
+      person_id: "44615"
+    - role: "Producer"
       name: "Hassard Short"
       person_id: "44615"
   crew: []
@@ -422,7 +448,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -449,7 +474,7 @@ sources:
 
 # Sunny Days
 
-*Original musical · opened 08 February 1928 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 08 February 1928 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -461,12 +486,13 @@ Sunny Days is a musical in three acts with music by Jean Schwartz and both book 
 | --- | --- |
 | Opened | 1928-02-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-05-05 |
 | Performances | 101 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Imperial Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -480,6 +506,7 @@ No pre-Broadway engagement recorded.
 | Angele Larue | Rosalie Claire |
 | Babette | Peggy Cornell |
 | Bergeot | Bob Lively |
+| Countess D'Exmore; Ensemble | Claire Hooper |
 | Ensemble | Sidney Kane |
 | Ensemble | Sophia Grebow |
 | Ensemble | Trude Marr |
@@ -530,10 +557,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | John L McManus |
 | composer | Jean Schwartz |
 | lyricist | Clifford Grey |
 | musical director | John L McManus |
@@ -542,18 +574,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ralph Reader |
+| Director | Hassard Short |
 | choreographer | Ralph Reader |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barrett |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Hassard Short |
 | producer | Hassard Short |
 
 ## Stage Crew
@@ -566,7 +602,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Clifford Grey, William Carey Duncan |
+| Lyrics | Clifford Grey, William Carey Duncan |
+| Music | Jean Schwartz |
+| Source Material (from the French) | Maurice Hennequin, Pierre Veber |
 
 ## Box Office
 
@@ -586,7 +627,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

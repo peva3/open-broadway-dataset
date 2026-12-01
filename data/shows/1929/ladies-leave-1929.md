@@ -108,7 +108,14 @@ people:
       role: "director (staging)"
       name: "Charles Hopkins"
       person_id: "16485"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Charles Hopkins"
+      person_id: "82668"
+  producers:
+    - role: "Producer"
+      name: "Charles Hopkins"
+      person_id: "82668"
   crew: []
   orchestra: []
   replacements: []
@@ -175,6 +182,7 @@ sources:
 | --- | --- |
 | Opened | 1929-10-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -207,6 +215,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -215,6 +227,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles Hopkins |
 | director (staging) | Charles Hopkins |
 
 ## Design
@@ -223,7 +236,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Charles Hopkins |
 
 ## Stage Crew
 
@@ -237,6 +252,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sophie Treadwell |
 | playwright | Sophie Treadwell |
 
 ## Box Office

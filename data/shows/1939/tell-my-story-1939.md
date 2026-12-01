@@ -163,6 +163,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Duke"
+      performer: "Robert Harris"
+      person_id: "pbp-robertharris"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,8 +178,15 @@ people:
       role: "director (staging)"
       name: "Marcel Strauss"
       person_id: "72094"
+    - department: "direction"
+      role: "Staging"
+      name: "Marcel Strauss"
+      person_id: "72094"
   producers:
     - role: "producer"
+      name: "Freeman Theatre Group"
+      person_id: "37137"
+    - role: "Producer"
       name: "Freeman Theatre Group"
       person_id: "37137"
   crew: []
@@ -240,6 +254,7 @@ sources:
 | --- | --- |
 | Opened | 1939-03-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-03-15 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -271,6 +286,7 @@ No pre-Broadway engagement recorded.
 | Rosso | Edwin Rand |
 | Silvestra | William H Chambers |
 | The Duke | "ii" Robert Harris |
+| The Duke | Robert Harris |
 | Thiero | Lee Hillery |
 | Violetta | George Beban Jr. |
 | Vulpi | Sydney Andrews |
@@ -281,6 +297,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -289,6 +309,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Marcel Strauss |
 | director (staging) | Marcel Strauss |
 
 ## Design
@@ -299,6 +320,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Freeman Theatre Group |
 | producer | Freeman Theatre Group |
 
 ## Stage Crew
@@ -313,6 +335,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Richard Rohman |
 | playwright | Richard Rohman |
 
 ## Box Office

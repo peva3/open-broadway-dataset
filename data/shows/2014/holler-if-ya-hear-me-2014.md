@@ -14,12 +14,12 @@ dates:
   closing: "2014-07-20"
 counts:
   previews: null
-  performances: 0
+  performances: 38
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "2014-06-19"
       end: "2014-07-20"
@@ -184,7 +184,130 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Nunn"
+      performer: "Jahi Kearse"
+      person_id: "51067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tracee Beazer"
+      person_id: "106041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brandon Gill"
+      person_id: "12651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ari Groover"
+      person_id: "6513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lemar; Ensemble"
+      performer: "Jared Joseph"
+      person_id: "53067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kamilah; Ensemble"
+      performer: "Joaquina Kalukango"
+      person_id: "56153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charlene \"Chi Chi\" Smith"
+      person_id: "pbp-charlenechichismith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reggie; Ensemble"
+      performer: "Jaime Lincoln Smith"
+      person_id: "51075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benny; Ensemble"
+      performer: "Donald Webber Jr."
+      person_id: "24399"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Ryan Davis"
+      person_id: "pbp-ryandavis"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Candace Maxwell"
+      person_id: "pbp-candacemaxwell"
+      covers: null
+      start: null
+      end: null
+    - character: "John"
+      performer: "Donald Webber Jr."
+      person_id: "24399"
+      covers: null
+      start: null
+      end: null
+    - character: "Vertus; Street Preacher"
+      performer: "Jahi Kearse"
+      person_id: "51067"
+      covers: null
+      start: null
+      end: null
+    - character: "Corinne"
+      performer: "Tracee Beazer"
+      person_id: "106041"
+      covers: null
+      start: null
+      end: null
+    - character: "Griffy"
+      performer: "F Michael Haynie"
+      person_id: "33239"
+      covers: null
+      start: null
+      end: null
+    - character: "Darius; Anthony; Reggie; Lemar"
+      performer: "Brandon Gill"
+      person_id: "12651"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Weston"
+      performer: "Carrie Compere"
+      person_id: "15089"
+      covers: null
+      start: null
+      end: null
+    - character: "Kamilah"
+      performer: "Christina Sajous"
+      person_id: "17877"
+      covers: null
+      start: null
+      end: null
+    - character: "Nunn"
+      performer: "Jaime Lincoln Smith"
+      person_id: "51075"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -196,6 +319,22 @@ people:
       role: "composer"
       name: "Tupac Shakur"
       person_id: "106317"
+    - department: "music"
+      role: "Musical Director"
+      name: "Zane Mark"
+      person_id: "112516"
+    - department: "music"
+      role: "Conductor"
+      name: "Zane Mark"
+      person_id: "112516"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Paul Masse"
+      person_id: "87818"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Daryl Waters"
+      person_id: "21371"
     - department: "direction"
       role: "director"
       name: "Kenny Leon"
@@ -204,6 +343,26 @@ people:
       role: "choreographer"
       name: "Wayne Cilento"
       person_id: "109592"
+    - department: "direction"
+      role: "Director"
+      name: "Kenny Leon"
+      person_id: "63500"
+    - department: "direction"
+      role: "Musical Staging and Choreography"
+      name: "Wayne Cilento"
+      person_id: "109592"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Kamilah Forbes"
+      person_id: "61729"
+    - department: "direction"
+      role: "Senior Associate Choreographer"
+      name: "Ioana Alfonso"
+      person_id: "48317"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Jared Grimes"
+      person_id: "53066"
     - department: "design"
       role: "scenic designer"
       name: "David Gallo"
@@ -220,6 +379,90 @@ people:
       role: "costume designer"
       name: "Reggie Ray"
       person_id: "91975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Original Scenic Design Concepts"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Design"
+      name: "Reggie Ray"
+      person_id: "91975"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mike Baldassari"
+      person_id: "79566"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Projection Design"
+      name: "Zachary Borovay"
+      person_id: "pbp-zacharyborovay"
+    - department: "design"
+      role: "Wig & Hair Design"
+      name: "Gregory Bazemore"
+      person_id: "pbp-gregorybazemore"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Joy Marcelle Langley"
+      person_id: "pbp-joymarcellelangley"
+    - department: "design"
+      role: "Associate Wig Designer"
+      name: "Joy Marcelle Langley"
+      person_id: "pbp-joymarcellelangley"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Nick Francone"
+      person_id: "84663"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Richard Gross"
+      person_id: "pbp-richardgross"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Driscoll Otto"
+      person_id: "25845"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jennifer Price Fick"
+      person_id: "54586"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Stephen Davan"
+      person_id: "101239"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sankara McCain"
+      person_id: "pbp-sankaramccain"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Alice Tavener"
+      person_id: "pbp-alicetavener"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Brandon Baker"
+      person_id: "12644"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Caite Hevner"
+      person_id: "13967"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Erik Scanlon"
+      person_id: "pbp-erikscanlon"
+    - department: "design"
+      role: "Assistant Wig Designer"
+      name: "Zotishia Belton"
+      person_id: "pbp-zotishiabelton"
   producers:
     - role: "producer"
       name: "Anita Waxman"
@@ -230,8 +473,81 @@ people:
     - role: "associate producer"
       name: "Family"
       person_id: "103833"
-  crew: []
-  orchestra: []
+    - role: "Executive Producer"
+      name: "Richard Martini"
+      person_id: "92962"
+    - role: "Producer"
+      name: "Eric L. Gold"
+      person_id: "pbp-ericlgold"
+    - role: "Producer"
+      name: "Chunsoo Shin"
+      person_id: "18242"
+    - role: "Producer"
+      name: "Jessica Green"
+      person_id: "pbp-jessicagreen"
+    - role: "Producer"
+      name: "Marcy Kaplan-Gold"
+      person_id: "pbp-marcykaplangold"
+    - role: "Producer"
+      name: "Anita Waxman"
+      person_id: "5162"
+    - role: "Producer"
+      name: "Afeni Shakur"
+      person_id: "pbp-afenishakur"
+    - role: "Associate Producer"
+      name: "The Kaplan Family Limited Partnership"
+      person_id: "pbp-thekaplanfamilylimitedpartnership"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Stage Manager"
+      name: "Mark Dobrow"
+      person_id: "74617"
+    - role: "Assistant Stage Manager"
+      name: "Johnny Milani"
+      person_id: "58959"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Zane Mark"
+      person_id: "112516"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Paul Masse"
+      person_id: "87818"
+      chair: null
+    - instrument: "Bass Guitar"
+      performer: "Carl Carter"
+      person_id: "pbp-carlcarter"
+      chair: null
+    - instrument: "Drums"
+      performer: "Damon DueWhite"
+      person_id: "pbp-damonduewhite"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Steve Bargonetti"
+      person_id: "101475"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Dan Weiner"
+      person_id: "pbp-danweiner"
+      chair: null
+    - instrument: "Saxophone/Flute"
+      performer: "Scott Kreitzer"
+      person_id: "99008"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Charles Gordon"
+      person_id: "16364"
+      chair: null
+    - instrument: "Trumpet 1/Flugelhorn"
+      performer: "Barry Danielian"
+      person_id: "8521"
+      chair: null
+    - instrument: "Trumpet 2/Flugelhorn"
+      performer: "Scott Wendholt"
+      person_id: "99084"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -296,12 +612,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -326,7 +639,7 @@ sources:
 
 # Holler If Ya Hear Me
 
-*Original musical · opened 19 June 2014 at the Palace Theatre (Broadway), New York*
+*Original musical · opened 19 June 2014 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -339,11 +652,12 @@ According to Playbill, the musical is "a non-biographical story about friendship
 | --- | --- |
 | Opened | 2014-06-19 |
 | Previewed from | 2014-06-02 |
+| Previews | unknown |
 | Closed | 2014-07-20 |
-| Performances | unknown |
+| Performances | 38 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -355,10 +669,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anthony | Dyllon Burnside |
+| Benny; Ensemble | Donald Webber Jr. |
 | Corinne | Saycon Sengbloh |
 | Darius | Joshua Boone |
+| Ensemble | Tracee Beazer |
 | Ensemble | Valentine Norton |
 | Ensemble | Afi Bijou |
+| Ensemble | Brandon Gill |
 | Ensemble | Carrie Compere |
 | Ensemble | "Chi Chi" Charlene Smith |
 | Ensemble | Christina Sajous |
@@ -367,13 +684,19 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jaime Lincoln Smith |
 | Ensemble | Jared Joseph |
 | Ensemble | Joaquina Kalukango |
+| Ensemble | Ari Groover |
 | Ensemble | Ariana Groover |
 | Ensemble | Mel Charlot |
 | Ensemble | Muata Langley |
 | Ensemble | Otis Cotton |
+| Ensemble | Charlene "Chi Chi" Smith |
 | Griffy | Ben Thompson |
 | John | Saul Williams |
+| Kamilah; Ensemble | Joaquina Kalukango |
+| Lemar; Ensemble | Jared Joseph |
 | Mrs. Weston | Tonya Pinkins |
+| Nunn | Jahi Kearse |
+| Reggie; Ensemble | Jaime Lincoln Smith |
 | Street Preacher | John Earl Jelks |
 | Vertus | Christopher Jackson |
 
@@ -381,12 +704,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Corinne | Tracee Beazer | Understudy/Swing |
+| Darius; Anthony; Reggie; Lemar | Brandon Gill | Understudy/Swing |
+| Griffy | F Michael Haynie | Understudy/Swing |
+| John | Donald Webber Jr. | Understudy/Swing |
+| Kamilah | Christina Sajous | Understudy/Swing |
+| Mrs. Weston | Carrie Compere | Understudy/Swing |
+| Nunn | Jaime Lincoln Smith | Understudy/Swing |
+| Swing | Candace Maxwell | Understudy/Swing |
+| Swing | Ryan Davis | Understudy/Swing |
+| Vertus; Street Preacher | Jahi Kearse | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Paul Masse |
+| Conductor | Zane Mark |
+| Musical Director | Zane Mark |
+| Orchestrations | Daryl Waters |
 | composer | Tupac Shakur |
 | musical supervisor | Daryl Waters |
 
@@ -394,6 +736,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Jared Grimes |
+| Associate Director | Kamilah Forbes |
+| Director | Kenny Leon |
+| Musical Staging and Choreography | Wayne Cilento |
+| Senior Associate Choreographer | Ioana Alfonso |
 | choreographer | Wayne Cilento |
 | director | Kenny Leon |
 
@@ -401,6 +748,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Alice Tavener, Sankara McCain |
+| Assistant Lighting Designer | Brandon Baker |
+| Assistant Projection Designer | Caite Hevner, Erik Scanlon |
+| Assistant Scenic Designer | Jennifer Price Fick, Stephen Davan |
+| Assistant Wig Designer | Zotishia Belton |
+| Associate Costume Designer | Richard Gross |
+| Associate Projection Designer | Driscoll Otto |
+| Associate Scenic Designer | Nick Francone |
+| Associate Wig Designer | Joy Marcelle Langley |
+| Costume Design | Reggie Ray |
+| Lighting Design | Mike Baldassari |
+| Make-up Design | Joy Marcelle Langley |
+| Original Scenic Design Concepts | David Gallo |
+| Projection Design | Zachary Borovay |
+| Scenic Design | Edward Pierce |
+| Sound Design | David Patridge, John Shivers |
+| Wig & Hair Design | Gregory Bazemore |
 | costume designer | Reggie Ray |
 | lighting designer | Mike Baldassari |
 | scenic designer | David Gallo |
@@ -410,22 +774,61 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | AKA |
+| Assistant Company Manager | Anthony McDonald |
+| Associate Producer | The Kaplan Family Limited Partnership |
+| Casting | Caparelliotis Casting |
+| Company Manager | Susan Guszynski |
+| Executive Producer | Richard Martini |
+| General Manager | KL Management, Richard Martini |
+| General Press Representative | Aperture Public Relations |
+| Marketing Outreach Services | Marcia Pendelton, Walk Tall Girl Productions |
+| Press Representative | Adrian Bryan Brown, Christine Olver, Susanne Tighe |
+| Producer | Afeni Shakur, Anita Waxman, Chunsoo Shin, Eric L. Gold, Jessica Green, Marcy Kaplan-Gold |
 | associate producer | Family |
 | general manager/executive producer | Richard Martini |
 | producer | Anita Waxman |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Johnny Milani |
+| Production Stage Manager | Beverly Jenkins |
+| Stage Manager | Mark Dobrow |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass Guitar | Carl Carter |
+| Drums | Damon DueWhite |
+| Guitar | Steve Bargonetti |
+| Keyboard | Paul Masse, Zane Mark |
+| Percussion | Dan Weiner |
+| Saxophone/Flute | Scott Kreitzer |
+| Trombone | Charles Gordon |
+| Trumpet 1/Flugelhorn | Barry Danielian |
+| Trumpet 2/Flugelhorn | Scott Wendholt |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Arrangements | Daryl Waters |
+| Assistant Dance Captain | Mel Charlot |
+| Book | Todd Kreidler |
+| Dance Captain | Ryan Davis |
+| Dialect Coach | Kate Wilson |
+| Electronic Music Design | Andrew Barrett |
+| Fight Captain | F Michael Haynie |
+| Fight Direction | Rick Sordelet |
+| Lyrics | Tupac Shakur |
+| Music Copyist | Christopher Deschene |
+| Musical Coordinator | John Monaco |
+| Musical Supervision | Daryl Waters |
+| Production Photography | Joan Marcus |
+| Technical Supervision | Full Stage Productions, LLC |
 | bookwriter | Todd Kreidler |
 | theatre owner / operator | James L Nederlander |
 
@@ -460,15 +863,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

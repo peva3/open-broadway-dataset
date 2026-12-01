@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-01-03"
   opening: "1967-01-05"
   closing: "1967-10-14"
 counts:
-  previews: null
+  previews: 3
   performances: 324
   intermissions: 0
 runtime_minutes: null
@@ -100,10 +100,108 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "John Harkins"
+      person_id: "57659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lloyd Battista"
+      person_id: "68212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Church"
+      person_id: "57122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Jayston"
+      person_id: "78813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lynn Farleigh"
+      person_id: "70429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carolyn Jones"
+      person_id: "pbp-carolynjones"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patricia Roe"
+      person_id: "87104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Denis Holmes"
+      person_id: "22939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Danny Sewell"
+      person_id: "21204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William Roerick"
+      person_id: "111408"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Joey"
+      performer: "Lloyd Battista"
+      person_id: "68212"
+      covers: null
+      start: null
+      end: null
+    - character: "Ruth"
+      performer: "Lynn Farleigh"
+      person_id: "70429"
+      covers: null
+      start: null
+      end: null
+    - character: "Max; Sam"
+      performer: "Denis Holmes"
+      person_id: "22939"
+      covers: null
+      start: null
+      end: null
+    - character: "Lenny; Teddy"
+      performer: "Michael Jayston"
+      person_id: "78813"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Peter Hall"
+      person_id: "89204"
     - department: "design"
       role: "production designer"
       name: "John Bury"
@@ -121,6 +219,9 @@ people:
     - role: "producer (by arrangement with)"
       name: "Guild Productions"
       person_id: "103982"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
   crew:
     - role: "production stage manager"
       name: "Jake Hamilton"
@@ -128,8 +229,29 @@ people:
     - role: "stage manager"
       name: "Robert Hewitt"
       person_id: "94243"
+    - role: "Stage Manager"
+      name: "Jake Hamilton"
+      person_id: "51093"
+    - role: "Production Stage Manager"
+      name: "John Drew Devereaux"
+      person_id: "57310"
+    - role: "Stage Manager"
+      name: "Robert Hewitt"
+      person_id: "94243"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Harvey Fisher"
+      person_id: "pbp-harveyfisher"
+      character: "Joey; Lenny"
+    - role: "Replacement Performer"
+      name: "Joan Bassie"
+      person_id: "55821"
+      character: "Ruth"
+    - role: "Replacement Performer"
+      name: "Jerry Mickey"
+      person_id: "pbp-jerrymickey"
+      character: "Teddy"
 box_office:
   source: null
   first_week: null
@@ -205,7 +327,7 @@ awards:
     result: "won"
     recipient: "Peter Hall"
     recipient_type: "person"
-    person_id: null
+    person_id: "89204"
     productions:
       - "The Homecoming"
     production_ids:
@@ -249,11 +371,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -290,7 +409,8 @@ Set in North London, the play has six characters. Five of these are men of the s
 | Field | Value |
 | --- | --- |
 | Opened | 1967-01-05 |
-| Previewed from | — |
+| Previewed from | 1967-01-03 |
+| Previews | 3 |
 | Closed | 1967-10-14 |
 | Performances | 324 |
 | Intermissions | 0 |
@@ -316,12 +436,35 @@ No pre-Broadway engagement recorded.
 | Sam | Denis Holmes |
 | Sam | John Normington |
 | Teddy | Michael Craig |
+| Unnamed role | William Roerick |
+| Unnamed role | Danny Sewell |
+| Unnamed role | Denis Holmes |
+| Unnamed role | John Church |
+| Unnamed role | John Harkins |
+| Unnamed role | Lloyd Battista |
+| Unnamed role | Lynn Farleigh |
+| Unnamed role | Michael Jayston |
+| Unnamed role | Patricia Roe |
+| Unnamed role | Carolyn Jones |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Joey | Lloyd Battista | Understudy/Swing |
+| Lenny; Teddy | Michael Jayston | Understudy/Swing |
+| Max; Sam | Denis Holmes | Understudy/Swing |
+| Ruth | Lynn Farleigh | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Joey; Lenny | Harvey Fisher | Replacement Performer |
+| Ruth | Joan Bassie | Replacement Performer |
+| Teddy | Jerry Mickey | Replacement Performer |
 
 ## Music
 
@@ -329,7 +472,9 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Artistic Director | Peter Hall |
 
 ## Design
 
@@ -341,6 +486,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Linda Otto |
+| General Manager | Victor Samrock |
+| General Press Representative | James D Proctor |
+| Press Representative | Lawrence Belling, Max Gendel |
+| Producer | Alexander H Cohen |
 | advertising | Ingram Ash |
 | associate press representative | David Roggensack |
 | casting | Linda Otto |
@@ -356,6 +507,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Drew Devereaux |
+| Stage Manager | Jake Hamilton, Robert Hewitt |
 | production stage manager | Jake Hamilton |
 | stage manager | Robert Hewitt |
 
@@ -367,6 +520,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| By arrangement with the Governors of | The Royal Shakespeare Company |
+| Original production | Peter Hall |
+| Produced by arrangement with | The Theatre Guild |
+| Produced in association with | Gerry Geraldo |
+| Production Supervisor | Jerry Adler |
+| Re-staged | Rosemary Beattie |
+| Writer | Harold Pinter |
 | comptroller | Seymour Herscher |
 | playwright | Harold Pinter |
 | production assistant | Jan Monkhouse |
@@ -403,14 +563,12 @@ Much sexual tension occurs as Ruth teases Teddy's brothers and father, and the m
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

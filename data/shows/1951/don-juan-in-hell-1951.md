@@ -58,6 +58,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Statue"
+      performer: "Cedric Hardwicke"
+      person_id: "100346"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -66,12 +73,22 @@ people:
       role: "director"
       name: "Charles Laughton"
       person_id: "16624"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Laughton"
+      person_id: "16624"
   producers:
     - role: "producer"
       name: "Paul Gregory"
       person_id: "87649"
+    - role: "Producer"
+      name: "Paul Gregory"
+      person_id: "87649"
   crew:
     - role: "stage manager"
+      name: "William Cottrell"
+      person_id: "110431"
+    - role: "Stage Manager"
       name: "William Cottrell"
       person_id: "110431"
   orchestra: []
@@ -137,6 +154,7 @@ sources:
 | --- | --- |
 | Opened | 1951-11-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-12-31 |
 | Performances | 38 |
 | Intermissions | 0 |
@@ -156,12 +174,17 @@ No pre-Broadway engagement recorded.
 | Don Juan | Charles Boyer |
 | Donna Ana | Agnes Moorehead |
 | The Statue | Cedric Hardwicke |
+| The Statue | Cedric Hardwicke |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -171,6 +194,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Laughton |
 | director | Charles Laughton |
 
 ## Design
@@ -181,6 +205,12 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Edward Choate |
+| Company Manager | Gerald O'Connell |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Anne Sloper, Harvey B Sabinson |
+| Press Representative on Tour | Helen Richards |
+| Producer | Paul Gregory |
 | business manager | Edward Choate |
 | company manager | Gerald O'Connell |
 | general press representative | Karl Bernstein |
@@ -191,6 +221,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | William Cottrell |
 | stage manager | William Cottrell |
 
 ## Orchestra
@@ -201,6 +232,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Miss Moorehead\'s gown | Walter Plunkett |
+| Tour Manager | Dorothy Olney, Julian Olney |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 | theatre owner / operator | The Shubert Organization |
 

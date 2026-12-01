@@ -122,6 +122,10 @@ people:
       role: "director (staging)"
       name: "Carl Shain"
       person_id: "14383"
+    - department: "direction"
+      role: "Director"
+      name: "Carl Shain"
+      person_id: "14383"
     - department: "design"
       role: "scenic designer"
       name: "Edward Gilbert"
@@ -130,8 +134,19 @@ people:
       role: "costume designer"
       name: "Guy Kent"
       person_id: "42343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Design"
+      name: "Guy Kent"
+      person_id: "42343"
   producers:
     - role: "producer"
+      name: "Lester Cutler"
+      person_id: "66818"
+    - role: "Producer"
       name: "Lester Cutler"
       person_id: "66818"
   crew: []
@@ -199,6 +214,7 @@ sources:
 | --- | --- |
 | Opened | 1949-04-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-04-23 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -233,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -241,12 +261,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Carl Shain |
 | director (staging) | Carl Shain |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Guy Kent |
+| Scenic Design | Edward Gilbert |
 | costume designer | Guy Kent |
 | scenic designer | Edward Gilbert |
 
@@ -254,6 +277,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lester Cutler |
 | producer | Lester Cutler |
 
 ## Stage Crew
@@ -268,6 +292,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Batson |
 | playwright | George Batson |
 
 ## Box Office

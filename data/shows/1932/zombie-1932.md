@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-02-10"
-  closing: null
+  closing: "1932-02-27"
 counts:
   previews: null
   performances: 21
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1932-02-10"
-      end: null
+      end: "1932-02-27"
       note: null
   pre_broadway:
     flagged: false
@@ -115,6 +115,10 @@ people:
       role: "director"
       name: "George Sherwood"
       person_id: "39398"
+    - department: "direction"
+      role: "Director"
+      name: "George Sherwood"
+      person_id: "39398"
   producers: []
   crew: []
   orchestra: []
@@ -152,7 +156,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -182,12 +185,13 @@ sources:
 | --- | --- |
 | Opened | 1932-02-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-02-27 |
 | Performances | 21 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -215,6 +219,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -223,6 +231,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Sherwood |
 | director | George Sherwood |
 
 ## Design
@@ -245,6 +254,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Kenneth Webb |
 | playwright | Kenneth Webb |
 
 ## Box Office
@@ -265,7 +275,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-12-27"
   opening: "1978-01-14"
   closing: "1978-01-14"
 counts:
-  previews: null
+  previews: 19
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Mitch"
+      performer: "Ben Kapen"
+      person_id: "9228"
+      covers: null
+      start: null
+      end: null
+    - character: "Brian; Donny"
+      performer: "Justin Deas"
+      person_id: "61566"
+      covers: null
+      start: null
+      end: null
+    - character: "Kathleen"
+      performer: "Lisabeth Shean"
+      person_id: "68069"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Arthur Sherman"
+      person_id: "7298"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Sherman"
       person_id: "7298"
     - department: "design"
@@ -106,8 +128,26 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kert F Lundell"
+      person_id: "63570"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
   producers:
     - role: "producer"
+      name: "Jim D'Spain"
+      person_id: "55466"
+    - role: "Producer"
+      name: "Shelly Beychok"
+      person_id: "pbp-shellybeychok"
+    - role: "Producer"
       name: "Jim D'Spain"
       person_id: "55466"
   crew:
@@ -115,6 +155,12 @@ people:
       name: "Alan Hall"
       person_id: "1834"
     - role: "stage manager"
+      name: "Richard Elkow"
+      person_id: "92689"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
       name: "Richard Elkow"
       person_id: "92689"
   orchestra: []
@@ -148,12 +194,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -179,7 +222,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1978-01-14 |
-| Previewed from | — |
+| Previewed from | 1977-12-27 |
+| Previews | 19 |
 | Closed | 1978-01-14 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -208,7 +252,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brian; Donny | Justin Deas | Understudy/Swing |
+| Kathleen | Lisabeth Shean | Understudy/Swing |
+| Mitch | Ben Kapen | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -218,12 +270,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Sherman |
 | director | Arthur Sherman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph G Aulisi |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Kert F Lundell |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Thomas Skelton |
 | scenic designer | Kert Lundell |
@@ -232,6 +288,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Krone-Olim Advertising, Inc |
+| Casting | Elizabeth R Woodman |
+| Company Manager | Gail Bell |
+| General Manager | Dorothy Olim |
+| General Press Representative | Shirley Herz |
+| Press Representative | William Schelble |
+| Producer | Jim D'Spain, Shelly Beychok |
 | advertising | Inc. Krone-Olim Advertising |
 | casting | Elizabeth R Woodman |
 | company manager | Gail Galvani Bell |
@@ -244,6 +307,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Richard Elkow |
 | production stage manager | Alan Hall |
 | stage manager | Richard Elkow |
 
@@ -255,6 +320,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Bert Andrews |
+| Writer | Gus Weill |
 | playwright | Gus Weill |
 | production photographer | Bert Andrews |
 
@@ -276,8 +343,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -285,7 +350,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

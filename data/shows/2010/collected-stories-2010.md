@@ -9,12 +9,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-04-09"
   opening: "2010-04-28"
   closing: "2010-06-13"
 counts:
-  previews: null
-  performances: 0
+  previews: 22
+  performances: 54
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -51,7 +51,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Lisa Morrison"
+      performer: "Anne Bowles"
+      person_id: "pbp-annebowles"
+      covers: null
+      start: null
+      end: null
+    - character: "Ruth Steiner"
+      performer: "Kit Flanagan"
+      person_id: "63957"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -83,6 +95,38 @@ people:
       role: "mtc director of casting"
       name: "Nancy Piccione"
       person_id: "83565"
+    - department: "direction"
+      role: "Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Hilary Adams"
+      person_id: "46948"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Jerry Patch"
+      person_id: "55004"
+    - department: "direction"
+      role: "MTC Associate Artistic Director"
+      name: "Mandy Greenfield"
+      person_id: "71853"
     - department: "design"
       role: "associate lighting designer"
       name: "Aaron Spivey"
@@ -123,10 +167,60 @@ people:
       role: "associate sound designer"
       name: "brandon wolcott"
       person_id: "112665"
+    - department: "design"
+      role: "Sound Design"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jenny Sawyers"
+      person_id: "54673"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "brandon wolcott"
+      person_id: "112665"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Yoki Lai"
+      person_id: "112282"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
   crew:
     - role: "production manager"
       name: "Kurt Gardner"
@@ -135,6 +229,15 @@ people:
       name: "Laurie Goldfeder"
       person_id: "65188"
     - role: "stage manager"
+      name: "Timothy R Semon"
+      person_id: "105093"
+    - role: "MTC Production Manager"
+      name: "Kurt Gardner"
+      person_id: "64216"
+    - role: "Production Stage Manager"
+      name: "Laurie Goldfeder"
+      person_id: "65188"
+    - role: "Stage Manager"
       name: "Timothy R Semon"
       person_id: "105093"
   orchestra: []
@@ -232,11 +335,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -275,9 +375,10 @@ The play was a Pulitzer Prize finalist in 1997.
 | Field | Value |
 | --- | --- |
 | Opened | 2010-04-28 |
-| Previewed from | — |
+| Previewed from | 2010-04-09 |
+| Previews | 22 |
 | Closed | 2010-06-13 |
-| Performances | unknown |
+| Performances | 54 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -299,7 +400,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Lisa Morrison | Anne Bowles | Understudy/Swing |
+| Ruth Steiner | Kit Flanagan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -309,6 +417,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Hilary Adams |
+| Director | Lynne Meadow |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Associate Artistic Director | Mandy Greenfield |
+| MTC Director of Artistic Development | Jerry Patch |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Jill Turner Lloyd |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | assistant director | Hilary Adams |
 | director | Lynne Meadow |
 | mtc associate artistic director | Mandy Greenfield |
@@ -321,6 +437,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Yoki Lai |
+| Associate Costume Designer | Wade Laboissonniere |
+| Associate Lighting Designer | Aaron Spivey |
+| Associate Scenic Designer | Jenny Sawyers |
+| Associate Sound Designer | brandon wolcott |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Natasha Katz |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Obadiah Eaves |
+| Wig Design | Paul Huntley |
 | assistant scenic designer | Yoki Lai |
 | associate costume designer | Wade Laboissonniere |
 | associate lighting designer | Aaron Spivey |
@@ -336,6 +463,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | David Caparelliotis, Melcap Casting |
+| Company Manager | Seth Shepsle |
+| General Press Representative | Aperture Public Relations |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
+| Producer | Manhattan+Theatre+Club |
 | advertising | Inc. Spotco |
 | casting | David Caparelliotis |
 | company manager | Seth Shepsle |
@@ -347,6 +482,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| MTC Production Manager | Kurt Gardner |
+| Production Stage Manager | Laurie Goldfeder |
+| Stage Manager | Timothy R Semon |
 | production manager | Kurt Gardner |
 | production stage manager | Laurie Goldfeder |
 | stage manager | Timothy R Semon |
@@ -359,6 +497,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Music | Obadiah Eaves |
+| Photographer | Joan Marcus |
+| Playwright | Donald Margulies |
+| Video Design | Rocco DiSanti |
 | playwright | Donald Margulies |
 | production photographer | Joan Marcus |
 
@@ -401,13 +543,9 @@ Collected Stories was inspired by the literary scandal revealed through Stephen 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

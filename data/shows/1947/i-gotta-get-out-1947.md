@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1947-09-25"
       end: "1947-09-27"
@@ -219,6 +219,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Angie"
+      performer: "Kenneth Forbes"
+      person_id: "89527"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,12 +234,26 @@ people:
       role: "director"
       name: "Joseph A Fields"
       person_id: "59363"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph A Fields"
+      person_id: "59363"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Lester Meyer"
+      person_id: "66850"
+    - role: "Producer"
+      name: "Herbert H Harris"
+      person_id: "46618"
+    - role: "Producer"
       name: "Lester Meyer"
       person_id: "66850"
   crew: []
@@ -292,7 +313,7 @@ sources:
 
 # I Gotta Get Out
 
-*Original play · opened 25 September 1947 at the Cort Theatre (Broadway), New York*
+*Original play · opened 25 September 1947 at the Cort Theatre, New York*
 
 ## Run
 
@@ -300,11 +321,12 @@ sources:
 | --- | --- |
 | Opened | 1947-09-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-09-27 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -322,6 +344,7 @@ No pre-Broadway engagement recorded.
 | A Ticket Seller | Charles F O'Connor |
 | A Waiter | William Ayers |
 | A Woman Player | Ruth Saville |
+| Angie | Kenneth Forbes |
 | Angie | Kenneth Forbes |
 | Bernie | David Burns |
 | Broderick | Dan Evans |
@@ -349,6 +372,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -357,18 +384,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph A Fields |
 | director | Joseph A Fields |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Herbert H Harris, Lester Meyer |
 | producer | Lester Meyer |
 
 ## Stage Crew
@@ -383,6 +413,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ben Sher, Joseph A Fields |
 | playwright | Ben Sher |
 
 ## Box Office

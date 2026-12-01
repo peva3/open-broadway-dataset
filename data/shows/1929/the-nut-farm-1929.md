@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-10-14"
-  closing: null
+  closing: "1929-11-16"
 counts:
   previews: null
   performances: 40
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1929-10-14"
-      end: null
+      end: "1929-11-16"
       note: null
   pre_broadway:
     flagged: false
@@ -108,8 +108,15 @@ people:
       role: "director"
       name: "Harry MacFayden"
       person_id: "44207"
+    - department: "direction"
+      role: "Director"
+      name: "Harry MacFayden"
+      person_id: "44207"
   producers:
     - role: "producer"
+      name: "John Henry Mears"
+      person_id: "57703"
+    - role: "Producer"
       name: "John Henry Mears"
       person_id: "57703"
   crew: []
@@ -147,7 +154,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -185,12 +191,13 @@ The Nut Farm is a 1935 American film directed by Melville W. Brown, adapted from
 | --- | --- |
 | Opened | 1929-10-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-11-16 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -217,6 +224,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -225,6 +236,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harry MacFayden |
 | director | Harry MacFayden |
 
 ## Design
@@ -235,6 +247,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Henry Mears |
 | producer | John Henry Mears |
 
 ## Stage Crew
@@ -247,7 +260,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | John C Brownell |
 
 ## Box Office
 
@@ -267,7 +282,6 @@ Bob and Helen decide to move to California and make a fresh start. Bob wants to 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

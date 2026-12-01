@@ -156,12 +156,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Sam Garfield; Ted Barker; Thad McKenzie"
+      performer: "Ben Basenko"
+      person_id: "9134"
+      covers: null
+      start: null
+      end: null
+    - character: "Emily Garfield; Helen Baker"
+      performer: "Marge Toni Hesse"
+      person_id: "72757"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben Garfield; Joe Garfield; Ruby Pulaski; Western Union Messenger"
+      performer: "Allan Miller"
+      person_id: "3698"
+      covers: null
+      start: null
+      end: null
+    - character: "Rose Garfield; Sally Jordan"
+      performer: "Beatrice Pons"
+      person_id: "8863"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Don Richardson"
+      person_id: "24085"
+    - department: "direction"
+      role: "Director"
       name: "Don Richardson"
       person_id: "24085"
     - department: "design"
@@ -172,6 +200,18 @@ people:
       role: "costume designer"
       name: "Willa Kim"
       person_id: "110069"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Willa Kim"
+      person_id: "110069"
   producers:
     - role: "producer (in association with)"
       name: "David Kaufman"
@@ -179,11 +219,23 @@ people:
     - role: "producer"
       name: "Richard W Krakauer"
       person_id: "93230"
+    - role: "Producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
+    - role: "Producer"
+      name: "Richard W Krakauer"
+      person_id: "93230"
   crew:
     - role: "production stage manager"
       name: "Richard B Shull"
       person_id: "92483"
     - role: "stage manager"
+      name: "Tedd King"
+      person_id: "103319"
+    - role: "Production Stage Manager"
+      name: "Richard B Shull"
+      person_id: "92483"
+    - role: "Stage Manager"
       name: "Tedd King"
       person_id: "103319"
   orchestra: []
@@ -217,12 +269,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -249,6 +299,7 @@ sources:
 | --- | --- |
 | Opened | 1963-12-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-12-02 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -287,7 +338,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben Garfield; Joe Garfield; Ruby Pulaski; Western Union Messenger | Allan Miller | Understudy/Swing |
+| Emily Garfield; Helen Baker | Marge Toni Hesse | Understudy/Swing |
+| Rose Garfield; Sally Jordan | Beatrice Pons | Understudy/Swing |
+| Sam Garfield; Ted Barker; Thad McKenzie | Ben Basenko | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -297,12 +357,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Don Richardson |
 | director | Don Richardson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Willa Kim |
+| Lighting Design | Samuel Leve |
+| Scenic Design | Samuel Leve |
 | costume designer | Willa Kim |
 | lighting designer | Sam Leve |
 
@@ -310,6 +374,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press | Ben Kornzweig |
+| Press Representative | Karl N Bernstein |
+| Producer | Joseph Kipness, Richard W Krakauer |
 | press representative | Ben Kornzweig |
 | producer | Richard W Krakauer |
 | producer (in association with) | David Kaufman |
@@ -318,6 +385,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Richard B Shull |
+| Stage Manager | Tedd King |
 | production stage manager | Richard B Shull |
 | stage manager | Tedd King |
 
@@ -329,6 +398,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On A Story | Helen Cooper |
+| Produced in Association with | David Kaufman |
+| Writer | Irving Cooper |
 | playwright | Irving Cooper |
 
 ## Box Office
@@ -350,7 +422,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -358,7 +429,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

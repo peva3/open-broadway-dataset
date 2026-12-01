@@ -303,6 +303,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Prisoner, Watcher, Guard"
+      performer: "Georgyi Bogadist"
+      person_id: "39841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner, Watcher, Guard"
+      performer: "Valery Khlevinsky"
+      person_id: "106640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prison Physician; Prisoner, Watcher, Guard"
+      performer: "Ruslan Kovalevsky"
+      person_id: "96895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bikchentayev"
+      performer: "Vassily Mishchenko"
+      person_id: "106744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner, Watcher, Guard"
+      performer: "Vladimir Poglazov"
+      person_id: "108272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katya Shirokova"
+      performer: "Mariya Sitko"
+      person_id: "pbp-mariyasitko"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner, Watcher, Guard"
+      performer: "Vladimir Suvorov"
+      person_id: "108276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy Chief of Prison"
+      performer: "Viktor Tulchinsky"
+      person_id: "pbp-viktortulchinsky"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -311,6 +367,26 @@ people:
       role: "director"
       name: "Vladimir Poglazov"
       person_id: "108272"
+    - department: "direction"
+      role: "Director"
+      name: "Vladimir Poglazov"
+      person_id: "108272"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Olga Sultanova"
+      person_id: "85803"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Vladimir Ezakov"
+      person_id: "pbp-vladimirezakov"
+    - department: "direction"
+      role: "The Moscow Sovremennik Theatre Company Artistic Director"
+      name: "Galina Volchek"
+      person_id: "37566"
+    - department: "direction"
+      role: "The Moscow Sovremennik Theatre Company Managing Director"
+      name: "Leonid Erman"
+      person_id: "pbp-leoniderman"
     - department: "design"
       role: "scenic designer"
       name: "Mikhail Frenkel"
@@ -319,6 +395,30 @@ people:
       role: "sound designer"
       name: "Sergei Platonov"
       person_id: "99301"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Vladimir Urazbahtin"
+      person_id: "pbp-vladimirurazbahtin"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Vladimir Ishkov"
+      person_id: "pbp-vladimirishkov"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Vladimir Korneev"
+      person_id: "pbp-vladimirkorneev"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Alexander Zeygerman"
+      person_id: "pbp-alexanderzeygerman"
+    - department: "design"
+      role: "Sound Design"
+      name: "Sergei Platonov"
+      person_id: "99301"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Yekaterina Kukarkina"
+      person_id: "pbp-yekaterinakukarkina"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -326,6 +426,15 @@ people:
     - role: "producer"
       name: "Marina Kovalyov"
       person_id: "73904"
+    - role: "Producer"
+      name: "Marina Kovalyov"
+      person_id: "73904"
+    - role: "Producer"
+      name: "Rina Kovalyov"
+      person_id: "93419"
+    - role: "Original Producer"
+      name: "The Moscow Sovremennik Theatre Company"
+      person_id: "pbp-themoscowsovremenniktheatrecompany"
   crew:
     - role: "production stage manager"
       name: "Joe Valentino"
@@ -333,6 +442,12 @@ people:
     - role: "stage manager"
       name: "Olga Sultanova"
       person_id: "85803"
+    - role: "Stage Manager"
+      name: "Olga Sultanova"
+      person_id: "85803"
+    - role: "Production Stage Manager"
+      name: "Joe Valentino"
+      person_id: "56529"
   orchestra: []
   replacements: []
 box_office:
@@ -396,6 +511,7 @@ sources:
 | --- | --- |
 | Opened | 1996-11-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1996-11-16 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -414,10 +530,12 @@ No pre-Broadway engagement recorded.
 | Annenkova | Natalia Katasheva |
 | Big Anya | Galina Petrova |
 | Bikchentayev | Vasiliy Mishchenko |
+| Bikchentayev | Vassily Mishchenko |
 | Clara | Marina Feoktistova |
 | Court Chairman | Vladimir Zemlyanikin |
 | Court Secretary | Vladislav Fedchenko |
 | Deputy Chief of Prison | Victor Tulchinsky |
+| Deputy Chief of Prison | Viktor Tulchinsky |
 | Derkovskaya | Galina Sokolova |
 | Elderly Guard | Alexander Berda |
 | Elshin | Alexander Kakhun |
@@ -429,6 +547,7 @@ No pre-Broadway engagement recorded.
 | Ira | Inna Timofeeva |
 | Karolla | Olga Drozdova |
 | Katya Shirokova | Maria Sitko |
+| Katya Shirokova | Mariya Sitko |
 | Kozlova | Ekaterina Semyonova |
 | Lidia Georgievna | Tatyana Biziaeva |
 | Lilia Eats | Elena Millioti |
@@ -438,10 +557,15 @@ No pre-Broadway engagement recorded.
 | Nina | Tatyana Ryasnyanskaya |
 | Paulina Myasnikova | Paulina Myasnikova |
 | Prison Physician | Ruslan Kovalevsky |
+| Prison Physician; Prisoner, Watcher, Guard | Ruslan Kovalevsky |
 | Prisoner, watcher, guard | Valery Khlevinsky |
+| Prisoner, Watcher, Guard | Valery Khlevinsky |
 | Prisoner, watcher, guard | Vladimir Poglazov |
+| Prisoner, Watcher, Guard | Vladimir Poglazov |
 | Prisoner, watcher, guard | Vladimir Suvorov |
+| Prisoner, Watcher, Guard | Vladimir Suvorov |
 | Prisoner, watcher, guard | Georgyi Bogadist |
+| Prisoner, Watcher, Guard | Georgyi Bogadist |
 | Satrapiuk | Sergei Garmash |
 | Tamara | Elena Kozelkova |
 | Tsarevsky | Mikhail Zhigalov |
@@ -457,6 +581,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -465,12 +593,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Olga Sultanova |
+| Director | Vladimir Poglazov |
+| Technical Director | Vladimir Ezakov |
+| The Moscow Sovremennik Theatre Company Artistic Director | Galina Volchek |
+| The Moscow Sovremennik Theatre Company Managing Director | Leonid Erman |
 | director | Vladimir Poglazov |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Yekaterina Kukarkina |
+| Lighting Design | Alexander Zeygerman, Vladimir Ishkov, Vladimir Korneev, Vladimir Urazbahtin |
+| Sound Design | Sergei Platonov |
 | scenic designer | Mikhail Frenkel |
 | sound designer | Sergei Platonov |
 
@@ -478,6 +614,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Arthur Cantor |
+| General Press Representative | Arthur Cantor, Denise Robert, Raisa Chernina |
+| Original Producer | The Moscow Sovremennik Theatre Company |
+| Producer | Marina Kovalyov, Rina Kovalyov |
 | general press representative | Denise Robert |
 | producer | Marina Kovalyov |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -486,6 +626,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Joe Valentino |
+| Stage Manager | Olga Sultanova |
 | production stage manager | Joe Valentino |
 | stage manager | Olga Sultanova |
 
@@ -497,6 +639,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | Euginia Ginzburg |
+| Production Design | Mikhail Frenkel |
+| Simultaneous Translator | Erika Warmbrunn |
 | playwright | Euginia Ginzburg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

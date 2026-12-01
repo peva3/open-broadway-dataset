@@ -143,6 +143,9 @@ people:
     - role: "producer"
       name: "Jimmie Cooper"
       person_id: "55609"
+    - role: "Producer"
+      name: "Jimmie Cooper"
+      person_id: "55609"
   crew: []
   orchestra: []
   replacements: []
@@ -218,6 +221,7 @@ Fata Morgana had a brief revival on Broadway in December 1931, starring Douglass
 | --- | --- |
 | Opened | 1931-12-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 27 |
 | Intermissions | 0 |
@@ -255,6 +259,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -271,6 +279,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jimmie Cooper |
 | producer | Jimmie Cooper |
 
 ## Stage Crew
@@ -285,6 +294,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | James L. A. Burrell |
+| Writer | Ernest Vajda |
 | playwright | Ernest Vajda |
 
 ## Box Office

@@ -10,17 +10,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-02-08"
   opening: "1979-02-14"
   closing: "1979-08-12"
 counts:
-  previews: null
+  previews: 8
   performances: 204
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1979-02-14"
       end: "1979-08-12"
@@ -199,7 +199,103 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Judson Morgan"
+      performer: "Robert Allen"
+      person_id: "93685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Sloman"
+      person_id: "58569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Ahlin"
+      person_id: "56746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nick Wyman"
+      person_id: "84730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bonnie Leaders"
+      person_id: "pbp-bonnieleaders"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matape"
+      performer: "Candy Darling"
+      person_id: "14144"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Henry Williams"
+      performer: "Steven Gelfer"
+      person_id: "101649"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Morgan"
+      performer: "Robin Black"
+      person_id: "95119"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Custer"
+      performer: "Candy Darling"
+      person_id: "14144"
+      covers: null
+      start: null
+      end: null
+    - character: "Wanenis"
+      performer: "Paul M Elkin"
+      person_id: "87797"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheriff Bob Wells"
+      performer: "Al Micacchion"
+      person_id: "1639"
+      covers: null
+      start: null
+      end: null
+    - character: "Andy Nab; Chester Underwood"
+      performer: "Rick Pessagno"
+      person_id: "93347"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerome Underwood; Judson Morgan"
+      performer: "Bill Rowley"
+      person_id: "11260"
+      covers: null
+      start: null
+      end: null
+    - character: "Black Eagle; Mort"
+      performer: "Brent Saunders"
+      person_id: "12765"
+      covers: null
+      start: null
+      end: null
+    - character: "Harriet Underwood"
+      performer: "Susan Stroman"
+      person_id: "102201"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -219,6 +315,14 @@ people:
       role: "composer"
       name: "Walter Donaldson"
       person_id: "109020"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lynn Crigler"
+      person_id: "70421"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Russell Warner"
+      person_id: "97010"
     - department: "direction"
       role: "choreographer"
       name: "Dan Siretta"
@@ -231,6 +335,22 @@ people:
       role: "assistant choreographer"
       name: "Larry McMillan"
       person_id: "64750"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Corsaro"
+      person_id: "35331"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dan Siretta"
+      person_id: "20749"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Larry McMillan"
+      person_id: "64750"
+    - department: "direction"
+      role: "Managing Director, ANTA Theatre"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
     - department: "design"
       role: "costume designer"
       name: "David Toser"
@@ -251,6 +371,26 @@ people:
       role: "sound designer"
       name: "Warren E Jenkins"
       person_id: "109495"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter M Ehrhardt"
+      person_id: "89306"
+    - department: "design"
+      role: "Sound Design"
+      name: "Warren E Jenkins"
+      person_id: "109495"
+    - department: "design"
+      role: "Hair Design"
+      name: "Jerry Masarone"
+      person_id: "pbp-jerrymasarone"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -261,6 +401,27 @@ people:
     - role: "associate producer"
       name: "Donald Tick"
       person_id: "24389"
+    - role: "Producer"
+      name: "Ashton Springer"
+      person_id: "7500"
+    - role: "Producer"
+      name: "Frank C Pierson"
+      person_id: "35269"
+    - role: "Producer"
+      name: "Michael P Price"
+      person_id: "79039"
+    - role: "Associate Producer"
+      name: "Martin Markinson"
+      person_id: "pbp-martinmarkinson"
+    - role: "Associate Producer"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Associate Producer"
+      name: "Donald Tick"
+      person_id: "24389"
+    - role: "Original Producer"
+      name: "The Goodspeed Opera House"
+      person_id: "pbp-thegoodspeedoperahouse"
   crew:
     - role: "assistant stage manager"
       name: "Jo Ann Cifala"
@@ -271,6 +432,15 @@ people:
     - role: "production stage manager"
       name: "John Bonanni"
       person_id: "56926"
+    - role: "Production Stage Manager"
+      name: "John J Bonanni"
+      person_id: "57788"
+    - role: "Stage Manager"
+      name: "John Beven"
+      person_id: "56904"
+    - role: "Assistant Stage Manager"
+      name: "Jo Ann Cifala"
+      person_id: "55794"
   orchestra: []
   replacements: []
 box_office:
@@ -317,11 +487,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -346,7 +513,7 @@ sources:
 
 # Whoopee!
 
-*Revival musical · opened 14 February 1979 at the ANTA Washington Square Theatre, New York*
+*Revival musical · opened 14 February 1979 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -357,12 +524,13 @@ Whoopee! is a 1928 musical comedy play with a book based on Owen Davis's play, T
 | Field | Value |
 | --- | --- |
 | Opened | 1979-02-14 |
-| Previewed from | — |
+| Previewed from | 1979-02-08 |
+| Previews | 8 |
 | Closed | 1979-08-12 |
 | Performances | 204 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -385,9 +553,11 @@ No pre-Broadway engagement recorded.
 | Jerome Underwood | Peter Boyden |
 | Jim Carson | Al Micacchion |
 | Judson Morgan | Bob Allen |
+| Judson Morgan | Robert Allen |
 | Leslie Daw | Susan Stroman |
 | Ma-ta-pe | Candy Darling |
 | Mary Custer | Carol Swarbrick |
+| Matape | Candy Darling |
 | Mort | Vic Polizos |
 | Olive | Teri Corcoran |
 | Pete | Paul M Elkin |
@@ -396,18 +566,38 @@ No pre-Broadway engagement recorded.
 | Sheriff Bob Wells | J Kevin Scannell |
 | Slim | Steven Gelfer |
 | Tilly | Diane Epstein |
+| Unnamed role | John Ahlin |
+| Unnamed role | John Sloman |
+| Unnamed role | Nick Wyman |
+| Unnamed role | Bonnie Leaders |
 | Wanenis | Franc Luz |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andy Nab; Chester Underwood | Rick Pessagno | Understudy/Swing |
+| Black Eagle; Mort | Brent Saunders | Understudy/Swing |
+| Harriet Underwood | Susan Stroman | Understudy/Swing |
+| Henry Williams | Steven Gelfer | Understudy/Swing |
+| Jerome Underwood; Judson Morgan | Bill Rowley | Understudy/Swing |
+| Mary Custer | Candy Darling | Understudy/Swing |
+| Sally Morgan | Robin Black | Understudy/Swing |
+| Sheriff Bob Wells | Al Micacchion | Understudy/Swing |
+| Wanenis | Paul M Elkin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Russell Warner |
+| Musical Director | Lynn Crigler |
 | composer | Walter Donaldson |
 | dance music arranger | Russell Warner |
 | lyricist | Gus Kahn |
@@ -417,6 +607,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Larry McMillan |
+| Choreographer | Dan Siretta |
+| Director | Frank Corsaro |
+| Managing Director, ANTA Theatre | Alfred De Liagre, Jr. |
 | assistant choreographer | Larry McMillan |
 | choreographer | Dan Siretta |
 | director | Frank Corsaro |
@@ -425,6 +619,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Toser |
+| Hair Design | Jerry Masarone |
+| Lighting Design | Peter M Ehrhardt |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Warren E Jenkins |
 | costume designer | David Toser |
 | hair designer | Masarone |
 | lighting designer | Peter M Ehrhardt |
@@ -435,6 +634,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Fred Golden |
+| Associate Producer | Donald Tick, Joseph Harris, Martin Markinson |
+| Casting | Warren Pincus |
+| Company Manager | Alexander Holt |
+| General Manager | Theatre Management Associates, Inc. |
+| General Press Representative | Max Eisen |
+| Original Producer | The Goodspeed Opera House |
+| Press Representative | Francine L Trevens, Irene Gandy |
+| Producer | Ashton Springer, Frank C Pierson, Michael P Price |
 | advertising | Ash  LeDonne |
 | associate producer | Donald Tick |
 | casting | Warren Pincus |
@@ -449,6 +657,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jo Ann Cifala |
+| Production Stage Manager | John J Bonanni |
+| Stage Manager | John Beven |
 | assistant stage manager | Jo Ann Cifala |
 | production stage manager | John Bonanni |
 | stage manager | John Beven |
@@ -461,6 +672,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "The Nervous Wreck" by | Owen Davis |
+| Book | William Anthony McGuire |
+| Creative Consultant | G William Oakley |
+| Dance Arrangements | Russell Warner |
+| Dance Captain | Candy Darling |
+| Lyrics | Gus Kahn |
+| Music | Walter Donaldson |
+| Music Research Consultant | Alfred Simon |
+| Photographer | Bert Andrews |
+| Production Supervisor | Ron Abbott |
 | bookwriter | William Anthony McGuire |
 | dance captain | Candy Darling |
 | production consultant | G William Oakley |
@@ -493,14 +714,12 @@ Sheriff Bob Wells and the daughter of a rancher Sally Morgan are getting married
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-04-15"
-  closing: null
+  closing: "1936-04-30"
 counts:
   previews: null
   performances: 5
@@ -22,7 +22,7 @@ venues:
     - name: "Adelphi Theatre"
       city: "New York"
       start: "1936-04-15"
-      end: null
+      end: "1936-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Winnie Fraley"
+      performer: "Maude Richmond"
+      person_id: "77010"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,12 +129,23 @@ people:
       role: "director (staging)"
       name: "Hyman Adler"
       person_id: "47842"
+    - department: "direction"
+      role: "Staging"
+      name: "Hyman Adler"
+      person_id: "47842"
     - department: "design"
       role: "scenic designer"
       name: "Stagecraft Studios"
       person_id: "100779"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stagecraft Studios"
+      person_id: "100779"
   producers:
     - role: "producer"
+      name: "Robert Sterling"
+      person_id: "94846"
+    - role: "Producer"
       name: "Robert Sterling"
       person_id: "94846"
   crew: []
@@ -166,7 +184,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -196,12 +213,13 @@ sources:
 | --- | --- |
 | Opened | 1936-04-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-04-30 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Adelphi Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -223,12 +241,17 @@ No pre-Broadway engagement recorded.
 | Ted McCoy | Hurst Amyx |
 | Uncle Tige | Leslie King |
 | Winnie Fraley | Maud Richmond |
+| Winnie Fraley | Maude Richmond |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -238,18 +261,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Hyman Adler |
 | director (staging) | Hyman Adler |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Stagecraft Studios |
 | scenic designer | Stagecraft Studios |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Robert Sterling |
 | producer | Robert Sterling |
 
 ## Stage Crew
@@ -264,6 +290,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hyman Adler, R L Hill |
 | playwright | R L Hill |
 
 ## Box Office
@@ -284,7 +311,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

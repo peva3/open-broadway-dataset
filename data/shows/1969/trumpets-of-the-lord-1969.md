@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1969-04-29"
-  closing: null
+  closing: "1969-05-03"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Brooks Atkinson Theatre"
       city: "New York"
       start: "1969-04-29"
-      end: null
+      end: "1969-05-03"
       note: null
   pre_broadway:
     flagged: false
@@ -107,7 +107,33 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Male Voice"
+      performer: "William Glover"
+      person_id: "pbp-williamglover"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Voice"
+      performer: "Milton B. Grayson, Jr."
+      person_id: "pbp-miltonbgraysonjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Rev. Bradford Parham; Rev. Ridgley Washington"
+      performer: "Milton B. Grayson, Jr."
+      person_id: "pbp-miltonbgraysonjr"
+      covers: null
+      start: null
+      end: null
+    - character: "Rev. Marion Alexander"
+      performer: "Camile Yarborough"
+      person_id: "14059"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -115,10 +141,26 @@ people:
       role: "music arranger"
       name: "Howard Roberts"
       person_id: "47522"
+    - department: "music"
+      role: "Musical Director"
+      name: "Howard A Roberts"
+      person_id: "47344"
     - department: "direction"
       role: "director"
       name: "Theodore Mann"
       person_id: "104166"
+    - department: "direction"
+      role: "Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "costume designer"
       name: "Domingo Rodriguez"
@@ -131,15 +173,37 @@ people:
       role: "scenic designer"
       name: "Marsha L Eck"
       person_id: "74950"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marsha L Eck"
+      person_id: "74950"
+    - department: "design"
+      role: "Costume Design"
+      name: "Domingo A Rodriguez"
+      person_id: "23864"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+  orchestra:
+    - instrument: "Adapted from \"God's Trombone\""
+      performer: "James Weldon Johnson"
+      person_id: "pbp-jamesweldonjohnson"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -170,14 +234,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -203,12 +263,13 @@ sources:
 | --- | --- |
 | Opened | 1969-04-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1969-05-03 |
 | Performances | 7 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Brooks Atkinson Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -225,6 +286,8 @@ No pre-Broadway engagement recorded.
 | Male Voice | William Stewart |
 | Male Voice | Earl Baker |
 | Male Voice | Milton Grayson |
+| Male Voice | Milton B. Grayson, Jr. |
+| Male Voice | William Glover |
 | Rev. Bradford Parham | Lex Monson |
 | Rev. Marion Alexander | Cicely Tyson |
 | Rev. Ridgley Washington | Bernard Ward |
@@ -234,24 +297,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Rev. Bradford Parham; Rev. Ridgley Washington | Milton B. Grayson, Jr. | Understudy/Swing |
+| Rev. Marion Alexander | Camile Yarborough | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Howard A Roberts |
 | music arranger | Howard Roberts |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Theodore Mann |
+| Managing Director | Paul Libin |
 | director | Theodore Mann |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Domingo A Rodriguez |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Marsha L Eck |
 | costume designer | Domingo Rodriguez |
 | lighting designer | Jules Fisher |
 | scenic designer | Marsha L Eck |
@@ -260,6 +337,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Faith Geer, Merle Debuskey |
+| Producer | Circle in the Square |
 | press representative | Faith Geer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -267,16 +346,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Randall Brooks |
 | production stage manager | Randall Brooks |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Adapted from "God's Trombone" | James Weldon Johnson |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Vinnette Carroll |
+| Music Adaptation | Howard A Roberts |
+| Music Arrangements | Howard A Roberts |
 | bookwriter | Vinnette Carroll |
 
 ## Box Office
@@ -297,17 +382,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

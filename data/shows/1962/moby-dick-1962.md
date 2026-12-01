@@ -135,7 +135,83 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Actor-Manager, later Father Mapple and Captain Ahab"
+      performer: "Rod Steiger"
+      person_id: "95270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Company, later The Mastheader and Voice of the Bachelor"
+      performer: "John Horton"
+      person_id: "57750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Manager, later Capt. Peleg and Voice of The Rachel"
+      performer: "William Needles"
+      person_id: "111228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Old \"Pro,\" later the Carpenter"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Young Actress, later Pip"
+      performer: "Judith Doty"
+      person_id: "60685"
+      covers: null
+      start: null
+      end: null
+    - character: "Serious Actor, later Starbuck"
+      performer: "Bill Fletcher"
+      person_id: "11126"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Actor, later Ishmael"
+      performer: "John Horton"
+      person_id: "57750"
+      covers: null
+      start: null
+      end: null
+    - character: "Stage Manager, later Capt. Peleg and Voice of The Rachel"
+      performer: "Lex Monson"
+      person_id: "67081"
+      covers: null
+      start: null
+      end: null
+    - character: "Member of the Company, later Daggoo; Middle-aged Actor, later Tashtego"
+      performer: "Rex Partington"
+      person_id: "92330"
+      covers: null
+      start: null
+      end: null
+    - character: "Actor-Manager, later Father Mapple and Captain Ahab"
+      performer: "Roy Poole"
+      person_id: "96602"
+      covers: null
+      start: null
+      end: null
+    - character: "Actor with Newspaper, later Stubb"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      covers: null
+      start: null
+      end: null
+    - character: "An Old \"Pro,\" later the Carpenter; Cynical Actor, later Flask"
+      performer: "Louis Zorich"
+      person_id: "69312"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -143,16 +219,34 @@ people:
       role: "composer (incidental music)"
       name: "Harold Glick"
       person_id: "43286"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Harold Glick"
+      person_id: "43286"
     - department: "direction"
       role: "director"
+      name: "Douglas Campbell"
+      person_id: "25644"
+    - department: "direction"
+      role: "Director"
       name: "Douglas Campbell"
       person_id: "25644"
     - department: "design"
       role: "lighting designer"
       name: "Klaus Holm"
       person_id: "64071"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Klaus Holm"
+      person_id: "64071"
   producers:
     - role: "producer"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Producer"
+      name: "Jerry Adler"
+      person_id: "54877"
+    - role: "Producer"
       name: "Samuel Liff"
       person_id: "98381"
   crew:
@@ -160,6 +254,12 @@ people:
       name: "Gene Perlowin"
       person_id: "38015"
     - role: "stage manager"
+      name: "Rex Partington"
+      person_id: "92330"
+    - role: "Production Stage Manager"
+      name: "Gene Perlowin"
+      person_id: "38015"
+    - role: "Stage Manager"
       name: "Rex Partington"
       person_id: "92330"
   orchestra: []
@@ -193,12 +293,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -225,6 +323,7 @@ sources:
 | --- | --- |
 | Opened | 1962-11-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1962-12-08 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -242,16 +341,20 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Actor with Newspaper, later Stubb | Hugh Webster |
 | Actor-Manager | Rod Steiger |
+| Actor-Manager, later Father Mapple and Captain Ahab | Rod Steiger |
 | An Old "Pro," later the Carpenter | "ii" David Thomas |
+| An Old "Pro," later the Carpenter | David Thomas |
 | Cynical Actor, later Flask | Max Helpmann |
 | later Tashtego | Rex Partington |
 | Member of the Company | John Horton |
 | Member of the Company, later Daggoo | Melvin Scott |
 | Member of the Company, later Elijah | Bill Fletcher |
 | Member of the Company, later Queequeg | Lex Monson |
+| Member of the Company, later The Mastheader and Voice of the Bachelor | John Horton |
 | Middle-aged Actor, later Tashtego | Louis Zorich |
 | Serious Actor, later Starbuck | Roy Poole |
 | Stage Manager | William Needles |
+| Stage Manager, later Capt. Peleg and Voice of The Rachel | William Needles |
 | Young Actor, later Ishmael | Bruno Gerussi |
 | Young Actress' Understudy | Judith Doty |
 | Young Actress, later Pip | Frances Hyland |
@@ -260,30 +363,49 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Actor with Newspaper, later Stubb | David Thomas | Understudy/Swing |
+| Actor-Manager, later Father Mapple and Captain Ahab | Roy Poole | Understudy/Swing |
+| An Old "Pro," later the Carpenter; Cynical Actor, later Flask | Louis Zorich | Understudy/Swing |
+| Member of the Company, later Daggoo; Middle-aged Actor, later Tashtego | Rex Partington | Understudy/Swing |
+| Serious Actor, later Starbuck | Bill Fletcher | Understudy/Swing |
+| Stage Manager, later Capt. Peleg and Voice of The Rachel | Lex Monson | Understudy/Swing |
+| Young Actor, later Ishmael | John Horton | Understudy/Swing |
+| Young Actress, later Pip | Judith Doty | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Harold Glick |
 | composer (incidental music) | Harold Glick |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Douglas Campbell |
 | director | Douglas Campbell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Klaus Holm |
 | lighting designer | Klaus Holm |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Irving Squires |
+| Press Representative | Martin Shwartz, Richard Maney |
+| Producer | Jerry Adler, Samuel Liff |
 | general manager | Irving Squires |
 | press representative | Martin Shwartz |
 | producer | Samuel Liff |
@@ -292,6 +414,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Gene Perlowin |
+| Stage Manager | Rex Partington |
 | production stage manager | Gene Perlowin |
 | stage manager | Rex Partington |
 
@@ -303,6 +427,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from <i>Moby Dick</i> by | Herman Melville |
+| Writer | Orson Welles |
 | playwright | Orson Welles |
 
 ## Box Office
@@ -324,7 +450,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -332,7 +457,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

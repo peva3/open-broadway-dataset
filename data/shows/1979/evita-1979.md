@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-09-10"
   opening: "1979-09-25"
   closing: "1983-06-26"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Broadway Theatre"
+      city: "New York"
+      start: "1979-09-25"
+      end: "1983-06-26"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Dorothy Chandler Pavillion"
-        city: "Los Angeles"
-        start: "1979-09-25"
-        end: "1983-06-26"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -352,7 +352,142 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "David Cryer"
+      person_id: "21649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Neubeck"
+      person_id: "50530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Loni Ackerman"
+      person_id: "68476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Derin Altay"
+      person_id: "23143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Florence Lacey"
+      person_id: "34118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Opel"
+      person_id: "83558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pamela Blake"
+      person_id: "pbp-pamelablake"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Sbano"
+      person_id: "52133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Stein"
+      person_id: "pbp-jamesstein"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anthony Crivello"
+      person_id: "6152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eva Peron; Person of Argentina"
+      performer: "Terri Klausner"
+      person_id: "103504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cynthia Hunt"
+      person_id: "pbp-cynthiahunt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amy Niles"
+      person_id: "pbp-amyniles"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Marinos"
+      person_id: "89315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Whitson"
+      person_id: "pbp-jameswhitson"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Che"
+      performer: "Tom Carder"
+      person_id: "105322"
+      covers: null
+      start: null
+      end: null
+    - character: "Peron"
+      performer: "Rex David Hays"
+      person_id: "92316"
+      covers: null
+      start: null
+      end: null
+    - character: "Magaldi"
+      performer: "Sal Mistretta"
+      person_id: "97834"
+      covers: null
+      start: null
+      end: null
+    - character: "Eva Peron"
+      performer: "Nancy Opel"
+      person_id: "83558"
+      covers: null
+      start: null
+      end: null
+    - character: "Peron's Mistress"
+      performer: "Nancy Wood"
+      person_id: "83626"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -372,12 +507,44 @@ people:
       role: "musical director"
       name: "Rene Wiegert"
       person_id: "92169"
+    - department: "music"
+      role: "Musical Director"
+      name: "Rene Wiegert"
+      person_id: "92169"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Edward Strauss"
+      person_id: "28320"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jack Gaughan"
+      person_id: "50263"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Hershy Kay"
+      person_id: "46901"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
       person_id: "43400"
     - department: "direction"
       role: "choreographer"
+      name: "Larry Fuller"
+      person_id: "64698"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Choreographer"
       name: "Larry Fuller"
       person_id: "64698"
     - department: "design"
@@ -396,6 +563,46 @@ people:
       role: "costume designer"
       name: "Timothy O'Brien"
       person_id: "105087"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Timothy O'Brien"
+      person_id: "105087"
+    - department: "design"
+      role: "Costume Design"
+      name: "Timothy O'Brien"
+      person_id: "105087"
+    - department: "design"
+      role: "Projection Design"
+      name: "Timothy O'Brien"
+      person_id: "105087"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tazeena Firth"
+      person_id: "pbp-tazeenafirth"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tazeena Firth"
+      person_id: "pbp-tazeenafirth"
+    - department: "design"
+      role: "Projection Design"
+      name: "Tazeena Firth"
+      person_id: "pbp-tazeenafirth"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Design"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Richard Allen"
+      person_id: "92466"
   producers:
     - role: "producer (in association with)"
       name: "David Land"
@@ -406,6 +613,15 @@ people:
     - role: "producer"
       name: "Robert Stigwood"
       person_id: "94850"
+    - role: "Producer"
+      name: "Robert Stigwood"
+      person_id: "94850"
+    - role: "Executive Producer"
+      name: "R. Tyler Gatchell, Jr."
+      person_id: "pbp-rtylergatchelljr"
+    - role: "Executive Producer"
+      name: "Peter Neufeld"
+      person_id: "89354"
   crew:
     - role: "stage manager"
       name: "Beverley Randolph"
@@ -416,8 +632,159 @@ people:
     - role: "assistant stage manager"
       name: "John David Wilder"
       person_id: "58885"
+    - role: "Production Stage Manager"
+      name: "George Martin"
+      person_id: "39096"
+    - role: "Stage Manager"
+      name: "John Grigas"
+      person_id: "57594"
+    - role: "Assistant Stage Manager"
+      name: "Carlos Gorbea"
+      person_id: "14511"
+    - role: "Assistant Stage Manager"
+      name: "Andrew Cadiff"
+      person_id: "4666"
+    - role: "Production Stage Manager"
+      name: "John Grigas"
+      person_id: "57594"
+    - role: "Stage Manager"
+      name: "Brenna Krupa"
+      person_id: "12747"
+    - role: "Stage Manager"
+      name: "Beverley Randolph"
+      person_id: "10917"
+    - role: "Assistant Stage Manager"
+      name: "Kenneth Urmston"
+      person_id: "63466"
+    - role: "Assistant Stage Manager"
+      name: "John David Wilder"
+      person_id: "58885"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "James Sbano"
+      person_id: "52133"
+      character: "Che; Chelsea Thayer Wayne"
+    - role: "Replacement Performer"
+      name: "Tammy Amerson"
+      person_id: "103019"
+      character: "Child"
+    - role: "Replacement Performer"
+      name: "Colette Sena Heyman"
+      person_id: "pbp-colettesenaheyman"
+      character: "Child"
+    - role: "Replacement Performer"
+      name: "Lilo Grunwald"
+      person_id: "pbp-lilogrunwald"
+      character: "Child"
+    - role: "Replacement Performer"
+      name: "Jack Neubeck"
+      person_id: "50530"
+      character: "Magaldi"
+    - role: "Replacement Performer"
+      name: "Bob Frisch"
+      person_id: "11994"
+      character: "Peron"
+    - role: "Replacement Performer"
+      name: "Wilfredo Suarez"
+      person_id: "109889"
+      character: "Person of Argentina"
+    - role: "Replacement Performer"
+      name: "Claude Tessier"
+      person_id: "18806"
+      character: "Person of Argentina"
+    - role: "Replacement Performer"
+      name: "Claudia Asbury"
+      person_id: "18824"
+      character: "Person of Argentina"
+    - role: "Replacement Performer"
+      name: "Frank Cruz"
+      person_id: "35339"
+      character: "Person of Argentina"
+    - role: "Replacement Performer"
+      name: "Ian Michael Towers"
+      person_id: "47948"
+      character: "Person of Argentina"
+    - role: "Replacement Performer"
+      name: "Keith Keen"
+      person_id: "62990"
+      character: "Person of Argentina"
+    - role: "Replacement Performer"
+      name: "Ken Hilliard"
+      person_id: "63164"
+      character: "Person of Argentina"
+    - role: "Replacement Performer"
+      name: "Kim Darwin"
+      person_id: "63789"
+      character: "Person of Argentina"
+    - role: "Replacement Performer"
+      name: "Michael Hayward Jones"
+      person_id: "78758"
+      character: "Person of Argentina"
+    - role: "Replacement Performer"
+      name: "Morgan Richardson"
+      person_id: "81808"
+      character: "Person of Argentina"
+    - role: "Replacement Performer"
+      name: "Patti D'Beck"
+      person_id: "87343"
+      character: "Person of Argentina"
+    - role: "Replacement Performer"
+      name: "Robert Hendersen"
+      person_id: "94238"
+      character: "Person of Argentina"
+    - role: "Replacement Performer"
+      name: "Scott Fless"
+      person_id: "98971"
+      character: "Person of Argentina"
+    - role: "Replacement Performer"
+      name: "Carole Garcia"
+      person_id: "pbp-carolegarcia"
+      character: "Person of Argentina"
+    - role: "Replacement Performer"
+      name: "Cassie Rand"
+      person_id: "pbp-cassierand"
+      character: "Person of Argentina"
+    - role: "Replacement Performer"
+      name: "Dawn Perry"
+      person_id: "pbp-dawnperry"
+      character: "Person of Argentina"
+    - role: "Replacement Performer"
+      name: "Drusilla Ross"
+      person_id: "pbp-drusillaross"
+      character: "Person of Argentina"
+    - role: "Replacement Performer"
+      name: "Joanie O'Neill"
+      person_id: "pbp-joanieoneill"
+      character: "Person of Argentina"
+    - role: "Replacement Performer"
+      name: "Leslie Tinnaro"
+      person_id: "pbp-leslietinnaro"
+      character: "Person of Argentina"
+    - role: "Replacement Performer"
+      name: "Martie Ramm"
+      person_id: "pbp-martieramm"
+      character: "Person of Argentina"
+    - role: "Replacement Performer"
+      name: "Robert Heitzinger"
+      person_id: "pbp-robertheitzinger"
+      character: "Person of Argentina"
+    - role: "Replacement Performer"
+      name: "Robert Logan"
+      person_id: "pbp-robertlogan"
+      character: "Person of Argentina"
+    - role: "Replacement Performer"
+      name: "Al De Cristo"
+      person_id: "1558"
+      character: "Person of Argentina; Che"
+    - role: "Replacement Performer"
+      name: "Susan Cella"
+      person_id: "102054"
+      character: "Person of Argentina; Eva Peron"
+    - role: "Replacement Performer"
+      name: "Amy Niles"
+      person_id: "pbp-amyniles"
+      character: "Person of Argentina; Peron's Mistress; Peron's Mistress"
 box_office:
   source: null
   first_week: null
@@ -612,18 +979,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -644,7 +1006,7 @@ sources:
 
 # Evita
 
-*Original musical · opened 25 September 1979 at the Dorothy Chandler Pavillion, Los Angeles*
+*Original musical · opened 25 September 1979 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -657,21 +1019,18 @@ This has been followed by a string of professional tours and worldwide productio
 | Field | Value |
 | --- | --- |
 | Opened | 1979-09-25 |
-| Previewed from | — |
+| Previewed from | 1979-09-10 |
+| Previews | unknown |
 | Closed | 1983-06-26 |
 | Performances | 1,567 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Dorothy Chandler Pavillion | Los Angeles | 1979-09-25 | 1983-06-26 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -685,6 +1044,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Child | Nicole Francis |
 | Eva Peron | Terri Klausner |
 | Eva Peron | Patti LuPone |
+| Eva Peron; Person of Argentina | Terri Klausner |
 | Magaldi | Mark Syers |
 | Peron | Bob Gunton |
 | Peron's Mistress | Jane Ohringer |
@@ -723,17 +1083,76 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Person of Argentina | Sal Mistretta |
 | Person of Argentina | Sandra Wheeler |
 | Person of Argentina | Seda Azarian |
+| Unnamed role | David Cryer |
+| Unnamed role | Derin Altay |
+| Unnamed role | Florence Lacey |
+| Unnamed role | Jack Neubeck |
+| Unnamed role | James Sbano |
+| Unnamed role | Anthony Crivello |
+| Unnamed role | Loni Ackerman |
+| Unnamed role | Nancy Opel |
+| Unnamed role | Peter Marinos |
+| Unnamed role | Amy Niles |
+| Unnamed role | Cynthia Hunt |
+| Unnamed role | James Stein |
+| Unnamed role | James Whitson |
+| Unnamed role | Pamela Blake |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Che | Tom Carder | Understudy/Swing |
+| Eva Peron | Nancy Opel | Understudy/Swing |
+| Magaldi | Sal Mistretta | Understudy/Swing |
+| Peron | Rex David Hays | Understudy/Swing |
+| Peron's Mistress | Nancy Wood | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Che; Chelsea Thayer Wayne | James Sbano | Replacement Performer |
+| Child | Tammy Amerson | Replacement Performer |
+| Child | Colette Sena Heyman | Replacement Performer |
+| Child | Lilo Grunwald | Replacement Performer |
+| Magaldi | Jack Neubeck | Replacement Performer |
+| Peron | Bob Frisch | Replacement Performer |
+| Person of Argentina | Wilfredo Suarez | Replacement Performer |
+| Person of Argentina | Claude Tessier | Replacement Performer |
+| Person of Argentina | Claudia Asbury | Replacement Performer |
+| Person of Argentina | Frank Cruz | Replacement Performer |
+| Person of Argentina | Ian Michael Towers | Replacement Performer |
+| Person of Argentina | Keith Keen | Replacement Performer |
+| Person of Argentina | Ken Hilliard | Replacement Performer |
+| Person of Argentina | Kim Darwin | Replacement Performer |
+| Person of Argentina | Michael Hayward Jones | Replacement Performer |
+| Person of Argentina | Morgan Richardson | Replacement Performer |
+| Person of Argentina | Patti D'Beck | Replacement Performer |
+| Person of Argentina | Robert Hendersen | Replacement Performer |
+| Person of Argentina | Scott Fless | Replacement Performer |
+| Person of Argentina | Carole Garcia | Replacement Performer |
+| Person of Argentina | Cassie Rand | Replacement Performer |
+| Person of Argentina | Dawn Perry | Replacement Performer |
+| Person of Argentina | Drusilla Ross | Replacement Performer |
+| Person of Argentina | Joanie O'Neill | Replacement Performer |
+| Person of Argentina | Leslie Tinnaro | Replacement Performer |
+| Person of Argentina | Martie Ramm | Replacement Performer |
+| Person of Argentina | Robert Heitzinger | Replacement Performer |
+| Person of Argentina | Robert Logan | Replacement Performer |
+| Person of Argentina; Che | Al De Cristo | Replacement Performer |
+| Person of Argentina; Eva Peron | Susan Cella | Replacement Performer |
+| Person of Argentina; Peron's Mistress; Peron's Mistress | Amy Niles | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Edward Strauss |
+| Music Orchestrations | Andrew Lloyd+Webber, Hershy Kay |
+| Musical Director | Jack Gaughan, Paul Gemignani, Rene Wiegert |
 | assistant musical director | Edward Strauss |
 | composer | Andrew Lloyd+Webber |
 | musical director | Rene Wiegert |
@@ -743,6 +1162,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Larry Fuller |
+| Director | Harold Prince |
 | choreographer | Larry Fuller |
 | director | Harold Prince |
 
@@ -750,6 +1171,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Tazeena Firth, Timothy O'Brien |
+| Hair Design | Richard Allen |
+| Lighting Design | David Hersey |
+| Make-Up Design | Richard Allen |
+| Projection Design | Tazeena Firth, Timothy O'Brien |
+| Scenic Design | Tazeena Firth, Timothy O'Brien |
+| Sound Design | Abe Jacob |
 | costume designer | Timothy O'Brien |
 | lighting designer | David Hersey |
 | make-up designer | Richard Allen |
@@ -759,6 +1187,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner, Serino, Coyne &amp; Nappi |
+| Casting | Joanna Merlin |
+| Company Manager | John Caruso |
+| Executive Producer | Peter Neufeld, R. Tyler Gatchell, Jr. |
+| General Manager | Howard Haines |
+| General Press Representative | Mary Bryant, Patt Dale |
+| Press Assistant | Philip Rinaldi |
+| Producer | Robert Stigwood |
 | advertising | Jon Wilner |
 | casting | Joanna Merlin |
 | company manager | John Caruso |
@@ -773,6 +1209,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Andrew Cadiff, Carlos Gorbea, John David Wilder, Kenneth Urmston |
+| Production Stage Manager | George Martin, John Grigas |
+| Stage Manager | Beverley Randolph, Brenna Krupa, John Grigas |
 | assistant stage manager | John David Wilder |
 | production stage manager | George Martin |
 | stage manager | Beverley Randolph |
@@ -785,6 +1224,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Tim Rice |
+| Dance Captain | Carlos Gorbea, Kenneth Urmston |
+| Furs | Ben Kahn Furs |
+| Lyrics | Tim Rice |
+| Music | Andrew Lloyd+Webber |
+| Music Contractor | Paul Gemignani |
+| Music Preparation | Al Miller, Chelsea Music Services, Inc., Mathilde Pincus |
+| Photographer | Martha Swope |
+| Produced in Association With | David Land |
+| Production Assistant | Wiley Hausam |
 | assistant to mr. allen | Esther Teller |
 | assistant to mr. haines | Nina Skriloff |
 | assistant to mr. jacob | Larry Spurgeon |
@@ -840,16 +1289,13 @@ Eva appears at a church to take the sacrament in front of her adoring supporters
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

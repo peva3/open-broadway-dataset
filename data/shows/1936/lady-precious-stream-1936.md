@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-01-27"
-  closing: null
+  closing: "1936-04-01"
 counts:
   previews: null
   performances: 105
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1936-01-27"
-      end: null
+      end: "1936-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -184,6 +184,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Minister of Foreign Affairs; Suitor"
+      performer: "Will Claire"
+      person_id: "109935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Mu; Su, The Dragon General"
+      performer: "Henry Morrell"
+      person_id: "46289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kiang Hai; Suitor"
+      performer: "Preston Tuttle"
+      person_id: "90394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid to the Princess; Precious' Maid"
+      performer: "Sally Fitzpatrick"
+      person_id: "97919"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,12 +220,23 @@ people:
       role: "director (staging)"
       name: "Hsiung"
       person_id: "25791"
+    - department: "direction"
+      role: "Staging"
+      name: "Dr. Hsiung"
+      person_id: "pbp-drhsiung"
     - department: "design"
       role: "costume designer"
       name: "Mei Lan Fang"
       person_id: "77989"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mei Lan Fang"
+      person_id: "77989"
   producers:
     - role: "producer"
+      name: "Morris Gest"
+      person_id: "81857"
+    - role: "Producer"
       name: "Morris Gest"
       person_id: "81857"
   crew: []
@@ -236,7 +275,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -258,7 +296,7 @@ sources:
 
 # Lady Precious Stream
 
-*Unknown · opened 27 January 1936 at the Booth Theatre (Broadway), New York*
+*Unknown · opened 27 January 1936 at the Booth Theatre, New York*
 
 ## Run
 
@@ -266,12 +304,13 @@ sources:
 | --- | --- |
 | Opened | 1936-01-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-04-01 |
 | Performances | 105 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -282,15 +321,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Executioner | Gilbert Ralston |
+| General Mu; Su, The Dragon General | Henry Morrell |
 | Golden Stream | Helen Kimm |
 | His Excellency Wang Yun, The Prime Minister | Clarence Derwent |
 | Honorable Reader | Mai Mai Sze |
 | Hsieh Ping-Kuei | Bramwell Fletcher |
+| Kiang Hai; Suitor | Preston Tuttle |
 | Ma Ta | Albert Whitley |
 | Madam Wang | Molly Pearson |
 | Maid to the Princess | Joan Adrian |
 | Maid to the Princess | Joan Miller |
 | Maid to the Princess | Lilian Dushell |
+| Maid to the Princess; Precious' Maid | Sally Fitzpatrick |
 | Precious Stream | Helen Chandler |
 | Precious' Maid | Sally Fitzpatrick |
 | Property Man | Jesse Wynne |
@@ -301,6 +343,7 @@ No pre-Broadway engagement recorded.
 | Suitor | Harry Selby |
 | Suitor | Preston Tuttle |
 | The Minister of Foreign Affairs | Will Claire |
+| The Minister of Foreign Affairs; Suitor | Will Claire |
 | The Princess of the Western Regions | Natalie Schafer |
 | Wei, The Tiger General | Detmar Poppen |
 
@@ -310,6 +353,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -318,18 +365,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Dr. Hsiung |
 | director (staging) | Hsiung |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mei Lan Fang |
 | costume designer | Mei Lan Fang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Morris Gest |
 | producer | Morris Gest |
 
 ## Stage Crew
@@ -344,6 +394,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | S I Hsiung |
 | playwright | S I Hsiung |
 
 ## Box Office
@@ -364,7 +415,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

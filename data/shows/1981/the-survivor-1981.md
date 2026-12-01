@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-02-26"
   opening: "1981-03-03"
   closing: "1981-03-08"
 counts:
-  previews: null
+  previews: 16
   performances: 8
   intermissions: 0
 runtime_minutes: null
@@ -170,7 +170,101 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Escapee; Lutek's Father; Stash"
+      performer: "Richard M Davidson"
+      person_id: "92937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jewish Collaborator; Polish Blackmailer; Rudy's Father"
+      performer: "Ralph Drischell"
+      person_id: "91046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Halina"
+      performer: "Anne Lange"
+      person_id: "5852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sevek's Moèer"
+      performer: "Nada Rowand"
+      person_id: "83288"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jacek"
+      performer: "Joseph Adams"
+      person_id: "59378"
+      covers: null
+      start: null
+      end: null
+    - character: "Aron"
+      performer: "Richard M Davidson"
+      person_id: "92937"
+      covers: null
+      start: null
+      end: null
+    - character: "Lutek's Mother; Rudy's Mother; Sevek's Moèer"
+      performer: "Joan de Marrais"
+      person_id: "56066"
+      covers: null
+      start: null
+      end: null
+    - character: "Markowsky"
+      performer: "Ralph Drischell"
+      person_id: "91046"
+      covers: null
+      start: null
+      end: null
+    - character: "Escapee"
+      performer: "Richard Greene"
+      person_id: "92777"
+      covers: null
+      start: null
+      end: null
+    - character: "Rudy"
+      performer: "Željko Ivanek"
+      person_id: "112675"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandma Masha"
+      performer: "Ruth S Klinger"
+      person_id: "97397"
+      covers: null
+      start: null
+      end: null
+    - character: "Lutek; Sevek; Yankele"
+      performer: "Jeffrey Marcus"
+      person_id: "54330"
+      covers: null
+      start: null
+      end: null
+    - character: "Halina; Hela"
+      performer: "Wendy Rosenberg"
+      person_id: "109710"
+      covers: null
+      start: null
+      end: null
+    - character: "Zlatke"
+      performer: "Nada Rowand"
+      person_id: "83288"
+      covers: null
+      start: null
+      end: null
+    - character: "Jewish Collaborator; Lutek's Father; Polish Blackmailer; Rudy's Father; Stash"
+      performer: "Hal Sherman"
+      person_id: "42937"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -178,8 +272,20 @@ people:
       role: "composer (incidental music)"
       name: "Gary William Friedman"
       person_id: "37785"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Gary William Friedman"
+      person_id: "37785"
     - department: "direction"
       role: "assistant director"
+      name: "Robert Caprio"
+      person_id: "93848"
+    - department: "direction"
+      role: "Director"
+      name: "Craig Anderson"
+      person_id: "19949"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Robert Caprio"
       person_id: "93848"
     - department: "design"
@@ -198,6 +304,22 @@ people:
       role: "scenic designer"
       name: "Steven Rubin"
       person_id: "101702"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Steven Rubin"
+      person_id: "101702"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jan Nebozenko"
+      person_id: "52422"
   producers:
     - role: "associate producer"
       name: "Buddy Bloom"
@@ -205,11 +327,26 @@ people:
     - role: "producer"
       name: "Stafford Productions"
       person_id: "100772"
+    - role: "Producer"
+      name: "Craig Anderson"
+      person_id: "19949"
+    - role: "Producer"
+      name: "Stafford Productions"
+      person_id: "100772"
+    - role: "Associate Producer"
+      name: "Buddy Bloom"
+      person_id: "13405"
   crew:
     - role: "production stage manager"
       name: "Louis D Pietig"
       person_id: "69034"
     - role: "stage manager"
+      name: "Shari Genser"
+      person_id: "99505"
+    - role: "Production Stage Manager"
+      name: "Louis D Pietig"
+      person_id: "69034"
+    - role: "Stage Manager"
       name: "Shari Genser"
       person_id: "99505"
   orchestra: []
@@ -243,12 +380,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -274,7 +408,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1981-03-03 |
-| Previewed from | — |
+| Previewed from | 1980-02-26 |
+| Previews | 16 |
 | Closed | 1981-03-08 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -292,12 +427,15 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Aron | Len Gochman |
 | Escapee | Richard M Davidson |
+| Escapee; Lutek's Father; Stash | Richard M Davidson |
 | Grandma Masha | Lilia Skala |
 | Halina | Ann Lange |
+| Halina | Anne Lange |
 | Hela | Wendy Rosenberg |
 | Hela | Loren Brown |
 | Jacek | David Marshall Grant |
 | Jewish Collaborator | Ralph Drischell |
+| Jewish Collaborator; Polish Blackmailer; Rudy's Father | Ralph Drischell |
 | Lutek | Joseph Adams |
 | Lutek's Mother | Joan de Marrais |
 | Lutek's Mother | Rochelle Parker |
@@ -306,6 +444,7 @@ No pre-Broadway engagement recorded.
 | Rudy | Lonny Price |
 | Rudy's Mother | Ruth S Klinger |
 | Sevek | Mark Bendo |
+| Sevek's Moèer | Nada Rowand |
 | Unnamed role | Nada Rowand |
 | Yankele | Željko Ivanek |
 | Yankele | Jeff Marcus |
@@ -315,24 +454,47 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aron | Richard M Davidson | Understudy/Swing |
+| Escapee | Richard Greene | Understudy/Swing |
+| Grandma Masha | Ruth S Klinger | Understudy/Swing |
+| Halina; Hela | Wendy Rosenberg | Understudy/Swing |
+| Jacek | Joseph Adams | Understudy/Swing |
+| Jewish Collaborator; Lutek's Father; Polish Blackmailer; Rudy's Father; Stash | Hal Sherman | Understudy/Swing |
+| Lutek's Mother; Rudy's Mother; Sevek's Moèer | Joan de Marrais | Understudy/Swing |
+| Lutek; Sevek; Yankele | Jeffrey Marcus | Understudy/Swing |
+| Markowsky | Ralph Drischell | Understudy/Swing |
+| Rudy | Željko Ivanek | Understudy/Swing |
+| Zlatke | Nada Rowand | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Gary William Friedman |
 | composer (incidental music) | Gary William Friedman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Robert Caprio |
+| Director | Craig Anderson |
 | assistant director | Robert Caprio |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bill Walker |
+| Lighting Design | John Gleason |
+| Scenic Design | Steven Rubin |
+| Sound Design | Jan Nebozenko |
 | costume designer | Bill Walker |
 | lighting designer | John Gleason |
 | scenic designer | Steven Rubin |
@@ -342,6 +504,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Buddy Bloom |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Harold Sogard |
+| General Manager | Harris Goldman |
+| General Press Representative | Bill Evans, Howard Atlee |
+| Producer | Craig Anderson, Stafford Productions |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Buddy Bloom |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -354,6 +523,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Louis D Pietig |
+| Stage Manager | Shari Genser |
 | production stage manager | Louis D Pietig |
 | stage manager | Shari Genser |
 
@@ -365,6 +536,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the book by | Jack Eisner |
+| Musical Coordinator | Earl Shendell |
+| Originally Produced in New York City in May 1980 at | St. Clement's Church |
+| Writer | Susan Nanus |
 | musical coordinator | Earl Shendell |
 | playwright | Susan Nanus |
 
@@ -386,8 +561,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -395,7 +568,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

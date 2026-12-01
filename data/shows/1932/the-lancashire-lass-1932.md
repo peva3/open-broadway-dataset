@@ -157,7 +157,14 @@ people:
       role: "director (staging)"
       name: "Walter Hartwig"
       person_id: "109098"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Walter Hartwig"
+      person_id: "109098"
+  producers:
+    - role: "Producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
   crew: []
   orchestra: []
   replacements: []
@@ -224,6 +231,7 @@ sources:
 | --- | --- |
 | Opened | 1932-12-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -263,6 +271,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -271,6 +283,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Walter Hartwig |
 | director (staging) | Walter Hartwig |
 
 ## Design
@@ -279,7 +292,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Walter Hartwig |
 
 ## Stage Crew
 
@@ -293,6 +308,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henry J Byron |
 | playwright | Henry J Byron |
 
 ## Box Office

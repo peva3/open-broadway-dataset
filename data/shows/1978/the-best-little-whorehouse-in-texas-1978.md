@@ -261,7 +261,348 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Gil Rogers"
+      person_id: "40448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry L King"
+      person_id: "64735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Fannie Flagg"
+      person_id: "pbp-fannieflagg"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Candace Tovar"
+      person_id: "14124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bobbi Jo Lathan"
+      person_id: "12198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anita Morris"
+      person_id: "5144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edwina Lewis"
+      person_id: "28616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farmer; Melvin P. Thorpe"
+      performer: "Clinton Allmon"
+      person_id: "19151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tina Johnson"
+      person_id: "105130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angelette Imogene Charlene; Dawn; Girl"
+      performer: "Lisa Brown"
+      person_id: "67964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Monica Tiller"
+      person_id: "81669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rebecca Seay"
+      person_id: "91897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Lynch"
+      person_id: "83533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Newton"
+      person_id: "58236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cheryl Ebarb"
+      person_id: "17498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "C. J. Scruggs; Chip Brewster; Governor; Traveling Salesman"
+      performer: "Jay Garner"
+      person_id: "53274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick Hamilton"
+      person_id: "87189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Avera"
+      person_id: "105283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor Rufus Poindexter; Senator Wingwoah"
+      performer: "J Frank Lucas"
+      person_id: "49430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doatsey Mae; Girl; Melvin Thorpe Singer; Reporter #1"
+      performer: "Susan Mansur"
+      person_id: "102140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barbara Marineau"
+      person_id: "8309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carol Hall"
+      person_id: "14731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Beau Allen"
+      person_id: "8936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ginger; Girl"
+      performer: "Louise Quick"
+      person_id: "69585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Dogette; Aggie #7; Shy Kid"
+      performer: "Gerry Burkhardt"
+      person_id: "40102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Dogette; Aggie #11; Choir; Cowboy; Governor's Aide; Photographer"
+      performer: "Jay Bursky"
+      person_id: "53254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aggie #12; Aggie Specialty Dancer; Cameraman; Stage Manager"
+      performer: "Tom Cashin"
+      person_id: "105325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angelette; Girl; Taddy Jo; Townsperson"
+      performer: "Carol Chambers"
+      person_id: "14684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angelette; Choir; Melvin Thorpe Singer; Ruby Rae"
+      performer: "Becky Ann Baker"
+      person_id: "8971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slick Dude; Soundman; Ukranian Placekicker - Aggie #1"
+      performer: "K C Kelly"
+      person_id: "61644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aggie #77; Cowboy; Leroy Sliney; Melvin Thorpe Singer; Townsperson"
+      performer: "Bradley Clayton King"
+      person_id: "12608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angelette; Girl; Linda Lou"
+      performer: "Donna King"
+      person_id: "24454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angelette; Beatrice; Choir; Melvin Thorpe Singer"
+      performer: "Jan Merchant"
+      person_id: "52413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Wulla Jean; Townsperson"
+      performer: "Edna Milton"
+      person_id: "27509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alternate Dancer"
+      performer: "Gina Ramsel"
+      person_id: "40599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aggie #17; Choir; Melvin Thorpe Singer; Photographer; Townsperson"
+      performer: "James Rich"
+      person_id: "52088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir; Eloise; Melvin Thorpe Singer; Townsperson"
+      performer: "Marta Sanders"
+      person_id: "75032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Dogette; Aggie #71; Cowboy; Photographer; Reporter #3"
+      performer: "Michael Scott"
+      person_id: "79152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Dogette; Aggie #21; Cowboy; Photographer; Reporter #2"
+      performer: "Paul Ukena Jr."
+      person_id: "88056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angelette; Durla; Girl"
+      performer: "Debra Zalkind"
+      person_id: "22752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jerry Yoder"
+      person_id: "55055"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Shy"
+      performer: "Lisa Brown"
+      person_id: "67964"
+      covers: null
+      start: null
+      end: null
+    - character: "C. J. Scruggs; Governor; Mayor Rufus Poindexter; Senator Wingwoah"
+      performer: "Don Crabtree"
+      person_id: "23931"
+      covers: null
+      start: null
+      end: null
+    - character: "Jewel"
+      performer: "Edwina Lewis"
+      person_id: "28616"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheriff Ed Earl Dodd"
+      performer: "J Frank Lucas"
+      person_id: "49430"
+      covers: null
+      start: null
+      end: null
+    - character: "Mona Stangley"
+      performer: "Susan Mansur"
+      person_id: "102140"
+      covers: null
+      start: null
+      end: null
+    - character: "Doatsey Mae"
+      performer: "Jan Merchant"
+      person_id: "52413"
+      covers: null
+      start: null
+      end: null
+    - character: "Amber; Ginger"
+      performer: "Gina Ramsel"
+      person_id: "40599"
+      covers: null
+      start: null
+      end: null
+    - character: "Dawn"
+      performer: "Monica Tiller"
+      person_id: "81669"
+      covers: null
+      start: null
+      end: null
+    - character: "Edsel Mackey"
+      performer: "Paul Ukena Jr."
+      person_id: "88056"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -273,6 +614,18 @@ people:
       role: "musical supervisor"
       name: "Robert Billig"
       person_id: "93771"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Billig"
+      person_id: "93771"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Robert Billig"
+      person_id: "93771"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Robert Billig"
+      person_id: "93771"
     - department: "direction"
       role: "associate choreographer"
       name: "Thommie Walsh"
@@ -281,6 +634,18 @@ people:
       role: "choreographer"
       name: "Tommy Tune"
       person_id: "105772"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Masterson"
+      person_id: "89323"
+    - department: "direction"
+      role: "Director"
+      name: "Tommy Tune"
+      person_id: "105772"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Thommie Walsh"
+      person_id: "104833"
     - department: "design"
       role: "lighting designer"
       name: "Dennis Parichy"
@@ -293,6 +658,22 @@ people:
       role: "hair designer"
       name: "Michael Gottfried"
       person_id: "78716"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Hair Design"
+      name: "Michael Gottfried"
+      person_id: "78716"
   producers:
     - role: "producer (original producer)"
       name: "Entermedia Theatre"
@@ -300,6 +681,21 @@ people:
     - role: "producer"
       name: "Universal Pictures"
       person_id: "106438"
+    - role: "Producer"
+      name: "Universal Theatrical Group"
+      person_id: "pbp-universaltheatricalgroup"
+    - role: "Original Producer"
+      name: "Entermedia Theatre"
+      person_id: "31069"
+    - role: "Producer"
+      name: "Stevie Phillips"
+      person_id: "101738"
+    - role: "Associate Producer"
+      name: "Bonnie Champion"
+      person_id: "12406"
+    - role: "Producer"
+      name: "Danny Kreitzberg"
+      person_id: "21184"
   crew:
     - role: "assistant stage manager"
       name: "Gina Ramsel"
@@ -310,6 +706,18 @@ people:
     - role: "production stage manager"
       name: "Paul Phillips"
       person_id: "87907"
+    - role: "Production Stage Manager"
+      name: "Paul Phillips"
+      person_id: "87907"
+    - role: "Stage Manager"
+      name: "Jay Schlossberg Cohen"
+      person_id: "53349"
+    - role: "Assistant Stage Manager"
+      name: "Gina Ramsel"
+      person_id: "40599"
+    - role: "Assistant Stage Manager"
+      name: "Nancy Lynch"
+      person_id: "83533"
   orchestra:
     - instrument: "bass"
       performer: "Pinada"
@@ -327,7 +735,123 @@ people:
       performer: "Pete Blue"
       person_id: "88964"
       chair: null
-  replacements: []
+    - instrument: "Bass"
+      performer: "Jr. Pinada"
+      person_id: "pbp-jrpinada"
+      chair: null
+    - instrument: "Drums"
+      performer: "Michael Holleman"
+      person_id: "78772"
+      chair: null
+    - instrument: "Piano"
+      performer: "Pete Blue"
+      person_id: "88964"
+      chair: null
+    - instrument: "Steel Guitar"
+      performer: "Lynn Frazier"
+      person_id: "70434"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Peter Heuchling"
+      person_id: "89220"
+      character: "A Dogette; Aggie #21; Choir; Photographer; Reporter #2"
+    - role: "Replacement Performer"
+      name: "Steve McNaughton"
+      person_id: "101552"
+      character: "A Dogette; Aggie #21; Cowboy; Photographer; Reporter #2; Edsel Mackey; Narrator"
+    - role: "Replacement Performer"
+      name: "Thomas Griffith"
+      person_id: "104496"
+      character: "Aggie #12; Cameraman; Stage Manager"
+    - role: "Replacement Performer"
+      name: "Paul Ukena Jr."
+      person_id: "88056"
+      character: "Aggie #17; Choir; Melvin Thorpe Singer; Townsperson"
+    - role: "Replacement Performer"
+      name: "Stephen Bray"
+      person_id: "pbp-stephenbray"
+      character: "Aggie #17; Cowboy; Leroy Sliney; Melvin Thorpe Singer; Photographer; Townsperson"
+    - role: "Replacement Performer"
+      name: "Beau Allen"
+      person_id: "8936"
+      character: "Aggie #71; Cowboy; Reporter #3; Townsperson"
+    - role: "Replacement Performer"
+      name: "Gene O'Neill"
+      person_id: "38004"
+      character: "Aggie #77; Cowboy; Leroy Sliney; Melvin Thorpe Singer; Townsperson"
+    - role: "Replacement Performer"
+      name: "Patti D'Beck"
+      person_id: "87343"
+      character: "Alternate Dancer"
+    - role: "Replacement Performer"
+      name: "Monica Tiller"
+      person_id: "81669"
+      character: "Amber; Angel"
+    - role: "Replacement Performer"
+      name: "Diana Broderick"
+      person_id: "23252"
+      character: "Angelette; Choir; Eloise; Melvin Thorpe Singer; Townsperson; Ginger"
+    - role: "Replacement Performer"
+      name: "Susann Fletcher"
+      person_id: "102229"
+      character: "Angelette; Choir; Melvin Thorpe Singer; Ruby Rae"
+    - role: "Replacement Performer"
+      name: "Valerie Leigh Bixler"
+      person_id: "106608"
+      character: "Angelette; Girl; Linda Lou"
+    - role: "Replacement Performer"
+      name: "Karen Sutherland"
+      person_id: "61840"
+      character: "Angelette; Girl; Melvin Thorpe Singer; Taddy Jo; Townsperson; Dawn"
+    - role: "Replacement Performer"
+      name: "Clare Fields"
+      person_id: "18563"
+      character: "Beatrice; Choir; Melvin Thorpe Singer; Townsperson"
+    - role: "Replacement Performer"
+      name: "John Newton"
+      person_id: "58236"
+      character: "C. J. Scruggs; Mayor Rufus Poindexter; Senator Wingwoah; Sheriff Ed Earl Dodd"
+    - role: "Replacement Performer"
+      name: "Rebecca Seay"
+      person_id: "91897"
+      character: "Doatsey Mae; Shy Kid"
+    - role: "Replacement Performer"
+      name: "Becky Ann Baker"
+      person_id: "8971"
+      character: "Ginger; Mona Stangley; Shy"
+    - role: "Replacement Performer"
+      name: "Jill Cook"
+      person_id: "55375"
+      character: "Girl; Melvin Thorpe Singer; Taddy Jo; Townsperson"
+    - role: "Replacement Performer"
+      name: "Gerry Burkhardt"
+      person_id: "40102"
+      character: "Governor; Melvin P. Thorpe"
+    - role: "Replacement Performer"
+      name: "Debra Zalkind"
+      person_id: "22752"
+      character: "Miss Wulla Jean; Townsperson"
+    - role: "Replacement Performer"
+      name: "Andy Parker"
+      person_id: "pbp-andyparker"
+      character: "Photographer; A Dogette; Aggie #77; Cowboy"
+    - role: "Replacement Performer"
+      name: "Roger Berdahl"
+      person_id: "95352"
+      character: "Scandinavian Placekicker - Aggie #1; Slick Dude; Soundman; Edsel Mackey"
+    - role: "Replacement Performer"
+      name: "Don Crabtree"
+      person_id: "23931"
+      character: "Sheriff Ed Earl Dodd"
+    - role: "Replacement Performer"
+      name: "Laura Ackermann"
+      person_id: "pbp-lauraackermann"
+      character: "Swing; Dawn"
+    - role: "Replacement Performer"
+      name: "Jan Merchant"
+      person_id: "52413"
+      character: "Townsperson"
 box_office:
   source: null
   first_week: null
@@ -462,11 +986,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -502,6 +1024,7 @@ The Best Little Whorehouse in Texas is a musical with a book by Texas author Lar
 | --- | --- |
 | Opened | 1978-06-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1982-03-27 |
 | Performances | 1,584 |
 | Intermissions | 1 |
@@ -518,28 +1041,49 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Dogette | Gerry Burkhardt |
+| A Dogette; Aggie #11; Choir; Cowboy; Governor's Aide; Photographer | Jay Bursky |
+| A Dogette; Aggie #21; Cowboy; Photographer; Reporter #2 | Paul Ukena Jr. |
+| A Dogette; Aggie #71; Cowboy; Photographer; Reporter #3 | Michael Scott |
+| A Dogette; Aggie #7; Shy Kid | Gerry Burkhardt |
 | Aggie #12 | Tom Cashin |
+| Aggie #12; Aggie Specialty Dancer; Cameraman; Stage Manager | Tom Cashin |
+| Aggie #17; Choir; Melvin Thorpe Singer; Photographer; Townsperson | James Rich |
+| Aggie #77; Cowboy; Leroy Sliney; Melvin Thorpe Singer; Townsperson | Bradley Clayton King |
 | Alternate Dancer | Gena Ramsel |
+| Alternate Dancer | Gina Ramsel |
 | Alternate Dancer | Jerry Yoder |
 | Alternate Dancer | Monica Tiller |
 | Amber | Pamela Blair |
 | Angelette | Carol Chambers |
 | Angelette Imogene Charlene | Lisa Brown |
+| Angelette Imogene Charlene; Dawn; Girl | Lisa Brown |
+| Angelette; Beatrice; Choir; Melvin Thorpe Singer | Jan Merchant |
+| Angelette; Choir; Melvin Thorpe Singer; Ruby Rae | Becky Ann Baker |
+| Angelette; Durla; Girl | Debra Zalkind |
+| Angelette; Girl; Linda Lou | Donna King |
+| Angelette; Girl; Taddy Jo; Townsperson | Carol Chambers |
+| C. J. Scruggs; Chip Brewster; Governor; Traveling Salesman | Jay Garner |
 | Choir | Edwina Lewis |
+| Choir; Eloise; Melvin Thorpe Singer; Townsperson | Marta Sanders |
 | Cowboy | Jay Bursky |
 | Doatsey Mae | Susan Mansur |
+| Doatsey Mae; Girl; Melvin Thorpe Singer; Reporter #1 | Susan Mansur |
 | Edsel Mackey | Don Crabtree |
 | Ensemble/Other Roles | Donna King |
 | Ensemble/Other Roles | Edna Milton |
 | Ensemble/Other Roles | Jan Merchant |
+| Farmer; Melvin P. Thorpe | Clinton Allmon |
 | Ginger | Gina Ramsel |
 | Ginger | Louise Quick Bowen |
+| Ginger; Girl | Louise Quick |
 | Girl | Debra Zalkind |
 | Governor | Jay Garner |
 | Jewel | Delores Hall |
 | Mayor Rufus Poindexter | J Frank Lucas |
+| Mayor Rufus Poindexter; Senator Wingwoah | J Frank Lucas |
 | Melvin P. Thorpe | Clinton Allmon |
 | Melvin Thorpe Singer | Marta Sanders |
+| Miss Wulla Jean; Townsperson | Edna Milton |
 | Mona Stangley | Carlin Glynn |
 | Reporter #2 | Paul Ukena Jr. |
 | Reporter #3 | Michael Scott |
@@ -547,20 +1091,83 @@ No pre-Broadway engagement recorded.
 | Sheriff Ed Earl Dodd | Henderson Forsythe |
 | Shy | Joan Ellis |
 | Slick Dude | K C Kelly |
+| Slick Dude; Soundman; Ukranian Placekicker - Aggie #1 | K C Kelly |
 | T.V. Announcer | Larry L King |
 | Townsperson | Bradley Clayton King |
 | Townsperson | James Rich |
+| Unnamed role | Tina Johnson |
+| Unnamed role | Tom Avera |
+| Unnamed role | Bobbi Jo Lathan |
+| Unnamed role | Candace Tovar |
+| Unnamed role | Carol Hall |
+| Unnamed role | Cheryl Ebarb |
+| Unnamed role | Edwina Lewis |
+| Unnamed role | Gil Rogers |
+| Unnamed role | Anita Morris |
+| Unnamed role | Jerry Yoder |
+| Unnamed role | John Newton |
+| Unnamed role | Larry L King |
+| Unnamed role | Monica Tiller |
+| Unnamed role | Barbara Marineau |
+| Unnamed role | Nancy Lynch |
+| Unnamed role | Patrick Hamilton |
+| Unnamed role | Beau Allen |
+| Unnamed role | Rebecca Seay |
+| Unnamed role | Fannie Flagg |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amber; Ginger | Gina Ramsel | Understudy/Swing |
+| C. J. Scruggs; Governor; Mayor Rufus Poindexter; Senator Wingwoah | Don Crabtree | Understudy/Swing |
+| Dawn | Monica Tiller | Understudy/Swing |
+| Doatsey Mae | Jan Merchant | Understudy/Swing |
+| Edsel Mackey | Paul Ukena Jr. | Understudy/Swing |
+| Jewel | Edwina Lewis | Understudy/Swing |
+| Mona Stangley | Susan Mansur | Understudy/Swing |
+| Sheriff Ed Earl Dodd | J Frank Lucas | Understudy/Swing |
+| Shy | Lisa Brown | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Dogette; Aggie #21; Choir; Photographer; Reporter #2 | Peter Heuchling | Replacement Performer |
+| A Dogette; Aggie #21; Cowboy; Photographer; Reporter #2; Edsel Mackey; Narrator | Steve McNaughton | Replacement Performer |
+| Aggie #12; Cameraman; Stage Manager | Thomas Griffith | Replacement Performer |
+| Aggie #17; Choir; Melvin Thorpe Singer; Townsperson | Paul Ukena Jr. | Replacement Performer |
+| Aggie #17; Cowboy; Leroy Sliney; Melvin Thorpe Singer; Photographer; Townsperson | Stephen Bray | Replacement Performer |
+| Aggie #71; Cowboy; Reporter #3; Townsperson | Beau Allen | Replacement Performer |
+| Aggie #77; Cowboy; Leroy Sliney; Melvin Thorpe Singer; Townsperson | Gene O'Neill | Replacement Performer |
+| Alternate Dancer | Patti D'Beck | Replacement Performer |
+| Amber; Angel | Monica Tiller | Replacement Performer |
+| Angelette; Choir; Eloise; Melvin Thorpe Singer; Townsperson; Ginger | Diana Broderick | Replacement Performer |
+| Angelette; Choir; Melvin Thorpe Singer; Ruby Rae | Susann Fletcher | Replacement Performer |
+| Angelette; Girl; Linda Lou | Valerie Leigh Bixler | Replacement Performer |
+| Angelette; Girl; Melvin Thorpe Singer; Taddy Jo; Townsperson; Dawn | Karen Sutherland | Replacement Performer |
+| Beatrice; Choir; Melvin Thorpe Singer; Townsperson | Clare Fields | Replacement Performer |
+| C. J. Scruggs; Mayor Rufus Poindexter; Senator Wingwoah; Sheriff Ed Earl Dodd | John Newton | Replacement Performer |
+| Doatsey Mae; Shy Kid | Rebecca Seay | Replacement Performer |
+| Ginger; Mona Stangley; Shy | Becky Ann Baker | Replacement Performer |
+| Girl; Melvin Thorpe Singer; Taddy Jo; Townsperson | Jill Cook | Replacement Performer |
+| Governor; Melvin P. Thorpe | Gerry Burkhardt | Replacement Performer |
+| Miss Wulla Jean; Townsperson | Debra Zalkind | Replacement Performer |
+| Photographer; A Dogette; Aggie #77; Cowboy | Andy Parker | Replacement Performer |
+| Scandinavian Placekicker - Aggie #1; Slick Dude; Soundman; Edsel Mackey | Roger Berdahl | Replacement Performer |
+| Sheriff Ed Earl Dodd | Don Crabtree | Replacement Performer |
+| Swing; Dawn | Laura Ackermann | Replacement Performer |
+| Townsperson | Jan Merchant | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Robert Billig |
+| Musical Supervisor | Robert Billig |
+| Vocal Arrangements | Robert Billig |
 | lyricist | Carol Hall |
 | musical supervisor | Robert Billig |
 
@@ -568,6 +1175,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Thommie Walsh |
+| Director | Peter Masterson, Tommy Tune |
 | associate choreographer | Thommie Walsh |
 | choreographer | Tommy Tune |
 
@@ -575,6 +1184,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Hair Design | Michael Gottfried |
+| Lighting Design | Dennis Parichy |
+| Scenic Design | Marjorie Kellogg |
 | hair designer | Michael Gottfried |
 | lighting designer | Dennis Parichy |
 | scenic designer | Marjorie Kellogg |
@@ -583,6 +1196,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate Producer | Bonnie Champion |
+| Company Manager | Leonard A Mulhern, Malcolm Allen |
+| General Manager | Jack Schlissel, Jay Kingwill |
+| General Press Representative | Jeffrey Richards |
+| Original Producer | Entermedia Theatre |
+| Press Representative | Warren Knowlton |
+| Producer | Danny Kreitzberg, Stevie Phillips, Universal Theatrical Group |
 | advertising | Ash  LeDonne |
 | company manager | Leonard A Mulhern |
 | general manager | Jack Schlissel |
@@ -595,6 +1216,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Gina Ramsel, Nancy Lynch |
+| Production Stage Manager | Paul Phillips |
+| Stage Manager | Jay Schlossberg Cohen |
 | assistant stage manager | Gina Ramsel |
 | production stage manager | Paul Phillips |
 | stage manager | Jay Schlossberg Cohen |
@@ -603,6 +1227,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Jr. Pinada |
+| Drums | Michael Holleman |
+| Piano | Pete Blue |
+| Steel Guitar | Lynn Frazier |
 | bass | Pinada |
 | drums | Michael Holleman |
 | piano | Pete Blue |
@@ -612,6 +1240,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Band | Rio Grande Band |
+| Band Member | Chuck Zeuren, Harvey Shapiro, Marty Laster, Racine Romaguera |
+| Book | Larry L King, Peter Masterson |
+| Fiddle | Ernie Reed |
+| Lyrics | Carol Hall |
+| Music | Carol Hall |
+| Musical Numbers Staged | Tommy Tune |
+| Musician | Dave Glenn |
+| On Stage Musician | Ed Xiques, Gene Citronbaum |
+| Rio Grande Band Leader | Craig Chambers |
 | assistant to mr. parichy | Toni Goldin |
 | assistant to ms. roth | Gary Jones |
 | band member | Chuck Zeuren |
@@ -652,12 +1290,11 @@ It is the late 1970s, and a brothel has been operating outside of fictional Gilb
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-10-17"
   opening: "1978-10-30"
   closing: "1978-10-30"
 counts:
-  previews: null
+  previews: 16
   performances: 1
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1978-10-30"
       end: "1978-10-30"
@@ -121,7 +121,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Mona; Ortenzia Caviglia"
+      performer: "Meg Bussert"
+      person_id: "77939"
+      covers: null
+      start: null
+      end: null
+    - character: "C. F. Earbrass; Hamish; Harold"
+      performer: "CA Hutton"
+      person_id: "13884"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Celia; Mary Rosemarsh"
+      performer: "Rose Roffman"
+      person_id: "96217"
+      covers: null
+      start: null
+      end: null
+    - character: "Jasper Ankle; Little Henry"
+      performer: "Bill Stratton"
+      person_id: "11295"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -145,8 +169,24 @@ people:
       role: "musical director"
       name: "Martin Silvestri"
       person_id: "75365"
+    - department: "music"
+      role: "Musical Director"
+      name: "Martin Silvestri"
+      person_id: "75365"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Jeffrey Waxman"
+      person_id: "54366"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "David Aldrich"
+      person_id: "21486"
     - department: "direction"
       role: "director"
+      name: "Tony Tanner"
+      person_id: "105978"
+    - department: "direction"
+      role: "Director"
       name: "Tony Tanner"
       person_id: "105978"
     - department: "design"
@@ -157,8 +197,24 @@ people:
       role: "lighting designer"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
   producers:
     - role: "producer"
+      name: "John Wulp"
+      person_id: "58865"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Harry Rigby"
+      person_id: "44342"
+    - role: "Producer"
+      name: "Hale Matthews"
+      person_id: "42960"
+    - role: "Producer"
       name: "John Wulp"
       person_id: "58865"
   crew:
@@ -168,6 +224,12 @@ people:
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "Production Stage Manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "Assistant Stage Manager"
+      name: "Beth Prevor"
+      person_id: "10334"
   orchestra: []
   replacements: []
 box_office:
@@ -199,12 +261,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -223,19 +282,20 @@ sources:
 
 # Gorey Stories
 
-*Original production · opened 30 October 1978 at the Booth Theatre (Broadway), New York*
+*Original production · opened 30 October 1978 at the Booth Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1978-10-30 |
-| Previewed from | — |
+| Previewed from | 1978-10-17 |
+| Previews | 16 |
 | Closed | 1978-10-30 |
 | Performances | 1 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -264,12 +324,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| C. F. Earbrass; Hamish; Harold | CA Hutton | Understudy/Swing |
+| Jasper Ankle; Little Henry | Bill Stratton | Understudy/Swing |
+| Lady Celia; Mary Rosemarsh | Rose Roffman | Understudy/Swing |
+| Mona; Ortenzia Caviglia | Meg Bussert | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Jeffrey Waxman |
+| Music Orchestrations | David Aldrich |
+| Musical Director | Martin Silvestri |
 | assistant conductor | Jeffrey Waxman |
 | composer | David Aldrich |
 | lyricist | Edward Gorey |
@@ -280,12 +352,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tony Tanner |
 | director | Tony Tanner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Roger Morgan |
 | lighting designer | Roger Morgan |
 | production designer | Edward Gorey |
 
@@ -293,6 +367,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Regis Albrecht, The Entertainment Group of J. W. Thompson |
+| Company Manager | Alan Wasser |
+| General Manager | Jack Schlissel, Jay Kingwill |
+| General Press Representative | Henry Luhrman, Terry M. Lilly |
+| Press Representative | Anne Obert Weinberg |
+| Producer | Hale Matthews, Harry Rigby, John Wulp, Terry Allen Kramer |
 | advertising | J Walter Thompson |
 | company manager | Alan Wasser |
 | general manager | Jack Schlissel |
@@ -304,6 +384,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Beth Prevor |
+| Production Stage Manager | Franklin Keysar |
 | assistant stage manager | Beth Prevor |
 | production stage manager | Franklin Keysar |
 
@@ -315,6 +397,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Stephen Currens |
+| Costumes Supervised | David Murin |
+| Lyrics | David Aldrich |
+| Music | David Aldrich |
+| Originally Presented by | WPA Theatre |
+| Other | Ben Kahn Furs |
+| Photographer | Martha Swope |
+| Production Design | Edward Gorey |
+| Scenery Supervisor | Lynn Pecktal |
+| Writer | Edward Gorey |
 | bookwriter | Stephen Currens |
 | costumes supervisor | David Murin |
 | production photographer | Martha Swope |
@@ -338,8 +430,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -347,7 +437,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

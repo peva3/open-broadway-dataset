@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-10-14"
   opening: "1963-10-17"
   closing: "1963-12-28"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Majestic Theatre"
+      city: "New York"
+      start: "1963-10-17"
+      end: "1963-12-28"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Colonial Theatre"
-        city: "Boston"
-        start: "1963-10-17"
-        end: "1963-12-28"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -289,7 +289,180 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jennie Malone; Our Melissa; Shalamar"
+      performer: "Mary Martin"
+      person_id: "76066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Harem Girl; Dancing Ensemble"
+      performer: "Sally Ackerman"
+      person_id: "97876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Eunuch; Deputy; Singing Ensemble"
+      performer: "Martin Ambrose"
+      person_id: "75209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Harem Girl; Dancing Ensemble; Rita Bradley"
+      performer: "Diane Coup&eacute;"
+      person_id: "pbp-dianecoupeacute"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abe O'Shaughnessy"
+      performer: "Jack DeLon"
+      person_id: "50187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Harem Girl; A Tragic Virgin Sold into White Slavery; Stella"
+      performer: "Linda Donovan"
+      person_id: "67736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Croupier; Casey O'Harrison; Delivery Man"
+      performer: "Steve Elmore"
+      person_id: "101510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Woodsman; Frank Granada; Singing Ensemble"
+      performer: "Rico Froehlich"
+      person_id: "93389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Eunuch; Dancing Ensemble"
+      performer: "Blair Hammond"
+      person_id: "11697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Pony"
+      performer: "Misty"
+      person_id: "pbp-misty"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian Fakir; Sydney Harris; The Bear"
+      performer: "Jeremiah Morris"
+      person_id: "54706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Guardian; Dancing Ensemble; Dong Foo; Shine Boy"
+      performer: "Robert Murray"
+      person_id: "94578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy; Singing Ensemble"
+      performer: "Oran Osburn"
+      person_id: "86105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Guardian; Dancing Ensemble"
+      performer: "Adolph Sambogna"
+      person_id: "1135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Pioneer Woman; Singing Ensemble"
+      performer: "Julie Sargant"
+      person_id: "61239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "O'Conner's Wardrobe Mistress; Singing Ensemble"
+      performer: "Bernice Saunders"
+      person_id: "9768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Manager; Charlie"
+      performer: "Stan Watt"
+      person_id: "100816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregory Hyman; Sultan; The Evil Chang Lu"
+      performer: "Kirby Smith"
+      person_id: "63912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie Mae Sue; The Wicked Owner of a House of Ill Repute"
+      performer: "Elaine Swann"
+      person_id: "28931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Guardian; Dancing Ensemble; Lu Wong"
+      performer: "Gerald Teijelo"
+      person_id: "39949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Sinful Woman of Ill Repute; Singing Ensemble"
+      performer: "Sharon Vaughn"
+      person_id: "99555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fire Chief; Gentleman; Sheriff Pugsley"
+      performer: "Jay Velie"
+      person_id: "53364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James O'Conner; Omar; Randolph of the Royal Mounted"
+      performer: "George D Wallace"
+      person_id: "38568"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Christopher Lawrence Cromwell; James O'Conner; Omar; Randolph of the Royal Mounted"
+      performer: "Jon Cypher"
+      person_id: "59020"
+      covers: null
+      start: null
+      end: null
+    - character: "Jennie Malone; Our Melissa; Shalamar"
+      performer: "Christina Lind"
+      person_id: "17867"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -309,6 +482,22 @@ people:
       role: "dance music arranger"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Lesko"
+      person_id: "57977"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Trude Rittman"
+      person_id: "106238"
     - department: "direction"
       role: "choreographer"
       name: "Matt Mattox"
@@ -317,12 +506,32 @@ people:
       role: "director"
       name: "Vincent J Donehue"
       person_id: "107437"
+    - department: "direction"
+      role: "Director"
+      name: "Vincent J Donehue"
+      person_id: "107437"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Matt Mattox"
+      person_id: "76606"
     - department: "design"
       role: "scenic designer"
       name: "George Jenkins"
       person_id: "38939"
     - department: "design"
       role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Design"
       name: "Jean Rosenthal"
       person_id: "53730"
   producers:
@@ -332,6 +541,12 @@ people:
     - role: "producer"
       name: "Richard Halliday"
       person_id: "92791"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
+      name: "Richard Halliday"
+      person_id: "92791"
   crew:
     - role: "production stage manager"
       name: "Randall Brooks"
@@ -339,6 +554,18 @@ people:
     - role: "stage manager"
       name: "Richard Via"
       person_id: "93220"
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
+      name: "Steven Meyer"
+      person_id: "101689"
+    - role: "Stage Manager"
+      name: "Richard Via"
+      person_id: "93220"
+    - role: "Stage Manager"
+      name: "Paul Bertelsen"
+      person_id: "87459"
   orchestra: []
   replacements: []
 box_office:
@@ -370,19 +597,14 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -400,7 +622,7 @@ sources:
 
 # Jennie
 
-*Original musical · opened 17 October 1963 at the Colonial Theatre, Boston*
+*Original musical · opened 17 October 1963 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -412,31 +634,42 @@ The plot focuses on actors and married couple Jennie Malone and James O'Connor, 
 | Field | Value |
 | --- | --- |
 | Opened | 1963-10-17 |
-| Previewed from | — |
+| Previewed from | 1963-10-14 |
+| Previews | unknown |
 | Closed | 1963-12-28 |
 | Performances | 82 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Colonial Theatre | Boston | 1963-10-17 | 1963-12-28 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| A Croupier; Casey O'Harrison; Delivery Man | Steve Elmore |
 | A Eunuch | Martin Ambrose |
+| A Eunuch; Dancing Ensemble | Blair Hammond |
+| A Eunuch; Deputy; Singing Ensemble | Martin Ambrose |
 | A Guardian | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| A Guardian; Dancing Ensemble | Adolph Sambogna |
+| A Guardian; Dancing Ensemble; Dong Foo; Shine Boy | Robert Murray |
+| A Guardian; Dancing Ensemble; Lu Wong | Gerald Teijelo |
 | A Harem Girl | Linda Donovan |
 | A Harem Girl | Sally Ackerman |
+| A Harem Girl; A Tragic Virgin Sold into White Slavery; Stella | Linda Donovan |
+| A Harem Girl; Dancing Ensemble | Sally Ackerman |
+| A Harem Girl; Dancing Ensemble; Rita Bradley | Diane Coup&eacute; |
+| A Pioneer Woman; Singing Ensemble | Julie Sargant |
+| A Sinful Woman of Ill Repute; Singing Ensemble | Sharon Vaughn |
+| A Woodsman; Frank Granada; Singing Ensemble | Rico Froehlich |
 | Abe O'Shaughnessy | Jack De Lon |
+| Abe O'Shaughnessy | Jack DeLon |
+| Bessie Mae Sue; The Wicked Owner of a House of Ill Repute | Elaine Swann |
 | Casey O'Harrison | Stephen Elmore |
 | Charlie | Stan Watt |
 | Christopher Lawrence Cromwell | Jon Cypher |
@@ -447,14 +680,21 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancing Ensemble | Gerald Teijelo |
 | Dancing Ensemble | Mollie Sterns |
 | Deputy | Oran Osburn |
+| Deputy; Singing Ensemble | Oran Osburn |
 | Dong Foo | Robert Murray |
+| Fire Chief; Gentleman; Sheriff Pugsley | Jay Velie |
 | Flower Girl | Debbie Scott |
 | Gentleman | Jay Velie |
+| Gregory Hyman; Sultan; The Evil Chang Lu | Kirby Smith |
+| Indian Fakir; Sydney Harris; The Bear | Jeremiah Morris |
+| James O'Conner; Omar; Randolph of the Royal Mounted | George D Wallace |
 | Jennie Malone | Mary Martin |
+| Jennie Malone; Our Melissa; Shalamar | Mary Martin |
 | Kevin O'Conner | Brian Chapin |
 | Linda O'Conner | Connie Scott |
 | Lois Houser | Imelda De Martin |
 | Nellie Malone | Ethel Shutta |
+| O'Conner's Wardrobe Mistress; Singing Ensemble | Bernice Saunders |
 | Our Melissa | Christina Lind |
 | Randolph of the Royal Mounted | George D Wallace |
 | Rita Bradley | Diane Coupé |
@@ -464,22 +704,34 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Singing Ensemble | Bernice Saunders |
 | Singing Ensemble | Sharon Vaughn |
 | Singing Ensemble | "i" Sharon Vaughn |
+| Stage Manager; Charlie | Stan Watt |
 | Sydney Harris | Jeremiah Morris |
 | Teddy | Sean Peters |
 | The Evil Chang Lu | Kirby Smith |
 | The Piano Player | Woody Kessler |
+| The Pony | Misty |
 | The Wicked Owner of a House of Ill Repute | Elaine Swann |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Christopher Lawrence Cromwell; James O'Conner; Omar; Randolph of the Royal Mounted | Jon Cypher | Understudy/Swing |
+| Jennie Malone; Our Melissa; Shalamar | Christina Lind | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Philip J Lang, Robert Russell Bennett |
+| Musical Director | John Lesko |
+| Vocal Arrangements | Trude Rittman |
 | dance music arranger | Trude Rittman |
 | lyricist | Howard Dietz |
 | musical director | John Lesko |
@@ -489,6 +741,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Matt Mattox |
+| Director | Vincent J Donehue |
 | choreographer | Matt Mattox |
 | director | Vincent J Donehue |
 
@@ -496,6 +750,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | George Jenkins |
 | lighting designer | Jean Rosenthal |
 | scenic designer | George Jenkins |
 
@@ -503,6 +760,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Washer |
+| Producer | Cheryl Crawford, Richard Halliday |
 | press representative | Ben Washer |
 | producer | Richard Halliday |
 | producer (by arrangement with) | Alan J Pakula |
@@ -511,6 +770,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Randall Brooks |
+| Stage Manager | Paul Bertelsen, Richard Via, Steven Meyer |
 | production stage manager | Randall Brooks |
 | stage manager | Richard Via |
 
@@ -522,6 +783,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Arnold Schulman |
+| Dance Arrangements | Trude Rittman |
+| Lyrics | Arthur Schwartz, Howard Dietz |
+| Music | Arthur Schwartz, Howard Dietz |
+| Produced by Arrangement with | Alan J Pakula |
+| Suggested by "Laurette" | Marguerite Courtney |
 | bookwriter | Arnold Schulman |
 | costumes | Irene Sharaff |
 | source material (suggested by book) | Marguerite Courtney |
@@ -545,17 +812,14 @@ When Jennie leaves her husband the English playwright Christopher Lawrence Cromw
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

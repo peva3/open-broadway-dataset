@@ -149,6 +149,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Giltzparer"
+      performer: "Karl Malden"
+      person_id: "90527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "German Sergeant"
+      performer: "Harold Stone"
+      person_id: "43444"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,12 +171,23 @@ people:
       role: "director"
       name: "Margaret Webster"
       person_id: "72713"
+    - department: "direction"
+      role: "Director"
+      name: "Margaret Webster"
+      person_id: "72713"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
   producers:
     - role: "producer"
+      name: "Lee Sabinson"
+      person_id: "65720"
+    - role: "Producer"
       name: "Lee Sabinson"
       person_id: "65720"
   crew:
@@ -173,6 +198,15 @@ people:
       name: "Franklin Heller"
       person_id: "36174"
     - role: "assistant stage manager"
+      name: "Phillip Pine"
+      person_id: "89929"
+    - role: "General Stage Manager"
+      name: "Franklin Heller"
+      person_id: "36174"
+    - role: "Stage Manager"
+      name: "Barbara Adams"
+      person_id: "8104"
+    - role: "Assistant Stage Manager"
       name: "Phillip Pine"
       person_id: "89929"
   orchestra: []
@@ -238,6 +272,7 @@ sources:
 | --- | --- |
 | Opened | 1943-02-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-04-17 |
 | Performances | 85 |
 | Intermissions | 0 |
@@ -259,6 +294,8 @@ No pre-Broadway engagement recorded.
 | First German Soldier | Phillip Pine |
 | Generalov | Bert Freed |
 | German Sergeant | Harold J Stone |
+| German Sergeant | Harold Stone |
+| Giltzparer | Karl Malden |
 | Giltzparer | Karl Malden |
 | Huebsch | John Thomas |
 | Kirichenko | Sam Wanamaker |
@@ -277,6 +314,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -285,18 +326,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Margaret Webster |
 | director | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Leo Rose |
+| General Manager | Walter Fried |
+| Press Representative | Gerald Goode |
+| Producer | Lee Sabinson |
 | company manager | Leo Rose |
 | general manager | Walter Fried |
 | press representative | Gerald Goode |
@@ -306,6 +353,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Phillip Pine |
+| General Stage Manager | Franklin Heller |
+| Stage Manager | Barbara Adams |
 | assistant stage manager | Phillip Pine |
 | general stage manager | Franklin Heller |
 | stage manager | Barbara Adams |
@@ -318,6 +368,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Peggy Clark |
+| Production Assistant | Bily Lindenauer |
+| Source Material | Ilya Vershinin, Mikhail Ruderman |
+| Writer | Janet Stevenson, Philip Stevenson |
 | assistant to miss webster | Thelma Chandler |
 | costume supervisor | Peggy Clark |
 | playwright | Janet Stevenson |

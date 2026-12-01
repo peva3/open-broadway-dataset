@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-02-12"
   opening: "1991-02-21"
   closing: "1993-01-03"
 counts:
-  previews: null
+  previews: 11
   performances: 780
   intermissions: 0
 runtime_minutes: null
@@ -135,12 +135,169 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Lucie Arnaz"
+      person_id: "69779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Didi Conn"
+      person_id: "23560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jane Kaczmarek"
+      person_id: "pbp-janekaczmarek"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brian Markinson"
+      person_id: "pbp-brianmarkinson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bruno Kirby"
+      person_id: "pbp-brunokirby"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alan Rosenberg"
+      person_id: "1918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rosemary Harris"
+      person_id: "96280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mercedes McCambridge"
+      person_id: "78212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jane Hoffman"
+      person_id: "52617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Isa Thomas"
+      person_id: "48848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anne Jackson"
+      person_id: "5840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Chandler"
+      person_id: "21611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tim Jerome"
+      person_id: "pbp-timjerome"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steve Vinovich"
+      person_id: "101607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Benny Grant"
+      person_id: "pbp-bennygrant"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gert"
+      performer: "Leslie Ayvazian"
+      person_id: "66646"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandma Kurnitz"
+      performer: "Irene Dailey"
+      person_id: "48422"
+      covers: null
+      start: null
+      end: null
+    - character: "Arty"
+      performer: "Mike Damus"
+      person_id: "79581"
+      covers: null
+      start: null
+      end: null
+    - character: "Jay; Jay"
+      performer: "David Neipris"
+      person_id: "22096"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie; Louie"
+      performer: "David Chandler"
+      person_id: "21611"
+      covers: null
+      start: null
+      end: null
+    - character: "Bella; Gert"
+      performer: "Didi Conn"
+      person_id: "23560"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandma Kurnitz"
+      performer: "Pauline Flanagan"
+      person_id: "88248"
+      covers: null
+      start: null
+      end: null
+    - character: "Arty"
+      performer: "Justin Strock"
+      person_id: "61601"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "direction"
+      role: "Director"
       name: "Gene Saks"
       person_id: "38031"
     - department: "design"
@@ -171,12 +328,54 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Peter Eastman"
+      person_id: "89124"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Claudia Stephens"
+      person_id: "18863"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Douglas Cox"
+      person_id: "25653"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Robert J Rick"
+      person_id: "94293"
   producers:
     - role: "producer"
       name: "Emanuel Azenberg"
       person_id: "30525"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
   crew:
     - role: "stage manager"
+      name: "Jim Woolley"
+      person_id: "55595"
+    - role: "Stage Manager"
       name: "Jim Woolley"
       person_id: "55595"
   orchestra: []
@@ -774,11 +973,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -816,7 +1012,8 @@ Lost in Yonkers is a play by Neil Simon. The play won the 1991 Pulitzer Prize fo
 | Field | Value |
 | --- | --- |
 | Opened | 1991-02-21 |
-| Previewed from | — |
+| Previewed from | 1991-02-12 |
+| Previews | 11 |
 | Closed | 1993-01-03 |
 | Performances | 780 |
 | Intermissions | 0 |
@@ -847,12 +1044,40 @@ No pre-Broadway engagement recorded.
 | Jay | Jamie Marsh |
 | Louie | David Chandler |
 | Louie | Kevin Spacey |
+| Unnamed role | Steve Vinovich |
+| Unnamed role | Alan Rosenberg |
+| Unnamed role | David Chandler |
+| Unnamed role | Didi Conn |
+| Unnamed role | Isa Thomas |
+| Unnamed role | Jane Hoffman |
+| Unnamed role | Anne Jackson |
+| Unnamed role | Lucie Arnaz |
+| Unnamed role | Mercedes McCambridge |
+| Unnamed role | Rosemary Harris |
+| Unnamed role | Benny Grant |
+| Unnamed role | Brian Markinson |
+| Unnamed role | Bruno Kirby |
+| Unnamed role | Jane Kaczmarek |
+| Unnamed role | Tim Jerome |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arty | Justin Strock | Understudy/Swing |
+| Arty | Mike Damus | Understudy/Swing |
+| Bella; Gert | Didi Conn | Understudy/Swing |
+| Eddie; Louie | David Chandler | Understudy/Swing |
+| Gert | Leslie Ayvazian | Understudy/Swing |
+| Grandma Kurnitz | Irene Dailey | Understudy/Swing |
+| Grandma Kurnitz | Pauline Flanagan | Understudy/Swing |
+| Jay; Jay | David Neipris | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -862,12 +1087,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gene Saks |
 | director | Gene Saks |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Claudia Stephens, Mitchell Bloom |
+| Assistant Lighting Design | Douglas Cox |
+| Assistant Scenic Design | Peter Eastman |
+| Assistant Sound Design | Robert J Rick |
+| Costume Design | Santo Loquasto |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Thomas Morse |
 | assistant costume designer | Claudia Stephens |
 | assistant lighting designer | Douglas Cox |
 | assistant scenic designer | Peter Eastman |
@@ -880,6 +1114,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Jay Binder |
+| Company Manager | Brian Dunbar |
+| General Manager | Leonard Soloway |
+| General Press Representative | Bill Evans &amp; Associates |
+| Producer | Emanuel Azenberg |
 | advertising | Inc. Serino Coyne |
 | casting | Jay Binder |
 | company manager | Brian Dunbar |
@@ -891,6 +1131,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Jim Woolley |
 | stage manager | Jim Woolley |
 
 ## Orchestra
@@ -901,6 +1142,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Originally Performed at | Stevens Center of the North Carolina School of the Arts |
+| Production Supervisor | Peter Lawrence |
+| Writer | Neil Simon |
 | playwright | Neil Simon |
 | production supervisor | Peter Lawrence |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -947,13 +1191,9 @@ Into their collective lives returns one of Eddie and Bella's other siblings, Lou
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

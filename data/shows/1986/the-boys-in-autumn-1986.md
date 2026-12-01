@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-04-10"
   opening: "1986-04-30"
   closing: "1986-06-29"
 counts:
-  previews: null
+  previews: 21
   performances: 70
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1986-04-30"
       end: "1986-06-29"
@@ -58,7 +58,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Henry Finnegan"
+      performer: "William Cain"
+      person_id: "110345"
+      covers: null
+      start: null
+      end: null
+    - character: "Thomas Gray"
+      performer: "William Hardy"
+      person_id: "110805"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -66,8 +78,28 @@ people:
       role: "composer (incidental music)"
       name: "Bob Israel"
       person_id: "12038"
+    - department: "music"
+      role: "Incidental music orchestrated"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Bob Israel"
+      person_id: "12038"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Paul Epstein"
+      person_id: "pbp-paulepstein"
     - department: "direction"
       role: "director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Artistic Director"
       name: "Theodore Mann"
       person_id: "104166"
     - department: "design"
@@ -82,10 +114,25 @@ people:
       role: "lighting designer"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "design"
+      role: "Scenic Design"
+      name: "R Michael Miller"
+      person_id: "90719"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "Carol Klein"
@@ -93,6 +140,12 @@ people:
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
+    - role: "Production Stage Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Stage Manager"
+      name: "Carol Klein"
+      person_id: "14755"
   orchestra: []
   replacements: []
 box_office:
@@ -184,11 +237,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -209,19 +259,20 @@ sources:
 
 # The Boys in Autumn
 
-*Original play · opened 30 April 1986 at the Circle in the Square (Broadway), New York*
+*Original play · opened 30 April 1986 at the Circle in the Square Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1986-04-30 |
-| Previewed from | — |
+| Previewed from | 1986-04-10 |
+| Previews | 21 |
 | Closed | 1986-06-29 |
 | Performances | 70 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -241,24 +292,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Henry Finnegan | William Cain | Understudy/Swing |
+| Thomas Gray | William Hardy | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Bob Israel, Paul Epstein |
+| Incidental music orchestrated | William David Brohn |
 | composer (incidental music) | Bob Israel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Theodore Mann |
 | director | Theodore Mann |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Richard Nelson |
+| Scenic Design | R Michael Miller |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Richard Nelson |
 | scenic designer | "ii" Michael Miller |
@@ -267,6 +332,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Hughes / Moss Casting |
+| Circle in the Square Senior Press Agent | Merle Debuskey |
+| Company Manager | William Conn |
+| Press Representative | William Schelble |
+| Producer | Circle in the Square |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square senior press agent | Merle Debuskey |
 | company manager | William Conn |
@@ -277,6 +347,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Ritchie |
+| Stage Manager | Carol Klein |
 | production stage manager | Michael F Ritchie |
 | stage manager | Carol Klein |
 
@@ -288,6 +360,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bernard Sabath |
 | playwright | Bernard Sabath |
 
 ## Box Office
@@ -321,15 +394,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

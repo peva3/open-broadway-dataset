@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1948-06-03"
       end: "1948-06-12"
@@ -310,6 +310,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Brom \"Bones\" Van Brunt"
+      performer: "Hayes Gordon"
+      person_id: "90507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie Snodgrass (Upper Birth)"
+      performer: "Marjorie Oldroyd"
+      person_id: "74466"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -334,6 +348,22 @@ people:
       role: "lyricist"
       name: "Russell Maloney"
       person_id: "96976"
+    - department: "music"
+      role: "Orchestrations"
+      name: "George Lessner"
+      person_id: "39033"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Elie Siegmaster"
+      person_id: "29319"
     - department: "direction"
       role: "choreographer"
       name: "Anna Sokolow"
@@ -342,6 +372,18 @@ people:
       role: "director"
       name: "John O'Shaughnessy"
       person_id: "58264"
+    - department: "direction"
+      role: "Director"
+      name: "John O'Shaughnessy"
+      person_id: "58264"
+    - department: "direction"
+      role: "Director"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Anna Sokolow"
+      person_id: "5696"
     - department: "design"
       role: "costume designer"
       name: "David Ffolkes"
@@ -350,8 +392,23 @@ people:
       role: "lighting designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Ffolkes"
+      person_id: "21728"
   producers:
     - role: "producer"
+      name: "Lorraine Lester"
+      person_id: "68745"
+    - role: "Producer"
       name: "Lorraine Lester"
       person_id: "68745"
   crew: []
@@ -436,7 +493,7 @@ sources:
 
 # Sleepy Hollow
 
-*Original musical · opened 03 June 1948 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 03 June 1948 at the St. James Theatre, New York*
 
 ## Run
 
@@ -444,11 +501,12 @@ sources:
 | --- | --- |
 | Opened | 1948-06-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-06-12 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -460,8 +518,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Annie | Margery Oldroyd |
+| Annie Snodgrass (Upper Birth) | Marjorie Oldroyd |
 | Balt | Ray Drakeley |
 | Bertha | Margaret Ritter |
+| Brom "Bones" Van Brunt | Hayes Gordon |
 | Brom "Bones" Van Brunt | Hayes Gordon |
 | Chris | John Ward |
 | Conscience | Tyrone Kearney |
@@ -506,10 +566,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Orchestrations | George Lessner, Hans Spialek, Ted Royal |
+| Vocal Arrangements | Elie Siegmaster |
 | composer | George Lessner |
 | conductor | Irving Actman |
 | lyricist | Russell Maloney |
@@ -520,6 +586,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Anna Sokolow |
+| Director | John O'Shaughnessy, Marc Connelly |
 | choreographer | Anna Sokolow |
 | director | John O'Shaughnessy |
 
@@ -527,6 +595,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Ffolkes |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | David Ffolkes |
 | lighting designer | Jo Mielziner |
 
@@ -534,6 +605,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lorraine Lester |
 | producer | Lorraine Lester |
 
 ## Stage Crew
@@ -546,7 +618,14 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Lyrics | Ruth Hughes Aaron |
+| Based on a Story by | Washington Irving |
+| Book | Miriam Battista, Russell Maloney |
+| Conducted | Irving Actman |
+| Lyrics | Miriam Battista, Russell Maloney |
+| Music | George Lessner |
 
 ## Box Office
 

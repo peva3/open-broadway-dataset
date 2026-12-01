@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-12-09"
   opening: "1981-12-20"
   closing: "1985-08-11"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1981-12-20"
       end: "1985-08-11"
@@ -269,7 +269,318 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Lawrence Clayton"
+      person_id: "65270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tony Franklin"
+      person_id: "105889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hinton Battle"
+      person_id: "47080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Alan Grier"
+      person_id: "21485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Teresa Burrell"
+      person_id: "103435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Weyman Thompson"
+      person_id: "109780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roz Ryan"
+      person_id: "96688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julia McGirt"
+      person_id: "pbp-juliamcgirt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vanessa Townsell"
+      person_id: "pbp-vanessatownsell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Beaubian"
+      person_id: "102028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Linda Leilani Brown"
+      person_id: "pbp-lindaleilanibrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Deborah Burrell"
+      person_id: "22667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michelle Morris; One of \"The Stepp Sisters\""
+      performer: "Deborah Burrell"
+      person_id: "22667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brenda Pressley"
+      person_id: "12725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wellington Perkins"
+      person_id: "109653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank; Ensemble"
+      performer: "David Thomé"
+      person_id: "22343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bud Vest"
+      person_id: "13390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlene; Ensemble; One of \"Les Style\""
+      performer: "Cheryl Alexander"
+      person_id: "17487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Phylicia Rashad"
+      person_id: "89991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of \"The Stepp Sisters\"; Ensemble"
+      performer: "Vanessa Bell Calloway"
+      person_id: "pbp-vanessabellcalloway"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of \"Little Albert and the Tru-Tones\"; One of \"The Five Tuxedoes\"; One of \"The James Early Band\""
+      performer: "Charles Bernard"
+      person_id: "15973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave; Ensemble; Film Executive"
+      performer: "Paul Binotto"
+      person_id: "87462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of \"The Sweethearts\""
+      performer: "Candy Darling"
+      person_id: "14144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of \"The Sweethearts\""
+      performer: "Stephanie Eley"
+      person_id: "101133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna Burke; Ensemble"
+      performer: "Sheila Ellis"
+      person_id: "99626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of \"Les Style\"; One of \"The Stepp Sisters\""
+      performer: "Tenita Jordan"
+      person_id: "103403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Joanne; One of \"Les Style\""
+      performer: "Linda Lloyd"
+      person_id: "67784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jerry; Tiny Joe Dixon"
+      performer: "Joe Lynn"
+      person_id: "56389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of \"Little Albert and the Tru-Tones\"; One of \"The Five Tuxedoes\"; One of \"The James Early Band\""
+      performer: "Jamie Patterson"
+      person_id: "52358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of \"Little Albert and the Tru-Tones\"; One of \"The James Early Band\""
+      performer: "Wellington Perkins"
+      person_id: "109653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Film Executive; One of \"The James Early Band\""
+      performer: "Scott Plank"
+      person_id: "99039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of \"Les Style\"; One of \"The Stepp Sisters\""
+      performer: "Brenda Pressley"
+      person_id: "12725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of \"Little Albert and the Tru-Tones\"; One of \"The Five Tuxedoes\"; One of \"The James Early Band\""
+      performer: "Charles Randolph Wright"
+      person_id: "16877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mr. Morgan; One of \"The Five Tuxedoes\"; The M.C."
+      performer: "Larry Stewart"
+      person_id: "64808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Film Executive; One of \"Little Albert and the Tru-Tones\"; One of \"The Five Tuxedoes\"; One of \"The James Early Band\""
+      performer: "Weyman Thompson"
+      person_id: "109780"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Brenda Braxton"
+      person_id: "12704"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Jerry; Marty"
+      performer: "Milton Craig Nealy"
+      person_id: "80065"
+      covers: null
+      start: null
+      end: null
+    - character: "Lorrell Robinson"
+      performer: "Cheryl Alexander"
+      person_id: "17487"
+      covers: null
+      start: null
+      end: null
+    - character: "Deena Jones"
+      performer: "Phylicia Rashad"
+      person_id: "89991"
+      covers: null
+      start: null
+      end: null
+    - character: "Curtis Taylor, Jr."
+      performer: "Vondie Curtis Hall"
+      person_id: "108297"
+      covers: null
+      start: null
+      end: null
+    - character: "Effie Melody White"
+      performer: "Sheila Ellis"
+      person_id: "99626"
+      covers: null
+      start: null
+      end: null
+    - character: "C.C. White"
+      performer: "Tony Franklin"
+      person_id: "105889"
+      covers: null
+      start: null
+      end: null
+    - character: "Michelle Morris"
+      performer: "Linda Lloyd"
+      person_id: "67784"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank"
+      performer: "Scott Plank"
+      person_id: "99039"
+      covers: null
+      start: null
+      end: null
+    - character: "James Thunder Early"
+      performer: "Larry Stewart"
+      person_id: "64808"
+      covers: null
+      start: null
+      end: null
+    - character: "Wayne"
+      performer: "Weyman Thompson"
+      person_id: "109780"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -293,6 +604,26 @@ people:
       role: "musical director"
       name: "Yolanda Segovia"
       person_id: "112295"
+    - department: "music"
+      role: "Musical Director"
+      name: "Yolanda Segovia"
+      person_id: "112295"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Nicholas Cerrato"
+      person_id: "84544"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Cleavant Derricks"
+      person_id: "18944"
     - department: "direction"
       role: "assistant to the choreographers"
       name: "Geneva Burke"
@@ -305,6 +636,22 @@ people:
       role: "choreographer (co-choreographer)"
       name: "Michael Peters"
       person_id: "79062"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "Co-Choreographer"
+      name: "Michael Peters"
+      person_id: "79062"
+    - department: "direction"
+      role: "Assistant to the Choreographers"
+      name: "Karen Burke"
+      person_id: "61762"
     - department: "design"
       role: "sound designer"
       name: "Otts Munderloh"
@@ -325,7 +672,43 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Frank Krenz"
+      person_id: "35646"
+  producers:
+    - role: "Producer"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - role: "Producer"
+      name: "Bob Avian"
+      person_id: "11920"
+    - role: "Producer"
+      name: "Geffen Records"
+      person_id: "pbp-geffenrecords"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
     - role: "production stage manager"
       name: "Jeff Hamlin"
@@ -333,6 +716,15 @@ people:
     - role: "stage manager"
       name: "Zane Weiner"
       person_id: "112519"
+    - role: "Production Stage Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Stage Manager"
+      name: "Zane Weiner"
+      person_id: "112519"
+    - role: "Stage Manager"
+      name: "Frank di Filia"
+      person_id: "36119"
   orchestra:
     - instrument: "drums"
       performer: "Brian Brake"
@@ -350,7 +742,155 @@ people:
       performer: "Tinker Barfield"
       person_id: "105152"
       chair: null
-  replacements: []
+    - instrument: "Bass"
+      performer: "Tinker Barfield"
+      person_id: "105152"
+      chair: null
+    - instrument: "Drums"
+      performer: "Brian Brake"
+      person_id: "12807"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Andrew Schwartz"
+      person_id: "4794"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Peter Strode"
+      person_id: "89441"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Myles Chase"
+      person_id: "83101"
+      chair: null
+    - instrument: "Bass"
+      performer: "Luico Hopper"
+      person_id: "70104"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Wellington Perkins"
+      person_id: "109653"
+      character: "C.C. White; Mr. Morgan; The M.C."
+    - role: "Replacement Performer"
+      name: "Adriane Lenox"
+      person_id: "1188"
+      character: "Charlene; Ensemble; One of \"Les Style\"; Lorrell Robinson"
+    - role: "Replacement Performer"
+      name: "Brenda Braxton"
+      person_id: "12704"
+      character: "Charlene; One of \"Les Style\""
+    - role: "Replacement Performer"
+      name: "Tony Franklin"
+      person_id: "105889"
+      character: "Curtis Taylor, Jr.; James Thunder Early"
+    - role: "Replacement Performer"
+      name: "Richard Poole"
+      person_id: "93047"
+      character: "Dave"
+    - role: "Replacement Performer"
+      name: "Brenda Pressley"
+      person_id: "12725"
+      character: "Deena Jones; Effie Melody White; Michelle Morris"
+    - role: "Replacement Performer"
+      name: "Susan Beaubian"
+      person_id: "102028"
+      character: "Deena Jones; Lorrell Robinson; Michelle Morris"
+    - role: "Replacement Performer"
+      name: "Ethel Beatty"
+      person_id: "31941"
+      character: "Deena Jones; Michelle Morris"
+    - role: "Replacement Performer"
+      name: "Lillias White"
+      person_id: "67599"
+      character: "Effie Melody White"
+    - role: "Replacement Performer"
+      name: "Roz Ryan"
+      person_id: "96688"
+      character: "Effie Melody White"
+    - role: "Replacement Performer"
+      name: "Julia McGirt"
+      person_id: "pbp-juliamcgirt"
+      character: "Effie Melody White"
+    - role: "Replacement Performer"
+      name: "Bud Vest"
+      person_id: "13390"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Hal Miller"
+      person_id: "pbp-halmiller"
+      character: "Ensemble; Film Executive; Dave; Frank; Jerry"
+    - role: "Replacement Performer"
+      name: "David Warren+Gibson"
+      person_id: "22403"
+      character: "Ensemble; Film Executive; Frank"
+    - role: "Replacement Performer"
+      name: "Eric Riley"
+      person_id: "31233"
+      character: "Ensemble; Film Executive; One of \"Little Albert and the Tru-Tones\"; One of \"The Five Tuxedoes\"; One of \"The James Early Band\"; Wayne"
+    - role: "Replacement Performer"
+      name: "Allison Williams"
+      person_id: "pbp-allisonwilliams"
+      character: "Ensemble; Joanne; One of \"Les Style\"; Swing"
+    - role: "Replacement Performer"
+      name: "Ronald \"Smokey\" Stevens"
+      person_id: "pbp-ronaldsmokeystevens"
+      character: "Ensemble; Mr. Morgan; One of \"The Five Tuxedoes\"; The M.C.; Marty"
+    - role: "Replacement Performer"
+      name: "Mary Denise Bentley"
+      person_id: "pbp-marydenisebentley"
+      character: "Ensemble; One of \"Les Style\""
+    - role: "Replacement Performer"
+      name: "Bobby Daye"
+      person_id: "12268"
+      character: "Ensemble; One of \"Little Albert and the Tru-Tones\"; One of \"The Five Tuxedoes\"; One of \"The James Early Band\""
+    - role: "Replacement Performer"
+      name: "Barry Bruce"
+      person_id: "pbp-barrybruce"
+      character: "Ensemble; One of \"Little Albert and the Tru-Tones\"; One of \"The Five Tuxedoes\"; One of \"The James Early Band\""
+    - role: "Replacement Performer"
+      name: "Richie Abanes"
+      person_id: "pbp-richieabanes"
+      character: "Ensemble; One of \"Little Albert and the Tru-Tones\"; One of \"The Five Tuxedoes\"; One of \"The James Early Band\"; Dave"
+    - role: "Replacement Performer"
+      name: "Sean Walker"
+      person_id: "pbp-seanwalker"
+      character: "Ensemble; One of \"Little Albert and the Tru-Tones\"; One of \"The James Early Band\""
+    - role: "Replacement Performer"
+      name: "Tim Millett"
+      person_id: "pbp-timmillett"
+      character: "Ensemble; One of \"The James Early Band\""
+    - role: "Replacement Performer"
+      name: "Gina Taylor"
+      person_id: "40605"
+      character: "Ensemble; One of \"The Stepp Sisters\""
+    - role: "Replacement Performer"
+      name: "Graciela Simpson"
+      person_id: "41749"
+      character: "Ensemble; One of \"The Stepp Sisters\""
+    - role: "Replacement Performer"
+      name: "Nina Hennessey"
+      person_id: "84938"
+      character: "Ensemble; One of \"The Sweethearts\""
+    - role: "Replacement Performer"
+      name: "Frank di Filia"
+      person_id: "36119"
+      character: "Frank"
+    - role: "Replacement Performer"
+      name: "Teresa Burrell"
+      person_id: "103435"
+      character: "Lorrell Robinson"
+    - role: "Replacement Performer"
+      name: "Milton Craig Nealy"
+      person_id: "80065"
+      character: "Mr. Morgan; The M.C."
+    - role: "Replacement Performer"
+      name: "Lee Summers"
+      person_id: "65744"
+      character: "Mr. Morgan; The M.C.; Marty"
+    - role: "Replacement Performer"
+      name: "Charles Bernard"
+      person_id: "15973"
+      character: "Swing; Tiny Joe Dixon"
 box_office:
   source: null
   first_week: null
@@ -575,11 +1115,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -603,7 +1141,7 @@ sources:
 
 # Dreamgirls
 
-*Original musical · opened 20 December 1981 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 20 December 1981 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -615,12 +1153,13 @@ Staged with a mostly African-American cast and originally starring Jennifer Holl
 | Field | Value |
 | --- | --- |
 | Opened | 1981-12-20 |
-| Previewed from | — |
+| Previewed from | 1981-12-09 |
+| Previews | unknown |
 | Closed | 1985-08-11 |
 | Performances | 1,521 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -632,18 +1171,36 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | C.C. White | Obba Babatundé |
+| Charlene; Ensemble; One of "Les Style" | Cheryl Alexander |
 | Curtis Taylor, Jr. | Ben Harney |
 | Dave & The Sweethearts | Candy Darling |
+| Dave; Ensemble; Film Executive | Paul Binotto |
 | Deena Jones | Sheryl Lee Ralph |
+| Edna Burke; Ensemble | Sheila Ellis |
 | Effie Melody White | Jennifer Holliday |
 | Ensemble | David Thomé |
 | Ensemble | Frank Mastrocola |
 | Ensemble | Jamie Patterson |
 | Ensemble | Phylicia Ayers Allen |
+| Ensemble | Phylicia Rashad |
 | Ensemble | Ronald Dunham |
 | Ensemble | Scott Plank |
 | Ensemble | Sheila Ellis |
+| Ensemble; Film Executive; One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes"; One of "The James Early Band" | Weyman Thompson |
+| Ensemble; Film Executive; One of "The James Early Band" | Scott Plank |
+| Ensemble; Jerry; Tiny Joe Dixon | Joe Lynn |
+| Ensemble; Joanne; One of "Les Style" | Linda Lloyd |
+| Ensemble; Mr. Morgan; One of "The Five Tuxedoes"; The M.C. | Larry Stewart |
+| Ensemble; One of "Les Style"; One of "The Stepp Sisters" | Tenita Jordan |
+| Ensemble; One of "Les Style"; One of "The Stepp Sisters" | Brenda Pressley |
+| Ensemble; One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes"; One of "The James Early Band" | Charles Bernard |
+| Ensemble; One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes"; One of "The James Early Band" | Charles Randolph Wright |
+| Ensemble; One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes"; One of "The James Early Band" | Jamie Patterson |
+| Ensemble; One of "Little Albert and the Tru-Tones"; One of "The James Early Band" | Wellington Perkins |
+| Ensemble; One of "The Sweethearts" | Stephanie Eley |
+| Ensemble; One of "The Sweethearts" | Candy Darling |
 | Film Executive | Paul Binotto |
+| Frank; Ensemble | David Thomé |
 | James Thunder Early | Cleavant Derricks |
 | Jerry | Joe Lynn |
 | Joanne | Linda Lloyd |
@@ -651,11 +1208,13 @@ No pre-Broadway engagement recorded.
 | Lorrell Robinson | Loretta Devine |
 | M.C./Mr. Morgan | "ii" Larry Stewart |
 | Marty | Vondie Curtis Hall |
+| Michelle Morris; One of "The Stepp Sisters" | Deborah Burrell |
 | Mr. Morgan | Larry Stewart |
 | One of "Little Albert and the Tru-Tones" | Charles Randolph Wright |
 | One of "The Five Tuxedoes" | Charles Bernard |
 | One of "The Stepp Sisters" | Vanessa Bell |
 | One of "The Stepp Sisters" | Brenda Pressley |
+| One of "The Stepp Sisters"; Ensemble | Vanessa Bell Calloway |
 | One of "The Sweethearts" | Stephanie Eley |
 | Performer | Brenda Braxton |
 | Performer | Milton Craig Nealy |
@@ -664,18 +1223,86 @@ No pre-Broadway engagement recorded.
 | The Stepp Sisters | Tenita Jordan |
 | The Stepp Sisters | Deborah Burrell |
 | Tiny Joe Dixon/Jerry | "i" Joe Lynn |
+| Unnamed role | Susan Beaubian |
+| Unnamed role | Teresa Burrell |
+| Unnamed role | Tony Franklin |
+| Unnamed role | Wellington Perkins |
+| Unnamed role | Weyman Thompson |
+| Unnamed role | Brenda Pressley |
+| Unnamed role | Bud Vest |
+| Unnamed role | David Alan Grier |
+| Unnamed role | Deborah Burrell |
+| Unnamed role | Hinton Battle |
+| Unnamed role | Lawrence Clayton |
+| Unnamed role | Roz Ryan |
+| Unnamed role | Julia McGirt |
+| Unnamed role | Linda Leilani Brown |
+| Unnamed role | Vanessa Townsell |
 | Wayne | Tony Franklin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| C.C. White | Tony Franklin | Understudy/Swing |
+| Curtis Taylor, Jr. | Vondie Curtis Hall | Understudy/Swing |
+| Deena Jones | Phylicia Rashad | Understudy/Swing |
+| Effie Melody White | Sheila Ellis | Understudy/Swing |
+| Frank | Scott Plank | Understudy/Swing |
+| James Thunder Early | Larry Stewart | Understudy/Swing |
+| Lorrell Robinson | Cheryl Alexander | Understudy/Swing |
+| Michelle Morris | Linda Lloyd | Understudy/Swing |
+| Swing | Brenda Braxton | Understudy/Swing |
+| Swing; Jerry; Marty | Milton Craig Nealy | Understudy/Swing |
+| Wayne | Weyman Thompson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| C.C. White; Mr. Morgan; The M.C. | Wellington Perkins | Replacement Performer |
+| Charlene; Ensemble; One of "Les Style"; Lorrell Robinson | Adriane Lenox | Replacement Performer |
+| Charlene; One of "Les Style" | Brenda Braxton | Replacement Performer |
+| Curtis Taylor, Jr.; James Thunder Early | Tony Franklin | Replacement Performer |
+| Dave | Richard Poole | Replacement Performer |
+| Deena Jones; Effie Melody White; Michelle Morris | Brenda Pressley | Replacement Performer |
+| Deena Jones; Lorrell Robinson; Michelle Morris | Susan Beaubian | Replacement Performer |
+| Deena Jones; Michelle Morris | Ethel Beatty | Replacement Performer |
+| Effie Melody White | Lillias White | Replacement Performer |
+| Effie Melody White | Roz Ryan | Replacement Performer |
+| Effie Melody White | Julia McGirt | Replacement Performer |
+| Ensemble | Bud Vest | Replacement Performer |
+| Ensemble; Film Executive; Dave; Frank; Jerry | Hal Miller | Replacement Performer |
+| Ensemble; Film Executive; Frank | David Warren+Gibson | Replacement Performer |
+| Ensemble; Film Executive; One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes"; One of "The James Early Band"; Wayne | Eric Riley | Replacement Performer |
+| Ensemble; Joanne; One of "Les Style"; Swing | Allison Williams | Replacement Performer |
+| Ensemble; Mr. Morgan; One of "The Five Tuxedoes"; The M.C.; Marty | Ronald "Smokey" Stevens | Replacement Performer |
+| Ensemble; One of "Les Style" | Mary Denise Bentley | Replacement Performer |
+| Ensemble; One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes"; One of "The James Early Band" | Bobby Daye | Replacement Performer |
+| Ensemble; One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes"; One of "The James Early Band" | Barry Bruce | Replacement Performer |
+| Ensemble; One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes"; One of "The James Early Band"; Dave | Richie Abanes | Replacement Performer |
+| Ensemble; One of "Little Albert and the Tru-Tones"; One of "The James Early Band" | Sean Walker | Replacement Performer |
+| Ensemble; One of "The James Early Band" | Tim Millett | Replacement Performer |
+| Ensemble; One of "The Stepp Sisters" | Gina Taylor | Replacement Performer |
+| Ensemble; One of "The Stepp Sisters" | Graciela Simpson | Replacement Performer |
+| Ensemble; One of "The Sweethearts" | Nina Hennessey | Replacement Performer |
+| Frank | Frank di Filia | Replacement Performer |
+| Lorrell Robinson | Teresa Burrell | Replacement Performer |
+| Mr. Morgan; The M.C. | Milton Craig Nealy | Replacement Performer |
+| Mr. Morgan; The M.C.; Marty | Lee Summers | Replacement Performer |
+| Swing; Tiny Joe Dixon | Charles Bernard | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Nicholas Cerrato |
+| Music Orchestrations | Harold Wheeler |
+| Musical Director | Yolanda Segovia |
+| Musical Supervisor | Harold Wheeler |
+| Vocal Arrangements | Cleavant Derricks |
 | assistant conductor | Nicholas Cerrato |
 | composer | Henry Krieger |
 | musical director | Yolanda Segovia |
@@ -686,6 +1313,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Choreographers | Karen Burke |
+| Choreographer | Michael Bennett |
+| Co-Choreographer | Michael Peters |
+| Director | Michael Bennett |
 | assistant to the choreographers | Geneva Burke |
 | choreographer | Michael Bennett |
 | choreographer (co-choreographer) | Michael Peters |
@@ -694,6 +1325,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Frank Krenz |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Ted Azar |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Robin Wagner |
+| Sound Design | Otts Munderloh |
 | costume designer | Theoni V Aldredge |
 | hair designer | Ted Azar |
 | lighting designer | Tharon Musser |
@@ -704,6 +1341,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | OLAIYA |
+| Casting Consultant | Johnson Liff Associates |
+| General Manager | Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Steven C Callahan |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Diane Judge |
+| Producer | Bob Avian, Geffen Records, Michael Bennett, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Johnson Liff Associates |
@@ -715,6 +1359,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jeff Hamlin |
+| Stage Manager | Frank di Filia, Zane Weiner |
 | production stage manager | Jeff Hamlin |
 | stage manager | Zane Weiner |
 
@@ -722,6 +1368,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Luico Hopper, Tinker Barfield |
+| Drums | Brian Brake |
+| Guitars | Andrew Schwartz, Peter Strode |
+| Keyboards | Myles Chase |
 | bass | Tinker Barfield |
 | drums | Brian Brake |
 | guitars | Peter Strode |
@@ -731,6 +1381,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Tom Eyen |
+| Dance Captain | Brenda Braxton |
+| Lyrics | Tom Eyen |
+| Management Associate | Allan Williams, Jeff Capitola, Joey Parnes |
+| Music | Henry Krieger |
+| Music Contractor | Seymour Red Press |
+| Music Preparation Supervisor | Al Miller, Bob Holloway, Mathilde Pincus |
+| Technical Coordinator | Arthur P Siccardi |
 | assistant to mr. munderloh | Cynthia J Hawkins |
 | assistant to mr. wagner | Linda Hacker |
 | assistant to ms. musser | Gregg Marriner |
@@ -781,13 +1439,12 @@ Strongly determined to make his Black singers household names, Curtis transforms
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

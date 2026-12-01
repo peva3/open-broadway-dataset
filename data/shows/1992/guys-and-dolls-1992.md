@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-03-16"
   opening: "1992-04-14"
   closing: "1995-01-08"
 counts:
@@ -303,7 +303,397 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sarah Brown"
+      performer: "Josie de+Guzman"
+      person_id: "60408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leah Hocking"
+      person_id: "65494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carolyn Mignini"
+      person_id: "15048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kim Crosby"
+      person_id: "63787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Burke Moses"
+      person_id: "13499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Wopat"
+      person_id: "105682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Martin Vidnovic"
+      person_id: "75384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonathan Hadary"
+      person_id: "59144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff Brooks"
+      person_id: "54148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jamie Farr"
+      person_id: "pbp-jamiefarr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Allen"
+      person_id: "54496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Cahn"
+      person_id: "64661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Conrad McLaren"
+      person_id: "19503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leslie Castay"
+      person_id: "66665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Heather Lee"
+      person_id: "44871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mimi; Doll"
+      performer: "Denise Faye"
+      person_id: "22962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tina Marie DeLeone"
+      person_id: "105137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "JoAnn M Hunter"
+      person_id: "55798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Calvin; Guy"
+      performer: "Leslie Feagan"
+      person_id: "66682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Louisa Flaningam"
+      person_id: "69320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Rush"
+      person_id: "102177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angie the Ox; Joey Biltmore"
+      performer: "Michael Goz"
+      person_id: "78720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Brian"
+      person_id: "pbp-michaelbrian"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephen Mendillo"
+      person_id: "101346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bob Amaral"
+      person_id: "11917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rusty Charlie"
+      performer: "Timothy Shew"
+      person_id: "105103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Timothy Shew"
+      person_id: "105103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dale Hensley"
+      person_id: "20521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Scott Wise"
+      person_id: "99089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adam Grupper"
+      person_id: "783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ron Holgate"
+      person_id: "95631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Goz"
+      person_id: "78720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guy"
+      performer: "Randy A Davis"
+      person_id: "91345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guy"
+      performer: "David Elder"
+      person_id: "21698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guy"
+      performer: "Mark Esposito"
+      person_id: "74624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doll"
+      performer: "Pascale Faye"
+      person_id: "86753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doll; Havana Dance Specialty"
+      performer: "JoAnn M Hunter"
+      person_id: "55798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Kenneth Kantor"
+      person_id: "63371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doll"
+      performer: "Nancy Lemenager"
+      person_id: "83527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guy"
+      performer: "Carlos Lopez"
+      person_id: "14517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doll"
+      performer: "Greta Martin"
+      person_id: "42047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hot Box MC"
+      performer: "Stan Page"
+      person_id: "100800"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Benny Southstreet; Nathan Detroit; Nicely-Nicely Johnson"
+      performer: "Larry Cahn"
+      person_id: "64661"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Susan Misner"
+      person_id: "102150"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Calvin"
+      performer: "Steven Sofia"
+      person_id: "101712"
+      covers: null
+      start: null
+      end: null
+    - character: "Sky Masterson"
+      performer: "Robert Michael Baker"
+      person_id: "94539"
+      covers: null
+      start: null
+      end: null
+    - character: "Benny Southstreet; Harry the Horse; Nathan Detroit"
+      performer: "Jeff Brooks"
+      person_id: "54148"
+      covers: null
+      start: null
+      end: null
+    - character: "Agatha; Miss Adelaide"
+      performer: "Victoria Clark"
+      person_id: "107276"
+      covers: null
+      start: null
+      end: null
+    - character: "Mimi"
+      performer: "Tina Marie DeLeone"
+      person_id: "105137"
+      covers: null
+      start: null
+      end: null
+    - character: "Agatha"
+      performer: "Denise Faye"
+      person_id: "22962"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry the Horse"
+      performer: "Leslie Feagan"
+      person_id: "66682"
+      covers: null
+      start: null
+      end: null
+    - character: "General Matilda B. Cartwright"
+      performer: "Eleanor Glockner"
+      person_id: "29054"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Jule"
+      performer: "Michael Goz"
+      person_id: "78720"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Brannigan"
+      performer: "Kenneth Kantor"
+      person_id: "63371"
+      covers: null
+      start: null
+      end: null
+    - character: "Martha"
+      performer: "Nancy Lemenager"
+      person_id: "83527"
+      covers: null
+      start: null
+      end: null
+    - character: "Arvide Abernathy"
+      performer: "Stan Page"
+      person_id: "100800"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Brannigan; Nicely-Nicely Johnson"
+      performer: "Timothy Shew"
+      person_id: "105103"
+      covers: null
+      start: null
+      end: null
+    - character: "Rusty Charlie"
+      performer: "Scott Wise"
+      person_id: "99089"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -323,6 +713,46 @@ people:
       role: "dance music"
       name: "Mark Hummel"
       person_id: "74669"
+    - department: "music"
+      role: "Conductor"
+      name: "Edward Strauss"
+      person_id: "28320"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Lawrence Yurman"
+      person_id: "65415"
+    - department: "music"
+      role: "Conductor"
+      name: "Lawrence Yurman"
+      person_id: "65415"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Steven Tyler"
+      person_id: "101724"
+    - department: "music"
+      role: "Dance Music"
+      name: "Mark Hummel"
+      person_id: "74669"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "George Bassman"
+      person_id: "38349"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "\"The Crapshooters' Dance\" Orchestrator"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Edward Strauss"
+      person_id: "28320"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Chadman"
@@ -337,6 +767,18 @@ people:
       person_id: "67755"
     - department: "direction"
       role: "assistant director"
+      name: "Lori Steinberg"
+      person_id: "68654"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Christopher Chadman"
+      person_id: "18039"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Lori Steinberg"
       person_id: "68654"
     - department: "design"
@@ -383,6 +825,50 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Stephan Olson"
+      person_id: "101110"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sue Gandy"
+      person_id: "101923"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael Lincoln"
+      person_id: "78902"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ann Waugh"
+      person_id: "5457"
+    - department: "design"
+      role: "Assistant to Lighting Designer"
+      name: "Bob Jared"
+      person_id: "12040"
+    - department: "design"
+      role: "Assistant to Hair Designer"
+      name: "Linda Rice"
+      person_id: "67813"
   producers:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -393,6 +879,33 @@ people:
     - role: "associate producer"
       name: "Playhouse Square Center"
       person_id: "90251"
+    - role: "Executive Producer"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "TV Asahi"
+      person_id: "102914"
+    - role: "Producer"
+      name: "Kardana Productions"
+      person_id: "61744"
+    - role: "Producer, Kardana Productions"
+      name: "John N. Hart Jr."
+      person_id: "58220"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Associate Producer"
+      name: "Playhouse Square Center"
+      person_id: "90251"
+    - role: "Associate Producer"
+      name: "David B. Brode"
+      person_id: "pbp-davidbbrode"
   crew:
     - role: "stage manager"
       name: "Clifford Schwartz"
@@ -406,8 +919,199 @@ people:
     - role: "production stage manager"
       name: "Steven Beckler"
       person_id: "101619"
-  orchestra: []
-  replacements: []
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Production Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Stage Manager"
+      name: "Clifford Schwartz"
+      person_id: "19112"
+    - role: "Assistant Stage Manager"
+      name: "Joe Deer"
+      person_id: "56291"
+    - role: "First Assistant Stage Manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "Production Stage Manager"
+      name: "Clifford Schwartz"
+      person_id: "19112"
+    - role: "Stage Manager"
+      name: "Debora F Porazzi"
+      person_id: "22654"
+    - role: "Assistant Stage Manager"
+      name: "David O'Brien"
+      person_id: "22110"
+    - role: "Assistant Stage Manager"
+      name: "Terrence J Witter"
+      person_id: "103490"
+  orchestra:
+    - instrument: "Violin"
+      performer: "Melanie Baker"
+      person_id: "pbp-melaniebaker"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Edward Salkin"
+      person_id: "28268"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Heather Lee"
+      person_id: "44871"
+      character: "Agatha; General Matilda B. Cartwright; Miss Adelaide"
+    - role: "Replacement Performer"
+      name: "Leah Hocking"
+      person_id: "65494"
+      character: "Agatha; General Matilda B. Cartwright; Miss Adelaide; Sarah Brown"
+    - role: "Replacement Performer"
+      name: "Marni Nelson"
+      person_id: "pbp-marninelson"
+      character: "Agatha; Martha; Sarah Brown"
+    - role: "Replacement Performer"
+      name: "Kim Crosby"
+      person_id: "63787"
+      character: "Agatha; Sarah Brown"
+    - role: "Replacement Performer"
+      name: "Leslie Feagan"
+      person_id: "66682"
+      character: "Arvide Abernathy"
+    - role: "Replacement Performer"
+      name: "Michael Berresse"
+      person_id: "78466"
+      character: "Crap Shooter Specialty"
+    - role: "Replacement Performer"
+      name: "Darren Lee"
+      person_id: "21328"
+      character: "Crap Shooter Specialty; Guy"
+    - role: "Replacement Performer"
+      name: "Kirk Ryder"
+      person_id: "pbp-kirkryder"
+      character: "Crap Shooter Specialty; Guy; Swing; Calvin"
+    - role: "Replacement Performer"
+      name: "Jerome Vivona"
+      person_id: "54859"
+      character: "Dancer; Guy; Hot Box MC"
+    - role: "Replacement Performer"
+      name: "Susan Misner"
+      person_id: "102150"
+      character: "Doll"
+    - role: "Replacement Performer"
+      name: "Jennifer Lamberts"
+      person_id: "54557"
+      character: "Doll"
+    - role: "Replacement Performer"
+      name: "Holly Raye"
+      person_id: "pbp-hollyraye"
+      character: "Doll"
+    - role: "Replacement Performer"
+      name: "Michelle Chase"
+      person_id: "pbp-michellechase"
+      character: "Doll; Swing; Agatha; Martha"
+    - role: "Replacement Performer"
+      name: "Jere Shea"
+      person_id: "54697"
+      character: "Drunk; Guy; Sky Masterson"
+    - role: "Replacement Performer"
+      name: "Wade Williams"
+      person_id: "pbp-wadewilliams"
+      character: "Drunk; Guy; Sky Masterson"
+    - role: "Replacement Performer"
+      name: "Louisa Flaningam"
+      person_id: "69320"
+      character: "General Matilda B. Cartwright"
+    - role: "Replacement Performer"
+      name: "Susann Fletcher"
+      person_id: "102229"
+      character: "General Matilda B. Cartwright; Miss Adelaide"
+    - role: "Replacement Performer"
+      name: "Steven Sofia"
+      person_id: "101712"
+      character: "Guy"
+    - role: "Replacement Performer"
+      name: "Timothy Shew"
+      person_id: "105103"
+      character: "Guy"
+    - role: "Replacement Performer"
+      name: "Vince Pesce"
+      person_id: "107385"
+      character: "Guy"
+    - role: "Replacement Performer"
+      name: "Christopher F Davis"
+      person_id: "18066"
+      character: "Guy"
+    - role: "Replacement Performer"
+      name: "Aldrin Gonzalez"
+      person_id: "2376"
+      character: "Guy"
+    - role: "Replacement Performer"
+      name: "Lloyd Culbreath"
+      person_id: "68225"
+      character: "Guy"
+    - role: "Replacement Performer"
+      name: "Michael Arnold"
+      person_id: "78423"
+      character: "Guy"
+    - role: "Replacement Performer"
+      name: "Michael Goz"
+      person_id: "78720"
+      character: "Guy"
+    - role: "Replacement Performer"
+      name: "Michael Paternostro"
+      person_id: "79051"
+      character: "Guy"
+    - role: "Replacement Performer"
+      name: "Michael Brian"
+      person_id: "pbp-michaelbrian"
+      character: "Guy; Benny Southstreet; Nicely-Nicely Johnson"
+    - role: "Replacement Performer"
+      name: "Kenneth Kantor"
+      person_id: "63371"
+      character: "Guy; Big Jule"
+    - role: "Replacement Performer"
+      name: "Andy Blankenbuehler"
+      person_id: "4859"
+      character: "Guy; Havana Dance Specialty"
+    - role: "Replacement Performer"
+      name: "Sergio Trujillo"
+      person_id: "99320"
+      character: "Guy; Havana Dance Specialty"
+    - role: "Replacement Performer"
+      name: "Stan Page"
+      person_id: "100800"
+      character: "Guy; Lt. Brannigan"
+    - role: "Replacement Performer"
+      name: "Dale Hensley"
+      person_id: "20521"
+      character: "Guy; Swing; Rusty Charlie"
+    - role: "Replacement Performer"
+      name: "Nancy Lemenager"
+      person_id: "83527"
+      character: "Havana Dance Specialty"
+    - role: "Replacement Performer"
+      name: "Greta Martin"
+      person_id: "42047"
+      character: "Mimi"
+    - role: "Replacement Performer"
+      name: "Steve Ryan"
+      person_id: "101584"
+      character: "Nathan Detroit"
+    - role: "Replacement Performer"
+      name: "John MacInnis"
+      person_id: "58035"
+      character: "Rusty Charlie"
+    - role: "Replacement Performer"
+      name: "R F Daley"
+      person_id: "90656"
+      character: "Rusty Charlie"
+    - role: "Replacement Performer"
+      name: "Mari Nelson"
+      person_id: "73045"
+      character: "Sarah Brown"
+    - role: "Replacement Performer"
+      name: "Randy Bettis"
+      person_id: "pbp-randybettis"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1992-03-29"
@@ -1243,7 +1947,7 @@ awards:
     result: "nominated"
     recipient: "Paul Gallo"
     recipient_type: "person"
-    person_id: null
+    person_id: "87618"
     productions:
       - "Guys and Dolls"
     production_ids:
@@ -1286,12 +1990,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1331,7 +2032,8 @@ inducted into the Grammy Hall of Fame.
 | Field | Value |
 | --- | --- |
 | Opened | 1992-04-14 |
-| Previewed from | — |
+| Previewed from | 1992-03-16 |
+| Previews | unknown |
 | Closed | 1995-01-08 |
 | Performances | 1,143 |
 | Intermissions | 1 |
@@ -1348,11 +2050,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Agatha | Eleanor Glockner |
+| Angie the Ox; Joey Biltmore | Michael Goz |
 | Arvide Abernathy | John Carpenter |
 | Benny Southstreet | J K Simmons |
 | Big Jule | Herschel Sparber |
+| Calvin; Guy | Leslie Feagan |
 | Doll | Tina Marie DeLeone |
 | Doll | Denise Faye |
+| Doll | Greta Martin |
+| Doll | Nancy Lemenager |
+| Doll | Pascale Faye |
+| Doll; Havana Dance Specialty | JoAnn M Hunter |
 | Drunk | Robert Michael Baker |
 | Ensemble | Timothy Shew |
 | Ensemble | Carlos Lopez |
@@ -1367,16 +2075,22 @@ No pre-Broadway engagement recorded.
 | Ensemble | Pascale Faye Williams |
 | Ensemble | Randy André Davis |
 | General Matilda B. Cartwright | Ruth Williamson |
+| Guy | Carlos Lopez |
 | Guy | Cory English |
+| Guy | David Elder |
 | Guy | Gary Chryst |
 | Guy | John MacInnis |
 | Guy | Leslie Feagan |
+| Guy | Mark Esposito |
 | Guy | R F Daley |
+| Guy | Randy A Davis |
 | Guy | Scott Wise |
 | Harry the Horse | Ernie Sabella |
 | Hot Box Master of Ceremonies | Stan Page |
+| Hot Box MC | Stan Page |
 | Lt. Brannigan | Steve Ryan |
 | Martha | Victoria Clark |
+| Mimi; Doll | Denise Faye |
 | Miss Adelaide | Faith Prince |
 | Nathan Detroit | Jeff Brooks |
 | Nathan Detroit | Nathan Lane |
@@ -1384,19 +2098,116 @@ No pre-Broadway engagement recorded.
 | Performer | Steven Sofia |
 | Performer | Susan Misner |
 | Performer | Larry Cahn |
+| Rusty Charlie | Timothy Shew |
+| Sarah Brown | Josie de+Guzman |
 | Sister Sarah Brown | Josie de+Guzman |
 | Sky Masterson | Peter Gallagher |
+| Unnamed role | Stephen Mendillo |
+| Unnamed role | Susan Rush |
+| Unnamed role | Timothy Shew |
+| Unnamed role | Tina Marie DeLeone |
+| Unnamed role | Tom Wopat |
+| Unnamed role | Bob Amaral |
+| Unnamed role | Burke Moses |
+| Unnamed role | Carolyn Mignini |
+| Unnamed role | Conrad McLaren |
+| Unnamed role | Dale Hensley |
+| Unnamed role | Heather Lee |
+| Unnamed role | Jeff Brooks |
+| Unnamed role | Jennifer Allen |
+| Unnamed role | JoAnn M Hunter |
+| Unnamed role | Jonathan Hadary |
+| Unnamed role | Kim Crosby |
+| Unnamed role | Larry Cahn |
+| Unnamed role | Leah Hocking |
+| Unnamed role | Leslie Castay |
+| Unnamed role | Louisa Flaningam |
+| Unnamed role | Martin Vidnovic |
+| Unnamed role | Adam Grupper |
+| Unnamed role | Michael Goz |
+| Unnamed role | Ron Holgate |
+| Unnamed role | Scott Wise |
+| Unnamed role | Jamie Farr |
+| Unnamed role | Michael Brian |
+| Waiter | Kenneth Kantor |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agatha | Denise Faye | Understudy/Swing |
+| Agatha; Miss Adelaide | Victoria Clark | Understudy/Swing |
+| Arvide Abernathy | Stan Page | Understudy/Swing |
+| Benny Southstreet; Harry the Horse; Nathan Detroit | Jeff Brooks | Understudy/Swing |
+| Big Jule | Michael Goz | Understudy/Swing |
+| General Matilda B. Cartwright | Eleanor Glockner | Understudy/Swing |
+| Harry the Horse | Leslie Feagan | Understudy/Swing |
+| Lt. Brannigan | Kenneth Kantor | Understudy/Swing |
+| Lt. Brannigan; Nicely-Nicely Johnson | Timothy Shew | Understudy/Swing |
+| Martha | Nancy Lemenager | Understudy/Swing |
+| Mimi | Tina Marie DeLeone | Understudy/Swing |
+| Rusty Charlie | Scott Wise | Understudy/Swing |
+| Sky Masterson | Robert Michael Baker | Understudy/Swing |
+| Swing | Susan Misner | Understudy/Swing |
+| Swing; Benny Southstreet; Nathan Detroit; Nicely-Nicely Johnson | Larry Cahn | Understudy/Swing |
+| Swing; Calvin | Steven Sofia | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agatha; General Matilda B. Cartwright; Miss Adelaide | Heather Lee | Replacement Performer |
+| Agatha; General Matilda B. Cartwright; Miss Adelaide; Sarah Brown | Leah Hocking | Replacement Performer |
+| Agatha; Martha; Sarah Brown | Marni Nelson | Replacement Performer |
+| Agatha; Sarah Brown | Kim Crosby | Replacement Performer |
+| Arvide Abernathy | Leslie Feagan | Replacement Performer |
+| Crap Shooter Specialty | Michael Berresse | Replacement Performer |
+| Crap Shooter Specialty; Guy | Darren Lee | Replacement Performer |
+| Crap Shooter Specialty; Guy; Swing; Calvin | Kirk Ryder | Replacement Performer |
+| Dancer; Guy; Hot Box MC | Jerome Vivona | Replacement Performer |
+| Doll | Susan Misner | Replacement Performer |
+| Doll | Jennifer Lamberts | Replacement Performer |
+| Doll | Holly Raye | Replacement Performer |
+| Doll; Swing; Agatha; Martha | Michelle Chase | Replacement Performer |
+| Drunk; Guy; Sky Masterson | Jere Shea | Replacement Performer |
+| Drunk; Guy; Sky Masterson | Wade Williams | Replacement Performer |
+| General Matilda B. Cartwright | Louisa Flaningam | Replacement Performer |
+| General Matilda B. Cartwright; Miss Adelaide | Susann Fletcher | Replacement Performer |
+| Guy | Steven Sofia | Replacement Performer |
+| Guy | Timothy Shew | Replacement Performer |
+| Guy | Vince Pesce | Replacement Performer |
+| Guy | Christopher F Davis | Replacement Performer |
+| Guy | Aldrin Gonzalez | Replacement Performer |
+| Guy | Lloyd Culbreath | Replacement Performer |
+| Guy | Michael Arnold | Replacement Performer |
+| Guy | Michael Goz | Replacement Performer |
+| Guy | Michael Paternostro | Replacement Performer |
+| Guy; Benny Southstreet; Nicely-Nicely Johnson | Michael Brian | Replacement Performer |
+| Guy; Big Jule | Kenneth Kantor | Replacement Performer |
+| Guy; Havana Dance Specialty | Andy Blankenbuehler | Replacement Performer |
+| Guy; Havana Dance Specialty | Sergio Trujillo | Replacement Performer |
+| Guy; Lt. Brannigan | Stan Page | Replacement Performer |
+| Guy; Swing; Rusty Charlie | Dale Hensley | Replacement Performer |
+| Havana Dance Specialty | Nancy Lemenager | Replacement Performer |
+| Mimi | Greta Martin | Replacement Performer |
+| Nathan Detroit | Steve Ryan | Replacement Performer |
+| Rusty Charlie | John MacInnis | Replacement Performer |
+| Rusty Charlie | R F Daley | Replacement Performer |
+| Sarah Brown | Mari Nelson | Replacement Performer |
+| Swing | Randy Bettis | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| "The Crapshooters' Dance" Orchestrator | Michael Gibson |
+| Assistant Conductor | Lawrence Yurman, Steven Tyler |
+| Conductor | Edward Strauss, Lawrence Yurman |
+| Dance Music | Mark Hummel |
+| Music Orchestrator | George Bassman, Michael Starobin, Ted Royal |
+| Musical Supervisor | Edward Strauss |
 | assistant conductor | Lawrence Yurman |
 | composer | Frank Loesser |
 | dance music | Mark Hummel |
@@ -1406,6 +2217,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Lori Steinberg |
+| Choreographer | Christopher Chadman |
+| Director | Jerry Zaks |
 | assistant choreographer | Linda Haberman |
 | assistant director | Lori Steinberg |
 | choreographer | Christopher Chadman |
@@ -1415,6 +2229,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Ann Waugh |
+| Assistant to Hair Designer | Linda Rice |
+| Assistant to Lighting Designer | Bob Jared |
+| Associate Costume Design | Sue Gandy |
+| Associate Lighting Design | Michael Lincoln |
+| Associate Scenic Design | Stephan Olson |
+| Costume Design | William Ivey Long |
+| Hair Design | David H Lawrence |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Tony Walton |
+| Sound Design | Tony Meola |
 | assistant scenic designer | Ann Waugh |
 | assistant to hair designer | Linda C Rice |
 | assistant to lighting designer | Robert Jared |
@@ -1431,6 +2256,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | David B. Brode, Playhouse Square Center |
+| Casting | Johnson Liff Associates |
+| Company Manager | Marcia Goldberg |
+| Executive Producer | David, Strong, Warner, Inc. |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Aperture Public Relations |
+| Producer | Jujamcyn Theaters, Kardana Productions, TV Asahi, The John F. Kennedy Center for the Performing Arts, The+Dodgers |
+| Producer, Kardana Productions | John N. Hart Jr. |
 | advertising | Inc. Serino Coyne |
 | associate producer | Playhouse Square Center |
 | casting | Johnson Liff  Zerman |
@@ -1444,6 +2278,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David O'Brien, Joe Deer, Terrence J Witter |
+| First Assistant Stage Manager | Frank Marino |
+| Production Manager | Peter Fulbright |
+| Production Stage Manager | Clifford Schwartz, Steven Beckler |
+| Stage Manager | Clifford Schwartz, Debora F Porazzi |
 | assistant stage manager | Joe Deer |
 | production manager | Peter Fulbright |
 | production stage manager | Steven Beckler |
@@ -1451,12 +2290,25 @@ No understudies, standbys or swings recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Violin | Melanie Baker |
+| Woodwinds | Edward Salkin |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Gallo | David Weiner |
+| Assistant to Mr. Long | Erin Folsey |
+| Based on a story and characters by | Damon Runyon |
+| Book | Abe Burrows, Jo Swerling |
+| Dance Captain | Mark Esposito |
+| Lyrics | Frank Loesser |
+| Music | Frank Loesser |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
+| Musical Coordinator | Seymour Red Press |
+| Photographer | Martha Swope |
 | assistant to mr. gallo | David Weiner |
 | assistant to mr. long | Erin Folsey |
 | bookwriter | Jo Swerling |
@@ -1517,13 +2369,9 @@ Back in the Mission, Sarah admits to Arvide and Martha that she does love Sky, b
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

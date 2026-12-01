@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-01-24"
-  closing: null
+  closing: "1927-03-05"
 counts:
   previews: null
   performances: 48
@@ -22,7 +22,7 @@ venues:
     - name: "Century Theatre"
       city: "New York"
       start: "1927-01-24"
-      end: null
+      end: "1927-03-05"
       note: null
   pre_broadway:
     flagged: false
@@ -457,6 +457,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jim Kenyon"
+      performer: "Paul Donah"
+      person_id: "87561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethel Brander"
+      performer: "Karyl Kunkel"
+      person_id: "61959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Malone"
+      performer: "Charles Meakins"
+      person_id: "16736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Black Eagle"
+      performer: "Neil Moore"
+      person_id: "84153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose-Marie La Flamme"
+      performer: "Ethel Louise Wright"
+      person_id: "32106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pirko Alquist"
+      person_id: "90237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Carney"
+      person_id: "pbp-marycarney"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -469,7 +518,14 @@ people:
       role: "bookwriter/lyricist"
       name: "Otto Harbach"
       person_id: "86350"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Paul Dickey"
+      person_id: "87557"
+  producers:
+    - role: "Producer"
+      name: "Arthur Hammerstein"
+      person_id: "7048"
   crew: []
   orchestra: []
   replacements: []
@@ -505,7 +561,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -545,12 +600,13 @@ The best-known song from the musical is "Indian Love Call".  It became Jeanette 
 | --- | --- |
 | Opened | 1927-01-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-03-05 |
 | Performances | 48 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Century Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -560,6 +616,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Black Eagle | Neil Moore |
 | Edward Hawley | James Moore |
 | Emile La Flamme | Frank Harrington |
 | Ensemble | Sue King |
@@ -610,9 +667,13 @@ No pre-Broadway engagement recorded.
 | Ensemble | Nellie Gurney |
 | Ensemble | Patsey Watkins |
 | Ensemble | Pirkko Ahlquist |
+| Ensemble | Pirko Alquist |
 | Ensemble | Belle Delmar |
 | Ensemble | Russell Griswold |
+| Ensemble | Mary Carney |
+| Ethel Brander | Karyl Kunkel |
 | Hard-Boiled Herman | Houston Richards |
+| Jim Kenyon | Paul Donah |
 | Lady Jane | Peggy Pates |
 | Performer | Charles Meakins |
 | Performer | Ethel Louise Wright |
@@ -620,6 +681,8 @@ No pre-Broadway engagement recorded.
 | Performer | Karyl Kunkel |
 | Performer | Neil Moore |
 | Performer | Paul Donah |
+| Rose-Marie La Flamme | Ethel Louise Wright |
+| Sergeant Malone | Charles Meakins |
 | Wanda | Grace Wells |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -627,6 +690,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -637,7 +704,9 @@ No understudies, standbys or swings recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Paul Dickey |
 
 ## Design
 
@@ -645,7 +714,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Arthur Hammerstein |
 
 ## Stage Crew
 
@@ -659,6 +730,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Oscar Hammerstein II, Otto Harbach |
+| Lyrics | Oscar Hammerstein II, Otto Harbach |
+| Music | Herbert P Stothart, Rudolf Friml |
+| Production Supervisor | Arthur Hammerstein |
 | production supervisor | Arthur Hammerstein |
 
 ## Box Office
@@ -686,7 +761,6 @@ Many months have passed.  Rose-Marie is about to marry Hawley in Quebec, believi
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

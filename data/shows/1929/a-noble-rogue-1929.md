@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-08-19"
-  closing: null
+  closing: "1929-08-26"
 counts:
   previews: null
   performances: 9
@@ -22,7 +22,7 @@ venues:
     - name: "Gansevoort Theatre"
       city: "New York"
       start: "1929-08-19"
-      end: null
+      end: "1929-08-26"
       note: null
   pre_broadway:
     flagged: false
@@ -317,6 +317,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "François"
+      performer: "Andre Borice"
+      person_id: "4520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celeste Beauregarde"
+      performer: "Cecil Carol"
+      person_id: "15573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise; Ensemble"
+      performer: "Irma Friend"
+      person_id: "48666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Mulford"
+      performer: "Frank A Howson"
+      person_id: "35156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean Laffite"
+      performer: "Robert Rhodes"
+      person_id: "94728"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -325,15 +360,38 @@ people:
       role: "musical director"
       name: "Jack Press"
       person_id: "50572"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jack Press"
+      person_id: "50572"
     - department: "direction"
       role: "director (staging)"
       name: "Paul Gilmore"
       person_id: "87641"
+    - department: "direction"
+      role: "Staging"
+      name: "Paul Gilmore"
+      person_id: "87641"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "JR O'Neil"
+      person_id: "49984"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Adrian S Perrin"
+      person_id: "1174"
     - department: "design"
       role: "scenic designer"
       name: "Joseph A Physioc"
       person_id: "59369"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph A Physioc"
+      person_id: "59369"
+  producers:
+    - role: "Producer"
+      name: "Adrian S Perrin"
+      person_id: "1174"
   crew: []
   orchestra: []
   replacements: []
@@ -370,7 +428,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -400,12 +457,13 @@ sources:
 | --- | --- |
 | Opened | 1929-08-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-08-26 |
 | Performances | 9 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Gansevoort Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -420,6 +478,8 @@ No pre-Broadway engagement recorded.
 | Captain Lockyer | Gordon Richards |
 | Captain O'Shaughnessy | Alfred Heather |
 | Celeste Beauregard | Cecil Carol |
+| Celeste Beauregarde | Cecil Carol |
+| Colonel Mulford | Frank A Howson |
 | Colonel Mulford | Frank Howson |
 | Ensemble | Betty Howson |
 | Ensemble | Viola Pye |
@@ -445,10 +505,13 @@ No pre-Broadway engagement recorded.
 | Ensemble | Margaret Collins |
 | Evalina | Helen Heed |
 | Francois | Andre Borice |
+| François | Andre Borice |
 | Grambo | Esteban Cerdan |
+| Jean Laffite | Robert Rhodes |
 | Jean Lafitte | Robert Rhodes |
 | Jules Le Blanc | R A Rose |
 | Louise | Irma Friend |
+| Louise; Ensemble | Irma Friend |
 | Madame Le Blanc | Nanette Flack |
 | Major Villere | Robert Hobbs |
 | Rancher | Lionel Sainer |
@@ -463,27 +526,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Jack Press |
 | musical director | Jack Press |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Musical Staging | Adrian S Perrin, JR O'Neil |
+| Staging | Paul Gilmore |
 | director (staging) | Paul Gilmore |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Joseph A Physioc |
 | scenic designer | Joseph A Physioc |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Adrian S Perrin |
 
 ## Stage Crew
 
@@ -497,6 +570,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Kenyon Scott |
+| Lyrics | Kenyon Scott |
+| Music | Kenyon Scott |
+| Production Supervisor | Adrian S Perrin |
 | bookwriter | Kenyon Scott |
 | production supervisor | Adrian S Perrin |
 
@@ -518,7 +595,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

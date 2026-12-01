@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-12-07"
-  closing: null
+  closing: "1939-02-18"
 counts:
   previews: null
   performances: 88
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1938-12-07"
-      end: null
+      end: "1939-02-18"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dan Clancy"
+      performer: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,17 +136,39 @@ people:
       role: "director (staging)"
       name: "Robert Milton"
       person_id: "94552"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Milton"
+      person_id: "94552"
     - department: "design"
       role: "scenic designer"
       name: "John Koenig"
       person_id: "57901"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Koenig"
+      person_id: "90520"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+  producers:
+    - role: "Producer"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
   crew:
     - role: "stage manager"
       name: "James Hagan"
       person_id: "51607"
+    - role: "Stage Manager"
+      name: "James Hagan"
+      person_id: "51607"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Farrell"
+      person_id: "57434"
+      character: "Freddie Ballantine"
 box_office:
   source: null
   first_week: null
@@ -173,7 +202,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -194,7 +222,7 @@ sources:
 
 # Here Come the Clowns
 
-*Original play · opened 07 December 1938 at the Booth Theatre (Broadway), New York*
+*Original play · opened 07 December 1938 at the Booth Theatre, New York*
 
 ## Run
 
@@ -202,12 +230,13 @@ sources:
 | --- | --- |
 | Opened | 1938-12-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-02-18 |
 | Performances | 88 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -218,6 +247,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Connie Ryan | Madge Evans |
+| Dan Clancy | Eddie Dowling |
 | Fay Farrel | Eve March |
 | Freddie Ballantine | AH Van Buren |
 | Gert Marble | Hortense Alden |
@@ -237,6 +267,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Freddie Ballantine | John Farrell | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -245,18 +281,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Milton |
 | director (staging) | Robert Milton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Feder |
+| Scenic Design | John Koenig |
 | scenic designer | John Koenig |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harry Benson |
+| Press Representative | Leo Freedman |
+| Producer | Eddie Dowling |
 | company manager | Harry Benson |
 | press representative | Leo Freedman |
 
@@ -264,6 +306,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | James Hagan |
 | stage manager | James Hagan |
 
 ## Orchestra
@@ -274,6 +317,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Philip Barry |
 | playwright | Philip Barry |
 
 ## Box Office
@@ -294,7 +338,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

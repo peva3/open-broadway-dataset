@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-12-28"
-  closing: null
+  closing: "1933-12-30"
 counts:
   previews: null
   performances: 4
@@ -22,7 +22,7 @@ venues:
     - name: "National Theatre"
       city: "New York"
       start: "1933-12-28"
-      end: null
+      end: "1933-12-30"
       note: null
   pre_broadway:
     flagged: false
@@ -268,6 +268,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Motye Godol; Yankel"
+      performer: "John Burke"
+      person_id: "56995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leibush; Psachya"
+      performer: "Robert Harris"
+      person_id: "pbp-robertharris"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachmanvke Rabbi; The Rabbi of Dinsburg"
+      performer: "Manart Kippen"
+      person_id: "71844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pinchas"
+      performer: "Ken Krugman"
+      person_id: "63179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mechele; Reb Mayerl"
+      performer: "Mark Schweid"
+      person_id: "74796"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -276,12 +311,23 @@ people:
       role: "director (staging)"
       name: "Maurice Schwartz"
       person_id: "77224"
+    - department: "direction"
+      role: "Staging"
+      name: "Maurice Schwartz"
+      person_id: "77224"
     - department: "design"
       role: "scenic designer"
       name: "Alex Chertov"
       person_id: "2467"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alex Chertov"
+      person_id: "2467"
   producers:
     - role: "producer"
+      name: "Daniel Frohman"
+      person_id: "20927"
+    - role: "Producer"
       name: "Daniel Frohman"
       person_id: "20927"
   crew: []
@@ -320,7 +366,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -350,12 +395,13 @@ sources:
 | --- | --- |
 | Opened | 1933-12-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-12-30 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | National Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -380,12 +426,17 @@ No pre-Broadway engagement recorded.
 | Jacob | David Kortchmar |
 | Koona | Norman C Hammond |
 | Leah | Florence Fair |
+| Leibush; Psachya | Robert Harris |
 | Malkele | Erin O'Brien Moore |
+| Mechele; Reb Mayerl | Mark Schweid |
 | Moisha | John Wexley |
+| Motye Godol; Yankel | John Burke |
 | Naum | Horace Braham |
 | Palthiel | Charles Mansfield |
+| Pinchas | Ken Krugman |
 | Pinchas | "i" Ken Krugman |
 | Psachya | "ii" Robert Harris |
+| Rachmanvke Rabbi; The Rabbi of Dinsburg | Manart Kippen |
 | Reb Mayerl | Mark Schweid |
 | Reb Melech | Fritz Leiber |
 | Reb Schachne | Boyd Irwin |
@@ -406,6 +457,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -414,18 +469,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Maurice Schwartz |
 | director (staging) | Maurice Schwartz |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Alex Chertov |
 | scenic designer | Alex Chertov |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Daniel Frohman |
 | producer | Daniel Frohman |
 
 ## Stage Crew
@@ -438,7 +496,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Based on the Book by | I. J. Singer |
+| From a Dramatization by | Maurice Schwartz |
+| Writer | Fritz Blocki |
 
 ## Box Office
 
@@ -458,7 +520,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

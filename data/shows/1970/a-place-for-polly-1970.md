@@ -13,7 +13,7 @@ dates:
   opening: "1970-04-18"
   closing: "1970-04-18"
 counts:
-  previews: null
+  previews: 9
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -79,6 +79,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Angela"
+      performer: "Cathryn Damon"
+      person_id: "15506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bigelow"
+      performer: "Dortha Duckworth"
+      person_id: "25521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Bigelow"
+      performer: "Daniel Keyes"
+      person_id: "20968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony"
+      performer: "Alan Manson"
+      person_id: "1875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Otis"
+      performer: "Konrad Matthaei"
+      person_id: "64098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polly"
+      performer: "Marian Mercer"
+      person_id: "73227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dan Da Vinci"
+      performer: "Robert Moberly"
+      person_id: "94556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "William Mooney"
+      person_id: "111196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joyce"
+      performer: "Evelyn Russell"
+      person_id: "32996"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,8 +150,16 @@ people:
       role: "composer (incidental music)"
       name: "William Fisher"
       person_id: "110612"
+    - department: "music"
+      role: "Incidental Music"
+      name: "William Fisher"
+      person_id: "110612"
     - department: "direction"
       role: "director"
+      name: "Ronny Graham"
+      person_id: "95883"
+    - department: "direction"
+      role: "Director"
       name: "Ronny Graham"
       person_id: "95883"
     - department: "design"
@@ -99,11 +170,38 @@ people:
       role: "costume designer"
       name: "Frank Thompson"
       person_id: "36014"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Thompson"
+      person_id: "36014"
   producers:
     - role: "producer"
       name: "David G Meyers"
       person_id: "21751"
-  crew: []
+    - role: "Producer"
+      name: "Ken Gaston"
+      person_id: "pbp-kengaston"
+    - role: "Producer"
+      name: "Leonard J Goldberg"
+      person_id: "66394"
+    - role: "Producer"
+      name: "David G Meyers"
+      person_id: "21751"
+    - role: "Associate Producer"
+      name: "Henry R Stern"
+      person_id: "46335"
+  crew:
+    - role: "Production Stage Manager"
+      name: "D W Koehler"
+      person_id: "20376"
   orchestra: []
   replacements: []
 box_office:
@@ -142,7 +240,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -168,6 +265,7 @@ sources:
 | --- | --- |
 | Opened | 1970-04-18 |
 | Previewed from | — |
+| Previews | 9 |
 | Closed | 1970-04-18 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -183,6 +281,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Angela | Cathryn Damon |
+| Dan Da Vinci | Robert Moberly |
+| George | William Mooney |
+| Joyce | Evelyn Russell |
+| Mr. Bigelow | Daniel Keyes |
+| Mrs. Bigelow | Dortha Duckworth |
+| Otis | Konrad Matthaei |
 | Performer | William Mooney |
 | Performer | Cathryn Damon |
 | Performer | Alan Manson |
@@ -190,6 +295,8 @@ No pre-Broadway engagement recorded.
 | Performer | Dortha Duckworth |
 | Performer | Konrad Matthaei |
 | Performer | Marian Mercer |
+| Polly | Marian Mercer |
+| Tony | Alan Manson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -197,22 +304,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | William Fisher |
 | composer (incidental music) | William Fisher |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Ronny Graham |
 | director | Ronny Graham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Lighting Design | Clarke Dunham |
+| Scenic Design | Clarke Dunham |
 | costume designer | Frank Thompson |
 | lighting designer | Clarke Dunham |
 
@@ -220,11 +336,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Henry R Stern |
+| General Press Representative | David Lipsky, Lisa Lipsky |
+| Producer | David G Meyers, Ken Gaston, Leonard J Goldberg |
 | producer | David G Meyers |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | D W Koehler |
 
 ## Orchestra
 
@@ -234,6 +355,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lonnie Coleman |
 | playwright | Lonnie Coleman |
 
 ## Box Office
@@ -257,7 +379,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

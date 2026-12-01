@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-04-01"
   opening: "1991-05-01"
   closing: "1993-09-05"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1991-05-01"
       end: "1993-09-05"
@@ -311,7 +311,356 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Mac Davis"
+      person_id: "pbp-macdavis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Gatlin"
+      person_id: "pbp-larrygatlin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Ringham"
+      person_id: "83581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Anton"
+      person_id: "pbp-susananton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marla Maples"
+      person_id: "pbp-marlamaples"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kimberly Hester"
+      person_id: "63852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lisa Niemi"
+      person_id: "pbp-lisaniemi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Fitch"
+      person_id: "94102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mickey Rooney"
+      person_id: "79498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Voice of Mr. Ziegfeld [Recorded voice only]"
+      performer: "Gregory Peck"
+      person_id: "41998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Flagg"
+      person_id: "105388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ron Kidd"
+      person_id: "pbp-ronkidd"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wild West Show Dog"
+      performer: "B.A."
+      person_id: "pbp-ba"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Honey"
+      person_id: "pbp-honey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Wild West Show"
+      performer: "Tom Brackney"
+      person_id: "105305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeffrey Stern"
+      person_id: "54356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wild West Show Dog"
+      performer: "Cocoa"
+      person_id: "pbp-cocoa"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Mann Kayser"
+      person_id: "pbp-robertmannkayser"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Zimmermann"
+      person_id: "pbp-jameszimmermann"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wild West Show Dog"
+      performer: "Gigi"
+      person_id: "pbp-gigi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Candace N. Walters"
+      person_id: "pbp-candacenwalters"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amy Braverman"
+      person_id: "pbp-amybraverman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Buddy Smith"
+      person_id: "13443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brandon Espinoza"
+      person_id: "12649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wild West Show Dog"
+      performer: "Rusty"
+      person_id: "pbp-rusty"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wild West Show Dog"
+      performer: "Trixie"
+      person_id: "pbp-trixie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wild West Show Dog"
+      performer: "Zee"
+      person_id: "pbp-zee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Roper; Unicyclist"
+      performer: "Vince Bruce"
+      person_id: "107376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty's Sister; New Ziegfeld Girl; Will's Sister"
+      performer: "Roxane Barlow"
+      person_id: "96457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty's Sister; New Ziegfeld Girl; Will's Sister"
+      performer: "Maria Calabrese"
+      person_id: "73060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty's Sister; New Ziegfeld Girl; Will's Sister"
+      performer: "Colleen Dunn"
+      person_id: "19354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drugstore Cowboy; Will Rogers Wrangler"
+      performer: "John Ganun"
+      person_id: "57522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "New Ziegfeld Girl"
+      performer: "Toni Georgiana"
+      person_id: "105795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "New Ziegfeld Girl"
+      performer: "Luba Mason"
+      person_id: "69721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drugstore Cowboy; Will Rogers Wrangler"
+      performer: "Troy Britton Johnson"
+      person_id: "106226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "New Ziegfeld Girl"
+      performer: "Tonia Lynn"
+      person_id: "105826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drugstore Cowboy; Indian of The Dawn; Will Rogers Wrangler"
+      performer: "Jerry Mitchell"
+      person_id: "54992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty's Sister; New Ziegfeld Girl; Will's Sister"
+      performer: "Dana Moore"
+      person_id: "20806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drugstore Cowboy; Will Rogers Wrangler"
+      performer: "Jason Opsahl"
+      person_id: "53167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian Sun Goddess; New Ziegfeld Girl"
+      performer: "Jillana Urbina"
+      person_id: "55420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty's Sister; New Ziegfeld Girl; Will's Sister"
+      performer: "Wendy Waring"
+      person_id: "109716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "New Ziegfeld Girl"
+      performer: "Christina Youngman"
+      person_id: "17884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty's Sister; New Ziegfeld Girl; Will's Sister"
+      performer: "Leigh Zimmerman"
+      person_id: "65815"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Freddy Rogers; James Rogers; Mary Rogers"
+      performer: "Erica Dutko"
+      person_id: "31295"
+      covers: null
+      start: null
+      end: null
+    - character: "Clem Rogers"
+      performer: "Tom Flagg"
+      person_id: "105388"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Mary Lee DeWitt"
+      person_id: "75984"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jack Doyle"
+      person_id: "50206"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Angie Schworer"
+      person_id: "5039"
+      covers: null
+      start: null
+      end: null
+    - character: "Ziegfeld's Favorite"
+      performer: "Dana Moore"
+      person_id: "20806"
+      covers: null
+      start: null
+      end: null
+    - character: "Will Rogers, Jr."
+      performer: "Lance Robinson"
+      person_id: "64563"
+      covers: null
+      start: null
+      end: null
+    - character: "Will Rogers"
+      performer: "Paul Ukena Jr."
+      person_id: "88056"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -335,6 +684,26 @@ people:
       role: "musical director"
       name: "Eric Stern"
       person_id: "31258"
+    - department: "music"
+      role: "Musical Director"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "Conductor"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Karl Jurman"
+      person_id: "61898"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Joe Passaro"
+      person_id: "56456"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Bill Byers"
+      person_id: "11063"
     - department: "direction"
       role: "associate choreographer"
       name: "Jeff Calhoun"
@@ -347,6 +716,26 @@ people:
       role: "director"
       name: "Tommy Tune"
       person_id: "105772"
+    - department: "direction"
+      role: "Director"
+      name: "Tommy Tune"
+      person_id: "105772"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Tommy Tune"
+      person_id: "105772"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Phillip Oesterman"
+      person_id: "89924"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Jeff Calhoun"
+      person_id: "54150"
+    - department: "direction"
+      role: "Choreographic Assistant & Dance Captain"
+      name: "Patti D'Beck"
+      person_id: "87343"
     - department: "design"
       role: "scenic design assistant"
       name: "Ann Waugh"
@@ -399,11 +788,89 @@ people:
       role: "costume designer"
       name: "Willa Kim"
       person_id: "110069"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Wig Design"
+      name: "Howard Leonard"
+      person_id: "47468"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Stephan Olson"
+      person_id: "101110"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Sharon Sprague"
+      person_id: "99550"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Bo G Eriksson"
+      person_id: "11910"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Ann Sheffield"
+      person_id: "5418"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Ann Waugh"
+      person_id: "5457"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Frank Krenz"
+      person_id: "35646"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Assistant to Sound Designer"
+      name: "Dan Tramon"
+      person_id: "20759"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Max Weitzenhoffer"
+      person_id: "77435"
+    - role: "Producer"
+      name: "Pierre Cossette"
+      person_id: "pbp-pierrecossette"
+    - role: "Producer"
+      name: "Martin Richards"
+      person_id: "75342"
+    - role: "Producer"
+      name: "Sam Crothers"
+      person_id: "98065"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
+    - role: "Producer"
       name: "Max Weitzenhoffer"
       person_id: "77435"
   crew:
@@ -416,6 +883,24 @@ people:
     - role: "stage manager"
       name: "Peter Wolf"
       person_id: "89484"
+    - role: "Production Stage Manager"
+      name: "Peter von+Mayrhauser"
+      person_id: "89497"
+    - role: "Stage Manager"
+      name: "Patrick Ballard"
+      person_id: "pbp-patrickballard"
+    - role: "Assistant Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Stage Manager"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - role: "Assistant Stage Manager"
+      name: "Kimberly Russell"
+      person_id: "63860"
+    - role: "Assistant Stage Manager"
+      name: "Paul J Smith"
+      person_id: "87714"
   orchestra:
     - instrument: "reeds"
       performer: "Chuck Wilson"
@@ -469,7 +954,231 @@ people:
       performer: "Tony Cecere"
       person_id: "105859"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Karl Jurman"
+      person_id: "61898"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Joe Passaro"
+      person_id: "56456"
+      chair: null
+    - instrument: "Bass"
+      performer: "Richard Sarpala"
+      person_id: "93118"
+      chair: null
+    - instrument: "Cello"
+      performer: "Joe Kimura"
+      person_id: "56368"
+      chair: null
+    - instrument: "Drums"
+      performer: "Ray Marchica"
+      person_id: "91574"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Tony Cecere"
+      person_id: "105859"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Scott Kuney"
+      person_id: "99009"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Larry Campbell"
+      person_id: "pbp-larrycampbell"
+      chair: null
+    - instrument: "Harmonica"
+      performer: "Robert Paparozzi"
+      person_id: "94635"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Patrick Brady"
+      person_id: "87151"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Alva Hunt"
+      person_id: "4071"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Vincent DellaRocca"
+      person_id: "107409"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Frank Santagata"
+      person_id: "35932"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Chuck Wilson"
+      person_id: "18236"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Dale Kleps"
+      person_id: "20527"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Larry Farrell"
+      person_id: "64691"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Paul Faulise"
+      person_id: "87599"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jim Pugh"
+      person_id: "55539"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Joe Mosello"
+      person_id: "56437"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Danny Cahn"
+      person_id: "21152"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Frosk"
+      person_id: "pbp-johnfrosk"
+      chair: null
+    - instrument: "Viola"
+      performer: "Crystal Garner"
+      person_id: "20077"
+      chair: null
+    - instrument: "Violin"
+      performer: "Robert Shaw"
+      person_id: "94803"
+      chair: null
+    - instrument: "Violin"
+      performer: "Heidi Carney"
+      person_id: "pbp-heidicarney"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Belle Calaway"
+      person_id: "pbp-bellecalaway"
+      character: "Betty Blake"
+    - role: "Replacement Performer"
+      name: "Luba Mason"
+      person_id: "69721"
+      character: "Betty Blake; Ziegfeld's Favorite"
+    - role: "Replacement Performer"
+      name: "Ganine Giorgione"
+      person_id: "37571"
+      character: "Betty's Sister; New Ziegfeld Girl; Will's Sister"
+    - role: "Replacement Performer"
+      name: "Angie Schworer"
+      person_id: "5039"
+      character: "Betty's Sister; New Ziegfeld Girl; Will's Sister"
+    - role: "Replacement Performer"
+      name: "Dana Leigh Jackson"
+      person_id: "pbp-danaleighjackson"
+      character: "Betty's Sister; New Ziegfeld Girl; Will's Sister"
+    - role: "Replacement Performer"
+      name: "Kathy Trageser"
+      person_id: "pbp-kathytrageser"
+      character: "Betty's Sister; New Ziegfeld Girl; Will's Sister"
+    - role: "Replacement Performer"
+      name: "LuAnn Leonard"
+      person_id: "pbp-luannleonard"
+      character: "Betty's Sister; New Ziegfeld Girl; Will's Sister"
+    - role: "Replacement Performer"
+      name: "Lynne Michele"
+      person_id: "pbp-lynnemichele"
+      character: "Betty's Sister; New Ziegfeld Girl; Will's Sister"
+    - role: "Replacement Performer"
+      name: "Tara T. Murphy"
+      person_id: "pbp-taratmurphy"
+      character: "Betty's Sister; New Ziegfeld Girl; Will's Sister"
+    - role: "Replacement Performer"
+      name: "Kimberly Hester"
+      person_id: "63852"
+      character: "Betty's Sister; New Ziegfeld Girl; Will's Sister; Ziegfeld's Favorite"
+    - role: "Replacement Performer"
+      name: "Ashley McCray"
+      person_id: "pbp-ashleymccray"
+      character: "Freddy Rogers; James Rogers; Mary Rogers"
+    - role: "Replacement Performer"
+      name: "Eden Riegel"
+      person_id: "pbp-edenriegel"
+      character: "Freddy Rogers; James Rogers; Mary Rogers"
+    - role: "Replacement Performer"
+      name: "Jeanne Jones"
+      person_id: "53987"
+      character: "Indian Soloist; New Ziegfeld Girl"
+    - role: "Replacement Performer"
+      name: "Tom Flagg"
+      person_id: "105388"
+      character: "Mr. Ziegfeld's Stage Manager; Wiley Post"
+    - role: "Replacement Performer"
+      name: "Jack Doyle"
+      person_id: "50206"
+      character: "Mr. Ziegfeld's Stage Manager; Wiley Post"
+    - role: "Replacement Performer"
+      name: "David M Lutken"
+      person_id: "22016"
+      character: "Mr. Ziegfeld's Stage Manager; Will Rogers"
+    - role: "Replacement Performer"
+      name: "Carol Denise Smith"
+      person_id: "14705"
+      character: "New Ziegfeld Girl"
+    - role: "Replacement Performer"
+      name: "Amy Heggins"
+      person_id: "4373"
+      character: "New Ziegfeld Girl"
+    - role: "Replacement Performer"
+      name: "Heather Douglas"
+      person_id: "pbp-heatherdouglas"
+      character: "New Ziegfeld Girl"
+    - role: "Replacement Performer"
+      name: "Jennifer Krater"
+      person_id: "pbp-jenniferkrater"
+      character: "New Ziegfeld Girl"
+    - role: "Replacement Performer"
+      name: "Kristi Cooke"
+      person_id: "pbp-kristicooke"
+      character: "New Ziegfeld Girl"
+    - role: "Replacement Performer"
+      name: "Susan Trainor"
+      person_id: "pbp-susantrainor"
+      character: "New Ziegfeld Girl"
+    - role: "Replacement Performer"
+      name: "Stephanie Pope"
+      person_id: "101163"
+      character: "New Ziegfeld Girl; Ziegfeld's Favorite"
+    - role: "Replacement Performer"
+      name: "Troy Britton Johnson"
+      person_id: "106226"
+      character: "Radio Engineer"
+    - role: "Replacement Performer"
+      name: "John Ganun"
+      person_id: "57522"
+      character: "Radio Engineer"
+    - role: "Replacement Performer"
+      name: "Allyson Tucker"
+      person_id: "3907"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Patti D'Beck"
+      person_id: "87343"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jason Opsahl"
+      person_id: "53167"
+      character: "Vaudeville Announcer"
+    - role: "Replacement Performer"
+      name: "A. J. Vincent"
+      person_id: "pbp-ajvincent"
+      character: "Will Rogers Wrangler"
+    - role: "Replacement Performer"
+      name: "Buddy Smith"
+      person_id: "13443"
+      character: "Will Rogers, Jr."
+    - role: "Replacement Performer"
+      name: "Leigh Zimmerman"
+      person_id: "65815"
+      character: "Ziegfeld's Favorite"
+    - role: "Replacement Performer"
+      name: "Mary Lee DeWitt"
+      person_id: "75984"
+      character: "Ziegfeld's Favorite"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1991-04-07"
@@ -1298,11 +2007,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1328,7 +2035,7 @@ sources:
 
 # The Will Rogers Follies
 
-*Original musical · opened 01 May 1991 at the Palace Theatre (Broadway), New York*
+*Original musical · opened 01 May 1991 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -1340,12 +2047,13 @@ It focuses on the life and career of humorist and performer Will Rogers, using a
 | Field | Value |
 | --- | --- |
 | Opened | 1991-05-01 |
-| Previewed from | — |
+| Previewed from | 1991-04-01 |
+| Previews | unknown |
 | Closed | 1993-09-05 |
 | Performances | 981 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -1358,11 +2066,21 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Betty Blake | Dee Hoty |
 | Betty's Sister | Wendy Waring |
+| Betty's Sister; New Ziegfeld Girl; Will's Sister | Wendy Waring |
+| Betty's Sister; New Ziegfeld Girl; Will's Sister | Colleen Dunn |
+| Betty's Sister; New Ziegfeld Girl; Will's Sister | Dana Moore |
+| Betty's Sister; New Ziegfeld Girl; Will's Sister | Leigh Zimmerman |
+| Betty's Sister; New Ziegfeld Girl; Will's Sister | Maria Calabrese |
+| Betty's Sister; New Ziegfeld Girl; Will's Sister | Roxane Barlow |
 | Clem Rogers | Tom Flagg |
 | Clem Rogers | Dick Latessa |
 | Drugstore Cowboy | Troy Britton Johnson |
 | Drugstore Cowboy | Jason Opsahl |
 | Drugstore Cowboy | John Ganun |
+| Drugstore Cowboy; Indian of The Dawn; Will Rogers Wrangler | Jerry Mitchell |
+| Drugstore Cowboy; Will Rogers Wrangler | Troy Britton Johnson |
+| Drugstore Cowboy; Will Rogers Wrangler | Jason Opsahl |
+| Drugstore Cowboy; Will Rogers Wrangler | John Ganun |
 | Ensemble/Other Roles | Tom Brackney |
 | Ensemble/Other Roles | Toni Georgiana |
 | Ensemble/Other Roles | Tonia Lynn |
@@ -1373,21 +2091,54 @@ No pre-Broadway engagement recorded.
 | Freddy Rogers | Erica Dutko |
 | Freddy Rogers | Gregory Scott Carter |
 | Indian Sun Goddess | Jillana Urbina |
+| Indian Sun Goddess; New Ziegfeld Girl | Jillana Urbina |
 | James Rogers | Lance Robinson |
 | Mary Rogers | Tammy Minoff |
+| New Ziegfeld Girl | Toni Georgiana |
+| New Ziegfeld Girl | Tonia Lynn |
+| New Ziegfeld Girl | Christina Youngman |
 | New Ziegfeld Girl | Colleen Dunn |
 | New Ziegfeld Girl | Dottie Earle DeLuca |
 | New Ziegfeld Girl | Eileen Grace |
 | New Ziegfeld Girl | Ganine Derleth |
 | New Ziegfeld Girl | Amiee Turner |
+| New Ziegfeld Girl | Luba Mason |
 | New Ziegfeld Girl | Rebecca Downing |
 | New Ziegfeld Girl | Sally Mae Dunn |
 | Performer | Jack Doyle |
 | Performer | Angie L Schworer |
 | Performer | Mary Lee DeWitt |
+| The Roper; Unicyclist | Vince Bruce |
 | The Voice of Mr. Ziegfeld | Gregory Peck |
+| The Voice of Mr. Ziegfeld [Recorded voice only] | Gregory Peck |
+| The Wild West Show | Tom Brackney |
 | The Wild West Show | Bonnie Brackney |
+| Unnamed role | Tom Flagg |
+| Unnamed role | Brandon Espinoza |
+| Unnamed role | Buddy Smith |
+| Unnamed role | Jeffrey Stern |
+| Unnamed role | Kimberly Hester |
+| Unnamed role | Mickey Rooney |
+| Unnamed role | Nancy Ringham |
+| Unnamed role | Robert Fitch |
+| Unnamed role | Amy Braverman |
+| Unnamed role | Candace N. Walters |
+| Unnamed role | Honey |
+| Unnamed role | James Zimmermann |
+| Unnamed role | Larry Gatlin |
+| Unnamed role | Lisa Niemi |
+| Unnamed role | Mac Davis |
+| Unnamed role | Marla Maples |
+| Unnamed role | Robert Mann Kayser |
+| Unnamed role | Ron Kidd |
+| Unnamed role | Susan Anton |
 | Wild West Show Dog | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Wild West Show Dog | B.A. |
+| Wild West Show Dog | Cocoa |
+| Wild West Show Dog | Gigi |
+| Wild West Show Dog | Rusty |
+| Wild West Show Dog | Trixie |
+| Wild West Show Dog | Zee |
 | Wiley Post | Paul Ukena Jr. |
 | Will Rogers | Keith Carradine |
 | Will Rogers Wrangler | Jerry Mitchell |
@@ -1401,12 +2152,63 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Clem Rogers | Tom Flagg | Understudy/Swing |
+| Freddy Rogers; James Rogers; Mary Rogers | Erica Dutko | Understudy/Swing |
+| Swing | Jack Doyle | Understudy/Swing |
+| Swing | Angie Schworer | Understudy/Swing |
+| Swing | Mary Lee DeWitt | Understudy/Swing |
+| Will Rogers | Paul Ukena Jr. | Understudy/Swing |
+| Will Rogers, Jr. | Lance Robinson | Understudy/Swing |
+| Ziegfeld's Favorite | Dana Moore | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Betty Blake | Belle Calaway | Replacement Performer |
+| Betty Blake; Ziegfeld's Favorite | Luba Mason | Replacement Performer |
+| Betty's Sister; New Ziegfeld Girl; Will's Sister | Ganine Giorgione | Replacement Performer |
+| Betty's Sister; New Ziegfeld Girl; Will's Sister | Angie Schworer | Replacement Performer |
+| Betty's Sister; New Ziegfeld Girl; Will's Sister | Dana Leigh Jackson | Replacement Performer |
+| Betty's Sister; New Ziegfeld Girl; Will's Sister | Kathy Trageser | Replacement Performer |
+| Betty's Sister; New Ziegfeld Girl; Will's Sister | LuAnn Leonard | Replacement Performer |
+| Betty's Sister; New Ziegfeld Girl; Will's Sister | Lynne Michele | Replacement Performer |
+| Betty's Sister; New Ziegfeld Girl; Will's Sister | Tara T. Murphy | Replacement Performer |
+| Betty's Sister; New Ziegfeld Girl; Will's Sister; Ziegfeld's Favorite | Kimberly Hester | Replacement Performer |
+| Freddy Rogers; James Rogers; Mary Rogers | Ashley McCray | Replacement Performer |
+| Freddy Rogers; James Rogers; Mary Rogers | Eden Riegel | Replacement Performer |
+| Indian Soloist; New Ziegfeld Girl | Jeanne Jones | Replacement Performer |
+| Mr. Ziegfeld's Stage Manager; Wiley Post | Tom Flagg | Replacement Performer |
+| Mr. Ziegfeld's Stage Manager; Wiley Post | Jack Doyle | Replacement Performer |
+| Mr. Ziegfeld's Stage Manager; Will Rogers | David M Lutken | Replacement Performer |
+| New Ziegfeld Girl | Carol Denise Smith | Replacement Performer |
+| New Ziegfeld Girl | Amy Heggins | Replacement Performer |
+| New Ziegfeld Girl | Heather Douglas | Replacement Performer |
+| New Ziegfeld Girl | Jennifer Krater | Replacement Performer |
+| New Ziegfeld Girl | Kristi Cooke | Replacement Performer |
+| New Ziegfeld Girl | Susan Trainor | Replacement Performer |
+| New Ziegfeld Girl; Ziegfeld's Favorite | Stephanie Pope | Replacement Performer |
+| Radio Engineer | Troy Britton Johnson | Replacement Performer |
+| Radio Engineer | John Ganun | Replacement Performer |
+| Swing | Allyson Tucker | Replacement Performer |
+| Swing | Patti D'Beck | Replacement Performer |
+| Vaudeville Announcer | Jason Opsahl | Replacement Performer |
+| Will Rogers Wrangler | A. J. Vincent | Replacement Performer |
+| Will Rogers, Jr. | Buddy Smith | Replacement Performer |
+| Ziegfeld's Favorite | Leigh Zimmerman | Replacement Performer |
+| Ziegfeld's Favorite | Mary Lee DeWitt | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Joe Passaro |
+| Associate Conductor | Karl Jurman |
+| Conductor | Eric Stern |
+| Music Orchestrator | Bill Byers |
+| Musical Director | Eric Stern |
 | composer | Cy Coleman |
 | lyricist | Adolph Green |
 | music arranger | Cy Coleman |
@@ -1417,6 +2219,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Jeff Calhoun |
+| Associate Director | Phillip Oesterman |
+| Choreographer | Tommy Tune |
+| Choreographic Assistant & Dance Captain | Patti D'Beck |
+| Director | Tommy Tune |
 | associate choreographer | Jeff Calhoun |
 | associate director | Phillip Oesterman |
 | director | Tommy Tune |
@@ -1425,6 +2232,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Frank Krenz, Mitchell Bloom |
+| Assistant to Sound Designer | Dan Tramon |
+| Associate Lighting Design | Peggy Eisenhauer |
+| Associate Projection Design | Bo G Eriksson |
+| Associate Scenic Design | Sharon Sprague, Stephan Olson |
+| Costume Design | Willa Kim |
+| Lighting Design | Jules Fisher |
+| Projection Design | Wendall K Harrington |
+| Scenic Design | Tony Walton |
+| Scenic Design Assistant | Ann Sheffield, Ann Waugh |
+| Sound Design | Peter Fitzgerald |
+| Wig Design | Howard Leonard |
 | assistant costume designer | Frank Krenz |
 | assistant to sound designer | Dan Tramon |
 | associate lighting designer | Peggy Eisenhauer |
@@ -1443,6 +2262,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Elizabeth M Blitzer, Ken Silverman |
+| Associate General Manager | Nina Skriloff |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Nina Skriloff |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | Judy Jacksina, Richard Kornberg &amp; Associates |
+| Press Assistant | Don Summa, Thomas V Naro |
+| Press Associate | Carol R Fineman |
+| Producer | James M Nederlander, Martin Richards, Max Weitzenhoffer, Pierre Cossette, Sam Crothers, Stewart F Lane |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Ken Silverman |
 | associate general manager | Nina Skriloff |
@@ -1458,6 +2287,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kimberly Russell, Michael J Passaro, Paul J Smith |
+| Production Stage Manager | Peter von+Mayrhauser |
+| Stage Manager | Patrick Ballard, Peter Wolf |
 | assistant stage manager | Kimberly Russell |
 | production stage manager | Peter Von Mayrhauser |
 | stage manager | Peter Wolf |
@@ -1466,6 +2298,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Richard Sarpala |
+| Cello | Joe Kimura |
+| Drums | Ray Marchica |
+| French Horn | Tony Cecere |
+| Guitar | Larry Campbell, Scott Kuney |
+| Harmonica | Robert Paparozzi |
+| Keyboards | Karl Jurman, Patrick Brady |
+| Percussion | Joe Passaro |
+| Reeds | Alva Hunt, Chuck Wilson, Dale Kleps, Frank Santagata, Vincent DellaRocca |
+| Trombone | Jim Pugh, Larry Farrell, Paul Faulise |
+| Trumpet | Danny Cahn, Joe Mosello, John Frosk |
+| Viola | Crystal Garner |
+| Violin | Heidi Carney, Robert Shaw |
 | bass | Richard Sarpala |
 | cello | Joe Kimura |
 | drums | Ray Marchica |
@@ -1484,6 +2329,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Wendall K. Harrington | Craig McMeekin |
+| Book | Peter Stone |
+| Concertmistress | Amy Hiraga Wyrick |
+| Inspired by the words of | Betty Blake Rogers, Will Rogers |
+| Living Picture Supervision | Glen Eytchison |
+| Lyrics | Adolph Green, Betty Comden |
+| Music | Cy Coleman |
+| Music Arrangements | Cy Coleman |
+| Music Contractor | John Miller |
+| Music Copying Service | Larry H. Abel |
+| Produced in Association with | Japan Satellite Broadcasting, Inc. |
+| Smoke and fog effects | Zeller International, Ltd. |
 | assistant to wendall k. harrington | Craig McMeekin |
 | bookwriter | Peter Stone |
 | concertmistress | Amy Hiraga Wyrick |
@@ -1542,12 +2399,9 @@ Rogers is at the zenith of his popularity, the country's biggest and highest pai
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

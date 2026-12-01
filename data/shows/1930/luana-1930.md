@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-09-17"
-  closing: null
+  closing: "1930-10-04"
 counts:
   previews: null
   performances: 21
@@ -22,7 +22,7 @@ venues:
     - name: "Hammerstein's Theatre"
       city: "New York"
       start: "1930-09-17"
-      end: null
+      end: "1930-10-04"
       note: null
   pre_broadway:
     flagged: false
@@ -667,6 +667,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Meikia"
+      performer: "Lilian Bond"
+      person_id: "67232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Andrews; Ensemble"
+      performer: "Harold Tenbrook"
+      person_id: "43449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pat O'Dea"
+      person_id: "pbp-patodea"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hewamena"
+      performer: "William H Pringle"
+      person_id: "110769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Wilson"
+      performer: "Joseph Macauley"
+      person_id: "59802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ferris Martin"
+      person_id: "33732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Grace Larue"
+      person_id: "41595"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -679,6 +728,14 @@ people:
       role: "orchestrator"
       name: "Joseph Meyer"
       person_id: "59855"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ivan Rudisill"
+      person_id: "49128"
+    - department: "music"
+      role: "Orchestration"
+      name: "Joseph Meyer"
+      person_id: "99436"
     - department: "direction"
       role: "choreographer"
       name: "Earl Lindsey"
@@ -687,6 +744,14 @@ people:
       role: "director (staging)"
       name: "Howard Emmett Rogers"
       person_id: "47399"
+    - department: "direction"
+      role: "Staging"
+      name: "Howard Emmett Rogers"
+      person_id: "47399"
+    - department: "direction"
+      role: "Choreography"
+      name: "Earl Lindsey"
+      person_id: "26406"
     - department: "design"
       role: "costume designer"
       name: "Charles LeMaire"
@@ -695,8 +760,19 @@ people:
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
+      name: "Arthur Hammerstein"
+      person_id: "7048"
+    - role: "Producer"
       name: "Arthur Hammerstein"
       person_id: "7048"
   crew: []
@@ -734,7 +810,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -783,12 +858,13 @@ Luana (given name)
 | --- | --- |
 | Opened | 1930-09-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-10-04 |
 | Performances | 21 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Hammerstein's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -828,6 +904,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Francis Conway |
 | Ensemble | Alvina Carson |
 | Ensemble | Grace La Rue |
+| Ensemble | Grace Larue |
 | Ensemble | Harold Baumgartner |
 | Ensemble | Harold Ten Brook |
 | Ensemble | Harry Murray |
@@ -873,6 +950,7 @@ No pre-Broadway engagement recorded.
 | Hawaiian Child | John Rayia |
 | Hawaiian Child | Joseph Rayia |
 | Hawaiian Child | Michael Rayia |
+| Hewamena | William H Pringle |
 | Hewamena | William Pringle |
 | Hoheno | Donald Novis |
 | Hula Dancer | Swani Lani |
@@ -881,14 +959,19 @@ No pre-Broadway engagement recorded.
 | Lemuele | Raymond O'Brien |
 | Luana | Ruth Altman |
 | Mahuna | Marguerita Sylva |
+| Major Andrews; Ensemble | Harold Tenbrook |
+| Meikia | Lilian Bond |
 | Meikia | Lillian Bond |
 | Mr. Sawyer | Harry C Bradley |
 | Paul Wilson | Joseph Macaulay |
+| Paul Wilson | Joseph Macauley |
 | Polly Hatch | Doris Carson |
 | Robert Dean | Robert Chisholm |
 | Saki | Peter Goo Chong |
 | Sergeant Cavanaugh | William C Gordon |
 | Sure-Fire Thompson | Harry Jans |
+| Unnamed role | Ferris Martin |
+| Unnamed role | Pat O'Dea |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -896,10 +979,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Ivan Rudisill |
+| Orchestration | Joseph Meyer |
 | musical director | Ivan Rudisill |
 | orchestrator | Joseph Meyer |
 
@@ -907,6 +996,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Earl Lindsey |
+| Staging | Howard Emmett Rogers |
 | choreographer | Earl Lindsey |
 | director (staging) | Howard Emmett Rogers |
 
@@ -914,6 +1005,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire |
+| Scenic Design | Cirker &amp; Robbins |
 | costume designer | Charles LeMaire |
 | scenic designer | Cirker  Robbins |
 
@@ -921,6 +1014,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Hammerstein |
 | producer | Arthur Hammerstein |
 
 ## Stage Crew
@@ -933,7 +1027,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Howard Emmett Rogers |
+| Lyrics | J Keirn Brennan |
+| Music | Rudolf Friml |
+| Production Supervisor | Arthur Hammerstein |
+| Source Material ("The Bird of Paradise") | Richard Walton Tully |
 
 ## Box Office
 
@@ -953,7 +1053,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

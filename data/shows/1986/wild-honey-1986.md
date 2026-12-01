@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-12-12"
   opening: "1986-12-18"
   closing: "1987-01-11"
 counts:
-  previews: null
+  previews: 8
   performances: 28
   intermissions: 0
 runtime_minutes: null
@@ -156,7 +156,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Platonov; Sergey"
+      performer: "Guy Paul"
+      person_id: "42363"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Petrovna; Sofya"
+      performer: "Vivienne Avramoff"
+      person_id: "108237"
+      covers: null
+      start: null
+      end: null
+    - character: "Colonel Triletzky; Marko; Porfiry Semyonovich Glagolyev; Vasily; Yakov"
+      performer: "William Cain"
+      person_id: "110345"
+      covers: null
+      start: null
+      end: null
+    - character: "Marya Yerfimovna Grekova; Sasha"
+      performer: "Kitty Crooks"
+      person_id: "63995"
+      covers: null
+      start: null
+      end: null
+    - character: "Gerasim Kuzmich Petrin"
+      performer: "Ron Johnston"
+      person_id: "95635"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Triletzky; Osip"
+      performer: "Timothy Landfield"
+      person_id: "105077"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -164,8 +200,16 @@ people:
       role: "composer (incidental music)"
       name: "Dominic Muldowney"
       person_id: "23875"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Dominic Muldowney"
+      person_id: "23875"
     - department: "direction"
       role: "director"
+      name: "Christopher Morahan"
+      person_id: "18121"
+    - department: "direction"
+      role: "Director"
       name: "Christopher Morahan"
       person_id: "18121"
     - department: "design"
@@ -180,6 +224,26 @@ people:
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Gunter"
+      person_id: "57606"
+    - department: "design"
+      role: "Costume Design"
+      name: "Deirdre Clancy"
+      person_id: "22799"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Ms. Walker's Hair"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Ms. Walker's Make-Up"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -187,6 +251,30 @@ people:
     - role: "producer"
       name: "Duncan C Weldon"
       person_id: "25925"
+    - role: "Producer"
+      name: "Duncan C Weldon"
+      person_id: "25925"
+    - role: "Producer"
+      name: "Jerome Minskoff"
+      person_id: "54828"
+    - role: "Producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+    - role: "Producer"
+      name: "Karl Allison"
+      person_id: "pbp-karlallison"
+    - role: "Producer"
+      name: "Douglas Urbanski"
+      person_id: "25757"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Albert Waxman"
+      person_id: "pbp-albertwaxman"
+    - role: "Producer"
+      name: "Anita Waxman"
+      person_id: "5162"
   crew:
     - role: "assistant stage manager"
       name: "Arthur Gaffin"
@@ -197,6 +285,15 @@ people:
     - role: "stage manager"
       name: "Joseph Cappelli"
       person_id: "59468"
+    - role: "Production Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Stage Manager"
+      name: "Joseph Cappelli"
+      person_id: "59468"
+    - role: "Assistant Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
   orchestra: []
   replacements: []
 box_office:
@@ -267,11 +364,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -313,7 +407,8 @@ The play was broadcast as a radio play on the digital radio station, BBC7 on 31 
 | Field | Value |
 | --- | --- |
 | Opened | 1986-12-18 |
-| Previewed from | — |
+| Previewed from | 1986-12-12 |
+| Previews | 8 |
 | Closed | 1987-01-11 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -352,24 +447,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna Petrovna; Sofya | Vivienne Avramoff | Understudy/Swing |
+| Colonel Triletzky; Marko; Porfiry Semyonovich Glagolyev; Vasily; Yakov | William Cain | Understudy/Swing |
+| Dr. Triletzky; Osip | Timothy Landfield | Understudy/Swing |
+| Gerasim Kuzmich Petrin | Ron Johnston | Understudy/Swing |
+| Marya Yerfimovna Grekova; Sasha | Kitty Crooks | Understudy/Swing |
+| Platonov; Sergey | Guy Paul | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Dominic Muldowney |
 | composer (incidental music) | Dominic Muldowney |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Christopher Morahan |
 | director | Christopher Morahan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Deirdre Clancy |
+| Lighting Design | Martin Aronstein |
+| Ms. Walker's Hair | J Roy Helland |
+| Ms. Walker's Make-Up | J Roy Helland |
+| Scenic Design | John Gunter |
 | costume designer | Deirdre Clancy |
 | lighting designer | Martin Aronstein |
 | scenic designer | John Gunter |
@@ -378,6 +491,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Howard Feuer |
+| Company Manager | Tom Santopietro |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Producer | Albert Waxman, Anita Waxman, Douglas Urbanski, Duncan C Weldon, Jerome Minskoff, Jujamcyn Theaters, Karl Allison, Robert Fryer |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Howard Feuer |
 | company manager | Thomas P Santopietro |
@@ -390,6 +509,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Arthur Gaffin |
+| Production Stage Manager | Robert L Borod |
+| Stage Manager | Joseph Cappelli |
 | assistant stage manager | Arthur Gaffin |
 | production stage manager | Bob Borod |
 | stage manager | Joseph Cappelli |
@@ -402,6 +524,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play without a name by | Anton Chekhov |
+| Conception | Christopher Morahan |
+| Originally Presented by | Center Theatre Group |
+| Photographer | Frederic Ohringer |
+| Produced in association with | National Theatre |
+| Technical Supervisor | Jeremiah Harris Associates |
+| Writer | Michael Frayn |
 | playwright | Michael Frayn |
 | production photographer | Frederic Ohringer |
 | sound consultant | Tom Angelotti |
@@ -444,14 +573,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

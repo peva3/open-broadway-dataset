@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-01-25"
   opening: "2008-02-21"
   closing: "2008-06-29"
 counts:
@@ -170,7 +170,155 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "George (Act I); George (Act II)"
+      performer: "Daniel Evans"
+      person_id: "20910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dot; Marie"
+      performer: "Jenna Russell"
+      person_id: "54420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Greenberg; Jules"
+      performer: "Michael Cumpsty"
+      person_id: "78564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boatman; Dennis"
+      performer: "Alexander Gemignani"
+      person_id: "2622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Naomi Eisen; Yvonne"
+      performer: "Jessica Molaskey"
+      person_id: "55184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blair Daniels; Old Lady"
+      performer: "Mary Beth Peil"
+      person_id: "75598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Redmond; Mr."
+      performer: "Ed Dixon"
+      person_id: "26549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alex; Bather; Soldier"
+      performer: "Santino Fontana"
+      person_id: "98588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bather; Louise"
+      performer: "Kelsey Fowler"
+      person_id: "63119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Photographer; Celeste #2"
+      performer: "Jessica Grové"
+      person_id: "55163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bather; Louise"
+      performer: "Alison Jaye"
+      person_id: "pbp-alisonjaye"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty; Frieda"
+      performer: "Stacie Morgain Lewis"
+      person_id: "100759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bather; Billy Webster; Louis"
+      performer: "Drew McVety"
+      person_id: "25827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harriet Pawling; Mrs.; Nurse"
+      performer: "Anne L Nathan"
+      person_id: "5851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celeste #1; Elaine"
+      performer: "Brynn O'Malley"
+      person_id: "13341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franz; Lee Randolph"
+      performer: "David Turner"
+      person_id: "22366"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Boatman; Bob Greenberg; Charles Redmond; Dennis; Jules; Mr."
+      performer: "Andrew Varela"
+      person_id: "4814"
+      covers: null
+      start: null
+      end: null
+    - character: "George (Act I); George (Act II)"
+      performer: "Santino Fontana"
+      person_id: "98588"
+      covers: null
+      start: null
+      end: null
+    - character: "Dot; Marie"
+      performer: "Brynn O'Malley"
+      person_id: "13341"
+      covers: null
+      start: null
+      end: null
+    - character: "Blair Daniels; Harriet Pawling; Mrs.; Naomi Eisen; Nurse; Old Lady; Yvonne"
+      performer: "Colleen Fitzpatrick"
+      person_id: "19355"
+      covers: null
+      start: null
+      end: null
+    - character: "Alex; Billy Webster; Franz; Lee Randolph; Louis; Soldier"
+      performer: "Jeff Kready"
+      person_id: "54191"
+      covers: null
+      start: null
+      end: null
+    - character: "A Photographer; Betty; Celeste #1; Celeste #2; Elaine; Frieda"
+      performer: "Hayley Podschun"
+      person_id: "44689"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -186,6 +334,34 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Music Director"
+      name: "Caroline Humphris"
+      person_id: "14922"
+    - department: "music"
+      role: "Conductor"
+      name: "Caroline Humphris"
+      person_id: "14922"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Tom Murray"
+      person_id: "105529"
+    - department: "music"
+      role: "Conductor"
+      name: "Tom Murray"
+      person_id: "105529"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Shawn Gough"
+      person_id: "99588"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jason Carr"
+      person_id: "53111"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Caroline Humphris"
+      person_id: "14922"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Christopher Gattelli"
@@ -218,6 +394,66 @@ people:
       role: "associate director (uk)"
       name: "Tara Wilkinson"
       person_id: "103092"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Buntrock"
+      person_id: "98044"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Christopher Gattelli"
+      person_id: "18077"
+    - department: "direction"
+      role: "Associate Director/Choreographer, UK"
+      name: "Tara Wilkinson"
+      person_id: "103092"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Dave Solomon"
+      person_id: "21449"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Lou Castro"
+      person_id: "68872"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Menier Chocolate Factory Artistic Director"
+      name: "David Babani"
+      person_id: "21513"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -258,6 +494,58 @@ people:
       role: "hair and wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Farley"
+      person_id: "21723"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Sebastian Frost"
+      person_id: "99189"
+    - department: "design"
+      role: "Projection Design"
+      name: "Timothy Bird"
+      person_id: "105034"
+    - department: "design"
+      role: "Hair Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Nick Borisjuk"
+      person_id: "84646"
+    - department: "design"
+      role: "Assistant to the Scenic/Costume Designer, UK"
+      name: "Julie Bowles"
+      person_id: "pbp-juliebowles"
+    - department: "design"
+      role: "Assistant to the Scenic/Costume Designer, UK"
+      name: "Sarah Cant"
+      person_id: "pbp-sarahcant"
+    - department: "design"
+      role: "Assistant to the Scenic/Costume Designer, UK"
+      name: "Machiko Weston"
+      person_id: "pbp-machikoweston"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -271,6 +559,15 @@ people:
     - role: "executive producer"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Executive Producer"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Original Producer"
+      name: "The Menier Chocolate Factory"
+      person_id: "pbp-themenierchocolatefactory"
   crew:
     - role: "stage manager"
       name: "Jon Krause"
@@ -279,6 +576,15 @@ people:
       name: "Peter Hanson"
       person_id: "89208"
     - role: "assistant stage manager"
+      name: "Rachel Zack"
+      person_id: "90888"
+    - role: "Production Stage Manager"
+      name: "Peter Hanson"
+      person_id: "89208"
+    - role: "Stage Manager"
+      name: "Jon Krause"
+      person_id: "59039"
+    - role: "Assistant Stage Manager"
       name: "Rachel Zack"
       person_id: "90888"
   orchestra:
@@ -297,6 +603,34 @@ people:
     - instrument: "flute/clarinet/bass clarinet/alto saxophone"
       performer: "Todd Groves"
       person_id: "105229"
+      chair: null
+    - instrument: "Piano"
+      performer: "Caroline Humphris"
+      person_id: "14922"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Tom Murray"
+      person_id: "105529"
+      chair: null
+    - instrument: "Cello"
+      performer: "Mairi Dorman Phaneuf"
+      person_id: "71707"
+      chair: null
+    - instrument: "Violin"
+      performer: "Matthew Lehmann"
+      person_id: "76725"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Todd Groves"
+      person_id: "105229"
+      chair: null
+    - instrument: "Piano"
+      performer: "Tom Murray"
+      person_id: "105529"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Shawn Gough"
+      person_id: "99588"
       chair: null
   replacements: []
 box_office:
@@ -577,11 +911,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -619,7 +951,8 @@ The musical won the 1985 Pulitzer Prize for Drama, two Tony Awards for design (a
 | Field | Value |
 | --- | --- |
 | Opened | 2008-02-21 |
-| Previewed from | — |
+| Previewed from | 2008-01-25 |
+| Previews | unknown |
 | Closed | 2008-06-29 |
 | Performances | 149 |
 | Intermissions | 1 |
@@ -636,15 +969,30 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Photographer | Hayley Podschun |
+| A Photographer; Celeste #2 | Jessica Grové |
+| Alex; Bather; Soldier | Santino Fontana |
 | Bather | Santino Fontana |
+| Bather; Billy Webster; Louis | Drew McVety |
+| Bather; Louise | Kelsey Fowler |
+| Bather; Louise | Alison Jaye |
+| Betty; Frieda | Stacie Morgain Lewis |
 | Blair Daniels | Mary Beth Peil |
+| Blair Daniels; Old Lady | Mary Beth Peil |
 | Boatman | Alexander Gemignani |
+| Boatman; Dennis | Alexander Gemignani |
 | Bob Greenberg | Andrew Varela |
+| Bob Greenberg; Jules | Michael Cumpsty |
 | Celeste #1 | Brynn O'Malley |
+| Celeste #1; Elaine | Brynn O'Malley |
 | Celeste #2 | Jessica Grové |
+| Charles Redmond; Mr. | Ed Dixon |
 | Dot | Jenna Russell |
+| Dot; Marie | Jenna Russell |
+| Franz; Lee Randolph | David Turner |
 | Frieda | Stacie Morgain Lewis |
 | George (Act I) | Daniel Evans |
+| George (Act I); George (Act II) | Daniel Evans |
+| Harriet Pawling; Mrs.; Nurse | Anne L Nathan |
 | Jules | Michael Cumpsty |
 | Lee Randolph | David Turner |
 | Lee Randolph | Jeff Kready |
@@ -654,18 +1002,35 @@ No pre-Broadway engagement recorded.
 | Mr. | Ed Dixon |
 | Mrs. | Anne L Nathan |
 | Naomi Eisen | Colleen Fitzpatrick |
+| Naomi Eisen; Yvonne | Jessica Molaskey |
 | Yvonne | Jessica Molaskey |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Photographer; Betty; Celeste #1; Celeste #2; Elaine; Frieda | Hayley Podschun | Understudy/Swing |
+| Alex; Billy Webster; Franz; Lee Randolph; Louis; Soldier | Jeff Kready | Understudy/Swing |
+| Blair Daniels; Harriet Pawling; Mrs.; Naomi Eisen; Nurse; Old Lady; Yvonne | Colleen Fitzpatrick | Understudy/Swing |
+| Boatman; Bob Greenberg; Charles Redmond; Dennis; Jules; Mr. | Andrew Varela | Understudy/Swing |
+| Dot; Marie | Brynn O'Malley | Understudy/Swing |
+| George (Act I); George (Act II) | Santino Fontana | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Shawn Gough, Tom Murray |
+| Conductor | Caroline Humphris, Tom Murray |
+| Music Director | Caroline Humphris |
+| Musical Supervisor | Caroline Humphris |
+| Orchestrations | Jason Carr |
 | lyricist | Stephen Sondheim |
 | musical director | Caroline Humphris |
 | orchestrator | Jason Carr |
@@ -674,6 +1039,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Dave Solomon |
+| Assistant to the Choreographer | Lou Castro |
+| Associate Director/Choreographer, UK | Tara Wilkinson |
+| Director | Sam Buntrock |
+| Menier Chocolate Factory Artistic Director | David Babani |
+| Musical Staging | Christopher Gattelli |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | assistant director | Dave Solomon |
 | associate director (uk) | Tara Wilkinson |
 | choreographer (musical staging) | Christopher Gattelli |
@@ -687,6 +1067,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Scenic/Costume Designer, UK | Julie Bowles, Machiko Weston, Sarah Cant |
+| Associate Costume Design | Matthew Pachtman |
+| Associate Lighting Design | Paul Toben |
+| Associate Sound Design | Nick Borisjuk |
+| Costume Design | David Farley |
+| Hair Design | Tom Watson |
+| Lighting Design | Ken Billington |
+| Make-Up Design | Angelina Avallone |
+| Projection Design | Timothy Bird |
+| Sound Design | Sebastian Frost |
+| Wig Design | Tom Watson |
 | associate costume designer | Matthew Pachtman |
 | associate lighting designer | Paul Toben |
 | associate sound designer | Nick Borisjuk |
@@ -702,6 +1093,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Denise Cooper |
+| Company Manager Assistant | Brent McCreary |
+| Executive Producer | Sydney Beers |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Original Producer | The Menier Chocolate Factory |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Inc. Spotco |
 | company manager | Nancy Mulliner |
 | company manager assistant | Brent McCreary |
@@ -717,6 +1118,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Rachel Zack |
+| Production Stage Manager | Peter Hanson |
+| Stage Manager | Jon Krause |
 | assistant stage manager | Rachel Zack |
 | production stage manager | Peter Hanson |
 | stage manager | Jon Krause |
@@ -725,6 +1129,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Cello | Mairi Dorman Phaneuf |
+| Keyboard | Shawn Gough, Tom Murray |
+| Piano | Caroline Humphris, Tom Murray |
+| Violin | Matthew Lehmann |
+| Woodwinds | Todd Groves |
 | cello | Mairi Dorman Phaneuf |
 | flute/clarinet/bass clarinet/alto saxophone | Todd Groves |
 | keyboard | Thomas Murray |
@@ -734,6 +1143,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Animation & Visual Effects Production | The Knifedge Creative Network |
+| Book | James Lapine |
+| Dance Captain | Hayley Podschun |
+| Dialect Coach | Kate Wilson |
+| Events Photographer | Anita Shevett, Steve Shevett |
+| House Contractor | Matthew Lehmann |
+| In Association with | Barbara Manocherian, Bob Boyett, Caro Newling, Debra Black, JAM Theatricals, Jennifer Manocherian, Mark Rubinstein LTD., Neal Street Productions, Ostar Productions, Stephanie P McClelland, Stewart F. Lane/Bonnie Comley |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | John Miller |
+| Originally Directed on Broadway | James Lapine |
+| Photographer | Joan Marcus |
+| Produced Original Production in 1983 | Playwrights Horizons |
+| Production Staff | Actors' Equity Association |
+| Properties Coordinator | Kathy FabianPropstar |
+| Roundabout Technical Supervisor | Steve Beers |
+| Set Design | David Farley |
+| Synthesizer Programmer | Bruce Samuels |
 | bookwriter | James Lapine |
 | dance captain | Hayley Podschun |
 | dialect coach | Kate Wilson |
@@ -797,12 +1225,9 @@ As the park empties for the evening, George returns. He misses Dot and laments t
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

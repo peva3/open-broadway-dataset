@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-10-07"
-  closing: null
+  closing: "1938-06-01"
 counts:
   previews: null
   performances: 288
@@ -22,7 +22,7 @@ venues:
     - name: "Plymouth Theatre"
       city: "New York"
       start: "1937-10-07"
-      end: null
+      end: "1938-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -115,12 +115,22 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "John Golden"
       person_id: "57569"
+    - role: "Producer"
+      name: "John Golden"
+      person_id: "57569"
   crew:
     - role: "general stage manager"
+      name: "Robert Burton"
+      person_id: "93826"
+    - role: "General Stage Manager"
       name: "Robert Burton"
       person_id: "93826"
   orchestra: []
@@ -157,7 +167,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -195,12 +204,13 @@ The film follows the story of a society matron whose newfound religious fervor c
 | --- | --- |
 | Opened | 1937-10-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-06-01 |
 | Performances | 288 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Plymouth Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -228,6 +238,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -240,12 +254,16 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward G Cooke |
+| Press Representative | Rowland Field |
+| Producer | John Golden |
 | company manager | Edward G Cooke |
 | press representative | Rowland Field |
 | producer | John Golden |
@@ -254,6 +272,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | Robert Burton |
 | general stage manager | Robert Burton |
 
 ## Orchestra
@@ -264,6 +283,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Rachel Crothers |
 | playwright | Rachel Crothers |
 | theatre owner / operator | Plymouth Theatre Corporation |
 
@@ -286,7 +306,6 @@ While at the house, her fervor and sermons alienate friends "Hutchie" and Leonor
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

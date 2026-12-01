@@ -108,6 +108,10 @@ people:
       role: "director"
       name: "Herbert Machiz"
       person_id: "46662"
+    - department: "direction"
+      role: "Director"
+      name: "Herbert Machiz"
+      person_id: "46662"
     - department: "design"
       role: "costume designer"
       name: "Miles White"
@@ -120,6 +124,18 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -127,10 +143,19 @@ people:
     - role: "producer"
       name: "John C Wilson"
       person_id: "57054"
+    - role: "Producer"
+      name: "John C Wilson"
+      person_id: "57054"
   crew:
     - role: "stage manager"
       name: "Peter Pell"
       person_id: "89377"
+    - role: "Stage Manager"
+      name: "Peter Pell"
+      person_id: "89377"
+    - role: "Stage Manager"
+      name: "Madison Myers"
+      person_id: "pbp-madisonmyers"
   orchestra: []
   replacements: []
 box_office:
@@ -163,7 +188,7 @@ awards:
     result: "nominated"
     recipient: "Oliver Smith"
     recipient_type: "person"
-    person_id: null
+    person_id: "85993"
     productions:
       - "A Clearing in the Woods"
       - "Candide"
@@ -221,6 +246,7 @@ sources:
 | --- | --- |
 | Opened | 1957-01-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-02-09 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -253,6 +279,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -261,12 +291,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herbert Machiz |
 | director | Herbert Machiz |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | costume designer | Miles White |
 | lighting designer | Peggy Clark |
 | scenic designer | Oliver Smith |
@@ -275,6 +309,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | C Edwin Knill |
+| Press Representative | Lila Glaser King, Martin Shwartz, Richard Maney |
+| Producer | John C Wilson |
 | press representative | Martin Shwartz |
 | producer | John C Wilson |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -283,6 +320,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Madison Myers, Peter Pell |
 | stage manager | Peter Pell |
 
 ## Orchestra
@@ -293,6 +331,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "The Europeans" | Henry James |
+| Produced In Association With | Theatre Corporation of America |
+| Writer | Randolph Carter |
 | playwright | Randolph Carter |
 
 ## Box Office

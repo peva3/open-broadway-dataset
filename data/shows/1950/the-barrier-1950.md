@@ -149,6 +149,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sally; Young Cora Singer"
+      performer: "Charlotte Holloman"
+      person_id: "17315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Thomas Norwood; Young Norwood Singer"
+      performer: "Lawrence Tibbett"
+      person_id: "65393"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -161,6 +175,10 @@ people:
       role: "composer"
       name: "Jan Meyerowitz"
       person_id: "52416"
+    - department: "music"
+      role: "Musical Director"
+      name: "Herbert Zipper"
+      person_id: "46763"
     - department: "direction"
       role: "choreographer"
       name: "Charles Weidman"
@@ -169,16 +187,41 @@ people:
       role: "director (staging)"
       name: "Doris Humphrey"
       person_id: "24694"
+    - department: "direction"
+      role: "Staging"
+      name: "Doris Humphrey"
+      person_id: "24694"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Doris Humphrey"
+      person_id: "24694"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Charles Weidman"
+      person_id: "17134"
     - department: "design"
       role: "scenic designer"
+      name: "HA Condell"
+      person_id: "42755"
+    - department: "design"
+      role: "Scenic Design"
       name: "HA Condell"
       person_id: "42755"
   producers:
     - role: "producer"
       name: "Joel Spector"
       person_id: "56619"
+    - role: "Producer"
+      name: "Michael Myerberg"
+      person_id: "79007"
+    - role: "Producer"
+      name: "Joel Spector"
+      person_id: "56619"
   crew:
     - role: "stage manager"
+      name: "John Paul"
+      person_id: "58315"
+    - role: "Stage Manager"
       name: "John Paul"
       person_id: "58315"
   orchestra: []
@@ -244,6 +287,7 @@ sources:
 | --- | --- |
 | Opened | 1950-11-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-11-04 |
 | Performances | 4 |
 | Intermissions | 1 |
@@ -262,6 +306,7 @@ No pre-Broadway engagement recorded.
 | Assistant to the Undertaker | Stuart Hodes |
 | Bert | Wilton Clary |
 | Colonel Thomas Norwood | Lawrence Tibbett |
+| Colonel Thomas Norwood; Young Norwood Singer | Lawrence Tibbett |
 | Cora Lewis | Muriel Rahn |
 | Fred Higgins | Richard Dennis |
 | Houseman | John Diggs |
@@ -269,6 +314,7 @@ No pre-Broadway engagement recorded.
 | Maid | Reri Grist |
 | Plantation Storekeeper | Robert Tankersley |
 | Sally | Charlotte Holloman |
+| Sally; Young Cora Singer | Charlotte Holloman |
 | Sam | Laurence Watson |
 | Talbot | Victor Thorley |
 | The Bride | Helene Ellis |
@@ -283,10 +329,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Herbert Zipper |
 | composer | Jan Meyerowitz |
 | musical director | Herbert Zipper |
 
@@ -294,6 +345,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Charles Weidman, Doris Humphrey |
+| Staging | Doris Humphrey |
 | choreographer | Charles Weidman |
 | director (staging) | Doris Humphrey |
 
@@ -301,18 +354,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | HA Condell |
 | scenic designer | HA Condell |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Joel Spector, Michael Myerberg |
 | producer | Joel Spector |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | John Paul |
 | stage manager | John Paul |
 
 ## Orchestra
@@ -323,6 +379,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Langston Hughes |
+| Lyrics | Langston Hughes |
+| Music | Jan Meyerowitz |
 | bookwriter | Langston Hughes |
 
 ## Box Office

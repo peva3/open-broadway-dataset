@@ -275,6 +275,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Radio Aces"
+      person_id: "pbp-radioaces"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -287,12 +294,24 @@ people:
       role: "musical director"
       name: "Lou Forman"
       person_id: "68885"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lou Forman"
+      person_id: "68885"
     - department: "direction"
       role: "director"
       name: "Jean Le Seyeux"
       person_id: "53624"
     - department: "direction"
       role: "choreographer"
+      name: "Truly McGee"
+      person_id: "106269"
+    - department: "direction"
+      role: "Director"
+      name: "Jean Le Seyeux"
+      person_id: "53624"
+    - department: "direction"
+      role: "Choreographer"
       name: "Truly McGee"
       person_id: "106269"
     - department: "design"
@@ -303,11 +322,22 @@ people:
       role: "scenic designer"
       name: "Edouard Halouze"
       person_id: "27600"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edouard Halouze"
+      person_id: "27600"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hilarie Mahieu &amp; Co."
+      person_id: "pbp-hilariemahieuampco"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Clifford C Fischer"
+      person_id: "19062"
+    - role: "Producer"
       name: "Clifford C Fischer"
       person_id: "19062"
   crew: []
@@ -375,6 +405,7 @@ sources:
 | --- | --- |
 | Opened | 1942-09-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-10-11 |
 | Performances | 54 |
 | Intermissions | 0 |
@@ -419,6 +450,7 @@ No pre-Broadway engagement recorded.
 | Performer | Aces |
 | Performer | Sally Keith |
 | Performer | Bert Wheeler |
+| Performer | Radio Aces |
 | Priorette Show Girl | Theo Willis |
 | Priorette Show Girl | Lucille Casey |
 | Priorette Show Girl | Mary Siem |
@@ -432,10 +464,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Lou Forman |
 | composer | Jerry Seelen |
 | musical director | Lou Forman |
 
@@ -443,6 +480,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Truly McGee |
+| Director | Jean Le Seyeux |
 | choreographer | Truly McGee |
 | director | Jean Le Seyeux |
 
@@ -450,6 +489,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Hilarie Mahieu &amp; Co. |
+| Scenic Design | Edouard Halouze |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Edouard Halouze |
 
@@ -457,6 +498,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Clifford C Fischer |
 | producer | Clifford C Fischer |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -470,7 +512,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Assembler | Clifford C Fischer |
+| Lyrics | Jerry Seelen, Lester Lee |
+| Music | Jerry Seelen, Lester Lee |
+| Produced by Arrangement with | Messrs Shubert |
 
 ## Box Office
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1932-06-06"
       end: "1932-07-02"
@@ -226,6 +226,202 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"Be a Little Lackadaisical\" Performer; \"I Didn't Know That It Was Loaded\" Performer; \"Let's Go Lovin'\" Performer; \"Personally Yours\" Performer; \"This is Different, Dear\" Performer; Minsky's Maiden"
+      performer: "Gertrude Blake"
+      person_id: "40178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Be a Little Lackadaisical\" Performer; \"I Didn't Know That It Was Loaded\" Performer; \"Let's Go Lovin'\" Performer; \"Personally Yours\" Performer; \"This Is Different, Dear\" Performer; Minsky's Maiden"
+      performer: "Billie Burns"
+      person_id: "11351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hey Nonny Nonny\" Performer; \"Hollywood\" Performer; \"Orientale Moderne\" Dancer; \"The Season Ended\" Performer; Alice; Mrs. Blauvelt"
+      performer: "Joan Carter Waddell"
+      person_id: "55853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ludwig; The Other"
+      performer: "Wilma Cox"
+      person_id: "111840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hey Nonny Nonny\" Performer; Minsky; The Editor"
+      performer: "Richie Craig Jr."
+      person_id: "93293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Be a Little Lackadaisical\" Performer; \"I Didn't Know That It Was Loaded\" Performer; \"Let's Go Lovin'\" Performer; \"Personally Yours\" Performer; \"This Is Different, Dear\" Performer; Minsky's Maiden"
+      performer: "Edna Eustace"
+      person_id: "27423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Be a Little Lackadaisical\" Performer; \"I Didn't Know That It Was Loaded\" Performer; \"Let's Go Lovin'\" Performer; \"Personally Yours\" Performer; \"This Is Different, Dear\" Performer; Minsky's Maiden"
+      performer: "Mitzi Garner"
+      person_id: "81228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Be a Little Lackadaisical\" Performer; \"I Didn't Know That It Was Loaded\" Performer; \"Let's Go Lovin'\" Performer; \"Personally Yours\" Performer; \"This Is Different, Dear\" Performer; Minsky's Maiden"
+      performer: "Ruth Gordon"
+      person_id: "97178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Be a Little Lackadaisical\" Performer; \"I Didn't Know That It Was Loaded\" Performer; \"Let's Go Lovin'\" Performer; \"Personally Yours\" Performer; \"This Is Different, Dear\" Performer; Minsky's Maiden"
+      performer: "Gypsy Hollis"
+      person_id: "42485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Be a Little Lackadaisical\" Performer; \"I Didn't Know That It Was Loaded\" Performer; \"Let's Go Lovin'\" Performer; \"Personally Yours\" Performer; \"This Is Different, Dear\" Performer; Minsky's Maiden"
+      performer: "Joann Larkin"
+      person_id: "56073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Be a Little Lackadaisical\" Performer; \"I Didn't Know That It Was Loaded\" Performer; \"Let's Go Lovin'\" Performer; \"Personally Yours\" Performer; \"This Is Different, Dear\" Performer; Minsky's Maiden"
+      performer: "Tina Marie Jensen"
+      person_id: "105138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hey Nonny Nonny\" Performer; \"In Those Good Old Horsecar Days\" Performer; \"Let's Go Lovin'\" Performer; \"On My Nude Ranch With You\" Performer; \"Tell Me Something About Yourself\" Performer; \"Three Little Columnists\" Performer; Earl; Otto Kahn; The Other"
+      performer: "John McCauley"
+      person_id: "58096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Be a Little Lackadaisical\" Performer; \"I Didn't Know That It Was Loaded\" Performer; \"Let's Go Lovin'\" Performer; \"Personally Yours\" Performer; \"This Is Different, Dear\" Performer; Minsky's Maiden"
+      performer: "Bunny Moore"
+      person_id: "13473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Easily Amused\" Performer; \"Hey Nonny Nonny\" Performer; \"Hollywood\" Performer; \"I'm Really Not That Way\" Performer; \"Television\" Performer; \"Wouldn't That Be Wonderful\" Performer; Gene; The Reporter"
+      performer: "Frank Morgan"
+      person_id: "35790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hey Nonny Nonny\" Performer; \"In Those Good Old Horsecar Days\" Performer; \"Let's Go Lovin'\" Performer; \"The Season Ended\" Performer; \"Three Little Columnists\" Performer; \"Wouldn't That Be Wonderful\" Performer; First Director; Mr. Blauvelt; The Other"
+      performer: "Jerry Norris"
+      person_id: "54998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Be a Little Lackadaisical\" Performer; \"I Didn't Know That It Was Loaded\" Performer; \"Let's Go Lovin'\" Performer; \"Personally Yours\" Performer; \"This Is Different, Dear\" Performer; Minsky's Maiden"
+      performer: "Jean O'Neill"
+      person_id: "53692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Be a Little Lackadaisical\" Performer; \"I Didn't Know That It Was Loaded\" Performer; \"Let's Go Lovin'\" Performer; \"Personally Yours\" Performer; \"This Is Different, Dear\" Performer; Minsky's Maiden"
+      performer: "Estelle Phillips"
+      person_id: "31801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Be a Little Lackadaisical\" Performer; \"I Didn't Know That It Was Loaded\" Performer; \"Let's Go Lovin'\" Performer; \"Personally Yours\" Performer; \"This Is Different, Dear\" Performer; Minsky's Maiden"
+      performer: "Rita Reese"
+      person_id: "93529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Be a Little Lackadaisical\" Performer; \"I Didn't Know That It Was Loaded\" Performer; \"Let's Go Lovin'\" Performer; \"Personally Yours\" Performer; \"This Is Different, Dear\" Performer; Minsky's Maiden"
+      performer: "Virginia Renaud"
+      person_id: "108001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hey Nonny Nonny\" Performer; \"In Those Good Old Horsecar Days\" Performer; \"Three Little Columnists\" Performer; Dr. Ludwig; General Baddum; Second Director; The Cop; The Juvenile; The Other"
+      performer: "Erik Rhodes"
+      person_id: "31349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hey Nonny Nonny\" Performer; \"Let's Go Lovin'\" Performer; Candy Butcher; The Other"
+      performer: "Ralph Sanford"
+      person_id: "91172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Lady in Waiting\" Performer; \"Manhattan Lullaby\" Performer; Alla; Louisa; Tillie Bons"
+      performer: "Ann Seymour"
+      person_id: "5415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Be a Little Lackadaisical\" Performer; \"Hey Nonny Nonny\" Performer; \"Let's Go Lovin'\" Performer; \"On My Nude Ranch With You\" Performer; \"Wouldn't That Be Wonderful\" Performer; Carmen; The Other"
+      performer: "Penny Singleton"
+      person_id: "pbp-pennysingleton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Be a Little Lackadaisical\" Performer; \"I Didn't Know That It Was Loaded\" Performer; \"Let's Go Lovin'\" Performer; \"Personally Yours\" Performer; \"This Is Different, Dear\" Performer; Minsky's Maiden"
+      performer: "Charlotte Stoll"
+      person_id: "17382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Be a Little Lackadaisical\" Performer; \"I Didn't Know That It Was Loaded\" Performer; \"Let's Go Lovin'\" Performer; \"Personally Yours\" Performer; \"This Is Different, Dear\" Performer; Minsky's Maiden"
+      performer: "Bee Sullivan"
+      person_id: "9005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"I Didn't Know That It Was Loaded\" Performer; Norn"
+      performer: "Mildred Tolle"
+      person_id: "79909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Personally Yours\" Performer; \"This Is Different, Dear\" Performer; \"Be a Little Lackadaisical\" Performer; \"I Didn't Know That It Was Loaded\" Performer; \"Let's Go Lovin'\" Performer; Minsky's Maiden"
+      performer: "Peggy Walsh"
+      person_id: "88717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Be a Little Lackadaisical\" Performer; \"I Didn't Know That It Was Loaded\" Performer; \"Let's Go Lovin'\" Performer; \"Personally Yours\" Performer; \"This Is Different, Dear\" Performer; Minsky's Maiden"
+      performer: "Deniston Wilson"
+      person_id: "22990"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -242,12 +438,24 @@ people:
       role: "musical director"
       name: "Sherry Magee"
       person_id: "99825"
+    - department: "music"
+      role: "Musical Director"
+      name: "Sherry Magee"
+      person_id: "99825"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander Leftwich"
       person_id: "2653"
     - department: "direction"
       role: "choreographer"
+      name: "Dave Gould"
+      person_id: "21406"
+    - department: "direction"
+      role: "Staging"
+      name: "Alexander Leftwich"
+      person_id: "2653"
+    - department: "direction"
+      role: "Choreographer"
       name: "Dave Gould"
       person_id: "21406"
     - department: "design"
@@ -258,10 +466,32 @@ people:
       role: "scenic designer (co-scenic designer)"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mme. Berthe"
+      person_id: "pbp-mmeberthe"
   producers:
     - role: "producer"
       name: "Forrest C Haring"
       person_id: "34433"
+    - role: "Producer"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - role: "Producer"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
   crew: []
   orchestra: []
   replacements: []
@@ -319,7 +549,7 @@ sources:
 
 # Hey Nonny Nonny!
 
-*Original musical · opened 06 June 1932 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 06 June 1932 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -327,11 +557,12 @@ sources:
 | --- | --- |
 | Opened | 1932-06-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1932-07-02 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -345,12 +576,38 @@ No pre-Broadway engagement recorded.
 | "Be a Little Lackadaisical" Performer | Gypsy Hollis |
 | "Be a Little Lackadaisical" Performer | Jean O'Neill |
 | "Be a Little Lackadaisical" Performer | Rita Reese |
+| "Be a Little Lackadaisical" Performer; "Hey Nonny Nonny" Performer; "Let's Go Lovin'" Performer; "On My Nude Ranch With You" Performer; "Wouldn't That Be Wonderful" Performer; Carmen; The Other | Penny Singleton |
+| "Be a Little Lackadaisical" Performer; "I Didn't Know That It Was Loaded" Performer; "Let's Go Lovin'" Performer; "Personally Yours" Performer; "This Is Different, Dear" Performer; Minsky's Maiden | Tina Marie Jensen |
+| "Be a Little Lackadaisical" Performer; "I Didn't Know That It Was Loaded" Performer; "Let's Go Lovin'" Performer; "Personally Yours" Performer; "This Is Different, Dear" Performer; Minsky's Maiden | Virginia Renaud |
+| "Be a Little Lackadaisical" Performer; "I Didn't Know That It Was Loaded" Performer; "Let's Go Lovin'" Performer; "Personally Yours" Performer; "This Is Different, Dear" Performer; Minsky's Maiden | Billie Burns |
+| "Be a Little Lackadaisical" Performer; "I Didn't Know That It Was Loaded" Performer; "Let's Go Lovin'" Performer; "Personally Yours" Performer; "This Is Different, Dear" Performer; Minsky's Maiden | Bunny Moore |
+| "Be a Little Lackadaisical" Performer; "I Didn't Know That It Was Loaded" Performer; "Let's Go Lovin'" Performer; "Personally Yours" Performer; "This Is Different, Dear" Performer; Minsky's Maiden | Charlotte Stoll |
+| "Be a Little Lackadaisical" Performer; "I Didn't Know That It Was Loaded" Performer; "Let's Go Lovin'" Performer; "Personally Yours" Performer; "This Is Different, Dear" Performer; Minsky's Maiden | Deniston Wilson |
+| "Be a Little Lackadaisical" Performer; "I Didn't Know That It Was Loaded" Performer; "Let's Go Lovin'" Performer; "Personally Yours" Performer; "This Is Different, Dear" Performer; Minsky's Maiden | Edna Eustace |
+| "Be a Little Lackadaisical" Performer; "I Didn't Know That It Was Loaded" Performer; "Let's Go Lovin'" Performer; "Personally Yours" Performer; "This Is Different, Dear" Performer; Minsky's Maiden | Estelle Phillips |
+| "Be a Little Lackadaisical" Performer; "I Didn't Know That It Was Loaded" Performer; "Let's Go Lovin'" Performer; "Personally Yours" Performer; "This is Different, Dear" Performer; Minsky's Maiden | Gertrude Blake |
+| "Be a Little Lackadaisical" Performer; "I Didn't Know That It Was Loaded" Performer; "Let's Go Lovin'" Performer; "Personally Yours" Performer; "This Is Different, Dear" Performer; Minsky's Maiden | Gypsy Hollis |
+| "Be a Little Lackadaisical" Performer; "I Didn't Know That It Was Loaded" Performer; "Let's Go Lovin'" Performer; "Personally Yours" Performer; "This Is Different, Dear" Performer; Minsky's Maiden | Jean O'Neill |
+| "Be a Little Lackadaisical" Performer; "I Didn't Know That It Was Loaded" Performer; "Let's Go Lovin'" Performer; "Personally Yours" Performer; "This Is Different, Dear" Performer; Minsky's Maiden | Joann Larkin |
+| "Be a Little Lackadaisical" Performer; "I Didn't Know That It Was Loaded" Performer; "Let's Go Lovin'" Performer; "Personally Yours" Performer; "This Is Different, Dear" Performer; Minsky's Maiden | Mitzi Garner |
+| "Be a Little Lackadaisical" Performer; "I Didn't Know That It Was Loaded" Performer; "Let's Go Lovin'" Performer; "Personally Yours" Performer; "This Is Different, Dear" Performer; Minsky's Maiden | Bee Sullivan |
+| "Be a Little Lackadaisical" Performer; "I Didn't Know That It Was Loaded" Performer; "Let's Go Lovin'" Performer; "Personally Yours" Performer; "This Is Different, Dear" Performer; Minsky's Maiden | Rita Reese |
+| "Be a Little Lackadaisical" Performer; "I Didn't Know That It Was Loaded" Performer; "Let's Go Lovin'" Performer; "Personally Yours" Performer; "This Is Different, Dear" Performer; Minsky's Maiden | Ruth Gordon |
+| "Easily Amused" Performer; "Hey Nonny Nonny" Performer; "Hollywood" Performer; "I'm Really Not That Way" Performer; "Television" Performer; "Wouldn't That Be Wonderful" Performer; Gene; The Reporter | Frank Morgan |
 | "Hey Nonny Nonny" Performer | Jack McCauley |
 | "Hey Nonny Nonny" Performer | Richie Craig Jr. |
+| "Hey Nonny Nonny" Performer; "Hollywood" Performer; "Orientale Moderne" Dancer; "The Season Ended" Performer; Alice; Mrs. Blauvelt | Joan Carter Waddell |
+| "Hey Nonny Nonny" Performer; "In Those Good Old Horsecar Days" Performer; "Let's Go Lovin'" Performer; "On My Nude Ranch With You" Performer; "Tell Me Something About Yourself" Performer; "Three Little Columnists" Performer; Earl; Otto Kahn; The Other | John McCauley |
+| "Hey Nonny Nonny" Performer; "In Those Good Old Horsecar Days" Performer; "Let's Go Lovin'" Performer; "The Season Ended" Performer; "Three Little Columnists" Performer; "Wouldn't That Be Wonderful" Performer; First Director; Mr. Blauvelt; The Other | Jerry Norris |
+| "Hey Nonny Nonny" Performer; "In Those Good Old Horsecar Days" Performer; "Three Little Columnists" Performer; Dr. Ludwig; General Baddum; Second Director; The Cop; The Juvenile; The Other | Erik Rhodes |
+| "Hey Nonny Nonny" Performer; "Let's Go Lovin'" Performer; Candy Butcher; The Other | Ralph Sanford |
+| "Hey Nonny Nonny" Performer; Minsky; The Editor | Richie Craig Jr. |
 | "Hollywood" Performer | Frank Morgan |
 | "I Didn't Know That It Was Loaded" Performer | Tina Marie Jensen |
 | "I Didn't Know That It Was Loaded" Performer | Bunny Moore |
 | "I Didn't Know That It Was Loaded" Performer | Bee Sullivan |
+| "I Didn't Know That It Was Loaded" Performer; Norn | Mildred Tolle |
+| "Lady in Waiting" Performer; "Manhattan Lullaby" Performer; Alla; Louisa; Tillie Bons | Ann Seymour |
 | "Let's Go Lovin'" Performer | Virginia Renaud |
 | "Let's Go Lovin'" Performer | Billie Burns |
 | "Let's Go Lovin'" Performer | Charlotte Stoll |
@@ -358,6 +615,7 @@ No pre-Broadway engagement recorded.
 | "Personally Yours" Performer | Edna Eustace |
 | "Personally Yours" Performer | Peggy Walsh |
 | "Personally Yours" Performer | Ruth Gordon |
+| "Personally Yours" Performer; "This Is Different, Dear" Performer; "Be a Little Lackadaisical" Performer; "I Didn't Know That It Was Loaded" Performer; "Let's Go Lovin'" Performer; Minsky's Maiden | Peggy Walsh |
 | "This Is Different, Dear" Performer | Estelle Phillips |
 | "This Is Different, Dear" Performer | Mitzi Garner |
 | "Three Little Columnists" Performer | Erik Rhodes |
@@ -367,6 +625,7 @@ No pre-Broadway engagement recorded.
 | Minsky's Maiden | Deniston Wilson |
 | Minsky's Maiden | Gertrude Blake |
 | Minsky's Maiden | Joann Larkin |
+| Mrs. Ludwig; The Other | Wilma Cox |
 | Norn | Mildred Tolle |
 | The Other | Wilma Cox |
 | The Other | Dorothy McNulty |
@@ -377,10 +636,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Sherry Magee |
 | composer | Alberta Nichols |
 | lyricist | Ogden Nash |
 | musical director | Sherry Magee |
@@ -389,6 +653,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Dave Gould |
+| Staging | Alexander Leftwich |
 | choreographer | Dave Gould |
 | director (staging) | Alexander Leftwich |
 
@@ -396,6 +662,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons, Mme. Berthe |
+| Scenic Design | Jo Mielziner, Raymond Sovey |
 | costume designer (co-costume designer) | Helene Pons |
 | scenic designer (co-scenic designer) | Raymond Sovey |
 
@@ -403,6 +671,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Forrest C Haring, John H. Del Bondio |
 | producer | Forrest C Haring |
 
 ## Stage Crew
@@ -417,6 +686,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Majestic Hotel" Writer | Erik Rhodes, Jerry Norris, Mildred Tolle, Ralph Sanford, Richie Craig Jr. |
+| Book | Michael H Cleary, Ogden Nash |
+| Conception | Florence Calkins |
+| Lyrics | Herman Hupfeld, Malcolm McComb, Mann Holiner, Max Lief, Nathaniel Lief, Ogden Nash |
+| Music | Alberta Nichols, Herman Hupfeld, Michael H Cleary, Will Irwin |
+| Writer | EB White, Florence Calkins, Harry Ruskin |
 | playwright | EB White |
 
 ## Box Office

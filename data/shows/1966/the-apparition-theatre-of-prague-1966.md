@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1966-11-16"
       end: "1966-12-03"
@@ -108,8 +108,21 @@ people:
       role: "director"
       name: "Jiri Srnec"
       person_id: "55733"
+    - department: "direction"
+      role: "Director"
+      name: "Jiri Srnec"
+      person_id: "55733"
   producers:
     - role: "producer"
+      name: "Norman Twain"
+      person_id: "85512"
+    - role: "Producer"
+      name: "Carroll Masterson"
+      person_id: "15174"
+    - role: "Producer"
+      name: "Harris Masterson"
+      person_id: "43654"
+    - role: "Producer"
       name: "Norman Twain"
       person_id: "85512"
   crew: []
@@ -169,7 +182,7 @@ sources:
 
 # The Apparition Theatre of Prague
 
-*Original production · opened 16 November 1966 at the Cort Theatre (Broadway), New York*
+*Original production · opened 16 November 1966 at the Cort Theatre, New York*
 
 ## Run
 
@@ -177,11 +190,12 @@ sources:
 | --- | --- |
 | Opened | 1966-11-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1966-12-03 |
 | Performances | 21 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -209,6 +223,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -217,6 +235,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jiri Srnec |
 | director | Jiri Srnec |
 
 ## Design
@@ -227,6 +246,11 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Virginia Snow |
+| General Manager | Sherman Gross |
+| Press Assistant | Carl Samrock |
+| Press Representative | Max Eisen |
+| Producer | Carroll Masterson, Harris Masterson, Norman Twain |
 | company manager | Virginia Snow |
 | general manager | Sherman Gross |
 | press assistant | Carl Samrock |
@@ -245,6 +269,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Jiri Srnec |
+| Music | The Jimmy Giuffre Quartet |
+| Music Contractor | Herbert Harris |
+| Production Coordinator | Ivan Englich |
 | music contractor | Herbert Harris |
 | production coordinator | Ivan Englich |
 

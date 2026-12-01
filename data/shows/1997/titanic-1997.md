@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-03-29"
   opening: "1997-04-23"
   closing: "1999-03-21"
 counts:
@@ -331,7 +331,363 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Matthew Bennett"
+      person_id: "76661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joseph Kolinski"
+      person_id: "59737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain E.J. Smith"
+      performer: "John Cunningham"
+      person_id: "57197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephen R Buntrock"
+      person_id: "101377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clarke Thorell"
+      person_id: "18741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Kandel"
+      person_id: "87741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Henry Stram"
+      person_id: "46402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Officer William Murdoch; 2nd Class Passenger"
+      performer: "David Costabile"
+      person_id: "21640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Danny Burstein"
+      person_id: "21151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger; Ida Straus"
+      performer: "Alma Cuervo"
+      person_id: "3922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Class Passenger; 2nd Class Passenger; Frederick Fleet"
+      performer: "David Elder"
+      person_id: "21698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adam Pelty"
+      person_id: "813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger; Isidor Straus"
+      performer: "Larry Keith"
+      person_id: "64732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Jellison"
+      person_id: "57838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Don Stephenson"
+      person_id: "24111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Class Passenger; Kate McGowen"
+      performer: "Jennifer Piech"
+      person_id: "54584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Bolton"
+      person_id: "56925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Class Passenger; Jim Farrell"
+      performer: "Clarke Thorell"
+      person_id: "18741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Wells"
+      person_id: "18173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger; Bandsman Bricoux; Quartermaster Robert Hichens"
+      performer: "Adam Alexi Malle"
+      person_id: "751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger; Charlotte Cardoza"
+      performer: "Becky Ann Baker"
+      person_id: "8971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger; 3rd Officer Herbert J. Pitman; The Major"
+      performer: "Matthew Bennett"
+      person_id: "76661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caroline Neville"
+      performer: "Judy Blazer"
+      person_id: "60764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Class Passenger; 2nd Officer Charles Lightoller"
+      performer: "John Bolton"
+      person_id: "56925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Class Passenger; 3rd Class Passenger; Edith Corse Evans"
+      performer: "Mindy Cooper"
+      person_id: "80227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger; Madeleine Astor"
+      performer: "Lisa Datz"
+      person_id: "67972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger; Eleanor Widener"
+      performer: "Jody Gelb"
+      person_id: "56203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger; Mme. Aubert"
+      performer: "Kimberly Hester"
+      person_id: "63852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Class Passenger; Kate Mullins"
+      performer: "Erin Hill"
+      person_id: "31379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger; Marion Thayer"
+      performer: "Robin Irwin"
+      person_id: "95143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger; Benjamin Guggenheim"
+      performer: "Joseph Kolinski"
+      person_id: "59737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Class Passenger; Kate Murphey"
+      performer: "Theresa McCarthy"
+      person_id: "104252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger; John B. Thayer"
+      performer: "Michael Mulheren"
+      person_id: "79006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger; Chief Engineer Joseph Bell; Wallace Hartley"
+      performer: "Ted Sperling"
+      person_id: "103286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger; Bellboy"
+      performer: "Mara Stephens"
+      person_id: "71960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger; Frank Carlson; George Widener"
+      performer: "Henry Stram"
+      person_id: "46402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger; 4th Officer Joseph Boxhall; Bandsman Taylor; J. H. Rogers"
+      performer: "Andy Taylor"
+      person_id: "4909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger; J. J. Astor"
+      performer: "William Youmans"
+      person_id: "111739"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Kate Mullins; Kate Murphey; Madeline Astor; Mme. Aubert"
+      performer: "Melissa Bell Chait"
+      person_id: "78089"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; 2nd Officer Charles Lightoller; Benjamin Guggenheim; Chief Engineer Joseph Bell; Frederick Fleet; George Widener; Jim Farrell; John B. Thayer; Quartermaster Robert Hichens; Wallace Hartley"
+      performer: "Jonathan Brody"
+      person_id: "59103"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; 3rd Officer Herbert J. Pitman; 4th Officer Joseph Boxhall; Benjamin Guggenheim; Captain E.J. Smith; Edgar Beane; George Widener; Isidor Straus; J. H. Rogers; J. J. Astor; John B. Thayer; The Major"
+      performer: "John Jellison"
+      person_id: "57838"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; 4th Officer Joseph Boxhall; Frederick Barrett; Harold Bride; J. H. Rogers; Jim Farrell; Quartermaster Robert Hichens"
+      performer: "Drew McVety"
+      person_id: "25827"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Alice Beane; Charlotte Cardoza; Eleanor Widener; Ida Straus; Marion Thayer"
+      performer: "Kay Walbye"
+      person_id: "62899"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Stacey Pepper"
+      person_id: "100746"
+      covers: null
+      start: null
+      end: null
+    - character: "2nd Officer Charles Lightoller; Charles Clarke; Frederick Barrett"
+      performer: "Andy Taylor"
+      person_id: "4909"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Officer William Murdoch; Harold Bride"
+      performer: "John Bolton"
+      person_id: "56925"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Officer William Murdoch; Benjamin Guggenheim; Chief Engineer Joseph Bell; Edgar Beane; J. Bruce Ismay; J. J. Astor; John B. Thayer; Wallace Hartley"
+      performer: "Peter Kapetan"
+      person_id: "89261"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain E.J. Smith; Thomas Andrews"
+      performer: "Joseph Kolinski"
+      person_id: "59737"
+      covers: null
+      start: null
+      end: null
+    - character: "J. Bruce Ismay; Thomas Andrews"
+      performer: "Matthew Bennett"
+      person_id: "76661"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry Etches"
+      performer: "Henry Stram"
+      person_id: "46402"
+      covers: null
+      start: null
+      end: null
+    - character: "Caroline Neville; Kate McGowen"
+      performer: "Lisa Datz"
+      person_id: "67972"
+      covers: null
+      start: null
+      end: null
+    - character: "Caroline Neville; Kate McGowen"
+      performer: "Theresa McCarthy"
+      person_id: "104252"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice Beane; Ida Straus"
+      performer: "Jody Gelb"
+      person_id: "56203"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -355,6 +711,42 @@ people:
       role: "assistant conductor"
       name: "Zina Goldrich"
       person_id: "112594"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kevin Stites"
+      person_id: "63724"
+    - department: "music"
+      role: "Conductor"
+      name: "Kevin Stites"
+      person_id: "63724"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matthew Sklar"
+      person_id: "76775"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Nicholas Archer"
+      person_id: "84531"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Holcenberg"
+      person_id: "21853"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Dan Riddle"
+      person_id: "20735"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Zina Goldrich"
+      person_id: "112594"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Kevin Stites"
+      person_id: "63724"
     - department: "direction"
       role: "assistant choreographer"
       name: "Lisa Shriver"
@@ -371,6 +763,22 @@ people:
       role: "director"
       name: "Richard Jones"
       person_id: "92858"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Jones"
+      person_id: "92858"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lynne Taylor Corbett"
+      person_id: "70519"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Michael Sexton"
+      person_id: "79164"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Lisa Shriver"
+      person_id: "68054"
     - department: "design"
       role: "assistant scenic designer"
       name: "David Gallo"
@@ -415,10 +823,87 @@ people:
       role: "scenic designer"
       name: "Stewart Laing"
       person_id: "101755"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Laing"
+      person_id: "101755"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stewart Laing"
+      person_id: "101755"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Wig Design"
+      name: "Ray Marston"
+      person_id: "91575"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Guy Nicholson"
+      person_id: "42362"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Laurie A Churba"
+      person_id: "65171"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Mike Baldassari"
+      person_id: "79566"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Douglas Cox"
+      person_id: "25653"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Make-Up Consultant"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
   producers:
     - role: "producer"
       name: "Richard S Pechter"
       person_id: "93111"
+    - role: "Producer"
+      name: "Endemol Theatre Productions"
+      person_id: "pbp-endemoltheatreproductions"
+    - role: "Producer"
+      name: "Richard S Pechter"
+      person_id: "93111"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
     - role: "production stage manager"
       name: "Jane Grey"
@@ -432,6 +917,42 @@ people:
     - role: "stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "Production Stage Manager"
+      name: "Susan Green"
+      person_id: "102097"
+    - role: "Stage Manager"
+      name: "Richard Hester"
+      person_id: "92816"
+    - role: "Assistant Stage Manager"
+      name: "Leigh Catlett"
+      person_id: "pbp-leighcatlett"
+    - role: "Assistant Stage Manager"
+      name: "Heather Cousens"
+      person_id: "44851"
+    - role: "Production Stage Manager"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
+    - role: "Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+    - role: "Stage Manager"
+      name: "J P Elins"
+      person_id: "49666"
+    - role: "Substitute Stage Manager"
+      name: "Tracy Crum"
+      person_id: "106066"
+    - role: "Substitute Stage Manager"
+      name: "Lynda J. Fox"
+      person_id: "pbp-lyndajfox"
+    - role: "Substitute Stage Manager"
+      name: "R Wade Jackson"
+      person_id: "90763"
+    - role: "Assistant Stage Manager"
+      name: "Richard Rauscher"
+      person_id: "93074"
+    - role: "Assistant Stage Manager"
+      name: "Amy Marsico"
+      person_id: "4401"
   orchestra:
     - instrument: "percussion"
       performer: "Dave Ratajczak"
@@ -469,7 +990,335 @@ people:
       performer: "Xin Zhou"
       person_id: "112195"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Matthew Sklar"
+      person_id: "76775"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Nicholas Archer"
+      person_id: "84531"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Joel Pitchon"
+      person_id: "56600"
+      chair: null
+    - instrument: "Bass"
+      performer: "Gregg August"
+      person_id: "41928"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Seiver"
+      person_id: "pbp-sarahseiver"
+      chair: null
+    - instrument: "Cello"
+      performer: "Eugene Briskin"
+      person_id: "pbp-eugenebriskin"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Theresa MacDonnell"
+      person_id: "104246"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Michael Ishii"
+      person_id: "78784"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Dave Ratajczak"
+      person_id: "21438"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Charles Descarfino"
+      person_id: "16169"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jeffrey Nelson"
+      person_id: "54332"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Wayne duMaine"
+      person_id: "109633"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Brian O'Flaherty"
+      person_id: "12923"
+      chair: null
+    - instrument: "Viola"
+      performer: "Kenneth Burward Hoy"
+      person_id: "63303"
+      chair: null
+    - instrument: "Viola"
+      performer: "Sally Shumway"
+      person_id: "97985"
+      chair: null
+    - instrument: "Violin"
+      performer: "Avril Brown"
+      person_id: "pbp-avrilbrown"
+      chair: null
+    - instrument: "Violin"
+      performer: "Andrea Schultz"
+      person_id: "pbp-andreaschultz"
+      chair: null
+    - instrument: "Violin"
+      performer: "Naomi Katz"
+      person_id: "83674"
+      chair: null
+    - instrument: "Violin"
+      performer: "Xin Zhou"
+      person_id: "112195"
+      chair: null
+    - instrument: "Violin"
+      performer: "Carol Zeavin"
+      person_id: "pbp-carolzeavin"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Steven Kenyon"
+      person_id: "101668"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "John Campo"
+      person_id: "57068"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "David Kossoff"
+      person_id: "21929"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "John J Moses"
+      person_id: "57814"
+      chair: null
+    - instrument: "On-Stage Trio (Cello/Double Bass)"
+      performer: "Andy Taylor"
+      person_id: "4909"
+      chair: null
+    - instrument: "On-Stage Trio (Violin)"
+      performer: "Adam Alexi Malle"
+      person_id: "751"
+      chair: null
+    - instrument: "On-Stage Trio (Violin)"
+      performer: "Ted Sperling"
+      person_id: "103286"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Dan Riddle"
+      person_id: "20735"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Zina Goldrich"
+      person_id: "112594"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Alexandra Cook"
+      person_id: "pbp-alexandracook"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Fred Lassen"
+      person_id: "36510"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Donald Hayward"
+      person_id: "pbp-donaldhayward"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Timothy Sessions"
+      person_id: "105100"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Raymond Riccomini"
+      person_id: "91787"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sasha Vselensky"
+      person_id: "98857"
+      chair: null
+    - instrument: "Violin"
+      performer: "Martin Agee"
+      person_id: "75206"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Melanie Bradford"
+      person_id: "78035"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Barry Nudelman"
+      person_id: "pbp-barrynudelman"
+      chair: null
+    - instrument: "On-Stage Trio (Cello/Double Bass)"
+      performer: "Sean McCourt"
+      person_id: "99152"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Charles McAteer"
+      person_id: "16714"
+      character: "1st Class Passenger; 3rd Class Passenger; Jack Thayer"
+    - role: "Replacement Performer"
+      name: "Emily Loesser"
+      person_id: "30731"
+      character: "1st Class Passenger; Kate Mullins; Bellboy"
+    - role: "Replacement Performer"
+      name: "Kim Lindsay"
+      person_id: "63803"
+      character: "1st Class Passenger; Kate Murphey; Caroline Neville; Kate McGowen"
+    - role: "Replacement Performer"
+      name: "Christopher Wells"
+      person_id: "18173"
+      character: "1st Class Passenger; Swing"
+    - role: "Replacement Performer"
+      name: "Adam Pelty"
+      person_id: "813"
+      character: "2nd Class Passenger"
+    - role: "Replacement Performer"
+      name: "Aaron Paul"
+      person_id: "pbp-aaronpaul"
+      character: "2nd Class Passenger; 2nd Officer Charles Lightoller; 1st Officer William Murdoch; Frederick Barrett; Henry Etches; Thomas Andrews"
+    - role: "Replacement Performer"
+      name: "Pascale Faye"
+      person_id: "86753"
+      character: "2nd Class Passenger; 3rd Class Passenger; Edith Corse Evans"
+    - role: "Replacement Performer"
+      name: "Danny Burstein"
+      person_id: "21151"
+      character: "2nd Class Passenger; Harold Bride"
+    - role: "Replacement Performer"
+      name: "Ivan Rutherford"
+      person_id: "pbp-ivanrutherford"
+      character: "2nd Officer Charles Lightoller"
+    - role: "Replacement Performer"
+      name: "Drew McVety"
+      person_id: "25827"
+      character: "3rd Class Passenger; 4th Officer Joseph Boxhall; Bandsman Taylor; J. H. Rogers; 2nd Officer Charles Lightoller; Charles Clarke"
+    - role: "Replacement Performer"
+      name: "Sean McCourt"
+      person_id: "99152"
+      character: "3rd Class Passenger; 4th Officer Joseph Boxhall; Bandsman Taylor; J. H. Rogers; 2nd Officer Charles Lightoller; Charles Clarke; Frederick Barrett"
+    - role: "Replacement Performer"
+      name: "David Rossmer"
+      person_id: "22217"
+      character: "3rd Class Passenger; Bandsman Bricoux; Quartermaster Robert Hichens; Harold Bride"
+    - role: "Replacement Performer"
+      name: "Mark Hardy"
+      person_id: "74652"
+      character: "3rd Class Passenger; Benjamin Guggenheim; Thomas Andrews"
+    - role: "Replacement Performer"
+      name: "Caitlin Clarke"
+      person_id: "13972"
+      character: "3rd Class Passenger; Charlotte Cardoza"
+    - role: "Replacement Performer"
+      name: "Matthew R. Jones"
+      person_id: "pbp-matthewrjones"
+      character: "3rd Class Passenger; Chief Engineer Joseph Bell; Wallace Hartley"
+    - role: "Replacement Performer"
+      name: "Christa Justus"
+      person_id: "17797"
+      character: "3rd Class Passenger; Eleanor Widener; Alice Beane; Charlotte Cardoza"
+    - role: "Replacement Performer"
+      name: "Scott Burkell"
+      person_id: "pbp-scottburkell"
+      character: "3rd Class Passenger; Frank Carlson; George Widener; 3rd Officer Herbert J. Pitman; Henry Etches; The Major"
+    - role: "Replacement Performer"
+      name: "Romain Frugé"
+      person_id: "95568"
+      character: "3rd Class Passenger; Frank Carlson; George Widener; Swing"
+    - role: "Replacement Performer"
+      name: "Randy Clements"
+      person_id: "pbp-randyclements"
+      character: "3rd Class Passenger; J. J. Astor"
+    - role: "Replacement Performer"
+      name: "John Jellison"
+      person_id: "57838"
+      character: "3rd Class Passenger; John B. Thayer"
+    - role: "Replacement Performer"
+      name: "Peter Kapetan"
+      person_id: "89261"
+      character: "3rd Class Passenger; John B. Thayer"
+    - role: "Replacement Performer"
+      name: "Christine Long"
+      person_id: "pbp-christinelong"
+      character: "3rd Class Passenger; Madeline Astor; Caroline Neville; Kate McGowen"
+    - role: "Replacement Performer"
+      name: "Hal Davis"
+      person_id: "pbp-haldavis"
+      character: "3rd Officer Herbert J. Pitman; Benjamin Guggenheim; Captain E.J. Smith; Edgar Beane; Isidor Straus; John B. Thayer; The Major"
+    - role: "Replacement Performer"
+      name: "William Youmans"
+      person_id: "111739"
+      character: "3rd Officer Herbert J. Pitman; The Major; J. Bruce Ismay"
+    - role: "Replacement Performer"
+      name: "Ken Triwush"
+      person_id: "63240"
+      character: "4th Officer Joseph Boxhall; Bandsman Taylor"
+    - role: "Replacement Performer"
+      name: "Pippa Pearthree"
+      person_id: "90233"
+      character: "Bellboy"
+    - role: "Replacement Performer"
+      name: "Marla Schaffel"
+      person_id: "74869"
+      character: "Caroline Neville"
+    - role: "Replacement Performer"
+      name: "Michele Ragusa"
+      person_id: "79392"
+      character: "Caroline Neville; Kate Mullins; Madeline Astor; Mme. Aubert"
+    - role: "Replacement Performer"
+      name: "David Costabile"
+      person_id: "21640"
+      character: "Henry Etches; J. Bruce Ismay"
+    - role: "Replacement Performer"
+      name: "Jonathan Brody"
+      person_id: "59103"
+      character: "Henry Etches; J. J. Astor"
+    - role: "Replacement Performer"
+      name: "Joseph Kolinski"
+      person_id: "59737"
+      character: "Isidor Straus"
+    - role: "Replacement Performer"
+      name: "Jase Blankfort"
+      person_id: "53097"
+      character: "Jack Thayer"
+    - role: "Replacement Performer"
+      name: "Pierce Cravens"
+      person_id: "90141"
+      character: "Jack Thayer"
+    - role: "Replacement Performer"
+      name: "Stephanie Park"
+      person_id: "101160"
+      character: "Kate Murphey"
+    - role: "Replacement Performer"
+      name: "Jamie Dawn Gangi"
+      person_id: "pbp-jamiedawngangi"
+      character: "Stewardess Robinson; Kate Mullins; Mme. Aubert"
+    - role: "Replacement Performer"
+      name: "Jennifer Waldman"
+      person_id: "pbp-jenniferwaldman"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Matthew Stocke"
+      person_id: "76780"
+      character: "Swing; 4th Officer Joseph Boxhall; Charles Clarke; Chief Engineer Joseph Bell; Frederick Barrett; Frederick Fleet; George Widener; J. H. Rogers; Quartermaster Robert Hichens; Wallace Hartley"
+    - role: "Replacement Performer"
+      name: "Patrick Ryan Sullivan"
+      person_id: "87253"
+      character: "Swing; 4th Officer Joseph Boxhall; Frederick Barrett; Harold Bride; J. H. Rogers; Jim Farrell; Quartermaster Robert Hichens"
+    - role: "Replacement Performer"
+      name: "Karen Murphy"
+      person_id: "61819"
+      character: "Swing; Alice Beane; Charlotte Cardoza; Eleanor Widener; Ida Straus; Kate Murphey; Marion Thayer"
+    - role: "Replacement Performer"
+      name: "Bertilla Baker"
+      person_id: "pbp-bertillabaker"
+      character: "Swing; Alice Beane; Charlotte Cardoza; Eleanor Widener; Ida Straus; Marion Thayer"
+    - role: "Replacement Performer"
+      name: "Stacie Morgain Lewis"
+      person_id: "100759"
+      character: "Swing; Bellboy; Edith Corse Evans; Kate McGowen; Kate Mullins; Kate Murphey; Madeline Astor; Mme. Aubert"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-03-30"
@@ -1098,11 +1947,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1140,7 +1987,8 @@ The musical opened on Broadway on April 23, 1997, in a production directed by Ri
 | Field | Value |
 | --- | --- |
 | Opened | 1997-04-23 |
-| Previewed from | — |
+| Previewed from | 1997-03-29 |
+| Previews | unknown |
 | Closed | 1999-03-21 |
 | Performances | 804 |
 | Intermissions | 1 |
@@ -1159,8 +2007,16 @@ No pre-Broadway engagement recorded.
 | 1st Class Passenger | Theresa McCarthy |
 | 1st Class Passenger | David Elder |
 | 1st Class Passenger | Jennifer Piech |
+| 1st Class Passenger; 2nd Class Passenger; Frederick Fleet | David Elder |
+| 1st Class Passenger; Jim Farrell | Clarke Thorell |
+| 1st Class Passenger; Kate McGowen | Jennifer Piech |
+| 1st Class Passenger; Kate Mullins | Erin Hill |
+| 1st Class Passenger; Kate Murphey | Theresa McCarthy |
+| 1st Officer William Murdoch; 2nd Class Passenger | David Costabile |
 | 2nd Class Passenger | David Costabile |
 | 2nd Class Passenger | John Bolton |
+| 2nd Class Passenger; 2nd Officer Charles Lightoller | John Bolton |
+| 2nd Class Passenger; 3rd Class Passenger; Edith Corse Evans | Mindy Cooper |
 | 3rd Class Passenger | Charles McAteer |
 | 3rd Class Passenger | Henry Stram |
 | 3rd Class Passenger | Jody Gelb |
@@ -1172,12 +2028,30 @@ No pre-Broadway engagement recorded.
 | 3rd Class Passenger | Michael Mulheren |
 | 3rd Class Passenger | Becky Ann Baker |
 | 3rd Class Passenger | Robin Irwin |
+| 3rd Class Passenger; 3rd Officer Herbert J. Pitman; The Major | Matthew Bennett |
+| 3rd Class Passenger; 4th Officer Joseph Boxhall; Bandsman Taylor; J. H. Rogers | Andy Taylor |
+| 3rd Class Passenger; Bandsman Bricoux; Quartermaster Robert Hichens | Adam Alexi Malle |
+| 3rd Class Passenger; Bellboy | Mara Stephens |
+| 3rd Class Passenger; Benjamin Guggenheim | Joseph Kolinski |
+| 3rd Class Passenger; Charlotte Cardoza | Becky Ann Baker |
+| 3rd Class Passenger; Chief Engineer Joseph Bell; Wallace Hartley | Ted Sperling |
+| 3rd Class Passenger; Eleanor Widener | Jody Gelb |
+| 3rd Class Passenger; Frank Carlson; George Widener | Henry Stram |
+| 3rd Class Passenger; Ida Straus | Alma Cuervo |
+| 3rd Class Passenger; Isidor Straus | Larry Keith |
+| 3rd Class Passenger; J. J. Astor | William Youmans |
+| 3rd Class Passenger; John B. Thayer | Michael Mulheren |
+| 3rd Class Passenger; Madeleine Astor | Lisa Datz |
+| 3rd Class Passenger; Marion Thayer | Robin Irwin |
+| 3rd Class Passenger; Mme. Aubert | Kimberly Hester |
 | 3rd Officer Herbert J. Pitman | Matthew Bennett |
 | 4th Officer Joseph Boxhall | Andy Taylor |
 | Alice Beane | Victoria Clark |
 | Bandsman Bricoux | Adam Alexi Malle |
 | Capt. E. J. Smith | John Cunningham |
+| Captain E.J. Smith | John Cunningham |
 | Caroline Neville | Judith Blazer |
+| Caroline Neville | Judy Blazer |
 | Charles Clarke | Don Stephenson |
 | Chief Engineer Joseph Bell | Ted Sperling |
 | Edgar Beane | Bill Buell |
@@ -1199,17 +2073,97 @@ No pre-Broadway engagement recorded.
 | Stewardess Hutchinson | Stephanie Park |
 | Stewardess Robinson | Michele Ragusa |
 | Thomas Andrews | Michael Cerveris |
+| Unnamed role | Stephen R Buntrock |
+| Unnamed role | Christopher Wells |
+| Unnamed role | Clarke Thorell |
+| Unnamed role | Danny Burstein |
+| Unnamed role | Don Stephenson |
+| Unnamed role | Henry Stram |
+| Unnamed role | John Bolton |
+| Unnamed role | John Jellison |
+| Unnamed role | Joseph Kolinski |
+| Unnamed role | Matthew Bennett |
+| Unnamed role | Adam Pelty |
+| Unnamed role | Paul Kandel |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Officer William Murdoch; Benjamin Guggenheim; Chief Engineer Joseph Bell; Edgar Beane; J. Bruce Ismay; J. J. Astor; John B. Thayer; Wallace Hartley | Peter Kapetan | Understudy/Swing |
+| 1st Officer William Murdoch; Harold Bride | John Bolton | Understudy/Swing |
+| 2nd Officer Charles Lightoller; Charles Clarke; Frederick Barrett | Andy Taylor | Understudy/Swing |
+| Alice Beane; Ida Straus | Jody Gelb | Understudy/Swing |
+| Captain E.J. Smith; Thomas Andrews | Joseph Kolinski | Understudy/Swing |
+| Caroline Neville; Kate McGowen | Theresa McCarthy | Understudy/Swing |
+| Caroline Neville; Kate McGowen | Lisa Datz | Understudy/Swing |
+| Henry Etches | Henry Stram | Understudy/Swing |
+| J. Bruce Ismay; Thomas Andrews | Matthew Bennett | Understudy/Swing |
+| Swing | Stacey Pepper | Understudy/Swing |
+| Swing; 2nd Officer Charles Lightoller; Benjamin Guggenheim; Chief Engineer Joseph Bell; Frederick Fleet; George Widener; Jim Farrell; John B. Thayer; Quartermaster Robert Hichens; Wallace Hartley | Jonathan Brody | Understudy/Swing |
+| Swing; 3rd Officer Herbert J. Pitman; 4th Officer Joseph Boxhall; Benjamin Guggenheim; Captain E.J. Smith; Edgar Beane; George Widener; Isidor Straus; J. H. Rogers; J. J. Astor; John B. Thayer; The Major | John Jellison | Understudy/Swing |
+| Swing; 4th Officer Joseph Boxhall; Frederick Barrett; Harold Bride; J. H. Rogers; Jim Farrell; Quartermaster Robert Hichens | Drew McVety | Understudy/Swing |
+| Swing; Alice Beane; Charlotte Cardoza; Eleanor Widener; Ida Straus; Marion Thayer | Kay Walbye | Understudy/Swing |
+| Swing; Kate Mullins; Kate Murphey; Madeline Astor; Mme. Aubert | Melissa Bell Chait | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Class Passenger; 3rd Class Passenger; Jack Thayer | Charles McAteer | Replacement Performer |
+| 1st Class Passenger; Kate Mullins; Bellboy | Emily Loesser | Replacement Performer |
+| 1st Class Passenger; Kate Murphey; Caroline Neville; Kate McGowen | Kim Lindsay | Replacement Performer |
+| 1st Class Passenger; Swing | Christopher Wells | Replacement Performer |
+| 2nd Class Passenger | Adam Pelty | Replacement Performer |
+| 2nd Class Passenger; 2nd Officer Charles Lightoller; 1st Officer William Murdoch; Frederick Barrett; Henry Etches; Thomas Andrews | Aaron Paul | Replacement Performer |
+| 2nd Class Passenger; 3rd Class Passenger; Edith Corse Evans | Pascale Faye | Replacement Performer |
+| 2nd Class Passenger; Harold Bride | Danny Burstein | Replacement Performer |
+| 2nd Officer Charles Lightoller | Ivan Rutherford | Replacement Performer |
+| 3rd Class Passenger; 4th Officer Joseph Boxhall; Bandsman Taylor; J. H. Rogers; 2nd Officer Charles Lightoller; Charles Clarke | Drew McVety | Replacement Performer |
+| 3rd Class Passenger; 4th Officer Joseph Boxhall; Bandsman Taylor; J. H. Rogers; 2nd Officer Charles Lightoller; Charles Clarke; Frederick Barrett | Sean McCourt | Replacement Performer |
+| 3rd Class Passenger; Bandsman Bricoux; Quartermaster Robert Hichens; Harold Bride | David Rossmer | Replacement Performer |
+| 3rd Class Passenger; Benjamin Guggenheim; Thomas Andrews | Mark Hardy | Replacement Performer |
+| 3rd Class Passenger; Charlotte Cardoza | Caitlin Clarke | Replacement Performer |
+| 3rd Class Passenger; Chief Engineer Joseph Bell; Wallace Hartley | Matthew R. Jones | Replacement Performer |
+| 3rd Class Passenger; Eleanor Widener; Alice Beane; Charlotte Cardoza | Christa Justus | Replacement Performer |
+| 3rd Class Passenger; Frank Carlson; George Widener; 3rd Officer Herbert J. Pitman; Henry Etches; The Major | Scott Burkell | Replacement Performer |
+| 3rd Class Passenger; Frank Carlson; George Widener; Swing | Romain Frugé | Replacement Performer |
+| 3rd Class Passenger; J. J. Astor | Randy Clements | Replacement Performer |
+| 3rd Class Passenger; John B. Thayer | John Jellison | Replacement Performer |
+| 3rd Class Passenger; John B. Thayer | Peter Kapetan | Replacement Performer |
+| 3rd Class Passenger; Madeline Astor; Caroline Neville; Kate McGowen | Christine Long | Replacement Performer |
+| 3rd Officer Herbert J. Pitman; Benjamin Guggenheim; Captain E.J. Smith; Edgar Beane; Isidor Straus; John B. Thayer; The Major | Hal Davis | Replacement Performer |
+| 3rd Officer Herbert J. Pitman; The Major; J. Bruce Ismay | William Youmans | Replacement Performer |
+| 4th Officer Joseph Boxhall; Bandsman Taylor | Ken Triwush | Replacement Performer |
+| Bellboy | Pippa Pearthree | Replacement Performer |
+| Caroline Neville | Marla Schaffel | Replacement Performer |
+| Caroline Neville; Kate Mullins; Madeline Astor; Mme. Aubert | Michele Ragusa | Replacement Performer |
+| Henry Etches; J. Bruce Ismay | David Costabile | Replacement Performer |
+| Henry Etches; J. J. Astor | Jonathan Brody | Replacement Performer |
+| Isidor Straus | Joseph Kolinski | Replacement Performer |
+| Jack Thayer | Jase Blankfort | Replacement Performer |
+| Jack Thayer | Pierce Cravens | Replacement Performer |
+| Kate Murphey | Stephanie Park | Replacement Performer |
+| Stewardess Robinson; Kate Mullins; Mme. Aubert | Jamie Dawn Gangi | Replacement Performer |
+| Swing | Jennifer Waldman | Replacement Performer |
+| Swing; 4th Officer Joseph Boxhall; Charles Clarke; Chief Engineer Joseph Bell; Frederick Barrett; Frederick Fleet; George Widener; J. H. Rogers; Quartermaster Robert Hichens; Wallace Hartley | Matthew Stocke | Replacement Performer |
+| Swing; 4th Officer Joseph Boxhall; Frederick Barrett; Harold Bride; J. H. Rogers; Jim Farrell; Quartermaster Robert Hichens | Patrick Ryan Sullivan | Replacement Performer |
+| Swing; Alice Beane; Charlotte Cardoza; Eleanor Widener; Ida Straus; Kate Murphey; Marion Thayer | Karen Murphy | Replacement Performer |
+| Swing; Alice Beane; Charlotte Cardoza; Eleanor Widener; Ida Straus; Marion Thayer | Bertilla Baker | Replacement Performer |
+| Swing; Bellboy; Edith Corse Evans; Kate McGowen; Kate Mullins; Kate Murphey; Madeline Astor; Mme. Aubert | Stacie Morgain Lewis | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Nicholas Archer, Zina Goldrich |
+| Associate Conductor | Dan Riddle, Matthew Sklar |
+| Conductor | Kevin Stites |
+| Musical Director | David Holcenberg, Kevin Stites |
+| Musical Supervisor | Kevin Stites |
+| Orchestrations | Jonathan Tunick |
 | assistant conductor | Zina Goldrich |
 | associate conductor | Matthew Sklar |
 | composer | Maury Yeston |
@@ -1220,6 +2174,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Lisa Shriver |
+| Assistant Director | Michael Sexton |
+| Choreographer | Lynne Taylor Corbett |
+| Director | Richard Jones |
 | assistant choreographer | Lisa Shriver |
 | assistant director | Michael Sexton |
 | choreographer | Lynne Taylor Corbett |
@@ -1229,6 +2187,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Laurie A Churba |
+| Assistant Lighting Designer | David Lander, Douglas Cox, Mike Baldassari, Paul Miller |
+| Assistant Set Designer | David Gallo |
+| Associate Costume Designer | Scott Traugott |
+| Associate Lighting Designer | David Weiner, Vivien Leone |
+| Associate Set Designer | Guy Nicholson |
+| Associate Sound Design | John Shivers |
+| Costume Design | Stewart Laing |
+| Lighting Design | Paul Gallo |
+| Make-Up Consultant | Randy Houston Mercer |
+| Scenic Design | Stewart Laing |
+| Sound Design | Steve Canyon Kennedy |
+| Wig Design | Ray Marston |
 | assistant costume designer | Laurie A Churba |
 | assistant lighting designer | Paul Miller |
 | assistant scenic designer | David Gallo |
@@ -1245,6 +2216,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Matt Olin, Matthew Shepard |
+| Associate General Manager | Robert C Strickstein |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Steven H David |
+| General Manager | Dodger Management Group |
+| General Press Representative | Aperture Public Relations |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Susanne Tighe |
+| Producer | Endemol Theatre Productions, Richard S Pechter, The John F. Kennedy Center for the Performing Arts |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Matthew Shepherd |
 | associate general manager | Robert C Strickstein |
@@ -1260,6 +2241,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Amy Marsico, Heather Cousens, Leigh Catlett, Richard Rauscher |
+| Production Stage Manager | Jane Grey-Jones, Susan Green |
+| Stage Manager | J P Elins, Richard Hester, Rick Steiger |
+| Substitute Stage Manager | Lynda J. Fox, R Wade Jackson, Tracy Crum |
 | assistant stage manager | Richard Rauscher |
 | production stage manager | Jane Grey |
 | stage manager | Rick Steiger |
@@ -1269,6 +2254,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Gregg August |
+| Cello | Eugene Briskin, Sarah Seiver |
+| Concertmaster | Joel Pitchon |
+| French Horn | Alexandra Cook, Michael Ishii, Theresa MacDonnell |
+| Keyboards | Dan Riddle, Fred Lassen, Matthew Sklar, Nicholas Archer, Zina Goldrich |
+| On-Stage Trio (Cello/Double Bass) | Andy Taylor, Sean McCourt |
+| On-Stage Trio (Violin) | Adam Alexi Malle, Ted Sperling |
+| Percussion | Charles Descarfino, Dave Ratajczak |
+| Trombone | Donald Hayward, Jeffrey Nelson, Keith O'Quinn, Timothy Sessions |
+| Trumpet | Brian O'Flaherty, Raymond Riccomini, Wayne duMaine |
+| Viola | Kenneth Burward Hoy, Sally Shumway |
+| Violin | Andrea Schultz, Avril Brown, Carol Zeavin, Martin Agee, Naomi Katz, Sasha Vselensky, Xin Zhou |
+| Woodwinds | Barry Nudelman, David Kossoff, John Campo, John J Moses, Les Scott, Melanie Bradford, Steven Kenyon |
 | bass | Gregg August |
 | cello | Sarah J Seiver |
 | french horn | Theresa MacDonnell |
@@ -1283,6 +2281,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Action Movement Coordinator | Rick Sordelet |
+| Assistant to Mr. Gallo | Maura Sheridan |
+| Assistant to Mr. Laing | Alan Smith, Beth Levine, Michael Zecker |
+| Dance Assistant | Scott Fowler |
+| Dance Captain | Mindy Cooper, Peter Kapetan |
+| Dialect Coach | Deborah Hecht |
+| Lyrics | Maury Yeston |
+| Moving Light Programmer | Paul J Sonnleitner |
+| Music | Maury Yeston |
+| Music Preparation Supervisor | Miller Music Services |
+| Musical Coordinator | John Miller |
+| On-Stage Trio | David Rossmer, Drew McVety, Matthew R. Jones |
+| Photographer | Joan Marcus |
+| Production Supervisor | Aurora Productions, Gene O'Donovan |
+| Rehearsal Pianist | Matthew Sklar, Nicholas Archer |
+| Story and Book | Peter Stone |
+| Synthesizer Programmer | Bruce Samuels |
 | assistant to mr. gallo | Maura Sheridan |
 | assistant to mr. laing | Michael Zecker |
 | bookwriter | Peter Stone |
@@ -1350,12 +2365,9 @@ The stewards begin waking the confused passengers, while they themselves do not 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

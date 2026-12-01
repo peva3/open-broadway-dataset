@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-04-22"
-  closing: null
+  closing: "1927-07-01"
 counts:
   previews: null
   performances: 83
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1927-04-22"
-      end: null
+      end: "1927-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -79,12 +79,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marie-Louise Voysin"
+      performer: "Alice Brady"
+      person_id: "3166"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Lionel Atwill"
+      person_id: "67895"
+    - department: "direction"
+      role: "Staging"
       name: "Lionel Atwill"
       person_id: "67895"
   producers:
@@ -94,6 +105,12 @@ people:
     - role: "producer"
       name: "William A Brady"
       person_id: "110147"
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Associated Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
   crew: []
   orchestra: []
   replacements: []
@@ -130,7 +147,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -160,12 +176,13 @@ sources:
 | --- | --- |
 | Opened | 1927-04-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-07-01 |
 | Performances | 83 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -180,6 +197,7 @@ No pre-Broadway engagement recorded.
 | Isabelle Lagardes | Mona Kingsley |
 | M. Zambault | Orlando Daly |
 | Marie-Louise Voysin | Alice Brady |
+| Marie-Louise Voysin | Alice Brady |
 | Raymond Lagardes | Gilbert Emery |
 | Richard Voysin | Lionel Atwill |
 
@@ -189,6 +207,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -197,6 +219,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lionel Atwill |
 | director (staging) | Lionel Atwill |
 
 ## Design
@@ -207,6 +230,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Lee Shubert |
+| Producer | William A Brady |
 | producer | William A Brady |
 | producer (in association with) | Lee Shubert |
 
@@ -222,6 +247,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | C Haddon Chambers |
+| Writer | Henri Bernstein |
 | playwright | Henri Bernstein |
 
 ## Box Office
@@ -242,7 +269,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

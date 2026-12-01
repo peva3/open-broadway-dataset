@@ -450,6 +450,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Eunice Healey"
+      person_id: "32544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Virginia Franck"
+      person_id: "107874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Omar"
+      person_id: "pbp-omar"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Coley Worth"
+      person_id: "19294"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -466,6 +494,22 @@ people:
       role: "conductor"
       name: "Ray Kavanaugh"
       person_id: "91551"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Tobias"
+      person_id: "pbp-harrytobias"
+    - department: "music"
+      role: "Composer"
+      name: "Renee Russell"
+      person_id: "92227"
+    - department: "music"
+      role: "Composer"
+      name: "Charles L. Sansone"
+      person_id: "pbp-charleslsansone"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Domenico Savino"
+      person_id: "23862"
     - department: "direction"
       role: "director"
       name: "Edgar MacGregor"
@@ -474,6 +518,10 @@ people:
       role: "choreographer"
       name: "Leroy J Prinz"
       person_id: "66588"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar MacGregor"
+      person_id: "26928"
     - department: "design"
       role: "costume designer"
       name: "Florence Weber"
@@ -482,8 +530,23 @@ people:
       role: "scenic designer"
       name: "Hugh Willoughby"
       person_id: "47753"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Teichner Studios"
+      person_id: "60053"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Hugh Willoughby"
+      person_id: "47753"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Weber"
+      person_id: "34299"
   producers:
     - role: "producer"
+      name: "Earl Carroll"
+      person_id: "26358"
+    - role: "Producer"
       name: "Earl Carroll"
       person_id: "26358"
   crew: []
@@ -559,6 +622,7 @@ Earl Carroll's Sketch Book, sometimes given as Earl Carroll's Sketchbook, was a 
 | --- | --- |
 | Opened | 1929-07-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-06-07 |
 | Performances | 392 |
 | Intermissions | 0 |
@@ -579,6 +643,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Three Sailors |
 | Ensemble | Vera Milton |
 | Ensemble | Violet Arnold |
+| Ensemble | Virginia Franck |
 | Ensemble | Vivian Wilson |
 | Ensemble | Will Mahoney |
 | Ensemble | William Demarest |
@@ -589,6 +654,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Carlton Emmy |
 | Ensemble | Catherine Clark |
 | Ensemble | Catherine O'Neil |
+| Ensemble | Coley Worth |
 | Ensemble | Collette Francis |
 | Ensemble | Coly Worth |
 | Ensemble | Diana White |
@@ -602,6 +668,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Elsie Connor |
 | Ensemble | Estelle Fratus |
 | Ensemble | Etna Ross |
+| Ensemble | Eunice Healey |
 | Ensemble | Evelyn Crowell |
 | Ensemble | Faith Bacon |
 | Ensemble | Flo Ward |
@@ -634,6 +701,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rita Stone |
 | Ensemble | Sammy Duncan |
 | Ensemble | Bert Jason |
+| Ensemble | Omar |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -641,10 +709,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Charles L. Sansone, Harry Tobias, Renee Russell |
+| Music Orchestrations | Domenico Savino |
 | composer | EY Harburg |
 | conductor | Ray Kavanaugh |
 | orchestrator | Domenico Savino |
@@ -653,6 +727,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edgar MacGregor |
 | choreographer | Leroy J Prinz |
 | director | Edgar MacGregor |
 
@@ -660,6 +735,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Weber |
+| Scenic Design | Hugh Willoughby, Joseph Teichner Studios |
 | costume designer | Florence Weber |
 | scenic designer | Hugh Willoughby |
 
@@ -667,6 +744,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Earl Carroll |
 | producer | Earl Carroll |
 
 ## Stage Crew
@@ -681,6 +759,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Text | Eddie Welch |
+| Additional numbers | Abner Silver, Arnold Johnson, Benny Davis, Billy Rose, Charles Tobias, Irving Actman, Irving Kahal, Jean Hubert, Ted Snyder, Vincent Rose |
+| Art and technical direction | Bernard Lohmuller |
+| Book | Earl Carroll, Eddie Cantor, Sidney Skolsky |
+| Conception | Earl Carroll |
+| Conducted | Ray Kavanaugh |
+| Costume Execution | Arlington |
+| Lyrics | EY Harburg, Jay Gorney |
+| Music | EY Harburg, Jay Gorney |
+| Production Supervisor | Earl Carroll |
 | bookwriter | Sidney Skolsky |
 
 ## Box Office

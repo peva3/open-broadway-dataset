@@ -207,6 +207,14 @@ people:
       role: "director (staging)"
       name: "Alexis Minotis"
       person_id: "2815"
+    - department: "direction"
+      role: "Staging"
+      name: "Alexis Minotis"
+      person_id: "2815"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Agapi Evangelidou"
+      person_id: "1260"
     - department: "design"
       role: "costume designer"
       name: "Antonios Phocas"
@@ -215,8 +223,22 @@ people:
       role: "scenic designer"
       name: "C Clonis"
       person_id: "13705"
+    - department: "design"
+      role: "Scenic Design"
+      name: "C Clonis"
+      person_id: "13705"
+    - department: "design"
+      role: "Costume Design"
+      name: "Antonios Phocas"
+      person_id: "6385"
   producers:
     - role: "producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - role: "Producer"
+      name: "National Theatre of Greece"
+      person_id: "pbp-nationaltheatreofgreece"
+    - role: "Producer"
       name: "Guthrie McClintic"
       person_id: "42299"
   crew: []
@@ -284,6 +306,7 @@ sources:
 | --- | --- |
 | Opened | 1952-11-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-12-07 |
 | Performances | 10 |
 | Intermissions | 0 |
@@ -329,6 +352,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -339,6 +366,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Agapi Evangelidou |
+| Staging | Alexis Minotis |
 | choreographer | Agapi Evangelidou |
 | director (staging) | Alexis Minotis |
 
@@ -346,6 +375,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Antonios Phocas |
+| Scenic Design | C Clonis |
 | costume designer | Antonios Phocas |
 | scenic designer | C Clonis |
 
@@ -353,6 +384,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Guthrie McClintic, National Theatre of Greece |
 | producer | Guthrie McClintic |
 
 ## Stage Crew
@@ -367,6 +399,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Katina Paxinou |
+| Translator | Photos Politis |
+| Writer | Sophocles |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Anthony Brady Farrell |
 

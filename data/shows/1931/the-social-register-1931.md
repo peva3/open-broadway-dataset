@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-11-09"
-  closing: null
+  closing: "1932-02-01"
 counts:
   previews: null
   performances: 97
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1931-11-09"
-      end: null
+      end: "1932-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -198,6 +198,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Muriel Devenant"
+      performer: "Hilda Haywood Howe"
+      person_id: "46992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lula"
+      performer: "Elizabeth Taylor"
+      person_id: "29774"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,10 +220,21 @@ people:
       role: "director (staging)"
       name: "Anita Loos"
       person_id: "5134"
+    - department: "direction"
+      role: "Staging"
+      name: "John Emerson"
+      person_id: "57388"
+    - department: "direction"
+      role: "Staging"
+      name: "Anita Loos"
+      person_id: "5134"
   producers:
     - role: "producer"
       name: "Inc. Erlanger Productions"
       person_id: "31401"
+    - role: "Producer"
+      name: "Erlanger Productions, Inc."
+      person_id: "pbp-erlangerproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -246,7 +271,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -276,12 +300,13 @@ sources:
 | --- | --- |
 | Opened | 1931-11-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-02-01 |
 | Performances | 97 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -303,6 +328,7 @@ No pre-Broadway engagement recorded.
 | Lady Sharpley | Andree Villars |
 | Lady Singer | Winifred Martin |
 | Lester Trout | Alan Edwards |
+| Lula | Elizabeth Taylor |
 | Lula | "iii" Elizabeth Taylor |
 | Mr. Breene | Oswald Yorke |
 | Mr. Jones | Wilfred Clarke |
@@ -310,6 +336,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Breene | Theresa Maxwell Conover |
 | Mrs. Sherrard | Madeleine Gray |
 | Mrs. Vandervent | Jane Farrell |
+| Muriel Devenant | Hilda Haywood Howe |
 | Muriel Devenant | Hilda Heywood Howe |
 | Patsy Shaw | Lenore Ulric |
 | Prince Alexis | Sidney Elliott |
@@ -322,6 +349,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -330,6 +361,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Anita Loos, John Emerson |
 | director (staging) | Anita Loos |
 
 ## Design
@@ -340,6 +372,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Erlanger Productions, Inc. |
 | producer | Inc. Erlanger Productions |
 
 ## Stage Crew
@@ -354,6 +387,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Anita Loos, John Emerson |
 | playwright | Anita Loos |
 
 ## Box Office
@@ -374,7 +408,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

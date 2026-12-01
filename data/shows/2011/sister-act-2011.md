@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2011-03-24"
   opening: "2011-04-20"
   closing: "2012-08-26"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "2011-04-20"
       end: "2012-08-26"
@@ -268,7 +268,297 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Raven-Symoné"
+      person_id: "pbp-ravensymone"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rashidra Scott"
+      person_id: "91437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carolee Carmello"
+      person_id: "14884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Allen"
+      person_id: "54496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monsignor O'Hara"
+      performer: "Fred Applegate"
+      person_id: "36288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Patrick"
+      performer: "Sarah Bolt"
+      person_id: "98692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Souther"
+      performer: "Chester Gregory"
+      person_id: "17543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curtis Jackson"
+      performer: "Kingsley Leggs"
+      person_id: "63890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Robert"
+      performer: "Marla Mindelle"
+      person_id: "74866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Lazarus"
+      performer: "Audrie Neenan"
+      person_id: "7659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jennifer Allen"
+      person_id: "54496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charl Brown"
+      person_id: "15830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Christina DeCicco"
+      person_id: "17858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Waitress"
+      performer: "Holly Davis"
+      person_id: "47142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mary Theresa"
+      performer: "Madeleine Doherty"
+      person_id: "71250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cop; Ensemble"
+      performer: "Alan H Green"
+      person_id: "1831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ernie; Joey Finnochio"
+      performer: "Blake Hammond"
+      person_id: "11714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mary Martin-of-tours"
+      performer: "Wendy James"
+      person_id: "109697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kevin Ligon"
+      person_id: "63663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marissa Perry"
+      person_id: "74284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Corbin Reid"
+      person_id: "19722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Michelle"
+      performer: "Rashidra Scott"
+      person_id: "91437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jennifer Simard"
+      person_id: "54604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lael Van+Keuren"
+      person_id: "64506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Roberta Wall"
+      person_id: "95085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Tina"
+      performer: "Alena Watters"
+      person_id: "2434"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Natalie Bradshaw"
+      person_id: "83788"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Carrie A. Johnson"
+      person_id: "pbp-carrieajohnson"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Louise Madison"
+      person_id: "69537"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Eddie; Pablo; TJ"
+      performer: "Ernie Pruneda"
+      person_id: "31649"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Curtis Jackson"
+      performer: "Lance Roberts"
+      person_id: "64562"
+      covers: null
+      start: null
+      end: null
+    - character: "Deloris Van Cartier; Michelle; Tina"
+      performer: "Corbin Reid"
+      person_id: "19722"
+      covers: null
+      start: null
+      end: null
+    - character: "Deloris Van Cartier"
+      performer: "Rashidra Scott"
+      person_id: "91437"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Lazarus; Mother Superior"
+      performer: "Jennifer Allen"
+      person_id: "54496"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother Superior"
+      performer: "Wendy James"
+      person_id: "109697"
+      covers: null
+      start: null
+      end: null
+    - character: "Curtis Jackson"
+      performer: "Alan H Green"
+      person_id: "1831"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Robert"
+      performer: "Christina DeCicco"
+      person_id: "17858"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Robert; Michelle; Tina"
+      performer: "Lael Van+Keuren"
+      person_id: "64506"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Patrick"
+      performer: "Holly Davis"
+      person_id: "47142"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Patrick"
+      performer: "Marissa Perry"
+      person_id: "74284"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Lazarus"
+      performer: "Roberta Wall"
+      person_id: "95085"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie; Pablo; TJ"
+      performer: "Charl Brown"
+      person_id: "15830"
+      covers: null
+      start: null
+      end: null
+    - character: "Joey; Monsignor O'Hara"
+      performer: "Blake Hammond"
+      person_id: "11714"
+      covers: null
+      start: null
+      end: null
+    - character: "Joey; Monsignor O'Hara"
+      performer: "Kevin Ligon"
+      person_id: "63663"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -296,6 +586,42 @@ people:
       role: "musical supervisor"
       name: "Michael Kosarin"
       person_id: "78859"
+    - department: "music"
+      role: "Music Director"
+      name: "Brent-Alan Huffman"
+      person_id: "pbp-brentalanhuffman"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Brent-Alan Huffman"
+      person_id: "pbp-brentalanhuffman"
+    - department: "music"
+      role: "Conductor"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Aron Accurso"
+      person_id: "6766"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Aron Accurso"
+      person_id: "6766"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Joseph Church"
+      person_id: "59488"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Vocal and Incidental Music Arrangements"
+      name: "Michael Kosarin"
+      person_id: "78859"
     - department: "direction"
       role: "choreographer"
       name: "Anthony Van+Laast"
@@ -304,6 +630,34 @@ people:
       role: "director"
       name: "Jerry Zaks"
       person_id: "55057"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Anthony Van+Laast"
+      person_id: "6275"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Steve Bebout"
+      person_id: "pbp-stevebebout"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Ben Clare"
+      person_id: "pbp-benclare"
+    - department: "direction"
+      role: "US Associate Choreographer"
+      name: "Janet Rothermel"
+      person_id: "52939"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Stephen Edlund"
+      person_id: "pbp-stephenedlund"
+    - department: "direction"
+      role: "Board of Directors"
+      name: "Stage Entertainment"
+      person_id: "pbp-stageentertainment"
     - department: "design"
       role: "scenic designer"
       name: "Klara Zieglerova"
@@ -320,6 +674,50 @@ people:
       role: "lighting designer"
       name: "Natasha Katz"
       person_id: "83878"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lez Brotherston"
+      person_id: "67095"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Wig & Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Andrew D Edwards"
+      person_id: "4682"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Diane Williams"
+      person_id: "23417"
+    - department: "design"
+      role: "US Associate Costume Designer"
+      name: "Amy Clark"
+      person_id: "4349"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Marina Reti"
+      person_id: "pbp-marinareti"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jonathan Spencer"
+      person_id: "59203"
   producers:
     - role: "producer"
       name: "Joop Van+Den+Ende"
@@ -327,9 +725,207 @@ people:
     - role: "associate producer"
       name: "Tom Leonardis"
       person_id: "105486"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Whoopi Goldberg"
+      person_id: "109812"
+    - role: "Producer"
+      name: "Stage Entertainment"
+      person_id: "pbp-stageentertainment"
+    - role: "Producer"
+      name: "Joop Van+Den+Ende"
+      person_id: "59240"
+    - role: "Producer"
+      name: "Bill Taylor"
+      person_id: "11304"
+    - role: "Producer"
+      name: "Rebecca Quigley"
+      person_id: "pbp-rebeccaquigley"
+    - role: "Associate Producer"
+      name: "Tom Leonardis"
+      person_id: "105486"
+    - role: "Executive Producer"
+      name: "Beverley D. Mac Keen"
+      person_id: "pbp-beverleydmackeen"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Stage Manager"
+      name: "Jason Trubitt"
+      person_id: "53204"
+    - role: "Assistant Stage Manager"
+      name: "Mary Macleod"
+      person_id: "76042"
+    - role: "Production Stage Manager"
+      name: "Jason Trubitt"
+      person_id: "53204"
+    - role: "Stage Manager"
+      name: "Mary Macleod"
+      person_id: "76042"
+    - role: "Stage Manager"
+      name: "J Philip Bassett"
+      person_id: "49691"
+    - role: "Assistant Stage Manager"
+      name: "Mark Gordon"
+      person_id: "74640"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Brent-Alan Huffman"
+      person_id: "pbp-brentalanhuffman"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Aron Accurso"
+      person_id: "6766"
+      chair: null
+    - instrument: "Bass"
+      performer: "Richard Sarpola"
+      person_id: "93119"
+      chair: null
+    - instrument: "Cello"
+      performer: "Roger Shell"
+      person_id: "95462"
+      chair: null
+    - instrument: "Drums"
+      performer: "Rich Mercurio"
+      person_id: "92442"
+      chair: null
+    - instrument: "Guitar"
+      performer: "John Benthal"
+      person_id: "56892"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Michael Englander"
+      person_id: "pbp-michaelenglander"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Gary Grimaldi"
+      person_id: "37707"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jeffrey Nelson"
+      person_id: "54332"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Craig Johnson"
+      person_id: "19972"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Scott Harrell"
+      person_id: "98988"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mineko Yajima"
+      person_id: "80233"
+      chair: null
+    - instrument: "Violin"
+      performer: "Kristina Musser Gitterman"
+      person_id: "pbp-kristinamussergitterman"
+      chair: null
+    - instrument: "Violin"
+      performer: "Eric DeGioia"
+      person_id: "31140"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Marc Phaneuf"
+      person_id: "72038"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Jacqueline Henderson"
+      person_id: "50959"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Joseph Church"
+      person_id: "59488"
+      chair: null
+    - instrument: "Bass"
+      performer: "Zev Katz"
+      person_id: "112586"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Melvin Abston"
+      person_id: "pbp-melvinabston"
+      character: "Cop; Ensemble; Curtis Jackson"
+    - role: "Replacement Performer"
+      name: "Ernie Pruneda"
+      person_id: "31649"
+      character: "Cop; Ernie; Joey Finnochio"
+    - role: "Replacement Performer"
+      name: "Lance Roberts"
+      person_id: "64562"
+      character: "Cop; Ernie; Joey Finnochio"
+    - role: "Replacement Performer"
+      name: "Chris Bohannon"
+      person_id: "17678"
+      character: "Ensemble; Ernie; Joey; Monsignor O'Hara"
+    - role: "Replacement Performer"
+      name: "Danny Stiles"
+      person_id: "21209"
+      character: "Ensemble; Joey Finnochio; Joey; Monsignor O'Hara"
+    - role: "Replacement Performer"
+      name: "Aaron Kaburick"
+      person_id: "485"
+      character: "Ensemble; Joey Finnochio; Joey; Monsignor O'Hara"
+    - role: "Replacement Performer"
+      name: "Trisha Rapier"
+      person_id: "106194"
+      character: "Ensemble; Mary Martin-of-tours; Mother Superior"
+    - role: "Replacement Performer"
+      name: "Chelsea Morgan Stock"
+      person_id: "17461"
+      character: "Ensemble; Mary Robert"
+    - role: "Replacement Performer"
+      name: "Jessica Sheridan"
+      person_id: "55204"
+      character: "Ensemble; Mary Theresa"
+    - role: "Replacement Performer"
+      name: "Alysha Deslorieux"
+      person_id: "4148"
+      character: "Ensemble; Michelle; Deloris Van Cartier; Michelle; Tina"
+    - role: "Replacement Performer"
+      name: "Kimberly Marable"
+      person_id: "63858"
+      character: "Ensemble; Michelle; Deloris Van Cartier; Michelle; Tina"
+    - role: "Replacement Performer"
+      name: "Madeleine Doherty"
+      person_id: "71250"
+      character: "Mary Lazarus"
+    - role: "Replacement Performer"
+      name: "Jennifer Allen"
+      person_id: "54496"
+      character: "Mary Martin-of-tours"
+    - role: "Replacement Performer"
+      name: "Jennifer Simard"
+      person_id: "54604"
+      character: "Mary Martin-of-tours; Mary Theresa"
+    - role: "Replacement Performer"
+      name: "Roberta Wall"
+      person_id: "95085"
+      character: "Mary Theresa"
+    - role: "Replacement Performer"
+      name: "Carrie A. Johnson"
+      person_id: "pbp-carrieajohnson"
+      character: "Michelle; Tina; Waitress"
+    - role: "Replacement Performer"
+      name: "T+Oliver Reid"
+      person_id: "102823"
+      character: "Swing; Cop; Curtis Jackson; Ernie; Joey Finnochio"
+    - role: "Replacement Performer"
+      name: "Jacqui Graziano"
+      person_id: "pbp-jacquigraziano"
+      character: "Swing; Waitress"
+    - role: "Replacement Performer"
+      name: "Louise Madison"
+      person_id: "69537"
+      character: "Waitress"
+    - role: "Replacement Performer"
+      name: "Natalie Bradshaw"
+      person_id: "83788"
+      character: "Waitress"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-03-27"
@@ -808,13 +1404,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -840,7 +1432,7 @@ sources:
 
 # Sister Act
 
-*Original musical · opened 20 April 2011 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 20 April 2011 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -851,12 +1443,13 @@ Sister Act is a musical based on the 1992 film of the same name with music by Al
 | Field | Value |
 | --- | --- |
 | Opened | 2011-04-20 |
-| Previewed from | — |
+| Previewed from | 2011-03-24 |
+| Previews | unknown |
 | Closed | 2012-08-26 |
 | Performances | 561 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -867,11 +1460,33 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Cop; Ensemble | Alan H Green |
 | Curtis | Kingsley Leggs |
+| Curtis Jackson | Kingsley Leggs |
 | Deloris Van Cartier | Patina Miller |
 | Eddie | Chester Gregory |
+| Eddie Souther | Chester Gregory |
+| Ensemble | Charl Brown |
+| Ensemble | Christina DeCicco |
+| Ensemble | Corbin Reid |
+| Ensemble | Jennifer Allen |
+| Ensemble | Jennifer Simard |
+| Ensemble | Kevin Ligon |
+| Ensemble | Lael Van+Keuren |
+| Ensemble | Marissa Perry |
+| Ensemble | Roberta Wall |
+| Ensemble; Ernie; Joey Finnochio | Blake Hammond |
+| Ensemble; Mary Martin-of-tours | Wendy James |
+| Ensemble; Mary Theresa | Madeleine Doherty |
+| Ensemble; Michelle | Rashidra Scott |
+| Ensemble; Tina | Alena Watters |
+| Ensemble; Waitress | Holly Davis |
 | Joey | John Treacy Egan |
+| Mary Lazarus | Audrie Neenan |
+| Mary Patrick | Sarah Bolt |
+| Mary Robert | Marla Mindelle |
 | Monsignor | Fred Applegate |
+| Monsignor O'Hara | Fred Applegate |
 | Mother Superior | Victoria Clark |
 | Pablo | Caesar Samayoa |
 | Performer | Wendy James |
@@ -901,17 +1516,72 @@ No pre-Broadway engagement recorded.
 | Sister Mary Patrick | Sarah Bolt |
 | Sister Mary Robert | Marla Mindelle |
 | TJ | Demond Green |
+| Unnamed role | Carolee Carmello |
+| Unnamed role | Jennifer Allen |
+| Unnamed role | Rashidra Scott |
+| Unnamed role | Raven-Symoné |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Curtis Jackson | Alan H Green | Understudy/Swing |
+| Deloris Van Cartier | Rashidra Scott | Understudy/Swing |
+| Deloris Van Cartier; Michelle; Tina | Corbin Reid | Understudy/Swing |
+| Eddie; Pablo; TJ | Charl Brown | Understudy/Swing |
+| Joey; Monsignor O'Hara | Blake Hammond | Understudy/Swing |
+| Joey; Monsignor O'Hara | Kevin Ligon | Understudy/Swing |
+| Mary Lazarus | Roberta Wall | Understudy/Swing |
+| Mary Lazarus; Mother Superior | Jennifer Allen | Understudy/Swing |
+| Mary Patrick | Holly Davis | Understudy/Swing |
+| Mary Patrick | Marissa Perry | Understudy/Swing |
+| Mary Robert | Christina DeCicco | Understudy/Swing |
+| Mary Robert; Michelle; Tina | Lael Van+Keuren | Understudy/Swing |
+| Mother Superior | Wendy James | Understudy/Swing |
+| Swing | Louise Madison | Understudy/Swing |
+| Swing | Natalie Bradshaw | Understudy/Swing |
+| Swing | Carrie A. Johnson | Understudy/Swing |
+| Swing; Curtis Jackson | Lance Roberts | Understudy/Swing |
+| Swing; Eddie; Pablo; TJ | Ernie Pruneda | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cop; Ensemble; Curtis Jackson | Melvin Abston | Replacement Performer |
+| Cop; Ernie; Joey Finnochio | Ernie Pruneda | Replacement Performer |
+| Cop; Ernie; Joey Finnochio | Lance Roberts | Replacement Performer |
+| Ensemble; Ernie; Joey; Monsignor O'Hara | Chris Bohannon | Replacement Performer |
+| Ensemble; Joey Finnochio; Joey; Monsignor O'Hara | Danny Stiles | Replacement Performer |
+| Ensemble; Joey Finnochio; Joey; Monsignor O'Hara | Aaron Kaburick | Replacement Performer |
+| Ensemble; Mary Martin-of-tours; Mother Superior | Trisha Rapier | Replacement Performer |
+| Ensemble; Mary Robert | Chelsea Morgan Stock | Replacement Performer |
+| Ensemble; Mary Theresa | Jessica Sheridan | Replacement Performer |
+| Ensemble; Michelle; Deloris Van Cartier; Michelle; Tina | Alysha Deslorieux | Replacement Performer |
+| Ensemble; Michelle; Deloris Van Cartier; Michelle; Tina | Kimberly Marable | Replacement Performer |
+| Mary Lazarus | Madeleine Doherty | Replacement Performer |
+| Mary Martin-of-tours | Jennifer Allen | Replacement Performer |
+| Mary Martin-of-tours; Mary Theresa | Jennifer Simard | Replacement Performer |
+| Mary Theresa | Roberta Wall | Replacement Performer |
+| Michelle; Tina; Waitress | Carrie A. Johnson | Replacement Performer |
+| Swing; Cop; Curtis Jackson; Ernie; Joey Finnochio | T+Oliver Reid | Replacement Performer |
+| Swing; Waitress | Jacqui Graziano | Replacement Performer |
+| Waitress | Louise Madison | Replacement Performer |
+| Waitress | Natalie Bradshaw | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Aron Accurso, Joseph Church |
+| Associate Conductor | Aron Accurso, Brent-Alan Huffman |
+| Conductor | Michael Kosarin |
+| Music Director | Brent-Alan Huffman |
+| Music Supervisor | Michael Kosarin |
+| Orchestrations | Doug Besterman |
+| Vocal and Incidental Music Arrangements | Michael Kosarin |
 | assistant conductor | Aron Accurso |
 | composer | Alan Menken |
 | dance music arranger | Mark Hummel |
@@ -923,6 +1593,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Stephen Edlund |
+| Associate Choreographer | Ben Clare |
+| Associate Director | Steve Bebout |
+| Board of Directors | Stage Entertainment |
+| Choreographer | Anthony Van+Laast |
+| Director | Jerry Zaks |
+| US Associate Choreographer | Janet Rothermel |
 | choreographer | Anthony Van+Laast |
 | director | Jerry Zaks |
 
@@ -930,6 +1607,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Marina Reti |
+| Assistant Lighting Designer | Jonathan Spencer |
+| Associate Costume Designer | Diane Williams |
+| Associate Lighting Designer | Yael Lubetzky |
+| Associate Scenic Designer | Andrew D Edwards |
+| Associate Sound Designer | David Patridge |
+| Costume Design | Lez Brotherston |
+| Lighting Design | Natasha Katz |
+| Sound Design | John Shivers |
+| US Associate Costume Designer | Amy Clark |
+| Wig & Hair Design | David Brian Brown |
 | costume designer | Lez Brotherston |
 | lighting designer | Natasha Katz |
 | scenic designer | Klara Zieglerova |
@@ -939,6 +1627,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Eric Cornell, Susan Brumley, Susan Keappock |
+| Associate Producer | Tom Leonardis |
+| Casting | Telsey + Company |
+| Company Manager | Eric Cornell, Roeya Banuazizi |
+| Executive Producer | Beverley D. Mac Keen |
+| General Manager | 321 Theatrical Management |
+| General Press Representative | The Hartman Group |
+| Marketing | AKA, SpotCo |
+| Press Representative | Frances White, Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
+| Producer | Bill Taylor, Joop Van+Den+Ende, Rebecca Quigley, Stage Entertainment, Whoopi Goldberg |
 | associate producer | Tom Leonardis |
 | company manager | Roeya Banuazizi |
 | general manager | 321 Theatrical Management |
@@ -947,16 +1646,56 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Mark Gordon, Mary Macleod |
+| Production Stage Manager | Jason Trubitt, Steven Beckler |
+| Stage Manager | J Philip Bassett, Jason Trubitt, Mary Macleod |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Richard Sarpola, Zev Katz |
+| Cello | Roger Shell |
+| Drums | Rich Mercurio |
+| Guitar | John Benthal |
+| Keyboards | Aron Accurso, Brent-Alan Huffman, Joseph Church |
+| Percussion | Michael Englander |
+| Trombone | Gary Grimaldi, Jeffrey Nelson |
+| Trumpet | Craig Johnson, Scott Harrell |
+| Violin | Eric DeGioia, Kristina Musser Gitterman, Mineko Yajima |
+| Woodwinds | Andrew Sterman, Jacqueline Henderson, Marc Phaneuf |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Book Material | Douglas Carter Beane |
+| Assistant Dance Captain | Ernie Pruneda |
+| Based on the Motion Picture by | Touchstone Pictures |
+| Based on the Touchstone Pictures Motion Picture Written by | Joseph Howard |
+| Book | Bill Steinkellner, Cheri Steinkellner |
+| Concert Master | Suzanne Ornstein |
+| Creative Development Advisor | Ulrike Bürger-Bruijs |
+| Dance Arrangements | Mark Hummel |
+| Dance Captain | Louise Madison |
+| Electronic Music Design | Andrew Barrett, Lionella Music LLC |
+| Lyrics | Glenn Slater |
+| Music | Alan Menken |
+| Music Coordinator | John Miller |
+| Music Preparation | Anixter Rice Music Services |
+| Original Production | Alliance Theatre, Pasadena Playhouse |
+| Original Production Developed in Association with | Michael Reno, Peter Schneider |
+| Produced in Association with | Disney Theatrical Productions, The Shubert Organization |
+| Production Management | Aurora Productions |
+| Production Photography | Joan Marcus |
+| Production Supervisor | Steven Beckler |
+| Rehearsal Drummer | Rich Mercurio |
+| Rehearsal Pianist | Aron Accurso, Steven Malone |
+| Script Associate | Paul Downs Colaizzo |
+| Set Design | Klara Zieglerova |
+| Website/Interactive Media | SpotCo |
 | bookwriter | Bill Steinkellner |
 | script associate | Paul Downs Colaizzo |
 | source material (based on screenplay) | Joseph Howard |
@@ -1006,14 +1745,9 @@ The following morning Deloris attends the choir practice and loudly admits that 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-12-20"
-  closing: null
+  closing: "1929-03-08"
 counts:
   previews: null
   performances: 92
@@ -22,7 +22,7 @@ venues:
     - name: "Ethel Barrymore Theatre"
       city: "New York"
       start: "1928-12-20"
-      end: null
+      end: "1929-03-08"
       note: null
   pre_broadway:
     flagged: false
@@ -219,6 +219,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sister Gracia, age 19; Sister Gracia, age 29; Sister Gracia, age 70"
+      performer: "Ethel Barrymore"
+      person_id: "31938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecilia; Sister Juliana"
+      performer: "Phyllis Blake"
+      person_id: "90010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria Isabela; Sister Manuela"
+      performer: "Lenore Chippendale"
+      person_id: "66003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juan de Dios"
+      performer: "Elisha Cook"
+      person_id: "29451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabriel; Policarpo"
+      performer: "Ralph Roberts"
+      person_id: "91164"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,8 +262,15 @@ people:
       role: "director"
       name: "E M Blyth"
       person_id: "26163"
+    - department: "direction"
+      role: "Director"
+      name: "Ethel Barrymore"
+      person_id: "31938"
   producers:
     - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
   crew: []
@@ -267,7 +309,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -297,12 +338,13 @@ sources:
 | --- | --- |
 | Opened | 1928-12-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-03-08 |
 | Performances | 92 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -315,15 +357,19 @@ No pre-Broadway engagement recorded.
 | Alphonse | Edward Teene |
 | Candelas | Ernestine Gaines |
 | Cecilia | Phyllis Blake |
+| Cecilia; Sister Juliana | Phyllis Blake |
 | Don Lorenzo | George Alison |
 | Engracia | Jane Towneley |
 | Enrique | McKay Morris |
+| Gabriel; Policarpo | Ralph Roberts |
 | Jose | Lionel Dante |
+| Juan de Dios | Elisha Cook |
 | Juan de Dios | Elisha Cook Jr. |
 | Liborio | William B Mack |
 | Lorenza | Joan Carvel |
 | Lula | Susan Blake |
 | Margarita | Madeline Delmar |
+| Maria Isabela; Sister Manuela | Lenore Chippendale |
 | Morenito | Charles Powers |
 | Paquita | Eleanor Powers |
 | Policarpo | Ralph Roberts |
@@ -331,6 +377,7 @@ No pre-Broadway engagement recorded.
 | Ramon | Leslie Orleans |
 | Sister Cristina | Gertrude Maitland |
 | Sister Dionisia | Jeannette Sherwin |
+| Sister Gracia, age 19; Sister Gracia, age 29; Sister Gracia, age 70 | Ethel Barrymore |
 | Sister Gracia, age 70 | Ethel Barrymore |
 | Sister Manuela | Anita Rothe |
 | Sister Manuela | Lenore Chippendale |
@@ -346,6 +393,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -354,6 +405,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ethel Barrymore |
 | director | E M Blyth |
 
 ## Design
@@ -364,6 +416,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Shubert |
 | producer | Lee Shubert |
 
 ## Stage Crew
@@ -378,6 +431,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | Harley Granville Barker, Helen Granville-Barker |
+| Writer | Gregorio Martinez Sierra |
 | playwright | Gregorio Martinez Sierra |
 
 ## Box Office
@@ -398,7 +453,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

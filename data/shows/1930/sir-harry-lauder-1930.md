@@ -72,12 +72,36 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Eno Troupe of Japanese Jugglers"
+      person_id: "pbp-enotroupeofjapanesejugglers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Fitzgerald &amp; Hoag"
+      person_id: "pbp-fitzgeraldamphoag"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sir Harry Lauder"
+      person_id: "pbp-sirharrylauder"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "William Morris"
+      person_id: "111205"
+    - role: "Producer"
       name: "William Morris"
       person_id: "111205"
   crew: []
@@ -145,6 +169,7 @@ sources:
 | --- | --- |
 | Opened | 1930-04-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-04-26 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -166,12 +191,19 @@ No pre-Broadway engagement recorded.
 | Performer | Fitzgerald  Hoag |
 | Performer | Arnaut Brothers |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Eno Troupe of Japanese Jugglers |
+| Performer | Fitzgerald &amp; Hoag |
+| Performer | Sir Harry Lauder |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -189,6 +221,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | William Morris |
 | producer | William Morris |
 
 ## Stage Crew

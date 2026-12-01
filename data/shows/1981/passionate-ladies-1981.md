@@ -41,12 +41,24 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music & Recording Consultant"
+      name: "Leonora Shildkraut"
+      person_id: "pbp-leonorashildkraut"
     - department: "direction"
       role: "director"
       name: "Edmund Balin"
       person_id: "27276"
+    - department: "direction"
+      role: "Director"
+      name: "Edmund Balin"
+      person_id: "27276"
     - department: "design"
       role: "wig designer"
+      name: "Don Hill"
+      person_id: "23991"
+    - department: "design"
+      role: "Wig Design"
       name: "Don Hill"
       person_id: "23991"
   producers:
@@ -56,8 +68,20 @@ people:
     - role: "producer"
       name: "Arthur Shafman"
       person_id: "7294"
+    - role: "Producer"
+      name: "Arthur Shafman"
+      person_id: "7294"
+    - role: "Producer"
+      name: "Shelly Maibaum"
+      person_id: "pbp-shellymaibaum"
+    - role: "Associate Producer"
+      name: "Andrea Shapiro"
+      person_id: "4601"
   crew:
     - role: "assistant stage manager"
+      name: "John Handy"
+      person_id: "57653"
+    - role: "Assistant Stage Manager"
       name: "John Handy"
       person_id: "57653"
   orchestra: []
@@ -123,6 +147,7 @@ sources:
 | --- | --- |
 | Opened | 1981-05-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1981-05-10 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -146,26 +171,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music & Recording Consultant | Leonora Shildkraut |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Edmund Balin |
 | director | Edmund Balin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Wig Design | Don Hill |
 | wig designer | Don Hill |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Betty Valdes, Interart, Michael DeLuise |
+| Associate Producer | Andrea Shapiro |
+| General Manager | Sherman Gross |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | Arthur Shafman, Shelly Maibaum |
 | advertising | Betty Valdes |
 | associate producer | Andrea Shapiro |
 | general manager | Sherman Gross |
@@ -176,6 +214,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Handy |
 | assistant stage manager | John Handy |
 
 ## Orchestra
@@ -186,6 +225,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Text | Josephine Dillon Gable |
+| Cover Drawing | Al Hirschfeld |
+| Introductions | Regis Cordie |
+| Writer | Barbara Perry |
 | playwright | Barbara Perry |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-11-13"
-  closing: null
+  closing: "1933-11-30"
 counts:
   previews: null
   performances: 8
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1933-11-13"
-      end: null
+      end: "1933-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Maitre d'Hôtel"
+      performer: "Charles Maillard"
+      person_id: "16687"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,12 +171,23 @@ people:
       role: "director (staging)"
       name: "Arthur J Beckhard"
       person_id: "7085"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Beckhard"
+      person_id: "pbp-arthurbeckhard"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "Producer"
       name: "Edward Choate"
       person_id: "27764"
   crew: []
@@ -208,7 +226,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -230,7 +247,7 @@ sources:
 
 # I Was Waiting for You
 
-*Original play · opened 13 November 1933 at the Booth Theatre (Broadway), New York*
+*Original play · opened 13 November 1933 at the Booth Theatre, New York*
 
 ## Run
 
@@ -238,12 +255,13 @@ sources:
 | --- | --- |
 | Opened | 1933-11-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-11-30 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -265,6 +283,7 @@ No pre-Broadway engagement recorded.
 | M. Marle | Frederick Roland |
 | Madeleine Jadain | Vera Allen |
 | Maid | Freda Altman |
+| Maitre d'Hôtel | Charles Maillard |
 | Marise | Margaret Swope |
 | Pierre Fromelin | Glenn Anders |
 | Unnamed role | Charles Maillard |
@@ -278,6 +297,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -286,18 +309,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Beckhard |
 | director (staging) | Arthur J Beckhard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Edward Choate |
 | producer | Edward Choate |
 
 ## Stage Crew
@@ -312,6 +338,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the French of | Jacques Natanson |
+| Writer | Melville Baker |
 | playwright | Melville Baker |
 
 ## Box Office
@@ -332,7 +360,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

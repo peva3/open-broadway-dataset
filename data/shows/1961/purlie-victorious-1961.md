@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1961-09-28"
       end: "1962-05-12"
@@ -135,12 +135,66 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lutiebell Gussie Mae Jenkins"
+      performer: "Ruby Dee"
+      person_id: "96720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gitlow Judson"
+      performer: "Godfrey Cambridge"
+      person_id: "41189"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lutiebell Gussie Mae Jenkins"
+      performer: "Gail Fisher"
+      person_id: "37516"
+      covers: null
+      start: null
+      end: null
+    - character: "Idella Landy; Missy Judson"
+      performer: "Gloria Foster"
+      person_id: "41058"
+      covers: null
+      start: null
+      end: null
+    - character: "Charley Cotchipee; The Deputy"
+      performer: "Michael Lord"
+      person_id: "78913"
+      covers: null
+      start: null
+      end: null
+    - character: "The Sheriff"
+      performer: "John Sillings"
+      person_id: "58558"
+      covers: null
+      start: null
+      end: null
+    - character: "Gitlow Judson; Purlie Victorious Judson"
+      performer: "Melvin Stewart"
+      person_id: "78181"
+      covers: null
+      start: null
+      end: null
+    - character: "Ol' Cap'n Cotchipee"
+      performer: "Mervyn Williams"
+      person_id: "78321"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Howard Da Silva"
+      person_id: "47388"
+    - department: "direction"
+      role: "Director"
       name: "Howard Da Silva"
       person_id: "47388"
     - department: "design"
@@ -151,8 +205,23 @@ people:
       role: "lighting designer"
       name: "Ben Edwards"
       person_id: "9169"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
   producers:
     - role: "producer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - role: "Producer"
       name: "Philip Rose"
       person_id: "89832"
   crew:
@@ -162,6 +231,12 @@ people:
     - role: "stage manager"
       name: "Leonard Auerbach"
       person_id: "66337"
+    - role: "Stage Manager"
+      name: "Leonard Auerbach"
+      person_id: "66337"
+    - role: "Assistant Stage Manager"
+      name: "John Sillings"
+      person_id: "58558"
   orchestra: []
   replacements: []
 box_office:
@@ -208,11 +283,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -237,7 +310,7 @@ sources:
 
 # Purlie Victorious
 
-*Original play · opened 28 September 1961 at the Cort Theatre (Broadway), New York*
+*Original play · opened 28 September 1961 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -250,11 +323,12 @@ The play was revived on Broadway in 2023 at the Music Box Theatre directed by Ke
 | --- | --- |
 | Opened | 1961-09-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1962-05-12 |
 | Performances | 261 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -267,11 +341,13 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Charley Cotchipee | Alan Alda |
 | Charley Cotchipee | Michael Lord |
+| Gitlow Judson | Godfrey Cambridge |
 | Gitlow Judson | Godfrey M Cambridge |
 | Gitlow Judson | Mel Stewart |
 | Idella Landy | Beah Richards |
 | Lutiebell Gussie Mae Jankins | Gail Fisher |
 | Lutiebell Gussie Mae Jankins | Ruby Dee |
+| Lutiebell Gussie Mae Jenkins | Ruby Dee |
 | Missy Judson | Gloria Foster |
 | Missy Judson | Helen Martin |
 | Ol' Cap'n Cotchipee | Sorrell Booke |
@@ -285,7 +361,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charley Cotchipee; The Deputy | Michael Lord | Understudy/Swing |
+| Gitlow Judson; Purlie Victorious Judson | Melvin Stewart | Understudy/Swing |
+| Idella Landy; Missy Judson | Gloria Foster | Understudy/Swing |
+| Lutiebell Gussie Mae Jenkins | Gail Fisher | Understudy/Swing |
+| Ol' Cap'n Cotchipee | Mervyn Williams | Understudy/Swing |
+| The Sheriff | John Sillings | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -295,12 +382,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Howard Da Silva |
 | director | Howard Da Silva |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | Ann Roth |
 | lighting designer | Ben Edwards |
 
@@ -308,6 +399,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Helen Richards |
+| General Manager | Walter Fried |
+| Press Representative | James D Proctor |
+| Producer | Philip Rose |
 | company manager | Helen Richards |
 | general manager | Walter Fried |
 | press representative | James D Proctor |
@@ -317,6 +412,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Sillings |
+| Stage Manager | Leonard Auerbach |
 | assistant stage manager | John Sillings |
 | stage manager | Leonard Auerbach |
 
@@ -328,6 +425,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ossie Davis |
 | playwright | Ossie Davis |
 | theatre owner / operator | The Shubert Organization |
 
@@ -365,13 +463,12 @@ The play concludes with Purlie at the pulpit in Big Bethel during a funeral for 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

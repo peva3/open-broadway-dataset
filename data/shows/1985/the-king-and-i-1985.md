@@ -10,17 +10,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-12-26"
   opening: "1985-01-07"
   closing: "1985-06-30"
 counts:
-  previews: null
+  previews: 16
   performances: 191
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1985-01-07"
       end: "1985-06-30"
@@ -374,7 +374,254 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Eliza; Lead Royal Dancer"
+      performer: "Kathy Lee Brynner"
+      person_id: "62724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Eva; Ensemble"
+      performer: "Evelina Deocares"
+      person_id: "32793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Topsy; Ensemble"
+      performer: "Deborah Harada"
+      person_id: "22684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Thomas; Ensemble"
+      performer: "Hope Sogawa"
+      person_id: "47255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel; Fan Dancer"
+      performer: "Patricia Weber"
+      person_id: "87121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon of Legree"
+      performer: "Rebecca West"
+      person_id: "91911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gary Bain Domasin"
+      person_id: "37671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Maria F Bingham"
+      person_id: "73083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joyce Campana"
+      person_id: "60491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Irene Cho"
+      person_id: "48413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lisa Chui"
+      person_id: "67968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mariann Cook"
+      person_id: "73264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stanley Earl Harrison"
+      person_id: "100864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Thomas Heath"
+      person_id: "104528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Janet Jordan"
+      person_id: "52883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tracie Mon Ting Lee"
+      person_id: "106057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michelle Nigalan"
+      person_id: "79440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ron Stefan"
+      person_id: "95693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sylvia Yamada"
+      person_id: "102738"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "The King of Siam"
+      performer: "Jonathan Farwell"
+      person_id: "59126"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Simon of Legree"
+      performer: "Thom Cordeiro Kam"
+      person_id: "104305"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Topsy"
+      performer: "Sandy Sueko"
+      person_id: "98562"
+      covers: null
+      start: null
+      end: null
+    - character: "Uncle Thomas"
+      performer: "Maria F Bingham"
+      person_id: "73083"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince Chulalongkorn"
+      performer: "Michael Bulos"
+      person_id: "78503"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Thiang"
+      performer: "Joyce Campana"
+      person_id: "60491"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Eva"
+      performer: "Irene Cho"
+      person_id: "48413"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Leonowens"
+      performer: "Mariann Cook"
+      person_id: "73264"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Orton"
+      performer: "Edward Crotty"
+      person_id: "27795"
+      covers: null
+      start: null
+      end: null
+    - character: "The Interpreter"
+      performer: "Kaipo Daniels"
+      person_id: "61697"
+      covers: null
+      start: null
+      end: null
+    - character: "Tuptim"
+      performer: "Carolyn DeLany"
+      person_id: "14998"
+      covers: null
+      start: null
+      end: null
+    - character: "Lead Royal Dancer"
+      performer: "Evelina Deocares"
+      person_id: "32793"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Edward Ramsey"
+      performer: "Burt Edwards"
+      person_id: "13546"
+      covers: null
+      start: null
+      end: null
+    - character: "Angel; Fan Dancer"
+      performer: "Deborah Harada"
+      person_id: "22684"
+      covers: null
+      start: null
+      end: null
+    - character: "Lun Tha"
+      performer: "Thomas Heath"
+      person_id: "104528"
+      covers: null
+      start: null
+      end: null
+    - character: "The Kralahome"
+      performer: "Jae Woo Lee"
+      person_id: "51063"
+      covers: null
+      start: null
+      end: null
+    - character: "Princess Yaowlak"
+      performer: "Tracie Mon Ting Lee"
+      person_id: "106057"
+      covers: null
+      start: null
+      end: null
+    - character: "Louis Leonowens"
+      performer: "Luke Trainer"
+      person_id: "70174"
+      covers: null
+      start: null
+      end: null
+    - character: "Eliza"
+      performer: "Sylvia Yamada"
+      person_id: "102738"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -394,6 +641,10 @@ people:
       role: "composer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - department: "music"
+      role: "Musical Director"
+      name: "Richard Parrinello"
+      person_id: "93034"
     - department: "direction"
       role: "choreographer (original choreography)"
       name: "Jerome Robbins"
@@ -406,6 +657,18 @@ people:
       role: "choreographer (recreation)"
       name: "Rebecca West"
       person_id: "91911"
+    - department: "direction"
+      role: "Director"
+      name: "Mitch Leigh"
+      person_id: "81171"
+    - department: "direction"
+      role: "Choreography reproduced"
+      name: "Rebecca West"
+      person_id: "91911"
+    - department: "direction"
+      role: "Original choreography"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "design"
       role: "based on the original costume designs by"
       name: "Irene Sharaff"
@@ -422,10 +685,35 @@ people:
       role: "costume designer"
       name: "Stanley Simmons"
       person_id: "100957"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ruth Roberts"
+      person_id: "97385"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Marcellus"
+      person_id: "99020"
   producers:
     - role: "executive producer"
       name: "Milton Herson"
       person_id: "80084"
+    - role: "Associate Producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "Executive Producer"
+      name: "Milton Herson"
+      person_id: "80084"
+    - role: "Producer"
+      name: "The Mitch Leigh Company"
+      person_id: "pbp-themitchleighcompany"
   crew:
     - role: "stage manager"
       name: "Charles Reif"
@@ -433,6 +721,15 @@ people:
     - role: "production stage manager"
       name: "Kenneth L Peck"
       person_id: "63380"
+    - role: "Production Stage Manager"
+      name: "Kenneth L Peck"
+      person_id: "63380"
+    - role: "Stage Manager"
+      name: "John M Galo"
+      person_id: "58017"
+    - role: "Stage Manager"
+      name: "Charles Reif"
+      person_id: "16889"
   orchestra: []
   replacements: []
 box_office:
@@ -503,11 +800,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -534,7 +828,7 @@ sources:
 
 # The King and I
 
-*Revival musical · opened 07 January 1985 at the Broadway Theatre (Broadway), New York*
+*Revival musical · opened 07 January 1985 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -546,12 +840,13 @@ In 1950, theatrical attorney Fanny Holtzmann was looking for a part for her clie
 | Field | Value |
 | --- | --- |
 | Opened | 1985-01-07 |
-| Previewed from | — |
+| Previewed from | 1984-12-26 |
+| Previews | 16 |
 | Closed | 1985-06-30 |
 | Performances | 191 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -562,29 +857,45 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Angel; Fan Dancer | Patricia Weber |
 | Anna Leonowens | Mary Beth Peil |
 | Captain Orton | Burt Edwards |
 | Eliza | Kathy Lee Brynner |
+| Eliza; Lead Royal Dancer | Kathy Lee Brynner |
+| Ensemble | Stanley Earl Harrison |
 | Ensemble | Steven Tom |
 | Ensemble | Suzen Murakoshi |
+| Ensemble | Sylvia Yamada |
+| Ensemble | Thomas Heath |
+| Ensemble | Tracie Mon Ting Lee |
 | Ensemble | Valerie Lau Kee |
 | Ensemble | Carolyn DeLany |
 | Ensemble | Cornel Chan |
 | Ensemble | Alis Elaine Anderson |
+| Ensemble | Gary Bain Domasin |
 | Ensemble | Amy Chin |
 | Ensemble | Andre Lengyel |
+| Ensemble | Irene Cho |
+| Ensemble | Janet Jordan |
+| Ensemble | Joyce Campana |
 | Ensemble | Annie Woo |
 | Ensemble | Kaipo Daniels |
 | Ensemble | Kate Gwon |
+| Ensemble | Lisa Chui |
 | Ensemble | Luke Trainer |
+| Ensemble | Maria F Bingham |
+| Ensemble | Mariann Cook |
 | Ensemble | Mark Damrongsri |
 | Ensemble | Marla F Bingham |
 | Ensemble | Max Barabas |
 | Ensemble | Michael Bulos |
+| Ensemble | Michelle Nigalan |
+| Ensemble | Ron Stefan |
 | Fan Dancer | Patricia Weber |
 | King Simon (ballet) | Rebecca West |
 | Lady Thiang | Irma Estel LaGuerre |
 | Little Eva (ballet) | Evelina Deocares |
+| Little Eva; Ensemble | Evelina Deocares |
 | Louis Leonowens | Jeffrey Bryan Davis |
 | Lun Tha | Sal Provenza |
 | Nurses/Amazons | Janet Jordan |
@@ -605,23 +916,51 @@ No pre-Broadway engagement recorded.
 | Royal Dancer/Wife | Young Hee Cho |
 | Royal Dancer/Wife | Hope Sogawa |
 | Royal Dancer/Wife | Maria F Bingham |
+| Simon of Legree | Rebecca West |
 | Sir Edward Ramsey | Edward Crotty |
 | The Interpreter | Jae Woo Lee |
 | The King of Siam | Yul Brynner |
 | The Kralahome | Jonathan Farwell |
 | Topsy (ballet) | Deborah Harada |
+| Topsy; Ensemble | Deborah Harada |
 | Tuptim | Patricia Welch |
+| Uncle Thomas; Ensemble | Hope Sogawa |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angel; Fan Dancer | Deborah Harada | Understudy/Swing |
+| Anna Leonowens | Mariann Cook | Understudy/Swing |
+| Captain Orton | Edward Crotty | Understudy/Swing |
+| Eliza | Sylvia Yamada | Understudy/Swing |
+| Lady Thiang | Joyce Campana | Understudy/Swing |
+| Lead Royal Dancer | Evelina Deocares | Understudy/Swing |
+| Little Eva | Irene Cho | Understudy/Swing |
+| Louis Leonowens | Luke Trainer | Understudy/Swing |
+| Lun Tha | Thomas Heath | Understudy/Swing |
+| Prince Chulalongkorn | Michael Bulos | Understudy/Swing |
+| Princess Yaowlak | Tracie Mon Ting Lee | Understudy/Swing |
+| Sir Edward Ramsey | Burt Edwards | Understudy/Swing |
+| Swing; Simon of Legree | Thom Cordeiro Kam | Understudy/Swing |
+| Swing; Topsy | Sandy Sueko | Understudy/Swing |
+| The Interpreter | Kaipo Daniels | Understudy/Swing |
+| The King of Siam | Jonathan Farwell | Understudy/Swing |
+| The Kralahome | Jae Woo Lee | Understudy/Swing |
+| Tuptim | Carolyn DeLany | Understudy/Swing |
+| Uncle Thomas | Maria F Bingham | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Richard Parrinello |
 | associate conductor | Al Cavaliere |
 | composer | Richard Rodgers |
 | lyricist | Oscar Hammerstein II |
@@ -631,6 +970,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography reproduced | Rebecca West |
+| Director | Mitch Leigh |
+| Original choreography | Jerome Robbins |
 | choreographer (original choreography) | Jerome Robbins |
 | choreographer (recreation) | Rebecca West |
 | director | Mitch Leigh |
@@ -639,6 +981,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stanley Simmons |
+| Lighting Design | Ruth Roberts |
+| Scenic Design | Peter Wolf |
+| Sound Design | Scott Marcellus |
 | based on the original costume designs by | Irene Sharaff |
 | costume designer | Stanley Simmons |
 | lighting designer | Ruth Roberts |
@@ -648,6 +994,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SHOBIZADS |
+| Associate Producer | Manny Kladitis |
+| Casting | Mark Reiner |
+| Company Manager | Abbie M Strassler |
+| Executive Producer | Milton Herson |
+| General Manager | Manny Kladitis |
+| General Press Representative | Solters / Roskin / Friedman, Inc. |
+| Press Representative | Joshua Ellis |
+| Producer | The Mitch Leigh Company |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Mark Reiner |
 | company manager | Abbie M Strassler |
@@ -660,6 +1015,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Kenneth L Peck |
+| Stage Manager | Charles Reif, John M Galo |
 | production stage manager | Kenneth L Peck |
 | stage manager | Charles Reif |
 
@@ -671,6 +1028,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel "Anna and the King of Siam" | Margaret Landon |
+| Book | Oscar Hammerstein II |
+| Lyrics | Oscar Hammerstein II |
+| Music | Richard Rodgers |
+| Musical Coordinator | Martin Grupp |
+| Production Supervisor | Conwell S. Worthington II |
 | assistant to mr. leigh | Shelley Nadell |
 | musical coordinator | Martin Grupp |
 | production supervisor | Conwell Worthington II |
@@ -721,13 +1084,9 @@ In her room, Anna replays the confrontation in her mind, her anger building ("Sh
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

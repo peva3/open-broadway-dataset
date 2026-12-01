@@ -233,6 +233,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "The Burma/Zulu Maids"
+      person_id: "pbp-theburmazulumaids"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Moms Mabley"
+      person_id: "pbp-momsmabley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sam(my) Paige"
+      person_id: "pbp-sammypaige"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -245,8 +266,24 @@ people:
       role: "composer"
       name: "Tom Peluso"
       person_id: "105558"
+    - department: "music"
+      role: "Musical Director"
+      name: "Sam Wooding"
+      person_id: "98235"
     - department: "direction"
       role: "choreographer"
+      name: "Sidney Sprague"
+      person_id: "100178"
+    - department: "direction"
+      role: "Director"
+      name: "Ben Bernard"
+      person_id: "9141"
+    - department: "direction"
+      role: "Choreography"
+      name: "Lew Crawford"
+      person_id: "pbp-lewcrawford"
+    - department: "direction"
+      role: "Choreography"
       name: "Sidney Sprague"
       person_id: "100178"
     - department: "design"
@@ -257,8 +294,26 @@ people:
       role: "costume designer"
       name: "Gladys Douglas"
       person_id: "40761"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Myer Kanin"
+      person_id: "pbp-myerkanin"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Buell Scenic Studio"
+      person_id: "13452"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gladys Douglas"
+      person_id: "40761"
   producers:
     - role: "producer"
+      name: "Max Rudnick"
+      person_id: "77400"
+    - role: "Producer"
+      name: "Ben Bernard"
+      person_id: "9141"
+    - role: "Producer"
       name: "Max Rudnick"
       person_id: "77400"
   crew: []
@@ -326,6 +381,7 @@ sources:
 | --- | --- |
 | Opened | 1932-04-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1932-04-23 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -370,6 +426,9 @@ No pre-Broadway engagement recorded.
 | Performer | Natalie Long |
 | Performer | Robert Raines |
 | Performer | "my" Sam Paige |
+| Performer | Moms Mabley |
+| Performer | Sam(my) Paige |
+| Performer | The Burma/Zulu Maids |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -377,10 +436,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Sam Wooding |
 | composer | Tom Peluso |
 | musical director | Sam Wooding |
 
@@ -388,12 +452,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Lew Crawford, Sidney Sprague |
+| Director | Ben Bernard |
 | choreographer | Sidney Sprague |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Gladys Douglas |
+| Scenic Design | Buell Scenic Studio, Myer Kanin |
 | costume designer | Gladys Douglas |
 | scenic designer | Buell Scenic Studio |
 
@@ -401,6 +469,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Ben Bernard, Max Rudnick |
 | producer | Max Rudnick |
 
 ## Stage Crew
@@ -415,6 +484,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Ben Bernard |
+| Book | Eddie Green, Lee Posner |
+| Lyrics | Donald Heywood, Tom Peluso |
+| Music | Donald Heywood, Tom Peluso |
 | bookwriter | Lee Posner |
 
 ## Box Office

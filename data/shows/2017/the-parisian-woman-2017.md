@@ -13,13 +13,13 @@ dates:
   opening: "2017-11-30"
   closing: "2018-03-11"
 counts:
-  previews: null
-  performances: 0
+  previews: 25
+  performances: 116
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "2017-11-30"
       end: "2018-03-11"
@@ -86,7 +86,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Chloe; Jeanette"
+      performer: "Caris Vujcec"
+      person_id: "14211"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom; Peter"
+      performer: "Ron Menzel"
+      person_id: "95653"
+      covers: null
+      start: null
+      end: null
+    - character: "Rebecca"
+      performer: "Sydney Lemmon"
+      person_id: "pbp-sydneylemmon"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,6 +112,14 @@ people:
       role: "director"
       name: "Pam MacKinnon"
       person_id: "86599"
+    - department: "direction"
+      role: "Director"
+      name: "Pam MacKinnon"
+      person_id: "86599"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jenna Worsham"
+      person_id: "pbp-jennaworsham"
     - department: "design"
       role: "sound design"
       name: "Broken Chord"
@@ -122,6 +148,62 @@ people:
       role: "make-up design"
       name: "Tommy Kurzman"
       person_id: "105742"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Projections Design"
+      name: "Darrel Maloney"
+      person_id: "21308"
+    - department: "design"
+      role: "Sound Design and Original Composition"
+      name: "Broken Chord"
+      person_id: "13052"
+    - department: "design"
+      role: "Hair Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Tony DiBernardo"
+      person_id: "pbp-tonydibernardo"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Genevieve Beller"
+      person_id: "pbp-genevievebeller"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Brian McMullen"
+      person_id: "pbp-brianmcmullen"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Ken Goodwin"
+      person_id: "pbp-kengoodwin"
   producers:
     - role: "associate producer"
       name: "Jennifer Ashley Tepper"
@@ -132,7 +214,52 @@ people:
     - role: "producer"
       name: "Tom Viertel"
       person_id: "105659"
-  crew: []
+    - role: "Producer"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "Producer"
+      name: "Richard Frankel"
+      person_id: "pbp-richardfrankel"
+    - role: "Producer"
+      name: "Tom Viertel"
+      person_id: "105659"
+    - role: "Producer"
+      name: "Steven Baruch"
+      person_id: "pbp-stevenbaruch"
+    - role: "Producer"
+      name: "Steve Traxler"
+      person_id: "101604"
+    - role: "Producer"
+      name: "Grad/Ragy"
+      person_id: "pbp-gradragy"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Gabrielle Palitz"
+      person_id: "pbp-gabriellepalitz"
+    - role: "Associate Producer"
+      name: "Jennifer Ashley Tepper"
+      person_id: "54499"
+    - role: "Originating Producer"
+      name: "The Flea Theater"
+      person_id: "pbp-thefleatheater"
+    - role: "Originating Producer"
+      name: "South Coast Repertory"
+      person_id: "100649"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Charles M. Turner III"
+      person_id: "16671"
+    - role: "Stage Manager"
+      name: "William H Lang"
+      person_id: "110756"
+    - role: "Props Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
+    - role: "Associate Props Supervisor"
+      name: "John Estep"
+      person_id: "pbp-johnestep"
   orchestra: []
   replacements: []
 box_office:
@@ -253,12 +380,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -283,7 +407,7 @@ sources:
 
 # The Parisian Woman
 
-*Original play · opened 30 November 2017 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 30 November 2017 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -295,11 +419,12 @@ The Parisian Woman is a 2013 play by Beau Willimon. It premiered at the South Co
 | --- | --- |
 | Opened | 2017-11-30 |
 | Previewed from | 2017-11-09 |
+| Previews | 25 |
 | Closed | 2018-03-11 |
-| Performances | unknown |
+| Performances | 116 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -323,7 +448,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chloe; Jeanette | Caris Vujcec | Understudy/Swing |
+| Rebecca | Sydney Lemmon | Understudy/Swing |
+| Tom; Peter | Ron Menzel | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -333,12 +466,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Jenna Worsham |
+| Director | Pam MacKinnon |
 | director | Pam MacKinnon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Genevieve Beller |
+| Assistant Projection Designer | Brian McMullen |
+| Assistant Scenic Designer | Tony DiBernardo |
+| Associate Costume Designer | Daniel Urlie |
+| Associate Lighting Designer | Gina Scherr |
+| Associate Scenic Designer | Erica Hemminger |
+| Associate Sound Designer | Ken Goodwin |
+| Costume Design | Jane Greenwood |
+| Hair Design | Tom Watson |
+| Lighting Design | Peter Kaczorowski |
+| Make-up Design | Tommy Kurzman |
+| Projections Design | Darrel Maloney |
+| Scenic Design | Derek McLane |
+| Sound Design and Original Composition | Broken Chord |
 | costume design | Jane Greenwood |
 | hair design | Tom Watson |
 | lighting design | Peter Kaczorowski |
@@ -351,13 +500,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Alexandra Wolfe |
+| Associate Producer | Jennifer Ashley Tepper |
+| Casting | Telsey + Company, William Cantler |
+| Company Manager | Sammy Ledbetter |
+| General Press Representative | Aperture Public Relations, Chris Boneau, Jackie Green, Michelle Farabaugh |
+| Originating Producer | South Coast Repertory, The Flea Theater |
+| Producer | Gabrielle Palitz, Grad/Ragy, JAM Theatricals, Marc Routh, Richard Frankel, Steve Traxler, Steven Baruch, Tom Viertel |
 | associate producer | Jennifer Ashley Tepper |
 | producer | Tom Viertel |
 | producer (in association with) | Lucille Werlinich |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Props Supervisor | John Estep |
+| Production Stage Manager | Charles M. Turner III |
+| Props Supervisor | Kathy FabianPropstar |
+| Stage Manager | William H Lang |
 
 ## Orchestra
 
@@ -367,6 +529,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | FGTM, Joe Watson |
+| Inspired by La Parisienne, by | Henri Becque |
+| Playwright | Beau Willimon |
+| Produced in association with | Andy Okoskyn/Ivanna de Benito, Cecelia Joyce Johnson/Deep End Productions, Joe Watson, Lucille Werlinich, Marvin S. Rosen, Peggy Hill, Peter and Susan Crampton Davis, Terence and Lori Street, Thomas Kranz/Robert Shelley |
+| Production Photographer | Matthew Murphy |
+| Technical Supervision | Hudson Theatrical Associates |
+| Voice Coach | Kate Wilson |
 | playwright | Beau Willimon |
 
 ## Box Office
@@ -400,15 +569,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

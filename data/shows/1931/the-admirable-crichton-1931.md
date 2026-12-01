@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-03-09"
-  closing: null
+  closing: "1931-04-01"
 counts:
   previews: null
   performances: 56
@@ -22,7 +22,7 @@ venues:
     - name: "New Amsterdam Theatre"
       city: "New York"
       start: "1931-03-09"
-      end: null
+      end: "1931-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -198,12 +198,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Reverend John Treherne"
+      performer: "J Colville Dunn"
+      person_id: "49335"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "William Postance"
+      person_id: "111330"
+    - department: "direction"
+      role: "Staging"
       name: "William Postance"
       person_id: "111330"
   producers:
@@ -213,6 +224,12 @@ people:
     - role: "producer"
       name: "George C Tyler"
       person_id: "38477"
+    - role: "Producer"
+      name: "George C Tyler"
+      person_id: "38477"
+    - role: "Associated Producers"
+      name: "Erlanger Productions, Inc."
+      person_id: "pbp-erlangerproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -248,7 +265,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -287,12 +303,13 @@ The three main roles are the butler – Crichton, Lady Mary Lasenby, and her fat
 | --- | --- |
 | Opened | 1931-03-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-04-01 |
 | Performances | 56 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | New Amsterdam Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -322,6 +339,7 @@ No pre-Broadway engagement recorded.
 | Lord Brocklehurst | Gerald Hamer |
 | Mr. Crichton | Walter Hampden |
 | Naval Officer | Harry Joyner |
+| Reverend John Treherne | J Colville Dunn |
 | Reverend John Treherne | JC Dunn |
 | The Bard of Loam | Hubert Druce |
 | Tompsett | William Dale |
@@ -333,6 +351,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -341,6 +363,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William Postance |
 | director (staging) | William Postance |
 
 ## Design
@@ -351,6 +374,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producers | Erlanger Productions, Inc. |
+| Producer | George C Tyler |
 | producer | George C Tyler |
 | producer (in association with) | Inc. Erlanger Productions |
 
@@ -366,6 +391,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James M Barrie |
 | playwright | James M Barrie |
 
 ## Box Office
@@ -392,7 +418,6 @@ Subtitled "The Other Island", the final act is set back at Loam Hall, where the 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

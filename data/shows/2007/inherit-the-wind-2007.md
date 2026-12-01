@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-03-19"
   opening: "2007-04-12"
   closing: "2007-07-08"
 counts:
-  previews: null
+  previews: 27
   performances: 100
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "2007-04-12"
       end: "2007-07-08"
@@ -261,7 +261,164 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "E. K. Hornbeck"
+      performer: "Denis O'Hare"
+      person_id: "22947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Loomis; Townsperson"
+      performer: "Anne Bowles"
+      person_id: "pbp-annebowles"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson; Vendor"
+      performer: "Bill Christ"
+      person_id: "11077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Raynor Scheine"
+      person_id: "91833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monkey Man; Townsperson"
+      performer: "Kevin Loomis"
+      person_id: "63665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Krebs; Townsperson"
+      performer: "Charlotte Maier"
+      person_id: "17345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timmy; Townsperson"
+      performer: "Matthew Nardozzi"
+      person_id: "76745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Townsperson"
+      performer: "Randall Newsome"
+      person_id: "91299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dunlap; Townsperson"
+      performer: "Jay Patterson"
+      person_id: "53333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Blair; Townsperson"
+      performer: "Pippa Pearthree"
+      person_id: "90233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Meeker"
+      performer: "Scott Sowers"
+      person_id: "99063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esterbrook; Reuter's Reporter; Townsperson"
+      performer: "Erik Steele"
+      person_id: "31351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sillers; Townsperson"
+      performer: "Andrew Weems"
+      person_id: "4820"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Henry Drummond; Monkey Man"
+      performer: "Sherman Howard"
+      person_id: "99791"
+      covers: null
+      start: null
+      end: null
+    - character: "Matthew Harrison Brady"
+      performer: "Jeff Steitzer"
+      person_id: "54228"
+      covers: null
+      start: null
+      end: null
+    - character: "E. K. Hornbeck"
+      performer: "Jordan Lage"
+      person_id: "59258"
+      covers: null
+      start: null
+      end: null
+    - character: "Rachel Brown"
+      performer: "Anne Bowles"
+      person_id: "pbp-annebowles"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Meeker; Reuter's Man"
+      performer: "Kevin Loomis"
+      person_id: "63665"
+      covers: null
+      start: null
+      end: null
+    - character: "Bertram Cates; Photographer"
+      performer: "Erik Steele"
+      person_id: "31351"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Goodfellow; Rev. Jeremiah Brown"
+      performer: "Bill Christ"
+      person_id: "11077"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Krebs; Mrs. Blair; Mrs. Brady"
+      performer: "Kit Flanagan"
+      person_id: "63957"
+      covers: null
+      start: null
+      end: null
+    - character: "Sillers; Dunlap; Elijah"
+      performer: "Steve Brady"
+      person_id: "101488"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge; Mayor; Mr. Bannister"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      covers: null
+      start: null
+      end: null
+    - character: "Howard; Melinda"
+      performer: "Matthew Nardozzi"
+      person_id: "76745"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -273,12 +430,24 @@ people:
       role: "composer (original music)"
       name: "David Van+Tieghem"
       person_id: "22374"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "David M Lutken"
+      person_id: "22016"
     - department: "direction"
       role: "director"
       name: "Doug Hughes"
       person_id: "25587"
     - department: "direction"
       role: "associate director"
+      name: "Mark Schneider"
+      person_id: "74792"
+    - department: "direction"
+      role: "Director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "Associate Director"
       name: "Mark Schneider"
       person_id: "74792"
     - department: "design"
@@ -309,11 +478,86 @@ people:
       role: "scenic designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jenny Sawyers"
+      person_id: "54673"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael O'Connor"
+      person_id: "79019"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
   producers:
     - role: "producer"
       name: "Daryl Roth"
       person_id: "21367"
     - role: "associate producer"
+      name: "Judith Resnick"
+      person_id: "60725"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Lawrence Horowitz"
+      person_id: "pbp-lawrencehorowitz"
+    - role: "Producer"
+      name: "Jon Avnet"
+      person_id: "pbp-jonavnet"
+    - role: "Producer"
+      name: "Ralph Guild"
+      person_id: "pbp-ralphguild"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Bill Rollnick"
+      person_id: "11256"
+    - role: "Producer"
+      name: "Nancy Ellison Rollnick"
+      person_id: "pbp-nancyellisonrollnick"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Associate Producer"
       name: "Judith Resnick"
       person_id: "60725"
   crew:
@@ -326,6 +570,15 @@ people:
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "Production Manager"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "Production Stage Manager"
+      name: "Michael Brunner"
+      person_id: "78496"
+    - role: "Stage Manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
   orchestra: []
   replacements: []
 box_office:
@@ -496,11 +749,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -528,7 +778,7 @@ sources:
 
 # Inherit the Wind
 
-*Revival play · opened 12 April 2007 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 12 April 2007 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -539,12 +789,13 @@ Inherit the Wind is an American play by Jerome Lawrence and Robert Edwin Lee, wh
 | Field | Value |
 | --- | --- |
 | Opened | 2007-04-12 |
-| Previewed from | — |
+| Previewed from | 2007-03-19 |
+| Previews | 27 |
 | Closed | 2007-07-08 |
 | Performances | 100 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -557,8 +808,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bertram Cates | Benjamin Walker |
 | Dunlap | Jay Patterson |
+| Dunlap; Townsperson | Jay Patterson |
+| E. K. Hornbeck | Denis O'Hare |
 | E.K. Hornbeck | Denis O'Hare |
 | Elijah | Lanny Flaherty |
+| Esterbrook; Reuter's Reporter; Townsperson | Erik Steele |
 | Gospel Quartet | Carson Church |
 | Gospel Quartet | David M Lutken |
 | Gospel Quartet | Katie Klaus |
@@ -571,13 +825,21 @@ No pre-Broadway engagement recorded.
 | Mayor | Jeff Steitzer |
 | Meeker | Scott Sowers |
 | Melinda | Amanda Sprecher |
+| Monkey Man; Townsperson | Kevin Loomis |
 | Mr. Bannister | Bill Buell |
 | Mr. Goodfellow | Henry Stram |
+| Mr. Meeker | Scott Sowers |
+| Mrs. Blair; Townsperson | Pippa Pearthree |
 | Mrs. Brady | Beth Fowler |
 | Mrs. Krebs | Charlotte Maier |
+| Mrs. Krebs; Townsperson | Charlotte Maier |
+| Mrs. Loomis; Townsperson | Anne Bowles |
 | Photographer | Randall Newsome |
+| Photographer; Townsperson | Randall Newsome |
 | Rachel Brown | Maggie Lacey |
 | Rev. Jeremiah Brown | Byron Jennings |
+| Sillers; Townsperson | Andrew Weems |
+| Timmy; Townsperson | Matthew Nardozzi |
 | Tom Davenport | Jordan Lage |
 | Townsperson | Steve Brady |
 | Townsperson | Bill Christ |
@@ -588,17 +850,36 @@ No pre-Broadway engagement recorded.
 | Townsperson | Philip LeStrange |
 | Townsperson | Pippa Pearthree |
 | Townsperson | Sherman Howard |
+| Townsperson; Vendor | Bill Christ |
+| Unnamed role | Raynor Scheine |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bertram Cates; Photographer | Erik Steele | Understudy/Swing |
+| E. K. Hornbeck | Jordan Lage | Understudy/Swing |
+| Henry Drummond; Monkey Man | Sherman Howard | Understudy/Swing |
+| Howard; Melinda | Matthew Nardozzi | Understudy/Swing |
+| Judge; Mayor; Mr. Bannister | Philip LeStrange | Understudy/Swing |
+| Matthew Harrison Brady | Jeff Steitzer | Understudy/Swing |
+| Mr. Goodfellow; Rev. Jeremiah Brown | Bill Christ | Understudy/Swing |
+| Mr. Meeker; Reuter's Man | Kevin Loomis | Understudy/Swing |
+| Mrs. Krebs; Mrs. Blair; Mrs. Brady | Kit Flanagan | Understudy/Swing |
+| Rachel Brown | Anne Bowles | Understudy/Swing |
+| Sillers; Dunlap; Elijah | Steve Brady | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | David M Lutken |
 | composer (original music) | David Van+Tieghem |
 | musical supervisor | David M Lutken |
 
@@ -606,6 +887,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Mark Schneider |
+| Director | Doug Hughes |
 | associate director | Mark Schneider |
 | director | Doug Hughes |
 
@@ -613,6 +896,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Matthew Pachtman |
+| Associate Lighting Design | Michael O'Connor |
+| Associate Scenic Design | Jenny Sawyers |
+| Associate Sound Design | Jill Bc Du Boff |
+| Costume Design | Santo Loquasto |
+| Hair Design | Paul Huntley |
+| Lighting Design | Brian MacDevitt |
+| Sound Design | David Van+Tieghem |
+| Wig Design | Paul Huntley |
 | associate costume designer | Matthew Pachtman |
 | associate lighting designer | Michael O'Connor |
 | associate scenic designer | Jenny Sawyers |
@@ -625,6 +917,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Judith Resnick |
+| Casting | Jack Bowdan, Jay Binder |
+| Company Manager | Gregg Arst |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Marketing | HHC Marketing |
+| Press Representative | Adrian Bryan Brown, Danielle Crinnion, Jackie Green |
+| Producer | Bill Rollnick, Bob Boyett, Daryl Roth, Debra Black, Jon Avnet, Lawrence Horowitz, Nancy Ellison Rollnick, Ostar Productions, Ralph Guild, Roy Furman, Stephanie P McClelland, The Shubert Organization |
 | advertising | Inc. Serino Coyne |
 | associate producer | Judith Resnick |
 | casting | Jack Bowdan |
@@ -637,6 +938,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Tech Production Services, Inc. |
+| Production Stage Manager | Michael Brunner |
+| Stage Manager | Barclay Stiff |
 | production manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Michael Brunner |
 | stage manager | Barclay Stiff |
@@ -649,6 +953,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Assistant | Sarah Sophia Turner |
+| Original Music | David Van+Tieghem |
+| Playwright | Jerome Lawrence, Robert E Lee |
+| Scenic Assistant | Kanae Heike, Tobin Ost |
+| Set Design | Santo Loquasto |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | costume assistant | Sarah Sophia Turner |
 | playwright | Robert E Lee |
 | scenic assistant | Tobin Ost |
@@ -694,14 +1004,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

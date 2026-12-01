@@ -282,12 +282,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Eulabelle Moore"
+      person_id: "32524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie"
+      performer: "Junior Marshall"
+      person_id: "pbp-juniormarshall"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Robert Douglas"
+      person_id: "93994"
+    - department: "direction"
+      role: "Director"
       name: "Robert Douglas"
       person_id: "93994"
     - department: "design"
@@ -298,10 +316,25 @@ people:
       role: "costume designer"
       name: "Frank Spencer"
       person_id: "35974"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Spencer"
+      person_id: "35974"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "assistant stage manager"
       name: "James Karr"
@@ -315,8 +348,29 @@ people:
     - role: "stage manager"
       name: "Tony Kraber"
       person_id: "105912"
+    - role: "Production Stage Manager"
+      name: "Philip Mathias"
+      person_id: "89789"
+    - role: "Stage Manager"
+      name: "Tony Kraber"
+      person_id: "105912"
+    - role: "Assistant Stage Manager"
+      name: "James Karr"
+      person_id: "51734"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Billy Quinn"
+      person_id: "11601"
+      character: "Purdel Peacock"
+    - role: "Replacement Performer"
+      name: "Irene Kane"
+      person_id: "48483"
+      character: "Treva Peacock"
+    - role: "Replacement Performer"
+      name: "Henry Boyce"
+      person_id: "pbp-henryboyce"
+      character: "Willie"
 box_office:
   source: null
   first_week: null
@@ -439,6 +493,7 @@ The Ponder Heart is a novella written by Eudora Welty and illustrated by Joe Kru
 | --- | --- |
 | Opened | 1956-02-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-06-23 |
 | Performances | 149 |
 | Intermissions | 0 |
@@ -489,13 +544,23 @@ No pre-Broadway engagement recorded.
 | Treva Peacock | Helen Quarrier |
 | Truex Bodkin | Dwight Marfield |
 | Uncle Daniel Ponder | David Wayne |
+| Unnamed role | Eulabelle Moore |
 | Willie | Marshall |
+| Willie | Junior Marshall |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Purdel Peacock | Billy Quinn | Replacement Performer |
+| Treva Peacock | Irene Kane | Replacement Performer |
+| Willie | Henry Boyce | Replacement Performer |
 
 ## Music
 
@@ -505,12 +570,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Douglas |
 | director | Robert Douglas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Spencer |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | Frank Spencer |
 | scenic designer | Ben Edwards |
 
@@ -518,6 +587,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Reginald Denenholz, Walter Alford |
+| Business Manager | Victor Samrock |
+| Company Manager | Leonard Field |
+| Press Representative | William Fields |
+| Producer | The Playwrights' Company |
 | associate press representative | Reginald Denenholz |
 | business manager | Victor Samrock |
 | company manager | Leonard Field |
@@ -528,6 +602,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Karr |
+| Production Stage Manager | Philip Mathias |
+| Stage Manager | Tony Kraber |
 | assistant stage manager | James Karr |
 | master carpenter | Larry Bland |
 | production stage manager | Philip Mathias |
@@ -541,6 +618,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On A Story By | Eudora Welty |
+| Lighting Supervisor | Klaus Holm |
+| Music Advisor | Lehman Engel |
+| Writer | Jerome Chodorov, Joseph A Fields |
 | assistant to mr. edwards | Richard Burns |
 | assistant to mr. spencer | Florence Klotz |
 | lighting supervisor | Klaus Holm |

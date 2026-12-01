@@ -429,7 +429,148 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Committeeman; Singer"
+      performer: "John Bartis"
+      person_id: "56857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Editor; Singer"
+      performer: "Dean Campbell"
+      person_id: "22558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellboy; Singer"
+      performer: "Jerry Craig"
+      person_id: "54907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Vermont Villager"
+      performer: "Carol Hendricks"
+      person_id: "14738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fireman; Singer"
+      performer: "Bill Heyer"
+      person_id: "11153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Winterbottom; Singer"
+      performer: "Betsy Holland"
+      person_id: "10393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Girl; Dancer"
+      performer: "Lori Jon"
+      person_id: "68645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Vermont Villager"
+      performer: "BJ Keating"
+      person_id: "8002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Jenkins; Singer"
+      performer: "Robert Lenn"
+      person_id: "94407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Vermont Villager"
+      performer: "Joan Morton"
+      person_id: "55989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Girl; Dancer"
+      performer: "Virginia Poe"
+      person_id: "107996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Man on the Street"
+      performer: "George Reeder"
+      person_id: "39301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Policeman"
+      performer: "Eric Schepard"
+      person_id: "31245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Vermont Villager"
+      performer: "Laurel Shelby"
+      person_id: "65056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Committeeman; Dancer"
+      performer: "Michael Spaeth"
+      person_id: "79192"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Whitey"
+      performer: "Chris Carter"
+      person_id: "17683"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Downer"
+      performer: "Jonathan Harris"
+      person_id: "59147"
+      covers: null
+      start: null
+      end: null
+    - character: "Laura Carew"
+      performer: "Dossie Hollongsworth"
+      person_id: "25528"
+      covers: null
+      start: null
+      end: null
+    - character: "Hazel Flagg"
+      performer: "Dorothy Love"
+      person_id: "25243"
+      covers: null
+      start: null
+      end: null
+    - character: "Willie"
+      performer: "George Reeder"
+      person_id: "39301"
+      covers: null
+      start: null
+      end: null
+    - character: "Wallace Cook"
+      performer: "Lawrence Weber"
+      person_id: "65399"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -449,6 +590,30 @@ people:
       role: "composer"
       name: "Jule Styne"
       person_id: "60836"
+    - department: "music"
+      role: "Musical Director"
+      name: "Pembroke Davenport"
+      person_id: "88741"
+    - department: "music"
+      role: "Musical Director"
+      name: "Oscar Kosarin"
+      person_id: "86235"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Additional Orchestrator"
+      name: "Jack Mason"
+      person_id: "50467"
+    - department: "music"
+      role: "Additional Orchestrator"
+      name: "Joe Glover"
+      person_id: "56331"
+    - department: "music"
+      role: "Choral Arrangements and Direction"
+      name: "Hugh Martin"
+      person_id: "47705"
     - department: "direction"
       role: "director (book direction)"
       name: "David Alexander"
@@ -457,12 +622,36 @@ people:
       role: "choreographer (musical staging)"
       name: "Robert Alton"
       person_id: "93688"
+    - department: "direction"
+      role: "Director"
+      name: "David Alexander"
+      person_id: "21487"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Robert Alton"
+      person_id: "93688"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Paul Lammers"
+      person_id: "pbp-paullammers"
     - department: "design"
       role: "lighting designer"
       name: "Harry Horner"
       person_id: "44060"
     - department: "design"
       role: "costume designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Design"
       name: "Miles White"
       person_id: "79944"
   producers:
@@ -472,6 +661,9 @@ people:
     - role: "producer"
       name: "Jule Styne"
       person_id: "60836"
+    - role: "Producer"
+      name: "Jule Styne"
+      person_id: "60836"
   crew:
     - role: "stage manager"
       name: "Freddie Nay"
@@ -479,8 +671,26 @@ people:
     - role: "production stage manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "Production Stage Manager"
+      name: "Neil C Hartley"
+      person_id: "84107"
+    - role: "Stage Manager"
+      name: "Fred Nay"
+      person_id: "36568"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Bill Heyer"
+      person_id: "11153"
+      character: "Committeeman"
+    - role: "Replacement Performer"
+      name: "Richard S Bishop"
+      person_id: "93109"
+      character: "Judge Curley"
+    - role: "Replacement Performer"
+      name: "Ross Martin"
+      person_id: "96405"
+      character: "Man on the Street"
 box_office:
   source: null
   first_week: null
@@ -540,11 +750,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -582,6 +790,7 @@ Hazel Flagg is a 1953 musical, book by Ben Hecht, based on a story by James H. S
 | --- | --- |
 | Opened | 1953-02-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-09-19 |
 | Performances | 190 |
 | Intermissions | 1 |
@@ -598,8 +807,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | An Editor | Dean Campbell |
+| An Editor; Singer | Dean Campbell |
+| Bellboy; Singer | Jerry Craig |
 | Chorus Girl | Lori Jon |
+| Chorus Girl; Dancer | Virginia Poe |
+| Chorus Girl; Dancer | Lori Jon |
 | Committeeman | John Bartis |
+| Committeeman; Dancer | Michael Spaeth |
+| Committeeman; Singer | John Bartis |
 | Dancer | Beryl Towbin |
 | Dancer | Toni Wheelis |
 | Dancer | Betty McMillen |
@@ -626,16 +841,22 @@ No pre-Broadway engagement recorded.
 | Dancer | Ronald Cecill |
 | Dancer | Ruby Herndon |
 | Dancer | Sherry McCutcheon |
+| Dancer; Man on the Street | George Reeder |
+| Dancer; Policeman | Eric Schepard |
+| Dancer; Vermont Villager | Joan Morton |
 | Dr. Downer | Thomas Mitchell |
 | Dr. Egelhofer | Ross Martin |
 | Fireman | Bill Heyer |
+| Fireman; Singer | Bill Heyer |
 | Hazel Flagg | Helen Gallagher |
 | Laura Carew | Benay Venuta |
 | Maximilian Lavian | John Pelletti |
 | Mayor of New York | Jack Whiting |
 | Miss Winterbottom | Betsy Holland |
+| Miss Winterbottom; Singer | Betsy Holland |
 | Mr. Billings | Lawrence Weber |
 | Mr. Jenkins | Robert Lenn |
+| Mr. Jenkins; Singer | Robert Lenn |
 | Oleander | Jonathan Harris |
 | Singer | Beverly McFadden |
 | Singer | Bob Davis |
@@ -646,6 +867,9 @@ No pre-Broadway engagement recorded.
 | Singer | Mary Harmon |
 | Singer | BJ Keating |
 | Singer | Sara Dillon |
+| Singer; Vermont Villager | Carol Hendricks |
+| Singer; Vermont Villager | Laurel Shelby |
+| Singer; Vermont Villager | BJ Keating |
 | Vermont Villager | Carol Hendricks |
 | Vermont Villager | Dorothy Love |
 | Vermont Villager | Laurel Shelby |
@@ -659,12 +883,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Downer | Jonathan Harris | Understudy/Swing |
+| Hazel Flagg | Dorothy Love | Understudy/Swing |
+| Laura Carew | Dossie Hollongsworth | Understudy/Swing |
+| Wallace Cook | Lawrence Weber | Understudy/Swing |
+| Whitey | Chris Carter | Understudy/Swing |
+| Willie | George Reeder | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Committeeman | Bill Heyer | Replacement Performer |
+| Judge Curley | Richard S Bishop | Replacement Performer |
+| Man on the Street | Ross Martin | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrator | Jack Mason, Joe Glover |
+| Choral Arrangements and Direction | Hugh Martin |
+| Music Orchestrator | Don Walker |
+| Musical Director | Oscar Kosarin, Pembroke Davenport |
 | composer | Jule Styne |
 | lyricist | Bob Hilliard |
 | orchestrator | Don Walker |
@@ -674,6 +917,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Paul Lammers |
+| Director | David Alexander |
+| Musical Staging | Robert Alton |
 | choreographer (musical staging) | Robert Alton |
 | director (book direction) | David Alexander |
 
@@ -681,6 +927,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Lighting Design | Harry Horner |
+| Scenic Design | Harry Horner |
 | costume designer | Miles White |
 | lighting designer | Harry Horner |
 
@@ -688,6 +937,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Company Manager | Michael Goldreyer |
+| General Manager | Rose Goldstein |
+| Press Assistant | Harriette Gelb |
+| Press Representative | Arthur Cantor, John L Toohey |
+| Producer | Jule Styne |
 | advertising | Lawrence Weiner |
 | company manager | Michael Goldreyer |
 | general manager | Rose Goldstein |
@@ -700,6 +955,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Neil C Hartley |
+| Stage Manager | Fred Nay |
 | production stage manager | Neil Hartley |
 | stage manager | Freddie Nay |
 
@@ -711,6 +968,19 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballet Arrangements | Oscar Kosarin |
+| Based On A Story By | James Street |
+| Based on the film <i>Nothing Sacred</i> by | Ben Hecht |
+| Book | Ben Hecht |
+| Head Copyist | Mathilde Pincus |
+| Lighting Supervisor | James Orr |
+| Lyrics | Bob Hilliard |
+| Music | Jule Styne |
+| Music Contractor | Philip Palmer |
+| Produced In Association with | Anthony B Farrell |
+| Production Assistant | George Gilbert |
+| Production Supervisor | Robert Alton |
+| Technical Supervisor | Jack Landau |
 | assistant to mr. alton | Svetlana McLee |
 | assistant to mr. martin | Buster Davis |
 | assistant to mr. white | Elinor Robbins |
@@ -749,14 +1019,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

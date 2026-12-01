@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-03-07"
-  closing: null
+  closing: "1932-03-31"
 counts:
   previews: null
   performances: 8
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1932-03-07"
-      end: null
+      end: "1932-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sheriff Wiggins"
+      performer: "Texas Cooper"
+      person_id: "103625"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,12 +164,26 @@ people:
       role: "composer (incidental music)"
       name: "Margaret Larkin"
       person_id: "72517"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Margaret Larkin"
+      person_id: "72517"
     - department: "direction"
       role: "director (staging)"
       name: "Lawrence Marston"
       person_id: "65348"
+    - department: "direction"
+      role: "Staging"
+      name: "Lawrence Marston"
+      person_id: "65348"
   producers:
     - role: "producer"
+      name: "A Wichfeld"
+      person_id: "376"
+    - role: "Producer"
+      name: "Card Reed"
+      person_id: "pbp-cardreed"
+    - role: "Producer"
       name: "A Wichfeld"
       person_id: "376"
   crew: []
@@ -201,7 +222,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -223,7 +243,7 @@ sources:
 
 # The Round Up
 
-*Revival play · opened 07 March 1932 at the Majestic Theatre (Broadway), New York*
+*Revival play · opened 07 March 1932 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -231,12 +251,13 @@ sources:
 | --- | --- |
 | Opened | 1932-03-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-03-31 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -261,6 +282,7 @@ No pre-Broadway engagement recorded.
 | Rev. Samuel Price | Edward M Favor |
 | Sage Brush Charlie | Tex Ritter |
 | Sheriff Wiggins | Tex Cooper |
+| Sheriff Wiggins | Texas Cooper |
 | Show Low | James Young |
 | Slim Hoover | Herbert Corthell |
 
@@ -270,16 +292,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Margaret Larkin |
 | composer (incidental music) | Margaret Larkin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Lawrence Marston |
 | director (staging) | Lawrence Marston |
 
 ## Design
@@ -290,6 +318,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | A Wichfeld, Card Reed |
 | producer | A Wichfeld |
 
 ## Stage Crew
@@ -304,6 +333,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edmund Day |
 | playwright | Edmund Day |
 
 ## Box Office
@@ -324,7 +354,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

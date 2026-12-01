@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-09-13"
-  closing: null
+  closing: "1929-10-01"
 counts:
   previews: null
   performances: 34
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1929-09-13"
-      end: null
+      end: "1929-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -191,6 +191,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Serena"
+      performer: "Rose McClendon"
+      person_id: "96187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Hayes L Pryor"
+      person_id: "44683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Crab Man; Undertaker"
+      performer: "Leigh Whipper"
+      person_id: "65813"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,10 +220,17 @@ people:
       role: "director"
       name: "Rouben Mamoulian"
       person_id: "96432"
+    - department: "direction"
+      role: "Director"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -238,7 +266,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -279,12 +306,13 @@ The play is the basis of the libretto of the opera Porgy and Bess (1935).
 | --- | --- |
 | Opened | 1929-09-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-10-01 |
 | Performances | 34 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -306,6 +334,7 @@ No pre-Broadway engagement recorded.
 | Maria | Georgette Harvey |
 | Mingo | Richard Huey |
 | Nelson | Wayland Rudd |
+| Peter | Hayes L Pryor |
 | Peter | Hayes Pryor |
 | Policeman | Walter Warner |
 | Policeman | Felix Jacoves |
@@ -313,9 +342,11 @@ No pre-Broadway engagement recorded.
 | Robbins | Morris McKenny |
 | Scipio | Wallace Hill |
 | Serena | Rose MacClendon |
+| Serena | Rose McClendon |
 | Simon Frazier | AB Comatheire |
 | Sporting Life | Percy Verwayne |
 | The Coroner | Garrett Minturn |
+| The Crab Man; Undertaker | Leigh Whipper |
 | Undertaker | Leigh Whipper |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -323,6 +354,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -332,6 +367,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rouben Mamoulian |
 | director | Rouben Mamoulian |
 
 ## Design
@@ -342,6 +378,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -356,6 +393,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dorothy Heyward, DuBose Heyward |
 | playwright | Dorothy Heyward |
 
 ## Box Office
@@ -376,7 +414,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

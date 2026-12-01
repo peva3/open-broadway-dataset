@@ -102,6 +102,7 @@ sources:
 | --- | --- |
 | Opened | 1937-03-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-04-10 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -120,6 +121,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -149,6 +154,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Colin H Hazelwood |
 | playwright | Colin H Hazelwood |
 
 ## Box Office

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-10-31"
   opening: "2008-11-17"
   closing: "2008-11-23"
 counts:
-  previews: null
+  previews: 20
   performances: 8
   intermissions: 0
 runtime_minutes: null
@@ -72,7 +72,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Bobby"
+      performer: "Dane DeHaan"
+      person_id: "20836"
+      covers: null
+      start: null
+      end: null
+    - character: "Walter Cole"
+      performer: "Antonio Edwards Suarez"
+      person_id: "6363"
+      covers: null
+      start: null
+      end: null
+    - character: "Donny Dubrow"
+      performer: "Michael Leon Wooley"
+      person_id: "79315"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -88,6 +106,18 @@ people:
       role: "assistant director"
       name: "Stephanie Yankwitt"
       person_id: "101181"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Falls"
+      person_id: "94085"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Stephanie Yankwitt"
+      person_id: "101181"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -112,6 +142,30 @@ people:
       role: "assistant scenic designer"
       name: "Yoki Lai"
       person_id: "112282"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Jenny Sawyers"
+      person_id: "54673"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Yoki Lai"
+      person_id: "112282"
   producers:
     - role: "producer"
       name: "Ken Wydro"
@@ -122,6 +176,81 @@ people:
     - role: "producer (in association with)"
       name: "Norton Herrick"
       person_id: "85547"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
+      name: "Ben Sprecher"
+      person_id: "9303"
+    - role: "Producer"
+      name: "Louise Forlenza"
+      person_id: "69446"
+    - role: "Producer"
+      name: "Bryan Bantry"
+      person_id: "pbp-bryanbantry"
+    - role: "Producer"
+      name: "Michael S Rosenberg"
+      person_id: "79139"
+    - role: "Producer"
+      name: "Max Weitzenhoffer"
+      person_id: "77435"
+    - role: "Producer"
+      name: "Nica Burns"
+      person_id: "pbp-nicaburns"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Bozeman Group LLC"
+      person_id: "pbp-bozemangroupllc"
+    - role: "Producer"
+      name: "Stewart F. Lane/Bonnie Comley"
+      person_id: "pbp-stewartflanebonniecomley"
+    - role: "Producer"
+      name: "Karl Sydow"
+      person_id: "pbp-karlsydow"
+    - role: "Producer"
+      name: "Jay H. Harris"
+      person_id: "pbp-jayhharris"
+    - role: "Producer"
+      name: "William Franzblau"
+      person_id: "110634"
+    - role: "Producer"
+      name: "Oscar Joyner"
+      person_id: "pbp-oscarjoyner"
+    - role: "Producer"
+      name: "Ken Wydro"
+      person_id: "63251"
+    - role: "Producer"
+      name: "Vy Higginsen"
+      person_id: "pbp-vyhigginsen"
+    - role: "Producer"
+      name: "Ray Larsen"
+      person_id: "pbp-raylarsen"
+    - role: "Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Producer"
+      name: "Norton Herrick"
+      person_id: "85547"
+    - role: "Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Associate Producer"
+      name: "Kenneth Teaton"
+      person_id: "63456"
+    - role: "Associate Producer"
+      name: "Bob Reich"
+      person_id: "pbp-bobreich"
+    - role: "Associate Producer"
+      name: "Sharon A. Carr"
+      person_id: "pbp-sharonacarr"
+    - role: "Associate Producer"
+      name: "David O. Leiwant"
+      person_id: "pbp-davidoleiwant"
+    - role: "Associate Producer"
+      name: "David Jaroslawicz"
+      person_id: "pbp-davidjaroslawicz"
   crew:
     - role: "stage manager"
       name: "Denise Yaney"
@@ -129,6 +258,12 @@ people:
     - role: "production stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
+    - role: "Production Stage Manager"
+      name: "Robert Bennett"
+      person_id: "93759"
+    - role: "Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
   orchestra: []
   replacements: []
 box_office:
@@ -179,11 +314,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -219,7 +351,8 @@ American Buffalo is a 1975 play by American playwright David Mamet that had its 
 | Field | Value |
 | --- | --- |
 | Opened | 2008-11-17 |
-| Previewed from | — |
+| Previewed from | 2008-10-31 |
+| Previews | 20 |
 | Closed | 2008-11-23 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -246,7 +379,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bobby | Dane DeHaan | Understudy/Swing |
+| Donny Dubrow | Michael Leon Wooley | Understudy/Swing |
+| Walter Cole | Antonio Edwards Suarez | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -256,6 +397,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Stephanie Yankwitt |
+| Director | Robert Falls |
+| Fight Director | Rick Sordelet |
 | assistant director | Stephanie Yankwitt |
 | director | Robert Falls |
 | fight director | Rick Sordelet |
@@ -264,6 +408,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Designer | Yoki Lai |
+| Associate Costume Designer | Mitchell Bloom |
+| Associate Lighting Designer | Jen Schriever |
+| Associate Set Designer | Jenny Sawyers |
+| Costume Design | Santo Loquasto |
+| Lighting Design | Brian MacDevitt |
 | assistant scenic designer | Yoki Lai |
 | associate costume designer | Mitchell Bloom |
 | associate lighting designer | Jennifer Schriever |
@@ -275,6 +425,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Bob Reich, David Jaroslawicz, David O. Leiwant, Kenneth Teaton, Sharon A. Carr |
+| Casting | Marjorie Martin |
+| Company Manager | Lisa M Poyer |
+| General Manager | Peter Bogyo |
+| Marketing | Blanca Lasalle, Creativelink Inc., Leanne Schanzer Promotions, Marcia Pendelton, Walk Tall Girl Productions |
+| Press Representative | Alyssa Hart, Billy Zavelson, Don Summa, Richard Kornberg, Richard Kornberg &amp; Associates |
+| Producer | Ben Sprecher, Bozeman Group LLC, Bryan Bantry, Elliot Martin, Jay H. Harris, Karl Sydow, Ken Wydro, Louise Forlenza, Max Cooper, Max Weitzenhoffer, Michael S Rosenberg, Nelle Nugent, Nica Burns, Norton Herrick, Oscar Joyner, Ray Larsen, Stewart F. Lane/Bonnie Comley, Vy Higginsen, Wendy Federman, William Franzblau |
+| Website Design and Internet Marketing | Bay+Bridge+Productions |
 | advertising | Inc. Serino Coyne |
 | associate producer | Kenneth Teaton |
 | casting | Marjorie Martin |
@@ -289,6 +448,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Bennett |
+| Stage Manager | Denise Yaney |
 | production stage manager | "i" Robert Bennett |
 | stage manager | Denise Yaney |
 
@@ -300,6 +461,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Sound Consultant | Wallace Flores |
+| Dialect Coach | Kate Wilson |
+| House Property Person | Laura Koch |
+| Playwright | David Mamet |
+| Production Photographer | Carol Rosegg |
+| Properties Coordinator | Kathy FabianPropstar |
+| Set Design | Santo Loquasto |
+| Sound Consultant | Carl Casella |
+| Special Effects | Gregory Meeh |
+| Technical Supervisor | Larry Morley |
 | playwright | David Mamet |
 | production photographer | Carol Rosegg |
 | technical supervisor | Larry Morley |
@@ -337,14 +508,10 @@ Act II takes place a little before midnight on the same day. Teach and Don make 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

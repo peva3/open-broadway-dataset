@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1941-12-04"
       end: "1942-01-03"
@@ -395,6 +395,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Daniel Marshall"
+      performer: "Thomas Ewell"
+      person_id: "104450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Achille Caresse"
+      performer: "William Oneal"
+      person_id: "111270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bill Hogue"
+      person_id: "11159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Roy Williams"
+      person_id: "pbp-roywilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -415,6 +443,14 @@ people:
       role: "director"
       name: "Oscar Hammerstein II"
       person_id: "86224"
+    - department: "direction"
+      role: "Director"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "direction"
+      role: "Choreography"
+      name: "Carl Randall"
+      person_id: "14360"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -423,8 +459,19 @@ people:
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
   producers:
     - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
   crew: []
@@ -484,7 +531,7 @@ sources:
 
 # Sunny River
 
-*Original musical · opened 04 December 1941 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 04 December 1941 at the St. James Theatre, New York*
 
 ## Run
 
@@ -492,11 +539,12 @@ sources:
 | --- | --- |
 | Opened | 1941-12-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-01-03 |
 | Performances | 36 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -508,12 +556,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Achille Caresse | William O'Neal |
+| Achille Caresse | William Oneal |
 | Aristide | Oscar Polk |
 | Cecilie Marshall | Helen Claire |
 | Child | Carol Renee |
 | Child | Edwin Bruce Moldow |
 | Child | Joan Shepard |
 | Columbine | Miriam LaVelle |
+| Daniel Marshall | Thomas Ewell |
 | Daniel Marshall | Tom Ewell |
 | Emil | Gordon Dilworth |
 | Emma | Vicki Charles |
@@ -521,6 +571,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Betty Gilpatrick |
 | Ensemble | William Hearne |
 | Ensemble | William Hogue |
+| Ensemble | Bill Hogue |
 | Ensemble | Buddy Worth |
 | Ensemble | Byron Milligan |
 | Ensemble | Edward Dunbar |
@@ -544,6 +595,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robert Ormiston |
 | Ensemble | "ii" Roy Williams |
 | Ensemble | Russ Anderson |
+| Ensemble | Roy Williams |
 | Gabriel Gervais | Ainsworth Arnold |
 | George Marshall | Dudley Clements |
 | Harlequin | Jack Riano |
@@ -566,6 +618,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -577,6 +633,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Carl Randall |
+| Director | Oscar Hammerstein II |
 | choreographer | Carl Randall |
 | director | Oscar Hammerstein II |
 
@@ -584,6 +642,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Scenic Design | Stewart Chaney |
 | costume designer | Irene Sharaff |
 | scenic designer | Stewart Chaney |
 
@@ -591,6 +651,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Max Gordon |
 | producer | Max Gordon |
 
 ## Stage Crew
@@ -603,7 +664,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Oscar Hammerstein II |
+| Lyrics | Oscar Hammerstein II |
+| Music | Sigmund Romberg |
+| Supervisor | John Murray Anderson |
 
 ## Box Office
 

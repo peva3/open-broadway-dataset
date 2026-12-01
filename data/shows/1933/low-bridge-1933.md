@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-02-09"
-  closing: null
+  closing: "1933-02-11"
 counts:
   previews: null
   performances: 3
@@ -22,7 +22,7 @@ venues:
     - name: "57th Street Playhouse"
       city: "New York"
       start: "1933-02-09"
-      end: null
+      end: "1933-02-11"
       note: null
   pre_broadway:
     flagged: false
@@ -136,10 +136,17 @@ people:
       role: "director (staging)"
       name: "William J O'Neill"
       person_id: "110933"
+    - department: "direction"
+      role: "Staging"
+      name: "William J O'Neill"
+      person_id: "110933"
   producers:
     - role: "producer"
       name: "\"i\" Players Theatre"
       person_id: "90248"
+    - role: "Producer"
+      name: "Players Theatre"
+      person_id: "pbp-playerstheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -176,7 +183,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -206,12 +212,13 @@ sources:
 | --- | --- |
 | Opened | 1933-02-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-02-11 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 57th Street Playhouse, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -242,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,6 +261,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William J O'Neill |
 | director (staging) | William J O'Neill |
 
 ## Design
@@ -260,6 +272,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Players Theatre |
 | producer | "i" Players Theatre |
 
 ## Stage Crew
@@ -274,6 +287,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material (from the novel Rome Haul) | Walter D. Edmonds |
+| Writer | Frank B Elser |
 | playwright | Frank B Elser |
 
 ## Box Office
@@ -294,7 +309,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

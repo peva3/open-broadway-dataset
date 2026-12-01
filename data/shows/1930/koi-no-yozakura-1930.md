@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-03-04"
-  closing: null
+  closing: "1930-03-31"
 counts:
   previews: null
   performances: 15
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1930-03-04"
-      end: null
+      end: "1930-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Konohana Tayu; Ningyo"
+      performer: "Momoyo Chigusa"
+      person_id: "81580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anma; Haha"
+      performer: "Koryo Yamada"
+      person_id: "64107"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,8 +157,15 @@ people:
       role: "director"
       name: "Michio Ito"
       person_id: "79464"
+    - department: "direction"
+      role: "Director"
+      name: "Michio Ito"
+      person_id: "79464"
   producers:
     - role: "producer"
+      name: "Japanese Theatre Association"
+      person_id: "53050"
+    - role: "Producer"
       name: "Japanese Theatre Association"
       person_id: "53050"
   crew: []
@@ -183,7 +204,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -205,7 +225,7 @@ sources:
 
 # Koi-No-Yozakura
 
-*Original play · opened 04 March 1930 at the Booth Theatre (Broadway), New York*
+*Original play · opened 04 March 1930 at the Booth Theatre, New York*
 
 ## Run
 
@@ -213,12 +233,13 @@ sources:
 | --- | --- |
 | Opened | 1930-03-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-03-31 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -229,12 +250,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anma | Koryo Yamada |
+| Anma; Haha | Koryo Yamada |
 | Hiyakashi | Yaisuke Kikuchi |
 | Hiyakashi | Hidichi Iwata |
 | Jingoro | Hajime Mori |
 | Kanebo | Issaku Izumi |
 | Kanjotori | Tokuji Tsuji |
 | Konohana Tayu | Momoyo Chigusa |
+| Konohana Tayu; Ningyo | Momoyo Chigusa |
 | Murasame Tayu | Kazue Ueno |
 | Nagoya | Minoru Yamanaka |
 | Shinnai Nagashi | Chozo Onada |
@@ -250,6 +273,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -258,6 +285,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michio Ito |
 | director | Michio Ito |
 
 ## Design
@@ -268,6 +296,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Japanese Theatre Association |
 | producer | Japanese Theatre Association |
 
 ## Stage Crew
@@ -280,7 +309,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book Adaptation | Michio Ito |
 
 ## Box Office
 
@@ -300,7 +331,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

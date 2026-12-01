@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1948-03-04"
       end: "1948-03-13"
@@ -107,12 +107,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Victor Hallam"
+      performer: "Alan Baxter"
+      person_id: "90485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Hallam"
+      performer: "Royal Beal"
+      person_id: "pbp-royalbeal"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Rose Franken"
+      person_id: "96105"
+    - department: "direction"
+      role: "Staging"
       name: "Rose Franken"
       person_id: "96105"
     - department: "design"
@@ -123,8 +141,19 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bianca Stroock"
+      person_id: "10996"
   producers:
     - role: "producer"
+      name: "William Brown Meloney"
+      person_id: "110309"
+    - role: "Producer"
       name: "William Brown Meloney"
       person_id: "110309"
   crew: []
@@ -184,7 +213,7 @@ sources:
 
 # The Hallams
 
-*Original play · opened 04 March 1948 at the Booth Theatre (Broadway), New York*
+*Original play · opened 04 March 1948 at the Booth Theatre, New York*
 
 ## Run
 
@@ -192,11 +221,12 @@ sources:
 | --- | --- |
 | Opened | 1948-03-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-03-13 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -216,6 +246,8 @@ No pre-Broadway engagement recorded.
 | Mr. Hallam | John McKee |
 | Mrs. Hallam | Ethel Griffies |
 | Paul Hallam | Beal |
+| Paul Hallam | Royal Beal |
+| Victor Hallam | Alan Baxter |
 | Victor Hallam | Alan Baxter |
 | Walter Hallam | Matt Briggs |
 
@@ -225,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -233,12 +269,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Rose Franken |
 | director (staging) | Rose Franken |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bianca Stroock |
+| Scenic Design | Raymond Sovey |
 | costume designer | Bianca Stroock |
 | scenic designer | Raymond Sovey |
 
@@ -246,6 +285,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | William Brown Meloney |
 | producer | William Brown Meloney |
 
 ## Stage Crew
@@ -260,6 +300,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Associate | Richard E French |
+| Writer | Rose Franken |
 | playwright | Rose Franken |
 | production associate | Richard E French |
 

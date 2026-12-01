@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-11-17"
-  closing: null
+  closing: "1932-12-01"
 counts:
   previews: null
   performances: 27
@@ -22,7 +22,7 @@ venues:
     - name: "Shakespeare Theatre"
       city: "New York"
       start: "1932-11-17"
-      end: null
+      end: "1932-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -252,77 +252,34 @@ people:
       role: "director (staging)"
       name: "Percival Vivian"
       person_id: "88830"
+    - department: "direction"
+      role: "Staging"
+      name: "Percival Vivian"
+      person_id: "88830"
   producers:
     - role: "producer"
+      name: "Shakespeare Theatre Company"
+      person_id: "99460"
+    - role: "Producer"
       name: "Shakespeare Theatre Company"
       person_id: "99460"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1996-03-24"
-  last_week: "1996-05-26"
-  weeks: 10
-  total_gross: 2731254
-  total_attendance: 67830
-  total_performances: 65
-  average_ticket: 40.27
-  average_capacity_pct: 60.5
-  best_week: "1996-04-14"
-  best_week_gross: 346094
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1996-03-24"
-      gross: 252870
-      attendance: 6649
-      capacity_pct: 76.53
-      performances: 0
-    - week: "1996-03-31"
-      gross: 239596
-      attendance: 7810
-      capacity_pct: 67.42
-      performances: 1
-    - week: "1996-04-07"
-      gross: 287747
-      attendance: 6813
-      capacity_pct: 58.81
-      performances: 8
-    - week: "1996-04-14"
-      gross: 346094
-      attendance: 7396
-      capacity_pct: 63.85
-      performances: 8
-    - week: "1996-04-21"
-      gross: 309387
-      attendance: 6496
-      capacity_pct: 56.08
-      performances: 8
-    - week: "1996-04-28"
-      gross: 276763
-      attendance: 5936
-      capacity_pct: 51.24
-      performances: 8
-    - week: "1996-05-05"
-      gross: 239147
-      attendance: 5891
-      capacity_pct: 50.85
-      performances: 8
-    - week: "1996-05-12"
-      gross: 255054
-      attendance: 6608
-      capacity_pct: 57.04
-      performances: 8
-    - week: "1996-05-19"
-      gross: 254566
-      attendance: 6424
-      capacity_pct: 55.46
-      performances: 8
-    - week: "1996-05-26"
-      gross: 270030
-      attendance: 7807
-      capacity_pct: 67.39
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "A Midsummer Night's Dream"
   url: "https://en.wikipedia.org/wiki/A_Midsummer_Night%27s_Dream"
@@ -339,12 +296,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -361,9 +319,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # A Midsummer Night's Dream
@@ -380,12 +335,13 @@ A Midsummer Night's Dream is a comedy play written by William Shakespeare betwee
 | --- | --- |
 | Opened | 1932-11-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-12-01 |
 | Performances | 27 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Shakespeare Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -432,6 +388,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -442,6 +402,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Percival Vivian |
 | director (staging) | Percival Vivian |
 
 ## Design
@@ -452,6 +413,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Shakespeare Theatre Company |
 | producer | Shakespeare Theatre Company |
 
 ## Stage Crew
@@ -466,26 +428,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | adaptation | Caca Rosset |
 | music | Michael Philip Ward |
 | playwright | William Shakespeare |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 10 |
-| First report | 1996-03-24 |
-| Last report | 1996-05-26 |
-| Total gross | $2,731,254 |
-| Paid attendance | 67,830 |
-| Reported performances | 65 |
-| Average ticket | $40.27 |
-| Average capacity | 60.5% |
-| Best week | 1996-04-14 · $346,094 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -502,19 +452,18 @@ Most of the action occurs in the woodland realm of Fairyland, under the light of
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Midsummer Night's Dream](https://en.wikipedia.org/wiki/A_Midsummer_Night%27s_Dream) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

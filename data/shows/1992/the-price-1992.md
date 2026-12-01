@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-05-20"
   opening: "1992-06-10"
   closing: "1992-07-19"
 counts:
-  previews: null
+  previews: 25
   performances: 46
   intermissions: 0
 runtime_minutes: null
@@ -79,7 +79,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Victor Franz; Walter Franz"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      covers: null
+      start: null
+      end: null
+    - character: "Esther Franz"
+      performer: "Dawn Jamieson"
+      person_id: "22483"
+      covers: null
+      start: null
+      end: null
+    - character: "Gregory Solomon"
+      performer: "David Kennedy"
+      person_id: "21910"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -95,6 +113,26 @@ people:
       role: "roundabout director of development"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Director"
+      name: "John Tillinger"
+      person_id: "58682"
+    - department: "direction"
+      role: "Roundabout Director of Press and Marketing"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Producing Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "lighting designer"
       name: "Dennis Parichy"
@@ -111,10 +149,29 @@ people:
       role: "scenic designer"
       name: "John Lee Beatty"
       person_id: "57964"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Design"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "assistant stage manager"
       name: "Kathy J Faul"
@@ -122,6 +179,12 @@ people:
     - role: "production stage manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
+    - role: "Production Stage Manager"
+      name: "Matthew T Mundinger"
+      person_id: "76783"
+    - role: "Assistant Stage Manager"
+      name: "Kathy J Faul"
+      person_id: "62721"
   orchestra: []
   replacements: []
 box_office:
@@ -212,11 +275,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -256,7 +316,8 @@ Miller stated that he wrote the play as a response to the Vietnam War and the "a
 | Field | Value |
 | --- | --- |
 | Opened | 1992-06-10 |
-| Previewed from | — |
+| Previewed from | 1992-05-20 |
+| Previews | 25 |
 | Closed | 1992-07-19 |
 | Performances | 46 |
 | Intermissions | 0 |
@@ -284,7 +345,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Esther Franz | Dawn Jamieson | Understudy/Swing |
+| Gregory Solomon | David Kennedy | Understudy/Swing |
+| Victor Franz; Walter Franz | Jack Davidson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -294,6 +363,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Tillinger |
+| Roundabout Director of Development | Julia C Levy |
+| Roundabout Director of Press and Marketing | Joshua Ellis |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Producing Director | Todd Haimes |
 | director | John Tillinger |
 | roundabout director of development | Julia C Levy |
 | roundabout director of press and marketing | Joshua Ellis |
@@ -302,6 +376,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Dennis Parichy |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Douglas J Cuomo |
 | costume designer | Jane Greenwood |
 | lighting designer | Dennis Parichy |
 | scenic designer | John Lee Beatty |
@@ -311,6 +389,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Renée Mandis |
+| Casting | McCorkleCole Casting |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Renée Mandis |
 | casting | McCorkleCole Casting |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -320,6 +402,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kathy J Faul |
+| Production Stage Manager | Matthew T Mundinger |
 | assistant stage manager | Kathy J Faul |
 | production stage manager | Matthew T Mundinger |
 
@@ -331,6 +415,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Jay Adler |
+| Roundabout Artistic Associate | Gloria Muzio |
+| Technical Supervisor | Sam Gossard |
+| Writer | Arthur Miller |
 | playwright | Arthur Miller |
 | production supervisor | Jay Adler |
 | roundabout artistic associate | Gloria Muzio |
@@ -374,14 +462,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

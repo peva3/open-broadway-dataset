@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-09-16"
   opening: "1977-09-27"
   closing: "1978-01-01"
 counts:
-  previews: null
+  previews: 7
   performances: 98
   intermissions: 0
 runtime_minutes: null
@@ -59,6 +59,10 @@ people:
       role: "director"
       name: "Roberto Athayde"
       person_id: "95094"
+    - department: "direction"
+      role: "Director"
+      name: "Roberto Athayde"
+      person_id: "95094"
     - department: "design"
       role: "lighting designer"
       name: "Martin Tudor"
@@ -67,6 +71,18 @@ people:
       role: "scenic designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Tudor"
+      person_id: "75379"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -80,6 +96,15 @@ people:
     - role: "producer"
       name: "Joseph Papp"
       person_id: "59906"
+    - role: "Producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+    - role: "Associate Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Original Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
   crew:
     - role: "nysf production manager"
       name: "Andrew Mihok"
@@ -90,6 +115,15 @@ people:
     - role: "stage manager"
       name: "Penny Gebhard"
       person_id: "88780"
+    - role: "NYSF Production Manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "Stage Manager"
+      name: "Penny Gebhard"
+      person_id: "88780"
+    - role: "Assistant Stage Manager"
+      name: "Colin Garrey"
+      person_id: "19313"
   orchestra: []
   replacements: []
 box_office:
@@ -139,7 +173,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -180,7 +213,8 @@ Playwright Athayde intended Miss Margarida to represent power: the power of gove
 | Field | Value |
 | --- | --- |
 | Opened | 1977-09-27 |
-| Previewed from | — |
+| Previewed from | 1977-09-16 |
+| Previews | 7 |
 | Closed | 1978-01-01 |
 | Performances | 98 |
 | Intermissions | 0 |
@@ -206,6 +240,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -214,12 +252,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Roberto Athayde |
 | director | Roberto Athayde |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Santo Loquasto |
+| Lighting Design | Martin Tudor |
+| Scenic Design | Santo Loquasto |
 | lighting designer | Martin Tudor |
 | scenic designer | Santo Loquasto |
 
@@ -227,6 +269,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Bernard Gersten |
+| Company Manager | Bob MacDonald |
+| NYSF General Manager | Robert Kamlot |
+| NYSF General Press Representative | Merle Debuskey |
+| Original Producer | New York Shakespeare Festival |
+| Press Representative | Sol Jacobson |
+| Producer | Joseph Papp |
 | associate producer | Bernard Gersten |
 | company manager | Bob MacDonald |
 | nysf general manager | Robert Kamlot |
@@ -240,6 +289,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Colin Garrey |
+| NYSF Production Manager | Andrew Mihok |
+| Stage Manager | Penny Gebhard |
 | assistant stage manager | Colin Garrey |
 | nysf production manager | Andrew Mihok |
 | stage manager | Penny Gebhard |
@@ -252,6 +304,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| NYSF Production Supervisor | Jason Steven Cohen |
+| Produced By Arrangement with | James Goldie |
+| Writer | Roberto Athayde |
 | nysf production supervisor | Jason Steven Cohen |
 | playwright | Roberto Athayde |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -280,7 +335,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

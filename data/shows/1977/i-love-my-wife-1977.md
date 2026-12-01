@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-04-13"
   opening: "1977-04-17"
   closing: "1979-05-20"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1977-04-17"
+      end: "1979-05-20"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Forrest Theatre"
-        city: "Philadelphia"
-        start: "1977-04-17"
-        end: "1979-05-20"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -114,7 +114,150 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Brad Blaisdell"
+      person_id: "12559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Brennan"
+      person_id: "51252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lawrence-Hilton Jacobs"
+      person_id: "pbp-lawrencehiltonjacobs"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Moss"
+      person_id: "64760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Smothers"
+      person_id: "pbp-tomsmothers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norman"
+      performer: "Kenneth Bichel"
+      person_id: "63285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark Franklin"
+      person_id: "pbp-markfranklin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marjorie Barnes"
+      person_id: "74315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jana Robbins"
+      person_id: "52445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Virginia Sandifur"
+      person_id: "108018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Janie Sell"
+      person_id: "53017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maureen Moore"
+      person_id: "77080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barbara Sharma"
+      person_id: "8385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hattie Winston"
+      person_id: "44657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Riley"
+      person_id: "64782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dick Smothers"
+      person_id: "pbp-dicksmothers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Wopat"
+      person_id: "105682"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Quentin"
+      performer: "Warren Benbow"
+      person_id: "109473"
+      covers: null
+      start: null
+      end: null
+    - character: "Harvey"
+      performer: "Michael Mark"
+      person_id: "78936"
+      covers: null
+      start: null
+      end: null
+    - character: "Norman"
+      performer: "Joel Mofsenson"
+      person_id: "56596"
+      covers: null
+      start: null
+      end: null
+    - character: "Stanley"
+      performer: "Michael Sergio"
+      person_id: "79161"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -130,12 +273,24 @@ people:
       role: "bookwriter/lyricist"
       name: "Michael Stewart"
       person_id: "79207"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Miller"
+      person_id: "58164"
     - department: "direction"
       role: "director"
       name: "Gene Saks"
       person_id: "38031"
     - department: "direction"
       role: "choreographer (musical staging)"
+      name: "Onna White"
+      person_id: "86080"
+    - department: "direction"
+      role: "Director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "direction"
+      role: "Musical Staging"
       name: "Onna White"
       person_id: "86080"
     - department: "design"
@@ -150,6 +305,22 @@ people:
       role: "costume designer"
       name: "Ron Talsky"
       person_id: "95696"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ron Talsky"
+      person_id: "95696"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
+    - department: "design"
+      role: "Sound Design"
+      name: "Lou Gonzales"
+      person_id: "68889"
   producers:
     - role: "associate producer"
       name: "Frank Montalvo"
@@ -157,11 +328,26 @@ people:
     - role: "producer (by arrangement with)"
       name: "Joseph Kipness"
       person_id: "59728"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Harry Rigby"
+      person_id: "44342"
+    - role: "Associate Producer"
+      name: "Frank Montalvo"
+      person_id: "35785"
   crew:
     - role: "production stage manager"
       name: "Bob Vandergriff"
       person_id: "12172"
     - role: "stage manager"
+      name: "Tony Manzi"
+      person_id: "105924"
+    - role: "Production Stage Manager"
+      name: "Robert Vandergriff"
+      person_id: "94924"
+    - role: "Stage Manager"
       name: "Tony Manzi"
       person_id: "105924"
   orchestra:
@@ -177,7 +363,31 @@ people:
       performer: "Michael Mark"
       person_id: "78936"
       chair: null
-  replacements: []
+    - instrument: "Bass Player"
+      performer: "John Miller"
+      person_id: "58164"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Michael Mark"
+      person_id: "78936"
+      chair: null
+    - instrument: "Piano"
+      performer: "Kenneth Bichel"
+      person_id: "63285"
+      chair: null
+    - instrument: "Piano"
+      performer: "Mark Franklin"
+      person_id: "pbp-markfranklin"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Walter Bobbie"
+      person_id: "108942"
+      character: "Alvin; Wally"
+    - role: "Replacement Performer"
+      name: "Mary Gordon Murray"
+      person_id: "75813"
+      character: "Cleo; Monica"
 box_office:
   source: null
   first_week: null
@@ -297,17 +507,12 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -328,7 +533,7 @@ sources:
 
 # I Love My Wife
 
-*Original musical · opened 17 April 1977 at the Forrest Theatre, Philadelphia*
+*Original musical · opened 17 April 1977 at the Ethel Barrymore Theatre, New York*
 
 ## Summary
 
@@ -341,21 +546,18 @@ The original play was also adapted into a 1981 French film, though that film and
 | Field | Value |
 | --- | --- |
 | Opened | 1977-04-17 |
-| Previewed from | — |
+| Previewed from | 1977-04-13 |
+| Previews | unknown |
 | Closed | 1979-05-20 |
 | Performances | 857 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Forrest Theatre | Philadelphia | 1977-04-17 | 1979-05-20 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -368,22 +570,52 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Monica | Joanna Gleason |
 | Norman | Joel Mofsenson |
 | Norman | Ken Bichel |
+| Norman | Kenneth Bichel |
 | Quentin | Warren Benbow |
 | Quentin | Joseph Saulter |
 | Stanley | Michael Mark |
 | Stanley | Michael Sergio |
+| Unnamed role | Tom Wopat |
+| Unnamed role | Virginia Sandifur |
+| Unnamed role | Brad Blaisdell |
+| Unnamed role | Hattie Winston |
+| Unnamed role | James Brennan |
+| Unnamed role | Jana Robbins |
+| Unnamed role | Janie Sell |
+| Unnamed role | Larry Moss |
+| Unnamed role | Larry Riley |
+| Unnamed role | Marjorie Barnes |
+| Unnamed role | Maureen Moore |
+| Unnamed role | Barbara Sharma |
+| Unnamed role | Dick Smothers |
+| Unnamed role | Lawrence-Hilton Jacobs |
+| Unnamed role | Mark Franklin |
+| Unnamed role | Tom Smothers |
 | Wally | James Naughton |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Harvey | Michael Mark | Understudy/Swing |
+| Norman | Joel Mofsenson | Understudy/Swing |
+| Quentin | Warren Benbow | Understudy/Swing |
+| Stanley | Michael Sergio | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alvin; Wally | Walter Bobbie | Replacement Performer |
+| Cleo; Monica | Mary Gordon Murray | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | John Miller |
 | bookwriter/lyricist | Michael Stewart |
 | composer | Cy Coleman |
 | music arranger | Cy Coleman |
@@ -392,6 +624,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gene Saks |
+| Musical Staging | Onna White |
 | choreographer (musical staging) | Onna White |
 | director | Gene Saks |
 
@@ -399,6 +633,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ron Talsky |
+| Lighting Design | Gilbert V. Hemsley Jr. |
+| Scenic Design | David Mitchell |
+| Sound Design | Lou Gonzales |
 | costume designer | Ron Talsky |
 | scenic designer | David Mitchell |
 | sound designer | Lou Gonzales |
@@ -407,6 +645,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Regis Albrecht, Richard Kagey |
+| Assistant General Manager | Mark Bramble |
+| Associate Producer | Frank Montalvo |
+| Casting | Feuer &amp; Ritzer |
+| General Manager | Jack Schlissel, Jay Kingwill |
+| Press | Anne Obert Weinberg, Henry Luhrman Associates |
+| Producer | Harry Rigby, Terry Allen Kramer |
 | advertising | Ash  LeDonne |
 | assistant general manager | Mark Bramble |
 | associate producer | Frank Montalvo |
@@ -419,6 +664,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Vandergriff |
+| Stage Manager | Tony Manzi |
 | production stage manager | Bob Vandergriff |
 | stage manager | Tony Manzi |
 
@@ -426,6 +673,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass Player | John Miller |
+| Guitar | Michael Mark |
+| Piano | Kenneth Bichel, Mark Franklin |
 | bass player | John Miller |
 | guitar | Michael Mark |
 | piano | Ken Bichel |
@@ -434,6 +684,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mssrs. Schlissel & Kingwill | Larry Goossen |
+| Based On The Play | Luis Rego |
+| Book | Michael Stewart |
+| Drummer | Joseph Saulter |
+| Lyrics | Michael Stewart |
+| Music | Cy Coleman |
+| Music Arrangements | Cy Coleman |
+| Musician | Christine Anderson |
+| Photographer | Martha Swope, Sy Friedman |
+| Poster Art | Hilary Knight |
+| Produced by Arrangement with | Joseph Kipness |
+| Technical Supervisor | Mitch Miller |
 | assistant to mssrs. schlissel & kingwill | Larry Goossen |
 | drummer | Joseph Saulter |
 | production photographer | Martha Swope |
@@ -471,15 +733,12 @@ Alvin and Cleo arrive for dinner on Christmas Eve, and while Monica is initially
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

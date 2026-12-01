@@ -157,6 +157,10 @@ people:
       role: "director (staging)"
       name: "Jack Garfein"
       person_id: "50260"
+    - department: "direction"
+      role: "Staging"
+      name: "Jack Garfein"
+      person_id: "50260"
     - department: "design"
       role: "production designer"
       name: "Melvin Bourne"
@@ -165,8 +169,14 @@ people:
     - role: "producer"
       name: "Claire Heller"
       person_id: "18357"
+    - role: "Producer"
+      name: "Claire Heller"
+      person_id: "18357"
   crew:
     - role: "stage manager"
+      name: "Irving Buchman"
+      person_id: "48726"
+    - role: "Stage Manager"
       name: "Irving Buchman"
       person_id: "48726"
   orchestra: []
@@ -232,6 +242,7 @@ sources:
 | --- | --- |
 | Opened | 1953-10-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-01-16 |
 | Performances | 105 |
 | Intermissions | 0 |
@@ -271,6 +282,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -279,6 +294,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jack Garfein |
 | director (staging) | Jack Garfein |
 
 ## Design
@@ -291,12 +307,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Claire Heller |
 | producer | Claire Heller |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Irving Buchman |
 | stage manager | Irving Buchman |
 
 ## Orchestra
@@ -307,6 +325,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the book | Calder Willingham |
+| Production Design | Melvin Bourne |
+| Writer | Calder Willingham |
 | playwright | Calder Willingham |
 
 ## Box Office

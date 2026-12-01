@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-08-03"
-  closing: null
+  closing: "1933-08-31"
 counts:
   previews: null
   performances: 25
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1933-08-03"
-      end: null
+      end: "1933-08-31"
       note: null
   pre_broadway:
     flagged: false
@@ -122,8 +122,15 @@ people:
       role: "director (staging)"
       name: "Donald Blackwell"
       person_id: "24178"
+    - department: "direction"
+      role: "Staging"
+      name: "Donald Blackwell"
+      person_id: "24178"
   producers:
     - role: "producer"
+      name: "Select Theatres Corporation"
+      person_id: "99222"
+    - role: "Producer"
       name: "Select Theatres Corporation"
       person_id: "99222"
   crew: []
@@ -161,7 +168,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -199,12 +205,13 @@ Going Gay (also known as Kiss Me Goodbye) is a 1933 British musical film directe
 | --- | --- |
 | Opened | 1933-08-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-08-31 |
 | Performances | 25 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -233,6 +240,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -241,6 +252,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Donald Blackwell |
 | director (staging) | Donald Blackwell |
 
 ## Design
@@ -251,6 +263,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Select Theatres Corporation |
 | producer | Select Theatres Corporation |
 
 ## Stage Crew
@@ -265,6 +278,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Miles |
 | playwright | William Miles |
 
 ## Box Office
@@ -285,7 +299,6 @@ English friends in Vienna are rivals in love for a lady singer, but both unite i
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

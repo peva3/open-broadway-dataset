@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-03-06"
   opening: "1975-03-18"
   closing: "1975-03-18"
 counts:
-  previews: null
+  previews: 13
   performances: 1
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1975-03-18"
       end: "1975-03-18"
@@ -79,12 +79,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Crowbar; Jason Croydon"
+      performer: "Frank Di Elsi"
+      person_id: "pbp-frankdielsi"
+      covers: null
+      start: null
+      end: null
+    - character: "Gregory Schaeffer"
+      performer: "Chet Gould"
+      person_id: "pbp-chetgould"
+      covers: null
+      start: null
+      end: null
+    - character: "Clarence; Trucker"
+      performer: "James Weaver"
+      person_id: "pbp-jamesweaver"
+      covers: null
+      start: null
+      end: null
+    - character: "Claire; Miriam Croydon"
+      performer: "Lynne Stuart"
+      person_id: "70518"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Len Cariou"
+      person_id: "65919"
+    - department: "direction"
+      role: "Director"
       name: "Len Cariou"
       person_id: "65919"
     - department: "design"
@@ -99,14 +127,44 @@ people:
       role: "costume designer"
       name: "Whitney Blausen"
       person_id: "109802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Whitney Blausen"
+      person_id: "109802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
+      name: "Jim Milford"
+      person_id: "55518"
+    - role: "Producer"
+      name: "Charles Bowden"
+      person_id: "15994"
+    - role: "Producer"
+      name: "L Slade Brown"
+      person_id: "64400"
+    - role: "Producer"
       name: "Jim Milford"
       person_id: "55518"
   crew:
     - role: "production stage manager"
       name: "Donald Christy"
       person_id: "24202"
+    - role: "Production Stage Manager"
+      name: "Donald Christy"
+      person_id: "24202"
+    - role: "Stage Manager"
+      name: "Frank Di Elsi"
+      person_id: "pbp-frankdielsi"
+    - role: "Stage Manager"
+      name: "James Weaver"
+      person_id: "pbp-jamesweaver"
   orchestra: []
   replacements: []
 box_office:
@@ -138,12 +196,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -162,19 +217,20 @@ sources:
 
 # Don't Call Back
 
-*Original play · opened 18 March 1975 at the Hayes Theatre, New York*
+*Original play · opened 18 March 1975 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1975-03-18 |
-| Previewed from | — |
+| Previewed from | 1975-03-06 |
+| Previews | 13 |
 | Closed | 1975-03-18 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -197,7 +253,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Claire; Miriam Croydon | Lynne Stuart | Understudy/Swing |
+| Clarence; Trucker | James Weaver | Understudy/Swing |
+| Crowbar; Jason Croydon | Frank Di Elsi | Understudy/Swing |
+| Gregory Schaeffer | Chet Gould | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -207,12 +272,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Len Cariou |
 | director | Len Cariou |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Whitney Blausen |
+| Lighting Design | John Gleason |
+| Scenic Design | Oliver Smith |
 | costume designer | Whitney Blausen |
 | lighting designer | John Gleason |
 | scenic designer | Oliver Smith |
@@ -221,6 +290,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | James Walsh |
+| Press Representative | Barbara Carroll, Fred Hoot, Patricia Krawitz, Seymour Krawitz |
+| Producer | Charles Bowden, Jim Milford, L Slade Brown |
 | general manager | James Walsh |
 | press representative | Seymour Krawitz |
 | producer | Jim Milford |
@@ -229,6 +301,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Donald Christy |
+| Stage Manager | Frank Di Elsi, James Weaver |
 | production stage manager | Donald Christy |
 
 ## Orchestra
@@ -239,6 +313,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Russel O'Neil |
 | playwright | Russel O'Neil |
 
 ## Box Office
@@ -259,8 +334,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -268,7 +341,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

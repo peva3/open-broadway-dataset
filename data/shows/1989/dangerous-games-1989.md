@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-10-10"
   opening: "1989-10-19"
   closing: "1989-10-21"
 counts:
@@ -156,7 +156,158 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Arturo / Charon / Perez; Ricardo"
+      performer: "Richard Amaro"
+      person_id: "92469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlos; Pluton"
+      performer: "Ken Ard"
+      person_id: "63132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dicha; Offstage Vocals; Renata"
+      performer: "René Ceballos"
+      person_id: "92260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adriana; Ursula / Malicia"
+      performer: "Adrienne Hurd Sharlein"
+      person_id: "1226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felipe; Leon / Mentira"
+      performer: "Philip Jerry"
+      person_id: "89754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cleo / Envidia; Diana"
+      performer: "Diana Laurenson"
+      person_id: "23293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antares / Altivo; Juan, brother"
+      performer: "John Mineo"
+      person_id: "58173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregorio, brother; Orfeo"
+      performer: "Gregory Mitchell"
+      person_id: "41993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delia, the madame; Mira / Codicia"
+      performer: "Dana Moore"
+      person_id: "20806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cristina, the new whore; Nora / Lascivia"
+      performer: "Elizabeth Mozer"
+      person_id: "29689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cristina, the new whore; Nora / Lascivia"
+      performer: "Tina Paul"
+      person_id: "105142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregorio, brother; Orfeo"
+      performer: "Luis Perez"
+      person_id: "70137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lyrae / LaGula; Maria"
+      performer: "Malinda Farrington"
+      person_id: "71803"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Alberio / Ira; Antares / Altivo; Arturo / Charon / Perez; Carlos; Felipe; Leon / Mentira; Ricardo"
+      performer: "Frank Cava"
+      person_id: "35291"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Adriana; Delia, the madame; Mira / Codicia; Renata; Ursula / Malicia"
+      performer: "Mamie Duncan Gibbs"
+      person_id: "71826"
+      covers: null
+      start: null
+      end: null
+    - character: "Juan, brother"
+      performer: "Richard Amaro"
+      person_id: "92469"
+      covers: null
+      start: null
+      end: null
+    - character: "Cleo / Envidia; Diana; Lyrae / LaGula; Maria"
+      performer: "Adrienne Hurd Sharlein"
+      person_id: "1226"
+      covers: null
+      start: null
+      end: null
+    - character: "Gregorio, brother; Orfeo"
+      performer: "Philip Jerry"
+      person_id: "89754"
+      covers: null
+      start: null
+      end: null
+    - character: "Cristina, the new whore"
+      performer: "Diana Laurenson"
+      person_id: "23293"
+      covers: null
+      start: null
+      end: null
+    - character: "Aurora, a child"
+      performer: "Nicole Leach"
+      person_id: "84785"
+      covers: null
+      start: null
+      end: null
+    - character: "Dicha"
+      performer: "Dana Moore"
+      person_id: "20806"
+      covers: null
+      start: null
+      end: null
+    - character: "Nora / Lascivia"
+      performer: "Malinda Farrington"
+      person_id: "71803"
+      covers: null
+      start: null
+      end: null
+    - character: "Carlos; Felipe; Pluton; Ricardo"
+      performer: "Marc Villa"
+      person_id: "72065"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -172,12 +323,32 @@ people:
       role: "lyricist"
       name: "William Finn"
       person_id: "110610"
+    - department: "music"
+      role: "Musical Director"
+      name: "James Kowal"
+      person_id: "51763"
+    - department: "music"
+      role: "Conductor"
+      name: "James Kowal"
+      person_id: "51763"
     - department: "direction"
       role: "choreographer"
       name: "Graciela Daniele"
       person_id: "41747"
     - department: "direction"
       role: "choreographer (co-choreographer)"
+      name: "Tina Paul"
+      person_id: "105142"
+    - department: "direction"
+      role: "Director"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "Co-Choreographer"
       name: "Tina Paul"
       person_id: "105142"
     - department: "design"
@@ -196,6 +367,22 @@ people:
       role: "scenic designer"
       name: "Tony Straiges"
       person_id: "105972"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
   producers:
     - role: "producer"
       name: "Arthur Rubin"
@@ -206,6 +393,24 @@ people:
     - role: "producer (original producer)"
       name: "Spoleto Festival USA"
       person_id: "100705"
+    - role: "Producer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Arthur Rubin"
+      person_id: "7274"
+    - role: "Original Producer"
+      name: "American Music Theater Festival"
+      person_id: "pbp-americanmusictheaterfestival"
+    - role: "Original Producer"
+      name: "Spoleto Festival USA"
+      person_id: "100705"
+    - role: "Original Producer"
+      name: "LaJolla Playhouse"
+      person_id: "64469"
   crew:
     - role: "stage manager"
       name: "Paula Gray"
@@ -213,6 +418,12 @@ people:
     - role: "production stage manager"
       name: "Robert Mark Kalfin"
       person_id: "94496"
+    - role: "Production Stage Manager"
+      name: "Robert Mark Kalfin"
+      person_id: "94496"
+    - role: "Stage Manager"
+      name: "Paula Gray"
+      person_id: "88132"
   orchestra:
     - instrument: "violin"
       performer: "Jon Kass"
@@ -221,6 +432,22 @@ people:
     - instrument: "bass, bamboo flute"
       performer: "Jorge Alfano"
       person_id: "59277"
+      chair: null
+    - instrument: "Piano"
+      performer: "James Kowal"
+      person_id: "51763"
+      chair: null
+    - instrument: "Bass, Bamboo Flute"
+      performer: "Jorge Alfano"
+      person_id: "59277"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Rodolfo Alchourron"
+      person_id: "pbp-rodolfoalchourron"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jon Kass"
+      person_id: "59037"
       chair: null
   replacements: []
 box_office:
@@ -277,11 +504,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -310,7 +535,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1989-10-19 |
-| Previewed from | — |
+| Previewed from | 1989-10-10 |
+| Previews | unknown |
 | Closed | 1989-10-21 |
 | Performances | 4 |
 | Intermissions | 1 |
@@ -327,18 +553,31 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | a child | Nicole Leach |
+| Adriana; Ursula / Malicia | Adrienne Hurd Sharlein |
 | Alberio / Ira | Marc Villa |
 | Antares / Altivo | John Mineo |
+| Antares / Altivo; Juan, brother | John Mineo |
+| Arturo / Charon / Perez; Ricardo | Richard Amaro |
 | Aurora, a child | Danyelle Weaver |
 | Carlos | Ken Ard |
+| Carlos; Pluton | Ken Ard |
+| Cleo / Envidia; Diana | Diana Laurenson |
 | Cristina, the new whore | Elizabeth Mozer |
+| Cristina, the new whore; Nora / Lascivia | Tina Paul |
+| Cristina, the new whore; Nora / Lascivia | Elizabeth Mozer |
 | Delia, the madame | Dana Moore |
+| Delia, the madame; Mira / Codicia | Dana Moore |
 | Diana | Diana Laurenson |
 | Dicha | René Ceballos |
+| Dicha; Offstage Vocals; Renata | René Ceballos |
 | Felipe | Philip Jerry |
+| Felipe; Leon / Mentira | Philip Jerry |
 | Gregorio, brother | Gregory Mitchell |
 | Gregorio, brother | Luis Perez |
+| Gregorio, brother; Orfeo | Gregory Mitchell |
+| Gregorio, brother; Orfeo | Luis Perez |
 | Lyrae / LaGula | Malinda Shaffer |
+| Lyrae / LaGula; Maria | Malinda Farrington |
 | Nora / Lascivia | Tina Paul |
 | Performer | Frank Cava |
 | Performer | Mamie Duncan Gibbs |
@@ -349,12 +588,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aurora, a child | Nicole Leach | Understudy/Swing |
+| Carlos; Felipe; Pluton; Ricardo | Marc Villa | Understudy/Swing |
+| Cleo / Envidia; Diana; Lyrae / LaGula; Maria | Adrienne Hurd Sharlein | Understudy/Swing |
+| Cristina, the new whore | Diana Laurenson | Understudy/Swing |
+| Dicha | Dana Moore | Understudy/Swing |
+| Gregorio, brother; Orfeo | Philip Jerry | Understudy/Swing |
+| Juan, brother | Richard Amaro | Understudy/Swing |
+| Nora / Lascivia | Malinda Farrington | Understudy/Swing |
+| Swing; Adriana; Delia, the madame; Mira / Codicia; Renata; Ursula / Malicia | Mamie Duncan Gibbs | Understudy/Swing |
+| Swing; Alberio / Ira; Antares / Altivo; Arturo / Charon / Perez; Carlos; Felipe; Leon / Mentira; Ricardo | Frank Cava | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | James Kowal |
+| Musical Director | James Kowal |
 | composer | Astor Piazzolla |
 | lyricist | William Finn |
 | musical director | James Kowal |
@@ -363,6 +619,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Graciela Daniele |
+| Co-Choreographer | Tina Paul |
+| Director | Graciela Daniele |
 | choreographer | Graciela Daniele |
 | choreographer (co-choreographer) | Tina Paul |
 
@@ -370,6 +629,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Lighting Design | Peggy Eisenhauer |
+| Scenic Design | Tony Straiges |
+| Sound Design | Otts Munderloh |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Peggy Eisenhauer |
 | scenic designer | Tony Straiges |
@@ -379,6 +642,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| Casting | Brian Chavanne, Julie Mossberg |
+| Company Manager | Beth Williams |
+| General Manager | Joey Parnes, Marvin A Krauss |
+| General Press Representative | Shirley+Herz+Associates |
+| Original Producer | American Music Theater Festival, LaJolla Playhouse, Spoleto Festival USA |
+| Producer | Arthur Rubin, James M Nederlander, Jules Fisher |
 | advertising | LeDonne  Wilner |
 | casting | Julie Mossberg |
 | company manager | Beth Fremgen |
@@ -392,6 +662,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Mark Kalfin |
+| Stage Manager | Paula Gray |
 | production stage manager | Robert Mark Kalfin |
 | stage manager | Paula Gray |
 
@@ -399,6 +671,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass, Bamboo Flute | Jorge Alfano |
+| Guitar | Rodolfo Alchourron |
+| Piano | James Kowal |
+| Violin | Jon Kass |
 | bass, bamboo flute | Jorge Alfano |
 | violin | Jon Kass |
 
@@ -406,6 +682,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bandoneón | Miguel Arrabal |
+| Bombo | Adrian Brito |
+| Book | Graciela Daniele, Jim Lewis |
+| Conception | Graciela Daniele |
+| Dance Captain | John Mineo |
+| Fight Captain | Gregory Mitchell |
+| Fight Direction (Orfeo) | Luis Perez |
+| Fight Direction (Tango) | BH Barry |
+| In Association with | Mary Kantor |
+| Lyrics | William Finn |
+| Music | Astor Piazzolla |
+| Music Arrangements | James Kowal, Rodolfo Alchourron |
+| Musical Consultant | Rodolfo Alchourron |
+| Musical Coordinator | John Monaco |
+| Technical Supervisor | Peter Fulbright |
 | bookwriter | Jim Lewis |
 | dance captain | John Mineo |
 | fight captain | Gregory Mitchell |
@@ -450,13 +741,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

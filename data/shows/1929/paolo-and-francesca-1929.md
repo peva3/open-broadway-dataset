@@ -163,6 +163,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tessa; First Peasant Girl"
+      performer: "Marion Evensen"
+      person_id: "74039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marco; First Courier"
+      performer: "Lewis Martin"
+      person_id: "67040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valentino"
+      performer: "William R Randall"
+      person_id: "111356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Costanza; Second Peasant Girl"
+      performer: "Helen Wilson"
+      person_id: "45702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Soldier; Messenger"
+      performer: "Coburn Goodwin"
+      person_id: "19241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Courier; Sergeant"
+      performer: "George L Graves"
+      person_id: "38985"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,8 +213,18 @@ people:
       role: "director (staging)"
       name: "Jane Cowl"
       person_id: "52523"
+    - department: "direction"
+      role: "Staging"
+      name: "Jane Cowl"
+      person_id: "52523"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew: []
@@ -240,6 +292,7 @@ sources:
 | --- | --- |
 | Opened | 1929-04-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-04-13 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -258,21 +311,27 @@ No pre-Broadway engagement recorded.
 | Angela | Jessie Ralph |
 | Carlo | Ben Lackland |
 | Corrado | Hale Norcross |
+| Costanza; Second Peasant Girl | Helen Wilson |
 | First Peasant Girl | Marion Evenson |
 | First Soldier | Coburn Goodwin |
+| First Soldier; Messenger | Coburn Goodwin |
 | Francesca | Jane Cowl |
 | Giovanni | Guy Standing |
 | Inn Keeper | D M Bishop |
 | Lucrezia | Katherine Emmett |
 | Luigi | Robert Lowe |
 | Marco | Lewis Martin |
+| Marco; First Courier | Lewis Martin |
 | Mirra | Virginia Norton |
 | Nita | Joyce Carey |
 | Paolo | Philip Merivale |
 | Pulci | Lionel Hogarth |
 | Second Courier | George Graves |
+| Second Courier; Sergeant | George L Graves |
 | Second Peasant Girl | Helen Wilson |
 | Second Soldier | Franc C Strang |
+| Tessa; First Peasant Girl | Marion Evensen |
+| Valentino | William R Randall |
 | Valentino | William Randall |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -280,6 +339,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -289,6 +352,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jane Cowl |
 | director (staging) | Jane Cowl |
 
 ## Design
@@ -299,6 +363,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman, William A Brady |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -313,6 +378,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Stephen Phillips |
 | playwright | Stephen Phillips |
 
 ## Box Office

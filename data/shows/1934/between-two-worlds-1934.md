@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-10-25"
-  closing: null
+  closing: "1934-11-01"
 counts:
   previews: null
   performances: 32
@@ -22,7 +22,7 @@ venues:
     - name: "Belasco Theatre"
       city: "New York"
       start: "1934-10-25"
-      end: null
+      end: "1934-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -324,6 +324,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Eleanor Massey"
+      performer: "Nellie Malcolm"
+      person_id: "84313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giuseppe Moretti"
+      performer: "Frank Marino"
+      person_id: "35723"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -332,11 +346,22 @@ people:
       role: "director (staging)"
       name: "Elmer Rice"
       person_id: "30168"
+    - department: "direction"
+      role: "Staging"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
       person_id: "3554"
-  producers: []
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+  producers:
+    - role: "Producer"
+      name: "Elmer Rice"
+      person_id: "30168"
   crew: []
   orchestra: []
   replacements: []
@@ -373,7 +398,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -403,12 +427,13 @@ sources:
 | --- | --- |
 | Opened | 1934-10-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-11-01 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -436,10 +461,12 @@ No pre-Broadway engagement recorded.
 | Dr. David MacKnight | Elmer Brown |
 | Edgar Howell | Wells Richardson |
 | Edward Maynard | Eric Wollencott |
+| Eleanor Massey | Nellie Malcolm |
 | Eleanor Massey | Nelly Malcolm |
 | Elena Mikhailovna Golitzin | Margaret Waller |
 | Eunice Stafford | Rose Burdick |
 | Frederick Dodd | Conway Washburne |
+| Giuseppe Moretti | Frank Marino |
 | Giuseppe Moretti | "ii" Frank Marino |
 | Harold Powers | Jack Leslie |
 | Helen Eddington | Ruth Tomlinson |
@@ -467,6 +494,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -475,17 +506,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Elmer Rice |
 | director (staging) | Elmer Rice |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Elmer Rice |
 
 ## Stage Crew
 
@@ -499,6 +534,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elmer Rice |
 | playwright | Elmer Rice |
 
 ## Box Office
@@ -519,7 +555,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

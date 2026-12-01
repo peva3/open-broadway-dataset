@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "never-opened"
 dates:
-  preview_start: null
+  preview_start: "1969-01-18"
   opening: null
   closing: "1969-02-01"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: null
       end: "1969-02-01"
@@ -134,7 +134,7 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No opening date in the seed source."
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -154,19 +154,20 @@ sources:
 
 # A Way of Life
 
-*Original production · opened date unknown at the ANTA Washington Square Theatre, New York*
+*Original production · opened date unknown at the ANTA Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | unknown |
-| Previewed from | — |
+| Previewed from | 1969-01-18 |
+| Previews | unknown |
 | Closed | 1969-02-01 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | never-opened |
 
 ## Pre-Broadway
@@ -188,6 +189,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -249,7 +254,7 @@ No plot summary recorded.
 ## Data Gaps
 
 - No opening date in the seed source.
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

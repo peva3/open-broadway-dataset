@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-06-23"
   opening: "1987-06-25"
   closing: "1987-06-27"
 counts:
-  previews: null
+  previews: 3
   performances: 4
   intermissions: 0
 runtime_minutes: null
@@ -163,7 +163,63 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Katie"
+      performer: "KT Sullivan"
+      person_id: "61677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billie Moore"
+      performer: "Peggy Taphorn"
+      person_id: "pbp-peggytaphorn"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lil Rice; Ruby"
+      performer: "Karen Luschar"
+      person_id: "61810"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Scar\" Edwards; Dan McCorn"
+      performer: "David Ossian"
+      person_id: "22117"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Porky\" Tompson; Steve Crandall"
+      performer: "Hal Robinson"
+      person_id: "42930"
+      covers: null
+      start: null
+      end: null
+    - character: "Dolph"
+      performer: "Steve Routman"
+      person_id: "101582"
+      covers: null
+      start: null
+      end: null
+    - character: "Mazie Smith; Pearl"
+      performer: "KT Sullivan"
+      person_id: "61677"
+      covers: null
+      start: null
+      end: null
+    - character: "Roy Lane"
+      performer: "Christopher Wells"
+      person_id: "18173"
+      covers: null
+      start: null
+      end: null
+    - character: "Nick Verdis"
+      performer: "Kurt Ziskie"
+      person_id: "64244"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -175,6 +231,14 @@ people:
       role: "director"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Donald Saddler"
+      person_id: "24365"
     - department: "design"
       role: "costume designer"
       name: "Jeanne Button"
@@ -187,6 +251,18 @@ people:
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Ezell"
+      person_id: "57404"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jeanne Button"
+      person_id: "53941"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -194,10 +270,25 @@ people:
     - role: "producer"
       name: "Frank Goodman"
       person_id: "35496"
+    - role: "Producer"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Assistant Producer"
+      name: "Dick Miller"
+      person_id: "23501"
+    - role: "Original Producer"
+      name: "Great Lakes Theater Festival"
+      person_id: "pbp-greatlakestheaterfestival"
   crew:
     - role: "stage manager"
       name: "Michael R Prevulsky"
       person_id: "79087"
+    - role: "Stage Manager"
+      name: "Michael R Prevulsky"
+      person_id: "79087"
+    - role: "Stage Manager"
+      name: "Richard Costabile"
+      person_id: "92620"
   orchestra: []
   replacements: []
 box_office:
@@ -289,11 +380,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -330,7 +418,8 @@ Broadway is a 1926 Broadway play  produced by Jed Harris and written and directe
 | Field | Value |
 | --- | --- |
 | Opened | 1987-06-25 |
-| Previewed from | — |
+| Previewed from | 1987-06-23 |
+| Previews | 3 |
 | Closed | 1987-06-27 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -351,11 +440,13 @@ No pre-Broadway engagement recorded.
 | Ann | Karen Luschar |
 | Benny | Bruce Adler |
 | Billie Moore | Peggy A Taphorn |
+| Billie Moore | Peggy Taphorn |
 | Dan McCorn | Joseph Culliton |
 | Dolph | Kurt Ziskie |
 | Grace | Donna English |
 | Joe | Steve Routman |
 | Katie | K T Sullivan |
+| Katie | KT Sullivan |
 | Larry | David Ossian |
 | Lil Rice | Maureen Sadusk |
 | Mazie Smith | Jennifer M Thorsby |
@@ -370,7 +461,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Porky" Tompson; Steve Crandall | Hal Robinson | Understudy/Swing |
+| "Scar" Edwards; Dan McCorn | David Ossian | Understudy/Swing |
+| Dolph | Steve Routman | Understudy/Swing |
+| Lil Rice; Ruby | Karen Luschar | Understudy/Swing |
+| Mazie Smith; Pearl | KT Sullivan | Understudy/Swing |
+| Nick Verdis | Kurt Ziskie | Understudy/Swing |
+| Roy Lane | Christopher Wells | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -380,6 +483,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
+| Musical Staging | Donald Saddler |
 | choreographer (musical staging) | Donald Saddler |
 | director | George Abbott |
 
@@ -387,6 +492,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jeanne Button |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | John Ezell |
 | costume designer | Jeanne Button |
 | lighting designer | Martin Aronstein |
 | scenic designer | John Ezell |
@@ -395,6 +503,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Assistant Producer | Dick Miller |
+| Casting | Pat McCorkle |
+| General Manager | GRQ Productions, Ltd. |
+| Original Producer | Great Lakes Theater Festival |
+| Press Representative | Frank Goodman |
+| Producer | Frank Goodman |
 | advertising | The Golden Group |
 | casting | Pat McCorkle |
 | general manager | Ltd. Grq Productions |
@@ -405,6 +520,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Michael R Prevulsky, Richard Costabile |
 | stage manager | Michael R Prevulsky |
 
 ## Orchestra
@@ -415,6 +531,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Writer | George Abbott, Philip Dunning |
 | bookwriter | Philip Dunning |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -446,15 +564,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

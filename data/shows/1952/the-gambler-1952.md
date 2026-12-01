@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1952-10-13"
       end: "1952-11-01"
@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ernest Bruni"
+      performer: "EG Marshall"
+      person_id: "26277"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,8 +94,16 @@ people:
       role: "composer (incidental music)"
       name: "David Beekman"
       person_id: "21531"
+    - department: "music"
+      role: "Incidental Music"
+      name: "David Beekman"
+      person_id: "21531"
     - department: "direction"
       role: "director (staging)"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - department: "direction"
+      role: "Staging"
       name: "Herman Shumlin"
       person_id: "46845"
     - department: "design"
@@ -99,8 +114,26 @@ people:
       role: "costume designer"
       name: "\"ii\" Robert Mackintosh"
       person_id: "94480"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
   producers:
     - role: "producer"
+      name: "Wayne Harris"
+      person_id: "109604"
+    - role: "Producer"
+      name: "Thomas Hammond"
+      person_id: "104516"
+    - role: "Producer"
       name: "Wayne Harris"
       person_id: "109604"
   crew: []
@@ -160,7 +193,7 @@ sources:
 
 # The Gambler
 
-*Original play · opened 13 October 1952 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 13 October 1952 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -168,11 +201,12 @@ sources:
 | --- | --- |
 | Opened | 1952-10-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-11-01 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -188,6 +222,7 @@ No pre-Broadway engagement recorded.
 | Commissioner Costa | Philip Coolidge |
 | David Petri | Alfred Drake |
 | Ernest Bruni | E G Marshall |
+| Ernest Bruni | EG Marshall |
 | Eva Greich Petri | Margaret Draper |
 | Paula Mori | Constance Clausen |
 
@@ -197,22 +232,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | David Beekman |
 | composer (incidental music) | David Beekman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Mackintosh |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | "ii" Robert Mackintosh |
 | lighting designer | Jo Mielziner |
 
@@ -220,6 +264,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Thomas Hammond, Wayne Harris |
 | producer | Wayne Harris |
 
 ## Stage Crew
@@ -234,6 +279,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Alfred Drake, Edward Eager |
+| Writer | Ugo Betti |
 | playwright | Ugo Betti |
 
 ## Box Office

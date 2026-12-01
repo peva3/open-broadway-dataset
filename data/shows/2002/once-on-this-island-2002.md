@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Cadillac Winter Garden Theatre"
       city: "New York"
       start: "2002-05-12"
       end: "2002-05-12"
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Special Guest"
+      performer: "Afi Bijou"
+      person_id: "1252"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -137,6 +144,10 @@ people:
       role: "musical director"
       name: "Steve Marzullo"
       person_id: "101550"
+    - department: "music"
+      role: "Musical Director"
+      name: "Steve Marzullo"
+      person_id: "101550"
     - department: "direction"
       role: "director"
       name: "Gerry McIntyre"
@@ -145,6 +156,14 @@ people:
       role: "assistant to the director"
       name: "Tim Connell"
       person_id: "104930"
+    - department: "direction"
+      role: "Benefit Staging"
+      name: "Gerry McIntyre"
+      person_id: "40117"
+    - department: "direction"
+      role: "Original Direction and Choreography"
+      name: "Graciela Daniele"
+      person_id: "41747"
     - department: "design"
       role: "make-up designer"
       name: "Bianca Alexander"
@@ -153,11 +172,28 @@ people:
       role: "lighting designer"
       name: "Ed McCarthy"
       person_id: "26599"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ed McCarthy"
+      person_id: "26599"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Bianca Alexander"
+      person_id: "10989"
   producers:
     - role: "producer"
       name: "Andrew Kato"
       person_id: "4730"
     - role: "associate producer"
+      name: "Michael Kumor"
+      person_id: "78868"
+    - role: "Producer"
+      name: "Andrew Kato"
+      person_id: "4730"
+    - role: "Producer"
+      name: "Broadway Cares / Equity Fights AIDS"
+      person_id: "pbp-broadwaycaresequityfightsaids"
+    - role: "Associate Producer"
       name: "Michael Kumor"
       person_id: "78868"
   crew:
@@ -167,6 +203,15 @@ people:
     - role: "production stage manager"
       name: "Kimberly Russell"
       person_id: "63860"
+    - role: "Production Stage Manager"
+      name: "Kimberly Russell"
+      person_id: "63860"
+    - role: "Assistant Stage Manager"
+      name: "Samuel-Moses Jones"
+      person_id: "pbp-samuelmosesjones"
+    - role: "Assistant Stage Manager"
+      name: "Bryan Landrine"
+      person_id: "13303"
   orchestra: []
   replacements: []
 box_office:
@@ -225,7 +270,7 @@ sources:
 
 # Once On This Island
 
-*Revival musical · opened 12 May 2002 at the Winter Garden Theatre (Broadway), New York*
+*Revival musical · opened 12 May 2002 at the Cadillac Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -239,11 +284,12 @@ A Disney film adaptation is currently in development for Disney+.
 | --- | --- |
 | Opened | 2002-05-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2002-05-12 |
 | Performances | 2 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Cadillac Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -263,6 +309,7 @@ No pre-Broadway engagement recorded.
 | Little Ti Moune | Malika Samuel |
 | Mama Euralie | Sheila Gibbs |
 | Papa Ge | Eric Riley |
+| Special Guest | Afi Bijou |
 | Special Guest | Afi McClendon |
 | Special Guest | Lillias White |
 | Ti Moune | LaChanze |
@@ -274,10 +321,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Steve Marzullo |
 | dance/vocal arrangements | Stephen Flaherty |
 | music arranger | Michael Starobin |
 | musical director | Steve Marzullo |
@@ -286,6 +338,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Benefit Staging | Gerry McIntyre |
+| Original Direction and Choreography | Graciela Daniele |
 | assistant to the director | Tim Connell |
 | director | Gerry McIntyre |
 
@@ -293,6 +347,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ed McCarthy |
+| Make-Up Design | Bianca Alexander |
 | lighting designer | Ed McCarthy |
 | make-up designer | Bianca Alexander |
 
@@ -300,6 +356,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Michael Kumor |
+| Casting | Alan Filderman |
+| Company Manager | Scott T Stevens |
+| Marketing | The Walton Group |
+| Producer | Andrew Kato, Broadway Cares / Equity Fights AIDS |
 | advertising | Inc. Serino Coyne |
 | associate producer | Michael Kumor |
 | casting | Alan Filderman |
@@ -312,6 +373,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bryan Landrine, Samuel-Moses Jones |
+| Production Stage Manager | Kimberly Russell |
 | assistant stage manager | Bryan Landrine |
 | production stage manager | Kimberly Russell |
 
@@ -323,6 +386,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel "My Love, My Love" by | Rosa Guy |
+| Book | Lynn Ahrens |
+| Costume Coordinator | Emilio Sosa |
+| Creative Consultant | Ira Weitzman |
+| Lyrics | Lynn Ahrens |
+| Music | Stephen Flaherty |
+| Photographer | Marc Bryan Brown |
+| Sound Consultant | Craig Cassidy |
+| Vocal and Dance Arrangements and Musical Continuity | Stephen Flaherty |
 | costumes (coodinator) | Emilio Sosa |
 | creative consultant | Ira Weitzman |
 | production photographer | Marc Bryan Brown |

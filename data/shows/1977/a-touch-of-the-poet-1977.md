@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-12-26"
   opening: "1977-12-28"
   closing: "1978-04-30"
 counts:
-  previews: null
+  previews: 8
   performances: 141
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1977-12-28"
       end: "1978-04-30"
@@ -128,12 +128,65 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Cornelius Melody"
+      performer: "Jason Robards Jr."
+      person_id: "53181"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jamie Cregan"
+      performer: "Walter Flanagan"
+      person_id: "109057"
+      covers: null
+      start: null
+      end: null
+    - character: "Paddy O'Dowd"
+      performer: "John Handy"
+      person_id: "57653"
+      covers: null
+      start: null
+      end: null
+    - character: "Deborah; Nora Melody"
+      performer: "Louisa Horton"
+      person_id: "69322"
+      covers: null
+      start: null
+      end: null
+    - character: "Sara Melody"
+      performer: "Sara Martin"
+      person_id: "98648"
+      covers: null
+      start: null
+      end: null
+    - character: "Mickey Maloy"
+      performer: "Dermot McNamara"
+      person_id: "23147"
+      covers: null
+      start: null
+      end: null
+    - character: "Cornelius Melody"
+      performer: "Milo O'Shea"
+      person_id: "80035"
+      covers: null
+      start: null
+      end: null
+    - character: "Dan Roche; Nicholas Gadsby; Patch Riley"
+      performer: "Wally Peterson"
+      person_id: "108881"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "direction"
+      role: "Director"
       name: "José Quintero"
       person_id: "60421"
     - department: "design"
@@ -144,11 +197,26 @@ people:
       role: "costume designer"
       name: "Jane Greenwood"
       person_id: "52592"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
       name: "Elliot Martin"
       person_id: "30057"
   crew:
@@ -158,6 +226,12 @@ people:
     - role: "production stage manager"
       name: "Mitch Erickson"
       person_id: "81165"
+    - role: "Production Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
+      name: "John Handy"
+      person_id: "57653"
   orchestra: []
   replacements: []
 box_office:
@@ -219,11 +293,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -249,7 +320,7 @@ sources:
 
 # A Touch of the Poet
 
-*Revival play · opened 28 December 1977 at the Hayes Theatre, New York*
+*Revival play · opened 28 December 1977 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -262,12 +333,13 @@ The play has been produced on Broadway four times. The original production, dire
 | Field | Value |
 | --- | --- |
 | Opened | 1977-12-28 |
-| Previewed from | — |
+| Previewed from | 1977-12-26 |
+| Previews | 8 |
 | Closed | 1978-04-30 |
 | Performances | 141 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -279,6 +351,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Cornelius Melody | Jason Robards |
+| Cornelius Melody | Jason Robards Jr. |
 | Dan Roche | Walter Flanagan |
 | Deborah | Betty Miller |
 | Deborah | Louisa Horton |
@@ -297,7 +370,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cornelius Melody | Milo O'Shea | Understudy/Swing |
+| Dan Roche; Nicholas Gadsby; Patch Riley | Wally Peterson | Understudy/Swing |
+| Deborah; Nora Melody | Louisa Horton | Understudy/Swing |
+| Jamie Cregan | Walter Flanagan | Understudy/Swing |
+| Mickey Maloy | Dermot McNamara | Understudy/Swing |
+| Paddy O'Dowd | John Handy | Understudy/Swing |
+| Sara Melody | Sara Martin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -307,12 +392,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Quintero |
 | director | José Quintero |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | Jane Greenwood |
 | scenic designer | Ben Edwards |
 
@@ -320,6 +409,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino &amp; Associates |
+| Casting Consultant | Marjorie Martin |
+| Company Manager | Malcolm Allen |
+| General Manager | Leonard A Mulhern |
+| General Press Representative | Seymour Krawitz |
+| Press | Louise Weiner Ment |
+| Press Representative | Patricia Krawitz |
+| Producer | Elliot Martin |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Marjorie Martin |
 | company manager | Malcolm Allen |
@@ -333,6 +430,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mitchell Erickson |
+| Stage Manager | John Handy |
 | production stage manager | Mitch Erickson |
 | stage manager | John Handy |
 
@@ -344,6 +443,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | The John F. Kennedy Center for the Performing Arts |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 
 ## Box Office
@@ -371,15 +472,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

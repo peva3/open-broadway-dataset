@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-11-28"
-  closing: null
+  closing: "1935-01-26"
 counts:
   previews: null
   performances: 65
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1934-11-28"
-      end: null
+      end: "1935-01-26"
       note: null
   pre_broadway:
     flagged: false
@@ -254,6 +254,160 @@ people:
       start: null
       end: null
       note: null
+    - character: "Emperor Norton; Tang Sin"
+      performer: "Luther Adler"
+      person_id: "70244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kohler; MacNaurty; Postman"
+      performer: "Alan Baxter"
+      person_id: "90485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth Jolais; Girl of the \"Mantic\""
+      performer: "Phoebe Brand"
+      person_id: "89957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl of the \"Mantic\"; Mrs. Halstead"
+      performer: "Helen Carrm"
+      person_id: "45056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ah Kee; Pearly"
+      performer: "William Challee"
+      person_id: "110375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Deserter; Ed Walker"
+      performer: "Russell Collins"
+      person_id: "96932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl of the \"Mantic\"; Mrs. DaSilva"
+      performer: "Florence Cooper"
+      person_id: "33985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mackay; Sailor"
+      performer: "John Garfield"
+      person_id: "57526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Miner; Rev. Brown"
+      performer: "David Kortchmar"
+      person_id: "21927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe; Tony Sorrenson"
+      performer: "Gerrit Kraber"
+      person_id: "40092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Miner; André; Captain Roberts"
+      performer: "Lewis Leverett"
+      person_id: "67038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gus; Okajima"
+      performer: "Robert Lewis"
+      person_id: "94419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl of the \"Mantic\"; Mrs. Muller"
+      performer: "Joan Madison"
+      person_id: "55968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guy, Jr. (Act 3); Ortega"
+      performer: "Sanford Meisner"
+      person_id: "98576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl of the \"Mantic\"; Mrs. Nass; Mrs. Sheldon"
+      performer: "Paula Miller"
+      person_id: "88162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl of the \"Mantic\"; Miss Richards; Mrs. McElvay"
+      performer: "Ruth Nelson"
+      person_id: "97338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burns; Jolais"
+      performer: "Clifford Odets"
+      person_id: "19101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl of the \"Mantic\"; Miss Simmonds"
+      performer: "Dorothy Patten"
+      person_id: "25320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A.D.T. Boy; Bartender; Jacobs"
+      performer: "Herbert Ratner"
+      person_id: "46696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merg; Wallin"
+      performer: "Art Smith"
+      person_id: "6795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl of the \"Mantic\"; Mrs. Lemon"
+      performer: "Eunice Stoddard"
+      person_id: "32557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Guadalla; Mrs. Kummer"
+      performer: "Frances Williams"
+      person_id: "34878"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -266,8 +420,20 @@ people:
       role: "director (staging)"
       name: "Lee Strasberg"
       person_id: "65741"
+    - department: "direction"
+      role: "Staging"
+      name: "Lee Strasberg"
+      person_id: "65741"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Helen Tamiris"
+      person_id: "45632"
     - department: "design"
       role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
@@ -277,6 +443,9 @@ people:
     - role: "producer"
       name: "Theatre"
       person_id: "103786"
+    - role: "Producer"
+      name: "The Group Theatre Company"
+      person_id: "pbp-thegrouptheatrecompany"
   crew: []
   orchestra: []
   replacements: []
@@ -312,7 +481,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -353,12 +521,13 @@ choreography by Helen Tamiris with scenic design by Donald Oenslager and costume
 | --- | --- |
 | Opened | 1934-11-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-01-26 |
 | Performances | 65 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -369,27 +538,49 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Deserter | Russell Collins |
+| A Deserter; Ed Walker | Russell Collins |
+| A Miner; André; Captain Roberts | Lewis Leverett |
 | A.D.T. Boy | Herbert Ratner |
+| A.D.T. Boy; Bartender; Jacobs | Herbert Ratner |
 | Adah Menken | Stella Adler |
 | Adam Keane | Walter Coy |
+| Ah Kee; Pearly | William Challee |
 | Another Miner | David Kortchmar |
+| Another Miner; Rev. Brown | David Kortchmar |
 | Burns | Clifford Odets |
+| Burns; Jolais | Clifford Odets |
 | Captain Roberts | Lewis Leverett |
+| Elizabeth Jolais; Girl of the "Mantic" | Phoebe Brand |
+| Emperor Norton; Tang Sin | Luther Adler |
 | Girl of the "Mantic" | Dorothy Patten |
 | Girl of the "Mantic" | Eunice Stoddard |
 | Girl of the "Mantic" | Evelyn Geller |
 | Girl of the "Mantic" | Florence Cooper |
 | Girl of the "Mantic" | Joan Madison |
 | Girl of the "Mantic" | Phoebe Brand |
+| Girl of the "Mantic"; Miss Richards; Mrs. McElvay | Ruth Nelson |
+| Girl of the "Mantic"; Miss Simmonds | Dorothy Patten |
+| Girl of the "Mantic"; Mrs. DaSilva | Florence Cooper |
+| Girl of the "Mantic"; Mrs. Halstead | Helen Carrm |
+| Girl of the "Mantic"; Mrs. Lemon | Eunice Stoddard |
+| Girl of the "Mantic"; Mrs. Muller | Joan Madison |
+| Girl of the "Mantic"; Mrs. Nass; Mrs. Sheldon | Paula Miller |
+| Gus; Okajima | Robert Lewis |
 | Guy Button | J Edward Bromberg |
 | Guy, Jr. (Act 2) | John Jordan |
 | Guy, Jr. (Act 3) | Sanford Meisner |
+| Guy, Jr. (Act 3); Ortega | Sanford Meisner |
 | Jessie Sargent | Margaret Barker |
+| Joe; Tony Sorrenson | Gerrit Kraber |
+| Kohler; MacNaurty; Postman | Alan Baxter |
 | Lon Firth | Alexander Kirkland |
 | Mackay | Jules Garfield |
+| Mackay; Sailor | John Garfield |
 | MacNaurty | Alan Baxter |
 | Macondray | Roman Bohnen |
+| Merg; Wallin | Art Smith |
 | Miss Richards | Ruth Nelson |
+| Mrs. Guadalla; Mrs. Kummer | Frances Williams |
 | Mrs. Halstead | Helen Carrm |
 | Mrs. Kummer | Frances Williams |
 | Mrs. Nass | Paula Miller |
@@ -407,6 +598,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -415,6 +610,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Helen Tamiris |
+| Staging | Lee Strasberg |
 | choreographer | Helen Tamiris |
 | director (staging) | Lee Strasberg |
 
@@ -422,12 +619,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Group Theatre Company |
 | producer | Theatre |
 | producer (in association with) | D.a. Doran Jr. |
 
@@ -443,6 +642,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | D.a. Doran Jr. |
+| Writer | Melvin Levy |
 | playwright | Melvin Levy |
 
 ## Box Office
@@ -463,7 +664,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

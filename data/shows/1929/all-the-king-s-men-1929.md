@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-02-04"
-  closing: null
+  closing: "1929-03-02"
 counts:
   previews: null
   performances: 32
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1929-02-04"
-      end: null
+      end: "1929-03-02"
       note: null
   pre_broadway:
     flagged: false
@@ -65,6 +65,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Rhodes"
+      performer: "Mrs. Jacques Martin"
+      person_id: "pbp-mrsjacquesmartin"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -73,8 +80,15 @@ people:
       role: "director (staging)"
       name: "Priestly Morrison"
       person_id: "90400"
+    - department: "direction"
+      role: "Staging"
+      name: "Priestly Morrison"
+      person_id: "90400"
   producers:
     - role: "producer"
+      name: "Lew Cantor"
+      person_id: "66924"
+    - role: "Producer"
       name: "Lew Cantor"
       person_id: "66924"
   crew: []
@@ -113,7 +127,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -143,12 +156,13 @@ sources:
 | --- | --- |
 | Opened | 1929-02-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-03-02 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -162,6 +176,7 @@ No pre-Broadway engagement recorded.
 | Gilbert Saylor | Hugh Huntley |
 | Junior Fairchild | Bobby Mullin |
 | Mrs. Rhodes | Jacques Martin |
+| Mrs. Rhodes | Mrs. Jacques Martin |
 | Walter Fairchild | Grant Mitchell |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -169,6 +184,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -178,6 +197,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Priestly Morrison |
 | director (staging) | Priestly Morrison |
 
 ## Design
@@ -188,6 +208,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lew Cantor |
 | producer | Lew Cantor |
 
 ## Stage Crew
@@ -202,6 +223,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Fulton Oursler |
 | playwright | Fulton Oursler |
 
 ## Box Office
@@ -222,7 +244,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

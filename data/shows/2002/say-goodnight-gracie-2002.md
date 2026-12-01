@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-09-17"
   opening: "2002-10-10"
   closing: "2003-08-24"
 counts:
-  previews: null
+  previews: 27
   performances: 364
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "2002-10-10"
       end: "2003-08-24"
@@ -51,7 +51,27 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Voice of Gracie Allen"
+      performer: "Didi Conn"
+      person_id: "23560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals"
+      performer: "Teressa Jennings"
+      person_id: "pbp-teressajennings"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "George Burns"
+      performer: "Joel Rooks"
+      person_id: "56607"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -63,8 +83,16 @@ people:
       role: "musical supervisor"
       name: "Teressa Esposito"
       person_id: "103465"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Teressa Jennings"
+      person_id: "pbp-teressajennings"
     - department: "direction"
       role: "director"
+      name: "John Tillinger"
+      person_id: "58682"
+    - department: "direction"
+      role: "Director"
       name: "John Tillinger"
       person_id: "58682"
     - department: "design"
@@ -79,6 +107,26 @@ people:
       role: "sound designer"
       name: "Kevin Lacy"
       person_id: "63660"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Werner"
+      person_id: "47564"
+    - department: "design"
+      role: "Projection Design"
+      name: "Howard Werner"
+      person_id: "47564"
+    - department: "design"
+      role: "Sound Design"
+      name: "Kevin Lacy"
+      person_id: "63660"
+    - department: "design"
+      role: "Wig Design"
+      name: "Bob Kelly"
+      person_id: "12050"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Eric Renschler"
+      person_id: "31232"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -89,8 +137,56 @@ people:
     - role: "producer"
       name: "Louise Westergaard"
       person_id: "69657"
+    - role: "Producer"
+      name: "William Franzblau"
+      person_id: "110634"
+    - role: "Executive Producer"
+      name: "William Franzblau"
+      person_id: "110634"
+    - role: "Producer"
+      name: "Jay H. Harris"
+      person_id: "pbp-jayhharris"
+    - role: "Producer"
+      name: "Louise Westergaard"
+      person_id: "69657"
+    - role: "Producer"
+      name: "Larry Spellman"
+      person_id: "64802"
+    - role: "Producer"
+      name: "Elsa Daspin Suisman"
+      person_id: "30227"
+    - role: "Producer"
+      name: "Judith Resnick"
+      person_id: "60725"
+    - role: "Producer"
+      name: "Anne Gallagher"
+      person_id: "pbp-annegallagher"
+    - role: "Producer"
+      name: "Libby Adler Mages"
+      person_id: "67139"
+    - role: "Producer"
+      name: "Mari Glick"
+      person_id: "pbp-mariglick"
+    - role: "Producer"
+      name: "Martha R. Gasparian"
+      person_id: "pbp-marthargasparian"
+    - role: "Producer"
+      name: "Bruce Lazarus"
+      person_id: "pbp-brucelazarus"
+    - role: "Producer"
+      name: "Lawrence S Toppall"
+      person_id: "65381"
+    - role: "Producer"
+      name: "Jae French"
+      person_id: "pbp-jaefrench"
+    - role: "Associate Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
   crew:
     - role: "production stage manager"
+      name: "Tina M Newhauser"
+      person_id: "105135"
+    - role: "Production Stage Manager"
       name: "Tina M Newhauser"
       person_id: "105135"
   orchestra: []
@@ -383,11 +479,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -415,7 +508,7 @@ sources:
 
 # Say Goodnight, Gracie
 
-*Original play · opened 10 October 2002 at the Hayes Theatre, New York*
+*Original play · opened 10 October 2002 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -430,12 +523,13 @@ The production has toured extensively throughout the United States following its
 | Field | Value |
 | --- | --- |
 | Opened | 2002-10-10 |
-| Previewed from | — |
+| Previewed from | 2002-09-17 |
+| Previews | 27 |
 | Closed | 2003-08-24 |
 | Performances | 364 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -449,17 +543,26 @@ No pre-Broadway engagement recorded.
 | George Burns | Frank Gorshin |
 | George Burns | Joel Rooks |
 | Gracie Allen | Didi Conn |
+| Vocals | Teressa Jennings |
+| Voice of Gracie Allen | Didi Conn |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| George Burns | Joel Rooks | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Teressa Jennings |
 | composer (incidental music) | Rupert Holmes |
 | musical supervisor | Teressa Esposito |
 
@@ -467,12 +570,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Tillinger |
 | director | John Tillinger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Eric Renschler |
+| Lighting Design | Howard Werner |
+| Projection Design | Howard Werner |
+| Sound Design | Kevin Lacy |
+| Wig Design | Bob Kelly |
 | lighting designer | Howard Werner |
 | sound designer | Kevin Lacy |
 | wig designer | Bob Kelly |
@@ -481,6 +590,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Triton Advertising |
+| Assistant Company Manager | Jennifer Hindman Kemp |
+| Associate Producer | Jamie deRoy |
+| Casting | Rush and Super Casting, Ltd |
+| Executive Producer | William Franzblau |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Peter Cromarty |
+| Marketing | Leanne Schanzer Promotions |
+| Producer | Anne Gallagher, Bruce Lazarus, Elsa Daspin Suisman, Jae French, Jay H. Harris, Judith Resnick, Larry Spellman, Lawrence S Toppall, Libby Adler Mages, Louise Westergaard, Mari Glick, Martha R. Gasparian, William Franzblau |
 | advertising | Triton Advertising |
 | associate producer | Jamie deRoy |
 | casting (additional casting) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -495,6 +613,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Tina M Newhauser |
 | production stage manager | Tina M Newhauser |
 
 ## Orchestra
@@ -505,6 +624,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| All Musical Arrangements | Rupert Holmes |
+| Multimedia Design | Peter Nigrini |
+| Original Music | Rupert Holmes |
+| Originally Produced at | Broward Center for the Performing Arts |
+| Photographer | Carol Rosegg |
+| Portions of the play adapted from the reminiscences | George Burns |
+| Promotions | Leanne Schanzer Promotions |
+| Scenic Consultant | John Lee Beatty |
+| Technical Supervisor | Larry Morley |
+| Writer | Rupert Holmes |
 | playwright | Rupert Holmes |
 | production photographer | Carol Rosegg |
 | scenic consultant | John Lee Beatty |
@@ -549,14 +678,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-02-06"
-  closing: null
+  closing: "1928-02-29"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Princess Theatre"
       city: "New York"
       start: "1928-02-06"
-      end: null
+      end: "1928-02-29"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dave Roberts"
+      performer: "Richard N Gregg"
+      person_id: "93000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prof. A. P."
+      performer: "J. \"Onion\" Jeffry"
+      person_id: "pbp-jonionjeffry"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,8 +171,15 @@ people:
       role: "director"
       name: "George MacEntee"
       person_id: "39071"
+    - department: "direction"
+      role: "Director"
+      name: "George MacEntee"
+      person_id: "39071"
   producers:
     - role: "producer"
+      name: "Lester A Walton"
+      person_id: "66801"
+    - role: "Producer"
       name: "Lester A Walton"
       person_id: "66801"
   crew: []
@@ -197,7 +218,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -227,12 +247,13 @@ sources:
 | --- | --- |
 | Opened | 1928-02-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-02-29 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Princess Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -245,6 +266,7 @@ No pre-Broadway engagement recorded.
 | Claribel | Ruth Carl |
 | Cole Turner | Alston Burleigh |
 | Dave Roberts | Richard Gregg |
+| Dave Roberts | Richard N Gregg |
 | Dr. Slaughter | Thomas Moseley |
 | Dr. Strickland | Oliver Sanderson |
 | Enos Green | Sydney Kirkpatrick |
@@ -258,6 +280,7 @@ No pre-Broadway engagement recorded.
 | Penolia | Ruth Ellis |
 | Policeman | William Edwards |
 | Prof. A. P. | "Onion" J. Jeffry |
+| Prof. A. P. | J. "Onion" Jeffry |
 | Stanley Brown | Joe Chapman |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -265,6 +288,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -274,6 +301,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George MacEntee |
 | director | George MacEntee |
 
 ## Design
@@ -284,6 +312,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lester A Walton |
 | producer | Lester A Walton |
 
 ## Stage Crew
@@ -298,6 +327,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank Wilson |
 | playwright | Frank Wilson |
 
 ## Box Office
@@ -318,7 +348,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

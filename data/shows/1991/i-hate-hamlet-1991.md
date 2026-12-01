@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-03-18"
   opening: "1991-04-08"
   closing: "1991-06-22"
 counts:
-  previews: null
+  previews: 24
   performances: 88
   intermissions: 0
 runtime_minutes: null
@@ -72,12 +72,29 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Andrew Mutnick"
+      person_id: "pbp-andrewmutnick"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Andrew Rally; Gary Peter Lefkowitz"
+      performer: "Andrew Mutnick"
+      person_id: "pbp-andrewmutnick"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Kim Sherman"
+      person_id: "63821"
+    - department: "music"
+      role: "Incidental Music"
       name: "Kim Sherman"
       person_id: "63821"
     - department: "direction"
@@ -88,6 +105,14 @@ people:
       role: "director"
       name: "Michael Engler"
       person_id: "78636"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Engler"
+      person_id: "78636"
+    - department: "direction"
+      role: "Fight Director"
+      name: "BH Barry"
+      person_id: "7994"
     - department: "design"
       role: "costume designer"
       name: "Jane Greenwood"
@@ -108,11 +133,49 @@ people:
       role: "scenic designer"
       name: "Tony Straiges"
       person_id: "105972"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Robert G Perkins"
       person_id: "94132"
     - role: "associate producer"
+      name: "William P Wingate"
+      person_id: "111284"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "James B Freydberg"
+      person_id: "51173"
+    - role: "Producer"
+      name: "Robert G Perkins"
+      person_id: "94132"
+    - role: "Producer"
+      name: "Margo Lion"
+      person_id: "72856"
+    - role: "Associate Producer"
+      name: "126 Second Avenue Corporation"
+      person_id: "pbp-126secondavenuecorporation"
+    - role: "Associate Producer"
       name: "William P Wingate"
       person_id: "111284"
   crew:
@@ -122,6 +185,12 @@ people:
     - role: "production stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "Production Stage Manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+    - role: "Stage Manager"
+      name: "Eric S Osbun"
+      person_id: "31240"
   orchestra: []
   replacements: []
 box_office:
@@ -237,11 +306,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -279,7 +345,8 @@ I Hate Hamlet is a comedy-drama written in 1991 by Paul Rudnick.
 | Field | Value |
 | --- | --- |
 | Opened | 1991-04-08 |
-| Previewed from | — |
+| Previewed from | 1991-03-18 |
+| Previews | 24 |
 | Closed | 1991-06-22 |
 | Performances | 88 |
 | Intermissions | 0 |
@@ -301,23 +368,33 @@ No pre-Broadway engagement recorded.
 | Gary Peter Lefkowitz | Adam Arkin |
 | John Barrymore | Nicol Williamson |
 | Lillian Troy | Celeste Holm |
+| Unnamed role | Andrew Mutnick |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrew Rally; Gary Peter Lefkowitz | Andrew Mutnick | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Kim Sherman |
 | composer (incidental music) | Kim Sherman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Engler |
+| Fight Director | BH Barry |
 | director | Michael Engler |
 | fight director | B H Barry |
 
@@ -325,6 +402,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Tony Straiges |
+| Sound Design | Scott Lehrer |
+| Wig Design | Paul Huntley |
 | costume designer | Jane Greenwood |
 | lighting designer | Paul Gallo |
 | scenic designer | Tony Straiges |
@@ -335,6 +417,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Producer | 126 Second Avenue Corporation, William P Wingate |
+| Casting | John Lyons, Randy Carrig |
+| Company Manager | Sally Campbell Morse |
+| General Manager | Fremont Associates |
+| General Press Representative | Adrian Bryan Brown |
+| Producer | James B Freydberg, Jujamcyn Theaters, Margo Lion, Robert G Perkins |
 | advertising | Grey Entertainment & Media |
 | associate producer | William P Wingate |
 | casting | John Lyons |
@@ -347,6 +436,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Pat Sosnow |
+| Stage Manager | Eric S Osbun |
 | production stage manager | Pat Sosnow |
 | stage manager | Eric S Osbun |
 
@@ -358,6 +449,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Consultant | Peter Anastos |
+| Originally Developed | Capital Repertory Company |
+| Technical Supervisor | Peter Fulbright |
+| Writer | Paul Rudnick |
 | playwright | Paul Rudnick |
 | technical supervisor | Peter Fulbright |
 
@@ -399,13 +494,9 @@ Barrymore proves to be very convincing (challenging Andrew to a sword fight in t
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

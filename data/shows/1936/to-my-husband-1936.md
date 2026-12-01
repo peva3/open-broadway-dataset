@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-06-01"
-  closing: null
+  closing: "1936-06-20"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Belmont Theatre"
       city: "New York"
       start: "1936-06-01"
-      end: null
+      end: "1936-06-20"
       note: null
   pre_broadway:
     flagged: false
@@ -79,6 +79,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Harry Chase"
+      performer: "King Calder"
+      person_id: "pbp-kingcalder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timothy"
+      performer: "Master Warren Mills"
+      person_id: "pbp-masterwarrenmills"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,11 +101,22 @@ people:
       role: "director (staging)"
       name: "Joe Byron Totten"
       person_id: "56261"
+    - department: "direction"
+      role: "Staging"
+      name: "Joseph Byron Totten"
+      person_id: "59453"
     - department: "design"
       role: "scenic designer"
       name: "Jules Laurents"
       person_id: "60871"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jules Laurents"
+      person_id: "60871"
+  producers:
+    - role: "Producer"
+      name: "Joseph Byron Totten"
+      person_id: "59453"
   crew: []
   orchestra: []
   replacements: []
@@ -128,7 +153,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -158,12 +182,13 @@ sources:
 | --- | --- |
 | Opened | 1936-06-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-06-20 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belmont Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -175,10 +200,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Elliott Vane | Donald McClelland |
 | Harry Chase | Calder |
+| Harry Chase | King Calder |
 | Iris Swann | Madeleine Clive |
 | Nora Vane | Madeline Grey |
 | Sarah Vane | Julie Benell |
 | Timothy | Warren Mills |
+| Timothy | Master Warren Mills |
 | Trudy | Jane Farrell |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -186,6 +213,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -195,17 +226,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Joseph Byron Totten |
 | director (staging) | Joe Byron Totten |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jules Laurents |
 | scenic designer | Jules Laurents |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Joseph Byron Totten |
 
 ## Stage Crew
 
@@ -219,6 +254,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William H Fulham |
 | playwright | William H Fulham |
 
 ## Box Office
@@ -239,7 +275,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

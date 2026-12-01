@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-02-11"
   opening: "1972-02-28"
   closing: "1972-06-10"
 counts:
-  previews: null
+  previews: 19
   performances: 121
   intermissions: 0
 runtime_minutes: null
@@ -107,12 +107,41 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Blanche Cooke"
+      performer: "E Katherine Kerr"
+      person_id: "26144"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Vanelli"
+      performer: "Frank Hartenstein"
+      person_id: "35543"
+      covers: null
+      start: null
+      end: null
+    - character: "Curtis Appleby; John Wheeler"
+      performer: "William Kiehl"
+      person_id: "110996"
+      covers: null
+      start: null
+      end: null
+    - character: "Elaine Wheeler"
+      performer: "Linda Selman"
+      person_id: "67823"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Fred Coe"
+      person_id: "36352"
+    - department: "direction"
+      role: "Director"
       name: "Fred Coe"
       person_id: "36352"
     - department: "design"
@@ -127,16 +156,44 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
+      name: "Barnard S Straus"
+      person_id: "8452"
+    - role: "Producer"
+      name: "George W George"
+      person_id: "39546"
+    - role: "Producer"
       name: "Barnard S Straus"
       person_id: "8452"
   crew:
     - role: "stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Edward Winter"
+      person_id: "28393"
+      character: "John Wheeler"
 box_office:
   source: null
   first_week: null
@@ -166,12 +223,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -197,7 +251,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1972-02-28 |
-| Previewed from | — |
+| Previewed from | 1972-02-11 |
+| Previews | 19 |
 | Closed | 1972-06-10 |
 | Performances | 121 |
 | Intermissions | 0 |
@@ -213,6 +268,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Blanche Cooke | E Katherine Kerr |
 | Blanche Cooke | Elaine Kerr |
 | Curtis Appleby | Keene Curtis |
 | Dr. Tracey Lake | Barbara Cason |
@@ -229,7 +285,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Curtis Appleby; John Wheeler | William Kiehl | Understudy/Swing |
+| Elaine Wheeler | Linda Selman | Understudy/Swing |
+| Vanelli | Frank Hartenstein | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| John Wheeler | Edward Winter | Replacement Performer |
 
 ## Music
 
@@ -239,12 +305,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Fred Coe |
 | director | Fred Coe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Donald Brooks |
+| Lighting Design | Tharon Musser |
+| Scenic Design | George Jenkins |
 | costume designer | Donald Brooks |
 | lighting designer | Tharon Musser |
 | scenic designer | George Jenkins |
@@ -253,6 +323,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Shirley Rich |
+| Press Representative | Cheryl Sue Dolby, Harvey B Sabinson, Lee Solters |
+| Producer | Barnard S Straus, George W George |
 | press representative | Lee Solters |
 | producer | Barnard S Straus |
 
@@ -260,6 +333,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Dodds |
+| Stage Manager | Frank Hartenstein |
 | stage manager | Frank Hartenstein |
 
 ## Orchestra
@@ -270,6 +345,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lucille Fletcher |
 | playwright | Lucille Fletcher |
 
 ## Box Office
@@ -290,8 +366,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -299,7 +373,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

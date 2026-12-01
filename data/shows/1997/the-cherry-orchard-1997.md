@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-10-29"
   opening: "1997-10-30"
   closing: "1997-11-09"
 counts:
-  previews: null
+  previews: 1
   performances: 12
   intermissions: 0
 runtime_minutes: null
@@ -135,6 +135,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Head of Railway Station"
+      performer: "Vladislav Pilnikov"
+      person_id: "pbp-vladislavpilnikov"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yasha"
+      performer: "Valery Shalnykh"
+      person_id: "106642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Firs"
+      performer: "Rogwold Sukhoverko"
+      person_id: "95476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Varya"
+      performer: "Yelena Yakovleva"
+      person_id: "112257"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -147,6 +175,10 @@ people:
       role: "composer (incidental music)"
       name: "Rafail Khozaik"
       person_id: "90949"
+    - department: "music"
+      role: "Composer"
+      name: "Rafail Khozaik"
+      person_id: "90949"
     - department: "direction"
       role: "assistant director"
       name: "Aleksander Savostyanov"
@@ -155,6 +187,22 @@ people:
       role: "director"
       name: "Galina Volchek"
       person_id: "37566"
+    - department: "direction"
+      role: "Director"
+      name: "Galina Volchek"
+      person_id: "37566"
+    - department: "direction"
+      role: "The Moscow Sovremennik Theatre Company Artistic Director"
+      name: "Galina Volchek"
+      person_id: "37566"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Aleksander Savostyanov"
+      person_id: "2423"
+    - department: "direction"
+      role: "The Moscow Sovremennik Theatre Company Managing Director"
+      name: "Leonid Erman"
+      person_id: "pbp-leoniderman"
     - department: "design"
       role: "scenic designer"
       name: "Peter Kirillov"
@@ -167,6 +215,34 @@ people:
       role: "costume designer"
       name: "Vyacheslav Zaitsev"
       person_id: "108304"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Kirillov"
+      person_id: "89273"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Pavel Kaplevich"
+      person_id: "pbp-pavelkaplevich"
+    - department: "design"
+      role: "Costume Design"
+      name: "Vyacheslav Zaitsev"
+      person_id: "108304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Efim Udler"
+      person_id: "pbp-efimudler"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Vladimir Urazbakhtin"
+      person_id: "108278"
+    - department: "design"
+      role: "Make-up"
+      name: "T. Zimonina"
+      person_id: "pbp-tzimonina"
+    - department: "design"
+      role: "Make-up"
+      name: "T. Shmikova"
+      person_id: "pbp-tshmikova"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -174,8 +250,20 @@ people:
     - role: "producer"
       name: "Rina Kovalyov"
       person_id: "93419"
+    - role: "Producer"
+      name: "Moscow Arts Festival on Broadway under the patronage of the Mayor of Moscow, Yuri Luzhkov"
+      person_id: "pbp-moscowartsfestivalonbroadwayunderthepatronageofthemayorofmos"
+    - role: "Producer"
+      name: "The Russian-American Arts Foundation"
+      person_id: "pbp-therussianamericanartsfoundation"
+    - role: "Original Producer"
+      name: "The Moscow Sovremennik Theatre Company"
+      person_id: "pbp-themoscowsovremenniktheatrecompany"
   crew:
     - role: "production stage manager"
+      name: "Olga Sultanova"
+      person_id: "85803"
+    - role: "Production Stage Manager"
       name: "Olga Sultanova"
       person_id: "85803"
   orchestra: []
@@ -221,7 +309,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -259,7 +346,8 @@ The play revolves around an aristocratic Russian landowner who returns to her fa
 | Field | Value |
 | --- | --- |
 | Opened | 1997-10-30 |
-| Previewed from | — |
+| Previewed from | 1997-10-29 |
+| Previews | 1 |
 | Closed | 1997-11-09 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -279,8 +367,10 @@ No pre-Broadway engagement recorded.
 | Dunyasha | Darya Frolova |
 | Epikhodov, Semen Panteleevich | Avangard Leontiev |
 | Firs | Rogvold Sukhoverko |
+| Firs | Rogwold Sukhoverko |
 | Gayev, Leonid Andreyevich | Igor Kvasha |
 | Head of Railway Station | Vladislav Pilnikhov |
+| Head of Railway Station | Vladislav Pilnikov |
 | Lopakhin, Ermolai Alekseevich | Sergei Garmash |
 | Passerby | Aleksander Savostyanov |
 | Postal Official | Vladimir Suvorov |
@@ -288,8 +378,10 @@ No pre-Broadway engagement recorded.
 | Sharlotta Ivanovna | Galina Petrova |
 | Simeonov-Pishchik, Boris Borisovich | Gennady Frolov |
 | Trofimov, Petr Sergeyevich | Aleksander Khovansky |
+| Varya | Yelena Yakovleva |
 | Varya | Elena Yakovleva |
 | Yasha | Valery Shalnikh |
+| Yasha | Valery Shalnykh |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -297,10 +389,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Rafail Khozaik |
 | composer (incidental music) | Rafail Khozaik |
 | music arranger | Aleksander Aizenshtadt |
 
@@ -308,6 +405,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Aleksander Savostyanov |
+| Director | Galina Volchek |
+| The Moscow Sovremennik Theatre Company Artistic Director | Galina Volchek |
+| The Moscow Sovremennik Theatre Company Managing Director | Leonid Erman |
 | assistant director | Aleksander Savostyanov |
 | director | Galina Volchek |
 
@@ -315,6 +416,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Vyacheslav Zaitsev |
+| Lighting Design | Efim Udler, Vladimir Urazbakhtin |
+| Make-up | T. Shmikova, T. Zimonina |
+| Scenic Design | Pavel Kaplevich, Peter Kirillov |
 | costume designer | Vyacheslav Zaitsev |
 | lighting designer | Vladimir Urazbakhtin |
 | scenic designer | Peter Kirillov |
@@ -323,6 +428,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Elizabeth I McCann, Roy Gabay |
+| General Press Representative | Keith Sherman &amp; Associates |
+| Original Producer | The Moscow Sovremennik Theatre Company |
+| Press Representative | Amy Wigler, Anna Suslovsky, Jason Scott, Keith Sherman, Kevin Rehac |
+| Producer | Moscow Arts Festival on Broadway under the patronage of the Mayor of Moscow, Yuri Luzhkov, The Russian-American Arts Foundation |
 | general manager | Elizabeth I McCann |
 | press representative | Keith Sherman +Associates |
 | producer | Rina Kovalyov |
@@ -332,6 +442,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Olga Sultanova |
 | production stage manager | Olga Sultanova |
 
 ## Orchestra
@@ -342,6 +453,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Aleksander Aizenshtadt |
+| Playwright | Anton Chekhov |
+| The Russian-American Arts Foundation President | Marina Kovalyov |
+| The Russian-American Arts Foundation Vice-President | Rina Kovalyov |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -381,7 +496,6 @@ At the end of August, Ranevskaya's party is held. Musicians play while the famil
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.

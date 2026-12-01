@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-10-08"
   opening: "1985-10-09"
   closing: "1986-03-30"
 counts:
-  previews: null
+  previews: 1
   performances: 199
   intermissions: 1
 runtime_minutes: null
@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Nélida"
+      person_id: "pbp-nelida"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nelson"
+      person_id: "82426"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -147,6 +161,18 @@ people:
       role: "musical director"
       name: "Luis Stazo"
       person_id: "70145"
+    - department: "music"
+      role: "Musical Director"
+      name: "José Libertella"
+      person_id: "pbp-joselibertella"
+    - department: "music"
+      role: "Musical Director"
+      name: "Luis Stazo"
+      person_id: "70145"
+    - department: "music"
+      role: "Musical Director"
+      name: "Osvaldo Berlingieri"
+      person_id: "pbp-osvaldoberlingieri"
     - department: "direction"
       role: "director"
       name: "Claudio Segovia"
@@ -155,13 +181,58 @@ people:
       role: "choreographer"
       name: "Juan Carlos Copes"
       person_id: "60578"
+    - department: "direction"
+      role: "Director"
+      name: "Claudio Segovia"
+      person_id: "18880"
+    - department: "direction"
+      role: "Director"
+      name: "Hector Orezzoli"
+      person_id: "pbp-hectororezzoli"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Juan Carlos Copes"
+      person_id: "60578"
     - department: "design"
       role: "hair designer"
       name: "Jean Luc Don Vito"
       person_id: "53833"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Claudio Segovia"
+      person_id: "18880"
+    - department: "design"
+      role: "Costume Design"
+      name: "Claudio Segovia"
+      person_id: "18880"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Hector Orezzoli"
+      person_id: "pbp-hectororezzoli"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hector Orezzoli"
+      person_id: "pbp-hectororezzoli"
+    - department: "design"
+      role: "Hair Design"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
+  producers:
+    - role: "Producer"
+      name: "Mel Howard"
+      person_id: "78011"
+    - role: "Producer"
+      name: "Donald K Donald"
+      person_id: "24288"
   crew:
     - role: "stage manager"
+      name: "Otto von Breuning"
+      person_id: "86386"
+    - role: "Stage Manager"
       name: "Otto von Breuning"
       person_id: "86386"
   orchestra:
@@ -180,6 +251,42 @@ people:
     - instrument: "bass"
       performer: "Osvaldo Aulicino"
       person_id: "86296"
+      chair: null
+    - instrument: "Piano"
+      performer: "Osvaldo Berlingieri"
+      person_id: "pbp-osvaldoberlingieri"
+      chair: null
+    - instrument: "Bandoneón, Flute"
+      performer: "Oscar Rubén Gonzalez"
+      person_id: "pbp-oscarrubengonzalez"
+      chair: null
+    - instrument: "Bass"
+      performer: "Osvaldo Aulicino"
+      person_id: "86296"
+      chair: null
+    - instrument: "Piano"
+      performer: "Oscar Palermo"
+      person_id: "86254"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mario Abramovich"
+      person_id: "pbp-marioabramovich"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rodolfo Fernández"
+      person_id: "pbp-rodolfofernandez"
+      chair: null
+    - instrument: "Violin"
+      performer: "Juan Schiaffino"
+      person_id: "pbp-juanschiaffino"
+      chair: null
+    - instrument: "Violin"
+      performer: "Eduardo Walczak"
+      person_id: "27629"
+      chair: null
+    - instrument: "Violincello"
+      performer: "Dino Carlos Quarleri"
+      person_id: "23607"
       chair: null
   replacements: []
 box_office:
@@ -373,7 +480,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -414,7 +520,8 @@ Tango Argentino was a totally unexpected hit.  It violated all the rules— It w
 | Field | Value |
 | --- | --- |
 | Opened | 1985-10-09 |
-| Previewed from | — |
+| Previewed from | 1985-10-08 |
+| Previews | 1 |
 | Closed | 1986-03-30 |
 | Performances | 199 |
 | Intermissions | 1 |
@@ -440,6 +547,8 @@ No pre-Broadway engagement recorded.
 | Dancer | María Nieves |
 | Dancer | María Rivarola |
 | Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Dancer | Nelson |
+| Dancer | Nélida |
 | Singer | Alba Solís |
 | Singer | Elba Berón |
 | Singer | Jovita Luna |
@@ -452,10 +561,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | José Libertella, Luis Stazo, Osvaldo Berlingieri |
 | composer/lyricist | A Villaldo |
 | musical director | Luis Stazo |
 
@@ -463,6 +577,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Juan Carlos Copes |
+| Director | Claudio Segovia, Hector Orezzoli |
 | choreographer | Juan Carlos Copes |
 | director | Claudio Segovia |
 
@@ -470,12 +586,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Claudio Segovia, Hector Orezzoli |
+| Hair Design | Jean Luc Don Vito |
+| Make-Up Design | Jean Luc Don Vito |
+| Scenic Design | Claudio Segovia, Hector Orezzoli |
 | hair designer | Jean Luc Don Vito |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Company Manager | Daniel F Kearns |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| Press Representative | Marilynn LeVine, Meg Gordean |
+| Producer | Donald K Donald, Mel Howard |
 | advertising | Jon Wilner |
 | company manager | Daniel Kearns |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -485,12 +610,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Otto von Breuning |
 | stage manager | Otto von Breuning |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bandoneón, Flute | Oscar Rubén Gonzalez |
+| Bass | Osvaldo Aulicino |
+| Piano | Oscar Palermo, Osvaldo Berlingieri |
+| Violin | Eduardo Walczak, Juan Schiaffino, Mario Abramovich, Rodolfo Fernández |
+| Violincello | Dino Carlos Quarleri |
 | bass | Osvaldo Aulicino |
 | piano | Oscar Palermo |
 | violin | Eduardo Walczak |
@@ -500,6 +631,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bandoneón | José Libertella, Lisandro Adrover, Luis Stazo |
+| Conception | Claudio Segovia, Hector Orezzoli |
+| Photographer | Marion-Valentine |
 | conceiver | Claudio Segovia |
 | lighting (supervision) | Eugene Lowery |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -544,7 +678,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-03-28"
-  closing: null
+  closing: "1932-04-01"
 counts:
   previews: null
   performances: 32
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1932-03-28"
-      end: null
+      end: "1932-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -129,6 +129,10 @@ people:
       role: "director"
       name: "Edward Hartford"
       person_id: "27956"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Hartford"
+      person_id: "27956"
   producers:
     - role: "producer (in association with)"
       name: "George Martin"
@@ -136,6 +140,15 @@ people:
     - role: "producer"
       name: "Jules Lawren"
       person_id: "60873"
+    - role: "Producer"
+      name: "Henry B Forbes"
+      person_id: "45995"
+    - role: "Producer"
+      name: "Jules Lawren"
+      person_id: "60873"
+    - role: "Associated Producer"
+      name: "George Martin"
+      person_id: "39096"
   crew: []
   orchestra: []
   replacements: []
@@ -172,7 +185,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -202,12 +214,13 @@ sources:
 | --- | --- |
 | Opened | 1932-03-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-04-01 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -237,6 +250,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -245,6 +262,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Hartford |
 | director | Edward Hartford |
 
 ## Design
@@ -255,6 +273,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | George Martin |
+| Producer | Henry B Forbes, Jules Lawren |
 | producer | Jules Lawren |
 | producer (in association with) | George Martin |
 
@@ -270,6 +290,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Earle Crooker |
 | playwright | Earle Crooker |
 
 ## Box Office
@@ -290,7 +311,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

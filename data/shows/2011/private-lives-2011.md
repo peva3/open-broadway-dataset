@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2011-11-06"
   opening: "2011-11-17"
   closing: "2011-12-31"
 counts:
-  previews: null
+  previews: 12
   performances: 53
   intermissions: 1
 runtime_minutes: null
@@ -65,7 +65,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Victor"
+      performer: "Simon Paisley Day"
+      person_id: "100300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sybil"
+      performer: "Anna Madeley"
+      person_id: "5617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise"
+      performer: "Caroline Lena Olsson"
+      person_id: "pbp-carolinelenaolsson"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Amanda; Louise; Sybil"
+      performer: "Christy Bruce"
+      person_id: "pbp-christybruce"
+      covers: null
+      start: null
+      end: null
+    - character: "Elyot; Victor"
+      performer: "Dylan Scott Smith"
+      person_id: "pbp-dylanscottsmith"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -73,6 +106,10 @@ people:
       role: "composer"
       name: "\"i\" Matthew Scott"
       person_id: "76769"
+    - department: "music"
+      role: "Music Supervisor/Composer"
+      name: "Matthew Scott"
+      person_id: "76768"
     - department: "direction"
       role: "fight director"
       name: "Alison De Burgh"
@@ -89,6 +126,22 @@ people:
       role: "movement director"
       name: "Scarlett Mackmin"
       person_id: "98904"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Eyre"
+      person_id: "92701"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Anna Ledwich"
+      person_id: "5601"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Alison De Burgh"
+      person_id: "3589"
+    - department: "direction"
+      role: "Movement Director"
+      name: "Scarlett Mackmin"
+      person_id: "98904"
     - department: "design"
       role: "lighting designer"
       name: "David Howe"
@@ -101,11 +154,76 @@ people:
       role: "scenic designer"
       name: "Rob Howell"
       person_id: "93602"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Howe"
+      person_id: "21861"
+    - department: "design"
+      role: "Sound Design UK"
+      name: "Jason Barnes"
+      person_id: "53106"
+    - department: "design"
+      role: "Sound Design US"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Hair Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Hair Design"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
   producers:
     - role: "producer"
       name: "Duncan C Weldon"
       person_id: "25925"
-  crew: []
+    - role: "Producer"
+      name: "Duncan C Weldon"
+      person_id: "25925"
+    - role: "Producer"
+      name: "Paul Elliott"
+      person_id: "pbp-paulelliott"
+    - role: "Producer"
+      name: "Theatre Royal Bath"
+      person_id: "pbp-theatreroyalbath"
+    - role: "Producer"
+      name: "Terri B. Childs"
+      person_id: "pbp-terribchilds"
+    - role: "Producer"
+      name: "Timothy Childs"
+      person_id: "105040"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "William O.S. Ballard"
+      person_id: "pbp-williamosballard"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+  crew:
+    - role: "Production Manager"
+      name: "Patrick Molony"
+      person_id: "87236"
+    - role: "Production Stage Manager"
+      name: "Howard Jepson"
+      person_id: "pbp-howardjepson"
+    - role: "Stage Manager"
+      name: "Olivia Roberts"
+      person_id: "pbp-oliviaroberts"
   orchestra: []
   replacements: []
 box_office:
@@ -181,13 +299,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -223,7 +337,8 @@ After touring the British provinces, the play opened the new Phoenix Theatre in 
 | Field | Value |
 | --- | --- |
 | Opened | 2011-11-17 |
-| Previewed from | — |
+| Previewed from | 2011-11-06 |
+| Previews | 12 |
 | Closed | 2011-12-31 |
 | Performances | 53 |
 | Intermissions | 1 |
@@ -241,26 +356,41 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Amanda | Kim Cattrall |
 | Elyot | Paul Gross |
+| Louise | Caroline Lena Olsson |
 | Performer | Simon Paisley Day |
 | Performer | Caroline Olsson |
 | Performer | Anna Madeley |
+| Sybil | Anna Madeley |
+| Victor | Simon Paisley Day |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amanda; Louise; Sybil | Christy Bruce | Understudy/Swing |
+| Elyot; Victor | Dylan Scott Smith | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Supervisor/Composer | Matthew Scott |
 | composer | "i" Matthew Scott |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Anna Ledwich |
+| Director | Richard Eyre |
+| Fight Director | Alison De Burgh |
+| Movement Director | Scarlett Mackmin |
 | associate director | Anna Ledwich |
 | director | Richard Eyre |
 | fight director | Alison De Burgh |
@@ -270,6 +400,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Vivien Leone |
+| Costume Design | Rob Howell |
+| Hair Design | Campbell Young Associates, Luc Verschueren |
+| Lighting Design | David Howe |
+| Scenic Design | Rob Howell |
+| Sound Design UK | Jason Barnes |
+| Sound Design US | Christopher Cronin |
 | lighting designer | David Howe |
 | scenic designer | Rob Howell |
 | sound designer | Jason Barnes |
@@ -278,11 +415,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Company Manager | Cathy Kwon |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod |
+| Producer | David Mirvish, Duncan C Weldon, Paul Elliott, Sonia Friedman Productions, Terri B. Childs, Theatre Royal Bath, Timothy Childs, William O.S. Ballard |
 | producer | Duncan C Weldon |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Patrick Molony |
+| Production Stage Manager | Howard Jepson |
+| Stage Manager | Olivia Roberts |
 
 ## Orchestra
 
@@ -292,6 +438,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Jill McCulloch |
+| General Management | Alan Wasser, Allan Williams, Mark Shacket |
+| Playwright | Noel Coward |
+| Produced by Duncan C. Weldon and Paul Elliott for | Triumph Entertainment Ltd. |
+| Technical Supervisor | Juniper Street Productions |
 | playwright | Noel Coward |
 
 ## Box Office
@@ -333,15 +484,10 @@ The next morning Amanda tries to sneak away early but is surprised to find Sibyl
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

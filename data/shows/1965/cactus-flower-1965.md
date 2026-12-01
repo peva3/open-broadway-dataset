@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-12-06"
   opening: "1965-12-08"
   closing: "1968-11-23"
 counts:
-  previews: null
+  previews: 2
   performances: 1234
   intermissions: 0
 runtime_minutes: null
@@ -100,12 +100,145 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Betsy Palmer"
+      person_id: "10401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julian"
+      performer: "Barry Nelson"
+      person_id: "90489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lloyd Bridges"
+      person_id: "68215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kevin Mccarthy"
+      person_id: "99437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rick Lenz"
+      person_id: "93335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lee Lawson"
+      person_id: "65650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ethelyne Dunfee"
+      person_id: "32256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betsy Durkin"
+      person_id: "pbp-betsydurkin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Tyrrell"
+      person_id: "102213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Music Lover; Waiter"
+      performer: "Michael Fairman"
+      person_id: "78649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Norell"
+      person_id: "pbp-michaelnorell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Señor Sanchez"
+      performer: "Arny Freeman"
+      person_id: "6764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Diana Douglas"
+      person_id: "23268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joan Eastman"
+      person_id: "55890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William Bogert"
+      person_id: "110270"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Stephanie"
+      performer: "Eileen Letchworth"
+      person_id: "28771"
+      covers: null
+      start: null
+      end: null
+    - character: "Toni"
+      performer: "Marjorie Battles"
+      person_id: "74318"
+      covers: null
+      start: null
+      end: null
+    - character: "Harvey; Igor"
+      performer: "Michael Fairman"
+      person_id: "78649"
+      covers: null
+      start: null
+      end: null
+    - character: "Julian"
+      performer: "Will Gregory"
+      person_id: "109963"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "direction"
+      role: "Director"
       name: "Abe Burrows"
       person_id: "554"
     - department: "design"
@@ -124,6 +257,22 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Knapp"
+      person_id: "565"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. Beresford Productions"
@@ -132,6 +281,12 @@ people:
       name: "David Merrick"
       person_id: "22057"
     - role: "associate producer"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
       name: "Samuel Liff"
       person_id: "98381"
   crew:
@@ -144,8 +299,60 @@ people:
     - role: "assistant stage manager"
       name: "Will Gregory"
       person_id: "109963"
+    - role: "Production Stage Manager"
+      name: "Charles Durand"
+      person_id: "16204"
+    - role: "Stage Manager"
+      name: "May Muth"
+      person_id: "77741"
+    - role: "Assistant Stage Manager"
+      name: "Will Gregory"
+      person_id: "109963"
+    - role: "Assistant Stage Manager"
+      name: "Michael Fairman"
+      person_id: "78649"
+    - role: "Production Stage Manager"
+      name: "May Muth"
+      person_id: "77741"
+    - role: "Stage Manager"
+      name: "Geoffrey Johnson"
+      person_id: "38203"
+    - role: "Assistant Stage Manager"
+      name: "Donald Barton"
+      person_id: "24173"
+    - role: "Assistant Stage Manager"
+      name: "Michael Norell"
+      person_id: "pbp-michaelnorell"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Rick Lenz"
+      person_id: "93335"
+      character: "Igor"
+    - role: "Replacement Performer"
+      name: "Michael Norell"
+      person_id: "pbp-michaelnorell"
+      character: "Igor"
+    - role: "Replacement Performer"
+      name: "Donald Barton"
+      person_id: "24173"
+      character: "Julian"
+    - role: "Replacement Performer"
+      name: "James Karen"
+      person_id: "51733"
+      character: "Julian"
+    - role: "Replacement Performer"
+      name: "Joan Eastman"
+      person_id: "55890"
+      character: "Stephanie"
+    - role: "Replacement Performer"
+      name: "Susan Tyrrell"
+      person_id: "102213"
+      character: "Toni"
+    - role: "Replacement Performer"
+      name: "Betsy Durkin"
+      person_id: "pbp-betsydurkin"
+      character: "Toni"
 box_office:
   source: null
   first_week: null
@@ -205,11 +412,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -248,7 +452,8 @@ After two previews, the Broadway production, directed by Burrows, opened on Dece
 | Field | Value |
 | --- | --- |
 | Opened | 1965-12-08 |
-| Previewed from | — |
+| Previewed from | 1965-12-06 |
+| Previews | 2 |
 | Closed | 1968-11-23 |
 | Performances | 1,234 |
 | Intermissions | 0 |
@@ -269,17 +474,49 @@ No pre-Broadway engagement recorded.
 | Harvey | Robert Moore |
 | Igor | Burt Brinckerhoff |
 | Julian | Barry Nelson |
+| Julian | Barry Nelson |
 | Mrs. Durant | Eileen Letchworth |
 | Music Lover | Michael Fairman |
+| Music Lover; Waiter | Michael Fairman |
+| Señor Sanchez | Arny Freeman |
 | Stephanie | Lauren Bacall |
 | Toni | Brenda Vaccaro |
+| Unnamed role | Susan Tyrrell |
+| Unnamed role | Betsy Palmer |
+| Unnamed role | William Bogert |
+| Unnamed role | Diana Douglas |
+| Unnamed role | Ethelyne Dunfee |
+| Unnamed role | Joan Eastman |
+| Unnamed role | Lee Lawson |
 | Unnamed role | Arny Freeman |
+| Unnamed role | Lloyd Bridges |
+| Unnamed role | Rick Lenz |
+| Unnamed role | Kevin Mccarthy |
+| Unnamed role | Betsy Durkin |
+| Unnamed role | Michael Norell |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Harvey; Igor | Michael Fairman | Understudy/Swing |
+| Julian | Will Gregory | Understudy/Swing |
+| Stephanie | Eileen Letchworth | Understudy/Swing |
+| Toni | Marjorie Battles | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Igor | Rick Lenz | Replacement Performer |
+| Igor | Michael Norell | Replacement Performer |
+| Julian | Donald Barton | Replacement Performer |
+| Julian | James Karen | Replacement Performer |
+| Stephanie | Joan Eastman | Replacement Performer |
+| Toni | Susan Tyrrell | Replacement Performer |
+| Toni | Betsy Durkin | Replacement Performer |
 
 ## Music
 
@@ -289,12 +526,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Abe Burrows |
 | director | Abe Burrows |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Oliver Smith |
+| Sound Design | Abe Knapp |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Martin Aronstein |
 | scenic designer | Oliver Smith |
@@ -304,6 +546,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Associate Producer | Samuel Liff |
+| Casting | Hugh Fordin, Linda Otto, Mitchell Erickson |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Bob Ullman |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | associate producer | Samuel Liff |
 | casting | Linda Otto |
@@ -318,6 +568,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Donald Barton, Michael Fairman, Michael Norell, Will Gregory |
+| Production Stage Manager | Charles Durand, May Muth |
+| Stage Manager | Geoffrey Johnson, May Muth |
 | assistant stage manager | Will Gregory |
 | production stage manager | Charles Durand |
 | stage manager | May Muth |
@@ -330,6 +583,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a play | Jean Pierre Gredy, Pierre Barillet |
+| Miss Bacall's clothes | Norman Norell |
+| Produced in association with | Beresford Productions, Ltd. |
+| Writer | Abe Burrows |
 | assistant to mr. burrows | Evelyn Greene |
 | assistant to mr. schlissel | David W Payne |
 | playwright | Abe Burrows |
@@ -360,15 +617,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

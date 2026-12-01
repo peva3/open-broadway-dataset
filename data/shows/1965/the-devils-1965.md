@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-11-03"
   opening: "1965-11-16"
   closing: "1966-01-22"
 counts:
-  previews: null
+  previews: 12
   performances: 31
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1965-11-16"
       end: "1966-01-22"
@@ -387,7 +387,139 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Zoe Caldwell"
+      person_id: "112614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Urbain Grandier"
+      performer: "Jason Robards Jr."
+      person_id: "53181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis Trincant; Clerk"
+      performer: "John Milligan"
+      person_id: "58167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harry Clark"
+      person_id: "pbp-harryclark"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Judith Granite"
+      person_id: "60697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Old Man"
+      performer: "Eugene R Wood"
+      person_id: "32423"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sister Jean of the Angels"
+      performer: "Jenny Egan"
+      person_id: "54648"
+      covers: null
+      start: null
+      end: null
+    - character: "Bontemps; De La Rochepozay; Guillame De Cerisay; Richelieu"
+      performer: "Jonathan Fox"
+      person_id: "59131"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Gabrielle"
+      performer: "Linda Geiser"
+      person_id: "67748"
+      covers: null
+      start: null
+      end: null
+    - character: "De Laubardemont; Jean D'Armagnac; Prince Henri De Conde"
+      performer: "Tom Klunis"
+      person_id: "105471"
+      covers: null
+      start: null
+      end: null
+    - character: "Father Barre"
+      performer: "Michael Lombard"
+      person_id: "78907"
+      covers: null
+      start: null
+      end: null
+    - character: "Phillipe Trincant"
+      performer: "Erin Martin"
+      person_id: "31383"
+      covers: null
+      start: null
+      end: null
+    - character: "Father Mignon"
+      performer: "John Milligan"
+      person_id: "58167"
+      covers: null
+      start: null
+      end: null
+    - character: "A Sewerman; Mannoury; Urbain Grandier"
+      performer: "Alan Mixon"
+      person_id: "1884"
+      covers: null
+      start: null
+      end: null
+    - character: "Adam; Clerk; Father Rangier; Sewerman #2"
+      performer: "George Morse"
+      person_id: "39156"
+      covers: null
+      start: null
+      end: null
+    - character: "Louis XIII"
+      performer: "Frank Rowley"
+      person_id: "35914"
+      covers: null
+      start: null
+      end: null
+    - character: "Ninon"
+      performer: "Anna Shaler"
+      person_id: "5693"
+      covers: null
+      start: null
+      end: null
+    - character: "Bontemps; De La Rochepozay; Guillame De Cerisay; Richelieu"
+      performer: "Roy Shuman"
+      person_id: "96632"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Claire"
+      performer: "Lucretia Simmons"
+      person_id: "69993"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Louise"
+      performer: "Holland Taylor"
+      person_id: "47123"
+      covers: null
+      start: null
+      end: null
+    - character: "Father Ambrose; Louis Trincant"
+      performer: "Eugene R Wood"
+      person_id: "32423"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -399,6 +531,10 @@ people:
       role: "assistant to the director"
       name: "Peter Goldfarb"
       person_id: "89177"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Cacoyannis"
+      person_id: "78515"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -415,8 +551,27 @@ people:
       role: "scenic designer"
       name: "Rouben Ter Arutunian"
       person_id: "96433"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Hair Design"
+      name: "Phil Leto"
+      person_id: "89595"
   producers:
     - role: "producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
       name: "Alexander H Cohen"
       person_id: "2633"
   crew:
@@ -429,6 +584,18 @@ people:
     - role: "production stage manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "Production Stage Manager"
+      name: "Jean Barrere"
+      person_id: "53430"
+    - role: "Stage Manager"
+      name: "Jake Hamilton"
+      person_id: "51093"
+    - role: "Assistant Stage Manager"
+      name: "Harry Clark"
+      person_id: "pbp-harryclark"
+    - role: "Assistant Stage Manager"
+      name: "Frank Rowley"
+      person_id: "35914"
   orchestra: []
   replacements: []
 box_office:
@@ -460,11 +627,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -488,7 +652,7 @@ sources:
 
 # The Devils
 
-*Original play · opened 16 November 1965 at the Broadway Theatre (Broadway), New York*
+*Original play · opened 16 November 1965 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -499,12 +663,13 @@ The Devils is a play, commissioned by Sir Peter Hall for the Royal Shakespeare C
 | Field | Value |
 | --- | --- |
 | Opened | 1965-11-16 |
-| Previewed from | — |
+| Previewed from | 1965-11-03 |
+| Previews | 12 |
 | Closed | 1966-01-22 |
 | Performances | 31 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -535,6 +700,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Holland Taylor |
 | Ensemble | Jonathan Fox |
 | Ensemble | Joseph Aulisi |
+| Ensemble | Judith Granite |
 | Ensemble | Judy Granite |
 | Ensemble | Julie Prince |
 | Ensemble | Linda Geiser |
@@ -548,12 +714,15 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robbie Reed |
 | Ensemble | Robert Nadder |
 | Ensemble | Ron Frederic |
+| Ensemble | Harry Clark |
+| Ensemble; Old Man | Eugene R Wood |
 | Father Ambrose | Edgar Stehli |
 | Father Barre | Albert Dekker |
 | Father Mignon | Patrick Hines |
 | Father Rangier | Michael Lombard |
 | Guillame De Cerisay | John Baragrey |
 | Jean D'Armagnac | Hugh Franklin |
+| Louis Trincant; Clerk | John Milligan |
 | Louis XIII | Richard Lynch |
 | Mannoury | Bernard Kates |
 | Ninon | Barbara Colby |
@@ -565,13 +734,35 @@ No pre-Broadway engagement recorded.
 | Sister Jean of the Angels | Jenny Egan |
 | Sister Jean of the Angels | Anne Bancroft |
 | Sister Louise | Erin Martin |
+| Unnamed role | Zoe Caldwell |
 | Urbain Grandier | Jason Robards |
+| Urbain Grandier | Jason Robards Jr. |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Sewerman; Mannoury; Urbain Grandier | Alan Mixon | Understudy/Swing |
+| Adam; Clerk; Father Rangier; Sewerman #2 | George Morse | Understudy/Swing |
+| Bontemps; De La Rochepozay; Guillame De Cerisay; Richelieu | Jonathan Fox | Understudy/Swing |
+| Bontemps; De La Rochepozay; Guillame De Cerisay; Richelieu | Roy Shuman | Understudy/Swing |
+| De Laubardemont; Jean D'Armagnac; Prince Henri De Conde | Tom Klunis | Understudy/Swing |
+| Father Ambrose; Louis Trincant | Eugene R Wood | Understudy/Swing |
+| Father Barre | Michael Lombard | Understudy/Swing |
+| Father Mignon | John Milligan | Understudy/Swing |
+| Louis XIII | Frank Rowley | Understudy/Swing |
+| Ninon | Anna Shaler | Understudy/Swing |
+| Phillipe Trincant | Erin Martin | Understudy/Swing |
+| Sister Claire | Lucretia Simmons | Understudy/Swing |
+| Sister Gabrielle | Linda Geiser | Understudy/Swing |
+| Sister Jean of the Angels | Jenny Egan | Understudy/Swing |
+| Sister Louise | Holland Taylor | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -581,6 +772,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Cacoyannis |
 | assistant to the director | Peter Goldfarb |
 | director | Michael Cacoyannis |
 
@@ -588,6 +780,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Hair Design | Phil Leto |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Rouben Ter Arutunian |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | hair designer | Phil Leto |
 | lighting designer | Jules Fisher |
@@ -597,6 +793,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Seymour Herscher |
+| General Manager | Roy A Somlyo |
+| General Press Representative | James D Proctor, Max Gendel |
+| Producer | Alexander H Cohen |
 | advertising | Ingram Ash |
 | company manager | Seymour Herscher |
 | general manager | Roy A Somlyo |
@@ -608,6 +809,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Frank Rowley, Harry Clark |
+| Production Stage Manager | Jean Barrere |
+| Stage Manager | Jake Hamilton |
 | assistant stage manager | Frank Rowley |
 | production stage manager | Jean Barrere |
 | stage manager | Jake Hamilton |
@@ -620,6 +824,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based upon "The Devils of Loudun" | Aldous Huxley |
+| Sound Consultant | Robert Liftin |
+| Writer | John Whiting |
 | assistant to motley | Don Foote |
 | assistant to mr. ter-artunian | Klaus Holm |
 | playwright | John Whiting |
@@ -646,8 +853,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -655,7 +860,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-11-14"
-  closing: null
+  closing: "1932-11-30"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "New Amsterdam Theatre"
       city: "New York"
       start: "1932-11-14"
-      end: null
+      end: "1932-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -422,6 +422,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Abishau; Andrew"
+      performer: "Richard Abbott"
+      person_id: "92457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Levi"
+      performer: "Victor R Beecroft"
+      person_id: "107221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man Born Blind"
+      performer: "Albert Bergh"
+      person_id: "2020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gershon; Joseph"
+      performer: "Bernard Savage"
+      person_id: "9684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caius; Third Officer of the Temple"
+      performer: "Walker Thornton"
+      person_id: "108800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Roman Soldier"
+      performer: "Eddie Acuff"
+      person_id: "26682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Galilean; Second Thief"
+      performer: "Michael Cisney"
+      person_id: "78537"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -430,12 +479,23 @@ people:
       role: "director (staging)"
       name: "Marjorie Marquis"
       person_id: "74442"
+    - department: "direction"
+      role: "Staging"
+      name: "Marjorie Marquis"
+      person_id: "74442"
     - department: "design"
       role: "scenic designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
   producers:
     - role: "producer"
+      name: "Lodewick Vroom"
+      person_id: "68275"
+    - role: "Producer"
       name: "Lodewick Vroom"
       person_id: "68275"
   crew: []
@@ -474,7 +534,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -504,12 +563,13 @@ sources:
 | --- | --- |
 | Opened | 1932-11-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-11-30 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | New Amsterdam Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -520,8 +580,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Galilean | Michael Cisney |
+| A Galilean; Second Thief | Michael Cisney |
 | A Singer | George Heller |
 | Abidah | Richard Warner |
+| Abishau; Andrew | Richard Abbott |
 | Andrew | Richard Abbott |
 | Annas | Fuller Mellish |
 | Barabbas | Herbert Gubelman |
@@ -529,6 +591,7 @@ No pre-Broadway engagement recorded.
 | Blind Man | Peter Pann |
 | Caiaphas | Herbert Ranson |
 | Caius | Walker Thornton |
+| Caius; Third Officer of the Temple | Walker Thornton |
 | Centurion | Bram Nossen |
 | Ezekiel | Bert C Wood |
 | First Citizen | Robert Bruce |
@@ -538,6 +601,7 @@ No pre-Broadway engagement recorded.
 | First Thief | JD Stradley |
 | Fourth Roman Soldier | Ernest Hartman |
 | Garmite | HH McCollum |
+| Gershon; Joseph | Bernard Savage |
 | James | H Craig Neslo |
 | John | House Jameson |
 | Jonas | George Bleasdale |
@@ -546,10 +610,12 @@ No pre-Broadway engagement recorded.
 | Lazarus | Ian Bowers |
 | Leper | John C Hickey |
 | Levi | Victor Beecroft |
+| Levi | Victor R Beecroft |
 | Machir | Marshall Hale |
 | Maid Servant | Clara Mahr |
 | Malchus | Irving Beebe |
 | Man Born Blind | Albert Berg |
+| Man Born Blind | Albert Bergh |
 | Marcus | Herbert Delmore |
 | Mark | Homan Bostock |
 | Mary | Georgia Graham |
@@ -566,6 +632,7 @@ No pre-Broadway engagement recorded.
 | Second Officer of the Temple | Paul Jones |
 | Second Pilgrim | John Beaver |
 | Second Priest | Martin Sloane |
+| Second Roman Soldier | Eddie Acuff |
 | Second Roman Soldier | Edward Acuff |
 | Servant of Abishua | Harold Baumstone |
 | Simon (Peter) | Marc Loebell |
@@ -582,6 +649,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -590,18 +661,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Marjorie Marquis |
 | director (staging) | Marjorie Marquis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Lodewick Vroom |
 | producer | Lodewick Vroom |
 
 ## Stage Crew
@@ -616,6 +690,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Don Marquis |
 | playwright | Don Marquis |
 
 ## Box Office
@@ -636,7 +711,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

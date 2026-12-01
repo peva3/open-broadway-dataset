@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-12-16"
   opening: "1964-12-17"
   closing: "1965-01-02"
 counts:
-  previews: null
+  previews: 2
   performances: 21
   intermissions: 0
 runtime_minutes: null
@@ -149,7 +149,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Alfie"
+      performer: "Hugh Alexander"
+      person_id: "47634"
+      covers: null
+      start: null
+      end: null
+    - character: "Siddie"
+      performer: "Carol Booth"
+      person_id: "14675"
+      covers: null
+      start: null
+      end: null
+    - character: "Humphrey; Lofty"
+      performer: "Peter Fenwick"
+      person_id: "89140"
+      covers: null
+      start: null
+      end: null
+    - character: "Gilda"
+      performer: "Joanna Morris"
+      person_id: "56094"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -161,12 +185,20 @@ people:
       role: "director"
       name: "Gilchrist Calder"
       person_id: "40524"
+    - department: "direction"
+      role: "Director"
+      name: "Gilchrist Calder"
+      person_id: "40524"
     - department: "design"
       role: "production designer"
       name: "Lloyd Burlingame"
       person_id: "68218"
     - department: "design"
       role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
   producers:
@@ -176,11 +208,20 @@ people:
     - role: "producer (by arrangement with)"
       name: "Mermaid Theatre Trust"
       person_id: "78278"
+    - role: "Producer"
+      name: "Frederick Brisson"
+      person_id: "36879"
   crew:
     - role: "production stage manager"
       name: "Charles Forsythe"
       person_id: "16294"
     - role: "assistant stage manager"
+      name: "Hugh Alexander"
+      person_id: "47634"
+    - role: "Production Stage Manager"
+      name: "Charles Forsythe"
+      person_id: "16294"
+    - role: "Assistant Stage Manager"
       name: "Hugh Alexander"
       person_id: "47634"
   orchestra: []
@@ -214,12 +255,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -245,7 +283,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1964-12-17 |
-| Previewed from | — |
+| Previewed from | 1964-12-16 |
+| Previews | 2 |
 | Closed | 1965-01-02 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -283,7 +322,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alfie | Hugh Alexander | Understudy/Swing |
+| Gilda | Joanna Morris | Understudy/Swing |
+| Humphrey; Lofty | Peter Fenwick | Understudy/Swing |
+| Siddie | Carol Booth | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -293,6 +341,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gilchrist Calder |
 | assistant to the director | Fred Herbert |
 | director | Gilchrist Calder |
 
@@ -300,6 +349,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Tharon Musser |
 | lighting designer | Tharon Musser |
 | production designer | Lloyd Burlingame |
 
@@ -307,6 +357,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Terry Fay |
+| Company Manager | Ralph Roseman |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Leo Stern |
+| Producer | Frederick Brisson |
 | casting | Terry Fay |
 | company manager | Ralph Roseman |
 | general press representative | Lee Solters |
@@ -318,6 +373,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Hugh Alexander |
+| Production Stage Manager | Charles Forsythe |
 | assistant stage manager | Hugh Alexander |
 | production stage manager | Charles Forsythe |
 
@@ -329,6 +386,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced By Arrangement With | Mermaid Theatre Trust, Peter Saunders |
+| Production Design | Lloyd Burlingame |
+| Writer | Bill Naughton |
 | assistant to mr. burlingame | Betty Williams |
 | playwright | Bill Naughton |
 
@@ -350,8 +410,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -359,7 +417,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

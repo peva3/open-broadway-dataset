@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-04-23"
   opening: "1998-04-29"
   closing: "1998-08-01"
 counts:
-  previews: null
+  previews: 6
   performances: 103
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Robert Ross; Sandy Moffatt"
+      performer: "Simon Brooking"
+      person_id: "100274"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Wellesley; Galileo Masconi; Lord Alfred Douglas"
+      performer: "Matthew Greer"
+      person_id: "76699"
+      covers: null
+      start: null
+      end: null
+    - character: "Phoebe Cane"
+      performer: "Miranda Kent"
+      person_id: "80362"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -110,6 +128,10 @@ people:
       person_id: "38714"
     - department: "direction"
       role: "director"
+      name: "Richard Eyre"
+      person_id: "92701"
+    - department: "direction"
+      role: "Director"
       name: "Richard Eyre"
       person_id: "92701"
     - department: "design"
@@ -124,6 +146,26 @@ people:
       role: "lighting designer"
       name: "Mark Henderson"
       person_id: "74662"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Leonard"
+      person_id: "57972"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Mike Baldassari"
+      person_id: "79566"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -131,6 +173,24 @@ people:
     - role: "producer"
       name: "Scott Rudin"
       person_id: "99051"
+    - role: "Producer"
+      name: "Robert Fox"
+      person_id: "pbp-robertfox"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Joan Cullman"
+      person_id: "pbp-joancullman"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Original Producer"
+      name: "The Almeida Theatre"
+      person_id: "pbp-thealmeidatheatre"
   crew:
     - role: "stage manager"
       name: "Laura deBuys"
@@ -138,6 +198,15 @@ people:
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
+    - role: "Production Stage Manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+    - role: "Stage Manager"
+      name: "Laura deBuys"
+      person_id: "65041"
+    - role: "Stage Manager"
+      name: "Tom Santopietro"
+      person_id: "105598"
   orchestra: []
   replacements: []
 box_office:
@@ -243,11 +312,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -283,7 +349,8 @@ The Judas Kiss is a 1998 British play by David Hare about Oscar Wilde's scandal 
 | Field | Value |
 | --- | --- |
 | Opened | 1998-04-29 |
-| Previewed from | — |
+| Previewed from | 1998-04-23 |
+| Previews | 6 |
 | Closed | 1998-08-01 |
 | Performances | 103 |
 | Intermissions | 0 |
@@ -314,7 +381,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur Wellesley; Galileo Masconi; Lord Alfred Douglas | Matthew Greer | Understudy/Swing |
+| Phoebe Cane | Miranda Kent | Understudy/Swing |
+| Robert Ross; Sandy Moffatt | Simon Brooking | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -326,12 +401,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Eyre |
 | director | Richard Eyre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Mike Baldassari |
+| Costume Design | Bob Crowley |
+| Lighting Design | Mark Henderson |
+| Scenic Design | Bob Crowley |
+| Sound Design | John Leonard |
 | costume designer | Bob Crowley |
 | lighting designer | Mark Henderson |
 | sound designer | John A Leonard |
@@ -340,6 +421,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Daniel Swee, Patsy Pollock |
+| Company Manager | James Triner |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations |
+| Original Producer | The Almeida Theatre |
+| Press Representative | Adrian Bryan Brown, Ellen Levine, John Barlow, Susanne Tighe |
+| Producer | Joan Cullman, Robert Fox, Roger Berlind, Scott Rudin, The Shubert Organization |
 | advertising | Inc. Serino Coyne |
 | casting | Daniel Swee |
 | company manager | James Triner |
@@ -352,6 +441,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Susie Cordon |
+| Stage Manager | Laura deBuys, Tom Santopietro |
 | production stage manager | Susie Cordon |
 | stage manager | Laura deBuys |
 
@@ -363,6 +454,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management Associate | Lisa Patterson |
+| Music | George Fenton |
+| Photographer | Ivan Kyncl |
+| Playwright | David Hare |
+| Technical Supervisor | Aurora Productions, Gene O'Donovan |
+| Vocal Coach | Joan Washington |
 | playwright | David Hare |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -401,14 +498,10 @@ Wilde is doing the one thing his friends wanted him to avoid, namely reuniting w
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

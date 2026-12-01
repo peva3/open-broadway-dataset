@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-09-22"
   opening: "1981-10-01"
   closing: "1981-12-06"
 counts:
-  previews: null
+  previews: 11
   performances: 77
   intermissions: 0
 runtime_minutes: null
@@ -181,7 +181,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -208,7 +207,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1981-10-01 |
-| Previewed from | — |
+| Previewed from | 1981-09-22 |
+| Previews | 11 |
 | Closed | 1981-12-06 |
 | Performances | 77 |
 | Intermissions | 0 |
@@ -241,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -311,7 +315,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

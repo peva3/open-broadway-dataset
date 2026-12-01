@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-12-19"
   opening: "1974-12-29"
   closing: "1975-07-20"
 counts:
-  previews: null
+  previews: 12
   performances: 233
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1974-12-29"
       end: "1975-07-20"
@@ -177,12 +177,53 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Demetrius; Detective Kirby"
+      performer: "Richard Karron"
+      person_id: "92865"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Beebee Morris; Philomena Hopkins"
+      performer: "Ruth Baker"
+      person_id: "97049"
+      covers: null
+      start: null
+      end: null
+    - character: "Lewis; Mr. Harold P. Hainesworth"
+      performer: "Joseph Keyes"
+      person_id: "59725"
+      covers: null
+      start: null
+      end: null
+    - character: "Detective Peterson; Dr. Lionel Morris; Maharashi Bahdah"
+      performer: "Joseph Leon"
+      person_id: "59762"
+      covers: null
+      start: null
+      end: null
+    - character: "Francine; Jackie Boyssan; Millie"
+      performer: "Carol Nadell"
+      person_id: "14788"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Cogan; Demetrius; Detective Kirby; Laurent; Louie"
+      performer: "Chip Zien"
+      person_id: "17640"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Dustin Hoffman"
+      person_id: "25953"
+    - department: "direction"
+      role: "Director"
       name: "Dustin Hoffman"
       person_id: "25953"
     - department: "design"
@@ -197,16 +238,49 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
+      name: "Adela Holzer"
+      person_id: "875"
+    - role: "Producer"
       name: "Adela Holzer"
       person_id: "875"
   crew:
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
+    - role: "Production Stage Manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "Production Stage Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Thomas Toner"
+      person_id: "104776"
+      character: "Dr. Lionel Morris"
+    - role: "Replacement Performer"
+      name: "George S Irving"
+      person_id: "39347"
+      character: "Dr. Lionel Morris"
+    - role: "Replacement Performer"
+      name: "Ron O'Neal"
+      person_id: "95663"
+      character: "Lewis"
 box_office:
   source: null
   first_week: null
@@ -236,12 +310,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -260,19 +331,20 @@ sources:
 
 # All Over Town
 
-*Original play · opened 29 December 1974 at the Booth Theatre (Broadway), New York*
+*Original play · opened 29 December 1974 at the Booth Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1974-12-29 |
-| Previewed from | — |
+| Previewed from | 1974-12-19 |
+| Previews | 12 |
 | Closed | 1975-07-20 |
 | Performances | 233 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -287,6 +359,7 @@ No pre-Broadway engagement recorded.
 | Beebee Morris | Ruth Baker |
 | Charles Cogan | Jim Jansen |
 | Colonel Martin Hopkins | William LeMassena |
+| Demetrius; Detective Kirby | Richard Karron |
 | Detective Kirby | Richard Karron |
 | Detective Peterson | Barney Martin |
 | Dr. Lionel Morris | Barnard Hughes |
@@ -309,7 +382,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beebee Morris; Philomena Hopkins | Ruth Baker | Understudy/Swing |
+| Charles Cogan; Demetrius; Detective Kirby; Laurent; Louie | Chip Zien | Understudy/Swing |
+| Detective Peterson; Dr. Lionel Morris; Maharashi Bahdah | Joseph Leon | Understudy/Swing |
+| Francine; Jackie Boyssan; Millie | Carol Nadell | Understudy/Swing |
+| Lewis; Mr. Harold P. Hainesworth | Joseph Keyes | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Lionel Morris | Thomas Toner | Replacement Performer |
+| Dr. Lionel Morris | George S Irving | Replacement Performer |
+| Lewis | Ron O'Neal | Replacement Performer |
 
 ## Music
 
@@ -319,12 +406,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Dustin Hoffman |
 | director | Dustin Hoffman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Albert Wolsky |
+| Lighting Design | John Gleason |
+| Scenic Design | Oliver Smith |
 | costume designer | Albert Wolsky |
 | lighting designer | John Gleason |
 | scenic designer | Oliver Smith |
@@ -333,6 +424,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Leo K Cohen |
+| General Press Representative | Michael Alpert |
+| Producer | Adela Holzer |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Adela Holzer |
 
@@ -340,6 +434,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Barbara Mae Phillips, Frank Marino |
 | production stage manager | Barbara Mae Phillips |
 
 ## Orchestra
@@ -350,6 +445,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Murray Schisgal |
 | playwright | Murray Schisgal |
 
 ## Box Office
@@ -370,8 +466,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -379,7 +473,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

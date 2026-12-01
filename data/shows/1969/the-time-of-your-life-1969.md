@@ -13,13 +13,13 @@ dates:
   opening: "1969-11-06"
   closing: "1969-12-20"
 counts:
-  previews: null
+  previews: 13
   performances: 52
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1969-11-06"
       end: "1969-12-20"
@@ -219,12 +219,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Newsboy [Alternate]"
+      performer: "Philip Graves"
+      person_id: "89729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom"
+      performer: "William Biff McGuire"
+      person_id: "110256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newsboy [Alternate]"
+      performer: "Marc L Vahanian"
+      person_id: "72020"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John Hirsch"
+      person_id: "57730"
+    - department: "direction"
+      role: "Director"
       name: "John Hirsch"
       person_id: "57730"
     - department: "design"
@@ -239,14 +264,35 @@ people:
       role: "lighting designer"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "production stage manager"
       name: "Christopher Kelly"
       person_id: "18101"
+    - role: "Production Stage Manager"
+      name: "Thomas A Kelly"
+      person_id: "104325"
+    - role: "Stage Manager"
+      name: "Barnett Epstein"
+      person_id: "8454"
   orchestra: []
   replacements: []
 box_office:
@@ -305,7 +351,7 @@ sources:
 
 # The Time of Your Life
 
-*Revival play · opened 06 November 1969 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 06 November 1969 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -317,11 +363,12 @@ The Time of Your Life is a 1939 five-act play by American playwright William Sar
 | --- | --- |
 | Opened | 1969-11-06 |
 | Previewed from | — |
+| Previews | 13 |
 | Closed | 1969-12-20 |
 | Performances | 52 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -351,12 +398,15 @@ No pre-Broadway engagement recorded.
 | McCarthy | Ralph Bell |
 | Newsboy | Marc L Vahanian |
 | Newsboy | Philip Graves |
+| Newsboy [Alternate] | Marc L Vahanian |
+| Newsboy [Alternate] | Philip Graves |
 | Nick | Philip Bosco |
 | Sailor | Ronald Hale |
 | Sam | Bill Cunningham |
 | Society Gentleman | Patrick McVey |
 | Society Lady | Leta Bonynge |
 | Tom | Biff McGuire |
+| Tom | William Biff McGuire |
 | Wesley | Lorenzo Fuller |
 | Willie | Raymond Singer |
 
@@ -366,6 +416,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -374,12 +428,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Hirsch |
 | director | John Hirsch |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carrie F Robbins |
+| Lighting Design | John Gleason |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | Carrie Fishbein Robbins |
 | lighting designer | John Gleason |
 | scenic designer | Douglas W Schmidt |
@@ -388,12 +446,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Jan Henry James, Sedgwick Clark, Susan Bloch |
+| Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Thomas A Kelly |
+| Stage Manager | Barnett Epstein |
 | production stage manager | Christopher Kelly |
 
 ## Orchestra
@@ -404,6 +466,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Saroyan |
 | playwright | William Saroyan |
 
 ## Box Office

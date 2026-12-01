@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-05-04"
-  closing: null
+  closing: "1933-05-06"
 counts:
   previews: null
   performances: 4
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1933-05-04"
-      end: null
+      end: "1933-05-06"
       note: null
   pre_broadway:
     flagged: false
@@ -185,14 +185,25 @@ people:
       role: "director (staging)"
       name: "Marcel Strauss"
       person_id: "72094"
+    - department: "direction"
+      role: "Staging"
+      name: "Marcel Strauss"
+      person_id: "72094"
     - department: "design"
       role: "scenic designer"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+    - department: "design"
+      role: "Scenic Design"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
   producers:
     - role: "producer"
       name: "Inc. Robert Stephens"
       person_id: "94845"
+    - role: "Producer"
+      name: "Robert Stephens, Inc."
+      person_id: "pbp-robertstephensinc"
   crew: []
   orchestra: []
   replacements: []
@@ -229,7 +240,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -259,12 +269,13 @@ sources:
 | --- | --- |
 | Opened | 1933-05-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-05-06 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -302,6 +313,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -310,18 +325,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Marcel Strauss |
 | director (staging) | Marcel Strauss |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Robert Stephens, Inc. |
 | producer | Inc. Robert Stephens |
 
 ## Stage Crew
@@ -336,6 +354,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henry Lieferant, Sylvia Lieferant |
 | playwright | Henry Lieferant |
 
 ## Box Office
@@ -356,7 +375,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

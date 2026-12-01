@@ -205,6 +205,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Naldi"
+      person_id: "pbp-naldi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Margery Fielding's Dancers"
+      person_id: "pbp-margeryfieldingsdancers"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -217,6 +231,10 @@ people:
       role: "composer"
       name: "Ted Murray"
       person_id: "103254"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ray Kavanaugh"
+      person_id: "91551"
     - department: "direction"
       role: "choreographer"
       name: "Marjery Fielding"
@@ -225,6 +243,14 @@ people:
       role: "director"
       name: "Wally Wanger"
       person_id: "108888"
+    - department: "direction"
+      role: "Director"
+      name: "Wally Wanger"
+      person_id: "108888"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Marjery Fielding"
+      person_id: "74303"
     - department: "design"
       role: "costume designer"
       name: "Bentley Wallace"
@@ -233,8 +259,19 @@ people:
       role: "scenic designer"
       name: "Kaj Velden"
       person_id: "61706"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kaj Velden"
+      person_id: "61706"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bentley Wallace"
+      person_id: "9514"
   producers:
     - role: "producer"
+      name: "Lou Walters"
+      person_id: "68947"
+    - role: "Producer"
       name: "Lou Walters"
       person_id: "68947"
   crew: []
@@ -302,6 +339,7 @@ sources:
 | --- | --- |
 | Opened | 1944-06-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-06-24 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -342,6 +380,8 @@ No pre-Broadway engagement recorded.
 | Performer | Mary Raye |
 | Performer | Murtah Sisters |
 | Performer | Pat Rooney |
+| Performer | Margery Fielding's Dancers |
+| Performer | Naldi |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -349,10 +389,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Ray Kavanaugh |
 | composer | Ted Murray |
 | musical director | Ray Kavanaugh |
 
@@ -360,6 +405,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Marjery Fielding |
+| Director | Wally Wanger |
 | choreographer | Marjery Fielding |
 | director | Wally Wanger |
 
@@ -367,6 +414,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bentley Wallace |
+| Scenic Design | Kaj Velden |
 | costume designer | Bentley Wallace |
 | scenic designer | Kaj Velden |
 
@@ -374,6 +423,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lou Walters |
 | producer | Lou Walters |
 
 ## Stage Crew
@@ -386,7 +436,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | Benny Davis |
+| Music | Benny Davis, Ted Murray |
 
 ## Box Office
 

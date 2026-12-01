@@ -105,6 +105,7 @@ sources:
 | --- | --- |
 | Opened | 1989-08-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1989-11-26 |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -127,6 +128,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

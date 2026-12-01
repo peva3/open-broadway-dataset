@@ -514,6 +514,202 @@ people:
       start: null
       end: null
       note: null
+    - character: "Florenz Ziegfeld"
+      performer: "Len Cariou"
+      person_id: "65919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Strakosh"
+      performer: "Marcia Lewis"
+      person_id: "72167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Farah Alvin"
+      person_id: "33473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Director; John"
+      performer: "John Bolton"
+      person_id: "56925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bill Burns"
+      person_id: "11061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Henry Street\" Featured Singer"
+      performer: "Robin Byrd"
+      person_id: "95122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delivery Boy"
+      performer: "Paul Castree"
+      person_id: "87505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kate Chapman"
+      person_id: "62007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Spring Bride"
+      performer: "Edie"
+      person_id: "pbp-edie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bubbles; Keeney Girl"
+      performer: "Laurie Gamache"
+      person_id: "65186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keeney Girl; Maude"
+      performer: "Deidre Goodwin"
+      person_id: "22795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peter Gregus"
+      person_id: "89190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jamie Harris"
+      person_id: "52344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stacey Todd Holt"
+      person_id: "100750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stunning Showgirl"
+      performer: "Naomi Kakuk"
+      person_id: "83673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Damian Keenan"
+      person_id: "20574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Renaldi"
+      performer: "Richard Kind"
+      person_id: "92878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Winter Bride"
+      performer: "Jeff Roberson"
+      person_id: "pbp-jeffroberson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brad Musgrove"
+      person_id: "12579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Phyllis Newman"
+      person_id: "90088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Meeker"
+      performer: "Christine Pedi"
+      person_id: "17963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jessica Perizzo"
+      person_id: "55194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jermaine R Rembert"
+      person_id: "54771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snub Taylor"
+      performer: "Rusty Reynolds"
+      person_id: "97020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ric Ryder"
+      person_id: "92405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stunning Showgirl"
+      performer: "Jenny Sandler"
+      person_id: "54672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alan Souza"
+      person_id: "1936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gay Willis"
+      person_id: "37837"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -534,6 +730,26 @@ people:
       role: "orchesorchestratortrations"
       name: "Ryan Shore"
       person_id: "97561"
+    - department: "music"
+      role: "Musical Director"
+      name: "Seth Rudetsky"
+      person_id: "99346"
+    - department: "music"
+      role: "Conductor"
+      name: "Seth Rudetsky"
+      person_id: "99346"
+    - department: "music"
+      role: "New Orchestrations"
+      name: "Ryan Shore"
+      person_id: "97561"
+    - department: "music"
+      role: "Original Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Orchestrations for \"Sleep Now, Baby Bunting\""
+      name: "Larry Blank"
+      person_id: "64649"
     - department: "direction"
       role: "director"
       name: "Peter Flynn"
@@ -542,6 +758,30 @@ people:
       role: "choreographer"
       name: "Robert Tatad"
       person_id: "94880"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Flynn"
+      person_id: "89150"
+    - department: "direction"
+      role: "Director of Original Production"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Devanand N Janki"
+      person_id: "23197"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Tatad"
+      person_id: "94880"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Russell Garrett"
+      person_id: "96943"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Stephen Nachamie"
+      person_id: "101354"
     - department: "design"
       role: "sound designer"
       name: "Cynthia J Hawkins"
@@ -562,6 +802,26 @@ people:
       role: "scenic designer"
       name: "Rob Bissinger"
       person_id: "93588"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Bissinger"
+      person_id: "93774"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jeff Johnson Doherty"
+      person_id: "54186"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Vreeland"
+      person_id: "75385"
+    - department: "design"
+      role: "Sound Design"
+      name: "Cynthia J Hawkins"
+      person_id: "20209"
+    - department: "design"
+      role: "Make-up Consultant"
+      name: "MAC Cosmetics"
+      person_id: "70888"
   producers:
     - role: "coordinating producer"
       name: "Andrew Kato"
@@ -572,6 +832,21 @@ people:
     - role: "artistic producer"
       name: "Seth Rudetsky"
       person_id: "99346"
+    - role: "Associate Producer"
+      name: "Tim Pinckney"
+      person_id: "104985"
+    - role: "Producer"
+      name: "The Entertainment Community Fund"
+      person_id: "pbp-theentertainmentcommunityfund"
+    - role: "Executive Producer"
+      name: "Catherine Cooke"
+      person_id: "15346"
+    - role: "Artistic Producer"
+      name: "Seth Rudetsky"
+      person_id: "99346"
+    - role: "Coordinating Producer"
+      name: "Andrew Kato"
+      person_id: "4730"
   crew:
     - role: "stage manager"
       name: "Kimberly Russell"
@@ -579,7 +854,140 @@ people:
     - role: "production stage manager"
       name: "Lisa Iacucci"
       person_id: "67999"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Lisa Iacucci"
+      person_id: "67999"
+    - role: "Stage Manager"
+      name: "Narda Alcorn"
+      person_id: "83699"
+    - role: "Stage Manager"
+      name: "Larry Baker"
+      person_id: "64642"
+    - role: "Stage Manager"
+      name: "Thomas Borchard"
+      person_id: "pbp-thomasborchard"
+    - role: "Stage Manager"
+      name: "Marci Glotzer"
+      person_id: "72140"
+    - role: "Stage Manager"
+      name: "Nevin Hedley"
+      person_id: "84482"
+    - role: "Stage Manager"
+      name: "Maribeth Hunter"
+      person_id: "pbp-maribethhunter"
+    - role: "Stage Manager"
+      name: "Kenneth J McGee"
+      person_id: "63364"
+    - role: "Stage Manager"
+      name: "Karen Munkel"
+      person_id: "61818"
+    - role: "Stage Manager"
+      name: "Kristin Newhouse"
+      person_id: "pbp-kristinnewhouse"
+    - role: "Stage Manager"
+      name: "Kimberly Russell"
+      person_id: "63860"
+  orchestra:
+    - instrument: "Bass"
+      performer: "Brian Cassier"
+      person_id: "12813"
+      chair: null
+    - instrument: "Cello"
+      performer: "Anik Oulianine"
+      person_id: "5064"
+      chair: null
+    - instrument: "Cello"
+      performer: "Stephanie Cummins"
+      person_id: "101128"
+      chair: null
+    - instrument: "Cello"
+      performer: "Laura Bontrager"
+      person_id: "64859"
+      chair: null
+    - instrument: "Drums"
+      performer: "James Saporito"
+      person_id: "52129"
+      chair: null
+    - instrument: "French Horn"
+      performer: "RJ Kelley"
+      person_id: "90790"
+      chair: null
+    - instrument: "Guitar/Banjo"
+      performer: "Kevin Kuhn"
+      person_id: "63658"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Kerry Meads"
+      person_id: "63564"
+      chair: null
+    - instrument: "Piano/Celeste"
+      performer: "Steve Marzullo"
+      person_id: "101550"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Charles Gordon"
+      person_id: "16364"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Tony Kadleck"
+      person_id: "105910"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jon Owens"
+      person_id: "59053"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ella Rutkovsky"
+      person_id: "29871"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jorge Avila"
+      person_id: "pbp-jorgeavila"
+      chair: null
+    - instrument: "Violin"
+      performer: "Karen Karlsrud"
+      person_id: "pbp-karenkarlsrud"
+      chair: null
+    - instrument: "Violin"
+      performer: "Oleg Rutkovsky"
+      person_id: "pbp-olegrutkovsky"
+      chair: null
+    - instrument: "Violin"
+      performer: "Karl Kawahara"
+      person_id: "61900"
+      chair: null
+    - instrument: "Violin"
+      performer: "Blair Lawhead"
+      person_id: "pbp-blairlawhead"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Lawrence Feldman"
+      person_id: "65291"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Jimmy Cozier"
+      person_id: "55649"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Jay Brandford"
+      person_id: "pbp-jaybrandford"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Roger Rosenberg"
+      person_id: "95458"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -615,7 +1023,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -651,6 +1058,7 @@ A Broadway revival opened April 24, 2022, starring Beanie Feldstein as Brice and
 | --- | --- |
 | Opened | 2002-09-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2002-09-23 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -667,18 +1075,35 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Henry Street" Featured Singer | Stephanie Mills |
+| "Henry Street" Featured Singer | Robin Byrd |
 | "Henry Street" Featured Singer | Sam Harris |
 | An Actor | John Paul Almon |
+| Bubbles; Keeney Girl | Laurie Gamache |
+| Delivery Boy | Paul Castree |
+| Director; John | John Bolton |
 | Eddie Ryan | John Scherer |
 | Emma | Adriane Lenox |
+| Ensemble | Stacey Todd Holt |
 | Ensemble | The Rockettes |
 | Ensemble | Trisha Rapier |
+| Ensemble | Bill Burns |
+| Ensemble | Brad Musgrove |
+| Ensemble | Alan Souza |
+| Ensemble | Damian Keenan |
 | Ensemble | David McKeown |
 | Ensemble | Debra Denys Smith |
 | Ensemble | Eileen Tepper |
+| Ensemble | Farah Alvin |
+| Ensemble | Gay Willis |
+| Ensemble | Jamie Harris |
+| Ensemble | Jermaine R Rembert |
+| Ensemble | Jessica Perizzo |
+| Ensemble | Kate Chapman |
 | Ensemble | Mary Birdsong |
 | Ensemble | MaryAnn Hu |
 | Ensemble | Michael Serapiglia |
+| Ensemble | Peter Gregus |
+| Ensemble | Ric Ryder |
 | Ensemble | Robert Fowler |
 | Ensemble/Other Roles | Stacey Todd Holt |
 | Ensemble/Other Roles | Bill Burns |
@@ -717,6 +1142,7 @@ No pre-Broadway engagement recorded.
 | Fanny Brice | Lillias White |
 | Fanny Brice | Bebe Neuwirth |
 | Fanny Brice | Ricki Lake |
+| Florenz Ziegfeld | Len Cariou |
 | Florenz Ziegfeld Jr. | Len Cariou |
 | Introduction | Liz Smith |
 | John | John Bolton |
@@ -724,15 +1150,25 @@ No pre-Broadway engagement recorded.
 | Keeney Girl | Laurie Gamache |
 | Keeney Girl | Michelle Potterf |
 | Keeney Girl | Sara Lepere |
+| Keeney Girl; Maude | Deidre Goodwin |
 | Mrs. Brice | Kaye Ballard |
+| Mrs. Meeker | Christine Pedi |
 | Mrs. O'Malley | Kristine Zbornik |
+| Mrs. Strakosh | Marcia Lewis |
 | Mrs. Strakosh | Marcia Lewis Bryan |
 | Nick Arnstein | Peter Gallagher |
 | One of Two Stunning Showgirls | Naomi Kakuk |
 | Paul | Brad Oscar |
+| Performer | Phyllis Newman |
+| Renaldi | Richard Kind |
+| Snub Taylor | Rusty Reynolds |
+| Stunning Showgirl | Jenny Sandler |
+| Stunning Showgirl | Naomi Kakuk |
 | The Autumn Bride | Steven Brinberg |
+| The Spring Bride | Edie |
 | The Summer Bride | Michael Benjamin Washington |
 | The Winter Bride | Varla Jean Merman |
+| The Winter Bride | Jeff Roberson |
 | Tom Keeney | Gary Beach |
 | Ziegfeld Tenor | Jason Danieley |
 
@@ -742,10 +1178,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Seth Rudetsky |
+| Musical Director | Seth Rudetsky |
+| New Orchestrations | Ryan Shore |
+| Orchestrations for "Sleep Now, Baby Bunting" | Larry Blank |
+| Original Orchestrations | Ralph Burns |
 | composer | Jule Styne |
 | lyricist | Bob Merrill |
 | orchesorchestratortrations | Ryan Shore |
@@ -755,6 +1200,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Russell Garrett |
+| Assistant to the Director | Stephen Nachamie |
+| Choreographer | Devanand N Janki, Robert Tatad |
+| Director | Peter Flynn |
+| Director of Original Production | Garson Kanin |
 | choreographer | Robert Tatad |
 | director | Peter Flynn |
 
@@ -762,6 +1212,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jeff Johnson Doherty |
+| Lighting Design | Martin Vreeland |
+| Make-up Consultant | MAC Cosmetics |
+| Scenic Design | Robert Bissinger |
+| Sound Design | Cynthia J Hawkins |
 | costume designer | Jeff Johnson Doherty |
 | lighting designer | Martin Vreeland |
 | make-up consultant | MAC Cosmetics |
@@ -772,6 +1227,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Artistic Producer | Seth Rudetsky |
+| Associate Producer | Tim Pinckney |
+| Coordinating Producer | Andrew Kato |
+| Executive Producer | Catherine Cooke |
+| Press Representative | Barlow Hartman, John Barlow, Michael Hartman |
+| Producer | The Entertainment Community Fund |
 | advertising | Inc. Serino Coyne |
 | artistic producer | Seth Rudetsky |
 | coordinating producer | Andrew Kato |
@@ -782,17 +1244,43 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Lisa Iacucci |
+| Stage Manager | Karen Munkel, Kenneth J McGee, Kimberly Russell, Kristin Newhouse, Larry Baker, Marci Glotzer, Maribeth Hunter, Narda Alcorn, Nevin Hedley, Thomas Borchard |
 | production stage manager | Lisa Iacucci |
 | stage manager | Kimberly Russell |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Brian Cassier |
+| Cello | Anik Oulianine, Laura Bontrager, Stephanie Cummins |
+| Drums | James Saporito |
+| French Horn | RJ Kelley |
+| Guitar/Banjo | Kevin Kuhn |
+| Percussion | Kerry Meads |
+| Piano/Celeste | Steve Marzullo |
+| Trombone | Charles Gordon, Keith O'Quinn |
+| Trumpet | Don Downs, Jon Owens, Tony Kadleck |
+| Violin | Blair Lawhead, Ella Rutkovsky, Jorge Avila, Karen Karlsrud, Karl Kawahara, Oleg Rutkovsky |
+| Woodwinds | Charles Pillow, Jay Brandford, Jimmy Cozier, Lawrence Feldman, Roger Rosenberg |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Isobel Lennart |
+| Concert Adaptation | Tim Pinckney |
+| Concert Master | Ella Rutkovsky |
+| From an Original Story by | Isobel Lennart |
+| Lyrics | Bob Merrill |
+| Music | Jule Styne |
+| Music Contractor | Charles Gordon |
+| Music Preparation | David Gursky, Jesse C Vargas |
+| Original New York Production Supervisor | Jerome Robbins |
+| Presented by arrangement with | Tams-Witmark Music Library, Inc. |
+| Produced for the Broadway stage | Ray Stark |
+| Rehearsal Pianist | Steve Marzullo |
 | adaptation | Tim Pinckney |
 | music contractor | Charles Gordon |
 | rehearsal pianist | Steve Marzullo |
@@ -818,7 +1306,6 @@ The musical is set in and around New York City just before and following World W
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

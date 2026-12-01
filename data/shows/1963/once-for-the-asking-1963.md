@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1963-11-20"
       end: "1963-11-20"
@@ -79,7 +79,143 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Doreen Krumbull"
+      performer: "Fayne Blackburn"
+      person_id: "pbp-fayneblackburn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Taxi Driver"
+      performer: "Maurice Brenner"
+      person_id: "77106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Richardson"
+      performer: "Humphrey Davis"
+      person_id: "47797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin Hollingshead"
+      performer: "Ralph Dunn"
+      person_id: "91048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stranger"
+      performer: "Walter Flanagan"
+      person_id: "109057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gretchen"
+      performer: "Janet Fox"
+      person_id: "52859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sondi"
+      performer: "Bonnie Jones"
+      person_id: "pbp-bonniejones"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ashley Robbins"
+      performer: "Scott McKay"
+      person_id: "99022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alex Krumbull"
+      performer: "Russell Nype"
+      person_id: "96984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Richard Poston"
+      person_id: "93051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace Hollingshead"
+      performer: "Leona Powers"
+      person_id: "66323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bradford"
+      performer: "Martin Ross"
+      person_id: "75347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Goolsby"
+      performer: "Dorothy Sands"
+      person_id: "25374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michele Robbins"
+      performer: "Donna Scott"
+      person_id: "pbp-donnascott"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madelaine Robbins"
+      performer: "Jan Sterling"
+      person_id: "52432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Girl"
+      performer: "Jeanne Tanzy"
+      person_id: "54041"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Madelaine Robbins"
+      performer: "Fayne Blackburn"
+      person_id: "pbp-fayneblackburn"
+      covers: null
+      start: null
+      end: null
+    - character: "Martin Hollingshead"
+      performer: "Humphrey Davis"
+      person_id: "47797"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Goolsby"
+      performer: "Hazel Jones"
+      person_id: "44770"
+      covers: null
+      start: null
+      end: null
+    - character: "Alex Krumbull; Ashley Robbins"
+      performer: "Richard Poston"
+      person_id: "93051"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,8 +223,30 @@ people:
       role: "director"
       name: "Reginald Denham"
       person_id: "92035"
+    - department: "direction"
+      role: "Director"
+      name: "Reginald Denham"
+      person_id: "92035"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Costume Design"
+      name: "Audré"
+      person_id: "pbp-audre"
   producers:
     - role: "producer"
+      name: "Bruno Di Cosmi"
+      person_id: "13273"
+    - role: "Producer"
+      name: "Jon Burgin"
+      person_id: "pbp-jonburgin"
+    - role: "Producer"
       name: "Bruno Di Cosmi"
       person_id: "13273"
   crew:
@@ -96,6 +254,12 @@ people:
       name: "Mortimer Halpern"
       person_id: "81912"
     - role: "stage manager"
+      name: "Norman Shelly"
+      person_id: "85494"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
       name: "Norman Shelly"
       person_id: "85494"
   orchestra: []
@@ -129,12 +293,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -153,7 +315,7 @@ sources:
 
 # Once for the Asking
 
-*Original play · opened 20 November 1963 at the Booth Theatre (Broadway), New York*
+*Original play · opened 20 November 1963 at the Booth Theatre, New York*
 
 ## Run
 
@@ -161,11 +323,12 @@ sources:
 | --- | --- |
 | Opened | 1963-11-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-11-20 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -176,6 +339,19 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alex Krumbull | Russell Nype |
+| Ashley Robbins | Scott McKay |
+| Bradford | Martin Ross |
+| Doreen Krumbull | Fayne Blackburn |
+| Eddie | Richard Poston |
+| George Richardson | Humphrey Davis |
+| Grace Hollingshead | Leona Powers |
+| Gretchen | Janet Fox |
+| Little Girl | Jeanne Tanzy |
+| Madelaine Robbins | Jan Sterling |
+| Martin Hollingshead | Ralph Dunn |
+| Michele Robbins | Donna Scott |
+| Mrs. Goolsby | Dorothy Sands |
 | Performer | Walter Flanagan |
 | Performer | Dorothy Sands |
 | Performer | Jan Sterling |
@@ -183,12 +359,24 @@ No pre-Broadway engagement recorded.
 | Performer | Martin Ross |
 | Performer | Ralph Dunn |
 | Performer | Scott McKay |
+| Sondi | Bonnie Jones |
+| Stranger | Walter Flanagan |
+| Taxi Driver | Maurice Brenner |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alex Krumbull; Ashley Robbins | Richard Poston | Understudy/Swing |
+| Madelaine Robbins | Fayne Blackburn | Understudy/Swing |
+| Martin Hollingshead | Humphrey Davis | Understudy/Swing |
+| Mrs. Goolsby | Hazel Jones | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -198,16 +386,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Reginald Denham |
 | director | Reginald Denham |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Audré |
+| Lighting Design | Feder |
+| Scenic Design | Feder |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Irvin Dorfman, Nat N Dorfman, Ted Goldsmith |
+| Producer | Bruno Di Cosmi, Jon Burgin |
 | press representative | Ted Goldsmith |
 | producer | Bruno Di Cosmi |
 
@@ -215,6 +410,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Norman Shelly |
 | production stage manager | Mortimer Halpern |
 | stage manager | Norman Shelly |
 
@@ -226,6 +423,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Owen G Arno |
 | playwright | Owen G Arno |
 
 ## Box Office
@@ -247,7 +445,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -255,7 +452,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-11-25"
-  closing: null
+  closing: "1930-12-01"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Ethel Barrymore Theatre"
       city: "New York"
       start: "1930-11-25"
-      end: null
+      end: "1930-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -289,6 +289,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Reverend Duncan; Thatcher"
+      performer: "Marcel Dill"
+      person_id: "72076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maum Hannah"
+      performer: "Beatrice Terry"
+      person_id: "8899"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -297,6 +311,10 @@ people:
       role: "director"
       name: "E M Blyth"
       person_id: "26163"
+    - department: "direction"
+      role: "Director"
+      name: "Ethel Barrymore"
+      person_id: "31938"
     - department: "design"
       role: "costume designer"
       name: "Orry Kelly"
@@ -305,12 +323,26 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Orry Kelly"
+      person_id: "86174"
   producers:
     - role: "producer"
       name: "Lee Shubert"
       person_id: "65730"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
   crew:
     - role: "stage manager"
+      name: "Ed A McHugh"
+      person_id: "26518"
+    - role: "Stage Manager"
       name: "Ed A McHugh"
       person_id: "26518"
   orchestra: []
@@ -347,7 +379,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -385,12 +416,13 @@ Ethel Barrymore had the dramatic rights to the novel, and in 1930 starred on Bro
 | --- | --- |
 | Opened | 1930-11-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-12-01 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -417,8 +449,10 @@ No pre-Broadway engagement recorded.
 | July | Walter Gilbert |
 | June | John Roseleigh |
 | Luke | Burke Clarke |
+| Maum Hannah | Beatrice Terry |
 | Maum Hannah | "ii" Beatrice Terry |
 | Mona | Anita Rothe |
+| Reverend Duncan; Thatcher | Marcel Dill |
 | Seraphine | Ethel Barrymore Colt |
 | Sister Mary | Ethel Barrymore |
 | Thatcher | Marcel Dill |
@@ -444,6 +478,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -452,12 +490,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ethel Barrymore |
 | director | E M Blyth |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Orry Kelly |
+| Scenic Design | Watson Barratt |
 | costume designer | Orry Kelly |
 | scenic designer | Watson Barratt |
 
@@ -465,6 +506,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William Frank |
+| Press Representative | Ray Henderson |
+| Producer | Lee Shubert |
 | company manager | William Frank |
 | company press representative | Ray Henderson |
 | producer | Lee Shubert |
@@ -473,6 +517,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Ed A McHugh |
 | stage manager | Ed A McHugh |
 
 ## Orchestra
@@ -483,6 +528,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Julia Peterkin |
+| Writer | Daniel Reed |
 | playwright | Daniel Reed |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -504,7 +551,6 @@ Scarlet Sister Mary is set among the Gullah people of the Low Country in South C
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

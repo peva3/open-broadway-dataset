@@ -13,13 +13,13 @@ dates:
   opening: "2016-06-06"
   closing: "2016-09-04"
 counts:
-  previews: null
-  performances: 0
+  previews: 10
+  performances: 98
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2016-06-06"
       end: "2016-09-04"
@@ -37,12 +37,36 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Michael"
+      performer: "David Josefsberg"
+      person_id: "21896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabriel"
+      performer: "James Gleason"
+      person_id: "51565"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby"
+      performer: "Peter Husmann"
+      person_id: "pbp-peterhusmann"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Director"
       name: "Joe Mantello"
       person_id: "56401"
     - department: "design"
@@ -65,6 +89,54 @@ people:
       role: "scenic designer"
       name: "Scott Pask"
       person_id: "99036"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Projection Design"
+      name: "Peter Nigrini"
+      person_id: "89359"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Associate Projections Designer"
+      name: "Christopher Ash"
+      person_id: "18004"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Shannon Slaton"
+      person_id: "99500"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jacob A Climer"
+      person_id: "50861"
+    - department: "design"
+      role: "Associate Special Effects Designer"
+      name: "Megan Lang"
+      person_id: "pbp-meganlang"
   producers:
     - role: "executive producer"
       name: "Ltd. 101 Productions"
@@ -72,7 +144,73 @@ people:
     - role: "producer"
       name: "Adam Zotovich"
       person_id: "841"
-  crew: []
+    - role: "Executive Producer"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Producer"
+      name: "Jeffrey Finn"
+      person_id: "54293"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Roy Putrino"
+      person_id: "pbp-royputrino"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Grove Entertainment"
+      person_id: "pbp-groveentertainment"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - role: "Producer"
+      name: "Adam Zotovich"
+      person_id: "841"
+    - role: "Producer"
+      name: "Marco Gomez"
+      person_id: "72203"
+    - role: "Producer"
+      name: "Jay and Cindy Gutterman"
+      person_id: "pbp-jayandcindygutterman"
+    - role: "Producer"
+      name: "Jamie Kaye-Phillips"
+      person_id: "pbp-jamiekayephillips"
+    - role: "Producer"
+      name: "Larry Magid"
+      person_id: "pbp-larrymagid"
+    - role: "Producer"
+      name: "Douglas L. Meyer"
+      person_id: "pbp-douglaslmeyer"
+    - role: "Producer"
+      name: "James D Stern"
+      person_id: "51385"
+    - role: "Producer"
+      name: "Jamie deRoy/Adam Roebuck"
+      person_id: "pbp-jamiederoyadamroebuck"
+    - role: "Producer"
+      name: "Marc David Levine/Lauren Stein"
+      person_id: "pbp-marcdavidlevinelaurenstein"
+    - role: "Producer"
+      name: "John Frost/Suzanne Jones"
+      person_id: "pbp-johnfrostsuzannejones"
+    - role: "Producer"
+      name: "The Denver Center for the Performing Arts"
+      person_id: "pbp-thedenvercenterfortheperformingarts"
+    - role: "Assistant Producer"
+      name: "Valerie Novakoff"
+      person_id: "106619"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "Stage Manager"
+      name: "Kelly Levy"
+      person_id: "pbp-kellylevy"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -186,11 +324,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -215,7 +350,7 @@ sources:
 
 # An Act of God
 
-*Revival play · opened 06 June 2016 at the Booth Theatre (Broadway), New York*
+*Revival play · opened 06 June 2016 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -227,11 +362,12 @@ An Act of God is a play by David Javerbaum. The stage play is adapted from Javer
 | --- | --- |
 | Opened | 2016-06-06 |
 | Previewed from | 2016-05-28 |
+| Previews | 10 |
 | Closed | 2016-09-04 |
-| Performances | unknown |
+| Performances | 98 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -242,13 +378,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Gabriel | James Gleason |
 | God | Sean Hayes |
+| Michael | David Josefsberg |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | Peter Husmann | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -258,12 +402,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joe Mantello |
 | director | Joe Mantello |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Jacob A Climer |
+| Associate Costume Designer | Sarah Laux |
+| Associate Lighting Designer | Craig Stelzenmuller |
+| Associate Projections Designer | Christopher Ash |
+| Associate Scenic Designer | Frank McCullough |
+| Associate Sound Designer | Shannon Slaton |
+| Associate Special Effects Designer | Megan Lang |
+| Costume Design | David Zinn |
+| Lighting Design | Hugh Vanstone |
+| Projection Design | Peter Nigrini |
+| Scenic Design | Scott Pask |
+| Sound Design | Fitz Patton |
 | costume designer | David Zinn |
 | lighting designer | Hugh Vanstone |
 | projection designer | Peter Nigrini |
@@ -274,12 +431,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Producer | Valerie Novakoff |
+| Associate General Manager | Ron Gubin |
+| Casting | Caparelliotis Casting |
+| Company Manager | Lizbeth Cone |
+| Executive Producer | 101 Productions, Ltd. |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Colgan McNeil, Jessica Johnson, Matt Polk |
+| Producer | Adam Zotovich, Bob Boyett, Caiola Productions, Douglas L. Meyer, Grove Entertainment, James D Stern, Jamie Kaye-Phillips, Jamie deRoy/Adam Roebuck, Jay and Cindy Gutterman, Jeffrey Finn, John Frost/Suzanne Jones, Larry Magid, Marc David Levine/Lauren Stein, Marco Gomez, Richard Winkler, Roy Putrino, The Denver Center for the Performing Arts, The Shubert Organization |
 | executive producer | Ltd. 101 Productions |
 | producer | Adam Zotovich |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Barclay Stiff |
+| Stage Manager | Kelly Levy |
 
 ## Orchestra
 
@@ -292,6 +461,13 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | 101 Productions, Ltd. |
+| Illusion Consultant | Paul Kieve |
+| Music | Adam Schlesinger |
+| Playwright | David Javerbaum |
+| Production Photographer | Capture Imaging, Jeremy Daniel Photography, Jim Cox, Ryan Miller |
+| Special Effects | Gregory Meeh |
+| Technical Supervisor | Aurora Productions |
 | writer | David Javerbaum |
 
 ## Box Office
@@ -325,14 +501,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1968-01-23"
   opening: "1968-02-07"
   closing: "1969-02-15"
 counts:
-  previews: null
+  previews: 9
   performances: 429
   intermissions: 0
 runtime_minutes: null
@@ -79,7 +79,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "David Burns"
+      person_id: "21575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Albert Salmi"
+      person_id: "2231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shepperd Strudwick"
+      person_id: "99756"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Esther Franz"
+      performer: "Joan Copeland"
+      person_id: "55873"
+      covers: null
+      start: null
+      end: null
+    - character: "Victor Franz"
+      performer: "Eugene Roche"
+      person_id: "32428"
+      covers: null
+      start: null
+      end: null
+    - character: "Walter Franz"
+      performer: "Paul Sparer"
+      person_id: "88007"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,12 +126,32 @@ people:
       role: "director"
       name: "Ulu Grosbard"
       person_id: "106405"
+    - department: "direction"
+      role: "Director"
+      name: "Ulu Grosbard"
+      person_id: "106405"
+    - department: "direction"
+      role: "Morosco Theatre Managing Director"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
     - department: "design"
       role: "lighting designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Lighting Design"
       name: "Paul Morrison"
       person_id: "87854"
   producers:
@@ -105,11 +164,20 @@ people:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
   crew:
     - role: "production stage manager"
       name: "Del Hughes"
       person_id: "22821"
     - role: "stage manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+    - role: "Production Stage Manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "Stage Manager"
       name: "Howard Fischer"
       person_id: "47406"
   orchestra: []
@@ -173,11 +241,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -215,7 +280,8 @@ Miller stated that he wrote the play as a response to the Vietnam War and the "a
 | Field | Value |
 | --- | --- |
 | Opened | 1968-02-07 |
-| Previewed from | — |
+| Previewed from | 1968-01-23 |
+| Previews | 9 |
 | Closed | 1969-02-15 |
 | Performances | 429 |
 | Intermissions | 0 |
@@ -234,6 +300,9 @@ No pre-Broadway engagement recorded.
 | Esther Franz | Joan Copeland |
 | Esther Franz | Kate Reid |
 | Gregory Solomon | Harold Gary |
+| Unnamed role | David Burns |
+| Unnamed role | Albert Salmi |
+| Unnamed role | Shepperd Strudwick |
 | Victor Franz | Eugene Roche |
 | Victor Franz | Pat Hingle |
 | Walter Franz | Arthur Kennedy |
@@ -243,7 +312,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Esther Franz | Joan Copeland | Understudy/Swing |
+| Victor Franz | Eugene Roche | Understudy/Swing |
+| Walter Franz | Paul Sparer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -253,12 +330,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ulu Grosbard |
+| Morosco Theatre Managing Director | Louis A Lotito |
 | director | Ulu Grosbard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Boris Aronson |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Boris Aronson |
 | lighting designer | Paul Morrison |
 | scenic designer | Boris Aronson |
 
@@ -266,6 +348,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Casting | Terry Fay |
+| General Manager | Oscar E Olesen |
+| General Press Representative | James D Proctor |
+| Press Representative | David Roggensack |
+| Producer | Robert Whitehead |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producer | Malcolm Wells |
 | casting | Terry Fay |
@@ -279,6 +367,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Del Hughes |
+| Stage Manager | Howard Fischer |
 | production stage manager | Del Hughes |
 | stage manager | Howard Fischer |
 
@@ -290,6 +380,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Robert W Dowling |
+| Writer | Arthur Miller |
 | playwright | Arthur Miller |
 | production assistant | Doris Blum |
 | production assistant to mr. miller | Eda Zahl |
@@ -320,15 +412,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

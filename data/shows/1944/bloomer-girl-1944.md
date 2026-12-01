@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1944-10-05"
       end: "1946-04-27"
@@ -436,6 +436,174 @@ people:
       start: null
       end: null
       note: null
+    - character: "Evelina"
+      performer: "Celeste Holm"
+      person_id: "15706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Claire Stevens"
+      person_id: "18414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gloria Tromara"
+      person_id: "41147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matilda Strazza"
+      person_id: "76542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harriet Hall"
+      person_id: "43540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Feodore Tedick"
+      person_id: "33656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dick Smart"
+      person_id: "23524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ebenezer Mimms"
+      performer: "Joe E Marks"
+      person_id: "56309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hiram Crump"
+      performer: "Dan Gallagher"
+      person_id: "pbp-dangallagher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Janie Janvier"
+      person_id: "53015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lydia"
+      performer: "Claudia Jordan"
+      person_id: "18847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joshua Dingle"
+      performer: "Robert Lyon"
+      person_id: "94463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Murphy"
+      person_id: "9262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phoebe"
+      performer: "Carol MacFarlane"
+      person_id: "14778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Arlene Anderson"
+      person_id: "6561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dorothy Jarnac"
+      person_id: "25167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marcella Howard"
+      person_id: "72113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Holly Harris"
+      person_id: "47148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Deputy; State Official"
+      performer: "John Byrd"
+      person_id: "57009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Terry Saunders"
+      person_id: "103582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Olive Reeves Smith"
+      person_id: "85913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Deputy; Vocal Ensemble"
+      performer: "Joseph Florestano"
+      person_id: "59593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Henry Roberts"
+      person_id: "pbp-henryroberts"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Deputy; Vocal Ensemble"
+      performer: "Ralph Sassano"
+      person_id: "91173"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -456,6 +624,18 @@ people:
       role: "orchestrator"
       name: "Russell Bennett"
       person_id: "96925"
+    - department: "music"
+      role: "Musical Director"
+      name: "Leon Leonardi"
+      person_id: "66235"
+    - department: "music"
+      role: "Musical Director"
+      name: "Frank Cork"
+      person_id: "35329"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -472,6 +652,14 @@ people:
       role: "director (book direction)"
       name: "William Schorr"
       person_id: "111463"
+    - department: "direction"
+      role: "Staging"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Agnes de+Mille"
+      person_id: "1397"
     - department: "design"
       role: "assistant costume designer"
       name: "John Birchenall"
@@ -484,6 +672,22 @@ people:
       role: "costume designer"
       name: "Miles White"
       person_id: "79944"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "John Birchenall"
+      person_id: "56910"
   producers:
     - role: "producer"
       name: "John C Wilson"
@@ -491,6 +695,9 @@ people:
     - role: "producer (in association with)"
       name: "Nat Goldstone"
       person_id: "83722"
+    - role: "Producer"
+      name: "John C Wilson"
+      person_id: "57054"
   crew:
     - role: "assistant stage manager"
       name: "Ralph Sassano"
@@ -498,8 +705,37 @@ people:
     - role: "stage manager"
       name: "Robert Calley"
       person_id: "93844"
+    - role: "Stage Manager"
+      name: "Robert Calley"
+      person_id: "93844"
+    - role: "Assistant Stage Manager"
+      name: "Ralph Sassano"
+      person_id: "91173"
+    - role: "Assistant Stage Manager"
+      name: "Richard Haas"
+      person_id: "92786"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "David Lober"
+      person_id: "22000"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Alan Gilbert"
+      person_id: "1823"
+      character: "Vocal Ensemble"
+    - role: "Replacement Performer"
+      name: "Evelyn Keller"
+      person_id: "32916"
+      character: "Vocal Ensemble"
+    - role: "Replacement Performer"
+      name: "Matilda Strazza"
+      person_id: "76542"
+      character: "Vocal Ensemble"
+    - role: "Replacement Performer"
+      name: "Frances Gayer"
+      person_id: "pbp-francesgayer"
+      character: "Vocal Ensemble"
 box_office:
   source: null
   first_week: null
@@ -557,7 +793,7 @@ sources:
 
 # Bloomer Girl
 
-*Original musical · opened 05 October 1944 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 05 October 1944 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -570,11 +806,12 @@ A television version of the musical was shown in 1956.
 | --- | --- |
 | Opened | 1944-10-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-04-27 |
 | Performances | 654 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -585,8 +822,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Deputy; State Official | John Byrd |
 | 2nd Deputy | Joseph Florestano |
+| 2nd Deputy; Vocal Ensemble | Joseph Florestano |
 | 3rd Deputy | Ralph Sassano |
+| 3rd Deputy; Vocal Ensemble | Ralph Sassano |
 | Alexander | Richard Huey |
 | Augustus | Hubert Dilworth |
 | Betty | Eleanor Winter |
@@ -612,27 +852,47 @@ No pre-Broadway engagement recorded.
 | Dancer | Phyllis Gehrig |
 | Delia | Nancy Douglass |
 | Dolly | Margaret Douglass |
+| Ebenezer Mimms | Joe E Marks |
 | Ebenezer Mimms (A Son-in-Law) | Joe E Marks |
 | Evalina | Celeste Holm |
+| Evelina | Celeste Holm |
 | Governor Newton | Butler Hixon |
 | Gus | John Call |
 | Hamilton Calhoun | Blaine Cordner |
 | Herman Brasher | William Bender |
 | Hetty | Arlene Anderson |
+| Hiram Crump | Dan Gallagher |
 | Hirum Crump (A Son-in-Law) | "ii" Dan Gallagher |
 | Horatio | Matt Briggs |
 | Jeff Calhoun | David Brooks |
+| Joshua Dingle | Robert Lyon |
 | Joshua Dingle (A Son-in-Law) | Robert Lyon |
 | Julia | Toni Hart |
+| Lydia | Claudia Jordan |
 | Lydia (Applegate Daughter) | Claudia Jordan |
 | Octavia | Pamela Randell |
 | Paula | Lee Barrie |
+| Phoebe | Carol MacFarlane |
 | Phoebe (Applegate Daughter) | Carol MacFarlane |
 | Pompey | Dooley Wilson |
 | Prudence | Eleanor Jones |
 | Serena | Mabel Taliaferro |
 | Sheriff Quimby | Charles Howard |
 | State Official | John Byrd |
+| Unnamed role | Terry Saunders |
+| Unnamed role | Claire Stevens |
+| Unnamed role | Dick Smart |
+| Unnamed role | Dorothy Jarnac |
+| Unnamed role | Feodore Tedick |
+| Unnamed role | Gloria Tromara |
+| Unnamed role | Harriet Hall |
+| Unnamed role | Holly Harris |
+| Unnamed role | Janie Janvier |
+| Unnamed role | Arlene Anderson |
+| Unnamed role | Marcella Howard |
+| Unnamed role | Matilda Strazza |
+| Unnamed role | Olive Reeves Smith |
+| Unnamed role | Ben Murphy |
 | Vocal Ensemble | Adele Lulince |
 | Vocal Ensemble | Brian Otis |
 | Vocal Ensemble | Byron Milligan |
@@ -642,6 +902,7 @@ No pre-Broadway engagement recorded.
 | Vocal Ensemble | Florence Berline |
 | Vocal Ensemble | Gloria Tromara |
 | Vocal Ensemble | Harriet Hall |
+| Vocal Ensemble | Henry Roberts |
 | Wilfred Thrush | Vaughn Trinnier |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -650,10 +911,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | David Lober | Replacement Performer |
+| Vocal Ensemble | Alan Gilbert | Replacement Performer |
+| Vocal Ensemble | Evelyn Keller | Replacement Performer |
+| Vocal Ensemble | Matilda Strazza | Replacement Performer |
+| Vocal Ensemble | Frances Gayer | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Frank Cork, Leon Leonardi |
+| Orchestrator | Robert Russell Bennett |
 | composer | Harold Arlen |
 | lyricist | EY Harburg |
 | musical director | Leon Leonardi |
@@ -663,6 +936,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Agnes de+Mille |
+| Staging | EY Harburg |
 | choreographer | Agnes De Mille |
 | director | E Y Harburg |
 | director (book direction) | William Schorr |
@@ -672,6 +947,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | John Birchenall |
+| Costume Design | Miles White |
+| Lighting Design | Lemuel Ayers |
+| Scenic Design | Lemuel Ayers |
 | assistant costume designer | John Birchenall |
 | costume designer | Miles White |
 | scenic designer | Lemuel Ayers |
@@ -680,6 +959,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | William Liebling |
+| Company Manager | James Troup |
+| General Manager | C Edwin Knill |
+| Press Representative | David Tebet, Willard Keefe |
+| Producer | John C Wilson |
 | casting | William Liebling |
 | company manager | James Troup |
 | general manager | C Edwin Knill |
@@ -691,6 +975,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ralph Sassano, Richard Haas |
+| Stage Manager | Robert Calley |
 | assistant stage manager | Ralph Sassano |
 | stage manager | Robert Calley |
 
@@ -702,6 +988,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Play | Dan James, Lilith James |
+| Book | Fred Saidy, S M Herzig |
+| Direction of Book | William Schorr |
+| Lyrics | EY Harburg |
+| Music | Harold Arlen |
+| Produced in Association With | Nat Goldstone |
+| Production Supervisor | Martin Manulis |
 | bookwriter | Fred Saidy |
 | production supervisor | Martin Manulis |
 | source material (based on play) | Lilith James |

@@ -93,16 +93,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Reverend John Williams"
+      performer: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
     - department: "design"
       role: "costume designer"
       name: "Mordi Gassner"
       person_id: "81782"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mordi Gassner"
+      person_id: "81782"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mordi Gassner"
+      person_id: "81782"
   producers:
     - role: "producer"
+      name: "John Gassner"
+      person_id: "57536"
+    - role: "Producer"
+      name: "David Dietz"
+      person_id: "pbp-daviddietz"
+    - role: "Producer"
       name: "John Gassner"
       person_id: "57536"
   crew: []
@@ -170,6 +195,7 @@ sources:
 | --- | --- |
 | Opened | 1948-10-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-10-30 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -193,6 +219,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Resurrection Jones | Gwyneth Hughes |
 | Owain Flatfish | Clarence Derwent |
 | Scraggy Evan | Gwilym Williams |
+| The Reverend John Williams | Eddie Dowling |
 | Timothy Ysgairnolwen | Paul Anderson |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -201,24 +228,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Eddie Dowling |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mordi Gassner |
+| Scenic Design | Mordi Gassner |
 | costume designer | Mordi Gassner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | David Dietz, John Gassner |
 | producer | John Gassner |
 
 ## Stage Crew
@@ -233,6 +269,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Richard Hughes |
 | playwright | Richard Hughes |
 
 ## Box Office

@@ -13,13 +13,13 @@ dates:
   opening: "1969-03-13"
   closing: "1969-03-15"
 counts:
-  previews: null
+  previews: 13
   performances: 4
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1969-03-13"
       end: "1969-03-15"
@@ -51,12 +51,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Stanley Pollack"
+      performer: "Al Freeman Jr."
+      person_id: "1579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kgaravu"
+      performer: "Morgan Freeman"
+      person_id: "81792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Via Hillman"
+      performer: "Paula Kelly"
+      person_id: "88143"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Via Hillman"
+      performer: "Susan Taylor"
+      person_id: "102206"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Edward Parone"
+      person_id: "28195"
+    - department: "direction"
+      role: "Director"
       name: "Edward Parone"
       person_id: "28195"
     - department: "design"
@@ -67,6 +98,14 @@ people:
       role: "scenic designer"
       name: "Rouben Ter Arutunian"
       person_id: "96433"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Hale Matthews"
@@ -74,10 +113,22 @@ people:
     - role: "associate producer"
       name: "Terry Fay"
       person_id: "103537"
+    - role: "Producer"
+      name: "Hale Matthews"
+      person_id: "42960"
+    - role: "Associate Producer"
+      name: "Terry Fay"
+      person_id: "103537"
   crew:
     - role: "production stage manager"
       name: "Charlie Gray"
       person_id: "17214"
+    - role: "Production Stage Manager"
+      name: "Charles Gray"
+      person_id: "16370"
+    - role: "Production Stage Manager"
+      name: "Joe Calvan"
+      person_id: "56263"
   orchestra: []
   replacements: []
 box_office:
@@ -109,12 +160,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -133,7 +182,7 @@ sources:
 
 # The Dozens
 
-*Original play · opened 13 March 1969 at the Booth Theatre (Broadway), New York*
+*Original play · opened 13 March 1969 at the Booth Theatre, New York*
 
 ## Run
 
@@ -141,11 +190,12 @@ sources:
 | --- | --- |
 | Opened | 1969-03-13 |
 | Previewed from | — |
+| Previews | 13 |
 | Closed | 1969-03-15 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -156,15 +206,24 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Kgaravu | Morgan Freeman |
 | Performer | Al Freeman Jr. |
 | Performer | Morgan Freeman |
 | Performer | Paula Kelly |
+| Stanley Pollack | Al Freeman Jr. |
+| Via Hillman | Paula Kelly |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Via Hillman | Susan Taylor | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -174,12 +233,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Parone |
 | director | Edward Parone |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Rouben Ter Arutunian |
 | lighting designer | Martin Aronstein |
 | scenic designer | Rouben Ter Arutunian |
 
@@ -187,6 +249,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Terry Fay |
+| Press Representative | Frank Goodman |
+| Producer | Hale Matthews |
 | associate producer | Terry Fay |
 | press representative | Frank Goodman |
 | producer | Hale Matthews |
@@ -195,6 +260,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Charles Gray, Joe Calvan |
 | production stage manager | Charlie Gray |
 
 ## Orchestra
@@ -205,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Laird Koenig |
 | playwright | Laird Koenig |
 
 ## Box Office
@@ -226,7 +293,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -234,7 +300,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

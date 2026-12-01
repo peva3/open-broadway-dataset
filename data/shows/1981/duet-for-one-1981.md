@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-12-07"
   opening: "1981-12-17"
   closing: "1982-01-02"
 counts:
-  previews: null
+  previews: 11
   performances: 20
   intermissions: 0
 runtime_minutes: null
@@ -58,7 +58,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Dr. Alfred Feldman"
+      performer: "Ron Randell"
+      person_id: "95677"
+      covers: null
+      start: null
+      end: null
+    - character: "Stephanie Abrahams"
+      performer: "Christine Rose"
+      person_id: "17970"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -74,6 +86,18 @@ people:
       role: "director"
       name: "William Friedkin"
       person_id: "110643"
+    - department: "direction"
+      role: "Director"
+      name: "William Friedkin"
+      person_id: "110643"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Marilyn Szatmary"
+      person_id: "73884"
     - department: "design"
       role: "lighting designer"
       name: "Dennis Parichy"
@@ -94,10 +118,48 @@ people:
       role: "sound designer"
       name: "Thomas Morse"
       person_id: "104668"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Hair Design"
+      name: "John D Quaglia"
+      person_id: "57215"
   producers:
     - role: "producer"
       name: "Tommy Valando"
       person_id: "105773"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Ray Cooney"
+      person_id: "91493"
+    - role: "Producer"
+      name: "Wayne M Rogers"
+      person_id: "109608"
+    - role: "Producer"
+      name: "Ron Dante"
+      person_id: "95611"
+    - role: "Producer"
+      name: "Tommy Valando"
+      person_id: "105773"
+    - role: "Producer"
+      name: "Warner Theatre Productions, Inc."
+      person_id: "pbp-warnertheatreproductionsinc"
   crew:
     - role: "stage manager"
       name: "Cathy B Blaser"
@@ -105,6 +167,12 @@ people:
     - role: "production stage manager"
       name: "Charles Blackwell"
       person_id: "15985"
+    - role: "Production Stage Manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "Stage Manager"
+      name: "Cathy B Blaser"
+      person_id: "15512"
   orchestra: []
   replacements: []
 box_office:
@@ -136,11 +204,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -174,7 +239,8 @@ Duet for One is a 1986 British drama film adapted from the play, a two-hander by
 | Field | Value |
 | --- | --- |
 | Opened | 1981-12-17 |
-| Previewed from | — |
+| Previewed from | 1981-12-07 |
+| Previews | 11 |
 | Closed | 1982-01-02 |
 | Performances | 20 |
 | Intermissions | 0 |
@@ -199,7 +265,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Alfred Feldman | Ron Randell | Understudy/Swing |
+| Stephanie Abrahams | Christine Rose | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -209,6 +282,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Marilyn Szatmary |
+| Director | William Friedkin |
+| Technical Director | Arthur P Siccardi |
 | casting director | Marilyn Szatmary |
 | director | William Friedkin |
 | technical director | Arthur Siccardi |
@@ -217,6 +293,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Hair Design | John D Quaglia |
+| Lighting Design | Dennis Parichy |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Thomas Morse |
 | costume designer | Jane Greenwood |
 | hair designer | John D Quaglia |
 | lighting designer | Dennis Parichy |
@@ -227,6 +308,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| General Manager | Jose Véga |
+| General Press Representative | Bill Evans &amp; Associates |
+| Producer | Emanuel Azenberg, Ray Cooney, Ron Dante, Tommy Valando, Warner Theatre Productions, Inc., Wayne M Rogers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Jose Véga |
 | general press representative | Bill Evans +Associates |
@@ -236,6 +321,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Charles Blackwell |
+| Stage Manager | Cathy B Blaser |
 | production stage manager | Charles Blackwell |
 | stage manager | Cathy B Blaser |
 
@@ -247,6 +334,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Originally Produced by Ray Cooney, Ian Albery & J.F.H. Jay at | Bush Theatre |
+| Writer | Tom Kempinski |
 | playwright | Tom Kempinski |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -268,15 +357,13 @@ Stephanie Anderson, a world-famous violinist, becomes unable to play because of 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

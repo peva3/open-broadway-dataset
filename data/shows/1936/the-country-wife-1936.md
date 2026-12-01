@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-12-01"
-  closing: null
+  closing: "1937-02-13"
 counts:
   previews: null
   performances: 89
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1936-12-01"
-      end: null
+      end: "1937-02-13"
       note: null
   pre_broadway:
     flagged: false
@@ -240,6 +240,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "My Lady Fidget"
+      performer: "Irene Brown"
+      person_id: "48401"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -248,14 +255,28 @@ people:
       role: "director (staging)"
       name: "Gilbert Miller"
       person_id: "40491"
+    - department: "direction"
+      role: "Staging"
+      name: "Gilbert Miller"
+      person_id: "40491"
     - department: "design"
       role: "scenic designer"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Scenic Design"
       name: "Oliver Messel"
       person_id: "85981"
   producers:
     - role: "producer (in association with)"
       name: "\"i\" Helen Hayes"
       person_id: "45267"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Associated Producer"
+      name: "Helen Hayes"
+      person_id: "pbp-helenhayes"
   crew: []
   orchestra: []
   replacements: []
@@ -291,7 +312,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -333,12 +353,13 @@ The scandalous trick and the frank language have for much of the …
 | --- | --- |
 | Opened | 1936-12-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-02-13 |
 | Performances | 89 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -374,6 +395,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Dainty Fidget | Edith Atwater |
 | Mrs. Margery Pinchwife | Ruth Gordon |
 | Mrs. Squeamish | Helena Pickard |
+| My Lady Fidget | Irene Brown |
 | My Lady Fidget | Irene Browne |
 | Old Lady Squeamish | Violet Besson |
 | Parson | Louis Dayton |
@@ -385,6 +407,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -393,18 +419,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gilbert Miller |
 | director (staging) | Gilbert Miller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Oliver Messel |
 | scenic designer | Oliver Messel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Helen Hayes |
+| Producer | Gilbert Miller |
 | producer (in association with) | "i" Helen Hayes |
 
 ## Stage Crew
@@ -419,6 +449,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Wycherley |
 | playwright | William Wycherley |
 
 ## Box Office
@@ -439,7 +470,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

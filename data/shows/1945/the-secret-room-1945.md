@@ -108,12 +108,24 @@ people:
       role: "director"
       name: "Moss Hart"
       person_id: "81986"
+    - department: "direction"
+      role: "Director"
+      name: "Moss Hart"
+      person_id: "81986"
     - department: "design"
       role: "scenic designer"
       name: "Carolyn Hancock"
       person_id: "15016"
     - department: "design"
       role: "lighting designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Carolyn Hancock"
+      person_id: "15016"
+    - department: "design"
+      role: "Lighting Design"
       name: "Frederick Fox"
       person_id: "36919"
   producers:
@@ -123,6 +135,12 @@ people:
     - role: "producer"
       name: "Joseph M Hyman"
       person_id: "59794"
+    - role: "Producer"
+      name: "Joseph M Hyman"
+      person_id: "59794"
+    - role: "Producer"
+      name: "Bernard Hart"
+      person_id: "9612"
   crew: []
   orchestra: []
   replacements: []
@@ -188,6 +206,7 @@ sources:
 | --- | --- |
 | Opened | 1945-11-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-11-24 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -220,6 +239,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -228,12 +251,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Moss Hart |
 | director | Moss Hart |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Carolyn Hancock |
 | lighting designer | Frederick Fox |
 | scenic designer | Carolyn Hancock |
 
@@ -241,6 +267,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Bernard Hart, Joseph M Hyman |
 | producer | Joseph M Hyman |
 | producer (in association with) | Haila Stoddard |
 
@@ -256,6 +283,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | Haila Stoddard |
+| Writer | Robert Turney |
 | playwright | Robert Turney |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-01-26"
-  closing: null
+  closing: "1932-02-27"
 counts:
   previews: null
   performances: 39
@@ -22,7 +22,7 @@ venues:
     - name: "Belmont Theatre"
       city: "New York"
       start: "1932-01-26"
-      end: null
+      end: "1932-02-27"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mike Mulligan"
+      performer: "Jack Williams"
+      person_id: "90513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,8 +164,15 @@ people:
       role: "director"
       name: "Lew Levenson"
       person_id: "66956"
+    - department: "direction"
+      role: "Director"
+      name: "Lew Levenson"
+      person_id: "66956"
   producers:
     - role: "producer"
+      name: "Charles Rowe"
+      person_id: "16919"
+    - role: "Producer"
       name: "Charles Rowe"
       person_id: "16919"
   crew: []
@@ -196,7 +210,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -234,12 +247,13 @@ East of Broadway is a 1924 American silent comedy film directed by William K. Ho
 | --- | --- |
 | Opened | 1932-01-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-02-27 |
 | Performances | 39 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belmont Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -259,6 +273,7 @@ No pre-Broadway engagement recorded.
 | Lora McDonald | Paula Bauersmith |
 | McWhite | Teddy Hart |
 | Mike Mulligan | Jack Williams |
+| Mike Mulligan | Jack Williams |
 | Mrs. Soloman | Maude Elliott |
 | Old Man | Edward Murray |
 | Old Man | JK Brown |
@@ -273,6 +288,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -281,6 +300,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lew Levenson |
 | director | Lew Levenson |
 
 ## Design
@@ -291,6 +311,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Rowe |
 | producer | Charles Rowe |
 
 ## Stage Crew
@@ -305,6 +326,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles Wagenheim, T. Reginald Arkell |
 | playwright | Charles Wagenheim |
 
 ## Box Office
@@ -325,7 +347,6 @@ As described in a review in a film magazine, Peter Mullaney, a typical boy of th
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

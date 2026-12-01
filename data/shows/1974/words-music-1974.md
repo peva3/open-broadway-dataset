@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-04-12"
   opening: "1974-04-16"
   closing: "1974-08-03"
 counts:
-  previews: null
+  previews: 11
   performances: 127
   intermissions: 1
 runtime_minutes: null
@@ -51,12 +51,64 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Sammy Cahn"
+      person_id: "98270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kelly Garrett"
+      person_id: "63084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shirley Lemmon"
+      person_id: "pbp-shirleylemmon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonathan Peck"
+      person_id: "59175"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby"
+      performer: "Christine Andreas"
+      person_id: "17886"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby"
+      performer: "William James"
+      person_id: "110947"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Sammy Cahn"
+      person_id: "98270"
+    - department: "music"
+      role: "Musical Director"
+      name: "Richard Leonard"
+      person_id: "92915"
     - department: "direction"
       role: "director"
+      name: "Jerry Adler"
+      person_id: "54877"
+    - department: "direction"
+      role: "Director"
       name: "Jerry Adler"
       person_id: "54877"
     - department: "design"
@@ -67,6 +119,14 @@ people:
       role: "scenic designer"
       name: "Robert Randolph"
       person_id: "94704"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -74,8 +134,14 @@ people:
     - role: "producer (in association with)"
       name: "Harvey Granat"
       person_id: "44567"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
   crew:
     - role: "production stage manager"
+      name: "Murray Gitlin"
+      person_id: "83035"
+    - role: "Production Stage Manager"
       name: "Murray Gitlin"
       person_id: "83035"
   orchestra: []
@@ -109,12 +175,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -140,7 +203,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1974-04-16 |
-| Previewed from | — |
+| Previewed from | 1974-04-12 |
+| Previews | 11 |
 | Closed | 1974-08-03 |
 | Performances | 127 |
 | Intermissions | 1 |
@@ -159,27 +223,43 @@ No pre-Broadway engagement recorded.
 | Performer | Christine Andreas |
 | Performer | Kelly Garrett |
 | Performer | Sammy Cahn |
+| Unnamed role | Jonathan Peck |
+| Unnamed role | Kelly Garrett |
+| Unnamed role | Sammy Cahn |
+| Unnamed role | Shirley Lemmon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | William James | Understudy/Swing |
+| Standby | Christine Andreas | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Richard Leonard, Sammy Cahn |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Jerry Adler |
 | director | Jerry Adler |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | Robert Randolph |
 | lighting designer | Marc B Weiss |
 | scenic designer | Robert Randolph |
 
@@ -187,6 +267,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | David Powers, William Schelble |
+| Producer | Alexander H Cohen |
 | producer | Alexander H Cohen |
 | producer (in association with) | Harvey Granat |
 
@@ -194,6 +276,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Murray Gitlin |
 | production stage manager | Murray Gitlin |
 
 ## Orchestra
@@ -204,6 +287,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Sammy Cahn |
+| Lyrics | Sammy Cahn |
+| Produced in association with | Harvey Granat |
 | bookwriter | Sammy Cahn |
 
 ## Box Office
@@ -224,8 +310,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -233,7 +317,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

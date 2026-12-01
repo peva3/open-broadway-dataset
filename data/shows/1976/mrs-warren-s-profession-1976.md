@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-02-06"
   opening: "1976-02-18"
   closing: "1976-04-04"
 counts:
-  previews: null
+  previews: 14
   performances: 55
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1976-02-18"
       end: "1976-04-04"
@@ -100,7 +100,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Reverend Samuel Gardner; Sir George Crofts"
+      performer: "John Carpenter"
+      person_id: "57085"
+      covers: null
+      start: null
+      end: null
+    - character: "Vivie Warren"
+      performer: "Donna Isaacson"
+      person_id: "24451"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Praed"
+      performer: "Edmund Lyndeck"
+      person_id: "27326"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Gardner"
+      performer: "John Schak"
+      person_id: "58509"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -112,6 +136,10 @@ people:
       role: "assistant to the director"
       name: "John Seidman"
       person_id: "58529"
+    - department: "direction"
+      role: "Director"
+      name: "Gerald Freedman"
+      person_id: "39870"
     - department: "design"
       role: "scenic designer"
       name: "David Mitchell"
@@ -128,11 +156,33 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "associate producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
+    - role: "Associate Producer"
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
@@ -145,6 +195,15 @@ people:
     - role: "production stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
+    - role: "NYSF Production Manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "Production Stage Manager"
+      name: "Mary Porter Hall"
+      person_id: "76188"
+    - role: "Assistant Stage Manager"
+      name: "John Beven"
+      person_id: "56904"
   orchestra: []
   replacements: []
 box_office:
@@ -206,11 +265,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -235,7 +291,7 @@ sources:
 
 # Mrs. Warren's Profession
 
-*Revival play · opened 18 February 1976 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 18 February 1976 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -246,12 +302,13 @@ Mrs Warren's Profession is a 1893 play by George Bernard Shaw, first performed i
 | Field | Value |
 | --- | --- |
 | Opened | 1976-02-18 |
-| Previewed from | — |
+| Previewed from | 1976-02-06 |
+| Previews | 14 |
 | Closed | 1976-04-04 |
 | Performances | 55 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -277,7 +334,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Frank Gardner | John Schak | Understudy/Swing |
+| Mr. Praed | Edmund Lyndeck | Understudy/Swing |
+| Reverend Samuel Gardner; Sir George Crofts | John Carpenter | Understudy/Swing |
+| Vivie Warren | Donna Isaacson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -287,6 +353,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gerald Freedman |
 | assistant to the director | John Seidman |
 | director | Gerald Freedman |
 
@@ -294,6 +361,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | J Roy Helland |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | David Mitchell |
 | costume designer | Theoni V Aldredge |
 | hair designer | J Roy Helland |
 | lighting designer | Martin Aronstein |
@@ -303,6 +374,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Bernard Gersten |
+| NYSF Casting | Rosemarie Tichler |
+| NYSF General Manager | Robert Kamlot |
+| NYSF General Press Representative | Merle Debuskey |
+| Producer | New York Shakespeare Festival |
 | associate producer | Bernard Gersten |
 | nysf casting | Rosemarie Tichler |
 | nysf general manager | Robert Kamlot |
@@ -313,6 +389,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Beven |
+| NYSF Production Manager | Andrew Mihok |
+| Production Stage Manager | Mary Porter Hall |
 | assistant stage manager | John Beven |
 | nysf production manager | Andrew Mihok |
 | production stage manager | Mary Porter Hall |
@@ -325,6 +404,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 
 ## Box Office
@@ -354,14 +434,12 @@ However, her opinion changes when Vivie discovers that her mother continues to o
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

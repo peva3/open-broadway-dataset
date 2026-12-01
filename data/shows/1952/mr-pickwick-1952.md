@@ -191,6 +191,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Joe; Twinkey"
+      performer: "C K Alexander"
+      person_id: "13772"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,14 +206,25 @@ people:
       role: "director (staging)"
       name: "John Burrell"
       person_id: "57000"
+    - department: "direction"
+      role: "Director"
+      name: "John Burrell"
+      person_id: "57000"
     - department: "design"
       role: "production designer"
+      name: "Kathleen Ankers"
+      person_id: "62435"
+    - department: "design"
+      role: "Production Designer"
       name: "Kathleen Ankers"
       person_id: "62435"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew: []
   orchestra: []
   replacements: []
@@ -272,6 +290,7 @@ sources:
 | --- | --- |
 | Opened | 1952-09-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-11-08 |
 | Performances | 61 |
 | Intermissions | 0 |
@@ -288,6 +307,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Joe | C K Alexander |
+| Joe; Twinkey | C K Alexander |
 | Justice | William Podmore |
 | Mary | Sarah Marshall |
 | Miss Emily Wardle | Jane Cooke |
@@ -317,6 +337,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -325,18 +349,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Burrell |
 | director (staging) | John Burrell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Production Designer | Kathleen Ankers |
 | production designer | Kathleen Ankers |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Playwrights' Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -351,6 +378,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on incidents from "The Pickwick Papers" | Charles Dickens |
+| Writer | Stanley Young |
 | playwright | Stanley Young |
 
 ## Box Office

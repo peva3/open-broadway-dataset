@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-03-30"
   opening: "1983-04-04"
   closing: "1984-01-01"
 counts:
-  previews: null
+  previews: 7
   performances: 312
   intermissions: 0
 runtime_minutes: null
@@ -191,7 +191,105 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Rex Robbins"
+      person_id: "92332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Rose"
+      person_id: "39328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ellis Rabb"
+      person_id: "30110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eva Gabor"
+      person_id: "32604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin Vanderhof"
+      performer: "Jason Robards Jr."
+      person_id: "53181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eddie Albert"
+      person_id: "26683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frances Sternhagen"
+      person_id: "34832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sandy Faison"
+      person_id: "98541"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Martin Vanderhof; Mr. Kirby; Paul Sycamore"
+      performer: "William Cain"
+      person_id: "110345"
+      covers: null
+      start: null
+      end: null
+    - character: "Donald"
+      performer: "Wayne Elbert"
+      person_id: "109598"
+      covers: null
+      start: null
+      end: null
+    - character: "Gay Wellington; Mrs. Kirby; Olga; Penelope Sycamore"
+      performer: "Frances Helm"
+      person_id: "34663"
+      covers: null
+      start: null
+      end: null
+    - character: "Boris Kolenkhov; Mr. DePinna; Wilbur C. Henderson"
+      performer: "Page Johnson"
+      person_id: "86558"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice Sycamore; Essie"
+      performer: "Rosemary Loar"
+      person_id: "96291"
+      covers: null
+      start: null
+      end: null
+    - character: "Ed Carmichael; Tony Kirby"
+      performer: "Orrin Reiley"
+      person_id: "86172"
+      covers: null
+      start: null
+      end: null
+    - character: "Rheba"
+      performer: "Alyce Webb"
+      person_id: "4137"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -201,6 +299,14 @@ people:
       person_id: "30110"
     - department: "direction"
       role: "choreographer (musical staging)"
+      name: "Reed Jones"
+      person_id: "91948"
+    - department: "direction"
+      role: "Director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "direction"
+      role: "Musical Staging"
       name: "Reed Jones"
       person_id: "91948"
     - department: "design"
@@ -215,6 +321,22 @@ people:
       role: "wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -222,6 +344,18 @@ people:
     - role: "producer"
       name: "Ken Marsolais"
       person_id: "63194"
+    - role: "Producer"
+      name: "Ken Marsolais"
+      person_id: "63194"
+    - role: "Producer"
+      name: "Karl Allison"
+      person_id: "pbp-karlallison"
+    - role: "Producer"
+      name: "Bryan Bantry"
+      person_id: "pbp-bryanbantry"
+    - role: "Original Producer"
+      name: "Paper Mill Playhouse"
+      person_id: "86719"
   crew:
     - role: "stage manager"
       name: "John Handy"
@@ -232,8 +366,21 @@ people:
     - role: "assistant stage manager"
       name: "William Castleman"
       person_id: "110373"
+    - role: "Production Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
+      name: "John Handy"
+      person_id: "57653"
+    - role: "Assistant Stage Manager"
+      name: "William Castleman"
+      person_id: "110373"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Betty Miller"
+      person_id: "10739"
+      character: "Mrs. Kirby"
 box_office:
   source: null
   first_week: null
@@ -263,11 +410,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -303,7 +447,8 @@ The play is popular among theater programs of high school institutions, and has 
 | Field | Value |
 | --- | --- |
 | Opened | 1983-04-04 |
-| Previewed from | — |
+| Previewed from | 1983-03-30 |
+| Previews | 7 |
 | Closed | 1984-01-01 |
 | Performances | 312 |
 | Intermissions | 0 |
@@ -330,6 +475,7 @@ No pre-Broadway engagement recorded.
 | G-Man | Page Johnson |
 | Gay Wellington | Alice Drummond |
 | Martin Vanderhof | Jason Robards |
+| Martin Vanderhof | Jason Robards Jr. |
 | Mr. DePinna | Bill McCutcheon |
 | Mr. Kirby | William Cain |
 | Mr. Kirby | Richard Woods |
@@ -341,13 +487,34 @@ No pre-Broadway engagement recorded.
 | Rheba | Alyce Webb |
 | Rheba | Rosetta LeNoire |
 | Tony Kirby | Nicolas Surovy |
+| Unnamed role | Eddie Albert |
+| Unnamed role | Ellis Rabb |
+| Unnamed role | Eva Gabor |
+| Unnamed role | Frances Sternhagen |
+| Unnamed role | George Rose |
+| Unnamed role | Rex Robbins |
+| Unnamed role | Sandy Faison |
 | Wilbur C. Henderson | Orrin Reiley |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice Sycamore; Essie | Rosemary Loar | Understudy/Swing |
+| Boris Kolenkhov; Mr. DePinna; Wilbur C. Henderson | Page Johnson | Understudy/Swing |
+| Donald | Wayne Elbert | Understudy/Swing |
+| Ed Carmichael; Tony Kirby | Orrin Reiley | Understudy/Swing |
+| Gay Wellington; Mrs. Kirby; Olga; Penelope Sycamore | Frances Helm | Understudy/Swing |
+| Martin Vanderhof; Mr. Kirby; Paul Sycamore | William Cain | Understudy/Swing |
+| Rheba | Alyce Webb | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mrs. Kirby | Betty Miller | Replacement Performer |
 
 ## Music
 
@@ -357,6 +524,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ellis Rabb |
+| Musical Staging | Reed Jones |
 | choreographer (musical staging) | Reed Jones |
 | director | Ellis Rabb |
 
@@ -364,6 +533,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | James Tilton |
+| Scenic Design | James Tilton |
+| Wig Design | Paul Huntley |
 | costume designer | Nancy Potts |
 | scenic designer | James Tilton |
 | wig designer | Paul Huntley |
@@ -372,6 +545,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Attisano Levine, Inc. |
+| General Manager | The Kingwill Office |
+| Original Producer | Paper Mill Playhouse |
+| Press Representative | Henry Luhrman Associates |
+| Producer | Bryan Bantry, Karl Allison, Ken Marsolais |
 | advertising | Inc. Attisano Levine |
 | assistant to the general manager | Susan Sampliner |
 | general manager | The Kingwill Office |
@@ -383,6 +561,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Castleman |
+| Production Stage Manager | Mitchell Erickson |
+| Stage Manager | John Handy |
 | assistant stage manager | William Castleman |
 | production stage manager | Mitchell Erickson |
 | stage manager | John Handy |
@@ -395,6 +576,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Cooperation with | The John F. Kennedy Center for the Performing Arts |
+| Writer | George S Kaufman, Moss Hart |
 | playwright | George S Kaufman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -426,15 +609,13 @@ To break the tension, Penny suggests they play a free association game and instr
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-12-17"
   opening: "1966-01-11"
   closing: "1966-01-15"
 counts:
-  previews: null
+  previews: 19
   performances: 7
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1966-01-11"
       end: "1966-01-15"
@@ -149,7 +149,92 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Kermit"
+      performer: "John Heffernan"
+      person_id: "pbp-johnheffernan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Melba"
+      performer: "Jennifer West"
+      person_id: "pbp-jenniferwest"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Man; Heliodoro"
+      performer: "Victor Arnold"
+      person_id: "107127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Man; Various People"
+      performer: "William Callan"
+      person_id: "110349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A park attendant, Miles, a policeman, and a doctor; Cox"
+      performer: "Henderson Forsythe"
+      person_id: "45874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A street walker, Madame Rosita; Laureen"
+      performer: "Estelle Parsons"
+      person_id: "31796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jocko; Various People"
+      performer: "Robert Viharo"
+      person_id: "94932"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Eloisa Brace; Madame Girard"
+      performer: "Doris Roberts"
+      person_id: "24745"
+      covers: null
+      start: null
+      end: null
+    - character: "Malcolm"
+      performer: "Douglas Anderson"
+      person_id: "25626"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerome Brace"
+      performer: "Victor Arnold"
+      person_id: "107127"
+      covers: null
+      start: null
+      end: null
+    - character: "A street walker, Madame Rosita; Laureen; Melba"
+      performer: "Vicki Blankenship"
+      person_id: "107090"
+      covers: null
+      start: null
+      end: null
+    - character: "Girard Girard; Kermit"
+      performer: "William Callan"
+      person_id: "110349"
+      covers: null
+      start: null
+      end: null
+    - character: "A Young Man; Gus; Heliodoro"
+      performer: "Robert Viharo"
+      person_id: "94932"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -157,8 +242,16 @@ people:
       role: "composer (incidental music)"
       name: "William Flanagan"
       person_id: "110614"
+    - department: "music"
+      role: "Incidental Music"
+      name: "William Flanagan"
+      person_id: "110614"
     - department: "direction"
       role: "director"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "Director"
       name: "Alan Schneider"
       person_id: "1926"
     - department: "design"
@@ -173,10 +266,25 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Theater 1968"
+      person_id: "pbp-theater1968"
   crew:
     - role: "stage manager"
       name: "Arthur Pepine"
@@ -184,6 +292,12 @@ people:
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
+    - role: "Production Stage Manager"
+      name: "Mark Wright"
+      person_id: "74847"
+    - role: "Stage Manager"
+      name: "Arthur Pepine"
+      person_id: "7235"
   orchestra: []
   replacements: []
 box_office:
@@ -215,12 +329,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -239,19 +350,20 @@ sources:
 
 # Malcolm
 
-*Original play · opened 11 January 1966 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 11 January 1966 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1966-01-11 |
-| Previewed from | — |
+| Previewed from | 1965-12-17 |
+| Previews | 19 |
 | Closed | 1966-01-15 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -262,20 +374,27 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Man; Various People | William Callan |
 | A park attendant, Miles, a policeman, and a doctor | Henderson Forsythe |
+| A park attendant, Miles, a policeman, and a doctor; Cox | Henderson Forsythe |
 | A street walker, Madame Rosita | Estelle Parsons |
+| A street walker, Madame Rosita; Laureen | Estelle Parsons |
+| A Young Man; Heliodoro | Victor Arnold |
 | Eloisa Brace | Alice Drummond |
 | Girard Girard | Wyman Pendleton |
 | Gus | Alan Yorke |
 | Heliodoro | Victor Arnold |
 | Jerome Brace | Donald Hotton |
+| Jocko; Various People | Robert Viharo |
 | Kermit | William Callan |
 | Kermit | "i" John Heffernan |
+| Kermit | John Heffernan |
 | Madame Girard | Doris Roberts |
 | Madame Girard | Ruth White |
 | Malcolm | Douglas Anderson |
 | Malcolm | Matthew Cowles |
 | Melba | "ii" Jennifer West |
+| Melba | Jennifer West |
 | Various People | Vicki Blankenship |
 | Various People | Joseph Cali |
 | Various People | Robert Viharo |
@@ -284,24 +403,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Young Man; Gus; Heliodoro | Robert Viharo | Understudy/Swing |
+| A street walker, Madame Rosita; Laureen; Melba | Vicki Blankenship | Understudy/Swing |
+| Eloisa Brace; Madame Girard | Doris Roberts | Understudy/Swing |
+| Girard Girard; Kermit | William Callan | Understudy/Swing |
+| Jerome Brace | Victor Arnold | Understudy/Swing |
+| Malcolm | Douglas Anderson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | William Flanagan |
 | composer (incidental music) | William Flanagan |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Schneider |
 | director | Alan Schneider |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Willa Kim |
+| Lighting Design | Tharon Musser |
+| Scenic Design | William Ritman |
 | costume designer | Willa Kim |
 | lighting designer | Tharon Musser |
 | scenic designer | William Ritman |
@@ -310,6 +445,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Roggensack, Howard Atlee |
+| Producer | Theater 1968 |
 | press representative | David Roggensack |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -317,6 +454,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mark Wright |
+| Stage Manager | Arthur Pepine |
 | production stage manager | Mark Wright |
 | stage manager | Arthur Pepine |
 
@@ -328,6 +467,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | James Purdy |
+| Writer | Edward Albee |
 | playwright | Edward Albee |
 
 ## Box Office
@@ -348,8 +489,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -357,7 +496,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

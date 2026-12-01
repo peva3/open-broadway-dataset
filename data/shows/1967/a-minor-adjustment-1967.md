@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-09-25"
   opening: "1967-10-06"
   closing: "1967-10-07"
 counts:
-  previews: null
+  previews: 13
   performances: 3
   intermissions: 0
 runtime_minutes: null
@@ -51,12 +51,81 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Cam Clark Jr."
+      performer: "Paul Collins"
+      person_id: "87521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gilian Walsh"
+      performer: "Joan Darling"
+      person_id: "55881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Clark"
+      performer: "Margaret Draper"
+      person_id: "72386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ron Webster"
+      performer: "William Redfield"
+      person_id: "111368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cameron Clark"
+      performer: "Austin Willis"
+      person_id: "7808"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ron Webster"
+      performer: "Carleton Carpenter"
+      person_id: "14452"
+      covers: null
+      start: null
+      end: null
+    - character: "Cam Clark Jr."
+      performer: "Kenneth Carr"
+      person_id: "63307"
+      covers: null
+      start: null
+      end: null
+    - character: "Gilian Walsh"
+      performer: "Arleen Lawrence"
+      person_id: "pbp-arleenlawrence"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Clark"
+      performer: "Evelyn Paeper"
+      person_id: "pbp-evelynpaeper"
+      covers: null
+      start: null
+      end: null
+    - character: "Cameron Clark"
+      performer: "Casey Walters"
+      person_id: "15247"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Henry Kaplan"
+      person_id: "46213"
+    - department: "direction"
+      role: "Director"
       name: "Henry Kaplan"
       person_id: "46213"
     - department: "design"
@@ -67,12 +136,33 @@ people:
       role: "scenic designer"
       name: "Leo B Meyer"
       person_id: "66033"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leo B Meyer"
+      person_id: "66033"
+    - department: "design"
+      role: "Costume Design"
+      name: "Saul Bolasni"
+      person_id: "pbp-saulbolasni"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "R Mirvish"
       person_id: "90721"
+    - role: "Producer"
+      name: "Ed Mirvish"
+      person_id: "26601"
+    - role: "Producer"
+      name: "R Mirvish"
+      person_id: "90721"
   crew:
     - role: "production stage manager"
+      name: "Murray Gitlin"
+      person_id: "83035"
+    - role: "Production Stage Manager"
       name: "Murray Gitlin"
       person_id: "83035"
   orchestra: []
@@ -106,11 +196,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -148,7 +235,8 @@ The play was profiled in the William Goldman book The Season: A Candid Look at B
 | Field | Value |
 | --- | --- |
 | Opened | 1967-10-06 |
-| Previewed from | — |
+| Previewed from | 1967-09-25 |
+| Previews | 13 |
 | Closed | 1967-10-07 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -164,15 +252,30 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Cam Clark Jr. | Paul Collins |
+| Cameron Clark | Austin Willis |
+| Gilian Walsh | Joan Darling |
+| Mary Clark | Margaret Draper |
 | Performer | William Redfield |
 | Performer | Joan Darling |
 | Performer | Austin Willis |
+| Ron Webster | William Redfield |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cam Clark Jr. | Kenneth Carr | Understudy/Swing |
+| Cameron Clark | Casey Walters | Understudy/Swing |
+| Gilian Walsh | Arleen Lawrence | Understudy/Swing |
+| Mary Clark | Evelyn Paeper | Understudy/Swing |
+| Ron Webster | Carleton Carpenter | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -182,12 +285,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Henry Kaplan |
 | director | Henry Kaplan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Saul Bolasni |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Leo B Meyer |
 | costume designer | Bolasni |
 | scenic designer | Leo B Meyer |
 
@@ -195,12 +302,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Frank Goodman, Martin Shwartz |
+| Producer | Ed Mirvish, R Mirvish |
 | producer | R Mirvish |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Murray Gitlin |
 | production stage manager | Murray Gitlin |
 
 ## Orchestra
@@ -211,6 +321,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eric Nicol |
 | playwright | Eric Nicol |
 
 ## Box Office
@@ -231,8 +342,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -240,7 +349,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

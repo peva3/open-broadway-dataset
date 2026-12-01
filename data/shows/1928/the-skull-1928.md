@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-04-23"
-  closing: null
+  closing: "1928-07-01"
 counts:
   previews: null
   performances: 96
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1928-04-23"
-      end: null
+      end: "1928-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Prof. Vorheese"
+      performer: "C. W. Van Voorhis"
+      person_id: "pbp-cwvanvoorhis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,8 +108,15 @@ people:
       role: "director (staging)"
       name: "Victor Morley"
       person_id: "107212"
+    - department: "direction"
+      role: "Staging"
+      name: "Victor Morley"
+      person_id: "107212"
   producers:
     - role: "producer"
+      name: "Lew Cantor"
+      person_id: "66924"
+    - role: "Producer"
       name: "Lew Cantor"
       person_id: "66924"
   crew: []
@@ -141,7 +155,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -171,12 +184,13 @@ sources:
 | --- | --- |
 | Opened | 1928-04-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-07-01 |
 | Performances | 96 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -195,12 +209,17 @@ No pre-Broadway engagement recorded.
 | Jerry Brownell | Harry Nelson |
 | Mary Harris | Camilla Crume |
 | Prof. Vorheese | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Prof. Vorheese | C. W. Van Voorhis |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -210,6 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Victor Morley |
 | director (staging) | Victor Morley |
 
 ## Design
@@ -220,6 +240,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lew Cantor |
 | producer | Lew Cantor |
 
 ## Stage Crew
@@ -234,6 +255,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bernard J McOwen, Harry E Humphrey |
 | playwright | Bernard J McOwen |
 
 ## Box Office
@@ -254,7 +276,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

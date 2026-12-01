@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-04-14"
   opening: "1964-04-23"
   closing: "1964-08-29"
 counts:
-  previews: null
+  previews: 8
   performances: 148
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1964-04-23"
       end: "1964-08-29"
@@ -212,7 +212,134 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lorenzo"
+      performer: "David Baldwin"
+      person_id: "pbp-davidbaldwin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Disc Jockey; Drummer"
+      performer: "Frankie"
+      person_id: "pbp-frankie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Stenographer; Townsperson"
+      performer: "Pat Corley"
+      person_id: "86780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson; Trombonist"
+      performer: "Grachan Moncur III"
+      person_id: "41738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Phelps; Townsperson"
+      performer: "Bill Moor"
+      person_id: "11217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge; Ralph"
+      performer: "Ralph Waite"
+      person_id: "91216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Counsel for the Beareaved; Ken"
+      performer: "Otis Young"
+      person_id: "86329"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Juanita"
+      performer: "Billie Allen"
+      person_id: "11336"
+      covers: null
+      start: null
+      end: null
+    - character: "Court Stenographer; Judge; Rev. Phelps"
+      performer: "Joe Don Baker"
+      person_id: "56295"
+      covers: null
+      start: null
+      end: null
+    - character: "Parnell"
+      performer: "Dick Bradford"
+      person_id: "23444"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellis; Ralph; Rev. Phelps"
+      performer: "Pat Corley"
+      person_id: "86780"
+      covers: null
+      start: null
+      end: null
+    - character: "Counsel for the Beareaved; Lorenzo; Pete"
+      performer: "Wayne Grice"
+      person_id: "109602"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother Henry"
+      performer: "Hilda Haynes"
+      person_id: "46991"
+      covers: null
+      start: null
+      end: null
+    - character: "Rev. Meridian Henry"
+      performer: "John McCurry"
+      person_id: "58106"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur; Ken; Tom"
+      performer: "Grachan Moncur III"
+      person_id: "41738"
+      covers: null
+      start: null
+      end: null
+    - character: "Ralph; The State"
+      performer: "Bill Moor"
+      person_id: "11217"
+      covers: null
+      start: null
+      end: null
+    - character: "Jo Britten"
+      performer: "Patricia Quinn"
+      person_id: "87090"
+      covers: null
+      start: null
+      end: null
+    - character: "Lyle Britten"
+      performer: "Ralph Waite"
+      person_id: "91216"
+      covers: null
+      start: null
+      end: null
+    - character: "Papa D; Rev. Meridian Henry"
+      performer: "Richard Ward"
+      person_id: "93240"
+      covers: null
+      start: null
+      end: null
+    - character: "Richard Henry"
+      performer: "Otis Young"
+      person_id: "86329"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -224,8 +351,20 @@ people:
       role: "assistant to the director"
       name: "Ira Cirker"
       person_id: "48352"
+    - department: "direction"
+      role: "Director"
+      name: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
     - department: "design"
       role: "sound designer"
+      name: "Ferris Goodson"
+      person_id: "33728"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Sound Design"
       name: "Ferris Goodson"
       person_id: "33728"
   producers:
@@ -233,6 +372,12 @@ people:
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "The Actors Studio"
+      person_id: "103662"
+    - role: "Producer"
+      name: "The Actors Studio"
+      person_id: "103662"
+    - role: "Original Producer"
       name: "The Actors Studio"
       person_id: "103662"
   crew:
@@ -245,6 +390,18 @@ people:
     - role: "assistant stage manager"
       name: "Otis Young"
       person_id: "86329"
+    - role: "Production Stage Manager"
+      name: "John Strasberg"
+      person_id: "58617"
+    - role: "Stage Manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Assistant Stage Manager"
+      name: "Otis Young"
+      person_id: "86329"
+    - role: "Assistant Stage Manager"
+      name: "Wayne Grice"
+      person_id: "109602"
   orchestra: []
   replacements: []
 box_office:
@@ -291,11 +448,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -320,7 +474,7 @@ sources:
 
 # Blues for Mister Charlie
 
-*Original play · opened 23 April 1964 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 23 April 1964 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -332,12 +486,13 @@ The play is loosely based on the Emmett Till murder that occurred in Money, Miss
 | Field | Value |
 | --- | --- |
 | Opened | 1964-04-23 |
-| Previewed from | — |
+| Previewed from | 1964-04-14 |
+| Previews | 8 |
 | Closed | 1964-08-29 |
 | Performances | 148 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -350,12 +505,17 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Arthur | Clyde Williams |
 | Counsel for the Beareaved | Otis Young |
+| Counsel for the Beareaved; Ken | Otis Young |
+| Court Stenographer; Townsperson | Pat Corley |
+| Disc Jockey; Drummer | Frankie |
 | Drummer | "Downbeat" Frankie Brown |
 | Ellis | Joe Don Baker |
 | Hazel | Pat Randall |
 | Jo Britten | Ann Wedgeworth |
 | Juanita | Diana Sands |
+| Judge; Ralph | Ralph Waite |
 | Lillian | Ann Hennessey |
+| Lorenzo | David Baldwin |
 | Lyle Britten | Rip Torn |
 | Mother Henry | Hilda Haynes |
 | Mother Henry | Rosetta LeNoire |
@@ -365,6 +525,7 @@ No pre-Broadway engagement recorded.
 | Ralph | Ralph Waite |
 | Rev. Meridian Henry | Percy Rodrigues |
 | Rev. Meridian Henry | Richard Ward |
+| Rev. Phelps; Townsperson | Bill Moor |
 | Richard Henry | Al Freeman Jr. |
 | Susan | Patricia Quinn |
 | The State | Dick Bradford |
@@ -374,12 +535,31 @@ No pre-Broadway engagement recorded.
 | Townsperson | Grachan Moncur III |
 | Townsperson | Pat Corley |
 | Townsperson | Pearl Reynolds |
+| Townsperson; Trombonist | Grachan Moncur III |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur; Ken; Tom | Grachan Moncur III | Understudy/Swing |
+| Counsel for the Beareaved; Lorenzo; Pete | Wayne Grice | Understudy/Swing |
+| Court Stenographer; Judge; Rev. Phelps | Joe Don Baker | Understudy/Swing |
+| Ellis; Ralph; Rev. Phelps | Pat Corley | Understudy/Swing |
+| Jo Britten | Patricia Quinn | Understudy/Swing |
+| Juanita | Billie Allen | Understudy/Swing |
+| Lyle Britten | Ralph Waite | Understudy/Swing |
+| Mother Henry | Hilda Haynes | Understudy/Swing |
+| Papa D; Rev. Meridian Henry | Richard Ward | Understudy/Swing |
+| Parnell | Dick Bradford | Understudy/Swing |
+| Ralph; The State | Bill Moor | Understudy/Swing |
+| Rev. Meridian Henry | John McCurry | Understudy/Swing |
+| Richard Henry | Otis Young | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -389,6 +569,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Burgess Meredith |
 | assistant to the director | Ira Cirker |
 | director | Meredith |
 
@@ -396,12 +577,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Feder |
+| Sound Design | Ferris Goodson |
 | sound designer | Ferris Goodson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Assistant Company Manager | Ronald Bruguiere |
+| Company Manager | Eugene V Wolsk |
+| General Manager | Arthur Waxman |
+| General Press Representative | Samuel Lurie |
+| Original Producer | The Actors Studio |
+| Press Assistant | Stanley F Kamkinsky |
+| Press Representative | Judith S Davidson |
+| Producer | The Actors Studio |
 | advertising | Fred Golden |
 | assistant company manager | Ronald Bruguiere |
 | company manager | Eugene V Wolsk |
@@ -416,6 +608,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Otis Young, Wayne Grice |
+| Production Stage Manager | John Strasberg |
+| Stage Manager | Martin Gold |
 | assistant stage manager | Otis Young |
 | production stage manager | John Strasberg |
 | stage manager | Martin Gold |
@@ -428,6 +623,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Creative Consultant | Jerome Smith |
+| Musical Coordinator | Robert Cordier |
+| Production Design | Feder |
+| Writer | James Baldwin |
 | creative consultant | Jerome Smith |
 | musical coordinator | Robert Cordier |
 | playwright | James Baldwin |
@@ -466,14 +665,12 @@ Another flashback occurs, showing Richard entering Brittens’ store despite Lor
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

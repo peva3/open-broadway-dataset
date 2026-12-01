@@ -219,6 +219,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sobieschyk"
+      performer: "David Graham"
+      person_id: "21787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine"
+      performer: "Royal Rompel"
+      person_id: "pbp-royalrompel"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,12 +241,23 @@ people:
       role: "director (staging)"
       name: "David Burton"
       person_id: "21577"
+    - department: "direction"
+      role: "Staging"
+      name: "David Burton"
+      person_id: "21577"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Max J Jelin"
+      person_id: "77355"
+    - role: "Producer"
       name: "Max J Jelin"
       person_id: "77355"
   crew: []
@@ -300,6 +325,7 @@ sources:
 | --- | --- |
 | Opened | 1944-08-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-09-02 |
 | Performances | 11 |
 | Intermissions | 0 |
@@ -330,6 +356,7 @@ No pre-Broadway engagement recorded.
 | Johnson | Dean King |
 | Karnes | Eddie Waglin |
 | Marine | Rompel |
+| Marine | Royal Rompel |
 | Mary | Sara Anderson |
 | Messenger | Mitchell Ahrons |
 | Mr. Hines | Watson White |
@@ -340,6 +367,7 @@ No pre-Broadway engagement recorded.
 | Pratzell | Rusty Lane |
 | Ruby | Blanche Faye |
 | Sobieschyk | David Graham |
+| Sobieschyk | David Graham |
 | Spadoni | Robert Myers |
 | The Marine Sergeant | John Conway |
 
@@ -349,6 +377,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -357,18 +389,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | David Burton |
 | director (staging) | David Burton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Max J Jelin |
 | producer | Max J Jelin |
 
 ## Stage Crew
@@ -383,6 +418,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Martin Bidwell |
 | playwright | Martin Bidwell |
 
 ## Box Office

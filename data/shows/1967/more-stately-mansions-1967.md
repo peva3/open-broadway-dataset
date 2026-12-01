@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-10-26"
   opening: "1967-10-31"
   closing: "1968-03-02"
 counts:
-  previews: null
+  previews: 8
   performances: 142
   intermissions: 0
 runtime_minutes: null
@@ -121,12 +121,67 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Simon Harford"
+      performer: "Arthur Hill"
+      person_id: "7063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Earl Jones"
+      person_id: "94037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Bowler"
+      person_id: "92547"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Deborah; Sara"
+      performer: "Jacqueline Brookes"
+      person_id: "50931"
+      covers: null
+      start: null
+      end: null
+    - character: "Benjamin Tenard"
+      performer: "Vincent Dowling"
+      person_id: "107414"
+      covers: null
+      start: null
+      end: null
+    - character: "Jamie Cregan; Joel Harford"
+      performer: "William Goodwin"
+      person_id: "110697"
+      covers: null
+      start: null
+      end: null
+    - character: "Mickey Maloy; Nicholas Gadsby"
+      performer: "Alfred Hinckley"
+      person_id: "2970"
+      covers: null
+      start: null
+      end: null
+    - character: "Simon Harford"
+      performer: "Lawrence Linville"
+      person_id: "65343"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "direction"
+      role: "Director"
       name: "José Quintero"
       person_id: "60421"
     - department: "design"
@@ -141,6 +196,18 @@ people:
       role: "lighting designer"
       name: "John Harvey"
       person_id: "57667"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer"
       name: "Elliot Martin"
@@ -148,6 +215,9 @@ people:
     - role: "producer (by arrangement with)"
       name: "Inc. Quinto Productions"
       person_id: "90607"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
   crew:
     - role: "stage manager"
       name: "Alfred Hinckley"
@@ -155,8 +225,22 @@ people:
     - role: "production stage manager"
       name: "William Weaver"
       person_id: "111687"
+    - role: "Production Stage Manager"
+      name: "William Weaver"
+      person_id: "111687"
+    - role: "Stage Manager"
+      name: "Alfred Hinckley"
+      person_id: "2970"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Alfred Hinckley"
+      person_id: "2970"
+      character: "Jamie Cregan"
+    - role: "Replacement Performer"
+      name: "John O'Leary"
+      person_id: "58258"
+      character: "Joel Harford"
 box_office:
   source: null
   first_week: null
@@ -216,11 +300,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -260,7 +341,8 @@ Against his wishes, O'Neill's widow, Carlotta Monterey, authorized Karl Ragnar G
 | Field | Value |
 | --- | --- |
 | Opened | 1967-10-31 |
-| Previewed from | — |
+| Previewed from | 1967-10-26 |
+| Previews | 8 |
 | Closed | 1968-03-02 |
 | Performances | 142 |
 | Intermissions | 0 |
@@ -289,12 +371,28 @@ No pre-Broadway engagement recorded.
 | Sara | Colleen Dewhurst |
 | Sara | Jacqueline Brookes |
 | Simon Harford | Arthur Hill |
+| Simon Harford | Arthur Hill |
+| Unnamed role | Richard Bowler |
+| Unnamed role | Robert Earl Jones |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Benjamin Tenard | Vincent Dowling | Understudy/Swing |
+| Deborah; Sara | Jacqueline Brookes | Understudy/Swing |
+| Jamie Cregan; Joel Harford | William Goodwin | Understudy/Swing |
+| Mickey Maloy; Nicholas Gadsby | Alfred Hinckley | Understudy/Swing |
+| Simon Harford | Lawrence Linville | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jamie Cregan | Alfred Hinckley | Replacement Performer |
+| Joel Harford | John O'Leary | Replacement Performer |
 
 ## Music
 
@@ -304,12 +402,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Quintero |
 | director | José Quintero |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | John Harvey |
+| Scenic Design | Ben Edwards |
 | costume designer | Jane Greenwood |
 | lighting designer | John Harvey |
 | scenic designer | Ben Edwards |
@@ -318,6 +420,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Al Goldin |
+| General Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | Elliot Martin |
 | general manager | Al Goldin |
 | general press representative | Irvin Dorfman |
 | producer | Elliot Martin |
@@ -327,6 +432,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Weaver |
+| Stage Manager | Alfred Hinckley |
 | production stage manager | William Weaver |
 | stage manager | Alfred Hinckley |
 
@@ -338,6 +445,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by arrangement with | Quinto Productions, Inc. |
+| Produced in association with | Center Theatre Group |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 | production associate | Marjorie Martin |
 | theatre owner / operator | The Shubert Organization |
@@ -367,15 +477,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

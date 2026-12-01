@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-03-08"
-  closing: null
+  closing: "1928-03-31"
 counts:
   previews: null
   performances: 11
@@ -22,7 +22,7 @@ venues:
     - name: "Empire Theatre"
       city: "New York"
       start: "1928-03-08"
-      end: null
+      end: "1928-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lafayette; Santini"
+      performer: "Charles Angelo"
+      person_id: "15897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucien; Rustam"
+      performer: "Robert Bentley"
+      person_id: "93762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Maitland; Rostand"
+      performer: "Eugene Donovan"
+      person_id: "32341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constant; Dr. O'Meara"
+      performer: "J Malcolm Dunn"
+      person_id: "49623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henri; Sergeant of Guard"
+      performer: "D J Hamilton"
+      person_id: "20338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Bertrand; Sir Hudson Lowe"
+      performer: "Beresford Lovett"
+      person_id: "9531"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,8 +206,19 @@ people:
       role: "director"
       name: "Robert Milton"
       person_id: "94552"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Merlin"
+      person_id: "35770"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Milton"
+      person_id: "94552"
   producers:
     - role: "producer"
+      name: "James W Elliott"
+      person_id: "52256"
+    - role: "Producer"
       name: "James W Elliott"
       person_id: "52256"
   crew: []
@@ -204,7 +257,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -234,12 +286,13 @@ sources:
 | --- | --- |
 | Opened | 1928-03-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-03-31 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Empire Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -250,17 +303,23 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Captain Maitland | Eugene Donovan |
+| Captain Maitland; Rostand | Eugene Donovan |
+| Constant; Dr. O'Meara | J Malcolm Dunn |
 | Countess Walewska | Selena Royle |
 | Dr. O'Meara | J Malcolm Dunn |
 | Fouche | Albert Bruning |
+| General Bertrand; Sir Hudson Lowe | Beresford Lovett |
 | General Gaulaincourt | Charles White |
 | Gourgaud | Herbert Standing Jr. |
 | Henri | D J Hamilton |
+| Henri; Sergeant of Guard | D J Hamilton |
 | Joan | Marie Paxton |
 | Lackey | Lionel Bevans |
+| Lafayette; Santini | Charles Angelo |
 | Landlord | Herbert Ashton |
 | Letizia | Thais Lawton |
 | Lucien | Robert Bentley |
+| Lucien; Rustam | Robert Bentley |
 | Marshal Ney | Barry Whitcomb |
 | Meneval | Paul Doucet |
 | Napoleon | Lionel Atwill |
@@ -274,6 +333,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -282,6 +345,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Merlin, Robert Milton |
 | director | Robert Milton |
 
 ## Design
@@ -292,6 +356,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James W Elliott |
 | producer | James W Elliott |
 
 ## Stage Crew
@@ -306,6 +371,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | B Harrison Orkow |
 | playwright | B Harrison Orkow |
 
 ## Box Office
@@ -326,7 +392,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

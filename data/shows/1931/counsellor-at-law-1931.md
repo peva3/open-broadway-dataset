@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-11-06"
-  closing: null
+  closing: "1933-05-27"
 counts:
   previews: null
   performances: 292
@@ -22,7 +22,7 @@ venues:
     - name: "Plymouth Theatre"
       city: "New York"
       start: "1931-11-06"
-      end: null
+      end: "1933-05-27"
       note: null
   pre_broadway:
     flagged: false
@@ -219,6 +219,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dorothy Dwight"
+      performer: "June Cox"
+      person_id: "61402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sue Moore"
+      person_id: "101938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Doris Underwood"
+      person_id: "24763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Simon; A Postman"
+      performer: "Ned Glass"
+      person_id: "84041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harry Mervis"
+      person_id: "44240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ann Teeman"
+      person_id: "5442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dorothy Day"
+      person_id: "24997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Servoss"
+      person_id: "76246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Susskind"
+      performer: "Lester Salkow"
+      person_id: "76472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Garfield"
+      person_id: "57526"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,11 +297,22 @@ people:
       role: "director (staging)"
       name: "Elmer Rice"
       person_id: "30168"
+    - department: "direction"
+      role: "Staging"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "Producer"
+      name: "Elmer Rice"
+      person_id: "30168"
   crew:
     - role: "stage manager"
       name: "Elmer Brown"
@@ -239,8 +320,18 @@ people:
     - role: "assistant stage manager"
       name: "Victor Wolfson"
       person_id: "107265"
+    - role: "Stage Manager"
+      name: "Elmer Brown"
+      person_id: "30147"
+    - role: "Assistant Stage Manager"
+      name: "Victor Wolfson"
+      person_id: "107265"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "James Mullin"
+      person_id: "51950"
+      character: "A Postman"
 box_office:
   source: null
   first_week: null
@@ -273,7 +364,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -310,12 +400,13 @@ Counsellor at Law is a 1933 American pre-Code drama film directed by William Wyl
 | --- | --- |
 | Opened | 1931-11-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-05-27 |
 | Performances | 292 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Plymouth Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -335,10 +426,13 @@ No pre-Broadway engagement recorded.
 | Charles McFadden | J Hammond Dailey |
 | Cora Simon | Louise Prussing |
 | David Simon | Ned Glass |
+| David Simon; A Postman | Ned Glass |
+| Dorothy Dwight | June Cox |
 | Francis Clark Baird | Elmer Brown |
 | George Simon | Paul Muni |
 | Goldie Rindskopf | Angela Jacobs |
 | Harry Becker | Martin Wolfson |
+| Henry Susskind | Lester Salkow |
 | Henry Susskind | Lester Salkow |
 | Herbert Howard Weinberg | Marvin Kline |
 | Johann Breitstein | John M Qualen |
@@ -351,6 +445,13 @@ No pre-Broadway engagement recorded.
 | Richard Dwight, Jr. | June Cox |
 | Roy Darwin | Jack Leslie |
 | Sarah Becker | Malka Kornstein |
+| Unnamed role | Sue Moore |
+| Unnamed role | Doris Underwood |
+| Unnamed role | Dorothy Day |
+| Unnamed role | Harry Mervis |
+| Unnamed role | Ann Teeman |
+| Unnamed role | John Garfield |
+| Unnamed role | Mary Servoss |
 | Zedorah Chapman | Gladys Feldman |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -358,6 +459,12 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Postman | James Mullin | Replacement Performer |
 
 ## Music
 
@@ -367,18 +474,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Elmer Rice |
 | director (staging) | Elmer Rice |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Francis X Hope |
+| General Press Representative | Phyllis Perlman |
+| Producer | Elmer Rice |
 | business manager | Francis X Hope |
 | general press representative | Phyllis Perlman |
 
@@ -386,6 +498,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Victor Wolfson |
+| Stage Manager | Elmer Brown |
 | assistant stage manager | Victor Wolfson |
 | stage manager | Elmer Brown |
 
@@ -397,6 +511,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elmer Rice |
 | playwright | Elmer Rice |
 
 ## Box Office
@@ -417,7 +532,6 @@ The story focuses on several days in a critical juncture in the life of George S
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

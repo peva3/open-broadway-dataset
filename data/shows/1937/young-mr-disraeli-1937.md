@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-11-10"
-  closing: null
+  closing: "1937-11-30"
 counts:
   previews: null
   performances: 6
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1937-11-10"
-      end: null
+      end: "1937-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -122,16 +122,35 @@ people:
       role: "musical director"
       name: "Henri Berchmann"
       person_id: "45892"
+    - department: "music"
+      role: "Musical Director"
+      name: "Henri Berchmann"
+      person_id: "45892"
     - department: "direction"
       role: "director (staging)"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "direction"
+      role: "Staging"
       name: "Margaret Webster"
       person_id: "72713"
     - department: "design"
       role: "costume designer"
       name: "David Ffolkes"
       person_id: "21728"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Ffolkes"
+      person_id: "21728"
   producers:
     - role: "producer"
+      name: "Alexander Yokel"
+      person_id: "2729"
+    - role: "Producer"
       name: "Alexander Yokel"
       person_id: "2729"
   crew: []
@@ -170,7 +189,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -200,12 +218,13 @@ sources:
 | --- | --- |
 | Opened | 1937-11-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-11-30 |
 | Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -234,28 +253,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Henri Berchmann |
 | musical director | Henri Berchmann |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Margaret Webster |
 | director (staging) | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Ffolkes |
+| Scenic Design | David Ffolkes |
 | costume designer | David Ffolkes |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Alexander Yokel |
 | producer | Alexander Yokel |
 
 ## Stage Crew
@@ -270,6 +298,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elswyth Thane |
 | playwright | Elswyth Thane |
 
 ## Box Office
@@ -290,7 +319,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

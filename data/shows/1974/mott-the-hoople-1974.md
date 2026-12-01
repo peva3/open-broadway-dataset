@@ -14,7 +14,7 @@ dates:
   closing: "1974-03-08"
 counts:
   previews: null
-  performances: 0
+  performances: 6
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -112,8 +112,9 @@ Despite membership changes, the band experienced further commercial success with
 | --- | --- |
 | Opened | 1974-03-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1974-03-08 |
-| Performances | unknown |
+| Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Uris Theatre, New York |
@@ -130,6 +131,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

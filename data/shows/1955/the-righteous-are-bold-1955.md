@@ -100,10 +100,21 @@ people:
       start: null
       end: null
       note: null
+    - character: "Michael Martin Geraty"
+      performer: "Leonard Doyle"
+      person_id: "66363"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
     - department: "design"
       role: "lighting designer"
       name: "Peggy Clark"
@@ -112,11 +123,35 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Audré"
+      person_id: "pbp-audre"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+  producers:
+    - role: "Producer"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
   crew:
     - role: "stage manager"
       name: "Charles Durand"
       person_id: "16204"
+    - role: "Stage Manager"
+      name: "Charles Durand"
+      person_id: "16204"
+    - role: "Stage Manager"
+      name: "Robert Paschall"
+      person_id: "94640"
+    - role: "Stage Manager"
+      name: "Kevin O'Morrison"
+      person_id: "63690"
   orchestra: []
   replacements: []
 box_office:
@@ -180,6 +215,7 @@ sources:
 | --- | --- |
 | Opened | 1955-12-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-02-18 |
 | Performances | 68 |
 | Intermissions | 0 |
@@ -200,6 +236,7 @@ No pre-Broadway engagement recorded.
 | Father O'Malley | Denis O'Dea |
 | Mary Kate Geraty | Nora O'Mahony |
 | Michael Martin Geraty | Len Doyle |
+| Michael Martin Geraty | Leonard Doyle |
 | Mother Benedict | Frederica Going |
 | Nora Geraty | Irene Hayes |
 | Patrick Geraty | James Neylin |
@@ -212,29 +249,43 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Eddie Dowling |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Audré |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Watson Barratt |
 | lighting designer | Peggy Clark |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Clarence Gray |
+| General Press Representative | Peggy Phillips, Richard Maney |
+| Producer | Eddie Dowling |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Charles Durand, Kevin O'Morrison, Robert Paschall |
 | stage manager | Charles Durand |
 
 ## Orchestra
@@ -245,6 +296,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank Carney |
 | assistant to mr. dowling | Elizabeth Kerr |
 | playwright | Frank Carney |
 

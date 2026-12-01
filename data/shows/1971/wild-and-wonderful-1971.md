@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-11-29"
   opening: "1971-12-07"
   closing: "1971-12-07"
 counts:
-  previews: null
+  previews: 9
   performances: 1
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1971-12-07"
       end: "1971-12-07"
@@ -172,12 +172,32 @@ people:
       role: "vocal music arranger"
       name: "Thom Janusz"
       person_id: "104308"
+    - department: "music"
+      role: "Musical Director"
+      name: "Thom Janusz"
+      person_id: "104308"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Thom Janusz"
+      person_id: "104308"
     - department: "direction"
       role: "director"
       name: "Burry Fredrik"
       person_id: "13535"
     - department: "direction"
       role: "choreographer"
+      name: "Ronn Forella"
+      person_id: "95841"
+    - department: "direction"
+      role: "Director"
+      name: "Burry Fredrik"
+      person_id: "13535"
+    - department: "direction"
+      role: "Choreographer"
       name: "Ronn Forella"
       person_id: "95841"
     - department: "design"
@@ -192,6 +212,18 @@ people:
       role: "scenic designer"
       name: "Stephen Hendrickson"
       person_id: "101293"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stephen Hendrickson"
+      person_id: "101293"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
   producers:
     - role: "associate producer"
       name: "John C O'Regan"
@@ -202,6 +234,12 @@ people:
     - role: "producer"
       name: "Rick Hobard"
       person_id: "93330"
+    - role: "Producer"
+      name: "Rick Hobard"
+      person_id: "93330"
+    - role: "Associate Producer"
+      name: "John C O'Regan"
+      person_id: "57042"
   crew:
     - role: "stage manager"
       name: "Louis Pulvino"
@@ -209,6 +247,12 @@ people:
     - role: "production stage manager"
       name: "Robert Keegan"
       person_id: "94333"
+    - role: "Production Stage Manager"
+      name: "Robert Keegan"
+      person_id: "94333"
+    - role: "Stage Manager"
+      name: "Louis Pulvino"
+      person_id: "69231"
   orchestra: []
   replacements: []
 box_office:
@@ -243,7 +287,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -267,7 +310,7 @@ sources:
 
 # Wild and Wonderful
 
-*Original musical · opened 07 December 1971 at the Lyceum Theatre (Broadway), New York*
+*Original musical · opened 07 December 1971 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -278,12 +321,13 @@ Wild and Wonderful is a 1964 comedy film directed by Michael Anderson and starri
 | Field | Value |
 | --- | --- |
 | Opened | 1971-12-07 |
-| Previewed from | — |
+| Previewed from | 1971-11-29 |
+| Previews | 9 |
 | Closed | 1971-12-07 |
 | Performances | 1 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -319,10 +363,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Luther Henderson |
+| Musical Director | Thom Janusz |
+| Vocal Arrangements | Thom Janusz |
 | lyricist | Bob Goodman |
 | orchestrator | Luther Henderson |
 | vocal music arranger | Thom Janusz |
@@ -331,6 +382,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ronn Forella |
+| Director | Burry Fredrik |
 | choreographer | Ronn Forella |
 | director | Burry Fredrik |
 
@@ -338,6 +391,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Lighting Design | Neil Peter Jampolis |
+| Scenic Design | Stephen Hendrickson |
 | costume designer | Frank Thompson |
 | lighting designer | Neil Peter Jampolis |
 | scenic designer | Stephen Hendrickson |
@@ -346,6 +402,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | John C O'Regan |
+| Press | Jeanne Gibson Merrick |
+| Press Representative | Max Eisen, Milly Schoenbaum |
+| Producer | Rick Hobard |
 | associate producer | John C O'Regan |
 | press representative | Milly Schoenbaum |
 | producer | Rick Hobard |
@@ -355,6 +415,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Keegan |
+| Stage Manager | Louis Pulvino |
 | production stage manager | Robert Keegan |
 | stage manager | Louis Pulvino |
 
@@ -366,6 +428,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Arrangements | Thom Janusz |
+| From an original work by | Bob Brotherton, Bob Miller |
+| Lyrics | Bob Goodman |
+| Music | Bob Goodman |
+| Produced in association with | Raymonde Weil |
+| Writer | Phil Phillips |
 | bookwriter | Phil Phillips |
 
 ## Box Office
@@ -389,7 +457,6 @@ Although Giselle ultimately catches on to Cognac's 'injured' act everyone else i
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

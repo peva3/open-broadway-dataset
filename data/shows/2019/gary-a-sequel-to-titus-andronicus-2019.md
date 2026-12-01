@@ -13,13 +13,13 @@ dates:
   opening: "2019-04-21"
   closing: "2019-06-16"
 counts:
-  previews: null
-  performances: 0
+  previews: 45
+  performances: 65
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2019-04-21"
       end: "2019-06-16"
@@ -72,7 +72,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Gary"
+      performer: "Nathan Lane"
+      person_id: "83930"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gary"
+      performer: "Stephen DeRosa"
+      person_id: "101242"
+      covers: null
+      start: null
+      end: null
+    - character: "Carol/Janice"
+      performer: "Alison Cimmet"
+      person_id: "3586"
+      covers: null
+      start: null
+      end: null
+    - character: "Carol/Janice"
+      performer: "Linda Marie Larson"
+      person_id: "67788"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -88,6 +113,14 @@ people:
       role: "director"
       name: "George C Wolfe"
       person_id: "38480"
+    - department: "direction"
+      role: "Director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Evan Coles"
+      person_id: "pbp-evancoles"
     - department: "design"
       role: "costumer designer"
       name: "Ann Roth"
@@ -112,6 +145,54 @@ people:
       role: "scenic designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Makeup Designer"
+      name: "Natalie Young"
+      person_id: "83865"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Evan Adamson"
+      person_id: "pbp-evanadamson"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jisun Kim"
+      person_id: "55734"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Greg Solomon"
+      person_id: "pbp-gregsolomon"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Phillip Peglow"
+      person_id: "89928"
   producers:
     - role: "producer"
       name: "Columbia Live Stage"
@@ -119,7 +200,85 @@ people:
     - role: "associate producer"
       name: "Jillian Robbins"
       person_id: "55428"
-  crew: []
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Barry Diller"
+      person_id: "pbp-barrydiller"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Suzanne Grant"
+      person_id: "pbp-suzannegrant"
+    - role: "Producer"
+      name: "No Guarantees Productions"
+      person_id: "pbp-noguaranteesproductions"
+    - role: "Producer"
+      name: "Universal Theatrical Group"
+      person_id: "pbp-universaltheatricalgroup"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Columbia Live Stage"
+      person_id: "19393"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "Spring Sirkin"
+      person_id: "100712"
+    - role: "Producer"
+      name: "Jay Alix &amp; Una Jackman"
+      person_id: "pbp-jayalixampunajackman"
+    - role: "Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Barbara Manocherian"
+      person_id: "pbp-barbaramanocherian"
+    - role: "Producer"
+      name: "Al Nocciolino"
+      person_id: "1648"
+    - role: "Producer"
+      name: "Bruce Robert Harris and Jack W. Batman"
+      person_id: "pbp-brucerobertharrisandjackwbatman"
+    - role: "Producer"
+      name: "Adam Rodner"
+      person_id: "pbp-adamrodner"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+    - role: "Associate Producer"
+      name: "Jillian Robbins"
+      person_id: "55428"
+  crew:
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Stage Manager"
+      name: "Kathryn L McKee"
+      person_id: "62646"
+    - role: "Production Props Supervisor"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
   orchestra: []
   replacements: []
 box_office:
@@ -325,12 +484,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -357,7 +513,7 @@ sources:
 
 # Gary: A Sequel to Titus Andronicus
 
-*Original play · opened 21 April 2019 at the Booth Theatre (Broadway), New York*
+*Original play · opened 21 April 2019 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -369,11 +525,12 @@ Gary: A Sequel to Titus Andronicus is a play written by Taylor Mac. The play is 
 | --- | --- |
 | Opened | 2019-04-21 |
 | Previewed from | 2019-03-11 |
+| Previews | 45 |
 | Closed | 2019-06-16 |
-| Performances | unknown |
+| Performances | 65 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -388,6 +545,7 @@ No pre-Broadway engagement recorded.
 | Carol, Jance | Alison Cimmet |
 | Carol, Janice | Linda Marie Larson |
 | Gary | Stephen DeRosa |
+| Gary | Nathan Lane |
 | Janice | Kristine Nielsen |
 | Performer | Nathan Lane |
 
@@ -395,7 +553,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carol/Janice | Alison Cimmet | Understudy/Swing |
+| Carol/Janice | Linda Marie Larson | Understudy/Swing |
+| Gary | Stephen DeRosa | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -405,6 +571,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Evan Coles |
+| Director | George C Wolfe |
 | assistant director | Evan T Coles |
 | director | George C Wolfe |
 | movement director | Bill Irwin |
@@ -413,6 +581,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Greg Solomon |
+| Associate Scenic Designer | Evan Adamson, Jisun Kim |
+| Associate Sound Designer | Phillip Peglow |
+| Costume Design | Ann Roth |
+| Hair and Wig Design | Campbell Young Associates |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Makeup Designer | Natalie Young |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Dan Moses Schreier |
 | costumer designer | Ann Roth |
 | hair and wig designer | Campbell Young Associates |
 | lighting designer | Jules Fisher |
@@ -424,12 +602,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Assistant Company Manager | Celina Lam |
+| Associate Producer | Jillian Robbins |
+| Casting | Telsey + Company |
+| Company Manager | Jessica Fried |
+| Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
+| General Manager | Joey+Parnes+Productions |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Marie Bshara, Rick Miramontez |
+| Producer | Adam Rodner, Al Nocciolino, Barbara Manocherian, Barry Diller, Bruce Robert Harris and Jack W. Batman, Columbia Live Stage, Eli Bush, Eric Falkenstein, James L Nederlander, Jamie deRoy, Jay Alix &amp; Una Jackman, John Gore Organization, No Guarantees Productions, Scott Rudin, Spring Sirkin, Suzanne Grant, Universal Theatrical Group, Wendy Federman |
 | associate producer | Jillian Robbins |
 | producer | Columbia Live Stage |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Aurora Productions |
+| Production Props Supervisor | Ray Wetmore |
+| Production Stage Manager | William Joseph Barnes |
+| Stage Manager | Kathryn L McKee |
 
 ## Orchestra
 
@@ -439,6 +632,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Movement | Bill Irwin |
+| Original Music | Danny Elfman |
+| Playwright | Taylor Mac |
+| Production Photographer | Julieta Cervantes |
+| Vocal Coach | Kate Wilson |
 | original music | Danny Elfman |
 | playwright | Taylor Mac |
 
@@ -485,14 +683,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

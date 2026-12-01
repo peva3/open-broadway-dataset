@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-03-13"
-  closing: null
+  closing: "1930-04-05"
 counts:
   previews: null
   performances: 28
@@ -22,7 +22,7 @@ venues:
     - name: "Erlanger's Theatre"
       city: "New York"
       start: "1930-03-13"
-      end: null
+      end: "1930-04-05"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Malaprop"
+      performer: "Mrs. Fiske"
+      person_id: "pbp-mrsfiske"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,72 +129,34 @@ people:
       role: "director (staging)"
       name: "Harrison Grey Fiske"
       person_id: "43681"
+    - department: "direction"
+      role: "Staging"
+      name: "Harrison Grey Fiske"
+      person_id: "43681"
   producers:
     - role: "producer"
+      name: "George C Tyler"
+      person_id: "38477"
+    - role: "Producer"
       name: "George C Tyler"
       person_id: "38477"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2004-11-28"
-  last_week: "2005-01-23"
-  weeks: 9
-  total_gross: 2275152
-  total_attendance: 46130
-  total_performances: 45
-  average_ticket: 49.32
-  average_capacity_pct: 63.7
-  best_week: "2005-01-02"
-  best_week_gross: 339219
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2004-11-28"
-      gross: 98762
-      attendance: 2427
-      capacity_pct: 57.35
-      performances: 0
-    - week: "2004-12-05"
-      gross: 315004
-      attendance: 6206
-      capacity_pct: 73.32
-      performances: 0
-    - week: "2004-12-12"
-      gross: 248985
-      attendance: 6291
-      capacity_pct: 74.33
-      performances: 0
-    - week: "2004-12-19"
-      gross: 228161
-      attendance: 5162
-      capacity_pct: 60.99
-      performances: 5
-    - week: "2004-12-26"
-      gross: 204977
-      attendance: 3829
-      capacity_pct: 45.24
-      performances: 8
-    - week: "2005-01-02"
-      gross: 339219
-      attendance: 5737
-      capacity_pct: 67.78
-      performances: 8
-    - week: "2005-01-09"
-      gross: 258249
-      attendance: 4998
-      capacity_pct: 59.05
-      performances: 8
-    - week: "2005-01-16"
-      gross: 323933
-      attendance: 6375
-      capacity_pct: 75.32
-      performances: 8
-    - week: "2005-01-23"
-      gross: 257862
-      attendance: 5105
-      capacity_pct: 60.31
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "The Rivals"
   url: "https://en.wikipedia.org/wiki/The_Rivals"
@@ -204,12 +173,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -226,9 +196,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # The Rivals
@@ -247,12 +214,13 @@ The play was not well received at its premiere and was taken off after a single 
 | --- | --- |
 | Opened | 1930-03-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-04-05 |
 | Performances | 28 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Erlanger's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -271,6 +239,7 @@ No pre-Broadway engagement recorded.
 | Lucy | Georgette Cohan |
 | Lydia Lanquish | Margery Maude |
 | Mrs. Malaprop | Fiske |
+| Mrs. Malaprop | Mrs. Fiske |
 | Sir Anthony Absolute | John Craig |
 | Sir Lucius O'Trigger | Fiske O'Hara |
 | Thomas | Dann Malloy |
@@ -281,6 +250,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -289,6 +262,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harrison Grey Fiske |
 | director (staging) | Harrison Grey Fiske |
 
 ## Design
@@ -299,6 +273,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George C Tyler |
 | producer | George C Tyler |
 
 ## Stage Crew
@@ -313,24 +288,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Richard Brinsley Sheridan |
 | playwright | Richard Brinsley Sheridan |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 9 |
-| First report | 2004-11-28 |
-| Last report | 2005-01-23 |
-| Total gross | $2,275,152 |
-| Paid attendance | 46,130 |
-| Reported performances | 45 |
-| Average ticket | $49.32 |
-| Average capacity | 63.7% |
-| Best week | 2005-01-02 · $339,219 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -354,19 +317,18 @@ David informs Mrs Malaprop, Lydia, Julia and Sir Anthony of the duel and they al
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rivals](https://en.wikipedia.org/wiki/The_Rivals) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-10-03"
   opening: "2003-10-15"
   closing: "2005-01-02"
 counts:
-  previews: null
+  previews: 14
   performances: 493
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "2003-10-15"
       end: "2005-01-02"
@@ -49,6 +49,18 @@ people:
       role: "assistant director"
       name: "Nell Balaban"
       person_id: "84194"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Schwartz"
+      person_id: "99057"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Nell Balaban"
+      person_id: "84194"
+    - department: "direction"
+      role: "MET Creative Director"
+      name: "Kevin J Gillespie"
+      person_id: "63648"
     - department: "design"
       role: "scenic designer"
       name: "Anna Louizos"
@@ -89,6 +101,62 @@ people:
       role: "associate scenic designer"
       name: "Todd Potter"
       person_id: "105247"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Video and Projection Design"
+      name: "batwin + robin productions"
+      person_id: "pbp-batwinrobinproductions"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Golda Meir Makeup"
+      name: "John Caglione Jr."
+      person_id: "57057"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Trevor McGinness"
+      person_id: "106144"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Rob White"
+      person_id: "93632"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Robert Etter"
+      person_id: "94068"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Robert Kaplowitz"
+      person_id: "94328"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Eric Suquet"
+      person_id: "31261"
+    - department: "design"
+      role: "Assistant Set Designer and Backdrop Photo"
+      name: "Donyale Werle"
+      person_id: "24510"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Heather Dunbar"
+      person_id: "44852"
   producers:
     - role: "associate producer"
       name: "Morton Swinsky"
@@ -99,6 +167,69 @@ people:
     - role: "producer (original producer)"
       name: "Shakespeare  Company"
       person_id: "99458"
+    - role: "Producer"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Producer"
+      name: "Manhattan Ensemble Theater"
+      person_id: "pbp-manhattanensembletheater"
+    - role: "MET Producer"
+      name: "David Fishelson"
+      person_id: "pbp-davidfishelson"
+    - role: "Producer"
+      name: "Randall L Wreghitt"
+      person_id: "91297"
+    - role: "Producer"
+      name: "Jerry Benjamin"
+      person_id: "pbp-jerrybenjamin"
+    - role: "Producer"
+      name: "Cindy Benjamin"
+      person_id: "pbp-cindybenjamin"
+    - role: "Producer"
+      name: "Cheryl Milstein"
+      person_id: "pbp-cherylmilstein"
+    - role: "Producer"
+      name: "Philip Milstein"
+      person_id: "pbp-philipmilstein"
+    - role: "Producer"
+      name: "Jerome L. Stern"
+      person_id: "pbp-jeromelstern"
+    - role: "Producer"
+      name: "David Steiner"
+      person_id: "pbp-davidsteiner"
+    - role: "Producer"
+      name: "Sylvia Steiner"
+      person_id: "pbp-sylviasteiner"
+    - role: "Associate Producer"
+      name: "Lynne Peyser"
+      person_id: "70513"
+    - role: "Associate Producer"
+      name: "Stephen Herman"
+      person_id: "pbp-stephenherman"
+    - role: "Associate Producer"
+      name: "Zev Guber"
+      person_id: "pbp-zevguber"
+    - role: "Associate Producer"
+      name: "Dede Harris"
+      person_id: "pbp-dedeharris"
+    - role: "Associate Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Associate Producer"
+      name: "Sharon Karmazin"
+      person_id: "99530"
+    - role: "Associate Producer"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "Associate Producer"
+      name: "James E. Sparnon"
+      person_id: "pbp-jamesesparnon"
+    - role: "Associate Producer"
+      name: "Sandra Garner"
+      person_id: "pbp-sandragarner"
+    - role: "Original Producer"
+      name: "Shakespeare &amp; Company"
+      person_id: "pbp-shakespeareampcompany"
   crew:
     - role: "production stage manager"
       name: "Charles M. Turner III"
@@ -109,6 +240,12 @@ people:
     - role: "wardrobe supervisor"
       name: "Trevor McGinness"
       person_id: "106144"
+    - role: "Wardrobe Supervisor"
+      name: "Trevor McGinness"
+      person_id: "106144"
+    - role: "Production Stage Manager"
+      name: "Charles M. Turner III"
+      person_id: "16671"
   orchestra: []
   replacements: []
 box_office:
@@ -482,7 +619,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -510,7 +646,7 @@ sources:
 
 # Golda's Balcony
 
-*Original play · opened 15 October 2003 at the Hayes Theatre, New York*
+*Original play · opened 15 October 2003 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -521,12 +657,13 @@ Golda's Balcony is a play by William Gibson. It premiered in 2003, starring Tova
 | Field | Value |
 | --- | --- |
 | Opened | 2003-10-15 |
-| Previewed from | — |
+| Previewed from | 2003-10-03 |
+| Previews | 14 |
 | Closed | 2005-01-02 |
 | Performances | 493 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -545,6 +682,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -553,6 +694,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Nell Balaban |
+| Director | Scott Schwartz |
+| MET Creative Director | Kevin J Gillespie |
 | assistant director | Nell Balaban |
 | manhattan ensemble theater creative director | Kevin J Gillespie |
 
@@ -560,6 +704,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Trevor McGinness |
+| Assistant Set Designer | Heather Dunbar |
+| Assistant Set Designer and Backdrop Photo | Donyale Werle |
+| Associate Lighting Designer | Rob White |
+| Associate Projection Designer | Eric Suquet |
+| Associate Set Designer | Todd Potter |
+| Associate Sound Design | Robert Kaplowitz |
+| Associate Sound Designer | Robert Etter |
+| Costume Design | Jess Goldstein |
+| Golda Meir Makeup | John Caglione Jr. |
+| Lighting Design | Howell Binkley |
+| Sound Design | Mark Bennett |
+| Video and Projection Design | batwin + robin productions |
+| Wig Design | Paul Huntley |
 | assistant scenic designer | Donyale Werle |
 | associate lighting designer | Rob White |
 | associate projection designer | Eric Suquet |
@@ -575,6 +733,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Manhattan Ensemble Theater |
+| Associate Producer | Dede Harris, James E. Sparnon, Lynne Peyser, Morton Swinsky, Ruth Hendel, Sandra Garner, Sharon Karmazin, Stephen Herman, Zev Guber |
+| Company Manager | Cheryl Dennis |
+| General Manager | Roy Gabay |
+| MET Business Manager | Sara S Sahin |
+| MET General Manager | Laura K. von Holt |
+| MET Marketing Associate | Perrie Samotin |
+| MET Producer | David Fishelson |
+| Original Producer | Shakespeare &amp; Company |
+| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg &amp; Associates, Rick Miramontez, Tom D'Ambrosio |
+| Producer | Cheryl Milstein, Cindy Benjamin, David Steiner, Jerome L. Stern, Jerry Benjamin, Manhattan Ensemble Theater, Philip Milstein, Randall L Wreghitt, Roy Gabay, Sylvia Steiner |
 | advertising & marketing | Manhattan Ensemble Theatre |
 | associate producer | Morton Swinsky |
 | company manager | Cheryl Dennis |
@@ -589,6 +758,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Charles M. Turner III |
+| Wardrobe Supervisor | Trevor McGinness |
 | production manager | Gene O'Donovan |
 | production stage manager | Charles M. Turner III |
 | wardrobe supervisor | Trevor McGinness |
@@ -601,6 +772,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Music | Mark Bennett |
+| Dramaturg | Aaron Leichter |
+| Photographer | Aaron Epstein |
+| Playwright | William Gibson |
+| Production Associate | Francesca Channing Secco |
+| Production Management | Aurora Productions, Gene O'Donovan |
+| Properties Artisan | Kathy FabianPropstar |
+| Set Design | Anna Louizos |
 | dramaturg | Aaron Leichter |
 | playwright | William Gibson |
 | production associate | Francesca Channing Secco |
@@ -647,7 +826,6 @@ The term "Golda's Balcony" refers to the nickname given to an area inside the se
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.

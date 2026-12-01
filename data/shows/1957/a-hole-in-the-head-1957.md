@@ -129,6 +129,10 @@ people:
       role: "director"
       name: "Garson Kanin"
       person_id: "37660"
+    - department: "direction"
+      role: "Director"
+      name: "Garson Kanin"
+      person_id: "37660"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -141,10 +145,36 @@ people:
       role: "costume designer"
       name: "Patton Campbell"
       person_id: "87378"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patton Campbell"
+      person_id: "87378"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "The Producers Theatre"
+      person_id: "103880"
   crew:
     - role: "production stage manager"
       name: "Peter Zeisler"
@@ -152,6 +182,15 @@ people:
     - role: "stage manager"
       name: "Walter Neal"
       person_id: "109225"
+    - role: "Production Stage Manager"
+      name: "Peter Zeisler"
+      person_id: "89495"
+    - role: "Stage Manager"
+      name: "Walter Neal"
+      person_id: "109225"
+    - role: "Stage Manager"
+      name: "Louise Erickson"
+      person_id: "69433"
   orchestra: []
   replacements: []
 box_office:
@@ -261,6 +300,7 @@ The film introduced the Academy Award-winning song "High Hopes" by Sammy Cahn an
 | --- | --- |
 | Opened | 1957-02-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-07-13 |
 | Performances | 156 |
 | Intermissions | 0 |
@@ -296,6 +336,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -304,12 +348,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Garson Kanin |
 | director | Garson Kanin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Lisa Jalowetz, Robert Randolph |
+| Costume Design | Patton Campbell |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Boris Aronson |
 | costume designer | Patton Campbell |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Boris Aronson |
@@ -318,6 +367,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ben Rosenberg |
+| Press Representative | Abner D Klipstein, Barry Hyams |
+| Producer | Robert Whitehead, The Producers Theatre |
 | press representative | Abner D Klipstein |
 | producer | Robert Whitehead |
 
@@ -325,6 +377,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter Zeisler |
+| Stage Manager | Louise Erickson, Walter Neal |
 | production stage manager | Peter Zeisler |
 | stage manager | Walter Neal |
 
@@ -336,6 +390,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arnold Schulman |
 | playwright | Arnold Schulman |
 
 ## Box Office

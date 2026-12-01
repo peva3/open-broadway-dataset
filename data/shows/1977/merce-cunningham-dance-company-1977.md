@@ -103,6 +103,7 @@ sources:
 | --- | --- |
 | Opened | 1977-01-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1977-01-23 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -121,6 +122,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

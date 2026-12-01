@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-05-12"
-  closing: null
+  closing: "1930-05-17"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "New Yorker Theatre"
       city: "New York"
       start: "1930-05-12"
-      end: null
+      end: "1930-05-17"
       note: null
   pre_broadway:
     flagged: false
@@ -219,6 +219,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Kaare"
+      performer: "Robert Fischer"
+      person_id: "94099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gunnar's Man"
+      performer: "John Swor"
+      person_id: "58631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sigurd's Man"
+      performer: "Thomas Rimshart Watkins, Jr."
+      person_id: "pbp-thomasrimshartwatkinsjr"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,10 +248,21 @@ people:
       role: "director"
       name: "Blanche Yurka"
       person_id: "11886"
+    - department: "direction"
+      role: "Director"
+      name: "Blanche Yurka"
+      person_id: "11886"
+    - department: "direction"
+      role: "Director"
+      name: "Thomas Wilfred"
+      person_id: "pbp-thomaswilfred"
   producers:
     - role: "producer"
       name: "Richard Herndon"
       person_id: "92815"
+    - role: "Producer"
+      name: "Richard G Herndon"
+      person_id: "92740"
   crew: []
   orchestra: []
   replacements: []
@@ -267,7 +299,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -297,12 +328,13 @@ sources:
 | --- | --- |
 | Opened | 1930-05-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-05-17 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | New Yorker Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -316,6 +348,7 @@ No pre-Broadway engagement recorded.
 | Egil | Richard Jack |
 | Gunnar | Charles Waldron |
 | Gunnar's Man | John Moran |
+| Gunnar's Man | John Swor |
 | Gunnar's Man | Robert Christy |
 | Hjordis | Blanche Yurka |
 | Hjordis' Lady in Waiting | Catherine Meredith |
@@ -327,6 +360,7 @@ No pre-Broadway engagement recorded.
 | Hjordis' Man | Chester Leighty |
 | Hjordis' Man | Jay Lindsey |
 | Kaare | Robert C Fischer |
+| Kaare | Robert Fischer |
 | Ornulf | Richard Hale |
 | Ornulf's Son | William Gear |
 | Ornulf's Son | William Warren |
@@ -338,6 +372,7 @@ No pre-Broadway engagement recorded.
 | Sigurd's Man | Frank Ryan |
 | Sigurd's Man | Arthur Row |
 | Sigurd's Man | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Sigurd's Man | Thomas Rimshart Watkins, Jr. |
 | Thorolf | Edwin Philips |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -345,6 +380,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -354,6 +393,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Blanche Yurka, Thomas Wilfred |
 | director | Blanche Yurka |
 
 ## Design
@@ -364,6 +404,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Richard G Herndon |
 | producer | Richard Herndon |
 
 ## Stage Crew
@@ -378,6 +419,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 
 ## Box Office
@@ -398,7 +440,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

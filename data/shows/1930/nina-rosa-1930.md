@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-09-20"
-  closing: null
+  closing: "1931-01-17"
 counts:
   previews: null
   performances: 137
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1930-09-20"
-      end: null
+      end: "1931-01-17"
       note: null
   pre_broadway:
     flagged: false
@@ -604,6 +604,125 @@ people:
       start: null
       end: null
       note: null
+    - character: "Corrina"
+      performer: "Armida"
+      person_id: "pbp-armida"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Wilson"
+      performer: "George Anderson"
+      person_id: "pbp-georgeanderson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enta; Ensemble"
+      performer: "Sybil Comer"
+      person_id: "102463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spirit Dancer"
+      performer: "Kalil-Ogly"
+      person_id: "pbp-kalilogly"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maca; Ensemble"
+      performer: "Judy Lane"
+      person_id: "60799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paca; Ensemble"
+      performer: "Norma Leyland"
+      person_id: "85313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choclo; Ensemble"
+      performer: "Katherine Skidmore"
+      person_id: "62386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mona; Ensemble"
+      performer: "Mona Soltis"
+      person_id: "81624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gaucho; Ensemble"
+      performer: "Roy Vitalis"
+      person_id: "96646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spirit Dancer"
+      performer: "Yo-Hay-Tong"
+      person_id: "pbp-yohaytong"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chiqita; Gaucho Dancer"
+      performer: "Cortez and Peggy"
+      person_id: "19850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chinaman; Ensemble"
+      performer: "Richard Koch"
+      person_id: "92885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Morgan"
+      person_id: "51938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "May Muth"
+      person_id: "77741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gaucho"
+      performer: "Walter Palm"
+      person_id: "109243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Peddler"
+      performer: "Alfred Russ"
+      person_id: "3044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gaucho"
+      performer: "Arthur Singer"
+      person_id: "7308"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -616,10 +735,22 @@ people:
       role: "musical director"
       name: "Max Meth"
       person_id: "77372"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "music"
+      role: "Orchestration"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "direction"
       role: "director"
       name: "J C Huffman"
       person_id: "49297"
+    - department: "direction"
+      role: "Director"
+      name: "JC Huffman"
+      person_id: "49872"
     - department: "design"
       role: "costume designer"
       name: "Orry Kelly"
@@ -628,10 +759,24 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Orry Kelly"
+      person_id: "86174"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
   crew: []
   orchestra: []
   replacements: []
@@ -668,7 +813,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -690,7 +834,7 @@ sources:
 
 # Nina Rosa
 
-*Original musical · opened 20 September 1930 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 20 September 1930 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -698,12 +842,13 @@ sources:
 | --- | --- |
 | Opened | 1930-09-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-01-17 |
 | Performances | 137 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -714,9 +859,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bob Wilson | "i" George Anderson |
+| Bob Wilson | George Anderson |
 | Chico | Victor Casmore |
 | Chinaman | Richard Koch |
+| Chinaman; Ensemble | Richard Koch |
+| Chiqita; Gaucho Dancer | Cortez and Peggy |
+| Choclo; Ensemble | Katherine Skidmore |
 | Corinna | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Corrina | Armida |
 | Dick | George Kirk |
 | Dolores | Evelyn King |
 | Don Fernando | Clay Clement |
@@ -757,6 +907,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ivan Izmailov |
 | Ensemble | James Duffus |
 | Ensemble | James McClymont |
+| Ensemble | James Morgan |
 | Ensemble | "iii" James Morgan |
 | Ensemble | Joan Neilan |
 | Ensemble | Julia Barker |
@@ -769,6 +920,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Margaret Samson |
 | Ensemble | Arthur Singer |
 | Ensemble | Marynia Apel |
+| Ensemble | May Muth |
 | Ensemble | Azeada Charkouie |
 | Ensemble | Mona Soltis |
 | Ensemble | Muriel Seely |
@@ -780,19 +932,29 @@ No pre-Broadway engagement recorded.
 | Ensemble | Roy Vitalis |
 | Ensemble | Ruth Bannon |
 | Ensemble | Serge Vino |
+| Ensemble; Gaucho | Walter Palm |
+| Ensemble; Gaucho | Arthur Singer |
+| Ensemble; Peddler | Alfred Russ |
 | Enta | Sybil Comer |
+| Enta; Ensemble | Sybil Comer |
 | Gaucho | Edwin Drake |
 | Gaucho Dancer | Cortez and Peggy |
+| Gaucho; Ensemble | Roy Vitalis |
 | Harry | Zachary Caully |
 | Jack Haines | Guy Robertson |
 | Jimmy Blakeley | Jack Sheehan |
 | John Craig | Stanley Jessup |
 | Maca | Judy Lane |
+| Maca; Ensemble | Judy Lane |
+| Mona; Ensemble | Mona Soltis |
 | Nina Rosa Stradella | Ethelind Terry |
 | Pablo | Leonard Ceeley |
 | Paca | Norma Leyland |
+| Paca; Ensemble | Norma Leyland |
 | Ramido | John Tomney |
 | Silvers | Don Barclay |
+| Spirit Dancer | Kalil-Ogly |
+| Spirit Dancer | Yo-Hay-Tong |
 | Tom | Frank Horn |
 | Yana | Belle Sylvia |
 
@@ -802,10 +964,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Max Meth |
+| Orchestration | Hans Spialek |
 | musical director | Max Meth |
 | orchestrator | Hans Spialek |
 
@@ -813,12 +981,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | JC Huffman |
 | director | J C Huffman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Orry Kelly |
+| Scenic Design | Watson Barratt |
 | costume designer | Orry Kelly |
 | scenic designer | Watson Barratt |
 
@@ -826,6 +997,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -840,6 +1012,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Otto Harbach |
+| Book | Otto Harbach |
+| Lyrics | Irving Caesar |
+| Music | Sigmund Romberg |
+| Production Supervisor | JJ Shubert |
 | production supervisor | Jacob J Shubert |
 
 ## Box Office
@@ -860,7 +1037,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

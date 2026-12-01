@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-03-14"
   opening: "1962-03-15"
   closing: "1963-08-03"
 counts:
@@ -19,8 +19,8 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "3/14/1962 - 9/29/1962 54th Street Theatr"
-      city: null
+    - name: "54th Street Theatre"
+      city: "New York"
       start: "1962-03-15"
       end: "1963-08-03"
       note: null
@@ -275,7 +275,83 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Barbara McNair"
+      person_id: "8319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Howard Keel"
+      person_id: "47452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Gabrielle Bertin"
+      performer: "Ann Hodges"
+      person_id: "5299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Beatrice Salten"
+      person_id: "8881"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "David Jordan; Mike Robinson"
+      performer: "John Carter"
+      person_id: "57094"
+      covers: null
+      start: null
+      end: null
+    - character: "Barbara Woodruff"
+      performer: "Vi Valesco"
+      person_id: "107071"
+      covers: null
+      start: null
+      end: null
+    - character: "Louis dePourtal"
+      performer: "Paul Cambeilh"
+      person_id: "87497"
+      covers: null
+      start: null
+      end: null
+    - character: "Comfort O'Connell; Mollie Plummer"
+      performer: "Ann Hodges"
+      person_id: "5299"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabrielle Bertin"
+      performer: "Diana Hrubetz"
+      person_id: "23281"
+      covers: null
+      start: null
+      end: null
+    - character: "Luc Delbert"
+      performer: "Alan Johnson"
+      person_id: "1852"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeanette Valmy"
+      performer: "Dellas Rennie"
+      person_id: "22875"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcello Agnolotti"
+      performer: "Calvin von Reinhold"
+      person_id: "14027"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -295,6 +371,18 @@ people:
       role: "composer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - department: "music"
+      role: "Musical Director"
+      name: "Peter Matz"
+      person_id: "89326"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Milton Greene"
+      person_id: "80080"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
     - department: "direction"
       role: "associate choreographer"
       name: "Buddy Schwab"
@@ -303,6 +391,18 @@ people:
       role: "director"
       name: "Joe Layton"
       person_id: "56380"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Buddy Schwab"
+      person_id: "13440"
     - department: "design"
       role: "scenic designer"
       name: "David Hays"
@@ -315,10 +415,33 @@ people:
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Costume Design"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer (in association with)"
       name: "Samuel Taylor"
       person_id: "98426"
+    - role: "Producer"
+      name: "Richard Rodgers"
+      person_id: "93093"
   crew:
     - role: "production stage manager"
       name: "Charles Atkin"
@@ -326,6 +449,15 @@ people:
     - role: "assistant stage manager"
       name: "\"i\" Harry Clark"
       person_id: "43840"
+    - role: "Production Stage Manager"
+      name: "Charles Atkin"
+      person_id: "99413"
+    - role: "Stage Manager"
+      name: "Fred Smith"
+      person_id: "36639"
+    - role: "Assistant Stage Manager"
+      name: "Harry Clark"
+      person_id: "pbp-harryclark"
   orchestra:
     - instrument: "clarinet"
       performer: "Aaron Sachs"
@@ -355,7 +487,63 @@ people:
       performer: "Walter Wegner"
       person_id: "109363"
       chair: null
-  replacements: []
+    - instrument: "Bassoon"
+      performer: "Walter Kane"
+      person_id: "109144"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Aaron Sachs"
+      person_id: "500"
+      chair: null
+    - instrument: "Drums"
+      performer: "Ronnie Bedford"
+      person_id: "95851"
+      chair: null
+    - instrument: "Flute"
+      performer: "Walter Wegner"
+      person_id: "109363"
+      chair: null
+    - instrument: "Oboe"
+      performer: "Ernie Mauro"
+      person_id: "31647"
+      chair: null
+    - instrument: "Trombone"
+      performer: "James Dahl"
+      person_id: "51386"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "James Sedlar"
+      person_id: "52139"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Vi Velasco"
+      person_id: "107072"
+      character: "Barbara Woodruff"
+    - role: "Replacement Performer"
+      name: "Curtis Hood"
+      person_id: "20135"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Nancy Lynch"
+      person_id: "83533"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Dick Colacino"
+      person_id: "pbp-dickcolacino"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Michael Mauer"
+      person_id: "pbp-michaelmauer"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Ruth Anne King"
+      person_id: "pbp-ruthanneking"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Gene GeBauer"
+      person_id: "37947"
+      character: "Marcello Agnolotti"
 box_office:
   source: null
   first_week: null
@@ -446,7 +634,7 @@ awards:
     result: "nominated"
     recipient: "Donald Brooks"
     recipient_type: "person"
-    person_id: null
+    person_id: "24181"
     productions:
       - "No Strings"
     production_ids:
@@ -520,11 +708,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -548,7 +734,7 @@ sources:
 
 # No Strings
 
-*Original musical · opened 15 March 1962 at the 3/14/1962 - 9/29/1962 54th Street Theatr*
+*Original musical · opened 15 March 1962 at the 54th Street Theatre, New York*
 
 ## Summary
 
@@ -559,12 +745,13 @@ No Strings is a musical drama with book by Samuel A. Taylor and words and music 
 | Field | Value |
 | --- | --- |
 | Opened | 1962-03-15 |
-| Previewed from | — |
+| Previewed from | 1962-03-14 |
+| Previews | unknown |
 | Closed | 1963-08-03 |
 | Performances | 580 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | 3/14/1962 - 9/29/1962 54th Street Theatr |
+| Broadway theatre | 54th Street Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -599,8 +786,10 @@ No pre-Broadway engagement recorded.
 | Dancer | Michael Maurer |
 | Dancer | Bea Salten |
 | Dancer | Patti Pappathatos |
+| Dancer | Beatrice Salten |
 | Dancer | Sandy Leeds |
 | Dancer | Scott Hunter |
+| Dancer; Gabrielle Bertin | Ann Hodges |
 | David Jordan | John Carter |
 | David Jordan | Richard Kiley |
 | Gabrielle Bertin | Ann Hodges |
@@ -610,17 +799,43 @@ No pre-Broadway engagement recorded.
 | Marcello Agnolotti | Paul Cambeilh |
 | Mike Robinson | Don Chastain |
 | Mollie Plummer | Polly Rowles |
+| Unnamed role | Howard Keel |
+| Unnamed role | Barbara McNair |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barbara Woodruff | Vi Valesco | Understudy/Swing |
+| Comfort O'Connell; Mollie Plummer | Ann Hodges | Understudy/Swing |
+| David Jordan; Mike Robinson | John Carter | Understudy/Swing |
+| Gabrielle Bertin | Diana Hrubetz | Understudy/Swing |
+| Jeanette Valmy | Dellas Rennie | Understudy/Swing |
+| Louis dePourtal | Paul Cambeilh | Understudy/Swing |
+| Luc Delbert | Alan Johnson | Understudy/Swing |
+| Marcello Agnolotti | Calvin von Reinhold | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barbara Woodruff | Vi Velasco | Replacement Performer |
+| Dancer | Curtis Hood | Replacement Performer |
+| Dancer | Nancy Lynch | Replacement Performer |
+| Dancer | Dick Colacino | Replacement Performer |
+| Dancer | Michael Mauer | Replacement Performer |
+| Dancer | Ruth Anne King | Replacement Performer |
+| Marcello Agnolotti | Gene GeBauer | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Milton Greene |
+| Music Orchestrations | Ralph Burns |
+| Musical Director | Peter Matz |
 | assistant conductor | Milton Greene |
 | composer | Richard Rodgers |
 | dance music arranger | Peter Matz |
@@ -630,6 +845,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Buddy Schwab |
+| Choreographer | Joe Layton |
+| Director | Joe Layton |
 | associate choreographer | Buddy Schwab |
 | director | Joe Layton |
 
@@ -637,6 +855,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Donald Brooks, Fred Voelpel |
+| Hair Design | Ronald Demann |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Fred Voelpel |
 | hair designer | Ronald De Mann |
 | scenic designer | David Hays |
@@ -645,6 +867,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting | Edward Blum |
+| Company Manager | Maurice Winters |
+| General Manager | Morris Jacobs |
+| Press Representative | Arlene Wolf, Ben Washer, Frank Goodman |
+| Producer | Richard Rodgers |
 | advertising | Lawrence Weiner And Associates |
 | casting | Edward Blum |
 | company manager | Maurice Winters |
@@ -656,6 +884,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Harry Clark |
+| Production Stage Manager | Charles Atkin |
+| Stage Manager | Fred Smith |
 | assistant stage manager | "i" Harry Clark |
 | production stage manager | Charles Atkin |
 
@@ -663,6 +894,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bassoon | Walter Kane |
+| Clarinet | Aaron Sachs |
+| Drums | Ronnie Bedford |
+| Flute | Walter Wegner |
+| Oboe | Ernie Mauro |
+| Trombone | James Dahl |
+| Trumpet | James Sedlar |
 | bassoon | Walter Kane |
 | clarinet | Aaron Sachs |
 | drums | Ronnie Bedford |
@@ -675,6 +913,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Samuel Taylor |
+| Dance Arrangements | Peter Matz |
+| Dance Captain | Wakefield Poole |
+| Dresses for Diahann Carroll, Polly Rowles, and Bernie Massi Designed | Donald Brooks |
+| Lyrics | Richard Rodgers |
+| Music | Richard Rodgers |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Produced in Association with | Samuel Taylor |
+| Production Supervisor | Jerome Whyte |
 | assistant to fred voelpel | E Oliver Olsen |
 | bookwriter | Samuel Taylor |
 | dance captain | Wakefield Poole |
@@ -713,13 +960,12 @@ Fashion model Barbara Woodruff, living in Paris, meets and falls in love with ex
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

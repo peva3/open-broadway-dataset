@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-10-11"
-  closing: null
+  closing: "1933-10-31"
 counts:
   previews: null
   performances: 14
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1933-10-11"
-      end: null
+      end: "1933-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -373,6 +373,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "General Courot"
+      performer: "George Anderson"
+      person_id: "pbp-georgeanderson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Lady; Le Femme de Chambre"
+      performer: "Florence Arlington"
+      person_id: "33915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margot; Second Lady"
+      performer: "Jane Farrell"
+      person_id: "52562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Buvette"
+      performer: "Robert Long"
+      person_id: "pbp-robertlong"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mussolini"
+      performer: "Frank Marino"
+      person_id: "35723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Guard"
+      performer: "Kermit Miller"
+      person_id: "63556"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -381,12 +423,23 @@ people:
       role: "director (staging)"
       name: "Arthur Lubin"
       person_id: "7154"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Lubin"
+      person_id: "7154"
     - department: "design"
       role: "scenic designer"
       name: "Arthur P Segal"
       person_id: "7223"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Arthur P Segal"
+      person_id: "7223"
   producers:
     - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
   crew: []
@@ -425,7 +478,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -447,7 +499,7 @@ sources:
 
 # Her Man of Wax
 
-*Original play · opened 11 October 1933 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 11 October 1933 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -455,12 +507,13 @@ sources:
 | --- | --- |
 | Opened | 1933-10-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-10-31 |
 | Performances | 14 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -494,9 +547,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ada Curry |
 | Ensemble | Mary Ackley |
 | Ensemble | Richard Ross |
+| Ensemble; Guard | Kermit Miller |
 | First Lady | Florence Arlington |
+| First Lady; Le Femme de Chambre | Florence Arlington |
 | First Reporter | Rodrick Benton |
 | General Courot | "i" George Anderson |
+| General Courot | George Anderson |
 | General Du Marais | John E Wheeler |
 | General Louis L'Oiseaux | Moroni Olsen |
 | Guard | Kermit Miller |
@@ -510,7 +566,9 @@ No pre-Broadway engagement recorded.
 | Le Brun | Mortimer H Weldon |
 | Lola Valette | Louise Kirtland |
 | Margot | Jane Farrell |
+| Margot; Second Lady | Jane Farrell |
 | Mons Swartz | Albert Gloria |
+| Mussolini | Frank Marino |
 | Mussolini | "ii" Frank Marino |
 | Napoleon | Lloyd Corrigan |
 | Philip | Kenneth Patterson |
@@ -518,6 +576,7 @@ No pre-Broadway engagement recorded.
 | Scandinavian Delegate | Frederic Persson |
 | Second Reporter | Martin Abbott |
 | Senator Buvette | "i" Robert Long |
+| Senator Buvette | Robert Long |
 | Third Reporter | Ricardo Bengali |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -525,6 +584,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -534,18 +597,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Lubin |
 | director (staging) | Arthur Lubin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Arthur P Segal |
 | scenic designer | Arthur P Segal |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Shubert |
 | producer | Lee Shubert |
 
 ## Stage Crew
@@ -560,6 +626,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From the German of | Walter Hasenclever |
+| Writer | Julian F Thompson |
 | playwright | Julian F Thompson |
 
 ## Box Office
@@ -580,7 +648,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

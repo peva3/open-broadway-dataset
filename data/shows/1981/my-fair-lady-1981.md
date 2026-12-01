@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-08-14"
   opening: "1981-08-18"
   closing: "1981-11-29"
 counts:
-  previews: null
+  previews: 5
   performances: 120
   intermissions: 1
 runtime_minutes: null
@@ -367,7 +367,240 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Cheryl Kennedy"
+      person_id: "pbp-cherylkennedy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freddy Eynsford-Hill"
+      performer: "Nick Wyman"
+      person_id: "84730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Busker; Dancing Ensemble"
+      performer: "Eric Alderfer"
+      person_id: "31099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Lord Boxington"
+      performer: "Richard Ammon"
+      person_id: "92470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bystander; Dancing Ensemble"
+      performer: "Joseph Billone"
+      person_id: "59424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Singing Ensemble"
+      performer: "Frank Bouley"
+      person_id: "35236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Cockney; Singing Ensemble"
+      performer: "Jeffrey Calder"
+      person_id: "54279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Cockney; Footman; Singing Ensemble"
+      performer: "John Caleb"
+      person_id: "57059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Bystander; Second Cockney; Singing Ensemble"
+      performer: "Ned Coulter"
+      person_id: "84035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hoxton Man; Jamie"
+      performer: "Clifford Fearl"
+      person_id: "19076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Busker; Chauffeur; Constable; Dancing Ensemble"
+      performer: "Alan Gilbert"
+      person_id: "1823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant; Singing Ensemble"
+      performer: "Jeralyn Glass"
+      person_id: "54687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Queen of Transylvania"
+      performer: "Svetlana McLee"
+      person_id: "102432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Busker; Dancing Ensemble"
+      performer: "Lisa Guignard"
+      person_id: "67989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Bartender; Major-Domo; Singing Ensemble"
+      performer: "David Cale Johnson"
+      person_id: "21592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant; Singing Ensemble"
+      performer: "Ellen McLain"
+      person_id: "29975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant; Singing Ensemble"
+      performer: "David Miles"
+      person_id: "22065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Boxington; Mrs. Hopkins; Singing Ensemble"
+      performer: "Mary O'Brien"
+      person_id: "76151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Footman; Second Bartender; Singing Ensemble; Third Cockney"
+      performer: "Ned Peterson"
+      person_id: "84059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant; Singing Ensemble"
+      performer: "Judith Thiergaard"
+      person_id: "60743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Flower Girl"
+      performer: "Karen Toto"
+      person_id: "61846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Mrs. Higgins' Maid"
+      performer: "Elizabeth Worthington"
+      person_id: "29812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ambassador; Harry; Selsey Man"
+      performer: "Ben Wrigley"
+      person_id: "9343"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Henry Higgins"
+      performer: "Michael Allinson"
+      person_id: "78410"
+      covers: null
+      start: null
+      end: null
+    - character: "Eliza Doolittle"
+      performer: "Valerie Lee"
+      person_id: "106607"
+      covers: null
+      start: null
+      end: null
+    - character: "Eliza Doolittle"
+      performer: "Kitty Sullivan"
+      person_id: "64048"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Scott Harris"
+      person_id: "98989"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Karen Paskow"
+      person_id: "61824"
+      covers: null
+      start: null
+      end: null
+    - character: "Jamie; Zoltan Karpathy"
+      performer: "Frank Bouley"
+      person_id: "35236"
+      covers: null
+      start: null
+      end: null
+    - character: "Freddy Eynsford-Hill"
+      performer: "Jeffrey Calder"
+      person_id: "54279"
+      covers: null
+      start: null
+      end: null
+    - character: "Colonel Pickering"
+      performer: "Clifford Fearl"
+      person_id: "19076"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Higgins; Mrs. Hopkins"
+      performer: "Harriet Medin"
+      person_id: "43572"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Eynsford-Hill; Mrs. Pearce"
+      performer: "Mary O'Brien"
+      person_id: "76151"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry"
+      performer: "Jack Sevier"
+      person_id: "50645"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfred P. Doolittle"
+      performer: "Ben Wrigley"
+      person_id: "9343"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -391,6 +624,14 @@ people:
       role: "musical director"
       name: "Theodore Saidenberg"
       person_id: "104191"
+    - department: "music"
+      role: "Musical Director"
+      name: "Franz Allers"
+      person_id: "36242"
+    - department: "music"
+      role: "Conductor"
+      name: "Robert Kreis"
+      person_id: "94359"
     - department: "direction"
       role: "choreographer (recreation)"
       name: "Crandall Diehl"
@@ -403,6 +644,18 @@ people:
       role: "director"
       name: "Patrick Garland"
       person_id: "87179"
+    - department: "direction"
+      role: "Director"
+      name: "Patrick Garland"
+      person_id: "87179"
+    - department: "direction"
+      role: "Musical Staging and Choreography"
+      name: "Crandall Diehl"
+      person_id: "20013"
+    - department: "direction"
+      role: "Musical Staging and Choreography Based on the Original by"
+      name: "Hanya Holm"
+      person_id: "43141"
     - department: "design"
       role: "costume designer"
       name: "Cecil Beaton"
@@ -419,6 +672,30 @@ people:
       role: "hair and wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Co-Costume Design"
+      name: "John David Ridge"
+      person_id: "57233"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "John McClure"
+      person_id: "58098"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "associate producer"
       name: "Dome  Cutler Herman"
@@ -429,6 +706,15 @@ people:
     - role: "assistant to the producer"
       name: "Ruthann M Barshop"
       person_id: "97502"
+    - role: "Producer"
+      name: "Don Gregory"
+      person_id: "23978"
+    - role: "Producer"
+      name: "Mike Merrick"
+      person_id: "79616"
+    - role: "Associate Producer"
+      name: "Dome Productions"
+      person_id: "pbp-domeproductions"
   crew:
     - role: "stage manager"
       name: "Jack Welles"
@@ -436,6 +722,18 @@ people:
     - role: "assistant stage manager"
       name: "Paul Schneeberger"
       person_id: "87973"
+    - role: "Stage Manager"
+      name: "Jack Welles"
+      person_id: "50740"
+    - role: "Stage Manager"
+      name: "William Weaver"
+      person_id: "111687"
+    - role: "Assistant Stage Manager"
+      name: "Paul Schneeberger"
+      person_id: "87973"
+    - role: "Assistant Stage Manager"
+      name: "Scott Harris"
+      person_id: "98989"
   orchestra: []
   replacements: []
 box_office:
@@ -482,11 +780,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -523,7 +818,8 @@ The musical's 1956 Broadway production was a notable critical and popular succes
 | Field | Value |
 | --- | --- |
 | Opened | 1981-08-18 |
-| Previewed from | — |
+| Previewed from | 1981-08-14 |
+| Previews | 5 |
 | Closed | 1981-11-29 |
 | Performances | 120 |
 | Intermissions | 1 |
@@ -540,9 +836,16 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alfred P. Doolittle | Milo O'Shea |
+| Ambassador; Harry; Selsey Man | Ben Wrigley |
+| Another Bystander; Second Cockney; Singing Ensemble | Ned Coulter |
 | Busker | Alan Gilbert |
+| Busker; Chauffeur; Constable; Dancing Ensemble | Alan Gilbert |
+| Busker; Dancing Ensemble | Eric Alderfer |
+| Busker; Dancing Ensemble | Lisa Guignard |
+| Butler; Singing Ensemble | Frank Bouley |
 | Bystander | Joseph Billone |
 | Bystander/2d Cockney | Ned Coulter |
+| Bystander; Dancing Ensemble | Joseph Billone |
 | Colonel Pickering | Jack Gwillim |
 | Dancing Ensemble | "ii" Alan Gilbert |
 | Dancing Ensemble | Eric Alderfer |
@@ -556,17 +859,28 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Raul Gallyot |
 | Dancing Ensemble | Ron Crofoot |
 | Dancing Ensemble | Scott Harris |
+| Dancing Ensemble; Flower Girl | Karen Toto |
+| Dancing Ensemble; Lord Boxington | Richard Ammon |
+| Dancing Ensemble; Mrs. Higgins' Maid | Elizabeth Worthington |
+| Dancing Ensemble; Queen of Transylvania | Svetlana McLee |
 | Eliza Doolittle | Valerie Lee |
 | Eliza Doolittle | Kitty Sullivan |
 | Eliza Doolittle | Nancy Ringham |
+| First Bartender; Major-Domo; Singing Ensemble | David Cale Johnson |
+| First Cockney; Footman; Singing Ensemble | John Caleb |
 | Footman | John Caleb |
 | Footman | Ned Peterson |
+| Footman; Second Bartender; Singing Ensemble; Third Cockney | Ned Peterson |
 | Fourth Cockney | Jeffrey Calder |
+| Fourth Cockney; Singing Ensemble | Jeffrey Calder |
 | Freddy Eynsford-Hill | Nicholas Wyman |
+| Freddy Eynsford-Hill | Nick Wyman |
 | Harry | Ben Wrigley |
 | Henry Higgins | Michael Allinson |
 | Henry Higgins | Rex Harrison |
 | Hoxton Man | Clifford Fearl |
+| Hoxton Man; Jamie | Clifford Fearl |
+| Lady Boxington; Mrs. Hopkins; Singing Ensemble | Mary O'Brien |
 | Lord Boxington | Richard Ammon |
 | Major-Domo | David Cale Johnson |
 | Mrs. Eynsford-Hill | Harriet Medin |
@@ -577,6 +891,10 @@ No pre-Broadway engagement recorded.
 | Queen of Transylvania | Svetlana McLee Grody |
 | Selsey Man/Harry | Gary Gage |
 | Servant | David Miles |
+| Servant; Singing Ensemble | David Miles |
+| Servant; Singing Ensemble | Ellen McLain |
+| Servant; Singing Ensemble | Jeralyn Glass |
+| Servant; Singing Ensemble | Judith Thiergaard |
 | Singing Ensemble | Terri Gervais |
 | Singing Ensemble | Cynthia Sophiea |
 | Singing Ensemble | Diana Lynne Drew |
@@ -586,18 +904,38 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Judith Thiergaard |
 | Singing Ensemble | Julie Ann Fogt |
 | Singing Ensemble | Michael McGifford |
+| Unnamed role | Cheryl Kennedy |
 | Zoltan Karpathy | Jack Sevier |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alfred P. Doolittle | Ben Wrigley | Understudy/Swing |
+| Colonel Pickering | Clifford Fearl | Understudy/Swing |
+| Eliza Doolittle | Valerie Lee | Understudy/Swing |
+| Eliza Doolittle | Kitty Sullivan | Understudy/Swing |
+| Freddy Eynsford-Hill | Jeffrey Calder | Understudy/Swing |
+| Harry | Jack Sevier | Understudy/Swing |
+| Henry Higgins | Michael Allinson | Understudy/Swing |
+| Jamie; Zoltan Karpathy | Frank Bouley | Understudy/Swing |
+| Mrs. Eynsford-Hill; Mrs. Pearce | Mary O'Brien | Understudy/Swing |
+| Mrs. Higgins; Mrs. Hopkins | Harriet Medin | Understudy/Swing |
+| Swing | Karen Paskow | Understudy/Swing |
+| Swing | Scott Harris | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Robert Kreis |
+| Musical Director | Franz Allers |
 | composer | Frederick Loewe |
 | conductor | Robert Kreis |
 | lyricist | Alan Jay Lerner |
@@ -608,6 +946,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Patrick Garland |
+| Musical Staging and Choreography | Crandall Diehl |
+| Musical Staging and Choreography Based on the Original by | Hanya Holm |
 | choreographer | Hanya Holm |
 | choreographer (recreation) | Crandall Diehl |
 | director | Patrick Garland |
@@ -616,6 +957,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Co-Costume Design | John David Ridge |
+| Costume Design | Cecil Beaton |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Ken Billington |
+| Scenic Design | Oliver Smith |
+| Sound Design | John McClure |
 | costume designer | Cecil Beaton |
 | costume designer (co-costume designer) | John David Ridge |
 | hair and wig designer | Paul Huntley |
@@ -625,6 +972,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Assistant Company Manager | Kathryn Frawley |
+| Associate Producer | Dome Productions |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Martin Cohen |
+| General Manager | Arthur Anagnostou |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Patricia Krawitz |
+| Producer | Don Gregory, Mike Merrick |
 | advertising | Lawrence Weiner And Associates |
 | assistant company manager | Kathryn Frawley |
 | assistant to the producer | Ruthann M Barshop |
@@ -640,6 +996,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Paul Schneeberger, Scott Harris |
+| Stage Manager | Jack Welles, William Weaver |
 | assistant stage manager | Paul Schneeberger |
 | stage manager | Jack Welles |
 
@@ -651,6 +1009,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play <i>Pygmalion</i> by | George Bernard Shaw |
+| Book | Alan Jay Lerner |
+| Dance Captain | Scott Harris |
+| Lyrics | Alan Jay Lerner |
+| Music | Frederick Loewe |
+| Music Arrangements | Philip J Lang, Robert Russell Bennett |
+| Original New York Production Staged | Moss Hart |
+| Photographer | Martha Swope |
+| Technical Supervisor | Arthur P Siccardi |
 | music arrangements | "ii" Phil Lang |
 | production photographer | Martha Swope |
 | source material (based on play) | George Bernard Shaw |
@@ -691,14 +1058,12 @@ Higgins despondently visits his mother's house, where he finds Eliza. Eliza decl
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

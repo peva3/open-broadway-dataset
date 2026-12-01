@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-02-09"
   opening: "1978-02-19"
   closing: "1979-03-18"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1978-02-19"
       end: "1979-03-18"
@@ -275,7 +275,170 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Betty Comden"
+      person_id: "10545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Judy Kaye"
+      person_id: "60795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor Flanagan"
+      performer: "Thomas Batten"
+      person_id: "104355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Johnson; Imelda"
+      performer: "Willi Burke"
+      person_id: "110142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Singer; Joan"
+      performer: "Maris Clement"
+      person_id: "74258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Singer; Stage Manager"
+      performer: "Ray Gill"
+      person_id: "91518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Singer; Priest"
+      performer: "Ken Hilliard"
+      person_id: "63164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Singer; Maxwell Finch"
+      performer: "David Horwitz"
+      person_id: "21859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anita; Female Singer"
+      performer: "Carol Lugenbeal"
+      person_id: "14771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Singer; Hospital Attendant; Wardrobe Mistress"
+      performer: "Carol Lurie"
+      person_id: "14773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hospital Attendant; Male Singer; Otto Von Bismark"
+      performer: "Sal Mistretta"
+      person_id: "97834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actor; Male Singer"
+      performer: "Hal Norman"
+      person_id: "42921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop; Male Singer"
+      performer: "Charles Rule"
+      person_id: "16922"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Oscar Jaffee"
+      performer: "George Lee Andrews"
+      person_id: "39020"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Linda Poser"
+      person_id: "67807"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Gerald Teijelo"
+      person_id: "39949"
+      covers: null
+      start: null
+      end: null
+    - character: "Letitia Primrose"
+      performer: "Peggy Cooper"
+      person_id: "88516"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Johnson; Imelda"
+      performer: "Karen Gibson"
+      person_id: "61782"
+      covers: null
+      start: null
+      end: null
+    - character: "Bruce Granit"
+      performer: "Ray Gill"
+      person_id: "91518"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily Garland"
+      performer: "Judy Kaye"
+      person_id: "60795"
+      covers: null
+      start: null
+      end: null
+    - character: "Max Jacobs"
+      performer: "Craig Lucas"
+      person_id: "19977"
+      covers: null
+      start: null
+      end: null
+    - character: "Congressman Lockwood; Oliver Webb"
+      performer: "Hal Norman"
+      person_id: "42921"
+      covers: null
+      start: null
+      end: null
+    - character: "Conductor Flanagan"
+      performer: "Stanley Simmonds"
+      person_id: "100955"
+      covers: null
+      start: null
+      end: null
+    - character: "Agnes"
+      performer: "Melanie Vaughan"
+      person_id: "78051"
+      covers: null
+      start: null
+      end: null
+    - character: "Owen O'Malley"
+      performer: "David Vogel"
+      person_id: "22384"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -299,6 +462,18 @@ people:
       role: "musical director"
       name: "Paul Gemignani"
       person_id: "87628"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Nicholas Cerrato"
+      person_id: "84544"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -311,6 +486,18 @@ people:
       role: "assistant to the director"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Larry Fuller"
+      person_id: "64698"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Gerald Teijelo"
+      person_id: "39949"
     - department: "design"
       role: "costume designer"
       name: "Florence Klotz"
@@ -327,6 +514,30 @@ people:
       role: "sound designer"
       name: "Robin Wagner"
       person_id: "95189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair Design"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Richard Allen"
+      person_id: "92466"
   producers:
     - role: "associate producer"
       name: "André Pastoria"
@@ -337,6 +548,27 @@ people:
     - role: "producer"
       name: "Martin Richards"
       person_id: "75342"
+    - role: "Producer"
+      name: "Producers Circle 2, Inc."
+      person_id: "pbp-producerscircle2inc"
+    - role: "Producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+    - role: "Producer"
+      name: "Mary Lea Johnson"
+      person_id: "pbp-maryleajohnson"
+    - role: "Producer"
+      name: "James Cresson"
+      person_id: "51372"
+    - role: "Producer"
+      name: "Martin Richards"
+      person_id: "75342"
+    - role: "Associate Producer"
+      name: "Sam Crothers"
+      person_id: "98065"
+    - role: "Associate Producer"
+      name: "André Pastoria"
+      person_id: "4845"
   crew:
     - role: "stage manager"
       name: "E Bronson Platt"
@@ -344,8 +576,44 @@ people:
     - role: "production stage manager"
       name: "George Martin"
       person_id: "39096"
+    - role: "Assistant Stage Manager"
+      name: "Gerald Teijelo"
+      person_id: "39949"
+    - role: "Production Stage Manager"
+      name: "George Martin"
+      person_id: "39096"
+    - role: "Stage Manager"
+      name: "E Bronson Platt"
+      person_id: "26047"
+    - role: "Assistant Stage Manager"
+      name: "Andrew Cadiff"
+      person_id: "4666"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Christine Ebersole"
+      person_id: "17916"
+      character: "Agnes; Lily Garland"
+    - role: "Replacement Performer"
+      name: "Nick Wyman"
+      person_id: "84730"
+      character: "Bruce Granit"
+    - role: "Replacement Performer"
+      name: "Richard Bayne"
+      person_id: "pbp-richardbayne"
+      character: "Male Singer; Maxwell Finch"
+    - role: "Replacement Performer"
+      name: "Jeff Keller"
+      person_id: "54188"
+      character: "Max Jacobs"
+    - role: "Replacement Performer"
+      name: "Mel Johnson Jr."
+      person_id: "78013"
+      character: "Porter"
+    - role: "Replacement Performer"
+      name: "Ted Williams"
+      person_id: "pbp-tedwilliams"
+      character: "Redcap; Porter"
 box_office:
   source: null
   first_week: null
@@ -510,11 +778,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -539,7 +805,7 @@ sources:
 
 # On the Twentieth Century
 
-*Original musical · opened 19 February 1978 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 19 February 1978 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -551,12 +817,13 @@ The musical ran on Broadway in 1978–1979, running for 449 performances and win
 | Field | Value |
 | --- | --- |
 | Opened | 1978-02-19 |
-| Previewed from | — |
+| Previewed from | 1978-02-09 |
+| Previews | unknown |
 | Closed | 1979-03-18 |
 | Performances | 449 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -567,19 +834,27 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Actor; Male Singer | Hal Norman |
 | Agnes | Judy Kaye |
 | Anita | Carol Lugenbeal |
+| Anita; Female Singer | Carol Lugenbeal |
+| Bishop; Male Singer | Charles Rule |
 | Bruce Granit | Kevin Kline |
+| Conductor Flanagan | Thomas Batten |
 | Conductor Flanagan | Tom Batten |
 | Congressman Lockwood | Rufus Smith |
 | Dr. Johnson | Willi Burke |
+| Dr. Johnson; Imelda | Willi Burke |
 | Female Singer | Susan Cella |
 | Female Singer | Carol Lurie |
 | Female Singer | Karen Gibson |
 | Female Singer | Maris Clement |
 | Female Singer | Melanie Vaughan |
 | Female Singer | Peggy Cooper |
+| Female Singer; Hospital Attendant; Wardrobe Mistress | Carol Lurie |
+| Female Singer; Joan | Maris Clement |
 | Hospital Attendant | Sal Mistretta |
+| Hospital Attendant; Male Singer; Otto Von Bismark | Sal Mistretta |
 | Letitia Primrose | Imogene Coca |
 | Lily Garland | Madeline Kahn |
 | Male Singer | Charles Rule |
@@ -587,6 +862,9 @@ No pre-Broadway engagement recorded.
 | Male Singer | David Vogel |
 | Male Singer | Hal Norman |
 | Male Singer | Ken Hilliard |
+| Male Singer; Maxwell Finch | David Horwitz |
+| Male Singer; Priest | Ken Hilliard |
+| Male Singer; Stage Manager | Ray Gill |
 | Max Jacobs | George Lee Andrews |
 | Maxwell Finch | David Horwitz |
 | Oliver Webb | Dean Dittman |
@@ -602,17 +880,46 @@ No pre-Broadway engagement recorded.
 | Redcap | Mel Johnson Jr. |
 | Stage Manager | Ray Gill |
 | Train Secretary Rogers | Stanley Simmonds |
+| Unnamed role | Betty Comden |
+| Unnamed role | Judy Kaye |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes | Melanie Vaughan | Understudy/Swing |
+| Bruce Granit | Ray Gill | Understudy/Swing |
+| Conductor Flanagan | Stanley Simmonds | Understudy/Swing |
+| Congressman Lockwood; Oliver Webb | Hal Norman | Understudy/Swing |
+| Dr. Johnson; Imelda | Karen Gibson | Understudy/Swing |
+| Letitia Primrose | Peggy Cooper | Understudy/Swing |
+| Lily Garland | Judy Kaye | Understudy/Swing |
+| Max Jacobs | Craig Lucas | Understudy/Swing |
+| Oscar Jaffee | George Lee Andrews | Understudy/Swing |
+| Owen O'Malley | David Vogel | Understudy/Swing |
+| Swing | Gerald Teijelo | Understudy/Swing |
+| Swing | Linda Poser | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes; Lily Garland | Christine Ebersole | Replacement Performer |
+| Bruce Granit | Nick Wyman | Replacement Performer |
+| Male Singer; Maxwell Finch | Richard Bayne | Replacement Performer |
+| Max Jacobs | Jeff Keller | Replacement Performer |
+| Porter | Mel Johnson Jr. | Replacement Performer |
+| Redcap; Porter | Ted Williams | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Nicholas Cerrato |
+| Musical Director | Paul Gemignani |
+| Orchestrator | Hershy Kay |
 | assistant conductor | Nick Cerrato |
 | composer | Cy Coleman |
 | lyricist | Adolph Green |
@@ -623,6 +930,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Gerald Teijelo |
+| Director | Harold Prince |
+| Musical Staging | Larry Fuller |
 | assistant to the director | Ruth Mitchell |
 | choreographer (musical staging) | Larry Fuller |
 | director | Harold Prince |
@@ -631,6 +941,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Hair Design | Richard Allen |
+| Lighting Design | Ken Billington |
+| Make-Up Design | Richard Allen |
+| Scenic Design | Robin Wagner |
+| Sound Design | Jack Mann |
 | costume designer | Florence Klotz |
 | hair designer | Richard Allen |
 | lighting designer | Ken Billington |
@@ -640,6 +956,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
+| Associate Producer | André Pastoria, Sam Crothers |
+| Business Manager | Frank Scardino |
+| Casting | Joanna Merlin |
+| General Manager | Ira Bernstein, Joseph Harris |
+| Press Representative | Bill Evans, Mary Bryant |
+| Producer | James Cresson, Martin Richards, Mary Lea Johnson, Producers Circle 2, Inc., Robert Fryer |
 | advertising | J Walter Thompson |
 | associate producer | André Pastoria |
 | business manager | Frank Scardino |
@@ -652,6 +975,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Andrew Cadiff, Gerald Teijelo |
+| Production Stage Manager | George Martin |
+| Stage Manager | E Bronson Platt |
 | production stage manager | George Martin |
 | stage manager | E Bronson Platt |
 
@@ -663,6 +989,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play by | Ben Hecht, Charles Bruce Millholland, Charles MacArthur |
+| Book | Adolph Green, Betty Comden |
+| Dance Captain | Gerald Teijelo |
+| Furs | Ben Kahn Furs |
+| Lyrics | Adolph Green, Betty Comden |
+| Music | Cy Coleman |
+| Music Contractor | Mel Rodnon |
+| Photographer | Martha Swope |
+| Produced in Association with | Ira Bernstein, Joseph Harris |
+| Production Associate | Edward Merkow, Nina Goodman, Rick Mandel |
 | dance captain | Gerald Teijelo |
 | music contractor | Mel Rodnon |
 | production associate | Edward Merkow |
@@ -707,14 +1043,13 @@ Lily enters Drawing Room "B" in a sexy negligee, and as Bruce and she begin play
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

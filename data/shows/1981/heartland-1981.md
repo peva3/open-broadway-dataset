@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-01-19"
   opening: "1981-02-23"
   closing: "1981-03-15"
 counts:
-  previews: null
+  previews: 5
   performances: 24
   intermissions: 0
 runtime_minutes: null
@@ -73,12 +73,28 @@ people:
       role: "director"
       name: "Art Wolff"
       person_id: "6801"
+    - department: "direction"
+      role: "Director"
+      name: "Art Wolff"
+      person_id: "6801"
     - department: "design"
       role: "scenic designer"
       name: "Bill Ballou"
       person_id: "11031"
     - department: "design"
       role: "costume designer"
+      name: "Kiki Smith"
+      person_id: "63770"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bill Ballou"
+      person_id: "11031"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Bill Ballou"
+      person_id: "11031"
+    - department: "design"
+      role: "Costume Design"
       name: "Kiki Smith"
       person_id: "63770"
   producers:
@@ -88,11 +104,23 @@ people:
     - role: "producer"
       name: "Inc Gretl Prods"
       person_id: "42101"
+    - role: "Producer"
+      name: "Gretl Prods, Inc"
+      person_id: "pbp-gretlprodsinc"
+    - role: "Producer"
+      name: "Ned Davis"
+      person_id: "pbp-neddavis"
   crew:
     - role: "production stage manager"
       name: "Christine Devereux"
       person_id: "17913"
     - role: "assistant stage manager"
+      name: "David Higlen"
+      person_id: "21846"
+    - role: "Production Stage Manager"
+      name: "Christine Devereux"
+      person_id: "17913"
+    - role: "Assistant Stage Manager"
       name: "David Higlen"
       person_id: "21846"
   orchestra: []
@@ -130,7 +158,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -157,7 +184,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1981-02-23 |
-| Previewed from | — |
+| Previewed from | 1981-01-19 |
+| Previews | 5 |
 | Closed | 1981-03-15 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -185,6 +213,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -193,12 +225,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Art Wolff |
 | director | Art Wolff |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kiki Smith |
+| Lighting Design | Bill Ballou |
+| Scenic Design | Bill Ballou |
 | costume designer | Kiki Smith |
 | scenic designer | Bill Ballou |
 
@@ -206,6 +242,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Company Manager | Delman Hendricks |
+| General Manager | Jeff Evans |
+| General Press Representative | Jacksina and Freedman |
+| Producer | Gretl Prods, Inc, Ned Davis |
 | advertising | Ash  LeDonne |
 | company manager | Delman Hendricks |
 | general manager | Jeff Evans |
@@ -217,6 +258,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Higlen |
+| Production Stage Manager | Christine Devereux |
 | assistant stage manager | David Higlen |
 | production stage manager | Christine Devereux |
 
@@ -228,6 +271,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Produced in Association with | Boyd Ralph, Ken Cotthoff |
+| Special Visual and Audio Effects | Tom Brumberger |
+| Writer | Kevin Heelan |
 | playwright | Kevin Heelan |
 | production photographer | Martha Swope |
 
@@ -249,7 +296,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

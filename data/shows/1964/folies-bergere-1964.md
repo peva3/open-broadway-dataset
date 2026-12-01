@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-05-20"
   opening: "1964-06-02"
   closing: "1964-11-14"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1964-06-02"
       end: "1964-11-14"
@@ -443,6 +443,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Patachou"
+      person_id: "pbp-patachou"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Dancer"
+      performer: "Francoise Gres"
+      person_id: "35151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Les Demoiselles Des Folies"
+      performer: "Anna Page"
+      person_id: "pbp-annapage"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manneqiun"
+      performer: "Marion Barker"
+      person_id: "73959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manneqiun"
+      performer: "Monique Carraz"
+      person_id: "81672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manneqiun"
+      performer: "Charlotte DiSica"
+      person_id: "17295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manneqiun"
+      performer: "Francesca Fontaine"
+      person_id: "34905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manneqiun"
+      performer: "Dale Humphries"
+      person_id: "20523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manneqiun"
+      performer: "Simone Massix"
+      person_id: "100318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manneqiun"
+      performer: "Veronica Pierce"
+      person_id: "107039"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -475,6 +545,22 @@ people:
       role: "director"
       name: "Michel Gyarmathy"
       person_id: "79347"
+    - department: "direction"
+      role: "Director"
+      name: "Michel Gyarmathy"
+      person_id: "79347"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Reich"
+      person_id: "39303"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michel Gyarmathy"
+      person_id: "79347"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michel Gyarmathy"
+      person_id: "79347"
   producers:
     - role: "producer (by arrangement with)"
       name: "J Robert Purdom"
@@ -485,6 +571,18 @@ people:
     - role: "producer"
       name: "Stephen W Sharmat"
       person_id: "101428"
+    - role: "Producer"
+      name: "Stephen W Sharmat"
+      person_id: "101428"
+    - role: "Producer"
+      name: "Arthur Lesser Productions, Inc."
+      person_id: "pbp-arthurlesserproductionsinc"
+    - role: "Associate Producer"
+      name: "Nicholas A Strater"
+      person_id: "84529"
+    - role: "Associate Producer"
+      name: "Alvin Bojar"
+      person_id: "pbp-alvinbojar"
   crew:
     - role: "stage manager"
       name: "Peter Stern"
@@ -492,6 +590,12 @@ people:
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "Production Stage Manager"
+      name: "Terence J. Little"
+      person_id: "pbp-terencejlittle"
+    - role: "Stage Manager"
+      name: "Peter Stern"
+      person_id: "89438"
   orchestra: []
   replacements: []
 box_office:
@@ -527,7 +631,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -547,19 +651,20 @@ sources:
 
 # Folies Bergere
 
-*Original revue · opened 02 June 1964 at the Broadway Theatre (Broadway), New York*
+*Original revue · opened 02 June 1964 at the Broadway Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1964-06-02 |
-| Previewed from | — |
+| Previewed from | 1964-05-20 |
+| Previews | unknown |
 | Closed | 1964-11-14 |
 | Performances | 191 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -606,11 +711,19 @@ No pre-Broadway engagement recorded.
 | Les Demoiselles Des Folies | Mary Luger |
 | Les Demoiselles Des Folies | Mikki Maher |
 | Les Demoiselles Des Folies | Nicole Gille |
+| Les Demoiselles Des Folies | Anna Page |
+| Manneqiun | Simone Massix |
+| Manneqiun | Veronica Pierce |
+| Manneqiun | Charlotte DiSica |
+| Manneqiun | Dale Humphries |
 | Manneqiun | Dany Latour |
+| Manneqiun | Francesca Fontaine |
 | Manneqiun | Geraldine Barron |
 | Manneqiun | Andree Peny |
 | Manneqiun | John Latouche |
 | Manneqiun | Lyn Hobart |
+| Manneqiun | Marion Barker |
+| Manneqiun | Monique Carraz |
 | Manneqiun | Nancy Walker |
 | Mannequin | Simone Massix |
 | Mannequin | Veronica Pierce |
@@ -629,12 +742,18 @@ No pre-Broadway engagement recorded.
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Nicole Croisille |
 | Performer | Paul Sydell |
+| Performer | Patachou |
+| Performer; Dancer | Francoise Gres |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -649,18 +768,30 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Reich |
+| Director | Michel Gyarmathy |
 | assistant to the choreographer | Francoise Gres |
 | choreographer | George Reich |
 | director | Michel Gyarmathy |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Michel Gyarmathy |
+| Scenic Design | Michel Gyarmathy |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Associate Producer | Alvin Bojar, Nicholas A Strater |
+| Company Manager | Bill Levine |
+| General Manager | Arthur Rubin, Joseph Harris |
+| General Press Representative | Arthur Cantor |
+| Press Representative | Arthur Solomon, Tony Geiss |
+| Producer | Arthur Lesser Productions, Inc., Stephen W Sharmat |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Nicholas A Strater |
 | company manager | Bill Levine |
@@ -675,6 +806,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Terence J. Little |
+| Stage Manager | Peter Stern |
 | production stage manager | Terence Little |
 | stage manager | Peter Stern |
 
@@ -686,6 +819,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional music | Philippe Gerard |
+| Lyrics | Georges Ulmer, Henri Betti, Philippe Gerard |
+| Music | Georges Ulmer, Henri Betti |
+| Produced by arrangement with | J Robert Purdom |
+| Special evening gowns | Cyreld |
 | assistant to mr. lesser | Jean Souchal |
 | assistant to mr. sharmat | Mary Sharmat |
 | conceiver | Michel Gyarmathy |
@@ -708,7 +846,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

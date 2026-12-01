@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1961-10-25"
       end: "1961-10-28"
@@ -80,6 +80,10 @@ people:
       role: "director"
       name: "José Quintero"
       person_id: "60421"
+    - department: "direction"
+      role: "Director"
+      name: "José Quintero"
+      person_id: "60421"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -88,11 +92,29 @@ people:
       role: "scenic designer"
       name: "David Hays"
       person_id: "21829"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
   producers:
     - role: "producer (in association with)"
       name: "Arnold Saint Subber"
       person_id: "6740"
     - role: "producer"
+      name: "Frank Prince"
+      person_id: "35865"
+    - role: "Producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
+    - role: "Producer"
       name: "Frank Prince"
       person_id: "35865"
   crew:
@@ -102,6 +124,12 @@ people:
     - role: "production stage manager"
       name: "Joseph Olney"
       person_id: "59894"
+    - role: "Production Stage Manager"
+      name: "Joseph Olney"
+      person_id: "59894"
+    - role: "Stage Manager"
+      name: "Ian Cadenhead"
+      person_id: "47901"
   orchestra: []
   replacements: []
 box_office:
@@ -174,7 +202,7 @@ sources:
 
 # Look, We've Come Through
 
-*Original play · opened 25 October 1961 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 25 October 1961 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -182,11 +210,12 @@ sources:
 | --- | --- |
 | Opened | 1961-10-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-10-28 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -210,6 +239,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,12 +251,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Quintero |
 | director | José Quintero |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Ann Roth |
 | scenic designer | David Hays |
 
@@ -231,6 +268,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson |
+| Producer | Arnold Saint Subber, Frank Prince |
 | press representative | Harvey B Sabinson |
 | producer | Frank Prince |
 | producer (in association with) | Arnold Saint Subber |
@@ -239,6 +278,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Joseph Olney |
+| Stage Manager | Ian Cadenhead |
 | production stage manager | Joseph Olney |
 | stage manager | Ian Cadenhead |
 
@@ -250,6 +291,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | David Black |
+| Writer | Hugh Wheeler |
 | playwright | Hugh Wheeler |
 
 ## Box Office

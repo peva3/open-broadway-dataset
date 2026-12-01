@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-10-30"
-  closing: null
+  closing: "1928-11-01"
 counts:
   previews: null
   performances: 12
@@ -22,7 +22,7 @@ venues:
     - name: "Lew Fields' Mansfield Theatre"
       city: "New York"
       start: "1928-10-30"
-      end: null
+      end: "1928-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -172,7 +172,14 @@ people:
       role: "director"
       name: "J P McEvoy"
       person_id: "49670"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "JP McEvoy"
+      person_id: "49972"
+  producers:
+    - role: "Producer"
+      name: "JP McEvoy"
+      person_id: "49972"
   crew: []
   orchestra: []
   replacements: []
@@ -208,7 +215,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -248,12 +254,13 @@ The revue was revived on October 30, 1928, at Lew Fields’ Mansfield Theatre fo
 | --- | --- |
 | Opened | 1928-10-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-11-01 |
 | Performances | 12 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Lew Fields' Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -288,6 +295,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -299,6 +310,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | JP McEvoy |
 | director | J P McEvoy |
 
 ## Design
@@ -307,7 +319,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | JP McEvoy |
 
 ## Stage Crew
 
@@ -321,6 +335,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | JP McEvoy |
+| Lyrics | Irving Caesar, JP McEvoy |
+| Music | Roger Wolfe Kahn |
+| Orchestra | Roger Kahn Orchestra |
 | bookwriter | J P McEvoy |
 
 ## Box Office
@@ -341,7 +359,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -14,7 +14,7 @@ dates:
   closing: "2020-01-05"
 counts:
   previews: null
-  performances: 0
+  performances: 293
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -198,7 +198,134 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Michael Dorsey/Dorothy Michaels"
+      performer: "Santino Fontana"
+      person_id: "98588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suzie; Ensemble"
+      performer: "Britney Coleman"
+      person_id: "13015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gone Female Trio; Ensemble"
+      performer: "Shina Ann Morris"
+      person_id: "99866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl; Ensemble"
+      performer: "James Moye"
+      person_id: "51948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gone Female Trio; Ensemble"
+      performer: "Katerina Papacostas"
+      person_id: "62146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stuart; Ensemble"
+      performer: "Nick Spangler"
+      person_id: "84716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gone Female Trio; Ensemble"
+      performer: "Diana Vaden"
+      person_id: "23327"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Michael Dorsey/Dorothy Michaels"
+      performer: "Jeff Kready"
+      person_id: "54191"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Sissy Bell"
+      person_id: "100360"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Barry Busby"
+      person_id: "8515"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Rita Marshall"
+      performer: "Jenifer Foote"
+      person_id: "54407"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Jeff Slater; Stan Fields; Ron Carlisle"
+      performer: "Adam Monley"
+      person_id: "808"
+      covers: null
+      start: null
+      end: null
+    - character: "Michael Dorsey/Dorothy Michaels"
+      performer: "Nick Spangler"
+      person_id: "84716"
+      covers: null
+      start: null
+      end: null
+    - character: "Julie Nichols"
+      performer: "Britney Coleman"
+      person_id: "13015"
+      covers: null
+      start: null
+      end: null
+    - character: "Julie Nichols; Sandy Lester"
+      performer: "Katerina Papacostas"
+      person_id: "62146"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandy Lester"
+      performer: "Leslie Donna Flesner"
+      person_id: "66677"
+      covers: null
+      start: null
+      end: null
+    - character: "Max Van Horn"
+      performer: "John Arthur Greene"
+      person_id: "56789"
+      covers: null
+      start: null
+      end: null
+    - character: "Max Van Horn"
+      performer: "Harris Milgrim"
+      person_id: "43655"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeff Slater; Stan Fields; Ron Carlisle"
+      performer: "James Moye"
+      person_id: "51948"
+      covers: null
+      start: null
+      end: null
+    - character: "Rita Marshall"
+      performer: "Paula Leggett Chase"
+      person_id: "88150"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -214,6 +341,22 @@ people:
       role: "orchestrations"
       name: "Simon Hale"
       person_id: "100284"
+    - department: "music"
+      role: "Conductor"
+      name: "Andrea Grody"
+      person_id: "4582"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Andy Peterson"
+      person_id: "pbp-andypeterson"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Simon Hale"
+      person_id: "100284"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Andy Peterson"
+      person_id: "pbp-andypeterson"
     - department: "direction"
       role: "choreographer"
       name: "Denis Jones"
@@ -222,6 +365,22 @@ people:
       role: "director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Denis Jones"
+      person_id: "22941"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Dave Solomon"
+      person_id: "21449"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Barry Busby"
+      person_id: "8515"
     - department: "design"
       role: "make-up design"
       name: "Angelina Avallone"
@@ -246,13 +405,305 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Sara Pisheh"
+      person_id: "pbp-sarapisheh"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Charles Corcoran"
+      person_id: "16117"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Yu-Hsuan Chen"
+      person_id: "pbp-yuhsuanchen"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Gaetane Bertol"
+      person_id: "pbp-gaetanebertol"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Cathy Parrott"
+      person_id: "15524"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Becky Bodurtha"
+      person_id: "pbp-beckybodurtha"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Kathryn Bailey"
+      person_id: "pbp-kathrynbailey"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Rebecca Freund"
+      person_id: "pbp-rebeccafreund"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Lindsay McWilliams"
+      person_id: "pbp-lindsaymcwilliams"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jacob Chasman-Beck"
+      person_id: "pbp-jacobchasmanbeck"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Cody Spencer"
+      person_id: "19254"
   producers:
     - role: "producer"
       name: "Columbia Live Stage"
       person_id: "19393"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Scott Sanders"
+      person_id: "99053"
+    - role: "Producer"
+      name: "Carol R Fineman"
+      person_id: "14804"
+    - role: "Producer"
+      name: "Unibail-Rodamco-Westfield"
+      person_id: "pbp-unibailrodamcowestfield"
+    - role: "Producer"
+      name: "Columbia Live Stage"
+      person_id: "19393"
+    - role: "Producer"
+      name: "Sally Horchow"
+      person_id: "pbp-sallyhorchow"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Benjamin Lowy"
+      person_id: "pbp-benjaminlowy"
+    - role: "Producer"
+      name: "Cindy and Jay Gutterman/Marlene and Gary Cohen"
+      person_id: "pbp-cindyandjayguttermanmarleneandgarycohen"
+    - role: "Producer"
+      name: "Judith Ann Abrams Productions"
+      person_id: "pbp-judithannabramsproductions"
+    - role: "Producer"
+      name: "Robert Greenblatt"
+      person_id: "94173"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Candy Spelling"
+      person_id: "14150"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Michael Harrison/David Ian"
+      person_id: "pbp-michaelharrisondavidian"
+    - role: "Producer"
+      name: "Jamie DeRoy/Catherine Adler/Wendy Federman/Heni Koenigsberg"
+      person_id: "pbp-jamiederoycatherineadlerwendyfedermanhenikoenigsberg"
+    - role: "Producer"
+      name: "JAA Productions/Stella LaRue/Silva Theatrical Group"
+      person_id: "pbp-jaaproductionsstellalaruesilvatheatricalgroup"
+    - role: "Producer"
+      name: "TOHO Co., LTD."
+      person_id: "pbp-tohocoltd"
+    - role: "Producer"
+      name: "Jonathan Littman"
+      person_id: "pbp-jonathanlittman"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "Janet and Marvin Rosen"
+      person_id: "pbp-janetandmarvinrosen"
+    - role: "Producer"
+      name: "Seriff Productions LLC"
+      person_id: "pbp-seriffproductionsllc"
+    - role: "Producer"
+      name: "Iris Smith"
+      person_id: "48637"
+    - role: "Producer"
+      name: "Boyett/Miller"
+      person_id: "pbp-boyettmiller"
+    - role: "Producer"
+      name: "Larry J. Kroll/Douglas L. Meyer"
+      person_id: "pbp-larryjkrolldouglaslmeyer"
+    - role: "Producer"
+      name: "Victoria Lang/Scott Mauro"
+      person_id: "pbp-victorialangscottmauro"
+    - role: "Producer"
+      name: "Brunish/Caiola/Fuld Jr./Epic Theatricals"
+      person_id: "pbp-brunishcaiolafuldjrepictheatricals"
+    - role: "Producer"
+      name: "Ted Liebowitz/Lassen Blume Baldwin"
+      person_id: "pbp-tedliebowitzlassenblumebaldwin"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "Ronald Frankel"
+      person_id: "pbp-ronaldfrankel"
+    - role: "Producer"
+      name: "Char-Park Productions"
+      person_id: "pbp-charparkproductions"
+    - role: "Producer"
+      name: "Chris and Ashlee Clarke"
+      person_id: "pbp-chrisandashleeclarke"
+    - role: "Producer"
+      name: "Fakston Productions"
+      person_id: "pbp-fakstonproductions"
+    - role: "Producer"
+      name: "The Woodland Hills Broadway Group"
+      person_id: "pbp-thewoodlandhillsbroadwaygroup"
+    - role: "Producer"
+      name: "2 J's and an A, Inc."
+      person_id: "pbp-2jsandanainc"
+    - role: "Producer"
+      name: "Tom McGrath/42nd.club"
+      person_id: "pbp-tommcgrath42ndclub"
+    - role: "Producer"
+      name: "Drew Hodges and Peter Kukielski"
+      person_id: "pbp-drewhodgesandpeterkukielski"
+    - role: "Producer"
+      name: "James Fantaci"
+      person_id: "pbp-jamesfantaci"
+    - role: "Producer"
+      name: "Frederike and Bill Hecht"
+      person_id: "pbp-frederikeandbillhecht"
+    - role: "Producer"
+      name: "Brad Lamm"
+      person_id: "pbp-bradlamm"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Scott Taylor Rollison"
+      person_id: "99072"
+    - role: "Stage Manager"
+      name: "Matthew Lacey"
+      person_id: "76722"
+    - role: "Assistant Stage Manager"
+      name: "Samantha Fremer"
+      person_id: "pbp-samanthafremer"
+  orchestra:
+    - instrument: "Keyboard 2"
+      performer: "Andrea Grody"
+      person_id: "4582"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Andy Peterson"
+      person_id: "pbp-andypeterson"
+      chair: null
+    - instrument: "Alto Sax/Flute/Piccolo/Sopranino Recorder"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+    - instrument: "Tenor Sax/Clarinet/Flute/Soprano Sax"
+      performer: "Marc Phaneuf"
+      person_id: "72038"
+      chair: null
+    - instrument: "Baritone Sax/Bass Clarinet/Alto Flute/Clarinet"
+      performer: "Alden Banta"
+      person_id: "2356"
+      chair: null
+    - instrument: "Lead Trumpet/Flugelhorn"
+      performer: "Trevor Neumann"
+      person_id: "106146"
+      chair: null
+    - instrument: "Trumpet/Flugelhorn"
+      performer: "Jeremy Miloszewicz"
+      person_id: "pbp-jeremymiloszewicz"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "David Neves"
+      person_id: "pbp-davidneves"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Michael Boschen"
+      person_id: "pbp-michaelboschen"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Joe Barati"
+      person_id: "56222"
+      chair: null
+    - instrument: "French Horn"
+      performer: "RJ Kelley"
+      person_id: "90790"
+      chair: null
+    - instrument: "Drums/Percusssion"
+      performer: "Spencer Cohen"
+      person_id: "pbp-spencercohen"
+      chair: null
+    - instrument: "Timpani/Mallet, Afro-Cuban, Middle Eastern, African Percussion"
+      performer: "Grant Braddock"
+      person_id: "pbp-grantbraddock"
+      chair: null
+    - instrument: "Acoustic Guitar/Mandolin"
+      performer: "Steve Roberts"
+      person_id: "101578"
+      chair: null
+    - instrument: "Concertmaster/Violin 1"
+      performer: "Mazz Swift"
+      person_id: "pbp-mazzswift"
+      chair: null
+    - instrument: "Violin 2"
+      performer: "Michael Hunter"
+      person_id: "pbp-michaelhunter"
+      chair: null
+    - instrument: "Viola"
+      performer: "Jessica Troy"
+      person_id: "55207"
+      chair: null
+    - instrument: "Cello"
+      performer: "Emily Hope Price"
+      person_id: "pbp-emilyhopeprice"
+      chair: null
+    - instrument: "Electric Bass/Acoustic Bass"
+      performer: "Logan Coale"
+      person_id: "pbp-logancoale"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Kevin Munhall"
+      person_id: "63684"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-03-31"
@@ -651,12 +1102,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -694,8 +1142,9 @@ Tootsie is a musical comedy with music and lyrics by David Yazbek and a book by 
 | --- | --- |
 | Opened | 2019-04-23 |
 | Previewed from | 2019-03-29 |
+| Previews | unknown |
 | Closed | 2020-01-05 |
-| Performances | unknown |
+| Performances | 293 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Marquis Theatre, New York |
@@ -709,6 +1158,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Carl; Ensemble | James Moye |
 | Ensemble | Britney Coleman |
 | Ensemble | Diana Vaden |
 | Ensemble | Drew King |
@@ -720,10 +1170,14 @@ No pre-Broadway engagement recorded.
 | Ensemble | Leslie Donna Flesner |
 | Ensemble | Paula Leggett Chase |
 | Ensemble | Shina Ann Morris |
+| Gone Female Trio; Ensemble | Diana Vaden |
+| Gone Female Trio; Ensemble | Katerina Papacostas |
+| Gone Female Trio; Ensemble | Shina Ann Morris |
 | Jeff Slater | Andy Grotelueschen |
 | Julie Nichols | Lilli Cooper |
 | Max Van Horn | John Behlmann |
 | Michael Dorsey | Santino Fontana |
+| Michael Dorsey/Dorothy Michaels | Santino Fontana |
 | Performer | Sissy Bell |
 | Performer | Jeff Kready |
 | Performer | Jenifer Foote |
@@ -733,17 +1187,43 @@ No pre-Broadway engagement recorded.
 | Ron Carlisle | Reg Rogers |
 | Sandy Lester | Sarah Stiles |
 | Stan Fields | Michael McGrath |
+| Stuart; Ensemble | Nick Spangler |
+| Suzie; Ensemble | Britney Coleman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jeff Slater; Stan Fields; Ron Carlisle | James Moye | Understudy/Swing |
+| Julie Nichols | Britney Coleman | Understudy/Swing |
+| Julie Nichols; Sandy Lester | Katerina Papacostas | Understudy/Swing |
+| Max Van Horn | Harris Milgrim | Understudy/Swing |
+| Max Van Horn | John Arthur Greene | Understudy/Swing |
+| Michael Dorsey/Dorothy Michaels | Jeff Kready | Understudy/Swing |
+| Michael Dorsey/Dorothy Michaels | Nick Spangler | Understudy/Swing |
+| Rita Marshall | Paula Leggett Chase | Understudy/Swing |
+| Sandy Lester | Leslie Donna Flesner | Understudy/Swing |
+| Swing | Sissy Bell | Understudy/Swing |
+| Swing | Barry Busby | Understudy/Swing |
+| Swing; Jeff Slater; Stan Fields; Ron Carlisle | Adam Monley | Understudy/Swing |
+| Swing; Rita Marshall | Jenifer Foote | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Kevin Munhall | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Andy Peterson |
+| Associate Music Director | Andy Peterson |
+| Conductor | Andrea Grody |
+| Orchestrations | Simon Hale |
 | composer & lyricist | David Yazbek |
 | music director | Andrea Grody |
 | orchestrations | Simon Hale |
@@ -752,6 +1232,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Barry Busby |
+| Associate Director | Dave Solomon |
+| Choreographer | Denis Jones |
+| Director | Scott Ellis |
 | choreographer | Denis Jones |
 | director | Scott Ellis |
 
@@ -759,6 +1243,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Becky Bodurtha, Kathryn Bailey, Lindsay McWilliams, Rebecca Freund |
+| Assistant Lighting Designer | Jacob Chasman-Beck |
+| Assistant Scenic Designer | Charles Corcoran, Gaetane Bertol, Sara Pisheh, Yu-Hsuan Chen |
+| Associate Costume Designer | Cathy Parrott |
+| Associate Lighting Designer | Vivien Leone |
+| Associate Scenic Designer | Richard Jaris, TJ Greenway |
+| Associate Sound Designer | Cody Spencer |
+| Costume Design | William Ivey Long |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Donald Holder |
+| Make-up Design | Angelina Avallone |
+| Scenic Design | David Rockwell |
+| Sound Design | Brian Ronan |
 | costume designer | William Ivey Long |
 | hair and wig design | Paul Huntley |
 | lighting designer | Donald Holder |
@@ -770,21 +1267,74 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | SpotCo |
+| Associate Company Manager | Todd Piskin |
+| Casting | Jim Carnahan |
+| Company Manager | Claire Trempe |
+| General Press Representative | Polk &amp; Co. |
+| Marketing Supervision | Michele Groner |
+| Press Representative | Alex Seeley, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
+| Producer | 2 J's and an A, Inc., Benjamin Lowy, Boyett/Miller, Brad Lamm, Brunish/Caiola/Fuld Jr./Epic Theatricals, Candy Spelling, Carol R Fineman, Char-Park Productions, Chris and Ashlee Clarke, Cindy and Jay Gutterman/Marlene and Gary Cohen, Columbia Live Stage, Drew Hodges and Peter Kukielski, Fakston Productions, Frederike and Bill Hecht, Independent Presenters Network, Iris Smith, JAA Productions/Stella LaRue/Silva Theatrical Group, JAM Theatricals, James Fantaci, James L Nederlander, Jamie DeRoy/Catherine Adler/Wendy Federman/Heni Koenigsberg, Janet and Marvin Rosen, John Gore Organization, Jonathan Littman, Judith Ann Abrams Productions, Larry J. Kroll/Douglas L. Meyer, Michael Harrison/David Ian, Peter May, Robert Greenblatt, Ronald Frankel, Roy Furman, Sally Horchow, Scott Sanders, Seriff Productions LLC, Stephanie P McClelland, TOHO Co., LTD., Ted Liebowitz/Lassen Blume Baldwin, The Woodland Hills Broadway Group, Tom McGrath/42nd.club, Unibail-Rodamco-Westfield, Victoria Lang/Scott Mauro |
 | casting | Jim Carnahan C.S.A. |
 | producer | Columbia Live Stage |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Samantha Fremer |
+| Production Stage Manager | Scott Taylor Rollison |
+| Stage Manager | Matthew Lacey |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Acoustic Guitar/Mandolin | Steve Roberts |
+| Alto Sax/Flute/Piccolo/Sopranino Recorder | Andrew Sterman |
+| Baritone Sax/Bass Clarinet/Alto Flute/Clarinet | Alden Banta |
+| Bass Trombone | Joe Barati |
+| Cello | Emily Hope Price |
+| Concertmaster/Violin 1 | Mazz Swift |
+| Drums/Percusssion | Spencer Cohen |
+| Electric Bass/Acoustic Bass | Logan Coale |
+| French Horn | RJ Kelley |
+| Keyboard 1 | Andy Peterson |
+| Keyboard 2 | Andrea Grody |
+| Lead Trumpet/Flugelhorn | Trevor Neumann |
+| Tenor Sax/Clarinet/Flute/Soprano Sax | Marc Phaneuf |
+| Timpani/Mallet, Afro-Cuban, Middle Eastern, African Percussion | Grant Braddock |
+| Trombone | Michael Boschen |
+| Trumpet | David Neves |
+| Trumpet/Flugelhorn | Jeremy Miloszewicz |
+| Viola | Jessica Troy |
+| Violin 2 | Michael Hunter |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Leslie Donna Flesner |
+| Based on the motion picture by | Columbia Pictures |
+| Based on the motion picture produced by | Punch Productions |
+| Based on the motion picture starring | Dustin Hoffman |
+| Based on the story by | Don McGuire, Larry Gelbart |
+| Book | Robert Horn |
+| Dance Arrangements | David Chase |
+| Dance Captain | Barry Busby |
+| Electronic Music Design | Billy Jay Stein, Hiro Iida |
+| Fight Captain | Jeff Kready |
+| Fight Consultant | Thomas Schall |
+| General Management | Bespoke Theatricals |
+| Music Coordination | Dean Sharenow |
+| Music Copying | Adriana Grace, Alden Terry, Emily Grishman Music Preparation |
+| Music Supervision | Andrea Grody, Dean Sharenow |
+| Music and Lyrics | David Yazbek |
+| Musical Direction | Andrea Grody |
+| Production Management | Aurora Productions |
+| Production Photographer | Matthew Murphy |
+| Vocal Coach | Kate Wilson |
+| Vocal and Incidental Arrangements | Andrea Grody |
 | bookwriter | Robert Horn |
 | dance arrangements | David Chase |
 | music supervision | Dean Sharenow |
@@ -840,13 +1390,9 @@ Michael heads back home to tell Jeff about his day with Julie, which is interrup
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

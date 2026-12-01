@@ -14,7 +14,7 @@ dates:
   opening: "1970-04-14"
   closing: "1970-07-18"
 counts:
-  previews: null
+  previews: 4
   performances: 111
   intermissions: 1
 runtime_minutes: null
@@ -178,12 +178,100 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Hortense"
+      performer: "Barbara Andres"
+      person_id: "8110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monica"
+      performer: "Carol Culver"
+      person_id: "14699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pierre"
+      performer: "Arthur Faria"
+      person_id: "6989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcel; Pepe"
+      performer: "Marcel Gamboa"
+      person_id: "72080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phillipe; Waiter"
+      performer: "Tony Stevens"
+      person_id: "105971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fay; Lolita"
+      performer: "Mary Zahn"
+      person_id: "76357"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Madame Dubonnet"
+      performer: "Barbara Andres"
+      person_id: "8110"
+      covers: null
+      start: null
+      end: null
+    - character: "Polly"
+      performer: "Carol Culver"
+      person_id: "14699"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby Van Husen"
+      performer: "Arthur Faria"
+      person_id: "6989"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony"
+      performer: "Jeff Richards"
+      person_id: "54216"
+      covers: null
+      start: null
+      end: null
+    - character: "Percival Browne"
+      performer: "Paul Tracey"
+      person_id: "88048"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Brockhurst"
+      performer: "Eleonore Treiber"
+      person_id: "29276"
+      covers: null
+      start: null
+      end: null
+    - character: "Maisie"
+      performer: "Mimi B Wallace"
+      person_id: "80165"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Jerry Goldberg"
+      person_id: "54933"
+    - department: "music"
+      role: "Musical Director"
       name: "Jerry Goldberg"
       person_id: "54933"
     - department: "direction"
@@ -194,6 +282,14 @@ people:
       role: "director"
       name: "Gus Schirmer"
       person_id: "42213"
+    - department: "direction"
+      role: "Director"
+      name: "Gus Schirmer"
+      person_id: "42213"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Buddy Schwab"
+      person_id: "13440"
     - department: "design"
       role: "costume designer"
       name: "Margaret Brownfoot"
@@ -202,8 +298,40 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Andrew Brownfoot"
+      person_id: "pbp-andrewbrownfoot"
+    - department: "design"
+      role: "Costume Design"
+      name: "Andrew Brownfoot"
+      person_id: "pbp-andrewbrownfoot"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Margaret Brownfoot"
+      person_id: "72320"
+    - department: "design"
+      role: "Costume Design"
+      name: "Margaret Brownfoot"
+      person_id: "72320"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "associate producer"
+      name: "Robert Saxon"
+      person_id: "94779"
+    - role: "Producer"
+      name: "John Yorke"
+      person_id: "58876"
+    - role: "Producer"
+      name: "Don Saxon"
+      person_id: "24098"
+    - role: "Producer"
+      name: "Michael Hellerman"
+      person_id: "pbp-michaelhellerman"
+    - role: "Associate Producer"
       name: "Robert Saxon"
       person_id: "94779"
   crew:
@@ -213,6 +341,15 @@ people:
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "Production Stage Manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "Stage Manager"
+      name: "Larry Ziegler"
+      person_id: "64831"
+    - role: "Production Stage Manager"
+      name: "Paul Phillips"
+      person_id: "87907"
   orchestra: []
   replacements: []
 box_office:
@@ -259,11 +396,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -303,6 +438,7 @@ The original score and manuscripts for the script and lyrics can be found in Wil
 | --- | --- |
 | Opened | 1970-04-14 |
 | Previewed from | — |
+| Previews | 4 |
 | Closed | 1970-07-18 |
 | Performances | 111 |
 | Intermissions | 1 |
@@ -325,7 +461,9 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Carol Culver |
 | Ensemble/Other Roles | Arthur Faria |
 | Ensemble/Other Roles | Barbara Andres |
+| Fay; Lolita | Mary Zahn |
 | Gendarme | Jeff Richards |
+| Hortense | Barbara Andres |
 | Lady Brockhurst | Eleonore Treiber |
 | Lady Brockhurst | Marie Paxton |
 | Lolita | Mary Zahn |
@@ -334,9 +472,13 @@ No pre-Broadway engagement recorded.
 | Maisie | Mimi B Wallace |
 | Maisie | Sandy Duncan |
 | Marcel | Marcel Gamboa |
+| Marcel; Pepe | Marcel Gamboa |
+| Monica | Carol Culver |
 | Nancy | Lesley Secombe |
 | Percival Browne | Leon Shaw |
 | Percival Browne | Paul Tracey |
+| Phillipe; Waiter | Tony Stevens |
+| Pierre | Arthur Faria |
 | Polly | Judy Carne |
 | Tony | Ronald Young |
 
@@ -344,18 +486,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bobby Van Husen | Arthur Faria | Understudy/Swing |
+| Lady Brockhurst | Eleonore Treiber | Understudy/Swing |
+| Madame Dubonnet | Barbara Andres | Understudy/Swing |
+| Maisie | Mimi B Wallace | Understudy/Swing |
+| Percival Browne | Paul Tracey | Understudy/Swing |
+| Polly | Carol Culver | Understudy/Swing |
+| Tony | Jeff Richards | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Jerry Goldberg |
 | musical director | Jerry Goldberg |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Buddy Schwab |
+| Director | Gus Schirmer |
 | choreographer | Buddy Schwab |
 | director | Gus Schirmer |
 
@@ -363,6 +520,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Andrew Brownfoot, Margaret Brownfoot |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Andrew Brownfoot, Margaret Brownfoot |
 | costume designer | Margaret Brownfoot |
 | lighting designer | Tharon Musser |
 
@@ -370,6 +530,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Robert Saxon |
+| Press Representative | Saul Richman, Sy Sandler |
+| Producer | Don Saxon, John Yorke, Michael Hellerman |
 | associate producer | Robert Saxon |
 | press representative | Sy Sandler |
 
@@ -377,6 +540,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Paul Phillips, Phil Friedman |
+| Stage Manager | Larry Ziegler |
 | production stage manager | Phil Friedman |
 | stage manager | Larry Ziegler |
 
@@ -388,6 +553,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Sandy Wilson |
+| Lyrics | Sandy Wilson |
+| Music | Sandy Wilson |
 | bookwriter | Sandy Wilson |
 | production assistant | Ronald Snyder |
 | settings/costumes | Margaret Brownfoot |
@@ -423,13 +591,12 @@ At the ball, Bobby and the three boys propose to Maisie and the three girls, but
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

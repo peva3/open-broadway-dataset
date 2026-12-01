@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1989-04-23"
       end: "1989-04-23"
@@ -42,8 +42,19 @@ people:
       role: "lighting designer"
       name: "Marc B Weiss"
       person_id: "71979"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer"
+      name: "Terry Hodge Taylor"
+      person_id: "103548"
+    - role: "Producer"
       name: "Terry Hodge Taylor"
       person_id: "103548"
   crew: []
@@ -105,7 +116,7 @@ sources:
 
 # The Players Club Centennial Salute
 
-*Original production · opened 23 April 1989 at the Shubert Theatre (Broadway), New York*
+*Original production · opened 23 April 1989 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -113,11 +124,12 @@ sources:
 | --- | --- |
 | Opened | 1989-04-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1989-04-23 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -132,6 +144,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -144,6 +160,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Toser |
+| Lighting Design | Marc B Weiss |
 | costume designer | David Toser |
 | lighting designer | Marc B Weiss |
 
@@ -151,6 +169,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Terry Hodge Taylor |
 | producer | Terry Hodge Taylor |
 
 ## Stage Crew
@@ -165,6 +184,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bill Rosenfield |
 | playwright | Bill Rosenfeld |
 
 ## Box Office

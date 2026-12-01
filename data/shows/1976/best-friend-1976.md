@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-10-12"
   opening: "1976-10-19"
   closing: "1976-10-23"
 counts:
-  previews: null
+  previews: 8
   performances: 8
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1976-10-19"
       end: "1976-10-23"
@@ -72,12 +72,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "John McGovern"
+      performer: "Victor Raider Wexler"
+      person_id: "107223"
+      covers: null
+      start: null
+      end: null
+    - character: "Carolyn Parsky"
+      performer: "Liz Sheridan"
+      person_id: "68144"
+      covers: null
+      start: null
+      end: null
+    - character: "Anita Fitzgerald; Mary Tagliavini"
+      performer: "Ingrid Sonnichsen"
+      person_id: "48303"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Marty Jacobs"
+      person_id: "75416"
+    - department: "direction"
+      role: "Director"
       name: "Marty Jacobs"
       person_id: "75416"
     - department: "design"
@@ -96,6 +118,30 @@ people:
       role: "lighting designer"
       name: "Richard Winkler"
       person_id: "93268"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Andrew Greenhut"
+      person_id: "4708"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - department: "design"
+      role: "Graphic Designer"
+      name: "Gilbert Lesser"
+      person_id: "40487"
+    - department: "design"
+      role: "Hair Design"
+      name: "Rosalba deAnchoriz Joy"
+      person_id: "95935"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Rosalba deAnchoriz Joy"
+      person_id: "95935"
   producers:
     - role: "producer"
       name: "Marand Productions"
@@ -103,6 +149,9 @@ people:
     - role: "producer (in association with)"
       name: "Rosemary Vuocolo"
       person_id: "96311"
+    - role: "Producer"
+      name: "Marand Productions"
+      person_id: "71970"
   crew:
     - role: "stage manager"
       name: "Ingrid Sonnichsen"
@@ -110,6 +159,15 @@ people:
     - role: "production stage manager"
       name: "Michael Wieben"
       person_id: "79290"
+    - role: "Production Stage Manager"
+      name: "Michael Wieben"
+      person_id: "79290"
+    - role: "Stage Manager"
+      name: "Victor Raider Wexler"
+      person_id: "107223"
+    - role: "Stage Manager"
+      name: "Ingrid Sonnichsen"
+      person_id: "48303"
   orchestra: []
   replacements: []
 box_office:
@@ -141,11 +199,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -168,7 +223,7 @@ sources:
 
 # Best Friend
 
-*Original play · opened 19 October 1976 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 19 October 1976 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -179,12 +234,13 @@ Best Friend was a 1976 Broadway play written by Michael Sawyer that premiered at
 | Field | Value |
 | --- | --- |
 | Opened | 1976-10-19 |
-| Previewed from | — |
+| Previewed from | 1976-10-12 |
+| Previews | 8 |
 | Closed | 1976-10-23 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -206,7 +262,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anita Fitzgerald; Mary Tagliavini | Ingrid Sonnichsen | Understudy/Swing |
+| Carolyn Parsky | Liz Sheridan | Understudy/Swing |
+| John McGovern | Victor Raider Wexler | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -216,12 +280,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Marty Jacobs |
 | director | Marty Jacobs |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Graphic Designer | Gilbert Lesser |
+| Hair Design | Rosalba deAnchoriz Joy |
+| Lighting Design | Richard Winkler |
+| Make-Up Design | Rosalba deAnchoriz Joy |
+| Scenic Design | Andrew Greenhut |
 | costume designer | Miles White |
 | lighting designer | Richard Winkler |
 | make-up designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -231,6 +302,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Gerald Edelstein, Matthew Serino, The Blaine Thompson Agency |
+| General Manager | Susan Bell |
+| General Press Representative | Lewis Harmon |
+| Press | Sol Jacobson |
+| Producer | Marand Productions |
 | advertising | Matthew Serino |
 | general manager | Susan Bell |
 | general press representative | Sol Jacobson |
@@ -241,6 +317,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Wieben |
+| Stage Manager | Ingrid Sonnichsen, Victor Raider Wexler |
 | production stage manager | Michael Wieben |
 | stage manager | Ingrid Sonnichsen |
 
@@ -252,6 +330,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Creative Consultant | Doug Taylor |
+| Produced in Association with | Nancy Davis, Rosemary Vuocolo |
+| Writer | Michael Sawyer |
 | creative consultant | Doug Taylor |
 | playwright | Michael Sawyer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -274,15 +355,13 @@ It's a character study of a neurotic woman disrupting her friend's romance by fa
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -13,8 +13,8 @@ dates:
   opening: "2014-03-06"
   closing: "2014-06-29"
 counts:
-  previews: null
-  performances: 0
+  previews: 27
+  performances: 131
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -170,14 +170,194 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "President Lyndon Baines Johnson"
+      performer: "Bryan Cranston"
+      person_id: "13291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Moses/David Dennis"
+      performer: "Eric Lenox Abrams"
+      person_id: "31191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Bird Johnson/Katharine Graham/Katharine St. George"
+      performer: "Betsy Aidem"
+      person_id: "10374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph Abernathy/Butler"
+      performer: "J Bernard Calloway"
+      person_id: "49281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Wallace/James Corman/Mike Mansfield/Walter Reuther"
+      performer: "Rob Campbell"
+      person_id: "93590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert McNamara/James Eastland/William Moore McCulloch/Paul B. Johnson, Jr."
+      performer: "James Eckhouse"
+      person_id: "51468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Wilkins/Shoeshiner/Aaron Henry"
+      performer: "Peter Jay Fernandez"
+      person_id: "89247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Strom Thurmond/Butler"
+      performer: "Christopher Gurr"
+      person_id: "18086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Harrison/Stokely Carmichael"
+      performer: "William Jackson Harper"
+      person_id: "110946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. Edgar Hoover/Robert Byrd"
+      performer: "Michael McKean"
+      person_id: "78974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Jenkins/William Colmer"
+      performer: "Christopher Liam Moore"
+      person_id: "18107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hubert Humphrey"
+      performer: "Robert Petkoff"
+      person_id: "94659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley Levison/John McCormack/Seymore Trammell/Edwin King"
+      performer: "Ethan Phillips"
+      person_id: "31919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cartha DeLoach/Howard Smith/Everett Dirksen/Carl Sanders"
+      performer: "Richard Poe"
+      person_id: "93046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fannie Lou Hamer/Coretta Scott King"
+      performer: "Roslyn Ruff"
+      person_id: "96371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary/Lurleen Wallace/Muriel Humphrey"
+      performer: "Susannah Schulman"
+      person_id: "102240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karl Mundt/Butler"
+      performer: "Bill Timoney"
+      person_id: "11306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emanuel Celler/Butler"
+      performer: "Steve Vinovich"
+      person_id: "101607"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Hubert Humphrey; J. Edgar Hoover/Robert Byrd; Richard Russell; Cartha DeLoach/Howard Smith/Everett Dirksen/Carl Sanders; Emanuel Celler/Butler"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Fannie Lou Hamer/Coretta Scott King"
+      performer: "Gina Daniels"
+      person_id: "40581"
+      covers: null
+      start: null
+      end: null
+    - character: "George Wallace/James Corman/Mike Mansfield/Walter Reuther; Walter Jenkins/William Colmer"
+      performer: "Christopher Gurr"
+      person_id: "18086"
+      covers: null
+      start: null
+      end: null
+    - character: "Bob Moses/David Dennis; Ralph Abernathy/Butler; Martin Luther King, Jr.; Roy Wilkins/Shoeshiner/Aaron Henry; James Harrison/Stokely Carmichael"
+      performer: "Danny Johnson"
+      person_id: "21180"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Bird Johnson/Katharine Graham/Katharine St. George; Secretary/Lurleen Wallace/Muriel Humphrey; Sen. Mundt/White House Aide/Maid"
+      performer: "Monette Magrath"
+      person_id: "81636"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert McNamara/James Eastland/William Moore McCulloch/Paul B. Johnson, Jr.; Strom Thurmond/Butler"
+      performer: "Bill Timoney"
+      person_id: "11306"
+      covers: null
+      start: null
+      end: null
+    - character: "President Lyndon Baines Johnson; Stanley Levison/John McCormack/Seymore Trammell/Edwin King"
+      performer: "Steve Vinovich"
+      person_id: "101607"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer/Sound Design"
+      name: "Paul James Prendergast"
+      person_id: "87721"
     - department: "direction"
       role: "director"
       name: "Bill Rauch"
       person_id: "11246"
+    - department: "direction"
+      role: "Director"
+      name: "Bill Rauch"
+      person_id: "11246"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Emily Sophia Knapp"
+      person_id: "pbp-emilysophiaknapp"
     - department: "design"
       role: "scenic designer"
       name: "Christopher Acebo"
@@ -202,6 +382,50 @@ people:
       role: "projection designer"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Christopher Acebo"
+      person_id: "18000"
+    - department: "design"
+      role: "Costume Design"
+      name: "Deborah M Dryden"
+      person_id: "22698"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Projection Design"
+      name: "Shawn Sagady"
+      person_id: "99594"
+    - department: "design"
+      role: "Projection Consultant"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Steven Kemp"
+      person_id: "pbp-stevenkemp"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sarah Smith"
+      person_id: "98801"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Porsche McGovern"
+      person_id: "pbp-porschemcgovern"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Kevin Heard"
+      person_id: "pbp-kevinheard"
   producers:
     - role: "producer"
       name: "Cheryl Wiesenfeld"
@@ -212,7 +436,79 @@ people:
     - role: "associate producer"
       name: "PJ Miller"
       person_id: "86525"
-  crew: []
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Louise L. Gund"
+      person_id: "pbp-louiselgund"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Double Gemini Productions"
+      person_id: "25570"
+    - role: "Producer"
+      name: "Rebecca Gold"
+      person_id: "91869"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Barbara Freitag"
+      person_id: "8222"
+    - role: "Producer"
+      name: "Harvey Weinstein"
+      person_id: "44605"
+    - role: "Producer"
+      name: "Gene R. Korf"
+      person_id: "pbp-generkorf"
+    - role: "Producer"
+      name: "William Berlind"
+      person_id: "pbp-williamberlind"
+    - role: "Producer"
+      name: "Luigi Caiola"
+      person_id: "pbp-luigicaiola"
+    - role: "Producer"
+      name: "Jay and Cindy Gutterman"
+      person_id: "pbp-jayandcindygutterman"
+    - role: "Producer"
+      name: "Cathy Chernoff"
+      person_id: "pbp-cathychernoff"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Gabrielle Palitz"
+      person_id: "pbp-gabriellepalitz"
+    - role: "Producer"
+      name: "Cheryl Wiesenfeld"
+      person_id: "17520"
+    - role: "Producer"
+      name: "Will Trice"
+      person_id: "110056"
+    - role: "Associate Producer"
+      name: "Rob Hinderliter"
+      person_id: "pbp-robhinderliter"
+    - role: "Associate Producer"
+      name: "Dominick LaRuffa, Jr."
+      person_id: "pbp-dominicklaruffajr"
+    - role: "Associate Producer"
+      name: "Michael Crea"
+      person_id: "78554"
+    - role: "Associate Producer"
+      name: "PJ Miller"
+      person_id: "86525"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Matthew Farrell"
+      person_id: "76688"
+    - role: "Stage Manager"
+      name: "James Latus"
+      person_id: "51788"
   orchestra: []
   replacements: []
 box_office:
@@ -373,12 +669,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -417,8 +710,9 @@ The play was commissioned by the Oregon Shakespeare Festival and premiered there
 | --- | --- |
 | Opened | 2014-03-06 |
 | Previewed from | 2014-02-10 |
+| Previews | 27 |
 | Closed | 2014-06-29 |
-| Performances | unknown |
+| Performances | 131 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Neil Simon Theatre, New York |
@@ -433,46 +727,91 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bob Moses | Eric Lenox Abrams |
+| Bob Moses/David Dennis | Eric Lenox Abrams |
+| Cartha DeLoach/Howard Smith/Everett Dirksen/Carl Sanders | Richard Poe |
 | Coretta Scott King | Roslyn Ruff |
+| Emanuel Celler/Butler | Steve Vinovich |
+| Fannie Lou Hamer/Coretta Scott King | Roslyn Ruff |
+| George Wallace/James Corman/Mike Mansfield/Walter Reuther | Rob Campbell |
 | Governor George Wallace | Rob Campbell |
+| Hubert Humphrey | Robert Petkoff |
 | J. Edgar Hoover | Michael McKean |
+| J. Edgar Hoover/Robert Byrd | Michael McKean |
+| James Harrison/Stokely Carmichael | William Jackson Harper |
+| Karl Mundt/Butler | Bill Timoney |
 | Lady Bird Johnson | Betsy Aidem |
+| Lady Bird Johnson/Katharine Graham/Katharine St. George | Betsy Aidem |
 | Lurleen Wallace | Susannah Schulman |
 | Martin Luther King, Jr. | Brandon J Dirden |
 | President Lyndon B. Johnson | Bryan Cranston |
+| President Lyndon Baines Johnson | Bryan Cranston |
 | Ralph Abernathy | J Bernard Calloway |
+| Ralph Abernathy/Butler | J Bernard Calloway |
 | Rep. Emanuel Celler | Steve Vinovich |
 | Richard Russell | John McMartin |
 | Robert McNamara | James Eckhouse |
+| Robert McNamara/James Eastland/William Moore McCulloch/Paul B. Johnson, Jr. | James Eckhouse |
 | Roy Wilkins | Peter Jay Fernandez |
+| Roy Wilkins/Shoeshiner/Aaron Henry | Peter Jay Fernandez |
+| Secretary/Lurleen Wallace/Muriel Humphrey | Susannah Schulman |
 | Senator Everett Dirksen | Richard Poe |
 | Senator Hubert Humphrey | Robert Petkoff |
 | Senator Karl Mundt | Bill Timoney |
 | Senator Strom Thurmond | Christopher Gurr |
 | Stanley Levison | Ethan Phillips |
+| Stanley Levison/John McCormack/Seymore Trammell/Edwin King | Ethan Phillips |
 | Stokely Carmichael | William Jackson Harper |
+| Strom Thurmond/Butler | Christopher Gurr |
 | Walter Jenkins | Christopher Liam Moore |
+| Walter Jenkins/William Colmer | Christopher Liam Moore |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bob Moses/David Dennis; Ralph Abernathy/Butler; Martin Luther King, Jr.; Roy Wilkins/Shoeshiner/Aaron Henry; James Harrison/Stokely Carmichael | Danny Johnson | Understudy/Swing |
+| Fannie Lou Hamer/Coretta Scott King | Gina Daniels | Understudy/Swing |
+| George Wallace/James Corman/Mike Mansfield/Walter Reuther; Walter Jenkins/William Colmer | Christopher Gurr | Understudy/Swing |
+| Hubert Humphrey; J. Edgar Hoover/Robert Byrd; Richard Russell; Cartha DeLoach/Howard Smith/Everett Dirksen/Carl Sanders; Emanuel Celler/Butler | Tony Carlin | Understudy/Swing |
+| Lady Bird Johnson/Katharine Graham/Katharine St. George; Secretary/Lurleen Wallace/Muriel Humphrey; Sen. Mundt/White House Aide/Maid | Monette Magrath | Understudy/Swing |
+| President Lyndon Baines Johnson; Stanley Levison/John McCormack/Seymore Trammell/Edwin King | Steve Vinovich | Understudy/Swing |
+| Robert McNamara/James Eastland/William Moore McCulloch/Paul B. Johnson, Jr.; Strom Thurmond/Butler | Bill Timoney | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer/Sound Design | Paul James Prendergast |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Emily Sophia Knapp |
+| Director | Bill Rauch |
 | director | Bill Rauch |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Designer | Kevin Heard |
+| Associate Costume Designer | Sarah Smith |
+| Associate Lighting Designer | Porsche McGovern |
+| Associate Projection Designer | Michael Clark |
+| Associate Scenic Designer | Steven Kemp |
+| Costume Design | Deborah M Dryden |
+| Hair & Wig Design | Paul Huntley |
+| Lighting Design | Jane Cox |
+| Projection Consultant | Wendall K Harrington |
+| Projection Design | Shawn Sagady |
+| Scenic Design | Christopher Acebo |
 | costume designer | Deborah M Dryden |
 | lighting designer | Jane Cox |
 | projection designer | Wendall K Harrington |
@@ -484,6 +823,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Kendall Booher |
+| Associate Producer | Dominick LaRuffa, Jr., Michael Crea, PJ Miller, Rob Hinderliter |
+| Casting | Telsey + Company, William Cantler |
+| Company Manager | Alexandra Agosta |
+| General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing Service | Broadway's+Best+Shows |
+| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Steven Strauss, Thomas Raynor |
+| Producer | Barbara Freitag, Cathy Chernoff, Cheryl Wiesenfeld, Double Gemini Productions, Gabrielle Palitz, Gene R. Korf, Harvey Weinstein, JAM Theatricals, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Louise L. Gund, Luigi Caiola, Rebecca Gold, Scott M. Delman, Stephanie P McClelland, Will Trice, William Berlind |
 | associate producer | PJ Miller |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
@@ -493,7 +841,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Matthew Farrell |
+| Stage Manager | James Latus |
 
 ## Orchestra
 
@@ -503,6 +854,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Rebecca Clark Carey |
+| Dramaturg | Tom Bryant |
+| First performed at | Oregon+Shakespeare+Festival |
+| General Management | RichardsCliman Inc |
+| Playwright | Robert Schenkkan |
+| Production Photographer | Evgenia Eliseeva |
+| Sound Consultant | Peter Fitzgerald |
+| Subsequently performed at | American Repertory Theater |
+| Technical Supervision | Hudson Theatrical Associates |
 | playwright | Robert Schenkkan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -549,13 +909,9 @@ In the second act, the action shifts to Atlantic City, New Jersey, where a battl
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

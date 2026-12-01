@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1935-10-01"
       end: null
@@ -91,16 +91,37 @@ people:
       role: "technical director"
       name: "Kate Drain Lawson"
       person_id: "62023"
+    - department: "direction"
+      role: "Staging"
+      name: "Auriol Lee"
+      person_id: "7767"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Kate Drain Lawson"
+      person_id: "62023"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
     - role: "producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
+    - role: "Producer"
+      name: "Auriol Lee"
+      person_id: "7767"
+    - role: "Producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
   crew:
     - role: "stage manager"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - role: "Stage Manager"
       name: "Joshua Logan"
       person_id: "60363"
   orchestra: []
@@ -163,7 +184,7 @@ sources:
 
 # Most of the Game
 
-*Original play · opened 01 October 1935 at the Cort Theatre (Broadway), New York*
+*Original play · opened 01 October 1935 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -176,11 +197,12 @@ The play's Broadway run was at the Cort Theatre. The cast included Dorothy Hyson
 | --- | --- |
 | Opened | 1935-10-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -205,6 +227,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -213,6 +239,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Auriol Lee |
+| Technical Director | Kate Drain Lawson |
 | director (staging) | Auriol Lee |
 | technical director | Kate Drain Lawson |
 
@@ -220,12 +248,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | John H. Del Bondio |
+| General Manager | Forrest C Haring |
+| Press Representative | Elise Chisholm |
+| Producer | Auriol Lee, Dwight Deere Wiman |
 | business manager | JH Del Bondio |
 | general manager | Forrest C Haring |
 | press representative | Elise Chisholm |
@@ -235,6 +268,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Joshua Logan |
 | stage manager | Joshua Logan |
 
 ## Orchestra
@@ -245,6 +279,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Theater Operator | 138 West 48th St. Theatre Co., Inc. |
+| Writer | John Van+Druten |
 | playwright | John Van+Druten |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |

@@ -101,7 +101,14 @@ people:
       role: "director (staging)"
       name: "Paul E Martin"
       person_id: "87576"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Paul E Martin"
+      person_id: "87576"
+  producers:
+    - role: "Producer"
+      name: "Paul E Martin"
+      person_id: "87576"
   crew: []
   orchestra: []
   replacements: []
@@ -175,6 +182,7 @@ Masks and Faces is a British historical comedy play written by Charles Reade and
 | --- | --- |
 | Opened | 1933-03-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-03-18 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -206,6 +214,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -214,6 +226,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Paul E Martin |
 | director (staging) | Paul E Martin |
 
 ## Design
@@ -222,7 +235,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Paul E Martin |
 
 ## Stage Crew
 
@@ -236,6 +251,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | A J Minor |
 | playwright | A J Minor |
 
 ## Box Office

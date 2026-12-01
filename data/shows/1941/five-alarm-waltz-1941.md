@@ -101,6 +101,10 @@ people:
       role: "director"
       name: "Robert Lewis"
       person_id: "94418"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Lewis"
+      person_id: "94419"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
@@ -109,8 +113,19 @@ people:
       role: "costume designer"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
+      name: "Everett Wile"
+      person_id: "33082"
+    - role: "Producer"
       name: "Everett Wile"
       person_id: "33082"
   crew: []
@@ -178,6 +193,7 @@ sources:
 | --- | --- |
 | Opened | 1941-03-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-03-15 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -209,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -217,12 +237,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Lewis |
 | director | Robert Lewis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Scenic Design | Harry Horner |
 | costume designer | Helene Pons |
 | scenic designer | Harry Horner |
 
@@ -230,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Everett Wile |
 | producer | Everett Wile |
 
 ## Stage Crew
@@ -244,6 +268,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lucille S Prumbs |
 | playwright | Lucille S Prumbs |
 
 ## Box Office

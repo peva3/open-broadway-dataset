@@ -80,11 +80,22 @@ people:
       role: "director (staging)"
       name: "William B Friedlander"
       person_id: "110202"
+    - department: "direction"
+      role: "Staging"
+      name: "William B Friedlander"
+      person_id: "110202"
     - department: "design"
       role: "scenic designer"
       name: "Robert Barnhart"
       person_id: "93741"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Barnhart"
+      person_id: "93741"
+  producers:
+    - role: "Producer"
+      name: "William B Friedlander"
+      person_id: "110202"
   crew: []
   orchestra: []
   replacements: []
@@ -150,6 +161,7 @@ sources:
 | --- | --- |
 | Opened | 1944-08-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-08-18 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -178,6 +190,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -186,17 +202,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William B Friedlander |
 | director (staging) | William B Friedlander |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Robert Barnhart |
 | scenic designer | Robert Barnhart |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | William B Friedlander |
 
 ## Stage Crew
 
@@ -210,6 +230,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Joseph Shalleck, Milton Herbert Gropper |
 | playwright | Joseph Shalleck |
 
 ## Box Office

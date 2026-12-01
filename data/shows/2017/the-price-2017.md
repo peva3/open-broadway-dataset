@@ -13,8 +13,8 @@ dates:
   opening: "2017-03-16"
   closing: "2017-05-14"
 counts:
-  previews: null
-  performances: 0
+  previews: 31
+  performances: 69
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -79,7 +79,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Esther Franz"
+      performer: "Carolyn Baeumler"
+      person_id: "14981"
+      covers: null
+      start: null
+      end: null
+    - character: "Victor Franz; Walter Franz"
+      performer: "Peter Rini"
+      person_id: "89402"
+      covers: null
+      start: null
+      end: null
+    - character: "Gregory Solomon"
+      performer: "Hal Robinson"
+      person_id: "42930"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -95,6 +113,38 @@ people:
       role: "producer (artistic director/ceo, roundabout theatre company)"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Terry Kinney"
+      person_id: "103560"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Rebecca Habel"
+      person_id: "91870"
+    - department: "direction"
+      role: "Director of Development, Roundabout Theatre Company"
+      name: "Christopher Nave"
+      person_id: "pbp-christophernave"
+    - department: "direction"
+      role: "Founding Director, Roundabout Theatre Company"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Adams Associate Artistic Director, Roundabout Theatre Company"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Director of Marketing, Roundabout Theatre Company"
+      name: "Elizabeth Kandel"
+      person_id: "pbp-elizabethkandel"
+    - department: "direction"
+      role: "Artistic Director/CEO, Roundabout Theatre Company"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Executive Director, Roundabout Theatre Company"
+      name: "Julia C Levy"
+      person_id: "60922"
     - department: "design"
       role: "lighting designer"
       name: "David Weiner"
@@ -115,6 +165,50 @@ people:
       role: "hair designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sarah J Holden"
+      person_id: "98740"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Sound Design"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Sound Design"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Hair Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Makeup Designer"
+      name: "Jill Astmann Karol"
+      person_id: "pbp-jillastmannkarol"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Grace Laubacher"
+      person_id: "pbp-gracelaubacher"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "David Crowley"
+      person_id: "pbp-davidcrowley"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Porter"
+      person_id: "pbp-aaronporter"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Sam Kusnetz"
+      person_id: "pbp-samkusnetz"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -125,6 +219,9 @@ people:
     - role: "producer (general manager, roundabout theatre company)"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
       name: "Bess Marie Glorioso"
@@ -135,6 +232,15 @@ people:
     - role: "assistant stage manager"
       name: "Katherine Shea"
       person_id: "62381"
+    - role: "Production Stage Manager"
+      name: "Bess Marie Glorioso"
+      person_id: "10148"
+    - role: "Assistant Stage Manager"
+      name: "Katherine Shea"
+      person_id: "62381"
+    - role: "Props Supervisor"
+      name: "Kate Lundell"
+      person_id: "62075"
   orchestra: []
   replacements: []
 box_office:
@@ -231,10 +337,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -263,8 +367,9 @@ sources:
 | --- | --- |
 | Opened | 2017-03-16 |
 | Previewed from | 2017-02-16 |
+| Previews | 31 |
 | Closed | 2017-05-14 |
-| Performances | unknown |
+| Performances | 69 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -290,7 +395,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Esther Franz | Carolyn Baeumler | Understudy/Swing |
+| Gregory Solomon | Hal Robinson | Understudy/Swing |
+| Victor Franz; Walter Franz | Peter Rini | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -300,6 +413,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adams Associate Artistic Director, Roundabout Theatre Company | Scott Ellis |
+| Artistic Director/CEO, Roundabout Theatre Company | Todd Haimes |
+| Associate Director | Rebecca Habel |
+| Director | Terry Kinney |
+| Director of Development, Roundabout Theatre Company | Christopher Nave |
+| Director of Marketing, Roundabout Theatre Company | Elizabeth Kandel |
+| Executive Director, Roundabout Theatre Company | Julia C Levy |
+| Founding Director, Roundabout Theatre Company | Gene Feist |
 | director | Terry Kinney |
 | producer (artistic director/ceo, roundabout theatre company) | Todd Haimes |
 | producer (executive director, roundabout theatre company) | Julia C Levy |
@@ -308,6 +429,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Designer | Grace Laubacher |
+| Associate Costume Designer | David Crowley |
+| Associate Lighting Designer | Aaron Porter |
+| Associate Set Designer | Erica Hemminger |
+| Associate Sound Designer | Sam Kusnetz |
+| Costume Design | Sarah J Holden |
+| Hair Design | Tom Watson |
+| Lighting Design | David Weiner |
+| Makeup Designer | Jill Astmann Karol |
+| Sound Design | Michael Bodeen, Rob Milburn |
 | costume designer | Sarah J Holden |
 | hair designer | Tom Watson |
 | lighting designer | David Weiner |
@@ -318,6 +449,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Jim Carnahan |
+| Company Manager | Lee Poulin |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| The Price General Manager | Denise Cooper |
 | company manager | Lee Poulin |
 | general manager | Denise Cooper |
 | producer | Roundabout Theatre Company |
@@ -328,6 +466,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Katherine Shea |
+| Production Stage Manager | Bess Marie Glorioso |
+| Props Supervisor | Kate Lundell |
 | assistant stage manager | Katherine Shea |
 | production stage manager | Bess Marie Glorioso |
 | props supervisor | Kate Lundell |
@@ -340,6 +481,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
+| Dialect Coach | Stephen Gabis |
+| Fight Consultant | Thomas Schall |
+| Original Music | Jesse Tabish |
+| Playwright | Arthur Miller |
+| Production Management | Aurora Productions |
+| Set Design | Derek McLane |
 | dialect coach | Stephen Gabis |
 | fight consultant | Thomas Schall |
 | original music | Jessie Tabish |
@@ -376,14 +524,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

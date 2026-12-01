@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-02-01"
   opening: "1980-02-26"
   closing: "1980-03-30"
 counts:
-  previews: null
+  previews: 28
   performances: 40
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1980-02-26"
       end: "1980-03-30"
@@ -149,12 +149,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Peter Shirley"
+      performer: "Donald Buka"
+      person_id: "24186"
+      covers: null
+      start: null
+      end: null
+    - character: "Adolphus Cusins; Stephen Undershaft"
+      performer: "Dalton Cathey"
+      person_id: "20565"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenny Hill; Mrs. Baines; Rummy Mitchens"
+      performer: "Sarah Jane Gwillim"
+      person_id: "98829"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Walker; Charles Lomax; Snobby Price"
+      performer: "Jamey Sheridan"
+      person_id: "52330"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical supervisor"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - department: "music"
+      role: "Musical Supervisor"
       name: "Earl Shendell"
       person_id: "26438"
     - department: "direction"
@@ -165,6 +193,14 @@ people:
       role: "director"
       name: "Stephen Porter"
       person_id: "101373"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Circle in the Square Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - department: "design"
       role: "lighting designer"
       name: "John McLain"
@@ -177,15 +213,40 @@ people:
       role: "scenic designer"
       name: "Zack Brown"
       person_id: "112489"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Costume Design"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
     - role: "stage manager"
+      name: "Robert O'Rourke"
+      person_id: "94616"
+    - role: "Production Stage Manager"
+      name: "Nicholas Russiyan"
+      person_id: "84610"
+    - role: "Stage Manager"
       name: "Robert O'Rourke"
       person_id: "94616"
   orchestra: []
@@ -234,11 +295,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -263,7 +321,7 @@ sources:
 
 # Major Barbara
 
-*Revival production · opened 26 February 1980 at the Circle in the Square (Broadway), New York*
+*Revival production · opened 26 February 1980 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -275,12 +333,13 @@ The play script displays typical Shavian techniques in the omission of apostroph
 | Field | Value |
 | --- | --- |
 | Opened | 1980-02-26 |
-| Previewed from | — |
+| Previewed from | 1980-02-01 |
+| Previews | 28 |
 | Closed | 1980-03-30 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -313,18 +372,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adolphus Cusins; Stephen Undershaft | Dalton Cathey | Understudy/Swing |
+| Bill Walker; Charles Lomax; Snobby Price | Jamey Sheridan | Understudy/Swing |
+| Jenny Hill; Mrs. Baines; Rummy Mitchens | Sarah Jane Gwillim | Understudy/Swing |
+| Peter Shirley | Donald Buka | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Earl Shendell |
 | musical supervisor | Earl Shendell |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Circle in the Square Public Relations Director | Merle Debuskey |
+| Director | Stephen Porter |
 | circle in the square public relations director | Merle Debuskey |
 | director | Stephen Porter |
 
@@ -332,6 +403,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Zack Brown |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | John McLain |
+| Scenic Design | Zack Brown |
 | hair and wig designer | Paul Huntley |
 | lighting designer | John McLain |
 | scenic designer | Zack Brown |
@@ -340,6 +415,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Lynn Kressel |
+| Circle in the Square Press Representative | Leo Stern |
+| Company Manager | William Conn |
+| Producer | Circle in the Square |
 | casting | Lynn Kressel |
 | circle in the square press representative | Leo Stern |
 | company manager | William Conn |
@@ -349,6 +428,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Nicholas Russiyan |
+| Stage Manager | Robert O'Rourke |
 | production stage manager | Nicholas Russiyan |
 | stage manager | Robert O'Rourke |
 
@@ -360,6 +441,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Literary Advisor | Penelope Hirsch |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -391,14 +474,12 @@ According to tradition, the heir to the Undershaft fortune must be an orphan who
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

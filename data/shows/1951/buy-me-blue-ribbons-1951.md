@@ -112,8 +112,20 @@ people:
       role: "director"
       name: "Cyril Ritchard"
       person_id: "20275"
+    - department: "direction"
+      role: "Director"
+      name: "Cyril Ritchard"
+      person_id: "20275"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Albert H Rosen"
+      person_id: "2095"
     - department: "design"
       role: "scenic designer"
+      name: "Jack Landau"
+      person_id: "50402"
+    - department: "design"
+      role: "Scenic Design"
       name: "Jack Landau"
       person_id: "50402"
   producers:
@@ -123,6 +135,9 @@ people:
     - role: "assistant to the producer"
       name: "Tricia Hurst"
       person_id: "106164"
+    - role: "Producer"
+      name: "Jay Robinson"
+      person_id: "53345"
   crew:
     - role: "stage manager"
       name: "Allen Collins"
@@ -130,6 +145,9 @@ people:
     - role: "assistant stage manager"
       name: "Eugene Stuckmann"
       person_id: "32454"
+    - role: "Stage Manager"
+      name: "Allen Collins"
+      person_id: "3750"
   orchestra: []
   replacements: []
 box_office:
@@ -200,6 +218,7 @@ Buy Me Blue Ribbons was a 1951 play by Australian writer Sumner Locke Elliott. I
 | --- | --- |
 | Opened | 1951-10-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-10-27 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -232,6 +251,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -240,6 +263,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cyril Ritchard |
+| Managing Director | Albert H Rosen |
 | director | Cyril Ritchard |
 | managing director | Albert H Rosen |
 
@@ -247,12 +272,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jack Landau |
 | scenic designer | Jack Landau |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Wolfe Kaufman |
+| Press Representative | Ben Kornzweig |
+| Producer | Jay Robinson |
 | assistant to the producer | Tricia Hurst |
 | general press representative | Wolfe Kaufman |
 | press representative | Ben Kornzweig |
@@ -262,6 +291,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Allen Collins |
 | assistant stage manager | Eugene Stuckmann |
 | stage manager | Allen Collins |
 
@@ -273,6 +303,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Crew | Tricia Hurst |
+| Writer | Sumner Locke Elliott |
 | playwright | Sumner Locke Elliott |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-12-17"
-  closing: null
+  closing: "1932-12-31"
 counts:
   previews: null
   performances: 7
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1932-12-17"
-      end: null
+      end: "1932-12-31"
       note: null
   pre_broadway:
     flagged: false
@@ -303,6 +303,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Second Newsboy"
+      performer: "David Hughes"
+      person_id: "21867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Newsboy"
+      performer: "Walter Woolf King"
+      person_id: "109378"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -311,14 +325,29 @@ people:
       role: "director (staging)"
       name: "Burk Symon"
       person_id: "13491"
+    - department: "direction"
+      role: "Staging"
+      name: "Chester Erskin"
+      person_id: "17538"
+    - department: "direction"
+      role: "Staging"
+      name: "Burk Symon"
+      person_id: "13491"
     - department: "design"
       role: "scenic designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Scenic Design"
       name: "Lee Simonson"
       person_id: "65733"
   producers:
     - role: "producer"
       name: "Inc. Laurence Rivers"
       person_id: "65139"
+    - role: "Producer"
+      name: "Laurence Rivers, Inc."
+      person_id: "pbp-laurenceriversinc"
   crew: []
   orchestra: []
   replacements: []
@@ -354,7 +383,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -380,7 +408,7 @@ sources:
 
 # Red Planet
 
-*Original play · opened 17 December 1932 at the Cort Theatre (Broadway), New York*
+*Original play · opened 17 December 1932 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -392,12 +420,13 @@ Red Planet Mars is a 1952 American science fiction film released by United Artis
 | --- | --- |
 | Opened | 1932-12-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-12-31 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -420,6 +449,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Joy Douglas |
 | Ensemble | Marie Pape |
 | First Newsboy | Walter King |
+| First Newsboy | Walter Woolf King |
 | Herbert Calder | Henry Herbert |
 | Joe | Harry Green |
 | John Morrison | Percy Moore |
@@ -439,6 +469,7 @@ No pre-Broadway engagement recorded.
 | Parliamentary Secretary to Mr. Randall | Wallace Widdecombe |
 | Ray Fanshawe | Bramwell Fletcher |
 | Second Newsboy | David Hughes |
+| Second Newsboy | David Hughes |
 | Sir James Valentine | Louis Hector |
 | Speaker | Edward Trevor |
 | The Archbishop of Canterbury | Leonard Willey |
@@ -453,6 +484,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -461,18 +496,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Burk Symon, Chester Erskin |
 | director (staging) | Burk Symon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Laurence Rivers, Inc. |
 | producer | Inc. Laurence Rivers |
 
 ## Stage Crew
@@ -487,6 +525,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | J E Hoare, John L Balderston |
 | playwright | J E Hoare |
 
 ## Box Office
@@ -509,7 +548,6 @@ The messages cease. Calder, armed with a handgun, confronts the Cronyns in their
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

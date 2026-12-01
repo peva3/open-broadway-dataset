@@ -19,7 +19,12 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "54th Street Theatre"
+      city: "New York"
+      start: "1963-09-30"
+      end: "1963-10-12"
+      note: null
   pre_broadway:
     flagged: false
     engagements: []
@@ -257,7 +262,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Swing"
+      performer: "Anne Nunnally"
+      person_id: "5891"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Edward Royce"
+      person_id: "28261"
+      covers: null
+      start: null
+      end: null
+    - character: "Merry May Glockenspiel"
+      performer: "Joleen Fodor"
+      person_id: "58999"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Papa\" Johann Sebastian Glockenspiel; Colonel Helmet Blunderbuss; Osgood the Good"
+      performer: "Walter Kattwinkel"
+      person_id: "109146"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -269,6 +298,14 @@ people:
       role: "musical director"
       name: "Shepard Coleman"
       person_id: "99747"
+    - department: "music"
+      role: "Musical Director"
+      name: "Shepard Coleman"
+      person_id: "99747"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Arnold Goland"
+      person_id: "6709"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Ray Harrison"
@@ -277,12 +314,35 @@ people:
       role: "director"
       name: "Rick Besoyan"
       person_id: "93312"
+    - department: "direction"
+      role: "Director"
+      name: "Rick Besoyan"
+      person_id: "93312"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Ray Harrison"
+      person_id: "91530"
     - department: "design"
       role: "scenic designer"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
+      name: "Sandy Farber"
+      person_id: "98542"
+    - role: "Producer"
       name: "Sandy Farber"
       person_id: "98542"
   crew:
@@ -290,6 +350,12 @@ people:
       name: "Duane Camp"
       person_id: "25859"
     - role: "stage manager"
+      name: "Tony Manzi"
+      person_id: "105924"
+    - role: "Production Stage Manager"
+      name: "Duane Camp"
+      person_id: "25859"
+    - role: "Stage Manager"
       name: "Tony Manzi"
       person_id: "105924"
   orchestra: []
@@ -338,14 +404,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "theatre-unknown"
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -366,7 +428,7 @@ sources:
 
 # The Student Gypsy
 
-*Original musical · opened 30 September 1963 at the venue unknown*
+*Original musical · opened 30 September 1963 at the 54th Street Theatre, New York*
 
 ## Run
 
@@ -374,11 +436,12 @@ sources:
 | --- | --- |
 | Opened | 1963-09-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-10-12 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | unknown |
+| Broadway theatre | 54th Street Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -427,12 +490,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Papa" Johann Sebastian Glockenspiel; Colonel Helmet Blunderbuss; Osgood the Good | Walter Kattwinkel | Understudy/Swing |
+| Merry May Glockenspiel | Joleen Fodor | Understudy/Swing |
+| Swing | Edward Royce | Understudy/Swing |
+| Swing | Anne Nunnally | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Arnold Goland |
+| Musical Director | Shepard Coleman |
 | musical director | Shepard Coleman |
 | orchestrator | Arnold Goland |
 
@@ -440,6 +514,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rick Besoyan |
+| Musical Staging | Ray Harrison |
 | choreographer (musical staging) | Ray Harrison |
 | director | Rick Besoyan |
 
@@ -447,12 +523,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Raoul Pène+Du+Bois |
 | scenic designer | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Robert Larkin |
+| Producer | Sandy Farber |
 | press representative | Robert Larkin |
 | producer | Sandy Farber |
 
@@ -460,6 +541,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Duane Camp |
+| Stage Manager | Tony Manzi |
 | production stage manager | Duane Camp |
 | stage manager | Tony Manzi |
 
@@ -471,6 +554,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Rick Besoyan |
+| Lyrics | Rick Besoyan |
+| Music | Rick Besoyan |
+| Music Arrangements | Arnold Goland |
 | bookwriter | Rick Besoyan |
 
 ## Box Office
@@ -498,15 +585,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `theatre-unknown`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

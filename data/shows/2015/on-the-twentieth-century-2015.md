@@ -14,7 +14,7 @@ dates:
   closing: "2015-07-19"
 counts:
   previews: null
-  performances: 0
+  performances: 144
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -198,7 +198,206 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mildred Plotka/Lily Garland"
+      performer: "Kristin Chenoweth"
+      person_id: "64152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar Jaffee"
+      performer: "Peter Gallagher"
+      person_id: "89164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Letitia Peabody Primrose"
+      performer: "Mary Louise Wilson"
+      person_id: "76021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter; Actor, Passenger, Ensemble"
+      performer: "Phillip Attmore"
+      person_id: "89895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Train Secretary; Actor, Passenger, Ensemble"
+      performer: "Justin Bowen"
+      person_id: "61560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Imelda Thornton; Actor, Passenger, Ensemble"
+      performer: "Paula Leggett Chase"
+      person_id: "88150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actor, Passenger, Ensemble"
+      performer: "Ben Crawford"
+      person_id: "9160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter; Actor, Passenger, Ensemble"
+      performer: "Rick Faugno"
+      person_id: "93319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Can-Can Girl; Actor, Passenger, Ensemble"
+      performer: "Bahiyah Hibah"
+      person_id: "8076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter; Actor, Passenger, Ensemble"
+      performer: "Drew King"
+      person_id: "25823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anita; Actor, Passenger, Ensemble"
+      performer: "Analisa Leaming"
+      person_id: "4477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon Finch; Otto Von Bismarck; Officer; Actor, Passenger, Ensemble"
+      performer: "Kevin Ligon"
+      person_id: "63663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Can-Can Girl; Officer; Actor, Passenger, Ensemble"
+      performer: "Erica Mansfield"
+      person_id: "31305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Jacobs; Actor, Passenger, Ensemble"
+      performer: "James Moye"
+      person_id: "51948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Johnson; Actor, Passenger, Ensemble"
+      performer: "Linda Mugleston"
+      person_id: "67801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes; Actor, Passenger, Ensemble"
+      performer: "Mamie Parris"
+      person_id: "71837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Congressman Lockwood; Actor, Passenger, Ensemble"
+      performer: "Andy Taylor"
+      person_id: "4909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor Flanagan; Actor, Passenger, Ensemble"
+      performer: "Jim Walton"
+      person_id: "55585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter; Actor, Passenger, Ensemble"
+      performer: "Richard Riaz Yoder"
+      person_id: "93083"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Preston Truman Boyd"
+      person_id: "90393"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jenifer Foote"
+      person_id: "54407"
+      covers: null
+      start: null
+      end: null
+    - character: "Porters"
+      performer: "Justin Bowen"
+      person_id: "61560"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Johnson"
+      performer: "Paula Leggett Chase"
+      person_id: "88150"
+      covers: null
+      start: null
+      end: null
+    - character: "Bruce Granit; Max Jacobs"
+      performer: "Ben Crawford"
+      person_id: "9160"
+      covers: null
+      start: null
+      end: null
+    - character: "Agnes"
+      performer: "Analisa Leaming"
+      person_id: "4477"
+      covers: null
+      start: null
+      end: null
+    - character: "Conductor Flanagan; Congressman Lockwood"
+      performer: "Kevin Ligon"
+      person_id: "63663"
+      covers: null
+      start: null
+      end: null
+    - character: "Oscar Jaffee"
+      performer: "James Moye"
+      person_id: "51948"
+      covers: null
+      start: null
+      end: null
+    - character: "Letitia Peabody Primrose"
+      performer: "Linda Mugleston"
+      person_id: "67801"
+      covers: null
+      start: null
+      end: null
+    - character: "Mildred Plotka/Lily Garland; Imelda Thornton"
+      performer: "Mamie Parris"
+      person_id: "71837"
+      covers: null
+      start: null
+      end: null
+    - character: "Oliver Webb; Owen O'Malley"
+      performer: "Andy Taylor"
+      person_id: "4909"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -222,6 +421,34 @@ people:
       role: "orchestrations"
       name: "Larry Hochman"
       person_id: "64720"
+    - department: "music"
+      role: "Music Director"
+      name: "Kevin Stites"
+      person_id: "63724"
+    - department: "music"
+      role: "Conductor"
+      name: "Kevin Stites"
+      person_id: "63724"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Lawrence Goldberg"
+      person_id: "65298"
+    - department: "music"
+      role: "Dance Arrangements & Incidental Music"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Jim Abbott"
+      person_id: "55429"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -242,6 +469,54 @@ people:
       role: "choreographer"
       name: "Warren Carlyle"
       person_id: "109480"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Warren Carlyle"
+      person_id: "109480"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Kasey RT Graham"
+      person_id: "pbp-kaseyrtgraham"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Angie Canuel"
+      person_id: "5035"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Managing Director"
+      name: "Steve Dow"
+      person_id: "101508"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Audience Development"
+      name: "Robert Sweibel"
+      person_id: "pbp-robertsweibel"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "make-up design"
       name: "Anne Ford Coates"
@@ -262,11 +537,77 @@ people:
       role: "costume design"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Anne Ford Coates"
+      person_id: "5818"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Cathy Parrott"
+      person_id: "15524"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Carolyn Wong"
+      person_id: "15072"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "Associate Wig Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jennifer Raskopf"
+      person_id: "pbp-jenniferraskopf"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Aaron Porter"
+      person_id: "pbp-aaronporter"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Daniel Lundberg"
+      person_id: "pbp-daniellundberg"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Staines"
+      person_id: "pbp-joshstaines"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
     - role: "producer (general manager, roundabout theatre company)"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Executive Producer"
       name: "Sydney Beers"
       person_id: "102516"
   crew:
@@ -279,7 +620,71 @@ people:
     - role: "production stage manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Scott Taylor Rollison"
+      person_id: "99072"
+    - role: "Assistant Stage Manager"
+      name: "Matthew Lacey"
+      person_id: "76722"
+    - role: "Stage Manager"
+      name: "Matthew Lacey"
+      person_id: "76722"
+    - role: "Assistant Stage Manager"
+      name: "Samantha Fremer"
+      person_id: "pbp-samanthafremer"
+  orchestra:
+    - instrument: "Keyboard I"
+      performer: "Kevin Stites"
+      person_id: "63724"
+      chair: null
+    - instrument: "Keyboard II"
+      performer: "Lawrence Goldberg"
+      person_id: "65298"
+      chair: null
+    - instrument: "Reeds"
+      performer: "James Ercole"
+      person_id: "pbp-jamesercole"
+      chair: null
+    - instrument: "Reeds"
+      performer: "David Young"
+      person_id: "22448"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ronald Jannelli"
+      person_id: "95771"
+      chair: null
+    - instrument: "Trumpet/Flugel/Piccolo Trumpet"
+      performer: "John Dent"
+      person_id: "57263"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kate Dennis"
+      person_id: "pbp-katedennis"
+      chair: null
+    - instrument: "Trombone/Bass Trombone"
+      performer: "Ben Herrington"
+      person_id: "9213"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sean Carney"
+      person_id: "99117"
+      chair: null
+    - instrument: "Viola"
+      performer: "Maxine Roach"
+      person_id: "77505"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Seiver"
+      person_id: "pbp-sarahseiver"
+      chair: null
+    - instrument: "Bass"
+      performer: "Michael Blanco"
+      person_id: "78472"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Eric Borghi"
+      person_id: "pbp-ericborghi"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -499,11 +904,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -542,8 +945,9 @@ The musical ran on Broadway in 1978–1979, running for 449 performances and win
 | --- | --- |
 | Opened | 2015-03-15 |
 | Previewed from | 2015-02-13 |
+| Previews | unknown |
 | Closed | 2015-07-19 |
-| Performances | unknown |
+| Performances | 144 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -557,11 +961,24 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Actor, Passenger, Ensemble | Ben Crawford |
+| Agnes; Actor, Passenger, Ensemble | Mamie Parris |
+| Anita; Actor, Passenger, Ensemble | Analisa Leaming |
 | Bruce Granit | Andy Karl |
+| Can-Can Girl; Actor, Passenger, Ensemble | Bahiyah Hibah |
+| Can-Can Girl; Officer; Actor, Passenger, Ensemble | Erica Mansfield |
+| Conductor Flanagan; Actor, Passenger, Ensemble | Jim Walton |
+| Congressman Lockwood; Actor, Passenger, Ensemble | Andy Taylor |
+| Dr. Johnson; Actor, Passenger, Ensemble | Linda Mugleston |
+| Imelda Thornton; Actor, Passenger, Ensemble | Paula Leggett Chase |
+| Letitia Peabody Primrose | Mary Louise Wilson |
 | Letitia Primrose | Mary Louise Wilson |
 | Lily Garland | Kristin Chenoweth |
+| Max Jacobs; Actor, Passenger, Ensemble | James Moye |
+| Mildred Plotka/Lily Garland | Kristin Chenoweth |
 | Oliver Webb | Mark Linn Baker |
 | Oscar Jaffe | Peter Gallagher |
+| Oscar Jaffee | Peter Gallagher |
 | Owen O'Malley | Michael McGrath |
 | Performer | Drew King |
 | Performer | Erica Mansfield |
@@ -581,17 +998,45 @@ No pre-Broadway engagement recorded.
 | Performer | Ben Crawford |
 | Performer | Richard Riaz Yoder |
 | Performer | Rick Faugno |
+| Porter; Actor, Passenger, Ensemble | Drew King |
+| Porter; Actor, Passenger, Ensemble | Phillip Attmore |
+| Porter; Actor, Passenger, Ensemble | Richard Riaz Yoder |
+| Porter; Actor, Passenger, Ensemble | Rick Faugno |
+| Simon Finch; Otto Von Bismarck; Officer; Actor, Passenger, Ensemble | Kevin Ligon |
+| Train Secretary; Actor, Passenger, Ensemble | Justin Bowen |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes | Analisa Leaming | Understudy/Swing |
+| Bruce Granit; Max Jacobs | Ben Crawford | Understudy/Swing |
+| Conductor Flanagan; Congressman Lockwood | Kevin Ligon | Understudy/Swing |
+| Dr. Johnson | Paula Leggett Chase | Understudy/Swing |
+| Letitia Peabody Primrose | Linda Mugleston | Understudy/Swing |
+| Mildred Plotka/Lily Garland; Imelda Thornton | Mamie Parris | Understudy/Swing |
+| Oliver Webb; Owen O'Malley | Andy Taylor | Understudy/Swing |
+| Oscar Jaffee | James Moye | Understudy/Swing |
+| Porters | Justin Bowen | Understudy/Swing |
+| Swing | Jenifer Foote | Understudy/Swing |
+| Swing | Preston Truman Boyd | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Bruce Coughlin, Jim Abbott |
+| Associate Conductor | Lawrence Goldberg |
+| Conductor | Kevin Stites |
+| Dance Arrangements & Incidental Music | David Krane |
+| Music Director | Kevin Stites |
+| Orchestrations | Larry Hochman |
 | composer | Cy Coleman |
 | dance and incidental music | David Krane |
 | lyricist | Adolph Green |
@@ -602,6 +1047,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Angie Canuel |
+| Associate Director | Kasey RT Graham |
+| Choreographer | Warren Carlyle |
+| Director | Scott Ellis |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Managing Director | Steve Dow |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Audience Development | Robert Sweibel |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | choreographer | Warren Carlyle |
 | director | Scott Ellis |
 | producer (artistic director, roundabout theatre company) | Todd Haimes |
@@ -612,6 +1069,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Jennifer Raskopf |
+| Assistant Lighting Designer | Aaron Porter |
+| Assistant Sound Designer | Daniel Lundberg |
+| Associate Costume Designer | Cathy Parrott |
+| Associate Lighting Designer | Carolyn Wong |
+| Associate Set Designer | Richard Jaris, TJ Greenway |
+| Associate Sound Designer | Jason Strangfeld, Josh Staines |
+| Associate Wig Designer | Giovanna Calabretta |
+| Costume Design | William Ivey Long |
+| Hair & Wig Design | Paul Huntley |
+| Lighting Design | Donald Holder |
+| Makeup Design | Anne Ford Coates |
+| Sound Design | Jon Weston |
 | costume design | William Ivey Long |
 | hair and wig design | Paul Huntley |
 | lighting design | Donald Holder |
@@ -622,6 +1092,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Jim Carnahan, Stephen Kopel |
+| Company Manager | Carly DiFulvio Allen |
+| Executive Producer | Sydney Beers |
+| General Manager | Denise Cooper |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | general manager | Denise Cooper |
 | producer | Roundabout Theatre Company |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
@@ -630,18 +1108,50 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Matthew Lacey, Samantha Fremer |
+| Production Stage Manager | Scott Taylor Rollison |
+| Stage Manager | Matthew Lacey |
 | production manager | Aurora Productions |
 | production stage manager | Scott Taylor Rollison |
 | stage manager | Matthew Lacey |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Michael Blanco |
+| Cello | Sarah Seiver |
+| Drums/Percussion | Eric Borghi |
+| French Horn | Kate Dennis |
+| Keyboard I | Kevin Stites |
+| Keyboard II | Lawrence Goldberg |
+| Reeds | David Young, James Ercole, Ronald Jannelli |
+| Trombone/Bass Trombone | Ben Herrington |
+| Trumpet/Flugel/Piccolo Trumpet | John Dent |
+| Viola | Maxine Roach |
+| Violin | Sean Carney |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Amanda Green |
+| Additional Material | Marco Pennette |
+| Based on plays by | Ben Hecht, Charles Bruce Millholland, Charles MacArthur |
+| Book | Adolph Green, Betty Comden |
+| Dance Captain | Jenifer Foote |
+| Illusion Consultant | Steve Cuiffo |
+| Lyrics | Adolph Green, Betty Comden |
+| Music | Cy Coleman |
+| Music Coordinator | John Miller |
+| Music Copying | Emily Grishman |
+| Music Preparation | Emily Grishman, Katharine Edmonds |
+| Original Broadway production directed by | Harold Prince |
+| Production Management | Aurora Productions |
+| Production Properties Supervisor | Peter Safarin |
+| Set Design | David Rockwell |
+| Stunt Consultant | Jacob Grigolia Rosenbaum |
+| Synthesizer Programmer | Jim Abbott |
 | additional lyrics | Amanda Green |
 | additional material | Marco Pennette |
 | book and lyrics | Adolph Green |
@@ -696,12 +1206,9 @@ Lily enters Drawing Room "B" in a sexy negligee, and as Bruce and she begin play
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

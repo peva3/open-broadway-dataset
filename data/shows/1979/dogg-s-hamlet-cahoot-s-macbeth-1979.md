@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-10-02"
   opening: "1979-10-03"
   closing: "1979-10-28"
 counts:
-  previews: null
+  previews: 2
   performances: 30
   intermissions: 0
 runtime_minutes: null
@@ -107,6 +107,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Easy \"Dogg's Hamlet\" & \"Cahoot's Macbeth\""
+      performer: "John Challis"
+      person_id: "57106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fox \"Dogg's Hamlet\"; Hamlet \"Dogg's Hamlet\"; Malcolm \"Cahoot's Macbeth\"; Murderer 1 \"Cahoot's Macbeth\"; Witch 2 \"Cahoot's Macbeth\""
+      performer: "Ben Gotlieb"
+      person_id: "9191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abel \"Dogg's Hamlet\"; Bernardo/Marcellus \"Dogg's Hamlet\"; Laertes \"Dogg's Hamlet\""
+      performer: "Peter Grayer"
+      person_id: "89188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie \"Dogg's Hamlet\"; Macduff \"Cahoot's Macbeth\"; Messenger 1 \"Cahoot's Macbeth\"; Ophelia \"Dogg's Hamlet\""
+      performer: "Davis Hall"
+      person_id: "22465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boris \"Cahoot's Macbeth\"; Claudius \"Dogg's Hamlet\"; Dogg \"Dogg's Hamlet\"; Messenger 2 \"Cahoot's Macbeth\"; Murderer 2 \"Cahoot's Macbeth\"; Ross \"Cahoot's Macbeth\"; Shakespeare \"Dogg's Hamlet\""
+      performer: "Louis Haslar"
+      person_id: "69115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady \"Dogg's Hamlet\"; Lady Macbeth \"Cahoot's Macbeth\""
+      performer: "Ruth Hunt"
+      person_id: "97231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baker \"Dogg's Hamlet\"; Fortinbras \"Dogg's Hamlet\"; Francisco/Horatio \"Dogg's Hamlet\"; Macbeth \"Cahoot's Macbeth\"; Osric \"Dogg's Hamlet\""
+      performer: "Stephen D Newman"
+      person_id: "101235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duncan \"Cahoot's Macbeth\"; Ghost \"Dogg's Hamlet\"; Gravedigger \"Dogg's Hamlet\"; Lennox \"Cahoot's Macbeth\"; Morris \"Cahoot's Macbeth\"; Witch 1 \"Cahoot's Macbeth\""
+      performer: "John Straub"
+      person_id: "58619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Banquo/Cahoot \"Cahoot's Macbeth\"; Polonius \"Dogg's Hamlet\""
+      performer: "Alan Thompson"
+      person_id: "1945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gertrude \"Dogg's Hamlet\"; Hostess \"Cahoot's Macbeth\"; Mrs. Dogg \"Dogg's Hamlet\"; Witch 3 \"Cahoot's Macbeth\""
+      performer: "Sarah Venable"
+      person_id: "98821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector \"Cahoot's Macbeth\""
+      performer: "Peter Woodthorpe"
+      person_id: "89486"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,6 +192,14 @@ people:
       role: "director"
       name: "\"i\" Ed Berman"
       person_id: "26532"
+    - department: "direction"
+      role: "Director"
+      name: "Ed Berman"
+      person_id: "pbp-edberman"
+    - department: "direction"
+      role: "BARC Artistic & Executive Director"
+      name: "Ed Berman"
+      person_id: "pbp-edberman"
     - department: "design"
       role: "lighting designer"
       name: "Howard Eaton"
@@ -123,11 +208,21 @@ people:
       role: "production designer"
       name: "Norman Coates"
       person_id: "85378"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Eaton"
+      person_id: "47395"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "associate producer"
+      name: "James Ware"
+      person_id: "52276"
+    - role: "Producer"
+      name: "Inter-Action's British American Repertory Company"
+      person_id: "pbp-interactionsbritishamericanrepertorycompany"
+    - role: "Associate Producer"
       name: "James Ware"
       person_id: "52276"
   crew:
@@ -137,6 +232,18 @@ people:
     - role: "stage manager"
       name: "\"ii\" Jennifer Smith"
       person_id: "54607"
+    - role: "Production Stage Manager"
+      name: "George Allison Elmer"
+      person_id: "38288"
+    - role: "Stage Manager"
+      name: "Jennifer Smith"
+      person_id: "54606"
+    - role: "Stage Manager"
+      name: "David Millard"
+      person_id: "pbp-davidmillard"
+    - role: "Stage Manager"
+      name: "Richard Delahanty"
+      person_id: "pbp-richarddelahanty"
   orchestra: []
   replacements: []
 box_office:
@@ -171,7 +278,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -208,7 +314,8 @@ It was performed on Broadway for 28 performances and 2 previews at the 22 Steps 
 | Field | Value |
 | --- | --- |
 | Opened | 1979-10-03 |
-| Previewed from | — |
+| Previewed from | 1979-10-02 |
+| Previews | 2 |
 | Closed | 1979-10-28 |
 | Performances | 30 |
 | Intermissions | 0 |
@@ -224,14 +331,25 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Abel "Dogg's Hamlet"; Bernardo/Marcellus "Dogg's Hamlet"; Laertes "Dogg's Hamlet" | Peter Grayer |
+| Baker "Dogg's Hamlet"; Fortinbras "Dogg's Hamlet"; Francisco/Horatio "Dogg's Hamlet"; Macbeth "Cahoot's Macbeth"; Osric "Dogg's Hamlet" | Stephen D Newman |
 | Banquo/Cahoot | Alan Thompson |
+| Banquo/Cahoot "Cahoot's Macbeth"; Polonius "Dogg's Hamlet" | Alan Thompson |
 | Bernardo/Marcellus | Peter Grayer |
+| Boris "Cahoot's Macbeth"; Claudius "Dogg's Hamlet"; Dogg "Dogg's Hamlet"; Messenger 2 "Cahoot's Macbeth"; Murderer 2 "Cahoot's Macbeth"; Ross "Cahoot's Macbeth"; Shakespeare "Dogg's Hamlet" | Louis Haslar |
+| Charlie "Dogg's Hamlet"; Macduff "Cahoot's Macbeth"; Messenger 1 "Cahoot's Macbeth"; Ophelia "Dogg's Hamlet" | Davis Hall |
 | Claudius | Louis Haslar |
 | Duncan | John Straub |
+| Duncan "Cahoot's Macbeth"; Ghost "Dogg's Hamlet"; Gravedigger "Dogg's Hamlet"; Lennox "Cahoot's Macbeth"; Morris "Cahoot's Macbeth"; Witch 1 "Cahoot's Macbeth" | John Straub |
 | Easy | John Challis |
+| Easy "Dogg's Hamlet" & "Cahoot's Macbeth" | John Challis |
 | Fortinbras | Stephen D Newman |
+| Fox "Dogg's Hamlet"; Hamlet "Dogg's Hamlet"; Malcolm "Cahoot's Macbeth"; Murderer 1 "Cahoot's Macbeth"; Witch 2 "Cahoot's Macbeth" | Ben Gotlieb |
+| Gertrude "Dogg's Hamlet"; Hostess "Cahoot's Macbeth"; Mrs. Dogg "Dogg's Hamlet"; Witch 3 "Cahoot's Macbeth" | Sarah Venable |
 | Inspector | Peter Woodthorpe |
+| Inspector "Cahoot's Macbeth" | Peter Woodthorpe |
 | Lady | Ruth Hunt |
+| Lady "Dogg's Hamlet"; Lady Macbeth "Cahoot's Macbeth" | Ruth Hunt |
 | Malcolm | Ben Gotlieb |
 | Ophelia | Davis Hall |
 | Witch 3 | Sarah Venable |
@@ -242,6 +360,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,12 +372,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| BARC Artistic & Executive Director | Ed Berman |
+| Director | Ed Berman |
 | director | "i" Ed Berman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Howard Eaton |
 | lighting designer | Howard Eaton |
 | production designer | Norman Coates |
 
@@ -263,6 +388,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
+| Associate Producer | James Ware |
+| Company Manager | Johanna Pool |
+| General Manager | Ralph Roseman, Theatre Now, Inc. |
+| Press Representative | Patricia Krawitz |
+| Producer | Inter-Action's British American Repertory Company |
 | advertising | Hy Jacobs |
 | associate producer | James Ware |
 | company manager | Johanna Pool |
@@ -274,6 +405,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | George Allison Elmer |
+| Stage Manager | David Millard, Jennifer Smith, Richard Delahanty |
 | production stage manager | George Allison Elmer |
 | stage manager | "ii" Jennifer Smith |
 
@@ -285,6 +418,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Mhairi McKechnie |
+| Production Design | Norman Coates |
+| Public Relations | Seymour Krawitz &amp; Co. |
+| Writer | Tom Stoppard |
 | costume supervisor | Mhairi McKechnie |
 | playwright | Tom Stoppard |
 | public relations | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -308,7 +445,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

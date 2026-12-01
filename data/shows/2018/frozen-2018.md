@@ -14,12 +14,12 @@ dates:
   closing: "2020-03-11"
 counts:
   previews: null
-  performances: 0
+  performances: 825
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "2018-03-22"
       end: "2020-03-11"
@@ -310,7 +310,321 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Ciara Renee"
+      person_id: "18245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "McKenzie Kurtz"
+      person_id: "pbp-mckenziekurtz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Noah J Ricketts"
+      person_id: "85059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ryann Redmond"
+      person_id: "97575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chad Burris"
+      person_id: "pbp-chadburris"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ryan McCartan"
+      person_id: "pbp-ryanmccartan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joe Carroll"
+      person_id: "56268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weselton"
+      performer: "Robert Creighton"
+      person_id: "93932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeremy Davis"
+      person_id: "54724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Austin Lesch"
+      person_id: "7787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donald Jones Jr."
+      person_id: "24286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Zach Hess"
+      person_id: "112461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harris Matthew"
+      person_id: "pbp-harrismatthew"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adam Jepsen"
+      person_id: "793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charlie Tassone"
+      person_id: "pbp-charlietassone"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Fiona Morgan Quinn"
+      person_id: "pbp-fionamorganquinn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leila Rose Gross"
+      person_id: "pbp-leilarosegross"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Zoe Glick"
+      person_id: "pbp-zoeglick"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anna Rae Haller"
+      person_id: "pbp-annaraehaller"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Suri Marrero"
+      person_id: "pbp-surimarrero"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Winter Donnelly"
+      person_id: "pbp-winterdonnelly"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "MiMi Ryder"
+      person_id: "pbp-mimiryder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jenna Weir"
+      person_id: "pbp-jennaweir"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sven [at certain performances]"
+      performer: "Adam Jepsen"
+      person_id: "793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrew Pirozzi"
+      person_id: "4774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Head Handmaiden; Ensemble"
+      performer: "Wendi Bergamini"
+      person_id: "109679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Agnarr; Ensemble"
+      performer: "James Brown III"
+      person_id: "51260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kali May Grinder"
+      person_id: "pbp-kalimaygrinder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Donald Jones Jr."
+      person_id: "24286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bulda; Ensemble"
+      performer: "Olivia Phillip"
+      person_id: "86021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queen Iduna; Ensemble"
+      performer: "Ann Sanders"
+      person_id: "5409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop; Ensemble"
+      performer: "Jacob Smith"
+      person_id: "50903"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Elsa"
+      performer: "Alyssa Fox"
+      person_id: "4158"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna"
+      performer: "Aisha Jackson"
+      person_id: "1513"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Bulda; Queen Iduna; Head Handmaiden"
+      performer: "Alicia L. Albright"
+      person_id: "pbp-alicialalbright"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Spencer Clark"
+      person_id: "100675"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Head Handmaiden"
+      performer: "Ashley Elizabeth Hale"
+      person_id: "7476"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Sven; King Agnarr; Bishop"
+      performer: "Travis Patton"
+      person_id: "106106"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Oaken; Bishop"
+      performer: "Jeff Pew"
+      person_id: "54213"
+      covers: null
+      start: null
+      end: null
+    - character: "Elsa"
+      performer: "Ashley Blanchet"
+      person_id: "7469"
+      covers: null
+      start: null
+      end: null
+    - character: "Kristoff"
+      performer: "Noah J Ricketts"
+      person_id: "85059"
+      covers: null
+      start: null
+      end: null
+    - character: "Kristoff"
+      performer: "Jacob Smith"
+      person_id: "50903"
+      covers: null
+      start: null
+      end: null
+    - character: "Olaf; Weselton"
+      performer: "Jeremy Davis"
+      person_id: "54724"
+      covers: null
+      start: null
+      end: null
+    - character: "Olaf; Weselton"
+      performer: "Austin Lesch"
+      person_id: "7787"
+      covers: null
+      start: null
+      end: null
+    - character: "Hans; Pabbie"
+      performer: "Zach Hess"
+      person_id: "112461"
+      covers: null
+      start: null
+      end: null
+    - character: "Hans"
+      performer: "Ross Lekites"
+      person_id: "96402"
+      covers: null
+      start: null
+      end: null
+    - character: "Queen Iduna"
+      performer: "Wendi Bergamini"
+      person_id: "109679"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -326,6 +640,42 @@ people:
       role: "composer/lyricist"
       name: "Robert Lopez"
       person_id: "94444"
+    - department: "music"
+      role: "Conductor"
+      name: "Stephen Oremus"
+      person_id: "101358"
+    - department: "music"
+      role: "Conductor"
+      name: "Brian Usifer"
+      person_id: "12968"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Annbritt duChateau"
+      person_id: "5767"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Mat Eisenstein"
+      person_id: "76504"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Stephen Oremus"
+      person_id: "101358"
+    - department: "music"
+      role: "Music Director"
+      name: "Brian Usifer"
+      person_id: "12968"
+    - department: "music"
+      role: "Orchestrations"
+      name: "David Metzger"
+      person_id: "22060"
+    - department: "music"
+      role: "Additional Dance Arranger"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Annbritt duChateau"
+      person_id: "5767"
     - department: "direction"
       role: "associate director"
       name: "Adrian Sarple"
@@ -342,6 +692,30 @@ people:
       role: "choreography"
       name: "Rob Ashford"
       person_id: "93578"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Grandage"
+      person_id: "78724"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rob Ashford"
+      person_id: "93578"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Adrian Sarple"
+      person_id: "1175"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Timothy Koch"
+      person_id: "105075"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Charlie Williams"
+      person_id: "17246"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Sarah O’Gleby"
+      person_id: "98781"
     - department: "design"
       role: "makeup designer"
       name: "Anne Ford Coates"
@@ -374,6 +748,66 @@ people:
       role: "sound design"
       name: "Peter Hylenski"
       person_id: "89234"
+    - department: "design"
+      role: "Scenic and Costume Design"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Anne Ford Coates"
+      person_id: "5818"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Timothy R Mackabee"
+      person_id: "105092"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Amanda Seymour"
+      person_id: "pbp-amandaseymour"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "David Kaley"
+      person_id: "21897"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Heather Neil"
+      person_id: "pbp-heatherneil"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Stephanie Levin"
+      person_id: "pbp-stephanielevin"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Timothy Reed"
+      person_id: "105094"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Justin Stasiw"
+      person_id: "pbp-justinstasiw"
+    - department: "design"
+      role: "Assistant Hair Designer"
+      name: "Michael Ferguson"
+      person_id: "pbp-michaelferguson"
   producers:
     - role: "co-producer"
       name: "Anne Quart"
@@ -384,9 +818,270 @@ people:
     - role: "producer (disney theatrical productions)"
       name: "Thomas Schumacher"
       person_id: "104746"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Executive Music Producer"
+      name: "Chris Montan"
+      person_id: "17744"
+    - role: "Producer"
+      name: "Disney Theatrical Productions"
+      person_id: "23644"
+    - role: "Co-Producer"
+      name: "Anne Quart"
+      person_id: "5897"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+    - role: "Stage Manager"
+      name: "Charles Underhill"
+      person_id: "17069"
+    - role: "Assistant Stage Manager"
+      name: "Kelly Stillwell"
+      person_id: "63109"
+    - role: "Assistant Stage Manager"
+      name: "Matthew Kurtis Lutz"
+      person_id: "pbp-matthewkurtislutz"
+    - role: "Production Manager"
+      name: "Hunter Chancellor"
+      person_id: "47802"
+    - role: "Production Stage Manager"
+      name: "Charles Underhill"
+      person_id: "17069"
+    - role: "Stage Manager"
+      name: "Kelly Stillwell"
+      person_id: "63109"
+    - role: "Assistant Stage Manager"
+      name: "Angela F. Kiessel"
+      person_id: "pbp-angelafkiessel"
+  orchestra:
+    - instrument: "Reeds"
+      performer: "Greg Riley"
+      person_id: "pbp-gregriley"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Dustyn Richardson"
+      person_id: "pbp-dustynrichardson"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "James de+la+Garza"
+      person_id: "52324"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Tony Kadleck"
+      person_id: "105910"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "Bass Trombone/Tuba"
+      performer: "Jeffrey Nelson"
+      person_id: "54332"
+      chair: null
+    - instrument: "French Horns"
+      performer: "Adam Krauthamer"
+      person_id: "800"
+      chair: null
+    - instrument: "French Horns"
+      performer: "Shelagh Abate"
+      person_id: "pbp-shelaghabate"
+      chair: null
+    - instrument: "Drums"
+      performer: "Sean McDaniel"
+      person_id: "99153"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Dave Mancuso"
+      person_id: "21422"
+      chair: null
+    - instrument: "Keyboard 1/Accordion"
+      performer: "Brian Usifer"
+      person_id: "12968"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Annbritt duChateau"
+      person_id: "5767"
+      chair: null
+    - instrument: "Guitars/Octave Mandolin"
+      performer: "Michael Aarons"
+      person_id: "78404"
+      chair: null
+    - instrument: "Bass"
+      performer: "Michael Olatuja"
+      person_id: "pbp-michaelolatuja"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Emily Bruskin Yarbrough"
+      person_id: "30672"
+      chair: null
+    - instrument: "Violins"
+      performer: "Philip Payton"
+      person_id: "pbp-philippayton"
+      chair: null
+    - instrument: "Violins"
+      performer: "Lisa Matricardi"
+      person_id: "pbp-lisamatricardi"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Hiroko Taguchi"
+      person_id: "47090"
+      chair: null
+    - instrument: "Cellos"
+      performer: "Allison Seidner"
+      person_id: "3882"
+      chair: null
+    - instrument: "Cellos"
+      performer: "Deborah Assael Migliore"
+      person_id: "22663"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Taylor Williams"
+      person_id: "103146"
+      chair: null
+    - instrument: "Assistant Keyboard Programmer"
+      performer: "Jeremy King"
+      person_id: "pbp-jeremyking"
+      chair: null
+    - instrument: "Keyboard 1/Accordion"
+      performer: "Annbritt duChateau"
+      person_id: "5767"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Mat Eisenstein"
+      person_id: "76504"
+      chair: null
+    - instrument: "French Horns"
+      performer: "Rachel Drehmann"
+      person_id: "pbp-racheldrehmann"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Lauren Nicole Chapman"
+      person_id: "65085"
+      character: "Anna"
+    - role: "Replacement Performer"
+      name: "Jared Wayne Gladly"
+      person_id: "pbp-jaredwaynegladly"
+      character: "Bishop; Ensemble; Kristoff; Oaken"
+    - role: "Replacement Performer"
+      name: "Tracee Beazer"
+      person_id: "106041"
+      character: "Bulda"
+    - role: "Replacement Performer"
+      name: "Ashley Blanchet"
+      person_id: "7469"
+      character: "Bulda"
+    - role: "Replacement Performer"
+      name: "Keely Beirne"
+      person_id: "pbp-keelybeirne"
+      character: "Bulda; Ensemble; Bulda"
+    - role: "Replacement Performer"
+      name: "Charlie Williams"
+      person_id: "17246"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Michael Fatica"
+      person_id: "78651"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Cajai Kennedy"
+      person_id: "pbp-cajaikennedy"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kate Bailey"
+      person_id: "pbp-katebailey"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ellen Marlow"
+      person_id: "29968"
+      character: "Ensemble; Anna"
+    - role: "Replacement Performer"
+      name: "Charissa Hogeland"
+      person_id: "pbp-charissahogeland"
+      character: "Ensemble; Elsa"
+    - role: "Replacement Performer"
+      name: "Anthony Sagaria"
+      person_id: "6257"
+      character: "Ensemble; Hans"
+    - role: "Replacement Performer"
+      name: "Jake David Smith"
+      person_id: "pbp-jakedavidsmith"
+      character: "Ensemble; Hans"
+    - role: "Replacement Performer"
+      name: "Robin Masella"
+      person_id: "95157"
+      character: "Ensemble; Head Handmaiden; Swing; Head Handmaiden"
+    - role: "Replacement Performer"
+      name: "Julius Anthony Rubio"
+      person_id: "61325"
+      character: "Ensemble; King Agnarr"
+    - role: "Replacement Performer"
+      name: "Tyrone L. Robinson"
+      person_id: "pbp-tyronelrobinson"
+      character: "Ensemble; King Agnarr"
+    - role: "Replacement Performer"
+      name: "Nicholas Edwards"
+      person_id: "pbp-nicholasedwards"
+      character: "Ensemble; Kristoff; Pabbie"
+    - role: "Replacement Performer"
+      name: "Ben Bogen"
+      person_id: "pbp-benbogen"
+      character: "Ensemble; Olaf; Weselton"
+    - role: "Replacement Performer"
+      name: "Harris Matthew"
+      person_id: "pbp-harrismatthew"
+      character: "Ensemble; Pabbie; Kristoff"
+    - role: "Replacement Performer"
+      name: "MaryAnn Hu"
+      person_id: "76367"
+      character: "Ensemble; Queen Iduna"
+    - role: "Replacement Performer"
+      name: "Joe Beauregard"
+      person_id: "pbp-joebeauregard"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Nicholas Ward"
+      person_id: "84626"
+      character: "King Agnarr"
+    - role: "Replacement Performer"
+      name: "Donald Jones Jr."
+      person_id: "24286"
+      character: "King Agnarr; Pabbie"
+    - role: "Replacement Performer"
+      name: "Jeff Pew"
+      person_id: "54213"
+      character: "King Agnarr; Pabbie"
+    - role: "Replacement Performer"
+      name: "Nina Lafarga"
+      person_id: "84945"
+      character: "Queen Iduna"
+    - role: "Replacement Performer"
+      name: "Bronwyn Tarboton"
+      person_id: "pbp-bronwyntarboton"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Tony Neidenbach"
+      person_id: "pbp-tonyneidenbach"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Maria Briggs"
+      person_id: "pbp-mariabriggs"
+      character: "Swing; Head Handmaiden"
+    - role: "Replacement Performer"
+      name: "Brian Steven Shaw"
+      person_id: "pbp-brianstevenshaw"
+      character: "Swing; Weselton; Bishop; Oaken"
+    - role: "Replacement Performer"
+      name: "MiMi Ryder"
+      person_id: "pbp-mimiryder"
+      character: "Young Anna"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-02-25"
@@ -990,12 +1685,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1021,7 +1713,7 @@ sources:
 
 # Frozen
 
-*Original musical · opened 22 March 2018 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 22 March 2018 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -1034,11 +1726,12 @@ Produced by Disney Theatrical Productions, the musical had a tryout at the Buell
 | --- | --- |
 | Opened | 2018-03-22 |
 | Previewed from | 2018-02-22 |
+| Previews | unknown |
 | Closed | 2020-03-11 |
-| Performances | unknown |
+| Performances | 825 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -1051,6 +1744,8 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anna | Aisha Jackson |
 | Anna | Patti Murin |
+| Bishop; Ensemble | Jacob Smith |
+| Bulda; Ensemble | Olivia Phillip |
 | Duke of Weselton | Robert Creighton |
 | Elsa | Caissie Levy |
 | Elsa | Alyssa Fox |
@@ -1059,6 +1754,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Wendi Bergamini |
 | Ensemble | Zach Hess |
 | Ensemble | Claire Camp |
+| Ensemble | Donald Jones Jr. |
 | Ensemble | Jacob Smith |
 | Ensemble | Jeremy Davis |
 | Ensemble | Kali Grinder |
@@ -1071,8 +1767,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Noah J Ricketts |
 | Ensemble | Olivia Phillip |
 | Ensemble | Ross Lekites |
+| Ensemble | Kali May Grinder |
 | Hans | John Riddle |
+| Head Handmaiden; Ensemble | Wendi Bergamini |
 | King Agnarr | James Brown III |
+| King Agnarr; Ensemble | James Brown III |
 | Kristoff | Jelani Alladin |
 | Oaken | Kevin Del+Aguila |
 | Olaf | Greg Hildreth |
@@ -1083,8 +1782,34 @@ No pre-Broadway engagement recorded.
 | Performer | Jeff Pew |
 | Performer | Ashley Elizabeth Hale |
 | Queen Iduna | Ann Sanders |
+| Queen Iduna; Ensemble | Ann Sanders |
 | Sven | Andrew Pirozzi |
 | Sven | Adam Jepsen |
+| Sven [at certain performances] | Adam Jepsen |
+| Unnamed role | Zach Hess |
+| Unnamed role | Ciara Renee |
+| Unnamed role | Donald Jones Jr. |
+| Unnamed role | Andrew Pirozzi |
+| Unnamed role | Jeremy Davis |
+| Unnamed role | Joe Carroll |
+| Unnamed role | Austin Lesch |
+| Unnamed role | Adam Jepsen |
+| Unnamed role | Noah J Ricketts |
+| Unnamed role | Ryann Redmond |
+| Unnamed role | Anna Rae Haller |
+| Unnamed role | Chad Burris |
+| Unnamed role | Charlie Tassone |
+| Unnamed role | Fiona Morgan Quinn |
+| Unnamed role | Harris Matthew |
+| Unnamed role | Jenna Weir |
+| Unnamed role | Leila Rose Gross |
+| Unnamed role | McKenzie Kurtz |
+| Unnamed role | MiMi Ryder |
+| Unnamed role | Ryan McCartan |
+| Unnamed role | Suri Marrero |
+| Unnamed role | Winter Donnelly |
+| Unnamed role | Zoe Glick |
+| Weselton | Robert Creighton |
 | Young Anna | Audrey Bennett |
 | Young Anna | Mattea Conforti |
 | Young Elsa | Brooklyn Nelson |
@@ -1094,12 +1819,71 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna | Aisha Jackson | Understudy/Swing |
+| Elsa | Alyssa Fox | Understudy/Swing |
+| Elsa | Ashley Blanchet | Understudy/Swing |
+| Hans | Ross Lekites | Understudy/Swing |
+| Hans; Pabbie | Zach Hess | Understudy/Swing |
+| Kristoff | Jacob Smith | Understudy/Swing |
+| Kristoff | Noah J Ricketts | Understudy/Swing |
+| Olaf; Weselton | Jeremy Davis | Understudy/Swing |
+| Olaf; Weselton | Austin Lesch | Understudy/Swing |
+| Queen Iduna | Wendi Bergamini | Understudy/Swing |
+| Swing | Spencer Clark | Understudy/Swing |
+| Swing; Bulda; Queen Iduna; Head Handmaiden | Alicia L. Albright | Understudy/Swing |
+| Swing; Head Handmaiden | Ashley Elizabeth Hale | Understudy/Swing |
+| Swing; Oaken; Bishop | Jeff Pew | Understudy/Swing |
+| Swing; Sven; King Agnarr; Bishop | Travis Patton | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna | Lauren Nicole Chapman | Replacement Performer |
+| Bishop; Ensemble; Kristoff; Oaken | Jared Wayne Gladly | Replacement Performer |
+| Bulda | Tracee Beazer | Replacement Performer |
+| Bulda | Ashley Blanchet | Replacement Performer |
+| Bulda; Ensemble; Bulda | Keely Beirne | Replacement Performer |
+| Ensemble | Charlie Williams | Replacement Performer |
+| Ensemble | Michael Fatica | Replacement Performer |
+| Ensemble | Cajai Kennedy | Replacement Performer |
+| Ensemble | Kate Bailey | Replacement Performer |
+| Ensemble; Anna | Ellen Marlow | Replacement Performer |
+| Ensemble; Elsa | Charissa Hogeland | Replacement Performer |
+| Ensemble; Hans | Anthony Sagaria | Replacement Performer |
+| Ensemble; Hans | Jake David Smith | Replacement Performer |
+| Ensemble; Head Handmaiden; Swing; Head Handmaiden | Robin Masella | Replacement Performer |
+| Ensemble; King Agnarr | Julius Anthony Rubio | Replacement Performer |
+| Ensemble; King Agnarr | Tyrone L. Robinson | Replacement Performer |
+| Ensemble; Kristoff; Pabbie | Nicholas Edwards | Replacement Performer |
+| Ensemble; Olaf; Weselton | Ben Bogen | Replacement Performer |
+| Ensemble; Pabbie; Kristoff | Harris Matthew | Replacement Performer |
+| Ensemble; Queen Iduna | MaryAnn Hu | Replacement Performer |
+| Ensemble; Swing | Joe Beauregard | Replacement Performer |
+| King Agnarr | Nicholas Ward | Replacement Performer |
+| King Agnarr; Pabbie | Donald Jones Jr. | Replacement Performer |
+| King Agnarr; Pabbie | Jeff Pew | Replacement Performer |
+| Queen Iduna | Nina Lafarga | Replacement Performer |
+| Swing | Bronwyn Tarboton | Replacement Performer |
+| Swing | Tony Neidenbach | Replacement Performer |
+| Swing; Head Handmaiden | Maria Briggs | Replacement Performer |
+| Swing; Weselton; Bishop; Oaken | Brian Steven Shaw | Replacement Performer |
+| Young Anna | MiMi Ryder | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Dance Arranger | David Chase |
+| Assistant Conductor | Mat Eisenstein |
+| Associate Conductor | Annbritt duChateau |
+| Associate Music Director | Annbritt duChateau |
+| Conductor | Brian Usifer, Stephen Oremus |
+| Music Director | Brian Usifer |
+| Music Supervisor | Stephen Oremus |
+| Orchestrations | David Metzger |
 | composer/lyricist | Robert Lopez |
 | music director | Brian Usifer |
 | orchestrations | Dave Metzger |
@@ -1108,6 +1892,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Charlie Williams, Sarah O’Gleby |
+| Associate Director | Adrian Sarple |
+| Choreographer | Rob Ashford |
+| Director | Michael Grandage |
+| Resident Director | Timothy Koch |
 | associate choreographer | Charlie Williams |
 | associate director | Adrian Sarple |
 | choreography | Rob Ashford |
@@ -1117,6 +1906,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Heather Neil, Stephanie Levin |
+| Assistant Hair Designer | Michael Ferguson |
+| Assistant Lighting Designer | Timothy Reed |
+| Associate Costume Designer | Amanda Seymour, David Kaley |
+| Associate Lighting Designer | Anthony Pearson |
+| Associate Scenic Designer | Frank McCullough, Timothy R Mackabee |
+| Associate Sound Designer | Justin Stasiw |
+| Hair Design | David Brian Brown |
+| Lighting Design | Natasha Katz |
+| Makeup Design | Anne Ford Coates |
+| Scenic and Costume Design | Christopher Oram |
+| Sound Design | Peter Hylenski |
 | hair designer | David Brian Brown |
 | lighting design | Natasha Katz |
 | makeup designer | Anne Ford Coates |
@@ -1130,6 +1931,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Kristin Stewart |
+| Associate General Manager | Joy Sims, Kerry McGrath |
+| Casting | Rachel Hoffman, Telsey + Company |
+| Co-Producer | Anne Quart |
+| Company Manager | Michael Bolgar |
+| Executive Music Producer | Chris Montan |
+| General Manager | Randy Meyer |
+| Press Representative | Dennis Crowley |
+| Producer | Disney Theatrical Productions |
 | casting | Telsey + Company |
 | co-producer | Anne Quart |
 | general manager | Randy Meyer |
@@ -1138,16 +1949,68 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Angela F. Kiessel, Kelly Stillwell, Matthew Kurtis Lutz |
+| Production Manager | Hunter Chancellor |
+| Production Stage Manager | Charles Underhill, Lisa Dawn Cave |
+| Stage Manager | Charles Underhill, Kelly Stillwell |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Keyboard Programmer | Jeremy King |
+| Associate Keyboard Programmer | Taylor Williams |
+| Bass | Michael Olatuja |
+| Bass Trombone/Tuba | Jeffrey Nelson |
+| Cellos | Allison Seidner, Deborah Assael Migliore |
+| Concertmaster | Emily Bruskin Yarbrough |
+| Drums | Sean McDaniel |
+| French Horns | Adam Krauthamer, Rachel Drehmann, Shelagh Abate |
+| Guitars/Octave Mandolin | Michael Aarons |
+| Keyboard 1/Accordion | Annbritt duChateau, Brian Usifer |
+| Keyboard 2 | Annbritt duChateau, Mat Eisenstein |
+| Keyboard Programmer | Randy Cohen |
+| Percussion | Dave Mancuso |
+| Reeds | Charles Pillow, Dustyn Richardson, Greg Riley |
+| Trombone | Keith O'Quinn |
+| Trumpets | James de+la+Garza, Tony Kadleck |
+| Violin/Viola | Hiroko Taguchi |
+| Violins | Lisa Matricardi, Philip Payton |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Ableton Programmer | Taylor Williams |
+| Additional Music Arrangements | Brian Usifer |
+| Additional Music Preparation | Patti Wyss, Richard Rockage |
+| Arrangements | Stephen Oremus |
+| Assistant Ableton Programmer | Jeffrey Roberts |
+| Assistant Dance Captain | Jeff Pew, Robin Masella |
+| Associate Publicist | Juliana Hannett |
+| Based on the Disney film directed by | Chris Buck |
+| Based on the Disney film written and directed by | Jennifer Lee |
+| Book | Jennifer Lee |
+| Co-Music Coordinator | Michael Aarons, Michael Keller |
+| Dance Captain | Ashley Elizabeth Hale |
+| Fight Captain | Jacob Smith, Matthew Kurtis Lutz |
+| Lyrics | Kristen Anderson-Lopez, Robert Lopez |
+| Music | Kristen Anderson-Lopez, Robert Lopez |
+| Music Preparation | Anixter Rice Music Services |
+| Physical Movement Coordinator | Lorenzo Pisoni |
+| Physical Therapy | Neurosport |
+| President & CEO, Disney Theatrical Productions | Thomas Schumacher |
+| Production Photography | Deen Van+Meer |
+| Production Supervisor | Jason Trubitt, Lisa Dawn Cave, Steve "Doc" Zorthian |
+| Publicist | Michael Strassheim |
+| Puppet Design | Michael Curry |
+| Rehearsal Photography | Marc Brenner |
+| Senior Production Supervisor | Clifford Schwartz |
+| Special Effects Design | Jeremy Chernick |
+| Technical Supervision | Aurora Productions |
+| Video Design | Finn Ross |
 | bookwriter | Jennifer Lee |
 | music consultant | Chris Montan |
 | music coordinator | Michael Keller |
@@ -1197,13 +2060,9 @@ Reaching the ice palace, Anna meets Elsa ("I Can't Lose You"), …
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

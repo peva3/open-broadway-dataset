@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-03-21"
-  closing: null
+  closing: "1927-07-30"
 counts:
   previews: null
   performances: 152
@@ -22,7 +22,7 @@ venues:
     - name: "Empire Theatre"
       city: "New York"
       start: "1927-03-21"
-      end: null
+      end: "1927-07-30"
       note: null
   pre_broadway:
     flagged: false
@@ -101,8 +101,18 @@ people:
       role: "director (staging)"
       name: "Gilbert Miller"
       person_id: "40491"
+    - department: "direction"
+      role: "Staging"
+      name: "Gilbert Miller"
+      person_id: "40491"
   producers:
     - role: "producer"
+      name: "A H Woods"
+      person_id: "211"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
       name: "A H Woods"
       person_id: "211"
   crew: []
@@ -140,7 +150,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -179,12 +188,13 @@ The film is the third screen adaptation of the play, following The Cardboard Lov
 | --- | --- |
 | Opened | 1927-03-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-07-30 |
 | Performances | 152 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Empire Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -210,6 +220,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +232,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gilbert Miller |
 | director (staging) | Gilbert Miller |
 
 ## Design
@@ -228,6 +243,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | A H Woods, Gilbert Miller |
 | producer | A H Woods |
 
 ## Stage Crew
@@ -242,6 +258,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | P G Wodehouse, Valerie Wyngate |
+| Writer | Jacques Deval |
 | playwright | Jacques Deval |
 
 ## Box Office
@@ -265,7 +283,6 @@ During their hearing on charges of disturbing the peace and assaulting a police 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

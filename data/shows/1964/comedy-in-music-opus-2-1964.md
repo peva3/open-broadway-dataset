@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-11-07"
   opening: "1964-11-09"
   closing: "1965-04-24"
 counts:
-  previews: null
+  previews: 2
   performances: 192
   intermissions: 1
 runtime_minutes: null
@@ -44,12 +44,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Victor Borge"
+      person_id: "107135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leonid Hambro"
+      person_id: "66498"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "design"
       role: "scenic designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -59,11 +81,23 @@ people:
     - role: "producer (original producer)"
       name: "Nine O'Clock Theatre"
       person_id: "84997"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Original Producer"
+      name: "Nine O'Clock Theatre"
+      person_id: "84997"
   crew:
     - role: "production stage manager"
       name: "Jean Barrere"
       person_id: "53430"
     - role: "stage manager"
+      name: "Ross Miller"
+      person_id: "96410"
+    - role: "Production Stage Manager"
+      name: "Jean Barrere"
+      person_id: "53430"
+    - role: "Stage Manager"
       name: "Ross Miller"
       person_id: "96410"
   orchestra: []
@@ -101,7 +135,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -128,7 +161,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1964-11-09 |
-| Previewed from | — |
+| Previewed from | 1964-11-07 |
+| Previews | 2 |
 | Closed | 1965-04-24 |
 | Performances | 192 |
 | Intermissions | 1 |
@@ -146,12 +180,18 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Performer | Victor Borge |
 | Performer | Leonid Hambro |
+| Unnamed role | Victor Borge |
+| Unnamed role | Leonid Hambro |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -165,12 +205,19 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | scenic designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Seymour Herscher |
+| General Manager | Roy A Somlyo |
+| General Press Representative | James D Proctor |
+| Original Producer | Nine O'Clock Theatre |
+| Producer | Alexander H Cohen |
 | company manager | Seymour Herscher |
 | general manager | Roy A Somlyo |
 | general press representative | James D Proctor |
@@ -181,6 +228,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jean Barrere |
+| Stage Manager | Ross Miller |
 | production stage manager | Jean Barrere |
 | stage manager | Ross Miller |
 
@@ -192,6 +241,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Contractor | Vincent Rifici |
+| Writer | Victor Borge |
 | music contractor | Vincent Rifici |
 | playwright | Victor Borge |
 | production assistant | Robin Rudd |
@@ -215,7 +266,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

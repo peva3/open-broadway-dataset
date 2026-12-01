@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-11-08"
   opening: "2007-12-09"
   closing: "2008-03-09"
 counts:
-  previews: null
+  previews: 13
   performances: 105
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "2007-12-09"
       end: "2008-03-09"
@@ -135,7 +135,59 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jean-François Millet; Widow Daisy Tillou"
+      performer: "Norbert Leo Butz"
+      person_id: "85246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agamemnon Buckner (\"Chicago\")"
+      performer: "Michael McGrath"
+      person_id: "78970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hans von Bismarck (\"Dutchy\")"
+      performer: "Tom Alan Robbins"
+      person_id: "105274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Basil Thorpe; Charlie; Claude Rivière; The King of France"
+      performer: "David Pittu"
+      person_id: "22143"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Agamemnon Buckner; Basil Thorpe; Jean-François Millet; Phelim O'Shaughnessy"
+      performer: "Sheffield Chastain"
+      person_id: "99611"
+      covers: null
+      start: null
+      end: null
+    - character: "Bastien André; Hans von Bismarck; Papa Leroux"
+      performer: "Wilbur Edwin Henry"
+      person_id: "109837"
+      covers: null
+      start: null
+      end: null
+    - character: "Cecile Leroux; Marie Leroux"
+      performer: "Liv Rooth"
+      person_id: "68116"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Bathilde; Madame Caron"
+      performer: "Peggy J Scott"
+      person_id: "88597"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -147,6 +199,14 @@ people:
       role: "director"
       name: "Michael Blakemore"
       person_id: "78471"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Blakemore"
+      person_id: "78471"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Kim Weild"
+      person_id: "63830"
     - department: "design"
       role: "assistant lighting designer"
       name: "Aaron Sporer"
@@ -195,6 +255,54 @@ people:
       role: "sound system designer"
       name: "T J McEvoy"
       person_id: "102803"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter J Davison"
+      person_id: "89239"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Katie Irish"
+      person_id: "62761"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Aaron Sporer"
+      person_id: "505"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Aaron Spivey"
+      person_id: "504"
   producers:
     - role: "producer"
       name: "Daryl Roth"
@@ -202,8 +310,59 @@ people:
     - role: "associate producer"
       name: "Jacki Barlia Florin"
       person_id: "50779"
+    - role: "Executive Producer"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Producer"
+      name: "Elisabeth Morten"
+      person_id: "pbp-elisabethmorten"
+    - role: "Producer"
+      name: "Jody &amp; Peter Robbins"
+      person_id: "pbp-jodyamppeterrobbins"
+    - role: "Producer"
+      name: "John O'Boyle"
+      person_id: "pbp-johnoboyle"
+    - role: "Producer"
+      name: "Ricky Stevens"
+      person_id: "93387"
+    - role: "Producer"
+      name: "Roy Miller"
+      person_id: "96585"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "ATG Entertainment"
+      person_id: "pbp-atgentertainment"
+    - role: "Producer"
+      name: "Tim Levy"
+      person_id: "104963"
+    - role: "Associate Producer"
+      name: "Jacki Barlia Florin"
+      person_id: "50779"
+    - role: "Associate Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
   crew:
     - role: "stage manager"
+      name: "Alexander Libby"
+      person_id: "2655"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Stage Manager"
       name: "Alexander Libby"
       person_id: "2655"
   orchestra: []
@@ -341,11 +500,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -373,7 +529,7 @@ sources:
 
 # Is He Dead?
 
-*Original play · opened 09 December 2007 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 09 December 2007 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -384,12 +540,13 @@ Is He Dead? is a play by Mark Twain based on his earlier 1893 short story. The p
 | Field | Value |
 | --- | --- |
 | Opened | 2007-12-09 |
-| Previewed from | — |
+| Previewed from | 2007-11-08 |
+| Previews | 13 |
 | Closed | 2008-03-09 |
 | Performances | 105 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -402,10 +559,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Agamemnon Buckner | Michael McGrath |
 | Agamemnon Buckner | Sheffield Chastain |
+| Agamemnon Buckner ("Chicago") | Michael McGrath |
+| Basil Thorpe; Charlie; Claude Rivière; The King of France | David Pittu |
 | Bastien André | Byron Jennings |
 | Cecile Leroux | Bridget Regan |
 | Charlie | David Pittu |
 | Hans von Bismarck | Tom Alan Robbins |
+| Hans von Bismarck ("Dutchy") | Tom Alan Robbins |
+| Jean-François Millet; Widow Daisy Tillou | Norbert Leo Butz |
 | Madame Bathilde | Patricia Conolly |
 | Madame Caron | Marylouise Burke |
 | Madame Caron | Peggy J Scott |
@@ -420,7 +581,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agamemnon Buckner; Basil Thorpe; Jean-François Millet; Phelim O'Shaughnessy | Sheffield Chastain | Understudy/Swing |
+| Bastien André; Hans von Bismarck; Papa Leroux | Wilbur Edwin Henry | Understudy/Swing |
+| Cecile Leroux; Marie Leroux | Liv Rooth | Understudy/Swing |
+| Madame Bathilde; Madame Caron | Peggy J Scott | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -430,6 +600,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Kim Weild |
+| Director | Michael Blakemore |
 | associate director | Kim Weild |
 | director | Michael Blakemore |
 
@@ -437,6 +609,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Katie Irish |
+| Assistant Lighting Designer | Aaron Spivey, Aaron Sporer |
+| Associate Scenic Designer | Bryan Johnson |
+| Associate Sound Designer | Jill Bc Du Boff |
+| Costume Design | Martin Pakledinaz |
+| Hair Design | Paul Huntley |
+| Lighting Design | Peter Kaczorowski |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | Peter J Davison |
+| Sound Design | David Van+Tieghem |
+| Wig Design | Paul Huntley |
 | assistant costume designer | Katie Irish |
 | assistant lighting designer | Aaron Sporer |
 | associate scenic designer | Bryan Johnson |
@@ -454,6 +637,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Jacki Barlia Florin, Robert G Bartner |
+| Casting | Jack Bowdan, Jay Binder |
+| Company Manager | Gregg Arst |
+| Executive Producer | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Marketing | HHC Marketing |
+| Press Representative | Adrian Bryan Brown, Heath Schwartz, Steven Padla |
+| Producer | ATG Entertainment, Bob Boyett, Daryl Roth, Elisabeth Morten, Jane Bergère, Jody &amp; Peter Robbins, John O'Boyle, Ricky Stevens, Roger Berlind, Roy Miller, Sonia Friedman Productions, Tim Levy |
 | advertising | Inc. Spotco |
 | associate producer | Jacki Barlia Florin |
 | casting | Jack Bowdan |
@@ -466,6 +658,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions |
+| Stage Manager | Alexander Libby |
 | stage manager | Alexander Libby |
 
 ## Orchestra
@@ -476,6 +670,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapter | David Ives |
+| Assistant to Mr. Pakledinaz | Tescia Seufferlein |
+| Dance Sequences | Pamela Remler |
+| General Management | 101 Productions, Ltd. |
+| Music | David Van+Tieghem |
+| Photographer | Joan Marcus |
+| Playwright | Mark Twain |
+| Produced in Association with | Shelley Fisher Fishkin |
+| Production Staff | Mark Twain Foundation |
+| Production Supervisor | Steven Beckler |
+| Technical Supervisor | Aurora Productions |
 | dance sequences | Pamela Remler |
 | playwright (adaptation) | David Ives |
 | playwright (source material) | Mark Twain |
@@ -521,14 +726,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

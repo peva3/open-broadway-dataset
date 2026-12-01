@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-11-21"
   opening: "1979-11-27"
   closing: "1980-02-16"
 counts:
-  previews: null
+  previews: 7
   performances: 95
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1979-11-27"
       end: "1980-02-16"
@@ -114,7 +114,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jacob Milne"
+      performer: "Peter Evans"
+      person_id: "pbp-peterevans"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dick Wagner; Geoffrey Carson"
+      performer: "Jonathan Farwell"
+      person_id: "59126"
+      covers: null
+      start: null
+      end: null
+    - character: "Alastair Carson"
+      performer: "Peter James"
+      person_id: "pbp-peterjames"
+      covers: null
+      start: null
+      end: null
+    - character: "George Guthrie; Jacob Milne"
+      performer: "Dennis Lipscomb"
+      person_id: "23049"
+      covers: null
+      start: null
+      end: null
+    - character: "Francis; President Mageeba"
+      performer: "Milledge Mosley"
+      person_id: "79961"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -126,6 +157,14 @@ people:
       role: "director"
       name: "Peter Wood"
       person_id: "89485"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Wood"
+      person_id: "89485"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
     - department: "design"
       role: "scenic designer"
       name: "Carl Toms"
@@ -138,6 +177,22 @@ people:
       role: "lighting designer"
       name: "Neil Peter Jampolis"
       person_id: "84161"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Miss Smith's hair styles"
+      name: "Patrik D Moreton"
+      person_id: "87283"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -145,6 +200,24 @@ people:
     - role: "executive producer"
       name: "Nelle Nugent"
       person_id: "84247"
+    - role: "Executive Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Executive Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "Michael Codron"
+      person_id: "78543"
+    - role: "Original Producer in London"
+      name: "Michael Codron"
+      person_id: "78543"
   crew:
     - role: "stage manager"
       name: "Jay Adler"
@@ -155,6 +228,15 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Jay Adler"
+      person_id: "53230"
+    - role: "Assistant Stage Manager"
+      name: "Leslie Lyles"
+      person_id: "66723"
   orchestra: []
   replacements: []
 box_office:
@@ -216,11 +298,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -246,7 +325,7 @@ sources:
 
 # Night and Day
 
-*Original play · opened 27 November 1979 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 27 November 1979 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -257,12 +336,13 @@ Night and Day is a 1978 play by Tom Stoppard. The sets and costumes were designe
 | Field | Value |
 | --- | --- |
 | Opened | 1979-11-27 |
-| Previewed from | — |
+| Previewed from | 1979-11-21 |
+| Previews | 7 |
 | Closed | 1980-02-16 |
 | Performances | 95 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -283,6 +363,7 @@ No pre-Broadway engagement recorded.
 | George Guthrie | Dennis Lipscomb |
 | George Guthrie | Dwight Schultz |
 | Jacob Milne | "ii" Peter Evans |
+| Jacob Milne | Peter Evans |
 | President Mageeba | Clarence Williams III |
 | Ruth Carson | Maggie Smith |
 
@@ -290,7 +371,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alastair Carson | Peter James | Understudy/Swing |
+| Dick Wagner; Geoffrey Carson | Jonathan Farwell | Understudy/Swing |
+| Francis; President Mageeba | Milledge Mosley | Understudy/Swing |
+| George Guthrie; Jacob Milne | Dennis Lipscomb | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -300,6 +390,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Wood |
+| Managing Director | Alfred De Liagre, Jr. |
 | director | Peter Wood |
 | managing director | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -307,6 +399,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carl Toms |
+| Lighting Design | Neil Peter Jampolis |
+| Miss Smith's hair styles | Patrik D Moreton |
+| Scenic Design | Carl Toms |
 | lighting designer | Neil Peter Jampolis |
 | scenic designer | Carl Toms |
 | special effects designer | Chic Silber |
@@ -315,6 +411,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff Associates |
+| Company Manager | Susan Gustafson |
+| Executive Producer | Elizabeth I McCann, Nelle Nugent |
+| General Press Representative | Solters &amp; Roskin, Inc., Tom Trenkle |
+| Original Producer in London | Michael Codron |
+| Producer | James M Nederlander, Michael Codron, The John F. Kennedy Center for the Performing Arts |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | company manager | Susan Gustafson |
@@ -326,6 +429,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Leslie Lyles |
+| Production Stage Manager | William Dodds |
+| Stage Manager | Jay Adler |
 | assistant stage manager | Leslie Lyles |
 | production stage manager | William Dodds |
 | stage manager | Jay Adler |
@@ -338,6 +444,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featuring "Night and Day" | Cole Porter |
+| Lighting of original London production designed | Robert Bryan |
+| Photographer | Zoë Dominic |
+| Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
+| Special Effects | Chic Silber |
+| Writer | Tom Stoppard |
 | playwright | Tom Stoppard |
 | production photographer | Zoë Dominic |
 | sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -367,15 +479,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

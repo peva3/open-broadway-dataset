@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1968-09-03"
       end: "1968-09-12"
@@ -156,12 +156,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bank Manager; Soldier, Waiter, Juryman"
+      performer: "Alan Brasington"
+      person_id: "1770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer; Soldier, Waiter, Juryman"
+      performer: "Alan Fudge"
+      person_id: "1820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bank Manager; Soldier, Waiter, Juryman"
+      performer: "Harley Hackett"
+      person_id: "43184"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Bob James"
+      person_id: "12039"
+    - department: "music"
+      role: "Incidental Music"
       name: "Bob James"
       person_id: "12039"
     - department: "direction"
@@ -172,12 +197,33 @@ people:
       role: "assistant director"
       name: "Jack O'Brien"
       person_id: "50540"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Director"
+      name: "John Houseman"
+      person_id: "57753"
+    - department: "direction"
+      role: "Director"
+      name: "Ellis Rabb"
+      person_id: "30110"
   producers:
     - role: "producer"
       name: "APA Phoenix Repertory Company"
       person_id: "450"
+    - role: "Producer"
+      name: "APA Phoenix Repertory Company"
+      person_id: "450"
   crew:
     - role: "stage manager"
+      name: "Nikos Kafkalis"
+      person_id: "84878"
+    - role: "Stage Manager"
+      name: "George Darveris"
+      person_id: "38575"
+    - role: "Stage Manager"
       name: "Nikos Kafkalis"
       person_id: "84878"
   orchestra: []
@@ -235,7 +281,7 @@ sources:
 
 # Pantagleize
 
-*Original play · opened 03 September 1968 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 03 September 1968 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -243,11 +289,12 @@ sources:
 | --- | --- |
 | Opened | 1968-09-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1968-09-12 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -261,12 +308,15 @@ No pre-Broadway engagement recorded.
 | Anarchist | Keene Curtis |
 | Bamboola | Nat Simmons |
 | Bank Manager | Alan Brasington |
+| Bank Manager; Soldier, Waiter, Juryman | Alan Brasington |
+| Bank Manager; Soldier, Waiter, Juryman | Harley Hackett |
 | Distinguished Counsel | Richard Woods |
 | First Soldier | George Pentecost |
 | General MacBroom | Joseph Bird |
 | Generalissimo | Gordon Gould |
 | Innocenti | James Greene |
 | Officer | Alan Fudge |
+| Officer; Soldier, Waiter, Juryman | Alan Fudge |
 | Pantagleize | Ellis Rabb |
 | Poet | Nicholas Martin |
 | Policeman | Richard Easton |
@@ -283,16 +333,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Bob James |
 | composer (incidental music) | Bob James |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jack O'Brien |
+| Director | Ellis Rabb, John Houseman |
 | assistant director | Jack O'Brien |
 | director | Ellis Rabb |
 
@@ -304,12 +361,14 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | APA Phoenix Repertory Company |
 | producer | APA Phoenix Repertory Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | George Darveris, Nikos Kafkalis |
 | stage manager | Nikos Kafkalis |
 
 ## Orchestra
@@ -320,6 +379,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental Lyrics | Jack O'Brien |
+| Translation | George Hauger |
+| Writer | Michel De Ghelderode |
 | playwright | Michel De Ghelderode |
 
 ## Box Office

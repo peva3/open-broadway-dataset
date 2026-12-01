@@ -73,16 +73,37 @@ people:
       role: "director"
       name: "Shepard Traube"
       person_id: "99749"
+    - department: "direction"
+      role: "Director"
+      name: "Shepard Traube"
+      person_id: "99749"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "Producer"
+      name: "Shepard Traube"
+      person_id: "99749"
   crew:
     - role: "stage manager"
       name: "Bill Ross"
       person_id: "11259"
     - role: "assistant stage manager"
+      name: "Bob Myerson"
+      person_id: "12103"
+    - role: "Stage Manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Assistant Stage Manager"
       name: "Bob Myerson"
       person_id: "12103"
   orchestra: []
@@ -158,6 +179,7 @@ Its Broadway premiere was produced and staged by Jed Harris with scenic design b
 | --- | --- |
 | Opened | 1951-02-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-02-17 |
 | Performances | 20 |
 | Intermissions | 0 |
@@ -185,6 +207,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -193,18 +219,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Shepard Traube |
 | director | Shepard Traube |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Raymond Sovey |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Leonard Field |
+| Press Representative | Dorothy Ross, George Ross |
+| Producer | Shepard Traube |
 | general manager | Leonard Field |
 | press associate | Madelin Blitzstein |
 | press representative | Dorothy Ross |
@@ -213,6 +245,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bob Myerson |
+| Stage Manager | Bill Ross |
 | assistant stage manager | Bob Myerson |
 | stage manager | Bill Ross |
 
@@ -224,6 +258,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Mordaunt Shairp |
 | playwright | Mordaunt Shairp |
 
 ## Box Office

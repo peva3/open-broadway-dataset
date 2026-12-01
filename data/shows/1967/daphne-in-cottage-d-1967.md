@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-10-09"
   opening: "1967-10-15"
   closing: "1967-11-18"
 counts:
-  previews: null
+  previews: 7
   performances: 41
   intermissions: 0
 runtime_minutes: null
@@ -58,12 +58,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Daphne"
+      performer: "Rose Gregorio"
+      person_id: "96120"
+      covers: null
+      start: null
+      end: null
+    - character: "Joseph"
+      performer: "John P Ryan"
+      person_id: "58290"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Martin Fried"
+      person_id: "75252"
+    - department: "direction"
+      role: "Director"
       name: "Martin Fried"
       person_id: "75252"
     - department: "design"
@@ -78,11 +94,32 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
   producers:
     - role: "producer"
       name: "Michael Prods"
       person_id: "79081"
     - role: "associate producer"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+    - role: "Producer"
+      name: "Robert Leder"
+      person_id: "pbp-robertleder"
+    - role: "Producer"
+      name: "Michael Prods"
+      person_id: "79081"
+    - role: "Associate Producer"
       name: "Porter Van Zandt"
       person_id: "90351"
   crew:
@@ -93,6 +130,15 @@ people:
       name: "Philip Mandelker"
       person_id: "89785"
     - role: "assistant stage manager"
+      name: "Richard Foltz"
+      person_id: "92725"
+    - role: "Production Stage Manager"
+      name: "Philip Mandelker"
+      person_id: "89785"
+    - role: "Stage Manager"
+      name: "John Actman"
+      person_id: "56735"
+    - role: "Assistant Stage Manager"
       name: "Richard Foltz"
       person_id: "92725"
   orchestra: []
@@ -126,11 +172,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -164,7 +207,8 @@ Daphne in Cottage D is a 1967 play written by Stephen Levi. The play premiered o
 | Field | Value |
 | --- | --- |
 | Opened | 1967-10-15 |
-| Previewed from | — |
+| Previewed from | 1967-10-09 |
+| Previews | 7 |
 | Closed | 1967-11-18 |
 | Performances | 41 |
 | Intermissions | 0 |
@@ -189,7 +233,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Daphne | Rose Gregorio | Understudy/Swing |
+| Joseph | John P Ryan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -199,12 +250,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Martin Fried |
 | director | Martin Fried |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | associate designer | Paul Trautvetter |
 | costume designer | Theoni V Aldredge |
 | scenic designer | Jo Mielziner |
@@ -213,6 +268,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Associate Producer | Porter Van Zandt |
+| Company Manager | Oliver W Nicoll |
+| General Manager | Edward H Davis |
+| Press Representative | Harvey B Sabinson, Lee Solters, Robert Larkin |
+| Producer | Michael Prods, Robert Leder |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Porter Van Zandt |
 | company manager | Oliver W Nicoll |
@@ -224,6 +285,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Richard Foltz |
+| Production Stage Manager | Philip Mandelker |
+| Stage Manager | John Actman |
 | assistant stage manager | Richard Foltz |
 | production stage manager | Philip Mandelker |
 | stage manager | John Actman |
@@ -236,6 +300,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Ralph O Willis |
+| Writer | Stephen Levi |
 | assistant to mr. mielziner | Leor C Warner |
 | playwright | Stephen Levi |
 | production supervisor | Ralph O Willis |
@@ -258,15 +324,13 @@ Daphne and Joseph meet by accident one day in a resort hotel. She is the alcohol
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

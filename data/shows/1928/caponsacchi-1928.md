@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-19"
-  closing: null
+  closing: "1928-12-01"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Hampden's Theatre"
       city: "New York"
       start: "1928-11-19"
-      end: null
+      end: "1928-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -219,6 +219,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marinetta; Duchess"
+      performer: "Evelyn Goodrich"
+      person_id: "32886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peppina"
+      performer: "Anna Lubow"
+      person_id: "5610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Venturini"
+      performer: "Lou Polan"
+      person_id: "68924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Innkeeper at Castelnuovo"
+      performer: "Thomas Gomez"
+      person_id: "104488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchess"
+      performer: "Isabel Stuart Hill"
+      person_id: "48943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Innkeeper's Servant"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,7 +269,14 @@ people:
       role: "director (staging)"
       name: "Walter Hampden"
       person_id: "109095"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Walter Hampden"
+      person_id: "109095"
+  producers:
+    - role: "Producer"
+      name: "Walter Hampden"
+      person_id: "109095"
   crew: []
   orchestra: []
   replacements: []
@@ -264,7 +313,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -294,12 +342,13 @@ sources:
 | --- | --- |
 | Opened | 1928-11-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-12-01 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Hampden's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -315,18 +364,23 @@ No pre-Broadway engagement recorded.
 | Caponsacchi | Walter Hampden |
 | Duchess | Harriet Ingersoll |
 | Duchess | Isabel S Hill |
+| Duchess | Isabel Stuart Hill |
 | Gherardi | Charles Quigley |
 | Giotti | Joseph Milton |
 | Governor of Arezzo | C Norman Hammond |
 | Guard at Castelnuovo | Eric Wetherly |
 | Guido Franceschini | Ernest Rowan |
+| Innkeeper at Castelnuovo | Thomas Gomez |
 | Innkeeper at Castelnuovo | S Thomas Gomez |
 | Innkeeper's Servant | Le Roi Operti |
+| Innkeeper's Servant | LeRoi Operti |
 | Margherita | Mabel Moore |
 | Marinetta | Evelyn Goodrich |
+| Marinetta; Duchess | Evelyn Goodrich |
 | Melchior | Stephen Irving |
 | Messenger | William Thornton |
 | Montini | Jan Lindermann |
+| Peppina | Anna Lubow |
 | Peppina | Anne Lubow |
 | Pietro Comparini | Franklin Salisbury |
 | Pompilia | Ingeborg Torrup |
@@ -334,6 +388,7 @@ No pre-Broadway engagement recorded.
 | Salvatore | Robert C Schnitzer |
 | Scalchi | Gordon Hart |
 | Tommati | Gage Bennett |
+| Venturini | Lou Polan |
 | Venturini | Louis Polan |
 | Violante Comparini | Caroline Meade |
 
@@ -343,6 +398,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -351,6 +410,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Walter Hampden |
 | director (staging) | Walter Hampden |
 
 ## Design
@@ -359,7 +419,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Walter Hampden |
 
 ## Stage Crew
 
@@ -373,6 +435,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material (from the poem "The Ring and the Book") | Robert Browning |
+| Writer | Arthur Goodrich, Rose A Palmer |
 | playwright | Rose A Palmer |
 
 ## Box Office
@@ -393,7 +457,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

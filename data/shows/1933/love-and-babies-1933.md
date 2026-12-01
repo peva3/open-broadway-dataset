@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-08-22"
-  closing: null
+  closing: "1933-08-31"
 counts:
   previews: null
   performances: 7
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1933-08-22"
-      end: null
+      end: "1933-08-31"
       note: null
   pre_broadway:
     flagged: false
@@ -66,11 +66,25 @@ people:
       role: "director (staging)"
       name: "Frank McCoy"
       person_id: "35745"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank McCoy"
+      person_id: "35745"
     - department: "design"
       role: "scenic designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+  producers:
+    - role: "Producer"
+      name: "Frank McCoy"
+      person_id: "35745"
+    - role: "Producer"
+      name: "Morris Green"
+      person_id: "81858"
   crew: []
   orchestra: []
   replacements: []
@@ -107,7 +121,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -129,7 +142,7 @@ sources:
 
 # Love and Babies
 
-*Original play · opened 22 August 1933 at the Cort Theatre (Broadway), New York*
+*Original play · opened 22 August 1933 at the Cort Theatre, New York*
 
 ## Run
 
@@ -137,12 +150,13 @@ sources:
 | --- | --- |
 | Opened | 1933-08-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-08-31 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -163,6 +177,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -171,17 +189,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank McCoy |
 | director (staging) | Frank McCoy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Frank McCoy, Morris Green |
 
 ## Stage Crew
 
@@ -195,6 +217,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Herbert P McCormack |
 | playwright | Herbert P McCormack |
 
 ## Box Office
@@ -215,7 +238,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

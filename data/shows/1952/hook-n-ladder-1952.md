@@ -122,6 +122,10 @@ people:
       role: "director (staging)"
       name: "Al Moritz"
       person_id: "1644"
+    - department: "direction"
+      role: "Staging"
+      name: "Al Moritz"
+      person_id: "1644"
     - department: "design"
       role: "scenic designer"
       name: "Eldon Elder"
@@ -130,9 +134,23 @@ people:
       role: "costume designer"
       name: "Jerry Boxhorn"
       person_id: "54893"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jerry Boxhorn"
+      person_id: "54893"
+  producers:
+    - role: "Producer"
+      name: "Al Moritz"
+      person_id: "1644"
   crew:
     - role: "production stage manager"
+      name: "Edward Strum"
+      person_id: "28321"
+    - role: "Production Stage Manager"
       name: "Edward Strum"
       person_id: "28321"
   orchestra: []
@@ -198,6 +216,7 @@ sources:
 | --- | --- |
 | Opened | 1952-04-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-04-29 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -232,6 +251,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -240,23 +263,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Al Moritz |
 | director (staging) | Al Moritz |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jerry Boxhorn |
+| Scenic Design | Eldon Elder |
 | costume designer | Jerry Boxhorn |
 | scenic designer | Eldon Elder |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Al Moritz |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Edward Strum |
 | production stage manager | Edward Strum |
 
 ## Orchestra
@@ -267,6 +296,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles Hoerner, Henry Miles |
 | playwright | Henry Miles |
 
 ## Box Office

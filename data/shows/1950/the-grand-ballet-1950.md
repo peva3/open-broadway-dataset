@@ -38,6 +38,9 @@ people:
     - role: "producer"
       name: "De Cuevas"
       person_id: "74924"
+    - role: "Producer"
+      name: "Marquis de Cuevas"
+      person_id: "pbp-marquisdecuevas"
   crew: []
   orchestra: []
   replacements: []
@@ -105,6 +108,7 @@ sources:
 | --- | --- |
 | Opened | 1950-10-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-11-25 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -124,6 +128,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -140,6 +148,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Marquis de Cuevas |
 | producer | De Cuevas |
 
 ## Stage Crew

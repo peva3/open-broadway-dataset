@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-02-27"
   opening: "1962-02-28"
   closing: "1962-03-01"
 counts:
-  previews: null
+  previews: 1
   performances: 2
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1962-02-28"
       end: "1962-03-01"
@@ -65,12 +65,156 @@ people:
       start: null
       end: null
       note: null
+    - character: "Color Guard"
+      performer: "Matt Bennett"
+      person_id: "76550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Corporal"
+      performer: "Roscoe Lee Browne"
+      person_id: "96034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Colonel Bonney"
+      performer: "Lonny Chapman"
+      person_id: "68493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Color Guard"
+      performer: "Johnny Cosgrove"
+      person_id: "pbp-johnnycosgrove"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rena Seeger"
+      performer: "Ann Harding"
+      person_id: "5287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major General Vohs"
+      performer: "John Leslie"
+      person_id: "57978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boyd McKay"
+      performer: "Tim O'Connor"
+      person_id: "pbp-timoconnor"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Peck"
+      performer: "Gerald Richards"
+      person_id: "pbp-geraldrichards"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major General Seeger"
+      performer: "George C Scott"
+      person_id: "38473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Thibaudeau"
+      performer: "Paul Stevens"
+      person_id: "88026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Woman"
+      performer: "Dolores Sutton"
+      person_id: "23838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Dierkop"
+      person_id: "pbp-charlesdierkop"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "J. Nathan French"
+      person_id: "pbp-jnathanfrench"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elaine Hyman"
+      person_id: "28885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Loree Marks"
+      person_id: "pbp-loreemarks"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Thomas Maxwell"
+      person_id: "pbp-thomasmaxwell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John O'Leary"
+      person_id: "58258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Martin Priest"
+      person_id: "pbp-martinpriest"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tom Signorelli"
+      person_id: "105616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Simpson"
+      person_id: "pbp-franksimpson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "George C Scott"
+      person_id: "38473"
+    - department: "direction"
+      role: "Director"
       name: "George C Scott"
       person_id: "38473"
     - department: "design"
@@ -85,8 +229,26 @@ people:
       role: "lighting designer"
       name: "Ralph Holmes"
       person_id: "91084"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Gerald Parker"
+      person_id: "39925"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Holmes"
+      person_id: "91084"
   producers:
     - role: "producer"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - role: "Producer"
+      name: "Theatre of Michigan Company"
+      person_id: "pbp-theatreofmichigancompany"
+    - role: "Producer"
       name: "Theodore Mann"
       person_id: "104166"
   crew:
@@ -96,6 +258,12 @@ people:
     - role: "production stage manager"
       name: "William Armitage"
       person_id: "110188"
+    - role: "Production Stage Manager"
+      name: "William Armitage"
+      person_id: "110188"
+    - role: "Stage Manager"
+      name: "Robert Crawley"
+      person_id: "93930"
   orchestra: []
   replacements: []
 box_office:
@@ -131,7 +299,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -151,19 +318,20 @@ sources:
 
 # General Seeger
 
-*Original play · opened 28 February 1962 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 28 February 1962 at the Lyceum Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1962-02-28 |
-| Previewed from | — |
+| Previewed from | 1962-02-27 |
+| Previews | 1 |
 | Closed | 1962-03-01 |
 | Performances | 2 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -174,17 +342,41 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Corporal | Roscoe Lee Browne |
+| A Woman | Dolores Sutton |
+| Boyd McKay | Tim O'Connor |
+| Captain Peck | Gerald Richards |
+| Captain Thibaudeau | Paul Stevens |
+| Color Guard | Matt Bennett |
+| Color Guard | Johnny Cosgrove |
+| Ensemble | Tom Signorelli |
+| Ensemble | Elaine Hyman |
+| Ensemble | John O'Leary |
+| Ensemble | Charles Dierkop |
+| Ensemble | Frank Simpson |
+| Ensemble | J. Nathan French |
+| Ensemble | Loree Marks |
+| Ensemble | Martin Priest |
+| Ensemble | Thomas Maxwell |
+| Lt. Colonel Bonney | Lonny Chapman |
+| Major General Seeger | George C Scott |
+| Major General Vohs | John Leslie |
 | Performer | Dolores Sutton |
 | Performer | George C Scott |
 | Performer | Ann Harding |
 | Performer | Lonny Chapman |
 | Performer | Roscoe Lee Browne |
+| Rena Seeger | Ann Harding |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -194,12 +386,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George C Scott |
 | director | George C Scott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Ralph Holmes |
+| Scenic Design | Gerald Parker |
 | costume designer | Noel Taylor |
 | lighting designer | Ralph Holmes |
 | scenic designer | Gerald Parker |
@@ -208,6 +404,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | James D Proctor |
+| Producer | Theatre of Michigan Company, Theodore Mann |
 | press representative | James D Proctor |
 | producer | Theodore Mann |
 
@@ -215,6 +413,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Armitage |
+| Stage Manager | Robert Crawley |
 | production stage manager | William Armitage |
 | stage manager | Robert Crawley |
 
@@ -226,6 +426,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ira Levin |
 | playwright | Ira Levin |
 
 ## Box Office
@@ -246,7 +447,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

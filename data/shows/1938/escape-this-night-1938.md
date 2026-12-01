@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-04-22"
-  closing: null
+  closing: "1938-04-30"
 counts:
   previews: null
   performances: 11
@@ -22,7 +22,7 @@ venues:
     - name: "44th Street Theatre"
       city: "New York"
       start: "1938-04-22"
-      end: null
+      end: "1938-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -317,12 +317,58 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; The Business Man"
+      performer: "Peter Carhartt"
+      person_id: "89060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossipy Woman; Ruth's Mother"
+      performer: "Irene Cattell"
+      person_id: "48410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossipy Woman; Miss Clark"
+      performer: "Virginia Chauvenet"
+      person_id: "107828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "College Boy; Second Marine"
+      performer: "Giles Kellogg"
+      person_id: "40541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Reading Boy"
+      performer: "Peter Kinnell"
+      person_id: "89272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Underwood"
+      performer: "Mrs. Charles Willard"
+      person_id: "pbp-mrscharleswillard"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Robert Steiner"
+      person_id: "94843"
+    - department: "direction"
+      role: "Staging"
       name: "Robert Steiner"
       person_id: "94843"
     - department: "design"
@@ -333,8 +379,19 @@ people:
       role: "costume designer"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
+      name: "Robinson Smith"
+      person_id: "95207"
+    - role: "Producer"
       name: "Robinson Smith"
       person_id: "95207"
   crew: []
@@ -373,7 +430,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -403,12 +459,13 @@ sources:
 | --- | --- |
 | Opened | 1938-04-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-04-30 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 44th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -420,6 +477,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alfred Morton | Albert Bergh |
 | College Boy | Giles Kellogg |
+| College Boy; Second Marine | Giles Kellogg |
 | Ensemble | David Wayne |
 | Ensemble | Dearon Darnay |
 | Ensemble | Enid Cooper |
@@ -430,9 +488,13 @@ No pre-Broadway engagement recorded.
 | Ensemble | Peter Kinnell |
 | Ensemble | Phyllis Cornell |
 | Ensemble | Richard Freeman |
+| Ensemble; The Business Man | Peter Carhartt |
+| Ensemble; The Reading Boy | Peter Kinnell |
 | Eunice | Margaret Ormsby |
 | First Marine | George Mathews |
 | Gossipy Woman | Irene Cattell |
+| Gossipy Woman; Miss Clark | Virginia Chauvenet |
+| Gossipy Woman; Ruth's Mother | Irene Cattell |
 | Higgins | Donald Black |
 | Inspector Brogan | Edward Butler |
 | Jimmey | Ronald Brogan |
@@ -451,6 +513,7 @@ No pre-Broadway engagement recorded.
 | Mr. Winters | Robert Allen |
 | Mrs. Richter | Ellen Hall |
 | Mrs. Underwood | Charles Willard |
+| Mrs. Underwood | Mrs. Charles Willard |
 | Pete | Jack Tyler |
 | Policeman Murphy | Bradford Kirkbride |
 | Rogers | Arthur Griffin |
@@ -466,6 +529,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -474,12 +541,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Steiner |
 | director (staging) | Robert Steiner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Scenic Design | Harry Horner |
 | costume designer | Helene Pons |
 | scenic designer | Harry Horner |
 
@@ -487,6 +557,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Robinson Smith |
 | producer | Robinson Smith |
 
 ## Stage Crew
@@ -501,6 +572,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harry Horner, Robert Steiner |
 | playwright | Robert Steiner |
 
 ## Box Office
@@ -521,7 +593,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

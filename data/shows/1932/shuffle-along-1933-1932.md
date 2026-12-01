@@ -401,6 +401,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Farmer Taps; Dancing Boy"
+      performer: "Taps Miller"
+      person_id: "103075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Jenkins"
+      performer: "FE Miller"
+      person_id: "33323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; Summons Server"
+      performer: "James Arnold"
+      person_id: "51164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; Stenographer"
+      performer: "Catherine Brooks"
+      person_id: "15318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; Telephone Girl"
+      performer: "Ida Brown"
+      person_id: "47993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; Waiter"
+      performer: "Adolph Henderson"
+      person_id: "1122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Edna Mae Holly"
+      person_id: "pbp-ednamaeholly"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shipping Clerk; Singing Ensemble"
+      performer: "Romaine Johns"
+      person_id: "95575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Office Boy; Singing Ensemble"
+      performer: "Herman Reed"
+      person_id: "46837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Customer; Singing Ensemble"
+      performer: "Louise Williams"
+      person_id: "69659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff; Singing Ensemble"
+      performer: "Joe Willis"
+      person_id: "56547"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -413,8 +490,28 @@ people:
       role: "orchestrator"
       name: "Will Vodery"
       person_id: "110058"
+    - department: "music"
+      role: "Musical Director"
+      name: "Eubie Blake"
+      person_id: "32298"
+    - department: "music"
+      role: "Orchestration"
+      name: "Will Vodery"
+      person_id: "110058"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "Will Vodery"
+      person_id: "110058"
     - department: "direction"
       role: "director (staging)"
+      name: "Walter Brooks"
+      person_id: "108954"
+    - department: "direction"
+      role: "Choreography"
+      name: "Carey and Davis"
+      person_id: "pbp-careyanddavis"
+    - department: "direction"
+      role: "Staging"
       name: "Walter Brooks"
       person_id: "108954"
     - department: "design"
@@ -425,10 +522,21 @@ people:
       role: "costume designer"
       name: "Robert Stevenson"
       person_id: "94848"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl O Amend"
+      person_id: "61923"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Stevenson"
+      person_id: "94848"
   producers:
     - role: "producer"
       name: "Inc. Mawin Productions"
       person_id: "77285"
+    - role: "Producer"
+      name: "Mawin Productions, Inc."
+      person_id: "pbp-mawinproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -503,6 +611,7 @@ A 2016 adaptation, Shuffle Along, or, the Making of the Musical Sensation of 192
 | --- | --- |
 | Opened | 1932-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-01-07 |
 | Performances | 17 |
 | Intermissions | 1 |
@@ -519,6 +628,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Customer | Louise Williams |
+| A Customer; Singing Ensemble | Louise Williams |
 | Alice Walker | Vivian Baber |
 | At the Piano | Eubie Blake |
 | Caesar Jones | Mantan Moreland |
@@ -544,13 +654,18 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Nannine Joyce |
 | Dancing Girl | Peggy Wharton |
 | Dancing Girl | Roberta Lowery |
+| Dancing Girl | Edna Mae Holly |
 | Dave Coffey | George McClennon |
 | Edith Wilkes | Lavada Carter |
+| Farmer Taps; Dancing Boy | Taps Miller |
 | Harry Walton | Clarence Robinson |
 | Jim Williams | George Jones Jr. |
 | Mrs. Jones | Edith Wilson |
+| Office Boy; Singing Ensemble | Herman Reed |
 | Sam | Howard Hill |
 | Sheriff | Joe Willis |
+| Sheriff; Singing Ensemble | Joe Willis |
+| Shipping Clerk; Singing Ensemble | Romaine Johns |
 | Singing Ensemble | Tony Gaytzera |
 | Singing Ensemble | Catherine Brooks |
 | Singing Ensemble | David Collins |
@@ -565,6 +680,11 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Roy Holland |
 | Singing Ensemble | Rudolph Scott |
 | Singing Ensemble | Bernie Brown |
+| Singing Ensemble; Stenographer | Catherine Brooks |
+| Singing Ensemble; Summons Server | James Arnold |
+| Singing Ensemble; Telephone Girl | Ida Brown |
+| Singing Ensemble; Waiter | Adolph Henderson |
+| Steve Jenkins | FE Miller |
 | Steve Jenkins | Flournoy Miller |
 | Summons Server | James Arnold |
 | Sylvia Williams | Fay Conty |
@@ -578,10 +698,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Arrangements | Will Vodery |
+| Musical Director | Eubie Blake |
+| Orchestration | Will Vodery |
 | musical director | Eubie Blake |
 | orchestrator | Will Vodery |
 
@@ -589,12 +716,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Carey and Davis |
+| Staging | Walter Brooks |
 | director (staging) | Walter Brooks |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Stevenson |
+| Scenic Design | Karl O Amend |
 | costume designer | Robert Stevenson |
 | scenic designer | Karl Amend |
 
@@ -602,6 +733,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Mawin Productions, Inc. |
 | producer | Inc. Mawin Productions |
 
 ## Stage Crew
@@ -616,6 +748,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | FE Miller |
+| Lyrics | Noble Sissle |
+| Music | Eubie Blake |
 | bookwriter | Flournoy Miller |
 
 ## Box Office

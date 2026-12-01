@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-11-29"
   opening: "2002-12-08"
   closing: "2003-06-29"
 counts:
-  previews: null
+  previews: 12
   performances: 228
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "2002-12-08"
       end: "2003-06-29"
@@ -471,7 +471,394 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Rodolfo [Alternate]"
+      performer: "Alfie Boe"
+      person_id: "pbp-alfieboe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcello [Alternate]"
+      performer: "Eugene Brancoveanu"
+      person_id: "32320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musetta [Alternate]"
+      performer: "Jessica Comeau"
+      person_id: "55155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcello [Alternate]"
+      performer: "Ben Davis"
+      person_id: "9164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parpignol; Ensemble"
+      performer: "Dan Entriken"
+      person_id: "20639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodolfo [Alternate]"
+      performer: "Jesús Garcia"
+      person_id: "55324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benoit; Ensemble"
+      performer: "Adam Grupper"
+      person_id: "783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mimi [Alternate]"
+      performer: "Lisa Hopkins"
+      person_id: "67995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mimi [Alternate]"
+      performer: "Wei Huang"
+      person_id: "109643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodolfo [Alternate]"
+      performer: "David Miller"
+      person_id: "22066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mimi [Alternate]"
+      performer: "Ekaterina Solovyeva"
+      person_id: "28836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musetta [Alternate]"
+      performer: "Chloë Wright"
+      person_id: "17653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customs Officer; Ensemble"
+      performer: "Sean Cooper"
+      person_id: "pbp-seancooper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant; Ensemble"
+      performer: "Graham Fandrei"
+      person_id: "41773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Enrique Abdala"
+      person_id: "31059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Christine Arand"
+      person_id: "17887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Janinah Burnett"
+      person_id: "53018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gilles Chiasson"
+      person_id: "40550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charlotte Cohn"
+      person_id: "17280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Cone"
+      person_id: "78545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vanessa Conlin"
+      person_id: "106712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patricia Corbett"
+      person_id: "86956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Evangelia Costantakos"
+      person_id: "32736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lawrence Craig"
+      person_id: "65275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bobby Faust"
+      person_id: "12274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Katie Geissinger"
+      person_id: "62756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jennifer Goode"
+      person_id: "pbp-jennifergoode"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Paul Goodwin Groen"
+      person_id: "87644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joy Hermalyn"
+      person_id: "60449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robb Hillman"
+      person_id: "93636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Adam Hunter"
+      person_id: "787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tim Jerome"
+      person_id: "pbp-timjerome"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Children's Chorus"
+      performer: "Joe Jonas"
+      person_id: "pbp-joejonas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Katherine Keyes"
+      person_id: "62304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Laurice Lanier"
+      person_id: "65170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peter Lockyer"
+      person_id: "89301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Morgan Moody"
+      person_id: "81805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marcus Nance"
+      person_id: "72230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Daniel Neer"
+      person_id: "21020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Debra Patchell"
+      person_id: "22743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patricia Phillips"
+      person_id: "87085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jamet Pittman"
+      person_id: "52328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Martín Solá"
+      person_id: "75439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Radu Spinghel"
+      person_id: "90906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mark Womack"
+      person_id: "74844"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Marcello; Schaunard"
+      performer: "Joseph Kaiser"
+      person_id: "pbp-josephkaiser"
+      covers: null
+      start: null
+      end: null
+    - character: "Musetta"
+      performer: "Christine Arand"
+      person_id: "17887"
+      covers: null
+      start: null
+      end: null
+    - character: "Mimi"
+      performer: "Janinah Burnett"
+      person_id: "53018"
+      covers: null
+      start: null
+      end: null
+    - character: "Colline"
+      performer: "Sean Cooper"
+      person_id: "pbp-seancooper"
+      covers: null
+      start: null
+      end: null
+    - character: "Benoit"
+      performer: "Dan Entriken"
+      person_id: "20639"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcello; Schaunard"
+      performer: "Graham Fandrei"
+      person_id: "41773"
+      covers: null
+      start: null
+      end: null
+    - character: "Musetta"
+      performer: "Jennifer Goode"
+      person_id: "pbp-jennifergoode"
+      covers: null
+      start: null
+      end: null
+    - character: "Alcindoro"
+      performer: "Adam Grupper"
+      person_id: "783"
+      covers: null
+      start: null
+      end: null
+    - character: "Alcindoro; Benoit"
+      performer: "Tim Jerome"
+      person_id: "pbp-timjerome"
+      covers: null
+      start: null
+      end: null
+    - character: "Rodolfo"
+      performer: "Peter Lockyer"
+      person_id: "89301"
+      covers: null
+      start: null
+      end: null
+    - character: "Colline"
+      performer: "Morgan Moody"
+      person_id: "81805"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcello; Schaunard"
+      performer: "Mark Womack"
+      person_id: "74844"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -487,10 +874,42 @@ people:
       role: "orchestrator"
       name: "Nicholas Kitsopoulos"
       person_id: "84586"
+    - department: "music"
+      role: "Musical Director"
+      name: "Constantine Kitsopoulos"
+      person_id: "19631"
+    - department: "music"
+      role: "Principal Conductor"
+      name: "Constantine Kitsopoulos"
+      person_id: "19631"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Warren \"Chip\" Prince"
+      person_id: "pbp-warrenchipprince"
+    - department: "music"
+      role: "Chorus Master/Assistant Conductor"
+      name: "Douglas Martin"
+      person_id: "25709"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Nicholas Kitsopoulos"
+      person_id: "84586"
     - department: "direction"
       role: "director"
       name: "Baz Luhrmann"
       person_id: "8705"
+    - department: "direction"
+      role: "Director"
+      name: "Baz Luhrmann"
+      person_id: "8705"
+    - department: "direction"
+      role: "Associate Director"
+      name: "David Crooks"
+      person_id: "pbp-davidcrooks"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Heidi Miami Marshall"
+      person_id: "44930"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -507,6 +926,50 @@ people:
       role: "lighting designer"
       name: "Nigel Levings"
       person_id: "84818"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Catherine Martin"
+      person_id: "15417"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Martin"
+      person_id: "15417"
+    - department: "design"
+      role: "Costume Design"
+      name: "Angus Strathie"
+      person_id: "5057"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Nigel Levings"
+      person_id: "84818"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Hair Design"
+      name: "Aldo Signoretti"
+      person_id: "pbp-aldosignoretti"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Prisque Salvi"
+      person_id: "pbp-prisquesalvi"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Make-Up Designer"
+      name: "Lisa R. Zomer"
+      person_id: "pbp-lisarzomer"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Doreen Tighe"
+      person_id: "24587"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Dale Knoth"
+      person_id: "20528"
   producers:
     - role: "executive producer"
       name: "Adam Silberman"
@@ -514,13 +977,204 @@ people:
     - role: "producer"
       name: "Bob Weinstein"
       person_id: "12176"
-  crew: []
+    - role: "Producer"
+      name: "Jeffrey Seller"
+      person_id: "54348"
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Bazmark Live"
+      person_id: "pbp-bazmarklive"
+    - role: "Producer"
+      name: "Bob Weinstein"
+      person_id: "12176"
+    - role: "Producer"
+      name: "Harvey Weinstein"
+      person_id: "44605"
+    - role: "Producer"
+      name: "Korea Pictures"
+      person_id: "pbp-koreapictures"
+    - role: "Producer"
+      name: "Doyun Seol"
+      person_id: "pbp-doyunseol"
+    - role: "Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Producer"
+      name: "Ira Pittelman"
+      person_id: "48369"
+    - role: "Producer"
+      name: "Scott Nederlander"
+      person_id: "99031"
+    - role: "Producer"
+      name: "Fox Searchlight Pictures"
+      person_id: "34475"
+    - role: "Executive Producer"
+      name: "Noel Staunton"
+      person_id: "pbp-noelstaunton"
+    - role: "Executive Producer"
+      name: "Adam Silberman"
+      person_id: "827"
+    - role: "Associate Producer"
+      name: "Daniel Karslake"
+      person_id: "pbp-danielkarslake"
+    - role: "Associate Producer"
+      name: "Coats Guiles"
+      person_id: "pbp-coatsguiles"
+    - role: "Associate Producer"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "Associate Producer"
+      name: "Michael Fuchs"
+      person_id: "78679"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "Stage Manager"
+      name: "Kelly A Martindale"
+      person_id: "63068"
+    - role: "Assistant Stage Manager"
+      name: "Maximo Torres"
+      person_id: "77462"
   orchestra:
     - instrument: "keyboard 2"
       performer: "Karl Mansfield"
       person_id: "61917"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Warren \"Chip\" Prince"
+      person_id: "pbp-warrenchipprince"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Dale Stuckenbruck"
+      person_id: "20546"
+      chair: null
+    - instrument: "Bass"
+      performer: "Joe Bongiorno"
+      person_id: "pbp-joebongiorno"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Jeffrey Marchand"
+      person_id: "54329"
+      chair: null
+    - instrument: "Cello"
+      performer: "Roger Shell"
+      person_id: "95462"
+      chair: null
+    - instrument: "Cello"
+      performer: "Chungsun Kim"
+      person_id: "18241"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Jon Manasse"
+      person_id: "59046"
+      chair: null
+    - instrument: "Clarinet/Bass Clarinet"
+      performer: "Larry Guy"
+      person_id: "pbp-larryguy"
+      chair: null
+    - instrument: "Flute/Piccolo"
+      performer: "Bob Bush"
+      person_id: "11952"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Zohar Schondorf"
+      person_id: "112623"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Chris Komer"
+      person_id: "17728"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Karl Mansfield"
+      person_id: "61917"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Lynne Cohen"
+      person_id: "70493"
+      chair: null
+    - instrument: "Timpani/Percussion"
+      performer: "Dean Witten"
+      person_id: "22605"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Matthew Ingman"
+      person_id: "76713"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Kenny DeCarlo"
+      person_id: "pbp-kennydecarlo"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Carl Albach"
+      person_id: "pbp-carlalbach"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Chuck Olsen"
+      person_id: "18225"
+      chair: null
+    - instrument: "Viola"
+      performer: "Sarah Adams"
+      person_id: "98677"
+      chair: null
+    - instrument: "Viola"
+      performer: "Maxine Roach"
+      person_id: "77505"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katherine Livolsi-Landau"
+      person_id: "pbp-katherinelivolsilandau"
+      chair: null
+    - instrument: "Violin"
+      performer: "John Connelly"
+      person_id: "pbp-johnconnelly"
+      chair: null
+    - instrument: "Violin"
+      performer: "Uli Speth"
+      person_id: "pbp-ulispeth"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ming Yeh"
+      person_id: "80253"
+      chair: null
+    - instrument: "Violin"
+      performer: "Robert Zubrycki"
+      person_id: "95031"
+      chair: null
+    - instrument: "Violin"
+      performer: "Cecilia Hobbs Gardner"
+      person_id: "15668"
+      chair: null
+    - instrument: "Violin"
+      performer: "Elizabeth Lim Dutton"
+      person_id: "29655"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "David Steinberg"
+      person_id: "22314"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jessie Hinkle"
+      person_id: "pbp-jessiehinkle"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kamryn Loy"
+      person_id: "pbp-kamrynloy"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Roxann Parker"
+      person_id: "pbp-roxannparker"
+      character: "Ensemble"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-12-01"
@@ -795,12 +1449,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -822,19 +1472,20 @@ sources:
 
 # La Bohéme
 
-*Revival opera · opened 08 December 2002 at the Broadway Theatre (Broadway), New York*
+*Revival opera · opened 08 December 2002 at the Broadway Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2002-12-08 |
-| Previewed from | — |
+| Previewed from | 2002-11-29 |
+| Previews | 12 |
 | Closed | 2003-06-29 |
 | Performances | 228 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -846,6 +1497,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alcindoro | William Youmans |
+| Benoit; Ensemble | Adam Grupper |
 | Children's Chorus | Suzana Mathews |
 | Children's Chorus | David Mathews |
 | Children's Chorus | Ellen Hornberger |
@@ -861,7 +1513,39 @@ No pre-Broadway engagement recorded.
 | Children's Chorus | Ben Pakman |
 | Children's Chorus | Ryan Andres |
 | Children's Chorus | Samantha Massell |
+| Children's Chorus | Joe Jonas |
 | Colline | Daniel Webb |
+| Customs Officer; Ensemble | Sean Cooper |
+| Ensemble | Vanessa Conlin |
+| Ensemble | Bobby Faust |
+| Ensemble | Charlotte Cohn |
+| Ensemble | Christine Arand |
+| Ensemble | Daniel Neer |
+| Ensemble | Debra Patchell |
+| Ensemble | Enrique Abdala |
+| Ensemble | Evangelia Costantakos |
+| Ensemble | Gilles Chiasson |
+| Ensemble | Jamet Pittman |
+| Ensemble | Janinah Burnett |
+| Ensemble | Joy Hermalyn |
+| Ensemble | Katherine Keyes |
+| Ensemble | Katie Geissinger |
+| Ensemble | Laurice Lanier |
+| Ensemble | Lawrence Craig |
+| Ensemble | Marcus Nance |
+| Ensemble | Mark Womack |
+| Ensemble | Martín Solá |
+| Ensemble | Michael Cone |
+| Ensemble | Adam Hunter |
+| Ensemble | Morgan Moody |
+| Ensemble | Patricia Corbett |
+| Ensemble | Patricia Phillips |
+| Ensemble | Paul Goodwin Groen |
+| Ensemble | Peter Lockyer |
+| Ensemble | Radu Spinghel |
+| Ensemble | Robb Hillman |
+| Ensemble | Jennifer Goode |
+| Ensemble | Tim Jerome |
 | Ensemble/Other Roles | Timothy Jerome |
 | Ensemble/Other Roles | Vanessa Conlin |
 | Ensemble/Other Roles | Bobby Faust |
@@ -898,27 +1582,66 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Sean David Cooper |
 | Marcello | Eugene Brancoveanu |
 | Marcello | Ben Davis |
+| Marcello [Alternate] | Eugene Brancoveanu |
+| Marcello [Alternate] | Ben Davis |
 | Mimi | Wei Huang |
 | Mimi | Ekaterina Solovyeva |
 | Mimi | Lisa Hopkins |
+| Mimi [Alternate] | Wei Huang |
+| Mimi [Alternate] | Ekaterina Solovyeva |
+| Mimi [Alternate] | Lisa Hopkins |
 | Musetta | Chloë Wright |
 | Musetta | Jessica Comeau |
+| Musetta [Alternate] | Chloë Wright |
+| Musetta [Alternate] | Jessica Comeau |
 | Parpignol | Dan Entriken |
+| Parpignol; Ensemble | Dan Entriken |
 | Rodolfo | David Miller |
 | Rodolfo | Alfred Boe |
 | Rodolfo | Jesús Garcia |
+| Rodolfo [Alternate] | David Miller |
+| Rodolfo [Alternate] | Jesús Garcia |
+| Rodolfo [Alternate] | Alfie Boe |
 | Schaunard | Daniel Okulitch |
+| Sergeant; Ensemble | Graham Fandrei |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alcindoro | Adam Grupper | Understudy/Swing |
+| Alcindoro; Benoit | Tim Jerome | Understudy/Swing |
+| Benoit | Dan Entriken | Understudy/Swing |
+| Colline | Morgan Moody | Understudy/Swing |
+| Colline | Sean Cooper | Understudy/Swing |
+| Marcello; Schaunard | Graham Fandrei | Understudy/Swing |
+| Marcello; Schaunard | Mark Womack | Understudy/Swing |
+| Mimi | Janinah Burnett | Understudy/Swing |
+| Musetta | Christine Arand | Understudy/Swing |
+| Musetta | Jennifer Goode | Understudy/Swing |
+| Rodolfo | Peter Lockyer | Understudy/Swing |
+| Swing; Marcello; Schaunard | Joseph Kaiser | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | David Steinberg | Replacement Performer |
+| Ensemble | Jessie Hinkle | Replacement Performer |
+| Ensemble | Kamryn Loy | Replacement Performer |
+| Ensemble | Roxann Parker | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Warren "Chip" Prince |
+| Chorus Master/Assistant Conductor | Douglas Martin |
+| Musical Director | Constantine Kitsopoulos |
+| Orchestrator | Nicholas Kitsopoulos |
+| Principal Conductor | Constantine Kitsopoulos |
 | composer | Giacomo Puccini |
 | musical director | Constantine Kitsopoulos |
 | orchestrator | Nicholas Kitsopoulos |
@@ -927,12 +1650,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | David Crooks |
+| Director | Baz Luhrmann |
+| Resident Director | Heidi Miami Marshall |
 | director | Baz Luhrmann |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Dale Knoth, Doreen Tighe |
+| Associate Lighting Designer | Vivien Leone |
+| Associate Make-Up Designer | Lisa R. Zomer |
+| Associate Scenic Designer | Prisque Salvi |
+| Costume Design | Angus Strathie, Catherine Martin |
+| Hair Design | Aldo Signoretti |
+| Lighting Design | Nigel Levings |
+| Scenic Design | Catherine Martin |
+| Sound Design | ACME Sound Partners |
 | costume designer | Angus Strathie |
 | lighting designer | Nigel Levings |
 | scenic designer | Catherine Martin |
@@ -942,23 +1677,66 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | David Crooks, Helga Schmidt |
+| Advertising | SpotCo |
+| Assistant Company Manager | A Scott Falk |
+| Associate Producer | Coats Guiles, Daniel Karslake, Michael Fuchs, Morton Swinsky |
+| Casting | Bernard Telsey |
+| Company Manager | Brig Berney |
+| Executive Producer | Adam Silberman, Noel Staunton |
+| General Manager | John S Corker |
+| Marketing | TMG - The Marketing Group |
+| Press Associate | Amy Jacobs, Juliana Hannett |
+| Press Representative | Aperture Public Relations |
+| Producer | Bazmark Live, Bob Weinstein, Doyun Seol, Emanuel Azenberg, Fox Searchlight Pictures, Harvey Weinstein, Ira Pittelman, Jeffrey A. Sine, Jeffrey Seller, Kevin McCollum, Korea Pictures, Scott Nederlander |
 | executive producer | Adam Silberman |
 | producer | Bob Weinstein |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Maximo Torres |
+| Production Stage Manager | Frank Hartenstein |
+| Stage Manager | Kelly A Martindale |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | Joe Bongiorno |
+| Bassoon | Jeffrey Marchand |
+| Cello | Chungsun Kim, Roger Shell |
+| Clarinet | Jon Manasse |
+| Clarinet/Bass Clarinet | Larry Guy |
+| Concertmaster | Dale Stuckenbruck |
+| Flute/Piccolo | Bob Bush |
+| French Horn | Chris Komer, Zohar Schondorf |
+| Keyboard | Karl Mansfield, Warren "Chip" Prince |
+| Oboe/English Horn | Lynne Cohen |
+| Timpani/Percussion | Dean Witten |
+| Trombone | Matthew Ingman |
+| Trumpet | Carl Albach, Chuck Olsen, Kenny DeCarlo |
+| Viola | Maxine Roach, Sarah Adams |
+| Violin | Cecilia Hobbs Gardner, Elizabeth Lim Dutton, John Connelly, Katherine Livolsi-Landau, Ming Yeh, Robert Zubrycki, Sylvia D'Avanzo, Uli Speth |
 | keyboard 2 | Karl Mansfield |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Artistic Administrator for the Music Department | Katherine M. Olsen |
+| Based on <i>Scènes de la Vie de Bohème</i> by | Henri Murger |
+| Key Artwork Photography | Douglas Kirkland |
+| Libretto | Giuseppe Giacosa, Luigi Illica |
+| Movement Coordinator | Mark T Swanhart |
+| Music | Giacomo Puccini |
+| Music Copyist | Miller Music Services |
+| Musical Coordinator | John Miller |
+| Originally Commissioned and Presented by Opera Australia on July 28, 1990 at | The Sydney Opera House |
+| Production Photography | Sue Adler |
+| Production Premiered at | The Curran Theatre |
+| Technical Supervisor | Brian Lynch |
 | libretto | Luigi Illica |
 | source material (based on material) | Henri Murger |
 
@@ -1004,14 +1782,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

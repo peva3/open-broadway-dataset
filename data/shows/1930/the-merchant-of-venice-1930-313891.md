@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Ambassador Theatre"
+    - name: "Times Square Theatre"
       city: "New York"
       start: "1930-12-25"
       end: null
@@ -29,102 +29,203 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Antonio"
+      performer: "Hugh Buckler"
+      person_id: "47641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shylock"
+      performer: "Maurice Moscovitch"
+      person_id: "77202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Venice"
+      performer: "Frank A Howson"
+      person_id: "35156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Gobbo"
+      performer: "Noel Ainley"
+      person_id: "85079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tubal"
+      performer: "Henry Alexander"
+      person_id: "45985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nerissa"
+      performer: "Judith Elder"
+      person_id: "60689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorenzo"
+      performer: "John Halloran"
+      person_id: "57640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Balthazar"
+      performer: "Charles Hanna"
+      person_id: "16442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solanio"
+      performer: "Geoffrey Harwood"
+      person_id: "38196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gratiano"
+      performer: "Albert Hecht"
+      person_id: "2105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page"
+      performer: "Vera Krug"
+      person_id: "106879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stephano"
+      performer: "Lucille Lisle"
+      person_id: "69911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salarino"
+      performer: "Philip Robinson"
+      person_id: "89828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Portia"
+      performer: "Selena Royle"
+      person_id: "99225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessica"
+      performer: "Dorothy Tree"
+      person_id: "25439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Launcelot Gobbo"
+      performer: "Maury Tuckerman"
+      person_id: "77277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bassanio"
+      performer: "Geoffrey Wardwell"
+      person_id: "38229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonardo"
+      performer: "Sylvia Ware"
+      person_id: "102734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madrigal Singer"
+      performer: "Wallace Banfield"
+      person_id: "108809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madrigal Singer"
+      performer: "JH Eakin"
+      person_id: "49910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madrigal Singer"
+      performer: "Randall Fryer"
+      person_id: "91294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madrigal Singer"
+      performer: "Walter J Owens"
+      person_id: "109129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince of Morocco"
+      performer: "Lou Polan"
+      person_id: "68924"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Andrew Leigh"
+      person_id: "4747"
   producers:
     - role: "producer"
       name: "Fritz Leiber"
       person_id: "37203"
+    - role: "Producer"
+      name: "Charles Dillingham"
+      person_id: "16177"
+    - role: "Associated Producer"
+      name: "Erlanger Productions, Inc."
+      person_id: "pbp-erlangerproductionsinc"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1989-12-03"
-  last_week: "1990-03-11"
-  weeks: 14
-  total_gross: 5069134
-  total_attendance: 121874
-  total_performances: 84
-  average_ticket: 41.59
-  average_capacity_pct: 95.9
-  best_week: "1990-01-21"
-  best_week_gross: 428702
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1989-12-03"
-      gross: 179932
-      attendance: 5215
-      capacity_pct: 97.88
-      performances: 0
-    - week: "1989-12-17"
-      gross: 358505
-      attendance: 9280
-      capacity_pct: 99.53
-      performances: 0
-    - week: "1989-12-24"
-      gross: 366958
-      attendance: 9258
-      capacity_pct: 99.29
-      performances: 6
-    - week: "1989-12-31"
-      gross: 311885
-      attendance: 6676
-      capacity_pct: 100.24
-      performances: 5
-    - week: "1990-01-07"
-      gross: 373615
-      attendance: 8015
-      capacity_pct: 100.29
-      performances: 6
-    - week: "1990-01-14"
-      gross: 426256
-      attendance: 9339
-      capacity_pct: 100.16
-      performances: 7
-    - week: "1990-01-21"
-      gross: 428702
-      attendance: 9060
-      capacity_pct: 97.17
-      performances: 7
-    - week: "1990-01-28"
-      gross: 425871
-      attendance: 9334
-      capacity_pct: 100.11
-      performances: 7
-    - week: "1990-02-04"
-      gross: 422414
-      attendance: 9282
-      capacity_pct: 99.55
-      performances: 7
-    - week: "1990-02-11"
-      gross: 415860
-      attendance: 9216
-      capacity_pct: 86.49
-      performances: 8
-    - week: "1990-02-18"
-      gross: 420884
-      attendance: 9289
-      capacity_pct: 99.62
-      performances: 7
-    - week: "1990-02-25"
-      gross: 425035
-      attendance: 9323
-      capacity_pct: 87.49
-      performances: 8
-    - week: "1990-03-04"
-      gross: 253946
-      attendance: 9236
-      capacity_pct: 86.67
-      performances: 8
-    - week: "1990-03-11"
-      gross: 259271
-      attendance: 9351
-      capacity_pct: 87.75
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "The Merchant of Venice"
   url: "https://en.wikipedia.org/wiki/The_Merchant_of_Venice"
@@ -140,15 +241,15 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
+  - "no-box-office"
 gaps:
   - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -165,14 +266,11 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # The Merchant of Venice
 
-*Revival play · opened 25 December 1930 at the Ambassador Theatre, New York*
+*Revival play · opened 25 December 1930 at the Times Square Theatre, New York*
 
 ## Summary
 
@@ -186,11 +284,12 @@ The play contains two famous speeches, that of Shylock, "Hath not a Jew eyes?" o
 | --- | --- |
 | Opened | 1930-12-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Ambassador Theatre, New York |
+| Broadway theatre | Times Square Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -199,11 +298,41 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Antonio | Hugh Buckler |
+| Balthazar | Charles Hanna |
+| Bassanio | Geoffrey Wardwell |
+| Duke of Venice | Frank A Howson |
+| Gratiano | Albert Hecht |
+| Jessica | Dorothy Tree |
+| Launcelot Gobbo | Maury Tuckerman |
+| Leonardo | Sylvia Ware |
+| Lorenzo | John Halloran |
+| Madrigal Singer | Wallace Banfield |
+| Madrigal Singer | Walter J Owens |
+| Madrigal Singer | JH Eakin |
+| Madrigal Singer | Randall Fryer |
+| Nerissa | Judith Elder |
+| Old Gobbo | Noel Ainley |
+| Page | Vera Krug |
+| Portia | Selena Royle |
+| Prince of Morocco | Lou Polan |
+| Salarino | Philip Robinson |
+| Shylock | Maurice Moscovitch |
+| Solanio | Geoffrey Harwood |
+| Stephano | Lucille Lisle |
+| Tubal | Henry Alexander |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -211,7 +340,9 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Andrew Leigh |
 
 ## Design
 
@@ -221,6 +352,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Erlanger Productions, Inc. |
+| Producer | Charles Dillingham |
 | producer | Fritz Leiber |
 
 ## Stage Crew
@@ -235,24 +368,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 14 |
-| First report | 1989-12-03 |
-| Last report | 1990-03-11 |
-| Total gross | $5,069,134 |
-| Paid attendance | 121,874 |
-| Reported performances | 84 |
-| Average ticket | $41.59 |
-| Average capacity | 95.9% |
-| Best week | 1990-01-21 · $428,702 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -277,18 +398,17 @@ The climax of the play is set in the court of the Duke of Venice. Shylock refuse
 
 - No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Merchant of Venice](https://en.wikipedia.org/wiki/The_Merchant_of_Venice) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

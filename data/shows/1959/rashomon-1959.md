@@ -100,7 +100,26 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Vincent Gardenia"
+      person_id: "107424"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Jack Bittner"
+      person_id: "50085"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Aviva Gor"
+      person_id: "7845"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -112,10 +131,22 @@ people:
       role: "composer (incidental music)"
       name: "Laurence Rosenthal"
       person_id: "65140"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Laurence Rosenthal"
+      person_id: "65140"
     - department: "direction"
       role: "director (staging)"
       name: "Peter Glenville"
       person_id: "89174"
+    - department: "direction"
+      role: "Staging"
+      name: "Peter Glenville"
+      person_id: "89174"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Torao Mori"
+      person_id: "pbp-toraomori"
     - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
@@ -124,6 +155,18 @@ people:
       role: "scenic designer"
       name: "Oliver Messel"
       person_id: "85981"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Costume Design"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "David Susskind"
@@ -134,10 +177,28 @@ people:
     - role: "producer (by arrangement with)"
       name: "Peter Cookson"
       person_id: "89077"
+    - role: "Producer"
+      name: "David Susskind"
+      person_id: "22330"
+    - role: "Producer"
+      name: "Hardy Smith"
+      person_id: "43166"
+    - role: "Associate Producer"
+      name: "Michael Abbott"
+      person_id: "78405"
   crew:
     - role: "stage manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "Production Stage Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Stage Manager"
+      name: "Fred Baker"
+      person_id: "36298"
+    - role: "Stage Manager"
+      name: "Robert Paschall"
+      person_id: "94640"
   orchestra: []
   replacements: []
 box_office:
@@ -214,11 +275,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -256,6 +315,7 @@ Production began in 1948 at Kurosawa's regular production firm Toho but was canc
 | --- | --- |
 | Opened | 1959-01-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-06-13 |
 | Performances | 159 |
 | Intermissions | 1 |
@@ -278,6 +338,7 @@ No pre-Broadway engagement recorded.
 | Mother | Ruth White |
 | Performer | Aviva Gor |
 | Priest | Michael Shillo |
+| Unnamed role | Vincent Gardenia |
 | Wife | Claire Bloom |
 | Wigmaker | Oscar Homolka |
 | Woodcutter | Akim Tamiroff |
@@ -286,12 +347,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Jack Bittner | Understudy/Swing |
+| Understudy | Aviva Gor | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Laurence Rosenthal |
 | composer | Laurence Rosenthal |
 | composer (incidental music) | Laurence Rosenthal |
 
@@ -299,12 +368,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Director | Torao Mori |
+| Staging | Peter Glenville |
 | director (staging) | Peter Glenville |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Oliver Messel |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Oliver Messel |
 | lighting designer | Jo Mielziner |
 | scenic designer | Oliver Messel |
 
@@ -312,6 +386,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Michael Abbott |
+| General Manager | Joseph Harris |
+| Press Representative | Arthur Cantor, Gertrude Kirschner |
+| Producer | David Susskind, Hardy Smith |
 | associate producer | Michael Abbott |
 | general manager | Joseph Harris |
 | press representative | Gertrude Kirschner |
@@ -322,6 +400,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jose Véga |
+| Stage Manager | Fred Baker, Robert Paschall |
 | stage manager | Jose Véga |
 
 ## Orchestra
@@ -332,6 +412,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From stories by | Ryunosuke Akutagawa |
+| Produced by Arrangement With | Peter Cookson |
+| Writer | Fay Kanin, Michael Kanin |
 | bookwriter | Michael Kanin |
 | playwright | Fay Kanin |
 
@@ -369,13 +452,12 @@ The monk attempts to soothe the baby. Having lost his faith in humanity after th
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

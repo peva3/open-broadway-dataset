@@ -93,6 +93,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Process Server"
+      performer: "George Edwards"
+      person_id: "90502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mom"
+      performer: "Kasia Orzaweski"
+      person_id: "61967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Royal Raymond"
+      person_id: "pbp-royalraymond"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,12 +122,23 @@ people:
       role: "director"
       name: "Charles Davenport"
       person_id: "16153"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Davenport"
+      person_id: "16153"
     - department: "design"
       role: "scenic designer"
       name: "Louis Kennel"
       person_id: "69152"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Louis Kennel"
+      person_id: "69152"
   producers:
     - role: "producer"
+      name: "American Civic Theatre"
+      person_id: "4291"
+    - role: "Producer"
       name: "American Civic Theatre"
       person_id: "4291"
   crew: []
@@ -174,6 +206,7 @@ sources:
 | --- | --- |
 | Opened | 1941-09-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-09-27 |
 | Performances | 19 |
 | Intermissions | 0 |
@@ -192,11 +225,14 @@ No pre-Broadway engagement recorded.
 | Annie | Anita Lindsey |
 | Hugo | Jack Lambert |
 | Joe | Raymond |
+| Joe | Royal Raymond |
 | Marion | Grace Linn |
+| Mom | Kasia Orzaweski |
 | Mom | Kasia Orzazewska |
 | Mr. Tyler | Richard Karlan |
 | Paul | Frederic de Wilde |
 | Pete | William T Terry |
+| Process Server | George Edwards |
 | Process Server | George Edwards |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -204,6 +240,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -213,18 +253,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Davenport |
 | director | Charles Davenport |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Louis Kennel |
 | scenic designer | Louis Kennel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | American Civic Theatre |
 | producer | American Civic Theatre |
 
 ## Stage Crew
@@ -239,6 +282,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Michael Kallesser, Richard Norcross |
 | playwright | Richard Norcross |
 
 ## Box Office

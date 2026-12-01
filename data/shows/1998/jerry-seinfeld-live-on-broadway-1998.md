@@ -52,6 +52,12 @@ people:
     - role: "producer"
       name: "Inc. Contemporary Productions"
       person_id: "19645"
+    - role: "Producer"
+      name: "Contemporary Productions, Inc., an SFX Entertainment company"
+      person_id: "pbp-contemporaryproductionsincansfxentertainmentcompany"
+    - role: "Producer"
+      name: "Home Box Office, Inc."
+      person_id: "pbp-homeboxofficeinc"
   crew: []
   orchestra: []
   replacements: []
@@ -123,6 +129,7 @@ sources:
 | --- | --- |
 | Opened | 1998-08-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1998-08-09 |
 | Performances | 10 |
 | Intermissions | 0 |
@@ -147,6 +154,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -163,6 +174,12 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Kelrom Agency Inc. |
+| Company Manager | Bob Reilly |
+| General Manager | Paul Morer Productions, Ltd. |
+| General Press Representative | Merle Frimark Associates |
+| Press Representative | Merle Frimark, Twilla C. Duncan |
+| Producer | Contemporary Productions, Inc., an SFX Entertainment company, Home Box Office, Inc. |
 | company manager | Bob Reilly |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Merle Frimark Associates |
@@ -180,6 +197,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musician | Don Miller Orchestra |
+| Publicist for Jerry Seinfeld | Elizabeth Clark |
+| Writer | Jerry Seinfeld |
 | playwright | Jerry Seinfeld |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

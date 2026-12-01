@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-12-20"
   opening: "1975-01-06"
   closing: "1975-02-09"
 counts:
-  previews: null
+  previews: 21
   performances: 41
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1975-01-06"
       end: "1975-02-09"
@@ -121,7 +121,58 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Norman"
+      performer: "Graham Brown"
+      person_id: "pbp-grahambrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J.D."
+      performer: "Albert Hall"
+      person_id: "pbp-alberthall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane"
+      performer: "Linda Mae Gleason"
+      person_id: "pbp-lindamaegleason"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Rita"
+      performer: "Ethel Ayler"
+      person_id: "31933"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane"
+      performer: "Hilary Beane"
+      person_id: "46949"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexander; J.D."
+      performer: "Bill Cobbs"
+      person_id: "11079"
+      covers: null
+      start: null
+      end: null
+    - character: "Hospital Attendant; Philippe"
+      performer: "Doug Rowe"
+      person_id: "25608"
+      covers: null
+      start: null
+      end: null
+    - character: "J.D."
+      performer: "Tucker Smallwood"
+      person_id: "106296"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -137,6 +188,10 @@ people:
       role: "director"
       name: "Bill Gunn"
       person_id: "11139"
+    - department: "direction"
+      role: "Director"
+      name: "Bill Gunn"
+      person_id: "11139"
     - department: "design"
       role: "costume designer"
       name: "Judy Dearing"
@@ -145,6 +200,18 @@ people:
       role: "scenic designer"
       name: "Peter Harvey"
       person_id: "89213"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Harvey"
+      person_id: "89213"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
   producers:
     - role: "associate producer"
       name: "Bernard Gersten"
@@ -152,6 +219,12 @@ people:
     - role: "producer"
       name: "Joseph Papp"
       person_id: "59906"
+    - role: "Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
+    - role: "Associate Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "production stage manager"
       name: "Dyanne Hochman"
@@ -159,7 +232,17 @@ people:
     - role: "stage manager"
       name: "Osborne E. Scott Jr."
       person_id: "86194"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Dyanne Hochman"
+      person_id: "25996"
+    - role: "Stage Manager"
+      name: "Osborne E. Scott Jr."
+      person_id: "86194"
+  orchestra:
+    - instrument: "Vocalist and Keyboards"
+      performer: "Sam Waymon"
+      person_id: "98228"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -220,12 +303,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -249,7 +328,7 @@ sources:
 
 # Black Picture Show
 
-*Original production · opened 06 January 1975 at the Vivian Beaumont Theatre, New York*
+*Original production · opened 06 January 1975 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -260,12 +339,13 @@ Black Picture Show is a play written by Bill Gunn at the height of the Black Art
 | Field | Value |
 | --- | --- |
 | Opened | 1975-01-06 |
-| Previewed from | — |
+| Previewed from | 1974-12-20 |
+| Previews | 21 |
 | Closed | 1975-02-09 |
 | Performances | 41 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -282,9 +362,12 @@ No pre-Broadway engagement recorded.
 | Hospital Attendant | Marvin Beck |
 | Hospital Attendant, Philippe | Doug Rowe |
 | J.D. | Tucker Smallwood |
+| J.D. | Albert Hall |
 | Jan | Linda Miller |
 | Jane | Hilary Beane |
+| Jane | Linda Mae Gleason |
 | Norman | "I" Graham Brown |
+| Norman | Graham Brown |
 | Philippe | Paul David Richards |
 | Rita | Carol Cole |
 | Rita | Ethel Ayler |
@@ -294,7 +377,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alexander; J.D. | Bill Cobbs | Understudy/Swing |
+| Hospital Attendant; Philippe | Doug Rowe | Understudy/Swing |
+| J.D. | Tucker Smallwood | Understudy/Swing |
+| Jane | Hilary Beane | Understudy/Swing |
+| Rita | Ethel Ayler | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -307,12 +400,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bill Gunn |
 | director | Bill Gunn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Judy Dearing |
+| Lighting Design | Roger Morgan |
+| Scenic Design | Peter Harvey |
 | costume designer | Judy Dearing |
 | scenic designer | Peter Harvey |
 
@@ -320,6 +417,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Bernard Gersten |
+| Press Representative | Faith Geer, Merle Debuskey |
+| Producer | New York Shakespeare Festival |
 | associate producer | Bernard Gersten |
 | press | Faith Geer |
 | producer | Joseph Papp |
@@ -328,17 +428,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Dyanne Hochman |
+| Stage Manager | Osborne E. Scott Jr. |
 | production stage manager | Dyanne Hochman |
 | stage manager | Osborne E. Scott Jr. |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Vocalist and Keyboards | Sam Waymon |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Conducted | Sam Waymon |
+| Featured Songs | Sam Waymon |
+| Featured Songs with Lyrics | Sam Waymon |
+| Writer | Bill Gunn |
 | play | Bill Gunn |
 
 ## Box Office
@@ -367,14 +475,11 @@ The clash between the father and son's approaches drives the story of Black Pict
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

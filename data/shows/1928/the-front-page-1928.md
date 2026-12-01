@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-08-14"
-  closing: null
+  closing: "1929-04-13"
 counts:
   previews: null
   performances: 276
@@ -22,7 +22,7 @@ venues:
     - name: "Times Square Theatre"
       city: "New York"
       start: "1928-08-14"
-      end: null
+      end: "1929-04-13"
       note: null
   pre_broadway:
     flagged: false
@@ -206,86 +206,46 @@ people:
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "General Technical Director"
+      name: "Raymond Sovey"
+      person_id: "91802"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
     - role: "producer"
       name: "Jed Harris"
       person_id: "54127"
+    - role: "Producer"
+      name: "Jed Harris"
+      person_id: "54127"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1986-11-02"
-  last_week: "1987-01-11"
-  weeks: 11
-  total_gross: 1124844
-  total_attendance: 64795
-  total_performances: 57
-  average_ticket: 17.36
-  average_capacity_pct: 67.7
-  best_week: "1987-01-04"
-  best_week_gross: 163551
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1986-11-02"
-      gross: 31630
-      attendance: 2011
-      capacity_pct: 36.3
-      performances: 0
-    - week: "1986-11-09"
-      gross: 79813
-      attendance: 5465
-      capacity_pct: 61.65
-      performances: 0
-    - week: "1986-11-16"
-      gross: 85535
-      attendance: 5520
-      capacity_pct: 62.27
-      performances: 0
-    - week: "1986-11-23"
-      gross: 88232
-      attendance: 5678
-      capacity_pct: 64.06
-      performances: 1
-    - week: "1986-11-30"
-      gross: 116973
-      attendance: 5952
-      capacity_pct: 67.15
-      performances: 8
-    - week: "1986-12-07"
-      gross: 121234
-      attendance: 6952
-      capacity_pct: 78.43
-      performances: 8
-    - week: "1986-12-14"
-      gross: 125853
-      attendance: 6670
-      capacity_pct: 75.25
-      performances: 8
-    - week: "1986-12-21"
-      gross: 115794
-      attendance: 6548
-      capacity_pct: 73.87
-      performances: 8
-    - week: "1986-12-28"
-      gross: 140872
-      attendance: 6546
-      capacity_pct: 73.85
-      performances: 8
-    - week: "1987-01-04"
-      gross: 163551
-      attendance: 7453
-      capacity_pct: 84.08
-      performances: 8
-    - week: "1987-01-11"
-      gross: 55357
-      attendance: 6000
-      capacity_pct: 67.69
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "The Front Page"
   url: "https://en.wikipedia.org/wiki/The_Front_Page"
@@ -302,12 +262,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -324,9 +285,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # The Front Page
@@ -343,12 +301,13 @@ The Front Page is a Broadway comedy about newspaper reporters on the police beat
 | --- | --- |
 | Opened | 1928-08-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-04-13 |
 | Performances | 276 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Times Square Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -389,6 +348,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -397,18 +360,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Technical Director | Raymond Sovey |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Whitsker Ray |
+| Press Representative | Richard Maney |
+| Producer | Jed Harris |
 | general manager | Whitsker Ray |
 | press representative | Richard Maney |
 | producer | Jed Harris |
@@ -425,24 +394,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ben Hecht, Charles MacArthur |
 | playwright | Charles MacArthur |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 11 |
-| First report | 1986-11-02 |
-| Last report | 1987-01-11 |
-| Total gross | $1,124,844 |
-| Paid attendance | 64,795 |
-| Reported performances | 57 |
-| Average ticket | $17.36 |
-| Average capacity | 67.7% |
-| Best week | 1987-01-04 · $163,551 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -458,19 +415,18 @@ The play's single set is the dingy press room of Chicago's Criminal Courts Build
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Front Page](https://en.wikipedia.org/wiki/The_Front_Page) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

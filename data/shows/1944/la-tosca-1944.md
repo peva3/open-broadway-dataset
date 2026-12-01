@@ -105,8 +105,20 @@ people:
       role: "musical director"
       name: "Laszlo Halasz"
       person_id: "64841"
+    - department: "music"
+      role: "Musical Director"
+      name: "Laszlo Halasz"
+      person_id: "64841"
+    - department: "music"
+      role: "Composer"
+      name: "Giacomo Puccini"
+      person_id: "40407"
     - department: "direction"
       role: "director (staging)"
+      name: "William Wymetal"
+      person_id: "111734"
+    - department: "direction"
+      role: "Director"
       name: "William Wymetal"
       person_id: "111734"
   producers: []
@@ -183,6 +195,7 @@ La Tosca is set in Rome on 17 June 1800 following the French victory in the Batt
 | --- | --- |
 | Opened | 1944-11-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-11-26 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -214,10 +227,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Giacomo Puccini |
+| Musical Director | Laszlo Halasz |
 | composer | Giacomo Puccini |
 | musical director | Laszlo Halasz |
 
@@ -225,6 +244,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Wymetal |
 | director (staging) | William Wymetal |
 
 ## Design
@@ -247,6 +267,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | Giuseppe Giacosa, Luigi Illica, Victorien Sardou |
 | bookwriter | Victorien Sardou |
 | librettist | Luigi Illica |
 

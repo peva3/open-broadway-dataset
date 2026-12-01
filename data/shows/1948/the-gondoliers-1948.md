@@ -8,11 +8,11 @@ aliases:
 show_type: "opera"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1948-01-26"
-  closing: null
+  closing: "1948-03-06"
 counts:
   previews: null
   performances: 16
@@ -23,7 +23,7 @@ venues:
     - name: "New Century Theatre"
       city: "New York"
       start: "1948-01-26"
-      end: null
+      end: "1948-03-06"
       note: null
   pre_broadway:
     flagged: false
@@ -150,6 +150,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Antonio"
+      performer: "Richard Dunn"
+      person_id: "92676"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -158,14 +165,29 @@ people:
       role: "director (staging)"
       name: "Anna Bethell"
       person_id: "5504"
+    - department: "direction"
+      role: "Director"
+      name: "Anna Bethell"
+      person_id: "5504"
     - department: "design"
       role: "scenic designer"
+      name: "Charles Ricketts"
+      person_id: "16900"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Charles Ricketts"
+      person_id: "16900"
+    - department: "design"
+      role: "Costume Design"
       name: "Charles Ricketts"
       person_id: "16900"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "D'Oyly Carte Opera Company"
+      person_id: "pbp-doylycarteoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -201,7 +223,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -241,12 +262,13 @@ The Gondoliers was Gilbert and Sullivan's last great success. In this opera, Gil
 | --- | --- |
 | Opened | 1948-01-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1948-03-06 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | New Century Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -258,6 +280,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Annibale | Richard Dunn |
 | Antonio | Eric Hutson |
+| Antonio | Richard Dunn |
 | Casilda | Margaret Mitchell |
 | Don Alhambra Del Bolero | Richard Watson |
 | Fiametta | Enid Walsh |
@@ -280,6 +303,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -288,18 +315,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Anna Bethell |
 | director (staging) | Anna Bethell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles Ricketts |
+| Scenic Design | Charles Ricketts |
 | scenic designer | Charles Ricketts |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | D'Oyly Carte Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -314,6 +345,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
@@ -339,7 +372,6 @@ In the next scene, the two gondoliers have married Tessa and Gianetta, and as th
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

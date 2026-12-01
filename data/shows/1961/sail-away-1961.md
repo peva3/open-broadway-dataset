@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-10-02"
   opening: "1961-10-03"
   closing: "1962-02-24"
 counts:
@@ -338,6 +338,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ali; Joe"
+      performer: "Charles Braswell"
+      person_id: "16004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Evans"
+      person_id: "21713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pat Ferrier"
+      person_id: "86791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anne Fraser"
+      person_id: "pbp-annefraser"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elmer Candijack"
+      performer: "Henry F Lawrence"
+      person_id: "46112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Shirley Candijack"
+      performer: "Patti Mariano"
+      person_id: "87356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dan Siretta"
+      person_id: "20749"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -358,6 +407,18 @@ people:
       role: "musical director"
       name: "Peter Matz"
       person_id: "89326"
+    - department: "music"
+      role: "Musical Director"
+      name: "Peter Matz"
+      person_id: "89326"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Irwin Kostal"
+      person_id: "48834"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Fred Werner"
+      person_id: "36710"
     - department: "direction"
       role: "choreographer"
       name: "Joe Layton"
@@ -366,8 +427,32 @@ people:
       role: "director"
       name: "Noel Coward"
       person_id: "85087"
+    - department: "direction"
+      role: "Director"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Joe Layton"
+      person_id: "56380"
     - department: "design"
       role: "lighting designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Lighting Design"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -377,10 +462,16 @@ people:
     - role: "producer (in association with)"
       name: "Charles Russell"
       person_id: "16923"
+    - role: "Producer"
+      name: "Bonard Productions"
+      person_id: "12371"
   crew:
     - role: "stage manager"
       name: "Joe Dooley"
       person_id: "56300"
+    - role: "Stage Manager"
+      name: "Joseph Dooley"
+      person_id: "59549"
   orchestra: []
   replacements: []
 box_office:
@@ -445,7 +536,7 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -483,7 +574,8 @@ The story centres on brash, bold American divorcee Mimi Paragon, working as a ho
 | Field | Value |
 | --- | --- |
 | Opened | 1961-10-03 |
-| Previewed from | — |
+| Previewed from | 1961-10-02 |
+| Previews | unknown |
 | Closed | 1962-02-24 |
 | Performances | 167 |
 | Intermissions | 1 |
@@ -500,11 +592,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ali | Charles Braswell |
+| Ali; Joe | Charles Braswell |
 | Alvin Lush | Paul O'Keefe |
 | Arab, Italian, passenger, steward and child | Dan Siretta |
 | Arab, Italian, passenger, steward and child | Pat Ferrier |
 | Barnaby Slade | Grover Dale |
 | Elinor Spencer-Bollard | Alice Pearce |
+| Elmer Candijack | Henry F Lawrence |
 | Elmer Candijack | Henry Lawrence |
 | Ensemble | Wish Mary Hunt |
 | Ensemble | Bobby Allen |
@@ -512,6 +606,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Cheryl Kilgren |
 | Ensemble | Christopher Votos |
 | Ensemble | Alan Peterson |
+| Ensemble | Dan Siretta |
+| Ensemble | David Evans |
 | Ensemble | "ii" David Evans |
 | Ensemble | Dennis Scott |
 | Ensemble | Don Atkinson |
@@ -525,9 +621,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jere Admire |
 | Ensemble | Mary Ellen O'Keefe |
 | Ensemble | Nancy Lynch |
+| Ensemble | Pat Ferrier |
 | Ensemble | Patti Mariano |
 | Ensemble | Paul Gross |
 | Ensemble | S Curtis Hood |
+| Ensemble | Anne Fraser |
+| Ensemble; Shirley Candijack | Patti Mariano |
 | Glen Candijack | Alan Helms |
 | John Van Mier | James Hurst |
 | Lady Nutfield | Margaret Mower |
@@ -550,10 +649,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Peter Matz |
+| Orchestrator | Irwin Kostal |
+| Vocal Arrangements | Fred Werner |
 | lyricist | Noel Coward |
 | musical director | Peter Matz |
 | orchestrator | Irwin Kostal |
@@ -563,6 +669,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Joe Layton |
+| Director | Noel Coward |
 | choreographer | Joe Layton |
 | director | Noel Coward |
 
@@ -570,12 +678,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons, Oliver Smith |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | lighting designer | Peggy Clark |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard Seader |
+| General Manager | Morton Gottlieb |
+| Press Representative | Ben Washer, Frank Goodman |
+| Producer | Bonard Productions |
 | press | Ben Washer |
 | producer | Bonard Productions |
 | producer (in association with) | Charles Russell |
@@ -584,6 +699,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Joseph Dooley |
 | stage manager | Joe Dooley |
 
 ## Orchestra
@@ -594,6 +710,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Noel Coward |
+| Dance Arrangements | Peter Matz |
+| Lyrics | Noel Coward |
+| Music | Noel Coward |
+| Produced in Association with | Charles Russell |
 | costumes | Helene Pons |
 
 ## Box Office
@@ -621,7 +742,7 @@ The show is set aboard the British luxury cruise ship Coronia bound for the Medi
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

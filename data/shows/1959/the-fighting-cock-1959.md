@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1959-12-08"
       end: "1960-02-20"
@@ -128,12 +128,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Father Gregory; The Doctor"
+      performer: "Roger De+Koven"
+      person_id: "95373"
+      covers: null
+      start: null
+      end: null
+    - character: "Baron Henri Belazor; Lebelluc; Michepain"
+      performer: "Don Doherty"
+      person_id: "23946"
+      covers: null
+      start: null
+      end: null
+    - character: "The Milkman"
+      performer: "Bill Howe"
+      person_id: "pbp-billhowe"
+      covers: null
+      start: null
+      end: null
+    - character: "Aglae"
+      performer: "Bise-Elizabeth Hubbard"
+      person_id: "pbp-biseelizabethhubbard"
+      covers: null
+      start: null
+      end: null
+    - character: "Marie-Christine; Sophie"
+      performer: "Avra Petrides"
+      person_id: "7857"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Peter Brook"
+      person_id: "89048"
+    - department: "direction"
+      role: "Director"
       name: "Peter Brook"
       person_id: "89048"
     - department: "design"
@@ -144,8 +178,23 @@ people:
       role: "costume designer"
       name: "Rolf Gerard"
       person_id: "95537"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rolf Gerard"
+      person_id: "95537"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rolf Gerard"
+      person_id: "95537"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
@@ -155,6 +204,15 @@ people:
     - role: "stage manager"
       name: "Walter Neal"
       person_id: "109225"
+    - role: "Production Stage Manager"
+      name: "Kermit Kegley"
+      person_id: "63554"
+    - role: "Stage Manager"
+      name: "Walter Neal"
+      person_id: "109225"
+    - role: "Stage Manager"
+      name: "Don Doherty"
+      person_id: "23946"
   orchestra: []
   replacements: []
 box_office:
@@ -201,11 +259,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -230,7 +286,7 @@ sources:
 
 # The Fighting Cock
 
-*Original play · opened 08 December 1959 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 08 December 1959 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -243,11 +299,12 @@ It was made at a time Australian drama was relatively rare.
 | --- | --- |
 | Opened | 1959-12-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-02-20 |
 | Performances | 87 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -277,7 +334,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aglae | Bise-Elizabeth Hubbard | Understudy/Swing |
+| Baron Henri Belazor; Lebelluc; Michepain | Don Doherty | Understudy/Swing |
+| Father Gregory; The Doctor | Roger De+Koven | Understudy/Swing |
+| Marie-Christine; Sophie | Avra Petrides | Understudy/Swing |
+| The Milkman | Bill Howe | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -287,12 +354,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Brook |
 | director | Peter Brook |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rolf Gerard |
+| Lighting Design | Howard Bay |
+| Scenic Design | Rolf Gerard |
 | costume designer | Rolf Gerard |
 | lighting designer | Howard Bay |
 
@@ -300,6 +371,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward Choate |
+| General Manager | Max Allentuck |
+| Press Representative | Arthur Cantor, Gertrude Kirschner, Tony Geiss |
+| Producer | Kermit Bloomgarden |
 | press representative | Arthur Cantor |
 | producer | Kermit Bloomgarden |
 
@@ -307,6 +382,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Kermit Kegley |
+| Stage Manager | Don Doherty, Walter Neal |
 | production stage manager | Kermit Kegley |
 | stage manager | Walter Neal |
 
@@ -318,6 +395,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Lucienne Hill |
+| Writer | Jean Anouilh |
 | playwright | Jean Anouilh |
 
 ## Box Office
@@ -345,13 +424,12 @@ A postwar general tries to escape everyday realities by retreating into fantasy.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -13,13 +13,13 @@ dates:
   opening: "1970-02-19"
   closing: "1970-02-28"
 counts:
-  previews: null
+  previews: 20
   performances: 12
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1970-02-19"
       end: "1970-02-28"
@@ -65,12 +65,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Beatrice Chambers; Mary"
+      performer: "Janice Mars"
+      person_id: "52993"
+      covers: null
+      start: null
+      end: null
+    - character: "Garson Hobart; Norman Chambers"
+      performer: "Sean Simpson"
+      person_id: "pbp-seansimpson"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Director"
       name: "George Abbott"
       person_id: "38274"
     - department: "design"
@@ -85,11 +101,29 @@ people:
       role: "lighting designer"
       name: "Fred Allison"
       person_id: "36286"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Fred Allison"
+      person_id: "36286"
   producers:
     - role: "producer"
       name: "Harold D Cohen"
       person_id: "43245"
-  crew: []
+    - role: "Producer"
+      name: "Harold D Cohen"
+      person_id: "43245"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Bernard Pollack"
+      person_id: "9666"
   orchestra: []
   replacements: []
 box_office:
@@ -121,13 +155,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -149,7 +180,7 @@ sources:
 
 # Norman, Is That You?
 
-*Original play · opened 19 February 1970 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 19 February 1970 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -163,11 +194,12 @@ In his review of the play, Clive Barnes of The New York Times wrote, It is stran
 | --- | --- |
 | Opened | 1970-02-19 |
 | Previewed from | — |
+| Previews | 20 |
 | Closed | 1970-02-28 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -188,7 +220,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beatrice Chambers; Mary | Janice Mars | Understudy/Swing |
+| Garson Hobart; Norman Chambers | Sean Simpson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -198,12 +237,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | director | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Lighting Design | Fred Allison |
+| Scenic Design | William and Jean Eckart |
 | costume designer | Florence Klotz |
 | lighting designer | Fred Allison |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -212,11 +255,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Harvey B Sabinson, Jay Russell, Lee Solters |
+| Producer | Harold D Cohen |
 | producer | Harold D Cohen |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Bernard Pollack |
 
 ## Orchestra
 
@@ -226,6 +273,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ron Clark, Sam Bobrick |
 | playwright | Ron Clark |
 
 ## Box Office
@@ -247,15 +295,13 @@ Ben Chambers, a drycleaner, and his wife Beatrice are having marital problems. B
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

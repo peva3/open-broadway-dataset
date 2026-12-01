@@ -156,12 +156,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "N.C.O. Photographer"
+      performer: "Edward Binns"
+      person_id: "27702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leonard Patrick"
+      person_id: "66432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edward Binns"
+      person_id: "27702"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John O'Shaughnessy"
+      person_id: "58264"
+    - department: "direction"
+      role: "Director"
       name: "John O'Shaughnessy"
       person_id: "58264"
     - department: "design"
@@ -172,8 +197,23 @@ people:
       role: "costume designer"
       name: "Julia Sze"
       person_id: "61037"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Julia Sze"
+      person_id: "61037"
   producers:
     - role: "producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
@@ -183,6 +223,15 @@ people:
     - role: "assistant stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
+    - role: "Stage Manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "Assistant Stage Manager"
+      name: "Leonard Patrick"
+      person_id: "66432"
+    - role: "Assistant Stage Manager"
+      name: "West Hooker"
+      person_id: "109768"
   orchestra: []
   replacements: []
 box_office:
@@ -273,6 +322,7 @@ The play was adapted in 1948 as a film of the same name.
 | --- | --- |
 | Opened | 1947-10-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-09-18 |
 | Performances | 409 |
 | Intermissions | 0 |
@@ -304,7 +354,10 @@ No pre-Broadway engagement recorded.
 | Mr. Arthur Malcolm | Paul Ford |
 | Mr. Oliver Stone | Frank McNellis |
 | N.C.O. Photographer | Ed Binns |
+| N.C.O. Photographer | Edward Binns |
 | Tech Sergeant Harold Evans | James Whitmore |
+| Unnamed role | Edward Binns |
+| Unnamed role | Leonard Patrick |
 | War Correspondent Elmer Brockhurst | Edmon Ryan |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -312,6 +365,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -321,12 +378,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John O'Shaughnessy |
 | director | John O'Shaughnessy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Julia Sze |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Julia Sze |
 | lighting designer | Jo Mielziner |
 
@@ -334,6 +395,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Jane Broder |
+| General Manager | Max Allentuck |
+| Press Representative | Frank Goodman, Richard Maney |
+| Producer | Kermit Bloomgarden |
 | casting | Jane Broder |
 | general manager | Max Allentuck |
 | press representative | Richard Maney |
@@ -343,6 +408,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Leonard Patrick, West Hooker |
+| Stage Manager | Del Hughes |
 | assistant stage manager | Leonard Patrick |
 | stage manager | Del Hughes |
 
@@ -354,6 +421,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Wister Haines |
 | assistant to mr. mielziner | Arthur H Ross |
 | playwright | William Wister Haines |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

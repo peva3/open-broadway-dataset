@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1960-10-26"
   opening: "1960-10-27"
   closing: "1961-01-21"
 counts:
-  previews: null
+  previews: 2
   performances: 100
   intermissions: 0
 runtime_minutes: null
@@ -108,6 +108,10 @@ people:
       role: "director"
       name: "Jack Smight"
       person_id: "50661"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Smight"
+      person_id: "50661"
     - department: "design"
       role: "costume designer"
       name: "Gene Coffin"
@@ -116,8 +120,26 @@ people:
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gene Coffin"
+      person_id: "37914"
   producers:
     - role: "producer"
+      name: "George Kondolf"
+      person_id: "38976"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
       name: "George Kondolf"
       person_id: "38976"
   crew:
@@ -125,6 +147,12 @@ people:
       name: "Karl Nielsen"
       person_id: "61921"
     - role: "stage manager"
+      name: "Marnel Sumner"
+      person_id: "74908"
+    - role: "Production Stage Manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+    - role: "Stage Manager"
       name: "Marnel Sumner"
       person_id: "74908"
   orchestra: []
@@ -161,7 +189,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -198,7 +225,8 @@ The production was directed by Jack Smight and starred Menasha Skulnik as Issac 
 | Field | Value |
 | --- | --- |
 | Opened | 1960-10-27 |
-| Previewed from | — |
+| Previewed from | 1960-10-26 |
+| Previews | 2 |
 | Closed | 1961-01-21 |
 | Performances | 100 |
 | Intermissions | 0 |
@@ -231,6 +259,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -239,12 +271,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jack Smight |
 | director | Jack Smight |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Gene Coffin |
+| Lighting Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | costume designer | Gene Coffin |
 | scenic designer | Stewart Chaney |
 
@@ -252,6 +288,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bernard Simon |
+| Producer | George Kondolf, The Theatre Guild |
 | press representative | Bernard Simon |
 | producer | George Kondolf |
 
@@ -259,6 +297,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Karl Nielsen |
+| Stage Manager | Marnel Sumner |
 | production stage manager | Karl Nielsen |
 | stage manager | Marnel Sumner |
 
@@ -270,6 +310,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Caroline Francke, Florence Lowe |
 | playwright | Florence Lowe |
 
 ## Box Office
@@ -290,7 +331,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

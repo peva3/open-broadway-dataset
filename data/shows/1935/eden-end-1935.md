@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-10-21"
-  closing: null
+  closing: "1935-11-01"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1935-10-21"
-      end: null
+      end: "1935-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -87,12 +87,23 @@ people:
       role: "director (staging)"
       name: "Auriol Lee"
       person_id: "7767"
+    - department: "direction"
+      role: "Staging"
+      name: "Auriol Lee"
+      person_id: "7767"
     - department: "design"
       role: "scenic designer"
       name: "Kate Drain Lawson"
       person_id: "62023"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kate Drain Lawson"
+      person_id: "62023"
   producers:
     - role: "producer"
+      name: "Milton Shubert"
+      person_id: "80139"
+    - role: "Producer"
       name: "Milton Shubert"
       person_id: "80139"
   crew: []
@@ -130,7 +141,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -168,12 +178,13 @@ Eden End is a play by J. B. Priestley, first produced by Irene Hentschel at the 
 | --- | --- |
 | Opened | 1935-10-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-11-01 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -197,6 +208,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -205,18 +220,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Auriol Lee |
 | director (staging) | Auriol Lee |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Kate Drain Lawson |
 | scenic designer | Kate Drain Lawson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Milton Shubert |
 | producer | Milton Shubert |
 
 ## Stage Crew
@@ -231,6 +249,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | JB Priestley |
 | playwright | JB Priestley |
 
 ## Box Office
@@ -259,7 +278,6 @@ Realizing that she no longer fits in her former home, Stella announces her depar
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

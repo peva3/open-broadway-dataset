@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-04-27"
   opening: "1979-05-06"
   closing: "1979-09-16"
 counts:
-  previews: null
+  previews: 10
   performances: 154
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1979-05-06"
       end: "1979-09-16"
@@ -128,12 +128,58 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Mac"
+      performer: "Brad Gordon"
+      person_id: "12567"
+      covers: null
+      start: null
+      end: null
+    - character: "Sonny Vincent"
+      performer: "Edward Horre Jr."
+      person_id: "27982"
+      covers: null
+      start: null
+      end: null
+    - character: "Kay"
+      performer: "Carolyn Lenz"
+      person_id: "15037"
+      covers: null
+      start: null
+      end: null
+    - character: "Champ Sella"
+      performer: "Eddie Miller"
+      person_id: "26786"
+      covers: null
+      start: null
+      end: null
+    - character: "Gracie"
+      performer: "Jeanne Napoli"
+      person_id: "54011"
+      covers: null
+      start: null
+      end: null
+    - character: "Paddy Klonski"
+      performer: "Erik Sonne"
+      person_id: "31350"
+      covers: null
+      start: null
+      end: null
+    - character: "Damie Ruffino"
+      performer: "Lou Tiano"
+      person_id: "68940"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Frank Corsaro"
+      person_id: "35331"
+    - department: "direction"
+      role: "Director"
       name: "Frank Corsaro"
       person_id: "35331"
     - department: "design"
@@ -152,6 +198,22 @@ people:
       role: "hair designer"
       name: "Phyllis Della"
       person_id: "90032"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Hair Design"
+      name: "Phyllis Della"
+      person_id: "90032"
   producers:
     - role: "producer"
       name: "Bill Sargent"
@@ -159,11 +221,26 @@ people:
     - role: "executive producer"
       name: "Norman Maibaum"
       person_id: "85446"
+    - role: "Producer"
+      name: "Bill Sargent"
+      person_id: "11266"
+    - role: "Executive Producer"
+      name: "Norman Maibaum"
+      person_id: "85446"
   crew:
     - role: "production stage manager"
       name: "Jack Gianino"
       person_id: "50267"
     - role: "assistant stage manager"
+      name: "Shyler Nepveux"
+      person_id: "100005"
+    - role: "Production Stage Manager"
+      name: "Jack Gianino"
+      person_id: "50267"
+    - role: "Assistant Stage Manager"
+      name: "Brad Gordon"
+      person_id: "12567"
+    - role: "Assistant Stage Manager"
       name: "Shyler Nepveux"
       person_id: "100005"
   orchestra: []
@@ -212,12 +289,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -238,19 +312,20 @@ sources:
 
 # Knockout
 
-*Original play · opened 06 May 1979 at the Hayes Theatre, New York*
+*Original play · opened 06 May 1979 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1979-05-06 |
-| Previewed from | — |
+| Previewed from | 1979-04-27 |
+| Previews | 10 |
 | Closed | 1979-09-16 |
 | Performances | 154 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -280,7 +355,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Champ Sella | Eddie Miller | Understudy/Swing |
+| Damie Ruffino | Lou Tiano | Understudy/Swing |
+| Gracie | Jeanne Napoli | Understudy/Swing |
+| Kay | Carolyn Lenz | Understudy/Swing |
+| Mac | Brad Gordon | Understudy/Swing |
+| Paddy Klonski | Erik Sonne | Understudy/Swing |
+| Sonny Vincent | Edward Horre Jr. | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -290,12 +377,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Corsaro |
 | director | Frank Corsaro |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Hair Design | Phyllis Della |
+| Lighting Design | Neil Peter Jampolis |
+| Scenic Design | Karl Eigsti |
 | costume designer | Jane Greenwood |
 | hair designer | Phyllis Della |
 | lighting designer | Neil Peter Jampolis |
@@ -305,6 +397,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Diener / Hauser / Bates &amp; Co., Inc. |
+| Company Manager | Steven Suskin |
+| Executive Producer | Norman Maibaum |
+| General Manager | Soloway  Francis |
+| General Press Representative | Patricia Krawitz, Seymour Krawitz |
+| Press | Louise Weiner Ment |
+| Producer | Bill Sargent |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Steven Suskin |
 | executive producer | Norman Maibaum |
@@ -317,6 +416,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Brad Gordon, Shyler Nepveux |
+| Production Stage Manager | Jack Gianino |
 | assistant stage manager | Shyler Nepveux |
 | production stage manager | Jack Gianino |
 
@@ -328,6 +429,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Consultant | Jose Torres |
+| Presenter | SEE Theatre Network |
+| Writer | Louis LaRusso II |
 | assistant to mr. torres | Danny Aiello III |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | presenter | SEE Theatre Network |
@@ -357,15 +461,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

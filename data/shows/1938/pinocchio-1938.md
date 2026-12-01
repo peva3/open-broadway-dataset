@@ -254,6 +254,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ship Figurehead"
+      performer: "Christiani"
+      person_id: "pbp-christiani"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Goldfish; Mille. Fifi"
+      performer: "Kohana"
+      person_id: "pbp-kohana"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Cat; The Maestro"
+      performer: "Sam Lewis"
+      person_id: "98141"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -274,6 +295,14 @@ people:
       role: "director (staging)"
       name: "Yasha Frank"
       person_id: "112239"
+    - department: "direction"
+      role: "Staging"
+      name: "Yasha Frank"
+      person_id: "112239"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Alexander Mamlet"
+      person_id: "2662"
     - department: "design"
       role: "costume designer"
       name: "James Cochran"
@@ -290,10 +319,25 @@ people:
       role: "special effects designer"
       name: "Stephen Tichacek"
       person_id: "101417"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Cochran"
+      person_id: "51340"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Moe Hack"
+      person_id: "81456"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Federal Theatre Project of The WPA"
+      person_id: "pbp-federaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -359,6 +403,7 @@ sources:
 | --- | --- |
 | Opened | 1938-12-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-06-30 |
 | Performances | 197 |
 | Intermissions | 0 |
@@ -388,6 +433,7 @@ No pre-Broadway engagement recorded.
 | Jolly Coachman | Robert Williamson |
 | Juggler | Archie Onri |
 | Lion | Phil Dwyer |
+| Male Goldfish; Mille. Fifi | Kohana |
 | Marionette | Gabrielle Duval |
 | Mouse | Gretchen Karnot |
 | Mouse | Jean Harper |
@@ -398,6 +444,8 @@ No pre-Broadway engagement recorded.
 | Rag Doll | Helen Galuback |
 | Ringmaster | David Manning |
 | Ship Figurehead | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Ship Figurehead | Christiani |
+| The Cat; The Maestro | Sam Lewis |
 | The Fireman | Sherman Dirkson |
 | The Fox | Edward Lalor |
 | The General | Hans Schweng |
@@ -413,6 +461,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -424,6 +476,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Alexander Mamlet |
+| Staging | Yasha Frank |
 | choreographer | Alexander Mamlet |
 | director (staging) | Yasha Frank |
 
@@ -431,6 +485,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Cochran |
+| Lighting Design | Moe Hack |
+| Scenic Design | Perry Watkins |
 | costume designer | James Cochran |
 | lighting designer | Moe Hack |
 | scenic designer | Perry Watkins |
@@ -440,6 +497,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Federal Theatre Project of The WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -452,7 +510,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Yasha Frank |
+| From the Italian of | Carlo Collodi |
+| Lyrics | Yasha Frank |
+| Music | Armando Loredo, Eddison Von Ottenfeld |
+| Special Effects | Steven Tichacek |
 
 ## Box Office
 

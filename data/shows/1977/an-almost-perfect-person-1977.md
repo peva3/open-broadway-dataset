@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-10-22"
   opening: "1977-10-27"
   closing: "1978-01-28"
 counts:
-  previews: null
+  previews: 5
   performances: 108
   intermissions: 0
 runtime_minutes: null
@@ -65,12 +65,22 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Dan Michael Connally; Jerry Leeds"
+      performer: "Jess Osuna"
+      person_id: "55083"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Zoe Caldwell"
+      person_id: "112614"
+    - department: "direction"
+      role: "Director"
       name: "Zoe Caldwell"
       person_id: "112614"
     - department: "design"
@@ -89,6 +99,26 @@ people:
       role: "associate lighting designer"
       name: "Shirley Prendergast"
       person_id: "99946"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Harold Tine"
+      person_id: "43454"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Shirley Prendergast"
+      person_id: "99946"
   producers:
     - role: "producer"
       name: "Joel Key Rice"
@@ -96,11 +126,32 @@ people:
     - role: "associate producer"
       name: "Sally Sears"
       person_id: "97982"
+    - role: "Producer"
+      name: "Burry Fredrik"
+      person_id: "13535"
+    - role: "Producer"
+      name: "Joel Key Rice"
+      person_id: "56590"
+    - role: "Associate Producer"
+      name: "Sally Sears"
+      person_id: "97982"
+    - role: "Associate Producer"
+      name: "Nadine Koval"
+      person_id: "pbp-nadinekoval"
+    - role: "Associate Producer"
+      name: "William Livingston"
+      person_id: "pbp-williamlivingston"
   crew:
     - role: "production stage manager"
       name: "Peter Lawrence"
       person_id: "89290"
     - role: "stage manager"
+      name: "Robert Bruyr"
+      person_id: "93813"
+    - role: "Production Stage Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Stage Manager"
       name: "Robert Bruyr"
       person_id: "93813"
   orchestra: []
@@ -134,12 +185,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -165,7 +213,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1977-10-27 |
-| Previewed from | — |
+| Previewed from | 1977-10-22 |
+| Previews | 5 |
 | Closed | 1978-01-28 |
 | Performances | 108 |
 | Intermissions | 0 |
@@ -191,7 +240,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dan Michael Connally; Jerry Leeds | Jess Osuna | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -201,12 +256,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Zoe Caldwell |
 | director | Zoe Caldwell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Shirley Prendergast |
+| Associate Scenic Design | Harold Tine |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | associate lighting designer | Shirley Prendergast |
 | associate scenic designer | Hal Tiné |
 | costume designer | Jane Greenwood |
@@ -216,6 +277,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jeffrey Ash, Richard Kagey |
+| Associate Producer | Nadine Koval, Sally Sears, William Livingston |
+| Company Manager | Milton Moss |
+| General Manager | David Lawlor |
+| General Press Representative | Shirley Herz |
+| Press Representative | Louise Weiner Ment |
+| Producer | Burry Fredrik, Joel Key Rice |
 | advertising | Ash  LeDonne |
 | associate producer | Sally Sears |
 | company manager | Milton Moss |
@@ -228,6 +296,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter Lawrence |
+| Stage Manager | Robert Bruyr |
 | production stage manager | Peter Lawrence |
 | stage manager | Robert Bruyr |
 
@@ -239,6 +309,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Ms. Dewhurst's portrait | Robert Lichtman |
+| Photographer | Clifford Moore |
+| Production Supervisor | Frank C Prince |
+| Writer | Judith Ross |
 | assistant to miss greenwood | David Charles |
 | playwright | Judith Ross |
 | production photographer | Clifford Moore |
@@ -263,8 +337,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -272,7 +344,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

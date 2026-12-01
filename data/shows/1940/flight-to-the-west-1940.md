@@ -156,6 +156,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "2nd Corporal; 2nd Portuguese Mechanic"
+      performer: "Harald Dyrenforth"
+      person_id: "43152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain George McNab"
+      performer: "Karl Malden"
+      person_id: "90527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Banning"
+      performer: "Kevin Mccarthy"
+      person_id: "99437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Corporal; 1st Portuguese Mechanic"
+      performer: "John Triggs"
+      person_id: "58698"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,14 +192,25 @@ people:
       role: "director (staging)"
       name: "Elmer Rice"
       person_id: "30168"
+    - department: "direction"
+      role: "Staging"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "design"
       role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew: []
   orchestra: []
   replacements: []
@@ -237,6 +276,7 @@ sources:
 | --- | --- |
 | Opened | 1940-12-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-04-26 |
 | Performances | 136 |
 | Intermissions | 0 |
@@ -253,9 +293,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Corporal | John Triggs |
+| 1st Corporal; 1st Portuguese Mechanic | John Triggs |
 | 2nd Corporal | Harald Dyrenforth |
+| 2nd Corporal; 2nd Portuguese Mechanic | Harald Dyrenforth |
 | August Himmelreich | Rudolph Weiss |
 | Captain Arthur Hawkes | Grandon Rhodes |
+| Captain George McNab | Karl Malden |
 | Captain George McNab | Karl Malden |
 | Charles Nathan | Hugh Marlowe |
 | Colonel Archibald Gage | James Seeley |
@@ -269,6 +312,7 @@ No pre-Broadway engagement recorded.
 | Louise Frayn | Constance McKay |
 | Marie Dickensen | Lydia St Clair |
 | Richard Banning | Kevin McCarthy |
+| Richard Banning | Kevin Mccarthy |
 | Thomas Hickey | Paul Mann |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -276,6 +320,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -285,18 +333,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Elmer Rice |
 | director (staging) | Elmer Rice |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Playwrights' Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -311,6 +362,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elmer Rice |
 | playwright | Elmer Rice |
 
 ## Box Office

@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1951-04-18"
+      end: "1951-07-14"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1951-04-18"
-        end: "1951-07-14"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -387,7 +387,64 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Felix Labiche"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Sales Manager"
+      performer: "Howard Wendell"
+      person_id: "47563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Kenneth Whelan"
+      person_id: "63477"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Janette"
+      performer: "Iva Withers"
+      person_id: "49087"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Didier"
+      performer: "Mary Finney"
+      person_id: "75765"
+      covers: null
+      start: null
+      end: null
+    - character: "Poupette"
+      performer: "Lynn Joelson"
+      person_id: "70442"
+      covers: null
+      start: null
+      end: null
+    - character: "Ricky"
+      performer: "Richard Reed"
+      person_id: "93077"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Francel"
+      performer: "Victor Voley"
+      person_id: "107259"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius Frigo"
+      performer: "Howard Wendell"
+      person_id: "47563"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -399,11 +456,56 @@ people:
       role: "dance music arranger"
       name: "Richard Pribor"
       person_id: "93057"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Music orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Allan Small"
+      person_id: "3715"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Richard Pribor"
+      person_id: "93057"
     - department: "direction"
       role: "director"
       name: "John C Wilson"
       person_id: "57054"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "John C Wilson"
+      person_id: "57054"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+  producers:
+    - role: "Producer"
+      name: "Harry Rigby"
+      person_id: "44342"
+    - role: "Producer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
   crew:
     - role: "production stage manager"
       name: "Archie Thomson"
@@ -414,6 +516,21 @@ people:
     - role: "stage manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "Production Stage Manager"
+      name: "Archie Thomson"
+      person_id: "6488"
+    - role: "Production Stage Manager"
+      name: "Archie Thompson"
+      person_id: "6487"
+    - role: "Stage Manager"
+      name: "Neil C Hartley"
+      person_id: "84107"
+    - role: "Assistant Stage Manager"
+      name: "Larry Baker"
+      person_id: "64642"
+    - role: "Assistant Stage Manager"
+      name: "John Barry Ryan"
+      person_id: "56855"
   orchestra: []
   replacements: []
 box_office:
@@ -445,20 +562,15 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -476,7 +588,7 @@ sources:
 
 # Make a Wish
 
-*Original musical · opened 18 April 1951 at the Winter Garden Theatre, London*
+*Original musical · opened 18 April 1951 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -491,20 +603,17 @@ The musical opened on Broadway on April 18, 1951 at the Winter Garden Theatre wh
 | --- | --- |
 | Opened | 1951-04-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-07-14 |
 | Performances | 102 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1951-04-18 | 1951-07-14 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -522,6 +631,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | John Laverty |
 | Dancer | Ken Whelan |
 | Dancer | Kenneth Urmston |
+| Dancer | Kenneth Whelan |
 | Dancer | Lida Loehring |
 | Dancer | Lynn Joelson |
 | Dancer | Margaret Jeanne |
@@ -531,11 +641,13 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dr. Didier | Eda Heinemann |
 | Dr. Francel | Phil Leeds |
 | Felix Labiche | Le Roi Operti |
+| Felix Labiche | LeRoi Operti |
 | Janette | Iva Withers |
 | Janette | Nanette Fabray |
 | Marius Frigo | Melville Cooper |
 | Paul Dumont | Stephen Douglass |
 | Policeman | Howard Wendell |
+| Policeman; Sales Manager | Howard Wendell |
 | Poupette | Helen Gallagher |
 | Ricky | Harold Lang |
 | Singer | Beverly McFadden |
@@ -566,12 +678,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Didier | Mary Finney | Understudy/Swing |
+| Dr. Francel | Victor Voley | Understudy/Swing |
+| Janette | Iva Withers | Understudy/Swing |
+| Marius Frigo | Howard Wendell | Understudy/Swing |
+| Poupette | Lynn Joelson | Understudy/Swing |
+| Ricky | Richard Reed | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Dance Music Arrangements | Richard Pribor |
+| Music Orchestrator | Allan Small |
+| Music orchestrator | Philip J Lang |
+| Musical Director | Milton Rosenstock |
+| Vocal Arrangements | Hugh Martin |
 | composer | Hugh Martin |
 | dance music arranger | Richard Pribor |
 
@@ -579,16 +707,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Gower Champion |
+| Staging | John C Wilson |
 | director | John C Wilson |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Scenic Design | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Paul Groll |
+| Press Representative | David Tebet, Willard Keefe |
+| Producer | Alexander H Cohen, Harry Rigby, Jule Styne |
 | advertising | Ingram Ash |
 | company manager | Paul Groll |
 | press representative | David Tebet |
@@ -597,6 +734,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Barry Ryan, Larry Baker |
+| Production Stage Manager | Archie Thompson, Archie Thomson |
+| Stage Manager | Neil C Hartley |
 | assistant stage manager | John Barry Ryan |
 | production stage manager | Archie Thomson |
 | stage manager | Neil Hartley |
@@ -609,6 +749,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| (Uncredited) book | Abe Burrows |
+| Based on "The Good Fairy" | Ferenc Molnár |
+| Book | Preston Sturges |
+| Lyrics | Hugh Martin |
+| Music | Hugh Martin |
 | production assistant | Rose Goldstein |
 | settings/costumes | Raoul Pène+Du+Bois |
 | source material (based on play) | Ferenc Molnár |
@@ -632,17 +777,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -93,6 +93,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Louka"
+      performer: "Frances Baviello"
+      person_id: "34543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Col. Kasimer Popoff"
+      performer: "John Dunsmuir"
+      person_id: "pbp-johndunsmuir"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mascha"
+      performer: "Vivian Hart"
+      person_id: "108158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nadina Popoff"
+      performer: "Alice MacKenzie"
+      person_id: "3367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aurelia Popoff"
+      performer: "Vera Ross"
+      person_id: "106927"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -109,7 +144,14 @@ people:
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
+  producers:
+    - role: "Producer"
+      name: "Jolson Theatre Musical Comedy Company"
+      person_id: "pbp-jolsontheatremusicalcomedycompany"
   crew: []
   orchestra: []
   replacements: []
@@ -183,6 +225,7 @@ English-language versions were successful on Broadway and in London, beginning i
 | --- | --- |
 | Opened | 1930-01-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-02-15 |
 | Performances | 25 |
 | Intermissions | 1 |
@@ -198,9 +241,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Aurelia Popoff | Vera Ross |
 | Captain Massakroff | William C Gordon |
+| Col. Kasimer Popoff | John Dunsmuir |
 | Lieutenant Bumerli | Charles Purcell |
+| Louka | Frances Baviello |
 | Major Alexius Spiridoff | Roy Cropper |
+| Mascha | Vivian Hart |
+| Nadina Popoff | Alice MacKenzie |
 | Performer | Vera Ross |
 | Performer | Vivian Hart |
 | Performer | Alice MacKenzie |
@@ -214,6 +262,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -225,6 +277,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
 ## Design
@@ -233,7 +286,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jolson Theatre Musical Comedy Company |
 
 ## Stage Crew
 
@@ -247,6 +302,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Hugh Stanislaus Stange |
+| Book | Leopold Jacobson, Rudolph Bernauer |
+| Music | Oscar Strauss |
 | bookwriter | Leopold Jacobson |
 | source material (based on play) | George Bernard Shaw |
 

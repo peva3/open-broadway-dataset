@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-10-20"
   opening: "2000-11-14"
   closing: "2001-02-04"
 counts:
-  previews: null
+  previews: 28
   performances: 89
   intermissions: 0
 runtime_minutes: null
@@ -72,7 +72,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Emma"
+      performer: "Melissa Bowen"
+      person_id: "78091"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerry; Robert; Waiter"
+      performer: "Ray Virta"
+      person_id: "91643"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -92,6 +104,46 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "David Leveaux"
+      person_id: "21986"
+    - department: "direction"
+      role: "Roundabout Technical Director"
+      name: "Glenn Merwede"
+      person_id: "40983"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "lighting designer"
       name: "David Weiner"
@@ -104,12 +156,49 @@ people:
       role: "scenic designer"
       name: "Rob Howell"
       person_id: "93602"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Sound Design"
+      name: "Donald DiNicola"
+      person_id: "24222"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Bobby Pearce"
+      person_id: "12318"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Steve Brady"
+      person_id: "101488"
+  producers:
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "stage manager"
+      name: "Bradley McCormick"
+      person_id: "12618"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
       name: "Bradley McCormick"
       person_id: "12618"
   orchestra: []
@@ -252,11 +341,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -295,7 +381,8 @@ Inspired by Pinter's clandestine extramarital affair with BBC Television present
 | Field | Value |
 | --- | --- |
 | Opened | 2000-11-14 |
-| Previewed from | — |
+| Previewed from | 2000-10-20 |
+| Previews | 28 |
 | Closed | 2001-02-04 |
 | Performances | 89 |
 | Intermissions | 0 |
@@ -322,7 +409,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Emma | Melissa Bowen | Understudy/Swing |
+| Jerry; Robert; Waiter | Ray Virta | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -332,6 +426,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Leveaux |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
+| Roundabout Technical Director | Glenn Merwede |
 | director | David Leveaux |
 | roundabout associate artistic director | Scott Ellis |
 | roundabout director of casting and artistic development | Jim Carnahan |
@@ -341,6 +445,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Steve Brady |
+| Associate Costume Designer | Bobby Pearce |
+| Associate Set Designer | Antje Ellermann |
+| Costume Design | Rob Howell |
+| Lighting Design | David Weiner |
+| Scenic Design | Rob Howell |
+| Sound Design | Donald DiNicola |
 | lighting designer | David Weiner |
 | scenic designer | Rob Howell |
 | sound designer | Donald DiNicola |
@@ -349,6 +460,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Jean Haring |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jean Haring |
 | press associate | Amy Jacobs |
@@ -359,6 +476,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | Bradley McCormick |
 | production stage manager | Arthur Gaffin |
 | stage manager | Bradley McCormick |
 
@@ -370,6 +489,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Kate Wilson |
+| Production Coordinator | Kelly A Saxon |
+| Production Photographer | Joan Marcus |
+| Writer | Harold Pinter |
 | dialect coach | Kate Wilson |
 | playwright | Harold Pinter |
 | production coordinator | Kelly A Saxon |
@@ -438,13 +561,9 @@ During a party Jerry surprises Emma in her bedroom and declares his love for her
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

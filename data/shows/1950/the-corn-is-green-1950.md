@@ -233,6 +233,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miss Moffat"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -245,12 +252,26 @@ people:
       role: "scenic designer"
       name: "Peter Wolf"
       person_id: "89484"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew:
     - role: "stage manager"
+      name: "Edward McHugh"
+      person_id: "28128"
+    - role: "Stage Manager"
       name: "Edward McHugh"
       person_id: "28128"
   orchestra: []
@@ -323,6 +344,7 @@ The Corn Is Green is a 1938 semi-autobiographical play by Welsh dramatist and ac
 | --- | --- |
 | Opened | 1950-01-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-01-22 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -359,6 +381,7 @@ No pre-Broadway engagement recorded.
 | John Goronwy Jones | Gwilym Williams |
 | John Owen | Richard Deane |
 | Miss Moffat | Eva La Gallienne |
+| Miss Moffat | Eva LeGallienne |
 | Miss Ronberry | Carmen Mathews |
 | Morgan Evans | Richard Waring |
 | Mrs. Watty | Eva Leonard Boyne |
@@ -374,6 +397,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -386,6 +413,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Scenic Design | Peter Wolf |
 | costume designer | Emeline Roche |
 | scenic designer | Peter Wolf |
 
@@ -393,12 +422,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Edward McHugh |
 | stage manager | Edward McHugh |
 
 ## Orchestra
@@ -409,6 +440,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Executive | George Schaefer |
+| Volunteer Consultant On Direction | Herman Shumlin |
+| Welsh Singing and Dialect Direction | Gwilym Williams |
+| Writer | Emlyn Williams |
 | playwright | Emlyn Williams |
 
 ## Box Office

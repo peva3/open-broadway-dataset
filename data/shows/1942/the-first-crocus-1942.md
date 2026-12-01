@@ -164,12 +164,23 @@ people:
       role: "director"
       name: "Halstead Welles"
       person_id: "42999"
+    - department: "direction"
+      role: "Director"
+      name: "Halstead Welles"
+      person_id: "42999"
     - department: "design"
       role: "scenic designer"
       name: "Johannes Larsen"
       person_id: "56706"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Johannes Larsen"
+      person_id: "56706"
   producers:
     - role: "producer"
+      name: "T Edward Hambleton"
+      person_id: "102772"
+    - role: "Producer"
       name: "T Edward Hambleton"
       person_id: "102772"
   crew: []
@@ -237,6 +248,7 @@ sources:
 | --- | --- |
 | Opened | 1942-01-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-01-06 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -277,6 +289,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -285,18 +301,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Halstead Welles |
 | director | Halstead Welles |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Johannes Larsen |
 | scenic designer | Johannes Larsen |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | T Edward Hambleton |
 | producer | T Edward Hambleton |
 
 ## Stage Crew
@@ -311,6 +330,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arnold Sundgaard |
 | playwright | Arnold Sundgaard |
 
 ## Box Office

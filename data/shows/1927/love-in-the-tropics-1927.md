@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-10-18"
-  closing: null
+  closing: "1927-10-31"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Daly's 63rd Street Theatre"
       city: "New York"
       start: "1927-10-18"
-      end: null
+      end: "1927-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dick Gray"
+      performer: "Walter Greaza"
+      person_id: "109081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Natto"
+      performer: "Kemii"
+      person_id: "pbp-kemii"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,8 +122,15 @@ people:
       role: "director"
       name: "Cyril Raymond"
       person_id: "20272"
+    - department: "direction"
+      role: "Director"
+      name: "Cyril Raymond"
+      person_id: "20272"
   producers:
     - role: "producer"
+      name: "Clark Ross"
+      person_id: "18728"
+    - role: "Producer"
       name: "Clark Ross"
       person_id: "18728"
   crew: []
@@ -148,7 +169,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +198,13 @@ sources:
 | --- | --- |
 | Opened | 1927-10-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-10-31 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Daly's 63rd Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -194,12 +215,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ahola | Lao Nan |
+| Dick Gray | Walter Greaza |
 | Dick Gray | Walter N Greaza |
 | Helen Blanton | Isabel Baring |
 | Hugh Blanton | E J Blunkall |
 | Isabella | Gilda Kreegan |
 | Lieut. Seymour | Prentice Abbot |
 | Mendoza | Benedict MacQuarrie |
+| Natto | Kemii |
 | Slinkins | Frank Horton |
 | Wambo | Effingham A Pinto |
 | Wing | Allen Atwell |
@@ -210,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cyril Raymond |
 | director | Cyril Raymond |
 
 ## Design
@@ -228,6 +256,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Clark Ross |
 | producer | Clark Ross |
 
 ## Stage Crew
@@ -242,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Corning White |
 | playwright | Corning White |
 
 ## Box Office
@@ -262,7 +292,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

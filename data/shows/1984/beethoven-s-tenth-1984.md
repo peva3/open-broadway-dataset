@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-04-10"
   opening: "1984-04-22"
   closing: "1984-05-13"
 counts:
-  previews: null
+  previews: 14
   performances: 25
   intermissions: 0
 runtime_minutes: null
@@ -128,12 +128,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Jessica Fauldgate"
+      performer: "Victoria Boothby"
+      person_id: "107275"
+      covers: null
+      start: null
+      end: null
+    - character: "Father; Pascal Fauldgate"
+      performer: "Richard DeFabees"
+      person_id: "92652"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Collis Jagger"
+      performer: "Neil Flanagan"
+      person_id: "84122"
+      covers: null
+      start: null
+      end: null
+    - character: "Countess Giulietta Guiccardi; Irmgard"
+      performer: "Marietta Mead"
+      person_id: "73791"
+      covers: null
+      start: null
+      end: null
+    - character: "Ludwig"
+      performer: "John Messenger"
+      person_id: "58152"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Robert Wenzel Gallenberg; Stephen Fauldgate"
+      performer: "John Swindells"
+      person_id: "58629"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Robert Chetwyn"
+      person_id: "93876"
+    - department: "direction"
+      role: "Director"
       name: "Robert Chetwyn"
       person_id: "93876"
     - department: "design"
@@ -152,6 +192,26 @@ people:
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kenneth Mellor"
+      person_id: "63405"
+    - department: "design"
+      role: "Costume Design"
+      name: "Madeline Ann Graneto"
+      person_id: "71288"
+    - department: "design"
+      role: "Mr. Ustinov's Costume Design"
+      name: "John Fraser"
+      person_id: "57483"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jim Morris"
+      person_id: "55524"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -159,6 +219,15 @@ people:
     - role: "producer"
       name: "Douglas Urbanski"
       person_id: "25757"
+    - role: "Producer"
+      name: "Robert A Buckley"
+      person_id: "93662"
+    - role: "Producer"
+      name: "Douglas Urbanski"
+      person_id: "25757"
+    - role: "Producer"
+      name: "Sandra Moss"
+      person_id: "98502"
   crew:
     - role: "production stage manager"
       name: "Jake Hamilton"
@@ -166,6 +235,12 @@ people:
     - role: "stage manager"
       name: "Joe Cappelli"
       person_id: "56265"
+    - role: "Production Stage Manager"
+      name: "Jake Hamilton"
+      person_id: "51093"
+    - role: "Stage Manager"
+      name: "Joseph Cappelli"
+      person_id: "59468"
   orchestra: []
   replacements: []
 box_office:
@@ -197,12 +272,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -228,7 +300,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1984-04-22 |
-| Previewed from | — |
+| Previewed from | 1984-04-10 |
+| Previews | 14 |
 | Closed | 1984-05-13 |
 | Performances | 25 |
 | Intermissions | 0 |
@@ -263,7 +336,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Count Robert Wenzel Gallenberg; Stephen Fauldgate | John Swindells | Understudy/Swing |
+| Countess Giulietta Guiccardi; Irmgard | Marietta Mead | Understudy/Swing |
+| Dr. Collis Jagger | Neil Flanagan | Understudy/Swing |
+| Father; Pascal Fauldgate | Richard DeFabees | Understudy/Swing |
+| Jessica Fauldgate | Victoria Boothby | Understudy/Swing |
+| Ludwig | John Messenger | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -273,12 +357,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Chetwyn |
 | director | Robert Chetwyn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Madeline Ann Graneto |
+| Lighting Design | Martin Aronstein |
+| Mr. Ustinov's Costume Design | John Fraser |
+| Scenic Design | Kenneth Mellor |
+| Sound Design | Jim Morris |
 | costume designer | Madeline Ann Graneto |
 | lighting designer | Martin Aronstein |
 | scenic designer | Kenneth Mellor |
@@ -288,6 +378,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | G Warren McClane |
+| General Manager | Buckley &amp; Urbanski |
+| General Press Representative | Marilynn LeVine Public Relations |
+| Producer | Douglas Urbanski, Robert A Buckley, Sandra Moss |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | G Warren McClane |
 | general manager | Buckley  Urbanski |
@@ -299,6 +394,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jake Hamilton |
+| Stage Manager | Joseph Cappelli |
 | production stage manager | Jake Hamilton |
 | stage manager | Joe Cappelli |
 
@@ -310,6 +407,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Sequences | Stephen Pruslin |
+| Originally Produced in London | Duncan C Weldon |
+| Originally Produced in London in Association with | Lionel Becker, Paul Gregg |
+| Originally Produced in the U.S. | Center Theatre Group |
+| Photographer | Martha Swope |
+| Produced in Association with | The Baltimore Center for the Performing Arts, Inc. |
+| Writer | Peter Ustinov |
 | playwright | Peter Ustinov |
 | production associate | Karen Leahy |
 | production photographer | Martha Swope |
@@ -333,8 +437,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -342,7 +444,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

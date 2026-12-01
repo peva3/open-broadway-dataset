@@ -13,8 +13,8 @@ dates:
   opening: "2011-04-27"
   closing: "2011-07-10"
 counts:
-  previews: null
-  performances: 0
+  previews: 10
+  performances: 86
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -121,12 +121,59 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Craig Donner; Grady"
+      performer: "Luke MacFarlane"
+      person_id: "70167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Examining Doctor; Hiram Keebler"
+      performer: "Richard Topol"
+      person_id: "93205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David; Felix Turner [Alternate]"
+      performer: "Wayne Alan Wilcox"
+      person_id: "109585"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dr. Emma Brookner"
+      performer: "Jordan Baker"
+      person_id: "59243"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben Weeks; Examining Doctor; Hiram Keebler; Mickey Marcus; Ned Weeks"
+      performer: "Jon Levenson"
+      person_id: "59043"
+      covers: null
+      start: null
+      end: null
+    - character: "Bruce Niles; Craig Donner; David; Grady; Tommy Boatwright"
+      performer: "Lee Aaron Rosen"
+      person_id: "65546"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "direction"
+      role: "Director"
+      name: "Joel Grey"
+      person_id: "56581"
+    - department: "direction"
+      role: "Director"
       name: "George C Wolfe"
       person_id: "38480"
     - department: "design"
@@ -169,6 +216,46 @@ people:
       role: "associate scenic designer"
       name: "Richard Jaris"
       person_id: "92854"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Projection Design"
+      name: "batwin + robin productions"
+      person_id: "pbp-batwinrobinproductions"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "David Kaley"
+      person_id: "21897"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Bob Peterson"
+      person_id: "12116"
   producers:
     - role: "producer"
       name: "Daryl Roth"
@@ -176,11 +263,35 @@ people:
     - role: "producer (in association with)"
       name: "Gregory Rae"
       person_id: "42001"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Paul Boskind"
+      person_id: "pbp-paulboskind"
+    - role: "Producer"
+      name: "Martian Entertainment"
+      person_id: "pbp-martianentertainment"
+    - role: "Co-Producer"
+      name: "Alexander Fraser"
+      person_id: "2620"
+    - role: "Co-Producer"
+      name: "Gregory Rae"
+      person_id: "42001"
+    - role: "Co-Producer"
+      name: "Jayne Baron Sherman"
+      person_id: "pbp-jaynebaronsherman"
   crew:
     - role: "production stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
     - role: "stage manager"
+      name: "Matthew Farrell"
+      person_id: "76688"
+    - role: "Production Stage Manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "Stage Manager"
       name: "Matthew Farrell"
       person_id: "76688"
   orchestra: []
@@ -348,10 +459,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -391,8 +500,9 @@ After a successful 1985 off-Broadway production at The Public Theater, the play 
 | --- | --- |
 | Opened | 2011-04-27 |
 | Previewed from | 2011-04-19 |
+| Previews | 10 |
 | Closed | 2011-07-10 |
-| Performances | unknown |
+| Performances | 86 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
@@ -408,8 +518,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ben Weeks | Mark Harelik |
 | Bruce Niles | Lee Pace |
+| Craig Donner; Grady | Luke MacFarlane |
+| David; Felix Turner [Alternate] | Wayne Alan Wilcox |
 | Dr. Emma Brookner | Ellen Barkin |
 | Dr. Emma Brookner | Jordan Baker |
+| Examining Doctor; Hiram Keebler | Richard Topol |
 | Felix Turner | Wayne Wilcox |
 | Felix Turner | John Benjamin Hickey |
 | Grady | Luke MacFarlane |
@@ -424,7 +537,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben Weeks; Examining Doctor; Hiram Keebler; Mickey Marcus; Ned Weeks | Jon Levenson | Understudy/Swing |
+| Bruce Niles; Craig Donner; David; Grady; Tommy Boatwright | Lee Aaron Rosen | Understudy/Swing |
+| Dr. Emma Brookner | Jordan Baker | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -434,12 +555,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George C Wolfe, Joel Grey |
 | director | George C Wolfe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | David Kaley |
+| Associate Lighting Designer | Michael Jones |
+| Associate Projection Designer | Bob Peterson |
+| Associate Scenic Designer | Richard Jaris |
+| Associate Sound Designer | David Sanderson |
+| Costume Design | Martin Pakledinaz |
+| Lighting Design | David Weiner |
+| Projection Design | batwin + robin productions |
+| Scenic Design | David Rockwell |
+| Sound Design | David Van+Tieghem |
 | associate costume designer | David Kaley |
 | associate lighting designer | Michael P Jones |
 | associate projection designer | Bob Peterson |
@@ -455,6 +587,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & New Media Marketing | Serino Coyne |
+| Casting | Telsey + Company |
+| Co-Producer | Alexander Fraser, Gregory Rae, Jayne Baron Sherman |
+| Company Manager | Ron Gubin |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | Serino Coyne |
+| Press Representative | Andy Snyder, Molly Barnett, Rick Miramontez, Sam Corbett |
+| Producer | Daryl Roth, Martian Entertainment, Paul Boskind |
 | casting | Telsey + Company |
 | company manager | Ron Gubin |
 | general manager | Ltd. 101 Productions |
@@ -467,6 +608,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Karen Armstrong |
+| Stage Manager | Matthew Farrell |
 | production stage manager | Karen Armstrong |
 | stage manager | Matthew Farrell |
 
@@ -478,6 +621,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Charity Partner | Friends in Deed, Human Rights Campaign, The American Foundation for AIDS Research, The Entertainment Community Fund |
+| Original Music | David Van+Tieghem |
+| Photographer | Joan Marcus |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| Writer | Larry Kramer |
 | playwright | Larry Kramer |
 | production photographer | Joan Marcus |
 | technical supervisor | Peter Fulbright |
@@ -528,12 +676,9 @@ As Felix's condition worsens, he visits Ben in order to make his will, and in th
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

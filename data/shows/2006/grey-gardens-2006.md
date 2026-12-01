@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-10-03"
   opening: "2006-11-02"
   closing: "2007-07-29"
 counts:
@@ -149,7 +149,77 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "\"Little\" Edie Beale / Edith Bouvier Beale"
+      performer: "Christine Ebersole"
+      person_id: "17916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J.V. \"Major\" Bouvier; Norman Vincent Peale"
+      performer: "John McMartin"
+      person_id: "58130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry; Joseph Patrick Kennedy, Jr."
+      performer: "Matt Cavenaugh"
+      person_id: "76560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brooks, Jr.; Brooks, Sr."
+      performer: "Michael Potts"
+      person_id: "79073"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby for Christine Ebersole"
+      performer: "Maureen Moore"
+      person_id: "77080"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby for Mary Louise Wilson"
+      performer: "Dale Soules"
+      person_id: "20543"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacqueline \"Jackie\" Bouvier; Lee Bouvier"
+      performer: "Abigail Ferenczy"
+      person_id: "590"
+      covers: null
+      start: null
+      end: null
+    - character: "J.V. \"Major\" Bouvier; Norman Vincent Peale"
+      performer: "Donald Grody"
+      person_id: "24257"
+      covers: null
+      start: null
+      end: null
+    - character: "Brooks, Jr.; Brooks, Sr."
+      performer: "Michael W Howell"
+      person_id: "79268"
+      covers: null
+      start: null
+      end: null
+    - character: "Young \"Little\" Edie Beale"
+      performer: "Megan Lewis"
+      person_id: "77964"
+      covers: null
+      start: null
+      end: null
+    - character: "George Gould Strong; Jerry; Joseph Patrick Kennedy, Jr."
+      performer: "Asa Somers"
+      person_id: "7449"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -165,6 +235,26 @@ people:
       role: "composer"
       name: "Scott Frankel"
       person_id: "98975"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lawrence Yurman"
+      person_id: "65415"
+    - department: "music"
+      role: "Conductor"
+      name: "Lawrence Yurman"
+      person_id: "65415"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Paul Staroba"
+      person_id: "88017"
+    - department: "music"
+      role: "Lyricist"
+      name: "Michael Korie"
+      person_id: "78858"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Bruce Coughlin"
+      person_id: "13145"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Jeff Calhoun"
@@ -181,6 +271,22 @@ people:
       role: "director"
       name: "Michael Greif"
       person_id: "78731"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Greif"
+      person_id: "78731"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Jeff Calhoun"
+      person_id: "54150"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Johanna McKeon"
+      person_id: "56696"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Jodi Moccia"
+      person_id: "56192"
     - department: "design"
       role: "scenic designer"
       name: "Allen Moyer"
@@ -229,6 +335,66 @@ people:
       role: "associate projection designer"
       name: "Zachary G Borovay"
       person_id: "112474"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Donald Sanders"
+      person_id: "24366"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Zachary Borovay"
+      person_id: "pbp-zacharyborovay"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Joel Silver"
+      person_id: "56617"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "David Stollings"
+      person_id: "22320"
   producers:
     - role: "executive producer"
       name: "Beth Williams"
@@ -239,6 +405,27 @@ people:
     - role: "producer"
       name: "Randall L Wreghitt"
       person_id: "91297"
+    - role: "Producer"
+      name: "East of Doheny"
+      person_id: "pbp-eastofdoheny"
+    - role: "Producer"
+      name: "Staunch Entertainment"
+      person_id: "pbp-staunchentertainment"
+    - role: "Producer"
+      name: "Randall L Wreghitt"
+      person_id: "91297"
+    - role: "Producer"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "Producer"
+      name: "Michael Alden"
+      person_id: "pbp-michaelalden"
+    - role: "Producer"
+      name: "Edwin W Schloss"
+      person_id: "28604"
+    - role: "Executive Producer"
+      name: "Beth Williams"
+      person_id: "10352"
   crew:
     - role: "assistant stage manager"
       name: "Bryan Landrine"
@@ -249,6 +436,27 @@ people:
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Judith Schoenfeld"
+      person_id: "60736"
+    - role: "Stage Manager"
+      name: "J Philip Bassett"
+      person_id: "49691"
+    - role: "Assistant Stage Manager"
+      name: "Stephen R Gruse"
+      person_id: "101378"
+    - role: "Stage Manager"
+      name: "Bryan Landrine"
+      person_id: "13303"
+    - role: "Assistant Stage Manager"
+      name: "Colleen Danaher"
+      person_id: "19350"
+    - role: "Stage Manager"
+      name: "Stephen R Gruse"
+      person_id: "101378"
   orchestra:
     - instrument: "cello"
       performer: "Anik Oulianine"
@@ -281,6 +489,50 @@ people:
     - instrument: "percussion/drums"
       performer: "Tim McLafferty"
       person_id: "104971"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Paul Staroba"
+      person_id: "88017"
+      chair: null
+    - instrument: "Acoustic Bass"
+      performer: "Brian Cassier"
+      person_id: "12813"
+      chair: null
+    - instrument: "Cello"
+      performer: "Anik Oulianine"
+      person_id: "5064"
+      chair: null
+    - instrument: "Drums"
+      performer: "Tim McLafferty"
+      person_id: "104971"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Tim McLafferty"
+      person_id: "104971"
+      chair: null
+    - instrument: "Flugelhorn"
+      performer: "Daniel Urness"
+      person_id: "21083"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Daniel Urness"
+      person_id: "21083"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Patrick Pridemore"
+      person_id: "87247"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Todd Groves"
+      person_id: "105229"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ken Hitchcock"
+      person_id: "63166"
+      chair: null
+    - instrument: "Violin"
+      performer: "Eric DeGioia"
+      person_id: "31140"
       chair: null
   replacements: []
 box_office:
@@ -558,7 +810,7 @@ awards:
     result: "nominated"
     recipient: "Doug Wright"
     recipient_type: "person"
-    person_id: null
+    person_id: "25624"
     productions:
       - "Grey Gardens"
     production_ids:
@@ -676,11 +928,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -718,7 +968,8 @@ Grey Gardens is a musical with book by Doug Wright, music by Scott Frankel, and 
 | Field | Value |
 | --- | --- |
 | Opened | 2006-11-02 |
-| Previewed from | — |
+| Previewed from | 2006-10-03 |
+| Previews | unknown |
 | Closed | 2007-07-29 |
 | Performances | 308 |
 | Intermissions | 1 |
@@ -735,7 +986,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Little" Edie Beale | Christine Ebersole |
+| "Little" Edie Beale / Edith Bouvier Beale | Christine Ebersole |
 | Brooks Jr. | Michael Potts |
+| Brooks, Jr.; Brooks, Sr. | Michael Potts |
 | Brooks, Sr. | Michael W Howell |
 | Edith Bouvier Beale | Dale Soules |
 | Edith Bouvier Beale | Mary Louise Wilson |
@@ -743,8 +996,10 @@ No pre-Broadway engagement recorded.
 | George Gould Strong | Asa Somers |
 | J.V. "Major" Bouvier | Donald Grody |
 | J.V. "Major" Bouvier | John McMartin |
+| J.V. "Major" Bouvier; Norman Vincent Peale | John McMartin |
 | Jacqueline "Jackie" Bouvier | Abigail Ferenczy |
 | Jacqueline "Jackie" Bouvier | Sarah Hyland |
+| Jerry; Joseph Patrick Kennedy, Jr. | Matt Cavenaugh |
 | Joseph Patrick Kennedy, Jr. | Matt Cavenaugh |
 | Lee Bouvier | Kelsey Fowler |
 | Little Edie | Megan Lewis |
@@ -756,12 +1011,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brooks, Jr.; Brooks, Sr. | Michael W Howell | Understudy/Swing |
+| George Gould Strong; Jerry; Joseph Patrick Kennedy, Jr. | Asa Somers | Understudy/Swing |
+| J.V. "Major" Bouvier; Norman Vincent Peale | Donald Grody | Understudy/Swing |
+| Jacqueline "Jackie" Bouvier; Lee Bouvier | Abigail Ferenczy | Understudy/Swing |
+| Standby for Christine Ebersole | Maureen Moore | Understudy/Swing |
+| Standby for Mary Louise Wilson | Dale Soules | Understudy/Swing |
+| Young "Little" Edie Beale | Megan Lewis | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Paul Staroba |
+| Conductor | Lawrence Yurman |
+| Lyricist | Michael Korie |
+| Musical Director | Lawrence Yurman |
+| Orchestrations | Bruce Coughlin |
 | composer | Scott Frankel |
 | musical director | Lawrence Yurman |
 | orchestrator | Bruce Coughlin |
@@ -770,6 +1042,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Jodi Moccia |
+| Associate Director | Johanna McKeon |
+| Director | Michael Greif |
+| Musical Staging | Jeff Calhoun |
 | associate choreographer | Jodi Moccia |
 | associate director | Johanna McKeon |
 | choreographer (musical staging) | Jeff Calhoun |
@@ -779,6 +1055,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Robert J Martin |
+| Assistant Lighting Design | Joel Silver, John Viesta |
+| Assistant Sound Design | David Stollings |
+| Associate Costume Design | Donald Sanders, Scott Traugott |
+| Associate Projection Design | Zachary Borovay |
+| Associate Scenic Design | Warren Karp |
+| Costume Design | William Ivey Long |
+| Hair Design | Paul Huntley |
+| Lighting Design | Peter Kaczorowski |
+| Projection Design | Wendall K Harrington |
+| Scenic Design | Allen Moyer |
+| Sound Design | Brian Ronan |
+| Wig Design | Paul Huntley |
 | assistant costume designer | Robert J Martin |
 | assistant lighting designer | John Viesta |
 | assistant sound designer | David Stollings |
@@ -796,6 +1085,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Carrie Sherriff |
+| Casting | Telsey + Company |
+| Company Manager | Mark Shacket |
+| Executive Producer | Beth Williams |
+| General Manager | Alan Wasser, Alan Wasser Associates, Allan Williams |
+| General Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
+| Marketing | TMG - The Marketing Group |
+| Producer | East of Doheny, Edwin W Schloss, Michael Alden, Morton Swinsky, Randall L Wreghitt, Staunch Entertainment |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Carrie Sherriff |
 | casting | Inc. Bernard Telsey Casting |
@@ -811,6 +1109,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Colleen Danaher, Stephen R Gruse |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Judith Schoenfeld |
+| Stage Manager | Bryan Landrine, J Philip Bassett, Stephen R Gruse |
 | assistant stage manager | Bryan Landrine |
 | production manager | Juniper Street Productions |
 | production stage manager | Judith Schoenfeld |
@@ -819,6 +1121,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Acoustic Bass | Brian Cassier |
+| Cello | Anik Oulianine |
+| Drums | Tim McLafferty |
+| Flugelhorn | Daniel Urness |
+| French Horn | Patrick Pridemore |
+| Keyboards | Paul Staroba |
+| Percussion | Tim McLafferty |
+| Reeds | Ken Hitchcock, Todd Groves |
+| Trumpet | Daniel Urness |
+| Violin | Eric DeGioia |
 | acoustic bass | Brian Cassier |
 | cello | Anik Oulianine |
 | french horn | Patrick Pridemore |
@@ -832,6 +1144,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the film <i>Grey Gardens</i> by | Albert Maysles, David Maysles, Ellen Hovde, Muffie Meyer, Susan Froemke |
+| Book | Doug Wright |
+| Dance Captain | Megan Lewis |
+| Developed with the assistance of | The Sundance Institute Theatre Program |
+| Dialect Coach | Deborah Hecht |
+| In Association with | Playwrights Horizons |
+| Music | Scott Frankel |
+| Music Coordinator | John Miller |
+| Music Copying | Emily Grishman Music Preparation |
+| Production Photographer | Joan Marcus |
+| Synthesizer Programmer | Randy Cohen |
 | automated lights programmer | Josh Weitzman |
 | dialect coach | Deborah Hecht |
 | production photographer | Joan Marcus |
@@ -885,13 +1208,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

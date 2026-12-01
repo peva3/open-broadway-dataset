@@ -45,8 +45,21 @@ people:
       role: "lighting designer"
       name: "Marc B Weiss"
       person_id: "71979"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Producer"
+      name: "Lee Guber"
+      person_id: "65622"
+    - role: "Producer"
+      name: "Shelly Gross"
+      person_id: "99733"
+    - role: "Producer"
       name: "Joseph Harris"
       person_id: "59656"
   crew: []
@@ -114,6 +127,7 @@ sources:
 | --- | --- |
 | Opened | 1974-10-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1974-10-27 |
 | Performances | 16 |
 | Intermissions | 1 |
@@ -137,6 +151,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -149,12 +167,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Marc B Weiss |
 | lighting designer | Marc B Weiss |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Joseph Harris, Lee Guber, Shelly Gross |
 | producer | Joseph Harris |
 
 ## Stage Crew

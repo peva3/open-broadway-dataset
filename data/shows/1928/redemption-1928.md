@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-19"
-  closing: null
+  closing: "1928-12-01"
 counts:
   previews: null
   performances: 20
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1928-11-19"
-      end: null
+      end: "1928-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -149,12 +149,79 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pyotushkoff; Afremoff"
+      performer: "Rudolph Anders"
+      person_id: "96784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff; Officer; Servant to Afremoff"
+      performer: "Othmar Biegler"
+      person_id: "86309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magistrate's Secretary; Servant to Karenin"
+      performer: "Anton Daneborg"
+      person_id: "6317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Artyomyeff; Examining Magistrate; Physician"
+      performer: "Friedrich Kuhne"
+      person_id: "37180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lady; Nurse"
+      performer: "Margaret Schmied"
+      person_id: "72646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivan Makarovitsch; Petruschin"
+      performer: "Willy Schmieder"
+      person_id: "111830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician; Prince Abreskoff"
+      performer: "G H Schnell"
+      person_id: "37317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lisa"
+      performer: "Charlotte Schultz"
+      person_id: "pbp-charlotteschultz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Pavlovna; Natasya Ivanova"
+      performer: "Emilie Unda"
+      person_id: "30646"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Max Reinhardt"
+      person_id: "77388"
+    - department: "direction"
+      role: "Staging"
       name: "Max Reinhardt"
       person_id: "77388"
   producers:
@@ -164,6 +231,12 @@ people:
     - role: "producer"
       name: "Morris Gest"
       person_id: "81857"
+    - role: "Producer"
+      name: "Morris Gest"
+      person_id: "81857"
+    - role: "Associated Producer"
+      name: "Edgar Selwyn"
+      person_id: "26951"
   crew: []
   orchestra: []
   replacements: []
@@ -200,7 +273,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -230,12 +302,13 @@ sources:
 | --- | --- |
 | Opened | 1928-11-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-12-01 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -246,18 +319,27 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Lady | Margaret Schmied |
+| A Lady; Nurse | Margaret Schmied |
 | Afremoff | Rudolf Amendt |
 | Alexandroff | Wilhelm Diegelmann |
 | Anna Dimitrievna | Johanna Terwin |
+| Anna Pavlovna; Natasya Ivanova | Emilie Unda |
+| Artyomyeff; Examining Magistrate; Physician | Friedrich Kuhne |
+| Bailiff; Officer; Servant to Afremoff | Othmar Biegler |
 | Fedya (Fyodor Protasoff) | Alexander Moissi |
 | Ivan Makarovitsch | Willy Schmieder |
+| Ivan Makarovitsch; Petruschin | Willy Schmieder |
 | Karenin | Karl Ludwig Diehl |
 | Lisa | "i" Charlotte Schultz |
+| Lisa | Charlotte Schultz |
+| Magistrate's Secretary; Servant to Karenin | Anton Daneborg |
 | Masha | Lydia Li |
+| Musician; Prince Abreskoff | G H Schnell |
 | Natasya Ivanova | Emilie Unda |
 | Officer | Othmar Biegler |
 | Physician | Friedrich Kuhne |
 | Prince Abreskoff | G H Schnell |
+| Pyotushkoff; Afremoff | Rudolph Anders |
 | Sasha | Irmgard Richter |
 | Servant to Karenin | Anton Daneborg |
 | Vosnessenskiy | Dietrich Jenke |
@@ -269,6 +351,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -277,6 +363,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Max Reinhardt |
 | director (staging) | Max Reinhardt |
 
 ## Design
@@ -287,6 +374,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Edgar Selwyn |
+| Producer | Morris Gest |
 | producer | Morris Gest |
 | producer (in association with) | Edgar Selwyn |
 
@@ -302,6 +391,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | August Scholz |
+| Writer | Leo Nikolayevitch Tolstoy |
 | playwright | Leo Nikolayevitch Tolstoy |
 
 ## Box Office
@@ -322,7 +413,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

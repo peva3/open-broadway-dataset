@@ -7,13 +7,13 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-10-23"
   opening: "1990-11-07"
-  closing: null
+  closing: "1991-02-24"
 counts:
-  previews: null
+  previews: 18
   performances: 126
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Edison Theatre"
       city: "New York"
       start: "1990-11-07"
-      end: null
+      end: "1991-02-24"
       note: null
   pre_broadway:
     flagged: false
@@ -100,7 +100,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Performer"
+      performer: "The Golden Land Klezmer Orchestra"
+      person_id: "pbp-thegoldenlandklezmerorchestra"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Performer"
+      performer: "Norman Atkins"
+      person_id: "85355"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Sandra Ben Dor"
+      person_id: "98462"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Shifra Lerer"
+      person_id: "99859"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Stuart Zagnit"
+      person_id: "101884"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -112,8 +143,24 @@ people:
       role: "conductor"
       name: "Zalmen Mlotek"
       person_id: "112507"
+    - department: "music"
+      role: "Musical Director"
+      name: "Zalmen Mlotek"
+      person_id: "112507"
+    - department: "music"
+      role: "Conductor"
+      name: "Zalmen Mlotek"
+      person_id: "112507"
     - department: "direction"
       role: "choreographer"
+      name: "Eleanor Reissa"
+      person_id: "29144"
+    - department: "direction"
+      role: "Director"
+      name: "Eleanor Reissa"
+      person_id: "29144"
+    - department: "direction"
+      role: "Choreographer"
       name: "Eleanor Reissa"
       person_id: "29144"
     - department: "design"
@@ -132,6 +179,30 @@ people:
       role: "lighting designer"
       name: "Tom Sturge"
       person_id: "105630"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom Sturge"
+      person_id: "105630"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tom Sturge"
+      person_id: "105630"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gail Cooper Hecht"
+      person_id: "37510"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jim Badrak"
+      person_id: "pbp-jimbadrak"
+    - department: "design"
+      role: "Sound Design"
+      name: "Alan Gregorie"
+      person_id: "1829"
+    - department: "design"
+      role: "Hair Design"
+      name: "Teddy Jenkins"
+      person_id: "103341"
   producers:
     - role: "producer"
       name: "Moe Septee"
@@ -139,6 +210,9 @@ people:
     - role: "producer (in association with)"
       name: "Moishe Rosenfeld"
       person_id: "81480"
+    - role: "Producer"
+      name: "Moe Septee"
+      person_id: "81460"
   crew:
     - role: "production stage manager"
       name: "Charles Blackwell"
@@ -149,6 +223,15 @@ people:
     - role: "production manager"
       name: "Peter Lawrence"
       person_id: "89290"
+    - role: "Production Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Production Stage Manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "Stage Manager"
+      name: "Greta Minsky"
+      person_id: "42049"
   orchestra:
     - instrument: "keyboards"
       performer: "Alkiviades Steriopoulos"
@@ -165,6 +248,30 @@ people:
     - instrument: "drums"
       performer: "John Redsecker"
       person_id: "58415"
+      chair: null
+    - instrument: "Piano"
+      performer: "Zalmen Mlotek"
+      person_id: "112507"
+      chair: null
+    - instrument: "Bass"
+      performer: "Edward Conte"
+      person_id: "27782"
+      chair: null
+    - instrument: "Drums"
+      performer: "Allen Herman"
+      person_id: "3773"
+      chair: null
+    - instrument: "Drums"
+      performer: "John Redsecker"
+      person_id: "58415"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Alkiviades Steriopoulos"
+      person_id: "3637"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Howard Leshaw"
+      person_id: "47469"
       chair: null
   replacements: []
 box_office:
@@ -316,12 +423,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -350,13 +453,14 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1990-11-07 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1990-10-23 |
+| Previews | 18 |
+| Closed | 1991-02-24 |
 | Performances | 126 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Edison Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -376,17 +480,29 @@ No pre-Broadway engagement recorded.
 | Performer | Robert Abelson |
 | Performer | Sandra Ben Dor |
 | Performer | Shifra Lerer |
+| Performer | The Golden Land Klezmer Orchestra |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Stuart Zagnit | Understudy/Swing |
+| Performer | Norman Atkins | Understudy/Swing |
+| Performer | Sandra Ben Dor | Understudy/Swing |
+| Performer | Shifra Lerer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Zalmen Mlotek |
+| Musical Director | Zalmen Mlotek |
 | composer | Sholom Secunda |
 | conductor | Zalmen Mlotek |
 
@@ -394,12 +510,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Eleanor Reissa |
+| Director | Eleanor Reissa |
 | choreographer | Eleanor Reissa |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Gail Cooper Hecht |
+| Hair Design | Teddy Jenkins |
+| Lighting Design | Tom Sturge |
+| Scenic Design | Tom Sturge |
+| Sound Design | Alan Gregorie, Jim Badrak |
 | costume designer | Gail Cooper Hecht |
 | hair designer | Teddy Jenkins |
 | lighting designer | Tom Sturge |
@@ -409,6 +532,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| Company Manager | Abby Evans |
+| General Manager | Leonard Soloway |
+| General Press Representative | Max Eisen |
+| Press Representative | Madelon Rosen Solomon |
+| Producer | Moe Septee |
 | advertising | LeDonne  Wilner |
 | company manager | Abby Evans |
 | general manager | Leonard Soloway |
@@ -421,6 +550,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Peter Lawrence |
+| Production Stage Manager | Charles Blackwell |
+| Stage Manager | Greta Minsky |
 | production manager | Peter Lawrence |
 | production stage manager | Charles Blackwell |
 | stage manager | Greta Minsky |
@@ -429,6 +561,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Edward Conte |
+| Drums | Allen Herman, John Redsecker |
+| Keyboards | Alkiviades Steriopoulos |
+| Piano | Zalmen Mlotek |
+| Woodwinds | Howard Leshaw |
 | bass | Edward Conte |
 | drums | John Redsecker |
 | keyboards | Alkiviades Steriopoulos |
@@ -438,6 +575,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional material | B. Towne, Bruce Adler, E. Cecuona, Eleanor Reissa, Frank Loesser, Jacques Offenbach, M. Makeba, Manos Hadjidakis, Mina Bern, Robert Abelson |
+| American folksong adapted by | Wolf Younin |
+| Based on a song by | Fishl Kanapoff |
+| Based on a story by | I. L. Peretz, Sholom Aleichem |
+| Conception and Continuity | Moishe Rosenfeld, Zalmen Mlotek |
+| English Lyrics | Sammy Cahn, Saul Chaplin |
+| Folksong "Saposhkelekh" (The Boots) from the research of | Michael Alpert |
+| From the "Forbidden Songs" of Soviet Jews as recorded by | David Eshet |
+| From the repertoire of | Menashe Oppenheim |
+| Music | A. Lebedeff, Bella Meisel, Ben Bonus, Ben Yomen, Gene Raskin, Gioacchino Rossini, Herman Yablokoff, Hy Jacobson, Itzik Manger, Jack Yeller, Jacob Jacobs, Joseph Rumshinsky, Lew Pollack, M. Gebirtig, M. Warshavsky, Mani Leib, Mel Tolkin, Nellie Casman, Samuel Steinberg, Sholom Secunda |
+| Music Contractor | Howard Leshaw |
+| Produced in Association with | Moishe Rosenfeld, Victor Potamkin, Zalmen Mlotek |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Yiddish Lyrics | Chana Mlotek, Moishe Rosenfeld, Robert Abelson |
 | conceiver | Moishe Rosenfeld |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Edison Management Corporation |
@@ -480,14 +631,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

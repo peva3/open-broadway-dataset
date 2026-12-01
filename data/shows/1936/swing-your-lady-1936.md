@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1936-10-18"
       end: null
@@ -177,6 +177,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rufe Horn"
+      performer: "Junior Eric Burtis"
+      person_id: "pbp-juniorericburtis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,12 +192,23 @@ people:
       role: "director (staging)"
       name: "Bertram Harrison"
       person_id: "10083"
+    - department: "direction"
+      role: "Staging"
+      name: "Bertram Harrison"
+      person_id: "10083"
     - department: "design"
       role: "scenic designer"
       name: "S Syrjala"
       person_id: "97679"
+    - department: "design"
+      role: "Scenic Design"
+      name: "S Syrjala"
+      person_id: "97679"
   producers:
     - role: "producer"
+      name: "Milton Shubert"
+      person_id: "80139"
+    - role: "Producer"
       name: "Milton Shubert"
       person_id: "80139"
   crew: []
@@ -254,7 +272,7 @@ sources:
 
 # Swing Your Lady
 
-*Unknown · opened 18 October 1936 at the Booth Theatre (Broadway), New York*
+*Unknown · opened 18 October 1936 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -266,11 +284,12 @@ Swing Your Lady is a 1938 American country musical comedy film starring an ensem
 | --- | --- |
 | Opened | 1936-10-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 105 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -297,6 +316,7 @@ No pre-Broadway engagement recorded.
 | Referee Smith | Jack Byrne |
 | Roscoe Horn | Billie Redfield |
 | Rufe Horn | Eric Burtis |
+| Rufe Horn | Junior Eric Burtis |
 | Sadie Horn | Hope Emerson |
 | Sheriff Tude Scott | Eugene Keith |
 | Shiner Ward | Henry Norell |
@@ -309,6 +329,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -317,18 +341,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Bertram Harrison |
 | director (staging) | Bertram Harrison |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | S Syrjala |
 | scenic designer | S Syrjala |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Milton Shubert |
 | producer | Milton Shubert |
 
 ## Stage Crew
@@ -343,6 +370,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles Robinson, Kenyon Nicholson |
 | playwright | Charles Robinson |
 
 ## Box Office

@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-01-11"
   opening: "1961-01-12"
   closing: "1961-04-08"
 counts:
@@ -51,6 +51,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lynn; Naomi"
+      performer: "Carol Channing"
+      person_id: "14687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfred; Elijah"
+      performer: "Jules Munshin"
+      person_id: "60879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Les Quat' Jeudis"
+      person_id: "66607"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -67,6 +88,22 @@ people:
       role: "assistant musical director"
       name: "Sam Goldstein"
       person_id: "98087"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Hunter"
+      person_id: "94274"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Sam Goldstein"
+      person_id: "98087"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Hunter"
+      person_id: "94274"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Clare Grundman"
+      person_id: "18568"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Forrest Bonshire"
@@ -83,7 +120,32 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+  producers:
+    - role: "Producer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - role: "Producer"
+      name: "James A. Doolittle"
+      person_id: "pbp-jamesadoolittle"
+    - role: "Producer"
+      name: "Charles Lowe"
+      person_id: "pbp-charleslowe"
   crew:
     - role: "stage manager"
       name: "Ed Loessin"
@@ -92,6 +154,15 @@ people:
       name: "Frank Coletti"
       person_id: "35308"
     - role: "assistant stage manager"
+      name: "Jeff Warren"
+      person_id: "54238"
+    - role: "Production Stage Manager"
+      name: "Frank Coletti"
+      person_id: "35308"
+    - role: "Stage Manager"
+      name: "Ed Loessin"
+      person_id: "26593"
+    - role: "Assistant Stage Manager"
       name: "Jeff Warren"
       person_id: "54238"
   orchestra: []
@@ -144,7 +215,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -173,7 +244,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1961-01-12 |
-| Previewed from | — |
+| Previewed from | 1961-01-11 |
+| Previews | unknown |
 | Closed | 1961-04-08 |
 | Performances | 100 |
 | Intermissions | 1 |
@@ -190,7 +262,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "My Kind of Love" Performer | Jules Munshin |
+| Alfred; Elijah | Jules Munshin |
 | Carol's Musical Theatre | Carol Channing |
+| Lynn; Naomi | Carol Channing |
+| Performer | Les Quat' Jeudis |
 | Report from Paris | Les Quat' Jeudis |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -199,10 +274,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Clare Grundman |
+| Assistant Musical Director | Sam Goldstein |
+| Music Orchestrations | Robert Hunter |
+| Musical Director | Robert Hunter |
 | assistant musical director | Sam Goldstein |
 | lyricist | Charles Gaynor |
 | orchestrator (additional orchestrations) | Clare Grundman |
@@ -217,6 +300,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
+| Sound Design | Jack Mann |
 | costume designer | Miles White |
 | lighting designer | Peggy Clark |
 | sound designer | Jack Mann |
@@ -225,6 +312,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Paul Groll |
+| General Manager | Michael Goldreyer |
+| Press Representative | Martin Shwartz, Richard Maney |
+| Producer | Charles Lowe, James A. Doolittle, Oliver Smith |
 | company manager | Paul Groll |
 | general manager | Michael Goldreyer |
 | press representative | Martin Shwartz |
@@ -233,6 +324,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jeff Warren |
+| Production Stage Manager | Frank Coletti |
+| Stage Manager | Ed Loessin |
 | assistant stage manager | Jeff Warren |
 | production stage manager | Frank Coletti |
 | stage manager | Ed Loessin |
@@ -245,6 +339,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Sketches | Ernest Chambers |
+| Lyrics | Charles Gaynor |
+| Miss Channing's Gowns Design | Orry Kelly |
+| Music | Charles Gaynor |
+| Music Consultant | Milton Rosenstock |
+| Musical Numbers Staged | Richard D'Arcy |
+| Production Supervisor | Oliver Smith |
+| Sketches | Charles Gaynor |
+| Sketches Staged | Charles Gaynor |
 | assistant to oliver smith | Jack Brown |
 | production supervisor | Oliver Smith |
 
@@ -272,7 +375,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

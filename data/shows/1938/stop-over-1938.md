@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-01-11"
-  closing: null
+  closing: "1938-01-29"
 counts:
   previews: null
   performances: 23
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1938-01-11"
-      end: null
+      end: "1938-01-29"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Matt Scanlon"
+      performer: "AS Byron"
+      person_id: "431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Darrow"
+      performer: "Harry Cooke"
+      person_id: "43856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Farnham"
+      performer: "William Redfield"
+      person_id: "111368"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,14 +171,25 @@ people:
       role: "director (staging)"
       name: "C Worthington Miner"
       person_id: "13876"
+    - department: "direction"
+      role: "Staging"
+      name: "Worthington Miner"
+      person_id: "112130"
     - department: "design"
       role: "scenic designer"
+      name: "Norris Houghton"
+      person_id: "85540"
+    - department: "design"
+      role: "Scenic Design"
       name: "Norris Houghton"
       person_id: "85540"
   producers:
     - role: "producer"
       name: "Inc. Chase Productions"
       person_id: "17434"
+    - role: "Producer"
+      name: "Chase Productions, Inc"
+      person_id: "pbp-chaseproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -194,7 +226,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -216,7 +247,7 @@ sources:
 
 # Stop-over
 
-*Unknown · opened 11 January 1938 at the Lyceum Theatre (Broadway), New York*
+*Unknown · opened 11 January 1938 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -224,12 +255,13 @@ sources:
 | --- | --- |
 | Opened | 1938-01-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-01-29 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -239,6 +271,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Arthur Darrow | Harry Cooke |
 | Arthur Darrow | Harry M Cooke |
 | Bartley Langthorne | Sidney Blackmer |
 | Ben Farnham | Calvin Thomas |
@@ -252,8 +285,10 @@ No pre-Broadway engagement recorded.
 | Jerry Farnham | Eugene Schiel |
 | Lew Foster | James Shelburne |
 | Marie Farnham | Norma Chambers |
+| Matt Scanlon | AS Byron |
 | Matt Scanlon | Arthur Byron |
 | Mrs. Scanlon | Alice Ann Baker |
+| Peter Farnham | William Redfield |
 | Peter Farnham | Billy Redfield |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -261,6 +296,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -270,18 +309,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Worthington Miner |
 | director (staging) | C Worthington Miner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Norris Houghton |
 | scenic designer | Norris Houghton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Chase Productions, Inc |
 | producer | Inc. Chase Productions |
 
 ## Stage Crew
@@ -296,6 +338,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Matt Taylor, Sam Taylor |
 | playwright | "ii" Sam Taylor |
 
 ## Box Office
@@ -316,7 +359,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

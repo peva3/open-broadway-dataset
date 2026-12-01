@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-04-06"
   opening: "1987-05-03"
   closing: "1987-05-09"
 counts:
-  previews: null
+  previews: 31
   performances: 9
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1987-05-03"
       end: "1987-05-09"
@@ -58,7 +58,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Dancer; Paul"
+      performer: "Stephen Rowe"
+      person_id: "101391"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -78,6 +84,18 @@ people:
       role: "director"
       name: "Walton Jones"
       person_id: "109383"
+    - department: "direction"
+      role: "Director"
+      name: "Walton Jones"
+      person_id: "109383"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Michael Greif"
+      person_id: "78731"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Elbert Kuhn"
+      person_id: "28952"
     - department: "design"
       role: "special effects designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -98,6 +116,22 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Loren Sherman"
+      person_id: "68543"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jan Nebozenko"
+      person_id: "52422"
   producers:
     - role: "associate producer"
       name: "Douglas B Leeds"
@@ -108,11 +142,26 @@ people:
     - role: "producer"
       name: "Suzanne J Schwartz"
       person_id: "102347"
+    - role: "Producer"
+      name: "Suzanne J Schwartz"
+      person_id: "102347"
+    - role: "Associate Producer"
+      name: "Alison Clarkson"
+      person_id: "pbp-alisonclarkson"
+    - role: "Associate Producer"
+      name: "Douglas B Leeds"
+      person_id: "25629"
   crew:
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "stage manager"
+      name: "R Nelson Barbee"
+      person_id: "90726"
+    - role: "Production Stage Manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "Stage Manager"
       name: "R Nelson Barbee"
       person_id: "90726"
   orchestra: []
@@ -171,11 +220,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -196,19 +242,20 @@ sources:
 
 # Sleight of Hand
 
-*Original play · opened 03 May 1987 at the Cort Theatre (Broadway), New York*
+*Original play · opened 03 May 1987 at the Cort Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1987-05-03 |
-| Previewed from | — |
+| Previewed from | 1987-04-06 |
+| Previews | 31 |
 | Closed | 1987-05-09 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -228,7 +275,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer; Paul | Stephen Rowe | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -238,6 +291,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Michael Greif |
+| Director | Walton Jones |
+| Technical Director | Elbert Kuhn |
 | assistant director | Michael Greif |
 | director | Walton Jones |
 | fight director | B H Barry |
@@ -247,6 +303,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Ivey Long |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Loren Sherman |
+| Sound Design | Jan Nebozenko |
 | costume designer | William Ivey Long |
 | lighting designer | Richard Nelson |
 | scenic designer | Loren Sherman |
@@ -257,6 +317,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Alison Clarkson, Douglas B Leeds |
+| Casting | Simon &amp; Kumin Casting, Inc. |
+| Company Manager | Marshall B Purdy |
+| General Manager | Brent Peek Productions |
+| General Press Representative | Zarem Inc. |
+| Producer | Suzanne J Schwartz |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Douglas B Leeds |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -270,6 +337,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Franklin Keysar |
+| Stage Manager | R Nelson Barbee |
 | production stage manager | Franklin Keysar |
 | stage manager | R Nelson Barbee |
 
@@ -281,6 +350,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Direction | BH Barry |
+| Produced in association with | Jennifer Manocherian |
+| Production Photographer | Martha Swope and Associates |
+| Special Effects | J&amp;M Special Effects |
+| Writer | John Pielmeier |
 | playwright | John Pielmeier |
 | production assistant | Ann Harada |
 | production associate | Martin Teitel |
@@ -318,15 +392,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

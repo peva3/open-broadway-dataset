@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-09-14"
   opening: "1976-09-20"
   closing: "1976-12-05"
 counts:
-  previews: null
+  previews: 8
   performances: 88
   intermissions: 0
 runtime_minutes: null
@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Moses Gunn"
+      person_id: "81973"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,12 +94,20 @@ people:
       role: "musical director"
       name: "Fred Gripper"
       person_id: "36421"
+    - department: "music"
+      role: "Musical Director"
+      name: "Fred Gripper"
+      person_id: "36421"
     - department: "direction"
       role: "assistant to the director"
       name: "Amy Bloch"
       person_id: "4339"
     - department: "direction"
       role: "director"
+      name: "Robert Greenwald"
+      person_id: "94174"
+    - department: "direction"
+      role: "Director"
       name: "Robert Greenwald"
       person_id: "94174"
     - department: "design"
@@ -107,6 +122,18 @@ people:
       role: "costume designer"
       name: "Terence Tam Soon"
       person_id: "103429"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Harris"
+      person_id: "24263"
+    - department: "design"
+      role: "Costume Design"
+      name: "Terence Tam Soon"
+      person_id: "103429"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer (by arrangement with)"
       name: "Coretta Scott King"
@@ -120,11 +147,29 @@ people:
     - role: "associate producer"
       name: "Pat Lang"
       person_id: "86817"
+    - role: "Producer"
+      name: "Frank Von Zerneck"
+      person_id: "36052"
+    - role: "Producer"
+      name: "Mike Wise"
+      person_id: "79656"
+    - role: "Associate Producer"
+      name: "Pat Lang"
+      person_id: "86817"
+    - role: "Associate Producer"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
   crew:
     - role: "production stage manager"
       name: "David Clive"
       person_id: "21622"
     - role: "stage manager"
+      name: "Janyce Ann Wagner"
+      person_id: "53047"
+    - role: "Production Stage Manager"
+      name: "David Clive"
+      person_id: "21622"
+    - role: "Stage Manager"
       name: "Janyce Ann Wagner"
       person_id: "53047"
   orchestra: []
@@ -162,7 +207,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -189,7 +233,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1976-09-20 |
-| Previewed from | — |
+| Previewed from | 1976-09-14 |
+| Previews | 8 |
 | Closed | 1976-12-05 |
 | Performances | 88 |
 | Intermissions | 0 |
@@ -212,6 +257,7 @@ No pre-Broadway engagement recorded.
 | Singer / Actress | Ramona Brooks |
 | Singer / Actress | Sheila Ellis |
 | The Woman | Judyann Elder |
+| Unnamed role | Moses Gunn |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -219,16 +265,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Fred Gripper |
 | musical director | Fred Gripper |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Greenwald |
 | assistant to the director | Amy Bloch |
 | director | Robert Greenwald |
 
@@ -236,6 +288,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Terence Tam Soon |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Donald Harris |
 | costume designer | Terence Tam Soon |
 | lighting designer | Martin Aronstein |
 | scenic designer | Donald Harris |
@@ -244,6 +299,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Associate Producer | Pat Lang, Theatre Now, Inc. |
+| Company Manager | Ronald Bruguiere |
+| East Coast Casting | Johnson Liff Associates |
+| General Manager | James Walsh |
+| Press Representative | Carl Samrock, Michael Alpert Public Relations |
+| Producer | Frank Von Zerneck, Mike Wise |
+| West Coast Casting | Julie Von Zerneck |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Pat Lang |
 | company manager | Ronald Bruguiere |
@@ -257,6 +320,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David Clive |
+| Stage Manager | Janyce Ann Wagner |
 | production stage manager | David Clive |
 | stage manager | Janyce Ann Wagner |
 
@@ -268,6 +333,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On The Words | Martin Luther King, Jr. |
+| Book Adaptor | Josh Greenfield |
+| Conception | Robert Greenwald |
+| Photographer | Earl Robbin, Martha Swope |
+| Produced by Arrangement with | Coretta Scott King, Martin Luther King, Jr. Center for Social Change |
+| Produced in Association with | Frankie Hewitt, The Shubert Organization |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -289,7 +360,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

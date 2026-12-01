@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-03-22"
   opening: "1980-03-30"
   closing: "1982-05-16"
 counts:
-  previews: null
+  previews: 9
   performances: 887
   intermissions: 0
 runtime_minutes: null
@@ -121,12 +121,87 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "David Ackroyd"
+      person_id: "pbp-davidackroyd"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Evans"
+      person_id: "pbp-peterevans"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Steinberg"
+      person_id: "94842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James N. Stephens"
+      person_id: "pbp-jamesnstephens"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jo de Winter"
+      person_id: "pbp-jodewinter"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Edna Klein; Mrs. Norman"
+      performer: "Jill André"
+      person_id: "55363"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Linda Bove"
+      person_id: "pbp-lindabove"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Franklin"
+      performer: "Howard Brunner"
+      person_id: "47370"
+      covers: null
+      start: null
+      end: null
+    - character: "Lydia"
+      performer: "Nanci Jagielski"
+      person_id: "83402"
+      covers: null
+      start: null
+      end: null
+    - character: "Orin Dennis"
+      performer: "Richard Kendall"
+      person_id: "92873"
+      covers: null
+      start: null
+      end: null
+    - character: "James Leeds"
+      performer: "Robert Steinberg"
+      person_id: "94842"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Gordon Davidson"
+      person_id: "41263"
+    - department: "direction"
+      role: "Director"
       name: "Gordon Davidson"
       person_id: "41263"
     - department: "design"
@@ -141,6 +216,18 @@ people:
       role: "scenic designer"
       name: "Thomas A Walsh"
       person_id: "104330"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Thomas A Walsh"
+      person_id: "104330"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -154,6 +241,27 @@ people:
     - role: "associate producer"
       name: "William P Wingate"
       person_id: "111284"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Dasha Epstein"
+      person_id: "21373"
+    - role: "Producer"
+      name: "Ron Dante"
+      person_id: "95611"
+    - role: "Associate Producer"
+      name: "William P Wingate"
+      person_id: "111284"
+    - role: "Associate Producer"
+      name: "Kenneth S Brecher"
+      person_id: "63438"
+    - role: "Original Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
   crew:
     - role: "stage manager"
       name: "Jonathan Barlow Lee"
@@ -164,8 +272,27 @@ people:
     - role: "assistant stage manager"
       name: "Richard Kendall"
       person_id: "92873"
+    - role: "Production Stage Manager"
+      name: "Mark Wright"
+      person_id: "74847"
+    - role: "Stage Manager"
+      name: "Jonathan Barlow Lee"
+      person_id: "59095"
+    - role: "Assistant Stage Manager"
+      name: "Richard Kendall"
+      person_id: "92873"
+    - role: "Production Stage Manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "Stage Manager"
+      name: "Judith Binus"
+      person_id: "60673"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Elizabeth Quinn"
+      person_id: "pbp-elizabethquinn"
+      character: "Sarah Norman"
 box_office:
   source: null
   first_week: null
@@ -255,11 +382,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -296,7 +420,8 @@ Children of a Lesser God is a play by Mark Medoff, focusing on the conflicted pr
 | Field | Value |
 | --- | --- |
 | Opened | 1980-03-30 |
-| Previewed from | — |
+| Previewed from | 1980-03-22 |
+| Previews | 9 |
 | Closed | 1982-05-16 |
 | Performances | 887 |
 | Intermissions | 0 |
@@ -325,12 +450,30 @@ No pre-Broadway engagement recorded.
 | Orin Dennis | Richard Kendall |
 | Sarah Norman | A Linda Bove |
 | Sarah Norman | Phyllis Frelich |
+| Unnamed role | Robert Steinberg |
+| Unnamed role | David Ackroyd |
+| Unnamed role | James N. Stephens |
+| Unnamed role | Jo de Winter |
+| Unnamed role | Peter Evans |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Edna Klein; Mrs. Norman | Jill André | Understudy/Swing |
+| James Leeds | Robert Steinberg | Understudy/Swing |
+| Lydia | Nanci Jagielski | Understudy/Swing |
+| Mr. Franklin | Howard Brunner | Understudy/Swing |
+| Orin Dennis | Richard Kendall | Understudy/Swing |
+| Understudy | Linda Bove | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Sarah Norman | Elizabeth Quinn | Replacement Performer |
 
 ## Music
 
@@ -340,12 +483,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gordon Davidson |
 | director | Gordon Davidson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Thomas A Walsh |
 | costume designer | Nancy Potts |
 | lighting designer | Tharon Musser |
 | scenic designer | Thomas A Walsh |
@@ -354,6 +501,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Fred Golden |
+| Associate Producer | Kenneth S Brecher, William P Wingate |
+| Company Manager | Lilli Afan |
+| General Manager | Jose Véga |
+| Original Producer | Center Theatre Group |
+| Press Associate | Bruce Cohen, Jim Baldassare, Leslie Anderson |
+| Press Representative | Bill Evans, Howard Atlee |
+| Producer | Dasha Epstein, Emanuel Azenberg, Ron Dante, The Shubert Organization |
+| Special Casting | Barry Moss, Julie Hughes, TNI Casting |
 | advertising | Ash  LeDonne |
 | assistant to the producer | Leslie Butler |
 | associate producer | William P Wingate |
@@ -368,6 +524,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Richard Kendall |
+| Production Stage Manager | Frank Marino, Mark Wright |
+| Stage Manager | Jonathan Barlow Lee, Judith Binus |
 | assistant stage manager | Richard Kendall |
 | production stage manager | Mark Wright |
 | stage manager | Jonathan Barlow Lee |
@@ -380,6 +539,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Sign Language Consultant | Lou Fant |
+| Technical Supervisor | Arthur P Siccardi |
+| Writer | Mark Medoff |
 | assistant to mr. davidson | April Webster |
 | assistant to mr. musser | Curt Ostermann |
 | assistant to ms. potts | Kenneth M Yount |
@@ -415,15 +578,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

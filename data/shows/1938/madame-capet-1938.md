@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-10-25"
-  closing: null
+  closing: "1938-10-29"
 counts:
   previews: null
   performances: 7
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1938-10-25"
-      end: null
+      end: "1938-10-29"
       note: null
   pre_broadway:
     flagged: false
@@ -275,6 +275,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marie Antoinette"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron de Besenval; Fouquier-Tinville"
+      performer: "George Baxter"
+      person_id: "38355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chauveau-Lagarde; Count de Vaudreuil"
+      performer: "Staats Cotsworth"
+      person_id: "100737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Elizabeth"
+      performer: "Marion Evensen"
+      person_id: "74039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Deputy; Another Guard; Guard"
+      performer: "W J Hackett"
+      person_id: "108492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Court Lady; Madame Brunier"
+      performer: "Merle Maddern"
+      person_id: "78269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reine Millot; The Duchesse de Polignac"
+      performer: "Mary Michael"
+      person_id: "76114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Priest; Count de la Marck"
+      performer: "Bram Nossen"
+      person_id: "12631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonard"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fabricus; Guard; Sanson, The Executioner"
+      performer: "William Webb Sanders"
+      person_id: "111690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count de la Tour du Pin; Joseph II, Emperor of Austria"
+      performer: "Frederic Tozere"
+      person_id: "36840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Bailiff; Another Guard; Lackey"
+      performer: "Harvey Welch"
+      person_id: "44607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Augeard; Guard"
+      performer: "Nelson Welch"
+      person_id: "84407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bault"
+      performer: "Craig Williams"
+      person_id: "pbp-craigwilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -287,6 +385,10 @@ people:
       role: "director (staging)"
       name: "José Ruben"
       person_id: "60423"
+    - department: "direction"
+      role: "Staging"
+      name: "José Ruben"
+      person_id: "60423"
     - department: "design"
       role: "costume designer"
       name: "Helene Pons"
@@ -295,7 +397,18 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+  producers:
+    - role: "Producer"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
   crew:
     - role: "assistant stage manager"
       name: "Harvey Welch"
@@ -303,6 +416,18 @@ people:
     - role: "stage manager"
       name: "Whitfield Cook"
       person_id: "109794"
+    - role: "Stage Manager"
+      name: "Whitfield Cook"
+      person_id: "109794"
+    - role: "Assistant Stage Manager"
+      name: "Julia Dorn"
+      person_id: "60937"
+    - role: "Assistant Stage Manager"
+      name: "Fred Sears"
+      person_id: "36632"
+    - role: "Assistant Stage Manager"
+      name: "Harvey Welch"
+      person_id: "44607"
   orchestra: []
   replacements: []
 box_office:
@@ -338,7 +463,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -359,7 +483,7 @@ sources:
 
 # Madame Capet
 
-*Original play · opened 25 October 1938 at the Cort Theatre (Broadway), New York*
+*Original play · opened 25 October 1938 at the Cort Theatre, New York*
 
 ## Run
 
@@ -367,12 +491,13 @@ sources:
 | --- | --- |
 | Opened | 1938-10-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-10-29 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -385,17 +510,27 @@ No pre-Broadway engagement recorded.
 | A Bailiff | Fred Sears |
 | A Court Lady | Elizabeth Dewing |
 | A Market Woman | Elizabeth Murray |
+| A Priest; Count de la Marck | Bram Nossen |
 | A Third Court Lady | Phyllis Holden |
+| Another Bailiff; Another Guard; Lackey | Harvey Welch |
+| Another Court Lady; Madame Brunier | Merle Maddern |
 | Another Deputy | W J Hackett |
+| Another Deputy; Another Guard; Guard | W J Hackett |
 | Another Guard | Harvey Welch |
 | Another Lackey | Fred Rendulic |
 | Another Market Woman | Diane de Brett |
+| Augeard; Guard | Nelson Welch |
+| Baron de Besenval; Fouquier-Tinville | George Baxter |
 | Bault | "ii" Craig Williams |
+| Bault | Craig Williams |
+| Chauveau-Lagarde; Count de Vaudreuil | Staats Cotsworth |
 | Count Axel de Fersen | William Post |
 | Count de la Marck | Bram Nossen |
 | Count de la Tour du Pin | Frederic Tozere |
+| Count de la Tour du Pin; Joseph II, Emperor of Austria | Frederic Tozere |
 | Count de Mercy | Harold Gould |
 | Count de Vaudreuil | Staats Cotsworth |
+| Fabricus; Guard; Sanson, The Executioner | William Webb Sanders |
 | Fanette | Barbara C Brown |
 | Fouquier-Tinville | George Baxter |
 | Guard | William Webb Sanders |
@@ -403,12 +538,16 @@ No pre-Broadway engagement recorded.
 | Herman | José Ruben |
 | Lamorliere | Earle Mitchell |
 | Leonard | Le Roi Operti |
+| Leonard | LeRoi Operti |
 | Madame Brunier | Merle Maddern |
 | Madame de Misery | Alice John |
+| Madame Elizabeth | Marion Evensen |
 | Madame Elizabeth | Marion Evenson |
 | Marie Antoinette | Eva Le Gallienne |
+| Marie Antoinette | Eva LeGallienne |
 | Marie-Therese | Charita Bauer |
 | Mirabeau | George Coulouris |
+| Reine Millot; The Duchesse de Polignac | Mary Michael |
 | Rosalie | Anne Baxter |
 | Rose Bertin | Blanche Ring |
 | Simon | Louis Veda Quince |
@@ -424,6 +563,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -434,12 +577,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | José Ruben |
 | director (staging) | José Ruben |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Scenic Design | Watson Barratt |
 | costume designer | Helene Pons |
 | scenic designer | Watson Barratt |
 
@@ -447,6 +593,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Saul Abraham |
+| Press Representative | Leo Freedman |
+| Producer | Eddie Dowling |
 | general manager | Saul Abraham |
 | press representative | Leo Freedman |
 
@@ -454,6 +603,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Fred Sears, Harvey Welch, Julia Dorn |
+| Stage Manager | Whitfield Cook |
 | assistant stage manager | Harvey Welch |
 | stage manager | Whitfield Cook |
 
@@ -465,6 +616,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | George Middleton |
+| From the French of | Marcelle Maurette |
+| Music Arrangements | Lehman Engel |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -485,7 +639,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

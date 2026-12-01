@@ -129,14 +129,28 @@ people:
       role: "director (staging)"
       name: "Alexander Kirkland"
       person_id: "2649"
+    - department: "direction"
+      role: "Staging"
+      name: "Alexander Kirkland"
+      person_id: "2649"
     - department: "design"
       role: "scenic designer"
       name: "Sam Leve"
       person_id: "98138"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
   producers:
     - role: "producer"
       name: "Jesse Long"
       person_id: "55119"
+    - role: "Producer"
+      name: "Jesse Long"
+      person_id: "55119"
+    - role: "Producer"
+      name: "Edward S. Hart"
+      person_id: "pbp-edwardshart"
   crew: []
   orchestra: []
   replacements: []
@@ -202,6 +216,7 @@ sources:
 | --- | --- |
 | Opened | 1946-11-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-11-30 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -237,6 +252,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -245,18 +264,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alexander Kirkland |
 | director (staging) | Alexander Kirkland |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Samuel Leve |
 | scenic designer | Sam Leve |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Edward S. Hart, Jesse Long |
 | producer | Jesse Long |
 
 ## Stage Crew
@@ -271,6 +293,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henry R Misrock |
 | playwright | Henry R Misrock |
 
 ## Box Office

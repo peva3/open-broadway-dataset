@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1944-01-12"
       end: "1944-01-23"
@@ -198,12 +198,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Reynolds"
+      performer: "Thomas Hoier"
+      person_id: "104534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pinky Kennedy"
+      performer: "Thomas McElhany"
+      person_id: "104638"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jack Kirkland"
+      person_id: "50385"
+    - department: "direction"
+      role: "Director"
       name: "Jack Kirkland"
       person_id: "50385"
     - department: "design"
@@ -214,10 +232,24 @@ people:
       role: "costume designer"
       name: "Kermit Love"
       person_id: "63555"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph B Platt"
+      person_id: "59400"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kermit Love"
+      person_id: "63555"
   producers:
     - role: "producer"
       name: "Katharine Brown"
       person_id: "62153"
+    - role: "Producer"
+      name: "Katharine Brown"
+      person_id: "62153"
+    - role: "Producer"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
   crew: []
   orchestra: []
   replacements: []
@@ -275,7 +307,7 @@ sources:
 
 # Suds in Your Eye
 
-*Original play · opened 12 January 1944 at the Cort Theatre (Broadway), New York*
+*Original play · opened 12 January 1944 at the Cort Theatre, New York*
 
 ## Run
 
@@ -283,11 +315,12 @@ sources:
 | --- | --- |
 | Opened | 1944-01-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-01-23 |
 | Performances | 37 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -311,6 +344,7 @@ No pre-Broadway engagement recorded.
 | Miss Tinkham | Brenda Forbes |
 | Moe | Loy Nilson |
 | Mr. Fitzgerald | John Adair |
+| Mr. Reynolds | Thomas Hoier |
 | Mr. Reynolds | Tom Hoier |
 | Mr. Wilson | Robert Rhodes |
 | Mrs. Feeley | Jane Darwell |
@@ -319,6 +353,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Miller | Cynthia Latham |
 | Mrs. Rasmussen | Kasia Orgazewski |
 | Mrs. Rasmussen's Daughter | Wanda Sponder |
+| Pinky Kennedy | Thomas McElhany |
 | Pinky Kennedy | Tom McElhany |
 | Policeman | Herbert James |
 | Shipyard Worker | Bruno Wick |
@@ -329,6 +364,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -337,12 +376,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jack Kirkland |
 | director | Jack Kirkland |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kermit Love |
+| Scenic Design | Joseph B Platt |
 | costume designer | Kermit Love |
 | scenic designer | Joseph B Platt |
 
@@ -350,6 +392,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John H. Del Bondio, Katharine Brown |
 | producer | Katharine Brown |
 
 ## Stage Crew
@@ -364,6 +407,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Mary Lesswell |
+| Writer | Jack Kirkland |
 | playwright | Jack Kirkland |
 
 ## Box Office

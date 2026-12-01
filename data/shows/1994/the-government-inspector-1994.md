@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-12-23"
   opening: "1994-01-06"
   closing: "1994-02-06"
 counts:
-  previews: null
+  previews: 16
   performances: 37
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1994-01-06"
       end: "1994-02-06"
@@ -268,12 +268,164 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bobchinsky"
+      performer: "Jeffrey Alan Chandler"
+      person_id: "54267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nastinka; The Sergeant's Widow"
+      performer: "Andi Davis"
+      person_id: "4509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Korobkin's Wife; The Locksmith's Wife"
+      performer: "Annette Helde"
+      person_id: "5975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lyulyukov"
+      performer: "Rick Holmes"
+      person_id: "93331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waiter; Chernyayev"
+      performer: "Tom Lacy"
+      person_id: "105475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Gendarme; Dherzimorda"
+      performer: "Jerry Lanning"
+      person_id: "54962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Khristian Gibner; Rastakovsky"
+      performer: "Leo Leyden"
+      person_id: "66104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Police Inspector"
+      performer: "Rod McLachlan"
+      person_id: "95265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Svistunov"
+      performer: "Mark Niebuhr"
+      person_id: "74750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Pugovitizin"
+      performer: "Alec Phoenix"
+      person_id: "2396"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Marya"
+      performer: "Andi Davis"
+      person_id: "4509"
+      covers: null
+      start: null
+      end: null
+    - character: "Nastinka; The Locksmith's Wife; The Sergeant's Widow"
+      performer: "Elizabeth Heflin"
+      person_id: "29601"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna"
+      performer: "Annette Helde"
+      person_id: "5975"
+      covers: null
+      start: null
+      end: null
+    - character: "Artemy Zemlyanika; Luka Khlopov"
+      performer: "Rick Holmes"
+      person_id: "93331"
+      covers: null
+      start: null
+      end: null
+    - character: "Anton Skvoznik-Dmuchanovsky; Khristian Gibner; Rastakovsky"
+      performer: "Martin Kildare"
+      person_id: "75289"
+      covers: null
+      start: null
+      end: null
+    - character: "Abdulin; Ammos Lyapkin-Tyapkin"
+      performer: "Tim MacDonald"
+      person_id: "104966"
+      covers: null
+      start: null
+      end: null
+    - character: "Panteleyeva"
+      performer: "Jesse L Martin"
+      person_id: "55114"
+      covers: null
+      start: null
+      end: null
+    - character: "A Gendarme; Dherzimorda; Stepan Korobkin"
+      performer: "Rod McLachlan"
+      person_id: "95265"
+      covers: null
+      start: null
+      end: null
+    - character: "Chernyayev; Dobchinsky"
+      performer: "Mark Niebuhr"
+      person_id: "74750"
+      covers: null
+      start: null
+      end: null
+    - character: "A Waiter; Bobchinsky"
+      performer: "Alec Phoenix"
+      person_id: "2396"
+      covers: null
+      start: null
+      end: null
+    - character: "Lyulyukov; Mishka; Osip; The Police Inspector"
+      performer: "Blake Robison"
+      person_id: "11717"
+      covers: null
+      start: null
+      end: null
+    - character: "Ivan Shpekin; Pugovitizin; Svistunov"
+      performer: "Kevin Shinick"
+      person_id: "63716"
+      covers: null
+      start: null
+      end: null
+    - character: "Ivan Khlestakov"
+      performer: "Michael Stuhlbarg"
+      person_id: "79217"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Stanley Silverman"
+      person_id: "100953"
+    - department: "music"
+      role: "Incidental Music"
       name: "Stanley Silverman"
       person_id: "100953"
     - department: "direction"
@@ -288,6 +440,22 @@ people:
       role: "technical director"
       name: "T Kevin Fisher"
       person_id: "102810"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Marc Vietor"
+      person_id: "pbp-marcvietor"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Langham"
+      person_id: "78877"
+    - department: "direction"
+      role: "Technical Director"
+      name: "T Kevin Fisher"
+      person_id: "102810"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Fred Walker"
+      person_id: "36696"
     - department: "design"
       role: "sound designer"
       name: "Dan Moses Schreier"
@@ -304,11 +472,33 @@ people:
       role: "lighting designer"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas Stein"
+      person_id: "25750"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lewis Brown"
+      person_id: "67000"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "executive producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "Producer"
+      name: "National Actors Theatre"
+      person_id: "pbp-nationalactorstheatre"
+    - role: "Executive Producer"
       name: "Manny Kladitis"
       person_id: "71881"
   crew:
@@ -318,6 +508,18 @@ people:
     - role: "production manager"
       name: "Rhys Williams"
       person_id: "92400"
+    - role: "Production Manager"
+      name: "Technical Theater Services, Ltd."
+      person_id: "pbp-technicaltheaterservicesltd"
+    - role: "Production Manager"
+      name: "John H. Paull, III"
+      person_id: "pbp-johnhpaulliii"
+    - role: "Production Manager"
+      name: "Rhys Williams"
+      person_id: "92400"
+    - role: "Production Stage Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
   orchestra: []
   replacements: []
 box_office:
@@ -349,11 +551,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -376,7 +575,7 @@ sources:
 
 # The Government Inspector
 
-*Revival play · opened 06 January 1994 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 06 January 1994 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -388,12 +587,13 @@ The dream-like scenes of the play, often mirroring each other, whirl in the endl
 | Field | Value |
 | --- | --- |
 | Opened | 1994-01-06 |
-| Previewed from | — |
+| Previewed from | 1993-12-23 |
+| Previews | 16 |
 | Closed | 1994-02-06 |
 | Performances | 37 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -405,12 +605,15 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Gendarme | Jerry Lanning |
+| A Gendarme; Dherzimorda | Jerry Lanning |
+| A Waiter; Chernyayev | Tom Lacy |
 | Abdulin | Jesse L Martin |
 | Ammos Lyapkin-Tyapkin | Jack Ryland |
 | Anna | Lainie Kazan |
 | Anton Skvoznik-Dmuchanovsky | Peter Michael Goetz |
 | Artemy Zemlyanika | Michael Lombard |
 | Avdotya | Elizabeth Heflin |
+| Bobchinsky | Jeffrey Alan Chandler |
 | Bobchinsky | Jefrey Alan Chandler |
 | Chernyayev | Tom Lacy |
 | Dobchinsky | Derek Smith |
@@ -426,14 +629,21 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mark Niebuhr |
 | Ensemble | Martin Kildare |
 | Ensemble | Rod McLachlan |
+| Ensemble; Khristian Gibner; Rastakovsky | Leo Leyden |
+| Ensemble; Pugovitizin | Alec Phoenix |
+| Ensemble; Svistunov | Mark Niebuhr |
+| Ensemble; The Police Inspector | Rod McLachlan |
 | Ivan Khlestakov | Tony Randall |
 | Ivan Shpekin | Michael Stuhlbarg |
 | Khristian Gibner | Leo Leyden |
 | Korobkin's Wife | Annette Helde |
+| Korobkin's Wife; The Locksmith's Wife | Annette Helde |
 | Luka Khlopov | Nicholas Kepros |
 | Lyulyukov | Richard Holmes |
+| Lyulyukov | Rick Holmes |
 | Marya | Nancy Hower |
 | Mishka | Kevin Shinick |
+| Nastinka; The Sergeant's Widow | Andi Davis |
 | Osip | David Patrick Kelly |
 | Panteleyeva | Tim MacDonald |
 | Stepan Korobkin | Herb Foster |
@@ -443,18 +653,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Gendarme; Dherzimorda; Stepan Korobkin | Rod McLachlan | Understudy/Swing |
+| A Waiter; Bobchinsky | Alec Phoenix | Understudy/Swing |
+| Abdulin; Ammos Lyapkin-Tyapkin | Tim MacDonald | Understudy/Swing |
+| Anna | Annette Helde | Understudy/Swing |
+| Anton Skvoznik-Dmuchanovsky; Khristian Gibner; Rastakovsky | Martin Kildare | Understudy/Swing |
+| Artemy Zemlyanika; Luka Khlopov | Rick Holmes | Understudy/Swing |
+| Chernyayev; Dobchinsky | Mark Niebuhr | Understudy/Swing |
+| Ivan Khlestakov | Michael Stuhlbarg | Understudy/Swing |
+| Ivan Shpekin; Pugovitizin; Svistunov | Kevin Shinick | Understudy/Swing |
+| Lyulyukov; Mishka; Osip; The Police Inspector | Blake Robison | Understudy/Swing |
+| Marya | Andi Davis | Understudy/Swing |
+| Nastinka; The Locksmith's Wife; The Sergeant's Widow | Elizabeth Heflin | Understudy/Swing |
+| Panteleyeva | Jesse L Martin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Stanley Silverman |
 | composer (incidental music) | Stanley Silverman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Marc Vietor |
+| Director | Michael Langham |
+| Managing Director | Fred Walker |
+| Technical Director | T Kevin Fisher |
 | assistant director | Mark Vietor |
 | director | Michael Langham |
 | technical director | T Kevin Fisher |
@@ -463,6 +696,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lewis Brown |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Douglas Stein |
+| Sound Design | Dan Moses Schreier |
 | costume designer | Lewis Brown |
 | lighting designer | Richard Nelson |
 | scenic designer | Douglas Stein |
@@ -472,6 +709,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Elizabeth R Woodman |
+| Company Manager | Brig Berney |
+| Executive Producer | Manny Kladitis |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR |
+| Producer | National Actors Theatre |
 | casting | Elizabeth R Woodman |
 | company manager | Brig Berney |
 | executive producer | Manny Kladitis |
@@ -483,6 +726,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | John H. Paull, III, Rhys Williams, Technical Theater Services, Ltd. |
+| Production Stage Manager | Michael Ritchie |
 | production manager | Rhys Williams |
 | production stage manager | Michael Ritchie |
 
@@ -494,6 +739,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted | Adrian Mitchell |
+| American Version | Marc Vietor |
+| Artistic Advisor | Michael Langham |
+| Founder and Artistic Advisor | Tony Randall |
+| Production Supervisor | Suzanne Prueter |
+| Writer | Nikolai Vassilievitch Gogol |
 | playwright | Nikolai Vassilievitch Gogol |
 | production supervisor | Suzanne Prueter |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -523,15 +774,13 @@ While the cronies continue arguing, a message arrives from the real Government I
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

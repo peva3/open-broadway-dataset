@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyric Theatre (Broadway)"
+    - name: "Lyric Theatre"
       city: "New York"
       start: "1927-07-18"
       end: "1927-08-13"
@@ -205,6 +205,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Denise"
+      performer: "Marjorie Peterson"
+      person_id: "pbp-marjoriepeterson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Clerk; Gendarme"
+      performer: "Eddie Russell"
+      person_id: "26811"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -221,6 +235,10 @@ people:
       role: "composer"
       name: "Winthrop Cortelyou"
       person_id: "112052"
+    - department: "music"
+      role: "Musical Director"
+      name: "Alfred Newman"
+      person_id: "3020"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Elsner"
@@ -229,6 +247,14 @@ people:
       role: "choreographer"
       name: "M Senia Gluck"
       person_id: "70813"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Elsner"
+      person_id: "27846"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gluck Sandor"
+      person_id: "41175"
     - department: "design"
       role: "scenic designer"
       name: "August Vimnera Studios"
@@ -237,8 +263,19 @@ people:
       role: "costume designer"
       name: "Robert Stevenson"
       person_id: "94848"
+    - department: "design"
+      role: "Scenic Design"
+      name: "August Vimnera Studios"
+      person_id: "7677"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Stevenson"
+      person_id: "94848"
   producers:
     - role: "producer"
+      name: "J J Levinson"
+      person_id: "49541"
+    - role: "Producer"
       name: "J J Levinson"
       person_id: "49541"
   crew: []
@@ -298,7 +335,7 @@ sources:
 
 # Kiss Me!
 
-*Original musical · opened 18 July 1927 at the Lyric Theatre (Broadway), New York*
+*Original musical · opened 18 July 1927 at the Lyric Theatre, New York*
 
 ## Run
 
@@ -306,11 +343,12 @@ sources:
 | --- | --- |
 | Opened | 1927-07-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-08-13 |
 | Performances | 28 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyric Theatre (Broadway), New York |
+| Broadway theatre | Lyric Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -322,8 +360,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Clerk | Eddie Russell |
+| A Clerk; Gendarme | Eddie Russell |
 | Billings | William Sellery |
 | Denise | Julianne Boyd |
+| Denise | Marjorie Peterson |
 | Doris Durant Dodo | Desiree Ellinger |
 | Ensemble | Betty Andrews |
 | Ensemble | Ursula Murray |
@@ -353,10 +393,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Alfred Newman |
 | composer | Winthrop Cortelyou |
 | lyricist | Derick Wulff |
 | musical director | Alfred Newman |
@@ -365,6 +410,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Gluck Sandor |
+| Staging | Edward Elsner |
 | choreographer | M Senia Gluck |
 | director (staging) | Edward Elsner |
 
@@ -372,6 +419,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Stevenson |
+| Scenic Design | August Vimnera Studios |
 | costume designer | Robert Stevenson |
 | scenic designer | August Vimnera Studios |
 
@@ -379,6 +428,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | J J Levinson |
 | producer | J J Levinson |
 
 ## Stage Crew
@@ -391,7 +441,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Based on a Farce By | Richard Kessler |
+| Book | Derick Wulff, Max Simon |
+| Lyrics | Derick Wulff |
+| Music | Winthrop Cortelyou |
 
 ## Box Office
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-06-16"
   opening: "2008-06-26"
   closing: "2008-08-24"
 counts:
-  previews: null
+  previews: 10
   performances: 70
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "2008-06-26"
       end: "2008-08-24"
@@ -226,6 +226,111 @@ people:
       start: null
       end: null
       note: null
+    - character: "Aerial Bird; Contorting Lizard"
+      performer: "Uranmandakh Amarsanaa"
+      person_id: "106448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bee; Ensemble"
+      performer: "Lauren Diblasi"
+      person_id: "65065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bee; Ensemble"
+      performer: "Iryna Dmytruk"
+      person_id: "48846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Balancing Giraffe; Snake Roller"
+      performer: "Vladimir Dovgan"
+      person_id: "108260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Unicorn"
+      performer: "Judah Frank"
+      person_id: "60642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aerial Bird; Contorting Lizard"
+      performer: "Buyankhishig Ganbaatar"
+      person_id: "13612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aerial Bird; Contorting Lizard"
+      performer: "Erdenesuvd Ganbaatar"
+      person_id: "31091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Percushroomist"
+      performer: "Lee Miller"
+      person_id: "65676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aerial Bird; Contorting Lizard"
+      performer: "Odgerel Oyunbaatar"
+      person_id: "85676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butterflyer; Jungle King"
+      performer: "Sergey Parshin"
+      person_id: "99312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jungle King"
+      performer: "Pavel Pozdnyakov"
+      person_id: "88334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butterflyer; Ensemble"
+      performer: "Naomi Sampson"
+      person_id: "83686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emu; Ensemble"
+      performer: "Konstantin Serov"
+      person_id: "64101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jungle King; Monkey Manipulator"
+      performer: "Serguei Slavski"
+      person_id: "99321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jungle King; Monkey Manipulator"
+      performer: "Alexander Tolstikov"
+      person_id: "2715"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -244,6 +349,14 @@ people:
       person_id: "84124"
     - department: "direction"
       role: "choreographer"
+      name: "Tara Jeanne Vallee"
+      person_id: "103081"
+    - department: "direction"
+      role: "Director"
+      name: "Neil Goldberg"
+      person_id: "84124"
+    - department: "direction"
+      role: "Choreographer"
       name: "Tara Jeanne Vallee"
       person_id: "103081"
     - department: "design"
@@ -274,6 +387,30 @@ people:
       role: "animal sculpture designer"
       name: "William Olson"
       person_id: "111268"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jon Craine"
+      person_id: "59018"
+    - department: "design"
+      role: "Costume Design"
+      name: "Cirque Productions"
+      person_id: "pbp-cirqueproductions"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lenora Taylor"
+      person_id: "65996"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santiago Rojo"
+      person_id: "pbp-santiagorojo"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kate Johnston"
+      person_id: "62058"
+    - department: "design"
+      role: "Sound Design"
+      name: "Craig Cassidy"
+      person_id: "19959"
   producers:
     - role: "producer"
       name: "A+ Theatricals"
@@ -281,11 +418,53 @@ people:
     - role: "executive producer"
       name: "Allan Williams"
       person_id: "3730"
+    - role: "Producer"
+      name: "Cirque Productions"
+      person_id: "pbp-cirqueproductions"
+    - role: "Executive Producer"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "Executive Producer"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Executive Producer"
+      name: "James Geisler"
+      person_id: "pbp-jamesgeisler"
+    - role: "Producer"
+      name: "A+ Theatricals"
+      person_id: "100"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Adam Troy Epstein"
+      person_id: "pbp-adamtroyepstein"
+    - role: "Producer"
+      name: "Fox Associates"
+      person_id: "pbp-foxassociates"
+    - role: "Producer"
+      name: "NewSpace Entertainment"
+      person_id: "pbp-newspaceentertainment"
+    - role: "Producer"
+      name: "Al Nocciolino"
+      person_id: "1648"
+    - role: "Producer"
+      name: "Providence Performing Arts Center"
+      person_id: "pbp-providenceperformingartscenter"
+    - role: "Producer"
+      name: "Theatre League"
+      person_id: "pbp-theatreleague"
   crew:
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
     - role: "stage manager"
+      name: "Tricia Toliver"
+      person_id: "106167"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Stage Manager"
       name: "Tricia Toliver"
       person_id: "106167"
   orchestra: []
@@ -372,7 +551,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -394,19 +572,20 @@ sources:
 
 # Cirque Dreams
 
-*Original other · opened 26 June 2008 at the Broadway Theatre (Broadway), New York*
+*Original other · opened 26 June 2008 at the Broadway Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2008-06-26 |
-| Previewed from | — |
+| Previewed from | 2008-06-16 |
+| Previews | 10 |
 | Closed | 2008-08-24 |
 | Performances | 70 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -419,25 +598,40 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Adventurer | Marcello Balestracci |
 | Aerial Bird | Buyankhishig Ganbaatar |
+| Aerial Bird; Contorting Lizard | Uranmandakh Amarsanaa |
+| Aerial Bird; Contorting Lizard | Buyankhishig Ganbaatar |
+| Aerial Bird; Contorting Lizard | Erdenesuvd Ganbaatar |
+| Aerial Bird; Contorting Lizard | Odgerel Oyunbaatar |
 | Balancing Giraffe | Vladimir Dovgan |
 | Balancing Giraffe | Anatoliy Yeniy |
+| Balancing Giraffe; Snake Roller | Vladimir Dovgan |
 | Bee | Lauren Diblasi |
+| Bee; Ensemble | Iryna Dmytruk |
+| Bee; Ensemble | Lauren Diblasi |
 | Blackbird Hairialist | Stefka Iordanova |
 | Butterflyer | Sergey Parshin |
+| Butterflyer; Ensemble | Naomi Sampson |
+| Butterflyer; Jungle King | Sergey Parshin |
 | Contorting Lizard | Uranmandakh Amarsanaa |
 | Contorting Lizard | Erdenesuvd Ganbaatar |
 | Contorting Lizard | Odgerel Oyunbaatar |
 | Emu | Konstantin Serov |
+| Emu; Ensemble | Konstantin Serov |
 | Ensemble | Iryna Dmytruk |
 | Ensemble | Naomi Sampson |
+| Ensemble; Jungle King | Pavel Pozdnyakov |
+| Ensemble; Unicorn | Judah Frank |
 | Frog Juggler | Ruslan Dmytruk |
 | Jungle King | Pavel Pozdnyakov |
 | Jungle King | Serguei Slavski |
+| Jungle King; Monkey Manipulator | Alexander Tolstikov |
+| Jungle King; Monkey Manipulator | Serguei Slavski |
 | Jungleboy | Zachary Carroll |
 | Jungleboy | Glenn Rogers |
 | Monkey Foot Manipulator | Nataliya Egorova |
 | Monkey Manipulator | Alexander Tolstikov |
 | Mother Nature | Jill Diane |
+| Percushroomist | Lee Miller |
 | Percushroomist | "ii" Lee Miller |
 | Soultree Violinist | Jared Burnett |
 | Trapeze Owl | Carly Sheridan |
@@ -452,6 +646,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -463,6 +661,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Tara Jeanne Vallee |
+| Director | Neil Goldberg |
 | choreographer | Tara Jeanne Vallee |
 | director | Neil Goldberg |
 
@@ -470,6 +670,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Cirque Productions, Lenora Taylor, Santiago Rojo |
+| Lighting Design | Kate Johnston |
+| Scenic Design | Jon Craine |
+| Sound Design | Craig Cassidy |
 | act designer | Iouri Klepatsky |
 | animal sculpture designer | William Olson |
 | costume designer | Lenora Taylor |
@@ -482,6 +686,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Assistant Company Manager | Jake Hirzel |
+| Company Manager | Lane Marsh |
+| Executive Producer | Alan Wasser, Allan Williams, James Geisler |
+| General Manager | Alan Wasser, Allan Williams |
+| Marketing | Type A Marketing |
+| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, The Publicity Office |
+| Producer | A+ Theatricals, Adam Troy Epstein, Al Nocciolino, Broadway+Across+America, Cirque Productions, Fox Associates, NewSpace Entertainment, Providence Performing Arts Center, Theatre League |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Lane Marsh |
 | executive producer | Allan Williams |
@@ -494,6 +706,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Juniper Street Productions |
+| Stage Manager | Tricia Toliver |
 | production manager | Juniper Street Productions |
 | stage manager | Tricia Toliver |
 
@@ -505,6 +719,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Act Design | Heather Hoffman, Iouri Klepatsky, Neil Goldberg |
+| Additional Music | Billy Paul Williams, Christopher Pati, David Scott, Keith Heffner, Lance Conque, Tony Aliperti |
+| Animal Sculpture Design | William Olson |
+| Creator | Neil Goldberg |
+| Lyrics | Jill Winters |
+| Music | Jill Winters |
+| Production Design | Betsy Herst |
 | broadcast media/tv production | Fresh Produce Productions |
 | creator | Neil Goldberg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -540,7 +761,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

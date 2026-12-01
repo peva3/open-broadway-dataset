@@ -136,8 +136,19 @@ people:
       role: "director"
       name: "Bayard Veiller"
       person_id: "8700"
+    - department: "direction"
+      role: "Director"
+      name: "Bayard Veiller"
+      person_id: "8700"
+    - department: "direction"
+      role: "Director"
+      name: "Becky Gardiner"
+      person_id: "pbp-beckygardiner"
   producers:
     - role: "producer"
+      name: "Vincent Youmans"
+      person_id: "107487"
+    - role: "Producer"
       name: "Vincent Youmans"
       person_id: "107487"
   crew: []
@@ -206,6 +217,7 @@ sources:
 | --- | --- |
 | Opened | 1929-12-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -242,6 +254,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,6 +266,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bayard Veiller, Becky Gardiner |
 | director | Bayard Veiller |
 
 ## Design
@@ -260,6 +277,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Vincent Youmans |
 | producer | Vincent Youmans |
 
 ## Stage Crew
@@ -274,6 +292,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bayard Veiller, Becky Gardiner |
 | playwright | Bayard Veiller |
 
 ## Box Office

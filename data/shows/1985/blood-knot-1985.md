@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-11-29"
   opening: "1985-12-10"
   closing: "1986-03-02"
 counts:
-  previews: null
+  previews: 13
   performances: 95
   intermissions: 0
 runtime_minutes: null
@@ -58,12 +58,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Zachariah"
+      performer: "Paul Benjamin"
+      person_id: "87454"
+      covers: null
+      start: null
+      end: null
+    - character: "Morris"
+      performer: "David Little"
+      person_id: "21998"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Athol Fugard"
+      person_id: "7539"
+    - department: "direction"
+      role: "Director"
       name: "Athol Fugard"
       person_id: "7539"
     - department: "design"
@@ -82,6 +98,22 @@ people:
       role: "lighting designer"
       name: "William B Warfel"
       person_id: "110210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rusty Smith"
+      person_id: "97023"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William B Warfel"
+      person_id: "110210"
+    - department: "design"
+      role: "Sound Design"
+      name: "Kieran Kelly"
+      person_id: "63760"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -95,6 +127,27 @@ people:
     - role: "producer (original producer)"
       name: "Yale Repertory Theatre"
       person_id: "112215"
+    - role: "Executive Producer"
+      name: "Fremont Associates"
+      person_id: "pbp-fremontassociates"
+    - role: "Producer"
+      name: "James B Freydberg"
+      person_id: "51173"
+    - role: "Producer"
+      name: "Max Weitzenhoffer"
+      person_id: "77435"
+    - role: "Producer"
+      name: "Lucille Lortel"
+      person_id: "69913"
+    - role: "Producer"
+      name: "Estrin Rose Berman Productions"
+      person_id: "pbp-estrinrosebermanproductions"
+    - role: "Original Producer"
+      name: "Yale Repertory Theatre"
+      person_id: "112215"
+    - role: "Associate Producer"
+      name: "Christopher Hart"
+      person_id: "18088"
   crew:
     - role: "stage manager"
       name: "Chan Chandler"
@@ -102,6 +155,12 @@ people:
     - role: "production stage manager"
       name: "Neal Ann Stephens"
       person_id: "84000"
+    - role: "Production Stage Manager"
+      name: "Neal Ann Stephens"
+      person_id: "84000"
+    - role: "Stage Manager"
+      name: "Chan Chandler"
+      person_id: "15792"
   orchestra: []
   replacements: []
 box_office:
@@ -212,11 +271,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -257,7 +313,8 @@ The play was most recently performed in Johannesburg, South Africa in 2010 as pa
 | Field | Value |
 | --- | --- |
 | Opened | 1985-12-10 |
-| Previewed from | — |
+| Previewed from | 1985-11-29 |
+| Previews | 13 |
 | Closed | 1986-03-02 |
 | Performances | 95 |
 | Intermissions | 0 |
@@ -282,7 +339,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Morris | David Little | Understudy/Swing |
+| Zachariah | Paul Benjamin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -292,12 +356,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Athol Fugard |
 | director | Athol Fugard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Susan Hilferty |
+| Lighting Design | William B Warfel |
+| Scenic Design | Rusty Smith |
+| Sound Design | Kieran Kelly |
 | costume designer | Susan Hilferty |
 | lighting designer | William B Warfel |
 | scenic designer | Rusty Smith |
@@ -307,6 +376,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher &amp; Co., Jon Wilner |
+| Associate Producer | Christopher Hart |
+| Executive Producer | Fremont Associates |
+| General Manager | Dana Sherman, Fremont Associates, James B Freydberg, Maria Di Dia, Maria Productions, Inc. |
+| General Press Representative | Bill Evans &amp; Associates |
+| Original Producer | Yale Repertory Theatre |
+| Producer | Estrin Rose Berman Productions, James B Freydberg, Lucille Lortel, Max Weitzenhoffer |
 | advertising | Jon Wilner |
 | assistant company manager | Debbie Levy |
 | associate producer | Christopher Hart |
@@ -320,6 +396,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Neal Ann Stephens |
+| Stage Manager | Chan Chandler |
 | production stage manager | Neal Ann Stephens |
 | stage manager | Chan Chandler |
 
@@ -331,6 +409,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Gerry Goodstein |
+| Produced in association with | F. W. M. Producing Group |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Athol Fugard |
 | playwright | Athol Fugard |
 | production photographer | Gerry Goodstein |
 | technical supervisor | Inc. Theatrical Services |
@@ -378,13 +460,9 @@ The play ends with no real resolution. Morris and Zachariah will, apparently, re
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

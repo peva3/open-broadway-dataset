@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-04-15"
   opening: "1976-04-20"
   closing: "1976-05-09"
 counts:
-  previews: null
+  previews: 5
   performances: 23
   intermissions: 0
 runtime_minutes: null
@@ -114,12 +114,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Morris Townsend"
+      performer: "Roger Baron"
+      person_id: "95349"
+      covers: null
+      start: null
+      end: null
+    - character: "Lavinia Penniman"
+      performer: "Toni Darnay"
+      person_id: "105791"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Austin Sloper"
+      performer: "William Gibberson"
+      person_id: "110674"
+      covers: null
+      start: null
+      end: null
+    - character: "Catherine Sloper; Marian Almond"
+      performer: "Sharon Laughlin"
+      person_id: "99531"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Townsend; Coachman"
+      performer: "Joe Lorden"
+      person_id: "56387"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth Almond; Lavinia Penniman; Maria; Mrs. Montgomery"
+      performer: "Diana Matthews"
+      person_id: "23302"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "George Keathley"
+      person_id: "38957"
+    - department: "direction"
+      role: "Director"
       name: "George Keathley"
       person_id: "38957"
     - department: "design"
@@ -138,6 +178,22 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "associate producer"
       name: "Ken Morse"
@@ -145,8 +201,23 @@ people:
     - role: "producer"
       name: "Thomas C Smith"
       person_id: "104381"
+    - role: "Producer"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Producer"
+      name: "Thomas C Smith"
+      person_id: "104381"
+    - role: "Associate Producer"
+      name: "Ken Morse"
+      person_id: "63201"
+    - role: "Original Producer"
+      name: "The Kennedy Center Xerox Corporation"
+      person_id: "pbp-thekennedycenterxeroxcorporation"
   crew:
     - role: "stage manager"
+      name: "Joe Lorden"
+      person_id: "56387"
+    - role: "Stage Manager"
       name: "Joe Lorden"
       person_id: "56387"
   orchestra: []
@@ -180,11 +251,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -219,7 +287,8 @@ The Heiress premiered in Los Angeles on October 6, 1949, and was theatrically re
 | Field | Value |
 | --- | --- |
 | Opened | 1976-04-20 |
-| Previewed from | — |
+| Previewed from | 1976-04-15 |
+| Previews | 5 |
 | Closed | 1976-05-09 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -252,7 +321,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur Townsend; Coachman | Joe Lorden | Understudy/Swing |
+| Catherine Sloper; Marian Almond | Sharon Laughlin | Understudy/Swing |
+| Dr. Austin Sloper | William Gibberson | Understudy/Swing |
+| Elizabeth Almond; Lavinia Penniman; Maria; Mrs. Montgomery | Diana Matthews | Understudy/Swing |
+| Lavinia Penniman | Toni Darnay | Understudy/Swing |
+| Morris Townsend | Roger Baron | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -262,12 +342,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Keathley |
 | director | George Keathley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Hair Design | J Roy Helland |
+| Lighting Design | David F Segal |
+| Scenic Design | Oliver Smith |
 | costume designer | Ann Roth |
 | hair designer | J Roy Helland |
 | lighting designer | David F Segal |
@@ -277,6 +362,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Associate Producer | Ken Morse |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Betty Lee Hunt |
+| Original Producer | The Kennedy Center Xerox Corporation |
+| Producer | Steven Beckler, Thomas C Smith |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Ken Morse |
 | general manager | Inc. Theatre Now |
@@ -287,6 +378,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Joe Lorden |
 | stage manager | Joe Lorden |
 
 ## Orchestra
@@ -297,6 +389,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel "Washington Square" | Henry James |
+| Technical Supervisor | Mitch Miller |
+| Writer | Augustus Goetz, Ruth Goetz |
 | playwright | Ruth Goetz |
 | technical supervisor | Mitch Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -327,15 +422,13 @@ Years later, wealthy, independent, and single, Catherine still lives in the Wash
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Compte, Raoul De Vriaac"
+      performer: "AS Byron"
+      person_id: "431"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,8 +108,18 @@ people:
       role: "director"
       name: "David Burton"
       person_id: "21577"
+    - department: "direction"
+      role: "Director"
+      name: "David Burton"
+      person_id: "21577"
   producers:
     - role: "producer"
+      name: "Sidney Ross"
+      person_id: "100158"
+    - role: "Producer"
+      name: "Kenneth MacGowan"
+      person_id: "63397"
+    - role: "Producer"
       name: "Sidney Ross"
       person_id: "100158"
   crew: []
@@ -179,6 +196,7 @@ The play is set in 18th-century France and depicts the complications arising fro
 | --- | --- |
 | Opened | 1927-11-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 80 |
 | Intermissions | 0 |
@@ -201,6 +219,7 @@ No pre-Broadway engagement recorded.
 | Hubert | William Kershaw |
 | Jacques Rijar | Theodore St John |
 | Miguel | Rex O'Malley |
+| The Compte, Raoul De Vriaac | AS Byron |
 | The Compte, Raoul De Vriaac | Arthur Byron |
 | The Marquise, Eloise De Kestournel | Billie Burke |
 
@@ -210,6 +229,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +241,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Burton |
 | director | David Burton |
 
 ## Design
@@ -228,6 +252,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Kenneth MacGowan, Sidney Ross |
 | producer | Sidney Ross |
 
 ## Stage Crew
@@ -242,6 +267,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 
 ## Box Office

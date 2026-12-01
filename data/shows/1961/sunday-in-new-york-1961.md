@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-11-27"
   opening: "1961-11-27"
   closing: "1962-05-12"
 counts:
-  previews: null
+  previews: 2
   performances: 188
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1961-11-27"
       end: "1962-05-12"
@@ -72,7 +72,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Adam Taylor; Mike Mitchell"
+      performer: "Wally Strauss"
+      person_id: "108884"
+      covers: null
+      start: null
+      end: null
+    - character: "Russell Wilson"
+      performer: "Richard Roat"
+      person_id: "93089"
+      covers: null
+      start: null
+      end: null
+    - character: "Eileen Taylor"
+      performer: "Barbara Mattes"
+      person_id: "pbp-barbaramattes"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -80,6 +98,14 @@ people:
       role: "director"
       name: "Garson Kanin"
       person_id: "37660"
+    - department: "direction"
+      role: "Director"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Russell McCaig"
+      person_id: "96979"
     - department: "design"
       role: "scenic designer"
       name: "David Hays"
@@ -88,8 +114,23 @@ people:
       role: "costume designer"
       name: "Patricia Zipprodt"
       person_id: "87134"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
   producers:
     - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
       name: "David Merrick"
       person_id: "22057"
   crew:
@@ -99,6 +140,15 @@ people:
     - role: "stage manager"
       name: "Richard Roat"
       person_id: "93089"
+    - role: "Production Stage Manager"
+      name: "David M Pardoll"
+      person_id: "22017"
+    - role: "Stage Manager"
+      name: "Richard Roat"
+      person_id: "93089"
+    - role: "Stage Manager"
+      name: "Wally Strauss"
+      person_id: "108884"
   orchestra: []
   replacements: []
 box_office:
@@ -145,11 +195,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -175,7 +222,7 @@ sources:
 
 # Sunday in New York
 
-*Original play · opened 27 November 1961 at the Cort Theatre (Broadway), New York*
+*Original play · opened 27 November 1961 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -187,12 +234,13 @@ It was made into a 1963 film, Sunday in New York, starring Jane Fonda, Rod Taylo
 | Field | Value |
 | --- | --- |
 | Opened | 1961-11-27 |
-| Previewed from | — |
+| Previewed from | 1961-11-27 |
+| Previews | 2 |
 | Closed | 1962-05-12 |
 | Performances | 188 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -214,7 +262,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adam Taylor; Mike Mitchell | Wally Strauss | Understudy/Swing |
+| Eileen Taylor | Barbara Mattes | Understudy/Swing |
+| Russell Wilson | Richard Roat | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -224,12 +280,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Russell McCaig |
+| Director | Garson Kanin |
 | director | Garson Kanin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Patricia Zipprodt |
 | scenic designer | David Hays |
 
@@ -237,6 +298,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harold Kusell |
+| General Manager | Jack Schlissel |
+| Press Representative | David Powers, Harvey B Sabinson, Max Eisen |
+| Producer | David Merrick |
 | press representative | Harvey B Sabinson |
 | producer | David Merrick |
 
@@ -244,6 +309,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David M Pardoll |
+| Stage Manager | Richard Roat, Wally Strauss |
 | production stage manager | David M Pardoll |
 | stage manager | Richard Roat |
 
@@ -255,6 +322,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Norman Krasna |
 | playwright | Norman Krasna |
 
 ## Box Office
@@ -281,15 +349,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

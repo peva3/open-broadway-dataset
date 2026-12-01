@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-11-05"
   opening: "1980-11-12"
   closing: "1981-06-28"
 counts:
-  previews: null
+  previews: 8
   performances: 262
   intermissions: 0
 runtime_minutes: null
@@ -72,12 +72,22 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Leo; Oliver; Peter"
+      performer: "Jack Gilpin"
+      person_id: "50273"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "direction"
+      role: "Director"
       name: "Mike Nichols"
       person_id: "79625"
     - department: "design"
@@ -100,15 +110,47 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Murdock"
+      person_id: "22087"
+    - department: "design"
+      role: "Hair Design"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
   crew:
     - role: "production stage manager"
       name: "Nina Seely"
       person_id: "84976"
     - role: "stage manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+    - role: "Production Stage Manager"
+      name: "Nina Seely"
+      person_id: "84976"
+    - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
   orchestra: []
@@ -142,11 +184,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -180,7 +219,8 @@ Lunch Hour is a 1962 British romantic comedy drama film directed by James Hill a
 | Field | Value |
 | --- | --- |
 | Opened | 1980-11-12 |
-| Previewed from | — |
+| Previewed from | 1980-11-05 |
+| Previews | 8 |
 | Closed | 1981-06-28 |
 | Performances | 262 |
 | Intermissions | 0 |
@@ -207,7 +247,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Leo; Oliver; Peter | Jack Gilpin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -217,12 +263,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mike Nichols |
 | director | Mike Nichols |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Hair Design | Lyn Quiyou |
+| Lighting Design | Jennifer Tipton |
+| Scenic Design | Oliver Smith |
+| Sound Design | David Murdock |
 | costume designer | Ann Roth |
 | hair designer | Lyn Quiyou |
 | lighting designer | Jennifer Tipton |
@@ -233,6 +285,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Terry Fay |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Patricia Krawitz, Warren Knowlton |
+| Producer | Robert Whitehead, Roger L Stevens |
 | advertising | Ash  LeDonne |
 | casting | Terry Fay |
 | general manager | Oscar E Olesen |
@@ -244,6 +302,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Nina Seely |
+| Stage Manager | Wayne Carson |
 | production stage manager | Nina Seely |
 | stage manager | Wayne Carson |
 
@@ -255,6 +315,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Writer | Jean Kerr |
 | playwright | Jean Kerr |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -279,15 +341,13 @@ The still-suspicious hotel manageress continually interrupts the couple and, as 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

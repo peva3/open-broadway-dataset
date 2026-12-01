@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-12-13"
-  closing: null
+  closing: "1928-12-29"
 counts:
   previews: null
   performances: 20
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1928-12-13"
-      end: null
+      end: "1928-12-29"
       note: null
   pre_broadway:
     flagged: false
@@ -80,8 +80,15 @@ people:
       role: "director"
       name: "William H Gilmore"
       person_id: "110745"
+    - department: "direction"
+      role: "Director"
+      name: "W H Gilmore"
+      person_id: "108443"
   producers:
     - role: "producer"
+      name: "E Ray Goetz"
+      person_id: "26210"
+    - role: "Producer"
       name: "E Ray Goetz"
       person_id: "26210"
   crew: []
@@ -120,7 +127,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -150,12 +156,13 @@ sources:
 | --- | --- |
 | Opened | 1928-12-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-12-29 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -178,6 +185,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -186,6 +197,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | W H Gilmore |
 | director | William H Gilmore |
 
 ## Design
@@ -196,6 +208,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | E Ray Goetz |
 | producer | E Ray Goetz |
 
 ## Stage Crew
@@ -210,6 +223,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material (from the French) | Jacques Natanson |
+| Writer | E Ray Goetz |
 | playwright | E Ray Goetz |
 
 ## Box Office
@@ -230,7 +245,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

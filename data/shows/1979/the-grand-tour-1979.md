@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-12-27"
   opening: "1979-01-11"
   closing: "1979-03-04"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1979-01-11"
       end: "1979-03-04"
@@ -240,7 +240,139 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bride's Aunt; Mme. Manzoni; Mme. Vauclain"
+      performer: "Chevi Colton"
+      person_id: "17579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Marville; Mother Madeleine"
+      performer: "Travis Hudson"
+      person_id: "106102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bargeman; Ensemble; Hugo The Hungarian Hercules"
+      performer: "Kenneth Kantor"
+      person_id: "63371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cziesno; Ensemble"
+      performer: "Jack Karcher"
+      person_id: "50367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Peasant Woman; Bride's Mother; Mme. Bouffier; Sister Roland"
+      performer: "Grace Keagy"
+      person_id: "41581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bride; Ensemble"
+      performer: "Michelle Marshall"
+      person_id: "79432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commissaire of Police; Ensemble"
+      performer: "Bob Morrisey"
+      person_id: "12099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chauffeur; Ensemble; Peddler"
+      performer: "Stan Page"
+      person_id: "100800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Papa Clairon; Stiltwalker"
+      performer: "Jay Pierce"
+      person_id: "53335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claudine; Ensemble"
+      performer: "Jo Speros"
+      person_id: "55779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bride's Father"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Groom; Jeannot"
+      performer: "Mark Waldrop"
+      person_id: "74833"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "S. L. Jacobowsky"
+      performer: "Charles Abbott"
+      person_id: "15879"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing Dancer"
+      performer: "Jeff Richards"
+      person_id: "54216"
+      covers: null
+      start: null
+      end: null
+    - character: "Szabuniewicz"
+      performer: "Kenneth Kantor"
+      person_id: "63371"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Meuller"
+      performer: "Jack Karcher"
+      person_id: "50367"
+      covers: null
+      start: null
+      end: null
+    - character: "Man with Flower in His Lapel"
+      performer: "Bob Morrisey"
+      person_id: "12099"
+      covers: null
+      start: null
+      end: null
+    - character: "Marianne; Mme. Vauclain; Mother Madeleine"
+      performer: "Linda Poser"
+      person_id: "67807"
+      covers: null
+      start: null
+      end: null
+    - character: "Mme. Manzoni; Mme. Marville"
+      performer: "Theresa Rakov"
+      person_id: "104259"
+      covers: null
+      start: null
+      end: null
+    - character: "Colonel Tadeusz Boleslav Stjerbinsky"
+      performer: "Jay Stuart"
+      person_id: "53355"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -272,6 +404,30 @@ people:
       role: "musical director"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "music"
+      role: "Musical Director"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "music"
+      role: "Conductor"
+      name: "Gene Varrone"
+      person_id: "38047"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Rod Derefinko"
+      person_id: "95255"
+    - department: "music"
+      role: "Uncredited Additional Vocal Arrangements"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Donald Pippin"
+      person_id: "24351"
     - department: "direction"
       role: "choreographer"
       name: "Donald Saddler"
@@ -282,6 +438,18 @@ people:
       person_id: "39870"
     - department: "direction"
       role: "assistant choreographer"
+      name: "Mercedes Ellington"
+      person_id: "78205"
+    - department: "direction"
+      role: "Director"
+      name: "Gerald Freedman"
+      person_id: "39870"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "Mercedes Ellington"
       person_id: "78205"
     - department: "design"
@@ -300,11 +468,44 @@ people:
       role: "make-up designer"
       name: "Vincenzo Prestia"
       person_id: "107497"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair Design"
+      name: "Vincent Prestia"
+      person_id: "107458"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Vincent Prestia"
+      person_id: "107458"
   producers:
     - role: "producer (in association with)"
       name: "Carole J Shorenstein"
       person_id: "14867"
     - role: "producer"
+      name: "Diana Shumlin"
+      person_id: "23320"
+    - role: "Producer"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
       name: "Diana Shumlin"
       person_id: "23320"
   crew:
@@ -317,8 +518,28 @@ people:
     - role: "stage manager"
       name: "Richard Elkow"
       person_id: "92689"
+    - role: "Production Stage Manager"
+      name: "Mary Porter Hall"
+      person_id: "76188"
+    - role: "Stage Manager"
+      name: "Richard Elkow"
+      person_id: "92689"
+    - role: "Assistant Stage Manager"
+      name: "Marc Schlackman"
+      person_id: "72054"
+    - role: "Assistant Stage Manager"
+      name: "Debra Lyman"
+      person_id: "22736"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Lynne Charney"
+      person_id: "pbp-lynnecharney"
+      character: "Mme. Bouffier"
+    - role: "Replacement Performer"
+      name: "Roger Bigelow"
+      person_id: "95354"
+      character: "Swing Dancer"
 box_office:
   source: null
   first_week: null
@@ -393,11 +614,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -422,7 +641,7 @@ sources:
 
 # The Grand Tour
 
-*Original musical · opened 11 January 1979 at the Palace Theatre (Broadway), New York*
+*Original musical · opened 11 January 1979 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -434,12 +653,13 @@ Based on S. N. Behrman's adaptation of the 1944 play Jakobowsky und der Oberst (
 | Field | Value |
 | --- | --- |
 | Opened | 1979-01-11 |
-| Previewed from | — |
+| Previewed from | 1978-12-27 |
+| Previews | unknown |
 | Closed | 1979-03-04 |
 | Performances | 61 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -450,12 +670,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Peasant Woman; Bride's Mother; Mme. Bouffier; Sister Roland | Grace Keagy |
 | Bargeman | Kenneth Kantor |
+| Bargeman; Ensemble; Hugo The Hungarian Hercules | Kenneth Kantor |
 | Bride | Michelle Marshall |
+| Bride's Aunt; Mme. Manzoni; Mme. Vauclain | Chevi Colton |
+| Bride's Father | Gene Varrone |
+| Bride; Ensemble | Michelle Marshall |
 | Captain Meuller | George Reinholt |
+| Chauffeur; Ensemble; Peddler | Stan Page |
+| Claudine; Ensemble | Jo Speros |
 | Colonel Tadeusz Boleslav Stjerbinsky | Ron Holgate |
+| Commissaire of Police; Ensemble | Bob Morrisey |
 | Conductor | Gene Varrone |
 | Cziesno | Jack Karcher |
+| Cziesno; Ensemble | Jack Karcher |
 | Ensemble | Theresa Rakov |
 | Ensemble | Tina Paul |
 | Ensemble | Bjarne Buchtrup |
@@ -468,12 +697,15 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jo Speros |
 | Ensemble | Linda Poser |
 | Ensemble | Paul Solen |
+| Ensemble; Groom; Jeannot | Mark Waldrop |
+| Ensemble; Papa Clairon; Stiltwalker | Jay Pierce |
 | Groom | Mark Waldrop |
 | Man with Flower in His Lapel | Jay Stuart |
 | Marianne | Florence Lacey |
 | Mme. Bouffier | Grace Keagy |
 | Mme. Manzoni | Chevi Colton |
 | Mme. Marville | Travis Hudson |
+| Mme. Marville; Mother Madeleine | Travis Hudson |
 | Peddler | Stan Page |
 | S. L. Jacobowsky | Charles Abbott |
 | S. L. Jacobowsky | Joel Grey |
@@ -485,12 +717,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Meuller | Jack Karcher | Understudy/Swing |
+| Colonel Tadeusz Boleslav Stjerbinsky | Jay Stuart | Understudy/Swing |
+| Man with Flower in His Lapel | Bob Morrisey | Understudy/Swing |
+| Marianne; Mme. Vauclain; Mother Madeleine | Linda Poser | Understudy/Swing |
+| Mme. Manzoni; Mme. Marville | Theresa Rakov | Understudy/Swing |
+| S. L. Jacobowsky | Charles Abbott | Understudy/Swing |
+| Swing Dancer | Jeff Richards | Understudy/Swing |
+| Szabuniewicz | Kenneth Kantor | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mme. Bouffier | Lynne Charney | Replacement Performer |
+| Swing Dancer | Roger Bigelow | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Rod Derefinko |
+| Conductor | Gene Varrone |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | Wally Harper |
+| Uncredited Additional Vocal Arrangements | Larry Blank |
+| Vocal Arrangements | Donald Pippin |
 | assistant conductor | Rod Derefinko |
 | composer | Jerry Herman |
 | dance music arranger | Peter Howard |
@@ -503,6 +757,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Mercedes Ellington |
+| Choreographer | Donald Saddler |
+| Director | Gerald Freedman |
 | assistant choreographer | Mercedes Ellington |
 | choreographer | Donald Saddler |
 | director | Gerald Freedman |
@@ -511,6 +768,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Vincent Prestia |
+| Lighting Design | Martin Aronstein |
+| Make-Up Design | Vincent Prestia |
+| Scenic Design | Ming Cho Lee |
+| Sound Design | Jack Mann |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Martin Aronstein |
 | make-up designer | Vincenzo Prestia |
@@ -520,6 +783,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates, Serino, Coyne &amp; Nappi |
+| Associate General Manager | Charles Willard |
+| Casting | Feuer &amp; Ritzer |
+| General Manager | Jack Schlissel, Jay Kingwill |
+| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
+| Producer | Diana Shumlin, Jack Schlissel, James M Nederlander |
 | advertising | Lawrence Weiner And Associates |
 | associate general manager | Charles Willard |
 | casting | Feuer  Ritzer |
@@ -532,6 +801,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Debra Lyman, Marc Schlackman |
+| Production Stage Manager | Mary Porter Hall |
+| Stage Manager | Richard Elkow |
 | assistant stage manager | Marc Schlackman |
 | production stage manager | Mary Porter Hall |
 | stage manager | Richard Elkow |
@@ -544,6 +816,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based upon the American play "Jacobowsky and the Colonel" | SN Behrman |
+| Based upon the original play "Jacobowsky and the Colonel" | Franz Werfel |
+| Book | Mark Bramble, Michael Stewart |
+| Dance Arrangements | Peter Howard |
+| Dance Captain | Tina Paul |
+| Lyrics | Jerry Herman |
+| Music | Jerry Herman |
+| Photographer | Roger Greenawalt |
+| Poster Art | David Edward Byrd |
+| Produced in Association with | Carole Shorenstein Hays, Stewart F Lane |
 | dance captain | Tina Paul |
 | production photographer | Roger Greenawalt |
 | source material (based on play) | Franz Werfel |
@@ -582,14 +864,13 @@ Jacobowsky, on his way to St. Nazaire aboard a small barge, reflects on the one 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

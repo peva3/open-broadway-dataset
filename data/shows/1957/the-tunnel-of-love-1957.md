@@ -93,7 +93,81 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Augie Poole"
+      performer: "Thomas Ewell"
+      person_id: "104450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Johnny Carson"
+      person_id: "pbp-johnnycarson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Greta Markson"
+      person_id: "42046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hildy Parks"
+      person_id: "47057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jordan Bentley"
+      person_id: "59246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marsha Hunt"
+      person_id: "74946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kaye Lyder"
+      person_id: "pbp-kayelyder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Janet Fox"
+      person_id: "52859"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Barbara Foley"
+      person_id: "8218"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "J Richard Jones"
+      person_id: "49727"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Elsa Walden"
+      person_id: "30278"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -109,10 +183,25 @@ people:
       role: "costume designer"
       name: "Virginia Volland"
       person_id: "108058"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Virginia Volland"
+      person_id: "108058"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "assistant stage manager"
       name: "Elsa Walden"
@@ -120,8 +209,22 @@ people:
     - role: "stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "Stage Manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+    - role: "Assistant Stage Manager"
+      name: "Elsa Walden"
+      person_id: "30278"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Bonnie Bartlett"
+      person_id: "12390"
+      character: "Understudy"
+    - role: "Replacement Performer"
+      name: "Carolyn Brenner"
+      person_id: "14987"
+      character: "Understudy"
 box_office:
   source: null
   first_week: null
@@ -151,11 +254,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -191,6 +292,7 @@ The Theatre Guild produced the play, which was a hit on Broadway, running for 41
 | --- | --- |
 | Opened | 1957-02-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-02-22 |
 | Performances | 417 |
 | Intermissions | 0 |
@@ -207,6 +309,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alice Pepper | Elisabeth Fraser |
+| Augie Poole | Thomas Ewell |
 | Augie Poole | Tom Ewell |
 | Dick Pepper | Darren McGavin |
 | Estelle Novick | Sylvia Daneel |
@@ -215,12 +318,30 @@ No pre-Broadway engagement recorded.
 | Performer | Elsa Walden |
 | Performer | J Richard Jones |
 | Performer | Barbara Foley |
+| Unnamed role | Greta Markson |
+| Unnamed role | Hildy Parks |
+| Unnamed role | Janet Fox |
+| Unnamed role | Jordan Bentley |
+| Unnamed role | Marsha Hunt |
+| Unnamed role | Johnny Carson |
+| Unnamed role | Kaye Lyder |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Elsa Walden | Understudy/Swing |
+| Understudy | J Richard Jones | Understudy/Swing |
+| Understudy | Barbara Foley | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Bonnie Bartlett | Replacement Performer |
+| Understudy | Carolyn Brenner | Replacement Performer |
 
 ## Music
 
@@ -236,6 +357,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Virginia Volland |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Virginia Volland |
 | scenic designer | Ralph Alswang |
 
@@ -243,6 +367,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Peter Davis |
+| Casting | Ruth Frankenstein |
+| Company Manager | Ira Bernstein |
+| General Manager | Peter Davis |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | The Theatre Guild |
 | casting | Ruth Frankenstein |
 | company manager | Ira Bernstein |
 | general manager | Peter Davis |
@@ -253,6 +383,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Elsa Walden |
+| Stage Manager | Karl Nielsen |
 | assistant stage manager | Elsa Walden |
 | stage manager | Karl Nielsen |
 
@@ -264,6 +396,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Peter DeVries |
+| Gowns Designed | Marie McCarthy |
+| Writer | Joseph A Fields, Peter DeVries |
 | playwright | Peter DeVries |
 | production associate | Philip Langner |
 
@@ -293,14 +428,13 @@ Three months later (Late September). On a Sunday morning, Isolde and Augie read 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

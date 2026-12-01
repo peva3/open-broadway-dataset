@@ -478,6 +478,307 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mama; Sergeant Brandywine; The Southwest"
+      performer: "Luella Gear"
+      person_id: "70101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl; Myrtle; Olga"
+      performer: "Mary Alice Bingham"
+      person_id: "75515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl; Jean; Pvt. McMullen"
+      performer: "Jean Arthur"
+      person_id: "53420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carolyn; Dancing Girl"
+      performer: "Carolyn Ayers"
+      person_id: "14979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Brandywine; Rhythmaire"
+      performer: "Robert Bay"
+      person_id: "93748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"On Leave For Love\" Singer/Dancer; 1st Draftee; Australian Announcer; Lowell Cabot, U.S.N."
+      performer: "Whitner Bissell"
+      person_id: "109799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Officer; 3rd Examiner; American Announcer"
+      performer: "Willis Claire"
+      person_id: "111797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl; Susy Phillips"
+      performer: "Julie Colt"
+      person_id: "61155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "6th Draftee; Dancing Boy"
+      performer: "Danny Daniels"
+      person_id: "21155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aides; Singing Girl"
+      performer: "Jean Darling"
+      person_id: "53505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Carrie Brandywine; Columbia; Nurse"
+      performer: "Alice Dudley"
+      person_id: "3233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "4th Draftee; Mr. Moto"
+      performer: "Joe E Marks"
+      person_id: "56309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Brandywine; Rhythmaire"
+      performer: "Victor Griffin"
+      person_id: "107166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl; Marianne; Pvt. Simpson"
+      performer: "Dorothy Griffin"
+      person_id: "25116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"We're Still on the Map\" Singer; Sherry; Sherry Brandywine; The North"
+      performer: "Mary Healy"
+      person_id: "75854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aides; Singing Girl"
+      performer: "Agnes Kane"
+      person_id: "1329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl; Lotus"
+      performer: "June Kim"
+      person_id: "61447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl; Pvt. Vanderhoff"
+      performer: "Cookey Kley"
+      person_id: "19663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"On Leave For Love\" Singer/Dancer; 3rd Draftee; Benny the Gut, U.S.N.; Chinese Laundryman"
+      performer: "Jack Lambert"
+      person_id: "50401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sad Eyes; The North; Ticketyboo"
+      performer: "Alfred Latell"
+      person_id: "3000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alvin York Brandywine; Dancer"
+      performer: "Hal LeRoy"
+      person_id: "42910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl; Dolores"
+      performer: "Bubbles Mandl"
+      person_id: "13352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"On Leave For Love\" Singer/Dancer; Priscilla; The West"
+      performer: "Melissa Mason"
+      person_id: "78106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Examiner; 1st Officer; Radio Voice; Sergeant; The North"
+      performer: "John McCauley"
+      person_id: "58096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl; Janie"
+      performer: "Janie New"
+      person_id: "53016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl; Wilma"
+      performer: "Olga Novosel"
+      person_id: "85785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Draftee; Chinese Laundryman; F.B.I. Man; The South"
+      performer: "Gibbs Penrose"
+      person_id: "40418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Tommy"
+      performer: "June Preisser"
+      person_id: "61489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coordinator; Richard"
+      performer: "Don Richards"
+      person_id: "24084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "5th Draftee; Dancing Boy"
+      performer: "Harry Rogue"
+      person_id: "44348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bandager; Little Girl"
+      performer: "Dixie Ross"
+      person_id: "23667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bandager; Little Girl"
+      performer: "Betsy Ross"
+      person_id: "10403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bandager; Little Girl"
+      performer: "Vicki Ross"
+      person_id: "107109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl; Hilda"
+      performer: "Peggy Ryan"
+      person_id: "88678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl; Hulda"
+      performer: "Elizabeth Ryan"
+      person_id: "29740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Examiner; 3rd Officer"
+      performer: "William Sharon"
+      person_id: "111484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ickety Ticketyboo; The Southwest"
+      performer: "Richard Shaver"
+      person_id: "93141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Brandywine; Rhythmaire"
+      performer: "Robert Shaw"
+      person_id: "94803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pvt. Hamilton; Singing Girl"
+      performer: "Marian Sumetz"
+      person_id: "73247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pvt. Sweeney; Singing Girl"
+      performer: "Alice Tyrell"
+      person_id: "3483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"We're Still on the Map\" Singer; Dr. Heart; The North"
+      performer: "Milton Watson"
+      person_id: "80158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Brandywine; Rhythmaire"
+      performer: "Donald Weissmuller"
+      person_id: "24400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet Brandywine; Runner; The South"
+      performer: "Willard Woolsey"
+      person_id: "110138"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -498,6 +799,18 @@ people:
       role: "orchestrator"
       name: "Russell Bennett"
       person_id: "96925"
+    - department: "music"
+      role: "Conductor"
+      name: "John L McManus"
+      person_id: "57928"
+    - department: "music"
+      role: "Music Orchestration"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "H Clay Warnick"
+      person_id: "42547"
     - department: "direction"
       role: "choreographer"
       name: "Robert Alton"
@@ -506,6 +819,18 @@ people:
       role: "director (book staging)"
       name: "Robert Ross"
       person_id: "94755"
+    - department: "direction"
+      role: "Choreographic Music"
+      name: "Will Irwin"
+      person_id: "109984"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Ross"
+      person_id: "94755"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Alton"
+      person_id: "93688"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -514,14 +839,46 @@ people:
       role: "costume designer"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
   producers:
     - role: "producer"
+      name: "W Horace Schmidlapp"
+      person_id: "108480"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
+    - role: "Producer"
+      name: "Ole Olsen"
+      person_id: "85708"
+    - role: "Producer"
+      name: "Chic Johnson"
+      person_id: "17590"
+    - role: "Producer"
+      name: "Richard W Krakauer"
+      person_id: "93230"
+    - role: "Producer"
       name: "W Horace Schmidlapp"
       person_id: "108480"
   crew:
     - role: "assistant stage manager"
       name: "Dave Weinstein"
       person_id: "21458"
+    - role: "Stage Manager"
+      name: "Archie Thomson"
+      person_id: "6488"
+    - role: "Assistant Stage Manager"
+      name: "Dave Weinstein"
+      person_id: "21458"
+    - role: "Assistant Stage Manager"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
   orchestra: []
   replacements: []
 box_office:
@@ -585,6 +942,7 @@ sources:
 | --- | --- |
 | Opened | 1942-10-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-11-21 |
 | Performances | 61 |
 | Intermissions | 0 |
@@ -602,18 +960,42 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "On Leave For Love" Singer/Dancer | Whitner Bissell |
 | "On Leave For Love" Singer/Dancer | Melissa Mason |
+| "On Leave For Love" Singer/Dancer; 1st Draftee; Australian Announcer; Lowell Cabot, U.S.N. | Whitner Bissell |
+| "On Leave For Love" Singer/Dancer; 3rd Draftee; Benny the Gut, U.S.N.; Chinese Laundryman | Jack Lambert |
+| "On Leave For Love" Singer/Dancer; Priscilla; The West | Melissa Mason |
+| "We're Still on the Map" Singer; Dr. Heart; The North | Milton Watson |
+| "We're Still on the Map" Singer; Sherry; Sherry Brandywine; The North | Mary Healy |
+| 1st Examiner; 1st Officer; Radio Voice; Sergeant; The North | John McCauley |
 | 1st Officer | John McCauley |
+| 2nd Draftee; Chinese Laundryman; F.B.I. Man; The South | Gibbs Penrose |
 | 2nd Examiner | William Sharon |
+| 2nd Examiner; 3rd Officer | William Sharon |
+| 2nd Officer; 3rd Examiner; American Announcer | Willis Claire |
 | 3rd Examiner | Willis Claire |
+| 4th Draftee; Mr. Moto | Joe E Marks |
 | 5th Draftee | Harry Rogue |
+| 5th Draftee; Dancing Boy | Harry Rogue |
 | 6th Draftee | Danny Daniels |
+| 6th Draftee; Dancing Boy | Danny Daniels |
 | Aides | Agnes Kane |
+| Aides; Singing Girl | Agnes Kane |
+| Aides; Singing Girl | Jean Darling |
+| Alvin York Brandywine; Dancer | Hal LeRoy |
+| Aunt Carrie Brandywine; Columbia; Nurse | Alice Dudley |
 | Bandager | Betsy Ross |
 | Bandager | Vicki Ross |
+| Bandager; Little Girl | Betsy Ross |
+| Bandager; Little Girl | Vicki Ross |
+| Bandager; Little Girl | Dixie Ross |
+| Cadet Brandywine; Runner; The South | Willard Woolsey |
 | Captain Brandywine | Don Weissmuller |
+| Captain Brandywine; Rhythmaire | Donald Weissmuller |
+| Carolyn; Dancing Girl | Carolyn Ayers |
 | Chinese Laundryman | Jack Lambert |
 | Columbia | Alice Dudley |
+| Coordinator; Richard | Don Richards |
 | Dancer | Hal Le Roy |
+| Dancer; Tommy | June Preisser |
 | Dancing Boy | Vincent Carbone |
 | Dancing Boy | William O'Shay |
 | Dancing Boy | Charles Julian |
@@ -634,28 +1016,47 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Marie Wilson |
 | Dancing Girl | Nina Starkey |
 | Dancing Girl | Pat Weakley |
+| Dancing Girl; Dolores | Bubbles Mandl |
+| Dancing Girl; Hilda | Peggy Ryan |
+| Dancing Girl; Hulda | Elizabeth Ryan |
+| Dancing Girl; Janie | Janie New |
+| Dancing Girl; Jean; Pvt. McMullen | Jean Arthur |
+| Dancing Girl; Lotus | June Kim |
+| Dancing Girl; Marianne; Pvt. Simpson | Dorothy Griffin |
+| Dancing Girl; Myrtle; Olga | Mary Alice Bingham |
+| Dancing Girl; Pvt. Vanderhoff | Cookey Kley |
 | Dolores | Bubbles Mandl |
 | Dr. Heart | Milton Watson |
 | F.B.I. Man | Stanley Jessup |
 | F.B.I. Man | Gibbs Penrose |
 | F.B.I. Man | Lew Eckles |
+| General Brandywine; Rhythmaire | Robert Bay |
 | Hilda | Margaret Ryan |
 | Ickety Ticketyboo | Richard Brasno |
+| Ickety Ticketyboo; The Southwest | Richard Shaver |
 | Janie | Janie New |
 | Jean | Jean Arthur |
+| Lieutenant Brandywine; Rhythmaire | Robert Shaw |
 | Little Girl | Dixie Ross |
+| Mama; Sergeant Brandywine; The Southwest | Luella Gear |
 | Mr. Moto | Joe E Marks |
 | Olga | Mary Alice Bigham |
 | Papa | Charles Butterworth |
+| Private Brandywine; Rhythmaire | Victor Griffin |
 | Pvt. Hamilton | Marian Sumetz |
+| Pvt. Hamilton; Singing Girl | Marian Sumetz |
 | Pvt. Sweeney | Alice Tyrell |
+| Pvt. Sweeney; Singing Girl | Alice Tyrell |
 | Rhythmaire | Victor Griffin |
 | Rhythmaire | Robert Bay |
 | Rhythmaire | "ii" Robert Shaw |
 | Richard | Don Richards |
+| Sad Eyes; The North; Ticketyboo | Alfred Latell |
 | Singing Girl | Cornelia Kilbourn |
 | Singing Girl | Jean Darling |
 | Singing Girl | Johanna Gillman |
+| Singing Girl; Susy Phillips | Julie Colt |
+| Singing Girl; Wilma | Olga Novosel |
 | Susy Phillips | Julie Colt |
 | Teddy Roosevelt Brandywine | Gower Champion |
 | The North | Alfred Latell |
@@ -671,10 +1072,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | John L McManus |
+| Music Orchestration | Robert Russell Bennett |
+| Vocal Arrangements | H Clay Warnick |
 | conductor | John McManus |
 | lyricist | Ann Ronell |
 | orchestrator | Russell Bennett |
@@ -684,6 +1092,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Alton |
+| Choreographic Music | Will Irwin |
+| Staging | Robert Ross |
 | choreographer | Robert Alton |
 | director (book staging) | Robert Ross |
 
@@ -691,6 +1102,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Scenic Design | Howard Bay |
 | costume designer | Irene Sharaff |
 | scenic designer | Howard Bay |
 
@@ -698,6 +1111,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Howard Newman |
+| Company Manager | Frank L Smith |
+| General Press Representative | Claude Greneker |
+| Producer | Chic Johnson, Messrs Shubert, Ole Olsen, Richard W Krakauer, W Horace Schmidlapp |
 | associate press representative | Howard Newman |
 | company manager | Frank L Smith |
 | general press representative | C P Greneker |
@@ -707,6 +1124,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Arnold Saint Subber, Dave Weinstein |
+| Stage Manager | Archie Thomson |
 | assistant stage manager | Dave Weinstein |
 
 ## Orchestra
@@ -717,6 +1136,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Leo Brady, Walter Kerr |
+| Lyrics | Ann Ronell |
+| Music | Ann Ronell |
+| Production Supervisor | Harry Kaufman |
+| Special Orchestral Arrangements | Don Walker, Hans Spialek |
 | assistant to mr. alton | Lauretta Jefferson |
 | assistant to mr. kaufman | Archie Thomson |
 | bookwriter | Walter Kerr |

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-04-28"
   opening: "2004-05-04"
   closing: "2004-08-22"
 counts:
-  previews: null
+  previews: 6
   performances: 128
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "2004-05-04"
       end: "2004-08-22"
@@ -72,12 +72,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Guard; Ralph"
+      performer: "Drew McVety"
+      person_id: "25827"
+      covers: null
+      start: null
+      end: null
+    - character: "Agnetha; Nancy"
+      performer: "Pippa Pearthree"
+      person_id: "90233"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "music"
+      role: "Incidental Music"
       name: "David Van+Tieghem"
       person_id: "22374"
     - department: "direction"
@@ -92,6 +108,38 @@ people:
       role: "fight director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "David Hilder"
+      person_id: "21847"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "MCC Artistic Director"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - department: "direction"
+      role: "MCC Director of Development"
+      name: "John W. Fichtel"
+      person_id: "pbp-johnwfichtel"
+    - department: "direction"
+      role: "MCC Artistic Director"
+      name: "Robert LuPone"
+      person_id: "94456"
+    - department: "direction"
+      role: "MCC Executive Director"
+      name: "John G. Schultz"
+      person_id: "pbp-johngschultz"
+    - department: "direction"
+      role: "MCC Associate Artistic Director"
+      name: "William Cantler"
+      person_id: "110356"
     - department: "design"
       role: "makeup and tattoo designer"
       name: "Angelina Avallone"
@@ -128,6 +176,54 @@ people:
       role: "assistant scenic designer"
       name: "Timothy R Mackabee"
       person_id: "105092"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Hugh Landwehr"
+      person_id: "47695"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Clifton Taylor"
+      person_id: "19137"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Make-up and Tattoo Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Timothy R Mackabee"
+      person_id: "105092"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Eric Cornwell"
+      person_id: "31135"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Steve O'Shea"
+      person_id: "101561"
+    - department: "design"
+      role: "Hanging Effects Designer"
+      name: "Paul Rubin"
+      person_id: "87955"
+    - department: "design"
+      role: "Hanging Effects Designer"
+      name: "ZFX, Inc."
+      person_id: "pbp-zfxinc"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -136,6 +232,66 @@ people:
       name: "Frederick Zollo"
       person_id: "37103"
     - role: "associate producer"
+      name: "Mary Fusco"
+      person_id: "75791"
+    - role: "Producer"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Producer"
+      name: "MCC Theater"
+      person_id: "70890"
+    - role: "Original Producer"
+      name: "MCC Theater"
+      person_id: "70890"
+    - role: "Producer"
+      name: "Hal Newman"
+      person_id: "pbp-halnewman"
+    - role: "Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Producer"
+      name: "Nicholas Paleologos"
+      person_id: "pbp-nicholaspaleologos"
+    - role: "Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Producer"
+      name: "Lorie Cowen Levy"
+      person_id: "pbp-loriecowenlevy"
+    - role: "Producer"
+      name: "Beth Smith"
+      person_id: "pbp-bethsmith"
+    - role: "Producer"
+      name: "Peggy Hill"
+      person_id: "pbp-peggyhill"
+    - role: "Producer"
+      name: "Thompson H. Rogers"
+      person_id: "pbp-thompsonhrogers"
+    - role: "Producer"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "Producer"
+      name: "Michael Filerman"
+      person_id: "78660"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Spring Sirkin"
+      person_id: "100712"
+    - role: "Producer"
+      name: "Marianne Mills"
+      person_id: "pbp-mariannemills"
+    - role: "Producer"
+      name: "Jim Baldassare"
+      person_id: "55435"
+    - role: "Producer"
+      name: "Darren Bagert"
+      person_id: "pbp-darrenbagert"
+    - role: "Associate Producer"
+      name: "Edmund Fusco"
+      person_id: "pbp-edmundfusco"
+    - role: "Associate Producer"
       name: "Mary Fusco"
       person_id: "75791"
   crew:
@@ -148,6 +304,18 @@ people:
     - role: "production stage manager"
       name: "James FitzSimmons"
       person_id: "51515"
+    - role: "Production Manager"
+      name: "BD White"
+      person_id: "7989"
+    - role: "Production Stage Manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "Assistant Stage Manager"
+      name: "Neil Krasnow"
+      person_id: "84137"
+    - role: "Assistant Stage Manager"
+      name: "Elizabeth Moloney"
+      person_id: "29683"
   orchestra: []
   replacements: []
 box_office:
@@ -338,11 +506,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -370,7 +535,7 @@ sources:
 
 # Frozen
 
-*Original play · opened 04 May 2004 at the Circle in the Square (Broadway), New York*
+*Original play · opened 04 May 2004 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -382,12 +547,13 @@ In 2022, The Independent included Frozen on its list of the 40 best plays ever w
 | Field | Value |
 | --- | --- |
 | Opened | 2004-05-04 |
-| Previewed from | — |
+| Previewed from | 2004-04-28 |
+| Previews | 6 |
 | Closed | 2004-08-22 |
 | Performances | 128 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -409,18 +575,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnetha; Nancy | Pippa Pearthree | Understudy/Swing |
+| Guard; Ralph | Drew McVety | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | David Van+Tieghem |
 | composer (incidental music) | David Van+Tieghem |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | David Hilder |
+| Director | Doug Hughes |
+| Fight Director | Rick Sordelet |
+| MCC Artistic Director | Bernard Telsey, Robert LuPone |
+| MCC Associate Artistic Director | William Cantler |
+| MCC Director of Development | John W. Fichtel |
+| MCC Executive Director | John G. Schultz |
 | assistant director | David Hilder |
 | director | Doug Hughes |
 | fight director | Rick Sordelet |
@@ -429,6 +610,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | David Newell |
+| Assistant Lighting Designer | Eric Cornwell, Steve O'Shea |
+| Assistant Scenic Designer | Timothy R Mackabee |
+| Associate Sound Designer | Jill Bc Du Boff |
+| Costume Design | Catherine Zuber |
+| Hanging Effects Designer | Paul Rubin, ZFX, Inc. |
+| Lighting Design | Clifton Taylor |
+| Make-up and Tattoo Design | Angelina Avallone |
+| Scenic Design | Hugh Landwehr |
+| Sound Design | David Van+Tieghem |
 | assistant costume designer | David Newell |
 | assistant lighting designer | Steve O'Shea |
 | assistant scenic designer | Timothy R Mackabee |
@@ -443,6 +634,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Edmund Fusco, Mary Fusco |
+| Casting | Bernard Telsey |
+| Company Manager | Kim Sellon |
+| General Manager | Roy Gabay |
+| General Press Representative | Aperture Public Relations |
+| Marketing | TMG - The Marketing Group |
+| Original Producer | MCC Theater |
+| Press Representative | Adriana Douzos, Chris Boneau |
+| Producer | Beth Smith, Darren Bagert, Frederick Zollo, Hal Newman, Jeffrey A. Sine, Jim Baldassare, Lorie Cowen Levy, MCC Theater, Marianne Mills, Michael Filerman, Morton Swinsky, Nicholas Paleologos, Peggy Hill, Roy Gabay, Ruth Hendel, Spring Sirkin, Thompson H. Rogers |
 | advertising | Inc. Spotco |
 | associate producer | Mary Fusco |
 | casting | Inc. Bernard Telsey Casting |
@@ -457,6 +658,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Elizabeth Moloney, Neil Krasnow |
+| Production Manager | BD White |
+| Production Stage Manager | James FitzSimmons |
 | assistant stage manager | Elizabeth Moloney |
 | production manager | BD White |
 | production stage manager | James FitzSimmons |
@@ -469,6 +673,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Stephen Gabis |
+| MCC Literary Manager | Stephen Willems |
+| Photographer | Joan Marcus |
+| Production Supervisor | Arthur P Siccardi |
+| Writer | Bryony Lavery |
 | dialect coach | Stephen Gabis |
 | playwright | Bryony Lavery |
 | production photographer | Joan Marcus |
@@ -515,14 +724,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-11-27"
-  closing: null
+  closing: "1936-06-01"
 counts:
   previews: null
   performances: 215
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1935-11-27"
-      end: null
+      end: "1936-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -122,20 +122,42 @@ people:
       role: "composer"
       name: "Eddie de Lange"
       person_id: "26839"
+    - department: "music"
+      role: "Composer, \"One Good Year\""
+      name: "Chauncey Gray"
+      person_id: "pbp-chaunceygray"
+    - department: "music"
+      role: "Composer, \"One Good Year\""
+      name: "Eddie de Lange"
+      person_id: "26839"
     - department: "direction"
       role: "director (staging)"
+      name: "George Rosener"
+      person_id: "39329"
+    - department: "direction"
+      role: "Staging"
       name: "George Rosener"
       person_id: "39329"
     - department: "design"
       role: "scenic designer"
       name: "Karl O Amend"
       person_id: "61923"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl O Amend"
+      person_id: "61923"
   producers:
     - role: "producer"
       name: "Al Rosen"
       person_id: "1666"
+    - role: "Producer"
+      name: "Al Rosen"
+      person_id: "1666"
   crew:
     - role: "stage manager"
+      name: "Anthony Jochim"
+      person_id: "6191"
+    - role: "Stage Manager"
       name: "Anthony Jochim"
       person_id: "6191"
   orchestra: []
@@ -173,7 +195,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -194,7 +215,7 @@ sources:
 
 # One Good Year
 
-*Original play · opened 27 November 1935 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 27 November 1935 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -202,12 +223,13 @@ sources:
 | --- | --- |
 | Opened | 1935-11-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-06-01 |
 | Performances | 215 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -236,28 +258,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer, "One Good Year" | Chauncey Gray, Eddie de Lange |
 | composer | Eddie de Lange |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | George Rosener |
 | director (staging) | George Rosener |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Karl O Amend |
 | scenic designer | Karl O Amend |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Herschel Stuart |
+| Press Representative | Bernard Sobel |
+| Producer | Al Rosen |
 | general manager | Herschel Stuart |
 | press representative | Bernard Sobel |
 | producer | Al Rosen |
@@ -266,6 +298,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Anthony Jochim |
 | stage manager | Anthony Jochim |
 
 ## Orchestra
@@ -276,6 +309,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lin S Root, Stephen Gross |
 | playwright | Lin S Root |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -297,7 +331,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

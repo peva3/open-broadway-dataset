@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1951-03-07"
       end: "1951-06-02"
@@ -122,6 +122,10 @@ people:
       role: "director"
       name: "Harold Clurman"
       person_id: "43235"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Clurman"
+      person_id: "43235"
     - department: "design"
       role: "costume designer"
       name: "Anna Hill Johnstone"
@@ -130,8 +134,23 @@ people:
       role: "lighting designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
   producers:
     - role: "producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
@@ -141,6 +160,9 @@ people:
     - role: "master electrician"
       name: "Richard Raven"
       person_id: "93075"
+    - role: "Assistant Stage Manager"
+      name: "Leonard Patrick"
+      person_id: "66432"
   orchestra: []
   replacements: []
 box_office:
@@ -216,7 +238,7 @@ sources:
 
 # The Autumn Garden
 
-*Original play · opened 07 March 1951 at the Walter Kerr Theatre, New York*
+*Original play · opened 07 March 1951 at the Coronet Theatre, New York*
 
 ## Summary
 
@@ -228,11 +250,12 @@ The Autumn Garden is a 1951 play by Lillian Hellman. The play is set in Septembe
 | --- | --- |
 | Opened | 1951-03-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-06-02 |
 | Performances | 101 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -262,6 +285,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -270,12 +297,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | director | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Anna Hill Johnstone |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Anna Hill Johnstone |
 | lighting designer | Howard Bay |
 
@@ -283,6 +314,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Max Allentuck |
+| Press Representative | Richard Maney, Sol Jacobson |
+| Producer | Kermit Bloomgarden |
 | general manager | Max Allentuck |
 | press representative | Richard Maney |
 | producer | Kermit Bloomgarden |
@@ -291,6 +325,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Leonard Patrick |
 | assistant stage manager | Leonard Patrick |
 | master electrician | Richard Raven |
 
@@ -302,6 +337,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Del Hughes |
+| Writer | Lillian Hellman |
 | assistant to mr. bay | May Callas |
 | playwright | Lillian Hellman |
 | production supervisor | Del Hughes |

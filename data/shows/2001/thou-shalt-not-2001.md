@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-09-27"
   opening: "2001-10-25"
   closing: "2002-01-06"
 counts:
@@ -219,7 +219,128 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble; Oliver"
+      performer: "Brad Bradley"
+      person_id: "12560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Suzanne"
+      performer: "JoAnn M Hunter"
+      person_id: "55798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sugar Hips"
+      performer: "Davis Kirby"
+      person_id: "22466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Busker; Ensemble; Papa Jack; Sanctify Sam"
+      performer: "Ted L Levy"
+      person_id: "103234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Flim Flam"
+      performer: "JC Montgomery"
+      person_id: "49877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sass"
+      performer: "Rachelle Rak"
+      person_id: "90894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antoine; Ensemble; Monsignor"
+      performer: "Patrick Wetzel"
+      person_id: "87275"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Camille Raquin; Laurent LeClaire; Officer Michaud"
+      performer: "David New"
+      person_id: "22099"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Madame Raquin"
+      performer: "Pam Bradley"
+      person_id: "86591"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Oliver"
+      performer: "James Hadley"
+      person_id: "51606"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Suzanne"
+      performer: "Emily Hsu"
+      person_id: "30721"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Papa Jack"
+      performer: "Kent Zimmerman"
+      person_id: "63530"
+      covers: null
+      start: null
+      end: null
+    - character: "Camille Raquin; Laurent LeClaire; Papa Jack"
+      performer: "Timothy J Alex"
+      person_id: "105069"
+      covers: null
+      start: null
+      end: null
+    - character: "Camille Raquin"
+      performer: "Brad Bradley"
+      person_id: "12560"
+      covers: null
+      start: null
+      end: null
+    - character: "Suzanne; Therese Raquin"
+      performer: "Dylis Croman"
+      person_id: "26009"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Raquin"
+      performer: "Ellen Harvey"
+      person_id: "29942"
+      covers: null
+      start: null
+      end: null
+    - character: "Officer Michaud; Sanctify Sam"
+      performer: "JC Montgomery"
+      person_id: "49877"
+      covers: null
+      start: null
+      end: null
+    - character: "Therese Raquin"
+      performer: "Kelli Severson"
+      person_id: "63063"
+      covers: null
+      start: null
+      end: null
+    - character: "Oliver"
+      performer: "Patrick Wetzel"
+      person_id: "87275"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -239,6 +360,22 @@ people:
       role: "conductor"
       name: "Phil Reno"
       person_id: "89615"
+    - department: "music"
+      role: "Musical Director"
+      name: "Phil Reno"
+      person_id: "89615"
+    - department: "music"
+      role: "Conductor"
+      name: "Phil Reno"
+      person_id: "89615"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Gregory J Dlugos"
+      person_id: "41981"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Harry Connick Jr."
+      person_id: "43851"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -263,6 +400,54 @@ people:
       role: "lct director of marketing & special events"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Tara Young"
+      person_id: "103093"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Tara Young"
+      person_id: "103093"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Scott Bishop"
+      person_id: "98936"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Lisa Shriver"
+      person_id: "68054"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Scott Taylor"
+      person_id: "99071"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing & Special Projects"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Associate Director of Development"
+      name: "Rachel Norton"
+      person_id: "90861"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "hair and wig designer"
       name: "Paul Huntley"
@@ -287,6 +472,66 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Molly Hughes"
+      person_id: "pbp-mollyhughes"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Adrian W Jones"
+      person_id: "1180"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Heesoo Kim"
+      person_id: "44923"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Laura Oppenheimer"
+      person_id: "64987"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michele Disco"
+      person_id: "79377"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Mick Smith"
+      person_id: "79474"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Sunil Rajan"
+      person_id: "pbp-sunilrajan"
   producers:
     - role: "producer"
       name: "Andre Bishop"
@@ -294,11 +539,35 @@ people:
     - role: "lct musical theatre associate producer"
       name: "Ira Weitzman"
       person_id: "48377"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "LCT Musical Theatre Associate Producer"
+      name: "Ira Weitzman"
+      person_id: "48377"
   crew:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
     - role: "stage manager"
+      name: "Mark Dobrow"
+      person_id: "74617"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "LCT Assistant Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "Production Stage Manager"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - role: "Assistant Stage Manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
+    - role: "Assistant Stage Manager"
       name: "Mark Dobrow"
       person_id: "74617"
   orchestra:
@@ -338,7 +607,63 @@ people:
       performer: "\"Wally\" Walter Usiatynski"
       person_id: "108902"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Gregory J Dlugos"
+      person_id: "41981"
+      chair: null
+    - instrument: "Bass"
+      performer: "Benjamin Franklin Brown"
+      person_id: "9396"
+      chair: null
+    - instrument: "Cello"
+      performer: "Roger Shell"
+      person_id: "95462"
+      chair: null
+    - instrument: "Drums"
+      performer: "Brian Grice"
+      person_id: "12861"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Philip Fortenberry"
+      person_id: "89715"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Walter \"Wally\" Usiatynski"
+      person_id: "pbp-walterwallyusiatynski"
+      chair: null
+    - instrument: "Trombone"
+      performer: "John Allred"
+      person_id: "56766"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Joe Barati"
+      person_id: "56222"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Roger Ingram"
+      person_id: "pbp-rogeringram"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Joe Magnarelli"
+      person_id: "56396"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Derrick Gardner"
+      person_id: "pbp-derrickgardner"
+      chair: null
+    - instrument: "Viola"
+      performer: "Maxine Roach"
+      person_id: "77505"
+      chair: null
+    - instrument: "Violin II"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Rachelle Rak"
+      person_id: "90894"
+      character: "Therese Raquin"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2001-09-30"
@@ -472,11 +797,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -513,7 +836,8 @@ Thou Shalt Not is a musical based on Émile Zola's 1867 novel Thérèse Raquin w
 | Field | Value |
 | --- | --- |
 | Opened | 2001-10-25 |
-| Previewed from | — |
+| Previewed from | 2001-09-27 |
+| Previews | unknown |
 | Closed | 2002-01-06 |
 | Performances | 85 |
 | Intermissions | 1 |
@@ -529,6 +853,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Antoine; Ensemble; Monsignor | Patrick Wetzel |
+| Busker; Ensemble; Papa Jack; Sanctify Sam | Ted L Levy |
 | Camille Raquin | Norbert Leo Butz |
 | Ensemble | Ted L Levy |
 | Ensemble | Timothy J Alex |
@@ -545,6 +871,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Michael Goddard |
 | Ensemble | Patrick Wetzel |
 | Ensemble | Rachelle Rak |
+| Ensemble; Flim Flam | JC Montgomery |
+| Ensemble; Oliver | Brad Bradley |
+| Ensemble; Sass | Rachelle Rak |
+| Ensemble; Sugar Hips | Davis Kirby |
+| Ensemble; Suzanne | JoAnn M Hunter |
 | Flim Flam | J C Montgomery |
 | Laurent LeClaire | Craig Bierko |
 | Laurent LeClaire | David New |
@@ -561,12 +892,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Camille Raquin | Brad Bradley | Understudy/Swing |
+| Camille Raquin; Laurent LeClaire; Officer Michaud | David New | Understudy/Swing |
+| Camille Raquin; Laurent LeClaire; Papa Jack | Timothy J Alex | Understudy/Swing |
+| Madame Raquin | Ellen Harvey | Understudy/Swing |
+| Officer Michaud; Sanctify Sam | JC Montgomery | Understudy/Swing |
+| Oliver | Patrick Wetzel | Understudy/Swing |
+| Suzanne; Therese Raquin | Dylis Croman | Understudy/Swing |
+| Swing; Madame Raquin | Pam Bradley | Understudy/Swing |
+| Swing; Oliver | James Hadley | Understudy/Swing |
+| Swing; Papa Jack | Kent Zimmerman | Understudy/Swing |
+| Swing; Suzanne | Emily Hsu | Understudy/Swing |
+| Therese Raquin | Kelli Severson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Therese Raquin | Rachelle Rak | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Gregory J Dlugos |
+| Conductor | Phil Reno |
+| Musical Director | Phil Reno |
+| Orchestrations | Harry Connick Jr. |
 | associate conductor | Gregory J Dlugos |
 | composer | Harry Connick Jr. |
 | conductor | Phil Reno |
@@ -576,6 +930,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Lisa Shriver, Scott Taylor |
+| Assistant Director | Scott Bishop |
+| Associate Choreographer | Tara Young |
+| Associate Director | Tara Young |
+| Choreographer | Susan Stroman |
+| Director | Susan Stroman |
+| LCT Artistic Director | Andre Bishop |
+| LCT Associate Director of Development | Rachel Norton |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing & Special Projects | Thomas Cott |
 | assistant director | Scott Bishop |
 | associate choreographer | Tara Young |
 | choreographer | Susan Stroman |
@@ -587,6 +952,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Laura Oppenheimer |
+| Assistant Lighting Design | Michele Disco, Mick Smith |
+| Assistant Scenic Design | Adrian W Jones, Heesoo Kim, Molly Hughes, Richard Jaris |
+| Assistant Sound Design | Sunil Rajan |
+| Associate Costume Design | Martha Bromelmeier |
+| Costume Design | William Ivey Long |
+| Hair Design | Paul Huntley |
+| Lighting Design | Peter Kaczorowski |
+| Make-Up Design | Randy Houston Mercer |
+| Sound Design | Scott Lehrer |
+| Wig Design | Paul Huntley |
 | costume designer | William Ivey Long |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Peter Kaczorowski |
@@ -598,6 +974,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Rave Advertising |
+| Assistant Company Manager | Dhyana Colony |
+| Casting | The TRC Company |
+| Company Manager | LA Glassburn |
+| LCT Associate General Manager | Adam Siegel |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Musical Theatre Associate Producer | Ira Weitzman |
+| Producer | Lincoln Center Theater |
 | casting | Tara Rubin Casting |
 | company manager | LA Glassburn |
 | lct general manager | Steven C Callahan |
@@ -609,6 +995,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lisa Buxbaum, Mark Dobrow |
+| LCT Assistant Production Manager | Paul Smithyman |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Peter Wolf |
 | lct production manager | Jeff Hamlin |
 | stage manager | Mark Dobrow |
 
@@ -616,6 +1006,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Benjamin Franklin Brown |
+| Cello | Roger Shell |
+| Drums | Brian Grice |
+| Keyboards | Gregory J Dlugos, Philip Fortenberry |
+| Percussion | Walter "Wally" Usiatynski |
+| Trombone | Joe Barati, John Allred |
+| Trumpet | Derrick Gardner, Joe Magnarelli, Roger Ingram |
+| Viola | Maxine Roach |
+| Violin II | Cenovia Cummins |
 | bass | Benjamin Franklin Brown |
 | cello | Roger Shell |
 | drums | Brian Grice |
@@ -630,6 +1029,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Thérèse Raquin" by | Emile Zola |
+| Book | David Thompson |
+| Conception | David Thompson, Harry Connick Jr., Susan Stroman |
+| Concert Master | Martin Agee |
+| Dance Captain | James Hadley, Pam Bradley |
+| Dialect Coach | Tim Monich |
+| LCT Dramaturg | Anne Cattaneo |
+| Lyrics | Harry Connick Jr. |
+| Music | Harry Connick Jr. |
+| Music Arrangements | Harry Connick Jr. |
+| Music Copying | Randa Kirshbaum |
+| Musical Coordinator | John Miller |
+| Photographer | Paul Kolnik |
+| Reed | Charles Goold, Dave Schumacher, Jerry Weldon, Jonathan Levine |
+| Set Design | Thomas Lynch |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | O'Donovan &amp; Bradford |
 | concert master | Martin Agee |
 | dance captain | James Hadley |
 | dialect coach | Tim Monich |
@@ -677,12 +1093,9 @@ The jazz pianist Laurent LeClaire returns to New Orleans from World War II and r
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

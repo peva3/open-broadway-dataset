@@ -44,12 +44,25 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Seals &amp; Croft"
+      person_id: "pbp-sealsampcroft"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "Marc Lemkin"
+      person_id: "72023"
+    - role: "Producer"
+      name: "Marcia Day"
+      person_id: "pbp-marciaday"
+    - role: "Producer"
       name: "Marc Lemkin"
       person_id: "72023"
   crew: []
@@ -117,6 +130,7 @@ sources:
 | --- | --- |
 | Opened | 1975-03-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1975-03-16 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -134,12 +148,17 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Performer | Walter Heath |
 | Performer | Seals  Croft |
+| Performer | Seals &amp; Croft |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -157,6 +176,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Marc Lemkin, Marcia Day |
 | producer | Marc Lemkin |
 
 ## Stage Crew

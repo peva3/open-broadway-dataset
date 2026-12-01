@@ -122,8 +122,16 @@ people:
       role: "director"
       name: "Hilton Edwards"
       person_id: "47075"
+    - department: "direction"
+      role: "Director"
+      name: "Hilton Edwards"
+      person_id: "47075"
     - department: "design"
       role: "scenic designer"
+      name: "Molly MacEwen"
+      person_id: "81543"
+    - department: "design"
+      role: "Scenic Design"
       name: "Molly MacEwen"
       person_id: "81543"
   producers:
@@ -134,6 +142,12 @@ people:
       name: "Dublin Gate Theatre"
       person_id: "25873"
     - role: "producer"
+      name: "Richard Meyers"
+      person_id: "92984"
+    - role: "Producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+    - role: "Producer"
       name: "Richard Meyers"
       person_id: "92984"
   crew: []
@@ -208,6 +222,7 @@ John Bull's Other Island is a comedy about Ireland, written by George Bernard Sh
 | --- | --- |
 | Opened | 1948-02-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-02-14 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -242,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,18 +269,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hilton Edwards |
 | director | Hilton Edwards |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Molly MacEwen |
 | scenic designer | Molly MacEwen |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Richard Aldrich, Richard Meyers |
 | producer | Richard Meyers |
 | producer (in association with) | Brian Doherty |
 | producer (original producer) | Dublin Gate Theatre |
@@ -278,6 +300,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | George Bernard Shaw |
+| Produced In Association With | Brian Doherty |
 | playwright | George Bernard Shaw |
 
 ## Box Office

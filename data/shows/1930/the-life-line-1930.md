@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-12-27"
-  closing: null
+  closing: "1931-01-10"
 counts:
   previews: null
   performances: 17
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1930-12-27"
-      end: null
+      end: "1931-01-10"
       note: null
   pre_broadway:
     flagged: false
@@ -108,7 +108,14 @@ people:
       role: "director (staging)"
       name: "Leo Bulgakov"
       person_id: "66044"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Leo Bulgakov"
+      person_id: "66044"
+  producers:
+    - role: "Producer"
+      name: "Leo Bulgakov"
+      person_id: "66044"
   crew: []
   orchestra: []
   replacements: []
@@ -144,7 +151,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -183,12 +189,13 @@ The Life Line is a 1919 American silent drama film directed by Maurice Tourneur 
 | --- | --- |
 | Opened | 1930-12-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-01-10 |
 | Performances | 17 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -215,6 +222,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -223,6 +234,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Leo Bulgakov |
 | director (staging) | Leo Bulgakov |
 
 ## Design
@@ -231,7 +243,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Leo Bulgakov |
 
 ## Stage Crew
 
@@ -245,6 +259,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Gretchen Damrosch |
 | playwright | Gretchen Damrosch |
 
 ## Box Office
@@ -265,7 +280,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

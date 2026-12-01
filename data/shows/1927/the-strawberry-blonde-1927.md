@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Herbie Salute"
+      performer: "George Anderson"
+      person_id: "pbp-georgeanderson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adolf Linkworthy"
+      performer: "Frank A Howson"
+      person_id: "35156"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,6 +122,10 @@ people:
       role: "director"
       name: "\"i\" George Anderson"
       person_id: "38293"
+    - department: "direction"
+      role: "Director"
+      name: "George Anderson"
+      person_id: "pbp-georgeanderson"
   producers: []
   crew: []
   orchestra: []
@@ -183,6 +201,7 @@ The film was a more lighthearted remake of the 1933 non-musical movie One Sunday
 | --- | --- |
 | Opened | 1927-02-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -198,10 +217,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Adolf Linkworthy | Frank A Howson |
 | Adolf Linkworthy | Frank Howson |
 | Bessie Salute | Helen Joy |
 | Fern Linkworthy | Maida Reade |
 | Herbie Salute | "i" George Anderson |
+| Herbie Salute | George Anderson |
 | Irma Trand | Mary Frey |
 | Manon Linkworthy | Frances Victory |
 | Old Mrs. Linkworthy | Enid Gray |
@@ -215,6 +236,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -223,6 +248,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Anderson |
 | director | "i" George Anderson |
 
 ## Design
@@ -245,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Martin Brown |
 | playwright | Martin Brown |
 
 ## Box Office

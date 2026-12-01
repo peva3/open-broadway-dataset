@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1956-12-26"
       end: "1957-01-12"
@@ -268,12 +268,44 @@ people:
       start: null
       end: null
       note: null
+    - character: "Achilles"
+      performer: "Charles Gray"
+      person_id: "16370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cressida's Groom; Greek Officer"
+      performer: "Aubrey Morris"
+      person_id: "7572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Helenus"
+      performer: "Bryan Pringle"
+      person_id: "13310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles West"
+      person_id: "pbp-charleswest"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Frederick Marshall"
+      person_id: "36990"
+    - department: "music"
+      role: "Incidental Music"
       name: "Frederick Marshall"
       person_id: "36990"
     - department: "direction"
@@ -284,8 +316,32 @@ people:
       role: "director"
       name: "Tyrone Guthrie"
       person_id: "106367"
+    - department: "direction"
+      role: "Director"
+      name: "Tyrone Guthrie"
+      person_id: "106367"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Bernard Hepton"
+      person_id: "9616"
+    - department: "direction"
+      role: "Fight Director"
+      name: "John Greenwood"
+      person_id: "57586"
+    - department: "direction"
+      role: "Administrative Director"
+      name: "Alfred Francis"
+      person_id: "2933"
     - department: "design"
       role: "scenic designer"
+      name: "Frederick Crooke"
+      person_id: "36898"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Crooke"
+      person_id: "36898"
+    - department: "design"
+      role: "Costume Design"
       name: "Frederick Crooke"
       person_id: "36898"
   producers:
@@ -295,6 +351,15 @@ people:
     - role: "producer (original producer)"
       name: "Old Vic"
       person_id: "85704"
+    - role: "Producer"
+      name: "Old Vic Trust, Ltd."
+      person_id: "pbp-oldvictrustltd"
+    - role: "Producer"
+      name: "Arts Council of Great Britain"
+      person_id: "pbp-artscouncilofgreatbritain"
+    - role: "Original Producer"
+      name: "The Old Vic Theatre"
+      person_id: "pbp-theoldvictheatre"
   crew:
     - role: "assistant stage manager"
       name: "Joe Scott Parkinson"
@@ -305,6 +370,18 @@ people:
     - role: "stage manager"
       name: "John Wayne"
       person_id: "58799"
+    - role: "Production Stage Manager"
+      name: "John Murphy"
+      person_id: "58214"
+    - role: "Stage Manager"
+      name: "Elizabeth Butterfield"
+      person_id: "pbp-elizabethbutterfield"
+    - role: "Stage Manager"
+      name: "John Wayne"
+      person_id: "58799"
+    - role: "Assistant Stage Manager"
+      name: "Joe Scott Parkinson"
+      person_id: "56504"
   orchestra: []
   replacements: []
 box_office:
@@ -363,7 +440,7 @@ sources:
 
 # Troilus and Cressida
 
-*Revival play · opened 26 December 1956 at the Winter Garden Theatre (Broadway), New York*
+*Revival play · opened 26 December 1956 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -377,11 +454,12 @@ The tone alternates between bawdy comedy and tragic gloom. Readers and theatre-g
 | --- | --- |
 | Opened | 1956-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-01-12 |
 | Performances | 14 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -392,6 +470,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Achilles | Charles Gray |
 | Achilles | Oliver Gray |
 | Aeneas | Denis Holmes |
 | Agamemnon | Rupert Davies |
@@ -402,6 +481,7 @@ No pre-Broadway engagement recorded.
 | Cassandra | Margaret Courtenay |
 | Cressida | Rosemary Harris |
 | Cressida's Groom | Aubrey Morris |
+| Cressida's Groom; Greek Officer | Aubrey Morris |
 | Deiphobus | Timothy Parkes |
 | Diomedes | Donald Homer |
 | Ensemble | Tom Kneebone |
@@ -412,6 +492,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Graeme Campbell |
 | Ensemble | John Flint |
 | Ensemble | Peter Bowles |
+| Ensemble | Charles West |
+| Ensemble; Helenus | Bryan Pringle |
 | Greek Officer | Peter Needham |
 | Hector | Jack Gwillim |
 | Helen | Coral Browne |
@@ -433,16 +515,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Frederick Marshall |
 | composer (incidental music) | Frederick Marshall |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Administrative Director | Alfred Francis |
+| Director | Tyrone Guthrie |
+| Fight Director | Bernard Hepton, John Greenwood |
 | director | Tyrone Guthrie |
 | fight director | Bernard Hepton |
 
@@ -450,12 +540,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frederick Crooke |
+| Scenic Design | Frederick Crooke |
 | scenic designer | Frederick Crooke |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Company Manager | Roy Jones |
+| General Press Representative | Martin Feinstein, Patrick Ide |
+| Original Producer | The Old Vic Theatre |
+| Press Representative | Michael Sweeley |
+| Producer | Arts Council of Great Britain, Old Vic Trust, Ltd. |
 | advertising | Lawrence Weiner |
 | company manager | Roy Jones |
 | general press representative | Martin Feinstein |
@@ -467,6 +565,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joe Scott Parkinson |
+| Production Stage Manager | John Murphy |
+| Stage Manager | Elizabeth Butterfield, John Wayne |
 | assistant stage manager | Joe Scott Parkinson |
 | production stage manager | John Murphy |
 | stage manager | John Wayne |
@@ -479,6 +580,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Elizabeth Montgomery |
+| Playwright | William Shakespeare |
+| Produced under the management of | S Hurok |
+| Scenic Supervisor | Mordecai Gorelik |
+| Tour Manager | Douglas Morris |
 | costume supervisor | Elizabeth Montgomery |
 | playwright | William Shakespeare |
 | scenic supervisor | Mordecai Gorelik |

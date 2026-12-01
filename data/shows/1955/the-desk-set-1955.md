@@ -142,6 +142,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Audrey Christie"
+      person_id: "7604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Don Briggs"
+      person_id: "23919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kenny"
+      performer: "Louis Gossett, Jr."
+      person_id: "pbp-louisgossettjr"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -154,6 +175,18 @@ people:
       role: "scenic designer"
       name: "George Jenkins"
       person_id: "38939"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Hair Stylist"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "assistant to the producers"
       name: "Charles Summers"
@@ -161,6 +194,12 @@ people:
     - role: "producer"
       name: "Robert Fryer"
       person_id: "94126"
+    - role: "Producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+    - role: "Producer"
+      name: "Lawrence Carr"
+      person_id: "65265"
   crew:
     - role: "assistant stage manager"
       name: "Doris Roberts"
@@ -171,8 +210,36 @@ people:
     - role: "production manager"
       name: "Robert Linden"
       person_id: "94425"
+    - role: "Production Manager"
+      name: "Robert Linden"
+      person_id: "94425"
+    - role: "Assistant Stage Manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+    - role: "Assistant Stage Manager"
+      name: "Doris Roberts"
+      person_id: "24745"
+    - role: "Stage Manager"
+      name: "Keene Curtis"
+      person_id: "62943"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "James Lee"
+      person_id: "51797"
+      character: "Richard Sumner"
+    - role: "Replacement Performer"
+      name: "Martha Randall"
+      person_id: "75152"
+      character: "Ruthie Saylor"
+    - role: "Replacement Performer"
+      name: "Grace Raynor"
+      person_id: "41670"
+      character: "Sadel Meyer"
+    - role: "Replacement Performer"
+      name: "Frank Roberts"
+      person_id: "35903"
+      character: "The Man in Shirt-sleeves"
 box_office:
   source: null
   first_week: null
@@ -234,6 +301,7 @@ sources:
 | --- | --- |
 | Opened | 1955-10-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-07-07 |
 | Performances | 296 |
 | Intermissions | 0 |
@@ -255,6 +323,7 @@ No pre-Broadway engagement recorded.
 | Elsa | Joyce Van+Patten |
 | Elsa's Friend | Mike Steen |
 | Kenny | Louis Gossett |
+| Kenny | Louis Gossett, Jr. |
 | Miss Rumple | Doris Roberts |
 | Miss Warriner | Elizabeth Wilson |
 | Mr. Bennett | Frank Roberts |
@@ -265,12 +334,23 @@ No pre-Broadway engagement recorded.
 | Sadel Meyer | Clarice Blackburn |
 | The Lady in the Blue Suit | Mary Gildea |
 | The Man in Shirt-sleeves | Harry Ellerbe |
+| Unnamed role | Don Briggs |
+| Unnamed role | Audrey Christie |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Richard Sumner | James Lee | Replacement Performer |
+| Ruthie Saylor | Martha Randall | Replacement Performer |
+| Sadel Meyer | Grace Raynor | Replacement Performer |
+| The Man in Shirt-sleeves | Frank Roberts | Replacement Performer |
 
 ## Music
 
@@ -286,12 +366,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Hair Stylist | Ronald Demann |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | scenic designer | George Jenkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Company Manager | Ben F Stein, David Lawlor |
+| General Manager | Ben F Stein |
+| Press Representative | Maxine Keith |
+| Producer | Lawrence Carr, Robert Fryer |
 | advertising | Fred Golden |
 | assistant to the producers | Charles Summers |
 | company manager | Ben F Stein |
@@ -302,6 +390,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Doris Roberts, Wayne Carson |
+| Production Manager | Robert Linden |
+| Stage Manager | Keene Curtis |
 | assistant stage manager | Doris Roberts |
 | production manager | Robert Linden |
 | stage manager | Keene Curtis |
@@ -314,6 +405,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Marchant |
 | assistant to mr. jenkins | Hazel Arnett |
 | playwright | William Marchant |
 | theatre owner / operator | The Shubert Organization |

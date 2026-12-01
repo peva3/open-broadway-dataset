@@ -13,7 +13,7 @@ dates:
   opening: "1973-11-25"
   closing: "1974-02-16"
 counts:
-  previews: null
+  previews: 7
   performances: 32
   intermissions: 0
 runtime_minutes: null
@@ -170,16 +170,107 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Doctor Nusslin; The Painter"
+      performer: "Ralph Drischell"
+      person_id: "91046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Athlete; Husbands #7, #8, #9"
+      performer: "David Dukes"
+      person_id: "21685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frau Burgomaster; Second Woman"
+      performer: "Bonnie Gallup"
+      person_id: "12415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike; Truck Driver"
+      performer: "Val Mayer"
+      person_id: "106533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frau Schill"
+      performer: "Charlotte Moore"
+      person_id: "pbp-charlottemoore"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Conductor; Karl Schill"
+      performer: "Thomas A Stewart"
+      person_id: "104329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Woman; Reporter"
+      performer: "Ellen Tovatt"
+      person_id: "30018"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Anton Schill"
+      performer: "George Ede"
+      person_id: "38666"
+      covers: null
+      start: null
+      end: null
+    - character: "Claire Zachanassian"
+      performer: "Bonnie Gallup"
+      person_id: "12415"
+      covers: null
+      start: null
+      end: null
+    - character: "Pastor; Station Master"
+      performer: "Nicholas Hormann"
+      person_id: "84577"
+      covers: null
+      start: null
+      end: null
+    - character: "Carpenter; Karl Schill; Koby"
+      performer: "Val Mayer"
+      person_id: "106533"
+      covers: null
+      start: null
+      end: null
+    - character: "Boby"
+      performer: "Bill Moor"
+      person_id: "11217"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music based on work by"
+      name: "Edgard Varèse"
+      person_id: "pbp-edgardvarese"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
       person_id: "43400"
     - department: "direction"
       role: "assistant director"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Ruth Mitchell"
       person_id: "97326"
     - department: "design"
@@ -198,10 +289,29 @@ people:
       role: "lighting designer"
       name: "Ken Billington"
       person_id: "63139"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carolyn Parker"
+      person_id: "15054"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New Phoenix Repertory Co."
+      person_id: "pbp-newphoenixrepertoryco"
   crew:
     - role: "stage manager"
       name: "Louis Pulvino"
@@ -210,6 +320,15 @@ people:
       name: "Murray Gitlin"
       person_id: "83035"
     - role: "assistant stage manager"
+      name: "Val Mayer"
+      person_id: "106533"
+    - role: "Production Stage Manager"
+      name: "Murray Gitlin"
+      person_id: "83035"
+    - role: "Stage Manager"
+      name: "Louis Pulvino"
+      person_id: "69231"
+    - role: "Assistant Stage Manager"
       name: "Val Mayer"
       person_id: "106533"
   orchestra: []
@@ -258,11 +377,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -299,6 +416,7 @@ The Visit (German: Der Besuch der alten Dame, English: The Visit of the Old Lady
 | --- | --- |
 | Opened | 1973-11-25 |
 | Previewed from | — |
+| Previews | 7 |
 | Closed | 1974-02-16 |
 | Performances | 32 |
 | Intermissions | 0 |
@@ -316,16 +434,23 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anton Schill | John McMartin |
 | Athlete | David Dukes |
+| Athlete; Husbands #7, #8, #9 | David Dukes |
 | Boby | Richard Venture |
 | Burgomaster | George Ede |
 | Carpenter | Peter Friedman |
 | Claire Zachanassian | Rachel Roberts |
+| Doctor Nusslin; The Painter | Ralph Drischell |
+| First Conductor; Karl Schill | Thomas A Stewart |
+| First Woman; Reporter | Ellen Tovatt |
 | Frau Burgomaster | Bonnie Gallup |
+| Frau Burgomaster; Second Woman | Bonnie Gallup |
 | Frau Schill | "US" Charlotte Moore |
+| Frau Schill | Charlotte Moore |
 | Karl Schill | Thomas A Stewart |
 | Koby | George Pentecost |
 | Loby | Nicholas Hormann |
 | Max | Chip Lucia |
+| Mike; Truck Driver | Val Mayer |
 | Ottilie Schill | Robin Pearson Rose |
 | Pastor | Merwin Goldsmith |
 | Police Chief Schultz | Curt Karibalis |
@@ -339,16 +464,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anton Schill | George Ede | Understudy/Swing |
+| Boby | Bill Moor | Understudy/Swing |
+| Carpenter; Karl Schill; Koby | Val Mayer | Understudy/Swing |
+| Claire Zachanassian | Bonnie Gallup | Understudy/Swing |
+| Pastor; Station Master | Nicholas Hormann | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music based on work by | Edgard Varèse |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Ruth Mitchell |
+| Director | Harold Prince |
 | assistant director | Ruth Mitchell |
 | director | Harold Prince |
 
@@ -356,6 +495,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carolyn Parker |
+| Lighting Design | Ken Billington |
+| Scenic Design | Edward Burbridge |
+| Wig Design | Paul Huntley |
 | costume designer | Carolyn Parker |
 | lighting designer | Ken Billington |
 | scenic designer | Edward Burbridge |
@@ -365,6 +508,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant General Manager | John Wessel |
+| Assistant Press Representative | Bill Evans |
+| General Manager | Marilyn S Miller |
+| Press Representative | Mary Bryant, Shirley Herz |
+| Producer | New Phoenix Repertory Co. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant general manager | John Wessel |
 | assistant press representative | Bill Evans |
@@ -376,6 +525,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Val Mayer |
+| Production Stage Manager | Murray Gitlin |
+| Stage Manager | Louis Pulvino |
 | assistant stage manager | Val Mayer |
 | production stage manager | Murray Gitlin |
 | stage manager | Louis Pulvino |
@@ -388,6 +540,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Maurice Valency |
+| Music Consultant | Paul Gemignani |
+| Photographer | Van Williams |
+| Writer | Friedrich Duerrenmatt |
 | assistant to miss parker | Elisabeth Seley |
 | assistant to mr. billington | Judith Binus |
 | assistant to mr. burbridge | John Dapper |
@@ -429,13 +585,12 @@ When Alfred arrives at the town meeting, it is flooded with the press, and the t
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

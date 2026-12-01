@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "2002-07-11"
       end: "2002-07-14"
@@ -40,12 +40,50 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "Marty Callner"
+      person_id: "pbp-martycallner"
+    - department: "direction"
+      role: "Staging Supervisor"
+      name: "Mo Morrison"
+      person_id: "pbp-momorrison"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jim Tanker"
+      person_id: "pbp-jimtanker"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Keith Winikoff"
+      person_id: "pbp-keithwinikoff"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Allen Branton"
+      person_id: "pbp-allenbranton"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  crew: []
+    - role: "Producer"
+      name: "Marty Callner"
+      person_id: "pbp-martycallner"
+    - role: "Producer"
+      name: "Randall Gladstein"
+      person_id: "pbp-randallgladstein"
+    - role: "Executive Producer"
+      name: "Marsha Garces Williams"
+      person_id: "74943"
+    - role: "Executive Producer/Manager"
+      name: "David Steinberg"
+      person_id: "22314"
+    - role: "Associate Producer"
+      name: "Carol Turner"
+      person_id: "pbp-carolturner"
+  crew:
+    - role: "Production Manager"
+      name: "Wes Thomas"
+      person_id: "pbp-westhomas"
   orchestra: []
   replacements: []
 box_office:
@@ -84,7 +122,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -102,7 +139,7 @@ sources:
 
 # Robin Williams: Live on Broadway
 
-*Original production · opened 11 July 2002 at the Broadway Theatre (Broadway), New York*
+*Original production · opened 11 July 2002 at the Broadway Theatre, New York*
 
 ## Run
 
@@ -110,11 +147,12 @@ sources:
 | --- | --- |
 | Opened | 2002-07-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2002-07-14 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -133,27 +171,44 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Director | Jim Tanker |
+| Director | Marty Callner |
+| Staging Supervisor | Mo Morrison |
+| Technical Director | Keith Winikoff |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Lighting Designer | Allen Branton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Carol Turner |
+| Executive Producer | Marsha Garces Williams |
+| Executive Producer/Manager | David Steinberg |
+| Producer | Marty Callner, Randall Gladstein |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Wes Thomas |
 
 ## Orchestra
 
@@ -163,6 +218,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Presenter | Metropolitan Entertainment Group, The Comedy Garden |
+| Production and Set Design | Jim Day, Steven A Cohen |
+| Script Coordinator | Steve Nation |
+| Script Supervisor | Jeffrey R. Rudeen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -186,7 +245,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

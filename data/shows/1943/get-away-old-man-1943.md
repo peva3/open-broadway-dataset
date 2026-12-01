@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1943-11-24"
       end: "1943-12-04"
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Patrick Hammer"
+      performer: "Ed Begley"
+      person_id: "26531"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,11 +115,22 @@ people:
       role: "director"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
+  producers:
+    - role: "Producer"
+      name: "George Abbott"
+      person_id: "38274"
   crew: []
   orchestra: []
   replacements: []
@@ -170,7 +188,7 @@ sources:
 
 # Get Away Old Man
 
-*Original play · opened 24 November 1943 at the Cort Theatre (Broadway), New York*
+*Original play · opened 24 November 1943 at the Cort Theatre, New York*
 
 ## Run
 
@@ -178,11 +196,12 @@ sources:
 | --- | --- |
 | Opened | 1943-11-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-12-04 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -199,6 +218,7 @@ No pre-Broadway engagement recorded.
 | Harry Bird | Richard Widmark |
 | Martha Harper | Beatrice Pearson |
 | Messenger | Mason Adams |
+| Patrick Hammer | Ed Begley |
 | Patrick Hammer | Edward Begley |
 | Pianist | Sula Levitch |
 | Rose Schornbloom | Hilda Vaughn |
@@ -210,6 +230,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,17 +242,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | director | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | George Abbott |
 
 ## Stage Crew
 
@@ -242,6 +270,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Saroyan |
 | playwright | William Saroyan |
 
 ## Box Office

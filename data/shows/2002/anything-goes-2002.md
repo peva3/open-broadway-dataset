@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "2002-04-01"
       end: "2002-04-01"
@@ -234,6 +234,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "G-Man # 1; Sailor"
+      performer: "Randy Bobish"
+      person_id: "91352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Chantey Quartet; Reporter # 1; Sailor; Ship's Passenger"
+      performer: "Rich Ceraulo"
+      person_id: "92434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Hawksley"
+      performer: "Eric YL Chan"
+      person_id: "31290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Chantey Quartet; Minister; Ship's Passenger"
+      performer: "Bruce Dow"
+      person_id: "13158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Ship's Passenger"
+      performer: "Danette Holden"
+      person_id: "20841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reno's Angel"
+      performer: "Renée Feder"
+      person_id: "92269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "G-Man # 2; Sailor"
+      performer: "Rod McCune"
+      person_id: "95264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Chantey Quartet; Photographer; Ship's Passenger"
+      performer: "Kevyn Morrow"
+      person_id: "63734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luke"
+      performer: "Marc Oka"
+      person_id: "72035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ship's Passenger"
+      performer: "Allyson Tucker"
+      person_id: "3907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred; Member of the Chantey Quartet; Ship's Passenger"
+      performer: "Jeff Williams"
+      person_id: "54244"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -254,6 +331,14 @@ people:
       role: "dance music arranger"
       name: "Tom Fay"
       person_id: "105383"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Michael Gibson"
+      person_id: "78695"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -274,6 +359,38 @@ people:
       role: "associate director"
       name: "Tom Kosis"
       person_id: "105474"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Longbottom"
+      person_id: "94441"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Longbottom"
+      person_id: "94441"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Tom Kosis"
+      person_id: "105474"
+    - department: "direction"
+      role: "Asst. to the Choreographer"
+      name: "Robert Tatad"
+      person_id: "94880"
+    - department: "direction"
+      role: "Asst. to the Choreographer"
+      name: "Devanand N Janki"
+      person_id: "23197"
+    - department: "direction"
+      role: "LCT Director of Marketing and Special Projects"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "poster designer"
       name: "James McMullan"
@@ -290,10 +407,32 @@ people:
       role: "scenic designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Phil Monat"
+      person_id: "89603"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Stauffer"
+      person_id: "99066"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "assistant stage manager"
       name: "Ilyse Bosch"
@@ -304,6 +443,15 @@ people:
     - role: "production stage manager"
       name: "Perry Cline"
       person_id: "88933"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "Perry Cline"
+      person_id: "88933"
+    - role: "Assistant Stage Manager"
+      name: "Ilyse Bosch"
+      person_id: "48170"
   orchestra: []
   replacements: []
 box_office:
@@ -362,7 +510,7 @@ sources:
 
 # Anything Goes
 
-*Revival musical · opened 01 April 2002 at the Vivian Beaumont Theatre, New York*
+*Revival musical · opened 01 April 2002 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -375,11 +523,12 @@ Since its November 21, 1934 debut at the Alvin Theatre (now known as the Neil Si
 | --- | --- |
 | Opened | 2002-04-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2002-04-01 |
 | Performances | 1 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -399,12 +548,21 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Marc Oka |
 | Ensemble/Other Roles | Randy Bobish |
 | Erma | Linda Hart |
+| Fred; Member of the Chantey Quartet; Ship's Passenger | Jeff Williams |
+| G-Man # 1; Sailor | Randy Bobish |
 | G-Man # 2 | Rod McCune |
+| G-Man # 2; Sailor | Rod McCune |
 | Girl | Danette Holden |
+| Girl; Ship's Passenger | Danette Holden |
 | Hope Harcourt | Kaitlin Hopkins |
+| John Hawksley | Eric YL Chan |
 | Lord Evelyn Oakleigh | Boyd Gaines |
+| Luke | Marc Oka |
 | Member of the Chantey Quartet | Jeff Williams |
 | Member of the Chantey Quartet | Kevyn Morrow |
+| Member of the Chantey Quartet; Minister; Ship's Passenger | Bruce Dow |
+| Member of the Chantey Quartet; Photographer; Ship's Passenger | Kevyn Morrow |
+| Member of the Chantey Quartet; Reporter # 1; Sailor; Ship's Passenger | Rich Ceraulo |
 | Minister | Bruce Dow |
 | Moonface Martin | Michael McGrath |
 | Mrs. Evangeline Harcourt | Elizabeth Hubbard |
@@ -413,10 +571,12 @@ No pre-Broadway engagement recorded.
 | Reno's Angel | Debra Denys Smith |
 | Reno's Angel | Jennifer Frankel |
 | Reno's Angel | Jennifer Paige Chambers |
+| Reno's Angel | Renée Feder |
 | Reno's Angel | Renée Klapmeyer |
 | Sailor | Brad Anderson |
 | Sailor | Brian O'Brien |
 | Sailor | Rich Ceraulo |
+| Ship's Passenger | Allyson Tucker |
 | Ship's Passenger | Kim Varhola |
 | Ship's Passenger | Sara Gettelfinger |
 
@@ -426,10 +586,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | David Chase |
+| Orchestrations | Michael Gibson |
 | composer | Cole Porter |
 | dance music arranger | Tom Fay |
 | musical director | David Chase |
@@ -439,6 +605,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Tom Kosis |
+| Asst. to the Choreographer | Devanand N Janki, Robert Tatad |
+| Choreographer | Robert Longbottom |
+| Director | Robert Longbottom |
+| LCT Artistic Director | Andre Bishop |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing and Special Projects | Thomas Cott |
 | assistant to the choreographer | Robert Tatad |
 | associate director | Tom Kosis |
 | director | Robert Longbottom |
@@ -449,6 +622,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Tony Walton |
+| Lighting Design | Phil Monat |
+| Scenic Design | Tony Walton |
+| Sound Design | Scott Stauffer |
 | lighting designer | Phil Monat |
 | poster designer | James McMullan |
 | scenic designer | Tony Walton |
@@ -458,6 +635,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Frank Verlizzo, James Russek, rave! |
+| Assistant Company Manager | Josh Lowenthal |
+| Casting | The TRC Company |
+| Company Manager | Gillian Roth |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Representative | Philip Rinaldi |
+| Producer | Lincoln Center Theater |
 | advertising | Frank Verlizzo |
 | assistant company manager | Josh Lowenthal |
 | casting | Tara Rubin Casting |
@@ -470,6 +655,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ilyse Bosch |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Perry Cline |
 | assistant stage manager | Ilyse Bosch |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Perry Cline |
@@ -482,6 +670,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Arrangements | Tom Fay |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
+| Music Contractor | Seymour Red Press |
+| New Book | John Weidman, Timothy Crouse |
+| Original Book | Guy Bolton, Howard Lindsay, P G Wodehouse, Russel Crouse |
+| Poster Design | James McMullan |
 | book revisions | John Weidman |
 | bookwriter | P G Wodehouse |
 | bookwriter (revised book (1987)) | John Weidman |

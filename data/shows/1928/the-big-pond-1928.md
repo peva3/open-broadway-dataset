@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-08-21"
-  closing: null
+  closing: "1928-10-01"
 counts:
   previews: null
   performances: 47
@@ -22,7 +22,7 @@ venues:
     - name: "Bijou Theatre"
       city: "New York"
       start: "1928-08-21"
-      end: null
+      end: "1928-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -101,7 +101,17 @@ people:
       role: "director (staging)"
       name: "Edwin H Knopf"
       person_id: "28494"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Edwin H Knopf"
+      person_id: "28494"
+  producers:
+    - role: "Producer"
+      name: "Edwin H Knopf"
+      person_id: "28494"
+    - role: "Producer"
+      name: "William P. Farnsworth"
+      person_id: "pbp-williampfarnsworth"
   crew: []
   orchestra: []
   replacements: []
@@ -137,7 +147,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -176,12 +185,13 @@ The Big Pond was nominated for the Academy Award for Best Actor for Maurice Chev
 | --- | --- |
 | Opened | 1928-08-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-10-01 |
 | Performances | 47 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Bijou Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -207,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -215,6 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edwin H Knopf |
 | director (staging) | Edwin H Knopf |
 
 ## Design
@@ -223,7 +238,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Edwin H Knopf, William P. Farnsworth |
 
 ## Stage Crew
 
@@ -237,6 +254,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | AE Thomas, George Middleton |
 | playwright | A E Thomas |
 
 ## Box Office
@@ -259,7 +277,6 @@ Although Pierre hopes to use his new position to marry Barbara, he neglects his 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

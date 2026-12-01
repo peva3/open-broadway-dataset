@@ -184,6 +184,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "John C Becher"
+      person_id: "57013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Wylie"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Maid; Ensemble"
+      performer: "Cavada Humphrey"
+      person_id: "15536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Wylie"
+      performer: "Arthur P Keegan"
+      person_id: "7222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comtesse de la Briere"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Butler; Ensemble"
+      performer: "Efrem Zimbalist Jr."
+      person_id: "28702"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,6 +234,18 @@ people:
       role: "director"
       name: "Margaret Webster"
       person_id: "72713"
+    - department: "direction"
+      role: "Director"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "direction"
+      role: "General Press Director"
+      name: "Wolfe Kaufman"
+      person_id: "112078"
     - department: "design"
       role: "costume designer"
       name: "David Ffolkes"
@@ -200,10 +254,21 @@ people:
       role: "scenic designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Ffolkes"
+      person_id: "21728"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "American Repertory Theater"
+      person_id: "pbp-americanrepertorytheater"
   crew:
     - role: "assistant stage manager"
       name: "Donald Keyes"
@@ -211,6 +276,18 @@ people:
     - role: "stage manager"
       name: "Thelma Chandler"
       person_id: "104016"
+    - role: "Stage Manager"
+      name: "Thelma Chandler"
+      person_id: "104016"
+    - role: "Stage Manager"
+      name: "Emery Battis"
+      person_id: "30564"
+    - role: "Assistant Stage Manager"
+      name: "Donald Keyes"
+      person_id: "24292"
+    - role: "Assistant Stage Manager"
+      name: "Cavada Humphrey"
+      person_id: "15536"
   orchestra: []
   replacements: []
 box_office:
@@ -283,6 +360,7 @@ Written before women's suffrage, the play posits that "every woman knows" she is
 | --- | --- |
 | Opened | 1946-11-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-02-15 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -298,10 +376,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Butler; Ensemble | Efrem Zimbalist Jr. |
 | A Maid | Cavada Humphrey |
+| A Maid; Ensemble | Cavada Humphrey |
 | Alick Wylie | Ernest Truex |
 | Charles Venables | Walter Hampden |
 | Comtesse de la Briere | Eva Le Gallienne |
+| Comtesse de la Briere | Eva LeGallienne |
+| David Wylie | Philip Bourneuf |
 | David Wylie | Philip Bourneuf |
 | Ensemble | Theodore Tenley |
 | Ensemble | William Windom |
@@ -313,10 +395,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Eugene Stuckmann |
 | Ensemble | Angus Cairns |
 | Ensemble | John Becher |
+| Ensemble | John C Becher |
 | Ensemble | Anne Jackson |
 | Ensemble | John Straub |
 | Ensemble | Robert Rawlings |
 | James Wylie | Arthur Keegan |
+| James Wylie | Arthur P Keegan |
 | John Shand | Richard Waring |
 | Lady Sybil Tenterden | Mary Alice Moore |
 | Maggie Wylie | June Duprez |
@@ -327,6 +411,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -335,12 +423,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Margaret Webster |
+| General Press Director | Wolfe Kaufman |
+| Technical Director | Paul Morrison |
 | director | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Ffolkes |
+| Scenic Design | Paul Morrison |
 | costume designer | David Ffolkes |
 | scenic designer | Paul Morrison |
 
@@ -348,6 +441,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | John Yorke |
+| Press Represetative | Mary Ward |
+| Producer | American Repertory Theater |
 | general manager | John Yorke |
 | press representative | Mary Ward |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -356,6 +452,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Cavada Humphrey, Donald Keyes |
+| Stage Manager | Emery Battis, Thelma Chandler |
 | assistant stage manager | Donald Keyes |
 | stage manager | Thelma Chandler |
 
@@ -367,6 +465,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James M Barrie |
 | playwright | James M Barrie |
 
 ## Box Office

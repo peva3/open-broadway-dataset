@@ -13,8 +13,8 @@ dates:
   opening: "2011-04-25"
   closing: "2011-06-25"
 counts:
-  previews: null
-  performances: 0
+  previews: 21
+  performances: 72
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -128,7 +128,57 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Head Nun"
+      performer: "Marybeth Hurt"
+      person_id: "76384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "James Davis"
+      person_id: "51398"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Artie Shaughnessy"
+      performer: "Jim Bracchitta"
+      person_id: "55445"
+      covers: null
+      start: null
+      end: null
+    - character: "Bananas Shaughnessy; Head Nun; Second Nun"
+      performer: "Katie Kreisler"
+      person_id: "62765"
+      covers: null
+      start: null
+      end: null
+    - character: "Bunny Flingus"
+      performer: "Susan Bennett"
+      person_id: "102030"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Einhorn"
+      performer: "Tally Sessions"
+      person_id: "102967"
+      covers: null
+      start: null
+      end: null
+    - character: "Corrinna Stroller; Little Nun"
+      performer: "Amelia McClain"
+      person_id: "4268"
+      covers: null
+      start: null
+      end: null
+    - character: "Ronnie Shaughnessy"
+      performer: "James Davis"
+      person_id: "51398"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -142,6 +192,18 @@ people:
       person_id: "79042"
     - department: "direction"
       role: "fight director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "David Cromer"
+      person_id: "21645"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Michael Padden"
+      person_id: "79042"
+    - department: "direction"
+      role: "Fight Director"
       name: "Thomas Schall"
       person_id: "104739"
     - department: "design"
@@ -180,10 +242,97 @@ people:
       role: "hair and wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Sound Design"
+      name: "Josh Schmidt"
+      person_id: "60326"
+    - department: "design"
+      role: "Hair/Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Moria Clinton"
+      person_id: "81821"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Joshua Reid"
+      person_id: "60369"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
   producers:
     - role: "producer"
       name: "Stuart Thompson"
       person_id: "101874"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "Jean Doumanian"
+      person_id: "pbp-jeandoumanian"
+    - role: "Producer"
+      name: "Mary Lu Roffe"
+      person_id: "pbp-maryluroffe"
+    - role: "Producer"
+      name: "Susan Quint Gallin"
+      person_id: "pbp-susanquintgallin"
+    - role: "Producer"
+      name: "Rodger Hess"
+      person_id: "95295"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Scott Landis"
+      person_id: "99011"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -192,6 +341,12 @@ people:
       name: "Barclay Stiff"
       person_id: "8440"
     - role: "stage manager"
+      name: "Kelly Beaulieu"
+      person_id: "63071"
+    - role: "Production Stage Manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "Stage Manager"
       name: "Kelly Beaulieu"
       person_id: "63071"
   orchestra: []
@@ -299,10 +454,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -342,8 +495,9 @@ The House of Blue Leaves is a play by American playwright John Guare which premi
 | --- | --- |
 | Opened | 2011-04-25 |
 | Previewed from | 2011-04-04 |
+| Previews | 21 |
 | Closed | 2011-06-25 |
-| Performances | unknown |
+| Performances | 72 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Walter Kerr Theatre, New York |
@@ -364,8 +518,10 @@ No pre-Broadway engagement recorded.
 | Bunny Flingus | Jennifer Jason Leigh |
 | Corrinna Stroller | Alison Pill |
 | Head Nun | Mary Beth Hurt |
+| Head Nun | Marybeth Hurt |
 | Little Nun | Amelia McClain |
 | Little Nun | Halley Feiffer |
+| Policeman | James Davis |
 | Policeman | Jimmy Davis |
 | Ronnie Shaughnessy | Christopher Abbott |
 | Second Nun | Susan Bennett |
@@ -376,7 +532,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Artie Shaughnessy | Jim Bracchitta | Understudy/Swing |
+| Bananas Shaughnessy; Head Nun; Second Nun | Katie Kreisler | Understudy/Swing |
+| Billy Einhorn | Tally Sessions | Understudy/Swing |
+| Bunny Flingus | Susan Bennett | Understudy/Swing |
+| Corrinna Stroller; Little Nun | Amelia McClain | Understudy/Swing |
+| Ronnie Shaughnessy | James Davis | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -386,6 +553,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Michael Padden |
+| Director | David Cromer |
+| Fight Director | Thomas Schall |
 | assistant director | Michael Padden |
 | director | David Cromer |
 | fight director | Thomas Schall |
@@ -394,6 +564,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Moria Clinton |
+| Associate Lighting Designer | Jen Schriever |
+| Associate Scenic Designer | Christine Peters, Lauren Alvarez |
+| Associate Sound Designer | Joanna Lynne Staub, Joshua Reid |
+| Costume Design | Jane Greenwood |
+| Hair/Wig Design | Tom Watson |
+| Lighting Design | Brian MacDevitt |
+| Scenic Design | Scott Pask |
+| Sound Design | Fitz Patton, Josh Schmidt |
 | associate costume designer | Moria Clinton |
 | associate lighting designer | Jennifer Schriever |
 | associate scenic designer | Christine Peters |
@@ -408,6 +587,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Melcap Casting |
+| Company Manager | Chris Morey |
+| Digital and Interactive Marketing | AKA |
+| General Manager | Marshall B Purdy |
+| Marketing | AKA |
+| Press Representative | Aperture Public Relations, Chris Boneau, Heath Schwartz, Michael Strassheim |
+| Producer | Jean Doumanian, Jon B Platt, Mary Lu Roffe, Rodger Hess, Roy Furman, Ruth Hendel, Scott Landis, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stuart Thompson, Susan Quint Gallin, The Araca Group |
 | advertising | Inc. Serino Coyne |
 | casting | Melcap Casting |
 | company manager | Chris Morey |
@@ -419,6 +606,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Barclay Stiff |
+| Stage Manager | Kelly Beaulieu |
 | production manager | Aurora Productions |
 | production stage manager | Barclay Stiff |
 | stage manager | Kelly Beaulieu |
@@ -431,6 +620,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Howard Samuelsohn |
+| General Management | Stuart Thompson Productions |
+| Photographer | Joan Marcus |
+| Playwright | John Guare |
+| Production Management | Aurora Productions |
 | dialect coach | Howard Samuelsohn |
 | moving light programmer | Timothy F Rogers |
 | playwright | John Guare |
@@ -474,13 +668,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

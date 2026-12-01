@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-09-26"
-  closing: null
+  closing: "1928-06-02"
 counts:
   previews: null
   performances: 288
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1927-09-26"
-      end: null
+      end: "1928-06-02"
       note: null
   pre_broadway:
     flagged: false
@@ -198,6 +198,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Departing Guest; An Actor"
+      performer: "Phil Sheridan"
+      person_id: "89627"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,10 +213,20 @@ people:
       role: "director (staging)"
       name: "Paul Dickey"
       person_id: "87557"
+    - department: "direction"
+      role: "Staging"
+      name: "Paul Dickey"
+      person_id: "87557"
   producers:
     - role: "producer"
       name: "Crosby Gaige"
       person_id: "20060"
+    - role: "Producer"
+      name: "Crosby Gaige"
+      person_id: "20060"
+    - role: "Producer"
+      name: "Earle Boothe"
+      person_id: "26464"
   crew: []
   orchestra: []
   replacements: []
@@ -245,7 +262,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -285,12 +301,13 @@ It was adapted for a 1929 early talking film of the same name, now considered lo
 | --- | --- |
 | Opened | 1927-09-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-06-02 |
 | Performances | 288 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -303,6 +320,7 @@ No pre-Broadway engagement recorded.
 | "Chuck" Bradford | Frank Hearn |
 | "Shorty" Jones | Eddie Heron |
 | A Departing Guest | Phil Sheridan |
+| A Departing Guest; An Actor | Phil Sheridan |
 | Alice Allen | Gladys Crolius |
 | Annie Todd | Daphne Wilson |
 | Bert Savage | Thomas Joyce |
@@ -331,6 +349,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -339,6 +361,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Paul Dickey |
 | director (staging) | Paul Dickey |
 
 ## Design
@@ -349,6 +372,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Crosby Gaige, Earle Boothe |
 | producer | Crosby Gaige |
 
 ## Stage Crew
@@ -363,6 +387,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James Gleason |
 | playwright | James Gleason |
 
 ## Box Office
@@ -388,7 +413,6 @@ Act III (Same as Act II. Next day, early afternoon.) Emma and Mickey have reconc
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

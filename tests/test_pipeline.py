@@ -176,6 +176,39 @@ def test_empty_sections_still_render_with_placeholders():
     assert "No plot summary recorded." in text
 
 
+def test_understudy_credit_clears_the_no_understudies_flag():
+    show = make_show(
+        theatre_id="1225",
+        theatre_name="Ziegfeld Theatre",
+        credits=(
+            Credit("7", "Performer", "Cap'n Andy"),
+            Credit("7", "Understudy", "Cap'n Andy"),
+        ),
+    )
+    data = front_matter(render_show(show, PEOPLE, THEATRES))
+    assert len(data["people"]["understudies"]) == 1
+    assert "no-understudies" not in data["flags"]
+    assert "No understudies, standbys or swings recorded." not in render_show(
+        show, PEOPLE, THEATRES
+    )
+
+
+def test_cast_replacements_are_kept_out_of_the_original_cast():
+    show = make_show(
+        theatre_id="1225",
+        theatre_name="Ziegfeld Theatre",
+        credits=(
+            Credit("7", "Performer", "Cap'n Andy"),
+            Credit("7", "Replacement Performer", "Cap'n Andy"),
+        ),
+    )
+    text = render_show(show, PEOPLE, THEATRES)
+    data = front_matter(text)
+    assert [row["character"] for row in data["people"]["cast"]] == ["Cap'n Andy"]
+    assert data["people"]["replacements"][0]["role"] == "Replacement Performer"
+    assert "## Cast Replacements" in text
+
+
 def test_wikipedia_match_is_merged_into_front_matter_and_body():
     wiki = WikiMatch(
         pageid=429885,

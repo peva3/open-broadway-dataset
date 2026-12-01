@@ -10,11 +10,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-12-14"
   opening: "2000-01-11"
   closing: "2000-04-16"
 counts:
-  previews: null
+  previews: 24
   performances: 120
   intermissions: 1
 runtime_minutes: null
@@ -185,7 +185,91 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Faith Prince"
+      person_id: "33387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rex Robbins"
+      person_id: "92332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rita; Young Julia Morkan"
+      performer: "Daisy Eagan"
+      person_id: "20457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Angela Christian"
+      person_id: "4947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donna Lynne Champlin"
+      person_id: "24460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephen Bogardus"
+      person_id: "101205"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Aunt Julia Morkan; Aunt Kate Morkan; Mrs. Malins"
+      performer: "Patricia Kilgarriff"
+      person_id: "87027"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Jane Morkan; Miss Molly Ivors"
+      performer: "Donna Lynne Champlin"
+      person_id: "24460"
+      covers: null
+      start: null
+      end: null
+    - character: "Freddy Malins; Gabriel Conroy"
+      performer: "Sean Cullen"
+      person_id: "99121"
+      covers: null
+      start: null
+      end: null
+    - character: "Gretta Conroy"
+      performer: "Anne Runolfsson"
+      person_id: "5906"
+      covers: null
+      start: null
+      end: null
+    - character: "Bartell D'Arcy; Mr. Browne"
+      performer: "Gannon McHale"
+      person_id: "37572"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily; Rita; Young Julia Morkan"
+      performer: "Angela Christian"
+      person_id: "4947"
+      covers: null
+      start: null
+      end: null
+    - character: "Michael"
+      performer: "Brandon Sean Wardell"
+      person_id: "12671"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -201,10 +285,38 @@ people:
       role: "orchestrator"
       name: "Shaun Davey"
       person_id: "99570"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charles Prince"
+      person_id: "16856"
+    - department: "music"
+      role: "Conductor"
+      name: "Charles Prince"
+      person_id: "16856"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Deborah Abramson"
+      person_id: "22657"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Shaun Davey"
+      person_id: "99570"
     - department: "direction"
       role: "choreographer"
       name: "Seán Curran"
       person_id: "99396"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Seán Curran"
+      person_id: "99396"
+    - department: "direction"
+      role: "Playwrights Horizons Artistic Director"
+      name: "Tim Sanford"
+      person_id: "pbp-timsanford"
     - department: "design"
       role: "costume designer"
       name: "Jane Greenwood"
@@ -221,6 +333,30 @@ people:
       role: "sound designer"
       name: "Scott Lehrer"
       person_id: "99012"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -228,6 +364,15 @@ people:
     - role: "producer"
       name: "Gregory Mosher"
       person_id: "41996"
+    - role: "Producer"
+      name: "Gregory Mosher"
+      person_id: "41996"
+    - role: "Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
+    - role: "Original Producer"
+      name: "Playwrights Horizons"
+      person_id: "90253"
   crew:
     - role: "stage manager"
       name: "Daniel Da Silva"
@@ -235,6 +380,15 @@ people:
     - role: "production stage manager"
       name: "Matthew Silver"
       person_id: "76773"
+    - role: "Production Stage Manager"
+      name: "Matthew Silver"
+      person_id: "76773"
+    - role: "Stage Manager"
+      name: "Daniel Da Silva"
+      person_id: "20892"
+    - role: "Assistant Stage Manager"
+      name: "Henry Meiman"
+      person_id: "pbp-henrymeiman"
   orchestra:
     - instrument: "flute"
       performer: "Shinkai"
@@ -256,7 +410,47 @@ people:
       performer: "Tom Partington"
       person_id: "105551"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "Deborah Abramson"
+      person_id: "22657"
+      chair: null
+    - instrument: "Cello"
+      performer: "Daniel Barrett"
+      person_id: "20862"
+      chair: null
+    - instrument: "Flute"
+      performer: "Gen Shinkai"
+      person_id: "pbp-genshinkai"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Steve Benson"
+      person_id: "101483"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Jackie Leclair"
+      person_id: "50814"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Tom Partington"
+      person_id: "105551"
+      chair: null
+    - instrument: "Violin"
+      performer: "Louise Owen"
+      person_id: "69572"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Alice Cannon"
+      person_id: "3185"
+      character: "Aunt Julia Morkan; Aunt Kate Morkan; Mrs. Malins"
+    - role: "Replacement Performer"
+      name: "Russell Arden Koplin"
+      person_id: "pbp-russellardenkoplin"
+      character: "Lily; Rita; Young Julia Morkan"
+    - role: "Replacement Performer"
+      name: "Jennifer Lee Andrews"
+      person_id: "54561"
+      character: "Mary Jane Morkan; Miss Molly Ivors"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-12-19"
@@ -450,11 +644,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -492,7 +683,8 @@ James Joyce's The Dead is a Broadway musical by Richard Nelson and Shaun Davey b
 | Field | Value |
 | --- | --- |
 | Opened | 2000-01-11 |
-| Previewed from | — |
+| Previewed from | 1999-12-14 |
+| Previews | 24 |
 | Closed | 2000-04-16 |
 | Performances | 120 |
 | Intermissions | 1 |
@@ -529,18 +721,44 @@ No pre-Broadway engagement recorded.
 | Mrs. Malins | Paddy Croft |
 | Rita | Daisy Eagan |
 | Rita | Angela Christian |
+| Rita; Young Julia Morkan | Daisy Eagan |
+| Unnamed role | Stephen Bogardus |
+| Unnamed role | Donna Lynne Champlin |
+| Unnamed role | Faith Prince |
+| Unnamed role | Angela Christian |
+| Unnamed role | Rex Robbins |
 | Violinist | Louise Owen |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aunt Julia Morkan; Aunt Kate Morkan; Mrs. Malins | Patricia Kilgarriff | Understudy/Swing |
+| Bartell D'Arcy; Mr. Browne | Gannon McHale | Understudy/Swing |
+| Freddy Malins; Gabriel Conroy | Sean Cullen | Understudy/Swing |
+| Gretta Conroy | Anne Runolfsson | Understudy/Swing |
+| Lily; Rita; Young Julia Morkan | Angela Christian | Understudy/Swing |
+| Mary Jane Morkan; Miss Molly Ivors | Donna Lynne Champlin | Understudy/Swing |
+| Michael | Brandon Sean Wardell | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aunt Julia Morkan; Aunt Kate Morkan; Mrs. Malins | Alice Cannon | Replacement Performer |
+| Lily; Rita; Young Julia Morkan | Russell Arden Koplin | Replacement Performer |
+| Mary Jane Morkan; Miss Molly Ivors | Jennifer Lee Andrews | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Deborah Abramson |
+| Conductor | Charles Prince |
+| Musical Director | Charles Prince |
+| Orchestrations | Shaun Davey |
 | associate musical director | Deborah Abramson |
 | musical director | "ii" Charles Prince |
 | orchestrator | Shaun Davey |
@@ -549,12 +767,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Seán Curran |
+| Director | Richard Nelson |
+| Playwrights Horizons Artistic Director | Tim Sanford |
 | choreographer | Seán Curran |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | MaryAnn D Smith |
+| Costume Design | Jane Greenwood |
+| Hair Design | Paul Huntley |
+| Lighting Design | Jennifer Tipton |
+| Sound Design | Scott Lehrer |
+| Wig Design | Paul Huntley |
 | costume designer | Jane Greenwood |
 | lighting designer | Jennifer Tipton |
 | sound designer | Scott Lehrer |
@@ -564,6 +791,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Wilner Advertising |
+| Casting | James Calleri, Mark Bennett |
+| General Manager | Edward J Nelson, Lynn Landis |
+| General Press Representative | The Publicity Office |
+| Marketing | The Karpel Group |
+| Original Producer | Playwrights Horizons |
+| Press Representative | Bob Fennell, Brett Oberman, Marc Thibodeau, Michael S Borowski |
+| Producer | Arielle Tepper, Gregory Mosher |
 | casting | James Calleri |
 | company manager | Edward J Nelson |
 | general manager | Lynn Landis |
@@ -576,6 +811,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Henry Meiman |
+| Production Stage Manager | Matthew Silver |
+| Stage Manager | Daniel Da Silva |
 | production stage manager | Matthew Silver |
 | stage manager | Daniel Da Silva |
 
@@ -583,6 +821,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Cello | Daniel Barrett |
+| Flute | Gen Shinkai |
+| Guitar | Steve Benson |
+| Oboe/English Horn | Jackie Leclair |
+| Percussion | Tom Partington |
+| Piano | Deborah Abramson |
+| Violin | Louise Owen |
 | flute | Shinkai |
 | guitar | Steve Benson |
 | oboe/english horn | Jackie Leclair |
@@ -593,6 +838,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "The Dead" | James Joyce |
+| Book | Richard Nelson |
+| Dialect Coach | Stephen Gabis |
+| Lyrics Conception and Adaptation | Richard Nelson, Shaun Davey |
+| Music | Shaun Davey |
+| Music Copyist | Emily Grishman, Sarah M. Burns |
+| Photographer | Joan Marcus |
+| Set Design | David Jenkins |
+| Synthesizer/Harmonium | Virginia Pike |
+| Technical Supervisor | Drew Siccardi |
 | cellist | Daniel Barrett |
 | conceiver | Richard Nelson |
 | dialect coach | Stephen Gabis |
@@ -644,13 +899,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1973-03-11"
       end: "1973-03-11"
@@ -345,6 +345,237 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "George Lee Andrews"
+      person_id: "39020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Blyden"
+      person_id: "64651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Browning"
+      person_id: "102044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Len Cariou"
+      person_id: "65919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Cassidy"
+      person_id: "50132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dorothy Collins"
+      person_id: "24958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steve Elmore"
+      person_id: "101510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harvey Evans"
+      person_id: "44563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hermione Gingold"
+      person_id: "46876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laurence Guittard"
+      person_id: "65120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pamela Hall"
+      person_id: "86638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ron Holgate"
+      person_id: "95631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Beth Howland"
+      person_id: "10309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Glynis Johns"
+      person_id: "41178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Justine Johnston"
+      person_id: "61618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Kert"
+      person_id: "64733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark Lambert"
+      person_id: "74696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Angela Lansbury"
+      person_id: "4963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Victoria Mallory"
+      person_id: "107298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary McCarty"
+      person_id: "76080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donna McKechnie"
+      person_id: "24465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John McMartin"
+      person_id: "58130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pamela Myers"
+      person_id: "86664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kurt Peterson"
+      person_id: "64229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alice Playten"
+      person_id: "3428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Teri Ralston"
+      person_id: "103477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chita Rivera"
+      person_id: "17643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marti Rolph"
+      person_id: "75196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Virginia Sandifur"
+      person_id: "108018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ethel Shutta"
+      person_id: "32193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alexis Smith"
+      person_id: "2821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tony Stevens"
+      person_id: "105971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Walker"
+      person_id: "83611"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -357,6 +588,10 @@ people:
       role: "composer"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
     - department: "direction"
       role: "director"
       name: "Burt Shevelove"
@@ -365,8 +600,20 @@ people:
       role: "choreographer"
       name: "Donna McKechnie"
       person_id: "24465"
+    - department: "direction"
+      role: "Director"
+      name: "Burt Shevelove"
+      person_id: "13562"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donna McKechnie"
+      person_id: "24465"
     - department: "design"
       role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
   producers:
@@ -374,6 +621,9 @@ people:
       name: "Craig Zadan"
       person_id: "20012"
     - role: "producer"
+      name: "Kurt Peterson"
+      person_id: "64229"
+    - role: "Producer"
       name: "Kurt Peterson"
       person_id: "64229"
   crew: []
@@ -433,7 +683,7 @@ sources:
 
 # Sondheim: A Musical Tribute
 
-*Original concert · opened 11 March 1973 at the Shubert Theatre (Broadway), New York*
+*Original concert · opened 11 March 1973 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -441,11 +691,12 @@ sources:
 | --- | --- |
 | Opened | 1973-03-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1973-03-11 |
 | Performances | 1 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -501,6 +752,39 @@ No pre-Broadway engagement recorded.
 | Special Guest | Leonard Bernstein |
 | Special Guest | Mary Rodgers |
 | Special Guest | Sheldon Harnick |
+| Unnamed role | Steve Elmore |
+| Unnamed role | Susan Browning |
+| Unnamed role | Beth Howland |
+| Unnamed role | Teri Ralston |
+| Unnamed role | Tony Stevens |
+| Unnamed role | Victoria Mallory |
+| Unnamed role | Virginia Sandifur |
+| Unnamed role | Chita Rivera |
+| Unnamed role | Donna McKechnie |
+| Unnamed role | Dorothy Collins |
+| Unnamed role | Alexis Smith |
+| Unnamed role | Ethel Shutta |
+| Unnamed role | Alice Playten |
+| Unnamed role | George Lee Andrews |
+| Unnamed role | Glynis Johns |
+| Unnamed role | Harvey Evans |
+| Unnamed role | Hermione Gingold |
+| Unnamed role | Angela Lansbury |
+| Unnamed role | Jack Cassidy |
+| Unnamed role | John McMartin |
+| Unnamed role | Justine Johnston |
+| Unnamed role | Kurt Peterson |
+| Unnamed role | Larry Blyden |
+| Unnamed role | Larry Kert |
+| Unnamed role | Laurence Guittard |
+| Unnamed role | Len Cariou |
+| Unnamed role | Mark Lambert |
+| Unnamed role | Marti Rolph |
+| Unnamed role | Mary McCarty |
+| Unnamed role | Nancy Walker |
+| Unnamed role | Pamela Hall |
+| Unnamed role | Pamela Myers |
+| Unnamed role | Ron Holgate |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -508,10 +792,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Paul Gemignani |
 | composer | Stephen Sondheim |
 | musical director | Paul Gemignani |
 
@@ -519,6 +808,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Donna McKechnie |
+| Director | Burt Shevelove |
 | choreographer | Donna McKechnie |
 | director | Burt Shevelove |
 
@@ -526,12 +817,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Tharon Musser |
 | lighting designer | Tharon Musser |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Kurt Peterson |
 | producer | Kurt Peterson |
 | producer (in association with) | Craig Zadan |
 
@@ -547,6 +840,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume coordination | Florence Klotz |
+| Featured Songs | Jule Styne, Leonard Bernstein, Richard Rodgers, Stephen Sondheim |
+| Featured Songs with Lyrics | Stephen Sondheim |
+| Musical Coordinator | Jonathan Tunick |
+| Produced in association with | Craig Zadan, Neil Appelbaum |
+| Special Guest | Anthony Perkins, Burt Shevelove, Diana Shumlin, George Furth, Goddard Lieberson, Harold Prince, James Goldman, Jule Styne, Leonard Bernstein, Mary Rodgers, Sheldon Harnick |
+| Special arrangements | Jonathan Tunick |
 | musical coordinator | Jonathan Tunick |
 | theatre owner / operator | The Shubert Organization |
 

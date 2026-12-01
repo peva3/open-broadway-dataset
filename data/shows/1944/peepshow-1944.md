@@ -101,6 +101,10 @@ people:
       role: "director (staging)"
       name: "David Burton"
       person_id: "21577"
+    - department: "direction"
+      role: "Staging"
+      name: "David Burton"
+      person_id: "21577"
     - department: "design"
       role: "lighting designer"
       name: "Carl Kent"
@@ -109,10 +113,24 @@ people:
       role: "scenic designer"
       name: "Lemuel Ayers"
       person_id: "65915"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Carl Kent"
+      person_id: "14318"
   producers:
     - role: "producer"
       name: "Ernest Pascal"
       person_id: "31554"
+    - role: "Producer"
+      name: "Ernest Pascal"
+      person_id: "31554"
+    - role: "Producer"
+      name: "Samuel Bronston"
+      person_id: "pbp-samuelbronston"
   crew: []
   orchestra: []
   replacements: []
@@ -178,6 +196,7 @@ sources:
 | --- | --- |
 | Opened | 1944-02-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-02-26 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -209,6 +228,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -217,12 +240,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | David Burton |
 | director (staging) | David Burton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Carl Kent |
+| Scenic Design | Lemuel Ayers |
 | lighting designer | Carl Kent |
 | scenic designer | Lemuel Ayers |
 
@@ -230,6 +256,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Ernest Pascal, Samuel Bronston |
 | producer | Ernest Pascal |
 
 ## Stage Crew
@@ -244,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ernest Pascal |
 | playwright | Ernest Pascal |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-01-14"
-  closing: null
+  closing: "1930-06-28"
 counts:
   previews: null
   performances: 191
@@ -22,7 +22,7 @@ venues:
     - name: "Times Square Theatre"
       city: "New York"
       start: "1930-01-14"
-      end: null
+      end: "1930-06-28"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chorus; Soisette"
+      performer: "Virginia Barnes"
+      person_id: "107787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Suzette"
+      performer: "Ethel Britton"
+      person_id: "31952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Holmes; Man About Town"
+      performer: "Bobby Clark"
+      person_id: "12259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Premiere Danseuse"
+      performer: "Joyce Coles"
+      person_id: "60500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Sergeant"
+      performer: "Walter Fairmont"
+      person_id: "109045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myra Meade"
+      performer: "Ethel Kenyon"
+      person_id: "32088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Herr Konrad"
+      performer: "Maurice Lapue"
+      person_id: "77176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gideon; Man About Town"
+      performer: "Paul McCullough"
+      person_id: "87829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Doris Dumme"
+      performer: "Marion Miller"
+      person_id: "74148"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,6 +220,18 @@ people:
       role: "musical director"
       name: "Hilding Anderson"
       person_id: "47050"
+    - department: "music"
+      role: "Musical Director"
+      name: "Hilding Anderson"
+      person_id: "47050"
+    - department: "direction"
+      role: "Director"
+      name: "Alexander Leftwich"
+      person_id: "2653"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Hale"
+      person_id: "38857"
     - department: "design"
       role: "costume designer"
       name: "Charles LeMaire"
@@ -165,7 +240,18 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+  producers:
+    - role: "Producer"
+      name: "Edgar Selwyn"
+      person_id: "26951"
   crew: []
   orchestra: []
   replacements: []
@@ -201,7 +287,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -242,12 +327,13 @@ The overture is often performed as a stand-alone concert work.
 | --- | --- |
 | Opened | 1930-01-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-06-28 |
 | Performances | 191 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Times Square Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -260,17 +346,26 @@ No pre-Broadway engagement recorded.
 | Anne Draper | Doris Carson |
 | Chorus | Virginia Barnes |
 | Chorus | Marion Miller |
+| Chorus; Doris Dumme | Marion Miller |
+| Chorus; Sergeant | Walter Fairmont |
+| Chorus; Soisette | Virginia Barnes |
+| Chorus; Suzette | Ethel Britton |
 | Colonel Holmes | Bobby Clark |
 | Colonel Holmes | "i" Bobby Clark |
+| Colonel Holmes; Man About Town | Bobby Clark |
+| Doctor; Herr Konrad | Maurice Lapue |
 | Ensemble/Other Roles | Ethel Britton |
 | Ensemble/Other Roles | Ethel Kenyon |
 | Ensemble/Other Roles | Joyce Coles |
 | Gideon | Paul McCullough |
+| Gideon; Man About Town | Paul McCullough |
 | Herr Konrad | Maurice Lapue |
 | Horace J. Fletcher | Dudley Clements |
 | Jim Townsend | Jerry Goff |
 | Joan Fletcher | Margaret Schilling |
 | Mrs. Grace Draper | Blanche Ring |
+| Myra Meade | Ethel Kenyon |
+| Premiere Danseuse | Joyce Coles |
 | Richard K. Sloane | Robert Bentley |
 | Sergeant | Walter Fairmont |
 | Timothy Harper | Gordon Smith |
@@ -281,26 +376,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Hilding Anderson |
 | musical director | Hilding Anderson |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | George Hale |
+| Director | Alexander Leftwich |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire |
+| Scenic Design | Raymond Sovey |
 | costume designer | Charles LeMaire |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Edgar Selwyn |
 
 ## Stage Crew
 
@@ -312,7 +419,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Based on a libretto | George S Kaufman |
+| Book | Morrie Ryskind |
+| Lyrics | Ira Gershwin |
+| Member of Red Nichols' Orchestra | Benny Goodman, Gene Krupa, Glenn Miller, Jack Teagarden, Jimmy Dorsey |
+| Music | George Gershwin |
 
 ## Box Office
 
@@ -332,7 +445,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

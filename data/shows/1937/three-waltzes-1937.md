@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1937-12-25"
       end: "1938-04-09"
@@ -457,10 +457,112 @@ people:
       start: null
       end: null
       note: null
+    - character: "Count Max von Hohenbrunn; Count Otto von Hohenbrunn; Count Rudolph von Hohenbrunn"
+      performer: "Michael Bartlett"
+      person_id: "78451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte Hiller; Franzi Corot Hiller; Marie Hiller"
+      performer: "Gladys Baxter"
+      person_id: "40719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte Hiller; Franzi Corot Hiller; Marie Hiller"
+      performer: "Kitty Carlisle"
+      person_id: "63986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Cavaneau; Field Marshall Count Maximilian von Hohenbrunn; Sackville"
+      performer: "George Baxter"
+      person_id: "38355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Author; Herr Beltramini"
+      performer: "Ralph Bunker"
+      person_id: "91022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herr Difflinger; Louis; Musical Director"
+      performer: "Wheeler Dryden"
+      person_id: "109782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eight Men of Manhattan"
+      performer: "Lipman Dukat"
+      person_id: "67946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor; Leo"
+      performer: "Truman Gaige"
+      person_id: "106273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cameraman; Herbert von Hohenbrunn; Manager"
+      performer: "Alfred Kappeler"
+      person_id: "2986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felix von Hohenbrunn; Reporter; Trevor"
+      performer: "Earl McDonald"
+      person_id: "26415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Counterman; Sebastian"
+      performer: "Len Mence"
+      person_id: "65928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orderly; Page Boy"
+      performer: "William Newgord"
+      person_id: "111234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gendarme; The Ballet Boys"
+      performer: "David Preston"
+      person_id: "22156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barmaid; Miss Waring"
+      performer: "Adele Rich"
+      person_id: "1034"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging and Direction"
+      name: "Hassard Short"
+      person_id: "44615"
     - department: "design"
       role: "costume designer"
       name: "Connie De Pinna"
@@ -469,10 +571,21 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Connie DePinna"
+      person_id: "19443"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew:
     - role: "assistant stage manager"
       name: "Fred Small"
@@ -480,6 +593,12 @@ people:
     - role: "stage manager"
       name: "Robert Calley"
       person_id: "93844"
+    - role: "Stage Manager"
+      name: "Robert Calley"
+      person_id: "93844"
+    - role: "Assistant Stage Manager"
+      name: "Fred Small"
+      person_id: "36638"
   orchestra: []
   replacements: []
 box_office:
@@ -539,7 +658,7 @@ sources:
 
 # Three Waltzes
 
-*Original musical · opened 25 December 1937 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 25 December 1937 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -551,11 +670,12 @@ Three Waltzes (French: Les trois valses) is a 1938 French historical musical fil
 | --- | --- |
 | Opened | 1937-12-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1938-04-09 |
 | Performances | 122 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -568,13 +688,22 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Andre Corot | Ralph Magelssen |
 | Author | Ralph Bunker |
+| Author; Herr Beltramini | Ralph Bunker |
 | Barmaid | Adele Rich |
+| Barmaid; Miss Waring | Adele Rich |
 | Baron Delaunay | Victor Morley |
 | Baroness Delaunay | Ann Andrews |
+| Cameraman; Herbert von Hohenbrunn; Manager | Alfred Kappeler |
 | Charlotte Hiller | Gladys Baxter |
+| Charlotte Hiller; Franzi Corot Hiller; Marie Hiller | Gladys Baxter |
+| Charlotte Hiller; Franzi Corot Hiller; Marie Hiller | Kitty Carlisle |
+| Conductor; Leo | Truman Gaige |
+| Count Max von Hohenbrunn; Count Otto von Hohenbrunn; Count Rudolph von Hohenbrunn | Michael Bartlett |
 | Count Rudolph von Hohenbrunn | Michael Bartlett |
 | Counterman | Len Mence |
+| Counterman; Sebastian | Len Mence |
 | Countess von Hohenbrunn | Marguerita Sylva |
+| Dr. Cavaneau; Field Marshall Count Maximilian von Hohenbrunn; Sackville | George Baxter |
 | Egon von Hohenbrunn | Harry Mestayer |
 | Eight Men of Manhattan | Ted Daniels |
 | Eight Men of Manhattan | Walter Lewis |
@@ -583,12 +712,16 @@ No pre-Broadway engagement recorded.
 | Eight Men of Manhattan | Gene Greenlaw |
 | Eight Men of Manhattan | Jack Phillips |
 | Eight Men of Manhattan | Lipman Duckat |
+| Eight Men of Manhattan | Lipman Dukat |
 | Eight Men of Manhattan | Roger Gerry |
+| Felix von Hohenbrunn; Reporter; Trevor | Earl McDonald |
 | Field Marshall Count Maximilian von Hohenbrunn | George Baxter |
 | Franzi Corot Hiller | Kitty Carlisle |
 | Freddie | Fred Sherman |
+| Gendarme; The Ballet Boys | David Preston |
 | Herbert von Hohenbrunn | Alfred Kappeler |
 | Herr Difflinger | Wheeler Dryden |
+| Herr Difflinger; Louis; Musical Director | Wheeler Dryden |
 | Kalliwoda | Ivy Scott |
 | Karl Brenner | Glenn Anders |
 | Leo | Truman Gaige |
@@ -596,6 +729,7 @@ No pre-Broadway engagement recorded.
 | Lilli Castelli | Ruth MacDonald |
 | Marchesa del Campo | Marion Pierce |
 | Orderly | William Newgord |
+| Orderly; Page Boy | William Newgord |
 | Reporter | Earl McDonald |
 | Scandal Girls/The Ladies | Sylvia Liggett |
 | Scandal Girls/The Ladies | Dana Doran |
@@ -634,18 +768,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging and Direction | Hassard Short |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Connie DePinna |
+| Scenic Design | Watson Barratt |
 | costume designer | Connie De Pinna |
 | scenic designer | Watson Barratt |
 
@@ -653,6 +795,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Sam Lamberg |
+| General Manager | John Shubert |
+| Producer | Messrs Shubert |
 | company manager | Sam Lamberg |
 | general manager | John Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -661,6 +806,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Fred Small |
+| Stage Manager | Robert Calley |
 | assistant stage manager | Fred Small |
 | stage manager | Robert Calley |
 
@@ -672,6 +819,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Hassard Short | Jerome Whyte |
+| Based on Music by | Johann Strauss Jr., Johann Strauss, Sr., Oscar Strauss |
+| Book | Clare Kummer, Rowland Leigh |
+| Dances Staged | Chester Hale |
+| From the Play | Armin Robinson, Paul Knepler |
 | assistant to hassard short | Jerome Whyte |
 | bookwriter | Rowland Leigh |
 | theatre owner / operator | Select Operating Corporation |

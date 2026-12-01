@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-12-21"
-  closing: null
+  closing: "1935-02-16"
 counts:
   previews: null
   performances: 67
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1934-12-21"
-      end: null
+      end: "1935-02-16"
       note: null
   pre_broadway:
     flagged: false
@@ -101,12 +101,23 @@ people:
       role: "director (staging)"
       name: "Sidney Howard"
       person_id: "100109"
+    - department: "direction"
+      role: "Staging"
+      name: "Sidney Howard"
+      person_id: "100109"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Elsie de Wolfe, Inc."
+      person_id: "pbp-elsiedewolfeinc"
   producers:
     - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
   crew: []
@@ -145,7 +156,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -167,7 +177,7 @@ sources:
 
 # Ode to Liberty
 
-*Original play · opened 21 December 1934 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 21 December 1934 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -175,12 +185,13 @@ sources:
 | --- | --- |
 | Opened | 1934-12-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-02-16 |
 | Performances | 67 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -206,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -214,18 +229,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sidney Howard |
 | director (staging) | Sidney Howard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Elsie de Wolfe, Inc. |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Gilbert Miller |
 | producer | Gilbert Miller |
 
 ## Stage Crew
@@ -240,6 +258,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From the French of "Liberte Provisoire" | Michel Duran |
+| Writer | Sidney Howard |
 | playwright | Sidney Howard |
 
 ## Box Office
@@ -260,7 +280,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-09-25"
   opening: "1961-09-26"
   closing: "1961-12-09"
 counts:
-  previews: null
+  previews: 1
   performances: 87
   intermissions: 1
 runtime_minutes: null
@@ -93,6 +93,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Howard Alk"
+      person_id: "47347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Alan Arkin"
+      person_id: "1751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Severn Darden"
+      person_id: "99360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Andrew Duncan"
+      person_id: "4691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Barbara Harris"
+      person_id: "8245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mina Kolb"
+      person_id: "80213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paul Sand"
+      person_id: "87968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eugene Troobnick"
+      person_id: "32459"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -105,15 +161,45 @@ people:
       role: "director"
       name: "Paul Sills"
       person_id: "87989"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Sills"
+      person_id: "87989"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+  producers:
+    - role: "Producer"
+      name: "Paul Sills"
+      person_id: "87989"
+    - role: "Producer"
+      name: "Max Liebman"
+      person_id: "77361"
+    - role: "Producer"
+      name: "Bernard Sahlins"
+      person_id: "pbp-bernardsahlins"
+    - role: "Producer"
+      name: "Howard Alk"
+      person_id: "47347"
   crew:
     - role: "stage manager"
       name: "Gordon Davidson"
       person_id: "41263"
+    - role: "Production Stage Manager"
+      name: "Gordon Davidson"
+      person_id: "41263"
+    - role: "Stage Manager"
+      name: "Jacqueline Chambord"
+      person_id: "pbp-jacquelinechambord"
   orchestra: []
   replacements: []
 box_office:
@@ -179,7 +265,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -208,7 +293,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1961-09-26 |
-| Previewed from | — |
+| Previewed from | 1961-09-25 |
+| Previews | 1 |
 | Closed | 1961-12-09 |
 | Performances | 87 |
 | Intermissions | 1 |
@@ -233,12 +319,24 @@ No pre-Broadway engagement recorded.
 | "The Hoboken Story" performer | Barbara Harris |
 | "The Hoboken Story" performer | Paul Sand |
 | Performer | William Mathieu |
+| Performer | Alan Arkin |
+| Performer | Eugene Troobnick |
+| Performer | Andrew Duncan |
+| Performer | Howard Alk |
+| Performer | Mina Kolb |
+| Performer | Barbara Harris |
+| Performer | Paul Sand |
+| Performer | Severn Darden |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -250,24 +348,33 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Sills |
 | director | Paul Sills |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jesse Long |
+| General Manager | Walter Fried |
+| Press Representative | Arlene Wolf, Ben Washer, Frank Goodman |
+| Producer | Bernard Sahlins, Howard Alk, Max Liebman, Paul Sills |
 | press | Arlene Wolf |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Gordon Davidson |
+| Stage Manager | Jacqueline Chambord |
 | stage manager | Gordon Davidson |
 
 ## Orchestra
@@ -276,7 +383,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music | William Mathieu |
 
 ## Box Office
 
@@ -303,7 +412,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

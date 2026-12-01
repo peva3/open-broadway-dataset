@@ -241,6 +241,10 @@ people:
       role: "director"
       name: "Paul Osborn"
       person_id: "87887"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Osborn"
+      person_id: "87887"
     - department: "design"
       role: "costume designer"
       name: "Aline Bernstein"
@@ -249,10 +253,21 @@ people:
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -318,6 +333,7 @@ sources:
 | --- | --- |
 | Opened | 1943-11-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-12-18 |
 | Performances | 40 |
 | Intermissions | 0 |
@@ -369,6 +385,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -377,12 +397,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Osborn |
 | director | Paul Osborn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Aline Bernstein |
+| Scenic Design | Stewart Chaney |
 | costume designer | Aline Bernstein |
 | scenic designer | Stewart Chaney |
 
@@ -390,6 +413,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -404,6 +428,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | Richard Hughes |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
+| Writer | Paul Osborn |
 | playwright | Paul Osborn |
 | production supervisor | Lawrence Langner |
 

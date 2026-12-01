@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-01-10"
-  closing: null
+  closing: "1927-07-23"
 counts:
   previews: null
   performances: 232
@@ -22,7 +22,7 @@ venues:
     - name: "Gaiety Theatre"
       city: "New York"
       start: "1927-01-10"
-      end: null
+      end: "1927-07-23"
       note: null
   pre_broadway:
     flagged: false
@@ -94,29 +94,32 @@ people:
       role: "director"
       name: "Bertrand Robinson"
       person_id: "10104"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "direction"
+      role: "Director"
+      name: "Bertrand Robinson"
+      person_id: "10104"
   producers: []
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1995-06-04"
-  last_week: "1995-06-04"
-  weeks: 1
-  total_gross: 229369
-  total_attendance: 6007
-  total_performances: 8
-  average_ticket: 38.18
-  average_capacity_pct: 47.0
-  best_week: "1995-06-04"
-  best_week_gross: 229369
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1995-06-04"
-      gross: 229369
-      attendance: 6007
-      capacity_pct: 47.0
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: null
   url: null
@@ -133,13 +136,14 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -152,9 +156,6 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Tommy
@@ -167,12 +168,13 @@ sources:
 | --- | --- |
 | Opened | 1927-01-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-07-23 |
 | Performances | 232 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Gaiety Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -197,6 +199,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -205,6 +211,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bertrand Robinson, Howard Lindsay |
 | director | Bertrand Robinson |
 
 ## Design
@@ -227,24 +234,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bertrand Robinson, Howard Lindsay |
 | playwright | Bertrand Robinson |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 1 |
-| First report | 1995-06-04 |
-| Last report | 1995-06-04 |
-| Total gross | $229,369 |
-| Paid attendance | 6,007 |
-| Reported performances | 8 |
-| Average ticket | $38.18 |
-| Average capacity | 47.0% |
-| Best week | 1995-06-04 · $229,369 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -260,19 +255,18 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

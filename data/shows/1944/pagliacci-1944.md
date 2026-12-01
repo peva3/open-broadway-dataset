@@ -93,6 +93,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Canio; Canio"
+      performer: "Norbert Ardelli"
+      person_id: "85239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tonio; Tonio"
+      performer: "John DeSurra"
+      person_id: "57252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nedda; Nedda"
+      performer: "Irma Gonzalez"
+      person_id: "48667"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -105,8 +126,16 @@ people:
       role: "composer"
       name: "Ruggiero Leoncavallo"
       person_id: "96856"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jean Morel"
+      person_id: "53677"
     - department: "direction"
       role: "director (staging)"
+      name: "William Wymetal"
+      person_id: "111734"
+    - department: "direction"
+      role: "Director"
       name: "William Wymetal"
       person_id: "111734"
   producers: []
@@ -175,6 +204,7 @@ sources:
 | --- | --- |
 | Opened | 1944-11-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-11-25 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -194,11 +224,14 @@ No pre-Broadway engagement recorded.
 | Beppo | Romolo Di Spirito |
 | Canio | Eric Rowton |
 | Canio | Norbert Ardelli |
+| Canio; Canio | Norbert Ardelli |
 | Nedda | Irma Gonzalez |
 | Nedda | Natalie Bodanya |
+| Nedda; Nedda | Irma Gonzalez |
 | Silvio | Eduardo Rael |
 | Tonio | Jess Walters |
 | Tonio | John DeSurra |
+| Tonio; Tonio | John DeSurra |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -206,10 +239,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Jean Morel |
 | composer | Ruggiero Leoncavallo |
 | musical director | Jean Morel |
 
@@ -217,6 +255,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Wymetal |
 | director (staging) | William Wymetal |
 
 ## Design
@@ -237,7 +276,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Ruggiero Leoncavallo |
 
 ## Box Office
 

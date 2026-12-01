@@ -7,13 +7,13 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-04-23"
   opening: "1993-04-28"
-  closing: null
+  closing: "1993-05-02"
 counts:
-  previews: null
+  previews: 6
   performances: 5
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1993-04-28"
-      end: null
+      end: "1993-05-02"
       note: null
   pre_broadway:
     flagged: false
@@ -177,6 +177,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Señora Dora Bronco"
+      performer: "Daniela Arcuri"
+      person_id: "21105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Señorita Virginia"
+      performer: "Verónica Gardella"
+      person_id: "107054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosendo Frías"
+      performer: "Fernando Jiménez"
+      person_id: "33707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Señora Rosalinda Bertolini"
+      performer: "Claudia Mendoza"
+      person_id: "18852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Romero Brandán"
+      performer: "Jorge Romano"
+      person_id: "59286"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,10 +220,34 @@ people:
       role: "musical director"
       name: "Luis Stazo"
       person_id: "70145"
+    - department: "music"
+      role: "Musical Director"
+      name: "José Libertella"
+      person_id: "pbp-joselibertella"
+    - department: "music"
+      role: "Musical Director"
+      name: "Luis Stazo"
+      person_id: "70145"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "José Libertella"
+      person_id: "pbp-joselibertella"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Luis Stazo"
+      person_id: "70145"
     - department: "direction"
       role: "choreographer"
       name: "Hector Zaraspe"
       person_id: "44912"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Hector Zaraspe"
+      person_id: "44912"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Arnold Mittelman"
+      person_id: "pbp-arnoldmittelman"
     - department: "design"
       role: "sound designer"
       name: "Jan Nebozenko"
@@ -205,6 +264,26 @@ people:
       role: "lighting designer"
       name: "Richard Pilbrow"
       person_id: "93041"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Pilbrow"
+      person_id: "93041"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dawn Chiang"
+      person_id: "22479"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jan Nebozenko"
+      person_id: "52422"
   producers:
     - role: "producer"
       name: "Irving Schwartz"
@@ -212,6 +291,21 @@ people:
     - role: "executive producer"
       name: "Norman E Rothstein"
       person_id: "85396"
+    - role: "Producer"
+      name: "Mel Howard"
+      person_id: "78011"
+    - role: "Executive Producer"
+      name: "Norman E Rothstein"
+      person_id: "85396"
+    - role: "Producer"
+      name: "Donald K Donald"
+      person_id: "24288"
+    - role: "Producer"
+      name: "Irving Schwartz"
+      person_id: "48803"
+    - role: "Producer"
+      name: "Concert Productions International"
+      person_id: "pbp-concertproductionsinternational"
   crew:
     - role: "stage manager"
       name: "Jack Gianino"
@@ -219,7 +313,37 @@ people:
     - role: "production stage manager"
       name: "Joe Lorden"
       person_id: "56387"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Joe Lorden"
+      person_id: "56387"
+    - role: "Stage Manager"
+      name: "Jack Gianino"
+      person_id: "50267"
+  orchestra:
+    - instrument: "Bass"
+      performer: "Osvaldo Aulicino"
+      person_id: "86296"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Juan Zunini"
+      person_id: "pbp-juanzunini"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Jorge Orlando"
+      person_id: "pbp-jorgeorlando"
+      chair: null
+    - instrument: "Piano"
+      performer: "Oscar Palermo"
+      person_id: "86254"
+      chair: null
+    - instrument: "Violin"
+      performer: "Eduardo Walczak"
+      person_id: "27629"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mario Abramovich"
+      person_id: "pbp-marioabramovich"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -263,10 +387,7 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -293,13 +414,14 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1993-04-28 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1993-04-23 |
+| Previews | 6 |
+| Closed | 1993-05-02 |
 | Performances | 5 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -323,6 +445,11 @@ No pre-Broadway engagement recorded.
 | Pedro Montero | Jorge Torres |
 | Ricardo | Alberto del Solar |
 | Rodolfo | Daniel Bouchet |
+| Romero Brandán | Jorge Romano |
+| Rosendo Frías | Fernando Jiménez |
+| Señora Dora Bronco | Daniela Arcuri |
+| Señora Rosalinda Bertolini | Claudia Mendoza |
+| Señorita Virginia | Verónica Gardella |
 | The Lieutenant | Juan Corvalán |
 | Unnamed role | Verónica Gardella |
 | Unnamed role | Claudia Mendoza |
@@ -337,22 +464,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | José Libertella, Luis Stazo |
+| Musical Director | José Libertella, Luis Stazo |
 | musical director | Luis Stazo |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Arnold Mittelman |
+| Choreographer | Hector Zaraspe |
 | choreographer | Hector Zaraspe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Falabella |
+| Lighting Design | Dawn Chiang, Richard Pilbrow |
+| Scenic Design | John Falabella |
+| Sound Design | Jan Nebozenko |
 | costume designer | John Falabella |
 | lighting designer | Richard Pilbrow |
 | logo designer | Ricardo Carpani |
@@ -362,6 +501,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran Advertising, Ltd. |
+| Company Manager | Julie Crosby |
+| Executive Producer | Norman E Rothstein |
+| General Manager | Norman Rothstein &amp; Associates, Inc. |
+| General Press Representative | Aperture Public Relations |
+| Producer | Concert Productions International, Donald K Donald, Irving Schwartz, Mel Howard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Julie Crosby |
 | executive producer | Norman E Rothstein |
@@ -373,17 +518,33 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Joe Lorden |
+| Stage Manager | Jack Gianino |
 | production stage manager | Joe Lorden |
 | stage manager | Jack Gianino |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Osvaldo Aulicino |
+| Keyboard | Juan Zunini |
+| Percussion | Jorge Orlando |
+| Piano | Oscar Palermo |
+| Violin | Eduardo Walczak, Mario Abramovich |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Bandoneón | José Libertella, Luis Stazo, Tomás Giannini |
+| Conception for Entire Production | Mel Howard |
+| Dance Captain | Alicia Cruzado |
+| Music Arrangements | José Libertella, Luis Stazo |
+| Originally presented | The Coconut Grove Playhouse |
+| Production Coordinator | Percy Gibson |
+| Synthesizer | Juan Zunini |
+| Technical | Val Medina |
 | dance captain | Alicia Cruzado |
 | production coordinator | Percy Gibson |
 | technical supervisor | Val Medina |
@@ -420,10 +581,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

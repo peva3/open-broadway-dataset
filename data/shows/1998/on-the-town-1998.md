@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-10-20"
   opening: "1998-11-19"
   closing: "1999-01-17"
 counts:
-  previews: null
+  previews: 32
   performances: 69
   intermissions: 1
 runtime_minutes: null
@@ -303,7 +303,235 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Little Old Lady; Madame Maude P. Dilly"
+      performer: "Mary Testa"
+      person_id: "76296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diana Dream; Miss Turnstiles Announcer; Senorita Dolores Dolores; Woman of Carnegie Hall"
+      performer: "Nora Cole"
+      person_id: "85179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "New Sailor in Town; Dance Ensemble"
+      performer: "Brad Aspel"
+      person_id: "12557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quartet; Waldo Figment; Person of New York"
+      performer: "Tom Aulino"
+      person_id: "105282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diamond Eddie Girl; Pas de Deux Dancer; Dance Ensemble"
+      performer: "Kristine Bendul"
+      person_id: "64179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "New Sailor in Town; Primitive Man; Dance Ensemble"
+      performer: "Stephen Campanella"
+      person_id: "101217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "New Sailor in Town; Policeman; Quartet"
+      performer: "Christopher F Davis"
+      person_id: "18066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mannequin; Dance Ensemble"
+      performer: "Dottie Earle"
+      person_id: "pbp-dottieearle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diamond Eddie Girl; Mannequin; Dance Ensemble"
+      performer: "Jennifer Frankel"
+      person_id: "54524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pas de Deux Dancer; Dance Ensemble"
+      performer: "Darren Gibson"
+      person_id: "21323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diamond Eddie Master of Ceremonies; Mr. S. Uperman; Quartet; Person of New York"
+      performer: "Blake Hammond"
+      person_id: "11714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diamond Eddie Girl; Mannequin; Dance Ensemble"
+      performer: "Amy Heggins"
+      person_id: "4373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quartet; Rajah Bimmy; Subway Bill Poster; Person of New York"
+      performer: "John Jellison"
+      person_id: "57838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flossie; Woman of Carnegie Hall; Person of New York"
+      performer: "Linda Mugleston"
+      person_id: "67801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Turnstiles Announcer; Workman; Person of New York"
+      performer: "Gregory Emanuel Rahming"
+      person_id: "41963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diamond Eddie Girl; Dance Ensemble"
+      performer: "Keenah Reid"
+      person_id: "62939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diamond Eddie Girl; Mannequins; Primitive Woman; Dance Ensemble"
+      performer: "Judine Hawkins Richárd"
+      person_id: "60660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flossie's Friend; Woman of Carnegie Hall; Person of New York"
+      performer: "Chandra Wilson"
+      person_id: "15807"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Diamond Eddie Master of Ceremonies; Miss Turnstiles Announcer; Mr. S. Uperman; Rajah Bimmy; Subway Bill Poster; Waldo Figment; Workman"
+      performer: "David Lowenstein"
+      person_id: "22010"
+      covers: null
+      start: null
+      end: null
+    - character: "Ivy Smith; Pas de Deux Dancer"
+      performer: "Dana Stackpole"
+      person_id: "20816"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Pas de Deux Dancer; Primitive Woman"
+      performer: "Kim Craven"
+      person_id: "63785"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Primitive Woman"
+      performer: "Sloan Just"
+      person_id: "100418"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; New Sailor in Town; Policeman; Primitive Man"
+      performer: "Wes Pope"
+      person_id: "109735"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; New Sailor in Town; Policeman; Primitive Man"
+      performer: "Rommy Sandhu"
+      person_id: "95588"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; New Sailor in Town; Policeman; Primitive Man"
+      performer: "Scott Spahr"
+      person_id: "99064"
+      covers: null
+      start: null
+      end: null
+    - character: "Chip; Ozzie"
+      performer: "Brad Aspel"
+      person_id: "12557"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabey"
+      performer: "Stephen Campanella"
+      person_id: "101217"
+      covers: null
+      start: null
+      end: null
+    - character: "Pas de Deux Dancer"
+      performer: "RJ Durell"
+      person_id: "90789"
+      covers: null
+      start: null
+      end: null
+    - character: "Flossie"
+      performer: "Jennifer Frankel"
+      person_id: "54524"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Turnstiles Announcer; Pitkin W. Bridgework; Workman"
+      performer: "John Jellison"
+      person_id: "57838"
+      covers: null
+      start: null
+      end: null
+    - character: "Chip; Gabey"
+      performer: "Darren Lee"
+      person_id: "21328"
+      covers: null
+      start: null
+      end: null
+    - character: "Hildy Esterhazy; Little Old Lady; Madame Maude P. Dilly"
+      performer: "Linda Mugleston"
+      person_id: "67801"
+      covers: null
+      start: null
+      end: null
+    - character: "Flossie's Friend"
+      performer: "Keenah Reid"
+      person_id: "62939"
+      covers: null
+      start: null
+      end: null
+    - character: "Diana Dream; Turnstiles Announcer"
+      performer: "Judine Hawkins Richárd"
+      person_id: "60660"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucy Schmeeler"
+      performer: "Chandra Wilson"
+      person_id: "15807"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -319,6 +547,22 @@ people:
       role: "conductor"
       name: "Kevin Stites"
       person_id: "63724"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kevin Stites"
+      person_id: "63724"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jeffrey Harris"
+      person_id: "54299"
+    - department: "music"
+      role: "Composer"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Bruce Coughlin"
+      person_id: "13145"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -343,6 +587,26 @@ people:
       role: "nysf senior director, external affairs"
       name: "Margaret M Lioi"
       person_id: "72538"
+    - department: "direction"
+      role: "Original 1944 Production Choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Keith Young"
+      person_id: "63038"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Leah C Gardiner"
+      person_id: "65487"
+    - department: "direction"
+      role: "Public Theater/NYSF Managing Director"
+      name: "Mark Litvin"
+      person_id: "74711"
     - department: "design"
       role: "scenic designer"
       name: "Adrianne Lobel"
@@ -383,6 +647,74 @@ people:
       role: "costume designer"
       name: "Paul Tazewell"
       person_id: "88040"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Adrianne Lobel"
+      person_id: "1193"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Douglas Huszti"
+      person_id: "25695"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Moe Schell"
+      person_id: "pbp-moeschell"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Joel Reynolds"
+      person_id: "56605"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jim Feng"
+      person_id: "pbp-jimfeng"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Emmett Aiello"
+      person_id: "pbp-emmettaiello"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Kristian Kraai"
+      person_id: "pbp-kristiankraai"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jeff Nellis"
+      person_id: "54208"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Andrew Keister"
+      person_id: "4733"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -393,6 +725,18 @@ people:
     - role: "nysf associate producer"
       name: "Wiley Hausam"
       person_id: "109858"
+    - role: "Public Theater/NYSF Producer"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - role: "Producer"
+      name: "The Joseph Papp Public Theater / New York Shakespeare Festival"
+      person_id: "pbp-thejosephpapppublictheaternewyorkshakespearefestival"
+    - role: "Public Theater/NYSF Artistic Producer"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
+    - role: "NYSF Associate Producer"
+      name: "Wiley Hausam"
+      person_id: "109858"
   crew:
     - role: "stage manager"
       name: "Kenneth J McGee"
@@ -400,6 +744,18 @@ people:
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Stage Manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "Stage Manager"
+      name: "Kenneth J McGee"
+      person_id: "63364"
+    - role: "Stage Manager"
+      name: "Donna A Drake"
+      person_id: "24428"
   orchestra:
     - instrument: "drums"
       performer: "Brian Grice"
@@ -428,6 +784,78 @@ people:
     - instrument: "french horn"
       performer: "Roger Wendt"
       person_id: "95471"
+      chair: null
+    - instrument: "Piano"
+      performer: "Jeffrey Harris"
+      person_id: "54299"
+      chair: null
+    - instrument: "Bass"
+      performer: "Peter Donovan"
+      person_id: "89116"
+      chair: null
+    - instrument: "Drums"
+      performer: "Brian Grice"
+      person_id: "12861"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Roger Wendt"
+      person_id: "95471"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Theresa MacDonnell"
+      person_id: "104246"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Eric Kivnick"
+      person_id: "31182"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Randall Andos"
+      person_id: "pbp-randallandos"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Joel Shelton"
+      person_id: "56613"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Larry Farrell"
+      person_id: "64691"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Larry Lunetta"
+      person_id: "64746"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Kamau Adilifu"
+      person_id: "pbp-kamauadilifu"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Christian Jaudes"
+      person_id: "17826"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Roger Rosenberg"
+      person_id: "95458"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "William Blount"
+      person_id: "pbp-williamblount"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Dennis Anderson"
+      person_id: "22995"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Edward Zuhlke"
+      person_id: "28408"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Ken Adams"
+      person_id: "pbp-kenadams"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Edward Salkin"
+      person_id: "28268"
       chair: null
   replacements: []
 box_office:
@@ -538,11 +966,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -580,7 +1005,8 @@ On the Town was first produced on Broadway in 1944 and was made into a film in 1
 | Field | Value |
 | --- | --- |
 | Opened | 1998-11-19 |
-| Previewed from | — |
+| Previewed from | 1998-10-20 |
+| Previews | 32 |
 | Closed | 1999-01-17 |
 | Performances | 69 |
 | Intermissions | 1 |
@@ -607,22 +1033,38 @@ No pre-Broadway engagement recorded.
 | Dance Ensemble | Judine Richard |
 | Dance Ensemble | Judine Richàrd |
 | Dance Ensemble | RJ Durell |
+| Diamond Eddie Girl; Dance Ensemble | Keenah Reid |
+| Diamond Eddie Girl; Mannequin; Dance Ensemble | Amy Heggins |
+| Diamond Eddie Girl; Mannequin; Dance Ensemble | Jennifer Frankel |
+| Diamond Eddie Girl; Mannequins; Primitive Woman; Dance Ensemble | Judine Hawkins Richárd |
+| Diamond Eddie Girl; Pas de Deux Dancer; Dance Ensemble | Kristine Bendul |
+| Diamond Eddie Master of Ceremonies; Mr. S. Uperman; Quartet; Person of New York | Blake Hammond |
 | Diamond Eddie's Girl | Jennifer Frankel |
 | Diamond Eddie's Girl | Keenah Reid |
+| Diana Dream; Miss Turnstiles Announcer; Senorita Dolores Dolores; Woman of Carnegie Hall | Nora Cole |
+| Flossie's Friend; Woman of Carnegie Hall; Person of New York | Chandra Wilson |
+| Flossie; Woman of Carnegie Hall; Person of New York | Linda Mugleston |
 | Gabey | Perry Laylon Ojeda |
 | Hildy Esterhazy | Lea DeLaria |
 | Ivy Smith | Tai Jimenez |
 | Ivy Smith | Dana Stackpole |
 | Little Old Lady | Mary Testa |
+| Little Old Lady; Madame Maude P. Dilly | Mary Testa |
 | Lucy Schmeeler | Annie Golden |
 | Mannequin | Dottie Earle DeLuca |
 | Mannequin | Amy Heggins |
+| Mannequin; Dance Ensemble | Dottie Earle |
+| Miss Turnstiles Announcer; Workman; Person of New York | Gregory Emanuel Rahming |
 | Mr. S. Uperman/Master of Ceremonies | Blake Hammond |
 | New Sailor in Town | Stephen Campanella |
+| New Sailor in Town; Dance Ensemble | Brad Aspel |
+| New Sailor in Town; Policeman; Quartet | Christopher F Davis |
+| New Sailor in Town; Primitive Man; Dance Ensemble | Stephen Campanella |
 | New Yorker | Chandra Wilson |
 | New Yorker | Linda Mugleston |
 | Ozzie | Robert Montano |
 | Pas de Deux Dancer | Kristine Bendul |
+| Pas de Deux Dancer; Dance Ensemble | Darren Gibson |
 | Performer | Sloan Just |
 | Performer | Wes Pope |
 | Performer | Kim Craven |
@@ -632,6 +1074,8 @@ No pre-Broadway engagement recorded.
 | Pitkin W. Bridgework | Jonathan Freeman |
 | Policeman | Christopher F Davis |
 | Quartet | John Jellison |
+| Quartet; Rajah Bimmy; Subway Bill Poster; Person of New York | John Jellison |
+| Quartet; Waldo Figment; Person of New York | Tom Aulino |
 | Rajah Bimmy | David Lowenstein |
 | Senorita Dolores Dolores | Nora Cole |
 | Waldo Figment | Tom Aulino |
@@ -640,12 +1084,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chip; Gabey | Darren Lee | Understudy/Swing |
+| Chip; Ozzie | Brad Aspel | Understudy/Swing |
+| Diamond Eddie Master of Ceremonies; Miss Turnstiles Announcer; Mr. S. Uperman; Rajah Bimmy; Subway Bill Poster; Waldo Figment; Workman | David Lowenstein | Understudy/Swing |
+| Diana Dream; Turnstiles Announcer | Judine Hawkins Richárd | Understudy/Swing |
+| Flossie | Jennifer Frankel | Understudy/Swing |
+| Flossie's Friend | Keenah Reid | Understudy/Swing |
+| Gabey | Stephen Campanella | Understudy/Swing |
+| Hildy Esterhazy; Little Old Lady; Madame Maude P. Dilly | Linda Mugleston | Understudy/Swing |
+| Ivy Smith; Pas de Deux Dancer | Dana Stackpole | Understudy/Swing |
+| Lucy Schmeeler | Chandra Wilson | Understudy/Swing |
+| Miss Turnstiles Announcer; Pitkin W. Bridgework; Workman | John Jellison | Understudy/Swing |
+| Pas de Deux Dancer | RJ Durell | Understudy/Swing |
+| Swing; New Sailor in Town; Policeman; Primitive Man | Wes Pope | Understudy/Swing |
+| Swing; New Sailor in Town; Policeman; Primitive Man | Rommy Sandhu | Understudy/Swing |
+| Swing; New Sailor in Town; Policeman; Primitive Man | Scott Spahr | Understudy/Swing |
+| Swing; Pas de Deux Dancer; Primitive Woman | Kim Craven | Understudy/Swing |
+| Swing; Primitive Woman | Sloan Just | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jeffrey Harris |
+| Composer | Leonard Bernstein |
+| Music Orchestrations | Bruce Coughlin |
+| Musical Director | Kevin Stites |
 | associate conductor | Jeffrey Harris |
 | conductor | Kevin Stites |
 | orchestrator | Bruce Coughlin |
@@ -654,6 +1124,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Leah C Gardiner |
+| Choreographer | Keith Young |
+| Director | George C Wolfe |
+| Original 1944 Production Choreographer | Jerome Robbins |
+| Public Theater/NYSF Managing Director | Mark Litvin |
 | assistant director | Leah C Gardiner |
 | assistant to the choreographer | Lloyd Culbreath |
 | assistant to the director | Joy Tomasko |
@@ -665,6 +1140,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Kristian Kraai, Nancy Palmatier |
+| Assistant Lighting Designer | Jeff Nellis, Paul Miller |
+| Assistant Scenic Designer | Emmett Aiello, Jim Feng, Joel Reynolds, Richard Jaris |
+| Assistant Sound Designer | Andrew Keister |
+| Associate Costume Designer | Moe Schell |
+| Associate Lighting Designer | Philip S Rosenberg |
+| Associate Scenic Designer | Douglas Huszti |
+| Costume Design | Paul Tazewell |
+| Hair Design | David H Lawrence |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Adrianne Lobel |
+| Sound Design | Jon Weston |
 | assistant costume designer | Nancy Palmetier |
 | assistant lighting designer | Jeff Nellis |
 | assistant scenic designer | Joel Reynolds |
@@ -680,6 +1167,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Percy Gibson |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Julie Crosby |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Carol R Fineman, Thomas V Naro |
+| Marketing | FourFront, Inc. |
+| NYSF Associate Producer | Wiley Hausam |
+| NYSF General Manager | Michael Hurst |
+| Producer | The Joseph Papp Public Theater / New York Shakespeare Festival |
+| Public Theater/NYSF Artistic Producer | Rosemarie Tichler |
+| Public Theater/NYSF Producer | George C Wolfe |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Percy Gibson |
 | company manager | Julie Crosby |
@@ -696,6 +1195,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Peter Fulbright |
+| Stage Manager | Donna A Drake, Karen Armstrong, Kenneth J McGee |
 | production manager | Peter Fulbright |
 | stage manager | Kenneth J McGee |
 
@@ -703,6 +1204,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Peter Donovan |
+| Drums | Brian Grice |
+| French Horn | Roger Wendt, Theresa MacDonnell |
+| Percussion | Eric Kivnick |
+| Piano | Jeffrey Harris |
+| Trombone | Joel Shelton, Larry Farrell, Randall Andos |
+| Trumpet | Christian Jaudes, Kamau Adilifu, Larry Lunetta |
+| Woodwind | Dennis Anderson, Edward Zuhlke, Roger Rosenberg, William Blount |
+| Woodwinds | Edward Salkin, Ken Adams |
 | bass | Peter Donovan |
 | drums | Brian Grice |
 | french horn | Roger Wendt |
@@ -715,6 +1225,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Adolph Green, Betty Comden |
+| Concept | Jerome Robbins |
+| Conducted | Kevin Stites |
+| Literary Manager | Mervin Antonio |
+| Lyrics | Adolph Green, Betty Comden |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | Seymour Red Press |
+| Photographer | Carol Rosegg, Lois Greenfield, Michal Daniel |
+| Production Supervisor | Bonnie Panson |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Tech Production Services, Inc. |
 | music | Leonard Bernstein |
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | "Red" Seymour Press |
@@ -768,12 +1289,8 @@ Ozzie accompanies Claire back to her apartment, where he meets Claire's fiancé,
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

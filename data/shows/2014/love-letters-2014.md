@@ -13,8 +13,8 @@ dates:
   opening: "2014-09-18"
   closing: "2014-12-14"
 counts:
-  previews: null
-  performances: 0
+  previews: 6
+  performances: 95
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -44,7 +44,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Alan Alda"
+      person_id: "1743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Candice Bergen"
+      person_id: "14128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carol Burnett"
+      person_id: "14680"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Andrew Makepeace Ladd III"
+      performer: "Steve Vinovich"
+      person_id: "101607"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -52,6 +79,14 @@ people:
       role: "director"
       name: "Gregory Mosher"
       person_id: "41996"
+    - department: "direction"
+      role: "Director"
+      name: "Gregory Mosher"
+      person_id: "41996"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kenneth Ferrone"
+      person_id: "pbp-kennethferrone"
     - department: "design"
       role: "costume design"
       name: "Jane Greenwood"
@@ -68,6 +103,34 @@ people:
       role: "sound design"
       name: "Scott Lehrer"
       person_id: "99012"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jessica Ford"
+      person_id: "55161"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Keri Thibodeau"
+      person_id: "63548"
   producers:
     - role: "producer"
       name: "Fredrick Zollo"
@@ -78,12 +141,85 @@ people:
     - role: "producer (in association with)"
       name: "Joseph Sirola"
       person_id: "60023"
+    - role: "Associate Producer"
+      name: "Jeffrey Solis"
+      person_id: "54353"
+    - role: "Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Producer"
+      name: "Barbara Broccoli"
+      person_id: "pbp-barbarabroccoli"
+    - role: "Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Producer"
+      name: "Olympus Theatricals"
+      person_id: "86056"
+    - role: "Producer"
+      name: "Michael G. Wilson"
+      person_id: "pbp-michaelgwilson"
+    - role: "Producer"
+      name: "Louis G. Spisto"
+      person_id: "pbp-louisgspisto"
+    - role: "Producer"
+      name: "Postmark Entertainment"
+      person_id: "pbp-postmarkentertainment"
+    - role: "Producer"
+      name: "Colleen Camp"
+      person_id: "pbp-colleencamp"
+    - role: "Producer"
+      name: "Judith Ann Abrams"
+      person_id: "pbp-judithannabrams"
+    - role: "Producer"
+      name: "Patricia Flicker Addiss"
+      person_id: "pbp-patriciaflickeraddiss"
+    - role: "Producer"
+      name: "Kenneth Teaton"
+      person_id: "63456"
+    - role: "Co-Producer"
+      name: "Jon Bierman"
+      person_id: "59010"
+    - role: "Co-Producer"
+      name: "Tim Degraye"
+      person_id: "pbp-timdegraye"
+    - role: "Co-Producer"
+      name: "Dan Frishwasser"
+      person_id: "pbp-danfrishwasser"
+    - role: "Co-Producer"
+      name: "Elliott Masie"
+      person_id: "pbp-elliottmasie"
+    - role: "Co-Producer"
+      name: "Mai Nguyen"
+      person_id: "pbp-mainguyen"
+    - role: "Co-Producer"
+      name: "Paige Patel"
+      person_id: "pbp-paigepatel"
+    - role: "Co-Producer"
+      name: "Scott Lane"
+      person_id: "pbp-scottlane"
+    - role: "Co-Producer"
+      name: "Joe Sirola"
+      person_id: "56511"
+    - role: "Associate Producer"
+      name: "Jonathan Demar"
+      person_id: "59118"
   crew:
     - role: "production stage manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "Production Stage Manager"
+      name: "Matthew Farrell"
+      person_id: "76688"
+    - role: "Stage Manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Maureen Anderman"
+      person_id: "77056"
+      character: "Melissa Gardner"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-09-14"
@@ -182,10 +318,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -224,8 +358,9 @@ The play is a performance favorite for busy name actors, for it requires little 
 | --- | --- |
 | Opened | 2014-09-18 |
 | Previewed from | 2014-09-13 |
+| Previews | 6 |
 | Closed | 2014-12-14 |
-| Performances | unknown |
+| Performances | 95 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Brooks Atkinson Theatre, New York |
@@ -241,12 +376,23 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Andrew Makepeace Ladd III | Brian Dennehy |
 | Melissa Gardner | Mia Farrow |
+| Unnamed role | Candice Bergen |
+| Unnamed role | Carol Burnett |
+| Unnamed role | Alan Alda |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrew Makepeace Ladd III | Steve Vinovich | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Melissa Gardner | Maureen Anderman | Replacement Performer |
 
 ## Music
 
@@ -256,12 +402,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Kenneth Ferrone |
+| Director | Gregory Mosher |
 | director | Gregory Mosher |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Jessica Ford |
+| Assistant Lighting Designer | Keri Thibodeau |
+| Associate Sound Designer | Walter Trarbach |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Peter Kaczorowski |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Scott Lehrer |
 | costume design | Jane Greenwood |
 | lighting design | Peter Kaczorowski |
 | scenic design | John Lee Beatty |
@@ -271,6 +426,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing/Digital | AKA |
+| Associate Producer | Jeffrey Solis, Jonathan Demar |
+| Casting | Andrew Femenella, Telsey + Company, William Cantler |
+| Co-Producer | Dan Frishwasser, Elliott Masie, Joe Sirola, Jon Bierman, Mai Nguyen, Paige Patel, Scott Lane, Tim Degraye |
+| Company Manager | Elizabeth M Talmadge |
+| General Manager | Peter Bogyo |
+| General Press Representative | Polk &amp; Co. |
+| Marketing/Promotions | Leanne Schanzer Promotions |
+| Press Representative | Colgan McNeil, Matt Polk, Wayne Wolfe |
+| Producer | Barbara Broccoli, Colleen Camp, Frederick Zollo, Judith Ann Abrams, Kenneth Teaton, Louis G. Spisto, Michael G. Wilson, Nelle Nugent, Olympus Theatricals, Patricia Flicker Addiss, Postmark Entertainment |
 | associate producer | Jeffrey Solis |
 | casting | Telsey + Company |
 | company manager | Elizabeth M Talmadge |
@@ -282,6 +447,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Matthew Farrell |
+| Stage Manager | Karen Armstrong |
 | production stage manager | Matthew Farrell |
 
 ## Orchestra
@@ -292,6 +459,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | AR Gurney |
+| Production Photography | Carol Rosegg |
+| Special Promotions | Jeffrey Solis |
+| Technical Supervisor | Hudson Theatrical Associates |
 | playwright | AR Gurney |
 | technical supervisor | Hudson Theatrical Associates |
 
@@ -326,14 +497,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

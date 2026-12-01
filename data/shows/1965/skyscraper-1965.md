@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-10-20"
   opening: "1965-11-13"
   closing: "1966-06-11"
 counts:
@@ -296,7 +296,132 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Paola (Appeared in film sequence only)"
+      performer: "Pola Chapelle"
+      person_id: "90263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francesco (Appeared in film sequence only)"
+      performer: "Paul Sorvino"
+      person_id: "88004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry the Waiter; Singer"
+      performer: "John Anania"
+      person_id: "56773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cab Driver; Singer"
+      performer: "Ken Ayers"
+      person_id: "63134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Auctioneer; Mayor; Singer"
+      performer: "Burt Bier"
+      person_id: "13539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jazz Musician; Singer"
+      performer: "Walter P Brown"
+      person_id: "109239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Woman Customer"
+      performer: "Georgia Creighton"
+      person_id: "39701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Woman Customer; Singer"
+      performer: "Ceil Delli"
+      person_id: "15694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Singer"
+      performer: "Christian Grey"
+      person_id: "17820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eugene Kelton"
+      person_id: "pbp-eugenekelton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Doctor"
+      performer: "Richard Korthaze"
+      person_id: "92889"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Georgina"
+      performer: "Lesley Stewart"
+      person_id: "66628"
+      covers: null
+      start: null
+      end: null
+    - character: "Stanley"
+      performer: "John Anania"
+      person_id: "56773"
+      covers: null
+      start: null
+      end: null
+    - character: "Herbert Bushman"
+      performer: "Burt Bier"
+      person_id: "13539"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Allerton"
+      performer: "Georgia Creighton"
+      person_id: "39701"
+      covers: null
+      start: null
+      end: null
+    - character: "Roger Summerhill"
+      performer: "Christian Grey"
+      person_id: "17820"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlotte"
+      performer: "Maryann Kerrick"
+      person_id: "76375"
+      covers: null
+      start: null
+      end: null
+    - character: "Timothy Bushman"
+      performer: "Randy Phillips"
+      person_id: "91387"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Allerton"
+      performer: "Casper Roos"
+      person_id: "15258"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -324,6 +449,18 @@ people:
       role: "lyricist"
       name: "Sammy Cahn"
       person_id: "98270"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Lesko"
+      person_id: "57977"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Fred Manzella"
+      person_id: "36536"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Fred Werner"
+      person_id: "36710"
     - department: "direction"
       role: "choreographer"
       name: "Michael Kidd"
@@ -332,6 +469,14 @@ people:
       role: "assistant to the choreographer"
       name: "Suzanne France"
       person_id: "102334"
+    - department: "direction"
+      role: "Director"
+      name: "Cy Feuer"
+      person_id: "20160"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Kidd"
+      person_id: "78848"
     - department: "design"
       role: "assistant to the costume designer"
       name: "Bill Hargate"
@@ -352,10 +497,29 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Hair Design"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
   producers:
     - role: "producer"
       name: "Ernest H Martin"
       person_id: "31506"
+    - role: "Producer"
+      name: "Feuer &amp; Martin"
+      person_id: "pbp-feuerampmartin"
   crew:
     - role: "stage manager"
       name: "Jack Leigh"
@@ -366,8 +530,28 @@ people:
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "Production Stage Manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "Stage Manager"
+      name: "Jack Leigh"
+      person_id: "50413"
+    - role: "Assistant Stage Manager"
+      name: "Gene Gavin"
+      person_id: "37946"
+    - role: "Assistant Stage Manager"
+      name: "Merritt Thompson"
+      person_id: "78300"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Michael Vita"
+      person_id: "79264"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Scott Hunter"
+      person_id: "98993"
+      character: "Dancer"
 box_office:
   source: null
   first_week: null
@@ -428,7 +612,7 @@ awards:
     result: "nominated"
     recipient: "Cy Feuer"
     recipient_type: "person"
-    person_id: null
+    person_id: "20160"
     productions:
       - "Skyscraper"
     production_ids:
@@ -474,11 +658,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -514,7 +696,8 @@ Skyscraper is a musical that ran on Broadway in 1965 and 1966.  The book was wri
 | Field | Value |
 | --- | --- |
 | Opened | 1965-11-13 |
-| Previewed from | — |
+| Previewed from | 1965-10-20 |
+| Previews | unknown |
 | Closed | 1966-06-11 |
 | Performances | 248 |
 | Intermissions | 1 |
@@ -530,6 +713,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Auctioneer; Mayor; Singer | Burt Bier |
+| Cab Driver; Singer | Ken Ayers |
 | Charlotte | Lesley Stewart |
 | Dancer | Suzanne France |
 | Dancer | Trudy Carson |
@@ -547,15 +732,23 @@ No pre-Broadway engagement recorded.
 | Dancer | Ray Kirchner |
 | Dancer | Renata Powers |
 | Dancer | Richard Korthaze |
+| Dancer | Eugene Kelton |
+| Dancer; Doctor | Richard Korthaze |
+| Francesco (Appeared in film sequence only) | Paul Sorvino |
 | Francesco (Film Sequence) | Paul Sorvino |
 | Georgina | Julie Harris |
+| Harry the Waiter; Singer | John Anania |
 | Herbert Bushman | Dick O'Neill |
 | Jazz Musician | Walter P Brown |
+| Jazz Musician; Singer | Walter P Brown |
 | Mr. Allerton | Donald Burr |
 | Mrs. Allerton | Nancy Cushman |
+| Paola (Appeared in film sequence only) | Pola Chapelle |
 | Paola (Film Sequence) | Pola Chapelle |
+| Photographer; Singer | Christian Grey |
 | Roger Summerhill | Charles Nelson Reilly |
 | Second Woman Customer | Ceil Delli |
+| Second Woman Customer; Singer | Ceil Delli |
 | Singer | Burt Bier |
 | Singer | Casper Roos |
 | Singer | Christian Gray |
@@ -566,6 +759,7 @@ No pre-Broadway engagement recorded.
 | Singer | Ken Ayers |
 | Singer | Maryann Kerrick |
 | Singer | Randy Phillips |
+| Singer; Woman Customer | Georgia Creighton |
 | Stanley | Rex Everhart |
 | Timothy Bushman | Peter L Marshall |
 
@@ -573,12 +767,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlotte | Maryann Kerrick | Understudy/Swing |
+| Georgina | Lesley Stewart | Understudy/Swing |
+| Herbert Bushman | Burt Bier | Understudy/Swing |
+| Mr. Allerton | Casper Roos | Understudy/Swing |
+| Mrs. Allerton | Georgia Creighton | Understudy/Swing |
+| Roger Summerhill | Christian Grey | Understudy/Swing |
+| Stanley | John Anania | Understudy/Swing |
+| Timothy Bushman | Randy Phillips | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | Michael Vita | Replacement Performer |
+| Dancer | Scott Hunter | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Fred Manzella |
+| Music Orchestrations | Fred Werner |
+| Musical Director | John Lesko |
 | associate conductor | Fred Manzella |
 | composer | James Van+Heusen |
 | dance music arranger | Marvin Laird |
@@ -590,6 +803,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Michael Kidd |
+| Director | Cy Feuer |
 | assistant to the choreographer | Suzanne France |
 | choreographer | Michael Kidd |
 
@@ -597,6 +812,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | D Rusty Bonaccorso |
+| Lighting Design | Robert Randolph |
+| Scenic Design | Robert Randolph |
 | assistant to the costume designer | Bill Hargate |
 | assistant to the scenic and lighting designer | Richard Casler |
 | costume designer | Theoni V Aldredge |
@@ -607,6 +826,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Donald Loze |
+| Company Manager | Milton Pollack |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Lawrence Belling, Violet Welles |
+| Producer | Feuer &amp; Martin |
 | business manager | Donald Loze |
 | company manager | Milton M Pollack |
 | general press representative | Merle Debuskey |
@@ -617,6 +841,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Gene Gavin, Merritt Thompson |
+| Production Stage Manager | Phil Friedman |
+| Stage Manager | Jack Leigh |
 | assistant stage manager | Merritt Thompson |
 | production stage manager | Phil Friedman |
 | stage manager | Jack Leigh |
@@ -629,6 +856,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Dream Girl" by | Elmer Rice |
+| Book | Peter Stone |
+| Dance Arrangements | Marvin Laird |
+| Head Copyist | Irving Raymond |
+| Lunt-Fontanne Theatre Manager | Leonard Soloway |
+| Lyrics | Sammy Cahn |
+| Music | James Van+Heusen |
+| Orchestra Personnel | Henry Topper |
+| Photographer | Frank Derbas |
 | bookwriter | Peter Stone |
 | production photographer | Frank Derbas |
 | source material (based on play) | Elmer Rice |
@@ -662,14 +898,13 @@ The story is of Georgina, an antiques dealer who is determined to save her midto
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

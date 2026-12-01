@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-04-11"
   opening: "2007-05-06"
   closing: "2007-08-19"
 counts:
-  previews: null
+  previews: 27
   performances: 121
   intermissions: 0
 runtime_minutes: null
@@ -93,7 +93,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Midge Barker"
+      performer: "Jennifer Harmon"
+      person_id: "54538"
+      covers: null
+      start: null
+      end: null
+    - character: "Leona Mullen"
+      performer: "Diane Kagan"
+      person_id: "23386"
+      covers: null
+      start: null
+      end: null
+    - character: "Kelly Short"
+      performer: "Linda Marie Larson"
+      person_id: "67788"
+      covers: null
+      start: null
+      end: null
+    - character: "Ryan Becker; An Admirer"
+      performer: "Robert Emmet Lunney"
+      person_id: "94057"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -105,6 +129,14 @@ people:
       role: "director"
       name: "Michael Blakemore"
       person_id: "78471"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Blakemore"
+      person_id: "78471"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kim Weild"
+      person_id: "63830"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -133,10 +165,81 @@ people:
       role: "associate sound designer"
       name: "Walter Trarbach"
       person_id: "109339"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter J Davison"
+      person_id: "89239"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Design"
+      name: "Paul Charlier"
+      person_id: "87511"
+    - department: "design"
+      role: "Video and Projection Design"
+      name: "Sven Ortel"
+      person_id: "102425"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Makeup Consultant"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Michelle Matland"
+      person_id: "79433"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
   producers:
     - role: "producer"
       name: "Stuart Thompson"
       person_id: "101874"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "Maberry Theatricals"
+      person_id: "71156"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Susan Dietz"
+      person_id: "pbp-susandietz"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -147,6 +250,15 @@ people:
     - role: "production stage manager"
       name: "Steve Beckler"
       person_id: "101480"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Stage Manager"
+      name: "Mary Macleod"
+      person_id: "76042"
   orchestra: []
   replacements: []
 box_office:
@@ -287,11 +399,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -329,7 +438,8 @@ Deuce is a play by Terrence McNally which ran on Broadway in 2007.
 | Field | Value |
 | --- | --- |
 | Opened | 2007-05-06 |
-| Previewed from | — |
+| Previewed from | 2007-04-11 |
+| Previews | 27 |
 | Closed | 2007-08-19 |
 | Performances | 121 |
 | Intermissions | 0 |
@@ -359,7 +469,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Kelly Short | Linda Marie Larson | Understudy/Swing |
+| Leona Mullen | Diane Kagan | Understudy/Swing |
+| Midge Barker | Jennifer Harmon | Understudy/Swing |
+| Ryan Becker; An Admirer | Robert Emmet Lunney | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -369,6 +488,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Kim Weild |
+| Director | Michael Blakemore |
 | assistant director | Kim Weild |
 | director | Michael Blakemore |
 
@@ -376,6 +497,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Michelle Matland |
+| Associate Lighting Designer | Daniel L. Walker |
+| Associate Sound Designer | Tony Smolenski IV, Walter Trarbach |
+| Costume Design | Ann Roth |
+| Lighting Design | Mark Henderson |
+| Makeup Consultant | Angelina Avallone |
+| Scenic Design | Peter J Davison |
+| Sound Design | Paul Charlier |
+| Video and Projection Design | Sven Ortel |
+| Wig Design | Paul Huntley |
 | associate costume designer | Michelle Matland |
 | associate sound designer | Walter Trarbach |
 | costume designer | Ann Roth |
@@ -388,6 +519,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Telsey + Company |
+| Company Manager | Brig Berney |
+| General Manager | James Triner, Stuart Thompson Productions |
+| Marketing | Leanne Schanzer Promotions |
+| Press Representative | Aperture Public Relations, Chris Boneau, Danielle Crinnion, Jim Byk |
+| Producer | Bob Boyett, Daryl Roth, Debra Black, Maberry Theatricals, Roger Berlind, Scott Rudin, Stuart Thompson, Susan Dietz, The Shubert Organization |
 | advertising | Inc. Spotco |
 | casting | Bernard Telsey |
 | company manager | Brig Berney |
@@ -401,6 +539,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Steven Beckler |
+| Stage Manager | Mary Macleod |
 | production manager | Aurora Productions |
 | production stage manager | Steve Beckler |
 | stage manager | "i" Mary Macleod |
@@ -413,6 +554,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | Terrence McNally |
+| Production Photographer | Michal Daniel |
+| Technical Supervisor | Aurora Productions |
 | playwright | Terrence McNally |
 | production photographer | Michal Daniel |
 | theatre owner / operator | Irving Berlin |
@@ -454,13 +598,9 @@ Two former successful tennis partners, now retired, reunite to be honored at a w
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

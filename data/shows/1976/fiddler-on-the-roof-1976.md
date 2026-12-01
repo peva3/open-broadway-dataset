@@ -10,17 +10,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-12-27"
   opening: "1976-12-28"
   closing: "1977-05-21"
 counts:
-  previews: null
+  previews: 1
   performances: 167
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1976-12-28"
       end: "1977-05-21"
@@ -297,7 +297,222 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sima; Surcha"
+      performer: "Lynn Archer"
+      person_id: "70403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandma Tzeitel; Yussel"
+      performer: "Duane Bodin"
+      person_id: "25856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bottle Dancer; Hershel"
+      performer: "Myron Curtis"
+      person_id: "83156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fyedka"
+      performer: "Rick Friesen"
+      person_id: "93322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schmeril"
+      performer: "David Horwitz"
+      person_id: "21859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vladimir"
+      performer: "Robert L Hultman"
+      person_id: "94367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bottle Dancer; Shloime"
+      performer: "Matthew Inge"
+      person_id: "76712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fredel"
+      performer: "Hope Katcher"
+      person_id: "47242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fruma-Sarah; Rivka"
+      performer: "Joyce Martin"
+      person_id: "60533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rabbi"
+      performer: "Charles Mayer"
+      person_id: "16711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chaim"
+      performer: "Glen McClaskey"
+      person_id: "40929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bottle Dancer; Duvidel; Sasha"
+      performer: "Wallace Munro"
+      person_id: "108844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable"
+      performer: "Alexander Orfaly"
+      person_id: "2683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bottle Dancer; Label"
+      performer: "Tog Richards"
+      person_id: "105261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bluma"
+      performer: "Debra Timmons"
+      person_id: "22747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yitzuk"
+      performer: "Don Tull"
+      person_id: "24127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bascha"
+      performer: "Shelley Wolf"
+      person_id: "99725"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Tevye"
+      performer: "Paul Lipson"
+      person_id: "87787"
+      covers: null
+      start: null
+      end: null
+    - character: "Yente"
+      performer: "Lynn Archer"
+      person_id: "70403"
+      covers: null
+      start: null
+      end: null
+    - character: "Motel"
+      performer: "Paul A Corman"
+      person_id: "87403"
+      covers: null
+      start: null
+      end: null
+    - character: "The Fiddler"
+      performer: "Vito Durante"
+      person_id: "108100"
+      covers: null
+      start: null
+      end: null
+    - character: "Golde"
+      performer: "Jeanne Grant"
+      person_id: "53979"
+      covers: null
+      start: null
+      end: null
+    - character: "Mendel"
+      performer: "Matthew Inge"
+      person_id: "76712"
+      covers: null
+      start: null
+      end: null
+    - character: "Fruma-Sarah; Tzeitel"
+      performer: "Hope Katcher"
+      person_id: "47242"
+      covers: null
+      start: null
+      end: null
+    - character: "Avram; Rabbi"
+      performer: "David Masters"
+      person_id: "22045"
+      covers: null
+      start: null
+      end: null
+    - character: "Constable"
+      performer: "Glen McClaskey"
+      person_id: "40929"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandma Tzeitel"
+      performer: "Wallace Munro"
+      person_id: "108844"
+      covers: null
+      start: null
+      end: null
+    - character: "Mordcha"
+      performer: "Merrill Plaskow II"
+      person_id: "78290"
+      covers: null
+      start: null
+      end: null
+    - character: "Fyedka; Perchik"
+      performer: "Patrick Quinn"
+      person_id: "87248"
+      covers: null
+      start: null
+      end: null
+    - character: "Nachum"
+      performer: "Tog Richards"
+      person_id: "105261"
+      covers: null
+      start: null
+      end: null
+    - character: "Lazar Wolf"
+      performer: "Leon Spelman"
+      person_id: "66277"
+      covers: null
+      start: null
+      end: null
+    - character: "Bielke; Chava; Shprintze"
+      performer: "Debra Timmons"
+      person_id: "22747"
+      covers: null
+      start: null
+      end: null
+    - character: "Hodel"
+      performer: "Nancy Tompkins"
+      person_id: "83602"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -329,6 +544,22 @@ people:
       role: "lyricist"
       name: "Sheldon Harnick"
       person_id: "99680"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Danny Rocks"
+      person_id: "21199"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Milton Greene"
+      person_id: "80080"
     - department: "direction"
       role: "director"
       name: "Jerome Robbins"
@@ -339,6 +570,18 @@ people:
       person_id: "97326"
     - department: "direction"
       role: "choreographer (recreation)"
+      name: "Tom Abbott"
+      person_id: "105270"
+    - department: "direction"
+      role: "Director"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Choreography reproduced"
       name: "Tom Abbott"
       person_id: "105270"
     - department: "design"
@@ -353,6 +596,18 @@ people:
       role: "costume designer"
       name: "Patricia Zipprodt"
       person_id: "87134"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
   producers:
     - role: "producer (original producer)"
       name: "Harold S Prince"
@@ -363,6 +618,18 @@ people:
     - role: "producer (in association with)"
       name: "Inc. Theatre Now"
       person_id: "103987"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Nederlander Producing Company of America, Inc."
+      person_id: "pbp-nederlanderproducingcompanyofamericainc"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Original Producer"
+      name: "Harold Prince"
+      person_id: "43400"
   crew:
     - role: "production stage manager"
       name: "Kenneth Porter"
@@ -371,6 +638,18 @@ people:
       name: "Val Mayer"
       person_id: "106533"
     - role: "assistant stage manager"
+      name: "Wallace Munro"
+      person_id: "108844"
+    - role: "Production Stage Manager"
+      name: "Kenneth Porter"
+      person_id: "63421"
+    - role: "Stage Manager"
+      name: "Tobias Mostel"
+      person_id: "pbp-tobiasmostel"
+    - role: "Stage Manager"
+      name: "Val Mayer"
+      person_id: "106533"
+    - role: "Assistant Stage Manager"
       name: "Wallace Munro"
       person_id: "108844"
   orchestra: []
@@ -404,11 +683,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -431,7 +707,7 @@ sources:
 
 # Fiddler on the Roof
 
-*Revival musical · opened 28 December 1976 at the Winter Garden Theatre (Broadway), New York*
+*Revival musical · opened 28 December 1976 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -443,12 +719,13 @@ The original Broadway production of the show, which opened in 1964, was the firs
 | Field | Value |
 | --- | --- |
 | Opened | 1976-12-28 |
-| Previewed from | — |
+| Previewed from | 1976-12-27 |
+| Previews | 1 |
 | Closed | 1977-05-21 |
 | Performances | 167 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -460,9 +737,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Avram | Merrill Plaskow II |
+| Bascha | Shelley Wolf |
 | Bielke | Tiffany Bogart |
+| Bluma | Debra Timmons |
 | Bottle Dancer | Myron Curtis |
+| Bottle Dancer; Duvidel; Sasha | Wallace Munro |
+| Bottle Dancer; Hershel | Myron Curtis |
+| Bottle Dancer; Label | Tog Richards |
+| Bottle Dancer; Shloime | Matthew Inge |
+| Chaim | Glen McClaskey |
 | Chava | Nancy Tompkins |
+| Constable | Alexander Orfaly |
 | Ensemble/Other Roles | Wallace Munro |
 | Ensemble/Other Roles | Charles Mayer |
 | Ensemble/Other Roles | David Horwitz |
@@ -474,7 +759,11 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Rick Friesen |
 | Ensemble/Other Roles | Robert L Hultman |
 | Ensemble/Other Roles | Shelley Wolf |
+| Fredel | Hope Katcher |
+| Fruma-Sarah; Rivka | Joyce Martin |
+| Fyedka | Rick Friesen |
 | Golde | Thelma Lee |
+| Grandma Tzeitel; Yussel | Duane Bodin |
 | Hodel | Christopher Callen |
 | Label | Tog Richards |
 | Lazar Wolf | Paul Lipson |
@@ -485,29 +774,59 @@ No pre-Broadway engagement recorded.
 | Motel | Irwin Pearl |
 | Nachum | David Masters |
 | Perchik | Jeff Keller |
+| Rabbi | Charles Mayer |
 | Rivka | Joyce Martin |
+| Schmeril | David Horwitz |
 | Shandel | Jeanne Grant |
 | Shloime | Matthew Inge |
 | Shprintze | Davia Sacks |
 | Sima | Lynn Archer |
+| Sima; Surcha | Lynn Archer |
 | Tevye | Zero Mostel |
 | The Fiddler | Vito Durante |
 | The Fiddler | Sammy Bayes |
 | Tzeitel | Elizabeth Hale |
+| Vladimir | Robert L Hultman |
 | Yakov | Patrick Quinn |
 | Yente | Ruth Jaroslow |
+| Yitzuk | Don Tull |
 | Yussel | Duane Bodin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Avram; Rabbi | David Masters | Understudy/Swing |
+| Bielke; Chava; Shprintze | Debra Timmons | Understudy/Swing |
+| Constable | Glen McClaskey | Understudy/Swing |
+| Fruma-Sarah; Tzeitel | Hope Katcher | Understudy/Swing |
+| Fyedka; Perchik | Patrick Quinn | Understudy/Swing |
+| Golde | Jeanne Grant | Understudy/Swing |
+| Grandma Tzeitel | Wallace Munro | Understudy/Swing |
+| Hodel | Nancy Tompkins | Understudy/Swing |
+| Lazar Wolf | Leon Spelman | Understudy/Swing |
+| Mendel | Matthew Inge | Understudy/Swing |
+| Mordcha | Merrill Plaskow II | Understudy/Swing |
+| Motel | Paul A Corman | Understudy/Swing |
+| Nachum | Tog Richards | Understudy/Swing |
+| Tevye | Paul Lipson | Understudy/Swing |
+| The Fiddler | Vito Durante | Understudy/Swing |
+| Yente | Lynn Archer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Danny Rocks |
+| Music Orchestrations | Don Walker |
+| Musical Director | Milton Rosenstock |
+| Vocal Arrangements | Milton Greene |
 | assistant conductor | Danny Rocks |
 | composer | Jerry Bock |
 | dance music arranger | Betty Walberg |
@@ -520,6 +839,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jerome Robbins |
+| Choreography reproduced | Tom Abbott |
+| Director | Jerome Robbins |
 | choreographer (recreation) | Tom Abbott |
 | director | Jerome Robbins |
 | director (recreation) | Ruth Mitchell |
@@ -528,6 +850,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Lighting Design | Ken Billington |
+| Scenic Design | Boris Aronson |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Ken Billington |
 | scenic designer | Boris Aronson |
@@ -536,6 +861,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Julie Hughes, TNI Casting |
+| Company Manager | Robb Lady |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
+| Original Producer | Harold Prince |
+| Producer | Nederlander Producing Company of America, Inc., The John F. Kennedy Center for the Performing Arts, The Shubert Organization |
 | casting | Julie Hughes |
 | company manager | Robb Lady |
 | general press representative | Maria Cristina Pucci |
@@ -547,6 +878,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Wallace Munro |
+| Production Stage Manager | Kenneth Porter |
+| Stage Manager | Tobias Mostel, Val Mayer |
 | assistant stage manager | Wallace Munro |
 | production stage manager | Kenneth Porter |
 | stage manager | Val Mayer |
@@ -559,6 +893,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on stories by | Sholom Aleichem |
+| Book | Joseph Stein |
+| By Arrangement with | Arnold Perl |
+| Dance Arrangements | Betty Walberg |
+| Dance Captain | Vito Durante |
+| Direction reproduced | Ruth Mitchell |
+| Lyrics | Sheldon Harnick |
+| Music | Jerry Bock |
+| Produced in Association with | Theatre Now, Inc. |
+| Production Supervisor | Mitch Miller |
+| Technical Supervisor | Peter Mavoides |
 | bookwriter | Joseph Stein |
 | dance captain | Vito Durante |
 | production supervisor | Mitch Miller |
@@ -588,15 +933,13 @@ In bed with Golde, Tevye pretends to be waking from a nightmare. Golde offers to
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

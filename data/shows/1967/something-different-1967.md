@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-11-20"
   opening: "1967-11-28"
   closing: "1968-02-24"
 counts:
-  previews: null
+  previews: 9
   performances: 111
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1967-11-28"
       end: "1968-02-24"
@@ -135,12 +135,86 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bevin"
+      performer: "Mr. Battle"
+      person_id: "pbp-mrbattle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Player"
+      performer: "Mr. Jones"
+      person_id: "pbp-mrjones"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Player"
+      performer: "Mr. Mansfield"
+      person_id: "pbp-mrmansfield"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kevin"
+      performer: "Mr. Starkman"
+      person_id: "pbp-mrstarkman"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Phil Caponetti; Sheldon (Bud) Nemorov"
+      performer: "Richard Schaal"
+      person_id: "93123"
+      covers: null
+      start: null
+      end: null
+    - character: "Beth Nemerov"
+      performer: "Valerie Harper"
+      person_id: "106598"
+      covers: null
+      start: null
+      end: null
+    - character: "Beth Nemerov; Ida Schwartz"
+      performer: "Zina Jasper"
+      person_id: "112596"
+      covers: null
+      start: null
+      end: null
+    - character: "Kevin"
+      performer: "Mr. Jones"
+      person_id: "pbp-mrjones"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Kupferman; Rose Keller"
+      performer: "Mina Kolb"
+      person_id: "80213"
+      covers: null
+      start: null
+      end: null
+    - character: "Bevin"
+      performer: "Mr. Mansfield"
+      person_id: "pbp-mrmansfield"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah Goldfine"
+      performer: "Helen Martin"
+      person_id: "45420"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Carl Reiner"
+      person_id: "14364"
+    - department: "direction"
+      role: "Director"
       name: "Carl Reiner"
       person_id: "14364"
     - department: "design"
@@ -151,6 +225,18 @@ people:
       role: "scenic designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
   producers:
     - role: "associate producer"
       name: "Doris Kuller"
@@ -158,10 +244,25 @@ people:
     - role: "producer"
       name: "Quartet Productions"
       person_id: "90562"
+    - role: "Producer"
+      name: "Quartet Productions"
+      person_id: "90562"
+    - role: "Associate Producer"
+      name: "Jack Edreich"
+      person_id: "pbp-jackedreich"
+    - role: "Associate Producer"
+      name: "Doris Kuller"
+      person_id: "24706"
+    - role: "Associate Producer"
+      name: "Jane Cohen"
+      person_id: "pbp-janecohen"
   crew:
     - role: "stage manager"
       name: "Charlie Gray"
       person_id: "17214"
+    - role: "Stage Manager"
+      name: "Charles Gray"
+      person_id: "16370"
   orchestra: []
   replacements: []
 box_office:
@@ -193,11 +294,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -221,7 +319,7 @@ sources:
 
 # Something Different
 
-*Original play · opened 28 November 1967 at the Cort Theatre (Broadway), New York*
+*Original play · opened 28 November 1967 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -233,12 +331,13 @@ The play was profiled in the William Goldman book The Season: A Candid Look at B
 | Field | Value |
 | --- | --- |
 | Opened | 1967-11-28 |
-| Previewed from | — |
+| Previewed from | 1967-11-20 |
+| Previews | 9 |
 | Closed | 1968-02-24 |
 | Performances | 111 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -251,14 +350,18 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Beth Nemerov | Linda Lavin |
 | Bevin | Battle |
+| Bevin | Mr. Battle |
 | Ida Schwartz | Zina Jasper |
 | Ida Schwartz | Maureen Arthur |
 | Kevin | Starkman |
+| Kevin | Mr. Starkman |
 | Mrs. Kupferman | Victoria Zussin |
 | Mrs. Kupferman | Mina Kolb |
 | Phil Caponetti | Gabriel Dell |
 | Player | Jones |
 | Player | Mansfield |
+| Player | Mr. Jones |
+| Player | Mr. Mansfield |
 | Rose Keller | Helena Carroll |
 | Sarah Goldfine | Claudia McNeil |
 | Sarah Goldfine | Helen Martin |
@@ -269,7 +372,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beth Nemerov | Valerie Harper | Understudy/Swing |
+| Beth Nemerov; Ida Schwartz | Zina Jasper | Understudy/Swing |
+| Bevin | Mr. Mansfield | Understudy/Swing |
+| Kevin | Mr. Jones | Understudy/Swing |
+| Mrs. Kupferman; Rose Keller | Mina Kolb | Understudy/Swing |
+| Phil Caponetti; Sheldon (Bud) Nemorov | Richard Schaal | Understudy/Swing |
+| Sarah Goldfine | Helen Martin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -279,12 +394,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Carl Reiner |
 | director | Carl Reiner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Will Steven Armstrong |
+| Scenic Design | Will Steven Armstrong |
 | costume designer | Ann Roth |
 | scenic designer | Will Steven Armstrong |
 
@@ -292,6 +411,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Associate Producer | Doris Kuller, Jack Edreich, Jane Cohen |
+| Company Manager | Peter Neufeld |
+| General Manager | Max Allentuck |
+| General Press Representative | The Mike Merrick Company |
+| Producer | Quartet Productions |
 | advertising | Fred Golden |
 | associate producer | Doris Kuller |
 | company manager | Peter Neufeld |
@@ -303,6 +428,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Charles Gray |
 | stage manager | Charlie Gray |
 
 ## Orchestra
@@ -313,6 +439,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Jose Véga |
+| Writer | Carl Reiner |
 | playwright | Carl Reiner |
 | production supervisor | Jose Véga |
 | theatre owner / operator | The Shubert Organization |
@@ -335,8 +463,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -344,7 +470,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

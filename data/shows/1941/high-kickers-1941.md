@@ -359,6 +359,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Betty; Mamie"
+      performer: "Betty Bruce"
+      person_id: "10510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George M. Krause, Jr.; George M. Krause, Sr."
+      performer: "George Jessel"
+      person_id: "38940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Showgirl; Stuart Morgan Dancer"
+      performer: "Joyce Mathews"
+      person_id: "60534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty Jane"
+      performer: "Betty Anne Smith"
+      person_id: "pbp-bettyannesmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stuart Morgan Dancer; The Stylish Four"
+      performer: "Bob Bay"
+      person_id: "11928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stuart Morgan Dancer; The Stylish Four"
+      performer: "Victor Griffin"
+      person_id: "107166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stuart Morgan Dancer; The Stylish Four"
+      performer: "Bob Shaw"
+      person_id: "12147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Showgirl; Stuart Morgan Dancer"
+      performer: "Rose Teed"
+      person_id: "96232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stuart Morgan Dancer; The Stylish Four"
+      performer: "Harold Young"
+      person_id: "43491"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -371,6 +434,10 @@ people:
       role: "musical director"
       name: "Val Ernie"
       person_id: "106527"
+    - department: "music"
+      role: "Musical Director"
+      name: "Val Ernie"
+      person_id: "106527"
     - department: "direction"
       role: "choreographer"
       name: "Carl Randall"
@@ -379,10 +446,24 @@ people:
       role: "director"
       name: "Edward Sobol"
       person_id: "28304"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Sobol"
+      person_id: "28304"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Carl Randall"
+      person_id: "14360"
   producers:
     - role: "producer"
       name: "George Jessel"
       person_id: "38940"
+    - role: "Producer"
+      name: "George Jessel"
+      person_id: "38940"
+    - role: "Producer"
+      name: "Alfred Bloomingdale"
+      person_id: "2876"
   crew: []
   orchestra: []
   replacements: []
@@ -448,6 +529,7 @@ sources:
 | --- | --- |
 | Opened | 1941-10-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-03-28 |
 | Performances | 171 |
 | Intermissions | 0 |
@@ -465,10 +547,15 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Stage Hand | Chaz Chase |
 | American Showgirl | Joyce Mathews |
+| American Showgirl; Stuart Morgan Dancer | Joyce Mathews |
+| American Showgirl; Stuart Morgan Dancer | Rose Teed |
 | Betty Jane | Betty Jane Smith |
+| Betty Jane | Betty Anne Smith |
+| Betty; Mamie | Betty Bruce |
 | Chief of Police | Jack Howard |
 | Frank Whipple | Franklyn Fox |
 | George M. Krause, Jr. | Dick Monahan |
+| George M. Krause, Jr.; George M. Krause, Sr. | George Jessel |
 | George M. Krause, Sr. | George Jessel |
 | Hortense Wilberforce | Rose King |
 | Jimmy Wilberforce | Lee Sullivan |
@@ -506,6 +593,10 @@ No pre-Broadway engagement recorded.
 | Stuart Morgan Dancer | Barbara Brewster |
 | Stuart Morgan Dancer | Ray McGregor |
 | Stuart Morgan Dancer | Rose Teed |
+| Stuart Morgan Dancer; The Stylish Four | Victor Griffin |
+| Stuart Morgan Dancer; The Stylish Four | Bob Bay |
+| Stuart Morgan Dancer; The Stylish Four | Bob Shaw |
+| Stuart Morgan Dancer; The Stylish Four | Harold Young |
 | The Candy Spieler | Billy Vine |
 | The Doctor | Rollin Bauer |
 | The Pianist | Ted Shapiro |
@@ -517,10 +608,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Val Ernie |
 | lyricist | Harry Ruby |
 | musical director | Val Ernie |
 
@@ -528,6 +624,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Carl Randall |
+| Director | Edward Sobol |
 | choreographer | Carl Randall |
 | director | Edward Sobol |
 
@@ -539,6 +637,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Alfred Bloomingdale, George Jessel |
 | producer | George Jessel |
 
 ## Stage Crew
@@ -551,7 +650,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Based on an Idea By | Phil Silvers |
+| Book | Bert Kalmar, George Jessel, Harry Ruby |
+| Lyrics | Bert Kalmar, Harry Ruby |
+| Music | Bert Kalmar, Harry Ruby |
+| Production Supervisor | Nat Karson |
 
 ## Box Office
 

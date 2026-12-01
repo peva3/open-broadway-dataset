@@ -324,12 +324,38 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Bob Johnson"
+      person_id: "pbp-bobjohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Johnny Lee"
+      person_id: "pbp-johnnylee"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "choreographer"
+      name: "Leonard Harper"
+      person_id: "66384"
+    - department: "direction"
+      role: "Director"
+      name: "Noble Sissle"
+      person_id: "85070"
+    - department: "direction"
+      role: "Director"
+      name: "Ed Sullivan"
+      person_id: "26640"
+    - department: "direction"
+      role: "Choreography"
       name: "Leonard Harper"
       person_id: "66384"
     - department: "design"
@@ -340,7 +366,22 @@ people:
       role: "scenic designer"
       name: "Ed Sullivan"
       person_id: "26640"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Noble Sissle"
+      person_id: "85070"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ed Sullivan"
+      person_id: "26640"
+    - department: "design"
+      role: "Costume Design"
+      name: "Veronica"
+      person_id: "pbp-veronica"
+  producers:
+    - role: "Producer"
+      name: "Ed Sullivan"
+      person_id: "26640"
   crew: []
   orchestra: []
   replacements: []
@@ -406,6 +447,7 @@ sources:
 | --- | --- |
 | Opened | 1942-05-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-05-23 |
 | Performances | 49 |
 | Intermissions | 0 |
@@ -463,12 +505,18 @@ No pre-Broadway engagement recorded.
 | Performer | Pops and Louie |
 | Performer | 5 Crackerjacks |
 | Performer | Red and Curley |
+| Performer | Bob Johnson |
+| Performer | Johnny Lee |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -478,18 +526,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Leonard Harper |
+| Director | Ed Sullivan, Noble Sissle |
 | choreographer | Leonard Harper |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Veronica |
+| Scenic Design | Ed Sullivan, Noble Sissle |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Ed Sullivan |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Ed Sullivan |
 
 ## Stage Crew
 

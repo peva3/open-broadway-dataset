@@ -8,22 +8,22 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: "2019-12-10"
   opening: "2020-02-20"
-  closing: null
+  closing: "2020-03-11"
 counts:
   previews: null
-  performances: 0
+  performances: 24
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "2020-02-20"
-      end: null
+      end: "2020-03-11"
       note: null
   pre_broadway:
     flagged: false
@@ -346,7 +346,340 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Riff"
+      performer: "Dharon Jones"
+      person_id: "pbp-dharonjones"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Cook"
+      person_id: "9159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francisca"
+      performer: "Marissa Brown"
+      person_id: "pbp-marissabrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Consuelo"
+      performer: "Gabi Campo"
+      person_id: "37421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mouthpiece"
+      performer: "Adolfo Mena Cejas"
+      person_id: "pbp-adolfomenacejas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snowboy"
+      performer: "Daniel Ching"
+      person_id: "20877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosalia"
+      performer: "Lorna Courtney"
+      person_id: "68681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juano"
+      performer: "Marc Crousillat"
+      person_id: "71991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teresita"
+      performer: "Stephanie Crousillat"
+      person_id: "101127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luis"
+      performer: "Roman Cruz"
+      person_id: "95580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Graziella"
+      performer: "Alexa De Barr"
+      person_id: "2567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anxious"
+      performer: "Israel Del Rosario"
+      person_id: "49059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Deal"
+      performer: "Tyler James Eisenreich"
+      person_id: "pbp-tylerjameseisenreich"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Estella"
+      performer: "Marlon Feliz"
+      person_id: "74891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margarita"
+      performer: "Satori Folkes Stone"
+      person_id: "98860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minnie"
+      performer: "Ui-Seng François"
+      person_id: "pbp-uisengfrancois"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pepe"
+      performer: "Carlos E Gonzalez"
+      person_id: "14504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pauline"
+      performer: "Jennifer Gruener"
+      person_id: "54534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Action"
+      performer: "Elijah A. Carter"
+      person_id: "pbp-elijahacarter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nibbles"
+      performer: "Michaela Marfori"
+      person_id: "79320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarice"
+      performer: "Michelle Mercedes"
+      person_id: "79434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gee-Tar"
+      performer: "Gus Reed"
+      person_id: "pbp-gusreed"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tiger"
+      performer: "Corey John Snide"
+      person_id: "19749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toro"
+      performer: "Sheldon True"
+      person_id: "99694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indio"
+      performer: "Ricky Ubeda"
+      person_id: "93388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Velma"
+      performer: "Madison Vomastek"
+      person_id: "71485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moose"
+      performer: "Kevin Zambrano"
+      person_id: "63731"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Audrey Collette"
+      person_id: "pbp-audreycollette"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Bernardo"
+      performer: "Armando Eleazar"
+      person_id: "6652"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Anita"
+      performer: "Yesy Garcia"
+      person_id: "112263"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Carlos A. Jimenez"
+      person_id: "pbp-carlosajimenez"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Action; Big Deal; Diesel; Tiger; A-Rab; Baby John; Snowboy"
+      performer: "Jarred Manista"
+      person_id: "53088"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Ilda Mason"
+      person_id: "48125"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Chino"
+      performer: "Nando Morland"
+      person_id: "pbp-nandomorland"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Maria"
+      performer: "Mia Pinero"
+      person_id: "78381"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; A-Rab; Baby John; Snowboy"
+      performer: "Emilio Ramos"
+      person_id: "pbp-emilioramos"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Action; Big Deal; Diesel; Tiger; A-Rab; Baby John; Snowboy"
+      performer: "Michael Seltzer"
+      person_id: "79159"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Bridget Whitman"
+      person_id: "12993"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria"
+      performer: "Lorna Courtney"
+      person_id: "68681"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony; Krupke; Glad Hand"
+      performer: "Jordan Dobson"
+      person_id: "59251"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony"
+      performer: "Tyler James Eisenreich"
+      person_id: "pbp-tylerjameseisenreich"
+      covers: null
+      start: null
+      end: null
+    - character: "Anita"
+      performer: "Gabi Campo"
+      person_id: "37421"
+      covers: null
+      start: null
+      end: null
+    - character: "Riff"
+      performer: "Zach McNally"
+      person_id: "pbp-zachmcnally"
+      covers: null
+      start: null
+      end: null
+    - character: "Riff"
+      performer: "Ahmad Simmons"
+      person_id: "1408"
+      covers: null
+      start: null
+      end: null
+    - character: "Riff"
+      performer: "Corey John Snide"
+      person_id: "19749"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernardo"
+      performer: "Carlos E Gonzalez"
+      person_id: "14504"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernardo"
+      performer: "Ricky Ubeda"
+      person_id: "93388"
+      covers: null
+      start: null
+      end: null
+    - character: "Chino"
+      performer: "Israel Del Rosario"
+      person_id: "49059"
+      covers: null
+      start: null
+      end: null
+    - character: "Anybodys"
+      performer: "Ui-Seng François"
+      person_id: "pbp-uisengfrancois"
+      covers: null
+      start: null
+      end: null
+    - character: "Anybodys"
+      performer: "Jennifer Gruener"
+      person_id: "54534"
+      covers: null
+      start: null
+      end: null
+    - character: "Doc; Lt. Schrank; Krupke; Glad Hand"
+      performer: "Tony Ward"
+      person_id: "105988"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -362,6 +695,42 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Conductor"
+      name: "Alexander Gemignani"
+      person_id: "2622"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Meghann Zervoulis"
+      person_id: "pbp-meghannzervoulis"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Andrew Blanco"
+      person_id: "pbp-andrewblanco"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Alexander Gemignani"
+      person_id: "2622"
+    - department: "music"
+      role: "Music Director"
+      name: "Alexander Gemignani"
+      person_id: "2622"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Irwin Kostal"
+      person_id: "48834"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "choreography"
       name: "Anne Teresa De Keersmaeker"
@@ -370,6 +739,46 @@ people:
       role: "director"
       name: "Ivo van Hove"
       person_id: "49156"
+    - department: "direction"
+      role: "Director"
+      name: "Ivo van Hove"
+      person_id: "49156"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Anne Teresa De Keersmaeker"
+      person_id: "5928"
+    - department: "direction"
+      role: "Video Director"
+      name: "Quinn Matthews"
+      person_id: "pbp-quinnmatthews"
+    - department: "direction"
+      role: "Director of Photography"
+      name: "Eric K. Yue"
+      person_id: "pbp-erickyue"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Daniel Raggett"
+      person_id: "21047"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Osheen Jones"
+      person_id: "pbp-osheenjones"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Clinton Stringer"
+      person_id: "pbp-clintonstringer"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Paul McGill"
+      person_id: "87830"
+    - department: "direction"
+      role: "Assistant Fight Director"
+      name: "Seth Bridges"
+      person_id: "pbp-sethbridges"
+    - department: "direction"
+      role: "Intimacy Director"
+      name: "Claire Warden"
+      person_id: "18422"
     - department: "design"
       role: "costume design"
       name: "An D'Huys"
@@ -382,9 +791,236 @@ people:
       role: "sound design"
       name: "Tom Gibbons"
       person_id: "105402"
-  producers: []
-  crew: []
-  orchestra: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jan Versweyveld"
+      person_id: "52437"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jan Versweyveld"
+      person_id: "52437"
+    - department: "design"
+      role: "Costume Design"
+      name: "An D'Huys"
+      person_id: "4462"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Gibbons"
+      person_id: "105402"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Mia Neal"
+      person_id: "pbp-mianeal"
+    - department: "design"
+      role: "Makeup & Tattoo Design"
+      name: "Andrew Sotomayor"
+      person_id: "pbp-andrewsotomayor"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Frank J. Oliva"
+      person_id: "pbp-frankjoliva"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Blake Palmer"
+      person_id: "pbp-blakepalmer"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Tricia Barsamian"
+      person_id: "106162"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Rachel Townsend"
+      person_id: "pbp-racheltownsend"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Nina Vartanian"
+      person_id: "pbp-ninavartanian"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jake Poser"
+      person_id: "pbp-jakeposer"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amy Sutton"
+      person_id: "pbp-amysutton"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ethan Steimel"
+      person_id: "pbp-ethansteimel"
+    - department: "design"
+      role: "Associate Video Designer"
+      name: "Brad Peterson"
+      person_id: "12581"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Colle Bustin"
+      person_id: "pbp-collebustin"
+    - department: "design"
+      role: "Assistant Hair Designer"
+      name: "Cidney Lewis"
+      person_id: "pbp-cidneylewis"
+    - department: "design"
+      role: "Associate Makeup & Tattoo Designer"
+      name: "Michael Clifton"
+      person_id: "pbp-michaelclifton"
+  producers:
+    - role: "Video Producer"
+      name: "Taylor Shung"
+      person_id: "pbp-taylorshung"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Barry Diller"
+      person_id: "pbp-barrydiller"
+    - role: "Producer"
+      name: "David Geffen"
+      person_id: "21762"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "Adam Rodner"
+      person_id: "pbp-adamrodner"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+    - role: "Executive Producer"
+      name: "Jillian Robbins"
+      person_id: "55428"
+    - role: "Associate Producer"
+      name: "Patricia Delgado"
+      person_id: "pbp-patriciadelgado"
+  crew:
+    - role: "Production Manager"
+      name: "Full Stage Productions, LLC"
+      person_id: "pbp-fullstageproductionsllc"
+    - role: "Production Stage Manager"
+      name: "Kevin Bertolacci"
+      person_id: "63593"
+    - role: "Stage Manager"
+      name: "Matthew Leiner"
+      person_id: "76726"
+    - role: "Assistant Stage Manager"
+      name: "Trisha Henson"
+      person_id: "106192"
+    - role: "Assistant Stage Manager"
+      name: "Alice M. Pollitt"
+      person_id: "pbp-alicempollitt"
+    - role: "Production Props Supervisor"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
+  orchestra:
+    - instrument: "Piano/Celesta/Keyboard"
+      performer: "Meghann Zervoulis"
+      person_id: "pbp-meghannzervoulis"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Andrew Blanco"
+      person_id: "pbp-andrewblanco"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
+      chair: null
+    - instrument: "Violin"
+      performer: "Belinda Whitney"
+      person_id: "9025"
+      chair: null
+    - instrument: "Violin"
+      performer: "Martin Agee"
+      person_id: "75206"
+      chair: null
+    - instrument: "Violin"
+      performer: "Bryan Hernandez-Luch"
+      person_id: "pbp-bryanhernandezluch"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rachel Handman Robison"
+      person_id: "pbp-rachelhandmanrobison"
+      chair: null
+    - instrument: "Violin"
+      performer: "Yuko Naito-Gotay"
+      person_id: "pbp-yukonaitogotay"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Hewitt Roth"
+      person_id: "98734"
+      chair: null
+    - instrument: "Cello"
+      performer: "Emily Brausa"
+      person_id: "pbp-emilybrausa"
+      chair: null
+    - instrument: "Flute/Piccolo/Alto Flute/Clarinet"
+      performer: "James Ercole"
+      person_id: "pbp-jamesercole"
+      chair: null
+    - instrument: "Clarinet/Bass Clarinet/E-flat Clarinet/Flute"
+      performer: "Lino Gomez"
+      person_id: "67887"
+      chair: null
+    - instrument: "Alto Sax/Clarinet/Flute/Piccolo"
+      performer: "Julie Pacheco"
+      person_id: "pbp-juliepacheco"
+      chair: null
+    - instrument: "Oboe/English Horn/Clarinet/Tenor Sax"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Bassoon/Baritone Sax/Clarinet/Bass Clarinet"
+      performer: "Jacqueline Henderson"
+      person_id: "50959"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Hugo Moreno"
+      person_id: "pbp-hugomoreno"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Frank Greene"
+      person_id: "35505"
+      chair: null
+    - instrument: "Trombone"
+      performer: "James Burton III"
+      person_id: "51271"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jennifer Wharton"
+      person_id: "54628"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Zohar Schondorf"
+      person_id: "112623"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Steven Sherts"
+      person_id: "pbp-stevensherts"
+      chair: null
+    - instrument: "Bass"
+      performer: "Matt Aronoff"
+      person_id: "pbp-mattaronoff"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Janna Graham"
+      person_id: "pbp-jannagraham"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Matt Smallcomb"
+      person_id: "pbp-mattsmallcomb"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -474,13 +1110,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No closing date recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -504,7 +1136,7 @@ sources:
 
 # West Side Story
 
-*Revival musical · opened 20 February 2020 at the Broadway Theatre (Broadway), New York*
+*Revival musical · opened 20 February 2020 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -518,12 +1150,13 @@ The original 1957 Broadway production, directed and choreographed by Robbins, ma
 | --- | --- |
 | Opened | 2020-02-20 |
 | Previewed from | 2019-12-10 |
-| Closed | open-ended |
-| Performances | unknown |
+| Previews | unknown |
+| Closed | 2020-03-11 |
+| Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Broadway Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -534,11 +1167,16 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A-Rab | Kevin Csolak |
+| Action | Elijah A. Carter |
 | Anita | Yesenia Ayala |
+| Anxious | Israel Del Rosario |
 | Anybodys | Zuri Noelle Ford |
 | Baby John | Matthew Johnson |
 | Bernardo | Amar Ramasar |
+| Big Deal | Tyler James Eisenreich |
 | Chino | Jacob Guzman |
+| Clarice | Michelle Mercedes |
+| Consuelo | Gabi Campo |
 | Diesel | Ahmad Simmons |
 | Doc | Daniel Oreskes |
 | Ensemble | Stephanie Crousillat |
@@ -566,29 +1204,86 @@ No pre-Broadway engagement recorded.
 | Ensemble | Roman Cruz |
 | Ensemble | Satori Folkes Stone |
 | Ensemble | Sheldon True |
+| Estella | Marlon Feliz |
+| Francisca | Marissa Brown |
+| Gee-Tar | Gus Reed |
 | Glad Hand | Pippa Pearthree |
+| Graziella | Alexa De Barr |
+| Indio | Ricky Ubeda |
+| Juano | Marc Crousillat |
 | Lt. Schrank | Thomas Jay Ryan |
+| Luis | Roman Cruz |
+| Margarita | Satori Folkes Stone |
 | Maria | Shereen Pimentel |
+| Minnie | Ui-Seng François |
+| Moose | Kevin Zambrano |
+| Mouthpiece | Adolfo Mena Cejas |
+| Nibbles | Michaela Marfori |
 | Officer Krupke | Danny Wolohan |
+| Pauline | Jennifer Gruener |
+| Pepe | Carlos E Gonzalez |
 | Performer | Mia Pinero |
 | Riff | Dharon E Jones |
+| Riff | Dharon Jones |
+| Rosalia | Lorna Courtney |
 | Shark | Israel Del Rosario |
 | Shark Girl | Yesy Garcia |
 | Shark Girl | Ilda Mason |
 | Shark Girl | Lorna Courtney |
+| Snowboy | Daniel Ching |
+| Teresita | Stephanie Crousillat |
+| Tiger | Corey John Snide |
 | Tony | Isaac Powell |
 | Tony | Jordan Dobson |
+| Toro | Sheldon True |
+| Unnamed role | Ben Cook |
+| Velma | Madison Vomastek |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anita | Gabi Campo | Understudy/Swing |
+| Anybodys | Jennifer Gruener | Understudy/Swing |
+| Anybodys | Ui-Seng François | Understudy/Swing |
+| Bernardo | Carlos E Gonzalez | Understudy/Swing |
+| Bernardo | Ricky Ubeda | Understudy/Swing |
+| Chino | Israel Del Rosario | Understudy/Swing |
+| Doc; Lt. Schrank; Krupke; Glad Hand | Tony Ward | Understudy/Swing |
+| Maria | Lorna Courtney | Understudy/Swing |
+| Riff | Ahmad Simmons | Understudy/Swing |
+| Riff | Corey John Snide | Understudy/Swing |
+| Riff | Zach McNally | Understudy/Swing |
+| Swing | Bridget Whitman | Understudy/Swing |
+| Swing | Ilda Mason | Understudy/Swing |
+| Swing | Audrey Collette | Understudy/Swing |
+| Swing | Carlos A. Jimenez | Understudy/Swing |
+| Swing; A-Rab; Baby John; Snowboy | Emilio Ramos | Understudy/Swing |
+| Swing; Action; Big Deal; Diesel; Tiger; A-Rab; Baby John; Snowboy | Jarred Manista | Understudy/Swing |
+| Swing; Action; Big Deal; Diesel; Tiger; A-Rab; Baby John; Snowboy | Michael Seltzer | Understudy/Swing |
+| Swing; Anita | Yesy Garcia | Understudy/Swing |
+| Swing; Bernardo | Armando Eleazar | Understudy/Swing |
+| Swing; Chino | Nando Morland | Understudy/Swing |
+| Swing; Maria | Mia Pinero | Understudy/Swing |
+| Tony | Tyler James Eisenreich | Understudy/Swing |
+| Tony; Krupke; Glad Hand | Jordan Dobson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Andrew Blanco |
+| Associate Conductor | Meghann Zervoulis |
+| Conductor | Alexander Gemignani |
+| Music Director | Alexander Gemignani |
+| Music Supervisor | Alexander Gemignani |
+| Orchestrations | Irwin Kostal, Jonathan Tunick, Leonard Bernstein, Sid Ramin |
 | composer | Leonard Bernstein |
 | lyricist | Stephen Sondheim |
 | music supervisor | Alex Gemignani |
@@ -597,6 +1292,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Osheen Jones |
+| Assistant Fight Director | Seth Bridges |
+| Associate Choreographer | Clinton Stringer, Paul McGill |
+| Associate Director | Daniel Raggett |
+| Choreographer | Anne Teresa De Keersmaeker |
+| Director | Ivo van Hove |
+| Director of Photography | Eric K. Yue |
+| Intimacy Director | Claire Warden |
+| Video Director | Quinn Matthews |
 | choreography | Anne Teresa De Keersmaeker |
 | director | Ivo van Hove |
 
@@ -604,26 +1308,93 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Amy Sutton, Jake Poser, Nina Vartanian, Rachel Townsend |
+| Assistant Hair Designer | Cidney Lewis |
+| Assistant Lighting Designer | Ethan Steimel |
+| Assistant Set Designer | Blake Palmer |
+| Associate Costume Designer | Tricia Barsamian |
+| Associate Lighting Designer | Gina Scherr |
+| Associate Makeup & Tattoo Designer | Michael Clifton |
+| Associate Set Designer | Frank J. Oliva |
+| Associate Sound Designer | Colle Bustin |
+| Associate Video Designer | Brad Peterson |
+| Costume Design | An D'Huys |
+| Hair & Wig Design | Mia Neal |
+| Lighting Design | Jan Versweyveld |
+| Makeup & Tattoo Design | Andrew Sotomayor |
+| Scenic Design | Jan Versweyveld |
+| Sound Design | Tom Gibbons |
 | costume design | An D'Huys |
 | scenic design | Jan Versweyveld |
 | sound design | Tom Gibbons |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Assistnat Company Manager | Ali Zinman |
+| Associate Company Manager | Dylan Glen |
+| Associate Producer | Patricia Delgado |
+| Casting | Bernard Telsey, Telsey + Company |
+| Company Manager | Jessica Fried |
+| Dance Press Consultant | Billy Zavelson |
+| Executive Producer | Jillian Robbins, John Johnson, Sue Wagner |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Caroline Weber, Gerilyn Shur, Marie Bshara, Rick Miramontez |
+| Producer | Adam Rodner, Barry Diller, David Geffen, Eli Bush, James L Nederlander, Scott Rudin |
+| Video Producer | Taylor Shung |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Alice M. Pollitt, Trisha Henson |
+| Production Manager | Full Stage Productions, LLC |
+| Production Props Supervisor | Ray Wetmore |
+| Production Stage Manager | Kevin Bertolacci |
+| Stage Manager | Matthew Leiner |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Alto Sax/Clarinet/Flute/Piccolo | Julie Pacheco |
+| Bass | Matt Aronoff |
+| Bassoon/Baritone Sax/Clarinet/Bass Clarinet | Jacqueline Henderson |
+| Cello | Emily Brausa, Sarah Hewitt Roth |
+| Clarinet/Bass Clarinet/E-flat Clarinet/Flute | Lino Gomez |
+| Concertmaster | Cenovia Cummins |
+| Drums/Percussion | Matt Smallcomb |
+| Flute/Piccolo/Alto Flute/Clarinet | James Ercole |
+| French Horn | Steven Sherts, Zohar Schondorf |
+| Oboe/English Horn/Clarinet/Tenor Sax | Rick Heckman |
+| Percussion | Andrew Blanco, Janna Graham |
+| Piano/Celesta/Keyboard | Meghann Zervoulis |
+| Trombone | James Burton III, Jennifer Wharton |
+| Trumpet | Dominic Derasse, Frank Greene, Hugo Moreno |
+| Violin | Belinda Whitney, Bryan Hernandez-Luch, Martin Agee, Rachel Handman Robison, Yuko Naito-Gotay |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Associate Music Coordinator | Kimberlee Wertz |
+| Based on a Conception by | Jerome Robbins |
+| Book | Arthur Laurents |
+| Dance Captain | Bridget Whitman, Roman Cruz |
+| Dialect Coach | Kate Wilson |
+| Digital Consultant | Ian Tarbert, Tyler Fowler |
+| Fight Captain | Corey John Snide, Nando Morland |
+| General Management | Wagner Johnson Productions |
+| Lyrics | Stephen Sondheim |
+| Music | Leonard Bernstein |
+| Music Coordinator | Seymour Red Press |
+| Music Copyist | Emily Grishman Music Preparation, Katharine Edmonds |
+| Rehearsal Photographer | Devin Alberda, Julieta Cervantes |
+| Special Effects Consultant | Jeremy Chernick |
+| Video Design | Luke Halls |
+| Vocal Coach | Aimée Steele |
 | bookwriter | Arthur Laurents |
 | source material (based on concept) | Jerome Robbins |
 | video design | Luke Halls |
@@ -665,15 +1436,10 @@ The next day, Maria is in a very happy mood at the bridal shop, as she anticipat
 
 ## Data Gaps
 
-- No closing date recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -382,6 +382,14 @@ people:
       role: "musical director"
       name: "Joseph Littau"
       person_id: "59774"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joseph Littau"
+      person_id: "59774"
+    - department: "music"
+      role: "Composer"
+      name: "Hoagy Carmichael"
+      person_id: "pbp-hoagycarmichael"
     - department: "direction"
       role: "choreographer"
       name: "Herbert Harper"
@@ -390,6 +398,18 @@ people:
       role: "director (book staging)"
       name: "RH Burnside"
       person_id: "90787"
+    - department: "direction"
+      role: "Book Staging"
+      name: "RH Burnside"
+      person_id: "90787"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Anton Dolin"
+      person_id: "6319"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Herbert Harper"
+      person_id: "46622"
     - department: "design"
       role: "costume designer"
       name: "\"ii\" Tom Lee"
@@ -398,11 +418,22 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tom Lee"
+      person_id: "105480"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Ruth Selwyn"
+      person_id: "97409"
+    - role: "Producer"
       name: "Ruth Selwyn"
       person_id: "97409"
   crew: []
@@ -470,6 +501,7 @@ sources:
 | --- | --- |
 | Opened | 1940-06-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-07-20 |
 | Performances | 55 |
 | Intermissions | 1 |
@@ -541,16 +573,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Hoagy Carmichael |
+| Musical Director | Joseph Littau |
 | musical director | Joseph Littau |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Book Staging | RH Burnside |
+| Choreographer | Anton Dolin, Herbert Harper |
 | choreographer | Herbert Harper |
 | director (book staging) | RH Burnside |
 
@@ -558,6 +598,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Tom Lee |
+| Scenic Design | Watson Barratt |
 | costume designer | "ii" Tom Lee |
 | scenic designer | Watson Barratt |
 
@@ -565,6 +607,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Ruth Selwyn |
 | producer | Ruth Selwyn |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -578,7 +621,30 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Based on "Three Blind Mice" | Stephen Powys |
+| Bellboy | Ted Gary |
+| Book | Alan Lipscott, Guy Bolton, Parke Levy |
+| Carrie Gibson | Betty Lawford |
+| Chesterfield | Stepin Fetchit, Troy Brown |
+| Conrad Harrington | Marty May |
+| Dance Satirist | Alice Dudley, Kenneth Bostock |
+| Dancing Boy | Bob Pitts, Frank Gagen, Jack Richards, Larry Baker, Philip King, Ray Clarke, Sid Salzer, Zoli Parks |
+| Dancing Girl | Billie Bernice, Christie Gillespie, Eleanor Parr, Georgia Jarvis, Jean Trybon, Lorraine Todd, Muriel Cole, Nancy Chaplin, Nona Feid, Rose Tyrrell, Ruth Maitland, Ruth Morehouse, Sylvia di Salvo, Terry Kelly |
+| Glamour Girl | Althea Gary, Betty Lynn, Connie Constant, Jane Manners, Linda Griffith, Maxine Martin, Renee Russell |
+| Henry Trowbridge | Lee Sullivan |
+| House Detective | Barrie O'Daniels |
+| Lyrics | Johnny Mercer |
+| Modernaire | Bill Conway, Chuck Goldstein, Harold Dickinson, Ralph Brewster |
+| Pamela Gibson | Kitty Carlisle |
+| Polly Van Ziie | Frances Williams |
+| Produced in Association with | Messrs Shubert |
+| Production Supervisor | Rowland Leigh |
+| Rhoda Gibson | Mitzi Green |
+| Steve Harrington | Arthur L. Jarrett |
+| Stuart Hobson | William Castle |
+| Wing D'Hautville | Donald Burr, Jack Whiting |
 
 ## Box Office
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-03-06"
-  closing: null
+  closing: "1933-04-29"
 counts:
   previews: null
   performances: 72
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1933-03-06"
-      end: null
+      end: "1933-04-29"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Baron Von Konitz"
+      performer: "Alfred A Hesse"
+      person_id: "2855"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,8 +157,15 @@ people:
       role: "director"
       name: "Carl Hunt"
       person_id: "14301"
+    - department: "direction"
+      role: "Director"
+      name: "Carl Hunt"
+      person_id: "14301"
   producers:
     - role: "producer"
+      name: "Thomas Kilpatrick"
+      person_id: "104588"
+    - role: "Producer"
       name: "Thomas Kilpatrick"
       person_id: "104588"
   crew: []
@@ -189,7 +203,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -228,12 +241,13 @@ Young Sinners is a comedic play by Elmer Harris that first premiered at the Moro
 | --- | --- |
 | Opened | 1933-03-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-04-29 |
 | Performances | 72 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -244,6 +258,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alice Lewis | Dorothy Dianne |
+| Baron Von Konitz | Alfred A Hesse |
 | Baron von Konitz | Alfred Hesse |
 | Betty Biddle | Virginia Lloyd |
 | Bud Springer | Paul Clare |
@@ -266,6 +281,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -274,6 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Carl Hunt |
 | director | Carl Hunt |
 
 ## Design
@@ -284,6 +304,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Thomas Kilpatrick |
 | producer | Thomas Kilpatrick |
 
 ## Stage Crew
@@ -298,6 +319,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elmer Harris |
 | playwright | Elmer Harris |
 
 ## Box Office
@@ -318,7 +340,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

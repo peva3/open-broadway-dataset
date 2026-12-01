@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2009-02-28"
   opening: "2009-03-22"
   closing: "2010-06-06"
 counts:
-  previews: null
+  previews: 24
   performances: 452
   intermissions: 0
 runtime_minutes: null
@@ -72,7 +72,75 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jimmy Smits"
+      person_id: "55708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dylan Baker"
+      person_id: "25998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Annie Potts"
+      person_id: "pbp-anniepotts"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lucy Liu"
+      person_id: "pbp-lucyliu"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ken Stott"
+      person_id: "pbp-kenstott"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff Daniels"
+      person_id: "54162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christine Lahti"
+      person_id: "17936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Janet McTeer"
+      person_id: "52913"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Annette; Veronica"
+      performer: "Charlotte Maier"
+      person_id: "17345"
+      covers: null
+      start: null
+      end: null
+    - character: "Alan; Michael"
+      performer: "Bruce McCarty"
+      person_id: "13215"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -88,6 +156,14 @@ people:
       role: "director"
       name: "Matthew Warchus"
       person_id: "76790"
+    - department: "direction"
+      role: "Director"
+      name: "Matthew Warchus"
+      person_id: "76790"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Beatrice Terry"
+      person_id: "8899"
     - department: "design"
       role: "sound designer"
       name: "Chris Cronin"
@@ -112,10 +188,70 @@ people:
       role: "associate lighting designer"
       name: "Ted Mather"
       person_id: "103246"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Design"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Makeup Consultant"
+      name: "Judy Chin"
+      person_id: "60770"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Daryl A Stone"
+      person_id: "21358"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ted Mather"
+      person_id: "103246"
   producers:
     - role: "producer"
       name: "Stuart Thompson"
       person_id: "101874"
+    - role: "Producer"
+      name: "Robert Fox"
+      person_id: "pbp-robertfox"
+    - role: "Producer"
+      name: "David Pugh"
+      person_id: "22163"
+    - role: "Producer"
+      name: "Dafydd Rogers"
+      person_id: "20414"
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Weinstein Live Entertainment"
+      person_id: "pbp-weinsteinliveentertainment"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -126,8 +262,24 @@ people:
     - role: "stage manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Jill Cordle"
+      person_id: "55376"
+    - role: "Stage Manager"
+      name: "Kenneth J McGee"
+      person_id: "63364"
+    - role: "Stage Manager"
+      name: "Justin Scribner"
+      person_id: "61599"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Orlagh Cassidy"
+      person_id: "86145"
+      character: "Annette; Veronica"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2009-03-01"
@@ -551,11 +703,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -593,7 +742,8 @@ God of Carnage (originally in French Le Dieu du carnage) is a play by Yasmina Re
 | Field | Value |
 | --- | --- |
 | Opened | 2009-03-22 |
-| Previewed from | — |
+| Previewed from | 2009-02-28 |
+| Previews | 24 |
 | Closed | 2010-06-06 |
 | Performances | 452 |
 | Intermissions | 0 |
@@ -613,6 +763,14 @@ No pre-Broadway engagement recorded.
 | Annette | Hope Davis |
 | Michael | Bruce McCarty |
 | Michael | James Gandolfini |
+| Unnamed role | Christine Lahti |
+| Unnamed role | Dylan Baker |
+| Unnamed role | Janet McTeer |
+| Unnamed role | Jeff Daniels |
+| Unnamed role | Jimmy Smits |
+| Unnamed role | Annie Potts |
+| Unnamed role | Ken Stott |
+| Unnamed role | Lucy Liu |
 | Veronica | Charlotte Maier |
 | Veronica | Marcia Gay Harden |
 
@@ -620,7 +778,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alan; Michael | Bruce McCarty | Understudy/Swing |
+| Annette; Veronica | Charlotte Maier | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annette; Veronica | Orlagh Cassidy | Replacement Performer |
 
 ## Music
 
@@ -632,6 +799,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Beatrice Terry |
+| Director | Matthew Warchus |
 | associate director | Beatrice Terry |
 | director | Matthew Warchus |
 
@@ -639,6 +808,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Daryl A Stone |
+| Associate Lighting Designer | Ted Mather |
+| Associate Scenic Designer | Nancy Thun |
+| Costume Design | Mark Thompson |
+| Lighting Design | Hugh Vanstone |
+| Makeup Consultant | Judy Chin |
+| Scenic Design | Mark Thompson |
+| Sound Design | Christopher Cronin, Simon Baker |
 | associate costume designer | Daryl A Stone |
 | associate lighting designer | Ted Mather |
 | associate scenic designer | Nancy Thun |
@@ -650,6 +827,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Daniel Swee |
+| Company Manager | Chris Morey, Doug Gaeta |
+| General Manager | David Turner, Stuart Thompson Productions |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Aperture Public Relations, Chris Boneau, Christine Olver, Kelly Guiod, Susanne Tighe |
+| Producer | Dafydd Rogers, David Pugh, Jon B Platt, Robert Fox, Scott Rudin, Stuart Thompson, The Shubert Organization, Weinstein Live Entertainment |
 | advertising | Inc. Serino Coyne |
 | casting | Daniel Swee |
 | company manager | Chris Morey |
@@ -661,6 +845,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Jill Cordle |
+| Stage Manager | Justin Scribner, Kenneth J McGee |
 | production manager | Aurora Productions |
 | production stage manager | Jill Cordle |
 | stage manager | Kenneth J McGee |
@@ -673,6 +860,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Gary Yershon |
+| Playwright | Yasmina Reza |
+| Production Photographer | Joan Marcus |
+| Translator | Christopher Hampton |
+| Vocal Coach | Deborah Hecht |
 | playwright | Yasmina Reza |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | translation | Christopher Hampton |
@@ -719,13 +911,9 @@ Before the play begins, two 11-year-old children, Ferdinand Reille and Bruno Val
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

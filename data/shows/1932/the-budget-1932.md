@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-09-20"
-  closing: null
+  closing: "1932-09-30"
 counts:
   previews: null
   performances: 7
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1932-09-20"
-      end: null
+      end: "1932-09-30"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Theodore Roosevelt Smith"
+      performer: "Paul Floyd"
+      person_id: "87605"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,7 +115,17 @@ people:
       role: "director (staging)"
       name: "Hugh Ford"
       person_id: "47663"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Hugh Ford"
+      person_id: "47663"
+  producers:
+    - role: "Producer"
+      name: "Hugh Ford"
+      person_id: "47663"
+    - role: "Producer"
+      name: "Harry Askin"
+      person_id: "43728"
   crew: []
   orchestra: []
   replacements: []
@@ -145,7 +162,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -167,7 +183,7 @@ sources:
 
 # The Budget
 
-*Original play · opened 20 September 1932 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 20 September 1932 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -175,12 +191,13 @@ sources:
 | --- | --- |
 | Opened | 1932-09-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-09-30 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -200,12 +217,17 @@ No pre-Broadway engagement recorded.
 | Mrs. Mullens | Clara Palmer |
 | Peter Harper | Lynne Overman |
 | Theodore Roosevelt Smith | Paul C Floyd |
+| Theodore Roosevelt Smith | Paul Floyd |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -215,6 +237,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Hugh Ford |
 | director (staging) | Hugh Ford |
 
 ## Design
@@ -223,7 +246,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Harry Askin, Hugh Ford |
 
 ## Stage Crew
 
@@ -237,6 +262,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Robert Middlemass |
 | playwright | Robert Middlemass |
 
 ## Box Office
@@ -257,7 +283,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

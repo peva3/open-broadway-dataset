@@ -240,12 +240,76 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Chinky; Nick"
+      performer: "Michael Baseleon"
+      person_id: "78452"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy"
+      performer: "Cal Bostic"
+      person_id: "13987"
+      covers: null
+      start: null
+      end: null
+    - character: "Baron"
+      performer: "Jock Livingston"
+      person_id: "56176"
+      covers: null
+      start: null
+      end: null
+    - character: "Kazar"
+      performer: "Joseph Mascolo"
+      person_id: "59824"
+      covers: null
+      start: null
+      end: null
+    - character: "Ceil"
+      performer: "Elizabeth Moore"
+      person_id: "29685"
+      covers: null
+      start: null
+      end: null
+    - character: "Sonny"
+      performer: "Barry Newman"
+      person_id: "8579"
+      covers: null
+      start: null
+      end: null
+    - character: "Frenchy"
+      performer: "Raymond St Jacques"
+      person_id: "91804"
+      covers: null
+      start: null
+      end: null
+    - character: "Lew"
+      performer: "Victor Thorley"
+      person_id: "107252"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna"
+      performer: "Jessica Walter"
+      person_id: "55211"
+      covers: null
+      start: null
+      end: null
+    - character: "Gia"
+      performer: "Paula Wayne"
+      person_id: "88195"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Sidney Kingsley"
+      person_id: "100116"
+    - department: "direction"
+      role: "Staging"
       name: "Sidney Kingsley"
       person_id: "100116"
     - department: "design"
@@ -256,10 +320,25 @@ people:
       role: "costume designer"
       name: "Alice Gibson"
       person_id: "3279"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alice Gibson"
+      person_id: "3279"
   producers:
     - role: "associate producer"
       name: "M Kirshner"
       person_id: "70702"
+    - role: "Producer"
+      name: "Sidney Kingsley"
+      person_id: "100116"
   crew:
     - role: "assistant stage manager"
       name: "Guy Cimbalo"
@@ -270,6 +349,15 @@ people:
     - role: "stage manager"
       name: "Joseph Kapfer"
       person_id: "59714"
+    - role: "Production Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Stage Manager"
+      name: "Joseph Kapfer"
+      person_id: "59714"
+    - role: "Assistant Stage Manager"
+      name: "Guy Cimbalo"
+      person_id: "42317"
   orchestra: []
   replacements: []
 box_office:
@@ -301,12 +389,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -333,6 +419,7 @@ sources:
 | --- | --- |
 | Opened | 1962-10-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1962-12-15 |
 | Performances | 63 |
 | Intermissions | 0 |
@@ -383,7 +470,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna | Jessica Walter | Understudy/Swing |
+| Baron | Jock Livingston | Understudy/Swing |
+| Ceil | Elizabeth Moore | Understudy/Swing |
+| Chinky; Nick | Michael Baseleon | Understudy/Swing |
+| Frenchy | Raymond St Jacques | Understudy/Swing |
+| Gia | Paula Wayne | Understudy/Swing |
+| Jimmy | Cal Bostic | Understudy/Swing |
+| Kazar | Joseph Mascolo | Understudy/Swing |
+| Lew | Victor Thorley | Understudy/Swing |
+| Sonny | Barry Newman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -393,12 +495,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sidney Kingsley |
 | director (staging) | Sidney Kingsley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alice Gibson |
+| Lighting Design | Albert R Johnson |
+| Scenic Design | Albert R Johnson |
 | costume designer | Alice Gibson |
 | lighting designer | Albert R Johnson |
 
@@ -406,6 +512,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Ben A Boyar |
+| General Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | Sidney Kingsley |
 | associate producer | M Kirshner |
 | general manager | Ben A Boyar |
 | general press representative | Nat Dorfman |
@@ -414,6 +523,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Guy Cimbalo |
+| Production Manager | Jose Véga |
+| Stage Manager | Joseph Kapfer |
 | assistant stage manager | Guy Cimbalo |
 | production manager | Jose Véga |
 | stage manager | Joseph Kapfer |
@@ -424,7 +536,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Produced in Association with | May Kirshner |
+| Writer | Sidney Kingsley |
 
 ## Box Office
 
@@ -445,7 +560,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -453,7 +567,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

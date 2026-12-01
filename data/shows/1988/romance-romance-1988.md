@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-04-20"
   opening: "1988-05-01"
   closing: "1989-01-15"
 counts:
-  previews: null
+  previews: 13
   performances: 297
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1988-05-01"
       end: "1989-01-15"
@@ -72,7 +72,54 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Alfred Von Wilmers; Sam"
+      performer: "Scott Bakula"
+      person_id: "98929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barry Williams"
+      person_id: "pbp-barrywilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josefine Weninger; Monica"
+      performer: "Alison Fraser"
+      person_id: "3592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Her\"; Barb"
+      performer: "Deborah Graham"
+      person_id: "22682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Him\"; Lenny"
+      performer: "Robert Hoshour"
+      person_id: "94265"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "\"Her\"; Barb; Josefine Weninger; Monica"
+      performer: "Jana Robbins"
+      person_id: "52445"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Him\"; Alfred Von Wilmers; Lenny; Sam"
+      performer: "Sal Viviano"
+      person_id: "97838"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -96,6 +143,30 @@ people:
       role: "orchestrator"
       name: "Michael Starobin"
       person_id: "79203"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kathy Sommer"
+      person_id: "62735"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Keith Herrmann"
+      person_id: "62985"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Joe Gignono"
+      person_id: "pbp-joegignono"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Kathy Sommer"
+      person_id: "62735"
     - department: "direction"
       role: "director"
       name: "Barry Harman"
@@ -116,6 +187,22 @@ people:
       role: "technical director"
       name: "Peter Fulbright"
       person_id: "89162"
+    - department: "direction"
+      role: "Director"
+      name: "Barry Harman"
+      person_id: "8539"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Pamela Sousa"
+      person_id: "86686"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Edward Marshall"
+      person_id: "28115"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - department: "design"
       role: "lighting designer"
       name: "Craig Miller"
@@ -132,6 +219,22 @@ people:
       role: "scenic designer"
       name: "Steven Rubin"
       person_id: "101702"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Steven Rubin"
+      person_id: "101702"
+    - department: "design"
+      role: "Costume Design"
+      name: "Steven Jones"
+      person_id: "101664"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
   producers:
     - role: "producer (original producer)"
       name: "Actor's Outlet Theater"
@@ -142,10 +245,25 @@ people:
     - role: "producer (in association with)"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "Producer"
+      name: "Dasha Epstein"
+      person_id: "21373"
+    - role: "Producer"
+      name: "Harve Brosten"
+      person_id: "pbp-harvebrosten"
+    - role: "Producer"
+      name: "Jay S. Bulmash"
+      person_id: "pbp-jaysbulmash"
+    - role: "Original Producer"
+      name: "Actor's Outlet Theater"
+      person_id: "643"
   crew:
     - role: "stage manager"
       name: "Joseph Onorato"
       person_id: "59895"
+    - role: "Stage Manager"
+      name: "Joseph A. Onorato"
+      person_id: "pbp-josephaonorato"
   orchestra:
     - instrument: "trumpet, piccolo trumpet"
       performer: "Hollis Burridge"
@@ -162,6 +280,30 @@ people:
     - instrument: "bass"
       performer: "Tony Conniff"
       person_id: "105866"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Kathy Sommer"
+      person_id: "62735"
+      chair: null
+    - instrument: "Alto/Soprano Sax, Clarinet, Flute, Piccolo"
+      performer: "Scott Shachter"
+      person_id: "99058"
+      chair: null
+    - instrument: "Bass"
+      performer: "Tony Conniff"
+      person_id: "105866"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Ron Tierno"
+      person_id: "95700"
+      chair: null
+    - instrument: "Tenor Sax, Clarinet, Flute, Oboe, English Horn"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Trumpet, Piccolo Trumpet"
+      performer: "Bud Burridge"
+      person_id: "13367"
       chair: null
   replacements: []
 box_office:
@@ -463,11 +605,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -489,19 +628,20 @@ sources:
 
 # Romance / Romance
 
-*Original musical · opened 01 May 1988 at the Hayes Theatre, New York*
+*Original musical · opened 01 May 1988 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1988-05-01 |
-| Previewed from | — |
+| Previewed from | 1988-04-20 |
+| Previews | 13 |
 | Closed | 1989-01-15 |
 | Performances | 297 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -512,23 +652,39 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "Her"; Barb | Deborah Graham |
+| "Him"; Lenny | Robert Hoshour |
 | Alfred Von Wilmers | Sal Viviano |
+| Alfred Von Wilmers; Sam | Scott Bakula |
 | Barb | Jana Robbins |
+| Josefine Weninger; Monica | Alison Fraser |
 | Lenny | Robert Hoshour |
 | Monica | Alison Fraser |
 | Performer | Deborah Graham |
 | Sam | Scott Bakula |
+| Unnamed role | Barry Williams |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Her"; Barb; Josefine Weninger; Monica | Jana Robbins | Understudy/Swing |
+| "Him"; Alfred Von Wilmers; Lenny; Sam | Sal Viviano | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Danny Troob, Joe Gignono |
+| Music Orchestrations | Michael Starobin |
+| Musical Director | Kathy Sommer |
+| Vocal Arrangements | Kathy Sommer, Keith Herrmann |
 | composer | Keith Herrmann |
 | conductor | Kathy Sommer |
 | lyricist | Barry Harman |
@@ -539,6 +695,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Edward Marshall |
+| Choreographer | Pamela Sousa |
+| Director | Barry Harman |
+| Technical Director | Peter Fulbright |
 | assistant director | Edward Marshall |
 | assistant to the choreographer | Michael Ricardo |
 | choreographer | Pamela Sousa |
@@ -549,6 +709,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Steven Jones |
+| Lighting Design | Craig Miller |
+| Scenic Design | Steven Rubin |
+| Sound Design | Peter Fitzgerald |
 | costume designer | Steven Jones |
 | lighting designer | Craig Miller |
 | scenic designer | Steven Rubin |
@@ -558,6 +722,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Leonard Finger |
+| Company Manager | Steven Suskin |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | Henry Luhrman |
+| Original Producer | Actor's Outlet Theater |
+| Producer | Dasha Epstein, Harve Brosten, Jay S. Bulmash |
 | advertising | Inc. Serino Coyne |
 | casting | Leonard Finger Associates |
 | company manager | Steven Suskin |
@@ -571,12 +742,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Joseph A. Onorato |
 | stage manager | Joseph Onorato |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Alto/Soprano Sax, Clarinet, Flute, Piccolo | Scott Shachter |
+| Bass | Tony Conniff |
+| Drums/Percussion | Ron Tierno |
+| Keyboards | Kathy Sommer |
+| Tenor Sax, Clarinet, Flute, Oboe, English Horn | Rick Heckman |
+| Trumpet, Piccolo Trumpet | Bud Burridge |
 | bass | Tony Conniff |
 | drums/percussion | Ron Tierno |
 | tenor sax, clarinet, flute, oboe, english horn | Rick Heckman |
@@ -586,6 +764,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| "Pain de Menage" translated | Max Gulack |
+| "Summer Share" based upon the play "Pain de Menage" | Jules Renard |
+| "The Little Comedy" based on the short story | Arthur Schnitzler |
+| "The Little Comedy" translated | George Edward Reynolds |
+| Book | Barry Harman |
+| Conducted | Kathy Sommer |
+| Dance Arrangements | Kathy Sommer, Keith Herrmann |
+| Dance Captain | Robert Hoshour |
+| Lyrics | Barry Harman |
+| Music | Keith Herrmann |
+| Produced in association with | George Henry, Marvin A Krauss |
+| Production Supervisor | James Pentecost |
+| Synthesizer | Neal Kirkwood |
 | dance captain | Robert Hoshour |
 | music contractor | Mel Rodnon |
 | production supervisor | James Pentecost |
@@ -633,13 +824,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-10-24"
-  closing: null
+  closing: "1928-01-07"
 counts:
   previews: null
   performances: 88
@@ -20,10 +20,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1927-10-24"
-      end: null
+      end: "1928-01-07"
       note: null
   pre_broadway:
     flagged: false
@@ -640,12 +640,44 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Joe"
+      performer: "Frank Erwin"
+      person_id: "35438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Tim"
+      performer: "John L King"
+      person_id: "57926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mike"
+      performer: "Bradley F Lane"
+      person_id: "12612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Princess Wynneman"
+      person_id: "pbp-princesswynneman"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Max Steiner"
+      person_id: "77421"
+    - department: "music"
+      role: "Musical Director"
       name: "Max Steiner"
       person_id: "77421"
     - department: "direction"
@@ -656,6 +688,14 @@ people:
       role: "director (staging)"
       name: "Lew Morton"
       person_id: "66964"
+    - department: "direction"
+      role: "Staging"
+      name: "JC Huffman"
+      person_id: "49872"
+    - department: "direction"
+      role: "Staging"
+      name: "Lew Morton"
+      person_id: "66964"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -664,6 +704,18 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -671,6 +723,9 @@ people:
     - role: "producer (in association with)"
       name: "L Lawrence Weber"
       person_id: "64357"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew: []
   orchestra: []
   replacements: []
@@ -707,7 +762,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -729,7 +783,7 @@ sources:
 
 # The Love Call
 
-*Original musical · opened 24 October 1927 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 24 October 1927 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -737,12 +791,13 @@ sources:
 | --- | --- |
 | Opened | 1927-10-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-01-07 |
 | Performances | 88 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -821,6 +876,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Richard Ellis |
 | Ensemble | Robert Kienast |
 | Ensemble | Ruby Udell |
+| Ensemble | Princess Wynneman |
+| Ensemble; Joe | Frank Erwin |
+| Ensemble; Mike | Bradley F Lane |
+| Ensemble; Tim | John L King |
 | Estrella-Canby-Bonham | Roberta Beatty |
 | Fietsa Dancer | Yolanda Casazza |
 | Fietsa Dancer | Frank Veloz |
@@ -846,16 +905,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Max Steiner |
 | musical director | Max Steiner |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | JC Huffman, Lew Morton |
 | choreographer (musical staging) | Earl Lindsay |
 | director (staging) | Lew Morton |
 
@@ -863,6 +928,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire, Ernest Schrapps |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -870,6 +937,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | L Lawrence Weber |
 
@@ -883,7 +951,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Based on the play "Arizona" | Augustus Thomas |
+| Book | Edward Locke, Harry B Smith |
+| Lyrics | Harry B Smith |
+| Music | Sigmund Romberg |
+| Produced In Association with | L Lawrence Weber |
 
 ## Box Office
 
@@ -903,7 +977,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

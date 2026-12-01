@@ -122,6 +122,10 @@ people:
       role: "director"
       name: "Arthur Pierson"
       person_id: "7238"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Pierson"
+      person_id: "7238"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
@@ -130,8 +134,19 @@ people:
       role: "costume designer"
       name: "Mary Grant"
       person_id: "75818"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mary Grant"
+      person_id: "75818"
   producers:
     - role: "producer"
+      name: "Martha Hodge"
+      person_id: "75101"
+    - role: "Producer"
       name: "Martha Hodge"
       person_id: "75101"
   crew: []
@@ -199,6 +214,7 @@ sources:
 | --- | --- |
 | Opened | 1942-06-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-06-20 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -233,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -241,12 +261,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Pierson |
 | director | Arthur Pierson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mary Grant |
+| Scenic Design | John Root |
 | costume designer | Mary Grant |
 | scenic designer | John Root |
 
@@ -254,6 +277,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Martha Hodge |
 | producer | Martha Hodge |
 
 ## Stage Crew
@@ -268,6 +292,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Todd Downing |
+| Writer | Basil Beyea |
 | playwright | Basil Beyea |
 
 ## Box Office

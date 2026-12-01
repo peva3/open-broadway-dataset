@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1944-12-23"
+      end: "1945-07-14"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1944-12-23"
-        end: "1945-07-14"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -576,6 +576,447 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"An Apartment in 1980\" Ensemble; \"In a Radio Station\" Ensemble; \"The Ghost Train\" Performer; Ma McCoy"
+      performer: "Dagmar"
+      person_id: "pbp-dagmar"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest/Tourist"
+      performer: "Olsen &amp; Johnson"
+      person_id: "pbp-olsenampjohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Dancer; British Soldier; On Broadway; Uncle"
+      performer: "Jack Allen"
+      person_id: "50044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Ghost Train\" Performer; Guest/Tourist"
+      performer: "Tony Anzy"
+      person_id: "105834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fussin', Feudin' and Fightin'\" Dancer; McCoy Son; The Hollywood Producer; The Sailor"
+      performer: "William Archibald"
+      person_id: "110185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Dancer; \"This Is As Far As I Go\" Singer; In Harlem"
+      performer: "Ray Arnett"
+      person_id: "91465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"An Apartment in 1980\" Ensemble; \"In a Radio Station\" Ensemble; \"The Ghost Train\" Performer; \"The Hellzapoppin Polka\" Dancer; In the box; Neighbor"
+      performer: "Virginia Barrett"
+      person_id: "107788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Singer; \"The Ghost Train\" Performer; British Soldier"
+      performer: "George Beach"
+      person_id: "38358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Piano Movers\" Performer; Guest/Tourist"
+      performer: "O'Donnell Blair"
+      person_id: "85591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Dancer; At El Morocco"
+      performer: "May Block"
+      person_id: "77567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Singer; Firing Squad"
+      performer: "Gene Bone"
+      person_id: "37903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest/Tourist; In the box"
+      performer: "Margot Brander"
+      person_id: "72871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Dimitri Resluvsky; Hollywood Announcer; Son"
+      performer: "Robert Breton"
+      person_id: "93795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Dancer; At El Morocco; Juvenile Star; The Beau"
+      performer: "Kenny Buffett"
+      person_id: "63494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"An Apartment in 1980\" Ensemble; Guest/Tourist; In the lobby; Son"
+      performer: "Harry Burns"
+      person_id: "43809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Singer; Firing Squad; The Cameraman"
+      performer: "Francis Cooke"
+      person_id: "34982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Dancer; Girl Patriot; On Broadway"
+      performer: "Lillion Cross"
+      person_id: "67625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Ghost Train\" Performer; Guest/Tourist; Son"
+      performer: "Ernie D'Amato"
+      person_id: "31640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"An Apartment in 1980\" Ensemble; \"In a Radio Station\" Ensemble; \"The Hellzapoppin Polka\" Dancer; Guest/Tourist"
+      performer: "Shannon Dean"
+      person_id: "99487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Dancer; At El Morocco; Girl Patriot"
+      performer: "Dorothy DeMolina"
+      person_id: "25004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "In the box; In the lobby"
+      performer: "Dippy Diers"
+      person_id: "23638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Dancer; \"This Is As Far As I Go\" Singer; British Soldier; Uncle"
+      performer: "Norman Drew"
+      person_id: "85394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Ghost Train\" Performer; At El Morocco; Guest/Tourist; The Hollywood Star"
+      performer: "Penny Edwards"
+      person_id: "88776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"An Apartment in 1980\" Ensemble; \"In a Radio Station\" Ensemble; Colonel; Guest/Tourist; Judge; Prince Vasiloff"
+      performer: "Bruce Evans"
+      person_id: "13164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Go Down To Boston Harbor\" Singer; \"Stop That Dancing\" Singer; \"Sunny California\" Singer; \"The Steps of the Capitol\" Singer; \"This Is As Far As I Go\" Singer"
+      performer: "Betty Garrett"
+      person_id: "10603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Singer; \"The Steps of the Capitol\" Singer"
+      performer: "Betty Gilpatrick"
+      person_id: "10610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Dancer"
+      performer: "Dody Goodman"
+      person_id: "23706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Dancer; \"In a Radio Station\" Ensemble; \"The Ghost Train\" Performer; \"The Hellzapoppin Polka\" Dancer; Guest/Tourist; In Greenwich Village"
+      performer: "Frances Henderson"
+      person_id: "34664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"An Apartment in 1980\" Ensemble; \"Hooray for Anywhere\" Dancer; \"The Ghost Train\" Performer; Girl Patriot; In Greenwich Village"
+      performer: "Gae Hess"
+      person_id: "37489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Dancer; \"The Hellzapoppin Polka\" Dancer; In Central Park"
+      performer: "Penny Holt"
+      person_id: "88783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Dancer; \"The Hellzapoppin Polka\" Dancer; Guest/Tourist; In Harlem"
+      performer: "Gretchen Houser"
+      person_id: "42073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Pocatello, Idaho\" Performer; \"The Ghost Train\" Performer; \"The Piano Movers\" Performer; Bride; General Duquesne; Mr. Tenant; The Sound Man"
+      performer: "Chic Johnson"
+      person_id: "17590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Dancer; At El Morocco"
+      performer: "Marjorie Johnstone"
+      person_id: "74419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Dancer; Guest/Tourist; In Harlem"
+      performer: "Lee Joyce"
+      person_id: "65636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Dancer; Conspirator"
+      performer: "Elana Keller"
+      person_id: "28939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Got That Good Time Feelin'\" Singer; \"In a Radio Station\" Ensemble; \"The Hellzapoppin Polka\" Dancer; Sonya"
+      performer: "Mary La Roche"
+      person_id: "75967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Dancer; \"The Ghost Train\" Performer; \"The Hellzapoppin Polka\" Dancer; Girl Patriot; Mother Hatfield; On Broadway"
+      performer: "Eleanor Leaman"
+      person_id: "29097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fussin', Feudin' and Fightin'\" Dancer; \"Go Down To Boston Harbor\" Dancer; Daughter; The Ballerina"
+      performer: "Kathryn Lee"
+      person_id: "62651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest/Tourist; Harpist; In the audience; In the box; The Conductor"
+      performer: "Frank Libuse"
+      person_id: "35680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Go Down To Boston Harbor\" Dancer; \"Hooray for Anywhere\" Dancer; \"This Is As Far As I Go\" Singer; Conspirator; In Greenwich Village"
+      performer: "JC McCord"
+      person_id: "49876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"An Apartment in 1980\" Ensemble; Guest/Tourist"
+      performer: "Ted McGinty"
+      person_id: "103248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"In a Radio Station\" Ensemble; \"The Ghost Train\" Performer; Flutist"
+      performer: "Tom McKee"
+      person_id: "105510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Dancer; \"This Is As Far As I Go\" Singer; In Greenwich Village"
+      performer: "Lee Michel"
+      person_id: "65672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fussin', Feudin' and Fightin'\" Singer; \"In a Radio Station\" Ensemble; \"The Ghost Train\" Performer; Child; Guest/Tourist; Mrs. Tenant"
+      performer: "Jean Moorhead"
+      person_id: "53676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Dancer; In Greenwich Village"
+      performer: "Olive Nicolsen"
+      person_id: "85894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Dancer; At El Morocco"
+      performer: "Mariane Oliphant"
+      person_id: "73263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Pocatello, Idaho\" Performer; \"The Ghost Train\" Performer; \"The Piano Movers\" Performer; A Radio Announcer; Bridegroom; Real Estate Agent"
+      performer: "Ole Olsen"
+      person_id: "85708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Dancer; \"This Is As Far As I Go\" Singer; British Soldier; In Harlem"
+      performer: "Kenneth Petersen"
+      person_id: "63418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"An Apartment in 1980\" Ensemble; \"Hooray for Anywhere\" Dancer; \"This Is As Far As I Go\" Singer; Guest/Tourist; In Central Park"
+      performer: "Jack Pierce"
+      person_id: "50562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"An Apartment in 1980\" Ensemble; \"In a Radio Station\" Ensemble; In the box"
+      performer: "Andrew Ratousheff"
+      person_id: "4781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"An Apartment in 1980\" Ensemble; \"Hooray for Anywhere\" Dancer; \"This Is As Far As I Go\" Singer"
+      performer: "Buddy Rogers"
+      person_id: "13438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Dancer; \"This Is As Far As I Go\" Singer; British Soldier; Father; On Broadway; The Suitor"
+      performer: "Herbert Ross"
+      person_id: "46704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"An Apartment in 1980\" Ensemble; \"In a Radio Station\" Ensemble; \"The Ghost Train\" Performer; Guest/Tourist; Son; Stage Manager"
+      performer: "Charles Senna"
+      person_id: "16972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Singer; \"The Hellzapoppin Polka\" Dancer"
+      performer: "Doris Sward"
+      person_id: "24759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Singer; Firing Squad; Juvenile Star"
+      performer: "Tommy Thompson"
+      person_id: "105768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Singer; \"The Ghost Train\" Performer; Company Manager; Conspirator; Neighbor"
+      performer: "Fred W Peters"
+      person_id: "36691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Dancer; \"The Hellzapoppin Polka\" Dancer; Grandmother"
+      performer: "June Walker"
+      person_id: "61514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"An Apartment in 1980\" Ensemble; \"The Hellzapoppin Polka\" Dancer"
+      performer: "Susan West"
+      person_id: "102219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Ghost Train\" Performer; In the lobby"
+      performer: "Billy West"
+      person_id: "11634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fussin', Feudin' and Fightin'\" Singer; Guest/Tourist"
+      performer: "Lou Wills Jr."
+      person_id: "68952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hooray for Anywhere\" Dancer; \"The Hellzapoppin Polka\" Dancer; Guest/Tourist"
+      performer: "Doris York"
+      person_id: "24775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"An Apartment in 1980\" Ensemble; \"In a Radio Station\" Ensemble; \"Pocatello, Idaho\" Performer; \"The Ghost Train\" Performer; Guest/Tourist"
+      performer: "Joe Young"
+      person_id: "pbp-joeyoung"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"An Apartment in 1980\" Ensemble; \"In a Radio Station\" Ensemble; \"The Ghost Train\" Performer; Guest/Tourist; Neighbor"
+      performer: "Bill Young"
+      person_id: "11326"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -588,6 +1029,10 @@ people:
       role: "conductor"
       name: "John McManus"
       person_id: "58129"
+    - department: "music"
+      role: "Conductor"
+      name: "John L McManus"
+      person_id: "57928"
     - department: "direction"
       role: "director (stage director)"
       name: "Dennis Murray"
@@ -596,6 +1041,22 @@ people:
       role: "choreographer"
       name: "Robert Alton"
       person_id: "93688"
+    - department: "direction"
+      role: "Production Staging"
+      name: "John Murray Anderson"
+      person_id: "58216"
+    - department: "direction"
+      role: "Director for Olsen and Johnson"
+      name: "David Murray"
+      person_id: "22090"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Alton"
+      person_id: "93688"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Dennis Murray"
+      person_id: "23058"
     - department: "design"
       role: "costume designer"
       name: "Billy Livingston"
@@ -604,10 +1065,27 @@ people:
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Billy Livingston"
+      person_id: "11564"
   producers:
     - role: "producer"
       name: "Ole Olsen"
       person_id: "85708"
+    - role: "Producer"
+      name: "Ole Olsen"
+      person_id: "85708"
+    - role: "Producer"
+      name: "Chic Johnson"
+      person_id: "17590"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew:
     - role: "assistant stage manager"
       name: "Cliff Crist"
@@ -615,8 +1093,18 @@ people:
     - role: "stage manager"
       name: "Henning Irgens"
       person_id: "45885"
+    - role: "Stage Manager"
+      name: "Henning Irgens"
+      person_id: "45885"
+    - role: "Assistant Stage Manager"
+      name: "Cliff Crist"
+      person_id: "19027"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "William Archibald"
+      person_id: "110185"
+      character: "\"Go Down To Boston Harbor\" Dancer"
 box_office:
   source: null
   first_week: null
@@ -646,12 +1134,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -659,7 +1145,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -677,7 +1162,7 @@ sources:
 
 # Laffing Room Only
 
-*Original revue · opened 23 December 1944 at the Winter Garden Theatre, London*
+*Original revue · opened 23 December 1944 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -690,20 +1175,17 @@ In addition to Olsen and Johnson, the cast of 44 headlined Frank Libuse, Betty G
 | --- | --- |
 | Opened | 1944-12-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-07-14 |
 | Performances | 232 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1944-12-23 | 1945-07-14 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -711,10 +1193,32 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | --- | --- |
 | "An Apartment in 1980" Ensemble | Ted McGinty |
 | "An Apartment in 1980" Ensemble | Andrew Ratousheff |
+| "An Apartment in 1980" Ensemble; "Hooray for Anywhere" Dancer; "The Ghost Train" Performer; Girl Patriot; In Greenwich Village | Gae Hess |
+| "An Apartment in 1980" Ensemble; "Hooray for Anywhere" Dancer; "This Is As Far As I Go" Singer | Buddy Rogers |
+| "An Apartment in 1980" Ensemble; "Hooray for Anywhere" Dancer; "This Is As Far As I Go" Singer; Guest/Tourist; In Central Park | Jack Pierce |
+| "An Apartment in 1980" Ensemble; "In a Radio Station" Ensemble; "Pocatello, Idaho" Performer; "The Ghost Train" Performer; Guest/Tourist | Joe Young |
+| "An Apartment in 1980" Ensemble; "In a Radio Station" Ensemble; "The Ghost Train" Performer; "The Hellzapoppin Polka" Dancer; In the box; Neighbor | Virginia Barrett |
+| "An Apartment in 1980" Ensemble; "In a Radio Station" Ensemble; "The Ghost Train" Performer; Guest/Tourist; Neighbor | Bill Young |
+| "An Apartment in 1980" Ensemble; "In a Radio Station" Ensemble; "The Ghost Train" Performer; Guest/Tourist; Son; Stage Manager | Charles Senna |
+| "An Apartment in 1980" Ensemble; "In a Radio Station" Ensemble; "The Ghost Train" Performer; Ma McCoy | Dagmar |
+| "An Apartment in 1980" Ensemble; "In a Radio Station" Ensemble; "The Hellzapoppin Polka" Dancer; Guest/Tourist | Shannon Dean |
+| "An Apartment in 1980" Ensemble; "In a Radio Station" Ensemble; Colonel; Guest/Tourist; Judge; Prince Vasiloff | Bruce Evans |
+| "An Apartment in 1980" Ensemble; "In a Radio Station" Ensemble; In the box | Andrew Ratousheff |
+| "An Apartment in 1980" Ensemble; "The Hellzapoppin Polka" Dancer | Susan West |
+| "An Apartment in 1980" Ensemble; Guest/Tourist | Ted McGinty |
+| "An Apartment in 1980" Ensemble; Guest/Tourist; In the lobby; Son | Harry Burns |
+| "Fussin', Feudin' and Fightin'" Dancer; "Go Down To Boston Harbor" Dancer; Daughter; The Ballerina | Kathryn Lee |
+| "Fussin', Feudin' and Fightin'" Dancer; McCoy Son; The Hollywood Producer; The Sailor | William Archibald |
+| "Fussin', Feudin' and Fightin'" Singer; "In a Radio Station" Ensemble; "The Ghost Train" Performer; Child; Guest/Tourist; Mrs. Tenant | Jean Moorhead |
+| "Fussin', Feudin' and Fightin'" Singer; Guest/Tourist | Lou Wills Jr. |
 | "Go Down To Boston Harbor" Dancer | William Archibald |
 | "Go Down To Boston Harbor" Dancer | JC McCord |
+| "Go Down To Boston Harbor" Dancer; "Hooray for Anywhere" Dancer; "This Is As Far As I Go" Singer; Conspirator; In Greenwich Village | JC McCord |
+| "Go Down To Boston Harbor" Singer; "Stop That Dancing" Singer; "Sunny California" Singer; "The Steps of the Capitol" Singer; "This Is As Far As I Go" Singer | Betty Garrett |
+| "Got That Good Time Feelin'" Singer; "In a Radio Station" Ensemble; "The Hellzapoppin Polka" Dancer; Sonya | Mary La Roche |
 | "Hooray for Anywhere" Dancer | Vicki Barrett |
 | "Hooray for Anywhere" Dancer | Virginia Gorski |
+| "Hooray for Anywhere" Dancer | Dody Goodman |
 | "Hooray for Anywhere" Dancer | Dolores Goodman |
 | "Hooray for Anywhere" Dancer | Elana Keller |
 | "Hooray for Anywhere" Dancer | Gretchen Houser |
@@ -724,6 +1228,27 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | "Hooray for Anywhere" Dancer | Marjorie Johnstone |
 | "Hooray for Anywhere" Dancer | May Block |
 | "Hooray for Anywhere" Dancer | Patricia Lenn |
+| "Hooray for Anywhere" Dancer; "In a Radio Station" Ensemble; "The Ghost Train" Performer; "The Hellzapoppin Polka" Dancer; Guest/Tourist; In Greenwich Village | Frances Henderson |
+| "Hooray for Anywhere" Dancer; "The Ghost Train" Performer; "The Hellzapoppin Polka" Dancer; Girl Patriot; Mother Hatfield; On Broadway | Eleanor Leaman |
+| "Hooray for Anywhere" Dancer; "The Hellzapoppin Polka" Dancer; Grandmother | June Walker |
+| "Hooray for Anywhere" Dancer; "The Hellzapoppin Polka" Dancer; Guest/Tourist | Doris York |
+| "Hooray for Anywhere" Dancer; "The Hellzapoppin Polka" Dancer; Guest/Tourist; In Harlem | Gretchen Houser |
+| "Hooray for Anywhere" Dancer; "The Hellzapoppin Polka" Dancer; In Central Park | Penny Holt |
+| "Hooray for Anywhere" Dancer; "This Is As Far As I Go" Singer; British Soldier; Father; On Broadway; The Suitor | Herbert Ross |
+| "Hooray for Anywhere" Dancer; "This Is As Far As I Go" Singer; British Soldier; In Harlem | Kenneth Petersen |
+| "Hooray for Anywhere" Dancer; "This Is As Far As I Go" Singer; British Soldier; Uncle | Norman Drew |
+| "Hooray for Anywhere" Dancer; "This Is As Far As I Go" Singer; In Greenwich Village | Lee Michel |
+| "Hooray for Anywhere" Dancer; "This Is As Far As I Go" Singer; In Harlem | Ray Arnett |
+| "Hooray for Anywhere" Dancer; At El Morocco | Mariane Oliphant |
+| "Hooray for Anywhere" Dancer; At El Morocco | Marjorie Johnstone |
+| "Hooray for Anywhere" Dancer; At El Morocco | May Block |
+| "Hooray for Anywhere" Dancer; At El Morocco; Girl Patriot | Dorothy DeMolina |
+| "Hooray for Anywhere" Dancer; At El Morocco; Juvenile Star; The Beau | Kenny Buffett |
+| "Hooray for Anywhere" Dancer; British Soldier; On Broadway; Uncle | Jack Allen |
+| "Hooray for Anywhere" Dancer; Conspirator | Elana Keller |
+| "Hooray for Anywhere" Dancer; Girl Patriot; On Broadway | Lillion Cross |
+| "Hooray for Anywhere" Dancer; Guest/Tourist; In Harlem | Lee Joyce |
+| "Hooray for Anywhere" Dancer; In Greenwich Village | Olive Nicolsen |
 | "Hooray for Anywhere" Singer | Tommy Thompson |
 | "Hooray for Anywhere" Singer | Betty Gilpatrick |
 | "Hooray for Anywhere" Singer | Edward Sanders |
@@ -735,18 +1260,33 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | "Hooray for Anywhere" Singer | Jean Lawrence |
 | "Hooray for Anywhere" Singer | Otto Simanek |
 | "Hooray for Anywhere" Singer | Roy Russell |
+| "Hooray for Anywhere" Singer; "The Ghost Train" Performer; British Soldier | George Beach |
+| "Hooray for Anywhere" Singer; "The Ghost Train" Performer; Company Manager; Conspirator; Neighbor | Fred W Peters |
+| "Hooray for Anywhere" Singer; "The Hellzapoppin Polka" Dancer | Doris Sward |
+| "Hooray for Anywhere" Singer; "The Steps of the Capitol" Singer | Betty Gilpatrick |
+| "Hooray for Anywhere" Singer; Firing Squad | Gene Bone |
+| "Hooray for Anywhere" Singer; Firing Squad; Juvenile Star | Tommy Thompson |
+| "Hooray for Anywhere" Singer; Firing Squad; The Cameraman | Francis Cooke |
 | "In a Radio Station" Ensemble | Bruce Evans |
 | "In a Radio Station" Ensemble | Charles Senna |
 | "In a Radio Station" Ensemble | Cliff Crist |
 | "In a Radio Station" Ensemble | Jean Moorhead |
+| "In a Radio Station" Ensemble; "The Ghost Train" Performer; Flutist | Tom McKee |
+| "Pocatello, Idaho" Performer; "The Ghost Train" Performer; "The Piano Movers" Performer; A Radio Announcer; Bridegroom; Real Estate Agent | Ole Olsen |
+| "Pocatello, Idaho" Performer; "The Ghost Train" Performer; "The Piano Movers" Performer; Bride; General Duquesne; Mr. Tenant; The Sound Man | Chic Johnson |
 | "The Ghost Train" Performer | Tom Fletcher |
 | "The Ghost Train" Performer | Tom McKee |
 | "The Ghost Train" Performer | Virginia Barrett |
 | "The Ghost Train" Performer | Billy West |
 | "The Ghost Train" Performer | Penny Edwards |
+| "The Ghost Train" Performer; At El Morocco; Guest/Tourist; The Hollywood Star | Penny Edwards |
+| "The Ghost Train" Performer; Guest/Tourist | Tony Anzy |
+| "The Ghost Train" Performer; Guest/Tourist; Son | Ernie D'Amato |
+| "The Ghost Train" Performer; In the lobby | Billy West |
 | "The Hellzapoppin Polka" Dancer | Susan West |
 | "The Hellzapoppin Polka" Dancer | Doris Sward |
 | "The Hellzapoppin Polka" Dancer | Frances Henderson |
+| "The Piano Movers" Performer; Guest/Tourist | O'Donnell Blair |
 | "This Is As Far As I Go" Singer | Betty Garrett |
 | "This Is As Far As I Go" Singer | Buddy Rogers |
 | "This Is As Far As I Go" Singer | Ken Petersen |
@@ -759,6 +1299,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Cellist | Sam Kramer |
 | Conspirator | Fred W Peters |
 | Count Dimitri Resluvsky | Robert Breton |
+| Count Dimitri Resluvsky; Hollywood Announcer; Son | Robert Breton |
 | Daughter | Kathryn Lee |
 | Girl Patriot | Dorothy DeMolina |
 | Girl Patriot | Gae Hess |
@@ -771,10 +1312,14 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Guest/Tourist | O'Donnell Blair |
 | Guest/Tourist | Olsen  Johnson |
 | Guest/Tourist | Shannon Dean |
+| Guest/Tourist | Olsen &amp; Johnson |
+| Guest/Tourist; Harpist; In the audience; In the box; The Conductor | Frank Libuse |
+| Guest/Tourist; In the box | Margot Brander |
 | In Central Park | Penny Holt |
 | In Greenwich Village | Olive Nicolsen |
 | In Harlem | Lee Joyce |
 | In the box | Margot Brander |
+| In the box; In the lobby | Dippy Diers |
 | In the lobby | Dippy Diers |
 | Juvenile Star | Kenny Buffett |
 | Ma McCoy | Jennie Lewis |
@@ -794,10 +1339,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Go Down To Boston Harbor" Dancer | William Archibald | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | John L McManus |
 | composer/lyricist | Burton Lane |
 | conductor | John McManus |
 
@@ -805,6 +1357,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Alton |
+| Director for Olsen and Johnson | David Murray |
+| Production Staging | John Murray Anderson |
+| Stage Director | Dennis Murray |
 | choreographer | Robert Alton |
 | director (stage director) | Dennis Murray |
 
@@ -812,6 +1368,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Billy Livingston |
+| Scenic Design | Stewart Chaney |
 | costume designer | Billy Livingston |
 | scenic designer | Stewart Chaney |
 
@@ -819,6 +1377,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | George Leffler |
+| Press Representative | CP Greneker, Joe Flynn, Stanley Seiden |
+| Producer | Chic Johnson, Messrs Shubert, Ole Olsen |
 | company manager | George Leffler |
 | press representative | Stanley Seiden |
 | producer | Ole Olsen |
@@ -827,6 +1388,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Cliff Crist |
+| Stage Manager | Henning Irgens |
 | assistant stage manager | Cliff Crist |
 | stage manager | Henning Irgens |
 
@@ -838,6 +1401,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Arrangements for Glee Club | Pam Davenport, Robert Shaw, Roy Ringwald |
+| Book | Chic Johnson, Eugene Conrad, Ole Olsen |
+| Direction of Comedy | Edward Cline |
+| Lyrics | Burton Lane |
+| Music | Burton Lane |
+| Production Supervisor | Harry A Kaufman |
 | assistant to john murray anderson | Arny Saint Subber |
 | assistant to mr. chaney | Peggy Clark |
 | assistant to mr. livingston | Kasia Spilos |
@@ -865,7 +1434,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -873,9 +1441,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

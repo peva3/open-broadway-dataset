@@ -212,6 +212,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Scott"
+      performer: "Alonzo Bozan"
+      person_id: "4014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Philip Hayes Dean"
+      person_id: "89740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Andree Ransdell"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,6 +241,14 @@ people:
       role: "director (staging)"
       name: "John Stix"
       person_id: "58612"
+    - department: "direction"
+      role: "Staging"
+      name: "John Stix"
+      person_id: "58612"
+    - department: "direction"
+      role: "General Costume Director"
+      name: "Grace Houston"
+      person_id: "41564"
     - department: "design"
       role: "scenic designer"
       name: "Herbert Gahagan"
@@ -228,15 +257,36 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Gahagan"
+      person_id: "46601"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew:
     - role: "production stage manager"
       name: "Buford Armitage"
       person_id: "13456"
     - role: "stage manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "Production Stage Manager"
+      name: "Buford Armitage"
+      person_id: "13456"
+    - role: "Stage Manager"
       name: "Herman Shapiro"
       person_id: "46844"
   orchestra: []
@@ -302,6 +352,7 @@ sources:
 | --- | --- |
 | Opened | 1955-02-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-02-13 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -329,6 +380,7 @@ No pre-Broadway engagement recorded.
 | Jacques | Ossie Davis |
 | Little Miss Lucy | Jonelle Allen |
 | Lucy Andree Ransdell | "i" Helen Hayes |
+| Lucy Andree Ransdell | Helen Hayes |
 | Martha | Ella Raines |
 | Party Guest | Warren Oates |
 | Party Guest | David Eliot |
@@ -340,8 +392,10 @@ No pre-Broadway engagement recorded.
 | Party Guest | Linda Berlin |
 | Peter Whitfield | Cliff Robertson |
 | Scott | Alonzo Bosan |
+| Scott | Alonzo Bozan |
 | Servant | Hilda Haynes |
 | Servant | Philip Dean |
+| Servant | Philip Hayes Dean |
 | Yancy Loper | Walter Matthau |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -349,6 +403,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -358,12 +416,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Costume Director | Grace Houston |
+| Staging | John Stix |
 | director (staging) | John Stix |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Feder |
+| Scenic Design | Herbert Gahagan |
 | costume designer | Lucinda Ballard |
 | scenic designer | Herbert Gahagan |
 
@@ -371,12 +434,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Buford Armitage |
+| Stage Manager | Herman Shapiro |
 | production stage manager | Buford Armitage |
 | stage manager | Herman Shapiro |
 
@@ -388,6 +454,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On The "The Cherry Orchard" by | Anton Chekhov |
+| Music Selections And Arrangements | Max Marlin |
+| Writer | Joshua Logan |
 | playwright | Joshua Logan |
 
 ## Box Office

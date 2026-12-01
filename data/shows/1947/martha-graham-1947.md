@@ -38,8 +38,15 @@ people:
       role: "choreographer"
       name: "Martha Graham"
       person_id: "75091"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Martha Graham"
+      person_id: "75091"
   producers:
     - role: "producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Producer"
       name: "S Hurok"
       person_id: "97617"
   crew: []
@@ -110,6 +117,7 @@ sources:
 | --- | --- |
 | Opened | 1947-02-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -129,6 +137,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -137,6 +149,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Martha Graham |
 | choreographer | Martha Graham |
 
 ## Design
@@ -147,6 +160,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | S Hurok |
 | producer | S Hurok |
 
 ## Stage Crew

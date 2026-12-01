@@ -303,6 +303,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Julius Caesar"
+      performer: "Cedric Hardwicke"
+      person_id: "100346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Francis L Sullivan"
+      person_id: "35037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Persian; Second Auxiliary Sentinel"
+      performer: "Jules Getlin"
+      person_id: "60862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Achillas"
+      performer: "Michael Harvey"
+      person_id: "90531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harpmaster; Priest"
+      performer: "Harry Irvine"
+      person_id: "44079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier, Courtier, Porter"
+      performer: "Morgan James"
+      person_id: "81797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nubian Slave; Porter"
+      performer: "Robert Earl Jones"
+      person_id: "94037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucius Septimus"
+      performer: "Simon Oakland"
+      person_id: "100295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belzanor; Boatman"
+      performer: "Norman Roland"
+      person_id: "85482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Centurion; First Palace Official"
+      performer: "Ronald Telfer"
+      person_id: "95818"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -311,10 +381,18 @@ people:
       role: "composer (incidental music)"
       name: "Irma Jurist"
       person_id: "48671"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Irma Jurist"
+      person_id: "48671"
     - department: "direction"
       role: "director"
       name: "Cedric Hardwicke"
       person_id: "15686"
+    - department: "direction"
+      role: "Director"
+      name: "Cedric Hardwicke"
+      person_id: "100346"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -323,11 +401,29 @@ people:
       role: "costume designer"
       name: "Rolf Gerard"
       person_id: "95537"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rolf Gerard"
+      person_id: "95537"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rolf Gerard"
+      person_id: "95537"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer (in association with)"
       name: "Julius Fleischmann"
       person_id: "61341"
     - role: "producer"
+      name: "Richard Meyers"
+      person_id: "92984"
+    - role: "Producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+    - role: "Producer"
       name: "Richard Meyers"
       person_id: "92984"
   crew:
@@ -337,6 +433,15 @@ people:
     - role: "assistant stage manager"
       name: "\"ii\" Morgan James"
       person_id: "81798"
+    - role: "Stage Manager"
+      name: "John Effrat"
+      person_id: "57372"
+    - role: "Assistant Stage Manager"
+      name: "Morgan James"
+      person_id: "81797"
+    - role: "Assistant Stage Manager"
+      name: "Clem Egolf"
+      person_id: "18954"
   orchestra:
     - instrument: "woodwinds"
       performer: "Edgar Sarason"
@@ -358,7 +463,35 @@ people:
       performer: "Philip Fisher"
       person_id: "89714"
       chair: null
-  replacements: []
+    - instrument: "Trumpet"
+      performer: "Philip Fisher"
+      person_id: "89714"
+      chair: null
+    - instrument: "Harp"
+      performer: "Myor Rosen"
+      person_id: "83112"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Edgar Sarason"
+      person_id: "26948"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Nathan Steele"
+      person_id: "83950"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kathleen Wilbur"
+      person_id: "62567"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Mary Cunningham"
+      person_id: "75689"
+      character: "Lady-in-Waiting and Slave Girl"
+    - role: "Replacement Performer"
+      name: "Ann Flint"
+      person_id: "pbp-annflint"
+      character: "Lady-in-Waiting and Slave Girl"
 box_office:
   source: null
   first_week: null
@@ -427,6 +560,7 @@ The play was first performed in a single staged reading at Newcastle upon Tyne i
 | --- | --- |
 | Opened | 1949-12-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-04-29 |
 | Performances | 151 |
 | Intermissions | 0 |
@@ -443,15 +577,20 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Achillas | Michael Harvey |
+| Achillas | Michael Harvey |
 | Apollodorus | John Buckmaster |
 | Belzanor | Norman Roland |
+| Belzanor; Boatman | Norman Roland |
 | Britannus | Arthur Treacher |
+| Centurion; First Palace Official | Ronald Telfer |
 | Charmian | Mary Scott |
 | Cleopatra | Lilli Palmer |
 | First Auxiliary Sentinel | Andrew George |
 | First Palace Official | Ronald Telfer |
 | Ftatateeta | Bertha Belmore |
+| Harpmaster; Priest | Harry Irvine |
 | Iris | Julann Caffrey |
+| Julius Caesar | Cedric Hardwicke |
 | Julius Caesar | Cedric Hardwicke |
 | Lady-in-Waiting and Slave Girl | Tanagra Markham |
 | Lady-in-Waiting and Slave Girl | Courtenaye Olden |
@@ -462,8 +601,11 @@ No pre-Broadway engagement recorded.
 | Lady-in-Waiting and Slave Girl | Marjorie Spencer |
 | Lady-in-Waiting and Slave Girl | Royce Kane |
 | Lucius Septimus | Si Oakland |
+| Lucius Septimus | Simon Oakland |
 | Major Domo | Tony Randall |
+| Nubian Slave; Porter | Robert Earl Jones |
 | Persian | Jules Getlin |
+| Persian; Second Auxiliary Sentinel | Jules Getlin |
 | Porter | Robert Earl Jones |
 | Pothinus | Nicholas Joy |
 | Priest | Harry Irvine |
@@ -477,10 +619,12 @@ No pre-Broadway engagement recorded.
 | Soldier, Courtier, Porter | Fred Meek |
 | Soldier, Courtier, Porter | Arthur Popwell |
 | Soldier, Courtier, Porter | Michael Lipton |
+| Soldier, Courtier, Porter | Morgan James |
 | Soldier, Courtier, Porter | "ii" Morgan James |
 | Soldier, Courtier, Porter | Noel Robineau |
 | Soldier, Courtier, Porter | Ralph Browne |
 | Theodotus | Ivan Simpson |
+| Unnamed role | Francis L Sullivan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -488,22 +632,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Lady-in-Waiting and Slave Girl | Mary Cunningham | Replacement Performer |
+| Lady-in-Waiting and Slave Girl | Ann Flint | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Irma Jurist |
 | composer (incidental music) | Irma Jurist |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Cedric Hardwicke |
 | director | Cedric Hardwicke |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rolf Gerard |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Rolf Gerard |
 | costume designer | Rolf Gerard |
 | lighting designer | Jean Rosenthal |
 
@@ -511,6 +667,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harold L Wise |
+| Press Representative | Arthur Cantor, Walter Alford, William Fields |
+| Producer | Richard Aldrich, Richard Meyers |
 | company manager | Harold L Wise |
 | press representative | William Fields |
 | producer | Richard Meyers |
@@ -520,6 +679,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Clem Egolf, Morgan James |
+| Stage Manager | John Effrat |
 | assistant stage manager | "ii" Morgan James |
 | stage manager | John Effrat |
 
@@ -527,6 +688,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| French Horn | Kathleen Wilbur |
+| Harp | Myor Rosen |
+| Percussion | Nathan Steele |
+| Trumpet | Philip Fisher |
+| Woodwinds | Edgar Sarason |
 | french horn | Kathleen Wilbur |
 | harp | Myor Rosen |
 | percussion | Nathan Steele |
@@ -537,6 +703,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | George Bernard Shaw |
+| Produced In Association With | Julius Fleischmann |
+| Production Supervisor | Theatre Production Service |
 | playwright | George Bernard Shaw |
 | production assistant | Roy A Somlyo |
 | production supervisor | Production Service |

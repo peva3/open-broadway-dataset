@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sam Brodribb"
+      performer: "Albert G Andrews"
+      person_id: "2083"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,14 +94,29 @@ people:
       role: "director"
       name: "Charles Rann Kennedy"
       person_id: "16879"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Rann Kennedy"
+      person_id: "16879"
     - department: "design"
       role: "lighting designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
     - role: "producer"
       name: "Inc. Theater Associates"
       person_id: "103976"
+    - role: "Producer"
+      name: "Theater Associates, Inc."
+      person_id: "pbp-theaterassociatesinc"
   crew: []
   orchestra: []
   replacements: []
@@ -160,6 +182,7 @@ sources:
 | --- | --- |
 | Opened | 1941-11-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-11-29 |
 | Performances | 11 |
 | Intermissions | 0 |
@@ -182,12 +205,17 @@ No pre-Broadway engagement recorded.
 | Lady Madeleine | Carmen Mathews |
 | Percival | Peter Cushing |
 | Sam Brodribb | A G Andrews |
+| Sam Brodribb | Albert G Andrews |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -197,18 +225,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Rann Kennedy |
 | director | Charles Rann Kennedy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | lighting designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Theater Associates, Inc. |
 | producer | Inc. Theater Associates |
 
 ## Stage Crew
@@ -223,6 +255,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Jean Rosenthal |
+| Writer | Charles Rann Kennedy |
 | playwright | Charles Rann Kennedy |
 | production supervisor | Jean Rosenthal |
 

@@ -65,12 +65,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Vladimir"
+      performer: "Earle Hyman"
+      person_id: "26475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Estragon"
+      performer: "Mantan Moreland"
+      person_id: "71897"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Herbert Berghof"
+      person_id: "46528"
+    - department: "direction"
+      role: "Director"
       name: "Herbert Berghof"
       person_id: "46528"
     - department: "design"
@@ -81,6 +99,14 @@ people:
       role: "costume designer"
       name: "Stanley Simmons"
       person_id: "100956"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Louis Kennel"
+      person_id: "69152"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stanley Simmons"
+      person_id: "100957"
   producers:
     - role: "producer (by arrangement with)"
       name: "Independent Plays Limited"
@@ -88,10 +114,16 @@ people:
     - role: "producer"
       name: "Michael Myerberg"
       person_id: "79007"
+    - role: "Producer"
+      name: "Michael Myerberg"
+      person_id: "79007"
   crew:
     - role: "assistant stage manager"
       name: "Philip Dean"
       person_id: "89699"
+    - role: "Stage Manager"
+      name: "Philip Hayes Dean"
+      person_id: "89740"
   orchestra: []
   replacements: []
 box_office:
@@ -163,6 +195,7 @@ In Waiting for Godot, the two main characters, Vladimir (Didi) and Estragon (Gog
 | --- | --- |
 | Opened | 1957-01-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-01-26 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -179,9 +212,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Boy | Bert Chamberlain |
+| Estragon | Mantan Moreland |
 | Estragon (Gogo) | Mantan Moreland |
 | Lucky | Geoffrey Holder |
 | Pozzo | Rex Ingram |
+| Vladimir | Earle Hyman |
 | Vladimir (Didi) | Earle Hyman |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -189,6 +224,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -198,12 +237,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herbert Berghof |
 | director | Herbert Berghof |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stanley Simmons |
+| Scenic Design | Louis Kennel |
 | costume designer | Stanley Simmons |
 | scenic designer | Louis Kennel |
 
@@ -211,6 +253,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Milton Pollack |
+| Press Representative | Bill Doll, Bob Ullman, Robert Ganshaw, Seymour Krawitz |
+| Producer | Michael Myerberg |
 | press representative | Robert Ullman |
 | producer | Michael Myerberg |
 | producer (by arrangement with) | Independent Plays Limited |
@@ -219,6 +264,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Philip Hayes Dean |
 | assistant stage manager | Philip Dean |
 
 ## Orchestra
@@ -229,6 +275,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Arrangement | Independent Plays Limited |
+| Production Assistant | Frank Baldwin |
+| Production Crew | Frank Baldwin |
+| Writer | Samuel Beckett |
 | playwright | Samuel Beckett |
 | production assistant | Frank Baldwin |
 

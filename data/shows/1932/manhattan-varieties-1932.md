@@ -386,6 +386,14 @@ people:
       role: "director"
       name: "Max Scheck"
       person_id: "77403"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Bernard II"
+      person_id: "98036"
+    - department: "direction"
+      role: "Director"
+      name: "Max Scheck"
+      person_id: "77403"
   producers:
     - role: "producer"
       name: "Richard Herndon"
@@ -455,6 +463,7 @@ sources:
 | --- | --- |
 | Opened | 1932-10-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1932-10-29 |
 | Performances | 11 |
 | Intermissions | 0 |
@@ -525,6 +534,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -537,6 +550,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Max Scheck, Sam Bernard II |
 | director | Max Scheck |
 
 ## Design
@@ -561,6 +575,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Helen Leary, Nolan Leary, Sam Bernard II |
+| Featured Song Lyrics | Lucien La Riviere |
+| Featured Songs | Charles Posnak, Hernandez, Joaquin Valverde, Non Egen |
+| Lyrics | Charles Kenny, Mildred Kaufman, Robert Burke, Sam Bernard II |
+| Music | Alvin Kaufman, Henry Lloyd, Serge Walter |
+| Music Arrangements | Bernabe Roxas Solis |
 | bookwriter | Nolan Leary |
 
 ## Box Office

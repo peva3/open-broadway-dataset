@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1933-10-21"
       end: "1934-01-06"
@@ -590,6 +590,132 @@ people:
       start: null
       end: null
       note: null
+    - character: "Men's Ensemble; Prison Guard"
+      performer: "Bruce Barclay"
+      person_id: "13121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dignitary; Men's Ensemble"
+      performer: "Robert Burton"
+      person_id: "93826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men's Ensemble; Secretary"
+      performer: "Charles Conklin"
+      person_id: "16110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men's Ensemble; Passerby"
+      performer: "Leon Dunar"
+      person_id: "66199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men's Ensemble; Prison Guard"
+      performer: "Vance Elliott"
+      person_id: "106697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men's Ensemble; Passerby"
+      performer: "Michael Forbes"
+      person_id: "78668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Snodgrass"
+      performer: "Charles Fowler"
+      person_id: "16299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady's Ensemble; Nurse"
+      performer: "Evelyn Hannons"
+      person_id: "32900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer; Lady's Ensemble"
+      performer: "Pat Hastings"
+      person_id: "86805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men's Ensemble; Policeman"
+      performer: "Don Hudson"
+      person_id: "23994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer; Lady's Ensemble"
+      performer: "Terry Lawlor"
+      person_id: "103565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A. Flunkey; Men's Ensemble; Photographer"
+      performer: "David Lawrence"
+      person_id: "21966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dignitary; Men's Ensemble; Vendor"
+      performer: "Martin Leroy"
+      person_id: "75301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dignitary; Men's Ensemble"
+      performer: "Robert Lewis"
+      person_id: "94419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men's Ensemble; Pete"
+      performer: "Hazzard Newberry"
+      person_id: "44836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Justice of the Supreme Court; President of the Union League Club"
+      performer: "Ralph Riggs"
+      person_id: "91162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle William"
+      performer: "W. Francis Robinson"
+      person_id: "pbp-wfrancisrobinson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men's Ensemble; Russian"
+      performer: "Morris Tepper"
+      person_id: "81889"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -606,8 +732,20 @@ people:
       role: "musical director"
       name: "William Daly"
       person_id: "110464"
+    - department: "music"
+      role: "Musical Director"
+      name: "William Daly"
+      person_id: "110464"
+    - department: "music"
+      role: "Orchestration"
+      name: "Edward Powell"
+      person_id: "28218"
     - department: "direction"
       role: "director (book staging)"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Book Staging"
       name: "George S Kaufman"
       person_id: "39348"
     - department: "design"
@@ -618,8 +756,23 @@ people:
       role: "costume designer"
       name: "John Booth Jr."
       person_id: "56931"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Booth Jr."
+      person_id: "56931"
   producers:
     - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+    - role: "Producer"
       name: "Sam H Harris"
       person_id: "98098"
   crew: []
@@ -682,7 +835,7 @@ sources:
 
 # Let 'Em Eat Cake
 
-*Original musical · opened 21 October 1933 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 21 October 1933 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -695,11 +848,12 @@ The sequel to the Pulitzer prize-winning Of Thee I Sing, a light-hearted comedy 
 | --- | --- |
 | Opened | 1933-10-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-01-06 |
 | Performances | 90 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -711,8 +865,15 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A. Flunkey | David Lawrence |
+| A. Flunkey; Men's Ensemble; Photographer | David Lawrence |
 | Alexander Throttlebottom | Victor Moore |
 | Chief Justice of the Supreme Court | Ralph Riggs |
+| Chief Justice of the Supreme Court; President of the Union League Club | Ralph Riggs |
+| Customer; Lady's Ensemble | Terry Lawlor |
+| Customer; Lady's Ensemble | Pat Hastings |
+| Dignitary; Men's Ensemble | Robert Burton |
+| Dignitary; Men's Ensemble | Robert Lewis |
+| Dignitary; Men's Ensemble; Vendor | Martin Leroy |
 | Francis X. Gilhooley | Harold Moffet |
 | Gen. Adam Snookfield, U.S.A. | Florenz Ames |
 | John P. Tweedledee | Richard Temple |
@@ -744,6 +905,7 @@ No pre-Broadway engagement recorded.
 | Lady's Ensemble | Peggy Green |
 | Lady's Ensemble | Ruth Adams |
 | Lady's Ensemble | Ruth Porter |
+| Lady's Ensemble; Nurse | Evelyn Hannons |
 | Lieutenant | George Kirk |
 | Louis Lippman | Abe Reynolds |
 | Mary Wintergreen | Lois Moran |
@@ -773,6 +935,14 @@ No pre-Broadway engagement recorded.
 | Men's Ensemble | Richard Neely |
 | Men's Ensemble | Robert Burton |
 | Men's Ensemble | Robert Lewis |
+| Men's Ensemble; Passerby | Leon Dunar |
+| Men's Ensemble; Passerby | Michael Forbes |
+| Men's Ensemble; Pete | Hazzard Newberry |
+| Men's Ensemble; Policeman | Don Hudson |
+| Men's Ensemble; Prison Guard | Vance Elliott |
+| Men's Ensemble; Prison Guard | Bruce Barclay |
+| Men's Ensemble; Russian | Morris Tepper |
+| Men's Ensemble; Secretary | Charles Conklin |
 | Mrs. Fulton | Mary Jo Matthews |
 | Mrs. Gilhooley | Alice Burrage |
 | Mrs. Jones | Vivian Barry |
@@ -782,6 +952,7 @@ No pre-Broadway engagement recorded.
 | Passerby | Leon Dunar |
 | Pete | Hazzard Newberry |
 | Photographer | Charles Fowler |
+| Photographer; Snodgrass | Charles Fowler |
 | Policeman | Don Hudson |
 | Prison Guard | Bruce Barclay |
 | Secretary | Charles Conklin |
@@ -789,6 +960,7 @@ No pre-Broadway engagement recorded.
 | Senator Robert E. Lyons | George E Mack |
 | Trixie Flynn | Grace Worth |
 | Uncle William | W Francis Robertson |
+| Uncle William | W. Francis Robinson |
 | Vendor | Martin Leroy |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -797,10 +969,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | William Daly |
+| Orchestration | Edward Powell |
 | composer | George Gershwin |
 | musical director | William Daly |
 | orchestrator | Edward Powell |
@@ -809,12 +987,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Staging | George S Kaufman |
 | director (book staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Booth Jr., Kiviette |
+| Scenic Design | Albert R Johnson |
 | costume designer | John Booth Jr. |
 | scenic designer | Albert R Johnson |
 
@@ -822,6 +1003,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Sam H Harris |
 | producer | Sam H Harris |
 
 ## Stage Crew
@@ -836,6 +1018,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | George S Kaufman, Morrie Ryskind |
+| Dances and Ensembles | Eugene Van Grona, Ned McGurn |
+| Lyrics | Ira Gershwin |
+| Music | George Gershwin |
 | bookwriter | Morrie Ryskind |
 
 ## Box Office

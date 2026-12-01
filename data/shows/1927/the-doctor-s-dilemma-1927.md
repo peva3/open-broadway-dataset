@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-11-21"
-  closing: null
+  closing: "1928-03-31"
 counts:
   previews: null
   performances: 115
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1927-11-21"
-      end: null
+      end: "1928-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sir Patrick Cullen"
+      performer: "Dudley Digges"
+      person_id: "82681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Secretary; Redpenny"
+      performer: "Charles Romano"
+      person_id: "16910"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,19 +143,36 @@ people:
       role: "director"
       name: "Dudley Digges"
       person_id: "25879"
+    - department: "direction"
+      role: "Director"
+      name: "Dudley Digges"
+      person_id: "82681"
     - department: "design"
       role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
       name: "Albert Cowles"
       person_id: "2054"
     - role: "assistant stage manager"
+      name: "Barbara Bruce"
+      person_id: "8156"
+    - role: "Stage Manager"
+      name: "Albert Cowles"
+      person_id: "2054"
+    - role: "Assistant Stage Manager"
       name: "Barbara Bruce"
       person_id: "8156"
   orchestra: []
@@ -178,7 +209,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -216,12 +246,13 @@ In the play, a medical doctor has developed a new cure for tuberculosis. Due to 
 | --- | --- |
 | Opened | 1927-11-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-03-31 |
 | Performances | 115 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -231,6 +262,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Secretary; Redpenny | Charles Romano |
 | A Waiter | Leonard Perry |
 | Dr. Blenkinsop | Henry Travers |
 | Dr. Cutler Walpole | Philip Leigh |
@@ -242,6 +274,7 @@ No pre-Broadway engagement recorded.
 | Redpenny | Charles Romano |
 | Sir Colenson Ridgeon | Baliol Holloway |
 | Sir Patrick Cullen | Dudley Digges |
+| Sir Patrick Cullen | Dudley Digges |
 | Sir Ralph Bloomfield Bonington | Ernest Cossart |
 | The Newspaper Man | Sanford Meisner |
 
@@ -251,6 +284,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -259,24 +296,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Dudley Digges |
 | director | Dudley Digges |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Barbara Bruce |
+| Stage Manager | Albert Cowles |
 | assistant stage manager | Barbara Bruce |
 | stage manager | Albert Cowles |
 
@@ -288,6 +330,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 
 ## Box Office
@@ -309,7 +352,6 @@ In the end, the doctor decides to treat his colleague, deceiving Louis and Jenni
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

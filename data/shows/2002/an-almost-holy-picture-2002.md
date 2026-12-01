@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-01-22"
   opening: "2002-02-07"
   closing: "2002-04-07"
 counts:
-  previews: null
+  previews: 19
   performances: 69
   intermissions: 0
 runtime_minutes: null
@@ -44,12 +44,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Samuel Gentle [Alternate]"
+      performer: "John Dossett"
+      person_id: "57296"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Mitch Greenhill"
+      person_id: "81167"
+    - department: "music"
+      role: "Incidental Music"
       name: "Mitch Greenhill"
       person_id: "81167"
     - department: "direction"
@@ -72,6 +83,46 @@ people:
       role: "associate director"
       name: "Todd Lundquist"
       person_id: "105243"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Todd Lundquist"
+      person_id: "105243"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "assistant lighting designer"
       name: "Ben Stanton"
@@ -92,6 +143,34 @@ people:
       role: "sound designer"
       name: "Scott Myers"
       person_id: "99030"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mark Wendland"
+      person_id: "74837"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Myers"
+      person_id: "99030"
+    - department: "design"
+      role: "Sound Design"
+      name: "Robert Kaplowitz"
+      person_id: "94328"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Brad Lowery"
+      person_id: "pbp-bradlowery"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -99,6 +178,9 @@ people:
     - role: "producer (by arrangement with)"
       name: "Roy Gabay"
       person_id: "96533"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "stage manager"
       name: "Kimberly Russell"
@@ -106,6 +188,12 @@ people:
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Stage Manager"
+      name: "Kimberly Russell"
+      person_id: "63860"
   orchestra: []
   replacements: []
 box_office:
@@ -195,7 +283,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -224,7 +311,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2002-02-07 |
-| Previewed from | — |
+| Previewed from | 2002-01-22 |
+| Previews | 19 |
 | Closed | 2002-04-07 |
 | Performances | 69 |
 | Intermissions | 0 |
@@ -242,6 +330,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Samuel Gentle | John Dossett |
 | Samuel Gentle | Kevin Bacon |
+| Samuel Gentle [Alternate] | John Dossett |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -249,16 +338,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Mitch Greenhill |
 | composer (incidental music) | Mitch Greenhill |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Todd Lundquist |
+| Director | Michael Mayer |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | associate director | Todd Lundquist |
 | director | Michael Mayer |
 | roundabout associate artistic director | Scott Ellis |
@@ -269,6 +373,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Ben Stanton, Brad Lowery |
+| Costume Design | Michael Krass |
+| Lighting Design | Kevin Adams |
+| Scenic Design | Mark Wendland |
+| Sound Design | Robert Kaplowitz, Scott Myers |
 | assistant lighting designer | Ben Stanton |
 | costume designer | Michael Krass |
 | lighting designer | Kevin Adams |
@@ -279,6 +388,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Jean Haring |
+| Press Representative | Aperture Public Relations |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jean Haring |
 | press representative | Boneau  Bryan Brown |
@@ -290,6 +404,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Roy Harris |
+| Stage Manager | Kimberly Russell |
 | production stage manager | Roy Harris |
 | stage manager | Kimberly Russell |
 
@@ -301,6 +417,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | Karalee Dawn, Roy Gabay |
+| Roundabout Technical Supervisor | Steve Beers |
+| Writer | Heather McDonald |
 | playwright | Heather McDonald |
 | technical supervisor | Steve Beers |
 
@@ -335,7 +454,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

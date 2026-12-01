@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-11-30"
-  closing: null
+  closing: "1927-12-01"
 counts:
   previews: null
   performances: 29
@@ -22,7 +22,7 @@ venues:
     - name: "Klaw Theatre"
       city: "New York"
       start: "1927-11-30"
-      end: null
+      end: "1927-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -150,6 +150,9 @@ people:
     - role: "producer"
       name: "Inc. Personality Players"
       person_id: "88956"
+    - role: "Producer"
+      name: "Personality Players, Inc."
+      person_id: "pbp-personalityplayersinc"
   crew: []
   orchestra: []
   replacements: []
@@ -185,7 +188,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -223,12 +225,13 @@ Storm Center is a 1956 American dramatic film starring Bette Davis and directed 
 | --- | --- |
 | Opened | 1927-11-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-12-01 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Klaw Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -261,6 +264,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -277,6 +284,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Personality Players, Inc. |
 | producer | Inc. Personality Players |
 
 ## Stage Crew
@@ -291,6 +299,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jessie Hein Ernst, Max Simon |
 | playwright | Max Simon |
 
 ## Box Office
@@ -313,7 +322,6 @@ Freddie, convinced by the opinions of others, particularly his narrow-minded fat
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-12-15"
   opening: "1992-12-17"
   closing: "1993-01-03"
 counts:
-  previews: null
+  previews: 2
   performances: 22
   intermissions: 0
 runtime_minutes: null
@@ -45,8 +45,16 @@ people:
       role: "director (staging)"
       name: "Patrick Stewart"
       person_id: "100354"
+    - department: "direction"
+      role: "Staging"
+      name: "Patrick Stewart"
+      person_id: "100354"
     - department: "design"
       role: "lighting designer"
+      name: "Fred Allen"
+      person_id: "36285"
+    - department: "design"
+      role: "Lighting Design"
       name: "Fred Allen"
       person_id: "36285"
   producers:
@@ -56,7 +64,16 @@ people:
     - role: "producer"
       name: "Terri+and+Timothy Childs"
       person_id: "103509"
-  crew: []
+    - role: "Executive Producer"
+      name: "Kate Elliott"
+      person_id: "62027"
+    - role: "Producer"
+      name: "Timothy Childs"
+      person_id: "105040"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Kate Elliott"
+      person_id: "62027"
   orchestra: []
   replacements: []
 box_office:
@@ -106,10 +123,8 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -136,7 +151,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1992-12-17 |
-| Previewed from | — |
+| Previewed from | 1992-12-15 |
+| Previews | 2 |
 | Closed | 1993-01-03 |
 | Performances | 22 |
 | Intermissions | 0 |
@@ -160,6 +176,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -168,18 +188,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Patrick Stewart |
 | director (staging) | Patrick Stewart |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Fred Allen |
 | lighting designer | Fred Allen |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Executive Producer | Kate Elliott |
+| General Manager | Gatchell &amp; Neufeld, Ltd., Nina Lannan |
+| General Press Representative | Aperture Public Relations |
+| Producer | Timothy Childs |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Joanne Heyman |
 | executive producer | Kate Elliott |
@@ -189,7 +216,9 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Kate Elliott |
 
 ## Orchestra
 
@@ -199,6 +228,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Patrick Stewart |
+| Writer | Charles Dickens |
 | playwright | Charles Dickens |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -233,10 +264,8 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

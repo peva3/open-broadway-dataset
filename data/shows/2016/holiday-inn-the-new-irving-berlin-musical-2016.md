@@ -13,8 +13,8 @@ dates:
   opening: "2016-10-06"
   closing: "2017-01-15"
 counts:
-  previews: null
-  performances: 0
+  previews: 38
+  performances: 117
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -219,7 +219,67 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Swing"
+      performer: "Barry Busby"
+      person_id: "8515"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Louise"
+      performer: "Caley Crawford"
+      person_id: "13996"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Louise"
+      performer: "Jenifer Foote"
+      person_id: "54407"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Charlie Winslow"
+      performer: "Parker Slaybaugh"
+      person_id: "86742"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim Hardy; Ted Hanover"
+      performer: "Will Burton"
+      person_id: "109929"
+      covers: null
+      start: null
+      end: null
+    - character: "Ted Hanover"
+      performer: "Kevin Worley"
+      person_id: "63730"
+      covers: null
+      start: null
+      end: null
+    - character: "Linda Mason"
+      performer: "Amanda Rose"
+      person_id: "4198"
+      covers: null
+      start: null
+      end: null
+    - character: "Lila Dixon"
+      performer: "Catherine Ricafort"
+      person_id: "15446"
+      covers: null
+      start: null
+      end: null
+    - character: "Lila Dixon"
+      performer: "Samantha Sturm"
+      person_id: "98257"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny"
+      performer: "Victor J. Wisehart"
+      person_id: "pbp-victorjwisehart"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -239,6 +299,26 @@ people:
       role: "vocal and dance arranger"
       name: "Sam Davis"
       person_id: "98068"
+    - department: "music"
+      role: "Conductor"
+      name: "Andy Einhorn"
+      person_id: "4862"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Justin Hornback"
+      person_id: "pbp-justinhornback"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Brett Rowe"
+      person_id: "pbp-brettrowe"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Additional Dance & Vocal Arrangements"
+      name: "Bruce Pomahac"
+      person_id: "13234"
     - department: "direction"
       role: "choreographer"
       name: "Denis Jones"
@@ -255,6 +335,46 @@ people:
       role: "producer (artistic director/ceo, roundabout theatre company)"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Gordon Greenberg"
+      person_id: "41284"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Denis Jones"
+      person_id: "22941"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Andy Señor"
+      person_id: "pbp-andysenor"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Barry Busby"
+      person_id: "8515"
+    - department: "direction"
+      role: "Director of Development, Roundabout Theatre Company"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Founding Director, Roundabout Theatre Company"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Adams Associate Artistic Director, Roundabout Theatre Company"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Director of Marketing & Audience Development, Roundabout Theatre Company"
+      name: "Robert Sweibel"
+      person_id: "pbp-robertsweibel"
+    - department: "direction"
+      role: "Artistic Director/CEO, Roundabout Theatre Company"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Executive Director, Roundabout Theatre Company"
+      name: "Julia C Levy"
+      person_id: "60922"
     - department: "design"
       role: "costume designer"
       name: "Alejo Vietti"
@@ -279,6 +399,50 @@ people:
       role: "sound designer"
       name: "Keith Caggiano"
       person_id: "62966"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alejo Vietti"
+      person_id: "2417"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Adam Karavatakis"
+      person_id: "pbp-adamkaravatakis"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Benjamin Klemes"
+      person_id: "pbp-benjaminklemes"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Robert Denton"
+      person_id: "pbp-robertdenton"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jon Goldman"
+      person_id: "59031"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Seth Huling"
+      person_id: "pbp-sethhuling"
+    - department: "design"
+      role: "Associate Hair & Wig Designer"
+      name: "Ashley Rae Callahan"
+      person_id: "pbp-ashleyraecallahan"
   producers:
     - role: "producer (executive producer, goodspeed musicals)"
       name: "Michael P Price"
@@ -292,9 +456,115 @@ people:
     - role: "producer"
       name: "Universal Stage Productions"
       person_id: "106440"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Executive Producer"
+      name: "Sydney Beers"
+      person_id: "102516"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Stage Manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+    - role: "Assistant Stage Manager"
+      name: "Kate Dial"
+      person_id: "pbp-katedial"
+    - role: "Production Props"
+      name: "Julie Sandy"
+      person_id: "pbp-juliesandy"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Justin Hornback"
+      person_id: "pbp-justinhornback"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Brett Rowe"
+      person_id: "pbp-brettrowe"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Dave Noland"
+      person_id: "21433"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Tom Murray"
+      person_id: "105529"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Jonathan Levine"
+      person_id: "59160"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ronald Jannelli"
+      person_id: "95771"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Nicholas Marchione"
+      person_id: "84591"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "John Walsh"
+      person_id: "58778"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Dan Levine"
+      person_id: "20684"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Joe Barati"
+      person_id: "56222"
+      chair: null
+    - instrument: "Drums"
+      performer: "Rich Rosenzweig"
+      person_id: "92445"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Ed Shea"
+      person_id: "26631"
+      chair: null
+    - instrument: "Acoustic Bass"
+      performer: "Raymond Kilday"
+      person_id: "91742"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Travis Ward Osborne"
+      person_id: "106110"
+      character: "Cat's Meow Dancer"
+    - role: "Replacement Performer"
+      name: "Paige Williams"
+      person_id: "86572"
+      character: "Cat's Meow Dancer"
+    - role: "Replacement Performer"
+      name: "Samantha Sturm"
+      person_id: "98257"
+      character: "Cat's Meow Dancer"
+    - role: "Replacement Performer"
+      name: "Will Burton"
+      person_id: "109929"
+      character: "Cat's Meow Dancer; Hollywood First AD; KENO Quartet"
+    - role: "Replacement Performer"
+      name: "Catherine Ricafort"
+      person_id: "15446"
+      character: "Cat's Meow Dancer; KENO Quartet"
+    - role: "Replacement Performer"
+      name: "Kevin Worley"
+      person_id: "63730"
+      character: "Cat's Meow Dancer; KENO Radio Announcer"
+    - role: "Replacement Performer"
+      name: "Victor J. Wisehart"
+      person_id: "pbp-victorjwisehart"
+      character: "Hollywood Director"
+    - role: "Replacement Performer"
+      name: "Amanda Rose"
+      person_id: "4198"
+      character: "KENO Quartet"
+    - role: "Replacement Performer"
+      name: "Malik Akil"
+      person_id: "71800"
+      character: "KENO Quartet"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-09-04"
@@ -438,12 +708,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -481,8 +747,9 @@ Holiday Inn (also known as Holiday Inn, The New Irving Berlin Musical) is a musi
 | --- | --- |
 | Opened | 2016-10-06 |
 | Previewed from | 2016-09-01 |
+| Previews | 38 |
 | Closed | 2017-01-15 |
-| Performances | unknown |
+| Performances | 117 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Studio 54, New York |
@@ -528,12 +795,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Danny | Victor J. Wisehart | Understudy/Swing |
+| Jim Hardy; Ted Hanover | Will Burton | Understudy/Swing |
+| Lila Dixon | Catherine Ricafort | Understudy/Swing |
+| Lila Dixon | Samantha Sturm | Understudy/Swing |
+| Linda Mason | Amanda Rose | Understudy/Swing |
+| Swing | Barry Busby | Understudy/Swing |
+| Swing; Charlie Winslow | Parker Slaybaugh | Understudy/Swing |
+| Swing; Louise | Caley Crawford | Understudy/Swing |
+| Swing; Louise | Jenifer Foote | Understudy/Swing |
+| Ted Hanover | Kevin Worley | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cat's Meow Dancer | Travis Ward Osborne | Replacement Performer |
+| Cat's Meow Dancer | Paige Williams | Replacement Performer |
+| Cat's Meow Dancer | Samantha Sturm | Replacement Performer |
+| Cat's Meow Dancer; Hollywood First AD; KENO Quartet | Will Burton | Replacement Performer |
+| Cat's Meow Dancer; KENO Quartet | Catherine Ricafort | Replacement Performer |
+| Cat's Meow Dancer; KENO Radio Announcer | Kevin Worley | Replacement Performer |
+| Hollywood Director | Victor J. Wisehart | Replacement Performer |
+| KENO Quartet | Amanda Rose | Replacement Performer |
+| KENO Quartet | Malik Akil | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Dance & Vocal Arrangements | Bruce Pomahac |
+| Assistant Conductor | Brett Rowe |
+| Associate Conductor | Justin Hornback |
+| Conductor | Andy Einhorn |
+| Orchestrations | Larry Blank |
 | additional dance and vocal arrangements | Bruce Pomahac |
 | music director/supervisor | Andy Einhorn |
 | orchestrator | Larry Blank |
@@ -543,6 +840,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Adams Associate Artistic Director, Roundabout Theatre Company | Scott Ellis |
+| Artistic Director/CEO, Roundabout Theatre Company | Todd Haimes |
+| Associate Choreographer | Barry Busby |
+| Associate Director | Andy Señor |
+| Choreographer | Denis Jones |
+| Director | Gordon Greenberg |
+| Director of Development, Roundabout Theatre Company | Lynne Gugenheim Gregory |
+| Director of Marketing & Audience Development, Roundabout Theatre Company | Robert Sweibel |
+| Executive Director, Roundabout Theatre Company | Julia C Levy |
+| Founding Director, Roundabout Theatre Company | Gene Feist |
 | choreographer | Denis Jones |
 | director | Gordon Greenberg |
 | producer (artistic director/ceo, roundabout theatre company) | Todd Haimes |
@@ -552,6 +859,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Benjamin Klemes |
+| Assistant Lighting Designer | Jon Goldman |
+| Associate Costume Designer | Rachel Attridge |
+| Associate Hair & Wig Designer | Ashley Rae Callahan |
+| Associate Lighting Designer | Robert Denton |
+| Associate Set Designer | Adam Karavatakis |
+| Associate Sound Designer | Seth Huling |
+| Costume Design | Alejo Vietti |
+| Hair & Wig Design | Charles G LaPointe |
+| Lighting Design | Jeff Croiter |
+| Make-up Design | Joe Dulude II |
 | costume designer | Alejo Vietti |
 | lighting designer | Jeff Croiter |
 | make-up designer | Joe Dulude II |
@@ -563,6 +881,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Carrie Gardner, Jim Carnahan, Stephen Kopel |
+| Company Manager | Cathy Kwon |
+| Executive Producer | Sydney Beers |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
 | company manager | Cathy Kwon |
 | producer | Universal Stage Productions |
 | producer (chief administrative officer, roundabout theatre company) | Steve Dow |
@@ -571,16 +896,56 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Kate Dial |
+| Production Props | Julie Sandy |
+| Production Stage Manager | Michael J Passaro |
+| Stage Manager | Pat Sosnow |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Acoustic Bass | Raymond Kilday |
+| Drums | Rich Rosenzweig |
+| Keyboards | Brett Rowe, Justin Hornback |
+| Percussion | Ed Shea |
+| Reeds | Dave Noland, Jonathan Levine, Ronald Jannelli, Tom Murray |
+| Trombones | Dan Levine, Joe Barati |
+| Trumpets | John Walsh, Nicholas Marchione |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Amy Van Norstrand |
+| Book | Chad Hodge, Gordon Greenberg |
+| Charlie Winslow | Morgan Gao |
+| Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
+| Dance Captain | Barry Busby |
+| Danny | Lee Wilkof |
+| Ensemble | Amanda Rose, Amy Van Norstrand, Borris York, Catherine Ricafort, Darien Crago, Drew Redington, Jonalyn Saxer, Kevin Worley, Malik Akil, Matt Meigs, Paige Williams, Samantha Sturm, Shina Ann Morris, Travis Ward Osborne, Victor J. Wisehart, Will Burton |
+| Fight Captain | Victor J. Wisehart |
+| Fight Consultant | Christian Kelly Sordelet |
+| Jim Hardy | Bryce Pinkham |
+| Lila Dixon | Megan Sikora |
+| Linda Mason | Lora Lee Gayer |
+| Louise | Megan Lawrence |
+| Lyrics | Irving Berlin |
+| Music | Irving Berlin |
+| Music Coordinator | John Miller |
+| Music Copying | JoAnn Kane Music Service, Mark Graham, Russell Bartmus |
+| Music Direction | Andy Einhorn |
+| Music Supervision | Andy Einhorn |
+| Musician | Danny Rutigliano |
+| Produced in association with | Universal Theatrical Group |
+| Production Management | Aurora Productions |
+| Set Design | Anna Louizos |
+| Sound | Keith Caggiano |
+| Synth Programmer | James Harp |
+| Ted Hanover | Corbin Bleu |
+| Vocal & Dance Arrangements | Sam Davis |
 | book | Chad Hodge |
 | music and lyrics | Irving Berlin |
 | music coordinator | John Miller |
@@ -628,13 +993,8 @@ By the Valentine's Day show, Jim loves Linda, and he writes a song about her for
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

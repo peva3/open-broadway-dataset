@@ -14,12 +14,12 @@ dates:
   closing: "2018-09-16"
 counts:
   previews: null
-  performances: 0
+  performances: 249
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "2018-04-12"
       end: "2018-09-16"
@@ -303,7 +303,223 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Carrie Pipperidge"
+      performer: "Lindsay Mendez"
+      person_id: "67859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jacob Keith Watson"
+      person_id: "50882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Starkeeper"
+      performer: "John Douglas Thompson"
+      person_id: "57299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jigger Craigin"
+      performer: "Amar Ramasar"
+      person_id: "4211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Heavenly Friend; Ensemble"
+      performer: "Nicholas Belton"
+      person_id: "84535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fairground Boy; Ensemble"
+      performer: "Andrei Chagas"
+      person_id: "4624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enoch Snow, Jr.; Ensemble"
+      performer: "Garett Hawe"
+      person_id: "37601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "School Principal; Ensemble"
+      performer: "Rosena M Hill+Jackson"
+      person_id: "96317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Heavenly Friend; Ensemble"
+      performer: "Ahmad Simmons"
+      person_id: "1408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Policeman; Ensemble"
+      performer: "Antoine L Smith"
+      person_id: "6292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain; Ensemble"
+      performer: "Jacob Keith Watson"
+      person_id: "50882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Bascombe; Ensemble"
+      performer: "William Youmans"
+      person_id: "111739"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Enoch Snow; Mr. Bascombe"
+      performer: "Colin Anderson"
+      person_id: "19298"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Mrs. Mullin"
+      performer: "Kelly McCormick"
+      person_id: "63096"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Amy Ruggiero"
+      person_id: "pbp-amyruggiero"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Enoch Snow, Jr.; Fairground Boy"
+      performer: "Corey John Snide"
+      person_id: "19749"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Sam Strasfeld"
+      person_id: "98211"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Halli Toland"
+      person_id: "42990"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Bigelow"
+      performer: "Nicholas Belton"
+      person_id: "84535"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Bigelow"
+      performer: "Antoine L Smith"
+      person_id: "6292"
+      covers: null
+      start: null
+      end: null
+    - character: "Julie Jordan; Nettie Fowler"
+      performer: "Amy Justman"
+      person_id: "4384"
+      covers: null
+      start: null
+      end: null
+    - character: "Julie Jordan; Carrie Pipperidge"
+      performer: "Erica Spyres"
+      person_id: "31310"
+      covers: null
+      start: null
+      end: null
+    - character: "Nettie Fowler"
+      performer: "Rosena M Hill+Jackson"
+      person_id: "96317"
+      covers: null
+      start: null
+      end: null
+    - character: "Carrie Pipperidge"
+      performer: "Scarlett Walker"
+      person_id: "98906"
+      covers: null
+      start: null
+      end: null
+    - character: "Enoch Snow"
+      performer: "Jacob Keith Watson"
+      person_id: "50882"
+      covers: null
+      start: null
+      end: null
+    - character: "Jigger Craigin; Fairground Boy"
+      performer: "David Prottas"
+      person_id: "22161"
+      covers: null
+      start: null
+      end: null
+    - character: "Jigger Craigin"
+      performer: "Ahmad Simmons"
+      person_id: "1408"
+      covers: null
+      start: null
+      end: null
+    - character: "Jigger Craigin; Fairground Boy"
+      performer: "Ryan Steele"
+      person_id: "97565"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Mullin"
+      performer: "Rebecca Pitcher"
+      person_id: "91887"
+      covers: null
+      start: null
+      end: null
+    - character: "The Starkeeper"
+      performer: "William Youmans"
+      person_id: "111739"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise"
+      performer: "Yesenia Ayala"
+      person_id: "112262"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise"
+      performer: "Leigh Ann Esty"
+      person_id: "65816"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Bascombe; The Starkeeper"
+      performer: "David Michael Garry"
+      person_id: "22063"
+      covers: null
+      start: null
+      end: null
+    - character: "Enoch Snow, Jr."
+      performer: "Jess LeProtto"
+      person_id: "55081"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -319,6 +535,26 @@ people:
       role: "composer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - department: "music"
+      role: "Conductor"
+      name: "Andy Einhorn"
+      person_id: "4862"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Charles duChateau"
+      person_id: "17185"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Andy Einhorn"
+      person_id: "4862"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Original Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -327,6 +563,30 @@ people:
       role: "choreographer"
       name: "Justin Peck"
       person_id: "61591"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Justin Peck"
+      person_id: "61592"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Benjamin Endsley Klein"
+      person_id: "9388"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Zoe Zien"
+      person_id: "pbp-zoezien"
+    - department: "direction"
+      role: "Original Broadway production of Carousel choreographed by"
+      name: "Agnes de+Mille"
+      person_id: "1397"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Steve Rankin"
+      person_id: "101574"
     - department: "design"
       role: "costume design"
       name: "Ann Roth"
@@ -343,6 +603,62 @@ people:
       role: "sound design"
       name: "Scott Lehrer"
       person_id: "99012"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair, Wigs & Makeup Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Evan Adamson"
+      person_id: "pbp-evanadamson"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jisun Kim"
+      person_id: "55734"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Adrienne Clare Wasserman"
+      person_id: "pbp-adrienneclarewasserman"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amanda Jenks"
+      person_id: "pbp-amandajenks"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Benjamin Travis"
+      person_id: "9453"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joel Silver"
+      person_id: "56617"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Catherine Girardi"
+      person_id: "pbp-catherinegirardi"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Neumann"
+      person_id: "2527"
   producers:
     - role: "producer"
       name: "Edward Walson"
@@ -353,9 +669,244 @@ people:
     - role: "executive producer"
       name: "Sue Wagner"
       person_id: "101953"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Barry Diller"
+      person_id: "pbp-barrydiller"
+    - role: "Producer"
+      name: "Edward Walson"
+      person_id: "28366"
+    - role: "Producer"
+      name: "Universal Theatrical Group"
+      person_id: "pbp-universaltheatricalgroup"
+    - role: "Producer"
+      name: "Benjamin Lowy"
+      person_id: "pbp-benjaminlowy"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Candy Spelling"
+      person_id: "14150"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "Ronald S Lee"
+      person_id: "95807"
+    - role: "Producer"
+      name: "Sid &amp; Ruth Lapidus"
+      person_id: "pbp-sidampruthlapidus"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Sanford Robertson"
+      person_id: "98578"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Producer"
+      name: "Dominion Ventures"
+      person_id: "pbp-dominionventures"
+    - role: "Producer"
+      name: "SHN Theatres"
+      person_id: "pbp-shntheatres"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Patty Baker"
+      person_id: "pbp-pattybaker"
+    - role: "Producer"
+      name: "Al Nocciolino"
+      person_id: "1648"
+    - role: "Producer"
+      name: "Darlene Marcos Shiley"
+      person_id: "pbp-darlenemarcosshiley"
+    - role: "Producer"
+      name: "Julie Boardman &amp; Marc David Levine"
+      person_id: "pbp-julieboardmanampmarcdavidlevine"
+    - role: "Producer"
+      name: "Jennifer Fischer &amp; Olympus Theatricals"
+      person_id: "pbp-jenniferfischerampolympustheatricals"
+    - role: "Producer"
+      name: "Candia Fisher &amp; Allen L. Stevens"
+      person_id: "pbp-candiafisherampallenlstevens"
+    - role: "Producer"
+      name: "Jon Jashni &amp; Matthew Baer"
+      person_id: "pbp-jonjashniampmatthewbaer"
+    - role: "Producer"
+      name: "Thomas S. Perakos &amp; Jim Fantaci"
+      person_id: "pbp-thomassperakosampjimfantaci"
+    - role: "Producer"
+      name: "Wendy Federman &amp; Heni Koenigsberg"
+      person_id: "pbp-wendyfedermanamphenikoenigsberg"
+    - role: "Producer"
+      name: "Bruce Robert Harris and Jack W. Batman"
+      person_id: "pbp-brucerobertharrisandjackwbatman"
+    - role: "Producer"
+      name: "John Thomas"
+      person_id: "58674"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+    - role: "Associate Producer"
+      name: "Jillian Robbins"
+      person_id: "55428"
+    - role: "Associate Producer"
+      name: "Tom Ishizuka"
+      person_id: "pbp-tomishizuka"
+  crew:
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Tripp Phillips"
+      person_id: "106182"
+    - role: "Stage Manager"
+      name: "Jason Hindelang"
+      person_id: "53129"
+    - role: "Assistant Stage Manager"
+      name: "Rachel Zack"
+      person_id: "90888"
+    - role: "Assistant Stage Manager"
+      name: "Benjamin E.C. Pfister"
+      person_id: "pbp-benjaminecpfister"
+  orchestra:
+    - instrument: "Cello"
+      performer: "Charles duChateau"
+      person_id: "17185"
+      chair: null
+    - instrument: "Clarinet/Flute"
+      performer: "James Ercole"
+      person_id: "pbp-jamesercole"
+      chair: null
+    - instrument: "Clarinet/Flute"
+      performer: "Mark Lopeman"
+      person_id: "pbp-marklopeman"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Keve Wilson"
+      person_id: "63577"
+      chair: null
+    - instrument: "Flute/Piccolo"
+      performer: "John Romeri"
+      person_id: "pbp-johnromeri"
+      chair: null
+    - instrument: "Bassoon/Bass Clarinet"
+      performer: "Ronald Jannelli"
+      person_id: "95771"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Dent"
+      person_id: "57263"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Timothy Schadt"
+      person_id: "105097"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jason Jackson"
+      person_id: "53139"
+      chair: null
+    - instrument: "Bass Trombone/Tuba"
+      performer: "Chris Olness"
+      person_id: "17752"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Lawrence DiBello"
+      person_id: "65282"
+      chair: null
+    - instrument: "French Horn"
+      performer: "David Byrd Marrow"
+      person_id: "21578"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Paul Pizzuti"
+      person_id: "87914"
+      chair: null
+    - instrument: "Harp"
+      performer: "Kathryn Andrews"
+      person_id: "62578"
+      chair: null
+    - instrument: "Accordion/Celeste"
+      performer: "William Schimmel"
+      person_id: "111461"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ming Yeh"
+      person_id: "80253"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rachel Handman Robison"
+      person_id: "pbp-rachelhandmanrobison"
+      chair: null
+    - instrument: "Violin"
+      performer: "Robert Zubrycki"
+      person_id: "95031"
+      chair: null
+    - instrument: "Violin"
+      performer: "Kristina Musser Gitterman"
+      person_id: "pbp-kristinamussergitterman"
+      chair: null
+    - instrument: "Violin"
+      performer: "Martin Agee"
+      person_id: "75206"
+      chair: null
+    - instrument: "Viola"
+      performer: "Christopher Cardona"
+      person_id: "pbp-christophercardona"
+      chair: null
+    - instrument: "Viola"
+      performer: "Carla Fabiani"
+      person_id: "pbp-carlafabiani"
+      chair: null
+    - instrument: "Cello"
+      performer: "Alon Bisk"
+      person_id: "pbp-alonbisk"
+      chair: null
+    - instrument: "Bass"
+      performer: "Raymond Kilday"
+      person_id: "91742"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Derrick Davis"
+      person_id: "pbp-derrickdavis"
+      character: "1st Policeman; Billy Bigelow; Ensemble"
+    - role: "Replacement Performer"
+      name: "Sam Simahk"
+      person_id: "pbp-samsimahk"
+      character: "Captain; Ensemble"
+    - role: "Replacement Performer"
+      name: "Cory Lingner"
+      person_id: "19856"
+      character: "Ensemble; Enoch Snow, Jr."
+    - role: "Replacement Performer"
+      name: "Matt Meigs"
+      person_id: "76611"
+      character: "Ensemble; Enoch Snow, Jr."
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-03-04"
@@ -529,12 +1080,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -558,7 +1106,7 @@ sources:
 
 # Carousel
 
-*Revival musical · opened 12 April 2018 at the Imperial Theatre (Broadway), New York*
+*Revival musical · opened 12 April 2018 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -571,11 +1119,12 @@ Following the spectacular success of the first Rodgers and Hammerstein musical, 
 | --- | --- |
 | Opened | 2018-04-12 |
 | Previewed from | 2018-02-28 |
+| Previews | unknown |
 | Closed | 2018-09-16 |
-| Performances | unknown |
+| Performances | 249 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -587,10 +1136,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Policeman | Antoine L Smith |
+| 1st Policeman; Ensemble | Antoine L Smith |
 | Billy Bigelow | Joshua Henry |
+| Captain; Ensemble | Jacob Keith Watson |
 | Carrie | Lindsay Mendez |
+| Carrie Pipperidge | Lindsay Mendez |
 | Enoch Snow | Alexander Gemignani |
 | Enoch Snow, Jr. | Garett Hawe |
+| Enoch Snow, Jr.; Ensemble | Garett Hawe |
 | Ensemble | Skye Mattox |
 | Ensemble | Yesenia Ayala |
 | Ensemble | Adriana Pierce |
@@ -612,11 +1165,14 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ryan Steele |
 | Ensemble | Scarlett Walker |
 | Fairground Boy | Andrei Chagas |
+| Fairground Boy; Ensemble | Andrei Chagas |
 | Heavenly Friend | Nicholas Belton |
 | Jigger | Amar Ramasar |
+| Jigger Craigin | Amar Ramasar |
 | Julie Jordan | Jessie Mueller |
 | Louise | Brittany Pollack |
 | Mr. Bascombe | William Youmans |
+| Mr. Bascombe; Ensemble | William Youmans |
 | Mrs. Mullin | Margaret Colin |
 | Nettie Fowler | Renee Fleming |
 | Performer | Colin Anderson |
@@ -624,18 +1180,60 @@ No pre-Broadway engagement recorded.
 | Performer | Halli Toland |
 | Performer | Kelly McCormick |
 | Performer | Sam Strasfeld |
+| Policeman; Heavenly Friend; Ensemble | Ahmad Simmons |
+| Policeman; Heavenly Friend; Ensemble | Nicholas Belton |
+| School Principal; Ensemble | Rosena M Hill+Jackson |
 | Starkeeper | John Douglas Thompson |
+| The Starkeeper | John Douglas Thompson |
+| Unnamed role | Jacob Keith Watson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy Bigelow | Antoine L Smith | Understudy/Swing |
+| Billy Bigelow | Nicholas Belton | Understudy/Swing |
+| Carrie Pipperidge | Scarlett Walker | Understudy/Swing |
+| Enoch Snow | Jacob Keith Watson | Understudy/Swing |
+| Enoch Snow, Jr. | Jess LeProtto | Understudy/Swing |
+| Jigger Craigin | Ahmad Simmons | Understudy/Swing |
+| Jigger Craigin; Fairground Boy | David Prottas | Understudy/Swing |
+| Jigger Craigin; Fairground Boy | Ryan Steele | Understudy/Swing |
+| Julie Jordan; Carrie Pipperidge | Erica Spyres | Understudy/Swing |
+| Julie Jordan; Nettie Fowler | Amy Justman | Understudy/Swing |
+| Louise | Yesenia Ayala | Understudy/Swing |
+| Louise | Leigh Ann Esty | Understudy/Swing |
+| Mr. Bascombe; The Starkeeper | David Michael Garry | Understudy/Swing |
+| Mrs. Mullin | Rebecca Pitcher | Understudy/Swing |
+| Nettie Fowler | Rosena M Hill+Jackson | Understudy/Swing |
+| Swing | Halli Toland | Understudy/Swing |
+| Swing | Sam Strasfeld | Understudy/Swing |
+| Swing | Amy Ruggiero | Understudy/Swing |
+| Swing; Enoch Snow, Jr.; Fairground Boy | Corey John Snide | Understudy/Swing |
+| Swing; Enoch Snow; Mr. Bascombe | Colin Anderson | Understudy/Swing |
+| Swing; Mrs. Mullin | Kelly McCormick | Understudy/Swing |
+| The Starkeeper | William Youmans | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Policeman; Billy Bigelow; Ensemble | Derrick Davis | Replacement Performer |
+| Captain; Ensemble | Sam Simahk | Replacement Performer |
+| Ensemble; Enoch Snow, Jr. | Cory Lingner | Replacement Performer |
+| Ensemble; Enoch Snow, Jr. | Matt Meigs | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Charles duChateau |
+| Conductor | Andy Einhorn |
+| Orchestrations | Jonathan Tunick |
+| Original Orchestrations | Don Walker |
+| Vocal Arrangements | Andy Einhorn |
 | composer | Richard Rodgers |
 | lyricist | Oscar Hammerstein II |
 | orchestrations | Jonathan Tunick |
@@ -644,6 +1242,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Zoe Zien |
+| Associate Director | Benjamin Endsley Klein |
+| Choreographer | Justin Peck |
+| Director | Jack O'Brien |
+| Fight Director | Steve Rankin |
+| Original Broadway production of Carousel choreographed by | Agnes de+Mille |
 | choreographer | Justin Peck |
 | director | Jack O'Brien |
 
@@ -651,6 +1255,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Adrienne Clare Wasserman, Amanda Jenks |
+| Assistant Lighting Designer | Catherine Girardi |
+| Assistant Scenic Designer | Jisun Kim |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Benjamin Travis, Joel Silver |
+| Associate Scenic Designer | Evan Adamson |
+| Associate Sound Designer | Alex Neumann |
+| Costume Design | Ann Roth |
+| Hair, Wigs & Makeup Design | Campbell Young Associates |
+| Lighting Design | Brian MacDevitt |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Scott Lehrer |
 | costume design | Ann Roth |
 | lighting design | Jules Fisher |
 | scenic design | Santo Loquasto |
@@ -660,6 +1276,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Assistant Company Manager | Dylan Glen |
+| Associate Company Manager | Kendall Booher |
+| Associate Producer | Jillian Robbins, Tom Ishizuka |
+| Casting | Telsey + Company |
+| Company Manager | Christopher Taggart, Kendall Booher |
+| Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Bill Coyle, Marie Bshara, Matthew Troillett, Rick Miramontez |
+| Producer | Al Nocciolino, Barry Diller, Benjamin Lowy, Bruce Robert Harris and Jack W. Batman, Caiola Productions, Candia Fisher &amp; Allen L. Stevens, Candy Spelling, Darlene Marcos Shiley, Dominion Ventures, Edward Walson, Eli Bush, James L Nederlander, Jennifer Fischer &amp; Olympus Theatricals, John Gore Organization, John Thomas, Jon Jashni &amp; Matthew Baer, Julie Boardman &amp; Marc David Levine, Len Blavatnik, Patty Baker, Peter May, Ronald S Lee, Roy Furman, SHN Theatres, Sanford Robertson, Scott Rudin, Sid &amp; Ruth Lapidus, Stephanie P McClelland, The Araca Group, Thomas S. Perakos &amp; Jim Fantaci, Universal Theatrical Group, Wendy Federman &amp; Heni Koenigsberg |
 | associate producer | Jillian Robbins |
 | executive producer | Sue Wagner |
 | general manager | Joey+Parnes+Productions |
@@ -667,16 +1293,56 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Benjamin E.C. Pfister, Rachel Zack |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Tripp Phillips |
+| Stage Manager | Jason Hindelang |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Accordion/Celeste | William Schimmel |
+| Bass | Raymond Kilday |
+| Bass Trombone/Tuba | Chris Olness |
+| Bassoon/Bass Clarinet | Ronald Jannelli |
+| Cello | Alon Bisk, Charles duChateau |
+| Clarinet/Flute | James Ercole, Mark Lopeman |
+| Drums/Percussion | Paul Pizzuti |
+| Flute/Piccolo | John Romeri |
+| French Horn | David Byrd Marrow, Lawrence DiBello |
+| Harp | Kathryn Andrews |
+| Oboe/English Horn | Keve Wilson |
+| Trombone | Jason Jackson |
+| Trumpet | John Dent, Timothy Schadt |
+| Viola | Carla Fabiani, Christopher Cardona |
+| Violin | Kristina Musser Gitterman, Martin Agee, Ming Yeh, Rachel Handman Robison, Robert Zubrycki |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Associate Music Coordinator | Kimberlee Wertz |
+| Based on the Play "Liliom" by | Ferenc Molnár |
+| Based on the Play "Liliom" by Ferenc Molnár as adapted by | Benjamin F Glazer |
+| Book | Oscar Hammerstein II |
+| Concertmistress | Cenovia Cummins |
+| Dance Arrangements | David Chase |
+| Dance Captain | Corey John Snide, Craig Salstein |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Sam Strasfeld |
+| General Management | Joey+Parnes+Productions |
+| Lyrics | Oscar Hammerstein II |
+| Music | Richard Rodgers |
+| Music Coordinator | Seymour Red Press |
+| Music Copyist | Emily Grishman Music Preparation, Katharine Edmonds |
+| Music Direction | Andy Einhorn |
+| Music Supervision | Andy Einhorn |
+| Original Dance Arrangements | Trude Rittman |
+| Production Photographer | Julieta Cervantes |
+| Production Properties | Ray Wetmore |
 | musical supervision and direction | Andy Einhorn |
 | source material (based on play) | Ferenc Molnár |
 | source material (translation) | Benjamin F Glazer |
@@ -719,14 +1385,10 @@ As they wait, Jigger and Billy gamble with cards. They stake their shares of the
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

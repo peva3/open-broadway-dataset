@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-04-25"
   opening: "1975-05-07"
   closing: "1975-06-01"
 counts:
-  previews: null
+  previews: 14
   performances: 33
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1975-05-07"
       end: "1975-06-01"
@@ -107,7 +107,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jack Hassler"
+      performer: "Ken Howard"
+      person_id: "63167"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Michael George; Vinnie Caputo"
+      performer: "Douglas Jones"
+      person_id: "25699"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack Hassler; Johnnie Rock"
+      performer: "Will Lyman"
+      person_id: "110001"
+      covers: null
+      start: null
+      end: null
+    - character: "Father Finley; Henry Morlino; Willie Schmidt"
+      performer: "Thomas Toner"
+      person_id: "104776"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -117,6 +142,14 @@ people:
       person_id: "28199"
     - department: "direction"
       role: "nysf technical director"
+      name: "Mervyn Haines Jr."
+      person_id: "78318"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Payson Call"
+      person_id: "28199"
+    - department: "direction"
+      role: "NYSF Technical Director"
       name: "Mervyn Haines Jr."
       person_id: "78318"
     - department: "design"
@@ -131,11 +164,29 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "associate producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
+    - role: "Associate Producer"
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
@@ -146,6 +197,15 @@ people:
       name: "Jason Steven Cohen"
       person_id: "53192"
     - role: "stage manager"
+      name: "John Beven"
+      person_id: "56904"
+    - role: "NYSF Production Manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "Production Stage Manager"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
+    - role: "Stage Manager"
       name: "John Beven"
       person_id: "56904"
   orchestra: []
@@ -179,12 +239,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -203,19 +260,20 @@ sources:
 
 # Little Black Sheep
 
-*Original play · opened 07 May 1975 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 07 May 1975 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1975-05-07 |
-| Previewed from | — |
+| Previewed from | 1975-04-25 |
+| Previews | 14 |
 | Closed | 1975-06-01 |
 | Performances | 33 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -230,6 +288,7 @@ No pre-Broadway engagement recorded.
 | Henry Morlino | Tom Toner |
 | Henry Morlino | Pierre Epstein |
 | Jack Hassler | Will Lyman |
+| Jack Hassler | Ken Howard |
 | Jack Hassler | "i" Ken Howard |
 | Johnnie Rock | Edward Grover |
 | Michael George | Douglas Jones |
@@ -242,7 +301,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Father Finley; Henry Morlino; Willie Schmidt | Thomas Toner | Understudy/Swing |
+| Jack Hassler; Johnnie Rock | Will Lyman | Understudy/Swing |
+| Michael George; Vinnie Caputo | Douglas Jones | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -252,6 +319,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Payson Call |
+| NYSF Technical Director | Mervyn Haines Jr. |
 | director | Edward Payson Call |
 | nysf technical director | Mervyn Haines Jr. |
 
@@ -259,6 +328,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | David Mitchell |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Martin Aronstein |
 | scenic designer | David Mitchell |
@@ -267,6 +339,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Bernard Gersten |
+| NYSF Advertising | Don Josephson, The Blaine Thompson Agency |
+| NYSF Casting | Rosemarie Tichler |
+| NYSF General Manager | David Black |
+| NYSF General Press Representative | Merle Debuskey |
+| NYSF at Lincoln Center Company Manager | Patricia Carney |
+| NYSF at Lincoln Center General Manager | Robert Kamlot |
+| Producer | New York Shakespeare Festival |
 | associate producer | Bernard Gersten |
 | nysf advertising | Don Josephson |
 | nysf at lincoln center company manager | Patricia Carney |
@@ -280,6 +360,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| NYSF Production Manager | Andrew Mihok |
+| Production Stage Manager | Jason Steven Cohen |
+| Stage Manager | John Beven |
 | nysf production manager | Andrew Mihok |
 | production stage manager | Jason Steven Cohen |
 | stage manager | John Beven |
@@ -292,6 +375,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| NYSF Production Supervisor | Tom Gardner |
+| Writer | Anthony Scully |
 | nysf production supervisor | Tom Gardner |
 | playwright | Anthony Scully |
 
@@ -313,8 +398,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -322,7 +405,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

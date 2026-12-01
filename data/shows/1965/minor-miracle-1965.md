@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-09-28"
   opening: "1965-10-07"
   closing: "1965-10-09"
 counts:
-  previews: null
+  previews: 11
   performances: 4
   intermissions: 0
 runtime_minutes: null
@@ -114,12 +114,101 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Reporter"
+      performer: "Maurice Brenner"
+      person_id: "77106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Joel Fredrick"
+      person_id: "pbp-joelfredrick"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Robert Horen"
+      person_id: "94261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Roger Johnson Jr."
+      person_id: "95402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Gina MacClay"
+      person_id: "pbp-ginamacclay"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Douglas McLean"
+      person_id: "25713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Kate Tomlinson"
+      person_id: "62134"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Doody; Mrs. Fuller; Mrs. Prosser"
+      performer: "Kate Tomlinson"
+      person_id: "62134"
+      covers: null
+      start: null
+      end: null
+    - character: "Herman Wekstein"
+      performer: "Maurice Brenner"
+      person_id: "77106"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Doody; Mrs. Fuller; Mrs. Prosser"
+      performer: "Kate Harrington"
+      person_id: "62051"
+      covers: null
+      start: null
+      end: null
+    - character: "Father Kincaid"
+      performer: "Roger Johnson Jr."
+      person_id: "95402"
+      covers: null
+      start: null
+      end: null
+    - character: "Bishop William O'Leary; Father Maurice Britt"
+      performer: "Douglas McLean"
+      person_id: "25713"
+      covers: null
+      start: null
+      end: null
+    - character: "Reporter"
+      performer: "Eugene Pressman"
+      person_id: "32420"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Howard Erskine"
+      person_id: "47400"
+    - department: "direction"
+      role: "Director"
       name: "Howard Erskine"
       person_id: "47400"
     - department: "design"
@@ -134,12 +223,36 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "Producer"
+      name: "Howard Erskine"
+      person_id: "47400"
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
   crew:
     - role: "production stage manager"
       name: "Howard Whitfield"
       person_id: "47567"
     - role: "stage manager"
+      name: "Roger Johnson Jr."
+      person_id: "95402"
+    - role: "Production Stage Manager"
+      name: "Howard Whitfield"
+      person_id: "47567"
+    - role: "Stage Manager"
       name: "Roger Johnson Jr."
       person_id: "95402"
   orchestra: []
@@ -173,12 +286,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -204,7 +314,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1965-10-07 |
-| Previewed from | — |
+| Previewed from | 1965-09-28 |
+| Previews | 11 |
 | Closed | 1965-10-09 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -231,13 +342,31 @@ No pre-Broadway engagement recorded.
 | Mrs. Doody | Pert Kelton |
 | Mrs. Fuller | Zamah Cunningham |
 | Mrs. Prosser | Julie Bovasso |
+| Reporter | Douglas McLean |
+| Reporter | Kate Tomlinson |
+| Reporter | Maurice Brenner |
+| Reporter | Robert Horen |
+| Reporter | Roger Johnson Jr. |
+| Reporter | Gina MacClay |
+| Reporter | Joel Fredrick |
 | Rickie Prosser | Glenn Scimonelli |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bishop William O'Leary; Father Maurice Britt | Douglas McLean | Understudy/Swing |
+| Father Kincaid | Roger Johnson Jr. | Understudy/Swing |
+| Herman Wekstein | Maurice Brenner | Understudy/Swing |
+| Mrs. Doody; Mrs. Fuller; Mrs. Prosser | Kate Harrington | Understudy/Swing |
+| Mrs. Doody; Mrs. Fuller; Mrs. Prosser | Kate Tomlinson | Understudy/Swing |
+| Reporter | Eugene Pressman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -247,12 +376,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Howard Erskine |
 | director | Howard Erskine |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Robert Randolph |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Tharon Musser |
 | scenic designer | Robert Randolph |
@@ -261,6 +394,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Edward H Davis |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Bob Ullman |
+| Producer | Howard Erskine, Zev Buffman |
 | general manager | Edward H Davis |
 | general press representative | Lee Solters |
 | press representative | Bob Ullman |
@@ -269,6 +406,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Howard Whitfield |
+| Stage Manager | Roger Johnson Jr. |
 | production stage manager | Howard Whitfield |
 | stage manager | Roger Johnson Jr. |
 
@@ -280,6 +419,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Al Morgan |
 | playwright | Al Morgan |
 | theatre owner / operator | Gilbert Miller |
 
@@ -301,8 +441,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -310,7 +448,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1961-05-08"
       end: "1961-05-27"
@@ -226,12 +226,111 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "First Monk from Hastings; Third English Baron"
+      performer: "Mel Berger"
+      person_id: "78000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Saxon Peasant; The Pope"
+      performer: "Nat Burns"
+      person_id: "83706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Soldier; The Duke of Arundel"
+      performer: "Nicolas Coster"
+      person_id: "84758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Footsoldier; Henry's Younger Son"
+      performer: "Christopher Culkin"
+      person_id: "18048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second English Baron; Second Monk from Hastings"
+      performer: "James Frawley"
+      person_id: "51530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First French Baron; The Bishop of Oxford; William of Corbeil"
+      performer: "Will Hussung"
+      person_id: "109982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Monk; His Son"
+      performer: "Tom Leith"
+      person_id: "105484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A French Priest; Cardinal Zambelli"
+      performer: "Dino Terranova"
+      person_id: "23619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bishop of York; The Provost Marshall"
+      performer: "Victor Thorley"
+      person_id: "107252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Priest; Second French Baron; The Archbishop of Canterbury"
+      performer: "Sydney Walker"
+      person_id: "102585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Old Footsoldier; First English Baron"
+      performer: "Louis Zorich"
+      person_id: "69312"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Henry II"
+      performer: "Nicolas Coster"
+      person_id: "84758"
+      covers: null
+      start: null
+      end: null
+    - character: "Thomas Becket"
+      performer: "Robert Duke"
+      person_id: "94012"
+      covers: null
+      start: null
+      end: null
+    - character: "Gwendolen"
+      performer: "Rose Ostro"
+      person_id: "96201"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Laurence Rosenthal"
+      person_id: "65140"
+    - department: "music"
+      role: "Incidental Music"
       name: "Laurence Rosenthal"
       person_id: "65140"
     - department: "direction"
@@ -242,6 +341,14 @@ people:
       role: "director (staging)"
       name: "Peter Glenville"
       person_id: "89174"
+    - department: "direction"
+      role: "Staging"
+      name: "Peter Glenville"
+      person_id: "89174"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -254,8 +361,23 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
       name: "David Merrick"
       person_id: "22057"
   crew:
@@ -266,6 +388,15 @@ people:
       name: "Lucia Victor"
       person_id: "69772"
     - role: "assistant stage manager"
+      name: "Val Wrenne"
+      person_id: "106543"
+    - role: "Production Stage Manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "Stage Manager"
+      name: "Frank Dudley"
+      person_id: "35402"
+    - role: "Assistant Stage Manager"
       name: "Val Wrenne"
       person_id: "106543"
   orchestra: []
@@ -315,7 +446,7 @@ awards:
     result: "won"
     recipient: "Motley"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-motley"
     productions:
       - "Becket"
     production_ids:
@@ -389,11 +520,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -418,7 +547,7 @@ sources:
 
 # Becket
 
-*Original play · opened 08 May 1961 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 08 May 1961 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -430,11 +559,12 @@ Becket or The Honour of God (French: Becket ou l'honneur de Dieu), often shorten
 | --- | --- |
 | Opened | 1961-05-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-05-27 |
 | Performances | 27 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -446,13 +576,22 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A French Girl | Edith Lebok |
+| A French Priest; Cardinal Zambelli | Dino Terranova |
 | A Monk | Tom Leith |
+| A Monk; His Son | Tom Leith |
+| A Priest; Second French Baron; The Archbishop of Canterbury | Sydney Walker |
 | A Saxon Peasant | Nat Burns |
+| A Saxon Peasant; The Pope | Nat Burns |
 | A Servant | Al Rand |
+| A Soldier; The Duke of Arundel | Nicolas Coster |
+| A Young Footsoldier; Henry's Younger Son | Christopher Culkin |
 | A Young Monk | Brian Crowe |
+| An Old Footsoldier; First English Baron | Louis Zorich |
 | Cardinal Zambelli | Dino Terranova |
 | First English Baron | Louis Zorich |
 | First French Baron | Will Hussung |
+| First French Baron; The Bishop of Oxford; William of Corbeil | Will Hussung |
+| First Monk from Hastings; Third English Baron | Mel Berger |
 | Fourth English Baron | Ferdi Hoffman |
 | Gilbert Folliot | Earl Montgomery |
 | Gwendolen | Joanna Merlin |
@@ -464,10 +603,12 @@ No pre-Broadway engagement recorded.
 | His Daughter | Hilary Beckett |
 | Louis | Robert Eckles |
 | Second English Baron | Ronald Weyand |
+| Second English Baron; Second Monk from Hastings | James Frawley |
 | Second Monk from Hastings | James Frawley |
 | Second Servant | Marshall Breeden |
 | The Archbishop of Canterbury | Sydney Walker |
 | The Bishop of York | Victor Thorley |
+| The Bishop of York; The Provost Marshall | Victor Thorley |
 | The Duke of Arundel | Nicolas Coster |
 | The Queen | Margaret Hall |
 | The Queen Mother | Marie Powers |
@@ -478,18 +619,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gwendolen | Rose Ostro | Understudy/Swing |
+| Henry II | Nicolas Coster | Understudy/Swing |
+| Thomas Becket | Robert Duke | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Laurence Rosenthal |
 | composer (incidental music) | Laurence Rosenthal |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Michael Shurtleff |
+| Staging | Peter Glenville |
 | casting director | Michael Shurtleff |
 | director (staging) | Peter Glenville |
 
@@ -497,6 +649,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Smith |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -505,6 +660,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Oliver W Nicoll |
+| General Manager | Jack Schlissel |
+| Press Representative | James D Proctor |
+| Producer | David Merrick |
 | company manager | Oliver W Nicoll |
 | general manager | Jack Schlissel |
 | press representative | James D Proctor |
@@ -514,6 +673,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Val Wrenne |
+| Production Stage Manager | Lucia Victor |
+| Stage Manager | Frank Dudley |
 | assistant stage manager | Val Wrenne |
 | production stage manager | Lucia Victor |
 | stage manager | Frank Dudley |
@@ -526,6 +688,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Neil C Hartley |
+| Translator | Lucienne Hill |
+| Writer | Jean Anouilh |
 | playwright | Jean Anouilh |
 | production supervisor | Neil Hartley |
 
@@ -560,13 +725,12 @@ Ultimately, Becket is slaughtered by several of the king's nobles; and lastly we
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

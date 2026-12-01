@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-11-19"
   opening: "1976-11-30"
   closing: "1976-12-05"
 counts:
-  previews: null
+  previews: 12
   performances: 8
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1976-11-30"
       end: "1976-12-05"
@@ -184,7 +184,123 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Edouard Bacher; First Delegate"
+      performer: "Jack Axelrod"
+      person_id: "50054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Schnitzler; De Hirsch Butler; Russian General; Third Delegate"
+      performer: "Leo Bloom"
+      person_id: "66039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kaiser's Aide; Martin Buber"
+      performer: "Saylor Cresswell"
+      person_id: "98899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Henrauch; Kaiser Wilhelm"
+      performer: "William Kiehl"
+      person_id: "110996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heinrich Kana; The Sultan of Turkey"
+      performer: "John Michalski"
+      person_id: "58160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron Maurice De Hirsch; Pope Pius X"
+      performer: "Richard Seff+"
+      person_id: "93135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rabbi Gudeman; Second Delegate"
+      performer: "Roy K Stevens"
+      person_id: "96559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman Bahr; Ibrahim"
+      performer: "Stephan Mark Weyte"
+      person_id: "101109"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "De Hirsch Butler; Menachem Ussishkin; Russian General"
+      performer: "Jack Axelrod"
+      person_id: "50054"
+      covers: null
+      start: null
+      end: null
+    - character: "Ibrahim"
+      performer: "Saylor Cresswell"
+      person_id: "98899"
+      covers: null
+      start: null
+      end: null
+    - character: "First Delegate; Heinrich Kana; Martin Buber; Rabbi Gudeman; Second Delegate; The Sultan of Turkey"
+      performer: "Steve Karp"
+      person_id: "101532"
+      covers: null
+      start: null
+      end: null
+    - character: "Theodor Herzl"
+      performer: "Robert Murch"
+      person_id: "94577"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeanette Herzl"
+      performer: "Rebecca Schull"
+      person_id: "91896"
+      covers: null
+      start: null
+      end: null
+    - character: "Fraulein Keller; Nursemaid"
+      performer: "Linda Selman"
+      person_id: "67823"
+      covers: null
+      start: null
+      end: null
+    - character: "Pope Pius X"
+      performer: "Roy K Stevens"
+      person_id: "96559"
+      covers: null
+      start: null
+      end: null
+    - character: "Julie Herzl"
+      performer: "Ellen Tovatt"
+      person_id: "30018"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Schnitzler; Captain Henrauch; Herman Bahr"
+      performer: "David Tress"
+      person_id: "22357"
+      covers: null
+      start: null
+      end: null
+    - character: "Nachum Sokolov"
+      performer: "Stephan Mark Weyte"
+      person_id: "101109"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -194,6 +310,14 @@ people:
       person_id: "49211"
     - department: "direction"
       role: "technical director"
+      name: "Mitch Miller"
+      person_id: "81172"
+    - department: "direction"
+      role: "Director"
+      name: "J Ranelli"
+      person_id: "49211"
+    - department: "direction"
+      role: "Technical Director"
       name: "Mitch Miller"
       person_id: "81172"
     - department: "design"
@@ -212,8 +336,27 @@ people:
       role: "costume designer"
       name: "Pearl Somner"
       person_id: "88413"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Hair Design"
+      name: "Joseph Coscia"
+      person_id: "59504"
   producers:
     - role: "producer"
+      name: "Dore Schary"
+      person_id: "24571"
+    - role: "Producer"
       name: "Dore Schary"
       person_id: "24571"
   crew:
@@ -226,6 +369,15 @@ people:
     - role: "stage manager"
       name: "Judith Binus"
       person_id: "60673"
+    - role: "Production Stage Manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "Stage Manager"
+      name: "Judith Binus"
+      person_id: "60673"
+    - role: "Assistant Stage Manager"
+      name: "Douglas F Goodman"
+      person_id: "25659"
   orchestra: []
   replacements: []
 box_office:
@@ -257,11 +409,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -284,7 +433,7 @@ sources:
 
 # Herzl
 
-*Original play · opened 30 November 1976 at the Palace Theatre (Broadway), New York*
+*Original play · opened 30 November 1976 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -295,12 +444,13 @@ Herzl is a 1976 play written by Dore Schary and Amos Elon based on the biography
 | Field | Value |
 | --- | --- |
 | Opened | 1976-11-30 |
-| Previewed from | — |
+| Previewed from | 1976-11-19 |
+| Previews | 12 |
 | Closed | 1976-12-05 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -311,25 +461,33 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Arthur Schnitzler; De Hirsch Butler; Russian General; Third Delegate | Leo Bloom |
 | Baron Maurice De Hirsch | Richard Seff+ |
+| Baron Maurice De Hirsch; Pope Pius X | Richard Seff+ |
 | Captain Henrauch | William Kiehl |
+| Captain Henrauch; Kaiser Wilhelm | William Kiehl |
 | Count Paul Nevlinski | Lester Rawlins |
 | David Wolffsohn | Mitchell Jason |
 | Edouard Bacher | Jack Axelrod |
+| Edouard Bacher; First Delegate | Jack Axelrod |
 | Frau Gudeman | Linda Selman |
 | Fraulein Keller | Ellen Tovatt |
 | Heinrich Kana | Steve Karp |
 | Heinrich Kana | John Michalski |
+| Heinrich Kana; The Sultan of Turkey | John Michalski |
+| Herman Bahr; Ibrahim | Stephan Mark Weyte |
 | Ibrahim | Stephan Mark Weyte |
 | Jakob Herzl | Roger De+Koven |
 | Jeanette Herzl | Eunice Anderson |
 | Julie Herzl | Judith Light |
+| Kaiser's Aide; Martin Buber | Saylor Cresswell |
 | Martin Buber | Saylor Cresswell |
 | Menachem Ussishkin | David Tress |
 | Moritz Benedikt | Louis Zorich |
 | Nachum Sokolov | Ralph Byers |
 | Nursemaid | Rebecca Schull |
 | Rabbi Gudeman | Roy K Stevens |
+| Rabbi Gudeman; Second Delegate | Roy K Stevens |
 | Russian General | Leo Bloom |
 | Theodor Herzl | Paul Hecht |
 | Theodor Herzl | Robert Murch |
@@ -338,7 +496,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur Schnitzler; Captain Henrauch; Herman Bahr | David Tress | Understudy/Swing |
+| De Hirsch Butler; Menachem Ussishkin; Russian General | Jack Axelrod | Understudy/Swing |
+| First Delegate; Heinrich Kana; Martin Buber; Rabbi Gudeman; Second Delegate; The Sultan of Turkey | Steve Karp | Understudy/Swing |
+| Fraulein Keller; Nursemaid | Linda Selman | Understudy/Swing |
+| Ibrahim | Saylor Cresswell | Understudy/Swing |
+| Jeanette Herzl | Rebecca Schull | Understudy/Swing |
+| Julie Herzl | Ellen Tovatt | Understudy/Swing |
+| Nachum Sokolov | Stephan Mark Weyte | Understudy/Swing |
+| Pope Pius X | Roy K Stevens | Understudy/Swing |
+| Theodor Herzl | Robert Murch | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -348,6 +521,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | J Ranelli |
+| Technical Director | Mitch Miller |
 | director | J Ranelli |
 | technical director | Mitch Miller |
 
@@ -355,6 +530,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Pearl Somner |
+| Hair Design | Joseph Coscia |
+| Lighting Design | John Gleason |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | Pearl Somner |
 | hair designer | Joseph Coscia |
 | lighting designer | John Gleason |
@@ -364,6 +543,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Casting | Shirley Rich |
+| Company Manager | Gino Giglio |
+| General Manager | Eugene V Wolsk |
+| General Press Representative | John Springer Associates |
+| Press Representative | Louis Sica, Suzanne Salter |
+| Producer | Dore Schary |
 | advertising | Mike Mones |
 | casting | Shirley Rich |
 | company manager | Gino Giglio |
@@ -376,6 +562,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Douglas F Goodman |
+| Production Stage Manager | Frank Marino |
+| Stage Manager | Judith Binus |
 | assistant stage manager | Douglas F Goodman |
 | production stage manager | Frank Marino |
 | stage manager | Judith Binus |
@@ -388,6 +577,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the biography | Amos Elon |
+| Photographer | Martha Swope |
+| Writer | Amos Elon, Dore Schary |
 | playwright | Dore Schary |
 | production photographer | Martha Swope |
 | theatre owner / operator | The Nederlander Organization |
@@ -410,15 +602,13 @@ The show follows the life of the founder of political Zionism, with its characte
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

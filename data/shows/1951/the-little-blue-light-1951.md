@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Playhouse"
       city: "New York"
       start: "1951-04-29"
       end: "1951-05-12"
@@ -65,12 +65,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gandersheim"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "direction"
+      role: "Director"
       name: "Albert Marre"
       person_id: "2158"
     - department: "design"
@@ -81,14 +92,43 @@ people:
       role: "costume designer"
       name: "Robert Fletcher"
       person_id: "94108"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
   producers:
     - role: "producer"
       name: "Quintus Productions"
       person_id: "90609"
+    - role: "Producer"
+      name: "Quintus Productions"
+      person_id: "90609"
+    - role: "Producer"
+      name: "Peter Cookson"
+      person_id: "89077"
+    - role: "Producer"
+      name: "Hume Cronyn"
+      person_id: "47793"
+    - role: "Producer"
+      name: "Joe Magee"
+      person_id: "pbp-joemagee"
+    - role: "Producer"
+      name: "Martin Manulis"
+      person_id: "75312"
+    - role: "Producer"
+      name: "The Brattle Theatre Company"
+      person_id: "pbp-thebrattletheatrecompany"
   crew:
     - role: "production stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "Production Stage Manager"
+      name: "Paul Foley"
+      person_id: "87606"
   orchestra: []
   replacements: []
 box_office:
@@ -144,7 +184,7 @@ sources:
 
 # The Little Blue Light
 
-*Original play · opened 29 April 1951 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 29 April 1951 at the ANTA Playhouse, New York*
 
 ## Run
 
@@ -152,11 +192,12 @@ sources:
 | --- | --- |
 | Opened | 1951-04-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-05-12 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Playhouse, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -170,6 +211,7 @@ No pre-Broadway engagement recorded.
 | Ellis | Peter Cookson |
 | Frank | Melvyn Douglas |
 | Gandersheim | Meredith |
+| Gandersheim | Burgess Meredith |
 | Judith | Arlene Francis |
 | The Gardener | Martin Gabel |
 
@@ -179,6 +221,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -187,12 +233,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Albert Marre |
 | director | Albert Marre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Fletcher |
+| Scenic Design | Lester Polakov |
 | costume designer | Robert Fletcher |
 | scenic designer | Lester Polakov |
 
@@ -200,12 +249,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Hume Cronyn, Joe Magee, Martin Manulis, Peter Cookson, Quintus Productions, The Brattle Theatre Company |
 | producer | Quintus Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Paul Foley |
 | production stage manager | Paul A Foley |
 
 ## Orchestra
@@ -216,6 +267,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edmund Wilson |
 | playwright | Edmund Wilson |
 
 ## Box Office

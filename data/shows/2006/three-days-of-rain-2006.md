@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-03-28"
   opening: "2006-04-19"
   closing: "2006-06-18"
 counts:
-  previews: null
+  previews: 26
   performances: 70
   intermissions: 0
 runtime_minutes: null
@@ -65,7 +65,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Nan; Lina"
+      performer: "Julia Roberts"
+      person_id: "61019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walker; Ned"
+      performer: "Paul Rudd"
+      person_id: "87956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pip; Theo"
+      performer: "Bradley Cooper"
+      person_id: "12610"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Walker; Ned; Pip; Theo"
+      performer: "Michael Dempsey"
+      person_id: "78602"
+      covers: null
+      start: null
+      end: null
+    - character: "Nan; Lina"
+      performer: "Michelle Federer"
+      person_id: "79421"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -79,6 +112,14 @@ people:
       person_id: "56401"
     - department: "direction"
       role: "assistant director"
+      name: "Michael Silverstone"
+      person_id: "79180"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Michael Silverstone"
       person_id: "79180"
     - department: "design"
@@ -105,7 +146,56 @@ people:
       role: "assistant scenic designer"
       name: "Wilson Chin"
       person_id: "111878"
-  producers: []
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Original Music and Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair Design"
+      name: "Lyndell Quiyou"
+      person_id: "70385"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Jenny Sawyers"
+      person_id: "54673"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Wilson Chin"
+      person_id: "111878"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Ms. Roberts' Make-up Design"
+      name: "Richard Dean"
+      person_id: "pbp-richarddean"
+  producers:
+    - role: "Producer"
+      name: "Marc Platt"
+      person_id: "72040"
+    - role: "Producer"
+      name: "David Stone"
+      person_id: "22321"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -116,6 +206,12 @@ people:
     - role: "production stage manager"
       name: "William Joseph Barnes"
       person_id: "110967"
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Stage Manager"
+      name: "Timothy R Semon"
+      person_id: "105093"
   orchestra: []
   replacements: []
 box_office:
@@ -208,7 +304,7 @@ awards:
     result: "nominated"
     recipient: "Paul Gallo"
     recipient_type: "person"
-    person_id: null
+    person_id: "87618"
     productions:
       - "Three Days of Rain"
     production_ids:
@@ -236,11 +332,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -278,7 +371,8 @@ Three Days of Rain is a play by Richard Greenberg that was commissioned and prod
 | Field | Value |
 | --- | --- |
 | Opened | 2006-04-19 |
-| Previewed from | — |
+| Previewed from | 2006-03-28 |
+| Previews | 26 |
 | Closed | 2006-06-18 |
 | Performances | 70 |
 | Intermissions | 0 |
@@ -296,15 +390,25 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Lina | Julia Roberts |
 | Nan | Michelle Federer |
+| Nan; Lina | Julia Roberts |
 | Pip | Michael Dempsey |
+| Pip; Theo | Bradley Cooper |
 | Theo | Bradley Cooper |
 | Walker | Paul Rudd |
+| Walker; Ned | Paul Rudd |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Nan; Lina | Michelle Federer | Understudy/Swing |
+| Walker; Ned; Pip; Theo | Michael Dempsey | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -316,6 +420,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Michael Silverstone |
+| Director | Joe Mantello |
 | assistant director | Michael Silverstone |
 | director | Joe Mantello |
 
@@ -323,6 +429,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Matthew Pachtman |
+| Assistant Set Designer | Wilson Chin |
+| Associate Lighting Designer | Paul Miller |
+| Associate Set Designer | Jenny Sawyers |
+| Associate Sound Designer | Jill Bc Du Boff |
+| Costume Design | Santo Loquasto |
+| Hair Design | Lyndell Quiyou |
+| Lighting Design | Paul Gallo |
+| Ms. Roberts' Make-up Design | Richard Dean |
+| Original Music and Sound Design | David Van+Tieghem |
 | assistant costume designer | Matthew Pachtman |
 | assistant scenic designer | Wilson Chin |
 | associate lighting designer | Paul Miller |
@@ -334,6 +450,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Bernard Telsey |
+| General Press Representative | The Publicity Office |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
+| Producer | David Stone, Marc Platt, The Shubert Organization |
 | advertising | Inc. Serino Coyne |
 | casting | Inc. Bernard Telsey Casting |
 | general manager | James Triner |
@@ -343,6 +464,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Joseph Barnes |
+| Stage Manager | Timothy R Semon |
 | production manager | Aurora Productions |
 | production stage manager | William Joseph Barnes |
 | stage manager | Timothy Semon |
@@ -355,6 +478,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Commissioned and First Produced by | South Coast Repertory |
+| General Management | James Triner, Stuart Thompson Productions |
+| Originally Produced in New York City on October 21, 1997 by | Manhattan+Theatre+Club |
+| Photographer | Joan Marcus |
+| Playwright | Richard Greenberg |
+| Production Management | Aurora Productions |
+| Rain | J&amp;M Special Effects |
+| Set Design | Santo Loquasto |
 | general managment associate | Caroline Prugh |
 | playwright | Richard Greenberg |
 | production photographer | Joan Marcus |
@@ -401,13 +532,9 @@ A few days later, Ned runs into Lina during a rainstorm, and they return to the 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

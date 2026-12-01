@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Adelphi Theatre"
+      city: "New York"
+      start: "1945-11-08"
+      end: "1945-11-17"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Forrest Theatre"
-        city: "Philadelphia"
-        start: "1945-11-08"
-        end: "1945-11-17"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -177,6 +177,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Caleb; Roy"
+      performer: "Johnny Eager"
+      person_id: "58927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Specialists"
+      performer: "Kathy Gaynes"
+      person_id: "62719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dodey Ellis"
+      performer: "Jane Kean"
+      person_id: "52638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Ellis"
+      performer: "Marion Niles"
+      person_id: "74164"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -197,11 +225,46 @@ people:
       role: "composer (additional music)"
       name: "Rick Rogers"
       person_id: "93353"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jacques Belasco"
+      person_id: "51003"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Jacques Belasco"
+      person_id: "51003"
+    - department: "direction"
+      role: "Director"
+      name: "Henry Adrian"
+      person_id: "45981"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Val Raset"
+      person_id: "pbp-valraset"
     - department: "design"
       role: "lighting designer"
       name: "Albert R Johnson"
       person_id: "2202"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lou Eisele"
+      person_id: "68881"
+  producers:
+    - role: "Producer"
+      name: "Henry Adrian"
+      person_id: "45981"
   crew: []
   orchestra: []
   replacements: []
@@ -234,12 +297,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -248,7 +309,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -266,7 +326,7 @@ sources:
 
 # The Girl From Nantucket
 
-*Original musical · opened 08 November 1945 at the Forrest Theatre, Philadelphia*
+*Original musical · opened 08 November 1945 at the Adelphi Theatre, New York*
 
 ## Summary
 
@@ -278,32 +338,33 @@ The Girl From Nantucket is a two-act comedy musical with lyrics by Kay Twomey an
 | --- | --- |
 | Opened | 1945-11-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-11-17 |
 | Performances | 12 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Adelphi Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Forrest Theatre | Philadelphia | 1945-11-08 | 1945-11-17 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| Ann Ellis | Marion Niles |
 | Betty Ellis | Pat McClarney |
 | Betty Ellis | Adelaide Bishop |
 | Caleb | Johnny Eager |
+| Caleb; Roy | Johnny Eager |
 | Captain Matthew Ellis | Billy Lynn |
 | Cornelius B. Van Winkler | Norman Roland |
+| Dance Specialists | Kathy Gaynes |
 | Dance Specialists | Kim Gaynes |
 | Dick Oliver | Jack Durant |
+| Dodey Ellis | Jane Kean |
 | Enrico Nicoletti | Richard Clemens |
 | Judge Peleg | John Robb |
 | Keziah Getchel | Helen Raymond |
@@ -325,10 +386,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Jacques Belasco |
+| Vocal Arrangements | Jacques Belasco |
 | composer | Jacques Belasco |
 | composer (additional music) | Rick Rogers |
 | lyricist | Kay Twomey |
@@ -336,17 +403,25 @@ No understudies, standbys or swings recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Val Raset |
+| Director | Edward Clarke Lilley, Henry Adrian |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lou Eisele |
+| Lighting Design | Albert R Johnson |
+| Scenic Design | Albert R Johnson |
 | lighting designer | Albert R Johnson |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Henry Adrian |
 
 ## Stage Crew
 
@@ -360,6 +435,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional lyrics | Hughie Prince, Rick Rogers |
+| Additional music | Hughie Prince, Rick Rogers |
+| Based On A Story By | Bernie Giler, Fred Thompson |
+| Book | Harold Sherman, Hi Cooper, Paul Stamford |
+| Lyrics | Kay Twomey |
+| Music | Jacques Belasco |
 | source material (based on book) | Fred Thompson |
 
 ## Box Office
@@ -381,7 +462,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -390,9 +470,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

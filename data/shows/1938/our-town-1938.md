@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-02-04"
-  closing: null
+  closing: "1938-11-19"
 counts:
   previews: null
   performances: 336
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Morosco Theatre"
+    - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1938-02-04"
-      end: null
+      end: "1938-11-19"
       note: null
   pre_broadway:
     flagged: false
@@ -394,7 +394,83 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Thornton Wilder"
+      person_id: "104851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town; Professor Willard"
+      performer: "Arthur Allen"
+      person_id: "6818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Craig"
+      performer: "Francis Grover Cleveland"
+      person_id: "35013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town; Woman in the Balcony"
+      performer: "Alice Donaldson"
+      person_id: "3226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man in The Auditorium; People of the Town"
+      performer: "Walter O Hill"
+      person_id: "109235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Si Crowell"
+      performer: "William Redfield"
+      person_id: "111368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Stage Manager; Baseball Player"
+      performer: "William Roerick"
+      person_id: "111408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Dorothy E Ryan"
+      person_id: "25053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baseball Player"
+      performer: "Alfred Ryder"
+      person_id: "90486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town; Woman in the Balcony"
+      performer: "Carrie Weller"
+      person_id: "15147"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Emily Webb"
+      performer: "Teresa Wright"
+      person_id: "103458"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -406,11 +482,26 @@ people:
       role: "technical director"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "direction"
+      role: "Director"
+      name: "Jed Harris"
+      person_id: "54127"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Raymond Sovey"
+      person_id: "91802"
     - department: "design"
       role: "costume designer"
       name: "Helene Pons"
       person_id: "45824"
-  producers: []
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+  producers:
+    - role: "Producer"
+      name: "Jed Harris"
+      person_id: "54127"
   crew:
     - role: "stage manager"
       name: "Thomas Morgan"
@@ -418,127 +509,51 @@ people:
     - role: "assistant stage manager"
       name: "William Roehrick"
       person_id: "111407"
+    - role: "Stage Manager"
+      name: "Edward P Goodnow"
+      person_id: "28189"
+    - role: "Stage Manager"
+      name: "Thomas Morgan"
+      person_id: "104666"
+    - role: "Assistant Stage Manager"
+      name: "Thomas Coley"
+      person_id: "104399"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Leon Rose"
+      person_id: "66261"
+      character: "Baseball Player"
+    - role: "Replacement Performer"
+      name: "Willard Cary"
+      person_id: "110082"
+      character: "Constable Warren"
+    - role: "Replacement Performer"
+      name: "Dorothy McGuire"
+      person_id: "25281"
+      character: "Emily Webb; Emily Webb"
+    - role: "Replacement Performer"
+      name: "Katharine Raht"
+      person_id: "62174"
+      character: "Lady in the Box"
+    - role: "Replacement Performer"
+      name: "Vincent York"
+      person_id: "107485"
+      character: "Sam Craig"
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1988-11-13"
-  last_week: "1989-04-02"
-  weeks: 21
-  total_gross: 1625788
-  total_attendance: 91557
-  total_performances: 136
-  average_ticket: 17.76
-  average_capacity_pct: 63.6
-  best_week: "1989-01-15"
-  best_week_gross: 132868
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1988-11-13"
-      gross: 54632
-      attendance: 4278
-      capacity_pct: 79.66
-      performances: 0
-    - week: "1988-11-20"
-      gross: 66666
-      attendance: 5467
-      capacity_pct: 76.35
-      performances: 0
-    - week: "1988-11-27"
-      gross: 57007
-      attendance: 3624
-      capacity_pct: 57.85
-      performances: 0
-    - week: "1988-12-04"
-      gross: 62177
-      attendance: 4434
-      capacity_pct: 70.77
-      performances: 1
-    - week: "1988-12-11"
-      gross: 79194
-      attendance: 5465
-      capacity_pct: 76.33
-      performances: 8
-    - week: "1988-12-18"
-      gross: 95594
-      attendance: 6460
-      capacity_pct: 90.22
-      performances: 8
-    - week: "1988-12-25"
-      gross: 83180
-      attendance: 4371
-      capacity_pct: 61.05
-      performances: 8
-    - week: "1989-01-01"
-      gross: 128066
-      attendance: 5741
-      capacity_pct: 91.64
-      performances: 7
-    - week: "1989-01-08"
-      gross: 116452
-      attendance: 6367
-      capacity_pct: 88.92
-      performances: 8
-    - week: "1989-01-15"
-      gross: 132868
-      attendance: 6760
-      capacity_pct: 95.7
-      performances: 8
-    - week: "1989-01-22"
-      gross: 81666
-      attendance: 4275
-      capacity_pct: 60.52
-      performances: 8
-    - week: "1989-01-29"
-      gross: 86405
-      attendance: 4629
-      capacity_pct: 65.53
-      performances: 8
-    - week: "1989-02-05"
-      gross: 76088
-      attendance: 3743
-      capacity_pct: 52.99
-      performances: 8
-    - week: "1989-02-12"
-      gross: 76240
-      attendance: 4101
-      capacity_pct: 58.05
-      performances: 8
-    - week: "1989-02-19"
-      gross: 95338
-      attendance: 4576
-      capacity_pct: 64.78
-      performances: 8
-    - week: "1989-02-26"
-      gross: 68268
-      attendance: 3344
-      capacity_pct: 47.34
-      performances: 8
-    - week: "1989-03-05"
-      gross: 40198
-      attendance: 2244
-      capacity_pct: 31.77
-      performances: 8
-    - week: "1989-03-12"
-      gross: 48273
-      attendance: 2810
-      capacity_pct: 39.78
-      performances: 8
-    - week: "1989-03-19"
-      gross: 53574
-      attendance: 2703
-      capacity_pct: 38.26
-      performances: 8
-    - week: "1989-03-26"
-      gross: 55341
-      attendance: 2747
-      capacity_pct: 38.89
-      performances: 8
-    - week: "1989-04-02"
-      gross: 68561
-      attendance: 3418
-      capacity_pct: 48.39
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Our Town"
   url: "https://en.wikipedia.org/wiki/Our_Town"
@@ -554,12 +569,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -576,14 +590,11 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Our Town
 
-*Original play · opened 04 February 1938 at the Morosco Theatre, New York*
+*Original play · opened 04 February 1938 at the Henry Miller's Theatre, New York*
 
 ## Summary
 
@@ -597,12 +608,13 @@ The first performance of Our Town was at the McCarter Theatre in Princeton, New 
 | --- | --- |
 | Opened | 1938-02-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-11-19 |
 | Performances | 336 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Henry Miller's Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -614,8 +626,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Assistant Stage Manager | Thomas Morgan |
 | Assistant Stage Manager | William Roehrick |
+| Assistant Stage Manager; Baseball Player | William Roerick |
 | Baseball Player | Thomas Coley |
 | Baseball Player | William Roerick |
+| Baseball Player | Alfred Ryder |
 | Baseball Player | Alfred Ryder |
 | Constable Warren | E Irving Lock |
 | Dr. Gibbs | Jay Fassett |
@@ -627,6 +641,7 @@ No pre-Broadway engagement recorded.
 | Joe Stoddard | William Wadsworth |
 | Lady in the Box | Aline McDermott |
 | Man in The Auditorium | Walter O Hill |
+| Man in The Auditorium; People of the Town | Walter O Hill |
 | Mr. Webb | Thomas W Ross |
 | Mrs. Gibbs | Evelyn Varden |
 | Mrs. Soames | Doro Merande |
@@ -638,6 +653,7 @@ No pre-Broadway engagement recorded.
 | People of the Town | Charles Walters |
 | People of the Town | Charles Wiley Sr. |
 | People of the Town | Dorothee Nolan |
+| People of the Town | Dorothy E Ryan |
 | People of the Town | Dorothy Ryan |
 | People of the Town | Emily Boileau |
 | People of the Town | Alice Donaldson |
@@ -657,11 +673,17 @@ No pre-Broadway engagement recorded.
 | People of the Town | Barbara Burton |
 | People of the Town | Bernice Silver |
 | People of the Town | Shirley Osborn |
+| People of the Town; Professor Willard | Arthur Allen |
+| People of the Town; Woman in the Balcony | Carrie Weller |
+| People of the Town; Woman in the Balcony | Alice Donaldson |
 | Rebecca Gibbs | Marilyn Erskine |
 | Sam Craig | Francis G Cleveland |
+| Sam Craig | Francis Grover Cleveland |
+| Si Crowell | William Redfield |
 | Si Crowell | Billy Redfield |
 | Simon Stimson | Philip Coolidge |
 | Stage Manager | Frank Craven |
+| Unnamed role | Thornton Wilder |
 | Wally Webb | Charles Wiley Jr. |
 | Woman in the Balcony | Carrie Weller |
 
@@ -669,7 +691,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Emily Webb | Teresa Wright | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baseball Player | Leon Rose | Replacement Performer |
+| Constable Warren | Willard Cary | Replacement Performer |
+| Emily Webb; Emily Webb | Dorothy McGuire | Replacement Performer |
+| Lady in the Box | Katharine Raht | Replacement Performer |
+| Sam Craig | Vincent York | Replacement Performer |
 
 ## Music
 
@@ -679,6 +713,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jed Harris |
+| Technical Director | Raymond Sovey |
 | director | Jed Harris |
 | technical director | Raymond Sovey |
 
@@ -686,12 +722,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
 | costume designer | Helene Pons |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Casting | Jane Broder |
+| Press Representative | Robert Reud |
+| Producer | Jed Harris |
 | casting | Jane Broder |
 | company manager | Thomas Bodkin |
 | press representative | Robert Reud |
@@ -700,6 +740,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Thomas Coley |
+| Stage Manager | Edward P Goodnow, Thomas Morgan |
 | assistant stage manager | William Roehrick |
 | stage manager | Thomas Morgan |
 
@@ -711,24 +753,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Thornton Wilder |
 | playwright | Thornton Wilder |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 21 |
-| First report | 1988-11-13 |
-| Last report | 1989-04-02 |
-| Total gross | $1,625,788 |
-| Paid attendance | 91,557 |
-| Reported performances | 136 |
-| Average ticket | $17.76 |
-| Average capacity | 63.6% |
-| Best week | 1989-01-15 · $132,868 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -754,18 +784,16 @@ Nonetheless, the wedding completes and George and Emily leave, ending Act II, as
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Our Town](https://en.wikipedia.org/wiki/Our_Town) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

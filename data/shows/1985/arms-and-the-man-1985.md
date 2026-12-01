@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-05-09"
   opening: "1985-05-30"
   closing: "1985-09-01"
 counts:
-  previews: null
+  previews: 23
   performances: 109
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1985-05-30"
       end: "1985-09-01"
@@ -86,12 +86,47 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "John Malkovich"
+      person_id: "58053"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Major Paul Petkoff; Nicola"
+      performer: "Tom Brennan"
+      person_id: "105308"
+      covers: null
+      start: null
+      end: null
+    - character: "Catherine Petkoff"
+      performer: "Joanne Dorian"
+      person_id: "56122"
+      covers: null
+      start: null
+      end: null
+    - character: "Louka; Raina Petkoff"
+      performer: "Debra Engle"
+      person_id: "pbp-debraengle"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Bluntschli; Major Sergius Saranoff"
+      performer: "Guy Paul"
+      person_id: "42363"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Louis Rosen"
+      person_id: "69241"
+    - department: "music"
+      role: "Incidental Music"
       name: "Louis Rosen"
       person_id: "69241"
     - department: "direction"
@@ -102,6 +137,22 @@ people:
       role: "director"
       name: "John Malkovich"
       person_id: "58053"
+    - department: "direction"
+      role: "Director"
+      name: "John Malkovich"
+      person_id: "58053"
+    - department: "direction"
+      role: "Director of Development"
+      name: "Dorothy C Haase"
+      person_id: "24915"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -118,15 +169,43 @@ people:
       role: "scenic designer"
       name: "Thomas Lynch"
       person_id: "104615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
     - role: "stage manager"
+      name: "Ted William Sowa"
+      person_id: "103310"
+    - role: "Special Props"
+      name: "Abby Okin"
+      person_id: "pbp-abbyokin"
+    - role: "Production Stage Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Stage Manager"
       name: "Ted William Sowa"
       person_id: "103310"
   orchestra: []
@@ -224,11 +303,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -253,7 +329,7 @@ sources:
 
 # Arms and the Man
 
-*Revival play · opened 30 May 1985 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 30 May 1985 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -265,12 +341,13 @@ The play was first produced on 21 April 1894 at the Avenue Theatre in London and
 | Field | Value |
 | --- | --- |
 | Opened | 1985-05-30 |
-| Previewed from | — |
+| Previewed from | 1985-05-09 |
+| Previews | 23 |
 | Closed | 1985-09-01 |
 | Performances | 109 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -289,23 +366,38 @@ No pre-Broadway engagement recorded.
 | Nicola | George Morfogen |
 | Raina Petkoff | Glenne Headly |
 | Russian Officer | Guy Paul |
+| Unnamed role | John Malkovich |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Bluntschli; Major Sergius Saranoff | Guy Paul | Understudy/Swing |
+| Catherine Petkoff | Joanne Dorian | Understudy/Swing |
+| Louka; Raina Petkoff | Debra Engle | Understudy/Swing |
+| Major Paul Petkoff; Nicola | Tom Brennan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Louis Rosen |
 | composer (incidental music) | Louis Rosen |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | John Malkovich |
+| Director of Development | Dorothy C Haase |
+| Managing Director | Paul Libin |
 | circle in the square director of development | Dorothy C Haase |
 | director | John Malkovich |
 
@@ -313,6 +405,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Hair Design | Paul Huntley |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Thomas Lynch |
 | costume designer | Ann Roth |
 | hair designer | Paul Huntley |
 | lighting designer | Richard Nelson |
@@ -322,6 +418,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Hughes / Moss Casting |
+| Company Manager | William Conn |
+| Press Representative | William Schelble |
+| Producer | Circle in the Square |
+| Senior Press Agent | Merle Debuskey |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square press representative | William Schelble |
 | circle in the square senior press agent | Merle Debuskey |
@@ -332,6 +433,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Ritchie |
+| Special Props | Abby Okin |
+| Stage Manager | Ted William Sowa |
 | production stage manager | Michael F Ritchie |
 | stage manager | Ted William Sowa |
 
@@ -343,6 +447,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Voice and Speech Coach | Cindia Huppeler |
+| Writer | George Bernard Shaw |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -381,14 +487,10 @@ While Raina is now unattached, Bluntschli protests that—being 34 and believing
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

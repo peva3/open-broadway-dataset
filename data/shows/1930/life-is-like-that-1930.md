@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Charlie Reed"
+      performer: "Alan Davis"
+      person_id: "pbp-alandavis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,12 +101,35 @@ people:
       role: "composer (incidental music)"
       name: "Clifford Lang"
       person_id: "19090"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Hazel Chisolm"
+      person_id: "pbp-hazelchisolm"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Jack Hyman"
+      person_id: "pbp-jackhyman"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Helen Kaminsky"
+      person_id: "pbp-helenkaminsky"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Clifford Lang"
+      person_id: "19090"
     - department: "direction"
       role: "director (staging)"
       name: "Paul Edouard Martin"
       person_id: "87579"
+    - department: "direction"
+      role: "Staging"
+      name: "Paul E Martin"
+      person_id: "87576"
   producers:
     - role: "producer"
+      name: "Curtis W Emery"
+      person_id: "20146"
+    - role: "Producer"
       name: "Curtis W Emery"
       person_id: "20146"
   crew: []
@@ -168,6 +198,7 @@ sources:
 | --- | --- |
 | Opened | 1930-12-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 32 |
 | Intermissions | 0 |
@@ -183,6 +214,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Charlie Reed | Alan Davis |
 | Delories | Helen Shipman |
 | Dr. Ramsey | William H Barwald |
 | Elizabeth Courtney | Mary Morris |
@@ -198,16 +230,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Clifford Lang, Hazel Chisolm, Helen Kaminsky, Jack Hyman |
 | composer (incidental music) | Clifford Lang |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Paul E Martin |
 | director (staging) | Paul Edouard Martin |
 
 ## Design
@@ -218,6 +256,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Curtis W Emery |
 | producer | Curtis W Emery |
 
 ## Stage Crew
@@ -232,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jo Milward |
 | playwright | Jo Milward |
 
 ## Box Office

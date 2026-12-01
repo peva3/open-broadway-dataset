@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-09-29"
   opening: "1965-10-04"
   closing: "1965-11-18"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "46th Street Theatre"
+      city: "New York"
+      start: "1965-10-04"
+      end: "1965-11-18"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Curran Theatre"
-        city: "San Francisco"
-        start: "1965-10-04"
-        end: "1965-11-18"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -415,7 +415,243 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Pickwick"
+      performer: "Sir Harry Secombe"
+      person_id: "pbp-sirharrysecombe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Taylor Reed"
+      person_id: "103142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Weller"
+      performer: "Roy Castle"
+      person_id: "96498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dodson"
+      performer: "Michael Darbyshire"
+      person_id: "78583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabella"
+      performer: "Nancy Haywood"
+      person_id: "83497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Wardle"
+      performer: "Michael Logan"
+      person_id: "78906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Leo Hunter"
+      performer: "Elizabeth Parrish"
+      person_id: "29711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nathaniel Winkle"
+      performer: "Oscar Quitak"
+      person_id: "86259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fogg"
+      performer: "Tony Sympson"
+      person_id: "105976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hot Toddy Seller; Major Domo"
+      performer: "Jim Connor"
+      person_id: "55462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Slammer; Roker"
+      performer: "Peter Costanza"
+      person_id: "89080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hot Potato Man; Mr. Leo Hunter"
+      performer: "Gerrit de Beer"
+      person_id: "40093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bird Seller; Ensemble; Jury Foreman"
+      performer: "Roger Le Page"
+      person_id: "95410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sgt. Snubbins; Turnkey"
+      performer: "Allan Lokos"
+      person_id: "3689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Officer; Judge"
+      performer: "Richard Neilson"
+      person_id: "93004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Nuss"
+      person_id: "111251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jackson"
+      performer: "Keith Perry"
+      person_id: "63011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Usher"
+      performer: "Taylor Reed"
+      person_id: "103142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Officer; Ensemble; Wicks"
+      performer: "Haydon Smith"
+      person_id: "44681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cold Drinks Seller; Ensemble; Landlord"
+      performer: "Edmond Varrato"
+      person_id: "27266"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Isabella"
+      performer: "Jill Alexander"
+      person_id: "55362"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Wardle"
+      performer: "William Coppola"
+      person_id: "110423"
+      covers: null
+      start: null
+      end: null
+    - character: "Sgt. Buzfuz"
+      performer: "Peter Costanza"
+      person_id: "89080"
+      covers: null
+      start: null
+      end: null
+    - character: "Emily"
+      performer: "Ann C Davies"
+      person_id: "5210"
+      covers: null
+      start: null
+      end: null
+    - character: "Fogg"
+      performer: "Gerrit de Beer"
+      person_id: "40093"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary"
+      performer: "Mary Keller"
+      person_id: "75951"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Officer"
+      performer: "Clyde Laurents"
+      person_id: "19218"
+      covers: null
+      start: null
+      end: null
+    - character: "Sam Weller"
+      performer: "Roger Le Page"
+      person_id: "95410"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Leo Hunter"
+      performer: "Selma Marcus"
+      person_id: "99242"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Jingle"
+      performer: "Richard Neilson"
+      person_id: "93004"
+      covers: null
+      start: null
+      end: null
+    - character: "Rachel"
+      performer: "Elizabeth Parrish"
+      person_id: "29711"
+      covers: null
+      start: null
+      end: null
+    - character: "Augustus Snodgrass; Dodson"
+      performer: "Keith Perry"
+      person_id: "63011"
+      covers: null
+      start: null
+      end: null
+    - character: "Pickwick; Tracy Tupman"
+      performer: "Taylor Reed"
+      person_id: "103142"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Slammer"
+      performer: "Stanley Simmonds"
+      person_id: "100955"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Bardell"
+      performer: "Ann Tell"
+      person_id: "5443"
+      covers: null
+      start: null
+      end: null
+    - character: "Nathaniel Winkle"
+      performer: "Larry Whiteley"
+      person_id: "64825"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -435,6 +671,18 @@ people:
       role: "lyricist"
       name: "Leslie Bricusse"
       person_id: "66657"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ian Fraser"
+      person_id: "47915"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Eric Rogers"
+      person_id: "31238"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Ian Fraser"
+      person_id: "47915"
     - department: "direction"
       role: "choreographer"
       name: "Gillian Lynne"
@@ -443,6 +691,14 @@ people:
       role: "director"
       name: "Peter Coe"
       person_id: "89070"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Coe"
+      person_id: "89070"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gillian Lynne"
+      person_id: "40560"
     - department: "design"
       role: "lighting designer"
       name: "Jules Fisher"
@@ -455,11 +711,30 @@ people:
       role: "scenic designer"
       name: "Sean Kenny"
       person_id: "99145"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
+      role: "Costume Design"
+      name: "Roger K Furse"
+      person_id: "95403"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peter Rice"
+      person_id: "89399"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer (in association with)"
       name: "Bernard Delfont"
       person_id: "9581"
     - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
       name: "David Merrick"
       person_id: "22057"
   crew:
@@ -469,6 +744,12 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Peter Stern"
+      person_id: "89438"
   orchestra: []
   replacements: []
 box_office:
@@ -545,18 +826,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -577,7 +853,7 @@ sources:
 
 # Pickwick
 
-*Original musical · opened 04 October 1965 at the Curran Theatre, San Francisco*
+*Original musical · opened 04 October 1965 at the 46th Street Theatre, New York*
 
 ## Summary
 
@@ -589,42 +865,46 @@ Produced by Bernard Delfont, Pickwick premiered in the West End in 1963, with Ha
 | Field | Value |
 | --- | --- |
 | Opened | 1965-10-04 |
-| Previewed from | — |
+| Previewed from | 1965-09-29 |
+| Previews | unknown |
 | Closed | 1965-11-18 |
 | Performances | 56 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | 46th Street Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Curran Theatre | San Francisco | 1965-10-04 | 1965-11-18 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | 1st Officer | Richard Neilson |
+| 1st Officer; Judge | Richard Neilson |
 | 2nd Officer | Haydon Smith |
+| 2nd Officer; Ensemble; Wicks | Haydon Smith |
 | Augustus Snodgrass | Julian Orchard |
 | Bailiff | Stanley Simmonds |
 | Bardell, Jr. | Brian Chapin |
+| Bird Seller; Ensemble; Jury Foreman | Roger Le Page |
 | Child | Tracy Evans |
 | Child | Bonnie Turner |
 | Child | Leslie Ann Mapes |
 | Child | Michael Easton |
 | Child | Richard Easton |
+| Cold Drinks Seller; Ensemble; Landlord | Edmond Varrato |
+| Dodson | Michael Darbyshire |
 | Dr. Slammer | Peter Costanza |
+| Dr. Slammer; Roker | Peter Costanza |
 | Emily | Sybil Scotford |
 | Ensemble | Susan Cartt |
 | Ensemble | Taylor Reed |
 | Ensemble | William Coppola |
 | Ensemble | Bill Black |
+| Ensemble | William Nuss |
 | Ensemble | Bill Nuss |
 | Ensemble | Bruce Becker |
 | Ensemble | Clyde Laurents |
@@ -644,13 +924,22 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Roger Le Page |
 | Ensemble | Ross Miles |
 | Ensemble | Selma Marcus |
+| Ensemble; Hot Potato Man; Mr. Leo Hunter | Gerrit de Beer |
+| Ensemble; Jackson | Keith Perry |
+| Ensemble; Usher | Taylor Reed |
 | Fat Boy | Joe Richards |
+| Fogg | Tony Sympson |
 | Hot Toddy Seller | Jim Connor |
+| Hot Toddy Seller; Major Domo | Jim Connor |
+| Isabella | Nancy Haywood |
 | Jackson | Keith Perry |
 | Mary | Nancy Barrett |
 | Mr. Jingle | Anton Rodgers |
 | Mr. Leo Hunter | Gerrit de Beer |
+| Mr. Wardle | Michael Logan |
 | Mrs. Bardell | Charlotte Rae |
+| Mrs. Leo Hunter | Elizabeth Parrish |
+| Nathaniel Winkle | Oscar Quitak |
 | Performer | Tony Sympson |
 | Performer | Brendan Barry |
 | Performer | Elizabeth Parrish |
@@ -660,21 +949,49 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Nancy Haywood |
 | Performer | Oscar Quitak |
 | Performer | Roy Castle |
+| Pickwick | Sir Harry Secombe |
 | Rachel | Helena Carroll |
+| Sam Weller | Roy Castle |
 | Sgt. Buzfuz | Peter Bull |
+| Sgt. Snubbins; Turnkey | Allan Lokos |
 | Tracy Tupman | John Call |
 | Turnkey | Allan Lokos |
+| Unnamed role | Taylor Reed |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Officer | Clyde Laurents | Understudy/Swing |
+| Augustus Snodgrass; Dodson | Keith Perry | Understudy/Swing |
+| Dr. Slammer | Stanley Simmonds | Understudy/Swing |
+| Emily | Ann C Davies | Understudy/Swing |
+| Fogg | Gerrit de Beer | Understudy/Swing |
+| Isabella | Jill Alexander | Understudy/Swing |
+| Mary | Mary Keller | Understudy/Swing |
+| Mr. Jingle | Richard Neilson | Understudy/Swing |
+| Mr. Wardle | William Coppola | Understudy/Swing |
+| Mrs. Bardell | Ann Tell | Understudy/Swing |
+| Mrs. Leo Hunter | Selma Marcus | Understudy/Swing |
+| Nathaniel Winkle | Larry Whiteley | Understudy/Swing |
+| Pickwick; Tracy Tupman | Taylor Reed | Understudy/Swing |
+| Rachel | Elizabeth Parrish | Understudy/Swing |
+| Sam Weller | Roger Le Page | Understudy/Swing |
+| Sgt. Buzfuz | Peter Costanza | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Eric Rogers |
+| Musical Director | Ian Fraser |
+| Vocal Arrangements | Ian Fraser |
 | composer | Cyril Ornadel |
 | lyricist | Leslie Bricusse |
 | musical director | Ian Fraser |
@@ -684,6 +1001,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Gillian Lynne |
+| Director | Peter Coe |
 | choreographer | Gillian Lynne |
 | director | Peter Coe |
 
@@ -691,6 +1010,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Peter Rice, Roger K Furse |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Sean Kenny |
 | costume designer | Peter Rice |
 | lighting designer | Jules Fisher |
 | scenic designer | Sean Kenny |
@@ -699,6 +1021,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | David Merrick |
 | producer | David Merrick |
 | producer (in association with) | Bernard Delfont |
 
@@ -706,6 +1029,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Dodds |
+| Stage Manager | Peter Stern |
 | production stage manager | William Dodds |
 | stage manager | Peter Stern |
 
@@ -717,6 +1042,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "The Pickwick Papers" | Charles Dickens |
+| Book | Wolf Mankowitz |
+| Lyrics | Leslie Bricusse |
+| Music | Cyril Ornadel |
+| Produced in association with | Bernard Delfont |
 | bookwriter | Wolf Mankowitz |
 
 ## Box Office
@@ -747,16 +1077,13 @@ Pickwick engages Sam Weller as his valet and, through a series of misunderstandi
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

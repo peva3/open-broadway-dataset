@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1937-04-02"
       end: "1937-04-02"
@@ -36,6 +36,9 @@ people:
   creative: []
   producers:
     - role: "producer"
+      name: "Cornelia Otis Skinner"
+      person_id: "19808"
+    - role: "Producer"
       name: "Cornelia Otis Skinner"
       person_id: "19808"
   crew: []
@@ -97,7 +100,7 @@ sources:
 
 # The Wives of Henry VIII
 
-*Revival play · opened 02 April 1937 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 02 April 1937 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -105,11 +108,12 @@ sources:
 | --- | --- |
 | Opened | 1937-04-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-04-02 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -123,6 +127,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -140,6 +148,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Cornelia Otis Skinner |
 | producer | Cornelia Otis Skinner |
 
 ## Stage Crew

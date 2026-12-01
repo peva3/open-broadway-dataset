@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-05-11"
   opening: "1965-05-16"
   closing: "1965-12-04"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1965-05-16"
       end: "1965-12-04"
@@ -191,7 +191,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "The Kid"
+      performer: "Sally Smith"
+      person_id: "pbp-sallysmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "The Negro"
+      performer: "Bob Broadway"
+      person_id: "11942"
+      covers: null
+      start: null
+      end: null
+    - character: "Cocky"
+      performer: "Edward Earle"
+      person_id: "27837"
+      covers: null
+      start: null
+      end: null
+    - character: "The Kid"
+      performer: "Jill Choder"
+      person_id: "55371"
+      covers: null
+      start: null
+      end: null
+    - character: "The Girl"
+      performer: "Kay Cole"
+      person_id: "62820"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -211,6 +242,22 @@ people:
       role: "orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Passaretti"
+      person_id: "58307"
+    - department: "music"
+      role: "Musical Director"
+      name: "Herbert Grossman"
+      person_id: "46616"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Peter Howard"
+      person_id: "89231"
     - department: "direction"
       role: "director"
       name: "Anthony Newley"
@@ -223,12 +270,40 @@ people:
       role: "choreographer"
       name: "Gillian Lynne"
       person_id: "40560"
+    - department: "direction"
+      role: "Director"
+      name: "Anthony Newley"
+      person_id: "6222"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gillian Lynne"
+      person_id: "40560"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Buff Shurr"
+      person_id: "13455"
     - department: "design"
       role: "costume designer"
       name: "Freddy Wittop"
       person_id: "36774"
     - department: "design"
       role: "sound designer"
+      name: "Robert Maybaum"
+      person_id: "94508"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
+      role: "Costume Design"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Sound Designer"
       name: "Robert Maybaum"
       person_id: "94508"
   producers:
@@ -241,6 +316,12 @@ people:
     - role: "associate producer"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
+      name: "Samuel Liff"
+      person_id: "98381"
   crew:
     - role: "stage manager"
       name: "Bob Broadway"
@@ -251,8 +332,25 @@ people:
     - role: "assistant stage manager"
       name: "Linda Rae Hager"
       person_id: "67810"
+    - role: "Production Stage Manager"
+      name: "Gene Perlowin"
+      person_id: "38015"
+    - role: "Stage Manager"
+      name: "Bob Broadway"
+      person_id: "11942"
+    - role: "Assistant Stage Manager"
+      name: "Linda Rae Hager"
+      person_id: "67810"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Lori Browne"
+      person_id: "68637"
+      character: "The Girl"
+    - role: "Replacement Performer"
+      name: "Shelley Payton"
+      person_id: "pbp-shelleypayton"
+      character: "Urchin"
 box_office:
   source: null
   first_week: null
@@ -378,11 +476,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -407,7 +503,7 @@ sources:
 
 # The Roar of the Greasepaint - The Smell of the Crowd
 
-*Original musical · opened 16 May 1965 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 16 May 1965 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -418,12 +514,13 @@ The Roar of the Greasepaint – The Smell of the Crowd is a musical with a book,
 | Field | Value |
 | --- | --- |
 | Opened | 1965-05-16 |
-| Previewed from | — |
+| Previewed from | 1965-05-11 |
+| Previews | unknown |
 | Closed | 1965-12-04 |
 | Performances | 231 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -440,6 +537,7 @@ No pre-Broadway engagement recorded.
 | Sir | Rod McLennan |
 | The Bully | Murray Tannenbaum |
 | The Girl | Joyce Jillson |
+| The Kid | Sally Smith |
 | The Negro | Bob Broadway |
 | The Negro | Gilbert Price |
 | Urchin | Boni Enten |
@@ -462,12 +560,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cocky | Edward Earle | Understudy/Swing |
+| The Girl | Kay Cole | Understudy/Swing |
+| The Kid | Jill Choder | Understudy/Swing |
+| The Negro | Bob Broadway | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| The Girl | Lori Browne | Replacement Performer |
+| Urchin | Shelley Payton | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Philip J Lang |
+| Musical Director | Herbert Grossman, John Passaretti |
+| Vocal Arrangements | Peter Howard |
 | dance music arranger | Peter Howard |
 | lyricist | Anthony Newley |
 | musical director | John Passaretti |
@@ -477,6 +590,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Buff Shurr |
+| Choreographer | Gillian Lynne |
+| Director | Anthony Newley |
 | assistant choreographer | Buff Shurr |
 | choreographer | Gillian Lynne |
 | director | Anthony Newley |
@@ -485,6 +601,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Freddy Wittop |
+| Lighting Design | Sean Kenny |
+| Scenic Designer | Sean Kenny |
+| Sound Designer | Robert Maybaum |
 | costume designer | Freddy Wittop |
 | sound designer | Robert Maybaum |
 
@@ -492,6 +612,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Associate Producer | Samuel Liff |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | David Powers |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | associate producer | Samuel Liff |
 | company manager | Vince McKnight |
@@ -505,6 +632,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Linda Rae Hager |
+| Production Stage Manager | Gene Perlowin |
+| Stage Manager | Bob Broadway |
 | assistant stage manager | Linda Rae Hager |
 | production stage manager | Gene Perlowin |
 | stage manager | Bob Broadway |
@@ -517,6 +647,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Anthony Newley, Leslie Bricusse |
+| Dance Arrangements | Peter Howard |
+| Dance Captain | Rawley Bates |
+| Lyrics | Anthony Newley, Leslie Bricusse |
+| Music | Anthony Newley, Leslie Bricusse |
+| Music Contractor | Morris Stonzek |
+| Music Copyist | Thomas Brown |
+| Produced In Association With | Bernard Delfont |
+| Rehearsal Pianist | Edwin Judd Woldin |
 | assistant to mr. liff | Linda Otto |
 | assistant to mr. schlissel | David W Payne |
 | dance captain | Rawley Bates |
@@ -555,14 +694,13 @@ Resembling a music hall production more than a book musical, the allegorical plo
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

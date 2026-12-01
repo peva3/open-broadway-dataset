@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-11-01"
   opening: "2000-11-30"
   closing: "2001-05-20"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Richard Rodgers Theatre"
+      city: "New York"
+      start: "2000-11-30"
+      end: "2001-05-20"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Colonial Theatre"
-        city: "Boston"
-        start: "2000-11-30"
-        end: "2001-05-20"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -268,7 +268,266 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Cathy Rigby"
+      person_id: "15527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rosie O'Donnell"
+      person_id: "96335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aaron Carter"
+      person_id: "pbp-aaroncarter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "JoJo [Alternate]"
+      performer: "Andrew Keenan Bolger"
+      person_id: "4732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cameron Bowen"
+      person_id: "pbp-cameronbowen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; General Schmitz"
+      performer: "Erick Devine"
+      person_id: "31328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Grandpa Who"
+      performer: "Eddie Korbich"
+      person_id: "26768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sour Kangaroo"
+      performer: "Sharon Wilkins"
+      person_id: "99559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cat's Helper; Ensemble"
+      performer: "Joyce Chittick"
+      person_id: "60497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cat's Helper; Ensemble"
+      performer: "Jennifer Cody"
+      person_id: "54509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bird Girl; Ensemble"
+      performer: "Natascia Diaz"
+      person_id: "83873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Wickersham Brother"
+      performer: "David Engel"
+      person_id: "21707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bird Girl; Ensemble"
+      performer: "Sara Gettelfinger"
+      person_id: "98626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cat's Helper; Ensemble"
+      performer: "Justin Greer"
+      person_id: "61569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Marshal of the Court"
+      performer: "Ann Harada"
+      person_id: "5286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bird Girl; Ensemble"
+      performer: "Catrice Joseph"
+      person_id: "15533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cat's Helper; Ensemble"
+      performer: "Mary Ann Lamb"
+      person_id: "75541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Vlad Vladikoff"
+      performer: "Darren Lee"
+      person_id: "21328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Grandma Who"
+      performer: "Monique L Midgette"
+      person_id: "81676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; JoJo's Principal"
+      performer: "Casey Nicholaw"
+      person_id: "15244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Wickersham Brother"
+      performer: "Tom Plotkin"
+      person_id: "105563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Judge Yertle the Turtle"
+      performer: "Devin Richards"
+      person_id: "23204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Grinch"
+      performer: "William Ryall"
+      person_id: "111426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cat's Helper; Ensemble"
+      performer: "Jerome Vivona"
+      person_id: "54859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Wickersham Brother"
+      performer: "Eric Jordan Young"
+      person_id: "31177"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "The Cat in the Hat"
+      performer: "Bryan Batt"
+      person_id: "13289"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Cat's Helper; Judge Yertle the Turtle; Vlad Vladikoff; Wickersham Brother"
+      performer: "Shaun Amyot"
+      person_id: "99569"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Bird Girl; Cat's Helper; Gertrude McFuzz; Marshal of the Court"
+      performer: "Jenny Hill"
+      person_id: "54656"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Bird Girl; Cat's Helper; Marshal of the Court"
+      performer: "Michelle Kittrell"
+      person_id: "79426"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Cat's Helper; General Genghis Kahn Schmitz; Judge Yertle the Turtle; The Grinch; Wickersham Brother"
+      performer: "David Lowenstein"
+      person_id: "22010"
+      covers: null
+      start: null
+      end: null
+    - character: "The Cat in the Hat"
+      performer: "Eric Jordan Young"
+      person_id: "31177"
+      covers: null
+      start: null
+      end: null
+    - character: "Horton the Elephant; The Mayor of Whoville"
+      performer: "Casey Nicholaw"
+      person_id: "15244"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayzie LaBird"
+      performer: "Joyce Chittick"
+      person_id: "60497"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayzie LaBird"
+      performer: "Sara Gettelfinger"
+      person_id: "98626"
+      covers: null
+      start: null
+      end: null
+    - character: "Gertrude McFuzz; Mrs. Mayor"
+      performer: "Ann Harada"
+      person_id: "5286"
+      covers: null
+      start: null
+      end: null
+    - character: "Sour Kangaroo"
+      performer: "Catrice Joseph"
+      person_id: "15533"
+      covers: null
+      start: null
+      end: null
+    - character: "Sour Kangaroo"
+      performer: "Monique L Midgette"
+      person_id: "81676"
+      covers: null
+      start: null
+      end: null
+    - character: "General Genghis Kahn Schmitz"
+      performer: "William Ryall"
+      person_id: "111426"
+      covers: null
+      start: null
+      end: null
+    - character: "Cat's Helper"
+      performer: "Darren Lee"
+      person_id: "21328"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -292,6 +551,30 @@ people:
       role: "associate conductor"
       name: "Steve Marzullo"
       person_id: "101550"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Holcenberg"
+      person_id: "21853"
+    - department: "music"
+      role: "Conductor"
+      name: "David Holcenberg"
+      person_id: "21853"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Steve Marzullo"
+      person_id: "101550"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Philip Fortenberry"
+      person_id: "89715"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Stephen Flaherty"
+      person_id: "101263"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Doug Besterman"
+      person_id: "25574"
     - department: "direction"
       role: "associate choreographer"
       name: "Joey Pizzi"
@@ -304,6 +587,30 @@ people:
       role: "director"
       name: "Rob Marshall"
       person_id: "93609"
+    - department: "direction"
+      role: "Director [Uncredited]"
+      name: "Rob Marshall"
+      person_id: "93609"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Stafford Arima"
+      person_id: "100769"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Rob Ashford"
+      person_id: "93578"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Joey Pizzi"
+      person_id: "56667"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Galati"
+      person_id: "35473"
     - department: "design"
       role: "costume designer"
       name: "Catherine Zuber"
@@ -348,6 +655,66 @@ people:
       role: "scenic designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "N Joseph DeTullio"
+      person_id: "83257"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Catherine Carroll"
+      person_id: "pbp-catherinecarroll"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Cory Ching"
+      person_id: "19853"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Patrick Wiley"
+      person_id: "87278"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
   producers:
     - role: "executive producer"
       name: "Alecia Parker"
@@ -358,11 +725,44 @@ people:
     - role: "producer (in association with)"
       name: "Michael Watt"
       person_id: "79281"
+    - role: "Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Producer"
+      name: "Universal Theatrical Group"
+      person_id: "pbp-universaltheatricalgroup"
+    - role: "Executive Producer"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "Executive Producer"
+      name: "Alecia Parker"
+      person_id: "2406"
   crew:
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
     - role: "stage manager"
+      name: "Kenneth J McGee"
+      person_id: "63364"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Manager"
+      name: "John H. Paull, III"
+      person_id: "pbp-johnhpaulliii"
+    - role: "Production Manager"
+      name: "Hillary Blanken"
+      person_id: "47063"
+    - role: "Stage Manager"
+      name: "Andrew Fenton"
+      person_id: "4696"
+    - role: "Stage Manager"
+      name: "Joshua Halperin"
+      person_id: "60355"
+    - role: "Stage Manager"
       name: "Kenneth J McGee"
       person_id: "63364"
   orchestra:
@@ -406,7 +806,75 @@ people:
       performer: "Warren Odze"
       person_id: "109541"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Steve Marzullo"
+      person_id: "101550"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Philip Fortenberry"
+      person_id: "89715"
+      chair: null
+    - instrument: "Cello"
+      performer: "Stephanie Cummins"
+      person_id: "101128"
+      chair: null
+    - instrument: "Drums"
+      performer: "Warren Odze"
+      person_id: "109541"
+      chair: null
+    - instrument: "Electric Bass"
+      performer: "Francisco Centeno"
+      person_id: "35115"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jack Cavari"
+      person_id: "50133"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jeffrey Lee Campbell"
+      person_id: "54321"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Charles Descarfino"
+      person_id: "16169"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Larry Farrell"
+      person_id: "64691"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Reid"
+      person_id: "58421"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Brian O'Flaherty"
+      person_id: "12923"
+      chair: null
+    - instrument: "Viola"
+      performer: "Maxine Roach"
+      person_id: "77505"
+      chair: null
+    - instrument: "Violin"
+      performer: "Karl Kawahara"
+      person_id: "61900"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Paul Sundfor"
+      person_id: "pbp-paulsundfor"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "John Winder"
+      person_id: "58848"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Dan Willis"
+      person_id: "20772"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Michael J Farina"
+      person_id: "78789"
+      character: "Grandpa Who; Horton the Elephant"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2000-11-05"
@@ -595,16 +1063,11 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "non-new-york-venue"
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -628,7 +1091,7 @@ sources:
 
 # Seussical
 
-*Original musical · opened 30 November 2000 at the Colonial Theatre, Boston*
+*Original musical · opened 30 November 2000 at the Richard Rodgers Theatre, New York*
 
 ## Summary
 
@@ -639,29 +1102,34 @@ Seussical, sometimes called Seussical the Musical, is a musical with lyrics by L
 | Field | Value |
 | --- | --- |
 | Opened | 2000-11-30 |
-| Previewed from | — |
+| Previewed from | 2000-11-01 |
+| Previews | unknown |
 | Closed | 2001-05-20 |
 | Performances | 198 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Richard Rodgers Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Colonial Theatre | Boston | 2000-11-30 | 2001-05-20 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Bird Girl | Catrice Joseph |
+| Bird Girl; Ensemble | Catrice Joseph |
+| Bird Girl; Ensemble | Natascia Diaz |
+| Bird Girl; Ensemble | Sara Gettelfinger |
 | Cat's Helper | Joyce Chittick |
 | Cat's Helper | Justin Greer |
+| Cat's Helper; Ensemble | Jennifer Cody |
+| Cat's Helper; Ensemble | Jerome Vivona |
+| Cat's Helper; Ensemble | Joyce Chittick |
+| Cat's Helper; Ensemble | Justin Greer |
+| Cat's Helper; Ensemble | Mary Ann Lamb |
 | Ensemble | Tom Plotkin |
 | Ensemble | Casey Nicholaw |
 | Ensemble | Eric Jordan Young |
@@ -671,12 +1139,25 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Monique L Midgette |
 | Ensemble | Natascia A Díaz |
 | Ensemble | Sara Gettelfinger |
+| Ensemble; General Schmitz | Erick Devine |
+| Ensemble; Grandma Who | Monique L Midgette |
+| Ensemble; Grandpa Who | Eddie Korbich |
+| Ensemble; JoJo's Principal | Casey Nicholaw |
+| Ensemble; Judge Yertle the Turtle | Devin Richards |
+| Ensemble; Marshal of the Court | Ann Harada |
+| Ensemble; Sour Kangaroo | Sharon Wilkins |
+| Ensemble; The Grinch | William Ryall |
+| Ensemble; Vlad Vladikoff | Darren Lee |
+| Ensemble; Wickersham Brother | Tom Plotkin |
+| Ensemble; Wickersham Brother | David Engel |
+| Ensemble; Wickersham Brother | Eric Jordan Young |
 | General Genghis Kahn Schmitz | Eric Devine |
 | Gertrude McFuzz | Janine LaManna |
 | Grandpa Who | Eddie Korbich |
 | Horton the Elephant | Kevin Chamberlin |
 | JoJo | Andrew Keenan Bolger |
 | JoJo | Anthony Blair Hall |
+| JoJo [Alternate] | Andrew Keenan Bolger |
 | Judge Yertle the Turtle | Devin Richards |
 | Marshal of the Court | Ann Harada |
 | Mayzie LaBird | Michele Pawk |
@@ -691,6 +1172,10 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | The Cat in the Hat | David Shiner |
 | The Grinch | William Ryall |
 | The Mayor of Whoville | Stuart Zagnit |
+| Unnamed role | Cathy Rigby |
+| Unnamed role | Rosie O'Donnell |
+| Unnamed role | Aaron Carter |
+| Unnamed role | Cameron Bowen |
 | Vlad Vladikoff | Darren Lee |
 | Wickersham Brother | David Engel |
 
@@ -698,12 +1183,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cat's Helper | Darren Lee | Understudy/Swing |
+| General Genghis Kahn Schmitz | William Ryall | Understudy/Swing |
+| Gertrude McFuzz; Mrs. Mayor | Ann Harada | Understudy/Swing |
+| Horton the Elephant; The Mayor of Whoville | Casey Nicholaw | Understudy/Swing |
+| Mayzie LaBird | Joyce Chittick | Understudy/Swing |
+| Mayzie LaBird | Sara Gettelfinger | Understudy/Swing |
+| Sour Kangaroo | Catrice Joseph | Understudy/Swing |
+| Sour Kangaroo | Monique L Midgette | Understudy/Swing |
+| Swing; Bird Girl; Cat's Helper; Gertrude McFuzz; Marshal of the Court | Jenny Hill | Understudy/Swing |
+| Swing; Bird Girl; Cat's Helper; Marshal of the Court | Michelle Kittrell | Understudy/Swing |
+| Swing; Cat's Helper; General Genghis Kahn Schmitz; Judge Yertle the Turtle; The Grinch; Wickersham Brother | David Lowenstein | Understudy/Swing |
+| Swing; Cat's Helper; Judge Yertle the Turtle; Vlad Vladikoff; Wickersham Brother | Shaun Amyot | Understudy/Swing |
+| The Cat in the Hat | Bryan Batt | Understudy/Swing |
+| The Cat in the Hat | Eric Jordan Young | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Grandpa Who; Horton the Elephant | Michael J Farina | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Philip Fortenberry |
+| Associate Conductor | Steve Marzullo |
+| Conductor | David Holcenberg |
+| Musical Director | David Holcenberg |
+| Orchestrator | Doug Besterman |
+| Vocal Arrangements | Stephen Flaherty |
 | associate conductor | Steve Marzullo |
 | conductor | David Holcenberg |
 | dance music arranger | David Chase |
@@ -714,6 +1226,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Joey Pizzi, Rob Ashford |
+| Associate Director | Stafford Arima |
+| Choreographer | Kathleen Marshall |
+| Director | Frank Galati |
+| Director [Uncredited] | Rob Marshall |
 | associate choreographer | Joey Pizzi |
 | choreographer | Kathleen Marshall |
 | director | Rob Marshall |
@@ -722,6 +1239,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Catherine Carroll, Cory Ching, Patrick Wiley |
+| Assistant Lighting Design | Daniel L. Walker, Jeffrey Whitsett |
+| Assistant Scenic Design | N Joseph DeTullio |
+| Associate Costume Design | Scott Traugott |
+| Associate Scenic Design | Larry Gruber |
+| Associate Sound Design | Peter Hylenski |
+| Costume Design | William Ivey Long |
+| Hair Design | Paul Huntley |
+| Lighting Design | Natasha Katz |
+| Scenic Design | Eugene Lee |
+| Sound Design | Jonathan Deans |
+| Wig Design | Paul Huntley |
 | assistant costume designer | Patrick Wiley |
 | assistant lighting designer | Jeffrey Whitsett |
 | assistant scenic designer | N Joseph DeTullio |
@@ -738,6 +1267,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Dwayne Mann, Thomas Schlenk |
+| Casting | Jay Binder, Sherry Dayton |
+| Company Manager | Lizbeth Cone |
+| Executive Producer | Alecia Parker, Gary Gunas |
+| General Manager | Alan Wasser Associates |
+| General Press Representative | Barlow Hartman |
+| Press Representative | Ash Curtis, John Barlow, Michael Hartman |
+| Producer | Barry &amp; Fran Weissler, Clear Channel Entertainment, Universal Theatrical Group |
 | associate company manager | Thomas Schlenk |
 | casting | Sherry Dayton |
 | company manager | Lizbeth Cone |
@@ -751,6 +1289,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Hillary Blanken, John H. Paull, III, Juniper Street Productions |
+| Stage Manager | Andrew Fenton, Joshua Halperin, Kenneth J McGee |
 | production manager | Juniper Street Productions |
 | stage manager | Kenneth J McGee |
 
@@ -758,6 +1298,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Cello | Stephanie Cummins |
+| Drums | Warren Odze |
+| Electric Bass | Francisco Centeno |
+| Guitar | Jack Cavari, Jeffrey Lee Campbell |
+| Keyboard | Philip Fortenberry, Steve Marzullo |
+| Percussion | Charles Descarfino |
+| Trombone | Larry Farrell |
+| Trumpet | Brian O'Flaherty, John Reid |
+| Viola | Maxine Roach |
+| Violin | Karl Kawahara |
+| Woodwind | Dan Willis, John Winder, Paul Sundfor |
 | cello | Stephanie Cummins |
 | drums | Warren Odze |
 | electric bass | Francisco Centeno |
@@ -773,6 +1324,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Darren Lee |
+| Based on the works of | Theodor Seuss Geisel |
+| Book | Lynn Ahrens, Stephen Flaherty |
+| Conception | Eric Idle, Lynn Ahrens, Stephen Flaherty |
+| Concertina [Onstage Musician] | Justin Greer |
+| Concertmistress | Naomi Katz |
+| Dance Arrangements | David Chase |
+| Dance Supervisor | Joyce Chittick |
+| Lyrics | Lynn Ahrens |
+| Music | Stephen Flaherty |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | John Miller |
+| Presenter | Target Stores |
+| Produced in association with | Hal Luftig, Kardana Productions, Michael Watt |
+| Production Supervisor | Bonnie Panson |
+| Recorder [Onstage Musician] | Joyce Chittick |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Consultant | Fred Gallo Jr. |
+| Triangle [Onstage Musician] | Mary Ann Lamb |
+| Ukelele [Onstage Musician] | Tom Plotkin |
 | assistant to mr. long | Brian Russman |
 | concertmistress | Naomi Katz |
 | dance supervisor | Joyce Chittick |
@@ -819,14 +1390,9 @@ This synopsis describes the tour version of the show, currently being licensed a
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
-
-Flags: `non-new-york-venue`, `no-understudies`
 
 ## Sources
 

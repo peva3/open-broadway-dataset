@@ -45,8 +45,20 @@ people:
       role: "musical director"
       name: "Ron Pedley"
       person_id: "95671"
+    - department: "music"
+      role: "Musical Director"
+      name: "Bud Harner"
+      person_id: "13379"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ron Pedley"
+      person_id: "95671"
     - department: "direction"
       role: "director"
+      name: "Kevin Carlisle"
+      person_id: "63606"
+    - department: "direction"
+      role: "Director"
       name: "Kevin Carlisle"
       person_id: "63606"
     - department: "design"
@@ -61,8 +73,32 @@ people:
       role: "video designer"
       name: "Inc. Transformedia"
       person_id: "106096"
+    - department: "design"
+      role: "Lighting Design"
+      name: "JT McDonald"
+      person_id: "49999"
+    - department: "design"
+      role: "Film Projection"
+      name: "Homer &amp; Associates"
+      person_id: "pbp-homerampassociates"
+    - department: "design"
+      role: "Slide Projection"
+      name: "Daniel Berkowitz"
+      person_id: "pbp-danielberkowitz"
   producers:
     - role: "producer"
+      name: "Arthur Rubin"
+      person_id: "7274"
+    - role: "Producer"
+      name: "Garry C Kief"
+      person_id: "37648"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
       name: "Arthur Rubin"
       person_id: "7274"
   crew:
@@ -70,6 +106,12 @@ people:
       name: "Gary Speakman"
       person_id: "37771"
     - role: "stage manager"
+      name: "Jed DeFillipis"
+      person_id: "54125"
+    - role: "Production Manager"
+      name: "Gary Speakman"
+      person_id: "37771"
+    - role: "Stage Manager"
       name: "Jed DeFillipis"
       person_id: "54125"
   orchestra:
@@ -96,6 +138,38 @@ people:
     - instrument: "percussion, vocals"
       performer: "Vanessa Brown"
       person_id: "106711"
+      chair: null
+    - instrument: "Drums"
+      performer: "Bud Harner"
+      person_id: "13379"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Ron Pedley"
+      person_id: "95671"
+      chair: null
+    - instrument: "Bass Guitar, Cello, Vocals"
+      performer: "Marc Levine"
+      person_id: "72026"
+      chair: null
+    - instrument: "Guitar, Vocals"
+      performer: "John Pondel"
+      person_id: "58354"
+      chair: null
+    - instrument: "Keyboards, Vocals"
+      performer: "Joey Melotti"
+      person_id: "pbp-joeymelotti"
+      chair: null
+    - instrument: "Keyboards, Vocals"
+      performer: "Billy Kidd"
+      person_id: "pbp-billykidd"
+      chair: null
+    - instrument: "Percussion, Vocals"
+      performer: "Vanessa Brown"
+      person_id: "106711"
+      chair: null
+    - instrument: "Woodwinds, Vocals"
+      performer: "Dana Robbins"
+      person_id: "20809"
       chair: null
   replacements: []
 box_office:
@@ -158,6 +232,7 @@ sources:
 | --- | --- |
 | Opened | 1989-04-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1989-06-10 |
 | Performances | 44 |
 | Intermissions | 1 |
@@ -181,22 +256,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Bud Harner, Ron Pedley |
 | musical director | Ron Pedley |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Kevin Carlisle |
 | director | Kevin Carlisle |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Film Projection | Homer &amp; Associates |
+| Lighting Design | JT McDonald |
+| Slide Projection | Daniel Berkowitz |
 | lighting designer | JT McDonald |
 | production designer | Jeremy Railton |
 | video designer | Inc. Transformedia |
@@ -205,6 +289,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| General Press Representative | Solters / Roskin / Friedman, Inc. |
+| Producer | Arthur Rubin, Garry C Kief, James L Nederlander, James M Nederlander |
 | advertising | LeDonne  Wilner |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Arthur Rubin |
@@ -213,6 +300,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Gary Speakman |
+| Stage Manager | Jed DeFillipis |
 | production manager | Gary Speakman |
 | stage manager | Jed DeFillipis |
 
@@ -220,6 +309,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass Guitar, Cello, Vocals | Marc Levine |
+| Drums | Bud Harner |
+| Guitar, Vocals | John Pondel |
+| Keyboards | Ron Pedley |
+| Keyboards, Vocals | Billy Kidd, Joey Melotti |
+| Percussion, Vocals | Vanessa Brown |
+| Woodwinds, Vocals | Dana Robbins |
 | bass guitar, cello, vocals | Marc Levine |
 | drums | Bud Harner |
 | guitar, vocals | John Pondel |
@@ -231,6 +327,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Barry Manilow, Ken Welch, Mitzi Welch, Roberta Kent |
+| Conception | Barry Manilow, Bruce Sussman, Ernest Chambers, Jack Feldman, Roberta Kent |
+| Original Production Created | Joe Gannon |
+| Original Production Produced | Joe Gannon |
+| Production Design | Jeremy Railton |
+| Sound Consultant | Michael DeLugg |
+| Tour Manager | Les Joyce |
+| Video Design | Transformedia , Inc. |
+| Vocals | Debra Byrd |
 | bookwriter | Mitzi Welch |
 | production associate | Randy Doney |
 | sound consultant | Michael DeLugg |

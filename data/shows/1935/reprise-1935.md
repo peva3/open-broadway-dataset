@@ -66,12 +66,23 @@ people:
       role: "director (staging)"
       name: "George Somnes"
       person_id: "39418"
+    - department: "direction"
+      role: "Staging"
+      name: "George Somnes"
+      person_id: "39418"
     - department: "design"
       role: "scenic designer"
       name: "John Biddle Whitelaw"
       person_id: "56906"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Biddle Whitelaw"
+      person_id: "56906"
   producers:
     - role: "producer"
+      name: "Frederick E Mailey"
+      person_id: "36908"
+    - role: "Producer"
       name: "Frederick E Mailey"
       person_id: "36908"
   crew: []
@@ -139,6 +150,7 @@ sources:
 | --- | --- |
 | Opened | 1935-05-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1935-05-01 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -165,6 +177,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -173,18 +189,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Somnes |
 | director (staging) | George Somnes |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | John Biddle Whitelaw |
 | scenic designer | John Biddle Whitelaw |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Frederick E Mailey |
 | producer | Frederick E Mailey |
 
 ## Stage Crew
@@ -199,6 +218,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | WD Bristol |
 | playwright | WD Bristol |
 
 ## Box Office

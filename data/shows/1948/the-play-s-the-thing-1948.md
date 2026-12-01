@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1948-04-28"
       end: "1948-12-18"
@@ -105,6 +105,10 @@ people:
       role: "director"
       name: "Gilbert Miller"
       person_id: "40491"
+    - department: "direction"
+      role: "Director"
+      name: "Gilbert Miller"
+      person_id: "40491"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -117,6 +121,18 @@ people:
       role: "lighting designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Costume Design"
+      name: "Castillo"
+      person_id: "pbp-castillo"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
@@ -124,6 +140,9 @@ people:
     - role: "producer (in association with)"
       name: "James Russo"
       person_id: "52109"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew:
     - role: "assistant stage manager"
       name: "Nick Reichardt"
@@ -131,8 +150,29 @@ people:
     - role: "production stage manager"
       name: "Richard Bender"
       person_id: "92513"
+    - role: "Production Stage Manager"
+      name: "Richard Bender"
+      person_id: "92513"
+    - role: "Stage Manager"
+      name: "Edward McHugh"
+      person_id: "28128"
+    - role: "Assistant Stage Manager"
+      name: "Nick Reichardt"
+      person_id: "84704"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert Clarke"
+      person_id: "93885"
+      character: "Albert Adam"
+    - role: "Replacement Performer"
+      name: "Neil Fitzgerald"
+      person_id: "84121"
+      character: "Johann Dwornitschek"
+    - role: "Replacement Performer"
+      name: "Paul Bowers"
+      person_id: "pbp-paulbowers"
+      character: "Lackey"
 box_office:
   source: null
   first_week: null
@@ -190,7 +230,7 @@ sources:
 
 # The Play's the Thing
 
-*Revival production · opened 28 April 1948 at the Booth Theatre (Broadway), New York*
+*Revival production · opened 28 April 1948 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -215,11 +255,12 @@ The Play's the Thing (radio series), a radio program broadcast on National Publi
 | --- | --- |
 | Opened | 1948-04-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-12-18 |
 | Performances | 244 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -246,6 +287,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albert Adam | Robert Clarke | Replacement Performer |
+| Johann Dwornitschek | Neil Fitzgerald | Replacement Performer |
+| Lackey | Paul Bowers | Replacement Performer |
+
 ## Music
 
 | Role | Person |
@@ -256,12 +305,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gilbert Miller |
 | director | Gilbert Miller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Castillo |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Oliver Messel |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Ralph Alswang |
 | scenic designer | Oliver Messel |
@@ -270,6 +323,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | D'Arcy Miller |
+| General Press Representative | Samuel J Friedman |
+| Press Representative | Lewis Harmon |
+| Producer | Gilbert Miller |
+| Publicity Assistant | Harvey B Sabinson |
 | company manager | D'Arcy Miller |
 | general press representative | Samuel J Friedman |
 | press representative | Lewis Harmon |
@@ -280,6 +338,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Nick Reichardt |
+| Production Stage Manager | Richard Bender |
+| Stage Manager | Edward McHugh |
 | assistant stage manager | Nick Reichardt |
 | production stage manager | Richard Bender |
 
@@ -291,6 +352,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | P G Wodehouse |
+| Music Arrangements | Alexander Haas |
+| Produced In Association with | James Russo, Michael Ellis |
+| Writer | Ferenc Molnár |
 | playwright | Ferenc Molnár |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

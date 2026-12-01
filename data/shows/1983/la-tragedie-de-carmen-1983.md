@@ -7,22 +7,22 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-10-24"
   opening: "1983-11-17"
-  closing: null
+  closing: "1984-04-28"
 counts:
-  previews: null
+  previews: 29
   performances: 187
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1983-11-17"
-      end: null
+      end: "1984-04-28"
       note: null
   pre_broadway:
     flagged: false
@@ -184,6 +184,153 @@ people:
       start: null
       end: null
       note: null
+    - character: "MicaÃ™la [Alternate]"
+      performer: "Anne Christine Biel"
+      person_id: "5952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don José [Alternate]"
+      performer: "Evan Bortnick"
+      person_id: "32696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmen [Alternate]"
+      performer: "Cynthia Clarey"
+      person_id: "20190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don José [Alternate]"
+      performer: "Laurence Dale"
+      person_id: "65112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmen [Alternate]"
+      performer: "Hélène Delavault"
+      person_id: "47854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Zuniga [Alternate]"
+      performer: "Jean Paul Denizon"
+      person_id: "53837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "MicaÃ™la [Alternate]"
+      performer: "Véronique Dietschy"
+      person_id: "108308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Escamillo [Alternate]"
+      performer: "Carl Johan Falkman"
+      person_id: "14311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Escamillo [Alternate]"
+      performer: "Jake Gardner"
+      person_id: "51091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmen [Alternate]"
+      performer: "Emily Golden"
+      person_id: "30703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don José [Alternate]"
+      performer: "Howard Hensel"
+      person_id: "47429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don José [Alternate]"
+      performer: "James Hoback"
+      person_id: "51654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "MicaÃ™la [Alternate]"
+      performer: "Agnès Host"
+      person_id: "1400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Garcia [Alternate]; Lillas Pastia [Alternate]; Lt. Zuniga [Alternate]; Old Woman [Alternate]"
+      performer: "Andreas Katsulas"
+      person_id: "4613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Escamillo [Alternate]"
+      performer: "Ronald Madden"
+      person_id: "95782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "MicaÃ™la [Alternate]"
+      performer: "Beverly Morgan"
+      person_id: "10951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don José [Alternate]"
+      performer: "Peter Puzzo"
+      person_id: "89387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Escamillo [Alternate]"
+      performer: "John Rath"
+      person_id: "58407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmen [Alternate]"
+      performer: "Eva Saurova"
+      person_id: "32669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmen [Alternate]"
+      performer: "Patricia Schuman"
+      person_id: "87111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Garcia [Alternate]"
+      performer: "Tapa Sudana"
+      person_id: "103072"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -200,6 +347,18 @@ people:
       role: "conductor"
       name: "Roger Cantrell"
       person_id: "95363"
+    - department: "music"
+      role: "Musical Director"
+      name: "Marius Constant"
+      person_id: "74290"
+    - department: "music"
+      role: "Conductor"
+      name: "Randall Behr"
+      person_id: "pbp-randallbehr"
+    - department: "music"
+      role: "Conductor"
+      name: "Roger Cantrell"
+      person_id: "95363"
     - department: "direction"
       role: "associate director"
       name: "Maurice Benichou"
@@ -208,6 +367,18 @@ people:
       role: "director"
       name: "Peter Brook"
       person_id: "89048"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Brook"
+      person_id: "89048"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Jean Guy Lecat"
+      person_id: "53826"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Maurice Benichou"
+      person_id: "77100"
     - department: "design"
       role: "costume designer"
       name: "Chloé Obolensky"
@@ -216,6 +387,14 @@ people:
       role: "scenic designer"
       name: "Jean Guy Lecat"
       person_id: "53826"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jean Guy Lecat"
+      person_id: "53826"
+    - department: "design"
+      role: "Costume Design"
+      name: "Chloé Obolensky"
+      person_id: "17652"
   producers:
     - role: "producer (in association with)"
       name: "Arthur Rubin"
@@ -226,6 +405,15 @@ people:
     - role: "producer (co-producer)"
       name: "Roy A Somlyo"
       person_id: "96474"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "Co-Producer"
+      name: "Roy A Somlyo"
+      person_id: "96474"
   crew:
     - role: "stage manager"
       name: "Christopher A Cohen"
@@ -233,6 +421,15 @@ people:
     - role: "production stage manager"
       name: "Robert L Borod"
       person_id: "94362"
+    - role: "Production Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Stage Manager"
+      name: "Christopher Cohen"
+      person_id: "18041"
+    - role: "Stage Manager"
+      name: "Christopher Gregory"
+      person_id: "18083"
   orchestra: []
   replacements: []
 box_office:
@@ -268,8 +465,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -289,20 +484,21 @@ sources:
 
 # La Tragédie de Carmen
 
-*Original musical · opened 17 November 1983 at the Vivian Beaumont Theatre, New York*
+*Original musical · opened 17 November 1983 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1983-11-17 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1983-10-24 |
+| Previews | 29 |
+| Closed | 1984-04-28 |
 | Performances | 187 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Vivian Beaumont Theater, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -317,14 +513,35 @@ No pre-Broadway engagement recorded.
 | Carmen | Eva Saurova |
 | Carmen | Hélène Delavault |
 | Carmen | Patricia Schuman |
+| Carmen [Alternate] | Cynthia Clarey |
+| Carmen [Alternate] | Emily Golden |
+| Carmen [Alternate] | Eva Saurova |
+| Carmen [Alternate] | Hélène Delavault |
+| Carmen [Alternate] | Patricia Schuman |
+| Don José [Alternate] | Evan Bortnick |
+| Don José [Alternate] | Howard Hensel |
+| Don José [Alternate] | James Hoback |
+| Don José [Alternate] | Laurence Dale |
+| Don José [Alternate] | Peter Puzzo |
 | Escamillo | Carl Johan Falkman |
 | Escamillo | Jake Gardner |
 | Escamillo | John Rath |
 | Escamillo | Ronald Madden |
+| Escamillo [Alternate] | Carl Johan Falkman |
+| Escamillo [Alternate] | Jake Gardner |
+| Escamillo [Alternate] | John Rath |
+| Escamillo [Alternate] | Ronald Madden |
 | Garcia | Tapa Sudana |
+| Garcia [Alternate] | Tapa Sudana |
+| Garcia [Alternate]; Lillas Pastia [Alternate]; Lt. Zuniga [Alternate]; Old Woman [Alternate] | Andreas Katsulas |
 | Lillas Pastia | Alain Maratrat |
 | Lillas Pastia | Andreas Katsulas |
 | Lt. Zuniga | Jean Paul Denizon |
+| Lt. Zuniga [Alternate] | Jean Paul Denizon |
+| MicaÃ™la [Alternate] | Véronique Dietschy |
+| MicaÃ™la [Alternate] | Beverly Morgan |
+| MicaÃ™la [Alternate] | Agnès Host |
+| MicaÃ™la [Alternate] | Anne Christine Biel |
 | Unnamed role | Véronique Dietschy |
 | Unnamed role | Beverly Morgan |
 | Unnamed role | Agnès Host |
@@ -341,10 +558,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Randall Behr, Roger Cantrell |
+| Musical Director | Marius Constant |
 | composer | Georges Bizet |
 | conductor | Roger Cantrell |
 | musical director | Marius Constant |
@@ -353,6 +576,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Maurice Benichou |
+| Director | Peter Brook |
+| Technical Director | Jean Guy Lecat |
 | associate director | Maurice Benichou |
 | director | Peter Brook |
 
@@ -360,6 +586,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Chloé Obolensky |
+| Scenic Design | Jean Guy Lecat |
 | costume designer | Chloé Obolensky |
 | scenic designer | Jean Guy Lecat |
 
@@ -367,6 +595,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Scott H. Mauro |
+| Casting Consultant | The Columbia Concerts Corporation |
+| Co-Producer | Roy A Somlyo |
+| Company Manager | Jodi Moss |
+| Press Representative | David Roggensack, Merle Debuskey Associates |
+| Producer | Alexander H Cohen, Hildy Parks |
+| Special Casting Services | Simon &amp; Kumin Casting, Inc. |
 | advertising | Scott Mauro |
 | casting consultant | Inc. Columbia Artist Theatricals |
 | company manager | Jodi Moss |
@@ -379,6 +614,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert L Borod |
+| Stage Manager | Christopher Cohen, Christopher Gregory |
 | production stage manager | Robert L Borod |
 | stage manager | Christopher A Cohen |
 
@@ -390,6 +627,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Advisor | Bernard Lefort |
+| Book Adaptation | Marius Constant |
+| Book Adaptor | Jean Claude Carrière, Peter Brook |
+| Lyrics | Georges Bizet |
+| Music | Georges Bizet |
+| Produced in Association with | Arthur Rubin, James L Nederlander |
+| Technical Coordinator | Arthur P Siccardi |
 | production associate | Seymour Herscher |
 | technical coordinator | Arthur Siccardi |
 
@@ -411,8 +655,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

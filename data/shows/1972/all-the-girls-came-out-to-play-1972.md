@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-04-10"
   opening: "1972-04-20"
   closing: "1972-04-22"
 counts:
-  previews: null
+  previews: 12
   performances: 4
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1972-04-20"
       end: "1972-04-22"
@@ -135,12 +135,60 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Susan"
+      performer: "Christine Jones"
+      person_id: "17932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claude Duryea"
+      performer: "Michael"
+      person_id: "pbp-michael"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Fred Richards"
+      performer: "Jack Aaron"
+      person_id: "50038"
+      covers: null
+      start: null
+      end: null
+    - character: "Ronnie Ames"
+      performer: "Donn Whyte"
+      person_id: "24427"
+      covers: null
+      start: null
+      end: null
+    - character: "Barbara Duryea; Jean Fowler"
+      performer: "Christine Jones"
+      person_id: "17932"
+      covers: null
+      start: null
+      end: null
+    - character: "Barbara Duryea; Jean Fowler"
+      performer: "Claire Malis"
+      person_id: "18383"
+      covers: null
+      start: null
+      end: null
+    - character: "Claude Duryea; Joe Ryals; Ken Fowler"
+      performer: "Don Simms"
+      person_id: "24107"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John Gerstad"
+      person_id: "57545"
+    - department: "direction"
+      role: "Director"
       name: "John Gerstad"
       person_id: "57545"
     - department: "design"
@@ -151,12 +199,33 @@ people:
       role: "scenic designer"
       name: "Leo B Meyer"
       person_id: "66033"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leo B Meyer"
+      person_id: "66033"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leo B Meyer"
+      person_id: "66033"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
   producers:
     - role: "producer"
       name: "Richard T Johnson"
       person_id: "93186"
+    - role: "Producer"
+      name: "Richard T Johnson"
+      person_id: "93186"
+    - role: "Producer"
+      name: "Daniel Hollywood"
+      person_id: "pbp-danielhollywood"
   crew:
     - role: "stage manager"
+      name: "Don Simms"
+      person_id: "24107"
+    - role: "Stage Manager"
       name: "Don Simms"
       person_id: "24107"
   orchestra: []
@@ -190,12 +259,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -214,19 +280,20 @@ sources:
 
 # All the Girls Came Out to Play
 
-*Original play · opened 20 April 1972 at the Cort Theatre (Broadway), New York*
+*Original play · opened 20 April 1972 at the Cort Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1972-04-20 |
-| Previewed from | — |
+| Previewed from | 1972-04-10 |
+| Previews | 12 |
 | Closed | 1972-04-22 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -242,6 +309,7 @@ No pre-Broadway engagement recorded.
 | Betty Ryals | Peg Shirley |
 | Bruce | Don Simms |
 | Claude Duryea | "M.P." Michael Murphy |
+| Claude Duryea | Michael |
 | Fred Richards | Bill Britten |
 | Fred Richards | Jack Aaron |
 | Jean Fowler | Susan Bjurman |
@@ -251,13 +319,24 @@ No pre-Broadway engagement recorded.
 | Mary Lou Richards | Charlotte Fairchild |
 | Ronnie Ames | Dennis Cole |
 | Ronnie Ames | Donn Whyte |
+| Susan | Christine Jones |
 | Susan | "ii" Christine Jones |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barbara Duryea; Jean Fowler | Christine Jones | Understudy/Swing |
+| Barbara Duryea; Jean Fowler | Claire Malis | Understudy/Swing |
+| Claude Duryea; Joe Ryals; Ken Fowler | Don Simms | Understudy/Swing |
+| Fred Richards | Jack Aaron | Understudy/Swing |
+| Ronnie Ames | Donn Whyte | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -267,12 +346,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Gerstad |
 | director | John Gerstad |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph G Aulisi |
+| Lighting Design | Leo B Meyer |
+| Scenic Design | Leo B Meyer |
 | costume designer | Joseph G Aulisi |
 | scenic designer | Leo B Meyer |
 
@@ -280,6 +363,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Mary Bryant, Stanley F Kamkinsky |
+| Producer | Daniel Hollywood, Richard T Johnson |
 | press representative | Stanley F Kamkinsky |
 | producer | Richard T Johnson |
 
@@ -287,6 +372,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Don Simms |
 | stage manager | Don Simms |
 
 ## Orchestra
@@ -297,6 +383,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Wally Peterson |
+| Writer | Daniel Hollywood, Richard T Johnson |
 | playwright | Richard T Johnson |
 | production supervisor | Wally Peterson |
 
@@ -318,8 +406,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -327,7 +413,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

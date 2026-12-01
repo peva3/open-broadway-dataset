@@ -149,7 +149,118 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Harry Hubris; Hyacinth Beddoes Laffoon; Judge Herman J. Rinderbrust; Milo Leotard Allardyce DuPlessis Weatherwax; Nelson Smedley"
+      performer: "Bert Lahr"
+      person_id: "9880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace Fingerhead; Kitty Entrail; Octavia Weatherwax"
+      performer: "Alice Ghostley"
+      person_id: "3278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria Krumgold; Mrs. Lafcadio Mifflin; Mrs. Younghusband; Rowena Inchcape"
+      performer: "Charlotte Rae"
+      person_id: "17365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bunce; Curtis Fingerhead; Hanratty; Maurice Blount; Mike Mulroy; Wagnerian"
+      performer: "David Doyle"
+      person_id: "21680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elmo; Fish-Market Boy; Policeman; Secretary; Van Lennep"
+      performer: "Gil Gardner"
+      person_id: "40438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff; Boris Pickwick; Emmett Stagg; Hagedorn; Hennepin"
+      performer: "William LeMassena"
+      person_id: "111054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Gourielli; Rukeyser; Vernon Equinox; Vishnu"
+      performer: "Arnold Soboloff"
+      person_id: "6744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chenille Schreiber; Court Stenographer; Sherry Quicklime"
+      performer: "Fiddle Viracola"
+      person_id: "33742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Poteat; Sam Fussfeld; Seymour Krumgold; Wormser"
+      performer: "Bernie West"
+      person_id: "9801"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gloria Krumgold; Grace Fingerhead; Kitty Entrail; Mrs. Lafcadio Mifflin; Mrs. Younghusband; Octavia Weatherwax; Rowena Inchcape"
+      performer: "Patricia Ripley"
+      person_id: "87102"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Hubris; Hyacinth Beddoes Laffoon; Judge Herman J. Rinderbrust; Milo Leotard Allardyce DuPlessis Weatherwax; Nelson Smedley"
+      performer: "Bernie West"
+      person_id: "9801"
+      covers: null
+      start: null
+      end: null
+    - character: "Bailiff; Boris Pickwick; Camera Man; Curtis Fingerhead; Emmett Stagg; Hanratty; Joe Gourielli; Maurice Blount; Poteat; Rukeyser; Sam Fussfeld; Van Lennep; Vernon Equinox; Vishnu"
+      performer: "Wallace Acton"
+      person_id: "108807"
+      covers: null
+      start: null
+      end: null
+    - character: "Bunce; Hagedorn; Hennepin; Seymour Krumgold; Wagnerian"
+      performer: "Maurice Brenner"
+      person_id: "77106"
+      covers: null
+      start: null
+      end: null
+    - character: "Lance Weatherwax; Rob Roy Fruitwell"
+      performer: "Gil Gardner"
+      person_id: "40438"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike Mulroy"
+      performer: "William LeMassena"
+      person_id: "111054"
+      covers: null
+      start: null
+      end: null
+    - character: "April Munkhood; Roxanna DeVilbiss"
+      performer: "Fiddle Viracola"
+      person_id: "33742"
+      covers: null
+      start: null
+      end: null
+    - character: "Chenille Schreiber; Sherry Quicklime"
+      performer: "Marie Wallace"
+      person_id: "73749"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -165,6 +276,18 @@ people:
       role: "orchestrator"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Musical Director"
+      name: "Abba Bogin"
+      person_id: "513"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Incidental Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "director"
       name: "Noel Willman"
@@ -173,6 +296,14 @@ people:
       role: "assistant to the director"
       name: "Walter Perner Jr."
       person_id: "109251"
+    - department: "direction"
+      role: "Director"
+      name: "Noel Willman"
+      person_id: "85116"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jonathan Lucas"
+      person_id: "59162"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -185,11 +316,30 @@ people:
       role: "lighting designer"
       name: "William Pitkin"
       person_id: "111320"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Pitkin"
+      person_id: "111320"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William Pitkin"
+      person_id: "111320"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer (in association with)"
       name: "Edmund Anderson"
       person_id: "27275"
     - role: "producer"
+      name: "Michael Ellis"
+      person_id: "78632"
+    - role: "Producer"
       name: "Michael Ellis"
       person_id: "78632"
   crew:
@@ -202,6 +352,15 @@ people:
     - role: "production stage manager"
       name: "Perry Bruskin"
       person_id: "88929"
+    - role: "Production Stage Manager"
+      name: "Perry Bruskin"
+      person_id: "88929"
+    - role: "Stage Manager"
+      name: "Bruce Laffey"
+      person_id: "13201"
+    - role: "Assistant Stage Manager"
+      name: "Maurice Brenner"
+      person_id: "77106"
   orchestra: []
   replacements: []
 box_office:
@@ -263,11 +422,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -305,6 +462,7 @@ The Beauty Part is a 1962 stage play by S. J. Perelman.
 | --- | --- |
 | Opened | 1962-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-03-09 |
 | Performances | 85 |
 | Intermissions | 0 |
@@ -322,17 +480,26 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | April Munkhood | Patricia Englund |
 | Bailiff | William LeMassena |
+| Bailiff; Boris Pickwick; Emmett Stagg; Hagedorn; Hennepin | William LeMassena |
+| Bunce; Curtis Fingerhead; Hanratty; Maurice Blount; Mike Mulroy; Wagnerian | David Doyle |
 | Camera Man | Maurice Brenner |
+| Chenille Schreiber; Court Stenographer; Sherry Quicklime | Fiddle Viracola |
+| Elmo; Fish-Market Boy; Policeman; Secretary; Van Lennep | Gil Gardner |
 | Fish-Market Boy | Gil Gardner |
+| Gloria Krumgold; Mrs. Lafcadio Mifflin; Mrs. Younghusband; Rowena Inchcape | Charlotte Rae |
 | Goddard Quagmeyer | Joseph Leon |
 | Grace Fingerhead | Alice Ghostley |
 | Grace Fingerhead | Patricia Ripley |
+| Grace Fingerhead; Kitty Entrail; Octavia Weatherwax | Alice Ghostley |
+| Harry Hubris; Hyacinth Beddoes Laffoon; Judge Herman J. Rinderbrust; Milo Leotard Allardyce DuPlessis Weatherwax; Nelson Smedley | Bert Lahr |
 | Hyacinth Beddoes Laffoon | Bert Lahr |
 | Joe Gourielli | Arnold Soboloff |
+| Joe Gourielli; Rukeyser; Vernon Equinox; Vishnu | Arnold Soboloff |
 | Lance Weatherwax | Larry Hagman |
 | Mike Mulroy | David Doyle |
 | Mrs. Younghusband | Charlotte Rae |
 | Poteat | Bernie West |
+| Poteat; Sam Fussfeld; Seymour Krumgold; Wormser | Bernie West |
 | Rob Roy Fruitwell | Sean Garrison |
 | Roxanna DeVilbiss | Marie Wallace |
 | Rukeyser | Wallace Acton |
@@ -342,12 +509,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| April Munkhood; Roxanna DeVilbiss | Fiddle Viracola | Understudy/Swing |
+| Bailiff; Boris Pickwick; Camera Man; Curtis Fingerhead; Emmett Stagg; Hanratty; Joe Gourielli; Maurice Blount; Poteat; Rukeyser; Sam Fussfeld; Van Lennep; Vernon Equinox; Vishnu | Wallace Acton | Understudy/Swing |
+| Bunce; Hagedorn; Hennepin; Seymour Krumgold; Wagnerian | Maurice Brenner | Understudy/Swing |
+| Chenille Schreiber; Sherry Quicklime | Marie Wallace | Understudy/Swing |
+| Gloria Krumgold; Grace Fingerhead; Kitty Entrail; Mrs. Lafcadio Mifflin; Mrs. Younghusband; Octavia Weatherwax; Rowena Inchcape | Patricia Ripley | Understudy/Swing |
+| Harry Hubris; Hyacinth Beddoes Laffoon; Judge Herman J. Rinderbrust; Milo Leotard Allardyce DuPlessis Weatherwax; Nelson Smedley | Bernie West | Understudy/Swing |
+| Lance Weatherwax; Rob Roy Fruitwell | Gil Gardner | Understudy/Swing |
+| Mike Mulroy | William LeMassena | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Don Walker |
+| Incidental Music Orchestrations | Don Walker |
+| Musical Director | Abba Bogin |
 | composer | Don Walker |
 | musical director | Abba Bogin |
 | orchestrator | Don Walker |
@@ -356,6 +539,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jonathan Lucas |
+| Director | Noel Willman |
 | assistant to the director | Walter Perner Jr. |
 | director | Noel Willman |
 
@@ -363,6 +548,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Hair Design | Ernest Adler |
+| Lighting Design | William Pitkin |
+| Scenic Design | William Pitkin |
 | costume designer | Alvin Colt |
 | hair designer | Ernest Adler |
 | lighting designer | William Pitkin |
@@ -371,6 +560,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Casting | Jerri Kenneally |
+| Company Manager | Leonard A Mulhern |
+| General Manager | Elias Goldin |
+| General Press Representative | Bob Ullman |
+| Press Representative | Anne Woll |
+| Producer | Michael Ellis |
 | advertising | Fred Golden |
 | casting | Jerri Kenneally |
 | company manager | Leonard A Mulhern |
@@ -384,6 +580,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Maurice Brenner |
+| Production Stage Manager | Perry Bruskin |
+| Stage Manager | Bruce Laffey |
 | assistant stage manager | Maurice Brenner |
 | production stage manager | Perry Bruskin |
 | stage manager | Bruce Laffey |
@@ -396,6 +595,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Contractor | Emory Davis |
+| Produced in Association with | Edmund Anderson |
+| Writer | SJ Perelman |
 | assistant to mr. willman | William Strom |
 | music contractor | Emory Davis |
 | playwright | S J Perelman |
@@ -427,14 +629,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

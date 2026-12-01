@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: "1968-01-30"
   opening: "1968-02-06"
-  closing: null
+  closing: "1968-03-30"
 counts:
   previews: null
   performances: 63
@@ -22,7 +22,7 @@ venues:
     - name: "Palace Theatre (Broadway)"
       city: "New York"
       start: "1968-02-06"
-      end: null
+      end: "1968-03-30"
       note: null
   pre_broadway:
     flagged: false
@@ -137,7 +137,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -167,12 +167,13 @@ sources:
 | --- | --- |
 | Opened | 1968-02-06 |
 | Previewed from | 1968-01-30 |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1968-03-30 |
 | Performances | 63 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Palace Theatre (Broadway), New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -191,6 +192,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -258,7 +263,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

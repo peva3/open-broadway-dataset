@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-27"
-  closing: null
+  closing: "1929-03-01"
 counts:
   previews: null
   performances: 135
@@ -22,7 +22,7 @@ venues:
     - name: "Sam H. Harris Theatre"
       city: "New York"
       start: "1928-11-27"
-      end: null
+      end: "1929-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -212,6 +212,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Capt. Baudoin; First French Soldier"
+      performer: "William Boren"
+      person_id: "110275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "High Priest"
+      performer: "J. Marshall De Silva"
+      person_id: "pbp-jmarshalldesilva"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major de Brissac"
+      performer: "H Dudley Hawley"
+      person_id: "42570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mama Thi-Bao"
+      performer: "Vera Hurst"
+      person_id: "106874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Michaud; Second French Soldier"
+      performer: "Robert Toms"
+      person_id: "94902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Native Soldier; Orderly"
+      performer: "M Aki"
+      person_id: "70554"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,8 +262,15 @@ people:
       role: "director (staging)"
       name: "Rouben Mamoulian"
       person_id: "96432"
+    - department: "direction"
+      role: "Staging"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
   producers:
     - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+    - role: "Producer"
       name: "Sam H Harris"
       person_id: "98098"
   crew: []
@@ -260,7 +309,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -290,12 +338,13 @@ sources:
 | --- | --- |
 | Opened | 1928-11-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-03-01 |
 | Performances | 135 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Sam H. Harris Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -308,11 +357,13 @@ No pre-Broadway engagement recorded.
 | Annamite Woman | Josephine Wehn |
 | Cambodian Dancer | Helen Kim |
 | Capt. Baudoin | William Boren |
+| Capt. Baudoin; First French Soldier | William Boren |
 | Capt. Paul Lehrisson | Maurice Burke |
 | Col. Urban Chauvet | Felix Krembs |
 | Father Mehry | John T Dwyer |
 | First Street Woman | Blanche Collins |
 | High Priest | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| High Priest | J. Marshall De Silva |
 | House Boy | Frank De Silva |
 | Justin Batteur | Charles Trowbridge |
 | Kim Khouan | Theodore Hecht |
@@ -320,12 +371,16 @@ No pre-Broadway engagement recorded.
 | Lieut. Lavergne | Harry Nelson |
 | Loatian Girl | Catherine Taylor |
 | Major de Brissac | Dudley Hawley |
+| Major de Brissac | H Dudley Hawley |
 | Major de Brissac | Harold Woolf |
 | Major Michaud | Robert Toms |
+| Major Michaud; Second French Soldier | Robert Toms |
 | Mama Thi-Bao | Vera G Hurst |
+| Mama Thi-Bao | Vera Hurst |
 | Nanette | Ara Gerald |
 | Native Secretary | WW Sinigh |
 | Native Soldier | M Aki |
+| Native Soldier; Orderly | M Aki |
 | Quyen | Alan Campbell |
 | Second Street Woman | Korena Rove |
 | Shopkeeper | Camille Lanier |
@@ -338,6 +393,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -346,6 +405,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Rouben Mamoulian |
 | director (staging) | Rouben Mamoulian |
 
 ## Design
@@ -356,6 +416,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Sam H Harris |
 | producer | Sam H Harris |
 
 ## Stage Crew
@@ -370,6 +431,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material (from the novel) | Harry Hervey |
+| Writer | Carleton Hildreth, Harry Hervey |
 | playwright | Carleton Hildreth |
 
 ## Box Office
@@ -390,7 +453,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

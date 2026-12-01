@@ -506,6 +506,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Butler; Inspector"
+      performer: "James Jolley"
+      person_id: "51718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bobbie Campbell"
+      person_id: "12211"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -522,8 +536,20 @@ people:
       role: "musical director"
       name: "Louis Gress"
       person_id: "69101"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Gress"
+      person_id: "69101"
     - department: "direction"
       role: "choreographer"
+      name: "John Boyle"
+      person_id: "56947"
+    - department: "direction"
+      role: "Director"
+      name: "William B Friedlander"
+      person_id: "110202"
+    - department: "direction"
+      role: "Choreographer"
       name: "John Boyle"
       person_id: "56947"
     - department: "design"
@@ -534,8 +560,19 @@ people:
       role: "scenic designer"
       name: "John Wenger"
       person_id: "58811"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Wenger"
+      person_id: "58811"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hugh Willoughby"
+      person_id: "47753"
   producers:
     - role: "producer"
+      name: "William B Friedlander"
+      person_id: "110202"
+    - role: "Producer"
       name: "William B Friedlander"
       person_id: "110202"
   crew: []
@@ -603,6 +640,7 @@ sources:
 | --- | --- |
 | Opened | 1927-01-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-03-19 |
 | Performances | 79 |
 | Intermissions | 0 |
@@ -621,6 +659,7 @@ No pre-Broadway engagement recorded.
 | Betty Marshall | Marion Marchante |
 | Bobby Hunter | Brooke Johns |
 | Butler | James Jolley |
+| Butler; Inspector | James Jolley |
 | Deck Steward | John Crone |
 | Edna | Joan Carter Waddell |
 | Ensemble | Sydelle Bry |
@@ -632,6 +671,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Wilma Novak |
 | Ensemble | Wilma Roeloff |
 | Ensemble | Billie Blake |
+| Ensemble | Bobbie Campbell |
 | Ensemble | Bobby Campbell |
 | Ensemble | Al Wilde |
 | Ensemble | Claire Carroll |
@@ -693,10 +733,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Gress |
 | composer | Cliff Friend |
 | lyricist | Lew Brown |
 | musical director | Louis Gress |
@@ -705,12 +750,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | John Boyle |
+| Director | William B Friedlander |
 | choreographer | John Boyle |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Hugh Willoughby |
+| Scenic Design | John Wenger |
 | costume designer | Hugh Willoughby |
 | scenic designer | John Wenger |
 
@@ -718,6 +767,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | William B Friedlander |
 | producer | William B Friedlander |
 
 ## Stage Crew
@@ -732,6 +782,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Alfred G. Jackson, Daniel Kusell |
+| Lyrics | Lew Brown |
+| Music | Cliff Friend |
+| Source Material (from "The Rich Mr. Hoggenheimer") | Harry B Smith, Ludwig Englander |
 | bookwriter | Daniel Kusell |
 
 ## Box Office

@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-04-01"
   opening: "1992-04-26"
   closing: "1993-09-05"
 counts:
@@ -248,7 +248,219 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Brian Stokes Mitchell"
+      person_id: "12956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ken Ard"
+      person_id: "63132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Vereen"
+      person_id: "9327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Mamie; Ancestor; One of \"The Crowd\""
+      performer: "Mary Bond Davis"
+      person_id: "75610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gran Mimi; Ancestor"
+      performer: "Ann Duquesnay"
+      person_id: "5255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack the Bear; One of \"The Crowd\""
+      performer: "Stanley Wayne Mathis"
+      person_id: "100973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Phylicia Rashad"
+      person_id: "89991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foot-in-Yo-Ass Sam; One of \"The Crowd\""
+      performer: "Ken Ard"
+      person_id: "63132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ancestor; One of \"The Crowd\""
+      performer: "Adrian Bailey"
+      person_id: "1153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Sister; One of \"The Crowd\""
+      performer: "Sherry Boone"
+      person_id: "99812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of \"The Crowd\"; Too-Tight Nora"
+      performer: "Brenda Braxton"
+      person_id: "12704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ancestor; One of \"The Crowd\""
+      performer: "Ralph Deaton"
+      person_id: "91041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ancestor; One of \"The Crowd\""
+      performer: "Melissa Haizlip"
+      person_id: "78101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of \"The Crowd\""
+      performer: "Cee Cee Harshaw"
+      person_id: "15693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Sister; One of \"The Crowd\""
+      performer: "Victoria Gabrielle Platt"
+      person_id: "107282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Honey"
+      performer: "Stephanie Pope"
+      person_id: "101163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of \"The Crowd\"; Three Finger Jake"
+      performer: "Gil Pritchett III"
+      person_id: "40446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of \"The Crowd\""
+      performer: "Michelle M Robinson"
+      person_id: "79429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Melrose Brother"
+      performer: "Gordon Joseph Weiss"
+      person_id: "41302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Honey"
+      performer: "Allison Williams"
+      person_id: "pbp-allisonwilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jelly Roll Morton"
+      performer: "Lawrence Hamilton"
+      person_id: "65307"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Janice Lorraine Holt"
+      person_id: "52992"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Ken Roberson"
+      person_id: "63223"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "La Rose Saxon"
+      person_id: "64463"
+      covers: null
+      start: null
+      end: null
+    - character: "Chimney Man"
+      performer: "Ken Ard"
+      person_id: "63132"
+      covers: null
+      start: null
+      end: null
+    - character: "Buddy Bolden"
+      performer: "Adrian Bailey"
+      person_id: "1153"
+      covers: null
+      start: null
+      end: null
+    - character: "Gran Mimi; Miss Mamie"
+      performer: "Clare Bathé"
+      person_id: "pbp-clarebathe"
+      covers: null
+      start: null
+      end: null
+    - character: "A Melrose Brother"
+      performer: "Bill Brassea"
+      person_id: "11054"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack the Bear"
+      performer: "Ralph Deaton"
+      person_id: "91041"
+      covers: null
+      start: null
+      end: null
+    - character: "A Honey"
+      performer: "Melissa Haizlip"
+      person_id: "78101"
+      covers: null
+      start: null
+      end: null
+    - character: "Anita"
+      performer: "Stephanie Pope"
+      person_id: "101163"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Jelly"
+      performer: "Jimmy Tate"
+      person_id: "55711"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -272,6 +484,26 @@ people:
       role: "composer (additional)"
       name: "Luther Henderson"
       person_id: "70250"
+    - department: "music"
+      role: "Musical Director"
+      name: "Linda Twine"
+      person_id: "67833"
+    - department: "music"
+      role: "Conductor"
+      name: "Linda Twine"
+      person_id: "67833"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Luther Henderson"
+      person_id: "70250"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -282,6 +514,22 @@ people:
       person_id: "47230"
     - department: "direction"
       role: "choreographer (tap choreography)"
+      name: "Ted L Levy"
+      person_id: "103234"
+    - department: "direction"
+      role: "Director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Hope Clarke"
+      person_id: "47230"
+    - department: "direction"
+      role: "Tap Choreography"
+      name: "Gregory Hines"
+      person_id: "41977"
+    - department: "direction"
+      role: "Tap Choreography"
       name: "Ted L Levy"
       person_id: "103234"
     - department: "design"
@@ -316,6 +564,30 @@ people:
       role: "logo designer"
       name: "Wolfgang Kuhl"
       person_id: "112083"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Jeffrey Frank"
+      person_id: "54294"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -332,6 +604,27 @@ people:
     - role: "associate producer"
       name: "Peggy Hill Rosenkranz"
       person_id: "88585"
+    - role: "Executive Producer"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "Producer"
+      name: "Margo Lion"
+      person_id: "72856"
+    - role: "Producer"
+      name: "Pamela Koslow"
+      person_id: "pbp-pamelakoslow"
+    - role: "Associate Producer"
+      name: "Peggy Hill"
+      person_id: "pbp-peggyhill"
+    - role: "Associate Producer"
+      name: "Marilyn Hall"
+      person_id: "pbp-marilynhall"
+    - role: "Associate Producer"
+      name: "Dentsu Inc., New York"
+      person_id: "pbp-dentsuincnewyork"
+    - role: "Original Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
   crew:
     - role: "production stage manager"
       name: "Arturo E Porazzi"
@@ -339,8 +632,49 @@ people:
     - role: "stage manager"
       name: "Bernita Robinson"
       person_id: "9805"
-  orchestra: []
-  replacements: []
+    - role: "Stage Manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "Stage Manager"
+      name: "Bernita Robinson"
+      person_id: "9805"
+    - role: "Stage Manager"
+      name: "Bonnie L Becker"
+      person_id: "12426"
+  orchestra:
+    - instrument: "Jelly's Red Hot Peppers - Banjo"
+      performer: "Steve Bargonetti"
+      person_id: "101475"
+      chair: null
+    - instrument: "Jelly's Red Hot Peppers - Bass"
+      performer: "Benjamin Franklin Brown"
+      person_id: "9396"
+      chair: null
+    - instrument: "Jelly's Red Hot Peppers - Clarinet"
+      performer: "Bill Easley"
+      person_id: "pbp-billeasley"
+      chair: null
+    - instrument: "Jelly's Red Hot Peppers - Drums"
+      performer: "Brian Grice"
+      person_id: "12861"
+      chair: null
+    - instrument: "Jelly's Red Hot Peppers - Trombone"
+      performer: "Britt Woodman"
+      person_id: "13019"
+      chair: null
+    - instrument: "Jelly's Red Hot Peppers - Trumpet"
+      performer: "Virgil Jones"
+      person_id: "pbp-virgiljones"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Steven Cates"
+      person_id: "pbp-stevencates"
+      character: "Ancestor; Buddy Bolden"
+    - role: "Replacement Performer"
+      name: "Rosa Curry"
+      person_id: "95904"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1992-04-05"
@@ -909,12 +1243,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -951,7 +1282,8 @@ Jelly's Last Jam is a musical with a book by George C. Wolfe, lyrics by Susan Bi
 | Field | Value |
 | --- | --- |
 | Opened | 1992-04-26 |
-| Previewed from | — |
+| Previewed from | 1992-04-01 |
+| Previews | unknown |
 | Closed | 1993-09-05 |
 | Performances | 569 |
 | Intermissions | 1 |
@@ -967,12 +1299,20 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Honey | Stephanie Pope |
 | A Honey | Mamie Duncan Gibbs |
+| A Honey | Allison Williams |
 | A Melrose Brother | Bill Brassea |
 | A Melrose Brother | Don Johanson |
+| A Melrose Brother | Gordon Joseph Weiss |
+| A Sister; One of "The Crowd" | Victoria Gabrielle Platt |
+| A Sister; One of "The Crowd" | Sherry Boone |
 | Ancestor | Adrian Bailey |
 | Ancestor | Melissa Haizlip |
 | Ancestor | Ralph Deaton |
+| Ancestor; One of "The Crowd" | Adrian Bailey |
+| Ancestor; One of "The Crowd" | Melissa Haizlip |
+| Ancestor; One of "The Crowd" | Ralph Deaton |
 | Anita | Tonya Pinkins |
 | Buddy Bolden | Ruben Santiago Hudson |
 | Chimney Man | Keith David |
@@ -982,20 +1322,32 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Gordon Joseph Weiss |
 | Ensemble/Other Roles | Ann Duquesnay |
 | Ensemble/Other Roles | Michelle M Robinson |
+| Foot-in-Yo-Ass Sam; One of "The Crowd" | Ken Ard |
 | Gran Mimi | Claire Bathé |
+| Gran Mimi; Ancestor | Ann Duquesnay |
+| Jack the Bear; One of "The Crowd" | Stanley Wayne Mathis |
 | Jelly Roll Morton | Gregory Hines |
 | Jelly Roll Morton | Lawrence Hamilton |
 | Miss Mamie | Mary Bond Davis |
+| Miss Mamie; Ancestor; One of "The Crowd" | Mary Bond Davis |
 | One of "The Crowd" | Stanley Wayne Mathis |
 | One of "The Crowd" | Ted L Levy |
 | One of "The Crowd" | Victoria Gabrielle Platt |
 | One of "The Crowd" | Brenda Braxton |
+| One of "The Crowd" | Cee Cee Harshaw |
 | One of "The Crowd" | Ken Ard |
+| One of "The Crowd" | Michelle M Robinson |
 | One of "The Crowd" | Sherry D Boone |
+| One of "The Crowd"; Three Finger Jake | Gil Pritchett III |
+| One of "The Crowd"; Too-Tight Nora | Brenda Braxton |
 | Performer | Janice Lorraine Holt |
 | Performer | Ken Roberson |
 | Performer | La Rose Saxon |
 | Three Finger Jake | Gil Pritchett III |
+| Unnamed role | Brian Stokes Mitchell |
+| Unnamed role | Ken Ard |
+| Unnamed role | Phylicia Rashad |
+| Unnamed role | Ben Vereen |
 | Young Jelly | Jimmy W Tate |
 | Young Jelly | Savion Glover |
 
@@ -1003,12 +1355,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Honey | Melissa Haizlip | Understudy/Swing |
+| A Melrose Brother | Bill Brassea | Understudy/Swing |
+| Anita | Stephanie Pope | Understudy/Swing |
+| Buddy Bolden | Adrian Bailey | Understudy/Swing |
+| Chimney Man | Ken Ard | Understudy/Swing |
+| Gran Mimi; Miss Mamie | Clare Bathé | Understudy/Swing |
+| Jack the Bear | Ralph Deaton | Understudy/Swing |
+| Jelly Roll Morton | Lawrence Hamilton | Understudy/Swing |
+| Swing | Janice Lorraine Holt | Understudy/Swing |
+| Swing | Ken Roberson | Understudy/Swing |
+| Swing | La Rose Saxon | Understudy/Swing |
+| Young Jelly | Jimmy Tate | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ancestor; Buddy Bolden | Steven Cates | Replacement Performer |
+| Swing | Rosa Curry | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Daryl Waters |
+| Conductor | Linda Twine |
+| Music Orchestrator | Luther Henderson |
+| Musical Director | Linda Twine |
+| Musical Supervisor | Luther Henderson |
 | associate conductor | Daryl M Waters |
 | composer | Jelly Roll Morton |
 | composer (additional) | Luther Henderson |
@@ -1019,6 +1396,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Hope Clarke |
+| Director | George C Wolfe |
+| Tap Choreography | Gregory Hines, Ted L Levy |
 | choreographer | Hope Clarke |
 | choreographer (tap choreography) | Ted L Levy |
 | director | George C Wolfe |
@@ -1027,6 +1407,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Susan A White |
+| Costume Design | Toni Leslie James |
+| Hair Design | Jeffrey Frank |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Robin Wagner |
+| Sound Design | Otts Munderloh |
 | assistant lighting designer | Susan A White |
 | costume designer | Toni Leslie James |
 | hair designer | Jeffrey Frank |
@@ -1040,6 +1426,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Dentsu Inc., New York, Marilyn Hall, Peggy Hill |
+| Casting | Hughes / Moss Casting, Stanley Soble |
+| Company Manager | Susan Gustafson |
+| Executive Producer | David, Strong, Warner, Inc. |
+| Marketing | Caroline Jones Advertising, Inc. |
+| Original Producer | Center Theatre Group |
+| Press Associate | Carol R Fineman |
+| Press Representative | Richard Kornberg &amp; Associates |
+| Producer | Margo Lion, Pamela Koslow |
 | advertising | Inc. Serino Coyne |
 | associate producer | Peggy Hill Rosenkranz |
 | casting | Stanley Soble |
@@ -1056,17 +1452,36 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Arturo E Porazzi, Bernita Robinson, Bonnie L Becker |
 | production stage manager | Arturo E Porazzi |
 | stage manager | Bernita Robinson |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Jelly's Red Hot Peppers - Banjo | Steve Bargonetti |
+| Jelly's Red Hot Peppers - Bass | Benjamin Franklin Brown |
+| Jelly's Red Hot Peppers - Clarinet | Bill Easley |
+| Jelly's Red Hot Peppers - Drums | Brian Grice |
+| Jelly's Red Hot Peppers - Trombone | Britt Woodman |
+| Jelly's Red Hot Peppers - Trumpet | Virgil Jones |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Music | Luther Henderson |
+| Book | George C Wolfe |
+| Dance Captain | Ken Roberson |
+| Lyrics | Susan Birkenhead |
+| Mask Design | Barbara Pollitt |
+| Music | Jelly Roll Morton |
+| Music Adapation | Luther Henderson |
+| Musical Coordinator | John Miller |
+| Produced in Association with | 126 Second Avenue Corporation, Hal Luftig, Herb Alpert, Jujamcyn Theaters, PolyGram Diversified Entertainment, Rodger Hess, TV Asahi |
+| Puppet Design | Barbara Pollitt |
+| Technical Supervisor | Francis A Hauser |
 | bookwriter | George C Wolfe |
 | dance captain | Ken Roberson |
 | music adaptation | Luther Henderson |
@@ -1122,13 +1537,9 @@ Forced to go on the road, Morton becomes a prominent composer and musician, and 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

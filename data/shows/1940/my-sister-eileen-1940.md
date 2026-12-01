@@ -205,6 +205,139 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Sheila Trent"
+      person_id: "99656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Victor Finney"
+      person_id: "107156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tony Bickley"
+      person_id: "105845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joe Bush"
+      person_id: "56257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jerome Thor"
+      person_id: "54856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peggy Knudsen"
+      person_id: "pbp-peggyknudsen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joseph Buloff"
+      person_id: "59447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Herbert Rissman"
+      person_id: "46701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ethel Wilson"
+      person_id: "32236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Thomas Hume"
+      person_id: "104543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roy Roberts"
+      person_id: "96616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Baker"
+      performer: "William Post"
+      person_id: "111328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ted Newton"
+      person_id: "103257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Henry Jones"
+      person_id: "46209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Max Showalter"
+      person_id: "77410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Street Arab"
+      performer: "Eric Roberts"
+      person_id: "31236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Porter Jr."
+      person_id: "pbp-paulporterjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Macomber"
+      person_id: "pbp-davidmacomber"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Priscilla Newton"
+      person_id: "90433"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,6 +346,14 @@ people:
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Staging of Dance Sequences"
+      name: "Paul Seymour"
+      person_id: "87978"
     - department: "design"
       role: "lighting designer"
       name: "Al Alloy"
@@ -221,8 +362,19 @@ people:
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Albert Alloy"
+      person_id: "1997"
   producers:
     - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
   crew:
@@ -233,6 +385,15 @@ people:
       name: "Franklin Heller"
       person_id: "36174"
     - role: "assistant stage manager"
+      name: "Kurt Steinbart"
+      person_id: "64237"
+    - role: "Stage Manager"
+      name: "Franklin Heller"
+      person_id: "36174"
+    - role: "Stage Manager"
+      name: "Jack Charash"
+      person_id: "50134"
+    - role: "Assistant Stage Manager"
       name: "Kurt Steinbart"
       person_id: "64237"
   orchestra: []
@@ -309,6 +470,7 @@ The original cast included Shirley Booth as Ruth Sherwood, Jo Ann Sayers as Eile
 | --- | --- |
 | Opened | 1940-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-01-16 |
 | Performances | 864 |
 | Intermissions | 0 |
@@ -325,6 +487,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Prospective Tenant | Eda Heinemann |
+| A Street Arab | Eric Roberts |
 | A Street Arab | Eric Roberts |
 | Another Street Arab | Robert White |
 | Captain Fletcher | Charles Martin |
@@ -343,10 +506,28 @@ No pre-Broadway engagement recorded.
 | Lonigan | Tom Dillon |
 | Mr. Appolpolous | Morris Carnovsky |
 | Mrs. Wade | Helen Ray |
+| Robert Baker | William Post |
 | Robert Baker | William Post Jr. |
 | Ruth Sherwood | Shirley Booth |
 | The Consul | Joseph Kallini |
 | The Wreck | Gordon Jones |
+| Unnamed role | Ted Newton |
+| Unnamed role | Thomas Hume |
+| Unnamed role | Tony Bickley |
+| Unnamed role | Victor Finney |
+| Unnamed role | Ethel Wilson |
+| Unnamed role | Henry Jones |
+| Unnamed role | Herbert Rissman |
+| Unnamed role | Jerome Thor |
+| Unnamed role | Joe Bush |
+| Unnamed role | Joseph Buloff |
+| Unnamed role | Max Showalter |
+| Unnamed role | Priscilla Newton |
+| Unnamed role | Roy Roberts |
+| Unnamed role | Sheila Trent |
+| Unnamed role | David Macomber |
+| Unnamed role | Paul Porter Jr. |
+| Unnamed role | Peggy Knudsen |
 | Violet Shelton | Effie Afton |
 | Walter Sherwood | Donald Foster |
 
@@ -356,6 +537,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -364,12 +549,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
+| Staging of Dance Sequences | Paul Seymour |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Albert Alloy |
+| Scenic Design | Donald Oenslager |
 | lighting designer | Al Alloy |
 | scenic designer | Donald Oenslager |
 
@@ -377,6 +566,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Kevin Gray |
+| Casting | Myra Hampton Streger |
+| Company Manager | Albert A Cohen |
+| General Manager | Ben A Boyar |
+| Press Representative | Jack Charash, Nat N Dorfman |
+| Producer | Max Gordon |
 | advertising | Kevin Gray |
 | associate press representative | Jack Charash |
 | casting | Myra Hampton Streger |
@@ -389,6 +584,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kurt Steinbart |
+| Stage Manager | Franklin Heller, Jack Charash |
 | assistant stage manager | Kurt Steinbart |
 | general stage manager | Franklin Heller |
 | stage manager | David Pardoll |
@@ -401,6 +598,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Ruth McKenney |
+| Writer | Jerome Chodorov, Joseph A Fields |
 | playwright | Joseph A Fields |
 
 ## Box Office

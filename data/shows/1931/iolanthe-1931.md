@@ -8,11 +8,11 @@ aliases:
 show_type: "opera"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-07-13"
-  closing: null
+  closing: "1932-01-09"
 counts:
   previews: null
   performances: 24
@@ -23,7 +23,7 @@ venues:
     - name: "Erlanger's Theatre"
       city: "New York"
       start: "1931-07-13"
-      end: null
+      end: "1932-01-09"
       note: null
   pre_broadway:
     flagged: false
@@ -332,12 +332,65 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fleta; Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Eleanor Gilmore"
+      person_id: "29053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Strephon"
+      performer: "Joseph Macauley"
+      person_id: "59802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leila; Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Gertrude Waldon"
+      person_id: "40387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Willis"
+      performer: "Herbert Waterous"
+      person_id: "82734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Charlotte LaRose"
+      person_id: "17334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Bernard J. Lane"
+      person_id: "pbp-bernardjlane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Rosalind Shaw"
+      person_id: "95991"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Louis Kroll"
+      person_id: "69156"
+    - department: "music"
+      role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
     - department: "direction"
@@ -348,14 +401,29 @@ people:
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
     - department: "design"
       role: "scenic designer"
       name: "Thompson"
       person_id: "112104"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
+    - department: "design"
+      role: "Costume Design"
+      name: "Eaves Costume Company"
+      person_id: "26502"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Civic Light Opera Company"
+      person_id: "pbp-theciviclightoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -392,7 +460,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -422,12 +489,13 @@ sources:
 | --- | --- |
 | Opened | 1931-07-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-01-09 |
 | Performances | 24 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Erlanger's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -441,6 +509,7 @@ No pre-Broadway engagement recorded.
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Adele Story |
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Carroll Godwin |
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Charlotte La Rose |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Charlotte LaRose |
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Edith Artley |
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Edward Taylor |
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Eleanor Gilmore |
@@ -469,16 +538,22 @@ No pre-Broadway engagement recorded.
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Patrick Quinton |
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Ramon Recalde |
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Rosa Rubenstein |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Rosalind Shaw |
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Rosalyn Shaw |
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Bernard Lane |
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Bert Melrose |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Bernard J. Lane |
 | Earl of Mountararat | Frederick Persson |
+| Fleta; Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Eleanor Gilmore |
 | Iolanthe | Dean Dickens |
+| Leila; Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Gertrude Waldon |
 | Lord Tolloler | Howard Marsh |
 | Phyllis | Vivian Hart |
 | Private Willis | Herbert Waterous |
+| Private Willis | Herbert Waterous |
 | Queen of the Fairies | Vera Ross |
 | Strephon | Joseph Macaulay |
+| Strephon | Joseph Macauley |
 | The Lord Chancellor | Frank Moulan |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -487,16 +562,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Kroll |
 | musical director | Louis Kroll |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | art director | John C Baatz |
 | director (staging) | Milton Aborn |
 
@@ -504,12 +585,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Eaves Costume Company |
+| Scenic Design | Woodman Thompson |
 | scenic designer | Thompson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Civic Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -524,6 +608,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Art Direction | John C Baatz |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
@@ -545,7 +632,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

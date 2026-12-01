@@ -7,13 +7,13 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-11-24"
   opening: "1987-12-01"
-  closing: null
+  closing: "1988-03-20"
 counts:
-  previews: null
+  previews: 8
   performances: 122
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1987-12-01"
-      end: null
+      end: "1988-03-20"
       note: null
   pre_broadway:
     flagged: false
@@ -37,12 +37,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Penn"
+      person_id: "pbp-penn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Raymond Joseph Teller"
+      person_id: "pbp-raymondjosephteller"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Art Wolff"
+      person_id: "6801"
+    - department: "direction"
+      role: "Director"
       name: "Art Wolff"
       person_id: "6801"
     - department: "design"
@@ -65,12 +83,44 @@ people:
       role: "sound designer"
       name: "Stewart Werner"
       person_id: "101766"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Design"
+      name: "Chuck London Media"
+      person_id: "pbp-chucklondonmedia"
+    - department: "design"
+      role: "Sound Design"
+      name: "Stewart Werner"
+      person_id: "101766"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Mike Baldassari"
+      person_id: "79566"
   producers:
     - role: "producer"
       name: "Thomas Viertel"
       person_id: "104792"
+    - role: "Producer"
+      name: "Richard Frankel"
+      person_id: "pbp-richardfrankel"
+    - role: "Producer"
+      name: "Tom Viertel"
+      person_id: "105659"
+    - role: "Producer"
+      name: "Steven Baruch"
+      person_id: "pbp-stevenbaruch"
   crew:
     - role: "production manager"
+      name: "Cathy B Blaser"
+      person_id: "15512"
+    - role: "Production Manager"
       name: "Cathy B Blaser"
       person_id: "15512"
   orchestra: []
@@ -182,8 +232,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -212,13 +260,14 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1987-12-01 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1987-11-24 |
+| Previews | 8 |
+| Closed | 1988-03-20 |
 | Performances | 122 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -229,12 +278,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Penn |
+| Performer | Raymond Joseph Teller |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -244,12 +299,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Art Wolff |
 | director | Art Wolff |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Mike Baldassari |
+| Lighting Design | Dennis Parichy |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Chuck London Media, Stewart Werner |
 | assistant lighting designer | Michael Baldassari |
 | lighting designer | Dennis Parichy |
 | logo designer | Bill Shortridge |
@@ -260,6 +320,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Attisano Levine, Inc. |
+| Company Manager | Daniel F Kearns |
+| General Manager | Richard Frankel Productions |
+| General Press Representative | Cindy Valk |
+| Producer | Richard Frankel, Steven Baruch, Tom Viertel |
 | advertising | Inc. Attisano Levine |
 | company manager | Daniel Kearns |
 | general manager | Richard Frankel Productions |
@@ -270,6 +335,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Cathy B Blaser |
 | production manager | Cathy B Blaser |
 
 ## Orchestra
@@ -280,6 +346,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featured Songs | Yma Sumac |
+| MOFO's Psychic Slides | Emmett Martin |
+| Photographer | Gerry Goodstein |
+| Sound Consultant | Kramer |
+| Writer | Penn &amp; Teller |
 | playwright | Penn  Teller |
 | production photographer | Gerry Goodstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -315,8 +386,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

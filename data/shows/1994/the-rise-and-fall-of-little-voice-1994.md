@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-04-15"
   opening: "1994-05-01"
   closing: "1994-05-08"
 counts:
-  previews: null
+  previews: 19
   performances: 9
   intermissions: 0
 runtime_minutes: null
@@ -107,7 +107,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mr. Boo; Phone Man"
+      performer: "John Christopher Jones"
+      person_id: "57120"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mari Hoff; Sadie"
+      performer: "Mary Margaret Barry"
+      person_id: "76057"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Voice"
+      performer: "Marci Kipnis"
+      person_id: "72141"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Voice"
+      performer: "Fleur Phillips"
+      person_id: "33810"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Boo; Phone Man; Ray Say"
+      performer: "Martin Rayner"
+      person_id: "75340"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy"
+      performer: "Matthew Ross"
+      person_id: "76762"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -115,10 +152,22 @@ people:
       role: "musical director"
       name: "June Shellene"
       person_id: "61503"
+    - department: "music"
+      role: "Musical Director"
+      name: "June Shellene"
+      person_id: "61503"
     - department: "direction"
       role: "director"
       name: "Simon Curtis"
       person_id: "100277"
+    - department: "direction"
+      role: "Director"
+      name: "Simon Curtis"
+      person_id: "100277"
+    - department: "direction"
+      role: "New York Casting Director"
+      name: "Jay Binder"
+      person_id: "53242"
     - department: "design"
       role: "costume designer"
       name: "Allison Reeds"
@@ -139,6 +188,22 @@ people:
       role: "scenic designer"
       name: "Thomas Lynch"
       person_id: "104615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Design"
+      name: "Allison Reeds"
+      person_id: "3879"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "Sound Design"
+      name: "Rob Milburn"
+      person_id: "93612"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -152,6 +217,51 @@ people:
     - role: "producer (in association with)"
       name: "Matt Garfield"
       person_id: "76581"
+    - role: "Producer"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Charlene Nederlander"
+      person_id: "pbp-charlenenederlander"
+    - role: "Producer"
+      name: "Peggy Hill"
+      person_id: "pbp-peggyhill"
+    - role: "Producer"
+      name: "Dennis Grimaldi"
+      person_id: "23037"
+    - role: "Producer"
+      name: "PACE Theatrical Group, Inc."
+      person_id: "pbp-pacetheatricalgroupinc"
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Michael Codron"
+      person_id: "78543"
+    - role: "Original Producer in London"
+      name: "Michael Codron"
+      person_id: "78543"
+    - role: "Associate Producer"
+      name: "Fox Theatricals"
+      person_id: "34476"
+    - role: "Associate Producer"
+      name: "Michael Leavitt"
+      person_id: "pbp-michaelleavitt"
+    - role: "Associate Producer"
+      name: "Libby Adler Mages"
+      person_id: "67139"
+    - role: "Associate Producer"
+      name: "Nick Scandalios"
+      person_id: "84711"
   crew:
     - role: "stage manager"
       name: "Alden Vasquez"
@@ -159,6 +269,12 @@ people:
     - role: "production stage manager"
       name: "Malcolm Ewen"
       person_id: "71758"
+    - role: "Production Stage Manager"
+      name: "Malcolm Ewen"
+      person_id: "71758"
+    - role: "Stage Manager"
+      name: "Alden Vasquez"
+      person_id: "2363"
   orchestra: []
   replacements: []
 box_office:
@@ -209,11 +325,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -250,7 +363,8 @@ The Rise and Fall of Little Voice is a 1992 play written by English dramatist Ji
 | Field | Value |
 | --- | --- |
 | Opened | 1994-05-01 |
-| Previewed from | — |
+| Previewed from | 1994-04-15 |
+| Previews | 19 |
 | Closed | 1994-05-08 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -272,6 +386,7 @@ No pre-Broadway engagement recorded.
 | Little Voice | Hynden Walch |
 | Little Voice | Marci Kipnis |
 | Mari Hoff | Rondi Reed |
+| Mr. Boo; Phone Man | John Christopher Jones |
 | Phone Man | John Christopher Jones |
 | Ray Say | George Innes |
 | Ray Say | Martin Rayner |
@@ -282,24 +397,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy | Matthew Ross | Understudy/Swing |
+| Little Voice | Fleur Phillips | Understudy/Swing |
+| Little Voice | Marci Kipnis | Understudy/Swing |
+| Mari Hoff; Sadie | Mary Margaret Barry | Understudy/Swing |
+| Mr. Boo; Phone Man; Ray Say | Martin Rayner | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | June Shellene |
 | musical director | June Shellene |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Simon Curtis |
+| New York Casting Director | Jay Binder |
 | director | Simon Curtis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Allison Reeds |
+| Lighting Design | Kevin Rigdon |
+| Scenic Design | Thomas Lynch |
+| Sound Design | Rob Milburn |
 | costume designer | Allison Reeds |
 | lighting designer | Kevin Rigdon |
 | scenic designer | Thomas Lynch |
@@ -310,6 +442,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Fox Theatricals, Libby Adler Mages, Michael Leavitt, Nick Scandalios |
+| Company Manager | Dana Sherman |
+| General Manager | Leonard Soloway |
+| Original Producer in London | Michael Codron |
+| Press Representative | Shirley+Herz+Associates |
+| Producer | Charlene Nederlander, Dennis Grimaldi, James L Nederlander, James M Nederlander, Jon B Platt, Kevin McCollum, Leonard Soloway, Michael Codron, PACE Theatrical Group, Inc., Peggy Hill |
 | advertising | Inc. Serino Coyne |
 | associate producer | Fox Theatricals |
 | company manager | Dana Sherman |
@@ -322,6 +461,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Malcolm Ewen |
+| Stage Manager | Alden Vasquez |
 | production stage manager | Malcolm Ewen |
 | stage manager | Alden Vasquez |
 
@@ -333,6 +474,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Action Sequences | BH Barry |
+| Dialect Coach | Gillian Lane Plescia |
+| Originally produced in the United States | Steppenwolf Theatre Company |
+| Produced in association with | Matt Garfield |
+| Special Effects | Gregory Meeh |
+| Technical Supervisor | Arthur P Siccardi |
+| Writer | Jim Cartwright |
 | dialect coach | Gillian Lane Plescia |
 | playwright | Jim Cartwright |
 | technical supervisor | Arthur Siccardi |
@@ -369,15 +517,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

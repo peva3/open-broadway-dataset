@@ -73,8 +73,20 @@ people:
       role: "director (staging)"
       name: "Gregory Ratoff"
       person_id: "42002"
+    - department: "direction"
+      role: "Staging"
+      name: "Gregory Ratoff"
+      person_id: "42002"
     - department: "design"
       role: "scenic designer"
+      name: "William Molyneux"
+      person_id: "111193"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Molyneux"
+      person_id: "111193"
+    - department: "design"
+      role: "Costume Design"
       name: "William Molyneux"
       person_id: "111193"
   producers:
@@ -84,8 +96,14 @@ people:
     - role: "producer"
       name: "Gordon W Pollock"
       person_id: "41364"
+    - role: "Producer"
+      name: "Gordon W Pollock"
+      person_id: "41364"
   crew:
     - role: "stage manager"
+      name: "Richard B Shull"
+      person_id: "92483"
+    - role: "Stage Manager"
       name: "Richard B Shull"
       person_id: "92483"
   orchestra: []
@@ -160,6 +178,7 @@ The play was Jerrold's first …
 | --- | --- |
 | Opened | 1954-12-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-12-25 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -187,6 +206,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -195,18 +218,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gregory Ratoff |
 | director (staging) | Gregory Ratoff |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Molyneux |
+| Scenic Design | William Molyneux |
 | scenic designer | William Molyneux |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Gordon W Pollock |
 | producer | Gordon W Pollock |
 | producer (in association with) | Everett Hart |
 
@@ -214,6 +241,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Richard B Shull |
 | stage manager | Richard B Shull |
 
 ## Orchestra
@@ -224,6 +252,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | Everett Hart, James Goodman |
+| Writer | A B Sheffrin |
 | playwright | A B Sheffrin |
 
 ## Box Office

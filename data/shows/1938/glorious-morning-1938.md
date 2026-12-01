@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-11-26"
-  closing: null
+  closing: "1938-12-03"
 counts:
   previews: null
   performances: 9
@@ -22,7 +22,7 @@ venues:
     - name: "Mansfield Theatre"
       city: "New York"
       start: "1938-11-26"
-      end: null
+      end: "1938-12-03"
       note: null
   pre_broadway:
     flagged: false
@@ -157,14 +157,25 @@ people:
       role: "director (staging)"
       name: "Oscar Hammerstein II"
       person_id: "86224"
+    - department: "direction"
+      role: "Staging"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "design"
       role: "scenic designer"
       name: "John Koenig"
       person_id: "57901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Koenig"
+      person_id: "90520"
   producers:
     - role: "producer (in association with)"
       name: "Michael Hillman"
       person_id: "78765"
+    - role: "Producer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
   crew: []
   orchestra: []
   replacements: []
@@ -201,7 +212,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -231,12 +241,13 @@ sources:
 | --- | --- |
 | Opened | 1938-11-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-12-03 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -270,6 +281,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -278,18 +293,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Oscar Hammerstein II |
 | director (staging) | Oscar Hammerstein II |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Koenig |
 | scenic designer | John Koenig |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Oscar Hammerstein II |
 | producer (in association with) | Michael Hillman |
 
 ## Stage Crew
@@ -304,6 +322,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Michael Hillman |
+| Writer | Norman MacOwan |
 | playwright | Norman MacOwan |
 
 ## Box Office
@@ -324,7 +344,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-11-11"
   opening: "1971-11-16"
   closing: "1972-02-26"
 counts:
-  previews: null
+  previews: 4
   performances: 120
   intermissions: 0
 runtime_minutes: null
@@ -51,12 +51,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Deeley"
+      performer: "Robert Shaw"
+      person_id: "94803"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Peter Hall"
+      person_id: "89204"
+    - department: "direction"
+      role: "Director"
       name: "Peter Hall"
       person_id: "89204"
     - department: "design"
@@ -67,6 +78,18 @@ people:
       role: "scenic designer"
       name: "John Bury"
       person_id: "57003"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Costume Design"
+      name: "Beatrice Dawson"
+      person_id: "8770"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -77,11 +100,26 @@ people:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Co - Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Co - Producer"
+      name: "Robert W Dowling"
+      person_id: "94942"
   crew:
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
     - role: "stage manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
   orchestra: []
@@ -193,7 +231,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -231,7 +268,8 @@ Peter Hall also directed the Broadway première, which opened at the Billy Rose 
 | Field | Value |
 | --- | --- |
 | Opened | 1971-11-16 |
-| Previewed from | — |
+| Previewed from | 1971-11-11 |
+| Previews | 4 |
 | Closed | 1972-02-26 |
 | Performances | 120 |
 | Intermissions | 0 |
@@ -248,6 +286,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anna | Rosemary Harris |
+| Deeley | Robert Shaw |
 | Deeley | "ii" Robert Shaw |
 | Kate | Mary Ure |
 
@@ -257,6 +296,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -265,12 +308,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Hall |
 | director | Peter Hall |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Beatrice Dawson |
+| Lighting Design | John Bury |
+| Scenic Design | John Bury |
 | costume designer | Beatrice Dawson |
 | scenic designer | John Bury |
 
@@ -278,6 +325,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Co - Producer | Robert W Dowling, Robert Whitehead |
+| Press Representative | Patricia Krawitz, Seymour Krawitz |
+| Producer | Roger L Stevens |
 | press representative | Patricia Krawitz |
 | producer | Roger L Stevens |
 | producer (co-producer) | Robert Whitehead |
@@ -287,6 +337,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frederic de Wilde |
+| Stage Manager | Wayne Carson |
 | production stage manager | Frederic de Wilde |
 | stage manager | Wayne Carson |
 
@@ -298,6 +350,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | The Royal Shakespeare Company |
+| Writer | Harold Pinter |
 | playwright | Harold Pinter |
 
 ## Box Office
@@ -331,7 +385,6 @@ Kate returns in her bathrobe, and the two compete for her attention, while she c
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

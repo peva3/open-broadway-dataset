@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1945-10-06"
-  closing: null
+  closing: "1946-01-12"
 counts:
   previews: null
   performances: 113
@@ -22,7 +22,7 @@ venues:
     - name: "Alvin Theatre"
       city: "New York"
       start: "1945-10-06"
-      end: null
+      end: "1946-01-12"
       note: null
   pre_broadway:
     flagged: false
@@ -450,6 +450,118 @@ people:
       start: null
       end: null
       note: null
+    - character: "Male Singer; Peniatowski"
+      performer: "Lewis Appleton"
+      person_id: "66988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Dancer; The Ballerina"
+      performer: "Virginia Barnes"
+      person_id: "107787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butcher; Male Singer"
+      performer: "Larry Beck"
+      person_id: "64644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blacksmith; Count Gronski; Male Singer; Private Motherwell"
+      performer: "Martin Cooke"
+      person_id: "75235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Singer; Princess Lydia"
+      performer: "Ann Dennis"
+      person_id: "5244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Casimir Zaleski; General Washington"
+      performer: "Josef Draper"
+      person_id: "59342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Singer; Potocki"
+      performer: "Gary Green"
+      person_id: "37704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Dancer; The Ballerina"
+      performer: "Jean Harris"
+      person_id: "53584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Dancer; The Highwayman"
+      performer: "Sergei Ismaeloff"
+      person_id: "99299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Singer; Private Tompkins"
+      performer: "Sidney Lawson"
+      person_id: "100121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Singer; Private Skinner"
+      performer: "Arthur Lincoln"
+      person_id: "7148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Dancer; The Ballerina"
+      performer: "Dorothy Love"
+      person_id: "25243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Singer; Priest"
+      performer: "Larry O'Dell"
+      person_id: "64764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Dancer; The Princess"
+      performer: "Ruth Riekman"
+      person_id: "97383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Adams; Male Singer"
+      performer: "John Schmidt"
+      person_id: "58518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kollontaj; Male Singer"
+      performer: "Andrew Thurston"
+      person_id: "4807"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -470,6 +582,18 @@ people:
       role: "lyricist"
       name: "John La Touche"
       person_id: "57937"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ignace Strasfogel"
+      person_id: "48097"
+    - department: "music"
+      role: "Choral Director"
+      name: "Irving Landau"
+      person_id: "48774"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "choreographer"
       name: "David Lichine"
@@ -478,12 +602,28 @@ people:
       role: "director"
       name: "Stella Adler"
       person_id: "101030"
+    - department: "direction"
+      role: "Director"
+      name: "Stella Adler"
+      person_id: "101030"
+    - department: "direction"
+      role: "Choreographer"
+      name: "David Lichine"
+      person_id: "21990"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
     - department: "design"
       role: "costume designer"
+      name: "Mary Grant"
+      person_id: "75818"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
       name: "Mary Grant"
       person_id: "75818"
   producers:
@@ -493,11 +633,20 @@ people:
     - role: "producer"
       name: "W Horace Schmidlapp"
       person_id: "108480"
+    - role: "Producer"
+      name: "W Horace Schmidlapp"
+      person_id: "108480"
   crew:
     - role: "stage manager"
       name: "Frank Hall"
       person_id: "35527"
     - role: "assistant stage manager"
+      name: "Mildred Sherman"
+      person_id: "79879"
+    - role: "Stage Manager"
+      name: "Frank Hall"
+      person_id: "35527"
+    - role: "Assistant Stage Manager"
       name: "Mildred Sherman"
       person_id: "79879"
   orchestra: []
@@ -535,7 +684,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -564,12 +712,13 @@ sources:
 | --- | --- |
 | Opened | 1945-10-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1946-01-12 |
 | Performances | 113 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Alvin Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -580,8 +729,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Blacksmith | Martin Cooke |
+| Blacksmith; Count Gronski; Male Singer; Private Motherwell | Martin Cooke |
+| Butcher; Male Singer | Larry Beck |
 | Captain Adams | John Schmidt |
+| Captain Adams; Male Singer | John Schmidt |
 | Colonel Hale | Martin Lewis |
+| Count Casimir Zaleski; General Washington | Josef Draper |
 | Countess Ludwika Zaleski | Rose Inghram |
 | Female Dancer | Bettye Durrence |
 | Female Dancer | Dorothy Love |
@@ -594,6 +747,10 @@ No pre-Broadway engagement recorded.
 | Female Dancer | Pamela Kastner |
 | Female Dancer | Ruth Riekman |
 | Female Dancer | Ruthanna Mitchell |
+| Female Dancer; The Ballerina | Virginia Barnes |
+| Female Dancer; The Ballerina | Dorothy Love |
+| Female Dancer; The Ballerina | Jean Harris |
+| Female Dancer; The Princess | Ruth Riekman |
 | Female Singer | Eileen Ayers |
 | Female Singer | Ann Dennis |
 | Female Singer | Jean Cumming |
@@ -603,11 +760,13 @@ No pre-Broadway engagement recorded.
 | Female Singer | Mary McQuade |
 | Female Singer | Mary Woodley |
 | Female Singer | Barbara Barlow |
+| Female Singer; Princess Lydia | Ann Dennis |
 | General Boris Volfoff | Harry Bannister |
 | General Thaddeus Kosciusko | Jan Kiepura |
 | General Washington | Josef Draper |
 | King Stanislaus Augustus | James MacColl |
 | Kollontaj | Andrew Thurston |
+| Kollontaj; Male Singer | Andrew Thurston |
 | Male Dancer | Tangi Nicelli |
 | Male Dancer | Victor Duntiery |
 | Male Dancer | Brooks Jackson |
@@ -616,6 +775,7 @@ No pre-Broadway engagement recorded.
 | Male Dancer | Martin Schneider |
 | Male Dancer | Sergei Ismaeloff |
 | Male Dancer | Shaun O'Brien |
+| Male Dancer; The Highwayman | Sergei Ismaeloff |
 | Male Singer | Allen Bindler |
 | Male Singer | Larry Beck |
 | Male Singer | Arthur Lincoln |
@@ -624,6 +784,11 @@ No pre-Broadway engagement recorded.
 | Male Singer | Oliver Boersma |
 | Male Singer | Otto Simanek |
 | Male Singer | Raynor Howell |
+| Male Singer; Peniatowski | Lewis Appleton |
+| Male Singer; Potocki | Gary Green |
+| Male Singer; Priest | Larry O'Dell |
+| Male Singer; Private Skinner | Arthur Lincoln |
+| Male Singer; Private Tompkins | Sidney Lawson |
 | Marisha | Marta Eggerth |
 | Peniatowski | Lewis Appleton |
 | Pianist | Sidney Foster |
@@ -646,10 +811,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Irving Landau |
+| Music Orchestrator | Don Walker |
+| Musical Director | Ignace Strasfogel |
 | choral director | Irving Landau |
 | lyricist | John La Touche |
 | musical director | Ignace Strasfogel |
@@ -659,6 +831,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | David Lichine |
+| Director | Stella Adler |
 | choreographer | David Lichine |
 | director | Stella Adler |
 
@@ -666,6 +840,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mary Grant |
+| Scenic Design | Howard Bay |
 | costume designer | Mary Grant |
 | scenic designer | Howard Bay |
 
@@ -673,6 +849,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Rube Bernstein |
+| Press Representative | Karl N Bernstein, Martha Dreiblatt |
+| Producer | W Horace Schmidlapp |
 | general manager | Rube Bernstein |
 | press representative | Martha Dreiblatt |
 | producer | W Horace Schmidlapp |
@@ -682,6 +861,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Mildred Sherman |
+| Stage Manager | Frank Hall |
 | assistant stage manager | Mildred Sherman |
 | stage manager | Frank Hall |
 
@@ -693,6 +874,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptations and Original Numbers | Bronislaw Kaper |
+| Book | Anthony Veiller, Gottfried Reinhardt |
+| Lyrics | John Latouche |
+| Music | Frédéric Chopin |
+| Produced In Association with | Harry Bloomfield |
+| Source Material (from the music) | Frédéric Chopin |
 | source material (based on music) | Frédéric Chopin |
 
 ## Box Office
@@ -713,7 +900,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1985-12-20"
       end: "1986-01-04"
@@ -52,18 +52,32 @@ people:
       role: "musical director"
       name: "Bob Stein"
       person_id: "12158"
+    - department: "music"
+      role: "Musical Director"
+      name: "Bob Stein"
+      person_id: "12158"
     - department: "direction"
       role: "artistic director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Artistic Director"
       name: "Theodore Mann"
       person_id: "104166"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
+    - role: "Production Stage Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
   orchestra: []
   replacements: []
 box_office:
@@ -119,7 +133,7 @@ sources:
 
 # The Robert Klein Show!
 
-*Original special · opened 20 December 1985 at the Circle in the Square (Broadway), New York*
+*Original special · opened 20 December 1985 at the Circle in the Square Theatre, New York*
 
 ## Run
 
@@ -127,11 +141,12 @@ sources:
 | --- | --- |
 | Opened | 1985-12-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1986-01-04 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -151,16 +166,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Bob Stein |
 | musical director | Bob Stein |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
 | artistic director | Theodore Mann |
 
 ## Design
@@ -171,6 +192,12 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Golden Group |
+| Casting | Hughes / Moss Casting |
+| Company Manager | William Conn |
+| Press Representative | William Schelble |
+| Producer | Circle in the Square |
+| Senior Press Agent | Merle Debuskey |
 | advertising | Don Josephson |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | William Conn |
@@ -181,6 +208,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Ritchie |
 | production stage manager | Michael F Ritchie |
 
 ## Orchestra
@@ -191,6 +219,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Robert Klein |
+| Writer | Robert Klein |
 | playwright | Robert Klein |
 
 ## Box Office

@@ -15,7 +15,7 @@ dates:
   closing: "2019-06-30"
 counts:
   previews: null
-  performances: 0
+  performances: 257
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -213,7 +213,187 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lilli Vanessi/Katharine"
+      performer: "Kelli O'Hara"
+      person_id: "63060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Graham/Petruchio"
+      performer: "Will Chase"
+      person_id: "109934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Calhoun/Lucentio"
+      performer: "Corbin Bleu"
+      person_id: "19721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Trevor/Baptista"
+      performer: "Mel Johnson Jr."
+      person_id: "78013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lois Lane/Bianca"
+      performer: "Stephanie Styles"
+      person_id: "101176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Kind"
+      person_id: "92878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom McGowan"
+      person_id: "105508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trapped Dancers; Nathaniel; Ensemble"
+      performer: "Darius Barnes"
+      person_id: "21275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph (Stage Manager); Ensemble"
+      performer: "Preston Truman Boyd"
+      person_id: "90393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Captain; Ensemble; Gremio (First Suitor)"
+      performer: "Will Burton"
+      person_id: "109929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Frank (Stage Doorman); Ensemble"
+      performer: "Derrick Cobey"
+      person_id: "23155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Haberdasher; Ensemble"
+      performer: "Jesmille Darbouze"
+      person_id: "55066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hortensio (Second Suitor); Ensemble"
+      performer: "Rick Faugno"
+      person_id: "93319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trapped Dancer; Ensemble"
+      performer: "Tanya Haglund"
+      person_id: "103062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cab Driver; Title Dancer; Philip; Ensemble"
+      performer: "Justin Prescott"
+      person_id: "61593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Title Dancer; Ensemble"
+      performer: "Christine Cornish"
+      person_id: "pbp-christinecornish"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trapped Dancer; Ensemble"
+      performer: "Sherisse Springer"
+      person_id: "99776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregory; Ensemble"
+      performer: "Sam Strasfeld"
+      person_id: "98211"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Performer"
+      performer: "Sarah Meahl"
+      person_id: "98772"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Travis Waldschmidt"
+      person_id: "106107"
+      covers: null
+      start: null
+      end: null
+    - character: "Fred Graham; First Man; Second Man"
+      performer: "Preston Truman Boyd"
+      person_id: "90393"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Calhoun"
+      performer: "Will Burton"
+      person_id: "109929"
+      covers: null
+      start: null
+      end: null
+    - character: "Harrison Howell; Harry Trevor"
+      performer: "Derrick Cobey"
+      person_id: "23155"
+      covers: null
+      start: null
+      end: null
+    - character: "Hattie"
+      performer: "Jesmille Darbouze"
+      person_id: "55066"
+      covers: null
+      start: null
+      end: null
+    - character: "Lilli Vanessi"
+      performer: "Marissa McGowan"
+      person_id: "74282"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul"
+      performer: "Justin Prescott"
+      person_id: "61593"
+      covers: null
+      start: null
+      end: null
+    - character: "Lois Lane"
+      performer: "Christine Cornish"
+      person_id: "pbp-christinecornish"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -229,6 +409,18 @@ people:
       role: "music director"
       name: "Paul Gemignani"
       person_id: "87628"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Mark Mitchell"
+      person_id: "74734"
+    - department: "music"
+      role: "Music Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
     - department: "direction"
       role: "producer (executive director, roundabout theatre company)"
       name: "Julia C Levy"
@@ -245,10 +437,118 @@ people:
       role: "choreographer"
       name: "Warren Carlyle"
       person_id: "109480"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Adams Associate Artistic Director, Roundabout Theatre Company"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Warren Carlyle"
+      person_id: "109480"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Nikki DiLoreto"
+      person_id: "pbp-nikkidiloreto"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Jason A. Sparks"
+      person_id: "pbp-jasonasparks"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Steve Beers"
+      person_id: "101481"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Christian Kelly Sordelet"
+      person_id: "17828"
+    - department: "direction"
+      role: "Director of Development, Roundabout Theatre Company"
+      name: "Christopher Nave"
+      person_id: "pbp-christophernave"
+    - department: "direction"
+      role: "Founding Director, Roundabout Theatre Company"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Director of Marketing, Roundabout Theatre Company"
+      name: "Elizabeth Kandel"
+      person_id: "pbp-elizabethkandel"
+    - department: "direction"
+      role: "Artistic Director, Roundabout Theatre Company"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Executive Director, Roundabout Theatre Company"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Nikki DiLoreto"
+      person_id: "pbp-nikkidiloreto"
     - department: "design"
       role: "hair and wig design"
       name: "David Brian Brown"
       person_id: "21564"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jeff Mahshie"
+      person_id: "54199"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Christian McCulloch"
+      person_id: "pbp-christianmcculloch"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Gaetane Bertol"
+      person_id: "pbp-gaetanebertol"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jennifer A. Jacob"
+      person_id: "pbp-jenniferajacob"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jacob Chasman-Beck"
+      person_id: "pbp-jacobchasmanbeck"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Christopher Annas-Lee"
+      person_id: "pbp-christopherannaslee"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Patrick LaChance"
+      person_id: "87216"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -259,9 +559,112 @@ people:
     - role: "producer (general manager, roundabout theatre company)"
       name: "Sydney Beers"
       person_id: "102516"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Executive Producer"
+      name: "Sydney Beers"
+      person_id: "102516"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Jeffrey Rodriguez"
+      person_id: "pbp-jeffreyrodriguez"
+    - role: "Stage Manager"
+      name: "Larry Smiglewski"
+      person_id: "pbp-larrysmiglewski"
+    - role: "Assistant Stage Manager"
+      name: "Pamela Remler"
+      person_id: "86677"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Mark Mitchell"
+      person_id: "74734"
+      chair: null
+    - instrument: "Flute/Piccolo/Clarinet/Alto Sax/Recorder"
+      performer: "Eric Weidman"
+      person_id: "31282"
+      chair: null
+    - instrument: "Flute/Clarinet/Alto Sax/Recorder"
+      performer: "Greg Thymius"
+      person_id: "41918"
+      chair: null
+    - instrument: "Oboe/English Horn/Clarinet/Tenor Sax/Recorder/Flute"
+      performer: "Julie Pacheco"
+      person_id: "pbp-juliepacheco"
+      chair: null
+    - instrument: "Bassoon/Clarinet/Bass Clarinet/Baritone Sax/Recorder/Flute"
+      performer: "Don Mageen"
+      person_id: "pbp-donmageen"
+      chair: null
+    - instrument: "Trumpet/Piccolo Trumpet"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "Trumpet/Piccolo Trumpet"
+      performer: "John Bailey"
+      person_id: "pbp-johnbailey"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Judy Yin-Chi Lee"
+      person_id: "pbp-judyyinchilee"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Bruce Eidem"
+      person_id: "13161"
+      chair: null
+    - instrument: "Drums/Percussion/Tympani"
+      performer: "Paul Pizzuti"
+      person_id: "87914"
+      chair: null
+    - instrument: "Guitars/Mandolin"
+      performer: "JJ McGeehan"
+      person_id: "49935"
+      chair: null
+    - instrument: "Violin"
+      performer: "Robert Zubrycki"
+      person_id: "95031"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Brice"
+      person_id: "92553"
+      chair: null
+    - instrument: "Cello"
+      performer: "Roger Shell"
+      person_id: "95462"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Sam Starobin"
+      person_id: "pbp-samstarobin"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Tim Crook"
+      person_id: "pbp-timcrook"
+      chair: null
+    - instrument: "Guitars/Mandolin"
+      performer: "Justin Rothberg"
+      person_id: "pbp-justinrothberg"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Amanda LaMotte"
+      person_id: "4184"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Preston Truman Boyd"
+      person_id: "90393"
+      character: "Harrison Howell"
+    - role: "Replacement Performer"
+      name: "Derrick Cobey"
+      person_id: "23155"
+      character: "Second Man"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-02-17"
@@ -450,12 +853,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -494,8 +894,9 @@ Kiss Me, Kate was Porter's response to Rodgers and Hammerstein's Oklahoma! and o
 | --- | --- |
 | Opened | 2019-03-14 |
 | Previewed from | 2019-02-14 |
+| Previews | unknown |
 | Closed | 2019-06-30 |
-| Performances | unknown |
+| Performances | 257 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Studio 54, New York |
@@ -509,6 +910,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bill Calhoun/Lucentio | Corbin Bleu |
+| Cab Driver; Title Dancer; Philip; Ensemble | Justin Prescott |
+| Dance Captain; Ensemble; Gremio (First Suitor) | Will Burton |
 | Ensemble | Tanya Haglund |
 | Ensemble | Will Burton |
 | Ensemble | Christine Cornish Smith |
@@ -524,28 +928,64 @@ No pre-Broadway engagement recorded.
 | Ensemble | Sam Strasfeld |
 | Ensemble | Sarah Meahl |
 | Ensemble | Sherisse Springer |
+| Ensemble; Frank (Stage Doorman); Ensemble | Derrick Cobey |
 | Ensembles | Travis Waldschmidt |
 | Fred Graham/ Petruchio | Will Chase |
+| Fred Graham/Petruchio | Will Chase |
 | Gangster (First Man) | John Pankow |
 | Gangster (Second Man) | Lance Coadie Williams |
+| Gregory; Ensemble | Sam Strasfeld |
+| Haberdasher; Ensemble | Jesmille Darbouze |
 | Harrison Howell | Terence Archie |
 | Harry Trevor/ Baptista | Mel Johnson Jr. |
+| Harry Trevor/Baptista | Mel Johnson Jr. |
 | Hattie | Adrienne Walker |
+| Hortensio (Second Suitor); Ensemble | Rick Faugno |
 | Kate/Lilli Vanessi | Kelli O'Hara |
+| Lilli Vanessi/Katharine | Kelli O'Hara |
 | Lois Lane/ Biance | Stephanie Styles |
+| Lois Lane/Bianca | Stephanie Styles |
 | Lucentio/Bill Calhoun | Corbin Bleu |
 | Paul | James T Lane |
+| Ralph (Stage Manager); Ensemble | Preston Truman Boyd |
+| Title Dancer; Ensemble | Christine Cornish |
+| Trapped Dancer; Ensemble | Tanya Haglund |
+| Trapped Dancer; Ensemble | Sherisse Springer |
+| Trapped Dancers; Nathaniel; Ensemble | Darius Barnes |
+| Unnamed role | Tom McGowan |
+| Unnamed role | Richard Kind |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bill Calhoun | Will Burton | Understudy/Swing |
+| Fred Graham; First Man; Second Man | Preston Truman Boyd | Understudy/Swing |
+| Harrison Howell; Harry Trevor | Derrick Cobey | Understudy/Swing |
+| Hattie | Jesmille Darbouze | Understudy/Swing |
+| Lilli Vanessi | Marissa McGowan | Understudy/Swing |
+| Lois Lane | Christine Cornish | Understudy/Swing |
+| Paul | Justin Prescott | Understudy/Swing |
+| Performer | Sarah Meahl | Understudy/Swing |
+| Swing | Travis Waldschmidt | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Amanda LaMotte | Replacement Performer |
+| Harrison Howell | Preston Truman Boyd | Replacement Performer |
+| Second Man | Derrick Cobey | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Mark Mitchell |
+| Music Director | Paul Gemignani |
+| Orchestrations | Larry Hochman |
 | composer | Cole Porter |
 | music director | Paul Gemignani |
 | orchestrations | Larry Hochman |
@@ -554,6 +994,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Adams Associate Artistic Director, Roundabout Theatre Company | Scott Ellis |
+| Artistic Director, Roundabout Theatre Company | Todd Haimes |
+| Assistant Director | Nikki DiLoreto |
+| Associate Choreographer | Jason A. Sparks |
+| Associate Director | Nikki DiLoreto |
+| Choreographer | Warren Carlyle |
+| Director | Scott Ellis |
+| Director of Development, Roundabout Theatre Company | Christopher Nave |
+| Director of Marketing, Roundabout Theatre Company | Elizabeth Kandel |
+| Executive Director, Roundabout Theatre Company | Julia C Levy |
+| Fight Director | Christian Kelly Sordelet, Rick Sordelet |
+| Founding Director, Roundabout Theatre Company | Gene Feist |
+| Technical Director | Steve Beers |
 | choreographer | Warren Carlyle |
 | director | Scott Ellis |
 | producer (artistic director/ceo, roundabout theatre company) | Todd Haimes |
@@ -563,28 +1016,76 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Jennifer A. Jacob |
+| Assistant Lighting Designer | Christopher Annas-Lee |
+| Assistant Scenic Designer | Gaetane Bertol |
+| Associate Lighting Designer | Jacob Chasman-Beck |
+| Associate Scenic Designer | Richard Jaris, TJ Greenway |
+| Associate Sound Designer | Patrick LaChance |
+| Costume Design | Jeff Mahshie |
+| Hair & Wig Design | David Brian Brown |
+| Lighting Design | Donald Holder |
+| Make-Up Design | Christian McCulloch |
+| Scenic Design | David Rockwell |
+| Sound Design | Brian Ronan |
 | hair and wig design | David Brian Brown |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Casting | Jim Carnahan, Stephen Kopel |
+| Company Manager | Penelope Daulton |
+| Executive Producer | Sydney Beers |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
+| Producer | Roundabout Theatre Company |
 | producer | Roundabout Theatre Company |
 | producer (chief administrative officer, roundabout theatre company) | Steve Dow |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Pamela Remler |
+| Production Stage Manager | Jeffrey Rodriguez |
+| Stage Manager | Larry Smiglewski |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Keyboard Programmer | Sam Starobin, Tim Crook |
+| Bass | John Beal |
+| Bassoon/Clarinet/Bass Clarinet/Baritone Sax/Recorder/Flute | Don Mageen |
+| Cello | Roger Shell |
+| Drums/Percussion/Tympani | Paul Pizzuti |
+| Flute/Clarinet/Alto Sax/Recorder | Greg Thymius |
+| Flute/Piccolo/Clarinet/Alto Sax/Recorder | Eric Weidman |
+| French Horn | Judy Yin-Chi Lee |
+| Guitars/Mandolin | JJ McGeehan, Justin Rothberg |
+| Keyboard | Mark Mitchell |
+| Keyboard Programmer | Randy Cohen |
+| Oboe/English Horn/Clarinet/Tenor Sax/Recorder/Flute | Julie Pacheco |
+| Trombone | Bruce Eidem |
+| Trumpet/Piccolo Trumpet | Dominic Derasse, John Bailey |
+| Viola | Richard Brice |
+| Violin | Robert Zubrycki |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Material | Amanda Green |
+| Book | Bella Spewack, Sam Spewack |
+| Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
+| Dance Arrangements | David Chase |
+| Dance Captain | Erica Mansfield |
+| Fight Captain | Preston Truman Boyd |
+| Music Copyist | Emily Grishman Music Preparation, Katharine Edmonds |
+| Music and Lyrics | Cole Porter |
 | additional material | Amanda Green |
 | bookwriter | Sam Spewack |
 | costumes | Jeff Mahshie |
@@ -640,13 +1141,9 @@ During the show's intermission, the cast and crew relax in the alley behind the 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

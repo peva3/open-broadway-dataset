@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1967-10-09"
-  closing: null
+  closing: "1967-11-18"
 counts:
   previews: null
   performances: 48
@@ -22,7 +22,7 @@ venues:
     - name: "Lunt-Fontanne Theatre"
       city: "New York"
       start: "1967-10-09"
-      end: null
+      end: "1967-11-18"
       note: null
   pre_broadway:
     flagged: false
@@ -45,8 +45,16 @@ people:
       role: "conductor"
       name: "Burt Bacharach"
       person_id: "13537"
+    - department: "music"
+      role: "Conductor"
+      name: "Stan Freeman"
+      person_id: "100787"
     - department: "design"
       role: "lighting designer"
+      name: "Joe Davis"
+      person_id: "56287"
+    - department: "design"
+      role: "Lighting Design"
       name: "Joe Davis"
       person_id: "56287"
   producers:
@@ -54,6 +62,12 @@ people:
       name: "Alexander H Cohen"
       person_id: "2633"
     - role: "producer (original producer)"
+      name: "Nine O'Clock Theatre"
+      person_id: "84997"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Original Producer"
       name: "Nine O'Clock Theatre"
       person_id: "84997"
   crew:
@@ -66,6 +80,15 @@ people:
     - role: "production stage manager"
       name: "Tony Chardet"
       person_id: "105860"
+    - role: "Production Stage Manager"
+      name: "Anthony Chardet"
+      person_id: "6144"
+    - role: "Stage Manager"
+      name: "Daniel Broun"
+      person_id: "20871"
+    - role: "Production Stage Manager"
+      name: "Bennett Thomson"
+      person_id: "9482"
   orchestra: []
   replacements: []
 box_office:
@@ -101,7 +124,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -130,12 +152,13 @@ sources:
 | --- | --- |
 | Opened | 1967-10-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1967-11-18 |
 | Performances | 48 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Lunt-Fontanne Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -153,10 +176,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Stan Freeman |
 | conductor | Burt Bacharach |
 
 ## Direction and Choreography
@@ -167,12 +195,23 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Joe Davis |
 | lighting designer | Joe Davis |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Linda Otto |
+| Company Manager | Clayton Cootes |
+| General Manager | Roy A Somlyo |
+| General Press Representative | John Springer Associates |
+| Lunt-Fontanne Theatre General Manager | Arthur Rubin |
+| Mark Hellinger Theatre General Manager | Arthur Rubin |
+| Original Producer | Nine O'Clock Theatre |
+| Press Representative | Louise Weiner |
+| Producer | Alexander H Cohen |
 | advertising | Ingram Ash |
 | casting | Linda Otto |
 | company manager | Clayton Cootes |
@@ -186,6 +225,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Anthony Chardet, Bennett Thomson |
+| Stage Manager | Daniel Broun |
 | house manager | Leonard Soloway |
 | production stage manager | Tony Chardet |
 | stage manager | Daniel Broun |
@@ -198,6 +239,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conducted | Burt Bacharach |
+| Music Arrangements | Burt Bacharach |
+| Musical Contractor | Julius Held |
+| Production Supervisor | Jerry Adler |
 | music contractor | Julius Held |
 | production supervisor | Jerry Adler |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -220,7 +265,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

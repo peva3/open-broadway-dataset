@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1963-03-18"
       end: "1963-11-09"
@@ -317,7 +317,264 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Eva Gabor"
+      person_id: "32604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joan Copeland"
+      person_id: "55873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace Davis"
+      performer: "Louise Kirtland"
+      person_id: "69509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gorotchenko"
+      performer: "Alexander Scourby"
+      person_id: "2696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roger De+Koven"
+      person_id: "95373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Master; Count Yuriev Neglinsky; Dancer"
+      performer: "Tom Abbott"
+      person_id: "105270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Essaul of Cossacks Volinin"
+      performer: "Lorenzo Bianco"
+      person_id: "68560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Prince Dobrynin"
+      performer: "Anthony De Vecchi"
+      person_id: "6157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Princess Dobrynin"
+      performer: "Marion Fels"
+      person_id: "74046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mme. Muratova"
+      performer: "Carol Flemming"
+      person_id: "14717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baroness Rasumov; Dancer"
+      performer: "Michele Franchi"
+      person_id: "79379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baroness Roumel; Dancer"
+      performer: "Katia Geleznova"
+      person_id: "62743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Igor Mondovska"
+      performer: "William Glassman"
+      person_id: "110685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Davis"
+      performer: "Margery Gray"
+      person_id: "72777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron General Rosumov; Dancer; The Footman at The Davis Home"
+      performer: "Harald Horn"
+      person_id: "43153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Kukla Katusha; Maria Soukhomine"
+      performer: "Bettye Jenkins"
+      person_id: "10880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Van Hemert; Princess Mondovska; Singer"
+      performer: "Patricia Kelly"
+      person_id: "87022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Boruvsky; Night Club Singer; Singer"
+      performer: "Dale Malone"
+      person_id: "20532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Elena Violinin"
+      performer: "Charlene Mehl"
+      person_id: "15842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marina; Singer"
+      performer: "Rita Metzger"
+      person_id: "93509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Katrina Volinin; Nadia"
+      performer: "Barbara Monte Britton"
+      person_id: "8330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Rostoff; Dancer"
+      performer: "Will Parkins"
+      person_id: "110026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Yarov; Dancer; Ivan"
+      performer: "William Reilly"
+      person_id: "111376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Prince Ossipovsky; Sergei"
+      performer: "Larry Roquemore"
+      person_id: "64787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Footman at the Grand Ball; Singer"
+      performer: "Elliott Savage"
+      person_id: "30086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise; Singer"
+      performer: "Maggie Task"
+      person_id: "71653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mme. Boruvsky; Mme. Van Steuben"
+      performer: "Eleonore Treiber"
+      person_id: "29276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Soukhomine; Singer"
+      performer: "Joan Trona"
+      person_id: "56044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Ivan Shamforoff"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Tatiana"
+      performer: "Joan Copeland"
+      person_id: "55873"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen Davis"
+      performer: "Carol Flemming"
+      person_id: "14717"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Davis; Gorotchenko; M. Chauffourier-Dubieff"
+      performer: "Del Horstmann"
+      person_id: "22820"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Ivan Shamforoff"
+      performer: "Barney Johnston"
+      person_id: "8466"
+      covers: null
+      start: null
+      end: null
+    - character: "Grace Davis; Louise"
+      performer: "Patricia Kelly"
+      person_id: "87022"
+      covers: null
+      start: null
+      end: null
+    - character: "Mikail"
+      performer: "Michael Kermoyan"
+      person_id: "78847"
+      covers: null
+      start: null
+      end: null
+    - character: "Admiral Boris Soukhomine; M. Chauffourier-Dubieff"
+      performer: "Jeff Killion"
+      person_id: "54189"
+      covers: null
+      start: null
+      end: null
+    - character: "George Davis"
+      performer: "Larry Roquemore"
+      person_id: "64787"
+      covers: null
+      start: null
+      end: null
+    - character: "Vassily"
+      performer: "Elliott Savage"
+      person_id: "30086"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -345,6 +602,34 @@ people:
       role: "vocal music arranger"
       name: "Stanley Lebowsky"
       person_id: "100910"
+    - department: "music"
+      role: "Musical Director"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Milton Setzer"
+      person_id: "80137"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Ed Simon"
+      person_id: "26632"
+    - department: "music"
+      role: "Dance Music"
+      name: "Lee Pockriss"
+      person_id: "65705"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "music"
+      role: "Additional Dance Music"
+      name: "Dorothea Freitag"
+      person_id: "24805"
     - department: "direction"
       role: "choreographer"
       name: "Herbert Ross"
@@ -357,6 +642,14 @@ people:
       role: "director"
       name: "Peter Glenville"
       person_id: "89174"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Glenville"
+      person_id: "89174"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Herbert Ross"
+      person_id: "46704"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -369,11 +662,36 @@ people:
       role: "production designer"
       name: "Rolf Gerard"
       person_id: "95537"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Hair Styles"
+      name: "Phil Leto"
+      person_id: "89595"
+    - department: "design"
+      role: "Wigs"
+      name: "Bob Kelly"
+      person_id: "12050"
   producers:
     - role: "producer (in association with)"
       name: "Joseph Harris"
       person_id: "59656"
     - role: "producer"
+      name: "Sylvia Harris"
+      person_id: "102658"
+    - role: "Associate Producer"
+      name: "Monty Shaff"
+      person_id: "81760"
+    - role: "Producer"
+      name: "Abel Farbman"
+      person_id: "pbp-abelfarbman"
+    - role: "Producer"
       name: "Sylvia Harris"
       person_id: "102658"
   crew:
@@ -383,8 +701,88 @@ people:
     - role: "production manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "Production Manager"
+      name: "Jean Barrere"
+      person_id: "53430"
+    - role: "Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "Assistant Stage Manager"
+      name: "Tom Abbott"
+      person_id: "105270"
+    - role: "Assistant Stage Manager"
+      name: "Beau Tilden"
+      person_id: "8943"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Will Parkins"
+      person_id: "110026"
+      character: "Ballet Master"
+    - role: "Replacement Performer"
+      name: "Anna Marie Moylan"
+      person_id: "5632"
+      character: "Baroness Rasumov; Dancer"
+    - role: "Replacement Performer"
+      name: "Jeff Killion"
+      person_id: "54189"
+      character: "Charles Davis"
+    - role: "Replacement Performer"
+      name: "John Taliaferro"
+      person_id: "58663"
+      character: "Count Ivan Shamforoff"
+    - role: "Replacement Performer"
+      name: "Ron Schwinn"
+      person_id: "95685"
+      character: "Dancer; Igor Mondovska"
+    - role: "Replacement Performer"
+      name: "George Chatal"
+      person_id: "pbp-georgechatal"
+      character: "Dancer; Kukla's Friend; Prince Dobrynin"
+    - role: "Replacement Performer"
+      name: "Robert Lenn"
+      person_id: "94407"
+      character: "General Boruvsky; Night Club Singer; Singer; Count Ivan Shamforoff"
+    - role: "Replacement Performer"
+      name: "William Glassman"
+      person_id: "110685"
+      character: "Kukla's Friend"
+    - role: "Replacement Performer"
+      name: "Anthony De Vecchi"
+      person_id: "6157"
+      character: "Kukla's Friend"
+    - role: "Replacement Performer"
+      name: "Lorenzo Bianco"
+      person_id: "68560"
+      character: "Kukla's Friend"
+    - role: "Replacement Performer"
+      name: "Patricia Kelly"
+      person_id: "87022"
+      character: "Louise"
+    - role: "Replacement Performer"
+      name: "C K Alexander"
+      person_id: "13772"
+      character: "M. Chauffourier-Dubieff"
+    - role: "Replacement Performer"
+      name: "Harry Young"
+      person_id: "44530"
+      character: "M. Chauffourier-Dubieff; Gorotchenko"
+    - role: "Replacement Performer"
+      name: "Caroline Parks"
+      person_id: "14949"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Herb Mazzini"
+      person_id: "46496"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Virginia Craig"
+      person_id: "107839"
+      character: "Singer; Louise"
+    - role: "Replacement Performer"
+      name: "Alfred Dennis"
+      person_id: "pbp-alfreddennis"
+      character: "Vassily"
 box_office:
   source: null
   first_week: null
@@ -444,11 +842,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -474,7 +870,7 @@ sources:
 
 # Tovarich
 
-*Original musical · opened 18 March 1963 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 18 March 1963 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -486,11 +882,12 @@ Tovarich is a 1963 stage musical in two acts with book by David Shaw; music by L
 | --- | --- |
 | Opened | 1963-03-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-11-09 |
 | Performances | 264 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -501,11 +898,19 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Footman at the Grand Ball; Singer | Elliott Savage |
 | Admiral Boris Soukhomine | Michael Kermoyan |
+| Ballet Master; Count Yuriev Neglinsky; Dancer | Tom Abbott |
+| Baron General Rosumov; Dancer; The Footman at The Davis Home | Harald Horn |
 | Baroness Rasumov | Michele Franchi |
+| Baroness Rasumov; Dancer | Michele Franchi |
 | Baroness Roumel | Katia Geleznova |
+| Baroness Roumel; Dancer | Katia Geleznova |
 | Charles Davis | George S Irving |
+| Colonel Yarov; Dancer; Ivan | William Reilly |
+| Count Ivan Shamforoff | Gene Varrone |
 | Count Rostoff | Will Parkins |
+| Count Rostoff; Dancer | Will Parkins |
 | Dancer | Tom Abbott |
 | Dancer | Bettye Jenkins |
 | Dancer | William Glassman |
@@ -513,16 +918,34 @@ No pre-Broadway engagement recorded.
 | Dancer | Lorenzo Bianco |
 | Dancer | Marion Fels |
 | Dancer | Barbara Richman |
+| Dancer; Elena Violinin | Charlene Mehl |
+| Dancer; Essaul of Cossacks Volinin | Lorenzo Bianco |
+| Dancer; Igor Mondovska | William Glassman |
+| Dancer; Katrina Volinin; Nadia | Barbara Monte Britton |
+| Dancer; Kukla Katusha; Maria Soukhomine | Bettye Jenkins |
+| Dancer; Mme. Boruvsky; Mme. Van Steuben | Eleonore Treiber |
+| Dancer; Mme. Muratova | Carol Flemming |
+| Dancer; Prince Dobrynin | Anthony De Vecchi |
+| Dancer; Prince Ossipovsky; Sergei | Larry Roquemore |
+| Dancer; Princess Dobrynin | Marion Fels |
 | General Boruvsky | Dale Malone |
+| General Boruvsky; Night Club Singer; Singer | Dale Malone |
 | George Davis | Byron Mitchell |
+| Gorotchenko | Alexander Scourby |
+| Grace Davis | Louise Kirtland |
+| Helen Davis | Margery Gray |
 | Ivan | William Reilly |
 | Katrina Volinin | Barbara Monte |
 | Lady Soukhomine | Joan Trona |
+| Lady Soukhomine; Singer | Joan Trona |
 | Louise | Maggie Task |
+| Louise; Singer | Maggie Task |
 | M. Chauffourier-Dubieff | Don McHenry |
+| Marina; Singer | Rita Metzger |
 | Mikail | Jean Pierre Aumont |
 | Mme. Boruvsky | Eleonore Treiber |
 | Mme. Muratova | Carol Flemming |
+| Mme. Van Hemert; Princess Mondovska; Singer | Patricia Kelly |
 | Natalia Mayovskaya | Louise Troy |
 | Performer | Earl Montgomery |
 | Performer | Alexander Scourby |
@@ -541,18 +964,60 @@ No pre-Broadway engagement recorded.
 | Tatiana | Vivien Leigh |
 | Tatiana | Joan Copeland |
 | The Footman at The Davis Home | Harald Horn |
+| Unnamed role | Eva Gabor |
+| Unnamed role | Joan Copeland |
+| Unnamed role | Roger De+Koven |
 | Vassily | Paul Michael |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Admiral Boris Soukhomine; M. Chauffourier-Dubieff | Jeff Killion | Understudy/Swing |
+| Charles Davis; Gorotchenko; M. Chauffourier-Dubieff | Del Horstmann | Understudy/Swing |
+| Count Ivan Shamforoff | Barney Johnston | Understudy/Swing |
+| George Davis | Larry Roquemore | Understudy/Swing |
+| Grace Davis; Louise | Patricia Kelly | Understudy/Swing |
+| Helen Davis | Carol Flemming | Understudy/Swing |
+| Mikail | Michael Kermoyan | Understudy/Swing |
+| Tatiana | Joan Copeland | Understudy/Swing |
+| Vassily | Elliott Savage | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ballet Master | Will Parkins | Replacement Performer |
+| Baroness Rasumov; Dancer | Anna Marie Moylan | Replacement Performer |
+| Charles Davis | Jeff Killion | Replacement Performer |
+| Count Ivan Shamforoff | John Taliaferro | Replacement Performer |
+| Dancer; Igor Mondovska | Ron Schwinn | Replacement Performer |
+| Dancer; Kukla's Friend; Prince Dobrynin | George Chatal | Replacement Performer |
+| General Boruvsky; Night Club Singer; Singer; Count Ivan Shamforoff | Robert Lenn | Replacement Performer |
+| Kukla's Friend | William Glassman | Replacement Performer |
+| Kukla's Friend | Anthony De Vecchi | Replacement Performer |
+| Kukla's Friend | Lorenzo Bianco | Replacement Performer |
+| Louise | Patricia Kelly | Replacement Performer |
+| M. Chauffourier-Dubieff | C K Alexander | Replacement Performer |
+| M. Chauffourier-Dubieff; Gorotchenko | Harry Young | Replacement Performer |
+| Singer | Caroline Parks | Replacement Performer |
+| Singer | Herb Mazzini | Replacement Performer |
+| Singer; Louise | Virginia Craig | Replacement Performer |
+| Vassily | Alfred Dennis | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Dance Music | Dorothea Freitag |
+| Assistant Conductor | Ed Simon |
+| Assistant Musical Director | Milton Setzer |
+| Dance Music | Lee Pockriss |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | Stanley Lebowsky |
+| Vocal Arrangements | Stanley Lebowsky |
 | assistant conductor | Ed Simon |
 | assistant musical director | Milton Setzer |
 | composer | Lee Pockriss |
@@ -564,6 +1029,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Herbert Ross |
+| Director | Peter Glenville |
 | assistant to the director | Joy Small |
 | choreographer | Herbert Ross |
 | director | Peter Glenville |
@@ -572,6 +1039,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Hair Styles | Phil Leto |
+| Lighting Design | John Harvey |
+| Wigs | Bob Kelly |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | John Harvey |
 | production designer | Rolf Gerard |
@@ -580,6 +1051,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Associate Producer | Monty Shaff |
+| Company Manager | Richard Grayson |
+| General Manager | Monty Shaff |
+| Press Representative | Martin Shwartz, Richard Maney |
+| Producer | Abel Farbman, Sylvia Harris |
 | advertising | Lawrence Weiner And Associates |
 | company manager | Richard Grayson |
 | general manager | Monty Shaff |
@@ -591,6 +1068,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Beau Tilden, Tom Abbott |
+| Production Manager | Jean Barrere |
+| Stage Manager | Harry Young |
 | production manager | Jean Barrere |
 | stage manager | Harry Young |
 
@@ -602,6 +1082,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "You'll Make an Elegant Butler (I'll Make an Elegant Maid)" by | Joan Javits, Philip Springer |
+| Based on the comedy by | Jacques Deval, Robert E Sherwood |
+| Book | David Shaw |
+| Dance Captain | Tom Abbott |
+| Fencing Master | George Santelli |
+| Lyrics | Anne Croswell |
+| Music | Lee Pockriss |
+| Music Contractor | Emory Davis |
+| Music Preparation | Thomas Brown |
+| Produced in Association with | Joseph Harris |
+| Production Design | Rolf Gerard |
+| Translation from the original French of Jacques Deval | Alba della Fazia, Bettina Liebowitz Knapp |
 | assistant to motley | E Oliver Olsen |
 | dance captain | Tom Abbott |
 | music contractor | Emory Davis |
@@ -634,14 +1126,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -72,7 +72,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Abraham Lincoln; Stephen A. Douglas"
+      performer: "Jim Campbell"
+      person_id: "55453"
+      covers: null
+      start: null
+      end: null
+    - character: "Adele Douglas"
+      performer: "Alisa Dawson"
+      person_id: "3573"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -80,8 +92,16 @@ people:
       role: "composer (incidental music)"
       name: "David Amram"
       person_id: "21492"
+    - department: "music"
+      role: "Incidental Music"
+      name: "David Amram"
+      person_id: "21492"
     - department: "direction"
       role: "director"
+      name: "Norman Corwin"
+      person_id: "85386"
+    - department: "direction"
+      role: "Director"
       name: "Norman Corwin"
       person_id: "85386"
     - department: "design"
@@ -96,14 +116,38 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Joel W Schenker"
       person_id: "56628"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
+      name: "Joel Schenker"
+      person_id: "56611"
   crew:
     - role: "stage manager"
       name: "Irving Buchman"
       person_id: "48726"
+    - role: "Stage Manager"
+      name: "Irving Buchman"
+      person_id: "48726"
+    - role: "Stage Manager"
+      name: "Richard Blofson"
+      person_id: "92533"
   orchestra:
     - instrument: "trombone, baritone horn"
       performer: "Frank Vaccaro"
@@ -120,6 +164,26 @@ people:
     - instrument: "piccolo, flute"
       performer: "Spencer Sinatra"
       person_id: "100690"
+      chair: null
+    - instrument: "Band leader, trumpet"
+      performer: "Maurice Peress"
+      person_id: "77207"
+      chair: null
+    - instrument: "Banjo, Percussion"
+      performer: "Jerry Silverman"
+      person_id: "55024"
+      chair: null
+    - instrument: "Percussion, Tympani"
+      performer: "Jules Greenberg"
+      person_id: "60863"
+      chair: null
+    - instrument: "Piccolo, Flute"
+      performer: "Spencer Sinatra"
+      person_id: "100690"
+      chair: null
+    - instrument: "Trombone, Baritone Horn"
+      performer: "Frank Vaccaro"
+      person_id: "36035"
       chair: null
   replacements: []
 box_office:
@@ -151,12 +215,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -182,6 +244,7 @@ sources:
 | --- | --- |
 | Opened | 1959-02-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-04-18 |
 | Performances | 81 |
 | Intermissions | 0 |
@@ -208,24 +271,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abraham Lincoln; Stephen A. Douglas | Jim Campbell | Understudy/Swing |
+| Adele Douglas | Alisa Dawson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | David Amram |
 | composer (incidental music) | David Amram |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Norman Corwin |
 | director | Norman Corwin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Tharon Musser |
+| Scenic Design | David Hays |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Tharon Musser |
 | scenic designer | David Hays |
@@ -234,6 +309,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Arthur Waxman |
+| Press Representative | Arthur Cantor, Tony Geiss |
+| Producer | Cheryl Crawford, Joel Schenker |
 | general manager | Arthur Waxman |
 | press representative | Tony Geiss |
 | producer | Joel W Schenker |
@@ -242,12 +320,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Irving Buchman, Richard Blofson |
 | stage manager | Irving Buchman |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Band leader, trumpet | Maurice Peress |
+| Banjo, Percussion | Jerry Silverman |
+| Percussion, Tympani | Jules Greenberg |
+| Piccolo, Flute | Spencer Sinatra |
+| Trombone, Baritone Horn | Frank Vaccaro |
 | banjo, percussion | Jerry Silverman |
 | percussion, tympani | Jules Greenberg |
 | piccolo, flute | Spencer Sinatra |
@@ -257,6 +341,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Norman Corwin |
 | playwright | Norman Corwin |
 
 ## Box Office
@@ -278,14 +363,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

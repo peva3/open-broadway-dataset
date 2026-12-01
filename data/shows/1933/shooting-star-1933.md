@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-06-12"
-  closing: null
+  closing: "1933-06-30"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Selwyn Theatre"
       city: "New York"
       start: "1933-06-12"
-      end: null
+      end: "1933-06-30"
       note: null
   pre_broadway:
     flagged: false
@@ -254,6 +254,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Aaron Fleicher"
+      performer: "Robert Fischer"
+      person_id: "94099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannah; Mrs. Mercer"
+      performer: "Harriet MacGibbon"
+      person_id: "43570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katie; Katie"
+      performer: "Edith Shayne"
+      person_id: "27190"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -262,12 +283,26 @@ people:
       role: "director (staging)"
       name: "Bela Blau"
       person_id: "9015"
+    - department: "direction"
+      role: "Staging"
+      name: "Bela Blau"
+      person_id: "9015"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Kenneth Nash"
+      person_id: "63409"
+    - role: "Producer"
+      name: "Crosby Gaige"
+      person_id: "20060"
+    - role: "Producer"
       name: "Kenneth Nash"
       person_id: "63409"
   crew: []
@@ -306,7 +341,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -336,12 +370,13 @@ sources:
 | --- | --- |
 | Opened | 1933-06-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-06-30 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Selwyn Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -351,6 +386,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Aaron Fleicher | Robert Fischer |
 | Aaron Fleischer | Robert C Fischer |
 | Allister | Scott Moore |
 | Asst. Stage Manager | William Sharpe |
@@ -366,11 +402,13 @@ No pre-Broadway engagement recorded.
 | Gareth Judd | Van Lowe |
 | Grantland North | George Houston |
 | Hank Morrisey | Walter Baldwin |
+| Hannah; Mrs. Mercer | Harriet MacGibbon |
 | Herman Mordecai | Samuel Goldenberg |
 | Jackson Macy | Roland Drew |
 | Johnson | Forrest Taylor |
 | Julie Leander | Francine Larrimore |
 | Katie | Edith Shayne |
+| Katie; Katie | Edith Shayne |
 | Leo Bennett | Frank Wilcox |
 | Malcolm Craig | Vincent York |
 | Mat Hardy | Robert Gleckler |
@@ -390,6 +428,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -398,18 +440,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Bela Blau |
 | director (staging) | Bela Blau |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Crosby Gaige, Kenneth Nash |
 | producer | Kenneth Nash |
 
 ## Stage Crew
@@ -424,6 +469,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bernard C Schoenfeld, Noel Pierce |
 | playwright | Bernard C Schoenfeld |
 
 ## Box Office
@@ -444,7 +490,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-01-23"
-  closing: null
+  closing: "1929-04-13"
 counts:
   previews: null
   performances: 93
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1929-01-23"
-      end: null
+      end: "1929-04-13"
       note: null
   pre_broadway:
     flagged: false
@@ -156,12 +156,22 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Bus Conductor; A Bus Conductor"
+      performer: "John Gray"
+      person_id: "57584"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "Jed Harris"
+      person_id: "54127"
+    - role: "Producer"
       name: "Jed Harris"
       person_id: "54127"
   crew: []
@@ -200,7 +210,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -230,12 +239,13 @@ sources:
 | --- | --- |
 | Opened | 1929-01-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-04-13 |
 | Performances | 93 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -246,6 +256,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Bus Conductor | John Gray |
+| A Bus Conductor; A Bus Conductor | John Gray |
 | A Chauffeur | Derex Hume |
 | A Gushing Mama | Marion Grey |
 | A Lady of Refined Appearance | Julia Hoyt |
@@ -270,6 +281,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -286,6 +301,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jed Harris |
 | producer | Jed Harris |
 
 ## Stage Crew
@@ -300,6 +316,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | SN Behrman |
 | playwright | SN Behrman |
 
 ## Box Office
@@ -320,7 +337,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

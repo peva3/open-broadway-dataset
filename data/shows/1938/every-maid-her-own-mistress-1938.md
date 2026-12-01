@@ -38,6 +38,12 @@ people:
     - role: "producer"
       name: "Wendell Phillips Dodge"
       person_id: "109676"
+    - role: "Producer"
+      name: "Wendell Phillips Dodge"
+      person_id: "109676"
+    - role: "Producer"
+      name: "The London Intimate Opera Company"
+      person_id: "pbp-thelondonintimateoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -106,6 +112,7 @@ sources:
 | --- | --- |
 | Opened | 1938-01-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -125,6 +132,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -141,6 +152,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The London Intimate Opera Company, Wendell Phillips Dodge |
 | producer | Wendell Phillips Dodge |
 
 ## Stage Crew
@@ -155,6 +167,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Frederick Woodhouse, Geoffrey Dunn, Gwenn Knight |
+| Libretto | G B Pergolesi |
+| Translator | Geoffrey Dunn |
 | librettist | G B Pergolesi |
 
 ## Box Office

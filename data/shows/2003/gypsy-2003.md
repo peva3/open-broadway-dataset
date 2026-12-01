@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-03-31"
   opening: "2003-05-01"
   closing: "2004-05-30"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "2003-05-01"
       end: "2004-05-30"
@@ -282,7 +282,283 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Maureen Moore"
+      person_id: "77080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Goldstone; Pastey"
+      performer: "Brooks Ashmanskas"
+      person_id: "13086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tulsa"
+      performer: "David Burtka"
+      person_id: "21576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Electra; Miss Cratchitt"
+      performer: "Julie Halston"
+      person_id: "61182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gayton Scott"
+      person_id: "37860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cigar; Uncle Jocko"
+      performer: "Michael McCormick"
+      person_id: "78958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kringelein; Pop"
+      performer: "William Parry"
+      person_id: "111294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Farm Boy; Yonkers"
+      performer: "Matt Bauer"
+      person_id: "76549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Farm Boy; Kansas"
+      performer: "Benjamin Brooks Cohen"
+      person_id: "9379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Phil; Weber"
+      performer: "MacIntyre Dixon"
+      person_id: "71171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Farm Boy"
+      performer: "Joey Dudding"
+      person_id: "56654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Farm Boy; L.A."
+      performer: "Brandon Espinoza"
+      person_id: "12649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bougeron-Cochon; Ensemble; Farm Boy"
+      performer: "Tim Federle"
+      person_id: "104943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Newsboy"
+      performer: "Eamon Foley"
+      person_id: "26337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hollywood Blonde"
+      performer: "Jenna Gavigan"
+      person_id: "54416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cow; Ensemble; Hollywood Blonde"
+      performer: "Sarah Jayne Jensen"
+      person_id: "98745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Balloon Girl; Ensemble"
+      performer: "Molly Grant Kallins"
+      person_id: "81537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cow; Ensemble; Hollywood Blonde"
+      performer: "Dontee Kiehn"
+      person_id: "24509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hollywood Blonde"
+      performer: "Ginifer King"
+      person_id: "40627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hollywood Blonde"
+      performer: "Julie Martell"
+      person_id: "61217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarence (and his classic clarinet); Ensemble; Newsboy"
+      performer: "Stephen Scott Scarpulla"
+      person_id: "101399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes; Ensemble"
+      performer: "Chandra Lee Schwartz"
+      person_id: "15805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Rene"
+      performer: "Cathy Trien"
+      person_id: "15528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Newsboy"
+      performer: "Jordan Viscomi"
+      person_id: "59269"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Rose"
+      performer: "Maureen Moore"
+      person_id: "77080"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Graham Bowen"
+      person_id: "41764"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Cigar; Kringelein; Mr. Goldstone; Pastey; Pop; Uncle Jocko"
+      performer: "Wally Dunn"
+      person_id: "108873"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Pamela Remler"
+      person_id: "86677"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Goldstone; Pop; Uncle Jocko"
+      performer: "MacIntyre Dixon"
+      person_id: "71171"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby June; Balloon Girl"
+      performer: "Alexandra Stevens"
+      person_id: "2765"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby Louise; Newsboy"
+      performer: "Molly Grant Kallins"
+      person_id: "81537"
+      covers: null
+      start: null
+      end: null
+    - character: "Herbie"
+      performer: "Michael McCormick"
+      person_id: "78958"
+      covers: null
+      start: null
+      end: null
+    - character: "Herbie"
+      performer: "William Parry"
+      person_id: "111294"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise"
+      performer: "Ginifer King"
+      person_id: "40627"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise"
+      performer: "Julie Martell"
+      person_id: "61217"
+      covers: null
+      start: null
+      end: null
+    - character: "June"
+      performer: "Jenna Gavigan"
+      person_id: "54416"
+      covers: null
+      start: null
+      end: null
+    - character: "June"
+      performer: "Chandra Lee Schwartz"
+      person_id: "15805"
+      covers: null
+      start: null
+      end: null
+    - character: "Tulsa"
+      performer: "Matt Bauer"
+      person_id: "76549"
+      covers: null
+      start: null
+      end: null
+    - character: "Tulsa"
+      performer: "Tim Federle"
+      person_id: "104943"
+      covers: null
+      start: null
+      end: null
+    - character: "Agnes"
+      performer: "Dontee Kiehn"
+      person_id: "24509"
+      covers: null
+      start: null
+      end: null
+    - character: "Electra; Mazeppa; Miss Cratchitt; Tessie Tura"
+      performer: "Gina Lamparella"
+      person_id: "40590"
+      covers: null
+      start: null
+      end: null
+    - character: "Electra; Mazeppa; Miss Cratchitt; Tessie Tura"
+      performer: "Cathy Trien"
+      person_id: "15528"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -318,6 +594,34 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Marvin Laird"
+      person_id: "75475"
+    - department: "music"
+      role: "Conductor"
+      name: "Marvin Laird"
+      person_id: "75475"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Ethyl Will"
+      person_id: "32267"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
     - department: "direction"
       role: "choreographer"
       name: "Jerome Robbins"
@@ -338,6 +642,26 @@ people:
       role: "director"
       name: "Sam Mendes"
       person_id: "98157"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Mendes"
+      person_id: "98157"
+    - department: "direction"
+      role: "Original Choreography"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Additional Choreography"
+      name: "Jerry Mitchell"
+      person_id: "54992"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Jodi Moccia"
+      person_id: "56192"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -374,14 +698,113 @@ people:
       role: "assistant scenic designer"
       name: "Zhanna Gurvich"
       person_id: "112587"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "U.S. Associate Costume Designer"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "U.K. Associate Costume Designer"
+      name: "Christine Rowland"
+      person_id: "17971"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Zhanna Gurvich"
+      person_id: "112587"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Patrick Chevillot"
+      person_id: "87157"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Scott Davis"
+      person_id: "98954"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Thom Weaver"
+      person_id: "104315"
   producers:
     - role: "producer"
       name: "Elizabeth Williams"
       person_id: "29807"
+    - role: "Producer"
+      name: "Robert Fox"
+      person_id: "pbp-robertfox"
+    - role: "Producer"
+      name: "Ron Kastner"
+      person_id: "95636"
+    - role: "Producer"
+      name: "Roger Marino"
+      person_id: "pbp-rogermarino"
+    - role: "Producer"
+      name: "Michael Watt"
+      person_id: "79281"
+    - role: "Producer"
+      name: "Harvey Weinstein"
+      person_id: "44605"
+    - role: "Producer"
+      name: "WWLC"
+      person_id: "pbp-wwlc"
+    - role: "Producer"
+      name: "Anita Waxman"
+      person_id: "5162"
+    - role: "Producer"
+      name: "Elizabeth Williams"
+      person_id: "29807"
+    - role: "Producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
+    - role: "Producer"
+      name: "Bonnie Comley"
+      person_id: "12408"
   crew:
     - role: "second assistant stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "Stage Manager"
+      name: "Richard Hester"
+      person_id: "92816"
+    - role: "Stage Manager"
+      name: "Jim Woolley"
+      person_id: "55595"
+    - role: "Assistant Stage Manager"
+      name: "Carrie Meconis"
+      person_id: "pbp-carriemeconis"
   orchestra:
     - instrument: "bass"
       performer: "Bill Ellison"
@@ -435,7 +858,123 @@ people:
       performer: "Roger Wendt"
       person_id: "95471"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "Ethyl Will"
+      person_id: "32267"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Ann Labin"
+      person_id: "5321"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bill Ellison"
+      person_id: "11117"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Morris Kainuma"
+      person_id: "81866"
+      chair: null
+    - instrument: "Cello"
+      performer: "Peter Prosser"
+      person_id: "89385"
+      chair: null
+    - instrument: "Cello"
+      performer: "Eileen Folson"
+      person_id: "28750"
+      chair: null
+    - instrument: "Drums"
+      performer: "Cubby O'Brien"
+      person_id: "20087"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Roger Wendt"
+      person_id: "95471"
+      chair: null
+    - instrument: "Harp"
+      performer: "Grace Paradise"
+      person_id: "41657"
+      chair: null
+    - instrument: "Lead Trumpet"
+      performer: "Christian Jaudes"
+      person_id: "17826"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Deane Prouty"
+      person_id: "22606"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ronald Jannelli"
+      person_id: "95771"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ralph Olsen"
+      person_id: "91147"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Dennis Anderson"
+      person_id: "22995"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Mort Silver"
+      person_id: "81907"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Bruce Eidem"
+      person_id: "13161"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Michael Seltzer"
+      person_id: "79159"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bud Burridge"
+      person_id: "13367"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Larry Lunetta"
+      person_id: "64746"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Brice"
+      person_id: "92553"
+      chair: null
+    - instrument: "Violin"
+      performer: "Maura Giannini"
+      person_id: "pbp-mauragiannini"
+      chair: null
+    - instrument: "Violin"
+      performer: "Dana Ianculovici"
+      person_id: "20790"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Christine MacDonnell"
+      person_id: "17943"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Patrick Garner"
+      person_id: "87180"
+      character: "Cigar; Kringelein; Mr. Goldstone; Pastey; Pop; Uncle Jocko"
+    - role: "Replacement Performer"
+      name: "Lyn Philistine"
+      person_id: "pbp-lynphilistine"
+      character: "Ensemble; Electra; Mazeppa; Miss Cratchitt; Tessie Tura"
+    - role: "Replacement Performer"
+      name: "Andrew Capodieci"
+      person_id: "pbp-andrewcapodieci"
+      character: "Ensemble; Newsboy"
+    - role: "Replacement Performer"
+      name: "Benjamin Brooks Cohen"
+      person_id: "9379"
+      character: "George"
+    - role: "Replacement Performer"
+      name: "Brooke Engen"
+      person_id: "13068"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-04-06"
@@ -829,11 +1368,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -859,7 +1396,7 @@ sources:
 
 # Gypsy
 
-*Revival musical · opened 01 May 2003 at the Shubert Theatre (Broadway), New York*
+*Revival musical · opened 01 May 2003 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -872,12 +1409,13 @@ It is frequently considered one of the crowning achievements of the mid-twentiet
 | Field | Value |
 | --- | --- |
 | Opened | 2003-05-01 |
-| Previewed from | — |
+| Previewed from | 2003-03-31 |
+| Previews | unknown |
 | Closed | 2004-05-30 |
 | Performances | 451 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -888,13 +1426,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Agnes; Ensemble | Chandra Lee Schwartz |
 | Baby June | Alexandra Stevens |
 | Baby June | Heather Tepe |
 | Baby Louise | Addison Timlin |
 | Balloon Girl | Molly Grant Kallins |
+| Balloon Girl; Ensemble | Molly Grant Kallins |
 | Bougeron-Cochon | Tim Federle |
+| Bougeron-Cochon; Ensemble; Farm Boy | Tim Federle |
 | Chauffeur | Brooks Ashmanskas |
+| Cigar; Uncle Jocko | Michael McCormick |
+| Clarence (and his classic clarinet); Ensemble; Newsboy | Stephen Scott Scarpulla |
 | Cow | Sarah Jayne Jensen |
+| Cow; Ensemble; Hollywood Blonde | Dontee Kiehn |
+| Cow; Ensemble; Hollywood Blonde | Sarah Jayne Jensen |
+| Electra; Miss Cratchitt | Julie Halston |
 | Ensemble | Stephen Scott Scarpulla |
 | Ensemble | Chandra Lee Schwartz |
 | Ensemble | Dontee Kiehn |
@@ -902,6 +1448,17 @@ No pre-Broadway engagement recorded.
 | Ensemble | Gina Lamparella |
 | Ensemble | Jenna Gavigan |
 | Ensemble | MacIntyre Dixon |
+| Ensemble; Farm Boy | Joey Dudding |
+| Ensemble; Farm Boy; Kansas | Benjamin Brooks Cohen |
+| Ensemble; Farm Boy; L.A. | Brandon Espinoza |
+| Ensemble; Farm Boy; Yonkers | Matt Bauer |
+| Ensemble; Hollywood Blonde | Ginifer King |
+| Ensemble; Hollywood Blonde | Jenna Gavigan |
+| Ensemble; Hollywood Blonde | Julie Martell |
+| Ensemble; Newsboy | Eamon Foley |
+| Ensemble; Newsboy | Jordan Viscomi |
+| Ensemble; Phil; Weber | MacIntyre Dixon |
+| Ensemble; Rene | Cathy Trien |
 | Farm Boy | David Burtka |
 | Farm Boy | Joey Dudding |
 | Farm Boy | Matt Bauer |
@@ -910,10 +1467,12 @@ No pre-Broadway engagement recorded.
 | Hollywood Blonde | Julie Martell |
 | June | Kate Reinders |
 | Kansas | Benjamin Brooks Cohen |
+| Kringelein; Pop | William Parry |
 | L.A. | Brandon Espinoza |
 | Louise | Tammy Blanchard |
 | Mazeppa | Kate Buddeke |
 | Miss Cratchitt | Julie Halston |
+| Mr. Goldstone; Pastey | Brooks Ashmanskas |
 | Newsboy | Jordan Viscomi |
 | Passenger | Michael McCormick |
 | Performer | Wally Dunn |
@@ -924,17 +1483,55 @@ No pre-Broadway engagement recorded.
 | Rose | Bernadette Peters |
 | Stripper | Cathy Trien |
 | Tessie Tura | Heather Lee |
+| Tulsa | David Burtka |
+| Unnamed role | Gayton Scott |
+| Unnamed role | Maureen Moore |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes | Dontee Kiehn | Understudy/Swing |
+| Baby June; Balloon Girl | Alexandra Stevens | Understudy/Swing |
+| Baby Louise; Newsboy | Molly Grant Kallins | Understudy/Swing |
+| Electra; Mazeppa; Miss Cratchitt; Tessie Tura | Cathy Trien | Understudy/Swing |
+| Electra; Mazeppa; Miss Cratchitt; Tessie Tura | Gina Lamparella | Understudy/Swing |
+| Herbie | William Parry | Understudy/Swing |
+| Herbie | Michael McCormick | Understudy/Swing |
+| June | Chandra Lee Schwartz | Understudy/Swing |
+| June | Jenna Gavigan | Understudy/Swing |
+| Louise | Ginifer King | Understudy/Swing |
+| Louise | Julie Martell | Understudy/Swing |
+| Mr. Goldstone; Pop; Uncle Jocko | MacIntyre Dixon | Understudy/Swing |
+| Rose | Maureen Moore | Understudy/Swing |
+| Swing | Graham Bowen | Understudy/Swing |
+| Swing | Pamela Remler | Understudy/Swing |
+| Swing; Cigar; Kringelein; Mr. Goldstone; Pastey; Pop; Uncle Jocko | Wally Dunn | Understudy/Swing |
+| Tulsa | Tim Federle | Understudy/Swing |
+| Tulsa | Matt Bauer | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cigar; Kringelein; Mr. Goldstone; Pastey; Pop; Uncle Jocko | Patrick Garner | Replacement Performer |
+| Ensemble; Electra; Mazeppa; Miss Cratchitt; Tessie Tura | Lyn Philistine | Replacement Performer |
+| Ensemble; Newsboy | Andrew Capodieci | Replacement Performer |
+| George | Benjamin Brooks Cohen | Replacement Performer |
+| Swing | Brooke Engen | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Bruce Coughlin |
+| Associate Conductor | Ethyl Will |
+| Conductor | Marvin Laird |
+| Musical Director | Marvin Laird |
+| Musical Supervisor | Patrick Vaccariello |
+| Orchestrations | Robert Ginzler, Sid Ramin |
 | associate conductor | Ethyl Will |
 | composer | Jule Styne |
 | dance music arranger | John Kander |
@@ -948,6 +1545,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Choreography | Jerry Mitchell |
+| Associate Choreographer | Jodi Moccia |
+| Associate Director | Peter Lawrence |
+| Director | Sam Mendes |
+| Original Choreography | Jerome Robbins |
 | associate choreographer | Jodi Moccia |
 | associate director | Peter Lawrence |
 | choreographer | Jerome Robbins |
@@ -958,6 +1560,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Patrick Chevillot |
+| Assistant Lighting Designer | Scott Davis, Thom Weaver |
+| Assistant Scenic Designer | Antje Ellermann, Zhanna Gurvich |
+| Associate Scenic Designer | Nancy Thun |
+| Costume Design | Anthony Ward |
+| Hair Design | David Brian Brown |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | Anthony Ward |
+| Sound Design | ACME Sound Partners |
+| U.K. Associate Costume Designer | Christine Rowland |
+| U.S. Associate Costume Designer | Mitchell Bloom |
 | assistant costume designer | Patrick Chevillot |
 | assistant lighting designer | Thom Weaver |
 | assistant scenic designer | Zhanna Gurvich |
@@ -972,6 +1586,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Rachel M Tischler |
+| Casting | Jim Carnahan |
+| Company Manager | Ken Davenport |
+| General Manager | Nina Lannan Associates |
+| General Press Representative | Aperture Public Relations |
+| Press Associate | Aaron Meier, Jackie Green, Jim Byk |
+| Press Representative | Adrian Bryan Brown |
+| Producer | Anita Waxman, Bonnie Comley, Elizabeth Williams, Harvey Weinstein, Michael Watt, Robert Fox, Roger Marino, Ron Kastner, Stewart F Lane, WWLC |
 | advertising | Inc. Spotco |
 | associate company manager | Rachel M Tischler |
 | casting | Jim Carnahan |
@@ -986,12 +1609,29 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Carrie Meconis |
+| Stage Manager | Jim Woolley, Richard Hester |
 | second assistant stage manager | Jim Woolley |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | Bill Ellison |
+| Bass Trombone | Morris Kainuma |
+| Cello | Eileen Folson, Peter Prosser |
+| Concertmaster | Ann Labin |
+| Drums | Cubby O'Brien |
+| French Horn | Roger Wendt |
+| Harp | Grace Paradise |
+| Lead Trumpet | Christian Jaudes |
+| Percussion | Deane Prouty |
+| Piano | Ethyl Will |
+| Reeds | Charles Pillow, Christine MacDonnell, Dennis Anderson, Mort Silver, Ralph Olsen, Ronald Jannelli |
+| Trombone | Bruce Eidem, Michael Seltzer |
+| Trumpet | Bud Burridge, Larry Lunetta |
+| Viola | Richard Brice |
+| Violin | Dana Ianculovici, Maura Giannini |
 | bass | Bill Ellison |
 | bass trombone | Morris Kainuma |
 | cello | Peter Prosser |
@@ -1010,6 +1650,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Dance Arrangements | Marvin Laird |
+| Animal Consultant | Bill Berloni |
+| Assistant Production Supervisor | Patrick Sullivan |
+| Book | Arthur Laurents |
+| Dance Captain | Pamela Remler |
+| Dialect Coach | Tim Monich |
+| Lyrics | Stephen Sondheim |
+| Music | Jule Styne |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | Michael Keller |
+| Original Dance Arrangements | John Kander |
+| Photographer | Joan Marcus |
+| Production Supervisor | Arthur P Siccardi |
+| Rehearsal Pianist | Jim Laev |
+| Special Promotions | Margery Singer Company |
+| Suggested by the Memoirs of | Gypsy Rose Lee |
 | bookwriter | Arthur Laurents |
 | concert master | Ann Labin |
 | dance captain | Pamela Remler |
@@ -1067,12 +1723,9 @@ On the last day of the booking, the star stripper in the burlesque show is arres
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

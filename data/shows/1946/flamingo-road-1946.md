@@ -149,12 +149,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dan Curtis"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "José Ruben"
+      person_id: "60423"
+    - department: "direction"
+      role: "Staging"
       name: "José Ruben"
       person_id: "60423"
     - department: "design"
@@ -169,10 +180,28 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leo Kerz"
+      person_id: "66098"
   producers:
     - role: "producer"
       name: "Rowland Stebbins"
       person_id: "96456"
+    - role: "Producer"
+      name: "Rowland Stebbins"
+      person_id: "96456"
+    - role: "Producer"
+      name: "Laurence Rivers, Inc."
+      person_id: "pbp-laurenceriversinc"
   crew: []
   orchestra: []
   replacements: []
@@ -238,6 +267,7 @@ sources:
 | --- | --- |
 | Opened | 1946-03-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-03-23 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -259,6 +289,7 @@ No pre-Broadway engagement recorded.
 | Boatright | Olvester Polk |
 | Burrell Lassen | Tom Morrison |
 | Dan Curtis | Philip Bourneuf |
+| Dan Curtis | Philip Bourneuf |
 | Fielding Carlisle | Lauren Gilbert |
 | Goldie | Martha Jensen |
 | Grocery Boy | Mahlon Naill |
@@ -277,6 +308,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -285,12 +320,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | José Ruben |
 | director (staging) | José Ruben |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Lighting Design | Leo Kerz |
+| Scenic Design | Watson Barratt |
 | costume designer | Emeline C Roche |
 | lighting designer | Leo Kerz |
 | scenic designer | Watson Barratt |
@@ -299,6 +338,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Laurence Rivers, Inc., Rowland Stebbins |
 | producer | Rowland Stebbins |
 
 ## Stage Crew
@@ -313,6 +353,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From "Flamingo Road" | Robert Wilder |
+| Writer | Robert Wilder, Sally Wilder |
 | playwright | Robert Wilder |
 
 ## Box Office

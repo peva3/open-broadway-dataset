@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-04-04"
-  closing: null
+  closing: "1929-05-01"
 counts:
   previews: null
   performances: 44
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1929-04-04"
-      end: null
+      end: "1929-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fast Young Lady; Miss Miles"
+      performer: "Winifred Carter"
+      person_id: "111943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Desborough Carrom; Sporting Gent"
+      performer: "Knox Herold"
+      person_id: "64080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Algernon Clive; Waiter"
+      performer: "Kenneth Lawton"
+      person_id: "63385"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,7 +192,14 @@ people:
       role: "director (staging)"
       name: "Murray Phillips"
       person_id: "83055"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Murray Phillips"
+      person_id: "83055"
+  producers:
+    - role: "Producer"
+      name: "Murray Phillips"
+      person_id: "83055"
   crew: []
   orchestra: []
   replacements: []
@@ -208,7 +236,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -238,12 +265,13 @@ sources:
 | --- | --- |
 | Opened | 1929-04-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-05-01 |
 | Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -254,12 +282,15 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Algernon Clive | Kenneth Lawton |
+| Algernon Clive; Waiter | Kenneth Lawton |
 | Carolyn Vandeleur | Marie Adels |
 | Charlie Pendragon | Milton Roberts |
 | Colonel Geraldine | Thomas Holding |
+| Desborough Carrom; Sporting Gent | Knox Herold |
 | Dr. Noel | John Ivancovich |
 | Eileen O'Shea | Daphne Warren Wilson |
 | Fast Young Lady | Winifred Carter |
+| Fast Young Lady; Miss Miles | Winifred Carter |
 | Harry Hartley | Frank Hearn |
 | Kyn | John Brewster |
 | Madame Mendizabel | Joan Blaine |
@@ -279,6 +310,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -287,6 +322,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Murray Phillips |
 | director (staging) | Murray Phillips |
 
 ## Design
@@ -295,7 +331,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Murray Phillips |
 
 ## Stage Crew
 
@@ -309,6 +347,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Arranging Writer | Constance Collier |
+| Source Material (from "Suicide Club" and "The Rajah Diamond") | Robert Louis Stevenson |
+| Writer | George Bamman, Hugh A. Anderson |
 | playwright | George Bamman |
 
 ## Box Office
@@ -329,7 +370,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

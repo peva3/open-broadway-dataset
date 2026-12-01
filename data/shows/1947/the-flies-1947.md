@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1947-04-17"
-  closing: null
+  closing: "1947-05-01"
 counts:
   previews: null
   performances: 21
@@ -22,7 +22,7 @@ venues:
     - name: "President Theatre"
       city: "New York"
       start: "1947-04-17"
-      end: null
+      end: "1947-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -45,6 +45,10 @@ people:
       role: "director"
       name: "Paul Ransom"
       person_id: "87929"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Ransom"
+      person_id: "87929"
     - department: "design"
       role: "lighting designer"
       name: "Doris S Einstein"
@@ -57,10 +61,25 @@ people:
       role: "scenic designer"
       name: "Willis Knighton"
       person_id: "111801"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Willis Knighton"
+      person_id: "111801"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mathilda Ziegler"
+      person_id: "76525"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Doris S Einstein"
+      person_id: "24746"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Dramatic Workshop of the New School at the President Theatre"
+      person_id: "pbp-dramaticworkshopofthenewschoolatthepresidenttheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -96,7 +115,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -136,12 +154,13 @@ Sartre incorporates an existentialist theme into the play, having Electra and Or
 | --- | --- |
 | Opened | 1947-04-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1947-05-01 |
 | Performances | 21 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | President Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -159,6 +178,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -167,12 +190,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Ransom |
 | director | Paul Ransom |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mathilda Ziegler |
+| Lighting Design | Doris S Einstein |
+| Scenic Design | Willis Knighton |
 | costume designer | Mathilda Ziegler |
 | lighting designer | Doris S Einstein |
 | scenic designer | Willis Knighton |
@@ -181,6 +208,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Dramatic Workshop of the New School at the President Theatre |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -195,6 +223,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | Stuart Gilbert |
+| Writer | Jean Paul Sartre |
 | playwright | Jean Paul Sartre |
 
 ## Box Office
@@ -221,7 +251,6 @@ Zeus attempts to convince Orestes to atone for his crime, but Orestes says he ca
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

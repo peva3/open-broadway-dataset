@@ -205,6 +205,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hanan [Alternate]; Henoch"
+      performer: "Nissim Azikri"
+      person_id: "85022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Relative; Meir [Alternate]"
+      performer: "Itzchak Bareket"
+      person_id: "49077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frieda"
+      performer: "Bat-Ami"
+      person_id: "pbp-batami"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hanan; Henoch [Alternate]"
+      performer: "Jehuda Efroni"
+      person_id: "54378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dalfon; Michael"
+      performer: "Raphael Klachkin"
+      person_id: "91416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dresl; Gnessia"
+      performer: "Judith Kronenfeld"
+      person_id: "60709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leah [Alternate]"
+      performer: "Pnina Perah"
+      person_id: "90260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shalom; Talmudist III [Alternate]"
+      performer: "Israel Rubinczyk"
+      person_id: "49063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Asher; Mendal"
+      performer: "Shmuel Segal"
+      person_id: "99982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gittel; Gnessia [Alternate]"
+      performer: "Ada Tal"
+      person_id: "730"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -217,8 +287,20 @@ people:
       role: "director"
       name: "I Vakhtangov"
       person_id: "47879"
+    - department: "direction"
+      role: "Director"
+      name: "Eugene Vakhtangov"
+      person_id: "32462"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michedelov"
+      person_id: "pbp-michedelov"
     - department: "design"
       role: "scenic designer"
+      name: "N Altman"
+      person_id: "83240"
+    - department: "design"
+      role: "Scenic Design"
       name: "N Altman"
       person_id: "83240"
   producers:
@@ -228,6 +310,15 @@ people:
     - role: "producer"
       name: "Little Theater Inc"
       person_id: "68111"
+    - role: "Producer"
+      name: "Little Theater Inc"
+      person_id: "68111"
+    - role: "Producer"
+      name: "America-Israel Cultural Foundation"
+      person_id: "pbp-americaisraelculturalfoundation"
+    - role: "Original Producer"
+      name: "The National Theatre of Israel"
+      person_id: "pbp-thenationaltheatreofisrael"
   crew: []
   orchestra: []
   replacements: []
@@ -301,6 +392,7 @@ The play, which depicts the possession of a young woman by the malicious spirit 
 | --- | --- |
 | Opened | 1964-02-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1964-03-22 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -316,18 +408,27 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Relative; Meir [Alternate] | Itzchak Bareket |
 | Asher | Shmuel Segal |
+| Asher; Mendal | Shmuel Segal |
 | Batia | Tikva Mor |
 | Bobcha | Hanelle Hendler |
+| Dalfon; Michael | Raphael Klachkin |
 | Dresl | Judith Kronenfeld |
+| Dresl; Gnessia | Judith Kronenfeld |
 | Dwossia | Niura Shein |
 | Elke | Yael Druyanof |
 | Frieda | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Frieda | Bat-Ami |
+| Gittel; Gnessia [Alternate] | Ada Tal |
 | Gnessia | Ada Tal |
 | Hanan | Nissim Azikri |
+| Hanan [Alternate]; Henoch | Nissim Azikri |
+| Hanan; Henoch [Alternate] | Jehuda Efroni |
 | Henoch | Jehuda Efroni |
 | Leah | Eva Lion |
 | Leah | Pnina Perah |
+| Leah [Alternate] | Pnina Perah |
 | Meir | Itzchak Bareket |
 | Meir | Nachum Buchman |
 | Messenger | Ari Kutai |
@@ -336,6 +437,7 @@ No pre-Broadway engagement recorded.
 | Rabbi Anzriel | Shimon Finkel |
 | Raphael | Aharon Meskin |
 | Reb Sender | Shmuel Rodensky |
+| Shalom; Talmudist III [Alternate] | Israel Rubinczyk |
 | Talmudist I | Haim Amitai |
 | Talmudist II | Shlomo Brook |
 | Talmudist III | Israel Rubinczyk |
@@ -348,6 +450,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -356,6 +462,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Michedelov |
+| Director | Eugene Vakhtangov |
 | choreographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | director | I Vakhtangov |
 
@@ -363,12 +471,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | N Altman |
 | scenic designer | N Altman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Benjamin Rothman |
+| Original Producer | The National Theatre of Israel |
+| Press Representative | David Lipsky, Lawrence Witchel |
+| Producer | America-Israel Cultural Foundation, Little Theater Inc |
 | producer | Little Theater Inc |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -384,6 +497,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | I. Engel |
+| Production Supervisor | Zvi Friedland |
+| Translation | H. N. Bialik |
+| Writer | S Ansky |
 | playwright | S Ansky |
 | production supervisor | Zvi Friedland |
 

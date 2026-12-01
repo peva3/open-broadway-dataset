@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-11-29"
   opening: "1971-12-19"
   closing: "1972-03-11"
 counts:
-  previews: null
+  previews: 24
   performances: 97
   intermissions: 1
 runtime_minutes: null
@@ -113,8 +113,24 @@ people:
       role: "vocal music arranger"
       name: "Helen Miller"
       person_id: "45457"
+    - department: "music"
+      role: "Musical Director"
+      name: "Clay Fullum"
+      person_id: "18899"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Helen Miller"
+      person_id: "45457"
+    - department: "music"
+      role: "Music orchestrations"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
     - department: "direction"
       role: "director"
+      name: "Tom O'Horgan"
+      person_id: "105542"
+    - department: "direction"
+      role: "Director"
       name: "Tom O'Horgan"
       person_id: "105542"
     - department: "design"
@@ -137,6 +153,22 @@ people:
       role: "scenic designer"
       name: "Robin Wagner"
       person_id: "95189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Dodd"
+      person_id: "57283"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gary Harris"
+      person_id: "37712"
   producers:
     - role: "associate producer"
       name: "John M Nagel"
@@ -144,6 +176,21 @@ people:
     - role: "producer (in association with)"
       name: "RCA Records"
       person_id: "90811"
+    - role: "Producer"
+      name: "Tom O'Horgan"
+      person_id: "105542"
+    - role: "Producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
+    - role: "Producer"
+      name: "Lawrence Kasha"
+      person_id: "65327"
+    - role: "Associate Producer"
+      name: "Harvey Milk"
+      person_id: "44588"
+    - role: "Associate Producer"
+      name: "John M Nagel"
+      person_id: "58024"
   crew:
     - role: "stage manager"
       name: "Daniel Landau"
@@ -151,6 +198,12 @@ people:
     - role: "production stage manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
+    - role: "Production Stage Manager"
+      name: "Nicholas Russiyan"
+      person_id: "84610"
+    - role: "Stage Manager"
+      name: "Daniel Landau"
+      person_id: "20978"
   orchestra: []
   replacements: []
 box_office:
@@ -201,7 +254,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -230,7 +282,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1971-12-19 |
-| Previewed from | — |
+| Previewed from | 1971-11-29 |
+| Previews | 24 |
 | Closed | 1972-03-11 |
 | Performances | 97 |
 | Intermissions | 1 |
@@ -262,10 +315,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music orchestrations | Gordon Lowry Harrell |
+| Musical Director | Clay Fullum |
+| Vocal Arrangements | Helen Miller |
 | lyricist | Eve Merriam |
 | musical director | Clay Fullum |
 | orchestrator | Gordon Lowry Harrell |
@@ -275,12 +335,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tom O'Horgan |
 | director | Tom O'Horgan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph G Aulisi |
+| Lighting Design | John Dodd |
+| Scenic Design | Robin Wagner |
+| Sound Design | Gary Harris |
 | associate lighting designer | Jane Reisman |
 | costume designer | Joseph G Aulisi |
 | lighting designer | John Dodd |
@@ -291,6 +356,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Harvey Milk, John M Nagel |
+| Press Representative | Bill Doll, Cindy Reagan, Susan L Schulman, Virginia Holden |
+| Producer | Joseph Kipness, Lawrence Kasha, Tom O'Horgan |
 | associate producer | John M Nagel |
 | press representative | Susan L Schulman |
 | producer (in association with) | RCA Records |
@@ -299,6 +367,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Nicholas Russiyan |
+| Stage Manager | Daniel Landau |
 | production stage manager | Nicholas Russiyan |
 | stage manager | Daniel Landau |
 
@@ -310,6 +380,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the book "The Inner City Mother Goose" | Eve Merriam |
+| Conception | Tom O'Horgan |
+| Lyrics | Eve Merriam |
+| Music | Helen Miller |
+| Music arrangements | Gordon Lowry Harrell |
+| Produced in association with | RCA Records |
 | conceiver | Tom O'Horgan |
 
 ## Box Office
@@ -336,7 +412,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

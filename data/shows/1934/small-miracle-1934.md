@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-09-26"
-  closing: null
+  closing: "1935-01-05"
 counts:
   previews: null
   performances: 117
@@ -22,7 +22,7 @@ venues:
     - name: "John Golden Theatre"
       city: "New York"
       start: "1934-09-26"
-      end: null
+      end: "1935-01-05"
       note: null
   pre_broadway:
     flagged: false
@@ -205,6 +205,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Repair Man"
+      performer: "James C Lane"
+      person_id: "51284"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,12 +220,23 @@ people:
       role: "director (staging)"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Staging"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
   producers:
     - role: "producer"
+      name: "Courtney Burr"
+      person_id: "19901"
+    - role: "Producer"
       name: "Courtney Burr"
       person_id: "19901"
   crew: []
@@ -256,7 +274,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -296,12 +313,13 @@ It was Krasna's second play, written in the evenings while he was working as a C
 | --- | --- |
 | Opened | 1934-09-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-01-05 |
 | Performances | 117 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -329,6 +347,7 @@ No pre-Broadway engagement recorded.
 | Mac Mason | Wyrley Birch |
 | Mae Danish | Elspeth Eric |
 | Mrs. Madison | Violet Barney |
+| Repair Man | James C Lane |
 | Repair Man | James Lane |
 | Second Girl | Nancy Vane |
 | Stanley Madison | George Lambert |
@@ -343,6 +362,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -351,18 +374,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Abbott |
 | director (staging) | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Courtney Burr |
 | producer | Courtney Burr |
 
 ## Stage Crew
@@ -377,6 +403,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Norman Krasna |
 | playwright | Norman Krasna |
 
 ## Box Office
@@ -397,7 +424,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

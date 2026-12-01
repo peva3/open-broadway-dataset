@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-08-27"
-  closing: null
+  closing: "1928-12-15"
 counts:
   previews: null
   performances: 128
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1928-08-27"
-      end: null
+      end: "1928-12-15"
       note: null
   pre_broadway:
     flagged: false
@@ -233,6 +233,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Baddock"
+      performer: "Granville Bates"
+      person_id: "41840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vickery"
+      performer: "George Spelvin"
+      person_id: "39424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kenner"
+      performer: "J.h. Stoddart"
+      person_id: "82750"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -241,10 +262,20 @@ people:
       role: "director (staging)"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Staging"
+      name: "George Abbott"
+      person_id: "38274"
   producers:
     - role: "producer"
       name: "H S Kraft"
       person_id: "42715"
+    - role: "Producer"
+      name: "Thomas E Jackson"
+      person_id: "104442"
+    - role: "Producer"
+      name: "HS Kraft"
+      person_id: "42821"
   crew: []
   orchestra: []
   replacements: []
@@ -280,7 +311,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -321,12 +351,13 @@ Morehouse was a journalist who had worked for several different newspapers. The 
 | --- | --- |
 | Opened | 1928-08-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-12-15 |
 | Performances | 128 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -338,6 +369,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Abner Pennyfather | Duncan Penwarden |
 | Alonzo | Harry Levian |
+| Baddock | Granville Bates |
 | Bellflower | Russel Crouse |
 | Braddock | Granville Bates |
 | Branch | Philip Wood |
@@ -351,6 +383,7 @@ No pre-Broadway engagement recorded.
 | Haley | Harold Grau |
 | Kelly | William Pawley |
 | Kenner | JH Stoddart |
+| Kenner | J.h. Stoddart |
 | McBee | Millard Mitchell |
 | McManahan | Francis Pierlot |
 | Myra May | Helen Flint |
@@ -362,6 +395,7 @@ No pre-Broadway engagement recorded.
 | Second Waiter | George Humbert |
 | Sweezer | Elmer Cornell |
 | Ted Hanley | Paul Clare |
+| Vickery | George Spelvin |
 | Vickery | George Spelvin Jr. |
 | Western Union Messenger | Louis Halprin |
 | Wick Snell | John Cromwell |
@@ -372,6 +406,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -380,6 +418,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Abbott |
 | director (staging) | George Abbott |
 
 ## Design
@@ -390,6 +429,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | HS Kraft, Thomas E Jackson |
 | producer | H S Kraft |
 
 ## Stage Crew
@@ -404,6 +444,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ward Morehouse |
 | playwright | Ward Morehouse |
 
 ## Box Office
@@ -424,7 +465,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

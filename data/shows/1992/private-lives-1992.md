@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-02-11"
   opening: "1992-02-20"
   closing: "1992-03-22"
 counts:
-  previews: null
+  previews: 11
   performances: 37
   intermissions: 0
 runtime_minutes: null
@@ -79,7 +79,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Amanda Prynne"
+      performer: "Mary Layne"
+      person_id: "75979"
+      covers: null
+      start: null
+      end: null
+    - character: "Elyot Chase; Victor Prynne"
+      performer: "Guy Paul"
+      person_id: "42363"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -89,6 +101,18 @@ people:
       person_id: "7444"
     - department: "direction"
       role: "fight director"
+      name: "Ellen Saland"
+      person_id: "30002"
+    - department: "direction"
+      role: "Director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "direction"
+      role: "Tango choreography"
+      name: "Michael Smuin"
+      person_id: "79189"
+    - department: "direction"
+      role: "Fight Director"
       name: "Ellen Saland"
       person_id: "30002"
     - department: "design"
@@ -107,6 +131,22 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Loren Sherman"
+      person_id: "68543"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
   producers:
     - role: "producer"
       name: "Charles H Duggan"
@@ -114,11 +154,20 @@ people:
     - role: "producer (by arrangement with)"
       name: "Michael Codron"
       person_id: "78543"
+    - role: "Producer"
+      name: "Charles H Duggan"
+      person_id: "16399"
   crew:
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "stage manager"
+      name: "Judith Binus"
+      person_id: "60673"
+    - role: "Production Stage Manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "Stage Manager"
       name: "Judith Binus"
       person_id: "60673"
   orchestra: []
@@ -181,11 +230,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -222,7 +268,8 @@ After touring the British provinces, the play opened the new Phoenix Theatre in 
 | Field | Value |
 | --- | --- |
 | Opened | 1992-02-20 |
-| Previewed from | — |
+| Previewed from | 1992-02-11 |
+| Previews | 11 |
 | Closed | 1992-03-22 |
 | Performances | 37 |
 | Intermissions | 0 |
@@ -250,7 +297,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amanda Prynne | Mary Layne | Understudy/Swing |
+| Elyot Chase; Victor Prynne | Guy Paul | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -260,6 +314,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arvin Brown |
+| Fight Director | Ellen Saland |
+| Tango choreography | Michael Smuin |
 | director | Arvin Brown |
 | fight director | Ellen Saland |
 
@@ -267,6 +324,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Ivey Long |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Loren Sherman |
+| Sound Design | Thomas Morse |
 | costume designer | William Ivey Long |
 | lighting designer | Richard Nelson |
 | scenic designer | Loren Sherman |
@@ -276,6 +337,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Johnson Liff Associates |
+| Company Manager | Kim Sellon |
+| General Manager | Marvin A. Krauss Associates |
+| Press Representative | The Pete Sanders Group |
+| Producer | Charles H Duggan |
 | advertising | Inc. Serino Coyne |
 | casting | Johnson Liff  Zerman |
 | company manager | Kim Sellon |
@@ -288,6 +355,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Franklin Keysar |
+| Stage Manager | Judith Binus |
 | production stage manager | Franklin Keysar |
 | stage manager | Judith Binus |
 
@@ -299,6 +368,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Miss Collins' Evening Gown | Nolan Miller |
+| Produced by arrangement with / Originally produced in September, 1990 at the Aldwich Theatre by | Michael Codron |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -341,14 +413,10 @@ The next morning Amanda tries to sneak away early but is surprised to find Sibyl
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

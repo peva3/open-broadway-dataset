@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-03-29"
   opening: "1972-04-09"
   closing: "1973-06-23"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1972-04-09"
       end: "1973-06-23"
@@ -311,7 +311,145 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "\"Chicago\" Singer; Cabdriver; Knuckles's Gang"
+      performer: "Ken Ayers"
+      person_id: "63134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bass; Sunbather"
+      performer: "Nicole Barth"
+      person_id: "84768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellboy; Spats's Gang"
+      performer: "Andy Bew"
+      person_id: "pbp-andybew"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Chicago\" Singer; Train Conductor"
+      performer: "George Blackwell"
+      person_id: "38387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Saxophone; Sunbather"
+      performer: "Pamela Blair"
+      person_id: "86612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Chicago\" Singer; Knuckles Norton"
+      performer: "Dick Bonelle"
+      person_id: "23442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga; Saxophone; Sunbather"
+      performer: "Eileen Casey"
+      person_id: "28730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trombone"
+      performer: "Terry Cullen"
+      person_id: "103527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Chicago\" Singer; Poker Player"
+      performer: "Igors Gavon"
+      person_id: "48113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sunbather"
+      performer: "Robin Hoctor"
+      person_id: "95138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trumpet"
+      performer: "Leslie Latham"
+      person_id: "66716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Saxophone; Sunbather"
+      performer: "Debra Lyman"
+      person_id: "22736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sunbather"
+      performer: "Peggy Lyman"
+      person_id: "88616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Saxophone; Sunbather"
+      performer: "Sally Neal"
+      person_id: "97962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trumpet"
+      performer: "Marilou Sirinek"
+      person_id: "73807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sunbather"
+      performer: "Pamela Sousa"
+      person_id: "86686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trombone"
+      performer: "Kathleen Witmer"
+      person_id: "62568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Saxophone"
+      performer: "Mary Zahn"
+      person_id: "76357"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Sandra Brewer"
+      person_id: "98466"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Denny Martin Flinn"
+      person_id: "23095"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -331,6 +469,18 @@ people:
       role: "orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Musical Director"
+      name: "Elliot Lawrence"
+      person_id: "30056"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Elliot Lawrence"
+      person_id: "30056"
     - department: "direction"
       role: "associate choreographer"
       name: "Bert Michaels"
@@ -339,6 +489,18 @@ people:
       role: "director/choreographer"
       name: "Gower Champion"
       person_id: "41384"
+    - department: "direction"
+      role: "Director"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Bert Michaels"
+      person_id: "9897"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -355,8 +517,31 @@ people:
       role: "scenic designer"
       name: "Robin Wagner"
       person_id: "95189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Hair Styles"
+      name: "Joe Tubens"
+      person_id: "56528"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Joe Cranzano"
+      person_id: "56281"
   producers:
     - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
       name: "David Merrick"
       person_id: "22057"
   crew:
@@ -369,8 +554,69 @@ people:
     - role: "stage manager"
       name: "Henry Velez"
       person_id: "46426"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "Stage Manager"
+      name: "Henry Velez"
+      person_id: "46426"
+    - role: "Assistant Stage Manager"
+      name: "Robert St Clair"
+      person_id: "94833"
+  orchestra:
+    - instrument: "Drums"
+      performer: "Pamela Blair"
+      person_id: "86612"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert L Hultman"
+      person_id: "94367"
+      character: "\"Chicago\" Singer; Knuckles's Gang"
+    - role: "Replacement Performer"
+      name: "Karen Kristin"
+      person_id: "61799"
+      character: "Bass"
+    - role: "Replacement Performer"
+      name: "Don Percassi"
+      person_id: "24063"
+      character: "Cabdriver"
+    - role: "Replacement Performer"
+      name: "Mary Zahn"
+      person_id: "76357"
+      character: "Dolores"
+    - role: "Replacement Performer"
+      name: "George Blackwell"
+      person_id: "38387"
+      character: "Knuckles's Gang"
+    - role: "Replacement Performer"
+      name: "Lana Sloniger"
+      person_id: "64548"
+      character: "Olga; Trumpet"
+    - role: "Replacement Performer"
+      name: "Lynne Gannaway"
+      person_id: "70498"
+      character: "Saxophone"
+    - role: "Replacement Performer"
+      name: "Marianne Selbert"
+      person_id: "73290"
+      character: "Saxophone"
+    - role: "Replacement Performer"
+      name: "Richard Maxon"
+      person_id: "92968"
+      character: "Spats's Gang"
+    - role: "Replacement Performer"
+      name: "Pamela Blair"
+      person_id: "86612"
+      character: "Sugar Kane"
+    - role: "Replacement Performer"
+      name: "Lauren Draper"
+      person_id: "pbp-laurendraper"
+      character: "Trumpet"
+    - role: "Replacement Performer"
+      name: "Gene Cooper"
+      person_id: "37918"
+      character: "Union Contractor"
 box_office:
   source: null
   first_week: null
@@ -460,12 +706,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -489,7 +732,7 @@ sources:
 
 # Sugar
 
-*Original musical · opened 09 April 1972 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 09 April 1972 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -501,12 +744,13 @@ The musical's name, spotlighting the lead female character, resulted from produc
 | Field | Value |
 | --- | --- |
 | Opened | 1972-04-09 |
-| Previewed from | — |
+| Previewed from | 1972-03-29 |
+| Previews | unknown |
 | Closed | 1973-06-23 |
 | Performances | 505 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -519,6 +763,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "Chicago" Singer | Hal Norman |
 | "Chicago" Singer | Ken Ayers |
+| "Chicago" Singer; Cabdriver; Knuckles's Gang | Ken Ayers |
+| "Chicago" Singer; Knuckles Norton | Dick Bonelle |
+| "Chicago" Singer; Poker Player | Igors Gavon |
+| "Chicago" Singer; Train Conductor | George Blackwell |
+| Bass; Sunbather | Nicole Barth |
+| Bellboy; Spats's Gang | Andy Bew |
 | Bienstock | Alan Kass |
 | Drums | Linda Gandell |
 | Dude | Gerard Brentte |
@@ -528,13 +778,18 @@ No pre-Broadway engagement recorded.
 | Knuckles's Gang | Dale Muchmore |
 | Knuckles's Gang | Alexander Orfaly |
 | Knuckles's Gang | Richard Maxon |
+| Olga; Saxophone; Sunbather | Eileen Casey |
 | Osgood Fielding, Jr. | Cyril Ritchard |
 | Performer | Denny Martin Flinn |
 | Piano | Harriett Conrad |
 | Poker Player | Igors Gavon |
+| Saxophone | Mary Zahn |
 | Saxophone | Pamela Blair |
 | Saxophone (Society Syncopaters) | Mary Zahn |
 | Saxophone (Society Syncopaters) | Sally Neal |
+| Saxophone; Sunbather | Debra Lyman |
+| Saxophone; Sunbather | Pamela Blair |
+| Saxophone; Sunbather | Sally Neal |
 | Spats Palazzo | Steve Condos |
 | Spats's Gang | Don Percassi |
 | Spats's Gang | Gene Cooper |
@@ -545,6 +800,9 @@ No pre-Broadway engagement recorded.
 | Sugar Kane | Elaine Joyce |
 | Sunbather | Debra Lyman |
 | Sunbather | Eileen Casey |
+| Sunbather | Pamela Sousa |
+| Sunbather | Peggy Lyman |
+| Sunbather | Robin Hoctor |
 | Sunbathers | Nicole Barth |
 | Sunbathers | Pamela Sousa |
 | Sunbathers | Peggy Lyman |
@@ -553,8 +811,12 @@ No pre-Broadway engagement recorded.
 | Swing Dancer | Denny Martin Finn |
 | Swing Dancer | Sandra Brewer |
 | Train Conductor | George Blackwell |
+| Trombone | Terry Cullen |
+| Trombone | Kathleen Witmer |
 | Trombone (Society Syncopaters) | Terry Cullen |
 | Trombone (Society Syncopaters) | Kathleen Witmer |
+| Trumpet | Leslie Latham |
+| Trumpet | Marilou Sirinek |
 | Trumpet (Society Syncopaters) | Leslie Latham |
 | Trumpet (Society Syncopaters) | Marilou Sirinek |
 
@@ -562,12 +824,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Denny Martin Flinn | Understudy/Swing |
+| Swing | Sandra Brewer | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Chicago" Singer; Knuckles's Gang | Robert L Hultman | Replacement Performer |
+| Bass | Karen Kristin | Replacement Performer |
+| Cabdriver | Don Percassi | Replacement Performer |
+| Dolores | Mary Zahn | Replacement Performer |
+| Knuckles's Gang | George Blackwell | Replacement Performer |
+| Olga; Trumpet | Lana Sloniger | Replacement Performer |
+| Saxophone | Lynne Gannaway | Replacement Performer |
+| Saxophone | Marianne Selbert | Replacement Performer |
+| Spats's Gang | Richard Maxon | Replacement Performer |
+| Sugar Kane | Pamela Blair | Replacement Performer |
+| Trumpet | Lauren Draper | Replacement Performer |
+| Union Contractor | Gene Cooper | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | Elliot Lawrence |
+| Vocal Arrangements | Elliot Lawrence |
 | composer | Jule Styne |
 | dance music arranger | John Berkman |
 | musical director | Elliot Lawrence |
@@ -577,6 +862,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Bert Michaels |
+| Choreographer | Gower Champion |
+| Director | Gower Champion |
 | associate choreographer | Bert Michaels |
 | director/choreographer | Gower Champion |
 
@@ -584,6 +872,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Hair Styles | Joe Tubens |
+| Lighting Design | Martin Aronstein |
+| Make-Up Design | Joe Cranzano |
+| Scenic Design | Robin Wagner |
 | costume designer | Alvin Colt |
 | lighting designer | Martin Aronstein |
 | make-up designer | Joe Cranzano |
@@ -593,6 +886,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Casting | Geri Windsor |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
+| Press Representative | Harvey B Sabinson, Sandra Manley |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | casting | Geri Windsor |
 | company manager | Vince McKnight |
@@ -604,18 +903,34 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert St Clair |
+| Production Stage Manager | Charles Blackwell |
+| Stage Manager | Henry Velez |
 | assistant stage manager | Bob St Clair |
 | production stage manager | Charles Blackwell |
 | stage manager | Henry Velez |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Drums | Pamela Blair |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Based on a story by | Robert Thoeren |
+| Dance Arrangements | John Berkman |
+| Dance Captain | Sandra Brewer |
+| From the screenplay "Some Like It Hot" | Billy Wilder, I.A.L. Diamond |
+| Lyrics | Bob Merrill |
+| Music | Jule Styne |
+| Music Contractor | Elliot Lawrence |
+| Photographer | Martha Swope |
+| Production Associate | Samuel Liff |
+| Supervisor Music Copyist | Thomas Brown |
+| Writer | Peter Stone |
 | assistant to mr. aronstein | Lawrence Metzler |
 | assistant to mr. colt | Domingo Rodriguez |
 | assistant to mr. merrick | Helen Nickerson |
@@ -657,14 +972,12 @@ Total chaos erupts when Spats and his gang descend upon the hotel and realize wh
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

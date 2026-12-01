@@ -345,6 +345,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "General Von Hoff"
+      performer: "William H Pringle"
+      person_id: "110769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Ziemsen"
+      performer: "Bernard Paté"
+      person_id: "9663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ensemble"
+      performer: "David L Green"
+      person_id: "21943"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -353,12 +374,23 @@ people:
       role: "director"
       name: "Lee Elmore"
       person_id: "65608"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Elmore"
+      person_id: "65608"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "Harry Green"
+      person_id: "44003"
+    - role: "Producer"
       name: "Harry Green"
       person_id: "44003"
   crew: []
@@ -426,6 +458,7 @@ sources:
 | --- | --- |
 | Opened | 1944-09-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-09-23 |
 | Performances | 20 |
 | Intermissions | 0 |
@@ -471,13 +504,16 @@ No pre-Broadway engagement recorded.
 | Ensemble | Peter Barbier |
 | Ensemble | Renee Renay |
 | Ensemble | Roland Green |
+| Ensemble; Ensemble | David L Green |
 | Franz | Richard Bolton |
 | Fyodor Semionitch | John Paul |
 | General Gensler | Stephen Roberts |
 | General Von Bruck | Arthur Vinton |
 | General Von Bruck | Arthur Winton |
+| General Von Hoff | William H Pringle |
 | General Von Hoff | William Pringle |
 | General Ziemsen | Bernard Pate |
+| General Ziemsen | Bernard Paté |
 | Karl | Frederick Coe |
 | Kolya | Ronnie Jacoby |
 | Marpha | Jan Sherwood |
@@ -493,6 +529,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -501,18 +541,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lee Elmore |
 | director | Lee Elmore |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Harry Green |
 | producer | Harry Green |
 
 ## Stage Crew
@@ -527,6 +570,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Leo Birinski |
 | playwright | Leo Birinski |
 
 ## Box Office

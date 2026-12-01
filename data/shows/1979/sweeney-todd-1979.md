@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-02-06"
   opening: "1979-03-01"
   closing: "1980-06-29"
 counts:
@@ -234,7 +234,227 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Dorothy Loudon"
+      person_id: "25242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Hearn"
+      person_id: "38879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cris Groenendaal"
+      person_id: "20037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betsy Joslyn"
+      person_id: "10395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Company"
+      performer: "Duane Bodin"
+      person_id: "25856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Company"
+      performer: "Walter Charles"
+      person_id: "108975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Company"
+      performer: "Carole Doscher"
+      person_id: "14865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Company"
+      performer: "Nancy Eaton"
+      person_id: "83470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Company"
+      performer: "Mary Pat Green"
+      person_id: "76363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Company"
+      performer: "Cris Groenendaal"
+      person_id: "20037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Company"
+      performer: "Skip Harris"
+      person_id: "100382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Company"
+      performer: "Marthe Ihde"
+      person_id: "75190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Company"
+      performer: "Betsy Joslyn"
+      person_id: "10395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Company"
+      performer: "Nancy Killmer"
+      person_id: "83515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Company"
+      performer: "Frank Kopyc"
+      person_id: "35644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Company"
+      performer: "Spain Logue"
+      person_id: "100657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Company"
+      performer: "Craig Lucas"
+      person_id: "19977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Company"
+      performer: "Pamela McLernon"
+      person_id: "86660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Company"
+      performer: "Duane Morris"
+      person_id: "25867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jonas Fogg; Member of the Company"
+      performer: "Robert Ousley"
+      person_id: "94627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Company"
+      performer: "Richard Warren Pugh"
+      person_id: "93244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Company"
+      performer: "Maggie Task"
+      person_id: "71653"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Heather B Withers"
+      person_id: "44847"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Robert Hendersen"
+      person_id: "94238"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Lovett"
+      performer: "Maggie Task"
+      person_id: "71653"
+      covers: null
+      start: null
+      end: null
+    - character: "Sweeney Todd"
+      performer: "Walter Charles"
+      person_id: "108975"
+      covers: null
+      start: null
+      end: null
+    - character: "Anthony Hope"
+      performer: "Cris Groenendaal"
+      person_id: "20037"
+      covers: null
+      start: null
+      end: null
+    - character: "Johanna"
+      performer: "Betsy Joslyn"
+      person_id: "10395"
+      covers: null
+      start: null
+      end: null
+    - character: "The Beadle"
+      performer: "Richard Warren Pugh"
+      person_id: "93244"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Turpin"
+      performer: "Robert Ousley"
+      person_id: "94627"
+      covers: null
+      start: null
+      end: null
+    - character: "Tobias Ragg"
+      performer: "Skip Harris"
+      person_id: "100382"
+      covers: null
+      start: null
+      end: null
+    - character: "Pirelli"
+      performer: "Frank Kopyc"
+      person_id: "35644"
+      covers: null
+      start: null
+      end: null
+    - character: "Beggar Woman"
+      performer: "Pamela McLernon"
+      person_id: "86660"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -254,6 +474,18 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Les Scott"
+      person_id: "66611"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "technical director"
       name: "Arthur Siccardi"
@@ -266,6 +498,14 @@ people:
       role: "choreographer"
       name: "Larry Fuller"
       person_id: "64698"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - department: "design"
       role: "make-up designer"
       name: "Barbara Kelly"
@@ -294,6 +534,26 @@ people:
       role: "hair and wig designer"
       name: "Lyn Quiyou"
       person_id: "70367"
+    - department: "design"
+      role: "Costume Design"
+      name: "Franne Lee"
+      person_id: "36234"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Lyn Quiyou"
+      person_id: "70367"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Barbara Kelly"
+      person_id: "8274"
   producers:
     - role: "producer"
       name: "Charles Woodward"
@@ -307,6 +567,30 @@ people:
     - role: "associate producer"
       name: "Marc Howard"
       person_id: "72009"
+    - role: "Producer"
+      name: "Richard Barr"
+      person_id: "92496"
+    - role: "Producer"
+      name: "Charles Woodward"
+      person_id: "17177"
+    - role: "Producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+    - role: "Producer"
+      name: "Mary Lea Johnson"
+      person_id: "pbp-maryleajohnson"
+    - role: "Producer"
+      name: "Martin Richards"
+      person_id: "75342"
+    - role: "Associate Producer"
+      name: "Marc Howard"
+      person_id: "72009"
+    - role: "Assistant to the Producers"
+      name: "Jerry Sirchia"
+      person_id: "55025"
+    - role: "Assistant to the Producers"
+      name: "Sam Crothers"
+      person_id: "98065"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
@@ -317,8 +601,52 @@ people:
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
+      name: "Ruth E Rinklin"
+      person_id: "97133"
+    - role: "Assistant Stage Manager"
+      name: "Arthur Masella"
+      person_id: "7174"
+    - role: "Assistant Stage Manager"
+      name: "Larry Mengden"
+      person_id: "64752"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert Hendersen"
+      person_id: "94238"
+      character: "Anthony Hope"
+    - role: "Replacement Performer"
+      name: "Carolyn Marlow"
+      person_id: "15040"
+      character: "Member of the Company"
+    - role: "Replacement Performer"
+      name: "Kevin Marcum"
+      person_id: "63670"
+      character: "Member of the Company"
+    - role: "Replacement Performer"
+      name: "Nancy Callman"
+      person_id: "83437"
+      character: "Member of the Company"
+    - role: "Replacement Performer"
+      name: "Candace Rogers"
+      person_id: "14122"
+      character: "Member of the Company; Johanna"
+    - role: "Replacement Performer"
+      name: "Michael Kalinyen"
+      person_id: "pbp-michaelkalinyen"
+      character: "Member of the Company; The Beadle"
+    - role: "Replacement Performer"
+      name: "Denise Lor"
+      person_id: "22970"
+      character: "Mrs. Lovett"
+    - role: "Replacement Performer"
+      name: "Marge Redmond"
+      person_id: "72754"
+      character: "Mrs. Lovett"
 box_office:
   source: null
   first_week: null
@@ -483,11 +811,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -524,7 +850,8 @@ Sweeney Todd opened on Broadway in 1979 and in the West End in 1980. It won the 
 | Field | Value |
 | --- | --- |
 | Opened | 1979-03-01 |
-| Previewed from | — |
+| Previewed from | 1979-02-06 |
+| Previews | unknown |
 | Closed | 1980-06-29 |
 | Performances | 557 |
 | Intermissions | 1 |
@@ -543,24 +870,42 @@ No pre-Broadway engagement recorded.
 | Anthony Hope | Victor Garber |
 | Beggar Woman | Merle Louise |
 | Johanna | Sarah Rice |
+| Jonas Fogg; Member of the Company | Robert Ousley |
 | Judge Turpin | Edmund Lyndeck |
 | Member of The Company | Skip Harris |
+| Member of the Company | Skip Harris |
 | Member of The Company | Spain Logue |
+| Member of the Company | Spain Logue |
 | Member of The Company | Betsy Joslyn |
+| Member of the Company | Betsy Joslyn |
 | Member of The Company | Walter Charles |
+| Member of the Company | Walter Charles |
 | Member of The Company | Carole Doscher |
+| Member of the Company | Carole Doscher |
 | Member of The Company | Craig Lucas |
+| Member of the Company | Craig Lucas |
 | Member of The Company | Cris Groenendaal |
+| Member of the Company | Cris Groenendaal |
 | Member of The Company | Duane Bodin |
+| Member of the Company | Duane Bodin |
 | Member of The Company | Duane Morris |
+| Member of the Company | Duane Morris |
 | Member of The Company | Frank Kopyc |
+| Member of the Company | Frank Kopyc |
 | Member of The Company | Maggie Task |
+| Member of the Company | Maggie Task |
 | Member of The Company | Marthe Ihde |
+| Member of the Company | Marthe Ihde |
 | Member of The Company | Mary Pat Green |
+| Member of the Company | Mary Pat Green |
 | Member of The Company | Nancy Eaton |
+| Member of the Company | Nancy Eaton |
 | Member of The Company | Nancy Killmer |
+| Member of the Company | Nancy Killmer |
 | Member of The Company | Pamela McLernon |
+| Member of the Company | Pamela McLernon |
 | Member of The Company | Richard Warren Pugh |
+| Member of the Company | Richard Warren Pugh |
 | Member of The Company | Robert Ousley |
 | Mrs. Lovett | Angela Lansbury |
 | Performer | Heather B Withers |
@@ -569,17 +914,49 @@ No pre-Broadway engagement recorded.
 | Sweeney Todd | Len Cariou |
 | The Beadle | Jack Eric Williams |
 | Tobias Ragg | Ken Jennings |
+| Unnamed role | Betsy Joslyn |
+| Unnamed role | Cris Groenendaal |
+| Unnamed role | Dorothy Loudon |
+| Unnamed role | George Hearn |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anthony Hope | Cris Groenendaal | Understudy/Swing |
+| Beggar Woman | Pamela McLernon | Understudy/Swing |
+| Johanna | Betsy Joslyn | Understudy/Swing |
+| Judge Turpin | Robert Ousley | Understudy/Swing |
+| Mrs. Lovett | Maggie Task | Understudy/Swing |
+| Pirelli | Frank Kopyc | Understudy/Swing |
+| Sweeney Todd | Walter Charles | Understudy/Swing |
+| Swing | Heather B Withers | Understudy/Swing |
+| Swing | Robert Hendersen | Understudy/Swing |
+| The Beadle | Richard Warren Pugh | Understudy/Swing |
+| Tobias Ragg | Skip Harris | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anthony Hope | Robert Hendersen | Replacement Performer |
+| Member of the Company | Carolyn Marlow | Replacement Performer |
+| Member of the Company | Kevin Marcum | Replacement Performer |
+| Member of the Company | Nancy Callman | Replacement Performer |
+| Member of the Company; Johanna | Candace Rogers | Replacement Performer |
+| Member of the Company; The Beadle | Michael Kalinyen | Replacement Performer |
+| Mrs. Lovett | Denise Lor | Replacement Performer |
+| Mrs. Lovett | Marge Redmond | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Les Scott |
+| Musical Director | Paul Gemignani |
+| Orchestrations | Jonathan Tunick |
 | assistant musical director | Les Scott |
 | lyricist | Stephen Sondheim |
 | musical director | Paul Gemignani |
@@ -589,6 +966,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Prince |
+| Technical Director | Arthur P Siccardi |
 | choreographer | Larry Fuller |
 | director | Harold Prince |
 | technical director | Arthur Siccardi |
@@ -597,6 +976,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Franne Lee |
+| Hair and Wig Design | Lyn Quiyou |
+| Lighting Design | Ken Billington |
+| Make-Up Design | Barbara Kelly |
+| Sound Design | Jack Mann |
 | costume designer | Franne Lee |
 | hair and wig designer | Lyn Quiyou |
 | lighting designer | Ken Billington |
@@ -609,6 +993,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi, The Entertainment Group of J. W. Thompson |
+| Assistant to the Producers | Jerry Sirchia, Sam Crothers |
+| Associate Producer | Marc Howard |
+| Casting | Joanna Merlin |
+| Company Manager | Drew Murphy, James Mennen |
+| General Manager | Gatchell &amp; Neufeld, Ltd., Peter Neufeld, R. Tyler Gatchell, Jr. |
+| Press Assistant | Philip Rinaldi |
+| Press Associate | Patt Dale, Ruth V. Pivirotto |
+| Press Representative | Mary Bryant |
+| Producer | Charles Woodward, Martin Richards, Mary Lea Johnson, Richard Barr, Robert Fryer |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producers | Jerry Sirchia |
 | associate producer | Marc Howard |
@@ -624,6 +1018,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Arthur Masella, Larry Mengden |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Ruth E Rinklin |
 | assistant stage manager | Larry Mengden |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
@@ -636,6 +1033,23 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Billington | Marcia Madeira |
+| Assistant to Mr. Prince | Ruth Mitchell |
+| Assistant to Ms. Lee | Carr Garnett, Karen Roston |
+| Based on the 1973 play <i>Sweeney Todd</i> by | Christopher Bond |
+| Book | Hugh Wheeler |
+| Dance Captain | Duane Bodin |
+| Dance and Movement | Larry Fuller |
+| Logo Design | Frank Verlizzo |
+| Lyrics | Stephen Sondheim |
+| Management Associate | Douglas C Baker |
+| Music | Stephen Sondheim |
+| Music Preparation | Al Miller, Mathilde Pincus |
+| Music Publisher | Tommy Valando |
+| Produced in Association with | Dean Manos, Judy Manos |
+| Production Assistant | Fran Soeder, Tobias Beckwith |
+| Production Design | Eugene Lee |
+| Rehearsal Pianist | Clay Fullum, James Stenborg |
 | assistant to mr. billington | Marcia Madeira |
 | assistant to mr. lee | Darrell Keister |
 | assistant to mr. prince | Ruth Mitchell |
@@ -681,14 +1095,13 @@ The citizens of London, who act as a Greek chorus throughout the play, drop a bo
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

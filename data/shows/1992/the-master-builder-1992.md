@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-03-11"
   opening: "1992-03-19"
   closing: "1992-04-26"
 counts:
-  previews: null
+  previews: 11
   performances: 44
   intermissions: 0
 runtime_minutes: null
@@ -114,7 +114,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Halvard Solness"
+      performer: "Robert Stattel"
+      person_id: "94840"
+      covers: null
+      start: null
+      end: null
+    - character: "Kaja Fosli"
+      performer: "Nell Balaban"
+      person_id: "84194"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Herdal; Ragnar Brovik"
+      performer: "Bruce Katzman"
+      person_id: "13195"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Aline Solness"
+      performer: "Lucille Patton"
+      person_id: "69937"
+      covers: null
+      start: null
+      end: null
+    - character: "Knut Brovik"
+      performer: "Martin Rudy"
+      person_id: "75348"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -126,6 +156,22 @@ people:
       role: "director"
       name: "Tony Randall"
       person_id: "105952"
+    - department: "direction"
+      role: "Director"
+      name: "Tony Randall"
+      person_id: "105952"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Tony Randall"
+      person_id: "105952"
+    - department: "direction"
+      role: "Foundind Director"
+      name: "Tony Randall"
+      person_id: "105952"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - department: "design"
       role: "scenic designer"
       name: "David Jenkins"
@@ -146,6 +192,26 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Design"
+      name: "Robert Fama"
+      person_id: "94086"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -153,11 +219,23 @@ people:
     - role: "executive producer"
       name: "Manny Kladitis"
       person_id: "71881"
+    - role: "Executive Producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "Producer"
+      name: "National Actors Theatre"
+      person_id: "pbp-nationalactorstheatre"
   crew:
     - role: "production stage manager"
       name: "Glen Gardali"
       person_id: "40919"
     - role: "stage manager"
+      name: "Joe McGuire"
+      person_id: "56421"
+    - role: "Production Stage Manager"
+      name: "Glen Gardali"
+      person_id: "40919"
+    - role: "Stage Manager"
       name: "Joe McGuire"
       person_id: "56421"
   orchestra: []
@@ -225,11 +303,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -265,7 +340,8 @@ The Master Builder (Norwegian: Bygmester Solness, 'Solness the master-builder') 
 | Field | Value |
 | --- | --- |
 | Opened | 1992-03-19 |
-| Previewed from | — |
+| Previewed from | 1992-03-11 |
+| Previews | 11 |
 | Closed | 1992-04-26 |
 | Performances | 44 |
 | Intermissions | 0 |
@@ -298,7 +374,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Herdal; Ragnar Brovik | Bruce Katzman | Understudy/Swing |
+| Halvard Solness | Robert Stattel | Understudy/Swing |
+| Kaja Fosli | Nell Balaban | Understudy/Swing |
+| Knut Brovik | Martin Rudy | Understudy/Swing |
+| Mrs. Aline Solness | Lucille Patton | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -308,6 +394,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Tony Randall |
+| Director | Tony Randall |
+| Foundind Director | Tony Randall |
+| Technical Director | Gene O'Donovan |
 | director | Tony Randall |
 | technical director | Gene O'Donovan |
 
@@ -315,6 +405,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Robert Fama |
+| Lighting Design | Richard Nelson |
+| Scenic Design | David Jenkins |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Patricia Zipprodt |
 | hair designer | Robert Fama |
 | lighting designer | Richard Nelson |
@@ -325,6 +420,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Georgianne Walken, Sheila Jaffe |
+| Company Manager | Erich Hamner |
+| Executive Producer | Manny Kladitis |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR |
+| National Actors Theatre Advertising | Ziff Marketing |
+| Producer | National Actors Theatre |
 | casting | Georgianne Walken |
 | company manager | Erich Hamner |
 | executive producer | Manny Kladitis |
@@ -336,6 +438,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Glen Gardali |
+| Stage Manager | Joe McGuire |
 | production stage manager | Glen Gardali |
 | stage manager | Joe McGuire |
 
@@ -347,6 +451,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Johan Fillinger |
+| Writer | Henrik Ibsen |
 | adaptation | Frank McGuinness |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -383,14 +489,10 @@ During the construction of his most recent project — a new home for himself an
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

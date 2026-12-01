@@ -380,6 +380,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Ethel Merman"
+      person_id: "32134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Adair"
+      person_id: "56736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Female Dancer"
+      performer: "Vanessi"
+      person_id: "pbp-vanessi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "TC Jones"
+      person_id: "102875"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -392,6 +420,14 @@ people:
       role: "vocal music arranger"
       name: "Vernon Duke"
       person_id: "106998"
+    - department: "music"
+      role: "Conductor"
+      name: "Charles Sanford"
+      person_id: "16946"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Vernon Duke"
+      person_id: "106998"
     - department: "direction"
       role: "choreographer"
       name: "Edward Caton"
@@ -400,6 +436,14 @@ people:
       role: "director"
       name: "Rouben Mamoulian"
       person_id: "96432"
+    - department: "direction"
+      role: "Director"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Edward Caton"
+      person_id: "27755"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -408,16 +452,37 @@ people:
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
+      name: "A P Waxman"
+      person_id: "305"
+    - role: "Producer"
       name: "A P Waxman"
       person_id: "305"
   crew:
     - role: "stage manager"
       name: "Don Darcy"
       person_id: "23939"
+    - role: "Stage Manager"
+      name: "Don Darcy"
+      person_id: "23939"
+    - role: "Assistant Stage Manager"
+      name: "Alan Noel"
+      person_id: "1898"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Harold Bayne"
+      person_id: "43213"
+      character: "Singer"
 box_office:
   source: null
   first_week: null
@@ -493,6 +558,7 @@ Sadie Thompson Inn, a historical inn in American Samoa named after Maugham's Sad
 | --- | --- |
 | Opened | 1944-11-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-01-06 |
 | Performances | 60 |
 | Intermissions | 1 |
@@ -512,6 +578,7 @@ No pre-Broadway engagement recorded.
 | Cicely St. Clair | Doris Patston |
 | Corporal Hodgson | Daniel Cobb |
 | Dancer | T C Jones |
+| Dancer | TC Jones |
 | Dancer | Theodora Roosevelt |
 | Dancer | Toni Darnay |
 | Dancer | Virginia Meyer |
@@ -530,6 +597,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Mischa Pompianov |
 | Dancer | Ruth Sobotka |
 | Featured Female Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Featured Female Dancer | Vanessi |
 | Honeypie | Beatrice Kraft |
 | Joe Horn | Ralph Dumke |
 | Lao Lao | Remington Olmstead |
@@ -558,6 +626,8 @@ No pre-Broadway engagement recorded.
 | Singer | Molly Cousley |
 | Singer | Paula Carpino |
 | Singer | Robert Lawrence |
+| Unnamed role | Ethel Merman |
+| Unnamed role | John Adair |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -565,10 +635,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Singer | Harold Bayne | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Charles Sanford |
+| Vocal Arrangements | Vernon Duke |
 | conductor | Charles Sanford |
 | vocal music arranger | Vernon Duke |
 
@@ -576,6 +654,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Edward Caton |
+| Director | Rouben Mamoulian |
 | choreographer | Edward Caton |
 | director | Rouben Mamoulian |
 
@@ -583,6 +663,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Scenic Design | Boris Aronson |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Boris Aronson |
 
@@ -590,6 +672,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John H Potter |
+| Press | Regina Crewe, William Fields |
+| Producer | A P Waxman |
 | company manager | John H Potter |
 | press representative | William Fields |
 | producer | A P Waxman |
@@ -598,6 +683,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alan Noel |
+| Stage Manager | Don Darcy |
 | stage manager | Don Darcy |
 
 ## Orchestra
@@ -608,6 +695,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the Play "Rain" | Clemence Randolph, John Colton |
+| Based on the Short Story "Rain" | W Somerset Maugham |
+| Lyrics | Howard Dietz |
+| Miss Havoc's costumes from the Painting of "Sadie Thompson" | Azadia Newman |
+| Music | Vernon Duke |
+| Writer | Howard Dietz, Rouben Mamoulian |
 | playwright | Rouben Mamoulian |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

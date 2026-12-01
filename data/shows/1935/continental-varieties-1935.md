@@ -86,6 +86,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "King Lan Chew"
+      person_id: "pbp-kinglanchew"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pils &amp; Tabet"
+      person_id: "pbp-pilsamptabet"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -104,6 +118,9 @@ people:
       person_id: "53779"
   producers:
     - role: "producer"
+      name: "Henry Carson"
+      person_id: "46043"
+    - role: "Producer"
       name: "Henry Carson"
       person_id: "46043"
   crew: []
@@ -171,6 +188,7 @@ sources:
 | --- | --- |
 | Opened | 1935-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1935-12-31 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -194,12 +212,18 @@ No pre-Broadway engagement recorded.
 | Performer | Lucienne Boyer |
 | Performer | Paal Rocky |
 | Performer | Pils  Tabet |
+| Performer | King Lan Chew |
+| Performer | Pils &amp; Tabet |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -221,6 +245,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Henry Carson |
 | producer | Henry Carson |
 
 ## Stage Crew
@@ -235,6 +260,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Alain Dhurtal, Albert Willemetz, Arthur Lippmann, Arthur Swanstrom, Bertal-Maubon, Ellis, Georges Tabet, H. Champfleury, Jacques Charles, Jamblan, Jean Bastia, Jean Bos, Jean Delettre, Jean Lenoir, Jean Nohain, Jean Tranchant, Le Pointe, Maurice Aubret, Mitchell Parish, Pierre Bayle-Silverman, Robinson, Stella Unger, Vincent Scotto, Vincent Telly |
+| Additional Music | Borel-Clerc, Christine Verger, Gaston Claret, Georges Tabet, H. Champfleury, Jean Bos, Jean Delettre, Jean Lenoir, Jean Tranchant, Mary Myram, Mireille, Moïses Simon, Pascal Bastia, Pearl Lippmann, Pils &amp; Tabet, Raoul Moretti, Ted Grouya, Vincent Scotto |
+| Musical Arrangements | Georges Tabet |
+| Pianist for Helen Gray, Paal and Leif Rocky and George-Andre Martin | Walter Kayaloff |
+| Pianist for King Lan Chew | Louise Marleau |
 | bookwriter | Irving Caesar |
 
 ## Box Office

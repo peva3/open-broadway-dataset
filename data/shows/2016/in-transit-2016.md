@@ -14,12 +14,12 @@ dates:
   closing: "2017-04-16"
 counts:
   previews: null
-  performances: 0
+  performances: 145
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "2016-12-11"
       end: "2017-04-16"
@@ -142,7 +142,70 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ms. Williams; Momma; Althea"
+      performer: "Moya Angela"
+      person_id: "81992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boxman"
+      performer: "Steven \"HeaveN\" Cantor"
+      person_id: "pbp-stevenheavencantor"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Colin Hanlon"
+      person_id: "pbp-colinhanlon"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Chris; Dave"
+      performer: "Adam Bashian"
+      person_id: "755"
+      covers: null
+      start: null
+      end: null
+    - character: "Ali; Kathy; Jane"
+      performer: "Laurel Harris"
+      person_id: "65051"
+      covers: null
+      start: null
+      end: null
+    - character: "Trent; Steven"
+      performer: "Arbender J Robinson"
+      person_id: "6434"
+      covers: null
+      start: null
+      end: null
+    - character: "Nina; Ms. Williams; Momma"
+      performer: "Aurelia Williams"
+      person_id: "7763"
+      covers: null
+      start: null
+      end: null
+    - character: "Nate"
+      performer: "David Abeles"
+      person_id: "21472"
+      covers: null
+      start: null
+      end: null
+    - character: "Ali"
+      performer: "Gerianne Perez"
+      person_id: "40065"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane; Ms. Williams; Momma; Althea"
+      performer: "Mariand Torres"
+      person_id: "73260"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -150,10 +213,30 @@ people:
       role: "musical supervisor"
       name: "Rick Hip Flores"
       person_id: "93329"
+    - department: "music"
+      role: "Conductor"
+      name: "Rick Hip Flores"
+      person_id: "93329"
+    - department: "music"
+      role: "Assistant Music Director"
+      name: "Daniel Green"
+      person_id: "pbp-danielgreen"
     - department: "direction"
       role: "director and choreographer"
       name: "Kathleen Marshall"
       person_id: "62518"
+    - department: "direction"
+      role: "Director"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "Associate Director/Associate Choreographer"
+      name: "David Eggers"
+      person_id: "21695"
     - department: "design"
       role: "projection designer"
       name: "Caite Hevner"
@@ -174,13 +257,143 @@ people:
       role: "sound designer"
       name: "Ken Travis"
       person_id: "63239"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donyale Werle"
+      person_id: "24510"
+    - department: "design"
+      role: "Costume Design"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Projection Design"
+      name: "Caite Hevner"
+      person_id: "13967"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ken Travis"
+      person_id: "63239"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Craig Napoliello"
+      person_id: "pbp-craignapoliello"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "A Ram Kim"
+      person_id: "98"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Dede Ayite"
+      person_id: "22756"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jacob Chasman-Beck"
+      person_id: "pbp-jacobchasmanbeck"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Hawthorn"
+      person_id: "2495"
   producers:
     - role: "producer"
       name: "Robert F Smith"
       person_id: "94081"
-  crew: []
+    - role: "Producer"
+      name: "Deke Sharon"
+      person_id: "pbp-dekesharon"
+    - role: "Producer"
+      name: "Janet B. Rosen"
+      person_id: "pbp-janetbrosen"
+    - role: "Producer"
+      name: "Marvin S. Rosen"
+      person_id: "pbp-marvinsrosen"
+    - role: "Producer"
+      name: "Robert F Smith"
+      person_id: "94081"
+    - role: "Producer"
+      name: "Jeffrey B. Hecktman"
+      person_id: "pbp-jeffreybhecktman"
+    - role: "Producer"
+      name: "Ed Rendell/Kenneth Jarin"
+      person_id: "pbp-edrendellkennethjarin"
+    - role: "Producer"
+      name: "Manny Medina"
+      person_id: "pbp-mannymedina"
+    - role: "Producer"
+      name: "The RFBV Group"
+      person_id: "103889"
+    - role: "Producer"
+      name: "Hello Entertainment"
+      person_id: "pbp-helloentertainment"
+    - role: "Producer"
+      name: "Michael S. Falk/Annie Falk"
+      person_id: "pbp-michaelsfalkanniefalk"
+    - role: "Producer"
+      name: "Karen Mehiel"
+      person_id: "pbp-karenmehiel"
+    - role: "Producer"
+      name: "Robert Sher/Sharon Azrieli"
+      person_id: "pbp-robertshersharonazrieli"
+    - role: "Producer"
+      name: "Mark B. Davis/Yoly Davis"
+      person_id: "pbp-markbdavisyolydavis"
+    - role: "Producer"
+      name: "Edgar Bronfman, Jr./Benjamin Bronfman"
+      person_id: "pbp-edgarbronfmanjrbenjaminbronfman"
+    - role: "Producer"
+      name: "Sleep Tite Productions"
+      person_id: "pbp-sleeptiteproductions"
+    - role: "Producer"
+      name: "Steven M. Goldman/Arlene L. Goldman"
+      person_id: "pbp-stevenmgoldmanarlenelgoldman"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Kim Vernace"
+      person_id: "63829"
+    - role: "Stage Manager"
+      name: "Megan Schneid"
+      person_id: "77973"
+    - role: "Assistant Stage Manager"
+      name: "Samantha Preiss"
+      person_id: "pbp-samanthapreiss"
+    - role: "Production Stage Manager"
+      name: "Megan Schneid"
+      person_id: "77973"
+    - role: "Stage Manager"
+      name: "Samantha Preiss"
+      person_id: "pbp-samanthapreiss"
+    - role: "Assistant Stage Manager"
+      name: "Jeffrey Rodriguez"
+      person_id: "pbp-jeffreyrodriguez"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Amy Justman"
+      person_id: "4384"
+      character: "Ali; Kathy; Nina"
+    - role: "Replacement Performer"
+      name: "Chelsea Williams"
+      person_id: "pbp-chelseawilliams"
+      character: "Jane; Kathy"
+    - role: "Replacement Performer"
+      name: "Brad Standley"
+      person_id: "pbp-bradstandley"
+      character: "Nate; Steven; Trent"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-11-13"
@@ -324,12 +537,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -353,7 +564,7 @@ sources:
 
 # In Transit
 
-*Original musical · opened 11 December 2016 at the Circle in the Square (Broadway), New York*
+*Original musical · opened 11 December 2016 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -365,11 +576,12 @@ In Transit is a one-act musical with book, music and lyrics by Kristen Anderson-
 | --- | --- |
 | Opened | 2016-12-11 |
 | Previewed from | 2016-11-10 |
+| Previews | unknown |
 | Closed | 2017-04-16 |
-| Performances | unknown |
+| Performances | 145 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -384,6 +596,7 @@ No pre-Broadway engagement recorded.
 | Althea | Aurelia Williams |
 | Boxman | Steven Cantor |
 | Boxman | Chesney Snow |
+| Boxman | Steven "HeaveN" Cantor |
 | Chris | Adam Bashian |
 | Chris | Nicholas Ward |
 | Dave | David Abeles |
@@ -391,34 +604,69 @@ No pre-Broadway engagement recorded.
 | Kathy | Gerianne Perez |
 | Kathy | Laurel Harris |
 | Mrs. Williams | Moya Angela |
+| Ms. Williams; Momma; Althea | Moya Angela |
 | Nate | James Snyder |
 | Nina | Mariand Torres |
 | Steve | Arbender Robinson |
 | Steven | Telly Leung |
 | Trent | Justin Guarini |
+| Unnamed role | Colin Hanlon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ali | Gerianne Perez | Understudy/Swing |
+| Ali; Kathy; Jane | Laurel Harris | Understudy/Swing |
+| Chris; Dave | Adam Bashian | Understudy/Swing |
+| Jane; Ms. Williams; Momma; Althea | Mariand Torres | Understudy/Swing |
+| Nate | David Abeles | Understudy/Swing |
+| Nina; Ms. Williams; Momma | Aurelia Williams | Understudy/Swing |
+| Trent; Steven | Arbender J Robinson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ali; Kathy; Nina | Amy Justman | Replacement Performer |
+| Jane; Kathy | Chelsea Williams | Replacement Performer |
+| Nate; Steven; Trent | Brad Standley | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Music Director | Daniel Green |
+| Conductor | Rick Hip Flores |
 | musical supervisor | Rick Hip Flores |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director/Associate Choreographer | David Eggers |
+| Choreographer | Kathleen Marshall |
+| Director | Kathleen Marshall |
 | director and choreographer | Kathleen Marshall |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Jacob Chasman-Beck |
+| Assistant Scenic Designer | A Ram Kim |
+| Associate Costume Designer | Dede Ayite |
+| Associate Lighting Designer | Jeanne Koenig |
+| Associate Scenic Designer | Craig Napoliello, Michael Carnahan |
+| Associate Sound Designer | Alex Hawthorn |
+| Costume Design | Clint Ramos |
+| Hair and Wig Design | Cookie Jordan |
+| Lighting Design | Donald Holder |
+| Projection Design | Caite Hevner |
+| Scenic Design | Donyale Werle |
+| Sound Design | Ken Travis |
 | costume designer | Clint Ramos |
 | lighting designer | Donald Holder |
 | projection designer | Caite Hevner |
@@ -429,6 +677,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | AKA |
+| Assistant Company Manager | Amy Gahm |
+| Casting | Binder Casting, Jay Binder, Mark Brandon |
+| Company Manager | Daniel Hoyos, Jim Brady |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Adriana Douzos, Colgan McNeil, Matt Polk, Molly Wyatt |
+| Producer | Deke Sharon, Ed Rendell/Kenneth Jarin, Edgar Bronfman, Jr./Benjamin Bronfman, Hello Entertainment, Janet B. Rosen, Jeffrey B. Hecktman, Karen Mehiel, Manny Medina, Mark B. Davis/Yoly Davis, Marvin S. Rosen, Michael S. Falk/Annie Falk, Robert F Smith, Robert Sher/Sharon Azrieli, Sleep Tite Productions, Steven M. Goldman/Arlene L. Goldman, The RFBV Group |
 | casting (binder casting) | Mark Brandon |
 | company manager | Daniel Hoyos |
 | general manager | Alchemy Production Group |
@@ -436,7 +691,11 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Jeffrey Rodriguez, Samantha Preiss |
+| Production Stage Manager | Kim Vernace, Megan Schneid |
+| Stage Manager | Megan Schneid, Samantha Preiss |
 
 ## Orchestra
 
@@ -446,6 +705,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A Cappella Arrangements | Deke Sharon |
+| Based on an original concept by | Gregory T. Christopher, James-Allen Ford, Karla Lant, Kristen Anderson-Lopez, Russ Kaplan, Sara Wordsworth |
+| Book | James-Allen Ford, Kristen Anderson-Lopez, Russ Kaplan, Sara Wordsworth |
+| Dance Captain | Arbender J Robinson |
+| General Management | Alchemy Production Group LLC |
+| Lyrics | James-Allen Ford, Kristen Anderson-Lopez, Russ Kaplan, Sara Wordsworth |
+| Music | James-Allen Ford, Kristen Anderson-Lopez, Russ Kaplan, Sara Wordsworth |
+| Musical Supervision | Rick Hip Flores |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
 | bookwriter | Sara Wordsworth |
 
 ## Box Office
@@ -479,14 +748,11 @@ Boxman begins the show by pointing out the amount of time spent in transit by Ne
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

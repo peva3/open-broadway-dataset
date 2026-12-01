@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1966-11-21"
       end: null
@@ -254,6 +254,139 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lady Sneerwell [Alternate]"
+      performer: "Esther Benson"
+      person_id: "31832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rowley; Sir Oliver Surface [Alternate]"
+      performer: "Joseph Bird"
+      person_id: "59426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Careless [Alternate]; Numps"
+      performer: "Dan Bly"
+      person_id: "20601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lisp [Alternate]; Maria [Alternate]; Sip"
+      performer: "Olivia Cole"
+      person_id: "86013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Teazle [Alternate]"
+      performer: "Patricia Conolly"
+      person_id: "86953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Candour [Alternate]"
+      performer: "Anita Dangler"
+      person_id: "5098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nod; Trip"
+      performer: "Alan Fudge"
+      person_id: "1820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Peter Teazle [Alternate]"
+      performer: "Will Geer"
+      person_id: "109957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Crabtree; Rowley"
+      performer: "Gordon Gould"
+      person_id: "41282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Epilogue; Lady Teazle"
+      performer: "Rosemary Harris"
+      person_id: "96280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Candour"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anne Francine"
+      person_id: "5820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria [Alternate]"
+      performer: "Betty Miller"
+      person_id: "10739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph Surface [Alternate]"
+      performer: "Donald Moffat"
+      person_id: "24336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Careless; Sir Benjamin Backbite [Alternate]"
+      performer: "George Pentecost"
+      person_id: "39236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trip; William [Alternate]"
+      performer: "Stephen Peters"
+      person_id: "101367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Sneerwell [Alternate]; Mrs. Candour [Alternate]"
+      performer: "Christina Pickles"
+      person_id: "17872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Surface [Alternate]"
+      performer: "Marco St John"
+      person_id: "72211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snake [Alternate]; William"
+      performer: "Joel Stuart"
+      person_id: "56621"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -264,6 +397,14 @@ people:
       person_id: "30110"
     - department: "direction"
       role: "associate director"
+      name: "Hal George"
+      person_id: "42888"
+    - department: "direction"
+      role: "Director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "direction"
+      role: "Associate Director"
       name: "Hal George"
       person_id: "42888"
     - department: "design"
@@ -278,52 +419,42 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
   producers:
     - role: "producer"
+      name: "APA Phoenix Repertory Company"
+      person_id: "450"
+    - role: "Producer"
       name: "APA Phoenix Repertory Company"
       person_id: "450"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1995-11-19"
-  last_week: "1995-12-17"
-  weeks: 5
-  total_gross: 267650
-  total_attendance: 9949
-  total_performances: 33
-  average_ticket: 26.9
-  average_capacity_pct: 26.9
-  best_week: "1995-12-10"
-  best_week_gross: 68391
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1995-11-19"
-      gross: 27661
-      attendance: 1120
-      capacity_pct: 15.15
-      performances: 1
-    - week: "1995-11-26"
-      gross: 54449
-      attendance: 1980
-      capacity_pct: 26.79
-      performances: 8
-    - week: "1995-12-03"
-      gross: 52884
-      attendance: 1999
-      capacity_pct: 27.04
-      performances: 8
-    - week: "1995-12-10"
-      gross: 68391
-      attendance: 2634
-      capacity_pct: 35.63
-      performances: 8
-    - week: "1995-12-17"
-      gross: 64265
-      attendance: 2216
-      capacity_pct: 29.98
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "The School for Scandal"
   url: "https://en.wikipedia.org/wiki/The_School_for_Scandal"
@@ -355,12 +486,14 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
   - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -376,9 +509,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -386,7 +516,7 @@ sources:
 
 # The School for Scandal
 
-*Play · opened 21 November 1966 at the Lyceum Theatre (Broadway), New York*
+*Play · opened 21 November 1966 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -398,11 +528,12 @@ The School for Scandal is a comedy of manners written by the Anglo-Irish playwri
 | --- | --- |
 | Opened | 1966-11-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -414,36 +545,55 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Careless | Dan Bly |
+| Careless [Alternate]; Numps | Dan Bly |
+| Careless; Sir Benjamin Backbite [Alternate] | George Pentecost |
 | Charles Surface | Clayton Corzatte |
 | Charles Surface | Marco St John |
+| Charles Surface [Alternate] | Marco St John |
 | Epilogue | Rosemary Harris |
+| Epilogue; Lady Teazle | Rosemary Harris |
 | Joseph Surface | Donald Moffat |
 | Joseph Surface | Ellis Rabb |
+| Joseph Surface [Alternate] | Donald Moffat |
 | Lady Sneerwell | Dee Victor |
 | Lady Sneerwell | Esther Benson |
+| Lady Sneerwell [Alternate] | Esther Benson |
+| Lady Sneerwell [Alternate]; Mrs. Candour [Alternate] | Christina Pickles |
 | Lady Teazle | Patricia Conolly |
+| Lady Teazle [Alternate] | Patricia Conolly |
 | Lisp | Paulette Waters |
+| Lisp [Alternate]; Maria [Alternate]; Sip | Olivia Cole |
 | Maria | Betty Miller |
 | Maria | Jennifer Harmon |
 | Maria | Olivia Cole |
+| Maria [Alternate] | Betty Miller |
 | Mr. Crabtree | Gordon Gould |
 | Mr. Crabtree | Richard Woods |
+| Mr. Crabtree; Rowley | Gordon Gould |
 | Mrs. Candour | Christine Pickles |
 | Mrs. Candour | "i" Helen Hayes |
 | Mrs. Candour | Anita Dangler |
+| Mrs. Candour | Helen Hayes |
+| Mrs. Candour [Alternate] | Anita Dangler |
 | Nap | Nat Simmons |
 | Nip | Nikos Kafkalis |
+| Nod; Trip | Alan Fudge |
+| Rowley; Sir Oliver Surface [Alternate] | Joseph Bird |
 | Sir Benjamin Backbite | George Pentecost |
 | Sir Benjamin Backbite | Nicholas Martin |
 | Sir Oliver Surface | Joseph Bird |
 | Sir Oliver Surface | Keene Curtis |
 | Sir Peter Teazle | Sydney Walker |
 | Sir Peter Teazle | Will Geer |
+| Sir Peter Teazle [Alternate] | Will Geer |
 | Slap | Michael Alan MacDonald |
 | Slip | James Storm |
 | Snake | James Greene |
 | Snake | Joel Stuart |
+| Snake [Alternate]; William | Joel Stuart |
 | Trip | Alan Fudge |
+| Trip; William [Alternate] | Stephen Peters |
+| Unnamed role | Anne Francine |
 | William | Stephen Peters |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -451,6 +601,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -460,6 +614,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Hal George |
+| Director | Ellis Rabb |
 | associate director | Hal George |
 | director | Ellis Rabb |
 
@@ -467,6 +623,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | Gilbert V. Hemsley Jr. |
+| Scenic Design | James Tilton |
 | costume designer | Nancy Potts |
 | lighting designer | Gilbert V. Hemsley Jr. |
 | scenic designer | James Tilton |
@@ -475,6 +634,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | APA Phoenix Repertory Company |
 | producer | APA Phoenix Repertory Company |
 
 ## Stage Crew
@@ -489,24 +649,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Richard Brinsley Sheridan |
 | playwright | Richard Brinsley Sheridan |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 5 |
-| First report | 1995-11-19 |
-| Last report | 1995-12-17 |
-| Total gross | $267,650 |
-| Paid attendance | 9,949 |
-| Reported performances | 33 |
-| Average ticket | $26.90 |
-| Average capacity | 26.9% |
-| Best week | 1995-12-10 · $68,391 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -542,14 +690,14 @@ Scene II: Sir Oliver (as Mr. Premium) arrives with Moses at Charles' house. Whil
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The School for Scandal](https://en.wikipedia.org/wiki/The_School_for_Scandal) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

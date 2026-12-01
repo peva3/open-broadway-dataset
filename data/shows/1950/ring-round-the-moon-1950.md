@@ -13,7 +13,7 @@ dates:
   opening: "1950-11-23"
   closing: "1951-01-13"
 counts:
-  previews: null
+  previews: 1
   performances: 68
   intermissions: 0
 runtime_minutes: null
@@ -128,12 +128,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Frederic; Hugo"
+      performer: "Denholm Elliott"
+      person_id: "22928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrice Bombelles"
+      performer: "Michael Evans"
+      person_id: "78642"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Francis Poulenc"
+      person_id: "35064"
+    - department: "music"
+      role: "Incidental Music"
       name: "Francis Poulenc"
       person_id: "35064"
     - department: "direction"
@@ -144,16 +162,37 @@ people:
       role: "choreographer"
       name: "Ted Cappy"
       person_id: "103185"
+    - department: "direction"
+      role: "Staging"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ted Cappy"
+      person_id: "103185"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  producers: []
+    - department: "design"
+      role: "Costume Design"
+      name: "Castillo"
+      person_id: "pbp-castillo"
+  producers:
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew:
     - role: "production stage manager"
       name: "BD Kranz"
       person_id: "7987"
     - role: "assistant stage manager"
+      name: "Boris Marshalov"
+      person_id: "12492"
+    - role: "Production Stage Manager"
+      name: "Ben Kranz"
+      person_id: "9237"
+    - role: "Assistant Stage Manager"
       name: "Boris Marshalov"
       person_id: "12492"
   orchestra: []
@@ -227,6 +266,7 @@ Ring Round the Moon is a 1950 adaptation by the English dramatist Christopher Fr
 | --- | --- |
 | Opened | 1950-11-23 |
 | Previewed from | — |
+| Previews | 1 |
 | Closed | 1951-01-13 |
 | Performances | 68 |
 | Intermissions | 0 |
@@ -247,12 +287,14 @@ No pre-Broadway engagement recorded.
 | Footman | William Allyn |
 | Footman | Bennett Martin |
 | Frederic | Denholm Elliott |
+| Frederic; Hugo | Denholm Elliott |
 | Isabelle | Stella Andrew |
 | Isabelle's Mother | Brenda Forbes |
 | Joshua | Francis Compton |
 | Lady India | Georgina Cookson |
 | Madame Desmermortes | Lucile Watson |
 | Messerschmann | Oscar Karlweis |
+| Patrice Bombelles | Michael Evans |
 | Patrice Bombelles | Michael Evans |
 | Romainville | Philip Tonge |
 | The General | Marcel Dill |
@@ -263,16 +305,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Francis Poulenc |
 | composer (incidental music) | Francis Poulenc |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ted Cappy |
+| Staging | Gilbert Miller |
 | choreographer | Ted Cappy |
 | director (staging) | Gilbert Miller |
 
@@ -280,12 +329,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Castillo |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harry Essex |
+| General Manager | Harry Fleischman |
+| Press Representative | Frank Goodman, Richard Maney |
+| Producer | Gilbert Miller |
 | company manager | Harry Essex |
 | general manager | Harry Fleischman |
 | press representative | Richard Maney |
@@ -294,6 +348,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Boris Marshalov |
+| Production Stage Manager | Ben Kranz |
 | assistant stage manager | Boris Marshalov |
 | production stage manager | BD Kranz |
 
@@ -305,6 +361,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Supervisor | Raymond Sovey |
+| Production Assistant | Richard Bender |
+| Setting Supervisor | Raymond Sovey |
+| Show curtains | Raoul Dufy |
+| The Winter Garden setting designed | Georges Wakhevitch |
+| Translator | Christopher Fry |
+| Writer | Jean Anouilh |
 | lighting supervisor | Raymond Sovey |
 | playwright | Jean Anouilh |
 | production assistant | Richard Bender |

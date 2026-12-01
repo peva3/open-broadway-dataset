@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1956-10-24"
       end: "1957-01-12"
@@ -275,6 +275,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Escalus"
+      performer: "Charles Gray"
+      person_id: "16370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Singer"
+      performer: "Marion Hood"
+      person_id: "74095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Musician"
+      performer: "Timothy Parkes"
+      person_id: "105090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Singer"
+      performer: "Charles West"
+      person_id: "pbp-charleswest"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -291,6 +319,14 @@ people:
       role: "composer"
       name: "Michael Friedman"
       person_id: "78676"
+    - department: "music"
+      role: "Conductor"
+      name: "Arthur Lief"
+      person_id: "7147"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Brian Easdale"
+      person_id: "12847"
     - department: "direction"
       role: "fight director"
       name: "Bernard Hepton"
@@ -299,8 +335,32 @@ people:
       role: "director"
       name: "Robert Helpmann"
       person_id: "94237"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Helpmann"
+      person_id: "94237"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Bernard Hepton"
+      person_id: "9616"
+    - department: "direction"
+      role: "Fight Director"
+      name: "John Greenwood"
+      person_id: "57586"
+    - department: "direction"
+      role: "Administrative Director"
+      name: "Alfred Francis"
+      person_id: "2933"
     - department: "design"
       role: "costume designer"
+      name: "Loudon Sainthill"
+      person_id: "68960"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Loudon Sainthill"
+      person_id: "68960"
+    - department: "design"
+      role: "Costume Design"
       name: "Loudon Sainthill"
       person_id: "68960"
   producers:
@@ -310,6 +370,15 @@ people:
     - role: "producer (original producer)"
       name: "Old Vic"
       person_id: "85704"
+    - role: "Producer"
+      name: "Old Vic Trust, Ltd."
+      person_id: "pbp-oldvictrustltd"
+    - role: "Producer"
+      name: "Arts Council of Great Britain"
+      person_id: "pbp-artscouncilofgreatbritain"
+    - role: "Original Producer"
+      name: "The Old Vic Theatre"
+      person_id: "pbp-theoldvictheatre"
   crew:
     - role: "assistant stage manager"
       name: "Joe Scott Parkinson"
@@ -320,6 +389,18 @@ people:
     - role: "stage manager"
       name: "John Wayne"
       person_id: "58799"
+    - role: "Production Stage Manager"
+      name: "John Murphy"
+      person_id: "58214"
+    - role: "Stage Manager"
+      name: "Elizabeth Butterfield"
+      person_id: "pbp-elizabethbutterfield"
+    - role: "Stage Manager"
+      name: "John Wayne"
+      person_id: "58799"
+    - role: "Assistant Stage Manager"
+      name: "Joe Scott Parkinson"
+      person_id: "56504"
   orchestra: []
   replacements: []
 box_office:
@@ -378,7 +459,7 @@ sources:
 
 # Romeo and Juliet
 
-*Revival play · opened 24 October 1956 at the Winter Garden Theatre (Broadway), New York*
+*Revival play · opened 24 October 1956 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -392,11 +473,12 @@ Shakespeare's use of poetic dramatic structure (including effects such as switch
 | --- | --- |
 | Opened | 1956-10-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-01-12 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -424,6 +506,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Marion Hood |
 | Ensemble | Peter Needham |
 | Ensemble | Sally Home |
+| Ensemble; Musician | Timothy Parkes |
+| Ensemble; Singer | Marion Hood |
+| Ensemble; Singer | Charles West |
+| Escalus | Charles Gray |
 | Escalus | Oliver Gray |
 | Friar John | Daniel Moynihan |
 | Friar Laurence | Jack Gwillim |
@@ -449,10 +535,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Arthur Lief |
+| Incidental Music | Brian Easdale |
 | composer | Michael Friedman |
 | composer (incidental music) | Brian Easdale |
 | conductor | Arthur Lief |
@@ -461,6 +553,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Administrative Director | Alfred Francis |
+| Director | Robert Helpmann |
+| Fight Director | Bernard Hepton, John Greenwood |
 | director | Robert Helpmann |
 | fight director | Bernard Hepton |
 
@@ -468,12 +563,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Loudon Sainthill |
+| Scenic Design | Loudon Sainthill |
 | costume designer | Loudon Sainthill |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Company Manager | Roy Jones |
+| General Press Representative | Martin Feinstein, Patrick Ide |
+| Original Producer | The Old Vic Theatre |
+| Press Representative | Michael Sweeley |
+| Producer | Arts Council of Great Britain, Old Vic Trust, Ltd. |
 | advertising | Lawrence Weiner |
 | company manager | Roy Jones |
 | general press representative | Martin Feinstein |
@@ -485,6 +588,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joe Scott Parkinson |
+| Production Stage Manager | John Murphy |
+| Stage Manager | Elizabeth Butterfield, John Wayne |
 | assistant stage manager | Joe Scott Parkinson |
 | production stage manager | John Murphy |
 | stage manager | John Wayne |
@@ -497,6 +603,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Elizabeth Montgomery |
+| Playwright | William Shakespeare |
+| Produced under the management of | S Hurok |
+| Scenic Supervisor | Mordecai Gorelik |
+| Tour Manager | Douglas Morris |
 | adaptation | Rob Barron |
 | costume supervisor | Elizabeth Montgomery |
 | music | Jonathan Sanborn |

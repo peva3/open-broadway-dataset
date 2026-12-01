@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-03-26"
   opening: "1974-03-31"
   closing: "1974-12-07"
 counts:
-  previews: null
+  previews: 7
   performances: 288
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,41 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Tom"
+      performer: "Jimmie Ray Weeks"
+      person_id: "55624"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Henry"
+      performer: "Geoff Garland"
+      person_id: "38168"
+      covers: null
+      start: null
+      end: null
+    - character: "Vicky"
+      performer: "Jill Tanner"
+      person_id: "55409"
+      covers: null
+      start: null
+      end: null
+    - character: "James; Tom"
+      performer: "Allen Williams"
+      person_id: "3831"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Robert Moore"
+      person_id: "94564"
+    - department: "direction"
+      role: "Director"
       name: "Robert Moore"
       person_id: "94564"
     - department: "design"
@@ -99,6 +128,18 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -106,6 +147,9 @@ people:
     - role: "producer (by arrangement with)"
       name: "Michael Codron"
       person_id: "78543"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
   crew:
     - role: "assistant stage manager"
       name: "Allen Williams"
@@ -116,8 +160,21 @@ people:
     - role: "stage manager"
       name: "George Rondo"
       person_id: "39327"
+    - role: "Production Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Stage Manager"
+      name: "George Rondo"
+      person_id: "39327"
+    - role: "Assistant Stage Manager"
+      name: "Allen Williams"
+      person_id: "3831"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stephen Bradbury"
+      person_id: "101210"
+      character: "Tom"
 box_office:
   source: null
   first_week: null
@@ -162,11 +219,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -202,7 +256,8 @@ My Fat Friend is a play by Charles Laurence.
 | Field | Value |
 | --- | --- |
 | Opened | 1974-03-31 |
-| Previewed from | — |
+| Previewed from | 1974-03-26 |
+| Previews | 7 |
 | Closed | 1974-12-07 |
 | Performances | 288 |
 | Intermissions | 0 |
@@ -223,6 +278,7 @@ No pre-Broadway engagement recorded.
 | James | John Lithgow |
 | Tom | Allen Williams |
 | Tom | James Ray Weeks |
+| Tom | Jimmie Ray Weeks |
 | Vicky | Jill Tanner |
 | Vicky | Lynn Redgrave |
 
@@ -230,7 +286,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Henry | Geoff Garland | Understudy/Swing |
+| James; Tom | Allen Williams | Understudy/Swing |
+| Vicky | Jill Tanner | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Tom | Stephen Bradbury | Replacement Performer |
 
 ## Music
 
@@ -240,12 +306,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Moore |
 | director | Robert Moore |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sara Brook |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | William Ritman |
 | costume designer | Sara Brook |
 | lighting designer | Martin Aronstein |
 | scenic designer | William Ritman |
@@ -254,6 +324,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| General Manager | Nelle Nugent |
+| General Press Representative | Michael Alpert Public Relations |
+| Press Representative | Ellen Levene, Marilynn LeVine |
+| Producer | James M Nederlander |
 | advertising | Mike Mones |
 | general manager | Nelle Nugent |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -265,6 +340,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Allen Williams |
+| Production Stage Manager | Ben Janney |
+| Stage Manager | George Rondo |
 | assistant stage manager | Allen Williams |
 | production stage manager | Ben Janney |
 | stage manager | George Rondo |
@@ -277,6 +355,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fashion Consultant | Tommy DeMaio |
+| Photographer | Martha Swope |
+| Produced by arrangement with | Michael Codron |
+| Production Associate | Richard Lehmann |
+| Production Propertyman | Barry-Robert Molitch |
+| Writer | Charles Laurence |
 | assistant to mr. ritman | Carole Lee Carroll |
 | assistant to ms. nugent | Susan Gustafson |
 | associate to mr. aronstein | Lawrence Metzler |
@@ -309,14 +393,12 @@ The comedy is an ugly duckling tale about an overweight young woman who attracts
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

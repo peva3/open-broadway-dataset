@@ -7,11 +7,11 @@ aliases: []
 show_type: "special"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1948-04-26"
-  closing: null
+  closing: "1948-04-30"
 counts:
   previews: null
   performances: 0
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1948-04-26"
-      end: null
+      end: "1948-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -40,6 +40,18 @@ people:
       person_id: "47975"
     - department: "design"
       role: "costume designer"
+      name: "John Boyt"
+      person_id: "56949"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Martin Craig"
+      person_id: "pbp-martincraig"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ibrim Iassow"
+      person_id: "47975"
+    - department: "design"
+      role: "Costume Design"
       name: "John Boyt"
       person_id: "56949"
   producers: []
@@ -80,7 +92,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -103,7 +114,7 @@ sources:
 
 # Marie Marchowsky
 
-*Original special · opened 26 April 1948 at the Cort Theatre (Broadway), New York*
+*Original special · opened 26 April 1948 at the Cort Theatre, New York*
 
 ## Run
 
@@ -111,12 +122,13 @@ sources:
 | --- | --- |
 | Opened | 1948-04-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1948-04-30 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -130,6 +142,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -142,6 +158,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Boyt |
+| Scenic Design | Ibrim Iassow, Martin Craig |
 | costume designer | John Boyt |
 | scenic designer | Ibrim Iassow |
 
@@ -179,7 +197,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

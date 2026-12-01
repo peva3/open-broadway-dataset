@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-02-28"
   opening: "1966-03-06"
   closing: "1966-04-02"
 counts:
-  previews: null
+  previews: 6
   performances: 33
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,117 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Preston Cottingham"
+      performer: "Philip Cusack"
+      person_id: "89695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bascom Barlow"
+      performer: "Paul Ford"
+      person_id: "87607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kathleen"
+      performer: "Sharon Gans"
+      person_id: "pbp-sharongans"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Genevieve"
+      performer: "Nancy Marchand"
+      person_id: "83537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Foyle"
+      performer: "Joe Ponazecki"
+      person_id: "56470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenkins"
+      performer: "Jon Richards"
+      person_id: "59059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boris"
+      performer: "Dick Sabol"
+      person_id: "23518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angela"
+      performer: "April Shawhan"
+      person_id: "6422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Cottingham"
+      performer: "Rufus Smith"
+      person_id: "96853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeanette"
+      performer: "Leigh Taylor-Young"
+      person_id: "pbp-leightayloryoung"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte"
+      performer: "Iris Whitney"
+      person_id: "48642"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bascom Barlow"
+      performer: "Gordon B Clarke"
+      person_id: "41236"
+      covers: null
+      start: null
+      end: null
+    - character: "Richard Foyle"
+      performer: "Philip Cusack"
+      person_id: "89695"
+      covers: null
+      start: null
+      end: null
+    - character: "Boris; Jenkins; Mr. Cottingham; Preston Cottingham"
+      performer: "John Hallow"
+      person_id: "57641"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlotte; Genevieve"
+      performer: "Parker McCormick"
+      person_id: "86739"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Director"
       name: "Gower Champion"
       person_id: "41384"
     - department: "design"
@@ -95,8 +200,23 @@ people:
       role: "scenic designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "Freddy Wittop"
+      person_id: "36774"
   producers:
     - role: "producer"
+      name: "Leonard S Field"
+      person_id: "66444"
+    - role: "Producer"
       name: "Leonard S Field"
       person_id: "66444"
   crew:
@@ -104,6 +224,12 @@ people:
       name: "John Drew Devereaux"
       person_id: "57310"
     - role: "stage manager"
+      name: "John Hallow"
+      person_id: "57641"
+    - role: "Production Stage Manager"
+      name: "John Drew Devereaux"
+      person_id: "57310"
+    - role: "Stage Manager"
       name: "John Hallow"
       person_id: "57641"
   orchestra: []
@@ -137,12 +263,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -168,7 +291,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1966-03-06 |
-| Previewed from | — |
+| Previewed from | 1966-02-28 |
+| Previews | 6 |
 | Closed | 1966-04-02 |
 | Performances | 33 |
 | Intermissions | 0 |
@@ -184,6 +308,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Angela | April Shawhan |
+| Bascom Barlow | Paul Ford |
+| Boris | Dick Sabol |
+| Charlotte | Iris Whitney |
+| Genevieve | Nancy Marchand |
+| Jeanette | Leigh Taylor-Young |
+| Jenkins | Jon Richards |
+| Kathleen | Sharon Gans |
+| Mr. Cottingham | Rufus Smith |
 | Performer | Dick Sabol |
 | Performer | Iris Whitney |
 | Performer | Joe Ponazecki |
@@ -191,12 +324,23 @@ No pre-Broadway engagement recorded.
 | Performer | Nancy Marchand |
 | Performer | Paul Ford |
 | Performer | Philip Cusack |
+| Preston Cottingham | Philip Cusack |
+| Richard Foyle | Joe Ponazecki |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bascom Barlow | Gordon B Clarke | Understudy/Swing |
+| Boris; Jenkins; Mr. Cottingham; Preston Cottingham | John Hallow | Understudy/Swing |
+| Charlotte; Genevieve | Parker McCormick | Understudy/Swing |
+| Richard Foyle | Philip Cusack | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -206,12 +350,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gower Champion |
 | director | Gower Champion |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Freddy Wittop |
+| Lighting Design | Will Steven Armstrong |
+| Scenic Design | Will Steven Armstrong |
 | costume designer | Freddy Wittop |
 | scenic designer | Will Steven Armstrong |
 
@@ -219,12 +367,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Abner D Klipstein |
+| Producer | Leonard S Field |
 | producer | Leonard S Field |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Drew Devereaux |
+| Stage Manager | John Hallow |
 | production stage manager | John Drew Devereaux |
 | stage manager | John Hallow |
 
@@ -236,6 +388,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play | Claude Magnier |
+| Writer | Jerome Chodorov |
 | playwright | Jerome Chodorov |
 
 ## Box Office
@@ -256,8 +410,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -265,7 +417,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

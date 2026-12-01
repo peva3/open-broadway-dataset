@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-10-28"
   opening: "2003-11-20"
   closing: "2004-01-18"
 counts:
-  previews: null
+  previews: 20
   performances: 58
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "2003-11-20"
       end: "2004-01-18"
@@ -261,7 +261,158 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Archbishop of York; Justice Silence"
+      performer: "Tom Bloom"
+      person_id: "105300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Percy, \"Hotspur\""
+      performer: "Ethan Hawke"
+      person_id: "31914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Northumberland; Mistress Quickly"
+      performer: "Dana Ivey"
+      person_id: "20792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Nym"
+      performer: "Ty Jones"
+      person_id: "106333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Justice Warwick; Owen Glendower"
+      performer: "Dakin Matthews"
+      person_id: "20504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Davy; Ralph"
+      performer: "Jed Orlemann"
+      person_id: "54130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Douglas"
+      performer: "CJ Wilson"
+      person_id: "13922"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "King Henry IV"
+      performer: "Dakin Matthews"
+      person_id: "20504"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry"
+      performer: "Lorenzo Pisoni"
+      person_id: "68570"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir John Falstaff"
+      performer: "David Manis"
+      person_id: "22029"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry Percy"
+      performer: "Scott Ferrara"
+      person_id: "98966"
+      covers: null
+      start: null
+      end: null
+    - character: "Earl of Westmoreland; Poins; Thomas Percy"
+      performer: "Stevie Ray Dallimore"
+      person_id: "101739"
+      covers: null
+      start: null
+      end: null
+    - character: "Archbishop of York; Chief Justice Warwick; Owen Glendower"
+      performer: "Richard Ziman"
+      person_id: "93283"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Northumberland; Mistress Quickly"
+      performer: "Nance Williamson"
+      person_id: "83398"
+      covers: null
+      start: null
+      end: null
+    - character: "Justice Shallow; Justice Silence"
+      performer: "Stephen DeRosa"
+      person_id: "101242"
+      covers: null
+      start: null
+      end: null
+    - character: "Nym"
+      performer: "Albert Jones"
+      person_id: "2130"
+      covers: null
+      start: null
+      end: null
+    - character: "Davy; Doll Tearsheet; Lady Mortimer; Lady Percy"
+      performer: "Christine Marie Brown"
+      person_id: "17947"
+      covers: null
+      start: null
+      end: null
+    - character: "Earl of Northumberland"
+      performer: "Peter Jay Fernandez"
+      person_id: "89247"
+      covers: null
+      start: null
+      end: null
+    - character: "John of Lancaster"
+      performer: "Jed Orlemann"
+      person_id: "54130"
+      covers: null
+      start: null
+      end: null
+    - character: "Edmund Mortimer; Lord Hastings"
+      performer: "Baylen Thomas"
+      person_id: "8704"
+      covers: null
+      start: null
+      end: null
+    - character: "Bardolph"
+      performer: "Aaron Krohn"
+      person_id: "486"
+      covers: null
+      start: null
+      end: null
+    - character: "Pistol"
+      performer: "CJ Wilson"
+      person_id: "13922"
+      covers: null
+      start: null
+      end: null
+    - character: "Earl of Douglas"
+      performer: "Lucas Caleb Rooney"
+      person_id: "69735"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Richard Vernon"
+      performer: "Ty Jones"
+      person_id: "106333"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -297,6 +448,34 @@ people:
       role: "fight director"
       name: "Steve Rankin"
       person_id: "101574"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Mathew August"
+      person_id: "76514"
+    - department: "direction"
+      role: "Assistant Fight Director"
+      name: "Wayne Kohanek"
+      person_id: "pbp-waynekohanek"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Andrew Flatt"
+      person_id: "4698"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "associate costume designer"
       name: "Alejo Vietti"
@@ -349,10 +528,52 @@ people:
       role: "assistant to the lighting designer"
       name: "Sean Kane"
       person_id: "99144"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Randall K Richards"
+      person_id: "91296"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Alejo Vietti"
+      person_id: "2417"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Michael Creason"
+      person_id: "78555"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Charles Pennebaker"
+      person_id: "16828"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "lct production manager"
       name: "Jeff Hamlin"
@@ -363,6 +584,18 @@ people:
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "LCT Associate Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "Stage Manager"
+      name: "Michael Brunner"
+      person_id: "78496"
+    - role: "Assistant Stage Manager"
+      name: "Julie Baldauff"
+      person_id: "61136"
   orchestra: []
   replacements: []
 box_office:
@@ -544,11 +777,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -571,19 +801,20 @@ sources:
 
 # Henry IV
 
-*Revival play · opened 20 November 2003 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 20 November 2003 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2003-11-20 |
-| Previewed from | — |
+| Previewed from | 2003-10-28 |
+| Previews | 20 |
 | Closed | 2004-01-18 |
 | Performances | 58 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -594,10 +825,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Archbishop of York; Justice Silence | Tom Bloom |
 | Bardolph | Stephen DeRosa |
+| Chief Justice Warwick; Owen Glendower | Dakin Matthews |
 | Davy | Jed Orlemann |
+| Davy; Ralph | Jed Orlemann |
 | Doll Tearsheet | Genevieve Elam |
 | Earl of Douglas | C J Wilson |
+| Earl of Douglas | CJ Wilson |
 | Earl of Northumberland | Terry Beaver |
 | Earl of Westmoreland | Tyrees Allen |
 | Edmund Mortimer | Scott Ferrara |
@@ -609,14 +844,17 @@ No pre-Broadway engagement recorded.
 | Ensemble | Nance Williamson |
 | Ensemble | Baylen Thomas |
 | Ensemble | Richard Ziman |
+| Ensemble; Nym | Ty Jones |
 | Francis | Aaron Krohn |
 | Henry | Michael Hayden |
 | Henry Percy | Ethan Hawke |
+| Henry Percy, "Hotspur" | Ethan Hawke |
 | John of Lancaster | Lorenzo Pisoni |
 | Justice Shallow | Jeff Weiss |
 | Justice Silence | Tom Bloom |
 | King Henry IV | Richard Easton |
 | Lady Mortimer | Anastasia Barzee |
+| Lady Northumberland; Mistress Quickly | Dana Ivey |
 | Lady Percy | Audra McDonald |
 | Lord Hastings | Stevie Ray Dallimore |
 | Mistress Quickly | Dana Ivey |
@@ -632,7 +870,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Archbishop of York; Chief Justice Warwick; Owen Glendower | Richard Ziman | Understudy/Swing |
+| Bardolph | Aaron Krohn | Understudy/Swing |
+| Davy; Doll Tearsheet; Lady Mortimer; Lady Percy | Christine Marie Brown | Understudy/Swing |
+| Earl of Douglas | Lucas Caleb Rooney | Understudy/Swing |
+| Earl of Northumberland | Peter Jay Fernandez | Understudy/Swing |
+| Earl of Westmoreland; Poins; Thomas Percy | Stevie Ray Dallimore | Understudy/Swing |
+| Edmund Mortimer; Lord Hastings | Baylen Thomas | Understudy/Swing |
+| Henry | Lorenzo Pisoni | Understudy/Swing |
+| Henry Percy | Scott Ferrara | Understudy/Swing |
+| John of Lancaster | Jed Orlemann | Understudy/Swing |
+| Justice Shallow; Justice Silence | Stephen DeRosa | Understudy/Swing |
+| King Henry IV | Dakin Matthews | Understudy/Swing |
+| Lady Northumberland; Mistress Quickly | Nance Williamson | Understudy/Swing |
+| Nym | Albert Jones | Understudy/Swing |
+| Pistol | CJ Wilson | Understudy/Swing |
+| Sir John Falstaff | David Manis | Understudy/Swing |
+| Sir Richard Vernon | Ty Jones | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -644,6 +904,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Fight Director | Wayne Kohanek |
+| Associate Director | Mathew August |
+| Director | Jack O'Brien |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Andrew Flatt |
 | assistant to the director | Eli Gonda |
 | associate director | Matt August |
 | director | Jack O'Brien |
@@ -656,6 +923,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Charles Pennebaker |
+| Associate Costume Designer | Alejo Vietti |
+| Associate Set Designer | Randall K Richards |
+| Associate Sound Designer | Michael Creason |
+| Costume Design | Jess Goldstein |
+| Lighting Design | Brian MacDevitt |
+| Make-Up Design | Angelina Avallone |
+| Original Music & Sound Design | Mark Bennett |
+| Wig Design | Charles G LaPointe |
 | assistant lighting designer | Charles Pennebaker |
 | assistant to the costume designer | China Lee |
 | assistant to the lighting designer | Sean Kane |
@@ -674,6 +950,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Rave Advertising |
+| Assistant Company Manager | Josh Lowenthal |
+| Company Manager | Gillian Roth |
+| LCT Assistant General Manager | Melanie Weinraub |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| Producer | Lincoln Center Theater |
 | assistant company manager | Josh Lowenthal |
 | company manager | Gillian Roth |
 | general press representative | Philip+Rinaldi+Publicity |
@@ -684,6 +968,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Julie Baldauff |
+| LCT Associate Production Manager | Paul Smithyman |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Michael Brunner |
 | assistant stage manager | Julie Baldauff |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Michael Brunner |
@@ -696,6 +984,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Dakin Matthews |
+| Dramaturg | Dakin Matthews |
+| Fight Direction | Steve Rankin |
+| LCT Dramaturg | Anne Cattaneo |
+| Photographer | Paul Kolnik |
+| Set Design | Ralph Funicello |
+| Special Effects | Gregory Meeh |
+| Special Effects Design Associate | Patrick Boyd |
+| Vocal Consultant | Elizabeth Smith |
+| Writer | William Shakespeare |
 | dramaturg | Dakin Matthews |
 | moving light programmer | Victor Seastone |
 | playwright | William Shakespeare |
@@ -743,14 +1041,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

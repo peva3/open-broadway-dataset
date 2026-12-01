@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1928-09-10"
       end: "1929-01-12"
@@ -296,6 +296,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Juanita"
+      performer: "Juanita"
+      person_id: "pbp-juanita"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paco"
+      performer: "Paco"
+      person_id: "pbp-paco"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louison; One of Trio"
+      performer: "Melba Alter"
+      person_id: "78054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Obelenski; Ensemble"
+      performer: "Frank Horn"
+      person_id: "35576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marquise De Mours; One of Trio"
+      performer: "Phyllis Newkirk"
+      person_id: "90087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franz Liszt; Ensemble"
+      performer: "Vernon Rudolph"
+      person_id: "107017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess D'Agoult; One of Trio"
+      performer: "Charlotte Woodruff"
+      person_id: "17400"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -312,10 +361,22 @@ people:
       role: "composer (additional music)"
       name: "Sam Timberg"
       person_id: "98217"
+    - department: "music"
+      role: "Musical Director"
+      name: "Pierce de Reeder"
+      person_id: "90148"
     - department: "direction"
       role: "director"
       name: "George Marion"
       person_id: "39091"
+    - department: "direction"
+      role: "Director"
+      name: "George F Marion"
+      person_id: "38695"
+    - department: "direction"
+      role: "Ensemble Staging"
+      name: "Vaughn Godfrey"
+      person_id: "106761"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -324,10 +385,28 @@ people:
       role: "scenic designer"
       name: "Rollo Wayne"
       person_id: "95554"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rollo Wayne"
+      person_id: "95554"
+    - department: "design"
+      role: "Costume Design"
+      name: "George Barbier"
+      person_id: "38341"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
   crew: []
   orchestra: []
   replacements: []
@@ -385,7 +464,7 @@ sources:
 
 # White Lilacs
 
-*Unknown · opened 10 September 1928 at the Shubert Theatre (Broadway), New York*
+*Unknown · opened 10 September 1928 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -393,11 +472,12 @@ sources:
 | --- | --- |
 | Opened | 1928-09-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-01-12 |
 | Performances | 136 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -411,6 +491,7 @@ No pre-Broadway engagement recorded.
 | Balzac | Franklin Van Horn |
 | Catherine | Louise Beaudet |
 | Countess D'Agoult | Charlotte Woodruff |
+| Countess D'Agoult; One of Trio | Charlotte Woodruff |
 | Delphine Potocka | Grace Brinkley |
 | Dubusson | DeWolf Hopper |
 | Ensemble | Steven McNulty |
@@ -436,16 +517,22 @@ No pre-Broadway engagement recorded.
 | Ensemble | Madeline Clancy |
 | Ensemble | Mae Golding |
 | Ensemble | Phil Reep |
+| Franz Liszt; Ensemble | Vernon Rudolph |
 | Frederic Chopin | Guy Robertson |
 | Gaston de Flavigny | Maurice Holland |
 | Giacomo Meyerbeer | Charles Croker King |
 | Heinrich Heine | Ernest Lawford |
 | Juanita | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Juanita | Juanita |
 | Louison | Melba Alter |
+| Louison; One of Trio | Melba Alter |
 | Luselle | Allan Rogers |
 | Madame George Sand | Odette Myrtil |
 | Marquise De Mours | Phyllis Newkirk |
+| Marquise De Mours; One of Trio | Phyllis Newkirk |
 | Mlle. Taglioni | Eva Mascagno |
+| Paco | Paco |
+| Prince Obelenski; Ensemble | Frank Horn |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -453,10 +540,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Pierce de Reeder |
 | composer | Karl Hajos |
 | composer (additional music) | Sam Timberg |
 | musical director | Pierce de Reeder |
@@ -465,12 +557,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George F Marion |
+| Ensemble Staging | Vaughn Godfrey |
 | director | George Marion |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps, George Barbier |
+| Scenic Design | Rollo Wayne |
 | costume designer | Ernest Schrapps |
 | scenic designer | Rollo Wayne |
 
@@ -478,6 +574,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -492,6 +589,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | David Goldberg, J Keirn Brennan |
+| Additional Music | Maurice Rubens, Sam Timberg |
+| Book | Harry B Smith |
+| Lyrics | Harry B Smith |
+| Music | Karl Hajos |
+| Production Supervisor | JJ Shubert |
+| Source Material (Melodies) | Frédéric Chopin |
+| Source Material (from the German) | Sigurd Johannsen |
 | bookwriter | Harry B Smith |
 
 ## Box Office

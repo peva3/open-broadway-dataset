@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-10-22"
-  closing: null
+  closing: "1929-10-31"
 counts:
   previews: null
   performances: 11
@@ -22,7 +22,7 @@ venues:
     - name: "John Golden Theatre"
       city: "New York"
       start: "1929-10-22"
-      end: null
+      end: "1929-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Phillipe"
+      performer: "Alfred A Hesse"
+      person_id: "2855"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,10 +101,17 @@ people:
       role: "director (staging)"
       name: "Worthington Miner"
       person_id: "112130"
+    - department: "direction"
+      role: "Staging"
+      name: "Worthington Miner"
+      person_id: "112130"
   producers:
     - role: "producer"
       name: "Inc. Bela Blau"
       person_id: "9016"
+    - role: "Producer"
+      name: "Bela Blau, Inc."
+      person_id: "pbp-belablauinc"
   crew: []
   orchestra: []
   replacements: []
@@ -134,7 +148,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -164,12 +177,13 @@ sources:
 | --- | --- |
 | Opened | 1929-10-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-10-31 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -185,6 +199,7 @@ No pre-Broadway engagement recorded.
 | Clare Penney | Margaret Mower |
 | Marga Chapman | Vivienne Osborne |
 | Marie | Frances Kelly |
+| Phillipe | Alfred A Hesse |
 | Phillipe | Alfred Hesse |
 | Skip Penney | Grant Mills |
 
@@ -194,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,6 +221,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Worthington Miner |
 | director (staging) | Worthington Miner |
 
 ## Design
@@ -212,6 +232,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Bela Blau, Inc. |
 | producer | Inc. Bela Blau |
 
 ## Stage Crew
@@ -226,6 +247,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Austin Parker |
 | playwright | Austin Parker |
 
 ## Box Office
@@ -246,7 +268,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-12-10"
-  closing: null
+  closing: "1935-03-01"
 counts:
   previews: null
   performances: 96
@@ -22,7 +22,7 @@ venues:
     - name: "Civic Repertory Theatre"
       city: "New York"
       start: "1934-12-10"
-      end: null
+      end: "1935-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -184,6 +184,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sailor/Soldier"
+      performer: "Wendell K Phillips"
+      person_id: "109671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kuddel Huck"
+      performer: "Charles P Thompson"
+      person_id: "16819"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,14 +206,25 @@ people:
       role: "director (staging)"
       name: "Irving Gordon"
       person_id: "48750"
+    - department: "direction"
+      role: "Staging"
+      name: "Irving Gordon"
+      person_id: "48750"
     - department: "design"
       role: "scenic designer"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Scenic Design"
       name: "Mordecai Gorelik"
       person_id: "81777"
   producers:
     - role: "producer"
       name: "Inc. Theatre Union"
       person_id: "103994"
+    - role: "Producer"
+      name: "The Theatre Union"
+      person_id: "pbp-thetheatreunion"
   crew: []
   orchestra: []
   replacements: []
@@ -236,7 +261,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -266,12 +290,13 @@ sources:
 | --- | --- |
 | Opened | 1934-12-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-03-01 |
 | Performances | 96 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Civic Repertory Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -289,12 +314,14 @@ No pre-Broadway engagement recorded.
 | Gustav Stonawski | John Boruff |
 | Hans Trulec | Abner Biberman |
 | Jerko Sisgoric | Ernest Gann |
+| Kuddel Huck | Charles P Thompson |
 | Kuddel Huck | Charles Thompson |
 | Lieutenant | James McDonald |
 | Mate Bernicevic | Robert Reed |
 | Officer of Archduke Karl | Paul Stein |
 | Sailor/Soldier | Sidney Packer |
 | Sailor/Soldier | Theodore Cohen |
+| Sailor/Soldier | Wendell K Phillips |
 | Sailor/Soldier | Wendell Phillips |
 | Sailor/Soldier | William Nichols |
 | Sailor/Soldier | William Schap Kevisch |
@@ -310,6 +337,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -318,18 +349,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Irving Gordon |
 | director (staging) | Irving Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Mordecai Gorelik |
 | scenic designer | Mordecai Gorelik |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Union |
 | producer | Inc. Theatre Union |
 
 ## Stage Crew
@@ -344,6 +378,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Michael Blankfort |
+| Translated from the German | Keen Wallis |
+| Writer | Friedrich Wolf |
 | playwright | Friedrich Wolf |
 
 ## Box Office
@@ -364,7 +401,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

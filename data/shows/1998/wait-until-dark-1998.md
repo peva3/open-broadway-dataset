@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-03-27"
   opening: "1998-04-05"
   closing: "1998-06-28"
 counts:
-  previews: null
+  previews: 11
   performances: 97
   intermissions: 0
 runtime_minutes: null
@@ -107,7 +107,72 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Ritchie Coster"
+      person_id: "93557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dominic Fumusa"
+      person_id: "pbp-dominicfumusa"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Danny Mastrogiorgio"
+      person_id: "21191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Officer"
+      performer: "Ritchie Coster"
+      person_id: "93557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lisa; Police Officer"
+      performer: "Diana LaMar"
+      person_id: "23292"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Susy Hendrix"
+      performer: "Diana LaMar"
+      person_id: "23292"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Roat, Jr.; Sgt. Carlino"
+      performer: "Ritchie Coster"
+      person_id: "93557"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike Talman; Police Officer; Sam Hendrix"
+      performer: "Danny Mastrogiorgio"
+      person_id: "21191"
+      covers: null
+      start: null
+      end: null
+    - character: "Lisa; Police Officers; Susy Hendrix"
+      performer: "Natacha Roi"
+      person_id: "83769"
+      covers: null
+      start: null
+      end: null
+    - character: "Gloria"
+      performer: "Shevonne Tucker"
+      person_id: "99854"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -117,6 +182,14 @@ people:
       person_id: "66372"
     - department: "direction"
       role: "fight director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Director"
+      name: "Leonard Foglia"
+      person_id: "66372"
+    - department: "direction"
+      role: "Fight Director"
       name: "Rick Sordelet"
       person_id: "93359"
     - department: "design"
@@ -135,6 +208,30 @@ people:
       role: "scenic designer"
       name: "Michael McGarty"
       person_id: "78965"
+    - department: "design"
+      role: "Costume Design"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Laura Drawbaugh"
+      person_id: "64892"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jean Paul Szczepanski"
+      person_id: "53841"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Douglas Graves"
+      person_id: "25679"
   producers:
     - role: "assistant to the producer"
       name: "Bonnie Comley"
@@ -145,10 +242,43 @@ people:
     - role: "producer (in association with)"
       name: "Olympia Entertainment"
       person_id: "86054"
+    - role: "Producer"
+      name: "Alan N Lichtenstein"
+      person_id: "1895"
+    - role: "Producer"
+      name: "Robert L. Young"
+      person_id: "pbp-robertlyoung"
+    - role: "Producer"
+      name: "Gregory Young"
+      person_id: "42020"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Liz Oliver"
+      person_id: "68139"
+    - role: "Producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
+    - role: "Producer"
+      name: "Rodger Hess"
+      person_id: "95295"
+    - role: "Associate Producer"
+      name: "Olympia Entertainment"
+      person_id: "86054"
+    - role: "Associate Producer"
+      name: "Scott Nederlander"
+      person_id: "99031"
   crew:
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "Production Stage Manager"
+      name: "Michael Brunner"
+      person_id: "78496"
+    - role: "Stage Manager"
+      name: "Linda Barnes"
+      person_id: "pbp-lindabarnes"
   orchestra: []
   replacements: []
 box_office:
@@ -249,11 +379,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -289,7 +416,8 @@ Wait Until Dark is a play by Frederick Knott, first performed on Broadway in 196
 | Field | Value |
 | --- | --- |
 | Opened | 1998-04-05 |
-| Previewed from | — |
+| Previewed from | 1998-03-27 |
+| Previews | 11 |
 | Closed | 1998-06-28 |
 | Performances | 97 |
 | Intermissions | 0 |
@@ -308,20 +436,35 @@ No pre-Broadway engagement recorded.
 | Gloria | Imani Parks |
 | Gloria | Shevonne Tucker |
 | Harry Roat, Jr. | Quentin Tarantino |
+| Lisa; Police Officer | Diana LaMar |
 | Mike Talman | Stephen Lang |
 | Mike Talman | Danny Mastrogiorgio |
+| Police Officer | Ritchie Coster |
 | Policeman | Diana LaMar |
 | Policeman | Ritchie Coster |
 | Sam Hendrix | James Whalen |
 | Sgt. Carlino | Juan Carlos Hernandez |
 | Susy Hendrix | Marisa Tomei |
 | Susy Hendrix | Natacha Roi |
+| Unnamed role | Danny Mastrogiorgio |
+| Unnamed role | Ritchie Coster |
+| Unnamed role | Dominic Fumusa |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gloria | Shevonne Tucker | Understudy/Swing |
+| Harry Roat, Jr.; Sgt. Carlino | Ritchie Coster | Understudy/Swing |
+| Lisa; Police Officers; Susy Hendrix | Natacha Roi | Understudy/Swing |
+| Mike Talman; Police Officer; Sam Hendrix | Danny Mastrogiorgio | Understudy/Swing |
+| Susy Hendrix | Diana LaMar | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -331,6 +474,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Leonard Foglia |
+| Fight Director | Rick Sordelet |
 | director | Leonard Foglia |
 | fight director | Rick Sordelet |
 
@@ -338,6 +483,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Laura Drawbaugh |
+| Assistant Lighting Design | Jean Paul Szczepanski |
+| Assistant Sound Design | Douglas Graves |
+| Costume Design | David C Woolard |
+| Lighting Design | Brian MacDevitt |
+| Sound Design | Darron L West |
 | costume designer | David C Woolard |
 | lighting designer | Brian MacDevitt |
 | scenic designer | Michael McGarty |
@@ -347,6 +498,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Samantha Eden Casting |
+| Advertising | Serino Coyne |
+| Associate Producer | Olympia Entertainment, Scott Nederlander |
+| Casting | Telsey + Company |
+| Company Manager | Bruce Klinger |
+| General Manager | Albert Poland |
+| General Press Representative | James LL Morrison |
+| Marketing | FourFront, Inc. |
+| Press Representative | Candi Adams, James LL Morrison, Tom D'Ambrosio |
+| Producer | Alan N Lichtenstein, Gregory Young, Jon B Platt, Liz Oliver, Robert L. Young, Rodger Hess, Stewart F Lane |
 | advertising | Inc. Serino Coyne |
 | assistant to the producer | Bonnie Comley |
 | casting | Inc. Bernard Telsey Casting |
@@ -362,6 +523,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Brunner |
+| Stage Manager | Linda Barnes |
 | production stage manager | Michael Brunner |
 
 ## Orchestra
@@ -372,6 +535,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| First Fight Captain | Ritchie Coster |
+| Photographer | Carol Rosegg, Joan Marcus |
+| Playwright | Frederick Knott |
+| Second Fight Captain | Danny Mastrogiorgio |
+| Set Design | Michael McGarty |
+| Technical Supervisor | Neil A Mazzella |
 | playwright | Frederick Knott |
 | technical supervisor | Neil Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -414,14 +583,10 @@ Sam bursts in with the police and finds that Susy has already dealt with Roat.  
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

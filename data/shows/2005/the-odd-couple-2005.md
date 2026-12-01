@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-10-04"
   opening: "2005-10-27"
   closing: "2006-06-04"
 counts:
-  previews: null
+  previews: 28
   performances: 249
   intermissions: 1
 runtime_minutes: null
@@ -107,7 +107,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Brad Garrett"
+      person_id: "12565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Murray"
+      performer: "Brad Garrett"
+      person_id: "12565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mike Starr"
+      person_id: "79642"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Felix Ungar"
+      performer: "Peter Frechette"
+      person_id: "89157"
+      covers: null
+      start: null
+      end: null
+    - character: "Oscar Madison; Murray; Speed; Roy; Vinnie"
+      performer: "Gene Gabriel"
+      person_id: "37941"
+      covers: null
+      start: null
+      end: null
+    - character: "Felix Ungar; Murray; Speed; Roy; Vinnie"
+      performer: "Marc Grapey"
+      person_id: "72003"
+      covers: null
+      start: null
+      end: null
+    - character: "Gwendolyn Pigeon; Cecily Pigeon"
+      performer: "Christy Pusz"
+      person_id: "18187"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -121,6 +166,14 @@ people:
       person_id: "56401"
     - department: "direction"
       role: "assistant director"
+      name: "Lisa Leguillou"
+      person_id: "68013"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Lisa Leguillou"
       person_id: "68013"
     - department: "design"
@@ -151,6 +204,50 @@ people:
       role: "associate lighting designer"
       name: "Philip S Rosenberg"
       person_id: "89837"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Yoshinori Tanokura"
+      person_id: "112317"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "John Glaser"
+      person_id: "57560"
   producers:
     - role: "producer"
       name: "Ben Sprecher"
@@ -158,8 +255,44 @@ people:
     - role: "associate producer"
       name: "Roy Furman"
       person_id: "96532"
+    - role: "Producer"
+      name: "Ira Pittelman"
+      person_id: "48369"
+    - role: "Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Producer"
+      name: "Ben Sprecher"
+      person_id: "9303"
+    - role: "Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Producer"
+      name: "Scott Nederlander"
+      person_id: "99031"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Associate Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Associate Producer"
+      name: "Jay Binder"
+      person_id: "53242"
   crew:
     - role: "stage manager"
+      name: "Richard Costabile"
+      person_id: "92620"
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Stage Manager"
+      name: "Jill Cordle"
+      person_id: "55376"
+    - role: "Production Stage Manager"
+      name: "Jill Cordle"
+      person_id: "55376"
+    - role: "Stage Manager"
       name: "Richard Costabile"
       person_id: "92620"
   orchestra: []
@@ -367,11 +500,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -408,7 +538,8 @@ The Odd Couple is a play by Neil Simon. Following its premiere on Broadway in 19
 | Field | Value |
 | --- | --- |
 | Opened | 2005-10-27 |
-| Previewed from | — |
+| Previewed from | 2005-10-04 |
+| Previews | 28 |
 | Closed | 2006-06-04 |
 | Performances | 249 |
 | Intermissions | 1 |
@@ -429,18 +560,30 @@ No pre-Broadway engagement recorded.
 | Cecily Pigeon | Jessica Stone |
 | Felix Ungar | Matthew Broderick |
 | Gwendolyn Pigeon | Olivia d'Abo |
+| Murray | Brad Garrett |
 | Murray | Marc Grapey |
 | Oscar Madison | Nathan Lane |
 | Roy | Peter Frechette |
 | Speed | Gene Gabriel |
 | Speed | Rob Bartlett |
+| Unnamed role | Brad Garrett |
+| Unnamed role | Mike Starr |
 | Vinnie | Lee Wilkof |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Felix Ungar | Peter Frechette | Understudy/Swing |
+| Felix Ungar; Murray; Speed; Roy; Vinnie | Marc Grapey | Understudy/Swing |
+| Gwendolyn Pigeon; Cecily Pigeon | Christy Pusz | Understudy/Swing |
+| Oscar Madison; Murray; Speed; Roy; Vinnie | Gene Gabriel | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -452,6 +595,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Lisa Leguillou |
+| Director | Joe Mantello |
 | assistant director | Lisa Leguillou |
 | director | Joe Mantello |
 
@@ -459,6 +604,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | John Glaser |
+| Assistant Scenic Designer | Yoshinori Tanokura |
+| Associate Lighting Designer | Philip S Rosenberg |
+| Associate Scenic Designer | Eric Renschler |
+| Associate Sound Designer | Jill Bc Du Boff |
+| Costume Design | Ann Roth |
+| Hair Design | David Brian Brown |
+| Lighting Design | Kenneth Posner |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Peter Fitzgerald |
 | assistant costume designer | John Glaser |
 | associate lighting designer | Philip S Rosenberg |
 | associate scenic designer | Eric Renschler |
@@ -471,6 +627,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Jason Ferguson |
+| Associate Producer | Jay Binder, Roy Furman |
+| Casting | Bernard Telsey |
+| Company Manager | John E Gendron |
+| General Manager | Abbie M Strassler |
+| General Press Representative | Bill Evans &amp; Associates |
+| Press Representative | Jim Randolph |
+| Producer | Ben Sprecher, Emanuel Azenberg, Ira Pittelman, Jeffrey A. Sine, Max Cooper, Scott Nederlander |
 | advertising | Inc. Serino Coyne |
 | associate producer | Roy Furman |
 | casting | Inc. Bernard Telsey Casting |
@@ -482,6 +647,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jill Cordle, William Joseph Barnes |
+| Stage Manager | Jill Cordle, Richard Costabile |
 | stage manager | Richard Costabile |
 
 ## Orchestra
@@ -492,6 +659,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Music | Marc Shaiman |
+| Photographer | Carol Rosegg |
+| Playwright | Neil Simon |
+| Technical Supervision | Brian Lynch, Neil A Mazzella, Theatretech, Inc. |
 | playwright | Neil Simon |
 | production photographer | Carol Rosegg |
 | technical supervisor | Neil A Mazzella |
@@ -528,15 +699,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-01-15"
   opening: "1991-02-14"
   closing: "1991-04-14"
 counts:
-  previews: null
+  previews: 28
   performances: 68
   intermissions: 1
 runtime_minutes: null
@@ -261,7 +261,137 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jesse; Julius"
+      performer: "T J Jones"
+      person_id: "102799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teets; Zora"
+      performer: "Joy Lee"
+      person_id: "60454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mattie Clark"
+      performer: "Myra Lucretia Taylor"
+      person_id: "83135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bootsie"
+      performer: "Vanessa A. Williams"
+      person_id: "pbp-vanessaawilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dave Carter; Jim; Lum Boger; Tony Taylor"
+      performer: "Guy Davis"
+      person_id: "42327"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayor Joe Clark"
+      performer: "Arthur French"
+      person_id: "7004"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Taylor"
+      performer: "Fanni Green"
+      person_id: "33405"
+      covers: null
+      start: null
+      end: null
+    - character: "Katie Pitts"
+      performer: "Ebony Jo Ann"
+      person_id: "26511"
+      covers: null
+      start: null
+      end: null
+    - character: "Senator"
+      performer: "T J Jones"
+      person_id: "102799"
+      covers: null
+      start: null
+      end: null
+    - character: "Bootsie; Mattie Clark; Sister Thomas"
+      performer: "Oni Faida Lampley"
+      person_id: "86079"
+      covers: null
+      start: null
+      end: null
+    - character: "Katie Pitts"
+      performer: "Edwina Lewis"
+      person_id: "28616"
+      covers: null
+      start: null
+      end: null
+    - character: "Luther"
+      performer: "Pee Wee Love"
+      person_id: "88443"
+      covers: null
+      start: null
+      end: null
+    - character: "Matilda"
+      performer: "Pauline Meyer"
+      person_id: "88283"
+      covers: null
+      start: null
+      end: null
+    - character: "Deacon Hambo; Reverend Simms; Reverend Singletary; Willie Lewis"
+      performer: "George Lee Miles"
+      person_id: "39021"
+      covers: null
+      start: null
+      end: null
+    - character: "Lige Mosely"
+      performer: "Mansoor Najee Ullah"
+      person_id: "71896"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Blunt; Sister Lewis"
+      performer: "Peggy Pettitt"
+      person_id: "88660"
+      covers: null
+      start: null
+      end: null
+    - character: "Julius; Robena"
+      performer: "Shareen Powlett"
+      person_id: "99504"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Hambo; Sister Lindsay; Teets; Zora"
+      performer: "Myra Lucretia Taylor"
+      person_id: "83135"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Lindsay; Old Man Brazzle; Walter Thomas"
+      performer: "Billy Ray Tyson"
+      person_id: "11604"
+      covers: null
+      start: null
+      end: null
+    - character: "Daisy"
+      performer: "Vanessa A. Williams"
+      person_id: "pbp-vanessaawilliams"
+      covers: null
+      start: null
+      end: null
+    - character: "Jesse"
+      performer: "Bron Wright"
+      person_id: "13053"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -275,6 +405,14 @@ people:
       person_id: "102941"
     - department: "music"
       role: "composer (incidental music)"
+      name: "Taj Mahal"
+      person_id: "102941"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Taj Mahal"
+      person_id: "102941"
+    - department: "music"
+      role: "Musical Supervisor"
       name: "Taj Mahal"
       person_id: "102941"
     - department: "direction"
@@ -301,6 +439,38 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Schultz"
+      person_id: "79149"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Novella Nelson"
+      person_id: "85563"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Imani"
+      person_id: "pbp-imani"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Ron Van Clief"
+      person_id: "95703"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Aisha Coley"
+      person_id: "1512"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Gregory Mosher"
+      person_id: "41996"
     - department: "design"
       role: "lighting designer"
       name: "Allen Lee Hughes"
@@ -321,10 +491,36 @@ people:
       role: "assistant lighting designer"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lewis Brown"
+      person_id: "67000"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "Sound Design"
+      name: "Serge Ossorguine"
+      person_id: "99288"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "stage manager"
       name: "Fredric H Orner"
@@ -335,6 +531,18 @@ people:
     - role: "production stage manager"
       name: "Maureen F Gibson"
       person_id: "77067"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "Maureen F Gibson"
+      person_id: "77067"
+    - role: "Stage Manager"
+      name: "Fredric H Orner"
+      person_id: "37120"
+    - role: "Stage Manager"
+      name: "Steven Shaw"
+      person_id: "101708"
   orchestra: []
   replacements: []
 box_office:
@@ -425,11 +633,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -466,7 +671,8 @@ Mule Bone: A Comedy of Negro Life is a 1930 play by American authors Langston Hu
 | Field | Value |
 | --- | --- |
 | Opened | 1991-02-14 |
-| Previewed from | — |
+| Previewed from | 1991-01-15 |
+| Previews | 28 |
 | Closed | 1991-04-14 |
 | Performances | 68 |
 | Intermissions | 1 |
@@ -483,10 +689,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bootsie | Vanessa Williams |
+| Bootsie | Vanessa A. Williams |
 | Daisy | Akosua Busia |
 | Dave Carter | Eric Ware |
 | Dave Carter | Guy Davis |
 | Deacon Hambo | Sonny Jim Gaines |
+| Jesse; Julius | T J Jones |
 | Jim | Kenny Neal |
 | Joe Lindsay | Allie Woods Jr. |
 | Julius | T J Jones |
@@ -495,6 +703,7 @@ No pre-Broadway engagement recorded.
 | Lum Boger | Paul S Eckstein |
 | Luther | Bron Wright |
 | Matilda | Shareen Powlett |
+| Mattie Clark | Myra Lucretia Taylor |
 | Mattie Clark | Myra Taylor |
 | Mattie Clark | Oni Faida Lampley |
 | Mayor Joe Clark | Samuel E Wright |
@@ -512,6 +721,7 @@ No pre-Broadway engagement recorded.
 | Sister Taylor | Marilyn Coleman |
 | Sister Thomas | Fanni Green |
 | Teets | Joy Lee |
+| Teets; Zora | Joy Lee |
 | Tony Taylor | Mansoor Najee Ullah |
 | Walter Thomas | Donald Griffin |
 | Willie Lewis | Robert Earl Jones |
@@ -520,12 +730,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bootsie; Mattie Clark; Sister Thomas | Oni Faida Lampley | Understudy/Swing |
+| Daisy | Vanessa A. Williams | Understudy/Swing |
+| Dave Carter; Jim; Lum Boger; Tony Taylor | Guy Davis | Understudy/Swing |
+| Deacon Hambo; Reverend Simms; Reverend Singletary; Willie Lewis | George Lee Miles | Understudy/Swing |
+| Jesse | Bron Wright | Understudy/Swing |
+| Joe Lindsay; Old Man Brazzle; Walter Thomas | Billy Ray Tyson | Understudy/Swing |
+| Julius; Robena | Shareen Powlett | Understudy/Swing |
+| Katie Pitts | Ebony Jo Ann | Understudy/Swing |
+| Katie Pitts | Edwina Lewis | Understudy/Swing |
+| Lige Mosely | Mansoor Najee Ullah | Understudy/Swing |
+| Luther | Pee Wee Love | Understudy/Swing |
+| Matilda | Pauline Meyer | Understudy/Swing |
+| Mayor Joe Clark | Arthur French | Understudy/Swing |
+| Senator | T J Jones | Understudy/Swing |
+| Sister Blunt; Sister Lewis | Peggy Pettitt | Understudy/Swing |
+| Sister Hambo; Sister Lindsay; Teets; Zora | Myra Lucretia Taylor | Understudy/Swing |
+| Sister Taylor | Fanni Green | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Taj Mahal |
+| Musical Supervisor | Taj Mahal |
 | composer | Taj Mahal |
 | composer (incidental music) | Taj Mahal |
 | lyricist (additional) | George Houston Bass |
@@ -534,6 +768,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Imani |
+| Associate Director | Novella Nelson |
+| Casting Director | Aisha Coley |
+| Director | Michael Schultz |
+| Fight Director | Ron Van Clief |
+| LCT Artistic Director | Gregory Mosher |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | associate director | Novella Nelson |
 | casting director | Aisha Coley |
 | director | Michael Schultz |
@@ -545,6 +787,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Susan A White |
+| Costume Design | Lewis Brown |
+| Lighting Design | Allen Lee Hughes |
+| Scenic Design | Edward Burbridge |
+| Sound Design | Serge Ossorguine |
 | assistant lighting designer | Susan A White |
 | costume designer | Lewis Brown |
 | lighting designer | Allen Lee Hughes |
@@ -555,6 +802,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Company Manager | Bruce Klinger |
+| LCT Casting | Billy Hopkins, Risa Bramon |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | company manager | Bruce Klinger |
 | lct casting | Billy Hopkins |
@@ -566,6 +820,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Maureen F Gibson |
+| Stage Manager | Fredric H Orner, Steven Shaw |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Maureen F Gibson |
 | stage manager | Fredric H Orner |
@@ -578,6 +835,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A staged reading was presented in November 1989 at | Rites &amp; Reason Theatre |
+| Dances Staged | Dianne McIntyre |
+| LCT Dramaturg | Anne Cattaneo |
+| Movement Consultant | Guy Davis |
+| Prologue and Epilogue | George Houston Bass |
+| Writer | Langston Hughes, Zora Neale Hurston |
 | bookwriter | Zora Neale Hurston |
 | consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lct dramaturg | Anne Cattaneo |
@@ -614,15 +877,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

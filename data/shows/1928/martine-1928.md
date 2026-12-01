@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-04-04"
-  closing: null
+  closing: "1928-04-30"
 counts:
   previews: null
   performances: 16
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "American Laboratory"
+    - name: "American Laboratory Theatre"
       city: "New York"
       start: "1928-04-04"
-      end: null
+      end: "1928-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -73,10 +73,17 @@ people:
       role: "director (staging)"
       name: "Richard Boleslavsky"
       person_id: "92538"
+    - department: "direction"
+      role: "Staging"
+      name: "Richard Boleslavsky"
+      person_id: "92538"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Four American Laboratory Theatre Company"
+      person_id: "pbp-thefouramericanlaboratorytheatrecompany"
   crew: []
   orchestra: []
   replacements: []
@@ -113,7 +120,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -135,7 +141,7 @@ sources:
 
 # Martine
 
-*Original play · opened 04 April 1928 at the American Laboratory, New York*
+*Original play · opened 04 April 1928 at the American Laboratory Theatre, New York*
 
 ## Run
 
@@ -143,12 +149,13 @@ sources:
 | --- | --- |
 | Opened | 1928-04-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-04-30 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | American Laboratory, New York |
-| Status | open-ended |
+| Broadway theatre | American Laboratory Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -170,6 +177,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -178,6 +189,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Richard Boleslavsky |
 | director (staging) | Richard Boleslavsky |
 
 ## Design
@@ -188,6 +200,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Four American Laboratory Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -202,6 +215,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | Helen Grayson |
+| Writer | Jean Jacques Bernard |
 | playwright | Jean Jacques Bernard |
 
 ## Box Office
@@ -222,7 +237,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -73,6 +73,10 @@ people:
       role: "director"
       name: "Frank Corsaro"
       person_id: "35331"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Corsaro"
+      person_id: "35331"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -81,8 +85,19 @@ people:
       role: "scenic designer"
       name: "Ben Edwards"
       person_id: "9169"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
       name: "Cheryl Crawford"
       person_id: "17495"
   crew:
@@ -184,6 +199,7 @@ The Honeys is a play written by Roald Dahl. It toured Boston, Philadelphia and N
 | --- | --- |
 | Opened | 1955-04-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-05-28 |
 | Performances | 36 |
 | Intermissions | 0 |
@@ -211,6 +227,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -219,12 +239,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Corsaro |
 | director | Frank Corsaro |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Scenic Design | Ben Edwards |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Ben Edwards |
 
@@ -232,6 +255,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ben A Boyer |
+| General Manager | Samuel H Schwartz |
+| Press Representative | Ben Washer |
+| Producer | Cheryl Crawford |
 | company manager | Ben A Boyer |
 | general manager | Samuel H Schwartz |
 | press representative | Ben Washer |
@@ -252,6 +279,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Roald Dahl |
 | playwright | Roald Dahl |
 | production assistant | Geoffrey Barr |
 | theatre owner / operator | The Shubert Organization |

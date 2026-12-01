@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-03-23"
   opening: "2001-04-01"
   closing: "2001-09-23"
 counts:
-  previews: null
+  previews: 11
   performances: 198
   intermissions: 0
 runtime_minutes: null
@@ -58,12 +58,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Jake Quinn"
+      performer: "Stevie Ray Dallimore"
+      person_id: "101739"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Conlon"
+      performer: "Declan Mooney"
+      person_id: "22755"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Ian McElhinney"
+      person_id: "47942"
+    - department: "direction"
+      role: "Director"
       name: "Ian McElhinney"
       person_id: "47942"
     - department: "design"
@@ -78,6 +94,22 @@ people:
       role: "sound designer"
       name: "Peter Fitzgerald"
       person_id: "89144"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jack Kirwan"
+      person_id: "50386"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jack Kirwan"
+      person_id: "50386"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James C McFetridge"
+      person_id: "51288"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
   producers:
     - role: "executive producer"
       name: "Ginger Montel"
@@ -88,6 +120,39 @@ people:
     - role: "associate producer"
       name: "Michael Fuchs"
       person_id: "78679"
+    - role: "Producer"
+      name: "Paul Elliott"
+      person_id: "pbp-paulelliott"
+    - role: "Producer"
+      name: "Adam Kenwright"
+      person_id: "pbp-adamkenwright"
+    - role: "Producer"
+      name: "Pat Moylan"
+      person_id: "pbp-patmoylan"
+    - role: "Producer"
+      name: "Ed Mirvish"
+      person_id: "26601"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Ira Pittelman"
+      person_id: "48369"
+    - role: "Producer"
+      name: "Triumph Entertainment Ltd."
+      person_id: "pbp-triumphentertainmentltd"
+    - role: "Executive Producer"
+      name: "David Bownes"
+      person_id: "pbp-davidbownes"
+    - role: "Executive Producer"
+      name: "Ginger Montel"
+      person_id: "40619"
+    - role: "Associate Producer"
+      name: "Michael Fuchs"
+      person_id: "78679"
   crew:
     - role: "production stage manager"
       name: "David O'Brien"
@@ -96,6 +161,15 @@ people:
       name: "Patrick Molony"
       person_id: "87236"
     - role: "assistant stage manager"
+      name: "Tom Taylor"
+      person_id: "105634"
+    - role: "Production Manager"
+      name: "Patrick Molony"
+      person_id: "87236"
+    - role: "Production Stage Manager"
+      name: "David O'Brien"
+      person_id: "22110"
+    - role: "Stage Manager"
       name: "Tom Taylor"
       person_id: "105634"
   orchestra: []
@@ -308,11 +382,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -352,7 +423,8 @@ The play was first shown in Belfast in 1996 and went on to The Edinburgh Festiva
 | Field | Value |
 | --- | --- |
 | Opened | 2001-04-01 |
-| Previewed from | — |
+| Previewed from | 2001-03-23 |
+| Previews | 11 |
 | Closed | 2001-09-23 |
 | Performances | 198 |
 | Intermissions | 0 |
@@ -377,7 +449,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlie Conlon | Declan Mooney | Understudy/Swing |
+| Jake Quinn | Stevie Ray Dallimore | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -387,12 +466,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ian McElhinney |
 | director | Ian McElhinney |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jack Kirwan |
+| Lighting Design | James C McFetridge |
+| Scenic Design | Jack Kirwan |
+| Sound Design | Peter Fitzgerald |
 | lighting designer | James C McFetridge |
 | scenic designer | Jack Kirwan |
 | sound designer | Peter Fitzgerald |
@@ -401,6 +485,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Bryan A. Giansanti |
+| Associate Producer | Michael Fuchs |
+| Casting | Jay Binder |
+| Company Manager | Bob Reilly, Sean Free |
+| Executive Producer | David Bownes, Ginger Montel |
+| General Manager | Abbie M Strassler |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Jim Byk, Martine Sainvil |
+| Producer | Adam Kenwright, David Mirvish, Ed Mirvish, Emanuel Azenberg, Ira Pittelman, Pat Moylan, Paul Elliott, Triumph Entertainment Ltd. |
 | advertising | Inc. Serino Coyne |
 | associate producer | Michael Fuchs |
 | casting | Jay Binder |
@@ -413,6 +507,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Patrick Molony |
+| Production Stage Manager | David O'Brien |
+| Stage Manager | Tom Taylor |
 | assistant stage manager | Tom Taylor |
 | production manager | Patrick Molony |
 | production stage manager | David O'Brien |
@@ -425,6 +522,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "She" Lyrics | Herbert Kretzmer |
+| "She" Music | Charles Aznavour |
+| Dialect Coach | Lilene Mansell |
+| Featured Songs ("Ain't No Wheels on This Ship (We Can't Roll)") | W.S. Stevenson, Wayland Chandler |
+| Featured Songs ("Walking After Midnight") | Alan W. Block, Don Hecht |
+| Photographer | Joan Marcus |
+| Playwright | Marie Jones |
+| Production Staff | The Lyric Theatre |
+| Technical Supervision | Unitech II, Corp |
 | dialect coach | Lilene Mansell |
 | playwright | Marie Jones |
 | technical supervisor | Inc. Unitech Productions |
@@ -469,13 +575,9 @@ The drama is set in a rural town in County Kerry, Ireland, that is overrun by a 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

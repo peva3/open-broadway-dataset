@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-10-29"
-  closing: null
+  closing: "1932-11-26"
 counts:
   previews: null
   performances: 30
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1932-10-29"
-      end: null
+      end: "1932-11-26"
       note: null
   pre_broadway:
     flagged: false
@@ -303,6 +303,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "O. L. Day"
+      performer: "Charles Arnt"
+      person_id: "15905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Judy"
+      performer: "Fannie Belle De Knight"
+      person_id: "pbp-fanniebelledeknight"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kiowan Youth"
+      performer: "Frankie Thomas"
+      person_id: "pbp-frankiethomas"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -311,14 +332,25 @@ people:
       role: "director (staging)"
       name: "Blanche Yurka"
       person_id: "11886"
+    - department: "direction"
+      role: "Staging"
+      name: "Blanche Yurka"
+      person_id: "11886"
     - department: "design"
       role: "scenic designer"
+      name: "Charles Boss"
+      person_id: "15993"
+    - department: "design"
+      role: "Scenic Design"
       name: "Charles Boss"
       person_id: "15993"
   producers:
     - role: "producer"
       name: "Arthur J Beckhard"
       person_id: "7085"
+    - role: "Producer"
+      name: "Arthur Beckhard"
+      person_id: "pbp-arthurbeckhard"
   crew: []
   orchestra: []
   replacements: []
@@ -354,7 +386,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -393,12 +424,13 @@ Carry Nation is an historical play by Frank McGrath about the temperance leader 
 | --- | --- |
 | Opened | 1932-10-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-11-26 |
 | Performances | 30 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -412,6 +444,7 @@ No pre-Broadway engagement recorded.
 | A Salesperson | Kenneth Berry |
 | A Whiskey Drinker | Leslie Hunt |
 | Aunt Judy | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Aunt Judy | Fannie Belle De Knight |
 | Carry Nation | Esther Dale |
 | Chairman | Robert Allen |
 | Charles Gloyd | Byron McGrath |
@@ -424,6 +457,7 @@ No pre-Broadway engagement recorded.
 | James Campbell | Myron McCormick |
 | Kiowan Youth | Frank Thomas Jr. |
 | Kiowan Youth | Rufus Peabody |
+| Kiowan Youth | Frankie Thomas |
 | Landlord | Harry Bellaver |
 | Leader of the Vigilantes | Karl Swenson |
 | Louis Sauerberger | Frederick Kemp |
@@ -438,6 +472,7 @@ No pre-Broadway engagement recorded.
 | Mrs. McHenty | Mary Jeffery |
 | Mrs. Noble | Mildred Natwick |
 | Mrs. Skoll | Nina Varesi |
+| O. L. Day | Charles Arnt |
 | O.L. Day | Charles E Arnt |
 | Sam | Buddy De Loach |
 | Senator | John F Morrissey |
@@ -454,6 +489,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -462,18 +501,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Blanche Yurka |
 | director (staging) | Blanche Yurka |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Charles Boss |
 | scenic designer | Charles Boss |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Beckhard |
 | producer | Arthur J Beckhard |
 
 ## Stage Crew
@@ -488,6 +530,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank McGrath |
 | playwright | Frank McGrath |
 
 ## Box Office
@@ -508,7 +551,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

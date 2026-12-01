@@ -45,6 +45,10 @@ people:
       role: "choreographer"
       name: "Jo Jo Smith"
       person_id: "55763"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jo Jo Smith"
+      person_id: "55763"
     - department: "design"
       role: "costume designer"
       name: "J Michael Travis"
@@ -57,6 +61,18 @@ people:
       role: "scenic designer"
       name: "Robin Wagner"
       person_id: "95189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "J Michael Travis"
+      person_id: "49640"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jane Reisman"
+      person_id: "52726"
   producers:
     - role: "producer"
       name: "Marc Gordon Productions"
@@ -64,6 +80,9 @@ people:
     - role: "producer (in association with)"
       name: "The Nederlander Organization"
       person_id: "103852"
+    - role: "Producer"
+      name: "Marc Gordon Productions"
+      person_id: "72002"
   crew: []
   orchestra: []
   replacements: []
@@ -129,6 +148,7 @@ sources:
 | --- | --- |
 | Opened | 1974-11-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1974-12-08 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -152,6 +172,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -160,12 +184,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jo Jo Smith |
 | choreographer | Jo Jo Smith |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | J Michael Travis |
+| Lighting Design | Jane Reisman |
+| Scenic Design | Robin Wagner |
 | costume designer | J Michael Travis |
 | lighting designer | Jane Reisman |
 | scenic designer | Robin Wagner |
@@ -174,6 +202,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Marc Gordon Productions |
 | producer | Marc Gordon Productions |
 | producer (in association with) | The Nederlander Organization |
 
@@ -187,7 +216,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Produced in Association with | The Nederlander Organization |
 
 ## Box Office
 

@@ -10,7 +10,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-01-23"
   opening: "1999-02-04"
   closing: "1999-06-13"
 counts:
@@ -94,7 +94,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Charlie Brown; Linus; Schroeder"
+      performer: "Doan MacKenzie"
+      person_id: "23683"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Brown; Schroeder; Snoopy"
+      performer: "Mark Price"
+      person_id: "74766"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucy; Sally"
+      performer: "Kirsten Wyatt"
+      person_id: "63947"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -118,6 +136,26 @@ people:
       role: "orchestrator"
       name: "Michael Gibson"
       person_id: "78695"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kimberly Grigsby"
+      person_id: "63848"
+    - department: "music"
+      role: "Conductor"
+      name: "Kimberly Grigsby"
+      person_id: "63848"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Lynne Shankel"
+      person_id: "70517"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Andrew Lippa"
+      person_id: "4749"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Michael Gibson"
+      person_id: "78695"
     - department: "direction"
       role: "assistant director"
       name: "Hayley Finn"
@@ -130,6 +168,18 @@ people:
       role: "director"
       name: "Michael Mayer"
       person_id: "78949"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerry Mitchell"
+      person_id: "54992"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Hayley Finn"
+      person_id: "44688"
     - department: "design"
       role: "associate lighting designer"
       name: "Alexandra Pontone"
@@ -166,6 +216,38 @@ people:
       role: "associate scenic designer"
       name: "Rob Bissinger"
       person_id: "93588"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Robert Bissinger"
+      person_id: "93774"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Marion Williams"
+      person_id: "74245"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Alexandra Pontone"
+      person_id: "2762"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Nathan Powell"
+      person_id: "83942"
   producers:
     - role: "producer"
       name: "Arthur Whitelaw"
@@ -173,6 +255,21 @@ people:
     - role: "producer (in association with)"
       name: "Larry Payton"
       person_id: "64771"
+    - role: "Producer"
+      name: "Michael Leavitt"
+      person_id: "pbp-michaelleavitt"
+    - role: "Producer"
+      name: "Fox Theatricals"
+      person_id: "34476"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Arthur Whitelaw"
+      person_id: "7390"
+    - role: "Producer"
+      name: "Gene Persson"
+      person_id: "38016"
   crew:
     - role: "stage manager"
       name: "Allison Sommers"
@@ -184,6 +281,18 @@ people:
       name: "Christopher C Smith"
       person_id: "18031"
     - role: "assistant stage manager"
+      name: "Doan MacKenzie"
+      person_id: "23683"
+    - role: "Production Manager"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
+      name: "Allison Sommers"
+      person_id: "3884"
+    - role: "Assistant Stage Manager"
       name: "Doan MacKenzie"
       person_id: "23683"
   orchestra:
@@ -206,6 +315,26 @@ people:
     - instrument: "bass"
       performer: "Mary Ann McSweeney"
       person_id: "75544"
+      chair: null
+    - instrument: "Piano, Keyboard"
+      performer: "Kimberly Grigsby"
+      person_id: "63848"
+      chair: null
+    - instrument: "Bass"
+      performer: "Maryann McSweeney"
+      person_id: "76376"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Joseph Mowatt"
+      person_id: "59870"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Christine MacDonnell"
+      person_id: "17943"
+      chair: null
+    - instrument: "Violin, Viola"
+      performer: "Jill Jaffe"
+      person_id: "55387"
       chair: null
   replacements: []
 box_office:
@@ -401,11 +530,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -442,7 +569,8 @@ You're a Good Man, Charlie Brown is a 1967 musical with music and lyrics by Clar
 | Field | Value |
 | --- | --- |
 | Opened | 1999-02-04 |
-| Previewed from | — |
+| Previewed from | 1999-01-23 |
+| Previews | unknown |
 | Closed | 1999-06-13 |
 | Performances | 149 |
 | Intermissions | 1 |
@@ -472,12 +600,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlie Brown; Linus; Schroeder | Doan MacKenzie | Understudy/Swing |
+| Charlie Brown; Schroeder; Snoopy | Mark Price | Understudy/Swing |
+| Lucy; Sally | Kirsten Wyatt | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Lynne Shankel |
+| Conductor | Kimberly Grigsby |
+| Musical Director | Kimberly Grigsby |
+| Musical Supervisor | Andrew Lippa |
+| Orchestrator | Michael Gibson |
 | associate conductor | Lynne Shankel |
 | composer (additional music - 1999 broadway revival) | Andrew Lippa |
 | composer (additional music) | Andrew Lippa |
@@ -488,6 +629,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Hayley Finn |
+| Choreographer | Jerry Mitchell |
+| Director | Michael Mayer |
 | assistant director | Hayley Finn |
 | choreographer | Jerry Mitchell |
 | director | Michael Mayer |
@@ -496,6 +640,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | Nathan Powell |
+| Associate Costume Design | Marion Williams |
+| Associate Lighting Design | Alexandra Pontone |
+| Associate Scenic Design | Robert Bissinger |
+| Costume Design | Michael Krass |
+| Lighting Design | Kenneth Posner |
+| Scenic Design | David Gallo |
+| Sound Design | Brian Ronan |
 | assistant sound designer | Nathan Powell |
 | assistant to the lighting designer | Philip S Rosenberg |
 | associate costume designer | Marion Williams |
@@ -510,6 +662,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Jay Binder |
+| Company Manager | Amy Jacobs |
+| General Manager | Nina Lannan |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | The Nancy Richards Group |
+| Press Representative | Don Summa, Jim Byk, Richard Kornberg, Rick Miramontez |
+| Producer | Arthur Whitelaw, Fox Theatricals, Gene Persson, Jerry Frankel, Michael Leavitt |
 | casting | Jay Binder |
 | company manager | Amy Beth Jacobs |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -522,6 +682,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Doan MacKenzie |
+| Production Manager | Arthur P Siccardi |
+| Production Stage Manager | James Harker |
+| Stage Manager | Allison Sommers |
 | assistant production manager | Christopher C Smith |
 | assistant stage manager | Doan MacKenzie |
 | production manager | Arthur Siccardi |
@@ -531,6 +695,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Maryann McSweeney |
+| Percussion | Joseph Mowatt |
+| Piano, Keyboard | Kimberly Grigsby |
+| Reeds | Christine MacDonnell |
+| Violin, Viola | Jill Jaffe |
 | bass | Mary Ann McSweeney |
 | percussion | Joseph Mowatt |
 | piano, keyboard | Kimberly Grigsby |
@@ -541,6 +710,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Material | Andrew Lippa |
+| Based on the comic strip "Peanuts" | Charles M Schulz |
+| Book | Clark Gesner |
+| Dance Captain | Mark Price |
+| In Association with | Larry Payton |
+| Lyrics | Clark Gesner |
+| Music | Clark Gesner |
+| Music Arrangements | Andrew Lippa |
+| Music Contractor | Michael Keller |
+| Music Preparation | Emily Grishman |
+| Photographer | Carol Rosegg |
+| Promotions | The Nancy Richards Group |
 | assistant to mr. ronan | Joan Curcio |
 | bookwriter (1999 broadway revival) | Clark Gesner |
 | moving lights programmer | Doug Gentile |
@@ -598,12 +779,9 @@ The friends for Schroeder's Glee Club and sing "Home on the Range". Unfortunatel
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

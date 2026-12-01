@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-06-26"
-  closing: null
+  closing: "1936-08-01"
 counts:
   previews: null
   performances: 62
@@ -22,7 +22,7 @@ venues:
     - name: "Lafayette Theatre"
       city: "New York"
       start: "1936-06-26"
-      end: null
+      end: "1936-08-01"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Alonzo Bozan"
+      person_id: "4014"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,14 +108,32 @@ people:
       role: "director"
       name: "Augustus Smith"
       person_id: "7743"
+    - department: "direction"
+      role: "Director"
+      name: "Emjo Basshe"
+      person_id: "30815"
+    - department: "direction"
+      role: "Director"
+      name: "Augustus Smith"
+      person_id: "7743"
     - department: "design"
       role: "scenic designer"
+      name: "Manuel Essman"
+      person_id: "71914"
+    - department: "design"
+      role: "Scenic Design"
       name: "Manuel Essman"
       person_id: "71914"
   producers:
     - role: "producer"
       name: "John Houseman"
       person_id: "57753"
+    - role: "Producer"
+      name: "John Houseman"
+      person_id: "57753"
+    - role: "Producer"
+      name: "Negro Theatre Unit of the Federal Theatre Project of the WPA"
+      person_id: "pbp-negrotheatreunitofthefederaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -145,7 +170,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -175,12 +199,13 @@ sources:
 | --- | --- |
 | Opened | 1936-06-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-08-01 |
 | Performances | 62 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Lafayette Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -197,6 +222,7 @@ No pre-Broadway engagement recorded.
 | Performer | Alberta Perkins |
 | Performer | Estelle Hemsley |
 | Performer | Alonzo Bosan |
+| Performer | Alonzo Bozan |
 | Performer | Gus Smith |
 | Performer | John D Johnson |
 
@@ -206,6 +232,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -214,18 +244,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Augustus Smith, Emjo Basshe |
 | director | Augustus Smith |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Manuel Essman |
 | scenic designer | Manuel Essman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | John Houseman, Negro Theatre Unit of the Federal Theatre Project of the WPA |
 | producer | John Houseman |
 
 ## Stage Crew
@@ -240,6 +273,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | J Augustus Smith, Peter Morell |
 | playwright | Peter Morell |
 
 ## Box Office
@@ -260,7 +294,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

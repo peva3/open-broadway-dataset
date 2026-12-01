@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-10-19"
   opening: "2010-10-26"
   closing: "2011-07-31"
 counts:
@@ -135,12 +135,121 @@ people:
       start: null
       end: null
       note: null
+    - character: "Vocals, Rhythm Guitar, Piano, Harmonica"
+      performer: "Steve Landes"
+      person_id: "101537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals, Bass, Piano, Guitar"
+      performer: "Joey Curatolo"
+      person_id: "56652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals, Lead Guitar, Guitar Synth, Sitar"
+      performer: "Joe Bithorn"
+      person_id: "56239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drums, Percussion, Vocals"
+      performer: "Ralph Castelli"
+      person_id: "91027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keyboard/Percussion"
+      performer: "Mark Beyer"
+      person_id: "74585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals, Bass, Piano, Guitar [Alternate]"
+      performer: "Graham Alexander"
+      person_id: "41762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drums, Percussion, Vocals [Alternate]"
+      performer: "Joe Bologna"
+      person_id: "56243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drums, Percussion, Vocals [Alternate]"
+      performer: "Douglas Cox"
+      person_id: "25653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals, Rhythm Guitar, Piano, Harmonica [Alternate]"
+      performer: "Jim Irizarry"
+      person_id: "55497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals, Rhythm Guitar, Piano, Harmonica [Alternate]"
+      performer: "David Leon"
+      person_id: "21981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keyboard, Percussion [Alternate]"
+      performer: "Mark Lewis"
+      person_id: "74707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals, Lead Guitar, Guitar Synth [Alternate]"
+      performer: "Jimmy Pou"
+      person_id: "55693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals, Bass, Piano, Guitar [Alternate]"
+      performer: "Mac Ruffing"
+      person_id: "71165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keyboard, Percussion [Alternate]"
+      performer: "Chris Smallwood"
+      person_id: "17773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals, Lead Guitar, Guitar Synth, Sitar [Alternate]"
+      performer: "Tom Teeley"
+      person_id: "105635"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director of marketing"
+      name: "Bruce Granath"
+      person_id: "13175"
+    - department: "direction"
+      role: "Marketing Director"
       name: "Bruce Granath"
       person_id: "13175"
     - department: "design"
@@ -159,10 +268,47 @@ people:
       role: "scenic designer"
       name: "Todd Skinner"
       person_id: "105254"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Christensen"
+      person_id: "98945"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Todd Skinner"
+      person_id: "105254"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Stephan Gotschel"
+      person_id: "101108"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
   producers:
     - role: "producer"
       name: "Annerin Productions"
       person_id: "5957"
+    - role: "Producer"
+      name: "Annerin Productions"
+      person_id: "5957"
+    - role: "Producer"
+      name: "Magic Arts &amp; Entertainment"
+      person_id: "pbp-magicartsampentertainment"
+    - role: "Producer"
+      name: "NewSpace Entertainment"
+      person_id: "pbp-newspaceentertainment"
+    - role: "Producer"
+      name: "Tix Productions"
+      person_id: "105176"
+    - role: "Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Producer"
+      name: "RAIN"
+      person_id: "pbp-rain"
+    - role: "Producer"
+      name: "SonyATV+Music+Publishing"
+      person_id: "100578"
   crew:
     - role: "production stage manager"
       name: "Lurie Horns Pfeffer"
@@ -170,6 +316,12 @@ people:
     - role: "production manager"
       name: "Scott Christensen"
       person_id: "98945"
+    - role: "Production Manager"
+      name: "Scott Christensen"
+      person_id: "98945"
+    - role: "Production Stage Manager"
+      name: "Lurie Horns Pfeffer"
+      person_id: "70235"
   orchestra: []
   replacements: []
 box_office:
@@ -393,7 +545,7 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -432,7 +584,8 @@ Each production of Rain features two performers for each member of the Beatles, 
 | Field | Value |
 | --- | --- |
 | Opened | 2010-10-26 |
-| Previewed from | — |
+| Previewed from | 2010-10-19 |
+| Previews | unknown |
 | Closed | 2011-07-31 |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -448,8 +601,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Drums, Percussion, Vocals | Ralph Castelli |
+| Drums, Percussion, Vocals [Alternate] | Douglas Cox |
+| Drums, Percussion, Vocals [Alternate] | Joe Bologna |
 | George Harrison | Joe Bithorn |
 | John Lennon | Steve Landes |
+| Keyboard, Percussion [Alternate] | Chris Smallwood |
+| Keyboard, Percussion [Alternate] | Mark Lewis |
+| Keyboard/Percussion | Mark Beyer |
 | Paul McCartney | Joey Curatolo |
 | Performer | Tom Teeley |
 | Performer | Chris Smallwood |
@@ -463,12 +622,25 @@ No pre-Broadway engagement recorded.
 | Performer | Mark Beyer |
 | Performer | Mark Lewis |
 | Ringo Starr | Ralph Castelli |
+| Vocals, Bass, Piano, Guitar | Joey Curatolo |
+| Vocals, Bass, Piano, Guitar [Alternate] | Graham Alexander |
+| Vocals, Bass, Piano, Guitar [Alternate] | Mac Ruffing |
+| Vocals, Lead Guitar, Guitar Synth [Alternate] | Jimmy Pou |
+| Vocals, Lead Guitar, Guitar Synth, Sitar | Joe Bithorn |
+| Vocals, Lead Guitar, Guitar Synth, Sitar [Alternate] | Tom Teeley |
+| Vocals, Rhythm Guitar, Piano, Harmonica | Steve Landes |
+| Vocals, Rhythm Guitar, Piano, Harmonica [Alternate] | David Leon |
+| Vocals, Rhythm Guitar, Piano, Harmonica [Alternate] | Jim Irizarry |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -478,12 +650,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Marketing Director | Bruce Granath |
 | director of marketing | Bruce Granath |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Stephan Gotschel |
+| Scenic Design | Scott Christensen, Todd Skinner |
+| Sound Design | Abe Jacob |
 | lighting designer | Stephan Gotschel |
 | scenic designer | Todd Skinner |
 | sound designer | Abe Jacob |
@@ -493,6 +669,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Jesse White, Robert Tevyaw |
+| General Press Representative | The Hartman Group |
+| Interactive/Online Marketing Strategy | SpotCo |
+| Press Representative | Frances White, Juliana Hannett, Michael Hartman |
+| Press/Marketing Representative | Merle Frimark Associates |
+| Producer | Annerin Productions, Magic Arts &amp; Entertainment, Nederlander Presentations Inc, NewSpace Entertainment, RAIN, SonyATV+Music+Publishing, Tix Productions |
 | company manager | Jesse White |
 | general manager | Niko Companies |
 | interactive online marketing strategy | Inc. Spotco |
@@ -503,6 +686,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Scott Christensen |
+| Production Stage Manager | Lurie Horns Pfeffer |
 | production manager | Scott Christensen |
 | production stage manager | Lurie Horns Pfeffer |
 
@@ -514,6 +699,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Band Management | Mark Lewis |
+| Featured Songs | John Lennon |
+| Founder | Mark Lewis |
+| General Management | Niko Companies, Ltd., Steve Boulay |
+| Photographer | Cylla von+Tiedemann, Joan Marcus |
+| Production Supervisor | Arthur P Siccardi, Patrick Sullivan, Theatrical Services, Inc. |
+| Talent Coordinator | Dave Clemmons |
+| Video Design | Darren McCaulley, Mathieu St Arnaud |
 | brand manager | Mark Lewis |
 | production photographer | Cylla von+Tiedemann |
 | production supervisor | Pat Sullivan |
@@ -550,7 +743,7 @@ The show begins with the four actors portraying an early version of the Beatles'
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.

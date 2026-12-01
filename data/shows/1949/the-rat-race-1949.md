@@ -163,6 +163,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bo Kerry"
+      performer: "Pat Harrington Sr."
+      person_id: "86804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gus Hammer"
+      performer: "Barry Nelson"
+      person_id: "90489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mac"
+      performer: "Joseph F Sweeney"
+      person_id: "59585"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,8 +192,16 @@ people:
       role: "composer (incidental music)"
       name: "Joe Bushkin"
       person_id: "56258"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Joe Bushkin"
+      person_id: "56258"
     - department: "direction"
       role: "director (staging)"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "direction"
+      role: "Staging"
       name: "Garson Kanin"
       person_id: "37660"
     - department: "design"
@@ -183,8 +212,23 @@ people:
       role: "costume designer"
       name: "Joseph Fretwell III"
       person_id: "59602"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph Fretwell III"
+      person_id: "59602"
   producers:
     - role: "producer"
+      name: "Leland Hayward"
+      person_id: "65886"
+    - role: "Producer"
       name: "Leland Hayward"
       person_id: "65886"
   crew:
@@ -192,6 +236,12 @@ people:
       name: "David M Pardoll"
       person_id: "22017"
     - role: "stage manager"
+      name: "Paul Shiers"
+      person_id: "87982"
+    - role: "Production Stage Manager"
+      name: "David M Pardoll"
+      person_id: "22017"
+    - role: "Stage Manager"
       name: "Paul Shiers"
       person_id: "87982"
   orchestra:
@@ -214,6 +264,30 @@ people:
     - instrument: "clarinet and flute"
       performer: "Sherman Kane"
       person_id: "99792"
+      chair: null
+    - instrument: "Clarinet and Flute"
+      performer: "Sherman Kane"
+      person_id: "99792"
+      chair: null
+    - instrument: "Drums"
+      performer: "Pat Harrington Sr."
+      person_id: "86804"
+      chair: null
+    - instrument: "Piano"
+      performer: "Hal Green"
+      person_id: "42892"
+      chair: null
+    - instrument: "Piano"
+      performer: "Joe Bushkin"
+      person_id: "56258"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Lou Oles"
+      person_id: "68920"
+      chair: null
+    - instrument: "Violin and Bassoon"
+      performer: "David Edelman"
+      person_id: "21692"
       chair: null
   replacements: []
 box_office:
@@ -283,6 +357,7 @@ The Rat Race is a 1960 American romantic comedy-drama film adapted from the play
 | --- | --- |
 | Opened | 1949-12-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-03-04 |
 | Performances | 84 |
 | Intermissions | 0 |
@@ -301,12 +376,15 @@ No pre-Broadway engagement recorded.
 | Artie Bray | Rex Williams |
 | Artie's Man | Lou Oles |
 | Bo Kerry | Pat Harrington |
+| Bo Kerry | Pat Harrington Sr. |
 | Carl | Georgie Auld |
 | Carl's Girl | Toni Tucci |
 | Edie Kerry | Dennie Moore |
 | Frankie Jay | Joe Bushkin |
 | Gus Hammer | Barry Nelson |
+| Gus Hammer | Barry Nelson |
 | Helen Brown | Betty Field |
+| Mac | Joseph F Sweeney |
 | Mac | Joseph Sweeney |
 | Neighbor | Johnny Dale |
 | Neighbor | Belle Flower |
@@ -324,22 +402,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Joe Bushkin |
 | composer (incidental music) | Joe Bushkin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Garson Kanin |
 | director (staging) | Garson Kanin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph Fretwell III |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Joseph Fretwell III |
 | lighting designer | Donald Oenslager |
 
@@ -347,12 +434,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Leland Hayward |
 | producer | Leland Hayward |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David M Pardoll |
+| Stage Manager | Paul Shiers |
 | production stage manager | David M Pardoll |
 | stage manager | Paul Shiers |
 
@@ -360,6 +450,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Clarinet and Flute | Sherman Kane |
+| Drums | Pat Harrington Sr. |
+| Piano | Hal Green, Joe Bushkin |
+| Trumpet | Lou Oles |
+| Violin and Bassoon | David Edelman |
 | clarinet and flute | Sherman Kane |
 | drums | Pat Harrington |
 | piano | Hal Green |
@@ -370,6 +465,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Miss Field\'s costumes designed | Lucinda Ballard |
+| Music Arrangements | Joe Bushkin |
+| Tenor Sax | Georgie Auld |
+| Writer | Garson Kanin |
 | playwright | Garson Kanin |
 | production associate | William Hammerstein |
 | tenor sax | Georgie Auld |

@@ -485,6 +485,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Senator"
+      performer: "Harry Bolden"
+      person_id: "pbp-harrybolden"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kinesias"
+      performer: "Emett \"Babe\" Wallace"
+      person_id: "pbp-emettbabewallace"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -497,8 +511,20 @@ people:
       role: "composer/lyricist"
       name: "Peter Link"
       person_id: "89299"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Harry Brant"
+      person_id: "43787"
     - department: "direction"
       role: "choreographer"
+      name: "Felicia Sorel"
+      person_id: "33588"
+    - department: "direction"
+      role: "Staging"
+      name: "James Light"
+      person_id: "51810"
+    - department: "direction"
+      role: "Choreographer"
       name: "Felicia Sorel"
       person_id: "33588"
     - department: "design"
@@ -509,10 +535,28 @@ people:
       role: "costume designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
   producers:
     - role: "producer"
       name: "James Light"
       person_id: "51810"
+    - role: "Producer"
+      name: "James Light"
+      person_id: "51810"
+    - role: "Producer"
+      name: "Max J Jelin"
+      person_id: "77355"
   crew: []
   orchestra: []
   replacements: []
@@ -586,6 +630,7 @@ The play's structure represents a shift from the conventions of Old Comedy, a tr
 | --- | --- |
 | Opened | 1946-10-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-10-19 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -616,6 +661,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Royce Wallace |
 | Kalonike | Fredi Washington |
 | Kinesias | "Babe" Emett Wallace |
+| Kinesias | Emett "Babe" Wallace |
 | Lampito | Mercedes Gilbert |
 | Leader of Old Men's Chorus | Leigh Whipper |
 | Leader of Old Women | Pearl Gaines |
@@ -651,6 +697,7 @@ No pre-Broadway engagement recorded.
 | Senator | Hanson W Elkins |
 | Senator | Milton J Williams |
 | Senator | P Jay Sidney |
+| Senator | Harry Bolden |
 | Spartan Delegate | Maurice Ellis |
 | Spartan Woman | Tica Janine |
 | Spartan Woman | Louise E Evans |
@@ -673,10 +720,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Harry Brant |
 | composer (incidental music) | Harry Brant |
 | composer/lyricist | Peter Link |
 
@@ -684,12 +736,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Felicia Sorel |
+| Staging | James Light |
 | choreographer | Felicia Sorel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Rose Bogdanoff |
 | lighting designer | Ralph Alswang |
 
@@ -697,6 +754,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James Light, Max J Jelin |
 | producer | James Light |
 
 ## Stage Crew
@@ -711,6 +769,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Gilbert Seldes |
+| Writer | Aristophanes |
 | bookwriter | Michael Cacoyannis |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

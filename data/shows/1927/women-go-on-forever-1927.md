@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-09-07"
-  closing: null
+  closing: "1927-12-01"
 counts:
   previews: null
   performances: 117
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1927-09-07"
-      end: null
+      end: "1927-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -142,10 +142,21 @@ people:
       start: null
       end: null
       note: null
+    - character: "Minnie"
+      performer: "Elizabeth Taylor"
+      person_id: "29774"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Staging"
+      name: "John Cromwell"
+      person_id: "57187"
   producers:
     - role: "producer"
       name: "Dwight Deere Wiman"
@@ -153,6 +164,12 @@ people:
     - role: "producer (in association with)"
       name: "John Cromwell"
       person_id: "57187"
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
   crew: []
   orchestra: []
   replacements: []
@@ -188,7 +205,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -227,12 +243,13 @@ Women Go on Forever is a 1931 American pre-Code drama film directed by Walter La
 | --- | --- |
 | Opened | 1927-09-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-12-01 |
 | Performances | 117 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -252,6 +269,7 @@ No pre-Broadway engagement recorded.
 | Louie | Edwin Kasper |
 | Mabel | Mary Law |
 | Mary | Edna Thrower |
+| Minnie | Elizabeth Taylor |
 | Minnie | "iii" Elizabeth Taylor |
 | Mr. Givner | Francis Pierlot |
 | Mrs. Daisy Bowman | Mary Boland |
@@ -265,13 +283,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | John Cromwell |
 
 ## Design
 
@@ -281,6 +305,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman, William A Brady |
 | producer | Dwight Deere Wiman |
 | producer (in association with) | John Cromwell |
 
@@ -296,6 +321,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | John Cromwell |
+| Writer | Daniel N Rubin |
 | playwright | Daniel N Rubin |
 
 ## Box Office
@@ -316,7 +343,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

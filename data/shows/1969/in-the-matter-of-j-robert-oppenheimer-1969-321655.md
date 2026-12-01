@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1969-02-22"
   opening: "1969-06-26"
   closing: "1969-09-27"
 counts:
-  previews: null
+  previews: 12
   performances: 108
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1969-06-26"
       end: "1969-09-27"
@@ -163,12 +163,193 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Major Nicholas Radzi"
+      performer: "Charles Cioffi"
+      person_id: "16086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Levine"
+      person_id: "94416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas A. Morgan"
+      performer: "Whitfield Connor"
+      person_id: "109793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Hammer"
+      person_id: "9201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Custodian"
+      performer: "Barnett Epstein"
+      person_id: "8454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ward V. Evans"
+      performer: "Eduard Franz"
+      person_id: "27613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Symonds"
+      person_id: "94863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Custodian; Stenographer"
+      performer: "Douglas Hayle"
+      person_id: "25685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Custodian"
+      performer: "Patrick Horrigan"
+      person_id: "87201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Custodian; Stenographer"
+      performer: "Robert Molock"
+      person_id: "94559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Security Guard"
+      performer: "Paul Rudd"
+      person_id: "87956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hans Bethe"
+      performer: "Stefan Schnabel"
+      person_id: "101018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sandor Szabo"
+      person_id: "98459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Security Guard"
+      performer: "Joseph Schroer"
+      person_id: "60003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Security Guard"
+      performer: "Jean Pierre Stewart"
+      person_id: "53846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gordon Gray"
+      performer: "Harry Townes"
+      person_id: "44464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Beal"
+      person_id: "56869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacob Lehmann"
+      performer: "Tony Van Bridge"
+      person_id: "105984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ray Fry"
+      person_id: "91512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. Robert Oppenheimer"
+      performer: "Joseph Wiseman"
+      person_id: "60114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Sparer"
+      person_id: "88007"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "J. Robert Oppenheimer"
+      performer: "Paul Sparer"
+      person_id: "88007"
+      covers: null
+      start: null
+      end: null
+    - character: "Curtis Moffat Jr.; Jacob Lehmann"
+      performer: "Ray Fry"
+      person_id: "91512"
+      covers: null
+      start: null
+      end: null
+    - character: "Edward Teller; John Lansdale; Thomas A. Morgan"
+      performer: "Ben Hammer"
+      person_id: "9201"
+      covers: null
+      start: null
+      end: null
+    - character: "Hans Bethe; Ward V. Evans"
+      performer: "William Myers"
+      person_id: "111219"
+      covers: null
+      start: null
+      end: null
+    - character: "Franklin S. Hardiman; Gordon Gray; Walker Leroy Adams"
+      performer: "Ray Stewart"
+      person_id: "91629"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Gordon Davidson"
+      person_id: "41263"
+    - department: "direction"
+      role: "Director"
       name: "Gordon Davidson"
       person_id: "41263"
     - department: "design"
@@ -183,13 +364,68 @@ people:
       role: "scenic designer"
       name: "Peter Wexler"
       person_id: "89474"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Wexler"
+      person_id: "89474"
+    - department: "design"
+      role: "Costume Design"
+      name: "Constance Ross"
+      person_id: "19602"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Still Projections"
+      name: "Eleanor Bunin"
+      person_id: "pbp-eleanorbunin"
+    - department: "design"
+      role: "Still Projections"
+      name: "Peter Wexler"
+      person_id: "89474"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  crew: []
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
+    - role: "Stage Manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+    - role: "Stage Manager"
+      name: "Frank Bayer"
+      person_id: "35210"
+    - role: "Stage Manager"
+      name: "Martin Herzer"
+      person_id: "75273"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Joseph Schroer"
+      person_id: "60003"
+      character: "Understudy"
+    - role: "Replacement Performer"
+      name: "Ray Fry"
+      person_id: "91512"
+      character: "Understudy"
+    - role: "Replacement Performer"
+      name: "Ben Hammer"
+      person_id: "9201"
+      character: "Understudy"
+    - role: "Replacement Performer"
+      name: "Richard Woods"
+      person_id: "93271"
+      character: "Understudy"
+    - role: "Replacement Performer"
+      name: "Robert Levine"
+      person_id: "94416"
+      character: "Understudy"
 box_office:
   source: null
   first_week: null
@@ -219,14 +455,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -244,19 +476,20 @@ sources:
 
 # In the Matter of J. Robert Oppenheimer
 
-*Original play · opened 26 June 1969 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 26 June 1969 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1969-06-26 |
-| Previewed from | — |
+| Previewed from | 1969-02-22 |
+| Previews | 12 |
 | Closed | 1969-09-27 |
 | Performances | 108 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -269,29 +502,66 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Aaron Stein | Ralph Bell |
 | Curtis Moffat Jr. | Philip Bosco |
+| Custodian | Barnett Epstein |
+| Custodian | Patrick Horrigan |
+| Custodian; Stenographer | Douglas Hayle |
+| Custodian; Stenographer | Robert Molock |
 | Edward Teller | Herbert Berghof |
 | Franklin S. Hardiman | Cec Linder |
+| Gordon Gray | Harry Townes |
 | Gordon Gray | John Beal |
 | H. Thomas Spaulding | Robert Phalen |
+| Hans Bethe | Stefan Schnabel |
 | Hans Bethe | Sandor Szabo |
+| J. Robert Oppenheimer | Joseph Wiseman |
 | J. Robert Oppenheimer | Paul Sparer |
+| Jacob Lehmann | Tony Van Bridge |
 | Jacob Lehmann | Ray Fry |
 | John Lansdale | Stephen Elliott |
+| Major Nicholas Radzi | Charles Cioffi |
 | Major Nicholas Radzi | Robert Levine |
 | Performer | Richard Woods |
+| Security Guard | Jean Pierre Stewart |
+| Security Guard | Joseph Schroer |
+| Security Guard | Paul Rudd |
 | Stenographer, Security Guard | Frank Bayer |
 | Stenographer, Security Guard | Joseph Schroer |
 | Stenographer, Security Guard | Martin Herzer |
 | Stenographer, Security Guard | Patrick Horrigan |
+| Thomas A. Morgan | Whitfield Connor |
 | Thomas A. Morgan | Ben Hammer |
+| Unnamed role | John Beal |
+| Unnamed role | Paul Sparer |
+| Unnamed role | Ray Fry |
+| Unnamed role | Ben Hammer |
+| Unnamed role | Robert Levine |
+| Unnamed role | Robert Symonds |
+| Unnamed role | Sandor Szabo |
 | Walker Leroy Adams | Ronald Weyand |
+| Ward V. Evans | Eduard Franz |
 | Ward V. Evans | Robert Symonds |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Curtis Moffat Jr.; Jacob Lehmann | Ray Fry | Understudy/Swing |
+| Edward Teller; John Lansdale; Thomas A. Morgan | Ben Hammer | Understudy/Swing |
+| Franklin S. Hardiman; Gordon Gray; Walker Leroy Adams | Ray Stewart | Understudy/Swing |
+| Hans Bethe; Ward V. Evans | William Myers | Understudy/Swing |
+| J. Robert Oppenheimer | Paul Sparer | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Joseph Schroer | Replacement Performer |
+| Understudy | Ray Fry | Replacement Performer |
+| Understudy | Ben Hammer | Replacement Performer |
+| Understudy | Richard Woods | Replacement Performer |
+| Understudy | Robert Levine | Replacement Performer |
 
 ## Music
 
@@ -301,12 +571,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gordon Davidson |
 | director | Gordon Davidson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Constance Ross |
+| Lighting Design | John Gleason |
+| Scenic Design | Peter Wexler |
+| Still Projections | Eleanor Bunin, Peter Wexler |
 | costume designer | Constance Ross |
 | lighting designer | John Gleason |
 | scenic designer | Peter Wexler |
@@ -315,11 +590,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Linda Gerber, Sedgwick Clark, Susan Bloch |
+| Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Barbara Mae Phillips |
+| Stage Manager | Frank Bayer, Martin Herzer, Patrick Horrigan |
 
 ## Orchestra
 
@@ -329,6 +609,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Ruth Speirs |
+| Writer | Heinar Kipphardt |
 | playwright | Heinar Kipphardt |
 
 ## Box Office
@@ -349,17 +631,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

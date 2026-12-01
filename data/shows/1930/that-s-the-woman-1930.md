@@ -142,6 +142,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "James"
+      performer: "Jules A Ferrar"
+      person_id: "60840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isadore Fishbaum"
+      performer: "Albert Hecht"
+      person_id: "2105"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,8 +164,15 @@ people:
       role: "director (staging)"
       name: "Lester Lonergan"
       person_id: "66844"
+    - department: "direction"
+      role: "Staging"
+      name: "Lester Lonergan"
+      person_id: "66844"
   producers:
     - role: "producer"
+      name: "Charles Dillingham"
+      person_id: "16177"
+    - role: "Producer"
       name: "Charles Dillingham"
       person_id: "16177"
   crew: []
@@ -220,6 +241,7 @@ sources:
 | --- | --- |
 | Opened | 1930-09-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -239,7 +261,9 @@ No pre-Broadway engagement recorded.
 | Constance Irving | Lucile Watson |
 | District Attorney Rogers | George Probert |
 | Isadore Fishbaum | Albert Hayes |
+| Isadore Fishbaum | Albert Hecht |
 | Isobel Dwight | Helene Sinnott |
+| James | Jules A Ferrar |
 | James | Jules Farrar |
 | John Dwight | Gordon Weld |
 | Judge Watts | Oswald Yorke |
@@ -258,6 +282,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -266,6 +294,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lester Lonergan |
 | director (staging) | Lester Lonergan |
 
 ## Design
@@ -276,6 +305,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Dillingham |
 | producer | Charles Dillingham |
 
 ## Stage Crew
@@ -290,6 +320,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bayard Veiller |
 | playwright | Bayard Veiller |
 
 ## Box Office

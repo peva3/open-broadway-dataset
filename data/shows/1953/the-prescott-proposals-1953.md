@@ -198,12 +198,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Ricardo Bengali"
+      person_id: "92414"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "direction"
+      role: "Director"
       name: "Howard Lindsay"
       person_id: "47471"
     - department: "design"
@@ -214,8 +225,19 @@ people:
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mainbocher"
+      person_id: "pbp-mainbocher"
   producers:
     - role: "producer"
+      name: "Leland Hayward"
+      person_id: "65886"
+    - role: "Producer"
       name: "Leland Hayward"
       person_id: "65886"
   crew:
@@ -225,8 +247,18 @@ people:
     - role: "stage manager"
       name: "Ross Hertz"
       person_id: "96397"
+    - role: "Production Stage Manager"
+      name: "Edmund Baylies"
+      person_id: "27278"
+    - role: "Stage Manager"
+      name: "Ross Hertz"
+      person_id: "96397"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Leslie"
+      person_id: "57978"
+      character: "British Aide"
 box_office:
   source: null
   first_week: null
@@ -288,6 +320,7 @@ sources:
 | --- | --- |
 | Opened | 1953-12-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-04-03 |
 | Performances | 125 |
 | Intermissions | 0 |
@@ -315,6 +348,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Hubert Beck |
 | Ensemble | Joe Masteroff |
 | Ensemble | John Leslie |
+| Ensemble | Ricardo Bengali |
 | Ensemble | Richard Bengali |
 | Ensemble | Bernard Reines |
 | Ensemble | Sheppard Kerman |
@@ -334,6 +368,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| British Aide | John Leslie | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -342,12 +382,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Howard Lindsay |
 | director | Howard Lindsay |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mainbocher |
+| Scenic Design | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
@@ -355,6 +398,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Herman Bernstein |
+| Press Assistant | Betty Lee Hunt |
+| Press Representative | Abner D Klipstein, Leo Freedman |
+| Producer | Leland Hayward |
 | general manager | Herman Bernstein |
 | press assistant | Betty Lee Hunt |
 | press representative | Abner D Klipstein |
@@ -364,6 +411,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Edmund Baylies |
+| Stage Manager | Ross Hertz |
 | production stage manager | Edmund Baylies |
 | stage manager | Ross Hertz |
 
@@ -375,6 +424,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Oenslager | Klaus Holm |
+| Photographs from United Nations curtains by | Slim Aarons |
+| Writer | Howard Lindsay, Russel Crouse |
 | assistant to mr. oenslager | Klaus Holm |
 | playwright | Howard Lindsay |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

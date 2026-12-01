@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-03-25"
   opening: "1981-04-16"
   closing: "1981-04-26"
 counts:
-  previews: null
+  previews: 26
   performances: 13
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1981-04-16"
       end: "1981-04-26"
@@ -275,7 +275,199 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble; Mr. Quinion"
+      performer: "Ralph Braun"
+      person_id: "91013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Julia Mills; Nurse"
+      performer: "Katharine Buffaloe"
+      person_id: "62154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jane Murdstone"
+      performer: "Maris Clement"
+      person_id: "74258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable; Ensemble"
+      performer: "Michael Danek"
+      person_id: "78580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Victoria"
+      performer: "Spence Ford"
+      person_id: "100667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ticket Taker"
+      performer: "Michael Gorman"
+      person_id: "78714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bootmaker; Ensemble"
+      performer: "David Horwitz"
+      person_id: "21859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dora Spenlow"
+      performer: "Mary Elizabeth Mastrantonio"
+      person_id: "75727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adult David"
+      performer: "Brian Matthews"
+      person_id: "12908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara Copperfield; Ensemble"
+      performer: "Pamela McLernon"
+      person_id: "86660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Janet"
+      performer: "Darleigh Miller"
+      person_id: "21287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Vanessa"
+      performer: "Dana Moore"
+      person_id: "20806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mick Walker"
+      performer: "Gary Munch"
+      person_id: "37749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mr. Wickfield"
+      performer: "Keith Perry"
+      person_id: "63011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mrs. Micawber"
+      performer: "Linda Poser"
+      person_id: "67807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baker; Dr. Chilip; Ensemble"
+      performer: "Richard Warren Pugh"
+      person_id: "93244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mealy Potatoes"
+      performer: "Brian Quinn"
+      person_id: "12932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butcher; Ensemble"
+      performer: "Bruce Sherman"
+      person_id: "13246"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mr. Murdstone"
+      performer: "Ralph Braun"
+      person_id: "91013"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Heep"
+      performer: "Katharine Buffaloe"
+      person_id: "62154"
+      covers: null
+      start: null
+      end: null
+    - character: "Adult David"
+      performer: "David Horwitz"
+      person_id: "21859"
+      covers: null
+      start: null
+      end: null
+    - character: "Dora Spenlow"
+      performer: "Pamela McLernon"
+      person_id: "86660"
+      covers: null
+      start: null
+      end: null
+    - character: "Agnes Wickfield"
+      performer: "Darleigh Miller"
+      person_id: "21287"
+      covers: null
+      start: null
+      end: null
+    - character: "Uriah Heep"
+      performer: "Keith Perry"
+      person_id: "63011"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Betsey Trotwood"
+      performer: "Linda Poser"
+      person_id: "67807"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Dick"
+      performer: "Richard Warren Pugh"
+      person_id: "93244"
+      covers: null
+      start: null
+      end: null
+    - character: "Young David"
+      performer: "Christian Slater"
+      person_id: "17837"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggotty"
+      performer: "Missy Whitchurch"
+      person_id: "81157"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Micawber"
+      performer: "Lenny Wolpe"
+      person_id: "65986"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -295,6 +487,26 @@ people:
       role: "vocal music arranger"
       name: "Larry Blank"
       person_id: "64649"
+    - department: "music"
+      role: "Musical Director"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Donald Johnston"
+      person_id: "24285"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Irwin Kostal"
+      person_id: "48834"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Donald Johnston"
+      person_id: "24285"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Larry Blank"
+      person_id: "64649"
     - department: "direction"
       role: "technical director"
       name: "Arthur Siccardi"
@@ -311,6 +523,26 @@ people:
       role: "assistant choreographer"
       name: "Vera Mazzeo"
       person_id: "106898"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Iscove"
+      person_id: "94285"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Iscove"
+      person_id: "94285"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Harold de Felice"
+      person_id: "43493"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Vera Mazzeo"
+      person_id: "106898"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - department: "design"
       role: "costume designer"
       name: "John David Ridge"
@@ -331,10 +563,43 @@ people:
       role: "scenic designer"
       name: "Tony Straiges"
       person_id: "105972"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Design"
+      name: "John David Ridge"
+      person_id: "57233"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "John McClure"
+      person_id: "58098"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Richard Schurkamp"
+      person_id: "93127"
   producers:
     - role: "producer"
       name: "Mike Merrick"
       person_id: "79616"
+    - role: "Producer"
+      name: "Don Gregory"
+      person_id: "23978"
+    - role: "Producer"
+      name: "Mike Merrick"
+      person_id: "79616"
+    - role: "Producer"
+      name: "Dome Productions"
+      person_id: "pbp-domeproductions"
   crew:
     - role: "stage manager"
       name: "Jim Woolley"
@@ -345,6 +610,18 @@ people:
     - role: "assistant stage manager"
       name: "Sarah Whitham"
       person_id: "98824"
+    - role: "Production Stage Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Stage Manager"
+      name: "Jim Woolley"
+      person_id: "55595"
+    - role: "Assistant Stage Manager"
+      name: "Edward Isser"
+      person_id: "pbp-edwardisser"
+    - role: "Assistant Stage Manager"
+      name: "Sarah Whitman"
+      person_id: "98825"
   orchestra: []
   replacements: []
 box_office:
@@ -391,11 +668,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -421,7 +695,7 @@ sources:
 
 # Copperfield
 
-*Original musical · opened 16 April 1981 at the ANTA Washington Square Theatre, New York*
+*Original musical · opened 16 April 1981 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -433,12 +707,13 @@ The Broadway production was directed and choreographed by Rob Iscove. It began p
 | Field | Value |
 | --- | --- |
 | Opened | 1981-04-16 |
-| Previewed from | — |
+| Previewed from | 1981-03-25 |
+| Previews | 26 |
 | Closed | 1981-04-26 |
 | Performances | 13 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -449,14 +724,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Adult David | Brian Matthews |
 | Agnes Wickfield | Leslie Denniston |
 | Aunt Betsey Trotwood | Carmen Mathews |
 | Baker | Richard Warren Pugh |
+| Baker; Dr. Chilip; Ensemble | Richard Warren Pugh |
 | Billy Mowcher | Christian Slater |
 | Bootmaker | David Horwitz |
+| Bootmaker; Ensemble | David Horwitz |
 | Butcher | Bruce Sherman |
+| Butcher; Ensemble | Bruce Sherman |
 | Clara Copperfield | Pamela McLernon |
+| Clara Copperfield; Ensemble | Pamela McLernon |
+| Constable; Ensemble | Michael Danek |
 | David Copperfield | Brian Matthews |
+| Dora Spenlow | Mary Elizabeth Mastrantonio |
 | Dora Spenlow | Mary Mastrantonio |
 | Ensemble | Claude Tessier |
 | Ensemble | Cleve Asbury |
@@ -468,6 +750,17 @@ No pre-Broadway engagement recorded.
 | Ensemble | Michael Danek |
 | Ensemble | Missy Whitchurch |
 | Ensemble | Ralph Braun |
+| Ensemble; Jane Murdstone | Maris Clement |
+| Ensemble; Janet | Darleigh Miller |
+| Ensemble; Julia Mills; Nurse | Katharine Buffaloe |
+| Ensemble; Mealy Potatoes | Brian Quinn |
+| Ensemble; Mick Walker | Gary Munch |
+| Ensemble; Mr. Quinion | Ralph Braun |
+| Ensemble; Mr. Wickfield | Keith Perry |
+| Ensemble; Mrs. Micawber | Linda Poser |
+| Ensemble; Ticket Taker | Michael Gorman |
+| Ensemble; Vanessa | Dana Moore |
+| Ensemble; Victoria | Spence Ford |
 | Jane Murdstone | Maris Clement |
 | Mealy Potatoes | Brian Quinn |
 | Mr. Dick | Lenny Wolpe |
@@ -489,12 +782,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adult David | David Horwitz | Understudy/Swing |
+| Agnes Wickfield | Darleigh Miller | Understudy/Swing |
+| Aunt Betsey Trotwood | Linda Poser | Understudy/Swing |
+| Dora Spenlow | Pamela McLernon | Understudy/Swing |
+| Mr. Dick | Richard Warren Pugh | Understudy/Swing |
+| Mr. Micawber | Lenny Wolpe | Understudy/Swing |
+| Mr. Murdstone | Ralph Braun | Understudy/Swing |
+| Mrs. Heep | Katharine Buffaloe | Understudy/Swing |
+| Peggotty | Missy Whitchurch | Understudy/Swing |
+| Uriah Heep | Keith Perry | Understudy/Swing |
+| Young David | Christian Slater | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Donald Johnston |
+| Incidental Music | Donald Johnston |
+| Musical Director | Larry Blank |
+| Orchestrator | Irwin Kostal |
+| Vocal Arrangements | Larry Blank |
 | composer | Al Kasha |
 | composer (incidental music) | Donald Johnston |
 | orchestrator | Irwin Kostal |
@@ -504,6 +818,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Vera Mazzeo |
+| Assistant Director | Harold de Felice |
+| Choreographer | Robert Iscove |
+| Director | Robert Iscove |
+| Technical Director | Arthur P Siccardi |
 | assistant choreographer | Vera Mazzeo |
 | assistant director | Harold de Felice |
 | director/choreographer | Rob Iscove |
@@ -513,6 +832,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Richard Schurkamp |
+| Costume Design | John David Ridge |
+| Lighting Design | Ken Billington |
+| Scenic Design | Tony Straiges |
+| Sound Design | John McClure |
+| Wig Design | Paul Huntley |
 | assistant costume designer | Richard Schurkamp |
 | costume designer | John David Ridge |
 | lighting designer | Ken Billington |
@@ -523,6 +848,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates, Norman Weiner |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Martin Cohen |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Patricia Krawitz, Warren Knowlton |
+| Producer | Dome Productions, Don Gregory, Mike Merrick |
 | advertising | Norman Weiner |
 | casting | Barry Moss |
 | company manager | Martin Cohen |
@@ -534,6 +865,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Edward Isser, Sarah Whitman |
+| Production Stage Manager | Peter Lawrence |
+| Stage Manager | Jim Woolley |
 | assistant stage manager | Sarah Whitham |
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |
@@ -546,6 +880,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the book <i>David Copperfield</i> | Charles Dickens |
+| Book | Al Kasha, Joel Hirschhorn |
+| Dance Arrangements | Donald Johnston |
+| Dance Captain | Missy Whitchurch |
+| Lyrics | Al Kasha, Joel Hirschhorn |
+| Music | Al Kasha, Joel Hirschhorn |
+| Music Contractor | John Monaco |
+| Photographer | Martha Swope |
+| Production Coordinator | Arthur Anagnostou |
 | dance captain | Missy Whitchurch |
 | music contractor | John Monaco |
 | production coordinator | Arthur Anagnostou |
@@ -577,15 +920,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

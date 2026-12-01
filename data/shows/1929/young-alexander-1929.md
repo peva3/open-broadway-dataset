@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-03-12"
-  closing: null
+  closing: "1929-03-31"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1929-03-12"
-      end: null
+      end: "1929-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -170,12 +170,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Aristandos; Aristotle"
+      performer: "A E Anson"
+      person_id: "164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philotas"
+      performer: "Peter Parke"
+      person_id: "pbp-peterparke"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Ira Hards"
+      person_id: "48355"
+    - department: "direction"
+      role: "Staging"
       name: "Ira Hards"
       person_id: "48355"
   producers: []
@@ -215,7 +233,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -245,12 +262,13 @@ sources:
 | --- | --- |
 | Opened | 1929-03-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-03-31 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -264,6 +282,7 @@ No pre-Broadway engagement recorded.
 | A Young Greek Boy | Ben Starkie |
 | Alexander | Henry Hull |
 | Another Courtesan | Cleo Coil |
+| Aristandos; Aristotle | A E Anson |
 | Aristotle | A E Anson |
 | Clitus | Doan Borup |
 | Coenus | Lawrence Zavell |
@@ -275,6 +294,7 @@ No pre-Broadway engagement recorded.
 | Persian Captain | Francis Moran |
 | Persian Soldier | Arthur West |
 | Philotas | "i" Peter Parke |
+| Philotas | Peter Parke |
 | Slave | A McWaith |
 | Slave | Henry Davis |
 | Spirthrides | Edward Rigby |
@@ -287,6 +307,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -295,6 +319,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ira Hards |
 | director (staging) | Ira Hards |
 
 ## Design
@@ -317,6 +342,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hardwick Nevin |
 | playwright | Hardwick Nevin |
 
 ## Box Office
@@ -337,7 +363,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-10-15"
-  closing: null
+  closing: "1930-12-01"
 counts:
   previews: null
   performances: 65
@@ -22,7 +22,7 @@ venues:
     - name: "Maxine Elliott's Theatre"
       city: "New York"
       start: "1930-10-15"
-      end: null
+      end: "1930-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -198,6 +198,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Valentine; First Officer"
+      performer: "Henry Richards"
+      person_id: "46345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page to the Duke; Sailor; Second Officer"
+      performer: "Derek Fairman"
+      person_id: "23113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priest; Sea Captain"
+      performer: "Robert Lowe"
+      person_id: "94453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page to the Duke; Sailor"
+      performer: "William Qualey"
+      person_id: "111343"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,16 +234,38 @@ people:
       role: "composer (incidental music)"
       name: "Macklin Marrow"
       person_id: "71208"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Macklin Marrow"
+      person_id: "71208"
     - department: "direction"
       role: "director (staging)"
+      name: "Andrew Leigh"
+      person_id: "4747"
+    - department: "direction"
+      role: "Staging"
       name: "Andrew Leigh"
       person_id: "4747"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Joseph Verner Reed"
+      person_id: "60079"
+    - role: "Producer"
+      name: "Kenneth MacGowan"
+      person_id: "63397"
+    - role: "Producer"
       name: "Joseph Verner Reed"
       person_id: "60079"
   crew:
@@ -225,77 +275,28 @@ people:
     - role: "stage manager"
       name: "John E Sola"
       person_id: "57357"
+    - role: "Stage Manager"
+      name: "John E Sola"
+      person_id: "57357"
+    - role: "Assistant Stage Manager"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1998-06-21"
-  last_week: "1998-08-30"
-  weeks: 11
-  total_gross: 3602900
-  total_attendance: 84557
-  total_performances: 53
-  average_ticket: 42.61
-  average_capacity_pct: 95.1
-  best_week: "1998-08-23"
-  best_week_gross: 411514
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1998-06-21"
-      gross: 101575
-      attendance: 3120
-      capacity_pct: 96.92
-      performances: 0
-    - week: "1998-06-28"
-      gross: 275766
-      attendance: 8380
-      capacity_pct: 97.62
-      performances: 0
-    - week: "1998-07-05"
-      gross: 282832
-      attendance: 8319
-      capacity_pct: 96.91
-      performances: 0
-    - week: "1998-07-12"
-      gross: 305268
-      attendance: 8162
-      capacity_pct: 95.08
-      performances: 0
-    - week: "1998-07-19"
-      gross: 325180
-      attendance: 7698
-      capacity_pct: 89.68
-      performances: 5
-    - week: "1998-07-26"
-      gross: 372434
-      attendance: 8201
-      capacity_pct: 95.54
-      performances: 8
-    - week: "1998-08-02"
-      gross: 374949
-      attendance: 8367
-      capacity_pct: 97.47
-      performances: 8
-    - week: "1998-08-09"
-      gross: 387533
-      attendance: 8371
-      capacity_pct: 97.52
-      performances: 8
-    - week: "1998-08-16"
-      gross: 400097
-      attendance: 8388
-      capacity_pct: 97.72
-      performances: 8
-    - week: "1998-08-23"
-      gross: 411514
-      attendance: 8376
-      capacity_pct: 97.58
-      performances: 8
-    - week: "1998-08-30"
-      gross: 365752
-      attendance: 7175
-      capacity_pct: 83.59
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Twelfth Night"
   url: "https://en.wikipedia.org/wiki/Twelfth_Night"
@@ -312,11 +313,12 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -333,9 +335,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Twelfth Night
@@ -353,12 +352,13 @@ The play expanded on the musical interludes and riotous disorder expected of the
 | --- | --- |
 | Opened | 1930-10-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-12-01 |
 | Performances | 65 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Maxine Elliott's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -386,11 +386,15 @@ No pre-Broadway engagement recorded.
 | Olivia | Joyce Carey |
 | Orsino | Coburn Goodwin |
 | Page to the Duke | Derek Fairman |
+| Page to the Duke; Sailor | William Qualey |
+| Page to the Duke; Sailor; Second Officer | Derek Fairman |
 | Priest | Robert Lowe |
+| Priest; Sea Captain | Robert Lowe |
 | Sailor | William Qualey |
 | Sebastian | Jerry Bowman |
 | Sir Andrew Aguecheek | Arthur Hohl |
 | Sir Toby Belch | Walter Kingsford |
+| Valentine; First Officer | Henry Richards |
 | Viola | Jane Cowl |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -399,28 +403,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Macklin Marrow |
 | composer (incidental music) | Macklin Marrow |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Andrew Leigh |
 | director (staging) | Andrew Leigh |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raymond Sovey |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Howard Smith |
+| General Manager | Richard Aldrich |
+| Press Representative | Bernard Simon |
+| Producer | Joseph Verner Reed, Kenneth MacGowan |
 | company manager | Howard Smith |
 | general manager | Richard Aldrich |
 | press representative | Bernard Simon |
@@ -430,6 +446,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alfred De Liagre, Jr. |
+| Stage Manager | John E Sola |
 | assistant stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | John E Sola |
 
@@ -441,24 +459,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 11 |
-| First report | 1998-06-21 |
-| Last report | 1998-08-30 |
-| Total gross | $3,602,900 |
-| Paid attendance | 84,557 |
-| Reported performances | 53 |
-| Average ticket | $42.61 |
-| Average capacity | 95.1% |
-| Best week | 1998-08-23 · $411,514 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -483,18 +489,17 @@ Sebastian and Viola reunite, and the cases of mistaken identity are resolved. Or
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Twelfth Night](https://en.wikipedia.org/wiki/Twelfth_Night) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

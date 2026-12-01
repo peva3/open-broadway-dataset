@@ -156,10 +156,25 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jerry Devine"
+      performer: "Thomas Patrick Dillon"
+      person_id: "104699"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Shields"
+      person_id: "7300"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
   producers:
     - role: "producer"
       name: "Arthur Shields"
@@ -167,6 +182,12 @@ people:
     - role: "producer (in association with)"
       name: "Robert Edmond Jones"
       person_id: "94044"
+    - role: "Producer"
+      name: "Arthur Shields"
+      person_id: "7300"
+    - role: "Producer"
+      name: "Edward Choate"
+      person_id: "27764"
   crew: []
   orchestra: []
   replacements: []
@@ -240,6 +261,7 @@ It is the second of his "Dublin Trilogy" – the other two plays being The Shado
 | --- | --- |
 | Opened | 1940-01-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-04-13 |
 | Performances | 105 |
 | Intermissions | 0 |
@@ -262,6 +284,7 @@ No pre-Broadway engagement recorded.
 | Coal-Block Vendor | William Stone |
 | Furniture Removal Man | Byron Russell |
 | Jerry Devine | Thomas Dillon |
+| Jerry Devine | Thomas Patrick Dillon |
 | Johnny Boyle | Harry Young |
 | Joxer Daly | Arthur Shields |
 | Juno Boyle | Sara Allgood |
@@ -280,22 +303,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Arthur Shields |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | Robert Edmond Jones |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Shields, Edward Choate |
 | producer | Arthur Shields |
 | producer (in association with) | Robert Edmond Jones |
 
@@ -309,7 +341,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Produced in Association With | Robert Edmond Jones |
+| Writer | Sean O'Casey |
 
 ## Box Office
 

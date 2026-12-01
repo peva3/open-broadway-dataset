@@ -136,10 +136,20 @@ people:
       role: "director (staging)"
       name: "Freeman Hammond"
       person_id: "37135"
+    - department: "direction"
+      role: "Staging"
+      name: "Freeman Hammond"
+      person_id: "37135"
   producers:
     - role: "producer"
       name: "Kenneth W Robinson"
       person_id: "63468"
+    - role: "Producer"
+      name: "Kenneth W Robinson"
+      person_id: "63468"
+    - role: "Producer"
+      name: "Norman H. White, Jr."
+      person_id: "pbp-normanhwhitejr"
   crew: []
   orchestra: []
   replacements: []
@@ -205,6 +215,7 @@ sources:
 | --- | --- |
 | Opened | 1938-04-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1938-04-11 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -241,6 +252,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -249,6 +264,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Freeman Hammond |
 | director (staging) | Freeman Hammond |
 
 ## Design
@@ -259,6 +275,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Kenneth W Robinson, Norman H. White, Jr. |
 | producer | Kenneth W Robinson |
 
 ## Stage Crew
@@ -273,6 +290,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ambrose Ellwell Jr. |
 | playwright | Ambrose Ellwell Jr. |
 
 ## Box Office

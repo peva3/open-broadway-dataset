@@ -13,8 +13,8 @@ dates:
   opening: "2012-11-01"
   closing: "2013-02-09"
 counts:
-  previews: null
-  performances: 0
+  previews: 27
+  performances: 117
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -100,7 +100,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lavinia Penniman"
+      performer: "Judith Ivey"
+      person_id: "60704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coachman"
+      performer: "Ben Livingston"
+      person_id: "9246"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Catherine Sloper; Marian Almond; Maria; Mrs. Montgomery"
+      performer: "Mairin Lee"
+      person_id: "71709"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Austin Sloper; Arthur Townsend"
+      performer: "Ben Livingston"
+      person_id: "9246"
+      covers: null
+      start: null
+      end: null
+    - character: "Lavinia Penniman"
+      performer: "Caitlin O’Connell"
+      person_id: "13982"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth Almond"
+      performer: "Dee Nelson"
+      person_id: "22771"
+      covers: null
+      start: null
+      end: null
+    - character: "Morris Townsend; Coachman"
+      performer: "Kieran Campion"
+      person_id: "63758"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -112,6 +156,14 @@ people:
       role: "director"
       name: "Moisés Kaufman"
       person_id: "81481"
+    - department: "direction"
+      role: "Director"
+      name: "Moisés Kaufman"
+      person_id: "81481"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Timothy Koch"
+      person_id: "105075"
     - department: "design"
       role: "costumes designer"
       name: "Albert Wolsky"
@@ -128,6 +180,46 @@ people:
       role: "sound designer"
       name: "Leon Leshay"
       person_id: "66237"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Sound Design"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Marina Reti"
+      person_id: "pbp-marinareti"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Travis McHale"
+      person_id: "pbp-travismchale"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Danny Erdberg"
+      person_id: "21166"
   producers:
     - role: "executive producer"
       name: "Ltd. 101 Productions"
@@ -144,7 +236,64 @@ people:
     - role: "producer"
       name: "Rachel Weinstein"
       person_id: "90884"
-  crew: []
+    - role: "Executive Producer"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Producer"
+      name: "Paula Wagner"
+      person_id: "88193"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "Jim Herbert"
+      person_id: "pbp-jimherbert"
+    - role: "Producer"
+      name: "Ted Liebowitz"
+      person_id: "pbp-tedliebowitz"
+    - role: "Producer"
+      name: "Stacey Mindich"
+      person_id: "100745"
+    - role: "Producer"
+      name: "Jill Furman"
+      person_id: "pbp-jillfurman"
+    - role: "Producer"
+      name: "Ricardo Hornos"
+      person_id: "pbp-ricardohornos"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Eric Schmidt"
+      person_id: "pbp-ericschmidt"
+    - role: "Producer"
+      name: "Margo Lion"
+      person_id: "72856"
+    - role: "Producer"
+      name: "Rachel Weinstein"
+      person_id: "90884"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+  crew:
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Production Manager"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
+      name: "Jamie Greathouse"
+      person_id: "52342"
   orchestra: []
   replacements: []
 box_office:
@@ -300,12 +449,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -344,8 +490,9 @@ The Heiress premiered in Los Angeles on October 6, 1949, and was theatrically re
 | --- | --- |
 | Opened | 2012-11-01 |
 | Previewed from | 2012-10-06 |
+| Previews | 27 |
 | Closed | 2013-02-09 |
-| Performances | unknown |
+| Performances | 117 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Walter Kerr Theatre, New York |
@@ -363,8 +510,10 @@ No pre-Broadway engagement recorded.
 | Aunt Penniman | Judith Ivey |
 | Catherine Sloper | Jessica Chastain |
 | Catherine Sloper | Mairin Lee |
+| Coachman | Ben Livingston |
 | Dr. Austin Sloper | David Strathairn |
 | Elizabeth Almond | Caitlin O’Connell |
+| Lavinia Penniman | Judith Ivey |
 | Maria | Virginia Kull |
 | Marian Almond | Molly Camp |
 | Morris Townsend | Dan Stevens |
@@ -374,7 +523,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Catherine Sloper; Marian Almond; Maria; Mrs. Montgomery | Mairin Lee | Understudy/Swing |
+| Dr. Austin Sloper; Arthur Townsend | Ben Livingston | Understudy/Swing |
+| Elizabeth Almond | Dee Nelson | Understudy/Swing |
+| Lavinia Penniman | Caitlin O’Connell | Understudy/Swing |
+| Morris Townsend; Coachman | Kieran Campion | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -386,12 +545,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Timothy Koch |
+| Director | Moisés Kaufman |
 | director | Moisés Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Marina Reti |
+| Associate Lighting Designer | Travis McHale |
+| Associate Scenic Designer | Erica Hemminger |
+| Associate Sound Designer | Danny Erdberg |
+| Costume Design | Albert Wolsky |
+| Hair & Wig Design | Paul Huntley |
+| Lighting Design | David Lander |
+| Make-Up Design | Ashley Ryan |
+| Scenic Design | Derek McLane |
+| Sound Design | Leon Rothenberg |
 | costumes designer | Albert Wolsky |
 | lighting designer | David Spier |
 | sets designer | Derek McLane |
@@ -401,6 +572,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | The TRC Company |
+| Company Manager | Bobby Driggers, Penelope Daulton |
+| Executive Producer | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Serino Coyne |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Heath Schwartz, Matt Polk |
+| Producer | Caiola Productions, Eric Schmidt, Jill Furman, Jim Herbert, Jon B Platt, Jujamcyn Theaters, Margo Lion, Paula Wagner, Rachel Weinstein, Ricardo Hornos, Roy Furman, Stacey Mindich, Stephanie P McClelland, Ted Liebowitz |
 | executive producer | Ltd. 101 Productions |
 | producer | Rachel Weinstein |
 | producer (executive vice president, jujamcyn theaters) | Paul Libin |
@@ -409,7 +588,11 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Peter Fulbright, Tech Production Services, Inc. |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | Jamie Greathouse |
 
 ## Orchestra
 
@@ -419,6 +602,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Authors' Representative | Judy Goetz Sanger |
+| Based on the novel <i>Washington Square</i> by | Henry James |
+| Dialect Coach | Kate Wilson |
+| Digital Outreach & Website | Serino Coyne |
+| General Management | 101 Productions, Ltd. |
+| Original Music | Peter Golub |
+| Playwright | Augustus Goetz, Ruth Goetz |
+| Production Photographer | Joan Marcus |
 | playwright | Ruth Goetz |
 
 ## Box Office
@@ -467,13 +658,9 @@ Years later, wealthy, independent, and single, Catherine still lives in the Wash
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

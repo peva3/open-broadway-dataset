@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-04-30"
-  closing: null
+  closing: "1930-02-01"
 counts:
   previews: null
   performances: 321
@@ -22,7 +22,7 @@ venues:
     - name: "Music Box Theatre"
       city: "New York"
       start: "1929-04-30"
-      end: null
+      end: "1930-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -161,6 +161,18 @@ people:
       role: "orchestra director"
       name: "Jacques Rabiroff"
       person_id: "51036"
+    - department: "direction"
+      role: "Orchestra Director"
+      name: "Jacques Rabiroff"
+      person_id: "51036"
+    - department: "direction"
+      role: "Director"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Danny Dare"
+      person_id: "21156"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -169,8 +181,25 @@ people:
       role: "costume designer"
       name: "Ruth Brenner"
       person_id: "97070"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Brenner"
+      person_id: "97070"
   producers:
     - role: "producer (in association with)"
+      name: "Tom Weatherly"
+      person_id: "105669"
+    - role: "Producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Associated Producer"
       name: "Tom Weatherly"
       person_id: "105669"
   crew: []
@@ -208,7 +237,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -247,12 +275,13 @@ The Little Show was a musical revue with lyrics by Howard Dietz and music by Art
 | --- | --- |
 | Opened | 1929-04-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-02-01 |
 | Performances | 321 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -286,6 +315,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -296,12 +329,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Danny Dare |
+| Director | Dwight Deere Wiman |
+| Orchestra Director | Jacques Rabiroff |
 | orchestra director | Jacques Rabiroff |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Brenner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Ruth Brenner |
 | scenic designer | Jo Mielziner |
 
@@ -309,6 +347,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Tom Weatherly |
+| Producer | Dwight Deere Wiman, William A Brady |
 | producer (in association with) | Tom Weatherly |
 
 ## Stage Crew
@@ -321,7 +361,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | Howard Dietz |
+| Music | Arthur Schwartz |
 
 ## Box Office
 
@@ -341,7 +384,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

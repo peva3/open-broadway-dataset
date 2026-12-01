@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-03-02"
-  closing: null
+  closing: "1939-04-19"
 counts:
   previews: null
   performances: 60
@@ -22,7 +22,7 @@ venues:
     - name: "44th Street Theatre"
       city: "New York"
       start: "1939-03-02"
-      end: null
+      end: "1939-04-19"
       note: null
   pre_broadway:
     flagged: false
@@ -65,6 +65,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Joseph C Smith"
+      person_id: "59459"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -73,6 +80,10 @@ people:
       role: "musical director"
       name: "\"ii\" Tom Jones"
       person_id: "105460"
+    - department: "music"
+      role: "Musical Director"
+      name: "Tom Jones"
+      person_id: "105459"
     - department: "design"
       role: "costume designer"
       name: "Billy Livingston"
@@ -81,8 +92,23 @@ people:
       role: "scenic designer"
       name: "Hjalmer Hermanson"
       person_id: "47097"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Hjalmer Hermanson"
+      person_id: "47097"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Booth Jr."
+      person_id: "56931"
+    - department: "design"
+      role: "Costume Design"
+      name: "Billy Livingston"
+      person_id: "11564"
   producers:
     - role: "producer"
+      name: "Frank Fay"
+      person_id: "35447"
+    - role: "Producer"
       name: "Frank Fay"
       person_id: "35447"
   crew: []
@@ -121,7 +147,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -151,12 +176,13 @@ sources:
 | --- | --- |
 | Opened | 1939-03-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-04-19 |
 | Performances | 60 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | 44th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -171,6 +197,7 @@ No pre-Broadway engagement recorded.
 | Performer | Eva LeGallienne |
 | Performer | Frank Fay |
 | Performer | Joe Smith |
+| Performer | Joseph C Smith |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -178,10 +205,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Tom Jones |
 | musical director | "ii" Tom Jones |
 
 ## Direction and Choreography
@@ -192,6 +224,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Billy Livingston, John Booth Jr. |
+| Scenic Design | Hjalmer Hermanson |
 | costume designer | Billy Livingston |
 | scenic designer | Hjalmer Hermanson |
 
@@ -199,6 +233,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Frank Fay |
 | producer | Frank Fay |
 
 ## Stage Crew
@@ -211,7 +246,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Assembled and Directed by | Frank Fay |
 
 ## Box Office
 
@@ -231,7 +268,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

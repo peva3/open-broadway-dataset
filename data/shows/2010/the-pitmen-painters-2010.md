@@ -9,12 +9,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-09-14"
   opening: "2010-09-30"
   closing: "2010-12-12"
 counts:
-  previews: null
-  performances: 0
+  previews: 18
+  performances: 86
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -107,7 +107,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ben Nicholson; Young Lad"
+      performer: "Brian Lonsdale"
+      person_id: "12897"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "George Brown; Harry Wilson; Jimmy Floyd; Oliver Kilbourn; Young Lad"
+      performer: "Trevor Fox"
+      person_id: "106137"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben Nicholson; Robert Lyon"
+      performer: "Jack Koenig"
+      person_id: "50390"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen Sutherland; Susan Parks"
+      performer: "Christa Scott Reed"
+      person_id: "17799"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -139,6 +164,42 @@ people:
       role: "mtc director of casting"
       name: "Nancy Piccione"
       person_id: "83565"
+    - department: "direction"
+      role: "Director"
+      name: "Max Roberts"
+      person_id: "77393"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "David F Chapman"
+      person_id: "21717"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Jerry Patch"
+      person_id: "55004"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "MTC Associate Artistic Director"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
     - department: "design"
       role: "assistant sound designer"
       name: "Asa Wember"
@@ -163,6 +224,34 @@ people:
       role: "associate lighting designer"
       name: "Zach Murphy"
       person_id: "112462"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Gary McCann"
+      person_id: "37737"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gary McCann"
+      person_id: "37737"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Douglas Kuhrt"
+      person_id: "25702"
+    - department: "design"
+      role: "Sound Design"
+      name: "Martin Hodgson"
+      person_id: "75276"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Zach Murphy"
+      person_id: "112462"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Gabriella Ingram"
+      person_id: "37452"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Asa Wember"
+      person_id: "7450"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -176,6 +265,21 @@ people:
     - role: "producer (original)"
       name: "Newcastle Theatre"
       person_id: "84490"
+    - role: "MTC Artistic Line Producer"
+      name: "Lisa McNulty"
+      person_id: "68030"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "Original Co-Producer"
+      name: "Live Theatre, Newcastle"
+      person_id: "pbp-livetheatrenewcastle"
+    - role: "Original Co-Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
   crew:
     - role: "production stage manager"
       name: "Charles Means"
@@ -186,6 +290,15 @@ people:
     - role: "production manager"
       name: "Kurt Gardner"
       person_id: "64216"
+    - role: "MTC Production Manager"
+      name: "Kurt Gardner"
+      person_id: "64216"
+    - role: "Production Stage Manager"
+      name: "Charles Means"
+      person_id: "16737"
+    - role: "Stage Manager"
+      name: "Elizabeth Moloney"
+      person_id: "29683"
   orchestra: []
   replacements: []
 box_office:
@@ -281,11 +394,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -322,9 +432,10 @@ The Pitmen Painters is a play by Lee Hall based on the Ashington Group of painte
 | Field | Value |
 | --- | --- |
 | Opened | 2010-09-30 |
-| Previewed from | — |
+| Previewed from | 2010-09-14 |
+| Previews | 18 |
 | Closed | 2010-12-12 |
-| Performances | unknown |
+| Performances | 86 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -339,6 +450,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ben Nicholson | Jack Koenig |
+| Ben Nicholson; Young Lad | Brian Lonsdale |
 | George Brown | Trevor Fox |
 | George Brown | Deka Walmsley |
 | Harry Wilson | Michael Hodgson |
@@ -354,7 +466,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben Nicholson; Robert Lyon | Jack Koenig | Understudy/Swing |
+| George Brown; Harry Wilson; Jimmy Floyd; Oliver Kilbourn; Young Lad | Trevor Fox | Understudy/Swing |
+| Helen Sutherland; Susan Parks | Christa Scott Reed | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -364,6 +484,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | David F Chapman |
+| Director | Max Roberts |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Associate Artistic Director | Mandy Greenfield |
+| MTC Director of Artistic Development | Jerry Patch |
+| MTC Director of Artistic Operations | Amy Gilkes Loe |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | assistant director | David F Chapman |
 | director | Max Roberts |
 | mtc associate artistic director | Mandy Greenfield |
@@ -376,6 +505,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Gabriella Ingram |
+| Assistant Sound Designer | Asa Wember |
+| Associate Lighting Designer | Zach Murphy |
+| Costume Design | Gary McCann |
+| Lighting Design | Douglas Kuhrt |
+| Scenic Design | Gary McCann |
+| Sound Design | Martin Hodgson |
 | assistant costume designer | Gabriella Ingram |
 | assistant sound designer | Asa Wember |
 | associate lighting designer | Zach Murphy |
@@ -387,6 +523,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Seth Shepsle |
+| General Press Representative | Aperture Public Relations |
+| MTC Artistic Line Producer | Lisa McNulty |
+| MTC Associate General Manager | Lindsey Sag |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Original Co-Producer | Live Theatre, Newcastle, National Theatre |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
+| Producer | Manhattan+Theatre+Club |
 | advertising | Inc. Spotco |
 | company manager | Seth Shepsle |
 | general press representative | Boneau  Bryan Brown |
@@ -400,6 +546,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| MTC Production Manager | Kurt Gardner |
+| Production Stage Manager | Charles Means |
+| Stage Manager | Elizabeth Moloney |
 | production manager | Kurt Gardner |
 | production stage manager | Charles Means |
 | stage manager | Elizabeth Moloney |
@@ -412,6 +561,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Actors appeared with the permission of | Actors' Equity Association |
+| Dialect Consultant | Kate Wilson |
+| Inspired by a Book by | William Feaver |
+| MTC Literary Manager | Annie MacRae |
+| Photographer | Joan Marcus |
+| Playwright | Lee Hall |
+| Produced by Special Arrangement with | Bob Boyett |
 | dialect consultant | Kate Wilson |
 | playwright | Lee Hall |
 | production photographer | Joan Marcus |
@@ -449,15 +605,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

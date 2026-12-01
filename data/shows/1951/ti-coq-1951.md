@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ti-Coq"
+      performer: "Gratien Gélinas"
+      person_id: "pbp-gratiengelinas"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -112,15 +119,33 @@ people:
       role: "director"
       name: "Fridolin"
       person_id: "37156"
+    - department: "direction"
+      role: "Director"
+      name: "Gratien Gélinas"
+      person_id: "pbp-gratiengelinas"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jean Fournier De Belleval"
+      person_id: "pbp-jeanfournierdebelleval"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jean Fournier De Belleval"
+      person_id: "pbp-jeanfournierdebelleval"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Fridolin Prods"
+      person_id: "37157"
+    - role: "Producer"
+      name: "Gratien Gélinas"
+      person_id: "pbp-gratiengelinas"
+    - role: "Producer"
       name: "Fridolin Prods"
       person_id: "37157"
   crew: []
@@ -188,6 +213,7 @@ sources:
 | --- | --- |
 | Opened | 1951-02-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-02-10 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -213,12 +239,17 @@ No pre-Broadway engagement recorded.
 | Performer | George Alexander |
 | Rosie | Mary Barclay |
 | Ti-Coq | Fridolin |
+| Ti-Coq | Gratien Gélinas |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -230,18 +261,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gratien Gélinas |
 | director | Fridolin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jean Fournier De Belleval |
+| Scenic Design | Jean Fournier De Belleval |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Fridolin Prods, Gratien Gélinas |
 | producer | Fridolin Prods |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -255,7 +290,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music | Maurice Blackburn |
+| Produced in Association with | Messrs Shubert |
+| Writer | Gratien Gélinas |
 
 ## Box Office
 

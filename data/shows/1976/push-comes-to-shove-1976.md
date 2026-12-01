@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1976-01-09"
-  closing: null
+  closing: "1976-02-01"
 counts:
   previews: null
   performances: 0
@@ -22,7 +22,7 @@ venues:
     - name: "Uris Theatre"
       city: "New York"
       start: "1976-01-09"
-      end: null
+      end: "1976-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -74,6 +74,10 @@ people:
       role: "choreographer"
       name: "Twyla Tharp"
       person_id: "106328"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Twyla Tharp"
+      person_id: "106328"
     - department: "design"
       role: "lighting designer"
       name: "Jennifer Tipton"
@@ -82,7 +86,18 @@ people:
       role: "costume designer"
       name: "Santo Loquasto"
       person_id: "98591"
-  producers: []
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+  producers:
+    - role: "Producer"
+      name: "American Ballet Theatre"
+      person_id: "pbp-americanballettheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -119,7 +134,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -149,12 +163,13 @@ sources:
 | --- | --- |
 | Opened | 1976-01-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1976-02-01 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Uris Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -175,6 +190,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -186,18 +205,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Twyla Tharp |
 | choreographer | Twyla Tharp |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Santo Loquasto |
+| Lighting Design | Jennifer Tipton |
 | costume designer | Santo Loquasto |
 | lighting designer | Jennifer Tipton |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | American Ballet Theatre |
 
 ## Stage Crew
 
@@ -209,7 +233,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music | Joseph Haydn, Joseph Lamb |
+| Music Arrangement | David E Bourne |
 
 ## Box Office
 
@@ -229,7 +256,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

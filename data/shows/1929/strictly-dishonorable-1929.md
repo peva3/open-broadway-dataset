@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Margaret Perry"
+      person_id: "72609"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,7 +101,18 @@ people:
       role: "director"
       name: "Brock Pemberton"
       person_id: "13045"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Brock Pemberton"
+      person_id: "13045"
+    - department: "direction"
+      role: "Director"
+      name: "Antoinette Perry"
+      person_id: "pbp-antoinetteperry"
+  producers:
+    - role: "Producer"
+      name: "Brock Pemberton"
+      person_id: "13045"
   crew: []
   orchestra: []
   replacements: []
@@ -169,6 +187,7 @@ Strictly Dishonorable is a romantic comedy play written by Preston Sturges and f
 | --- | --- |
 | Opened | 1929-09-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 557 |
 | Intermissions | 0 |
@@ -192,12 +211,17 @@ No pre-Broadway engagement recorded.
 | Mario | Marius Rogati |
 | Patrolman Mulligan | Edward J McNamara |
 | Tomaso Antiovi | William Ricciardi |
+| Unnamed role | Margaret Perry |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -207,6 +231,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Antoinette Perry, Brock Pemberton |
 | director | Brock Pemberton |
 
 ## Design
@@ -215,7 +240,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Brock Pemberton |
 
 ## Stage Crew
 
@@ -229,6 +256,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Preston Sturges |
 | playwright | Preston Sturges |
 
 ## Box Office

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-12-23"
   opening: "1968-01-10"
   closing: "1968-03-02"
 counts:
-  previews: null
+  previews: 12
   performances: 61
   intermissions: 0
 runtime_minutes: null
@@ -52,6 +52,10 @@ people:
       role: "director"
       name: "Barry Morse"
       person_id: "8576"
+    - department: "direction"
+      role: "Director"
+      name: "Barry Morse"
+      person_id: "8576"
     - department: "design"
       role: "lighting designer"
       name: "Gil Wechsler"
@@ -60,8 +64,26 @@ people:
       role: "costume designer"
       name: "Michael Annals"
       person_id: "78419"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Gil Wechsler"
+      person_id: "40452"
   producers:
     - role: "producer"
+      name: "Charles Kasher"
+      person_id: "16552"
+    - role: "Producer"
+      name: "Bill Freedman"
+      person_id: "pbp-billfreedman"
+    - role: "Producer"
       name: "Charles Kasher"
       person_id: "16552"
   crew:
@@ -69,6 +91,12 @@ people:
       name: "Thomas Bohdanetzky"
       person_id: "104363"
     - role: "stage manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+    - role: "Production Stage Manager"
+      name: "Thomas Bohdanetzky"
+      person_id: "104363"
+    - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
   orchestra: []
@@ -120,7 +148,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -162,7 +189,8 @@ In June 2021, Two's Company revived the play at Southwark Playhouse, London. Rev
 | Field | Value |
 | --- | --- |
 | Opened | 1968-01-10 |
-| Previewed from | — |
+| Previewed from | 1967-12-23 |
+| Previews | 12 |
 | Closed | 1968-03-02 |
 | Performances | 61 |
 | Intermissions | 0 |
@@ -187,6 +215,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -195,12 +227,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Barry Morse |
 | director | Barry Morse |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Michael Annals |
+| Lighting Design | Gil Wechsler |
+| Scenic Design | Michael Annals |
 | costume designer | Michael Annals |
 | lighting designer | Gil Wechsler |
 
@@ -208,6 +244,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Barry Kobrin, The Mike Merrick Company |
+| Producer | Bill Freedman, Charles Kasher |
 | press representative | Barry Kobrin |
 | producer | Charles Kasher |
 
@@ -215,6 +253,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Thomas Bohdanetzky |
+| Stage Manager | Wayne Carson |
 | production stage manager | Thomas Bohdanetzky |
 | stage manager | Wayne Carson |
 
@@ -226,6 +266,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles Dyer |
 | playwright | Charles Dyer |
 
 ## Box Office
@@ -252,7 +293,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

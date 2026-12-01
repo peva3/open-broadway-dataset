@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Coronet Theatre"
+      city: "New York"
+      start: "1948-09-15"
+      end: "1949-01-08"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Coronet Theatre"
-        city: "Los Angeles"
-        start: "1948-09-15"
-        end: "1949-01-08"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -170,6 +170,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Thomas Ewell"
+      person_id: "104450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hayes Gordon"
+      person_id: "90507"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -190,12 +204,32 @@ people:
       role: "conductor"
       name: "William Parson"
       person_id: "111296"
+    - department: "music"
+      role: "Conductor"
+      name: "William Parson"
+      person_id: "111296"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Herbert Greene"
+      person_id: "46612"
     - department: "direction"
       role: "director"
       name: "Burt Shevelove"
       person_id: "13562"
     - department: "direction"
       role: "choreographer"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Director"
+      name: "Burt Shevelove"
+      person_id: "13562"
+    - department: "direction"
+      role: "Choreographer"
       name: "Gower Champion"
       person_id: "41384"
     - department: "design"
@@ -206,13 +240,49 @@ people:
       role: "lighting designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Derro"
+      person_id: "57264"
   producers:
     - role: "producer"
       name: "George Nichols III"
       person_id: "39182"
-  crew: []
+    - role: "Producer"
+      name: "George Nichols III"
+      person_id: "39182"
+  crew:
+    - role: "Stage Manager"
+      name: "John E Sola"
+      person_id: "57357"
+    - role: "Stage Manager"
+      name: "Tony Albert"
+      person_id: "105831"
+    - role: "Stage Manager"
+      name: "Mort Marshall"
+      person_id: "81903"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "James Kirkwood"
+      person_id: "51756"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Scott Nerrill"
+      person_id: "pbp-scottnerrill"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Sue Benjamin"
+      person_id: "pbp-suebenjamin"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -242,22 +312,18 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -270,7 +336,7 @@ sources:
 
 # Small Wonder
 
-*Original musical · opened 15 September 1948 at the Coronet Theatre, Los Angeles*
+*Original musical · opened 15 September 1948 at the Coronet Theatre, New York*
 
 ## Run
 
@@ -278,25 +344,23 @@ sources:
 | --- | --- |
 | Opened | 1948-09-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-01-08 |
 | Performances | 134 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Coronet Theatre | Los Angeles | 1948-09-15 | 1949-01-08 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| Performer | Thomas Ewell |
 | Performer | Tom Ewell |
 | Performer | Tommy Rall |
 | Performer | Virginia Oswald |
@@ -316,6 +380,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Marilyn Day |
 | Performer | Mary McCarty |
 | Performer | Mort Marshall |
+| Performer | Hayes Gordon |
 | Performer | Scott Merrill |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -324,10 +389,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | James Kirkwood | Replacement Performer |
+| Performer | Scott Nerrill | Replacement Performer |
+| Performer | Sue Benjamin | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | William Parson |
+| Orchestrations | Ted Royal |
+| Vocal Arrangements | Herbert Greene |
 | composer | Albert Selden |
 | conductor | William Parson |
 | orchestrator | Ted Royal |
@@ -337,6 +413,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Gower Champion |
+| Director | Burt Shevelove |
 | choreographer | Gower Champion |
 | director | Burt Shevelove |
 
@@ -344,6 +422,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Derro |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | John Derro |
 | lighting designer | Ralph Alswang |
 
@@ -351,11 +432,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Philip Adler |
+| General Manager | Samuel H Schwartz |
+| Press Representative | David Lipsky, Phillip Bloom |
+| Producer | George Nichols III |
 | producer | George Nichols III |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | John E Sola, Mort Marshall, Tony Albert |
 
 ## Orchestra
 
@@ -365,6 +452,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Billings Brown, Phyllis McGinley |
+| Music | Albert Selden, Baldwin Bergersen |
+| Sketches | Charles Spalding, George Axelrod, Louis Laun, Max Wilk |
 | bookwriter | Max Wilk |
 
 ## Box Office
@@ -386,18 +476,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

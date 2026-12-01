@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1945-11-22"
+      end: "1946-04-13"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "National Theatre"
-        city: "Washington"
-        start: "1945-11-22"
-        end: "1946-04-13"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -352,6 +352,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lucille; Vocal Ensemble"
+      performer: "Bette Anderson"
+      person_id: "10409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonore; Vocal Ensemble"
+      performer: "Lucille Floetman"
+      person_id: "69887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan; Vocal Ensemble"
+      performer: "Arlouine Goodjohn"
+      person_id: "6623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eric Kristen"
+      person_id: "31184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie; Vocal Ensemble"
+      performer: "Karol Loraine"
+      person_id: "61954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marjorie; Vocal Ensemble"
+      performer: "Estelle Loring"
+      person_id: "31785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne; Vocal Ensemble"
+      performer: "Betty Jean Smythe"
+      person_id: "10662"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -372,6 +421,22 @@ people:
       role: "orchestrator"
       name: "Harold Byrns"
       person_id: "43228"
+    - department: "music"
+      role: "Musical Director"
+      name: "Franz Allers"
+      person_id: "36242"
+    - department: "music"
+      role: "Musical Director"
+      name: "Maurice Abravanel"
+      person_id: "77094"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Harold Byrns"
+      person_id: "43228"
     - department: "direction"
       role: "choreographer"
       name: "Anthony Tudor"
@@ -384,6 +449,18 @@ people:
       role: "director (staging)"
       name: "John C Wilson"
       person_id: "57054"
+    - department: "direction"
+      role: "Staging"
+      name: "John C Wilson"
+      person_id: "57054"
+    - department: "direction"
+      role: "Book Director"
+      name: "Edward Padula"
+      person_id: "28192"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Anthony Tudor"
+      person_id: "6273"
     - department: "design"
       role: "costume designer"
       name: "Miles White"
@@ -392,7 +469,18 @@ people:
       role: "scenic designer"
       name: "Robert Davison"
       person_id: "93965"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Davison"
+      person_id: "93965"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+  producers:
+    - role: "Producer"
+      name: "John C Wilson"
+      person_id: "57054"
   crew:
     - role: "assistant stage manager"
       name: "Clarence Geiger"
@@ -403,6 +491,15 @@ people:
     - role: "general stage manager"
       name: "Ward Bishop"
       person_id: "109429"
+    - role: "General Stage Manager"
+      name: "Ward Bishop"
+      person_id: "109429"
+    - role: "Stage Manager"
+      name: "John E Sola"
+      person_id: "57357"
+    - role: "Assistant Stage Manager"
+      name: "Clarence Geiger"
+      person_id: "18614"
   orchestra: []
   replacements: []
 box_office:
@@ -434,12 +531,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -447,7 +542,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -465,7 +559,7 @@ sources:
 
 # The Day Before Spring
 
-*Original musical · opened 22 November 1945 at the National Theatre, Washington*
+*Original musical · opened 22 November 1945 at the National Theatre, New York*
 
 ## Summary
 
@@ -477,20 +571,17 @@ The Day Before Spring is a musical with a book and lyrics by Alan Jay Lerner and
 | --- | --- |
 | Opened | 1945-11-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-04-13 |
 | Performances | 167 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | National Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| National Theatre | Washington | 1945-11-22 | 1946-04-13 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -498,11 +589,13 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | --- | --- |
 | Alex | Hugh Laing |
 | Alex Maitland | Bill Johnson |
+| Anne; Vocal Ensemble | Betty Jean Smythe |
 | Bill Tompkins | Bert Freed |
 | Christopher Randolph | Patricia Marshall |
 | Dancer | Sonja Tyven |
 | Dancer | Bruce Cartwright |
 | Dancer | Eleanor Treiber |
+| Dancer | Eric Kristen |
 | Dancer | Erik Kristen |
 | Dancer | Eva Soltesz |
 | Dancer | Frank Westbrook |
@@ -521,11 +614,16 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Katherine | Mary Ellen Moylan |
 | Katherine Townsend | Irene Manning |
 | Leonore | Lucille Floetman |
+| Leonore; Vocal Ensemble | Lucille Floetman |
 | Lucille | Bette Anderson |
+| Lucille; Vocal Ensemble | Bette Anderson |
+| Marie; Vocal Ensemble | Karol Loraine |
+| Marjorie; Vocal Ensemble | Estelle Loring |
 | May Tompkins | Lucille Benson |
 | Peter Townsend | John Archer |
 | Plato | Ralph Glover |
 | Susan | Arlouine Goodjohn |
+| Susan; Vocal Ensemble | Arlouine Goodjohn |
 | Vocal Ensemble | Tommy Matthews |
 | Vocal Ensemble | Betty Jean Smythe |
 | Vocal Ensemble | Charles Danford |
@@ -549,10 +647,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Franz Allers, Maurice Abravanel |
+| Orchestrator | Harold Byrns |
+| Vocal Arrangements | Frederick Loewe |
 | lyricist | Alan Jay Lerner |
 | musical director | Franz Allers |
 | orchestrator | Harold Byrns |
@@ -562,6 +667,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Director | Edward Padula |
+| Choreographer | Anthony Tudor |
+| Staging | John C Wilson |
 | choreographer | Anthony Tudor |
 | director (book direction) | Edward Padula |
 | director (staging) | John C Wilson |
@@ -570,6 +678,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Scenic Design | Robert Davison |
 | costume designer | Miles White |
 | scenic designer | Robert Davison |
 
@@ -577,6 +687,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Richard La Marr |
+| General Manager | C Edwin Knill |
+| Press Representative | David Tebet, William Keefe |
+| Producer | John C Wilson |
 | casting | Richard La Marr |
 | general manager | C Edwin Knill |
 | press representative | David Tebet |
@@ -585,6 +699,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Clarence Geiger |
+| General Stage Manager | Ward Bishop |
+| Stage Manager | John E Sola |
 | assistant stage manager | Clarence Geiger |
 | general stage manager | Ward Bishop |
 | stage manager | John Sola |
@@ -597,6 +714,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Alan Jay Lerner |
+| Lyrics | Alan Jay Lerner |
+| Music | Frederick Loewe |
+| Orchestra Manager | Morris Stonzek |
 | assistant to miles white | Sylvia Saal |
 | orchestra manager | Morris Stonzek |
 
@@ -619,7 +740,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -627,9 +747,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

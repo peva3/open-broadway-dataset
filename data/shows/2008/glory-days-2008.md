@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-04-22"
   opening: "2008-05-06"
   closing: "2008-05-06"
 counts:
-  previews: null
+  previews: 17
   performances: 1
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "2008-05-06"
       end: "2008-05-06"
@@ -72,7 +72,26 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Andy"
+      performer: "Andrew Call"
+      person_id: "4667"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jack; Will"
+      performer: "Alex Brightman"
+      person_id: "2461"
+      covers: null
+      start: null
+      end: null
+    - character: "Andy; Skip"
+      performer: "Jeremy Woodard"
+      person_id: "54764"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -92,12 +111,48 @@ people:
       role: "composer"
       name: "Nick Blaemire"
       person_id: "84645"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ethan Popp"
+      person_id: "31920"
+    - department: "music"
+      role: "Conductor"
+      name: "Ethan Popp"
+      person_id: "31920"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Alec Berlin"
+      person_id: "2381"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Nick Blaemire"
+      person_id: "84645"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jesse C Vargas"
+      person_id: "55097"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Jesse C Vargas"
+      person_id: "55097"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Jesse C Vargas"
+      person_id: "55097"
     - department: "direction"
       role: "director"
       name: "Eric D Schaeffer"
       person_id: "31138"
     - department: "direction"
       role: "assistant director"
+      name: "Matthew Gardiner"
+      person_id: "76694"
+    - department: "direction"
+      role: "Director"
+      name: "Eric Schaeffer"
+      person_id: "31244"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Matthew Gardiner"
       person_id: "76694"
     - department: "design"
@@ -128,10 +183,59 @@ people:
       role: "costume designer"
       name: "Sasha Ludwig Siegel"
       person_id: "98855"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Kronzer"
+      person_id: "51764"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sasha Ludwig Siegel"
+      person_id: "98855"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Lanks"
+      person_id: "74699"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "Assistant to the Set Designer"
+      name: "Jeremy W Foil"
+      person_id: "54761"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Nick Houfek"
+      person_id: "84672"
   producers:
     - role: "producer (in association with)"
       name: "Signature Theatre"
       person_id: "100221"
+    - role: "Producer"
+      name: "Ricky Stevens"
+      person_id: "93387"
+    - role: "Producer"
+      name: "John O'Boyle"
+      person_id: "pbp-johnoboyle"
+    - role: "Producer"
+      name: "Richard E. Leopold"
+      person_id: "pbp-richardeleopold"
+    - role: "Producer"
+      name: "Lizzie Leopold"
+      person_id: "pbp-lizzieleopold"
+    - role: "Producer"
+      name: "Max Productions"
+      person_id: "pbp-maxproductions"
+    - role: "Producer"
+      name: "Alan Mingo Jr."
+      person_id: "1882"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
   crew:
     - role: "stage manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -142,6 +246,15 @@ people:
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Gregg N Kirsopp"
+      person_id: "41938"
+    - role: "Stage Manager"
+      name: "Jess W. Speaker, III"
+      person_id: "pbp-jesswspeakeriii"
   orchestra:
     - instrument: "drums/djembe/orchestra bells"
       performer: "Damien Bassman"
@@ -150,6 +263,22 @@ people:
     - instrument: "bass/guitar"
       performer: "Gary Bristol"
       person_id: "37679"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Ethan Popp"
+      person_id: "31920"
+      chair: null
+    - instrument: "Electric Guitar"
+      performer: "Alec Berlin"
+      person_id: "2381"
+      chair: null
+    - instrument: "Bass"
+      performer: "Gary Bristol"
+      person_id: "37679"
+      chair: null
+    - instrument: "Drums"
+      performer: "Damien Bassman"
+      person_id: "20582"
       chair: null
   replacements: []
 box_office:
@@ -195,11 +324,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -223,7 +349,7 @@ sources:
 
 # Glory Days
 
-*Original musical · opened 06 May 2008 at the Circle in the Square (Broadway), New York*
+*Original musical · opened 06 May 2008 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -234,12 +360,13 @@ Glory Days is a musical with music and lyrics by Nick Blaemire and a book by Jam
 | Field | Value |
 | --- | --- |
 | Opened | 2008-05-06 |
-| Previewed from | — |
+| Previewed from | 2008-04-22 |
+| Previews | 17 |
 | Closed | 2008-05-06 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -251,6 +378,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Andy | Andrew C Call |
+| Andy | Andrew Call |
 | Andy | Jeremy Woodard |
 | Jack | Alex Brightman |
 | Jack | Jesse JP Johnson |
@@ -261,12 +389,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andy; Skip | Jeremy Woodard | Understudy/Swing |
+| Jack; Will | Alex Brightman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Alec Berlin |
+| Conductor | Ethan Popp |
+| Musical Director | Ethan Popp |
+| Musical Supervisor | Jesse C Vargas |
+| Orchestrations | Jesse C Vargas |
+| Vocal Arrangements | Jesse C Vargas, Nick Blaemire |
 | associate conductor | Alec Berlin |
 | composer | Nick Blaemire |
 | music arranger | Jesse C Vargas |
@@ -276,6 +417,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Matthew Gardiner |
+| Director | Eric Schaeffer |
 | assistant director | Matthew Gardiner |
 | director | Eric D Schaeffer |
 
@@ -283,6 +426,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Nick Houfek |
+| Assistant to the Set Designer | Jeremy W Foil |
+| Associate Sound Design | Keith Caggiano |
+| Costume Design | Sasha Ludwig Siegel |
+| Lighting Design | Mark Lanks |
+| Scenic Design | James Kronzer |
+| Sound Design | Peter Hylenski |
 | assistant lighting designer | Nick Houfek |
 | assistant scenic designer | Larry Brown |
 | associate sound designer | Keith Caggiano |
@@ -295,6 +445,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | The TRC Company |
+| Company Manager | Lauren P Yates |
+| General Manager | Carl D White, Ricky Stevens |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Adriana Douzos, Jim Byk, Matt Ross |
+| Producer | Alan Mingo Jr., Broadway+Across+America, John O'Boyle, Lizzie Leopold, Max Productions, Richard E. Leopold, Ricky Stevens |
 | advertising | Inc. Serino Coyne |
 | casting | Tara Rubin Casting |
 | company manager | Lauren P Yates |
@@ -307,6 +464,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Gregg N Kirsopp |
+| Stage Manager | Jess W. Speaker, III |
 | production manager | Juniper Street Productions |
 | production stage manager | Gregg N Kirsopp |
 | stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -315,6 +475,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Gary Bristol |
+| Drums | Damien Bassman |
+| Electric Guitar | Alec Berlin |
+| Keyboards | Ethan Popp |
 | bass/guitar | Gary Bristol |
 | drums/djembe/orchestra bells | Damien Bassman |
 
@@ -322,6 +486,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Design | Larry Brown |
+| Book | James Gardiner |
+| Lyrics | Nick Blaemire |
+| Music | Nick Blaemire |
+| Music Arrangements | Jesse C Vargas |
+| Music Contractor | Michael Keller |
+| Music Coordinator | Michael Keller |
+| Music Copying | Kaye Houston Music |
+| Originally Produced in January 2008 | Signature Theatre |
+| Photographer | Scott Suchman |
+| Portrait Photography | Carmelita Watkinson |
+| Produced in Association with | Signature Theatre |
 | bookwriter | James Gardiner |
 | music contractor | Michael Keller |
 | music copyist | Kaye Houston Music |
@@ -361,13 +537,9 @@ Further complications arise in the direct aftermath of Will and Jack's conferenc
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

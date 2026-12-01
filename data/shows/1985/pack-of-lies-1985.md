@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-02-07"
   opening: "1985-02-11"
   closing: "1985-05-25"
 counts:
-  previews: null
+  previews: 5
   performances: 120
   intermissions: 0
 runtime_minutes: null
@@ -107,12 +107,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Bob Jackson; Peter Kroger; Stewart"
+      performer: "Richard Neilson"
+      person_id: "93004"
+      covers: null
+      start: null
+      end: null
+    - character: "Barbara Jackson"
+      performer: "Elizabeth Shepherd"
+      person_id: "29752"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen Kroger; Thelma"
+      performer: "June Ballinger"
+      person_id: "61380"
+      covers: null
+      start: null
+      end: null
+    - character: "Julie Jackson; Sally"
+      performer: "Juli Cooper"
+      person_id: "60898"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Clifford Williams"
+      person_id: "19124"
+    - department: "direction"
+      role: "Director"
       name: "Clifford Williams"
       person_id: "19124"
     - department: "design"
@@ -123,6 +151,18 @@ people:
       role: "scenic designer"
       name: "Ralph Koltai"
       person_id: "91100"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Koltai"
+      person_id: "91100"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ralph Koltai"
+      person_id: "91100"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
   producers:
     - role: "producer (in association with)"
       name: "Bernard Sandler"
@@ -136,6 +176,15 @@ people:
     - role: "producer (by arrangement with)"
       name: "Michael Redington"
       person_id: "79102"
+    - role: "Associate Producer"
+      name: "Harvey Elliott"
+      person_id: "44561"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
+      name: "Bonnie Nelson Schwartz"
+      person_id: "12439"
   crew:
     - role: "stage manager"
       name: "John Handy"
@@ -143,6 +192,12 @@ people:
     - role: "production manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "Production Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
+      name: "John Handy"
+      person_id: "57653"
   orchestra: []
   replacements: []
 box_office:
@@ -189,11 +244,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -231,7 +283,8 @@ Based on a true story, the plot centres on Bob and Barbara Jackson (in real life
 | Field | Value |
 | --- | --- |
 | Opened | 1985-02-11 |
-| Previewed from | — |
+| Previewed from | 1985-02-07 |
+| Previews | 5 |
 | Closed | 1985-05-25 |
 | Performances | 120 |
 | Intermissions | 0 |
@@ -263,7 +316,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barbara Jackson | Elizabeth Shepherd | Understudy/Swing |
+| Bob Jackson; Peter Kroger; Stewart | Richard Neilson | Understudy/Swing |
+| Helen Kroger; Thelma | June Ballinger | Understudy/Swing |
+| Julie Jackson; Sally | Juli Cooper | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -273,12 +335,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Williams |
 | director | Clifford Williams |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ralph Koltai |
+| Lighting Design | Natasha Katz |
+| Scenic Design | Ralph Koltai |
 | lighting designer | Natasha Katz |
 | scenic designer | Ralph Koltai |
 
@@ -286,6 +352,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Golden Group |
+| Associate Producer | Harvey Elliott |
+| Company Manager | Harvey Elliott |
+| General Manager | Harvey Elliott |
+| Press Representative | Arthur Cantor Associates |
+| Producer | Arthur Cantor, Bonnie Nelson Schwartz |
 | advertising | The Golden Group |
 | associate producer | Harvey Elliott |
 | press representative | Arthur Cantor Associates |
@@ -297,6 +369,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Mitchell Erickson |
+| Stage Manager | John Handy |
 | production manager | Mitchell Erickson |
 | stage manager | John Handy |
 
@@ -308,6 +382,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Produced by arrangement with | Michael Redington |
+| Produced in association with | Bernard Sandler, Eddie Kulukundis |
+| Writer | Hugh Whitemore |
 | playwright | Hugh Whitemore |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -336,15 +414,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

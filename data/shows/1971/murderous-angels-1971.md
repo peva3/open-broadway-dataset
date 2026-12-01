@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-12-11"
   opening: "1971-12-20"
   closing: "1972-01-09"
 counts:
-  previews: null
+  previews: 9
   performances: 24
   intermissions: 0
 runtime_minutes: null
@@ -226,12 +226,73 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "British Consul; White Settler"
+      performer: "John Clarkson"
+      person_id: "57130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrice Lumumba"
+      performer: "Louis Gossett, Jr."
+      person_id: "pbp-louisgossettjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Congolese Singer; Mme. Pauline Lumumba"
+      performer: "Ula Walker"
+      person_id: "106391"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dag Hammarskjold"
+      performer: "Humbert Allen Astredo"
+      person_id: "47790"
+      covers: null
+      start: null
+      end: null
+    - character: "Patrice Lumumba; Rajat Asdal"
+      performer: "J A Preston"
+      person_id: "49227"
+      covers: null
+      start: null
+      end: null
+    - character: "James Bonham"
+      performer: "John Clarkson"
+      person_id: "57130"
+      covers: null
+      start: null
+      end: null
+    - character: "Monsignor Polycarpe; Mr. Calvin"
+      performer: "Gilbert Green"
+      person_id: "40475"
+      covers: null
+      start: null
+      end: null
+    - character: "Diallo Dop; Father Boniface"
+      performer: "Jack Landron"
+      person_id: "50403"
+      covers: null
+      start: null
+      end: null
+    - character: "Mme. Rose Rose"
+      performer: "Sharon Laughlin"
+      person_id: "99531"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Gordon Davidson"
+      person_id: "41263"
+    - department: "direction"
+      role: "Director"
       name: "Gordon Davidson"
       person_id: "41263"
     - department: "design"
@@ -250,6 +311,22 @@ people:
       role: "sound designer"
       name: "Pia Gilbert"
       person_id: "90133"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Wexler"
+      person_id: "89474"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
+    - department: "design"
+      role: "Sound Design"
+      name: "Pia Gilbert"
+      person_id: "90133"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -257,11 +334,23 @@ people:
     - role: "producer (by arrangement with)"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "Producer"
+      name: "The Phoenix Theatre"
+      person_id: "103864"
   crew:
     - role: "production stage manager"
       name: "Daniel Freudenberger"
       person_id: "20925"
     - role: "stage manager"
+      name: "David Barber"
+      person_id: "21519"
+    - role: "Production Stage Manager"
+      name: "Daniel Freudenberger"
+      person_id: "20925"
+    - role: "Stage Manager"
+      name: "James S. Lucas Jr."
+      person_id: "pbp-jamesslucasjr"
+    - role: "Stage Manager"
       name: "David Barber"
       person_id: "21519"
   orchestra: []
@@ -295,12 +384,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -326,7 +412,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1971-12-20 |
-| Previewed from | — |
+| Previewed from | 1971-12-11 |
+| Previews | 9 |
 | Closed | 1972-01-09 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -345,8 +432,10 @@ No pre-Broadway engagement recorded.
 | Ambassador of Soviet Union | Ben Hammer |
 | Ambassador of United States | John Baragrey |
 | Baron d'Auge | Richard Venture |
+| British Consul; White Settler | John Clarkson |
 | Col. Alcibiade Zbyre | Joseph Mascolo |
 | Congolese Singer | Ula Walker |
+| Congolese Singer; Mme. Pauline Lumumba | Ula Walker |
 | Congolese Woman | Mabel Robinson |
 | Dag Hammarskjold | Jean Pierre Aumont |
 | Diallo Dop | Herbert Jefferson Jr. |
@@ -364,6 +453,7 @@ No pre-Broadway engagement recorded.
 | One of the U.N. Soldiers, Congolese Men and Women | Gerry Murphy |
 | One of the U.N. Soldiers, Congolese Men and Women | Lynda Westcott |
 | Patrice Lumumba | Louis Gossett |
+| Patrice Lumumba | Louis Gossett, Jr. |
 | Rajat Asdal | Gilbert Green |
 | Rajat Asdal | J A Preston |
 | U.N. Attendant | Sharon Laughlin |
@@ -375,7 +465,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dag Hammarskjold | Humbert Allen Astredo | Understudy/Swing |
+| Diallo Dop; Father Boniface | Jack Landron | Understudy/Swing |
+| James Bonham | John Clarkson | Understudy/Swing |
+| Mme. Rose Rose | Sharon Laughlin | Understudy/Swing |
+| Monsignor Polycarpe; Mr. Calvin | Gilbert Green | Understudy/Swing |
+| Patrice Lumumba; Rajat Asdal | J A Preston | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -385,12 +486,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gordon Davidson |
 | director | Gordon Davidson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Lighting Design | Gilbert V. Hemsley Jr. |
+| Scenic Design | Peter Wexler |
+| Sound Design | Pia Gilbert |
 | costume designer | Frank Thompson |
 | lighting designer | Gilbert V. Hemsley Jr. |
 | scenic designer | Peter Wexler |
@@ -400,6 +506,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Ruth D Smuckler, Sol Jacobson |
+| Producer | The Phoenix Theatre |
 | press representative | Ruth D Smuckler |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Elliot Martin |
@@ -408,6 +516,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Daniel Freudenberger |
+| Stage Manager | David Barber, James S. Lucas Jr. |
 | production stage manager | Daniel Freudenberger |
 | stage manager | David Barber |
 
@@ -419,6 +529,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Film sequences | Group One Productions, Jack Coddington, Sterling Johnson |
+| Produced arrangement with | Elliot Martin |
+| Produced by Arrangement with | George W George |
+| Writer | Conor Cruise O'Brien |
 | playwright | Conor Cruise O'Brien |
 
 ## Box Office
@@ -439,8 +553,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -448,7 +560,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-03-23"
   opening: "1999-04-22"
   closing: "1999-06-13"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1999-04-22"
       end: "1999-06-13"
@@ -241,7 +241,161 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Nurse; Pit Singer; Violet"
+      performer: "Hope Harris"
+      person_id: "47238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Emmett Lochran"
+      performer: "Michael Lanning"
+      person_id: "78879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mabel; Mrs. Bixby"
+      performer: "Beth Leavel"
+      person_id: "10312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal Henry Stewart; Voice of President Lincoln"
+      performer: "David M Lutken"
+      person_id: "22016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pit Singer"
+      performer: "Monique L Midgette"
+      person_id: "81676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Billy Pierce"
+      performer: "Gene Miller"
+      person_id: "37994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Cyrus Stevens"
+      performer: "Jim Price"
+      person_id: "55538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Byron Richardson"
+      performer: "Royal Reed"
+      person_id: "pbp-royalreed"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Elmore Hotchkiss"
+      performer: "Bart Shatto"
+      person_id: "8622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Patrick Anderson"
+      performer: "Rod Weber"
+      person_id: "95273"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "David Michael Felty"
+      person_id: "22062"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Bessie Toler; Harriet Jackson"
+      performer: "Monique L Midgette"
+      person_id: "81676"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Chris Roberts"
+      person_id: "17764"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Benjamin Reynolds; Clayton Toler; Frederick Douglass"
+      performer: "Raun Ruffin"
+      person_id: "91452"
+      covers: null
+      start: null
+      end: null
+    - character: "Autolycus Fell; Captain Emmett Lochran"
+      performer: "David M Lutken"
+      person_id: "22016"
+      covers: null
+      start: null
+      end: null
+    - character: "Autolycus Fell; Captain Emmett Lochran"
+      performer: "Jim Price"
+      person_id: "55538"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Billy Pierce; Corporal William McEwen"
+      performer: "Mike Eldred"
+      person_id: "79588"
+      covers: null
+      start: null
+      end: null
+    - character: "Corporal William McEwen; Private Sam Taylor"
+      performer: "Ron Sharpe"
+      person_id: "95688"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Billy Pierce; Private Sam Taylor"
+      performer: "Royal Reed"
+      person_id: "pbp-royalreed"
+      covers: null
+      start: null
+      end: null
+    - character: "Bessie Toler"
+      performer: "Capathia Jenkins"
+      person_id: "14157"
+      covers: null
+      start: null
+      end: null
+    - character: "Benjamin Reynolds; Clayton Toler; Frederick Douglass"
+      performer: "Wayne W Pretlow"
+      person_id: "109626"
+      covers: null
+      start: null
+      end: null
+    - character: "Harriet Jackson"
+      performer: "Cassandra White"
+      person_id: "15267"
+      covers: null
+      start: null
+      end: null
+    - character: "Mabel; Mrs. Bixby; Sarah McEwen; Violet"
+      performer: "Kristine Fraelich"
+      person_id: "64181"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Bixby; Sarah McEwen"
+      performer: "Hope Harris"
+      person_id: "47238"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -253,6 +407,26 @@ people:
       role: "orchestrator"
       name: "Kim Scharnberg"
       person_id: "63818"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jeff Lams"
+      person_id: "54193"
+    - department: "music"
+      role: "Conductor"
+      name: "Jeff Lams"
+      person_id: "54193"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "John Korba"
+      person_id: "57902"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Kim Scharnberg"
+      person_id: "63818"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Jason Howland"
+      person_id: "53134"
     - department: "direction"
       role: "associate director"
       name: "BT McNicholl"
@@ -273,6 +447,34 @@ people:
       role: "assistant choreographer"
       name: "Maria Calabrese"
       person_id: "73060"
+    - department: "direction"
+      role: "Vocal Director"
+      name: "Dave Clemmons"
+      person_id: "21395"
+    - department: "direction"
+      role: "Alley Theatre Artistic Director"
+      name: "Gregory Boyd"
+      person_id: "41951"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Luis Perez"
+      person_id: "70137"
+    - department: "direction"
+      role: "Associate Director"
+      name: "BT McNicholl"
+      person_id: "8013"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Maria Calabrese"
+      person_id: "73060"
+    - department: "direction"
+      role: "Alley Theatre Managing Director"
+      name: "Paul. R. Tetreault"
+      person_id: "pbp-paulrtetreault"
     - department: "design"
       role: "associate costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -337,6 +539,74 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Karl Richardson"
+      person_id: "61925"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Chad Owens"
+      person_id: "15775"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Wallace G. Lane, Jr."
+      person_id: "pbp-wallaceglanejr"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Cynthia J Hawkins"
+      person_id: "20209"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Chelsea Pennebaker"
+      person_id: "17462"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Randall K Richards"
+      person_id: "91296"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Craig Edelblut"
+      person_id: "pbp-craigedelblut"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Jennifer Arnold"
+      person_id: "pbp-jenniferarnold"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Patrick Chevillot"
+      person_id: "87157"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Daniel Ordower"
+      person_id: "21028"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jeff Nellis"
+      person_id: "54208"
   producers:
     - role: "executive producer"
       name: "Gary Gunas"
@@ -347,6 +617,39 @@ people:
     - role: "associate producer"
       name: "Michael Skipper"
       person_id: "79186"
+    - role: "Producer"
+      name: "Pierre Cossette"
+      person_id: "pbp-pierrecossette"
+    - role: "Producer"
+      name: "PACE Theatrical Group, Inc."
+      person_id: "pbp-pacetheatricalgroupinc"
+    - role: "Executive Producer"
+      name: "PACE Theatrical Group, Inc."
+      person_id: "pbp-pacetheatricalgroupinc"
+    - role: "Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Producer"
+      name: "Bomurwil Productions"
+      person_id: "pbp-bomurwilproductions"
+    - role: "Producer"
+      name: "Kathleen Raitt"
+      person_id: "62546"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Associate Producer"
+      name: "I. W. Marks"
+      person_id: "pbp-iwmarks"
+    - role: "Associate Producer"
+      name: "Michael Skipper"
+      person_id: "79186"
+    - role: "Associate Producer"
+      name: "Chris Edgecomb"
+      person_id: "pbp-chrisedgecomb"
+    - role: "Executive Producer"
+      name: "Gary Gunas"
+      person_id: "37708"
   crew:
     - role: "assistant stage manager"
       name: "Jason Brouillard"
@@ -357,6 +660,15 @@ people:
     - role: "stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+    - role: "Assistant Stage Manager"
+      name: "Jason Brouillard"
+      person_id: "53109"
   orchestra:
     - instrument: "trumpet"
       performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -406,7 +718,67 @@ people:
       performer: "Warren Odze"
       person_id: "109541"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "Jeff Lams"
+      person_id: "54193"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "John Korba"
+      person_id: "57902"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bill Holcomb"
+      person_id: "11160"
+      chair: null
+    - instrument: "Cello"
+      performer: "Laura Bontrager"
+      person_id: "64859"
+      chair: null
+    - instrument: "Drums"
+      performer: "Warren Odze"
+      person_id: "109541"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Scott Kuney"
+      person_id: "99009"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Gordon Titcomb"
+      person_id: "41362"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jon Herington"
+      person_id: "pbp-jonherington"
+      chair: null
+    - instrument: "Harmonica"
+      performer: "Michael Rubin"
+      person_id: "79131"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Roger Squitero"
+      person_id: "95465"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Birch Johnson"
+      person_id: "11648"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Wayne duMaine"
+      person_id: "109633"
+      chair: null
+    - instrument: "Violin"
+      performer: "Carol Sharar"
+      person_id: "14824"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Chad Kimball"
+      person_id: "15769"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-03-28"
@@ -525,11 +897,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -556,7 +926,7 @@ sources:
 
 # The Civil War
 
-*Original musical · opened 22 April 1999 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 22 April 1999 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -567,12 +937,13 @@ The Civil War is a musical written by Gregory Boyd and Frank Wildhorn, with lyri
 | Field | Value |
 | --- | --- |
 | Opened | 1999-04-22 |
-| Previewed from | — |
+| Previewed from | 1999-03-23 |
+| Previews | unknown |
 | Closed | 1999-06-13 |
 | Performances | 61 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -588,27 +959,37 @@ No pre-Broadway engagement recorded.
 | Bessie Toler | Cheryl Freeman |
 | Capt. Billy Pierce | Gene Miller |
 | Capt. Emmett Lochran | Michael Lanning |
+| Captain Billy Pierce | Gene Miller |
+| Captain Emmett Lochran | Michael Lanning |
 | Clayton Toler | Michel Bell |
+| Corporal Henry Stewart; Voice of President Lincoln | David M Lutken |
 | Corporal John Beauregard | Mike Eldred |
 | Corporal William McEwen | Gilles Chiasson |
 | Exter Thomas | Wayne W Pretlow |
 | Frederick Douglass | Keith Byron Kirk |
 | Harriet Jackson | Capathia Jenkins |
 | Liza Hughes | Cassandra White |
+| Mabel; Mrs. Bixby | Beth Leavel |
 | Mrs. Bixby | Beth Leavel |
 | Mrs. Bixby | Kristine Fraelich |
 | Nurse | Hope Harris |
+| Nurse; Pit Singer; Violet | Hope Harris |
 | Performer | Chris Roberts |
 | Pit Singer | David Michael Felty |
+| Pit Singer | Monique L Midgette |
 | Pit Singer | Monique Midgette |
 | Pit Singer | Raun Ruffin |
 | Private Conrad Bock | Ron Sharpe |
+| Private Cyrus Stevens | Jim Price |
 | Private Darius Barksdale | Anthony Galde |
+| Private Elmore Hotchkiss | Bart Shatto |
 | Private Nathaniel Taylor | John Sawyer |
 | Private Sam Taylor | Matt Bogart |
 | Pvt. Cyrus Stevens | Jim Price |
 | Pvt. Elmore Hotchkiss | Bart Shatto |
 | Sarah McEwen | Irene Molloy |
+| Sergeant Byron Richardson | Royal Reed |
+| Sergeant Patrick Anderson | Rod Weber |
 | Sergeant Virgil Franklin | Dave Clemmons |
 | Sgt. Byron Richardson | Reed |
 | Sgt. Patrick Anderson | Rod Weber |
@@ -618,12 +999,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Autolycus Fell; Captain Emmett Lochran | David M Lutken | Understudy/Swing |
+| Autolycus Fell; Captain Emmett Lochran | Jim Price | Understudy/Swing |
+| Benjamin Reynolds; Clayton Toler; Frederick Douglass | Wayne W Pretlow | Understudy/Swing |
+| Bessie Toler | Capathia Jenkins | Understudy/Swing |
+| Captain Billy Pierce; Corporal William McEwen | Mike Eldred | Understudy/Swing |
+| Captain Billy Pierce; Private Sam Taylor | Royal Reed | Understudy/Swing |
+| Corporal William McEwen; Private Sam Taylor | Ron Sharpe | Understudy/Swing |
+| Harriet Jackson | Cassandra White | Understudy/Swing |
+| Mabel; Mrs. Bixby; Sarah McEwen; Violet | Kristine Fraelich | Understudy/Swing |
+| Mrs. Bixby; Sarah McEwen | Hope Harris | Understudy/Swing |
+| Swing | Chris Roberts | Understudy/Swing |
+| Swing | David Michael Felty | Understudy/Swing |
+| Swing; Benjamin Reynolds; Clayton Toler; Frederick Douglass | Raun Ruffin | Understudy/Swing |
+| Swing; Bessie Toler; Harriet Jackson | Monique L Midgette | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Chad Kimball | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | John Korba |
+| Conductor | Jeff Lams |
+| Musical Director | Jeff Lams |
+| Musical Supervisor | Jason Howland |
+| Orchestrator | Kim Scharnberg |
 | musical supervisor | Jason Howland |
 | orchestrator | Kim Scharnberg |
 
@@ -631,6 +1038,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Alley Theatre Artistic Director | Gregory Boyd |
+| Alley Theatre Managing Director | Paul. R. Tetreault |
+| Assistant Choreographer | Maria Calabrese |
+| Associate Director | BT McNicholl |
+| Director | Jerry Zaks |
+| Musical Staging | Luis Perez |
+| Vocal Director | Dave Clemmons |
 | assistant choreographer | Maria Calabrese |
 | associate director | BT McNicholl |
 | choreographer (musical staging) | Luis Perez |
@@ -641,6 +1055,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Jennifer Arnold, Patrick Chevillot |
+| Assistant Lighting Design | Daniel Ordower, Jeff Nellis, Paul Miller |
+| Assistant Scenic Design | Craig Edelblut, Randall K Richards |
+| Associate Costume Design | Wallace G. Lane, Jr. |
+| Associate Lighting Design | Philip S Rosenberg |
+| Associate Projection Design | Chelsea Pennebaker |
+| Associate Scenic Design | Chad Owens |
+| Associate Sound Design | Cynthia J Hawkins |
+| Costume Design | William Ivey Long |
+| Lighting Design | Paul Gallo |
+| Projection Design | Wendall K Harrington |
+| Scenic Design | Douglas W Schmidt |
+| Sound Design | Karl Richardson |
 | assistant costume designer | Patrick Chevillot |
 | assistant lighting designer | Daniel Ordower |
 | assistant scenic designer | Randall K Richards |
@@ -662,6 +1089,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Elie Landau |
+| Associate Producer | Chris Edgecomb, I. W. Marks, Michael Skipper |
+| Casting | Dave Clemmons |
+| Company Manager | David Auster |
+| Executive Producer | Gary Gunas, PACE Theatrical Group, Inc. |
+| General Manager | 101 Productions, Ltd. |
+| Marketing | Norman Zagier |
+| Press Representative | Norman Zagier |
+| Producer | Bomurwil Productions, Clear Channel Entertainment, Jujamcyn Theaters, Kathleen Raitt, PACE Theatrical Group, Inc., Pierre Cossette |
 | associate company manager | Elie Landau |
 | associate general manager | David Auster |
 | associate producer | Michael Skipper |
@@ -675,6 +1112,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jason Brouillard |
+| Production Manager | Peter Fulbright |
+| Stage Manager | Rick Steiger |
 | assistant stage manager | Jason Brouillard |
 | production manager | Peter Fulbright |
 | stage manager | Rick Steiger |
@@ -683,6 +1123,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Bill Holcomb |
+| Cello | Laura Bontrager |
+| Drums | Warren Odze |
+| Guitar | Gordon Titcomb, Jon Herington, Scott Kuney |
+| Harmonica | Michael Rubin |
+| Keyboard | John Korba |
+| Percussion | Roger Squitero |
+| Piano | Jeff Lams |
+| Trombone | Birch Johnson |
+| Trumpet | Wayne duMaine |
+| Violin | Carol Sharar |
+| Woodwinds | Charles Pillow |
 | bass | Bill Holcomb |
 | cello | Laura Bontrager |
 | drums | Warren Odze |
@@ -700,6 +1152,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Battles | David S Leong |
+| Book | Frank Wildhorn, Gregory Boyd |
+| Dance Captain | Anthony Galde |
+| Fight Captain | Matt Bogart |
+| Historical Consultant | Professor Eric Foner |
+| Lyrics | Jack Murphy |
+| Music | Frank Wildhorn |
+| Music Copying | Miller Music Services |
+| Musical Coordinator | John Miller |
+| Originally Commissioned and Produced | The Alley Theatre |
+| Photographer | Carol Rosegg, Joan Marcus |
+| Production Supervisor | Bonnie Panson |
+| Promotions | The Nancy Richards Group |
+| Rehearsal Pianist | Eddie Rabin |
+| Special Effects | Chic Silber |
+| Synthesizer Programmer | Brett Alan Sommer |
+| Technical Supervision | Tech Production Services, Inc. |
 | bookwriter | Frank Wildhorn |
 | dance captain | Anthony Galde |
 | fight captain | Matt Bogart |
@@ -745,13 +1214,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

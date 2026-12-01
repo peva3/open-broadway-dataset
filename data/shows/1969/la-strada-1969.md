@@ -121,6 +121,230 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gelsomina"
+      performer: "Bernadette Peters"
+      person_id: "9560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsa"
+      performer: "Lisa Belleran"
+      person_id: "pbp-lisabelleran"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Ensemble"
+      performer: "Paul Charles"
+      person_id: "87510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberti; The Old Man"
+      performer: "Joe Coe"
+      person_id: "56275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mama Lambrini; Ensemble"
+      performer: "Peggy Cooper"
+      person_id: "88516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Ensemble"
+      performer: "Harry Endicott"
+      person_id: "43937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Claudia; Sophia; Ensemble"
+      performer: "Susan Goeppinger"
+      person_id: "102095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother"
+      performer: "Anne Hegira"
+      person_id: "5833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mario (The Fool)"
+      performer: "Larry Kert"
+      person_id: "64733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Castra"
+      performer: "Lucille Patton"
+      person_id: "69937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zampano"
+      performer: "Stephen Pearlman"
+      person_id: "101365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eva; Ensemble"
+      performer: "Mary Ann Robbins"
+      person_id: "pbp-maryannrobbins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Loretta Abbott"
+      person_id: "68579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Glenn Brooks"
+      person_id: "40951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hank Brunjes"
+      person_id: "43044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Connie Burnett"
+      person_id: "19435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Carle"
+      person_id: "93851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Barbara Christopher"
+      person_id: "8175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Betsy Dickerson"
+      person_id: "10385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anna Maria Fanizzi"
+      person_id: "5626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Fletcher"
+      person_id: "50243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nino Galanti"
+      person_id: "85006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rodney Griffin"
+      person_id: "95310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mickey Gunnersen"
+      person_id: "79484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kenneth Krel"
+      person_id: "pbp-kennethkrel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Don Lopez"
+      person_id: "pbp-donlopez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joyce Maret"
+      person_id: "60532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stan Page"
+      person_id: "100800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Odette Panaccione"
+      person_id: "pbp-odettepanaccione"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Steven Ross"
+      person_id: "101701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Larry Small"
+      person_id: "64799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eileen Taylor"
+      person_id: "28813"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -153,12 +377,32 @@ people:
       role: "dance music arranger"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Eddie Sauter"
+      person_id: "26814"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
       person_id: "1926"
     - department: "direction"
       role: "choreographer"
+      name: "Joyce Trisler"
+      person_id: "60564"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Alvin Ailey"
+      person_id: "4081"
+    - department: "direction"
+      role: "Choreographer"
       name: "Joyce Trisler"
       person_id: "60564"
     - department: "design"
@@ -173,11 +417,35 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Canyon Productions"
       person_id: "14154"
-  crew: []
+    - role: "Producer"
+      name: "Charles K. Peck Jr."
+      person_id: "16547"
+    - role: "Producer"
+      name: "Canyon Prods."
+      person_id: "pbp-canyonprods"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Terence J. Little"
+      person_id: "pbp-terencejlittle"
+    - role: "Stage Manager"
+      name: "William Callan"
+      person_id: "110349"
   orchestra: []
   replacements: []
 box_office:
@@ -215,7 +483,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -249,6 +516,7 @@ La Strada is a musical with lyrics and music by Lionel Bart, with additional lyr
 | --- | --- |
 | Opened | 1969-12-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1969-12-14 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -264,6 +532,36 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Acrobat; Ensemble | Harry Endicott |
+| Acrobat; Ensemble | Paul Charles |
+| Alberti; The Old Man | Joe Coe |
+| Castra | Lucille Patton |
+| Elsa | Lisa Belleran |
+| Ensemble | Stan Page |
+| Ensemble | Steven Ross |
+| Ensemble | Betsy Dickerson |
+| Ensemble | Connie Burnett |
+| Ensemble | Eileen Taylor |
+| Ensemble | Glenn Brooks |
+| Ensemble | Hank Brunjes |
+| Ensemble | Jack Fletcher |
+| Ensemble | Anna Maria Fanizzi |
+| Ensemble | Joyce Maret |
+| Ensemble | Larry Small |
+| Ensemble | Loretta Abbott |
+| Ensemble | Mickey Gunnersen |
+| Ensemble | Barbara Christopher |
+| Ensemble | Nino Galanti |
+| Ensemble | Robert Carle |
+| Ensemble | Rodney Griffin |
+| Ensemble | Don Lopez |
+| Ensemble | Kenneth Krel |
+| Ensemble | Odette Panaccione |
+| Eva; Ensemble | Mary Ann Robbins |
+| Gelsomina | Bernadette Peters |
+| Mama Lambrini; Ensemble | Peggy Cooper |
+| Mario (The Fool) | Larry Kert |
+| Mother | Anne Hegira |
 | Performer | Stan Page |
 | Performer | Stephen Pearlman |
 | Performer | Betsy Dickerson |
@@ -277,6 +575,8 @@ No pre-Broadway engagement recorded.
 | Performer | Peggy Cooper |
 | Performer | Robert Carle |
 | Performer | Bernadette Peters |
+| Sister Claudia; Sophia; Ensemble | Susan Goeppinger |
+| Zampano | Stephen Pearlman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -284,10 +584,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Eddie Sauter |
+| Musical Director | Harold Hastings |
 | composer | Lionel Bart |
 | composer (additional music) | Elliot Lawrence |
 | composer (additional) | Elliot Lawrence |
@@ -300,6 +606,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Alvin Ailey, Joyce Trisler |
+| Director | Alan Schneider |
 | choreographer | Joyce Trisler |
 | director | Alan Schneider |
 
@@ -307,6 +615,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Ming Cho Lee |
 | costume designer | Nancy Potts |
 | lighting designer | Martin Aronstein |
 | scenic designer | Ming Cho Lee |
@@ -315,11 +626,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Frank Goodman, Les Schecter |
+| Producer | Canyon Prods., Charles K. Peck Jr. |
 | producer | Canyon Productions |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Terence J. Little |
+| Stage Manager | William Callan |
 
 ## Orchestra
 
@@ -329,6 +645,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional lyrics | Martin Charnin |
+| Additional music | Elliot Lawrence |
+| Based on the film by | Federico Fellini |
+| Book | Charles K. Peck Jr. |
+| Dance Arrangements | Peter Howard |
+| Lyrics | Lionel Bart |
+| Music | Lionel Bart |
 | bookwriter | Charles K. Peck Jr. |
 | source material (based on film) | Federico Fellini |
 
@@ -353,7 +676,6 @@ The play follows the story of the film of the same name. Gelsomina, a young girl
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

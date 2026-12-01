@@ -247,7 +247,207 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Harry; Husband; Monroe Fuller; Passenger"
+      performer: "Bert Lahr"
+      person_id: "9880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Essie; She; Wife"
+      performer: "Nancy Walker"
+      person_id: "83611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Husband"
+      performer: "Shelley Berman"
+      person_id: "99708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Counselor; Groom; He; Jock"
+      performer: "Dick Van+Dyke"
+      person_id: "23534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in \"Light Travelin' Man\"; Show Girl; Skunk"
+      performer: "Carol Jane Abney"
+      person_id: "14743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid of Honor"
+      performer: "Maureen Bailey"
+      person_id: "77058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Observer; One of Four People"
+      performer: "Mace Barrett"
+      person_id: "71176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bride"
+      performer: "Imelda De Martin"
+      person_id: "48175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Girl in \"Light Travelin' Man\"; Snake; Treasurer"
+      performer: "Sandra Devlin"
+      person_id: "98476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Patron; Wolf"
+      performer: "Al Fiorella"
+      person_id: "1574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Best Man"
+      performer: "Richard France"
+      person_id: "92728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Girl in \"Light Travelin' Man\"; Show Girl"
+      performer: "Margaret Gathright"
+      person_id: "72428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Butler; Mother in \"Nightflight\"; Show Girl"
+      performer: "Buzz Halliday"
+      person_id: "13615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Dancer; Other Patron; Skunk"
+      performer: "Roger Le Page"
+      person_id: "95410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cynthia; Girl in \"Nightflight\"; Mother in \"Girls and Boys\""
+      performer: "Joy Nichols"
+      person_id: "60463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rabbit"
+      performer: "Mitchell Nutick"
+      person_id: "81207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Duck; Other Patron; Show Girl"
+      performer: "Mona Pivar"
+      person_id: "81620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Counterman; Duck"
+      performer: "Ray Pointer"
+      person_id: "91596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father; Man At Center Table; One of Four People"
+      performer: "Robert Roman"
+      person_id: "94751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rabbit; Usher"
+      performer: "Beatrice Salten"
+      person_id: "8881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goat; Max"
+      performer: "Noel Schwartz"
+      person_id: "85106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "It"
+      performer: "Jimmy Sisco"
+      person_id: "55703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lamb; Other Patron; Show Girl"
+      performer: "Jo Ann Tenney"
+      person_id: "55745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doorman; Man; Other Patron"
+      performer: "Mal Throne"
+      person_id: "71734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hostess; Stella; Tawny"
+      performer: "June L Walker"
+      person_id: "61451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of Four People; Other Patron"
+      performer: "Cy Young"
+      person_id: "20168"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "for Dick Van Dyke"
+      performer: "Martin Charnin"
+      person_id: "75230"
+      covers: null
+      start: null
+      end: null
+    - character: "for Nancy Walker"
+      performer: "Dorothy Greener"
+      person_id: "25113"
+      covers: null
+      start: null
+      end: null
+    - character: "for Bert Lahr"
+      performer: "Phil Leeds"
+      person_id: "89594"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -279,6 +479,22 @@ people:
       role: "orchestrator"
       name: "Sid Ramin"
       person_id: "100038"
+    - department: "music"
+      role: "Musical Director"
+      name: "Irving Actman"
+      person_id: "48714"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "John Morris"
+      person_id: "58197"
     - department: "direction"
       role: "director (sketches director)"
       name: "Aaron Ruben"
@@ -295,14 +511,33 @@ people:
       role: "assistant to the choreographer"
       name: "Nina Popova"
       person_id: "84964"
+    - department: "direction"
+      role: "Director"
+      name: "Aaron Ruben"
+      person_id: "498"
     - department: "design"
       role: "costume designer"
+      name: "Sal Anthony"
+      person_id: "97829"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
       name: "Sal Anthony"
       person_id: "97829"
   producers:
     - role: "producer"
       name: "Albert W Selden"
       person_id: "2276"
+    - role: "Producer"
+      name: "Albert Selden"
+      person_id: "2236"
   crew:
     - role: "assistant stage manager"
       name: "Jim Smock"
@@ -313,6 +548,15 @@ people:
     - role: "stage manager"
       name: "Sterling Mace"
       person_id: "101455"
+    - role: "Production Stage Manager"
+      name: "Paul Leaf"
+      person_id: "87777"
+    - role: "Stage Manager"
+      name: "Sterling Mace"
+      person_id: "101455"
+    - role: "Assistant Stage Manager"
+      name: "Jim Smock"
+      person_id: "55560"
   orchestra: []
   replacements: []
 box_office:
@@ -344,12 +588,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -376,6 +618,7 @@ sources:
 | --- | --- |
 | Opened | 1959-11-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-11-14 |
 | Performances | 16 |
 | Intermissions | 1 |
@@ -396,18 +639,42 @@ No pre-Broadway engagement recorded.
 | "I Gotta Have You" Performer | Richard France |
 | "The Girls Against the Boys" Performer | Mace Barrett |
 | "Where Did We Go? Out" Performer | Maureen Bailey |
+| Best Man | Richard France |
+| Bride | Imelda De Martin |
 | Bridesmaid | Margaret Gathright |
 | Bridesmaid | Sandra Devlin |
+| Bridesmaid; Butler; Mother in "Nightflight"; Show Girl | Buzz Halliday |
+| Bridesmaid; Duck; Other Patron; Show Girl | Mona Pivar |
+| Bridesmaid; Girl in "Light Travelin' Man"; Show Girl | Margaret Gathright |
+| Bridesmaid; Girl in "Light Travelin' Man"; Snake; Treasurer | Sandra Devlin |
+| Butler; Observer; One of Four People | Mace Barrett |
 | Counselor | Dick Van+Dyke |
+| Counselor; Groom; He; Jock | Dick Van+Dyke |
+| Counterman; Duck | Ray Pointer |
+| Cynthia; Girl in "Nightflight"; Mother in "Girls and Boys" | Joy Nichols |
+| Doorman; Man; Other Patron | Mal Throne |
 | Duck | Mona Pivar |
+| Essie; She; Wife | Nancy Walker |
 | Father | Bob Roman |
+| Father; Man At Center Table; One of Four People | Robert Roman |
+| Girl in "Light Travelin' Man"; Show Girl; Skunk | Carol Jane Abney |
 | Goat | Noel Schwartz |
+| Goat; Max | Noel Schwartz |
+| Harry; Husband; Monroe Fuller; Passenger | Bert Lahr |
+| Hostess; Stella; Tawny | June L Walker |
+| Husband | Shelley Berman |
+| It | Jimmy Sisco |
+| Lamb; Other Patron; Show Girl | Jo Ann Tenney |
+| Maid of Honor | Maureen Bailey |
+| Male Dancer; Other Patron; Skunk | Roger Le Page |
 | Monroe Fuller | Bert Lahr |
 | Mother | Joy Nichols |
 | One of Four People | Nina Popova |
+| One of Four People; Other Patron | Cy Young |
 | Other Patron | Al Fiorella |
 | Other Patron | Cy Young |
 | Other Patron | Jo Ann Tenney |
+| Other Patron; Wolf | Al Fiorella |
 | Performer | Dorothy Greener |
 | Performer | Imelda De Martin |
 | Performer | Jimmy Sisco |
@@ -417,6 +684,8 @@ No pre-Broadway engagement recorded.
 | Performer | Phil Leeds |
 | Performer | Ray Pointer |
 | Performer | Shelley Berman |
+| Rabbit | Mitchell Nutick |
+| Rabbit; Usher | Beatrice Salten |
 | She | Nancy Walker |
 | Show Girl | Ellen Graff |
 | Skunk | Roger Le Page |
@@ -427,12 +696,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| for Bert Lahr | Phil Leeds | Understudy/Swing |
+| for Dick Van Dyke | Martin Charnin | Understudy/Swing |
+| for Nancy Walker | Dorothy Greener | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Dance Music Arrangements | John Morris |
+| Musical Director | Irving Actman |
+| Orchestrations | Robert Ginzler, Sid Ramin |
 | composer | Richard Lewine |
 | composer (additional music) | Albert Hague |
 | composer (additional) | Albert Hague |
@@ -445,6 +725,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Aaron Ruben |
 | assistant to the choreographer | Nina Popova |
 | assistant to the director | Ashley Feinstein |
 | choreographer | Boris Runanin |
@@ -454,12 +735,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sal Anthony |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Sal Anthony |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Abe Cohen |
+| General Manager | Walter Fried |
+| General Press Representative | Arthur Cantor |
+| Press Representative | Tony Geiss |
+| Producer | Albert Selden |
 | company manager | Abe Cohen |
 | general manager | Walter Fried |
 | general press representative | Arthur Cantor |
@@ -470,6 +759,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jim Smock |
+| Production Stage Manager | Paul Leaf |
+| Stage Manager | Sterling Mace |
 | assistant stage manager | Jim Smock |
 | production stage manager | Paul Leaf |
 | stage manager | Sterling Mace |
@@ -482,6 +774,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional music | Albert Hague |
+| Dances and Musical Numbers Staged | Boris Runanin |
+| Lyrics | Arnold B Horwitt |
+| Music | Richard Lewine |
+| Music Contractor | Meyer Davis |
+| Music Copyist Supervisor | Bert Clayton Williams |
+| Sketches by | Arnold B Horwitt |
 | music contractor | Meyer Davis |
 | music copyist supervisor | Bert Clayton Williams |
 | settings/lighting | Ralph Alswang |
@@ -505,7 +804,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -513,7 +811,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

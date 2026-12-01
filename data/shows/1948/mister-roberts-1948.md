@@ -240,6 +240,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lieutenant (JG) Roberts"
+      performer: "Henry Fonda"
+      person_id: "46122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Blyden"
+      person_id: "64651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alvy Moore"
+      person_id: "pbp-alvymoore"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joseph Bernard"
+      person_id: "59422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John"
+      person_id: "pbp-john"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gerhart"
+      performer: "Fred Barton"
+      person_id: "pbp-fredbarton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sanders"
+      person_id: "pbp-sanders"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -248,12 +297,27 @@ people:
       role: "director"
       name: "Joshua Logan"
       person_id: "60363"
+    - department: "direction"
+      role: "Director"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
+      name: "Leland Hayward"
+      person_id: "65886"
+    - role: "Producer"
       name: "Leland Hayward"
       person_id: "65886"
   crew:
@@ -266,8 +330,56 @@ people:
     - role: "production stage manager"
       name: "William Hammerstein"
       person_id: "110796"
+    - role: "Production Stage Manager"
+      name: "William Hammerstein"
+      person_id: "110796"
+    - role: "Stage Manager"
+      name: "Elbert Gruver"
+      person_id: "28950"
+    - role: "Assistant Stage Manager"
+      name: "Len Smith Jr."
+      person_id: "65934"
+    - role: "Stage Manager"
+      name: "Ruth Mitchell"
+      person_id: "97326"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Don Fellows"
+      person_id: "23958"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Bart Burns"
+      person_id: "8612"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jan Merlin"
+      person_id: "pbp-janmerlin"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Mickey Schiller"
+      person_id: "pbp-mickeyschiller"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Philip Schuyler"
+      person_id: "pbp-philipschuyler"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Tiger Andrews"
+      person_id: "104896"
+      character: "Schlemmer"
+    - role: "Replacement Performer"
+      name: "Larry Blyden"
+      person_id: "64651"
+      character: "Shore Patrol Officer"
+    - role: "Replacement Performer"
+      name: "Rufus Smith"
+      person_id: "96853"
+      character: "Shore Patrol Officer"
+    - role: "Replacement Performer"
+      name: "Eli Wallach"
+      person_id: "29303"
+      character: "Stefanowski"
 box_office:
   source: null
   first_week: null
@@ -414,6 +526,7 @@ Mister Roberts is a 1948 play based on the 1946 Thomas Heggen novel of the same 
 | --- | --- |
 | Opened | 1948-02-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-01-06 |
 | Performances | 1,157 |
 | Intermissions | 0 |
@@ -440,13 +553,18 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jack Pierce |
 | Ensemble | Joe Bernard |
 | Ensemble | "Red" John Kullers |
+| Ensemble | Joseph Bernard |
 | Ensemble | Len Smith Jr. |
 | Ensemble | Mikel Kane |
 | Ensemble | "Sandy" Sanders Turner |
+| Ensemble | John |
+| Ensemble | Sanders |
 | Ensign Pulver | David Wayne |
 | Gerhart | "ii" Fred Barton |
+| Gerhart | Fred Barton |
 | Insigna | Harvey Lembeck |
 | Lieutenant (jg) Roberts | Henry Fonda |
+| Lieutenant (JG) Roberts | Henry Fonda |
 | Lieutenant Ann Girard | Jocelyn Brando |
 | Lindstrom | Karl Lukas |
 | Mannion | Ralph Meeker |
@@ -458,6 +576,8 @@ No pre-Broadway engagement recorded.
 | Shore Patrolman | John Jordan |
 | Stefanowski | Steven Hill |
 | The Captain | William Harrigan |
+| Unnamed role | Larry Blyden |
+| Unnamed role | Alvy Moore |
 | Wiley | Robert Baines |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -465,6 +585,20 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Don Fellows | Replacement Performer |
+| Ensemble | Bart Burns | Replacement Performer |
+| Ensemble | Jan Merlin | Replacement Performer |
+| Ensemble | Mickey Schiller | Replacement Performer |
+| Ensemble | Philip Schuyler | Replacement Performer |
+| Schlemmer | Tiger Andrews | Replacement Performer |
+| Shore Patrol Officer | Larry Blyden | Replacement Performer |
+| Shore Patrol Officer | Rufus Smith | Replacement Performer |
+| Stefanowski | Eli Wallach | Replacement Performer |
 
 ## Music
 
@@ -474,18 +608,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joshua Logan |
 | director | Joshua Logan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Casting | Maynard Morris |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein, June Greenwall, Leo Freedman |
+| Producer | Leland Hayward |
 | advertising | Fred Golden |
 | casting | Maynard Morris |
 | general manager | Herman Bernstein |
@@ -496,6 +638,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Len Smith Jr. |
+| Production Stage Manager | William Hammerstein |
+| Stage Manager | Elbert Gruver, Ruth Mitchell |
 | assistant stage manager | Len Smith Jr. |
 | production stage manager | William Hammerstein |
 | stage manager | Elbert Gruver |
@@ -508,6 +653,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On The Novel | Thomas Heggen |
+| Photographer | John Swope |
+| Writer | Joshua Logan, Thomas Heggen |
 | playwright | Joshua Logan |
 | production photographer | John Swope |
 | theatre owner / operator | Vinton Freedley |

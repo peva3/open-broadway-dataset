@@ -171,6 +171,10 @@ people:
       role: "director"
       name: "Alan Anderson"
       person_id: "1747"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Anderson"
+      person_id: "1747"
     - department: "design"
       role: "costume designer"
       name: "Bernard Rudofsky"
@@ -183,10 +187,29 @@ people:
       role: "make-up designer"
       name: "William H Zauder"
       person_id: "110783"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bernard Rudofsky"
+      person_id: "9679"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "William H Zauder"
+      person_id: "110783"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "stage manager"
       name: "John Armstrong"
@@ -194,6 +217,12 @@ people:
     - role: "production stage manager"
       name: "Scott Jackson"
       person_id: "98998"
+    - role: "Production Stage Manager"
+      name: "Scott Jackson"
+      person_id: "98998"
+    - role: "Stage Manager"
+      name: "John Armstrong"
+      person_id: "56787"
   orchestra: []
   replacements: []
 box_office:
@@ -257,6 +286,7 @@ sources:
 | --- | --- |
 | Opened | 1951-10-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-11-24 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -298,6 +328,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -306,12 +340,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Anderson |
 | director | Alan Anderson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bernard Rudofsky |
+| Lighting Design | Boris Aronson |
+| Make-Up Design | William H Zauder |
+| Scenic Design | Boris Aronson |
 | costume designer | Bernard Rudofsky |
 | lighting designer | Boris Aronson |
 | make-up designer | William H Zauder |
@@ -320,6 +359,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ben Rosenberg |
+| General Manager | Victor Samrock |
+| Press Representative | Peggy Phillips, William Fields |
+| Producer | The Playwrights' Company |
 | company manager | Ben Rosenberg |
 | general manager | Victor Samrock |
 | press representative | Peggy Phillips |
@@ -329,6 +372,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Scott Jackson |
+| Stage Manager | John Armstrong |
 | production stage manager | Scott Jackson |
 | stage manager | John Armstrong |
 
@@ -340,6 +385,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Aronson | Lisa Jalowetz |
+| Writer | Maxwell Anderson |
 | assistant to mr. aronson | Lisa Jalowetz |
 | playwright | Maxwell Anderson |
 | production assistant | Malcolm Wells |

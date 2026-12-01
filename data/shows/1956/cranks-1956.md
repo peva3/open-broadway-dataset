@@ -74,20 +74,45 @@ people:
       role: "lyricist"
       name: "John Cranko"
       person_id: "57181"
+    - department: "music"
+      role: "Musical Director"
+      name: "Anthony Bowles"
+      person_id: "6131"
     - department: "direction"
       role: "director"
+      name: "John Cranko"
+      person_id: "57181"
+    - department: "direction"
+      role: "Director"
       name: "John Cranko"
       person_id: "57181"
     - department: "design"
       role: "lighting designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Piper"
+      person_id: "58351"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "John Krimsky"
       person_id: "57909"
+    - role: "Producer"
+      name: "Richard Carlton"
+      person_id: "pbp-richardcarlton"
+    - role: "Producer"
+      name: "John Krimsky"
+      person_id: "57909"
   crew:
     - role: "stage manager"
+      name: "Jack Woods"
+      person_id: "50765"
+    - role: "Stage Manager"
       name: "Jack Woods"
       person_id: "50765"
   orchestra:
@@ -106,6 +131,34 @@ people:
     - instrument: "harpsichord"
       performer: "Phil Ingalls"
       person_id: "89583"
+      chair: null
+    - instrument: "Piano and harpsichord"
+      performer: "Anthony Bowles"
+      person_id: "6131"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bill Feinbloom"
+      person_id: "11122"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "J Morton"
+      person_id: "49649"
+      chair: null
+    - instrument: "Harp"
+      performer: "Asunta Dell'Aquila"
+      person_id: "7523"
+      chair: null
+    - instrument: "Harp"
+      performer: "Eugene Bianco"
+      person_id: "32314"
+      chair: null
+    - instrument: "Piano"
+      performer: "Irving Schlein"
+      person_id: "48800"
+      chair: null
+    - instrument: "Piano and Harpsichord"
+      performer: "Philip Ingalls"
+      person_id: "pbp-philipingalls"
       chair: null
   replacements: []
 box_office:
@@ -168,6 +221,7 @@ sources:
 | --- | --- |
 | Opened | 1956-11-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-12-28 |
 | Performances | 40 |
 | Intermissions | 1 |
@@ -194,10 +248,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Anthony Bowles |
 | composer | John Addison |
 | lyricist | John Cranko |
 | musical director | Anthony Bowles |
@@ -206,18 +265,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Cranko |
 | director | John Cranko |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Paul Morrison |
+| Scenic Design | John Piper |
 | lighting designer | Paul Morrison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joseph Cohne |
+| General Manager | Richard Horner |
+| Press Representative | Lila Glaser King, Martin Shwartz, Michel Mok, Richard Maney |
+| Producer | John Krimsky, Richard Carlton |
 | press representative | Michel Mok |
 | producer | John Krimsky |
 
@@ -225,12 +291,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Jack Woods |
 | stage manager | Jack Woods |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | Bill Feinbloom |
+| Clarinet | J Morton |
+| Harp | Asunta Dell'Aquila, Eugene Bianco |
+| Piano | Irving Schlein |
+| Piano and Harpsichord | Philip Ingalls |
+| Piano and harpsichord | Anthony Bowles |
 | bass | Bill Feinbloom |
 | clarinet | J Morton |
 | harp | Asunta Dell'Aquila |
@@ -240,6 +313,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | John Cranko |
+| Lyrics | John Cranko |
+| Music | John Addison |
 | musician | Irving Schlein |
 
 ## Box Office

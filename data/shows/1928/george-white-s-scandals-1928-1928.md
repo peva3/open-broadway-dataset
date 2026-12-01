@@ -7,26 +7,26 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-07-02"
-  closing: null
+  closing: "1929-01-19"
 counts:
   previews: null
   performances: 240
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Apollo Theatre"
+      city: "New York"
+      start: "1928-07-02"
+      end: "1929-01-19"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Apollo Theatre"
-        city: "London"
-        start: "1928-07-02"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -597,6 +597,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Bernice &amp; Emily"
+      person_id: "pbp-berniceampemily"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Oneal"
+      person_id: "111270"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -609,16 +623,51 @@ people:
       role: "musical director"
       name: "William Daly"
       person_id: "110464"
+    - department: "music"
+      role: "Musical Director"
+      name: "William Daly"
+      person_id: "110464"
     - department: "direction"
       role: "art director"
       name: "Gustave Weidhaus"
       person_id: "42286"
+    - department: "direction"
+      role: "Staging"
+      name: "George White"
+      person_id: "39604"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "George White"
+      person_id: "39604"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Russell Markert"
+      person_id: "96977"
+    - department: "direction"
+      role: "Art Director"
+      name: "Gustave Weidhaus"
+      person_id: "42286"
+    - department: "direction"
+      role: "Assistant Art Director"
+      name: "William Oden Waller"
+      person_id: "111263"
     - department: "design"
       role: "costume designer"
       name: "Charles Le Maire"
       person_id: "16630"
+    - department: "design"
+      role: "Costume Design"
+      name: "Erté"
+      person_id: "pbp-erte"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
+      name: "George White"
+      person_id: "39604"
+    - role: "Producer"
       name: "George White"
       person_id: "39604"
   crew: []
@@ -653,13 +702,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -668,7 +714,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -686,7 +731,7 @@ sources:
 
 # George White's Scandals [1928]
 
-*Original revue · opened 02 July 1928 at the Apollo Theatre, London*
+*Original revue · opened 02 July 1928 at the Apollo Theatre, New York*
 
 ## Summary
 
@@ -699,20 +744,17 @@ Several dozen of George Gershwin's songs first appeared in the 1920–24 edition
 | --- | --- |
 | Opened | 1928-07-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-01-19 |
 | Performances | 240 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Apollo Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Apollo Theatre | London | 1928-07-02 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -723,6 +765,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Violet Carson |
 | Performer | William Blanche |
 | Performer | William O'Neal |
+| Performer | William Oneal |
 | Performer | Willie Howard |
 | Performer | Wynne Lark |
 | Performer | Boots Mallory |
@@ -799,6 +842,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Bernice  Emily |
 | Performer | Sally Parsons |
 | Performer | Selma Freeman |
+| Performer | Bernice &amp; Emily |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -806,10 +850,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | William Daly |
 | lyricist | B G DeSylva |
 | musical director | William Daly |
 
@@ -817,18 +866,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Art Director | Gustave Weidhaus |
+| Assistant Art Director | William Oden Waller |
+| Musical Staging | George White, Russell Markert |
+| Staging | George White |
 | art director | Gustave Weidhaus |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire, Erté |
 | costume designer | Charles Le Maire |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | George White |
 | producer | George White |
 
 ## Stage Crew
@@ -841,7 +896,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | George White, William K Wells |
+| Featured Song Lyrics | Ballard MacDonald, Dave Dreyer, Edward G. Nelson, Harry Pease, Joseph Young, Lou Davis, Richard A Whiting, Samuel M. Lewis |
+| Featured Songs | Abel Baer, Ballard MacDonald, Dave Dreyer, J Fred Coots, Neil Moret, Ted Fiorito |
+| Lyrics | Buddy DeSylva, Lew Brown |
+| Music | Ray Henderson |
 
 ## Box Office
 
@@ -861,9 +922,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -872,9 +931,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

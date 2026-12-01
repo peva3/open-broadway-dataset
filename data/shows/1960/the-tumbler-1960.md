@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1960-02-24"
       end: "1960-02-27"
@@ -73,12 +73,24 @@ people:
       role: "director"
       name: "Laurence Olivier"
       person_id: "65137"
+    - department: "direction"
+      role: "Director"
+      name: "Laurence Olivier"
+      person_id: "65137"
     - department: "design"
       role: "scenic designer"
       name: "Roger K Furse"
       person_id: "95403"
     - department: "design"
       role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Roger K Furse"
+      person_id: "95403"
+    - department: "design"
+      role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
   producers:
@@ -91,6 +103,15 @@ people:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Associate Producer"
+      name: "Don Herbert"
+      person_id: "23989"
   crew:
     - role: "stage manager"
       name: "Arthur Marlowe"
@@ -98,6 +119,12 @@ people:
     - role: "production stage manager"
       name: "William Chambers"
       person_id: "110378"
+    - role: "Production Stage Manager"
+      name: "William Chambers"
+      person_id: "110378"
+    - role: "Stage Manager"
+      name: "Arthur Marlowe"
+      person_id: "7171"
   orchestra: []
   replacements: []
 box_office:
@@ -153,7 +180,7 @@ sources:
 
 # The Tumbler
 
-*Original play · opened 24 February 1960 at the Hayes Theatre, New York*
+*Original play · opened 24 February 1960 at the Helen Hayes Theatre, New York*
 
 ## Run
 
@@ -161,11 +188,12 @@ sources:
 | --- | --- |
 | Opened | 1960-02-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-02-27 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -188,6 +216,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -196,12 +228,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Laurence Olivier |
 | director | Laurence Olivier |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Roger K Furse |
 | lighting designer | Tharon Musser |
 | scenic designer | Roger K Furse |
 
@@ -209,6 +244,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Don Herbert |
+| Press Representative | Ben Washer, Frank Goodman |
+| Producer | Alfred De Liagre, Jr., Roger L Stevens |
 | associate producer | Don Herbert |
 | press representative | Ben Washer |
 | producer | Roger L Stevens |
@@ -218,6 +256,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Chambers |
+| Stage Manager | Arthur Marlowe |
 | production stage manager | William Chambers |
 | stage manager | Arthur Marlowe |
 
@@ -229,6 +269,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association with | Laurence Olivier |
+| Writer | Benn W Levy |
 | playwright | Benn W Levy |
 
 ## Box Office

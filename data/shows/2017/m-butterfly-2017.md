@@ -13,13 +13,13 @@ dates:
   opening: "2017-10-26"
   closing: "2017-12-17"
 counts:
-  previews: null
-  performances: 0
+  previews: 19
+  performances: 61
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2017-10-26"
       end: "2017-12-17"
@@ -156,7 +156,105 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Pinkerton; Marc"
+      performer: "Murray Bartlett"
+      person_id: "83018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sharpless; Toulon; Judge"
+      performer: "Michael Countryman"
+      person_id: "78549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pinup Girl; Renee"
+      performer: "Clea Alsip"
+      person_id: "18941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comrade Chin"
+      performer: "Celeste Den"
+      person_id: "15702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jess Fry"
+      person_id: "55076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jason Garcia Ignacio"
+      person_id: "pbp-jasongarciaignacio"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Kristen Faith Oei"
+      person_id: "64133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Scott Weber"
+      person_id: "99081"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Emmanuel Brown"
+      person_id: "30931"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Erica Wong"
+      person_id: "31314"
+      covers: null
+      start: null
+      end: null
+    - character: "Rene Gallimard; Marc; Pinkerton"
+      performer: "Thomas Michael Hammond"
+      person_id: "104656"
+      covers: null
+      start: null
+      end: null
+    - character: "Song Liling"
+      performer: "Jake Manabat"
+      person_id: "51098"
+      covers: null
+      start: null
+      end: null
+    - character: "Sharpless; Toulon; Judge"
+      performer: "John Leonard Thompson"
+      person_id: "57974"
+      covers: null
+      start: null
+      end: null
+    - character: "Comrade Chin"
+      performer: "Kristen Faith Oei"
+      person_id: "64133"
+      covers: null
+      start: null
+      end: null
+    - character: "Agnes; Pinup Girl; Renee"
+      performer: "Erica Sweany"
+      person_id: "31311"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -168,6 +266,18 @@ people:
       role: "choreographer"
       name: "Ma Cong"
       person_id: "70903"
+    - department: "direction"
+      role: "Director"
+      name: "Julie Taymor"
+      person_id: "61244"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ma Cong"
+      person_id: "70903"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Rory McGregor"
+      person_id: "pbp-rorymcgregor"
     - department: "design"
       role: "costume designer"
       name: "Constance Hoffman"
@@ -192,6 +302,62 @@ people:
       role: "sound designer"
       name: "Will Pickens"
       person_id: "110030"
+    - department: "design"
+      role: "Electronic Music Designer"
+      name: "Richard Martinez"
+      person_id: "pbp-richardmartinez"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Steinberg"
+      person_id: "88021"
+    - department: "design"
+      role: "Costume Design"
+      name: "Constance Hoffman"
+      person_id: "19564"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Will Pickens"
+      person_id: "110030"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Dave Bova"
+      person_id: "21389"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Judy Chin"
+      person_id: "60770"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Blake Palmer"
+      person_id: "pbp-blakepalmer"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sara Jean Tosetti"
+      person_id: "98633"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Clive Owen Hair Design"
+      name: "Suzy Mazzarese-Allison"
+      person_id: "pbp-suzymazzareseallison"
+    - department: "design"
+      role: "Assistant Hair/Wig Designer"
+      name: "Bekah Carey"
+      person_id: "pbp-bekahcarey"
+    - department: "design"
+      role: "Associate Make-up Designer"
+      name: "Angela Johnson"
+      person_id: "4961"
   producers:
     - role: "associate producer"
       name: "Cecilia Herbert"
@@ -202,8 +368,51 @@ people:
     - role: "producer"
       name: "Steve Traxler"
       person_id: "101604"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Producer"
+      name: "Steve Traxler"
+      person_id: "101604"
+    - role: "Producer"
+      name: "Kenneth Teaton"
+      person_id: "63456"
+    - role: "Producer"
+      name: "Benjamin Feldman"
+      person_id: "pbp-benjaminfeldman"
+    - role: "Producer"
+      name: "Doug Morris"
+      person_id: "25600"
+    - role: "Producer"
+      name: "Sue Gilad &amp; Larry Rogowsky"
+      person_id: "pbp-suegiladamplarryrogowsky"
+    - role: "Producer"
+      name: "Jim Kierstead"
+      person_id: "pbp-jimkierstead"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Spencer B. Ross"
+      person_id: "pbp-spencerbross"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Associate Producer"
+      name: "Cecilia Herbert"
+      person_id: "15667"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Robert Bennett"
+      person_id: "93759"
+    - role: "Assistant Stage Manager"
+      name: "Jereme Kyle Lewis"
+      person_id: "pbp-jeremekylelewis"
+  orchestra:
+    - instrument: "Percussionist and Accordionist"
+      performer: "Jianpeng Feng"
+      person_id: "pbp-jianpengfeng"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -288,12 +497,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -317,7 +522,7 @@ sources:
 
 # M. Butterfly
 
-*Revival play · opened 26 October 2017 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 26 October 2017 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -329,11 +534,12 @@ M. Butterfly is a play by David Henry Hwang. The story is inspired by the opera 
 | --- | --- |
 | Opened | 2017-10-26 |
 | Previewed from | 2017-10-07 |
+| Previews | 19 |
 | Closed | 2017-12-17 |
-| Performances | unknown |
+| Performances | 61 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -345,6 +551,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Agnes | Enid Graham |
+| Comrade Chin | Celeste Den |
+| Dancer | Jess Fry |
+| Dancer | Kristen Faith Oei |
+| Dancer | Scott Weber |
+| Dancer | Jason Garcia Ignacio |
 | Ensemble | Celeste Den |
 | Ensemble | Jason Ignacio |
 | Ensemble | Jess Fry |
@@ -359,15 +570,30 @@ No pre-Broadway engagement recorded.
 | Performer | Erica Wong |
 | Performer | Jake Manabat |
 | Performer | John Leonard Thompson |
+| Pinkerton; Marc | Murray Bartlett |
+| Pinup Girl; Renee | Clea Alsip |
 | Rene Gallimard | Clive Owen |
 | Renee | Clea Alsip |
+| Sharpless; Toulon; Judge | Michael Countryman |
 | Song Liling | Jin Ha |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes; Pinup Girl; Renee | Erica Sweany | Understudy/Swing |
+| Comrade Chin | Kristen Faith Oei | Understudy/Swing |
+| Rene Gallimard; Marc; Pinkerton | Thomas Michael Hammond | Understudy/Swing |
+| Sharpless; Toulon; Judge | John Leonard Thompson | Understudy/Swing |
+| Song Liling | Jake Manabat | Understudy/Swing |
+| Swing | Emmanuel Brown | Understudy/Swing |
+| Swing | Erica Wong | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -377,6 +603,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Rory McGregor |
+| Choreographer | Ma Cong |
+| Director | Julie Taymor |
 | choreographer | Ma Cong |
 | director | Julie Taymor |
 
@@ -384,6 +613,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Hair/Wig Designer | Bekah Carey |
+| Assistant Scenic Designer | Blake Palmer |
+| Associate Costume Designer | Sara Jean Tosetti |
+| Associate Lighting Designer | Vivien Leone |
+| Associate Make-up Designer | Angela Johnson |
+| Associate Sound Designer | Alex Neumann |
+| Clive Owen Hair Design | Suzy Mazzarese-Allison |
+| Costume Design | Constance Hoffman |
+| Electronic Music Designer | Richard Martinez |
+| Hair & Wig Design | Dave Bova |
+| Lighting Design | Donald Holder |
+| Make-up Design | Judy Chin |
+| Scenic Design | Paul Steinberg |
+| Sound Design | Will Pickens |
 | costume designer | Constance Hoffman |
 | lighting designer | Donald Holder |
 | makeup designer | Judy Chin |
@@ -395,6 +638,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Andrew Lieberman |
+| Associate Producer | Cecilia Herbert |
+| Casting | Adam Caldwell, Karyn Casl, Telsey + Company, William Cantler |
+| Company Manager | Bruce Klinger |
+| Digital Marketing | Situation Interactive |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Lauren Murphy, Matt Polk, Tom D'Ambrosio |
+| Producer | Benjamin Feldman, Doug Morris, Hunter Arnold, JAM Theatricals, Jim Kierstead, Kenneth Teaton, Nelle Nugent, Spencer B. Ross, Steve Traxler, Sue Gilad &amp; Larry Rogowsky |
 | associate producer | Cecilia Herbert |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
@@ -403,16 +656,35 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Jereme Kyle Lewis |
+| Production Stage Manager | Robert Bennett |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Percussionist and Accordionist | Jianpeng Feng |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Consultant | Chinese Theatre Works, Oskar Eustis |
+| Cultural Advisor | Joanna C. Lee, Ken Smith |
+| Dance Captain | Erica Wong |
+| Dialect Coach | Kate Wilson |
+| Dramaturg | Julie Taymor |
+| Fight Captain | Emmanuel Brown |
+| Fitness & Nutrition Coach | Joe Rosko |
+| Masks & Puppets | Stephen Kaplan |
+| Original Music and Soundscapes Composed by | Elliot Goldenthal |
+| Peking Opera Trainer & Consultant | Kuang-Yu Fong |
+| Playwright | David Henry Hwang |
+| Produced in association with | Alix Ritchie, Jeffrey Sosnick, Kades-Reese, Storyboard Entertainment |
+| Production Photographer | Matthew Murphy |
+| Technical Supervision | Hudson Theatrical Associates |
 | original music | Elliot Goldenthal |
 | playwright | David Henry Hwang |
 
@@ -449,14 +721,9 @@ In act three, Song reveals himself to the audience as a man, without makeup and 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

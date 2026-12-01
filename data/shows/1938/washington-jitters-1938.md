@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1938-04-11"
   opening: "1938-05-02"
-  closing: null
+  closing: "1938-05-21"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1938-05-02"
-      end: null
+      end: "1938-05-21"
       note: null
   pre_broadway:
     flagged: false
@@ -198,6 +198,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jenny Bronson; Tourist"
+      performer: "Dorothy Brackett"
+      person_id: "24894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hostess; Secretary"
+      performer: "Norma Chambers"
+      person_id: "85275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry; Photographer"
+      performer: "Kendall Clark"
+      person_id: "63257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Senator; Guide; Jed; McGinty"
+      performer: "David Clarke"
+      person_id: "21619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Senator; A Sign-Painter"
+      performer: "Edwin Cooper"
+      person_id: "28460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk; Senator Ransom"
+      performer: "John O'Shaughnessy"
+      person_id: "58264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter; Waiter at Carleton"
+      performer: "Douglas Parkhurst"
+      person_id: "25725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harvey Upp"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manager; Radio Announcer"
+      performer: "Erik Walz"
+      person_id: "31352"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,8 +269,20 @@ people:
       role: "director (staging)"
       name: "Worthington Miner"
       person_id: "112130"
+    - department: "direction"
+      role: "Staging"
+      name: "Walter Hart"
+      person_id: "109097"
+    - department: "direction"
+      role: "Staging"
+      name: "Worthington Miner"
+      person_id: "112130"
     - department: "design"
       role: "scenic designer"
+      name: "Lawrence L Goldwasser"
+      person_id: "65335"
+    - department: "design"
+      role: "Scenic Design"
       name: "Lawrence L Goldwasser"
       person_id: "65335"
   producers:
@@ -217,6 +292,9 @@ people:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -253,8 +331,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -282,13 +359,14 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1938-05-02 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1938-04-11 |
+| Previews | unknown |
+| Closed | 1938-05-21 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -298,7 +376,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Senator; A Sign-Painter | Edwin Cooper |
+| 2nd Senator; Guide; Jed; McGinty | David Clarke |
 | A Sign-Painter | Edwin Cooper |
+| Clerk; Senator Ransom | John O'Shaughnessy |
 | Congressman Fusser | Bertram Thorn |
 | Coward | George Taylor |
 | Eula Keefer | Helen Shields |
@@ -306,9 +387,14 @@ No pre-Broadway engagement recorded.
 | Footman | John Huntington |
 | Hamilton Dill | Forrest Orr |
 | Harvey Upp | Anthony Ross |
+| Harvey Upp | Anthony Ross |
 | Henry Hogg | Fred Stewart |
 | Hostess | Norma Chambers |
+| Hostess; Secretary | Norma Chambers |
+| Jenny Bronson; Tourist | Dorothy Brackett |
 | Jerry | Kendall Clark |
+| Jerry; Photographer | Kendall Clark |
+| Manager; Radio Announcer | Erik Walz |
 | McGinty | David Clarke |
 | Mehafferty | Harry Shannon |
 | Miss Preston | Rose Keane |
@@ -322,12 +408,17 @@ No pre-Broadway engagement recorded.
 | Senator Ransom | John O'Shaughnessy |
 | Tourist | Dorothy Brackett |
 | Waiter | Douglas Parkhurst |
+| Waiter; Waiter at Carleton | Douglas Parkhurst |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -337,18 +428,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Walter Hart, Worthington Miner |
 | director (staging) | Worthington Miner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lawrence L Goldwasser |
 | scenic designer | Lawrence L Goldwasser |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -364,6 +458,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From a Novel by | Dalton Trumbo |
+| Produced in Association with | The Actors Repertory Company |
+| Writer | John Boruff, Walter Hart |
 | playwright | Walter Hart |
 
 ## Box Office
@@ -384,8 +481,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

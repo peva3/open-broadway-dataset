@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-07-14"
   opening: "1998-07-28"
   closing: "1998-08-23"
 counts:
-  previews: null
+  previews: 13
   performances: 28
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1998-07-28"
       end: "1998-08-23"
@@ -58,7 +58,27 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Vocalist"
+      performer: "Lee Roy Reams"
+      person_id: "65718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocalist"
+      performer: "Florence Lacey"
+      person_id: "34118"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby"
+      performer: "Alix Korey"
+      person_id: "3629"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -66,6 +86,14 @@ people:
       role: "composer/lyricist"
       name: "Jerry Herman"
       person_id: "54944"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Roy Reams"
+      person_id: "65718"
+    - department: "direction"
+      role: "The Coconut Grove Playhouse Producing Artistic Director"
+      name: "Arnold Mittelman"
+      person_id: "pbp-arnoldmittelman"
     - department: "design"
       role: "associate lighting designer"
       name: "John McKernon"
@@ -82,6 +110,18 @@ people:
       role: "sound designer"
       name: "Peter J Fitzgerald"
       person_id: "89241"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John McKernon"
+      person_id: "58124"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -95,11 +135,26 @@ people:
     - role: "producer (in association with)"
       name: "Magicworks Entertainment"
       person_id: "71663"
+    - role: "Producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "Producer"
+      name: "Jon Wilner"
+      person_id: "59077"
+    - role: "Original Producer"
+      name: "The Coconut Grove Playhouse"
+      person_id: "pbp-thecoconutgroveplayhouse"
   crew:
     - role: "production stage manager"
       name: "Jim Semmelman"
       person_id: "55554"
     - role: "stage manager"
+      name: "Marci Glotzer"
+      person_id: "72140"
+    - role: "Production Stage Manager"
+      name: "Jim Semmelman"
+      person_id: "55554"
+    - role: "Stage Manager"
       name: "Marci Glotzer"
       person_id: "72140"
   orchestra:
@@ -108,6 +163,14 @@ people:
       person_id: "53063"
       chair: null
     - instrument: "piano"
+      performer: "Jerry Herman"
+      person_id: "54944"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jered Egan"
+      person_id: "pbp-jeredegan"
+      chair: null
+    - instrument: "Piano"
       performer: "Jerry Herman"
       person_id: "54944"
       chair: null
@@ -170,11 +233,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -199,7 +259,7 @@ sources:
 
 # An Evening with Jerry Herman
 
-*Original revue · opened 28 July 1998 at the Booth Theatre (Broadway), New York*
+*Original revue · opened 28 July 1998 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -210,12 +270,13 @@ An Evening with Jerry Herman is a musical revue of Jerry Herman's work and consi
 | Field | Value |
 | --- | --- |
 | Opened | 1998-07-28 |
-| Previewed from | — |
+| Previewed from | 1998-07-14 |
+| Previews | 13 |
 | Closed | 1998-08-23 |
 | Performances | 28 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -230,12 +291,20 @@ No pre-Broadway engagement recorded.
 | Performer | Alix Korey |
 | Performer | Jerry Herman |
 | Performer | Lee Roy Reams |
+| Vocalist | Florence Lacey |
+| Vocalist | Lee Roy Reams |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | Alix Korey | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -245,12 +314,18 @@ No understudies, standbys or swings recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Lee Roy Reams |
+| The Coconut Grove Playhouse Producing Artistic Director | Arnold Mittelman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | John McKernon |
+| Lighting Design | Ken Billington |
+| Sound Design | Peter Fitzgerald |
 | associate lighting designer | John McKernon |
 | lighting designer | Ken Billington |
 | scenic designer | Kenneth Foy |
@@ -260,6 +335,13 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Company Manager | Rick Shulman |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Peter Cromarty |
+| Original Producer | The Coconut Grove Playhouse |
+| Press Representative | Alice C. Herrick, Dan Swartz, Peter Cromarty |
+| Producer | Jon Wilner, Manny Kladitis |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Rick Shulman |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -272,6 +354,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jim Semmelman |
+| Stage Manager | Marci Glotzer |
 | production stage manager | Jim Semmelman |
 | stage manager | Marci Glotzer |
 
@@ -279,6 +363,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Jered Egan |
+| Piano | Jerry Herman |
 | bass | Jared Egan |
 | piano | Jerry Herman |
 
@@ -286,6 +372,13 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Jerry Herman |
+| Music | Jerry Herman |
+| Musical Coordinator | William Meade |
+| Photographer | Carol Rosegg |
+| Produced in Association with | Magicworks Entertainment, PACE Theatrical Group, Inc. |
+| Set Design | Kenneth Foy |
+| Technical Supervisor | Arthur P Siccardi |
 | musical coordinator | William Meade |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -321,14 +414,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

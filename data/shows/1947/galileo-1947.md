@@ -268,6 +268,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Monk; Senator I"
+      performer: "Capt. Sidney Bassler"
+      person_id: "pbp-captsidneybassler"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Scholar; Senator II"
+      performer: "Frank Campanella"
+      person_id: "35276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrea; Singer"
+      performer: "Michael Citro"
+      person_id: "78538"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -288,12 +309,37 @@ people:
       role: "choreographer"
       name: "Lotte Goslar"
       person_id: "68806"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Losey"
+      person_id: "59780"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lotte Goslar"
+      person_id: "68806"
     - department: "design"
       role: "scenic designer"
       name: "Robert Davison"
       person_id: "93965"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Davison"
+      person_id: "93965"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Davison"
+      person_id: "93965"
   producers:
     - role: "producer"
+      name: "T Edward Hambleton"
+      person_id: "102772"
+    - role: "Producer"
+      name: "The Experimental Theatre, Inc."
+      person_id: "pbp-theexperimentaltheatreinc"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
       name: "T Edward Hambleton"
       person_id: "102772"
   crew: []
@@ -361,6 +407,7 @@ sources:
 | --- | --- |
 | Opened | 1947-12-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-12-14 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -378,8 +425,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Monk | Sidney Bassler |
 | A Monk | Leonard Bell |
+| A Monk; Senator I | Capt. Sidney Bassler |
 | A Scholar | Frank Campanella |
+| A Scholar; Senator II | Frank Campanella |
 | Andrea | Nehemiah Persoff |
+| Andrea; Singer | Michael Citro |
 | Ballade Singer | Harris Brown |
 | Ballade Singer's Daughter | Iris Mann |
 | Ballade Singer's Wife | Elizabeth Moore |
@@ -417,6 +467,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -428,6 +482,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Lotte Goslar |
+| Director | Joseph Losey |
 | choreographer | Lotte Goslar |
 | director | Joseph Losey |
 
@@ -435,12 +491,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Davison |
+| Scenic Design | Robert Davison |
 | scenic designer | Robert Davison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | T Edward Hambleton, The American National Theatre and Academy, The Experimental Theatre, Inc. |
 | producer | T Edward Hambleton |
 
 ## Stage Crew
@@ -455,6 +514,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Albert Brush |
+| Music | Hanns Eisler |
+| Translation | Charles Laughton |
+| Writer | Bertolt Brecht |
 | playwright | Bertolt Brecht |
 
 ## Box Office

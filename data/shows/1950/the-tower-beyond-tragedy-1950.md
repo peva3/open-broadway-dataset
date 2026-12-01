@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Playhouse"
       city: "New York"
       start: "1950-11-26"
       end: "1950-12-22"
@@ -303,12 +303,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Orestes"
+      performer: "Alfred Ryder"
+      person_id: "90486"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Robert Ross"
+      person_id: "94755"
+    - department: "direction"
+      role: "Staging"
       name: "Robert Ross"
       person_id: "94755"
     - department: "design"
@@ -319,10 +330,24 @@ people:
       role: "scenic designer"
       name: "Wolfgang Roth"
       person_id: "112085"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Costume Design"
+      name: "Castillo"
+      person_id: "pbp-castillo"
   producers:
     - role: "producer"
       name: "Luther Greene"
       person_id: "70249"
+    - role: "Producer"
+      name: "Luther Greene"
+      person_id: "70249"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
   crew: []
   orchestra: []
   replacements: []
@@ -380,7 +405,7 @@ sources:
 
 # The Tower Beyond Tragedy
 
-*Original play · opened 26 November 1950 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 26 November 1950 at the ANTA Playhouse, New York*
 
 ## Run
 
@@ -388,11 +413,12 @@ sources:
 | --- | --- |
 | Opened | 1950-11-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-12-22 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Playhouse, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -423,6 +449,7 @@ No pre-Broadway engagement recorded.
 | King's Guard | Victor Thorley |
 | Leucippe | Ludi Claire |
 | Orestes | Alfred Ryder |
+| Orestes | Alfred Ryder |
 | Queen's Guard | Eric Fleming |
 | The King's Guard | Harvey Korman |
 | The King's Guard | Arthur Gorton |
@@ -449,6 +476,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -457,12 +488,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Ross |
 | director (staging) | Robert Ross |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Castillo |
+| Scenic Design | Wolfgang Roth |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Wolfgang Roth |
 
@@ -470,6 +504,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Luther Greene, The American National Theatre and Academy |
 | producer | Luther Greene |
 
 ## Stage Crew
@@ -484,6 +519,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the poem | Robinson Jeffers |
+| Writer | Robinson Jeffers |
 | playwright | Robinson Jeffers |
 
 ## Box Office

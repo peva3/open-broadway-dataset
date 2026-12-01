@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-10-04"
   opening: "1961-10-04"
   closing: "1961-12-23"
 counts:
-  previews: null
+  previews: 1
   performances: 84
   intermissions: 0
 runtime_minutes: null
@@ -65,10 +65,98 @@ people:
       start: null
       end: null
       note: null
+    - character: "Master Sgt. J.J. LaRue"
+      performer: "Hy Anzell"
+      person_id: "47826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Master Sgt. David Bell"
+      performer: "Reed Brown Jr."
+      person_id: "91941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pvt. Robert Oglethorpe"
+      performer: "Peter Fonda"
+      person_id: "89152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Master Sgt. Florence Denzil"
+      performer: "Elisabeth Fraser"
+      person_id: "29395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Master Sgt. Jerry Wheeler"
+      performer: "Richard Hamilton"
+      person_id: "92792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Master Sgt. Lucious Snow"
+      performer: "J Talbot Holland"
+      person_id: "49786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Lt. Stanley Poole"
+      performer: "Darren McGavin"
+      person_id: "21330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cpt. Mal Malcolm"
+      performer: "John McMartin"
+      person_id: "58130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bucci"
+      performer: "Peg Murray"
+      person_id: "88454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Col. Egan"
+      performer: "Nat Polen"
+      person_id: "pbp-natpolen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pfc. Rooney"
+      performer: "Gene Roch"
+      person_id: "pbp-generoch"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Master Sgt. Angelo Bucci"
+      performer: "Robert Weil"
+      person_id: "94978"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Jerome Chodorov"
+      person_id: "54786"
     - department: "design"
       role: "lighting designer"
       name: "Donald Oenslager"
@@ -77,11 +165,35 @@ people:
       role: "costume designer"
       name: "J Michael Travis"
       person_id: "49640"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "J Michael Travis"
+      person_id: "49640"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
-  crew: []
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Fields Productions"
+      person_id: "pbp-fieldsproductions"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Charles Atkin"
+      person_id: "99413"
+    - role: "Stage Manager"
+      name: "Frank Hamilton"
+      person_id: "35530"
   orchestra: []
   replacements: []
 box_office:
@@ -116,10 +228,8 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -154,7 +264,8 @@ William Goldman later recalled "we had both been in the army at the same time an
 | Field | Value |
 | --- | --- |
 | Opened | 1961-10-04 |
-| Previewed from | — |
+| Previewed from | 1961-10-04 |
+| Previews | 1 |
 | Closed | 1961-12-23 |
 | Performances | 84 |
 | Intermissions | 0 |
@@ -170,11 +281,23 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Lt. Stanley Poole | Darren McGavin |
+| Col. Egan | Nat Polen |
+| Cpt. Mal Malcolm | John McMartin |
+| Master Sgt. Angelo Bucci | Robert Weil |
+| Master Sgt. David Bell | Reed Brown Jr. |
+| Master Sgt. Florence Denzil | Elisabeth Fraser |
+| Master Sgt. J.J. LaRue | Hy Anzell |
+| Master Sgt. Jerry Wheeler | Richard Hamilton |
+| Master Sgt. Lucious Snow | J Talbot Holland |
+| Mrs. Bucci | Peg Murray |
 | Performer | Darren McGavin |
 | Performer | Hy Anzell |
 | Performer | John McMartin |
 | Performer | Peg Murray |
 | Performer | Peter Fonda |
+| Pfc. Rooney | Gene Roch |
+| Pvt. Robert Oglethorpe | Peter Fonda |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -182,18 +305,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Jerome Chodorov |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | J Michael Travis |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | J Michael Travis |
 | lighting designer | Donald Oenslager |
 
@@ -201,11 +333,16 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Arthur Cantor |
+| Producer | Fields Productions, Roger L Stevens |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Charles Atkin |
+| Stage Manager | Frank Hamilton |
 
 ## Orchestra
 
@@ -215,6 +352,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Lyn Austin |
+| Writer | James Goldman, William Goldman |
 | playwright | James Goldman |
 
 ## Box Office
@@ -235,10 +374,8 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-04-16"
-  closing: null
+  closing: "1938-04-30"
 counts:
   previews: null
   performances: 3
@@ -22,7 +22,7 @@ venues:
     - name: "49th Street Theatre"
       city: "New York"
       start: "1938-04-16"
-      end: null
+      end: "1938-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Sörby"
+      performer: "Myrtle Miller"
+      person_id: "83212"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,12 +108,27 @@ people:
       role: "director"
       name: "Henry Forbes"
       person_id: "46123"
+    - department: "direction"
+      role: "Director"
+      name: "Henry Forbes"
+      person_id: "46123"
     - department: "design"
       role: "scenic designer"
       name: "Edward Sundquist"
       person_id: "28322"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry L. Abbott"
+      person_id: "pbp-harrylabbott"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Sundquist"
+      person_id: "28322"
   producers:
     - role: "producer"
+      name: "Henry B Forbes"
+      person_id: "45995"
+    - role: "Producer"
       name: "Henry B Forbes"
       person_id: "45995"
   crew: []
@@ -144,7 +166,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -183,12 +204,13 @@ Themes of visibility and recognition permeate the narrative, featuring character
 | --- | --- |
 | Opened | 1938-04-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-04-30 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 49th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -204,6 +226,7 @@ No pre-Broadway engagement recorded.
 | Hjalmar Ekdal | Emerson Russell |
 | Lt. Ekdal | Edgar Henning |
 | Molvik | J Allen Hamilton |
+| Mrs. Sörby | Myrtle Miller |
 | Relling | Traver Hutchins |
 | Unnamed role | Myrtle Miller |
 | Werle | Eric Franson |
@@ -214,6 +237,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -222,18 +249,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Henry Forbes |
 | director | Henry Forbes |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Edward Sundquist, Harry L. Abbott |
 | scenic designer | Edward Sundquist |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Henry B Forbes |
 | producer | Henry B Forbes |
 
 ## Stage Crew
@@ -248,6 +278,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 
 ## Box Office
@@ -273,7 +304,6 @@ In the midst of the argument, Gregers returns, stunned to find that the couple a
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

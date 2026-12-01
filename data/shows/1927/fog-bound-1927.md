@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cap'n Joshua Penny; Gersham Smith"
+      performer: "Porter Fennelly"
+      person_id: "90346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neil Tuttle"
+      performer: "Betty Linley"
+      person_id: "10699"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,10 +122,17 @@ people:
       role: "director"
       name: "Alfred Hickman"
       person_id: "2969"
+    - department: "direction"
+      role: "Director"
+      name: "Alfred Hickman"
+      person_id: "2969"
   producers:
     - role: "producer"
       name: "Richard Herndon"
       person_id: "92815"
+    - role: "Producer"
+      name: "Richard G Herndon"
+      person_id: "92740"
   crew: []
   orchestra: []
   replacements: []
@@ -178,6 +199,7 @@ sources:
 | --- | --- |
 | Opened | 1927-04-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 27 |
 | Intermissions | 0 |
@@ -196,12 +218,14 @@ No pre-Broadway engagement recorded.
 | Annabel Jones | Lois Ross |
 | Cap'n Ezra Tuttle | Alfred Hickman |
 | Cap'n Joshua Penny | Porter Fennelly |
+| Cap'n Joshua Penny; Gersham Smith | Porter Fennelly |
 | Doctor Bill | Walter W Shuttleworth |
 | Frank Smith | William Johnstone |
 | Hester Penny | Nance O'Neil |
 | Lem Ross | Curtis Cooksey |
 | Mary Howell | Dorothy Ellin |
 | Mrs. Penny | Clara Blandick |
+| Neil Tuttle | Betty Linley |
 | Nell Tuttle | Betty Linley |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -209,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -218,6 +246,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alfred Hickman |
 | director | Alfred Hickman |
 
 ## Design
@@ -228,6 +257,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Richard G Herndon |
 | producer | Richard Herndon |
 
 ## Stage Crew
@@ -242,6 +272,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hugh Stanislaus Stange |
 | playwright | Hugh Stanislaus Stange |
 
 ## Box Office

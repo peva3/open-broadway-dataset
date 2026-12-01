@@ -184,6 +184,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cape Cod Belle"
+      performer: "Mildred Babcock"
+      person_id: "pbp-mildredbabcock"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cape Cod Belle"
+      performer: "Lucia Bennett"
+      person_id: "pbp-luciabennett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cape Cod Belle"
+      performer: "Luonora Davis"
+      person_id: "pbp-luonoradavis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cape Cod Belle; Ensemble"
+      performer: "Kathryn Hayman"
+      person_id: "62631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cape Cod Twin"
+      performer: "Dorothy Jones"
+      person_id: "25177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cape Cod Twin"
+      performer: "Elvira Jones"
+      person_id: "30489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carmen Larranaga"
+      person_id: "pbp-carmenlarranaga"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eliot Leonard"
+      person_id: "pbp-eliotleonard"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cape Cod Belle"
+      performer: "Grace Nealy"
+      person_id: "pbp-gracenealy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cape Cod Belle"
+      performer: "Ray Riley"
+      person_id: "pbp-rayriley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Rose Walsh"
+      person_id: "76230"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -200,10 +277,24 @@ people:
       role: "director"
       name: "Stewart Baird"
       person_id: "101742"
+    - department: "direction"
+      role: "Director"
+      name: "Stewart Baird"
+      person_id: "101742"
+    - department: "direction"
+      role: "Choreographer"
+      name: "John Lonergan"
+      person_id: "57998"
   producers:
     - role: "producer"
       name: "Cape Cod Playhouse"
       person_id: "14158"
+    - role: "Producers"
+      name: "Cape Cod Playhouse"
+      person_id: "14158"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew: []
   orchestra: []
   replacements: []
@@ -269,6 +360,7 @@ sources:
 | --- | --- |
 | Opened | 1929-09-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-10-12 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -284,6 +376,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Cape Cod Belle | Grace Nealy |
+| Cape Cod Belle | Lucia Bennett |
+| Cape Cod Belle | Luonora Davis |
+| Cape Cod Belle | Mildred Babcock |
+| Cape Cod Belle | Ray Riley |
+| Cape Cod Belle; Ensemble | Kathryn Hayman |
+| Cape Cod Twin | Dorothy Jones |
+| Cape Cod Twin | Elvira Jones |
 | Ensemble | Betty Barr |
 | Ensemble | Thornton Boatwright |
 | Ensemble | Vera Hurst |
@@ -303,15 +403,22 @@ No pre-Broadway engagement recorded.
 | Ensemble | L'Estrange Millman |
 | Ensemble | Lloyd Nolan |
 | Ensemble | Mary Rose |
+| Ensemble | Mary Rose Walsh |
 | Ensemble | Norma Mason |
 | Ensemble | Peggy Ellis |
 | Ensemble | Peter Joray |
+| Ensemble | Carmen Larranaga |
+| Ensemble | Eliot Leonard |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -323,6 +430,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | John Lonergan |
+| Director | Stewart Baird |
 | choreographer | John Lonergan |
 | director | Stewart Baird |
 
@@ -334,6 +443,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
+| Producers | Cape Cod Playhouse |
 | producer | Cape Cod Playhouse |
 
 ## Stage Crew
@@ -348,6 +459,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Stewart Baird |
+| Lyrics | Stewart Baird |
+| Music | Alexander Fogarty |
 | bookwriter | Stewart Baird |
 
 ## Box Office

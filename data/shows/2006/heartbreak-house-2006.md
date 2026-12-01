@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-09-15"
   opening: "2006-10-11"
   closing: "2006-12-17"
 counts:
-  previews: null
+  previews: 30
   performances: 79
   intermissions: 1
 runtime_minutes: null
@@ -121,7 +121,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Boss Mangan; Hector Hushabye; Randall Utterword"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Shotover; Mazzini Dunn"
+      performer: "Doug Stender"
+      person_id: "25612"
+      covers: null
+      start: null
+      end: null
+    - character: "Ariadne Utterword; Ellie Dunn"
+      performer: "Angela Pierce"
+      person_id: "4981"
+      covers: null
+      start: null
+      end: null
+    - character: "Hesione Hushabye; Nurse Guinness"
+      performer: "Robin Mosely"
+      person_id: "95164"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -149,6 +173,54 @@ people:
       role: "associate director"
       name: "Todd Lundquist"
       person_id: "105243"
+    - department: "direction"
+      role: "Director"
+      name: "Robin Lefèvre"
+      person_id: "95151"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Todd Lundquist"
+      person_id: "105243"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Mele Nagler"
+      person_id: "78071"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "costume designer"
       name: "Jane Greenwood"
@@ -181,8 +253,47 @@ people:
       role: "hair and wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Timothy R Mackabee"
+      person_id: "105092"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jennifer Moeller"
+      person_id: "54570"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Scott Davis"
+      person_id: "98954"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Ryan Rumery"
+      person_id: "97556"
   producers:
     - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
@@ -192,6 +303,12 @@ people:
     - role: "production stage manager"
       name: "Leslie C Lyter"
       person_id: "66664"
+    - role: "Production Stage Manager"
+      name: "Leslie C Lyter"
+      person_id: "66664"
+    - role: "Stage Manager"
+      name: "Jonathan Donahue"
+      person_id: "59121"
   orchestra: []
   replacements: []
 box_office:
@@ -322,11 +439,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -365,7 +479,8 @@ The play reflects Shaw's disillusion with post-war Britain. It contrasts culture
 | Field | Value |
 | --- | --- |
 | Opened | 2006-10-11 |
-| Previewed from | — |
+| Previewed from | 2006-09-15 |
+| Previews | 30 |
 | Closed | 2006-12-17 |
 | Performances | 79 |
 | Intermissions | 1 |
@@ -399,7 +514,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ariadne Utterword; Ellie Dunn | Angela Pierce | Understudy/Swing |
+| Boss Mangan; Hector Hushabye; Randall Utterword | Tony Carlin | Understudy/Swing |
+| Captain Shotover; Mazzini Dunn | Doug Stender | Understudy/Swing |
+| Hesione Hushabye; Nurse Guinness | Robin Mosely | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -411,6 +535,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Todd Lundquist |
+| Casting Director | Mele Nagler |
+| Director | Robin Lefèvre |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | associate director | Todd Lundquist |
 | director | Robin Lefèvre |
 | roundabout associate artistic director | Scott Ellis |
@@ -421,6 +557,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Jennifer Moeller |
+| Assistant Lighting Designer | Scott Davis |
+| Assistant Set Designer | Timothy R Mackabee |
+| Assistant Sound Designer | Ryan Rumery |
+| Costume Design | Jane Greenwood |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Peter Kaczorowski |
+| Scenic Design | John Lee Beatty |
+| Sound Design | John Gromada |
 | assistant costume designer | Jennifer Moeller |
 | assistant lighting designer | Scott Davis |
 | assistant scenic designer | Timothy R Mackabee |
@@ -434,6 +579,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Nichole Larson |
+| General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | casting | Mele Nagler |
 | company manager | Nichole Larson |
 | general press representative | Boneau  Bryan Brown |
@@ -444,6 +594,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Leslie C Lyter |
+| Stage Manager | Jonathan Donahue |
 | production stage manager | Leslie C Lyter |
 | stage manager | Jonathan Donahue |
 
@@ -455,6 +607,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Technical Supervisor | Elisa Kuhar |
+| Dialect Coach | Stephen Gabis |
+| Original Music | John Gromada |
+| Playwright | George Bernard Shaw |
+| Production Photographer | Joan Marcus |
+| Roundabout Technical Supervisor | Steve Beers |
 | dialect coach | Stephen Gabis |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |
@@ -502,13 +660,9 @@ A servant enters with news that an air-raid is about to happen. The lights are s
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

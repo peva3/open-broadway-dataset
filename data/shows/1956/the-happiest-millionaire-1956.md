@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1956-11-20"
       end: "1957-07-13"
@@ -135,6 +135,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Arch Johnson"
+      person_id: "6438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cordelia Biddle"
+      performer: "Diana van der Vlis"
+      person_id: "pbp-dianavandervlis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Footman"
+      performer: "Mark Allen"
+      person_id: "74562"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,11 +164,37 @@ people:
       role: "director"
       name: "Joseph Hayes"
       person_id: "59661"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Erskine"
+      person_id: "47400"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Hayes"
+      person_id: "59661"
     - department: "design"
       role: "lighting designer"
       name: "George Jenkins"
       person_id: "38939"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Audré"
+      person_id: "pbp-audre"
+  producers:
+    - role: "Producer"
+      name: "Howard Erskine"
+      person_id: "47400"
+    - role: "Producer"
+      name: "Joseph Hayes"
+      person_id: "59661"
   crew:
     - role: "stage manager"
       name: "Joe Bishop"
@@ -158,6 +205,15 @@ people:
     - role: "production stage manager"
       name: "William Weaver"
       person_id: "111687"
+    - role: "Production Stage Manager"
+      name: "William Weaver"
+      person_id: "111687"
+    - role: "Stage Manager"
+      name: "Joe Bishop"
+      person_id: "56238"
+    - role: "Assistant Stage Manager"
+      name: "Neil B Smith"
+      person_id: "84099"
   orchestra: []
   replacements: []
 box_office:
@@ -190,7 +246,7 @@ awards:
     result: "nominated"
     recipient: "Diana Van Der Vlis"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-dianavandervlis"
     productions:
       - "The Happiest Millionaire"
     production_ids:
@@ -250,7 +306,7 @@ sources:
 
 # The Happiest Millionaire
 
-*Original play · opened 20 November 1956 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 20 November 1956 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -262,11 +318,12 @@ The Happiest Millionaire is a 1967 American musical film starring Fred MacMurray
 | --- | --- |
 | Opened | 1956-11-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-07-13 |
 | Performances | 271 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -282,8 +339,10 @@ No pre-Broadway engagement recorded.
 | Aunt Mary Drexel | Katharine Raht |
 | Charlie Taylor | Joe Bishop |
 | Cordelia Biddle | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Cordelia Biddle | Diana van der Vlis |
 | Cousin Lucy Rittenhouse | Gaye Jordan |
 | Emma | Kate Harrington |
+| Footman | Mark Allen |
 | Footman | "I" Mark Allen |
 | Joe Mancuso | Rocco Bufano |
 | John Lawless | Martin Ashe |
@@ -292,12 +351,17 @@ No pre-Broadway engagement recorded.
 | Mrs. Benjamin Duke | Ruth White |
 | O'Malley | Lou Nova |
 | Tony Biddle | Dana White |
+| Unnamed role | Arch Johnson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -307,18 +371,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Howard Erskine, Joseph Hayes |
 | director | Joseph Hayes |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Audré |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | lighting designer | George Jenkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Casting | Gertrude Applebaum |
+| Company Manager | Clayre Ribner |
+| General Manager | C Edwin Knill |
+| Press Assistant | Howard Atlee |
+| Press Representative | Marian Byram, Phyllis Perlman |
+| Producer | Howard Erskine, Joseph Hayes |
 | casting | Gertrude Applebaum |
 | company manager | Clayre Ribner |
 | general manager | C Edwin Knill |
@@ -329,6 +403,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Neil B Smith |
+| Production Stage Manager | William Weaver |
+| Stage Manager | Joe Bishop |
 | assistant stage manager | Neil B Smith |
 | production stage manager | William Weaver |
 | stage manager | Joe Bishop |
@@ -341,6 +418,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Contractor | Jack Eaton |
+| Suggested by "My Philadelphia Father" | Cordelia Biddle, Kyle Crichton |
+| Writer | Kyle Crichton |
 | assistant to mr. jenkins | Robert Randolph |
 | music contractor | Jack Eaton |
 | playwright | Kyle Crichton |

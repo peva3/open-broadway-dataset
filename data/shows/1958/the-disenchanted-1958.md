@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1958-12-03"
       end: "1959-05-16"
@@ -177,6 +177,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Manley Halliday"
+      performer: "Jason Robards Jr."
+      person_id: "53181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Party Guest"
+      performer: "Merle Albertson"
+      person_id: "78257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Party Guest"
+      performer: "Nina Clair"
+      person_id: "84908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boris Shlepnikov; Soldier"
+      performer: "Michael Del Medico"
+      person_id: "78600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest; Soldier"
+      performer: "Richard Kneeland"
+      person_id: "92882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Party Guest"
+      performer: "Nancy Kovack"
+      person_id: "83518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest; Soldier"
+      performer: "Moultrie Patten"
+      person_id: "81989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest; Soldier"
+      performer: "Larry Ward"
+      person_id: "64820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Ridgefield; Party Guest; Soldier"
+      performer: "Ned Wertimer"
+      person_id: "84071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Party Guest"
+      performer: "Sybil White"
+      person_id: "102486"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,8 +255,16 @@ people:
       role: "musical supervisor"
       name: "Urey Krasnopolsky"
       person_id: "106452"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Urey Krasnopolsky"
+      person_id: "106452"
     - department: "direction"
       role: "director"
+      name: "David Pressman"
+      person_id: "22155"
+    - department: "direction"
+      role: "Director"
       name: "David Pressman"
       person_id: "22155"
     - department: "design"
@@ -201,8 +279,26 @@ people:
       role: "lighting designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
+      name: "Eleanore Saidenberg"
+      person_id: "29228"
+    - role: "Producer"
+      name: "William Darrid"
+      person_id: "110473"
+    - role: "Producer"
       name: "Eleanore Saidenberg"
       person_id: "29228"
   crew:
@@ -212,8 +308,22 @@ people:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Julian Barry"
+      person_id: "61052"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Joan Chandler"
+      person_id: "55858"
+      character: "Jere Halliday"
+    - role: "Replacement Performer"
+      name: "Merle Albertson"
+      person_id: "78257"
+      character: "Mrs. Connelly"
 box_office:
   source: null
   first_week: null
@@ -244,7 +354,7 @@ awards:
     result: "won"
     recipient: "Jason Robards, Jr."
     recipient_type: "person"
-    person_id: "53179"
+    person_id: null
     productions:
       - "The Disenchanted"
     production_ids:
@@ -318,7 +428,7 @@ sources:
 
 # The Disenchanted
 
-*Original play · opened 03 December 1958 at the Walter Kerr Theatre, New York*
+*Original play · opened 03 December 1958 at the Coronet Theatre, New York*
 
 ## Summary
 
@@ -332,11 +442,12 @@ Sheilah Graham wrote the novel contained "a one-dimensional portrait of Scott. I
 | --- | --- |
 | Opened | 1958-12-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-05-16 |
 | Performances | 189 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -348,13 +459,20 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Boris Shlepnikov | Michael Del Medico |
+| Boris Shlepnikov; Soldier | Michael Del Medico |
 | Burt Seixas | Jason Robards Sr. |
 | Dean Llewellyn | John Leslie |
 | Freddie | Bernard Kates |
 | Georgette | Salome Jens |
 | Girl | Nancy Kovack |
+| Girl; Party Guest | Sybil White |
+| Girl; Party Guest | Merle Albertson |
+| Girl; Party Guest | Nancy Kovack |
+| Girl; Party Guest | Nina Clair |
 | Jere Halliday | Rosemary Harris |
 | Manley Halliday | Jason Robards Jr. |
+| Manley Halliday | Jason Robards Jr. |
+| Mr. Ridgefield; Party Guest; Soldier | Ned Wertimer |
 | Mrs. Connelly | Dorothea Biddle |
 | Mrs. Llewellyn | Eleanor Phelps |
 | Party Guest | Sybil White |
@@ -362,6 +480,9 @@ No pre-Broadway engagement recorded.
 | Party Guest | Merle Albertson |
 | Party Guest | Moultrie Patten |
 | Party Guest | Nina Clair |
+| Party Guest; Soldier | Larry Ward |
+| Party Guest; Soldier | Moultrie Patten |
+| Party Guest; Soldier | Richard Kneeland |
 | Professor Connelly | Salem Ludwig |
 | Shep Stearns | George Grizzard |
 | Soldier | Ned Wertimer |
@@ -375,22 +496,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jere Halliday | Joan Chandler | Replacement Performer |
+| Mrs. Connelly | Merle Albertson | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Urey Krasnopolsky |
 | musical supervisor | Urey Krasnopolsky |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | David Pressman |
 | director | David Pressman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Ben Edwards |
 | costume designer | Ann Roth |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Ben Edwards |
@@ -399,6 +532,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Gertrude Kirschner |
+| General Manager | Irving Cooper |
+| Press Representative | Arthur Cantor, Howard Newman |
+| Producer | Eleanore Saidenberg, William Darrid |
 | associate press representative | Gertrude Kirschner |
 | general manager | Irving Cooper |
 | press representative | Howard Newman |
@@ -408,6 +545,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Julian Barry |
 | production stage manager | Mortimer Halpern |
 | stage manager | Julian Barry |
 
@@ -419,6 +558,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Budd Schulberg |
+| Dances by | Alexandra Gregory |
+| Writer | Budd Schulberg, Harvey Breit |
 | assistant to ann roth | Oliver Olsen |
 | assistant to ben edwards | Richard Mason |
 | playwright | Budd Schulberg |

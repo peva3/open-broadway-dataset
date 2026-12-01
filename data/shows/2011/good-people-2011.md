@@ -13,8 +13,8 @@ dates:
   opening: "2011-03-03"
   closing: "2011-05-29"
 counts:
-  previews: null
-  performances: 0
+  previews: 27
+  performances: 101
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -100,7 +100,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Mike"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Dottie; Jean; Margaret"
+      performer: "Tasha Lawrence"
+      person_id: "103105"
+      covers: null
+      start: null
+      end: null
+    - character: "Stevie"
+      performer: "Garrett Neergaard"
+      person_id: "37637"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate"
+      performer: "Karen Pittman"
+      person_id: "61826"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -128,6 +152,34 @@ people:
       role: "assistant director"
       name: "Rachel Slaven"
       person_id: "90877"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Rachel Slaven"
+      person_id: "90877"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Jerry Patch"
+      person_id: "55004"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -168,11 +220,60 @@ people:
       role: "lighting designer"
       name: "Pat Collins"
       person_id: "86779"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Gordon Olson"
+      person_id: "41332"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Nick Kostner"
+      person_id: "84678"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jacob A Climer"
+      person_id: "50861"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "mtc artistic producer"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "MTC Artistic Producer"
       name: "Mandy Greenfield"
       person_id: "71853"
   crew:
@@ -182,6 +283,12 @@ people:
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
   orchestra: []
   replacements: []
 box_office:
@@ -322,10 +429,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -364,8 +469,9 @@ Good People is a 2011 play by David Lindsay-Abaire. The world premiere was stage
 | --- | --- |
 | Opened | 2011-03-03 |
 | Previewed from | 2011-02-08 |
+| Previews | 27 |
 | Closed | 2011-05-29 |
-| Performances | unknown |
+| Performances | 101 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -394,7 +500,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dottie; Jean; Margaret | Tasha Lawrence | Understudy/Swing |
+| Kate | Karen Pittman | Understudy/Swing |
+| Mike | Tony Carlin | Understudy/Swing |
+| Stevie | Garrett Neergaard | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -404,6 +519,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Rachel Slaven |
+| Director | Daniel Sullivan |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Director of Artistic Development | Jerry Patch |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | assistant director | Rachel Slaven |
 | director | Daniel Sullivan |
 | mtc director of artistic development | Jerry Patch |
@@ -415,6 +537,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Jacob A Climer |
+| Assistant Scenic Designer | Nick Kostner |
+| Associate Lighting Designer | Gordon Olson |
+| Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Designer | David Sanderson |
+| Costume Design | David Zinn |
+| Lighting Design | Pat Collins |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Jill Bc Du Boff |
 | assistant costume designer | Jacob A Climer |
 | assistant scenic designer | Nick Kostner |
 | assistant sound designer | Dave Sanderson |
@@ -430,6 +562,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | David Caparelliotis, Melcap Casting |
+| Company Manager | Seth Shepsle |
+| General Press Representative | Aperture Public Relations |
+| MTC Artistic Producer | Mandy Greenfield |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
+| Producer | Manhattan+Theatre+Club |
 | advertising | Inc. Spotco |
 | casting | David Caparelliotis |
 | company manager | Seth Shepsle |
@@ -442,6 +583,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Roy Harris |
+| Stage Manager | Denise Yaney |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
 
@@ -453,6 +596,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Charlotte Fleck |
+| Photographer | Joan Marcus |
+| Playwright | David Lindsay Abaire |
 | dialect coach | Charlotte Fleck |
 | playwright | David Lindsay Abaire |
 | production photographer | Joan Marcus |
@@ -497,12 +643,9 @@ Later, Margie's landlady receives an envelope marked as having Margie's rent ins
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

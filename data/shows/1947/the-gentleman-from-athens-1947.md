@@ -149,6 +149,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Producer"
+      performer: "Eunice Healey"
+      person_id: "32544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Congressman Harnell"
+      performer: "Arthur L. Jarrett"
+      person_id: "pbp-arthurljarrett"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,14 +171,29 @@ people:
       role: "director"
       name: "Sam Wanamaker"
       person_id: "98223"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Wanamaker"
+      person_id: "98223"
     - department: "design"
       role: "lighting designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
     - role: "producer"
       name: "Eunice Healy"
       person_id: "32545"
+    - role: "Producer"
+      name: "Martin Gosch"
+      person_id: "pbp-martingosch"
   crew: []
   orchestra: []
   replacements: []
@@ -230,6 +259,7 @@ sources:
 | --- | --- |
 | Opened | 1947-12-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-12-13 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -250,6 +280,7 @@ No pre-Broadway engagement recorded.
 | Congressman Andrews | Leopold Badia |
 | Congressman Borgsen | Edward B Latimer |
 | Congressman Harnell | Arthur Jarrett |
+| Congressman Harnell | Arthur L. Jarrett |
 | Cousin Vincent Kilpatrick | Watson White |
 | Daniel | Creighton Thompson |
 | Hon. Stephen Socrates Christopher | Anthony Quinn |
@@ -259,6 +290,7 @@ No pre-Broadway engagement recorded.
 | Miss Mary Kilpatrick | Ethel Browning |
 | Morgan Kilpatrick | Alan Hewitt |
 | News Reel Director | Lorance Kerr |
+| Producer | Eunice Healey |
 | Radio and Newsreel Crew | Franks Rowan |
 | Radio and Newsreel Crew | Leonard Auerbach |
 | Radio and Newsreel Crew | Oliver Crawford |
@@ -269,6 +301,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -277,18 +313,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sam Wanamaker |
 | director | Sam Wanamaker |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Martin Gosch |
 | producer | Eunice Healy |
 
 ## Stage Crew
@@ -303,6 +343,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Emmet Lavery |
 | playwright | Emmet Lavery |
 
 ## Box Office

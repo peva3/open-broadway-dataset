@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-02-23"
   opening: "1967-03-11"
   closing: "1967-03-11"
 counts:
-  previews: null
+  previews: 18
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,79 @@ people:
       start: null
       end: null
       note: null
+    - character: "Norman Carmichael"
+      performer: "Patrick Baldauff"
+      person_id: "pbp-patrickbaldauff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess"
+      performer: "Ethel Griffies"
+      person_id: "32048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Barney Harris"
+      performer: "Gene Hackman"
+      person_id: "37957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane Fenice"
+      performer: "Zohra Lampert"
+      person_id: "112624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Malcolm"
+      performer: "Jerry Orbach"
+      person_id: "55001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna"
+      performer: "Doris Roberts"
+      person_id: "24745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stever Kenny"
+      performer: "Dolph Sweet"
+      person_id: "23848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reedy Harris"
+      performer: "Brenda Vaccaro"
+      person_id: "12729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Addison Demas"
+      performer: "Andreas Voutsinas"
+      person_id: "4616"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Martin Fried"
+      person_id: "75252"
+    - department: "direction"
+      role: "Director"
       name: "Martin Fried"
       person_id: "75252"
     - department: "design"
@@ -106,6 +173,18 @@ people:
       role: "costume designer"
       name: "Patton Campbell"
       person_id: "87378"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patton Campbell"
+      person_id: "87378"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Lorin E Price"
@@ -113,6 +192,15 @@ people:
     - role: "producer (in association with)"
       name: "Susan Slade"
       person_id: "102191"
+    - role: "Producer"
+      name: "David Black"
+      person_id: "21551"
+    - role: "Producer"
+      name: "Helen Harvey"
+      person_id: "45262"
+    - role: "Producer"
+      name: "Lorin E Price"
+      person_id: "68667"
   crew:
     - role: "stage manager"
       name: "Gene Perlowin"
@@ -120,6 +208,12 @@ people:
     - role: "production manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "Production Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Stage Manager"
+      name: "Gene Perlowin"
+      person_id: "38015"
   orchestra: []
   replacements: []
 box_office:
@@ -155,7 +249,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -182,7 +275,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1967-03-11 |
-| Previewed from | — |
+| Previewed from | 1967-02-23 |
+| Previews | 18 |
 | Closed | 1967-03-11 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -198,6 +292,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Addison Demas | Andreas Voutsinas |
+| Countess | Ethel Griffies |
+| Dr. Barney Harris | Gene Hackman |
+| Edna | Doris Roberts |
+| Jane Fenice | Zohra Lampert |
+| Malcolm | Jerry Orbach |
+| Norman Carmichael | Patrick Baldauff |
 | Performer | Zohra Lampert |
 | Performer | Brenda Vaccaro |
 | Performer | Dolph Sweet |
@@ -206,12 +307,18 @@ No pre-Broadway engagement recorded.
 | Performer | Gene Hackman |
 | Performer | Andreas Voutsinas |
 | Performer | Jerry Orbach |
+| Reedy Harris | Brenda Vaccaro |
+| Stever Kenny | Dolph Sweet |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -221,12 +328,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Martin Fried |
 | director | Martin Fried |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patton Campbell |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Ed Wittstein |
 | costume designer | Patton Campbell |
 | lighting designer | Jules Fisher |
 | scenic designer | Ed Wittstein |
@@ -235,6 +346,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Frank Goodman, Martin Shwartz |
+| Producer | David Black, Helen Harvey, Lorin E Price |
 | producer | Lorin E Price |
 | producer (in association with) | Susan Slade |
 
@@ -242,6 +355,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Jose Véga |
+| Stage Manager | Gene Perlowin |
 | production manager | Jose Véga |
 | stage manager | Gene Perlowin |
 
@@ -253,6 +368,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Susan Slade |
+| Writer | Leonora Thuna |
 | playwright | Leonora Thuna |
 
 ## Box Office
@@ -273,7 +390,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

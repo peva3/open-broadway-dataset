@@ -108,8 +108,15 @@ people:
       role: "director (staging)"
       name: "Howard Lindsay"
       person_id: "47471"
+    - department: "direction"
+      role: "Staging"
+      name: "Howard Lindsay"
+      person_id: "47471"
   producers:
     - role: "producer"
+      name: "Patterson McNutt"
+      person_id: "87330"
+    - role: "Producer"
       name: "Patterson McNutt"
       person_id: "87330"
   crew: []
@@ -194,6 +201,7 @@ The Thing Called Love, a 1993 American comedy-drama film
 | --- | --- |
 | Opened | 1928-09-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 136 |
 | Intermissions | 0 |
@@ -226,6 +234,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,6 +246,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Howard Lindsay |
 | director (staging) | Howard Lindsay |
 
 ## Design
@@ -244,6 +257,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Patterson McNutt |
 | producer | Patterson McNutt |
 
 ## Stage Crew
@@ -258,6 +272,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edwin Burke |
 | playwright | Edwin Burke |
 
 ## Box Office

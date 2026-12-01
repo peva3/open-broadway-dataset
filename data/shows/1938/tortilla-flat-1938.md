@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-01-12"
-  closing: null
+  closing: "1938-01-15"
 counts:
   previews: null
   performances: 5
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1938-01-12"
-      end: null
+      end: "1938-01-15"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Torrellli"
+      performer: "Joseph Monneret De Villard"
+      person_id: "pbp-josephmonneretdevillard"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,11 +122,25 @@ people:
       role: "director (staging)"
       name: "Jack Kirkland"
       person_id: "50385"
+    - department: "direction"
+      role: "Staging"
+      name: "Jack Kirkland"
+      person_id: "50385"
     - department: "design"
       role: "scenic designer"
       name: "Mordecai Gorelik"
       person_id: "81777"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+  producers:
+    - role: "Producer"
+      name: "Jack Kirkland"
+      person_id: "50385"
+    - role: "Producer"
+      name: "Sam H Grisman"
+      person_id: "98097"
   crew: []
   orchestra: []
   replacements: []
@@ -156,7 +177,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -186,12 +206,13 @@ sources:
 | --- | --- |
 | Opened | 1938-01-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-01-15 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -212,12 +233,17 @@ No pre-Broadway engagement recorded.
 | Pilon | Robert Keith |
 | Sweets Ramierez | Erin O'Brien Moore |
 | Torrellli | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Torrellli | Joseph Monneret De Villard |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -227,17 +253,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jack Kirkland |
 | director (staging) | Jack Kirkland |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Mordecai Gorelik |
 | scenic designer | Mordecai Gorelik |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jack Kirkland, Sam H Grisman |
 
 ## Stage Crew
 
@@ -251,6 +281,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From the Novel by | John Steinbeck |
+| Writer | Jack Kirkland |
 | playwright | Jack Kirkland |
 
 ## Box Office
@@ -271,7 +303,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

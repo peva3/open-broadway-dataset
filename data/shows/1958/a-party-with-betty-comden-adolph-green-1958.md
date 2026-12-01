@@ -64,6 +64,14 @@ people:
       role: "scenic designer"
       name: "Marvin Reiss"
       person_id: "75486"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marvin Reiss"
+      person_id: "75486"
   producers:
     - role: "associate producer"
       name: "Frank Perry"
@@ -71,8 +79,17 @@ people:
     - role: "producer (in association with)"
       name: "Inc. Town Prods."
       person_id: "106035"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Associate Producer"
+      name: "Frank Perry"
+      person_id: "35850"
   crew:
     - role: "stage manager"
+      name: "Ken Mays"
+      person_id: "63196"
+    - role: "Stage Manager"
       name: "Ken Mays"
       person_id: "63196"
   orchestra: []
@@ -138,6 +155,7 @@ sources:
 | --- | --- |
 | Opened | 1958-12-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-05-23 |
 | Performances | 82 |
 | Intermissions | 1 |
@@ -162,6 +180,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -178,12 +200,18 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Marvin Reiss |
+| Scenic Design | Marvin Reiss |
 | scenic designer | Marvin Reiss |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Frank Perry |
+| Company Manager | Joe Flynn |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | The Theatre Guild |
 | associate producer | Frank Perry |
 | company manager | Joe Flynn |
 | press representative | Sol Jacobson |
@@ -193,6 +221,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Ken Mays |
 | stage manager | Ken Mays |
 
 ## Orchestra
@@ -203,6 +232,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Adolph Green, Betty Comden |
+| Featured Songs | André Previn, Jule Styne, Leonard Bernstein, Roger Eden, Saul Chaplin |
+| Lyrics | Adolph Green, Betty Comden |
+| Originally presented by | JJG Productions |
+| Originally produced under the supervision of | Gus Schirmer |
+| Pianist | Peter Howard |
+| Produced by Arrangement With | Town Prods, Inc. |
+| Produced in Association With | Town Prods, Inc. |
 | pianist | Peter Howard |
 
 ## Box Office

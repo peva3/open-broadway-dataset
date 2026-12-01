@@ -128,6 +128,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Strange Man; Lion"
+      performer: "Sidney Armus"
+      person_id: "100058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shem"
+      performer: "Martin Ritt"
+      person_id: "89529"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,8 +150,16 @@ people:
       role: "composer (incidental music)"
       name: "Alan Hovhaness"
       person_id: "1842"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Alan Hovhaness"
+      person_id: "1842"
     - department: "direction"
       role: "director (staging)"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "direction"
+      role: "Staging"
       name: "Clifford Odets"
       person_id: "19101"
     - department: "design"
@@ -148,12 +170,33 @@ people:
       role: "scenic designer"
       name: "Mordecai Gorelik"
       person_id: "81777"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ballou"
+      person_id: "pbp-ballou"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "The Producers Theatre"
+      person_id: "103880"
   crew:
     - role: "production stage manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Production Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
   orchestra: []
@@ -228,6 +271,7 @@ It was the last original play by Odets produced in his lifetime. The play was re
 | --- | --- |
 | Opened | 1954-12-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-04-23 |
 | Performances | 135 |
 | Intermissions | 0 |
@@ -244,6 +288,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Strange Man | Sidney Armus |
+| A Strange Man; Lion | Sidney Armus |
 | Esther | Berta Gersten |
 | Fawn | Marjorie Barrett |
 | Fawn | Patricia Fay |
@@ -257,6 +302,7 @@ No pre-Broadway engagement recorded.
 | Rachel | Janice Rule |
 | Second Old Man | Sidney Kay |
 | Shem | Martin Ritt |
+| Shem | Martin Ritt |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -264,22 +310,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Alan Hovhaness |
 | composer (incidental music) | Alan Hovhaness |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Clifford Odets |
 | director (staging) | Clifford Odets |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ballou |
+| Lighting Design | Feder |
+| Scenic Design | Mordecai Gorelik |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Mordecai Gorelik |
 
@@ -287,12 +342,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Robert Whitehead, The Producers Theatre |
 | producer | Robert Whitehead |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frederic de Wilde |
 | production stage manager | Frederic de Wilde |
 
 ## Orchestra
@@ -303,6 +360,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Clifford Odets |
 | playwright | Clifford Odets |
 
 ## Box Office

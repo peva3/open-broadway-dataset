@@ -14,12 +14,12 @@ dates:
   closing: "1975-03-09"
 counts:
   previews: null
-  performances: 0
+  performances: 1
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1975-03-09"
       end: "1975-03-09"
@@ -70,6 +70,14 @@ people:
       role: "choreographer"
       name: "Donald Saddler"
       person_id: "24365"
+    - department: "direction"
+      role: "Director"
+      name: "Anna Sosenko"
+      person_id: "5697"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -78,10 +86,21 @@ people:
       role: "lighting designer"
       name: "Jane Reisman"
       person_id: "52726"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jane Reisman"
+      person_id: "52726"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Friends of the Theatre &amp; Music Collection of the Museum of the City of New York"
+      person_id: "pbp-friendsofthetheatreampmusiccollectionofthemuseumofthecityofn"
   crew: []
   orchestra: []
   replacements: []
@@ -139,7 +158,7 @@ sources:
 
 # A Gala Tribute to Joshua Logan
 
-*Original production · opened 09 March 1975 at the Imperial Theatre (Broadway), New York*
+*Original production · opened 09 March 1975 at the Imperial Theatre, New York*
 
 ## Run
 
@@ -147,11 +166,12 @@ sources:
 | --- | --- |
 | Opened | 1975-03-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1975-03-09 |
-| Performances | unknown |
+| Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -173,6 +193,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -181,6 +205,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Donald Saddler |
+| Director | Anna Sosenko |
 | choreographer | Donald Saddler |
 | director | Anna Sosenko |
 
@@ -188,6 +214,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Jane Reisman |
+| Sound Design | Abe Jacob |
 | lighting designer | Jane Reisman |
 | sound designer | Abe Jacob |
 
@@ -195,6 +223,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Friends of the Theatre &amp; Music Collection of the Museum of the City of New York |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew

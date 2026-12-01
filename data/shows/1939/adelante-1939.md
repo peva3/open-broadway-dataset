@@ -7,13 +7,13 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-04-04"
-  closing: null
+  closing: "1939-05-06"
 counts:
-  previews: null
+  previews: 1
   performances: 16
   intermissions: 0
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Daly's 63rd Street Theatre"
       city: "New York"
       start: "1939-04-04"
-      end: null
+      end: "1939-05-06"
       note: null
   pre_broadway:
     flagged: false
@@ -165,10 +165,25 @@ people:
       role: "lighting designer"
       name: "Harry Peters"
       person_id: "44298"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alexander Jones"
+      person_id: "2645"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alexander Jones"
+      person_id: "2645"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Harry Peters"
+      person_id: "44298"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Federal Theatre Project of The WPA"
+      person_id: "pbp-federaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -205,7 +220,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -235,12 +249,13 @@ sources:
 | --- | --- |
 | Opened | 1939-04-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | 1 |
+| Closed | 1939-05-06 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Daly's 63rd Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -274,6 +289,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -288,6 +307,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alexander Jones |
+| Lighting Design | Harry Peters |
+| Scenic Design | Alexander Jones |
 | costume designer | Alexander Jones |
 | lighting designer | Harry Peters |
 
@@ -295,6 +317,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Federal Theatre Project of The WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -309,6 +332,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Genevieve Pitot |
+| Writer | Bob Whittington, Eli Siegel, Rolfe Humphries |
 | playwright | Bob Whittington |
 
 ## Box Office
@@ -329,7 +354,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

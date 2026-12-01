@@ -317,15 +317,211 @@ people:
       start: null
       end: null
       note: null
+    - character: "Si-Tchun"
+      performer: "Nancy Davis"
+      person_id: "83455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Messenger"
+      performer: "Jack Amoroso"
+      person_id: "50045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Hand Maiden"
+      performer: "Mary Ann Reeve"
+      person_id: "75551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Secretary; Second Applicant"
+      performer: "Michael Blair"
+      person_id: "78470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lesser Bonze; Ensemble"
+      performer: "Joseph Camiolo"
+      person_id: "59464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Genie; The Imperial Chamberlain"
+      performer: "Ralph Clanton"
+      person_id: "91031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Honorable Tchang; The Manager"
+      performer: "Clarence Derwent"
+      person_id: "18605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Applicant; Priest of Amida Buddha"
+      performer: "Tom Emlyn Williams"
+      person_id: "105377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Imperial Attendant"
+      performer: "Ronald Fletcher"
+      person_id: "95754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bonze; The Food Commissioner"
+      performer: "Gene Galvin"
+      person_id: "37943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Merchant; Ensemble; Imperial Guard"
+      performer: "John High"
+      person_id: "57721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phoenix Bird; The Black Ape"
+      performer: "Lisan Kay"
+      person_id: "68070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Clerk; Li-Wang"
+      performer: "Max Leavitt"
+      person_id: "77360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phoenix Bird; The White Tiger"
+      performer: "Lisa Maslova"
+      person_id: "68026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lesser Bonze; Ensemble; Second Property Man"
+      performer: "Leslie Rheinfeld"
+      person_id: "66760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Imperial Guard"
+      performer: "John Robert Lloyd"
+      person_id: "58444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Imperial Attendant"
+      performer: "Gordon Showalter"
+      person_id: "41349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Lion"
+      performer: "Walter Stane"
+      person_id: "109318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Waiting Woman"
+      performer: "Sydelle Sylovna"
+      person_id: "102504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Rich Man; Second Clerk"
+      performer: "Bob Turner"
+      person_id: "12170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; First Property Man; The Lion"
+      performer: "Albert Vecchio"
+      person_id: "2270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Waiting Woman"
+      performer: "Pamela Wilde"
+      person_id: "86694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Hand Maiden"
+      performer: "Blanche Zohar"
+      person_id: "11887"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Eugene Kusmiak"
+      person_id: "32375"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Raymond Scott"
+      person_id: "pbp-raymondscott"
+    - department: "direction"
+      role: "Director"
+      name: "John Houseman"
+      person_id: "57753"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Yeichi Nimura"
+      person_id: "pbp-yeichinimura"
     - department: "design"
       role: "lighting designer"
       name: "Robert Edmond Jones"
       person_id: "94044"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Costume Designs for Miss Martin"
+      name: "Valentina"
+      person_id: "pbp-valentina"
+  producers:
+    - role: "Producer"
+      name: "Michael Myerberg"
+      person_id: "79007"
   crew:
     - role: "production manager"
       name: "John Paul"
@@ -336,8 +532,49 @@ people:
     - role: "assistant stage manager"
       name: "Millicent Ellis"
       person_id: "79978"
+    - role: "Production Manager"
+      name: "John Paul"
+      person_id: "58315"
+    - role: "Stage Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Assistant Stage Manager"
+      name: "Millicent Ellis"
+      person_id: "79978"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Leslie John"
+      person_id: "pbp-lesliejohn"
+      character: "A Lesser Bonze; Ensemble"
+    - role: "Replacement Performer"
+      name: "Val Buttignol"
+      person_id: "106524"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Fiora Fontana"
+      person_id: "pbp-fiorafontana"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Quentin Howard"
+      person_id: "pbp-quentinhoward"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Edward Crain"
+      person_id: "pbp-edwardcrain"
+      character: "Ensemble; Imperial Attendant"
+    - role: "Replacement Performer"
+      name: "Charles Leavitt"
+      person_id: "pbp-charlesleavitt"
+      character: "First Clerk; Li-Wang"
+    - role: "Replacement Performer"
+      name: "George Cotton"
+      person_id: "38545"
+      character: "The Genie; The Imperial Chamberlain"
+    - role: "Replacement Performer"
+      name: "Ronald Fletcher"
+      person_id: "95754"
+      character: "The Lion"
 box_office:
   source: null
   first_week: null
@@ -399,6 +636,7 @@ sources:
 | --- | --- |
 | Opened | 1946-02-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-06-08 |
 | Performances | 142 |
 | Intermissions | 1 |
@@ -415,13 +653,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Bonze | Gene Galvin |
+| A Bonze; The Food Commissioner | Gene Galvin |
 | A Lesser Bonze | Joseph Camiolo |
+| A Lesser Bonze; Ensemble | Joseph Camiolo |
+| A Lesser Bonze; Ensemble; Second Property Man | Leslie Rheinfeld |
 | A Little Boy | Donald Rose |
 | A Marriage Broker | Diane de Brett |
 | A Merchant | John High |
+| A Merchant; Ensemble; Imperial Guard | John High |
 | A Rich Man | Bob Turner |
+| A Rich Man; Second Clerk | Bob Turner |
 | A Secretary | Michael Blair |
+| A Secretary; Second Applicant | Michael Blair |
 | Child | Teddy Rose |
+| Child; Hand Maiden | Blanche Zohar |
+| Child; Hand Maiden | Mary Ann Reeve |
 | Ensemble | Sydelle Sylovna |
 | Ensemble | Victor Burset |
 | Ensemble | Alan Banks |
@@ -433,6 +679,16 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mary Burr |
 | Ensemble | Ronald Fletcher |
 | Ensemble | Bernard Pisarski |
+| Ensemble; First Property Man; The Lion | Albert Vecchio |
+| Ensemble; Imperial Attendant | Gordon Showalter |
+| Ensemble; Imperial Attendant | Ronald Fletcher |
+| Ensemble; Imperial Guard | John Robert Lloyd |
+| Ensemble; Messenger | Jack Amoroso |
+| Ensemble; The Lion | Walter Stane |
+| Ensemble; Waiting Woman | Sydelle Sylovna |
+| Ensemble; Waiting Woman | Pamela Wilde |
+| First Applicant; Priest of Amida Buddha | Tom Emlyn Williams |
+| First Clerk; Li-Wang | Max Leavitt |
 | First Property Man | Albert Vecchio |
 | Hand Maiden | Blanche Zohar |
 | Hand Maidens | Mary Ann Reeve |
@@ -441,14 +697,19 @@ No pre-Broadway engagement recorded.
 | Madame Tsai | Mildred Dunnock |
 | Messenger | Jack Amoroso |
 | Phoenix Bird | Lisan Kay |
+| Phoenix Bird; The Black Ape | Lisan Kay |
+| Phoenix Bird; The White Tiger | Lisa Maslova |
 | Priest of Amida Buddha | Tom Emlyn Williams |
 | Prince Nieou | McKay Morris |
 | Princess Nieou-Chi | Helen Craig |
 | Si-Tchun | Nancy Davis |
+| Si-Tchun | Nancy Davis |
 | Si-Tchun | "ii" Nancy Davis |
 | Tchao-Ou-Niang | Mary Martin |
 | The Genie | Ralph Clanton |
+| The Genie; The Imperial Chamberlain | Ralph Clanton |
 | The Honorable Tchang | Clarence Derwent |
+| The Honorable Tchang; The Manager | Clarence Derwent |
 | The Lion | Walter Stane |
 | The White Tiger | Lisa Maslova |
 | Tsai | Augustin Duncan |
@@ -462,24 +723,52 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Lesser Bonze; Ensemble | Leslie John | Replacement Performer |
+| Ensemble | Val Buttignol | Replacement Performer |
+| Ensemble | Fiora Fontana | Replacement Performer |
+| Ensemble | Quentin Howard | Replacement Performer |
+| Ensemble; Imperial Attendant | Edward Crain | Replacement Performer |
+| First Clerk; Li-Wang | Charles Leavitt | Replacement Performer |
+| The Genie; The Imperial Chamberlain | George Cotton | Replacement Performer |
+| The Lion | Ronald Fletcher | Replacement Performer |
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Eugene Kusmiak |
+| Orchestrator | Raymond Scott |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Yeichi Nimura |
+| Director | John Houseman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Edmond Jones |
+| Costume Designs for Miss Martin | Valentina |
+| Lighting Design | Robert Edmond Jones |
+| Scenic Design | Robert Edmond Jones |
 | lighting designer | Robert Edmond Jones |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | J Charles Gilbert |
+| General Manager | Matilda Stanton |
+| Press Representative | Richard Maney, Ted Goldsmith |
+| Press Reresentative | Anne Woll |
+| Producer | Michael Myerberg |
 | company manager | J Charles Gilbert |
 | general manager | Matilda Stanton |
 | press representative | Anne Woll |
@@ -488,6 +777,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Millicent Ellis |
+| Production Manager | John Paul |
+| Stage Manager | Jose Véga |
 | assistant stage manager | Millicent Ellis |
 | production manager | John Paul |
 | stage manager | Jose Véga |
@@ -500,6 +792,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Famous Chinese Play "Pi-Pa-Ki" | Kao-Tong-Kia, Mao-Tseo |
+| Book | Sidney Howard, Will Irwin |
+| Lyrics | Bernard Hanighen |
+| Music | Raymond Scott |
 | costumes (additional) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | source material (based on play) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre operator | Arthur Hopkins |

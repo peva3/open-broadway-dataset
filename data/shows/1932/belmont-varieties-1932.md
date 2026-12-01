@@ -333,10 +333,21 @@ people:
       role: "director"
       name: "Max Scheck"
       person_id: "77403"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Bernard II"
+      person_id: "98036"
+    - department: "direction"
+      role: "Director"
+      name: "Max Scheck"
+      person_id: "77403"
   producers:
     - role: "producer"
       name: "Richard Herndon"
       person_id: "92815"
+    - role: "Producer"
+      name: "Richard G Herndon"
+      person_id: "92740"
   crew: []
   orchestra: []
   replacements: []
@@ -402,6 +413,7 @@ sources:
 | --- | --- |
 | Opened | 1932-09-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1932-10-01 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -465,6 +477,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -476,6 +492,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Max Scheck, Sam Bernard II |
 | director | Max Scheck |
 
 ## Design
@@ -486,6 +503,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Richard G Herndon |
 | producer | Richard Herndon |
 
 ## Stage Crew
@@ -500,6 +518,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Helen Leary, Nolan Leary, Sam Bernard II |
+| Featured Songs | Angelo Bettinelli, Anna Bacon Dodge, Charles Godard, Charles Posnak, Hernandez, Joaquin Valverde, Non Egen, Victor Jacobi |
+| Featured Songs with Lyrics | Lucien La Riviere |
+| Lyrics | Alvin Kaufman, Charles Kenny, Henry Lloyd, Mildred Kaufman, Robert Burke, Sam Bernard II, Serge Walter |
+| Music | Alvin Kaufman, Charles Kenny, Henry Lloyd, Mildred Kaufman, Robert Burke, Serge Walter |
+| Music Arrangements | Bernabe Roxas Solis |
 | bookwriter | Nolan Leary |
 
 ## Box Office

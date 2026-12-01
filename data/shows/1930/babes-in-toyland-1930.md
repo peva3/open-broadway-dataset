@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: "1930-12-20"
   opening: "1930-12-20"
-  closing: null
+  closing: "1931-01-10"
 counts:
   previews: null
   performances: 33
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1930-12-20"
-      end: null
+      end: "1931-01-10"
       note: null
   pre_broadway:
     flagged: false
@@ -247,6 +247,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Uncle Barnaby"
+      performer: "William Balfour"
+      person_id: "110219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gonzorgo"
+      performer: "Jack Cameron"
+      person_id: "50121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Fairy"
+      performer: "Dean Dickens"
+      person_id: "22565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Tom"
+      performer: "Ruth Gillette"
+      person_id: "97170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sallie Waters"
+      performer: "Eleanor Gilmore"
+      person_id: "29053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack"
+      performer: "Betty Hayden"
+      person_id: "10634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Florence Little"
+      person_id: "34133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Tucker"
+      performer: "Lydia Lucke"
+      person_id: "70307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby Shaftoe"
+      performer: "Mabel Thompson"
+      person_id: "71117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Widow Piper"
+      performer: "Jayne Waterous"
+      person_id: "53396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Dandy; Max"
+      performer: "Frank Yanelli"
+      person_id: "36114"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -265,6 +342,14 @@ people:
       person_id: "80047"
     - department: "direction"
       role: "choreographer"
+      name: "Virginie Mauret"
+      person_id: "108086"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "direction"
+      role: "Choreography"
       name: "Virginie Mauret"
       person_id: "108086"
   producers: []
@@ -303,7 +388,7 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -329,7 +414,7 @@ sources:
 
 # Babes in Toyland
 
-*Revival musical · opened 20 December 1930 at the Imperial Theatre (Broadway), New York*
+*Revival musical · opened 20 December 1930 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -350,12 +435,13 @@ Babes in Toyland (band), an American punk rock band
 | --- | --- |
 | Opened | 1930-12-20 |
 | Previewed from | 1930-12-20 |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-01-10 |
 | Performances | 33 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Imperial Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -365,17 +451,22 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Dandy; Max | Frank Yanelli |
+| A Fairy | Dean Dickens |
 | A Fairy | Dene Dickens |
 | Alan | Charles Barnes |
 | Betty | Betty Flanigen |
 | Bo-Peep | Margaret Byers |
+| Bobby Shaftoe | Mabel Thompson |
 | Boy Blue | Billie Williams |
 | Contrary Mary | Dorothy Kane |
 | Curly Locks | Dorothy May |
 | Frances | Frances Moore |
+| Gonzorgo | Jack Cameron |
 | Grumio | Joseph Knight |
 | Hilda | Mary Wilson |
 | Inspector Marmaduke | Bert Matthews |
+| Jack | Betty Hayden |
 | Jane | Betty Byron |
 | Jill | Ethel Lynne |
 | Little Red Riding Hood | Gertrude Waldon |
@@ -390,18 +481,28 @@ No pre-Broadway engagement recorded.
 | Performer | Lydia Lucke |
 | Performer | Mabel Thompson |
 | Performer | Ruth Gillette |
+| Peter | Florence Little |
 | Roderigo | Robert Darrell |
+| Sallie Waters | Eleanor Gilmore |
 | Santa Claus | Edward Bird |
 | Simple Simon | Frances Baviello |
 | The Brown Bear | Harry Knabenshue |
 | The Giant Spider | Bernie Sager |
 | The Master Toymaker | Leslie Stowe |
+| The Widow Piper | Jayne Waterous |
+| Tom Tom | Ruth Gillette |
+| Tommy Tucker | Lydia Lucke |
+| Uncle Barnaby | William Balfour |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -414,6 +515,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Virginie Mauret |
+| Staging | Milton Aborn |
 | choreographer | Virginie Mauret |
 | director (staging) | Milton Aborn |
 
@@ -435,7 +538,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Glen MacDonough |
+| Music | Victor Herbert |
 
 ## Box Office
 
@@ -455,7 +561,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

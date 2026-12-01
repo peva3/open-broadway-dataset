@@ -226,12 +226,103 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lt. Col. Handler"
+      performer: "Robert Carroll"
+      person_id: "93858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Williams"
+      performer: "Albert Henderson"
+      person_id: "2107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Ballier"
+      performer: "Will Hussung"
+      person_id: "109982"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lt. Col. N. P. Chipman"
+      performer: "Robert Burr"
+      person_id: "93825"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. C. M. Ford"
+      performer: "Clifford Carpenter"
+      person_id: "19064"
+      covers: null
+      start: null
+      end: null
+    - character: "Jasper Culver"
+      performer: "Lou Frizzell"
+      person_id: "68886"
+      covers: null
+      start: null
+      end: null
+    - character: "George W. Gray"
+      performer: "Albert Henderson"
+      person_id: "2107"
+      covers: null
+      start: null
+      end: null
+    - character: "Otis H. Baker"
+      performer: "Will Hussung"
+      person_id: "109982"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. John C. Bates"
+      performer: "John Leslie"
+      person_id: "57978"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Williams"
+      performer: "Freeman Meskimen"
+      person_id: "37136"
+      covers: null
+      start: null
+      end: null
+    - character: "General Lew Wallace"
+      performer: "Owen Pavitt"
+      person_id: "86429"
+      covers: null
+      start: null
+      end: null
+    - character: "Louis Schade; Lt. Col. Handler"
+      performer: "Richard Poston"
+      person_id: "93051"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry Wirz"
+      performer: "Reuben Singer"
+      person_id: "92294"
+      covers: null
+      start: null
+      end: null
+    - character: "James H. Davidson"
+      performer: "Archie Smith"
+      person_id: "6486"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Henry Nemo"
+      person_id: "46300"
+    - department: "music"
+      role: "Incidental Music"
       name: "Henry Nemo"
       person_id: "46300"
     - department: "direction"
@@ -242,6 +333,10 @@ people:
       role: "assistant to the director"
       name: "Vincent Donahue"
       person_id: "107412"
+    - department: "direction"
+      role: "Director"
+      name: "José Ferrer"
+      person_id: "60417"
     - department: "design"
       role: "assistant to the designer"
       name: "Peter Wingate"
@@ -250,6 +345,18 @@ people:
       role: "scenic designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Assistant to the Designer"
+      name: "Peter Wingate"
+      person_id: "89483"
   producers:
     - role: "producer"
       name: "Eleanore Saidenberg"
@@ -257,6 +364,15 @@ people:
     - role: "assistant to the producer"
       name: "Shirley Farmer"
       person_id: "99908"
+    - role: "Producer"
+      name: "William Darrid"
+      person_id: "110473"
+    - role: "Producer"
+      name: "Eleanore Saidenberg"
+      person_id: "29228"
+    - role: "Producer"
+      name: "Daniel Hollywood"
+      person_id: "pbp-danielhollywood"
   crew:
     - role: "stage manager"
       name: "Julian Barry"
@@ -264,6 +380,12 @@ people:
     - role: "production stage manager"
       name: "Morty Halpern"
       person_id: "81961"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Julian Barry"
+      person_id: "61052"
   orchestra: []
   replacements: []
 box_office:
@@ -310,11 +432,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -352,6 +472,7 @@ The Andersonville Trial is a 1959 hit Broadway play by Saul Levitt. It was later
 | --- | --- |
 | Opened | 1959-12-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-06-01 |
 | Performances | 179 |
 | Intermissions | 0 |
@@ -368,10 +489,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ambrose Spencer | Moultrie Patten |
+| Captain Williams | Albert Henderson |
 | Colonel Allcock | Archie Smith |
 | Colonel Stibbs | Freeman Meskimen |
 | Dr. C. M. Ford | Douglas Herrick |
 | Dr. John C. Bates | Ian Keith |
+| General Ballier | Will Hussung |
 | General Ballier | William Hussung |
 | General Fessenden | Owen Pavitt |
 | General Geary | John Leslie |
@@ -386,6 +509,7 @@ No pre-Broadway engagement recorded.
 | Lieutenant | Robert Burr |
 | Louis Schade | James Arenton |
 | Lt. Col. Chandler | Robert Carroll |
+| Lt. Col. Handler | Robert Carroll |
 | Lt. Col. N. P. Chipman | George C Scott |
 | Major D. Hosmer | Howard Wierum |
 | Newspaperman | William Scharf |
@@ -400,18 +524,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Williams | Freeman Meskimen | Understudy/Swing |
+| Dr. C. M. Ford | Clifford Carpenter | Understudy/Swing |
+| Dr. John C. Bates | John Leslie | Understudy/Swing |
+| General Lew Wallace | Owen Pavitt | Understudy/Swing |
+| George W. Gray | Albert Henderson | Understudy/Swing |
+| Henry Wirz | Reuben Singer | Understudy/Swing |
+| James H. Davidson | Archie Smith | Understudy/Swing |
+| Jasper Culver | Lou Frizzell | Understudy/Swing |
+| Louis Schade; Lt. Col. Handler | Richard Poston | Understudy/Swing |
+| Lt. Col. N. P. Chipman | Robert Burr | Understudy/Swing |
+| Otis H. Baker | Will Hussung | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Henry Nemo |
 | composer (incidental music) | Henry Nemo |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | José Ferrer |
 | assistant to the director | Vincent Donahue |
 | director | José Ferrer |
 
@@ -419,6 +561,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Designer | Peter Wingate |
+| Lighting Design | Will Steven Armstrong |
+| Scenic Design | Will Steven Armstrong |
 | assistant to the designer | Peter Wingate |
 | scenic designer | Will Steven Armstrong |
 
@@ -426,6 +571,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| General Manager | Irving Cooper |
+| Press Representative | Ben Washer, Frank Goodman |
+| Producer | Daniel Hollywood, Eleanore Saidenberg, William Darrid |
 | advertising | Ingram Ash |
 | assistant to the producer | Shirley Farmer |
 | general manager | Irving Cooper |
@@ -436,6 +585,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Julian Barry |
 | production stage manager | Morty Halpern |
 | stage manager | Julian Barry |
 
@@ -447,6 +598,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Henry Nemo |
+| Playwright | Saul Levitt |
 | playwright | Saul Levitt |
 
 ## Box Office
@@ -474,14 +627,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

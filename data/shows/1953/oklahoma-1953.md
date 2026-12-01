@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "New York City Center"
+    - name: "City Center"
       city: "New York"
       start: "1953-08-31"
       end: "1953-10-03"
@@ -353,6 +353,132 @@ people:
       start: null
       end: null
       note: null
+    - character: "Singing Ensemble"
+      performer: "Lenore Arnold"
+      person_id: "66001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Armina; Dancing Ensemble"
+      performer: "Lynne Broadbent"
+      person_id: "70488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aggie; Dancing Ensemble"
+      performer: "Cathy Conklin"
+      person_id: "15516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Nick Dana"
+      person_id: "84658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Marylin Hardy"
+      person_id: "76397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Ronnie Landry"
+      person_id: "95866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike; Singing Ensemble"
+      performer: "Bob Lord"
+      person_id: "12072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Heidi Palmer"
+      person_id: "44932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Gayle Parmelee"
+      person_id: "37848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Sylvie"
+      performer: "Patti Parsons"
+      person_id: "87361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Tom Pickler"
+      person_id: "105561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Cynthia Price"
+      person_id: "20229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate; Singing Ensemble"
+      performer: "Barbara Reisman"
+      person_id: "8360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Joe Ribeau"
+      person_id: "56484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; Slim"
+      performer: "Charles Rule"
+      person_id: "16922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred; Singing Ensemble"
+      performer: "Charles Scott"
+      person_id: "16963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Georganne Shaw"
+      person_id: "38248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Marguerite Stewart"
+      person_id: "73013"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -385,6 +511,14 @@ people:
       role: "director (staging)"
       name: "Rouben Mamoulian"
       person_id: "96432"
+    - department: "direction"
+      role: "Staging"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Agnes de+Mille"
+      person_id: "1397"
     - department: "design"
       role: "scenic designer"
       name: "Lemuel Ayers"
@@ -393,11 +527,28 @@ people:
       role: "costume designer"
       name: "Miles White"
       person_id: "79944"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+  producers:
+    - role: "Producer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - role: "Producer"
+      name: "Richard Rodgers"
+      person_id: "93093"
   crew:
     - role: "production stage manager"
       name: "Jerome Whyte"
       person_id: "54862"
+    - role: "Production Stage Manager"
+      name: "Jerome Whyte"
+      person_id: "90515"
   orchestra: []
   replacements: []
 box_office:
@@ -456,7 +607,7 @@ sources:
 
 # Oklahoma!
 
-*Revival musical · opened 31 August 1953 at the New York City Center, New York*
+*Revival musical · opened 31 August 1953 at the City Center, New York*
 
 ## Summary
 
@@ -470,11 +621,12 @@ This musical, building on the innovations of the earlier Show Boat, epitomized t
 | --- | --- |
 | Opened | 1953-08-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-10-03 |
 | Performances | 40 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | New York City Center, New York |
+| Broadway theatre | City Center, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -487,8 +639,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ado Annie Carnes | Barbara Cook |
 | Aggie | Cathy Conklin |
+| Aggie; Dancing Ensemble | Cathy Conklin |
 | Ali Hakim | David Le Grant |
 | Andrew Carnes | Owen Martin |
+| Armina; Dancing Ensemble | Lynne Broadbent |
 | Aunt Eller | Mary Marlo |
 | Chalmers | George A Lawrence |
 | Chalmers | George Lawrence |
@@ -506,17 +660,29 @@ No pre-Broadway engagement recorded.
 | Dancer | Patti Parsons |
 | Dancer | Ronnie Landry |
 | Dancing Ensemble | Bette Burton |
+| Dancing Ensemble | Tom Pickler |
 | Dancing Ensemble | Betty Koerber |
+| Dancing Ensemble | Cynthia Price |
+| Dancing Ensemble | Gayle Parmelee |
+| Dancing Ensemble | Georganne Shaw |
 | Dancing Ensemble | Jack Ketcham |
+| Dancing Ensemble | Joe Ribeau |
 | Dancing Ensemble | John Pero |
 | Dancing Ensemble | Louellen Sibley |
+| Dancing Ensemble | Marguerite Stewart |
+| Dancing Ensemble | Nick Dana |
 | Dancing Ensemble | Payne Converse |
+| Dancing Ensemble | Ronnie Landry |
+| Dancing Ensemble; Sylvie | Patti Parsons |
 | Ellen | Maggi Nelson |
 | Ellen | Maggie Nelson |
+| Fred; Singing Ensemble | Charles Scott |
 | Gertie Cummings | Judy Rawlings |
 | Jud Fry | Alfred Cibelli Jr. |
 | Kate | Barbara Reisman |
+| Kate; Singing Ensemble | Barbara Reisman |
 | Laurey | Florence Henderson |
+| Mike; Singing Ensemble | Bob Lord |
 | Singer | Bob Lord |
 | Singer | Charles Scott |
 | Singer | Heidi Palmer |
@@ -527,9 +693,13 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Christopher Golden |
 | Singing Ensemble | Dino Dante |
 | Singing Ensemble | Frances Irby |
+| Singing Ensemble | Heidi Palmer |
 | Singing Ensemble | James Fox |
 | Singing Ensemble | Jeanne Shea |
+| Singing Ensemble | Lenore Arnold |
 | Singing Ensemble | Lois Barrodin |
+| Singing Ensemble | Marylin Hardy |
+| Singing Ensemble; Slim | Charles Rule |
 | Will Parker | Harris Hawkins |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -537,6 +707,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -551,6 +725,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Agnes de+Mille |
+| Staging | Rouben Mamoulian |
 | choreographer | Agnes De Mille |
 | choreographer (recreation) | Betty Gour |
 | director (staging) | Rouben Mamoulian |
@@ -559,17 +735,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Scenic Design | Lemuel Ayers |
 | costume designer | Miles White |
 | scenic designer | Lemuel Ayers |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Oscar Hammerstein II, Richard Rodgers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jerome Whyte |
 | production stage manager | Jerome Whyte |
 
 ## Orchestra
@@ -580,6 +761,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Green Grow the Lilacs" by | Lynn Riggs |
+| Book | Oscar Hammerstein II |
+| Dances Reproduced by | Betty Gour |
+| Lyrics | Oscar Hammerstein II |
+| Music | Richard Rodgers |
 | source material (based on play) | Lynn Riggs |
 
 ## Box Office

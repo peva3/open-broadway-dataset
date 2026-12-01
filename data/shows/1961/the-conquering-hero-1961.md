@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1961-01-16"
       end: "1961-01-21"
@@ -345,6 +345,111 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer; The Enemy Captain"
+      performer: "John Aristides"
+      person_id: "56786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doorman; Singer"
+      performer: "Lee Barry"
+      person_id: "65559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "MP; Singer"
+      performer: "Burt Bier"
+      person_id: "13539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Effie; Singer"
+      performer: "Brina Dexter"
+      person_id: "13006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A General; Doc Johnson"
+      performer: "T J Halligan"
+      person_id: "102798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Master of Ceremonies; Whiteman"
+      performer: "Robert Kaliban"
+      person_id: "94325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gene"
+      performer: "Kenneth Kealey"
+      person_id: "63372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Truesmith"
+      performer: "Elizabeth Kerr"
+      person_id: "29643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Richard Korthaze"
+      person_id: "92889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Waiter"
+      performer: "Eric Kristen"
+      person_id: "31184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Callan; Nightclub Manager"
+      performer: "William LeMassena"
+      person_id: "111054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Betty Linton"
+      person_id: "pbp-bettylinton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ed Mastin"
+      person_id: "pbp-edmastin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor; Singer"
+      performer: "Don Morgan"
+      person_id: "24048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nightclub Performer; Singer"
+      performer: "Marilyn Stark"
+      person_id: "73881"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -369,6 +474,22 @@ people:
       role: "music arranger"
       name: "Sid Ramin"
       person_id: "100038"
+    - department: "music"
+      role: "Musical Director"
+      name: "Sherman Frank"
+      person_id: "99788"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Sherman Frank"
+      person_id: "99788"
     - department: "direction"
       role: "director"
       name: "Albert Marre"
@@ -377,6 +498,18 @@ people:
       role: "choreographer"
       name: "Todd Bolender"
       person_id: "105216"
+    - department: "direction"
+      role: "Director"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Todd Bolender"
+      person_id: "105216"
+    - department: "direction"
+      role: "Unbilled Choreography"
+      name: "Bob Fosse"
+      person_id: "11992"
     - department: "design"
       role: "scenic designer"
       name: "Jean Rosenthal"
@@ -385,15 +518,43 @@ people:
       role: "costume designer"
       name: "Patton Campbell"
       person_id: "87378"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Pitkin"
+      person_id: "111320"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patton Campbell"
+      person_id: "87378"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
   crew:
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
     - role: "stage manager"
+      name: "Walter Rinner"
+      person_id: "109282"
+    - role: "Production Stage Manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "Stage Manager"
       name: "Walter Rinner"
       person_id: "109282"
   orchestra: []
@@ -455,7 +616,7 @@ sources:
 
 # The Conquering Hero
 
-*Original musical · opened 16 January 1961 at the ANTA Washington Square Theatre, New York*
+*Original musical · opened 16 January 1961 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -467,11 +628,12 @@ The Conquering Hero is a musical with a music by Mark Charlap, lyrics by Norman 
 | --- | --- |
 | Opened | 1961-01-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-01-21 |
 | Performances | 8 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -482,8 +644,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A General; Doc Johnson | T J Halligan |
 | Bartender | Samye Van |
 | Conductor | Don Morgan |
+| Conductor; Singer | Don Morgan |
 | Cpl. Ganz | Bill McDonald |
 | Dancer | Betty Hyatt Linton |
 | Dancer | William Guske |
@@ -497,18 +661,30 @@ No pre-Broadway engagement recorded.
 | Dancer | Michel Stuart |
 | Dancer | Pat Ferrier |
 | Dancer | Reby Howells |
+| Dancer | Richard Korthaze |
 | Dancer | Shellie Farrell |
+| Dancer | Betty Linton |
+| Dancer; The Enemy Captain | John Aristides |
+| Dancer; Waiter | Eric Kristen |
 | Doc Johnson | T J Halligan |
 | Doorman | Lee Barry |
+| Doorman; Singer | Lee Barry |
 | Effie | Brina Dexter |
+| Effie; Singer | Brina Dexter |
 | Forrest Noble | John McMartin |
+| Gene | Kenneth Kealey |
 | Gene | Kenny Kealy |
 | Judge Callan | William LeMassena |
+| Judge Callan; Nightclub Manager | William LeMassena |
 | Libby Callan | Kay Brown |
 | Master of Ceremonies | Bob Kaliban |
+| Master of Ceremonies; Whiteman | Robert Kaliban |
 | Mayor Noble | Fred Stewart |
+| MP; Singer | Burt Bier |
 | Mrs. Noble | Edith Gresham |
 | Mrs. Truesmith | Elizabeth Kerr |
+| Mrs. Truesmith | Elizabeth Kerr |
+| Nightclub Performer; Singer | Marilyn Stark |
 | Pfc. Doyle | Walter Farrell |
 | Pfc. O'Dell | Bob Dixon |
 | Pfc. Pasco | Bernie Meyer |
@@ -524,6 +700,7 @@ No pre-Broadway engagement recorded.
 | Singer | Marianne Gale |
 | Singer | Marilyn Stark |
 | Singer | Shirley Chester |
+| Singer | Ed Mastin |
 | Sue Anne Barnes | Jane Mason |
 | The Enemy Captain | John Aristides |
 | Woodrow Truesmith | Tom Poston |
@@ -534,10 +711,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Robert Ginzler, Sid Ramin |
+| Musical Director | Sherman Frank |
+| Vocal Arrangements | Sherman Frank |
 | composer | "Moose" Mark Charlap |
 | dance music arranger | Fred Werner |
 | lyricist | Norman Gimbel |
@@ -548,6 +732,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Todd Bolender |
+| Director | Albert Marre |
+| Unbilled Choreography | Bob Fosse |
 | choreographer | Todd Bolender |
 | director | Albert Marre |
 
@@ -555,6 +742,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patton Campbell |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Jean Rosenthal, William Pitkin |
 | costume designer | Patton Campbell |
 | scenic designer | Jean Rosenthal |
 
@@ -562,6 +752,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Barry Hyams |
+| Producer | Robert Whitehead, Roger L Stevens |
 | press representative | Barry Hyams |
 | producer | Robert Whitehead |
 
@@ -569,6 +761,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Phil Friedman |
+| Stage Manager | Walter Rinner |
 | production stage manager | Phil Friedman |
 | stage manager | Walter Rinner |
 
@@ -580,6 +774,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Larry Gelbart |
+| Dance Arrangements | Fred Werner |
+| Lyrics | Norman Gimbel |
+| Music | Mark Charlap |
+| Music Arrangements | Robert Ginzler, Sid Ramin |
+| Produced by Special Arrangement with | EMKA, Ltd. |
 | bookwriter | Larry Gelbart |
 
 ## Box Office

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-02-21"
   opening: "1961-02-22"
   closing: "1962-10-06"
 counts:
-  previews: null
+  previews: 1
   performances: 677
   intermissions: 0
 runtime_minutes: null
@@ -107,12 +107,81 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Tom Poston"
+      person_id: "105568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joel Grey"
+      person_id: "56581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Audrey Christie"
+      person_id: "7604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Henrietta Jacobson"
+      person_id: "45940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Natalie Ross"
+      person_id: "83848"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Baker"
+      performer: "Carolyn Brenner"
+      person_id: "14987"
+      covers: null
+      start: null
+      end: null
+    - character: "Buddy Baker"
+      performer: "Martin Huston"
+      person_id: "75279"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Baker"
+      performer: "E M Margolese"
+      person_id: "26172"
+      covers: null
+      start: null
+      end: null
+    - character: "Connie Dayton; Peggy Evans"
+      performer: "Natalie Ross"
+      person_id: "83848"
+      covers: null
+      start: null
+      end: null
+    - character: "Alan Baker"
+      performer: "Fred Starbuck"
+      person_id: "36648"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Stanley Prager"
+      person_id: "100933"
+    - department: "direction"
+      role: "Director"
       name: "Stanley Prager"
       person_id: "100933"
     - department: "design"
@@ -123,10 +192,28 @@ people:
       role: "costume designer"
       name: "Stanley Simmons"
       person_id: "100956"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stanley Simmons"
+      person_id: "100957"
   producers:
     - role: "producer"
       name: "William Hammerstein"
       person_id: "110796"
+    - role: "Producer"
+      name: "William Hammerstein"
+      person_id: "110796"
+    - role: "Producer"
+      name: "Michael Ellis"
+      person_id: "78632"
   crew:
     - role: "production stage manager"
       name: "Frederic de Wilde"
@@ -134,8 +221,27 @@ people:
     - role: "stage manager"
       name: "Ronnie Welsh"
       person_id: "95878"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Stage Manager"
+      name: "Ron Welsh"
+      person_id: "95707"
+    - role: "Production Stage Manager"
+      name: "James Russo"
+      person_id: "52109"
+    - role: "Stage Manager"
+      name: "E M Margolese"
+      person_id: "26172"
+    - role: "Assistant Stage Manager"
+      name: "E M Margolese"
+      person_id: "26172"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Millette Alexander"
+      person_id: "79969"
+      character: "Connie Dayton; Peggy Evans"
 box_office:
   source: null
   first_week: null
@@ -165,11 +271,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -204,7 +307,8 @@ Come Blow Your Horn is Neil Simon's first play, which premiered on Broadway in 1
 | Field | Value |
 | --- | --- |
 | Opened | 1961-02-22 |
-| Previewed from | — |
+| Previewed from | 1961-02-21 |
+| Previews | 1 |
 | Closed | 1962-10-06 |
 | Performances | 677 |
 | Intermissions | 0 |
@@ -231,12 +335,29 @@ No pre-Broadway engagement recorded.
 | Mrs. Baker | Pert Kelton |
 | Peggy Evans | Arlene Golonka |
 | Peggy Evans | Natalie Ross |
+| Unnamed role | Tom Poston |
+| Unnamed role | Henrietta Jacobson |
+| Unnamed role | Joel Grey |
+| Unnamed role | Audrey Christie |
+| Unnamed role | Natalie Ross |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alan Baker | Fred Starbuck | Understudy/Swing |
+| Buddy Baker | Martin Huston | Understudy/Swing |
+| Connie Dayton; Peggy Evans | Natalie Ross | Understudy/Swing |
+| Mr. Baker | E M Margolese | Understudy/Swing |
+| Mrs. Baker | Carolyn Brenner | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Connie Dayton; Peggy Evans | Millette Alexander | Replacement Performer |
 
 ## Music
 
@@ -246,12 +367,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Stanley Prager |
 | director | Stanley Prager |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stanley Simmons |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Stanley Simmons |
 | lighting designer | Ralph Alswang |
 
@@ -259,6 +384,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Lenny Debin Inc |
+| Company Manager | Stewart Long |
+| General Manager | Walter Fried |
+| Press Assistant | Judith S Davidson |
+| Press Representative | Dick Weaver, Merle Debuskey, Seymour Krawitz |
+| Producer | Michael Ellis, William Hammerstein |
 | casting | Lenny Debin Inc |
 | company manager | Stewart Long |
 | general manager | Walter Fried |
@@ -270,6 +401,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | E M Margolese |
+| Production Stage Manager | Frederic de Wilde, James Russo |
+| Stage Manager | E M Margolese, Ron Welsh |
 | production stage manager | Frederic de Wilde |
 | stage manager | Ronnie Welsh |
 
@@ -281,6 +415,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Neil Simon |
 | playwright | Neil Simon |
 | theatre owner / operator | Michael Myerberg |
 
@@ -302,8 +437,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -311,7 +444,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

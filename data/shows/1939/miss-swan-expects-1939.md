@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-02-20"
-  closing: null
+  closing: "1939-02-25"
 counts:
   previews: null
   performances: 8
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1939-02-20"
-      end: null
+      end: "1939-02-25"
       note: null
   pre_broadway:
     flagged: false
@@ -171,14 +171,25 @@ people:
       role: "director (staging)"
       name: "Sam Spewack"
       person_id: "98206"
+    - department: "direction"
+      role: "Staging"
+      name: "Sam Spewack"
+      person_id: "98206"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
     - role: "producer"
       name: "William H. Harris Jr."
       person_id: "110752"
+    - role: "Producer"
+      name: "William Harris, Jr."
+      person_id: "pbp-williamharrisjr"
   crew: []
   orchestra: []
   replacements: []
@@ -215,7 +226,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -237,7 +247,7 @@ sources:
 
 # Miss Swan Expects
 
-*Unknown · opened 20 February 1939 at the Cort Theatre (Broadway), New York*
+*Unknown · opened 20 February 1939 at the Cort Theatre, New York*
 
 ## Run
 
@@ -245,12 +255,13 @@ sources:
 | --- | --- |
 | Opened | 1939-02-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-02-25 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -286,6 +297,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -294,18 +309,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sam Spewack |
 | director (staging) | Sam Spewack |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | William Harris, Jr. |
 | producer | William H. Harris Jr. |
 
 ## Stage Crew
@@ -320,6 +338,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bella Spewack, Sam Spewack |
 | playwright | Bella Spewack |
 
 ## Box Office
@@ -340,7 +359,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

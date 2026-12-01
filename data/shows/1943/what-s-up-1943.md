@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1943-11-11"
+      end: "1944-01-04"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "National Theatre"
-        city: "Washington"
-        start: "1943-11-11"
-        end: "1944-01-04"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -184,6 +184,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Susan"
+      performer: "Patricia Marshall"
+      person_id: "87043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Lt. Ed. Anderson"
+      performer: "Donald Weissmuller"
+      person_id: "24400"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -208,6 +222,18 @@ people:
       role: "musical director"
       name: "Will Irwin"
       person_id: "109984"
+    - department: "music"
+      role: "Musical Director"
+      name: "Will Irwin"
+      person_id: "109984"
+    - department: "music"
+      role: "Orchestration"
+      name: "Van Cleave"
+      person_id: "106666"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Bobby Tucker"
+      person_id: "12346"
     - department: "direction"
       role: "director"
       name: "George Balanchine"
@@ -216,6 +242,22 @@ people:
       role: "director (book direction)"
       name: "Robert H Gordon"
       person_id: "94187"
+    - department: "direction"
+      role: "Director"
+      name: "George Balanchine"
+      person_id: "38332"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
+    - department: "direction"
+      role: "Book Director"
+      name: "Robert H Gordon"
+      person_id: "94187"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dick Andros"
+      person_id: "pbp-dickandros"
     - department: "design"
       role: "lighting designer"
       name: "Al Alloy"
@@ -228,8 +270,23 @@ people:
       role: "costume designer"
       name: "Grace Houston"
       person_id: "41564"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Grace Houston"
+      person_id: "41564"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Albert Alloy"
+      person_id: "1997"
   producers:
     - role: "producer"
+      name: "Mark Warnow"
+      person_id: "74835"
+    - role: "Producer"
       name: "Mark Warnow"
       person_id: "74835"
   crew: []
@@ -264,13 +321,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -279,7 +334,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -292,7 +346,7 @@ sources:
 
 # What's Up
 
-*Original musical · opened 11 November 1943 at the National Theatre, Washington*
+*Original musical · opened 11 November 1943 at the National Theatre, New York*
 
 ## Run
 
@@ -300,20 +354,17 @@ sources:
 | --- | --- |
 | Opened | 1943-11-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-01-04 |
 | Performances | 63 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | National Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| National Theatre | Washington | 1943-11-11 | 1944-01-04 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -323,6 +374,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Doctor | Frank Kreig |
 | Eleanor | Mitzi Perry |
 | First Lt. Ed. Anderson | Don Weissmuller |
+| First Lt. Ed. Anderson | Donald Weissmuller |
 | Harriet Spinner | Claire Meade |
 | Jayne | Mary Roche |
 | Jennifer | Phyllis Hill |
@@ -340,6 +392,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Sgt. Moroney | Johnny Morgan |
 | Sgt. Willie Klink | Larry Douglas |
 | Susan | Pat Marshall |
+| Susan | Patricia Marshall |
 | Virginia Miller | Gloria Warren |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -348,10 +401,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Will Irwin |
+| Orchestration | Van Cleave |
+| Vocal Arrangements | Bobby Tucker |
 | composer | Frederick Loewe |
 | lyricist | Alan Jay Lerner |
 | musical director | Will Irwin |
@@ -362,6 +422,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Director | Robert H Gordon |
+| Choreographer | Dick Andros, George Balanchine |
+| Director | George Balanchine |
 | director | George Balanchine |
 | director (book direction) | Robert H Gordon |
 
@@ -369,6 +432,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Grace Houston |
+| Lighting Design | Albert Alloy |
+| Scenic Design | Boris Aronson |
 | costume designer | Grace Houston |
 | lighting designer | Al Alloy |
 | scenic designer | Boris Aronson |
@@ -377,6 +443,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Mark Warnow |
 | producer | Mark Warnow |
 
 ## Stage Crew
@@ -391,6 +458,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Alan Jay Lerner, Arthur Pierson |
+| Lyrics | Alan Jay Lerner |
+| Music | Frederick Loewe |
 | bookwriter | Arthur Pierson |
 
 ## Box Office
@@ -412,7 +482,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -421,9 +490,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

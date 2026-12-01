@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-08-04"
   opening: "1983-08-22"
   closing: "1983-09-18"
 counts:
-  previews: null
+  previews: 21
   performances: 32
   intermissions: 0
 runtime_minutes: null
@@ -156,7 +156,126 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Knox; Member of \"Welsh Chorus\""
+      performer: "Donald Buka"
+      person_id: "24186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"Welsh Chorus\"; Old Tom"
+      performer: "John Eames"
+      person_id: "57361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"Ash Grove Quartet\"; Member of \"Welsh Chorus\"; Sarah Pugh"
+      performer: "Myvanwy Jenn"
+      person_id: "83237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Idwal Morris; Member of \"Ash Grove Quartet\"; Member of \"Welsh Chorus\""
+      performer: "Neal Jones"
+      person_id: "84014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Mother; Member of \"Ash Grove Quartet\"; Member of \"Welsh Chorus\""
+      performer: "Kristin Linklater"
+      person_id: "64157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Owen; Member of \"Ash Grove Quartet\"; Member of \"Welsh Chorus\""
+      performer: "Robert McNeill"
+      person_id: "94525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Glyn Thomas; Member of \"Welsh Chorus\""
+      performer: "Michael Nostrand"
+      person_id: "79016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"Welsh Chorus\"; Robbart Robbatch"
+      performer: "Ciaran O'Reilly"
+      person_id: "18247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"Welsh Chorus\"; Myfanwy"
+      performer: "Connie Roderick"
+      person_id: "19468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Groom; Dix; Member of \"Welsh Chorus\""
+      performer: "Michael Rothhaar"
+      person_id: "79130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"Welsh Chorus\"; Will Hughes"
+      performer: "Loris Sallahian"
+      person_id: "68674"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Morgan Evans"
+      performer: "Neal Jones"
+      person_id: "84014"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Moffat; Sarah Pugh"
+      performer: "Kristin Linklater"
+      person_id: "64157"
+      covers: null
+      start: null
+      end: null
+    - character: "Old Tom; The Squire"
+      performer: "Donald Buka"
+      person_id: "24186"
+      covers: null
+      start: null
+      end: null
+    - character: "John Goronwy Jones"
+      performer: "John Eames"
+      person_id: "57361"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Ronberry; Mrs. Watty"
+      performer: "Myvanwy Jenn"
+      person_id: "83237"
+      covers: null
+      start: null
+      end: null
+    - character: "Bessie Watty; Glyn Thomas; John Owen"
+      performer: "Connie Roderick"
+      person_id: "19468"
+      covers: null
+      start: null
+      end: null
+    - character: "Idwal Morris; Robbart Robbatch; Will Hughes"
+      performer: "Michael Rothhaar"
+      person_id: "79130"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -164,8 +283,20 @@ people:
       role: "musical supervisor"
       name: "Don Jones"
       person_id: "23999"
+    - department: "music"
+      role: "Musical Director"
+      name: "Don Jones"
+      person_id: "23999"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Don Jones"
+      person_id: "23999"
     - department: "direction"
       role: "director"
+      name: "Vivian Matalon"
+      person_id: "108185"
+    - department: "direction"
+      role: "Director"
       name: "Vivian Matalon"
       person_id: "108185"
     - department: "design"
@@ -188,11 +319,45 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Miss Tyson's Wig Design"
+      name: "André Douglas"
+      person_id: "pbp-andredouglas"
+    - department: "design"
+      role: "Miss Tyson's Make-Up Design"
+      name: "Joey Mills"
+      person_id: "pbp-joeymills"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "executive producer"
+      name: "M Bufman"
+      person_id: "70583"
+    - role: "Producer"
+      name: "Elizabeth Theatre Group"
+      person_id: "pbp-elizabeththeatregroup"
+    - role: "Executive Producer"
       name: "M Bufman"
       person_id: "70583"
   crew:
@@ -205,6 +370,15 @@ people:
     - role: "stage manager"
       name: "Henry Velez"
       person_id: "46426"
+    - role: "Production Stage Manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "Stage Manager"
+      name: "Henry Velez"
+      person_id: "46426"
+    - role: "Assistant Stage Manager"
+      name: "Connie Roderick"
+      person_id: "19468"
   orchestra: []
   replacements: []
 box_office:
@@ -236,11 +410,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -274,7 +445,8 @@ The Corn Is Green is a 1938 semi-autobiographical play by Welsh dramatist and ac
 | Field | Value |
 | --- | --- |
 | Opened | 1983-08-22 |
-| Previewed from | — |
+| Previewed from | 1983-08-04 |
+| Previews | 21 |
 | Closed | 1983-09-18 |
 | Performances | 32 |
 | Intermissions | 0 |
@@ -291,16 +463,27 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Groom | Michael Rothhaar |
+| A Groom; Dix; Member of "Welsh Chorus" | Michael Rothhaar |
+| A Mother; Member of "Ash Grove Quartet"; Member of "Welsh Chorus" | Kristin Linklater |
 | Bessie Watty | Mia Dillon |
 | Glyn Thomas | Michael Nostrand |
+| Glyn Thomas; Member of "Welsh Chorus" | Michael Nostrand |
 | Idwal Morris | Neal Jones |
+| Idwal Morris; Member of "Ash Grove Quartet"; Member of "Welsh Chorus" | Neal Jones |
 | John Goronwy Jones | Frank Hamilton |
+| John Owen; Member of "Ash Grove Quartet"; Member of "Welsh Chorus" | Robert McNeill |
+| Knox; Member of "Welsh Chorus" | Donald Buka |
 | Member of "Ash Grove Quartet" | Kristin Linklater |
 | Member of "Ash Grove Quartet" | Myvanwy Jenn |
+| Member of "Ash Grove Quartet"; Member of "Welsh Chorus"; Sarah Pugh | Myvanwy Jenn |
 | Member of "Welsh Chorus" | Ciaran O'Reilly |
 | Member of "Welsh Chorus" | Donald Buka |
 | Member of "Welsh Chorus" | John Eames |
 | Member of "Welsh Chorus" | Robert McNeill |
+| Member of "Welsh Chorus"; Myfanwy | Connie Roderick |
+| Member of "Welsh Chorus"; Old Tom | John Eames |
+| Member of "Welsh Chorus"; Robbart Robbatch | Ciaran O'Reilly |
+| Member of "Welsh Chorus"; Will Hughes | Loris Sallahian |
 | Miss Moffat | Cicely Tyson |
 | Miss Ronberry | Elizabeth Seal |
 | Morgan Evans | Peter Gallagher |
@@ -313,24 +496,46 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bessie Watty; Glyn Thomas; John Owen | Connie Roderick | Understudy/Swing |
+| Idwal Morris; Robbart Robbatch; Will Hughes | Michael Rothhaar | Understudy/Swing |
+| John Goronwy Jones | John Eames | Understudy/Swing |
+| Miss Moffat; Sarah Pugh | Kristin Linklater | Understudy/Swing |
+| Miss Ronberry; Mrs. Watty | Myvanwy Jenn | Understudy/Swing |
+| Morgan Evans | Neal Jones | Understudy/Swing |
+| Old Tom; The Squire | Donald Buka | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Don Jones |
+| Musical Supervisor | Don Jones |
 | musical supervisor | Don Jones |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Vivian Matalon |
 | director | Vivian Matalon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Paul Huntley |
+| Lighting Design | Richard Nelson |
+| Miss Tyson's Make-Up Design | Joey Mills |
+| Miss Tyson's Wig Design | André Douglas |
+| Scenic Design | William Ritman |
+| Sound Design | Jack Mann |
 | costume designer | Theoni V Aldredge |
 | hair designer | Paul Huntley |
 | lighting designer | Richard Nelson |
@@ -341,6 +546,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Hughes / Moss Casting |
+| Company Manager | G Warren McClane |
+| Executive Producer | M Bufman |
+| General Manager | Alexander Morr |
+| National Press Representative | Charles Cinnamon |
+| Press Representative | Fred Nathan &amp; Associates |
+| Press Representative for Elizabeth Theatre Group | Chen Sam &amp; Associates |
+| Producer | Elizabeth Theatre Group |
 | advertising | Ash  LeDonne |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | G Warren McClane |
@@ -354,6 +568,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Connie Roderick |
+| Production Stage Manager | Charles Blackwell |
+| Stage Manager | Henry Velez |
 | assistant stage manager | Connie Roderick |
 | production stage manager | Charles Blackwell |
 | stage manager | Henry Velez |
@@ -366,6 +583,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Speech Consultant | Kristin Linklater |
+| Technical Supervisor | Jeremiah J Harris |
+| Writer | Emlyn Williams |
 | playwright | Emlyn Williams |
 | production photographer | Martha Swope |
 | speech consultant | Kristin Linklater |
@@ -390,15 +611,13 @@ L.C. Moffat is a strong-willed English school teacher working in a poverty-stric
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

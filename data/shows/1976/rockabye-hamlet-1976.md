@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-01-26"
   opening: "1976-02-17"
   closing: "1976-02-21"
 counts:
@@ -318,7 +318,41 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Singer"
+      performer: "B. G. Gibson"
+      person_id: "pbp-bggibson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honeybelle Huckster; Playeress; Singer"
+      performer: "Judy Gibson"
+      person_id: "60783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pocker Rocker; Singer"
+      performer: "Bruce Paine"
+      person_id: "13228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grave Digger; Singer"
+      performer: "William Parry"
+      person_id: "111294"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Hamlet; Laertes"
+      performer: "Philip Casnoff"
+      person_id: "89686"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -334,6 +368,18 @@ people:
       role: "dance music arranger"
       name: "Doug Katsaros"
       person_id: "25589"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Bill Schneider"
+      person_id: "11268"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
     - department: "direction"
       role: "choreographer"
       name: "Gower Champion"
@@ -344,6 +390,18 @@ people:
       person_id: "64662"
     - department: "direction"
       role: "choreographer (co-choreographer)"
+      name: "Tony Stevens"
+      person_id: "105971"
+    - department: "direction"
+      role: "Director"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Co-Choreographer"
       name: "Tony Stevens"
       person_id: "105971"
     - department: "design"
@@ -374,6 +432,34 @@ people:
       role: "hair designer"
       name: "Ted Azar"
       person_id: "103171"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kert F Lundell"
+      person_id: "63570"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Set Projections"
+      name: "Mark Ravitz"
+      person_id: "74767"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ted Azar"
+      person_id: "103171"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. Champlain Productions"
@@ -384,6 +470,12 @@ people:
     - role: "producer (in association with)"
       name: "Marilyn Strauss"
       person_id: "73883"
+    - role: "Producer"
+      name: "Lester Osterman Productions"
+      person_id: "66857"
+    - role: "Producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
   crew:
     - role: "stage manager"
       name: "Bethe Ward"
@@ -392,6 +484,15 @@ people:
       name: "David Taylor"
       person_id: "22335"
     - role: "assistant stage manager"
+      name: "Tony Manzi"
+      person_id: "105924"
+    - role: "Production Stage Manager"
+      name: "David Taylor"
+      person_id: "22335"
+    - role: "Stage Manager"
+      name: "Bethe Ward"
+      person_id: "10365"
+    - role: "Assistant Stage Manager"
       name: "Tony Manzi"
       person_id: "105924"
   orchestra: []
@@ -425,11 +526,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -464,7 +563,8 @@ Rockabye Hamlet is a rock musical with a book, lyrics, and music by Cliff Jones.
 | Field | Value |
 | --- | --- |
 | Opened | 1976-02-17 |
-| Previewed from | — |
+| Previewed from | 1976-01-26 |
+| Previews | unknown |
 | Closed | 1976-02-21 |
 | Performances | 7 |
 | Intermissions | 1 |
@@ -499,8 +599,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Sandi Orcutt |
 | Gertrude | Leata Galloway |
 | Grave Digger | William Parry |
+| Grave Digger; Singer | William Parry |
 | Guildenstern | Winston DeWitt Hemsley |
 | Hamlet | Larry Marshall |
+| Honeybelle Huckster; Playeress; Singer | Judy Gibson |
 | Horatio | Rory Dodd |
 | Laertes | Kim Milford |
 | Laertes | Philip Casnoff |
@@ -508,6 +610,7 @@ No pre-Broadway engagement recorded.
 | Player | Irving Lee |
 | Playeress | Judy Gibson |
 | Pocker Rocker | Bruce Paine |
+| Pocker Rocker; Singer | Bruce Paine |
 | Polonius | Randal Wilson |
 | Priest | Meat Loaf |
 | Roadie | Chet D'Elia |
@@ -520,18 +623,28 @@ No pre-Broadway engagement recorded.
 | Singer | Judy De Angelis |
 | Singer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Singer | Pat Gorman |
+| Singer | B. G. Gibson |
 | Swing Dancer | Chuck Thorpe |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hamlet; Laertes | Philip Casnoff | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Bill Schneider |
+| Musical Director | Gordon Lowry Harrell |
+| Vocal Arrangements | Gordon Lowry Harrell |
 | associate conductor | Bill Schneider |
 | dance music arranger | Doug Katsaros |
 | lyricist | Cliff Jones |
@@ -540,6 +653,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Gower Champion |
+| Co-Choreographer | Tony Stevens |
+| Director | Gower Champion |
 | assistant to the director | Larry Carpenter |
 | choreographer | Gower Champion |
 | choreographer (co-choreographer) | Tony Stevens |
@@ -548,6 +664,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph G Aulisi |
+| Hair Design | Ted Azar |
+| Lighting Design | Jules Fisher |
+| Make-Up Design | Ted Azar |
+| Scenic Design | Kert F Lundell |
+| Set Projections | Mark Ravitz |
+| Sound Design | Abe Jacob |
 | costume designer | Joseph G Aulisi |
 | hair designer | Ted Azar |
 | lighting designer | Jules Fisher |
@@ -560,6 +683,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Casting | Feuer &amp; Ritzer |
+| General Manager | Leonard Soloway |
+| General Press Representative | Betty Lee Hunt |
+| Producer | Joseph Kipness, Lester Osterman Productions |
 | advertising | Matthew Serino |
 | casting | Feuer  Ritzer |
 | general manager | Leonard Soloway |
@@ -572,6 +700,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Tony Manzi |
+| Production Stage Manager | David Taylor |
+| Stage Manager | Bethe Ward |
 | assistant stage manager | Tony Manzi |
 | production stage manager | David Taylor |
 | stage manager | Bethe Ward |
@@ -584,6 +715,19 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | Alan Raph, Horace Ott, Jim Tyler, Thomas Pierson, William David Brohn |
+| Book | Cliff Jones |
+| Dance Arrangements | Doug Katsaros |
+| Dance Captain | Mary Jane Houdina |
+| Graphic Artist | Doug Johnson |
+| Lyrics | Cliff Jones |
+| Music | Cliff Jones |
+| Music Contractor | Martin Grupp |
+| Musical Coordinator | Eron Tabor |
+| Produced by Arrangement with | Champlain Productions, Ltd. |
+| Produced in Association with | Marilyn Strauss, Martin Richards, Victor D'Arc |
+| Special Effects | Robert Joyce |
+| Swordplay | Larry Carpenter |
 | assistant to mr. aulisi | Gloria Gresham |
 | assistant to mr. jacob | David Congdon |
 | assistant to mr. lundell | Patricia Woodbridge |
@@ -611,8 +755,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -620,7 +763,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

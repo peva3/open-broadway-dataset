@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-04-26"
   opening: "1967-05-02"
   closing: "1967-05-13"
 counts:
-  previews: null
+  previews: 5
   performances: 5
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1967-05-02"
       end: "1967-05-13"
@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nicholas Gadsby"
+      performer: "Herb Foster"
+      person_id: "46490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deborah (Mrs. Henry Harford)"
+      performer: "Sloane Shelton"
+      person_id: "100420"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,8 +122,16 @@ people:
       role: "composer (incidental music)"
       name: "Dean Fuller"
       person_id: "22570"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Dean Fuller"
+      person_id: "22570"
     - department: "direction"
       role: "director"
+      name: "Jack Sydow"
+      person_id: "50695"
+    - department: "direction"
+      role: "Director"
       name: "Jack Sydow"
       person_id: "50695"
     - department: "design"
@@ -124,10 +146,34 @@ people:
       role: "scenic designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Frances Ann Dougherty"
       person_id: "34531"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
+      name: "Michael Dewell"
+      person_id: "pbp-michaeldewell"
+    - role: "Producer"
+      name: "Frances Ann Dougherty"
+      person_id: "34531"
+    - role: "Assistant Producer"
+      name: "Gina Shield"
+      person_id: "pbp-ginashield"
   crew:
     - role: "stage manager"
       name: "James Haire"
@@ -135,6 +181,12 @@ people:
     - role: "production manager"
       name: "William Armitage"
       person_id: "110188"
+    - role: "Production Manager"
+      name: "William Armitage"
+      person_id: "110188"
+    - role: "Stage Manager"
+      name: "James Haire"
+      person_id: "51610"
   orchestra: []
   replacements: []
 box_office:
@@ -169,7 +221,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -194,7 +245,7 @@ sources:
 
 # A Touch of the Poet
 
-*Revival play · opened 02 May 1967 at the ANTA Washington Square Theatre, New York*
+*Revival play · opened 02 May 1967 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -207,12 +258,13 @@ The play has been produced on Broadway four times. The original production, dire
 | Field | Value |
 | --- | --- |
 | Opened | 1967-05-02 |
-| Previewed from | — |
+| Previewed from | 1967-04-26 |
+| Previews | 5 |
 | Closed | 1967-05-13 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -226,8 +278,10 @@ No pre-Broadway engagement recorded.
 | Cornelius Melody | Denholm Elliott |
 | Dan Roche | John Straub |
 | Deborah | Sloane Shelton |
+| Deborah (Mrs. Henry Harford) | Sloane Shelton |
 | Jamie Cregan | G Wood |
 | Mickey Maloy | Geoff Garland |
+| Nicholas Gadsby | Herb Foster |
 | Nicholas Gadsby | Herbert Foster |
 | Nora Melody | Priscilla Morrill |
 | Paddy O'Dowd | Les Barkdull |
@@ -240,22 +294,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Dean Fuller |
 | composer (incidental music) | Dean Fuller |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Jack Sydow |
 | director | Jack Sydow |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Will Steven Armstrong |
 | costume designer | Alvin Colt |
 | lighting designer | Tharon Musser |
 | scenic designer | Will Steven Armstrong |
@@ -264,6 +327,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Producer | Gina Shield |
+| Press Representative | Bob Pasoli, Mary Bryant |
+| Producer | Frances Ann Dougherty, Michael Dewell, The American National Theatre and Academy |
 | press representative | Bob Pasoli |
 | producer | Frances Ann Dougherty |
 
@@ -271,6 +337,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | William Armitage |
+| Stage Manager | James Haire |
 | production manager | William Armitage |
 | stage manager | James Haire |
 
@@ -282,6 +350,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 
 ## Box Office
@@ -302,7 +371,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

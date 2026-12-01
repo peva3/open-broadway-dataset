@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: "2019-06-28"
   opening: "2019-07-25"
-  closing: null
+  closing: "2026-08-30"
 counts:
   previews: null
   performances: 0
@@ -22,7 +22,7 @@ venues:
     - name: "Al Hirschfeld Theatre"
       city: "New York"
       start: "2019-07-25"
-      end: null
+      end: "2026-08-30"
       note: null
   pre_broadway:
     flagged: false
@@ -233,7 +233,97 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Satine"
+      performer: "Ashley Loren"
+      person_id: "7483"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Satine; Arabia"
+      performer: "Amber Ardolino"
+      person_id: "4219"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Nini"
+      performer: "Karli Dinardo"
+      person_id: "pbp-karlidinardo"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Baby Doll"
+      performer: "Evan Kinnane"
+      person_id: "pbp-evankinnane"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Santiago"
+      performer: "Caleb Marshall-Villarreal"
+      person_id: "pbp-calebmarshallvillarreal"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kaitlin Mesh"
+      person_id: "61701"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Christian; Harold Zidler; The Duke of Monroth"
+      performer: "Dylan Paul"
+      person_id: "26005"
+      covers: null
+      start: null
+      end: null
+    - character: "Toulouse-Lautrec"
+      performer: "Olutayo Bosede"
+      person_id: "86050"
+      covers: null
+      start: null
+      end: null
+    - character: "Christian; The Duke of Monroth"
+      performer: "Aaron C. Finley"
+      person_id: "pbp-aaroncfinley"
+      covers: null
+      start: null
+      end: null
+    - character: "La Chocolat"
+      performer: "Bahiyah Hibah"
+      person_id: "8076"
+      covers: null
+      start: null
+      end: null
+    - character: "La Chocolat; Arabia"
+      performer: "Ericka Hunter Yang"
+      person_id: "pbp-erickahunteryang"
+      covers: null
+      start: null
+      end: null
+    - character: "Nini; Baby Doll"
+      performer: "Morgan Marcell"
+      person_id: "81804"
+      covers: null
+      start: null
+      end: null
+    - character: "Santiago"
+      performer: "Brandt Martinez"
+      person_id: "12681"
+      covers: null
+      start: null
+      end: null
+    - character: "Nini"
+      performer: "Jodi McFadden"
+      person_id: "56190"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold Zidler; The Duke of Monroth; Toulouse-Lautrec"
+      performer: "Kevyn Morrow"
+      person_id: "63734"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -241,6 +331,54 @@ people:
       role: "music supervisor"
       name: "Justin Levine"
       person_id: "61580"
+    - department: "music"
+      role: "Conductor"
+      name: "Cian McCarthy"
+      person_id: "pbp-cianmccarthy"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jeff Tanski"
+      person_id: "54235"
+    - department: "music"
+      role: "Conductor"
+      name: "Julie McBride"
+      person_id: "61218"
+    - department: "music"
+      role: "Conductor"
+      name: "Andrew Graham"
+      person_id: "pbp-andrewgraham"
+    - department: "music"
+      role: "Conductor"
+      name: "Lily Ling"
+      person_id: "pbp-lilyling"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Justin Levine"
+      person_id: "61580"
+    - department: "music"
+      role: "Co-Orchestrations"
+      name: "Matt Stine"
+      person_id: "76630"
+    - department: "music"
+      role: "Co-Orchestrations"
+      name: "Charlie Rosen"
+      person_id: "17233"
+    - department: "music"
+      role: "Co-Orchestrations"
+      name: "Katie Kresek"
+      person_id: "pbp-katiekresek"
+    - department: "music"
+      role: "Music Director"
+      name: "Andrew Graham"
+      person_id: "pbp-andrewgraham"
+    - department: "music"
+      role: "Music Director"
+      name: "Julie McBride"
+      person_id: "61218"
+    - department: "music"
+      role: "Associate Music Supervisor"
+      name: "Cian McCarthy"
+      person_id: "pbp-cianmccarthy"
     - department: "direction"
       role: "director"
       name: "Alex Timbers"
@@ -249,6 +387,62 @@ people:
       role: "choreographer"
       name: "Sonya Tayeh"
       person_id: "100589"
+    - department: "direction"
+      role: "Director"
+      name: "Alex Timbers"
+      person_id: "2555"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sonya Tayeh"
+      person_id: "100589"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Ashley Rodbro"
+      person_id: "pbp-ashleyrodbro"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Catie Davis"
+      person_id: "15531"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Mia DeWeese"
+      person_id: "78373"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Katie Spelman"
+      person_id: "pbp-katiespelman"
+    - department: "direction"
+      role: "Director of Equity, Diversity & Inclusion"
+      name: "Austin Rivers"
+      person_id: "pbp-austinrivers"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Samantha Saltzman"
+      person_id: "pbp-samanthasaltzman"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Matt DiCarlo"
+      person_id: "pbp-mattdicarlo"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Matt DiCarlo"
+      person_id: "pbp-mattdicarlo"
+    - department: "direction"
+      role: "Associate Director"
+      name: "David Ruttura"
+      person_id: "22229"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "NJ Agwuna"
+      person_id: "pbp-njagwuna"
+    - department: "direction"
+      role: "Director of Equity, Diversity & Inclusion"
+      name: "Chloe Beck"
+      person_id: "pbp-chloebeck"
+    - department: "direction"
+      role: "Ticketing & Revenue Director"
+      name: "Brian DeVito"
+      person_id: "pbp-briandevito"
     - department: "design"
       role: "costume designer"
       name: "Catherine Zuber"
@@ -269,6 +463,70 @@ people:
       role: "sound designer"
       name: "Peter Hylenski"
       person_id: "89234"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Sarah Cimino"
+      person_id: "pbp-sarahcimino"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Brandon McNeel"
+      person_id: "pbp-brandonmcneel"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Wilberth Gonzalez"
+      person_id: "pbp-wilberthgonzalez"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "AC Gottlieb"
+      person_id: "pbp-acgottlieb"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Nick Solyom"
+      person_id: "84715"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Katy Atwell"
+      person_id: "pbp-katyatwell"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Justin Stasiw"
+      person_id: "pbp-justinstasiw"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Michael Buonincontro"
+      person_id: "pbp-michaelbuonincontro"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Dara Affholter"
+      person_id: "pbp-daraaffholter"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Dara Affholter"
+      person_id: "pbp-daraaffholter"
   producers:
     - role: "executive producer"
       name: "Bill Damaschke"
@@ -276,9 +534,559 @@ people:
     - role: "music producer"
       name: "Matt Stine"
       person_id: "76630"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Music Producer"
+      name: "Matt Stine"
+      person_id: "76630"
+    - role: "Co-Producer"
+      name: "Aaron Lustbader"
+      person_id: "490"
+    - role: "Producer"
+      name: "Carmen Pavlovic"
+      person_id: "pbp-carmenpavlovic"
+    - role: "Producer"
+      name: "Gerry Ryan"
+      person_id: "pbp-gerryryan"
+    - role: "Producer"
+      name: "Global Creatures"
+      person_id: "pbp-globalcreatures"
+    - role: "Executive Producer"
+      name: "Bill Damaschke"
+      person_id: "11095"
+    - role: "Co-Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Co-Producer"
+      name: "Darren Bagert"
+      person_id: "pbp-darrenbagert"
+    - role: "Co-Producer"
+      name: "Erica Lynn Schwartz/Matt Picheny/Stephanie Rosenberg"
+      person_id: "pbp-ericalynnschwartzmattpichenystephanierosenberg"
+    - role: "Co-Producer"
+      name: "Adam Blanshay Productions/Nicolas &amp; Charles Talar"
+      person_id: "pbp-adamblanshayproductionsnicolasampcharlestalar"
+    - role: "Co-Producer"
+      name: "Iris Smith"
+      person_id: "48637"
+    - role: "Co-Producer"
+      name: "Aleri Entertainment"
+      person_id: "pbp-alerientertainment"
+    - role: "Co-Producer"
+      name: "CJ ENM"
+      person_id: "pbp-cjenm"
+    - role: "Co-Producer"
+      name: "Harmonia Holdings/Sophie Qi"
+      person_id: "pbp-harmoniaholdingssophieqi"
+    - role: "Co-Producer"
+      name: "Baz &amp; Co./Len Blavatnik"
+      person_id: "pbp-bazampcolenblavatnik"
+    - role: "Co-Producer"
+      name: "AF Creative Media/International Theatre Fund"
+      person_id: "pbp-afcreativemediainternationaltheatrefund"
+    - role: "Co-Producer"
+      name: "Endeavor Content"
+      person_id: "pbp-endeavorcontent"
+    - role: "Co-Producer"
+      name: "Tom &amp; Pam Faludy"
+      person_id: "pbp-tomamppamfaludy"
+    - role: "Co-Producer"
+      name: "Gilad-Rogowsky/InStone Productions"
+      person_id: "pbp-giladrogowskyinstoneproductions"
+    - role: "Co-Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Co-Producer"
+      name: "MEHR-BB Entertainment"
+      person_id: "pbp-mehrbbentertainment"
+    - role: "Co-Producer"
+      name: "Spencer B. Ross"
+      person_id: "pbp-spencerbross"
+    - role: "Co-Producer"
+      name: "Nederlander Presentations/IPN"
+      person_id: "pbp-nederlanderpresentationsipn"
+    - role: "Co-Producer"
+      name: "Eric Falkenstein/Suzanne Grant"
+      person_id: "pbp-ericfalkensteinsuzannegrant"
+    - role: "Co-Producer"
+      name: "Jennifer Fischer"
+      person_id: "pbp-jenniferfischer"
+    - role: "Co-Producer"
+      name: "Peter May/Sandy Robertson"
+      person_id: "pbp-petermaysandyrobertson"
+    - role: "Co-Producer"
+      name: "Triptyk Studios"
+      person_id: "106183"
+    - role: "Co-Producer"
+      name: "Carl Daikeler/Sandi Moran"
+      person_id: "pbp-carldaikelersandimoran"
+    - role: "Co-Producer"
+      name: "Desantis-Baugh Productions"
+      person_id: "pbp-desantisbaughproductions"
+    - role: "Co-Producer"
+      name: "Red Mountain Theatre Company/42nd.Club"
+      person_id: "pbp-redmountaintheatrecompany42ndclub"
+    - role: "Co-Producer"
+      name: "Candy Spelling/Tulchin Bartner"
+      person_id: "pbp-candyspellingtulchinbartner"
+    - role: "Co-Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Stage Manager"
+      name: "Davin De Santis"
+      person_id: "pbp-davindesantis"
+    - role: "Assistant Stage Manager"
+      name: "Julie Baldauff"
+      person_id: "61136"
+    - role: "Production Props"
+      name: "Buist Bickley"
+      person_id: "13458"
+    - role: "Production Props"
+      name: "Colin Roche"
+      person_id: "pbp-colinroche"
+    - role: "Assistant Stage Manager"
+      name: "Michelle Bosch"
+      person_id: "79412"
+    - role: "Production Stage Manager"
+      name: "Davin De Santis"
+      person_id: "pbp-davindesantis"
+    - role: "Stage Manager"
+      name: "Jason Pacella"
+      person_id: "pbp-jasonpacella"
+    - role: "Assistant Stage Manager"
+      name: "Kyle Largent"
+      person_id: "pbp-kylelargent"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Cian McCarthy"
+      person_id: "pbp-cianmccarthy"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Jeff Tanski"
+      person_id: "54235"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Matt Hong"
+      person_id: "76588"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Judy Yin-Chi Lee"
+      person_id: "pbp-judyyinchilee"
+      chair: null
+    - instrument: "Trumpet/Flugelhorn/Piccolo"
+      performer: "Manuel Ruiz"
+      person_id: "pbp-manuelruiz"
+      chair: null
+    - instrument: "Drums"
+      performer: "Jared Schonig"
+      person_id: "53073"
+      chair: null
+    - instrument: "Trombone/Bass Trombone"
+      performer: "Mike Davis"
+      person_id: "79583"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Craig Magnano"
+      person_id: "pbp-craigmagnano"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Sean Driscoll"
+      person_id: "pbp-seandriscoll"
+      chair: null
+    - instrument: "Concertmaster/Violin"
+      performer: "Katie Kresek"
+      person_id: "pbp-katiekresek"
+      chair: null
+    - instrument: "Violin 2"
+      performer: "Maxim Moston"
+      person_id: "77453"
+      chair: null
+    - instrument: "Viola/Violin 3"
+      performer: "Rachel Golub"
+      person_id: "pbp-rachelgolub"
+      chair: null
+    - instrument: "Cello"
+      performer: "Claire Bryant"
+      person_id: "pbp-clairebryant"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bobby Wooten III"
+      person_id: "12353"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Julie McBride"
+      person_id: "61218"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Andrew Graham"
+      person_id: "pbp-andrewgraham"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Rachel Drehmann"
+      person_id: "pbp-racheldrehmann"
+      chair: null
+    - instrument: "Trumpet/Flugelhorn/Piccolo"
+      performer: "Scott Wendholt"
+      person_id: "99084"
+      chair: null
+    - instrument: "Drums"
+      performer: "Mark Pardy"
+      person_id: "pbp-markpardy"
+      chair: null
+    - instrument: "Bass"
+      performer: "Tyrone Allen"
+      person_id: "pbp-tyroneallen"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Lily Ling"
+      person_id: "pbp-lilyling"
+      chair: null
+    - instrument: "Bass"
+      performer: "Michael Olatuja"
+      person_id: "pbp-michaelolatuja"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Rayven Bailey"
+      person_id: "pbp-rayvenbailey"
+      character: "Arabia; Ensemble; Satine"
+    - role: "Replacement Performer"
+      name: "Tasia Jungbauer"
+      person_id: "pbp-tasiajungbauer"
+      character: "Arabia; Ensemble; Swing; Satine; Arabia; La Chocolat"
+    - role: "Replacement Performer"
+      name: "Amber Ardolino"
+      person_id: "4219"
+      character: "Baby Doll"
+    - role: "Replacement Performer"
+      name: "Andres Quintero"
+      person_id: "pbp-andresquintero"
+      character: "Baby Doll; Ensemble"
+    - role: "Replacement Performer"
+      name: "David Merino"
+      person_id: "pbp-davidmerino"
+      character: "Baby Doll; Ensemble"
+    - role: "Replacement Performer"
+      name: "Taurean Everett"
+      person_id: "103128"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Alec Varcas"
+      person_id: "pbp-alecvarcas"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Clay Rice-Thomson"
+      person_id: "pbp-clayricethomson"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Cole Joseph Wachman"
+      person_id: "pbp-colejosephwachman"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jada Simone Clark"
+      person_id: "pbp-jadasimoneclark"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jennifer Wolfe"
+      person_id: "pbp-jenniferwolfe"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jenn Stafford Yip"
+      person_id: "pbp-jennstaffordyip"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Meghan Manning"
+      person_id: "pbp-meghanmanning"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Shaun-Avery Williams"
+      person_id: "pbp-shaunaverywilliams"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Tyler Logan"
+      person_id: "pbp-tylerlogan"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Heather Makalani"
+      person_id: "pbp-heathermakalani"
+      character: "Ensemble; Arabia; Baby Doll"
+    - role: "Replacement Performer"
+      name: "Keely Beirne"
+      person_id: "pbp-keelybeirne"
+      character: "Ensemble; Arabia; La Chocolat; Nini"
+    - role: "Replacement Performer"
+      name: "Nicci Claspell"
+      person_id: "pbp-nicciclaspell"
+      character: "Ensemble; Arabia; Satine Alternate; Satine; Arabia"
+    - role: "Replacement Performer"
+      name: "Kamal Lado"
+      person_id: "pbp-kamallado"
+      character: "Ensemble; Baby Doll"
+    - role: "Replacement Performer"
+      name: "Maya Bowles"
+      person_id: "pbp-mayabowles"
+      character: "Ensemble; Baby Doll; La Chocolat"
+    - role: "Replacement Performer"
+      name: "Christian Probst"
+      person_id: "pbp-christianprobst"
+      character: "Ensemble; Christian; The Duke of Monroth"
+    - role: "Replacement Performer"
+      name: "Bobby Daye"
+      person_id: "12268"
+      character: "Ensemble; Harold Zidler; Toulouse-Lautrec"
+    - role: "Replacement Performer"
+      name: "Frank Viveros"
+      person_id: "pbp-frankviveros"
+      character: "Ensemble; Harold Zidler; Toulouse-Lautrec"
+    - role: "Replacement Performer"
+      name: "Jeremy Gaston"
+      person_id: "pbp-jeremygaston"
+      character: "Ensemble; Harold Zidler; Toulouse-Lautrec; Harold Zidler; Toulouse-Lautrec"
+    - role: "Replacement Performer"
+      name: "Patrick Clanton"
+      person_id: "pbp-patrickclanton"
+      character: "Ensemble; Harold Zidler; Toulouse-Lautrec; Harold Zidler; Toulouse-Lautrec"
+    - role: "Replacement Performer"
+      name: "Bria Jené Williams"
+      person_id: "pbp-briajenewilliams"
+      character: "Ensemble; La Chocolat"
+    - role: "Replacement Performer"
+      name: "Brooke Taylor"
+      person_id: "pbp-brooketaylor"
+      character: "Ensemble; La Chocolat"
+    - role: "Replacement Performer"
+      name: "Janayé McAlpine"
+      person_id: "pbp-janayemcalpine"
+      character: "Ensemble; La Chocolat; Arabia"
+    - role: "Replacement Performer"
+      name: "Jordan Wynn"
+      person_id: "pbp-jordanwynn"
+      character: "Ensemble; La Chocolat; Arabia"
+    - role: "Replacement Performer"
+      name: "Kaitlin Mesh"
+      person_id: "61701"
+      character: "Ensemble; Nini"
+    - role: "Replacement Performer"
+      name: "Sarah Bowden"
+      person_id: "pbp-sarahbowden"
+      character: "Ensemble; Nini"
+    - role: "Replacement Performer"
+      name: "Kevin Curtis"
+      person_id: "pbp-kevincurtis"
+      character: "Ensemble; Pierre; Baby Doll"
+    - role: "Replacement Performer"
+      name: "Julius Anthony Rubio"
+      person_id: "61325"
+      character: "Ensemble; Santiago"
+    - role: "Replacement Performer"
+      name: "Ricardo A Zayas"
+      person_id: "92413"
+      character: "Ensemble; Santiago"
+    - role: "Replacement Performer"
+      name: "Alexander Gil Cruz"
+      person_id: "pbp-alexandergilcruz"
+      character: "Ensemble; Santiago"
+    - role: "Replacement Performer"
+      name: "Omar Nieves"
+      person_id: "pbp-omarnieves"
+      character: "Ensemble; Santiago"
+    - role: "Replacement Performer"
+      name: "Arianna Rosario"
+      person_id: "6526"
+      character: "Ensemble; Satine Alternate; Arabia"
+    - role: "Replacement Performer"
+      name: "Giovanni Bonaventura"
+      person_id: "pbp-giovannibonaventura"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Adam J. Levy"
+      person_id: "pbp-adamjlevy"
+      character: "Ensemble; Swing; Christian; The Duke on Monroth"
+    - role: "Replacement Performer"
+      name: "E.J. Hamilton"
+      person_id: "pbp-ejhamilton"
+      character: "Ensemble; Swing; La Chocolat; Arabia; Baby Doll"
+    - role: "Replacement Performer"
+      name: "Halli Toland"
+      person_id: "42990"
+      character: "Ensemble; Swing; Nini"
+    - role: "Replacement Performer"
+      name: "Olivia Cece"
+      person_id: "pbp-oliviacece"
+      character: "Ensemble; Swing; Nini"
+    - role: "Replacement Performer"
+      name: "Raúl Contreras"
+      person_id: "pbp-raulcontreras"
+      character: "Ensemble; Swing; Santiago"
+    - role: "Replacement Performer"
+      name: "Austin Durant"
+      person_id: "7781"
+      character: "Harold Zidler"
+    - role: "Replacement Performer"
+      name: "Khori Michelle Petinaud"
+      person_id: "63749"
+      character: "La Chocolat"
+    - role: "Replacement Performer"
+      name: "Donnie Hammond"
+      person_id: "pbp-donniehammond"
+      character: "La Chocolat; Ensemble"
+    - role: "Replacement Performer"
+      name: "Nick Martinez"
+      person_id: "pbp-nickmartinez"
+      character: "Pierre; Ensemble; Baby Doll"
+    - role: "Replacement Performer"
+      name: "Tommy Gedrich"
+      person_id: "pbp-tommygedrich"
+      character: "Santiago"
+    - role: "Replacement Performer"
+      name: "Caleb Marshall-Villarreal"
+      person_id: "pbp-calebmarshallvillarreal"
+      character: "Santiago; Ensemble"
+    - role: "Replacement Performer"
+      name: "Hailee Kaleem Wright"
+      person_id: "pbp-haileekaleemwright"
+      character: "Satine"
+    - role: "Replacement Performer"
+      name: "Oyoyo Joi"
+      person_id: "pbp-oyoyojoi"
+      character: "Satine"
+    - role: "Replacement Performer"
+      name: "Tilly Evans Krueger"
+      person_id: "104918"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Alexa De Barr"
+      person_id: "2567"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Justin Prescott"
+      person_id: "61593"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Mia DeWeese"
+      person_id: "78373"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Morgan Marcell"
+      person_id: "81804"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Benjamin Rivera"
+      person_id: "9440"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Sam J Cahn"
+      person_id: "98112"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Brandon Stonestreet"
+      person_id: "pbp-brandonstonestreet"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Brayden Newby"
+      person_id: "pbp-braydennewby"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Cameron Burke"
+      person_id: "pbp-cameronburke"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Cameron Mitchell Jackson"
+      person_id: "pbp-cameronmitchelljackson"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Carina R. Avila"
+      person_id: "pbp-carinaravila"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Dabria Aguilar"
+      person_id: "pbp-dabriaaguilar"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Joe Beauregard"
+      person_id: "pbp-joebeauregard"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jordan Fife Hunt"
+      person_id: "pbp-jordanfifehunt"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Lauren Celentano"
+      person_id: "pbp-laurencelentano"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Melissa Hunter McCann"
+      person_id: "pbp-melissahuntermccann"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Michael Bryan Wang"
+      person_id: "pbp-michaelbryanwang"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Nathaniel Hunt"
+      person_id: "pbp-nathanielhunt"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Nick Burrage"
+      person_id: "pbp-nickburrage"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Stephen Hernandez"
+      person_id: "pbp-stephenhernandez"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Tyler James Eisenreich"
+      person_id: "pbp-tylerjameseisenreich"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Valeria Yamin"
+      person_id: "pbp-valeriayamin"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Kara Menendez"
+      person_id: "pbp-karamenendez"
+      character: "Swing; Arabia"
+    - role: "Replacement Performer"
+      name: "Mark Doyle"
+      person_id: "pbp-markdoyle"
+      character: "Swing; Christian"
+    - role: "Replacement Performer"
+      name: "Jack Cahill-Lemme"
+      person_id: "pbp-jackcahilllemme"
+      character: "Swing; Christian; The Duke of Monroth"
+    - role: "Replacement Performer"
+      name: "Jeff Sullivan"
+      person_id: "pbp-jeffsullivan"
+      character: "Swing; Christian; The Duke of Monroth"
+    - role: "Replacement Performer"
+      name: "Adéa Michelle Sessoms"
+      person_id: "pbp-adeamichellesessoms"
+      character: "Swing; La Chocolat; Arabia"
+    - role: "Replacement Performer"
+      name: "Amy Quanbeck"
+      person_id: "4418"
+      character: "Swing; Nini"
+    - role: "Replacement Performer"
+      name: "Kelsey Orem"
+      person_id: "63122"
+      character: "Swing; Nini"
+    - role: "Replacement Performer"
+      name: "Tamrin Goldberg"
+      person_id: "pbp-tamringoldberg"
+      character: "Swing; Nini; Arabia; La Chocolat; Baby Doll"
+    - role: "Replacement Performer"
+      name: "Travis Ward Osborne"
+      person_id: "106110"
+      character: "Swing; Santiago"
+    - role: "Replacement Performer"
+      name: "Yurel Echezarreta"
+      person_id: "pbp-yurelechezarreta"
+      character: "Swing; Santiago"
 box_office:
   source: null
   first_week: null
@@ -518,13 +1326,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -561,12 +1365,13 @@ The musical premiered on July 10, 2018, at the Emerson Colonial Theatre in Bosto
 | --- | --- |
 | Opened | 2019-07-25 |
 | Previewed from | 2019-06-28 |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 2026-08-30 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Al Hirschfeld Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -610,18 +1415,137 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Christian; The Duke of Monroth | Aaron C. Finley | Understudy/Swing |
+| Harold Zidler; The Duke of Monroth; Toulouse-Lautrec | Kevyn Morrow | Understudy/Swing |
+| La Chocolat | Bahiyah Hibah | Understudy/Swing |
+| La Chocolat; Arabia | Ericka Hunter Yang | Understudy/Swing |
+| Nini | Jodi McFadden | Understudy/Swing |
+| Nini; Baby Doll | Morgan Marcell | Understudy/Swing |
+| Santiago | Brandt Martinez | Understudy/Swing |
+| Satine | Ashley Loren | Understudy/Swing |
+| Swing | Kaitlin Mesh | Understudy/Swing |
+| Swing; Baby Doll | Evan Kinnane | Understudy/Swing |
+| Swing; Christian; Harold Zidler; The Duke of Monroth | Dylan Paul | Understudy/Swing |
+| Swing; Nini | Karli Dinardo | Understudy/Swing |
+| Swing; Santiago | Caleb Marshall-Villarreal | Understudy/Swing |
+| Swing; Satine; Arabia | Amber Ardolino | Understudy/Swing |
+| Toulouse-Lautrec | Olutayo Bosede | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arabia; Ensemble; Satine | Rayven Bailey | Replacement Performer |
+| Arabia; Ensemble; Swing; Satine; Arabia; La Chocolat | Tasia Jungbauer | Replacement Performer |
+| Baby Doll | Amber Ardolino | Replacement Performer |
+| Baby Doll; Ensemble | Andres Quintero | Replacement Performer |
+| Baby Doll; Ensemble | David Merino | Replacement Performer |
+| Ensemble | Taurean Everett | Replacement Performer |
+| Ensemble | Alec Varcas | Replacement Performer |
+| Ensemble | Clay Rice-Thomson | Replacement Performer |
+| Ensemble | Cole Joseph Wachman | Replacement Performer |
+| Ensemble | Jada Simone Clark | Replacement Performer |
+| Ensemble | Jennifer Wolfe | Replacement Performer |
+| Ensemble | Jenn Stafford Yip | Replacement Performer |
+| Ensemble | Meghan Manning | Replacement Performer |
+| Ensemble | Shaun-Avery Williams | Replacement Performer |
+| Ensemble | Tyler Logan | Replacement Performer |
+| Ensemble; Arabia; Baby Doll | Heather Makalani | Replacement Performer |
+| Ensemble; Arabia; La Chocolat; Nini | Keely Beirne | Replacement Performer |
+| Ensemble; Arabia; Satine Alternate; Satine; Arabia | Nicci Claspell | Replacement Performer |
+| Ensemble; Baby Doll | Kamal Lado | Replacement Performer |
+| Ensemble; Baby Doll; La Chocolat | Maya Bowles | Replacement Performer |
+| Ensemble; Christian; The Duke of Monroth | Christian Probst | Replacement Performer |
+| Ensemble; Harold Zidler; Toulouse-Lautrec | Bobby Daye | Replacement Performer |
+| Ensemble; Harold Zidler; Toulouse-Lautrec | Frank Viveros | Replacement Performer |
+| Ensemble; Harold Zidler; Toulouse-Lautrec; Harold Zidler; Toulouse-Lautrec | Jeremy Gaston | Replacement Performer |
+| Ensemble; Harold Zidler; Toulouse-Lautrec; Harold Zidler; Toulouse-Lautrec | Patrick Clanton | Replacement Performer |
+| Ensemble; La Chocolat | Bria Jené Williams | Replacement Performer |
+| Ensemble; La Chocolat | Brooke Taylor | Replacement Performer |
+| Ensemble; La Chocolat; Arabia | Janayé McAlpine | Replacement Performer |
+| Ensemble; La Chocolat; Arabia | Jordan Wynn | Replacement Performer |
+| Ensemble; Nini | Kaitlin Mesh | Replacement Performer |
+| Ensemble; Nini | Sarah Bowden | Replacement Performer |
+| Ensemble; Pierre; Baby Doll | Kevin Curtis | Replacement Performer |
+| Ensemble; Santiago | Julius Anthony Rubio | Replacement Performer |
+| Ensemble; Santiago | Ricardo A Zayas | Replacement Performer |
+| Ensemble; Santiago | Alexander Gil Cruz | Replacement Performer |
+| Ensemble; Santiago | Omar Nieves | Replacement Performer |
+| Ensemble; Satine Alternate; Arabia | Arianna Rosario | Replacement Performer |
+| Ensemble; Swing | Giovanni Bonaventura | Replacement Performer |
+| Ensemble; Swing; Christian; The Duke on Monroth | Adam J. Levy | Replacement Performer |
+| Ensemble; Swing; La Chocolat; Arabia; Baby Doll | E.J. Hamilton | Replacement Performer |
+| Ensemble; Swing; Nini | Halli Toland | Replacement Performer |
+| Ensemble; Swing; Nini | Olivia Cece | Replacement Performer |
+| Ensemble; Swing; Santiago | Raúl Contreras | Replacement Performer |
+| Harold Zidler | Austin Durant | Replacement Performer |
+| La Chocolat | Khori Michelle Petinaud | Replacement Performer |
+| La Chocolat; Ensemble | Donnie Hammond | Replacement Performer |
+| Pierre; Ensemble; Baby Doll | Nick Martinez | Replacement Performer |
+| Santiago | Tommy Gedrich | Replacement Performer |
+| Santiago; Ensemble | Caleb Marshall-Villarreal | Replacement Performer |
+| Satine | Hailee Kaleem Wright | Replacement Performer |
+| Satine | Oyoyo Joi | Replacement Performer |
+| Swing | Tilly Evans Krueger | Replacement Performer |
+| Swing | Alexa De Barr | Replacement Performer |
+| Swing | Justin Prescott | Replacement Performer |
+| Swing | Mia DeWeese | Replacement Performer |
+| Swing | Morgan Marcell | Replacement Performer |
+| Swing | Benjamin Rivera | Replacement Performer |
+| Swing | Sam J Cahn | Replacement Performer |
+| Swing | Brandon Stonestreet | Replacement Performer |
+| Swing | Brayden Newby | Replacement Performer |
+| Swing | Cameron Burke | Replacement Performer |
+| Swing | Cameron Mitchell Jackson | Replacement Performer |
+| Swing | Carina R. Avila | Replacement Performer |
+| Swing | Dabria Aguilar | Replacement Performer |
+| Swing | Joe Beauregard | Replacement Performer |
+| Swing | Jordan Fife Hunt | Replacement Performer |
+| Swing | Lauren Celentano | Replacement Performer |
+| Swing | Melissa Hunter McCann | Replacement Performer |
+| Swing | Michael Bryan Wang | Replacement Performer |
+| Swing | Nathaniel Hunt | Replacement Performer |
+| Swing | Nick Burrage | Replacement Performer |
+| Swing | Stephen Hernandez | Replacement Performer |
+| Swing | Tyler James Eisenreich | Replacement Performer |
+| Swing | Valeria Yamin | Replacement Performer |
+| Swing; Arabia | Kara Menendez | Replacement Performer |
+| Swing; Christian | Mark Doyle | Replacement Performer |
+| Swing; Christian; The Duke of Monroth | Jack Cahill-Lemme | Replacement Performer |
+| Swing; Christian; The Duke of Monroth | Jeff Sullivan | Replacement Performer |
+| Swing; La Chocolat; Arabia | Adéa Michelle Sessoms | Replacement Performer |
+| Swing; Nini | Amy Quanbeck | Replacement Performer |
+| Swing; Nini | Kelsey Orem | Replacement Performer |
+| Swing; Nini; Arabia; La Chocolat; Baby Doll | Tamrin Goldberg | Replacement Performer |
+| Swing; Santiago | Travis Ward Osborne | Replacement Performer |
+| Swing; Santiago | Yurel Echezarreta | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jeff Tanski |
+| Associate Music Supervisor | Cian McCarthy |
+| Co-Orchestrations | Charlie Rosen, Katie Kresek, Matt Stine |
+| Conductor | Andrew Graham, Cian McCarthy, Julie McBride, Lily Ling |
+| Music Director | Andrew Graham, Julie McBride |
+| Orchestrations | Justin Levine |
 | music supervisor | Justin Levine |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Catie Davis, NJ Agwuna |
+| Associate Choreographer | Katie Spelman, Mia DeWeese |
+| Associate Director | Ashley Rodbro, David Ruttura, Matt DiCarlo, Samantha Saltzman |
+| Choreographer | Sonya Tayeh |
+| Director | Alex Timbers |
+| Director of Equity, Diversity & Inclusion | Austin Rivers, Chloe Beck |
+| Resident Director | Matt DiCarlo |
+| Ticketing & Revenue Director | Brian DeVito |
 | choreographer | Sonya Tayeh |
 | director | Alex Timbers |
 
@@ -629,6 +1553,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | AC Gottlieb, Dara Affholter |
+| Assistant Lighting Designer | Katy Atwell |
+| Assistant Scenic Designer | Brandon McNeel |
+| Associate Costume Designer | Dara Affholter, Wilberth Gonzalez |
+| Associate Hair Designer | Michael Buonincontro |
+| Associate Lighting Designer | Nick Solyom |
+| Associate Scenic Designer | Erica Hemminger |
+| Associate Sound Designer | Justin Stasiw |
+| Costume Design | Catherine Zuber |
+| Hair Design | David Brian Brown |
+| Lighting Design | Justin Townsend |
+| Make-up Design | Sarah Cimino |
+| Scenic Design | Derek McLane |
+| Sound Design | Peter Hylenski |
 | costume designer | Catherine Zuber |
 | lighting designer | Justin Townsend |
 | set designer | Derek McLane |
@@ -639,22 +1577,90 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Assistant Company Manager | Allison Dufford, Stella Ji |
+| Assistant General Manager | Nzinga Williams |
+| Associate Company Manager | Allison Dufford, Emmy Steele, Stella Ji |
+| Associate General Manager | Nick Ginsberg |
+| Casting | Jim Carnahan, Stephen Kopel |
+| Co-Producer | AF Creative Media/International Theatre Fund, Aaron Lustbader, Adam Blanshay Productions/Nicolas &amp; Charles Talar, Aleri Entertainment, Baz &amp; Co./Len Blavatnik, CJ ENM, Candy Spelling/Tulchin Bartner, Carl Daikeler/Sandi Moran, Darren Bagert, Desantis-Baugh Productions, Endeavor Content, Eric Falkenstein/Suzanne Grant, Erica Lynn Schwartz/Matt Picheny/Stephanie Rosenberg, Gilad-Rogowsky/InStone Productions, Harmonia Holdings/Sophie Qi, Hunter Arnold, Iris Smith, Jennifer Fischer, John Gore Organization, MEHR-BB Entertainment, Nederlander Presentations/IPN, Peter May/Sandy Robertson, Red Mountain Theatre Company/42nd.Club, Roy Furman, Spencer B. Ross, Tom &amp; Pam Faludy, Triptyk Studios |
+| Company Manager | Allison Dufford, Kimberly Shaw, Marc Borsak |
+| Digital Marketing | RPM |
+| Executive Producer | Bill Damaschke |
+| General Manager | Aaron Lustbader, Foresight Theatrical, Nick Ginsberg |
+| General Press Representative | Aperture Public Relations |
+| Music Producer | Matt Stine |
+| Press Representative | Adrian Bryan Brown, Heath Schwartz, Jordan Goins, Kenya Williams, Melissa Cohen, Michelle Farabaugh, Susanne Tighe |
+| Producer | Carmen Pavlovic, Gerry Ryan, Global Creatures, Jujamcyn Theaters |
+| Star Casting | Whitley Theatrical |
 | casting | Jim Simpson and |
 | executive producer | Bill Damaschke |
 | music producer | Matt Stine |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Julie Baldauff, Kyle Largent, Michelle Bosch |
+| Production Props | Buist Bickley, Colin Roche |
+| Production Stage Manager | Davin De Santis, Michael J Passaro |
+| Stage Manager | Davin De Santis, Jason Pacella |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Bobby Wooten III, Michael Olatuja, Tyrone Allen |
+| Cello | Claire Bryant |
+| Concertmaster/Violin | Katie Kresek |
+| Drums | Jared Schonig, Mark Pardy |
+| French Horn | Judy Yin-Chi Lee, Rachel Drehmann |
+| Guitar | Craig Magnano, Sean Driscoll |
+| Keyboard | Andrew Graham, Cian McCarthy, Jeff Tanski, Julie McBride, Lily Ling |
+| Reeds | Matt Hong |
+| Trombone/Bass Trombone | Mike Davis |
+| Trumpet/Flugelhorn/Piccolo | Manuel Ruiz, Scott Wendholt |
+| Viola/Violin 3 | Rachel Golub |
+| Violin 2 | Maxim Moston |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | Cian McCarthy |
+| Additional Lyrics | Justin Levine |
+| Arabia | Holly James |
+| Arrangements | Justin Levine |
+| Assistant Dance Captain | Fredric Rodriguez Odgaard, Michael Bryan Wang, Raúl Contreras, Tamrin Goldberg |
+| Associate Electronic Music Programmer | Dana Haynes |
+| Baby Doll | Jeigh Madjus |
+| Based on the 20th Century Fox Motion Picture by | Baz Luhrmann, Craig Pearce |
+| Book | John Logan |
+| By special arrangement with | Buena Vista Theatrical |
+| Christian | Aaron Tveit |
+| Creative Services | Baz Luhrmann, Catherine Martin |
+| Dance Arrangements | Justin Levine, Matt Stine |
+| Dance Captain | Alexa De Barr, Amy Quanbeck, Karli Dinardo, Kelsey Orem, Melissa Hunter McCann, Mia DeWeese, Michael Bryan Wang, Nick Burrage, Raúl Contreras |
+| Dialect Coach | Kate Wilson |
+| Electronic Music Programmer | Taylor Williams |
+| Ensemble | Aaron C. Finley, Bahiyah Hibah, Benjamin Rivera, Brandt Martinez, Ericka Hunter Yang, Fredric Rodriguez Odgaard, Holly James, Jacqueline B Arnold, Jeigh Madjus, Jodi McFadden, Kevyn Morrow, Khori Michelle Petinaud, Kyle Brown, Max Clayton, Morgan Marcell, Olutayo Bosede, Paloma Garcia Lee, Reed Luplau, Sam J Cahn |
+| Harold Zidler | Danny Burstein |
+| Le Chocolat | Jacqueline B Arnold |
+| Music Coordinator | Michael Aarons |
+| Music Direction | Cian McCarthy |
+| Music Preparation Services | Emily Grishman Music Preparation |
+| Music Supervision | Justin Levine |
+| Musician | AK Naderer, Alexander Gil Cruz, Andre Ward, Andy Karl, Arianna Rosario, Ashley Loren, Austin Durant, Bob The Drag Queen, Bobby Daye, Boy George, Casey Cott, Christian Douglas, Courtney Reed, David Harris, Declan Bennett, Derek Klena, Dylan Paul, Eric Anderson, Gabe Martínez, Jessica Lee Goldyn, Joanna “JoJo” Levesque, John Cardoza, Jordan Fisher, Kelsie Watts, Meg Donnelly, Natalie Mendoza, Patrick Clanton, Pepe Muñoz, Ricardo A Zayas, Robert Petkoff, Samantha Dodemaide, Sarah Bowden, Solea Pfeiffer, Sophie Carmen-Jones, Taye Diggs, Tituss Burgess, Wayne Brady |
+| Nini | Robyn Hurder |
+| Partnerships | Rose Polidoro |
+| Pierre | Reed Luplau |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Evan Zimmerman, Matthew Murphy |
+| Santiago | Ricky Rojas |
+| Satine | KO |
+| The Duke of Monroth | Tam Mutu |
+| Toulouse-Lautrec | Sahr Ngaujah |
+| Vocal Consultant | Liz Caplan |
 | author | Baz Luhrmann |
 | book writer | John Logan |
 | general management | Foresight Theatrical |
@@ -702,15 +1708,12 @@ In the Champs-Élysées neighborhood, the Duke tells Satine that he wants every 
 
 ## Data Gaps
 
-- No closing date recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

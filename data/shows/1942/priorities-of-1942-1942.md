@@ -322,8 +322,16 @@ people:
       role: "lyricist"
       name: "Marjery Fielding"
       person_id: "74303"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lou Forman"
+      person_id: "68885"
     - department: "direction"
       role: "choreographer"
+      name: "Marjery Fielding"
+      person_id: "74303"
+    - department: "direction"
+      role: "Choreography"
       name: "Marjery Fielding"
       person_id: "74303"
   producers:
@@ -333,9 +341,16 @@ people:
     - role: "producer"
       name: "Clifford C Fischer"
       person_id: "19062"
+    - role: "Producer"
+      name: "Clifford C Fischer"
+      person_id: "19062"
   crew: []
   orchestra:
     - instrument: "piano"
+      performer: "Calvin Jackson"
+      person_id: "14015"
+      chair: null
+    - instrument: "Piano"
       performer: "Calvin Jackson"
       person_id: "14015"
       chair: null
@@ -401,6 +416,7 @@ sources:
 | --- | --- |
 | Opened | 1942-03-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-09-06 |
 | Performances | 353 |
 | Intermissions | 0 |
@@ -463,10 +479,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Lou Forman |
 | lyricist | Marjery Fielding |
 | musical director | Lou Forman |
 
@@ -474,6 +495,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Marjery Fielding |
 | choreographer | Marjery Fielding |
 
 ## Design
@@ -484,6 +506,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Clifford C Fischer |
 | producer | Clifford C Fischer |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -495,11 +518,16 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Piano | Calvin Jackson |
 | piano | Calvin Jackson |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | Charles Barnes, Marjery Fielding |
+| Music | Charles Barnes, Marjery Fielding |
+| Produced by Arrangement with | JJ Shubert, Lee Shubert |
 
 ## Box Office
 

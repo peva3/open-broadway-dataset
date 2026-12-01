@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-05-04"
   opening: "1965-05-11"
   closing: "1965-07-24"
 counts:
@@ -296,7 +296,165 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dancer; Maggie"
+      performer: "Elaine Cancilla"
+      person_id: "28854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lulu; Singer"
+      performer: "Jamie Donnelly"
+      person_id: "52341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Artist; Fifth man; Singer"
+      performer: "Anthony Falco"
+      person_id: "pbp-anthonyfalco"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Seventh man"
+      performer: "Robert Fitch"
+      person_id: "94102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Artist; Singer; Sixth man"
+      performer: "Les Freed"
+      person_id: "66601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Singer"
+      performer: "Daniel P Hannafin"
+      person_id: "21033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broker; Singer"
+      performer: "Henry Le Clair"
+      person_id: "46232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Artist; Singer"
+      performer: "Diane McAfee"
+      person_id: "23396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comrade Jackson; Pencil seller"
+      performer: "Clark Morgan"
+      person_id: "18724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apple seller; Artist; Singer"
+      performer: "J Vernon Oaks"
+      person_id: "49797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lilly; Woman"
+      performer: "Anne C Russell"
+      person_id: "5785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Artist; Katie"
+      performer: "Marie Santell"
+      person_id: "73687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Artist; Fourth man; Singer"
+      performer: "John Taliaferro"
+      person_id: "58663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "School principal; Singer"
+      performer: "Abbie Todd"
+      person_id: "525"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Comrade Charlotte"
+      performer: "Elaine Cancilla"
+      person_id: "28854"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Toukarian"
+      performer: "Danny Carroll"
+      person_id: "21153"
+      covers: null
+      start: null
+      end: null
+    - character: "Comrade Galka"
+      performer: "Gordon Dilworth"
+      person_id: "41266"
+      covers: null
+      start: null
+      end: null
+    - character: "Flora"
+      performer: "Jamie Donnelly"
+      person_id: "52341"
+      covers: null
+      start: null
+      end: null
+    - character: "Bronco Smallwood"
+      performer: "Robert Fitch"
+      person_id: "94102"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "Charles Kalan"
+      person_id: "16549"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Weiss"
+      performer: "Henry Le Clair"
+      person_id: "46232"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Stanley"
+      performer: "J Vernon Oaks"
+      person_id: "49797"
+      covers: null
+      start: null
+      end: null
+    - character: "Comrade Ada"
+      performer: "Anne C Russell"
+      person_id: "5785"
+      covers: null
+      start: null
+      end: null
+    - character: "Elsa"
+      performer: "Marie Santell"
+      person_id: "73687"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -316,12 +474,28 @@ people:
       role: "composer"
       name: "John Kander"
       person_id: "57857"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "director"
       name: "George Abbott"
       person_id: "38274"
     - department: "direction"
       role: "choreographer (musical staging)"
+      name: "Lee Theodore"
+      person_id: "65748"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Musical Staging"
       name: "Lee Theodore"
       person_id: "65748"
     - department: "design"
@@ -336,8 +510,23 @@ people:
       role: "scenic designer"
       name: "William Eckart"
       person_id: "110556"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
+      name: "Harold Prince"
+      person_id: "43400"
+    - role: "Producer"
       name: "Harold Prince"
       person_id: "43400"
   crew:
@@ -347,6 +536,12 @@ people:
     - role: "production stage manager"
       name: "John Allen"
       person_id: "56762"
+    - role: "Production Stage Manager"
+      name: "John Allen"
+      person_id: "56762"
+    - role: "Stage Manager"
+      name: "Frank Gero"
+      person_id: "35480"
   orchestra: []
   replacements: []
 box_office:
@@ -393,12 +588,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -426,7 +619,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1965-05-11 |
-| Previewed from | — |
+| Previewed from | 1965-05-04 |
+| Previews | unknown |
 | Closed | 1965-07-24 |
 | Performances | 87 |
 | Intermissions | 1 |
@@ -443,12 +637,20 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Apple seller | J Vernon Oaks |
+| Apple seller; Artist; Singer | J Vernon Oaks |
 | Artist | Diane McAfee |
 | Artist | Les Freed |
+| Artist; Fifth man; Singer | Anthony Falco |
+| Artist; Fourth man; Singer | John Taliaferro |
+| Artist; Katie | Marie Santell |
+| Artist; Singer | Diane McAfee |
+| Artist; Singer; Sixth man | Les Freed |
+| Broker; Singer | Henry Le Clair |
 | Bronco Smallwood | James Cresson |
 | Comrade Ada | Mary Louise Wilson |
 | Comrade Charlotte | Cathryn Damon |
 | Comrade Galka | Louis Guss |
+| Comrade Jackson; Pencil seller | Clark Morgan |
 | Dancer | Charles Kalan |
 | Dancer | Ciya Challis |
 | Dancer | Ellen Graff |
@@ -461,6 +663,8 @@ No pre-Broadway engagement recorded.
 | Dancer | Neil J Schwartz |
 | Dancer | Phyllis Wallach |
 | Dancer | Robert Fitch |
+| Dancer; Maggie | Elaine Cancilla |
+| Dancer; Seventh man | Robert Fitch |
 | Elsa | Stephanie Hill |
 | FDR's Voice | Art Carney |
 | Flora | Liza Minnelli |
@@ -469,13 +673,17 @@ No pre-Broadway engagement recorded.
 | Joe | Danny Carroll |
 | Katie | Marie Santell |
 | Lilly | Anne C Russell |
+| Lilly; Woman | Anne C Russell |
 | Lulu | Jamie Donnelly |
+| Lulu; Singer | Jamie Donnelly |
 | Maggie | Elaine Cancilla |
 | Mr. Rearson | Gordon Dilworth |
 | Mr. Stanley | Robert Kaye |
 | Mr. Weiss | Joe E Marks |
 | Pencil seller | Clark Morgan |
+| Policeman; Singer | Daniel P Hannafin |
 | School principal | Abbie Todd |
+| School principal; Singer | Abbie Todd |
 | Singer | Daniel P Hannafin |
 | Singer | Henry Le Clair |
 | Singer | Barbara Christopher |
@@ -485,12 +693,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bronco Smallwood | Robert Fitch | Understudy/Swing |
+| Comrade Ada | Anne C Russell | Understudy/Swing |
+| Comrade Charlotte | Elaine Cancilla | Understudy/Swing |
+| Comrade Galka | Gordon Dilworth | Understudy/Swing |
+| Elsa | Marie Santell | Understudy/Swing |
+| Flora | Jamie Donnelly | Understudy/Swing |
+| Harry Toukarian | Danny Carroll | Understudy/Swing |
+| Joe | Charles Kalan | Understudy/Swing |
+| Mr. Stanley | J Vernon Oaks | Understudy/Swing |
+| Mr. Weiss | Henry Le Clair | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Don Walker |
+| Musical Director | Harold Hastings |
 | composer | John Kander |
 | lyricist | Fred Ebb |
 | musical director | Harold Hastings |
@@ -500,6 +725,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
+| Musical Staging | Lee Theodore |
 | choreographer (musical staging) | Lee Theodore |
 | director | George Abbott |
 
@@ -507,6 +734,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Donald Brooks |
+| Lighting Designer | Tharon Musser |
+| Scenic Designer | William and Jean Eckart |
 | costume designer | Donald Brooks |
 | lighting designer | Tharon Musser |
 | scenic designer | William Eckart |
@@ -515,6 +745,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Mary Bryant |
+| Producer | Harold Prince |
 | press representative | Mary Bryant |
 | producer | Harold Prince |
 
@@ -522,6 +754,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Allen |
+| Stage Manager | Frank Gero |
 | production stage manager | John Allen |
 | stage manager | Frank Gero |
 
@@ -533,6 +767,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel "Love Is Just Around the Corner" | Lester Atwell |
+| Book | George Abbott, Robert Russell |
+| Dance Arrangements | David Baker |
+| Lyrics | Fred Ebb |
+| Music | John Kander |
 | bookwriter | Robert Russell |
 | settings | Jean Eckart |
 | source material (based on novel) | Lester Atwell |
@@ -561,15 +800,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

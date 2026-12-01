@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-01-10"
-  closing: null
+  closing: "1928-10-27"
 counts:
   previews: null
   performances: 335
@@ -22,7 +22,7 @@ venues:
     - name: "New Amsterdam Theatre"
       city: "New York"
       start: "1928-01-10"
-      end: null
+      end: "1928-10-27"
       note: null
   pre_broadway:
     flagged: false
@@ -604,6 +604,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mary O'Brien"
+      performer: "Bobbe Arnst"
+      person_id: "12191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Angelica"
+      performer: "Katherine Burke"
+      person_id: "62216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Banner"
+      performer: "Clay Clement"
+      person_id: "18894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosita"
+      performer: "Claudia Dell"
+      person_id: "18836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Xenia"
+      performer: "Hazel Forbes"
+      person_id: "44752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Superintendent of West Point; Steward"
+      performer: "Charles Gotthold"
+      person_id: "16366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marinna"
+      performer: "Antonina Lalaew"
+      person_id: "6348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael O'Brien"
+      performer: "Clarence Oliver"
+      person_id: "18642"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -616,8 +672,44 @@ people:
       role: "orchestrator"
       name: "Max Steiner"
       person_id: "77421"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Hilding Anderson"
+      person_id: "47050"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "William Daly"
+      person_id: "110464"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Maurice DePackh"
+      person_id: "77127"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Emil Gerstenberger"
+      person_id: "30584"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Max Steiner"
+      person_id: "77421"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Arthur Johnston"
+      person_id: "7101"
     - department: "direction"
       role: "choreographer"
+      name: "Seymour Felix"
+      person_id: "99370"
+    - department: "direction"
+      role: "Director"
+      name: "William Anthony McGuire"
+      person_id: "110182"
+    - department: "direction"
+      role: "Choreographer"
       name: "Seymour Felix"
       person_id: "99370"
     - department: "design"
@@ -628,10 +720,21 @@ people:
       role: "scenic designer"
       name: "Joseph Urban"
       person_id: "60074"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Harkrider"
+      person_id: "57660"
   producers:
     - role: "producer"
       name: "Florenz Ziegfeld Jr."
       person_id: "34331"
+    - role: "Producer"
+      name: "Florenz Ziegfeld Jr."
+      person_id: "82703"
   crew: []
   orchestra: []
   replacements: []
@@ -667,7 +770,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -706,12 +808,13 @@ It was first produced on Broadway in 1928 at the New Amsterdam Theatre. It was a
 | --- | --- |
 | Opened | 1928-01-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-10-27 |
 | Performances | 335 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | New Amsterdam Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -723,13 +826,17 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alla | Jeanne Audree |
 | Bill Delroy | Jack Donahue |
+| Captain Banner | Clay Clement |
 | Captain Carl Rabisco | Halfred Young |
 | Corps Lieutenant | Jack Bruns |
 | Her Royal Highness Queen | Margaret Dale |
 | His Royal Highness King Cyril | Frank Morgan |
 | Lieutenant Richard Fay | Oliver McLennan |
 | Marcia | Gladys Glad |
+| Marinna | Antonina Lalaew |
 | Maritza | Yvonne Grey |
+| Mary O'Brien | Bobbe Arnst |
+| Michael O'Brien | Clarence Oliver |
 | Performer | Star Woodman |
 | Performer | Sydelle Bry |
 | Performer | Betty Garst |
@@ -797,12 +904,16 @@ No pre-Broadway engagement recorded.
 | Performer | Ruth Tara |
 | Prince Rabisco | A P Kaye |
 | Princess Rosalie | Marilyn Miller |
+| Rosita | Claudia Dell |
+| Sister Angelica | Katherine Burke |
+| Superintendent of West Point; Steward | Charles Gotthold |
 | The Ex-King of Bavaria | Harry Donaghy |
 | The Ex-King of Bulgaria | Clarence De Silva |
 | The Ex-King of Greece | Mark Shull |
 | The Ex-King of Portugal | Charles Davis |
 | The Ex-King of Prussia | Henri Jackin |
 | The Ex-Sultan of Turkey | Edgar Welch |
+| Xenia | Hazel Forbes |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -810,10 +921,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Emil Gerstenberger, Hans Spialek, Hilding Anderson, Maurice DePackh, Max Steiner, William Daly |
+| Vocal Arrangements | Arthur Johnston |
 | orchestrator | Max Steiner |
 | vocal music arranger | Arthur Johnston |
 
@@ -821,12 +938,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Seymour Felix |
+| Director | William Anthony McGuire |
 | choreographer | Seymour Felix |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Harkrider |
+| Scenic Design | Joseph Urban |
 | costume designer | John W Harkrider |
 | scenic designer | Joseph Urban |
 
@@ -834,6 +955,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Florenz Ziegfeld Jr. |
 | producer | Florenz Ziegfeld Jr. |
 
 ## Stage Crew
@@ -846,7 +968,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Guy Bolton, William Anthony McGuire |
+| Lyrics | Ira Gershwin, P G Wodehouse |
+| Music | George Gershwin, Sigmund Romberg |
 
 ## Box Office
 
@@ -869,7 +995,6 @@ At a dance at West Point, Mary and Bill, who had been fighting, make up ("Ev'ryb
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

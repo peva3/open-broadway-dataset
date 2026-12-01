@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-06-29"
-  closing: null
+  closing: "1932-07-01"
 counts:
   previews: null
   performances: 13
@@ -22,7 +22,7 @@ venues:
     - name: "Provincetown Playhouse"
       city: "New York"
       start: "1932-06-29"
-      end: null
+      end: "1932-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "George Williams"
+      performer: "Edmond Hale"
+      person_id: "27255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Morland"
+      performer: "Frank J. Marshall, Jr."
+      person_id: "pbp-frankjmarshalljr"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,14 +157,25 @@ people:
       role: "director (staging)"
       name: "Edwin Hopkins"
       person_id: "28508"
+    - department: "direction"
+      role: "Director"
+      name: "Edwin Hopkins"
+      person_id: "28508"
     - department: "design"
       role: "scenic designer"
+      name: "George Segare"
+      person_id: "39387"
+    - department: "design"
+      role: "Scenic Design"
       name: "George Segare"
       person_id: "39387"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Seven Arts Guild Players"
+      person_id: "pbp-sevenartsguildplayers"
   crew: []
   orchestra: []
   replacements: []
@@ -187,7 +212,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -217,12 +241,13 @@ sources:
 | --- | --- |
 | Opened | 1932-06-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-07-01 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Provincetown Playhouse, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -233,8 +258,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ben Morland | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Ben Morland | Frank J. Marshall, Jr. |
 | Bobby Watt | Robert Emory |
 | Clara Smith | Henrietta Appleby |
+| George Williams | Edmond Hale |
 | George Williams | Edmund Hale |
 | Ira Powell | John E Riley |
 | Irene Weller | Elizabeth King |
@@ -254,6 +281,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -262,18 +293,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edwin Hopkins |
 | director (staging) | Edwin Hopkins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | George Segare |
 | scenic designer | George Segare |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Seven Arts Guild Players |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -288,6 +322,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Leonard J Tynan |
 | playwright | Leonard J Tynan |
 
 ## Box Office
@@ -308,7 +343,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

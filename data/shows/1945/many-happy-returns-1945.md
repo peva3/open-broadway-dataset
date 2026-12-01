@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jane"
+      performer: "Jayne Meadows"
+      person_id: "53391"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,12 +115,23 @@ people:
       role: "director"
       name: "Peter Berneis"
       person_id: "89027"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Berneis"
+      person_id: "89027"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
+      name: "Harry Bloomfield"
+      person_id: "43772"
+    - role: "Producer"
       name: "Harry Bloomfield"
       person_id: "43772"
   crew: []
@@ -181,6 +199,7 @@ sources:
 | --- | --- |
 | Opened | 1945-01-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-01-06 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -204,6 +223,7 @@ No pre-Broadway engagement recorded.
 | Fay | Nell O'Day |
 | Henry Burton | Neil Hamilton |
 | Jane | Jayne Cotter |
+| Jane | Jayne Meadows |
 | Jo Barnett | Michael Dreyfuss |
 | Tom Carruthers | Vincent Gardner |
 
@@ -213,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -221,18 +245,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Berneis |
 | director | Peter Berneis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Harry Bloomfield |
 | producer | Harry Bloomfield |
 
 ## Stage Crew
@@ -247,6 +274,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Clare Kummer |
 | playwright | Clare Kummer |
 
 ## Box Office

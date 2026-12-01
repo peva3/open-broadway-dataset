@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-09-14"
   opening: "1999-10-17"
   closing: "2000-07-02"
 counts:
-  previews: null
+  previews: 39
   performances: 297
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1999-10-17"
       end: "2000-07-02"
@@ -58,12 +58,44 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dame Edna"
+      performer: "Barry Humphries"
+      person_id: "8542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Fingers on the Keyboards"
+      performer: "Andrew Ross"
+      person_id: "4788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cady Huffman"
+      person_id: "13959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Equally Gorgeous Ednaette #2"
+      performer: "Tamlyn Brooke Shusterman"
+      person_id: "pbp-tamlynbrookeshusterman"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "music arranger"
+      name: "Andrew Ross"
+      person_id: "4788"
+    - department: "music"
+      role: "Musical Director"
       name: "Andrew Ross"
       person_id: "4788"
     - department: "design"
@@ -82,6 +114,30 @@ people:
       role: "costume designer"
       name: "Stephen Adnitt"
       person_id: "101188"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kenneth Foy"
+      person_id: "63339"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stephen Adnitt"
+      person_id: "101188"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Stephen Cowles"
+      person_id: "101231"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ed McCarthy"
+      person_id: "26599"
   producers:
     - role: "associate producer"
       name: "Allen Spivak"
@@ -89,6 +145,36 @@ people:
     - role: "producer"
       name: "Leonard Soloway"
       person_id: "66452"
+    - role: "Producer"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Producer"
+      name: "Steven M Levy"
+      person_id: "101681"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "Jonathan Reinis"
+      person_id: "59181"
+    - role: "Associate Producer"
+      name: "Adam Friedson"
+      person_id: "pbp-adamfriedson"
+    - role: "Associate Producer"
+      name: "David Friedson"
+      person_id: "pbp-davidfriedson"
+    - role: "Associate Producer"
+      name: "Skylight Productions"
+      person_id: "100407"
+    - role: "Associate Producer"
+      name: "Allen Spivak"
+      person_id: "3817"
+    - role: "Associate Producer"
+      name: "Larry Magid"
+      person_id: "pbp-larrymagid"
+    - role: "Associate Producer"
+      name: "Richard Martini"
+      person_id: "92962"
   crew:
     - role: "production manager"
       name: "Arthur Siccardi"
@@ -99,8 +185,21 @@ people:
     - role: "stage manager"
       name: "Michele M Trimble"
       person_id: "79386"
+    - role: "Production Manager"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Production Stage Manager"
+      name: "James W Gibbs"
+      person_id: "52258"
+    - role: "Stage Manager"
+      name: "Michele M Trimble"
+      person_id: "79386"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "David Gursky"
+      person_id: "21803"
+      character: "The Fingers on The Keyboards"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-09-19"
@@ -343,7 +442,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -365,19 +463,20 @@ sources:
 
 # Dame Edna: The Royal Tour
 
-*Original musical · opened 17 October 1999 at the Booth Theatre (Broadway), New York*
+*Original musical · opened 17 October 1999 at the Booth Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1999-10-17 |
-| Previewed from | — |
+| Previewed from | 1999-09-14 |
+| Previews | 39 |
 | Closed | 2000-07-02 |
 | Performances | 297 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -388,10 +487,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| An Equally Gorgeous Ednaette #2 | Tamlyn Brooke Shusterman |
 | Dame Edna | Edna Everage |
 | Dame Edna | Madge Allsop |
+| Dame Edna | Barry Humphries |
 | The Equally Gorgeous Ednaette #2 | Tamlyn Brooke Orlando |
+| The Fingers on the Keyboards | Andrew Ross |
 | The Gorgeous Ednaette #1 | Roxane Barlow |
+| Unnamed role | Cady Huffman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -399,10 +502,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| The Fingers on The Keyboards | David Gursky | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Andrew Ross |
 | music arranger | Andrew Ross |
 
 ## Direction and Choreography
@@ -413,6 +523,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Ed McCarthy |
+| Assistant Scenic Designer | Stephen Cowles |
+| Costume Design | Stephen Adnitt |
+| Lighting Design | Jason Kantrowitz |
+| Scenic Design | Kenneth Foy |
+| Sound Design | Peter Fitzgerald |
 | costume designer | Stephen Adnitt |
 | lighting designer | Jason Kantrowitz |
 | scenic designer | Kenneth Foy |
@@ -422,6 +538,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Associate Producer | Adam Friedson, Allen Spivak, David Friedson, Larry Magid, Richard Martini, Skylight Productions |
+| General Manager | Leonard Soloway, Steven M Levy |
+| Marketing | The Karpel Group |
+| Press Representative | Kevin P McAnarney |
+| Producer | Chase Mishkin, Jonathan Reinis, Leonard Soloway, Steven M Levy |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Allen Spivak |
 | general manager | Soloway  Levy |
@@ -433,6 +555,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Arthur P Siccardi |
+| Production Stage Manager | James W Gibbs |
+| Stage Manager | Michele M Trimble |
 | production manager | Arthur Siccardi |
 | production stage manager | James W Gibbs |
 | stage manager | Michele M Trimble |
@@ -445,6 +570,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Material | Ian Davidson |
+| Artistic Associate | Cynthia Onrubia |
+| Assistant to Mr. Kantrowitz | John Demous |
+| Devised by | Barry Humphries |
+| Musical Arrangements | Andrew Ross |
+| Photographer | Joan Marcus |
+| Songs, Music & Lyrics | Barry Humphries |
+| Writer | Barry Humphries |
 | playwright | Barry Humphries |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -479,7 +612,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

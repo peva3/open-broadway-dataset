@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-12-06"
   opening: "1982-12-14"
   closing: "1982-12-18"
 counts:
-  previews: null
+  previews: 9
   performances: 7
   intermissions: 0
 runtime_minutes: null
@@ -93,7 +93,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Pete"
+      performer: "Matt McKenzie"
+      person_id: "76609"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Annie"
+      performer: "Geraldine Baron"
+      person_id: "39958"
+      covers: null
+      start: null
+      end: null
+    - character: "John; Pete"
+      performer: "Françoise De La Giroday"
+      person_id: "pbp-francoisedelagiroday"
+      covers: null
+      start: null
+      end: null
+    - character: "Ed"
+      performer: "Paul Haggard"
+      person_id: "87665"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen"
+      performer: "Denise Lute"
+      person_id: "22971"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -101,8 +132,16 @@ people:
       role: "composer (incidental music)"
       name: "Claude Kerry White"
       person_id: "18789"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Claude Kerry White"
+      person_id: "18789"
     - department: "direction"
       role: "director"
+      name: "Arthur Penn"
+      person_id: "7233"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Penn"
       person_id: "7233"
     - department: "design"
@@ -117,10 +156,31 @@ people:
       role: "scenic designer"
       name: "John Lee Beatty"
       person_id: "57964"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carol Oditz"
+      person_id: "14791"
+    - department: "design"
+      role: "Lighting Design"
+      name: "F Mitchell Dana"
+      person_id: "33240"
   producers:
     - role: "producer"
       name: "Raymond Katz"
       person_id: "91739"
+    - role: "Producer"
+      name: "Raymond Katz"
+      person_id: "91739"
+    - role: "Producer"
+      name: "Sandy Gallin"
+      person_id: "pbp-sandygallin"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
     - role: "stage manager"
       name: "Laura deBuys"
@@ -131,6 +191,15 @@ people:
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
+    - role: "Production Stage Manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+    - role: "Stage Manager"
+      name: "Laura deBuys"
+      person_id: "65041"
+    - role: "Assistant Stage Manager"
+      name: "Paul Haggard"
+      person_id: "87665"
   orchestra: []
   replacements: []
 box_office:
@@ -162,12 +231,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -193,7 +259,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1982-12-14 |
-| Previewed from | — |
+| Previewed from | 1982-12-06 |
+| Previews | 9 |
 | Closed | 1982-12-18 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -216,6 +283,7 @@ No pre-Broadway engagement recorded.
 | Helen | Denise Lute |
 | Helen | Karen Allen |
 | John | William Converse Roberts |
+| Pete | Matt McKenzie |
 | Pete | "ii" Matt Mckenzie |
 | Pete | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -223,24 +291,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie | Geraldine Baron | Understudy/Swing |
+| Ed | Paul Haggard | Understudy/Swing |
+| Helen | Denise Lute | Understudy/Swing |
+| John; Pete | Françoise De La Giroday | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Claude Kerry White |
 | composer (incidental music) | Claude Kerry White |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Penn |
 | director | Arthur Penn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carol Oditz |
+| Lighting Design | F Mitchell Dana |
+| Scenic Design | John Lee Beatty |
 | costume designer | Carol Oditz |
 | lighting designer | F Mitchell Dana |
 | scenic designer | John Lee Beatty |
@@ -249,6 +331,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Don Josephson |
+| Associate General Manager | Peter T Kulok, Steven E Goldstein |
+| Casting | Howard Feuer, Jeremy Ritzer |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
+| Producer | Raymond Katz, Sandy Gallin, The John F. Kennedy Center for the Performing Arts |
 | advertising | Ash  LeDonne |
 | associate general manager | Peter T Kulok |
 | casting | Jeremy Ritzer |
@@ -260,6 +348,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Paul Haggard |
+| Production Stage Manager | Susie Cordon |
+| Stage Manager | Laura deBuys |
 | assistant stage manager | Paul Haggard |
 | production stage manager | Susie Cordon |
 | stage manager | Laura deBuys |
@@ -272,6 +363,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Finger Spelling, Orientation and Mobility Consultant | Julie K. Balassa |
+| Technical Supervisor | Jeremiah J Harris |
+| Writer | William Gibson |
 | associate to mr. harris | Nancy Simmons |
 | playwright | William Gibson |
 | technical supervisor | Jeremiah Harris |
@@ -295,8 +389,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -304,7 +396,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -13,8 +13,8 @@ dates:
   opening: "2015-11-01"
   closing: "2016-01-31"
 counts:
-  previews: null
-  performances: 0
+  previews: 22
+  performances: 103
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -100,14 +100,118 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Charles"
+      performer: "Tim Pigott Smith"
+      person_id: "104984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coottsey; Speaker of the House of Commons; Sir Michael"
+      performer: "Tom Robertson"
+      person_id: "105584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah; Ghost; TV Producer"
+      performer: "Sally Scott"
+      person_id: "97981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Protester"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Protester; Attendant"
+      performer: "Lucas Hall"
+      person_id: "69737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Protester; Attendant"
+      performer: "Rachel Spencer Hewitt"
+      person_id: "pbp-rachelspencerhewitt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Protester"
+      performer: "Gordana Rashovich"
+      person_id: "41233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Protester"
+      performer: "Harry Smith"
+      person_id: "44408"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mr. Stevens; Mr. Evans; James Reiss; Attendant"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      covers: null
+      start: null
+      end: null
+    - character: "William; Spencer; Nick; Sir Gordon"
+      performer: "Lucas Hall"
+      person_id: "69737"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate; Jess; Sarah; Ghost; TV Producer"
+      performer: "Rachel Spencer Hewitt"
+      person_id: "pbp-rachelspencerhewitt"
+      covers: null
+      start: null
+      end: null
+    - character: "Camilla; Attendant"
+      performer: "Gordana Rashovich"
+      person_id: "41233"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles"
+      performer: "Miles Richardson"
+      person_id: "79942"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry; Coottsey; Speaker of the House of Commons; Sir Michael; Attendant"
+      performer: "Harry Smith"
+      person_id: "44408"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Jocelyn Pook"
+      person_id: "56171"
     - department: "direction"
       role: "director"
       name: "Rupert Goold"
       person_id: "96875"
+    - department: "direction"
+      role: "Director"
+      name: "Rupert Goold"
+      person_id: "96875"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Whitney Mosery"
+      person_id: "109806"
     - department: "design"
       role: "lighting designer"
       name: "Jon Clark"
@@ -120,6 +224,42 @@ people:
       role: "set and costume designer"
       name: "Tom Scutt"
       person_id: "105605"
+    - department: "design"
+      role: "Scenic and Costume Design"
+      name: "Tom Scutt"
+      person_id: "105605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jon Clark"
+      person_id: "59016"
+    - department: "design"
+      role: "Sound Design"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "David L. Arsenault"
+      person_id: "pbp-davidlarsenault"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Daryl A Stone"
+      person_id: "21358"
+    - department: "design"
+      role: "U.K. Associate Lighting Designer"
+      name: "Rob Casey"
+      person_id: "pbp-robcasey"
+    - department: "design"
+      role: "U.S. Associate Lighting Designer"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "U.K. Associate Sound Designer"
+      name: "Christopher Reid"
+      person_id: "pbp-christopherreid"
+    - department: "design"
+      role: "U.S. Associate Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
   producers:
     - role: "producer"
       name: "Richard Winkler"
@@ -127,7 +267,28 @@ people:
     - role: "associate producer"
       name: "Rupert Gavin"
       person_id: "96874"
-  crew: []
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Associate Producer"
+      name: "1001 Nights Productions"
+      person_id: "pbp-1001nightsproductions"
+    - role: "Associate Producer"
+      name: "Kevin Emrick"
+      person_id: "63635"
+    - role: "Associate Producer"
+      name: "Rupert Gavin"
+      person_id: "96874"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "Assistant Stage Manager"
+      name: "Stephen Ravet"
+      person_id: "101380"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -326,11 +487,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -369,8 +527,9 @@ A 90-minute television adaptation was broadcast on BBC Two on 10 May 2017.
 | --- | --- |
 | Opened | 2015-11-01 |
 | Previewed from | 2015-10-10 |
+| Previews | 22 |
 | Closed | 2016-01-31 |
-| Performances | unknown |
+| Performances | 103 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
@@ -385,6 +544,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Camilla | Margot Leicester |
+| Charles | Tim Pigott Smith |
+| Coottsey; Speaker of the House of Commons; Sir Michael | Tom Robertson |
 | Couttsey | Tom Robertson |
 | Harry | Richard Goulding |
 | James Reiss | Miles Richardson |
@@ -392,29 +553,59 @@ No pre-Broadway engagement recorded.
 | Kate | Lydia Wilson |
 | King Charles III | Tim Pigott Smith |
 | Mr. Evans | Adam James |
+| Protester | Gordana Rashovich |
+| Protester | Harry Smith |
+| Protester | Peter Bradbury |
+| Protester; Attendant | Lucas Hall |
+| Protester; Attendant | Rachel Spencer Hewitt |
 | Sarah | Sally Scott |
+| Sarah; Ghost; TV Producer | Sally Scott |
 | William | Oliver Chris |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Camilla; Attendant | Gordana Rashovich | Understudy/Swing |
+| Charles | Miles Richardson | Understudy/Swing |
+| Harry; Coottsey; Speaker of the House of Commons; Sir Michael; Attendant | Harry Smith | Understudy/Swing |
+| Kate; Jess; Sarah; Ghost; TV Producer | Rachel Spencer Hewitt | Understudy/Swing |
+| Mr. Stevens; Mr. Evans; James Reiss; Attendant | Peter Bradbury | Understudy/Swing |
+| William; Spencer; Nick; Sir Gordon | Lucas Hall | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Jocelyn Pook |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Whitney Mosery |
+| Director | Rupert Goold |
 | director | Rupert Goold |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Daryl A Stone |
+| Associate Scenic Designer | David L. Arsenault |
+| Lighting Design | Jon Clark |
+| Scenic and Costume Design | Tom Scutt |
+| Sound Design | Paul Arditti |
+| U.K. Associate Lighting Designer | Rob Casey |
+| U.K. Associate Sound Designer | Christopher Reid |
+| U.S. Associate Lighting Designer | Gina Scherr |
+| U.S. Associate Sound Designer | Tony Smolenski IV |
 | lighting designer | Jon Clark |
 | set and costume designer | Tom Scutt |
 | sound designer | Paul Arditti |
@@ -423,12 +614,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | 1001 Nights Productions, Kevin Emrick, Rupert Gavin |
+| Company Manager | Megan Curren |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Jaron Caldwell, Lily Robinson, Michael Jorgensen, Rick Miramontez, Sarah Babin, Shelly Massachi |
+| Producer | Sonia Friedman Productions, Stuart Thompson |
+| U.S. Casting | Jim Carnahan |
+| UK Casting | Joyce Nettles |
 | associate producer | Rupert Gavin |
 | producer | Richard Winkler |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Stephen Ravet |
+| Production Stage Manager | Barclay Stiff |
 
 ## Orchestra
 
@@ -441,6 +643,16 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Ben Furey |
+| Musician | Christa Robinson, Maria Jeffers |
+| Playwright | Mike Bartlett |
+| Production Management | Aurora Productions |
+| U.K. Production Photographer | Johan Persson |
+| U.S. Production Photographer | Joan Marcus |
+| UK General Management | Sonia Friedman Productions |
+| UK General Management for Sonia Friedman Productions | Diane Benjamin, Fiona Stewart |
+| UK Production Consultant | Patrick Molony |
+| US General Management | Rebecca Habel, Thompson Turner Productions |
 | general management | Thompson Turner Productions |
 | music composition | Jocelyn Pook |
 
@@ -487,12 +699,8 @@ Protests begin across the country and especially in London. Charles increases th
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

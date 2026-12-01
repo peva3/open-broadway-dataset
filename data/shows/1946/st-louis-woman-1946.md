@@ -192,15 +192,80 @@ people:
       start: null
       end: null
       note: null
+    - character: "Celestine"
+      performer: "Yvonne Coleman"
+      person_id: "112398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Piggie"
+      performer: "Herbert Coleman"
+      person_id: "46561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mississippi"
+      performer: "Milton J Williams"
+      person_id: "80088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slim"
+      performer: "Louis Sharp"
+      person_id: "69263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pembroke"
+      performer: "Merritt Smith"
+      person_id: "78299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Hopkins"
+      performer: "Milton Wood"
+      person_id: "80160"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Leon Leonardi"
+      person_id: "66235"
+    - department: "direction"
+      role: "Director"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Charles Walters"
+      person_id: "17119"
     - department: "design"
       role: "costume designer"
       name: "Lemuel Ayers"
       person_id: "65915"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+  producers:
+    - role: "Producer"
+      name: "Edward Gross"
+      person_id: "27932"
   crew: []
   orchestra: []
   replacements: []
@@ -273,6 +338,7 @@ St. Louis Woman is a 1946 American musical by Arna Bontemps and Countee Cullen w
 | --- | --- |
 | Opened | 1946-03-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-07-06 |
 | Performances | 113 |
 | Intermissions | 1 |
@@ -292,6 +358,7 @@ No pre-Broadway engagement recorded.
 | Barney | Fayard Nicholas |
 | Biglow Brown | Rex Ingram |
 | Butterfly | Pearl Bailey |
+| Celestine | Yvonne Coleman |
 | Dandy Dave | Frank Green |
 | Della Green | Ruby Hill |
 | Drum Major | J Mardo Brown |
@@ -307,8 +374,13 @@ No pre-Broadway engagement recorded.
 | Leah | Juanita Hall |
 | Li'l Augie | Harold Nicholas |
 | Lila | June Hawkins |
+| Mississippi | Milton J Williams |
+| Mr. Hopkins | Milton Wood |
+| Pembroke | Merritt Smith |
+| Piggie | Herbert Coleman |
 | Preacher | Creighton Thompson |
 | Ragsdale | Elwood Smith |
+| Slim | Louis Sharp |
 | The Hostess | Maude Russell |
 | Waiter | Carrington Lewis |
 
@@ -318,23 +390,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Leon Leonardi |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Charles Walters |
+| Director | Rouben Mamoulian |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lemuel Ayers |
+| Scenic Design | Lemuel Ayers |
 | costume designer | Lemuel Ayers |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Edward Gross |
 
 ## Stage Crew
 
@@ -346,7 +431,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Based on the novel "God Sends Sunday" by | Arna Bontemps |
+| Book | Arna Bontemps, Countee Cullen |
+| Lyrics | Johnny Mercer |
+| Music | Harold Arlen |
 
 ## Box Office
 

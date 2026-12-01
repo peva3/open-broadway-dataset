@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-03-19"
   opening: "1987-04-05"
   closing: "1987-04-12"
 counts:
-  previews: null
+  previews: 21
   performances: 9
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1987-04-05"
       end: "1987-04-12"
@@ -93,7 +93,67 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Marion \"On Tidy Endings\""
+      performer: "Anne DeSalvo"
+      person_id: "5800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur \"On Tidy Endings\"; Ghee \"Safe Sex\""
+      performer: "Harvey Fierstein"
+      person_id: "44564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "June \"On Tidy Endings\""
+      performer: "Billie McBride"
+      person_id: "11394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manny \"Manny and Jake\""
+      performer: "John Mulkeen"
+      person_id: "58208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy \"On Tidy Endings\""
+      performer: "Ricky Addison Reed"
+      person_id: "93376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake \"Manny and Jake\"; Mead \"Safe Sex\""
+      performer: "John Wesley Shipp"
+      person_id: "58816"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Arthur \"On Tidy Endings\"; Ghee \"Safe Sex\"; Jake \"Manny and Jake\"; Manny \"Manny and Jake\"; Mead \"Safe Sex\""
+      performer: "Stephen Bogardus"
+      person_id: "101205"
+      covers: null
+      start: null
+      end: null
+    - character: "June \"On Tidy Endings\"; Marion \"On Tidy Endings\""
+      performer: "Megan McTavish"
+      person_id: "77966"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy \"On Tidy Endings\""
+      performer: "Christopher Unger"
+      person_id: "18166"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -101,8 +161,16 @@ people:
       role: "composer (incidental music)"
       name: "Ada Janik"
       person_id: "690"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Ada Janik"
+      person_id: "690"
     - department: "direction"
       role: "director"
+      name: "Eric Concklin"
+      person_id: "31133"
+    - department: "direction"
+      role: "Director"
       name: "Eric Concklin"
       person_id: "31133"
     - department: "design"
@@ -121,6 +189,22 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nanzi Adzima"
+      person_id: "83654"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
   producers:
     - role: "producer"
       name: "MTM Entertainment Ltd"
@@ -128,11 +212,23 @@ people:
     - role: "associate producer"
       name: "Scott Robbe"
       person_id: "99045"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Associate Producer"
+      name: "Scott Robbe"
+      person_id: "99045"
   crew:
     - role: "production stage manager"
       name: "Bob Borod"
       person_id: "11940"
     - role: "stage manager"
+      name: "Glen Gardali"
+      person_id: "40919"
+    - role: "Production Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Stage Manager"
       name: "Glen Gardali"
       person_id: "40919"
   orchestra: []
@@ -186,11 +282,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -211,19 +304,20 @@ sources:
 
 # Safe Sex
 
-*Original play · opened 05 April 1987 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 05 April 1987 at the Lyceum Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1987-04-05 |
-| Previewed from | — |
+| Previewed from | 1987-03-19 |
+| Previews | 21 |
 | Closed | 1987-04-12 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -235,37 +329,57 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Arthur | Harvey Fierstein |
+| Arthur "On Tidy Endings"; Ghee "Safe Sex" | Harvey Fierstein |
 | Ghee | Stephen Bogardus |
 | Jake | John Wesley Shipp |
+| Jake "Manny and Jake"; Mead "Safe Sex" | John Wesley Shipp |
 | Jimmy | Christopher Unger |
 | Jimmy | Ricky Addison Reed |
+| Jimmy "On Tidy Endings" | Ricky Addison Reed |
 | June | Billie McBride |
+| June "On Tidy Endings" | Billie McBride |
 | Manny | John Mulkeen |
+| Manny "Manny and Jake" | John Mulkeen |
 | Marion | Anne DeSalvo |
 | Marion | Megan McTavish |
+| Marion "On Tidy Endings" | Anne DeSalvo |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur "On Tidy Endings"; Ghee "Safe Sex"; Jake "Manny and Jake"; Manny "Manny and Jake"; Mead "Safe Sex" | Stephen Bogardus | Understudy/Swing |
+| Jimmy "On Tidy Endings" | Christopher Unger | Understudy/Swing |
+| June "On Tidy Endings"; Marion "On Tidy Endings" | Megan McTavish | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Ada Janik |
 | composer (incidental music) | Ada Janik |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Eric Concklin |
 | director | Eric Concklin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nanzi Adzima |
+| Lighting Design | Craig Miller |
+| Scenic Design | John Falabella |
+| Sound Design | Thomas Morse |
 | costume designer | Nanzi Adzima |
 | lighting designer | Craig Miller |
 | scenic designer | John Falabella |
@@ -275,6 +389,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Spier  BBDO |
+| Associate Producer | Scott Robbe |
+| Casting | Jimmy Bohr |
+| General Manager | Leonard Soloway |
+| General Press Representative | Jim Baldassare |
+| Producer | The Shubert Organization |
 | advertising | Spier  BBDO |
 | assistant company manager | Sammy Ledbetter |
 | assistant general manager | Brian Dunbar |
@@ -288,6 +408,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert L Borod |
+| Stage Manager | Glen Gardali |
 | production stage manager | Bob Borod |
 | stage manager | Glen Gardali |
 
@@ -299,6 +421,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| MTM Entertainment Ltd | MTM Enterprises, Inc. |
+| Originally presented | La+Mama Experimental+Theatre+Club |
+| Photographer | Peter Cunningham |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Harvey Fierstein |
 | playwright | Harvey Fierstein |
 | production photographer | Peter Cunningham |
 | technical supervisor | Inc. Theatre Services |
@@ -335,15 +462,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

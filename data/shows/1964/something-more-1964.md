@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-10-28"
   opening: "1964-11-10"
   closing: "1964-11-21"
 counts:
@@ -268,7 +268,144 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Luigi; Tony Santini"
+      performer: "Victor R Helou"
+      person_id: "107222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Deems"
+      performer: "Arthur Hill"
+      person_id: "7063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freddy Deems"
+      performer: "Kenneth Kealey"
+      person_id: "63372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julie; Maria"
+      performer: "Kate O'Brady"
+      person_id: "62099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mimi B Wallace"
+      person_id: "80165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clubwoman; Singer"
+      performer: "Laurie Franks"
+      person_id: "65184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Santini; Policeman"
+      performer: "Rico Froehlich"
+      person_id: "93389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commandatoree Vermelli; Singer"
+      performer: "James Lavery"
+      person_id: "51791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gladys; Singer"
+      performer: "Marilyn Murphy"
+      person_id: "73864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; The King"
+      performer: "Taylor Reed"
+      person_id: "103142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; The King's Companion"
+      performer: "Connie Sanchez"
+      person_id: "19470"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Carol Deems; Marchesa Valentina Crespi"
+      performer: "Laurie Franks"
+      person_id: "65184"
+      covers: null
+      start: null
+      end: null
+    - character: "Lepescu"
+      performer: "Rico Froehlich"
+      person_id: "93389"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Ferenzi"
+      performer: "Bobbi Lange"
+      person_id: "12199"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Santini; Policeman"
+      performer: "James Lavery"
+      person_id: "51791"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Deems; Monte Checkovitch"
+      performer: "Hal Linden"
+      person_id: "42911"
+      covers: null
+      start: null
+      end: null
+    - character: "Adam Deems; Freddy Deems"
+      performer: "Christopher Man"
+      person_id: "18112"
+      covers: null
+      start: null
+      end: null
+    - character: "Suzy Deems"
+      performer: "Kate O'Brady"
+      person_id: "62099"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Veloz"
+      performer: "Connie Sanchez"
+      person_id: "19470"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Veloz"
+      performer: "Bill Starr"
+      person_id: "11289"
+      covers: null
+      start: null
+      end: null
+    - character: "Luigi; Tony Santini"
+      performer: "Edmond Varrato"
+      person_id: "27266"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -292,6 +429,22 @@ people:
       role: "dance music arranger"
       name: "Robert Prince"
       person_id: "94682"
+    - department: "music"
+      role: "Musical Director"
+      name: "Oscar Kosarin"
+      person_id: "86235"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Dance Orchestrations"
+      name: "Robert Prince"
+      person_id: "94682"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Buster Davis"
+      person_id: "13598"
     - department: "direction"
       role: "choreographer"
       name: "Bob Herget"
@@ -300,6 +453,14 @@ people:
       role: "director"
       name: "Jule Styne"
       person_id: "60836"
+    - department: "direction"
+      role: "Director"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Herget"
+      person_id: "pbp-robertherget"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -308,11 +469,32 @@ people:
       role: "lighting designer"
       name: "Robert Randolph"
       person_id: "94704"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+  producers:
+    - role: "Producer"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
   crew:
     - role: "production stage manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "Production Stage Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Stage Manager"
+      name: "Max Evans"
+      person_id: "pbp-maxevans"
   orchestra: []
   replacements: []
 box_office:
@@ -344,11 +526,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -383,7 +563,8 @@ Something More! is a musical with music by Sammy Fain and lyrics by Marilyn Berg
 | Field | Value |
 | --- | --- |
 | Opened | 1964-11-10 |
-| Previewed from | — |
+| Previewed from | 1964-10-28 |
+| Previews | unknown |
 | Closed | 1964-11-21 |
 | Performances | 15 |
 | Intermissions | 1 |
@@ -401,24 +582,34 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Adam Deems | Eric White |
 | Bill Deems | Arthur Hill |
+| Bill Deems | Arthur Hill |
 | Bill Deems | "ii" Arthur Hill |
 | Carol Deems | Barbara Cook |
 | Clubwoman | Laurie Franks |
+| Clubwoman; Singer | Laurie Franks |
+| Commandatoree Vermelli; Singer | James Lavery |
 | Dancer | Steve Jacobs |
 | Dancer | Bill Starr |
 | Dancer | Bob Bishop |
 | Dancer | Connie Sanchez |
 | Dancer | Joan Bell |
 | Dancer | Lynn Kollenberg |
+| Dancer | Mimi B Wallace |
 | Dancer | Mimi Wallace |
 | Dancer | Barry Preston |
 | Dancer | Richard Lyle |
 | Dancer | Shari Greene |
+| Dancer; The King's Companion | Connie Sanchez |
 | Dick | Hal Linden |
+| Freddy Deems | Kenneth Kealey |
 | Freddy Deems | Kenny Kealy |
 | Gladys | Marilyn Murphy |
+| Gladys; Singer | Marilyn Murphy |
+| Joe Santini; Policeman | Rico Froehlich |
+| Julie; Maria | Kate O'Brady |
 | Lepescu | Michael Kermoyan |
 | Luigi | Victor R Helou |
+| Luigi; Tony Santini | Victor R Helou |
 | Marchesa Valentina Crespi | Joan Copeland |
 | Maria | Katey O'Brady |
 | Monte Checkovitch | Ronny Graham |
@@ -430,6 +621,7 @@ No pre-Broadway engagement recorded.
 | Singer | Edmond Varrato |
 | Singer | James Lavery |
 | Singer | Natalie di Silvio |
+| Singer; The King | Taylor Reed |
 | Suzy Deems | Neva Small |
 | The King | Taylor Reed |
 | Tony | Christopher Man |
@@ -438,12 +630,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adam Deems; Freddy Deems | Christopher Man | Understudy/Swing |
+| Bill Deems; Monte Checkovitch | Hal Linden | Understudy/Swing |
+| Carol Deems; Marchesa Valentina Crespi | Laurie Franks | Understudy/Swing |
+| Joe Santini; Policeman | James Lavery | Understudy/Swing |
+| Lepescu | Rico Froehlich | Understudy/Swing |
+| Luigi; Tony Santini | Edmond Varrato | Understudy/Swing |
+| Mr. Veloz | Bill Starr | Understudy/Swing |
+| Mrs. Ferenzi | Bobbi Lange | Understudy/Swing |
+| Mrs. Veloz | Connie Sanchez | Understudy/Swing |
+| Suzy Deems | Kate O'Brady | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Dance Orchestrations | Robert Prince |
+| Music Orchestrator | Ralph Burns |
+| Musical Director | Oscar Kosarin |
+| Vocal Arrangements | Buster Davis |
 | dance music arranger | Robert Prince |
 | lyricist | Alan Bergman |
 | musical director | Oscar Kosarin |
@@ -454,6 +665,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Herget |
+| Director | Jule Styne |
 | choreographer | Bob Herget |
 | director | Jule Styne |
 
@@ -461,6 +674,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Lighting Design | Robert Randolph |
+| Scenic Design | Robert Randolph |
 | costume designer | Alvin Colt |
 | lighting designer | Robert Randolph |
 
@@ -468,12 +684,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Lee Solters, Leo Stern |
+| Producer | Lester Osterman Jr. |
 | press representative | Leo Stern |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jose Véga |
+| Stage Manager | Max Evans |
 | production stage manager | Jose Véga |
 
 ## Orchestra
@@ -484,6 +704,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel "Portofino P.T.A." | Gerald Green |
+| Book | Nate Monaster |
+| Dance Arrangements | Robert Prince |
+| Lyrics | Alan Bergman, Marilyn Bergman |
+| Music | Sammy Fain |
 | bookwriter | Nate Monaster |
 | source material (based on novel) | Gerald Green |
 
@@ -505,8 +730,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -514,7 +738,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

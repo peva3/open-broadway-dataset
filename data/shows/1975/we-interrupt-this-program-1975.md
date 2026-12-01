@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-03-14"
   opening: "1975-04-01"
   closing: "1975-04-05"
 counts:
-  previews: null
+  previews: 21
   performances: 7
   intermissions: 0
 runtime_minutes: null
@@ -219,12 +219,110 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sonny Seaver"
+      performer: "Albert Hall"
+      person_id: "pbp-alberthall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howie"
+      performer: "Howard E. Rollins, Jr."
+      person_id: "pbp-howarderollinsjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mister Johnson"
+      performer: "John Davenport Seymour"
+      person_id: "57231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albert Woodley"
+      performer: "Jimmie Ray Weeks"
+      person_id: "55624"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Amanda Williams; Mrs. Johnson"
+      performer: "Esther Benson"
+      person_id: "31832"
+      covers: null
+      start: null
+      end: null
+    - character: "Lieutenant Burke; Man in Brown Suit"
+      performer: "Stanley Brock"
+      person_id: "100849"
+      covers: null
+      start: null
+      end: null
+    - character: "Father Murray; Jason Taylor; Mister Johnson; Stage Manager"
+      performer: "Jim Cavanaugh"
+      person_id: "55458"
+      covers: null
+      start: null
+      end: null
+    - character: "Laura Woodley"
+      performer: "Barbara Cohen"
+      person_id: "8182"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise Fletcher"
+      performer: "Stephannie Hampton Howard"
+      person_id: "101182"
+      covers: null
+      start: null
+      end: null
+    - character: "Albert Woodley; Patrolman Walker"
+      performer: "Miller Lide"
+      person_id: "79962"
+      covers: null
+      start: null
+      end: null
+    - character: "Luke"
+      performer: "Tony Major"
+      person_id: "105921"
+      covers: null
+      start: null
+      end: null
+    - character: "Al Seaver"
+      performer: "Howard E. Rollins, Jr."
+      person_id: "pbp-howarderollinsjr"
+      covers: null
+      start: null
+      end: null
+    - character: "Sonny Seaver"
+      performer: "Dino Shorte"
+      person_id: "23618"
+      covers: null
+      start: null
+      end: null
+    - character: "Benny; Dave"
+      performer: "Jimmy Smith"
+      person_id: "55707"
+      covers: null
+      start: null
+      end: null
+    - character: "Detective Louis Harris"
+      performer: "Charles Turner"
+      person_id: "17067"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jerry Adler"
+      person_id: "54877"
+    - department: "direction"
+      role: "Director"
       name: "Jerry Adler"
       person_id: "54877"
     - department: "design"
@@ -243,6 +341,22 @@ people:
       role: "scenic designer"
       name: "Robert Randolph"
       person_id: "94704"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Shearing"
+      person_id: "50650"
   producers:
     - role: "producer (in association with)"
       name: "ABC Entertainment"
@@ -253,11 +367,23 @@ people:
     - role: "associate producer"
       name: "Roy A Somlyo"
       person_id: "96474"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Associate Producer"
+      name: "Roy A Somlyo"
+      person_id: "96474"
   crew:
     - role: "production stage manager"
       name: "Murray Gitlin"
       person_id: "83035"
     - role: "stage manager"
+      name: "Robert O'Rourke"
+      person_id: "94616"
+    - role: "Production Stage Manager"
+      name: "Murray Gitlin"
+      person_id: "83035"
+    - role: "Stage Manager"
       name: "Robert O'Rourke"
       person_id: "94616"
   orchestra: []
@@ -291,11 +417,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -330,7 +453,8 @@ In 1975 ABC provided $125,000 for a production by Alexander Cohen. The play prem
 | Field | Value |
 | --- | --- |
 | Opened | 1975-04-01 |
-| Previewed from | — |
+| Previewed from | 1975-03-14 |
+| Previews | 21 |
 | Closed | 1975-04-05 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -348,6 +472,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Al Seaver | Dick Anthony Williams |
 | Albert Woodley | James Ray Weeks |
+| Albert Woodley | Jimmie Ray Weeks |
 | Amanda Williams | Esther Benson |
 | Amanda Williams | Holland Taylor |
 | Benny | Tony Major |
@@ -357,6 +482,7 @@ No pre-Broadway engagement recorded.
 | Father Murray | George Hall |
 | Gunga Din | Miller Lide |
 | Howie | Howard Rollins Jr. |
+| Howie | Howard E. Rollins, Jr. |
 | Jason Taylor | Marshall Borden |
 | Jim | JW Smith |
 | Kenny | Charles Turner |
@@ -368,9 +494,11 @@ No pre-Broadway engagement recorded.
 | Luke | Taurean Blacque |
 | Man in Brown Suit | Taylor Reed |
 | Mister Johnson | John D Seymour |
+| Mister Johnson | John Davenport Seymour |
 | Mrs. Johnson | Abby Lewis |
 | Patrolman Walker | Don Creech |
 | Sam Williams | Brandon Maggart |
+| Sonny Seaver | Albert Hall |
 | Stage Manager | Stanley Brock |
 | Stage Manager | Jim Cavanaugh |
 
@@ -378,7 +506,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Al Seaver | Howard E. Rollins, Jr. | Understudy/Swing |
+| Albert Woodley; Patrolman Walker | Miller Lide | Understudy/Swing |
+| Amanda Williams; Mrs. Johnson | Esther Benson | Understudy/Swing |
+| Benny; Dave | Jimmy Smith | Understudy/Swing |
+| Detective Louis Harris | Charles Turner | Understudy/Swing |
+| Father Murray; Jason Taylor; Mister Johnson; Stage Manager | Jim Cavanaugh | Understudy/Swing |
+| Laura Woodley | Barbara Cohen | Understudy/Swing |
+| Lieutenant Burke; Man in Brown Suit | Stanley Brock | Understudy/Swing |
+| Louise Fletcher | Stephannie Hampton Howard | Understudy/Swing |
+| Luke | Tony Major | Understudy/Swing |
+| Sonny Seaver | Dino Shorte | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -388,12 +532,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jerry Adler |
 | director | Jerry Adler |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Pearl Somner |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | Robert Randolph |
+| Sound Design | Jack Shearing |
 | costume designer | Pearl Somner |
 | lighting designer | Marc B Weiss |
 | scenic designer | Robert Randolph |
@@ -403,6 +552,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Jeffrey Ash |
+| Associate Producer | Roy A Somlyo |
+| Company Manager | Joel Wyman |
+| Press Consultant | David Powers |
+| Producer | Alexander H Cohen |
 | advertising | Jeff Ash |
 | associate producer | Roy A Somlyo |
 | company manager | Joel Wyman |
@@ -413,6 +567,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Murray Gitlin |
+| Stage Manager | Robert O'Rourke |
 | production stage manager | Murray Gitlin |
 | stage manager | Robert O'Rourke |
 
@@ -424,6 +580,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Weiss | Judith Binus |
+| Associate Manager | Seymour Herscher |
+| Audio Production | Dan Aron |
+| Produced in association with | ABC Entertainment |
+| Production Associate | Hildy Parks |
+| Project Development | Richard Hummler |
+| Writer | Norman Krasna |
 | assistant to mr. weiss | Judith Binus |
 | playwright | Norman Krasna |
 | production associate | Hildy Parks |
@@ -447,15 +610,13 @@ This play's audience is held hostage by a group of criminals seeking the release
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

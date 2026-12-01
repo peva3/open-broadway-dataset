@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1959-11-05"
       end: "1961-05-13"
@@ -142,7 +142,45 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Rudolph Weiss"
+      person_id: "96808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Renee Haffner"
+      person_id: "92198"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Carl Don"
+      person_id: "14259"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Renee Haffner"
+      person_id: "92198"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Sandra MacDonald"
+      person_id: "pbp-sandramacdonald"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Morris Strassberg"
+      person_id: "81886"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -154,12 +192,28 @@ people:
       role: "director"
       name: "Tyrone Guthrie"
       person_id: "106367"
+    - department: "direction"
+      role: "Director"
+      name: "Tyrone Guthrie"
+      person_id: "106367"
     - department: "design"
       role: "lighting designer"
       name: "David Hays"
       person_id: "21829"
     - department: "design"
       role: "costume designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
       name: "Frank Thompson"
       person_id: "36014"
   producers:
@@ -169,6 +223,15 @@ people:
     - role: "producer"
       name: "Subber"
       person_id: "97825"
+    - role: "Producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Associate Producer"
+      name: "Caroline Burke Swann"
+      person_id: "14899"
   crew:
     - role: "production stage manager"
       name: "David Kanter"
@@ -176,8 +239,22 @@ people:
     - role: "stage manager"
       name: "Paul Leaf"
       person_id: "87777"
+    - role: "Production Stage Manager"
+      name: "David Kanter"
+      person_id: "21898"
+    - role: "Stage Manager"
+      name: "Paul Leaf"
+      person_id: "87777"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Alan Manson"
+      person_id: "1875"
+      character: "Understudy"
+    - role: "Replacement Performer"
+      name: "Ben Hammer"
+      person_id: "9201"
+      character: "Understudy"
 box_office:
   source: null
   first_week: null
@@ -252,11 +329,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -282,7 +357,7 @@ sources:
 
 # The Tenth Man
 
-*Original play · opened 05 November 1959 at the Booth Theatre (Broadway), New York*
+*Original play · opened 05 November 1959 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -300,11 +375,12 @@ The Tenth Man (2016 film), an Argentine drama film
 | --- | --- |
 | Opened | 1959-11-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-05-13 |
 | Performances | 623 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -330,13 +406,27 @@ No pre-Broadway engagement recorded.
 | Rabbi | Gene Saks |
 | Schlissel | Lou Jacobi |
 | Sexton | David Vardi |
+| Unnamed role | Renee Haffner |
+| Unnamed role | Rudolph Weiss |
 | Zitorsky | Jack Gilford |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Carl Don | Understudy/Swing |
+| Understudy | Morris Strassberg | Understudy/Swing |
+| Understudy | Renee Haffner | Understudy/Swing |
+| Understudy | Sandra MacDonald | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Alan Manson | Replacement Performer |
+| Understudy | Ben Hammer | Replacement Performer |
 
 ## Music
 
@@ -346,6 +436,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tyrone Guthrie |
 | assistant to the director | Jack Merigold |
 | director | Tyrone Guthrie |
 
@@ -353,6 +444,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Frank Thompson |
 | lighting designer | David Hays |
 
@@ -360,6 +454,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Caroline Burke Swann |
+| Company Manager | Ira Bernstein |
+| General Manager | Joseph Harris |
+| Press Representative | David Powers, Harvey B Sabinson, Ted Goldsmith |
+| Producer | Arnold Saint Subber, Arthur Cantor |
 | associate producer | Caroline Swann |
 | company manager | Ira Bernstein |
 | general manager | Joseph Harris |
@@ -370,6 +469,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David Kanter |
+| Stage Manager | Paul Leaf |
 | production stage manager | David Kanter |
 | stage manager | Paul Leaf |
 
@@ -381,6 +482,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dances Supervisor | Belle Didjah |
+| Special Promotion | James J. O'Rourke, Lee Solters |
+| Writer | Paddy Chayefsky |
 | playwright | Paddy Chayefsky |
 | production assistant | Selma Tamber |
 | production assistant to david hays | Marshall Spiller |
@@ -413,14 +517,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

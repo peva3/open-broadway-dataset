@@ -14,7 +14,7 @@ dates:
   closing: "1995-04-09"
 counts:
   previews: null
-  performances: 0
+  performances: 4
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -48,6 +48,12 @@ people:
     - role: "producer"
       name: "The Voyager Company"
       person_id: "103952"
+    - role: "Producer"
+      name: "The Voyager Company"
+      person_id: "103952"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
   crew: []
   orchestra: []
   replacements: []
@@ -113,8 +119,9 @@ sources:
 | --- | --- |
 | Opened | 1995-04-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1995-04-09 |
-| Performances | unknown |
+| Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Neil Simon Theatre, New York |
@@ -136,6 +143,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -152,6 +163,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James L Nederlander, The Voyager Company |
 | producer | The Voyager Company |
 | producer (in association with) | James L Nederlander |
 

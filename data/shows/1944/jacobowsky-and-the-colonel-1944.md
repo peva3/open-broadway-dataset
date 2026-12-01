@@ -212,6 +212,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marianne"
+      performer: "Annabella"
+      person_id: "pbp-annabella"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Loney Lewis"
+      person_id: "68473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monsieur Serouille; Senator Brisson"
+      performer: "Donald Cameron"
+      person_id: "24197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donald Arbury"
+      person_id: "24164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Herbert Ratner"
+      person_id: "46696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Oliver Cliff"
+      person_id: "85954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Papa Clarion; Soloman"
+      performer: "Harry Davis"
+      person_id: "43893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gwilym Williams"
+      person_id: "42462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brigadier"
+      performer: "EG Marshall"
+      person_id: "26277"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,8 +283,16 @@ people:
       role: "composer (incidental music)"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "direction"
       role: "director (staging)"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "direction"
+      role: "Staging"
       name: "Elia Kazan"
       person_id: "29305"
     - department: "design"
@@ -235,6 +306,12 @@ people:
     - role: "producer (in association with)"
       name: "Jack H Skirball"
       person_id: "50296"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Associated Producer"
+      name: "Jack H Skirball"
+      person_id: "50296"
   crew:
     - role: "assistant stage manager"
       name: "Bettina Cerf"
@@ -242,6 +319,12 @@ people:
     - role: "general stage manager"
       name: "Coby Ruskin"
       person_id: "19244"
+    - role: "General Stage Manager"
+      name: "Coby Ruskin"
+      person_id: "19244"
+    - role: "Assistant Stage Manager"
+      name: "Bettina Cerf"
+      person_id: "10439"
   orchestra: []
   replacements: []
 box_office:
@@ -305,6 +388,7 @@ sources:
 | --- | --- |
 | Opened | 1944-03-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-03-10 |
 | Performances | 417 |
 | Intermissions | 0 |
@@ -324,6 +408,7 @@ No pre-Broadway engagement recorded.
 | A Young Girl | Louise Dowdney |
 | Air Raid Warden | Philip Collier |
 | Brigadier | E G Marshall |
+| Brigadier | EG Marshall |
 | Child | Jules Leni |
 | Colonel Tadeusz Boleslav Stjerbinsky | Louis Calhern |
 | Cosette | Kitty Mattern |
@@ -332,8 +417,11 @@ No pre-Broadway engagement recorded.
 | Gestapo Official | Harold Vermilyea |
 | Madame Bouffier | Hilda Vaughn |
 | Marianne | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Marianne | Annabella |
 | Max | Bob Merritt |
+| Monsieur Serouille; Senator Brisson | Donald Cameron |
 | Old Lady from Arras | Jane Marbury |
+| Papa Clarion; Soloman | Harry Davis |
 | S. L. Jacobowsky | Oscar Karlweis |
 | Senator Brisson | Donald Cameron |
 | Sergeant De Ville | Edward Kreisler |
@@ -345,6 +433,11 @@ No pre-Broadway engagement recorded.
 | The Commissaire | William Sanders |
 | The Dice Player | Philip Coolidge |
 | The Tragic Gentleman | Herbert Yost |
+| Unnamed role | Donald Arbury |
+| Unnamed role | Gwilym Williams |
+| Unnamed role | Herbert Ratner |
+| Unnamed role | Loney Lewis |
+| Unnamed role | Oliver Cliff |
 | Wilhelm | Don Lee |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -353,16 +446,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Paul Bowles |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Elia Kazan |
 | director (staging) | Elia Kazan |
 
 ## Design
@@ -375,6 +474,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Jack H Skirball |
+| Company Manager | Max Allentuck |
+| Press Representative | Alfred H Tamarin, Lorella Val Mery |
+| Producer | The Theatre Guild |
 | company manager | Max Allentuck |
 | general press representative | Alfred H Tamarin |
 | press representative | Lorella Val Mery |
@@ -385,6 +488,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bettina Cerf |
+| General Stage Manager | Coby Ruskin |
 | assistant stage manager | Bettina Cerf |
 | general stage manager | Coby Ruskin |
 
@@ -396,6 +501,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Emeline C Roche |
+| Lighting Consultant | Hans Sondheimer |
+| Production Design | Stewart Chaney |
+| Source Material | Franz Werfel |
+| Writer | SN Behrman |
 | assistant to mr. chaney | Edward Gilbert |
 | costumes supervisor | Emeline Roche |
 | playwright | SN Behrman |

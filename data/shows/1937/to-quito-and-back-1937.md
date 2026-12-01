@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-10-06"
-  closing: null
+  closing: "1937-12-01"
 counts:
   previews: null
   performances: 46
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1937-10-06"
-      end: null
+      end: "1937-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -324,6 +324,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Harold Frazer"
+      performer: "Walter Greaza"
+      person_id: "109081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Muggsie"
+      performer: "Himself"
+      person_id: "pbp-himself"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Railway Official"
+      performer: "Joseph Monneret De Villard"
+      person_id: "pbp-josephmonneretdevillard"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -332,14 +353,25 @@ people:
       role: "director (staging)"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Staging"
+      name: "Philip Moeller"
+      person_id: "89798"
     - department: "design"
       role: "scenic designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Design"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -375,7 +407,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -413,12 +444,13 @@ To Quito and Back is a 1937 American play by Ben Hecht. It was neither a commerc
 | --- | --- |
 | Opened | 1937-10-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-12-01 |
 | Performances | 46 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -460,13 +492,16 @@ No pre-Broadway engagement recorded.
 | Florinda | Isobel Donald |
 | Fortune Teller | Sidonie Espero |
 | Francisca | Virginia Holden |
+| Harold Frazer | Walter Greaza |
 | Harold Frazer | Walter N Greaza |
 | Howard Evans | Francis Compton |
 | Lola Hobbs | Sylvia Sidney |
 | Manuella | Natalia Danesi |
 | Maria | Virginia Gregori |
 | Muggsie | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Muggsie | Himself |
 | Officer | Walter Armin |
+| Railway Official | Joseph Monneret De Villard |
 | Sanchey | Alfonso Chavez |
 | Tomasa | Eugenia Rawls |
 | Zamiano | Joseph Buloff |
@@ -477,6 +512,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -485,18 +524,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Philip Moeller |
 | director (staging) | Philip Moeller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -511,6 +553,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
+| Writer | Ben Hecht |
 | playwright | Ben Hecht |
 | production supervisor | Lawrence Langner |
 
@@ -532,7 +576,6 @@ An American writer from New York finds himself in Ecuador in the company of a yo
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

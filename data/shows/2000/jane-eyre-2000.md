@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-11-09"
   opening: "2000-12-10"
   closing: "2001-06-10"
 counts:
-  previews: null
+  previews: 36
   performances: 209
   intermissions: 1
 runtime_minutes: null
@@ -184,7 +184,156 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Marigold; Mrs. Fairfax"
+      performer: "Mary Stout"
+      person_id: "76275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amy Eshton; Grace Poole; Schoolgirl"
+      performer: "Nell Balaban"
+      person_id: "84194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adele; Schoolgirl"
+      performer: "Andrea Bowen"
+      person_id: "4566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Eshton; St. John Rivers"
+      performer: "Stephen R Buntrock"
+      person_id: "101377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blanche Ingram; Schoolgirl"
+      performer: "Elizabeth DeGrazia"
+      person_id: "29536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Ingram; Mrs. Reed"
+      performer: "Gina Ferrall"
+      person_id: "40584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louisa Eshton; Schoolgirl"
+      performer: "Gina Lamparella"
+      person_id: "40590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertha; Miss Scatcherd; Mrs. Dent"
+      performer: "Marguerite MacIntyre"
+      person_id: "72979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Burns; Mary Ingram"
+      performer: "Jayne Paterson"
+      person_id: "53393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Dent; Mr. Brocklehurst; Vicar"
+      performer: "Don Richard"
+      person_id: "24083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young John Reed; Young Lord Ingram"
+      performer: "Lee Zarrett"
+      person_id: "65775"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Bertha; Grace Poole; Louisa Eshton; Mrs. Fairfax; Mrs. Reed"
+      performer: "Sandy Binion"
+      person_id: "98529"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Brocklehurst; Edward Fairfax Rochester; Robert"
+      performer: "Bradley Dean"
+      person_id: "12611"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Grace Poole; Helen Bums; Louisa Eshton; Mrs. Reed"
+      performer: "Erica Schroeder"
+      person_id: "31307"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane Eyre"
+      performer: "Jayne Paterson"
+      person_id: "53393"
+      covers: null
+      start: null
+      end: null
+    - character: "Blanche Ingram; Helen Bums; Jane Eyre"
+      performer: "Gina Lamparella"
+      person_id: "40590"
+      covers: null
+      start: null
+      end: null
+    - character: "Edward Fairfax Rochester"
+      performer: "Stephen R Buntrock"
+      person_id: "101377"
+      covers: null
+      start: null
+      end: null
+    - character: "Brocklehurst; Richard Mason"
+      performer: "Bruce Dow"
+      person_id: "13158"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert"
+      performer: "Lee Zarrett"
+      person_id: "65775"
+      covers: null
+      start: null
+      end: null
+    - character: "Adele; Jane; Young John Reed"
+      performer: "Rita Glynn"
+      person_id: "93478"
+      covers: null
+      start: null
+      end: null
+    - character: "Adele; Jane; Young John Reed"
+      performer: "Bonnie Gleicher"
+      person_id: "12417"
+      covers: null
+      start: null
+      end: null
+    - character: "Blanche Ingram"
+      performer: "Nell Balaban"
+      person_id: "84194"
+      covers: null
+      start: null
+      end: null
+    - character: "Richard Mason"
+      performer: "Don Richard"
+      person_id: "24083"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -204,10 +353,46 @@ people:
       role: "conductor"
       name: "Steven Tyler"
       person_id: "101724"
+    - department: "music"
+      role: "Musical Director"
+      name: "Steven Tyler"
+      person_id: "101724"
+    - department: "music"
+      role: "Conductor"
+      name: "Steven Tyler"
+      person_id: "101724"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "David Gursky"
+      person_id: "21803"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Antony Geralis"
+      person_id: "6390"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Steven Tyler"
+      person_id: "101724"
     - department: "direction"
       role: "director"
       name: "Scott Schwartz"
       person_id: "99057"
+    - department: "direction"
+      role: "Director"
+      name: "John Caird"
+      person_id: "57058"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Schwartz"
+      person_id: "99057"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jayne Paterson"
+      person_id: "53393"
     - department: "design"
       role: "costume designer"
       name: "Andreane Neofitou"
@@ -232,6 +417,58 @@ people:
       role: "sound designer"
       name: "Mark Menard"
       person_id: "74729"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Projection Design"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Costume Design"
+      name: "Andreane Neofitou"
+      person_id: "4607"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Projection Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Projection Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mark Menard"
+      person_id: "74729"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Clark"
+      person_id: "105334"
+    - department: "design"
+      role: "Projection Design"
+      name: "Lisa Podgur Cuscuna"
+      person_id: "pbp-lisapodgurcuscuna"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Keith Gonzales"
+      person_id: "62978"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Devon Painter"
+      person_id: "23208"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Bobby Harrell"
+      person_id: "12287"
   producers:
     - role: "producer (in association with)"
       name: "Carolyn Kim McCarthy"
@@ -239,6 +476,27 @@ people:
     - role: "producer"
       name: "Janet Robinson"
       person_id: "52937"
+    - role: "Producer"
+      name: "Annette Niemtzow"
+      person_id: "pbp-annetteniemtzow"
+    - role: "Producer"
+      name: "Janet Robinson"
+      person_id: "52937"
+    - role: "Producer"
+      name: "Pamela Koslow"
+      person_id: "pbp-pamelakoslow"
+    - role: "Producer"
+      name: "Peg McFeeley Golden"
+      person_id: "pbp-pegmcfeeleygolden"
+    - role: "Associate Producer"
+      name: "Jennifer Manocherian"
+      person_id: "54567"
+    - role: "Co-Producer"
+      name: "Carolyn Kim McCarthy"
+      person_id: "15029"
+    - role: "Associate Producer"
+      name: "Alison Farquhar"
+      person_id: "pbp-alisonfarquhar"
   crew:
     - role: "assistant stage manager"
       name: "David Sugarman"
@@ -249,6 +507,15 @@ people:
     - role: "production stage manager"
       name: "Lori M Doyle"
       person_id: "68648"
+    - role: "Production Stage Manager"
+      name: "Lori M Doyle"
+      person_id: "68648"
+    - role: "Stage Manager"
+      name: "Debra A Acquavella"
+      person_id: "22721"
+    - role: "Assistant Stage Manager"
+      name: "David Sugarman"
+      person_id: "22327"
   orchestra:
     - instrument: "oboe, english horn"
       performer: "Brian Greene"
@@ -289,6 +556,62 @@ people:
     - instrument: "percussion"
       performer: "William Hayes"
       person_id: "110831"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "David Gursky"
+      person_id: "21803"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Antony Geralis"
+      person_id: "6390"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Regis Iandiorio"
+      person_id: "92076"
+      chair: null
+    - instrument: "Bass"
+      performer: "Mark Vanderpoel"
+      person_id: "74830"
+      chair: null
+    - instrument: "Cello"
+      performer: "Leo Grinhauz"
+      person_id: "66079"
+      chair: null
+    - instrument: "Clarinet, Bass Clarinet"
+      performer: "John J Moses"
+      person_id: "57814"
+      chair: null
+    - instrument: "Flute, Alto Flute, Piccolo, Soprano Recorder"
+      performer: "Helen Campo"
+      person_id: "45049"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Jerry W Peel"
+      person_id: "55043"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Steven Withers"
+      person_id: "101731"
+      chair: null
+    - instrument: "Oboe, English Horn"
+      performer: "Brian Greene"
+      person_id: "12860"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bill Hayes"
+      person_id: "11148"
+      chair: null
+    - instrument: "Trumpet, Flugelhorn"
+      performer: "Thomas Hoyt"
+      person_id: "104540"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rebekah Johnson"
+      person_id: "pbp-rebekahjohnson"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mineko Yajima"
+      person_id: "80233"
       chair: null
   replacements: []
 box_office:
@@ -549,11 +872,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -592,7 +912,8 @@ On February 15th, 2026, the musical was part of the Manhattan Concert Production
 | Field | Value |
 | --- | --- |
 | Opened | 2000-12-10 |
-| Previewed from | — |
+| Previewed from | 2000-11-09 |
+| Previews | 36 |
 | Closed | 2001-06-10 |
 | Performances | 209 |
 | Intermissions | 1 |
@@ -608,14 +929,24 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Adele; Schoolgirl | Andrea Bowen |
 | Amy Eshton | Nell Balaban |
+| Amy Eshton; Grace Poole; Schoolgirl | Nell Balaban |
+| Bertha; Miss Scatcherd; Mrs. Dent | Marguerite MacIntyre |
 | Blanche Ingram | Elizabeth DeGrazia |
+| Blanche Ingram; Schoolgirl | Elizabeth DeGrazia |
 | Colonel Dent | Don Richard |
+| Colonel Dent; Mr. Brocklehurst; Vicar | Don Richard |
 | Edward Fairfax Rochester | James Barbour |
 | Helen Burns | Jayne Paterson |
+| Helen Burns; Mary Ingram | Jayne Paterson |
 | Jane Eyre | Marla Schaffel |
+| Lady Ingram; Mrs. Reed | Gina Ferrall |
+| Louisa Eshton; Schoolgirl | Gina Lamparella |
+| Marigold; Mrs. Fairfax | Mary Stout |
 | Miss Scatcherd | Marguerite MacIntyre |
 | Mr. Eshton | Stephen R Buntrock |
+| Mr. Eshton; St. John Rivers | Stephen R Buntrock |
 | Mrs. Fairfax | Mary Stout |
 | Mrs. Reed | Gina Ferrall |
 | Performer | Bradley Dean |
@@ -630,17 +961,41 @@ No pre-Broadway engagement recorded.
 | The Gypsy | Marje Bubrosa |
 | Young Jane | Lisa Musser |
 | Young John Reed | Lee Zarrett |
+| Young John Reed; Young Lord Ingram | Lee Zarrett |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adele; Jane; Young John Reed | Bonnie Gleicher | Understudy/Swing |
+| Adele; Jane; Young John Reed | Rita Glynn | Understudy/Swing |
+| Blanche Ingram | Nell Balaban | Understudy/Swing |
+| Blanche Ingram; Helen Bums; Jane Eyre | Gina Lamparella | Understudy/Swing |
+| Brocklehurst; Richard Mason | Bruce Dow | Understudy/Swing |
+| Edward Fairfax Rochester | Stephen R Buntrock | Understudy/Swing |
+| Jane Eyre | Jayne Paterson | Understudy/Swing |
+| Richard Mason | Don Richard | Understudy/Swing |
+| Robert | Lee Zarrett | Understudy/Swing |
+| Swing; Bertha; Grace Poole; Louisa Eshton; Mrs. Fairfax; Mrs. Reed | Sandy Binion | Understudy/Swing |
+| Swing; Brocklehurst; Edward Fairfax Rochester; Robert | Bradley Dean | Understudy/Swing |
+| Swing; Grace Poole; Helen Bums; Louisa Eshton; Mrs. Reed | Erica Schroeder | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Antony Geralis |
+| Associate Conductor | David Gursky |
+| Conductor | Steven Tyler |
+| Musical Director | Steven Tyler |
+| Orchestrations | Larry Hochman |
+| Vocal Arrangements | Steven Tyler |
 | assistant conductor | Antony Geralis |
 | conductor | Steven Tyler |
 | lyricist | Paul Gordon |
@@ -650,12 +1005,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jayne Paterson |
+| Director | John Caird, Scott Schwartz |
 | director | Scott Schwartz |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Devon Painter |
+| Assistant Lighting Design | Bobby Harrell |
+| Associate Scenic Design | Keith Gonzales |
+| Costume Design | Andreane Neofitou |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Projection Design | John Napier, Jules Fisher, Lisa Podgur Cuscuna, Peggy Eisenhauer |
+| Scenic Design | John Napier |
+| Sound Design | Mark Menard, Tom Clark |
 | assistant costume designer | Devon Painter |
 | assistant lighting designer | Bobby Harrell |
 | associate scenic designer | Keith Gonzales |
@@ -667,6 +1032,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Jacob Hauser |
+| Associate Producer | Alison Farquhar, Jennifer Manocherian |
+| Casting | Johnson Liff Associates, The TRC Company |
+| Co-Producer | Carolyn Kim McCarthy |
+| Company Manager | Diana L Fairbanks |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | The Publicity Office |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
+| Producer | Annette Niemtzow, Janet Robinson, Pamela Koslow, Peg McFeeley Golden |
 | assistant company manager | Jacob Hauser |
 | casting | Tara Rubin |
 | company manager | Diana L Fairbanks |
@@ -681,6 +1057,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Sugarman |
+| Production Stage Manager | Lori M Doyle |
+| Stage Manager | Debra A Acquavella |
 | assistant stage manager | David Sugarman |
 | production stage manager | Lori M Doyle |
 | stage manager | Debra A Acquavella |
@@ -689,6 +1068,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Mark Vanderpoel |
+| Cello | Leo Grinhauz |
+| Clarinet, Bass Clarinet | John J Moses |
+| Concertmaster | Regis Iandiorio |
+| Flute, Alto Flute, Piccolo, Soprano Recorder | Helen Campo |
+| French Horn | Jerry W Peel |
+| Keyboard | Antony Geralis, David Gursky, Steven Withers |
+| Oboe, English Horn | Brian Greene |
+| Percussion | Bill Hayes |
+| Trumpet, Flugelhorn | Thomas Hoyt |
+| Violin | Mineko Yajima, Rebekah Johnson |
 | bass | Mark Vanderpoel |
 | cello | Leo Grinhauz |
 | clarinet, bass clarinet | John J Moses |
@@ -704,6 +1094,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | John Caird |
+| American Premiere Produced | LaJolla Playhouse |
+| Based on the Novel | Charlotte Brontë |
+| Book | John Caird |
+| Computerized Scenic Effects | Showmotion, Inc. |
+| Dance Captain | Jayne Paterson |
+| Incidental Arrangements | Steven Tyler |
+| Lyrics | Paul Gordon |
+| Music | Paul Gordon |
+| Music Contractor | Eugene Bianco |
+| Music Preparation Supervisor | Holly Carroll |
+| Musical Coordinator | Eugene Bianco |
+| Photographer | Joan Marcus |
+| Synthesizer Programmer | Music Arts Technologies |
 | bookwriter | John Caird |
 | concert master | Regis Iandiorio |
 | music contractor | Eugene Bianco |
@@ -757,12 +1161,8 @@ Jane, hungry and exhausted after wandering the moors, has returned to Gateshead 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

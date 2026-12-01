@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-11-11"
   opening: "1999-11-16"
   closing: "2000-01-09"
 counts:
-  previews: null
+  previews: 7
   performances: 63
   intermissions: 1
 runtime_minutes: null
@@ -184,6 +184,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Nélida"
+      person_id: "pbp-nelida"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nelson"
+      person_id: "82426"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -196,8 +210,88 @@ people:
       role: "musical director"
       name: "Roberto Pansera"
       person_id: "95103"
+    - department: "music"
+      role: "Musical Director"
+      name: "Osvaldo Berlingieri"
+      person_id: "pbp-osvaldoberlingieri"
+    - department: "music"
+      role: "Musical Director"
+      name: "Julio Oscar Pane"
+      person_id: "pbp-juliooscarpane"
+    - department: "music"
+      role: "Musical Director"
+      name: "Roberto Pansera"
+      person_id: "95103"
     - department: "direction"
       role: "choreographer"
+      name: "Lorena Yácono"
+      person_id: "68550"
+    - department: "direction"
+      role: "Director"
+      name: "Claudio Segovia"
+      person_id: "18880"
+    - department: "direction"
+      role: "Choreographic Conception"
+      name: "Claudio Segovia"
+      person_id: "18880"
+    - department: "direction"
+      role: "Director"
+      name: "Hector Orezzoli"
+      person_id: "pbp-hectororezzoli"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Inés Bórquez"
+      person_id: "48316"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Carlos Bórquez"
+      person_id: "14495"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Vanina Bilous"
+      person_id: "106723"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Antonio Cervila Jr."
+      person_id: "6357"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Carlos Copello"
+      person_id: "14502"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Johana Copes"
+      person_id: "56679"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Roberto Herrera"
+      person_id: "95100"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Elsa María Mayoral"
+      person_id: "30253"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Héctor Mayoral"
+      person_id: "47852"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Alicia Monti"
+      person_id: "3536"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Luis Pereyra"
+      person_id: "70136"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Norma Pereyra"
+      person_id: "85325"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Guillermina Quiroga"
+      person_id: "42152"
+    - department: "direction"
+      role: "Choreographer"
       name: "Lorena Yácono"
       person_id: "68550"
     - department: "design"
@@ -208,6 +302,18 @@ people:
       role: "make-up designer"
       name: "Jean Luc Don Vito"
       person_id: "53833"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gastón Brisky"
+      person_id: "37804"
+    - department: "design"
+      role: "Hair Design"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
   producers:
     - role: "producer"
       name: "DG Producciones"
@@ -216,6 +322,24 @@ people:
       name: "Fernando Moya"
       person_id: "33711"
     - role: "associate producer"
+      name: "Phil Ernst"
+      person_id: "89568"
+    - role: "Producer"
+      name: "Claudio Segovia"
+      person_id: "18880"
+    - role: "Producer"
+      name: "DG Productions"
+      person_id: "pbp-dgproductions"
+    - role: "Executive Producer"
+      name: "Daniel Grinbank"
+      person_id: "pbp-danielgrinbank"
+    - role: "Executive Producer"
+      name: "Fernando Moya"
+      person_id: "33711"
+    - role: "Executive Producer"
+      name: "Isabel Chapur"
+      person_id: "pbp-isabelchapur"
+    - role: "Associate Producer"
       name: "Phil Ernst"
       person_id: "89568"
   crew:
@@ -234,6 +358,50 @@ people:
     - instrument: "violin"
       performer: "Leonardo Suarez+Paz"
       person_id: "66478"
+      chair: null
+    - instrument: "Piano"
+      performer: "Osvaldo Berlingieri"
+      person_id: "pbp-osvaldoberlingieri"
+      chair: null
+    - instrument: "Bandoneón, Percussion, Flute"
+      performer: "Oscar Rubén Gonzalez"
+      person_id: "pbp-oscarrubengonzalez"
+      chair: null
+    - instrument: "Cello"
+      performer: "Dino Carlos Quarleri"
+      person_id: "23607"
+      chair: null
+    - instrument: "Contrabass"
+      performer: "Enrique Guerra"
+      person_id: "pbp-enriqueguerra"
+      chair: null
+    - instrument: "Piano"
+      performer: "Christian Zárate"
+      person_id: "17839"
+      chair: null
+    - instrument: "Violin"
+      performer: "Walter Sebastián Prusac"
+      person_id: "pbp-waltersebastianprusac"
+      chair: null
+    - instrument: "Violin"
+      performer: "Pablo Aznarez"
+      person_id: "pbp-pabloaznarez"
+      chair: null
+    - instrument: "Violin"
+      performer: "Gustavo Roberto Mulé"
+      person_id: "pbp-gustavorobertomule"
+      chair: null
+    - instrument: "Violin"
+      performer: "Leonardo Suarez+Paz"
+      person_id: "66478"
+      chair: null
+    - instrument: "Violin"
+      performer: "Pablo Agri"
+      person_id: "pbp-pabloagri"
+      chair: null
+    - instrument: "Violin"
+      performer: "Raúl Di Renzo"
+      person_id: "pbp-rauldirenzo"
       chair: null
   replacements: []
 box_office:
@@ -327,7 +495,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -368,7 +535,8 @@ Tango Argentino was a totally unexpected hit.  It violated all the rules— It w
 | Field | Value |
 | --- | --- |
 | Opened | 1999-11-16 |
-| Previewed from | — |
+| Previewed from | 1999-11-11 |
+| Previews | 7 |
 | Closed | 2000-01-09 |
 | Performances | 63 |
 | Intermissions | 1 |
@@ -397,8 +565,10 @@ No pre-Broadway engagement recorded.
 | Dancer | Lorena Yácono |
 | Dancer | Luis Pereyra |
 | Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Dancer | Nelson |
 | Dancer | Norma Pereyra |
 | Dancer | Roberto Herrera |
+| Dancer | Nélida |
 | Guest Artist | Juan Carlos Copes |
 | Guest Artist | María Nieves |
 | Guest Artist | Pablo Verón |
@@ -413,10 +583,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Julio Oscar Pane, Osvaldo Berlingieri, Roberto Pansera |
 | composer/lyricist | A Villaldo |
 | musical director | Roberto Pansera |
 
@@ -424,12 +599,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Alicia Monti, Antonio Cervila Jr., Carlos Bórquez, Carlos Copello, Elsa María Mayoral, Guillermina Quiroga, Héctor Mayoral, Inés Bórquez, Johana Copes, Lorena Yácono, Luis Pereyra, Norma Pereyra, Roberto Herrera, Vanina Bilous |
+| Choreographic Conception | Claudio Segovia |
+| Director | Claudio Segovia, Hector Orezzoli |
 | choreographer | Lorena Yácono |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Hair Design | Jean Luc Don Vito |
+| Make-Up Design | Jean Luc Don Vito |
+| Sound Design | Gastón Brisky |
 | make-up designer | Jean Luc Don Vito |
 | sound designer | Gastón Brisky |
 
@@ -437,6 +618,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Amy Jacobs |
+| Associate Producer | Phil Ernst |
+| Executive Producer | Daniel Grinbank, Fernando Moya, Isabel Chapur |
+| General Press Representative | Aperture Public Relations |
+| Marketing and Promotions | Bravo Group, The Walton Group |
+| Press Representative | Brian Rubin, Chris Boneau, James Sapp, Jen Kellener |
+| Producer | Claudio Segovia, DG Productions |
+| Production Company Manager | Roberto Antier |
 | associate producer | Phil Ernst |
 | executive producer | Fernando Moya |
 | general manager | Devin M Keudell |
@@ -453,6 +643,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bandoneón, Percussion, Flute | Oscar Rubén Gonzalez |
+| Cello | Dino Carlos Quarleri |
+| Contrabass | Enrique Guerra |
+| Piano | Christian Zárate, Osvaldo Berlingieri |
+| Violin | Gustavo Roberto Mulé, Leonardo Suarez+Paz, Pablo Agri, Pablo Aznarez, Raúl Di Renzo, Walter Sebastián Prusac |
 | piano | Christian Zárate |
 | violin | Leonardo Suarez+Paz |
 | violincello | Dino Quarleri |
@@ -461,6 +656,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bandoneón | Horacio Romo, Roberto Pansera |
+| Conceiver | Claudio Segovia, Hector Orezzoli |
+| Costume Conception | Claudio Segovia, Hector Orezzoli |
+| General Management | Nina Lannan Associates |
+| Lighting Conception | Claudio Segovia, Hector Orezzoli |
+| Lighting Consultant | Marcelo Cuervo |
+| Scenery Conception | Claudio Segovia, Hector Orezzoli |
+| Tour Manager | Carlos Rivadulla |
 | conceiver | Claudio Segovia |
 | settings/costumes/lighting (concept) | Claudio Segovia |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -502,7 +705,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

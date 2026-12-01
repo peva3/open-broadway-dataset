@@ -254,7 +254,200 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dancer, \"Tell Her\"; Dreamer's Dream; Entr'Acte Singer, \"Don't Wait\"; Girl Monitor; Grace; Harem Houris; Lola; Member of the Graduating Class; Pony; Princess Doll; Townsperson"
+      performer: "Franca Baldwin"
+      person_id: "34510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ava; Dreamer's Dream; Gamin; Harem Houris; Member of the Graduating Class; Pony; Tourist; Townsperson; Urchin"
+      performer: "Suzanne Bernard"
+      person_id: "102303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna; Harem Houris; Miss Hat; Mme. Interpreter; Old Lady; Singer, \"April in Fairbanks\"; Singer, \"Rouge\"; Wife"
+      performer: "Jane Connell"
+      person_id: "52516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dreamer's Dream; Pony; Singer, \"I Could Love Him\"; Singer, \"The Greatest Invention\"; Sweeper Doll; Teacher; Townsperson"
+      performer: "Billie Hayes"
+      person_id: "11377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broken Kimona; Dreamer; Dreamer's Dream; Eric; Italy; M.C.; Moe; Roue; Singer, \"The Greatest Invention\"; Singer, \"The Pioneer\"; Superintendent; Violinist"
+      performer: "Johnny Haymer"
+      person_id: "58937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dreamer's Dream; Levine; Singer, \"Scratch My Back\"; Singer, \"The Washingtons Are Doin' Okay\"; Water Color"
+      performer: "Tiger Haynes"
+      person_id: "104897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dreamer's Dream; Filly; Singer, \"And He Flipped\"; Singer, \"Scratch My Back\""
+      performer: "Ann Henry"
+      person_id: "5294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daughter; Helen Hunt; Hope Diamond; Introduction to \"Entr'Acte\"; Introduction to \"Isn't She Lovely\"; Introduction to \"Powers Below\"; Introduction to \"Twenty Years in the Blackboard Jungle\"; Introduction to the Opening; Moth of Desire"
+      performer: "TC Jones"
+      person_id: "102875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Sanitation Man; Aristocrat; Chorus Boy; Dreamer's Dream; Entr'Acte Singer, \"I Could Love Him\"; Father in \"Steady Edna\"; Johnny; Member of the Graduating Class; Messenger; Roger; Tony Taps; Tourist"
+      performer: "Johnny Laverty"
+      person_id: "58945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brazil; Dreamer's Dream; Femme du Monde; Hairy Hilda; Introduction to \"Steady Edna\"; Marilyn; Miss Bird Cage; Mother Doll; Mrs. Carruthers; Singer, \"Talent\"; Zelda"
+      performer: "Virginia Martin"
+      person_id: "107955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bamboo Brother; Doc; Dreamer's Dream; George; Great Britain; Lover; Manny; Principal in \"Boy Most Likely to Succeed\"; Principal in \"Twenty Years in the Blackboard Jungle\"; The Boy Friend"
+      performer: "Bill McCutcheon"
+      person_id: "11204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Aristocrat; Bamboo Brother; Father in \"Girls 'n' Girls 'n' Girls\"; Husband; Man; Native Man; Production Singer; Singer, \"Tell Her\"; U.S.S.R."
+      performer: "John Reardon"
+      person_id: "58413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "India; Mrs. Mustapha; Singer, \"Hurry\""
+      performer: "Amru Sani"
+      person_id: "4326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adolescent; Aristocrat; Caller; Chorus Boy; Class Valedictorian; Junk Man; Kowalski; Tourist; United States"
+      performer: "Bob Shaver"
+      person_id: "12146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aristocrat; Bartender; Chorus Boy; Dancer, \"Tell Her\"; Dreamer's Dream; Entr'Acte Singer, \"Blues\"; Father Doll; Flower Vendor; Ice Cream Vendor; Mahoney; Member of the Graduating Class; Overseer"
+      performer: "Jimmy Sisco"
+      person_id: "55703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "France; Harem Houris; Harriet; Introduction to \"A Canful of Trash\"; Introduction to \"The Broken Kimona\"; Introduction to \"The Pioneer\"; Miss Orange; Nurse; Pura; Steffany; Tourist; Woman"
+      performer: "Maggie Smith"
+      person_id: "71652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dreamer's Dream; Entr'Acte Singer, \"Girls 'n Girls\"; Girl Doll; Girl in \"Don't Wait 'Til it's too Late...\"; Harem Houris; Member of the Graduating Class; Native Woman; Patty Potts; Pony; Townsperson"
+      performer: "Dana Sosa"
+      person_id: "20815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Sanitation Man; Bamboo Brother; Boy in \"Don't Wait til it's too Late...\"; Chorus Boy; Dreamer's Dream; Entr'Acte Singer, \"Tell Her\"; Introduction to \"La Ronde: This is Quite a Perfect Night\"; Member of the Graduating Class; Native Chief; Policeman; Prince Doll"
+      performer: "Rod Strong"
+      person_id: "95271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harem Houris; Jeune Fille; Miss Blue Fish; Mother; Singer, \"Boy Most Likely To Succeed\"; Soprano; Tina; Wife"
+      performer: "Inga Swenson"
+      person_id: "48277"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Shellie Farrell"
+      person_id: "99726"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Paula Lloyd"
+      person_id: "88153"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Bill Mullikin"
+      person_id: "11219"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Alice Nunn"
+      person_id: "3407"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Bill O'Brien"
+      person_id: "11231"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Jack Parker"
+      person_id: "50549"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Jack Payne"
+      person_id: "50553"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Tom Roland"
+      person_id: "105586"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Ruth Tarson"
+      person_id: "97437"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Patti Williams"
+      person_id: "87370"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -266,6 +459,26 @@ people:
       role: "lyricist"
       name: "Sid Silvers"
       person_id: "100044"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Musical Director"
+      name: "Anton Coppola"
+      person_id: "6315"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Albert Sendrey"
+      person_id: "2238"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Joe Glover"
+      person_id: "56331"
     - department: "direction"
       role: "director (sketches director)"
       name: "Paul Lynde"
@@ -274,6 +487,10 @@ people:
       role: "assistant to the choreographer"
       name: "Peter Conlow"
       person_id: "89075"
+    - department: "direction"
+      role: "Musical Numbers Staging and Direction"
+      name: "David Tihmar"
+      person_id: "pbp-davidtihmar"
     - department: "design"
       role: "lighting designer"
       name: "Peggy Clark"
@@ -286,6 +503,18 @@ people:
       role: "costume designer"
       name: "Thomas Becher"
       person_id: "104357"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Thomas Becher"
+      person_id: "104357"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "Leonard Sillman"
@@ -293,6 +522,12 @@ people:
     - role: "producer (in association with)"
       name: "Yvette Schumer"
       person_id: "112386"
+    - role: "Producer"
+      name: "Leonard Sillman"
+      person_id: "66451"
+    - role: "Producer"
+      name: "John Roberts"
+      person_id: "58446"
   crew:
     - role: "assistant stage manager"
       name: "Bill O'Brien"
@@ -303,6 +538,15 @@ people:
     - role: "production stage manager"
       name: "Morty Halpern"
       person_id: "81961"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Leonard Auerbach"
+      person_id: "66337"
+    - role: "Assistant Stage Manager"
+      name: "Bill O'Brien"
+      person_id: "11231"
   orchestra: []
   replacements: []
 box_office:
@@ -334,12 +578,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -366,6 +608,7 @@ sources:
 | --- | --- |
 | Opened | 1956-06-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-12-22 |
 | Performances | 220 |
 | Intermissions | 1 |
@@ -381,14 +624,33 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Sanitation Man; Bamboo Brother; Boy in "Don't Wait til it's too Late..."; Chorus Boy; Dreamer's Dream; Entr'Acte Singer, "Tell Her"; Introduction to "La Ronde: This is Quite a Perfect Night"; Member of the Graduating Class; Native Chief; Policeman; Prince Doll | Rod Strong |
+| 2nd Sanitation Man; Aristocrat; Chorus Boy; Dreamer's Dream; Entr'Acte Singer, "I Could Love Him"; Father in "Steady Edna"; Johnny; Member of the Graduating Class; Messenger; Roger; Tony Taps; Tourist | Johnny Laverty |
+| Adolescent; Aristocrat; Caller; Chorus Boy; Class Valedictorian; Junk Man; Kowalski; Tourist; United States | Bob Shaver |
+| Announcer; Aristocrat; Bamboo Brother; Father in "Girls 'n' Girls 'n' Girls"; Husband; Man; Native Man; Production Singer; Singer, "Tell Her"; U.S.S.R. | John Reardon |
 | Aristocrat | Bob Shaver |
+| Aristocrat; Bartender; Chorus Boy; Dancer, "Tell Her"; Dreamer's Dream; Entr'Acte Singer, "Blues"; Father Doll; Flower Vendor; Ice Cream Vendor; Mahoney; Member of the Graduating Class; Overseer | Jimmy Sisco |
+| Ava; Dreamer's Dream; Gamin; Harem Houris; Member of the Graduating Class; Pony; Tourist; Townsperson; Urchin | Suzanne Bernard |
+| Bamboo Brother; Doc; Dreamer's Dream; George; Great Britain; Lover; Manny; Principal in "Boy Most Likely to Succeed"; Principal in "Twenty Years in the Blackboard Jungle"; The Boy Friend | Bill McCutcheon |
+| Brazil; Dreamer's Dream; Femme du Monde; Hairy Hilda; Introduction to "Steady Edna"; Marilyn; Miss Bird Cage; Mother Doll; Mrs. Carruthers; Singer, "Talent"; Zelda | Virginia Martin |
 | Broken Kimona | Johnny Haymer |
+| Broken Kimona; Dreamer; Dreamer's Dream; Eric; Italy; M.C.; Moe; Roue; Singer, "The Greatest Invention"; Singer, "The Pioneer"; Superintendent; Violinist | Johnny Haymer |
+| Dancer, "Tell Her"; Dreamer's Dream; Entr'Acte Singer, "Don't Wait"; Girl Monitor; Grace; Harem Houris; Lola; Member of the Graduating Class; Pony; Princess Doll; Townsperson | Franca Baldwin |
+| Daughter; Helen Hunt; Hope Diamond; Introduction to "Entr'Acte"; Introduction to "Isn't She Lovely"; Introduction to "Powers Below"; Introduction to "Twenty Years in the Blackboard Jungle"; Introduction to the Opening; Moth of Desire | TC Jones |
 | Dreamer's Dream | Tiger Haynes |
 | Dreamer's Dream | Billie Hayes |
 | Dreamer's Dream | Rod Strong |
+| Dreamer's Dream; Entr'Acte Singer, "Girls 'n Girls"; Girl Doll; Girl in "Don't Wait 'Til it's too Late..."; Harem Houris; Member of the Graduating Class; Native Woman; Patty Potts; Pony; Townsperson | Dana Sosa |
+| Dreamer's Dream; Filly; Singer, "And He Flipped"; Singer, "Scratch My Back" | Ann Henry |
+| Dreamer's Dream; Levine; Singer, "Scratch My Back"; Singer, "The Washingtons Are Doin' Okay"; Water Color | Tiger Haynes |
+| Dreamer's Dream; Pony; Singer, "I Could Love Him"; Singer, "The Greatest Invention"; Sweeper Doll; Teacher; Townsperson | Billie Hayes |
+| Edna; Harem Houris; Miss Hat; Mme. Interpreter; Old Lady; Singer, "April in Fairbanks"; Singer, "Rouge"; Wife | Jane Connell |
 | Father in "Girls 'n' Girls 'n' Girls" | John Reardon |
+| France; Harem Houris; Harriet; Introduction to "A Canful of Trash"; Introduction to "The Broken Kimona"; Introduction to "The Pioneer"; Miss Orange; Nurse; Pura; Steffany; Tourist; Woman | Maggie Smith |
 | George | Bill McCutcheon |
 | Harem Houris | Jane Connell |
+| Harem Houris; Jeune Fille; Miss Blue Fish; Mother; Singer, "Boy Most Likely To Succeed"; Soprano; Tina; Wife | Inga Swenson |
+| India; Mrs. Mustapha; Singer, "Hurry" | Amru Sani |
 | Introduction to "Powers Below" | T C Jones |
 | Introduction to "The Pioneer" | Maggie Smith |
 | Member of the Graduating Class | Franca Baldwin |
@@ -418,12 +680,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Tom Roland | Understudy/Swing |
+| Understudy | Bill Mullikin | Understudy/Swing |
+| Understudy | Bill O'Brien | Understudy/Swing |
+| Understudy | Alice Nunn | Understudy/Swing |
+| Understudy | Jack Parker | Understudy/Swing |
+| Understudy | Jack Payne | Understudy/Swing |
+| Understudy | Patti Williams | Understudy/Swing |
+| Understudy | Paula Lloyd | Understudy/Swing |
+| Understudy | Ruth Tarson | Understudy/Swing |
+| Understudy | Shellie Farrell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Anton Coppola, Jay Blackton |
+| Orchestrations | Albert Sendrey, Joe Glover, Ted Royal |
 | lyricist | Sid Silvers |
 | orchestrator | Albert Sendrey |
 
@@ -431,6 +710,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Numbers Staging and Direction | David Tihmar |
 | assistant to the choreographer | Peter Conlow |
 | director (sketches director) | Paul Lynde |
 
@@ -438,6 +718,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Thomas Becher |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Peter Larkin |
 | costume designer | Thomas Becher |
 | lighting designer | Peggy Clark |
 | scenic designer | Peter Larkin |
@@ -446,6 +729,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Bob Ullman |
+| General Manager | John H. Del Bondio |
+| National Press Representative | Bill Doll |
+| Press Assistant | Seymour Krawitz |
+| Producer | John Roberts, Leonard Sillman |
 | associate press representative | Robert Ullman |
 | general manager | JH Del Bondio |
 | national press representative | Bill Doll |
@@ -457,6 +745,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bill O'Brien |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Leonard Auerbach |
 | assistant stage manager | Bill O'Brien |
 | production stage manager | Morty Halpern |
 | stage manager | Leonard Auerbach |
@@ -469,6 +760,37 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "A Canful of Trash" sketch | Louis Botto |
+| "Madame Interpreter" sketch | Danny Simon, Neil Simon |
+| "Stars in the Rough," "Steady Edna," "Darts" sketches | Paul Lynde |
+| "The Broken Kimona" sketch | Richard Maury |
+| "Twenty Years in the Blackboard Jungle" sketch | Barry Blitzer, Terry Ryan |
+| Conception | Leonard Sillman |
+| Head Copyist | Mathilde Pincus |
+| Lyrics for "Girls 'n' Girls 'n' Girls" | Irvin Graham |
+| Lyrics for "Hurry" | Elisse Boyd |
+| Lyrics for "I Could Love Him" and "Talent" | Paul Nassau |
+| Lyrics for "Tell Her," "A Doll's House," "Don't Wait...," "Boy Most Likely...," "White Witch" | June Carroll |
+| Lyrics for "The Broken Kimona" | Richard Maury |
+| Lyrics for "The Greatest Invention" | Harold Karr, Sid Silvers |
+| Lyrics for "What Does Dream Mean?" and "The Greatest Invention" | Matt Dubey |
+| Lyrics for One Perfect Moment"; "Isn't She Lovely"; "Scratch My Back"; "This is Quite a Perfect Night"; "Mustapha ..."; "She's Got Everything" | Marshall Barer |
+| Lyrics for Opening Number | Ronny Graham |
+| Music for "Girls 'n' Girls 'n' Girls" | Irvin Graham |
+| Music for "Hurry," "April in Fairbanks," "Rouge" | Murray Grand |
+| Music for "I Could Love Him" and "Talent" | Paul Nassau |
+| Music for "One Perfect Moment" | Leslie Julian Jones |
+| Music for "One Perfect Moment"; "Isn't She Lovely"; "Scratch My Back"; "This is Quite a Perfect Night"; "Mustapha..."; "She's Got Everything" | Dean Fuller, John Rox |
+| Music for "Tell Her," "A Doll's House," "Don't Wait...," "Boy Most Likely...," "White Witch" | Arthur Siegel |
+| Music for "The Broken Kimona" | Robert Stringer |
+| Music for "The Greatest Invention" | Matt Dubey, Sid Silvers |
+| Music for "The Washingtons Are Doin\' Okay" | Michael Brown |
+| Music for "What Does Dream Mean?" and "The Greatest Invention" | Harold Karr |
+| Music for Opening Number | Ronny Graham |
+| Orchestra Manager | Meyer Davis |
+| Produced In Association With | Yvette Schumer |
+| Production Supervisor | Leonard Sillman |
+| Sketches Direction | Paul Lynde |
 | bookwriter | Richard Maury |
 | orchestra manager | Meyer Davis |
 | theatre owner / operator | Barrymore Theatre Corporation |
@@ -492,7 +814,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -500,7 +821,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

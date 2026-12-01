@@ -13,7 +13,7 @@ dates:
   opening: "1969-01-22"
   closing: "1969-04-26"
 counts:
-  previews: null
+  previews: 13
   performances: 109
   intermissions: 1
 runtime_minutes: null
@@ -170,7 +170,106 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "A Reveler"
+      performer: "Glenn Bastian"
+      person_id: "40950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Reveler"
+      performer: "Cindi Bulak"
+      person_id: "18259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Reveler"
+      performer: "Stephen deGhelder"
+      person_id: "pbp-stephendeghelder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Reveler"
+      performer: "Leah Horen"
+      person_id: "65496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Reveler"
+      performer: "Norman Mathews"
+      person_id: "85448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Reveler"
+      performer: "Pamela Peadon"
+      person_id: "86669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Reveler"
+      performer: "Felix Rice"
+      person_id: "33635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Reveler"
+      performer: "Sally Riggs"
+      person_id: "97973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Reveler"
+      performer: "Gary Wales"
+      person_id: "37781"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Potemkin"
+      performer: "John Boni"
+      person_id: "56927"
+      covers: null
+      start: null
+      end: null
+    - character: "Rich"
+      performer: "David Sabin"
+      person_id: "22242"
+      covers: null
+      start: null
+      end: null
+    - character: "A Reveler"
+      performer: "Tip Kelley"
+      person_id: "105162"
+      covers: null
+      start: null
+      end: null
+    - character: "Angel"
+      performer: "Pamela Peadon"
+      person_id: "86669"
+      covers: null
+      start: null
+      end: null
+    - character: "A Reveler"
+      performer: "Nina Trasoff"
+      person_id: "84983"
+      covers: null
+      start: null
+      end: null
+    - character: "Orphan"
+      performer: "Hal Watters"
+      person_id: "42947"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -182,14 +281,40 @@ people:
       role: "choreographer"
       name: "Vernon Lusby"
       person_id: "107011"
+    - department: "direction"
+      role: "Director"
+      name: "Tom Jones"
+      person_id: "105459"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Vernon Lusby"
+      person_id: "107011"
     - department: "design"
       role: "costume designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ed Wittstein"
       person_id: "26647"
   producers:
     - role: "producer"
       name: "Cheryl Crawford"
       person_id: "17495"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
+      name: "Richard Chandler"
+      person_id: "pbp-richardchandler"
   crew:
     - role: "assistant stage manager"
       name: "John Boni"
@@ -200,6 +325,15 @@ people:
     - role: "stage manager"
       name: "Robert Schear"
       person_id: "94783"
+    - role: "Production Stage Manager"
+      name: "May Muth"
+      person_id: "77741"
+    - role: "Stage Manager"
+      name: "Robert Schear"
+      person_id: "94783"
+    - role: "Assistant Stage Manager"
+      name: "John Boni"
+      person_id: "56927"
   orchestra:
     - instrument: "percussion"
       performer: "Cholli Simons"
@@ -221,7 +355,51 @@ people:
       performer: "Sam Bruno"
       person_id: "98041"
       chair: null
-  replacements: []
+    - instrument: "Bass"
+      performer: "Sam Bruno"
+      person_id: "98041"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jack Hotop"
+      person_id: "50343"
+      chair: null
+    - instrument: "Harp"
+      performer: "Kathryn Easter"
+      person_id: "62610"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Rod Derefinko"
+      person_id: "95255"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Clay Fullum"
+      person_id: "18899"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Paulette Houpt"
+      person_id: "88207"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Leon Oxman"
+      person_id: "66253"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Cholli Simons"
+      person_id: "17655"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Dennis Glick"
+      person_id: "pbp-dennisglick"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stephen deGhelder"
+      person_id: "pbp-stephendeghelder"
+      character: "Orphan"
+    - role: "Replacement Performer"
+      name: "Clyde Laurents"
+      person_id: "19218"
+      character: "Revelers"
 box_office:
   source: null
   first_week: null
@@ -251,11 +429,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -290,6 +466,7 @@ It was presented on Broadway in 1969 and was not a financial success. Although t
 | --- | --- |
 | Opened | 1969-01-22 |
 | Previewed from | — |
+| Previews | 13 |
 | Closed | 1969-04-26 |
 | Performances | 109 |
 | Intermissions | 1 |
@@ -306,10 +483,19 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Reveler | Tip Kelley |
+| A Reveler | Cindi Bulak |
+| A Reveler | Felix Rice |
 | A Reveler | Frank Newell |
+| A Reveler | Gary Wales |
+| A Reveler | Glenn Bastian |
 | A Reveler | Hal Watters |
+| A Reveler | Leah Horen |
 | A Reveler | Nina Trasoff |
+| A Reveler | Norman Mathews |
+| A Reveler | Pamela Peadon |
 | A Reveler | Patricia Lens |
+| A Reveler | Sally Riggs |
+| A Reveler | Stephen deGhelder |
 | Angel | Susan Watson |
 | Orphan | Michael Glenn Smith |
 | Potemkin | John Boni |
@@ -330,7 +516,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Reveler | Tip Kelley | Understudy/Swing |
+| A Reveler | Nina Trasoff | Understudy/Swing |
+| Angel | Pamela Peadon | Understudy/Swing |
+| Orphan | Hal Watters | Understudy/Swing |
+| Potemkin | John Boni | Understudy/Swing |
+| Rich | David Sabin | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Orphan | Stephen deGhelder | Replacement Performer |
+| Revelers | Clyde Laurents | Replacement Performer |
 
 ## Music
 
@@ -342,18 +542,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Vernon Lusby |
+| Director | Tom Jones |
 | choreographer | Vernon Lusby |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ed Wittstein |
+| Lighting Design | Ed Wittstein |
+| Scenic Design | Ed Wittstein |
 | costume designer | Ed Wittstein |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Arthur Waxman |
+| Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
+| Producer | Cheryl Crawford, Richard Chandler |
 | general manager | Arthur Waxman |
 | press representative | Lee Solters |
 | producer | Cheryl Crawford |
@@ -362,6 +570,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Boni |
+| Production Stage Manager | May Muth |
+| Stage Manager | Robert Schear |
 | assistant stage manager | John Boni |
 | production stage manager | May Muth |
 | stage manager | Robert Schear |
@@ -370,6 +581,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Sam Bruno |
+| Guitar | Jack Hotop |
+| Harp | Kathryn Easter |
+| Keyboards | Clay Fullum, Paulette Houpt, Rod Derefinko |
+| Percussion | Cholli Simons, Dennis Glick, Leon Oxman |
 | bass | Sam Bruno |
 | guitar | Jack Hotop |
 | harp | Kathryn Easter |
@@ -380,6 +596,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Tom Jones |
+| Dance Captain | Stephen deGhelder |
+| Lyrics | Tom Jones |
+| Music | Harvey Schmidt |
+| Music Publisher | Chappell &amp; Co. Inc. |
 | bookwriter | Tom Jones |
 | dance captain | Stephan de Ghelder |
 
@@ -410,13 +631,12 @@ Attendants and beauticians prepare Mr. Rich for the midnight New Year's party, m
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

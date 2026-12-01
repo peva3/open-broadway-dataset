@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-07-27"
   opening: "1979-08-02"
   closing: "1979-09-22"
 counts:
-  previews: null
+  previews: 5
   performances: 51
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1979-08-02"
       end: "1979-09-22"
@@ -86,6 +86,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "The Candy Slice Group"
+      person_id: "pbp-thecandyslicegroup"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Guido Sarducci"
+      performer: "Don Novello"
+      person_id: "24055"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -98,12 +112,32 @@ people:
       role: "orchestrator"
       name: "Paul Shaffer"
       person_id: "87979"
+    - department: "music"
+      role: "Musical Director"
+      name: "Howard Shore"
+      person_id: "47537"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Bob Christianson"
+      person_id: "pbp-bobchristianson"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Paul Shaffer"
+      person_id: "87979"
     - department: "direction"
       role: "director"
       name: "Lorne Michaels"
       person_id: "68708"
     - department: "direction"
       role: "choreographer"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "direction"
+      role: "Director"
+      name: "Lorne Michaels"
+      person_id: "68708"
+    - department: "direction"
+      role: "Choreographer"
       name: "Patricia Birch"
       person_id: "86926"
     - department: "design"
@@ -118,12 +152,48 @@ people:
       role: "hair designer"
       name: "Lyn Quiyou"
       person_id: "70367"
+    - department: "design"
+      role: "Costume Design"
+      name: "Franne Lee"
+      person_id: "36234"
+    - department: "design"
+      role: "Costume Design"
+      name: "Karen Roston"
+      person_id: "61830"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bob Tischler"
+      person_id: "12166"
+    - department: "design"
+      role: "Hair Design"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "associate producer"
       name: "Barbara Burns"
       person_id: "8161"
+    - role: "Producer"
+      name: "Lorne Michaels"
+      person_id: "68708"
+    - role: "Producer"
+      name: "Ron Delsener"
+      person_id: "95614"
+    - role: "Associate Producer"
+      name: "Barbara Burns"
+      person_id: "8161"
   crew:
     - role: "production stage manager"
+      name: "Alisa Adler"
+      person_id: "3572"
+    - role: "Production Stage Manager"
       name: "Alisa Adler"
       person_id: "3572"
   orchestra: []
@@ -161,7 +231,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -181,19 +250,20 @@ sources:
 
 # Gilda Radner - Live From New York
 
-*Original production · opened 02 August 1979 at the Winter Garden Theatre (Broadway), New York*
+*Original production · opened 02 August 1979 at the Winter Garden Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1979-08-02 |
-| Previewed from | — |
+| Previewed from | 1979-07-27 |
+| Previews | 5 |
 | Closed | 1979-09-22 |
 | Performances | 51 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -204,11 +274,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Father Guido Sarducci | Don Novello |
 | Performer | Don Novello |
 | Performer | Gilda Radner |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Nils Nichols |
 | Performer | Paul Shaffer |
+| Performer | The Candy Slice Group |
 | Rouge | Diana Grasselli |
 | Rouge | Maria Vidal |
 | Rouge | Myriam Valle |
@@ -219,10 +291,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Bob Christianson |
+| Music Orchestrations | Paul Shaffer |
+| Musical Director | Howard Shore |
 | musical director | Howard Shore |
 | orchestrator | Paul Shaffer |
 
@@ -230,6 +309,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Patricia Birch |
+| Director | Lorne Michaels |
 | choreographer | Patricia Birch |
 | director | Lorne Michaels |
 
@@ -237,6 +318,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Franne Lee, Karen Roston |
+| Hair Design | Lyn Quiyou |
+| Lighting Design | Roger Morgan |
+| Sound Design | Abe Jacob, Bob Tischler |
 | costume designer | Karen Roston |
 | hair designer | Lyn Quiyou |
 | sound designer | Bob Tischler |
@@ -245,6 +330,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Concerts on the Green Advertising |
+| Associate General Manager | Gary Gunas |
+| Associate Producer | Barbara Burns |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | Elizabeth Rodman, Solters &amp; Roskin, Inc. |
+| Producer | Lorne Michaels, Ron Delsener |
 | advertising | Concerts on the Green Advertising |
 | associate general manager | Gary Gunas |
 | associate producer | Barbara Burns |
@@ -255,6 +346,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Alisa Adler |
 | production stage manager | Alisa Adler |
 
 ## Orchestra
@@ -265,6 +357,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Consultant | Paul Shaffer |
+| Musical Coordinator | Earl Shendell |
+| Musician | Bob Christianson, Diana Grasselli, Maria Vidal, Miriam Valle |
+| Photographer | Edie Baskin |
+| Production Design | Akira Yoshimura, Eugene Lee |
+| Slide presentation | Kenneth Kneitel |
+| Writer | Alan Zweibel, Anne Beatts, Don Novello, Gilda Radner, Lorne Michaels, Marilyn Suzanne Miller, Michael O'Donoghue, Paul Shaffer, Rosie Shuster |
 | musical coordinator | Earl Shendell |
 | musician | Maria Vidal |
 | playwright | Alan Zweibel |
@@ -290,7 +389,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

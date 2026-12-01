@@ -79,6 +79,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Ozmunian"
+      performer: "Paul Lipson"
+      person_id: "87787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Tyndall"
+      performer: "Edmond O'Brien"
+      person_id: "89518"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,12 +101,22 @@ people:
       role: "director (staging)"
       name: "John Van+Druten"
       person_id: "58724"
+    - department: "direction"
+      role: "Staging"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "design"
       role: "production designer"
       name: "Boris Aronson"
       person_id: "12475"
   producers:
     - role: "producer"
+      name: "Walter Starcke"
+      person_id: "109320"
+    - role: "Producer"
+      name: "Gertrude Macy"
+      person_id: "40294"
+    - role: "Producer"
       name: "Walter Starcke"
       person_id: "109320"
   crew: []
@@ -170,6 +194,7 @@ It was not well-received by critics, who felt that O'Brien was miscast. He retur
 | --- | --- |
 | Opened | 1952-12-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-12-20 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -188,8 +213,10 @@ No pre-Broadway engagement recorded.
 | Carolyn | Lois Holmes |
 | Doreen | Vicki Cummings |
 | Dr. Ozmunian | Paul Lipson |
+| Dr. Ozmunian | Paul Lipson |
 | Inez Cabral | Viveca Lindfors |
 | Mrs. Entwhistle | Patricia Collinge |
+| Peter Tyndall | Edmond O'Brien |
 | Peter Tyndall | Edmond O'Brien |
 | Robert Gallagher | Bertram Thorn |
 
@@ -199,6 +226,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -207,6 +238,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Van+Druten |
 | director (staging) | John Van+Druten |
 
 ## Design
@@ -219,6 +251,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Gertrude Macy, Walter Starcke |
 | producer | Walter Starcke |
 
 ## Stage Crew
@@ -233,6 +266,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costumes Supervisor | Burton J Miller |
+| Production Design | Boris Aronson |
+| Writer | John Van+Druten |
 | costumes supervisor | Burton J Miller |
 | playwright | John Van+Druten |
 

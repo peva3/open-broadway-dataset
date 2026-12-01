@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-03-29"
   opening: "1996-04-14"
   closing: "1996-04-14"
 counts:
-  previews: null
+  previews: 19
   performances: 1
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1996-04-14"
       end: "1996-04-14"
@@ -84,6 +84,10 @@ people:
       role: "director"
       name: "Leonard Nimoy"
       person_id: "66426"
+    - department: "direction"
+      role: "Director"
+      name: "Leonard Nimoy"
+      person_id: "66426"
     - department: "design"
       role: "costume designer"
       name: "Gail Cooper Hecht"
@@ -100,6 +104,50 @@ people:
       role: "sound designer"
       name: "Tom Clark"
       person_id: "105334"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kenneth Foy"
+      person_id: "63339"
+    - department: "design"
+      role: "Projection Design"
+      name: "Kenneth Foy"
+      person_id: "63339"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gail Cooper Hecht"
+      person_id: "37510"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Clark"
+      person_id: "105334"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Brian Monahan"
+      person_id: "12916"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Stephen Cowles"
+      person_id: "101231"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Neal Teguns"
+      person_id: "pbp-nealteguns"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
+    - department: "design"
+      role: "Assistant to the Sound Designer"
+      name: "Alain Van Achte"
+      person_id: "pbp-alainvanachte"
+    - department: "design"
+      role: "Assistant to the Sound Designer"
+      name: "JR Conklin"
+      person_id: "49976"
   producers:
     - role: "producer"
       name: "Chase Mishkin"
@@ -107,11 +155,26 @@ people:
     - role: "associate producer"
       name: "Linda Vechery"
       person_id: "67834"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "Jennie Blackton"
+      person_id: "pbp-jennieblackton"
+    - role: "Associate Producer"
+      name: "Linda Vechery"
+      person_id: "67834"
   crew:
     - role: "production stage manager"
       name: "K Lee Harvey"
       person_id: "61655"
     - role: "stage manager"
+      name: "Robert Collins"
+      person_id: "93899"
+    - role: "Production Stage Manager"
+      name: "K Lee Harvey"
+      person_id: "61655"
+    - role: "Stage Manager"
       name: "Robert Collins"
       person_id: "93899"
   orchestra: []
@@ -149,7 +212,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -169,19 +231,20 @@ sources:
 
 # The Apple Doesn't Fall...
 
-*Original play · opened 14 April 1996 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 14 April 1996 at the Lyceum Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1996-04-14 |
-| Previewed from | — |
+| Previewed from | 1996-03-29 |
+| Previews | 19 |
 | Closed | 1996-04-14 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -205,6 +268,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -215,12 +282,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Leonard Nimoy |
 | director | Leonard Nimoy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Benjamin Pearcy |
+| Assistant Scenic Designer | Stephen Cowles |
+| Assistant to the Costume Designer | Neal Teguns |
+| Assistant to the Sound Designer | Alain Van Achte, JR Conklin |
+| Associate Lighting Designer | Brian Monahan |
+| Costume Design | Gail Cooper Hecht |
+| Lighting Design | Ken Billington |
+| Projection Design | Kenneth Foy |
+| Scenic Design | Kenneth Foy |
+| Sound Design | Tom Clark |
 | costume designer | Gail Cooper Hecht |
 | lighting designer | Ken Billington |
 | scenic designer | Kenneth Foy |
@@ -230,6 +308,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Associate Producer | Linda Vechery |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Steven M Levy |
+| General Manager | Leonard Soloway |
+| General Press Representative | Bill Evans &amp; Associates |
+| Press Representative | Jim Randolph, Tom D'Ambrosio |
+| Producer | Chase Mishkin, Jennie Blackton |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Linda Vechery |
 | casting | Amy Schecter |
@@ -242,6 +328,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | K Lee Harvey |
+| Stage Manager | Robert Collins |
 | production stage manager | K Lee Harvey |
 | stage manager | Robert Collins |
 
@@ -253,6 +341,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Music | David Lawrence |
+| Photographer | Joan Marcus |
+| Playwright | Trish Vradenburg |
+| Technical Supervision | Theatrical Services, Inc. |
 | playwright | Trish Vradenburg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -274,7 +366,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

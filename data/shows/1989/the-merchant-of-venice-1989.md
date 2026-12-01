@@ -13,7 +13,7 @@ dates:
   opening: "1989-12-19"
   closing: "1990-03-10"
 counts:
-  previews: null
+  previews: 19
   performances: 84
   intermissions: 0
 runtime_minutes: null
@@ -500,6 +500,7 @@ The play contains two famous speeches, that of Shylock, "Hath not a Jew eyes?" o
 | --- | --- |
 | Opened | 1989-12-19 |
 | Previewed from | — |
+| Previews | 19 |
 | Closed | 1990-03-10 |
 | Performances | 84 |
 | Intermissions | 0 |
@@ -552,6 +553,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

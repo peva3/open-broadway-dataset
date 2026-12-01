@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-03-18"
-  closing: null
+  closing: "1932-03-19"
 counts:
   previews: null
   performances: 3
@@ -22,7 +22,7 @@ venues:
     - name: "Heckscher Theatre"
       city: "New York"
       start: "1932-03-18"
-      end: null
+      end: "1932-03-19"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rodney Masters"
+      performer: "John Lodge"
+      person_id: "57994"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,8 +143,15 @@ people:
       role: "director"
       name: "Gene Lockhart"
       person_id: "37981"
+    - department: "direction"
+      role: "Director"
+      name: "Eugene Lockhart"
+      person_id: "32386"
   producers:
     - role: "producer"
+      name: "The Snarks"
+      person_id: "103919"
+    - role: "Producer"
       name: "The Snarks"
       person_id: "103919"
   crew: []
@@ -175,7 +189,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -214,12 +227,13 @@ The play portrays the successful manoeuvring by two young adults to prise their 
 | --- | --- |
 | Opened | 1932-03-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-03-19 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Heckscher Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -241,6 +255,7 @@ No pre-Broadway engagement recorded.
 | Maria | Francesca Braggiotti Lodge |
 | Priscilla Hartleberry | Muriel Wilson |
 | Rodney Masters | John D Lodge |
+| Rodney Masters | John Lodge |
 | Sholto | Andrew J Fox |
 | Sibyl Blaithe | Helen Swenson |
 
@@ -250,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -258,6 +277,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eugene Lockhart |
 | director | Gene Lockhart |
 
 ## Design
@@ -268,6 +288,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Snarks |
 | producer | The Snarks |
 
 ## Stage Crew
@@ -282,6 +303,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 
 ## Box Office
@@ -317,7 +339,6 @@ Cicely is wavering when Sholto and Gerda rush in and contrive to tip the balance
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

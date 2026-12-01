@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-04-16"
   opening: "1987-04-22"
   closing: "1987-05-17"
 counts:
-  previews: null
+  previews: 5
   performances: 31
   intermissions: 0
 runtime_minutes: null
@@ -128,12 +128,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Kate Keller"
+      performer: "Rose Arrick"
+      person_id: "96046"
+      covers: null
+      start: null
+      end: null
+    - character: "Ann Deever; Lydia Lubey; Sue Bayliss"
+      performer: "Wendy Barrie Wilson"
+      person_id: "109683"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris Keller; Dr. Jim Bayliss; Frank Lubey; George Deever"
+      performer: "Tracy Griswold"
+      person_id: "106073"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Keller"
+      performer: "Rex Robbins"
+      person_id: "92332"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "direction"
+      role: "Director"
       name: "Arvin Brown"
       person_id: "7444"
     - department: "design"
@@ -148,6 +176,18 @@ people:
       role: "lighting designer"
       name: "Ronald Wallace"
       person_id: "95820"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Hugh Landwehr"
+      person_id: "47695"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ronald Wallace"
+      person_id: "95820"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -158,6 +198,18 @@ people:
     - role: "producer"
       name: "Steven Warnick"
       person_id: "101729"
+    - role: "Producer"
+      name: "Jay H Fuchs"
+      person_id: "53283"
+    - role: "Producer"
+      name: "Steven Warnick"
+      person_id: "101729"
+    - role: "Original Producer"
+      name: "The Long Wharf Theatre"
+      person_id: "pbp-thelongwharftheatre"
+    - role: "Associate Producer"
+      name: "Severn Sandt"
+      person_id: "99361"
   crew:
     - role: "assistant stage manager"
       name: "Stacey Fleischer"
@@ -165,6 +217,12 @@ people:
     - role: "production stage manager"
       name: "Zoya Wyeth"
       person_id: "112642"
+    - role: "Production Stage Manager"
+      name: "Zoya Kachadurian"
+      person_id: "pbp-zoyakachadurian"
+    - role: "Assistant Stage Manager"
+      name: "Stacey Fleischer"
+      person_id: "100739"
   orchestra: []
   replacements: []
 box_office:
@@ -265,11 +323,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -307,7 +362,8 @@ All My Sons is a three-act play written in 1946 by Arthur Miller. It opened on B
 | Field | Value |
 | --- | --- |
 | Opened | 1987-04-22 |
-| Previewed from | — |
+| Previewed from | 1987-04-16 |
+| Previews | 5 |
 | Closed | 1987-05-17 |
 | Performances | 31 |
 | Intermissions | 0 |
@@ -342,7 +398,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ann Deever; Lydia Lubey; Sue Bayliss | Wendy Barrie Wilson | Understudy/Swing |
+| Chris Keller; Dr. Jim Bayliss; Frank Lubey; George Deever | Tracy Griswold | Understudy/Swing |
+| Joe Keller | Rex Robbins | Understudy/Swing |
+| Kate Keller | Rose Arrick | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -352,12 +417,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arvin Brown |
 | director | Arvin Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bill Walker |
+| Lighting Design | Ronald Wallace |
+| Scenic Design | Hugh Landwehr |
 | costume designer | Bill Walker |
 | lighting designer | Ronald Wallace |
 | scenic designer | Hugh Landwehr |
@@ -366,6 +435,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher / LeDonne / Wilner |
+| Associate Producer | Severn Sandt |
+| Casting | Deborah Brown |
+| Company Manager | Michael Gill |
+| General Manager | Darwall Associates |
+| Original Producer | The Long Wharf Theatre |
+| Press Representative | Shirley Herz |
+| Producer | Jay H Fuchs, Steven Warnick |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Deborah Brown Casting |
 | company manager | Michael Gill |
@@ -380,6 +457,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Stacey Fleischer |
+| Production Stage Manager | Zoya Kachadurian |
 | assistant stage manager | Stacey Fleischer |
 | production stage manager | Zoya Wyeth |
 
@@ -391,6 +470,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Armen Kachaturian, T Charles Erickson |
+| Produced in association with | Charles Patsos |
+| Production Supervisor | Arthur P Siccardi |
+| Writer | Arthur Miller |
 | playwright | Arthur Miller |
 | production photographer | Armen Kachaturian |
 | production supervisor | Arthur Siccardi |
@@ -443,13 +526,9 @@ Joe returns and excuses his guilt on account of the abundance of profiteers in t
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

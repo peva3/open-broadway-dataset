@@ -65,12 +65,42 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Paul Sand"
+      person_id: "87968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sheila Wells"
+      person_id: "pbp-sheilawells"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Andy Hobart; Norman Cornell"
+      performer: "William Bogert"
+      person_id: "110270"
+      covers: null
+      start: null
+      end: null
+    - character: "Sophie Rauschmeyer"
+      performer: "Melinda Plank"
+      person_id: "78082"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "George Axelrod"
+      person_id: "38314"
+    - department: "direction"
+      role: "Director"
       name: "George Axelrod"
       person_id: "38314"
     - department: "design"
@@ -85,10 +115,28 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Subber"
       person_id: "97825"
+    - role: "Producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
+    - role: "Producer"
+      name: "Nancy Enterprises, Inc."
+      person_id: "pbp-nancyenterprisesinc"
   crew:
     - role: "production stage manager"
       name: "William Dodds"
@@ -96,8 +144,18 @@ people:
     - role: "stage manager"
       name: "Wisner Washam"
       person_id: "112058"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Wisner Washam"
+      person_id: "112058"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Joan McCall"
+      person_id: "55979"
+      character: "Sophie Rauschmeyer"
 box_office:
   source: null
   first_week: null
@@ -127,11 +185,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -167,6 +223,7 @@ The Star-Spangled Girl is a comedy written by Neil Simon. The play is set in San
 | --- | --- |
 | Opened | 1966-12-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1967-08-05 |
 | Performances | 261 |
 | Intermissions | 0 |
@@ -187,12 +244,23 @@ No pre-Broadway engagement recorded.
 | Norman Cornell | Richard Benjamin |
 | Sophie Rauschmeyer | Connie Stevens |
 | Sophie Rauschmeyer | Melinda Plank |
+| Unnamed role | Paul Sand |
+| Unnamed role | Sheila Wells |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andy Hobart; Norman Cornell | William Bogert | Understudy/Swing |
+| Sophie Rauschmeyer | Melinda Plank | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Sophie Rauschmeyer | Joan McCall | Replacement Performer |
 
 ## Music
 
@@ -202,12 +270,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Axelrod |
 | director | George Axelrod |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Smith |
 | costume designer | Ann Roth |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -216,6 +288,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | William Craver |
+| General Manager | C Edwin Knill |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Harry Nigro |
+| Producer | Arnold Saint Subber, Nancy Enterprises, Inc. |
 | advertising | Ingram Ash |
 | company manager | William Craver |
 | general manager | C Edwin Knill |
@@ -227,6 +305,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Dodds |
+| Stage Manager | Wisner Washam |
 | production stage manager | William Dodds |
 | stage manager | Wisner Washam |
 
@@ -238,6 +318,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Neil Simon |
 | assistant to oliver smith | Jack Lindsay |
 | playwright | Neil Simon |
 | production assistant to miss rosenthal | Candace Kling |
@@ -263,7 +344,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -271,7 +351,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

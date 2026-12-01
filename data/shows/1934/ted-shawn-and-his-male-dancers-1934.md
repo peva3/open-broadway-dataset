@@ -38,6 +38,10 @@ people:
       role: "director"
       name: "Ted Shawn"
       person_id: "103278"
+    - department: "direction"
+      role: "Director"
+      name: "Ted Shawn"
+      person_id: "103278"
   producers: []
   crew: []
   orchestra: []
@@ -106,6 +110,7 @@ sources:
 | --- | --- |
 | Opened | 1934-10-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-10-27 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -125,6 +130,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -133,6 +142,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ted Shawn |
 | director | Ted Shawn |
 
 ## Design

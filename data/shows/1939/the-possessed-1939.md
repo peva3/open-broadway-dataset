@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1939-10-24"
       end: "1939-11-04"
@@ -212,6 +212,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Theorist; Fedka"
+      performer: "Sam Schatz"
+      person_id: "98193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Servant at Mrs. Stavrogin's; A Teacher"
+      performer: "Tom Hughes"
+      person_id: "105449"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,14 +234,25 @@ people:
       role: "director (staging)"
       name: "Michael Chekhov"
       person_id: "78535"
+    - department: "direction"
+      role: "Staging"
+      name: "Michael Chekhov"
+      person_id: "78535"
     - department: "design"
       role: "scenic designer"
+      name: "M Dobujinsky"
+      person_id: "70621"
+    - department: "design"
+      role: "Scenic Design"
       name: "M Dobujinsky"
       person_id: "70621"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Chekhov Theatre Productions, Inc."
+      person_id: "pbp-chekhovtheatreproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -289,7 +314,7 @@ sources:
 
 # The Possessed
 
-*Original play · opened 24 October 1939 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 24 October 1939 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -301,11 +326,12 @@ The Possessed (in French Les Possédés) is a three-part play written by Albert 
 | --- | --- |
 | Opened | 1939-10-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-11-04 |
 | Performances | 14 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -317,7 +343,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Servant at Mrs. Stavrogin's | Tom Hughes |
+| A Servant at Mrs. Stavrogin's; A Teacher | Tom Hughes |
 | A Theorist | Sam Schatz |
+| A Theorist; Fedka | Sam Schatz |
 | Governor's Secretary | Bert Griscom |
 | Kirilov | Hugh Hatfield |
 | Lieutenant Drosdov | Peter Tunnard |
@@ -349,6 +377,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -357,18 +389,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Michael Chekhov |
 | director (staging) | Michael Chekhov |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | M Dobujinsky |
 | scenic designer | M Dobujinsky |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Chekhov Theatre Productions, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -383,6 +418,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Fyodor Mikhaylovitch Dostoyevsky |
+| Translation | Elizabeth Reynolds Hapgood |
+| Writer | George Shdanoff |
 | playwright | George Shdanoff |
 
 ## Box Office

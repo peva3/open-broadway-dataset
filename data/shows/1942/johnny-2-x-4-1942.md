@@ -485,6 +485,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mike Maloney"
+      performer: "Ralph W Chambers"
+      person_id: "91214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beetle-Puss"
+      performer: "Bert Reed"
+      person_id: "pbp-bertreed"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lauren Bacall"
+      person_id: "65059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yacht Club Boy"
+      performer: "Rodney McLennan"
+      person_id: "95315"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -493,12 +521,23 @@ people:
       role: "director (staging)"
       name: "Anthony Brown"
       person_id: "6135"
+    - department: "direction"
+      role: "Staging"
+      name: "Anthony Brown"
+      person_id: "6135"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer"
+      name: "Rowland Brown"
+      person_id: "96450"
+    - role: "Producer"
       name: "Rowland Brown"
       person_id: "96450"
   crew: []
@@ -566,6 +605,7 @@ sources:
 | --- | --- |
 | Opened | 1942-03-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-05-09 |
 | Performances | 65 |
 | Intermissions | 0 |
@@ -588,6 +628,7 @@ No pre-Broadway engagement recorded.
 | B Girl | Marianne O'Brien |
 | B Girl | Muriel Cole |
 | B Girl | Natalie Draper |
+| Beetle-Puss | Bert Reed |
 | Billy the Booster | James La Curto |
 | Bottles | Yehudi Wyner |
 | Bottles, Grown Up | Lance Elliott |
@@ -620,6 +661,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | John Stark |
 | Ensemble | Jordie McLean |
 | Ensemble | Joseph Martel |
+| Ensemble | Lauren Bacall |
 | Ensemble | Mary Martin |
 | Ensemble | Maxine Sheppard |
 | Ensemble | Michael Spreder |
@@ -639,6 +681,7 @@ No pre-Broadway engagement recorded.
 | Maxine | Karen Van Ryn |
 | Midal | Bert Frohman |
 | Mike Maloney | Ralph Chambers |
+| Mike Maloney | Ralph W Chambers |
 | Ohio Customer | Eddie Hodge |
 | Pete | Lew Eckels |
 | Rudy Denton | Douglas Dean |
@@ -646,12 +689,17 @@ No pre-Broadway engagement recorded.
 | Yacht Club Boy | Don Richards |
 | Yacht Club Boy | George Kelly |
 | Yacht Club Boy | Rod McLennan |
+| Yacht Club Boy | Rodney McLennan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -661,18 +709,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Anthony Brown |
 | director (staging) | Anthony Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Rowland Brown |
 | producer | Rowland Brown |
 
 ## Stage Crew
@@ -687,6 +738,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Rowland Brown |
 | playwright | Rowland Brown |
 
 ## Box Office

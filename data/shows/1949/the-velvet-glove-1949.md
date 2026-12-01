@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1949-12-26"
       end: "1950-05-13"
@@ -108,13 +108,27 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "Producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   crew:
     - role: "stage manager"
+      name: "Windsor Lewis"
+      person_id: "111919"
+    - role: "Stage Manager"
       name: "Windsor Lewis"
       person_id: "111919"
   orchestra: []
@@ -172,7 +186,7 @@ sources:
 
 # The Velvet Glove
 
-*Original play · opened 26 December 1949 at the Booth Theatre (Broadway), New York*
+*Original play · opened 26 December 1949 at the Booth Theatre, New York*
 
 ## Run
 
@@ -180,11 +194,12 @@ sources:
 | --- | --- |
 | Opened | 1949-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-05-13 |
 | Performances | 152 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -212,6 +227,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -220,22 +239,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Guthrie McClintic |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Windsor Lewis |
 | stage manager | Windsor Lewis |
 
 ## Orchestra
@@ -246,6 +270,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Rosemary Casey |
 | playwright | Rosemary Casey |
 
 ## Box Office

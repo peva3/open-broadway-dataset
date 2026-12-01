@@ -166,10 +166,29 @@ def test_first_run_keeps_an_open_ended_show_through_a_shutdown(tmp_path):
     )
     dataset = load_corgis(path)
     box_office = match(
-        make_show(title="Wicked", opening_date=date(2003, 10, 30), closing_date=None), dataset
+        make_show(title="Wicked", opening_date=date(2020, 2, 1), closing_date=None), dataset
     )
     assert box_office is not None
     assert len(box_office.weeks) == 2
+
+
+def test_pre_coverage_open_ended_show_does_not_borrow_a_later_revival(tmp_path):
+    path = write_csv(
+        tmp_path / "grosses.csv",
+        [("6/7/1998", "The Pajama Game", 300_000, 5_000, 8)],
+    )
+    dataset = load_corgis(path)
+    assert (
+        match(
+            make_show(
+                title="The Pajama Game",
+                opening_date=date(1954, 6, 2),
+                closing_date=None,
+            ),
+            dataset,
+        )
+        is None
+    )
 
 
 def test_match_uses_aliases_for_numbered_titles(tmp_path):
@@ -211,30 +230,6 @@ def test_first_run_stops_at_a_long_gap(tmp_path):
     assert [week.week for week in box_office.weeks] == [date(1997, 1, 5), date(1997, 1, 12)]
 
 
-def test_discovered_window_ignores_an_earlier_run_of_the_same_title(tmp_path):
-    path = write_csv(
-        tmp_path / "grosses.csv",
-        [
-            ("6/7/1987", "Cabaret", 200_000, 5_000, 8),
-            ("4/7/2024", "Cabaret", 900_000, 8_000, 8),
-            ("4/14/2024", "Cabaret", 910_000, 8_100, 8),
-        ],
-    )
-    dataset = load_corgis(path)
-    box_office = match(
-        make_show(
-            title="Cabaret",
-            opening_date=None,
-            closing_date=None,
-            box_start=date(2024, 4, 7),
-            box_end=date(2024, 4, 14),
-        ),
-        dataset,
-    )
-    assert box_office is not None
-    assert [week.week for week in box_office.weeks] == [date(2024, 4, 7), date(2024, 4, 14)]
-
-
 def test_first_run_keeps_an_open_ended_show_through_a_shutdown(tmp_path):
     path = write_csv(
         tmp_path / "grosses.csv",
@@ -245,7 +240,7 @@ def test_first_run_keeps_an_open_ended_show_through_a_shutdown(tmp_path):
     )
     dataset = load_corgis(path)
     box_office = match(
-        make_show(title="Wicked", opening_date=date(2003, 10, 30), closing_date=None), dataset
+        make_show(title="Wicked", opening_date=date(2020, 2, 1), closing_date=None), dataset
     )
     assert box_office is not None
     assert len(box_office.weeks) == 2

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1939-12-25"
       end: "1940-02-11"
@@ -275,6 +275,328 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Grait"
+      person_id: "pbp-grait"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wester"
+      person_id: "pbp-wester"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dare"
+      person_id: "80624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Olga"
+      person_id: "pbp-olga"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Harold and Lola"
+      person_id: "pbp-haroldandlola"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Yvonne"
+      person_id: "pbp-yvonne"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "De St. Giles"
+      person_id: "pbp-destgiles"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Porges"
+      person_id: "pbp-porges"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jacques"
+      person_id: "pbp-jacques"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Little Fred and His Football Dogs"
+      person_id: "pbp-littlefredandhisfootballdogs"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Demar"
+      person_id: "pbp-demar"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Porte"
+      person_id: "pbp-porte"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Julie"
+      person_id: "81392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lorraine"
+      person_id: "80863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Devorne"
+      person_id: "pbp-devorne"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Reid"
+      person_id: "pbp-reid"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Juliette"
+      person_id: "pbp-juliette"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Evan"
+      person_id: "pbp-evan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Roberton"
+      person_id: "pbp-roberton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kisselef"
+      person_id: "pbp-kisselef"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Andre"
+      person_id: "pbp-andre"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lucy"
+      person_id: "pbp-lucy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eve"
+      person_id: "pbp-eve"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Runk"
+      person_id: "pbp-runk"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lalage"
+      person_id: "pbp-lalage"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Anita"
+      person_id: "pbp-anita"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Malcia"
+      person_id: "pbp-malcia"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Fabian"
+      person_id: "pbp-fabian"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Serves"
+      person_id: "pbp-serves"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Landerson"
+      person_id: "pbp-landerson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Arys"
+      person_id: "pbp-arys"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Malo"
+      person_id: "pbp-malo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Fahy"
+      person_id: "pbp-fahy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lavigne"
+      person_id: "pbp-lavigne"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Barsley"
+      person_id: "pbp-barsley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Margot"
+      person_id: "pbp-margot"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gilbe"
+      person_id: "pbp-gilbe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leopold"
+      person_id: "pbp-leopold"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Brown"
+      person_id: "81136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marie"
+      person_id: "pbp-marie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gorovenko"
+      person_id: "pbp-gorovenko"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wayne"
+      person_id: "81103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leroi"
+      person_id: "pbp-leroi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Crocher"
+      person_id: "pbp-crocher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Normande"
+      person_id: "pbp-normande"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Usedom"
+      person_id: "pbp-usedom"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -283,12 +605,23 @@ people:
       role: "choreographer"
       name: "George Moro"
       person_id: "39153"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Moro"
+      person_id: "39153"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Deshays"
       person_id: "91696"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Deshays"
+      person_id: "91696"
   producers:
     - role: "producer"
+      name: "Clifford C Fischer"
+      person_id: "19062"
+    - role: "Producer"
       name: "Clifford C Fischer"
       person_id: "19062"
   crew: []
@@ -348,7 +681,7 @@ sources:
 
 # Folies Bergere
 
-*Original revue · opened 25 December 1939 at the Broadway Theatre (Broadway), New York*
+*Original revue · opened 25 December 1939 at the Broadway Theatre, New York*
 
 ## Run
 
@@ -356,11 +689,12 @@ sources:
 | --- | --- |
 | Opened | 1939-12-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-02-11 |
 | Performances | 121 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -405,13 +739,63 @@ No pre-Broadway engagement recorded.
 | Performer | Lucienne and Ashour |
 | Performer | Michele Magnin |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Dare |
+| Performer | Lorraine |
+| Performer | Wayne |
+| Performer | Brown |
+| Performer | Julie |
 | Performer | Nita Carol |
+| Performer | Andre |
+| Performer | Anita |
+| Performer | Arys |
+| Performer | Barsley |
+| Performer | Crocher |
+| Performer | Demar |
+| Performer | De St. Giles |
+| Performer | Devorne |
+| Performer | Evan |
+| Performer | Eve |
+| Performer | Fabian |
+| Performer | Fahy |
+| Performer | Gilbe |
+| Performer | Gorovenko |
+| Performer | Grait |
+| Performer | Harold and Lola |
+| Performer | Jacques |
+| Performer | Juliette |
+| Performer | Kisselef |
+| Performer | Lalage |
+| Performer | Landerson |
+| Performer | Lavigne |
+| Performer | Leopold |
+| Performer | Leroi |
+| Performer | Little Fred and His Football Dogs |
+| Performer | Lucy |
+| Performer | Malcia |
+| Performer | Malo |
+| Performer | Margot |
+| Performer | Marie |
+| Performer | Normande |
+| Performer | Olga |
+| Performer | Porges |
+| Performer | Porte |
+| Performer | Reid |
+| Performer | Roberton |
+| Performer | Runk |
+| Performer | Serves |
+| Performer | Usedom |
+| Performer | Wester |
+| Performer | Yvonne |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -421,18 +805,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Moro |
 | choreographer | George Moro |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Deshays |
 | scenic designer | Raymond Deshays |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Clifford C Fischer |
 | producer | Clifford C Fischer |
 
 ## Stage Crew

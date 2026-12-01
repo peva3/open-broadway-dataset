@@ -114,12 +114,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chang"
+      performer: "Robert Lewis"
+      person_id: "94419"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "direction"
+      role: "Staging"
       name: "Elia Kazan"
       person_id: "29305"
     - department: "design"
@@ -134,10 +145,25 @@ people:
       role: "costume designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael Gordon"
+      person_id: "78712"
   producers:
     - role: "producer"
       name: "Theatre"
       person_id: "103786"
+    - role: "Producer"
+      name: "The Group Theatre Company"
+      person_id: "pbp-thegrouptheatrecompany"
   crew: []
   orchestra: []
   replacements: []
@@ -212,6 +238,7 @@ Thunder Rock has seen many adaptations, including a BBC radio version in 1940 an
 | --- | --- |
 | Opened | 1939-11-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-12-02 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -232,6 +259,7 @@ No pre-Broadway engagement recorded.
 | Captain Joshua | Morris Carnovsky |
 | Cassidy | Phil Brown |
 | Chang | Robert Lewis |
+| Chang | Robert Lewis |
 | Charleston | Luther Adler |
 | Dr. Stefan Kurtz | Lee J Cobb |
 | Inspector Flanning | Roman Bohnen |
@@ -246,6 +274,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -254,12 +286,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Elia Kazan |
 | director (staging) | Elia Kazan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Morrison |
+| Lighting Design | Michael Gordon |
+| Scenic Design | Mordecai Gorelik |
 | costume designer | Paul Morrison |
 | lighting designer | Michael Gordon |
 | scenic designer | Mordecai Gorelik |
@@ -268,6 +304,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Group Theatre Company |
 | producer | Theatre |
 
 ## Stage Crew
@@ -282,6 +319,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Robert Ardrey |
 | playwright | Robert Ardrey |
 
 ## Box Office

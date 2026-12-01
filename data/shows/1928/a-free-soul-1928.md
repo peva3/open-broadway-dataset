@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-01-12"
-  closing: null
+  closing: "1928-04-01"
 counts:
   previews: null
   performances: 100
@@ -22,7 +22,7 @@ venues:
     - name: "Playhouse Theatre"
       city: "New York"
       start: "1928-01-12"
-      end: null
+      end: "1928-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -212,6 +212,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hooper"
+      performer: "William Edwin Barry"
+      person_id: "110562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Wilfong"
+      performer: "James Bell"
+      person_id: "51211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Beasley; Ramsay Joliffe"
+      performer: "George Christie"
+      person_id: "38514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dean; Foreman of Jury"
+      performer: "Joseph Kennedy"
+      person_id: "59723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nelson"
+      performer: "Edward Roseman"
+      person_id: "28258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack; A Gambler"
+      performer: "Lou Turner"
+      person_id: "68942"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,8 +262,15 @@ people:
       role: "director (staging)"
       name: "George Cukor"
       person_id: "38559"
+    - department: "direction"
+      role: "Staging"
+      name: "George Cukor"
+      person_id: "38559"
   producers:
     - role: "producer"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Producer"
       name: "William A Brady"
       person_id: "110147"
   crew: []
@@ -260,7 +309,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -290,12 +338,13 @@ sources:
 | --- | --- |
 | Opened | 1928-01-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-04-01 |
 | Performances | 100 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Playhouse Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -310,23 +359,29 @@ No pre-Broadway engagement recorded.
 | Another Officer | Spencer Stoddart |
 | Bailiff | E J Barrett |
 | Big Mack | Charles F Lewis |
+| Bill Wilfong | James Bell |
 | Bill Wilfong | James H Bell |
 | Carroll | Hugh Lester |
 | Clerk of the Court | George Benson |
 | Dean | Joseph Kennedy |
+| Dean; Foreman of Jury | Joseph Kennedy |
 | Dwight Sutro | George Baxter |
 | Fresno Kelly | John Irwin |
 | Grace Carling | Ann Winston |
 | Gwennie Wilfong | Ellen Dorr |
 | Hooper | William E Barry |
+| Hooper | William Edwin Barry |
 | Jack | Lou Turner |
+| Jack; A Gambler | Lou Turner |
 | Jan Ashe | Kay Johnson |
 | Judge Beasley | George Christie |
+| Judge Beasley; Ramsay Joliffe | George Christie |
 | Mrs. Deborah Ashe | Adelaide Prince |
 | Mrs. Dorothea Joliffe | Jane Houston |
 | Mullaly | John Costello |
 | Mullins | John Morris |
 | Nelson | Edward F Roseman |
+| Nelson | Edward Roseman |
 | Nolan, District Attorney | Frank Mcglynn |
 | Patrolman | Charles Stanley |
 | Red | Walter Powers |
@@ -338,6 +393,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -346,6 +405,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Cukor |
 | director (staging) | George Cukor |
 
 ## Design
@@ -356,6 +416,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | William A Brady |
 | producer | William A Brady |
 
 ## Stage Crew
@@ -370,6 +431,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material (from the novel) | Adela Rogers St. John |
+| Writer | Willard Mack |
 | playwright | Willard Mack |
 
 ## Box Office
@@ -390,7 +453,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

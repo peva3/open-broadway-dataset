@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-03-20"
   opening: "1964-03-28"
   closing: "1964-04-04"
 counts:
-  previews: null
+  previews: 5
   performances: 9
   intermissions: 0
 runtime_minutes: null
@@ -163,7 +163,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Attendant; Bartender"
+      performer: "Robert Jepson"
+      person_id: "94309"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Winona"
+      performer: "Gloria Bleezarde"
+      person_id: "41027"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike; Rick; Sam"
+      performer: "Robert Getz"
+      person_id: "94147"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Balzac; Mr. Callahan"
+      performer: "Alan North"
+      person_id: "1900"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -171,6 +196,14 @@ people:
       role: "composer (incidental music)"
       name: "Mitch Leigh"
       person_id: "81171"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Mitch Leigh"
+      person_id: "81171"
+    - department: "direction"
+      role: "Director"
+      name: "Albert Marre"
+      person_id: "2158"
     - department: "design"
       role: "costume designer"
       name: "Frank Thompson"
@@ -179,15 +212,42 @@ people:
       role: "lighting designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Thompson"
+      person_id: "36014"
   producers:
     - role: "producer"
       name: "Paul Vroom"
       person_id: "88067"
+    - role: "Producer"
+      name: "Albert Marre"
+      person_id: "2158"
+    - role: "Producer"
+      name: "Paul Vroom"
+      person_id: "88067"
+    - role: "Producer"
+      name: "Buff Cobb"
+      person_id: "pbp-buffcobb"
   crew:
     - role: "production stage manager"
       name: "Burry Fredrik"
       person_id: "13535"
     - role: "stage manager"
+      name: "Robert Getz"
+      person_id: "94147"
+    - role: "Production Stage Manager"
+      name: "Burry Fredrik"
+      person_id: "13535"
+    - role: "Stage Manager"
       name: "Robert Getz"
       person_id: "94147"
   orchestra: []
@@ -221,12 +281,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -252,7 +309,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1964-03-28 |
-| Previewed from | — |
+| Previewed from | 1964-03-20 |
+| Previews | 5 |
 | Closed | 1964-04-04 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -269,6 +327,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Attendant | Richard Higgs |
+| Attendant; Bartender | Robert Jepson |
 | Aunt Martha | Kitty Barling |
 | Bartender | Robert Jepson |
 | Bel Air Bonnie | Lorna Thayer |
@@ -292,22 +351,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mike; Rick; Sam | Robert Getz | Understudy/Swing |
+| Mr. Balzac; Mr. Callahan | Alan North | Understudy/Swing |
+| Winona | Gloria Bleezarde | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Mitch Leigh |
 | composer (incidental music) | Mitch Leigh |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Albert Marre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Frank Thompson |
 | lighting designer | Howard Bay |
 
@@ -315,6 +388,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Lipsky, Lawrence Witchel, Ted Goldsmith |
+| Producer | Albert Marre, Buff Cobb, Paul Vroom |
 | press representative | Lawrence Witchel |
 | producer | Paul Vroom |
 
@@ -322,6 +397,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Burry Fredrik |
+| Stage Manager | Robert Getz |
 | production stage manager | Burry Fredrik |
 | stage manager | Robert Getz |
 
@@ -333,6 +410,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jerry Devine |
 | playwright | Jerry Devine |
 
 ## Box Office
@@ -353,8 +431,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -362,7 +438,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

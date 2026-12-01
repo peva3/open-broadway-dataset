@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-04-02"
-  closing: null
+  closing: "1928-04-30"
 counts:
   previews: null
   performances: 19
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1928-04-02"
-      end: null
+      end: "1928-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Brown"
+      performer: "A Ryder Keane"
+      person_id: "326"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,8 +108,15 @@ people:
       role: "director"
       name: "Daniel Frawley"
       person_id: "20922"
+    - department: "direction"
+      role: "Director"
+      name: "T Daniel Frawley"
+      person_id: "102767"
   producers:
     - role: "producer"
+      name: "Charles L Wagner"
+      person_id: "16603"
+    - role: "Producer"
       name: "Charles L Wagner"
       person_id: "16603"
   crew: []
@@ -141,7 +155,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -171,12 +184,13 @@ sources:
 | --- | --- |
 | Opened | 1928-04-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-04-30 |
 | Performances | 19 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -190,6 +204,7 @@ No pre-Broadway engagement recorded.
 | Edgar Fuller | Bruce Evans |
 | Ethel | Natalie Schafer |
 | Geoffrey Wareham | Richard Bird |
+| Mr. Brown | A Ryder Keane |
 | Mr. Brown | Ryder Keane |
 | Mrs. Janet Rodney | Vivian Tobin |
 | Mrs. Janet Rodney | Josephine Hull |
@@ -202,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,6 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | T Daniel Frawley |
 | director | Daniel Frawley |
 
 ## Design
@@ -220,6 +240,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles L Wagner |
 | producer | Charles L Wagner |
 
 ## Stage Crew
@@ -234,6 +255,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harry Wagstaff Gribble |
 | playwright | Harry Wagstaff Gribble |
 
 ## Box Office
@@ -254,7 +276,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

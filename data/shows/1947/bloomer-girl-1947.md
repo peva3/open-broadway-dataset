@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "New York City Center"
+    - name: "City Center"
       city: "New York"
       start: "1947-01-06"
       end: "1947-02-15"
@@ -240,6 +240,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Governor Newton"
+      performer: "Capt. Sidney Bassler"
+      person_id: "pbp-captsidneybassler"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman Brasher"
+      performer: "Victor Bender"
+      person_id: "107132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hamilton Calhoun; State Official"
+      performer: "John Byrd"
+      person_id: "57009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lydia"
+      performer: "Ellen Leslie"
+      person_id: "29958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evalina"
+      performer: "Nanette Fabray"
+      person_id: "83635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilfred Thrush"
+      performer: "Byron Milligan"
+      person_id: "13646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joshua Dingle"
+      performer: "Carlos Sherman"
+      person_id: "14532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phoebe"
+      performer: "Claire Stevens"
+      person_id: "18414"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -260,6 +316,10 @@ people:
       role: "orchestrator"
       name: "Russell Bennett"
       person_id: "96925"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jerry Arlen"
+      person_id: "54881"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -276,6 +336,14 @@ people:
       role: "director (book direction)"
       name: "William Schorr"
       person_id: "111463"
+    - department: "direction"
+      role: "Staging"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Agnes de+Mille"
+      person_id: "1397"
     - department: "design"
       role: "lighting designer"
       name: "Lemuel Ayers"
@@ -284,11 +352,29 @@ people:
       role: "costume designer"
       name: "Miles White"
       person_id: "79944"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
   producers:
     - role: "producer"
       name: "John C Wilson"
       person_id: "57054"
     - role: "associate producer"
+      name: "Nat Goldstone"
+      person_id: "83722"
+    - role: "Producer"
+      name: "John C Wilson"
+      person_id: "57054"
+    - role: "Associate Producer"
       name: "Nat Goldstone"
       person_id: "83722"
   crew: []
@@ -352,7 +438,7 @@ sources:
 
 # Bloomer Girl
 
-*Revival musical · opened 06 January 1947 at the New York City Center, New York*
+*Revival musical · opened 06 January 1947 at the City Center, New York*
 
 ## Summary
 
@@ -365,11 +451,12 @@ A television version of the musical was shown in 1956.
 | --- | --- |
 | Opened | 1947-01-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-02-15 |
 | Performances | 48 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | New York City Center, New York |
+| Broadway theatre | City Center, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -389,27 +476,35 @@ No pre-Broadway engagement recorded.
 | Delia | Claire Minter |
 | Dolly | Olive Reeves Smith |
 | Ebenezer Mimms | Lester Towne |
+| Evalina | Nanette Fabray |
 | Evelina | Nanette Fabray |
 | Governor Newton | Sidney Bassler |
 | Governor Newton | Sidney Bassler |
+| Governor Newton | Capt. Sidney Bassler |
 | Gus | John Call |
+| Hamilton Calhoun; State Official | John Byrd |
+| Herman Brasher | Victor Bender |
 | Herman Brasher (A Son-in-Law) | Victor Bender |
 | Hetty | Alice Ward |
 | Hiram Crump | Walter Russell |
 | Hirum Crump (A Son-in-Law) | Byron Milligan |
 | Horatio | Matt Briggs |
 | Jeff Calhoun | Dick Smart |
+| Joshua Dingle | Carlos Sherman |
 | Joshua Dingle (A Son-in-Law) | Carlos Sherman |
 | Julia | Dorothy Cothran |
+| Lydia | Ellen Leslie |
 | Lydia (Applegate Daughter) | Ellen Leslie |
 | Octavia | Holly Harris |
 | Paula | Lily Paget |
+| Phoebe | Claire Stevens |
 | Phoebe (Applegate Daughter) | Claire Stevens |
 | Pompey | Hubert Dilworth |
 | Prudence | Noella Pelloquin |
 | Serena | Mabel Taliaferro |
 | Sheriff Quimby | Joe E Marks |
 | State Official | John Byrd |
+| Wilfred Thrush | Byron Milligan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -417,10 +512,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Jerry Arlen |
 | composer | Harold Arlen |
 | lyricist | EY Harburg |
 | musical director | Jerry Arlen |
@@ -430,6 +530,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Agnes de+Mille |
+| Staging | EY Harburg |
 | choreographer | Agnes De Mille |
 | director | E Y Harburg |
 | director (book direction) | William Schorr |
@@ -439,6 +541,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Lighting Design | Lemuel Ayers |
+| Scenic Design | Lemuel Ayers |
 | costume designer | Miles White |
 | lighting designer | Lemuel Ayers |
 
@@ -446,6 +551,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Nat Goldstone |
+| Producer | John C Wilson |
 | associate producer | Nat Goldstone |
 | producer | John C Wilson |
 
@@ -461,6 +568,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Play by | Dan James, Lilith James |
+| Book Adaptor | Fred Saidy, S M Herzig |
+| Book Direction | William Schorr |
+| Lyrics | EY Harburg |
+| Music | Harold Arlen |
 | bookwriter | Fred Saidy |
 | source material (based on play) | Lilith James |
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1942-04-07"
       end: "1942-04-12"
@@ -52,10 +52,21 @@ people:
       role: "director"
       name: "Robert Ross"
       person_id: "94755"
+    - department: "direction"
+      role: "Director"
+      name: "Constance Collier"
+      person_id: "19539"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Ross"
+      person_id: "94755"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "British and American Ambulance Corps"
+      person_id: "pbp-britishandamericanambulancecorps"
   crew: []
   orchestra: []
   replacements: []
@@ -113,7 +124,7 @@ sources:
 
 # Gratefully Yours
 
-*Original special · opened 07 April 1942 at the Imperial Theatre (Broadway), New York*
+*Original special · opened 07 April 1942 at the Imperial Theatre, New York*
 
 ## Run
 
@@ -121,11 +132,12 @@ sources:
 | --- | --- |
 | Opened | 1942-04-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-04-12 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -145,6 +157,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -153,6 +169,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Constance Collier, Robert Ross |
 | director | Robert Ross |
 
 ## Design
@@ -163,6 +180,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | British and American Ambulance Corps |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -177,6 +195,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Prodcuer | American Theatre Wing War Service |
+| Writer | Harold J Rome, Howard Lindsay, John Van+Druten, Peter Jackson |
 | playwright | John Van+Druten |
 
 ## Box Office

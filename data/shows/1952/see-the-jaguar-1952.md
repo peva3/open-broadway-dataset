@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1952-12-03"
       end: "1952-12-06"
@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Wally Wilkins"
+      performer: "James Dean"
+      person_id: "pbp-jamesdean"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,18 +157,37 @@ people:
       role: "composer (incidental music)"
       name: "Alec Wilder"
       person_id: "2402"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Alec Wilder"
+      person_id: "2402"
     - department: "direction"
       role: "director (staging)"
+      name: "Michael Gordon"
+      person_id: "78712"
+    - department: "direction"
+      role: "Staging"
       name: "Michael Gordon"
       person_id: "78712"
     - department: "design"
       role: "scenic designer"
       name: "Lemuel Ayers"
       person_id: "65915"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
   producers:
     - role: "producer (in association with)"
       name: "Helen Jacobson"
       person_id: "45306"
+    - role: "Producer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
   crew: []
   orchestra: []
   replacements: []
@@ -219,7 +245,7 @@ sources:
 
 # See the Jaguar
 
-*Original play · opened 03 December 1952 at the Cort Theatre (Broadway), New York*
+*Original play · opened 03 December 1952 at the Cort Theatre, New York*
 
 ## Run
 
@@ -227,11 +253,12 @@ sources:
 | --- | --- |
 | Opened | 1952-12-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-12-06 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -257,6 +284,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Wilkins | Margaret Barker |
 | Sam | Harrison Dowd |
 | Wally Wilkins | "i" James Dean |
+| Wally Wilkins | James Dean |
 | Yetter | David Clarke |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -265,28 +293,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Alec Wilder |
 | composer (incidental music) | Alec Wilder |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Michael Gordon |
 | director (staging) | Michael Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lemuel Ayers |
+| Scenic Design | Lemuel Ayers |
 | scenic designer | Lemuel Ayers |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Lemuel Ayers |
 | producer (in association with) | Helen Jacobson |
 
 ## Stage Crew
@@ -301,6 +338,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | Helen Jacobson |
+| Writer | N Richard Nash |
 | playwright | N Richard Nash |
 
 ## Box Office

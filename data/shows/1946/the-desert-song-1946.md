@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1946-01-08"
-  closing: null
+  closing: "1946-02-16"
 counts:
   previews: null
   performances: 45
@@ -23,7 +23,7 @@ venues:
     - name: "City Center"
       city: "New York"
       start: "1946-01-08"
-      end: null
+      end: "1946-02-16"
       note: null
   pre_broadway:
     flagged: false
@@ -206,6 +206,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Azuri"
+      performer: "Clarissa"
+      person_id: "pbp-clarissa"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -218,6 +225,10 @@ people:
       role: "musical director"
       name: "Waldemar Guterson"
       person_id: "108771"
+    - department: "music"
+      role: "Musical Director"
+      name: "Waldemar Guterson"
+      person_id: "108771"
     - department: "direction"
       role: "choreographer"
       name: "Aida Broadbent"
@@ -226,12 +237,30 @@ people:
       role: "director (staging)"
       name: "Sterling Halloway"
       person_id: "101452"
+    - department: "direction"
+      role: "Director"
+      name: "Sterling Halloway"
+      person_id: "101452"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Aida Broadbent"
+      person_id: "1415"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
   producers:
     - role: "producer"
+      name: "Howard Young"
+      person_id: "47575"
+    - role: "Producer"
+      name: "Russell Lewis"
+      person_id: "96973"
+    - role: "Producer"
       name: "Howard Young"
       person_id: "47575"
   crew: []
@@ -269,7 +298,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -309,12 +337,13 @@ The story is a version of plots such as The Scarlet Pimpernel, Zorro and later S
 | --- | --- |
 | Opened | 1946-01-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1946-02-16 |
 | Performances | 45 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | City Center, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -327,6 +356,7 @@ No pre-Broadway engagement recorded.
 | Ahmed | Keith Gingles |
 | Ali Ben Ali | George Burnson |
 | Azuri | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Azuri | Clarissa |
 | Benjamin Kidd | Jack Goode |
 | Captain Paul Fontaine | Wilton Clary |
 | Clementina | Jean Bartel |
@@ -356,10 +386,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Waldemar Guterson |
 | composer | Sigmund Romberg |
 | musical director | Waldemar Guterson |
 
@@ -367,6 +402,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Aida Broadbent |
+| Director | Sterling Halloway |
 | choreographer | Aida Broadbent |
 | director (staging) | Sterling Halloway |
 
@@ -374,12 +411,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Howard Young, Russell Lewis |
 | producer | Howard Young |
 
 ## Stage Crew
@@ -394,6 +433,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | Frank Mandel, Oscar Hammerstein II, Otto Harbach |
+| Music | Sigmund Romberg |
 | bookwriter | Frank Mandel |
 
 ## Box Office
@@ -415,7 +456,6 @@ Margot tells Pierre that she secretly yearns to be swept into the arms of some b
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

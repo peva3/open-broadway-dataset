@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1927-12-26"
       end: null
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sebastien"
+      performer: "Harry Cooke"
+      person_id: "43856"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,8 +136,18 @@ people:
       role: "director (staging)"
       name: "Edward Goodman"
       person_id: "27920"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Goodman"
+      person_id: "27920"
   producers:
     - role: "producer"
+      name: "Paul Streger"
+      person_id: "88032"
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - role: "Producer"
       name: "Paul Streger"
       person_id: "88032"
   crew: []
@@ -191,7 +208,7 @@ sources:
 
 # Celebrity
 
-*Original play · opened 26 December 1927 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 26 December 1927 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -199,11 +216,12 @@ sources:
 | --- | --- |
 | Opened | 1927-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -224,6 +242,7 @@ No pre-Broadway engagement recorded.
 | Miss Vincent | Rose Keane |
 | Mr. Collings | Philip Wood |
 | Mrs. Hemingway | Mabel Montgomery |
+| Sebastien | Harry Cooke |
 | Sebastien | Harry M Cooke |
 | Solly Gold | Maurice Freeman |
 | Vera O'Neil | Irene Hubbard |
@@ -234,6 +253,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,6 +265,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Goodman |
 | director (staging) | Edward Goodman |
 
 ## Design
@@ -252,6 +276,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Herman Shumlin, Paul Streger |
 | producer | Paul Streger |
 
 ## Stage Crew
@@ -266,6 +291,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Willard Keefe |
 | playwright | Willard Keefe |
 
 ## Box Office

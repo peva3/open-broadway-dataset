@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-10-06"
   opening: "1967-10-09"
   closing: "1967-12-02"
 counts:
-  previews: null
+  previews: 3
   performances: 64
   intermissions: 0
 runtime_minutes: null
@@ -128,12 +128,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Harold Banner; The Lecturer"
+      performer: "John Carpenter"
+      person_id: "57085"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony Batch"
+      performer: "Edward J Moore"
+      person_id: "28007"
+      covers: null
+      start: null
+      end: null
+    - character: "Alan Armitage"
+      performer: "Alan Rachins"
+      person_id: "1912"
+      covers: null
+      start: null
+      end: null
+    - character: "Gertrude Forbes-Cooper; Muriel Otterdale"
+      performer: "Joyce Reed"
+      person_id: "60550"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Henderson; Captain Hunter; Wesley Otterdale"
+      performer: "Colgate Salsbury"
+      person_id: "19296"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Vivian Matalon"
+      person_id: "108185"
+    - department: "direction"
+      role: "Director"
       name: "Vivian Matalon"
       person_id: "108185"
     - department: "design"
@@ -148,6 +182,18 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Brian Currah"
+      person_id: "12829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Domingo A Rodriguez"
+      person_id: "23864"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Helen Jacobson"
@@ -155,11 +201,20 @@ people:
     - role: "producer (by arrangement with)"
       name: "John Roberts"
       person_id: "58446"
+    - role: "Producer"
+      name: "Helen Jacobson"
+      person_id: "45306"
   crew:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
     - role: "stage manager"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Production Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Stage Manager"
       name: "Nelle Nugent"
       person_id: "84247"
   orchestra: []
@@ -193,11 +248,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -235,7 +287,8 @@ The play was profiled in the William Goldman book The Season: A Candid Look at B
 | Field | Value |
 | --- | --- |
 | Opened | 1967-10-09 |
-| Previewed from | — |
+| Previewed from | 1967-10-06 |
+| Previews | 3 |
 | Closed | 1967-12-02 |
 | Performances | 64 |
 | Intermissions | 0 |
@@ -270,7 +323,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alan Armitage | Alan Rachins | Understudy/Swing |
+| Arthur Henderson; Captain Hunter; Wesley Otterdale | Colgate Salsbury | Understudy/Swing |
+| Gertrude Forbes-Cooper; Muriel Otterdale | Joyce Reed | Understudy/Swing |
+| Harold Banner; The Lecturer | John Carpenter | Understudy/Swing |
+| Tony Batch | Edward J Moore | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -280,12 +343,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Vivian Matalon |
 | director | Vivian Matalon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Domingo A Rodriguez |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Brian Currah |
 | costume designer | Domingo A Rodriguez |
 | lighting designer | Tharon Musser |
 | scenic designer | Brian Currah |
@@ -294,6 +361,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Manager | Edward H Davis |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | Helen Jacobson |
 | advertising | Blaine Thompson |
 | general manager | Edward H Davis |
 | press representative | Sol Jacobson |
@@ -304,6 +375,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Janney |
+| Stage Manager | Nelle Nugent |
 | production stage manager | Ben Janney |
 | stage manager | Nelle Nugent |
 
@@ -315,6 +388,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by arrangement with | John Roberts |
+| Sets executed | Paul Morrison |
+| Writer | John Bowen |
 | assistant to miss musser | Ken Billington |
 | assistant to mr. rodriguez | Robert Pusilo |
 | playwright | John Bowen |
@@ -338,8 +414,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -347,7 +421,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

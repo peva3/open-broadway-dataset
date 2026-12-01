@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1952-01-15"
       end: "1952-05-31"
@@ -184,10 +184,21 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tom Blair"
+      performer: "Arthur L. Jarrett"
+      person_id: "pbp-arthurljarrett"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "José Ferrer"
+      person_id: "60417"
     - department: "design"
       role: "costume designer"
       name: "Edith Lutyens"
@@ -196,6 +207,18 @@ people:
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Edith Lutyens"
+      person_id: "27129"
   producers:
     - role: "producer"
       name: "José Ferrer"
@@ -203,6 +226,9 @@ people:
     - role: "producer (in association with)"
       name: "Milton Baron"
       person_id: "80052"
+    - role: "Producer"
+      name: "José Ferrer"
+      person_id: "60417"
   crew:
     - role: "production stage manager"
       name: "Buford Armitage"
@@ -213,8 +239,36 @@ people:
     - role: "assistant stage manager"
       name: "Peter Zeisler"
       person_id: "89495"
+    - role: "Production Stage Manager"
+      name: "Buford Armitage"
+      person_id: "13456"
+    - role: "Stage Manager"
+      name: "Thomas J King"
+      person_id: "104557"
+    - role: "Stage Manager"
+      name: "Herman Magidson"
+      person_id: "46818"
+    - role: "Assistant Stage Manager"
+      name: "Peter Zeisler"
+      person_id: "89495"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Mary Jane Shea"
+      person_id: "75907"
+      character: "Miss Cardell"
+    - role: "Replacement Performer"
+      name: "Mary Fletcher"
+      person_id: "75769"
+      character: "Miss Hansen"
+    - role: "Replacement Performer"
+      name: "Simon Oakland"
+      person_id: "100295"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Eugenia Rawls"
+      person_id: "32484"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -307,7 +361,7 @@ sources:
 
 # The Shrike
 
-*Original play · opened 15 January 1952 at the Cort Theatre (Broadway), New York*
+*Original play · opened 15 January 1952 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -319,11 +373,12 @@ The Shrike is a play written by American dramatist Joseph Kramm. The play won th
 | --- | --- |
 | Opened | 1952-01-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-05-31 |
 | Performances | 161 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -355,6 +410,7 @@ No pre-Broadway engagement recorded.
 | Perkins | James Hawthorne Bay |
 | Sam Tager | Will Lee |
 | Tom Blair | Arthur Jarrett |
+| Tom Blair | Arthur L. Jarrett |
 | William Schloss | Billy M Greene |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -363,18 +419,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Miss Cardell | Mary Jane Shea | Replacement Performer |
+| Miss Hansen | Mary Fletcher | Replacement Performer |
+| Performer | Simon Oakland | Replacement Performer |
+| Performer | Eugenia Rawls | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | José Ferrer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Edith Lutyens |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Edith Lutyens |
 | scenic designer | Howard Bay |
 
@@ -382,6 +452,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Johanna Grant |
+| Company Manager | Ben Rosenberg |
+| General Manager | Milton Baron |
+| General Press Representative | James D Proctor |
+| Producer | José Ferrer |
 | assistant press representative | Johanna Grant |
 | company manager | Ben Rosenberg |
 | general press representative | James Proctor |
@@ -392,6 +467,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Peter Zeisler |
+| Production Stage Manager | Buford Armitage |
+| Stage Manager | Herman Magidson, Thomas J King |
 | assistant stage manager | Peter Zeisler |
 | production stage manager | Buford Armitage |
 | stage manager | Herman Magidson |
@@ -404,6 +482,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Bay | Ralph Holmes |
+| Featured Songs | Hubert R. Charles |
+| Produced in Association with | Milton Baron |
+| Writer | Joseph Kramm |
 | assistant to mr. bay | Ralph Holmes |
 | assistant to mr. ferrer | Robinson Stone |
 | playwright | Joseph Kramm |

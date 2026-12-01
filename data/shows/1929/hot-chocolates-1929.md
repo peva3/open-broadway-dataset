@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1929-06-20"
       end: "1929-12-14"
@@ -156,6 +156,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Diana Anitra"
+      person_id: "pbp-dianaanitra"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gertrude \"Baby\" Cox"
+      person_id: "pbp-gertrudebabycox"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jazzlips Richardson Jr."
+      person_id: "53401"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -170,6 +191,10 @@ people:
       person_id: "104318"
     - department: "direction"
       role: "director"
+      name: "Leonard Harper"
+      person_id: "66384"
+    - department: "direction"
+      role: "Director"
       name: "Leonard Harper"
       person_id: "66384"
   producers: []
@@ -234,7 +259,7 @@ sources:
 
 # Hot Chocolates
 
-*Production · opened 20 June 1929 at the Hudson Theatre (Broadway), New York*
+*Production · opened 20 June 1929 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -247,11 +272,12 @@ Louis Armstrong made his Broadway debut as part of the show's ensemble.  Cab Cal
 | --- | --- |
 | Opened | 1929-06-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-12-14 |
 | Performances | 219 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -271,6 +297,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Eddie Green |
 | Ensemble | Edith Wilson |
 | Ensemble | Jazzlips Richardson |
+| Ensemble | Jazzlips Richardson Jr. |
 | Ensemble | Jimmie Baskette |
 | Ensemble | Jubilee Singers |
 | Ensemble | Louis Armstrong |
@@ -280,12 +307,18 @@ No pre-Broadway engagement recorded.
 | Ensemble | Baby Cox |
 | Ensemble | Paul Bass |
 | Ensemble | Paul Meers |
+| Ensemble | Diana Anitra |
+| Ensemble | Gertrude "Baby" Cox |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -298,6 +331,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Leonard Harper |
 | director | Leonard Harper |
 
 ## Design
@@ -318,7 +352,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Andy Razaf |
+| Music | Harry Brooks, Thomas "Fats" Waller |
 
 ## Box Office
 

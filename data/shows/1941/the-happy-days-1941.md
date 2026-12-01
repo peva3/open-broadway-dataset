@@ -72,6 +72,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Michael Trent"
+      performer: "Edward Ashley"
+      person_id: "82690"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,14 +87,28 @@ people:
       role: "director (staging)"
       name: "Arthur Ripley"
       person_id: "7260"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Ripley"
+      person_id: "7260"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
     - role: "producer"
       name: "Raphael Hakim"
       person_id: "91413"
+    - role: "Producer"
+      name: "Raphael Hakim"
+      person_id: "91413"
+    - role: "Producer"
+      name: "Robert Hakim"
+      person_id: "pbp-roberthakim"
   crew: []
   orchestra: []
   replacements: []
@@ -153,6 +174,7 @@ sources:
 | --- | --- |
 | Opened | 1941-05-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-05-31 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -172,6 +194,7 @@ No pre-Broadway engagement recorded.
 | Francine Gassin | Barbara Kent |
 | Marianne Gassin | Diana Barrymore |
 | Michael Trent | Edward Ashley |
+| Michael Trent | Edward Ashley |
 | Oliver Faber | Frederick Bradlee |
 | Pernette Faber | Joan Tetzel |
 
@@ -181,6 +204,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -189,18 +216,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Ripley |
 | director (staging) | Arthur Ripley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Raphael Hakim, Robert Hakim |
 | producer | Raphael Hakim |
 
 ## Stage Crew
@@ -215,6 +245,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Zoe Akins |
+| Production Supervisor | Raphael Hakim |
+| Writer | Claude Andre Puget |
 | playwright | Claude Andre Puget |
 | production supervisor | Raphael Hakim |
 

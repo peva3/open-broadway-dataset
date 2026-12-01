@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-11-07"
-  closing: null
+  closing: "1927-11-30"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Bijou Theatre"
       city: "New York"
       start: "1927-11-07"
-      end: null
+      end: "1927-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -205,6 +205,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Commissary of Police; Motorcyclist"
+      performer: "Joseph Baird"
+      person_id: "59402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Scholar"
+      performer: "Jack Horner"
+      person_id: "pbp-jackhorner"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,10 +227,20 @@ people:
       role: "director (staging)"
       name: "James Light"
       person_id: "51810"
+    - department: "direction"
+      role: "Staging"
+      name: "James Light"
+      person_id: "51810"
   producers:
     - role: "producer"
       name: "Cleon Throckmorton"
       person_id: "19001"
+    - role: "Producer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - role: "Producer"
+      name: "Light &amp; Rockmore"
+      person_id: "pbp-lightamprockmore"
   crew: []
   orchestra: []
   replacements: []
@@ -252,7 +276,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -293,12 +316,13 @@ The Stairs reformed in 2015, playing a one-off gig at The Kazimier in Liverpool 
 | --- | --- |
 | Opened | 1927-11-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-11-30 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Bijou Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -312,10 +336,12 @@ No pre-Broadway engagement recorded.
 | Bank Clerk | Russell Wright |
 | Carengo | Goldwin Patten |
 | Clothilde | Dorothy Sands |
+| Commissary of Police; Motorcyclist | Joseph Baird |
 | Concettina Vitalbi | Aura Hoffman |
 | First Maid | Mary True |
 | First Poor Relation | Martin Wolfson |
 | First Scholar | "i" Jack Horner |
+| First Scholar | Jack Horner |
 | Gianfranchi | Granville Bates |
 | Janitor | Lance Burritt |
 | Manuel Barritos | Luis Alberni |
@@ -340,6 +366,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -348,6 +378,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | James Light |
 | director (staging) | James Light |
 
 ## Design
@@ -358,6 +389,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Cleon Throckmorton, Light &amp; Rockmore |
 | producer | Cleon Throckmorton |
 
 ## Stage Crew
@@ -372,6 +404,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Dario Forza |
+| Writer | Rosso di San Secondo |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -392,7 +426,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

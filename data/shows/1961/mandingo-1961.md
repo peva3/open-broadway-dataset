@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1961-05-22"
       end: "1961-05-27"
@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Calvin Brownlee"
+      performer: "Duke Farley"
+      person_id: "pbp-dukefarley"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,12 +164,26 @@ people:
       role: "director"
       name: "Louis MacMillan"
       person_id: "69182"
+    - department: "direction"
+      role: "Director"
+      name: "Louis MacMillan"
+      person_id: "69182"
     - department: "design"
       role: "production designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "Edward Friedman"
+      person_id: "27895"
+    - role: "Producer"
+      name: "Billy Baxter"
+      person_id: "pbp-billybaxter"
+    - role: "Producer"
       name: "Edward Friedman"
       person_id: "27895"
   crew:
@@ -170,6 +191,12 @@ people:
       name: "James Gelb"
       person_id: "51555"
     - role: "stage manager"
+      name: "Pierre Epstein"
+      person_id: "90168"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Stage Manager"
       name: "Pierre Epstein"
       person_id: "90168"
   orchestra: []
@@ -230,7 +257,7 @@ sources:
 
 # Mandingo
 
-*Original play · opened 22 May 1961 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 22 May 1961 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -242,11 +269,12 @@ Mandingo is an American theatrical play written by Jack Kirkland and based on th
 | --- | --- |
 | Opened | 1961-05-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-05-27 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -261,6 +289,7 @@ No pre-Broadway engagement recorded.
 | Big Pearl | Verta Smart |
 | Blanche Maxwell | Brooke Hayward |
 | Calvin Brownlee | Farley |
+| Calvin Brownlee | Duke Farley |
 | Doc Redfield | Philip Huston |
 | Ellen | Maurishka Ferro |
 | Hammond Maxwell | Dennis Hopper |
@@ -281,6 +310,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -289,18 +322,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Louis MacMillan |
 | director | Louis MacMillan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Frederick Fox |
 | production designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll |
+| Producer | Billy Baxter, Edward Friedman |
 | press representative | Bill Doll |
 | producer | Edward Friedman |
 
@@ -308,6 +345,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James S Gelb |
+| Stage Manager | Pierre Epstein |
 | production stage manager | James Gelb |
 | stage manager | Pierre Epstein |
 
@@ -319,6 +358,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Kyle Onstott |
+| Production Design | Frederick Fox |
+| Writer | Jack Kirkland |
 | playwright | Jack Kirkland |
 
 ## Box Office

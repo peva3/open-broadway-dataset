@@ -114,7 +114,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "John Wilkes Booth"
+      performer: "Robert Carroll"
+      person_id: "93858"
+      covers: null
+      start: null
+      end: null
+    - character: "Asia Booth; Edwina Booth"
+      performer: "Dale Duffy"
+      person_id: "20513"
+      covers: null
+      start: null
+      end: null
+    - character: "Junius Brutus Booth, the elder"
+      performer: "José Ferrer"
+      person_id: "60417"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Devlin"
+      performer: "Marion Ross"
+      person_id: "74188"
+      covers: null
+      start: null
+      end: null
+    - character: "William Winter"
+      performer: "Sydney Smith"
+      person_id: "102578"
+      covers: null
+      start: null
+      end: null
+    - character: "Edwin Booth, the boy; Junius Brutus Booth, the younger"
+      performer: "Thomas Toner"
+      person_id: "104776"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -122,8 +158,16 @@ people:
       role: "composer (incidental music)"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "direction"
       role: "director"
+      name: "José Ferrer"
+      person_id: "60417"
+    - department: "direction"
+      role: "Director"
       name: "José Ferrer"
       person_id: "60417"
     - department: "design"
@@ -138,7 +182,29 @@ people:
       role: "scenic designer"
       name: "Zvi Geyra"
       person_id: "112654"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Zvi Geyra"
+      person_id: "112654"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Zvi Geyra"
+      person_id: "112654"
+    - department: "design"
+      role: "Costume Design"
+      name: "Edith Head"
+      person_id: "27092"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Leah Rhodes"
+      person_id: "65511"
+  producers:
+    - role: "Producer"
+      name: "José Ferrer"
+      person_id: "60417"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "production stage manager"
       name: "Bernard Gersten"
@@ -147,6 +213,12 @@ people:
       name: "Dale Duffy"
       person_id: "20513"
     - role: "stage manager"
+      name: "Thomas Toner"
+      person_id: "104776"
+    - role: "Production Stage Manager"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Stage Manager"
       name: "Thomas Toner"
       person_id: "104776"
   orchestra: []
@@ -180,11 +252,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -220,6 +290,7 @@ Edwin Thomas Booth (November 13, 1833 – June 7, 1893) was an American stage ac
 | --- | --- |
 | Opened | 1958-11-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-12-13 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -252,24 +323,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Asia Booth; Edwina Booth | Dale Duffy | Understudy/Swing |
+| Edwin Booth, the boy; Junius Brutus Booth, the younger | Thomas Toner | Understudy/Swing |
+| John Wilkes Booth | Robert Carroll | Understudy/Swing |
+| Junius Brutus Booth, the elder | José Ferrer | Understudy/Swing |
+| Mary Devlin | Marion Ross | Understudy/Swing |
+| William Winter | Sydney Smith | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Paul Bowles |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | José Ferrer |
 | director | José Ferrer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Leah Rhodes |
+| Costume Design | Edith Head |
+| Lighting Design | Zvi Geyra |
+| Scenic Design | Zvi Geyra |
 | associate costume designer | Leah Rhodes |
 | costume designer | Edith Head |
 | scenic designer | Zvi Geyra |
@@ -278,6 +366,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager for the Playwrights\' Company | Victor Samrock |
+| General Manager for Mr. Ferrer | Milton Baron |
+| Press Assistant | Mae Lyons |
+| Press Associate | Reginald Denenholz, Walter Alford |
+| Press Representative for The Playwrights' Company | William Fields |
+| Producer | José Ferrer, The Playwrights' Company |
 | press assistant | Mae Lyons |
 | press associate | Reginald Denenholz |
 
@@ -285,6 +379,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bernard Gersten |
+| Stage Manager | Thomas Toner |
 | assistant stage manager | Dale Duffy |
 | production stage manager | Bernard Gersten |
 | stage manager | Thomas Toner |
@@ -297,6 +393,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Milton Geiger |
 | assistant to mr. ferrer | Vincent Donahue |
 | playwright | Milton Geiger |
 
@@ -319,7 +416,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -327,7 +423,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

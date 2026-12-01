@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-12-09"
   opening: "1976-12-20"
   closing: "1976-12-26"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1976-12-20"
       end: "1976-12-26"
@@ -233,7 +233,55 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Antonio; Captain; Duke Orsino"
+      performer: "David Brummel"
+      person_id: "21567"
+      covers: null
+      start: null
+      end: null
+    - character: "Curio; Valentine"
+      performer: "Doug Carfrae"
+      person_id: "25575"
+      covers: null
+      start: null
+      end: null
+    - character: "Sebastian"
+      performer: "Jason McAuliffe"
+      person_id: "53160"
+      covers: null
+      start: null
+      end: null
+    - character: "Feste; Malvolio"
+      performer: "William McClary"
+      person_id: "111142"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Toby Belch"
+      performer: "Paul Michael"
+      person_id: "87844"
+      covers: null
+      start: null
+      end: null
+    - character: "Olivia; Viola"
+      performer: "Carolann Page"
+      person_id: "14854"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria"
+      performer: "Susan Elizabeth Scott"
+      person_id: "102081"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Andrew Aguecheek"
+      performer: "Denny Shearer"
+      person_id: "23098"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -257,6 +305,18 @@ people:
       role: "dance/vocal arrangements"
       name: "William Cox"
       person_id: "110437"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "William Cox"
+      person_id: "110437"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -269,6 +329,18 @@ people:
       role: "choreographer (musical staging)"
       name: "Patricia Birch"
       person_id: "86926"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Judith Abbott"
+      person_id: "60666"
     - department: "design"
       role: "scenic designer"
       name: "Eldon Elder"
@@ -281,8 +353,29 @@ people:
       role: "costume designer"
       name: "Lewis D Rampino"
       person_id: "67008"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lewis D Rampino"
+      person_id: "67008"
+    - department: "design"
+      role: "Lighting Design"
+      name: "H R Poindexter"
+      person_id: "42697"
   producers:
     - role: "producer"
+      name: "Edward R. Downe Jr."
+      person_id: "28228"
+    - role: "Producer"
+      name: "Richard Adler"
+      person_id: "92460"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
       name: "Edward R. Downe Jr."
       person_id: "28228"
   crew:
@@ -295,6 +388,15 @@ people:
     - role: "stage manager"
       name: "Elise Warner"
       person_id: "29447"
+    - role: "Production Stage Manager"
+      name: "Bob D Bernard"
+      person_id: "11969"
+    - role: "Stage Manager"
+      name: "Elise Warner"
+      person_id: "29447"
+    - role: "Assistant Stage Manager"
+      name: "Christopher Adler"
+      person_id: "18001"
   orchestra:
     - instrument: "reeds"
       performer: "Donald Hettinger"
@@ -303,6 +405,26 @@ people:
     - instrument: "guitar"
       performer: "Steve Uscher"
       person_id: "101605"
+      chair: null
+    - instrument: "Viola"
+      performer: "Catherine Cox"
+      person_id: "15349"
+      chair: null
+    - instrument: "Court Musician (Reeds)"
+      performer: "Donald Hettinger"
+      person_id: "24270"
+      chair: null
+    - instrument: "Court Musician (Guitar)"
+      performer: "Steve Uscher"
+      person_id: "101605"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Steve Uscher"
+      person_id: "101605"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Donald Hettinger"
+      person_id: "24270"
       chair: null
   replacements: []
 box_office:
@@ -349,11 +471,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -378,7 +498,7 @@ sources:
 
 # Music Is
 
-*Original musical · opened 20 December 1976 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 20 December 1976 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -389,12 +509,13 @@ Music Is is a musical with a book by George Abbott, music by Richard Adler, and 
 | Field | Value |
 | --- | --- |
 | Opened | 1976-12-20 |
-| Previewed from | — |
+| Previewed from | 1976-12-09 |
+| Previews | unknown |
 | Closed | 1976-12-26 |
 | Performances | 8 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -439,12 +560,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Antonio; Captain; Duke Orsino | David Brummel | Understudy/Swing |
+| Curio; Valentine | Doug Carfrae | Understudy/Swing |
+| Feste; Malvolio | William McClary | Understudy/Swing |
+| Maria | Susan Elizabeth Scott | Understudy/Swing |
+| Olivia; Viola | Carolann Page | Understudy/Swing |
+| Sebastian | Jason McAuliffe | Understudy/Swing |
+| Sir Andrew Aguecheek | Denny Shearer | Understudy/Swing |
+| Sir Toby Belch | Paul Michael | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Paul Gemignani |
+| Orchestrator | Hershy Kay |
+| Vocal Arrangements | William Cox |
 | composer | Richard Adler |
 | dance/vocal arrangements | William Cox |
 | lyricist | Will Holt |
@@ -455,6 +592,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Judith Abbott |
+| Director | George Abbott |
+| Musical Staging | Patricia Birch |
 | assistant director | Judith Abbott |
 | choreographer (musical staging) | Patricia Birch |
 | director | George Abbott |
@@ -463,6 +603,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lewis D Rampino |
+| Lighting Design | H R Poindexter |
+| Scenic Design | Eldon Elder |
 | costume designer | Lewis D Rampino |
 | lighting designer | H R Poindexter |
 | scenic designer | Eldon Elder |
@@ -471,6 +614,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Company Manager | Rob Wallner |
+| General Manager | Theatre Now, Inc. |
+| Press Representative | Mary Bryant |
+| Producer | Edward R. Downe Jr., Richard Adler, Roger Berlind |
 | advertising | Ash  LeDonne |
 | company manager | Robert H Wallner |
 | general manager | Inc. Theatre Now |
@@ -481,6 +629,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Christopher Adler |
+| Production Stage Manager | Bob D Bernard |
+| Stage Manager | Elise Warner |
 | assistant stage manager | Christopher Adler |
 | production stage manager | Bob D Bernard |
 | stage manager | Elise Warner |
@@ -489,6 +640,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Court Musician (Guitar) | Steve Uscher |
+| Court Musician (Reeds) | Donald Hettinger |
+| Guitar | Steve Uscher |
+| Reeds | Donald Hettinger |
+| Viola | Catherine Cox |
 | guitar | Steve Uscher |
 | reeds | Donald Hettinger |
 
@@ -496,6 +652,32 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Antonio | Marc Jordan |
+| Based on "Twelfth Night" | William Shakespeare |
+| Book | George Abbott |
+| Captain | Paul Michael |
+| Cupid | Ann Crowley, Helena Andreyko |
+| Curio | David Brummel |
+| Dance Arrangements | William Cox |
+| Dance Captain | Mimi B Wallace |
+| Duke Orsino | David Holliday |
+| Feste | Daniel Ben Zali |
+| Lyrics | Will Holt |
+| Malvolio | Christopher Hewett |
+| Maria | Laura Waterbury |
+| Member of the Court | Ann Crowley, Carolann Page, Dana Kyle, Dawn Herbert, Dennis Daniels, Denny Shearer, Doug Carfrae, Helena Andreyko, Jason McAuliffe, Jim Corti, Melanie Vaughan, Mimi B Wallace, Susan Elizabeth Scott, Wayne Mattson |
+| Music | Richard Adler |
+| Officer #1 | David Brummel |
+| Officer #2 | Doug Carfrae |
+| Olivia | Sherry Mathis |
+| Originally Premiered | Seattle Repertory Theatre |
+| Production Soundman | Jack Mann |
+| Production Supervisor | Mitch Miller |
+| Sebastian | Joel Higgins |
+| Sir Andrew Aguecheek | Joe Ponazecki |
+| Sir Toby Belch | David Sabin |
+| Valentine | William McClary |
+| William Shakespeare | Daniel Ben Zali |
 | bookwriter | George Abbott |
 | dance captain | Mimi B Wallace |
 | production supervisor | Mitch Miller |
@@ -526,14 +708,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

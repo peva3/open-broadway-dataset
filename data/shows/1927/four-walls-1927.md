@@ -227,8 +227,15 @@ people:
       role: "director"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
   producers:
     - role: "producer"
+      name: "John Golden"
+      person_id: "57569"
+    - role: "Producer"
       name: "John Golden"
       person_id: "57569"
   crew: []
@@ -297,6 +304,7 @@ sources:
 | --- | --- |
 | Opened | 1927-09-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 144 |
 | Intermissions | 0 |
@@ -346,6 +354,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -354,6 +366,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | director | George Abbott |
 
 ## Design
@@ -364,6 +377,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Golden |
 | producer | John Golden |
 
 ## Stage Crew
@@ -378,6 +392,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dana Burnet, George Abbott |
 | playwright | Dana Burnet |
 
 ## Box Office

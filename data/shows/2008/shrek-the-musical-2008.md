@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Broadway Theatre"
+      city: "New York"
+      start: "2008-12-14"
+      end: "2010-01-03"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Fifth Avenue Theatre"
-        city: "Seattle, WA"
-        start: "2008-12-14"
-        end: "2010-01-03"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -261,7 +261,110 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jennifer Cody"
+      person_id: "54509"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Shrek"
+      performer: "Ben Crawford"
+      person_id: "9160"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Justin Greer"
+      person_id: "61569"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Carolyn Ockert Haythe"
+      person_id: "15052"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Heather Jane Rolff"
+      person_id: "44866"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "David FM Vaughn"
+      person_id: "21721"
+      covers: null
+      start: null
+      end: null
+    - character: "Shrek"
+      performer: "Jacob Ming Trent"
+      person_id: "50890"
+      covers: null
+      start: null
+      end: null
+    - character: "Princess Fiona; Teen Fiona"
+      performer: "Haven Burton"
+      person_id: "44660"
+      covers: null
+      start: null
+      end: null
+    - character: "Princess Fiona"
+      performer: "Sarah Jane Everman"
+      person_id: "98742"
+      covers: null
+      start: null
+      end: null
+    - character: "Donkey"
+      performer: "Bobby Daye"
+      person_id: "12268"
+      covers: null
+      start: null
+      end: null
+    - character: "Donkey"
+      performer: "Ryan Duncan"
+      person_id: "97528"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Farquaad"
+      performer: "Chris Hoch"
+      person_id: "17717"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Farquaad"
+      performer: "Greg Reuter"
+      person_id: "41902"
+      covers: null
+      start: null
+      end: null
+    - character: "Pinocchio"
+      performer: "Denny Paschall"
+      person_id: "23097"
+      covers: null
+      start: null
+      end: null
+    - character: "Pinocchio"
+      performer: "Noah Rivera"
+      person_id: "85062"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Shrek"
+      performer: "Leah Greenhaus"
+      person_id: "65491"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Shrek"
+      performer: "Rachel Resheff"
+      person_id: "90867"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -289,6 +392,46 @@ people:
       role: "conductor"
       name: "Tim Weil"
       person_id: "105010"
+    - department: "music"
+      role: "Musical Director"
+      name: "Tim Weil"
+      person_id: "105010"
+    - department: "music"
+      role: "Conductor"
+      name: "Tim Weil"
+      person_id: "105010"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jason DeBord"
+      person_id: "53114"
+    - department: "music"
+      role: "Conductor"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Jeanine Tesori"
+      person_id: "53921"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Associate Orchestrator"
+      name: "John Clancy"
+      person_id: "57126"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Tim Weil"
+      person_id: "105010"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Tim Weil"
+      person_id: "105010"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Matthew Sklar"
+      person_id: "76775"
     - department: "direction"
       role: "director"
       name: "Jason Moore"
@@ -297,6 +440,30 @@ people:
       role: "choreographer"
       name: "Josh Prince"
       person_id: "60320"
+    - department: "direction"
+      role: "Director"
+      name: "Jason Moore"
+      person_id: "53166"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Josh Prince"
+      person_id: "60320"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Sloan Just"
+      person_id: "100418"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Stephen Sposito"
+      person_id: "101407"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Clint Bond Jr."
+      person_id: "19141"
     - department: "design"
       role: "lighting designer"
       name: "Hugh Vanstone"
@@ -305,13 +472,296 @@ people:
       role: "costume designer"
       name: "Tim Hatley"
       person_id: "104950"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "Prosthetic Makeup Design"
+      name: "Michael Marino"
+      person_id: "pbp-michaelmarino"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "U.S. Associate Costume Designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "U.S. Associate Costume Designer"
+      name: "Brian J Bustos"
+      person_id: "12878"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Jack Galloway"
+      person_id: "pbp-jackgalloway"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "Associate Hair/Wig Designer"
+      name: "Susan Corrado"
+      person_id: "pbp-susancorrado"
+    - department: "design"
+      role: "Associate Make-up Designer"
+      name: "Angela Johnson"
+      person_id: "4961"
+    - department: "design"
+      role: "Associate Prosthetics Designer"
+      name: "Dave Presto"
+      person_id: "pbp-davepresto"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Derek Stenborg"
+      person_id: "23131"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Zhanna Gurvich"
+      person_id: "112587"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jessica Wegener Shay"
+      person_id: "55212"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Anthony Pearson"
+      person_id: "6235"
   producers:
     - role: "producer"
       name: "DreamWorks Theatricals"
       person_id: "25809"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "DreamWorks"
+      person_id: "pbp-dreamworks"
+    - role: "Producer"
+      name: "Bill Damaschke"
+      person_id: "11095"
+    - role: "Producer"
+      name: "Neal Street Productions"
+      person_id: "84020"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Stage Manager"
+      name: "Rachel Wolff"
+      person_id: "90886"
+    - role: "Assistant Stage Manager"
+      name: "Chad Lewis"
+      person_id: "pbp-chadlewis"
+    - role: "Assistant Stage Manager"
+      name: "Stacey Zaloga"
+      person_id: "100752"
+    - role: "Production Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Jason DeBord"
+      person_id: "53114"
+      chair: null
+    - instrument: "Acoustic Bass"
+      performer: "Bill Ellison"
+      person_id: "11117"
+      chair: null
+    - instrument: "Cello"
+      performer: "Jeanne LeBlanc"
+      person_id: "54000"
+      chair: null
+    - instrument: "Cello"
+      performer: "Anja Wood"
+      person_id: "5173"
+      chair: null
+    - instrument: "Drums"
+      performer: "Warren Odze"
+      person_id: "109541"
+      chair: null
+    - instrument: "Rehearsal Percussion"
+      performer: "Warren Odze"
+      person_id: "109541"
+      chair: null
+    - instrument: "Electric Bass"
+      performer: "Luico Hopper"
+      person_id: "70104"
+      chair: null
+    - instrument: "Flutes"
+      performer: "Anders Bostrom"
+      person_id: "4500"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Adam Krauthamer"
+      person_id: "800"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Kenny Brescia"
+      person_id: "63493"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Bobby Baxmeyer"
+      person_id: "pbp-bobbybaxmeyer"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "John Deley"
+      person_id: "pbp-johndeley"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Shane Shanahan"
+      person_id: "pbp-shaneshanahan"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ronald Jannelli"
+      person_id: "95771"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Jack Bashkow"
+      person_id: "50067"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Morris Kainuma"
+      person_id: "81866"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Bruce Eidem"
+      person_id: "13161"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bud Burridge"
+      person_id: "13367"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Tony Kadleck"
+      person_id: "105910"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sean Carney"
+      person_id: "99117"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jonathan Dinklage"
+      person_id: "59119"
+      chair: null
+    - instrument: "Violin"
+      performer: "Entcho Todorov"
+      person_id: "31068"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Michael Christianson"
+      person_id: "pbp-michaelchristianson"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Kirsten Wyatt"
+      person_id: "63947"
+      character: "Blind Mouse; Shoemaker's Elf; Teen Fiona"
+    - role: "Replacement Performer"
+      name: "Colleen Hawks"
+      person_id: "19357"
+      character: "Bluebird; Fairy Godmother"
+    - role: "Replacement Performer"
+      name: "John Tartaglia"
+      person_id: "58667"
+      character: "Dragon Puppeteer; Pinocchio; The Magic Mirror"
+    - role: "Replacement Performer"
+      name: "Maia Nkenge Wilson"
+      person_id: "71680"
+      character: "Dragonette; Mama Bear"
+    - role: "Replacement Performer"
+      name: "Maya Goldman"
+      person_id: "77829"
+      character: "Dwarf; Young Fiona; Young Shrek"
+    - role: "Replacement Performer"
+      name: "Brian Gonzales"
+      person_id: "12858"
+      character: "Ensemble; Shrek"
+    - role: "Replacement Performer"
+      name: "Greg Reuter"
+      person_id: "41902"
+      character: "Gnome; Pied Piper; Skeleton; Lord Farquaad"
+    - role: "Replacement Performer"
+      name: "Keven Quillon"
+      person_id: "63578"
+      character: "Gnome; Pied Piper; Skeleton; Swing"
+    - role: "Replacement Performer"
+      name: "David FM Vaughn"
+      person_id: "21721"
+      character: "Lord Farquaad"
+    - role: "Replacement Performer"
+      name: "Ben Crawford"
+      person_id: "9160"
+      character: "Lord Farquaad"
+    - role: "Replacement Performer"
+      name: "Jacob Ming Trent"
+      person_id: "50890"
+      character: "Papa Ogre; Straw; Shrek"
+    - role: "Replacement Performer"
+      name: "Eric Petersen"
+      person_id: "pbp-ericpetersen"
+      character: "Papa Ogre; Straw; Shrek; Shrek"
+    - role: "Replacement Performer"
+      name: "Justin Greer"
+      person_id: "61569"
+      character: "Pinocchio"
+    - role: "Replacement Performer"
+      name: "Frankie Paparone"
+      person_id: "pbp-frankiepaparone"
+      character: "Skeleton; White Rabbit"
+    - role: "Replacement Performer"
+      name: "Noah Rivera"
+      person_id: "85062"
+      character: "Skeleton; White Rabbit; Pinocchio"
+    - role: "Replacement Performer"
+      name: "Ryan Worsing"
+      person_id: "97573"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Sarah Jane Everman"
+      person_id: "98742"
+      character: "Teen Fiona"
+    - role: "Replacement Performer"
+      name: "Tessa Albertson"
+      person_id: "pbp-tessaalbertson"
+      character: "Teen Fiona"
+    - role: "Replacement Performer"
+      name: "Rozi Baker"
+      person_id: "pbp-rozibaker"
+      character: "Young Fiona"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2008-11-09"
@@ -750,18 +1200,12 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "non-new-york-venue"
-  - "no-understudies"
+flags: []
 gaps:
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -785,7 +1229,7 @@ sources:
 
 # Shrek the Musical
 
-*Original musical · opened 14 December 2008 at the Fifth Avenue Theatre, Seattle, WA*
+*Original musical · opened 14 December 2008 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -798,20 +1242,17 @@ A high definition filming of the Broadway production, shot by RadicalMedia, was 
 | --- | --- |
 | Opened | 2008-12-14 |
 | Previewed from | 2008-11-08 |
+| Previews | unknown |
 | Closed | 2010-01-03 |
 | Performances | 441 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Fifth Avenue Theatre | Seattle, WA | 2008-12-14 | 2010-01-03 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -848,6 +1289,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Shrek | Brian d'Arcy James |
 | Teen Fiona | Marissa O'Donnell |
 | The Dragon | Kecia Lewis |
+| Unnamed role | Jennifer Cody |
 | Young Fiona | Leah Greenhaus |
 | Young Fiona | Rachel Resheff |
 
@@ -855,12 +1297,61 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Donkey | Bobby Daye | Understudy/Swing |
+| Donkey | Ryan Duncan | Understudy/Swing |
+| Lord Farquaad | Chris Hoch | Understudy/Swing |
+| Lord Farquaad | Greg Reuter | Understudy/Swing |
+| Pinocchio | Denny Paschall | Understudy/Swing |
+| Pinocchio | Noah Rivera | Understudy/Swing |
+| Princess Fiona | Sarah Jane Everman | Understudy/Swing |
+| Princess Fiona; Teen Fiona | Haven Burton | Understudy/Swing |
+| Shrek | Jacob Ming Trent | Understudy/Swing |
+| Shrek | Ben Crawford | Understudy/Swing |
+| Swing | Carolyn Ockert Haythe | Understudy/Swing |
+| Swing | David FM Vaughn | Understudy/Swing |
+| Swing | Heather Jane Rolff | Understudy/Swing |
+| Swing | Justin Greer | Understudy/Swing |
+| Young Shrek | Leah Greenhaus | Understudy/Swing |
+| Young Shrek | Rachel Resheff | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Blind Mouse; Shoemaker's Elf; Teen Fiona | Kirsten Wyatt | Replacement Performer |
+| Bluebird; Fairy Godmother | Colleen Hawks | Replacement Performer |
+| Dragon Puppeteer; Pinocchio; The Magic Mirror | John Tartaglia | Replacement Performer |
+| Dragonette; Mama Bear | Maia Nkenge Wilson | Replacement Performer |
+| Dwarf; Young Fiona; Young Shrek | Maya Goldman | Replacement Performer |
+| Ensemble; Shrek | Brian Gonzales | Replacement Performer |
+| Gnome; Pied Piper; Skeleton; Lord Farquaad | Greg Reuter | Replacement Performer |
+| Gnome; Pied Piper; Skeleton; Swing | Keven Quillon | Replacement Performer |
+| Lord Farquaad | David FM Vaughn | Replacement Performer |
+| Lord Farquaad | Ben Crawford | Replacement Performer |
+| Papa Ogre; Straw; Shrek | Jacob Ming Trent | Replacement Performer |
+| Papa Ogre; Straw; Shrek; Shrek | Eric Petersen | Replacement Performer |
+| Pinocchio | Justin Greer | Replacement Performer |
+| Skeleton; White Rabbit | Frankie Paparone | Replacement Performer |
+| Skeleton; White Rabbit; Pinocchio | Noah Rivera | Replacement Performer |
+| Swing | Ryan Worsing | Replacement Performer |
+| Teen Fiona | Sarah Jane Everman | Replacement Performer |
+| Teen Fiona | Tessa Albertson | Replacement Performer |
+| Young Fiona | Rozi Baker | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jason DeBord |
+| Associate Orchestrator | John Clancy |
+| Conductor | Eric Stern, Tim Weil |
+| Dance Music Arrangements | Matthew Sklar |
+| Incidental Music Arrangements | Tim Weil |
+| Musical Director | Tim Weil |
+| Orchestrator | Danny Troob |
+| Vocal Arrangements | Jeanine Tesori, Tim Weil |
 | associate conductor | Jason DeBord |
 | associate orchestrator | John Clancy |
 | composer | Jeanine Tesori |
@@ -872,6 +1363,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Stephen Sposito |
+| Associate Choreographer | Sloan Just |
+| Associate Director | Peter Lawrence |
+| Choreographer | Josh Prince |
+| Director | Jason Moore |
+| Director of Marketing | Clint Bond Jr. |
 | choreographer | Josh Prince |
 | director | Jason Moore |
 
@@ -879,6 +1376,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Jessica Wegener Shay, Sarah Laux |
+| Assistant Lighting Designer | Anthony Pearson |
+| Assistant Scenic Designer | Derek Stenborg, Zhanna Gurvich |
+| Associate Costume Designer | Jack Galloway |
+| Associate Hair/Wig Designer | Susan Corrado |
+| Associate Lighting Designer | Philip S Rosenberg |
+| Associate Make-up Designer | Angela Johnson |
+| Associate Prosthetics Designer | Dave Presto |
+| Associate Scenic Designer | Paul Weimer |
+| Associate Sound Designer | Keith Caggiano |
+| Costume Design | Tim Hatley |
+| Hair and Wig Design | David Brian Brown |
+| Lighting Design | Hugh Vanstone |
+| Make-Up Design | Naomi Donne |
+| Prosthetic Makeup Design | Michael Marino |
+| Scenic Design | Tim Hatley |
+| Sound Design | Peter Hylenski |
+| U.S. Associate Costume Designer | Brian J Bustos, Tracy Christensen |
 | costume designer | Tim Hatley |
 | lighting designer | Hugh Vanstone |
 
@@ -886,20 +1401,109 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Scott Armstrong |
+| Associate Company Manager | Doug Gaeta |
+| Casting | The TRC Company |
+| Company Manager | Roeya Banuazizi |
+| General Manager | James Triner, Stuart Thompson Productions |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Christine Olver, Heath Schwartz, Matt Polk |
+| Producer | Bill Damaschke, DreamWorks, Neal Street Productions |
 | producer | DreamWorks Theatricals |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Chad Lewis, Stacey Zaloga |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Beverly Jenkins, Peter Lawrence |
+| Stage Manager | Rachel Wolff |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Acoustic Bass | Bill Ellison |
+| Cello | Anja Wood, Jeanne LeBlanc |
+| Drums | Warren Odze |
+| Electric Bass | Luico Hopper |
+| Flutes | Anders Bostrom |
+| French Horn | Adam Krauthamer |
+| Guitar | Bobby Baxmeyer, Kenny Brescia |
+| Keyboards | Jason DeBord, John Deley |
+| Percussion | Shane Shanahan |
+| Reeds | Charles Pillow, Jack Bashkow, Ronald Jannelli |
+| Rehearsal Percussion | Warren Odze |
+| Trombone | Bruce Eidem, Michael Christianson, Morris Kainuma |
+| Trumpet | Bud Burridge, Tony Kadleck |
+| Violin | Entcho Todorov, Jonathan Dinklage, Sean Carney |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Baby Bear | Lisa Ho |
+| Barker | Dennis Stowe |
+| Based on the Motion Picture by | DreamWorks |
+| Based on the book <i>Shrek!</i> | William Steig |
+| Big Bad Wolf | Chris Hoch |
+| Bishop | Bobby Daye |
+| Blind Mouse | Jennifer Cody, Lisa Ho, Sarah Jane Everman |
+| Bluebird | Danette Holden |
+| Book | David Lindsay Abaire |
+| Bricks | Ryan Duncan |
+| Captain of the Guard | Chris Hoch |
+| Concert Master | Antoine Silverman |
+| Dance Captain | Justin Greer |
+| Dialect Coach | Stephen Gabis |
+| Donkey | Daniel Breaker |
+| Dragon Puppeteer | John Tartaglia |
+| Dragon and Travel Song puppets | Rick Lazzarini |
+| Dragonette | Aymee Garcia |
+| Dwarf | Adam Riegler |
+| Electronic Music Design | Andrew Barrett |
+| Ensemble | Cameron Adams, Marty Lawson |
+| Fairy Godmother | Danette Holden |
+| Gingy | Haven Burton |
+| Gnome | Greg Reuter |
+| Humpty Dumpty | Rachel Stern |
+| Illusions Consultant | Marshall Magoon |
+| King Harold | Chris Hoch |
+| Lord Farquaad | Christopher Sieber |
+| Lyrics | David Lindsay Abaire |
+| Magic Mirror | John Tartaglia |
+| Magic Mirror Assistant | Danette Holden, Jennifer Simard |
+| Mama Bear | Aymee Garcia |
+| Mama Ogre | Rachel Stern |
+| Music | Jeanine Tesori |
+| Music Copying | Kaye Houston Music |
+| Musical Coordinator | Michael Keller |
+| Musician | Ben Crawford, Robb Sapp |
+| Papa Bear | Dennis Stowe |
+| Papa Ogre | Jacob Ming Trent |
+| Peter Pan | Denny Paschall |
+| Photographer | Joan Marcus |
+| Pied Piper | Greg Reuter |
+| Pinocchio | John Tartaglia |
+| Princess Fiona | Sutton Foster |
+| Puppet Captain | John Tartaglia |
+| Puppet Design | Tim Hatley |
+| Queen Lillian | Jennifer Simard |
+| Rehearsal Pianist | Jodie Moore, John Deley, Matthew Antonio Perri |
+| Shoemaker's Elf | Jennifer Cody |
+| Shrek | Brian d'Arcy James |
+| Skeleton | Greg Reuter, Noah Rivera |
+| Sticks | Bobby Daye |
+| Straw | Jacob Ming Trent |
+| Sugar Plum Fairy | Haven Burton |
+| Teen Fiona | Marissa O'Donnell |
+| Thelonius | Dennis Stowe |
+| Ugly Duckling | Sarah Jane Everman |
+| White Rabbit | Noah Rivera |
+| Wicked Witch | Jennifer Simard |
+| Young Fiona | Leah Greenhaus, Rachel Resheff |
+| Young Shrek | Adam Riegler |
 | source material (based on book) | William Steig |
 
 ## Box Office
@@ -945,16 +1549,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
-
-Flags: `non-new-york-venue`, `no-understudies`
 
 ## Sources
 

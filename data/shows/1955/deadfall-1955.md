@@ -122,8 +122,16 @@ people:
       role: "director"
       name: "Michael Gordon"
       person_id: "78712"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Gordon"
+      person_id: "78712"
     - department: "design"
       role: "lighting designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -133,10 +141,19 @@ people:
     - role: "producer"
       name: "Martin Goodman"
       person_id: "75260"
+    - role: "Producer"
+      name: "Martin Goodman"
+      person_id: "75260"
   crew:
     - role: "stage manager"
       name: "Peggy Phillips"
       person_id: "88661"
+    - role: "Stage Manager"
+      name: "Howard Adelman"
+      person_id: "47346"
+    - role: "Stage Manager"
+      name: "John Crawford"
+      person_id: "57183"
   orchestra: []
   replacements: []
 box_office:
@@ -220,6 +237,7 @@ A fallen tree, such as a nurse log
 | --- | --- |
 | Opened | 1955-10-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-11-12 |
 | Performances | 20 |
 | Intermissions | 0 |
@@ -254,6 +272,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -262,18 +284,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Gordon |
 | director | Michael Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ralph Alswang |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Leonard Field |
+| Press Representative | Peggy Phillips, Richard Maney |
+| Producer | Martin Goodman |
 | company manager | Leonard Field |
 | press representative | Richard Maney |
 | producer | Martin Goodman |
@@ -283,6 +310,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Howard Adelman, John Crawford |
 | stage manager | Peggy Phillips |
 
 ## Orchestra
@@ -293,6 +321,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | Julius M Gordon |
+| Production Design | Ralph Alswang |
+| Writer | Leonard Lee |
 | playwright | Leonard Lee |
 
 ## Box Office

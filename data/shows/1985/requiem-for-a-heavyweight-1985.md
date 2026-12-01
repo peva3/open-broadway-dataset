@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-02-28"
   opening: "1985-03-07"
   closing: "1985-03-09"
 counts:
-  previews: null
+  previews: 8
   performances: 3
   intermissions: 0
 runtime_minutes: null
@@ -163,12 +163,92 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Policeman; The Kid"
+      performer: "Kevin Carrigan"
+      person_id: "63609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Daniel Keyes"
+      person_id: "20968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Packy the Counterman; Photographer"
+      performer: "John C McGinley"
+      person_id: "57036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fighter"
+      performer: "Ellis E Williams"
+      person_id: "30097"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Charlie"
+      performer: "John Capodice"
+      person_id: "57072"
+      covers: null
+      start: null
+      end: null
+    - character: "Harlan \"Mountain\" McClintock"
+      performer: "Lanny Flaherty"
+      person_id: "64602"
+      covers: null
+      start: null
+      end: null
+    - character: "Golda; Grace Miller"
+      performer: "Kit Flanagan"
+      person_id: "63957"
+      covers: null
+      start: null
+      end: null
+    - character: "Morrell; The Kid"
+      performer: "John C McGinley"
+      person_id: "57036"
+      covers: null
+      start: null
+      end: null
+    - character: "Maish Resnick"
+      performer: "John C Moskoff"
+      person_id: "57040"
+      covers: null
+      start: null
+      end: null
+    - character: "Doctor; Fighter; Packy the Counterman; Photographer"
+      performer: "Steven J Parris"
+      person_id: "101662"
+      covers: null
+      start: null
+      end: null
+    - character: "Leo \"The Lion Hearted\" Loomis; Max Greeny; Perelli"
+      performer: "Herbert Rubens"
+      person_id: "46708"
+      covers: null
+      start: null
+      end: null
+    - character: "Army Hakes"
+      performer: "Ellis E Williams"
+      person_id: "30097"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Tom Fay"
+      person_id: "105383"
+    - department: "music"
+      role: "Incidental Music"
       name: "Tom Fay"
       person_id: "105383"
     - department: "direction"
@@ -179,6 +259,14 @@ people:
       role: "fight director"
       name: "B H Barry"
       person_id: "7920"
+    - department: "direction"
+      role: "Director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "direction"
+      role: "Fight Director"
+      name: "BH Barry"
+      person_id: "7994"
     - department: "design"
       role: "costume designer"
       name: "Bill Walker"
@@ -199,6 +287,26 @@ people:
       role: "lighting designer"
       name: "Ron Wallace"
       person_id: "95705"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ron Wallace"
+      person_id: "95705"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Mr. Lithgow's Make-Up Prosthesis"
+      name: "Tom Burdman"
+      person_id: "pbp-tomburdman"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -212,11 +320,32 @@ people:
     - role: "producer"
       name: "Ken Butler"
       person_id: "63144"
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
+    - role: "Producer"
+      name: "Ken Butler"
+      person_id: "63144"
+    - role: "Producer"
+      name: "Walter Barnett"
+      person_id: "pbp-walterbarnett"
+    - role: "Producer"
+      name: "Ivan Bloch"
+      person_id: "pbp-ivanbloch"
+    - role: "Associate Producer"
+      name: "Jay M Coggan"
+      person_id: "53313"
   crew:
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
     - role: "stage manager"
+      name: "Tracy B Cohen"
+      person_id: "106061"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
       name: "Tracy B Cohen"
       person_id: "106061"
   orchestra: []
@@ -265,11 +394,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -306,7 +432,8 @@ The teleplay won a Peabody Award, the first given to an individual script in tel
 | Field | Value |
 | --- | --- |
 | Opened | 1985-03-07 |
-| Previewed from | — |
+| Previewed from | 1985-02-28 |
+| Previews | 8 |
 | Closed | 1985-03-09 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -325,8 +452,10 @@ No pre-Broadway engagement recorded.
 | Army Hakes | David Proval |
 | Charlie | John C Moskoff |
 | Doctor | Daniel F Keyes |
+| Doctor | Daniel Keyes |
 | Fan | Kit Flanagan |
 | Fighter | "Skeeter" Ellis Williams |
+| Fighter | Ellis E Williams |
 | Fighter | Herbert Rubens |
 | Fighter | John Capodice |
 | Golda | Joyce Ebert |
@@ -338,26 +467,44 @@ No pre-Broadway engagement recorded.
 | Max Greeny | Dominic Chianese |
 | Morrell | Mike Starr |
 | Packy the Counterman | John C McGinley |
+| Packy the Counterman; Photographer | John C McGinley |
 | Perelli | Cosmo F Allegretti |
 | Photographer | Steven J Parris |
+| Policeman; The Kid | Kevin Carrigan |
 | The Kid | Kevin Carrigan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Army Hakes | Ellis E Williams | Understudy/Swing |
+| Charlie | John Capodice | Understudy/Swing |
+| Doctor; Fighter; Packy the Counterman; Photographer | Steven J Parris | Understudy/Swing |
+| Golda; Grace Miller | Kit Flanagan | Understudy/Swing |
+| Harlan "Mountain" McClintock | Lanny Flaherty | Understudy/Swing |
+| Leo "The Lion Hearted" Loomis; Max Greeny; Perelli | Herbert Rubens | Understudy/Swing |
+| Maish Resnick | John C Moskoff | Understudy/Swing |
+| Morrell; The Kid | John C McGinley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Tom Fay |
 | composer (incidental music) | Tom Fay |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Arvin Brown |
+| Fight Director | BH Barry |
 | director | Arvin Brown |
 | fight director | B H Barry |
 
@@ -365,6 +512,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bill Walker |
+| Lighting Design | Ron Wallace |
+| Mr. Lithgow's Make-Up Prosthesis | Tom Burdman |
+| Scenic Design | Marjorie Kellogg |
+| Wig Design | Paul Huntley |
 | costume designer | Bill Walker |
 | lighting designer | Ron Wallace |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -375,6 +527,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash / LeDonne / Fisher |
+| Associate Producer | Jay M Coggan |
+| Casting | Deborah Brown |
+| Company Manager | Rob Wallner |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Susan L Schulman |
+| Press Representative | Ted Killmer |
+| Producer | Ivan Bloch, Ken Butler, Walter Barnett, Zev Buffman |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Jay M Coggan |
 | casting | Deborah Brown |
@@ -390,6 +550,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Harker |
+| Stage Manager | Tracy B Cohen |
 | production stage manager | James Harker |
 | stage manager | Tracy B Cohen |
 
@@ -401,6 +563,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Ray Fisher |
+| Produced in Association with | Jujamcyn Theaters |
+| Production Supervisor | Jeremiah J Harris |
+| Special Effects | Brent Evans |
+| Writer | Rod Serling |
 | playwright | Rod Serling |
 | production photographer | Ray Fisher |
 | production supervisor | Jeremiah J Harris |
@@ -433,14 +600,12 @@ Army disapproves of Maish's plans and refuses to be a part of them. Just before 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

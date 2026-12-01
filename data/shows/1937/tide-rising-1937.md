@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-01-25"
-  closing: null
+  closing: "1937-02-01"
 counts:
   previews: null
   performances: 32
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1937-01-25"
-      end: null
+      end: "1937-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -275,6 +275,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ruth Cogswell"
+      performer: "Tamara"
+      person_id: "pbp-tamara"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Cogswell"
+      performer: "John Davenport Seymour"
+      person_id: "57231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alan Gilbert"
+      person_id: "1823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony"
+      performer: "Guy J Sampsel"
+      person_id: "42342"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -283,14 +311,28 @@ people:
       role: "director (staging)"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Sircom"
+      person_id: "7309"
     - department: "design"
       role: "scenic designer"
+      name: "Hugh Willoughby"
+      person_id: "47753"
+    - department: "design"
+      role: "Scenic Design"
       name: "Hugh Willoughby"
       person_id: "47753"
   producers:
     - role: "producer"
       name: "Richardson Myers"
       person_id: "93291"
+    - role: "Producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+    - role: "Producer"
+      name: "Richard Myers"
+      person_id: "92998"
   crew: []
   orchestra: []
   replacements: []
@@ -327,7 +369,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -349,7 +390,7 @@ sources:
 
 # Tide Rising
 
-*Original play · opened 25 January 1937 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 25 January 1937 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -357,12 +398,13 @@ sources:
 | --- | --- |
 | Opened | 1937-01-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-02-01 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -376,8 +418,10 @@ No pre-Broadway engagement recorded.
 | Chief-of-Police Olson | Scott Moore |
 | Dan | Larry Johns |
 | David Cogswell | John D Seymour |
+| David Cogswell | John Davenport Seymour |
 | Edgar Lawrence | Joaquin Souther |
 | Ensemble | Warren Young |
+| Ensemble | Alan Gilbert |
 | Ensemble | Alan Gilbert |
 | Ensemble | Dee Lowrance |
 | Ensemble | Edwin Gordon |
@@ -402,10 +446,12 @@ No pre-Broadway engagement recorded.
 | Mrs. Tanner | Elinor Hopkinson |
 | Pete | Francis Grover Cleveland |
 | Ruth Cogswell | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Ruth Cogswell | Tamara |
 | Sam | Charles Howard |
 | Spike Webb | Charles Jordan |
 | Terry | Howard Miller |
 | Tom Stevens | Cameron Prud'homme |
+| Tony | Guy J Sampsel |
 | Tony | John Guy Sampsel |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -413,6 +459,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -422,18 +472,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Sircom |
 | director (staging) | Arthur Sircom |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Hugh Willoughby |
 | scenic designer | Hugh Willoughby |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Richard Aldrich, Richard Myers |
 | producer | Richardson Myers |
 
 ## Stage Crew
@@ -446,7 +499,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | George Brewer |
 
 ## Box Office
 
@@ -466,7 +521,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

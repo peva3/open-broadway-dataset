@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1958-10-02"
       end: "1959-06-13"
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nora Melody"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,12 +115,32 @@ people:
       role: "director (staging)"
       name: "Harold Clurman"
       person_id: "43235"
+    - department: "direction"
+      role: "Staging"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Managing Director of the Helen Hayes Theatre"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
       person_id: "9169"
     - department: "design"
       role: "assistant costume designer"
+      name: "Betty Coe Armstrong"
+      person_id: "10540"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Assistant Designer"
+      name: "Richard Burns"
+      person_id: "92565"
+    - department: "design"
+      role: "Assistant Costume Design"
       name: "Betty Coe Armstrong"
       person_id: "10540"
   producers:
@@ -123,6 +150,12 @@ people:
     - role: "producer"
       name: "The Producers Theatre"
       person_id: "103880"
+    - role: "Producer"
+      name: "The Producers Theatre"
+      person_id: "103880"
+    - role: "Original Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
   crew:
     - role: "production stage manager"
       name: "Joseph Brownstone"
@@ -130,8 +163,30 @@ people:
     - role: "assistant stage manager"
       name: "Norman Kean"
       person_id: "85425"
+    - role: "Production Stage Manager"
+      name: "Joseph Brownstone"
+      person_id: "59445"
+    - role: "Assistant Stage Manager"
+      name: "Norman Kean"
+      person_id: "85425"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Dermot McNamara"
+      person_id: "23147"
+      character: "Mickey Maloy"
+    - role: "Replacement Performer"
+      name: "Gerald S O'Loughlin"
+      person_id: "39936"
+      character: "Mickey Maloy"
+    - role: "Replacement Performer"
+      name: "Cloris Leachman"
+      person_id: "19193"
+      character: "Sara Melody"
+    - role: "Replacement Performer"
+      name: "Nancy Malone"
+      person_id: "83536"
+      character: "Sara Melody"
 box_office:
   source: null
   first_week: null
@@ -221,7 +276,7 @@ sources:
 
 # A Touch of the Poet
 
-*Original play · opened 02 October 1958 at the Hayes Theatre, New York*
+*Original play · opened 02 October 1958 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -235,11 +290,12 @@ The play has been produced on Broadway four times. The original production, dire
 | --- | --- |
 | Opened | 1958-10-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-06-13 |
 | Performances | 284 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -257,6 +313,7 @@ No pre-Broadway engagement recorded.
 | Mickey Maloy | Tom Clancy |
 | Nicholas Gadsby | Luis Van Rooten |
 | Nora Melody | "i" Helen Hayes |
+| Nora Melody | Helen Hayes |
 | Paddy O'Dowd | Art Smith |
 | Patch Riley | Farrell Pelly |
 | Sara Melody | Kim Stanley |
@@ -267,6 +324,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mickey Maloy | Dermot McNamara | Replacement Performer |
+| Mickey Maloy | Gerald S O'Loughlin | Replacement Performer |
+| Sara Melody | Cloris Leachman | Replacement Performer |
+| Sara Melody | Nancy Malone | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -275,12 +341,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Managing Director of the Helen Hayes Theatre | Louis A Lotito |
+| Staging | Harold Clurman |
 | director (staging) | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Betty Coe Armstrong |
+| Assistant Designer | Richard Burns |
+| Scenic Design | Ben Edwards |
 | assistant costume designer | Betty Coe Armstrong |
 | scenic designer | Ben Edwards |
 
@@ -288,6 +359,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting | Terry Fay |
+| Company Manager | Thomas V Bodkin |
+| General Manager | Oscar E Olesen |
+| Original Producer | Robert Whitehead |
+| Press Representative | Barry Hyams, Bob Ullman, Lila Glaser King |
+| Press Secretary | Edith L. Kean |
+| Producer | The Producers Theatre |
 | advertising | Lawrence Weiner And Associates |
 | casting | Terry Fay |
 | company manager | Thomas V Bodkin |
@@ -300,6 +379,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Norman Kean |
+| Production Stage Manager | Joseph Brownstone |
 | assistant stage manager | Norman Kean |
 | production stage manager | Joseph Brownstone |
 
@@ -311,6 +392,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 
 ## Box Office

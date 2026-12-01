@@ -15,12 +15,12 @@ dates:
   closing: "2016-12-31"
 counts:
   previews: null
-  performances: 0
+  performances: 472
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "2015-12-20"
       end: "2016-12-31"
@@ -241,7 +241,184 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Judy Kuhn"
+      person_id: "60797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steven Skybell"
+      person_id: "101711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nachum"
+      performer: "Mitchell Greenberg"
+      person_id: "81192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Eric Bourne"
+      person_id: "31119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Jacob Guzman"
+      person_id: "50873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Reed Luplau"
+      person_id: "91951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Brandt Martinez"
+      person_id: "12681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Sarah Parker"
+      person_id: "pbp-sarahparker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fruma-Sarah"
+      performer: "Jessica Vosk"
+      person_id: "55208"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Hodel; Chava; Shprintze; Bielke"
+      performer: "Julie Benko"
+      person_id: "61141"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Nerghiz Sarki"
+      person_id: "pbp-nerghizsarki"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Chava"
+      performer: "Silvia Vrskova"
+      person_id: "100248"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jonathan Royse Windham"
+      person_id: "59186"
+      covers: null
+      start: null
+      end: null
+    - character: "Tevye"
+      performer: "Michael C. Bernardi"
+      person_id: "pbp-michaelcbernardi"
+      covers: null
+      start: null
+      end: null
+    - character: "Tevye; Lazar Wolf"
+      performer: "Adam Grupper"
+      person_id: "783"
+      covers: null
+      start: null
+      end: null
+    - character: "Golde; Yente"
+      performer: "Jessica Vosk"
+      person_id: "55208"
+      covers: null
+      start: null
+      end: null
+    - character: "Golde; Yente"
+      performer: "Lori Wilner"
+      person_id: "68659"
+      covers: null
+      start: null
+      end: null
+    - character: "Tzeitel; Hodel"
+      performer: "Tess Primack"
+      person_id: "103599"
+      covers: null
+      start: null
+      end: null
+    - character: "Tzeitel; Grandma Tzeitel; Fruma-Sarah"
+      performer: "Jennifer Zetlan"
+      person_id: "54635"
+      covers: null
+      start: null
+      end: null
+    - character: "Shprintze; Bielke"
+      performer: "Marla Phelan"
+      person_id: "74867"
+      covers: null
+      start: null
+      end: null
+    - character: "Motel; Mendel"
+      performer: "Matt Moisey"
+      person_id: "76613"
+      covers: null
+      start: null
+      end: null
+    - character: "Motel"
+      performer: "Jeffrey Schecter"
+      person_id: "54345"
+      covers: null
+      start: null
+      end: null
+    - character: "Perchik"
+      performer: "Eric Chambliss"
+      person_id: "pbp-ericchambliss"
+      covers: null
+      start: null
+      end: null
+    - character: "Perchik"
+      performer: "George Psomas"
+      person_id: "39264"
+      covers: null
+      start: null
+      end: null
+    - character: "Lazar Wolf"
+      performer: "Mitchell Greenberg"
+      person_id: "81192"
+      covers: null
+      start: null
+      end: null
+    - character: "Fyedka"
+      performer: "Stephen Carrasco"
+      person_id: "101219"
+      covers: null
+      start: null
+      end: null
+    - character: "Fyedka; Constable"
+      performer: "Aaron Young"
+      person_id: "510"
+      covers: null
+      start: null
+      end: null
+    - character: "Alternate Conductor"
+      performer: "Kimberly Grigsby"
+      person_id: "63848"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -257,6 +434,30 @@ people:
       role: "music director"
       name: "Ted Sperling"
       person_id: "103286"
+    - department: "music"
+      role: "Music Director"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Conductor"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "John Bell"
+      person_id: "pbp-johnbell"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Will Curry"
+      person_id: "pbp-willcurry"
+    - department: "music"
+      role: "Conductor"
+      name: "Kimberly Grigsby"
+      person_id: "63848"
+    - department: "music"
+      role: "New Orchestrations"
+      name: "Ted Sperling"
+      person_id: "103286"
     - department: "direction"
       role: "director"
       name: "Bartlett Sher"
@@ -265,6 +466,34 @@ people:
       role: "choreographer"
       name: "Hofesh Shechter"
       person_id: "47109"
+    - department: "direction"
+      role: "Director"
+      name: "Bartlett Sher"
+      person_id: "8630"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Hofesh Shechter"
+      person_id: "47109"
+    - department: "direction"
+      role: "Original Choreography & Direction"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Tyne Rafaeli"
+      person_id: "pbp-tynerafaeli"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Christopher Evans"
+      person_id: "pbp-christopherevans"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Sari Ketter"
+      person_id: "pbp-sariketter"
+    - department: "direction"
+      role: "Fight Director"
+      name: "BH Barry"
+      person_id: "7994"
     - department: "design"
       role: "costume design"
       name: "Catherine Zuber"
@@ -281,6 +510,74 @@ people:
       role: "sound design"
       name: "Scott Lehrer"
       person_id: "99012"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Make Up Designer"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Associate Hair and Wig Designer"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Wilson Chin"
+      person_id: "111878"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Libby Stadstad"
+      person_id: "pbp-libbystadstad"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Reid Thompson"
+      person_id: "pbp-reidthompson"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "G. Warren Stiles"
+      person_id: "pbp-gwarrenstiles"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Wilberth Gonzalez"
+      person_id: "pbp-wilberthgonzalez"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Brandon Baker"
+      person_id: "12644"
   producers:
     - role: "associate producer"
       name: "James Forbes Sheehan"
@@ -288,7 +585,49 @@ people:
     - role: "producer"
       name: "Orin Wolf"
       person_id: "86137"
-  crew: []
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "TenTex Partners"
+      person_id: "pbp-tentexpartners"
+    - role: "Producer"
+      name: "Healy Theatricals"
+      person_id: "pbp-healytheatricals"
+    - role: "Associate Producer"
+      name: "John Frost"
+      person_id: "pbp-johnfrost"
+    - role: "Associate Producer"
+      name: "James Forbes Sheehan"
+      person_id: "51522"
+  crew:
+    - role: "Production Manager"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Production Stage Manager"
+      name: "Bess Marie Glorioso"
+      person_id: "10148"
+    - role: "Stage Manager"
+      name: "Ana M Garcia"
+      person_id: "4466"
+    - role: "Assistant Stage Manager"
+      name: "Suzanne Apicella"
+      person_id: "pbp-suzanneapicella"
+    - role: "Assistant Stage Manager"
+      name: "Katherine Shea"
+      person_id: "62381"
+    - role: "Production Stage Manager"
+      name: "Ana M Garcia"
+      person_id: "4466"
+    - role: "Stage Manager"
+      name: "Katherine Shea"
+      person_id: "62381"
+    - role: "Assistant Stage Manager"
+      name: "Olivia Gunderson"
+      person_id: "pbp-oliviagunderson"
   orchestra:
     - instrument: "producer (president, the nederlander organization)"
       performer: "James L Nederlander"
@@ -298,7 +637,187 @@ people:
       performer: "James M Nederlander"
       person_id: "51839"
       chair: null
-  replacements: []
+    - instrument: "Viola"
+      performer: "Will Curry"
+      person_id: "pbp-willcurry"
+      chair: null
+    - instrument: "Flute/Piccolo/Alto Flute"
+      performer: "Brian Miller"
+      person_id: "12914"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Alexandra Knoll"
+      person_id: "2754"
+      chair: null
+    - instrument: "Clarinet (Klezmer soloist), Eb Clarinet/Flute"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+    - instrument: "Clarinet/Bass Clarinet"
+      performer: "Nuno Antunes"
+      person_id: "pbp-nunoantunes"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Cynde Iverson"
+      person_id: "pbp-cyndeiverson"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Zohar Schondorf"
+      person_id: "112623"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Shelagh Abate"
+      person_id: "pbp-shelaghabate"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "James de+la+Garza"
+      person_id: "52324"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Sheppard"
+      person_id: "pbp-johnsheppard"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dylan Schwab"
+      person_id: "26006"
+      chair: null
+    - instrument: "Trombone/Euphonium"
+      performer: "Andrea Rodriguez"
+      person_id: "pbp-andrearodriguez"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Kory Grossman"
+      person_id: "64106"
+      chair: null
+    - instrument: "Guitar/Mandolin"
+      performer: "James Hershman"
+      person_id: "pbp-jameshershman"
+      chair: null
+    - instrument: "Accordion"
+      performer: "Joshua Camp"
+      person_id: "pbp-joshuacamp"
+      chair: null
+    - instrument: "Concertmaster/Soloist"
+      performer: "Kelly Hall-Tompkins"
+      person_id: "pbp-kellyhalltompkins"
+      chair: null
+    - instrument: "Violin"
+      performer: "Bryan Hernandez-Luch"
+      person_id: "pbp-bryanhernandezluch"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katherine Livolsi-Landau"
+      person_id: "pbp-katherinelivolsilandau"
+      chair: null
+    - instrument: "Violin"
+      performer: "Maxim Moston"
+      person_id: "77453"
+      chair: null
+    - instrument: "Cello"
+      performer: "Mairi Dorman Phaneuf"
+      person_id: "71707"
+      chair: null
+    - instrument: "Bass"
+      performer: "Michael Blanco"
+      person_id: "78472"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Rick Bassett"
+      person_id: "93309"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Reed Robins"
+      person_id: "pbp-reedrobins"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jennifer Zetlan"
+      person_id: "54635"
+      character: "Chava"
+    - role: "Replacement Performer"
+      name: "Stephen Carrasco"
+      person_id: "101219"
+      character: "Constable"
+    - role: "Replacement Performer"
+      name: "Dee Roscioli"
+      person_id: "22775"
+      character: "Fruma-Sarah"
+    - role: "Replacement Performer"
+      name: "Tess Primack"
+      person_id: "103599"
+      character: "Grandma Tzeitel; Fruma Sarah"
+    - role: "Replacement Performer"
+      name: "Jill Abramovitz"
+      person_id: "55361"
+      character: "Grandma Tzeitel; Golde; Yente"
+    - role: "Replacement Performer"
+      name: "Aaron Young"
+      person_id: "510"
+      character: "Mendel"
+    - role: "Replacement Performer"
+      name: "Brandt Martinez"
+      person_id: "12681"
+      character: "Nachum; Sasha; Yussel"
+    - role: "Replacement Performer"
+      name: "Matt Moisey"
+      person_id: "76613"
+      character: "Nachum; Yussel; Mordcha; Avram"
+    - role: "Replacement Performer"
+      name: "George Psomas"
+      person_id: "39264"
+      character: "Rabbi"
+    - role: "Replacement Performer"
+      name: "Michael C. Bernardi"
+      person_id: "pbp-michaelcbernardi"
+      character: "Rabbi"
+    - role: "Replacement Performer"
+      name: "Jessica Vosk"
+      person_id: "55208"
+      character: "Rivka; Shaindel"
+    - role: "Replacement Performer"
+      name: "Eric Chambliss"
+      person_id: "pbp-ericchambliss"
+      character: "Sasha; Mordcha; Avram; Sasha"
+    - role: "Replacement Performer"
+      name: "Julie Benko"
+      person_id: "61141"
+      character: "Shaindel; Rivka"
+    - role: "Replacement Performer"
+      name: "Stephanie Lynne Mason"
+      person_id: "pbp-stephanielynnemason"
+      character: "Shaindel; Swing; Bielke; Chava; Fruma Sarah; Hodel; Rivka; Shaindel; Shprintze; Tzeitel; Chava; Fruma-Sarah; Grandma Tzeitel; Tzeitel"
+    - role: "Replacement Performer"
+      name: "Kacie Boblitt"
+      person_id: "pbp-kacieboblitt"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Zach McNally"
+      person_id: "pbp-zachmcnally"
+      character: "Swing; Nachum; Sasha; Yussel"
+    - role: "Replacement Performer"
+      name: "Reed Luplau"
+      person_id: "91951"
+      character: "The Fiddler"
+    - role: "Replacement Performer"
+      name: "Austin Goodwin"
+      person_id: "pbp-austingoodwin"
+      character: "The Fiddler"
+    - role: "Replacement Performer"
+      name: "JC Schuster"
+      person_id: "50023"
+      character: "Villager"
+    - role: "Replacement Performer"
+      name: "Andrew Wojtal"
+      person_id: "pbp-andrewwojtal"
+      character: "Villager"
+    - role: "Replacement Performer"
+      name: "Ben Cherry"
+      person_id: "9157"
+      character: "Villager; Swing; Lazar Wolf; Avram; Mendel; Mordcha; Motel; Nachum; Yussel"
+    - role: "Replacement Performer"
+      name: "Robbie Nicholson"
+      person_id: "93646"
+      character: "Villager; The Fiddler"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-11-22"
@@ -667,11 +1186,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -697,7 +1214,7 @@ sources:
 
 # Fiddler on the Roof
 
-*Revival musical · opened 20 December 2015 at the Broadway Theatre (Broadway), New York*
+*Revival musical · opened 20 December 2015 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -710,11 +1227,12 @@ The original Broadway production of the show, which opened in 1964, was the firs
 | --- | --- |
 | Opened | 2015-12-20 |
 | Previewed from | 2015-11-20 |
+| Previews | unknown |
 | Closed | 2016-12-31 |
-| Performances | unknown |
+| Performances | 472 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -738,12 +1256,14 @@ No pre-Broadway engagement recorded.
 | Ensemble | Marla Phelan |
 | Ensemble | Reed Luplau |
 | Fruma Sarah | Jessica Vosk |
+| Fruma-Sarah | Jessica Vosk |
 | Fyedka | Nick Rehberger |
 | Golde | Jessica Hecht |
 | Hodel | Samantha Massell |
 | Lazar Wolf | Adam Dannheisser |
 | Mordcha | Michael Bernardi |
 | Motel | Adam Kantor |
+| Nachum | Mitchell Greenberg |
 | Perchik | Ben Rappaport |
 | Performer | Julie Benko |
 | Performer | Matt Moisey |
@@ -752,7 +1272,14 @@ No pre-Broadway engagement recorded.
 | Shprintze | Jenny Rose Baker |
 | Tevye | Danny Burstein |
 | Tzeitel | Alexandra Silber |
+| Unnamed role | Steven Skybell |
+| Unnamed role | Judy Kuhn |
 | Villager | Stephen Carrasco |
+| Villager | Brandt Martinez |
+| Villager | Eric Bourne |
+| Villager | Jacob Guzman |
+| Villager | Reed Luplau |
+| Villager | Sarah Parker |
 | Yente | Alix Korey |
 | Yussel | Mitch Greenberg |
 
@@ -760,12 +1287,64 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alternate Conductor | Kimberly Grigsby | Alternate Conductor |
+| Fyedka | Stephen Carrasco | Understudy/Swing |
+| Fyedka; Constable | Aaron Young | Understudy/Swing |
+| Golde; Yente | Jessica Vosk | Understudy/Swing |
+| Golde; Yente | Lori Wilner | Understudy/Swing |
+| Lazar Wolf | Mitchell Greenberg | Understudy/Swing |
+| Motel | Jeffrey Schecter | Understudy/Swing |
+| Motel; Mendel | Matt Moisey | Understudy/Swing |
+| Perchik | George Psomas | Understudy/Swing |
+| Perchik | Eric Chambliss | Understudy/Swing |
+| Shprintze; Bielke | Marla Phelan | Understudy/Swing |
+| Swing | Jonathan Royse Windham | Understudy/Swing |
+| Swing; Chava | Silvia Vrskova | Understudy/Swing |
+| Swing; Hodel; Chava; Shprintze; Bielke | Julie Benko | Understudy/Swing |
+| Tevye | Michael C. Bernardi | Understudy/Swing |
+| Tevye; Lazar Wolf | Adam Grupper | Understudy/Swing |
+| Tzeitel; Grandma Tzeitel; Fruma-Sarah | Jennifer Zetlan | Understudy/Swing |
+| Tzeitel; Hodel | Tess Primack | Understudy/Swing |
+| Understudy/Swing | Nerghiz Sarki | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chava | Jennifer Zetlan | Replacement Performer |
+| Constable | Stephen Carrasco | Replacement Performer |
+| Fruma-Sarah | Dee Roscioli | Replacement Performer |
+| Grandma Tzeitel; Fruma Sarah | Tess Primack | Replacement Performer |
+| Grandma Tzeitel; Golde; Yente | Jill Abramovitz | Replacement Performer |
+| Mendel | Aaron Young | Replacement Performer |
+| Nachum; Sasha; Yussel | Brandt Martinez | Replacement Performer |
+| Nachum; Yussel; Mordcha; Avram | Matt Moisey | Replacement Performer |
+| Rabbi | George Psomas | Replacement Performer |
+| Rabbi | Michael C. Bernardi | Replacement Performer |
+| Rivka; Shaindel | Jessica Vosk | Replacement Performer |
+| Sasha; Mordcha; Avram; Sasha | Eric Chambliss | Replacement Performer |
+| Shaindel; Rivka | Julie Benko | Replacement Performer |
+| Shaindel; Swing; Bielke; Chava; Fruma Sarah; Hodel; Rivka; Shaindel; Shprintze; Tzeitel; Chava; Fruma-Sarah; Grandma Tzeitel; Tzeitel | Stephanie Lynne Mason | Replacement Performer |
+| Swing | Kacie Boblitt | Replacement Performer |
+| Swing; Nachum; Sasha; Yussel | Zach McNally | Replacement Performer |
+| The Fiddler | Reed Luplau | Replacement Performer |
+| The Fiddler | Austin Goodwin | Replacement Performer |
+| Villager | JC Schuster | Replacement Performer |
+| Villager | Andrew Wojtal | Replacement Performer |
+| Villager; Swing; Lazar Wolf; Avram; Mendel; Mordcha; Motel; Nachum; Yussel | Ben Cherry | Replacement Performer |
+| Villager; The Fiddler | Robbie Nicholson | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Will Curry |
+| Associate Conductor | John Bell |
+| Conductor | Kimberly Grigsby, Ted Sperling |
+| Music Director | Ted Sperling |
+| New Orchestrations | Ted Sperling |
 | composer | Jerry Bock |
 | lyricist | Sheldon Harnick |
 | music director | Ted Sperling |
@@ -774,6 +1353,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Sari Ketter |
+| Associate Choreographer | Christopher Evans |
+| Associate Director | Tyne Rafaeli |
+| Choreographer | Hofesh Shechter |
+| Director | Bartlett Sher |
+| Fight Director | BH Barry |
+| Original Choreography & Direction | Jerome Robbins |
 | choreographer | Hofesh Shechter |
 | director | Bartlett Sher |
 
@@ -781,6 +1367,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Wilberth Gonzalez |
+| Assistant Lighting Designer | Brandon Baker |
+| Assistant Scenic Designer | G. Warren Stiles, Libby Stadstad, Reid Thompson, Todd Potter, Wilson Chin |
+| Associate Costume Designer | Ryan Park |
+| Associate Hair and Wig Designer | Tommy Kurzman |
+| Associate Lighting Designer | Caroline Chao |
+| Associate Scenic Designer | Mikiko Suzuki MacAdams |
+| Associate Sound Designer | Alex Neumann |
+| Costume Design | Catherine Zuber |
+| Lighting Design | Donald Holder |
+| Make Up Designer | Tommy Kurzman |
+| Scenic Design | Michael Yeargan |
+| Sound Design | Scott Lehrer |
 | costume design | Catherine Zuber |
 | lighting design | Donald Holder |
 | scenic design | Michael Yeargan |
@@ -790,6 +1389,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | AKA |
+| Assistant Company Manager | Kendall Booher, Kimberly Shaw |
+| Associate Producer | James Forbes Sheehan, John Frost |
+| Casting | Abbie Brady-Dalton |
+| Company Manager | Alexandra Agosta, Bruce Klinger |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Alana Karpoff, Bill Coyle, Dan Fortune, Hayley Hall, Irene Gandy, Rachael Singer, Thomas Raynor |
+| Producer | Healy Theatricals, Jeffrey Richards, Jerry Frankel, TenTex Partners |
 | associate producer | James Forbes Sheehan |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
@@ -797,12 +1405,34 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Katherine Shea, Olivia Gunderson, Suzanne Apicella |
+| Production Manager | Hudson Theatrical Associates |
+| Production Stage Manager | Ana M Garcia, Bess Marie Glorioso |
+| Stage Manager | Ana M Garcia, Katherine Shea |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Accordion | Joshua Camp |
+| Bass | Michael Blanco |
+| Bassoon | Cynde Iverson |
+| Cello | Mairi Dorman Phaneuf |
+| Clarinet (Klezmer soloist), Eb Clarinet/Flute | Andrew Sterman |
+| Clarinet/Bass Clarinet | Nuno Antunes |
+| Concertmaster/Soloist | Kelly Hall-Tompkins |
+| Drums/Percussion | Kory Grossman |
+| Flute/Piccolo/Alto Flute | Brian Miller |
+| French Horn | Shelagh Abate, Zohar Schondorf |
+| Guitar/Mandolin | James Hershman |
+| Keyboard Programmer | Reed Robins, Rick Bassett |
+| Oboe/English Horn | Alexandra Knoll |
+| Trombone/Euphonium | Andrea Rodriguez |
+| Trumpet | Dylan Schwab, James de+la+Garza, John Sheppard |
+| Viola | Will Curry |
+| Violin | Bryan Hernandez-Luch, Katherine Livolsi-Landau, Maxim Moston |
 | producer (chairman, the nederlander organization) | James M Nederlander |
 | producer (president, the nederlander organization) | James L Nederlander |
 
@@ -810,6 +1440,20 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Jacob Guzman |
+| Based on the stories by | Sholom Aleichem |
+| Book | Joseph Stein |
+| Dance Arrangements | Oran Eldor |
+| Dance Captain | Marla Phelan |
+| Dialect Consultant | Kate Wilson |
+| Fight Captain | Stephen Carrasco |
+| Lyrics | Sheldon Harnick |
+| Music | Jerry Bock |
+| Music Coordinator | David Lai |
+| Music Preparation Services | Emily Grishman |
+| Production Photographer | Joan Marcus |
+| Synthesizer | John Bell |
+| Vocal Coach | Liz Caplan |
 | book | Joseph Stein |
 | bookwriter | Joseph Stein |
 | lyrics | Sheldon Harnick |
@@ -859,12 +1503,9 @@ In bed with Golde, Tevye pretends to be waking from a nightmare. Golde offers to
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

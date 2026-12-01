@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-11-25"
   opening: "1986-12-04"
   closing: "1988-09-25"
 counts:
-  previews: null
+  previews: 12
   performances: 756
   intermissions: 0
 runtime_minutes: null
@@ -114,7 +114,102 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Joan Rivers"
+      person_id: "56011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Franz"
+      person_id: "29570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adam Philipson"
+      person_id: "pbp-adamphilipson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kurt Deutsch"
+      person_id: "pbp-kurtdeutsch"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Evan Handler"
+      person_id: "32707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Birkenhead"
+      person_id: "89029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark Nelson"
+      person_id: "74748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carol Locatell"
+      person_id: "14767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Karen Ludwig"
+      person_id: "61808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alan Manson"
+      person_id: "1875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dick Latessa"
+      person_id: "23494"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Eugene; Stanley"
+      performer: "Peter Birkenhead"
+      person_id: "89029"
+      covers: null
+      start: null
+      end: null
+    - character: "Blanche; Kate"
+      performer: "Carol Locatell"
+      person_id: "14767"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben; Jack"
+      performer: "Alan Manson"
+      person_id: "1875"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -124,6 +219,10 @@ people:
       person_id: "11216"
     - department: "direction"
       role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "direction"
+      role: "Director"
       name: "Gene Saks"
       person_id: "38031"
     - department: "design"
@@ -146,8 +245,31 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
@@ -157,8 +279,25 @@ people:
     - role: "production stage manager"
       name: "Peter Lawrence"
       person_id: "89290"
+    - role: "Production Stage Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Stage Manager"
+      name: "Henry Velez"
+      person_id: "46426"
+    - role: "Assistant Stage Manager"
+      name: "Steven Shaw"
+      person_id: "101708"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Kurt Deutsch"
+      person_id: "pbp-kurtdeutsch"
+      character: "Eugene"
+    - role: "Replacement Performer"
+      name: "Jim Bracchitta"
+      person_id: "55445"
+      character: "Understudy"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1987-05-03"
@@ -542,11 +681,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -583,7 +719,8 @@ Broadway Bound is a semi-autobiographical play by Neil Simon. It is the last cha
 | Field | Value |
 | --- | --- |
 | Opened | 1986-12-04 |
-| Previewed from | — |
+| Previewed from | 1986-11-25 |
+| Previews | 12 |
 | Closed | 1988-09-25 |
 | Performances | 756 |
 | Intermissions | 0 |
@@ -611,12 +748,34 @@ No pre-Broadway engagement recorded.
 | Mrs. Pitkin | Marilyn Cooper |
 | Stanley | Jason Alexander |
 | Stanley | Peter Birkenhead |
+| Unnamed role | Carol Locatell |
+| Unnamed role | Alan Manson |
+| Unnamed role | Dick Latessa |
+| Unnamed role | Elizabeth Franz |
+| Unnamed role | Evan Handler |
+| Unnamed role | Joan Rivers |
+| Unnamed role | Karen Ludwig |
+| Unnamed role | Mark Nelson |
+| Unnamed role | Peter Birkenhead |
+| Unnamed role | Adam Philipson |
+| Unnamed role | Kurt Deutsch |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben; Jack | Alan Manson | Understudy/Swing |
+| Blanche; Kate | Carol Locatell | Understudy/Swing |
+| Eugene; Stanley | Peter Birkenhead | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Eugene | Kurt Deutsch | Replacement Performer |
+| Understudy | Jim Bracchitta | Replacement Performer |
 
 ## Music
 
@@ -626,6 +785,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gene Saks |
 | assistant director | Bill Molloy |
 | director | Gene Saks |
 
@@ -633,6 +793,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph G Aulisi |
+| Hair Design | J Roy Helland |
+| Lighting Design | Tharon Musser |
+| Scenic Design | David Mitchell |
+| Sound Design | Thomas Morse |
 | costume designer | Joseph G Aulisi |
 | hair designer | J Roy Helland |
 | lighting designer | Tharon Musser |
@@ -643,6 +808,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Simon &amp; Kumin Casting, Inc. |
+| Company Manager | Leslie Butler |
+| General Press Representative | Bill Evans |
+| Producer | Emanuel Azenberg |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Leslie Butler |
@@ -653,6 +823,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Steven Shaw |
+| Production Stage Manager | Peter Lawrence |
+| Stage Manager | Henry Velez |
 | production stage manager | Peter Lawrence |
 | stage manager | Henry Velez |
 
@@ -664,6 +837,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope and Associates |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Neil Simon |
 | consultant | Jose Véga |
 | playwright | Neil Simon |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -701,15 +877,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

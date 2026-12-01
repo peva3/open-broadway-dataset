@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1941-04-21"
       end: "1941-08-02"
@@ -101,11 +101,22 @@ people:
       role: "director"
       name: "William Saroyan"
       person_id: "111452"
+    - department: "direction"
+      role: "Director"
+      name: "William Saroyan"
+      person_id: "111452"
     - department: "design"
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+  producers:
+    - role: "Producer"
+      name: "William Saroyan"
+      person_id: "111452"
   crew: []
   orchestra: []
   replacements: []
@@ -167,7 +178,7 @@ sources:
 
 # The Beautiful People
 
-*Original play · opened 21 April 1941 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 21 April 1941 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -179,11 +190,12 @@ The Beautiful People is a play by William Saroyan. It is set in San Francisco, C
 | --- | --- |
 | Opened | 1941-04-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-08-02 |
 | Performances | 120 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -210,6 +222,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,17 +234,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Saroyan |
 | director | William Saroyan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Samuel Leve |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | William Saroyan |
 
 ## Stage Crew
 
@@ -242,6 +262,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Saroyan |
 | playwright | William Saroyan |
 
 ## Box Office

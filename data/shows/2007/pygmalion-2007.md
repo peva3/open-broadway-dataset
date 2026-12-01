@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-09-21"
   opening: "2007-10-18"
   closing: "2007-12-16"
 counts:
-  previews: null
+  previews: 31
   performances: 69
   intermissions: 0
 runtime_minutes: null
@@ -150,7 +150,64 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Liza Doolittle"
+      performer: "Claire Danes"
+      person_id: "18341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bystander; Taxi Driver"
+      performer: "Doug Stender"
+      person_id: "25612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parlor Maid"
+      performer: "Karen Walsh"
+      person_id: "61852"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Clara Eynsford Hill; Liza Doolittle"
+      performer: "Karen Walsh"
+      person_id: "61852"
+      covers: null
+      start: null
+      end: null
+    - character: "Colonel Pickering; Henry Higgins"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Eynsford Hill; Mrs. Pearce; Parlor Maid"
+      performer: "Robin Moseley"
+      person_id: "95163"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Higgins"
+      performer: "Sandra Shipley"
+      person_id: "98513"
+      covers: null
+      start: null
+      end: null
+    - character: "Bystander; Freddy Eynsford Hill; Sarcastic Bystander; Taxi Driver"
+      performer: "Jonathan Fielding"
+      person_id: "59129"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfred Doolittle"
+      performer: "Doug Stender"
+      person_id: "25612"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -186,6 +243,50 @@ people:
       role: "roundabout artistic director"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "David Grindley"
+      person_id: "21797"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Lori Wolter Hudson"
+      person_id: "pbp-loriwolterhudson"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "associate scenic designer"
       name: "Chad Owens"
@@ -218,12 +319,57 @@ people:
       role: "hair and wig designer"
       name: "Richard Orton"
       person_id: "93027"
-  producers: []
+    - department: "design"
+      role: "Costume Design"
+      name: "Jonathan Fensom"
+      person_id: "59128"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jason Taylor"
+      person_id: "53201"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gregory Clarke"
+      person_id: "41954"
+    - department: "design"
+      role: "Hair Design"
+      name: "Richard Orton"
+      person_id: "93027"
+    - department: "design"
+      role: "Wig Design"
+      name: "Richard Orton"
+      person_id: "93027"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Chad Owens"
+      person_id: "15775"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David S Baker"
+      person_id: "22233"
+  producers:
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "stage manager"
+      name: "David Sugarman"
+      person_id: "22327"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
       name: "David Sugarman"
       person_id: "22327"
   orchestra: []
@@ -321,11 +467,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -362,7 +505,8 @@ Pygmalion became Shaw's most popular play, enduring in popular culture as the he
 | Field | Value |
 | --- | --- |
 | Opened | 2007-10-18 |
-| Previewed from | — |
+| Previewed from | 2007-09-21 |
+| Previews | 31 |
 | Closed | 2007-12-16 |
 | Performances | 69 |
 | Intermissions | 0 |
@@ -385,14 +529,17 @@ No pre-Broadway engagement recorded.
 | Bystander | Jennifer Armour |
 | Bystander | Jonathan Fielding |
 | Bystander | Robin Moseley |
+| Bystander; Taxi Driver | Doug Stender |
 | Clara Eynsford Hill | Kerry Bishé |
 | Colonel Pickering | Boyd Gaines |
 | Eliza Doolittle | Claire Danes |
 | Freddy Eynsford Hill | Kieran Campion |
 | Henry Higgins | Jefferson Mays |
+| Liza Doolittle | Claire Danes |
 | Mrs. Eynsford Hill | Sandra Shipley |
 | Mrs. Higgins | Helen Carey |
 | Mrs. Pearce | Brenda Wehle |
+| Parlor Maid | Karen Walsh |
 | Parlourmaid | Karen Walsh |
 | Sarcastic Bystander | Tony Carlin |
 
@@ -400,7 +547,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alfred Doolittle | Doug Stender | Understudy/Swing |
+| Bystander; Freddy Eynsford Hill; Sarcastic Bystander; Taxi Driver | Jonathan Fielding | Understudy/Swing |
+| Clara Eynsford Hill; Liza Doolittle | Karen Walsh | Understudy/Swing |
+| Colonel Pickering; Henry Higgins | Tony Carlin | Understudy/Swing |
+| Mrs. Eynsford Hill; Mrs. Pearce; Parlor Maid | Robin Moseley | Understudy/Swing |
+| Mrs. Higgins | Sandra Shipley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -410,6 +568,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Lori Wolter Hudson |
+| Director | David Grindley |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | assistant director | Lori Wolter |
 | director | David Grindley |
 | founding director | Gene Feist |
@@ -423,6 +592,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Patrick Bevilacqua |
+| Associate Lighting Design | Hilary Manners |
+| Associate Scenic Design | Chad Owens |
+| Associate Sound Design | David S Baker |
+| Costume Design | Jonathan Fensom |
+| Hair Design | Richard Orton |
+| Lighting Design | Jason Taylor |
+| Sound Design | Gregory Clarke |
+| Wig Design | Richard Orton |
 | associate costume designer | Patrick Bevilacqua |
 | associate lighting designer | Hilary Manners |
 | associate scenic designer | Chad Owens |
@@ -436,6 +614,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Nichole Jennino |
+| General Press Representative | Aperture Public Relations |
+| Marketing | TMG - The Marketing Group |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Inc. Spotco |
 | company manager | Nichole Jennino |
 | press representative | Boneau  Bryan Brown |
@@ -445,6 +629,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | David Sugarman |
 | production stage manager | Arthur Gaffin |
 | stage manager | David Sugarman |
 
@@ -456,6 +642,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Majella Hurley |
+| Events Photography | Anita Shevett, Steve Shevett |
+| Fight Coordinator | Thomas Schall |
+| Photographer | Joan Marcus |
+| Playwright | George Bernard Shaw |
+| Properties Coordinator | Kathy FabianPropstar |
+| Roundabout Technical Supervisor | Steve Beers |
+| Set Design | Jonathan Fensom |
+| Voice Coach | Kate Wilson |
 | dialect coach | Majella Hurley |
 | fight coordinator | Tom Schall |
 | playwright | George Bernard Shaw |
@@ -503,14 +698,10 @@ Alfred Doolittle, Eliza's father and a dustman, then arrives. He first appears t
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

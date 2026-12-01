@@ -13,7 +13,7 @@ dates:
   opening: "1968-09-18"
   closing: "1968-11-16"
 counts:
-  previews: null
+  previews: 13
   performances: 70
   intermissions: 0
 runtime_minutes: null
@@ -149,12 +149,110 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Richy (Part IV)"
+      performer: "Bobby Alto"
+      person_id: "12240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joan (Part IV)"
+      performer: "Candy Azzara"
+      person_id: "14140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry (Part I)"
+      performer: "Ron Carey"
+      person_id: "95603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank (Part IV)"
+      performer: "Richard Castellano"
+      person_id: "92587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan (Part III)"
+      performer: "Mariclare Costello"
+      person_id: "73303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brenda (Part I)"
+      performer: "Zohra Lampert"
+      person_id: "112624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike (Part III)"
+      performer: "Marvin Lichterman"
+      person_id: "75478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny (Part II)"
+      performer: "Gerald S O'Loughlin"
+      person_id: "39936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilma (Part II)"
+      performer: "Renée Taylor"
+      person_id: "92273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bea (Part IV)"
+      performer: "Helen Verbit"
+      person_id: "45668"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Johnny Armen"
+      person_id: "58904"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "William Lazarus"
+      person_id: "111051"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Sharon Longo"
+      person_id: "99536"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Barbara L Young"
+      person_id: "8280"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Charles Grodin"
+      person_id: "16375"
+    - department: "direction"
+      role: "Director"
       name: "Charles Grodin"
       person_id: "16375"
     - department: "design"
@@ -169,6 +267,18 @@ people:
       role: "scenic designer"
       name: "Robin Wagner"
       person_id: "95189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Domingo A Rodriguez"
+      person_id: "23864"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer (in association with)"
       name: "Gordon Crowe"
@@ -179,6 +289,12 @@ people:
     - role: "producer"
       name: "Stephanie Sills"
       person_id: "101173"
+    - role: "Producer"
+      name: "Stephanie Sills"
+      person_id: "101173"
+    - role: "Associate Producer"
+      name: "Maury Kanbar"
+      person_id: "77274"
   crew:
     - role: "stage manager"
       name: "Hal Halvorsen"
@@ -187,6 +303,15 @@ people:
       name: "Joe Calvan"
       person_id: "56263"
     - role: "assistant stage manager"
+      name: "William Lazarus"
+      person_id: "111051"
+    - role: "Production Stage Manager"
+      name: "Joe Calvan"
+      person_id: "56263"
+    - role: "Stage Manager"
+      name: "Hal Halvorsen"
+      person_id: "42897"
+    - role: "Assistant Stage Manager"
       name: "William Lazarus"
       person_id: "111051"
   orchestra: []
@@ -280,11 +405,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -323,6 +446,7 @@ Taylor and Bologna followed up with their second screenplay the following year, 
 | --- | --- |
 | Opened | 1968-09-18 |
 | Previewed from | — |
+| Previews | 13 |
 | Closed | 1968-11-16 |
 | Performances | 70 |
 | Intermissions | 0 |
@@ -339,28 +463,47 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bea | Helen Verbit |
+| Bea (Part IV) | Helen Verbit |
 | Bernice | Mary Louise Wilson |
 | Brenda | Zohra Lampert |
+| Brenda (Part I) | Zohra Lampert |
 | Cathy | Kay Michaels |
 | Frank | Richard Castellano |
+| Frank (Part IV) | Richard Castellano |
 | Hal | Dick Van Patten |
 | Jerry | Ron Carey |
+| Jerry (Part I) | Ron Carey |
 | Joan | Candy Azzara |
+| Joan (Part IV) | Candy Azzara |
 | Johnny | Gerald S O'Laughlin |
+| Johnny (Part II) | Gerald S O'Loughlin |
 | Mike | Marvin Lichterman |
+| Mike (Part III) | Marvin Lichterman |
 | Performer | William Lazarus |
 | Performer | Johnny Armen |
 | Performer | Barbara Young |
 | Performer | Sharon Longo |
 | Richy | Bobby Alto |
+| Richy (Part IV) | Bobby Alto |
 | Susan | Mariclare Costello |
+| Susan (Part III) | Mariclare Costello |
 | Wilma | Renée Taylor |
+| Wilma (Part II) | Renée Taylor |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | William Lazarus | Understudy/Swing |
+| Understudy | Johnny Armen | Understudy/Swing |
+| Understudy | Barbara L Young | Understudy/Swing |
+| Understudy | Sharon Longo | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -370,12 +513,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Grodin |
 | director | Charles Grodin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Domingo A Rodriguez |
+| Lighting Design | John Gleason |
+| Scenic Design | Robin Wagner |
 | costume designer | Domingo Rodriguez |
 | lighting designer | John Gleason |
 | scenic designer | Robin Wagner |
@@ -384,6 +531,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Associate Producer | Maury Kanbar |
+| Company Manager | G Warren McClane |
+| Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
+| Producer | Stephanie Sills |
 | advertising | Ingram Ash |
 | associate producer | Maury Kanbar |
 | company manager | G Warren McClane |
@@ -395,6 +547,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Lazarus |
+| Production Stage Manager | Joe Calvan |
+| Stage Manager | Hal Halvorsen |
 | assistant stage manager | William Lazarus |
 | production stage manager | Joe Calvan |
 | stage manager | Hal Halvorsen |
@@ -407,6 +562,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Gordon Crowe |
+| Writer | Joseph Bologna, Renée Taylor |
 | playwright | Renée Taylor |
 | production associate | Lee Beltzer |
 
@@ -439,13 +596,12 @@ As their wedding draws closer, the tangents of Mike and Susan's relatives and th
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

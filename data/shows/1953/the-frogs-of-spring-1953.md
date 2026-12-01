@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "James Allen"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,6 +129,10 @@ people:
       role: "director (staging)"
       name: "Meredith"
       person_id: "13490"
+    - department: "direction"
+      role: "Staging"
+      name: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -130,6 +141,18 @@ people:
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
   producers:
     - role: "producer (in association with)"
       name: "Robert Sagalyn"
@@ -137,7 +160,19 @@ people:
     - role: "producer"
       name: "Thomas Noyes"
       person_id: "104679"
-  crew: []
+    - role: "Producer"
+      name: "Lyn Austin"
+      person_id: "70353"
+    - role: "Producer"
+      name: "Thomas Noyes"
+      person_id: "104679"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Robert Sagalyn"
+      person_id: "94773"
+    - role: "Stage Manager"
+      name: "Robert B Radnitz"
+      person_id: "93719"
   orchestra: []
   replacements: []
 box_office:
@@ -176,7 +211,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -202,6 +236,7 @@ sources:
 | --- | --- |
 | Opened | 1953-10-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-10-31 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -225,6 +260,7 @@ No pre-Broadway engagement recorded.
 | Danny Shaw | Kevin Coughlin |
 | Dr. Lindquist | Roland Wood |
 | James Allen | Anthony Ross |
+| James Allen | Anthony Ross |
 | John Allen | Malcolm Brodrick |
 | Kay Allen | Haila Stoddard |
 | Luther Raubel | Fred Gwynne |
@@ -236,6 +272,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -244,12 +284,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Burgess Meredith |
 | director (staging) | Meredith |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Lighting Design | Boris Aronson |
+| Scenic Design | Boris Aronson |
 | costume designer | Alvin Colt |
 | scenic designer | Boris Aronson |
 
@@ -257,12 +301,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lyn Austin, Thomas Noyes |
 | producer | Thomas Noyes |
 | producer (in association with) | Robert Sagalyn |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Robert Sagalyn |
+| Stage Manager | Robert B Radnitz |
 
 ## Orchestra
 
@@ -272,6 +320,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Robert B Radnitz, Robert Sagalyn |
+| Writer | Nathaniel Benchley |
 | playwright | Nathaniel Benchley |
 
 ## Box Office
@@ -295,7 +345,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

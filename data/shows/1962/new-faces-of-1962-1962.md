@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-01-31"
   opening: "1962-02-01"
   closing: "1962-02-24"
 counts:
-  previews: null
+  previews: 2
   performances: 28
   intermissions: 1
 runtime_minutes: null
@@ -170,6 +170,125 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer; Young Man"
+      performer: "Tom Arthur"
+      person_id: "105279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop; Dancer; Folk; Gringo; Passenger; Revlonite; Singer"
+      performer: "Charles Barlow"
+      person_id: "15948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Cardinal; Father; Husband; Johnny; Man; Mr. Thurman; Passenger; Roger; Warren"
+      performer: "RG Brown"
+      person_id: "90785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father; Folk Singer; Foreman; George; Hymie"
+      performer: "Joey Carter"
+      person_id: "56647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Dancer; Folk; Second Couple"
+      performer: "Juan Carlos Copes"
+      person_id: "60578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Cop; Dancer; Folk; Foreman; Man; Passenger; Revlonite; Third Couple; Waiter"
+      performer: "Jimmy Sisco"
+      person_id: "55703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer; Dancer; Folk; Foreman; Passenger; Patriarch; Pilot; Reporter; Singer"
+      performer: "Michael Fesco"
+      person_id: "78659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Happiness Girl; Lady; Momma; Wife"
+      performer: "Travis Hudson"
+      person_id: "106102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer; Folk; Foreman; Girl; Happiness Girl; Passenger; Revlonite; Thing"
+      performer: "Helen Kardon"
+      person_id: "45319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer; Dancer; Folk; Foreman; Passenger; Revlonite; Thing; Third Couple"
+      performer: "Patti Karr"
+      person_id: "87352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Customer; Dancer; Folk; Foreman; Passenger; Thing"
+      performer: "Erin Martin"
+      person_id: "31383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bettina; Folk; Girl; Happiness Girl; Mother; Mrs. Thurman; Passenger; Woman; Yasmin"
+      performer: "Marian Mercer"
+      person_id: "73227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Dancer; Deputy; Executive; First Couple; Folk; Passenger; Patriarch"
+      performer: "James Moore"
+      person_id: "51931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Customer; Dancer; Revlonite; Second Couple; Stewardess; Thing"
+      performer: "María Nieves"
+      person_id: "76415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer; Dancer; Happiness Girl; Thing"
+      performer: "Sylvia"
+      person_id: "pbp-sylvia"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer; Dancer; Girl; Happiness Girl; Passenger; Thing"
+      performer: "Joan Thornton"
+      person_id: "56040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Folk; Foreman; Happiness Girl; Mary; Revlonite; Singer; Stewardess; Thing"
+      performer: "Mickey Wayland"
+      person_id: "79503"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -190,6 +309,30 @@ people:
       role: "dance music arranger"
       name: "Jack Holmes"
       person_id: "50338"
+    - department: "music"
+      role: "Musical Director"
+      name: "Abba Bogin"
+      person_id: "513"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Mark Bucci"
+      person_id: "pbp-markbucci"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jay Bower"
+      person_id: "pbp-jaybower"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Sy Oliver"
+      person_id: "102449"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Orchestrator"
+      name: "David Terry"
+      person_id: "22338"
     - department: "direction"
       role: "choreographer"
       name: "\"ii\" James Moore"
@@ -202,6 +345,14 @@ people:
       role: "director (sketches)"
       name: "Richard Maury"
       person_id: "92965"
+    - department: "direction"
+      role: "Director"
+      name: "Leonard Sillman"
+      person_id: "66451"
+    - department: "direction"
+      role: "Choreography"
+      name: "James Moore"
+      person_id: "51931"
     - department: "design"
       role: "scenic designer"
       name: "Marvin Reiss"
@@ -214,8 +365,30 @@ people:
       role: "hair and wig designer"
       name: "Tommy Beratta"
       person_id: "105715"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - department: "design"
+      role: "Costume Design"
+      name: "Thomas Becher"
+      person_id: "104357"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tommy Beratta"
+      person_id: "105715"
   producers:
     - role: "producer"
+      name: "Harris Masterson"
+      person_id: "43654"
+    - role: "Producer"
+      name: "Carroll Masterson"
+      person_id: "15174"
+    - role: "Producer"
       name: "Harris Masterson"
       person_id: "43654"
   crew:
@@ -225,6 +398,18 @@ people:
     - role: "stage manager"
       name: "Lo Hardin"
       person_id: "68270"
+    - role: "Production Manager"
+      name: "Jacqueline Adams"
+      person_id: "50921"
+    - role: "Production Stage Manager"
+      name: "Lo Hardin"
+      person_id: "68270"
+    - role: "Stage Manager"
+      name: "Robert Calhoun"
+      person_id: "pbp-robertcalhoun"
+    - role: "Stage Manager"
+      name: "Michael Foley"
+      person_id: "78667"
   orchestra: []
   replacements: []
 box_office:
@@ -260,7 +445,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -287,7 +471,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1962-02-01 |
-| Previewed from | — |
+| Previewed from | 1962-01-31 |
+| Previews | 2 |
 | Closed | 1962-02-24 |
 | Performances | 28 |
 | Intermissions | 1 |
@@ -303,6 +488,23 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bettina; Folk; Girl; Happiness Girl; Mother; Mrs. Thurman; Passenger; Woman; Yasmin | Marian Mercer |
+| Bishop; Dancer; Folk; Gringo; Passenger; Revlonite; Singer | Charles Barlow |
+| Boy; Cardinal; Father; Husband; Johnny; Man; Mr. Thurman; Passenger; Roger; Warren | RG Brown |
+| Child; Cop; Dancer; Folk; Foreman; Man; Passenger; Revlonite; Third Couple; Waiter | Jimmy Sisco |
+| Child; Customer; Dancer; Folk; Foreman; Passenger; Thing | Erin Martin |
+| Child; Customer; Dancer; Revlonite; Second Couple; Stewardess; Thing | María Nieves |
+| Child; Dancer; Deputy; Executive; First Couple; Folk; Passenger; Patriarch | James Moore |
+| Child; Dancer; Folk; Second Couple | Juan Carlos Copes |
+| Customer; Dancer; Folk; Foreman; Passenger; Patriarch; Pilot; Reporter; Singer | Michael Fesco |
+| Customer; Dancer; Folk; Foreman; Passenger; Revlonite; Thing; Third Couple | Patti Karr |
+| Customer; Dancer; Girl; Happiness Girl; Passenger; Thing | Joan Thornton |
+| Customer; Dancer; Happiness Girl; Thing | Sylvia |
+| Customer; Folk; Foreman; Girl; Happiness Girl; Passenger; Revlonite; Thing | Helen Kardon |
+| Dancer; Folk; Foreman; Happiness Girl; Mary; Revlonite; Singer; Stewardess; Thing | Mickey Wayland |
+| Dancer; Young Man | Tom Arthur |
+| Father; Folk Singer; Foreman; George; Hymie | Joey Carter |
+| Happiness Girl; Lady; Momma; Wife | Travis Hudson |
 | Performer | Sylvia Lord |
 | Performer | Tom Arthur |
 | Performer | Travis Hudson |
@@ -330,10 +532,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Abba Bogin |
+| Orchestrator | David Terry, Jay Bower, Mark Bucci, Sy Oliver, Ted Royal |
 | composer | Arthur Siegel |
 | dance music arranger | Jack Holmes |
 | musical director | Abba Bogin |
@@ -343,6 +551,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | James Moore |
+| Director | Leonard Sillman |
 | choreographer | "ii" James Moore |
 | director | Leonard Sillman |
 | director (sketches) | Richard Maury |
@@ -351,6 +561,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Thomas Becher |
+| Hair and Wig Design | Tommy Beratta |
+| Lighting Design | Marvin Reiss |
+| Scenic Design | Marvin Reiss |
 | costume designer | Thomas Becher |
 | hair and wig designer | Tommy Beratta |
 | scenic designer | Marvin Reiss |
@@ -359,6 +573,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Diane Judge |
+| Company Manager | Leonard Soloway |
+| General Manager | Richard Horner |
+| General Press Representative | Betty Lee Hunt |
+| Producer | Carroll Masterson, Harris Masterson |
 | assistant press representative | Diane Judge |
 | company manager | Leonard Soloway |
 | general manager | Richard Horner |
@@ -369,6 +588,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Jacqueline Adams |
+| Production Stage Manager | Lo Hardin |
+| Stage Manager | Michael Foley, Robert Calhoun |
 | production manager | Jacqueline Adams |
 | stage manager | Lo Hardin |
 
@@ -380,6 +602,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Text | Arnie Sultan, Herbert Hartig, Marvin Worth |
+| Additional text | Tony Geiss |
+| Conception | Leonard Sillman |
+| Dance Arrangements | Jack Holmes |
+| Featured Songs | Mavor Moore, William Roy |
+| Featured Songs with Lyrics | Jim Fuerst, Michael McWhinney |
+| Lyrics | Arthur Siegel, David Rogers, Jack Holmes, June Carroll, Mark Bucci, Ronny Graham |
+| Music | Arthur Siegel, David Rogers, Jack Holmes, June Carroll, Mark Bucci, Ronny Graham |
+| Music Contractor | Meyer Davis |
+| Sketches | Jean Shepherd, Joey Carter, Paul Lynde, RG Brown, Richard Maury, Ronny Graham |
+| Sketches Co-Staged | Richard Maury |
+| Technical Consultant | Mortimer V Halpern |
 | assistant to mr. reiss | Doris Blum |
 | music contractor | Meyer Davis |
 | sketches | Jean Shepherd |
@@ -404,7 +638,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

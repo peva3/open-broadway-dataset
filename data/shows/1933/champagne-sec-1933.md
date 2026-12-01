@@ -227,6 +227,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Falke"
+      performer: "Joseph Macauley"
+      person_id: "59802"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -243,8 +250,16 @@ people:
       role: "musical director"
       name: "Rudolph Thomas"
       person_id: "96803"
+    - department: "music"
+      role: "Musical Director"
+      name: "Rudolph Thomas"
+      person_id: "96803"
     - department: "direction"
       role: "director"
+      name: "Monty Woolley"
+      person_id: "81761"
+    - department: "direction"
+      role: "Director"
       name: "Monty Woolley"
       person_id: "81761"
     - department: "design"
@@ -255,11 +270,25 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brooks"
+      person_id: "82660"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
+      name: "Lawrence Langner"
+      person_id: "65337"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew: []
@@ -327,6 +356,7 @@ sources:
 | --- | --- |
 | Opened | 1933-10-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-01-20 |
 | Performances | 113 |
 | Intermissions | 1 |
@@ -363,6 +393,7 @@ No pre-Broadway engagement recorded.
 | Chorus | Samuel Mendel |
 | Dr. Blind | William J McCarthy |
 | Falke | Joseph Macaulay |
+| Falke | Joseph Macauley |
 | Frank | John Barclay |
 | Frosh | John E Hazzard |
 | Ida | Olive Jones |
@@ -377,10 +408,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Rudolph Thomas |
 | composer | Johann Strauss Jr. |
 | lyricist | Arthur Anderson |
 | musical director | Rudolph Thomas |
@@ -389,12 +425,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Monty Woolley |
 | director | Monty Woolley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Brooks |
+| Scenic Design | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Jo Mielziner |
 
@@ -402,6 +441,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman, Lawrence Langner |
 | producer | Dwight Deere Wiman |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -417,6 +457,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a French Play | Henri Meilhac |
+| Based on a French Play by | Ludovic Halévy |
+| Book | Lawrence Langner |
+| From "Die Fledermaus" | Johann Strauss Jr., Karl Haffner, Richard Genee |
+| From a German Story by | Roderich Benedix |
+| Lyrics | Robert A Simon |
+| Music | Johann Strauss Jr. |
+| Produced in Association with | Westport Country Playhouse |
 | bookwriter | Thomas Martin |
 | librettist | Carl Haffner |
 | libretto | Gladys Unger |

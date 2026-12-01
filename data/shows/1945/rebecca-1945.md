@@ -122,8 +122,16 @@ people:
       role: "director"
       name: "Clarence Derwent"
       person_id: "18605"
+    - department: "direction"
+      role: "Director"
+      name: "Clarence Derwent"
+      person_id: "18605"
     - department: "design"
       role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -133,9 +141,16 @@ people:
     - role: "producer"
       name: "Victor Payne Jennings"
       person_id: "107218"
+    - role: "Producer"
+      name: "Victor Payne Jennings"
+      person_id: "107218"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Eugenia Rawls"
+      person_id: "32484"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -198,6 +213,7 @@ sources:
 | --- | --- |
 | Opened | 1945-01-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-02-03 |
 | Performances | 20 |
 | Intermissions | 0 |
@@ -232,6 +248,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Eugenia Rawls | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -240,18 +262,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clarence Derwent |
 | director | Clarence Derwent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Victor Payne Jennings |
 | producer | Victor Payne Jennings |
 | producer (in association with) | Gilda Dahlberg |
 
@@ -267,6 +292,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Gilda Dahlberg |
+| Writer | Daphne Du Maurier |
 | playwright | Daphne Du Maurier |
 
 ## Box Office

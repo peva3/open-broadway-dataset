@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-11-05"
-  closing: null
+  closing: "1930-04-05"
 counts:
   previews: null
   performances: 178
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Theatre Masque"
+    - name: "Ritz Theatre"
       city: "New York"
       start: "1929-11-05"
-      end: null
+      end: "1930-04-05"
       note: null
   pre_broadway:
     flagged: false
@@ -108,16 +108,30 @@ people:
       role: "director (staging)"
       name: "Marion Gering"
       person_id: "74063"
+    - department: "direction"
+      role: "Staging"
+      name: "Marion Gering"
+      person_id: "74063"
     - department: "design"
       role: "scenic designer"
+      name: "Eddie Eddy"
+      person_id: "26722"
+    - department: "design"
+      role: "Scenic Design"
       name: "Eddie Eddy"
       person_id: "26722"
   producers:
     - role: "producer (by arrangement with)"
       name: "Oscar Serlin"
       person_id: "86268"
+    - role: "Producer"
+      name: "Marion Gering"
+      person_id: "74063"
   crew:
     - role: "stage manager"
+      name: "Josef Lazarovici"
+      person_id: "59346"
+    - role: "Stage Manager"
       name: "Josef Lazarovici"
       person_id: "59346"
   orchestra: []
@@ -155,7 +169,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -176,7 +189,7 @@ sources:
 
 # Broken Dishes
 
-*Original play · opened 05 November 1929 at the Theatre Masque, New York*
+*Original play · opened 05 November 1929 at the Ritz Theatre, New York*
 
 ## Run
 
@@ -184,12 +197,13 @@ sources:
 | --- | --- |
 | Opened | 1929-11-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-04-05 |
 | Performances | 178 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Broadway theatre | Ritz Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -216,6 +230,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -224,18 +242,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Marion Gering |
 | director (staging) | Marion Gering |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Eddie Eddy |
 | scenic designer | Eddie Eddy |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jacob A Weiser |
+| Press Representative | Theron Bamberger |
+| Producer | Marion Gering |
 | company manager | Jacob A Weiser |
 | press representative | Theron Bamberger |
 | producer (by arrangement with) | Oscar Serlin |
@@ -244,6 +267,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Josef Lazarovici |
 | stage manager | Josef Lazarovici |
 
 ## Orchestra
@@ -254,6 +278,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | Oscar Serlin |
+| Writer | Martin Flavin |
 | playwright | Martin Flavin |
 
 ## Box Office
@@ -274,7 +300,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-09-12"
   opening: "1975-10-20"
   closing: "1975-10-26"
 counts:
-  previews: null
+  previews: 42
   performances: 8
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1975-10-20"
       end: "1975-10-26"
@@ -198,7 +198,70 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Gitaucho"
+      performer: "Raymond Barry"
+      person_id: "91667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keerah; Michelle"
+      performer: "Denise Delapenha"
+      person_id: "22957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meatball; Monkey Man (Mututahsh)"
+      performer: "Ernesto Gonzalez"
+      person_id: "31630"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Leeboh; Mayteemo; Meatball; Monkey Man (Mututahsh)"
+      performer: "Ron Capozzoli"
+      person_id: "95602"
+      covers: null
+      start: null
+      end: null
+    - character: "P. Sigmund Furth; The Sound (Keet)"
+      performer: "Jeffrey David Owen"
+      person_id: "54286"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Ames; Kreetahshay (Chicken Mother); Yawahlapeetee (Rubber Ball)"
+      performer: "Jeannette Ertelt"
+      person_id: "54078"
+      covers: null
+      start: null
+      end: null
+    - character: "Shaughnessy (Shaw)"
+      performer: "Ric Lavin"
+      person_id: "92402"
+      covers: null
+      start: null
+      end: null
+    - character: "Keerah; Michelle; Sutreeshay"
+      performer: "Soni Moreno"
+      person_id: "100516"
+      covers: null
+      start: null
+      end: null
+    - character: "Gitaucho (Meesho)"
+      performer: "William Parry"
+      person_id: "111294"
+      covers: null
+      start: null
+      end: null
+    - character: "Steven"
+      performer: "James Sbano"
+      person_id: "52133"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -214,6 +277,18 @@ people:
       role: "director"
       name: "Tom O'Horgan"
       person_id: "105542"
+    - department: "direction"
+      role: "Director"
+      name: "Tom O'Horgan"
+      person_id: "105542"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Mervyn Haines Jr."
+      person_id: "78318"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
     - department: "design"
       role: "scenic designer"
       name: "John Conklin"
@@ -230,11 +305,37 @@ people:
       role: "sound designer"
       name: "Roger Jay"
       person_id: "95401"
+    - department: "design"
+      role: "Costume Design"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "Sound Design"
+      name: "Roger Jay"
+      person_id: "95401"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "associate producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
+    - role: "Associate Producer"
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
@@ -250,6 +351,18 @@ people:
     - role: "stage manager"
       name: "William Schill"
       person_id: "111460"
+    - role: "Production Manager"
+      name: "Andrew Minock"
+      person_id: "4767"
+    - role: "Production Stage Manager"
+      name: "Galen McKinley"
+      person_id: "37554"
+    - role: "Stage Manager"
+      name: "William Schill"
+      person_id: "111460"
+    - role: "Assistant Stage Manager"
+      name: "Ron Capozzoli"
+      person_id: "95602"
   orchestra: []
   replacements: []
 box_office:
@@ -281,12 +394,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -305,19 +415,20 @@ sources:
 
 # The Leaf People
 
-*Original play · opened 20 October 1975 at the Booth Theatre (Broadway), New York*
+*Original play · opened 20 October 1975 at the Booth Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1975-10-20 |
-| Previewed from | — |
+| Previewed from | 1975-09-12 |
+| Previews | 42 |
 | Closed | 1975-10-26 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -332,10 +443,12 @@ No pre-Broadway engagement recorded.
 | 2nd Interpreter | Anthony Holland |
 | Anna Ames | Margaret Hall |
 | Choolkahnoor | Jeffrey David Owen |
+| Gitaucho | Raymond Barry |
 | Gitaucho (Meesho) | Raymond J Barry |
 | Green Father (Shay Tahndor) | Roy Brocksmith |
 | Jeeshoom | Francisco Blackfeather |
 | Kahleemshoht | Ron Capozzoli |
+| Keerah; Michelle | Denise Delapenha |
 | Kreetahshay (Chicken Mother) | Susan Batson |
 | Lahbayneezh | Jelom Vieira |
 | Leeboh | William Parry |
@@ -343,6 +456,7 @@ No pre-Broadway engagement recorded.
 | Lohzhoodish | Soni Moreno |
 | Mayteemo | James Sbano |
 | Meatball | Ernesto Gonzalez |
+| Meatball; Monkey Man (Mututahsh) | Ernesto Gonzalez |
 | Michelle | Denise Delapenha |
 | P. Sigmund Furth | Lane Smith |
 | Shaughnessy (Shaw) | Tom Aldredge |
@@ -357,7 +471,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna Ames; Kreetahshay (Chicken Mother); Yawahlapeetee (Rubber Ball) | Jeannette Ertelt | Understudy/Swing |
+| Gitaucho (Meesho) | William Parry | Understudy/Swing |
+| Keerah; Michelle; Sutreeshay | Soni Moreno | Understudy/Swing |
+| Leeboh; Mayteemo; Meatball; Monkey Man (Mututahsh) | Ron Capozzoli | Understudy/Swing |
+| P. Sigmund Furth; The Sound (Keet) | Jeffrey David Owen | Understudy/Swing |
+| Shaughnessy (Shaw) | Ric Lavin | Understudy/Swing |
+| Steven | James Sbano | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -367,6 +493,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Rosemarie Tichler |
+| Director | Tom O'Horgan |
+| Technical Director | Mervyn Haines Jr. |
 | casting director | Rosemarie Tichler |
 | director | Tom O'Horgan |
 | technical director | Mervyn Haines Jr. |
@@ -375,6 +504,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Randy Barcelo |
+| Lighting Design | John McLain |
+| Make-Up Design | Randy Barcelo |
+| Scenic Design | John Conklin |
+| Sound Design | Roger Jay |
 | costume designer | Randy Barcelo |
 | lighting designer | John McLain |
 | scenic designer | John Conklin |
@@ -384,6 +518,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Case &amp; McGrath |
+| Associate Producer | Bernard Gersten |
+| Company Manager | Maurice Schaded |
+| NYSF General Manager | Robert Kamlot |
+| NYSF General Press Representative | Merle Debuskey |
+| Press Representative | Leo Stern |
+| Producer | New York Shakespeare Festival |
 | advertising | Case  McGrath |
 | associate producer | Bernard Gersten |
 | company manager | Maurice Schaded |
@@ -395,6 +536,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ron Capozzoli |
+| Production Manager | Andrew Minock |
+| Production Stage Manager | Galen McKinley |
+| Stage Manager | William Schill |
 | assistant stage manager | Ron Capozzoli |
 | production manager | Andrew Minock |
 | production stage manager | Galen McKinley |
@@ -408,6 +553,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Aerodance Consultant | Stephanie Evanitsky |
+| Musial Instruments | Serge Gubelmann |
+| Musician | Donald Hettinger, Efstratios Vavagiakis, Joel Kaye, Michael Lamont, Ruben Rivera |
+| Original Music | Xantheus Roh Leempoor |
+| Production Supervisor | Jason Steven Cohen |
+| Writer | Dennis J Reardon |
 | musician | Efstratios Vavagiakis |
 | nysf general mangager | Robert Kamlot |
 | playwright | Dennis J Reardon |
@@ -432,8 +583,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -441,7 +590,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

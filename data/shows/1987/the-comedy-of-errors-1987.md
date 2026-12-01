@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-05-12"
   opening: "1987-05-31"
   closing: "1987-07-26"
 counts:
-  previews: null
+  previews: 23
   performances: 65
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1987-05-31"
       end: "1987-07-26"
@@ -170,6 +170,111 @@ people:
       start: null
       end: null
       note: null
+    - character: "Duke of Ephesus; Luce; Ensemble"
+      performer: "Karla Burns"
+      person_id: "61941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtesan; Emilia; Ensemble"
+      performer: "Ethyl Eichelberger"
+      person_id: "32266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Pinch; The Janitor"
+      performer: "Avner Eisenberg"
+      person_id: "7847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Pinch; William Shakespeare; Ensemble"
+      performer: "Timothy Furst"
+      person_id: "105055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adriana; Ensemble"
+      performer: "Sophie Hayden"
+      person_id: "100609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luciana; Ensemble"
+      performer: "Gina Leishman"
+      person_id: "40591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antipholus of Syracuse; Ensemble"
+      performer: "Paul David Magid"
+      person_id: "87539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Egeon; Ensemble"
+      performer: "Daniel Mankin"
+      person_id: "20995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Avner Eisenberg"
+      person_id: "7847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dromio of Ephesus; Ensemble"
+      performer: "Randy Nelson"
+      person_id: "91385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antipholus of Ephesus; Ensemble"
+      performer: "Howard Jay Patterson"
+      person_id: "47443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Merchant; Ensemble"
+      performer: "Raz"
+      person_id: "pbp-raz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Balthasar; Ensemble"
+      performer: "Mark Sackett"
+      person_id: "74786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dromio of Syracuse; Ensemble"
+      performer: "Sam Williams"
+      person_id: "98233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angelo; Second Merchant; Ensemble"
+      performer: "Alec Willows"
+      person_id: "2403"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,6 +283,22 @@ people:
       role: "composer (incidental music)"
       name: "Douglas Wieselman"
       person_id: "25765"
+    - department: "music"
+      role: "Musical Director"
+      name: "Douglas Wieselman"
+      person_id: "25765"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Douglas Wieselman"
+      person_id: "25765"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Douglas Wieselman"
+      person_id: "25765"
+    - department: "music"
+      role: "Incidental music composed with"
+      name: "Thaddeus Spae"
+      person_id: "pbp-thaddeusspae"
     - department: "direction"
       role: "lct director of development"
       name: "Barbara M Groves"
@@ -190,6 +311,22 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Woodruff"
+      person_id: "95013"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Barbara Groves"
+      person_id: "8237"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Gregory Mosher"
+      person_id: "41996"
     - department: "design"
       role: "scenic designer"
       name: "David Gropman"
@@ -206,10 +343,35 @@ people:
       role: "costume designer"
       name: "Susan Hilferty"
       person_id: "102108"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gropman"
+      person_id: "21800"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Kilgore"
+      person_id: "57885"
   producers:
     - role: "producer (original producer)"
       name: "Theatre"
       person_id: "41224"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Original Producer"
+      name: "The Goodman Theatre"
+      person_id: "pbp-thegoodmantheatre"
   crew:
     - role: "stage manager"
       name: "Chet Leaming"
@@ -220,8 +382,21 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "George Darveris"
+      person_id: "38575"
+    - role: "Stage Manager"
+      name: "Chet Leaming"
+      person_id: "17573"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Avner Eisenberg"
+      person_id: "7847"
+      character: "Ensemble"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1987-06-28"
@@ -258,7 +433,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -284,7 +458,7 @@ sources:
 
 # The Comedy of Errors
 
-*Original play · opened 31 May 1987 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 31 May 1987 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -296,12 +470,13 @@ Set in the Greek city of Ephesus, The Comedy of Errors tells the story of two se
 | Field | Value |
 | --- | --- |
 | Opened | 1987-05-31 |
-| Previewed from | — |
+| Previewed from | 1987-05-12 |
+| Previews | 23 |
 | Closed | 1987-07-26 |
 | Performances | 65 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -312,10 +487,22 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Adriana; Ensemble | Sophie Hayden |
+| Angelo; Second Merchant; Ensemble | Alec Willows |
 | Antipholus of Ephesus | Howard Jay Patterson |
+| Antipholus of Ephesus; Ensemble | Howard Jay Patterson |
+| Antipholus of Syracuse; Ensemble | Paul David Magid |
+| Balthasar; Ensemble | Mark Sackett |
+| Courtesan; Emilia; Ensemble | Ethyl Eichelberger |
 | Doctor Pinch | Timothy Daniel Furst |
+| Doctor Pinch; The Janitor | Avner Eisenberg |
+| Doctor Pinch; William Shakespeare; Ensemble | Timothy Furst |
 | Dromio of Ephesus | Randy Nelson |
+| Dromio of Ephesus; Ensemble | Randy Nelson |
+| Dromio of Syracuse; Ensemble | Sam Williams |
+| Duke of Ephesus; Luce; Ensemble | Karla Burns |
 | Egeon | Daniel Mankin |
+| Egeon; Ensemble | Daniel Mankin |
 | Emilia | Ethyl Eichelberger |
 | Ensemble | Sophie Hayden |
 | Ensemble | Steven Bernstein |
@@ -330,8 +517,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Paul David Magid |
 | Ensemble | Rosalinda Rojas |
 | Ensemble | Sam Williams |
+| First Merchant; Ensemble | Raz |
+| Luciana; Ensemble | Gina Leishman |
 | Second Merchant | Alec Willows |
 | The Janitor | Avner Eisenberg |
+| Unnamed role | Avner Eisenberg |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -339,16 +529,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Avner Eisenberg | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Douglas Wieselman |
+| Incidental Music Arrangements | Douglas Wieselman |
+| Incidental music composed with | Thaddeus Spae |
+| Musical Director | Douglas Wieselman |
 | composer (incidental music) | Douglas Wieselman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Woodruff |
+| LCT Artistic Director | Gregory Mosher |
+| LCT Director of Development | Barbara Groves |
+| LCT Director of Marketing | Thomas Cott |
 | director | Robert Woodruff |
 | lct director of development | Barbara M Groves |
 | lct director of marketing | Thomas Cott |
@@ -357,6 +561,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Susan Hilferty |
+| Lighting Design | Paul Gallo |
+| Scenic Design | David Gropman |
+| Sound Design | John Kilgore |
 | costume designer | Susan Hilferty |
 | lighting designer | Paul Gallo |
 | scenic designer | David Gropman |
@@ -366,6 +574,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lynn Landis |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
+| Original Producer | The Goodman Theatre |
+| Producer | Lincoln Center Theater |
 | company manager | Lynn Landis |
 | lct general manager | Steven C Callahan |
 | lct general press agent | Merle Debuskey |
@@ -375,6 +589,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | George Darveris |
+| Stage Manager | Chet Leaming |
 | lct production manager | Jeff Hamlin |
 | production stage manager | George Darveris |
 | stage manager | Chet Leaming |
@@ -387,6 +604,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by the Goodman Theatre in 1984 at | Los Angeles Olympic Arts Festival |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -430,7 +649,6 @@ Antipholus of Ephesus dispatches Dromio of Ephesus to purchase a rope so that he
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.

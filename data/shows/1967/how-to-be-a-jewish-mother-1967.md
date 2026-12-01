@@ -7,22 +7,22 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-12-18"
   opening: "1967-12-28"
-  closing: null
+  closing: "1968-01-13"
 counts:
-  previews: null
+  previews: 12
   performances: 20
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1967-12-28"
-      end: null
+      end: "1968-01-13"
       note: null
   pre_broadway:
     flagged: false
@@ -58,7 +58,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Standby"
+      performer: "Tiger Haynes"
+      person_id: "104897"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Naomi Riseman"
+      person_id: "83685"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -74,12 +86,24 @@ people:
       role: "composer"
       name: "Michael Leonard"
       person_id: "78892"
+    - department: "music"
+      role: "Musical Director"
+      name: "Julian Stein"
+      person_id: "61109"
     - department: "direction"
       role: "director"
       name: "Avery Schreiber"
       person_id: "7832"
     - department: "direction"
       role: "choreographer"
+      name: "Doug Rogers"
+      person_id: "25607"
+    - department: "direction"
+      role: "Director"
+      name: "Avery Schreiber"
+      person_id: "7832"
+    - department: "direction"
+      role: "Choreographer"
       name: "Doug Rogers"
       person_id: "25607"
     - department: "design"
@@ -94,6 +118,18 @@ people:
       role: "scenic designer"
       name: "Robert Randolph"
       person_id: "94704"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "J Michael Travis"
+      person_id: "49640"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John J. Moore"
+      person_id: "pbp-johnjmoore"
   producers:
     - role: "associate producer"
       name: "Rick Mandell"
@@ -101,8 +137,23 @@ people:
     - role: "producer"
       name: "Seymour Vall"
       person_id: "99394"
+    - role: "Producer"
+      name: "Seymour Vall"
+      person_id: "99394"
+    - role: "Producer"
+      name: "Jon Lee"
+      person_id: "pbp-jonlee"
+    - role: "Associate Producer"
+      name: "Rick Mandell"
+      person_id: "93338"
+    - role: "Associate Producer"
+      name: "Margaret Aldrich"
+      person_id: "72269"
   crew:
     - role: "production stage manager"
+      name: "William Krot"
+      person_id: "111014"
+    - role: "Production Stage Manager"
       name: "William Krot"
       person_id: "111014"
   orchestra: []
@@ -136,13 +187,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -161,20 +208,21 @@ sources:
 
 # How to be a Jewish Mother
 
-*Original production · opened 28 December 1967 at the Hudson Theatre (Broadway), New York*
+*Original production · opened 28 December 1967 at the Hudson Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1967-12-28 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1967-12-18 |
+| Previews | 12 |
+| Closed | 1968-01-13 |
 | Performances | 20 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -193,12 +241,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | Tiger Haynes | Understudy/Swing |
+| Understudy | Naomi Riseman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Julian Stein |
 | composer | Michael Leonard |
 | lyricist | Herbert Martin |
 | music arranger | Julian Stein |
@@ -207,6 +263,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Doug Rogers |
+| Director | Avery Schreiber |
 | choreographer | Doug Rogers |
 | director | Avery Schreiber |
 
@@ -214,6 +272,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | J Michael Travis |
+| Lighting Design | John J. Moore |
+| Scenic Design | Robert Randolph |
 | costume designer | J Michael Travis |
 | lighting designer | John Jay Moore |
 | scenic designer | Robert Randolph |
@@ -222,6 +283,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Margaret Aldrich, Rick Mandell |
+| Producer | Jon Lee, Seymour Vall |
 | associate producer | Rick Mandell |
 | producer | Seymour Vall |
 
@@ -229,6 +292,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Krot |
 | production stage manager | William Krot |
 
 ## Orchestra
@@ -239,6 +303,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the book | Dan Greenburg |
+| Book | Seymour Vall |
+| Lyrics | Herbert Martin |
+| Music | Michael Leonard |
+| Music Arrangements | Julian Stein |
 | conceiver | Seymour Vall |
 
 ## Box Office
@@ -259,9 +328,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -269,7 +335,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-04-22"
   opening: "1999-04-26"
   closing: "2000-01-09"
 counts:
-  previews: null
+  previews: 5
   performances: 284
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1999-04-26"
       end: "2000-01-09"
@@ -86,7 +86,27 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Performer"
+      performer: "Charles Bevel"
+      person_id: "pbp-charlesbevel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lawrence Clayton"
+      person_id: "65270"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Carter; Eloise; Gretha"
+      performer: "Debra Laws"
+      person_id: "22735"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -98,6 +118,10 @@ people:
       role: "musical director (vocal)"
       name: "Lita Gaithers+Owens"
       person_id: "68091"
+    - department: "music"
+      role: "Musical Director"
+      name: "Dan Wheetman"
+      person_id: "20768"
     - department: "direction"
       role: "choreographer"
       name: "Donald McKayle"
@@ -106,6 +130,14 @@ people:
       role: "director"
       name: "Randal   Myler"
       person_id: "91280"
+    - department: "direction"
+      role: "Director"
+      name: "Randal   Myler"
+      person_id: "91280"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donald McKayle"
+      person_id: "24327"
     - department: "design"
       role: "lighting designer"
       name: "Don Darnutzer"
@@ -118,6 +150,30 @@ people:
       role: "scenic designer"
       name: "Robin Sanford Roberts"
       person_id: "95177"
+    - department: "design"
+      role: "Costume Design"
+      name: "Enid Turnbull"
+      person_id: "pbp-enidturnbull"
+    - department: "design"
+      role: "Original Costume Design"
+      name: "Dione H. Lebhar"
+      person_id: "pbp-dionehlebhar"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Don Darnutzer"
+      person_id: "23940"
+    - department: "design"
+      role: "Sound Design"
+      name: "Edward Cosla"
+      person_id: "27786"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Curtis V. Hodge"
+      person_id: "pbp-curtisvhodge"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -131,11 +187,65 @@ people:
     - role: "associate producer"
       name: "Murray Schwartz"
       person_id: "83062"
+    - role: "Associate Producer"
+      name: "Ron Taylor"
+      person_id: "95698"
+    - role: "Producer"
+      name: "Eric Krebs"
+      person_id: "31183"
+    - role: "Producer"
+      name: "Jonathan Reinis"
+      person_id: "59181"
+    - role: "Producer"
+      name: "Lawrence Horowitz"
+      person_id: "pbp-lawrencehorowitz"
+    - role: "Producer"
+      name: "Anita Waxman"
+      person_id: "5162"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "Elizabeth Williams"
+      person_id: "29807"
+    - role: "Producer"
+      name: "CTM Productions"
+      person_id: "pbp-ctmproductions"
+    - role: "Producer"
+      name: "Anne Strickland Squadron"
+      person_id: "5922"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "Original Producer"
+      name: "Crossroads Theatre Company"
+      person_id: "pbp-crossroadstheatrecompany"
+    - role: "Original Producer"
+      name: "San Diego Repertory Theatre"
+      person_id: "pbp-sandiegorepertorytheatre"
+    - role: "Original Producer"
+      name: "Alabama Shakespeare Festival"
+      person_id: "1725"
+    - role: "Associate Producer"
+      name: "Murray Schwartz"
+      person_id: "83062"
+    - role: "Associate Producer"
+      name: "Marcia Roberts"
+      person_id: "72183"
   crew:
     - role: "production stage manager"
       name: "Doug Hosney"
       person_id: "25586"
     - role: "stage manager"
+      name: "Mark C Sharp"
+      person_id: "74596"
+    - role: "Production Stage Manager"
+      name: "Doug Hosney"
+      person_id: "25586"
+    - role: "Production Stage Manager"
+      name: "Gwendolyn M Gilliam"
+      person_id: "42443"
+    - role: "Assistant Stage Manager"
       name: "Mark C Sharp"
       person_id: "74596"
   orchestra:
@@ -159,7 +269,55 @@ people:
       performer: "Tony Mathews"
       person_id: "105931"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Jim Ehinger"
+      person_id: "55474"
+      chair: null
+    - instrument: "Bass"
+      performer: "Kevin Cooper"
+      person_id: "pbp-kevincooper"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Tony Mathews"
+      person_id: "105931"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Daryll Whitlow"
+      person_id: "21372"
+      chair: null
+    - instrument: "Saxophone, Horns"
+      performer: "Charlie Rhythm"
+      person_id: "17230"
+      chair: null
+    - instrument: "Bass"
+      performer: "Calvin Jones"
+      person_id: "14016"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "CE Smith"
+      person_id: "13900"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Christiane Noll"
+      person_id: "17843"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Ann Duquesnay"
+      person_id: "5255"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Ken Page"
+      person_id: "63210"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Scott Wakefield"
+      person_id: "99077"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Sean McCourt"
+      person_id: "99152"
+      character: "Performer"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-04-25"
@@ -433,11 +591,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -464,7 +619,7 @@ sources:
 
 # It Ain't Nothin' But the Blues
 
-*Original revue · opened 26 April 1999 at the Vivian Beaumont Theatre, New York*
+*Original revue · opened 26 April 1999 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -477,12 +632,13 @@ It Ain't Nothin' But the Blues started as a Denver Center Theater Company school
 | Field | Value |
 | --- | --- |
 | Opened | 1999-04-26 |
-| Previewed from | — |
+| Previewed from | 1999-04-22 |
+| Previews | 5 |
 | Closed | 2000-01-09 |
 | Performances | 284 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -499,19 +655,35 @@ No pre-Broadway engagement recorded.
 | Performer | Eloise Laws |
 | Performer | Gregory Porter |
 | Performer | Gretha Boston |
+| Performer | Lawrence Clayton |
 | Performer | Mississippi Charles Bevel |
 | Performer | Ron Taylor |
+| Performer | Charles Bevel |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carter; Eloise; Gretha | Debra Laws | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | CE Smith | Replacement Performer |
+| Performer | Christiane Noll | Replacement Performer |
+| Performer | Ann Duquesnay | Replacement Performer |
+| Performer | Ken Page | Replacement Performer |
+| Performer | Scott Wakefield | Replacement Performer |
+| Performer | Sean McCourt | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Dan Wheetman |
 | musical director | Dan Wheetman |
 | musical director (vocal) | Lita Gaithers+Owens |
 
@@ -519,6 +691,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Donald McKayle |
+| Director | Randal   Myler |
 | choreographer | Donald McKayle |
 | director | Randal   Myler |
 
@@ -526,6 +700,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Curtis V. Hodge |
+| Costume Design | Enid Turnbull |
+| Lighting Design | Don Darnutzer |
+| Original Costume Design | Dione H. Lebhar |
+| Sound Design | Edward Cosla, Jon Weston |
 | lighting designer | Don Darnutzer |
 | scenic designer | Robin Sanford Roberts |
 | sound designer | Edward Cosla |
@@ -534,6 +713,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Producer | Marcia Roberts, Murray Schwartz, Ron Taylor |
+| Casting | Stephanie Klapper |
+| Company Manager | Bob Reilly |
+| General Manager | Eric Krebs, Jonathan Shulman |
+| General Press Representative | James LL Morrison |
+| Marketing | Pro-Marketing |
+| Original Producer | Alabama Shakespeare Festival, Crossroads Theatre Company, San Diego Repertory Theatre |
+| Press Representative | Richard Kornberg &amp; Associates |
+| Producer | Anita Waxman, Anne Strickland Squadron, CTM Productions, Chase Mishkin, Elizabeth Williams, Eric Krebs, Jonathan Reinis, Lawrence Horowitz, Lincoln Center Theater |
 | advertising | Grey Entertainment & Media |
 | associate producer | Murray Schwartz |
 | casting | Stephanie Klapper |
@@ -548,6 +737,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Mark C Sharp |
+| Production Stage Manager | Doug Hosney, Gwendolyn M Gilliam |
 | production stage manager | Doug Hosney |
 | stage manager | Mark C Sharp |
 
@@ -555,6 +746,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Calvin Jones, Kevin Cooper |
+| Guitar | Tony Mathews |
+| Keyboards | Jim Ehinger |
+| Percussion | Daryll Whitlow |
+| Saxophone, Horns | Charlie Rhythm |
 | bass | Calvin Jones |
 | guitar | Tony Mathews |
 | keyboards | Jim Ehinger |
@@ -565,6 +761,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Design | Sarah Lambert |
+| Backup Vocals | Debra Laws |
+| Based on an original idea | Ron Taylor |
+| Co-Author | Charles Bevel, Dan Wheetman, Lita Gaithers, Randal   Myler, Ron Taylor |
+| Dramaturg | Lenora Inez Brown |
+| First Presented | The New 42nd Street Inc. |
+| Musical Direction | Jim Ehinger |
+| Photographer | Joan Marcus |
+| Promotions | Pro-Marketing |
+| Set Design | Robin Sanford Roberts |
+| Vocal Direction | Lita Gaithers |
 | bookwriter | Dan Wheetman |
 | dramaturg | Lenora Inez Brown |
 | music preparation | Emily Grishman |
@@ -610,13 +817,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

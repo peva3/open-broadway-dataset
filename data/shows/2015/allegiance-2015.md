@@ -13,8 +13,8 @@ dates:
   opening: "2015-11-08"
   closing: "2016-02-14"
 counts:
-  previews: null
-  performances: 0
+  previews: 37
+  performances: 111
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -177,12 +177,187 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sam Kimura; Ojii-chan"
+      performer: "George Takei"
+      person_id: "39465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Maruyama; Ensemble"
+      performer: "Aaron J Albano"
+      person_id: "481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Goto; Ensemble"
+      performer: "Marcus Choi"
+      person_id: "72220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Maruyama; Executor; Ensemble"
+      performer: "Janelle Toyomi Dote"
+      person_id: "pbp-janelletoyomidote"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Recruiting Officer; Private Evans; Big Band Singer; The Victory Trio; Ensemble"
+      performer: "Dan Horn"
+      person_id: "20664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Tanaka; Ben Masaoka; Ensemble"
+      performer: "Darren Lee"
+      person_id: "21328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Federal Agent; Private Knight; Tule Lake Guard; The Victory Trio; Ensemble"
+      performer: "Kevin Munhall"
+      person_id: "63684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Tanaka; Ensemble"
+      performer: "Rumi Oyama"
+      person_id: "96862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betsy Tanaka; Ensemble"
+      performer: "Catherine Ricafort"
+      person_id: "15446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Autumn Ogawa"
+      person_id: "7816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peggy Maruyama; Ensemble"
+      performer: "Momoko Sugai"
+      person_id: "81579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nan Goto; Ensemble"
+      performer: "Elena Wang"
+      person_id: "29261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Maruyama; Ensemble"
+      performer: "Scott Watanabe"
+      person_id: "99080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cary Tedder"
+      person_id: "15211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grocer; Director Dillon; Photographer; The Victory Trio; Ensemble"
+      performer: "Scott Wise"
+      person_id: "99089"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Hannah Campbell"
+      performer: "Belinda Allyn"
+      person_id: "9024"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Mike Masaoka"
+      performer: "Owen Johnston"
+      person_id: "86413"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Kei Kimura; Hannah Campbell"
+      performer: "Manna Nichols"
+      person_id: "71873"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Sammy Kimura"
+      performer: "Sam Tanabe"
+      person_id: "pbp-samtanabe"
+      covers: null
+      start: null
+      end: null
+    - character: "Kei Kimura"
+      performer: "Elena Wang"
+      person_id: "29261"
+      covers: null
+      start: null
+      end: null
+    - character: "Sam Kimura; Ojii-chan; Frankie Suzuki; Tatsuo Kimura"
+      performer: "Darren Lee"
+      person_id: "21328"
+      covers: null
+      start: null
+      end: null
+    - character: "Sam Kimura; Ojii-chan; Tatsuo Kimura"
+      performer: "Scott Watanabe"
+      person_id: "99080"
+      covers: null
+      start: null
+      end: null
+    - character: "Sammy Kimura"
+      performer: "Aaron J Albano"
+      person_id: "481"
+      covers: null
+      start: null
+      end: null
+    - character: "Frankie Suzuki; Mike Masaoka"
+      performer: "Marcus Choi"
+      person_id: "72220"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "music supervision, arrangements, orchestrations"
+      name: "Lynne Shankel"
+      person_id: "70517"
+    - department: "music"
+      role: "Music Director"
+      name: "Laura Bergquist"
+      person_id: "pbp-laurabergquist"
+    - department: "music"
+      role: "Conductor"
+      name: "Laura Bergquist"
+      person_id: "pbp-laurabergquist"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jeffrey Saver"
+      person_id: "54344"
+    - department: "music"
+      role: "Orchestrations"
       name: "Lynne Shankel"
       person_id: "70517"
     - department: "direction"
@@ -193,6 +368,26 @@ people:
       role: "director"
       name: "Stafford Arima"
       person_id: "100769"
+    - department: "direction"
+      role: "Director"
+      name: "Stafford Arima"
+      person_id: "100769"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Andrew Palermo"
+      person_id: "4773"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Melanie Tojio Lockyer"
+      person_id: "pbp-melanietojiolockyer"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Jenny Parsinen"
+      person_id: "pbp-jennyparsinen"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
     - department: "design"
       role: "costume design"
       name: "Alejo Vietti"
@@ -217,6 +412,90 @@ people:
       role: "sound design"
       name: "Kai Harada"
       person_id: "61692"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donyale Werle"
+      person_id: "24510"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alejo Vietti"
+      person_id: "2417"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Projection Design"
+      name: "Darrel Maloney"
+      person_id: "21308"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Heather Lockard"
+      person_id: "pbp-heatherlockard"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Sarah Jakubasz"
+      person_id: "pbp-sarahjakubasz"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Daniel Mueller"
+      person_id: "pbp-danielmueller"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Stephen Dobay"
+      person_id: "pbp-stephendobay"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Craig Napoliello"
+      person_id: "pbp-craignapoliello"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Bradley Wehrle"
+      person_id: "pbp-bradleywehrle"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Leon Dobkowski"
+      person_id: "66196"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ken Wills"
+      person_id: "pbp-kenwills"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Stephanie Celustka"
+      person_id: "101123"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Hidenori Nakajo"
+      person_id: "46940"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Joey Frangieh"
+      person_id: "pbp-joeyfrangieh"
+    - department: "design"
+      role: "Assistant Wig and Hair Designer"
+      name: "Ashley Rae Callahan"
+      person_id: "pbp-ashleyraecallahan"
   producers:
     - role: "associate producer"
       name: "Francis Rementilla"
@@ -227,9 +506,132 @@ people:
     - role: "producer"
       name: "Valiant Ventures"
       person_id: "106650"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Lorenzo Thione"
+      person_id: "pbp-lorenzothione"
+    - role: "Producer"
+      name: "Sing Out, Louise! Productions"
+      person_id: "pbp-singoutlouiseproductions"
+    - role: "Producer"
+      name: "ATA"
+      person_id: "pbp-ata"
+    - role: "Producer"
+      name: "Andrew Treagus"
+      person_id: "4811"
+    - role: "Producer"
+      name: "Mark Mugiishi/Hawaii HUI"
+      person_id: "pbp-markmugiishihawaiihui"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "Producer"
+      name: "Elliott Masie"
+      person_id: "pbp-elliottmasie"
+    - role: "Producer"
+      name: "Sandi Moran"
+      person_id: "pbp-sandimoran"
+    - role: "Producer"
+      name: "Mabuhay Productions"
+      person_id: "pbp-mabuhayproductions"
+    - role: "Producer"
+      name: "Barbara Freitag/Eric &amp; Marsi Gardiner"
+      person_id: "pbp-barbarafreitagericampmarsigardiner"
+    - role: "Producer"
+      name: "Valiant Ventures"
+      person_id: "106650"
+    - role: "Producer"
+      name: "Wendy Gillespie"
+      person_id: "pbp-wendygillespie"
+    - role: "Producer"
+      name: "David Hiatt Kraft"
+      person_id: "pbp-davidhiattkraft"
+    - role: "Producer"
+      name: "Norm &amp; Diane Blumenthal"
+      person_id: "pbp-normampdianeblumenthal"
+    - role: "Producer"
+      name: "M. Bradley Calobrace"
+      person_id: "pbp-mbradleycalobrace"
+    - role: "Producer"
+      name: "Karen Tanz"
+      person_id: "pbp-karentanz"
+    - role: "Producer"
+      name: "Gregory Rae/Mike Karns"
+      person_id: "pbp-gregoryraemikekarns"
+    - role: "Associate Producer"
+      name: "Meryl Federman"
+      person_id: "pbp-merylfederman"
+    - role: "Associate Producer"
+      name: "Francis &amp; Vanessa Rementilla"
+      person_id: "pbp-francisampvanessarementilla"
+    - role: "Associate Producer"
+      name: "Christopher Chin"
+      person_id: "pbp-christopherchin"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - role: "Stage Manager"
+      name: "Brian Bogin"
+      person_id: "12805"
+    - role: "Stage Manager"
+      name: "Rachel Miller Davis"
+      person_id: "90859"
+    - role: "Assistant Stage Manager"
+      name: "Lauren Juengel"
+      person_id: "pbp-laurenjuengel"
+  orchestra:
+    - instrument: "Keyboard 1"
+      performer: "Jeffrey Saver"
+      person_id: "54344"
+      chair: null
+    - instrument: "Trumpet/Flugelhorn"
+      performer: "Tony Kadleck"
+      person_id: "105910"
+      chair: null
+    - instrument: "Trombone/Bass Trombone"
+      performer: "Nathan Mayland"
+      person_id: "pbp-nathanmayland"
+      chair: null
+    - instrument: "Drums/Percussion/Synthesizer"
+      performer: "Joe Mowatt"
+      person_id: "56438"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Chris Kong"
+      person_id: "pbp-chriskong"
+      chair: null
+    - instrument: "Violin 1/Concert Master"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Violin 2/Viola"
+      performer: "Kiku Enomoto"
+      person_id: "pbp-kikuenomoto"
+      chair: null
+    - instrument: "Cello"
+      performer: "Eliot Bailen"
+      person_id: "pbp-eliotbailen"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jim Donica"
+      person_id: "55473"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Shea Renne"
+      person_id: "pbp-shearenne"
+      character: "Betsy Tanaka; Ensemble; No-No Girl"
+    - role: "Replacement Performer"
+      name: "Janelle Toyomi Dote"
+      person_id: "pbp-janelletoyomidote"
+      character: "No-No Girl"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-10-11"
@@ -353,12 +755,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -395,8 +793,9 @@ The musical began development in 2008 and premiered in September 2012 in San Die
 | --- | --- |
 | Opened | 2015-11-08 |
 | Previewed from | 2015-10-06 |
+| Previews | 37 |
 | Closed | 2016-02-14 |
-| Performances | unknown |
+| Performances | 111 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
@@ -410,6 +809,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Betsy Tanaka; Ensemble | Catherine Ricafort |
+| Dr. Tanaka; Ben Masaoka; Ensemble | Darren Lee |
+| Ensemble | Cary Tedder |
 | Ensemble | Catherine Ricafort |
 | Ensemble | Dan Horn |
 | Ensemble | Darren Lee |
@@ -418,36 +820,74 @@ No pre-Broadway engagement recorded.
 | Ensemble | Janelle Dote |
 | Ensemble | Manna Nichols |
 | Ensemble | Marcus Choi |
+| Ensemble | Autumn Ogawa |
 | Ensemble | Momoko Sugai |
 | Ensemble | Owen Johnston |
 | Ensemble | Belinda Allyn |
 | Ensemble | Rumi Oyama |
 | Ensemble | Scott Watanabe |
 | Ensemble | Scott Wise |
+| Federal Agent; Private Knight; Tule Lake Guard; The Victory Trio; Ensemble | Kevin Munhall |
 | Frankie Suzuki | Michael K Lee |
+| Grocer; Director Dillon; Photographer; The Victory Trio; Ensemble | Scott Wise |
 | Hannah Campbell | Katie Rose Clarke |
+| Johnny Goto; Ensemble | Marcus Choi |
 | Kei Kimura | Lea Salonga |
 | Mike Masaoka | Greg Watanabe |
+| Mr. Maruyama; Ensemble | Scott Watanabe |
+| Mrs. Maruyama; Executor; Ensemble | Janelle Toyomi Dote |
+| Mrs. Tanaka; Ensemble | Rumi Oyama |
+| Nan Goto; Ensemble | Elena Wang |
+| Peggy Maruyama; Ensemble | Momoko Sugai |
+| Recruiting Officer; Private Evans; Big Band Singer; The Victory Trio; Ensemble | Dan Horn |
 | Sam Kimura/Ojii San | George Takei |
+| Sam Kimura; Ojii-chan | George Takei |
 | Sammy Kimura | Telly Leung |
 | Tatsuo Kimura | Christopheren Nomura |
+| Tom Maruyama; Ensemble | Aaron J Albano |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Frankie Suzuki; Mike Masaoka | Marcus Choi | Understudy/Swing |
+| Kei Kimura | Elena Wang | Understudy/Swing |
+| Sam Kimura; Ojii-chan; Frankie Suzuki; Tatsuo Kimura | Darren Lee | Understudy/Swing |
+| Sam Kimura; Ojii-chan; Tatsuo Kimura | Scott Watanabe | Understudy/Swing |
+| Sammy Kimura | Aaron J Albano | Understudy/Swing |
+| Swing; Hannah Campbell | Belinda Allyn | Understudy/Swing |
+| Swing; Kei Kimura; Hannah Campbell | Manna Nichols | Understudy/Swing |
+| Swing; Mike Masaoka | Owen Johnston | Understudy/Swing |
+| Swing; Sammy Kimura | Sam Tanabe | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Betsy Tanaka; Ensemble; No-No Girl | Shea Renne | Replacement Performer |
+| No-No Girl | Janelle Toyomi Dote | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jeffrey Saver |
+| Conductor | Laura Bergquist |
+| Music Director | Laura Bergquist |
+| Orchestrations | Lynne Shankel |
 | music supervision, arrangements, orchestrations | Lynne Shankel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Jenny Parsinen |
+| Associate Director | Melanie Tojio Lockyer |
+| Choreographer | Andrew Palermo |
+| Director | Stafford Arima |
+| Fight Director | Thomas Schall |
 | choreographer | Andrew Palermo |
 | director | Stafford Arima |
 
@@ -455,6 +895,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Leon Dobkowski |
+| Assistant Lighting Designer | Ken Wills |
+| Assistant Projection Designer | Joey Frangieh |
+| Assistant Set Designer | Bradley Wehrle, Craig Napoliello, Stephen Dobay |
+| Assistant Sound Designer | Hidenori Nakajo, Stephanie Celustka |
+| Assistant Wig and Hair Designer | Ashley Rae Callahan |
+| Associate Costume Designer | Heather Lockard |
+| Associate Lighting Designer | Amanda Zieve |
+| Associate Projection Designer | Daniel Mueller, Sarah Jakubasz |
+| Associate Set Designer | Michael Carnahan |
+| Costume Design | Alejo Vietti |
+| Lighting Design | Howell Binkley |
+| Make-up Design | Joe Dulude II |
+| Projection Design | Darrel Maloney |
+| Scenic Design | Donyale Werle |
+| Sound Designer | Kai Harada |
+| Wig and Hair Design | Charles G LaPointe |
 | costume design | Alejo Vietti |
 | hair and wig design | Charles G LaPointe |
 | lighting design | Howell Binkley |
@@ -466,6 +923,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Deirdre Murphy |
+| Associate Producer | Christopher Chin, Francis &amp; Vanessa Rementilla, Meryl Federman |
+| Branding & Marketing | The Social Edge |
+| Casting | Craig Burns, Telsey + Company |
+| Company Manager | Edward J Nelson, Michelle Tamagawa |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Emily McGill, Marie Bshara, Pete Sanders, Rick Miramontez, Scott Braun |
+| Producer | ATA, Andrew Treagus, Barbara Freitag/Eric &amp; Marsi Gardiner, David Hiatt Kraft, Elliott Masie, Gregory Rae/Mike Karns, Hunter Arnold, Karen Tanz, Ken Davenport, Lorenzo Thione, M. Bradley Calobrace, Mabuhay Productions, Mark Mugiishi/Hawaii HUI, Norm &amp; Diane Blumenthal, Sandi Moran, Sing Out, Louise! Productions, Valiant Ventures, Wendy Gillespie |
 | associate producer | Francis Rementilla |
 | casting | Telsey + Company |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -474,16 +941,48 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Lauren Juengel |
+| Production Stage Manager | Peter Wolf |
+| Stage Manager | Brian Bogin, Rachel Miller Davis |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Jim Donica |
+| Cello | Eliot Bailen |
+| Drums/Percussion/Synthesizer | Joe Mowatt |
+| Keyboard 1 | Jeffrey Saver |
+| Keyboard 2 | Chris Kong |
+| Keyboard Programmer | Randy Cohen |
+| Trombone/Bass Trombone | Nathan Mayland |
+| Trumpet/Flugelhorn | Tony Kadleck |
+| Violin 1/Concert Master | Paul Woodiel |
+| Violin 2/Viola | Kiku Enomoto |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Arrangements | Lynne Shankel |
+| Assistant Dance Captain | Janelle Toyomi Dote |
+| Book | Jay Kuo, Lorenzo Thione, Marc Acito |
+| Dance Captain | Owen Johnston |
+| Fight Captain | Marcus Choi |
+| Lyrics | Jay Kuo |
+| Music | Jay Kuo |
+| Music Coordinator | Howard Joines |
+| Music Copying | Anne Kaye, Doug Houston, Kaye Houston Music |
+| Musical Supervision | Lynne Shankel |
+| Produced in association with | Jas Grewal, Peter Landin, Ron Polson |
+| Production Management | Aurora Productions |
+| Production Photographer | Matthew Murphy |
+| Production Properties Supervisor | Peter Sarafin |
+| Reed 1 | Harry Hassell |
+| Reed 2 | Rick Heckman |
+| Reed 3 | Dan Sullivan |
 | bookwriter | Lorenzon Thione |
 | music and lyrics | Jay Kuo |
 
@@ -524,14 +1023,9 @@ Kei and Frankie help lead the camp's resistance ("This Is Not Over") before Fran
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

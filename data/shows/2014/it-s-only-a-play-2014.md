@@ -13,8 +13,8 @@ dates:
   opening: "2014-10-09"
   closing: "2015-06-07"
 counts:
-  previews: null
-  performances: 0
+  previews: 48
+  performances: 274
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -79,7 +79,88 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ira Drew"
+      performer: "F Murray Abraham"
+      person_id: "33241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virginia Noyes"
+      performer: "Stockard Channing"
+      person_id: "101777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "TR Knight"
+      person_id: "102901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Hollandsworth"
+      person_id: "pbp-benhollandsworth"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maulik Pancholy"
+      person_id: "77049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nathan Lane"
+      person_id: "83930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Martin Short"
+      person_id: "75363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Katie Finneran"
+      person_id: "62755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gus P. Head"
+      performer: "Micah Stock"
+      person_id: "78395"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Frank Finger; Gus P. Head"
+      performer: "Ben Hollandsworth"
+      person_id: "pbp-benhollandsworth"
+      covers: null
+      start: null
+      end: null
+    - character: "Virginia Noyes; Julia Budder"
+      performer: "Isabel Keating"
+      person_id: "48910"
+      covers: null
+      start: null
+      end: null
+    - character: "Ira Drew; Peter Austin; James Wicker; Gus P. Head"
+      performer: "Bob Stillman"
+      person_id: "12160"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,6 +168,14 @@ people:
       role: "director"
       name: "Jack O'Brien"
       person_id: "50540"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Michael Bradshaw Flynn"
+      person_id: "pbp-michaelbradshawflynn"
     - department: "design"
       role: "costume design"
       name: "Ann Roth"
@@ -107,13 +196,149 @@ people:
       role: "scenic design"
       name: "Scott Pask"
       person_id: "99036"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Hair, Wig and Make-up Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sarah Cubbage"
+      person_id: "98709"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Justin Stasiw"
+      person_id: "pbp-justinstasiw"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
   producers:
     - role: "producer"
       name: "Peter Stern"
       person_id: "89438"
-  crew: []
+    - role: "Producer"
+      name: "Tom Kirdahy"
+      person_id: "pbp-tomkirdahy"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Morris Berchard"
+      person_id: "pbp-morrisberchard"
+    - role: "Producer"
+      name: "Susan Dietz"
+      person_id: "pbp-susandietz"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "Carl Daikeler"
+      person_id: "pbp-carldaikeler"
+    - role: "Producer"
+      name: "James Fantaci"
+      person_id: "pbp-jamesfantaci"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Barbara Freitag"
+      person_id: "8222"
+    - role: "Producer"
+      name: "Loraine Alterman Boyle"
+      person_id: "pbp-lorainealtermanboyle"
+    - role: "Producer"
+      name: "Hugh Hayes"
+      person_id: "pbp-hughhayes"
+    - role: "Producer"
+      name: "Jim Herbert"
+      person_id: "pbp-jimherbert"
+    - role: "Producer"
+      name: "Ricardo Hornos"
+      person_id: "pbp-ricardohornos"
+    - role: "Producer"
+      name: "Stephanie Kramer"
+      person_id: "pbp-stephaniekramer"
+    - role: "Producer"
+      name: "LAMS Productions, Inc."
+      person_id: "pbp-lamsproductionsinc"
+    - role: "Producer"
+      name: "Scott Landis"
+      person_id: "99011"
+    - role: "Producer"
+      name: "Mark Lee &amp; Ed Filipowski"
+      person_id: "pbp-markleeampedfilipowski"
+    - role: "Producer"
+      name: "Hal Newman"
+      person_id: "pbp-halnewman"
+    - role: "Producer"
+      name: "Roy Putrino"
+      person_id: "pbp-royputrino"
+    - role: "Producer"
+      name: "Sanford Robertson"
+      person_id: "98578"
+    - role: "Producer"
+      name: "Tom Smedes"
+      person_id: "105618"
+    - role: "Producer"
+      name: "Peter Stern"
+      person_id: "89438"
+    - role: "Producer"
+      name: "Brian Cromwell Smith"
+      person_id: "12826"
+  crew:
+    - role: "Props Supervisor"
+      name: "Buist Bickley"
+      person_id: "13458"
+    - role: "Production Stage Manager"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
+    - role: "Assistant Stage Manager"
+      name: "Chris De+Camillis"
+      person_id: "17695"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "David Beach"
+      person_id: "21527"
+      character: "Gus P. Head; Ira Drew; James Wicker; Peter Austin"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-08-31"
@@ -362,12 +587,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -405,8 +627,9 @@ It's Only a Play is a play by Terrence McNally. The play originally opened off-o
 | --- | --- |
 | Opened | 2014-10-09 |
 | Previewed from | 2014-08-28 |
+| Previews | 48 |
 | Closed | 2015-06-07 |
-| Performances | unknown |
+| Performances | 274 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Gerald Schoenfeld Theatre, New York |
@@ -421,18 +644,37 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Frank Finger | Rupert Grint |
+| Gus P. Head | Micah Stock |
+| Ira Drew | F Murray Abraham |
 | James Wicker | Nathan Lane |
 | Julia Budder | Megan Mullally |
 | Performer | F Murray Abraham |
 | Performer | Micah Stock |
 | Peter Austin | Matthew Broderick |
 | The Leading Lady | Stockard Channing |
+| Unnamed role | TR Knight |
+| Unnamed role | Katie Finneran |
+| Unnamed role | Martin Short |
+| Unnamed role | Maulik Pancholy |
+| Unnamed role | Nathan Lane |
+| Unnamed role | Ben Hollandsworth |
+| Virginia Noyes | Stockard Channing |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Frank Finger; Gus P. Head | Ben Hollandsworth | Understudy/Swing |
+| Ira Drew; Peter Austin; James Wicker; Gus P. Head | Bob Stillman | Understudy/Swing |
+| Virginia Noyes; Julia Budder | Isabel Keating | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gus P. Head; Ira Drew; James Wicker; Peter Austin | David Beach | Replacement Performer |
 
 ## Music
 
@@ -442,12 +684,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Michael Bradshaw Flynn |
+| Director | Jack O'Brien |
 | director | Jack O'Brien |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Jeffrey Hinchee |
+| Associate Costume Designer | Matthew Pachtman, Sarah Cubbage |
+| Associate Lighting Designer | Craig Stelzenmuller |
+| Associate Scenic Designer | Jerome Martin, Orit Jacoby Carroll |
+| Associate Sound Designer | Justin Stasiw |
+| Costume Design | Ann Roth |
+| Hair, Wig and Make-up Design | Campbell Young Associates |
+| Lighting Design | Philip S Rosenberg |
+| Scenic Design | Scott Pask |
+| Sound Design | Fitz Patton |
 | costume design | Ann Roth |
 | hair, wig and make-up design | Campbell Young Associates |
 | lighting designer | Philip S Rosenberg |
@@ -458,13 +712,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Promotions | AKA |
+| Assistant Company Manager | Kendall Booher |
+| Casting | Caparelliotis Casting |
+| Company Manager | Alexandra Agosta, Doug Gaeta |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | DTE Agency |
+| Press Representative | Lily Robinson, Michael Jorgensen, Rick Miramontez, Scott Braun |
+| Producer | Barbara Freitag, Brian Cromwell Smith, Caiola Productions, Carl Daikeler, Hal Newman, Hugh Hayes, Hunter Arnold, James Fantaci, Jim Herbert, Ken Davenport, LAMS Productions, Inc., Loraine Alterman Boyle, Mark Lee &amp; Ed Filipowski, Morris Berchard, Peter Stern, Ricardo Hornos, Roy Furman, Roy Putrino, Sanford Robertson, Scott Landis, Stephanie Kramer, Susan Dietz, Tom Kirdahy, Tom Smedes, Wendy Federman |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
 | producer | Peter Stern |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Chris De+Camillis |
+| Production Stage Manager | Jane Grey-Jones |
+| Props Supervisor | Buist Bickley |
 
 ## Orchestra
 
@@ -474,6 +741,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Animal Trainer | Lydia DesRoche |
+| Author's Assistant | Logan Reed |
+| Originally produced in 1985 by | Manhattan+Theatre+Club |
+| Playwright | Terrence McNally |
+| Production Photographer | Joan Marcus |
+| Rupert Grint is appearing with the permission of | Actors' Equity Association |
+| Subsequently produced by | Center Theatre Group |
+| Technical Supervisor | Hudson Theatrical Associates |
 | plawright | Terrence McNally |
 | playwright | Terrence McNally |
 
@@ -524,13 +799,9 @@ Emma, a no-nonsense taxi driver (dropped from the 2014 revival)
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

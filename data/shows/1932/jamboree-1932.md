@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-11-24"
-  closing: null
+  closing: "1932-12-01"
 counts:
   previews: null
   performances: 28
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1932-11-24"
-      end: null
+      end: "1932-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -233,6 +233,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Deputy Marshal; First \"Bar Fly\""
+      performer: "Jack Clifford"
+      person_id: "50145"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -241,12 +248,23 @@ people:
       role: "director (staging)"
       name: "Charles Friedman"
       person_id: "16313"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles Friedman"
+      person_id: "16313"
     - department: "design"
       role: "scenic designer"
       name: "Philip Gelb"
       person_id: "89721"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Philip Gelb"
+      person_id: "89721"
   producers:
     - role: "producer"
+      name: "Elizabeth Miele"
+      person_id: "29678"
+    - role: "Producer"
       name: "Elizabeth Miele"
       person_id: "29678"
   crew: []
@@ -285,7 +303,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -315,12 +332,13 @@ sources:
 | --- | --- |
 | Opened | 1932-11-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-12-01 |
 | Performances | 28 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -331,6 +349,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Deputy Marshal | Jack Clifford |
+| A Deputy Marshal; First "Bar Fly" | Jack Clifford |
 | A Gambler | Al Guin |
 | A Spokesman | John McNulty |
 | A Sucker | Charles Craig |
@@ -366,6 +385,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -374,18 +397,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles Friedman |
 | director (staging) | Charles Friedman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Philip Gelb |
 | scenic designer | Philip Gelb |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Elizabeth Miele |
 | producer | Elizabeth Miele |
 
 ## Stage Crew
@@ -400,6 +426,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material (from the novel "You Can't Win") | Jack Black |
+| Writer | Bessie Beatty, Jack Black |
 | playwright | Jack Black |
 
 ## Box Office
@@ -420,7 +448,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

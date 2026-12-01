@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1960-09-27"
       end: "1960-10-01"
@@ -101,12 +101,27 @@ people:
       role: "director (staging)"
       name: "Ronald Winston"
       person_id: "95825"
+    - department: "direction"
+      role: "Staging"
+      name: "Ronald Winston"
+      person_id: "95825"
     - department: "design"
       role: "scenic designer"
       name: "Robert Fletcher"
       person_id: "94108"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
   producers:
     - role: "producer"
+      name: "Ronald Rawson"
+      person_id: "95799"
+    - role: "Producer"
       name: "Ronald Rawson"
       person_id: "95799"
   crew:
@@ -116,6 +131,12 @@ people:
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Stage Manager"
+      name: "Frank Hamilton"
+      person_id: "35530"
   orchestra: []
   replacements: []
 box_office:
@@ -171,7 +192,7 @@ sources:
 
 # Farewell, Farewell Eugene
 
-*Original play · opened 27 September 1960 at the Hayes Theatre, New York*
+*Original play · opened 27 September 1960 at the Helen Hayes Theatre, New York*
 
 ## Run
 
@@ -179,11 +200,12 @@ sources:
 | --- | --- |
 | Opened | 1960-09-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-10-01 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -210,6 +232,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,18 +244,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ronald Winston |
 | director (staging) | Ronald Winston |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Fletcher |
+| Scenic Design | Robert Fletcher |
 | scenic designer | Robert Fletcher |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bob Ullman |
+| Producer | Ronald Rawson |
 | press representative | Bob Ullman |
 | producer | Ronald Rawson |
 
@@ -237,6 +268,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frederic de Wilde |
+| Stage Manager | Frank Hamilton |
 | production stage manager | Frederic de Wilde |
 | stage manager | Frank Hamilton |
 
@@ -248,6 +281,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Vari, Rodney Ackland |
 | playwright | John Vari |
 
 ## Box Office

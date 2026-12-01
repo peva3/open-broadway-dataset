@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-12-16"
-  closing: null
+  closing: "1938-04-23"
 counts:
   previews: null
   performances: 577
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1936-12-16"
-      end: null
+      end: "1938-04-23"
       note: null
   pre_broadway:
     flagged: false
@@ -170,6 +170,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"Tripod\" Andrews"
+      performer: "Robert E Griffith"
+      person_id: "94023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mistol\" Bottome"
+      performer: "Ezra Stone"
+      person_id: "99419"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,11 +192,22 @@ people:
       role: "director"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
+  producers:
+    - role: "Producer"
+      name: "George Abbott"
+      person_id: "38274"
   crew:
     - role: "assistant stage manager"
       name: "James Monks"
@@ -190,6 +215,15 @@ people:
     - role: "stage manager"
       name: "Robert Griffith"
       person_id: "94178"
+    - role: "Stage Manager"
+      name: "Robert E Griffith"
+      person_id: "94023"
+    - role: "Assistant Stage Manager"
+      name: "Lamar King"
+      person_id: "64534"
+    - role: "Assistant Stage Manager"
+      name: "James Monks"
+      person_id: "51927"
   orchestra: []
   replacements: []
 box_office:
@@ -224,7 +258,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -263,12 +296,13 @@ After the film's production, Reagan married Wyman in 1940. The title refers to t
 | --- | --- |
 | Opened | 1936-12-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-04-23 |
 | Performances | 577 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -279,7 +313,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Mistol" Bottome | Ezra Stone |
+| "Mistol" Bottome | Ezra Stone |
 | "Newsreel" Scott | Gerard Lewis |
+| "Tripod" Andrews | Robert E Griffith |
 | "Tripod" Andrews | Robert Griffith |
 | A. Furman Townsend, Jr. | Robert Foulk |
 | Billy Randolph | Frank Albertson |
@@ -305,6 +341,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -313,18 +353,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | director | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Robert Foulk |
+| Casting | Edith Van Cleve, Garson Kanin |
+| Company Manager | Charles Harris |
+| General Manager | Carl Fisher |
+| Press Representative | Charles Washburn |
+| Producer | George Abbott |
 | assistant press representative | Robert Foulk |
 | casting | Garson Kanin |
 | company manager | Charles Harris |
@@ -335,6 +383,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Monks, Lamar King |
+| Stage Manager | Robert E Griffith |
 | assistant stage manager | James Monks |
 | stage manager | Robert Griffith |
 
@@ -346,6 +396,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| All Musical Arrangements and Orchestra | Alexander Haas |
+| Writer | Fred F Finklehoffe, John Monks Jr. |
 | playwright | John Monks Jr. |
 
 ## Box Office
@@ -366,7 +418,6 @@ At the Virginia Military Institute, roommates Billy Randolph (Wayne Morris), Dan
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-09-02"
-  closing: null
+  closing: "1930-10-25"
 counts:
   previews: null
   performances: 63
@@ -22,7 +22,7 @@ venues:
     - name: "Royale Theatre"
       city: "New York"
       start: "1930-09-02"
-      end: null
+      end: "1930-10-25"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Tashamira"
+      person_id: "pbp-tashamira"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kay Lazell"
+      person_id: "62848"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -158,11 +172,32 @@ people:
       role: "director"
       name: "Monty Woolley"
       person_id: "81761"
+    - department: "direction"
+      role: "Director"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - department: "direction"
+      role: "Director"
+      name: "Dave Gould"
+      person_id: "21406"
+    - department: "direction"
+      role: "Director"
+      name: "Monty Woolley"
+      person_id: "81761"
   producers:
     - role: "producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
     - role: "producer (in association with)"
+      name: "Tom Weatherly"
+      person_id: "105669"
+    - role: "Producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Associated Producer"
       name: "Tom Weatherly"
       person_id: "105669"
   crew: []
@@ -201,7 +236,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -231,12 +265,13 @@ sources:
 | --- | --- |
 | Opened | 1930-09-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-10-25 |
 | Performances | 63 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Royale Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -258,16 +293,22 @@ No pre-Broadway engagement recorded.
 | Performer | Jay C Flippen |
 | Performer | Joey Ray |
 | Performer | Kay Hamill |
+| Performer | Kay Lazell |
 | Performer | Kay Lazelle |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Ned Wever |
 | Performer | Ruth Tester |
+| Performer | Tashamira |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -280,6 +321,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Dave Gould, Dwight Deere Wiman, Monty Woolley |
 | director | Monty Woolley |
 
 ## Design
@@ -290,6 +332,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Tom Weatherly |
+| Producer | Dwight Deere Wiman, William A Brady |
 | producer | Dwight Deere Wiman |
 | producer (in association with) | Tom Weatherly |
 
@@ -305,6 +349,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Dwight Deere Wiman |
+| Lyrics | Howard Dietz |
+| Music | Arthur Schwartz |
 | bookwriter | Dwight Deere Wiman |
 
 ## Box Office
@@ -325,7 +372,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

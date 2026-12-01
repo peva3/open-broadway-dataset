@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-09-27"
   opening: "1974-10-02"
   closing: "1974-10-02"
 counts:
-  previews: null
+  previews: 10
   performances: 2
   intermissions: 0
 runtime_minutes: null
@@ -142,12 +142,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Messenger; Soldier"
+      performer: "David MacEnulty"
+      person_id: "22022"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Thom Edlun"
+      person_id: "104306"
+    - department: "music"
+      role: "Incidental Music"
       name: "Thom Edlun"
       person_id: "104306"
     - department: "direction"
@@ -158,6 +169,14 @@ people:
       role: "choreographer"
       name: "Nora Peterson"
       person_id: "85210"
+    - department: "direction"
+      role: "Director"
+      name: "Eugenie Leontovich"
+      person_id: "32508"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Nora Peterson"
+      person_id: "85210"
     - department: "design"
       role: "scenic designer"
       name: "Alan Beck"
@@ -166,12 +185,34 @@ people:
       role: "lighting designer"
       name: "Lee Goldman"
       person_id: "65614"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alan Beck"
+      person_id: "1760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Thom Edlun"
+      person_id: "104306"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thom Edlun"
+      person_id: "104306"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lee Goldman"
+      person_id: "65614"
   producers:
     - role: "producer"
       name: "Catherine Ellis"
       person_id: "15364"
+    - role: "Producer"
+      name: "Catherine Ellis"
+      person_id: "15364"
   crew:
     - role: "production stage manager"
+      name: "Susan Chase"
+      person_id: "102056"
+    - role: "Production Stage Manager"
       name: "Susan Chase"
       person_id: "102056"
   orchestra: []
@@ -209,7 +250,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -236,7 +276,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1974-10-02 |
-| Previewed from | — |
+| Previewed from | 1974-09-27 |
+| Previews | 10 |
 | Closed | 1974-10-02 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -261,6 +302,7 @@ No pre-Broadway engagement recorded.
 | Jason | Richmond F Johnson |
 | Medea | Maria Oho |
 | Messenger | David MacEnulty |
+| Messenger; Soldier | David MacEnulty |
 | Nurse | Lilia Skala |
 | Second Woman | Millette Alexander |
 | Soldier | E Lynn Nickerson |
@@ -275,16 +317,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Thom Edlun |
 | composer (incidental music) | Thom Edlun |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Nora Peterson |
+| Director | Eugenie Leontovich |
 | choreographer | Nora Peterson |
 | director | Eugenie Leontovich |
 
@@ -292,6 +341,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Thom Edlun |
+| Lighting Design | Lee Goldman |
+| Scenic Design | Alan Beck |
+| Sound Design | Thom Edlun |
 | lighting designer | Lee Goldman |
 | scenic designer | Alan Beck |
 
@@ -299,6 +352,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lee Solters, Milly Schoenbaum |
+| Producer | Catherine Ellis |
 | press representative | Lee Solters |
 | producer | Catherine Ellis |
 
@@ -306,6 +361,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Susan Chase |
 | production stage manager | Susan Chase |
 
 ## Orchestra
@@ -316,6 +372,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Medea" | Euripides |
+| Based on the version | Robinson Jeffers |
+| Free adaptation of "Medea" | Eugenie Leontovich |
+| Production Coordinator | Tatiana Survillo |
 | playwright | Eugenie Leontovich |
 | production coordinator | Tatiana Survillo |
 
@@ -337,7 +397,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

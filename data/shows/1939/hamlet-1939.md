@@ -219,6 +219,125 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hamlet; Hamlet"
+      performer: "Maurice Evans"
+      person_id: "77141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gertrude; Gertrude"
+      performer: "Mady Christians"
+      person_id: "71499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claudius; Claudius"
+      performer: "Henry Edwards"
+      person_id: "46107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ophelia; Ophelia"
+      performer: "Katherine Locke"
+      person_id: "62321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fortinbras; Ghost"
+      performer: "John Barclay"
+      person_id: "56837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cornelius; Ensemble"
+      performer: "Frederic Carney"
+      person_id: "36784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francisco; Rosencrantz"
+      performer: "Lauren Gilbert"
+      person_id: "65069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reynaldo; Second Gravedigger"
+      performer: "Henry Jones"
+      person_id: "46209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ambassador; Ensemble; Gentleman"
+      performer: "George Keane"
+      person_id: "38956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernardo; Ensemble; Player; Sailor"
+      performer: "John McQuade"
+      person_id: "58133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain; Ensemble; Sailor"
+      performer: "Alfred Paschall"
+      person_id: "3027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lady in Waiting"
+      performer: "Jackson Perkins"
+      person_id: "50855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page; Player Queen"
+      performer: "Kurt Richards"
+      person_id: "64232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ambassador; Guildenstern"
+      performer: "Emmett Rogers"
+      person_id: "30968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Player"
+      performer: "Howard Wierum"
+      person_id: "47569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priest; Voltemand"
+      performer: "Walter Williams"
+      person_id: "109368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Gravedigger; Player King"
+      performer: "Rhys Williams"
+      person_id: "92400"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,16 +346,35 @@ people:
       role: "composer (incidental music)"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "direction"
       role: "director (staging)"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "direction"
+      role: "Staging"
       name: "Margaret Webster"
       person_id: "72713"
     - department: "design"
       role: "scenic designer"
       name: "David Ffolkes"
       person_id: "21728"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Ffolkes"
+      person_id: "21728"
   producers:
     - role: "producer"
+      name: "Maurice Evans"
+      person_id: "77141"
+    - role: "Producer"
       name: "Maurice Evans"
       person_id: "77141"
   crew: []
@@ -313,6 +451,7 @@ Hamlet is one of the world's most frequently performed plays, with a rich and di
 | --- | --- |
 | Opened | 1939-12-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-01-06 |
 | Performances | 40 |
 | Intermissions | 0 |
@@ -328,7 +467,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Ambassador; Ensemble; Gentleman | George Keane |
+| Ambassador; Guildenstern | Emmett Rogers |
+| Bernardo; Ensemble; Player; Sailor | John McQuade |
+| Captain; Ensemble; Sailor | Alfred Paschall |
 | Claudius | Henry Edwards |
+| Claudius; Claudius | Henry Edwards |
+| Cornelius; Ensemble | Frederic Carney |
 | Ensemble | Constance Friend |
 | Ensemble | Alexander Nicol |
 | Ensemble | Frederic Carney |
@@ -336,23 +481,34 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jessie Dimond |
 | Ensemble | June Brown |
 | Ensemble | Melvin Parks |
+| Ensemble; Lady in Waiting | Jackson Perkins |
+| Ensemble; Player | Howard Wierum |
 | First Gravedigger | Rhys Williams |
+| First Gravedigger; Player King | Rhys Williams |
 | Fortinbras | John Barclay |
+| Fortinbras; Ghost | John Barclay |
+| Francisco; Rosencrantz | Lauren Gilbert |
 | Gentleman | George Keane |
 | Gertrude | Mady Christians |
+| Gertrude; Gertrude | Mady Christians |
 | Guildenstern | Emmett Rogers |
 | Hamlet | Maurice Evans |
+| Hamlet; Hamlet | Maurice Evans |
 | Horatio | Donald Randolph |
 | Lady in Waiting | Jackson Perkins |
 | Laertes | Sydney Smith |
 | Marcellus | Donald Cameron |
 | Ophelia | Katherine Locke |
+| Ophelia; Ophelia | Katherine Locke |
 | Osric | Maury Tuckerman |
+| Page; Player Queen | Kurt Richards |
 | Player | John McQuade |
 | Player Queen | Kurt Richards |
 | Polonius | Raymond Johnson |
 | Priest | Walter Williams |
+| Priest; Voltemand | Walter Williams |
 | Reynaldo | Henry Jones |
+| Reynaldo; Second Gravedigger | Henry Jones |
 | Rosencrantz | Lauren Gilbert |
 | Sailor | Alfred Paschall |
 
@@ -362,28 +518,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Lehman Engel |
 | composer (incidental music) | Lehman Engel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Margaret Webster |
 | director (staging) | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Ffolkes |
+| Scenic Design | David Ffolkes |
 | scenic designer | David Ffolkes |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Maurice Evans |
 | producer | Maurice Evans |
 
 ## Stage Crew
@@ -398,6 +563,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

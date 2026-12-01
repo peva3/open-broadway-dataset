@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1968-10-03"
-  closing: null
+  closing: "1968-11-30"
 counts:
   previews: null
   performances: 67
@@ -22,7 +22,7 @@ venues:
     - name: "Mark Hellinger Theatre"
       city: "New York"
       start: "1968-10-03"
-      end: null
+      end: "1968-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -49,8 +49,16 @@ people:
       role: "conductor"
       name: "Stan Freeman"
       person_id: "100787"
+    - department: "music"
+      role: "Conductor"
+      name: "Stan Freeman"
+      person_id: "100787"
     - department: "design"
       role: "lighting designer"
+      name: "Joe Davis"
+      person_id: "56287"
+    - department: "design"
+      role: "Lighting Design"
       name: "Joe Davis"
       person_id: "56287"
   producers:
@@ -60,8 +68,17 @@ people:
     - role: "producer (original producer)"
       name: "Nine O'Clock Theatre"
       person_id: "84997"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Original Producer"
+      name: "Nine O'Clock Theatre"
+      person_id: "84997"
   crew:
     - role: "production stage manager"
+      name: "Bennett Thomson"
+      person_id: "9482"
+    - role: "Production Stage Manager"
       name: "Bennett Thomson"
       person_id: "9482"
   orchestra: []
@@ -99,7 +116,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -128,12 +144,13 @@ sources:
 | --- | --- |
 | Opened | 1968-10-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1968-11-30 |
 | Performances | 67 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Mark Hellinger Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -151,10 +168,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Stan Freeman |
 | conductor | Stan Freeman |
 | music arranger | Burt Bacharach |
 
@@ -166,12 +188,19 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Joe Davis |
 | lighting designer | Joe Davis |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Clayton Coots |
+| General Manager | Roy A Somlyo |
+| Original Producer | Nine O'Clock Theatre |
+| Press | John Springer Associates, Louise Weiner |
+| Producer | Alexander H Cohen |
 | advertising | Ingram Ash |
 | company manager | Clayton Coots |
 | general manager | Roy A Somlyo |
@@ -184,6 +213,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bennett Thomson |
 | production stage manager | Bennett Thomson |
 
 ## Orchestra
@@ -194,6 +224,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Comptroller | Seymour Herscher |
+| Music Arrangements | Burt Bacharach |
+| Musical Contractor | Julius Held |
+| Production Crew | Ann Levack, Sally Black |
+| Production Supervisor | Jerry Adler |
 | music contractor | Julius Held |
 | production associate | Ann Levack |
 | production supervisor | Jerry Adler |
@@ -217,7 +252,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

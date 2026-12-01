@@ -457,6 +457,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sniper; Ensemble; Vocalist"
+      performer: "Robert Beam"
+      person_id: "93750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peggy; Tot Patterson"
+      performer: "Althea Elder"
+      person_id: "4046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Marine; Ensemble; Vocalist"
+      performer: "John Hamill"
+      person_id: "57645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter; Second Marine; Ensemble; Vocalist"
+      performer: "Bill Jones"
+      person_id: "11170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith; Ensemble"
+      performer: "Edith Turgell"
+      person_id: "27220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billie; Nurse"
+      performer: "Billie Worth"
+      person_id: "11441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "TC Jones"
+      person_id: "102875"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -481,6 +530,14 @@ people:
       role: "composer"
       name: "Vernon Duke"
       person_id: "106998"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "H Clay Warnick"
+      person_id: "42547"
     - department: "direction"
       role: "choreographer"
       name: "Charles Weidman"
@@ -489,6 +546,18 @@ people:
       role: "director"
       name: "Roy Hargrave"
       person_id: "96546"
+    - department: "direction"
+      role: "Director"
+      name: "Roy Hargrave"
+      person_id: "96546"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lauretta Jefferson"
+      person_id: "65158"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Charles Weidman"
+      person_id: "17134"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -497,12 +566,31 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
       name: "Vinton Freedley"
       person_id: "107518"
+    - role: "Producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "Accordionist"
+      performer: "Eva Barcinska"
+      person_id: "32568"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -538,7 +626,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -574,6 +661,7 @@ Jackpot is an American musical with music by Vernon Duke, lyrics by Howard Dietz
 | --- | --- |
 | Opened | 1944-01-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-03-11 |
 | Performances | 69 |
 | Intermissions | 1 |
@@ -593,11 +681,14 @@ No pre-Broadway engagement recorded.
 | Assistant Bartender | Walter Monroe |
 | Betty | Betty Stuart |
 | Bill Bender | Ben Lackland |
+| Billie; Nurse | Billie Worth |
 | Connie | Connie Constant |
 | Dexter De Wolf | Houston Richards |
 | Edith | Edith Turgell |
+| Edith; Ensemble | Edith Turgell |
 | Edna | Jacqueline Susann |
 | Ensemble | T C Jones |
+| Ensemble | TC Jones |
 | Ensemble | Virginia Barnes |
 | Ensemble | Billie Dee |
 | Ensemble | Bob Ferguson |
@@ -622,6 +713,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ray Cook |
 | Ensemble | Robert Sullivan |
 | Ensemble | Sally Tepley |
+| First Marine; Ensemble; Vocalist | John Hamill |
 | Girl | Flower Hujer |
 | Hank Trimble | Allan Jones |
 | Hawley | John Kearny |
@@ -635,12 +727,15 @@ No pre-Broadway engagement recorded.
 | Nurse | Billie Worth |
 | Pat | Pat Ogden |
 | Peggy | Althea Elder |
+| Peggy; Tot Patterson | Althea Elder |
+| Reporter; Second Marine; Ensemble; Vocalist | Bill Jones |
 | Sally Madison | Nanette Fabray |
 | Second Marine | Bill Jones |
 | Sergeant Naylor | Wendell Corey |
 | Sgt. Maguire | Betty Garrett |
 | Sherry | Sherry Shadburne |
 | Sniper | Robert Beam |
+| Sniper; Ensemble; Vocalist | Robert Beam |
 | Specialty Dancer | Don Liberto |
 | Specialty Dancer | Florence Lessing |
 | Specialty Dancer | Peter Hamilton |
@@ -657,10 +752,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Max Meth |
+| Vocal Arrangements | H Clay Warnick |
 | composer | Vernon Duke |
 | lyricist | Howard Dietz |
 | music arranger | Hans Spialek |
@@ -671,6 +772,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Charles Weidman, Lauretta Jefferson |
+| Director | Roy Hargrave |
 | choreographer | Charles Weidman |
 | director | Roy Hargrave |
 
@@ -678,6 +781,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kiviette |
+| Scenic Design | Raymond Sovey, Robert Edmond Jones |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Raymond Sovey |
 
@@ -685,6 +790,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Vinton Freedley |
 | producer | Vinton Freedley |
 
 ## Stage Crew
@@ -693,12 +799,18 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Accordionist | Eva Barcinska |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Ben Roberts, Guy Bolton, Sidney Sheldon |
+| Lyrics | Howard Dietz |
+| Music | Vernon Duke |
+| Musical Arrangement | Hans Spialek, Robert Russell Bennett, Vernon Duke |
 | bookwriter | Sidney Sheldon |
 
 ## Box Office
@@ -721,7 +833,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.

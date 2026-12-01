@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-04-14"
   opening: "1998-04-23"
   closing: "1999-03-14"
 counts:
-  previews: null
+  previews: 19
   performances: 365
   intermissions: 0
 runtime_minutes: null
@@ -58,6 +58,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Kate Burton"
+      person_id: "62001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Murphy Carley"
+      person_id: "pbp-christophermurphycarley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stevie Ray Dallimore"
+      person_id: "101739"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -68,6 +89,10 @@ people:
       person_id: "86546"
     - department: "direction"
       role: "director"
+      name: "Garry Hynes"
+      person_id: "37653"
+    - department: "direction"
+      role: "Director"
       name: "Garry Hynes"
       person_id: "37653"
     - department: "design"
@@ -90,6 +115,30 @@ people:
       role: "associate lighting designer"
       name: "Neil Austin"
       person_id: "84098"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Francis O'Connor"
+      person_id: "35061"
+    - department: "design"
+      role: "Costume Design"
+      name: "Francis O'Connor"
+      person_id: "35061"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Ormerod"
+      person_id: "9265"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Murphy"
+      person_id: "22089"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Neil Austin"
+      person_id: "84098"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -103,6 +152,36 @@ people:
     - role: "producer"
       name: "Randall L Wreghitt"
       person_id: "91297"
+    - role: "Producer"
+      name: "Atlantic Theater Company"
+      person_id: "pbp-atlantictheatercompany"
+    - role: "Producer"
+      name: "Randall L Wreghitt"
+      person_id: "91297"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "Steven M Levy"
+      person_id: "101681"
+    - role: "Producer"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Producer"
+      name: "Julian Schlossberg"
+      person_id: "61107"
+    - role: "Producer"
+      name: "Norma Langworthy"
+      person_id: "pbp-normalangworthy"
+    - role: "Associate Producer"
+      name: "Charles Whitehead"
+      person_id: "17153"
+    - role: "Original Producer"
+      name: "The Druid Theatre Company"
+      person_id: "pbp-thedruidtheatrecompany"
+    - role: "Original Producer"
+      name: "The Royal Court Theatre"
+      person_id: "pbp-theroyalcourttheatre"
   crew:
     - role: "production manager"
       name: "Arthur Siccardi"
@@ -113,6 +192,15 @@ people:
     - role: "production stage manager"
       name: "Matthew Silver"
       person_id: "76773"
+    - role: "Production Manager"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Production Stage Manager"
+      name: "Matthew Silver"
+      person_id: "76773"
+    - role: "Stage Manager"
+      name: "Darcy Stephens"
+      person_id: "21258"
   orchestra: []
   replacements: []
 box_office:
@@ -476,7 +564,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
@@ -517,7 +604,8 @@ The original London production was nominated for Best New Play at the 1997 Laure
 | Field | Value |
 | --- | --- |
 | Opened | 1998-04-23 |
-| Previewed from | — |
+| Previewed from | 1998-04-14 |
+| Previews | 19 |
 | Closed | 1999-03-14 |
 | Performances | 365 |
 | Intermissions | 0 |
@@ -537,12 +625,19 @@ No pre-Broadway engagement recorded.
 | Maureen Folan | Marie Mullen |
 | Pato Dooley | Brian F O'Byrne |
 | Ray Dooley | Tom Murphy |
+| Unnamed role | Stevie Ray Dallimore |
+| Unnamed role | Kate Burton |
+| Unnamed role | Christopher Murphy Carley |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -554,12 +649,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Garry Hynes |
 | director | Garry Hynes |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Neil Austin |
+| Costume Design | Francis O'Connor |
+| Lighting Design | Ben Ormerod |
+| Scenic Design | Francis O'Connor |
+| Sound Design | David Murphy, Peter Fitzgerald |
 | associate lighting designer | Neil Austin |
 | lighting designer | Ben Ormerod |
 | scenic designer | Francis O'Connor |
@@ -570,6 +671,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Producer | Charles Whitehead |
+| Company Manager | Victoria Stevenson |
+| General Manager | Soloway/Levy Productions, Inc. |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Pro-Marketing |
+| Original Producer | The Druid Theatre Company, The Royal Court Theatre |
+| Press Representative | Amy Nieporent, Andy Shearer, Chris Boneau, James Sapp, Susanne Tighe |
+| Producer | Atlantic Theater Company, Chase Mishkin, Julian Schlossberg, Leonard Soloway, Norma Langworthy, Randall L Wreghitt, Steven M Levy |
+| U.S. Casting | Bernard Telsey |
 | advertising | Grey Advertising |
 | associate producer | Charles Whitehead |
 | company manager | Victoria Stevenson |
@@ -584,6 +695,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Arthur P Siccardi |
+| Production Stage Manager | Matthew Silver |
+| Stage Manager | Darcy Stephens |
 | production manager | Arthur Siccardi |
 | production stage manager | Matthew Silver |
 | stage manager | Darcy Stephens |
@@ -596,6 +710,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Music | Paddy Cunneen |
+| Photographer | Carol Rosegg |
+| Playwright | Martin McDonagh |
+| Promotions | Pro-Marketing |
+| Special Effects | Gregory Meeh |
 | playwright | Martin McDonagh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -641,7 +760,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.

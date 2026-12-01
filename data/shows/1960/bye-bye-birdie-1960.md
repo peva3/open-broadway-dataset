@@ -367,7 +367,347 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Rose Grant"
+      performer: "Chita Rivera"
+      person_id: "17643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gretchen Wyler"
+      person_id: "42091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dick Patterson"
+      person_id: "23510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gene Rayburn"
+      person_id: "pbp-generayburn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deborah Sue; Teen Trio"
+      performer: "Jessica Albright"
+      person_id: "55145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dish Washer; Neighbor"
+      performer: "Ed Becker"
+      person_id: "26530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha Louise; Teen Trio"
+      performer: "Vicki Belmonte"
+      person_id: "107089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles F. Maude; Neighbor"
+      performer: "George Blackwell"
+      person_id: "38387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cheerleader; Suzie"
+      performer: "Lynn Bowin"
+      person_id: "70411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guitar Man"
+      performer: "Kenny Burrell"
+      person_id: "63495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter; Shriner"
+      performer: "John Coyle"
+      person_id: "57178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karl"
+      performer: "Jerry Dodge"
+      person_id: "54917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ursula Merkle"
+      performer: "Barbara Doherty"
+      person_id: "8200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freddie"
+      performer: "Tracy Everitt"
+      person_id: "106070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter; Shriner"
+      performer: "Don Farnworth"
+      person_id: "23957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shriner"
+      performer: "Bud Fleming"
+      person_id: "13375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol"
+      performer: "Penny Ann Green"
+      person_id: "88767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor's Wife; Neighbor"
+      performer: "Amelia Haas"
+      person_id: "4257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bar Customer; Neighbor; Reporter"
+      performer: "Lee Howard"
+      person_id: "65633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Sullivan's Voice"
+      performer: "William Jordan"
+      person_id: "110965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cheerleader; Linda"
+      performer: "Judy Keirn"
+      person_id: "60796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor; Shriner"
+      performer: "Allen Knowles"
+      person_id: "3781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor; Shriner"
+      performer: "Kazimir Kokic"
+      person_id: "62924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry"
+      performer: "Ed Kresley"
+      person_id: "26588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice; Sad Girl"
+      performer: "Sharon Lerit"
+      person_id: "99533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor"
+      performer: "Jeannine Masterson"
+      person_id: "54113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "TV Stage Manager"
+      performer: "Tony Mordente"
+      person_id: "105939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bar Customer; Neighbor"
+      performer: "Oran Osburn"
+      person_id: "86105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margie Ann; Teen Trio"
+      performer: "Louise Quick"
+      person_id: "69585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Henkel"
+      performer: "Charles Nelson Reilly"
+      person_id: "16781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter; Shriner"
+      performer: "Jimmy Sisco"
+      person_id: "55703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur"
+      performer: "Bob Spencer"
+      person_id: "12155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harvey"
+      performer: "Dean Stolber"
+      person_id: "22595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Sad Girl; Helen"
+      performer: "Karin Wolfe"
+      person_id: "61866"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Rose Grant"
+      performer: "Carmen Alvarez"
+      person_id: "14601"
+      covers: null
+      start: null
+      end: null
+    - character: "Albert Peterson"
+      performer: "Charles Nelson Reilly"
+      person_id: "16781"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Penny Ann Green"
+      person_id: "88767"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Ed Kresley"
+      person_id: "26588"
+      covers: null
+      start: null
+      end: null
+    - character: "Ursula Merkle"
+      performer: "Jessica Albright"
+      person_id: "55145"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles F. Maude"
+      performer: "Ed Becker"
+      person_id: "26530"
+      covers: null
+      start: null
+      end: null
+    - character: "Gloria Rasputin"
+      performer: "Lynn Bowin"
+      person_id: "70411"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayor"
+      performer: "Don Farnworth"
+      person_id: "23957"
+      covers: null
+      start: null
+      end: null
+    - character: "How to Kill a Man Ballet"
+      performer: "Bud Fleming"
+      person_id: "13375"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Merkle"
+      performer: "Amelia Haas"
+      person_id: "4257"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Henkel; Mr. MacAfee"
+      performer: "Lee Howard"
+      person_id: "65633"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. MacAfee"
+      performer: "Jeannine Masterson"
+      person_id: "54113"
+      covers: null
+      start: null
+      end: null
+    - character: "Mae Peterson"
+      performer: "Pat McEnnis"
+      person_id: "86832"
+      covers: null
+      start: null
+      end: null
+    - character: "Harvey"
+      performer: "Bob Spencer"
+      person_id: "12155"
+      covers: null
+      start: null
+      end: null
+    - character: "Hugo Peabody; Randolph MacAfee"
+      performer: "Dean Stolber"
+      person_id: "22595"
+      covers: null
+      start: null
+      end: null
+    - character: "TV Stage Manager"
+      performer: "Michael Vita"
+      person_id: "79264"
+      covers: null
+      start: null
+      end: null
+    - character: "Kim MacAfee"
+      performer: "Karin Wolfe"
+      person_id: "61866"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -395,6 +735,18 @@ people:
       role: "orchestrator"
       name: "Robert Ginzler"
       person_id: "94155"
+    - department: "music"
+      role: "Musical Director"
+      name: "Elliot Lawrence"
+      person_id: "30056"
+    - department: "music"
+      role: "Musical Director"
+      name: "Sherman Frank"
+      person_id: "99788"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Ginzler"
+      person_id: "94155"
     - department: "direction"
       role: "associate choreographer"
       name: "Gene Bayliss"
@@ -403,6 +755,18 @@ people:
       role: "director"
       name: "Gower Champion"
       person_id: "41384"
+    - department: "direction"
+      role: "Director"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Gene Bayliss"
+      person_id: "37900"
     - department: "design"
       role: "hair designer"
       name: "Ernest Adler"
@@ -415,6 +779,22 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer"
       name: "Edward Padula"
@@ -422,6 +802,9 @@ people:
     - role: "producer (in association with)"
       name: "L Slade Brown"
       person_id: "64400"
+    - role: "Producer"
+      name: "Edward Padula"
+      person_id: "28192"
   crew:
     - role: "assistant stage manager"
       name: "Elsa Walden"
@@ -429,8 +812,61 @@ people:
     - role: "production stage manager"
       name: "Michael Thoma"
       person_id: "79226"
+    - role: "Production Stage Manager"
+      name: "Michael Thoma"
+      person_id: "79226"
+    - role: "Stage Manager"
+      name: "Edward Nayor"
+      person_id: "28169"
+    - role: "Stage Manager"
+      name: "Elsa Walden"
+      person_id: "30278"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jill Choder"
+      person_id: "55371"
+      character: "Another Sad Girl"
+    - role: "Replacement Performer"
+      name: "Marilyn Siskin"
+      person_id: "pbp-marilynsiskin"
+      character: "Another Sad Girl; Helen"
+    - role: "Replacement Performer"
+      name: "Beth Howland"
+      person_id: "10309"
+      character: "Carol; Swing"
+    - role: "Replacement Performer"
+      name: "Bob Mariano"
+      person_id: "12080"
+      character: "Harvey; Hugo Peabody; Randolph MacAfee"
+    - role: "Replacement Performer"
+      name: "Vicki Belmonte"
+      person_id: "107089"
+      character: "Kim MacAfee"
+    - role: "Replacement Performer"
+      name: "Lori Rogers"
+      person_id: "68652"
+      character: "Nancy"
+    - role: "Replacement Performer"
+      name: "Patti Mariano"
+      person_id: "87356"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Barry Pearl"
+      person_id: "8583"
+      character: "Randolph MacAfee"
+    - role: "Replacement Performer"
+      name: "Bill Joyce"
+      person_id: "11172"
+      character: "Reporter; Shriner; Mayor"
+    - role: "Replacement Performer"
+      name: "Kay Cole"
+      person_id: "62820"
+      character: "Sad Girl"
+    - role: "Replacement Performer"
+      name: "Jacqueline Mayro"
+      person_id: "50974"
+      character: "Ursula Merkle"
 box_office:
   source: null
   first_week: null
@@ -581,7 +1017,7 @@ awards:
     result: "nominated"
     recipient: "Robert Randolph"
     recipient_type: "person"
-    person_id: null
+    person_id: "94704"
     productions:
       - "Bye, Bye Birdie"
     production_ids:
@@ -595,11 +1031,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -638,6 +1072,7 @@ The original 1960–61 Broadway production was a Tony Award–winning success. I
 | --- | --- |
 | Opened | 1960-04-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-10-07 |
 | Performances | 607 |
 | Intermissions | 1 |
@@ -654,12 +1089,25 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Albert Peterson | Dick Van+Dyke |
+| Alice; Sad Girl | Sharon Lerit |
 | Another Sad Girl | Karin Wolfe |
+| Another Sad Girl; Helen | Karin Wolfe |
+| Arthur | Bob Spencer |
 | Bar Customer | Oran Osburn |
+| Bar Customer; Neighbor | Oran Osburn |
+| Bar Customer; Neighbor; Reporter | Lee Howard |
+| Carol | Penny Ann Green |
+| Charles F. Maude; Neighbor | George Blackwell |
+| Cheerleader; Linda | Judy Keirn |
+| Cheerleader; Suzie | Lynn Bowin |
 | Conductor | Kasimir Kokich |
+| Conductor; Shriner | Kazimir Kokic |
 | Conrad Birdie | Dick Gautier |
 | Deborah Sue | Jessica Albright |
+| Deborah Sue; Teen Trio | Jessica Albright |
+| Dish Washer; Neighbor | Ed Becker |
 | Ed Sullivan's Voice | Will Jordan |
+| Ed Sullivan's Voice | William Jordan |
 | Ensemble/Other Roles | Tony Mordente |
 | Ensemble/Other Roles | Tracy Everitt |
 | Ensemble/Other Roles | Vicki Belmonte |
@@ -677,41 +1125,98 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Lee Howard |
 | Ensemble/Other Roles | Louise Quick |
 | Ensemble/Other Roles | Penny Ann Green |
+| Freddie | Tracy Everitt |
 | Gloria Rasputin | Norma Richardson |
+| Guitar Man | Kenny Burrell |
 | Harold | Michael Vita |
+| Harvey | Dean Stolber |
+| Henry | Ed Kresley |
 | Hugo Peabody | Michael J Pollard |
+| Karl | Jerry Dodge |
 | Kim MacAfee | Susan Watson |
 | Linda | Judy Keirn |
 | Mae Peterson | Kay Medford |
+| Margie Ann; Teen Trio | Louise Quick |
+| Martha Louise; Teen Trio | Vicki Belmonte |
+| Mayor's Wife; Neighbor | Amelia Haas |
+| Mayor; Shriner | Allen Knowles |
+| Mr. Henkel | Charles Nelson Reilly |
 | Mr. MacAfee | Paul Lynde |
 | Mrs. MacAfee | Marijane Maricle |
 | Mrs. Merkle | Pat McEnnis |
 | Nancy | Marissa Mason |
 | Neighbor | Ed Becker |
 | Neighbor | George Blackwell |
+| Neighbor | Jeannine Masterson |
 | Old Woman | Dori Davis |
 | Penelope Ann | Lada Edmund |
 | Peyton | Gary Howe |
 | Randolph MacAfee | Johnny Borden |
 | Reporter | Don Farnworth |
 | Reporter | Jimmy Sisco |
+| Reporter; Shriner | Don Farnworth |
+| Reporter; Shriner | Jimmy Sisco |
+| Reporter; Shriner | John Coyle |
 | Rose Alvarez | Chita Rivera |
 | Rose Grant | Carmen Alvarez |
+| Rose Grant | Chita Rivera |
 | Sad Girl | Sharon Lerit |
+| Shriner | Bud Fleming |
 | Shriner | Dick Crowley |
 | Suzie | Lynn Bowin |
+| TV Stage Manager | Tony Mordente |
+| Unnamed role | Dick Patterson |
+| Unnamed role | Gretchen Wyler |
+| Unnamed role | Gene Rayburn |
 | Ursula Merkel | Barbara Doherty |
+| Ursula Merkle | Barbara Doherty |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albert Peterson | Charles Nelson Reilly | Understudy/Swing |
+| Charles F. Maude | Ed Becker | Understudy/Swing |
+| Gloria Rasputin | Lynn Bowin | Understudy/Swing |
+| Harvey | Bob Spencer | Understudy/Swing |
+| How to Kill a Man Ballet | Bud Fleming | Understudy/Swing |
+| Hugo Peabody; Randolph MacAfee | Dean Stolber | Understudy/Swing |
+| Kim MacAfee | Karin Wolfe | Understudy/Swing |
+| Mae Peterson | Pat McEnnis | Understudy/Swing |
+| Mayor | Don Farnworth | Understudy/Swing |
+| Mr. Henkel; Mr. MacAfee | Lee Howard | Understudy/Swing |
+| Mrs. MacAfee | Jeannine Masterson | Understudy/Swing |
+| Mrs. Merkle | Amelia Haas | Understudy/Swing |
+| Rose Grant | Carmen Alvarez | Understudy/Swing |
+| Swing | Ed Kresley | Understudy/Swing |
+| Swing | Penny Ann Green | Understudy/Swing |
+| TV Stage Manager | Michael Vita | Understudy/Swing |
+| Ursula Merkle | Jessica Albright | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Another Sad Girl | Jill Choder | Replacement Performer |
+| Another Sad Girl; Helen | Marilyn Siskin | Replacement Performer |
+| Carol; Swing | Beth Howland | Replacement Performer |
+| Harvey; Hugo Peabody; Randolph MacAfee | Bob Mariano | Replacement Performer |
+| Kim MacAfee | Vicki Belmonte | Replacement Performer |
+| Nancy | Lori Rogers | Replacement Performer |
+| Performer | Patti Mariano | Replacement Performer |
+| Randolph MacAfee | Barry Pearl | Replacement Performer |
+| Reporter; Shriner; Mayor | Bill Joyce | Replacement Performer |
+| Sad Girl | Kay Cole | Replacement Performer |
+| Ursula Merkle | Jacqueline Mayro | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Robert Ginzler |
+| Musical Director | Elliot Lawrence, Sherman Frank |
 | assistant conductor | Don Plumby |
 | composer | Charles Strouse |
 | dance music arranger | John Morris |
@@ -723,6 +1228,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Gene Bayliss |
+| Choreographer | Gower Champion |
+| Director | Gower Champion |
 | associate choreographer | Gene Bayliss |
 | director | Gower Champion |
 
@@ -730,6 +1238,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Hair Design | Ernest Adler |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Robert Randolph |
 | costume designer | Miles White |
 | hair designer | Ernest Adler |
 | lighting designer | Peggy Clark |
@@ -738,6 +1250,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Michael Goldreyer |
+| General Manager | Robert Rapport |
+| Press Representative | Reuben Rabinovitch |
+| Producer | Edward Padula |
 | advertising | Ingram Ash |
 | general manager | Robert Rapport |
 | press representative | Reuben Rabinovitch |
@@ -748,6 +1265,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Thoma |
+| Stage Manager | Edward Nayor, Elsa Walden |
 | assistant stage manager | Elsa Walden |
 | production stage manager | Michael Thoma |
 
@@ -759,6 +1278,19 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional scoring | Elliot Lawrence |
+| Book | Michael Stewart |
+| Dance Arrangements | John Morris |
+| Film Sequences | Robert J. McCarty |
+| Film Sequences in Association with | Robert Gaffney |
+| Head Copyist | Scott Fisher |
+| Lyrics | Lee Adams |
+| Music | Charles Strouse |
+| Musical Contractor | Stanley Fishelson |
+| Photographer | Friedman-Abeles |
+| Produced in Association With | L Slade Brown |
+| Production Coordinator | Duane Camp |
+| Vocal Coach | Dori Davis |
 | assistant to mr. champion | Tony Mordente |
 | assistant to mr. white | Elinor Robbins |
 | bookwriter | Michael Stewart |
@@ -809,13 +1341,12 @@ Despite plans to re-film the broadcast, Rosie and Kim resolve to leave Albert an
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

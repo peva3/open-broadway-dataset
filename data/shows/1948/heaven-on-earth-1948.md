@@ -408,6 +408,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Commissioner Frobisher"
+      performer: "Irwin Corey"
+      person_id: "90450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Blandings; Singer"
+      performer: "Betty George"
+      person_id: "10608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Lover"
+      performer: "June Graham"
+      person_id: "61429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butch; Singer"
+      performer: "Bill Hogue"
+      person_id: "11159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Fannie Frobisher"
+      performer: "Caren Marsh"
+      person_id: "14192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Slim"
+      performer: "Remi Martell"
+      person_id: "92103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Florabelle Frobisher"
+      performer: "Ruth Merman"
+      person_id: "97320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dippy; Radio Engineer; Singer"
+      performer: "Jack Russell"
+      person_id: "50622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer O'Brien; Singer"
+      performer: "Bert Sheldon"
+      person_id: "9915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Clabber"
+      performer: "Claude Stroud"
+      person_id: "90492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jack WIlkins"
+      person_id: "pbp-jackwilkins"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -436,6 +513,14 @@ people:
       role: "lyricist (additional)"
       name: "Norman Zeno"
       person_id: "85531"
+    - department: "music"
+      role: "Musical Director"
+      name: "H Clay Warnick"
+      person_id: "42547"
+    - department: "music"
+      role: "Vocal Arrangements and Direction"
+      name: "Hugh Martin"
+      person_id: "47705"
     - department: "direction"
       role: "director"
       name: "John Murray Anderson"
@@ -444,6 +529,26 @@ people:
       role: "choreographer"
       name: "Nick Castle"
       person_id: "84649"
+    - department: "direction"
+      role: "Director"
+      name: "John Murray Anderson"
+      person_id: "58216"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Nick Castle"
+      person_id: "84649"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Murray Anderson"
+      person_id: "58216"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
   producers:
     - role: "producer"
       name: "Monte Proser"
@@ -451,6 +556,9 @@ people:
     - role: "producer (in association with)"
       name: "Ned C Litwack"
       person_id: "84034"
+    - role: "Producer"
+      name: "Monte Proser"
+      person_id: "81743"
   crew: []
   orchestra: []
   replacements: []
@@ -516,6 +624,7 @@ sources:
 | --- | --- |
 | Opened | 1948-09-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-09-25 |
 | Performances | 12 |
 | Intermissions | 1 |
@@ -532,6 +641,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Butch | Bill Hogue |
+| Butch; Singer | Bill Hogue |
+| Commissioner Frobisher | Irwin Corey |
 | Commissioner Frobisher | Irwin Corey |
 | Dancer | Carol Lee |
 | Dancer | Cece Eames |
@@ -553,6 +664,11 @@ No pre-Broadway engagement recorded.
 | Dancer | Ray Johnson |
 | Dancer | Red Knight |
 | Dancer | Remi Martel |
+| Dancer | Jack WIlkins |
+| Dancer; Fannie Frobisher | Caren Marsh |
+| Dancer; Florabelle Frobisher | Ruth Merman |
+| Dancer; Slim | Remi Martell |
+| Dippy; Radio Engineer; Singer | Jack Russell |
 | Fannie Frobisher | Caren Marsh |
 | Florabelle Frobisher | Ruth Merman |
 | Friday | Dorothy Jarnac |
@@ -564,8 +680,11 @@ No pre-Broadway engagement recorded.
 | Magistrate Kennedy | Dick Bernie |
 | Mary Brooks | Barbara Nunn |
 | Mrs. Frobisher | Nina Varela |
+| Officer Blandings; Singer | Betty George |
+| Officer Clabber | Claude Stroud |
 | Officer Clabber | Claude Stroud |
 | Officer Jonesy | Dorothy Keller |
+| Officer O'Brien; Singer | Bert Sheldon |
 | Punchy | Danny Drayson |
 | Radio Engineer | Jack Russell |
 | Sailor | Billy Parsons |
@@ -584,6 +703,7 @@ No pre-Broadway engagement recorded.
 | Singer | Lucille Udovick |
 | Singer | Pearl Hacker |
 | Singer | Bert Sheldon |
+| The Lover | June Graham |
 | The Lover | Richard D'Arcy |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -592,10 +712,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | H Clay Warnick |
+| Vocal Arrangements and Direction | Hugh Martin |
 | bookwriter/lyricist | Barry Trivers |
 | composer | Jay Gorney |
 | dance music arranger | Alan Morand |
@@ -607,17 +733,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Nick Castle |
+| Director | John Murray Anderson |
 | choreographer | Nick Castle |
 | director | John Murray Anderson |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Lighting Design | John Murray Anderson |
+| Scenic Design | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Monte Proser |
 | producer | Monte Proser |
 | producer (in association with) | Ned C Litwack |
 
@@ -633,6 +766,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional lyrics | Norman Zeno |
+| Book | Barry Trivers |
+| Lyrics | Barry Trivers |
+| Music | Jay Gorney |
+| Music Arrangements | Don Walker, Robert Russell Bennett |
+| Musical Adaptation for Dances | Alan Morand |
+| Production Supervisor | Eddie Dowling |
 | music arrangements | Don Walker |
 | scenery/costumes | Raoul Pène+Du+Bois |
 

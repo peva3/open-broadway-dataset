@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1944-08-02"
       end: "1945-01-13"
@@ -443,6 +443,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Corporal Joe; Prince Potemkin"
+      performer: "Joel Ashley"
+      person_id: "56563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Dronsky"
+      performer: "Phillip C Jones"
+      person_id: "89900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ambassador Murad Pasha"
+      performer: "Don Deleo"
+      person_id: "23945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chamberlain; Semyonev"
+      performer: "Victor Finney"
+      person_id: "107156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Admiral Semechkin"
+      performer: "William H Malone"
+      person_id: "110758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pugacheff"
+      performer: "Bern Hoffman"
+      person_id: "9553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greg; Gregory Orloff"
+      performer: "Philip Huston"
+      person_id: "89749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Panin"
+      performer: "Charles K Gerard"
+      person_id: "16545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexis Orloff; Jim"
+      performer: "Hubert Long"
+      person_id: "47614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "George Anderson"
+      person_id: "pbp-georgeanderson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Councillor"
+      performer: "Robert G. Morse"
+      person_id: "pbp-robertgmorse"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -455,6 +532,14 @@ people:
       role: "director (staging)"
       name: "Roy Hargrave"
       person_id: "96546"
+    - department: "direction"
+      role: "Staging"
+      name: "Roy Hargrave"
+      person_id: "96546"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Margaret Sande"
+      person_id: "72639"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -463,8 +548,23 @@ people:
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mary Percy Schenck"
+      person_id: "76173"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
+      name: "Michael Todd"
+      person_id: "79229"
+    - role: "Producer"
       name: "Michael Todd"
       person_id: "79229"
   crew: []
@@ -528,7 +628,7 @@ sources:
 
 # Catherine Was Great
 
-*Original play · opened 02 August 1944 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 02 August 1944 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -543,11 +643,12 @@ West claimed to have received a psychic message from Catherine the Great "urging
 | --- | --- |
 | Opened | 1944-08-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-01-13 |
 | Performances | 191 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -558,35 +659,45 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Admiral Semechkin | William H Malone |
 | Admiral Semechkin | William Malone |
 | Alexis Orloff | Hubert Long |
+| Alexis Orloff; Jim | Hubert Long |
 | Ambassador Choiseul | Owen Coll |
 | Ambassador Murad Pasha | Don De Leo |
+| Ambassador Murad Pasha | Don Deleo |
 | Captain Danilov | Don Gibson |
 | Captain Dronsky | Philip Cary Jones |
+| Captain Dronsky | Phillip C Jones |
 | Catherine II | Mae West |
 | Chamberlain | Victor Finney |
 | Chamberlain | Michael Spreder |
+| Chamberlain; Semyonev | Victor Finney |
 | Chechkofski | Dayton Lummis |
 | Chief Chamberlain | John Stephen |
 | Chimneysweep | Lester Towne |
+| Corporal Joe; Prince Potemkin | Joel Ashley |
 | Councillor | William C Tubbs |
 | Councillor | Charles Hart |
 | Councillor | Albert Bayne |
 | Councillor | Frank Stevens |
 | Councillor | Joseph R Mann |
 | Councillor | Robert Morse |
+| Councillor | Robert G. Morse |
 | Count Nikolai Mirovich | Coburn Goodwin |
 | Count Panin | Charles Gerrard |
+| Count Panin | Charles K Gerard |
 | English Ambassador | Henry Vincent |
 | Florian | Ray Bourbon |
 | Greg | Philip Huston |
+| Greg; Gregory Orloff | Philip Huston |
 | Guard | Eden Burrows |
 | Guard | "i" George Anderson |
 | Guard | Jerry Lucas |
 | Guard | John Frederick |
 | Guard | Ramond Stenzi |
 | Guard | Richard Spohr |
+| Guard | George Anderson |
 | Innkeeper | Harry Bodin |
 | Ivan VI | Michael Bey |
 | Lady-in-Waiting | Edna Eckert |
@@ -602,6 +713,7 @@ No pre-Broadway engagement recorded.
 | Page Boy | Buddy Millard |
 | Page Boy | Dickie Millard |
 | Prince Potemkin | Joel Ashley |
+| Pugacheff | Bern Hoffman |
 | Pugacheff | Bernard Hoffman |
 | Roy | Mischa Tonken |
 | Soldier | William Skelton |
@@ -624,6 +736,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -632,6 +748,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Margaret Sande |
+| Staging | Roy Hargrave |
 | choreographer | Margaret Sande |
 | director (staging) | Roy Hargrave |
 
@@ -639,6 +757,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps, Mary Percy Schenck |
+| Scenic Design | Howard Bay |
 | costume designer | Ernest Schrapps |
 | scenic designer | Howard Bay |
 
@@ -646,6 +766,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Michael Todd |
 | producer | Michael Todd |
 
 ## Stage Crew
@@ -660,6 +781,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Mae West |
 | playwright | Mae West |
 
 ## Box Office

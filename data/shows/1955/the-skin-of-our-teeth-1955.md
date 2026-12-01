@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1955-08-17"
       end: "1955-09-03"
@@ -233,6 +233,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Antrobus"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dinosaur; Ivy"
+      performer: "Vinie Burrows"
+      person_id: "107505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Emily Cobb"
+      person_id: "pbp-emilycobb"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Bailey; Homer"
+      performer: "Howard Fischer"
+      person_id: "47406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Broadcast Official"
+      performer: "Earl George"
+      person_id: "26382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bingo Caller; Hester; Miss M. Muse"
+      performer: "Maud Scheerer"
+      person_id: "76913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chair Pusher; Judge; Mr. Tremayne"
+      performer: "Frank Silvera"
+      person_id: "35959"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -241,6 +290,14 @@ people:
       role: "director"
       name: "Alan Schneider"
       person_id: "1926"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "ANTA Theatre Managing Director"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - department: "design"
       role: "costume designer"
       name: "Helene Pons"
@@ -249,10 +306,28 @@ people:
       role: "scenic designer"
       name: "Lester Polakov"
       person_id: "66863"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
   crew:
     - role: "assistant stage manager"
       name: "Frank Hamilton"
@@ -260,8 +335,21 @@ people:
     - role: "stage manager"
       name: "Philip Mathias"
       person_id: "89789"
+    - role: "Stage Manager"
+      name: "Philip Mathias"
+      person_id: "89789"
+    - role: "Assistant Stage Manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+    - role: "Assistant Stage Manager"
+      name: "Frank Hamilton"
+      person_id: "35530"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Frank Hamilton"
+      person_id: "35530"
+      character: "Doctor"
 box_office:
   source: null
   first_week: null
@@ -318,7 +406,7 @@ sources:
 
 # The Skin of Our Teeth
 
-*Revival play · opened 17 August 1955 at the ANTA Washington Square Theatre, New York*
+*Revival play · opened 17 August 1955 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -331,11 +419,12 @@ The phrase used as the title comes from the King James Bible, Job 19:20: "My bon
 | --- | --- |
 | Opened | 1955-08-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-09-03 |
 | Performances | 22 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -347,8 +436,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Announcer | Earl George |
+| Announcer; Broadcast Official | Earl George |
 | Ass't Broadcast Official | Frank Hamilton |
 | Bingo Caller | Maud Scheerer |
+| Bingo Caller; Hester; Miss M. Muse | Maud Scheerer |
+| Chair Pusher; Judge; Mr. Tremayne | Frank Silvera |
+| Dinosaur; Ivy | Vinie Burrows |
 | Drum Majorette | Alice Fay |
 | Drum Majorette | Norma Veney |
 | Ensemble | Tom Geroghty |
@@ -359,8 +452,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | John Dorman |
 | Ensemble | Lily Lodge |
 | Ensemble | Richard O'Neil |
+| Ensemble | Emily Cobb |
 | Fortune Teller | Florence Reed |
 | Fred Bailey | Howard Fischer |
+| Fred Bailey; Homer | Howard Fischer |
 | Gladys | Heller Halliday |
 | Henry | Don Murray |
 | Ivy | Vinie Burrows |
@@ -372,6 +467,7 @@ No pre-Broadway engagement recorded.
 | Mr. Fitzpatrick | Paul Morrison |
 | Mr. Tremayne | Frank Silvera |
 | Mrs. Antrobus | "i" Helen Hayes |
+| Mrs. Antrobus | Helen Hayes |
 | Professor | Jonathan Anderson |
 | Sabina | Mary Martin |
 | Telegraph Boy | Fred Kareman |
@@ -382,6 +478,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Doctor | Frank Hamilton | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -390,12 +492,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| ANTA Theatre Managing Director | Louis A Lotito |
+| Director | Alan Schneider |
 | director | Alan Schneider |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Lighting Design | Feder |
+| Scenic Design | Lester Polakov |
 | costume designer | Helene Pons |
 | scenic designer | Lester Polakov |
 
@@ -403,6 +510,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Martin Schwartz |
+| Casting | Terry Fay |
+| Company Manager | Harold Kusell |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Barry Hyams |
+| Producer | Robert Whitehead, The American National Theatre and Academy |
 | associate press representative | Martin Shwartz |
 | casting | Terry Fay |
 | company manager | Harold Kusell |
@@ -414,6 +527,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Frank Hamilton, Howard Fischer |
+| Stage Manager | Philip Mathias |
 | assistant stage manager | Frank Hamilton |
 | stage manager | Philip Mathias |
 
@@ -425,6 +540,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Thornton Wilder |
 | playwright | Thornton Wilder |
 
 ## Box Office

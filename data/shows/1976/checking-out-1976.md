@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-09-08"
   opening: "1976-09-14"
   closing: "1976-09-25"
 counts:
-  previews: null
+  previews: 4
   performances: 15
   intermissions: 0
 runtime_minutes: null
@@ -114,12 +114,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Bernard Applebaum; Dr. Theodore Applebaum; Morris Applebaum; Schmuel Axelrod"
+      performer: "Irwin Charone"
+      person_id: "48824"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Sheldon Henning"
+      performer: "Kurt Garfield"
+      person_id: "64217"
+      covers: null
+      start: null
+      end: null
+    - character: "Florence Grayson"
+      performer: "Lenore Loveman"
+      person_id: "66013"
+      covers: null
+      start: null
+      end: null
+    - character: "Gilbert"
+      performer: "Ron Nguvu"
+      person_id: "95661"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jerry Adler"
+      person_id: "54877"
+    - department: "direction"
+      role: "Director"
       name: "Jerry Adler"
       person_id: "54877"
     - department: "design"
@@ -134,8 +162,27 @@ people:
       role: "lighting designer"
       name: "Ken Billington"
       person_id: "63139"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carol Luiken"
+      person_id: "14772"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Make-Up Artist"
+      name: "Michael Thomas"
+      person_id: "pbp-michaelthomas"
   producers:
     - role: "producer"
+      name: "Mathias and Myers"
+      person_id: "76522"
+    - role: "Producer"
       name: "Mathias and Myers"
       person_id: "76522"
   crew:
@@ -143,6 +190,12 @@ people:
       name: "Murray Gitlin"
       person_id: "83035"
     - role: "assistant stage manager"
+      name: "Ron Nguvu"
+      person_id: "95661"
+    - role: "Production Stage Manager"
+      name: "Murray Gitlin"
+      person_id: "83035"
+    - role: "Assistant Stage Manager"
       name: "Ron Nguvu"
       person_id: "95661"
   orchestra: []
@@ -176,11 +229,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -214,7 +264,8 @@ Checking Out is a 1976 Broadway play written by Allen Swift. It opened on Septem
 | Field | Value |
 | --- | --- |
 | Opened | 1976-09-14 |
-| Previewed from | — |
+| Previewed from | 1976-09-08 |
+| Previews | 4 |
 | Closed | 1976-09-25 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -247,7 +298,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernard Applebaum; Dr. Theodore Applebaum; Morris Applebaum; Schmuel Axelrod | Irwin Charone | Understudy/Swing |
+| Dr. Sheldon Henning | Kurt Garfield | Understudy/Swing |
+| Florence Grayson | Lenore Loveman | Understudy/Swing |
+| Gilbert | Ron Nguvu | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -257,12 +317,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jerry Adler |
 | director | Jerry Adler |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carol Luiken |
+| Lighting Design | Ken Billington |
+| Make-Up Artist | Michael Thomas |
+| Scenic Design | David Jenkins |
 | costume designer | Carol Luiken |
 | lighting designer | Ken Billington |
 | scenic designer | David Jenkins |
@@ -271,6 +336,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
+| General Manager | Ken Myers |
+| General Press Representative | Susan Bloch |
+| Producer | Mathias and Myers |
 | advertising | Hy Jacobs |
 | general manager | Ken Myers |
 | general press representative | Susan Bloch |
@@ -280,6 +349,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ron Nguvu |
+| Production Stage Manager | Murray Gitlin |
 | assistant stage manager | Ron Nguvu |
 | production stage manager | Murray Gitlin |
 
@@ -291,6 +362,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Paintings | Robert Yodice |
+| Technical Supervisor | Sander Hacker |
+| Writer | Allen Swift |
 | playwright | Allen Swift |
 | technical supervisor | Sander Hacker |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -313,15 +387,13 @@ An aging Yiddish stage actor decides to schedule and stage-manage his own death.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

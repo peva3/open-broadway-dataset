@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-02-19"
-  closing: null
+  closing: "1929-12-01"
 counts:
   previews: null
   performances: 353
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1929-02-19"
-      end: null
+      end: "1929-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Helen Crane"
+      person_id: "45100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Wright Jr."
+      person_id: "39628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cordelia MacDonald"
+      person_id: "19728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Molly Ricardel"
+      person_id: "81564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barry O'Neill"
+      person_id: "8581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leonard Carey"
+      person_id: "66355"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,16 +157,30 @@ people:
       role: "director"
       name: "Rachel Crothers"
       person_id: "90835"
+    - department: "direction"
+      role: "Director"
+      name: "Rachel Crothers"
+      person_id: "90835"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
   producers:
     - role: "producer"
       name: "John Golden"
       person_id: "57569"
+    - role: "Producer"
+      name: "John Golden"
+      person_id: "57569"
   crew:
     - role: "stage manager"
+      name: "George Wright Jr."
+      person_id: "39628"
+    - role: "Stage Manager"
       name: "George Wright Jr."
       person_id: "39628"
   orchestra: []
@@ -161,7 +217,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -198,12 +253,13 @@ Let Us Be Gay is a 1930 American pre-Code romantic comedy-drama film produced an
 | --- | --- |
 | Opened | 1929-02-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-12-01 |
 | Performances | 353 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -222,6 +278,12 @@ No pre-Broadway engagement recorded.
 | Perkins | Natalie Potter |
 | Struthers | James C Lane |
 | Townley Town | Kenneth Hunter |
+| Unnamed role | Cordelia MacDonald |
+| Unnamed role | George Wright Jr. |
+| Unnamed role | Helen Crane |
+| Unnamed role | Leonard Carey |
+| Unnamed role | Molly Ricardel |
+| Unnamed role | Barry O'Neill |
 | Wallace Grainger | Gilbert Douglas |
 | Whitman | George Wright Jr. |
 
@@ -231,6 +293,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -239,18 +305,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rachel Crothers |
 | director | Rachel Crothers |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Martin Mooney |
+| Producer | John Golden |
 | press representative | Martin Mooney |
 | producer | John Golden |
 
@@ -258,6 +328,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | George Wright Jr. |
 | stage manager | George Wright Jr. |
 
 ## Orchestra
@@ -268,6 +339,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Rachel Crothers |
 | playwright | Rachel Crothers |
 
 ## Box Office
@@ -295,7 +367,6 @@ Bob tells Diane he still feels he is married to Kitty.  Diane breaks up with Bob
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-10-09"
   opening: "1986-10-22"
   closing: "1986-10-26"
 counts:
-  previews: null
+  previews: 13
   performances: 6
   intermissions: 1
 runtime_minutes: null
@@ -184,7 +184,80 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Major; Ensemble"
+      performer: "David Young"
+      person_id: "22448"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Cheri Butcher"
+      person_id: "17467"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Friend"
+      performer: "Ron Chisholm"
+      person_id: "95606"
+      covers: null
+      start: null
+      end: null
+    - character: "James Prescott"
+      performer: "Alan Brasington"
+      person_id: "1770"
+      covers: null
+      start: null
+      end: null
+    - character: "Phyllis Terwilliger"
+      performer: "Deborah Carlson"
+      person_id: "22669"
+      covers: null
+      start: null
+      end: null
+    - character: "Vijay Bannerjee"
+      performer: "Michael Duran"
+      person_id: "78614"
+      covers: null
+      start: null
+      end: null
+    - character: "Nathan Gelb; Signor Bocciarelli"
+      performer: "Ted Forlow"
+      person_id: "103205"
+      covers: null
+      start: null
+      end: null
+    - character: "Mathew Prescott"
+      performer: "Michael Marona"
+      person_id: "78939"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate Prescott"
+      performer: "Kathryn McAteer"
+      person_id: "62659"
+      covers: null
+      start: null
+      end: null
+    - character: "Archbishop Parisi; Father Frank Girella"
+      performer: "Gordon Stanley"
+      person_id: "41355"
+      covers: null
+      start: null
+      end: null
+    - character: "Don Cesare"
+      performer: "Peter Walker"
+      person_id: "89464"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul Cooper; Peter Vonn"
+      performer: "David Young"
+      person_id: "22448"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -212,6 +285,18 @@ people:
       role: "musical supervisor"
       name: "Stan Sheldone"
       person_id: "100811"
+    - department: "music"
+      role: "Musical Director"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ira Hearshen"
+      person_id: "48357"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Stan Sheldone"
+      person_id: "100811"
     - department: "direction"
       role: "assistant to the director"
       name: "Mary Dierson"
@@ -228,6 +313,18 @@ people:
       role: "assistant choreographer"
       name: "Ron Chisholm"
       person_id: "95606"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Maurer"
+      person_id: "78948"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Mary Jane Houdina"
+      person_id: "75904"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Ron Chisholm"
+      person_id: "95606"
     - department: "design"
       role: "settings/projections"
       name: "Hervig Libowitzky"
@@ -240,8 +337,45 @@ people:
       role: "special effects designer (laser effects)"
       name: "Marilyn Lowey"
       person_id: "73853"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Projection Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Hervig Libowitzky"
+      person_id: "46910"
+    - department: "design"
+      role: "Projection Design"
+      name: "Hervig Libowitzky"
+      person_id: "46910"
+    - department: "design"
+      role: "Costume Design"
+      name: "Karen Roston"
+      person_id: "61830"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
   producers:
     - role: "producer"
+      name: "Jerrold Perenchio"
+      person_id: "54875"
+    - role: "Producer"
+      name: "Joseph Z. Nederlander"
+      person_id: "pbp-josephznederlander"
+    - role: "Producer"
+      name: "Richard Kughn"
+      person_id: "pbp-richardkughn"
+    - role: "Producer"
       name: "Jerrold Perenchio"
       person_id: "54875"
   crew:
@@ -254,6 +388,15 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Steven Shaw"
+      person_id: "101708"
+    - role: "Assistant Stage Manager"
+      name: "Paul Reid Roman"
+      person_id: "87934"
   orchestra: []
   replacements: []
 box_office:
@@ -299,11 +442,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -339,7 +479,8 @@ Into the Light is a short-lived musical about a physicist who attempts to determ
 | Field | Value |
 | --- | --- |
 | Opened | 1986-10-22 |
-| Previewed from | — |
+| Previewed from | 1986-10-09 |
+| Previews | 13 |
 | Closed | 1986-10-26 |
 | Performances | 6 |
 | Intermissions | 1 |
@@ -367,6 +508,7 @@ No pre-Broadway engagement recorded.
 | Friend | Alan Mintz |
 | James Prescott | Dean Jones |
 | Kate Prescott | Susan Bigelow |
+| Major; Ensemble | David Young |
 | Mathew Prescott | Danny Gerard |
 | Mathew Prescott | Michael Marona |
 | Nathan Gelb | Peter Walker |
@@ -382,12 +524,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Archbishop Parisi; Father Frank Girella | Gordon Stanley | Understudy/Swing |
+| Don Cesare | Peter Walker | Understudy/Swing |
+| James Prescott | Alan Brasington | Understudy/Swing |
+| Kate Prescott | Kathryn McAteer | Understudy/Swing |
+| Mathew Prescott | Michael Marona | Understudy/Swing |
+| Nathan Gelb; Signor Bocciarelli | Ted Forlow | Understudy/Swing |
+| Paul Cooper; Peter Vonn | David Young | Understudy/Swing |
+| Phyllis Terwilliger | Deborah Carlson | Understudy/Swing |
+| Swing | Cheri Butcher | Understudy/Swing |
+| Swing; Friend | Ron Chisholm | Understudy/Swing |
+| Vijay Bannerjee | Michael Duran | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Ira Hearshen |
+| Musical Director | Peter Howard |
+| Musical Supervisor | Stan Sheldone |
 | assistant conductor | Al Cavaliere |
 | composer | Lee Holdridge |
 | lyricist | John Forster |
@@ -399,6 +560,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Ron Chisholm |
+| Choreographer | Mary Jane Houdina |
+| Director | Michael Maurer |
 | assistant choreographer | Ron Chisholm |
 | assistant to the director | Mary Dierson |
 | choreographer | Mary Jane Houdina |
@@ -408,6 +572,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Karen Roston |
+| Lighting Design | Neil Peter Jampolis |
+| Projection Design | Hervig Libowitzky, Neil Peter Jampolis |
+| Scenic Design | Hervig Libowitzky, Neil Peter Jampolis |
+| Sound Design | Jack Mann |
 | costume designer | Karen Roston |
 | settings/projections | Hervig Libowitzky |
 | special effects designer (laser effects) | Marilyn Lowey |
@@ -416,6 +585,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher / LeDonne / Wilner |
+| Casting | Dennis D'Amico |
+| Company Manager | Mitzi C Harder |
+| General Manager | Darwall Associates |
+| General Press Representative | The Jacksina Company, Inc. |
+| Producer | Jerrold Perenchio, Joseph Z. Nederlander, Richard Kughn |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Dennis D'Amico |
 | company manager | Mitzi Harder |
@@ -427,6 +602,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Paul Reid Roman |
+| Production Stage Manager | William Dodds |
+| Stage Manager | Steven Shaw |
 | assistant stage manager | Paul Reid Roman |
 | production stage manager | William Dodds |
 | stage manager | Steven Shaw |
@@ -439,6 +617,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Jeff Tambornino |
+| Dance Captain | Ron Chisholm |
+| Lyricis | John Forster |
+| Music | Lee Holdridge |
+| Special Laser Effects | Laser Media, Inc. |
+| Technical Supervisor | Arthur P Siccardi |
 | bookwriter | Jeff Tambornino |
 | music contractor | "Red" Seymour Press |
 | technical supervisor | Arthur Siccardi |
@@ -475,14 +659,10 @@ A physicist from Los Alamos, James Prescott is attempting to prove (or disprove)
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

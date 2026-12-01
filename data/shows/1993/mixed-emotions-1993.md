@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-09-28"
   opening: "1993-10-12"
   closing: "1993-11-28"
 counts:
-  previews: null
+  previews: 16
   performances: 56
   intermissions: 0
 runtime_minutes: null
@@ -72,12 +72,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Christine Millman"
+      performer: "Maeve McGuire"
+      person_id: "71603"
+      covers: null
+      start: null
+      end: null
+    - character: "Herman Lewis; Ralph"
+      performer: "Frank Savino"
+      person_id: "35936"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Tony Giordano"
+      person_id: "105897"
+    - department: "direction"
+      role: "Director"
       name: "Tony Giordano"
       person_id: "105897"
     - department: "design"
@@ -92,6 +108,26 @@ people:
       role: "scenic designer"
       name: "Neil Peter Jampolis"
       person_id: "84161"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Murin"
+      person_id: "22088"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Ms. Helmond's Hair"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Michael Maurer"
@@ -99,6 +135,9 @@ people:
     - role: "producer (in association with)"
       name: "The Broadway Alliance"
       person_id: "103700"
+    - role: "Producer"
+      name: "Michael Maurer"
+      person_id: "78948"
   crew:
     - role: "stage manager"
       name: "John F Weeks"
@@ -106,6 +145,12 @@ people:
     - role: "production stage manager"
       name: "Tom Aberger"
       person_id: "105271"
+    - role: "Production Stage Manager"
+      name: "Tom Aberger"
+      person_id: "105271"
+    - role: "Stage Manager"
+      name: "John F Weeks"
+      person_id: "57427"
   orchestra: []
   replacements: []
 box_office:
@@ -182,11 +227,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -214,7 +256,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1993-10-12 |
-| Previewed from | — |
+| Previewed from | 1993-09-28 |
+| Previews | 16 |
 | Closed | 1993-11-28 |
 | Performances | 56 |
 | Intermissions | 0 |
@@ -241,7 +284,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Christine Millman | Maeve McGuire | Understudy/Swing |
+| Herman Lewis; Ralph | Frank Savino | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -251,12 +301,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tony Giordano |
 | director | Tony Giordano |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Murin |
+| Lighting Design | Neil Peter Jampolis |
+| Ms. Helmond's Hair | Paul Huntley |
+| Scenic Design | Neil Peter Jampolis |
+| Sound Design | Dan Moses Schreier |
 | costume designer | David Murin |
 | scenic designer | Neil Peter Jampolis |
 | sound designer | Dan Moses Schreier |
@@ -265,6 +321,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Diane Silverstadt, Pat McCorkle |
+| Company Manager | Peter Bogyo |
+| General Manager | Gindi Theatrical Management |
+| Press Representative | Shirley Herz |
+| Producer | Michael Maurer |
 | casting | Diane Silverstadt |
 | company manager | Peter Bogyo |
 | general manager | Gindi Theatrical Management |
@@ -276,6 +337,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Tom Aberger |
+| Stage Manager | John F Weeks |
 | production stage manager | Tom Aberger |
 | stage manager | John F Weeks |
 
@@ -287,6 +350,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| In Association with | The Broadway Alliance |
+| Ms. Helmond's Fur | Goldin-Feldman Furriers |
+| Writer | Richard Baer |
 | playwright | Richard Baer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -321,15 +387,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

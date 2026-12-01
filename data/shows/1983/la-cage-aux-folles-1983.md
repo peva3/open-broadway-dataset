@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-08-09"
   opening: "1983-08-21"
   closing: "1987-11-15"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1983-08-21"
       end: "1987-11-15"
@@ -276,7 +276,200 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Walter Charles"
+      person_id: "108975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Keene Curtis"
+      person_id: "62943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lee Roy Reams"
+      person_id: "65718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steve Arlen"
+      person_id: "101469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mace Barrett"
+      person_id: "71176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jamie Ross"
+      person_id: "52360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter L Marshall"
+      person_id: "89283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Keith Michell"
+      person_id: "63004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Van Johnson"
+      person_id: "106678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Reardon"
+      person_id: "89395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Smith"
+      person_id: "54606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Juliette Kurth"
+      person_id: "61306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Darrell Carey"
+      person_id: "pbp-darrellcarey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Jackson"
+      person_id: "21882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Darcy Pulliam"
+      person_id: "21257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Davison"
+      person_id: "50183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Brubach"
+      person_id: "93810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bill Burns"
+      person_id: "11061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mercedes"
+      performer: "David Evans"
+      person_id: "21713"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Georges"
+      performer: "Jamie Ross"
+      person_id: "52360"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Etienne; Francis; Pepe; Phaedra"
+      performer: "Robert Brubach"
+      person_id: "93810"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Chantal; Dermah; Hanna; Hercule; Jean-Michel; Mercedes; Tabarro"
+      performer: "Drew Geraci"
+      person_id: "25820"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Angelique; Anne; Babette; Colette; Mme. Renaud; Paulette"
+      performer: "Jan Leigh Herndon"
+      person_id: "52406"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Leslie Simons"
+      person_id: "66765"
+      covers: null
+      start: null
+      end: null
+    - character: "Albin; Edouard Dindon; Georges"
+      performer: "Walter Charles"
+      person_id: "108975"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacob"
+      performer: "Ken Ward"
+      person_id: "63245"
+      covers: null
+      start: null
+      end: null
+    - character: "Mme. Dindon"
+      performer: "Betsy Craig"
+      person_id: "10383"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacqueline"
+      performer: "Sydney Anderson"
+      person_id: "102509"
+      covers: null
+      start: null
+      end: null
+    - character: "M. Renaud"
+      performer: "Jack Neubeck"
+      person_id: "50530"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -300,6 +493,26 @@ people:
       role: "assistant conductor"
       name: "Rudolph Bennett"
       person_id: "96786"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Rudolph Bennett"
+      person_id: "96786"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Donald Pippin"
+      person_id: "24351"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -312,6 +525,18 @@ people:
       role: "choreographer"
       name: "Scott Salmon"
       person_id: "99052"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Scott Salmon"
+      person_id: "99052"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Richard Balestrino"
+      person_id: "92490"
     - department: "design"
       role: "scenic designer"
       name: "David Mitchell"
@@ -340,6 +565,42 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Dawn Chiang"
+      person_id: "22479"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Steve Saklad"
+      person_id: "101585"
   producers:
     - role: "producer (in association with)"
       name: "John J Pomerantz"
@@ -350,12 +611,124 @@ people:
     - role: "producer"
       name: "Martin Richards"
       person_id: "75342"
+    - role: "Executive Producer"
+      name: "Fritz Holt"
+      person_id: "37199"
+    - role: "Producer"
+      name: "Allan Carr"
+      person_id: "pbp-allancarr"
+    - role: "Co-Producer"
+      name: "Kenneth D. Greenblatt"
+      person_id: "pbp-kennethdgreenblatt"
+    - role: "Co-Producer"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Co-Producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
+    - role: "Co-Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Co-Producer"
+      name: "Martin Richards"
+      person_id: "75342"
+    - role: "Executive Producer"
+      name: "Barry M Brown"
+      person_id: "8562"
+    - role: "Associate Producer"
+      name: "Jonathan Farkas"
+      person_id: "59125"
+    - role: "Associate Producer"
+      name: "John J Pomerantz"
+      person_id: "57816"
+    - role: "Associate Producer"
+      name: "Martin Heinfling"
+      person_id: "pbp-martinheinfling"
   crew:
     - role: "assistant stage manager"
       name: "David Caine"
       person_id: "21590"
+    - role: "Production Stage Manager"
+      name: "Fritz Holt"
+      person_id: "37199"
+    - role: "Stage Manager"
+      name: "James Pentecost"
+      person_id: "52023"
+    - role: "Assistant Stage Manager"
+      name: "David Caine"
+      person_id: "21590"
+    - role: "Stage Manager"
+      name: "Robert Schear"
+      person_id: "94783"
+    - role: "Assistant Stage Manager"
+      name: "Jay Adler"
+      person_id: "53230"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jack Davison"
+      person_id: "50183"
+      character: "Albin; Edouard Dindon"
+    - role: "Replacement Performer"
+      name: "Cady Huffman"
+      person_id: "13959"
+      character: "Angelique"
+    - role: "Replacement Performer"
+      name: "Shannon Lee Jones"
+      person_id: "pbp-shannonleejones"
+      character: "Angelique"
+    - role: "Replacement Performer"
+      name: "Lynn Faro"
+      person_id: "pbp-lynnfaro"
+      character: "Bitelle"
+    - role: "Replacement Performer"
+      name: "Frank Di Pasquale"
+      person_id: "35387"
+      character: "Chantal; Francis"
+    - role: "Replacement Performer"
+      name: "Pamela Cecil"
+      person_id: "pbp-pamelacecil"
+      character: "Colette"
+    - role: "Replacement Performer"
+      name: "Kyle Whyte"
+      person_id: "64282"
+      character: "Dermah"
+    - role: "Replacement Performer"
+      name: "Tom Urich"
+      person_id: "105656"
+      character: "Georges"
+    - role: "Replacement Performer"
+      name: "Rex Hays"
+      person_id: "92323"
+      character: "Hercule"
+    - role: "Replacement Performer"
+      name: "Eric Underwood"
+      person_id: "pbp-ericunderwood"
+      character: "Nicole"
+    - role: "Replacement Performer"
+      name: "Suzanne Ishee"
+      person_id: "102346"
+      character: "Paulette; Mme. Dindon"
+    - role: "Replacement Performer"
+      name: "Thom Sesma"
+      person_id: "104314"
+      character: "Pepe; Jacob"
+    - role: "Replacement Performer"
+      name: "David Jackson"
+      person_id: "21882"
+      character: "Pepe; Jacob"
+    - role: "Replacement Performer"
+      name: "Keith Allen"
+      person_id: "pbp-keithallen"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Spence Ford"
+      person_id: "100667"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "David Klatt"
+      person_id: "pbp-davidklatt"
+      character: "Swing; Etienne; M. Renaud; Pepe; Phaedra"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-06-09"
@@ -1159,11 +1532,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1190,7 +1561,7 @@ sources:
 
 # La Cage aux Folles
 
-*Original musical · opened 21 August 1983 at the Palace Theatre (Broadway), New York*
+*Original musical · opened 21 August 1983 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -1205,12 +1576,13 @@ The success of the musical spawned a West End (London) production and several in
 | Field | Value |
 | --- | --- |
 | Opened | 1983-08-21 |
-| Previewed from | — |
+| Previewed from | 1983-08-09 |
+| Previews | unknown |
 | Closed | 1987-11-15 |
 | Performances | 1,761 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -1242,6 +1614,7 @@ No pre-Broadway engagement recorded.
 | Jean-Michel | John Weiner |
 | Lo Singh | Eric Lamp |
 | M. Renaud | Walter Charles |
+| Mercedes | David Evans |
 | Mercedes | "ii" David Evans |
 | Mme. Dindon | Merle Louise |
 | Mme. Renaud | Sydney Anderson |
@@ -1256,17 +1629,72 @@ No pre-Broadway engagement recorded.
 | Performer | Leslie Simons |
 | Phaedra | David Scala |
 | Tabarro | Mark Waldrop |
+| Unnamed role | Steve Arlen |
+| Unnamed role | Van Johnson |
+| Unnamed role | Walter Charles |
+| Unnamed role | Bill Burns |
+| Unnamed role | Darcy Pulliam |
+| Unnamed role | David Jackson |
+| Unnamed role | Jack Davison |
+| Unnamed role | Jamie Ross |
+| Unnamed role | Jennifer Smith |
+| Unnamed role | Juliette Kurth |
+| Unnamed role | Keene Curtis |
+| Unnamed role | Keith Michell |
+| Unnamed role | Lee Roy Reams |
+| Unnamed role | Mace Barrett |
+| Unnamed role | Peter L Marshall |
+| Unnamed role | Peter Reardon |
+| Unnamed role | Robert Brubach |
+| Unnamed role | Darrell Carey |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albin; Edouard Dindon; Georges | Walter Charles | Understudy/Swing |
+| Georges | Jamie Ross | Understudy/Swing |
+| Jacob | Ken Ward | Understudy/Swing |
+| Jacqueline | Sydney Anderson | Understudy/Swing |
+| M. Renaud | Jack Neubeck | Understudy/Swing |
+| Mme. Dindon | Betsy Craig | Understudy/Swing |
+| Swing | Leslie Simons | Understudy/Swing |
+| Swing; Angelique; Anne; Babette; Colette; Mme. Renaud; Paulette | Jan Leigh Herndon | Understudy/Swing |
+| Swing; Chantal; Dermah; Hanna; Hercule; Jean-Michel; Mercedes; Tabarro | Drew Geraci | Understudy/Swing |
+| Swing; Etienne; Francis; Pepe; Phaedra | Robert Brubach | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albin; Edouard Dindon | Jack Davison | Replacement Performer |
+| Angelique | Cady Huffman | Replacement Performer |
+| Angelique | Shannon Lee Jones | Replacement Performer |
+| Bitelle | Lynn Faro | Replacement Performer |
+| Chantal; Francis | Frank Di Pasquale | Replacement Performer |
+| Colette | Pamela Cecil | Replacement Performer |
+| Dermah | Kyle Whyte | Replacement Performer |
+| Georges | Tom Urich | Replacement Performer |
+| Hercule | Rex Hays | Replacement Performer |
+| Nicole | Eric Underwood | Replacement Performer |
+| Paulette; Mme. Dindon | Suzanne Ishee | Replacement Performer |
+| Pepe; Jacob | Thom Sesma | Replacement Performer |
+| Pepe; Jacob | David Jackson | Replacement Performer |
+| Performer | Keith Allen | Replacement Performer |
+| Swing | Spence Ford | Replacement Performer |
+| Swing; Etienne; M. Renaud; Pepe; Phaedra | David Klatt | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Rudolph Bennett |
+| Dance Music Arrangements | Gordon Lowry Harrell |
+| Musical Director | Donald Pippin |
+| Orchestrations | Jim Tyler |
+| Vocal Arrangements | Donald Pippin |
 | assistant conductor | Rudolph Bennett |
 | dance music arranger | G Harrell |
 | lyricist | Jerry Herman |
@@ -1277,6 +1705,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Richard Balestrino |
+| Choreographer | Scott Salmon |
+| Director | Arthur Laurents |
 | assistant choreographer | Richard Balestrino |
 | choreographer | Scott Salmon |
 | director | Arthur Laurents |
@@ -1285,6 +1716,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Steve Saklad |
+| Associate Costume Design | Martin Pakledinaz |
+| Associate Lighting Design | Dawn Chiang |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Ted Azar |
+| Lighting Design | Jules Fisher |
+| Make-Up Design | Ted Azar |
+| Scenic Design | David Mitchell |
+| Sound Design | Peter Fitzgerald |
 | associate costume designer | Martin Pakledinaz |
 | associate lighting designer | Dawn Chiang |
 | costume designer | Theoni V Aldredge |
@@ -1297,6 +1737,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Assistant Company Manager | Allan Williams |
+| Associate Producer | John J Pomerantz, Jonathan Farkas, Martin Heinfling |
+| Casting | Pulvino &amp; Howard, Ltd. |
+| Co-Producer | James M Nederlander, Kenneth D. Greenblatt, Martin Richards, Marvin A Krauss, Stewart F Lane |
+| Company Manager | Nina Skriloff |
+| Executive Producer | Barry M Brown, Fritz Holt |
+| General Manager | Gary Gunas, Marvin A. Krauss Associates, Steven C Callahan |
+| General Press Representative | Peter Cromarty, Sam Rudy, Shirley Herz, Shirley+Herz+Associates |
+| Producer | Allan Carr |
 | advertising | Jon Wilner |
 | assistant company manager | Allan Williams |
 | assistant to the producer | John Rainwater |
@@ -1311,6 +1761,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Caine, Jay Adler |
+| Production Stage Manager | Fritz Holt |
+| Stage Manager | James Pentecost, Robert Schear |
 | assistant stage manager | David Caine |
 
 ## Orchestra
@@ -1321,6 +1774,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play <i>La Cage aux Folles</i> | Jean Poiret |
+| Book | Harvey Fierstein |
+| Dance Captain | Dennis Callahan, Robert Brubach |
+| Lyrics | Jerry Herman |
+| Management Assistant | Jeff Capitola |
+| Management Associate | Joey Parnes, Sue Frost |
+| Music | Jerry Herman |
+| Music Preparation | Chelsea Music Services, Inc., Evan Morris, Mathilde Pincus |
+| Musical Coordinator | John Monaco |
+| Production Photographer | Martha Swope |
+| Rehearsal Pianist | Patrick Holland |
 | assistant to mr. laurents | Robert Schear |
 | assistant to mr. pippin | Nick Archer |
 | bookwriter | Harvey Fierstein |
@@ -1384,13 +1848,10 @@ Back at the apartment, the Dindons plead with their daughter to abandon her …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-05-03"
   opening: "1974-05-06"
   closing: "1974-05-11"
 counts:
-  previews: null
+  previews: 3
   performances: 8
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1974-05-06"
       end: "1974-05-11"
@@ -45,8 +45,16 @@ people:
       role: "director"
       name: "Paul Shyre"
       person_id: "87987"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Shyre"
+      person_id: "87987"
     - department: "design"
       role: "scenic designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Scenic Design"
       name: "Eldon Elder"
       person_id: "28962"
   producers:
@@ -56,8 +64,14 @@ people:
     - role: "producer"
       name: "George Spota"
       person_id: "39428"
+    - role: "Producer"
+      name: "George Spota"
+      person_id: "39428"
   crew:
     - role: "production stage manager"
+      name: "Bernard Pollack"
+      person_id: "9666"
+    - role: "Production Stage Manager"
       name: "Bernard Pollack"
       person_id: "9666"
   orchestra: []
@@ -94,7 +108,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -119,7 +132,7 @@ sources:
 
 # Will Rogers' USA
 
-*Original play · opened 06 May 1974 at the Hayes Theatre, New York*
+*Original play · opened 06 May 1974 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -132,12 +145,13 @@ Whitmore reprised the role numerous times through February 2000, when he perform
 | Field | Value |
 | --- | --- |
 | Opened | 1974-05-06 |
-| Previewed from | — |
+| Previewed from | 1974-05-03 |
+| Previews | 3 |
 | Closed | 1974-05-11 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -156,6 +170,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -164,18 +182,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Shyre |
 | director | Paul Shyre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Eldon Elder |
 | scenic designer | Eldon Elder |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Patricia Krawitz, Seymour Krawitz |
+| Producer | George Spota |
 | press representative | Seymour Krawitz |
 | producer | George Spota |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -184,6 +206,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bernard Pollack |
 | production stage manager | Bernard Pollack |
 
 ## Orchestra
@@ -194,6 +217,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the works of | Will Rogers |
+| Produced in association with | Lester Osterman Productions |
+| Writer | Paul Shyre |
 | playwright | Paul Shyre |
 
 ## Box Office
@@ -214,7 +240,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

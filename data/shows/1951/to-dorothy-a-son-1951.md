@@ -72,12 +72,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "2nd Taxi Driver; Dr. Cameron; Landlord; Postman; Taxi Driver"
+      performer: "Neil Fitzgerald"
+      person_id: "84121"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - department: "direction"
+      role: "Staging"
       name: "Herman Shumlin"
       person_id: "46845"
     - department: "design"
@@ -88,9 +99,23 @@ people:
       role: "costume designer"
       name: "Hazel Roy"
       person_id: "44804"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hazel Roy"
+      person_id: "44804"
+  producers:
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
   crew:
     - role: "general stage manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "General Stage Manager"
       name: "Lucia Victor"
       person_id: "69772"
   orchestra: []
@@ -163,6 +188,7 @@ To Dorothy a Son (U.S. title: Cash on Delivery) is a black and white 1954 Britis
 | --- | --- |
 | Opened | 1951-11-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-11-24 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -178,6 +204,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 2nd Taxi Driver; Dr. Cameron; Landlord; Postman; Taxi Driver | Neil Fitzgerald |
 | Alice | Hildy Parks |
 | Dorothy Ridgeway | Stella Andrew |
 | Evelyn Ridgeway | Ronald Howard |
@@ -191,6 +218,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -199,23 +230,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Hazel Roy |
+| Scenic Design | William and Jean Eckart |
 | costume designer | Hazel Roy |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Herman Shumlin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | Lucia Victor |
 | general stage manager | Lucia Victor |
 
 ## Orchestra
@@ -226,6 +263,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Roger MacDougall |
+| Written in Collaboration with | Otis Bigelow |
 | playwright | Roger MacDougall |
 
 ## Box Office

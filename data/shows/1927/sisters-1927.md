@@ -79,6 +79,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Arthur Aylesworth"
+      person_id: "6830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Malcom"
+      performer: "C. W. Van Voorhis"
+      person_id: "pbp-cwvanvoorhis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,10 +101,20 @@ people:
       role: "director"
       name: "John Willard"
       person_id: "58836"
+    - department: "direction"
+      role: "Director"
+      name: "John Willard"
+      person_id: "58836"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -157,6 +181,7 @@ sources:
 | --- | --- |
 | Opened | 1927-12-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -177,7 +202,9 @@ No pre-Broadway engagement recorded.
 | Gwendolyn | Roberta Arnold |
 | Larry | Wilfred Lytell |
 | Malcom | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Malcom | C. W. Van Voorhis |
 | Mary | Millicent Hanley |
+| Performer | Arthur Aylesworth |
 | Pete | Arthur Aylsworth |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -185,6 +212,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -194,6 +225,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Willard |
 | director | John Willard |
 
 ## Design
@@ -204,6 +236,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -218,6 +251,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Willard |
 | playwright | John Willard |
 
 ## Box Office

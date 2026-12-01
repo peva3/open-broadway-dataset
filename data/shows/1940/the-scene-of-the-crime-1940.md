@@ -121,6 +121,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Arthur Hanley"
+      performer: "Halliam Bosworth"
+      person_id: "42991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. William Hood"
+      performer: "King Calder"
+      person_id: "pbp-kingcalder"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,12 +143,23 @@ people:
       role: "director (staging)"
       name: "Frank Merlin"
       person_id: "35770"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank Merlin"
+      person_id: "35770"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
   producers:
     - role: "producer"
+      name: "Harry Howard"
+      person_id: "44064"
+    - role: "Producer"
       name: "Harry Howard"
       person_id: "44064"
   crew: []
@@ -202,6 +227,7 @@ sources:
 | --- | --- |
 | Opened | 1940-03-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-04-04 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -218,9 +244,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Arthur Hanley | Hallam Bosworth |
+| Arthur Hanley | Halliam Bosworth |
 | Bob Hanley | Allan Hale |
 | David Hanley | Chester Stratton |
 | Dr. William Hood | Calder |
+| Dr. William Hood | King Calder |
 | Edith Hanley | Elaine Kent |
 | Jean | Louise Latimer |
 | Jimmy Hanley | David Wayne |
@@ -237,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -245,18 +277,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank Merlin |
 | director (staging) | Frank Merlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Harry Howard |
 | producer | Harry Howard |
 
 ## Stage Crew
@@ -271,6 +306,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank Gould |
 | playwright | Frank Gould |
 
 ## Box Office

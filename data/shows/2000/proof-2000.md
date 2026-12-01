@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-10-10"
   opening: "2000-10-24"
   closing: "2003-01-05"
 counts:
-  previews: null
+  previews: 16
   performances: 917
   intermissions: 0
 runtime_minutes: null
@@ -79,7 +79,88 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jennifer Jason Leigh"
+      person_id: "54548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anne Heche"
+      person_id: "5832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Len Cariou"
+      person_id: "65919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick Tovatt"
+      person_id: "87263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kate Jennings Grant"
+      person_id: "62056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Seana Kofoed"
+      person_id: "99179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephen Kunken"
+      person_id: "101317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Neil Patrick Harris"
+      person_id: "84158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Josh Hamilton"
+      person_id: "60306"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Catherine; Claire"
+      performer: "Caroline Bootle"
+      person_id: "14895"
+      covers: null
+      start: null
+      end: null
+    - character: "Hal"
+      performer: "Adam Dannheisser"
+      person_id: "767"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert"
+      performer: "Ron Parady"
+      person_id: "95669"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -95,6 +176,30 @@ people:
       role: "mtc director of casting"
       name: "Nancy Piccione"
       person_id: "83565"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "Director of Development"
+      name: "Andrew D Hamingson"
+      person_id: "4683"
+    - department: "direction"
+      role: "Director of Artistic Development"
+      name: "Clifford Lee Johnson, III"
+      person_id: "pbp-cliffordleejohnsoniii"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Associate Artistic Director"
+      name: "Michael Bush"
+      person_id: "78508"
     - department: "design"
       role: "associate lighting designer"
       name: "D M Wood"
@@ -123,16 +228,96 @@ people:
       role: "assistant sound designer"
       name: "Michael Creason"
       person_id: "78555"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "D M Wood"
+      person_id: "20355"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Daryl A Stone"
+      person_id: "21358"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Michael Creason"
+      person_id: "78555"
   producers:
     - role: "producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
       name: "Stuart Thompson"
       person_id: "101874"
   crew:
     - role: "stage manager"
       name: "Thea Bradshaw Gillies"
       person_id: "103964"
+    - role: "MTC Production Manager"
+      name: "Michael R Moody"
+      person_id: "79086"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
+      name: "Heather Cousens"
+      person_id: "44851"
+    - role: "Stage Manager"
+      name: "Thea Bradshaw Scott"
+      person_id: "103965"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Andrea Anders"
+      person_id: "pbp-andreaanders"
+      character: "Catherine; Claire"
+    - role: "Replacement Performer"
+      name: "Stephen Kunken"
+      person_id: "101317"
+      character: "Hal"
+    - role: "Replacement Performer"
+      name: "Brian Hutchison"
+      person_id: "12876"
+      character: "Hal"
+    - role: "Replacement Performer"
+      name: "Baylen Thomas"
+      person_id: "8704"
+      character: "Hal"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2000-10-15"
@@ -808,7 +993,7 @@ awards:
     result: "won"
     recipient: "Daniel Sullivan"
     recipient_type: "person"
-    person_id: null
+    person_id: "21069"
     productions:
       - "Proof"
     production_ids:
@@ -836,11 +1021,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -878,7 +1060,8 @@ Proof is a play by the American playwright David Auburn. Proof was developed at 
 | Field | Value |
 | --- | --- |
 | Opened | 2000-10-24 |
-| Previewed from | — |
+| Previewed from | 2000-10-10 |
+| Previews | 16 |
 | Closed | 2003-01-05 |
 | Performances | 917 |
 | Intermissions | 0 |
@@ -901,12 +1084,34 @@ No pre-Broadway engagement recorded.
 | Hal | Ben Shenkman |
 | Robert | Larry Bryggman |
 | Robert | Ron Parady |
+| Unnamed role | Stephen Kunken |
+| Unnamed role | Jennifer Jason Leigh |
+| Unnamed role | Anne Heche |
+| Unnamed role | Josh Hamilton |
+| Unnamed role | Kate Jennings Grant |
+| Unnamed role | Len Cariou |
+| Unnamed role | Neil Patrick Harris |
+| Unnamed role | Patrick Tovatt |
+| Unnamed role | Seana Kofoed |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Catherine; Claire | Caroline Bootle | Understudy/Swing |
+| Hal | Adam Dannheisser | Understudy/Swing |
+| Robert | Ron Parady | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Catherine; Claire | Andrea Anders | Replacement Performer |
+| Hal | Stephen Kunken | Replacement Performer |
+| Hal | Brian Hutchison | Replacement Performer |
+| Hal | Baylen Thomas | Replacement Performer |
 
 ## Music
 
@@ -916,6 +1121,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Artistic Director | Michael Bush |
+| Director | Daniel Sullivan |
+| Director of Artistic Development | Clifford Lee Johnson, III |
+| Director of Development | Andrew D Hamingson |
+| Director of Marketing | Debra Waxman Pilla |
+| MTC Artistic Director | Lynne Meadow |
 | casting director at mtc | David Caparelliotis |
 | mtc associate artistic director | Michael Bush |
 | mtc director of casting | Nancy Piccione |
@@ -924,6 +1135,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Daryl A Stone |
+| Assistant Set Designer | Eric Renschler |
+| Assistant Sound Designer | Michael Creason |
+| Associate Lighting Designer | D M Wood |
+| Costume Design | Jess Goldstein |
+| Lighting Design | Pat Collins |
+| Sound Design | John Gromada |
 | assistant costume designer | Daryl Stone |
 | assistant scenic designer | Eric Renschler |
 | assistant sound designer | Michael Creason |
@@ -936,6 +1154,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group, Jon Bierman |
+| Assistant Company Manager | Shawn M Fertitta |
+| Casting | David Caparelliotis, Nancy Piccione |
+| Company Manager | James Triner |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations |
+| MTC Associate General Manager | Gilbert Medina |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Harold Wolpert |
+| Marketing Consultant | Leanne Schanzer Promotions, TMG - The Marketing Group |
+| Press Associate | Jim Byk, Martine Sainvil |
+| Press Representative | Chris Boneau, Rachel Applegate, Steven Padla |
+| Producer | Carole Shorenstein Hays, Daryl Roth, Jujamcyn Theaters, Manhattan+Theatre+Club, Ostar Productions, Roger Berlind, Stuart Thompson |
 | advertising | Jon Bierman |
 | assistant company manager | Shawn M Fertitta |
 | company manager | James Triner |
@@ -949,6 +1180,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| MTC Production Manager | Michael R Moody |
+| Production Stage Manager | James Harker |
+| Stage Manager | Heather Cousens, Thea Bradshaw Scott |
 | stage manager | Thea Bradshaw Gillies |
 
 ## Orchestra
@@ -959,6 +1193,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dramaturg | Christian Parker |
+| Original Music | John Gromada |
+| Photographer | Joan Marcus |
+| Playwright | David Auburn |
+| Set Design | John Lee Beatty |
+| Technical Supervisor | Neil A Mazzella |
 | dramaturg | Christian Parker |
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1005,13 +1245,9 @@ The play focuses on Catherine, the daughter of Robert, a recently deceased mathe
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-09-28"
-  closing: null
+  closing: "1934-12-01"
 counts:
   previews: null
   performances: 500
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1933-09-28"
-      end: null
+      end: "1934-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Barney Waters"
+      performer: "Eddie Craven"
+      person_id: "26715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Señor Gomez"
+      performer: "Harry Hornick"
+      person_id: "44061"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,20 +185,49 @@ people:
       role: "director (staging)"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Staging"
+      name: "Kenyon Nicholson"
+      person_id: "63539"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Sircom"
+      person_id: "7309"
+    - department: "direction"
+      role: "General Stage Director"
+      name: "Murray Jay Queen"
+      person_id: "83041"
     - department: "design"
       role: "scenic designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Scenic Design"
       name: "P Dodd Ackerman"
       person_id: "86450"
   producers:
     - role: "producer"
       name: "Courtney Burr"
       person_id: "19901"
+    - role: "Producer"
+      name: "Courtney Burr"
+      person_id: "19901"
   crew:
     - role: "assistant stage manager"
       name: "William Culloo"
       person_id: "110453"
+    - role: "Stage Manager"
+      name: "Courtney Burr"
+      person_id: "19901"
+    - role: "Assistant Stage Manager"
+      name: "William Culloo"
+      person_id: "110453"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Effie Afton"
+      person_id: "28672"
+      character: "Ruby Keefer"
 box_office:
   source: null
   first_week: null
@@ -217,7 +260,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -243,7 +285,7 @@ sources:
 
 # Sailor, Beware!
 
-*Original play · opened 28 September 1933 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 28 September 1933 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -261,12 +303,13 @@ Sailor Beware! (1956 film), a British comedy starring Peggy Mount and Shirley Ea
 | --- | --- |
 | Opened | 1933-09-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-12-01 |
 | Performances | 500 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -276,6 +319,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Barney Waters | Eddie Craven |
 | Barney Waters | Edward Craven |
 | Bernice Dooley | Ann Thomas |
 | Billie "Stonewall" Jackson | Audrey Christie |
@@ -291,6 +335,7 @@ No pre-Broadway engagement recorded.
 | Mattie Matthews | Horace MacMahon |
 | Peewee Moore | Don Rowen |
 | Ruby Keefer | Ann Winthrop |
+| Señor Gomez | Harry Hornick |
 | Spud Newton | Ross Hertz |
 | Texas Patton | Rod Maybee |
 | Unnamed role | Harry Hornick |
@@ -302,6 +347,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ruby Keefer | Effie Afton | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -310,18 +361,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Stage Director | Murray Jay Queen |
+| Staging | Arthur Sircom, Kenyon Nicholson |
 | director (staging) | Arthur Sircom |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Charles Harris |
+| Press Representative | Richard Maney |
+| Producer | Courtney Burr |
 | general manager | Charles Harris |
 | press representative | Richard Maney |
 | producer | Courtney Burr |
@@ -330,6 +387,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Culloo |
+| Stage Manager | Courtney Burr |
 | assistant stage manager | William Culloo |
 
 ## Orchestra
@@ -340,6 +399,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles Robinson, Kenyon Nicholson |
 | playwright | Charles Robinson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -361,7 +421,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -45,8 +45,17 @@ people:
     - role: "producer"
       name: "Charles Bowden"
       person_id: "15994"
+    - role: "Producer"
+      name: "Charles Bowden"
+      person_id: "15994"
+    - role: "Producer"
+      name: "Richard Barr"
+      person_id: "92496"
   crew:
     - role: "stage manager"
+      name: "Gerry O'Brien"
+      person_id: "40119"
+    - role: "Stage Manager"
       name: "Gerry O'Brien"
       person_id: "40119"
   orchestra: []
@@ -112,6 +121,7 @@ sources:
 | --- | --- |
 | Opened | 1954-01-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-03-13 |
 | Performances | 58 |
 | Intermissions | 0 |
@@ -135,6 +145,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -151,12 +165,14 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Bowden, Richard Barr |
 | producer | Charles Bowden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Gerry O'Brien |
 | stage manager | Gerry O'Brien |
 
 ## Orchestra
@@ -167,6 +183,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ruth Draper |
 | playwright | Ruth Draper |
 
 ## Box Office

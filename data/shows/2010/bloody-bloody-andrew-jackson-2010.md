@@ -9,12 +9,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-09-20"
   opening: "2010-10-13"
   closing: "2011-01-02"
 counts:
   previews: null
-  performances: 0
+  performances: 120
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -170,7 +170,132 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Citizen; Male Soloist; Phil"
+      performer: "James Barry"
+      person_id: "51204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Sr.; Calhoun"
+      performer: "Darren Goldstein"
+      person_id: "21324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Red Eagle; University President"
+      performer: "Greg Hildreth"
+      person_id: "41885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cobbler; Florida Man; John Quincy Adams; Messenger; Tour Guide"
+      performer: "Jeff Hiller"
+      person_id: "54184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keokuk; Van Buren"
+      performer: "Lucas Near Verbrugghe"
+      person_id: "69743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Black Fox; Clay"
+      performer: "Bryce Pinkham"
+      person_id: "13335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Ensemble; Toula"
+      performer: "Nadia Quinn"
+      person_id: "83298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florida Woman; Rachel"
+      performer: "Maria Elena Ramirez"
+      person_id: "73082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth; Erica"
+      performer: "Kate Cullen Roberts"
+      person_id: "62014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monroe"
+      performer: "Ben Steinfeld"
+      person_id: "9309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Female Soloist; Naomi"
+      performer: "Emily Young"
+      person_id: "30812"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Andrew Jackson"
+      performer: "Heath Calvert"
+      person_id: "44839"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; The Storyteller"
+      performer: "Erin Felgar"
+      person_id: "31376"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Eli James"
+      person_id: "29298"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Joe Jung"
+      person_id: "56358"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Maria Christina Oliveras"
+      person_id: "73171"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrew Jackson"
+      performer: "Bryce Pinkham"
+      person_id: "13335"
+      covers: null
+      start: null
+      end: null
+    - character: "Lyncoya"
+      performer: "Aiden Eyrick"
+      person_id: "1441"
+      covers: null
+      start: null
+      end: null
+    - character: "The Storyteller"
+      performer: "Nadia Quinn"
+      person_id: "83298"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -182,6 +307,18 @@ people:
       role: "composer"
       name: "Michael Friedman"
       person_id: "78676"
+    - department: "music"
+      role: "Music Director"
+      name: "Justin Levine"
+      person_id: "61580"
+    - department: "music"
+      role: "Conductor"
+      name: "Justin Levine"
+      person_id: "61580"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Charlie Rosen"
+      person_id: "17233"
     - department: "direction"
       role: "director"
       name: "Alex Timbers"
@@ -198,6 +335,30 @@ people:
       role: "fight director"
       name: "Jacob Grigolia Rosenbaum"
       person_id: "50872"
+    - department: "direction"
+      role: "Director"
+      name: "Alex Timbers"
+      person_id: "2555"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Danny Mefford"
+      person_id: "21194"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Andrew Scoville"
+      person_id: "4796"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Jacob Grigolia Rosenbaum"
+      person_id: "50872"
+    - department: "direction"
+      role: "Artistic Director, Public Theater"
+      name: "Oskar Eustis"
+      person_id: "86284"
+    - department: "direction"
+      role: "Executive Director, Public Theater"
+      name: "Andrew D Hamingson"
+      person_id: "4683"
     - department: "design"
       role: "sound designer"
       name: "Bart Fasbender"
@@ -238,6 +399,50 @@ people:
       role: "associate costume designer"
       name: "Sarah Laux"
       person_id: "98756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donyale Werle"
+      person_id: "24510"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emily Rebholz"
+      person_id: "30770"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bart Fasbender"
+      person_id: "8616"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Jonathan Collins"
+      person_id: "59113"
+    - department: "design"
+      role: "First Assistant Lighting Designer"
+      name: "Greg Bloxham"
+      person_id: "41876"
+    - department: "design"
+      role: "Second Assistant Lighting Designer"
+      name: "Carl Faber"
+      person_id: "14269"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Emma Wilk"
+      person_id: "30924"
   producers:
     - role: "producer (original)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -251,6 +456,57 @@ people:
     - role: "associate producer"
       name: "SD Wagner"
       person_id: "97695"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Producer"
+      name: "The Public Theater"
+      person_id: "103884"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Norton Herrick &amp; Herrick Entertainment"
+      person_id: "pbp-nortonherrickampherrickentertainment"
+    - role: "Producer"
+      name: "Stewart F. Lane/Bonnie Comley"
+      person_id: "pbp-stewartflanebonniecomley"
+    - role: "Producer"
+      name: "Susan Quint Gallin"
+      person_id: "pbp-susanquintgallin"
+    - role: "Producer"
+      name: "Mary Lu Roffe"
+      person_id: "pbp-maryluroffe"
+    - role: "Producer"
+      name: "Jennifer Manocherian"
+      person_id: "54567"
+    - role: "Producer"
+      name: "Nancy C. Paduano"
+      person_id: "pbp-nancycpaduano"
+    - role: "Producer"
+      name: "Harold Thau"
+      person_id: "43450"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Associate Producer"
+      name: "Mandy Hackett"
+      person_id: "71854"
+    - role: "Associate Producer"
+      name: "Jeremy Scott Blaustein"
+      person_id: "54752"
+    - role: "Associate Producer"
+      name: "Michael Crea"
+      person_id: "78554"
+    - role: "Associate Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Associate Producer"
+      name: "John Johnson"
+      person_id: "57844"
   crew:
     - role: "assistant stage manager"
       name: "Alaina Taylor"
@@ -261,12 +517,33 @@ people:
     - role: "stage manager"
       name: "Jamie Greathouse"
       person_id: "52342"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
+      name: "Jamie Greathouse"
+      person_id: "52342"
+    - role: "Assistant Stage Manager"
+      name: "Alaina Taylor"
+      person_id: "1735"
   orchestra:
     - instrument: "bass"
       performer: "Charlie Rosen"
       person_id: "17233"
       chair: null
     - instrument: "drums"
+      performer: "Kevin Garcia"
+      person_id: "63638"
+      chair: null
+    - instrument: "Piano/Guitar"
+      performer: "Justin Levine"
+      person_id: "61580"
+      chair: null
+    - instrument: "Bass"
+      performer: "Charlie Rosen"
+      person_id: "17233"
+      chair: null
+    - instrument: "Drums"
       performer: "Kevin Garcia"
       person_id: "63638"
       chair: null
@@ -404,11 +681,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -446,9 +721,10 @@ The show is about the founding of the Democratic Party. It redefines Andrew Jack
 | Field | Value |
 | --- | --- |
 | Opened | 2010-10-13 |
-| Previewed from | — |
+| Previewed from | 2010-09-20 |
+| Previews | unknown |
 | Closed | 2011-01-02 |
-| Performances | unknown |
+| Performances | 120 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Bernard B. Jacobs Theatre, New York |
@@ -464,15 +740,25 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Andrew Jackson | Benjamin Walker |
 | Andrew Sr. | Darren Goldstein |
+| Andrew Sr.; Calhoun | Darren Goldstein |
+| Announcer; Female Soloist; Naomi | Emily Young |
 | Black Fox | Bryce Pinkham |
+| Black Fox; Clay | Bryce Pinkham |
 | Citizen | James Barry |
+| Citizen; Male Soloist; Phil | James Barry |
 | Cobbler | Jeff Hiller |
+| Cobbler; Florida Man; John Quincy Adams; Messenger; Tour Guide | Jeff Hiller |
+| Elizabeth; Erica | Kate Cullen Roberts |
 | Erica | Kate Cullen Roberts |
+| Female Ensemble; Toula | Nadia Quinn |
 | Florida Woman | Maria Elena Ramirez |
+| Florida Woman; Rachel | Maria Elena Ramirez |
 | James Monroe | Ben Steinfeld |
 | Keokuk | Lucas Near Verbrugghe |
+| Keokuk; Van Buren | Lucas Near Verbrugghe |
 | Lyncoya | Cameron Ocasio |
 | Lyncoya | Aiden Eyrick |
+| Monroe | Ben Steinfeld |
 | Naomi | Emily Young |
 | Performer | Eli James |
 | Performer | Erin Felgar |
@@ -480,6 +766,7 @@ No pre-Broadway engagement recorded.
 | Performer | Joe Jung |
 | Performer | Maria Christina Oliveras |
 | Red Eagle | Greg Hildreth |
+| Red Eagle; University President | Greg Hildreth |
 | The Storyteller | Kristine Nielsen |
 | Woman | Nadia Quinn |
 
@@ -487,12 +774,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrew Jackson | Bryce Pinkham | Understudy/Swing |
+| Lyncoya | Aiden Eyrick | Understudy/Swing |
+| Swing | Eli James | Understudy/Swing |
+| Swing | Joe Jung | Understudy/Swing |
+| Swing | Maria Christina Oliveras | Understudy/Swing |
+| Swing; Andrew Jackson | Heath Calvert | Understudy/Swing |
+| Swing; The Storyteller | Erin Felgar | Understudy/Swing |
+| The Storyteller | Nadia Quinn | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Charlie Rosen |
+| Conductor | Justin Levine |
+| Music Director | Justin Levine |
 | composer | Michael Friedman |
 | orchestrator | Justin Levine |
 
@@ -500,6 +803,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Public Theater | Oskar Eustis |
+| Assistant Director | Andrew Scoville |
+| Choreographer | Danny Mefford |
+| Director | Alex Timbers |
+| Executive Director, Public Theater | Andrew D Hamingson |
+| Fight Director | Jacob Grigolia Rosenbaum |
 | assistant director | Andrew Scoville |
 | choreographer | Danny Mefford |
 | director | Alex Timbers |
@@ -509,6 +818,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Designer | Jonathan Collins |
+| Assistant Sound Designer | Emma Wilk |
+| Associate Costume Designer | Sarah Laux |
+| Associate Set Designer | Michael Carnahan |
+| Associate Sound Designer | David Sanderson |
+| Costume Design | Emily Rebholz |
+| First Assistant Lighting Designer | Greg Bloxham |
+| Lighting Design | Justin Townsend |
+| Scenic Design | Donyale Werle |
+| Second Assistant Lighting Designer | Carl Faber |
+| Sound Design | Bart Fasbender |
 | assistant lighting designer | Carl Faber |
 | assistant scenic designer | Jon Collins |
 | associate costume designer | Sarah Laux |
@@ -524,6 +844,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Madeline Felix |
+| Associate Producer | Jeremy Scott Blaustein, John Johnson, Mandy Hackett, Michael Crea, Sue Wagner |
+| Casting | Carrie Gardner |
+| Company Manager | David Van+Zyll+de+Jong |
+| Executive Producer | Joey Parnes |
+| General Manager | Joey Parnes |
+| General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing and Website Design | SpotCo |
+| Press Associate | Diana Rissetto, Elon Rutberg |
+| Press Representative | Alana Karpoff, Irene Gandy |
+| Producer | Center Theatre Group, Harold Thau, Jeffrey Richards, Jennifer Manocherian, Jerry Frankel, Mary Lu Roffe, Nancy C. Paduano, Norton Herrick &amp; Herrick Entertainment, Stewart F. Lane/Bonnie Comley, Susan Quint Gallin, The Public Theater |
 | advertising | Inc. Spotco |
 | assistant company manager | Madeline Felix |
 | associate producer | SD Wagner |
@@ -538,6 +870,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alaina Taylor |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | Jamie Greathouse |
 | assistant stage manager | Alaina Taylor |
 | production stage manager | Arthur Gaffin |
 | stage manager | Jamie Greathouse |
@@ -546,6 +881,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Charlie Rosen |
+| Drums | Kevin Garcia |
+| Piano/Guitar | Justin Levine |
 | bass | Charlie Rosen |
 | drums | Kevin Garcia |
 
@@ -553,6 +891,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Captain | Greg Hildreth |
+| Developed in Association with | Les Freres Corbusier |
+| Dramaturg | Anne Davison, Mike Sablone |
+| Fight Captain | Ben Steinfeld |
+| Lyrics | Michael Friedman |
+| Music | Michael Friedman |
+| Music Coordinator | Seymour Red Press |
+| Photographer | Joan Marcus |
+| Subsequently Presented in April 2010 at | The Public Theater |
+| World Premiere Presented in January 2008 by | Center Theatre Group, The Public Theater |
+| Writer | Alex Timbers |
 | bookwriter | Alex Timbers |
 | dance captain | Greg Hildreth |
 | development (developed in association with) | Les Freres Corbusier |
@@ -606,12 +955,9 @@ Once in office, Jackson is faced with a plethora of problems, ranging from the N
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

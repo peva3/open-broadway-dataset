@@ -9,12 +9,12 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-07-24"
   opening: "2007-08-19"
   closing: "2009-01-04"
 counts:
-  previews: null
-  performances: 0
+  previews: 31
+  performances: 554
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -205,7 +205,172 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Danny Zuko"
+      performer: "Max Mendoza Crumm"
+      person_id: "pbp-maxmendozacrumm"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Derek Keeling"
+      person_id: "pbp-derekkeeling"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ashley Spencer"
+      person_id: "7490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dominic V. Fortuna"
+      person_id: "pbp-dominicvfortuna"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mike McGowan"
+      person_id: "79615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Taylor Hicks"
+      person_id: "pbp-taylorhicks"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephen R Buntrock"
+      person_id: "101377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Todd Buonopane"
+      person_id: "105217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Will Blum"
+      person_id: "109925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Helene Yorke"
+      person_id: "45846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Janine DiVita"
+      person_id: "53020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Xavier Cano"
+      person_id: "pbp-xaviercano"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ace Young"
+      person_id: "pbp-aceyoung"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cha-Cha Di Gregorio; Ensemble"
+      performer: "Natalie Hill"
+      person_id: "83819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Keven Quillon"
+      person_id: "63578"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Danny Zuko; Teen Angel"
+      performer: "Matthew Hydzik"
+      person_id: "76711"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Cha-Cha Di Gregorio; Frenchy; Jan"
+      performer: "Amber Stone"
+      person_id: "4227"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny Zuko; Teen Angel; Vince Fontaine"
+      performer: "Josh Franklin"
+      person_id: "60301"
+      covers: null
+      start: null
+      end: null
+    - character: "Patty Simcox; Sandy Dumbrowski"
+      performer: "Emily Padgett"
+      person_id: "30760"
+      covers: null
+      start: null
+      end: null
+    - character: "Marty; Patty Simcox; Sandy Dumbrowski"
+      performer: "Anna Aimee White"
+      person_id: "5478"
+      covers: null
+      start: null
+      end: null
+    - character: "Kenickie; Sonny Latierri"
+      performer: "Cody Green"
+      person_id: "19250"
+      covers: null
+      start: null
+      end: null
+    - character: "Roger; Sonny Latierri"
+      performer: "Keven Quillon"
+      person_id: "63578"
+      covers: null
+      start: null
+      end: null
+    - character: "Doody; Eugene Florczyk"
+      performer: "Brian Sears"
+      person_id: "12948"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Rizzo; Marty"
+      performer: "Natalie Hill"
+      person_id: "83819"
+      covers: null
+      start: null
+      end: null
+    - character: "Frenchy; Jan; Miss Lynch"
+      performer: "Christina Sivrich"
+      person_id: "17878"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -221,6 +386,34 @@ people:
       role: "composer"
       name: "Jim Jacobs"
       person_id: "55499"
+    - department: "music"
+      role: "Music Director"
+      name: "Kimberly Grigsby"
+      person_id: "63848"
+    - department: "music"
+      role: "Conductor"
+      name: "Kimberly Grigsby"
+      person_id: "63848"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Chris Fenwick"
+      person_id: "17703"
+    - department: "music"
+      role: "Conductor"
+      name: "Chris Fenwick"
+      person_id: "17703"
+    - department: "music"
+      role: "Conductor"
+      name: "Henry Aronson"
+      person_id: "45987"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "John Samorian"
+      person_id: "58498"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Christopher Jahnke"
+      person_id: "18099"
     - department: "direction"
       role: "associate choreographer"
       name: "Joyce Chittick"
@@ -233,6 +426,26 @@ people:
       role: "associate director"
       name: "Marc Bruni"
       person_id: "71986"
+    - department: "direction"
+      role: "Director"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Marc Bruni"
+      person_id: "71986"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Joyce Chittick"
+      person_id: "60497"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Jenny Hogan"
+      person_id: "pbp-jennyhogan"
     - department: "design"
       role: "associate lighting designer"
       name: "Aaron Spivey"
@@ -289,6 +502,78 @@ people:
       role: "assistant scenic designer"
       name: "Shoko Kambara"
       person_id: "99984"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Wig and Hair Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Anne Allen Goelz"
+      person_id: "pbp-anneallengoelz"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Court Watson"
+      person_id: "19887"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sarah Sophia Turner"
+      person_id: "98806"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Tescia Seufferlein"
+      person_id: "pbp-tesciaseufferlein"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Kathleen Dobbins"
+      person_id: "62466"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Michael Creason"
+      person_id: "78555"
   producers:
     - role: "executive producer"
       name: "Max Finbow"
@@ -299,6 +584,21 @@ people:
     - role: "producer (in arrangement with)"
       name: "Robert Stigwood"
       person_id: "94850"
+    - role: "Producer"
+      name: "Paul Nicholas"
+      person_id: "pbp-paulnicholas"
+    - role: "Producer"
+      name: "David Ian"
+      person_id: "pbp-davidian"
+    - role: "Executive Producer"
+      name: "Max Finbow"
+      person_id: "77326"
+    - role: "Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
   crew:
     - role: "stage manager"
       name: "Beverly Jenkins"
@@ -309,6 +609,24 @@ people:
     - role: "assistant stage manager"
       name: "Suzanne Viverito"
       person_id: "102396"
+    - role: "Production Stage Manager"
+      name: "David O'Brien"
+      person_id: "22110"
+    - role: "Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Assistant Stage Manager"
+      name: "Stephen R Gruse"
+      person_id: "101378"
+    - role: "Production Stage Manager"
+      name: "John J Bonanni"
+      person_id: "57788"
+    - role: "Stage Manager"
+      name: "Stephen R Gruse"
+      person_id: "101378"
+    - role: "Assistant Stage Manager"
+      name: "Colleen Danaher"
+      person_id: "19350"
   orchestra:
     - instrument: "woodwinds"
       performer: "Jack Bashkow"
@@ -330,7 +648,139 @@ people:
       performer: "Michael Blanco"
       person_id: "78472"
       chair: null
-  replacements: []
+    - instrument: "Piano/Synthesizer"
+      performer: "Chris Fenwick"
+      person_id: "17703"
+      chair: null
+    - instrument: "Bass"
+      performer: "Michael Blanco"
+      person_id: "78472"
+      chair: null
+    - instrument: "Drums"
+      performer: "John Clancy"
+      person_id: "57126"
+      chair: null
+    - instrument: "Guitars"
+      performer: "James Hershman"
+      person_id: "pbp-jameshershman"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Michael Aarons"
+      person_id: "78404"
+      chair: null
+    - instrument: "Tenor Sax/Woodwinds"
+      performer: "John Scarpulla"
+      person_id: "58508"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Jack Bashkow"
+      person_id: "50067"
+      chair: null
+    - instrument: "Piano/Synthesizer"
+      performer: "John Samorian"
+      person_id: "58498"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Anna Aimee White"
+      person_id: "5478"
+      character: "\"Born to Hand-Jive\" Specialty Dancer"
+    - role: "Replacement Performer"
+      name: "Amber Stone"
+      person_id: "4227"
+      character: "\"Born to Hand-Jive\" Specialty Dancer; Betty Rizzo"
+    - role: "Replacement Performer"
+      name: "Keven Quillon"
+      person_id: "63578"
+      character: "\"Born to Hand-Jive\" Specialty Dancer; Doody"
+    - role: "Replacement Performer"
+      name: "Joe Komara"
+      person_id: "pbp-joekomara"
+      character: "\"Born to Hand-Jive\" Specialty Dancer; Ensemble; Eugene Florczyk; Sonny Latierri"
+    - role: "Replacement Performer"
+      name: "Christina Rose"
+      person_id: "pbp-christinarose"
+      character: "\"Born to Hand-Jive\" Specialty Dancer; Ensemble; Marty; Patty Simcox; Sandy Dumbrowski"
+    - role: "Replacement Performer"
+      name: "Amanda Lea LaVergne"
+      person_id: "4186"
+      character: "Cha-Cha Di Gregorio; Ensemble; \"Born to Hand-Jive\" Specialty Dancer; Patty Simcox; Sandy Dumbrowski"
+    - role: "Replacement Performer"
+      name: "Freddy Ramirez"
+      person_id: "pbp-freddyramirez"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Allie Schulz"
+      person_id: "pbp-allieschulz"
+      character: "Ensemble; Cha-Cha Di Gregorio; Patty Simcox; Sandy Dumbrowski"
+    - role: "Replacement Performer"
+      name: "Joseph Medeiros"
+      person_id: "59844"
+      character: "Ensemble; Hero; Vel-Doo-Ray; Doody; Eugene Florczyk; Roger"
+    - role: "Replacement Performer"
+      name: "Josh Rouah"
+      person_id: "pbp-joshrouah"
+      character: "Ensemble; Vel-Doo-Ray; Danny Zuko; Teen Angel; Vince Fontaine"
+    - role: "Replacement Performer"
+      name: "Ryan Patrick Binder"
+      person_id: "97553"
+      character: "Hero; Vel-Doo-Ray"
+    - role: "Replacement Performer"
+      name: "Brian Sears"
+      person_id: "12948"
+      character: "Hero; Vel-Doo-Ray; Roger"
+    - role: "Replacement Performer"
+      name: "Matthew Hydzik"
+      person_id: "76711"
+      character: "Kenickie"
+    - role: "Replacement Performer"
+      name: "Natalie Hill"
+      person_id: "83819"
+      character: "Miss Lynch"
+    - role: "Replacement Performer"
+      name: "Jim Jacobs"
+      person_id: "55499"
+      character: "Scientist"
+    - role: "Replacement Performer"
+      name: "Lauralyn Mcclelland"
+      person_id: "65044"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Holly Ann Butler"
+      person_id: "47137"
+      character: "Swing; \"Born to Hand-Jive\" Specialty Dancer; Betty Rizzo; Cha-Cha Di Gregorio; Frenchy; Jan"
+    - role: "Replacement Performer"
+      name: "Jason Wooten"
+      person_id: "53211"
+      character: "Swing; \"Born to Hand-Jive\" Specialty Dancer; Danny Zuko; Kenickie; Teen Angel"
+    - role: "Replacement Performer"
+      name: "Ashley Arcement"
+      person_id: "pbp-ashleyarcement"
+      character: "Swing; Cha-Cha Di Gregorio; Marty; Patty Simcox"
+    - role: "Replacement Performer"
+      name: "Todd Buonopane"
+      person_id: "105217"
+      character: "Vel-Doo-Ray"
+    - role: "Replacement Performer"
+      name: "Daniel Everidge"
+      person_id: "20911"
+      character: "Vel-Doo-Ray"
+    - role: "Replacement Performer"
+      name: "Xavier Cano"
+      person_id: "pbp-xaviercano"
+      character: "Vel-Doo-Ray"
+    - role: "Replacement Performer"
+      name: "Jose Restrepo"
+      person_id: "59319"
+      character: "Vel-Doo-Ray; Kenickie"
+    - role: "Replacement Performer"
+      name: "Josh Franklin"
+      person_id: "60301"
+      character: "Vel-Doo-Ray; Teen Angel"
+    - role: "Replacement Performer"
+      name: "Jamison Scott"
+      person_id: "52375"
+      character: "Vel-Doo-Ray; Vince Fontaine"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2007-07-29"
@@ -754,11 +1204,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -797,9 +1244,10 @@ Since …
 | Field | Value |
 | --- | --- |
 | Opened | 2007-08-19 |
-| Previewed from | — |
+| Previewed from | 2007-07-24 |
+| Previews | 31 |
 | Closed | 2009-01-04 |
-| Performances | unknown |
+| Performances | 554 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Brooks Atkinson Theatre, New York |
@@ -814,7 +1262,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Betty Rizzo | Jenny Powers |
+| Cha-Cha Di Gregorio; Ensemble | Natalie Hill |
 | Danny Zuko | Max Crumm |
+| Danny Zuko | Max Mendoza Crumm |
 | Doody | Ryan Patrick Binder |
 | Ensemble | Brian Sears |
 | Ensemble | Christina Sivrich |
@@ -822,6 +1272,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Emily Padgett |
 | Ensemble | Anna Aimee White |
 | Ensemble | Josh Franklin |
+| Ensemble | Keven Quillon |
 | Ensemble | Kevin Quilon |
 | Ensemble | Natalie Hill |
 | Eugene Florczyk | Jamison Scott |
@@ -837,18 +1288,75 @@ No pre-Broadway engagement recorded.
 | Sonny Latierri | Jose Restrepo |
 | Teen Angel | Stephen R Buntrock |
 | Teen Angel | Matthew Hydzik |
+| Unnamed role | Stephen R Buntrock |
+| Unnamed role | Todd Buonopane |
+| Unnamed role | Will Blum |
+| Unnamed role | Helene Yorke |
+| Unnamed role | Janine DiVita |
+| Unnamed role | Ashley Spencer |
+| Unnamed role | Mike McGowan |
+| Unnamed role | Ace Young |
+| Unnamed role | Derek Keeling |
+| Unnamed role | Dominic V. Fortuna |
+| Unnamed role | Taylor Hicks |
+| Unnamed role | Xavier Cano |
 | Vince Fontaine | Jeb Brown |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Betty Rizzo; Marty | Natalie Hill | Understudy/Swing |
+| Danny Zuko; Teen Angel; Vince Fontaine | Josh Franklin | Understudy/Swing |
+| Doody; Eugene Florczyk | Brian Sears | Understudy/Swing |
+| Frenchy; Jan; Miss Lynch | Christina Sivrich | Understudy/Swing |
+| Kenickie; Sonny Latierri | Cody Green | Understudy/Swing |
+| Marty; Patty Simcox; Sandy Dumbrowski | Anna Aimee White | Understudy/Swing |
+| Patty Simcox; Sandy Dumbrowski | Emily Padgett | Understudy/Swing |
+| Roger; Sonny Latierri | Keven Quillon | Understudy/Swing |
+| Swing; Cha-Cha Di Gregorio; Frenchy; Jan | Amber Stone | Understudy/Swing |
+| Swing; Danny Zuko; Teen Angel | Matthew Hydzik | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Born to Hand-Jive" Specialty Dancer | Anna Aimee White | Replacement Performer |
+| "Born to Hand-Jive" Specialty Dancer; Betty Rizzo | Amber Stone | Replacement Performer |
+| "Born to Hand-Jive" Specialty Dancer; Doody | Keven Quillon | Replacement Performer |
+| "Born to Hand-Jive" Specialty Dancer; Ensemble; Eugene Florczyk; Sonny Latierri | Joe Komara | Replacement Performer |
+| "Born to Hand-Jive" Specialty Dancer; Ensemble; Marty; Patty Simcox; Sandy Dumbrowski | Christina Rose | Replacement Performer |
+| Cha-Cha Di Gregorio; Ensemble; "Born to Hand-Jive" Specialty Dancer; Patty Simcox; Sandy Dumbrowski | Amanda Lea LaVergne | Replacement Performer |
+| Ensemble | Freddy Ramirez | Replacement Performer |
+| Ensemble; Cha-Cha Di Gregorio; Patty Simcox; Sandy Dumbrowski | Allie Schulz | Replacement Performer |
+| Ensemble; Hero; Vel-Doo-Ray; Doody; Eugene Florczyk; Roger | Joseph Medeiros | Replacement Performer |
+| Ensemble; Vel-Doo-Ray; Danny Zuko; Teen Angel; Vince Fontaine | Josh Rouah | Replacement Performer |
+| Hero; Vel-Doo-Ray | Ryan Patrick Binder | Replacement Performer |
+| Hero; Vel-Doo-Ray; Roger | Brian Sears | Replacement Performer |
+| Kenickie | Matthew Hydzik | Replacement Performer |
+| Miss Lynch | Natalie Hill | Replacement Performer |
+| Scientist | Jim Jacobs | Replacement Performer |
+| Swing | Lauralyn Mcclelland | Replacement Performer |
+| Swing; "Born to Hand-Jive" Specialty Dancer; Betty Rizzo; Cha-Cha Di Gregorio; Frenchy; Jan | Holly Ann Butler | Replacement Performer |
+| Swing; "Born to Hand-Jive" Specialty Dancer; Danny Zuko; Kenickie; Teen Angel | Jason Wooten | Replacement Performer |
+| Swing; Cha-Cha Di Gregorio; Marty; Patty Simcox | Ashley Arcement | Replacement Performer |
+| Vel-Doo-Ray | Todd Buonopane | Replacement Performer |
+| Vel-Doo-Ray | Daniel Everidge | Replacement Performer |
+| Vel-Doo-Ray | Xavier Cano | Replacement Performer |
+| Vel-Doo-Ray; Kenickie | Jose Restrepo | Replacement Performer |
+| Vel-Doo-Ray; Teen Angel | Josh Franklin | Replacement Performer |
+| Vel-Doo-Ray; Vince Fontaine | Jamison Scott | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Chris Fenwick, John Samorian |
+| Conductor | Chris Fenwick, Henry Aronson, Kimberly Grigsby |
+| Music Director | Kimberly Grigsby |
+| Orchestrations | Christopher Jahnke |
 | associate conductor | Chris Fenwick |
 | composer | Jim Jacobs |
 | orchestrator | Christopher Jahnke |
@@ -857,6 +1365,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Jenny Hogan |
+| Associate Choreographer | Joyce Chittick |
+| Associate Director | Marc Bruni |
+| Choreographer | Kathleen Marshall |
+| Director | Kathleen Marshall |
 | associate choreographer | Joyce Chittick |
 | associate director | Marc Bruni |
 | director | Kathleen Marshall |
@@ -865,6 +1378,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Sarah Sophia Turner |
+| Assistant Lighting Designer | Kathleen Dobbins |
+| Assistant Scenic Designer | Anne Allen Goelz, Shoko Kambara |
+| Assistant Sound Designer | Michael Creason |
+| Assistant to the Costume Designer | Tescia Seufferlein |
+| Assistant to the Scenic Designer | Court Watson, Erica Hemminger |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Aaron Spivey |
+| Associate Scenic Designer | Ted LeFevre |
+| Associate Wig and Hair Designer | Giovanna Calabretta |
+| Costume Design | Martin Pakledinaz |
+| Lighting Design | Kenneth Posner |
+| Make-Up Design | Joe Dulude II |
+| Scenic Design | Derek McLane |
+| Sound Design | Brian Ronan |
+| Wig and Hair Design | Paul Huntley |
 | assistant costume designer | Sarah Sophia Turner |
 | assistant lighting designer | Kathleen Dobbins |
 | assistant scenic designer | Shoko Kambara |
@@ -884,6 +1413,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Megan Trice, Michael Bolgar |
+| Casting | Jack Bowdan, Jay Binder, Megan Larche Dominick |
+| Company Manager | Alexandra Agosta, James Lawson |
+| Executive Producer | Max Finbow |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | Barlow Hartman |
+| Press Representative | John Barlow, Michael Hartman, Ryan Ratelle |
+| Producer | David Ian, Nederlander Presentations Inc, Paul Nicholas, Terry Allen Kramer |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Megan Trice |
 | casting | Megan Larche |
@@ -898,6 +1436,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Colleen Danaher, Stephen R Gruse |
+| Production Stage Manager | David O'Brien, John J Bonanni |
+| Stage Manager | Beverly Jenkins, Stephen R Gruse |
 | assistant stage manager | Suzanne Viverito |
 | production stage manager | David John O'Brien |
 | stage manager | Beverly Jenkins |
@@ -906,6 +1447,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Michael Blanco |
+| Drums | John Clancy |
+| Guitars | James Hershman, Michael Aarons |
+| Piano/Synthesizer | Chris Fenwick, John Samorian |
+| Tenor Sax/Woodwinds | John Scarpulla |
+| Woodwinds | Jack Bashkow |
 | bass | Michael Blanco |
 | drums | John Clancy |
 | guitars | Jim Hershman |
@@ -916,6 +1463,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Songs | Barry Gibb, John Farrar, Louis St Louis, Scott Simon |
+| Assistant Dance Captain | Keven Quillon |
+| Book | Jim Jacobs, Warren Casey |
+| Dance Arrangements | Louis St Louis |
+| Dance Captain | Amber Stone |
+| Lyrics | Jim Jacobs, Warren Casey |
+| Music | Jim Jacobs, Warren Casey |
+| Music Coordinator | Howard Joines |
+| Music Preparation Service | Mark Cumberland |
+| Produced by Arrangement with | Robert Stigwood |
+| Production Management | Arthur P Siccardi |
+| Production Photographer | Joan Marcus |
+| Production Supervisor | Patrick Sullivan |
+| Rehearsal Drummer | Joe Nero, John Clancy |
+| Rehearsal Pianist | John Samorian |
+| Synthesizer | Chris Fenwick, Henry Aronson, Kimberly Grigsby |
+| Synthesizer Programmer | Randy Cohen |
 | additional material (additional songs - 2007 broadway revival) | Scott J Simon |
 | book/music and lyrics | Warren Casey |
 | book/music and lyrics/on-air judge | Jim Jacobs |
@@ -965,12 +1529,8 @@ Because of changes to the musical that have been made since the 1978 film adapta
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

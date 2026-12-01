@@ -177,12 +177,303 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Phineas Sharp"
+      performer: "Ray Bolger"
+      person_id: "91473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nathaniel Burnap"
+      performer: "William Cottrell"
+      person_id: "110431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jude Scribner"
+      performer: "David Cryer"
+      person_id: "21649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Submit Pratt (Mitty)"
+      performer: "Cathryn Damon"
+      person_id: "15506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Labe Pratt"
+      performer: "John Gerstad"
+      person_id: "57545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorinda Pratt"
+      performer: "Margaret Hamilton"
+      person_id: "72447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis Faucett"
+      performer: "William LeMassena"
+      person_id: "111054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Meserve"
+      performer: "Dorothy Sands"
+      person_id: "25374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma Faucett"
+      performer: "Barbara Sharma"
+      person_id: "8385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Albright"
+      person_id: "51151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Paul Berné"
+      person_id: "87458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marcia Brushingham"
+      person_id: "72146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bjarne Buchtrup"
+      person_id: "11673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dennis Cole"
+      person_id: "23016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Leonard Crofoot"
+      person_id: "66361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harry Endicott"
+      person_id: "43937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lover"
+      performer: "David Evans"
+      person_id: "21713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ellen Everett"
+      person_id: "pbp-elleneverett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Head Logger"
+      performer: "William Glassman"
+      person_id: "110685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sunny Hannum"
+      person_id: "pbp-sunnyhannum"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Walter Hook"
+      person_id: "109117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Del Horstmann"
+      person_id: "22820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Doug Hunt"
+      person_id: "pbp-doughunt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Johann"
+      person_id: "57843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lucia Lambert"
+      person_id: "69762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Ann Rydzeski"
+      person_id: "75552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lana Sloniger"
+      person_id: "64548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sarah Jane Smith"
+      person_id: "pbp-sarahjanesmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Britt Swanson"
+      person_id: "13016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lover"
+      performer: "Evelyn Taylor"
+      person_id: "33016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jeanette Williamson"
+      person_id: "53909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Toodie Wittmer"
+      person_id: "106001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jenny Workman"
+      person_id: "54680"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Phineas Sharp"
+      performer: "Ben Kapen"
+      person_id: "9228"
+      covers: null
+      start: null
+      end: null
+    - character: "Emma Faucett; Submit Pratt"
+      performer: "Tanny McDonald"
+      person_id: "103053"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorinda Pratt"
+      performer: "Dorothy Sands"
+      person_id: "25374"
+      covers: null
+      start: null
+      end: null
+    - character: "Jude Scribner"
+      performer: "David Evans"
+      person_id: "21713"
+      covers: null
+      start: null
+      end: null
+    - character: "Nathaniel Burnap"
+      performer: "Walter Hook"
+      person_id: "109117"
+      covers: null
+      start: null
+      end: null
+    - character: "Francis Faucett"
+      performer: "Del Horstmann"
+      person_id: "22820"
+      covers: null
+      start: null
+      end: null
+    - character: "Labe Pratt"
+      performer: "Doug Hunt"
+      person_id: "pbp-doughunt"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Meserve"
+      performer: "Mary Ann Rydzeski"
+      person_id: "75552"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "vocal music arranger"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Carlyle Hall"
+      person_id: "14588"
+    - department: "music"
+      role: "Vocal Arrangements"
       name: "Trude Rittman"
       person_id: "106238"
     - department: "direction"
@@ -193,6 +484,10 @@ people:
       role: "assistant to the choreographer"
       name: "Vernon Lusby"
       person_id: "107011"
+    - department: "direction"
+      role: "Director"
+      name: "Agnes de+Mille"
+      person_id: "1397"
     - department: "design"
       role: "costume designer"
       name: "Stanley Simmons"
@@ -201,10 +496,28 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
   producers:
     - role: "producer"
       name: "Albert W Selden"
       person_id: "2276"
+    - role: "Producer"
+      name: "Albert Selden"
+      person_id: "2236"
+    - role: "Producer"
+      name: "Hal James"
+      person_id: "42905"
   crew:
     - role: "stage manager"
       name: "Frank Hamilton"
@@ -212,6 +525,12 @@ people:
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "Production Stage Manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "Stage Manager"
+      name: "Frank Hamilton"
+      person_id: "35530"
   orchestra: []
   replacements: []
 box_office:
@@ -243,11 +562,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -285,6 +602,7 @@ Behind the scenes, the musical was a disaster.  Ray Bolger demanded that the pro
 | --- | --- |
 | Opened | 1969-03-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1969-03-22 |
 | Performances | 7 |
 | Intermissions | 1 |
@@ -300,6 +618,37 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Dorinda Pratt | Margaret Hamilton |
+| Emma Faucett | Barbara Sharma |
+| Ensemble | Toodie Wittmer |
+| Ensemble | Walter Hook |
+| Ensemble | Bjarne Buchtrup |
+| Ensemble | Britt Swanson |
+| Ensemble | Del Horstmann |
+| Ensemble | Dennis Cole |
+| Ensemble | Harry Endicott |
+| Ensemble | James Albright |
+| Ensemble | Jeanette Williamson |
+| Ensemble | Jenny Workman |
+| Ensemble | John Johann |
+| Ensemble | Lana Sloniger |
+| Ensemble | Leonard Crofoot |
+| Ensemble | Lucia Lambert |
+| Ensemble | Marcia Brushingham |
+| Ensemble | Mary Ann Rydzeski |
+| Ensemble | Paul Berné |
+| Ensemble | Doug Hunt |
+| Ensemble | Ellen Everett |
+| Ensemble | Sarah Jane Smith |
+| Ensemble | Sunny Hannum |
+| Ensemble; Head Logger | William Glassman |
+| Ensemble; Lover | David Evans |
+| Francis Faucett | William LeMassena |
+| Jude Scribner | David Cryer |
+| Labe Pratt | John Gerstad |
+| Lover | Evelyn Taylor |
+| Mrs. Meserve | Dorothy Sands |
+| Nathaniel Burnap | William Cottrell |
 | Performer | Tanny McDonald |
 | Performer | Toodie Wittmer |
 | Performer | Walter Hook |
@@ -321,23 +670,42 @@ No pre-Broadway engagement recorded.
 | Performer | Paul Berné |
 | Performer | Ray Bolger |
 | Performer | Ben Kapen |
+| Phineas Sharp | Ray Bolger |
+| Submit Pratt (Mitty) | Cathryn Damon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dorinda Pratt | Dorothy Sands | Understudy/Swing |
+| Emma Faucett; Submit Pratt | Tanny McDonald | Understudy/Swing |
+| Francis Faucett | Del Horstmann | Understudy/Swing |
+| Jude Scribner | David Evans | Understudy/Swing |
+| Labe Pratt | Doug Hunt | Understudy/Swing |
+| Mrs. Meserve | Mary Ann Rydzeski | Understudy/Swing |
+| Nathaniel Burnap | Walter Hook | Understudy/Swing |
+| Phineas Sharp | Ben Kapen | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Carlyle Hall |
+| Musical Director | Milton Rosenstock |
+| Vocal Arrangements | Trude Rittman |
 | vocal music arranger | Trude Rittman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Agnes de+Mille |
 | assistant to the choreographer | Vernon Lusby |
 | director | Agnes De Mille |
 
@@ -345,6 +713,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stanley Simmons |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Oliver Smith |
 | costume designer | Stanley Simmons |
 | lighting designer | Thomas Skelton |
 
@@ -352,6 +723,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
+| Producer | Albert Selden, Hal James |
 | press representative | Violet Welles |
 | producer | Albert W Selden |
 
@@ -359,6 +732,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Phil Friedman |
+| Stage Manager | Frank Hamilton |
 | production stage manager | Phil Friedman |
 | stage manager | Frank Hamilton |
 
@@ -370,6 +745,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Rainbow on the Road" by | Esther Forbes |
+| Book | Will Holt |
+| Lyrics | Will Holt |
+| Music | David Baker |
 | bookwriter | Will Holt |
 | source material (based on novel) | Esther Forbes |
 
@@ -392,7 +771,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -400,7 +778,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

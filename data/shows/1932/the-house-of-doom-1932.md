@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-01-25"
-  closing: null
+  closing: "1932-02-01"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1932-01-25"
-      end: null
+      end: "1932-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -122,8 +122,15 @@ people:
       role: "director (staging)"
       name: "George L Graves"
       person_id: "38985"
+    - department: "direction"
+      role: "Staging"
+      name: "George L Graves"
+      person_id: "38985"
   producers:
     - role: "producer"
+      name: "J J White"
+      person_id: "49553"
+    - role: "Producer"
       name: "J J White"
       person_id: "49553"
   crew: []
@@ -162,7 +169,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,12 +198,13 @@ sources:
 | --- | --- |
 | Opened | 1932-01-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-02-01 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -226,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George L Graves |
 | director (staging) | George L Graves |
 
 ## Design
@@ -244,6 +256,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | J J White |
 | producer | J J White |
 
 ## Stage Crew
@@ -258,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles K Champlin |
 | playwright | Charles K Champlin |
 
 ## Box Office
@@ -278,7 +292,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

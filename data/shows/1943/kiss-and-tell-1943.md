@@ -135,6 +135,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "Corliss Archer; Corliss Archer"
+      performer: "Betty Caulfield"
+      person_id: "10534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Earheart"
+      performer: "John Harvey"
+      person_id: "57667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Royal Beal"
+      person_id: "pbp-royalbeal"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janet Archer; Janet Archer"
+      performer: "Jessie Royce Landis"
+      person_id: "55297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Willard Pringle"
+      performer: "James C Lane"
+      person_id: "51284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bobby Schenk"
+      person_id: "pbp-bobbyschenk"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles Nevil"
+      person_id: "16782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vera Tatum"
+      person_id: "pbp-veratatum"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carolyn Wall"
+      person_id: "pbp-carolynwall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lois Holmes"
+      person_id: "68334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lionel Wilson"
+      person_id: "67941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kirk Douglas"
+      person_id: "63924"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,11 +227,22 @@ people:
       role: "director (staging)"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Staging"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
+  producers:
+    - role: "Producer"
+      name: "George Abbott"
+      person_id: "38274"
   crew:
     - role: "assistant stage manager"
       name: "Tom Gray"
@@ -155,6 +250,12 @@ people:
     - role: "stage manager"
       name: "Walter Davis"
       person_id: "109007"
+    - role: "Stage Manager"
+      name: "Walter Davis"
+      person_id: "109007"
+    - role: "Assistant Stage Manager"
+      name: "Tom Gray"
+      person_id: "105415"
   orchestra: []
   replacements: []
 box_office:
@@ -226,6 +327,7 @@ Kiss and Tell starred Joan Caulfield as Corliss Archer and Judith Parrish as her
 | --- | --- |
 | Opened | 1943-03-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-06-23 |
 | Performances | 956 |
 | Intermissions | 0 |
@@ -243,25 +345,41 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bill Franklin | Calvin Thomas |
 | Corliss Archer | Betty Caulfield |
+| Corliss Archer; Corliss Archer | Betty Caulfield |
 | Dexter Franklin | Robert White |
 | Dorothy Pringle | Lulu Mae Hubbard |
 | Harry Archer | Robert Keith |
 | Janet Archer | Jessie Royce Landis |
+| Janet Archer; Janet Archer | Jessie Royce Landis |
 | Lieut. Lenny Archer | Richard Widmark |
 | Louise | Frances Bavier |
 | Mary Franklin | Paula Trueman |
 | Mildred Pringle | Judith Parrish |
 | Mr. Willard | James Lane |
+| Mr. Willard Pringle | James C Lane |
 | Private Earhart | John Harvey |
+| Private Earheart | John Harvey |
 | Raymond Pringle | Tommy Lewis |
 | Robert Pringle | Robert Lynn |
 | Uncle George | Walter Davis |
+| Unnamed role | Charles Nevil |
+| Unnamed role | Kirk Douglas |
+| Unnamed role | Lionel Wilson |
+| Unnamed role | Lois Holmes |
+| Unnamed role | Bobby Schenk |
+| Unnamed role | Carolyn Wall |
+| Unnamed role | Royal Beal |
+| Unnamed role | Vera Tatum |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -271,18 +389,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Abbott |
 | director (staging) | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Charles Harris |
+| Press Representative | Phyllis Perlman |
+| Producer | George Abbott |
 | business manager | Charles Harris |
 | press representative | Phyllis Perlman |
 
@@ -290,6 +413,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Tom Gray |
+| Stage Manager | Walter Davis |
 | assistant stage manager | Tom Gray |
 | stage manager | Walter Davis |
 
@@ -301,6 +426,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Assistant | Judith Abbott |
+| Writer | F Hugh Herbert |
 | playwright | F Hugh Herbert |
 | production assistant | Judith Abbott |
 | theatre owner / operator | Bernard Klawans |

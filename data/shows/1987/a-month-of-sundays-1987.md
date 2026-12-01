@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-03-31"
   opening: "1987-04-16"
   closing: "1987-04-18"
 counts:
-  previews: null
+  previews: 19
   performances: 4
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Cooper"
+      performer: "Jason Robards Jr."
+      person_id: "53181"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Aylott; Cooper"
+      performer: "James Cahill"
+      person_id: "51301"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Baker"
+      performer: "L Scott Caldwell"
+      person_id: "64395"
+      covers: null
+      start: null
+      end: null
+    - character: "Julia; Nurse Wilson"
+      performer: "Alma Cuervo"
+      person_id: "3922"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter"
+      performer: "Curt Karibalis"
+      person_id: "20112"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -112,6 +143,14 @@ people:
       role: "director"
       name: "Gene Saks"
       person_id: "38031"
+    - department: "direction"
+      role: "Director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Bill Molloy"
+      person_id: "11216"
     - department: "design"
       role: "sound designer"
       name: "Brian Lynch"
@@ -128,10 +167,35 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Lynch"
+      person_id: "12898"
   producers:
     - role: "producer"
       name: "Jerome Minskoff"
       person_id: "54828"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Jerome Minskoff"
+      person_id: "54828"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
   crew:
     - role: "stage manager"
       name: "Steven Shaw"
@@ -139,6 +203,12 @@ people:
     - role: "production stage manager"
       name: "William Buxton"
       person_id: "110322"
+    - role: "Production Stage Manager"
+      name: "William D. Buxton, Jr."
+      person_id: "pbp-williamdbuxtonjr"
+    - role: "Stage Manager"
+      name: "Steven Shaw"
+      person_id: "101708"
   orchestra: []
   replacements: []
 box_office:
@@ -185,11 +255,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -217,7 +284,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1987-04-16 |
-| Previewed from | — |
+| Previewed from | 1987-03-31 |
+| Previews | 19 |
 | Closed | 1987-04-18 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -236,6 +304,7 @@ No pre-Broadway engagement recorded.
 | Aylott | Salem Ludwig |
 | Cooper | James Cahill |
 | Cooper | Jason Robards |
+| Cooper | Jason Robards Jr. |
 | Julia | Patricia Elliott |
 | Mrs. Baker | L Scott Caldwell |
 | Mrs. Baker | Lynne Thigpen |
@@ -248,7 +317,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aylott; Cooper | James Cahill | Understudy/Swing |
+| Julia; Nurse Wilson | Alma Cuervo | Understudy/Swing |
+| Mrs. Baker | L Scott Caldwell | Understudy/Swing |
+| Peter | Curt Karibalis | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -258,6 +336,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Bill Molloy |
+| Director | Gene Saks |
 | assistant director | Bill Molloy |
 | director | Gene Saks |
 
@@ -265,6 +345,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph G Aulisi |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Marjorie Kellogg |
+| Sound Design | Brian Lynch |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Tharon Musser |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -274,6 +358,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Simon &amp; Kumin Casting, Inc. |
+| Company Manager | Brian Dunbar |
+| General Manager | Leonard Soloway |
+| General Press Representative | Bill Evans &amp; Associates |
+| Producer | Emanuel Azenberg, Jerome Minskoff, Jujamcyn Theaters |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Brian Dunbar |
@@ -285,6 +375,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William D. Buxton, Jr. |
+| Stage Manager | Steven Shaw |
 | production stage manager | William Buxton |
 | stage manager | Steven Shaw |
 
@@ -296,6 +388,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Literary Manager | Ginger Montel |
+| Photographer | Martha Swope and Associates |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Bob Larbey |
 | playwright | Bob Larbey |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | technical supervisor | Inc. Theatrical Services |
@@ -332,15 +428,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

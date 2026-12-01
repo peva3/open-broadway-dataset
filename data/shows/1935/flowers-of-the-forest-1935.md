@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-04-08"
-  closing: null
+  closing: "1935-05-11"
 counts:
   previews: null
   performances: 40
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1935-04-08"
-      end: null
+      end: "1935-05-11"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Leonard Dobie"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,17 +122,32 @@ people:
       role: "director"
       name: "Auriol Lee"
       person_id: "7767"
+    - department: "direction"
+      role: "Director"
+      name: "Auriol Lee"
+      person_id: "7767"
     - department: "design"
       role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
     - role: "producer"
       name: "Katharine Cornell"
       person_id: "62156"
+    - role: "Producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Tyrone Power"
+      person_id: "pbp-tyronepower"
+      character: "Performer; Leonard Dobie"
 box_office:
   source: null
   first_week: null
@@ -158,7 +180,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -197,12 +218,13 @@ Flowers of the Forest is a 1934 play by the British writer John Van Druten. It l
 | --- | --- |
 | Opened | 1935-04-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-05-11 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -214,6 +236,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Beryl Hodgson | Brenda Forbes |
 | Leonard Dobie | Meredith |
+| Leonard Dobie | Burgess Meredith |
 | Lewis Jacklin | Moffat Johnston |
 | Matheson | Arthur Chatterton |
 | Mercia Huntbach | Margalo Gillmore |
@@ -230,6 +253,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer; Leonard Dobie | Tyrone Power | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -238,18 +267,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Auriol Lee |
 | director | Auriol Lee |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Katharine Cornell |
 | producer | Katharine Cornell |
 
 ## Stage Crew
@@ -264,6 +296,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Guthrie McClintic |
+| Writer | John Van+Druten |
 | playwright | John Van+Druten |
 | production supervisor | Guthrie McClintic |
 
@@ -285,7 +319,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

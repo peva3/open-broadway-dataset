@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-12-25"
-  closing: null
+  closing: "1935-07-06"
 counts:
   previews: null
   performances: 229
@@ -22,7 +22,7 @@ venues:
     - name: "Plymouth Theatre"
       city: "New York"
       start: "1934-12-25"
-      end: null
+      end: "1935-07-06"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dickie Reynolds"
+      performer: "Ted Newton"
+      person_id: "103257"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,91 +108,42 @@ people:
       role: "director (staging)"
       name: "Benn W Levy"
       person_id: "9463"
+    - department: "direction"
+      role: "Staging"
+      name: "Benn W Levy"
+      person_id: "9463"
     - department: "design"
       role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
     - role: "producer (crosby gaige, inc.)"
       name: "Crosby Gaige"
       person_id: "20060"
+    - role: "Producer"
+      name: "Crosby Gaige"
+      person_id: "20060"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2009-04-12"
-  last_week: "2009-06-28"
-  weeks: 12
-  total_gross: 2028775
-  total_attendance: 41751
-  total_performances: 71
-  average_ticket: 48.59
-  average_capacity_pct: 67.6
-  best_week: "2009-05-17"
-  best_week_gross: 197015
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2009-04-12"
-      gross: 145549
-      attendance: 2925
-      capacity_pct: 64.29
-      performances: 0
-    - week: "2009-04-19"
-      gross: 186179
-      attendance: 3685
-      capacity_pct: 70.87
-      performances: 0
-    - week: "2009-04-26"
-      gross: 176923
-      attendance: 3591
-      capacity_pct: 69.06
-      performances: 0
-    - week: "2009-05-03"
-      gross: 135710
-      attendance: 2564
-      capacity_pct: 49.31
-      performances: 7
-    - week: "2009-05-10"
-      gross: 182863
-      attendance: 3356
-      capacity_pct: 64.54
-      performances: 8
-    - week: "2009-05-17"
-      gross: 197015
-      attendance: 3550
-      capacity_pct: 68.27
-      performances: 8
-    - week: "2009-05-24"
-      gross: 152743
-      attendance: 2712
-      capacity_pct: 52.15
-      performances: 8
-    - week: "2009-05-31"
-      gross: 174973
-      attendance: 3681
-      capacity_pct: 70.79
-      performances: 8
-    - week: "2009-06-07"
-      gross: 184516
-      attendance: 3497
-      capacity_pct: 67.25
-      performances: 8
-    - week: "2009-06-14"
-      gross: 186874
-      attendance: 3710
-      capacity_pct: 71.35
-      performances: 8
-    - week: "2009-06-21"
-      gross: 142391
-      attendance: 4003
-      capacity_pct: 76.98
-      performances: 8
-    - week: "2009-06-28"
-      gross: 163039
-      attendance: 4477
-      capacity_pct: 86.1
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Accent on Youth (play)"
   url: "https://en.wikipedia.org/wiki/Accent_on_Youth_%28play%29"
@@ -202,12 +160,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -225,9 +184,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Accent on Youth
@@ -244,12 +200,13 @@ Accent on Youth is a Broadway play written by Samson Raphaelson which debuted in
 | --- | --- |
 | Opened | 1934-12-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-07-06 |
 | Performances | 229 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Plymouth Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -261,6 +218,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Butch | Al Moore |
 | Chuck | William Carpenter |
+| Dickie Reynolds | Ted Newton |
 | Dickie Reynolds | Theodore Newton |
 | Flogdell | Ernest Cossart |
 | Frank Galloway | Ernest Lawford |
@@ -275,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -283,18 +245,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Benn W Levy |
 | director (staging) | Benn W Levy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Crosby Gaige |
 | general manager | Florie Seery |
 | producer (crosby gaige, inc.) | Crosby Gaige |
 
@@ -310,24 +275,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Samson Raphaelson |
 | playwright | Samson Raphaelson |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 12 |
-| First report | 2009-04-12 |
-| Last report | 2009-06-28 |
-| Total gross | $2,028,775 |
-| Paid attendance | 41,751 |
-| Reported performances | 71 |
-| Average ticket | $48.59 |
-| Average capacity | 67.6% |
-| Best week | 2009-05-17 · $197,015 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -343,20 +296,19 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Accent on Youth (play)](https://en.wikipedia.org/wiki/Accent_on_Youth_%28play%29) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

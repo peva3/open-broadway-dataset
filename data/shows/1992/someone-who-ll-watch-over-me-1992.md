@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-11-19"
   opening: "1992-11-23"
   closing: "1993-06-13"
 counts:
-  previews: null
+  previews: 5
   performances: 232
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1992-11-23"
       end: "1993-06-13"
@@ -72,12 +72,55 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Michael York"
+      person_id: "79308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chuck Cooper"
+      person_id: "18209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Dukes"
+      person_id: "21685"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Adam"
+      performer: "Chuck Cooper"
+      person_id: "18209"
+      covers: null
+      start: null
+      end: null
+    - character: "Michael"
+      performer: "Denis Holmes"
+      person_id: "22939"
+      covers: null
+      start: null
+      end: null
+    - character: "Edward"
+      performer: "Tom Tammi"
+      person_id: "105632"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Robin Lefèvre"
+      person_id: "95151"
+    - department: "direction"
+      role: "Director"
       name: "Robin Lefèvre"
       person_id: "95151"
     - department: "design"
@@ -92,6 +135,22 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Don"
+      person_id: "95129"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robin Don"
+      person_id: "95129"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
   producers:
     - role: "producer (original producer)"
       name: "Hampstead Theatre"
@@ -99,6 +158,15 @@ people:
     - role: "producer"
       name: "Noel Pearson"
       person_id: "85104"
+    - role: "Producer"
+      name: "Noel Pearson"
+      person_id: "85104"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Original Producer"
+      name: "The Hampstead Theatre"
+      person_id: "pbp-thehampsteadtheatre"
   crew:
     - role: "stage manager"
       name: "Dan Hild"
@@ -106,6 +174,12 @@ people:
     - role: "production stage manager"
       name: "Sally Jacobs"
       person_id: "97939"
+    - role: "Production Stage Manager"
+      name: "Sally Jacobs"
+      person_id: "97939"
+    - role: "Stage Manager"
+      name: "Dan Hild"
+      person_id: "20662"
   orchestra: []
   replacements: []
 box_office:
@@ -316,11 +390,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -348,7 +419,7 @@ sources:
 
 # Someone Who'll Watch Over Me
 
-*Original play · opened 23 November 1992 at the Booth Theatre (Broadway), New York*
+*Original play · opened 23 November 1992 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -359,12 +430,13 @@ Someone Who'll Watch over Me is a play written by Irish dramatist Frank McGuinne
 | Field | Value |
 | --- | --- |
 | Opened | 1992-11-23 |
-| Previewed from | — |
+| Previewed from | 1992-11-19 |
+| Previews | 5 |
 | Closed | 1993-06-13 |
 | Performances | 232 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -381,12 +453,23 @@ No pre-Broadway engagement recorded.
 | Edward | Tom Tammi |
 | Michael | Denis Holmes |
 | Michael | Alec McCowen |
+| Unnamed role | Chuck Cooper |
+| Unnamed role | David Dukes |
+| Unnamed role | Michael York |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adam | Chuck Cooper | Understudy/Swing |
+| Edward | Tom Tammi | Understudy/Swing |
+| Michael | Denis Holmes | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -396,12 +479,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robin Lefèvre |
 | director | Robin Lefèvre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robin Don |
+| Lighting Design | Natasha Katz |
+| Scenic Design | Robin Don |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Robin Don |
 | lighting designer | Natasha Katz |
 | sound designer | T Richard Fitzgerald |
@@ -410,6 +498,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Company Manager | Tom Santopietro |
+| General Manager | Joseph Harris |
+| General Press Representative | Shirley Herz |
+| Original Producer | The Hampstead Theatre |
+| Producer | Noel Pearson, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Thomas P Santopietro |
@@ -422,6 +516,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Sally Jacobs |
+| Stage Manager | Dan Hild |
 | production stage manager | Sally Jacobs |
 | stage manager | Dan Hild |
 
@@ -433,6 +529,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Joseph Harris |
+| Production Supervisor | Jeremiah J Harris |
+| Technical | Harris Production Services |
+| Writer | Frank McGuinness |
 | playwright | Frank McGuinness |
 | production supervisor | Jeremiah J Harris |
 | technical supervisor | Harris Production Services |
@@ -476,14 +576,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

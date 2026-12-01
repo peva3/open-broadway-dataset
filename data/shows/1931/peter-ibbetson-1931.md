@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-04-08"
-  closing: null
+  closing: "1931-05-09"
 counts:
   previews: null
   performances: 37
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1931-04-08"
-      end: null
+      end: "1931-05-09"
       note: null
   pre_broadway:
     flagged: false
@@ -289,6 +289,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Crockett; Raphael Merridew"
+      performer: "Henry Carvill"
+      person_id: "46044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warden; Footman"
+      performer: "Lloyd Taylor"
+      person_id: "68266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Lintot; Prison Chaplain"
+      performer: "Clifford Walker"
+      person_id: "19123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Turnkey"
+      performer: "Phillip C Jones"
+      person_id: "89900"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -297,8 +325,15 @@ people:
       role: "director (staging)"
       name: "Constance Collier"
       person_id: "19539"
+    - department: "direction"
+      role: "Staging"
+      name: "Constance Collier"
+      person_id: "19539"
   producers:
     - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
   crew: []
@@ -336,7 +371,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -363,7 +397,7 @@ sources:
 
 # Peter Ibbetson
 
-*Revival play · opened 08 April 1931 at the Shubert Theatre (Broadway), New York*
+*Revival play · opened 08 April 1931 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -375,12 +409,13 @@ Peter Ibbetson is a play by John N. Raphael based on George du Maurier's 1891 no
 | --- | --- |
 | Opened | 1931-04-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-05-09 |
 | Performances | 37 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -395,6 +430,7 @@ No pre-Broadway engagement recorded.
 | Charlie Plunket | Patrick Glasgow |
 | Colonel Ibbetson | George Nash |
 | Crockett | Henry Carvill |
+| Crockett; Raphael Merridew | Henry Carvill |
 | Diana Vivash | Mary Newham Davis |
 | Footman | Lloyd Taylor |
 | Gogo Pasquier | Freddie Stange |
@@ -420,19 +456,26 @@ No pre-Broadway engagement recorded.
 | Miss Fenwick | Phyllis Wilbourn |
 | Mme. Pasquier de la Mariere | Jean Fullarton |
 | Mme. Seraskier | Jeanne Guise |
+| Mr. Lintot; Prison Chaplain | Clifford Walker |
 | Mrs. Deane | Valerie Taylor |
 | Mrs. Glyn | Alice John |
 | Peter Ibbetson | Dennis King |
 | Prison Chaplain | Clifford Walker |
 | The Bishop | Stephen Wright |
 | Turnkey | Philip Cary Jones |
+| Turnkey | Phillip C Jones |
 | Victorine | Henriette Amiard |
+| Warden; Footman | Lloyd Taylor |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -442,6 +485,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Constance Collier |
 | director (staging) | Constance Collier |
 
 ## Design
@@ -452,6 +496,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Shubert |
 | producer | Lee Shubert |
 
 ## Stage Crew
@@ -466,6 +511,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Constance Collier, John N Raphael |
 | playwright | John N Raphael |
 
 ## Box Office
@@ -486,7 +532,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

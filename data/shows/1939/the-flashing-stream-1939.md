@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-04-10"
-  closing: null
+  closing: "1939-04-15"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1939-04-10"
-      end: null
+      end: "1939-04-15"
       note: null
   pre_broadway:
     flagged: false
@@ -108,12 +108,23 @@ people:
       role: "director"
       name: "Peter Cresswell"
       person_id: "89085"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Cresswell"
+      person_id: "89085"
     - department: "design"
       role: "scenic designer"
       name: "The Harkers"
       person_id: "103790"
+    - department: "design"
+      role: "Scenic Design"
+      name: "The Harkers"
+      person_id: "103790"
   producers:
     - role: "producer"
+      name: "Victor Payne Jennings"
+      person_id: "107218"
+    - role: "Producer"
       name: "Victor Payne Jennings"
       person_id: "107218"
   crew: []
@@ -152,7 +163,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -182,12 +192,13 @@ sources:
 | --- | --- |
 | Opened | 1939-04-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-04-15 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -214,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -222,18 +237,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Cresswell |
 | director | Peter Cresswell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | The Harkers |
 | scenic designer | The Harkers |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Victor Payne Jennings |
 | producer | Victor Payne Jennings |
 
 ## Stage Crew
@@ -248,6 +266,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles Morgan |
 | playwright | Charles Morgan |
 
 ## Box Office
@@ -268,7 +287,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

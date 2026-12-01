@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-04-22"
   opening: "1963-04-23"
   closing: "1964-01-11"
 counts:
@@ -185,7 +185,86 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "3rd Customer"
+      performer: "Trude Adams"
+      person_id: "106235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caroler; Mr. Keller; Violinist"
+      performer: "Gino Conforti"
+      person_id: "40640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "5th Customer; Nurse; Window Shopper"
+      performer: "Jety Herlick"
+      person_id: "55333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "6th Customer; Stefanie"
+      performer: "Victoria Mansfield"
+      person_id: "107299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Customer; One of a couple"
+      performer: "Peg Murray"
+      person_id: "88454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caroler; One of a couple"
+      performer: "Joe Ross"
+      person_id: "56496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "4th Customer; Magda; Window Shopper"
+      performer: "Judy West"
+      person_id: "60822"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ilona Ritter"
+      performer: "Marion Delano"
+      person_id: "74017"
+      covers: null
+      start: null
+      end: null
+    - character: "Arpad Laszlo"
+      performer: "Jack Leigh"
+      person_id: "50413"
+      covers: null
+      start: null
+      end: null
+    - character: "Georg Nowack; Steven Kodaly"
+      performer: "Les Martin"
+      person_id: "66605"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Maraczek"
+      performer: "Wood Romoff"
+      person_id: "112099"
+      covers: null
+      start: null
+      end: null
+    - character: "Amalia Balash"
+      performer: "Jo Wilder"
+      person_id: "55791"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -209,8 +288,28 @@ people:
       role: "lyricist"
       name: "Sheldon Harnick"
       person_id: "99680"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Jack Elliott"
+      person_id: "50224"
     - department: "direction"
       role: "choreographer (musical staging)"
+      name: "Carol Haney"
+      person_id: "14733"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Musical Staging"
       name: "Carol Haney"
       person_id: "14733"
     - department: "design"
@@ -221,6 +320,22 @@ people:
       role: "costume designer"
       name: "Patricia Zipprodt"
       person_id: "87134"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Hair Styles"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
   producers:
     - role: "producer"
       name: "Harold Prince"
@@ -231,6 +346,9 @@ people:
     - role: "producer (in association with)"
       name: "Philip C McKenna"
       person_id: "89677"
+    - role: "Producer"
+      name: "Harold Prince"
+      person_id: "43400"
   crew:
     - role: "production stage manager"
       name: "Ruth Mitchell"
@@ -238,6 +356,15 @@ people:
     - role: "stage manager"
       name: "Tom Stone"
       person_id: "105627"
+    - role: "Production Stage Manager"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Stage Manager"
+      name: "Tom Stone"
+      person_id: "105627"
+    - role: "Assistant Stage Manager"
+      name: "Jack Leigh"
+      person_id: "50413"
   orchestra: []
   replacements: []
 box_office:
@@ -344,11 +471,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -385,7 +510,8 @@ The musical premiered on Broadway in 1963 and ran for 301 performances, was prod
 | Field | Value |
 | --- | --- |
 | Opened | 1963-04-23 |
-| Previewed from | — |
+| Previewed from | 1963-04-22 |
+| Previews | unknown |
 | Closed | 1964-01-11 |
 | Performances | 302 |
 | Intermissions | 1 |
@@ -402,12 +528,19 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Customer | Marion Delano |
+| 2nd Customer; One of a couple | Peg Murray |
+| 3rd Customer | Trude Adams |
+| 4th Customer; Magda; Window Shopper | Judy West |
 | 5th Customer | Jety Herlick |
+| 5th Customer; Nurse; Window Shopper | Jety Herlick |
+| 6th Customer; Stefanie | Victoria Mansfield |
 | Amalia Balash | Barbara Cook |
 | Arpad Laszlo | Ralph Williams |
 | Busboy | Al De Sio |
 | Caroler | Gino Conforti |
 | Caroler | Jo Wilder |
+| Caroler; Mr. Keller; Violinist | Gino Conforti |
+| Caroler; One of a couple | Joe Ross |
 | Couple | Joe Ross |
 | Couple | Peg Murray |
 | Customer | Trude Adams |
@@ -428,12 +561,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amalia Balash | Jo Wilder | Understudy/Swing |
+| Arpad Laszlo | Jack Leigh | Understudy/Swing |
+| Georg Nowack; Steven Kodaly | Les Martin | Understudy/Swing |
+| Ilona Ritter | Marion Delano | Understudy/Swing |
+| Mr. Maraczek | Wood Romoff | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Jack Elliott |
+| Music Orchestrations | Don Walker |
+| Musical Director | Harold Hastings |
 | composer | Jerry Bock |
 | composer (incidental music) | Jack Elliott |
 | lyricist | Sheldon Harnick |
@@ -444,12 +590,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Prince |
+| Musical Staging | Carol Haney |
 | choreographer (musical staging) | Carol Haney |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Hair Styles | D Rusty Bonaccorso |
+| Lighting Design | William and Jean Eckart |
+| Scenic Design | William and Jean Eckart |
 | costume designer | Patricia Zipprodt |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -457,6 +609,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Carl Fisher |
+| Press Representative | Lewis Harmon, Mary Bryant, Sol Jacobson, Warren Pincus |
+| Producer | Harold Prince |
 | press representative | Sol Jacobson |
 | producer | Harold Prince |
 | producer (in association with) | Lawrence N Kasha, Philip C McKenna |
@@ -465,6 +620,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jack Leigh |
+| Production Stage Manager | Ruth Mitchell |
+| Stage Manager | Tom Stone |
 | production stage manager | Ruth Mitchell |
 | stage manager | Tom Stone |
 
@@ -476,6 +634,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a play by | Miklos Laszlo |
+| Book | Joe Masteroff |
+| Dance Captain | Jack Leigh |
+| Lyrics | Sheldon Harnick |
+| Music | Jerry Bock |
+| Produced in Association with | Lawrence Kasha, Philip C McKenna |
 | bookwriter | Joe Masteroff |
 | dance captain | Jack Leigh |
 | settings/lighting | Jean Eckart |
@@ -514,14 +678,13 @@ Mr. Maraczek's private investigator enters the shop and tells him that Kodaly is
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-04-27"
   opening: "1976-04-28"
   closing: "1976-08-08"
 counts:
-  previews: null
+  previews: 1
   performances: 116
   intermissions: 0
 runtime_minutes: null
@@ -37,6 +37,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Abby Wood; Austin Dickinson; Buffy; Charles Wadsworth; Edward Dickinson; Emily Elizabeth Dickinson; Emily Norcross Dickinson; James Francis Billings; Jennie Hitchcock; Lavinia Dickinson; Maggie Maher; Mary Lyon; Susan Gilbert Dickinson; Thomas Wentworth Higginson; Uriah Crowell"
+      performer: "Julie Harris"
+      person_id: "61183"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -49,6 +56,10 @@ people:
       role: "assistant to the director"
       name: "Timothy Helgeson"
       person_id: "105063"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Nelson Reilly"
+      person_id: "16781"
     - department: "design"
       role: "lighting designer"
       name: "H R Poindexter"
@@ -61,10 +72,35 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Lighting Design"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ray Iagnocco"
+      person_id: "91545"
   producers:
     - role: "producer"
       name: "Mike Merrick"
       person_id: "79616"
+    - role: "Producer"
+      name: "Mike Merrick"
+      person_id: "79616"
+    - role: "Producer"
+      name: "Don Gregory"
+      person_id: "23978"
+    - role: "Producer"
+      name: "Dome / Creative Image"
+      person_id: "pbp-domecreativeimage"
   crew:
     - role: "stage manager"
       name: "Benny Baker"
@@ -72,6 +108,12 @@ people:
     - role: "production stage manager"
       name: "George Eckert"
       person_id: "38664"
+    - role: "Production Stage Manager"
+      name: "George Eckert"
+      person_id: "38664"
+    - role: "Stage Manager"
+      name: "Bernie Baker"
+      person_id: "pbp-berniebaker"
   orchestra: []
   replacements: []
 box_office:
@@ -121,7 +163,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -162,7 +203,8 @@ Harris, who portrayed 15 different characters in the play, won the Tony Award fo
 | Field | Value |
 | --- | --- |
 | Opened | 1976-04-28 |
-| Previewed from | — |
+| Previewed from | 1976-04-27 |
+| Previews | 1 |
 | Closed | 1976-08-08 |
 | Performances | 116 |
 | Intermissions | 0 |
@@ -178,6 +220,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Abby Wood; Austin Dickinson; Buffy; Charles Wadsworth; Edward Dickinson; Emily Elizabeth Dickinson; Emily Norcross Dickinson; James Francis Billings; Jennie Hitchcock; Lavinia Dickinson; Maggie Maher; Mary Lyon; Susan Gilbert Dickinson; Thomas Wentworth Higginson; Uriah Crowell | Julie Harris |
 | Buffy | Julie Harris |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -185,6 +228,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -194,6 +241,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Nelson Reilly |
 | assistant to the director | Timothy Helgeson |
 | director | Charles Nelson Reilly |
 
@@ -201,6 +249,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Ray Iagnocco |
+| Lighting Design | H R Poindexter |
+| Scenic Design | H R Poindexter |
 | costume designer | Theoni V Aldredge |
 | hair designer | Ray Iagnocco |
 | lighting designer | H R Poindexter |
@@ -209,6 +261,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| General Manager | James Awe |
+| General Press Representative | Seymour Krawitz |
+| Press Associate | Patricia Krawitz, Ted Goldsmith |
+| Producer | Dome / Creative Image, Don Gregory, Mike Merrick |
 | advertising | Lawrence Weiner And Associates |
 | general manager | James Awe |
 | general press representative | Seymour Krawitz |
@@ -219,6 +276,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | George Eckert |
+| Stage Manager | Bernie Baker |
 | production stage manager | George Eckert |
 | stage manager | Benny Baker |
 
@@ -230,6 +289,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On The Life | Emily Dickinson |
+| Compiled | Timothy Helgeson |
+| Photographer | Sy Friedman |
+| Poster Graphics | Bruce Lemerise |
+| Writer | William Luce |
 | playwright | William Luce |
 | production photographer | Sy Friedman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -258,7 +322,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

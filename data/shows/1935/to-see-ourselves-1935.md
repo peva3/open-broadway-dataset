@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-04-30"
-  closing: null
+  closing: "1935-05-01"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Ethel Barrymore Theatre"
       city: "New York"
       start: "1935-04-30"
-      end: null
+      end: "1935-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -73,11 +73,25 @@ people:
       role: "director (staging)"
       name: "Joshua Logan"
       person_id: "60363"
+    - department: "direction"
+      role: "Staging"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "design"
       role: "scenic designer"
       name: "Kate Drain Lawson"
       person_id: "62023"
-  producers: []
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kate Drain Lawson"
+      person_id: "62023"
+  producers:
+    - role: "Producer"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - role: "Producer"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
   crew: []
   orchestra: []
   replacements: []
@@ -114,7 +128,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -144,12 +157,13 @@ sources:
 | --- | --- |
 | Opened | 1935-04-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-05-01 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -171,6 +185,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -179,17 +197,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Joshua Logan |
 | director (staging) | Joshua Logan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Kate Drain Lawson |
 | scenic designer | Kate Drain Lawson |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | John H. Del Bondio, Joshua Logan |
 
 ## Stage Crew
 
@@ -203,6 +225,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | EM Delafield |
 | playwright | EM Delafield |
 
 ## Box Office
@@ -223,7 +246,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

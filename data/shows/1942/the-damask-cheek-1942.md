@@ -101,12 +101,27 @@ people:
       role: "director"
       name: "John Van+Druten"
       person_id: "58724"
+    - department: "direction"
+      role: "Director"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "design"
       role: "costume designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew: []
@@ -184,6 +199,7 @@ In 1949 it began its first London run at the Lyric Theatre in Hammersmith runnin
 | --- | --- |
 | Opened | 1942-10-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-01-09 |
 | Performances | 93 |
 | Intermissions | 0 |
@@ -215,6 +231,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -223,18 +243,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Van+Druten |
 | director | John Van+Druten |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raymond Sovey |
+| Scenic Design | Raymond Sovey |
 | costume designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -249,6 +273,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Van+Druten, Lloyd Morris |
 | playwright | John Van+Druten |
 
 ## Box Office

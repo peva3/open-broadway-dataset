@@ -57,12 +57,34 @@ people:
       role: "hair designer"
       name: "Michele Tang"
       person_id: "79398"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ken Mednick"
+      person_id: "63197"
+    - department: "design"
+      role: "Costume Design"
+      name: "Audrey Carter"
+      person_id: "7603"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian Hartley"
+      person_id: "12867"
+    - department: "design"
+      role: "Hair Design"
+      name: "Michele Tang"
+      person_id: "79398"
   producers:
     - role: "producer"
       name: "\"i\" John Scher"
       person_id: "58511"
+    - role: "Producer"
+      name: "John Scher"
+      person_id: "pbp-johnscher"
   crew:
     - role: "production manager"
+      name: "Chris Kansey"
+      person_id: "17724"
+    - role: "Production Manager"
       name: "Chris Kansey"
       person_id: "17724"
   orchestra:
@@ -75,6 +97,18 @@ people:
       person_id: "93378"
       chair: null
     - instrument: "keyboardist"
+      performer: "Ronnie Lawson"
+      person_id: "95867"
+      chair: null
+    - instrument: "Bass Guitarist, Vocalist"
+      performer: "Kasim Sulton"
+      person_id: "61971"
+      chair: null
+    - instrument: "Guitarist, Vocalist"
+      performer: "Ricky Byrd"
+      person_id: "93378"
+      chair: null
+    - instrument: "Keyboardist"
       performer: "Ronnie Lawson"
       person_id: "95867"
       chair: null
@@ -139,6 +173,7 @@ sources:
 | --- | --- |
 | Opened | 1989-03-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1989-03-05 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -162,6 +197,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -174,6 +213,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Audrey Carter |
+| Hair Design | Michele Tang |
+| Lighting Design | Brian Hartley |
+| Scenic Design | Ken Mednick |
 | costume designer | Audrey Carter |
 | hair designer | Michele Tang |
 | lighting designer | Brian Hartley |
@@ -183,6 +226,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Entertrainment Advertising Associates |
+| Press Representative | Elliot Hubbard, Lisa Markowitz |
+| Producer | John Scher |
 | advertising | Entertrainment Advertising Associates |
 | press representative | Lisa Markowitz |
 | producer | "i" John Scher |
@@ -191,12 +237,16 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Chris Kansey |
 | production manager | Chris Kansey |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass Guitarist, Vocalist | Kasim Sulton |
+| Guitarist, Vocalist | Ricky Byrd |
+| Keyboardist | Ronnie Lawson |
 | bass guitarist, vocalist | Kasim Sulton |
 | guitarist, vocalist | Ricky Byrd |
 | keyboardist | Ronnie Lawson |
@@ -205,6 +255,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Drummer | Sandy Gennaro, Uptown Horns |
+| Public Relations | Ren Grevatt Associates |
+| Sound Consultant | John Aiosa |
+| Tour Manager | Elliot Saltzman |
 | drummer | Uptown Horns |
 | public relations | Ren Grevatt Associates |
 | sound consultant | John Aiosa |

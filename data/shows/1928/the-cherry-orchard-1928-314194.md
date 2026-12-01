@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-10-15"
-  closing: null
+  closing: "1929-04-20"
 counts:
   previews: null
   performances: 63
@@ -22,7 +22,7 @@ venues:
     - name: "Civic Repertory Theatre"
       city: "New York"
       start: "1928-10-15"
-      end: null
+      end: "1929-04-20"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Varya"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,14 +150,29 @@ people:
       role: "director"
       name: "Eva Le Gallienne"
       person_id: "32623"
+    - department: "direction"
+      role: "Director"
+      name: "Eva LeGallienne"
+      person_id: "32624"
     - department: "design"
       role: "costume designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Costume Design"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Civic Repertory Theatre, Inc."
+      person_id: "pbp-civicrepertorytheatreinc"
   crew:
     - role: "assistant stage manager"
       name: "Francoise Du Moulin"
@@ -158,32 +180,35 @@ people:
     - role: "stage manager"
       name: "Walter Tupper Jones"
       person_id: "109341"
+    - role: "Stage Manager"
+      name: "Walter Tupper Jones"
+      person_id: "109341"
+    - role: "Assistant Stage Manager"
+      name: "Francoise Du Moulin"
+      person_id: "35150"
+    - role: "Assistant Stage Manager"
+      name: "Landon Herrick"
+      person_id: "64569"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert H Gordon"
+      person_id: "94187"
+      character: "Stationmaster"
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1997-11-02"
-  last_week: "1997-11-09"
-  weeks: 2
-  total_gross: 800000
-  total_attendance: 13000
-  total_performances: 12
-  average_ticket: 61.54
-  average_capacity_pct: 70.7
-  best_week: "1997-11-02"
-  best_week_gross: 400000
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1997-11-02"
-      gross: 400000
-      attendance: 6500
-      capacity_pct: 76.18
-      performances: 5
-    - week: "1997-11-09"
-      gross: 400000
-      attendance: 6500
-      capacity_pct: 65.3
-      performances: 7
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "The Cherry Orchard"
   url: "https://en.wikipedia.org/wiki/The_Cherry_Orchard"
@@ -200,11 +225,12 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -221,9 +247,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # The Cherry Orchard
@@ -241,12 +264,13 @@ The play revolves around an aristocratic Russian landowner who returns to her fa
 | --- | --- |
 | Opened | 1928-10-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-04-20 |
 | Performances | 63 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Civic Repertory Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -270,6 +294,7 @@ No pre-Broadway engagement recorded.
 | Stationmaster | Leslie Cooley |
 | Trofimov, Petr Sergeyevich | Harold Moulton |
 | Varya | Eva Le Gallienne |
+| Varya | Eva LeGallienne |
 | Yasha | J Edward Bromberg |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -277,6 +302,12 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Stationmaster | Robert H Gordon | Replacement Performer |
 
 ## Music
 
@@ -286,18 +317,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eva LeGallienne |
 | director | Eva Le Gallienne |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Aline Bernstein |
+| Scenic Design | Aline Bernstein |
 | costume designer | Aline Bernstein |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Caroline King Drum |
+| Producer | Civic Repertory Theatre, Inc. |
 | business manager | Caroline King Drum |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -305,6 +341,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Francoise Du Moulin, Landon Herrick |
+| Stage Manager | Walter Tupper Jones |
 | assistant stage manager | Francoise Du Moulin |
 | stage manager | Walter Tupper Jones |
 
@@ -316,24 +354,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Men's Costumes | Helene Pons |
+| Translation | Constance Garnett |
+| Writer | Anton Chekhov |
 | assistant to aline bernstein | Irene Sharaff |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 2 |
-| First report | 1997-11-02 |
-| Last report | 1997-11-09 |
-| Total gross | $800,000 |
-| Paid attendance | 13,000 |
-| Reported performances | 12 |
-| Average ticket | $61.54 |
-| Average capacity | 70.7% |
-| Best week | 1997-11-02 · $400,000 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -355,18 +383,17 @@ At the end of August, Ranevskaya's party is held. Musicians play while the famil
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cherry Orchard](https://en.wikipedia.org/wiki/The_Cherry_Orchard) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

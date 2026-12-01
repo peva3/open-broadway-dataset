@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-03-14"
   opening: "1997-03-26"
   closing: "1997-10-19"
 counts:
-  previews: null
+  previews: 14
   performances: 239
   intermissions: 1
 runtime_minutes: null
@@ -233,7 +233,156 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Oliver \"Daddy\" Warbucks"
+      performer: "Conrad John Schuck"
+      person_id: "19499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Star to Be; Cecille; Dog Catcher; Ensemble; Ronnie Boylan"
+      performer: "Sutton Foster"
+      person_id: "102288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bundles McCloskey; Ensemble; Honor Guard; Sgt. Thayer; Sound Effects Man"
+      performer: "Michael E Gold"
+      person_id: "78618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert Healy; Drake; Ensemble; Morgenthau"
+      performer: "MichaelJohn McGann"
+      person_id: "79317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Oxydent \"Hour of Smiles\" Producer"
+      performer: "Jennifer L Neuland"
+      person_id: "54555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bonnie Boylan; Ensemble; Mrs. Greer"
+      performer: "Elizabeth Richmond"
+      person_id: "29729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annette; Connie Boylan; Ensemble"
+      performer: "Kelley Swaim"
+      person_id: "63052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hull; Justice Brandeis; Lt. Ward"
+      performer: "Drew Taylor"
+      person_id: "25836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mrs. Pugh; Perkins"
+      performer: "Barbara Tirrell"
+      person_id: "8401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dog Catcher; Ensemble; Howe; Jimmy Johnson"
+      performer: "Tom Treadwell"
+      person_id: "105648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apple Seller; Ensemble; Fred McCracken; Ickes"
+      performer: "Brad Wills"
+      person_id: "12590"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "JB Adams"
+      person_id: "49851"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Grace Farrell; Lily St. Regis"
+      performer: "Christy Tarr"
+      person_id: "18189"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie; Duffy; July; Pepper; Tessie"
+      performer: "Alexandra Kiesman"
+      person_id: "2753"
+      covers: null
+      start: null
+      end: null
+    - character: "Oliver Warbucks"
+      performer: "Drew Taylor"
+      person_id: "25836"
+      covers: null
+      start: null
+      end: null
+    - character: "Grace Farrell"
+      performer: "Kelley Swaim"
+      person_id: "63052"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Hannigan"
+      performer: "Barbara Tirrell"
+      person_id: "8401"
+      covers: null
+      start: null
+      end: null
+    - character: "F.D.R."
+      performer: "Tom Treadwell"
+      person_id: "105648"
+      covers: null
+      start: null
+      end: null
+    - character: "Rooster Hannigan"
+      performer: "Michael E Gold"
+      person_id: "78618"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily St. Regis"
+      performer: "Jennifer L Neuland"
+      person_id: "54555"
+      covers: null
+      start: null
+      end: null
+    - character: "Molly"
+      performer: "Mekenzie Rosen Stone"
+      person_id: "77994"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate"
+      performer: "Casey Tuma"
+      person_id: "15246"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandy"
+      performer: "Sparky"
+      person_id: "pbp-sparky"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -253,6 +402,26 @@ people:
       role: "lyricist"
       name: "Martin Charnin"
       person_id: "75230"
+    - department: "music"
+      role: "Musical Director"
+      name: "Keith Levenson"
+      person_id: "62997"
+    - department: "music"
+      role: "Conductor"
+      name: "Keith Levenson"
+      person_id: "62997"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Anne Shuttlesworth"
+      person_id: "5914"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Strouse"
+      person_id: "17016"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Keith Levenson"
+      person_id: "62997"
     - department: "direction"
       role: "assistant choreographer"
       name: "Jennifer L Neuland"
@@ -265,6 +434,18 @@ people:
       role: "choreographer"
       name: "Peter Gennaro"
       person_id: "89167"
+    - department: "direction"
+      role: "Director"
+      name: "Martin Charnin"
+      person_id: "75230"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Peter Gennaro"
+      person_id: "89167"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Jennifer L Neuland"
+      person_id: "54555"
     - department: "design"
       role: "associate costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -301,6 +482,38 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Design"
+      name: "Bobby H Grayson"
+      person_id: "12285"
+    - department: "design"
+      role: "Wig Design"
+      name: "Bobby H Grayson"
+      person_id: "12285"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Wallace G. Lane, Jr."
+      person_id: "pbp-wallaceglanejr"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Marcia Madeira"
+      person_id: "72173"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Richard Dunning"
+      person_id: "92677"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -314,6 +527,30 @@ people:
     - role: "associate producer"
       name: "Herb Goldsmith"
       person_id: "46492"
+    - role: "Producer"
+      name: "Terri B. Childs"
+      person_id: "pbp-terribchilds"
+    - role: "Producer"
+      name: "Timothy Childs"
+      person_id: "105040"
+    - role: "Producer"
+      name: "Rodger Hess"
+      person_id: "95295"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Al Nocciolino"
+      person_id: "1648"
+    - role: "Associate Producer"
+      name: "Tamar Climan"
+      person_id: "102973"
+    - role: "Associate Producer"
+      name: "Herbert Goldsmith"
+      person_id: "pbp-herbertgoldsmith"
+    - role: "Original Producer"
+      name: "The Goodspeed Opera House"
+      person_id: "pbp-thegoodspeedoperahouse"
   crew:
     - role: "production stage manager"
       name: "Bryan Young"
@@ -321,8 +558,89 @@ people:
     - role: "assistant stage manager"
       name: "Jeffrey M Markowitz"
       person_id: "54326"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Bryan Young"
+      person_id: "13320"
+    - role: "Stage Manager"
+      name: "Jeffrey M Markowitz"
+      person_id: "54326"
+    - role: "Assistant Stage Manager"
+      name: "Becky Garrett"
+      person_id: "8979"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Anne Shuttlesworth"
+      person_id: "5914"
+      chair: null
+    - instrument: "Bass"
+      performer: "Raymond Kilday"
+      person_id: "91742"
+      chair: null
+    - instrument: "Cello"
+      performer: "Marisol Espada"
+      person_id: "74273"
+      chair: null
+    - instrument: "Drums"
+      performer: "Mark Mule"
+      person_id: "pbp-markmule"
+      chair: null
+    - instrument: "Flute"
+      performer: "Marco Granados"
+      person_id: "pbp-marcogranados"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Ed Hamilton"
+      person_id: "26571"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Christine Cadarette"
+      person_id: "pbp-christinecadarette"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Vincent DellaRocca"
+      person_id: "107409"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Tim Ries"
+      person_id: "104991"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Donald Haviland"
+      person_id: "pbp-donaldhaviland"
+      chair: null
+    - instrument: "Tenor Trombone"
+      performer: "Joe Petrizzo"
+      person_id: "56465"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Craig Johnson"
+      person_id: "19972"
+      chair: null
+    - instrument: "Tuba"
+      performer: "Alan Raph"
+      person_id: "pbp-alanraph"
+      chair: null
+    - instrument: "Violin"
+      performer: "Blair Lawhead"
+      person_id: "pbp-blairlawhead"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Kristen Howe"
+      person_id: "pbp-kristenhowe"
+      character: "A Star to Be; Cecille; Dog Catcher; Ronnie Boylan"
+    - role: "Replacement Performer"
+      name: "Kristen Alderson"
+      person_id: "pbp-kristenalderson"
+      character: "Molly"
+    - role: "Replacement Performer"
+      name: "Zappa"
+      person_id: "pbp-zappa"
+      character: "Sandy"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-03-16"
@@ -526,12 +844,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -568,7 +882,8 @@ Annie is a musical with music by Charles Strouse, lyrics by Martin Charnin, and 
 | Field | Value |
 | --- | --- |
 | Opened | 1997-03-26 |
-| Previewed from | — |
+| Previewed from | 1997-03-14 |
+| Previews | 14 |
 | Closed | 1997-10-19 |
 | Performances | 239 |
 | Intermissions | 1 |
@@ -584,15 +899,25 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Star to Be; Cecille; Dog Catcher; Ensemble; Ronnie Boylan | Sutton Foster |
+| Annette; Connie Boylan; Ensemble | Kelley Swaim |
 | Annie | Brittny Kissinger |
+| Apple Seller; Ensemble; Fred McCracken; Ickes | Brad Wills |
+| Bert Healy; Drake; Ensemble; Morgenthau | MichaelJohn McGann |
+| Bonnie Boylan; Ensemble; Mrs. Greer | Elizabeth Richmond |
 | Bundles McCloskey | Michael E Gold |
+| Bundles McCloskey; Ensemble; Honor Guard; Sgt. Thayer; Sound Effects Man | Michael E Gold |
 | Dog Catcher | Sutton Foster |
+| Dog Catcher; Ensemble; Howe; Jimmy Johnson | Tom Treadwell |
 | Duffy | Mekenzie Rosen Stone |
 | Ensemble | Tom Treadwell |
 | Ensemble | Elizabeth Richmond |
 | Ensemble/Other Roles | Brad Wills |
 | Ensemble/Other Roles | Kelley Swaim |
 | Ensemble/Other Roles | MichaelJohn McGann |
+| Ensemble; Hull; Justice Brandeis; Lt. Ward | Drew Taylor |
+| Ensemble; Mrs. Pugh; Perkins | Barbara Tirrell |
+| Ensemble; Oxydent "Hour of Smiles" Producer | Jennifer L Neuland |
 | F.D.R. | Raymond Thorne |
 | Grace Farrell | Colleen Dunn |
 | H.V. Kaltenborn's Voice | Bryan Young |
@@ -604,6 +929,7 @@ No pre-Broadway engagement recorded.
 | Miss Hannigan | Nell Carter |
 | Molly | Christiana Anbri |
 | Mrs. Pugh | Barbara Tirrell |
+| Oliver "Daddy" Warbucks | Conrad John Schuck |
 | Oliver Warbucks | Conrad John Schuck |
 | Oxydent "Hour of Smiles" Producer | Jennifer L Neuland |
 | Pepper | Cassidy Ladden |
@@ -618,12 +944,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie; Duffy; July; Pepper; Tessie | Alexandra Kiesman | Understudy/Swing |
+| F.D.R. | Tom Treadwell | Understudy/Swing |
+| Grace Farrell | Kelley Swaim | Understudy/Swing |
+| Kate | Casey Tuma | Understudy/Swing |
+| Lily St. Regis | Jennifer L Neuland | Understudy/Swing |
+| Miss Hannigan | Barbara Tirrell | Understudy/Swing |
+| Molly | Mekenzie Rosen Stone | Understudy/Swing |
+| Oliver Warbucks | Drew Taylor | Understudy/Swing |
+| Rooster Hannigan | Michael E Gold | Understudy/Swing |
+| Sandy | Sparky | Understudy/Swing |
+| Swing | JB Adams | Understudy/Swing |
+| Swing; Grace Farrell; Lily St. Regis | Christy Tarr | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Star to Be; Cecille; Dog Catcher; Ronnie Boylan | Kristen Howe | Replacement Performer |
+| Molly | Kristen Alderson | Replacement Performer |
+| Sandy | Zappa | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Anne Shuttlesworth |
+| Composer | Charles Strouse |
+| Conductor | Keith Levenson |
+| Musical Director | Keith Levenson |
+| Musical Supervisor | Keith Levenson |
 | associate conductor | Anne Shuttlesworth |
 | composer | Charles Strouse |
 | conductor | Keith Levenson |
@@ -633,6 +985,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Jennifer L Neuland |
+| Choreographer | Peter Gennaro |
+| Director | Martin Charnin |
 | assistant choreographer | Jennifer L Neuland |
 | choreographer | Peter Gennaro |
 | director | Martin Charnin |
@@ -641,6 +996,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | Richard Dunning |
+| Associate Costume Design | Wallace G. Lane, Jr. |
+| Associate Lighting Design | Marcia Madeira |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Bobby H Grayson |
+| Lighting Design | Ken Billington |
+| Sound Design | T Richard Fitzgerald |
+| Wig Design | Bobby H Grayson |
 | assistant scenic designer | Stephen Cowles |
 | assistant sound designer | Richard Dunning |
 | associate costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -655,6 +1018,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Mary K Witte |
+| Associate Producer | Herbert Goldsmith, Tamar Climan |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Kim Sellon |
+| General Manager | Marvin A Krauss |
+| National Press Representative | Peter Cromarty |
+| National Tour Press Representative | TMG - The Marketing Group |
+| Original Producer | The Goodspeed Opera House |
+| Producer | Al Nocciolino, Jujamcyn Theaters, Rodger Hess, Terri B. Childs, Timothy Childs |
+| Production Company Manager | Kathleen Turner |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Mary K Witte |
 | associate producer | Herb Goldsmith |
@@ -671,17 +1045,43 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Becky Garrett |
+| Production Stage Manager | Bryan Young |
+| Stage Manager | Jeffrey M Markowitz |
 | assistant stage manager | Jeffrey M Markowitz |
 | production stage manager | Bryan Young |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Raymond Kilday |
+| Cello | Marisol Espada |
+| Drums | Mark Mule |
+| Flute | Marco Granados |
+| Guitar | Ed Hamilton |
+| Keyboards | Anne Shuttlesworth, Christine Cadarette |
+| Saxophone | Donald Haviland, Tim Ries, Vincent DellaRocca |
+| Tenor Trombone | Joe Petrizzo |
+| Trumpet | Craig Johnson, Don Downs |
+| Tuba | Alan Raph |
+| Violin | Blair Lawhead |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Animal Trainer | Bill Berloni |
+| Assistant Set Design | Stephen Cowles |
+| Book | Thomas Meehan |
+| Children's Vocal Coach | Christine Cadarette |
+| Dance Captain | Jennifer L Neuland |
+| Lyrics | Martin Charnin |
+| Music Copying | Chelsea Music Services, Inc. |
+| Musical Coordinator | John Monaco |
+| Photographer | Carol Rosegg |
+| Set Design | Kenneth Foy |
+| Synthesizer Programmer | Keith Levenson |
 | bookwriter | Thomas Meehan |
 | music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | John Monaco |
@@ -735,13 +1135,8 @@ Warbucks …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

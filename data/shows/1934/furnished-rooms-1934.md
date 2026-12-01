@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-05-29"
-  closing: null
+  closing: "1934-06-09"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1934-05-29"
-      end: null
+      end: "1934-06-09"
       note: null
   pre_broadway:
     flagged: false
@@ -129,10 +129,17 @@ people:
       role: "director (staging)"
       name: "Russell Morrison"
       person_id: "96982"
+    - department: "direction"
+      role: "Staging"
+      name: "Russell Morrison"
+      person_id: "96982"
   producers:
     - role: "producer"
       name: "\"i\" Edgar Allen"
       person_id: "26871"
+    - role: "Producer"
+      name: "Edgar Allen"
+      person_id: "pbp-edgarallen"
   crew: []
   orchestra: []
   replacements: []
@@ -169,7 +176,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -199,12 +205,13 @@ sources:
 | --- | --- |
 | Opened | 1934-05-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-06-09 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -234,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Russell Morrison |
 | director (staging) | Russell Morrison |
 
 ## Design
@@ -252,6 +264,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Edgar Allen |
 | producer | "i" Edgar Allen |
 
 ## Stage Crew
@@ -266,6 +279,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ragnhilde Bruland |
 | playwright | Ragnhilde Bruland |
 
 ## Box Office
@@ -286,7 +300,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,12 +9,12 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2013-08-24"
   opening: "2013-09-19"
   closing: "2013-12-08"
 counts:
-  previews: null
-  performances: 0
+  previews: 27
+  performances: 93
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -184,7 +184,87 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sampson"
+      performer: "Donte Bonner"
+      person_id: "pbp-dontebonner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abraham/Apothecary"
+      performer: "Spencer Plachy"
+      person_id: "100688"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Romeo/Balthasar/Abraham/Apothecary"
+      performer: "Eric Loscheider"
+      person_id: "31196"
+      covers: null
+      start: null
+      end: null
+    - character: "Romeo/Benvolio/Abraham/Apothecary"
+      performer: "Joe Carroll"
+      person_id: "56268"
+      covers: null
+      start: null
+      end: null
+    - character: "Juliet"
+      performer: "Sheria Irving"
+      person_id: "99765"
+      covers: null
+      start: null
+      end: null
+    - character: "Friar Laurence/Lord Montague"
+      performer: "Thomas Schall"
+      person_id: "104739"
+      covers: null
+      start: null
+      end: null
+    - character: "Nurse/Lady Montague"
+      performer: "Nance Williamson"
+      person_id: "83398"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Capulet"
+      performer: "Geoffrey Owens"
+      person_id: "38215"
+      covers: null
+      start: null
+      end: null
+    - character: "Mercutio/Friar John/Balthasar"
+      performer: "Spencer Plachy"
+      person_id: "100688"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Capulet"
+      performer: "Carolyn Michelle Smith"
+      person_id: "15047"
+      covers: null
+      start: null
+      end: null
+    - character: "Tybalt/Sampson"
+      performer: "Maurice Jones"
+      person_id: "77172"
+      covers: null
+      start: null
+      end: null
+    - character: "Paris/Gregory"
+      performer: "Donte Bonner"
+      person_id: "pbp-dontebonner"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince/Gregory/Sampson"
+      performer: "Don Guillory"
+      person_id: "23983"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -208,6 +288,18 @@ people:
       role: "fight director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "David Leveaux"
+      person_id: "21986"
+    - department: "direction"
+      role: "Associate Director"
+      name: "JV Mercanti"
+      person_id: "50004"
+    - department: "direction"
+      role: "Casting Director"
+      name: "JV Mercanti"
+      person_id: "50004"
     - department: "design"
       role: "hair designer"
       name: "David Brian Brown"
@@ -252,6 +344,62 @@ people:
       role: "assistant scenic designer"
       name: "Veronica Spink"
       person_id: "107045"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jesse Poleshuck"
+      person_id: "55127"
+    - department: "design"
+      role: "Costume Design"
+      name: "Fabio Toblini"
+      person_id: "33355"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair/Wig Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Rob Ross"
+      person_id: "93623"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Veronica Spink"
+      person_id: "107045"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Holly Cain"
+      person_id: "47139"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "David Sexton"
+      person_id: "22266"
+    - department: "design"
+      role: "Assistant Hair Designer"
+      name: "Troy Beard"
+      person_id: "pbp-troybeard"
   producers:
     - role: "producer"
       name: "Jon B Platt"
@@ -262,6 +410,45 @@ people:
     - role: "associate producer"
       name: "Michelle Williams"
       person_id: "79455"
+    - role: "Producer"
+      name: "Susan Bristow LLC"
+      person_id: "pbp-susanbristowllc"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Merritt Forrest Baer"
+      person_id: "pbp-merrittforrestbaer"
+    - role: "Producer"
+      name: "Paula Marie Black"
+      person_id: "pbp-paulamarieblack"
+    - role: "Producer"
+      name: "Stephen C. Byrd"
+      person_id: "pbp-stephencbyrd"
+    - role: "Producer"
+      name: "Alia Jones-Harvey"
+      person_id: "pbp-aliajonesharvey"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Stewart F. Lane/Bonnie Comley"
+      person_id: "pbp-stewartflanebonniecomley"
+    - role: "Associate Producer"
+      name: "Marvet Britto"
+      person_id: "75453"
+    - role: "Associate Producer"
+      name: "Willette Murphy Klausner"
+      person_id: "pbp-willettemurphyklausner"
+    - role: "Associate Producer"
+      name: "Andrew Carlberg"
+      person_id: "pbp-andrewcarlberg"
+    - role: "Associate Producer"
+      name: "David &amp; Michelle Williams"
+      person_id: "pbp-davidampmichellewilliams"
   crew:
     - role: "production stage manager"
       name: "Kristen Harris"
@@ -269,10 +456,24 @@ people:
     - role: "stage manager"
       name: "Robert Witherow"
       person_id: "95008"
+    - role: "Production Stage Manager"
+      name: "Kristen Harris"
+      person_id: "64135"
+    - role: "Stage Manager"
+      name: "Robert Witherow"
+      person_id: "95008"
   orchestra:
     - instrument: "cello"
       performer: "Tahirah Whittington"
       person_id: "102935"
+      chair: null
+    - instrument: "Cello"
+      performer: "Tahirah Whittington"
+      person_id: "102935"
+      chair: null
+    - instrument: "Percussion"
+      performer: "David Van+Tieghem"
+      person_id: "22374"
       chair: null
   replacements: []
 box_office:
@@ -383,11 +584,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -424,9 +622,10 @@ Shakespeare's use of poetic dramatic structure (including effects such as switch
 | Field | Value |
 | --- | --- |
 | Opened | 2013-09-19 |
-| Previewed from | — |
+| Previewed from | 2013-08-24 |
+| Previews | 27 |
 | Closed | 2013-12-08 |
-| Performances | unknown |
+| Performances | 93 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Richard Rodgers Theatre, New York |
@@ -441,6 +640,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Abraham | Spencer Plachy |
+| Abraham/Apothecary | Spencer Plachy |
 | Balthasar | Eric Loscheider |
 | Balthasar | Joe Carroll |
 | Benvolio | Conrad Kemp |
@@ -461,13 +661,30 @@ No pre-Broadway engagement recorded.
 | Prince Escalus | Geoffrey Owens |
 | Prince's Attendant | Carolyn Michelle Smith |
 | Romeo | Orlando Bloom |
+| Sampson | Donte Bonner |
 | Tybalt | Corey Hawkins |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Friar Laurence/Lord Montague | Thomas Schall | Understudy/Swing |
+| Juliet | Sheria Irving | Understudy/Swing |
+| Lady Capulet | Carolyn Michelle Smith | Understudy/Swing |
+| Lord Capulet | Geoffrey Owens | Understudy/Swing |
+| Mercutio/Friar John/Balthasar | Spencer Plachy | Understudy/Swing |
+| Nurse/Lady Montague | Nance Williamson | Understudy/Swing |
+| Paris/Gregory | Donte Bonner | Understudy/Swing |
+| Prince/Gregory/Sampson | Don Guillory | Understudy/Swing |
+| Romeo/Balthasar/Abraham/Apothecary | Eric Loscheider | Understudy/Swing |
+| Romeo/Benvolio/Abraham/Apothecary | Joe Carroll | Understudy/Swing |
+| Tybalt/Sampson | Maurice Jones | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -479,6 +696,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | JV Mercanti |
+| Casting Director | JV Mercanti |
+| Director | David Leveaux |
 | casting director | JV Mercanti |
 | choreographer (movement) | Nancy Bannon |
 | director | David Leveaux |
@@ -488,6 +708,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Holly Cain |
+| Assistant Hair Designer | Troy Beard |
+| Assistant Lighting Designer | David Sexton |
+| Assistant Scenic Designer | Jerome Martin, Lauren Alvarez, Veronica Spink |
+| Associate Lighting Designer | Rob Ross |
+| Associate Scenic Designer | Frank McCullough |
+| Associate Sound Designer | David Sanderson |
+| Costume Design | Fabio Toblini |
+| Hair/Wig Design | David Brian Brown |
+| Lighting Design | David Weiner |
+| Original Music & Sound Design | David Van+Tieghem |
+| Scenic Design | Jesse Poleshuck |
 | assistant costume designer | Holly Cain |
 | assistant lighting designer | David Sexton |
 | assistant scenic designer | Veronica Spink |
@@ -504,6 +736,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Andrew Carlberg, David &amp; Michelle Williams, Marvet Britto, Willette Murphy Klausner |
+| Company Manager | Bobby Driggers |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | The Hartman Group |
+| Press Representative | Michael Hartman, Nicole Capatasto, Whitney Holden Gore |
+| Producer | Alia Jones-Harvey, James L Nederlander, Jon B Platt, Merritt Forrest Baer, Paula Marie Black, Stephen C. Byrd, Stewart F. Lane/Bonnie Comley, Susan Bristow LLC, Terry Allen Kramer |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Michelle Williams |
 | company manager | Bobby Driggers |
@@ -516,6 +755,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Kristen Harris |
+| Stage Manager | Robert Witherow |
 | production stage manager | Kristen Harris |
 | stage manager | Robert Witherow |
 
@@ -523,12 +764,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Cello | Tahirah Whittington |
+| Percussion | David Van+Tieghem |
 | cello | Tahirah Whittington |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Bird Training | Elliot Zimet |
+| Fight Direction | Thomas Schall |
+| In Association with | Douglas Smith |
+| Movement Direction | Nancy Bannon |
+| Playwright | William Shakespeare |
+| Produced in Association with | Jonathan M Tisch, Manny Bello, Peter May |
+| Special Effects | J&amp;M Special Effects |
+| Technical Supervisor | Hudson Theatrical Associates |
+| Vocal Coach | Andrew Wade |
+| Voice Coach | Patsy Rodenburg |
 | adaptation | Rob Barron |
 | moving light programmer | Alex Fogel |
 | music | Jonathan Sanborn |
@@ -573,13 +826,9 @@ Friar John, however, is unable to deliver the message about Juliet to Romeo beca
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

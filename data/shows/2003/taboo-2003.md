@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-10-28"
   opening: "2003-11-13"
   closing: "2004-02-08"
 counts:
-  previews: null
+  previews: 16
   performances: 100
   intermissions: 1
 runtime_minutes: null
@@ -191,7 +191,121 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Leigh Bowery"
+      performer: "Boy George"
+      person_id: "pbp-boygeorge"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George O'Dowd"
+      performer: "Euan Morton"
+      person_id: "32297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Liz McCartney"
+      person_id: "68135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brooke Elliott"
+      person_id: "13067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lisa Gajda"
+      person_id: "67984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bob Gaynor"
+      person_id: "11999"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Leigh Bowery; Philip Sallon"
+      performer: "Donnie R Keshawarz"
+      person_id: "24497"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Nicola"
+      performer: "Lori Holmes"
+      person_id: "68644"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jody Reynard"
+      person_id: "56210"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "James Tabeek"
+      person_id: "52210"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Sue"
+      performer: "Dioni Michelle Collins"
+      person_id: "23631"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Sue"
+      performer: "Brooke Elliott"
+      person_id: "13067"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcus"
+      performer: "Bob Gaynor"
+      person_id: "11999"
+      covers: null
+      start: null
+      end: null
+    - character: "Nicola"
+      performer: "Jennifer K Mrozik"
+      person_id: "54552"
+      covers: null
+      start: null
+      end: null
+    - character: "Marilyn"
+      performer: "Alexander Quiroga"
+      person_id: "2685"
+      covers: null
+      start: null
+      end: null
+    - character: "George"
+      performer: "Asa Somers"
+      person_id: "7449"
+      covers: null
+      start: null
+      end: null
+    - character: "Nicola"
+      performer: "Denise Summerford"
+      person_id: "22984"
+      covers: null
+      start: null
+      end: null
+    - character: "George; Marilyn"
+      performer: "Gregory Treco"
+      person_id: "42014"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -211,6 +325,38 @@ people:
       role: "orchestrator"
       name: "Steve Margoshes"
       person_id: "101546"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
+      role: "Conductor"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Daniel A Weiss"
+      person_id: "20854"
+    - department: "music"
+      role: "Co-Composer"
+      name: "Kevan Frost"
+      person_id: "63575"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Steve Margoshes"
+      person_id: "101546"
+    - department: "music"
+      role: "Incidental Music"
+      name: "John McDaniel"
+      person_id: "58107"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "John McDaniel"
+      person_id: "58107"
+    - department: "music"
+      role: "Vocal Arrangement"
+      name: "John McDaniel"
+      person_id: "58107"
     - department: "direction"
       role: "director"
       name: "Christopher Renshaw"
@@ -235,6 +381,18 @@ people:
       role: "assistant to the director"
       name: "Stephen Donovan"
       person_id: "101248"
+    - department: "direction"
+      role: "Director"
+      name: "Christopher Renshaw"
+      person_id: "18141"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Mark Dendy"
+      person_id: "74614"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Madeleine Ehlert"
+      person_id: "71252"
     - department: "design"
       role: "costume designer"
       name: "Bobby Pearce"
@@ -275,6 +433,58 @@ people:
       role: "assistant scenic designer"
       name: "Zhanna Gurvich"
       person_id: "112587"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mike Nicholls"
+      person_id: "pbp-mikenicholls"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bobby Pearce"
+      person_id: "12318"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Hair Design"
+      name: "Christine Bateman"
+      person_id: "17893"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Christine Bateman"
+      person_id: "17893"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Zhanna Gurvich"
+      person_id: "112587"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jennifer Arnold"
+      person_id: "pbp-jenniferarnold"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Lee Austin"
+      person_id: "65553"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Lara Dubin"
+      person_id: "64611"
   producers:
     - role: "associate producer"
       name: "Lori E Seid"
@@ -282,6 +492,24 @@ people:
     - role: "producer"
       name: "Rosie O'Donnell"
       person_id: "96335"
+    - role: "Producer"
+      name: "Rosie O'Donnell"
+      person_id: "96335"
+    - role: "Producer"
+      name: "Adam Kenwright"
+      person_id: "pbp-adamkenwright"
+    - role: "Associate Producer"
+      name: "Daniel MacDonald"
+      person_id: "pbp-danielmacdonald"
+    - role: "Associate Producer"
+      name: "Lori E Seid"
+      person_id: "68640"
+    - role: "Associate Producer"
+      name: "Michael Fuchs"
+      person_id: "78679"
+    - role: "\"Il Adore\" Film Producer"
+      name: "Jennifer LeBeau"
+      person_id: "pbp-jenniferlebeau"
   crew:
     - role: "assistant stage manager"
       name: "Andrea O Saraffian"
@@ -292,6 +520,15 @@ people:
     - role: "production stage manager"
       name: "Peter Wolf"
       person_id: "89484"
+    - role: "Production Stage Manager"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - role: "Stage Manager"
+      name: "Karen Moore"
+      person_id: "61815"
+    - role: "Assistant Stage Manager"
+      name: "Andrea Saraffian"
+      person_id: "4600"
   orchestra:
     - instrument: "viola"
       performer: "Arthur Dibble"
@@ -325,7 +562,59 @@ people:
       performer: "Ted Mook"
       person_id: "103252"
       chair: null
-  replacements: []
+    - instrument: "Keyboard 1"
+      performer: "Jason Howland"
+      person_id: "53134"
+      chair: null
+    - instrument: "Keyboard 2/Guitar 2"
+      performer: "Daniel A Weiss"
+      person_id: "20854"
+      chair: null
+    - instrument: "Bass"
+      performer: "David Kuhn"
+      person_id: "21939"
+      chair: null
+    - instrument: "Cello"
+      performer: "Ted Mook"
+      person_id: "103252"
+      chair: null
+    - instrument: "Drums"
+      performer: "Chris Jago"
+      person_id: "17720"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Kevan Frost"
+      person_id: "63575"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "Viola"
+      performer: "Arthur Dibble"
+      person_id: "6953"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sean Carney"
+      person_id: "99117"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Kimberly Rehfuss"
+      person_id: "pbp-kimberlyrehfuss"
+      character: "Ensemble; Big Sue"
+    - role: "Replacement Performer"
+      name: "Bob Gaynor"
+      person_id: "11999"
+      character: "Leigh Bowery"
+    - role: "Replacement Performer"
+      name: "Curtis Holbrook"
+      person_id: "20133"
+      character: "Marcus"
+    - role: "Replacement Performer"
+      name: "Asa Somers"
+      person_id: "7449"
+      character: "Philip Sallon"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-11-02"
@@ -489,11 +778,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -531,7 +817,8 @@ Set in an abandoned London warehouse, the show tells the story of a group of peo
 | Field | Value |
 | --- | --- |
 | Opened | 2003-11-13 |
-| Previewed from | — |
+| Previewed from | 2003-10-28 |
+| Previews | 16 |
 | Closed | 2004-02-08 |
 | Performances | 100 |
 | Intermissions | 1 |
@@ -549,6 +836,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Big Sue | Liz McCartney |
 | Ensemble | William Robert Gaynor |
+| Ensemble | Bob Gaynor |
 | Ensemble | Brooke Elliott |
 | Ensemble | Curtis Holbrook |
 | Ensemble | Denise Summerford |
@@ -558,11 +846,14 @@ No pre-Broadway engagement recorded.
 | Ensemble | Gregory Treco |
 | Ensemble | Jennifer Cody |
 | Ensemble | Jennifer K Mrozik |
+| Ensemble | Lisa Gajda |
 | Ensemble | Asa Somers |
 | Ensemble | Nathan Peck |
 | George | Euan Morton |
+| George O'Dowd | Euan Morton |
 | Leigh Bowery | Donnie R Keshawarz |
 | Leigh Bowery | George O'Dowd |
+| Leigh Bowery | Boy George |
 | Marcus | Cary Shields |
 | Marilyn | Jeffrey Carlson |
 | Nicola | Sarah Uriarte Berry |
@@ -570,17 +861,49 @@ No pre-Broadway engagement recorded.
 | Performer | Jody Reynard |
 | Performer | Lori Holmes |
 | Philip Sallon | Raul Esparza |
+| Unnamed role | Brooke Elliott |
+| Unnamed role | Liz McCartney |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Big Sue | Brooke Elliott | Understudy/Swing |
+| Big Sue | Dioni Michelle Collins | Understudy/Swing |
+| George | Asa Somers | Understudy/Swing |
+| George; Marilyn | Gregory Treco | Understudy/Swing |
+| Leigh Bowery; Philip Sallon | Donnie R Keshawarz | Understudy/Swing |
+| Marcus | Bob Gaynor | Understudy/Swing |
+| Marilyn | Alexander Quiroga | Understudy/Swing |
+| Nicola | Denise Summerford | Understudy/Swing |
+| Nicola | Jennifer K Mrozik | Understudy/Swing |
+| Swing | James Tabeek | Understudy/Swing |
+| Swing | Jody Reynard | Understudy/Swing |
+| Swing; Nicola | Lori Holmes | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble; Big Sue | Kimberly Rehfuss | Replacement Performer |
+| Leigh Bowery | Bob Gaynor | Replacement Performer |
+| Marcus | Curtis Holbrook | Replacement Performer |
+| Philip Sallon | Asa Somers | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Daniel A Weiss |
+| Co-Composer | Kevan Frost |
+| Conductor | Jason Howland |
+| Incidental Music | John McDaniel |
+| Music Orchestrations | Steve Margoshes |
+| Musical Director | Jason Howland |
+| Musical Supervisor | John McDaniel |
+| Vocal Arrangement | John McDaniel |
 | composer | John Themis |
 | musical director | Jason Howland |
 | musical supervisor | John McDaniel |
@@ -590,6 +913,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Madeleine Ehlert |
+| Choreographer | Mark Dendy |
+| Director | Christopher Renshaw |
 | assistant to the director | Stephen Donovan |
 | associate choreographer | Madeleine Ehlert |
 | choreographer | Mark Dendy |
@@ -601,6 +927,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Jennifer Arnold, Lee Austin |
+| Assistant Lighting Designer | Jeffrey Whitsett, Lara Dubin |
+| Assistant Scenic Designer | Zhanna Gurvich |
+| Associate Scenic Designer | Nancy Thun |
+| Associate Sound Designer | Peter Hylenski |
+| Costume Design | Bobby Pearce, Mike Nicholls |
+| Hair Design | Christine Bateman |
+| Lighting Design | Natasha Katz |
+| Make-Up Design | Christine Bateman |
+| Sound Design | Jonathan Deans |
 | assistant costume designer | Lee Austin |
 | assistant lighting designer | Jeffrey M Whitsett |
 | assistant scenic designer | Zhanna Gurvich |
@@ -616,6 +952,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| "Il Adore" Film Producer | Jennifer LeBeau |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Dina Steinberg |
+| Associate Producer | Daniel MacDonald, Lori E Seid, Michael Fuchs |
+| Casting | Bernard Telsey |
+| Company Manager | Rob Wallner |
+| General Press Representative | Barlow Hartman |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Bill Coyle, John Barlow, Michael Hartman, Rob Finn |
+| Producer | Adam Kenwright, Rosie O'Donnell |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Dina Steinberg |
 | associate producer | Lori E Seid |
@@ -630,6 +976,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Andrea Saraffian |
+| Production Stage Manager | Peter Wolf |
+| Stage Manager | Karen Moore |
 | assistant stage manager | Andrea O Saraffian |
 | production stage manager | Peter Wolf |
 | stage manager | Karen Moore |
@@ -638,6 +987,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | David Kuhn |
+| Cello | Ted Mook |
+| Drums | Chris Jago |
+| Guitars | Kevan Frost |
+| Keyboard 1 | Jason Howland |
+| Keyboard 2/Guitar 2 | Daniel A Weiss |
+| Reeds | Charles Pillow |
+| Viola | Arthur Dibble |
+| Violin | Sean Carney |
 | bass | David Kuhn |
 | cello | Ted Mook |
 | drums | Chris Jago |
@@ -651,6 +1009,27 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Acting Coach | Candy Trabucco |
+| Adapted from the Original Book | Mark Davies |
+| Book | Charles Busch |
+| Dance Arrangement | John McDaniel |
+| Dance Captain | James Tabeek |
+| Dialect Coach | Stephen Gabis |
+| Fight Captain | Asa Somers |
+| Fight Direction | Rick Sordelet |
+| General Management | The Charlotte Wilcox Company |
+| General Management Associate | Susan Bell |
+| Lyrics | Boy George |
+| Music | Boy George |
+| Music Co-Writer | John Themis, Richie Stevens |
+| Music Preparation | Emily Grishman Music Preparation |
+| Musical Coordinator | Michael Keller |
+| Original Concept | Boy George, Christopher Renshaw |
+| Photographer | Joan Marcus |
+| Production Staff | Actors' Equity Association |
+| Production Supervisor | Arthur P Siccardi |
+| Set Design | Tim Goodchild |
+| Synthesizer Programmer | Peter Fish |
 | book revisions | Charles Busch |
 | bookwriter | Mark Davies |
 | conceiver | Christopher Renshaw |
@@ -713,12 +1092,8 @@ George runs into Jayney, a journalist who now works for the Sun magazine, she is
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

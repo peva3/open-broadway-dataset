@@ -556,6 +556,223 @@ people:
       start: null
       end: null
       note: null
+    - character: "Frankie"
+      performer: "Adele Astaire"
+      person_id: "pbp-adeleastaire"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Kay Annis"
+      person_id: "62807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Marcia Bell"
+      person_id: "72144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Edwin Bidwell"
+      person_id: "28435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Mildred Brower"
+      person_id: "79715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Jean Carroll"
+      person_id: "53468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Austin Clark"
+      person_id: "7777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Ann Ecklund"
+      person_id: "5259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Jack Fraley"
+      person_id: "50250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Elsie Frank"
+      person_id: "30336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Sherry Gale"
+      person_id: "99820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Bob Gebhardt"
+      person_id: "12000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Ona Hamilton"
+      person_id: "86070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Clerk"
+      performer: "Edwin Hodge"
+      person_id: "28504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Thomas Hodges"
+      person_id: "104532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bell Hop; Lady of the Ensemble"
+      performer: "Dorothy Jordan"
+      person_id: "25178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Lionel Maclyn"
+      person_id: "67924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Pauline Mason"
+      person_id: "88280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Ethel Maye"
+      person_id: "32128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Estelle Mercier"
+      person_id: "31791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Gordon Merrick"
+      person_id: "41319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble; Porter"
+      performer: "Walter Munroe"
+      person_id: "109217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Jo Navarro"
+      person_id: "55773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Richard Neely"
+      person_id: "93003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Ruth Penery"
+      person_id: "97355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Edwin Preble"
+      person_id: "28565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Peggy Quinn"
+      person_id: "88668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Marshall Scott"
+      person_id: "74999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Bobby Shutta"
+      person_id: "12337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Walter Wandell"
+      person_id: "109356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Polly Williams"
+      person_id: "90324"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -568,12 +785,20 @@ people:
       role: "composer"
       name: "George Gershwin"
       person_id: "38779"
+    - department: "music"
+      role: "Musical Director"
+      name: "Alfred Newman"
+      person_id: "3020"
     - department: "direction"
       role: "choreographer"
       name: "Bobby Connolly"
       person_id: "12262"
     - department: "direction"
       role: "director (staging)"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Staging"
       name: "Edgar MacGregor"
       person_id: "26928"
     - department: "design"
@@ -584,8 +809,22 @@ people:
       role: "scenic designer"
       name: "John Wenger"
       person_id: "58811"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Wenger"
+      person_id: "58811"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
+    - role: "Producer"
+      name: "Alex A Aarons"
+      person_id: "2565"
+    - role: "Producer"
       name: "Vinton Freedley"
       person_id: "107518"
   crew:
@@ -595,7 +834,21 @@ people:
     - role: "assistant stage manager"
       name: "William Cooper"
       person_id: "110420"
-  orchestra: []
+    - role: "Stage Manager"
+      name: "Sam Fischer"
+      person_id: "98080"
+    - role: "Assistant Stage Manager"
+      name: "William Cooper"
+      person_id: "110420"
+  orchestra:
+    - instrument: "At the piano"
+      performer: "Phil Ohman"
+      person_id: "89607"
+      chair: null
+    - instrument: "At the piano"
+      performer: "Victor Arden"
+      person_id: "107125"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -631,7 +884,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -667,6 +919,7 @@ The London production opened at Princes Theatre on November 8, 1928, and ran the
 | --- | --- |
 | Opened | 1927-11-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1928-06-23 |
 | Performances | 244 |
 | Intermissions | 1 |
@@ -683,6 +936,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bell Hop | Dorothy Jordan |
+| Bell Hop; Lady of the Ensemble | Dorothy Jordan |
 | Chester | Earl Hampton |
 | Dora | Betty Compton |
 | Dugsie Gibbs | William Kent |
@@ -718,19 +972,32 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Richard Neely |
 | Ensemble/Other Roles | Ruth Penery |
 | Ensemble/Other Roles | Sherry Gale |
+| Frankie | Adele Astaire |
+| Gentleman of the Ensemble | Thomas Hodges |
 | Gentleman of the Ensemble | Tom Martin |
 | Gentleman of the Ensemble | WL Mack |
+| Gentleman of the Ensemble | Walter Wandell |
 | Gentleman of the Ensemble | William Cooper |
+| Gentleman of the Ensemble | Bob Gebhardt |
 | Gentleman of the Ensemble | Dowell Brown |
+| Gentleman of the Ensemble | Edwin Bidwell |
+| Gentleman of the Ensemble | Edwin Preble |
 | Gentleman of the Ensemble | Eugene Day |
 | Gentleman of the Ensemble | Fritz Reinhard |
+| Gentleman of the Ensemble | Gordon Merrick |
+| Gentleman of the Ensemble | Jack Fraley |
+| Gentleman of the Ensemble | Lionel Maclyn |
 | Gentleman of the Ensemble | Arthur Craig |
+| Gentleman of the Ensemble | Marshall Scott |
+| Gentleman of the Ensemble | Austin Clark |
 | Gentleman of the Ensemble | Norman Curtis |
 | Gentleman of the Ensemble | Paul Jensen |
 | Gentleman of the Ensemble | Ray Stilley |
 | Gentleman of the Ensemble | Richard Keith |
 | Gentleman of the Ensemble | Sam Simpson |
+| Gentleman of the Ensemble; Porter | Walter Munroe |
 | Herbert | Victor Moore |
+| Hotel Clerk | Edwin Hodge |
 | Jimmy Reeve | Fred Astaire |
 | June | Gertrude McDonald |
 | Lady of the Ensemble | Vera Berg |
@@ -738,22 +1005,39 @@ No pre-Broadway engagement recorded.
 | Lady of the Ensemble | Winifred Beck |
 | Lady of the Ensemble | Billie Walker |
 | Lady of the Ensemble | Adrienne Lampel |
+| Lady of the Ensemble | Bobby Shutta |
 | Lady of the Ensemble | Boo Phelps |
 | Lady of the Ensemble | Dorothy Dawn |
+| Lady of the Ensemble | Elsie Frank |
 | Lady of the Ensemble | Elsie Neal |
+| Lady of the Ensemble | Estelle Mercier |
+| Lady of the Ensemble | Ethel Maye |
 | Lady of the Ensemble | Frances Markey |
 | Lady of the Ensemble | Alma Hookey |
 | Lady of the Ensemble | Gloria Glennon |
 | Lady of the Ensemble | Helen Clare |
 | Lady of the Ensemble | Helen Leslie |
+| Lady of the Ensemble | Ann Ecklund |
+| Lady of the Ensemble | Jean Carroll |
+| Lady of the Ensemble | Jo Navarro |
+| Lady of the Ensemble | Kay Annis |
 | Lady of the Ensemble | Lillian Michel |
+| Lady of the Ensemble | Marcia Bell |
 | Lady of the Ensemble | Marie Otto |
 | Lady of the Ensemble | Marion Tierney |
 | Lady of the Ensemble | Marjorie Seltzer |
 | Lady of the Ensemble | Maxine Marshall |
+| Lady of the Ensemble | Mildred Brower |
+| Lady of the Ensemble | Ona Hamilton |
+| Lady of the Ensemble | Pauline Mason |
 | Lady of the Ensemble | Peggy Daubert |
+| Lady of the Ensemble | Peggy Quinn |
+| Lady of the Ensemble | Polly Williams |
+| Lady of the Ensemble | Richard Neely |
 | Lady of the Ensemble | Rita Romero |
+| Lady of the Ensemble | Ruth Penery |
 | Lady of the Ensemble | Ruth Sato |
+| Lady of the Ensemble | Sherry Gale |
 | Peter Thurston | Allen Kearns |
 | Porter | Walter Munroe |
 | Sergeant of Police | Ted MacLean |
@@ -764,10 +1048,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Alfred Newman |
 | composer | George Gershwin |
 | musical director | Alfred Newman |
 
@@ -775,6 +1064,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edgar MacGregor |
 | choreographer | Bobby Connolly |
 | director (staging) | Edgar MacGregor |
 
@@ -782,6 +1072,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Kiviette |
+| Scenic Design | John Wenger |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | John Wenger |
 
@@ -789,6 +1081,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | HE Bryant |
+| Press Representative | Karl N Bernstein |
+| Producer | Alex A Aarons, Vinton Freedley |
 | company manager | HE Bryant |
 | press representative | Karl N Bernstein |
 | producer | Vinton Freedley |
@@ -797,17 +1092,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Cooper |
+| Stage Manager | Sam Fischer |
 | assistant stage manager | William Cooper |
 | stage manager | Sam Fischer |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| At the piano | Phil Ohman, Victor Arden |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Fred Thompson, Paul Gerard Smith |
+| Dances and Ensembles | Bobby Connolly |
+| Lyrics | Ira Gershwin |
+| Music | George Gershwin |
 | bookwriter | Fred Thompson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -832,7 +1135,6 @@ Jimmy Reeve is the legal guardian of three pretty sisters, Dora, June and Franki
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

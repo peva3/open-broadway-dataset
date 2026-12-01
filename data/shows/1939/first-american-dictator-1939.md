@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-03-14"
-  closing: null
+  closing: "1939-03-31"
 counts:
   previews: null
   performances: 9
@@ -22,7 +22,7 @@ venues:
     - name: "Nora Bayes Theatre"
       city: "New York"
       start: "1939-03-14"
-      end: null
+      end: "1939-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -94,8 +94,15 @@ people:
       role: "director"
       name: "Humphrey Davis"
       person_id: "47797"
+    - department: "direction"
+      role: "Director"
+      name: "Humphrey Davis"
+      person_id: "47797"
   producers:
     - role: "producer"
+      name: "George Lewis"
+      person_id: "39037"
+    - role: "Producer"
       name: "George Lewis"
       person_id: "39037"
   crew: []
@@ -134,7 +141,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -164,12 +170,13 @@ sources:
 | --- | --- |
 | Opened | 1939-03-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-03-31 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Nora Bayes Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -194,6 +201,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,6 +213,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Humphrey Davis |
 | director | Humphrey Davis |
 
 ## Design
@@ -212,6 +224,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George Lewis |
 | producer | George Lewis |
 
 ## Stage Crew
@@ -226,6 +239,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jacob A Weiser, Jor Marcy |
 | playwright | Jacob A Weiser |
 
 ## Box Office
@@ -246,7 +260,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

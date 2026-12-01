@@ -13,13 +13,13 @@ dates:
   opening: "2016-04-25"
   closing: "2016-07-31"
 counts:
-  previews: null
-  performances: 0
+  previews: 28
+  performances: 112
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "2016-04-25"
       end: "2016-07-31"
@@ -37,6 +37,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sam and others"
+      performer: "Jesse Tyler Ferguson"
+      person_id: "55132"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -45,6 +52,14 @@ people:
       role: "director"
       name: "Jason Moore"
       person_id: "53166"
+    - department: "direction"
+      role: "Director"
+      name: "Jason Moore"
+      person_id: "53166"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Travis Greisler"
+      person_id: "106101"
     - department: "design"
       role: "lighting designer"
       name: "Ben Stanton"
@@ -61,11 +76,70 @@ people:
       role: "costume designer"
       name: "Sarah Laux"
       person_id: "98756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Sound Design"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Wilburn Bonnell"
+      person_id: "109849"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Matthew Hubbs"
+      person_id: "76708"
   producers:
     - role: "producer"
       name: "Barbara Whitman"
       person_id: "8419"
-  crew: []
+    - role: "Producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+    - role: "Producer"
+      name: "Patrick Catullo"
+      person_id: "pbp-patrickcatullo"
+    - role: "Producer"
+      name: "Marcia Goldberg"
+      person_id: "72150"
+    - role: "Producer"
+      name: "Tom Casserly"
+      person_id: "105326"
+    - role: "Producer"
+      name: "Aaron Glick"
+      person_id: "pbp-aaronglick"
+    - role: "Producer"
+      name: "David Binder"
+      person_id: "pbp-davidbinder"
+  crew:
+    - role: "Assistant Production Manager"
+      name: "Michael Gurdo"
+      person_id: "pbp-michaelgurdo"
+    - role: "Production Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Stage Manager"
+      name: "Michael Rico Cohen"
+      person_id: "pbp-michaelricocohen"
   orchestra: []
   replacements: []
 box_office:
@@ -192,7 +266,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -212,7 +285,7 @@ sources:
 
 # Fully Committed
 
-*Original production · opened 25 April 2016 at the Lyceum Theatre (Broadway), New York*
+*Original production · opened 25 April 2016 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -220,11 +293,12 @@ sources:
 | --- | --- |
 | Opened | 2016-04-25 |
 | Previewed from | 2016-04-02 |
+| Previews | 28 |
 | Closed | 2016-07-31 |
-| Performances | unknown |
+| Performances | 112 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -235,6 +309,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Sam and others | Jesse Tyler Ferguson |
 | Sam... and 39 others | Jesse Tyler Ferguson |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -242,6 +317,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -251,12 +330,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Travis Greisler |
+| Director | Jason Moore |
 | director | Jason Moore |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Wilburn Bonnell |
+| Associate Scenic Designer | Erica Hemminger |
+| Associate Sound Designer | Charles Coes, Matthew Hubbs |
+| Costume Design | Sarah Laux |
+| Lighting Design | Ben Stanton |
+| Scenic Design | Derek McLane |
+| Sound Design | Darron L West |
 | costume designer | Sarah Laux |
 | lighting designer | Ben Stanton |
 | scenic designer | Derek McLane |
@@ -266,12 +354,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Associate General Manager | Danielle Karliner Naish |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Jeffrey Fauver, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
+| Producer | Aaron Glick, Barbara Whitman, David Binder, Marcia Goldberg, Patrick Catullo, Tom Casserly |
 | general manager | 321 Theatrical Management |
 | producer | Barbara Whitman |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Production Manager | Michael Gurdo |
+| Production Stage Manager | Beverly Jenkins |
+| Stage Manager | Michael Rico Cohen |
 
 ## Orchestra
 
@@ -281,6 +378,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on characters created by | Becky Mode, Mark Setlock |
+| Dialect Coach | Kate Wilson |
+| General Management | 321 Theatrical Management |
+| Original Music | Jeff Richmond |
+| Playwright | Becky Mode |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
+| Production Properties Supervisor | Mike Pilipski |
 | original music | Jeff Richmond |
 | playwright | Becky Mode |
 
@@ -317,7 +422,6 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

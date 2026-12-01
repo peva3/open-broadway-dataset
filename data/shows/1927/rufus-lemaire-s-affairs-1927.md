@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-03-28"
-  closing: null
+  closing: "1927-05-14"
 counts:
   previews: null
   performances: 56
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1927-03-28"
-      end: null
+      end: "1927-05-14"
       note: null
   pre_broadway:
     flagged: false
@@ -611,6 +611,230 @@ people:
       start: null
       end: null
       note: null
+    - character: "Leading Lady; Lorelei; Nervous Patient; Performer; The Dove"
+      performer: "Charlotte Greenwood"
+      person_id: "17310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Singer"
+      performer: "Ted Lewis"
+      person_id: "103239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leading Man; Mr. Brown; Señor Tostado; Traveling Man; Performer"
+      performer: "Lester Allen"
+      person_id: "66804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy; Excited Mother; Performer; Singer; Specialty Dance"
+      performer: "Bobbe Arnst"
+      person_id: "12191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Cameo Girl; The Dancer"
+      performer: "Lina Basquette"
+      person_id: "67696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "School Girl; Stenographer; Dance Acrobatique"
+      performer: "Olive Brady"
+      person_id: "85828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antique Dealer; Singer"
+      performer: "Roy Cropper"
+      person_id: "96504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eastern Star; Feathers; Miss Mattewan; Rufus LeMaire Lovely Lady"
+      performer: "Eileen Cullen"
+      person_id: "28737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antoinette; Daughter"
+      performer: "Sunny Dale"
+      person_id: "101994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bell-hop; Captain; Card Player; Millionaire; Mr. Gray; The Manager; Yes Man"
+      performer: "Lester Dorr"
+      person_id: "66822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nat Peterson"
+      person_id: "83744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Lady; Singer"
+      performer: "Peggy Fears"
+      person_id: "88547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bicycle Girl; Mother; Nurse"
+      performer: "Nellie Ferns"
+      person_id: "84283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mickey Phelan; Mr. Smith; Traveling Man; Performer"
+      performer: "William Halligan"
+      person_id: "110792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Friend; Author; Dan Magrew; Doctor; Johnny Powell; Waiter; Performer"
+      performer: "John Hamilton"
+      person_id: "57646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Large Bow; Miss Information; Rufus LeMaire Lovely Lady"
+      performer: "Rella Harrison"
+      person_id: "92097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Box Party; Assistant Director; Hotel Proprietor; Proprietor of the Malamut Saloon; The Millionaire's Friend; Waiter"
+      performer: "Lon Hascall"
+      person_id: "68463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eclipse; Miss Chicago; Trimmings; Rufus LeMaire Lovely Lady"
+      performer: "Helen Herms"
+      person_id: "45283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comet; Furs; Miss Nicaragua; Rufus LeMaire Lovely Lady"
+      performer: "Claire Hooper"
+      person_id: "18360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hat; Heavenly Twin; Miss Detroit; Rufus LeMaire Lovely Lady"
+      performer: "Ann Janeway"
+      person_id: "5308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heavenly Twin; La Valliere; Rufus LeMaire Lovely Lady"
+      performer: "Elizabeth Janeway"
+      person_id: "29625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attorney; Customer; Performer; Singer"
+      performer: "John Price Jones"
+      person_id: "58363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Camera Man; Card Player; Soldier"
+      performer: "Bill Miller"
+      person_id: "11213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Veils; Rufus LeMaire Lovely Lady"
+      performer: "Marcelle Miller"
+      person_id: "72132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fringe; Miss Muskegon; Morning Star; Rufus LeMaire Lovely Lady"
+      performer: "Mixi"
+      person_id: "pbp-mixi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Card Player; Soldier"
+      performer: "Nat Peterson"
+      person_id: "83744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gate Girl; School Teacher; Performer; Specialty Dance"
+      performer: "Sally Starr"
+      person_id: "97990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aurora Borealis; Miss Davenport; Rufus LeMaire Lovely Lady"
+      performer: "Helen Titus"
+      person_id: "45646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Northern Star; Rufus LeMaire Lovely Lady"
+      performer: "Jeanne Toner"
+      person_id: "54043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lace; Miss Atlanta; The Moon"
+      performer: "Martha Wallace"
+      person_id: "75179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chapeau; Mars; Miss Cornie Beef; Rufus LeMaire Lovely Lady"
+      performer: "Rita Whitney"
+      person_id: "93554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albertina Rasch Girl"
+      performer: "Dorothy E Ryan"
+      person_id: "25053"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -623,6 +847,18 @@ people:
       role: "composer"
       name: "Martin Broones"
       person_id: "75225"
+    - department: "music"
+      role: "Musical Director"
+      name: "John L McManus"
+      person_id: "57928"
+    - department: "music"
+      role: "Orchestration"
+      name: "John L McManus"
+      person_id: "57928"
+    - department: "music"
+      role: "Arranger"
+      name: "John L McManus"
+      person_id: "57928"
     - department: "direction"
       role: "director (stage director)"
       name: "Bud Murray"
@@ -635,6 +871,22 @@ people:
       role: "director"
       name: "William Halligan"
       person_id: "110792"
+    - department: "direction"
+      role: "Choreography"
+      name: "Jack Haskell"
+      person_id: "50316"
+    - department: "direction"
+      role: "Ballet Staging"
+      name: "Albertina Rasch"
+      person_id: "2325"
+    - department: "direction"
+      role: "Director"
+      name: "William Halligan"
+      person_id: "110792"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Bud Murray"
+      person_id: "13381"
     - department: "design"
       role: "wig designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -647,8 +899,23 @@ people:
       role: "scenic designer"
       name: "Clark Robinson"
       person_id: "18727"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Wigs"
+      name: "Schindhelm"
+      person_id: "pbp-schindhelm"
   producers:
     - role: "producer"
+      name: "Rufus LeMaire"
+      person_id: "96847"
+    - role: "Producer"
       name: "Rufus LeMaire"
       person_id: "96847"
   crew:
@@ -656,6 +923,12 @@ people:
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "assistant stage manager"
+      name: "C DeBeaver"
+      person_id: "13715"
+    - role: "Stage Manager"
+      name: "N. M. Appel"
+      person_id: "pbp-nmappel"
+    - role: "Assistant Stage Manager"
       name: "C DeBeaver"
       person_id: "13715"
   orchestra: []
@@ -693,7 +966,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -714,7 +986,7 @@ sources:
 
 # Rufus LeMaire's Affairs
 
-*Original musical · opened 28 March 1927 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 28 March 1927 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -722,12 +994,13 @@ sources:
 | --- | --- |
 | Opened | 1927-03-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-05-14 |
 | Performances | 56 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -737,8 +1010,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Box Party; Assistant Director; Hotel Proprietor; Proprietor of the Malamut Saloon; The Millionaire's Friend; Waiter | Lon Hascall |
+| A Friend; Author; Dan Magrew; Doctor; Johnny Powell; Waiter; Performer | John Hamilton |
 | Albertina Rasch Girl | Vera Frederick |
 | Albertina Rasch Girl | Doris Bryant |
+| Albertina Rasch Girl | Dorothy E Ryan |
 | Albertina Rasch Girl | Dorothy Ryan |
 | Albertina Rasch Girl | Eve Hellesness |
 | Albertina Rasch Girl | Ida Lanvin |
@@ -754,26 +1030,50 @@ No pre-Broadway engagement recorded.
 | Albertina Rasch Girl | Rose Gale |
 | Albertina Rasch Girl | Ruth Flatow |
 | Antique Dealer | Roy Cropper |
+| Antique Dealer; Singer | Roy Cropper |
+| Antoinette; Daughter | Sunny Dale |
 | Assistant Director | Lon Hascall |
+| Attorney; Customer; Performer; Singer | John Price Jones |
+| Aurora Borealis; Miss Davenport; Rufus LeMaire Lovely Lady | Helen Titus |
+| Bell-hop; Captain; Card Player; Millionaire; Mr. Gray; The Manager; Yes Man | Lester Dorr |
+| Bicycle Girl; Mother; Nurse | Nellie Ferns |
+| Camera Man; Card Player; Soldier | Bill Miller |
 | Card Player | Bill Miller |
 | Card Player | Nat Peterson |
+| Card Player; Soldier | Nat Peterson |
+| Chapeau; Mars; Miss Cornie Beef; Rufus LeMaire Lovely Lady | Rita Whitney |
+| Comet; Furs; Miss Nicaragua; Rufus LeMaire Lovely Lady | Claire Hooper |
 | Daughter | Sunny Dale |
+| Dorothy; Excited Mother; Performer; Singer; Specialty Dance | Bobbe Arnst |
+| Eastern Star; Feathers; Miss Mattewan; Rufus LeMaire Lovely Lady | Eileen Cullen |
 | Eclipse | Helen Herms |
+| Eclipse; Miss Chicago; Trimmings; Rufus LeMaire Lovely Lady | Helen Herms |
+| Fringe; Miss Muskegon; Morning Star; Rufus LeMaire Lovely Lady | Mixi |
+| Gate Girl; School Teacher; Performer; Specialty Dance | Sally Starr |
+| Hat; Heavenly Twin; Miss Detroit; Rufus LeMaire Lovely Lady | Ann Janeway |
 | Heavenly Twin | Elizabeth Janeway |
+| Heavenly Twin; La Valliere; Rufus LeMaire Lovely Lady | Elizabeth Janeway |
 | Itchie | Walter Huston Parker |
 | Johnny Powell | John Hamilton |
+| Lace; Miss Atlanta; The Moon | Martha Wallace |
+| Large Bow; Miss Information; Rufus LeMaire Lovely Lady | Rella Harrison |
+| Leading Lady; Lorelei; Nervous Patient; Performer; The Dove | Charlotte Greenwood |
 | Leading Man | Lester Allen |
+| Leading Man; Mr. Brown; Señor Tostado; Traveling Man; Performer | Lester Allen |
 | Mars | Rita Whitney |
+| Mickey Phelan; Mr. Smith; Traveling Man; Performer | William Halligan |
 | Miss Atlanta | Martha Wallace |
 | Miss Detroit | Ann Janeway |
 | Miss Mattewan | Eileen Cullen |
 | Northern Star | Jeanne Toner |
+| Northern Star; Rufus LeMaire Lovely Lady | Jeanne Toner |
 | Nurse | Nellie Ferns |
 | Performer | Ted Lewis |
 | Performer | William Halligan |
 | Performer | John Price Jones |
 | Performer | Martin Broones |
 | Performer | Sally Starr |
+| Performer; Singer | Ted Lewis |
 | Rufus LeMaire Dancing Girl | Betty Cale |
 | Rufus LeMaire Dancing Girl | Betty Chapin |
 | Rufus LeMaire Dancing Girl | Betty E Karr |
@@ -807,6 +1107,7 @@ No pre-Broadway engagement recorded.
 | Rufus LeMaire Lovely Lady | Katherine Janeway |
 | Rufus LeMaire Lovely Lady | Pauline Sherman |
 | Rufus LeMaire Lovely Lady | Rella Harrison |
+| School Girl; Stenographer; Dance Acrobatique | Olive Brady |
 | Singer | Bobbe Arnst |
 | Singer | Mary Lewis |
 | Singer | Peggy Fears |
@@ -816,10 +1117,14 @@ No pre-Broadway engagement recorded.
 | Stenographer | Olive Brady |
 | Te Author | William Peterson |
 | The Cameo Girl | Lina Basquette |
+| The Cameo Girl; The Dancer | Lina Basquette |
 | The Dove | Charlotte Greenwood |
+| The Lady; Singer | Peggy Fears |
 | The Manager | Lester Dorr |
 | The Sun | Beth Beri |
+| Unnamed role | Nat Peterson |
 | Veils | Marcelle Miller |
+| Veils; Rufus LeMaire Lovely Lady | Marcelle Miller |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -827,10 +1132,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Arranger | John L McManus |
+| Musical Director | John L McManus |
+| Orchestration | John L McManus |
 | composer | Martin Broones |
 | musical director | John L McManus |
 
@@ -838,6 +1150,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballet Staging | Albertina Rasch |
+| Choreography | Jack Haskell |
+| Director | William Halligan |
+| Stage Director | Bud Murray |
 | choreographer | Jack Hascall |
 | director | William Halligan |
 | director (stage director) | Bud Murray |
@@ -846,6 +1162,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire |
+| Scenic Design | Clark Robinson |
+| Wigs | Schindhelm |
 | costume designer | Charles Le Maire |
 | scenic designer | Clark Robinson |
 | wig designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -854,6 +1173,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Thomas V Bodkin |
+| General Manager | George LeMaire |
+| Producer | Rufus LeMaire |
 | company manager | Thomas Bodkin |
 | general manager | George LeMaire |
 | producer | Rufus LeMaire |
@@ -862,6 +1184,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | C DeBeaver |
+| Stage Manager | N. M. Appel |
 | assistant stage manager | C DeBeaver |
 | stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -873,6 +1197,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Material | A Seymour Brown, A. Dorian Otvos, Andy Rice, Earle Crooker, Jack Lait, Lester Allen, Robert Middlemass |
+| Book | Ballard MacDonald |
+| Lyrics | Ballard MacDonald |
+| Music | Martin Broones |
+| Pianist | Frank Ross |
+| Pianist at Intermission | Pauline Alpert |
 | bookwriter | Ballard MacDonald |
 | pianist | Frank Ross |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -895,7 +1225,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

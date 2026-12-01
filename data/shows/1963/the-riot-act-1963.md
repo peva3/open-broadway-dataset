@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-03-06"
   opening: "1963-03-07"
   closing: "1963-04-13"
 counts:
-  previews: null
+  previews: 1
   performances: 44
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1963-03-07"
       end: "1963-04-13"
@@ -128,7 +128,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Christopher Delaney; George Delaney; William Delaney"
+      performer: "Anthony Costello"
+      person_id: "6151"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice; Barbara; Rose"
+      performer: "Barbara Davis"
+      person_id: "8197"
+      covers: null
+      start: null
+      end: null
+    - character: "Isabel Flynn; Katie Delaney"
+      performer: "Abby Lewis"
+      person_id: "537"
+      covers: null
+      start: null
+      end: null
+    - character: "Rogelio De Los Rios"
+      performer: "Peter Martinez"
+      person_id: "89320"
+      covers: null
+      start: null
+      end: null
+    - character: "Sgt. Kane"
+      performer: "Wisner Washam"
+      person_id: "112058"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -140,8 +170,16 @@ people:
       role: "music arranger"
       name: "George Becker"
       person_id: "38364"
+    - department: "music"
+      role: "Incidental Music"
+      name: "George Becker"
+      person_id: "38364"
     - department: "direction"
       role: "director"
+      name: "Jack Landau"
+      person_id: "50402"
+    - department: "direction"
+      role: "Director"
       name: "Jack Landau"
       person_id: "50402"
     - department: "design"
@@ -152,6 +190,14 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
       name: "Emmett Rogers"
@@ -162,11 +208,26 @@ people:
     - role: "producer (in association with)"
       name: "W Clement Stone"
       person_id: "108366"
+    - role: "Producer"
+      name: "Emmett Rogers"
+      person_id: "30968"
+    - role: "Producer"
+      name: "Stanley Gordon"
+      person_id: "pbp-stanleygordon"
+    - role: "Associate Producer"
+      name: "Marianne MacKay"
+      person_id: "73284"
   crew:
     - role: "production stage manager"
       name: "Richard Evans"
       person_id: "92697"
     - role: "stage manager"
+      name: "Wisner Washam"
+      person_id: "112058"
+    - role: "Production Stage Manager"
+      name: "Richard Evans"
+      person_id: "92697"
+    - role: "Stage Manager"
       name: "Wisner Washam"
       person_id: "112058"
   orchestra: []
@@ -200,12 +261,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -224,19 +282,20 @@ sources:
 
 # The Riot Act
 
-*Original play · opened 07 March 1963 at the Cort Theatre (Broadway), New York*
+*Original play · opened 07 March 1963 at the Cort Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1963-03-07 |
-| Previewed from | — |
+| Previewed from | 1963-03-06 |
+| Previews | 1 |
 | Closed | 1963-04-13 |
 | Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -266,12 +325,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice; Barbara; Rose | Barbara Davis | Understudy/Swing |
+| Christopher Delaney; George Delaney; William Delaney | Anthony Costello | Understudy/Swing |
+| Isabel Flynn; Katie Delaney | Abby Lewis | Understudy/Swing |
+| Rogelio De Los Rios | Peter Martinez | Understudy/Swing |
+| Sgt. Kane | Wisner Washam | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | George Becker |
 | composer | George Becker |
 | music arranger | George Becker |
 
@@ -279,12 +349,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jack Landau |
 | director | Jack Landau |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Scenic Design | William Ritman |
 | costume designer | Noel Taylor |
 | scenic designer | William Ritman |
 
@@ -292,6 +365,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Associate Producer | Marianne MacKay |
+| Company Manager | Robert Kamlot |
+| General Manager | Herman Bernstein |
+| Press Associate | Madi Ross |
+| Press Representative | Merle Debuskey, Seymour Krawitz |
+| Producer | Emmett Rogers, Stanley Gordon |
 | advertising | Fred Golden |
 | associate producer | Marianne MacKay |
 | company manager | Robert Kamlot |
@@ -305,6 +385,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Richard Evans |
+| Stage Manager | Wisner Washam |
 | production stage manager | Richard Evans |
 | stage manager | Wisner Washam |
 
@@ -316,6 +398,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Taylor | George Sullivan |
+| Music Arrangements | George Becker |
+| Produced in Association with | W Clement Stone |
+| The George Becker Quartet | Corinna Manetto, Dean Parker, James Tushar, Joyce De Young |
+| Writer | Will Greene |
 | assistant to mr. taylor | George Sullivan |
 | playwright | Will Greene |
 
@@ -337,8 +424,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -346,7 +431,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

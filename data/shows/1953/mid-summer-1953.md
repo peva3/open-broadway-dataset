@@ -114,10 +114,21 @@ people:
       start: null
       end: null
       note: null
+    - character: "François"
+      performer: "Barry Blake"
+      person_id: "8511"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Paul Crabtree"
+      person_id: "87529"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -126,13 +137,41 @@ people:
       role: "lighting designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "Frank J Hale"
       person_id: "35597"
-  crew: []
+    - role: "Producer"
+      name: "Paul Crabtree"
+      person_id: "87529"
+    - role: "Producer"
+      name: "Frank J Hale"
+      person_id: "35597"
+  crew:
+    - role: "Stage Manager"
+      name: "Eddie Rissien"
+      person_id: "pbp-eddierissien"
+    - role: "Assistant Stage Manager"
+      name: "Douglas Conway"
+      person_id: "pbp-douglasconway"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Donald McClelland"
+      person_id: "24323"
+      character: "Mr. Strobel"
 box_office:
   source: null
   first_week: null
@@ -169,7 +208,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -195,6 +233,7 @@ sources:
 | --- | --- |
 | Opened | 1953-01-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-04-25 |
 | Performances | 109 |
 | Intermissions | 0 |
@@ -214,6 +253,7 @@ No pre-Broadway engagement recorded.
 | Carlo | Jenny Hecht |
 | Dr. Emsley | Edgar Stehli |
 | Edouard | Billy Jeffries |
+| François | Barry Blake |
 | Julia | Vicki Cummings |
 | Lily | Geraldine Page |
 | Mr. Lenoir | Paul Andor |
@@ -229,18 +269,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mr. Strobel | Donald McClelland | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Paul Crabtree |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Howard Bay |
 
@@ -248,12 +299,17 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Saul Richman |
+| Producer | Frank J Hale, Paul Crabtree |
 | press representative | Saul Richman |
 | producer | Frank J Hale |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Douglas Conway |
+| Stage Manager | Eddie Rissien |
 
 ## Orchestra
 
@@ -263,6 +319,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Vina Delmar |
 | assistant to mr. bay | Ralph Holmes |
 | playwright | Vina Delmar |
 | theatre owner / operator | Irving Maidman |
@@ -288,7 +345,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

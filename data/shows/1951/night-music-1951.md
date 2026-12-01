@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Playhouse"
       city: "New York"
       start: "1951-04-08"
       end: "1951-04-14"
@@ -178,6 +178,18 @@ people:
       role: "director"
       name: "Peter Kass"
       person_id: "89262"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Kass"
+      person_id: "89262"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Breen"
+      person_id: "93794"
+    - department: "direction"
+      role: "Director"
+      name: "Cheryl Crawford"
+      person_id: "17495"
     - department: "design"
       role: "scenic designer"
       name: "Richard Burns"
@@ -186,11 +198,29 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard Burns"
+      person_id: "92565"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Burns"
+      person_id: "92565"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
   producers:
     - role: "producer"
       name: "Equity Library Theatre"
       person_id: "31088"
-  crew: []
+    - role: "Producer"
+      name: "Equity Library Theatre"
+      person_id: "31088"
+  crew:
+    - role: "Stagehand"
+      name: "Paul Lambert"
+      person_id: "87768"
   orchestra: []
   replacements: []
 box_office:
@@ -228,7 +258,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -251,7 +280,7 @@ sources:
 
 # Night Music
 
-*Revival play · opened 08 April 1951 at the ANTA Washington Square Theatre, New York*
+*Revival play · opened 08 April 1951 at the ANTA Playhouse, New York*
 
 ## Summary
 
@@ -266,11 +295,12 @@ At the time of the production of Night Music, Group members were yearning for a 
 | --- | --- |
 | Opened | 1951-04-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-04-14 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Playhouse, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -308,6 +338,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -316,12 +350,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cheryl Crawford, Peter Kass, Robert Breen |
 | director | Peter Kass |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Lighting Design | Richard Burns |
+| Scenic Design | Richard Burns |
 | costume designer | Ruth Morley |
 | scenic designer | Richard Burns |
 
@@ -329,11 +367,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Equity Library Theatre |
 | producer | Equity Library Theatre |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stagehand | Paul Lambert |
 
 ## Orchestra
 
@@ -343,6 +384,29 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A Girl | Mildred Slavin |
+| A. L. Rosenberger | Rod Steiger |
+| Al | Michael Lewin |
+| Arnold | Walter Landa |
+| Beggar | Michael V Gazzo |
+| Blind Man | Joe Balfior |
+| Dot | Nance Robbins |
+| Fay Tucker | Bette Grayson |
+| Gus-the-Hurrying Salesman | Clarke Gordon |
+| Lieutenant | Mark Alan |
+| Lily | Joyce Barnett |
+| Little Man | Martin Greene |
+| Marty | Stefan Gierasch |
+| Mr. George | Sidney Shertzel |
+| Mr. Nichols | Joe Balfior |
+| Mr. Tucker | Hal Currier |
+| Murph | Paul Lambert |
+| Roy | Herbert Gottlieb |
+| Sailor | Joe Sargent |
+| Sleeping Man | Michael V Gazzo |
+| Steve Takis | Leonard Barry |
+| Teddy | Vincent Beck |
+| Writer | Clifford Odets |
 | playwright | Clifford Odets |
 
 ## Box Office
@@ -366,7 +430,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

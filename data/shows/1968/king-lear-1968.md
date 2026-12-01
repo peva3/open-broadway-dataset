@@ -13,13 +13,13 @@ dates:
   opening: "1968-11-07"
   closing: "1969-02-12"
 counts:
-  previews: null
+  previews: 4
   performances: 72
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1968-11-07"
       end: "1969-02-12"
@@ -310,12 +310,129 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble; Messenger to Cordelia"
+      performer: "Mervyn Haines"
+      person_id: "78317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King of France; Soldier"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Herald"
+      performer: "Paul Rudd"
+      person_id: "87956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain; Ensemble"
+      performer: "Joseph Schroer"
+      person_id: "60003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Messenger to Albany"
+      performer: "Jean Pierre Stewart"
+      person_id: "53846"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "King Lear of Britain"
+      performer: "Charles Cioffi"
+      person_id: "16086"
+      covers: null
+      start: null
+      end: null
+    - character: "Fool"
+      performer: "James Cook"
+      person_id: "51354"
+      covers: null
+      start: null
+      end: null
+    - character: "Curan; Ensemble"
+      performer: "Jerome Dempsey"
+      person_id: "54795"
+      covers: null
+      start: null
+      end: null
+    - character: "Edmund"
+      performer: "John Devlin"
+      person_id: "57267"
+      covers: null
+      start: null
+      end: null
+    - character: "Doctor; Duke of Burgundy"
+      performer: "Michael Egan"
+      person_id: "78628"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Mervyn Haines"
+      person_id: "78317"
+      covers: null
+      start: null
+      end: null
+    - character: "Goneril; Regan"
+      performer: "Joan Jeffri"
+      person_id: "55938"
+      covers: null
+      start: null
+      end: null
+    - character: "Cordelia"
+      performer: "Judith Mihalyi"
+      person_id: "60720"
+      covers: null
+      start: null
+      end: null
+    - character: "Earl of Gloucester; Ensemble"
+      performer: "William Myers"
+      person_id: "111219"
+      covers: null
+      start: null
+      end: null
+    - character: "Edgar"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      covers: null
+      start: null
+      end: null
+    - character: "Duke of Cornwall; Oswald"
+      performer: "Joseph Schroer"
+      person_id: "60003"
+      covers: null
+      start: null
+      end: null
+    - character: "King of France"
+      performer: "Jean Pierre Stewart"
+      person_id: "53846"
+      covers: null
+      start: null
+      end: null
+    - character: "Earl of Kent"
+      performer: "Ronald Weyand"
+      person_id: "95822"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "John Morris"
+      person_id: "58197"
+    - department: "music"
+      role: "Incidental Music"
       name: "John Morris"
       person_id: "58197"
     - department: "direction"
@@ -326,6 +443,14 @@ people:
       role: "director"
       name: "Gerald Freedman"
       person_id: "39870"
+    - department: "direction"
+      role: "Director"
+      name: "Gerald Freedman"
+      person_id: "39870"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Amy Saltz"
+      person_id: "4430"
     - department: "design"
       role: "make-up consultant"
       name: "Frederick Nihda"
@@ -346,10 +471,29 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lee Rand Jenkins"
+      person_id: "65709"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "stage manager"
       name: "Barbara Mae Phillips"
@@ -360,6 +504,15 @@ people:
     - role: "production stage manager"
       name: "Tim Ward"
       person_id: "105009"
+    - role: "Production Stage Manager"
+      name: "Tim Ward"
+      person_id: "105009"
+    - role: "Stage Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
+    - role: "Assistant Stage Manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
   orchestra: []
   replacements: []
 box_office:
@@ -391,11 +544,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -418,7 +569,7 @@ sources:
 
 # King Lear
 
-*Revival play · opened 07 November 1968 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 07 November 1968 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -432,11 +583,12 @@ In 1681, after the English Restoration, Nahum Tate produced a revised version wi
 | --- | --- |
 | Opened | 1968-11-07 |
 | Previewed from | — |
+| Previews | 4 |
 | Closed | 1969-02-12 |
 | Performances | 72 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -447,6 +599,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Captain; Ensemble | Joseph Schroer |
 | Cordelia | Barbette Tweed |
 | Cornwall's Servant | Brendan Fay |
 | Curan | Jerome Dempsey |
@@ -477,6 +630,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robert Molock |
 | Ensemble | Ruth Attaway |
 | Ensemble | Samual Blue Jr. |
+| Ensemble; Herald | Paul Rudd |
+| Ensemble; Messenger to Albany | Jean Pierre Stewart |
+| Ensemble; Messenger to Cordelia | Mervyn Haines |
 | Fool | René Auberjonois |
 | Gentleman | Ronald Weyand |
 | Goneril | Joan Jeffri |
@@ -484,6 +640,7 @@ No pre-Broadway engagement recorded.
 | Herald | Paul Rudd |
 | King Lear of Britain | Lee J Cobb |
 | King of France | Robert Phalen |
+| King of France; Soldier | Robert Phalen |
 | Old Man | Don McHenry |
 | Oswald | Tom Sawyer |
 | Regan | Patricia Elliott |
@@ -492,18 +649,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cordelia | Judith Mihalyi | Understudy/Swing |
+| Curan; Ensemble | Jerome Dempsey | Understudy/Swing |
+| Doctor; Duke of Burgundy | Michael Egan | Understudy/Swing |
+| Duke of Cornwall; Oswald | Joseph Schroer | Understudy/Swing |
+| Earl of Gloucester; Ensemble | William Myers | Understudy/Swing |
+| Earl of Kent | Ronald Weyand | Understudy/Swing |
+| Edgar | Robert Phalen | Understudy/Swing |
+| Edmund | John Devlin | Understudy/Swing |
+| Ensemble | Mervyn Haines | Understudy/Swing |
+| Fool | James Cook | Understudy/Swing |
+| Goneril; Regan | Joan Jeffri | Understudy/Swing |
+| King Lear of Britain | Charles Cioffi | Understudy/Swing |
+| King of France | Jean Pierre Stewart | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | John Morris |
 | composer (incidental music) | John Morris |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Amy Saltz |
+| Director | Gerald Freedman |
 | assistant director | Amy Saltz |
 | director | Gerald Freedman |
 
@@ -511,6 +689,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Lee Rand Jenkins |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | John Gleason |
+| Scenic Design | Ming Cho Lee |
 | assistant scenic designer | Lee Rand Jenkins |
 | costume designer | Theoni V Aldredge |
 | lighting designer | John Gleason |
@@ -521,6 +703,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Susan Bloch |
+| Producer | Lincoln Center Theater |
 | press representative | Susan Bloch |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -528,6 +712,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Patrick Horrigan |
+| Production Stage Manager | Tim Ward |
+| Stage Manager | Barbara Mae Phillips |
 | assistant stage manager | Patrick Horrigan |
 | production stage manager | Tim Ward |
 | stage manager | Barbara Mae Phillips |
@@ -540,6 +727,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | assistant to mr. gleason | Spencer Mosse |
 | assistant to mr. lee | Marjorie Kellogg |
 | assistant to ms. aldredge | Donald Foote |
@@ -569,14 +757,13 @@ Regan declares she will marry Edmund, not knowing she has been poisoned by Goner
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

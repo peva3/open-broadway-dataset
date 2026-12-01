@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-10-07"
   opening: "1993-10-24"
   closing: "1993-10-31"
 counts:
-  previews: null
+  previews: 20
   performances: 9
   intermissions: 0
 runtime_minutes: null
@@ -100,12 +100,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Frank; Terry"
+      performer: "Robert Emmet"
+      person_id: "pbp-robertemmet"
+      covers: null
+      start: null
+      end: null
+    - character: "George"
+      performer: "Charlie Giordano"
+      person_id: "17212"
+      covers: null
+      start: null
+      end: null
+    - character: "Trish"
+      performer: "Maggie Marshall"
+      person_id: "71639"
+      covers: null
+      start: null
+      end: null
+    - character: "Angela; Berna"
+      performer: "Ellen Tobie"
+      person_id: "30017"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Patrick Mason"
+      person_id: "87224"
+    - department: "direction"
+      role: "Director"
       name: "Patrick Mason"
       person_id: "87224"
     - department: "design"
@@ -128,6 +156,30 @@ people:
       role: "lighting designer"
       name: "Mick Hughes"
       person_id: "79470"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joe Vanek"
+      person_id: "56530"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joe Vanek"
+      person_id: "56530"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mick Hughes"
+      person_id: "79470"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dave Nolan"
+      person_id: "21432"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Mike Baldassari"
+      person_id: "79566"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -138,6 +190,15 @@ people:
     - role: "producer"
       name: "Noel Pearson"
       person_id: "85104"
+    - role: "Producer"
+      name: "Noel Pearson"
+      person_id: "85104"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Original Producer"
+      name: "The Abbey Theatre of Dublin"
+      person_id: "pbp-theabbeytheatreofdublin"
   crew:
     - role: "stage manager"
       name: "Judith Binus"
@@ -145,6 +206,12 @@ people:
     - role: "production stage manager"
       name: "Sally Jacobs"
       person_id: "97939"
+    - role: "Production Stage Manager"
+      name: "Sally Jacobs"
+      person_id: "97939"
+    - role: "Stage Manager"
+      name: "Judith Binus"
+      person_id: "60673"
   orchestra: []
   replacements: []
 box_office:
@@ -196,11 +263,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -228,7 +292,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1993-10-24 |
-| Previewed from | — |
+| Previewed from | 1993-10-07 |
+| Previews | 20 |
 | Closed | 1993-10-31 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -259,7 +324,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angela; Berna | Ellen Tobie | Understudy/Swing |
+| Frank; Terry | Robert Emmet | Understudy/Swing |
+| George | Charlie Giordano | Understudy/Swing |
+| Trish | Maggie Marshall | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -269,12 +343,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Patrick Mason |
 | director | Patrick Mason |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Mike Baldassari |
+| Costume Design | Joe Vanek |
+| Lighting Design | Mick Hughes |
+| Scenic Design | Joe Vanek |
+| Sound Design | Dave Nolan, T Richard Fitzgerald |
 | associate lighting designer | Michael Baldassari |
 | lighting designer | Mick Hughes |
 | logo designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -285,6 +365,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting Consultant | Hughes / Moss Casting |
+| Company Manager | Tom Santopietro |
+| General Manager | Joseph Harris |
+| General Press Representative | Sam Rudy, Shirley Herz |
+| Original Producer | The Abbey Theatre of Dublin |
+| Producer | Noel Pearson, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Thomas P Santopietro |
@@ -297,6 +384,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Sally Jacobs |
+| Stage Manager | Judith Binus |
 | production stage manager | Sally Jacobs |
 | stage manager | Judith Binus |
 
@@ -308,6 +397,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| In Association with | Joseph Harris |
+| Production Supervisor | Jeremiah J Harris |
+| Technical Supervisor | Harris Production Services |
+| Writer | Brian Friel |
 | playwright | Brian Friel |
 | production supervisor | Jeremiah J Harris |
 | technical supervisor | Harris Production Services |
@@ -344,15 +437,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

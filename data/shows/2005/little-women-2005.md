@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-12-07"
   opening: "2005-01-23"
   closing: "2005-05-22"
 counts:
@@ -135,7 +135,93 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Marmee; The Hag"
+      performer: "Maureen McGovern"
+      person_id: "77072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt March; Mrs. Kirk"
+      performer: "Janet Carroll"
+      person_id: "52843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laurie; Rodrigo"
+      performer: "Danny Gurwin"
+      person_id: "21173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amy; The Troll"
+      performer: "Amy McAlexander"
+      person_id: "4403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beth; Rodrigo Too"
+      performer: "Megan McGinnis"
+      person_id: "77965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meg; Clarissa"
+      performer: "Jenny Powers"
+      person_id: "54669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Laurence; The Knight"
+      performer: "Robert Stattel"
+      person_id: "94840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Brooke; Braxton"
+      performer: "Jim Weitzer"
+      person_id: "55590"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jo; Meg; Clarissa; Beth; Rodrigo Too"
+      performer: "Julie Foldesi"
+      person_id: "61171"
+      covers: null
+      start: null
+      end: null
+    - character: "Marmee; The Hag; Aunt March; Mrs. Kirk"
+      performer: "Anne Kanengeiser"
+      person_id: "5844"
+      covers: null
+      start: null
+      end: null
+    - character: "Amy; Beth; Clarissa; Meg; Rodrigo Too; The Troll"
+      performer: "Larissa Shukis"
+      person_id: "64623"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Brooke; Braxton; Laurie; Rodrigo"
+      performer: "Chris Gunn"
+      person_id: "17712"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Brooke; Braxton; Professor Bhaer; Mr. Laurence; The Knight"
+      performer: "Andrew Varela"
+      person_id: "4814"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -159,6 +245,26 @@ people:
       role: "lyricist"
       name: "Mindi Dickstein"
       person_id: "80224"
+    - department: "music"
+      role: "Music Director"
+      name: "Andrew Wilder"
+      person_id: "4822"
+    - department: "music"
+      role: "Conductor"
+      name: "Andrew Wilder"
+      person_id: "4822"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Rob Meffe"
+      person_id: "pbp-robmeffe"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Kim Scharnberg"
+      person_id: "63818"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Lance Horne"
+      person_id: "64558"
     - department: "direction"
       role: "associate director"
       name: "Darcy Evans"
@@ -171,6 +277,22 @@ people:
       role: "director"
       name: "Susan H Schulman"
       person_id: "102102"
+    - department: "direction"
+      role: "Director"
+      name: "Susan H Schulman"
+      person_id: "102102"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Lichtefeld"
+      person_id: "78900"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Darcy Evans"
+      person_id: "21254"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Joe Bowerman"
+      person_id: "56246"
     - department: "design"
       role: "assistant lighting designer"
       name: "Aaron Spivey"
@@ -215,6 +337,58 @@ people:
       role: "associate lighting design/programmer"
       name: "Timothy F Rogers"
       person_id: "105052"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair Design"
+      name: "Lazaro Arencibia"
+      person_id: "65430"
+    - department: "design"
+      role: "Wig Design"
+      name: "Lazaro Arencibia"
+      person_id: "65430"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Timothy F Rogers"
+      person_id: "105052"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "T. Michael Hall"
+      person_id: "pbp-tmichaelhall"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Chris Akins"
+      person_id: "17668"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
   producers:
     - role: "producer (in association with)"
       name: "Danita Thomas"
@@ -225,11 +399,59 @@ people:
     - role: "producer (in association with)"
       name: "Thomas Keegan"
       person_id: "104581"
+    - role: "Producer"
+      name: "Randall L Wreghitt"
+      person_id: "91297"
+    - role: "Producer"
+      name: "Dani Davis"
+      person_id: "pbp-danidavis"
+    - role: "Producer"
+      name: "Ken Gentry"
+      person_id: "pbp-kengentry"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "Worldwide Entertainment"
+      person_id: "pbp-worldwideentertainment"
+    - role: "Producer"
+      name: "Jack Utsick Presents"
+      person_id: "50715"
+    - role: "Producer"
+      name: "Ruben Brache"
+      person_id: "pbp-rubenbrache"
+    - role: "Producer"
+      name: "Lisa Vioni"
+      person_id: "68063"
+    - role: "Producer"
+      name: "Jana Robbins"
+      person_id: "52445"
+    - role: "Producer"
+      name: "Addiss/Duke Associates"
+      person_id: "pbp-addissdukeassociates"
+    - role: "Co-Producer"
+      name: "John &amp; Danita Thomas"
+      person_id: "pbp-johnampdanitathomas"
+    - role: "Co-Producer"
+      name: "Thomas Keegan"
+      person_id: "104581"
+    - role: "Co-Producer"
+      name: "Scott Freiman"
+      person_id: "pbp-scottfreiman"
+    - role: "Co-Producer"
+      name: "Theatre Previews at Duke"
+      person_id: "pbp-theatrepreviewsatduke"
   crew:
     - role: "assistant stage manager"
       name: "Joe Bowerman"
       person_id: "56246"
     - role: "stage manager"
+      name: "Scott Taylor Rollison"
+      person_id: "99072"
+    - role: "Assistant Stage Manager"
+      name: "Joe Bowerman"
+      person_id: "56246"
+    - role: "Stage Manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
   orchestra:
@@ -273,7 +495,59 @@ people:
       performer: "Tony Kadleck"
       person_id: "105910"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "Rob Meffe"
+      person_id: "pbp-robmeffe"
+      chair: null
+    - instrument: "Bass"
+      performer: "Richard Sarpola"
+      person_id: "93119"
+      chair: null
+    - instrument: "Cello"
+      performer: "Ted Mook"
+      person_id: "103252"
+      chair: null
+    - instrument: "Horn"
+      performer: "Russell Rizner"
+      person_id: "96994"
+      chair: null
+    - instrument: "Percussion"
+      performer: "James Saporito"
+      person_id: "52129"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Lawrence Feldman"
+      person_id: "65291"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Lynne Cohen"
+      person_id: "70493"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mark Lusk"
+      person_id: "74715"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Tony Kadleck"
+      person_id: "105910"
+      chair: null
+    - instrument: "Viola"
+      performer: "Liuh Wen Ting"
+      person_id: "68115"
+      chair: null
+    - instrument: "Violin"
+      performer: "Eric DeGioia"
+      person_id: "31140"
+      chair: null
+    - instrument: "Violin"
+      performer: "Karl Kawahara"
+      person_id: "61900"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jim Stanek"
+      person_id: "55562"
+      character: "Braxton; Laurie; Mr. Brooke; Rodrigo"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2004-12-12"
@@ -437,11 +711,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -479,7 +751,8 @@ Based on Louisa May Alcott's 1868–69 semi-autobiographical two-volume novel, i
 | Field | Value |
 | --- | --- |
 | Opened | 2005-01-23 |
-| Previewed from | — |
+| Previewed from | 2004-12-07 |
+| Previews | unknown |
 | Closed | 2005-05-22 |
 | Performances | 137 |
 | Intermissions | 1 |
@@ -496,15 +769,23 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Amy | Amy McAlexander |
+| Amy; The Troll | Amy McAlexander |
+| Aunt March; Mrs. Kirk | Janet Carroll |
+| Beth; Rodrigo Too | Megan McGinnis |
 | Braxton | Chris Gunn |
 | Braxton | Jim Weitzer |
 | Clarissa | Jenny Powers |
 | Clarissa | Julie Foldesi |
 | Jo | Sutton Foster |
 | Laurie | Danny Gurwin |
+| Laurie; Rodrigo | Danny Gurwin |
 | Marmee | Maureen McGovern |
+| Marmee; The Hag | Maureen McGovern |
 | Meg | Larissa Shukis |
+| Meg; Clarissa | Jenny Powers |
+| Mr. Brooke; Braxton | Jim Weitzer |
 | Mr. Laurence | Robert Stattel |
+| Mr. Laurence; The Knight | Robert Stattel |
 | Mrs. Kirk | Janet Carroll |
 | Professor Bhaer | John Hickok |
 | Rodrigo Too | Megan McGinnis |
@@ -515,12 +796,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amy; Beth; Clarissa; Meg; Rodrigo Too; The Troll | Larissa Shukis | Understudy/Swing |
+| Jo; Meg; Clarissa; Beth; Rodrigo Too | Julie Foldesi | Understudy/Swing |
+| Marmee; The Hag; Aunt March; Mrs. Kirk | Anne Kanengeiser | Understudy/Swing |
+| Mr. Brooke; Braxton; Laurie; Rodrigo | Chris Gunn | Understudy/Swing |
+| Mr. Brooke; Braxton; Professor Bhaer; Mr. Laurence; The Knight | Andrew Varela | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Braxton; Laurie; Mr. Brooke; Rodrigo | Jim Stanek | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Rob Meffe |
+| Conductor | Andrew Wilder |
+| Music Director | Andrew Wilder |
+| Orchestrations | Kim Scharnberg |
+| Vocal Arrangements | Lance Horne |
 | composer | Jason Howland |
 | lyricist | Mindi Dickstein |
 | music arranger (additional arrangements) | Andrew Wilder |
@@ -531,6 +829,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Joe Bowerman |
+| Associate Director | Darcy Evans |
+| Choreographer | Michael Lichtefeld |
+| Director | Susan H Schulman |
 | associate director | Darcy Evans |
 | choreographer | Michael Lichtefeld |
 | director | Susan H Schulman |
@@ -539,6 +841,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | David Newell, Michael Zecker, T. Michael Hall |
+| Assistant Lighting Design | Aaron Spivey, Chris Akins |
+| Assistant Sound Design | Tony Smolenski IV |
+| Associate Lighting Design | Paul Miller, Timothy F Rogers |
+| Costume Design | Catherine Zuber |
+| Hair Design | Lazaro Arencibia |
+| Lighting Design | Kenneth Posner |
+| Sound Design | Peter Hylenski |
+| Wig Design | Lazaro Arencibia |
 | assistant costume designer | Michael Zecker |
 | assistant lighting designer | Aaron Spivey |
 | assistant scenic designer | Court Watson |
@@ -555,6 +866,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Assistant Company Manager | Janice Anderson |
+| Casting | Barry Moss, Bob Kale |
+| Co-Producer | John &amp; Danita Thomas, Scott Freiman, Theatre Previews at Duke, Thomas Keegan |
+| Company Manager | Amy Merlino |
+| General Manager | RichardsCliman Inc |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Glenna Freedman, Jeremy Shaffer, Pete Sanders, The Pete Sanders Group |
+| Producer | Addiss/Duke Associates, Chase Mishkin, Dani Davis, Jack Utsick Presents, Jana Robbins, Ken Gentry, Lisa Vioni, Randall L Wreghitt, Ruben Brache, Worldwide Entertainment |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Janice Anderson |
 | casting | Barry Moss |
@@ -570,6 +890,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joe Bowerman |
+| Stage Manager | Scott Taylor Rollison |
 | assistant stage manager | Joe Bowerman |
 | stage manager | Scott Taylor Rollison |
 
@@ -577,6 +899,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Richard Sarpola |
+| Cello | Ted Mook |
+| Horn | Russell Rizner |
+| Percussion | James Saporito |
+| Piano | Rob Meffe |
+| Reeds | Lawrence Feldman, Lynne Cohen |
+| Trombone | Mark Lusk |
+| Trumpet | Tony Kadleck |
+| Viola | Liuh Wen Ting |
+| Violin | Eric DeGioia, Karl Kawahara |
 | bass | Richard Sarpola |
 | cello | Ted Mook |
 | horn | Russell Rizner |
@@ -592,6 +924,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | Andrew Wilder |
+| Assistant Set Design | Amy Gilbert, Amy Smith, Court Watson, Michael Auszura, Shoko Kambara, Todd Potter |
+| Based on the Novel <i>Little Women</i> by | Louisa May Alcott |
+| Based on the play originally commissioned and produced by | Theatreworks/USA |
+| Book | Allan Knee |
+| Dance Captain | Joe Bowerman |
+| Dialect Coach | Deborah Hecht |
+| Lyrics | Mindi Dickstein |
+| Music | Jason Howland |
+| Music Copying | Anixter Rice Music Services |
+| Musical Coordinator | John Miller |
+| Original Conceiver | Alison Hubbard, Allan Knee, Kim Oler |
+| Photographer | Joan Marcus |
+| Production Supervisor | Beverley Randolph |
+| Set Design | Derek McLane |
+| Technical Supervisor | Larry Morley, William J. Craven |
 | bookwriter | Allan Knee |
 | dialect coach | Deborah Hecht |
 | logo artwork | Frank Verlizzo |
@@ -645,12 +993,9 @@ Marmee receives a letter informing her that her husband has contracted pneumonia
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

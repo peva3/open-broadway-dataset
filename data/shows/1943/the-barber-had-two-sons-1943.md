@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Captain Ulmer"
+      performer: "James Bass"
+      person_id: "pbp-jamesbass"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,12 +171,23 @@ people:
       role: "director"
       name: "Melville Burke"
       person_id: "78147"
+    - department: "direction"
+      role: "Director"
+      name: "Melville Burke"
+      person_id: "78147"
     - department: "design"
       role: "scenic designer"
       name: "Phil Raiguel"
       person_id: "89612"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Phil Raiguel"
+      person_id: "89612"
   producers:
     - role: "producer"
+      name: "Jess Smith"
+      person_id: "55089"
+    - role: "Producer"
       name: "Jess Smith"
       person_id: "55089"
   crew: []
@@ -237,6 +255,7 @@ sources:
 | --- | --- |
 | Opened | 1943-02-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-02-20 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -256,6 +275,7 @@ No pre-Broadway engagement recorded.
 | 1st German Soldier | Hanns Kolmar |
 | 2nd German Soldier | Joseph Wiseman |
 | Captain Ulmer | "i" James Bass |
+| Captain Ulmer | James Bass |
 | Carl Nagel | Fairfax Burgher |
 | Christian Mathieson | Richard Powers |
 | Colonel Schmidt | Eddy Fields |
@@ -277,6 +297,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -285,18 +309,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Melville Burke |
 | director | Melville Burke |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Phil Raiguel |
 | scenic designer | Phil Raiguel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jess Smith |
 | producer | Jess Smith |
 
 ## Stage Crew
@@ -311,6 +338,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Thomas Duggan, Thomas Hogan |
 | playwright | Thomas Hogan |
 
 ## Box Office

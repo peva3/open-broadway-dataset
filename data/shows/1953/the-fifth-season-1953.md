@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1953-01-23"
       end: "1954-10-23"
@@ -149,7 +149,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ruby D. Prince"
+      performer: "John"
+      person_id: "pbp-john"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Johnny Goodwin; Miles Lewis"
+      performer: "John Boruff"
+      person_id: "56933"
+      covers: null
+      start: null
+      end: null
+    - character: "Marty Goodwin; Ruby D. Prince"
+      performer: "John Cassavetes"
+      person_id: "57099"
+      covers: null
+      start: null
+      end: null
+    - character: "Ferelli; Max Pincus"
+      performer: "David Kurlan"
+      person_id: "21940"
+      covers: null
+      start: null
+      end: null
+    - character: "Frances Goodwin; Miriam Oppenheim"
+      performer: "Gedda Petry"
+      person_id: "37866"
+      covers: null
+      start: null
+      end: null
+    - character: "Lorraine McKay; Shelly"
+      performer: "Midge Ware"
+      person_id: "79518"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -157,15 +194,29 @@ people:
       role: "director"
       name: "Gregory Ratoff"
       person_id: "42002"
+    - department: "direction"
+      role: "Director"
+      name: "Gregory Ratoff"
+      person_id: "42002"
     - department: "design"
       role: "scenic designer"
       name: "Sam Leve"
       person_id: "98138"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
   producers:
     - role: "producer"
       name: "George Kondolf"
       person_id: "38976"
     - role: "associate producer"
+      name: "Sherman S Krellberg"
+      person_id: "99798"
+    - role: "Producer"
+      name: "George Kondolf"
+      person_id: "38976"
+    - role: "Associate Producer"
       name: "Sherman S Krellberg"
       person_id: "99798"
   crew:
@@ -175,8 +226,46 @@ people:
     - role: "stage manager"
       name: "Nicholas Saunders"
       person_id: "84612"
+    - role: "Stage Manager"
+      name: "Nicholas Saunders"
+      person_id: "84612"
+    - role: "Assistant Stage Manager"
+      name: "John Cassavetes"
+      person_id: "57099"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Midge Ware"
+      person_id: "79518"
+      character: "Dolores"
+    - role: "Replacement Performer"
+      name: "Bill Penn"
+      person_id: "11238"
+      character: "Marty Goodwin"
+    - role: "Replacement Performer"
+      name: "Helen Alexander"
+      person_id: "pbp-helenalexander"
+      character: "Shelly"
+    - role: "Replacement Performer"
+      name: "Dorothea Biddle"
+      person_id: "24795"
+      character: "The Blond Model"
+    - role: "Replacement Performer"
+      name: "Helen Anderson"
+      person_id: "44970"
+      character: "The Blond Model"
+    - role: "Replacement Performer"
+      name: "Bill Sargent"
+      person_id: "11266"
+      character: "The Brunette Model"
+    - role: "Replacement Performer"
+      name: "Cynthia Douglas"
+      person_id: "pbp-cynthiadouglas"
+      character: "The Brunette Model"
+    - role: "Replacement Performer"
+      name: "Teddy Tavenner"
+      person_id: "103358"
+      character: "The Redhead Model"
 box_office:
   source: null
   first_week: null
@@ -206,12 +295,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -230,7 +317,7 @@ sources:
 
 # The Fifth Season
 
-*Original play · opened 23 January 1953 at the Cort Theatre (Broadway), New York*
+*Original play · opened 23 January 1953 at the Cort Theatre, New York*
 
 ## Run
 
@@ -238,11 +325,12 @@ sources:
 | --- | --- |
 | Opened | 1953-01-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-10-23 |
 | Performances | 654 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -267,6 +355,7 @@ No pre-Broadway engagement recorded.
 | Miriam Oppenheim | Lois Wheeler |
 | Ruby D. Prince | John Cassavetes |
 | Ruby D. Prince | John Kullers |
+| Ruby D. Prince | John |
 | Shelly | Nita Talbot |
 | The Brunette Model | Carolyn Block |
 | The Redhead Model | Midge Ware |
@@ -275,7 +364,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ferelli; Max Pincus | David Kurlan | Understudy/Swing |
+| Frances Goodwin; Miriam Oppenheim | Gedda Petry | Understudy/Swing |
+| Johnny Goodwin; Miles Lewis | John Boruff | Understudy/Swing |
+| Lorraine McKay; Shelly | Midge Ware | Understudy/Swing |
+| Marty Goodwin; Ruby D. Prince | John Cassavetes | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dolores | Midge Ware | Replacement Performer |
+| Marty Goodwin | Bill Penn | Replacement Performer |
+| Shelly | Helen Alexander | Replacement Performer |
+| The Blond Model | Dorothea Biddle | Replacement Performer |
+| The Blond Model | Helen Anderson | Replacement Performer |
+| The Brunette Model | Bill Sargent | Replacement Performer |
+| The Brunette Model | Cynthia Douglas | Replacement Performer |
+| The Redhead Model | Teddy Tavenner | Replacement Performer |
 
 ## Music
 
@@ -285,18 +393,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gregory Ratoff |
 | director | Gregory Ratoff |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Samuel Leve |
 | scenic designer | Sam Leve |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Sherman S Krellberg |
+| Business Manager | Jesse Long |
+| Press Representative | Bernard Simon |
+| Producer | George Kondolf |
 | associate producer | Sherman S Krellberg |
 | business manager | Jesse Long |
 | press representative | Bernard Simon |
@@ -306,6 +420,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Cassavetes |
+| Stage Manager | Nicholas Saunders |
 | assistant stage manager | John Cassavetes |
 | stage manager | Nicholas Saunders |
 
@@ -317,6 +433,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Edythe Gilfond |
+| Production Assistant | Berrilla Kerr |
+| Production Coordinator | Arlyn Roberts |
+| Writer | Sylvia Regan |
 | costume supervisor | Edythe Gilfond |
 | playwright | Sylvia Regan |
 | production assistant | Berrilla Kerr |
@@ -343,7 +463,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -351,7 +470,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

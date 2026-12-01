@@ -205,6 +205,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Gardener"
+      performer: "Mr. Darcy"
+      person_id: "pbp-mrdarcy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Author"
+      performer: "Mr. Decart"
+      person_id: "pbp-mrdecart"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Delivery Man"
+      performer: "Mr. Gardet"
+      person_id: "pbp-mrgardet"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Sailor"
+      performer: "Mr. Georges"
+      person_id: "pbp-mrgeorges"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Girl"
+      performer: "Mme. Henriette"
+      person_id: "pbp-mmehenriette"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Sailor"
+      performer: "Mr. Henry"
+      person_id: "pbp-mrhenry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Cresson"
+      performer: "Mr. Jose"
+      person_id: "pbp-mrjose"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mailman"
+      performer: "Mr. Jules"
+      person_id: "pbp-mrjules"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maurice"
+      performer: "Mr. Laurenzo"
+      person_id: "pbp-mrlaurenzo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Compere"
+      performer: "Mr. Luguet"
+      person_id: "pbp-mrluguet"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Commander"
+      performer: "Mr. Pazzi-Preval"
+      person_id: "pbp-mrpazzipreval"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girls from teh Folies Bergere"
+      performer: "The Terry Girls"
+      person_id: "103932"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -221,6 +305,14 @@ people:
       role: "composer"
       name: "Raoul Moretti"
       person_id: "91408"
+    - department: "music"
+      role: "Musical Director"
+      name: "J Clemande"
+      person_id: "49329"
+    - department: "music"
+      role: "Composer"
+      name: "Raoul Moretti"
+      person_id: "91408"
     - department: "direction"
       role: "director"
       name: "Pazzi-Preval"
@@ -233,8 +325,19 @@ people:
       role: "costume designer"
       name: "Max Weldy"
       person_id: "77436"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Emile Bertin"
+      person_id: "30604"
+    - department: "design"
+      role: "Costume Design"
+      name: "Max Weldy"
+      person_id: "77436"
   producers:
     - role: "producer"
+      name: "J A Gauvin"
+      person_id: "49216"
+    - role: "Producer"
       name: "J A Gauvin"
       person_id: "49216"
   crew: []
@@ -302,6 +405,7 @@ sources:
 | --- | --- |
 | Opened | 1929-03-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-04-06 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -318,29 +422,41 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Girl | Henriette |
+| A Girl | Mme. Henriette |
 | First Sailor | Henry |
+| First Sailor | Mr. Henry |
+| Girls from teh Folies Bergere | The Terry Girls |
 | Girls from the Folies Bergere | The Terry Girls |
 | Hegesippe | Hans Servatius |
 | Jacques | George Foix |
 | Lilette | Ginia Barty |
 | Lola | Yvette Herbaux |
 | Lord Cresson | Jose |
+| Lord Cresson | Mr. Jose |
 | Lotte | Sonia Alny |
 | Lulu | Alice Penven |
 | Marcel | Gaston Garchery |
 | Maurice | Laurenzo |
+| Maurice | Mr. Laurenzo |
 | Mrs. Ducros | Jane De Poumayrac |
 | Patara | Andre Fadeuilhe |
 | Second Sailor | Georges |
+| Second Sailor | Mr. Georges |
 | Tapsy | Marion Gaillard |
 | The Author | Decart |
+| The Author | Mr. Decart |
 | The Commander | Pazzi-Preval |
+| The Commander | Mr. Pazzi-Preval |
 | The Compere | Luguet |
+| The Compere | Mr. Luguet |
 | The Delivery Man | Gardet |
+| The Delivery Man | Mr. Gardet |
 | The Director | Jose Daufy |
 | The Gardener | Darcy |
+| The Gardener | Mr. Darcy |
 | The Lobster Woman | Mado Thys |
 | The Mailman | Jules |
+| The Mailman | Mr. Jules |
 | The Opener | Luce Lucior |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -349,10 +465,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Raoul Moretti |
+| Musical Director | J Clemande |
 | composer | Raoul Moretti |
 | lyricist | Albert Willemetz |
 | musical director | J Clemande |
@@ -367,6 +489,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Max Weldy |
+| Scenic Design | Emile Bertin |
 | costume designer | Max Weldy |
 | scenic designer | Emile Bertin |
 
@@ -374,6 +498,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | J A Gauvin |
 | producer | J A Gauvin |
 
 ## Stage Crew
@@ -386,7 +511,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Albert Willemetz, Yves Mirandeis |
+| Lyrics | Albert Willemetz, Yves Mirandeis |
 
 ## Box Office
 

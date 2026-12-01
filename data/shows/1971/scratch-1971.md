@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-04-28"
   opening: "1971-05-06"
   closing: "1971-05-08"
 counts:
-  previews: null
+  previews: 8
   performances: 4
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1971-05-06"
       end: "1971-05-08"
@@ -170,7 +170,56 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Forbes"
+      performer: "Daniel Keyes"
+      person_id: "20968"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Porter Wright"
+      performer: "Robert Baines"
+      person_id: "93730"
+      covers: null
+      start: null
+      end: null
+    - character: "Farm Hand/Juror"
+      performer: "Peter Blaxill"
+      person_id: "89030"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Hathorne"
+      performer: "Walt Gorney"
+      person_id: "108894"
+      covers: null
+      start: null
+      end: null
+    - character: "Forbes"
+      performer: "Richard Hamilton"
+      person_id: "92792"
+      covers: null
+      start: null
+      end: null
+    - character: "Seth Peterson"
+      performer: "Daniel Keyes"
+      person_id: "20968"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Forbes"
+      performer: "Joanne Nail"
+      person_id: "56139"
+      covers: null
+      start: null
+      end: null
+    - character: "Jabez Stone"
+      performer: "Rex Robbins"
+      person_id: "92332"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -178,6 +227,10 @@ people:
       role: "director"
       name: "Peter H Hunt"
       person_id: "89197"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Hunt"
+      person_id: "89233"
     - department: "design"
       role: "hair designer"
       name: "Ernest Adler"
@@ -194,8 +247,31 @@ people:
       role: "costume designer"
       name: "Patricia Zipprodt"
       person_id: "87134"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Joe Cranzano"
+      person_id: "56281"
   producers:
     - role: "producer"
+      name: "Stuart Ostrow"
+      person_id: "101861"
+    - role: "Producer"
       name: "Stuart Ostrow"
       person_id: "101861"
   crew:
@@ -205,6 +281,12 @@ people:
     - role: "production stage manager"
       name: "Mark Healy"
       person_id: "74659"
+    - role: "Production Stage Manager"
+      name: "Mark Healy"
+      person_id: "74659"
+    - role: "Stage Manager"
+      name: "Lola Shumlin"
+      person_id: "68439"
   orchestra: []
   replacements: []
 box_office:
@@ -236,12 +318,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -260,19 +339,20 @@ sources:
 
 # Scratch
 
-*Original play · opened 06 May 1971 at the St. James Theatre (Broadway), New York*
+*Original play · opened 06 May 1971 at the St. James Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1971-05-06 |
-| Previewed from | — |
+| Previewed from | 1971-04-28 |
+| Previews | 8 |
 | Closed | 1971-05-08 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -296,6 +376,7 @@ No pre-Broadway engagement recorded.
 | Farm Hand/Juror | Richard Hamilton |
 | Farm Hand/Juror | Robert Baines |
 | Forbes | Daniel Keyes |
+| Forbes | Daniel Keyes |
 | Jabez Stone | Will Mackenzie |
 | Judge Hathorne | Thomas Barbour |
 | Mrs. Forbes | Mary Loane |
@@ -308,7 +389,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Farm Hand/Juror | Peter Blaxill | Understudy/Swing |
+| Forbes | Richard Hamilton | Understudy/Swing |
+| Jabez Stone | Rex Robbins | Understudy/Swing |
+| Judge Hathorne | Walt Gorney | Understudy/Swing |
+| Mrs. Forbes | Joanne Nail | Understudy/Swing |
+| Porter Wright | Robert Baines | Understudy/Swing |
+| Seth Peterson | Daniel Keyes | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -318,12 +411,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Hunt |
 | director | Peter H Hunt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Ernest Adler |
+| Lighting Design | Feder |
+| Make-Up Design | Joe Cranzano |
+| Scenic Design | John Conklin |
 | costume designer | Patricia Zipprodt |
 | hair designer | Ernest Adler |
 | make-up designer | Joe Cranzano |
@@ -333,6 +432,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Ira Bernstein, Joseph Harris |
+| Press Representative | Cheryl Sue Dolby, Edie Kean, Harvey B Sabinson, Lee Solters |
+| Producer | Stuart Ostrow |
 | general manager | Joseph Harris |
 | press representative | Lee Solters |
 | producer | Stuart Ostrow |
@@ -341,6 +443,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mark Healy |
+| Stage Manager | Lola Shumlin |
 | production stage manager | Mark Healy |
 | stage manager | Lola Shumlin |
 
@@ -352,6 +456,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Audio Design | Gary Harris |
+| Suggested by the short story "The Devil and Daniel Webster" | Stephen Vincent Benet |
+| Writer | Archibald MacLeish |
 | playwright | Archibald MacLeish |
 
 ## Box Office
@@ -372,8 +479,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -381,7 +486,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

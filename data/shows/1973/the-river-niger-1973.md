@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-03-23"
   opening: "1973-03-27"
   closing: "1973-11-24"
 counts:
-  previews: null
+  previews: 4
   performances: 162
   intermissions: 0
 runtime_minutes: null
@@ -149,7 +149,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dr. Dudley Stanton"
+      performer: "Graham Brown"
+      person_id: "pbp-grahambrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Taurean Blacque"
+      person_id: "103127"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Barbara Clarke"
+      person_id: "8177"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Arthur French"
+      person_id: "7004"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Luise Heath"
+      person_id: "pbp-luiseheath"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -157,8 +188,16 @@ people:
       role: "composer (incidental music)"
       name: "Dorothy Dinroe"
       person_id: "25022"
+    - department: "music"
+      role: "Incidental Music by"
+      name: "Dorothy Dinroe"
+      person_id: "25022"
     - department: "direction"
       role: "director"
+      name: "Douglas Turner Ward"
+      person_id: "25756"
+    - department: "direction"
+      role: "Director"
       name: "Douglas Turner Ward"
       person_id: "25756"
     - department: "design"
@@ -173,12 +212,27 @@ people:
       role: "lighting designer"
       name: "Shirley Prendergast"
       person_id: "99946"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Gary James Wheeler"
+      person_id: "37718"
+    - department: "design"
+      role: "Costume Design"
+      name: "Edna Watson"
+      person_id: "27578"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Shirley Prendergast"
+      person_id: "99946"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
   crew:
     - role: "production stage manager"
+      name: "Garland Lee Thompson"
+      person_id: "37613"
+    - role: "Production Stage Manager"
       name: "Garland Lee Thompson"
       person_id: "37613"
   orchestra: []
@@ -257,11 +311,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -299,7 +350,8 @@ Critically acclaimed, The River Niger won the Tony Award for Best Play in 1974, 
 | Field | Value |
 | --- | --- |
 | Opened | 1973-03-27 |
-| Previewed from | — |
+| Previewed from | 1973-03-23 |
+| Previews | 4 |
 | Closed | 1973-11-24 |
 | Performances | 162 |
 | Intermissions | 0 |
@@ -320,6 +372,7 @@ No pre-Broadway engagement recorded.
 | Bass Player | Jothan Callins |
 | Chips | Lennal Wainwright |
 | Dr. Dudley Stanton | "I" Graham Brown |
+| Dr. Dudley Stanton | Graham Brown |
 | Gail | Saundra McClain |
 | Grandma Wilhelmina Brown | Frances Foster |
 | Jeff Williams | Les Roberts |
@@ -337,24 +390,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Taurean Blacque | Understudy/Swing |
+| Understudy | Arthur French | Understudy/Swing |
+| Understudy | Barbara Clarke | Understudy/Swing |
+| Understudy | Luise Heath | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music by | Dorothy Dinroe |
 | composer (incidental music) | Dorothy Dinroe |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Douglas Turner Ward |
 | director | Douglas Turner Ward |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Edna Watson |
+| Lighting Design | Shirley Prendergast |
+| Scenic Design | Gary James Wheeler |
 | costume designer | Edna Watson |
 | lighting designer | Shirley Prendergast |
 | scenic designer | Gary James Wheeler |
@@ -363,6 +430,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Charles E. House, Chuck Artesona, Clarence Alsopp, Howard Atlee |
 | press representative | Howard Atlee |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -370,6 +438,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Garland Lee Thompson |
 | production stage manager | Garland Lee Thompson |
 
 ## Orchestra
@@ -380,6 +449,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervision | Edward Burbridge |
+| Johnny Williams | Douglas Turner Ward |
+| Scenery Supervision | Edward Burbridge |
+| Writer | Joseph A Walker |
 | costume supervisor | Edward Burbridge |
 | playwright | Joseph A Walker |
 
@@ -409,15 +482,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1940-01-10"
-  closing: null
+  closing: "1940-01-15"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "44th Street Theatre"
       city: "New York"
       start: "1940-01-10"
-      end: null
+      end: "1940-01-15"
       note: null
   pre_broadway:
     flagged: false
@@ -408,6 +408,181 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mink Eye; Nud"
+      performer: "J. De Witt Spencer"
+      person_id: "pbp-jdewittspencer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billie Bob Russell; Mate"
+      performer: "Alexander Gray"
+      person_id: "2628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carrie; Ensemble; Fancy Ladies' Octette"
+      performer: "Benveneta Washington"
+      person_id: "9518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bad Stacker Lee; Man Named Sam"
+      performer: "Joseph Attles"
+      person_id: "59395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fancy Ladies' Octette"
+      performer: "Alyce Carter"
+      person_id: "4125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Rucker"
+      performer: "George Dickson"
+      person_id: "38610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fancy Ladies' Octette"
+      performer: "Marie Fraser"
+      person_id: "73468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fancy Ladies' Octette"
+      performer: "Ruth Gibbs"
+      person_id: "97166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; First Caller; Pimps' Quartette"
+      performer: "Louis Gilbert"
+      person_id: "69093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Katherine Hall"
+      person_id: "62268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Floyd"
+      performer: "Lloyd Howlett"
+      person_id: "68238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julie Anne's Papa"
+      performer: "George Jones Jr."
+      person_id: "38943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fancy Ladies' Octette"
+      performer: "Mildred Lassiter"
+      person_id: "79802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deaf Man; Ensemble; John Henry's Papa"
+      performer: "James E Lightfoot"
+      person_id: "51448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Rucker's Wife"
+      performer: "Sadie McGill"
+      person_id: "97783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Pimps' Quartette"
+      performer: "Wyer Owens Handy"
+      person_id: "112146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bayard Rustin"
+      person_id: "pbp-bayardrustin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Roustabout"
+      performer: "CW Scott"
+      person_id: "13945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; John Henry's Mamma"
+      performer: "Maude Simmons"
+      person_id: "77020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pimps' Quartette; Reader"
+      performer: "Merritt Smith"
+      person_id: "78299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fancy Ladies' Octette"
+      performer: "Eva Vaughan"
+      person_id: "32680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fancy Ladies' Octette"
+      performer: "Mattie Washington"
+      person_id: "76828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fancy Ladies' Octette"
+      performer: "Alice White"
+      person_id: "3505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Pimps' Quartette; Second Caller"
+      performer: "William Woolfolk"
+      person_id: "111727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Rouster; Ensemble; Lead Heaver"
+      performer: "Ray Yeates"
+      person_id: "91655"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -420,14 +595,53 @@ people:
       role: "lyricist"
       name: "Roark Bradford"
       person_id: "93576"
+    - department: "music"
+      role: "Musical Director"
+      name: "Don Voorhees"
+      person_id: "24131"
+    - department: "music"
+      role: "Choral Director"
+      name: "Leonard De Paur"
+      person_id: "87"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Charles L Cooke"
+      person_id: "16590"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Leonard De Paur"
+      person_id: "87"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Friedman"
       person_id: "16313"
+    - department: "direction"
+      role: "Staging"
+      name: "Anthony Brown"
+      person_id: "6135"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles Friedman"
+      person_id: "16313"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Hambleton"
+      person_id: "57643"
   producers:
     - role: "producer (in association with)"
       name: "Fred Mitchell"
       person_id: "36558"
+    - role: "Producer"
+      name: "Sam Byrd"
+      person_id: "98048"
   crew: []
   orchestra: []
   replacements: []
@@ -463,7 +677,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -504,12 +717,13 @@ The show played at the 44th Street Theatre in New York City from January 10, 194
 | --- | --- |
 | Opened | 1940-01-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1940-01-15 |
 | Performances | 7 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | 44th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -520,8 +734,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Rouster | Ray Yeates |
+| A Rouster; Ensemble; Lead Heaver | Ray Yeates |
+| Bad Stacker Lee; Man Named Sam | Joseph Attles |
 | Billie Bob Russell | Alexander Gray |
+| Billie Bob Russell; Mate | Alexander Gray |
 | Blind Lemon | Josh White |
+| Carrie; Ensemble; Fancy Ladies' Octette | Benveneta Washington |
+| Deaf Man; Ensemble; John Henry's Papa | James E Lightfoot |
 | Ensemble | William Woolfolk |
 | Ensemble | Wyer Owens Handy |
 | Ensemble | Charles Welch |
@@ -540,6 +759,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jonathan Brice |
 | Ensemble | Anne Simmons |
 | Ensemble | Kate Hall |
+| Ensemble | Katherine Hall |
 | Ensemble | Leona Avery |
 | Ensemble | Lloyd Howlett |
 | Ensemble | Marie Fraser |
@@ -552,6 +772,22 @@ No pre-Broadway engagement recorded.
 | Ensemble | Benveneta Washington |
 | Ensemble | Samuel A Floyd |
 | Ensemble | Samuel Gary |
+| Ensemble | Bayard Rustin |
+| Ensemble; Fancy Ladies' Octette | Eva Vaughan |
+| Ensemble; Fancy Ladies' Octette | Alice White |
+| Ensemble; Fancy Ladies' Octette | Alyce Carter |
+| Ensemble; Fancy Ladies' Octette | Marie Fraser |
+| Ensemble; Fancy Ladies' Octette | Mattie Washington |
+| Ensemble; Fancy Ladies' Octette | Mildred Lassiter |
+| Ensemble; Fancy Ladies' Octette | Ruth Gibbs |
+| Ensemble; First Caller; Pimps' Quartette | Louis Gilbert |
+| Ensemble; Floyd | Lloyd Howlett |
+| Ensemble; John Henry's Mamma | Maude Simmons |
+| Ensemble; Pimps' Quartette | Wyer Owens Handy |
+| Ensemble; Pimps' Quartette; Second Caller | William Woolfolk |
+| Ensemble; Roustabout | CW Scott |
+| Ensemble; Rucker | George Dickson |
+| Ensemble; Rucker's Wife | Sadie McGill |
 | Fancy Ladies' Octette | Eva Vaughan |
 | Fancy Ladies' Octette | Alice White |
 | Fancy Ladies' Octette | Alyce Carter |
@@ -563,11 +799,14 @@ No pre-Broadway engagement recorded.
 | John Henry's Papa | James Lightfoot |
 | Julie Anne | Ruby Elzy |
 | Julie Anne's Mamma | Henrietta Lovelace |
+| Julie Anne's Papa | George Jones Jr. |
 | Man Named Sam | Joseph Attles |
 | Mink Eye | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Mink Eye; Nud | J. De Witt Spencer |
 | Old Aunt Dinah | Minto Cato |
 | Pimps' Quartette | Louis Gilbert |
 | Pimps' Quartette | Merritt Smith |
+| Pimps' Quartette; Reader | Merritt Smith |
 | Poor Selma | Myra Johnson |
 | Roustabout | CW Scott |
 | Ruby | Musa Williams |
@@ -580,10 +819,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Leonard De Paur |
+| Musical Director | Don Voorhees |
+| Musical Supervisor | Leonard De Paur |
+| Orchestrator | Charles L Cooke, Hans Spialek |
 | composer | Jacques Wolfe |
 | lyricist | Roark Bradford |
 
@@ -591,16 +838,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Anthony Brown, Charles Friedman |
 | director (staging) | Charles Friedman |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | John Hambleton |
+| Scenic Design | Albert R Johnson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Sam Byrd |
 | producer (in association with) | Fred Mitchell |
 
 ## Stage Crew
@@ -613,7 +865,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Roark Bradford |
+| Lyrics | Roark Bradford |
+| Music | Jacques Wolfe |
+| Produced in Association With | Fred Mitchell |
 
 ## Box Office
 
@@ -633,7 +890,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -289,6 +289,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Queenie North"
+      performer: "Winifred Barry"
+      person_id: "111936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "May Delight"
+      performer: "Maud Brooks"
+      person_id: "76851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Boyd"
+      performer: "Frank J. Marshall, Jr."
+      person_id: "pbp-frankjmarshalljr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Premiere Danseuse"
+      performer: "Juliana"
+      person_id: "pbp-juliana"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -305,6 +333,26 @@ people:
       role: "orchestrator"
       name: "Joe Weiss"
       person_id: "56541"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ernie Valle"
+      person_id: "31657"
+    - department: "music"
+      role: "Orchestration"
+      name: "Hilding Anderson"
+      person_id: "47050"
+    - department: "music"
+      role: "Orchestration"
+      name: "Maurice DePackh"
+      person_id: "77127"
+    - department: "music"
+      role: "Orchestration"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestration"
+      name: "Joe Weiss"
+      person_id: "56541"
     - department: "direction"
       role: "choreographer"
       name: "Bunny Weldon"
@@ -313,6 +361,18 @@ people:
       role: "director (staging)"
       name: "Victor Morley"
       person_id: "107212"
+    - department: "direction"
+      role: "Staging"
+      name: "Victor Morley"
+      person_id: "107212"
+    - department: "direction"
+      role: "Juliana's Routines Staging"
+      name: "Bert Angeles"
+      person_id: "9815"
+    - department: "direction"
+      role: "Choreography"
+      name: "Bunny Weldon"
+      person_id: "13479"
     - department: "design"
       role: "costume designer"
       name: "Brooks Costume Company"
@@ -321,6 +381,14 @@ people:
       role: "scenic designer"
       name: "Theatrical Art Studios"
       person_id: "104000"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Theatrical Art Studios"
+      person_id: "104000"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brooks Costume Company"
+      person_id: "13092"
   producers:
     - role: "producer"
       name: "James M Graf"
@@ -328,6 +396,12 @@ people:
     - role: "producer (in association with)"
       name: "Paul M Trebitsch"
       person_id: "87801"
+    - role: "Associated Producer"
+      name: "Paul M Trebitsch"
+      person_id: "87801"
+    - role: "Producer"
+      name: "James M Graf"
+      person_id: "51835"
   crew: []
   orchestra: []
   replacements: []
@@ -393,6 +467,7 @@ sources:
 | --- | --- |
 | Opened | 1930-06-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-06-23 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -435,13 +510,17 @@ No pre-Broadway engagement recorded.
 | Gladys St. James | Virginia Watts |
 | Goldie Del Monte | Pauline Dee |
 | James Boyd | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| James Boyd | Frank J. Marshall, Jr. |
 | Joe Hendricks | Frank Shannon |
 | Lee Foo | Curtis Karpe |
 | Lola Harriott | Frances Shelley |
+| May Delight | Maud Brooks |
 | May Delight | Maude Brooks |
 | Mildred Middleton | Kitty Kelly |
 | Pearl Lindy | Marjorie Gaines |
+| Premiere Danseuse | Juliana |
 | Queenie North | Winfred Barry |
+| Queenie North | Winifred Barry |
 | Sam Martin | Charles Lawrence |
 | Smith Banks | Harry Short |
 | Specialty | Nat Lazarro Jr. |
@@ -452,10 +531,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Ernie Valle |
+| Orchestration | Hans Spialek, Hilding Anderson, Joe Weiss, Maurice DePackh |
 | lyricist | Alma M Sanders |
 | musical director | Ernie Valle |
 | orchestrator | Joe Weiss |
@@ -464,6 +549,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Bunny Weldon |
+| Juliana's Routines Staging | Bert Angeles |
+| Staging | Victor Morley |
 | choreographer | Bunny Weldon |
 | director (staging) | Victor Morley |
 
@@ -471,6 +559,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Brooks Costume Company |
+| Scenic Design | Theatrical Art Studios |
 | costume designer | Brooks Costume Company |
 | scenic designer | Theatrical Art Studios |
 
@@ -478,6 +568,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Paul M Trebitsch |
+| Producer | James M Graf |
 | producer | James M Graf |
 | producer (in association with) | Paul M Trebitsch |
 
@@ -491,7 +583,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Frederick Herendeen |
+| Lyrics | Alma M Sanders, Monte Carlo |
+| Music | Alma M Sanders, Monte Carlo |
+| Production Supervisor | Paul M Trebitsch |
 
 ## Box Office
 

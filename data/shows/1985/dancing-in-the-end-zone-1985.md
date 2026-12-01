@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-12-21"
   opening: "1985-01-03"
   closing: "1985-01-26"
 counts:
-  previews: null
+  previews: 15
   performances: 28
   intermissions: 0
 runtime_minutes: null
@@ -72,12 +72,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Dick Biehn"
+      performer: "Brian Evers"
+      person_id: "12849"
+      covers: null
+      start: null
+      end: null
+    - character: "James Bernard"
+      performer: "Gavin Troster"
+      person_id: "37817"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Melvin Bernhardt"
+      person_id: "78163"
+    - department: "direction"
+      role: "Director"
       name: "Melvin Bernhardt"
       person_id: "78163"
     - department: "design"
@@ -92,6 +108,18 @@ people:
       role: "costume designer"
       name: "Patricia McGourty"
       person_id: "87050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia McGourty"
+      person_id: "87050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dennis Parichy"
+      person_id: "23065"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -105,11 +133,32 @@ people:
     - role: "producer (in association with)"
       name: "Sally Sears"
       person_id: "97982"
+    - role: "Associate Producer"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "Producer"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Associate Producer"
+      name: "Richard Seader"
+      person_id: "93132"
+    - role: "Associate Producer"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Original Producer"
+      name: "The Coconut Grove Playhouse"
+      person_id: "pbp-thecoconutgroveplayhouse"
   crew:
     - role: "production stage manager"
       name: "Duane Mazey"
       person_id: "25865"
     - role: "stage manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Production Stage Manager"
+      name: "Duane F Mazey"
+      person_id: "25862"
+    - role: "Stage Manager"
       name: "Warren Crane"
       person_id: "109491"
   orchestra: []
@@ -143,12 +192,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -174,7 +220,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1985-01-03 |
-| Previewed from | — |
+| Previewed from | 1984-12-21 |
+| Previews | 15 |
 | Closed | 1985-01-26 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -201,7 +248,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dick Biehn | Brian Evers | Understudy/Swing |
+| James Bernard | Gavin Troster | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -211,12 +265,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Melvin Bernhardt |
 | director | Melvin Bernhardt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia McGourty |
+| Lighting Design | Dennis Parichy |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | Patricia McGourty |
 | lighting designer | Dennis Parichy |
 | scenic designer | Douglas W Schmidt |
@@ -225,6 +283,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Ben Rosenberg, Milly Schoenbaum, Richard Seader |
+| General Manager | Sylrich Management |
+| General Press Representative | Milly Schoenbaum |
+| Original Producer | The Coconut Grove Playhouse |
+| Press Representative | Leo Stern |
+| Producer | Morton Gottlieb |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Richard Seader |
 | casting consultant | David Tochterman |
@@ -240,6 +305,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Duane F Mazey |
+| Stage Manager | Warren Crane |
 | production stage manager | Duane Mazey |
 | stage manager | Warren Crane |
 
@@ -251,6 +318,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Produced in association with | Sally Sears |
+| Writer | Bill C Davis |
 | playwright | Bill C Davis |
 | production associate | Dennis Aspland |
 | production photographer | Martha Swope |
@@ -274,8 +344,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -283,7 +351,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

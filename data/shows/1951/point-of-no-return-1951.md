@@ -184,12 +184,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Conductor"
+      performer: "James Macdonald"
+      person_id: "51852"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "H C Potter"
+      person_id: "42541"
+    - department: "direction"
+      role: "Director"
       name: "H C Potter"
       person_id: "42541"
     - department: "design"
@@ -204,8 +215,27 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mainbocher"
+      person_id: "pbp-mainbocher"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Frank Spencer"
+      person_id: "35974"
   producers:
     - role: "producer"
+      name: "Leland Hayward"
+      person_id: "65886"
+    - role: "Producer"
       name: "Leland Hayward"
       person_id: "65886"
   crew:
@@ -218,8 +248,37 @@ people:
     - role: "stage manager"
       name: "Robert Linden"
       person_id: "94425"
+    - role: "Production Stage Manager"
+      name: "David Gray Jr."
+      person_id: "21791"
+    - role: "Stage Manager"
+      name: "Robert Linden"
+      person_id: "94425"
+    - role: "Assistant Stage Manager"
+      name: "James Jolley"
+      person_id: "51718"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Charles Taylor"
+      person_id: "17042"
+      character: "Bill Gray"
+    - role: "Replacement Performer"
+      name: "Madeleine King"
+      person_id: "71259"
+      character: "Esther Gray"
+    - role: "Replacement Performer"
+      name: "Gene O'Donnell"
+      person_id: "38002"
+      character: "First Teller"
+    - role: "Replacement Performer"
+      name: "Paul Huber"
+      person_id: "87705"
+      character: "John Gray"
+    - role: "Replacement Performer"
+      name: "Davis Roberts"
+      person_id: "22467"
+      character: "Second Teller"
 box_office:
   source: null
   first_week: null
@@ -308,6 +367,7 @@ Point of No Return ran at the Alvin theater (now the Neil Simon Theatre) from 13
 | --- | --- |
 | Opened | 1951-12-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-11-22 |
 | Performances | 356 |
 | Intermissions | 0 |
@@ -327,6 +387,7 @@ No pre-Broadway engagement recorded.
 | Bill Gray | Keith Russell |
 | Charles Gray | Henry Fonda |
 | Conductor | "ii" James Macdonald |
+| Conductor | James Macdonald |
 | Esther Gray | Frances Bavier |
 | Evelyn Gray | Susan Harris |
 | First Clerk | Stanley Tackney |
@@ -352,6 +413,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bill Gray | Charles Taylor | Replacement Performer |
+| Esther Gray | Madeleine King | Replacement Performer |
+| First Teller | Gene O'Donnell | Replacement Performer |
+| John Gray | Paul Huber | Replacement Performer |
+| Second Teller | Davis Roberts | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -360,12 +431,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | H C Potter |
 | director | H C Potter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Costume Designer | Frank Spencer |
+| Costume Design | Mainbocher |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | assistant to the costume designer | Frank Spencer |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Jo Mielziner |
@@ -374,6 +450,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Marshall Jamison |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein, Leo Freedman, Lorella Val Mery |
+| Producer | Leland Hayward |
 | casting | Marshall Jamison |
 | company manager | Abe Cohen |
 | general manager | Herman Bernstein |
@@ -384,6 +464,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Jolley |
+| Production Stage Manager | David Gray Jr. |
+| Stage Manager | Robert Linden |
 | assistant stage manager | James Jolley |
 | production stage manager | David Gray Jr. |
 | stage manager | Robert Linden |
@@ -396,6 +479,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Mielziner | John Harvey |
+| Based on the Novel | John P Marquand |
+| Manager | Abe Cohen |
+| Writer | Paul Osborn |
 | assistant to mr. mielziner | John Harvey |
 | playwright | Paul Osborn |
 

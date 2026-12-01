@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-01-23"
-  closing: null
+  closing: "1936-01-31"
 counts:
   previews: null
   performances: 4
@@ -22,7 +22,7 @@ venues:
     - name: "Belmont Theatre"
       city: "New York"
       start: "1936-01-23"
-      end: null
+      end: "1936-01-31"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Aunt Mary"
+      performer: "Elwyn Harvey"
+      person_id: "30511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Lawrence Hurdle"
+      person_id: "65317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priest; Vesey"
+      performer: "George R Taylor"
+      person_id: "39283"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,11 +192,22 @@ people:
       role: "director (staging)"
       name: "Chester Erskin"
       person_id: "17538"
+    - department: "direction"
+      role: "Staging"
+      name: "Chester Erskin"
+      person_id: "17538"
     - department: "design"
       role: "scenic designer"
       name: "C M Williams"
       person_id: "13795"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clement M Williams"
+      person_id: "18968"
+  producers:
+    - role: "Producer"
+      name: "Chester Erskin"
+      person_id: "17538"
   crew: []
   orchestra: []
   replacements: []
@@ -212,7 +244,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -242,12 +273,13 @@ sources:
 | --- | --- |
 | Opened | 1936-01-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-01-31 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belmont Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -258,6 +290,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Agnes Mellett | Beatrice Hendricks |
+| Aunt Mary | Elwyn Harvey |
 | Aunt Mary | Elwynn Harvey |
 | Callahan | Gordon Nelson |
 | Dr. Michael O'Leary | Jack Hartley |
@@ -273,8 +306,10 @@ No pre-Broadway engagement recorded.
 | Mrs. Shea | Marie Hunt |
 | Patrick Corish | Philip Bishop |
 | Policeman | Mitchell Harris |
+| Priest; Vesey | George R Taylor |
 | Professor Mellett | J P Wilson |
 | Vesey | George R Taylor |
+| Waiter | Lawrence Hurdle |
 | Waiter | Lawrence M Hurdle |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -282,6 +317,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -291,17 +330,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Chester Erskin |
 | director (staging) | Chester Erskin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Clement M Williams |
 | scenic designer | C M Williams |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Chester Erskin |
 
 ## Stage Crew
 
@@ -313,7 +356,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book Adaptation | Chester Erskin |
+| Source Material | Liam O'Flaherty |
 
 ## Box Office
 
@@ -333,7 +379,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

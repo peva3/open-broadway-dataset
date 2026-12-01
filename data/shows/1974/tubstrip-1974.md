@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-10-29"
   opening: "1974-10-31"
   closing: "1974-11-17"
 counts:
-  previews: null
+  previews: 16
   performances: 22
   intermissions: 0
 runtime_minutes: null
@@ -101,6 +101,10 @@ people:
       role: "director"
       name: "Jerry Douglas"
       person_id: "54919"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Douglas"
+      person_id: "54919"
     - department: "design"
       role: "lighting designer"
       name: "Edward I Byers"
@@ -113,6 +117,18 @@ people:
       role: "scenic designer"
       name: "Leo B Meyer"
       person_id: "66033"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leo B Meyer"
+      person_id: "66033"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jim Faber"
+      person_id: "55477"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Edward I Byers"
+      person_id: "27990"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -120,8 +136,14 @@ people:
     - role: "producer (in association with)"
       name: "Mark Segal"
       person_id: "74797"
+    - role: "Producer"
+      name: "K. G. Prods Ltd."
+      person_id: "pbp-kgprodsltd"
   crew:
     - role: "production stage manager"
+      name: "Robert LoBianco"
+      person_id: "94434"
+    - role: "Production Stage Manager"
       name: "Robert LoBianco"
       person_id: "94434"
   orchestra: []
@@ -158,7 +180,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -194,7 +215,8 @@ Tubstrip is a risqué comedy set in a gay bathhouse written by Jerry Douglas. Th
 | Field | Value |
 | --- | --- |
 | Opened | 1974-10-31 |
-| Previewed from | — |
+| Previewed from | 1974-10-29 |
+| Previews | 16 |
 | Closed | 1974-11-17 |
 | Performances | 22 |
 | Intermissions | 0 |
@@ -226,6 +248,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,12 +260,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jerry Douglas |
 | director | Jerry Douglas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jim Faber |
+| Lighting Design | Edward I Byers |
+| Scenic Design | Leo B Meyer |
 | costume designer | Jim Faber |
 | lighting designer | Edward I Byers |
 | scenic designer | Leo B Meyer |
@@ -248,6 +278,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Max Eisen |
+| Producer | K. G. Prods Ltd. |
 | press representative | Max Eisen |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Mark Segal |
@@ -256,6 +288,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert LoBianco |
 | production stage manager | Robert LoBianco |
 
 ## Orchestra
@@ -266,6 +299,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Mark Segal |
+| Writer | A J Kronengold |
 | playwright | A J Kronengold |
 
 ## Box Office
@@ -286,7 +321,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

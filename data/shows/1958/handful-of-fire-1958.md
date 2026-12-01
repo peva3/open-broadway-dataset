@@ -199,6 +199,10 @@ people:
       role: "director (staging)"
       name: "Robert Lewis"
       person_id: "94418"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Lewis"
+      person_id: "94419"
     - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
@@ -207,10 +211,28 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer"
       name: "David Susskind"
       person_id: "22330"
+    - role: "Producer"
+      name: "David Susskind"
+      person_id: "22330"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "assistant stage manager"
       name: "Jake Sitters"
@@ -218,6 +240,15 @@ people:
     - role: "stage manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "Production Stage Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Stage Manager"
+      name: "Charles Forsythe"
+      person_id: "16294"
+    - role: "Assistant Stage Manager"
+      name: "Jake Sitters"
+      person_id: "51105"
   orchestra: []
   replacements: []
 box_office:
@@ -289,6 +320,7 @@ Handful of Fire is a 1958 play in two acts by American playwright N. Richard Nas
 | --- | --- |
 | Opened | 1958-10-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-10-04 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -334,6 +366,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -342,12 +378,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Lewis |
 | director (staging) | Robert Lewis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Lucinda Ballard |
 | lighting designer | Jo Mielziner |
 
@@ -355,6 +395,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Morton Gottlieb |
+| General Manager | Victor Samrock |
+| Press Representative | Arthur Cantor, Gertrude Kirschner, Howard Newman |
+| Producer | David Susskind, The Playwrights' Company |
 | company manager | Morton Gottlieb |
 | general manager | Victor Samrock |
 | press representative | Howard Newman |
@@ -364,6 +408,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jake Sitters |
+| Production Stage Manager | Jose Véga |
+| Stage Manager | Charles Forsythe |
 | assistant stage manager | Jake Sitters |
 | stage manager | Jose Véga |
 
@@ -375,6 +422,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | N Richard Nash |
 | playwright | N Richard Nash |
 
 ## Box Office

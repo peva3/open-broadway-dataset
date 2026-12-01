@@ -13,13 +13,13 @@ dates:
   opening: "2015-10-27"
   closing: "2016-01-03"
 counts:
-  previews: null
-  performances: 0
+  previews: 27
+  performances: 79
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2015-10-27"
       end: "2016-01-03"
@@ -58,7 +58,26 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Tom; Phyllis; Leslie"
+      performer: "Robert Sella"
+      person_id: "94792"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Greg; Tom; Phyllis; Leslie"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Sylvia; Kate"
+      performer: "Claire Karpen"
+      person_id: "pbp-clairekarpen"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -66,6 +85,14 @@ people:
       role: "director"
       name: "Daniel Sullivan"
       person_id: "21069"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Maggie Burrows"
+      person_id: "pbp-maggieburrows"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -86,6 +113,54 @@ people:
       role: "sound designer"
       name: "Peter Fitzgerald"
       person_id: "89144"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Wig & Makeup Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Associate Hair & Makeup Design"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Makeup for Ms. Ashford"
+      name: "Craig Jessup"
+      person_id: "pbp-craigjessup"
   producers:
     - role: "producer"
       name: "Brannon Wiles"
@@ -93,7 +168,67 @@ people:
     - role: "associate producer"
       name: "Tom Osteen"
       person_id: "105545"
-  crew: []
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Brannon Wiles"
+      person_id: "12689"
+    - role: "Producer"
+      name: "Jay &amp; Cindy Gutterman/Caiola Productions"
+      person_id: "pbp-jayampcindyguttermancaiolaproductions"
+    - role: "Producer"
+      name: "Lang Entertainment Group/Big Beach"
+      person_id: "pbp-langentertainmentgroupbigbeach"
+    - role: "Producer"
+      name: "Louise L. Gund"
+      person_id: "pbp-louiselgund"
+    - role: "Producer"
+      name: "Kathleen K Johnson"
+      person_id: "62494"
+    - role: "Producer"
+      name: "Joan Raffe &amp; Jhett Tolentino"
+      person_id: "pbp-joanraffeampjhetttolentino"
+    - role: "Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Producer"
+      name: "Stewart F. Lane/Bonnie Comley"
+      person_id: "pbp-stewartflanebonniecomley"
+    - role: "Producer"
+      name: "Bellanca Smigel Rutter"
+      person_id: "pbp-bellancasmigelrutter"
+    - role: "Producer"
+      name: "Deborah Barrera"
+      person_id: "pbp-deborahbarrera"
+    - role: "Producer"
+      name: "Freitag-deRoy"
+      person_id: "pbp-freitagderoy"
+    - role: "Producer"
+      name: "Jessica Genick"
+      person_id: "pbp-jessicagenick"
+    - role: "Producer"
+      name: "Will Trice"
+      person_id: "110056"
+    - role: "Associate Producer"
+      name: "Adam Hess"
+      person_id: "pbp-adamhess"
+    - role: "Associate Producer"
+      name: "Tom Osteen"
+      person_id: "105545"
+  crew:
+    - role: "Production Stage Manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "Assistant Stage Manager"
+      name: "Jereme Kyle Lewis"
+      person_id: "pbp-jeremekylelewis"
   orchestra: []
   replacements: []
 box_office:
@@ -194,12 +329,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -223,7 +355,7 @@ sources:
 
 # Sylvia
 
-*Revival play · opened 27 October 2015 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 27 October 2015 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -235,11 +367,12 @@ Sylvia is a play by A. R. Gurney. It premiered in 1995 off-Broadway. The subject
 | --- | --- |
 | Opened | 2015-10-27 |
 | Previewed from | 2015-10-02 |
+| Previews | 27 |
 | Closed | 2016-01-03 |
-| Performances | unknown |
+| Performances | 79 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -254,12 +387,20 @@ No pre-Broadway engagement recorded.
 | Kate | Julie White |
 | Sylvia | Annaleigh Ashford |
 | Tom/Phyllis/Leslie | Robert Sella |
+| Tom; Phyllis; Leslie | Robert Sella |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Greg; Tom; Phyllis; Leslie | Tony Carlin | Understudy/Swing |
+| Sylvia; Kate | Claire Karpen | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -269,12 +410,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Maggie Burrows |
+| Director | Daniel Sullivan |
 | director | Daniel Sullivan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Hair & Makeup Design | Luc Verschueren |
+| Associate Lighting Designer | Yael Lubetzky |
+| Associate Scenic Designer | Frank McCullough |
+| Associate Sound Designer | Christopher Cronin, Thomas Morse |
+| Costume Design | Ann Roth |
+| Lighting Design | Japhy Weideman |
+| Makeup for Ms. Ashford | Craig Jessup |
+| Scenic Design | David Rockwell |
+| Sound Design | Peter Fitzgerald |
+| Wig & Makeup Design | Campbell Young Associates |
 | costume designer | Ann Roth |
 | lighting designer | Japhy Weideman |
 | scenic designer | David Rockwell |
@@ -285,6 +439,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Associate Producer | Adam Hess, Tom Osteen |
+| Casting | Telsey + Company, William Cantler |
+| Company Manager | Lizbeth Cone |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing | Type A Marketing |
+| Press Representative | Alana Karpoff, Bill Coyle, Dan Fortune, Hayley Hall, Irene Gandy, Rachael Singer |
+| Producer | Bellanca Smigel Rutter, Brannon Wiles, Daryl Roth, Deborah Barrera, Freitag-deRoy, Jane Bergère, Jay &amp; Cindy Gutterman/Caiola Productions, Jeffrey Richards, Jerry Frankel, Jessica Genick, Joan Raffe &amp; Jhett Tolentino, Kathleen K Johnson, Lang Entertainment Group/Big Beach, Louise L. Gund, Stewart F. Lane/Bonnie Comley, Will Trice |
 | associate producer | Tom Osteen |
 | casting | William Cantler CSA |
 | general manager | Ltd. 101 Productions |
@@ -292,7 +455,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Jereme Kyle Lewis |
+| Production Stage Manager | James FitzSimmons |
 
 ## Orchestra
 
@@ -302,6 +468,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Greg Pliska |
+| Physicality Consultant | Nathan Peck |
+| Playwright | AR Gurney |
+| Production Management | Hudson Theatrical Associates |
+| Production Photographer | Joan Marcus |
+| Production Properties Supervisor | Buist Bickley |
+| Technical Supervisor | Hudson Theatrical Associates |
 | playwright | AR Gurney |
 
 ## Box Office
@@ -341,14 +514,10 @@ The last scene is directed toward the audience. Sylvia has died, and Greg and Ka
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

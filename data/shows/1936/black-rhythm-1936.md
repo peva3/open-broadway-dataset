@@ -331,16 +331,61 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Cornbread"
+      performer: "Alec Lovejoy"
+      person_id: "2393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Heydon"
+      performer: "William F Walker"
+      person_id: "110591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Connie Jackson"
+      person_id: "pbp-conniejackson"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Sinclair Brooks"
+      person_id: "100327"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald Heywood"
+      person_id: "24272"
     - department: "direction"
       role: "director"
       name: "Donald Heywood"
       person_id: "24272"
+    - department: "direction"
+      role: "Director"
+      name: "Donald Heywood"
+      person_id: "24272"
+    - department: "direction"
+      role: "Director"
+      name: "Earl Dancer"
+      person_id: "26366"
   producers:
     - role: "producer"
+      name: "J H Levey"
+      person_id: "49476"
+    - role: "Producer"
+      name: "Earl Dancer"
+      person_id: "26366"
+    - role: "Producer"
       name: "J H Levey"
       person_id: "49476"
   crew: []
@@ -375,12 +420,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -408,6 +451,7 @@ sources:
 | --- | --- |
 | Opened | 1936-12-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1936-12-24 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -427,6 +471,7 @@ No pre-Broadway engagement recorded.
 | Bodidly | Speedy Wilson |
 | Chichi | Walder Davis |
 | Chorus | Wen Talbot Choir |
+| Cornbread | Alec Lovejoy |
 | Cornbread | Alex Lovejoy |
 | Dance Ensemble | The Rhythmettes |
 | Dance Ensemble | Black Rhythm Swingsters |
@@ -455,9 +500,11 @@ No pre-Broadway engagement recorded.
 | Lady of the Ensemble | Peggy Sheppard |
 | Lady of the Ensemble | Ronny Hutchinson |
 | Lady of the Ensemble | Ruby Richard |
+| Lady of the Ensemble | Connie Jackson |
 | Laura | Maude Russell |
 | Money | Clarence Albright |
 | Mr. Feinstein | Franklin Klien |
+| Mr. Heydon | William F Walker |
 | Mr. Heydon | William Walker |
 | Performer | Sinclair Brooks |
 | Rhythm | Avon Long |
@@ -471,16 +518,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Sinclair Brooks | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Donald Heywood |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Donald Heywood, Earl Dancer |
 | director | Donald Heywood |
 
 ## Design
@@ -491,6 +547,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Earl Dancer, J H Levey |
 | producer | J H Levey |
 
 ## Stage Crew
@@ -505,6 +562,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Donald Heywood |
+| Lyrics | Donald Heywood |
+| Music | Donald Heywood |
 | bookwriter | Donald Heywood |
 
 ## Box Office
@@ -526,7 +586,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -535,7 +594,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

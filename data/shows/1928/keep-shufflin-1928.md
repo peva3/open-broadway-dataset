@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-02-27"
-  closing: null
+  closing: "1928-05-26"
 counts:
   previews: null
   performances: 104
@@ -22,7 +22,7 @@ venues:
     - name: "Daly's 63rd Street Theatre"
       city: "New York"
       start: "1928-02-27"
-      end: null
+      end: "1928-05-26"
       note: null
   pre_broadway:
     flagged: false
@@ -408,6 +408,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Henry; Ensemble"
+      performer: "George Battles"
+      person_id: "38354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie; Ensemble"
+      performer: "Marie Dove"
+      person_id: "73429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph; Ensemble"
+      performer: "Herman Listerino"
+      person_id: "46814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Jenkins"
+      performer: "FE Miller"
+      person_id: "33323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hazel; Ensemble"
+      performer: "Hazel Sheppard"
+      person_id: "44810"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -428,6 +463,14 @@ people:
       role: "orchestrator"
       name: "Will Vodery"
       person_id: "110058"
+    - department: "music"
+      role: "Musical Director"
+      name: "James P Johnson"
+      person_id: "52010"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Will Vodery"
+      person_id: "110058"
     - department: "direction"
       role: "choreographer"
       name: "Clarence Robinson"
@@ -436,6 +479,14 @@ people:
       role: "director"
       name: "Con Conrad"
       person_id: "19409"
+    - department: "direction"
+      role: "Director"
+      name: "Con Conrad"
+      person_id: "19409"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Clarence Robinson"
+      person_id: "18647"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -444,10 +495,21 @@ people:
       role: "scenic designer"
       name: "Karl O Amend"
       person_id: "61923"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl O Amend"
+      person_id: "61923"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hilarie Mahieu &amp; Co."
+      person_id: "pbp-hilariemahieuampco"
   producers:
     - role: "producer"
       name: "Inc. Con Conrad"
       person_id: "19410"
+    - role: "Producer"
+      name: "Con Conrad"
+      person_id: "19409"
   crew: []
   orchestra: []
   replacements: []
@@ -484,7 +546,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -514,12 +575,13 @@ sources:
 | --- | --- |
 | Opened | 1928-02-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-05-26 |
 | Performances | 104 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Daly's 63rd Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -572,14 +634,19 @@ No pre-Broadway engagement recorded.
 | Evelyn | Evelyn Keyes |
 | Grit | Gretta Anderson |
 | Hazel | Hazel Sheppard |
+| Hazel; Ensemble | Hazel Sheppard |
+| Henry; Ensemble | George Battles |
 | Honey | Honey Brown |
 | Joseph | Herman Listerino |
+| Joseph; Ensemble | Herman Listerino |
+| Marie; Ensemble | Marie Dove |
 | Maude | Maude Russell |
 | Mose | John Vigal |
 | Mrs. Jenkins | Margaret Lee |
 | Ruth | Josephine Hall |
 | Sam Peck | Aubrey Lyles |
 | Scrappy | Byron Jones |
+| Steve Jenkins | FE Miller |
 | Steve Jenkins | Flournoy Miller |
 | Walter | Clarence Robinson |
 | Yarbo | Billie Yarbough |
@@ -590,10 +657,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Will Vodery |
+| Musical Director | James P Johnson |
 | composer | "Fats" Thomas Waller |
 | lyricist | Andy Razaf |
 | musical director | Jimmy Johnson |
@@ -603,6 +676,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Clarence Robinson |
+| Director | Con Conrad |
 | choreographer | Clarence Robinson |
 | director | Con Conrad |
 
@@ -610,6 +685,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Hilarie Mahieu &amp; Co. |
+| Scenic Design | Karl O Amend |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Karl O Amend |
 
@@ -617,6 +694,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Con Conrad |
 | producer | Inc. Con Conrad |
 
 ## Stage Crew
@@ -631,6 +709,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Behind the Bugle" | Jabbo Smith |
+| "On the Black Keys" | James P Johnson |
+| "On the White Keys" | Thomas "Fats" Waller |
+| Book | Aubrey Lyles, FE Miller |
+| Featured Songs | Con Conrad, Will Vodery |
+| Featured Songs with Lyrics | Gladys Rogers |
+| Lyrics | Andy Razaf, Henry Creamer |
+| Music | Clarence Todd, James P Johnson, Thomas "Fats" Waller |
 | bookwriter | Flournoy Miller |
 
 ## Box Office
@@ -651,7 +737,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

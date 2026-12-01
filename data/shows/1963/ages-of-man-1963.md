@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1963-04-14"
       end: "1963-04-20"
@@ -41,12 +41,23 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Technical Director"
+      name: "Robert Buccolo"
+      person_id: "93814"
     - department: "design"
       role: "lighting designer"
       name: "Ben Edwards"
       person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
       name: "Alexander H Cohen"
       person_id: "2633"
   crew: []
@@ -110,7 +121,7 @@ sources:
 
 # Ages of Man
 
-*Revival play · opened 14 April 1963 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 14 April 1963 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -124,11 +135,12 @@ Gielgud gave the first experimental performance of The Ages of Man in a house in
 | --- | --- |
 | Opened | 1963-04-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-04-20 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -147,24 +159,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Technical Director | Robert Buccolo |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ben Edwards |
 | lighting designer | Ben Edwards |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Roy A Somlyo |
+| Press Representative | David P Rothenberg, Michael Alpert, Robin Rudd |
+| Producer | Alexander H Cohen |
 | general manager | Roy A Somlyo |
 | producer | Alexander H Cohen |
 
@@ -180,6 +202,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Shakespeare Anthology by | George Rylands |
+| Scenes and Sonnets | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

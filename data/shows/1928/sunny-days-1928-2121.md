@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-10-01"
-  closing: null
+  closing: "1928-10-27"
 counts:
   previews: null
   performances: 32
@@ -22,7 +22,7 @@ venues:
     - name: "Century Theatre"
       city: "New York"
       start: "1928-10-01"
-      end: null
+      end: "1928-10-27"
       note: null
   pre_broadway:
     flagged: false
@@ -151,10 +151,17 @@ people:
       role: "choreographer"
       name: "Ralph Reader"
       person_id: "91157"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ralph Reader"
+      person_id: "91157"
   producers:
     - role: "producer"
       name: "Inc. Montmartre Productions"
       person_id: "81754"
+    - role: "Producer"
+      name: "Montmartre Productions, Inc."
+      person_id: "pbp-montmartreproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -190,7 +197,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -229,12 +235,13 @@ Sunny Days is a musical in three acts with music by Jean Schwartz and both book 
 | --- | --- |
 | Opened | 1928-10-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-10-27 |
 | Performances | 32 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Century Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -266,6 +273,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -277,6 +288,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ralph Reader |
 | choreographer | Ralph Reader |
 
 ## Design
@@ -287,6 +299,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Montmartre Productions, Inc. |
 | producer | Inc. Montmartre Productions |
 
 ## Stage Crew
@@ -299,7 +312,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Clifford Grey, William Carey Duncan |
+| Lyrics | Clifford Grey, William Carey Duncan |
+| Source Material (from the French) | Maurice Hennequin, Pierre Veber |
 
 ## Box Office
 
@@ -319,7 +336,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

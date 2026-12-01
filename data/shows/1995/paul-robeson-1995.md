@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-12-18"
   opening: "1995-12-20"
   closing: "1995-12-31"
 counts:
-  previews: null
+  previews: 2
   performances: 14
   intermissions: 1
 runtime_minutes: null
@@ -56,6 +56,14 @@ people:
       role: "orchestrator"
       name: "Eva C Brooks"
       person_id: "32580"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ernie Scott"
+      person_id: "31653"
+    - department: "music"
+      role: "Music Orchestrations / Special Arrangements"
+      name: "Eva C Brooks"
+      person_id: "32580"
     - department: "direction"
       role: "choreographer"
       name: "Dianne McIntyre"
@@ -64,12 +72,28 @@ people:
       role: "director"
       name: "Harold Scott"
       person_id: "43423"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Scott"
+      person_id: "43423"
+    - department: "direction"
+      role: "Original Choreography"
+      name: "Dianne McIntyre"
+      person_id: "23428"
     - department: "design"
       role: "lighting designer"
       name: "Shirley Prendergast"
       person_id: "99946"
     - department: "design"
       role: "sound designer"
+      name: "Tom Gould"
+      person_id: "105413"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Shirley Prendergast"
+      person_id: "99946"
+    - department: "design"
+      role: "Sound Design"
       name: "Tom Gould"
       person_id: "105413"
   producers:
@@ -79,8 +103,20 @@ people:
     - role: "producer"
       name: "Anne Strickland Squadron"
       person_id: "5922"
+    - role: "Producer"
+      name: "Eric Krebs"
+      person_id: "31183"
+    - role: "Producer"
+      name: "Anne Strickland Squadron"
+      person_id: "5922"
+    - role: "Associate Producer"
+      name: "AMAS Musical Theatre, Inc."
+      person_id: "pbp-amasmusicaltheatreinc"
   crew:
     - role: "production stage manager"
+      name: "Doug Hosney"
+      person_id: "25586"
+    - role: "Production Stage Manager"
       name: "Doug Hosney"
       person_id: "25586"
   orchestra: []
@@ -126,7 +162,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
@@ -166,7 +201,8 @@ Robeson performed in Britain in the touring melodrama Voodoo in 1922, and in Emp
 | Field | Value |
 | --- | --- |
 | Opened | 1995-12-20 |
-| Previewed from | — |
+| Previewed from | 1995-12-18 |
+| Previews | 2 |
 | Closed | 1995-12-31 |
 | Performances | 14 |
 | Intermissions | 1 |
@@ -191,10 +227,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations / Special Arrangements | Eva C Brooks |
+| Musical Director | Ernie Scott |
 | music arranger | Ernie Scott |
 | orchestrator | Eva C Brooks |
 
@@ -202,6 +244,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Scott |
+| Original Choreography | Dianne McIntyre |
 | choreographer | Dianne McIntyre |
 | director | Harold Scott |
 
@@ -209,6 +253,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Shirley Prendergast |
+| Sound Design | Tom Gould |
 | lighting designer | Shirley Prendergast |
 | sound designer | Tom Gould |
 
@@ -216,6 +262,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Kelrom Agency Inc. |
+| Associate Producer | AMAS Musical Theatre, Inc. |
+| Company Manager | Jonathan Shulman |
+| General Manager | Paul Morer |
+| General Press Representative | David P Rothenberg |
+| Press Representative | David Gersten, David Lotz, Meg Gordean, Peter Webb |
+| Producer | Anne Strickland Squadron, Eric Krebs |
 | advertising | Kelrom Agency |
 | company manager | Jonathan Shulman |
 | general manager | Paul Morer |
@@ -227,6 +280,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Doug Hosney |
 | production stage manager | Doug Hosney |
 
 ## Orchestra
@@ -237,6 +291,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Life of | Paul Robeson |
+| Featured Songs ("Joe Hill") | Earl Robinson |
+| Featured Songs ("Nobody Knows You When You're Down and Out") | James Cox |
+| Featured Songs ("Ol' Man River") | Jerome Kern |
+| Featured Songs with Lyrics ("Joe Hill") | Alfred Hayes |
+| Featured Songs with Lyrics ("Nobody Knows You When You're Down and Out") | James Cox |
+| Featured Songs with Lyrics ("Ol' Man River") | Oscar Hammerstein II |
+| Music Arrangements | Ernie Scott |
+| Playwright | Philip Hayes Dean |
+| Production Conception | Crossroads Theatre Company |
+| Promotions | Lone Hill Productions |
 | bookwriter | Phillip Hayes Dean |
 | playwright | Philip Hayes Dean |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -272,7 +337,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.

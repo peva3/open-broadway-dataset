@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-11-11"
-  closing: null
+  closing: "1930-11-30"
 counts:
   previews: null
   performances: 5
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1930-11-11"
-      end: null
+      end: "1930-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Flora Richmond"
+      performer: "Lillian Wilck"
+      person_id: "67589"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,8 +101,15 @@ people:
       role: "director"
       name: "Dickson Morgan"
       person_id: "23558"
+    - department: "direction"
+      role: "Director"
+      name: "Dickson Morgan"
+      person_id: "23558"
   producers:
     - role: "producer"
+      name: "Laura D Wilck"
+      person_id: "64885"
+    - role: "Producer"
       name: "Laura D Wilck"
       person_id: "64885"
   crew: []
@@ -134,7 +148,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -156,7 +169,7 @@ sources:
 
 # Made in France
 
-*Original play · opened 11 November 1930 at the Cort Theatre (Broadway), New York*
+*Original play · opened 11 November 1930 at the Cort Theatre, New York*
 
 ## Run
 
@@ -164,12 +177,13 @@ sources:
 | --- | --- |
 | Opened | 1930-11-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-11-30 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -182,6 +196,7 @@ No pre-Broadway engagement recorded.
 | Ada Hawley | Ethel Intropidi |
 | Donald Colby | Stanley Ridges |
 | Flora Richmond | Joan Blair |
+| Flora Richmond | Lillian Wilck |
 | Henry Tuttle | Harland Tucker |
 | James | Leslie Denison |
 | Morton | Arthur Stenning |
@@ -194,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,6 +221,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Dickson Morgan |
 | director | Dickson Morgan |
 
 ## Design
@@ -212,6 +232,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Laura D Wilck |
 | producer | Laura D Wilck |
 
 ## Stage Crew
@@ -224,7 +245,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | J B Larric |
 
 ## Box Office
 
@@ -244,7 +267,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

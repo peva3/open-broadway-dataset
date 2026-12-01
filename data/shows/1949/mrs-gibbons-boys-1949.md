@@ -107,12 +107,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ernie \"Horse\" Wagner"
+      performer: "Royal Dano"
+      person_id: "pbp-royaldano"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Staging"
       name: "George Abbott"
       person_id: "38274"
     - department: "design"
@@ -123,7 +134,22 @@ people:
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Robert Lloyd"
+      person_id: "58444"
+  producers:
+    - role: "Producer"
+      name: "George Abbott"
+      person_id: "38274"
   crew: []
   orchestra: []
   replacements: []
@@ -199,6 +225,7 @@ The Bucks County Playhouse in New Hope, Pennsylvania staged the play with Walter
 | --- | --- |
 | Opened | 1949-05-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-05-07 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -216,6 +243,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Coles | William David |
 | Ernie "Horse" Wagner | Dano |
+| Ernie "Horse" Wagner | Royal Dano |
 | Francis X. Gibbons | Richard Carlyle |
 | Lester MacMichaels | Francis Compton |
 | Mr. Rausch | Richard Taber |
@@ -232,6 +260,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -240,18 +272,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Abbott |
 | director (staging) | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Robert Lloyd |
+| Lighting Design | John Root |
+| Scenic Design | John Root |
 | costume designer | John Robert Lloyd |
 | scenic designer | John Root |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | George Abbott |
 
 ## Stage Crew
 
@@ -265,6 +303,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Joseph Stein, Will Glickman |
 | playwright | Joseph Stein |
 
 ## Box Office

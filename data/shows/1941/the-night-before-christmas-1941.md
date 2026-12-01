@@ -219,6 +219,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fred Finch"
+      performer: "George Petrie"
+      person_id: "90503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flora"
+      performer: "Shelley Winters"
+      person_id: "99724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellhop"
+      performer: "Kenneth Forbes"
+      person_id: "89527"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,12 +248,23 @@ people:
       role: "director"
       name: "Romney Brent"
       person_id: "95589"
+    - department: "direction"
+      role: "Director"
+      name: "Romney Brent"
+      person_id: "95589"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
   producers:
     - role: "producer"
+      name: "Courtney Burr"
+      person_id: "19901"
+    - role: "Producer"
       name: "Courtney Burr"
       person_id: "19901"
   crew: []
@@ -300,6 +332,7 @@ sources:
 | --- | --- |
 | Opened | 1941-04-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-04-27 |
 | Performances | 22 |
 | Intermissions | 0 |
@@ -317,12 +350,15 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Aspinwall | William David |
 | Bellhop | Kenneth Forbes |
+| Bellhop | Kenneth Forbes |
 | Bigelow | John Ravold |
 | Byron Schofield | Herbert Nelson |
 | Casualty | Frank Greigenhofer Jr. |
 | Denny Costello | Phyllis Brooks |
 | Endicott | St Clair Bayfield |
 | Flora | Shelley Winter |
+| Flora | Shelley Winters |
+| Fred Finch | George Petrie |
 | Fred Finch | George Petrie |
 | Fuss-Budget | John Junior |
 | Gentleman in Black | Charles Furcolowe |
@@ -349,6 +385,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -357,18 +397,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Romney Brent |
 | director | Romney Brent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Courtney Burr |
 | producer | Courtney Burr |
 
 ## Stage Crew
@@ -383,6 +426,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Laura Perelman, SJ Perelman |
 | playwright | Laura Perelman |
 
 ## Box Office

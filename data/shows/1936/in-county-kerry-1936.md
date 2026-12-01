@@ -38,6 +38,9 @@ people:
     - role: "producer"
       name: "Inc. Actors-Managers"
       person_id: "644"
+    - role: "Producer"
+      name: "Actors-Managers, Inc."
+      person_id: "pbp-actorsmanagersinc"
   crew: []
   orchestra: []
   replacements: []
@@ -106,6 +109,7 @@ sources:
 | --- | --- |
 | Opened | 1936-12-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -125,6 +129,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -141,6 +149,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Actors-Managers, Inc. |
 | producer | Inc. Actors-Managers |
 
 ## Stage Crew

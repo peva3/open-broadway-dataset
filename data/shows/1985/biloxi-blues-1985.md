@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-03-19"
   opening: "1985-03-28"
   closing: "1986-06-28"
 counts:
-  previews: null
+  previews: 12
   performances: 524
   intermissions: 0
 runtime_minutes: null
@@ -135,7 +135,133 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "William Ragsdale"
+      person_id: "111360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonathan Silverman"
+      person_id: "59200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bruce Norris"
+      person_id: "13226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Zach Galligan"
+      person_id: "pbp-zachgalligan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark Nelson"
+      person_id: "74748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lisa Waltz"
+      person_id: "pbp-lisawaltz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joyce O'Brien"
+      person_id: "60543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Shanta"
+      person_id: "pbp-jamesshanta"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jim Fyfe"
+      person_id: "55482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sgt. Merwin J. Toomey"
+      performer: "William Sadler"
+      person_id: "111442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jamey Sheridan"
+      person_id: "52330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark McDermott"
+      person_id: "pbp-markmcdermott"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Don Carney; James Hennesey"
+      performer: "Jim Fyfe"
+      person_id: "55482"
+      covers: null
+      start: null
+      end: null
+    - character: "Arnold Epstein; Eugene Morris Jerome"
+      performer: "Greg Germann"
+      person_id: "41880"
+      covers: null
+      start: null
+      end: null
+    - character: "Rowena"
+      performer: "Joan Goodfellow"
+      person_id: "55910"
+      covers: null
+      start: null
+      end: null
+    - character: "Joseph Wykowski; Roy Selridge"
+      performer: "Woody Harrelson"
+      person_id: "112113"
+      covers: null
+      start: null
+      end: null
+    - character: "Daisy Hannigan"
+      performer: "Joyce O'Brien"
+      person_id: "60543"
+      covers: null
+      start: null
+      end: null
+    - character: "Eugene Morris Jerome"
+      performer: "Geoffrey Sharp"
+      person_id: "38221"
+      covers: null
+      start: null
+      end: null
+    - character: "Sgt. Merwin J. Toomey"
+      performer: "Jamey Sheridan"
+      person_id: "52330"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -145,6 +271,10 @@ people:
       person_id: "11216"
     - department: "direction"
       role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "direction"
+      role: "Director"
       name: "Gene Saks"
       person_id: "38031"
     - department: "design"
@@ -163,11 +293,30 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
@@ -177,8 +326,58 @@ people:
     - role: "assistant stage manager"
       name: "Joyce O'Brien"
       person_id: "60543"
+    - role: "Stage Manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "Stage Manager"
+      name: "Henry Velez"
+      person_id: "46426"
+    - role: "Assistant Stage Manager"
+      name: "Joyce O'Brien"
+      person_id: "60543"
+    - role: "Production Stage Manager"
+      name: "Henry Velez"
+      person_id: "46426"
+    - role: "Stage Manager"
+      name: "Jane E Cooper"
+      person_id: "52546"
+    - role: "Stage Manager"
+      name: "Martin Herzer"
+      person_id: "75273"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jay Rubenstein"
+      person_id: "pbp-jayrubenstein"
+      character: "Arnold Epstein"
+    - role: "Replacement Performer"
+      name: "Karin Sellon"
+      person_id: "pbp-karinsellon"
+      character: "Daisy Hannigan"
+    - role: "Replacement Performer"
+      name: "Jon Tenney"
+      person_id: "59068"
+      character: "Don Carney; Eugene Morris Jerome; James Hennesey"
+    - role: "Replacement Performer"
+      name: "Bruce Norris"
+      person_id: "13226"
+      character: "Eugene Morris Jerome"
+    - role: "Replacement Performer"
+      name: "Adam Silbar"
+      person_id: "pbp-adamsilbar"
+      character: "Eugene Morris Jerome"
+    - role: "Replacement Performer"
+      name: "Holt McCallany"
+      person_id: "pbp-holtmccallany"
+      character: "Joseph Wykowski; Roy Selridge"
+    - role: "Replacement Performer"
+      name: "John Linton"
+      person_id: "pbp-johnlinton"
+      character: "Joseph Wykowski; Roy Selridge"
+    - role: "Replacement Performer"
+      name: "Dan Butler"
+      person_id: "20608"
+      character: "Sgt. Merwin J. Toomey"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-06-09"
@@ -532,11 +731,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -575,7 +771,8 @@ Biloxi Blues is a semi-autobiographical play by Neil Simon. It portrays the conf
 | Field | Value |
 | --- | --- |
 | Opened | 1985-03-28 |
-| Previewed from | — |
+| Previewed from | 1985-03-19 |
+| Previews | 12 |
 | Closed | 1986-06-28 |
 | Performances | 524 |
 | Intermissions | 0 |
@@ -604,14 +801,47 @@ No pre-Broadway engagement recorded.
 | Rowena | Randall Edwards |
 | Roy Selridge | Woody Harrelson |
 | Roy Selridge | Brian Tarantina |
+| Sgt. Merwin J. Toomey | William Sadler |
 | Sgt. Merwin J. Toomey | Bill Sadler |
 | Sgt. Merwin J. Toomey | Jamey Sheridan |
+| Unnamed role | William Ragsdale |
+| Unnamed role | Bruce Norris |
+| Unnamed role | Jamey Sheridan |
+| Unnamed role | Jim Fyfe |
+| Unnamed role | Jonathan Silverman |
+| Unnamed role | Joyce O'Brien |
+| Unnamed role | Mark Nelson |
+| Unnamed role | James Shanta |
+| Unnamed role | Lisa Waltz |
+| Unnamed role | Mark McDermott |
+| Unnamed role | Zach Galligan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arnold Epstein; Eugene Morris Jerome | Greg Germann | Understudy/Swing |
+| Daisy Hannigan | Joyce O'Brien | Understudy/Swing |
+| Don Carney; James Hennesey | Jim Fyfe | Understudy/Swing |
+| Eugene Morris Jerome | Geoffrey Sharp | Understudy/Swing |
+| Joseph Wykowski; Roy Selridge | Woody Harrelson | Understudy/Swing |
+| Rowena | Joan Goodfellow | Understudy/Swing |
+| Sgt. Merwin J. Toomey | Jamey Sheridan | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arnold Epstein | Jay Rubenstein | Replacement Performer |
+| Daisy Hannigan | Karin Sellon | Replacement Performer |
+| Don Carney; Eugene Morris Jerome; James Hennesey | Jon Tenney | Replacement Performer |
+| Eugene Morris Jerome | Bruce Norris | Replacement Performer |
+| Eugene Morris Jerome | Adam Silbar | Replacement Performer |
+| Joseph Wykowski; Roy Selridge | Holt McCallany | Replacement Performer |
+| Joseph Wykowski; Roy Selridge | John Linton | Replacement Performer |
+| Sgt. Merwin J. Toomey | Dan Butler | Replacement Performer |
 
 ## Music
 
@@ -621,6 +851,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gene Saks |
 | assistant to the director | Bill Molloy |
 | director | Gene Saks |
 
@@ -628,6 +859,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Tharon Musser |
+| Scenic Design | David Mitchell |
+| Sound Design | Thomas Morse |
 | costume designer | Ann Roth |
 | lighting designer | Tharon Musser |
 | scenic designer | David Mitchell |
@@ -637,6 +872,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | Bruce Birkenhead, Leslie Butler |
+| General Manager | Robert Kamlot |
+| General Press Representative | Bill Evans &amp; Associates |
+| Producer | Emanuel Azenberg |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Meg Simon |
 | company manager | Leslie Butler |
@@ -649,6 +890,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joyce O'Brien |
+| Production Stage Manager | Henry Velez |
+| Stage Manager | Charles Blackwell, Henry Velez, Jane E Cooper, Martin Herzer |
 | assistant stage manager | Joyce O'Brien |
 | stage manager | Henry Velez |
 
@@ -660,6 +904,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Consultant | Jose Véga |
+| Photographer | Jay Thompson, Martha Swope |
+| Produced in Association with | Center Theatre Group |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Neil Simon |
 | consultant | Jose Véga |
 | playwright | Neil Simon |
 | production photographer | Jay Thompson |
@@ -705,14 +954,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

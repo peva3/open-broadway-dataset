@@ -198,12 +198,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tourist"
+      performer: "Clinton Anderson"
+      person_id: "19152"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Margo Jones"
+      person_id: "72855"
+    - department: "direction"
+      role: "Staging"
       name: "Margo Jones"
       person_id: "72855"
     - department: "design"
@@ -214,9 +225,29 @@ people:
       role: "costume designer"
       name: "Kenn Barr"
       person_id: "63272"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kenn Barr"
+      person_id: "63272"
+  producers:
+    - role: "Producer"
+      name: "Margo Jones"
+      person_id: "72855"
+    - role: "Producer"
+      name: "Tad Adoue"
+      person_id: "pbp-tadadoue"
+    - role: "Producer"
+      name: "Manning Gurian"
+      person_id: "71876"
   crew:
     - role: "general stage manager"
+      name: "Spencer James"
+      person_id: "100681"
+    - role: "General Stage Manager"
       name: "Spencer James"
       person_id: "100681"
   orchestra: []
@@ -300,6 +331,7 @@ Daffy's Southern Exposure, a 1942 short film
 | --- | --- |
 | Opened | 1950-09-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-10-14 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -327,6 +359,7 @@ No pre-Broadway engagement recorded.
 | Tourist | Wilhelmina Blake |
 | Tourist | Bruce Hall |
 | Tourist | Clint Anderson |
+| Tourist | Clinton Anderson |
 | Tourist | Courteen McVey |
 | Tourist | Edwin Gifford |
 | Tourist | Fay Sappington |
@@ -346,6 +379,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -354,23 +391,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Margo Jones |
 | director (staging) | Margo Jones |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kenn Barr |
+| Scenic Design | Frederick Fox |
 | costume designer | Kenn Barr |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Manning Gurian, Margo Jones, Tad Adoue |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | Spencer James |
 | general stage manager | Spencer James |
 
 ## Orchestra
@@ -381,6 +424,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Owen Crump |
 | playwright | Owen Crump |
 
 ## Box Office

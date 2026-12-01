@@ -368,6 +368,7 @@ Produced and distributed by poverty row studio Republic Pictures, Macbeth utiliz
 | --- | --- |
 | Opened | 1948-03-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-04-24 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -423,6 +424,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

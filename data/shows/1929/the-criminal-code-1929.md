@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-10-02"
-  closing: null
+  closing: "1930-03-01"
 counts:
   previews: null
   performances: 173
@@ -22,7 +22,7 @@ venues:
     - name: "National Theatre"
       city: "New York"
       start: "1929-10-02"
-      end: null
+      end: "1930-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -177,6 +177,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "An Officer; Stolper"
+      performer: "Frank Barnes"
+      person_id: "35205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kurtz; Lew"
+      performer: "Dan Poole"
+      person_id: "20725"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,7 +199,14 @@ people:
       role: "director (staging)"
       name: "William H. Harris Jr."
       person_id: "110752"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "William Harris, Jr."
+      person_id: "pbp-williamharrisjr"
+  producers:
+    - role: "Producer"
+      name: "William Harris, Jr."
+      person_id: "pbp-williamharrisjr"
   crew: []
   orchestra: []
   replacements: []
@@ -221,7 +242,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -259,12 +279,13 @@ The Criminal Code is a 1931 American pre-Code romantic crime drama film directed
 | --- | --- |
 | Opened | 1929-10-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-03-01 |
 | Performances | 173 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | National Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -278,11 +299,13 @@ No pre-Broadway engagement recorded.
 | A Girl | Bessie Belmont |
 | A Negro | Norman Miller |
 | A Waiter | Walter Colligan |
+| An Officer; Stolper | Frank Barnes |
 | Captain Gleason | Leo Curley |
 | Dr. Rinewulf | Walter Kingsford |
 | Galloway | Henry Crossen |
 | Jerry | Murray Bennett |
 | Jim Fales | Joseph Mackin Nerney |
+| Kurtz; Lew | Dan Poole |
 | Laboratory Assistant | Martin Perkins |
 | Lew | Dan Poole |
 | MacManus | Thomas Findlay |
@@ -302,6 +325,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -310,6 +337,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William Harris, Jr. |
 | director (staging) | William H. Harris Jr. |
 
 ## Design
@@ -318,7 +346,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | William Harris, Jr. |
 
 ## Stage Crew
 
@@ -332,6 +362,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Martin Flavin |
 | playwright | Martin Flavin |
 
 ## Box Office
@@ -355,7 +386,6 @@ Mary returns from a trip and is shocked to learn that Graham has been punished. 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

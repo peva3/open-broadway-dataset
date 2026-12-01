@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-02-22"
   opening: "1971-02-25"
   closing: "1971-05-29"
 counts:
-  previews: null
+  previews: 3
   performances: 108
   intermissions: 0
 runtime_minutes: null
@@ -91,6 +91,14 @@ people:
       role: "director"
       name: "Melvin Bernhardt"
       person_id: "78163"
+    - department: "direction"
+      role: "Director"
+      name: "Melvin Bernhardt"
+      person_id: "78163"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Barry Grove"
+      person_id: "8536"
     - department: "design"
       role: "scenic designer"
       name: "Fred Voelpel"
@@ -103,6 +111,22 @@ people:
       role: "costume designer"
       name: "Sara Brook"
       person_id: "98610"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Hairstyling"
+      name: "Ray Iagnocco"
+      person_id: "91545"
   producers:
     - role: "producer (in association with)"
       name: "Gordon Crowe"
@@ -113,7 +137,25 @@ people:
     - role: "assistant to the producer"
       name: "Linda Ford"
       person_id: "67745"
-  crew: []
+    - role: "Producer"
+      name: "James B McKenzie"
+      person_id: "51178"
+    - role: "Producer"
+      name: "Spofford J. Beadle"
+      person_id: "pbp-spoffordjbeadle"
+    - role: "Producer"
+      name: "Seth L Schapiro"
+      person_id: "99341"
+    - role: "Producer"
+      name: "Kenneth Waissman"
+      person_id: "63471"
+    - role: "Producer"
+      name: "Maxine Fox"
+      person_id: "pbp-maxinefox"
+  crew:
+    - role: "Stage Manager"
+      name: "James Haire"
+      person_id: "51610"
   orchestra: []
   replacements: []
 box_office:
@@ -178,10 +220,8 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -216,7 +256,8 @@ And Miss Reardon Drinks a Little is an American play written by Paul Zindel. The
 | Field | Value |
 | --- | --- |
 | Opened | 1971-02-25 |
-| Previewed from | — |
+| Previewed from | 1971-02-22 |
+| Previews | 3 |
 | Closed | 1971-05-29 |
 | Performances | 108 |
 | Intermissions | 0 |
@@ -246,6 +287,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -254,6 +299,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Barry Grove |
+| Director | Melvin Bernhardt |
 | assistant to the director | Barry Grove |
 | director | Melvin Bernhardt |
 
@@ -261,6 +308,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sara Brook |
+| Hairstyling | Ray Iagnocco |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Fred Voelpel |
 | costume designer | Sara Brook |
 | lighting designer | Martin Aronstein |
 | scenic designer | Fred Voelpel |
@@ -269,6 +320,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Jeffrey Ash, The Blaine Thompson Agency |
+| General Manager | Ralph Roseman |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Sandra Manley |
+| Press Secretary | Edie Kean |
+| Producer | James B McKenzie, Kenneth Waissman, Maxine Fox, Seth L Schapiro, Spofford J. Beadle |
 | advertising | Jeff Ash |
 | assistant to the producer | Linda Ford |
 | general manager | Ralph Roseman |
@@ -279,7 +336,9 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | James Haire |
 
 ## Orchestra
 
@@ -289,6 +348,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Gordon Crowe |
+| Writer | Paul Zindel |
 | assistant to mr. aronstein | Larry Metzler |
 | playwright | Paul Zindel |
 
@@ -320,10 +381,8 @@ After a humorous, but often bitter evening, Ceil demands that Anna be locked up.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

@@ -338,6 +338,167 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dude"
+      performer: "Al Moore"
+      person_id: "1642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Dunham Dancer"
+      performer: "Talley Beattey"
+      person_id: "102962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. Rosamond Johnson Singer; Messenger Boy"
+      performer: "Wilson Bradley"
+      person_id: "111875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Dunham Dancer"
+      performer: "Claude Brown"
+      person_id: "18758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. Rosamond Johnson Singer"
+      performer: "Rebecca Champion"
+      person_id: "91856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Dunham Dancer"
+      performer: "Rita Christiana"
+      person_id: "93458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Henchman"
+      performer: "Earl Edwards"
+      person_id: "26373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Dunham Dancer"
+      performer: "Lucille Ellis"
+      person_id: "69878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Henchman"
+      performer: "Maurice Ellis"
+      person_id: "77138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Dunham Dancer"
+      performer: "Lawaune Kennard"
+      person_id: "65240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. Rosamond Johnson Singer"
+      performer: "Fredye Marshall"
+      person_id: "37131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Imp; Katherine Dunham Dancer"
+      performer: "Alexander McDonald"
+      person_id: "2666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Dunham Dancer"
+      performer: "Roberta McLaurin"
+      person_id: "95071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. Rosamond Johnson Singer"
+      performer: "Arthur McLean"
+      person_id: "7179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Imp"
+      performer: "Jieno Moxzer"
+      person_id: "55359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Imp; Katherine Dunham Dancer"
+      performer: "Jiene Moxzer Harris"
+      person_id: "55358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Imp; Katherine Dunham Dancer"
+      performer: "Rajah Ohardieno"
+      person_id: "90983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Dunham Dancer"
+      performer: "Carmencita Romero"
+      person_id: "14648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Dunham Dancer"
+      performer: "Edith Ross"
+      person_id: "27180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Imp; Katherine Dunham Dancer"
+      performer: "Archie Savage"
+      person_id: "6482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Jones; J. Rosamond Johnson Singer"
+      performer: "Louis Sharp"
+      person_id: "69263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Devil's Messenger; J. Rosamond Johnson Singer"
+      performer: "Al Stokes"
+      person_id: "1687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. Rosamond Johnson Singer"
+      performer: "Laura Vaughns"
+      person_id: "65028"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -358,15 +519,65 @@ people:
       role: "musical director"
       name: "Max Meth"
       person_id: "77372"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Domenico Savino"
+      person_id: "23862"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Charles Cook"
+      person_id: "16114"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Fod Livingston"
+      person_id: "pbp-fodlivingston"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Nathan Van Cleve"
+      person_id: "pbp-nathanvancleve"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Hugh Martin"
+      person_id: "47705"
     - department: "direction"
       role: "director (staging)"
+      name: "George Balanchine"
+      person_id: "38332"
+    - department: "direction"
+      role: "Director"
+      name: "Albert Lewis"
+      person_id: "2146"
+    - department: "direction"
+      role: "Staging"
+      name: "George Balanchine"
+      person_id: "38332"
+    - department: "direction"
+      role: "Choreographer"
       name: "George Balanchine"
       person_id: "38332"
     - department: "design"
       role: "costume designer"
       name: "Boris Aronson"
       person_id: "12475"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+  producers:
+    - role: "Producer"
+      name: "Albert Lewis"
+      person_id: "2146"
+    - role: "Producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
   crew: []
   orchestra: []
   replacements: []
@@ -439,6 +650,7 @@ Cabin in the Sky is a musical with music by Vernon Duke,  book by Lynn Root, and
 | --- | --- |
 | Opened | 1940-10-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-03-08 |
 | Performances | 156 |
 | Intermissions | 1 |
@@ -457,7 +669,10 @@ No pre-Broadway engagement recorded.
 | "Little Joe" Jackson | Dooley Wilson |
 | Brother Green | J Rosamond Johnson |
 | Devil's Messenger | Al Stokes |
+| Devil's Messenger; J. Rosamond Johnson Singer | Al Stokes |
 | Domino Johnson | Dick Campbell |
+| Dr. Jones; J. Rosamond Johnson Singer | Louis Sharp |
+| Dude | Al Moore |
 | Ensemble/Other Roles | Talley Beattey |
 | Ensemble/Other Roles | Carmencita Romero |
 | Ensemble/Other Roles | Al Moore |
@@ -481,23 +696,43 @@ No pre-Broadway engagement recorded.
 | Fleetfoot | Milton Williams |
 | Georgia Brown | Katherine Dunham |
 | Imp | Jiene Moxzer Harris |
+| Imp | Jieno Moxzer |
+| Imp; Katherine Dunham Dancer | Alexander McDonald |
+| Imp; Katherine Dunham Dancer | Jiene Moxzer Harris |
+| Imp; Katherine Dunham Dancer | Archie Savage |
+| Imp; Katherine Dunham Dancer | Rajah Ohardieno |
 | J. Rosamond Johnson Singer | Wilson Bradley |
 | J. Rosamond Johnson Singer | Clarence Jacobs |
 | J. Rosamond Johnson Singer | Ella MacLashley |
 | J. Rosamond Johnson Singer | Eulabel Riley |
+| J. Rosamond Johnson Singer | Fredye Marshall |
 | J. Rosamond Johnson Singer | Helen Dowdy |
+| J. Rosamond Johnson Singer | Laura Vaughns |
+| J. Rosamond Johnson Singer | Arthur McLean |
+| J. Rosamond Johnson Singer | Rebecca Champion |
+| J. Rosamond Johnson Singer; Messenger Boy | Wilson Bradley |
 | John Henry | J Louis Johnson |
+| Katherine Dunham Dancer | Talley Beattey |
 | Katherine Dunham Dancer | Thomas Woosley |
 | Katherine Dunham Dancer | Candido Vicenti |
+| Katherine Dunham Dancer | Carmencita Romero |
+| Katherine Dunham Dancer | Claude Brown |
 | Katherine Dunham Dancer | Alexander McDonald |
+| Katherine Dunham Dancer | Edith Ross |
 | Katherine Dunham Dancer | Evelyn Pilcher |
 | Katherine Dunham Dancer | J Emanuel Vanderhans |
 | Katherine Dunham Dancer | Lavinia Williams |
+| Katherine Dunham Dancer | Lawaune Kennard |
+| Katherine Dunham Dancer | Lucille Ellis |
 | Katherine Dunham Dancer | Rajah Ohardieno |
+| Katherine Dunham Dancer | Rita Christiana |
+| Katherine Dunham Dancer | Roberta McLaurin |
 | Lily | Georgia Burke |
 | Lucifer, Jr. | Rex Ingram |
 | Petunia Jackson | Ethel Waters |
+| Second Henchman | Earl Edwards |
 | The Lawd's General | Todd Duncan |
+| Third Henchman | Maurice Ellis |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -505,10 +740,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Max Meth |
+| Orchestrator | Charles Cook, Domenico Savino, Fod Livingston, Nathan Van Cleve |
+| Vocal Arrangements | Hugh Martin |
 | lyricist | John La Touche |
 | musical director | Max Meth |
 | orchestrator | Domenico Savino |
@@ -518,17 +760,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Balanchine |
+| Director | Albert Lewis |
+| Staging | George Balanchine |
 | director (staging) | George Balanchine |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Boris Aronson |
+| Scenic Design | Boris Aronson |
 | costume designer | Boris Aronson |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Albert Lewis, Vinton Freedley |
 
 ## Stage Crew
 
@@ -542,6 +791,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a story "Little Joe" | Lynn Root |
+| Book | Lynn Root |
+| Lyrics | John Latouche |
+| Music | Vernon Duke |
 | theatre owner / operator | Martin Beck |
 
 ## Box Office

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-10-25"
   opening: "1967-11-06"
   closing: "1967-11-25"
 counts:
-  previews: null
+  previews: 12
   performances: 24
   intermissions: 0
 runtime_minutes: null
@@ -121,10 +121,50 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Phyllis"
+      performer: "Rose Arrick"
+      person_id: "96046"
+      covers: null
+      start: null
+      end: null
+    - character: "Leona Hastings"
+      performer: "Beverly Ballard"
+      person_id: "10920"
+      covers: null
+      start: null
+      end: null
+    - character: "Judith Hastings"
+      performer: "Mary Cooper"
+      person_id: "75683"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny Liken"
+      performer: "Joe Ponazecki"
+      person_id: "56470"
+      covers: null
+      start: null
+      end: null
+    - character: "Alan; Rudy Avarian"
+      performer: "Gregory Sierra"
+      person_id: "42010"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Hastings"
+      performer: "John Wardwell"
+      person_id: "58786"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Philip Rose"
+      person_id: "89832"
     - department: "design"
       role: "lighting designer"
       name: "Clarke Dunham"
@@ -137,6 +177,18 @@ people:
       role: "costume designer"
       name: "Pearl Somner"
       person_id: "88413"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leon Munier"
+      person_id: "66250"
+    - department: "design"
+      role: "Costume Design"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Clarke Dunham"
+      person_id: "18736"
   producers:
     - role: "producer"
       name: "David Wilde"
@@ -144,11 +196,32 @@ people:
     - role: "associate producer"
       name: "Selma Leichtling"
       person_id: "99239"
+    - role: "Producer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - role: "Producer"
+      name: "David Wilde"
+      person_id: "22419"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "George M. Steinbrenner III"
+      person_id: "39070"
+    - role: "Associate Producer"
+      name: "Selma Leichtling"
+      person_id: "99239"
   crew:
     - role: "production stage manager"
       name: "Leonard Auerbach"
       person_id: "66337"
     - role: "stage manager"
+      name: "Norman Shelly"
+      person_id: "85494"
+    - role: "Production Stage Manager"
+      name: "Leonard Auerbach"
+      person_id: "66337"
+    - role: "Stage Manager"
       name: "Norman Shelly"
       person_id: "85494"
   orchestra: []
@@ -182,11 +255,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -220,7 +290,8 @@ The Ninety Day Mistress is a 1967 sex comedy play. The original production starr
 | Field | Value |
 | --- | --- |
 | Opened | 1967-11-06 |
-| Previewed from | — |
+| Previewed from | 1967-10-25 |
+| Previews | 12 |
 | Closed | 1967-11-25 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -254,7 +325,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alan; Rudy Avarian | Gregory Sierra | Understudy/Swing |
+| Bill Hastings | John Wardwell | Understudy/Swing |
+| Danny Liken | Joe Ponazecki | Understudy/Swing |
+| Judith Hastings | Mary Cooper | Understudy/Swing |
+| Leona Hastings | Beverly Ballard | Understudy/Swing |
+| Phyllis | Rose Arrick | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -262,12 +344,17 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Philip Rose |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Pearl Somner |
+| Lighting Design | Clarke Dunham |
+| Scenic Design | Leon Munier |
 | costume designer | Pearl Somner |
 | lighting designer | Clarke Dunham |
 | scenic designer | Leon Munier |
@@ -276,6 +363,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Selma Leichtling |
+| Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
+| Producer | David Wilde, George M. Steinbrenner III, James M Nederlander, Philip Rose |
 | associate producer | Selma Leichtling |
 | press representative | Violet Welles |
 | producer | David Wilde |
@@ -284,6 +374,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Leonard Auerbach |
+| Stage Manager | Norman Shelly |
 | production stage manager | Leonard Auerbach |
 | stage manager | Norman Shelly |
 
@@ -295,6 +387,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | JJ Coyle |
 | playwright | JJ Coyle |
 
 ## Box Office
@@ -315,15 +408,13 @@ A woman, Leona, will only go out with men for ninety days. She picks up a man, D
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

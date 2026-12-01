@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-10-27"
   opening: "1975-10-30"
   closing: "1976-03-13"
 counts:
-  previews: null
+  previews: 3
   performances: 156
   intermissions: 0
 runtime_minutes: null
@@ -121,7 +121,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Henry Carr"
+      performer: "John Wood"
+      person_id: "82765"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "James Joyce"
+      performer: "John Bott"
+      person_id: "56935"
+      covers: null
+      start: null
+      end: null
+    - character: "Bennett; Vladimir Ilyich Ulyanov (Lenin)"
+      performer: "John Clarkson"
+      person_id: "57130"
+      covers: null
+      start: null
+      end: null
+    - character: "James Joyce"
+      performer: "Edward Earle"
+      person_id: "27837"
+      covers: null
+      start: null
+      end: null
+    - character: "Nadezhda Krupskaya"
+      performer: "Leila Martin"
+      person_id: "65848"
+      covers: null
+      start: null
+      end: null
+    - character: "Cecily Carruthers; Gwendolen Carr"
+      performer: "Kate McGregor Stewart"
+      person_id: "62085"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -129,16 +166,40 @@ people:
       role: "musical supervisor"
       name: "Grant Hossack"
       person_id: "41812"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Grant Hossack"
+      person_id: "41812"
     - department: "direction"
       role: "director"
       name: "Peter Wood"
       person_id: "89485"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Wood"
+      person_id: "89485"
+    - department: "direction"
+      role: "Movement Director"
+      name: "William Chappell"
+      person_id: "pbp-williamchappell"
     - department: "design"
       role: "scenic designer"
       name: "Carl Toms"
       person_id: "14402"
     - department: "design"
       role: "lighting designer"
+      name: "Robert Ornbo"
+      person_id: "94623"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Lighting Design"
       name: "Robert Ornbo"
       person_id: "94623"
   producers:
@@ -148,6 +209,15 @@ people:
     - role: "producer (in association with)"
       name: "Eddie Kulukundis"
       person_id: "26769"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
+      name: "Doris Cole Abrahams"
+      person_id: "pbp-doriscoleabrahams"
+    - role: "Producer"
+      name: "Burry Fredrik"
+      person_id: "13535"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
@@ -155,8 +225,18 @@ people:
     - role: "stage manager"
       name: "Susie Cordon"
       person_id: "102263"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
+      name: "Susie Cordon"
+      person_id: "102263"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "David Dukes"
+      person_id: "21685"
+      character: "Henry Carr"
 box_office:
   source: null
   first_week: null
@@ -187,7 +267,7 @@ awards:
     result: "won"
     recipient: "John Wood"
     recipient_type: "person"
-    person_id: "58856"
+    person_id: null
     productions:
       - "Travesties"
     production_ids:
@@ -231,11 +311,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -271,7 +348,8 @@ Travesties is a 1974 play by Tom Stoppard. It centres on the figure of Henry Car
 | Field | Value |
 | --- | --- |
 | Opened | 1975-10-30 |
-| Previewed from | — |
+| Previewed from | 1975-10-27 |
+| Previews | 3 |
 | Closed | 1976-03-13 |
 | Performances | 156 |
 | Intermissions | 0 |
@@ -294,6 +372,7 @@ No pre-Broadway engagement recorded.
 | Gwendolen Carr | Meg Wynn Owen |
 | Henry Carr | David Dukes |
 | Henry Carr | John Wood |
+| Henry Carr | John Wood |
 | James Joyce | Edward Earle |
 | James Joyce | James Booth |
 | Nadezhda Krupskaya | Frances Cuka |
@@ -305,24 +384,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bennett; Vladimir Ilyich Ulyanov (Lenin) | John Clarkson | Understudy/Swing |
+| Cecily Carruthers; Gwendolen Carr | Kate McGregor Stewart | Understudy/Swing |
+| James Joyce | Edward Earle | Understudy/Swing |
+| James Joyce | John Bott | Understudy/Swing |
+| Nadezhda Krupskaya | Leila Martin | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Henry Carr | David Dukes | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Grant Hossack |
 | musical supervisor | Grant Hossack |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Wood |
+| Movement Director | William Chappell |
 | director | Peter Wood |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carl Toms |
+| Lighting Design | Robert Ornbo |
+| Scenic Design | Carl Toms |
 | lighting designer | Robert Ornbo |
 | scenic designer | Carl Toms |
 
@@ -330,6 +427,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bud Westman, Solters &amp; Roskin, Inc. |
+| Producer | Burry Fredrik, David Merrick, Doris Cole Abrahams |
 | press representative | Bud Westman |
 | producer | David Merrick |
 | producer (in association with) | Eddie Kulukundis |
@@ -338,6 +437,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Susie Cordon |
 | production stage manager | Alan Hall |
 | stage manager | Susie Cordon |
 
@@ -349,6 +450,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Eddie Kulukundis, S. Spencer Davids |
+| Writer | Tom Stoppard |
 | playwright | Tom Stoppard |
 
 ## Box Office
@@ -383,14 +486,12 @@ Great days ... Zurich during the war. Refugees, spies, exiles, painters, poets, 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

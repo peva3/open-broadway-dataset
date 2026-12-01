@@ -136,6 +136,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bob; Harry"
+      performer: "Atlas and La Mar"
+      person_id: "pbp-atlasandlamar"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hanson"
+      performer: "Chester Bree"
+      person_id: "17530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carson; Ensemble"
+      performer: "Louis Delgado"
+      person_id: "69043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dillon; Ensemble"
+      performer: "Richard Macaleese"
+      person_id: "92941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; James Clarke"
+      performer: "Lewis Parker"
+      person_id: "67049"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -148,8 +183,16 @@ people:
       role: "music arranger"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Alfred Newman"
+      person_id: "3020"
     - department: "direction"
       role: "director"
+      name: "George Hale"
+      person_id: "38857"
+    - department: "direction"
+      role: "Director"
       name: "George Hale"
       person_id: "38857"
     - department: "design"
@@ -160,8 +203,22 @@ people:
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
+    - role: "Producer"
+      name: "Alex A Aarons"
+      person_id: "2565"
+    - role: "Producer"
       name: "Vinton Freedley"
       person_id: "107518"
   crew: []
@@ -229,6 +286,7 @@ sources:
 | --- | --- |
 | Opened | 1929-11-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-03-15 |
 | Performances | 144 |
 | Intermissions | 1 |
@@ -247,11 +305,16 @@ No pre-Broadway engagement recorded.
 | "Skippy" Dugan | Victor Moore |
 | Betty Boyd | Betty Starbuck |
 | Bob | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Bob; Harry | Atlas and La Mar |
 | Captain Denny | Robert Gleckler |
+| Carson; Ensemble | Louis Delgado |
 | Dillon | Richard Macaleese |
+| Dillon; Ensemble | Richard Macaleese |
 | Ensemble | Chester Bree |
 | Ensemble | Lewis Parker |
 | Ensemble | Louis Delgado |
+| Ensemble; Hanson | Chester Bree |
+| Ensemble; James Clarke | Lewis Parker |
 | Georgie | Ray Bolger |
 | Jack Mason | Jack Whiting |
 | Larry White | John Hamilton |
@@ -266,10 +329,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Alfred Newman |
 | music arranger | Robert Russell Bennett |
 | musical director | Alfred Newman |
 
@@ -277,12 +345,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Hale |
 | director | George Hale |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kiviette |
+| Scenic Design | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
@@ -290,6 +361,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Alex A Aarons, Vinton Freedley |
 | producer | Vinton Freedley |
 
 ## Stage Crew
@@ -304,6 +376,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Paul Gerard Smith |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
+| Music Arrangements | Robert Russell Bennett |
 | bookwriter | Paul Gerard Smith |
 
 ## Box Office

@@ -119,12 +119,28 @@ people:
       role: "bookwriter/lyricist"
       name: "Stanislaus Stange"
       person_id: "100827"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jay Blackton"
+      person_id: "53245"
     - department: "direction"
       role: "director (staging)"
       name: "Felix Brentano"
       person_id: "33602"
     - department: "direction"
       role: "choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
+    - department: "direction"
+      role: "Staging"
+      name: "Felix Brentano"
+      person_id: "33602"
+    - department: "direction"
+      role: "Choreographer"
       name: "George Balanchine"
       person_id: "38332"
     - department: "design"
@@ -135,8 +151,26 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
+      name: "Hans Bartsch"
+      person_id: "43091"
+    - role: "Producer"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
+    - role: "Producer"
       name: "Hans Bartsch"
       person_id: "43091"
   crew: []
@@ -237,6 +271,7 @@ English-language versions were successful on Broadway and in London, beginning i
 | --- | --- |
 | Opened | 1947-03-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-05-10 |
 | Performances | 69 |
 | Intermissions | 1 |
@@ -270,10 +305,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Jay Blackton |
+| Musical Director | Jay Blackton |
 | bookwriter/lyricist | Stanislaus Stange |
 | composer | Carl Weber |
 
@@ -281,6 +322,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Balanchine |
+| Staging | Felix Brentano |
 | choreographer | George Balanchine |
 | director (staging) | Felix Brentano |
 
@@ -288,6 +331,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Lucinda Ballard |
 | scenic designer | Jo Mielziner |
 
@@ -295,6 +341,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Hans Bartsch, John H. Del Bondio |
 | producer | Hans Bartsch |
 
 ## Stage Crew
@@ -309,6 +356,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| American Version | Hugh Stanislaus Stange |
+| Book | Leopold Jacobson, Rudolph Bernauer |
+| Music | Jay Blackton, Oscar Strauss |
+| Revised and Additional Lyrics | Bernard Hanighen |
+| Revision | Guy Bolton |
+| Source Material (from "Arms and the Man") | George Bernard Shaw |
 | bookwriter | Leopold Jacobson |
 | music (additional) | Jay Blackton |
 | source material (based on play) | George Bernard Shaw |

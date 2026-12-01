@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-10-18"
   opening: "1972-10-23"
   closing: "1977-06-12"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1972-10-23"
       end: "1977-06-12"
@@ -199,7 +199,165 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Betty Buckley"
+      person_id: "10514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joy Franz"
+      person_id: "60441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patti Karr"
+      person_id: "87352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Antonia Ellis"
+      person_id: "6339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Priscilla Lopez"
+      person_id: "90430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Rupert"
+      person_id: "79135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dean Pitchford"
+      person_id: "22587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lucie Lancaster"
+      person_id: "69785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Harney"
+      person_id: "9203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Samuel E Wright"
+      person_id: "98331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Vereen"
+      person_id: "9327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Irving Lee"
+      person_id: "48777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Northern J Calloway"
+      person_id: "85544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Field Marshall; The Head"
+      performer: "Roger Hamilton"
+      person_id: "95392"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Pippin"
+      performer: "Walter Willison"
+      person_id: "109369"
+      covers: null
+      start: null
+      end: null
+    - character: "Leading Player"
+      performer: "Northern J Calloway"
+      person_id: "85544"
+      covers: null
+      start: null
+      end: null
+    - character: "Berthe"
+      performer: "Lucie Lancaster"
+      person_id: "69785"
+      covers: null
+      start: null
+      end: null
+    - character: "Theo"
+      performer: "Will McMillan"
+      person_id: "110013"
+      covers: null
+      start: null
+      end: null
+    - character: "Dance Alternate"
+      performer: "Cheryl Clark"
+      person_id: "17493"
+      covers: null
+      start: null
+      end: null
+    - character: "Dance Alternate"
+      performer: "Roger Bigelow"
+      person_id: "95354"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles"
+      performer: "Roger Hamilton"
+      person_id: "95392"
+      covers: null
+      start: null
+      end: null
+    - character: "Catherine"
+      performer: "Ann Reinking"
+      person_id: "5393"
+      covers: null
+      start: null
+      end: null
+    - character: "Fastrada"
+      performer: "Candy Brown"
+      person_id: "14141"
+      covers: null
+      start: null
+      end: null
+    - character: "Leading Player"
+      performer: "Gene Foote"
+      person_id: "37935"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -219,8 +377,24 @@ people:
       role: "composer"
       name: "Stephen Schwartz"
       person_id: "101397"
+    - department: "music"
+      role: "Musical Director"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
     - department: "direction"
       role: "director/choreographer"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Director"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Choreographer"
       name: "Bob Fosse"
       person_id: "11992"
     - department: "design"
@@ -243,8 +417,35 @@ people:
       role: "scenic designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Wigs"
+      name: "Bob Kelly"
+      person_id: "12050"
   producers:
     - role: "producer"
+      name: "Stuart Ostrow"
+      person_id: "101861"
+    - role: "Producer"
       name: "Stuart Ostrow"
       person_id: "101861"
   crew:
@@ -254,6 +455,21 @@ people:
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "Production Stage Manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "Stage Manager"
+      name: "Lola Shumlin"
+      person_id: "68439"
+    - role: "Stage Manager"
+      name: "Paul Phillips"
+      person_id: "87907"
+    - role: "Production Stage Manager"
+      name: "Edward Preston"
+      person_id: "28222"
+    - role: "Stage Manager"
+      name: "Herman Magidson"
+      person_id: "46818"
   orchestra:
     - instrument: "woodwinds"
       performer: "Daniel Trimboli"
@@ -283,7 +499,187 @@ people:
       performer: "Tony Salvatori"
       person_id: "105960"
       chair: null
-  replacements: []
+    - instrument: "Brass"
+      performer: "Irving Berger"
+      person_id: "48722"
+      chair: null
+    - instrument: "Brass"
+      performer: "Kenny Rupp"
+      person_id: "pbp-kennyrupp"
+      chair: null
+    - instrument: "Brass"
+      performer: "Doug Norris"
+      person_id: "pbp-dougnorris"
+      chair: null
+    - instrument: "Brass"
+      performer: "Eddie Bert"
+      person_id: "pbp-eddiebert"
+      chair: null
+    - instrument: "Brass"
+      performer: "Arthur Goldstein"
+      person_id: "pbp-arthurgoldstein"
+      chair: null
+    - instrument: "Brass"
+      performer: "Tony Salvatori"
+      person_id: "105960"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Michael Fleming"
+      person_id: "pbp-michaelfleming"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Charles Macey"
+      person_id: "pbp-charlesmacey"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Don Thomas"
+      person_id: "24122"
+      chair: null
+    - instrument: "Harp"
+      performer: "Nancy Brennand"
+      person_id: "83431"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Michael Alterman"
+      person_id: "pbp-michaelalterman"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Edward Strauss"
+      person_id: "28320"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bernie Karl"
+      person_id: "pbp-berniekarl"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Stanley Koor"
+      person_id: "pbp-stanleykoor"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Maurice Mark"
+      person_id: "77192"
+      chair: null
+    - instrument: "Strings"
+      performer: "Ronald Lipscomb"
+      person_id: "pbp-ronaldlipscomb"
+      chair: null
+    - instrument: "Strings"
+      performer: "Fred Manzella"
+      person_id: "36536"
+      chair: null
+    - instrument: "Strings"
+      performer: "Al Fishman"
+      person_id: "pbp-alfishman"
+      chair: null
+    - instrument: "Strings"
+      performer: "Maurice Bialkin"
+      person_id: "pbp-mauricebialkin"
+      chair: null
+    - instrument: "Strings"
+      performer: "Marvin Morgenstern"
+      person_id: "75483"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Daniel Trimboli"
+      person_id: "21080"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "John Campo"
+      person_id: "57068"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Sampson Giat"
+      person_id: "pbp-sampsongiat"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Seymour Red Press"
+      person_id: "99389"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Larry Merritt"
+      person_id: "64753"
+      character: "Beggar"
+    - role: "Replacement Performer"
+      name: "Dorothy Stickney"
+      person_id: "25414"
+      character: "Berthe"
+    - role: "Replacement Performer"
+      name: "Fay Sappington"
+      person_id: "33529"
+      character: "Berthe; Berthe"
+    - role: "Replacement Performer"
+      name: "Joy Franz"
+      person_id: "60441"
+      character: "Catherine"
+    - role: "Replacement Performer"
+      name: "Eileen Casey"
+      person_id: "28730"
+      character: "Dance Alternate"
+    - role: "Replacement Performer"
+      name: "Andy Keyser"
+      person_id: "4880"
+      character: "Dance Alternate"
+    - role: "Replacement Performer"
+      name: "Jill Owens"
+      person_id: "55400"
+      character: "Dance Alternate"
+    - role: "Replacement Performer"
+      name: "Mitzi Hamilton"
+      person_id: "81232"
+      character: "Fastrada"
+    - role: "Replacement Performer"
+      name: "Danny Beard"
+      person_id: "21147"
+      character: "Leading Player"
+    - role: "Replacement Performer"
+      name: "Justin Ross"
+      person_id: "61597"
+      character: "Lewis"
+    - role: "Replacement Performer"
+      name: "Laurent Giroux"
+      person_id: "65152"
+      character: "Noble"
+    - role: "Replacement Performer"
+      name: "Chet Walker"
+      person_id: "17577"
+      character: "Peasant"
+    - role: "Replacement Performer"
+      name: "Dean Pitchford"
+      person_id: "22587"
+      character: "Pippin; Pippin"
+    - role: "Replacement Performer"
+      name: "Vicki Frederick"
+      person_id: "107097"
+      character: "Player"
+    - role: "Replacement Performer"
+      name: "Denise Pence"
+      person_id: "22977"
+      character: "Player"
+    - role: "Replacement Performer"
+      name: "Kathrynann Wright"
+      person_id: "62698"
+      character: "Player"
+    - role: "Replacement Performer"
+      name: "Patti D'Beck"
+      person_id: "87343"
+      character: "Player"
+    - role: "Replacement Performer"
+      name: "Sally Neal"
+      person_id: "97962"
+      character: "Player"
+    - role: "Replacement Performer"
+      name: "Sandahl Bergman"
+      person_id: "98440"
+      character: "Player"
+    - role: "Replacement Performer"
+      name: "Kenneth Urmston"
+      person_id: "63466"
+      character: "Sword Bearer"
+    - role: "Replacement Performer"
+      name: "David Dewlow"
+      person_id: "pbp-daviddewlow"
+      character: "Theo"
 box_office:
   source: null
   first_week: null
@@ -478,11 +874,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -506,7 +900,7 @@ sources:
 
 # Pippin
 
-*Original musical · opened 23 October 1972 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 23 October 1972 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -519,12 +913,13 @@ Ben Vereen and Patina Miller won Tony Awards for their portrayals of the Leading
 | Field | Value |
 | --- | --- |
 | Opened | 1972-10-23 |
-| Previewed from | — |
+| Previewed from | 1972-10-18 |
+| Previews | unknown |
 | Closed | 1977-06-12 |
 | Performances | 1,944 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -544,6 +939,7 @@ No pre-Broadway engagement recorded.
 | Dance Alternate | Roger A Bigelow |
 | Fastrada | Leland Palmer |
 | Field Marshall | Roger Hamilton |
+| Field Marshall; The Head | Roger Hamilton |
 | Leading Player | Northern J Calloway |
 | Leading Player | Ben Vereen |
 | Lewis | Christopher Chadman |
@@ -559,17 +955,69 @@ No pre-Broadway engagement recorded.
 | Player | Pamela Sousa |
 | Theo | Will McMillan |
 | Theo | Shane Nickerson |
+| Unnamed role | Betty Buckley |
+| Unnamed role | Dean Pitchford |
+| Unnamed role | Irving Lee |
+| Unnamed role | Joy Franz |
+| Unnamed role | Antonia Ellis |
+| Unnamed role | Lucie Lancaster |
+| Unnamed role | Michael Rupert |
+| Unnamed role | Northern J Calloway |
+| Unnamed role | Patti Karr |
+| Unnamed role | Priscilla Lopez |
+| Unnamed role | Ben Harney |
+| Unnamed role | Ben Vereen |
+| Unnamed role | Samuel E Wright |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Berthe | Lucie Lancaster | Understudy/Swing |
+| Catherine | Ann Reinking | Understudy/Swing |
+| Charles | Roger Hamilton | Understudy/Swing |
+| Dance Alternate | Cheryl Clark | Understudy/Swing |
+| Dance Alternate | Roger Bigelow | Understudy/Swing |
+| Fastrada | Candy Brown | Understudy/Swing |
+| Leading Player | Gene Foote | Understudy/Swing |
+| Leading Player | Northern J Calloway | Understudy/Swing |
+| Pippin | Walter Willison | Understudy/Swing |
+| Theo | Will McMillan | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beggar | Larry Merritt | Replacement Performer |
+| Berthe | Dorothy Stickney | Replacement Performer |
+| Berthe; Berthe | Fay Sappington | Replacement Performer |
+| Catherine | Joy Franz | Replacement Performer |
+| Dance Alternate | Eileen Casey | Replacement Performer |
+| Dance Alternate | Andy Keyser | Replacement Performer |
+| Dance Alternate | Jill Owens | Replacement Performer |
+| Fastrada | Mitzi Hamilton | Replacement Performer |
+| Leading Player | Danny Beard | Replacement Performer |
+| Lewis | Justin Ross | Replacement Performer |
+| Noble | Laurent Giroux | Replacement Performer |
+| Peasant | Chet Walker | Replacement Performer |
+| Pippin; Pippin | Dean Pitchford | Replacement Performer |
+| Player | Vicki Frederick | Replacement Performer |
+| Player | Denise Pence | Replacement Performer |
+| Player | Kathrynann Wright | Replacement Performer |
+| Player | Patti D'Beck | Replacement Performer |
+| Player | Sally Neal | Replacement Performer |
+| Player | Sandahl Bergman | Replacement Performer |
+| Sword Bearer | Kenneth Urmston | Replacement Performer |
+| Theo | David Dewlow | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Stanley Lebowsky |
+| Orchestrations | Ralph Burns |
 | composer | Stephen Schwartz |
 | dance music arranger | John Berkman |
 | musical director | Stanley Lebowsky |
@@ -579,12 +1027,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Bob Fosse |
+| Director | Bob Fosse |
 | director/choreographer | Bob Fosse |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Ernest Adler |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Tony Walton |
+| Sound Design | Abe Jacob |
+| Wigs | Bob Kelly |
 | costume designer | Patricia Zipprodt |
 | hair designer | Ernest Adler |
 | lighting designer | Jules Fisher |
@@ -595,6 +1051,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, Jeffrey Ash, The Blaine Thompson Agency |
+| Assistant to the General Managers | Nancy Simmons |
+| Casting Consultant | Michael Shurtleff |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Solters / Sabinson / Roskin Inc. |
+| Press Representative | Cheryl Sue Dolby, Milly Schoenbaum |
+| Producer | Stuart Ostrow |
 | advertising | Ingram Ash |
 | assistant to the general managers | Nancy Simmons |
 | casting consultant | Michael Shurtleff |
@@ -607,6 +1070,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Edward Preston, Phil Friedman |
+| Stage Manager | Herman Magidson, Lola Shumlin, Paul Phillips |
 | production stage manager | Phil Friedman |
 | stage manager | Lola Shumlin |
 
@@ -614,6 +1079,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Brass | Arthur Goldstein, Doug Norris, Eddie Bert, Irving Berger, Kenny Rupp, Tony Salvatori |
+| Guitars | Charles Macey, Don Thomas, Michael Fleming |
+| Harp | Nancy Brennand |
+| Keyboards | Edward Strauss, Michael Alterman |
+| Percussion | Bernie Karl, Maurice Mark, Stanley Koor |
+| Strings | Al Fishman, Fred Manzella, Marvin Morgenstern, Maurice Bialkin, Ronald Lipscomb |
+| Woodwinds | Daniel Trimboli, John Campo, Sampson Giat, Seymour Red Press |
 | brass | Tony Salvatori |
 | guitars | Don Thomas |
 | harp | Nancy Brennand |
@@ -626,6 +1098,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| (Uncredited) Book | Bob Fosse |
+| Artwork logo | Tony Walton |
+| Assistant to Mr. Adler | Romaine Green |
+| Assistant to Mr. Fosse | Kathryn Doby, Louise Quick |
+| Assistant to Mr. Jacob | Dennis Purcell |
+| Assistant to Ms. Zipprodt | Whitney Blausen |
+| Book | Roger O Hirson |
+| Dance Arrangements | John Berkman |
+| Dance Captain | Kathryn Doby |
+| Lyrics | Stephen Schwartz |
+| Music | Stephen Schwartz |
+| Music Contractor | Mel Rodnon |
+| Music Preparation Supervisor | Al Miller, Mathilde Pincus |
 | assistant to mr. adler | Romaine Green |
 | assistant to mr. fosse | Louise Quick |
 | assistant to mr. jacob | Dennis Purcell |
@@ -674,13 +1159,12 @@ Widowed farm-owner Catherine finds him on the street, and is genuinely attracted
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

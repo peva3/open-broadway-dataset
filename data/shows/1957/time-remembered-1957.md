@@ -170,12 +170,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Prince Albert"
+      performer: "Richard Burton"
+      person_id: "92567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Duchess of Pont-Au-Bronc"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Urey Krasnopolsky"
+      person_id: "106452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Ice Cream Man"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Vernon Duke"
+      person_id: "106998"
+    - department: "music"
+      role: "Lyrics and Orchestrations by"
+      name: "Vernon Duke"
+      person_id: "106998"
+    - department: "music"
+      role: "Incidental Music"
       name: "Vernon Duke"
       person_id: "106998"
     - department: "direction"
@@ -186,6 +222,10 @@ people:
       role: "assistant to the director"
       name: "Todd Bolender"
       person_id: "105216"
+    - department: "direction"
+      role: "Staging"
+      name: "Albert Marre"
+      person_id: "2158"
     - department: "design"
       role: "costume designer"
       name: "Miles White"
@@ -194,6 +234,18 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -201,6 +253,9 @@ people:
     - role: "producer (in association with)"
       name: "Milton Sperling"
       person_id: "80147"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "assistant stage manager"
       name: "E W Swackhamer"
@@ -211,8 +266,36 @@ people:
     - role: "stage manager"
       name: "Robert Fitzsimmons"
       person_id: "94104"
+    - role: "Production Stage Manager"
+      name: "George Hamlin"
+      person_id: "38860"
+    - role: "Stage Manager"
+      name: "Robert Fitzsimmons"
+      person_id: "94104"
+    - role: "Assistant Stage Manager"
+      name: "E W Swackhamer"
+      person_id: "26248"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ellen Madison"
+      person_id: "29964"
+      character: "Amanda"
+    - role: "Replacement Performer"
+      name: "Reuben Singer"
+      person_id: "92294"
+      character: "Ferdinand"
+    - role: "Replacement Performer"
+      name: "Cavada Humphrey"
+      person_id: "15536"
+      character: "The Duchess of Pont-Au-Bronc"
+    - role: "Replacement Performer"
+      name: "Stanley Grover"
+      person_id: "100885"
+      character: "The Taxi Driver"
 box_office:
   source: null
   first_week: null
@@ -243,7 +326,7 @@ awards:
     result: "nominated"
     recipient: "Richard Burton"
     recipient_type: "person"
-    person_id: "92566"
+    person_id: null
     productions:
       - "Time Remembered"
     production_ids:
@@ -258,7 +341,7 @@ awards:
     result: "won"
     recipient: "Helen Hayes"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-helenhayes"
     productions:
       - "Time Remembered"
     production_ids:
@@ -322,7 +405,7 @@ awards:
     result: "nominated"
     recipient: "Oliver Smith"
     recipient_type: "person"
-    person_id: null
+    person_id: "85993"
     productions:
       - "Brigadoon"
       - "Carousel"
@@ -395,6 +478,7 @@ sources:
 | --- | --- |
 | Opened | 1957-11-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-06-28 |
 | Performances | 248 |
 | Intermissions | 0 |
@@ -420,16 +504,20 @@ No pre-Broadway engagement recorded.
 | Germain | Truman Gaige |
 | Lord Hector | Glenn Anders |
 | Prince Albert | Richard Burton |
+| Prince Albert | Richard Burton |
 | The Cellist | Emil Borsody |
 | The Duchess of Pont-Au-Bronc | Cavada Humphrey |
 | The Duchess of Pont-Au-Bronc | "i" Helen Hayes |
+| The Duchess of Pont-Au-Bronc | Helen Hayes |
 | The Ice Cream Man | Le Roi Operti |
+| The Ice Cream Man | LeRoi Operti |
 | The Landlord | Frederic Warriner |
 | The Pianist | Edmund Horn |
 | The Singer | Stanley Grover |
 | The Taxi Driver | George Ebeling |
 | The Violinist | Seymour Miroff |
 | Theophilus | Frederick Rolf |
+| Unnamed role | Urey Krasnopolsky |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -437,16 +525,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amanda | Ellen Madison | Replacement Performer |
+| Ferdinand | Reuben Singer | Replacement Performer |
+| The Duchess of Pont-Au-Bronc | Cavada Humphrey | Replacement Performer |
+| The Taxi Driver | Stanley Grover | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Vernon Duke |
+| Lyrics and Orchestrations by | Vernon Duke |
 | composer (incidental music) | Vernon Duke |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Albert Marre |
 | assistant to the director | Todd Bolender |
 | director (staging) | Albert Marre |
 
@@ -454,6 +554,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Lighting Design | Feder |
+| Scenic Design | Oliver Smith |
 | costume designer | Miles White |
 | scenic designer | Oliver Smith |
 
@@ -461,6 +564,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ben Rosenberg, Morton Gottlieb |
+| General Manager | Victor Samrock |
+| Press Assistant | Mae Lyons |
+| Press Associate | Reginald Denenholz, Walter Alford |
+| Press Representative | William Fields |
+| Producer | The Playwrights' Company |
 | company manager | Morton Gottlieb |
 | general manager | Victor Samrock |
 | press assistant | Mae Lyons |
@@ -473,6 +582,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | E W Swackhamer |
+| Production Stage Manager | George Hamlin, James S Gelb |
+| Stage Manager | Robert Fitzsimmons |
 | assistant stage manager | E W Swackhamer |
 | production stage manager | James Gelb |
 | stage manager | Robert Fitzsimmons |
@@ -485,6 +597,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| English Version | Patricia Moyes |
+| Music Contractor | Morris Stonzek |
+| Pianist | Edmund Horn |
+| Produced in Association With | Milton Sperling |
+| Writer | Jean Anouilh |
 | assistant to mr. smith | Robert O'Hearn |
 | assistant to mr. white | Florence Klotz |
 | music contractor | Morris Stonzek |

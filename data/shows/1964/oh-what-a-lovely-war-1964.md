@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-09-29"
   opening: "1964-09-30"
   closing: "1965-01-16"
 counts:
-  previews: null
+  previews: 1
   performances: 125
   intermissions: 1
 runtime_minutes: null
@@ -156,12 +156,86 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sir Douglas Haig"
+      performer: "George Sewell"
+      person_id: "39388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Signaller; Russia"
+      performer: "Frank Coda"
+      person_id: "35306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assassin; French Captain"
+      performer: "Richard Curnock"
+      person_id: "92635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irish Private; Luxembourg Signaller; Russia"
+      performer: "Larry Dann"
+      person_id: "64672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belgium; Moltke"
+      performer: "Colin Kemball"
+      person_id: "19325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "France; French Lieutenant"
+      performer: "Murray Melvin"
+      person_id: "83050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "England; Sir John French; The Padre"
+      performer: "Brian Murphy"
+      person_id: "12917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "German Officer; Kaiser; Sir Henry Wilson"
+      performer: "Ian Paterson"
+      person_id: "47951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drill Sergeant; General Lanrezac; Master of Ceremonies"
+      performer: "Victor Spinetti"
+      person_id: "107244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irish Standard Bearer; Swimmer"
+      performer: "Bob Stevenson"
+      person_id: "12159"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Shepard Coleman"
+      person_id: "99747"
+    - department: "music"
+      role: "Musical Director"
       name: "Shepard Coleman"
       person_id: "99747"
     - department: "direction"
@@ -172,6 +246,14 @@ people:
       role: "director"
       name: "Joan Littlewood"
       person_id: "55957"
+    - department: "direction"
+      role: "Director"
+      name: "Joan Littlewood"
+      person_id: "55957"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Bob Stevenson"
+      person_id: "12159"
     - department: "design"
       role: "scenic designer"
       name: "John Bury"
@@ -180,12 +262,39 @@ people:
       role: "costume designer"
       name: "Una Collins"
       person_id: "106412"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Costume Design"
+      name: "Una Collins"
+      person_id: "106412"
   producers:
     - role: "producer"
       name: "Gerry Raffles"
       person_id: "40123"
+    - role: "Producer"
+      name: "Theatre Workshop, Inc."
+      person_id: "pbp-theatreworkshopinc"
+    - role: "Original Producer"
+      name: "Theatre Workshop, Inc."
+      person_id: "pbp-theatreworkshopinc"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
+      name: "Gerry Raffles"
+      person_id: "40123"
   crew:
     - role: "stage manager"
+      name: "Jerry Adler"
+      person_id: "54877"
+    - role: "Stage Manager"
       name: "Jerry Adler"
       person_id: "54877"
   orchestra: []
@@ -282,7 +391,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -321,7 +429,8 @@ Oh! What a Lovely War was released by Paramount Pictures on 10 April 1969, and r
 | Field | Value |
 | --- | --- |
 | Opened | 1964-09-30 |
-| Previewed from | — |
+| Previewed from | 1964-09-29 |
+| Previews | 1 |
 | Closed | 1965-01-16 |
 | Performances | 125 |
 | Intermissions | 1 |
@@ -337,10 +446,19 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Assassin; French Captain | Richard Curnock |
+| Belgium; Moltke | Colin Kemball |
+| Drill Sergeant; General Lanrezac; Master of Ceremonies | Victor Spinetti |
 | England/Sir John French/The Padre | Brian Murphy |
+| England; Sir John French; The Padre | Brian Murphy |
+| English Signaller; Russia | Frank Coda |
+| France; French Lieutenant | Murray Melvin |
 | French Captain | Richard Curnock |
 | French Lieutenant | Murray Melvin |
 | Gendarme | Peter Dalton |
+| German Officer; Kaiser; Sir Henry Wilson | Ian Paterson |
+| Irish Private; Luxembourg Signaller; Russia | Larry Dann |
+| Irish Standard Bearer; Swimmer | Bob Stevenson |
 | Kaiser | Ian Paterson |
 | Kaiser/Sir Douglas Haig | George Sewell |
 | Master of Ceremonies | Victor Spinetti |
@@ -354,6 +472,7 @@ No pre-Broadway engagement recorded.
 | Performer | Reid Shelton |
 | Russia | Frank Coda |
 | Russia/Luxembourg Signaller/Irish Private | Larry Dann |
+| Sir Douglas Haig | George Sewell |
 | Swimmer/Irish Standard Bearer | Bob Stevenson |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -362,16 +481,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Shepard Coleman |
 | musical director | Shepard Coleman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Bob Stevenson |
+| Director | Joan Littlewood |
 | choreographer | Bob Stevenson |
 | director | Joan Littlewood |
 
@@ -379,6 +505,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Una Collins |
+| Lighting Design | John Bury |
+| Scenic Design | John Bury |
 | costume designer | Una Collins |
 | scenic designer | John Bury |
 
@@ -386,6 +515,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
+| Original Producer | Theatre Workshop, Inc. |
+| Press Representative | Maurice Turet |
+| Producer | David Merrick, Gerry Raffles, Theatre Workshop, Inc. |
 | press representative | Maurice Turet |
 | producer | Gerry Raffles |
 
@@ -393,6 +527,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Jerry Adler |
 | stage manager | Jerry Adler |
 
 ## Orchestra
@@ -403,6 +538,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Charles Chilton, Theatre Workshop, Inc. |
+| Featured Songs | Bingham and Greene, Murphy and David, Valliant and Couturier |
+| Featured Songs with Lyrics | Lena Gulibert Ford, Stoddard King |
+| Music Arrangements | Alfred Ralston |
 | bookwriter | Inc. Theatre Workshop |
 | music arrangements | Alfred Ralston |
 | production design (supervision) | Klaus Holm |
@@ -442,7 +581,6 @@ Jack notices with disgust that after three years of fighting, he is back where h
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

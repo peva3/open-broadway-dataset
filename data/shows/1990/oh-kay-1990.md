@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-10-16"
   opening: "1990-11-01"
   closing: "1991-04-14"
 counts:
-  previews: null
+  previews: 35
   performances: 77
   intermissions: 1
 runtime_minutes: null
@@ -233,7 +233,134 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Reverend Alphonse DuGrasse"
+      performer: "Alexander Barton"
+      person_id: "2578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "B.J.; Ensemble"
+      performer: "Keith Robert Bennett"
+      person_id: "63016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Floyd"
+      performer: "Frederick J Boothe"
+      person_id: "36947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constance DuGrasse"
+      performer: "Tamara Tunie"
+      person_id: "102998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Natalie Oliver"
+      person_id: "pbp-natalieoliver"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chauffeur; Ensemble"
+      performer: "Byron Easley"
+      person_id: "13632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jake; Waiter"
+      performer: "Frantz Hall"
+      person_id: "36240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly Greene"
+      performer: "Kyme"
+      person_id: "pbp-kyme"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Winter"
+      performer: "Brian Stokes Mitchell"
+      person_id: "12956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ron Richardson"
+      person_id: "95680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Zeke"
+      performer: "Ken Roberson"
+      person_id: "63223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Nick; Sam"
+      performer: "David Preston Sharp"
+      person_id: "22157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rae Dawn Chong"
+      person_id: "pbp-raedawnchong"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Melissa Haizlip"
+      person_id: "78101"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Ken Leigh Rogers"
+      person_id: "63184"
+      covers: null
+      start: null
+      end: null
+    - character: "Kay Jones"
+      performer: "Tamara Tunie"
+      person_id: "102998"
+      covers: null
+      start: null
+      end: null
+    - character: "Constance DuGrasse"
+      performer: "Karen E Fraction"
+      person_id: "61775"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Shorty\" McGee; Janson; Reverend Alphonse DuGrasse"
+      performer: "Fracaswell Hyman"
+      person_id: "34480"
+      covers: null
+      start: null
+      end: null
+    - character: "Dolly Greene"
+      performer: "Sharon Moore"
+      person_id: "99539"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -253,12 +380,36 @@ people:
       role: "vocal music arranger"
       name: "Tom Fay"
       person_id: "105383"
+    - department: "music"
+      role: "Musical Director"
+      name: "Tom Fay"
+      person_id: "105383"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Arnold Goland"
+      person_id: "6709"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Tom Fay"
+      person_id: "105383"
     - department: "direction"
       role: "director"
       name: "Dan Siretta"
       person_id: "20749"
     - department: "direction"
       role: "assistant choreographer"
+      name: "Ken Leigh Rogers"
+      person_id: "63184"
+    - department: "direction"
+      role: "Director"
+      name: "Dan Siretta"
+      person_id: "20749"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dan Siretta"
+      person_id: "20749"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "Ken Leigh Rogers"
       person_id: "63184"
     - department: "design"
@@ -281,11 +432,40 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kenneth Foy"
+      person_id: "63339"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jan Nebozenko"
+      person_id: "52422"
+    - department: "design"
+      role: "Hair Design"
+      name: "Robert DiNiro"
+      person_id: "93984"
   producers:
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
     - role: "executive producer"
+      name: "Natalie Lloyd"
+      person_id: "83827"
+    - role: "Associate Producer"
+      name: "Leo K Cohen"
+      person_id: "66092"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Executive Producer"
       name: "Natalie Lloyd"
       person_id: "83827"
   crew:
@@ -298,6 +478,15 @@ people:
     - role: "stage manager"
       name: "Tracy Crum"
       person_id: "106066"
+    - role: "Production Stage Manager"
+      name: "Harold Goldfaden"
+      person_id: "43288"
+    - role: "Stage Manager"
+      name: "Tracy Crum"
+      person_id: "106066"
+    - role: "Assistant Stage Manager"
+      name: "Jim Semmelman"
+      person_id: "55554"
   orchestra:
     - instrument: "violin iii"
       performer: "Andy Stein"
@@ -362,6 +551,82 @@ people:
     - instrument: "trumpet i"
       performer: "Wilmer Wise"
       person_id: "111866"
+      chair: null
+    - instrument: "Violin I"
+      performer: "Suzanne Ornstein"
+      person_id: "102367"
+      chair: null
+    - instrument: "Bass"
+      performer: "Linc Milliman"
+      person_id: "67703"
+      chair: null
+    - instrument: "Cello I"
+      performer: "Garfield Moore"
+      person_id: "37605"
+      chair: null
+    - instrument: "Cello II"
+      performer: "Rachael Steurmann"
+      person_id: "90821"
+      chair: null
+    - instrument: "Drums"
+      performer: "Tony Tedesco"
+      person_id: "105979"
+      chair: null
+    - instrument: "Guitar, Banjo"
+      performer: "Rick Loewus"
+      person_id: "93336"
+      chair: null
+    - instrument: "Horn I"
+      performer: "Anthony Cecere"
+      person_id: "6143"
+      chair: null
+    - instrument: "Horn II"
+      performer: "Virginia Benz"
+      person_id: "107794"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Martin Grupp"
+      person_id: "75266"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Morty Bullman"
+      person_id: "81959"
+      chair: null
+    - instrument: "Trumpet I"
+      performer: "Wilmer Wise"
+      person_id: "111866"
+      chair: null
+    - instrument: "Trumpet II"
+      performer: "Jeffrey Kievit"
+      person_id: "54311"
+      chair: null
+    - instrument: "Trumpet III"
+      performer: "Danny Cahn"
+      person_id: "21152"
+      chair: null
+    - instrument: "Viola I"
+      performer: "Maxine Roach"
+      person_id: "77505"
+      chair: null
+    - instrument: "Viola II"
+      performer: "Crystal Garner"
+      person_id: "20077"
+      chair: null
+    - instrument: "Violin II"
+      performer: "Peter Dimitriades"
+      person_id: "89110"
+      chair: null
+    - instrument: "Violin III"
+      performer: "Andy Stein"
+      person_id: "4908"
+      chair: null
+    - instrument: "Violin IV"
+      performer: "Martin Agee"
+      person_id: "75206"
+      chair: null
+    - instrument: "Drums"
+      performer: "Ted Sommer"
+      person_id: "103284"
       chair: null
   replacements: []
 box_office:
@@ -492,11 +757,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -534,7 +796,8 @@ The musical opened on Broadway in 1926, starring Gertrude Lawrence and Victor Mo
 | Field | Value |
 | --- | --- |
 | Opened | 1990-11-01 |
-| Previewed from | — |
+| Previewed from | 1990-10-16 |
+| Previews | 35 |
 | Closed | 1991-04-14 |
 | Performances | 77 |
 | Intermissions | 1 |
@@ -552,9 +815,13 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "Shorty" McGee | Helmar Augustus Cooper |
 | B.J. | Keith Robert Bennett |
+| B.J.; Ensemble | Keith Robert Bennett |
 | Billy Lyles | Gregg Burge |
 | Chauffeur | Byron Easley |
+| Chauffeur; Ensemble | Byron Easley |
+| Constance DuGrasse | Tamara Tunie |
 | Constance DuGrasse | Tamara Tunie Bouquett |
+| Dolly Greene | Kyme |
 | Ensemble | Cheryl Burr |
 | Ensemble | Elise Neal |
 | Ensemble | Frantz Hall |
@@ -569,8 +836,13 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robert Fowler |
 | Ensemble | Robert H Fowler |
 | Ensemble | Sharon Moore |
+| Ensemble; Floyd | Frederick J Boothe |
+| Ensemble; Jake; Waiter | Frantz Hall |
+| Ensemble; Nick; Sam | David Preston Sharp |
+| Ensemble; Zeke | Ken Roberson |
 | Janson | Mark Kenneth Smaltz |
 | Jimmy Winter | Brian Mitchell |
+| Jimmy Winter | Brian Stokes Mitchell |
 | Joe | Fracaswell Hyman |
 | Kay Jones | Angela Teek |
 | Larry Potter | Kevin Ramsey |
@@ -578,18 +850,36 @@ No pre-Broadway engagement recorded.
 | Performer | Ken Leigh Rogers |
 | Performer | Melissa Haizlip |
 | Rev. Alphonse DuGrasse | Alexander Barton |
+| Reverend Alphonse DuGrasse | Alexander Barton |
 | The Duke | Stanley Wayne Mathis |
+| Unnamed role | Ron Richardson |
+| Unnamed role | Natalie Oliver |
+| Unnamed role | Rae Dawn Chong |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Shorty" McGee; Janson; Reverend Alphonse DuGrasse | Fracaswell Hyman | Understudy/Swing |
+| Constance DuGrasse | Karen E Fraction | Understudy/Swing |
+| Dolly Greene | Sharon Moore | Understudy/Swing |
+| Kay Jones | Tamara Tunie | Understudy/Swing |
+| Swing | Ken Leigh Rogers | Understudy/Swing |
+| Swing | Melissa Haizlip | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Arnold Goland |
+| Musical Director | Tom Fay |
+| Vocal Arrangements | Tom Fay |
 | composer | George Gershwin |
 | dance music arranger | Donald Johnston |
 | orchestrator | Arnold Goland |
@@ -599,6 +889,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Ken Leigh Rogers |
+| Choreographer | Dan Siretta |
+| Director | Dan Siretta |
 | assistant choreographer | Ken Leigh Rogers |
 | director | Dan Siretta |
 
@@ -606,6 +899,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Robert DiNiro |
+| Lighting Design | Craig Miller |
+| Scenic Design | Kenneth Foy |
+| Sound Design | Jan Nebozenko |
 | costume designer | Theoni V Aldredge |
 | hair designer | Robert DiNiro |
 | lighting designer | Craig Miller |
@@ -616,6 +914,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| Associate Producer | Leo K Cohen |
+| Casting | Warren Pincus |
+| Executive Producer | Natalie Lloyd |
+| General Manager | Leo K Cohen |
+| General Press Representative | Joshua Ellis |
+| Marketing Consultant | Delphine Lester |
+| Producer | David Merrick |
 | advertising | LeDonne  Wilner |
 | casting | Warren Pincus |
 | executive producer | Natalie Lloyd |
@@ -628,6 +934,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jim Semmelman |
+| Production Stage Manager | Harold Goldfaden |
+| Stage Manager | Tracy Crum |
 | assistant stage manager | Jim Semmelman |
 | production stage manager | Harold Goldfaden |
 | stage manager | Tracy Crum |
@@ -636,6 +945,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Linc Milliman |
+| Cello I | Garfield Moore |
+| Cello II | Rachael Steurmann |
+| Drums | Ted Sommer, Tony Tedesco |
+| Guitar, Banjo | Rick Loewus |
+| Horn I | Anthony Cecere |
+| Horn II | Virginia Benz |
+| Percussion | Martin Grupp |
+| Trombone | Morty Bullman |
+| Trumpet I | Wilmer Wise |
+| Trumpet II | Jeffrey Kievit |
+| Trumpet III | Danny Cahn |
+| Viola I | Maxine Roach |
+| Viola II | Crystal Garner |
+| Violin I | Suzanne Ornstein |
+| Violin II | Peter Dimitriades |
+| Violin III | Andy Stein |
+| Violin IV | Martin Agee |
 | bass | Linc Milliman |
 | cello i | Garfield Moore |
 | cello ii | Rachael Steurmann |
@@ -657,6 +984,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Dance Arrangements | Tom Fay |
+| Book | Guy Bolton, P G Wodehouse |
+| Book Adaptor | James Racheff |
+| Conception | Dan Siretta |
+| Concert Mistress | Suzanne Ornstein |
+| Dance Arrangements | Donald Johnston |
+| Dance Captain | Ken Leigh Rogers |
+| Duo Pianist | Donald Johnston, Robert Colston |
+| Inspired by a production at | The Goodspeed Opera House |
+| Inspired by production at | Birmingham Theatre |
+| Lyrics | Ira Gershwin |
+| Music | George Gershwin |
+| Music Contractor | Morty Bullman |
+| Reed I | Les Scott |
+| Reed II | John J Moses |
+| Reed III | Rick Heckman |
+| Reed IV | Eugene Scholtens |
 | adaptation | James Racheff |
 | bookwriter | P G Wodehouse |
 | concert mistress | Suzanne Ornstein |
@@ -710,12 +1054,8 @@ Wedding photographs of the "Bride and Groom" are being taken, and Kay, still dis
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-10-27"
-  closing: null
+  closing: "1933-10-31"
 counts:
   previews: null
   performances: 3
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1933-10-27"
-      end: null
+      end: "1933-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -94,7 +94,14 @@ people:
       role: "director (staging)"
       name: "Leonard Doyle"
       person_id: "66363"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Leonard Doyle"
+      person_id: "66363"
+  producers:
+    - role: "Producer"
+      name: "Leonard Doyle"
+      person_id: "66363"
   crew: []
   orchestra: []
   replacements: []
@@ -130,7 +137,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -169,12 +175,13 @@ The original performance was produced by Sam H. Harris, and staged by Sam Forres
 | --- | --- |
 | Opened | 1933-10-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-10-31 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -199,6 +206,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -207,6 +218,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Leonard Doyle |
 | director (staging) | Leonard Doyle |
 
 ## Design
@@ -215,7 +227,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Leonard Doyle |
 
 ## Stage Crew
 
@@ -229,6 +243,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harry Delf |
 | playwright | Harry Delf |
 
 ## Box Office
@@ -251,7 +266,6 @@ A few hours later, Louise informs her parents she is leaving. Before she does, W
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

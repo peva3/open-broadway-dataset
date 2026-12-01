@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-11-09"
   opening: "1977-11-16"
   closing: "1977-11-20"
 counts:
-  previews: null
+  previews: 8
   performances: 6
   intermissions: 0
 runtime_minutes: null
@@ -191,12 +191,88 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Lorenzo Pisani"
+      performer: "Russ Banham"
+      person_id: "96897"
+      covers: null
+      start: null
+      end: null
+    - character: "Moses of Castelazzo; Solomon Usque"
+      performer: "Mark Blum"
+      person_id: "74587"
+      covers: null
+      start: null
+      end: null
+    - character: "Girolamo Priuli; Moses of Castelazzo; Solomon Usque; Tubal di Ponti"
+      performer: "Philip Carroll"
+      person_id: "89682"
+      covers: null
+      start: null
+      end: null
+    - character: "Bassanio Visconti"
+      performer: "James David Cromar"
+      person_id: "51396"
+      covers: null
+      start: null
+      end: null
+    - character: "Jessica Kolner; Rebecca da Mendes"
+      performer: "Pat DeRousie"
+      person_id: "86784"
+      covers: null
+      start: null
+      end: null
+    - character: "Abtalion da Modena"
+      performer: "Leib Lensky"
+      person_id: "65793"
+      covers: null
+      start: null
+      end: null
+    - character: "Jessica Kolner; Nerissa; Portia Contarini; Rebecca da Mendes"
+      performer: "Rebecca Malka"
+      person_id: "91883"
+      covers: null
+      start: null
+      end: null
+    - character: "Abtalion da Modena"
+      performer: "Brian Meister"
+      person_id: "12913"
+      covers: null
+      start: null
+      end: null
+    - character: "Antonio Querini"
+      performer: "William Roerick"
+      person_id: "111408"
+      covers: null
+      start: null
+      end: null
+    - character: "Shylock Kolner"
+      performer: "John Seitz"
+      person_id: "58530"
+      covers: null
+      start: null
+      end: null
+    - character: "Graziano Sanudo"
+      performer: "John Tyrrell"
+      person_id: "58709"
+      covers: null
+      start: null
+      end: null
+    - character: "Nerissa; Rivka Kolner"
+      performer: "Angela Wood"
+      person_id: "4996"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John Dexter"
+      person_id: "57270"
+    - department: "direction"
+      role: "Director"
       name: "John Dexter"
       person_id: "57270"
     - department: "design"
@@ -211,6 +287,22 @@ people:
       role: "wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jocelyn Herbert"
+      person_id: "56168"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jocelyn Herbert"
+      person_id: "56168"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Andy Phillips"
+      person_id: "4894"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Eddie Kulukundis"
@@ -218,6 +310,18 @@ people:
     - role: "producer (in association with)"
       name: "Ltd. Sro Productions"
       person_id: "97729"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Eddie Kulukundis"
+      person_id: "26769"
   crew:
     - role: "production stage manager"
       name: "Brent Peek"
@@ -228,6 +332,18 @@ people:
     - role: "stage manager"
       name: "Pat DeRousie"
       person_id: "86784"
+    - role: "Production Stage Manager"
+      name: "Brent Peek"
+      person_id: "12761"
+    - role: "Stage Manager"
+      name: "Pat DeRousie"
+      person_id: "86784"
+    - role: "Assistant Stage Manager"
+      name: "Brian Meister"
+      person_id: "12913"
+    - role: "Assistant Stage Manager"
+      name: "Mark Blum"
+      person_id: "74587"
   orchestra: []
   replacements: []
 box_office:
@@ -259,11 +375,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -302,7 +415,8 @@ The Merchant moved to Broadway, beginning previews on November 9 and …
 | Field | Value |
 | --- | --- |
 | Opened | 1977-11-16 |
-| Previewed from | — |
+| Previewed from | 1977-11-09 |
+| Previews | 8 |
 | Closed | 1977-11-20 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -346,7 +460,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abtalion da Modena | Brian Meister | Understudy/Swing |
+| Abtalion da Modena | Leib Lensky | Understudy/Swing |
+| Antonio Querini | William Roerick | Understudy/Swing |
+| Bassanio Visconti | James David Cromar | Understudy/Swing |
+| Girolamo Priuli; Moses of Castelazzo; Solomon Usque; Tubal di Ponti | Philip Carroll | Understudy/Swing |
+| Graziano Sanudo | John Tyrrell | Understudy/Swing |
+| Jessica Kolner; Nerissa; Portia Contarini; Rebecca da Mendes | Rebecca Malka | Understudy/Swing |
+| Jessica Kolner; Rebecca da Mendes | Pat DeRousie | Understudy/Swing |
+| Lorenzo Pisani | Russ Banham | Understudy/Swing |
+| Moses of Castelazzo; Solomon Usque | Mark Blum | Understudy/Swing |
+| Nerissa; Rivka Kolner | Angela Wood | Understudy/Swing |
+| Shylock Kolner | John Seitz | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -356,12 +487,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Dexter |
 | director | John Dexter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jocelyn Herbert |
+| Lighting Design | Andy Phillips |
+| Scenic Design | Jocelyn Herbert |
+| Wig Design | Paul Huntley |
 | costume designer | Jocelyn Herbert |
 | lighting designer | Andy Phillips |
 | wig designer | Paul Huntley |
@@ -370,6 +506,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Company Manager | G Warren McClane |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Merle Debuskey |
+| Press | Susan L Schulman |
+| Producer | Eddie Kulukundis, Roger Berlind, The John F. Kennedy Center for the Performing Arts, The Shubert Organization |
 | advertising | Matthew Serino |
 | company manager | G Warren McClane |
 | general manager | Marvin A Krauss |
@@ -382,6 +524,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Brian Meister, Mark Blum |
+| Production Stage Manager | Brent Peek |
+| Stage Manager | Pat DeRousie |
 | assistant stage manager | Brian Meister |
 | production stage manager | Brent Peek |
 | stage manager | Pat DeRousie |
@@ -394,6 +539,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Supervised | Andrea Wilson |
+| Photographer | Martha Swope |
+| Produced in Association with | SRO Productions, Ltd. |
+| Sound Consultant | Otts Munderloh |
+| Writer | Arnold Wesker |
 | lighting supervisor | Andrea Wilson |
 | playwright | Arnold Wesker |
 | production photographer | Martha Swope |
@@ -417,8 +567,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -426,7 +574,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

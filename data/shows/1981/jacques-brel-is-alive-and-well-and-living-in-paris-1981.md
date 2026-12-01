@@ -148,6 +148,7 @@ In 2003, David Bowie included the cast recording in a list of 25 of his favorite
 | --- | --- |
 | Opened | 1981-02-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1981-03-08 |
 | Performances | 21 |
 | Intermissions | 1 |
@@ -173,6 +174,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

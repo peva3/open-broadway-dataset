@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-03-21"
   opening: "1997-04-28"
   closing: "2001-01-07"
 counts:
@@ -220,7 +220,294 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dr. Henry Jekyll; Edward Hyde"
+      performer: "Robert Cuccioli"
+      person_id: "93937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Wagner"
+      person_id: "pbp-jackwagner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joseph Mahowald"
+      person_id: "59808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Hasselhoff"
+      person_id: "pbp-davidhasselhoff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sebastian Bach"
+      person_id: "pbp-sebastianbach"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Evan"
+      person_id: "94069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy"
+      performer: "Linda Eder"
+      person_id: "67738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Coleen Sexton"
+      person_id: "pbp-coleensexton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leah Hocking"
+      person_id: "65494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Luba Mason"
+      person_id: "69721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Henry Jekyll [Alternate]; Edward Hyde [Alternate]"
+      performer: "Robert Evan"
+      person_id: "94069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrea Rivette"
+      person_id: "pbp-andrearivette"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anastasia Barzee"
+      person_id: "4482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Utterson"
+      performer: "George Robert Merritt"
+      person_id: "39318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Glossop"
+      performer: "Geoffrey Blaisdell"
+      person_id: "38182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Maitre d'Hotel; An Old Man; Davie; Manservant at Sir Danvers'; Mr. Bissett; Priest at wedding"
+      performer: "David Chaney"
+      person_id: "21612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Newsboy; A Tough; Bill; Choir Boy; Groom; Mental Patient"
+      performer: "Bill E Dietrich"
+      person_id: "11112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Groom; Mike"
+      performer: "John Treacy Egan"
+      person_id: "58692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Lord G; Poole"
+      performer: "Donald Grody"
+      person_id: "24257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barrow Boy; Bishop of Basingstoke; Bishop of Bathingstoke; Policeman; Sir Douglas"
+      performer: "Michael Ingram"
+      person_id: "78783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Tough; Mental Patient; Ned"
+      performer: "David Koch"
+      person_id: "21925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Priest; Albert; Attendant; First Gentleman"
+      performer: "Frank Mastrone"
+      person_id: "35737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barrow Boy; Right Honourable Archibald Proops; Second Gentleman; Sir Peter"
+      performer: "Brad Oscar"
+      person_id: "12580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polly; Whore"
+      performer: "Bonnie Schon"
+      person_id: "12446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice"
+      performer: "Emily Skinner"
+      person_id: "30782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Girl; Bet; Bridesmaid; Housemaid; Nurse"
+      performer: "Jodi Stevens"
+      person_id: "56194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Savage; The Spider"
+      performer: "Martin Van Treuren"
+      person_id: "75383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Doorman; A Tough; Attendant; Curate; Jack; Under Footman"
+      performer: "Charles E Wallace"
+      person_id: "16238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guinevere; Lady Beaconsfield"
+      performer: "Emily Zacharias"
+      person_id: "30813"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Paul Hadobas"
+      person_id: "87664"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Rebecca Spencer"
+      person_id: "91899"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Henry Jekyll; Edward Hyde; Lord Savage; The Spider"
+      performer: "Frank Mastrone"
+      person_id: "35737"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Henry Jekyll; Edward Hyde; Right Honourable Archibald Proops"
+      performer: "Bill E Dietrich"
+      person_id: "11112"
+      covers: null
+      start: null
+      end: null
+    - character: "Emma Carew; Lucy"
+      performer: "Leah Hocking"
+      person_id: "65494"
+      covers: null
+      start: null
+      end: null
+    - character: "Emma Carew; Lucy"
+      performer: "Emily Skinner"
+      person_id: "30782"
+      covers: null
+      start: null
+      end: null
+    - character: "Emma Carew; Lucy"
+      performer: "Jodi Stevens"
+      person_id: "56194"
+      covers: null
+      start: null
+      end: null
+    - character: "Poole; Utterson"
+      performer: "Geoffrey Blaisdell"
+      person_id: "38182"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Danvers Carew"
+      performer: "Martin Van Treuren"
+      person_id: "75383"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Danvers Carew"
+      performer: "Donald Grody"
+      person_id: "24257"
+      covers: null
+      start: null
+      end: null
+    - character: "Guinevere; Lady Beaconsfield"
+      performer: "Bonnie Schon"
+      person_id: "12446"
+      covers: null
+      start: null
+      end: null
+    - character: "Poole"
+      performer: "Brad Oscar"
+      person_id: "12580"
+      covers: null
+      start: null
+      end: null
+    - character: "Bishop of Basingstoke; General Lord Glossop"
+      performer: "John Treacy Egan"
+      person_id: "58692"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Simon Stride"
+      performer: "David Koch"
+      person_id: "21925"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -244,6 +531,58 @@ people:
       role: "vocal music arranger"
       name: "Ron Melrose"
       person_id: "95652"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
+      role: "Conductor"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Ron Melrose"
+      person_id: "95652"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Ron Melrose"
+      person_id: "95652"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Jan Rosenberg"
+      person_id: "52429"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jan Rosenberg"
+      person_id: "52429"
+    - department: "music"
+      role: "Co-Lyricist for \"Transformation,\" \"Alive,\" \"His Work And Nothing More,\" \"Alive Reprise,\" \"Murder, Murder,\" and \"Once Upon A Dream\""
+      name: "Steve Cuden"
+      person_id: "pbp-stevecuden"
+    - department: "music"
+      role: "Co-Lyricist for \"Transformation,\" \"Alive,\" \"His Work And Nothing More,\" \"Alive Reprise,\" \"Murder, Murder,\" and \"Once Upon A Dream\""
+      name: "Frank Wildhorn"
+      person_id: "36091"
+    - department: "music"
+      role: "Co-Lyricist for \"Transformation,\" \"Alive,\" \"His Work And Nothing More,\" \"Alive Reprise,\" \"Murder, Murder,\" and \"Once Upon A Dream\""
+      name: "Leslie Bricusse"
+      person_id: "66657"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Kim Scharnberg"
+      person_id: "63818"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Jeremy Roberts"
+      person_id: "54750"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Ron Melrose"
+      person_id: "95652"
     - department: "direction"
       role: "assistant to the director"
       name: "Jack Wetherall"
@@ -260,6 +599,26 @@ people:
       role: "director"
       name: "Robin Phillips"
       person_id: "95166"
+    - department: "direction"
+      role: "Director"
+      name: "Robin Phillips"
+      person_id: "95166"
+    - department: "direction"
+      role: "Original Alley Theatre Production Director"
+      name: "Gregory Boyd"
+      person_id: "41951"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Joey Pizzi"
+      person_id: "56667"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Jack Wetherall"
+      person_id: "50745"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Johnny Anzalone"
+      person_id: "58903"
     - department: "design"
       role: "assistant to the lighting designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -308,6 +667,78 @@ people:
       role: "assistant to the set designers"
       name: "William Mozer"
       person_id: "111212"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Phillips"
+      person_id: "95166"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Curtis"
+      person_id: "5232"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Design"
+      name: "Karl Richardson"
+      person_id: "61925"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Stauffer"
+      person_id: "99066"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Jane Epperson"
+      person_id: "52558"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Vicki Davis"
+      person_id: "107096"
+    - department: "design"
+      role: "Assistant to the Set Designers"
+      name: "Paul Melia"
+      person_id: "pbp-paulmelia"
+    - department: "design"
+      role: "Assistant to the Set Designers"
+      name: "Andreas Messis"
+      person_id: "pbp-andreasmessis"
+    - department: "design"
+      role: "Assistant to the Set Designers"
+      name: "William Mozer"
+      person_id: "111212"
+    - department: "design"
+      role: "Costume Coordinator & Assistant Costume Designer"
+      name: "Alix Dolgoy"
+      person_id: "pbp-alixdolgoy"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jennifer Arnold"
+      person_id: "pbp-jenniferarnold"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Michael Sharpe"
+      person_id: "79166"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Katy Orrick"
+      person_id: "62796"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "John H. Finen, III"
+      person_id: "pbp-johnhfineniii"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Allen Rowand"
+      person_id: "3810"
   producers:
     - role: "associate producer"
       name: "Bill Young"
@@ -321,6 +752,21 @@ people:
     - role: "producer (in association with)"
       name: "Jerry Frankel"
       person_id: "54925"
+    - role: "Producer"
+      name: "PACE Theatrical Group, Inc."
+      person_id: "pbp-pacetheatricalgroupinc"
+    - role: "Executive Producer"
+      name: "PACE Theatrical Group, Inc."
+      person_id: "pbp-pacetheatricalgroupinc"
+    - role: "Producer"
+      name: "Fox Theatricals"
+      person_id: "34476"
+    - role: "Associate Producer"
+      name: "Bill Young"
+      person_id: "11326"
+    - role: "Executive Producer"
+      name: "Gary Gunas"
+      person_id: "37708"
   crew:
     - role: "production stage manager"
       name: "David Hyslop"
@@ -331,6 +777,21 @@ people:
     - role: "assistant stage manager"
       name: "Suzie Tucker"
       person_id: "102412"
+    - role: "Production Stage Manager"
+      name: "Maureen F Gibson"
+      person_id: "77067"
+    - role: "Stage Manager"
+      name: "David Hyslop"
+      person_id: "21874"
+    - role: "Assistant Stage Manager"
+      name: "Suzie Tucker"
+      person_id: "102412"
+    - role: "Production Stage Manager"
+      name: "David Hyslop"
+      person_id: "21874"
+    - role: "Stage Manager"
+      name: "James Mountcastle"
+      person_id: "51947"
   orchestra:
     - instrument: "bass"
       performer: "David Finck"
@@ -368,7 +829,155 @@ people:
       performer: "William Stein"
       person_id: "111535"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Ron Melrose"
+      person_id: "95652"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Jan Rosenberg"
+      person_id: "52429"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Dale Stuckenbruck"
+      person_id: "20546"
+      chair: null
+    - instrument: "Bass"
+      performer: "David Finck"
+      person_id: "21731"
+      chair: null
+    - instrument: "Cello"
+      performer: "Ted Mook"
+      person_id: "103252"
+      chair: null
+    - instrument: "Horn"
+      performer: "RJ Kelley"
+      person_id: "90790"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Adam Cohen"
+      person_id: "pbp-adamcohen"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Randall Hicks"
+      person_id: "pbp-randallhicks"
+      chair: null
+    - instrument: "Percussion"
+      performer: "James Saporito"
+      person_id: "52129"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Herb Besson"
+      person_id: "46481"
+      chair: null
+    - instrument: "Viola"
+      performer: "Debra Shufelt Dine"
+      person_id: "22746"
+      chair: null
+    - instrument: "Violin"
+      performer: "Nam Sook Lee"
+      person_id: "83337"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Matt Dine"
+      person_id: "pbp-mattdine"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Paul Garment"
+      person_id: "87622"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Robert Bush"
+      person_id: "pbp-robertbush"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "William Stein"
+      person_id: "111535"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Mick Rossi"
+      person_id: "79473"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Larry Lelli"
+      person_id: "64743"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Rod Weber"
+      person_id: "95273"
+      character: "A Newsboy; Bill"
+    - role: "Replacement Performer"
+      name: "Kay Story"
+      person_id: "pbp-kaystory"
+      character: "A Young Girl; Bet; Bridesmaid; Housemaid; Nurse"
+    - role: "Replacement Performer"
+      name: "Kate Shindle"
+      person_id: "62127"
+      character: "A Young Girl; Bet; Bridesmaid; Housemaid; Nurse; Lucy"
+    - role: "Replacement Performer"
+      name: "Craig Schulman"
+      person_id: "pbp-craigschulman"
+      character: "Albert/Gent/Priest; Jekyll/Hyde; Utterson/Bishop"
+    - role: "Replacement Performer"
+      name: "Corinne Melançon"
+      person_id: "pbp-corinnemelancon"
+      character: "Alice; Bridesmaid; Housemaid; Nurse; Whore; Lucy"
+    - role: "Replacement Performer"
+      name: "Stuart Marland"
+      person_id: "101852"
+      character: "Barrow Boy; General Lord Glossop; Policeman; Siegfried; Utterson"
+    - role: "Replacement Performer"
+      name: "Robert DuSold"
+      person_id: "pbp-robertdusold"
+      character: "Bishop of Basingstoke"
+    - role: "Replacement Performer"
+      name: "Paul Hadobas"
+      person_id: "87664"
+      character: "Bishop of Basingstoke; Lord Savage; Right Honourable Archibald Proops; The Spider"
+    - role: "Replacement Performer"
+      name: "Peter Johl"
+      person_id: "89252"
+      character: "Doctor; Lord G; Poole; Sir Danvers Carew"
+    - role: "Replacement Performer"
+      name: "Rebecca Spencer"
+      person_id: "91899"
+      character: "Emma Carew; Guinevere; Lady Beaconsfield"
+    - role: "Replacement Performer"
+      name: "Max Perlman"
+      person_id: "77381"
+      character: "Ensemble; Mike"
+    - role: "Replacement Performer"
+      name: "Kelli O'Hara"
+      person_id: "63060"
+      character: "Kate; Emma Carew"
+    - role: "Replacement Performer"
+      name: "Christy Tarr"
+      person_id: "18189"
+      character: "Kate; Swing"
+    - role: "Replacement Performer"
+      name: "John Schiappa"
+      person_id: "58513"
+      character: "Mental Patient; Ned; Lord Savage; The Spider"
+    - role: "Replacement Performer"
+      name: "Timothy Warmen"
+      person_id: "105114"
+      character: "Mike"
+    - role: "Replacement Performer"
+      name: "Erika Greene"
+      person_id: "pbp-erikagreene"
+      character: "Molly; Partial Swing"
+    - role: "Replacement Performer"
+      name: "Merwin Foard"
+      person_id: "78322"
+      character: "Mr. Simon Stride"
+    - role: "Replacement Performer"
+      name: "Carmen Yurich"
+      person_id: "pbp-carmenyurich"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "John Treacy Egan"
+      person_id: "58692"
+      character: "Utterson"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-03-23"
@@ -1392,11 +2001,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -1432,7 +2039,8 @@ Many awarded international productions in various languages (more than 20 countr
 | Field | Value |
 | --- | --- |
 | Opened | 1997-04-28 |
-| Previewed from | — |
+| Previewed from | 1997-03-21 |
+| Previews | unknown |
 | Closed | 2001-01-07 |
 | Performances | 1,543 |
 | Intermissions | 1 |
@@ -1448,22 +2056,39 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Doorman; A Tough; Attendant; Curate; Jack; Under Footman | Charles E Wallace |
 | A Maitre d'Hotel | David Chaney |
+| A Maitre d'Hotel; An Old Man; Davie; Manservant at Sir Danvers'; Mr. Bissett; Priest at wedding | David Chaney |
+| A Newsboy; A Tough; Bill; Choir Boy; Groom; Mental Patient | Bill E Dietrich |
+| A Priest; Albert; Attendant; First Gentleman | Frank Mastrone |
+| A Tough; Mental Patient; Ned | David Koch |
 | A Young Girl | Jodi Stevens |
+| A Young Girl; Bet; Bridesmaid; Housemaid; Nurse | Jodi Stevens |
 | Alice | Emily Scott Skinner |
+| Alice | Emily Skinner |
 | Attendant | Frank Mastrone |
 | Barrow Boy | Geoffrey Blaisdell |
+| Barrow Boy; Bishop of Basingstoke; Bishop of Bathingstoke; Policeman; Sir Douglas | Michael Ingram |
+| Barrow Boy; Right Honourable Archibald Proops; Second Gentleman; Sir Peter | Brad Oscar |
 | Boy Soprano | Linda Eder |
 | Bridesmaid | Corinne MelanÃ§on |
+| Doctor; Lord G; Poole | Donald Grody |
+| Dr. Henry Jekyll [Alternate]; Edward Hyde [Alternate] | Robert Evan |
+| Dr. Henry Jekyll; Edward Hyde | Robert Cuccioli |
 | Edward Hyde | Robert Cuccioli |
 | Edward Hyde | Robert Evan |
 | Emma Carew | Christiane Noll |
+| Glossop | Geoffrey Blaisdell |
+| Groom; Mike | John Treacy Egan |
+| Guinevere; Lady Beaconsfield | Emily Zacharias |
 | Jack | Charles E Wallace |
 | John Utterson | George Merritt |
 | Kate | Leah Hocking |
 | Lady Beaconsfield | Emily Zacharias |
 | Lord G | Donald Grody |
 | Lord Savage | Martin Van Treuren |
+| Lord Savage; The Spider | Martin Van Treuren |
+| Lucy | Linda Eder |
 | Mental Patient | Bill E Dietrich |
 | Mike | John Treacy Egan |
 | Molly | Molly Scott Pesce |
@@ -1472,20 +2097,80 @@ No pre-Broadway engagement recorded.
 | Performer | Paul Hadobas |
 | Performer | Rebecca Spencer |
 | Policeman | Michael Ingram |
+| Polly; Whore | Bonnie Schon |
 | Second Gentleman | Brad Oscar |
 | Sir Danvers Carew | Barrie Ingham |
+| Unnamed role | Anastasia Barzee |
+| Unnamed role | Joseph Mahowald |
+| Unnamed role | Leah Hocking |
+| Unnamed role | Luba Mason |
+| Unnamed role | Robert Evan |
+| Unnamed role | Andrea Rivette |
+| Unnamed role | Coleen Sexton |
+| Unnamed role | David Hasselhoff |
+| Unnamed role | Jack Wagner |
+| Unnamed role | Sebastian Bach |
+| Utterson | George Robert Merritt |
 | Whore | Bonnie Schon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bishop of Basingstoke; General Lord Glossop | John Treacy Egan | Understudy/Swing |
+| Dr. Henry Jekyll; Edward Hyde; Lord Savage; The Spider | Frank Mastrone | Understudy/Swing |
+| Dr. Henry Jekyll; Edward Hyde; Right Honourable Archibald Proops | Bill E Dietrich | Understudy/Swing |
+| Emma Carew; Lucy | Emily Skinner | Understudy/Swing |
+| Emma Carew; Lucy | Jodi Stevens | Understudy/Swing |
+| Emma Carew; Lucy | Leah Hocking | Understudy/Swing |
+| Guinevere; Lady Beaconsfield | Bonnie Schon | Understudy/Swing |
+| Mr. Simon Stride | David Koch | Understudy/Swing |
+| Poole | Brad Oscar | Understudy/Swing |
+| Poole; Utterson | Geoffrey Blaisdell | Understudy/Swing |
+| Sir Danvers Carew | Donald Grody | Understudy/Swing |
+| Sir Danvers Carew | Martin Van Treuren | Understudy/Swing |
+| Swing | Paul Hadobas | Understudy/Swing |
+| Swing | Rebecca Spencer | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Newsboy; Bill | Rod Weber | Replacement Performer |
+| A Young Girl; Bet; Bridesmaid; Housemaid; Nurse | Kay Story | Replacement Performer |
+| A Young Girl; Bet; Bridesmaid; Housemaid; Nurse; Lucy | Kate Shindle | Replacement Performer |
+| Albert/Gent/Priest; Jekyll/Hyde; Utterson/Bishop | Craig Schulman | Replacement Performer |
+| Alice; Bridesmaid; Housemaid; Nurse; Whore; Lucy | Corinne Melançon | Replacement Performer |
+| Barrow Boy; General Lord Glossop; Policeman; Siegfried; Utterson | Stuart Marland | Replacement Performer |
+| Bishop of Basingstoke | Robert DuSold | Replacement Performer |
+| Bishop of Basingstoke; Lord Savage; Right Honourable Archibald Proops; The Spider | Paul Hadobas | Replacement Performer |
+| Doctor; Lord G; Poole; Sir Danvers Carew | Peter Johl | Replacement Performer |
+| Emma Carew; Guinevere; Lady Beaconsfield | Rebecca Spencer | Replacement Performer |
+| Ensemble; Mike | Max Perlman | Replacement Performer |
+| Kate; Emma Carew | Kelli O'Hara | Replacement Performer |
+| Kate; Swing | Christy Tarr | Replacement Performer |
+| Mental Patient; Ned; Lord Savage; The Spider | John Schiappa | Replacement Performer |
+| Mike | Timothy Warmen | Replacement Performer |
+| Molly; Partial Swing | Erika Greene | Replacement Performer |
+| Mr. Simon Stride | Merwin Foard | Replacement Performer |
+| Swing | Carmen Yurich | Replacement Performer |
+| Utterson | John Treacy Egan | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Jan Rosenberg |
+| Associate Conductor | Jan Rosenberg, Ron Melrose |
+| Associate Musical Director | Ron Melrose |
+| Co-Lyricist for "Transformation," "Alive," "His Work And Nothing More," "Alive Reprise," "Murder, Murder," and "Once Upon A Dream" | Frank Wildhorn, Leslie Bricusse, Steve Cuden |
+| Conductor | Jason Howland |
+| Musical Director | Jason Howland |
+| Musical Supervisor | Jeremy Roberts |
+| Orchestrations | Kim Scharnberg |
+| Vocal Arrangements | Jason Howland, Ron Melrose |
 | associate conductor | Jan Rosenberg |
 | conductor | Jason Howland |
 | musical supervisor | Jeremy Roberts |
@@ -1496,6 +2181,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Choreographer | Johnny Anzalone |
+| Assistant to the Director | Jack Wetherall |
+| Choreographer | Joey Pizzi |
+| Director | Robin Phillips |
+| Original Alley Theatre Production Director | Gregory Boyd |
 | assistant to the choreographer | Johnny Anzalone |
 | assistant to the director | Jack Wetherall |
 | choreographer | Joey Pizzi |
@@ -1505,6 +2195,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Jennifer Arnold, Michael Sharpe |
+| Assistant Lighting Designer | Katy Orrick |
+| Assistant Set Designer | Jane Epperson, Vicki Davis |
+| Assistant Sound Designer | Allen Rowand |
+| Assistant to the Lighting Designer | John H. Finen, III |
+| Assistant to the Set Designers | Andreas Messis, Paul Melia, William Mozer |
+| Costume Coordinator & Assistant Costume Designer | Alix Dolgoy |
+| Costume Design | Ann Curtis |
+| Lighting Design | Beverly Emmons |
+| Scenic Design | James Noone, Robin Phillips |
+| Sound Design | Karl Richardson, Scott Stauffer |
+| Wig Design | Paul Huntley |
 | assistant costume designer | Michael Sharpe |
 | assistant lighting designer | Katy Orrick |
 | assistant scenic designer | Jane Epperson |
@@ -1522,6 +2224,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Bill Young |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Bruce Klinger, Carl Pasbjerg |
+| Executive Producer | Gary Gunas, PACE Theatrical Group, Inc. |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | Nancy Richards |
+| Press Representative | Don Summa, Jim Byk, Richard Kornberg, Rick Miramontez |
+| Producer | Fox Theatricals, PACE Theatrical Group, Inc. |
 | advertising | Inc. Serino Coyne |
 | associate producer | Bill Young |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1537,6 +2249,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Suzie Tucker |
+| Production Stage Manager | David Hyslop, Maureen F Gibson |
+| Stage Manager | David Hyslop, James Mountcastle |
 | assistant stage manager | Suzie Tucker |
 | production stage manager | David Hyslop |
 | stage manager | James Mountcastle |
@@ -1545,6 +2260,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | David Finck |
+| Cello | Ted Mook |
+| Concertmaster | Dale Stuckenbruck |
+| Horn | RJ Kelley |
+| Keyboards | Adam Cohen, Jan Rosenberg, Mick Rossi, Ron Melrose, William Stein |
+| Percussion | James Saporito, Larry Lelli, Randall Hicks |
+| Trombone | Herb Besson |
+| Viola | Debra Shufelt Dine |
+| Violin | Nam Sook Lee |
+| Woodwinds | Matt Dine, Paul Garment, Robert Bush |
 | bass | David Finck |
 | cello | Ted Mook |
 | horn | RJ Kelley |
@@ -1559,6 +2284,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Leslie Bricusse |
+| Conceived for the stage by | Frank Wildhorn, Steve Cuden |
+| Costume Assistant | Milan Shahani |
+| Dance Captain | Bonnie Schon |
+| Electronic Music System Design | Jeremy Roberts |
+| Fight Captain | David Koch |
+| Fight Coordinator | J Allen Suddeth |
+| From the novella <i>The Strange Case of Dr. Jekyll and Mr. Hyde</i> | Robert Louis Stevenson |
+| In Association with | Jerry Frankel, Magicworks Entertainment, The Landmark Entertainment Group |
+| Lyrics | Leslie Bricusse |
+| Music | Frank Wildhorn |
+| Music Preparation Supervisor | Chelsea Music Services, Inc. |
+| Musical Coordinator | John Miller |
+| Photographer | Cylla von+Tiedemann |
+| Previous Developmental Production | The 5th Avenue Theatre, The Alley Theatre, Theatre Under the Stars |
+| Properties and Set Dressing | Christina Poddubiuk |
+| Special Effects Design | Gregory Meeh |
+| Special Effects Technical Assistant | Dominic McGill |
+| Technical Supervisor | Joseph Patria |
 | bookwriter | Leslie Bricusse |
 | conceiver | Frank Wildhorn |
 | concert master | Dale Stuckenbruck |
@@ -1599,13 +2343,10 @@ The majority of the show's story has not changed from production to production, 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

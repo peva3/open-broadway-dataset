@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-08-20"
-  closing: null
+  closing: "1928-11-01"
 counts:
   previews: null
   performances: 104
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1928-08-20"
-      end: null
+      end: "1928-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Max Tureck"
+      performer: "J Archer Curtis"
+      person_id: "49255"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,7 +101,14 @@ people:
       role: "director (staging)"
       name: "Edward Clark"
       person_id: "27769"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Clark"
+      person_id: "27769"
+  producers:
+    - role: "Producer"
+      name: "Edward Clark"
+      person_id: "27769"
   crew: []
   orchestra: []
   replacements: []
@@ -131,7 +145,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -161,12 +174,13 @@ sources:
 | --- | --- |
 | Opened | 1928-08-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-11-01 |
 | Performances | 104 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -179,6 +193,7 @@ No pre-Broadway engagement recorded.
 | David Lubin | Horace Braham |
 | Eva Bergman | Barbara Brown |
 | Irving Mintz | Bert Scott |
+| Max Tureck | J Archer Curtis |
 | Max Tureck | JA Curtis |
 | Mortimer Boasberg | Daniel Makarenko |
 | Sidney Weingart | Wolfe Barzell |
@@ -191,6 +206,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -199,6 +218,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Clark |
 | director (staging) | Edward Clark |
 
 ## Design
@@ -207,7 +227,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Edward Clark |
 
 ## Stage Crew
 
@@ -221,6 +243,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edward Clark |
 | playwright | Edward Clark |
 
 ## Box Office
@@ -241,7 +264,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

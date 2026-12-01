@@ -212,6 +212,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ring Leader"
+      performer: "Yuriko"
+      person_id: "pbp-yuriko"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -224,12 +231,28 @@ people:
       role: "orchestrator"
       name: "Hershy Kay"
       person_id: "46901"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ben Steinberg"
+      person_id: "9308"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Hershy Kay"
+      person_id: "46901"
     - department: "direction"
       role: "director"
       name: "Howard Da Silva"
       person_id: "47388"
     - department: "direction"
       role: "choreographer"
+      name: "Sophie Maslow"
+      person_id: "100614"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Da Silva"
+      person_id: "47388"
+    - department: "direction"
+      role: "Choreographer"
       name: "Sophie Maslow"
       person_id: "100614"
     - department: "design"
@@ -240,6 +263,22 @@ people:
       role: "costume designer"
       name: "Toni Ward"
       person_id: "105819"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Ward"
+      person_id: "105819"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ralph Holmes"
+      person_id: "91084"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -247,11 +286,23 @@ people:
     - role: "producer (by special arrangement with )"
       name: "Rachel Productions"
       person_id: "90866"
+    - role: "Producer"
+      name: "The Phoenix Theatre"
+      person_id: "103864"
   crew:
     - role: "production stage manager"
       name: "Bernard Gersten"
       person_id: "9601"
     - role: "stage manager"
+      name: "Richard Blofson"
+      person_id: "92533"
+    - role: "Production Manager"
+      name: "Robert Woods"
+      person_id: "95014"
+    - role: "Production Stage Manager"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Stage Manager"
       name: "Richard Blofson"
       person_id: "92533"
   orchestra: []
@@ -317,6 +368,7 @@ sources:
 | --- | --- |
 | Opened | 1954-11-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-01-02 |
 | Performances | 48 |
 | Intermissions | 0 |
@@ -347,6 +399,7 @@ No pre-Broadway engagement recorded.
 | Policeman | Robert DeCormier |
 | Red | Muriel Manings |
 | Ring Leader | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Ring Leader | Yuriko |
 | Sam on the Stick | Leon Bibb |
 | Sandhog | Elliot Freeman |
 | Sandhog | Peter Maravell |
@@ -365,10 +418,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Ben Steinberg |
+| Orchestrations | Hershy Kay |
 | musical director | Ben Steinberg |
 | orchestrator | Hershy Kay |
 
@@ -376,6 +435,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Sophie Maslow |
+| Director | Howard Da Silva |
 | choreographer | Sophie Maslow |
 | director | Howard Da Silva |
 
@@ -383,6 +444,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Ralph Holmes |
+| Costume Design | Toni Ward |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Toni Ward |
 | scenic designer | Howard Bay |
 
@@ -390,6 +455,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ned Armstrong |
+| Producer | The Phoenix Theatre |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangement with ) | Rachel Productions |
 
@@ -397,6 +464,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Robert Woods |
+| Production Stage Manager | Bernard Gersten |
+| Stage Manager | Richard Blofson |
 | production stage manager | Bernard Gersten |
 | stage manager | Richard Blofson |
 
@@ -408,6 +478,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "St. Columba and the River" by | Theodore Dreiser |
+| Produced by Special Arrangement with | Rachel Productions |
+| Writer | Earl Robinson, Waldo Salt |
 | playwright | Waldo Salt |
 
 ## Box Office

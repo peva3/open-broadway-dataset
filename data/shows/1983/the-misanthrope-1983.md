@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-01-07"
   opening: "1983-01-27"
   closing: "1983-03-27"
 counts:
-  previews: null
+  previews: 23
   performances: 69
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1983-01-27"
       end: "1983-03-27"
@@ -121,7 +121,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Célimène"
+      performer: "Marybeth Hurt"
+      person_id: "76384"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Arsinoe; Célimène; Eliante"
+      performer: "Pamela Lewis"
+      person_id: "86659"
+      covers: null
+      start: null
+      end: null
+    - character: "Basque; Clitandre; Oronte; Philinte"
+      performer: "Steve Hendrickson"
+      person_id: "101526"
+      covers: null
+      start: null
+      end: null
+    - character: "Dubois"
+      performer: "Duffy Hudson"
+      person_id: "25899"
+      covers: null
+      start: null
+      end: null
+    - character: "Guard of the Marshalsea"
+      performer: "A Robert Scott"
+      person_id: "319"
+      covers: null
+      start: null
+      end: null
+    - character: "Acaste; Alceste"
+      performer: "Stanley Tucci"
+      person_id: "100968"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -133,6 +170,22 @@ people:
       role: "director"
       name: "Stephen Porter"
       person_id: "101373"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -149,10 +202,29 @@ people:
       role: "lighting designer"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Wig Design"
+      name: "Peg Schierholz"
+      person_id: "88456"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "A Robert Scott"
@@ -160,6 +232,12 @@ people:
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
+    - role: "Production Stage Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Stage Manager"
+      name: "A Robert Scott"
+      person_id: "319"
   orchestra: []
   replacements: []
 box_office:
@@ -191,11 +269,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -218,7 +293,7 @@ sources:
 
 # The Misanthrope
 
-*Revival play · opened 27 January 1983 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 27 January 1983 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -231,12 +306,13 @@ Because both Tartuffe and Don Juan, two of Molière's previous plays, had alread
 | Field | Value |
 | --- | --- |
 | Opened | 1983-01-27 |
-| Previewed from | — |
+| Previewed from | 1983-01-07 |
+| Previews | 23 |
 | Closed | 1983-03-27 |
 | Performances | 69 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -252,6 +328,7 @@ No pre-Broadway engagement recorded.
 | Arsinoe | Carole Shelley |
 | Basque | Duffy Hudson |
 | Clitandre | Munson Hicks |
+| Célimène | Marybeth Hurt |
 | Dubois | Stanley Tucci |
 | Eliante | Mary Layne |
 | Guard of the Marshalsea | Steve Hendrickson |
@@ -265,7 +342,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Acaste; Alceste | Stanley Tucci | Understudy/Swing |
+| Arsinoe; Célimène; Eliante | Pamela Lewis | Understudy/Swing |
+| Basque; Clitandre; Oronte; Philinte | Steve Hendrickson | Understudy/Swing |
+| Dubois | Duffy Hudson | Understudy/Swing |
+| Guard of the Marshalsea | A Robert Scott | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -275,6 +362,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Stephen Porter |
+| Managing Director | Paul Libin |
+| Public Relations Director | Merle Debuskey |
 | circle in the square public relations director | Merle Debuskey |
 | director | Stephen Porter |
 
@@ -282,6 +373,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Marjorie Kellogg |
+| Wig Design | Peg Schierholz |
 | costume designer | Ann Roth |
 | lighting designer | Richard Nelson |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -291,6 +386,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Lynn Kressel |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack |
+| Producer | Circle in the Square |
 | advertising | Ash  LeDonne |
 | casting | Lynn Kressel |
 | circle in the square press representative | David Roggensack |
@@ -301,6 +401,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Ritchie |
+| Stage Manager | A Robert Scott |
 | production stage manager | Michael F Ritchie |
 | stage manager | A Robert Scott |
 
@@ -312,6 +414,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Richard Wilbur |
+| Writer | Molière |
 | playwright | Molière |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -337,15 +441,13 @@ Arsinoé, in trying to win his affection, shows him a love letter Célimène wro
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

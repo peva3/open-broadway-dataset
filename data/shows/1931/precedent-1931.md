@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-04-14"
-  closing: null
+  closing: "1931-09-01"
 counts:
   previews: null
   performances: 184
@@ -22,7 +22,7 @@ venues:
     - name: "Provincetown Playhouse"
       city: "New York"
       start: "1931-04-14"
-      end: null
+      end: "1931-09-01"
       note: null
   pre_broadway:
     flagged: false
@@ -177,6 +177,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Preston"
+      performer: "Walter D Greene"
+      person_id: "109004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delaney"
+      performer: "Royal Dana Tracey"
+      person_id: "pbp-royaldanatracey"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,8 +199,15 @@ people:
       role: "director"
       name: "Walter Hart"
       person_id: "109097"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Hart"
+      person_id: "109097"
   producers:
     - role: "producer"
+      name: "Sidney Harmon"
+      person_id: "100106"
+    - role: "Producer"
       name: "Sidney Harmon"
       person_id: "100106"
   crew: []
@@ -225,7 +246,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -255,12 +275,13 @@ sources:
 | --- | --- |
 | Opened | 1931-04-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-09-01 |
 | Performances | 184 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Provincetown Playhouse, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -272,6 +293,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Callahan | Charles Harrison |
 | Delaney | Dana Tracey |
+| Delaney | Royal Dana Tracey |
 | Dr. Harris | Jess Sidney |
 | Fremont | Clyde Franklin |
 | Governor | Ben Roberts |
@@ -285,6 +307,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Delaney | Ellen Hall |
 | Mrs. Evans | Nell Harrison |
 | Police Officer | James Wright |
+| Preston | Walter D Greene |
 | Preston | Walter Green |
 | Preston's Secretary | Lee Nugent |
 | Riley | William Bonelli |
@@ -298,6 +321,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -306,6 +333,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Walter Hart |
 | director | Walter Hart |
 
 ## Design
@@ -316,6 +344,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Sidney Harmon |
 | producer | Sidney Harmon |
 
 ## Stage Crew
@@ -330,6 +359,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | IJ Golden |
 | playwright | IJ Golden |
 
 ## Box Office
@@ -350,7 +380,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -107,7 +107,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Don Emerson"
+      performer: "Barry Nelson"
+      person_id: "90489"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Juliet; Martha"
+      performer: "Jean Arley"
+      person_id: "53417"
+      covers: null
+      start: null
+      end: null
+    - character: "Gloria; Penelope; Polly Emerson"
+      performer: "Jo Kaiser"
+      person_id: "pbp-jokaiser"
+      covers: null
+      start: null
+      end: null
+    - character: "Deerfield Prescott; Don Emerson"
+      performer: "Michael Lipton"
+      person_id: "78904"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -119,12 +144,28 @@ people:
       role: "director (staging)"
       name: "Ezra Stone"
       person_id: "33123"
+    - department: "direction"
+      role: "Staging"
+      name: "Ezra Stone"
+      person_id: "99419"
     - department: "design"
       role: "lighting designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - department: "design"
       role: "costume designer"
+      name: "Guy Kent"
+      person_id: "42343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ballou"
+      person_id: "pbp-ballou"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ballou"
+      person_id: "pbp-ballou"
+    - department: "design"
+      role: "Costume Design"
       name: "Guy Kent"
       person_id: "42343"
   producers:
@@ -134,10 +175,19 @@ people:
     - role: "producer (in association with)"
       name: "Lee Segall"
       person_id: "65726"
+    - role: "Producer"
+      name: "Gordon W Pollock"
+      person_id: "41364"
   crew:
     - role: "general stage manager"
       name: "Arthur Barkow"
       person_id: "6840"
+    - role: "Stage Manager"
+      name: "Arthur Barkow"
+      person_id: "6840"
+    - role: "Stage Manager"
+      name: "Lew Shoskes"
+      person_id: "pbp-lewshoskes"
   orchestra: []
   replacements: []
 box_office:
@@ -169,12 +219,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -201,6 +249,7 @@ sources:
 | --- | --- |
 | Opened | 1956-05-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-05-05 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -218,6 +267,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Deerfield Prescott | Russell Nype |
 | Don Emerson | Barry Nelson |
+| Don Emerson | Barry Nelson |
 | First Policeman | Robert Downing |
 | Gloria | Grace Raynor |
 | Granville Prescott | Raymond Bramley |
@@ -232,7 +282,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Deerfield Prescott; Don Emerson | Michael Lipton | Understudy/Swing |
+| Gloria; Penelope; Polly Emerson | Jo Kaiser | Understudy/Swing |
+| Juliet; Martha | Jean Arley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -244,12 +302,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ezra Stone |
 | director (staging) | Ezra Stone |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Guy Kent |
+| Lighting Design | Ballou |
+| Scenic Design | Ballou |
 | costume designer | Guy Kent |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -257,6 +319,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Clifford Hayman |
+| General Press Representative | Betty Lee Hunt, Bill Doll, Bob Ullman, Seymour Krawitz |
+| Producer | Gordon W Pollock |
 | producer | Gordon W Pollock |
 | producer (in association with) | Lee Segall |
 
@@ -264,6 +329,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Arthur Barkow, Lew Shoskes |
 | general stage manager | Arthur Barkow |
 
 ## Orchestra
@@ -274,6 +340,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Jule Styne, Leo Robin |
+| Produced in Association with | Lee Segall, Richard Cook |
+| Writer | Alex Gottlieb |
 | assistant to stager | Robert Downing |
 | playwright | Alex Gottlieb |
 
@@ -296,7 +365,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -304,7 +372,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

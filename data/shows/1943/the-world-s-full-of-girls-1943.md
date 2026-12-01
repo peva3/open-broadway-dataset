@@ -129,8 +129,15 @@ people:
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
+      name: "Jed Harris"
+      person_id: "54127"
+    - role: "Producer"
       name: "Jed Harris"
       person_id: "54127"
   crew: []
@@ -206,6 +213,7 @@ The World's Full of Girls is a play in three acts by Nunnally Johnson which was 
 | --- | --- |
 | Opened | 1943-12-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-12-12 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -241,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -253,12 +265,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jed Harris |
 | producer | Jed Harris |
 
 ## Stage Crew
@@ -273,6 +287,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Thomas Bell |
+| Writer | Nunnally Johnson |
 | playwright | Nunnally Johnson |
 
 ## Box Office

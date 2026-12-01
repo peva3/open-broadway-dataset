@@ -107,12 +107,142 @@ people:
       start: null
       end: null
       note: null
+    - character: "Libby"
+      performer: "Robin Adair"
+      person_id: "pbp-robinadair"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burke Harrison"
+      performer: "John Call"
+      person_id: "57060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Logan Harvey"
+      performer: "Franklin Cover"
+      person_id: "36160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Brisset"
+      performer: "Claude Dauphin"
+      person_id: "18765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Maguire"
+      performer: "Harry Gresham"
+      person_id: "44005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Elder"
+      performer: "Eda Heinemann"
+      person_id: "26664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Gensup"
+      performer: "Bette Henritze"
+      person_id: "10418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Renne Jarrett"
+      person_id: "92245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myra Brisset"
+      performer: "Nancy Kelly"
+      person_id: "83513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marianne"
+      performer: "Peggy Lang"
+      person_id: "pbp-peggylang"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Harvey"
+      performer: "Lori March"
+      person_id: "68650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alex Wilkins"
+      performer: "Paul McGrath"
+      person_id: "87832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Klinger"
+      performer: "Woodrow Parfrey"
+      person_id: "112106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gensup"
+      performer: "Al Saxe"
+      person_id: "1671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Fenner"
+      performer: "Tom Shirley"
+      person_id: "105615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "Perry Skaar"
+      person_id: "88950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bennett"
+      performer: "Alfred Toigo"
+      person_id: "3067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Club Attendant"
+      performer: "Glenn Walken"
+      person_id: "41005"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joseph Kramm"
+      person_id: "59738"
+    - department: "direction"
+      role: "Director"
       name: "Joseph Kramm"
       person_id: "59738"
     - department: "design"
@@ -127,15 +257,39 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Edith Lutyens"
+      person_id: "27129"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Charles A Totero"
       person_id: "15875"
+    - role: "Producer"
+      name: "Charles A Totero"
+      person_id: "15875"
+    - role: "Producer"
+      name: "William F. Cioffi"
+      person_id: "pbp-williamfcioffi"
   crew:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
     - role: "stage manager"
+      name: "Converse M Converse"
+      person_id: "19651"
+    - role: "Production Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Stage Manager"
       name: "Converse M Converse"
       person_id: "19651"
   orchestra: []
@@ -201,6 +355,7 @@ sources:
 | --- | --- |
 | Opened | 1962-01-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1962-01-13 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -216,6 +371,24 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alex Wilkins | Paul McGrath |
+| Bennett | Alfred Toigo |
+| Burke Harrison | John Call |
+| Club Attendant | Glenn Walken |
+| Edward Fenner | Tom Shirley |
+| Frank Brisset | Claude Dauphin |
+| Gensup | Al Saxe |
+| George | Perry Skaar |
+| Klinger | Woodrow Parfrey |
+| Libby | Robin Adair |
+| Logan Harvey | Franklin Cover |
+| Lucy Harvey | Lori March |
+| Maid | Renne Jarrett |
+| Marianne | Peggy Lang |
+| Mr. Maguire | Harry Gresham |
+| Mrs. Elder | Eda Heinemann |
+| Mrs. Gensup | Bette Henritze |
+| Myra Brisset | Nancy Kelly |
 | Performer | Bette Henritze |
 | Performer | Al Saxe |
 | Performer | Claude Dauphin |
@@ -234,6 +407,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,12 +419,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Kramm |
 | director | Joseph Kramm |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Edith Lutyens |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Peter Larkin |
 | costume designer | Edith Lutyens |
 | lighting designer | Tharon Musser |
 | scenic designer | Peter Larkin |
@@ -256,6 +437,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Abner D Klipstein |
+| Producer | Charles A Totero, William F. Cioffi |
 | press representative | Abner D Klipstein |
 | producer | Charles A Totero |
 
@@ -263,6 +446,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Janney |
+| Stage Manager | Converse M Converse |
 | production stage manager | Ben Janney |
 | stage manager | Converse M Converse |
 
@@ -274,6 +459,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Joseph Kramm |
 | playwright | Joseph Kramm |
 
 ## Box Office

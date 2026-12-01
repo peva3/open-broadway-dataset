@@ -170,6 +170,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Father Simon"
+      performer: "Halliam Bosworth"
+      person_id: "42991"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,12 +185,23 @@ people:
       role: "director (staging)"
       name: "James Light"
       person_id: "51810"
+    - department: "direction"
+      role: "Staging"
+      name: "James Light"
+      person_id: "51810"
     - department: "design"
       role: "scenic designer"
       name: "Edward Eddy"
       person_id: "27838"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Eddy"
+      person_id: "27838"
   producers:
     - role: "producer"
+      name: "Christopher Noel"
+      person_id: "18126"
+    - role: "Producer"
       name: "Christopher Noel"
       person_id: "18126"
   crew: []
@@ -252,6 +270,7 @@ sources:
 | --- | --- |
 | Opened | 1935-12-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -271,6 +290,7 @@ No pre-Broadway engagement recorded.
 | Bernardo Cenci | Ben Starkie |
 | Cardinal Silvestri | Edward Jephson |
 | Father Simon | Hallam Bosworth |
+| Father Simon | Halliam Bosworth |
 | Francesco Cenci | Ian Maclaren |
 | Giorgio | Benedict McQuarrie |
 | Giovanni | Elvin Field |
@@ -294,6 +314,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -302,18 +326,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | James Light |
 | director (staging) | James Light |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Edward Eddy |
 | scenic designer | Edward Eddy |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Christopher Noel |
 | producer | Christopher Noel |
 
 ## Stage Crew
@@ -328,6 +355,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Allan Fleming, Joel Schenker |
 | playwright | Allan Fleming |
 
 ## Box Office

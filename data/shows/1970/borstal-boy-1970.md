@@ -13,13 +13,13 @@ dates:
   opening: "1970-03-31"
   closing: "1970-08-01"
 counts:
-  previews: null
+  previews: 8
   performances: 143
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1970-03-31"
       end: "1970-08-01"
@@ -240,7 +240,229 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "George Connolly"
+      person_id: "38537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dean Santoro"
+      person_id: "22592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Helena Carroll"
+      person_id: "45722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amy Burk"
+      person_id: "4343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hartigan; Harty"
+      performer: "Norman Allen"
+      person_id: "85353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "I.R.A. Man; Jock; Smith"
+      performer: "Don Billett"
+      person_id: "23911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chewlips; I.R.A. Man"
+      performer: "Michael Cahill"
+      person_id: "78516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emigration Official; I.R.A. Man; Library Warder; Voice of the Judge"
+      performer: "Brendan Fay"
+      person_id: "12737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Callan; I.R.A. Man; Rivers"
+      performer: "Liam Gannon"
+      person_id: "67107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brownie; Shaggy"
+      performer: "Terry Lomax"
+      person_id: "103569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prison Governor; The Inspector"
+      performer: "John MacKay"
+      person_id: "58036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cook; Minister; Tubby"
+      performer: "Kenneth McMillan"
+      person_id: "63403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James; Joe"
+      performer: "Drout Miller"
+      person_id: "25847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Holmes; Welsh Warder"
+      performer: "Arthur Roberts"
+      person_id: "7263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cragg; Detective Vereker"
+      performer: "Dean Santoro"
+      person_id: "22592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor of Borstal; Prison Chaplain"
+      performer: "Stephen Scott"
+      person_id: "pbp-stephenscott"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Sergeant; Warder O'Shea"
+      performer: "Joseph Warren"
+      person_id: "60087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dale; Tom Meadows"
+      performer: "James Woods"
+      person_id: "52310"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Charlie Millwall"
+      performer: "Norman Allen"
+      person_id: "85353"
+      covers: null
+      start: null
+      end: null
+    - character: "Girl in court; Sheila"
+      performer: "Amy Burk"
+      person_id: "4343"
+      covers: null
+      start: null
+      end: null
+    - character: "Liverpool landlady; Mrs. Gildea"
+      performer: "Marilyn Crawley"
+      person_id: "73824"
+      covers: null
+      start: null
+      end: null
+    - character: "Warder's Wife"
+      performer: "Roslyn Dickens"
+      person_id: "96364"
+      covers: null
+      start: null
+      end: null
+    - character: "Brendan Behan; Cook"
+      performer: "Brendan Fay"
+      person_id: "12737"
+      covers: null
+      start: null
+      end: null
+    - character: "Italian Priest; Jock; Joe; Ken Jones"
+      performer: "Peter Hock"
+      person_id: "89223"
+      covers: null
+      start: null
+      end: null
+    - character: "Emigration Official; Governor of Borstal; Warder O'Shea"
+      performer: "John MacKay"
+      person_id: "58036"
+      covers: null
+      start: null
+      end: null
+    - character: "Library Warder; Prison Chaplain"
+      performer: "Kenneth McMillan"
+      person_id: "63403"
+      covers: null
+      start: null
+      end: null
+    - character: "I.R.A. Man"
+      performer: "Drout Miller"
+      person_id: "25847"
+      covers: null
+      start: null
+      end: null
+    - character: "Prison Governor; Tubby"
+      performer: "Don Perkins"
+      person_id: "24065"
+      covers: null
+      start: null
+      end: null
+    - character: "Dale; Voice of the Judge"
+      performer: "Dean Santoro"
+      person_id: "22592"
+      covers: null
+      start: null
+      end: null
+    - character: "The Inspector; The Sergeant"
+      performer: "Stephen Scott"
+      person_id: "pbp-stephenscott"
+      covers: null
+      start: null
+      end: null
+    - character: "Brownie; Harty; James; Shaggy"
+      performer: "Tom Signorelli"
+      person_id: "105616"
+      covers: null
+      start: null
+      end: null
+    - character: "Callan"
+      performer: "James Woods"
+      person_id: "52310"
+      covers: null
+      start: null
+      end: null
+    - character: "Detective Vereker; Mr. Holmes; Rivers; Welsh Warder"
+      performer: "Richard Yanko"
+      person_id: "93278"
+      covers: null
+      start: null
+      end: null
+    - character: "Chewlips; Cragg; Tom Meadows"
+      performer: "Richard Yesso"
+      person_id: "93279"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -248,8 +470,16 @@ people:
       role: "director"
       name: "Tomas MacAnna"
       person_id: "105688"
+    - department: "direction"
+      role: "Director"
+      name: "Tomas MacAnna"
+      person_id: "105688"
     - department: "design"
       role: "lighting designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Lighting Design"
       name: "Neil Peter Jampolis"
       person_id: "84161"
   producers:
@@ -265,6 +495,15 @@ people:
     - role: "producer"
       name: "Michael McAloney"
       person_id: "78951"
+    - role: "Producer"
+      name: "Michael McAloney"
+      person_id: "78951"
+    - role: "Producer"
+      name: "Burton C. Kaiser"
+      person_id: "pbp-burtonckaiser"
+    - role: "Associate Producer"
+      name: "Joyce Sloane"
+      person_id: "60559"
   crew:
     - role: "stage manager"
       name: "Bernard Pollock"
@@ -272,8 +511,61 @@ people:
     - role: "production stage manager"
       name: "William Ross"
       person_id: "111418"
+    - role: "Production Stage Manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Stage Manager"
+      name: "Bernard Pollock"
+      person_id: "9667"
+    - role: "Stage Manager"
+      name: "William G Johnson"
+      person_id: "110650"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Peter Hock"
+      person_id: "89223"
+      character: "Borstal Priest; Ken Jones; Library Warder; Chewlips; Library Warder"
+    - role: "Replacement Performer"
+      name: "Kenneth McMillan"
+      person_id: "63403"
+      character: "Brendan Behan"
+    - role: "Replacement Performer"
+      name: "Robert Horen"
+      person_id: "94261"
+      character: "Cook; Emigration Official; Ensemble; Minister; Tubby; Voice of the Judge; I.R.A. Man; Callan; Cook; Joe; Library Warder; Minister; Mr. Holmes; Prison Governor; Tubby"
+    - role: "Replacement Performer"
+      name: "Richard Yesso"
+      person_id: "93279"
+      character: "Cragg; Joe"
+    - role: "Replacement Performer"
+      name: "Tom Signorelli"
+      person_id: "105616"
+      character: "Dale; Tom Meadows"
+    - role: "Replacement Performer"
+      name: "Richard Yanko"
+      person_id: "93278"
+      character: "Detective Vereker"
+    - role: "Replacement Performer"
+      name: "David Matson"
+      person_id: "pbp-davidmatson"
+      character: "Emigration Official; Ensemble; Jock; Library Warder; Smith; Borstal Priest; Cragg; Detective Vereker; James; Jock; Minister; Prison Chaplain"
+    - role: "Replacement Performer"
+      name: "John MacKay"
+      person_id: "58036"
+      character: "Mr. Whitbread"
+    - role: "Replacement Performer"
+      name: "Roslyn Dickens"
+      person_id: "96364"
+      character: "Warder's Wife; Sheila"
+    - role: "Replacement Performer"
+      name: "Terry Lomax"
+      person_id: "103569"
+      character: "Young Behan"
+    - role: "Replacement Performer"
+      name: "George Connolly"
+      person_id: "38537"
+      character: "Young Behan"
 box_office:
   source: null
   first_week: null
@@ -348,11 +640,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -378,7 +668,7 @@ sources:
 
 # Borstal Boy
 
-*Original play · opened 31 March 1970 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 31 March 1970 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -390,11 +680,12 @@ Borstal Boy is a play adapted by Frank McMahon from the 1958 autobiographical no
 | --- | --- |
 | Opened | 1970-03-31 |
 | Previewed from | — |
+| Previews | 8 |
 | Closed | 1970-08-01 |
 | Performances | 143 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -406,30 +697,48 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Brendan Behan | Niall Toibin |
+| Brownie; Shaggy | Terry Lomax |
+| Callan; I.R.A. Man; Rivers | Liam Gannon |
 | Charlie Millwall | Bruce Heighley |
 | Chewlips | Michael Cahill |
+| Chewlips; I.R.A. Man | Michael Cahill |
 | Cook | Kenneth McMillan |
+| Cook; Minister; Tubby | Kenneth McMillan |
 | Cragg | Dean Santoro |
+| Cragg; Detective Vereker | Dean Santoro |
 | Dale | James Woods |
+| Dale; Tom Meadows | James Woods |
+| Emigration Official; I.R.A. Man; Library Warder; Voice of the Judge | Brendan Fay |
 | Ensemble | Tom Signorelli |
 | Ensemble | Marilyn Crawley |
 | Ensemble | Peter Hock |
 | Ensemble | Richard Yanko |
 | Ensemble | Richard Yesso |
 | Ensemble | Roslyn Dickens |
+| Governor of Borstal; Prison Chaplain | Stephen Scott |
+| Hartigan; Harty | Norman Allen |
 | Harty | Norman Allen |
 | I.R.A. Man | Liam Gannon |
+| I.R.A. Man; Jock; Smith | Don Billett |
 | Italian Priest | Don Perkins |
 | James | Drout Miller |
+| James; Joe | Drout Miller |
 | Jock | Don Billett |
 | Ken Jones | George Connolly |
 | Liverpool landlady | Phyllis Craig |
+| Mr. Holmes; Welsh Warder | Arthur Roberts |
 | Mr. Whitbread | Francis Bethencourt |
 | Mrs. Gildea | Mairin D O'Sullivan |
 | Prison Chaplain | "i" Stephen Scott |
 | Prison Governor | John MacKay |
+| Prison Governor; The Inspector | John MacKay |
 | Shaggy | Terry Lomax |
 | Sheila | Patricia McAneny |
+| The Sergeant; Warder O'Shea | Joseph Warren |
+| Unnamed role | Dean Santoro |
+| Unnamed role | George Connolly |
+| Unnamed role | Amy Burk |
+| Unnamed role | Helena Carroll |
 | Voice of the Judge | Brendan Fay |
 | Warder O'Shea | Joseph Warren |
 | Warder's Wife | Amy Burk |
@@ -440,7 +749,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brendan Behan; Cook | Brendan Fay | Understudy/Swing |
+| Brownie; Harty; James; Shaggy | Tom Signorelli | Understudy/Swing |
+| Callan | James Woods | Understudy/Swing |
+| Charlie Millwall | Norman Allen | Understudy/Swing |
+| Chewlips; Cragg; Tom Meadows | Richard Yesso | Understudy/Swing |
+| Dale; Voice of the Judge | Dean Santoro | Understudy/Swing |
+| Detective Vereker; Mr. Holmes; Rivers; Welsh Warder | Richard Yanko | Understudy/Swing |
+| Emigration Official; Governor of Borstal; Warder O'Shea | John MacKay | Understudy/Swing |
+| Girl in court; Sheila | Amy Burk | Understudy/Swing |
+| I.R.A. Man | Drout Miller | Understudy/Swing |
+| Italian Priest; Jock; Joe; Ken Jones | Peter Hock | Understudy/Swing |
+| Library Warder; Prison Chaplain | Kenneth McMillan | Understudy/Swing |
+| Liverpool landlady; Mrs. Gildea | Marilyn Crawley | Understudy/Swing |
+| Prison Governor; Tubby | Don Perkins | Understudy/Swing |
+| The Inspector; The Sergeant | Stephen Scott | Understudy/Swing |
+| Warder's Wife | Roslyn Dickens | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Borstal Priest; Ken Jones; Library Warder; Chewlips; Library Warder | Peter Hock | Replacement Performer |
+| Brendan Behan | Kenneth McMillan | Replacement Performer |
+| Cook; Emigration Official; Ensemble; Minister; Tubby; Voice of the Judge; I.R.A. Man; Callan; Cook; Joe; Library Warder; Minister; Mr. Holmes; Prison Governor; Tubby | Robert Horen | Replacement Performer |
+| Cragg; Joe | Richard Yesso | Replacement Performer |
+| Dale; Tom Meadows | Tom Signorelli | Replacement Performer |
+| Detective Vereker | Richard Yanko | Replacement Performer |
+| Emigration Official; Ensemble; Jock; Library Warder; Smith; Borstal Priest; Cragg; Detective Vereker; James; Jock; Minister; Prison Chaplain | David Matson | Replacement Performer |
+| Mr. Whitbread | John MacKay | Replacement Performer |
+| Warder's Wife; Sheila | Roslyn Dickens | Replacement Performer |
+| Young Behan | Terry Lomax | Replacement Performer |
+| Young Behan | George Connolly | Replacement Performer |
 
 ## Music
 
@@ -450,18 +792,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tomas MacAnna |
 | director | Tomas MacAnna |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Neil Peter Jampolis |
 | lighting designer | Neil Peter Jampolis |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, The Blaine Thompson Agency |
+| Associate Producer | Joyce Sloane |
+| Company Manager | Al Jones |
+| General Manager | Richard Horner |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Jay Russell, Stanley F Kamkinsky |
+| Producer | Burton C. Kaiser, Michael McAloney |
 | advertising | Ingram Ash |
 | assistant to the producer | Margery Tseng |
 | associate producer | Joyce Sloane |
@@ -476,6 +827,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bill Ross |
+| Stage Manager | Bernard Pollock, William G Johnson |
 | production stage manager | William Ross |
 | stage manager | Bernard Pollock |
 
@@ -487,6 +840,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted for the stage by | Frank McMahon |
+| Based on a book | Brendan Behan |
+| Costume Supervision | Robert Fletcher |
+| Produced in association with | The Abbey Theatre of Dublin |
+| Scenic Supervision | Neil Peter Jampolis |
+| Stunt Coordinator | Peter Hock |
 | costume supervisor | Robert Fletcher |
 | playwright | Frank McMahon |
 | stunt coordinator | Peter Hock |
@@ -519,14 +878,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

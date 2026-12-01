@@ -45,10 +45,17 @@ people:
       role: "director"
       name: "Jeanne Welty"
       person_id: "54054"
+    - department: "direction"
+      role: "Director"
+      name: "Jeanne Welty"
+      person_id: "54054"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Theatre Chapter of the Am. Veterans' Committee"
+      person_id: "pbp-theatrechapteroftheamveteranscommittee"
   crew: []
   orchestra: []
   replacements: []
@@ -115,6 +122,7 @@ sources:
 | --- | --- |
 | Opened | 1947-03-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -138,6 +146,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -146,6 +158,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jeanne Welty |
 | director | Jeanne Welty |
 
 ## Design
@@ -156,6 +169,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Theatre Chapter of the Am. Veterans' Committee |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -170,6 +184,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jeanne Welty |
 | playwright | Jeanne Welty |
 
 ## Box Office

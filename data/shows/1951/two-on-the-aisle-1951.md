@@ -429,7 +429,340 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "A Vaudevillian; Br³nnhilde; Miss Travers; She; Specialty Performer; The Girl; Wife; Wifey; The Girl"
+      performer: "Dolores Gray"
+      person_id: "23809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Vaudevillian; Captain Universe; Close Friend; Him; Lefty Hogan; Lovey; Mr. Murdock; Schneider; Siegfried; Specialty Performer; The Clown"
+      performer: "Bert Lahr"
+      person_id: "9880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passer-by; Singing Ensemble"
+      performer: "John Allen"
+      person_id: "56762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Little Girl; Maid"
+      performer: "Jeanette Aquilina"
+      person_id: "53857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor; Denizen of Venus; Singing Ensemble"
+      performer: "Arthur Arney"
+      person_id: "6825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Rhine Maiden"
+      performer: "Margery Beddow"
+      person_id: "72765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; Specialty Singer"
+      performer: "Fred Bryan"
+      person_id: "36327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dalmatian; Dancing Ensemble; Lover"
+      performer: "Betty Buday"
+      person_id: "10515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clown's Assistant; Cocker Spaniel; Dancing Ensemble; Rhine Maiden; The Other Woman"
+      performer: "Gloria Danyl"
+      person_id: "41044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Suitor; Dancing Ensemble; Judge; The Man; Traveller"
+      performer: "Bob Emmett"
+      person_id: "11981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pekinese; Specialty Dancer"
+      performer: "Dorothy Etheridge"
+      person_id: "25067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Russian Wolfhound; Showgirl"
+      performer: "Gregg Evans"
+      person_id: "41934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Specialty Dancer; Trainer for Wolfhounds"
+      performer: "Jerry Fries"
+      person_id: "54926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cameraman; Conductor; Hitchcock; Inspector"
+      performer: "Robert Gallagher"
+      person_id: "94138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dalmatian; Dancing Ensemble"
+      performer: "Doris Goodwin"
+      person_id: "24684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cameraman; Hodgkins; Policeman"
+      performer: "Richard Gray"
+      person_id: "92774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manager for Poodle; Singing Ensemble"
+      performer: "Gordon Hamilton"
+      person_id: "41287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Suitor; Trainer for Dalmations; Urchin"
+      performer: "John Kelly"
+      person_id: "57872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor; Passer-by; Radio Voice; Singing Ensemble"
+      performer: "Walter Kelvin"
+      person_id: "109148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Russian Wolfhound; Showgirl"
+      performer: "Rosemary Kittelton"
+      person_id: "96286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor; Hotchkiss"
+      performer: "Larry Laurence"
+      person_id: "64739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man on Bench; Producer"
+      performer: "Alan LeRoy"
+      person_id: "1860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clown's Assistant; Dancing Ensemble; Rhine Maiden; Specialty Dancer"
+      performer: "Vera Lee"
+      person_id: "106882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lover; Singing Ensemble; Trainer for Pekinese"
+      performer: "Paul Lyday"
+      person_id: "87794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Poodle; Girl; Specialty Dancer"
+      performer: "Colette Marchand"
+      person_id: "19290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passer-by; Singing Ensemble"
+      performer: "Leila Martin"
+      person_id: "65848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cocker Spaniel; Dancing Ensemble"
+      performer: "Jane Mason"
+      person_id: "52678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"There Never Was A Baby Like My Baby\" Dancer; Specialty Dancer; The American"
+      performer: "JC McCord"
+      person_id: "49876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Flaherty; Queen Chlorophyl; Specialty Singer"
+      performer: "Kathryn Mylorie"
+      person_id: "62672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clown's Assistant; Russian Wolfhound; Showgirl"
+      performer: "Dell Parker"
+      person_id: "22849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor; Higgins; Piper; The Dragon"
+      performer: "Stanley Prager"
+      person_id: "100933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denizen of Venus; Singing Ensemble"
+      performer: "John Raye"
+      person_id: "58411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; He; Hubby; Husband; Performer - \"Here's What You Said\""
+      performer: "Elliott Reid"
+      person_id: "30083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Trainer for Cocker Spaniels; Urchin"
+      performer: "Victor Reilley"
+      person_id: "107224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Suitor; Dancing Ensemble; Passer-by; Urchin"
+      performer: "Frank Reynolds"
+      person_id: "35893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Russian Wolfhound; Singing Ensemble"
+      performer: "Mira Stefan"
+      person_id: "80357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Higgleston; Singing Ensemble"
+      performer: "Patricia Tobin"
+      person_id: "87117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clown's Assistant; Russian Wolfhound; Showgirl"
+      performer: "Jeanne Tyler"
+      person_id: "54048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Russian Wolfhound; Showgirl"
+      performer: "Charlotte Van Lein"
+      person_id: "17390"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Specialty Singer"
+      performer: "John Allen"
+      person_id: "56762"
+      covers: null
+      start: null
+      end: null
+    - character: "Conductor; Higgins; Piper; The Dragon"
+      performer: "Perry Bruskin"
+      person_id: "88929"
+      covers: null
+      start: null
+      end: null
+    - character: "French Poodle; Girl; Specialty Dancer"
+      performer: "Betty Buday"
+      person_id: "10515"
+      covers: null
+      start: null
+      end: null
+    - character: "Cameraman; Conductor; Hitchcock; Inspector; Specialty Dancer; The American"
+      performer: "Bob Emmett"
+      person_id: "11981"
+      covers: null
+      start: null
+      end: null
+    - character: "Announcer; He; Hubby; Husband; Performer - \"Here's What You Said\""
+      performer: "Robert Gallagher"
+      person_id: "94138"
+      covers: null
+      start: null
+      end: null
+    - character: "Man on Bench; Producer"
+      performer: "Walter Kelvin"
+      person_id: "109148"
+      covers: null
+      start: null
+      end: null
+    - character: "French Poodle; Girl; Specialty Dancer"
+      performer: "Vera Lee"
+      person_id: "106882"
+      covers: null
+      start: null
+      end: null
+    - character: "A Vaudevillian; Captain Universe; Close Friend; Him; Lefty Hogan; Lovey; Mr. Murdock; Schneider; Siegfried; Specialty Performer; The Clown"
+      performer: "Loney Lewis"
+      person_id: "68473"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Girl; Maid"
+      performer: "Jane Mason"
+      person_id: "52678"
+      covers: null
+      start: null
+      end: null
+    - character: "A Vaudevillian; Br³nnhilde; Miss Travers; She; Specialty Performer; The Girl; Wife; Wifey"
+      performer: "Betty O'Neil"
+      person_id: "10760"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -441,15 +774,58 @@ people:
       role: "orchestrator"
       name: "Philip Lang"
       person_id: "89765"
+    - department: "music"
+      role: "Musical Director"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Herbert Greene"
+      person_id: "46612"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Ted Cappy"
       person_id: "103185"
+    - department: "direction"
+      role: "Director"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Ted Cappy"
+      person_id: "103185"
+    - department: "direction"
+      role: "\"Dog Show\" choreographed"
+      name: "Ruthanna Boris"
+      person_id: "97503"
     - department: "design"
       role: "make-up designer"
       name: "Ernest Adler"
       person_id: "31438"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joan Personette"
+      person_id: "56003"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+  producers:
+    - role: "Producer"
+      name: "Arthur Lesser"
+      person_id: "7143"
   crew:
     - role: "general stage manager"
       name: "John Sola"
@@ -460,8 +836,117 @@ people:
     - role: "assistant stage manager"
       name: "Richard Gray"
       person_id: "92774"
+    - role: "General Stage Manager"
+      name: "John E Sola"
+      person_id: "57357"
+    - role: "Stage Manager"
+      name: "Perry Bruskin"
+      person_id: "88929"
+    - role: "Assistant Stage Manager"
+      name: "Richard Gray"
+      person_id: "92774"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Phil Gerard"
+      person_id: "89575"
+      character: "2nd Suitor; Dancing Ensemble; Judge; Urchin"
+    - role: "Replacement Performer"
+      name: "John Ford"
+      person_id: "90518"
+      character: "Cameraman; Hodgkins; Policeman"
+    - role: "Replacement Performer"
+      name: "Dean Michener"
+      person_id: "22579"
+      character: "Conductor; Denizen of Venus; Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Pat Poole"
+      person_id: "86853"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Roscoe French"
+      person_id: "96032"
+      character: "Dancing Ensemble; Denizen of Venus; Lover; Trainer for Pekinese"
+    - role: "Replacement Performer"
+      name: "Buford Jasper"
+      person_id: "13457"
+      character: "Denizen of Venus; Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Kathryn Lee"
+      person_id: "62651"
+      character: "French Poodle; Girl; Specialty Dancer"
+    - role: "Replacement Performer"
+      name: "Bob Emmett"
+      person_id: "11981"
+      character: "Hotchkiss"
+    - role: "Replacement Performer"
+      name: "Loney Lewis"
+      person_id: "68473"
+      character: "Man on Bench; Producer"
+    - role: "Replacement Performer"
+      name: "Gloria Danyl"
+      person_id: "41044"
+      character: "Miss Flaherty; Queen Chlorophyl"
+    - role: "Replacement Performer"
+      name: "Doris Goodwin"
+      person_id: "24684"
+      character: "Mrs. Higgleston"
+    - role: "Replacement Performer"
+      name: "Jeanette Aquilina"
+      person_id: "53857"
+      character: "Pekinese"
+    - role: "Replacement Performer"
+      name: "Slats McKinney"
+      person_id: "pbp-slatsmckinney"
+      character: "Russian Wolfhound; Showgirl"
+    - role: "Replacement Performer"
+      name: "Beverly McFadden"
+      person_id: "10948"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Carol Sawyer"
+      person_id: "14818"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "James McCracken"
+      person_id: "51887"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Joanne Spiller"
+      person_id: "56141"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Julie Williams"
+      person_id: "61254"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Leslie Parry"
+      person_id: "66746"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Marion Lauer"
+      person_id: "74116"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Peggy Reiss"
+      person_id: "88671"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Betty Buday"
+      person_id: "10515"
+      character: "Specialty Dancer; The Other Woman"
+    - role: "Replacement Performer"
+      name: "Leila Martin"
+      person_id: "65848"
+      character: "Specialty Singer"
+    - role: "Replacement Performer"
+      name: "John Allen"
+      person_id: "56762"
+      character: "The Man"
+    - role: "Replacement Performer"
+      name: "Frank Reynolds"
+      person_id: "35893"
+      character: "Trainer for Dalmations"
 box_office:
   source: null
   first_week: null
@@ -491,11 +976,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -534,6 +1017,7 @@ An original cast album was released by Decca …
 | --- | --- |
 | Opened | 1951-07-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-03-15 |
 | Performances | 276 |
 | Intermissions | 1 |
@@ -549,12 +1033,32 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "There Never Was A Baby Like My Baby" Dancer; Specialty Dancer; The American | JC McCord |
+| 1st Suitor; Dancing Ensemble; Passer-by; Urchin | Frank Reynolds |
+| 2nd Suitor; Trainer for Dalmations; Urchin | John Kelly |
+| 3rd Suitor; Dancing Ensemble; Judge; The Man; Traveller | Bob Emmett |
+| A Vaudevillian; Br³nnhilde; Miss Travers; She; Specialty Performer; The Girl; Wife; Wifey; The Girl | Dolores Gray |
+| A Vaudevillian; Captain Universe; Close Friend; Him; Lefty Hogan; Lovey; Mr. Murdock; Schneider; Siegfried; Specialty Performer; The Clown | Bert Lahr |
+| Announcer; He; Hubby; Husband; Performer - "Here's What You Said" | Elliott Reid |
+| Cameraman; Conductor; Hitchcock; Inspector | Robert Gallagher |
+| Cameraman; Hodgkins; Policeman | Richard Gray |
 | Close Friend | Loney Lewis |
+| Clown's Assistant; Cocker Spaniel; Dancing Ensemble; Rhine Maiden; The Other Woman | Gloria Danyl |
+| Clown's Assistant; Dancing Ensemble; Rhine Maiden; Specialty Dancer | Vera Lee |
+| Clown's Assistant; Russian Wolfhound; Showgirl | Dell Parker |
+| Clown's Assistant; Russian Wolfhound; Showgirl | Jeanne Tyler |
 | Cocker Spaniel | Gloria Danyl |
+| Cocker Spaniel; Dancing Ensemble | Jane Mason |
 | Conductor | Larry Laurence |
 | Conductor | Arthur Arney |
 | Conductor | Arthur Rubin |
+| Conductor; Denizen of Venus; Singing Ensemble | Arthur Arney |
+| Conductor; Higgins; Piper; The Dragon | Stanley Prager |
+| Conductor; Hotchkiss | Larry Laurence |
+| Conductor; Passer-by; Radio Voice; Singing Ensemble | Walter Kelvin |
 | Dalmatian | Doris Goodwin |
+| Dalmatian; Dancing Ensemble | Doris Goodwin |
+| Dalmatian; Dancing Ensemble; Lover | Betty Buday |
 | Dancer | Vera Lee |
 | Dancer | Dorothy Etheridge |
 | Dancer | Frank Reynolds |
@@ -563,16 +1067,30 @@ No pre-Broadway engagement recorded.
 | Dancer | Paul Lyday |
 | Dancing Ensemble | Victor Reilley |
 | Dancing Ensemble | Bob Emmett |
+| Dancing Ensemble; Little Girl; Maid | Jeanette Aquilina |
+| Dancing Ensemble; Rhine Maiden | Margery Beddow |
+| Dancing Ensemble; Specialty Dancer; Trainer for Wolfhounds | Jerry Fries |
+| Dancing Ensemble; Trainer for Cocker Spaniels; Urchin | Victor Reilley |
+| Denizen of Venus; Singing Ensemble | John Raye |
+| French Poodle; Girl; Specialty Dancer | Colette Marchand |
 | Girl | Colette Marchand |
 | Hodgkins | Richard Gray |
 | Husband | Elliott Reid |
 | Inspector | Robert Gallagher |
 | Little Girl | Jeanette Aquilina |
 | Lover | Betty Buday |
+| Lover; Singing Ensemble; Trainer for Pekinese | Paul Lyday |
+| Man on Bench; Producer | Alan LeRoy |
 | Manager for Poodle | Gordon Hamilton |
+| Manager for Poodle; Singing Ensemble | Gordon Hamilton |
 | Miss Flaherty | Kathryn Mylorie |
+| Miss Flaherty; Queen Chlorophyl; Specialty Singer | Kathryn Mylorie |
 | Mrs. Higgleston | Patricia Tobin |
+| Mrs. Higgleston; Singing Ensemble | Patricia Tobin |
 | Passer-by | Walter Kelvin |
+| Passer-by; Singing Ensemble | John Allen |
+| Passer-by; Singing Ensemble | Leila Martin |
+| Pekinese; Specialty Dancer | Dorothy Etheridge |
 | Performer | Elliot Reid |
 | Performer | J C McCord |
 | Performer | Kathryne Mylroie |
@@ -583,6 +1101,10 @@ No pre-Broadway engagement recorded.
 | Rhine Maiden | Margery Beddow |
 | Russian Wolfhound | Gregg Evans |
 | Russian Wolfhound | Rosemary Kittelton |
+| Russian Wolfhound; Showgirl | Charlotte Van Lein |
+| Russian Wolfhound; Showgirl | Gregg Evans |
+| Russian Wolfhound; Showgirl | Rosemary Kittelton |
+| Russian Wolfhound; Singing Ensemble | Mira Stefan |
 | She | Betty O'Neil |
 | Showgirl | Charlotte Van Lein |
 | Showgirl | Dell Parker |
@@ -600,6 +1122,7 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | John Allen |
 | Singing Ensemble | Leila Martin |
 | Singing Ensemble | Mira Stefan |
+| Singing Ensemble; Specialty Singer | Fred Bryan |
 | Specialty Singer | Fred Bryan |
 | The American | JC McCord |
 | The Girl | Dolores Gray |
@@ -611,12 +1134,55 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Vaudevillian; Br³nnhilde; Miss Travers; She; Specialty Performer; The Girl; Wife; Wifey | Betty O'Neil | Understudy/Swing |
+| A Vaudevillian; Captain Universe; Close Friend; Him; Lefty Hogan; Lovey; Mr. Murdock; Schneider; Siegfried; Specialty Performer; The Clown | Loney Lewis | Understudy/Swing |
+| Announcer; He; Hubby; Husband; Performer - "Here's What You Said" | Robert Gallagher | Understudy/Swing |
+| Cameraman; Conductor; Hitchcock; Inspector; Specialty Dancer; The American | Bob Emmett | Understudy/Swing |
+| Conductor; Higgins; Piper; The Dragon | Perry Bruskin | Understudy/Swing |
+| French Poodle; Girl; Specialty Dancer | Betty Buday | Understudy/Swing |
+| French Poodle; Girl; Specialty Dancer | Vera Lee | Understudy/Swing |
+| Little Girl; Maid | Jane Mason | Understudy/Swing |
+| Man on Bench; Producer | Walter Kelvin | Understudy/Swing |
+| Specialty Singer | John Allen | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 2nd Suitor; Dancing Ensemble; Judge; Urchin | Phil Gerard | Replacement Performer |
+| Cameraman; Hodgkins; Policeman | John Ford | Replacement Performer |
+| Conductor; Denizen of Venus; Singing Ensemble | Dean Michener | Replacement Performer |
+| Dancing Ensemble | Pat Poole | Replacement Performer |
+| Dancing Ensemble; Denizen of Venus; Lover; Trainer for Pekinese | Roscoe French | Replacement Performer |
+| Denizen of Venus; Singing Ensemble | Buford Jasper | Replacement Performer |
+| French Poodle; Girl; Specialty Dancer | Kathryn Lee | Replacement Performer |
+| Hotchkiss | Bob Emmett | Replacement Performer |
+| Man on Bench; Producer | Loney Lewis | Replacement Performer |
+| Miss Flaherty; Queen Chlorophyl | Gloria Danyl | Replacement Performer |
+| Mrs. Higgleston | Doris Goodwin | Replacement Performer |
+| Pekinese | Jeanette Aquilina | Replacement Performer |
+| Russian Wolfhound; Showgirl | Slats McKinney | Replacement Performer |
+| Singing Ensemble | Beverly McFadden | Replacement Performer |
+| Singing Ensemble | Carol Sawyer | Replacement Performer |
+| Singing Ensemble | James McCracken | Replacement Performer |
+| Singing Ensemble | Joanne Spiller | Replacement Performer |
+| Singing Ensemble | Julie Williams | Replacement Performer |
+| Singing Ensemble | Leslie Parry | Replacement Performer |
+| Singing Ensemble | Marion Lauer | Replacement Performer |
+| Singing Ensemble | Peggy Reiss | Replacement Performer |
+| Specialty Dancer; The Other Woman | Betty Buday | Replacement Performer |
+| Specialty Singer | Leila Martin | Replacement Performer |
+| The Man | John Allen | Replacement Performer |
+| Trainer for Dalmations | Frank Reynolds | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Herbert Greene |
+| Vocal Arrangements | Herbert Greene |
 | lyricist | Adolph Green |
 | orchestrator | Philip Lang |
 
@@ -624,18 +1190,32 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| "Dog Show" choreographed | Ruthanna Boris |
+| Director | Abe Burrows |
+| Musical Staging | Ted Cappy |
 | choreographer (musical staging) | Ted Cappy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joan Personette |
+| Hair Design | Ernest Adler |
+| Lighting Design | Howard Bay |
+| Make-Up Design | Ernest Adler |
+| Scenic Design | Howard Bay |
 | make-up designer | Ernest Adler |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Associate Press Representative | Irvin Dorfman |
+| Company Manager | Joseph Harris |
+| General Manager | BH Segal |
+| Press Representative | Nat N Dorfman |
+| Producer | Arthur Lesser |
 | advertising | Lawrence Weiner |
 | associate press representative | Irvin Dorfman |
 | company manager | Joseph Harris |
@@ -646,6 +1226,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Richard Gray |
+| General Stage Manager | John E Sola |
+| Stage Manager | Perry Bruskin |
 | assistant stage manager | Richard Gray |
 | general stage manager | John Sola |
 | stage manager | Perry Bruskin |
@@ -658,6 +1241,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Schneider's Miracle" by | Nat Hiken, William Friedberg |
+| Assistant to Miss Personnette | Florence Klotz |
+| Assistant to Mr. Bay | May Callas |
+| Costume Execution | Edith Lutyens |
+| Dance Arrangements | Genevieve Pitot |
+| Lyrics | Adolph Green, Betty Comden |
+| Music | Jule Styne |
+| Musical Contractor | Morris Lefkowitz |
+| Sketches | Adolph Green, Betty Comden |
 | assistant to miss lutyens | Evelyn Erb |
 | assistant to miss personnette | Florence Klotz |
 | assistant to mr. bay | May Callas |
@@ -685,7 +1277,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -693,7 +1284,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

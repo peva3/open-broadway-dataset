@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-12-01"
   opening: "1978-12-14"
   closing: "1979-03-24"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1978-12-14"
       end: "1979-03-24"
@@ -303,7 +303,154 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bea Asher"
+      performer: "Dorothy Loudon"
+      person_id: "25242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Natalie"
+      performer: "Marilyn Cooper"
+      person_id: "73822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Corrigan"
+      person_id: "pbp-richardcorrigan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl"
+      performer: "David Evans"
+      person_id: "21713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Kathy"
+      performer: "Carol Flemming"
+      person_id: "14717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Svetlana McLee"
+      person_id: "102432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Estelle; Faye"
+      performer: "Roberta Haze"
+      person_id: "95059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Petey"
+      performer: "Eugene Kelton"
+      person_id: "pbp-eugenekelton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marlene"
+      performer: "Lynn Roberts"
+      person_id: "70468"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Kathie Dalton"
+      person_id: "62427"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kenneth Urmston"
+      person_id: "63466"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen; Marlene"
+      performer: "Marilyn Cooper"
+      person_id: "73822"
+      covers: null
+      start: null
+      end: null
+    - character: "Diane"
+      performer: "Carol Flemming"
+      person_id: "14717"
+      covers: null
+      start: null
+      end: null
+    - character: "Eleanor"
+      performer: "Roberta Haze"
+      person_id: "95059"
+      covers: null
+      start: null
+      end: null
+    - character: "David"
+      performer: "Alfred Karl"
+      person_id: "2987"
+      covers: null
+      start: null
+      end: null
+    - character: "Emily; Martha; Shirley"
+      performer: "Adriana Keathley"
+      person_id: "1185"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfred Rossi"
+      performer: "John J Martin"
+      person_id: "57809"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack"
+      performer: "Joe Milan"
+      person_id: "56430"
+      covers: null
+      start: null
+      end: null
+    - character: "Angie"
+      performer: "Mary Ann Niles"
+      person_id: "75546"
+      covers: null
+      start: null
+      end: null
+    - character: "Bea Asher"
+      performer: "Liz Sheridan"
+      person_id: "68144"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Scooter\""
+      performer: "Rudy Tronto"
+      person_id: "96830"
+      covers: null
+      start: null
+      end: null
+    - character: "Pauline Krim"
+      performer: "Jayne Turner"
+      person_id: "53395"
+      covers: null
+      start: null
+      end: null
+    - character: "Nathan Bricker"
+      performer: "Michael Vita"
+      person_id: "79264"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -327,6 +474,18 @@ people:
       role: "assistant conductor"
       name: "Les Scott"
       person_id: "66611"
+    - department: "music"
+      role: "Musical Director"
+      name: "Don Jennings"
+      person_id: "23997"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Les Scott"
+      person_id: "66611"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "choreographer (co-choreographer)"
       name: "Bob Avian"
@@ -339,6 +498,18 @@ people:
       role: "assistant to the choreographer"
       name: "T Michael Reed"
       person_id: "102819"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "Co-Choreographer"
+      name: "Bob Avian"
+      person_id: "11920"
     - department: "design"
       role: "sound designer"
       name: "Otts Munderloh"
@@ -359,8 +530,40 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ted Azar"
+      person_id: "103171"
   producers:
     - role: "producer (co-producer)"
+      name: "Susan MacNair"
+      person_id: "102138"
+    - role: "Producer"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - role: "Co-Producer"
+      name: "Bob Avian"
+      person_id: "11920"
+    - role: "Co-Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Co-Producer"
       name: "Susan MacNair"
       person_id: "102138"
   crew:
@@ -373,7 +576,20 @@ people:
     - role: "assistant stage manager"
       name: "Pat Trott"
       person_id: "86876"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Stage Manager"
+      name: "David Taylor"
+      person_id: "22335"
+    - role: "Assistant Stage Manager"
+      name: "Pat Trott"
+      person_id: "86876"
+  orchestra:
+    - instrument: "Drums"
+      performer: "Ted Sommer"
+      person_id: "103284"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -524,12 +740,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -553,7 +766,7 @@ sources:
 
 # Ballroom
 
-*Original musical · opened 14 December 1978 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 14 December 1978 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -565,12 +778,13 @@ Based on Kass's teleplay for the 1975 Emmy Award-winning television drama Queen 
 | Field | Value |
 | --- | --- |
 | Opened | 1978-12-14 |
-| Previewed from | — |
+| Previewed from | 1978-12-01 |
+| Previews | unknown |
 | Closed | 1979-03-24 |
 | Performances | 116 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -585,7 +799,9 @@ No pre-Broadway engagement recorded.
 | Alfred Rossi | Vincent Gardenia |
 | Angie | Patricia Drylie |
 | Anitra | Svetlana McLee Grody |
+| Bea Asher | Dorothy Loudon |
 | Bill | Rudy Tronto |
+| Carl | David Evans |
 | Carl | "iv" David Evans |
 | David | Peter Alzado |
 | Diane | Dorothy Danner |
@@ -599,7 +815,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Joe Milan |
 | Ensemble | John J Martin |
 | Ensemble | Mickey Gunnerson |
+| Ensemble | Richard Corrigan |
+| Ensemble; Kathy | Carol Flemming |
+| Ensemble; Natalie | Marilyn Cooper |
 | Estelle | Roberta Haze |
+| Estelle; Faye | Roberta Haze |
 | Harry "The Noodle" | Victor Griffin |
 | Helen | Sally Jane Heit |
 | Jack | John Hallow |
@@ -608,16 +828,19 @@ No pre-Broadway engagement recorded.
 | Margaret | Mavis Ray |
 | Marie | Adriana Keathley |
 | Mario | Terry Violino |
+| Marlene | Lynn Roberts |
 | Martha | Barbara Erwin |
 | Natalie | Marilyn Cooper |
 | Nathan Bricker | Bernie Knee |
 | Paul | Michael Vita |
 | Pauline Krim | Janet Stewart White |
+| Performer | Svetlana McLee |
 | Performer | Dorothy Loudon |
 | Performer | Kathie Dalton |
 | Performer | Ken Urmston |
 | Performer | Lynn Roberts |
 | Petey | Gene Kelton |
+| Petey | Eugene Kelton |
 | Shirley | Liz Sheridan |
 | Thomas | Peter Gladke |
 
@@ -625,12 +848,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Scooter" | Rudy Tronto | Understudy/Swing |
+| Alfred Rossi | John J Martin | Understudy/Swing |
+| Angie | Mary Ann Niles | Understudy/Swing |
+| Bea Asher | Liz Sheridan | Understudy/Swing |
+| David | Alfred Karl | Understudy/Swing |
+| Diane | Carol Flemming | Understudy/Swing |
+| Eleanor | Roberta Haze | Understudy/Swing |
+| Emily; Martha; Shirley | Adriana Keathley | Understudy/Swing |
+| Helen; Marlene | Marilyn Cooper | Understudy/Swing |
+| Jack | Joe Milan | Understudy/Swing |
+| Nathan Bricker | Michael Vita | Understudy/Swing |
+| Pauline Krim | Jayne Turner | Understudy/Swing |
+| Swing | Kathie Dalton | Understudy/Swing |
+| Swing | Kenneth Urmston | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Les Scott |
+| Music Orchestrations | Jonathan Tunick |
+| Musical Director | Don Jennings |
 | assistant conductor | Les Scott |
 | composer | Billy Goldenberg |
 | lyricist | Alan Bergman |
@@ -641,6 +886,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Michael Bennett |
+| Co-Choreographer | Bob Avian |
+| Director | Michael Bennett |
 | assistant to the choreographer | T Michael Reed |
 | choreographer | Michael Bennett |
 | choreographer (co-choreographer) | Bob Avian |
@@ -649,6 +897,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Ted Azar |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Robin Wagner |
+| Sound Design | Otts Munderloh |
 | costume designer | Theoni V Aldredge |
 | hair designer | Ted Azar |
 | lighting designer | Tharon Musser |
@@ -659,6 +912,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Shirley Rich |
+| Co-Producer | Bernard Gersten, Bob Avian, Susan MacNair |
+| Company Manager | Sally Campbell Morse |
+| General Manager | Maurice Schaded |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Leo Stern |
+| Producer | Michael Bennett |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Shirley Rich |
 | company manager | Sally Campbell |
@@ -671,18 +932,28 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Pat Trott |
+| Production Stage Manager | Jeff Hamlin |
+| Stage Manager | David Taylor |
 | assistant stage manager | Pat Trott |
 | production stage manager | Jeff Hamlin |
 | stage manager | David Taylor |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Drums | Ted Sommer |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Jerome Kass |
+| Lyrics | Alan Bergman, Marilyn Bergman |
+| Music | Billy Goldenberg |
+| Music Contractor | Seymour Red Press |
+| Technical Coordinator | Arthur P Siccardi |
 | bookwriter | Jerome Kass |
 | music contractor | "Red" Seymour Press |
 | technical coordinator | Arthur Siccardi |
@@ -725,14 +996,12 @@ The ballroom holds the biggest night of the year. All the regulars wear tuxedos 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-03-10"
-  closing: null
+  closing: "1927-04-01"
 counts:
   previews: null
   performances: 52
@@ -22,7 +22,7 @@ venues:
     - name: "Edyth Totten Theatre"
       city: "New York"
       start: "1927-03-10"
-      end: null
+      end: "1927-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -177,6 +177,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Tamara"
+      person_id: "pbp-tamara"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -189,8 +196,15 @@ people:
       role: "lyricist"
       name: "Jo Swerling"
       person_id: "55783"
+    - department: "music"
+      role: "Composer"
+      name: "Charles M Schwab"
+      person_id: "16666"
   producers:
     - role: "producer"
+      name: "Milton Bender"
+      person_id: "80053"
+    - role: "Producer"
       name: "Milton Bender"
       person_id: "80053"
   crew: []
@@ -228,7 +242,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -267,12 +280,13 @@ The musical introduced "Love for Sale", one of Porter's most notable songs, whic
 | --- | --- |
 | Opened | 1927-03-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-04-01 |
 | Performances | 52 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Edyth Totten Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -303,6 +317,7 @@ No pre-Broadway engagement recorded.
 | Performer | Rima Swan |
 | Performer | Benn Trivers |
 | Performer | Roberta Gale |
+| Performer | Tamara |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -310,10 +325,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Charles M Schwab |
 | composer | Arthur Schwartz |
 | lyricist | Jo Swerling |
 
@@ -329,6 +349,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Milton Bender |
 | producer | Milton Bender |
 
 ## Stage Crew
@@ -341,7 +362,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Henry Myers, Jo Swerling |
+| Lyrics | Henry Myers, Jo Swerling |
+| Music | Arthur Schwartz, Edgar Fairchild |
 
 ## Box Office
 
@@ -361,7 +386,6 @@ Wealthy New York socialite Alice Wentworth has a romantic interlude with Al Span
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

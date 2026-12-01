@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1943-10-25"
       end: "1943-10-30"
@@ -122,8 +122,15 @@ people:
       role: "scenic designer"
       name: "Phil Raiguel"
       person_id: "89612"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Phil Raiguel"
+      person_id: "89612"
   producers:
     - role: "producer"
+      name: "Melville Burke"
+      person_id: "78147"
+    - role: "Producer"
       name: "Melville Burke"
       person_id: "78147"
   crew: []
@@ -183,7 +190,7 @@ sources:
 
 # Slightly Married
 
-*Original play · opened 25 October 1943 at the Cort Theatre (Broadway), New York*
+*Original play · opened 25 October 1943 at the Cort Theatre, New York*
 
 ## Run
 
@@ -191,11 +198,12 @@ sources:
 | --- | --- |
 | Opened | 1943-10-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-10-30 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -225,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -237,12 +249,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Phil Raiguel |
 | scenic designer | Phil Raiguel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Melville Burke |
 | producer | Melville Burke |
 
 ## Stage Crew
@@ -257,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Aleen Leslie |
 | playwright | Aleen Leslie |
 
 ## Box Office

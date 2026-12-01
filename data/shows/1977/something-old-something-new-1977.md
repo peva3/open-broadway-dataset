@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-12-21"
   opening: "1977-01-01"
   closing: "1977-01-01"
 counts:
-  previews: null
+  previews: 14
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -114,12 +114,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Dr. Arthur Morse; Mike Curtis; Samuel Jonas"
+      performer: "Frank Bara"
+      person_id: "35204"
+      covers: null
+      start: null
+      end: null
+    - character: "Laura Curtis"
+      performer: "Rose Lischner"
+      person_id: "96162"
+      covers: null
+      start: null
+      end: null
+    - character: "Angela; Cynthia Morse; Eleanor Curtis"
+      performer: "Lynn MacLaren"
+      person_id: "70452"
+      covers: null
+      start: null
+      end: null
+    - character: "Bruce Morse"
+      performer: "Ken Sherber"
+      person_id: "63231"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Robert H Livingston"
+      person_id: "94190"
+    - department: "direction"
+      role: "Director"
       name: "Robert H Livingston"
       person_id: "94190"
     - department: "design"
@@ -138,8 +166,39 @@ people:
       role: "costume designer"
       name: "Michael H Yeargan"
       person_id: "78740"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lawrence S King"
+      person_id: "65379"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lawrence S King"
+      person_id: "65379"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ursula Belden"
+      person_id: "106458"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Donna Tomas"
+      person_id: "24486"
   producers:
     - role: "producer"
+      name: "Adela Holzer"
+      person_id: "875"
+    - role: "Producer"
       name: "Adela Holzer"
       person_id: "875"
   crew:
@@ -149,6 +208,12 @@ people:
     - role: "production stage manager"
       name: "Martha Knight"
       person_id: "75109"
+    - role: "Production Stage Manager"
+      name: "Martha Knight"
+      person_id: "75109"
+    - role: "Assistant Stage Manager"
+      name: "Ken Sherber"
+      person_id: "63231"
   orchestra: []
   replacements: []
 box_office:
@@ -180,12 +245,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -211,7 +273,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1977-01-01 |
-| Previewed from | — |
+| Previewed from | 1976-12-21 |
+| Previews | 14 |
 | Closed | 1977-01-01 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -244,7 +307,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angela; Cynthia Morse; Eleanor Curtis | Lynn MacLaren | Understudy/Swing |
+| Bruce Morse | Ken Sherber | Understudy/Swing |
+| Dr. Arthur Morse; Mike Curtis; Samuel Jonas | Frank Bara | Understudy/Swing |
+| Laura Curtis | Rose Lischner | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -254,12 +326,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert H Livingston |
 | director | Robert H Livingston |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Donna Tomas |
+| Assistant Scenic Design | Ursula Belden |
+| Costume Design | Lawrence S King, Michael Yeargan |
+| Lighting Design | Clarke Dunham |
+| Scenic Design | Lawrence S King, Michael Yeargan |
 | assistant costume designer | Donna Tomas |
 | assistant scenic designer | B Ursula Belden |
 | costume designer | Michael H Yeargan |
@@ -269,6 +347,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Casting | Leonard Finger |
+| Company Manager | James Mennen |
+| General Manager | Leonard A Mulhern |
+| General Press Representative | Marilynn LeVine, Michael Alpert Public Relations |
+| Press Associate | Carl Samrock, Warren Knowlton |
+| Producer | Adela Holzer |
 | advertising | Mike Mones |
 | casting | Leonard Finger |
 | company manager | James Mennen |
@@ -281,6 +366,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ken Sherber |
+| Production Stage Manager | Martha Knight |
 | assistant stage manager | Ken Sherber |
 | production stage manager | Martha Knight |
 
@@ -292,6 +379,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henry Denker |
 | playwright | Henry Denker |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -313,8 +401,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -322,7 +408,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

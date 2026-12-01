@@ -8,11 +8,11 @@ aliases:
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-02-11"
-  closing: null
+  closing: "1939-02-18"
 counts:
   previews: null
   performances: 9
@@ -20,10 +20,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1939-02-11"
-      end: null
+      end: "1939-02-18"
       note: null
   pre_broadway:
     flagged: false
@@ -584,6 +584,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Specialty"
+      performer: "Dr. Sausage and His Five Pork Chops"
+      person_id: "pbp-drsausageandhisfiveporkchops"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soprano"
+      performer: "Katherine Hall"
+      person_id: "62268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Whitey's Lindy Hoppers"
+      performer: "Norma Miller"
+      person_id: "85321"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -600,6 +621,10 @@ people:
       role: "choreographer"
       name: "Rube Bloom"
       person_id: "96695"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rube Bloom"
+      person_id: "96695"
     - department: "design"
       role: "costume designer"
       name: "Frances Feist"
@@ -608,8 +633,19 @@ people:
       role: "scenic designer"
       name: "Mabel A Buell"
       person_id: "70908"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mabel A Buell"
+      person_id: "70908"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frances Feist"
+      person_id: "34620"
   producers:
     - role: "producer"
+      name: "Lew Leslie"
+      person_id: "66955"
+    - role: "Producer"
       name: "Lew Leslie"
       person_id: "66955"
   crew: []
@@ -648,7 +684,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -670,7 +705,7 @@ sources:
 
 # Lew Leslie's Blackbirds of 1939
 
-*Original revue · opened 11 February 1939 at the Hudson Theatre (Broadway), New York*
+*Original revue · opened 11 February 1939 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -678,12 +713,13 @@ sources:
 | --- | --- |
 | Opened | 1939-02-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-02-18 |
 | Performances | 9 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -733,12 +769,15 @@ No pre-Broadway engagement recorded.
 | Performer | Norma Miller |
 | Performer | Norman McConny |
 | Performer | Ralph Brown |
+| Performer; Whitey's Lindy Hoppers | Norma Miller |
 | Soprano | Zelda Shelton |
 | Soprano | Kate Hall |
+| Soprano | Katherine Hall |
 | Soprano | Louisa Howard |
 | Soprano | Marguerite Robinson |
 | Soprano | Marian Coleman |
 | Specialty | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Specialty | Dr. Sausage and His Five Pork Chops |
 | Tenor | Walter Hilliard |
 | Tenor | Charles Welch |
 | Tenor | Gaylord Crawford |
@@ -779,6 +818,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -790,12 +833,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Rube Bloom |
 | choreographer | Rube Bloom |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frances Feist |
+| Scenic Design | Mabel A Buell |
 | costume designer | Frances Feist |
 | scenic designer | Mabel A Buell |
 
@@ -803,6 +849,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lew Leslie |
 | producer | Lew Leslie |
 
 ## Stage Crew
@@ -817,6 +864,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Lew Leslie |
+| Lyrics | Johnny Mercer |
 | bookwriter | Lew Leslie |
 
 ## Box Office
@@ -837,7 +886,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

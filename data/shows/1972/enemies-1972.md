@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-10-28"
   opening: "1972-11-09"
   closing: "1972-12-16"
 counts:
-  previews: null
+  previews: 13
   performances: 44
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1972-11-09"
       end: "1972-12-16"
@@ -219,12 +219,96 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Yakimov"
+      performer: "Daniel Sullivan"
+      person_id: "21069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Jimmie Ray Weeks"
+      person_id: "55624"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Agrafena; Tatiana"
+      performer: "Penelope Allen"
+      person_id: "88745"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Boboyedov; Disctrict Police Inspector; Kvach; Yagodin"
+      performer: "Frank Dwyer"
+      person_id: "35407"
+      covers: null
+      start: null
+      end: null
+    - character: "Kon; Zahkar Bardin"
+      performer: "Ray Fry"
+      person_id: "91512"
+      covers: null
+      start: null
+      end: null
+    - character: "Kleopatra; Paulina"
+      performer: "Murrell Gehman"
+      person_id: "83074"
+      covers: null
+      start: null
+      end: null
+    - character: "Grekov"
+      performer: "Everett McGill"
+      person_id: "33071"
+      covers: null
+      start: null
+      end: null
+    - character: "Yakov Bardin"
+      performer: "Fred Morsell"
+      person_id: "36563"
+      covers: null
+      start: null
+      end: null
+    - character: "Nadya"
+      performer: "Carole Ocwieja"
+      person_id: "14876"
+      covers: null
+      start: null
+      end: null
+    - character: "Nikolai Skrobotov"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      covers: null
+      start: null
+      end: null
+    - character: "Levshin; Pologgy"
+      performer: "George Taylor"
+      person_id: "39470"
+      covers: null
+      start: null
+      end: null
+    - character: "General Pechenegov; Mikhail Skrobotov"
+      performer: "Louis Turenne"
+      person_id: "69291"
+      covers: null
+      start: null
+      end: null
+    - character: "Lieutentant Strepetov; Ryabtsov; Sintsov; Yakimov"
+      performer: "Jimmie Ray Weeks"
+      person_id: "55624"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Cathy MacDonald"
+      person_id: "15523"
+    - department: "music"
+      role: "Incidental Music"
       name: "Cathy MacDonald"
       person_id: "15523"
     - department: "direction"
@@ -235,6 +319,14 @@ people:
       role: "assistant to the director"
       name: "Joan Houseman"
       person_id: "55932"
+    - department: "direction"
+      role: "Director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "direction"
+      role: "Lincoln Center Public Relations Director"
+      name: "Susan Bloch"
+      person_id: "102039"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -251,10 +343,33 @@ people:
       role: "lighting designer"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Hair Design"
+      name: "Jim Sullivan"
+      person_id: "55570"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Jim Sullivan"
+      person_id: "55570"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "production manager"
       name: "Bruce Hoover"
@@ -263,6 +378,12 @@ people:
       name: "Craig Anderson"
       person_id: "19949"
     - role: "stage manager"
+      name: "Robert Lowe"
+      person_id: "94453"
+    - role: "Production Stage Manager"
+      name: "Craig Anderson"
+      person_id: "19949"
+    - role: "Stage Manager"
       name: "Robert Lowe"
       person_id: "94453"
   orchestra: []
@@ -296,11 +417,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -323,7 +441,7 @@ sources:
 
 # Enemies
 
-*Original play · opened 09 November 1972 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 09 November 1972 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -334,12 +452,13 @@ Enemies (Russian: Враги, romanized: Vragi) is a 1906 Russian-language play 
 | Field | Value |
 | --- | --- |
 | Opened | 1972-11-09 |
-| Previewed from | — |
+| Previewed from | 1972-10-28 |
+| Previews | 13 |
 | Closed | 1972-12-16 |
 | Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -368,6 +487,7 @@ No pre-Broadway engagement recorded.
 | Peasant Woman | Murrell Gehman |
 | Peasant Woman | Penelope Allen |
 | Policeman | James Ray Weeks |
+| Policeman | Jimmie Ray Weeks |
 | Pologgy | George Pentecost |
 | Ryabtsov | Everett McGill |
 | Sintsov | Christopher Walken |
@@ -375,6 +495,7 @@ No pre-Broadway engagement recorded.
 | Vyripaev | Frank Dwyer |
 | Yagodin | Fred Morsell |
 | Yakimov | Dan Sullivan |
+| Yakimov | Daniel Sullivan |
 | Yakov Bardin | Joseph Wiseman |
 | Zahkar Bardin | Robert Symonds |
 
@@ -382,18 +503,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agrafena; Tatiana | Penelope Allen | Understudy/Swing |
+| Captain Boboyedov; Disctrict Police Inspector; Kvach; Yagodin | Frank Dwyer | Understudy/Swing |
+| General Pechenegov; Mikhail Skrobotov | Louis Turenne | Understudy/Swing |
+| Grekov | Everett McGill | Understudy/Swing |
+| Kleopatra; Paulina | Murrell Gehman | Understudy/Swing |
+| Kon; Zahkar Bardin | Ray Fry | Understudy/Swing |
+| Levshin; Pologgy | George Taylor | Understudy/Swing |
+| Lieutentant Strepetov; Ryabtsov; Sintsov; Yakimov | Jimmie Ray Weeks | Understudy/Swing |
+| Nadya | Carole Ocwieja | Understudy/Swing |
+| Nikolai Skrobotov | Robert Phalen | Understudy/Swing |
+| Yakov Bardin | Fred Morsell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Cathy MacDonald |
 | composer (incidental music) | Cathy MacDonald |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Ellis Rabb |
+| Lincoln Center Public Relations Director | Susan Bloch |
 | assistant to the director | Joan Houseman |
 | director | Ellis Rabb |
 
@@ -401,6 +541,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Hair Design | Jim Sullivan |
+| Lighting Design | John Gleason |
+| Make-Up Design | Jim Sullivan |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | Ann Roth |
 | lighting designer | John Gleason |
 | make-up designer | Jim Sullivan |
@@ -410,6 +555,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
+| Casting | Frederick Brahms |
+| General Manager | Alan Mandell |
+| Producer | Lincoln Center Theater |
 | advertising | Hy Jacobs |
 | general manager | Alan Mandell |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -418,6 +567,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Craig Anderson |
+| Stage Manager | Robert Lowe |
 | production manager | Bruce Hoover |
 | production stage manager | Craig Anderson |
 | stage manager | Robert Lowe |
@@ -430,6 +581,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lincoln Center Public Relations Assistant | Norman J F Lombino |
+| Lincoln Center Public Relations Associate | William Schelble |
+| Photographer | Martha Swope |
+| Production Supervisor | Frank Bayer |
+| Translated by | Jeremy Brooks, Kitty Hunter-Blair |
+| Writer | Maxim Gorky |
 | assistant to miss roth | Robert Pusilo |
 | assistant to mr. schmidt | Paul Zalon |
 | playwright | Maxim Gorky |
@@ -459,15 +616,13 @@ We will not be thrown out, no! We will do the throwing! We have lived in the dar
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

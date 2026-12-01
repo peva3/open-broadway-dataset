@@ -7,22 +7,22 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-11-07"
   opening: "1979-11-14"
-  closing: null
+  closing: "1980-05-18"
 counts:
-  previews: null
+  previews: 6
   performances: 214
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1979-11-14"
-      end: null
+      end: "1980-05-18"
       note: null
   pre_broadway:
     flagged: false
@@ -163,7 +163,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Viazapurikha / Mathieu / Marie"
+      performer: "Katherine Mary Brown"
+      person_id: "62417"
+      covers: null
+      start: null
+      end: null
+    - character: "Groom"
+      performer: "John Brownlee"
+      person_id: "56977"
+      covers: null
+      start: null
+      end: null
+    - character: "General / Announcer; Prince Serpuhofsky; Strider; Vaska / Mr. Willingstone"
+      performer: "Tad Ingram"
+      person_id: "102922"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Bobrinsky / Darling / The Lieutenant"
+      performer: "Skip Lawing"
+      person_id: "100384"
+      covers: null
+      start: null
+      end: null
+    - character: "Feofan / Fritz"
+      performer: "Charles Walker"
+      person_id: "17115"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -179,6 +209,18 @@ people:
       role: "lyricist"
       name: "Uri Riashentsev"
       person_id: "106454"
+    - department: "music"
+      role: "Musical Director"
+      name: "Norman L Berman"
+      person_id: "85429"
+    - department: "music"
+      role: "Conductor"
+      name: "Norman L Berman"
+      person_id: "85429"
+    - department: "music"
+      role: "Composer of New Additional Music"
+      name: "Norman L Berman"
+      person_id: "85429"
     - department: "direction"
       role: "director"
       name: "Robert Kalfin"
@@ -187,6 +229,22 @@ people:
       role: "technical director"
       name: "Sander Gossard"
       person_id: "98444"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Kalfin"
+      person_id: "94324"
+    - department: "direction"
+      role: "The Chelsea Theater Center Artistic Director"
+      name: "Robert Kalfin"
+      person_id: "94324"
+    - department: "direction"
+      role: "Director"
+      name: "Lynne Gannaway"
+      person_id: "70498"
+    - department: "direction"
+      role: "The Chelsea Theater Center Executive Director"
+      name: "Michael David"
+      person_id: "78587"
     - department: "design"
       role: "costume designer"
       name: "Andrew B Marlay"
@@ -203,6 +261,22 @@ people:
       role: "scenic designer"
       name: "Wolfgang Roth"
       person_id: "112085"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Costume Design"
+      name: "Andrew B Marlay"
+      person_id: "4641"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robby Monk"
+      person_id: "93655"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gary Harris"
+      person_id: "37712"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -213,6 +287,15 @@ people:
     - role: "producer (in association with)"
       name: "Lita Starr"
       person_id: "68095"
+    - role: "Producer"
+      name: "Arthur Whitelaw"
+      person_id: "7390"
+    - role: "Producer"
+      name: "Miriam Bienstock"
+      person_id: "pbp-miriambienstock"
+    - role: "Original Producer"
+      name: "The Chelsea Theater Center"
+      person_id: "pbp-thechelseatheatercenter"
   crew:
     - role: "stage manager"
       name: "Laurie F Stone"
@@ -220,8 +303,25 @@ people:
     - role: "production stage manager"
       name: "Zoya Wyeth"
       person_id: "112642"
+    - role: "Production Stage Manager"
+      name: "Zoya Kachadurian"
+      person_id: "pbp-zoyakachadurian"
+    - role: "Stage Manager"
+      name: "Laurie F Stone"
+      person_id: "65182"
+    - role: "Stage Manager"
+      name: "Vincent A Feraudo"
+      person_id: "107389"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Willow Hale"
+      person_id: "pbp-willowhale"
+      character: "Gypsy"
+    - role: "Replacement Performer"
+      name: "Taina Elg"
+      person_id: "102938"
+      character: "Viazapurikha / Mathieu / Marie"
 box_office:
   source: null
   first_week: null
@@ -281,13 +381,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -308,20 +404,21 @@ sources:
 
 # Strider
 
-*Original musical · opened 14 November 1979 at the Hayes Theatre, New York*
+*Original musical · opened 14 November 1979 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1979-11-14 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1979-11-07 |
+| Previews | 6 |
+| Closed | 1980-05-18 |
 | Performances | 214 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Helen Hayes Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -355,12 +452,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Count Bobrinsky / Darling / The Lieutenant | Skip Lawing | Understudy/Swing |
+| Feofan / Fritz | Charles Walker | Understudy/Swing |
+| General / Announcer; Prince Serpuhofsky; Strider; Vaska / Mr. Willingstone | Tad Ingram | Understudy/Swing |
+| Groom | John Brownlee | Understudy/Swing |
+| Viazapurikha / Mathieu / Marie | Katherine Mary Brown | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gypsy | Willow Hale | Replacement Performer |
+| Viazapurikha / Mathieu / Marie | Taina Elg | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer of New Additional Music | Norman L Berman |
+| Conductor | Norman L Berman |
+| Musical Director | Norman L Berman |
 | composer | S Vetkin |
 | conductor | Norman L Berman |
 | lyricist | Uri Riashentsev |
@@ -369,6 +482,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lynne Gannaway, Robert Kalfin |
+| The Chelsea Theater Center Artistic Director | Robert Kalfin |
+| The Chelsea Theater Center Executive Director | Michael David |
 | director | Robert Kalfin |
 | technical director | Sander Gossard |
 
@@ -376,6 +492,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Andrew B Marlay |
+| Lighting Design | Robby Monk |
+| Scenic Design | Wolfgang Roth |
+| Sound Design | Gary Harris |
 | costume designer | Andrew B Marlay |
 | lighting designer | Robby Monk |
 | scenic designer | Wolfgang Roth |
@@ -385,6 +505,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Michael Doyle Fender |
+| Company Manager | Sam Pagliaro |
+| General Manager | Arthur Whitelaw |
+| General Press Representative | Jan Greenberg, Shirley Herz |
+| Original Producer | The Chelsea Theater Center |
+| Press Assistant | Sam Rudy |
+| Press Representative | Gail Bell |
+| Producer | Arthur Whitelaw, Miriam Bienstock |
 | advertising | Jon Wilner |
 | casting | Michael Fender |
 | company manager | Sam Pagliaro |
@@ -399,6 +528,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Zoya Kachadurian |
+| Stage Manager | Laurie F Stone, Vincent A Feraudo |
 | production stage manager | Zoya Wyeth |
 | stage manager | Laurie F Stone |
 
@@ -410,6 +541,19 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from "Kholstomer: The Story of a Horse" by | Leo Nikolayevitch Tolstoy |
+| Based on a Translation by | Tamara Bering Sunguroff |
+| Dance Captain | Benjamin Hendrickson |
+| English Stage Version | Robert Kalfin, Steve Brown |
+| Music | Mark Rozovsky, S Vetkin |
+| New English Lyrics | Steve Brown |
+| Orchestra Manager | John Monaco |
+| Original Russian Lyrics | Uri Riashentsev |
+| Photographer | Peter Cunningham |
+| Produced in Association with | Lita Starr |
+| Technical Staff | Sander Gossard |
+| Vocal and Instrumental Arrangements | Norman L Berman |
+| Writer | Mark Rozovsky |
 | dance captain | Benjamin Hendrickson |
 | orchestra manager | John Monaco |
 | production photographer | Peter Cunningham |
@@ -440,16 +584,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

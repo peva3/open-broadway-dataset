@@ -198,16 +198,42 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sadoc"
+      performer: "King Donovan"
+      person_id: "pbp-kingdonovan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon"
+      performer: "Jack Palance"
+      person_id: "pbp-jackpalance"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Alexander Markey"
+      person_id: "2664"
     - department: "design"
       role: "scenic designer"
       name: "Nicholas Yellenti"
       person_id: "84631"
     - department: "design"
       role: "lighting designer"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
+    - department: "design"
+      role: "Lighting Design"
       name: "Nicholas Yellenti"
       person_id: "84631"
   producers:
@@ -217,6 +243,9 @@ people:
     - role: "producer (by arrangement with)"
       name: "George Jessel"
       person_id: "38940"
+    - role: "Producer"
+      name: "Alexander Markey"
+      person_id: "2664"
   crew: []
   orchestra: []
   replacements: []
@@ -282,6 +311,7 @@ sources:
 | --- | --- |
 | Opened | 1948-05-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-05-29 |
 | Performances | 11 |
 | Intermissions | 0 |
@@ -316,8 +346,10 @@ No pre-Broadway engagement recorded.
 | Prof. Thaddeus | Daniel Reed |
 | Prosecutor | Henry Wilcoxon |
 | Sadoc | Donovan |
+| Sadoc | King Donovan |
 | Saul of Tarsus | Milton Parsons |
 | Simon | Walter J Palance |
+| Simon | Jack Palance |
 | Susanna | Ann Pearce |
 | The Gardener | Tom Fadden |
 | Violet | Louise Jones |
@@ -328,18 +360,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Alexander Markey |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Nicholas Yellenti |
+| Scenic Design | Nicholas Yellenti |
 | lighting designer | Nicholas Yellenti |
 | scenic designer | Nicholas Yellenti |
 
@@ -347,6 +387,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Alexander Markey |
 | producer | Alexander Markey |
 | producer (by arrangement with) | George Jessel |
 
@@ -362,6 +403,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced By Arrangement With | George Jessel |
+| Writer | Ladislaus Fodor |
 | playwright | Jarahal |
 
 ## Box Office

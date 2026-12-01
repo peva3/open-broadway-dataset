@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1963-12-22"
       end: "1964-02-01"
@@ -289,6 +289,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Beefy Bancroft; Ensemble; Joe"
+      performer: "Dick Bradford"
+      person_id: "23444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ida; Melba Marvel"
+      performer: "Libby Dean"
+      person_id: "67142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Pinky"
+      performer: "Marcella Dodge"
+      person_id: "72109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mr. Forbes"
+      performer: "Will Hare"
+      person_id: "109975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hinky; Petrushka Patrick"
+      performer: "Robert Heller"
+      person_id: "94236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel; Ensemble"
+      performer: "Janet Luoma"
+      person_id: "52901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Night Club Star"
+      performer: "Janice Mars"
+      person_id: "52993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Banty Binks; Ensemble"
+      performer: "Brooks Morton"
+      person_id: "13096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mr. Burke"
+      performer: "Gordon Phillips"
+      person_id: "41339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Minister"
+      performer: "Ralph Waite"
+      person_id: "91216"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -299,6 +369,14 @@ people:
       person_id: "61434"
     - department: "direction"
       role: "assistant director"
+      name: "Tim Everett"
+      person_id: "104940"
+    - department: "direction"
+      role: "Director"
+      name: "June Havoc"
+      person_id: "61434"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Tim Everett"
       person_id: "104940"
     - department: "design"
@@ -313,8 +391,23 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
+      name: "The Actors Studio"
+      person_id: "103662"
+    - role: "Producer"
       name: "The Actors Studio"
       person_id: "103662"
   crew:
@@ -324,6 +417,12 @@ people:
     - role: "production stage manager"
       name: "Martin Fried"
       person_id: "75252"
+    - role: "Production Stage Manager"
+      name: "Martin Fried"
+      person_id: "75252"
+    - role: "Stage Manager"
+      name: "Bernard Pollack"
+      person_id: "9666"
   orchestra: []
   replacements: []
 box_office:
@@ -430,7 +529,7 @@ sources:
 
 # Marathon '33
 
-*Original play · opened 22 December 1963 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 22 December 1963 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -443,11 +542,12 @@ The play launched the career of actor Joe Don Baker.
 | --- | --- |
 | Opened | 1963-12-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1964-02-01 |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -461,8 +561,11 @@ No pre-Broadway engagement recorded.
 | "Sugar Hips" Johnson | Margret O'Neill |
 | Abe O'Brien | Tim Everett |
 | Al Marciano | Gabriel Dell |
+| Angel; Ensemble | Janet Luoma |
 | Banty Binks | Brooks Morton |
+| Banty Binks; Ensemble | Brooks Morton |
 | Beefy Bancroft | Dick Bradford |
+| Beefy Bancroft; Ensemble; Joe | Dick Bradford |
 | Beezer | Peter Masterson |
 | Bozo Bazoo | Iggie Wolfington |
 | Ensemble | Gordon Phillips |
@@ -472,10 +575,17 @@ No pre-Broadway engagement recorded.
 | Ensemble | Philip Dorian |
 | Ensemble | Ralph Waite |
 | Ensemble | Sally Alex |
+| Ensemble; Minister | Ralph Waite |
+| Ensemble; Mr. Burke | Gordon Phillips |
+| Ensemble; Mr. Forbes | Will Hare |
+| Ensemble; Night Club Star | Janice Mars |
+| Ensemble; Pinky | Marcella Dodge |
 | Eve Adamanski | Olive Deering |
 | Flo Marciano | Pat Randall |
 | Helen Bazoo | Lucille Patton |
+| Hinky; Petrushka Patrick | Robert Heller |
 | Ida | Libby Dean |
+| Ida; Melba Marvel | Libby Dean |
 | June | Julie Harris |
 | Lusty "One Punch" Hutchinson | Tom Avera |
 | Mike | Philip Kenneally |
@@ -502,6 +612,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -510,6 +624,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Tim Everett |
+| Director | June Havoc |
 | assistant director | Tim Everett |
 | director | June Havoc |
 
@@ -517,6 +633,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Peter Larkin |
 | costume designer | Noel Taylor |
 | lighting designer | Tharon Musser |
 | scenic designer | Peter Larkin |
@@ -525,6 +644,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press | Midori Tsuji, Shirley Herz |
+| Press Representative | Bill Doll &amp; Company, Inc. |
+| Producer | The Actors Studio |
 | press representative | Midori Tsuji |
 | producer | The Actors Studio |
 
@@ -532,6 +654,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Martin Fried |
+| Stage Manager | Bernard Pollack |
 | production stage manager | Martin Fried |
 | stage manager | Bernard Pollack |
 
@@ -543,6 +667,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel <i>Early Havoc</i> by | June Havoc |
+| Music | Conrad Janis |
+| Production Supervisor | Lee Strasberg |
+| Writer | June Havoc |
 | playwright | June Havoc |
 
 ## Box Office

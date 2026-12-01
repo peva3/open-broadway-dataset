@@ -667,6 +667,265 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chorus; Mr. Vale"
+      performer: "Leslie Bannister"
+      person_id: "66649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honor; Lady Sorrel"
+      performer: "Isla Bevan"
+      person_id: "49035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria; Mrs. Proutie"
+      performer: "Nancy Brown"
+      person_id: "83432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burley; Chorus; Footman"
+      performer: "Albert Chapman"
+      person_id: "2045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertram Sellick; Chorus"
+      performer: "Hugh Cuenod"
+      person_id: "47648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Prater Girl; Chorus"
+      performer: "Sybil Davidson"
+      person_id: "102464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Chorus"
+      performer: "Edna Earle"
+      person_id: "27419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Vernon Craft"
+      performer: "Cunningham Glen"
+      person_id: "20094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Footman; Parker"
+      performer: "Trevor Glyn"
+      person_id: "106138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; The Duke of Tenterton; The Marquis of Steere"
+      performer: "Donald Gordon"
+      person_id: "24253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Mr. Proutie"
+      performer: "Douglas Graeme Brooke"
+      person_id: "25677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; The Hon. Hugh Devon"
+      performer: "Tracy Holmes"
+      person_id: "106074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Lady Devon"
+      performer: "Kathleen Lambelet"
+      person_id: "62505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah Millick; Sari Linden; The Marchioness of Shayne"
+      performer: "Evelyn Laye"
+      person_id: "32934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Accompanist; Musician"
+      performer: "Eddie Lisbona"
+      person_id: "26776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Lord Henry Jekyll"
+      performer: "Patrick Ludlow"
+      person_id: "87218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Prater Girl; Chorus"
+      performer: "Vicky Lynn"
+      person_id: "107121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Prater Girl; Chorus; Jackie"
+      performer: "Cecile Maule Cole"
+      person_id: "15648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Lieutenant Tranisch"
+      performer: "Louise Miller"
+      person_id: "69557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Lady Devon"
+      performer: "Jane Moore"
+      person_id: "52693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herr Schlick; Sir Arthur Fenchurch"
+      performer: "Charles Mortimer"
+      person_id: "16765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Mr. Bethel"
+      performer: "Anthony Neville"
+      person_id: "pbp-anthonyneville"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl Linden"
+      performer: "Gerald Nodin"
+      person_id: "39919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Millick; Chorus"
+      performer: "Isabel Ohmead"
+      person_id: "48931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Helen"
+      performer: "Constance Perrin"
+      person_id: "19599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly Chamberlain; Harriet; Lady James"
+      performer: "Audrey Pointing"
+      person_id: "7640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Duchess of Tenterton; Victoria"
+      performer: "Marjorie Raymond"
+      person_id: "74479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Lord Sorrel"
+      performer: "Hooper Russell"
+      person_id: "47221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cedrick Ballantyne; Chorus"
+      performer: "Paul Spender Clay"
+      person_id: "88010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Nita"
+      performer: "Joan Stanbrough"
+      person_id: "56026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Effie; Mrs. Bethel"
+      performer: "Vesta Sylva"
+      person_id: "107060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane; Mrs. Vale"
+      performer: "Winifred Talbot"
+      person_id: "111982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Footman"
+      performer: "John W Thompson"
+      person_id: "58768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Lord Edgar James"
+      performer: "Richard Thorpe"
+      person_id: "93198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Chorus"
+      performer: "Leah Warne"
+      person_id: "65514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Lord Henry Jade"
+      performer: "George Woof"
+      person_id: "39624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Footman"
+      performer: "Graham Yarborough"
+      person_id: "41793"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -675,12 +934,28 @@ people:
       role: "musical director"
       name: "Frank Tours"
       person_id: "36025"
+    - department: "music"
+      role: "Musical Director"
+      name: "Frank Tours"
+      person_id: "36025"
     - department: "direction"
       role: "director (staging)"
       name: "Noel Coward"
       person_id: "85087"
+    - department: "direction"
+      role: "Staging"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "design"
       role: "costume designer"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
+    - department: "design"
+      role: "Costume Design"
       name: "Gladys E Calthrop"
       person_id: "40763"
   producers:
@@ -690,6 +965,12 @@ people:
     - role: "producer"
       name: "Florenz Ziegfeld Jr."
       person_id: "34331"
+    - role: "Producer"
+      name: "Florenz Ziegfeld Jr."
+      person_id: "82703"
+    - role: "Producer"
+      name: "Arch Selwyn"
+      person_id: "6442"
   crew: []
   orchestra: []
   replacements: []
@@ -755,6 +1036,7 @@ sources:
 | --- | --- |
 | Opened | 1929-11-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-03-22 |
 | Performances | 159 |
 | Intermissions | 1 |
@@ -771,11 +1053,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Prater Girl | Vicky Lynn |
+| A Prater Girl; Chorus | Sybil Davidson |
+| A Prater Girl; Chorus | Vicky Lynn |
+| A Prater Girl; Chorus; Jackie | Cecile Maule Cole |
+| Accompanist; Musician | Eddie Lisbona |
+| Bertram Sellick; Chorus | Hugh Cuenod |
 | Boy | Edna Earle |
 | Boy | Leah Warne |
 | Boy | Peggy Blake |
+| Boy; Chorus | Edna Earle |
+| Boy; Chorus | Leah Warne |
 | Burley | Albert Chapman |
+| Burley; Chorus; Footman | Albert Chapman |
 | Captain August Lutte | Desmond Jeans |
+| Carl Linden | Gerald Nodin |
+| Cedrick Ballantyne; Chorus | Paul Spender Clay |
 | Chorus | Sybil Davidson |
 | Chorus | Vera Caprice |
 | Chorus | William Dawson |
@@ -829,12 +1121,36 @@ No pre-Broadway engagement recorded.
 | Chorus | Roma Presano |
 | Chorus | Roy Arcourt |
 | Chorus | Roy Hall |
+| Chorus; Footman | Graham Yarborough |
+| Chorus; Footman | John W Thompson |
+| Chorus; Footman; Parker | Trevor Glyn |
+| Chorus; Helen | Constance Perrin |
+| Chorus; Lady Devon | Jane Moore |
+| Chorus; Lady Devon | Kathleen Lambelet |
+| Chorus; Lieutenant Tranisch | Louise Miller |
+| Chorus; Lord Edgar James | Richard Thorpe |
+| Chorus; Lord Henry Jade | George Woof |
+| Chorus; Lord Henry Jekyll | Patrick Ludlow |
+| Chorus; Lord Sorrel | Hooper Russell |
+| Chorus; Mr. Bethel | Anthony Neville |
+| Chorus; Mr. Proutie | Douglas Graeme Brooke |
+| Chorus; Mr. Vale | Leslie Bannister |
+| Chorus; Nita | Joan Stanbrough |
+| Chorus; The Duke of Tenterton; The Marquis of Steere | Donald Gordon |
+| Chorus; The Hon. Hugh Devon | Tracy Holmes |
+| Chorus; Vernon Craft | Cunningham Glen |
+| Dolly Chamberlain; Harriet; Lady James | Audrey Pointing |
 | Effie | Vesta Sylva |
+| Effie; Mrs. Bethel | Vesta Sylva |
 | Footman | John W Thompson |
 | Freda | Nancy Barnett |
+| Gloria; Mrs. Proutie | Nancy Brown |
 | Gussie | Sylvia Leslie |
 | Hansi | Dorothy Debenham |
 | Helen | Constance Perrin |
+| Herr Schlick; Sir Arthur Fenchurch | Charles Mortimer |
+| Honor; Lady Sorrel | Isla Bevan |
+| Jane; Mrs. Vale | Winifred Talbot |
 | Lady James | Audrey Pointing |
 | Lady Sorrel | Isla Bevan |
 | Lieutenant Tranisch | Louis E Miller |
@@ -842,6 +1158,7 @@ No pre-Broadway engagement recorded.
 | Lotte | Zoe Gordon |
 | Manon | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Mr. Vale | Leslie Bannister |
+| Mrs. Millick; Chorus | Isabel Ohmead |
 | Musician | Sydney Perlstone |
 | Musician | Vernon Rudolph |
 | Musician | Eddie Lisbona |
@@ -855,8 +1172,10 @@ No pre-Broadway engagement recorded.
 | Performer | Nancy Brown |
 | Piccolo | Peter Donald |
 | Sarah Millick | Evelyn Laye |
+| Sarah Millick; Sari Linden; The Marchioness of Shayne | Evelyn Laye |
 | Sir Arthur Fenchurch | Charles Mortimer |
 | The Duchess of Tenterton | Marjorie Raymond |
+| The Duchess of Tenterton; Victoria | Marjorie Raymond |
 | The Hon. Hugh Devon | Tracy Holmes |
 | The Marquis of Shayne | John Evelyn |
 | Vernon Craft | Cunningham Glen |
@@ -868,28 +1187,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Frank Tours |
 | musical director | Frank Tours |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Noel Coward |
 | director (staging) | Noel Coward |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Gladys E Calthrop |
+| Scenic Design | Gladys E Calthrop |
 | costume designer | Gladys E Calthrop |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Arch Selwyn, Florenz Ziegfeld Jr. |
 | producer | Florenz Ziegfeld Jr. |
 | producer (by arrangement with) | Charles B Cochran |
 
@@ -905,6 +1233,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Noel Coward |
+| Lyrics | Noel Coward |
+| Music | Noel Coward |
+| Produced by Arrangement with | Charles B Cochran |
 | bookwriter | Noel Coward |
 
 ## Box Office

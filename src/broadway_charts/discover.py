@@ -86,6 +86,11 @@ def _variant_shows(key: str, known: dict[str, list[Show]]) -> list[Show]:
 
 def _overlaps(known: list[Show], start: date, end: date) -> bool:
     for show in known:
+        if show.never_opened:
+            # A production that never opened has no run to overlap. The seed
+            # frequently marks a COVID-cancelled production this way even when
+            # it later opened under the same title.
+            continue
         run_start = show.opening_date or date.min
         run_end = show.closing_date or show.box_end
         if run_end is None:
@@ -208,6 +213,53 @@ def _theatre_for(name: str, theatres: dict[str, Theatre]) -> tuple[str, str]:
         if normalise(theatre.name) == key:
             return theatre.id, theatre.name
     return "", name
+
+
+def merge_cancelled(dataset: Dataset, discovered: dict[str, Show]) -> int:
+    """Fold a discovered run back into the seed record it supersedes.
+
+    The 2020 seed marks productions cancelled by the shutdown as never opened.
+    Several of them opened later under the same title, so discovery finds the
+    real run. Keeping both would render the same production twice.
+    """
+    pending: dict[str, list[Show]] = {}
+    for show in dataset.shows.values():
+        if show.never_opened:
+            pending.setdefault(normalise_title(show.title), []).append(show)
+    merged = 0
+    for key, candidate in list(discovered.items()):
+        title_key = normalise_title(candidate.title)
+        targets = pending.get(title_key)
+        if not targets:
+            # Playbill often expands a short title ("SIX" became "SIX: The
+            # Musical"), so accept a containment match when no exact one exists.
+            targets = next(
+                (
+                    shows
+                    for known_key, shows in pending.items()
+                    if len(known_key) >= 3
+                    and (known_key in title_key or title_key in known_key)
+                ),
+                None,
+            )
+        if not targets:
+            continue
+        seed = targets.pop(0)
+        seed.never_opened = False
+        seed.opening_date = candidate.opening_date
+        seed.closing_date = candidate.closing_date
+        seed.preview_date = candidate.preview_date
+        seed.theatre_id = candidate.theatre_id
+        seed.theatre_name = candidate.theatre_name
+        seed.show_type = candidate.show_type or seed.show_type
+        seed.production_type = candidate.production_type or seed.production_type
+        seed.revival = candidate.revival
+        seed.performances = candidate.performances or seed.performances
+        seed.box_start = candidate.box_start
+        seed.box_end = candidate.box_end
+        del discovered[key]
+        merged += 1
+    return merged
 
 
 def build(

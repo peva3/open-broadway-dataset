@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1968-02-26"
   opening: "1968-02-27"
   closing: "1968-03-02"
 counts:
-  previews: null
+  previews: 1
   performances: 7
   intermissions: 0
 runtime_minutes: null
@@ -65,7 +65,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Willie Nurse"
+      performer: "Louis Gossett, Jr."
+      person_id: "pbp-louisgossettjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Seymour Levin"
+      performer: "Richard Blair"
+      person_id: "92530"
+      covers: null
+      start: null
+      end: null
+    - character: "Willie Nurse"
+      performer: "Spencer Holden"
+      person_id: "pbp-spencerholden"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry Hardy"
+      performer: "Douglas Johnson"
+      person_id: "pbp-douglasjohnson"
+      covers: null
+      start: null
+      end: null
+    - character: "Alma Sue Bates"
+      performer: "Marilyn Madderom"
+      person_id: "pbp-marilynmadderom"
+      covers: null
+      start: null
+      end: null
+    - character: "Myrna Jessup"
+      performer: "Beverly Todd"
+      person_id: "10969"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -73,8 +110,16 @@ people:
       role: "director"
       name: "Sidney Poitier"
       person_id: "100147"
+    - department: "direction"
+      role: "Director"
+      name: "Sidney Poitier"
+      person_id: "100147"
     - department: "design"
       role: "scenic designer"
+      name: "Kert F Lundell"
+      person_id: "63570"
+    - department: "design"
+      role: "Scenic Design"
       name: "Kert F Lundell"
       person_id: "63570"
   producers:
@@ -84,8 +129,14 @@ people:
     - role: "producer (in association with)"
       name: "Harold Loeb"
       person_id: "43353"
+    - role: "Producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
   crew:
     - role: "production stage manager"
+      name: "Victor Straus"
+      person_id: "107248"
+    - role: "Production Stage Manager"
       name: "Victor Straus"
       person_id: "107248"
   orchestra: []
@@ -119,11 +170,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -157,7 +205,8 @@ Carry Me Back to Morningside Heights is an American play about a young Jewish ma
 | Field | Value |
 | --- | --- |
 | Opened | 1968-02-27 |
-| Previewed from | — |
+| Previewed from | 1968-02-26 |
+| Previews | 1 |
 | Closed | 1968-03-02 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -178,12 +227,23 @@ No pre-Broadway engagement recorded.
 | Myrna Jessup | Cicely Tyson |
 | Seymour Levin | David Steinberg |
 | Willie Nurse | Louis Gossett |
+| Willie Nurse | Louis Gossett, Jr. |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alma Sue Bates | Marilyn Madderom | Understudy/Swing |
+| Henry Hardy | Douglas Johnson | Understudy/Swing |
+| Myrna Jessup | Beverly Todd | Understudy/Swing |
+| Seymour Levin | Richard Blair | Understudy/Swing |
+| Willie Nurse | Spencer Holden | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -193,18 +253,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sidney Poitier |
 | director | Sidney Poitier |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Kert F Lundell |
 | scenic designer | Kert F Lundell |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bob Ullman, Harvey B Sabinson, Lee Solters |
+| Producer | Arnold Saint Subber |
 | press representative | Robert Ullman |
 | producer | Arnold Saint Subber |
 | producer (in association with) | Harold Loeb |
@@ -213,6 +277,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Victor Straus |
 | production stage manager | Victor Straus |
 
 ## Orchestra
@@ -223,6 +288,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Harold Loeb |
+| Writer | Robert Alan Aurthur |
 | playwright | Robert Alan Aurthur |
 
 ## Box Office
@@ -244,15 +311,13 @@ Carry Me Back to Morningside Heights is a three-act comedy play. It takes place 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

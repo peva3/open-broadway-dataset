@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Porzowsky"
+      performer: "Joseph King"
+      person_id: "59727"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,8 +108,15 @@ people:
       role: "director (staging)"
       name: "Howard Sinclair"
       person_id: "47539"
+    - department: "direction"
+      role: "Staging"
+      name: "Howard Sinclair"
+      person_id: "47539"
   producers:
     - role: "producer"
+      name: "American Classic Players"
+      person_id: "4292"
+    - role: "Producer"
       name: "American Classic Players"
       person_id: "4292"
   crew: []
@@ -170,6 +184,7 @@ sources:
 | --- | --- |
 | Opened | 1932-06-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1932-06-30 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -189,6 +204,7 @@ No pre-Broadway engagement recorded.
 | Butler | Louis Milner |
 | Comrade Crown | Harry Tebbutt |
 | Della | Kathleen Costa |
+| Dr. Porzowsky | Joseph King |
 | Eleazur | Claude Tonsick |
 | Josiah Amon | Kirk Brown Jr. |
 | Mira | Ruth Guion |
@@ -201,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -209,6 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Howard Sinclair |
 | director (staging) | Howard Sinclair |
 
 ## Design
@@ -219,6 +240,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | American Classic Players |
 | producer | American Classic Players |
 
 ## Stage Crew
@@ -233,6 +255,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bertha Wiernik |
 | playwright | Bertha Wiernik |
 
 ## Box Office

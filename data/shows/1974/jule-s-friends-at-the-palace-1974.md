@@ -14,12 +14,12 @@ dates:
   closing: "1974-05-19"
 counts:
   previews: null
-  performances: 0
+  performances: 1
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1974-05-19"
       end: "1974-05-19"
@@ -110,6 +110,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -130,7 +131,7 @@ sources:
 
 # Jule's Friends at the Palace
 
-*Original production · opened 19 May 1974 at the Palace Theatre (Broadway), New York*
+*Original production · opened 19 May 1974 at the Palace Theatre, New York*
 
 ## Run
 
@@ -138,11 +139,12 @@ sources:
 | --- | --- |
 | Opened | 1974-05-19 |
 | Previewed from | 1974-05-19 |
+| Previews | unknown |
 | Closed | 1974-05-19 |
-| Performances | unknown |
+| Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -164,6 +166,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -193,7 +199,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music | Jule Styne |
 
 ## Box Office
 
@@ -213,6 +221,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-11-13"
   opening: "1978-11-16"
   closing: "1978-12-10"
 counts:
-  previews: null
+  previews: 3
   performances: 29
   intermissions: 0
 runtime_minutes: null
@@ -45,16 +45,33 @@ people:
       role: "director"
       name: "Peter Woodthorpe"
       person_id: "89486"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Woodthorpe"
+      person_id: "89486"
     - department: "design"
       role: "lighting designer"
+      name: "Leo B Meyer"
+      person_id: "66033"
+    - department: "design"
+      role: "Lighting Design"
       name: "Leo B Meyer"
       person_id: "66033"
   producers:
     - role: "producer"
       name: "Greer Garson"
       person_id: "41871"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
+      name: "Greer Garson"
+      person_id: "41871"
   crew:
     - role: "house manager"
+      name: "Daniel Melnick"
+      person_id: "21007"
+    - role: "House Manager"
       name: "Daniel Melnick"
       person_id: "21007"
   orchestra: []
@@ -92,7 +109,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -119,7 +135,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1978-11-16 |
-| Previewed from | — |
+| Previewed from | 1978-11-13 |
+| Previews | 3 |
 | Closed | 1978-12-10 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -143,6 +160,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -151,18 +172,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Woodthorpe |
 | director | Peter Woodthorpe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Leo B Meyer |
 | lighting designer | Leo B Meyer |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Company Manager | Arthur Cantor |
+| Press Representative | C George Willard |
+| Producer | Arthur Cantor, Greer Garson |
 | advertising | Jon Wilner |
 | press representative | C George Willard |
 | producer | Greer Garson |
@@ -171,6 +198,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| House Manager | Daniel Melnick |
 | house manager | Daniel Melnick |
 
 ## Orchestra
@@ -181,6 +209,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Devised by | Emlyn Williams |
+| From the stories of | Saki |
 | playwright | Emlyn Williams |
 
 ## Box Office
@@ -201,7 +231,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

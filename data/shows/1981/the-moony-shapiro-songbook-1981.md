@@ -10,11 +10,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-04-21"
   opening: "1981-05-03"
   closing: "1981-05-03"
 counts:
-  previews: null
+  previews: 15
   performances: 1
   intermissions: 1
 runtime_minutes: null
@@ -108,7 +108,79 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "1st Newsboy; 2nd Newsboy; Academy Awards Singer; Alvin Burns; Benedict Rickenbacker; Bob Dylan; Bob Dylan's Spokesman; Bonny's Singing Partner; British Trades Union Leader; Bum; Busby Berkley Tenor; Chuck; Dancer; Dead End Kid; Fat German; Flower Seller; Gary; Gestapo Officer; Israeli Dancer; Johnny Bakuba; Leader of Liverpool Pop Group; Member of Big Band Vocal Group; Press Photographer; Prisoner-of-War Guard; Rabbi Kotchinsky; Rudy Vallee; Russian Singer; Sailor; Schmuel; Talking Picture Star; U.S. Immigration Officer; U.S.O. Entertainer; Waiter"
+      performer: "Gary Beach"
+      person_id: "37674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fat German; French Crooner; Israeli Dancer; Jeff; Lee Pyong-Do; Liverpool Pop Group Drummer; Louis Da Rosa; Marvin; Member of Big Band Vocal Group; Mr. Shapiro; Rocco the Shoeshine Boy; Russian Singer; Street Trumpeter; Talking Picture Star; U.S.O. Entertainer"
+      performer: "Jeff Goldblum"
+      person_id: "54177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cop; Fat German; Moony Shapiro; Mr. Woo; Senator \"Beanpole\" Pickles; Timothy; U.S.O. Entertainer"
+      performer: "Tim Jerome"
+      person_id: "pbp-timjerome"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Torch Singer; Bella; Busby Berkley Girl; Fat German; Israeli Dancer; Judy; Kim-Sung; Liverpool Pop Group Singer; Marlene; Member of Big Band Vocal Group; Mrs. Kleinberg; Mrs. Shapiro; Reverend Mother; Rusty; Salvation Army Girl; Sheila O'Toole; Talking Picture Star; Torch Singer; U.S.O. Entertainer"
+      performer: "Judy Kaye"
+      person_id: "60795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie; Astrid Kalmar; Bonny Van Heysen; British Comedienne; Busby Berkley Girl; Debbie Stellman; Dolly Ralston; Fat German; French Music Hall Singer; Israeli Dancer; Jude; KGB Officer; Lin-Chi; Liverpool Pop Group Singer; Mae Feldman; Magda Gyor; Mary Cassidy; Member of Big Band Vocal Group; Russian Singer; Talking Picture Star; Tilly; U.S.O. Entertainer"
+      performer: "Annie McGreevey"
+      person_id: "6063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Back-up Singer; March of Time Announcer"
+      performer: "Philip Hoffman"
+      person_id: "89746"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "For Mr. Goldblum"
+      performer: "Christopher Chadman"
+      person_id: "18039"
+      covers: null
+      start: null
+      end: null
+    - character: "For Ms. Kaye and Ms. McGreevey"
+      performer: "Maureen Moore"
+      person_id: "77080"
+      covers: null
+      start: null
+      end: null
+    - character: "For Mr. Jerome and Mr. Beach"
+      performer: "Philip Hoffman"
+      person_id: "89746"
+      covers: null
+      start: null
+      end: null
+    - character: "For Ms. Kaye"
+      performer: "Audrey Lavine"
+      person_id: "7627"
+      covers: null
+      start: null
+      end: null
+    - character: "For Ms. McGreevey"
+      performer: "Brenda Pressley"
+      person_id: "12725"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -140,6 +212,50 @@ people:
       role: "dance music arranger"
       name: "Timothy Graphenreed"
       person_id: "105058"
+    - department: "music"
+      role: "Musical Director"
+      name: "Elman Anderson"
+      person_id: "30138"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Irving Joseph"
+      person_id: "48764"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Dave Lindup"
+      person_id: "pbp-davelindup"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Roy Moore"
+      person_id: "96589"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ray Cook"
+      person_id: "91491"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Ray Cook"
+      person_id: "91491"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Alec Gould"
+      person_id: "pbp-alecgould"
+    - department: "music"
+      role: "Orchestrator"
+      name: "John Owen Edwards"
+      person_id: "pbp-johnowenedwards"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Grant Hossack"
+      person_id: "41812"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Arthur Harris"
+      person_id: "7053"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "George Faison"
@@ -148,6 +264,14 @@ people:
       role: "director"
       name: "Jonathan Lynn"
       person_id: "59163"
+    - department: "direction"
+      role: "Director"
+      name: "Jonathan Lynn"
+      person_id: "59163"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "George Faison"
+      person_id: "38704"
     - department: "design"
       role: "costume designer"
       name: "Franne Lee"
@@ -176,6 +300,34 @@ people:
       role: "projection designer"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Saul Radomsky"
+      person_id: "98873"
+    - department: "design"
+      role: "Costume Design"
+      name: "Franne Lee"
+      person_id: "36234"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair Design"
+      name: "Lyn Quiyou"
+      person_id: "70367"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "John Kasarda"
+      person_id: "57861"
   producers:
     - role: "producer"
       name: "Stuart Ostrow"
@@ -183,6 +335,9 @@ people:
     - role: "producer (in association with)"
       name: "TAT Communications Company"
       person_id: "102864"
+    - role: "Producer"
+      name: "Stuart Ostrow"
+      person_id: "101861"
   crew:
     - role: "stage manager"
       name: "Perry Cline"
@@ -191,6 +346,15 @@ people:
       name: "Phil Friedman"
       person_id: "89573"
     - role: "assistant stage manager"
+      name: "Philip Hoffman"
+      person_id: "89746"
+    - role: "Production Stage Manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "Stage Manager"
+      name: "Perry Cline"
+      person_id: "88933"
+    - role: "Assistant Stage Manager"
       name: "Philip Hoffman"
       person_id: "89746"
   orchestra: []
@@ -239,12 +403,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -272,7 +433,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1981-05-03 |
-| Previewed from | — |
+| Previewed from | 1981-04-21 |
+| Previews | 15 |
 | Closed | 1981-05-03 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -288,10 +450,16 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Newsboy; 2nd Newsboy; Academy Awards Singer; Alvin Burns; Benedict Rickenbacker; Bob Dylan; Bob Dylan's Spokesman; Bonny's Singing Partner; British Trades Union Leader; Bum; Busby Berkley Tenor; Chuck; Dancer; Dead End Kid; Fat German; Flower Seller; Gary; Gestapo Officer; Israeli Dancer; Johnny Bakuba; Leader of Liverpool Pop Group; Member of Big Band Vocal Group; Press Photographer; Prisoner-of-War Guard; Rabbi Kotchinsky; Rudy Vallee; Russian Singer; Sailor; Schmuel; Talking Picture Star; U.S. Immigration Officer; U.S.O. Entertainer; Waiter | Gary Beach |
+| Annie; Astrid Kalmar; Bonny Van Heysen; British Comedienne; Busby Berkley Girl; Debbie Stellman; Dolly Ralston; Fat German; French Music Hall Singer; Israeli Dancer; Jude; KGB Officer; Lin-Chi; Liverpool Pop Group Singer; Mae Feldman; Magda Gyor; Mary Cassidy; Member of Big Band Vocal Group; Russian Singer; Talking Picture Star; Tilly; U.S.O. Entertainer | Annie McGreevey |
+| Another Torch Singer; Bella; Busby Berkley Girl; Fat German; Israeli Dancer; Judy; Kim-Sung; Liverpool Pop Group Singer; Marlene; Member of Big Band Vocal Group; Mrs. Kleinberg; Mrs. Shapiro; Reverend Mother; Rusty; Salvation Army Girl; Sheila O'Toole; Talking Picture Star; Torch Singer; U.S.O. Entertainer | Judy Kaye |
 | Astrid Kalmar | Annie McGreevey |
 | Back-up Singer | Brenda Pressley |
 | Back-up Singer | Audrey Lavine |
 | Back-Up Singer | "ii" Philip Hoffman |
+| Back-up Singer; March of Time Announcer | Philip Hoffman |
+| Cop; Fat German; Moony Shapiro; Mr. Woo; Senator "Beanpole" Pickles; Timothy; U.S.O. Entertainer | Tim Jerome |
+| Fat German; French Crooner; Israeli Dancer; Jeff; Lee Pyong-Do; Liverpool Pop Group Drummer; Louis Da Rosa; Marvin; Member of Big Band Vocal Group; Mr. Shapiro; Rocco the Shoeshine Boy; Russian Singer; Street Trumpeter; Talking Picture Star; U.S.O. Entertainer | Jeff Goldblum |
 | Israeli Dancer | Gary Beach |
 | Judy | Judy Kaye |
 | March of Time Announcer | Philip Hoffman |
@@ -304,12 +472,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| For Mr. Goldblum | Christopher Chadman | Understudy/Swing |
+| For Mr. Jerome and Mr. Beach | Philip Hoffman | Understudy/Swing |
+| For Ms. Kaye | Audrey Lavine | Understudy/Swing |
+| For Ms. Kaye and Ms. McGreevey | Maureen Moore | Understudy/Swing |
+| For Ms. McGreevey | Brenda Pressley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Arthur Harris |
+| Associate Conductor | Irving Joseph |
+| Musical Director | Elman Anderson |
+| Musical Supervisor | Stanley Lebowsky |
+| Orchestrator | Alec Gould, Dave Lindup, Grant Hossack, John Owen Edwards, Ray Cook, Roy Moore |
+| Vocal Arrangements | Ray Cook |
 | associate conductor | Irving Joseph |
 | dance music arranger | Timothy Graphenreed |
 | musical director | Elman Anderson |
@@ -322,6 +506,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jonathan Lynn |
+| Musical Staging | George Faison |
 | choreographer (musical staging) | George Faison |
 | director | Jonathan Lynn |
 
@@ -329,6 +515,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Scenic Design | John Kasarda |
+| Costume Design | Franne Lee |
+| Hair Design | Lyn Quiyou |
+| Lighting Design | Tharon Musser |
+| Projection Design | Wendall K Harrington |
+| Scenic Design | Saul Radomsky |
+| Sound Design | Otts Munderloh |
 | associate scenic designer | John Kasarda |
 | costume designer | Franne Lee |
 | hair designer | Lyn Quiyou |
@@ -341,6 +534,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate General Manager | Peter T Kulok |
+| Casting | Johnson Liff Associates |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | John Springer |
+| Producer | Stuart Ostrow |
 | advertising | Ash  LeDonne |
 | associate general manager | Peter T Kulok |
 | casting | Johnson Liff Associates |
@@ -353,6 +552,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Philip Hoffman |
+| Production Stage Manager | Phil Friedman |
+| Stage Manager | Perry Cline |
 | assistant stage manager | Philip Hoffman |
 | production stage manager | Phil Friedman |
 | stage manager | Perry Cline |
@@ -365,6 +567,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Julian More, Monty Norman |
+| By arrangement with | The Cambridge Theatre Company, Ltd. |
+| Dance Arrangements | Timothy Graphenreed |
+| Dance Captain | Maureen Moore |
+| Lyrics | Julian More |
+| Music | Monty Norman |
+| Orchestra Consultant | Mel Rodnon |
+| Originally produced in London for Stoll Productions, Ltd. | Jack Gill |
+| Photographer | Martha Swope |
+| Produced in association with | TAT Communications Company |
+| Technical Supervisor | Jeremiah J Harris |
 | associate to messrs. harris / bernstein | Nancy Simmons |
 | bookwriter | Monty Norman |
 | dance captain | Maureen Moore |
@@ -395,15 +608,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

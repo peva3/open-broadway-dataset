@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1934-11-08"
       end: "1935-01-12"
@@ -387,19 +387,91 @@ people:
       start: null
       end: null
       note: null
+    - character: "Deck Steward; Gentleman of the Ensemble"
+      performer: "John Albert"
+      person_id: "56752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bank Guard; Gentleman of the Ensemble"
+      performer: "Joe Carroll"
+      person_id: "56268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop"
+      performer: "Frederick Lyon"
+      person_id: "36979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bank Guard; Gentleman of the Ensemble"
+      performer: "Jack Richards"
+      person_id: "50601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Inspector; Gentleman of the Ensemble"
+      performer: "Martin Sheppard"
+      person_id: "75361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Michael"
+      performer: "Clyde Veaux"
+      person_id: "19228"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Conrad Salinger"
+      person_id: "19510"
     - department: "direction"
       role: "choreographer"
+      name: "Russell Markert"
+      person_id: "96977"
+    - department: "direction"
+      role: "Director"
+      name: "Bertram Harrison"
+      person_id: "10083"
+    - department: "direction"
+      role: "Staging of Musical Numbers"
       name: "Russell Markert"
       person_id: "96977"
     - department: "design"
       role: "costume designer"
       name: "Charles Le Maire"
       person_id: "16630"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+  producers:
+    - role: "Producer"
+      name: "John McGowan"
+      person_id: "pbp-johnmcgowan"
+    - role: "Producer"
+      name: "Ray Henderson"
+      person_id: "91535"
   crew: []
   orchestra: []
   replacements: []
@@ -461,7 +533,7 @@ sources:
 
 # Say When
 
-*Original musical · opened 08 November 1934 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 08 November 1934 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -473,11 +545,12 @@ Say When is an American musical with music by Ray Henderson, lyrics by Ted Koehl
 | --- | --- |
 | Opened | 1934-11-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1935-01-12 |
 | Performances | 76 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -490,12 +563,17 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Aimee Bates | Dennie Moore |
 | Alice | Helen Buck |
+| An Inspector; Gentleman of the Ensemble | Martin Sheppard |
 | Bank Guard | Jack Richards |
+| Bank Guard; Gentleman of the Ensemble | Jack Richards |
+| Bank Guard; Gentleman of the Ensemble | Joe Carroll |
 | Betty | Betty Dell |
 | Bishop | Fred Lyon |
+| Bishop | Frederick Lyon |
 | Bob Breese | Harry Richman |
 | Carter Holmes | Charles Collins |
 | Charles Palmer | Taylor Holmes |
+| Deck Steward; Gentleman of the Ensemble | John Albert |
 | Ellen | Lillian Emerson |
 | Freddie | J Elliott Leonard |
 | Gentleman of the Ensemble | Dick Langdon |
@@ -536,6 +614,7 @@ No pre-Broadway engagement recorded.
 | Murphy | Frederick Manatt |
 | Myra Palmer | Cora Witherspoon |
 | Pete, the Punk | Clyde Veaux |
+| Prince Michael | Clyde Veaux |
 | Prince Michael | Michael Romanoff |
 | Reginald Pratt | Nick Long Jr. |
 | Tompkins | J P Wilson |
@@ -546,25 +625,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Max Meth |
+| Orchestrator | Conrad Salinger |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Bertram Harrison |
+| Staging of Musical Numbers | Russell Markert |
 | choreographer | Russell Markert |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire |
+| Scenic Design | Clark Robinson |
 | costume designer | Charles Le Maire |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | John McGowan, Ray Henderson |
 
 ## Stage Crew
 
@@ -576,7 +668,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | John McGowan |
+| Lyrics | Ted Koehler |
+| Music | Ray Henderson |
 
 ## Box Office
 

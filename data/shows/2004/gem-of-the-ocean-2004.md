@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-11-23"
   opening: "2004-12-06"
   closing: "2005-02-06"
 counts:
-  previews: null
+  previews: 15
   performances: 72
   intermissions: 1
 runtime_minutes: null
@@ -114,10 +114,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Eli"
+      performer: "Eugene Lee"
+      person_id: "32381"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Aunt Ester"
+      performer: "Ebony Jo Ann"
+      person_id: "26511"
+      covers: null
+      start: null
+      end: null
+    - character: "Caesar; Citizen Barlow"
+      performer: "Billy Eugene Jones"
+      person_id: "11507"
+      covers: null
+      start: null
+      end: null
+    - character: "Eli; Solly Two Kings"
+      performer: "Ron Cephas Jones"
+      person_id: "95605"
+      covers: null
+      start: null
+      end: null
+    - character: "Rutherford Selig"
+      performer: "Tuck Milligan"
+      person_id: "106291"
+      covers: null
+      start: null
+      end: null
+    - character: "Black Mary"
+      performer: "Heather Alicia Simms"
+      person_id: "44844"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Kathryn Bostic"
+      person_id: "62585"
     - department: "direction"
       role: "assistant director"
       name: "Derrick Sanders"
@@ -130,6 +171,18 @@ people:
       role: "director"
       name: "Kenny Leon"
       person_id: "63500"
+    - department: "direction"
+      role: "Director"
+      name: "Kenny Leon"
+      person_id: "63500"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Derrick Sanders"
+      person_id: "23159"
+    - department: "direction"
+      role: "Fight Director"
+      name: "J Allen Suddeth"
+      person_id: "49245"
     - department: "design"
       role: "assistant scenic designer"
       name: "Asaki Oda"
@@ -166,6 +219,70 @@ people:
       role: "associate lighting designer"
       name: "Vivien Leone"
       person_id: "108228"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Design"
+      name: "Constanza Romero"
+      person_id: "19637"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Charlie Smith"
+      person_id: "17240"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Robert John Andrusko"
+      person_id: "94313"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Emily Beck"
+      person_id: "30667"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Asaki Oda"
+      person_id: "7452"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Blair Mielnick"
+      person_id: "pbp-blairmielnick"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Michelle Habeck"
+      person_id: "79423"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Carolyn Wong"
+      person_id: "15072"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
   producers:
     - role: "producer"
       name: "Carole Shorenstein Hays"
@@ -173,11 +290,29 @@ people:
     - role: "associate producer"
       name: "Robert G Bartner"
       person_id: "94129"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Associate Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
   crew:
     - role: "production stage manager"
       name: "Narda Alcorn"
       person_id: "83699"
     - role: "stage manager"
+      name: "Neveen Mahmoud"
+      person_id: "84467"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Narda Alcorn"
+      person_id: "83699"
+    - role: "Stage Manager"
       name: "Neveen Mahmoud"
       person_id: "84467"
   orchestra: []
@@ -340,11 +475,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -382,7 +514,8 @@ Gem of the Ocean (2003) is a play by American playwright August Wilson. Although
 | Field | Value |
 | --- | --- |
 | Opened | 2004-12-06 |
-| Previewed from | — |
+| Previewed from | 2004-11-23 |
+| Previews | 15 |
 | Closed | 2005-02-06 |
 | Performances | 72 |
 | Intermissions | 1 |
@@ -405,6 +538,7 @@ No pre-Broadway engagement recorded.
 | Caesar | Ruben Santiago Hudson |
 | Citizen Barlow | Billy Eugene Jones |
 | Citizen Barlow | John Earl Jelks |
+| Eli | Eugene Lee |
 | Eli | "iv" Eugene Lee |
 | Rutherford Selig | Tuck Mulligan |
 | Rutherford Selig | Raynor Scheine |
@@ -415,16 +549,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aunt Ester | Ebony Jo Ann | Understudy/Swing |
+| Black Mary | Heather Alicia Simms | Understudy/Swing |
+| Caesar; Citizen Barlow | Billy Eugene Jones | Understudy/Swing |
+| Eli; Solly Two Kings | Ron Cephas Jones | Understudy/Swing |
+| Rutherford Selig | Tuck Milligan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Kathryn Bostic |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Derrick Sanders |
+| Director | Kenny Leon |
+| Fight Director | J Allen Suddeth |
 | assistant director | Derrick Sanders |
 | director | Kenny Leon |
 | fight director | J Allen Suddeth |
@@ -433,6 +582,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | MaryAnn D Smith |
+| Assistant Lighting Designer | Carolyn Wong, Hilary Manners, Michelle Habeck |
+| Assistant Scenic Designer | Asaki Oda, Blair Mielnick, Emily Beck |
+| Assistant Sound Designer | Tony Smolenski IV |
+| Associate Lighting Designer | Vivien Leone |
+| Associate Scenic Designer | Charlie Smith, Robert John Andrusko |
+| Associate Sound Designer | David Bullard |
+| Costume Design | Constanza Romero |
+| Lighting Design | Donald Holder |
+| Scenic Design | David Gallo |
+| Sound Design | Dan Moses Schreier |
 | assistant costume designer | MaryAnn D Smith |
 | assistant lighting designer | Carolyn Wong |
 | assistant scenic designer | Asaki Oda |
@@ -447,6 +607,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Robert G Bartner |
+| Casting | Harriet Bass |
+| Company Manager | Chris Morey |
+| General Manager | James Triner, Stuart Thompson Productions |
+| General Press Representative | Barlow Hartman |
+| Press Representative | Carol R Fineman, John Barlow, Leslie Papa, Michael Hartman |
+| Producer | Carole Shorenstein Hays, Jujamcyn Theaters |
 | advertising | Inc. Spotco |
 | assistant general manager | Ryan Smith |
 | associate general manager | Caroline Prugh |
@@ -461,6 +629,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Narda Alcorn |
+| Stage Manager | Neveen Mahmoud |
 | production stage manager | Narda Alcorn |
 | stage manager | Neveen Mahmoud |
 
@@ -472,6 +643,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dramaturg | Todd Kreidler |
+| Music Arrangements | Kathryn Bostic |
+| Photographer | T Charles Erickson |
+| Playwright | August Wilson |
+| Presented at | Huntington Theatre Company |
+| Production Staff | Actors' Equity Association |
+| Technical Supervisor | Aurora Productions, Gene O'Donovan, Neil A Mazzella |
+| World Premiere | Mark Taper Forum, The Goodman Theatre |
 | assistant to mr. wilson | Dana Levitin |
 | dramaturg | Todd Kreidler |
 | playwright | August Wilson |
@@ -519,13 +698,9 @@ The play is set in 1904 at 1839 Wylie Avenue in Pittsburgh's Hill District. Aunt
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

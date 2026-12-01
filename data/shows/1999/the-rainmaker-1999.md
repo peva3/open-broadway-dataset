@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-10-21"
   opening: "1999-11-11"
   closing: "2000-01-23"
 counts:
-  previews: null
+  previews: 25
   performances: 74
   intermissions: 0
 runtime_minutes: null
@@ -156,7 +156,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Bill Starbuck"
+      performer: "Stevie Ray Dallimore"
+      person_id: "101739"
+      covers: null
+      start: null
+      end: null
+    - character: "Lizzie Curry"
+      performer: "Angela Reed"
+      person_id: "4985"
+      covers: null
+      start: null
+      end: null
+    - character: "H.C. Curry"
+      performer: "Bernie McInerney"
+      person_id: "9789"
+      covers: null
+      start: null
+      end: null
+    - character: "Noah Curry; File; Sheriff Thomas"
+      performer: "Mark Zimmerman"
+      person_id: "74853"
+      covers: null
+      start: null
+      end: null
+    - character: "Noah Curry"
+      performer: "David Harbour"
+      person_id: "21816"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim Curry"
+      performer: "Scott McTyer Cowart"
+      person_id: "99024"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -180,6 +216,58 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Robert Cary"
+      person_id: "93860"
+    - department: "direction"
+      role: "Director of Production"
+      name: "Nancy Harrington"
+      person_id: "83494"
+    - department: "direction"
+      role: "Fight Director"
+      name: "David S Leong"
+      person_id: "22237"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Glenn Merwede"
+      person_id: "40983"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -204,15 +292,66 @@ people:
       role: "lighting designer"
       name: "Peter Kaczorowski"
       person_id: "89260"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Vicki Davis"
+      person_id: "107096"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jane Eppersson"
+      person_id: "pbp-janeeppersson"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "William Moser"
+      person_id: "111210"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Steve Brady"
+      person_id: "101488"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Williamstown Theatre Festival Producer"
+      name: "Michael Ritchie"
+      person_id: "79112"
   crew:
     - role: "production stage manager"
       name: "Lori M Doyle"
       person_id: "68648"
     - role: "stage manager"
+      name: "Michael Sisolak"
+      person_id: "79184"
+    - role: "Associate Production Manager"
+      name: "Christine Dotterweich Bial"
+      person_id: "pbp-christinedotterweichbial"
+    - role: "Production Stage Manager"
+      name: "Lori M Doyle"
+      person_id: "68648"
+    - role: "Stage Manager"
       name: "Michael Sisolak"
       person_id: "79184"
   orchestra: []
@@ -331,11 +470,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -365,7 +501,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1999-11-11 |
-| Previewed from | — |
+| Previewed from | 1999-10-21 |
+| Previews | 25 |
 | Closed | 2000-01-23 |
 | Performances | 74 |
 | Intermissions | 0 |
@@ -404,7 +541,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bill Starbuck | Stevie Ray Dallimore | Understudy/Swing |
+| H.C. Curry | Bernie McInerney | Understudy/Swing |
+| Jim Curry | Scott McTyer Cowart | Understudy/Swing |
+| Lizzie Curry | Angela Reed | Understudy/Swing |
+| Noah Curry | David Harbour | Understudy/Swing |
+| Noah Curry; File; Sheriff Thomas | Mark Zimmerman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -416,6 +564,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Robert Cary |
+| Director | Scott Ellis |
+| Director of Production | Nancy Harrington |
+| Fight Director | David S Leong |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
+| Technical Director | Glenn Merwede |
 | fight director | David Leong |
 | roundabout associate artistic director | Scott Ellis |
 | roundabout director of casting and artistic development | Jim Carnahan |
@@ -425,6 +586,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Jane Eppersson, Vicki Davis, William Moser |
+| Assistant to the Lighting Designer | Steve Brady |
+| Associate Lighting Design | David Weiner |
+| Costume Design | Jess Goldstein |
+| Hair and Wig Design | David Brian Brown |
+| Lighting Design | Peter Kaczorowski |
+| Sound Design | Brian Ronan |
 | costume designer | Jess Goldstein |
 | hair and wig designer | David Brian Brown |
 | lighting designer | Peter Kaczorowski |
@@ -436,6 +604,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Business Manager | Laurie F Stone |
+| Casting | Amy Christopher |
+| Company Manager | Denys Baker |
+| General Manager | Ellen Richard |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Erin Dunn, Johnny Woodnal |
+| Producer | Roundabout Theatre Company |
+| Williamstown Theatre Festival Producer | Michael Ritchie |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Amy Christopher |
 | company manager | Denys Baker |
@@ -447,6 +624,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Production Manager | Christine Dotterweich Bial |
+| Production Stage Manager | Lori M Doyle |
+| Stage Manager | Michael Sisolak |
 | production stage manager | Lori M Doyle |
 | stage manager | Michael Sisolak |
 
@@ -458,6 +638,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Music | Louis Rosen |
+| Photographer | Joan Marcus |
+| Playwright | N Richard Nash |
+| Presented a production in July 1998 under the direction of Scott Ellis | The Williamstown Theatre Festival |
+| Set Design | James Noone |
+| Special Effects | Gregory Meeh |
+| Technical Supervision | Unitech II, Corp |
+| Vocal Coach | Kate Wilson |
 | playwright | N Richard Nash |
 | technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -500,14 +688,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

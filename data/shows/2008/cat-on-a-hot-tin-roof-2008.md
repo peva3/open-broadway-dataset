@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-02-12"
   opening: "2008-03-06"
   closing: "2008-06-22"
 counts:
-  previews: null
+  previews: 27
   performances: 125
   intermissions: 2
 runtime_minutes: null
@@ -142,7 +142,64 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Boris Kodjoe"
+      person_id: "pbp-boriskodjoe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverand Tooker"
+      performer: "Lou Myers"
+      person_id: "68917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Baugh"
+      performer: "Count Stovall"
+      person_id: "pbp-countstovall"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Big Daddy"
+      performer: "Count Stovall"
+      person_id: "pbp-countstovall"
+      covers: null
+      start: null
+      end: null
+    - character: "Brick; Lacey; Reverand Tooker"
+      performer: "Robert Christopher Riley"
+      person_id: "93881"
+      covers: null
+      start: null
+      end: null
+    - character: "Mae; Maggie"
+      performer: "Marja Harmon"
+      person_id: "74298"
+      covers: null
+      start: null
+      end: null
+    - character: "Mae; Maggie; Sookey"
+      performer: "Bethany Butler"
+      person_id: "10357"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Baugh; Gooper; Reverand Tooker"
+      performer: "Clark Jackson"
+      person_id: "18715"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Mama"
+      performer: "Lynda Gravátt"
+      person_id: "70373"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -154,6 +211,14 @@ people:
       role: "director"
       name: "Debbie Allen"
       person_id: "22625"
+    - department: "direction"
+      role: "Director"
+      name: "Debbie Allen"
+      person_id: "22625"
+    - department: "direction"
+      role: "Assistant to Director"
+      name: "Eartha Robinson"
+      person_id: "pbp-eartharobinson"
     - department: "design"
       role: "web designer"
       name: "Art Meets Commerce"
@@ -194,11 +259,62 @@ people:
       role: "lighting designer"
       name: "William H. Grant III"
       person_id: "110747"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ray Klausen"
+      person_id: "91556"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William H. Grant III"
+      person_id: "110747"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Hair Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Randall Parsons"
+      person_id: "91301"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Temishia Johnson"
+      person_id: "103385"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Patridge"
+      person_id: "22123"
   producers:
     - role: "producer"
       name: "Alia M Jones"
       person_id: "3114"
     - role: "associate producer"
+      name: "Terrie Williams"
+      person_id: "103510"
+    - role: "Producer"
+      name: "Front Row Productions"
+      person_id: "pbp-frontrowproductions"
+    - role: "Producer"
+      name: "Stephen C. Byrd"
+      person_id: "pbp-stephencbyrd"
+    - role: "Co-Producer"
+      name: "Alia Jones-Harvey"
+      person_id: "pbp-aliajonesharvey"
+    - role: "Associate Producer"
+      name: "Beatrice L. Rangel"
+      person_id: "pbp-beatricelrangel"
+    - role: "Associate Producer"
       name: "Terrie Williams"
       person_id: "103510"
   crew:
@@ -208,12 +324,30 @@ people:
     - role: "production stage manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
+    - role: "Production Stage Manager"
+      name: "Gwendolyn M Gilliam"
+      person_id: "42443"
+    - role: "Stage Manager"
+      name: "Charles Underhill"
+      person_id: "17069"
   orchestra:
     - instrument: "saxophone"
       performer: "Gerald Hayes"
       person_id: "39892"
       chair: null
-  replacements: []
+    - instrument: "Saxophone"
+      performer: "Gerald Hayes"
+      person_id: "39892"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jane White"
+      person_id: "52803"
+      character: "Big Mama"
+    - role: "Replacement Performer"
+      name: "Alessandra Chisolm"
+      person_id: "pbp-alessandrachisolm"
+      character: "Dixie"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2008-02-17"
@@ -332,11 +466,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -373,7 +504,8 @@ Williams made substantial excisions and alterations to the play for a revival in
 | Field | Value |
 | --- | --- |
 | Opened | 2008-03-06 |
-| Previewed from | — |
+| Previewed from | 2008-02-12 |
+| Previews | 27 |
 | Closed | 2008-06-22 |
 | Performances | 125 |
 | Intermissions | 2 |
@@ -395,6 +527,7 @@ No pre-Broadway engagement recorded.
 | Brick | Terrence Howard |
 | Dixie | Heaven Howard |
 | Dr. Baugh | Stovall |
+| Dr. Baugh | Count Stovall |
 | Gooper | Giancarlo Esposito |
 | Household Staff | Bethany Butler |
 | Household Staff | Robert Christopher Riley |
@@ -402,15 +535,31 @@ No pre-Broadway engagement recorded.
 | Mae | Lisa Arrindell Anderson |
 | Maggie | Anika Noni Rose |
 | Rev. Tooker | Lou Myers |
+| Reverand Tooker | Lou Myers |
 | Sonny | Skye Jasmine Allen Mcbean |
 | Sookey | Marja Harmon |
 | Trixie | Marissa Chisolm |
+| Unnamed role | Boris Kodjoe |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Big Daddy | Count Stovall | Understudy/Swing |
+| Big Mama | Lynda Gravátt | Understudy/Swing |
+| Brick; Lacey; Reverand Tooker | Robert Christopher Riley | Understudy/Swing |
+| Dr. Baugh; Gooper; Reverand Tooker | Clark Jackson | Understudy/Swing |
+| Mae; Maggie | Marja Harmon | Understudy/Swing |
+| Mae; Maggie; Sookey | Bethany Butler | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Big Mama | Jane White | Replacement Performer |
+| Dixie | Alessandra Chisolm | Replacement Performer |
 
 ## Music
 
@@ -422,12 +571,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Director | Eartha Robinson |
+| Director | Debbie Allen |
 | director | Debbie Allen |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | MaryAnn D Smith |
+| Associate Lighting Designer | Temishia Johnson |
+| Associate Scenic Designer | Randall Parsons |
+| Associate Sound Designer | David Patridge |
+| Costume Design | Jane Greenwood |
+| Hair Design | Charles G LaPointe |
+| Lighting Design | William H. Grant III |
+| Scenic Design | Ray Klausen |
+| Sound Design | John Shivers |
 | associate costume designer | MaryAnn D Smith |
 | associate lighting designer | Temishia Johnson |
 | associate scenic designer | Randall Parsons |
@@ -443,6 +603,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Elizabeth M Talmadge |
+| Associate Producer | Beatrice L. Rangel, Terrie Williams |
+| Casting | Peter Wise |
+| Co-Producer | Alia Jones-Harvey |
+| Company Manager | Paul Morer |
+| General Manager | Devin Keudell, Nina Lannan Associates |
+| General Press Representative | Springer Associates PR |
+| Group Sales/Marketing | Marcia Pendelton, Walk Tall Girl Productions |
+| Press Representative | D'Arcy Drollinger, Ethnee Lea, Gary Springer, Jennifer Blum, Joe Trentacosta, Shane Marshall Brown |
+| Producer | Front Row Productions, Stephen C. Byrd |
 | advertising | Inc. Spotco |
 | assistant company manager | Elizabeth M Talmadge |
 | associate producer | Terrie Williams |
@@ -459,6 +630,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Gwendolyn M Gilliam |
+| Stage Manager | Charles Underhill |
 | production stage manager | Gwendolyn M Gilliam |
 | stage manager | Charles Underhill |
 
@@ -466,12 +639,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Saxophone | Gerald Hayes |
 | saxophone | Gerald Hayes |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Barbara Montgomery |
+| Dramaturg | Shauneille Perry |
+| In Association with | Al Wilson, Anthony Lacavera, Clarence J. Chandran, Edward J. Jones, Jovan Vitagliano, Michael Fuchs, Norm Nixon, Sheanna Pang |
+| Original Music | Andrew "Tex" Allen |
+| Photographer | Joan Marcus |
+| Playwright | Tennessee Williams |
+| Production Supervisor | Christopher C Smith, Full Stage Productions, LLC |
 | dialect coach | Barbara Montgomery |
 | playwright | Tennessee Williams |
 | production photographer | Joan Marcus |
@@ -514,13 +695,9 @@ Big Daddy reappears and makes known his plans to die peacefully. Attempting to s
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

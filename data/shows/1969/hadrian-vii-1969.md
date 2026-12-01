@@ -13,13 +13,13 @@ dates:
   opening: "1969-01-08"
   closing: "1969-11-15"
 counts:
-  previews: null
+  previews: 10
   performances: 359
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1969-01-08"
       end: "1969-11-15"
@@ -226,12 +226,125 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Roderick Cook"
+      person_id: "95283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alec McCowen"
+      person_id: "2395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barry Morse"
+      person_id: "8576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dan Hogan"
+      person_id: "20663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Colin Hamilton"
+      person_id: "19317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff; Dr. Courtleigh"
+      performer: "Gillie Fenwick"
+      person_id: "40568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff; Dr. Talacryn"
+      performer: "William Needles"
+      person_id: "111228"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Fr. William Rolfe"
+      performer: "Roderick Cook"
+      person_id: "95283"
+      covers: null
+      start: null
+      end: null
+    - character: "Agnes; Mrs. Crowe"
+      performer: "Sylvia O'Brien"
+      person_id: "102701"
+      covers: null
+      start: null
+      end: null
+    - character: "Cardinal Berstein"
+      performer: "Willam A Bush"
+      person_id: "110075"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Courtleigh"
+      performer: "Tom Gorman"
+      person_id: "105410"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Talacryn; Father St. Albans"
+      performer: "John Hallow"
+      person_id: "57641"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeremiah Sant, F.R.S."
+      performer: "Robert Hewitt"
+      person_id: "94243"
+      covers: null
+      start: null
+      end: null
+    - character: "George Arthur Rose"
+      performer: "Carl Jessop"
+      person_id: "14309"
+      covers: null
+      start: null
+      end: null
+    - character: "Rector of St. Andrew's College"
+      performer: "Arthur Marlowe"
+      person_id: "7171"
+      covers: null
+      start: null
+      end: null
+    - character: "Cardinal Ragna"
+      performer: "Michael Stein"
+      person_id: "79206"
+      covers: null
+      start: null
+      end: null
+    - character: "The Cardinal-Archdeacon"
+      performer: "Theodore Tenley"
+      person_id: "104204"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Peter Dews"
+      person_id: "89109"
+    - department: "direction"
+      role: "Director"
       name: "Peter Dews"
       person_id: "89109"
     - department: "design"
@@ -242,8 +355,29 @@ people:
       role: "costume designer"
       name: "Robert Fletcher"
       person_id: "94108"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer"
+      name: "Charles Kasher"
+      person_id: "16552"
+    - role: "Producer"
+      name: "Lester Osterman Productions"
+      person_id: "66857"
+    - role: "Producer"
+      name: "Bill Freedman"
+      person_id: "pbp-billfreedman"
+    - role: "Producer"
       name: "Charles Kasher"
       person_id: "16552"
   crew:
@@ -256,8 +390,47 @@ people:
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Production Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Stage Manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+    - role: "Assistant Stage Manager"
+      name: "Joe Hanrahan"
+      person_id: "pbp-joehanrahan"
+    - role: "Stage Manager"
+      name: "Charles Gray"
+      person_id: "16370"
+    - role: "Assistant Stage Manager"
+      name: "John Holzman"
+      person_id: "57743"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Hallow"
+      person_id: "57641"
+      character: "Bailiff; Dr. Talacryn"
+    - role: "Replacement Performer"
+      name: "Dan Hogan"
+      person_id: "20663"
+      character: "Dr. Talacryn; Father St. Albans"
+    - role: "Replacement Performer"
+      name: "James McDonald"
+      person_id: "51890"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "John Holzman"
+      person_id: "57743"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Dan Drake"
+      person_id: "pbp-dandrake"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Dean Santoro"
+      person_id: "22592"
+      character: "Ensemble; George Arthur Rose"
 box_office:
   source: null
   first_week: null
@@ -362,12 +535,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -388,7 +559,7 @@ sources:
 
 # Hadrian VII
 
-*Original play · opened 08 January 1969 at the Hayes Theatre, New York*
+*Original play · opened 08 January 1969 at the Helen Hayes Theatre, New York*
 
 ## Run
 
@@ -396,11 +567,12 @@ sources:
 | --- | --- |
 | Opened | 1969-01-08 |
 | Previewed from | — |
+| Previews | 10 |
 | Closed | 1969-11-15 |
 | Performances | 359 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -413,6 +585,8 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Agnes | Sylvia O'Brien |
 | Agnes | Marie Paxton |
+| Bailiff; Dr. Courtleigh | Gillie Fenwick |
+| Bailiff; Dr. Talacryn | William Needles |
 | Cardinal | Theodore Tenley |
 | Cardinal | Tom Gorman |
 | Cardinal | Willam A Bush |
@@ -439,12 +613,39 @@ No pre-Broadway engagement recorded.
 | Papal Guard | Michael Stein |
 | Rector of St. Andrew's College | Neil Fitzgerald |
 | The Cardinal-Archdeacon | Richard Nicholls |
+| Unnamed role | Colin Hamilton |
+| Unnamed role | Dan Hogan |
+| Unnamed role | Alec McCowen |
+| Unnamed role | Barry Morse |
+| Unnamed role | Roderick Cook |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes; Mrs. Crowe | Sylvia O'Brien | Understudy/Swing |
+| Cardinal Berstein | Willam A Bush | Understudy/Swing |
+| Cardinal Ragna | Michael Stein | Understudy/Swing |
+| Dr. Courtleigh | Tom Gorman | Understudy/Swing |
+| Dr. Talacryn; Father St. Albans | John Hallow | Understudy/Swing |
+| Fr. William Rolfe | Roderick Cook | Understudy/Swing |
+| George Arthur Rose | Carl Jessop | Understudy/Swing |
+| Jeremiah Sant, F.R.S. | Robert Hewitt | Understudy/Swing |
+| Rector of St. Andrew's College | Arthur Marlowe | Understudy/Swing |
+| The Cardinal-Archdeacon | Theodore Tenley | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bailiff; Dr. Talacryn | John Hallow | Replacement Performer |
+| Dr. Talacryn; Father St. Albans | Dan Hogan | Replacement Performer |
+| Ensemble | James McDonald | Replacement Performer |
+| Ensemble | John Holzman | Replacement Performer |
+| Ensemble | Dan Drake | Replacement Performer |
+| Ensemble; George Arthur Rose | Dean Santoro | Replacement Performer |
 
 ## Music
 
@@ -454,12 +655,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Dews |
 | director | Peter Dews |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Fletcher |
+| Lighting Design | Lloyd Burlingame |
+| Scenic Design | Robert Fletcher |
 | costume designer | Robert Fletcher |
 | lighting designer | Lloyd Burlingame |
 
@@ -467,6 +672,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, The Blaine Thompson Agency |
+| Company Manager | Leonard Soloway |
+| General Manager | Richard Horner |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | David Powers |
+| Producer | Bill Freedman, Charles Kasher, Lester Osterman Productions |
 | advertising | Ingram Ash |
 | company manager | Leonard Soloway |
 | general manager | Richard Horner |
@@ -478,6 +689,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joe Hanrahan, John Holzman |
+| Production Stage Manager | Ben Janney |
+| Stage Manager | Charles Gray, Wayne Carson |
 | assistant stage manager | John Holzman |
 | production stage manager | Ben Janney |
 | stage manager | Wayne Carson |
@@ -490,6 +704,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Hadrian the Seventh" and other works by | Fr. Rolfe |
+| Vocal Coach | Robert Shattuck |
+| Writer | Peter Luke |
 | playwright | Peter Luke |
 | theatre owner / operator | Lester Osterman |
 | vocal coach | Robert Shattuck |
@@ -523,14 +740,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -9,12 +9,12 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-10-19"
   opening: "2010-11-13"
   closing: "2011-02-20"
 counts:
-  previews: null
-  performances: 0
+  previews: 26
+  performances: 73
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -247,12 +247,144 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "David Aaron Baker"
+      person_id: "21471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince of Arragon"
+      performer: "Charles Kimbrough"
+      person_id: "16566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Herb Foster"
+      person_id: "46490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Thomas Michael Hammond"
+      person_id: "104656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonio's Man; Ensemble"
+      performer: "Glenn Fleshler"
+      person_id: "40965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Balthasar; Ensemble"
+      performer: "Herb Foster"
+      person_id: "46490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Stephano"
+      performer: "Curt Hostetter"
+      person_id: "20109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Priest"
+      performer: "Baylen Thomas"
+      person_id: "8704"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jessica"
+      performer: "Liza J Bennett"
+      person_id: "68156"
+      covers: null
+      start: null
+      end: null
+    - character: "Gratiano; Launcelot Gobbo"
+      performer: "Glenn Fleshler"
+      person_id: "40965"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince of Morocco"
+      performer: "Luke Forbes"
+      person_id: "70163"
+      covers: null
+      start: null
+      end: null
+    - character: "Duke of Venice; Prince of Arragon"
+      performer: "Herb Foster"
+      person_id: "46490"
+      covers: null
+      start: null
+      end: null
+    - character: "Antonio's Man"
+      performer: "Bryce Gill"
+      person_id: "13332"
+      covers: null
+      start: null
+      end: null
+    - character: "Bassanio; Lorenzo"
+      performer: "Thomas Michael Hammond"
+      person_id: "104656"
+      covers: null
+      start: null
+      end: null
+    - character: "Antonio; Tubal"
+      performer: "Curt Hostetter"
+      person_id: "20109"
+      covers: null
+      start: null
+      end: null
+    - character: "Nerissa"
+      performer: "Tia James"
+      person_id: "104874"
+      covers: null
+      start: null
+      end: null
+    - character: "Solanio"
+      performer: "Dorien Makhloghi"
+      person_id: "24608"
+      covers: null
+      start: null
+      end: null
+    - character: "Portia"
+      performer: "Kim Martin Cotten"
+      person_id: "63805"
+      covers: null
+      start: null
+      end: null
+    - character: "Salerio"
+      performer: "Baylen Thomas"
+      person_id: "8704"
+      covers: null
+      start: null
+      end: null
+    - character: "Shylock"
+      performer: "Richard Topol"
+      person_id: "93205"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (original music)"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "music"
+      role: "Composer"
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "direction"
@@ -271,6 +403,30 @@ people:
       role: "fight director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Mimi Lieber"
+      person_id: "80181"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Laura Savia"
+      person_id: "65003"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Artistic Director, Public Theater"
+      name: "Oskar Eustis"
+      person_id: "86284"
+    - department: "direction"
+      role: "Executive Director, Public Theater"
+      name: "Andrew D Hamingson"
+      person_id: "4683"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -311,6 +467,54 @@ people:
       role: "assistant scenic designer"
       name: "Rachel Nemec"
       person_id: "90860"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mark Wendland"
+      person_id: "74837"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Nick Borisjuk"
+      person_id: "84646"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jonathan Collins"
+      person_id: "59113"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Tristan Raines"
+      person_id: "pbp-tristanraines"
+    - department: "design"
+      role: "Assistant to the Wig Designer"
+      name: "Leah J Loukas"
+      person_id: "65498"
   producers:
     - role: "producer"
       name: "Jeffrey Richards"
@@ -321,6 +525,93 @@ people:
     - role: "associate producer"
       name: "SD Wagner"
       person_id: "97695"
+    - role: "Associate Producer"
+      name: "Barry Edelstein"
+      person_id: "8527"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Associate Producer"
+      name: "John Johnson"
+      person_id: "57844"
+    - role: "Associate Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Producer"
+      name: "The Public Theater"
+      person_id: "103884"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Debbie Bisno"
+      person_id: "22628"
+    - role: "Producer"
+      name: "Eva Price"
+      person_id: "32660"
+    - role: "Producer"
+      name: "MEP"
+      person_id: "pbp-mep"
+    - role: "Producer"
+      name: "Amy Nederlander"
+      person_id: "pbp-amynederlander"
+    - role: "Producer"
+      name: "Jonathan First"
+      person_id: "pbp-jonathanfirst"
+    - role: "Producer"
+      name: "Stewart F. Lane/Bonnie Comley"
+      person_id: "pbp-stewartflanebonniecomley"
+    - role: "Producer"
+      name: "Universal Theatrical Group"
+      person_id: "pbp-universaltheatricalgroup"
+    - role: "Producer"
+      name: "Merritt Forrest Baer"
+      person_id: "pbp-merrittforrestbaer"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Matthew &amp; Joseph Deitch"
+      person_id: "pbp-matthewampjosephdeitch"
+    - role: "Producer"
+      name: "JK Productions"
+      person_id: "pbp-jkproductions"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Cathy Chernoff"
+      person_id: "pbp-cathychernoff"
+    - role: "Producer"
+      name: "Jay and Cindy Gutterman"
+      person_id: "pbp-jayandcindygutterman"
+    - role: "Producer"
+      name: "Mallory Factor"
+      person_id: "pbp-malloryfactor"
+    - role: "Producer"
+      name: "Cheryl Lachowicz"
+      person_id: "pbp-cheryllachowicz"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Associate Producer"
+      name: "Joy Newman/ David Schumeister"
+      person_id: "pbp-joynewmandavidschumeister"
+    - role: "Associate Producer"
+      name: "Jeremy Scott Blaustein"
+      person_id: "54752"
+    - role: "Associate Producer"
+      name: "Elon Rutberg"
+      person_id: "30211"
+    - role: "Assistant Producer"
+      name: "Michael Crea"
+      person_id: "78554"
   crew:
     - role: "stage manager"
       name: "David Sugarman"
@@ -328,8 +619,28 @@ people:
     - role: "production stage manager"
       name: "Stephen M Kaus"
       person_id: "101330"
+    - role: "Production Stage Manager"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - role: "Stage Manager"
+      name: "David Sugarman"
+      person_id: "22327"
+    - role: "Assistant Stage Manager"
+      name: "Vanessa M. Coakley"
+      person_id: "pbp-vanessamcoakley"
+    - role: "Second Assistant Stage Manager"
+      name: "Sean M Thorne"
+      person_id: "99146"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "George Bartenieff"
+      person_id: "38348"
+      character: "Balthasar; Ensemble; Duke of Venice; Prince of Arragon"
+    - role: "Replacement Performer"
+      name: "Brian Sgambati"
+      person_id: "12950"
+      character: "Ensemble; Bassanio; Lorenzo"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-10-24"
@@ -538,11 +849,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -582,9 +890,10 @@ The play contains two famous speeches, that of Shylock, "Hath not a Jew eyes?" o
 | Field | Value |
 | --- | --- |
 | Opened | 2010-11-13 |
-| Previewed from | — |
+| Previewed from | 2010-10-19 |
+| Previews | 26 |
 | Closed | 2011-02-20 |
-| Performances | unknown |
+| Performances | 73 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
@@ -601,7 +910,9 @@ No pre-Broadway engagement recorded.
 | Antonio | Byron Jennings |
 | Antonio's Man | Bryce Gill |
 | Antonio's Man | Glenn Fleshler |
+| Antonio's Man; Ensemble | Glenn Fleshler |
 | Balthasar | Herb Foster |
+| Balthasar; Ensemble | Herb Foster |
 | Bassanio | Thomas M Hammond |
 | Bassanio | David Harbour |
 | Duke of Venice | Gerry Bamman |
@@ -615,6 +926,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kelsey Kurz |
 | Ensemble | Liza J Bennett |
 | Ensemble | Luke Forbes |
+| Ensemble; Priest | Baylen Thomas |
+| Ensemble; Stephano | Curt Hostetter |
 | Gratiano | Jesse L Martin |
 | Jessica | Heather Lind |
 | Launcelot Gobbo | Christopher Fitzgerald |
@@ -624,28 +937,59 @@ No pre-Broadway engagement recorded.
 | Portia | Lily Rabe |
 | Priest | Baylen Thomas |
 | Prince of Aragon | Charles Kimbrough |
+| Prince of Arragon | Charles Kimbrough |
 | Prince of Morocco | Isaiah Johnson |
 | Salerio | Peter Francis James |
 | Shylock | Al Pacino |
 | Solanio | Matthew Rauch |
 | Tubal | Richard Topol |
+| Unnamed role | Thomas Michael Hammond |
+| Unnamed role | David Aaron Baker |
+| Unnamed role | Herb Foster |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Antonio's Man | Bryce Gill | Understudy/Swing |
+| Antonio; Tubal | Curt Hostetter | Understudy/Swing |
+| Bassanio; Lorenzo | Thomas Michael Hammond | Understudy/Swing |
+| Duke of Venice; Prince of Arragon | Herb Foster | Understudy/Swing |
+| Gratiano; Launcelot Gobbo | Glenn Fleshler | Understudy/Swing |
+| Jessica | Liza J Bennett | Understudy/Swing |
+| Nerissa | Tia James | Understudy/Swing |
+| Portia | Kim Martin Cotten | Understudy/Swing |
+| Prince of Morocco | Luke Forbes | Understudy/Swing |
+| Salerio | Baylen Thomas | Understudy/Swing |
+| Shylock | Richard Topol | Understudy/Swing |
+| Solanio | Dorien Makhloghi | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Balthasar; Ensemble; Duke of Venice; Prince of Arragon | George Bartenieff | Replacement Performer |
+| Ensemble; Bassanio; Lorenzo | Brian Sgambati | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Dan Moses Schreier |
 | composer (original music) | Dan Moses Schreier |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Public Theater | Oskar Eustis |
+| Assistant Director | Laura Savia |
+| Choreographer | Mimi Lieber |
+| Director | Daniel Sullivan |
+| Executive Director, Public Theater | Andrew D Hamingson |
+| Fight Director | Thomas Schall |
 | assistant director | Laura Savia |
 | choreographer | Mimi Lieber |
 | director | Daniel Sullivan |
@@ -655,6 +999,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | China Lee, Tristan Raines |
+| Assistant Scenic Designer | Jonathan Collins, Rachel Nemec |
+| Assistant to the Wig Designer | Leah J Loukas |
+| Associate Lighting Designer | John Viesta |
+| Associate Sound Designer | Nick Borisjuk |
+| Costume Design | Jess Goldstein |
+| Hair and Wig Design | Charles G LaPointe |
+| Lighting Design | Kenneth Posner |
+| Scenic Design | Mark Wendland |
+| Sound Design | ACME Sound Partners |
 | assistant costume designer | China Lee |
 | assistant scenic designer | Rachel Nemec |
 | associate lighting designer | John Viesta |
@@ -670,6 +1024,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Christina Huschle |
+| Assistant Producer | Michael Crea |
+| Associate Producer | Barry Edelstein, Elon Rutberg, Jeremy Scott Blaustein, John Johnson, Joy Newman/ David Schumeister, Sue Wagner |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Kim Sellon |
+| Executive Producer | Joey Parnes |
+| Press Representative | Candi Adams, Josh Ferri, Julie Danni |
+| Producer | Amy Nederlander, Broadway+Across+America, Cathy Chernoff, Cheryl Lachowicz, Debbie Bisno, Eva Price, JK Productions, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Jonathan First, MEP, Mallory Factor, Matthew &amp; Joseph Deitch, Merritt Forrest Baer, Stewart F. Lane/Bonnie Comley, Terry Allen Kramer, The Araca Group, The Public Theater, The Shubert Organization, Universal Theatrical Group |
+| Website Design/New Media Marketing | Art Meets Commerce |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Christina Huschle |
 | associate producer | SD Wagner |
@@ -683,6 +1047,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Vanessa M. Coakley |
+| Production Stage Manager | Stephen M Kaus |
+| Second Assistant Stage Manager | Sean M Thorne |
+| Stage Manager | David Sugarman |
 | production stage manager | Stephen M Kaus |
 | stage manager | David Sugarman |
 
@@ -694,6 +1062,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Kate Wilson |
+| Dramaturgy | Barry Edelstein |
+| General Management | Joey Parnes, John Johnson, Sue Wagner |
+| Photographer | Joan Marcus |
+| Writer | William Shakespeare |
 | music | Michael Torke |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -748,13 +1121,9 @@ The climax of the play is set in the court of the Duke of Venice. Shylock refuse
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

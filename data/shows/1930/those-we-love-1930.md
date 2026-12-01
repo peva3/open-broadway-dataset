@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-02-19"
-  closing: null
+  closing: "1930-04-01"
 counts:
   previews: null
   performances: 77
@@ -22,7 +22,7 @@ venues:
     - name: "John Golden Theatre"
       city: "New York"
       start: "1930-02-19"
-      end: null
+      end: "1930-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Helen"
+      performer: "Elizabeth Taylor"
+      person_id: "29774"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,8 +150,15 @@ people:
       role: "director"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
   producers:
     - role: "producer"
+      name: "Philip Dunning"
+      person_id: "89708"
+    - role: "Producer"
       name: "Philip Dunning"
       person_id: "89708"
   crew: []
@@ -182,7 +196,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -220,12 +233,13 @@ Those We Love is a 1932 American pre-Code film directed by Robert Florey. It was
 | --- | --- |
 | Opened | 1930-02-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-04-01 |
 | Performances | 77 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -243,6 +257,7 @@ No pre-Broadway engagement recorded.
 | Eloise Hart | Natalie Potter |
 | Evelyn | Josephine Hull |
 | Frederick Williston | George Abbott |
+| Helen | Elizabeth Taylor |
 | Helen | "iii" Elizabeth Taylor |
 | Jake | Percy Kilbride |
 | Julia Aiken | Madeleine King |
@@ -257,6 +272,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -265,6 +284,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | director | George Abbott |
 
 ## Design
@@ -275,6 +295,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Philip Dunning |
 | producer | Philip Dunning |
 
 ## Stage Crew
@@ -289,6 +310,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Abbott, S K Lauren |
 | playwright | S K Lauren |
 
 ## Box Office
@@ -309,7 +331,6 @@ A young author marries the woman who bought the first copy of his book. Their ha
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

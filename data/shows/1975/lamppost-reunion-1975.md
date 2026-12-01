@@ -86,12 +86,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Biggie; Fred Santora"
+      performer: "Nicholas La Padula"
+      person_id: "84588"
+      covers: null
+      start: null
+      end: null
+    - character: "Jobby Rosen; Tommy Bardino"
+      performer: "George Poulos"
+      person_id: "39257"
+      covers: null
+      start: null
+      end: null
+    - character: "Mac"
+      performer: "Ron Ryan"
+      person_id: "95683"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Tom Signorelli"
+      person_id: "105616"
+    - department: "direction"
+      role: "Director"
       name: "Tom Signorelli"
       person_id: "105616"
     - department: "design"
@@ -106,6 +128,22 @@ people:
       role: "lighting designer"
       name: "Spencer Mosse"
       person_id: "100687"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert U Taylor"
+      person_id: "94914"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Spencer Mosse"
+      person_id: "100687"
+    - department: "design"
+      role: "Hairstyles"
+      name: "Paul Matthews"
+      person_id: "pbp-paulmatthews"
   producers:
     - role: "associate producer"
       name: "Barry Singer"
@@ -113,6 +151,12 @@ people:
     - role: "producer"
       name: "Joe Garofalo"
       person_id: "56324"
+    - role: "Producer"
+      name: "Joe Garofalo"
+      person_id: "56324"
+    - role: "Associate Producer"
+      name: "Barry Singer"
+      person_id: "8591"
   crew:
     - role: "stage manager"
       name: "Gary Stein"
@@ -120,6 +164,15 @@ people:
     - role: "production stage manager"
       name: "Paul Austin"
       person_id: "87437"
+    - role: "Production Stage Manager"
+      name: "Paul Austin"
+      person_id: "87437"
+    - role: "Stage Manager"
+      name: "Richard Lalli"
+      person_id: "pbp-richardlalli"
+    - role: "Stage Manager"
+      name: "Gary Stein"
+      person_id: "37772"
   orchestra: []
   replacements: []
 box_office:
@@ -181,12 +234,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -215,6 +266,7 @@ sources:
 | --- | --- |
 | Opened | 1975-10-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1975-12-21 |
 | Performances | 77 |
 | Intermissions | 0 |
@@ -243,7 +295,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Biggie; Fred Santora | Nicholas La Padula | Understudy/Swing |
+| Jobby Rosen; Tommy Bardino | George Poulos | Understudy/Swing |
+| Mac | Ron Ryan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -253,12 +313,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tom Signorelli |
 | director | Tom Signorelli |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Judy Dearing |
+| Hairstyles | Paul Matthews |
+| Lighting Design | Spencer Mosse |
+| Scenic Design | Robert U Taylor |
 | costume designer | Judy Dearing |
 | lighting designer | Spencer Mosse |
 | scenic designer | Robert U Taylor |
@@ -267,6 +332,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant General Manager | Susan Chase |
+| Associate Producer | Barry Singer |
+| General Manager | Ashton Springer |
+| General Press Representative | Max Eisen |
+| Press Representative | Carl Samrock |
+| Producer | Joe Garofalo |
 | assistant general manager | Susan Chase |
 | associate producer | Barry Singer |
 | general manager | Ashton Springer |
@@ -278,6 +349,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Paul Austin |
+| Stage Manager | Gary Stein, Richard Lalli |
 | production stage manager | Paul Austin |
 | stage manager | Gary Stein |
 
@@ -289,6 +362,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Mr. Garofalo's evening clothes designed | Jacques Bellini |
+| Writer | Louis LaRusso II |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -317,14 +392,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

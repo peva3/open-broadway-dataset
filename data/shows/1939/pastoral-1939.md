@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Angela"
+      performer: "Judith Parrish"
+      person_id: "60724"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,14 +157,25 @@ people:
       role: "director (staging)"
       name: "George Somnes"
       person_id: "39418"
+    - department: "direction"
+      role: "Staging"
+      name: "George Somnes"
+      person_id: "39418"
     - department: "design"
       role: "scenic designer"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
       name: "John Root"
       person_id: "58457"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Bonfils &amp; Somnes, Inc."
+      person_id: "pbp-bonfilsampsomnesinc"
   crew: []
   orchestra: []
   replacements: []
@@ -223,6 +241,7 @@ sources:
 | --- | --- |
 | Opened | 1939-11-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-11-11 |
 | Performances | 14 |
 | Intermissions | 0 |
@@ -238,6 +257,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Angela | Judith Parrish |
 | Angela | Judy Parrish |
 | Brink | William Nichols |
 | Dick | Dick Wade |
@@ -261,6 +281,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -269,18 +293,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Somnes |
 | director (staging) | George Somnes |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Bonfils &amp; Somnes, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -295,6 +322,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Victor Wolfson |
 | playwright | Victor Wolfson |
 
 ## Box Office

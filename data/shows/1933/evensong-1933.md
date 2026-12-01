@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-01-31"
-  closing: null
+  closing: "1933-02-01"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Selwyn Theatre"
       city: "New York"
       start: "1933-01-31"
-      end: null
+      end: "1933-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -352,6 +352,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Señor Luis Moreno"
+      performer: "Luis Bruno"
+      person_id: "70123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Campbell"
+      performer: "Hugh F. S. Casson"
+      person_id: "pbp-hughfscasson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Señor De Carranza"
+      performer: "Leopoldo Gutierrez"
+      person_id: "66573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Freddie Parks"
+      performer: "Fothringham Lysons"
+      person_id: "pbp-fothringhamlysons"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Señora De Carranza"
+      performer: "Zolya Talma"
+      person_id: "112632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Geoffrey Filmer"
+      performer: "William Tannen"
+      person_id: "111586"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -360,8 +402,18 @@ people:
       role: "director (staging)"
       name: "Paul Smythe"
       person_id: "88000"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Smythe"
+      person_id: "88000"
   producers:
     - role: "producer"
+      name: "Arch Selwyn"
+      person_id: "6442"
+    - role: "Producer"
+      name: "Barry Jackson"
+      person_id: "100345"
+    - role: "Producer"
       name: "Arch Selwyn"
       person_id: "6442"
   crew: []
@@ -399,7 +451,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -440,12 +491,13 @@ Along with the original novel, the play provided inspiration for the 1934 film v
 | --- | --- |
 | Opened | 1933-01-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-02-01 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Selwyn Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -465,6 +517,7 @@ No pre-Broadway engagement recorded.
 | Daphne Carruthers | Florence Selwyn |
 | Donald Gage | Owen Davis Jr. |
 | Dr. Campbell | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Dr. Campbell | Hugh F. S. Casson |
 | Duchess of Rockstone | Marjorie Chard |
 | Gen. Sir Ronald Hinchcliffe | Reginald Carrington |
 | Guest | Virginia Ann Kaye |
@@ -488,6 +541,7 @@ No pre-Broadway engagement recorded.
 | Laura Payne | Valerie Ziegler |
 | Major Dennis Foss | John Dunn |
 | Mr. Freddie Parks | A. C. Fothringham Lysons |
+| Mr. Freddie Parks | Fothringham Lysons |
 | Mr. Stamper | Walter Fitzgerald |
 | Nurse Phillips | Hilda Sprong |
 | Pablo Sovino | Dennis Val Norton |
@@ -495,7 +549,11 @@ No pre-Broadway engagement recorded.
 | Princess Stephanie Rabnitz | Gladys Hanson |
 | Rose Belcher | Freda Gaye |
 | Scott | Claude Disney Roebuck |
+| Señor De Carranza | Leopoldo Gutierrez |
+| Señor Luis Moreno | Luis Bruno |
+| Señora De Carranza | Zolya Talma |
 | Sir Geoffrey Filmer | William J Tannen |
+| Sir Geoffrey Filmer | William Tannen |
 | Tom | Willard Dashiell |
 | Tremlowe | Beatrix Fielden Kaye |
 | Unnamed role | Zolya Talma |
@@ -508,6 +566,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -516,6 +578,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Smythe |
 | director (staging) | Paul Smythe |
 
 ## Design
@@ -526,6 +589,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arch Selwyn, Barry Jackson |
 | producer | Arch Selwyn |
 
 ## Stage Crew
@@ -540,6 +604,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation from a Novel | Beverley Nichols |
+| Writer | Beverley Nichols, Edward Knoblock |
 | playwright | Beverley Nichols |
 
 ## Box Office
@@ -560,7 +626,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

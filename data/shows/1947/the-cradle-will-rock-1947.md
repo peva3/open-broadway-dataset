@@ -268,6 +268,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bugs; Gent"
+      performer: "Edward Bryce"
+      person_id: "27730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Robert Burr"
+      person_id: "93825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "John Fleming"
+      person_id: "57460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Mister; Sister Mister"
+      performer: "Jo Hurt"
+      person_id: "55761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Germaine Poulin"
+      person_id: "40074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Druggist"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick"
+      performer: "Jesse White"
+      person_id: "55135"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -276,11 +325,25 @@ people:
       role: "musical director"
       name: "Howard Shanet"
       person_id: "47534"
+    - department: "music"
+      role: "Musical Director"
+      name: "Howard Shanet"
+      person_id: "47534"
     - department: "direction"
       role: "director"
       name: "Howard Da Silva"
       person_id: "47388"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Howard Da Silva"
+      person_id: "47388"
+  producers:
+    - role: "Producer"
+      name: "Michael Myerberg"
+      person_id: "79007"
+    - role: "Producer"
+      name: "David Lowe"
+      person_id: "22009"
   crew: []
   orchestra: []
   replacements: []
@@ -355,6 +418,7 @@ The original cast consisted of John Adair, Guido Alexander, Marc Blitzstein, Peg
 | --- | --- |
 | Opened | 1947-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-02-07 |
 | Performances | 34 |
 | Intermissions | 1 |
@@ -371,13 +435,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Attendant's Voice | Hazel Shermet |
+| Bugs; Gent | Edward Bryce |
+| Chorus | Germaine Poulin |
 | Chorus | Gwen Ward |
+| Chorus | John Fleming |
 | Chorus | Lucretia Anderson |
 | Chorus | Michael Pollock |
 | Chorus | Napoleon Reed |
+| Chorus | Robert Burr |
 | Clerk | Howard Shanet |
 | Cop | Taggart Casey |
 | Dauber | Chandler Cowles |
+| Dick | Jesse White |
 | Dick | "ii" Jesse White |
 | Doctor Specialist | Robert Pierson |
 | Editor Daily | Brooks Dunbar |
@@ -389,6 +458,7 @@ No pre-Broadway engagement recorded.
 | Gent | Edward Bryce |
 | Gus Polock | Walter Scheff |
 | Harry Druggist | "ii" David Thomas |
+| Harry Druggist | David Thomas |
 | Junior Mister | Dennis King Jr. |
 | Larry Foreman | Alfred Drake |
 | Moll | Estelle Loring |
@@ -402,6 +472,7 @@ No pre-Broadway engagement recorded.
 | Sadie Polock | Marie Leidal |
 | Second Reporter | Gil Houston |
 | Sister Mister | Jo Hurt |
+| Sister Mister; Sister Mister | Jo Hurt |
 | Steve | Stephen West Downer |
 | Yasha | Jack Albertson |
 
@@ -411,16 +482,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Howard Shanet |
 | musical director | Howard Shanet |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Howard Da Silva |
 | director | Howard Da Silva |
 
 ## Design
@@ -429,7 +506,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | David Lowe, Michael Myerberg |
 
 ## Stage Crew
 
@@ -443,6 +522,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Marc Blitzstein |
+| Lyrics | Marc Blitzstein |
+| Music | Marc Blitzstein |
 | bookwriter | Marc Blitzstein |
 
 ## Box Office

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1951-02-13"
       end: "1951-02-17"
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Clarence Orth"
+      performer: "Alexander Clark Jr."
+      person_id: "2598"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -144,12 +151,26 @@ people:
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mainbocher"
+      person_id: "pbp-mainbocher"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "stage manager"
+      name: "Scott Jackson"
+      person_id: "98998"
+    - role: "Stage Manager"
       name: "Scott Jackson"
       person_id: "98998"
   orchestra: []
@@ -211,7 +232,7 @@ sources:
 
 # Not for Children
 
-*Original play · opened 13 February 1951 at the Walter Kerr Theatre, New York*
+*Original play · opened 13 February 1951 at the Coronet Theatre, New York*
 
 ## Summary
 
@@ -223,11 +244,12 @@ Not for Children is a 1934 play by Elmer Rice. It was premiered in 1935 at the F
 | --- | --- |
 | Opened | 1951-02-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-02-17 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -241,6 +263,7 @@ No pre-Broadway engagement recorded.
 | Ambrose Atwater | Elliott Nugent |
 | An Old Gentleman | Gar Moore |
 | Clarence Orth | Alexander Clark |
+| Clarence Orth | Alexander Clark Jr. |
 | Digby Walsh | Phil Arthur |
 | Elijah Silverhammer | Keene Crockett |
 | Evangeline Orth | Joan Copeland |
@@ -259,6 +282,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -273,6 +300,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mainbocher |
+| Scenic Design | John Root |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | John Root |
 
@@ -280,12 +309,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Playwrights' Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Scott Jackson |
 | stage manager | Scott Jackson |
 
 ## Orchestra
@@ -296,6 +327,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Robert Emmett Dolan |
+| Writer | Elmer Rice |
 | playwright | Elmer Rice |
 
 ## Box Office

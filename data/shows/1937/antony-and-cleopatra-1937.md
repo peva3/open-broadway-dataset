@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-11-10"
-  closing: null
+  closing: "1937-11-30"
 counts:
   previews: null
   performances: 5
@@ -22,7 +22,7 @@ venues:
     - name: "Mansfield Theatre"
       city: "New York"
       start: "1937-11-10"
-      end: null
+      end: "1937-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -268,6 +268,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Agrippa"
+      performer: "Ralph W Chambers"
+      person_id: "91214"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -280,18 +287,37 @@ people:
       role: "composer (incidental music)"
       name: "Virgil Thomson"
       person_id: "107771"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Virgil Thomson"
+      person_id: "107771"
     - department: "direction"
       role: "director"
+      name: "Reginald Bach"
+      person_id: "92018"
+    - department: "direction"
+      role: "Director"
       name: "Reginald Bach"
       person_id: "92018"
     - department: "design"
       role: "costume designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Inc. Laurence Rivers"
       person_id: "65139"
+    - role: "Producer"
+      name: "Laurence Rivers, Inc."
+      person_id: "pbp-laurenceriversinc"
   crew: []
   orchestra: []
   replacements: []
@@ -327,7 +353,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -367,12 +392,13 @@ Many consider Shakespeare's Cleopatra, whom Enobarbus describes as having "infin
 | --- | --- |
 | Opened | 1937-11-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-11-30 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -383,6 +409,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Agrippa | Ralph Chambers |
+| Agrippa | Ralph W Chambers |
 | Antony | Conway Tearle |
 | Canidius | William H Barwald |
 | Canidius | George V Dill |
@@ -423,10 +450,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Virgil Thomson |
 | composer | Mark Bennett |
 | composer (incidental music) | Virgil Thomson |
 
@@ -434,18 +466,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Reginald Bach |
 | director | Reginald Bach |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Laurence Rivers, Inc. |
 | producer | Inc. Laurence Rivers |
 
 ## Stage Crew
@@ -458,7 +494,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book Adaptation | William Strunk Jr. |
+| Writer | William Shakespeare |
 
 ## Box Office
 
@@ -488,7 +527,6 @@ On the eve of the battle, Antony's soldiers hear strange portents, which they in
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

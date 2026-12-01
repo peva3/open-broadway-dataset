@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1951-10-01"
       end: "1951-11-24"
@@ -38,10 +38,17 @@ people:
       role: "director"
       name: "José Greco"
       person_id: "60418"
+    - department: "direction"
+      role: "Director"
+      name: "José Greco"
+      person_id: "60418"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew: []
   orchestra: []
   replacements: []
@@ -101,7 +108,7 @@ sources:
 
 # Jose Greco Ballet
 
-*Original production · opened 01 October 1951 at the Shubert Theatre (Broadway), New York*
+*Original production · opened 01 October 1951 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -109,11 +116,12 @@ sources:
 | --- | --- |
 | Opened | 1951-10-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-11-24 |
 | Performances | 65 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -128,6 +136,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -136,6 +148,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Greco |
 | director | José Greco |
 
 ## Design
@@ -146,6 +159,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew

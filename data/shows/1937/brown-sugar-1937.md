@@ -240,6 +240,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lonny"
+      performer: "Martin de C. Slade"
+      person_id: "pbp-martindecslade"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella"
+      performer: "Beth Dixon"
+      person_id: "10290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man"
+      performer: "Jimmie Waters"
+      person_id: "55630"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -248,6 +269,14 @@ people:
       role: "composer (incidental music)"
       name: "Haven Johnson"
       person_id: "44661"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Haven Johnson"
+      person_id: "44661"
+    - department: "direction"
+      role: "Staging"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
@@ -256,8 +285,15 @@ people:
       role: "costume designer"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
+      name: "George Abbott"
+      person_id: "38274"
+    - role: "Producer"
       name: "George Abbott"
       person_id: "38274"
   crew: []
@@ -334,6 +370,7 @@ Written by a white woman,  it is set in Harlem and featured what was billed as a
 | --- | --- |
 | Opened | 1937-12-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-12-04 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -358,8 +395,10 @@ No pre-Broadway engagement recorded.
 | Jeb | Bertram Holmes |
 | Lily May | Georgette Harvey |
 | Lonny | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Lonny | Martin de C. Slade |
 | Louella | Beulah E Edmonds |
 | Lucille | Butterfly McQueen |
+| Man | Jimmie Waters |
 | Man | Jimmy Waters |
 | McQuade | Frederick Wallace |
 | Musken | Eric Burroughs |
@@ -373,6 +412,7 @@ No pre-Broadway engagement recorded.
 | Sam | Juan Hernandez |
 | Sarah | Ruby Elzy |
 | Slim | Alvin Childress |
+| Stella | Beth Dixon |
 | Stella | "ii" Beth Dixon |
 | Sylvester | Richard McMyers |
 | Tar | Paul Johnson |
@@ -386,20 +426,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Haven Johnson |
 | composer (incidental music) | Haven Johnson |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
 | costume designer | Helene Pons |
 | scenic designer | Cirker  Robbins |
 
@@ -407,6 +455,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George Abbott |
 | producer | George Abbott |
 
 ## Stage Crew
@@ -421,6 +470,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bernadine Angus |
 | playwright | Bernie Angus |
 
 ## Box Office

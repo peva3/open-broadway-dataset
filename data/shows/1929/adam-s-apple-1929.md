@@ -94,8 +94,15 @@ people:
       role: "director"
       name: "Charles D Pitt"
       person_id: "16141"
+    - department: "direction"
+      role: "Director"
+      name: "Charles D Pitt"
+      person_id: "16141"
   producers:
     - role: "producer"
+      name: "John J Kelly"
+      person_id: "57806"
+    - role: "Producer"
       name: "John J Kelly"
       person_id: "57806"
   crew: []
@@ -164,6 +171,7 @@ sources:
 | --- | --- |
 | Opened | 1929-06-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -194,6 +202,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,6 +214,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles D Pitt |
 | director | Charles D Pitt |
 
 ## Design
@@ -212,6 +225,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John J Kelly |
 | producer | John J Kelly |
 
 ## Stage Crew
@@ -226,6 +240,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Test Dalton |
 | playwright | Test Dalton |
 
 ## Box Office

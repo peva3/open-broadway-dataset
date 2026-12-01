@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-03-19"
   opening: "2002-04-18"
   closing: "2004-06-20"
 counts:
@@ -282,7 +282,356 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Susan Egan"
+      person_id: "102079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leslie Uggams"
+      person_id: "66785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Teresa Burrell"
+      person_id: "103435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harriet Harris"
+      person_id: "43544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dixie Carter"
+      person_id: "23650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Delta Burke"
+      person_id: "22907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Candy Buckley"
+      person_id: "14142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kevin Earley"
+      person_id: "63634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Davis"
+      person_id: "9164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marc Kudisch"
+      person_id: "72019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Sieber"
+      person_id: "18151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christian Borle"
+      person_id: "17807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Roland"
+      person_id: "93095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jessica Grové"
+      person_id: "55163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dave Rhee"
+      person_id: "pbp-daverhee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Kim"
+      person_id: "pbp-peterkim"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Liz McCartney"
+      person_id: "68135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daphne; Ensemble; Lucille"
+      performer: "Kate Baldwin"
+      person_id: "61985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Roxane Barlow"
+      person_id: "96457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cora; Ensemble; Mathilde"
+      performer: "Catherine Brunell"
+      person_id: "15319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ethel Peas"
+      performer: "Joyce Chittick"
+      person_id: "60497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy Parker; Ensemble"
+      performer: "Julie Connors"
+      person_id: "61156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dishwasher; Ensemble"
+      performer: "Aldrin Gonzalez"
+      person_id: "2376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of Muzzy's Boys"
+      performer: "Gregg Goodbrod"
+      person_id: "41935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; New Modern; Rita"
+      performer: "Jessica Grové"
+      person_id: "55163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Amy Heggins"
+      person_id: "4373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gloria"
+      performer: "JoAnn M Hunter"
+      person_id: "55798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice; Ensemble"
+      performer: "Alisa Klein"
+      person_id: "3576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of Muzzy's Boys"
+      performer: "Darren Lee"
+      person_id: "21328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of Muzzy's Boys"
+      performer: "Dan LoBuono"
+      person_id: "20687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of Muzzy's Boys"
+      performer: "John MacInnis"
+      person_id: "58035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dexter; Ensemble; Officer; Speed Tappist"
+      performer: "Casey Nicholaw"
+      person_id: "15244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; George Gershwin; One of Muzzy's Boys; Speed Tappist"
+      performer: "Noah Racey"
+      person_id: "85061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dishwasher; Ensemble; Rodney"
+      performer: "Aaron Ramey"
+      person_id: "496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of Muzzy's Boys"
+      performer: "T+Oliver Reid"
+      person_id: "102823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ruth"
+      performer: "Megan Sikora"
+      person_id: "77974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dishwasher; Ensemble; Kenneth"
+      performer: "Brandon Sean Wardell"
+      person_id: "12671"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Meers; Muzzy Van Hossmere"
+      performer: "Sharon Scruggs"
+      person_id: "99548"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Melissa Bell Chait"
+      person_id: "78089"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "JP Christensen"
+      person_id: "49967"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Millie Dillmount; Miss Flannery"
+      performer: "Susan Haefner"
+      person_id: "102103"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Matt Lashey"
+      person_id: "76596"
+      covers: null
+      start: null
+      end: null
+    - character: "Millie Dillmount"
+      performer: "Catherine Brunell"
+      person_id: "15319"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy Smith; Mr. Trevor Graydon"
+      performer: "Aaron Ramey"
+      person_id: "496"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy Smith"
+      performer: "Brandon Sean Wardell"
+      person_id: "12671"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Dorothy Brown"
+      performer: "Kate Baldwin"
+      person_id: "61985"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Dorothy Brown"
+      performer: "Jessica Grové"
+      person_id: "55163"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Trevor Graydon"
+      performer: "Gregg Goodbrod"
+      person_id: "41935"
+      covers: null
+      start: null
+      end: null
+    - character: "Ching Ho"
+      performer: "Francis Jue"
+      person_id: "35027"
+      covers: null
+      start: null
+      end: null
+    - character: "Bun Foo; Ching Ho"
+      performer: "Darren Lee"
+      person_id: "21328"
+      covers: null
+      start: null
+      end: null
+    - character: "Bun Foo"
+      performer: "JoAnn M Hunter"
+      person_id: "55798"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Flannery"
+      performer: "Julie Connors"
+      person_id: "61156"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -322,6 +671,46 @@ people:
       role: "orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Rafter"
+      person_id: "79089"
+    - department: "music"
+      role: "Conductor"
+      name: "Michael Rafter"
+      person_id: "79089"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Lawrence Goldberg"
+      person_id: "65298"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Charles Descarfino"
+      person_id: "16169"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Lawrence Yurman"
+      person_id: "65415"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Jeanine Tesori"
+      person_id: "53921"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Michael Rafter"
+      person_id: "79089"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "David Chase"
+      person_id: "21615"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Jim Augustine"
@@ -342,6 +731,26 @@ people:
       role: "choreographer"
       name: "Rob Ashford"
       person_id: "93578"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rob Ashford"
+      person_id: "93578"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Rebecca Timms"
+      person_id: "91905"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Noah Racey"
+      person_id: "85061"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Paul Dobie"
+      person_id: "87560"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -398,6 +807,86 @@ people:
       role: "assistant scenic designer"
       name: "Zak Borovay"
       person_id: "112502"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Robert John Andrusko"
+      person_id: "94313"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Markas Henry"
+      person_id: "74854"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Associate Lighting Designer / Automated Lights Consultant"
+      name: "Warren Flynn"
+      person_id: "109503"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Robert Bissinger"
+      person_id: "93774"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Zachary Borovay"
+      person_id: "pbp-zacharyborovay"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Christine Field"
+      person_id: "17921"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Eden Miller"
+      person_id: "26862"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Kevin Brainerd"
+      person_id: "63598"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Michael McAleer"
+      person_id: "78950"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Assistant Lighting Designer / Slide Artist"
+      name: "Michelle Habeck"
+      person_id: "79423"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "Assistant Wig Designer"
+      name: "Amy Solomon"
+      person_id: "4438"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -411,6 +900,57 @@ people:
     - role: "associate producer"
       name: "Mike Isaacson"
       person_id: "79602"
+    - role: "Producer"
+      name: "Michael Leavitt"
+      person_id: "pbp-michaelleavitt"
+    - role: "Producer"
+      name: "Fox Theatricals"
+      person_id: "34476"
+    - role: "Producer"
+      name: "Hal Luftig"
+      person_id: "42913"
+    - role: "Producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "Libby Adler Mages"
+      person_id: "67139"
+    - role: "Producer"
+      name: "Mari Glick"
+      person_id: "pbp-mariglick"
+    - role: "Producer"
+      name: "Dori Berinstein"
+      person_id: "pbp-doriberinstein"
+    - role: "Producer"
+      name: "Jennifer Manocherian"
+      person_id: "54567"
+    - role: "Producer"
+      name: "Dramatic Forces"
+      person_id: "pbp-dramaticforces"
+    - role: "Producer"
+      name: "John York Noble"
+      person_id: "pbp-johnyorknoble"
+    - role: "Producer"
+      name: "Whoopi Goldberg"
+      person_id: "109812"
+    - role: "Original Producer"
+      name: "LaJolla Playhouse"
+      person_id: "64469"
+    - role: "Associate Producer"
+      name: "Mike Isaacson"
+      person_id: "79602"
+    - role: "Associate Producer"
+      name: "Kristin Caskey"
+      person_id: "64151"
+    - role: "Associate Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
   crew:
     - role: "production stage manager"
       name: "Bonnie L Becker"
@@ -424,8 +964,243 @@ people:
     - role: "production manager"
       name: "Theatresmith Inc"
       person_id: "103998"
-  orchestra: []
-  replacements: []
+    - role: "Production Manager"
+      name: "Smitty/Theatersmith, Inc."
+      person_id: "pbp-smittytheatersmithinc"
+    - role: "Production Stage Manager"
+      name: "Bonnie L Becker"
+      person_id: "12426"
+    - role: "Stage Manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+    - role: "Assistant Stage Manager"
+      name: "Charles Underhill"
+      person_id: "17069"
+    - role: "Stage Manager"
+      name: "Charlene Speyerer"
+      person_id: "15846"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Lawrence Goldberg"
+      person_id: "65298"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Charles Descarfino"
+      person_id: "16169"
+      chair: null
+    - instrument: "Bass"
+      performer: "Raymond Kilday"
+      person_id: "91742"
+      chair: null
+    - instrument: "Cello"
+      performer: "Stephanie Cummins"
+      person_id: "101128"
+      chair: null
+    - instrument: "Cello"
+      performer: "Anik Oulianine"
+      person_id: "5064"
+      chair: null
+    - instrument: "Drums"
+      performer: "Warren Odze"
+      person_id: "109541"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Brad Gemeinhardt"
+      person_id: "12566"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jack Cavari"
+      person_id: "50133"
+      chair: null
+    - instrument: "Harp"
+      performer: "Emily Mitchell"
+      person_id: "pbp-emilymitchell"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Larry Farrell"
+      person_id: "64691"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jeffrey Nelson"
+      person_id: "54332"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Glenn Drewes"
+      person_id: "40962"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Craig Johnson"
+      person_id: "19972"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Brian O'Flaherty"
+      person_id: "12923"
+      chair: null
+    - instrument: "Violin"
+      performer: "Belinda Whitney"
+      person_id: "9025"
+      chair: null
+    - instrument: "Violin"
+      performer: "Eric DeGioia"
+      person_id: "31140"
+      chair: null
+    - instrument: "Violin"
+      performer: "Karl Kawahara"
+      person_id: "61900"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mary Whitaker"
+      person_id: "76333"
+      chair: null
+    - instrument: "Violin"
+      performer: "Laura Oatts"
+      person_id: "pbp-lauraoatts"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Lawrence Feldman"
+      person_id: "65291"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Walt Weiskopf"
+      person_id: "pbp-waltweiskopf"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Dan Willis"
+      person_id: "20772"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Allen Won"
+      person_id: "3834"
+      chair: null
+    - instrument: "Piano"
+      performer: "Lawrence Yurman"
+      person_id: "65415"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Megan Campbell"
+      person_id: "pbp-megancampbell"
+      character: "Cora; Ensemble; Millie Dillmount"
+    - role: "Replacement Performer"
+      name: "Linda Romoff"
+      person_id: "67816"
+      character: "Daphne; Dorothy Parker; Ensemble; Ruth; Miss Flannery"
+    - role: "Replacement Performer"
+      name: "Roxane Barlow"
+      person_id: "96457"
+      character: "Daphne; The Pearl Lady"
+    - role: "Replacement Performer"
+      name: "Tripp Hanson"
+      person_id: "106181"
+      character: "Dexter; Ensemble; Officer; Speed Tappist"
+    - role: "Replacement Performer"
+      name: "Richard Feng Zhu"
+      person_id: "pbp-richardfengzhu"
+      character: "Dishwasher; Ensemble; Bun Foo; Ching Ho"
+    - role: "Replacement Performer"
+      name: "Joey Sorge"
+      person_id: "56672"
+      character: "Dishwasher; Ensemble; George Gershwin; Jimmy Smith; Mr. Trevor Graydon"
+    - role: "Replacement Performer"
+      name: "Cheyenne Jackson"
+      person_id: "17582"
+      character: "Dishwasher; Ensemble; Jimmy Smith; Mr. Trevor Graydon"
+    - role: "Replacement Performer"
+      name: "Matt Farnsworth"
+      person_id: "76577"
+      character: "Dishwasher; Ensemble; Jimmy Smith; Mr. Trevor Graydon; Rodney"
+    - role: "Replacement Performer"
+      name: "Matt Wall"
+      person_id: "76639"
+      character: "Dishwasher; Ensemble; One of Muzzy's Boys"
+    - role: "Replacement Performer"
+      name: "Darren Ritchie"
+      person_id: "21333"
+      character: "Dishwasher; Ensemble; Rodney; Jimmy Smith"
+    - role: "Replacement Performer"
+      name: "Leah Horowitz"
+      person_id: "65497"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Joni Michelle"
+      person_id: "pbp-jonimichelle"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jessica Dillan"
+      person_id: "pbp-jessicadillan"
+      character: "Ensemble; Ethel Peas"
+    - role: "Replacement Performer"
+      name: "Kim Varhola"
+      person_id: "63828"
+      character: "Ensemble; Gloria; Bun Foo"
+    - role: "Replacement Performer"
+      name: "Emily Rozek"
+      person_id: "pbp-emilyrozek"
+      character: "Ensemble; Lucille; Millie Dillmount"
+    - role: "Replacement Performer"
+      name: "Megan McGinnis"
+      person_id: "77965"
+      character: "Ensemble; Lucille; Miss Dorothy Brown"
+    - role: "Replacement Performer"
+      name: "Davis Kirby"
+      person_id: "22466"
+      character: "Ensemble; One of Muzzy's Boys"
+    - role: "Replacement Performer"
+      name: "Eric Jackson"
+      person_id: "31171"
+      character: "Ensemble; One of Muzzy's Boys"
+    - role: "Replacement Performer"
+      name: "Jason Gilman"
+      person_id: "pbp-jasongilman"
+      character: "Ensemble; One of Muzzy's Boys"
+    - role: "Replacement Performer"
+      name: "Paul Canaan"
+      person_id: "87499"
+      character: "Ensemble; One of Muzzy's Boys; Ensemble"
+    - role: "Replacement Performer"
+      name: "Charlie Brumbly"
+      person_id: "pbp-charliebrumbly"
+      character: "Ensemble; One of Muzzy's Boys; Ensemble"
+    - role: "Replacement Performer"
+      name: "Robert M Armitage"
+      person_id: "94464"
+      character: "Ensemble; One of Muzzy's Boys; Speed Tappist; The Letch"
+    - role: "Replacement Performer"
+      name: "David Spangenthal"
+      person_id: "pbp-davidspangenthal"
+      character: "Ensemble; One of Muzzy's Boys; Swing"
+    - role: "Replacement Performer"
+      name: "Shannon Hammons"
+      person_id: "99492"
+      character: "Ensemble; The Pearl Lady"
+    - role: "Replacement Performer"
+      name: "Michelle O'Steen"
+      person_id: "79442"
+      character: "Gloria; Swing"
+    - role: "Replacement Performer"
+      name: "Anne L Nathan"
+      person_id: "5851"
+      character: "Mrs. Meers"
+    - role: "Replacement Performer"
+      name: "Teresa Burrell"
+      person_id: "103435"
+      character: "Muzzy Van Hossmere"
+    - role: "Replacement Performer"
+      name: "David Eggers"
+      person_id: "21695"
+      character: "One of Muzzy's Boys"
+    - role: "Replacement Performer"
+      name: "Meredith Vieira"
+      person_id: "pbp-meredithvieira"
+      character: "Speed Tappist; Dishwasher"
+    - role: "Replacement Performer"
+      name: "Kevin Bernard"
+      person_id: "63592"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Noah Racey"
+      person_id: "85061"
+      character: "The Letch"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-03-24"
@@ -1209,12 +1984,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1252,7 +2024,8 @@ After previews at the La Jolla Playhouse in San Diego, California, in October 20
 | Field | Value |
 | --- | --- |
 | Opened | 2002-04-18 |
-| Previewed from | — |
+| Previewed from | 2002-03-19 |
+| Previews | unknown |
 | Closed | 2004-06-20 |
 | Performances | 903 |
 | Intermissions | 1 |
@@ -1268,17 +2041,27 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alice; Ensemble | Alisa Klein |
 | Bun Foo | Francis Jue |
 | Ching Ho | Ken Leung |
+| Cora; Ensemble; Mathilde | Catherine Brunell |
 | Daphne | Kate Baldwin |
+| Daphne; Ensemble; Lucille | Kate Baldwin |
+| Dexter; Ensemble; Officer; Speed Tappist | Casey Nicholaw |
 | Dishwasher | Brandon Sean Wardell |
 | Dishwasher | Aldrin Gonzalez |
 | Dishwasher | Aaron Ramey |
+| Dishwasher; Ensemble | Aldrin Gonzalez |
+| Dishwasher; Ensemble; Kenneth | Brandon Sean Wardell |
+| Dishwasher; Ensemble; Rodney | Aaron Ramey |
+| Dorothy Parker; Ensemble | Julie Connors |
 | Ensemble | Brandon Wardell |
 | Ensemble | Catherine Brunell |
 | Ensemble | Darren Lee |
 | Ensemble | David Eggers |
+| Ensemble | Amy Heggins |
 | Ensemble | Julie Connors |
+| Ensemble | Roxane Barlow |
 | Ensemble/Other Roles | T+Oliver Reid |
 | Ensemble/Other Roles | Alisa Klein |
 | Ensemble/Other Roles | Gregg Goodbrod |
@@ -1286,6 +2069,16 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | JoAnn M Hunter |
 | Ensemble/Other Roles | Megan Sikora |
 | Ensemble/Other Roles | Roxane Barlow |
+| Ensemble; Ethel Peas | Joyce Chittick |
+| Ensemble; George Gershwin; One of Muzzy's Boys; Speed Tappist | Noah Racey |
+| Ensemble; Gloria | JoAnn M Hunter |
+| Ensemble; New Modern; Rita | Jessica Grové |
+| Ensemble; One of Muzzy's Boys | T+Oliver Reid |
+| Ensemble; One of Muzzy's Boys | Dan LoBuono |
+| Ensemble; One of Muzzy's Boys | Darren Lee |
+| Ensemble; One of Muzzy's Boys | Gregg Goodbrod |
+| Ensemble; One of Muzzy's Boys | John MacInnis |
+| Ensemble; Ruth | Megan Sikora |
 | Ethel Peas | Joyce Chittick |
 | George Gershwin | Noah Racey |
 | Jimmy Smith | Gavin Creel |
@@ -1304,17 +2097,94 @@ No pre-Broadway engagement recorded.
 | Performer | Melissa Bell Chait |
 | Rita | Jessica Grové |
 | Speed Tappist | Casey Nicholaw |
+| Unnamed role | Susan Egan |
+| Unnamed role | Teresa Burrell |
+| Unnamed role | Candy Buckley |
+| Unnamed role | Christian Borle |
+| Unnamed role | Christopher Sieber |
+| Unnamed role | Delta Burke |
+| Unnamed role | Dixie Carter |
+| Unnamed role | Harriet Harris |
+| Unnamed role | Jessica Grové |
+| Unnamed role | Kevin Earley |
+| Unnamed role | Leslie Uggams |
+| Unnamed role | Liz McCartney |
+| Unnamed role | Marc Kudisch |
+| Unnamed role | Ben Davis |
+| Unnamed role | Richard Roland |
+| Unnamed role | Dave Rhee |
+| Unnamed role | Peter Kim |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bun Foo | JoAnn M Hunter | Understudy/Swing |
+| Bun Foo; Ching Ho | Darren Lee | Understudy/Swing |
+| Ching Ho | Francis Jue | Understudy/Swing |
+| Jimmy Smith | Brandon Sean Wardell | Understudy/Swing |
+| Jimmy Smith; Mr. Trevor Graydon | Aaron Ramey | Understudy/Swing |
+| Millie Dillmount | Catherine Brunell | Understudy/Swing |
+| Miss Dorothy Brown | Jessica Grové | Understudy/Swing |
+| Miss Dorothy Brown | Kate Baldwin | Understudy/Swing |
+| Miss Flannery | Julie Connors | Understudy/Swing |
+| Mr. Trevor Graydon | Gregg Goodbrod | Understudy/Swing |
+| Mrs. Meers; Muzzy Van Hossmere | Sharon Scruggs | Understudy/Swing |
+| Swing | JP Christensen | Understudy/Swing |
+| Swing | Matt Lashey | Understudy/Swing |
+| Swing | Melissa Bell Chait | Understudy/Swing |
+| Swing; Millie Dillmount; Miss Flannery | Susan Haefner | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cora; Ensemble; Millie Dillmount | Megan Campbell | Replacement Performer |
+| Daphne; Dorothy Parker; Ensemble; Ruth; Miss Flannery | Linda Romoff | Replacement Performer |
+| Daphne; The Pearl Lady | Roxane Barlow | Replacement Performer |
+| Dexter; Ensemble; Officer; Speed Tappist | Tripp Hanson | Replacement Performer |
+| Dishwasher; Ensemble; Bun Foo; Ching Ho | Richard Feng Zhu | Replacement Performer |
+| Dishwasher; Ensemble; George Gershwin; Jimmy Smith; Mr. Trevor Graydon | Joey Sorge | Replacement Performer |
+| Dishwasher; Ensemble; Jimmy Smith; Mr. Trevor Graydon | Cheyenne Jackson | Replacement Performer |
+| Dishwasher; Ensemble; Jimmy Smith; Mr. Trevor Graydon; Rodney | Matt Farnsworth | Replacement Performer |
+| Dishwasher; Ensemble; One of Muzzy's Boys | Matt Wall | Replacement Performer |
+| Dishwasher; Ensemble; Rodney; Jimmy Smith | Darren Ritchie | Replacement Performer |
+| Ensemble | Leah Horowitz | Replacement Performer |
+| Ensemble | Joni Michelle | Replacement Performer |
+| Ensemble; Ethel Peas | Jessica Dillan | Replacement Performer |
+| Ensemble; Gloria; Bun Foo | Kim Varhola | Replacement Performer |
+| Ensemble; Lucille; Millie Dillmount | Emily Rozek | Replacement Performer |
+| Ensemble; Lucille; Miss Dorothy Brown | Megan McGinnis | Replacement Performer |
+| Ensemble; One of Muzzy's Boys | Davis Kirby | Replacement Performer |
+| Ensemble; One of Muzzy's Boys | Eric Jackson | Replacement Performer |
+| Ensemble; One of Muzzy's Boys | Jason Gilman | Replacement Performer |
+| Ensemble; One of Muzzy's Boys; Ensemble | Paul Canaan | Replacement Performer |
+| Ensemble; One of Muzzy's Boys; Ensemble | Charlie Brumbly | Replacement Performer |
+| Ensemble; One of Muzzy's Boys; Speed Tappist; The Letch | Robert M Armitage | Replacement Performer |
+| Ensemble; One of Muzzy's Boys; Swing | David Spangenthal | Replacement Performer |
+| Ensemble; The Pearl Lady | Shannon Hammons | Replacement Performer |
+| Gloria; Swing | Michelle O'Steen | Replacement Performer |
+| Mrs. Meers | Anne L Nathan | Replacement Performer |
+| Muzzy Van Hossmere | Teresa Burrell | Replacement Performer |
+| One of Muzzy's Boys | David Eggers | Replacement Performer |
+| Speed Tappist; Dishwasher | Meredith Vieira | Replacement Performer |
+| Swing | Kevin Bernard | Replacement Performer |
+| The Letch | Noah Racey | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Charles Descarfino |
+| Associate Conductor | Lawrence Goldberg, Lawrence Yurman |
+| Conductor | Michael Rafter |
+| Dance Music Arrangements | David Chase |
+| Music Supervisor | Michael Rafter |
+| Musical Director | Michael Rafter |
+| Orchestrations | Doug Besterman, Ralph Burns |
+| Vocal Arrangements | Jeanine Tesori |
 | assistant conductor | Charles Descarfino |
 | associate conductor | Larry Goldberg |
 | composer | Jeanine Tesori |
@@ -1329,6 +2199,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Paul Dobie |
+| Associate Choreographer | Noah Racey, Rebecca Timms |
+| Choreographer | Rob Ashford |
+| Director | Michael Mayer |
 | assistant director | Paul Dobie |
 | assistant to the choreographer | Jim Augustine |
 | associate choreographer | Rebecca Timms |
@@ -1339,6 +2213,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Christine Field, Eden Miller, Kevin Brainerd, Michael McAleer |
+| Assistant Lighting Designer | Hilary Manners |
+| Assistant Lighting Designer / Slide Artist | Michelle Habeck |
+| Assistant Scenic Designer | Robert Bissinger, Zachary Borovay |
+| Assistant Sound Designer | Jason Strangfeld |
+| Assistant Wig Designer | Amy Solomon |
+| Associate Costume Designer | Markas Henry |
+| Associate Lighting Designer | Karen Spahn |
+| Associate Lighting Designer / Automated Lights Consultant | Warren Flynn |
+| Associate Scenic Designer | Robert John Andrusko |
+| Costume Design | Martin Pakledinaz |
+| Hair Design | Paul Huntley |
+| Lighting Design | Donald Holder |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | David Gallo |
+| Sound Design | Jon Weston |
 | assistant costume designer | Eden Miller |
 | assistant lighting designer | Hilary Manners |
 | assistant scenic designer | Zak Borovay |
@@ -1358,6 +2248,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Dean Strober, Seth Marquette |
+| Associate Producer | Clear Channel Entertainment, Kristin Caskey, Mike Isaacson |
+| Casting | Jim Carnahan |
+| Company Manager | Jim Brandeberry, Ken Davenport |
+| General Manager | Nina Lannan Associates |
+| General Press Representative | Barlow Hartman |
+| Marketing | TMG - The Marketing Group |
+| Original Producer | LaJolla Playhouse |
+| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
+| Producer | Dori Berinstein, Dramatic Forces, Fox Theatricals, Hal Luftig, Independent Presenters Network, James L Nederlander, Jennifer Manocherian, John York Noble, Libby Adler Mages, Mari Glick, Michael Leavitt, Stewart F Lane, Whoopi Goldberg |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Dean Strober |
 | assistant to the producer | Bonnie Comley |
@@ -1374,6 +2275,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Charles Underhill |
+| Production Manager | Smitty/Theatersmith, Inc. |
+| Production Stage Manager | Bonnie L Becker |
+| Stage Manager | Charlene Speyerer, Pat Sosnow |
 | assistant stage manager | Charles Underhill |
 | production manager | Theatresmith Inc |
 | production stage manager | Bonnie L Becker |
@@ -1381,12 +2286,37 @@ No understudies, standbys or swings recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Raymond Kilday |
+| Cello | Anik Oulianine, Stephanie Cummins |
+| Drums | Warren Odze |
+| French Horn | Brad Gemeinhardt |
+| Guitar | Jack Cavari |
+| Harp | Emily Mitchell |
+| Percussion | Charles Descarfino |
+| Piano | Lawrence Goldberg, Lawrence Yurman |
+| Trombone | Jeffrey Nelson, Larry Farrell |
+| Trumpet | Brian O'Flaherty, Craig Johnson, Glenn Drewes |
+| Violin | Belinda Whitney, Eric DeGioia, Karl Kawahara, Laura Oatts, Mary Whitaker |
+| Woodwinds | Allen Won, Dan Willis, Lawrence Feldman, Walt Weiskopf |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Dick Scanlan, Richard Morris |
+| Dance Captain | David Eggers |
+| Featured Songs | James Van+Heusen, Jay Thompson, Peter Ilyich Tchaikovsky, Rida Johnson Young, Sammy Cahn, Sir Arthur Sullivan, W S Gilbert, Walter Donaldson |
+| Featured Songs ("I'm Falling in Love with Someone") | Victor Herbert |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | John Miller |
+| New Lyrics | Dick Scanlan |
+| New Music | Jeanine Tesori |
+| Original Story and Screenplay for the Universal Pictures Film | Richard Morris |
+| Production Photographer | Joan Marcus |
+| Rehearsal Pianist | Lawrence Yurman |
+| Technical Supervisor | Smitty/Theatersmith, Inc. |
 | dance captain | David Eggers |
 | music preparation | Emily Grishman Music Preparation |
 | musical coordinator | John Miller |
@@ -1448,13 +2378,9 @@ At Sincere Trust, Millie tells the other stenographers that …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

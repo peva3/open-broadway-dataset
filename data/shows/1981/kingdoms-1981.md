@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-12-03"
   opening: "1981-12-13"
   closing: "1981-12-27"
 counts:
-  previews: null
+  previews: 8
   performances: 17
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1981-12-13"
       end: "1981-12-27"
@@ -135,12 +135,99 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Monk; Tailor"
+      performer: "Arthur Burns"
+      person_id: "6887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Domestic; Javel; Soldier"
+      performer: "Ralph Drischell"
+      person_id: "91046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maurice; Soldier"
+      performer: "Alex Hyde White"
+      person_id: "2500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "DuBois; Monk; Soldier"
+      performer: "Stephen Stout"
+      person_id: "101409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Domestic; Monk; Soldier"
+      performer: "Joe Zaloom"
+      person_id: "56558"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Emperor Napoleon I"
+      performer: "Arthur Burns"
+      person_id: "6887"
+      covers: null
+      start: null
+      end: null
+    - character: "Pope Pius VII"
+      performer: "George Morfogen"
+      person_id: "39150"
+      covers: null
+      start: null
+      end: null
+    - character: "Empress Josephine"
+      performer: "Etain O'Malley"
+      person_id: "31908"
+      covers: null
+      start: null
+      end: null
+    - character: "Emperor Napoleon I"
+      performer: "Michael Tolaydo"
+      person_id: "79234"
+      covers: null
+      start: null
+      end: null
+    - character: "Cardinal Fesch"
+      performer: "Ralph Drischell"
+      person_id: "91046"
+      covers: null
+      start: null
+      end: null
+    - character: "Cardinal Consalvi"
+      performer: "Donald Linahan"
+      person_id: "24303"
+      covers: null
+      start: null
+      end: null
+    - character: "Radet"
+      performer: "Stephen Stout"
+      person_id: "101409"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Porta"
+      performer: "Joe Zaloom"
+      person_id: "56558"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Paul Giovanni"
+      person_id: "87642"
+    - department: "direction"
+      role: "Director"
       name: "Paul Giovanni"
       person_id: "87642"
     - department: "design"
@@ -167,6 +254,30 @@ people:
       role: "lighting designer"
       name: "Paul Gallo"
       person_id: "87618"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Chuck London"
+      person_id: "18221"
+    - department: "design"
+      role: "Wig Design"
+      name: "Joe Blitz"
+      person_id: "56241"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Joe Blitz"
+      person_id: "56241"
   producers:
     - role: "associate producer"
       name: "Dana Matthow"
@@ -174,6 +285,12 @@ people:
     - role: "producer"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Associate Producer"
+      name: "Dana Matthow"
+      person_id: "20802"
   crew:
     - role: "stage manager"
       name: "Johnna Murray"
@@ -181,6 +298,12 @@ people:
     - role: "production stage manager"
       name: "Tom Aberger"
       person_id: "105271"
+    - role: "Production Stage Manager"
+      name: "Tom Aberger"
+      person_id: "105271"
+    - role: "Stage Manager"
+      name: "Johnna Murray"
+      person_id: "58890"
   orchestra: []
   replacements: []
 box_office:
@@ -212,12 +335,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -236,19 +356,20 @@ sources:
 
 # Kingdoms
 
-*Original play · opened 13 December 1981 at the Cort Theatre (Broadway), New York*
+*Original play · opened 13 December 1981 at the Cort Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1981-12-13 |
-| Previewed from | — |
+| Previewed from | 1981-12-03 |
+| Previews | 8 |
 | Closed | 1981-12-27 |
 | Performances | 17 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -261,14 +382,19 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Cardinal Consalvi | Thomas Barbour |
 | Cardinal Fesch | George Morfogen |
+| Domestic; Javel; Soldier | Ralph Drischell |
+| Domestic; Monk; Soldier | Joe Zaloom |
 | Dr. Porta | Charles White |
+| DuBois; Monk; Soldier | Stephen Stout |
 | Emperor Napoleon I | Armand Assante |
 | Empress Josephine | Etain O'Malley |
 | Empress Josephine | Maria Tucci |
 | Javel | Ralph Drischell |
+| Maurice; Soldier | Alex Hyde White |
 | Monk | Stephen Stout |
 | Monk | Joe Zaloom |
 | Monk | Arthur Burns |
+| Monk; Tailor | Arthur Burns |
 | Papal Chamberlain | Donald Linahan |
 | Pope Pius VII | Roy Dotrice |
 | Radet | Michael Tolaydo |
@@ -279,7 +405,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cardinal Consalvi | Donald Linahan | Understudy/Swing |
+| Cardinal Fesch | Ralph Drischell | Understudy/Swing |
+| Dr. Porta | Joe Zaloom | Understudy/Swing |
+| Emperor Napoleon I | Arthur Burns | Understudy/Swing |
+| Emperor Napoleon I | Michael Tolaydo | Understudy/Swing |
+| Empress Josephine | Etain O'Malley | Understudy/Swing |
+| Pope Pius VII | George Morfogen | Understudy/Swing |
+| Radet | Stephen Stout | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -289,12 +428,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Giovanni |
 | director | Paul Giovanni |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Lighting Design | Paul Gallo |
+| Make-Up Design | Joe Blitz |
+| Scenic Design | David Hays |
+| Sound Design | Chuck London |
+| Wig Design | Joe Blitz |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Paul Gallo |
 | make-up designer | Joe Blitz |
@@ -306,6 +452,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Dana Matthow |
+| Casting | Marjorie Martin |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | Elliot Martin |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Dana Matthow |
 | casting | Marjorie Martin |
@@ -317,6 +469,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Tom Aberger |
+| Stage Manager | Johnna Murray |
 | production stage manager | Tom Aberger |
 | stage manager | Johnna Murray |
 
@@ -328,6 +482,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Creative Consultant | Father Tex Violet |
+| Photographer | Peter Cunningham |
+| Poster Design | Gilbert Lesser |
+| Writer | Edward Sheehan |
 | creative consultant | Tex Violet |
 | playwright | Edward Sheehan |
 | production photographer | Peter Cunningham |
@@ -351,8 +509,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -360,7 +516,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

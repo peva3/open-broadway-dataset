@@ -13,13 +13,13 @@ dates:
   opening: "2012-04-23"
   closing: "2012-07-01"
 counts:
-  previews: null
-  performances: 0
+  previews: 21
+  performances: 80
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2012-04-23"
       end: "2012-07-01"
@@ -79,7 +79,80 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Rita Lyons"
+      performer: "Linda Lavin"
+      person_id: "67778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Lyons"
+      performer: "Dick Latessa"
+      person_id: "23494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curtis Lyons"
+      performer: "Michael Esper"
+      person_id: "78638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charlie Hofheimer"
+      person_id: "17216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lisa Lyons"
+      performer: "Kate Jennings Grant"
+      person_id: "62056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Brenda Pressley"
+      person_id: "12725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brian"
+      performer: "Gregory Wooddell"
+      person_id: "42017"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Curtis Lyons; Brian"
+      performer: "Richard Gallagher"
+      person_id: "92748"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben Lyons"
+      performer: "Tim Jerome"
+      person_id: "pbp-timjerome"
+      covers: null
+      start: null
+      end: null
+    - character: "Lisa Lyons; Nurse"
+      performer: "Eva Kaminsky"
+      person_id: "32613"
+      covers: null
+      start: null
+      end: null
+    - character: "Curtis Lyons; Brian"
+      performer: "John Wernke"
+      person_id: "58815"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,6 +160,18 @@ people:
       role: "director"
       name: "Mark Brokaw"
       person_id: "74594"
+    - department: "direction"
+      role: "Director"
+      name: "Mark Brokaw"
+      person_id: "74594"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Sam Pinkleton"
+      person_id: "98172"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
     - department: "design"
       role: "scenic designer"
       name: "Allen Moyer"
@@ -103,6 +188,50 @@ people:
       role: "costume designer"
       name: "Michael Krass"
       person_id: "78863"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Original Music and Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Brenda Abbandandolo"
+      person_id: "pbp-brendaabbandandolo"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Travis McHale"
+      person_id: "pbp-travismchale"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Emma Wilk"
+      person_id: "30924"
+    - department: "design"
+      role: "Linda Lavin's Make-up Design"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Linda Lavin's Hair Design"
+      name: "Antonio Soddu"
+      person_id: "6380"
   producers:
     - role: "associate producer"
       name: "Jonathan Tessero"
@@ -110,7 +239,19 @@ people:
     - role: "producer"
       name: "Kathleen K Johnson"
       person_id: "62494"
-  crew: []
+    - role: "Producer"
+      name: "Kathleen K Johnson"
+      person_id: "62494"
+    - role: "Associate Producer"
+      name: "Jonathan Tessero"
+      person_id: "59208"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Robert Bennett"
+      person_id: "93759"
+    - role: "Stage Manager"
+      name: "Lois Griffing"
+      person_id: "68329"
   orchestra: []
   replacements: []
 box_office:
@@ -221,12 +362,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -252,7 +390,7 @@ sources:
 
 # The Lyons
 
-*Original play · opened 23 April 2012 at the Cort Theatre (Broadway), New York*
+*Original play · opened 23 April 2012 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -264,11 +402,12 @@ The Lyons is a play by Nicky Silver. The play first ran Off-Broadway in 2011 and
 | --- | --- |
 | Opened | 2012-04-23 |
 | Previewed from | 2012-04-05 |
+| Previews | 21 |
 | Closed | 2012-07-01 |
-| Performances | unknown |
+| Performances | 80 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -279,6 +418,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Ben Lyons | Dick Latessa |
+| Brian | Gregory Wooddell |
+| Curtis Lyons | Michael Esper |
+| Lisa Lyons | Kate Jennings Grant |
+| Nurse | Brenda Pressley |
 | Nurse | Eva Kaminsky |
 | Performer | Brenda Pressley |
 | Performer | Dick Latessa |
@@ -286,12 +430,23 @@ No pre-Broadway engagement recorded.
 | Performer | Kate Jennings Grant |
 | Performer | Linda Lavin |
 | Performer | Michael Esper |
+| Rita Lyons | Linda Lavin |
+| Unnamed role | Charlie Hofheimer |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben Lyons | Tim Jerome | Understudy/Swing |
+| Curtis Lyons; Brian | John Wernke | Understudy/Swing |
+| Curtis Lyons; Brian | Richard Gallagher | Understudy/Swing |
+| Lisa Lyons; Nurse | Eva Kaminsky | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -301,12 +456,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Sam Pinkleton |
+| Director | Mark Brokaw |
+| Fight Director | Thomas Schall |
 | director | Mark Brokaw |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Brenda Abbandandolo |
+| Assistant Lighting Designer | Travis McHale |
+| Assistant Set Designer | Warren Karp |
+| Assistant Sound Designer | Emma Wilk |
+| Associate Sound Designer | David Sanderson |
+| Costume Design | Michael Krass |
+| Lighting Design | David Lander |
+| Linda Lavin's Hair Design | Antonio Soddu |
+| Linda Lavin's Make-up Design | J Roy Helland |
+| Original Music and Sound Design | David Van+Tieghem |
+| Scenic Design | Allen Moyer |
 | costume designer | Michael Krass |
 | lighting designer | "iii" David Lander |
 | scenic designer | Allen Moyer |
@@ -316,13 +485,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | AKA |
+| Associate Producer | Jonathan Tessero |
+| Casting | Henry Russell Bergstein |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Sam+Rudy+Media+Relations |
+| Press Representative | Sam Rudy, Shane Marshall Brown |
+| Producer | Kathleen K Johnson |
 | associate producer | Jonathan Tessero |
 | press associate | Shane Marshall Brown |
 | producer | Kathleen K Johnson |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Robert Bennett |
+| Stage Manager | Lois Griffing |
 
 ## Orchestra
 
@@ -332,6 +511,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Digital and Interactive | AKA |
+| Original Production | Vineyard Theatre |
+| Playwright | Nicky Silver |
+| Production Management | Aurora Productions |
+| Production Photographer | Carol Rosegg |
 | playwright | Nicky Silver |
 
 ## Box Office
@@ -371,13 +555,9 @@ Ben Lyons is in a hospital where he is dying from cancer. His family gathers aro
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

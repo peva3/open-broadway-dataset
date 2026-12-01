@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-11-11"
   opening: "2000-11-16"
   closing: "2001-05-20"
 counts:
-  previews: null
+  previews: 6
   performances: 184
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2000-11-16"
       end: "2001-05-20"
@@ -37,12 +37,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Agnus Angst; Brandy; Chrissy; Edie; Kate; Lily; Lud; Lynn; Marge; Marie; Paul; Tina; Trudy"
+      performer: "Lily Tomlin"
+      person_id: "67671"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jane Wagner"
+      person_id: "52792"
+    - department: "direction"
+      role: "Director"
       name: "Jane Wagner"
       person_id: "52792"
     - department: "design"
@@ -57,6 +68,34 @@ people:
       role: "sound designer"
       name: "Tom Clark"
       person_id: "105334"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Clark"
+      person_id: "105334"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
+    - department: "design"
+      role: "Assistant to the Set Designer"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Assistant to the Set Designer"
+      name: "Joanie Schlafer"
+      person_id: "56071"
+    - department: "design"
+      role: "Assistant to the Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
   producers:
     - role: "producer"
       name: "Lily Tomlin"
@@ -64,8 +103,20 @@ people:
     - role: "producer (in association with)"
       name: "Seattle Repertory Theatre"
       person_id: "99181"
+    - role: "Co-Producer"
+      name: "Janet Beroza"
+      person_id: "52833"
+    - role: "Producer"
+      name: "Tomlin and Wagner Theatricalz"
+      person_id: "pbp-tomlinandwagnertheatricalz"
+    - role: "Producer"
+      name: "Lily Tomlin"
+      person_id: "67671"
   crew:
     - role: "stage manager"
+      name: "Ilyse Bosch"
+      person_id: "48170"
+    - role: "Stage Manager"
       name: "Ilyse Bosch"
       person_id: "48170"
   orchestra: []
@@ -256,7 +307,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
@@ -285,7 +335,7 @@ sources:
 
 # The Search for Signs of Intelligent Life in the Universe
 
-*Revival production · opened 16 November 2000 at the Booth Theatre (Broadway), New York*
+*Revival production · opened 16 November 2000 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -298,12 +348,13 @@ A film version was directed by John Bailey and edited by Sally Menke, and stays 
 | Field | Value |
 | --- | --- |
 | Opened | 2000-11-16 |
-| Previewed from | — |
+| Previewed from | 2000-11-11 |
+| Previews | 6 |
 | Closed | 2001-05-20 |
 | Performances | 184 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -314,6 +365,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Agnus Angst; Brandy; Chrissy; Edie; Kate; Lily; Lud; Lynn; Marge; Marie; Paul; Tina; Trudy | Lily Tomlin |
 | Chrissy | Lily Tomlin |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -321,6 +373,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -330,12 +386,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jane Wagner |
 | director | Jane Wagner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Set Designer | Joanie Schlafer, Todd Potter |
+| Assistant to the Sound Designer | Nevin Steinberg |
+| Associate Lighting Designer | Benjamin Pearcy |
+| Lighting Design | Ken Billington |
+| Sound Design | Mark Bennett, Tom Clark |
 | lighting designer | Ken Billington |
 | scenic designer | Klara Zieglerova |
 | sound designer | Tom Clark |
@@ -344,6 +406,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant to the General Managers | Patrick Catullo |
+| Co-Producer | Janet Beroza |
+| Company Manager | Susan Sampliner |
+| General Manager | 321 Theatrical Management |
+| Marketing Consultant | Cheryl Sue Dolby |
+| Ms. Tomlin's Press Representative | PMK-BNC |
+| Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Wayne Wolfe |
+| Producer | Lily Tomlin, Tomlin and Wagner Theatricalz |
 | advertising | Inc. Serino Coyne |
 | company manager | Susan Sampliner |
 | marketing consultant | Cheryl Sue Dolby |
@@ -355,6 +426,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Ilyse Bosch |
 | stage manager | Ilyse Bosch |
 
 ## Orchestra
@@ -365,6 +437,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Author | Jane Wagner |
+| Dialect Coach | Robert Easton |
+| In Association with | McCarter Theatre, Seattle Repertory Theatre |
+| Production Photos | Carol Rosegg |
+| Production Supervisor | Janet Beroza |
+| Set Design | Klara Zieglerova |
 | playwright | Jane Wagner |
 | production supervisor | Janet Beroza |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -406,7 +484,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.

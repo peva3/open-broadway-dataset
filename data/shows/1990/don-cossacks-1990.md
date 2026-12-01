@@ -448,6 +448,10 @@ people:
       role: "conductor"
       name: "Boris Ogurtsov"
       person_id: "12499"
+    - department: "music"
+      role: "Conductor"
+      name: "Boris Ogurtsov"
+      person_id: "12499"
     - department: "direction"
       role: "artistic director"
       name: "Anatoly Kvasov"
@@ -456,16 +460,62 @@ people:
       role: "choreographer"
       name: "B Kosovoy"
       person_id: "7939"
+    - department: "direction"
+      role: "Choreographer"
+      name: "M. Godenko"
+      person_id: "pbp-mgodenko"
+    - department: "direction"
+      role: "Choreographer"
+      name: "A Khmelnitsky"
+      person_id: "pbp-akhmelnitsky"
+    - department: "direction"
+      role: "Choreographer"
+      name: "B Kosovoy"
+      person_id: "7939"
+    - department: "direction"
+      role: "Choreographer"
+      name: "G. Klokov"
+      person_id: "pbp-gklokov"
+    - department: "direction"
+      role: "Choreographer"
+      name: "V. Kopylov"
+      person_id: "pbp-vkopylov"
+    - department: "direction"
+      role: "Choreographer"
+      name: "G. Galperin"
+      person_id: "pbp-ggalperin"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Anatoly Kvasov"
+      person_id: "4495"
+    - department: "direction"
+      role: "Administrative Director"
+      name: "Vladimir Kravchenko"
+      person_id: "pbp-vladimirkravchenko"
     - department: "design"
       role: "costume designer"
+      name: "Paulina Korotkova"
+      person_id: "88215"
+    - department: "design"
+      role: "Costume Design"
       name: "Paulina Korotkova"
       person_id: "88215"
   producers:
     - role: "producer"
       name: "James M Nederlander"
       person_id: "51839"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "ICM Artists"
+      person_id: "pbp-icmartists"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "Executive Producer for the Nederlander Organization"
+      performer: "Peter H Russell"
+      person_id: "89199"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -502,7 +552,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -529,6 +578,7 @@ sources:
 | --- | --- |
 | Opened | 1990-01-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1990-02-04 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -609,10 +659,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Boris Ogurtsov |
 | composer | Boris Ogurtsov |
 | conductor | Boris Ogurtsov |
 
@@ -620,6 +675,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Administrative Director | Vladimir Kravchenko |
+| Artistic Director | Anatoly Kvasov |
+| Choreographer | A Khmelnitsky, B Kosovoy, G. Galperin, G. Klokov, M. Godenko, V. Kopylov |
 | artistic director | Anatoly Kvasov |
 | choreographer | B Kosovoy |
 
@@ -627,12 +685,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paulina Korotkova |
 | costume designer | Paulina Korotkova |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | ICM Artists, James M Nederlander |
 | producer | James M Nederlander |
 
 ## Stage Crew
@@ -641,12 +701,22 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Executive Producer for the Nederlander Organization | Peter H Russell |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Balletmaster | Viktor Alekseyenko |
+| Choirmaster | Ludmila Melnichenko |
+| Featured Music | Boris Ogurtsov |
+| Featured Songs with Lyrics | B. Kulikov |
+| Featuring Music | B. Kornev |
+| Music Arrangements | Aleksandr Mischenko, Anatoly Kvasov, Andrei Golsky, Boris Ogurtsov, Raisa Kvasova |
+| Musician | Aleksandr Mischenko, Anatoly Luzhnitsky, Andrei Golsky, Boris Udalikh, Evgeny Krimsky, Gennady Kayevsky, Georghi Boldyriev, Igor Chernitsin, Igor Pertsov, Sergei Abrosimov, Sergei Perlik, Vasily Barsukov, Viktor Abramenko, Viktor Kozhemiakin |
+| Principal Folklorist | Raisa Kvasova |
 | musician | Boris Udalikh |
 | theatre owner / operator | The Messrs Nederlander |
 
@@ -670,7 +740,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

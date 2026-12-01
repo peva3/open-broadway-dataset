@@ -227,8 +227,15 @@ people:
       role: "director"
       name: "Pascal Biancardo"
       person_id: "86750"
+    - department: "direction"
+      role: "Director"
+      name: "Pascal Biancardo"
+      person_id: "86750"
   producers:
     - role: "producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Producer"
       name: "Walter Hartwig"
       person_id: "109098"
   crew: []
@@ -296,6 +303,7 @@ sources:
 | --- | --- |
 | Opened | 1931-05-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-05-11 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -345,6 +353,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -353,6 +365,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Pascal Biancardo |
 | director | Pascal Biancardo |
 
 ## Design
@@ -363,6 +376,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Walter Hartwig |
 | producer | Walter Hartwig |
 
 ## Stage Crew
@@ -377,6 +391,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Pascal Biancardo, Thomas Malloy |
 | playwright | Thomas Malloy |
 
 ## Box Office

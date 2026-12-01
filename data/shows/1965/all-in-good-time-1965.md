@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-02-15"
   opening: "1965-02-18"
   closing: "1965-03-27"
 counts:
-  previews: null
+  previews: 4
   performances: 44
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Violet Fitton"
+      performer: "Carol Booth"
+      person_id: "14675"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Thompson; Leslie Piper; Uncle Fred"
+      performer: "Ralph Drischell"
+      person_id: "91046"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Fitton"
+      performer: "John Karlen"
+      person_id: "57860"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucy Fitton"
+      performer: "Rosalind Ross"
+      person_id: "95988"
+      covers: null
+      start: null
+      end: null
+    - character: "Liz Piper; Molly Thompson"
+      performer: "Diana Webster"
+      person_id: "23329"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,8 +166,20 @@ people:
       role: "director"
       name: "Donald McWhinnie"
       person_id: "24332"
+    - department: "direction"
+      role: "Director"
+      name: "Donald McWhinnie"
+      person_id: "24332"
     - department: "design"
       role: "costume designer"
+      name: "Peter Harvey"
+      person_id: "89213"
+    - department: "design"
+      role: "English Production Designer"
+      name: "Alan Tagg"
+      person_id: "1944"
+    - department: "design"
+      role: "Costume Designer"
       name: "Peter Harvey"
       person_id: "89213"
   producers:
@@ -147,11 +189,29 @@ people:
     - role: "producer (in association with)"
       name: "John Boulting"
       person_id: "56938"
+    - role: "Producer"
+      name: "David Susskind"
+      person_id: "22330"
+    - role: "Producer"
+      name: "Daniel Melnick"
+      person_id: "21007"
+    - role: "Producer"
+      name: "Joseph E Levine"
+      person_id: "59560"
+    - role: "Associate Producer"
+      name: "Robert L Livingston"
+      person_id: "94369"
   crew:
     - role: "production stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
     - role: "stage manager"
+      name: "Walter Plinge"
+      person_id: "109260"
+    - role: "Production Stage Manager"
+      name: "Marnel Sumner"
+      person_id: "74908"
+    - role: "Stage Manager"
       name: "Walter Plinge"
       person_id: "109260"
   orchestra: []
@@ -215,11 +275,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -255,7 +312,8 @@ All in Good Time is a comic play by Bill Naughton based on his 1961 Armchair The
 | Field | Value |
 | --- | --- |
 | Opened | 1965-02-18 |
-| Previewed from | — |
+| Previewed from | 1965-02-15 |
+| Previews | 4 |
 | Closed | 1965-03-27 |
 | Performances | 44 |
 | Intermissions | 0 |
@@ -290,7 +348,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur Fitton | John Karlen | Understudy/Swing |
+| Joe Thompson; Leslie Piper; Uncle Fred | Ralph Drischell | Understudy/Swing |
+| Liz Piper; Molly Thompson | Diana Webster | Understudy/Swing |
+| Lucy Fitton | Rosalind Ross | Understudy/Swing |
+| Violet Fitton | Carol Booth | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -300,18 +368,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Donald McWhinnie |
 | director | Donald McWhinnie |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Peter Harvey |
+| English Production Designer | Alan Tagg |
 | costume designer | Peter Harvey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Robert L Livingston |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | Daniel Melnick, David Susskind, Joseph E Levine |
 | press representative | Nat Dorfman |
 | producer | David Susskind |
 | producer (in association with) | John Boulting |
@@ -320,6 +394,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Marnel Sumner |
+| Stage Manager | Walter Plinge |
 | production stage manager | Marnel Sumner |
 | stage manager | Walter Plinge |
 
@@ -331,6 +407,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting and American Production Supervisor | Tharon Musser |
+| Produced In Association With | John Boulting, Roy Boulting |
+| Writer | Bill Naughton |
 | playwright | Bill Naughton |
 
 ## Box Office
@@ -358,14 +437,12 @@ Teenage newlyweds living with the groom's parents, have difficulties consummatin
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

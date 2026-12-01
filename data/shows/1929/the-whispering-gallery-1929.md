@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-02-11"
-  closing: null
+  closing: "1929-04-01"
 counts:
   previews: null
   performances: 79
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1929-02-11"
-      end: null
+      end: "1929-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -100,12 +100,22 @@ people:
       start: null
       end: null
       note: null
+    - character: "Martin Condell; Robert Condell"
+      performer: "Hugh Miller"
+      person_id: "47711"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "EE Clive"
+      person_id: "26272"
+    - role: "Producer"
       name: "EE Clive"
       person_id: "26272"
   crew: []
@@ -144,7 +154,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -174,12 +183,13 @@ sources:
 | --- | --- |
 | Opened | 1929-02-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-04-01 |
 | Performances | 79 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -195,6 +205,7 @@ No pre-Broadway engagement recorded.
 | Jim Stowell | Harry McNaughton |
 | Jim Stowell | Olga Katzin |
 | Lady Elliot | Bertha Belmore |
+| Martin Condell; Robert Condell | Hugh Miller |
 | Morgan | Charles Warburton |
 | Robert Condell | Hugh Miller |
 | Sir Hugh Elliot | Charles Esdale |
@@ -205,6 +216,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -222,6 +237,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | EE Clive |
 | producer | EE Clive |
 
 ## Stage Crew
@@ -236,6 +252,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Percy Robinson, Terence De Marney |
 | playwright | Percy Robinson |
 
 ## Box Office
@@ -256,7 +273,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

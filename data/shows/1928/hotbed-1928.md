@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Prof. Stanton"
+      performer: "Charles S Abbe"
+      person_id: "16926"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,7 +122,18 @@ people:
       role: "director"
       name: "Brock Pemberton"
       person_id: "13045"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Brock Pemberton"
+      person_id: "13045"
+    - department: "direction"
+      role: "Director"
+      name: "Antoinette Perry"
+      person_id: "pbp-antoinetteperry"
+  producers:
+    - role: "Producer"
+      name: "Brock Pemberton"
+      person_id: "13045"
   crew: []
   orchestra: []
   replacements: []
@@ -182,6 +200,7 @@ sources:
 | --- | --- |
 | Opened | 1928-11-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 19 |
 | Intermissions | 0 |
@@ -206,6 +225,7 @@ No pre-Broadway engagement recorded.
 | Louis Willard | William Faversham |
 | Prof. Clark | Carl Anthony |
 | Prof. Kimball | Leigh Lovel |
+| Prof. Stanton | Charles S Abbe |
 | Prof. Staton | Charles Abbe |
 | Reverend David Rushbrook | William Ingersoll |
 
@@ -215,6 +235,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -223,6 +247,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Antoinette Perry, Brock Pemberton |
 | director | Brock Pemberton |
 
 ## Design
@@ -231,7 +256,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Brock Pemberton |
 
 ## Stage Crew
 
@@ -245,6 +272,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Paul Osborn |
 | playwright | Paul Osborn |
 
 ## Box Office

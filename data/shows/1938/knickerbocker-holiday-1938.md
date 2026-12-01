@@ -268,6 +268,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "DePeyster"
+      performer: "Charles Arnt"
+      person_id: "15905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anthony Corlear"
+      performer: "Harry Meehan"
+      person_id: "44236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Washington Irving"
+      performer: "Ray Middleton"
+      person_id: "99438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roosevelt; Vanderbilt"
+      performer: "Francis Pierlot"
+      person_id: "35063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tienhoven"
+      performer: "Mark Smith"
+      person_id: "82779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roosevelt; Vanderbilt"
+      performer: "George Watts"
+      person_id: "39590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Albert Allen"
+      person_id: "1996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New Amsterdam"
+      performer: "Jane Brotherton"
+      person_id: "52491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New Amsterdam"
+      performer: "Helen Carroll"
+      person_id: "45057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New Amsterdam"
+      performer: "Margaret MacLaren"
+      person_id: "72540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New Amsterdam"
+      performer: "Ruth Mamel"
+      person_id: "97289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New Amsterdam"
+      performer: "William Marel"
+      person_id: "111123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Warde Peters"
+      person_id: "109450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New Amsterdam"
+      performer: "Rufus Smith"
+      person_id: "96853"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -288,14 +386,49 @@ people:
       role: "lyricist"
       name: "Maxwell Anderson"
       person_id: "77521"
+    - department: "music"
+      role: "Musical Director"
+      name: "Maurice Abravanel"
+      person_id: "77094"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Kurt Weill"
+      person_id: "64241"
     - department: "direction"
       role: "director (staging)"
       name: "Joshua Logan"
       person_id: "60363"
+    - department: "direction"
+      role: "Staging"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Carl Randall"
+      person_id: "14360"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Edwin Denby"
+      person_id: "pbp-edwindenby"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Bevan"
+      person_id: "35223"
   producers:
     - role: "producer"
       name: "Playwrights' Company"
       person_id: "90254"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "stage manager"
       name: "Alan Anderson"
@@ -303,8 +436,18 @@ people:
     - role: "assistant stage manager"
       name: "Amy Jane London"
       person_id: "4380"
+    - role: "Stage Manager"
+      name: "Alan Anderson"
+      person_id: "1747"
+    - role: "Assistant Stage Manager"
+      name: "Amy Jane London"
+      person_id: "4380"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Carl Nicholas"
+      person_id: "14348"
+      character: "Citizen of New Amsterdam"
 box_office:
   source: null
   first_week: null
@@ -375,6 +518,7 @@ The musical is set in 1647 Manhattan, at the time of the arrival of Peter Stuyve
 | --- | --- |
 | Opened | 1938-10-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-03-11 |
 | Performances | 168 |
 | Intermissions | 1 |
@@ -390,13 +534,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Anthony Corlear | Harry Meehan |
 | Brom Broeck | Richard Kollmar |
+| Citizen of New Amsterdam | William Marel |
 | Citizen of New Amsterdam | William Wahlert |
 | Citizen of New Amsterdam | Carol Dies |
 | Citizen of New Amsterdam | Erika Zaranova |
+| Citizen of New Amsterdam | Helen Carroll |
+| Citizen of New Amsterdam | Jane Brotherton |
+| Citizen of New Amsterdam | Margaret MacLaren |
 | Citizen of New Amsterdam | Margaret Stewart |
 | Citizen of New Amsterdam | Robert Arnold |
 | Citizen of New Amsterdam | Robert Rounseville |
+| Citizen of New Amsterdam | Rufus Smith |
+| Citizen of New Amsterdam | Ruth Mamel |
+| DePeyster | Charles Arnt |
 | DeVries | John E Young |
 | Ensemble/Other Roles | Warde Peters |
 | Ensemble/Other Roles | William Marel |
@@ -414,15 +566,21 @@ No pre-Broadway engagement recorded.
 | General Poffenburgh | Donald Black |
 | Mistress Schermerhorn | Edith Angold |
 | Pieter Stuyvesant | Walter Huston |
+| Roosevelt; Vanderbilt | Francis Pierlot |
+| Roosevelt; Vanderbilt | George Watts |
 | Schermerhorn | Howard Freeman |
+| Soldier | Warde Peters |
+| Soldier | Albert Allen |
 | Soldier | Dow Fonda |
 | Soldier | Matthias Ammann |
 | Tenpin | Clarence Nordstrom |
+| Tienhoven | Mark Smith |
 | Tienhoven | Mark Smith |
 | Tina Tienhoven | Jeanne Madden |
 | Van Cortlandt, Jr. | Richard Cowdery |
 | Van Rensselaer | James Phillips |
 | Vanderbilt | George Watts |
+| Washington Irving | Ray Middleton |
 | Washington Irving | Ray Middleton |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -431,10 +589,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Citizen of New Amsterdam | Carl Nicholas | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Maurice Abravanel |
+| Orchestrations | Kurt Weill |
 | composer | Kurt Weill |
 | lyricist | Maxwell Anderson |
 | music arranger | Kurt Weill |
@@ -444,16 +610,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Carl Randall, Edwin Denby |
+| Director | Joshua Logan |
+| Staging | Joshua Logan |
 | director (staging) | Joshua Logan |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Frank Bevan |
+| Scenic Design | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Company Manager | William Schneider |
+| Press Representative | Phil Stevenson, William Fields |
+| Producer | The Playwrights' Company |
 | business manager | Victor Samrock |
 | company manager | William Schneider |
 | press representative | Phil Stevenson |
@@ -463,6 +639,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Amy Jane London |
+| Stage Manager | Alan Anderson |
 | assistant stage manager | Amy Jane London |
 | stage manager | Alan Anderson |
 
@@ -472,7 +650,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | Maxwell Anderson |
+| Music | Kurt Weill |
+| Music Arrangements | Kurt Weill |
+| Source Material (inspired by "Knickerbocker History of New York") | Washington Irving |
 
 ## Box Office
 

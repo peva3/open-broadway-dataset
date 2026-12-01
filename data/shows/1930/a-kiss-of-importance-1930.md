@@ -100,12 +100,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gilbert Laurent Courcel"
+      performer: "Montagu Love"
+      person_id: "81725"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Lionel Atwill"
+      person_id: "67895"
+    - department: "direction"
+      role: "Staging"
       name: "Lionel Atwill"
       person_id: "67895"
   producers:
@@ -115,6 +126,12 @@ people:
     - role: "producer (in association with)"
       name: "Inc. Erlanger Productions"
       person_id: "31401"
+    - role: "Producer"
+      name: "Arch Selwyn"
+      person_id: "6442"
+    - role: "Associated Producer"
+      name: "Erlanger Productions, Inc."
+      person_id: "pbp-erlangerproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -181,6 +198,7 @@ sources:
 | --- | --- |
 | Opened | 1930-12-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -202,6 +220,7 @@ No pre-Broadway engagement recorded.
 | Comte de Cerisay | Frank Henderson |
 | Fred | Johnnie Brewer |
 | Gardener | George Wright Jr. |
+| Gilbert Laurent Courcel | Montagu Love |
 | Gilbert Laurent Courcel | Montague Love |
 | Isabelle de Corquefon | Ann Andrews |
 | Mlle. Thomas | Alice Burrage |
@@ -213,6 +232,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -221,6 +244,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lionel Atwill |
 | director (staging) | Lionel Atwill |
 
 ## Design
@@ -231,6 +255,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Erlanger Productions, Inc. |
+| Producer | Arch Selwyn |
 | producer | Arch Selwyn |
 | producer (in association with) | Inc. Erlanger Productions |
 
@@ -246,6 +272,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | André Picard, H M Harwood |
+| Writer | Arthur Hornblow Jr. |
 | playwright | Arthur Hornblow Jr. |
 
 ## Box Office

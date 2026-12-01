@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-02-01"
-  closing: null
+  closing: "1935-03-31"
 counts:
   previews: null
   performances: 0
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1935-02-01"
-      end: null
+      end: "1935-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -38,6 +38,12 @@ people:
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Producer"
+      name: "The Moscow Art Players"
+      person_id: "pbp-themoscowartplayers"
   crew: []
   orchestra: []
   replacements: []
@@ -74,7 +80,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -101,7 +106,7 @@ sources:
 
 # Enemies
 
-*Original play · opened 01 February 1935 at the Majestic Theatre (Broadway), New York*
+*Original play · opened 01 February 1935 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -113,12 +118,13 @@ Enemies (Russian: Враги, romanized: Vragi) is a 1906 Russian-language play 
 | --- | --- |
 | Opened | 1935-02-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-03-31 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -131,6 +137,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -148,6 +158,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | S Hurok, The Moscow Art Players |
 | producer | S Hurok |
 
 ## Stage Crew
@@ -162,6 +173,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | B Lavrenoff |
 | playwright | B Lavrenoff |
 
 ## Box Office
@@ -187,7 +199,6 @@ We will not be thrown out, no! We will do the throwing! We have lived in the dar
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

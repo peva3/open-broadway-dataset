@@ -9,12 +9,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2009-02-09"
   opening: "2009-03-09"
   closing: "2009-05-21"
 counts:
-  previews: null
-  performances: 0
+  previews: 31
+  performances: 85
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -114,7 +114,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Dr. Katherine Brandt; Dr. Gertie Ladenburger"
+      performer: "Caitlin O’Connell"
+      person_id: "13982"
+      covers: null
+      start: null
+      end: null
+    - character: "Anton Schindler; Mike Clark"
+      performer: "Scott Barrow"
+      person_id: "98933"
+      covers: null
+      start: null
+      end: null
+    - character: "Clara Brandt"
+      performer: "Emily Donahoe"
+      person_id: "30687"
+      covers: null
+      start: null
+      end: null
+    - character: "Anton Diabelli; Ludwig van Beethoven"
+      performer: "Michael Winther"
+      person_id: "79301"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -126,6 +150,10 @@ people:
       role: "composer"
       name: "Ludwig van+Beethoven"
       person_id: "70097"
+    - department: "music"
+      role: "Musical Director"
+      name: "Diane Walsh"
+      person_id: "23414"
     - department: "direction"
       role: "choreographer"
       name: "Daniel Pelzig"
@@ -138,6 +166,26 @@ people:
       role: "director"
       name: "Moisés Kaufman"
       person_id: "81481"
+    - department: "direction"
+      role: "Director"
+      name: "Moisés Kaufman"
+      person_id: "81481"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Daniel Pelzig"
+      person_id: "21035"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jimmy Maize"
+      person_id: "55679"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Eric Schnall"
+      person_id: "31247"
+    - department: "direction"
+      role: "Tectonic Theater Project Executive Director"
+      name: "Greg Reiner"
+      person_id: "pbp-gregreiner"
     - department: "design"
       role: "assistant projection designer"
       name: "Adam Larsen"
@@ -198,6 +246,66 @@ people:
       role: "associate scenic designer"
       name: "Shoko Kambara"
       person_id: "99984"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Janice Pytel"
+      person_id: "53001"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Sound Design"
+      name: "André Pluess"
+      person_id: "4826"
+    - department: "design"
+      role: "Projection Design"
+      name: "Jeff Sugg"
+      person_id: "54232"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Hair and Wig Designer for Ms. Fonda"
+      name: "Martial Corneville"
+      person_id: "75200"
+    - department: "design"
+      role: "Make-Up Designer for Ms. Fonda"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Amelia Dombrowski"
+      person_id: "4252"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Justin Partier"
+      person_id: "61588"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Nick Borisjuk"
+      person_id: "84646"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Adam Larsen"
+      person_id: "802"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Jamie McElhinney"
+      person_id: "pbp-jamiemcelhinney"
   producers:
     - role: "producer (original)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -211,6 +319,54 @@ people:
     - role: "producer (subsequent production)"
       name: "The+La+Jolla+Playhouse"
       person_id: "103818"
+    - role: "Producer"
+      name: "Eric Schnall"
+      person_id: "31247"
+    - role: "Producer"
+      name: "David Binder"
+      person_id: "pbp-davidbinder"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+    - role: "Producer"
+      name: "Hal Goldberg"
+      person_id: "42891"
+    - role: "Producer"
+      name: "Marianne Mills"
+      person_id: "pbp-mariannemills"
+    - role: "Producer"
+      name: "Latitude Link"
+      person_id: "pbp-latitudelink"
+    - role: "Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
+    - role: "Producer"
+      name: "Bill Resnick"
+      person_id: "pbp-billresnick"
+    - role: "Producer"
+      name: "Jayne Baron Sherman"
+      person_id: "pbp-jaynebaronsherman"
+    - role: "Producer"
+      name: "Richard Willis"
+      person_id: "93266"
+    - role: "Producer"
+      name: "True Love Productions"
+      person_id: "pbp-trueloveproductions"
+    - role: "Associate Producer"
+      name: "Paula Herold"
+      person_id: "pbp-paulaherold"
+    - role: "Premiere Producer"
+      name: "Arena Stage"
+      person_id: "pbp-arenastage"
+    - role: "Original Producer"
+      name: "Tectonic Theater Project"
+      person_id: "pbp-tectonictheaterproject"
+    - role: "Tectonic Theater Project Senior Producer"
+      name: "Jeff LaHoste"
+      person_id: "pbp-jefflahoste"
   crew:
     - role: "production manager"
       name: "Juniper Street Productions"
@@ -224,6 +380,18 @@ people:
     - role: "stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Linda Marvel"
+      person_id: "67791"
+    - role: "Stage Manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+    - role: "Assistant Stage Manager"
+      name: "Melissa M Spengler"
+      person_id: "78105"
   orchestra: []
   replacements: []
 box_office:
@@ -361,7 +529,7 @@ awards:
     result: "nominated"
     recipient: "David Lander"
     recipient_type: "person"
-    person_id: null
+    person_id: "21954"
     productions:
       - "33 Variations"
     production_ids:
@@ -404,11 +572,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -446,9 +611,10 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2009-03-09 |
-| Previewed from | — |
+| Previewed from | 2009-02-09 |
+| Previews | 31 |
 | Closed | 2009-05-21 |
-| Performances | unknown |
+| Performances | 85 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Eugene O'Neill Theatre, New York |
@@ -479,12 +645,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anton Diabelli; Ludwig van Beethoven | Michael Winther | Understudy/Swing |
+| Anton Schindler; Mike Clark | Scott Barrow | Understudy/Swing |
+| Clara Brandt | Emily Donahoe | Understudy/Swing |
+| Dr. Katherine Brandt; Dr. Gertie Ladenburger | Caitlin O’Connell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Diane Walsh |
 | composer | Ludwig van+Beethoven |
 | musical director | Diane Walsh |
 
@@ -492,6 +668,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jimmy Maize |
+| Choreographer | Daniel Pelzig |
+| Director | Moisés Kaufman |
+| Marketing Director | Eric Schnall |
+| Tectonic Theater Project Executive Director | Greg Reiner |
 | assistant director | Jimmy Maize |
 | choreographer | Daniel Pelzig |
 | director | Moisés Kaufman |
@@ -500,6 +681,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Projection Designer | Adam Larsen, Jamie McElhinney |
+| Assistant Sound Designer | David Sanderson |
+| Associate Costume Designer | Amelia Dombrowski |
+| Associate Lighting Designer | Justin Partier |
+| Associate Set Designer | Shoko Kambara |
+| Associate Sound Designer | Nick Borisjuk |
+| Costume Design | Janice Pytel |
+| Hair and Wig Design | Charles G LaPointe |
+| Hair and Wig Designer for Ms. Fonda | Martial Corneville |
+| Lighting Design | David Lander |
+| Make-Up Designer for Ms. Fonda | Angelina Avallone |
+| Projection Design | Jeff Sugg |
+| Scenic Design | Derek McLane |
+| Sound Design | André Pluess |
 | assistant projection designer | Adam Larsen |
 | assistant sound designer | David Sanderson |
 | associate costume designer | Amelia Dombrowski |
@@ -520,6 +715,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Paula Herold |
+| Casting | James Calleri |
+| Company Manager | Heidi Neven |
+| General Manager | 101 Productions, Ltd. |
+| Original Producer | Tectonic Theater Project |
+| Premiere Producer | Arena Stage |
+| Press Representative | Amy Kass, Aperture Public Relations, Chris Boneau, Matt Polk |
+| Producer | Arielle Tepper, Barbara Whitman, Bill Resnick, David Binder, Eric Schnall, Hal Goldberg, Jayne Baron Sherman, Latitude Link, Marianne Mills, Richard Willis, Ruth Hendel, True Love Productions |
+| Tectonic Theater Project General Manager | Dominick Balletta |
+| Tectonic Theater Project Senior Producer | Jeff LaHoste |
 | advertising | Inc. Serino Coyne |
 | casting | James Calleri |
 | company manager | Heidi Neven |
@@ -534,6 +740,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Melissa M Spengler |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Linda Marvel |
+| Stage Manager | Pat Sosnow |
 | assistant stage manager | Melissa M Spengler |
 | production manager | Juniper Street Productions |
 | production stage manager | Linda Marvel |
@@ -547,6 +757,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Costumes | David C Woolard |
+| Developed with Assistance from | The Davis Performing Arts Center and Theater and Performance Studies at Georgetown University, The Krannert Center for the Performing Arts and the University of Illinois, Urbana-Champaign, The Orchard Project Theatre Residency Program, The Sundance Institute Theatre Program |
+| Dramaturg | Mark Bly |
+| Music | Ludwig van+Beethoven |
+| Music Consultant | Michael Friedman |
+| Playwright | Moisés Kaufman |
+| Produced in 2008 by | LaJolla Playhouse |
+| Production Photographer | Joan Marcus |
 | dramaturg | Mark Bly |
 | music consultant | Michael Friedman |
 | playwright | Moisés Kaufman |
@@ -595,13 +813,9 @@ The action takes place both in Beethoven's time and the present, switching back 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

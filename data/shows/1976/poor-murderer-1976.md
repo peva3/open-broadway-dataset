@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-10-13"
   opening: "1976-10-20"
   closing: "1977-01-02"
 counts:
-  previews: null
+  previews: 8
   performances: 87
   intermissions: 0
 runtime_minutes: null
@@ -149,10 +149,69 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "First Actor"
+      performer: "Kevin Mccarthy"
+      person_id: "99437"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Second Actor"
+      performer: "James Carruthers"
+      person_id: "51318"
+      covers: null
+      start: null
+      end: null
+    - character: "Apprentice; Second Actress"
+      performer: "Faith Catlin"
+      person_id: "33375"
+      covers: null
+      start: null
+      end: null
+    - character: "Fourth Actress; Third Actress"
+      performer: "Barbara Coggin"
+      person_id: "8181"
+      covers: null
+      start: null
+      end: null
+    - character: "First Actor"
+      performer: "Ernest Graves"
+      person_id: "31504"
+      covers: null
+      start: null
+      end: null
+    - character: "Anton Ignatyevich Kerzhentsev"
+      performer: "Seán Griffin"
+      person_id: "99398"
+      covers: null
+      start: null
+      end: null
+    - character: "First Actress"
+      performer: "Felicia Montealegre"
+      person_id: "33584"
+      covers: null
+      start: null
+      end: null
+    - character: "Fourth Actor"
+      performer: "Richard Vernon"
+      person_id: "93219"
+      covers: null
+      start: null
+      end: null
+    - character: "Professor Drzhembitsky; Third Actor"
+      performer: "Harry Young"
+      person_id: "44530"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Stanley Wietrzychowski"
+      person_id: "100979"
     - department: "direction"
       role: "director"
       name: "Herbert Berghof"
@@ -161,6 +220,10 @@ people:
       role: "assistant to the director"
       name: "Marlene Mancini"
       person_id: "74878"
+    - department: "direction"
+      role: "Director"
+      name: "Herbert Berghof"
+      person_id: "46528"
     - department: "design"
       role: "assistant costume designer"
       name: "Hilary Rosenfeld"
@@ -177,6 +240,26 @@ people:
       role: "hair designer"
       name: "Patrik Moreton"
       person_id: "87284"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Hair Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Hilary Rosenfeld"
+      person_id: "46965"
   producers:
     - role: "producer (in association with)"
       name: "Don Mark Enterprises"
@@ -187,6 +270,15 @@ people:
     - role: "assistant to the producer"
       name: "Noel Gilmore"
       person_id: "85094"
+    - role: "Producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
+      name: "John Bloomgarden"
+      person_id: "56917"
+    - role: "Producer"
+      name: "Ken Marsolais"
+      person_id: "63194"
   crew:
     - role: "production stage manager"
       name: "Frederic de Wilde"
@@ -195,6 +287,15 @@ people:
       name: "Harry Young"
       person_id: "44530"
     - role: "assistant stage manager"
+      name: "Timothy Farmer"
+      person_id: "105053"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "Assistant Stage Manager"
       name: "Timothy Farmer"
       person_id: "105053"
   orchestra: []
@@ -228,11 +329,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -266,7 +364,8 @@ Poor Murderer is a play written by Pavel Kohout that premiered at the Ethel Barr
 | Field | Value |
 | --- | --- |
 | Opened | 1976-10-20 |
-| Previewed from | — |
+| Previewed from | 1976-10-13 |
+| Previews | 8 |
 | Closed | 1977-01-02 |
 | Performances | 87 |
 | Intermissions | 0 |
@@ -289,6 +388,7 @@ No pre-Broadway engagement recorded.
 | Attendant | Richard Vernon |
 | Attendant | Seán Griffin |
 | First Actor | Kevin McCarthy |
+| First Actor | Kevin Mccarthy |
 | First Actress | Maria Schell |
 | Fourth Actor | Peter Maloney |
 | Fourth Actress | Felicia Montealegre |
@@ -304,16 +404,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anton Ignatyevich Kerzhentsev | Seán Griffin | Understudy/Swing |
+| Apprentice; Second Actress | Faith Catlin | Understudy/Swing |
+| First Actor | Ernest Graves | Understudy/Swing |
+| First Actress | Felicia Montealegre | Understudy/Swing |
+| Fourth Actor | Richard Vernon | Understudy/Swing |
+| Fourth Actress; Third Actress | Barbara Coggin | Understudy/Swing |
+| Professor Drzhembitsky; Third Actor | Harry Young | Understudy/Swing |
+| Second Actor | James Carruthers | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Stanley Wietrzychowski |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Herbert Berghof |
 | assistant to the director | Marlene Mancini |
 | director | Herbert Berghof |
 
@@ -321,6 +437,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Hilary Rosenfeld |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Patrik D Moreton |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | assistant costume designer | Hilary Rosenfeld |
 | costume designer | Patricia Zipprodt |
 | hair designer | Patrik Moreton |
@@ -330,6 +451,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Casting | Johnson Liff Associates |
+| Company Manager | Milton Moss |
+| General Manager | Max Allentuck |
+| Press | John Springer |
+| Press Representative | Louis Sica |
+| Producer | John Bloomgarden, Ken Marsolais, Kermit Bloomgarden |
 | advertising | Matthew Serino |
 | assistant to the producer | Noel Gilmore |
 | casting | Johnson Liff Associates |
@@ -344,6 +472,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Timothy Farmer |
+| Production Stage Manager | Frederic de Wilde |
+| Stage Manager | Harry Young |
 | assistant stage manager | Timothy Farmer |
 | production stage manager | Frederic de Wilde |
 | stage manager | Harry Young |
@@ -356,6 +487,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On THe 1902 Short Story "Msyl" ("Thought") | Leonid Andreyev |
+| Graphic Design | Gilbert Lesser |
+| Literary Advisor | Micky Levy |
+| Musician | Alfonso Schiapano, Brian Koonin, Stanley Wietrzychowski |
+| Photographer | Frederic Ohringer |
+| Produced in Association with | Don Mark Enterprises |
+| Production Associate | Dona D Vaughn |
+| Translated from Kohout's Czech play and the German version of G. and A. Baumrucker | Herbert Berghof, Laurence Luckinbill |
+| Writer | Pavel Kohout |
 | musician | Stanley Wietrzychowski |
 | playwright | Pavel Kohout |
 | production associate | Dona D Vaughn |
@@ -380,15 +520,13 @@ The show follows a famous actor under treatment in a mental institution who wond
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

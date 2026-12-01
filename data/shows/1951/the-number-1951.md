@@ -107,12 +107,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Guido"
+      performer: "Guy Edward Thomajan"
+      person_id: "pbp-guyedwardthomajan"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Staging"
       name: "George Abbott"
       person_id: "38274"
     - department: "design"
@@ -123,14 +134,31 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jocelyn"
+      person_id: "pbp-jocelyn"
   producers:
     - role: "producer"
       name: "Paul Vroom"
       person_id: "88067"
+    - role: "Producer"
+      name: "Paul Vroom"
+      person_id: "88067"
+    - role: "Producer"
+      name: "Irving Cooper"
+      person_id: "48733"
   crew:
     - role: "stage manager"
       name: "Robert Griffith"
       person_id: "94178"
+    - role: "Stage Manager"
+      name: "Robert E Griffith"
+      person_id: "94023"
   orchestra: []
   replacements: []
 box_office:
@@ -194,6 +222,7 @@ sources:
 | --- | --- |
 | Opened | 1951-10-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-01-12 |
 | Performances | 87 |
 | Intermissions | 0 |
@@ -215,6 +244,7 @@ No pre-Broadway engagement recorded.
 | Dominic Spizzilini | Dane Clark |
 | Dottie | Peggy Nelson |
 | Guido | Guy Thomajan |
+| Guido | Guy Edward Thomajan |
 | Hyman Berger | Anatol Winogradoff |
 | Lennie | Luis Van Rooten |
 | Maury | Murvyn Vye |
@@ -227,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -235,12 +269,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Abbott |
 | director (staging) | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jocelyn |
+| Scenic Design | Ralph Alswang |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Ralph Alswang |
 
@@ -248,12 +285,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Irving Cooper, Paul Vroom |
 | producer | Paul Vroom |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Robert E Griffith |
 | stage manager | Robert Griffith |
 
 ## Orchestra
@@ -264,6 +303,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Carter |
 | playwright | Arthur Carter |
 
 ## Box Office

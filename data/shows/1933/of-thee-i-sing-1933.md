@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1933-05-15"
       end: "1933-06-10"
@@ -506,6 +506,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chambermaid"
+      performer: "Vivian Barry"
+      person_id: "108119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yusef Yussevitch"
+      performer: "Sulo Hevonpaa"
+      person_id: "101978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Turner"
+      performer: "Ann Sothern"
+      person_id: "5428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Senate Clerk"
+      performer: "Martin Leroy"
+      person_id: "75301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily Benson"
+      performer: "June O'Dea"
+      person_id: "61484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guide; The Chief Justice"
+      performer: "Ralph Riggs"
+      person_id: "91162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Jack Linton Band"
+      performer: "Walter Hinger"
+      person_id: "109112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Jack Linton Band"
+      performer: "Milton Hollander"
+      person_id: "80085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Lawrence"
+      person_id: "21966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Dave Allman Band"
+      performer: "Frank B Miller"
+      person_id: "35190"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -526,6 +596,14 @@ people:
       role: "orchestrator"
       name: "William Daly"
       person_id: "110464"
+    - department: "music"
+      role: "Musical Director"
+      name: "Eugene Fuerst"
+      person_id: "32355"
+    - department: "music"
+      role: "Orchestration"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "choreographer"
       name: "George Hale"
@@ -534,6 +612,14 @@ people:
       role: "director (book staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Book Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Song and Dance Ensemble Staging"
+      name: "George Hale"
+      person_id: "38857"
     - department: "design"
       role: "costume designer"
       name: "Charles Le Maire"
@@ -542,8 +628,19 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+    - role: "Producer"
       name: "Sam H Harris"
       person_id: "98098"
   crew: []
@@ -606,7 +703,7 @@ sources:
 
 # Of Thee I Sing
 
-*Musical · opened 15 May 1933 at the Imperial Theatre (Broadway), New York*
+*Musical · opened 15 May 1933 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -619,11 +716,12 @@ The original Broadway production, directed by Kaufman, opened in 1931 and ran fo
 | --- | --- |
 | Opened | 1933-05-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-06-10 |
 | Performances | 32 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -635,8 +733,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alexander Throttlebottom | Victor Moore |
+| Chambermaid | Vivian Barry |
 | Chief Senate Clerk | Martin Le Roy |
+| Chief Senate Clerk | Martin Leroy |
 | Diana Devereaux | Betty Allen |
+| Emily Benson | June O'Dea |
 | Ensemble | Tana Kamp |
 | Ensemble | Terry Lawlor |
 | Ensemble | Tom Curley |
@@ -644,6 +745,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Yvonne Gray |
 | Ensemble | Bobbie Brodsley |
 | Ensemble | Bruce Barclay |
+| Ensemble | David Lawrence |
 | Ensemble | David Lawrence |
 | Ensemble | Doris May |
 | Ensemble | Florence Fouchia |
@@ -679,10 +781,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Richard Neely |
 | Ensemble | Robert Burton |
 | Francis X. Gilhooley | Harold Moffet |
+| Guide; The Chief Justice | Ralph Riggs |
 | John P. Wintergreen | William Gaxton |
 | Louis Lippman | Abe Reynolds |
 | Maid | Vivian Barry |
 | Mary Turner | Harriette Lake |
+| Mary Turner | Ann Sothern |
 | Matthew Arnold Fulton | Dudley Clements |
 | Miss Benson | June O'Dea |
 | Sam Jenkins | George Murphy |
@@ -694,13 +798,17 @@ No pre-Broadway engagement recorded.
 | The Dave Allman Band | Sidney Tropp |
 | The Dave Allman Band | Walter Hinger |
 | The Dave Allman Band | Dave Allman |
+| The Dave Allman Band | Frank B Miller |
 | The Dave Allman Band | Frank Miller |
 | The Dave Allman Band | Jake Vander Meuelen |
 | The Dave Allman Band | Milton Hollander |
 | The Dave Allman Band | Pete Chance |
 | The Dave Allman Band | Ronald Perry |
 | The French Ambassador | Florenz Ames |
+| The Jack Linton Band | Walter Hinger |
+| The Jack Linton Band | Milton Hollander |
 | Vladimir Vidovitch | Tom Draak |
+| Yusef Yussevitch | Sulo Hevonpaa |
 | Yussef Yussevitch | Sulo Hevonpaa |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -709,10 +817,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Eugene Fuerst |
+| Orchestration | Robert Russell Bennett |
 | composer | George Gershwin |
 | lyricist | Ira Gershwin |
 | musical director | Eugene Fuerst |
@@ -722,6 +836,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Staging | George S Kaufman |
+| Song and Dance Ensemble Staging | George Hale |
 | choreographer | George Hale |
 | director (book staging) | George S Kaufman |
 
@@ -729,6 +845,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire |
+| Scenic Design | Jo Mielziner |
 | costume designer | Charles Le Maire |
 | scenic designer | Jo Mielziner |
 
@@ -736,6 +854,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Sam H Harris |
 | producer | Sam H Harris |
 
 ## Stage Crew
@@ -750,6 +869,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | George S Kaufman, Morrie Ryskind |
+| Lyrics | Ira Gershwin |
+| Music | George Gershwin |
 | bookwriter | Morrie Ryskind |
 
 ## Box Office

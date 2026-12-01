@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-09-20"
   opening: "1965-09-30"
   closing: "1965-10-23"
 counts:
-  previews: null
+  previews: 12
   performances: 28
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,148 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mrs. Lord"
+      performer: "Ruth Gordon"
+      person_id: "97178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mae"
+      performer: "Ethel Griffies"
+      person_id: "32048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pearl"
+      performer: "Katharine Houghton"
+      person_id: "62165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Minot"
+      performer: "Madge Kennedy"
+      person_id: "71420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Moran"
+      performer: "Diana Muldaur"
+      person_id: "23306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dalphne Bailey"
+      performer: "Heidi Murray"
+      person_id: "pbp-heidimurray"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ursula Bailey"
+      performer: "Carrie Nye"
+      person_id: "15131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny"
+      performer: "Larry Oliver"
+      person_id: "64766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dennis"
+      performer: "Jon Richards"
+      person_id: "59059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alex Rovenesco"
+      performer: "Jack Ryland"
+      person_id: "50627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Supervisor"
+      performer: "Stefan Schnabel"
+      person_id: "101018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oliver Sears"
+      performer: "Ernest Truex"
+      person_id: "31597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linus Bailey III"
+      performer: "Peter Turgeon"
+      person_id: "89450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrick"
+      performer: "Raymond Walburn"
+      person_id: "91818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith Shaw"
+      performer: "Joan Wetmore"
+      person_id: "56059"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Lord"
+      performer: "Sylvia Field"
+      person_id: "102649"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Katharine Houghton"
+      person_id: "62165"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Eileen Letchworth"
+      person_id: "28771"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Larry Oliver"
+      person_id: "64766"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Jon Richards"
+      person_id: "59059"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Dick Van Patten"
+      person_id: "23535"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -108,6 +249,14 @@ people:
       role: "director"
       name: "Garson Kanin"
       person_id: "37660"
+    - department: "direction"
+      role: "Director"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "direction"
+      role: "Associate Director"
+      name: "David M Pardoll"
+      person_id: "22017"
     - department: "design"
       role: "lighting designer"
       name: "John Harvey"
@@ -116,9 +265,30 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Audré"
+      person_id: "pbp-audre"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Harvey"
+      person_id: "57667"
+  producers:
+    - role: "Producer"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - role: "Associate Producer"
+      name: "Al Goldin"
+      person_id: "1585"
   crew:
     - role: "stage manager"
+      name: "Dick Van Patten"
+      person_id: "23535"
+    - role: "Stage Manager"
       name: "Dick Van Patten"
       person_id: "23535"
   orchestra: []
@@ -152,12 +322,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -183,7 +350,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1965-09-30 |
-| Previewed from | — |
+| Previewed from | 1965-09-20 |
+| Previews | 12 |
 | Closed | 1965-10-23 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -199,6 +367,19 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alex Rovenesco | Jack Ryland |
+| Dalphne Bailey | Heidi Murray |
+| Dennis | Jon Richards |
+| Edith Shaw | Joan Wetmore |
+| Johnny | Larry Oliver |
+| Linus Bailey III | Peter Turgeon |
+| Mae | Ethel Griffies |
+| Miss Moran | Diana Muldaur |
+| Mrs. Lord | Ruth Gordon |
+| Mrs. Minot | Madge Kennedy |
+| Oliver Sears | Ernest Truex |
+| Patrick | Raymond Walburn |
+| Pearl | Katharine Houghton |
 | Performer | Stefan Schnabel |
 | Performer | Carrie Nye |
 | Performer | Diana Muldaur |
@@ -209,12 +390,25 @@ No pre-Broadway engagement recorded.
 | Performer | Katharine Houghton |
 | Performer | Larry Oliver |
 | Performer | Ruth Gordon |
+| The Supervisor | Stefan Schnabel |
+| Ursula Bailey | Carrie Nye |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mrs. Lord | Sylvia Field | Understudy/Swing |
+| Understudy | Dick Van Patten | Understudy/Swing |
+| Understudy | Eileen Letchworth | Understudy/Swing |
+| Understudy | Jon Richards | Understudy/Swing |
+| Understudy | Katharine Houghton | Understudy/Swing |
+| Understudy | Larry Oliver | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -224,12 +418,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | David M Pardoll |
+| Director | Garson Kanin |
 | director | Garson Kanin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Audré |
+| Lighting Design | John Harvey |
+| Scenic Design | Oliver Smith |
 | lighting designer | John Harvey |
 | scenic designer | Oliver Smith |
 
@@ -237,12 +436,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Al Goldin |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | Garson Kanin |
 | press representative | Nat Dorfman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Dick Van Patten |
 | stage manager | Dick Van Patten |
 
 ## Orchestra
@@ -253,6 +456,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play by | Philippe Hériat |
+| Writer | Ruth Gordon |
 | playwright | Ruth Gordon |
 
 ## Box Office
@@ -273,8 +478,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -282,7 +485,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

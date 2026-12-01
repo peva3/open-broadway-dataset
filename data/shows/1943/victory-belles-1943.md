@@ -157,11 +157,22 @@ people:
       role: "director"
       name: "Henry Adrian"
       person_id: "45981"
+    - department: "direction"
+      role: "Director"
+      name: "Henry Adrian"
+      person_id: "45981"
     - department: "design"
       role: "scenic designer"
       name: "Edward De Forrest"
       person_id: "27808"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward De Forrest"
+      person_id: "27808"
+  producers:
+    - role: "Producer"
+      name: "Henry Adrian"
+      person_id: "45981"
   crew: []
   orchestra: []
   replacements: []
@@ -227,6 +238,7 @@ sources:
 | --- | --- |
 | Opened | 1943-10-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-01-22 |
 | Performances | 32 |
 | Intermissions | 0 |
@@ -266,6 +278,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -274,17 +290,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Henry Adrian |
 | director | Henry Adrian |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Edward De Forrest |
 | scenic designer | Edward De Forrest |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Henry Adrian |
 
 ## Stage Crew
 
@@ -298,6 +318,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Alice Gerstenberg |
 | playwright | Alice Gerstenberg |
 
 ## Box Office

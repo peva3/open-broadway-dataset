@@ -13,7 +13,7 @@ dates:
   opening: "1979-02-22"
   closing: "1979-04-01"
 counts:
-  previews: null
+  previews: 21
   performances: 45
   intermissions: 0
 runtime_minutes: null
@@ -42,8 +42,20 @@ people:
       role: "musical director"
       name: "OF Korte"
       person_id: "85628"
+    - department: "music"
+      role: "Musical Director"
+      name: "OF Korte"
+      person_id: "85628"
     - department: "direction"
       role: "choreographer"
+      name: "Karel Vrtiska"
+      person_id: "61747"
+    - department: "direction"
+      role: "Director"
+      name: "Josef Svoboda"
+      person_id: "59352"
+    - department: "direction"
+      role: "Choreographer"
       name: "Karel Vrtiska"
       person_id: "61747"
     - department: "design"
@@ -60,6 +72,12 @@ people:
     - role: "producer"
       name: "Olivier Coquelin"
       person_id: "86031"
+    - role: "Producer"
+      name: "Olivier Coquelin"
+      person_id: "86031"
+    - role: "Original Producer"
+      name: "National Theatre of Prague"
+      person_id: "pbp-nationaltheatreofprague"
   crew: []
   orchestra: []
   replacements: []
@@ -127,6 +145,7 @@ sources:
 | --- | --- |
 | Opened | 1979-02-22 |
 | Previewed from | — |
+| Previews | 21 |
 | Closed | 1979-04-01 |
 | Performances | 45 |
 | Intermissions | 0 |
@@ -146,10 +165,15 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | OF Korte |
 | composer | OF Korte |
 | musical director | OF Korte |
 
@@ -157,6 +181,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Karel Vrtiska |
+| Director | Josef Svoboda |
 | choreographer | Karel Vrtiska |
 
 ## Design
@@ -169,6 +195,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Cheryl Sue Dolby, The Merlin Group, Ltd. |
+| Original Producer | National Theatre of Prague |
+| Producer | Olivier Coquelin |
 | general press representative | Cheryl Sue Dolby |
 | producer | Olivier Coquelin |
 | producer (in association with) | Alan Jay Lerner |
@@ -186,6 +215,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Created and Written | Josef Svoboda |
+| Film Directed | Evald Schorm |
+| Film Written | Evald Schorm |
+| Music | OF Korte |
+| Produced in Association with | Alan Jay Lerner, Gene Kelly, Michael Butler |
+| Production Design | Josef Svoboda |
 | playwright | Josef Svoboda |
 
 ## Box Office

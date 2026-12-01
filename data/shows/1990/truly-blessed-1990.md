@@ -8,13 +8,13 @@ aliases:
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-04-12"
   opening: "1990-04-22"
-  closing: null
+  closing: "1990-05-20"
 counts:
-  previews: null
+  previews: 12
   performances: 33
   intermissions: 1
 runtime_minutes: null
@@ -23,7 +23,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1990-04-22"
-      end: null
+      end: "1990-05-20"
       note: null
   pre_broadway:
     flagged: false
@@ -73,7 +73,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Mahalia Jackson"
+      performer: "Lynette G DuPré"
+      person_id: "70396"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble; Mahalia Jackson"
+      performer: "Tina Fabrique"
+      person_id: "105125"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -89,6 +101,18 @@ people:
       role: "composer (additional music)"
       name: "Reginald Royal"
       person_id: "92060"
+    - department: "music"
+      role: "Conductor"
+      name: "Aaron Graves"
+      person_id: "476"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Joseph Joubert"
+      person_id: "59705"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Joseph Joubert"
+      person_id: "59705"
     - department: "direction"
       role: "choreographer"
       name: "Larry Vickers"
@@ -97,6 +121,14 @@ people:
       role: "director"
       name: "Robert Kalfin"
       person_id: "94324"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Kalfin"
+      person_id: "94324"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Larry Vickers"
+      person_id: "64817"
     - department: "design"
       role: "costume designer"
       name: "Andrew B Marlay"
@@ -113,6 +145,30 @@ people:
       role: "sound designer"
       name: "Peter Fitzgerald"
       person_id: "89144"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Fred Kolo"
+      person_id: "36502"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Fred Kolo"
+      person_id: "36502"
+    - department: "design"
+      role: "Costume Design"
+      name: "Andrew B Marlay"
+      person_id: "4641"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Design"
+      name: "Michael Robinson"
+      person_id: "79118"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Michael Robinson"
+      person_id: "79118"
   producers:
     - role: "producer (in association with)"
       name: "Frankie Hewitt"
@@ -120,6 +176,24 @@ people:
     - role: "producer"
       name: "Philip Rose"
       person_id: "89832"
+    - role: "Producer"
+      name: "Howard Hurst"
+      person_id: "pbp-howardhurst"
+    - role: "Executive Producer"
+      name: "Howard Hurst"
+      person_id: "pbp-howardhurst"
+    - role: "Producer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - role: "Executive Producer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - role: "Producer"
+      name: "Sophie Hurst"
+      person_id: "pbp-sophiehurst"
+    - role: "Original Producer"
+      name: "Ford's Theatre"
+      person_id: "pbp-fordstheatre"
   crew:
     - role: "stage manager"
       name: "Janice C Lane"
@@ -128,6 +202,15 @@ people:
       name: "Kenneth Hanson"
       person_id: "63352"
     - role: "assistant stage manager"
+      name: "Tina Fabrique"
+      person_id: "105125"
+    - role: "Production Stage Manager"
+      name: "Kenneth Hanson"
+      person_id: "63352"
+    - role: "Stage Manager"
+      name: "Janice C Lane"
+      person_id: "52975"
+    - role: "Assistant Stage Manager"
       name: "Tina Fabrique"
       person_id: "105125"
   orchestra: []
@@ -191,12 +274,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -224,13 +303,14 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1990-04-22 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1990-04-12 |
+| Previews | 12 |
+| Closed | 1990-05-20 |
 | Performances | 33 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -251,12 +331,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble; Mahalia Jackson | Tina Fabrique | Understudy/Swing |
+| Mahalia Jackson | Lynette G DuPré | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Aaron Graves |
+| Music Orchestrations | Joseph Joubert |
+| Musical Supervisor | Joseph Joubert |
 | composer (additional music) | Reginald Royal |
 | conductor | Aaron Graves |
 | musical supervisor | Joseph Joubert |
@@ -265,6 +355,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Larry Vickers |
+| Director | Robert Kalfin |
 | choreographer | Larry Vickers |
 | director | Robert Kalfin |
 
@@ -272,6 +364,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Andrew B Marlay |
+| Hair Design | Michael Robinson |
+| Lighting Design | Fred Kolo |
+| Make-Up Design | Michael Robinson |
+| Scenic Design | Fred Kolo |
+| Sound Design | Peter Fitzgerald |
 | costume designer | Andrew B Marlay |
 | hair designer | Michael Robinson |
 | lighting designer | Fred Kolo |
@@ -281,6 +379,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Casting | Jillian Childers Hewitt |
+| Executive Producer | Howard Hurst, Philip Rose |
+| General Manager | Charlotte W Wilcox |
+| General Press Representative | The Joshua Ellis Office |
+| Original Producer | Ford's Theatre |
+| Producer | Howard Hurst, Philip Rose, Sophie Hurst |
 | advertising | Russek Advertising |
 | casting | Jillian Childers Hewitt |
 | general manager | Charlotte W Wilcox |
@@ -292,6 +397,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Tina Fabrique |
+| Production Stage Manager | Kenneth Hanson |
+| Stage Manager | Janice C Lane |
 | assistant stage manager | Tina Fabrique |
 | production stage manager | Kenneth Hanson |
 | stage manager | Janice C Lane |
@@ -304,6 +412,20 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Reginald Royal |
+| Additional Music | Reginald Royal |
+| Based on the life of | Mahalia Jackson |
+| Conception | Esther Marrow |
+| Dance Captain | Lawrence Hamilton |
+| Featured Songs | Thomas A. Dorsey |
+| Lyrics | Esther Marrow |
+| Music | Esther Marrow |
+| Music Contractor | Seymour Red Press |
+| Photographer | Eric Stephen Jacobs, Martha Swope |
+| Produced in Association with | Frankie Hewitt |
+| Production Supervisor | Mortimer V Halpern |
+| Technical Supervisor | Jeremiah Harris Associates |
+| Writer | Esther Marrow |
 | dance captain | Lawrence Hamilton |
 | music contractor | "Red" Seymour Press |
 | production photographer | Martha Swope |
@@ -342,16 +464,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

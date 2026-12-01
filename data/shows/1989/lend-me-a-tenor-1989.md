@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-02-17"
   opening: "1989-03-02"
   closing: "1990-04-22"
 counts:
-  previews: null
+  previews: 16
   performances: 476
   intermissions: 0
 runtime_minutes: null
@@ -114,12 +114,68 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Christopher Callen"
+      person_id: "18034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick Quinn"
+      person_id: "87248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jane Summerhays"
+      person_id: "52771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wendy Makkena"
+      person_id: "109701"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Saunders; Tito Merelli"
+      performer: "David Cryer"
+      person_id: "21649"
+      covers: null
+      start: null
+      end: null
+    - character: "Julia; Maria"
+      performer: "Jane Cronin"
+      person_id: "52525"
+      covers: null
+      start: null
+      end: null
+    - character: "Diana; Maggie"
+      performer: "Eileen Dunn"
+      person_id: "28744"
+      covers: null
+      start: null
+      end: null
+    - character: "Bellhop; Max"
+      performer: "Michael Waldron"
+      person_id: "79272"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "Director"
       name: "Jerry Zaks"
       person_id: "55057"
     - department: "design"
@@ -142,10 +198,39 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Hair Design"
+      name: "Angela Gari"
+      person_id: "4952"
   producers:
     - role: "producer"
       name: "Martin Starger"
       person_id: "75371"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Martin Starger"
+      person_id: "75371"
+    - role: "Producer"
+      name: "LW Entertainment"
+      person_id: "pbp-lwentertainment"
   crew:
     - role: "stage manager"
       name: "Clifford Schwartz"
@@ -153,8 +238,18 @@ people:
     - role: "production stage manager"
       name: "Steven Beckler"
       person_id: "101619"
+    - role: "Production Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Stage Manager"
+      name: "Clifford Schwartz"
+      person_id: "19112"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Patrick Quinn"
+      person_id: "87248"
+      character: "Bellhop; Max; Tito Merelli"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1989-02-19"
@@ -598,11 +693,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -640,7 +732,8 @@ Lend Me a Tenor is a comedy by Ken Ludwig.  The play was produced on both the We
 | Field | Value |
 | --- | --- |
 | Opened | 1989-03-02 |
-| Previewed from | — |
+| Previewed from | 1989-02-17 |
+| Previews | 16 |
 | Closed | 1990-04-22 |
 | Performances | 476 |
 | Intermissions | 0 |
@@ -668,12 +761,27 @@ No pre-Broadway engagement recorded.
 | Radio Announcer | David Cryer |
 | Saunders | Philip Bosco |
 | Tito Merelli | Ron Holgate |
+| Unnamed role | Wendy Makkena |
+| Unnamed role | Christopher Callen |
+| Unnamed role | Jane Summerhays |
+| Unnamed role | Patrick Quinn |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bellhop; Max | Michael Waldron | Understudy/Swing |
+| Diana; Maggie | Eileen Dunn | Understudy/Swing |
+| Julia; Maria | Jane Cronin | Understudy/Swing |
+| Saunders; Tito Merelli | David Cryer | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bellhop; Max; Tito Merelli | Patrick Quinn | Replacement Performer |
 
 ## Music
 
@@ -683,12 +791,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jerry Zaks |
 | director | Jerry Zaks |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Ivey Long |
+| Hair Design | Angela Gari |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Tony Walton |
+| Sound Design | Aural Fixation |
 | costume designer | William Ivey Long |
 | hair designer | Angela Gari |
 | lighting designer | Paul Gallo |
@@ -699,6 +813,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Johnson Liff Associates |
+| Company Manager | Lisa M Poyer |
+| General Manager | Robert Kamlot |
+| General Press Representative | The Joshua Ellis Office |
+| Press Representative | Adrian Bryan Brown |
+| Producer | LW Entertainment, Martin Starger, The Shubert Organization |
 | advertising | Inc. Serino Coyne |
 | casting | Johnson Liff  Zerman |
 | company manager | Lisa M Poyer |
@@ -710,6 +831,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Steven Beckler |
+| Stage Manager | Clifford Schwartz |
 | production stage manager | Steven Beckler |
 | stage manager | Clifford Schwartz |
 
@@ -721,6 +844,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Coordinator | Edward Strauss |
+| Photographer | Martha Swope |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Ken Ludwig |
 | musical coordinator | Edward Strauss |
 | playwright | Ken Ludwig |
 | production photographer | Martha Swope |
@@ -770,13 +897,9 @@ The play takes place in 1934, in a hotel suite in Cleveland, Ohio. The two-room 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

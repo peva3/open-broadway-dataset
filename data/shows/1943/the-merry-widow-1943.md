@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1943-08-04"
       end: "1944-05-06"
@@ -416,6 +416,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lo-Lo; Ballet"
+      performer: "Wana Allison"
+      person_id: "109385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nova Kovich"
+      performer: "Gene Barry"
+      person_id: "37898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Head Waiter; The King"
+      performer: "Karl Farkas"
+      person_id: "61889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest; Chorus"
+      performer: "Mark Farrington"
+      person_id: "74625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest; Chorus"
+      performer: "Josephine Griffin"
+      person_id: "60189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Do-Do; Ballet"
+      performer: "Barbara Heath"
+      person_id: "8249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frou-Frou; Ballet"
+      performer: "Bobbie Howell"
+      person_id: "12215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "C K Alexander"
+      person_id: "13772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nish"
+      performer: "David Wayne"
+      person_id: "22407"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -432,14 +495,28 @@ people:
       role: "choreographer"
       name: "George Balanchine"
       person_id: "38332"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
     - department: "design"
       role: "costume designer"
+      name: "Walter Florrell"
+      person_id: "109059"
+    - department: "design"
+      role: "Costume Design"
       name: "Walter Florrell"
       person_id: "109059"
   producers:
     - role: "producer"
       name: "Yolanda Mero-Irian"
       person_id: "81441"
+    - role: "Producer"
+      name: "Yolanda Mero Irian"
+      person_id: "112290"
+    - role: "Producer"
+      name: "The New Opera Company"
+      person_id: "pbp-thenewoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -500,7 +577,7 @@ sources:
 
 # The Merry Widow
 
-*Revival musical · opened 04 August 1943 at the Majestic Theatre (Broadway), New York*
+*Revival musical · opened 04 August 1943 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -513,11 +590,12 @@ The operetta has enjoyed extraordinary international success since its 1905 prem
 | --- | --- |
 | Opened | 1943-08-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-05-06 |
 | Performances | 322 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -567,28 +645,41 @@ No pre-Broadway engagement recorded.
 | Dancer | Chris Volkoff |
 | Dancer | Lubow Roudenko |
 | Dancer | Milada Mladova |
+| Do-Do; Ballet | Barbara Heath |
+| Frou-Frou; Ballet | Bobbie Howell |
 | General Bardini | Ralph Dumke |
 | Guest | Josephine Griffin |
+| Guest; Chorus | Josephine Griffin |
+| Guest; Chorus | Mark Farrington |
 | Head Waiter | Karl Farkas |
+| Head Waiter; The King | Karl Farkas |
 | Jolodon | Robert Field |
 | Khadja | Arnold Spector |
 | Lacky | Eddie Dane |
 | Lacky | George Buzante |
 | Lacky | Morgan Kendall |
 | Lo-Lo | Wana Allison |
+| Lo-Lo; Ballet | Wana Allison |
 | Natalie | Ruth Matteson |
+| Nish | David Wayne |
+| Nova Kovich | Gene Barry |
 | Olga | Etheleyne Holt |
 | Other Roles | David Wayne |
 | Other Roles | Gene Barry |
 | Popoff | Melville Cooper |
 | Prince Danilo | Jan Kiepura |
 | Sonia | Marta Eggerth |
+| Unnamed role | C K Alexander |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -601,18 +692,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Balanchine |
 | choreographer | George Balanchine |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Walter Florrell |
 | costume designer | Walter Florrell |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The New Opera Company, Yolanda Mero Irian |
 | producer | Yolanda Mero-Irian |
 
 ## Stage Crew
@@ -627,6 +721,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Ben Roberts, Sidney Sheldon |
+| Lyrics | Adrian Ross |
+| Music | Franz Lehár |
 | book revisions | Sidney Sheldon |
 | bookwriter | Leo Stein |
 | lyrics (new) | Adrian Ross |

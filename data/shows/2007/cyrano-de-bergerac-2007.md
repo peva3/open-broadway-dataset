@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-10-12"
   opening: "2007-11-01"
   closing: "2008-01-06"
 counts:
-  previews: null
+  previews: 21
   performances: 56
   intermissions: 0
 runtime_minutes: null
@@ -219,12 +219,199 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lignière; Théophraste Renaudot"
+      performer: "Euan Morton"
+      person_id: "32297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roxane's Duenna; Sister Marthe"
+      performer: "Concetta Tomei"
+      person_id: "19420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascony Cadet; Montfleury; Porter"
+      performer: "Tom Bloom"
+      person_id: "105300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascony Cadet; Guard; Poet"
+      performer: "Keith Eric Chappelle"
+      person_id: "62976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Capuchin; Gascony Cadet; Jodelet"
+      performer: "MacIntyre Dixon"
+      person_id: "71171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascony Cadet; Theatregoer's Son"
+      performer: "Davis Duffield"
+      person_id: "22462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carbon de Castel-Jaloux"
+      performer: "Peter Jay Fernandez"
+      person_id: "89247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Food Seller; Nun"
+      performer: "Kate Guyton"
+      person_id: "62045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actress; Sister Claire"
+      performer: "Ginifer King"
+      person_id: "40627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascony Cadet; Vicomte de Valvert"
+      performer: "Carman Lacivita"
+      person_id: "14593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascony Cadet; Marquis de Brissaille"
+      performer: "Piter Marek"
+      person_id: "90239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet; Cook; Page"
+      performer: "Lucas Papaelias"
+      person_id: "69744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lady; Nun; Singer"
+      performer: "Leenya Rideout"
+      person_id: "65778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascony Cadet; Poet"
+      performer: "Fred Rose"
+      person_id: "36619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascony Cadet; Poet; Theatregoer"
+      performer: "Thomas Schall"
+      person_id: "104739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascony Cadet; Musketeer"
+      performer: "Daniel Stewart Sherman"
+      person_id: "21068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet; Cook; Page"
+      performer: "Alexander Sovronsky"
+      person_id: "2704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascony Cadet; Marquis de Cuigy"
+      performer: "Baylen Thomas"
+      person_id: "8704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lise; Mother Marguerite"
+      performer: "Nance Williamson"
+      person_id: "83398"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "A Capuchin; Cyrano de Bergerac; Jodelet"
+      performer: "Thomas Schall"
+      person_id: "104739"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxane"
+      performer: "Ginifer King"
+      person_id: "40627"
+      covers: null
+      start: null
+      end: null
+    - character: "Christian De Neuvillette"
+      performer: "Baylen Thomas"
+      person_id: "8704"
+      covers: null
+      start: null
+      end: null
+    - character: "Comte de Guiche; Le Bret"
+      performer: "Stephen Balantzian"
+      person_id: "101195"
+      covers: null
+      start: null
+      end: null
+    - character: "Montfleury; Ragueneau"
+      performer: "Daniel Stewart Sherman"
+      person_id: "21068"
+      covers: null
+      start: null
+      end: null
+    - character: "Lise; Mother Marguerite; Roxane's Duenna; Sister Marthe"
+      performer: "Kate Guyton"
+      person_id: "62045"
+      covers: null
+      start: null
+      end: null
+    - character: "Carbon de Castel-Jaloux; Vicomte de Valvert"
+      performer: "Keith Eric Chappelle"
+      person_id: "62976"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "vocal music arranger"
+      name: "Leenya Rideout"
+      person_id: "65778"
+    - department: "music"
+      role: "Musical Arrangements and Incidental Music"
+      name: "Lucas Papaelias"
+      person_id: "69744"
+    - department: "music"
+      role: "Musical Arrangements and Incidental Music"
+      name: "Alexander Sovronsky"
+      person_id: "2704"
+    - department: "music"
+      role: "Vocal Arrangements"
       name: "Leenya Rideout"
       person_id: "65778"
     - department: "direction"
@@ -237,6 +424,18 @@ people:
       person_id: "29296"
     - department: "direction"
       role: "fight director"
+      name: "Mark Deklin"
+      person_id: "74612"
+    - department: "direction"
+      role: "Director"
+      name: "David Leveaux"
+      person_id: "21986"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Eli Gonda"
+      person_id: "29296"
+    - department: "direction"
+      role: "Fight Director"
       name: "Mark Deklin"
       person_id: "74612"
     - department: "design"
@@ -291,10 +490,102 @@ people:
       role: "associate lighting designer/moving lights"
       name: "Warren Flynn"
       person_id: "109503"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom Pye"
+      person_id: "105571"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gregory Gale"
+      person_id: "41967"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Associate Lighting Design/Moving Lights"
+      name: "Warren Flynn"
+      person_id: "109503"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Robert Jay Braun"
+      person_id: "94306"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Colleen Kesterson"
+      person_id: "19359"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Abby Taylor Redmond"
+      person_id: "pbp-abbytaylorredmond"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "David Stollings"
+      person_id: "22320"
   producers:
     - role: "producer"
       name: "Jon B Platt"
       person_id: "59009"
+    - role: "Producer"
+      name: "Susan Bristow LLC"
+      person_id: "pbp-susanbristowllc"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
+    - role: "Producer"
+      name: "Bonnie Comley"
+      person_id: "12408"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Barbara Manocherian"
+      person_id: "pbp-barbaramanocherian"
   crew:
     - role: "stage manager"
       name: "Andrew Neal"
@@ -302,6 +593,12 @@ people:
     - role: "production stage manager"
       name: "Marybeth Abel"
       person_id: "76381"
+    - role: "Production Stage Manager"
+      name: "Marybeth Abel"
+      person_id: "76381"
+    - role: "Stage Manager"
+      name: "Andrew Neal"
+      person_id: "4769"
   orchestra:
     - instrument: "violin, mandolin, tin whistle, fife player, drums"
       performer: "Alexander Sovronsky"
@@ -310,6 +607,14 @@ people:
     - instrument: "guitar player and drums"
       performer: "Lucas Papaelias"
       person_id: "69744"
+      chair: null
+    - instrument: "Guitar/Drums"
+      performer: "Lucas Papaelias"
+      person_id: "69744"
+      chair: null
+    - instrument: "Violin/Mandolin/Tin Whistle/Fife Player/Drums"
+      performer: "Alexander Sovronsky"
+      person_id: "2704"
       chair: null
   replacements: []
 box_office:
@@ -420,11 +725,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -463,7 +765,8 @@ The play has been translated and performed many times, and it is responsible for
 | Field | Value |
 | --- | --- |
 | Opened | 2007-11-01 |
-| Previewed from | — |
+| Previewed from | 2007-10-12 |
+| Previews | 21 |
 | Closed | 2008-01-06 |
 | Performances | 56 |
 | Intermissions | 0 |
@@ -479,14 +782,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Capuchin; Gascony Cadet; Jodelet | MacIntyre Dixon |
 | A Lady | Leenya Rideout |
+| A Lady; Nun; Singer | Leenya Rideout |
 | A Musketeer | Daniel Stewart Sherman |
 | A Nun | Kate Guyton |
 | A Porter | Tom Bloom |
+| Actress; Sister Claire | Ginifer King |
+| Cadet; Cook; Page | Alexander Sovronsky |
+| Cadet; Cook; Page | Lucas Papaelias |
 | Carbon de Castel Jaloux | Peter Jay Fernandez |
+| Carbon de Castel-Jaloux | Peter Jay Fernandez |
 | Christian De Neuvillette | Daniel Sunjata |
 | Comte de Guiche | Chris Sarandon |
 | Cyrano de Bergerac | Kevin Kline |
+| Food Seller; Nun | Kate Guyton |
 | Gascony Cadet | Stephen Balantzian |
 | Gascony Cadet | Thomas Schall |
 | Gascony Cadet | Carman Lacivita |
@@ -495,8 +805,19 @@ No pre-Broadway engagement recorded.
 | Gascony Cadet | Keith Eric Chappelle |
 | Gascony Cadet | Baylen Thomas |
 | Gascony Cadet | Piter Marek |
+| Gascony Cadet; Guard; Poet | Keith Eric Chappelle |
+| Gascony Cadet; Marquis de Brissaille | Piter Marek |
+| Gascony Cadet; Marquis de Cuigy | Baylen Thomas |
+| Gascony Cadet; Montfleury; Porter | Tom Bloom |
+| Gascony Cadet; Musketeer | Daniel Stewart Sherman |
+| Gascony Cadet; Poet | Fred Rose |
+| Gascony Cadet; Poet; Theatregoer | Thomas Schall |
+| Gascony Cadet; Theatregoer's Son | Davis Duffield |
+| Gascony Cadet; Vicomte de Valvert | Carman Lacivita |
 | Jodelet | MacIntyre Dixon |
 | Le Bret | John Douglas Thompson |
+| Lignière; Théophraste Renaudot | Euan Morton |
+| Lise; Mother Marguerite | Nance Williamson |
 | Mother Marguerite | Nance Williamson |
 | Page | Alexander Sovronsky |
 | Page | Lucas Papaelias |
@@ -504,6 +825,7 @@ No pre-Broadway engagement recorded.
 | Ragueneau | Max Baker |
 | Roxane | Jennifer Garner |
 | Roxane's Duenna | Concetta Tomei |
+| Roxane's Duenna; Sister Marthe | Concetta Tomei |
 | Sister Claire | Ginifer King |
 | Théophraste Renaudot | Euan Morton |
 
@@ -511,18 +833,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Capuchin; Cyrano de Bergerac; Jodelet | Thomas Schall | Understudy/Swing |
+| Carbon de Castel-Jaloux; Vicomte de Valvert | Keith Eric Chappelle | Understudy/Swing |
+| Christian De Neuvillette | Baylen Thomas | Understudy/Swing |
+| Comte de Guiche; Le Bret | Stephen Balantzian | Understudy/Swing |
+| Lise; Mother Marguerite; Roxane's Duenna; Sister Marthe | Kate Guyton | Understudy/Swing |
+| Montfleury; Ragueneau | Daniel Stewart Sherman | Understudy/Swing |
+| Roxane | Ginifer King | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Arrangements and Incidental Music | Alexander Sovronsky, Lucas Papaelias |
+| Vocal Arrangements | Leenya Rideout |
 | vocal music arranger | Leenya Rideout |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Eli Gonda |
+| Director | David Leveaux |
+| Fight Director | Mark Deklin |
 | associate director | Eli Gonda |
 | director | David Leveaux |
 | fight director | Mark Deklin |
@@ -531,6 +870,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Abby Taylor Redmond, Colleen Kesterson, Sky Switser |
+| Assistant Scenic Design | Christine Peters, Lauren Alvarez, Robert Jay Braun |
+| Assistant Sound Design | David Stollings |
+| Associate Lighting Design | Hilary Manners, Michael Jones |
+| Associate Lighting Design/Moving Lights | Warren Flynn |
+| Associate Scenic Design | Frank McCullough |
+| Costume Design | Gregory Gale |
+| Hair Design | Tom Watson |
+| Lighting Design | Donald Holder |
+| Scenic Design | Tom Pye |
+| Sound Design | David Van+Tieghem |
+| Wig Design | Tom Watson |
 | assistant costume designer | Sky Switser |
 | assistant scenic designer | Christine Peters |
 | associate lighting designer | Hilary Manners |
@@ -549,6 +900,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | JV Mercanti |
+| Company Manager | Alexandra Gushin |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | Barlow Hartman |
+| Press Representative | John Barlow, Kevin Robak, Leslie Papa, Michael Hartman |
+| Producer | Barbara Manocherian, Bonnie Comley, James L Nederlander, Jon B Platt, Stephanie P McClelland, Stewart F Lane, Susan Bristow LLC, Terry Allen Kramer |
 | advertising | Inc. Spotco |
 | casting | JV Mercanti |
 | company manager | Alexandra Gushin |
@@ -560,6 +918,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Marybeth Abel |
+| Stage Manager | Andrew Neal |
 | production stage manager | Marybeth Abel |
 | stage manager | Andrew Neal |
 
@@ -567,6 +927,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Guitar/Drums | Lucas Papaelias |
+| Violin/Mandolin/Tin Whistle/Fife Player/Drums | Alexander Sovronsky |
 | guitar player and drums | Lucas Papaelias |
 | violin, mandolin, tin whistle, fife player, drums | Alexander Sovronsky |
 
@@ -574,6 +936,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Anthony Burgess |
+| Additional Musical Arrangements | Fred Rose |
+| Cellist | Fred Rose |
+| Dialect and Voice Coach | Deborah Hecht |
+| Fight Captain | Carman Lacivita |
+| Make Up & Prosthetics Design | Todd Kleitsch |
+| Photographer | Carol Rosegg |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
+| Translator | Anthony Burgess |
+| Vocal Coach | Deborah Hecht |
+| Writer | Edmond Rostand |
 | cellist | Fred Rose |
 | dialect and voice coach | Deborah Hecht |
 | fight captain | Carman Lacivita |
@@ -620,12 +993,8 @@ Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

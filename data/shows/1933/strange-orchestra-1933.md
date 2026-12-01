@@ -115,12 +115,26 @@ people:
       role: "director (staging)"
       name: "Charles Hopkins"
       person_id: "16485"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles Hopkins"
+      person_id: "82668"
     - department: "design"
       role: "scenic designer"
       name: "Robert Redington Sharpe"
       person_id: "94715"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Redington Sharpe"
+      person_id: "94715"
   producers:
     - role: "producer"
+      name: "Raymond Moore"
+      person_id: "91767"
+    - role: "Producer"
+      name: "Charles Hopkins"
+      person_id: "82668"
+    - role: "Producer"
       name: "Raymond Moore"
       person_id: "91767"
   crew: []
@@ -188,6 +202,7 @@ sources:
 | --- | --- |
 | Opened | 1933-11-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-11-28 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -221,6 +236,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -229,18 +248,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles Hopkins |
 | director (staging) | Charles Hopkins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Robert Redington Sharpe |
 | scenic designer | Robert Redington Sharpe |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Hopkins, Raymond Moore |
 | producer | Raymond Moore |
 
 ## Stage Crew
@@ -255,6 +277,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Rodney Ackland |
 | playwright | Rodney Ackland |
 
 ## Box Office

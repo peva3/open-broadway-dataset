@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-12-28"
-  closing: null
+  closing: "1928-10-20"
 counts:
   previews: null
   performances: 345
@@ -22,7 +22,7 @@ venues:
     - name: "Selwyn Theatre"
       city: "New York"
       start: "1927-12-28"
-      end: null
+      end: "1928-10-20"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jo"
+      performer: "Royal C. Stout"
+      person_id: "pbp-royalcstout"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,92 +164,34 @@ people:
       role: "director"
       name: "David Burton"
       person_id: "21577"
+    - department: "direction"
+      role: "Director"
+      name: "David Burton"
+      person_id: "21577"
   producers:
     - role: "producer"
+      name: "Jed Harris"
+      person_id: "54127"
+    - role: "Producer"
       name: "Jed Harris"
       person_id: "54127"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2009-09-20"
-  last_week: "2009-12-13"
-  weeks: 13
-  total_gross: 2627586
-  total_attendance: 53252
-  total_performances: 77
-  average_ticket: 49.34
-  average_capacity_pct: 79.6
-  best_week: "2009-10-18"
-  best_week_gross: 268524
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2009-09-20"
-      gross: 148558
-      attendance: 3633
-      capacity_pct: 69.87
-      performances: 0
-    - week: "2009-09-27"
-      gross: 176953
-      attendance: 4096
-      capacity_pct: 78.77
-      performances: 0
-    - week: "2009-10-04"
-      gross: 173550
-      attendance: 4194
-      capacity_pct: 92.0
-      performances: 0
-    - week: "2009-10-11"
-      gross: 199663
-      attendance: 4932
-      capacity_pct: 94.85
-      performances: 5
-    - week: "2009-10-18"
-      gross: 268524
-      attendance: 4613
-      capacity_pct: 88.71
-      performances: 8
-    - week: "2009-10-25"
-      gross: 257220
-      attendance: 4496
-      capacity_pct: 86.46
-      performances: 8
-    - week: "2009-11-01"
-      gross: 217833
-      attendance: 3715
-      capacity_pct: 71.44
-      performances: 8
-    - week: "2009-11-08"
-      gross: 229894
-      attendance: 4398
-      capacity_pct: 84.58
-      performances: 8
-    - week: "2009-11-15"
-      gross: 259843
-      attendance: 4594
-      capacity_pct: 88.35
-      performances: 8
-    - week: "2009-11-22"
-      gross: 201887
-      attendance: 3353
-      capacity_pct: 64.48
-      performances: 8
-    - week: "2009-11-29"
-      gross: 161070
-      attendance: 3456
-      capacity_pct: 66.46
-      performances: 8
-    - week: "2009-12-06"
-      gross: 148120
-      attendance: 3508
-      capacity_pct: 67.46
-      performances: 8
-    - week: "2009-12-13"
-      gross: 184471
-      attendance: 4264
-      capacity_pct: 82.0
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "The Royal Family (play)"
   url: "https://en.wikipedia.org/wiki/The_Royal_Family_%28play%29"
@@ -259,12 +208,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -281,9 +231,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # The Royal Family
@@ -300,12 +247,13 @@ The Royal Family is a play written by George S. Kaufman and Edna Ferber. Its pre
 | --- | --- |
 | Opened | 1927-12-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-10-20 |
 | Performances | 345 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Selwyn Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -325,6 +273,7 @@ No pre-Broadway engagement recorded.
 | Hall boy | Wally Stuart |
 | Herbert Dean | Orlando Daly |
 | Jo | C. Stout |
+| Jo | Royal C. Stout |
 | Julie Cavendish | Ann Andrews |
 | Kitty Dean | Catherine Calhoun Doucet |
 | McDermott | Murray Alper |
@@ -339,6 +288,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -347,6 +300,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Burton |
 | director | David Burton |
 
 ## Design
@@ -357,6 +311,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jed Harris |
 | producer | Jed Harris |
 
 ## Stage Crew
@@ -371,24 +326,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edna Ferber, George S Kaufman |
 | playwright | George S Kaufman |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 13 |
-| First report | 2009-09-20 |
-| Last report | 2009-12-13 |
-| Total gross | $2,627,586 |
-| Paid attendance | 53,252 |
-| Reported performances | 77 |
-| Average ticket | $49.34 |
-| Average capacity | 79.6% |
-| Best week | 2009-10-18 · $268,524 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -404,19 +347,18 @@ The exploits of the Barrymore-Drew family are parodied in this George S. Kaufman
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Royal Family (play)](https://en.wikipedia.org/wiki/The_Royal_Family_%28play%29) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

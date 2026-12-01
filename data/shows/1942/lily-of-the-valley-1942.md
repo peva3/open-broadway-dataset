@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Man"
+      performer: "Paul Lipson"
+      person_id: "87787"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,12 +171,27 @@ people:
       role: "director"
       name: "Ben Hecht"
       person_id: "9209"
+    - department: "direction"
+      role: "Director"
+      name: "Ben Hecht"
+      person_id: "9209"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
       person_id: "44060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Harry Horner"
+      person_id: "99427"
   producers:
     - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
   crew: []
@@ -245,6 +267,7 @@ Lily of the Valley is a drama in three acts by Ben Hecht. The play is set inside
 | --- | --- |
 | Opened | 1942-01-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-01-31 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -271,6 +294,7 @@ No pre-Broadway engagement recorded.
 | Joe | Will Lee |
 | Lieutenant Balboa | Clay Clement |
 | Mag | Alison Skipworth |
+| Man | Paul Lipson |
 | Man | Paul R Lipson |
 | Mike | John Shellie |
 | Mr. Whittleson | Eugene Keith |
@@ -285,6 +309,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -293,18 +321,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ben Hecht |
 | director | Ben Hecht |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Harry Horner |
+| Scenic Design | Harry Horner |
 | scenic designer | Harry Horner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Gilbert Miller |
 | producer | Gilbert Miller |
 
 ## Stage Crew
@@ -319,6 +351,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ben Hecht |
 | playwright | Ben Hecht |
 
 ## Box Office

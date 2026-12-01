@@ -13,8 +13,8 @@ dates:
   opening: "2014-04-16"
   closing: "2014-07-27"
 counts:
-  previews: null
-  performances: 0
+  previews: 31
+  performances: 118
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -107,7 +107,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Curley’s Wife"
+      performer: "Leighton Meester"
+      person_id: "65825"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "George; Slim; Whit; Curley"
+      performer: "Michael Dempsey"
+      person_id: "78602"
+      covers: null
+      start: null
+      end: null
+    - character: "Lennie"
+      performer: "Joel Marsh Garland"
+      person_id: "56593"
+      covers: null
+      start: null
+      end: null
+    - character: "Crooks"
+      performer: "Kevin Jackson"
+      person_id: "63649"
+      covers: null
+      start: null
+      end: null
+    - character: "Curley's Wife"
+      performer: "Erica Lutz"
+      person_id: "31301"
+      covers: null
+      start: null
+      end: null
+    - character: "Candy; The Boss; Carlson"
+      performer: "Stephen Payne"
+      person_id: "101364"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -115,6 +152,26 @@ people:
       role: "director"
       name: "Anna D Shapiro"
       person_id: "5528"
+    - department: "direction"
+      role: "Director"
+      name: "Anna D Shapiro"
+      person_id: "5528"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jonathan Berry"
+      person_id: "pbp-jonathanberry"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Cat Miller"
+      person_id: "pbp-catmiller"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Eric Schnall"
+      person_id: "31247"
     - department: "design"
       role: "lighting design"
       name: "Japhy Weideman"
@@ -127,6 +184,58 @@ people:
       role: "costume design"
       name: "Suttirat Larlarb"
       person_id: "102287"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Todd Rosenthal"
+      person_id: "105249"
+    - department: "design"
+      role: "Costume Design"
+      name: "Suttirat Larlarb"
+      person_id: "102287"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Design"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Sound Design"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Design"
+      name: "John McNulty"
+      person_id: "58132"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Kevin Depinet"
+      person_id: "pbp-kevindepinet"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Moria Sine Clinton"
+      person_id: "pbp-moriasineclinton"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Gary Slootskiy"
+      person_id: "37769"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Courtney O’Neill"
+      person_id: "pbp-courtneyoneill"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "JAX Messenger"
+      person_id: "pbp-jaxmessenger"
   producers:
     - role: "executive producer"
       name: "Ltd. 101 Productions"
@@ -137,7 +246,91 @@ people:
     - role: "associate producer"
       name: "Eric Schnall"
       person_id: "31247"
-  crew: []
+    - role: "Executive Producer"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Associate Producer"
+      name: "Eric Schnall"
+      person_id: "31247"
+    - role: "Producer"
+      name: "David Binder"
+      person_id: "pbp-davidbinder"
+    - role: "Producer"
+      name: "Kate Lear"
+      person_id: "pbp-katelear"
+    - role: "Producer"
+      name: "Darren Bagert"
+      person_id: "pbp-darrenbagert"
+    - role: "Producer"
+      name: "Adam Zotovich"
+      person_id: "841"
+    - role: "Producer"
+      name: "Latitude Link"
+      person_id: "pbp-latitudelink"
+    - role: "Producer"
+      name: "Piedmont Productions"
+      person_id: "pbp-piedmontproductions"
+    - role: "Producer"
+      name: "Raise the Roof"
+      person_id: "pbp-raisetheroof"
+    - role: "Producer"
+      name: "Paula Marie Black"
+      person_id: "pbp-paulamarieblack"
+    - role: "Producer"
+      name: "Marc Turtletaub"
+      person_id: "pbp-marcturtletaub"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+    - role: "Producer"
+      name: "Marianne Mills"
+      person_id: "pbp-mariannemills"
+    - role: "Producer"
+      name: "Jayne Baron Sherman"
+      person_id: "pbp-jaynebaronsherman"
+    - role: "Producer"
+      name: "Martin Massman"
+      person_id: "75314"
+    - role: "Producer"
+      name: "Judy Kent"
+      person_id: "pbp-judykent"
+    - role: "Producer"
+      name: "Wendy Knudsen"
+      person_id: "pbp-wendyknudsen"
+    - role: "Producer"
+      name: "Kevin Niu"
+      person_id: "pbp-kevinniu"
+    - role: "Producer"
+      name: "Michael Watt"
+      person_id: "79281"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Associate Producer"
+      name: "Mark Berger"
+      person_id: "74581"
+    - role: "Associate Producer"
+      name: "Matthew Masten"
+      person_id: "pbp-matthewmasten"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
+    - role: "Stage Manager"
+      name: "Cambra Overend"
+      person_id: "14031"
+    - role: "Assistant Stage Manager"
+      name: "Sara J. Grady"
+      person_id: "pbp-sarajgrady"
+    - role: "Stage Manager"
+      name: "Sara J. Grady"
+      person_id: "pbp-sarajgrady"
+    - role: "Assistant Stage Manager"
+      name: "Howard Tilkin"
+      person_id: "pbp-howardtilkin"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -301,11 +494,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -343,8 +533,9 @@ Of Mice and Men is a play adapted from John Steinbeck's 1937 novel of the same n
 | --- | --- |
 | Opened | 2014-04-16 |
 | Previewed from | 2014-03-19 |
+| Previews | 31 |
 | Closed | 2014-07-27 |
-| Performances | unknown |
+| Performances | 118 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
@@ -364,6 +555,7 @@ No pre-Broadway engagement recorded.
 | Curley | Alex Morf |
 | Curley's Wife | Erica Lutz |
 | Curley's Wife | Leighton Meester |
+| Curley’s Wife | Leighton Meester |
 | George | James Franco |
 | Lennie | Chris O'Dowd |
 | Slim | Jim Parrack |
@@ -374,7 +566,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Candy; The Boss; Carlson | Stephen Payne | Understudy/Swing |
+| Crooks | Kevin Jackson | Understudy/Swing |
+| Curley's Wife | Erica Lutz | Understudy/Swing |
+| George; Slim; Whit; Curley | Michael Dempsey | Understudy/Swing |
+| Lennie | Joel Marsh Garland | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -384,12 +586,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Cat Miller, Jonathan Berry |
+| Director | Anna D Shapiro |
+| Fight Director | Thomas Schall |
+| Marketing Director | Eric Schnall |
 | director | Anna D Shapiro |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | JAX Messenger |
+| Assistant Scenic Designer | Courtney O’Neill |
+| Associate Costume Designer | Moria Sine Clinton |
+| Associate Lighting Designer | Gary Slootskiy |
+| Associate Scenic Designer | Kevin Depinet |
+| Associate Sound Designer | Christopher Cronin |
+| Costume Design | Suttirat Larlarb |
+| Hair and Wig Design | Charles G LaPointe |
+| Lighting Design | Japhy Weideman |
+| Make-up Design | John McNulty |
+| Scenic Design | Todd Rosenthal |
+| Sound Design | Michael Bodeen, Rob Milburn |
 | costume design | Suttirat Larlarb |
 | lighting design | Japhy Weideman |
 | sound design | Rob Millburn |
@@ -398,13 +616,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Katie Pope |
+| Associate Producer | Eric Schnall, Mark Berger, Matthew Masten |
+| Casting | James Calleri |
+| Company Manager | Bobby Driggers |
+| Executive Producer | 101 Productions, Ltd. |
+| General Press Representative | Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Colgan McNeil, Matt Polk, Sasha Pensanti, Wayne Wolfe |
+| Producer | Adam Zotovich, Barbara Whitman, Darren Bagert, David Binder, Jayne Baron Sherman, Judy Kent, Kate Lear, Kevin Niu, Latitude Link, Marc Turtletaub, Marianne Mills, Martin Massman, Michael Watt, Paula Marie Black, Piedmont Productions, Raise the Roof, Ruth Hendel, The Shubert Organization, Wendy Knudsen |
 | associate producer | Eric Schnall |
 | executive producer | Ltd. 101 Productions |
 | producer | Adam Zotovich |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Howard Tilkin, Sara J. Grady |
+| Production Stage Manager | Jane Grey-Jones |
+| Stage Manager | Cambra Overend, Sara J. Grady |
 
 ## Orchestra
 
@@ -417,6 +649,14 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Chris O'Dowd is appearing with the permission of | Actors' Equity Association |
+| Dialect/Vocal Coach | Cecilie O'Reilly |
+| Fight Captain | James McMenamin |
+| General Management | 101 Productions, Ltd. |
+| Original Music | David Singer |
+| Playwright | John Steinbeck |
+| Production Photographer | Richard Phibbs |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | playwright | John Steinbeck |
 | set design | Todd Rosenthal |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -459,12 +699,8 @@ George, an affable migrant farm worker, and Lennie, a towering simple-minded ple
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

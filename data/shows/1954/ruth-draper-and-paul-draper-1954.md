@@ -52,8 +52,17 @@ people:
     - role: "producer"
       name: "Charles Bowden"
       person_id: "15994"
+    - role: "Producer"
+      name: "Richard Barr"
+      person_id: "92496"
+    - role: "Producer"
+      name: "Charles Bowden"
+      person_id: "15994"
   crew:
     - role: "stage manager"
+      name: "Barnett Owen"
+      person_id: "8455"
+    - role: "Stage Manager"
       name: "Barnett Owen"
       person_id: "8455"
   orchestra: []
@@ -119,6 +128,7 @@ sources:
 | --- | --- |
 | Opened | 1954-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-01-15 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -143,6 +153,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -159,6 +173,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Phillip Bloom |
+| Producer | Charles Bowden, Richard Barr |
 | general manager | Ben Boyar |
 | press representative | Phillip Bloom |
 | producer | Charles Bowden |
@@ -167,6 +183,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Barnett Owen |
 | stage manager | Barnett Owen |
 
 ## Orchestra
@@ -175,7 +192,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Mr. Draper\'s Accompanist | John Coleman |
 
 ## Box Office
 

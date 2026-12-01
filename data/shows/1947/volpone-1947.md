@@ -128,12 +128,31 @@ people:
       start: null
       end: null
       note: null
+    - character: "Magistrate; Peregrine"
+      performer: "Malcolm Watson"
+      person_id: "71792"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Donald Wolfit"
+      person_id: "24408"
+    - department: "direction"
+      role: "Staging"
+      name: "Christopher Ede"
+      person_id: "pbp-christopherede"
     - department: "design"
       role: "scenic designer"
+      name: "Donald Wolfit"
+      person_id: "24408"
+    - department: "design"
+      role: "Scenic Design"
       name: "Donald Wolfit"
       person_id: "24408"
   producers:
@@ -141,6 +160,9 @@ people:
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Hall Shelton"
+      person_id: "42980"
+    - role: "Producer"
       name: "Hall Shelton"
       person_id: "42980"
   crew: []
@@ -215,6 +237,7 @@ Volpone ([volˈpoːne], Italian for "sly fox") is a comedy play by English playw
 | --- | --- |
 | Opened | 1947-02-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-03-06 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -239,6 +262,7 @@ No pre-Broadway engagement recorded.
 | Magistrate | George Bradford |
 | Magistrate | Josef Shear |
 | Magistrate | Malcolm Watson |
+| Magistrate; Peregrine | Malcolm Watson |
 | Mosca | John Wynyard |
 | Nano | Richard Blythe |
 | Sir Politick Would-Be | Robert Algar |
@@ -251,24 +275,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Christopher Ede, Donald Wolfit |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Wolfit |
 | scenic designer | Donald Wolfit |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Hall Shelton |
 | producer | Hall Shelton |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -284,6 +316,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced By Arrangement With | Advance Players Association, Ltd. |
+| Writer | Ben Jonson |
 | playwright | Ben Jonson |
 
 ## Box Office

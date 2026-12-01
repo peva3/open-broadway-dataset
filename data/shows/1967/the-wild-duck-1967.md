@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1967-01-11"
       end: "1967-06-17"
@@ -205,12 +205,128 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Sörby"
+      performer: "Esther Benson"
+      person_id: "31832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Ekdal [Alternate]; Relling"
+      performer: "Joseph Bird"
+      person_id: "59426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chamberlain Kasperson; Graaberg [Alternate]; Hjalmar Ekdal [Alternate]"
+      performer: "Dan Bly"
+      person_id: "20601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hedvig [Alternate]"
+      performer: "Patricia Conolly"
+      person_id: "86953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chamberlain Balle [Alternate]; Molvik [Alternate]"
+      performer: "Keene Curtis"
+      person_id: "62943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Ekdal [Alternate]"
+      performer: "Will Geer"
+      person_id: "109957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregers Werle [Alternate]; Petterson; Werle [Alternate]"
+      performer: "Gordon Gould"
+      person_id: "41282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chamberlain Balle [Alternate]; Chamberlain Kasperson [Alternate]; Gentleman; Molvik [Alternate]; Petterson [Alternate]; Relling [Alternate]"
+      performer: "James Greene"
+      person_id: "51580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gina [Alternate]"
+      performer: "Rosemary Harris"
+      person_id: "96280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman [Alternate]"
+      performer: "Michael Alan MacDonald"
+      person_id: "78408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Graaberg [Alternate]; Molvik"
+      performer: "Nicholas Martin"
+      person_id: "84592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chamberlain Balle; Molvik [Alternate]"
+      performer: "George Pentecost"
+      person_id: "39236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman; Graaberg [Alternate]; Jensen [Alternate]"
+      performer: "Stephen Peters"
+      person_id: "101367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregers Werle [Alternate]"
+      performer: "Ellis Rabb"
+      person_id: "30110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chamberlain Kasperson [Alternate]; Graaberg; Jensen [Alternate]"
+      performer: "Joel Stuart"
+      person_id: "56621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Sörby [Alternate]"
+      performer: "Dee Victor"
+      person_id: "22779"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Director"
       name: "Stephen Porter"
       person_id: "101373"
     - department: "design"
@@ -225,8 +341,23 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
   producers:
     - role: "producer"
+      name: "APA Phoenix Repertory Company"
+      person_id: "450"
+    - role: "Producer"
       name: "APA Phoenix Repertory Company"
       person_id: "450"
   crew: []
@@ -321,7 +452,7 @@ sources:
 
 # The Wild Duck
 
-*Revival play · opened 11 January 1967 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 11 January 1967 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -334,11 +465,12 @@ Themes of visibility and recognition permeate the narrative, featuring character
 | --- | --- |
 | Opened | 1967-01-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1967-06-17 |
 | Performances | 45 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -351,18 +483,30 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Chamberlain Balle | James Greene |
 | Chamberlain Balle | Keene Curtis |
+| Chamberlain Balle [Alternate]; Chamberlain Kasperson [Alternate]; Gentleman; Molvik [Alternate]; Petterson [Alternate]; Relling [Alternate] | James Greene |
+| Chamberlain Balle [Alternate]; Molvik [Alternate] | Keene Curtis |
+| Chamberlain Balle; Molvik [Alternate] | George Pentecost |
 | Chamberlain Kasperson | Joel Stuart |
+| Chamberlain Kasperson [Alternate]; Graaberg; Jensen [Alternate] | Joel Stuart |
+| Chamberlain Kasperson; Graaberg [Alternate]; Hjalmar Ekdal [Alternate] | Dan Bly |
 | Gentleman | Alan Fudge |
 | Gentleman | Michael Alan MacDonald |
 | Gentleman | Nikos Kafkalis |
+| Gentleman [Alternate] | Michael Alan MacDonald |
+| Gentleman; Graaberg [Alternate]; Jensen [Alternate] | Stephen Peters |
 | Gina | Betty Miller |
 | Gina | Rosemary Harris |
+| Gina [Alternate] | Rosemary Harris |
 | Graaberg | Nicholas Martin |
+| Graaberg [Alternate]; Molvik | Nicholas Martin |
 | Gregers Werle | Clayton Corzatte |
 | Gregers Werle | Ellis Rabb |
 | Gregers Werle | Gordon Gould |
+| Gregers Werle [Alternate] | Ellis Rabb |
+| Gregers Werle [Alternate]; Petterson; Werle [Alternate] | Gordon Gould |
 | Hedvig | Jennifer Harmon |
 | Hedvig | Patricia Conolly |
+| Hedvig [Alternate] | Patricia Conolly |
 | Hjalmar Ekdal | Dan Bly |
 | Hjalmar Ekdal | Donald Moffat |
 | Jensen | Stephen Peters |
@@ -370,7 +514,11 @@ No pre-Broadway engagement recorded.
 | Lt. Ekdal | Sydney Walker |
 | Lt. Ekdal | Will Geer |
 | Lt. Ekdal | Joseph Bird |
+| Lt. Ekdal [Alternate] | Will Geer |
+| Lt. Ekdal [Alternate]; Relling | Joseph Bird |
 | Molvik | George Pentecost |
+| Mrs. Sörby | Esther Benson |
+| Mrs. Sörby [Alternate] | Dee Victor |
 | Unnamed role | Dee Victor |
 | Unnamed role | Esther Benson |
 | Werle | Richard Woods |
@@ -381,6 +529,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -389,12 +541,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Stephen Porter |
 | director | Stephen Porter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | Gilbert V. Hemsley Jr. |
+| Scenic Design | James Tilton |
 | costume designer | Nancy Potts |
 | lighting designer | Gilbert V. Hemsley Jr. |
 | scenic designer | James Tilton |
@@ -403,6 +559,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | APA Phoenix Repertory Company |
 | producer | APA Phoenix Repertory Company |
 
 ## Stage Crew
@@ -417,6 +574,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 
 ## Box Office

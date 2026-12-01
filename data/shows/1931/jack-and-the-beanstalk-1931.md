@@ -338,7 +338,287 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Tanner"
+      performer: "John Barr"
+      person_id: "pbp-johnbarr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giant"
+      performer: "Ray Middleton"
+      person_id: "99438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butcher; Ensemble"
+      performer: "Roy Nichols"
+      person_id: "96593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barker; Ensemble"
+      performer: "Roland Partridge"
+      person_id: "95511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magic Harp Soli; Ensemble"
+      performer: "Apolyna Stoskus"
+      person_id: "6413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Locksmith; Ensemble"
+      performer: "Willard Young"
+      person_id: "110139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Antoine"
+      person_id: "pbp-missantoine"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mr. Audenci"
+      person_id: "pbp-mraudenci"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mordecai Bauman"
+      person_id: "81776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mr. Bogges"
+      person_id: "pbp-mrbogges"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Chapelle"
+      person_id: "pbp-misschapelle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Couchman"
+      person_id: "pbp-misscouchman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Dorff"
+      person_id: "pbp-missdorff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Gilman"
+      person_id: "pbp-missgilman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mr. Haywood"
+      person_id: "pbp-mrhaywood"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mr. Hill"
+      person_id: "pbp-mrhill"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Huddle"
+      person_id: "pbp-misshuddle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mr. Kaminet"
+      person_id: "pbp-mrkaminet"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Janice Kraushaar"
+      person_id: "52990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Lapidus"
+      person_id: "pbp-misslapidus"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Leshure"
+      person_id: "pbp-missleshure"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Lockwood"
+      person_id: "pbp-misslockwood"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Malolie"
+      person_id: "pbp-missmalolie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mr. Marsh"
+      person_id: "pbp-mrmarsh"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Marshall"
+      person_id: "pbp-missmarshall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss O'Connell"
+      person_id: "pbp-missoconnell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Olson"
+      person_id: "pbp-missolson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mr. Pratt"
+      person_id: "pbp-mrpratt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Schwan"
+      person_id: "pbp-missschwan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Strickler"
+      person_id: "pbp-missstrickler"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Waltenberg"
+      person_id: "pbp-misswaltenberg"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mr. Weisecup"
+      person_id: "pbp-mrweisecup"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Wisecup"
+      person_id: "pbp-misswisecup"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mr. Worthington"
+      person_id: "pbp-mrworthington"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Magic Harp Soli"
+      performer: "John Barr"
+      person_id: "pbp-johnbarr"
+      covers: null
+      start: null
+      end: null
+    - character: "Butcher"
+      performer: "Mordecai Bauman"
+      person_id: "81776"
+      covers: null
+      start: null
+      end: null
+    - character: "Giant"
+      performer: "Julius Heuhn"
+      person_id: "61345"
+      covers: null
+      start: null
+      end: null
+    - character: "Magic Harp Soli"
+      performer: "Janice Kraushaar"
+      person_id: "52990"
+      covers: null
+      start: null
+      end: null
+    - character: "Princess"
+      performer: "Ruby Mercer"
+      person_id: "96743"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack"
+      performer: "Alma Milstead"
+      person_id: "3953"
+      covers: null
+      start: null
+      end: null
+    - character: "Cow"
+      performer: "George Newton"
+      person_id: "39181"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -350,16 +630,31 @@ people:
       role: "composer"
       name: "Louis Gruenberg"
       person_id: "69102"
+    - department: "music"
+      role: "Musical Director"
+      name: "Albert Stoessel"
+      person_id: "2256"
     - department: "direction"
       role: "director (staging)"
+      name: "Alfredo Valenti"
+      person_id: "3097"
+    - department: "direction"
+      role: "Staging"
       name: "Alfredo Valenti"
       person_id: "3097"
     - department: "design"
       role: "scenic designer"
       name: "Margaret Linley"
       person_id: "72529"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Margaret Linley"
+      person_id: "72529"
   producers:
     - role: "producer"
+      name: "George Bye"
+      person_id: "38452"
+    - role: "Producer"
       name: "George Bye"
       person_id: "38452"
   crew: []
@@ -394,12 +689,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -427,6 +720,7 @@ sources:
 | --- | --- |
 | Opened | 1931-12-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1932-01-02 |
 | Performances | 18 |
 | Intermissions | 0 |
@@ -443,11 +737,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Barker | Roland Partridge |
+| Barker; Ensemble | Roland Partridge |
 | Butcher | Mordecai Bauman |
+| Butcher; Ensemble | Roy Nichols |
 | Cow | George Newton |
 | Cow | Roderic Cross |
 | Ensemble | Willard Young |
 | Ensemble | Cricket Wooten |
+| Ensemble | Janice Kraushaar |
 | Ensemble | Apolyna Stoskus |
 | Ensemble | Antoine |
 | Ensemble | Chapelle |
@@ -466,6 +763,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Strickler |
 | Ensemble | Waltenberg |
 | Ensemble | Wisecup |
+| Ensemble | Mordecai Bauman |
 | Ensemble | Audenci |
 | Ensemble | Bogges |
 | Ensemble | Haywood |
@@ -476,27 +774,70 @@ No pre-Broadway engagement recorded.
 | Ensemble | Weisecup |
 | Ensemble | Worthington |
 | Ensemble | Roy Nichols |
+| Ensemble | Miss Antoine |
+| Ensemble | Miss Chapelle |
+| Ensemble | Miss Couchman |
+| Ensemble | Miss Dorff |
+| Ensemble | Miss Gilman |
+| Ensemble | Miss Huddle |
+| Ensemble | Miss Lapidus |
+| Ensemble | Miss Leshure |
+| Ensemble | Miss Lockwood |
+| Ensemble | Miss Malolie |
+| Ensemble | Miss Marshall |
+| Ensemble | Miss O'Connell |
+| Ensemble | Miss Olson |
+| Ensemble | Miss Schwan |
+| Ensemble | Miss Strickler |
+| Ensemble | Miss Waltenberg |
+| Ensemble | Miss Wisecup |
+| Ensemble | Mr. Audenci |
+| Ensemble | Mr. Bogges |
+| Ensemble | Mr. Haywood |
+| Ensemble | Mr. Hill |
+| Ensemble | Mr. Kaminet |
+| Ensemble | Mr. Marsh |
+| Ensemble | Mr. Pratt |
+| Ensemble | Mr. Weisecup |
+| Ensemble | Mr. Worthington |
 | Giant | Julius Heuhn |
 | Giant | Raymond Middleton |
+| Giant | Ray Middleton |
 | Jack | Alma Milstead |
 | Jack | Mary Katherine Akins |
+| Locksmith; Ensemble | Willard Young |
 | Magic Harp Soli | Janice Kraushaar |
 | Magic Harp Soli | "i" John Barr |
+| Magic Harp Soli; Ensemble | Apolyna Stoskus |
 | Mother | Marion Selee |
 | Mother | Beatrice Hegt |
 | Princess | Pearl Besuner |
 | Princess | Ruby Mercer |
+| Tanner | John Barr |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Butcher | Mordecai Bauman | Understudy/Swing |
+| Cow | George Newton | Understudy/Swing |
+| Giant | Julius Heuhn | Understudy/Swing |
+| Jack | Alma Milstead | Understudy/Swing |
+| Magic Harp Soli | Janice Kraushaar | Understudy/Swing |
+| Magic Harp Soli | John Barr | Understudy/Swing |
+| Princess | Ruby Mercer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Albert Stoessel |
 | composer | Louis Gruenberg |
 | musical director | Albert Stoessel |
 
@@ -504,18 +845,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alfredo Valenti |
 | director (staging) | Alfredo Valenti |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Margaret Linley |
 | scenic designer | Margaret Linley |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | George Bye |
 | producer | George Bye |
 
 ## Stage Crew
@@ -530,6 +874,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | John Erskine |
+| Music | Louis Gruenberg |
+| Presenter | Julliard School of Music |
 | librettist | John Erskine |
 
 ## Box Office
@@ -551,7 +898,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -560,7 +906,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

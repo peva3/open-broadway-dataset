@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-06-03"
   opening: "1980-06-15"
   closing: "1980-06-25"
 counts:
-  previews: null
+  previews: 13
   performances: 12
   intermissions: 1
 runtime_minutes: null
@@ -121,7 +121,74 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Carlyle; Cowboy; Mr. Clapton; de Maupassant"
+      performer: "Oliver Pierre"
+      person_id: "85986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Clapton; Mrs. Clayton; Mrs. Mayhew"
+      performer: "Evalyn Baron"
+      person_id: "32691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chapman; Smith; Tobin; Whitehouse"
+      performer: "Steve Burney"
+      person_id: "101491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actress; Bootblack; Enid; Newsboy; Nursemaid; Topsy"
+      performer: "Ann Hodapp"
+      person_id: "5298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessie; Lilly; School Girl; Secretary"
+      performer: "Valerie Mahaffey"
+      person_id: "106613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate; Laura; Nellie"
+      performer: "Kristin Meadows"
+      person_id: "64163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Waiter; Headmaster; Kendrick; Lord Folkestone"
+      performer: "Alex Wipf"
+      person_id: "2558"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Actress; Bootblack; Enid; Jessie; Lilly; Newsboy; Nursemaid; School Girl; Secretary; Topsy"
+      performer: "Valerie Beaman"
+      person_id: "106577"
+      covers: null
+      start: null
+      end: null
+    - character: "Chapman; French Waiter; Headmaster; Kendrick; Lord Folkestone; Smith; Tobin; Whitehouse"
+      performer: "Ralph Bruneau"
+      person_id: "91019"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate; Laura; Mrs. Clapton; Mrs. Clayton; Mrs. Mayhew; Nellie"
+      performer: "Susan Elizabeth Scott"
+      person_id: "102081"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -141,8 +208,24 @@ people:
       role: "music arranger (additional arrangements)"
       name: "Michael Rose"
       person_id: "79122"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Rose"
+      person_id: "79122"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Michael Reed"
+      person_id: "79104"
     - department: "direction"
       role: "choreographer (musical staging)"
+      name: "Michael Vernon"
+      person_id: "79259"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Gillespie"
+      person_id: "94151"
+    - department: "direction"
+      role: "Musical Staging"
       name: "Michael Vernon"
       person_id: "79259"
     - department: "design"
@@ -151,6 +234,14 @@ people:
       person_id: "75378"
     - department: "design"
       role: "lighting designer"
+      name: "Ruth Roberts"
+      person_id: "97385"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Martin Tilley"
+      person_id: "75378"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ruth Roberts"
       person_id: "97385"
   producers:
@@ -166,6 +257,18 @@ people:
     - role: "producer (in association with)"
       name: "Theodore P. Donahue Jr."
       person_id: "104175"
+    - role: "Producer"
+      name: "David Black"
+      person_id: "21551"
+    - role: "Producer"
+      name: "Robert Fabian"
+      person_id: "94083"
+    - role: "Associate Producer"
+      name: "Norma Adler"
+      person_id: "pbp-normaadler"
+    - role: "Associate Producer"
+      name: "Michael A Riddell"
+      person_id: "78403"
   crew:
     - role: "production stage manager"
       name: "Larry Forde"
@@ -176,6 +279,15 @@ people:
     - role: "stage manager"
       name: "Steven Beckler"
       person_id: "101619"
+    - role: "Production Stage Manager"
+      name: "Larry Forde"
+      person_id: "64695"
+    - role: "Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Assistant Stage Manager"
+      name: "Ralph Bruneau"
+      person_id: "91019"
   orchestra: []
   replacements: []
 box_office:
@@ -207,11 +319,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -245,7 +354,8 @@ Fearless Frank is a 1967 American fantasy comedy film written and directed by Ph
 | Field | Value |
 | --- | --- |
 | Opened | 1980-06-15 |
-| Previewed from | — |
+| Previewed from | 1980-06-03 |
+| Previews | 13 |
 | Closed | 1980-06-25 |
 | Performances | 12 |
 | Intermissions | 1 |
@@ -261,14 +371,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Actress; Bootblack; Enid; Newsboy; Nursemaid; Topsy | Ann Hodapp |
 | Bootblack | Ann Hodapp |
+| Carlyle; Cowboy; Mr. Clapton; de Maupassant | Oliver Pierre |
 | Chapman | Steve Burney |
+| Chapman; Smith; Tobin; Whitehouse | Steve Burney |
 | Cowboy | Oliver Pierre |
 | Cowboy, Carlyle, Mr. Clapton, de Maupassant, Dowson | Olivier Pierre |
 | Frank Harris | Niall Toibin |
 | French Waiter, Headmaster, Kendrick, Lord Folkenstone, Whistler | Alex Wipf |
+| French Waiter; Headmaster; Kendrick; Lord Folkestone | Alex Wipf |
+| Jessie; Lilly; School Girl; Secretary | Valerie Mahaffey |
 | Kate | Kristin Meadows |
+| Kate; Laura; Nellie | Kristin Meadows |
 | Lord Folkestone | Ralph Bruneau |
+| Mrs. Clapton; Mrs. Clayton; Mrs. Mayhew | Evalyn Baron |
 | Mrs. Mayhew | Susan Elizabeth Scott |
 | Mrs. Mayhew | Evalyn Baron |
 | Nellie, Kate, Laura | Kristen Meadows |
@@ -279,12 +396,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Actress; Bootblack; Enid; Jessie; Lilly; Newsboy; Nursemaid; School Girl; Secretary; Topsy | Valerie Beaman | Understudy/Swing |
+| Chapman; French Waiter; Headmaster; Kendrick; Lord Folkestone; Smith; Tobin; Whitehouse | Ralph Bruneau | Understudy/Swing |
+| Kate; Laura; Mrs. Clapton; Mrs. Clayton; Mrs. Mayhew; Nellie | Susan Elizabeth Scott | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Michael Reed |
+| Musical Director | Michael Rose |
 | composer | Dave Brown |
 | lyricist | Andrew Davies |
 | music arranger (additional arrangements) | Michael Rose |
@@ -294,12 +421,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Gillespie |
+| Musical Staging | Michael Vernon |
 | choreographer (musical staging) | Michael Vernon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ruth Roberts |
+| Scenic Design | Martin Tilley |
 | lighting designer | Ruth Roberts |
 | scenic designer | Martin Tilley |
 
@@ -307,6 +438,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Interart |
+| Associate Producer | Michael A Riddell, Norma Adler |
+| Casting | Mary Jo Slater |
+| General Manager | Theatre Now, Inc. |
+| Press Representative | Hunt / Pucci Associates |
+| Producer | David Black, Robert Fabian |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Michael A Riddell |
 | casting | Mary Jo Slater |
@@ -319,6 +456,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ralph Bruneau |
+| Production Stage Manager | Larry Forde |
+| Stage Manager | Steven Beckler |
 | assistant stage manager | Ralph Bruneau |
 | production stage manager | Larry Forde |
 | stage manager | Steven Beckler |
@@ -331,6 +471,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | Michael Rose |
+| Book | Andrew Davies |
+| Costumes Supervisor | Carrie F Robbins |
+| Dance Captain | Valerie Beaman |
+| Lyrics | Andrew Davies |
+| Music | Dave Brown |
+| Originally Presented at | King's Head Theatre Club |
+| Photographer | Roger Greenawalt |
+| Produced in Association with | Oscar Lewenstein, Theodore P. Donahue Jr. |
 | costumes supervisor | Carrie F Robbins |
 | dance captain | Valerie Beaman |
 | production photographer | Roger Greenawalt |
@@ -355,15 +504,13 @@ His body is discovered by The Good Doctor and his servant Alfred. Claude uses hi
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

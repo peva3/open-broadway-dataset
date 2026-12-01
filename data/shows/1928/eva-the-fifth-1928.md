@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-08-28"
-  closing: null
+  closing: "1928-10-01"
 counts:
   previews: null
   performances: 63
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1928-08-28"
-      end: null
+      end: "1928-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lorna Montrose"
+      performer: "Mary Duryea"
+      person_id: "75716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Connie Bard"
+      performer: "Nila Mac"
+      person_id: "84882"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,8 +164,18 @@ people:
       role: "director (staging)"
       name: "John Golden"
       person_id: "57569"
+    - department: "direction"
+      role: "Staging"
+      name: "John Golden"
+      person_id: "57569"
   producers:
     - role: "producer"
+      name: "Edgar Selwyn"
+      person_id: "26951"
+    - role: "Producer"
+      name: "John Golden"
+      person_id: "57569"
+    - role: "Producer"
       name: "Edgar Selwyn"
       person_id: "26951"
   crew: []
@@ -190,7 +214,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -220,12 +243,13 @@ sources:
 | --- | --- |
 | Opened | 1928-08-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-10-01 |
 | Performances | 63 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -236,6 +260,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Flagman | Harry Swan |
+| Connie Bard | Nila Mac |
 | Connie Bard | Nila Mack |
 | Dave Amazon | Ross Hertz |
 | Ed Bondell | Edward M Favor |
@@ -245,6 +270,7 @@ No pre-Broadway engagement recorded.
 | Jane Truxton | Florence Pendleton |
 | Jeff Morgan | Julian Noa |
 | Leon Montrose | William Wadsworth |
+| Lorna Montrose | Mary Duryea |
 | Lorna Montrose | May Duryea |
 | Mal Thorne | Buford Armitage |
 | Newton Wampler | Philip Barrison |
@@ -258,6 +284,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -266,6 +296,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Golden |
 | director (staging) | John Golden |
 
 ## Design
@@ -276,6 +307,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Edgar Selwyn, John Golden |
 | producer | Edgar Selwyn |
 
 ## Stage Crew
@@ -290,6 +322,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Golden, Kenyon Nicholson |
 | playwright | Kenyon Nicholson |
 
 ## Box Office
@@ -310,7 +343,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

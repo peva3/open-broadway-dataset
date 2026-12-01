@@ -13,13 +13,13 @@ dates:
   opening: "1968-10-06"
   closing: "1968-10-26"
 counts:
-  previews: null
+  previews: 3
   performances: 17
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1968-10-06"
       end: "1968-10-26"
@@ -49,8 +49,20 @@ people:
       role: "musical director"
       name: "Raymond Bernard"
       person_id: "91672"
+    - department: "music"
+      role: "Musical Director"
+      name: "Raymond Bernard"
+      person_id: "91672"
     - department: "design"
       role: "lighting designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -60,8 +72,17 @@ people:
     - role: "producer"
       name: "Norman Twain"
       person_id: "85512"
+    - role: "Producer"
+      name: "Norman Twain"
+      person_id: "85512"
+    - role: "Producer"
+      name: "Marcel Akselrod"
+      person_id: "pbp-marcelakselrod"
   crew:
     - role: "production stage manager"
+      name: "Michael Thoma"
+      person_id: "79226"
+    - role: "Production Stage Manager"
       name: "Michael Thoma"
       person_id: "79226"
   orchestra:
@@ -72,6 +93,18 @@ people:
     - instrument: "electric guitar"
       performer: "Pierre DorRagon"
       person_id: "90166"
+      chair: null
+    - instrument: "Bass"
+      performer: "Herbert Tissier"
+      person_id: "46739"
+      chair: null
+    - instrument: "Electric Guitar"
+      performer: "Pierre DorRagon"
+      person_id: "90166"
+      chair: null
+    - instrument: "Spanish Guitar"
+      performer: "Harry Katz"
+      person_id: "pbp-harrykatz"
       chair: null
   replacements: []
 box_office:
@@ -126,7 +159,7 @@ sources:
 
 # Gilbert Becaud Sings Love
 
-*Original production · opened 06 October 1968 at the Cort Theatre (Broadway), New York*
+*Original production · opened 06 October 1968 at the Cort Theatre, New York*
 
 ## Run
 
@@ -134,11 +167,12 @@ sources:
 | --- | --- |
 | Opened | 1968-10-06 |
 | Previewed from | — |
+| Previews | 3 |
 | Closed | 1968-10-26 |
 | Performances | 17 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -157,10 +191,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Raymond Bernard |
 | composer | Gilbert Becaud |
 | musical director | Raymond Bernard |
 
@@ -172,12 +211,17 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Sherman Gross |
+| Press Representative | Frank Goodman |
+| Producer | Marcel Akselrod, Norman Twain |
 | general manager | Sherman Gross |
 | press assistant | Abby Hirsch |
 | press representative | Frank Goodman |
@@ -188,12 +232,16 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Thoma |
 | production stage manager | Michael Thoma |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | Herbert Tissier |
+| Electric Guitar | Pierre DorRagon |
+| Spanish Guitar | Harry Katz |
 | bass | Herbert Tissier |
 | electric guitar | Pierre DorRagon |
 
@@ -201,6 +249,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Drummer | Pierre Lemarchand |
+| Lyrics for selections written | Carl Sigman, Charles Aznavour, Gilbert Becaud, Jean Broussolle, Louis Amade, Mack David, Maurice Vidalin, Pierre Delanoe |
+| Music | Gilbert Becaud |
+| Pianist | Gilbert Sigrist |
+| Produced by arrangement with | Felix Marouani |
 | drummer | Pierre Lemarchand |
 | pianist | Gilbert Sigrist |
 

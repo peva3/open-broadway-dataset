@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1976-11-23"
       end: "1976-11-28"
@@ -103,7 +103,7 @@ sources:
 
 # Natalie Cole
 
-*Original production · opened 23 November 1976 at the Winter Garden Theatre (Broadway), New York*
+*Original production · opened 23 November 1976 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -116,11 +116,12 @@ After releasing several albums, she departed from her R&B sound and returned as 
 | --- | --- |
 | Opened | 1976-11-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1976-11-28 |
 | Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -138,6 +139,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

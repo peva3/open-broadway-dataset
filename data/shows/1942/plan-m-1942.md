@@ -149,6 +149,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "General Sir Hugh Winston"
+      performer: "Leonard Doyle"
+      person_id: "66363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rear Admiral Spring"
+      performer: "Charles K Gerard"
+      person_id: "16545"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,12 +171,26 @@ people:
       role: "director"
       name: "Marion Gering"
       person_id: "74063"
+    - department: "direction"
+      role: "Director"
+      name: "Marion Gering"
+      person_id: "74063"
     - department: "design"
       role: "scenic designer"
       name: "Lemuel Ayers"
       person_id: "65915"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
   producers:
     - role: "producer"
+      name: "Richard Meyers"
+      person_id: "92984"
+    - role: "Producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+    - role: "Producer"
       name: "Richard Meyers"
       person_id: "92984"
   crew: []
@@ -230,6 +258,7 @@ sources:
 | --- | --- |
 | Opened | 1942-02-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-02-23 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -251,6 +280,7 @@ No pre-Broadway engagement recorded.
 | Colonel Corliss | Douglas Gilmore |
 | Dr. Hawes | Lumsden Hare |
 | General Sir Hugh Winston | Len Doyle |
+| General Sir Hugh Winston | Leonard Doyle |
 | Marjorie Barr | Anne Burr |
 | Mrs. Barr | Margery Maude |
 | Mrs. Bodleigh | Joanna Duncan |
@@ -260,6 +290,7 @@ No pre-Broadway engagement recorded.
 | Private Stuart | Guy Spaull |
 | Private Thurston | Lathrop Mitchell |
 | Rear Admiral Spring | Charles Gerrard |
+| Rear Admiral Spring | Charles K Gerard |
 | Sir Ethan Foy | Stuart Casey |
 | Wing Commander Rambeau | Ellies Irving |
 
@@ -269,6 +300,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -277,18 +312,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Marion Gering |
 | director | Marion Gering |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lemuel Ayers |
 | scenic designer | Lemuel Ayers |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Richard Aldrich, Richard Meyers |
 | producer | Richard Meyers |
 
 ## Stage Crew
@@ -303,6 +341,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James Edward Grant |
 | playwright | James Edward Grant |
 
 ## Box Office

@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-12-11"
   opening: "1990-12-13"
   closing: "1992-01-20"
 counts:
-  previews: null
+  previews: 3
   performances: 45
   intermissions: 1
 runtime_minutes: null
@@ -213,7 +213,173 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Captain Hook; Mr. Darling"
+      performer: "Stephen Hanan"
+      person_id: "101289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Nana; Pirate"
+      performer: "Bill Bateman"
+      person_id: "11036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Jukes; Indian; Pirate"
+      performer: "Andy Ferrara"
+      person_id: "4864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Twin"
+      performer: "Janet Higgins"
+      person_id: "52877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Liza; Pirate"
+      performer: "Anne McVey"
+      person_id: "5874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Peter Pan"
+      performer: "Christian Monte"
+      person_id: "17833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman Starkey; Indian; Pirate"
+      performer: "Carl Packard"
+      person_id: "14352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crocodile; Indian; Noodler; Pirate"
+      performer: "Barry Ramsey"
+      person_id: "8586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane; Wendy Darling"
+      performer: "Cindy Robinson"
+      person_id: "18268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Pirate"
+      performer: "Joseph Savant"
+      person_id: "59995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecco; Indian; Pirate"
+      performer: "Calvin Smith"
+      person_id: "14024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Pirate"
+      performer: "Timothy Talman"
+      person_id: "105106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Pirate"
+      performer: "David Thomé"
+      person_id: "22343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Darling; Wendy (Grown Up)"
+      performer: "Lauren Thompson"
+      person_id: "65100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Pirate"
+      performer: "John Wilkerson"
+      person_id: "58833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Twin"
+      performer: "Courtney Wyn"
+      person_id: "19916"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Jim Alexander"
+      person_id: "55431"
+      covers: null
+      start: null
+      end: null
+    - character: "John Darling"
+      performer: "Christopher Ayres"
+      person_id: "18007"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Smee"
+      performer: "Bill Bateman"
+      person_id: "11036"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Twin; 2nd Twin; Curly; Michael Darling"
+      performer: "Adam Ehrenworth"
+      person_id: "773"
+      covers: null
+      start: null
+      end: null
+    - character: "Slightly; Tootles"
+      performer: "Janet Higgins"
+      person_id: "52877"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Darling"
+      performer: "Anne McVey"
+      person_id: "5874"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Hook; Mr. Darling"
+      performer: "Carl Packard"
+      person_id: "14352"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter Pan"
+      performer: "Cindy Robinson"
+      person_id: "18268"
+      covers: null
+      start: null
+      end: null
+    - character: "Tiger Lily; Wendy Darling"
+      performer: "Courtney Wyn"
+      person_id: "19916"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -245,12 +411,40 @@ people:
       role: "composer"
       name: "Mark Charlap"
       person_id: "74601"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kevin Farrell"
+      person_id: "63636"
+    - department: "music"
+      role: "Conductor"
+      name: "Kevin Farrell"
+      person_id: "63636"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Brian Tidwell"
+      person_id: "12964"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Kevin Farrell"
+      person_id: "63636"
     - department: "direction"
       role: "director"
       name: "Fran Soeder"
       person_id: "34499"
     - department: "direction"
       role: "choreographer"
+      name: "Marilyn Magness"
+      person_id: "73855"
+    - department: "direction"
+      role: "Original Production Direction and Choreography"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Director"
+      name: "Fran Soeder"
+      person_id: "34499"
+    - department: "direction"
+      role: "Choreographer"
       name: "Marilyn Magness"
       person_id: "73855"
     - department: "design"
@@ -273,6 +467,22 @@ people:
       role: "wig designer"
       name: "Rick Geyer"
       person_id: "93323"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mariann Verheyen"
+      person_id: "73266"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Wig Design"
+      name: "Rick Geyer"
+      person_id: "93323"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -286,6 +496,15 @@ people:
     - role: "producer (original producer)"
       name: "McCoy Rigby Entertainment"
       person_id: "77911"
+    - role: "Producer"
+      name: "Thomas P. McCoy"
+      person_id: "pbp-thomaspmccoy"
+    - role: "Producer"
+      name: "Keith Stava"
+      person_id: "63024"
+    - role: "Original Producer"
+      name: "McCoy Rigby Entertainment"
+      person_id: "77911"
   crew:
     - role: "stage manager"
       name: "Eric Insko"
@@ -294,6 +513,15 @@ people:
       name: "John M Galo"
       person_id: "58017"
     - role: "assistant stage manager"
+      name: "Lewis Wilkenfeld"
+      person_id: "67072"
+    - role: "Production Stage Manager"
+      name: "John M Galo"
+      person_id: "58017"
+    - role: "Stage Manager"
+      name: "Eric Insko"
+      person_id: "31169"
+    - role: "Assistant Stage Manager"
       name: "Lewis Wilkenfeld"
       person_id: "67072"
   orchestra: []
@@ -386,11 +614,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -431,7 +656,8 @@ Peter Pan may also refer to:
 | Field | Value |
 | --- | --- |
 | Opened | 1990-12-13 |
-| Previewed from | — |
+| Previewed from | 1990-12-11 |
+| Previews | 3 |
 | Closed | 1992-01-20 |
 | Performances | 45 |
 | Intermissions | 1 |
@@ -447,16 +673,32 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Twin | Janet Higgins |
 | 1st Twin | Janet Kay Higgins |
 | 2d Twin | Courtney Wyn |
+| 2nd Twin | Courtney Wyn |
+| Bill Jukes; Indian; Pirate | Andy Ferrara |
 | Captain Hook/Mr. Darling | Stephen Hanan |
+| Captain Hook; Mr. Darling | Stephen Hanan |
+| Cecco; Indian; Pirate | Calvin Smith |
+| Crocodile; Indian; Noodler; Pirate | Barry Ramsey |
 | Curly | Alon Williams |
 | Gentleman Starkey | Carl Packard |
+| Gentleman Starkey; Indian; Pirate | Carl Packard |
 | Indian | Calvin Smith |
+| Indian; Liza; Pirate | Anne McVey |
+| Indian; Nana; Pirate | Bill Bateman |
+| Indian; Peter Pan | Christian Monte |
+| Indian; Pirate | Timothy Talman |
+| Indian; Pirate | David Thomé |
+| Indian; Pirate | John Wilkerson |
+| Indian; Pirate | Joseph Savant |
+| Jane; Wendy Darling | Cindy Robinson |
 | John Darling | Britt West |
 | Liza | Anne McVey |
 | Michael Darling | Chad Hutchison |
 | Mr. Smee | Don Potter |
+| Mrs. Darling; Wendy (Grown Up) | Lauren Thompson |
 | Nana | Bill Bateman |
 | Performer | Jim Alexander |
 | Peter Pan | Cathy Rigby |
@@ -478,12 +720,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Twin; 2nd Twin; Curly; Michael Darling | Adam Ehrenworth | Understudy/Swing |
+| Captain Hook; Mr. Darling | Carl Packard | Understudy/Swing |
+| John Darling | Christopher Ayres | Understudy/Swing |
+| Mr. Smee | Bill Bateman | Understudy/Swing |
+| Mrs. Darling | Anne McVey | Understudy/Swing |
+| Peter Pan | Cindy Robinson | Understudy/Swing |
+| Slightly; Tootles | Janet Higgins | Understudy/Swing |
+| Swing | Jim Alexander | Understudy/Swing |
+| Tiger Lily; Wendy Darling | Courtney Wyn | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Brian Tidwell |
+| Conductor | Kevin Farrell |
+| Musical Director | Kevin Farrell |
+| Musical Supervisor | Kevin Farrell |
 | assistant conductor | Brian Tidwell |
 | composer | Mark Charlap |
 | composer (additional music) | Jule Styne |
@@ -496,6 +756,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Marilyn Magness |
+| Director | Fran Soeder |
+| Original Production Direction and Choreography | Jerome Robbins |
 | choreographer | Marilyn Magness |
 | director | Fran Soeder |
 
@@ -503,6 +766,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mariann Verheyen |
+| Lighting Design | Natasha Katz |
+| Sound Design | Peter Fitzgerald |
+| Wig Design | Rick Geyer |
 | costume designer | Mariann Verheyen |
 | lighting designer | Natasha Katz |
 | scenic designer | Michael J Hotopp |
@@ -513,6 +780,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| Casting Consultant | Jay Binder |
+| Company Manager | Stephen H Arnold |
+| General Manager | Lonn Entertainment, Ltd. |
+| General Press Representative | Shirley+Herz+Associates |
+| National Press Representative | Lonn Entertainment, Ltd. |
+| Original Producer | McCoy Rigby Entertainment |
+| Producer | Keith Stava, Thomas P. McCoy |
 | advertising | LeDonne  Wilner |
 | casting consultant | Jay Binder |
 | company manager | Stephen Arnold |
@@ -526,6 +801,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lewis Wilkenfeld |
+| Production Stage Manager | John M Galo |
+| Stage Manager | Eric Insko |
 | assistant stage manager | Lewis Wilkenfeld |
 | production stage manager | John M Galo |
 | stage manager | Eric Insko |
@@ -538,6 +816,19 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A Musical Production of the Play by | James M Barrie |
+| Additional Arrangements | Kevin Farrell, Michael Fauss |
+| Additional Lyrics | Adolph Green, Betty Comden |
+| Additional Music | Jule Styne |
+| Dance Captain | Bill Bateman |
+| Flying Illusions | Flying by Foy |
+| Lyrics | Carolyn Leigh |
+| Music | Mark Charlap |
+| Neverland Scenery Design | James Leonard Joy |
+| Original Production Conception | Jerome Robbins |
+| Presented | Arthur Rubin, James M Nederlander |
+| Produced in Association with | Jon B Platt, P. P. Investments, Inc |
+| Tour Direction | Irving Siders, Marvin A Krauss |
 | bookwriter | James M Barrie |
 | dance captain | Bill Bateman |
 | flying effects | By Foy |
@@ -576,15 +867,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

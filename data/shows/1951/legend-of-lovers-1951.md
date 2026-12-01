@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Musician"
+      performer: "Richard Burton"
+      person_id: "92567"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,8 +157,16 @@ people:
       role: "composer"
       name: "John Hotchkis"
       person_id: "57752"
+    - department: "music"
+      role: "Composer"
+      name: "John Hotchkis"
+      person_id: "57752"
     - department: "direction"
       role: "director"
+      name: "Peter Ashmore"
+      person_id: "89003"
+    - department: "direction"
+      role: "Director"
       name: "Peter Ashmore"
       person_id: "89003"
     - department: "design"
@@ -162,6 +177,14 @@ people:
       role: "costume designer"
       name: "Mildred Trebor"
       person_id: "79910"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mildred Trebor"
+      person_id: "79910"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -169,11 +192,20 @@ people:
     - role: "producer (by arrangement with)"
       name: "Ltd. H.m. Tennent"
       person_id: "42811"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
       name: "Arthur Marlowe"
       person_id: "7171"
     - role: "assistant stage manager"
+      name: "Clement Fowler"
+      person_id: "18962"
+    - role: "Stage Manager"
+      name: "Arthur Marlowe"
+      person_id: "7171"
+    - role: "Assistant Stage Manager"
       name: "Clement Fowler"
       person_id: "18962"
   orchestra: []
@@ -239,6 +271,7 @@ sources:
 | --- | --- |
 | Opened | 1951-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-01-12 |
 | Performances | 22 |
 | Intermissions | 0 |
@@ -254,6 +287,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Musician | Richard Burton |
 | A Musician | Richard Burton |
 | A Third Actress | Jennifer Raine |
 | An Actor | Chaddock Munro |
@@ -277,22 +311,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | John Hotchkis |
 | composer | John Hotchkis |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Ashmore |
 | director | Peter Ashmore |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mildred Trebor |
+| Scenic Design | Eldon Elder |
 | costume designer | Mildred Trebor |
 | scenic designer | Eldon Elder |
 
@@ -300,6 +342,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Bettina Cerf |
+| Company Manager | Lawrence Farrell |
+| Press Representative | Joseph Heidt, Reginald Denenholz |
+| Producer | The Theatre Guild |
 | casting | Bettina Cerf |
 | company manager | Lawrence Farrell |
 | press representative | Joseph Heidt |
@@ -310,6 +356,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Clement Fowler |
+| Stage Manager | Arthur Marlowe |
 | assistant stage manager | Clement Fowler |
 | stage manager | Arthur Marlowe |
 
@@ -321,6 +369,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the French play "Eurydice" by | Kitty Black |
+| Writer | Jean Anouilh |
 | playwright | Jean Anouilh |
 
 ## Box Office

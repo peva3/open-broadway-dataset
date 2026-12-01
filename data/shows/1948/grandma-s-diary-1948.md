@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Harrison"
+      performer: "Augustus Smith Jr."
+      person_id: "7745"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,15 +94,33 @@ people:
       role: "director"
       name: "Albert Wineman Barker"
       person_id: "2290"
+    - department: "direction"
+      role: "Staging"
+      name: "Albert Wineman Barker"
+      person_id: "2290"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Lighting Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
     - role: "producer"
       name: "American Theatre Group"
       person_id: "4304"
-  crew: []
+    - role: "Producer"
+      name: "American Theatre Group"
+      person_id: "4304"
+  crew:
+    - role: "Stage Manager"
+      name: "William Atlee"
+      person_id: "110193"
   orchestra: []
   replacements: []
 box_office:
@@ -134,7 +159,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -160,6 +184,7 @@ sources:
 | --- | --- |
 | Opened | 1948-09-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-09-25 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -180,6 +205,7 @@ No pre-Broadway engagement recorded.
 | Cary | George Neise |
 | Gaines | Robert Griffin |
 | Harrison | Augustus Smith Jr. |
+| Harrison | Augustus Smith Jr. |
 | Linda | Gertrude Rozan |
 | Peter | Herbert Evers |
 
@@ -189,6 +215,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -197,23 +227,31 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Albert Wineman Barker |
 | director | Albert Wineman Barker |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Raymond Sovey |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Irving Becker |
+| Press Representative | Anne Woll |
+| Producer | American Theatre Group |
 | producer | American Theatre Group |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | William Atlee |
 
 ## Orchestra
 
@@ -223,6 +261,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Albert Wineman Barker |
 | playwright | Albert Wineman Barker |
 
 ## Box Office
@@ -246,7 +285,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

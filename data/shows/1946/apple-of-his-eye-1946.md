@@ -100,12 +100,51 @@ people:
       start: null
       end: null
       note: null
+    - character: "Glen Stover"
+      performer: "Thomas Ewell"
+      person_id: "104450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ross Elliott"
+      person_id: "96390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ott Tobin"
+      performer: "Joseph F Sweeney"
+      person_id: "59585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maurice Manson"
+      person_id: "77191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Caroll Daniels"
+      person_id: "pbp-carolldaniels"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jed Harris"
+      person_id: "54127"
+    - department: "direction"
+      role: "Director"
       name: "Jed Harris"
       person_id: "54127"
     - department: "design"
@@ -116,15 +155,32 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Edward De Forrest"
+      person_id: "27808"
   producers:
     - role: "producer (in association with)"
       name: "Walter Huston"
       person_id: "109124"
+    - role: "Producer"
+      name: "Jed Harris"
+      person_id: "54127"
   crew:
     - role: "stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
     - role: "assistant stage manager"
+      name: "Ruth Storm"
+      person_id: "97431"
+    - role: "Stage Manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "Assistant Stage Manager"
       name: "Ruth Storm"
       person_id: "97431"
   orchestra: []
@@ -190,6 +246,7 @@ sources:
 | --- | --- |
 | Opened | 1946-02-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-05-18 |
 | Performances | 118 |
 | Intermissions | 0 |
@@ -207,20 +264,29 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Carol Ann Stover | Jimsey Somers |
 | Foss Springer | Arthur Hunnicutt |
+| Glen Stover | Thomas Ewell |
 | Glen Stover | Tom Ewell |
 | Lily Tobin | Mary James |
 | Nettie Bowers | Clare Woodbury |
 | Nina Stover | Mary Wickes |
+| Ott Tobin | Joseph F Sweeney |
 | Ott Tobin | Joseph Sweeney |
 | Sam Stover | Walter Huston |
 | Stella Springer | Doro Merande |
 | Tude Bowers | Roy Fant |
+| Unnamed role | Maurice Manson |
+| Unnamed role | Ross Elliott |
+| Unnamed role | Caroll Daniels |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -230,12 +296,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jed Harris |
 | director | Jed Harris |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Edward De Forrest |
+| Scenic Design | Raymond Sovey |
 | costume designer | Edward De Forrest |
 | scenic designer | Raymond Sovey |
 
@@ -243,6 +312,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Ben F Stein |
+| Press Representative | Dick Weaver |
+| Producer | Jed Harris |
 | general manager | Ben F Stein |
 | press representative | Dick Weaver |
 | producer (in association with) | Walter Huston |
@@ -251,6 +323,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ruth Storm |
+| Stage Manager | Herman Shapiro |
 | assistant stage manager | Ruth Storm |
 | stage manager | Herman Shapiro |
 
@@ -262,6 +336,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association With | Walter Huston |
+| Writer | Charles Robinson, Kenyon Nicholson |
 | playwright | Charles Robinson |
 
 ## Box Office

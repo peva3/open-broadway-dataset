@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-03-20"
-  closing: null
+  closing: "1936-05-02"
 counts:
   previews: null
   performances: 38
@@ -22,7 +22,7 @@ venues:
     - name: "Manhattan Theatre"
       city: "New York"
       start: "1936-03-20"
-      end: null
+      end: "1936-05-02"
       note: null
   pre_broadway:
     flagged: false
@@ -261,6 +261,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "First Woman of Canterbury"
+      performer: "Ione Bright"
+      person_id: "48328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ninth Woman of Cantebury"
+      performer: "Bessie Mar English"
+      person_id: "10227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Knight"
+      performer: "Frederic Tozere"
+      person_id: "36840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Chorus"
+      performer: "The Gilbert and Sullivan Opera Company"
+      person_id: "pbp-thegilbertandsullivanoperacompany"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -269,14 +297,29 @@ people:
       role: "director (staging)"
       name: "Halstead Welles"
       person_id: "42999"
+    - department: "direction"
+      role: "Staging"
+      name: "Halstead Welles"
+      person_id: "42999"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward T Goodman"
+      person_id: "28327"
     - department: "design"
       role: "scenic designer"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+    - department: "design"
+      role: "Scenic Design"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Popular Price Theatre of the Federal Theatre Project of the WPA"
+      person_id: "pbp-popularpricetheatreofthefederaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -312,7 +355,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -351,12 +393,13 @@ Some material that the producer asked Eliot to remove or replace during the writ
 | --- | --- |
 | Opened | 1936-03-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-05-02 |
 | Performances | 38 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Manhattan Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -372,10 +415,13 @@ No pre-Broadway engagement recorded.
 | First Priest | Robert Williamson |
 | First Tempter | Tom Greeway |
 | First woman of Canterbury | Iona Bright |
+| First Woman of Canterbury | Ione Bright |
+| Fourth Knight | Frederic Tozere |
 | Fourth Knight | Frederick Tozere |
 | Fourth Tempter | Robert Bruce |
 | Fourth woman of Canterbury | Camelia Campbell |
 | Herald | David Friedkin |
+| Ninth Woman of Cantebury | Bessie Mar English |
 | Ninth woman of Canterbury | Bessie English |
 | Second Knight | Stephen Courtleigh |
 | Second Priest | Harry Sothern |
@@ -392,6 +438,7 @@ No pre-Broadway engagement recorded.
 | Singing Chorus | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Singing Chorus | Negro Youth Theatre |
 | Singing Chorus | Peter Skrefstad |
+| Singing Chorus | The Gilbert and Sullivan Opera Company |
 | Sixth woman of Canterbury | Mabel Paige |
 | Tenth woman of Canterbury | Charlotte Gloer |
 | Third Knight | Jon Lormer |
@@ -406,6 +453,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -414,18 +465,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward T Goodman, Halstead Welles |
 | director (staging) | Halstead Welles |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Popular Price Theatre of the Federal Theatre Project of the WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -440,6 +494,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Lehman Engel |
+| Writer | TS Eliot |
 | playwright | TS Eliot |
 
 ## Box Office
@@ -474,7 +530,6 @@ At the close of the play, the knights address the audience to defend their actio
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

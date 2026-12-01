@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-01-22"
   opening: "1981-01-28"
   closing: "1981-02-08"
 counts:
-  previews: null
+  previews: 6
   performances: 14
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1981-01-28"
       end: "1981-02-08"
@@ -184,7 +184,81 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bobby; Policeman"
+      performer: "Gary Kirsch"
+      person_id: "37724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethel; Molly"
+      performer: "Annette Michelle"
+      person_id: "5989"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Danute Debney"
+      person_id: "21225"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Robert Rabin"
+      person_id: "94695"
+      covers: null
+      start: null
+      end: null
+    - character: "Jasper Cobb"
+      performer: "G Brandon Allen"
+      person_id: "37273"
+      covers: null
+      start: null
+      end: null
+    - character: "Ronnie Webb"
+      performer: "Jonathan Aronson"
+      person_id: "59092"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Irene"
+      performer: "Teri Corcoran"
+      person_id: "103467"
+      covers: null
+      start: null
+      end: null
+    - character: "Cora Wainwright"
+      performer: "Carla Farnsworth Webb"
+      person_id: "14423"
+      covers: null
+      start: null
+      end: null
+    - character: "Patricia Brown"
+      performer: "Lora Jeanne Martens"
+      person_id: "68503"
+      covers: null
+      start: null
+      end: null
+    - character: "Susan Snow"
+      performer: "Jean McLaughlin"
+      person_id: "53666"
+      covers: null
+      start: null
+      end: null
+    - character: "Gerald Brooks"
+      performer: "Richard Ruth"
+      person_id: "93105"
+      covers: null
+      start: null
+      end: null
+    - character: "Hudgins"
+      performer: "Timothy Wallace"
+      person_id: "105111"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -204,6 +278,14 @@ people:
       role: "orchestrator"
       name: "Russell Warner"
       person_id: "97010"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lynn Crigler"
+      person_id: "70421"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Russell Warner"
+      person_id: "97010"
     - department: "direction"
       role: "choreographer"
       name: "Dan Siretta"
@@ -216,6 +298,14 @@ people:
       role: "director"
       name: "Sue Lawless"
       person_id: "101934"
+    - department: "direction"
+      role: "Musical Staging and Choreography"
+      name: "Dan Siretta"
+      person_id: "20749"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Larry McMillan"
+      person_id: "64750"
     - department: "design"
       role: "lighting designer"
       name: "Craig Miller"
@@ -232,6 +322,22 @@ people:
       role: "sound designer"
       name: "Richard Fitzgerald"
       person_id: "92720"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nanzi Adzima"
+      person_id: "83654"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -242,6 +348,15 @@ people:
     - role: "producer"
       name: "Roger H Hess"
       person_id: "95391"
+    - role: "Producer"
+      name: "Rodger Hess"
+      person_id: "95295"
+    - role: "Assistant Producer"
+      name: "Jamey Cohan"
+      person_id: "pbp-jameycohan"
+    - role: "Original Producer"
+      name: "The Goodspeed Opera House"
+      person_id: "pbp-thegoodspeedoperahouse"
   crew:
     - role: "assistant stage manager"
       name: "Danute Debney"
@@ -252,6 +367,15 @@ people:
     - role: "stage manager"
       name: "Peter Weicker"
       person_id: "89468"
+    - role: "Production Stage Manager"
+      name: "John J Bonanni"
+      person_id: "57788"
+    - role: "Stage Manager"
+      name: "Peter Weicker"
+      person_id: "89468"
+    - role: "Assistant Stage Manager"
+      name: "Danute Debney"
+      person_id: "21225"
   orchestra: []
   replacements: []
 box_office:
@@ -283,11 +407,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -311,7 +432,7 @@ sources:
 
 # The Five O'Clock Girl
 
-*Revival musical · opened 28 January 1981 at the Hayes Theatre, New York*
+*Revival musical · opened 28 January 1981 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -325,12 +446,13 @@ The musical was staged at the Goodspeed Opera House in East Haddam, Connecticut 
 | Field | Value |
 | --- | --- |
 | Opened | 1981-01-28 |
-| Previewed from | — |
+| Previewed from | 1981-01-22 |
+| Previews | 6 |
 | Closed | 1981-02-08 |
 | Performances | 14 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -341,11 +463,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bobby; Policeman | Gary Kirsch |
 | Bunnie | Jean McLaughlin |
 | Cora Wainwright | Dee Hoty |
 | Detective | G Brandon Allen |
 | Elsie | Lora Jeanne Martens |
 | Ethel/Molly | Annette Michelle |
+| Ethel; Molly | Annette Michelle |
 | Gerald Brooks | Roger Rathburn |
 | Hudgins | Ted Pugh |
 | Jasper Cobb | Timothy Wallace |
@@ -368,12 +492,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cora Wainwright | Carla Farnsworth Webb | Understudy/Swing |
+| Gerald Brooks | Richard Ruth | Understudy/Swing |
+| Hudgins | Timothy Wallace | Understudy/Swing |
+| Jasper Cobb | G Brandon Allen | Understudy/Swing |
+| Madame Irene | Teri Corcoran | Understudy/Swing |
+| Patricia Brown | Lora Jeanne Martens | Understudy/Swing |
+| Ronnie Webb | Jonathan Aronson | Understudy/Swing |
+| Susan Snow | Jean McLaughlin | Understudy/Swing |
+| Swing | Danute Debney | Understudy/Swing |
+| Swing | Robert Rabin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Russell Warner |
+| Musical Director | Lynn Crigler |
 | composer | Harry Ruby |
 | lyricist | Bert Kalmar |
 | musical director | Lynn Crigler |
@@ -383,6 +524,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Larry McMillan |
+| Musical Staging and Choreography | Dan Siretta |
 | assistant choreographer | Larry McMillian |
 | choreographer | Dan Siretta |
 | director | Sue Lawless |
@@ -391,6 +534,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nanzi Adzima |
+| Lighting Design | Craig Miller |
+| Scenic Design | John Lee Beatty |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Nanzi Adzima |
 | lighting designer | Craig Miller |
 | scenic designer | John Lee Beatty |
@@ -400,6 +547,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Producer | Jamey Cohan |
+| Casting | Warren Pincus |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Shirley+Herz+Associates |
+| Original Producer | The Goodspeed Opera House |
+| Press Associate | Sam Rudy |
+| Producer | Rodger Hess |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Inc. Theatre Now |
 | general press representative | Shirley+Herz+Associates |
@@ -412,6 +567,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Danute Debney |
+| Production Stage Manager | John J Bonanni |
+| Stage Manager | Peter Weicker |
 | assistant stage manager | Danute Debney |
 | production stage manager | John J Bonanni |
 | stage manager | Peter Weicker |
@@ -424,6 +582,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Frederick A. Thompson, Guy Bolton |
+| Dance Arrangements | Russell Warner |
+| Dance Captain | Teri Corcoran |
+| Entire Production Directed | Sue Lawless |
+| Lyrics | Bert Kalmar |
+| Music | Harry Ruby |
+| Music Research Consultant | Alfred Simon |
+| Photographer | Peter Cunningham |
+| Produced by Arrangement with | Tams-Witmark Music Library, Inc. |
+| Production Consultant | Warren Pincus |
 | bookwriter | Fred Thompson |
 | dance captain | Teri Corcoran |
 | production assistant | Allen Haines |
@@ -449,8 +617,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -458,7 +624,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

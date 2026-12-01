@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-11-02"
   opening: "1966-11-17"
   closing: "1968-04-20"
 counts:
-  previews: null
+  previews: 19
   performances: 598
   intermissions: 0
 runtime_minutes: null
@@ -163,7 +163,105 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Peggy Cass"
+      person_id: "88506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Axel Magee"
+      performer: "Tony Roberts"
+      person_id: "105955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Len Gochman"
+      person_id: "65925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Drobney"
+      performer: "Richard Libertini"
+      person_id: "92921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Len Cotchman"
+      person_id: "pbp-lencotchman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dan Resin"
+      person_id: "20733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Beard"
+      person_id: "pbp-jamesbeard"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Marion Hollander"
+      performer: "Merle Albertson"
+      person_id: "78257"
+      covers: null
+      start: null
+      end: null
+    - character: "Walter Hollander"
+      performer: "Don Deleo"
+      person_id: "23945"
+      covers: null
+      start: null
+      end: null
+    - character: "Chef; Krojack; The Sultan of Bashir"
+      performer: "Luke Andreas"
+      person_id: "70160"
+      covers: null
+      start: null
+      end: null
+    - character: "Axel Magee"
+      performer: "Jonathan Bolt"
+      person_id: "59099"
+      covers: null
+      start: null
+      end: null
+    - character: "Ambassador James F. Magee; Burns; Father Drobney"
+      performer: "John Hallow"
+      person_id: "57641"
+      covers: null
+      start: null
+      end: null
+    - character: "Susan Hollander"
+      performer: "Donna Mills"
+      person_id: "24467"
+      covers: null
+      start: null
+      end: null
+    - character: "Kaznar; Kilroy"
+      performer: "Jim Stevenson"
+      person_id: "55568"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -175,6 +273,22 @@ people:
       role: "director"
       name: "Stanley Prager"
       person_id: "100933"
+    - department: "direction"
+      role: "Director"
+      name: "Stanley Prager"
+      person_id: "100933"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Linda Otto"
+      person_id: "67805"
+    - department: "direction"
+      role: "Morosco Theatre Managing Director"
+      name: "Louis A Lotito"
+      person_id: "68977"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Mitchell Erickson"
+      person_id: "81190"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -191,6 +305,26 @@ people:
       role: "associate designer"
       name: "Paul Trautvetter"
       person_id: "88050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Sound Design"
+      name: "Lincoln J Stulick"
+      person_id: "67707"
+    - department: "design"
+      role: "Sound Design"
+      name: "Don Kurtis"
+      person_id: "pbp-donkurtis"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -201,12 +335,48 @@ people:
     - role: "associate producer"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
+      name: "Samuel Liff"
+      person_id: "98381"
   crew:
     - role: "production manager"
       name: "Jim Stevenson"
       person_id: "55568"
+    - role: "Production Manager"
+      name: "Ross Bowman"
+      person_id: "96385"
+    - role: "Stage Manager"
+      name: "Jim Stevenson"
+      person_id: "55568"
+    - role: "Assistant Stage Manager"
+      name: "John Hallow"
+      person_id: "57641"
+    - role: "Assistant Stage Manager"
+      name: "Luke Andreas"
+      person_id: "70160"
+    - role: "Production Manager"
+      name: "Jim Stevenson"
+      person_id: "55568"
+    - role: "Stage Manager"
+      name: "John Hallow"
+      person_id: "57641"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jim Stevenson"
+      person_id: "55568"
+      character: "Axel Magee"
+    - role: "Replacement Performer"
+      name: "Luke Andreas"
+      person_id: "70160"
+      character: "Kaznar"
+    - role: "Replacement Performer"
+      name: "Sharon Talbot"
+      person_id: "99552"
+      character: "Susan Hollander"
 box_office:
   source: null
   first_week: null
@@ -236,11 +406,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -274,7 +441,8 @@ Don't Drink the Water is a play written by Woody Allen that premiered on Broadwa
 | Field | Value |
 | --- | --- |
 | Opened | 1966-11-17 |
-| Previewed from | — |
+| Previewed from | 1966-11-02 |
+| Previews | 19 |
 | Closed | 1968-04-20 |
 | Performances | 598 |
 | Intermissions | 0 |
@@ -291,11 +459,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ambassador James F. Magee | House Jameson |
+| Axel Magee | Tony Roberts |
 | Axel Magee | Anthony Roberts |
 | Burns | Curtis Wheeler |
 | Chef | Gene Varrone |
 | Countess Bordoni | Sharon Talbot |
 | Father Drobney | Dick Libertini |
+| Father Drobney | Richard Libertini |
 | Kaznar | John Hallow |
 | Kilroy | Gerry Matthews |
 | Kilroy | Jim Stevenson |
@@ -306,6 +476,12 @@ No pre-Broadway engagement recorded.
 | Sultan's 1st Wife | Donna Mills |
 | Susan Hollander | Anita Gillette |
 | The Sultan of Bashir | Oliver Clark |
+| Unnamed role | Dan Resin |
+| Unnamed role | Gene Varrone |
+| Unnamed role | Len Gochman |
+| Unnamed role | Peggy Cass |
+| Unnamed role | James Beard |
+| Unnamed role | Len Cotchman |
 | Waiter | Jonathan Bolt |
 | Walter Hollander | Don De Leo |
 | Walter Hollander | Lou Jacobi |
@@ -314,7 +490,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ambassador James F. Magee; Burns; Father Drobney | John Hallow | Understudy/Swing |
+| Axel Magee | Jonathan Bolt | Understudy/Swing |
+| Chef; Krojack; The Sultan of Bashir | Luke Andreas | Understudy/Swing |
+| Kaznar; Kilroy | Jim Stevenson | Understudy/Swing |
+| Marion Hollander | Merle Albertson | Understudy/Swing |
+| Susan Hollander | Donna Mills | Understudy/Swing |
+| Walter Hollander | Don Deleo | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Axel Magee | Jim Stevenson | Replacement Performer |
+| Kaznar | Luke Andreas | Replacement Performer |
+| Susan Hollander | Sharon Talbot | Replacement Performer |
 
 ## Music
 
@@ -324,6 +516,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Linda Otto, Mitchell Erickson |
+| Director | Stanley Prager |
+| Morosco Theatre Managing Director | Louis A Lotito |
 | casting director | Linda Otto |
 | director | Stanley Prager |
 
@@ -331,6 +526,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
+| Sound Design | Don Kurtis, Lincoln J Stulick |
 | associate designer | Paul Trautvetter |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Jo Mielziner |
@@ -340,6 +539,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Associate Producer | Samuel Liff |
+| Company Manager | Martin Cohen, Richard Osorio |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Jay Russell |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | associate producer | Samuel Liff |
 | company manager | Richard Osorio |
@@ -352,6 +557,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Hallow, Luke Andreas |
+| Production Manager | Jim Stevenson, Ross Bowman |
+| Stage Manager | Jim Stevenson, John Hallow |
 | production manager | Jim Stevenson |
 
 ## Orchestra
@@ -362,6 +570,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Charles Joffe, Jack Rollins |
+| Writer | Woody Allen |
 | assistant to mr. merrick | Helen Nickerson |
 | assistant to mr. mielziner | Leor C Warner |
 | assistant to mr. schlissel | Robert Greenwald |
@@ -389,15 +599,13 @@ Though there are now riots outside the embassy, Walter is much more concerned wi
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-04-28"
   opening: "1983-05-08"
   closing: "1983-07-17"
 counts:
-  previews: null
+  previews: 12
   performances: 63
   intermissions: 0
 runtime_minutes: null
@@ -79,7 +79,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Elyot Chase"
+      performer: "Richard Burton"
+      person_id: "92567"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Elyot Chase"
+      performer: "John Cullum"
+      person_id: "57195"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise; Sybil Chase"
+      performer: "Judith McGilligan"
+      person_id: "60718"
+      covers: null
+      start: null
+      end: null
+    - character: "Victor Prynne"
+      performer: "Larry Pine"
+      person_id: "64772"
+      covers: null
+      start: null
+      end: null
+    - character: "Amanda Prynne"
+      performer: "Kathryn Walker"
+      person_id: "62694"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,8 +118,16 @@ people:
       role: "composer (incidental music)"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Stanley Silverman"
+      person_id: "100953"
     - department: "direction"
       role: "director"
+      name: "Milton Katselas"
+      person_id: "80091"
+    - department: "direction"
+      role: "Director"
       name: "Milton Katselas"
       person_id: "80091"
     - department: "design"
@@ -111,10 +150,33 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair Design"
+      name: "Michael Kriston"
+      person_id: "78864"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Elizabeth Theatre Group"
+      person_id: "pbp-elizabeththeatregroup"
   crew:
     - role: "stage manager"
       name: "Brian Meister"
@@ -122,6 +184,12 @@ people:
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Production Stage Manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+    - role: "Stage Manager"
+      name: "Brian Meister"
+      person_id: "12913"
   orchestra: []
   replacements: []
 box_office:
@@ -153,11 +221,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -192,7 +257,8 @@ After touring the British provinces, the play opened the new Phoenix Theatre in 
 | Field | Value |
 | --- | --- |
 | Opened | 1983-05-08 |
-| Previewed from | — |
+| Previewed from | 1983-04-28 |
+| Previews | 12 |
 | Closed | 1983-07-17 |
 | Performances | 63 |
 | Intermissions | 0 |
@@ -210,6 +276,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Amanda Prynne | Elizabeth Taylor |
 | Elyot Chase | Richard Burton |
+| Elyot Chase | Richard Burton |
 | Louise | Helena Carroll |
 | Sybil Chase | Judith McGilligan |
 | Sybil Chase | Kathryn Walker |
@@ -220,24 +287,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amanda Prynne | Kathryn Walker | Understudy/Swing |
+| Elyot Chase | John Cullum | Understudy/Swing |
+| Louise; Sybil Chase | Judith McGilligan | Understudy/Swing |
+| Victor Prynne | Larry Pine | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Stanley Silverman |
 | composer (incidental music) | Stanley Silverman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Katselas |
 | director | Milton Katselas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Michael Kriston |
+| Lighting Design | Tharon Musser |
+| Scenic Design | David Mitchell |
+| Sound Design | Jack Mann |
 | costume designer | Theoni V Aldredge |
 | hair designer | Michael Kriston |
 | lighting designer | Tharon Musser |
@@ -248,6 +331,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Shirley Rich |
+| Company Manager | Michael Lonergan |
+| General Manager | Alexander Morr |
+| General Press Representative | Fred Nathan &amp; Associates |
+| National Press Representative | Charles Cinnamon |
+| Press Representative to Elizabeth Theatre Group | Chen Sam &amp; Associates |
+| Producer | Elizabeth Theatre Group |
 | advertising | Ash  LeDonne |
 | casting | Shirley Rich |
 | company manager | Michael Lonergan |
@@ -260,6 +351,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Patrick Horrigan |
+| Stage Manager | Brian Meister |
 | production stage manager | Patrick Horrigan |
 | stage manager | Brian Meister |
 
@@ -271,6 +364,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Speech Consultant | Elizabeth Smith |
+| Technical Supervisor | Jeremiah J Harris |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 | production photographer | Martha Swope |
 | speech consultant | Elizabeth Smith |
@@ -303,15 +400,13 @@ The next morning Amanda tries to sneak away early but is surprised to find Sibyl
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

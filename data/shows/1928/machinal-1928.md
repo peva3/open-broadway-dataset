@@ -191,6 +191,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Bellboy; A Court Reporter"
+      performer: "Otto Frederick"
+      person_id: "86346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Nurse"
+      performer: "Nancy Allan"
+      person_id: "pbp-nancyallan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Man; Third Reporter"
+      performer: "Hal K Dawson"
+      person_id: "42906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Man (Richard Roe)"
+      performer: "Clark Gable"
+      person_id: "18709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Man; Second Reporter"
+      performer: "Hugh M Hite"
+      person_id: "47700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waiter; A Bailiff; A Jailer"
+      performer: "John Hanley"
+      person_id: "57654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lawyer for Prosecution"
+      performer: "James Macdonald"
+      person_id: "51852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Matron"
+      performer: "Mrs. Charles Willard"
+      person_id: "pbp-mrscharleswillard"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Priest"
+      performer: "Charles Rann Kennedy"
+      person_id: "16879"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,7 +262,22 @@ people:
       role: "director"
       name: "Arthur Hopkins"
       person_id: "7072"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Hopkins"
+      person_id: "7072"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Schaff"
+      person_id: "39376"
+  producers:
+    - role: "Producer"
+      name: "Arthur Hopkins"
+      person_id: "7072"
   crew: []
   orchestra: []
   replacements: []
@@ -273,6 +351,7 @@ Machinal has appeared on a variety of lists of the greatest plays.
 | --- | --- |
 | Opened | 1928-09-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1928-11-24 |
 | Performances | 91 |
 | Intermissions | 0 |
@@ -289,6 +368,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Bailiff | John Hanley |
+| A Bellboy; A Court Reporter | Otto Frederick |
 | A Boy | Clyde Stork |
 | A Court Reporter | Otto Frederick |
 | A Doctor | Monroe Childs |
@@ -298,25 +378,37 @@ No pre-Broadway engagement recorded.
 | A Judge | Tom Waters |
 | A Lawyer for Defense | John Connery |
 | A Lawyer for Prosecution | "ii" James Macdonald |
+| A Lawyer for Prosecution | James Macdonald |
 | A Man | Clark Gable |
 | A Man | Jess Sidney |
+| A Man (Richard Roe) | Clark Gable |
 | A Matron | Charles Willard |
+| A Matron | Mrs. Charles Willard |
 | A Mother | Jean Adair |
 | A Nurse | Nancy Allen |
+| A Nurse | Nancy Allan |
 | A Priest | Charles Kennedy |
+| A Priest | Charles Rann Kennedy |
 | A Reporter | Conway Washburn |
 | A Stenographer | Grace Atwell |
 | A Telephone Girl | Millicent Green |
+| A Waiter; A Bailiff; A Jailer | John Hanley |
 | A Young Man | Hal K Dawson |
+| A Young Man; Third Reporter | Hal K Dawson |
 | A Young Woman | Zita Johann |
 | An Adding Clerk | Conway Washburne |
 | Another Man | Hugh M Hite |
+| Another Man; Second Reporter | Hugh M Hite |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -326,15 +418,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Hopkins |
 | director | Arthur Hopkins |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Lighting Design | George Schaff |
+| Scenic Design | Robert Edmond Jones |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Arthur Hopkins |
 
 ## Stage Crew
 
@@ -348,6 +446,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Occasional Music | Frank Harling |
+| Playwright | Sophie Treadwell |
 | playwright | Sophie Treadwell |
 
 ## Box Office

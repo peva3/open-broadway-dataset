@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-10-10"
-  closing: null
+  closing: "1927-10-31"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "49th Street Theatre"
       city: "New York"
       start: "1927-10-10"
-      end: null
+      end: "1927-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -128,12 +128,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Brandy Mullane"
+      performer: "A Ryder Keane"
+      person_id: "326"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Franklyn Underwood"
+      person_id: "36231"
+    - department: "direction"
+      role: "Staging"
       name: "Franklyn Underwood"
       person_id: "36231"
   producers: []
@@ -172,7 +183,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -210,12 +220,13 @@ Synthetic Sin is a 1929 American Synchronized sound comedy film directed by Will
 | --- | --- |
 | Opened | 1927-10-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-10-31 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 49th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -226,6 +237,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Betty Fairfax | Dorothy Burgess |
+| Brandy Mullane | A Ryder Keane |
 | Brandy Mullane | Ryder Keane |
 | Cassie | Valerie Valaire |
 | Charlie | Lloyd Sabian |
@@ -246,6 +258,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -254,6 +270,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Franklyn Underwood |
 | director (staging) | Franklyn Underwood |
 
 ## Design
@@ -276,6 +293,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Fanny Hatton, Frederic Hatton |
 | playwright | Fanny Hatton |
 
 ## Box Office
@@ -305,7 +323,6 @@ Betty smiles. "The part I can best play," she replies, "is the wife of Donald An
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

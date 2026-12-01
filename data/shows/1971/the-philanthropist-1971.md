@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-03-11"
   opening: "1971-03-15"
   closing: "1971-05-15"
 counts:
-  previews: null
+  previews: 5
   performances: 64
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,35 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Liz"
+      performer: "Caroline Lagerfelt"
+      person_id: "14927"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Braham; Donald"
+      performer: "Albert Stratton"
+      person_id: "2257"
+      covers: null
+      start: null
+      end: null
+    - character: "Celia"
+      performer: "Caroline Lagerfelt"
+      person_id: "14927"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Robert Kidd"
+      person_id: "94347"
+    - department: "direction"
+      role: "Director"
       name: "Robert Kidd"
       person_id: "94347"
     - department: "design"
@@ -106,6 +129,18 @@ people:
       role: "costume designer"
       name: "Sara Brook"
       person_id: "98610"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Gunter"
+      person_id: "57606"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer (in association with)"
       name: "Byron Goldman"
@@ -116,6 +151,12 @@ people:
     - role: "associate producer"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
+      name: "Samuel Liff"
+      person_id: "98381"
   crew:
     - role: "assistant stage manager"
       name: "Carolyn Lagerfelt"
@@ -123,8 +164,18 @@ people:
     - role: "stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Assistant Stage Manager"
+      name: "Caroline Lagerfelt"
+      person_id: "14927"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Catherine Byers"
+      person_id: "15323"
+      character: "Araminta"
 box_office:
   source: null
   first_week: null
@@ -214,11 +265,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -255,7 +303,8 @@ Described by Hampton as a "bourgeois comedy", the piece is set in an "English Un
 | Field | Value |
 | --- | --- |
 | Opened | 1971-03-15 |
-| Previewed from | — |
+| Previewed from | 1971-03-11 |
+| Previews | 5 |
 | Closed | 1971-05-15 |
 | Performances | 64 |
 | Intermissions | 0 |
@@ -277,6 +326,7 @@ No pre-Broadway engagement recorded.
 | Celia | Jane Asher |
 | Donald | Ed Zimmermann |
 | John | Paul Corum |
+| Liz | Caroline Lagerfelt |
 | Liz | Carolyn Lagerfelt |
 | Philip | Alec McCowen |
 
@@ -284,7 +334,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Braham; Donald | Albert Stratton | Understudy/Swing |
+| Celia | Caroline Lagerfelt | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Araminta | Catherine Byers | Replacement Performer |
 
 ## Music
 
@@ -294,12 +353,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Kidd |
 | director | Robert Kidd |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sara Brook |
+| Lighting Design | Lloyd Burlingame |
+| Scenic Design | John Gunter |
 | costume designer | Sara Brook |
 | lighting designer | Lloyd Burlingame |
 | scenic designer | John Gunter |
@@ -308,6 +371,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Samuel Liff |
+| General Manager | Jack Schlissel |
+| Press Associate | Edie Kean, Harvey B Sabinson, Lee Solters, Leo Stern |
+| Producer | David Merrick |
 | associate producer | Samuel Liff |
 | general manager | Jack Schlissel |
 | press associate | Leo Stern |
@@ -318,6 +385,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Caroline Lagerfelt |
+| Stage Manager | Mitchell Erickson |
 | assistant stage manager | Carolyn Lagerfelt |
 | stage manager | Mitchell Erickson |
 
@@ -329,6 +398,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Byron Goldman, Michael Codron, The Royal Court Theatre |
+| Writer | Christopher Hampton |
 | playwright | Christopher Hampton |
 | staff associate | Sylvia Schwartz |
 
@@ -361,14 +432,12 @@ The prelude to the play is so very clever and it must have marked out the young 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-19"
-  closing: null
+  closing: "1929-01-19"
 counts:
   previews: null
   performances: 84
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1928-11-19"
-      end: null
+      end: "1929-01-19"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Adolphus Cusins"
+      performer: "Eliot Cabot"
+      person_id: "29373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rummy Mitchens"
+      performer: "Alice Belmore Cliffe"
+      person_id: "3152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Undershaft"
+      performer: "Dudley Digges"
+      person_id: "82681"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,97 +164,34 @@ people:
       role: "director"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Moeller"
+      person_id: "89798"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2001-06-17"
-  last_week: "2001-09-16"
-  weeks: 14
-  total_gross: 3217456
-  total_attendance: 65138
-  total_performances: 74
-  average_ticket: 49.39
-  average_capacity_pct: 81.8
-  best_week: "2001-09-02"
-  best_week_gross: 286815
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2001-06-17"
-      gross: 117411
-      attendance: 2621
-      capacity_pct: 70.84
-      performances: 0
-    - week: "2001-06-24"
-      gross: 210888
-      attendance: 4709
-      capacity_pct: 79.54
-      performances: 0
-    - week: "2001-07-01"
-      gross: 221334
-      attendance: 4647
-      capacity_pct: 78.5
-      performances: 0
-    - week: "2001-07-08"
-      gross: 208810
-      attendance: 4670
-      capacity_pct: 78.89
-      performances: 0
-    - week: "2001-07-15"
-      gross: 218433
-      attendance: 4421
-      capacity_pct: 74.68
-      performances: 5
-    - week: "2001-07-22"
-      gross: 259443
-      attendance: 5052
-      capacity_pct: 85.34
-      performances: 8
-    - week: "2001-07-29"
-      gross: 267447
-      attendance: 5260
-      capacity_pct: 88.85
-      performances: 8
-    - week: "2001-08-05"
-      gross: 273249
-      attendance: 5401
-      capacity_pct: 91.23
-      performances: 8
-    - week: "2001-08-12"
-      gross: 268931
-      attendance: 5258
-      capacity_pct: 88.82
-      performances: 8
-    - week: "2001-08-19"
-      gross: 277655
-      attendance: 5414
-      capacity_pct: 91.0
-      performances: 8
-    - week: "2001-08-26"
-      gross: 270303
-      attendance: 5436
-      capacity_pct: 91.82
-      performances: 8
-    - week: "2001-09-02"
-      gross: 286815
-      attendance: 5560
-      capacity_pct: 93.92
-      performances: 8
-    - week: "2001-09-09"
-      gross: 245106
-      attendance: 4808
-      capacity_pct: 81.22
-      performances: 8
-    - week: "2001-09-16"
-      gross: 91631
-      attendance: 1881
-      capacity_pct: 50.84
-      performances: 5
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Major Barbara"
   url: "https://en.wikipedia.org/wiki/Major_Barbara"
@@ -250,12 +208,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -272,9 +231,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Major Barbara
@@ -292,12 +248,13 @@ The play script displays typical Shavian techniques in the omission of apostroph
 | --- | --- |
 | Opened | 1928-11-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-01-19 |
 | Performances | 84 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -307,7 +264,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Adolphus Cusins | Eliot Cabot |
 | Adolphus Cusins | Elliot Cabot |
+| Andrew Undershaft | Dudley Digges |
 | Andrew Undershaft | Dudley Digges |
 | Barbara Undershaft | Winifred Lenihan |
 | Bill Walker | Percy Waram |
@@ -318,6 +277,7 @@ No pre-Broadway engagement recorded.
 | Morrison | Isidore Marcil |
 | Mrs. Baines | Edythe Tressider |
 | Peter Shirley | A P Kaye |
+| Rummy Mitchens | Alice Belmore Cliffe |
 | Rummy Mitchens | Alice Cooper Cliffe |
 | Sarah Undershaft | Gale Sondergaard |
 | Snobby Price | Edgar Kent |
@@ -329,6 +289,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -337,6 +301,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Philip Moeller |
 | director | Philip Moeller |
 
 ## Design
@@ -347,6 +312,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -361,24 +327,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 14 |
-| First report | 2001-06-17 |
-| Last report | 2001-09-16 |
-| Total gross | $3,217,456 |
-| Paid attendance | 65,138 |
-| Reported performances | 74 |
-| Average ticket | $49.39 |
-| Average capacity | 81.8% |
-| Best week | 2001-09-02 · $286,815 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -398,19 +352,18 @@ According to tradition, the heir to the Undershaft fortune must be an orphan who
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Major Barbara](https://en.wikipedia.org/wiki/Major_Barbara) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

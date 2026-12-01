@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-05-23"
-  closing: null
+  closing: "1927-06-04"
 counts:
   previews: null
   performances: 16
@@ -23,7 +23,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1927-05-23"
-      end: null
+      end: "1927-06-04"
       note: null
   pre_broadway:
     flagged: false
@@ -339,12 +339,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Archibald Grosvenor"
+      performer: "Joseph Macauley"
+      person_id: "59802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Pirko Alquist"
+      person_id: "90237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Jack James"
+      person_id: "pbp-jackjames"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Perke Hamberg"
+      person_id: "88910"
+    - department: "music"
+      role: "Musical Director"
       name: "Perke Hamberg"
       person_id: "88910"
     - department: "direction"
@@ -355,14 +380,33 @@ people:
       role: "director"
       name: "Robert Milton"
       person_id: "94552"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Milton"
+      person_id: "94552"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Antoni Nelle"
+      person_id: "6337"
     - department: "design"
       role: "scenic designer"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Costume Design"
       name: "Clark Robinson"
       person_id: "18727"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Perke Hamberg Productions, Inc."
+      person_id: "pbp-perkehambergproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -399,7 +443,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -429,12 +472,13 @@ sources:
 | --- | --- |
 | Opened | 1927-05-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-06-04 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -445,6 +489,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Archibald Grosvenor | Joseph Macaulay |
+| Archibald Grosvenor | Joseph Macauley |
 | Chorus | Sidney Smith |
 | Chorus | Sigmund Glukoff |
 | Chorus | Theodore Kushell |
@@ -478,6 +523,8 @@ No pre-Broadway engagement recorded.
 | Chorus | Olga Myshkin |
 | Chorus | Pieter Dominick |
 | Chorus | Pirkko Ahlquist |
+| Chorus | Pirko Alquist |
+| Chorus | Jack James |
 | Colonel Calverley | William Langan |
 | Lady Angela | Beatrice Kneale |
 | Lady Ella | Margaret Schilling |
@@ -495,16 +542,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Perke Hamberg |
 | musical director | Perke Hamberg |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Antoni Nelle |
+| Director | Robert Milton |
 | choreographer | Antoni Nelle |
 | director | Robert Milton |
 
@@ -512,12 +566,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Clark Robinson |
+| Scenic Design | Clark Robinson |
 | scenic designer | Clark Robinson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Perke Hamberg Productions, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -532,6 +589,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
@@ -553,7 +612,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

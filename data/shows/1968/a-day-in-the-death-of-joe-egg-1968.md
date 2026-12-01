@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1968-01-26"
   opening: "1968-02-01"
   closing: "1968-06-15"
 counts:
-  previews: null
+  previews: 6
   performances: 154
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Donal Donnelly"
+      person_id: "24155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy R Pollock"
+      person_id: "83572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ed Zimmermann"
+      person_id: "26653"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Joe"
+      performer: "Moni Ferguson"
+      person_id: "81640"
+      covers: null
+      start: null
+      end: null
+    - character: "Pam; Sheila"
+      performer: "Jo Henderson"
+      person_id: "55759"
+      covers: null
+      start: null
+      end: null
+    - character: "Freddie"
+      performer: "John Tillinger"
+      person_id: "58682"
+      covers: null
+      start: null
+      end: null
+    - character: "Grace"
+      performer: "Kate Tomlinson"
+      person_id: "62134"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -108,8 +153,16 @@ people:
       role: "conductor"
       name: "Billy Dennison"
       person_id: "11502"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Andy Park"
+      person_id: "pbp-andypark"
     - department: "direction"
       role: "director"
+      name: "Michael Blakemore"
+      person_id: "78471"
+    - department: "direction"
+      role: "Director"
       name: "Michael Blakemore"
       person_id: "78471"
     - department: "design"
@@ -120,11 +173,27 @@ people:
       role: "production designer"
       name: "Robin Pidcock"
       person_id: "95167"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer"
       name: "Memorial Ltd"
       person_id: "78189"
     - role: "producer (original producer)"
+      name: "The+Glasgow+Citizens'+Theatre"
+      person_id: "103776"
+    - role: "Producer"
+      name: "Joseph Cates"
+      person_id: "59481"
+    - role: "Producer"
+      name: "Henry Fownes"
+      person_id: "46126"
+    - role: "Producer"
+      name: "Memorial Ltd"
+      person_id: "78189"
+    - role: "Original Producer"
       name: "The+Glasgow+Citizens'+Theatre"
       person_id: "103776"
   crew:
@@ -134,7 +203,29 @@ people:
     - role: "stage manager"
       name: "Nelle Nugent"
       person_id: "84247"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Stage Manager"
+      name: "Nelle Nugent"
+      person_id: "84247"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Billy Dennison"
+      person_id: "11502"
+      chair: null
+    - instrument: "Bass"
+      performer: "Pat Merola"
+      person_id: "pbp-patmerola"
+      chair: null
+    - instrument: "Drums"
+      performer: "Anthony Rongo"
+      person_id: "pbp-anthonyrongo"
+      chair: null
+    - instrument: "Sax/Flute"
+      performer: "Jerry Sanfino"
+      person_id: "pbp-jerrysanfino"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -165,12 +256,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -203,7 +290,8 @@ A Day in the Death of Joe Egg is a 1967 play by the English playwright Peter Nic
 | Field | Value |
 | --- | --- |
 | Opened | 1968-02-01 |
-| Previewed from | — |
+| Previewed from | 1968-01-26 |
+| Previews | 6 |
 | Closed | 1968-06-15 |
 | Performances | 154 |
 | Intermissions | 0 |
@@ -229,29 +317,44 @@ No pre-Broadway engagement recorded.
 | Pam | Elizabeth Hubbard |
 | Sheila | Zena Walker |
 | Sheila | Jo Henderson |
+| Unnamed role | Donal Donnelly |
+| Unnamed role | Ed Zimmermann |
+| Unnamed role | Nancy R Pollock |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Freddie | John Tillinger | Understudy/Swing |
+| Grace | Kate Tomlinson | Understudy/Swing |
+| Joe | Moni Ferguson | Understudy/Swing |
+| Pam; Sheila | Jo Henderson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Andy Park |
 | conductor | Billy Dennison |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Blakemore |
 | director | Michael Blakemore |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Lloyd Burlingame |
 | lighting designer | Lloyd Burlingame |
 | production designer | Robin Pidcock |
 
@@ -259,6 +362,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | Leonard A Mulhern |
+| General Manager | Bill Levine, George Thorn, Robert Weiner |
+| General Press Representative | Carl Samrock, Max Eisen |
+| Original Producer | The+Glasgow+Citizens'+Theatre |
+| Press Representative | Jeanne Gibson Merrick |
+| Producer | Henry Fownes, Joseph Cates, Memorial Ltd |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Leonard Mulhern |
 | general manager | Robert Weiner |
@@ -271,17 +381,27 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Janney |
+| Stage Manager | Nelle Nugent |
 | production stage manager | Ben Janney |
 | stage manager | Nelle Nugent |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Pat Merola |
+| Drums | Anthony Rongo |
+| Piano | Billy Dennison |
+| Sax/Flute | Jerry Sanfino |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Conducted | Billy Dennison |
+| Photographer | Henry Grossman |
+| Writer | Peter Nichols |
 | assistant to mr. burlingame | Fred Allison |
 | playwright | Peter Nichols |
 | production photographer | Henry Grossman |
@@ -305,15 +425,12 @@ The play centres on a British couple, Bri and Sheila, who are struggling to save
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

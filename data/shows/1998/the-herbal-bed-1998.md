@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-03-27"
   opening: "1998-04-16"
   closing: "1998-04-26"
 counts:
-  previews: null
+  previews: 23
   performances: 13
   intermissions: 0
 runtime_minutes: null
@@ -114,7 +114,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Elizabeth Hall [Alternate]"
+      performer: "Annie Rinsky"
+      person_id: "6083"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jack Lane; Rafe Smith"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      covers: null
+      start: null
+      end: null
+    - character: "Barnabus Goche, Vicar General; Bishop Parry of Worcester; John Hall"
+      performer: "Martin Kildare"
+      person_id: "75289"
+      covers: null
+      start: null
+      end: null
+    - character: "Hester Fletcher; Susanna Hall"
+      performer: "Elizabeth Hanly Rice"
+      person_id: "pbp-elizabethhanlyrice"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -122,8 +147,16 @@ people:
       role: "composer (incidental music)"
       name: "Adrian Johnston"
       person_id: "1161"
+    - department: "music"
+      role: "Composer"
+      name: "Adrian Johnston"
+      person_id: "1161"
     - department: "direction"
       role: "director"
+      name: "Michael Attenborough"
+      person_id: "78428"
+    - department: "direction"
+      role: "Director"
       name: "Michael Attenborough"
       person_id: "78428"
     - department: "design"
@@ -150,6 +183,30 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Joe McFate"
+      person_id: "56419"
   producers:
     - role: "producer"
       name: "Anne Strickland Squadron"
@@ -163,11 +220,41 @@ people:
     - role: "producer (co-producer)"
       name: "Hildy Parks"
       person_id: "47057"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Co-Producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Producer"
+      name: "Anne Strickland Squadron"
+      person_id: "5922"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "Duncan C Weldon"
+      person_id: "25925"
+    - role: "Associate Producer"
+      name: "Edward Schor"
+      person_id: "28276"
+    - role: "Associate Producer"
+      name: "Nancy Myers"
+      person_id: "83547"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
     - role: "stage manager"
+      name: "Ruth E Rinklin"
+      person_id: "97133"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
   orchestra: []
@@ -225,11 +312,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -267,7 +351,8 @@ During 1997 the play had a successful run at the Duchess Theatre in London's Wes
 | Field | Value |
 | --- | --- |
 | Opened | 1998-04-16 |
-| Previewed from | — |
+| Previewed from | 1998-03-27 |
+| Previews | 23 |
 | Closed | 1998-04-26 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -287,6 +372,7 @@ No pre-Broadway engagement recorded.
 | Bishop Parry of Worcester | Herb Foster |
 | Elizabeth Hall | Zena Grey |
 | Elizabeth Hall | Annie Rinsky |
+| Elizabeth Hall [Alternate] | Annie Rinsky |
 | Hester Fletcher | Elizabeth Hanley Rice |
 | Hester Fletcher | Amelia Campbell |
 | Jack Lane | Trent Dawson |
@@ -300,24 +386,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barnabus Goche, Vicar General; Bishop Parry of Worcester; John Hall | Martin Kildare | Understudy/Swing |
+| Hester Fletcher; Susanna Hall | Elizabeth Hanly Rice | Understudy/Swing |
+| Jack Lane; Rafe Smith | Peter Bradbury | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Adrian Johnston |
 | composer (incidental music) | Adrian Johnston |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Attenborough |
 | director | Michael Attenborough |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Joe McFate |
+| Costume Design | Alvin Colt |
+| Hair Design | David Brian Brown |
+| Lighting Design | Beverly Emmons, Howell Binkley |
+| Sound Design | T Richard Fitzgerald |
 | associate costume designer | Joe McFate |
 | costume designer | Alvin Colt |
 | hair designer | David Brian Brown |
@@ -329,6 +430,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Producer | Edward Schor, Nancy Myers |
+| Casting | Bernard Telsey |
+| Co-Producer | Hildy Parks |
+| Company Manager | Kim Sellon |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | David P Rothenberg |
+| Marketing | Pro-Marketing |
+| Press Representative | David Gersten |
+| Producer | Alexander H Cohen, Anne Strickland Squadron, Chase Mishkin, Duncan C Weldon, Max Cooper |
 | associate producer | Edward Schor |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Kim Sellon |
@@ -343,6 +454,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Ruth E Rinklin |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
 
@@ -354,6 +467,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Ralph Zito |
+| Fight Consultant | Monica Russell |
+| Original Presenter | The Royal Shakespeare Company |
+| Photographer | Henry Grossman |
+| Promotions | Leanne Schanzer Promotions |
+| Set Design | David Jenkins |
+| Writer | Peter Whelan |
 | playwright | Peter Whelan |
 | production associate | Jennifer Wollerman |
 | promotions | Leanne Schanzer Promotions |
@@ -395,14 +515,10 @@ Scene two: At the ecclesiastical court John, Rafe, Susanna and …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

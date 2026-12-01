@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Alfredo Germont"
+      performer: "Pvt. Eugene Conley"
+      person_id: "pbp-pvteugeneconley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfredo Germont"
+      performer: "Rafael Lagares"
+      person_id: "90944"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -147,6 +161,14 @@ people:
       role: "musical director"
       name: "Jean Morel"
       person_id: "53677"
+    - department: "music"
+      role: "Musical Director"
+      name: "Thomas Martin"
+      person_id: "104632"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jean Morel"
+      person_id: "53677"
     - department: "direction"
       role: "choreographer"
       name: "Igor Schwezoff"
@@ -155,8 +177,24 @@ people:
       role: "director (staging)"
       name: "Sally Stanfield"
       person_id: "97988"
+    - department: "direction"
+      role: "Staging"
+      name: "Sally Stanfield"
+      person_id: "97988"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Carl Randall"
+      person_id: "14360"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Igor Schwezoff"
+      person_id: "48107"
     - department: "design"
       role: "scenic designer"
+      name: "Richard Rychtarik"
+      person_id: "93107"
+    - department: "design"
+      role: "Scenic Design"
       name: "Richard Rychtarik"
       person_id: "93107"
   producers: []
@@ -233,6 +271,7 @@ Piave and Verdi wanted to follow Dumas in giving the opera a contemporary settin
 | --- | --- |
 | Opened | 1945-09-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-11-29 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -251,6 +290,8 @@ No pre-Broadway engagement recorded.
 | Alfredo Germont | John Dudley |
 | Alfredo Germont | Eugene Conley |
 | Alfredo Germont | Rafael La Gares |
+| Alfredo Germont | Rafael Lagares |
+| Alfredo Germont | Pvt. Eugene Conley |
 | Annina | Blanche Archembault |
 | Annina | Elsa Rosner |
 | Baron Dauphol | Grant Garnell |
@@ -270,10 +311,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Jean Morel, Thomas Martin |
 | composer | Giuseppe Verdi |
 | musical director | Jean Morel |
 
@@ -281,6 +327,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Carl Randall, Igor Schwezoff |
+| Staging | Sally Stanfield |
 | choreographer | Igor Schwezoff |
 | director (staging) | Sally Stanfield |
 
@@ -288,6 +336,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Richard Rychtarik |
 | scenic designer | Richard Rychtarik |
 
 ## Producing and Management
@@ -306,6 +355,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Alexandre Dumas |
+| Libretto | Francesco Maria Piave |
+| Music | Giuseppe Verdi |
 | librettist | Francesco Maria Piave |
 
 ## Box Office

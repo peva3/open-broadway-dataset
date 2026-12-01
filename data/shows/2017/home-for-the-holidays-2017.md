@@ -13,8 +13,8 @@ dates:
   opening: "2017-11-21"
   closing: "2017-12-30"
 counts:
-  previews: null
-  performances: 0
+  previews: 6
+  performances: 47
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -79,6 +79,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hosted by"
+      performer: "Kaitlyn Bristowe"
+      person_id: "61702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Special Appearance by"
+      performer: "Danny Aiello"
+      person_id: "21141"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,6 +101,14 @@ people:
       role: "creative and music director"
       name: "Jonathan Tessero"
       person_id: "59208"
+    - department: "music"
+      role: "Conductor"
+      name: "Jonathan Tessero"
+      person_id: "59208"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Hadley Schnuck"
+      person_id: "pbp-hadleyschnuck"
     - department: "design"
       role: "sound designer"
       name: "Bruce Landon Yauger"
@@ -95,6 +117,18 @@ people:
       role: "lighting designer"
       name: "Jason Kantrowitz"
       person_id: "53142"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bruce Landon Yauger"
+      person_id: "13202"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
   producers:
     - role: "associate producer"
       name: "Carol Molus"
@@ -102,8 +136,63 @@ people:
     - role: "producer"
       name: "Chart Breakers Live!"
       person_id: "17418"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Jeffrey Chrzczon"
+      person_id: "54282"
+    - role: "Producer"
+      name: "Chart Breakers Live!"
+      person_id: "17418"
+    - role: "Producer"
+      name: "Michael J. Guccione"
+      person_id: "pbp-michaeljguccione"
+    - role: "Associate Producer"
+      name: "Mike Molus"
+      person_id: "pbp-mikemolus"
+    - role: "Associate Producer"
+      name: "Carol Molus"
+      person_id: "14784"
+  crew:
+    - role: "Wardrobe Stylist"
+      name: "James Brown III"
+      person_id: "51260"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "C Randall White"
+      person_id: "13826"
+    - role: "Stage Manager"
+      name: "Joel Andrew Cote"
+      person_id: "pbp-joelandrewcote"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Jonathan Tessero"
+      person_id: "59208"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Enrique Sanchez"
+      person_id: "pbp-enriquesanchez"
+      chair: null
+    - instrument: "Drums"
+      performer: "Rodney Howard"
+      person_id: "pbp-rodneyhoward"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Justin Jones"
+      person_id: "pbp-justinjones"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Justin Rothberg"
+      person_id: "pbp-justinrothberg"
+      chair: null
+    - instrument: "Bass"
+      performer: "Winston Roye"
+      person_id: "112047"
+      chair: null
+    - instrument: "Cello"
+      performer: "Jacob Yates"
+      person_id: "pbp-jacobyates"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -173,8 +262,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -202,8 +289,9 @@ sources:
 | --- | --- |
 | Opened | 2017-11-21 |
 | Previewed from | 2017-11-17 |
+| Previews | 6 |
 | Closed | 2017-12-30 |
-| Performances | unknown |
+| Performances | 47 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | August Wilson Theatre, New York |
@@ -218,12 +306,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Host | Kaitlyn Bristowe |
+| Hosted by | Kaitlyn Bristowe |
 | Performer | Bianca Ryan |
 | Performer | Candice Glover |
 | Performer | Danny Aiello |
 | Performer | Evynne Hollens |
 | Performer | Josh Kaufman |
 | Performer | Peter Hollens |
+| Special Appearance by | Danny Aiello |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -231,20 +321,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Jonathan Tessero |
 | creative and music director | Jonathan Tessero |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Director | Hadley Schnuck |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Vivien Leone |
+| Lighting Design | Jason Kantrowitz |
+| Sound Design | Bruce Landon Yauger |
 | lighting designer | Jason Kantrowitz |
 | sound designer | Bruce Landon Yauger |
 
@@ -252,21 +352,51 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | DR Advertising |
+| Associate Producer | Carol Molus, Mike Molus |
+| Company Manager | Jesse White |
+| General Manager | Jeffrey Chrzczon |
+| General Press Representative | David Gersten &amp; Associates |
+| Marketing | Blue Vista 725 |
+| Press Representative | Daniel DeMello, David Gersten |
+| Producer | Chart Breakers Live!, Jeffrey Chrzczon, Michael J. Guccione |
 | associate producer | Carol Molus |
 | general manager | Niko Companies |
 | producer | Chart Breakers Live! |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | C Randall White |
+| Stage Manager | Joel Andrew Cote |
+| Wardrobe Stylist | James Brown III |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Winston Roye |
+| Cello | Jacob Yates |
+| Drums | Rodney Howard |
+| Guitar | Justin Rothberg |
+| Percussion | Justin Jones |
+| Piano | Jonathan Tessero |
+| Trumpet | Enrique Sanchez |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Baritone Sax | Adison Evans |
+| Creative and Music Direction | Jonathan Tessero |
+| Fashions Provided by | Nina Shoes, Noah Waxman, Sherri Hill, Stephen F |
+| General Management | Niko Companies, Ltd. |
+| Music Coordinator | John Miller |
+| Pre-Production Photographer | Jeremy Daniel |
+| Production Photographer | Carol Rosegg |
+| Tenor Sax | Luke Stafford |
 
 ## Box Office
 
@@ -300,8 +430,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

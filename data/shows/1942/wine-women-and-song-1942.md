@@ -282,10 +282,21 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancing Chorus"
+      performer: "Dody Goodman"
+      person_id: "23706"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Murray Friedman"
+      person_id: "83034"
     - department: "direction"
       role: "director"
       name: "Murray Friedman"
@@ -294,14 +305,35 @@ people:
       role: "choreographer"
       name: "Truly McGee"
       person_id: "106269"
+    - department: "direction"
+      role: "Director"
+      name: "Murray Friedman"
+      person_id: "83034"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Truly McGee"
+      person_id: "106269"
     - department: "design"
       role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
       name: "Frederick Fox"
       person_id: "36919"
   producers:
     - role: "producer"
       name: "Lee Shubert"
       person_id: "65730"
+    - role: "Producer"
+      name: "Max Liebman"
+      person_id: "77361"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "I H Herk"
+      person_id: "47867"
   crew: []
   orchestra: []
   replacements: []
@@ -367,6 +399,7 @@ sources:
 | --- | --- |
 | Opened | 1942-09-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-12-03 |
 | Performances | 150 |
 | Intermissions | 0 |
@@ -385,6 +418,7 @@ No pre-Broadway engagement recorded.
 | Dancing Chorus | Sylvia Mettler |
 | Dancing Chorus | Tola Nelson |
 | Dancing Chorus | Virginia Grimes |
+| Dancing Chorus | Dody Goodman |
 | Dancing Chorus | Dolores Goodman |
 | Dancing Chorus | Elita Albert |
 | Dancing Chorus | Gail Vaughn |
@@ -425,14 +459,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Murray Friedman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Truly McGee |
+| Director | Murray Friedman |
 | choreographer | Truly McGee |
 | director | Murray Friedman |
 
@@ -440,12 +482,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | I H Herk, Lee Shubert, Max Liebman |
 | producer | Lee Shubert |
 
 ## Stage Crew
@@ -458,7 +502,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Max Liebman |
 
 ## Box Office
 

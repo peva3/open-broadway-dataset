@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1959-10-22"
       end: "1960-12-17"
@@ -352,7 +352,243 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "William Bendix"
+      person_id: "110248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sidney Blackmer"
+      person_id: "100065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Doris Dalton"
+      person_id: "24646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townswoman"
+      performer: "Nicole Barth"
+      person_id: "84768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Beardsley Dwarf"
+      performer: "Charles Bolender"
+      person_id: "15990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townswoman"
+      performer: "Renee Byrns"
+      person_id: "92178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender"
+      performer: "Jack Collins"
+      person_id: "50153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wint"
+      performer: "Peter Conlow"
+      person_id: "89075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townswoman"
+      performer: "Lyn Connorty"
+      person_id: "70354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townswoman"
+      performer: "Katia Geleznova"
+      person_id: "62743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Miller"
+      performer: "Luke Halpin"
+      person_id: "70165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Entertainer; Townswoman"
+      performer: "Valerie Harper"
+      person_id: "106598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patron of the bar; Townsman"
+      performer: "Lee Howard"
+      person_id: "65633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Entertainer; Townswoman"
+      performer: "Diana Hunter"
+      person_id: "23284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patron of the bar; Townswoman"
+      performer: "Elna Laun"
+      person_id: "30185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Camille; Patron of the bar; Townswoman"
+      performer: "Paula Lloyd"
+      person_id: "88153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Salesman; Townsman"
+      performer: "Bill McDonald"
+      person_id: "11205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Entertainer; Salome; Townswoman"
+      performer: "Rae McLean"
+      person_id: "90923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsman"
+      performer: "Henry Michel"
+      person_id: "46280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsman"
+      performer: "Jack Murray"
+      person_id: "50522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsman"
+      performer: "John Nola"
+      person_id: "58241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patron of the bar; Townswoman"
+      performer: "Janice Painchaud"
+      person_id: "52998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsman"
+      performer: "Rusty Parker"
+      person_id: "pbp-rustyparker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patron of the bar; Townsman"
+      performer: "Pat Tolson"
+      person_id: "86875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Drunk; Townsman"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsman"
+      performer: "Marc West"
+      person_id: "72067"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sid Davis"
+      performer: "Dort Clark"
+      person_id: "25519"
+      covers: null
+      start: null
+      end: null
+    - character: "Essie Miller; Lily Miller"
+      performer: "Ruth Warrick"
+      person_id: "97473"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle"
+      performer: "Nicole Barth"
+      person_id: "84768"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Miller"
+      performer: "John Carter"
+      person_id: "57094"
+      covers: null
+      start: null
+      end: null
+    - character: "Mildred Miller"
+      performer: "Lyn Connorty"
+      person_id: "70354"
+      covers: null
+      start: null
+      end: null
+    - character: "Wint"
+      performer: "Bill McDonald"
+      person_id: "11205"
+      covers: null
+      start: null
+      end: null
+    - character: "Muriel Macomber"
+      performer: "Zeme North"
+      person_id: "112563"
+      covers: null
+      start: null
+      end: null
+    - character: "Richard Miller"
+      performer: "Bill Starr"
+      person_id: "11289"
+      covers: null
+      start: null
+      end: null
+    - character: "David Macomber"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -368,6 +604,22 @@ people:
       role: "orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Ballet and incidental music"
+      name: "Laurence Rosenthal"
+      person_id: "65140"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "direction"
       role: "choreographer"
       name: "Onna White"
@@ -380,6 +632,14 @@ people:
       role: "assistant to the choreographer"
       name: "Tom Panko"
       person_id: "105550"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Glenville"
+      person_id: "89174"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Onna White"
+      person_id: "86080"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -392,8 +652,23 @@ people:
       role: "production designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "William Pitkin"
+      person_id: "111320"
   producers:
     - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
       name: "David Merrick"
       person_id: "22057"
   crew:
@@ -403,8 +678,77 @@ people:
     - role: "production stage manager"
       name: "Lucia Victor"
       person_id: "69772"
+    - role: "Production Stage Manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "Stage Manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "Stage Manager"
+      name: "Frank Dudley"
+      person_id: "35402"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Bill Richards"
+      person_id: "11253"
+      character: "Bartender"
+    - role: "Replacement Performer"
+      name: "Frank Borgman"
+      person_id: "35235"
+      character: "Bartender"
+    - role: "Replacement Performer"
+      name: "Frank Dudley"
+      person_id: "35402"
+      character: "Bartender"
+    - role: "Replacement Performer"
+      name: "Renee Byrns"
+      person_id: "92178"
+      character: "Belle"
+    - role: "Replacement Performer"
+      name: "Nicole Barth"
+      person_id: "84768"
+      character: "Lady Entertainer"
+    - role: "Replacement Performer"
+      name: "Barbara Doherty"
+      person_id: "8200"
+      character: "Mildred Miller"
+    - role: "Replacement Performer"
+      name: "Patricia Mount"
+      person_id: "87065"
+      character: "Mildred Miller; Muriel Macomber"
+    - role: "Replacement Performer"
+      name: "Henry Michel"
+      person_id: "46280"
+      character: "Nat Miller"
+    - role: "Replacement Performer"
+      name: "Diana Hunter"
+      person_id: "23284"
+      character: "Patron of the bar"
+    - role: "Replacement Performer"
+      name: "Alvin Beam"
+      person_id: "4085"
+      character: "Patron of the bar"
+    - role: "Replacement Performer"
+      name: "Jack Collins"
+      person_id: "50153"
+      character: "Sid Davis"
+    - role: "Replacement Performer"
+      name: "Rusty Parker"
+      person_id: "pbp-rustyparker"
+      character: "Tommy Miller; Tommy Miller"
+    - role: "Replacement Performer"
+      name: "Ron Schwinn"
+      person_id: "95685"
+      character: "Townsman"
+    - role: "Replacement Performer"
+      name: "Michael O'Shaughnessy"
+      person_id: "pbp-michaeloshaughnessy"
+      character: "Townsman; Tommy Miller"
+    - role: "Replacement Performer"
+      name: "Julie Marlow"
+      person_id: "pbp-juliemarlow"
+      character: "Townswoman"
 box_office:
   source: null
   first_week: null
@@ -584,11 +928,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -613,7 +955,7 @@ sources:
 
 # Take Me Along
 
-*Original musical · opened 22 October 1959 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 22 October 1959 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -625,11 +967,12 @@ Take Me Along is a 1959 musical based on the 1933 Eugene O'Neill play Ah, Wilder
 | --- | --- |
 | Opened | 1959-10-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-12-17 |
 | Performances | 448 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -641,8 +984,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Arthur Miller | James Cresson |
+| Bartender | Jack Collins |
 | Belle | Arlene Golonka |
 | Camille | Paula Lloyd |
+| Camille; Patron of the bar; Townswoman | Paula Lloyd |
 | David Macomber | Fred Miller |
 | Ensemble/Other Roles | Walter Strauss |
 | Ensemble/Other Roles | Charles Bolender |
@@ -661,6 +1006,9 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Peter Conlow |
 | Ensemble/Other Roles | Renee Byrns |
 | Essie Miller | Una Merkel |
+| Lady Entertainer; Salome; Townswoman | Rae McLean |
+| Lady Entertainer; Townswoman | Valerie Harper |
+| Lady Entertainer; Townswoman | Diana Hunter |
 | Lily Miller | Eileen Herlie |
 | Lily Miller | Ruth Warrick |
 | Mildred Miller | Zeme North |
@@ -668,10 +1016,18 @@ No pre-Broadway engagement recorded.
 | Nat Miller | Walter Pidgeon |
 | Patron of the bar | Janice Painchaud |
 | Patron of the bar | Lee Howard |
+| Patron of the bar; Townsman | Lee Howard |
+| Patron of the bar; Townsman | Pat Tolson |
+| Patron of the bar; Townswoman | Elna Laun |
+| Patron of the bar; Townswoman | Janice Painchaud |
 | Richard Miller | Robert Morse |
 | Sid Davis | Dort Clark |
 | Sid Davis | Jackie Gleason |
+| The Beardsley Dwarf | Charles Bolender |
+| The Drunk; Townsman | Gene Varrone |
 | The Salesman | Bill McDonald |
+| The Salesman; Townsman | Bill McDonald |
+| Tommy Miller | Luke Halpin |
 | Townsman | Bill Richards |
 | Townsman | Bill Starr |
 | Townsman | Chad Block |
@@ -679,24 +1035,71 @@ No pre-Broadway engagement recorded.
 | Townsman | Gene Varrone |
 | Townsman | Alvin Beam |
 | Townsman | Harry Lee Rogers |
+| Townsman | Henry Michel |
 | Townsman | Jack Konzal |
+| Townsman | Jack Murray |
 | Townsman | Jimmy Tarbutton |
 | Townsman | John Carter |
+| Townsman | John Nola |
+| Townsman | Marc West |
+| Townsman | Rusty Parker |
 | Townswoman | Valerie Harper |
+| Townswoman | Katia Geleznova |
+| Townswoman | Lyn Connorty |
 | Townswoman | Barbara Doherty |
 | Townswoman | Nancy Lynch |
+| Townswoman | Nicole Barth |
 | Townswoman | Rae McLean |
+| Townswoman | Renee Byrns |
+| Unnamed role | Sidney Blackmer |
+| Unnamed role | William Bendix |
+| Unnamed role | Doris Dalton |
+| Wint | Peter Conlow |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur Miller | John Carter | Understudy/Swing |
+| Belle | Nicole Barth | Understudy/Swing |
+| David Macomber | Gene Varrone | Understudy/Swing |
+| Essie Miller; Lily Miller | Ruth Warrick | Understudy/Swing |
+| Mildred Miller | Lyn Connorty | Understudy/Swing |
+| Muriel Macomber | Zeme North | Understudy/Swing |
+| Richard Miller | Bill Starr | Understudy/Swing |
+| Sid Davis | Dort Clark | Understudy/Swing |
+| Wint | Bill McDonald | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bartender | Bill Richards | Replacement Performer |
+| Bartender | Frank Borgman | Replacement Performer |
+| Bartender | Frank Dudley | Replacement Performer |
+| Belle | Renee Byrns | Replacement Performer |
+| Lady Entertainer | Nicole Barth | Replacement Performer |
+| Mildred Miller | Barbara Doherty | Replacement Performer |
+| Mildred Miller; Muriel Macomber | Patricia Mount | Replacement Performer |
+| Nat Miller | Henry Michel | Replacement Performer |
+| Patron of the bar | Diana Hunter | Replacement Performer |
+| Patron of the bar | Alvin Beam | Replacement Performer |
+| Sid Davis | Jack Collins | Replacement Performer |
+| Tommy Miller; Tommy Miller | Rusty Parker | Replacement Performer |
+| Townsman | Ron Schwinn | Replacement Performer |
+| Townsman; Tommy Miller | Michael O'Shaughnessy | Replacement Performer |
+| Townswoman | Julie Marlow | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Ballet and incidental music | Laurence Rosenthal |
+| Musical Director | Lehman Engel |
+| Orchestrations | Philip J Lang |
+| Vocal Arrangements | Lehman Engel |
 | lyricist | Bob Merrill |
 | orchestrator | Philip J Lang |
 | vocal music arranger | Lehman Engel |
@@ -705,6 +1108,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Onna White |
+| Director | Peter Glenville |
 | assistant to the choreographer | Tom Panko |
 | choreographer | Onna White |
 | director | Peter Glenville |
@@ -713,6 +1118,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | William Pitkin |
+| Costume Design | Miles White |
+| Lighting Design | Jean Rosenthal |
 | costume designer | Miles White |
 | lighting designer | Jean Rosenthal |
 | production designer | Oliver Smith |
@@ -721,6 +1129,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Casting | Michael Shurtleff |
+| Company Manager | Richard Horner, Vince McKnight |
+| General Manager | Jack Schlissel |
+| Press Representative | David Powers, Harvey B Sabinson, Maurice Turet, Samuel J Friedman, Ted Goldsmith |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | casting | Michael Shurtleff |
 | company manager | Vince McKnight |
@@ -732,6 +1146,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Lucia Victor |
+| Stage Manager | Charles Blackwell, Frank Dudley |
 | production stage manager | Lucia Victor |
 | stage manager | Charles Blackwell |
 
@@ -743,6 +1159,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miles White | Ann Roth |
+| Based on the play "Ah, Wilderness" by | Eugene O'Neill |
+| Book | Joseph Stein, Robert Russell |
+| Head Copyist | Thomas Brown |
+| Lyrics | Bob Merrill |
+| Music | Bob Merrill |
+| Orchestra Contractor | Morris Stonzek |
+| Production Design | Oliver Smith |
+| Production Supervisor | Neil C Hartley |
 | assistant to miles white | Ann Roth |
 | assistant to oliver smith | William Pitkin |
 | bookwriter | Joseph Stein |
@@ -785,13 +1210,12 @@ In a small Connecticut town on July 4, 1906, Nat and Essie Miller head a middle 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

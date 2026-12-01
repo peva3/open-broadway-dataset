@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-09-17"
-  closing: null
+  closing: "1934-10-20"
 counts:
   previews: null
   performances: 40
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1934-09-17"
-      end: null
+      end: "1934-10-20"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Frank Howard"
+      performer: "King Calder"
+      person_id: "pbp-kingcalder"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,12 +108,23 @@ people:
       role: "director (staging)"
       name: "Priestly Morrison"
       person_id: "90400"
+    - department: "direction"
+      role: "Staging"
+      name: "Priestly Morrison"
+      person_id: "90400"
     - department: "design"
       role: "scenic designer"
       name: "Victor Graziano"
       person_id: "107165"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Victor Graziano"
+      person_id: "107165"
   producers:
     - role: "producer"
+      name: "Harry Albert"
+      person_id: "43714"
+    - role: "Producer"
       name: "Harry Albert"
       person_id: "43714"
   crew: []
@@ -145,7 +163,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -175,12 +192,13 @@ sources:
 | --- | --- |
 | Opened | 1934-09-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-10-20 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -192,6 +210,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Clara Jessup | Leona Powers |
 | Frank Howard | Calder |
+| Frank Howard | King Calder |
 | John | Reynolds Denniston |
 | Ned Kirchwey | Dodson Mitchell |
 | Ralph Jessup | Averell Harris |
@@ -206,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -214,18 +237,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Priestly Morrison |
 | director (staging) | Priestly Morrison |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Victor Graziano |
 | scenic designer | Victor Graziano |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Harry Albert |
 | producer | Harry Albert |
 
 ## Stage Crew
@@ -240,6 +266,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Nat N Dorfman |
 | playwright | Nat N Dorfman |
 
 ## Box Office
@@ -260,7 +287,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

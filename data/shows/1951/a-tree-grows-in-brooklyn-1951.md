@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1951-04-18"
   opening: "1951-04-19"
   closing: "1951-12-08"
 counts:
@@ -366,7 +366,173 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Isabel Price"
+      person_id: "pbp-isabelprice"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joan Kibrig"
+      person_id: "55946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patti Milligan"
+      person_id: "87357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Girl in Mae's Place"
+      performer: "Marta Becket"
+      person_id: "75021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salesman; Singer"
+      performer: "Art Carroll"
+      person_id: "6781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in Mae's Place; Singer"
+      performer: "Jane Copeland"
+      person_id: "52521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge; Old Clothes Man"
+      performer: "Harland Dixon"
+      person_id: "43177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Edgie"
+      performer: "Donald Duerr"
+      person_id: "24227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Maudie"
+      performer: "Celine Flanagan"
+      person_id: "15743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in Mae's Place; Singer"
+      performer: "Joan Kibrig"
+      person_id: "55946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Buzzy Martin"
+      person_id: "13618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Junior"
+      performer: "Howard Martin"
+      person_id: "47481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Girl in Mae's Place"
+      performer: "Iona McKenzie"
+      person_id: "48325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Della; Girl in Mae's Place; Singer"
+      performer: "Beverly Purvin"
+      person_id: "10956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Girl in Mae's Place"
+      performer: "Mary Statz"
+      person_id: "76265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Kenneth Utt"
+      person_id: "89528"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Katie"
+      performer: "Elaine Barrow"
+      person_id: "28845"
+      covers: null
+      start: null
+      end: null
+    - character: "Aloysius"
+      performer: "Art Carroll"
+      person_id: "6781"
+      covers: null
+      start: null
+      end: null
+    - character: "Mae"
+      performer: "Jane Copeland"
+      person_id: "52521"
+      covers: null
+      start: null
+      end: null
+    - character: "Allie; Judge; Petey"
+      performer: "Donn Driver"
+      person_id: "24423"
+      covers: null
+      start: null
+      end: null
+    - character: "Cissy"
+      performer: "Marie Foster"
+      person_id: "73462"
+      covers: null
+      start: null
+      end: null
+    - character: "Johnny Nolan"
+      performer: "Alan Gilbert"
+      person_id: "1823"
+      covers: null
+      start: null
+      end: null
+    - character: "Francie"
+      performer: "Patti Milligan"
+      person_id: "87357"
+      covers: null
+      start: null
+      end: null
+    - character: "Hildy"
+      performer: "Beverly Purvin"
+      person_id: "10956"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry; Moriarty"
+      performer: "Kenneth Utt"
+      person_id: "89528"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -390,6 +556,14 @@ people:
       role: "musical director"
       name: "Max Goberman"
       person_id: "77335"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Goberman"
+      person_id: "77335"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Jay Blackton"
+      person_id: "53245"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -402,6 +576,14 @@ people:
       role: "director/choreographer"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Herbert Ross"
+      person_id: "46704"
     - department: "design"
       role: "wig designer"
       name: "Alfred Barris"
@@ -410,10 +592,29 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Wig Design"
+      name: "Alfred Barris"
+      person_id: "2867"
   producers:
     - role: "producer (in association with)"
       name: "Robert Fryer"
       person_id: "94126"
+    - role: "Producer"
+      name: "George Abbott"
+      person_id: "38274"
   crew:
     - role: "assistant stage manager"
       name: "Kenneth Utt"
@@ -424,8 +625,48 @@ people:
     - role: "stage manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "General Stage Manager"
+      name: "Robert E Griffith"
+      person_id: "94023"
+    - role: "Stage Manager"
+      name: "Terence J. Little"
+      person_id: "pbp-terencejlittle"
+    - role: "Assistant Stage Manager"
+      name: "Kenneth Utt"
+      person_id: "89528"
+    - role: "Assistant Stage Manager"
+      name: "John Mooney"
+      person_id: "58189"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Janet Parker"
+      person_id: "52923"
+      character: "Child"
+    - role: "Replacement Performer"
+      name: "Dick Price"
+      person_id: "23512"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Dorothy Hill"
+      person_id: "25143"
+      character: "Dancer; Girl in Mae's Place"
+    - role: "Replacement Performer"
+      name: "Claudia Campbell"
+      person_id: "18826"
+      character: "Girl in Mae's Place; Singer"
+    - role: "Replacement Performer"
+      name: "Beverly Jane Welch"
+      person_id: "10938"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Delbert Anderson"
+      person_id: "22834"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Feodore Tedick"
+      person_id: "33656"
+      character: "Singer"
 box_office:
   source: null
   first_week: null
@@ -455,11 +696,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -494,7 +733,8 @@ First produced in 1951, the musical is based on Smith's autobiographical novel A
 | Field | Value |
 | --- | --- |
 | Opened | 1951-04-19 |
-| Previewed from | — |
+| Previewed from | 1951-04-18 |
+| Previews | unknown |
 | Closed | 1951-12-08 |
 | Performances | 267 |
 | Intermissions | 1 |
@@ -514,10 +754,14 @@ No pre-Broadway engagement recorded.
 | Aloysius | Jordan Bentley |
 | Annie | Claudia Campbell |
 | Child | Buzzie Martin |
+| Child | Buzzy Martin |
 | Child | Celine Flanagan |
 | Child | Howard Martin |
 | Child | John Connoughton |
 | Child | Patti Milligan |
+| Child; Edgie | Donald Duerr |
+| Child; Junior | Howard Martin |
+| Child; Maudie | Celine Flanagan |
 | Cissy | Marie Foster |
 | Cissy | Shirley Booth |
 | Dancer | Val Buttignol |
@@ -527,22 +771,30 @@ No pre-Broadway engagement recorded.
 | Dancer | Frank Seabolt |
 | Dancer | Iona McKenzie |
 | Dancer | Marc West |
+| Dancer; Girl in Mae's Place | Iona McKenzie |
+| Dancer; Girl in Mae's Place | Marta Becket |
+| Dancer; Girl in Mae's Place | Mary Statz |
+| Della; Girl in Mae's Place; Singer | Beverly Purvin |
 | Edgie | Donald Duerr |
 | Florence | Janet Parker |
 | Francie | Nomi Mitty |
 | Girl in Mae's Place | Marta Becket |
 | Girl in Mae's Place | Mary Statz |
+| Girl in Mae's Place; Singer | Jane Copeland |
+| Girl in Mae's Place; Singer | Joan Kibrig |
 | Harry | Nathaniel Frey |
 | Hick | Alan Gilbert |
 | Hick | Alan Gilbert |
 | Hildy | Dody Heath |
 | Johnny Nolan | Johnny Johnston |
+| Judge; Old Clothes Man | Harland Dixon |
 | Katie | Marcia Van Dyke |
 | Mae | Ruth Amos |
 | Max | Bruno Wick |
 | Moriarty | Roland Wood |
 | Old Clothes Man/Judge | Harland Dixon |
 | Petey | Lou Wills Jr. |
+| Salesman; Singer | Art Carroll |
 | Singer | Terry Castagna |
 | Singer | Beverly Purvin |
 | Singer | William Carson |
@@ -556,19 +808,47 @@ No pre-Broadway engagement recorded.
 | Singer | Johnny Ford |
 | Singer | Kenneth Utt |
 | Singer | Art Carroll |
+| Singer | Kenneth Utt |
 | Swanswine | Albert Linville |
+| Unnamed role | Joan Kibrig |
+| Unnamed role | Patti Milligan |
+| Unnamed role | Isabel Price |
 | Willie | Billy Parsons |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Allie; Judge; Petey | Donn Driver | Understudy/Swing |
+| Aloysius | Art Carroll | Understudy/Swing |
+| Cissy | Marie Foster | Understudy/Swing |
+| Francie | Patti Milligan | Understudy/Swing |
+| Harry; Moriarty | Kenneth Utt | Understudy/Swing |
+| Hildy | Beverly Purvin | Understudy/Swing |
+| Johnny Nolan | Alan Gilbert | Understudy/Swing |
+| Katie | Elaine Barrow | Understudy/Swing |
+| Mae | Jane Copeland | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Child | Janet Parker | Replacement Performer |
+| Dancer | Dick Price | Replacement Performer |
+| Dancer; Girl in Mae's Place | Dorothy Hill | Replacement Performer |
+| Girl in Mae's Place; Singer | Claudia Campbell | Replacement Performer |
+| Singer | Beverly Jane Welch | Replacement Performer |
+| Singer | Delbert Anderson | Replacement Performer |
+| Singer | Feodore Tedick | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Max Goberman |
+| Musical Supervisor | Jay Blackton |
 | composer | Arthur Schwartz |
 | lyricist | Dorothy Fields |
 | music arranger | Joe Glover |
@@ -579,6 +859,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Herbert Ross |
+| Director | George Abbott |
 | choreographer | "ii" Herbert Ross |
 | director | George Abbott |
 | director/choreographer | Jerome Robbins |
@@ -587,6 +869,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
+| Wig Design | Alfred Barris |
 | scenic designer | Jo Mielziner |
 | wig designer | Alfred Barris |
 
@@ -594,6 +880,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Judith Abbott |
+| Company Manager | Joseph Harris |
+| General Manager | Charles Harris |
+| Press Representative | Frank Goodman, Henry Senber, Richard Maney, Sol Jacobson |
+| Producer | George Abbott |
 | casting | Judith Abbott |
 | company manager | Joseph Harris |
 | general manager | Charles Harris |
@@ -604,6 +895,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Mooney, Kenneth Utt |
+| General Stage Manager | Robert E Griffith |
+| Stage Manager | Terence J. Little |
 | assistant stage manager | Kenneth Utt |
 | general stage manager | Robert E Griffith |
 | stage manager | Terence Little |
@@ -616,6 +910,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballet Music Arrangements | Oscar Kosarin |
+| Based on the novel | Betty Smith |
+| Book | Betty Smith, George Abbott |
+| Lyrics | Dorothy Fields |
+| Music | Arthur Schwartz |
+| Music Arrangements | Joe Glover, Robert Russell Bennett |
+| Music Contractor | Sol Gusikoff |
+| Produced in association with | Robert Fryer |
 | additional material | Elinor Renfield |
 | assistant to miss sharaff | Florence Klotz |
 | assistant to mr. mielziner | John Harvey |
@@ -645,15 +947,14 @@ As the curtain rises on Act Two an old clothes man passes through an alley (That
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

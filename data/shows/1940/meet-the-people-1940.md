@@ -247,6 +247,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Rudolph Anders"
+      person_id: "96784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Revised by"
+      performer: "Edward Eliscu"
+      person_id: "27841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Williams"
+      person_id: "90513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -255,11 +276,61 @@ people:
       role: "orchestrator"
       name: "David Raksin"
       person_id: "22177"
+    - department: "music"
+      role: "Conductor"
+      name: "Archey Bleyer"
+      person_id: "6448"
+    - department: "music"
+      role: "Music Orchestration"
+      name: "Archey Bleyer"
+      person_id: "6448"
+    - department: "music"
+      role: "Music Orchestration"
+      name: "Charles F Miller"
+      person_id: "16274"
+    - department: "music"
+      role: "Music Orchestration"
+      name: "George Bassman"
+      person_id: "38349"
+    - department: "music"
+      role: "Music Orchestration"
+      name: "David Raksin"
+      person_id: "22177"
     - department: "direction"
       role: "director (staging)"
       name: "Danny Dare"
       person_id: "21156"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Mortimer Offner"
+      person_id: "81919"
+    - department: "direction"
+      role: "Staging"
+      name: "Danny Dare"
+      person_id: "21156"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Stover"
+      person_id: "37059"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gerda Vanderneers"
+      person_id: "pbp-gerdavanderneers"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kate Drain Lawson"
+      person_id: "62023"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roy Holmes"
+      person_id: "pbp-royholmes"
+  producers:
+    - role: "Producer"
+      name: "Danny Dare"
+      person_id: "21156"
+    - role: "Producer"
+      name: "Hollywood Theatre Alliance"
+      person_id: "pbp-hollywoodtheatrealliance"
   crew: []
   orchestra: []
   replacements: []
@@ -332,6 +403,7 @@ Meet the People (1944) is a Metro-Goldwyn-Mayer musical comedy film made, and se
 | --- | --- |
 | Opened | 1940-12-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-05-10 |
 | Performances | 160 |
 | Intermissions | 1 |
@@ -375,9 +447,12 @@ No pre-Broadway engagement recorded.
 | Performer | Norman Lawrence |
 | Performer | Patricia Brilhante |
 | Performer | Peggy Ryan |
+| Performer | Jack Williams |
 | Performer | Rafe Eisenberg |
 | Performer | Robert Davis |
 | Performer | Robert Nash |
+| Performer | Rudolph Anders |
+| Revised by | Edward Eliscu |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -385,25 +460,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Archey Bleyer |
+| Music Orchestration | Archey Bleyer, Charles F Miller, David Raksin, George Bassman |
 | orchestrator | David Raksin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Mortimer Offner |
+| Staging | Danny Dare |
 | director (staging) | Danny Dare |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Gerda Vanderneers, Kate Drain Lawson |
+| Lighting Design | Roy Holmes |
+| Scenic Design | Frederick Stover |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Danny Dare, Hollywood Theatre Alliance |
 
 ## Stage Crew
 
@@ -417,6 +506,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Arthur Ross, Ben Barzman, Bert Lawrence, Danny Dare, Edward Eliscu, Henry Blankfort, Mike Quin, Milt Gross, Mortimer Offner, Ray Golden, Sid Kuller, Sol Barzman |
+| Lyric Revision | Edward Eliscu |
+| Lyrics | Edward Eliscu, Henry Myers |
+| Miss Colby's Arrangements | Arthur Wilson |
+| Music | Jay Gorney |
 | bookwriter | Arthur Ross |
 
 ## Box Office

@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Adelphi Theatre"
+      city: "New York"
+      start: "1946-01-21"
+      end: "1946-02-02"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Adelphi Theatre"
-        city: "London"
-        start: "1946-01-21"
-        end: "1946-02-02"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -156,6 +156,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nellie Bly"
+      performer: "Joy Hodges"
+      person_id: "60450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phineas T. Fogarty"
+      performer: "Victor Moore"
+      person_id: "107209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Battle Annie"
+      performer: "Benay Venuta"
+      person_id: "9355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Czar; French Mayor; Pulitzer"
+      performer: "Walter Armin"
+      person_id: "108917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Reporter"
+      performer: "Eddy Di Genova"
+      person_id: "26844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bennett; Second Sheik"
+      performer: "Edward H Robins"
+      person_id: "27943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Reporter; Steward; Third Sheik"
+      performer: "Larry Laurence"
+      person_id: "64739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deckhand; Official"
+      performer: "Harold Murray"
+      person_id: "43383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ferry Captain; Russian Captain; Santos Dumont"
+      performer: "Fred Peters"
+      person_id: "36593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Reporter; First Sheik"
+      performer: "Robert Strauss"
+      person_id: "94857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honeymoon Couple"
+      performer: "Doris Sward"
+      person_id: "24759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honeymoon Couple; Wardheeler"
+      performer: "Jack Voeth"
+      person_id: "50721"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -172,6 +256,22 @@ people:
       role: "musical supervisor"
       name: "Joseph J Lilley"
       person_id: "59689"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charles Drury"
+      person_id: "16198"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Elliott Jacoby"
+      person_id: "30075"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Joseph J Lilley"
+      person_id: "59689"
     - department: "direction"
       role: "director"
       name: "Edgar MacGregor"
@@ -180,7 +280,37 @@ people:
       role: "choreographer"
       name: "Robert Sidney"
       person_id: "94814"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Edward Caton"
+      person_id: "27755"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lee Sherman"
+      person_id: "65729"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Nat Karson"
+      person_id: "83728"
+  producers:
+    - role: "Producer"
+      name: "Nat Karson"
+      person_id: "83728"
+    - role: "Producer"
+      name: "Eddie Cantor"
+      person_id: "26702"
   crew: []
   orchestra: []
   replacements: []
@@ -213,13 +343,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -228,7 +356,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -241,7 +368,7 @@ sources:
 
 # Nellie Bly
 
-*Original musical · opened 21 January 1946 at the Adelphi Theatre, London*
+*Original musical · opened 21 January 1946 at the Adelphi Theatre, New York*
 
 ## Run
 
@@ -249,42 +376,51 @@ sources:
 | --- | --- |
 | Opened | 1946-01-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-02-02 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Adelphi Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Adelphi Theatre | London | 1946-01-21 | 1946-02-02 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| Battle Annie | Benay Venuta |
 | Bennett | Edward Robins |
+| Bennett; Second Sheik | Edward H Robins |
 | Copygirl | Suzie Baker |
+| Czar; French Mayor; Pulitzer | Walter Armin |
 | Deckhand | Harold Murray |
+| Deckhand; Official | Harold Murray |
+| Ferry Captain; Russian Captain; Santos Dumont | Fred Peters |
 | First Reporter | Robert Strauss |
+| First Reporter; First Sheik | Robert Strauss |
 | Frank Jordan | William Gaxton |
 | French Dandy | Jack Whitney |
 | French Girl | Drucilla Strain |
 | Grisette | Lubov Roudenko |
+| Honeymoon Couple | Doris Sward |
+| Honeymoon Couple; Wardheeler | Jack Voeth |
 | Honeymoon Gouple | Doris Sward |
 | Murphy | Artells Dickson |
+| Nellie Bly | Joy Hodges |
 | Newsboy | William O'Shay |
 | Performer | Victor Moore |
 | Performer | Joy Hodges |
+| Phineas T. Fogarty | Victor Moore |
 | Pulitzer | Walter Armin |
 | Reporter | The Debonairs |
 | Russian Captain | Fred Peters |
 | Second Reporter | Larry Stuart |
+| Second Reporter; Steward; Third Sheik | Larry Laurence |
+| Third Reporter | Eddy Di Genova |
 | Wardheeler | Jack Voeth |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -293,10 +429,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Charles Drury |
+| Musical Supervisor | Joseph J Lilley |
+| Orchestrator | Elliott Jacoby, Ted Royal |
 | composer | James Van+Heusen |
 | musical director | Charles Drury |
 | musical supervisor | Joseph J Lilley |
@@ -305,16 +448,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Edward Caton, Lee Sherman |
+| Staging | Edgar MacGregor |
 | choreographer | Robert Sidney |
 | director | Edgar MacGregor |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Nat Karson |
+| Lighting Design | Nat Karson |
+| Scenic Design | Nat Karson |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Eddie Cantor, Nat Karson |
 
 ## Stage Crew
 
@@ -328,6 +479,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a Story | Jack Emmanuel |
+| Book | Joseph Quillan |
+| Lyrics | Johnny Burke |
+| Music | James Van+Heusen |
 | bookwriter | Morrie Ryskind |
 
 ## Box Office
@@ -349,7 +504,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -358,9 +512,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

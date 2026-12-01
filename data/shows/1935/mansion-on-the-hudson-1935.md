@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-04-02"
-  closing: null
+  closing: "1935-04-30"
 counts:
   previews: null
   performances: 16
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1935-04-02"
-      end: null
+      end: "1935-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -49,11 +49,22 @@ people:
       role: "director (staging)"
       name: "Cornelia Otis Skinner"
       person_id: "19808"
+    - department: "direction"
+      role: "Staging"
+      name: "Cornelia Otis Skinner"
+      person_id: "19808"
     - department: "design"
       role: "costume designer"
       name: "Helene Pons"
       person_id: "45824"
-  producers: []
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+  producers:
+    - role: "Producer"
+      name: "Cornelia Otis Skinner"
+      person_id: "19808"
   crew: []
   orchestra: []
   replacements: []
@@ -90,7 +101,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -112,7 +122,7 @@ sources:
 
 # Mansion on the Hudson
 
-*Original play · opened 02 April 1935 at the Booth Theatre (Broadway), New York*
+*Original play · opened 02 April 1935 at the Booth Theatre, New York*
 
 ## Run
 
@@ -120,12 +130,13 @@ sources:
 | --- | --- |
 | Opened | 1935-04-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-04-30 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -143,6 +154,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -153,17 +168,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Cornelia Otis Skinner |
 | director (staging) | Cornelia Otis Skinner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
 | costume designer | Helene Pons |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Cornelia Otis Skinner |
 
 ## Stage Crew
 
@@ -177,6 +196,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Mischa Raginsky |
+| Writer | Cornelia Otis Skinner |
 | playwright | Cornelia Otis Skinner |
 
 ## Box Office
@@ -197,7 +218,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

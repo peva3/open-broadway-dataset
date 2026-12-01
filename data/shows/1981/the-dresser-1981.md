@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-10-15"
   opening: "1981-11-09"
   closing: "1982-05-01"
 counts:
-  previews: null
+  previews: 20
   performances: 200
   intermissions: 0
 runtime_minutes: null
@@ -128,12 +128,66 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Albany; Knight 1"
+      performer: "Jerome Collamore"
+      person_id: "54788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman; Knight 2"
+      performer: "Richard Frank"
+      person_id: "92730"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sir"
+      performer: "Michael Egan"
+      person_id: "78628"
+      covers: null
+      start: null
+      end: null
+    - character: "Norman"
+      performer: "Richard Frank"
+      person_id: "92730"
+      covers: null
+      start: null
+      end: null
+    - character: "Geoffrey"
+      performer: "Leslie Barrett"
+      person_id: "66651"
+      covers: null
+      start: null
+      end: null
+    - character: "Oxenby"
+      performer: "Jeffrey Alan Chandler"
+      person_id: "54267"
+      covers: null
+      start: null
+      end: null
+    - character: "Albany; Gloucester; Kent"
+      performer: "Geoff Garland"
+      person_id: "38168"
+      covers: null
+      start: null
+      end: null
+    - character: "Irene"
+      performer: "Michelle Seyler"
+      person_id: "79451"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Elliott"
+      person_id: "78631"
+    - department: "direction"
+      role: "Director"
       name: "Michael Elliott"
       person_id: "78631"
     - department: "design"
@@ -160,10 +214,45 @@ people:
       role: "costume designer"
       name: "Stephen Doncaster"
       person_id: "101247"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Laurie Dennett"
+      person_id: "65180"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stephen Doncaster"
+      person_id: "101247"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ian Gibson"
+      person_id: "47917"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Nelle Nugent"
       person_id: "84247"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Producer"
+      name: "Warner Theatre Productions, Inc."
+      person_id: "pbp-warnertheatreproductionsinc"
+    - role: "Producer"
+      name: "Michael Codron"
+      person_id: "78543"
   crew:
     - role: "stage manager"
       name: "Arlene Grayson"
@@ -171,6 +260,12 @@ people:
     - role: "production stage manager"
       name: "Steve Beckler"
       person_id: "101480"
+    - role: "Production Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Stage Manager"
+      name: "Arlene Grayson"
+      person_id: "6573"
   orchestra: []
   replacements: []
 box_office:
@@ -232,11 +327,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -274,7 +366,8 @@ Harwood based the play on his experiences as dresser to English Shakespearean ac
 | Field | Value |
 | --- | --- |
 | Opened | 1981-11-09 |
-| Previewed from | — |
+| Previewed from | 1981-10-15 |
+| Previews | 20 |
 | Closed | 1982-05-01 |
 | Performances | 200 |
 | Intermissions | 0 |
@@ -291,7 +384,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Albany | Jerome Collamore |
+| Albany; Knight 1 | Jerome Collamore |
 | Electrician | Geoff Garland |
+| Gentleman; Knight 2 | Richard Frank |
 | Geoffrey | Douglas Seale |
 | Gloucester | Leslie Barrett |
 | Her Ladyship | Rachel Gurney |
@@ -309,7 +404,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albany; Gloucester; Kent | Geoff Garland | Understudy/Swing |
+| Geoffrey | Leslie Barrett | Understudy/Swing |
+| Irene | Michelle Seyler | Understudy/Swing |
+| Norman | Richard Frank | Understudy/Swing |
+| Oxenby | Jeffrey Alan Chandler | Understudy/Swing |
+| Sir | Michael Egan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -319,12 +425,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Elliott |
 | director | Michael Elliott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stephen Doncaster |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Beverly Emmons |
+| Scenic Design | Laurie Dennett |
+| Sound Design | Ian Gibson |
 | costume designer | Stephen Doncaster |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Beverly Emmons |
@@ -336,6 +448,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff Associates |
+| Company Manager | Carolyne A Jones |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Becky Flora, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
+| Producer | Elizabeth I McCann, James M Nederlander, Michael Codron, Nelle Nugent, Warner Theatre Productions, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | company manager | Carolyne A Jones |
@@ -347,6 +465,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Steven Beckler |
+| Stage Manager | Arlene Grayson |
 | production stage manager | Steve Beckler |
 | stage manager | Arlene Grayson |
 
@@ -358,6 +478,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costumes Supervision | Jeanne Button |
+| First Produced on March 6, 1980 at | The Royal Exchange Theatre |
+| Produced on April 30, 1980 by Michael Codron at | Queen's Theatre |
+| Production Coordinator | Brent Peek |
+| Sets Supervision | Karen Schulz |
+| Sound Supervision | T Richard Fitzgerald |
+| Special Effects | Chic Silber |
+| Writer | Ronald Harwood |
 | costumes supervisor | Jeanne Button |
 | playwright | Ronald Harwood |
 | production coordinator | Brent Peek |
@@ -388,15 +516,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

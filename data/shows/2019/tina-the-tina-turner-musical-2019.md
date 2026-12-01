@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: "2019-10-12"
   opening: "2019-11-07"
-  closing: null
+  closing: "2022-08-14"
 counts:
   previews: null
   performances: 0
@@ -22,7 +22,7 @@ venues:
     - name: "Lunt-Fontanne Theatre"
       city: "New York"
       start: "2019-11-07"
-      end: null
+      end: "2022-08-14"
       note: null
   pre_broadway:
     flagged: false
@@ -254,7 +254,79 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Tina Turner"
+      performer: "Nkeki Obi Melekwe"
+      person_id: "85046"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Leandra Ellis Gaston"
+      person_id: "65521"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ike; Raymond; Richard Bullock"
+      performer: "Sheldon Henry"
+      person_id: "99681"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Rob Marnell"
+      person_id: "93608"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Justin Schuman"
+      person_id: "61598"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Rhonda"
+      performer: "Allysa Shorte"
+      person_id: "3906"
+      covers: null
+      start: null
+      end: null
+    - character: "Tina"
+      performer: "Kayla Davion"
+      person_id: "62915"
+      covers: null
+      start: null
+      end: null
+    - character: "Ike; Raymond; Richard Bullock"
+      performer: "Nick Rashad Burroughs"
+      person_id: "84702"
+      covers: null
+      start: null
+      end: null
+    - character: "Zelma; Gran Georgeanna"
+      performer: "Judith Franklin"
+      person_id: "60695"
+      covers: null
+      start: null
+      end: null
+    - character: "Zelma; Gran Georganna"
+      performer: "Carla R Stewart"
+      person_id: "14435"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Anna-Mae; Young Alline"
+      performer: "Mehret Marsh"
+      person_id: "77988"
+      covers: null
+      start: null
+      end: null
+    - character: "Rhonda"
+      performer: "Katie Webber"
+      person_id: "62777"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -262,6 +334,34 @@ people:
       role: "orchestrations"
       name: "Ethan Popp"
       person_id: "31920"
+    - department: "music"
+      role: "Conductor"
+      name: "Nicholas Skilbeck"
+      person_id: "pbp-nicholasskilbeck"
+    - department: "music"
+      role: "Conductor"
+      name: "Alvin Hough Jr."
+      person_id: "4097"
+    - department: "music"
+      role: "Music Director"
+      name: "Nicholas Skilbeck"
+      person_id: "pbp-nicholasskilbeck"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ethan Popp"
+      person_id: "31920"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Alvin Hough Jr."
+      person_id: "4097"
+    - department: "music"
+      role: "Music Director"
+      name: "Alvin Hough Jr."
+      person_id: "4097"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "John Yun"
+      person_id: "pbp-johnyun"
     - department: "direction"
       role: "choreography"
       name: "Anthony Van+Laast"
@@ -270,6 +370,30 @@ people:
       role: "director"
       name: "Phyllida Lloyd"
       person_id: "89994"
+    - department: "direction"
+      role: "Director"
+      name: "Phyllida Lloyd"
+      person_id: "89994"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Anthony Van+Laast"
+      person_id: "6275"
+    - department: "direction"
+      role: "International Associate Director"
+      name: "Ola Ince"
+      person_id: "pbp-olaince"
+    - department: "direction"
+      role: "US Associate Director"
+      name: "Zhailon Levingston"
+      person_id: "pbp-zhailonlevingston"
+    - department: "direction"
+      role: "International Associate Choreographer"
+      name: "Simone Mistry-Palmer"
+      person_id: "pbp-simonemistrypalmer"
+    - department: "direction"
+      role: "US Associate Choreographer"
+      name: "Janet Rothermel"
+      person_id: "52939"
     - department: "design"
       role: "lighting design"
       name: "Bruno Poet"
@@ -286,10 +410,350 @@ people:
       role: "sound design"
       name: "Nevin Steinberg"
       person_id: "84483"
-  producers: []
-  crew: []
-  orchestra: []
-  replacements: []
+    - department: "design"
+      role: "Scenic and Costume Design"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Bruno Poet"
+      person_id: "13281"
+    - department: "design"
+      role: "Projection Design"
+      name: "Jeff Sugg"
+      person_id: "54232"
+    - department: "design"
+      role: "Sound Design"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Wigs, Hair, and Makeup Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Brian Webb"
+      person_id: "12969"
+    - department: "design"
+      role: "UK Associate Costume Designer"
+      name: "Jack Galloway"
+      person_id: "pbp-jackgalloway"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Christine Meyers"
+      person_id: "pbp-christinemeyers"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "AC Gottlieb"
+      person_id: "pbp-acgottlieb"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Alex Mannix"
+      person_id: "pbp-alexmannix"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Simon Harding"
+      person_id: "pbp-simonharding"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Lisa Renkel"
+      person_id: "pbp-lisarenkel"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Z Worthington"
+      person_id: "pbp-zworthington"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Abby May"
+      person_id: "pbp-abbymay"
+  producers:
+    - role: "Co-Producer"
+      name: "Katori Hall"
+      person_id: "62783"
+    - role: "Producer"
+      name: "Stage Entertainment"
+      person_id: "pbp-stageentertainment"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Tali Pelman"
+      person_id: "102955"
+    - role: "Co-Producer"
+      name: "Feste Investments B.V."
+      person_id: "pbp-festeinvestmentsbv"
+    - role: "Co-Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Co-Producer"
+      name: "Nattering Way"
+      person_id: "pbp-natteringway"
+    - role: "Co-Producer"
+      name: "TEG Dainty"
+      person_id: "pbp-tegdainty"
+    - role: "Co-Producer"
+      name: "Mark Rubinstein LTD."
+      person_id: "pbp-markrubinsteinltd"
+    - role: "Co-Producer"
+      name: "Warner / Chappell Music, Inc."
+      person_id: "pbp-warnerchappellmusicinc"
+    - role: "Co-Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Co-Producer"
+      name: "Eva Price"
+      person_id: "32660"
+    - role: "Co-Producer"
+      name: "No Guarantees Productions"
+      person_id: "pbp-noguaranteesproductions"
+    - role: "Co-Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Co-Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Co-Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Co-Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Co-Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Co-Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Co-Producer"
+      name: "Marc David Levine"
+      person_id: "pbp-marcdavidlevine"
+    - role: "Co-Producer"
+      name: "Carl Moellenberg"
+      person_id: "pbp-carlmoellenberg"
+    - role: "Co-Producer"
+      name: "Al Nocciolino"
+      person_id: "1648"
+    - role: "Co-Producer"
+      name: "Catherine Adler"
+      person_id: "pbp-catherineadler"
+    - role: "Co-Producer"
+      name: "Thomas S. Perakos"
+      person_id: "pbp-thomassperakos"
+    - role: "Co-Producer"
+      name: "Iris Smith"
+      person_id: "48637"
+    - role: "Co-Producer"
+      name: "Candy Spelling"
+      person_id: "14150"
+    - role: "Co-Producer"
+      name: "Anita Waxman"
+      person_id: "5162"
+    - role: "Co-Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Co-Producer"
+      name: "SonyATV+Music+Publishing"
+      person_id: "100578"
+    - role: "Co-Producer"
+      name: "Universal Music Group"
+      person_id: "106437"
+    - role: "International Executive Producer"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "Executive Producer"
+      name: "Tina Turner"
+      person_id: "pbp-tinaturner"
+    - role: "Executive Producer"
+      name: "Erwin Bach"
+      person_id: "pbp-erwinbach"
+  crew:
+    - role: "Carpenter"
+      name: "Robert Lenzi"
+      person_id: "94408"
+    - role: "Production Stage Manager"
+      name: "Kristen Harris"
+      person_id: "64135"
+    - role: "Stage Manager"
+      name: "Glynn David Turner"
+      person_id: "41180"
+    - role: "Assistant Stage Manager"
+      name: "Sharika Niles"
+      person_id: "99509"
+    - role: "Assistant Stage Manager"
+      name: "Luke Anderson"
+      person_id: "pbp-lukeanderson"
+    - role: "Stage Manager"
+      name: "Luke Anderson"
+      person_id: "pbp-lukeanderson"
+    - role: "Production Stage Manager"
+      name: "Glynn David Turner"
+      person_id: "41180"
+    - role: "Stage Manager"
+      name: "Sharika Niles"
+      person_id: "99509"
+    - role: "Production Stage Manager"
+      name: "Sharika Niles"
+      person_id: "99509"
+    - role: "Assistant Stage Manager"
+      name: "Imani Champion"
+      person_id: "pbp-imanichampion"
+    - role: "Assistant Stage Manager"
+      name: "Adriana Guerrero"
+      person_id: "pbp-adrianaguerrero"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Nicholas Skilbeck"
+      person_id: "pbp-nicholasskilbeck"
+      chair: null
+    - instrument: "Trumpet/Flugel"
+      performer: "John Walsh"
+      person_id: "58778"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Sara Jacovino"
+      person_id: "pbp-sarajacovino"
+      chair: null
+    - instrument: "Drums"
+      performer: "Rocky Bryant"
+      person_id: "pbp-rockybryant"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Yuri Yamashita"
+      person_id: "pbp-yuriyamashita"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Aurélien Budynek"
+      person_id: "pbp-aurelienbudynek"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Sherrod Barnes"
+      person_id: "pbp-sherrodbarnes"
+      chair: null
+    - instrument: "Bass"
+      performer: "Winston Roye"
+      person_id: "112047"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Alvin Hough Jr."
+      person_id: "4097"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "John Yun"
+      person_id: "pbp-johnyun"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Sheldon Henry"
+      person_id: "99681"
+      character: "Club Announcer; Craig; Ronnie"
+    - role: "Replacement Performer"
+      name: "Deon Releford-Lee"
+      person_id: "pbp-deonrelefordlee"
+      character: "Club Announcer; Ensemble; Ike; Richard Bullock; Craig; Ronnie"
+    - role: "Replacement Performer"
+      name: "Ayla Ciccone-Burton"
+      person_id: "pbp-aylacicconeburton"
+      character: "Ensemble; Ikette #1"
+    - role: "Replacement Performer"
+      name: "Stephanie Martignetti"
+      person_id: "101155"
+      character: "Ensemble; Rhonda"
+    - role: "Replacement Performer"
+      name: "Justin Schuman"
+      person_id: "61598"
+      character: "Erwin Bach; 1st Police Officer; 2nd Police Officer; Carpenter; Erwin Bach; Martyn; Phil Spector; Roger Davies; Suit #1; TV Host; Terry Britten"
+    - role: "Replacement Performer"
+      name: "Rob Marnell"
+      person_id: "93608"
+      character: "Erwin Bach; 1st Police Officer; 2nd Police Officer; Carpenter; Erwin Bach; Martyn; Phil Spector; Roger Davies; Suit #1; TV Host; Terry Britten"
+    - role: "Replacement Performer"
+      name: "Eric Siegle"
+      person_id: "pbp-ericsiegle"
+      character: "Erwin Bach; Swing; 1st Police Officer; 2nd Police Officer; Carpenter; Erwin Bach; Martyn; Phil Spector; Roger Davies; Suit #1; TV Host; Terry Britten"
+    - role: "Replacement Performer"
+      name: "Allysa Shorte"
+      person_id: "3906"
+      character: "Ikette #1; Ensemble; Alline; Ikette #1; Ikette #2; Ikette #3; Ikette #4"
+    - role: "Replacement Performer"
+      name: "Leandra Ellis Gaston"
+      person_id: "65521"
+      character: "Ikette #2; Ensemble; Ikette #1; Ikette #2; Ikette #3; Alline; Ikette #4; Tina"
+    - role: "Replacement Performer"
+      name: "NaTonia Monét"
+      person_id: "pbp-natoniamonet"
+      character: "Ikette #3; Alline; Ensemble; Ikette #4; Swing; Alline; Ikette #1; Ikette #2; Ikette #3; Ikette #4"
+    - role: "Replacement Performer"
+      name: "Ari Groover"
+      person_id: "6513"
+      character: "Ikette #4; Alline; Ensemble; Tina"
+    - role: "Replacement Performer"
+      name: "Jhardon DiShon Milton"
+      person_id: "55354"
+      character: "Raymond"
+    - role: "Replacement Performer"
+      name: "Anthony Wayne"
+      person_id: "6280"
+      character: "Raymond; Ensemble"
+    - role: "Replacement Performer"
+      name: "Nick Rashad Burroughs"
+      person_id: "84702"
+      character: "Ronnie"
+    - role: "Replacement Performer"
+      name: "Michelle West"
+      person_id: "pbp-michellewest"
+      character: "Swing; Alline; Ikette #1; Ikette #2; Ikette #3"
+    - role: "Replacement Performer"
+      name: "Julius Chase"
+      person_id: "pbp-juliuschase"
+      character: "Swing; Club Announcer; Craig; Raymond; Richard Bullock; Ronnie; Ronnie"
+    - role: "Replacement Performer"
+      name: "Destinee Rea"
+      person_id: "23191"
+      character: "Swing; Ikette #1; Ikette #2; Ikette #3"
+    - role: "Replacement Performer"
+      name: "Milanis Clark"
+      person_id: "pbp-milanisclark"
+      character: "Young Alline"
+    - role: "Replacement Performer"
+      name: "Phierce Phoenix"
+      person_id: "pbp-phiercephoenix"
+      character: "Young Alline"
+    - role: "Replacement Performer"
+      name: "Ayvah Johnson"
+      person_id: "pbp-ayvahjohnson"
+      character: "Young Alline; Young Anna Mae"
+    - role: "Replacement Performer"
+      name: "Juliet Benn"
+      person_id: "pbp-julietbenn"
+      character: "Young Anna-Mae; Young Alline"
+    - role: "Replacement Performer"
+      name: "Ronni Colette"
+      person_id: "pbp-ronnicolette"
+      character: "Young Anna-Mae; Young Anna-Mae"
+    - role: "Replacement Performer"
+      name: "Eric Walker, Jr."
+      person_id: "pbp-ericwalkerjr"
+      character: "Young Craig"
+    - role: "Replacement Performer"
+      name: "Ethan Joseph"
+      person_id: "pbp-ethanjoseph"
+      character: "Young Craig"
+    - role: "Replacement Performer"
+      name: "Josiah Gaffney"
+      person_id: "pbp-josiahgaffney"
+      character: "Young Craig"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-10-13"
@@ -833,13 +1297,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No closing date recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -877,12 +1337,13 @@ Tina: The Tina Turner Musical is a jukebox musical featuring the music of Tina T
 | --- | --- |
 | Opened | 2019-11-07 |
 | Previewed from | 2019-10-12 |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 2022-08-14 |
 | Performances | unknown |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Lunt-Fontanne Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -929,18 +1390,71 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ike; Raymond; Richard Bullock | Nick Rashad Burroughs | Understudy/Swing |
+| Rhonda | Katie Webber | Understudy/Swing |
+| Swing | Justin Schuman | Understudy/Swing |
+| Swing | Leandra Ellis Gaston | Understudy/Swing |
+| Swing | Rob Marnell | Understudy/Swing |
+| Swing; Ike; Raymond; Richard Bullock | Sheldon Henry | Understudy/Swing |
+| Swing; Rhonda | Allysa Shorte | Understudy/Swing |
+| Tina | Kayla Davion | Understudy/Swing |
+| Tina Turner | Nkeki Obi Melekwe | Understudy/Swing |
+| Young Anna-Mae; Young Alline | Mehret Marsh | Understudy/Swing |
+| Zelma; Gran Georganna | Carla R Stewart | Understudy/Swing |
+| Zelma; Gran Georgeanna | Judith Franklin | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Club Announcer; Craig; Ronnie | Sheldon Henry | Replacement Performer |
+| Club Announcer; Ensemble; Ike; Richard Bullock; Craig; Ronnie | Deon Releford-Lee | Replacement Performer |
+| Ensemble; Ikette #1 | Ayla Ciccone-Burton | Replacement Performer |
+| Ensemble; Rhonda | Stephanie Martignetti | Replacement Performer |
+| Erwin Bach; 1st Police Officer; 2nd Police Officer; Carpenter; Erwin Bach; Martyn; Phil Spector; Roger Davies; Suit #1; TV Host; Terry Britten | Justin Schuman | Replacement Performer |
+| Erwin Bach; 1st Police Officer; 2nd Police Officer; Carpenter; Erwin Bach; Martyn; Phil Spector; Roger Davies; Suit #1; TV Host; Terry Britten | Rob Marnell | Replacement Performer |
+| Erwin Bach; Swing; 1st Police Officer; 2nd Police Officer; Carpenter; Erwin Bach; Martyn; Phil Spector; Roger Davies; Suit #1; TV Host; Terry Britten | Eric Siegle | Replacement Performer |
+| Ikette #1; Ensemble; Alline; Ikette #1; Ikette #2; Ikette #3; Ikette #4 | Allysa Shorte | Replacement Performer |
+| Ikette #2; Ensemble; Ikette #1; Ikette #2; Ikette #3; Alline; Ikette #4; Tina | Leandra Ellis Gaston | Replacement Performer |
+| Ikette #3; Alline; Ensemble; Ikette #4; Swing; Alline; Ikette #1; Ikette #2; Ikette #3; Ikette #4 | NaTonia Monét | Replacement Performer |
+| Ikette #4; Alline; Ensemble; Tina | Ari Groover | Replacement Performer |
+| Raymond | Jhardon DiShon Milton | Replacement Performer |
+| Raymond; Ensemble | Anthony Wayne | Replacement Performer |
+| Ronnie | Nick Rashad Burroughs | Replacement Performer |
+| Swing; Alline; Ikette #1; Ikette #2; Ikette #3 | Michelle West | Replacement Performer |
+| Swing; Club Announcer; Craig; Raymond; Richard Bullock; Ronnie; Ronnie | Julius Chase | Replacement Performer |
+| Swing; Ikette #1; Ikette #2; Ikette #3 | Destinee Rea | Replacement Performer |
+| Young Alline | Milanis Clark | Replacement Performer |
+| Young Alline | Phierce Phoenix | Replacement Performer |
+| Young Alline; Young Anna Mae | Ayvah Johnson | Replacement Performer |
+| Young Anna-Mae; Young Alline | Juliet Benn | Replacement Performer |
+| Young Anna-Mae; Young Anna-Mae | Ronni Colette | Replacement Performer |
+| Young Craig | Eric Walker, Jr. | Replacement Performer |
+| Young Craig | Ethan Joseph | Replacement Performer |
+| Young Craig | Josiah Gaffney | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Music Director | Alvin Hough Jr., John Yun |
+| Conductor | Alvin Hough Jr., Nicholas Skilbeck |
+| Music Director | Alvin Hough Jr., Nicholas Skilbeck |
+| Orchestrations | Ethan Popp |
 | orchestrations | Ethan Popp |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Anthony Van+Laast |
+| Director | Phyllida Lloyd |
+| International Associate Choreographer | Simone Mistry-Palmer |
+| International Associate Director | Ola Ince |
+| US Associate Choreographer | Janet Rothermel |
+| US Associate Director | Zhailon Levingston |
 | choreography | Anthony Van+Laast |
 | director | Phyllida Lloyd |
 
@@ -948,6 +1462,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | AC Gottlieb, Christine Meyers |
+| Assistant Lighting Designer | Abby May, Alex Mannix |
+| Assistant Projection Designer | Lisa Renkel |
+| Assistant Sound Designer | Z Worthington |
+| Associate Costume Designer | Sky Switser |
+| Associate Lighting Designer | John Viesta |
+| Associate Projection Designer | Simon Harding |
+| Associate Scenic Designer | Brian Webb |
+| Associate Sound Designer | Jason Crystal |
+| Lighting Design | Bruno Poet |
+| Projection Design | Jeff Sugg |
+| Scenic and Costume Design | Mark Thompson |
+| Sound Design | Nevin Steinberg |
+| UK Associate Costume Designer | Jack Galloway |
+| Wigs, Hair, and Makeup Design | Campbell Young Associates |
 | lighting design | Bruno Poet |
 | projection design | Jeff Sugg |
 | set and costume design | Mark Thompson |
@@ -955,19 +1484,94 @@ No understudies, standbys or swings recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Erin Mahoney, Joshua Grace |
+| Assistant General Manager | Lisa Jaeger |
+| Associate General Manager | Lisa Jaeger |
+| Casting | Patrick Goodwin, Telsey + Company, The Telsey Office |
+| Co-Producer | Al Nocciolino, Anita Waxman, Caiola Productions, Candy Spelling, Carl Moellenberg, Catherine Adler, Daryl Roth, David Mirvish, Eva Price, Feste Investments B.V., Independent Presenters Network, Iris Smith, Jamie deRoy, John Gore Organization, Katori Hall, Marc David Levine, Mark Rubinstein LTD., Nattering Way, No Guarantees Productions, Peter May, Roy Furman, SonyATV+Music+Publishing, TEG Dainty, Thomas S. Perakos, Universal Music Group, Warner / Chappell Music, Inc., Wendy Federman |
+| Company Manager | Eduardo Castro |
+| Digital Marketing | Situation Interactive |
+| Executive Producer | Erwin Bach, Tina Turner |
+| General Manager | Kate Egan |
+| General Press Representative | Colgan McNeil, Kelly Stotmeister, Lauren Duffy, Matt Polk, Polk &amp; Co., Saidu Sinlah |
+| International Executive Producer | James Triner |
+| Press Representative | Nina Chae-Gordon |
+| Producer | James L Nederlander, Stage Entertainment, Tali Pelman |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Adriana Guerrero, Imani Champion, Luke Anderson, Sharika Niles |
+| Carpenter | Robert Lenzi |
+| Production Stage Manager | Glynn David Turner, Kristen Harris, Sharika Niles |
+| Stage Manager | Glynn David Turner, Luke Anderson, Sharika Niles |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Winston Roye |
+| Drums | Rocky Bryant |
+| Guitar | Aurélien Budynek, Sherrod Barnes |
+| Keyboards | Alvin Hough Jr., John Yun, Nicholas Skilbeck |
+| Percussion | Yuri Yamashita |
+| Trombone | Sara Jacovino |
+| Trumpet/Flugel | John Walsh |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| 1st Police Officer | Steven Booth |
+| 2nd Police Officer | Robert Lenzi |
+| Additional Music and Arrangements | Nicholas Skilbeck |
+| Alline | Mars Rucker |
+| Alto/Tenor Sax | Kristy Norter |
+| Assistant Dance Captain | Allysa Shorte |
+| Book | Frank Ketelaar, Katori Hall, Kees Prins |
+| Club Announcer | Nick Rashad Burroughs |
+| Craig | Matthew Griffin |
+| Dance Captain | Leandra Ellis Gaston |
+| Dialect Coach | Dawn-Elin Fraser |
+| Electronic Programmer | Phij Adams |
+| Ensemble | Carla R Stewart, Charlie Franklin, David Jennings, Destinee Rea, Gerald Caesar, Holli' Conway, Jessica Rush, Jhardon DiShon Milton, Judith Franklin, Katie Webber, Kayla Davion, Mars Rucker, Matthew Griffin, Nick Rashad Burroughs, Robert Lenzi, Ross Lekites, Steven Booth |
+| Erwin Bach | Ross Lekites |
+| Fight Captain | Justin Schuman |
+| Fight Direction | Sordelet, Inc. |
+| General Management | Bespoke Theatricals |
+| Gran Georgeanna | Myra Lucretia Taylor |
+| Ike | Daniel J Watts |
+| Ikette #1 | Holli' Conway |
+| Ikette #2 | Kayla Davion |
+| Ikette #3 | Destinee Rea |
+| Ikette #4 | Mars Rucker |
+| Martyn | Robert Lenzi |
+| Music Coordinator | John Miller |
+| Music Preparation | JoAnn Kane Music Service |
+| Musician | Katie Webber, Kayla Davion, NaTasha Yvette Williams, Nick Rashad Burroughs, Nkeki Obi Melekwe |
+| Phil Spector | Steven Booth |
+| Production Management | Juniper Street Productions |
+| Raymond | Gerald Caesar |
+| Rhonda | Jessica Rush |
+| Richard Bullock | David Jennings |
+| Roger Davies | Charlie Franklin |
+| Ronnie | Jhardon DiShon Milton |
+| Suit #1 | Steven Booth |
+| Synthesizer Tech | Randy Cohen |
+| TV Host | Robert Lenzi |
+| Tenor/Baritone Sax | David Mann |
+| Terry Britten | Steven Booth |
+| Tina | Adrienne Warren |
+| Tina [at certain performances] | Nkeki Obi Melekwe |
+| Vocal Consultant | Liz Caplan |
+| Young Alline | Gloria Manning |
+| Young Anna-Mae | Skye Dakota Turner |
+| Young Craig | Antonio J. Watson, Jayden Theophile |
+| Zelma | Dawnn Lewis |
 
 ## Box Office
 
@@ -1024,14 +1628,9 @@ Tina and Ike get into another violent fight, causing Tina to run away. …
 
 ## Data Gaps
 
-- No closing date recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

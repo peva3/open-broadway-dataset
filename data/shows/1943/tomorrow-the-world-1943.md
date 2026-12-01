@@ -114,12 +114,57 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Conrad Nagel"
+      person_id: "19504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dorothy Sands"
+      person_id: "25374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Antoine"
+      person_id: "93698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy"
+      performer: "Paul Porter Jr."
+      person_id: "pbp-paulporterjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mack Twamley"
+      person_id: "71199"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Patricia Frame"
+      performer: "Joan Shepard"
+      person_id: "56020"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Elliott Nugent"
+      person_id: "30081"
+    - department: "direction"
+      role: "Staging"
       name: "Elliott Nugent"
       person_id: "30081"
     - department: "design"
@@ -130,8 +175,14 @@ people:
     - role: "producer"
       name: "Theron Bamberger"
       person_id: "104292"
+    - role: "Producer"
+      name: "Theron Bamberger"
+      person_id: "104292"
   crew:
     - role: "stage manager"
+      name: "Paul Porter"
+      person_id: "87919"
+    - role: "Stage Manager"
       name: "Paul Porter"
       person_id: "87919"
   orchestra: []
@@ -165,11 +216,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -205,6 +254,7 @@ The title comes from Hitler's threat: "Today Germany; tomorrow the world."
 | --- | --- |
 | Opened | 1943-04-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-06-17 |
 | Performances | 500 |
 | Intermissions | 0 |
@@ -232,12 +282,23 @@ No pre-Broadway engagement recorded.
 | Patricia Frame | Joyce Van+Patten |
 | Patricia Frame | Nancy Nugent |
 | Tommy | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Tommy | Paul Porter Jr. |
+| Unnamed role | Conrad Nagel |
+| Unnamed role | Dorothy Sands |
+| Unnamed role | Mack Twamley |
+| Unnamed role | Robert Antoine |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Patricia Frame | Joan Shepard | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -247,6 +308,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Elliott Nugent |
 | director (staging) | Elliott Nugent |
 
 ## Design
@@ -259,6 +321,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Chandos Sweet |
+| Press Representative | June Greenwall, Leo Freedman |
+| Producer | Theron Bamberger |
 | business manager | Chandos Sweet |
 | press representative | June Greenwall |
 | producer | Theron Bamberger |
@@ -267,6 +332,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Paul Porter |
 | stage manager | Paul Porter |
 
 ## Orchestra
@@ -277,6 +343,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Bianca Stroock |
+| Production Design | Raymond Sovey |
+| Writer | Arnaud D'Usseau, James Gow |
 | costume supervisor | Bianca Stroock |
 | playwright | James Gow |
 | theatre operator | Barrymore Theatre Corporation |
@@ -308,14 +377,13 @@ Alone with Emil, Leona forces him to open one of his birthday presents. Seeing h
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

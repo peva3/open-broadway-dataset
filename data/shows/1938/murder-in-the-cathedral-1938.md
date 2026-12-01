@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-02-16"
-  closing: null
+  closing: "1938-03-05"
 counts:
   previews: null
   performances: 21
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1938-02-16"
-      end: null
+      end: "1938-03-05"
       note: null
   pre_broadway:
     flagged: false
@@ -171,6 +171,10 @@ people:
       role: "director (staging)"
       name: "E Martin Browne"
       person_id: "26178"
+    - department: "direction"
+      role: "Staging"
+      name: "E Martin Browne"
+      person_id: "26178"
     - department: "design"
       role: "scenic designer"
       name: "Andre Bicat"
@@ -179,10 +183,24 @@ people:
       role: "costume designer"
       name: "Stella Mary Pearce"
       person_id: "101076"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Andre Bicat"
+      person_id: "4517"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stella Mary Pearce"
+      person_id: "101076"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
       person_id: "40491"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
+      name: "Ashley Dukes"
+      person_id: "7475"
   crew: []
   orchestra: []
   replacements: []
@@ -218,7 +236,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -257,12 +274,13 @@ Some material that the producer asked Eliot to remove or replace during the writ
 | --- | --- |
 | Opened | 1938-02-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-03-05 |
 | Performances | 21 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -298,6 +316,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -306,12 +328,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | E Martin Browne |
 | director (staging) | E Martin Browne |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stella Mary Pearce |
+| Scenic Design | Andre Bicat |
 | costume designer | Stella Mary Pearce |
 | scenic designer | Andre Bicat |
 
@@ -319,6 +344,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Ashley Dukes, Gilbert Miller |
 | producer | Gilbert Miller |
 
 ## Stage Crew
@@ -367,7 +393,6 @@ At the close of the play, the knights address the audience to defend their actio
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

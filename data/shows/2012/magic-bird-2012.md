@@ -13,8 +13,8 @@ dates:
   opening: "2012-04-11"
   closing: "2012-05-12"
 counts:
-  previews: null
-  performances: 0
+  previews: 24
+  performances: 37
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -72,7 +72,60 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Earvin \"Magic\" Johnson"
+      performer: "Kevin Daniels"
+      person_id: "63625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dinah Bird/Patricia Moore/Shelly/Georgia Bird"
+      performer: "Deirdre O’Connell"
+      person_id: "22808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pat Riley/Red Auerbach/Jerry Buss/Tom/Bob Woolf"
+      performer: "Peter Scolari"
+      person_id: "89426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willy/Bryant Gumbel/Jon Lennox/Ron Baxter"
+      performer: "Francois Battiste"
+      person_id: "35138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Alvarado/Cedric Maxwell/Norm Nixon/Frank/Michael Cooper/Jeff"
+      performer: "Robert Manning, Jr."
+      person_id: "pbp-robertmanningjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Earvin \"Magic\" Johnson; Willy/Bryant Gumbel/Jon Lennox/Ron Baxter; Henry Alvarado/Cedric Maxwell/Norm Nixon/Frank/Michael Cooper/Jeff"
+      performer: "Anthony Holiday"
+      person_id: "pbp-anthonyholiday"
+      covers: null
+      start: null
+      end: null
+    - character: "Larry Bird; Pat Riley/Red Auerbach/Jerry Buss/Tom/Bob Woolf"
+      performer: "Gregory Jones"
+      person_id: "pbp-gregoryjones"
+      covers: null
+      start: null
+      end: null
+    - character: "Dinah Bird/Patricia Moore/Shelly/Georgia Bird"
+      performer: "Anne-Marie Cusson"
+      person_id: "pbp-annemariecusson"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -80,6 +133,14 @@ people:
       role: "director"
       name: "Thomas Kail"
       person_id: "104579"
+    - department: "direction"
+      role: "Director"
+      name: "Thomas Kail"
+      person_id: "104579"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Patrick Vassel"
+      person_id: "87268"
     - department: "design"
       role: "associate projection designer"
       name: "Daniel Brodie"
@@ -108,6 +169,70 @@ people:
       role: "projection designer"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Kara Harmon"
+      person_id: "pbp-karaharmon"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Associate Media Designer"
+      name: "Daniel Brodie"
+      person_id: "20870"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Sarah Wreede"
+      person_id: "pbp-sarahwreede"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Emily Inglis"
+      person_id: "pbp-emilyinglis"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Joe Doran"
+      person_id: "pbp-joedoran"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Janie Bullard"
+      person_id: "pbp-janiebullard"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "David Thomas"
+      person_id: "pbp-davidthomas"
   producers:
     - role: "producer (in association with)"
       name: "Basketball Association"
@@ -118,7 +243,43 @@ people:
     - role: "producer"
       name: "Tony Ponturo"
       person_id: "105948"
-  crew: []
+    - role: "Producer"
+      name: "Fran Kirmser"
+      person_id: "34491"
+    - role: "Producer"
+      name: "Tony Ponturo"
+      person_id: "105948"
+    - role: "Producer"
+      name: "W. Scott McGraw"
+      person_id: "pbp-wscottmcgraw"
+    - role: "Producer"
+      name: "John Mara, Jr."
+      person_id: "pbp-johnmarajr"
+    - role: "Producer"
+      name: "Tamara Tunie"
+      person_id: "102998"
+    - role: "Producer"
+      name: "Jeffrey Donovan"
+      person_id: "pbp-jeffreydonovan"
+    - role: "Producer"
+      name: "Friends of Magic/Bird"
+      person_id: "pbp-friendsofmagicbird"
+    - role: "Associate Producer"
+      name: "Rachel Weinstein"
+      person_id: "90884"
+    - role: "Associate Producer"
+      name: "Richard Redmond"
+      person_id: "pbp-richardredmond"
+    - role: "Associate Producer"
+      name: "William Bloom"
+      person_id: "pbp-williambloom"
+  crew:
+    - role: "Production Stage Manager"
+      name: "J Philip Bassett"
+      person_id: "49691"
+    - role: "Stage Manager"
+      name: "Gregory T. Livoti"
+      person_id: "pbp-gregorytlivoti"
   orchestra: []
   replacements: []
 box_office:
@@ -189,12 +350,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -231,8 +389,9 @@ Magic/Bird (stylized sometimes as Magic-Bird and Magic Bird) is a play by Eric S
 | --- | --- |
 | Opened | 2012-04-11 |
 | Previewed from | 2012-03-21 |
+| Previews | 24 |
 | Closed | 2012-05-12 |
-| Performances | unknown |
+| Performances | 37 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
@@ -246,18 +405,31 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Dinah Bird/Patricia Moore/Shelly/Georgia Bird | Deirdre O’Connell |
+| Earvin "Magic" Johnson | Kevin Daniels |
+| Henry Alvarado/Cedric Maxwell/Norm Nixon/Frank/Michael Cooper/Jeff | Robert Manning, Jr. |
 | Larry Bird | Tug Coker |
 | Magic Johnson | Kevin Daniels |
+| Pat Riley/Red Auerbach/Jerry Buss/Tom/Bob Woolf | Peter Scolari |
 | Performer | Deirdre O’Connell |
 | Performer | Francois Battiste |
 | Performer | Peter Scolari |
 | Performer | Rob Ray Manning, Jr. |
+| Willy/Bryant Gumbel/Jon Lennox/Ron Baxter | Francois Battiste |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dinah Bird/Patricia Moore/Shelly/Georgia Bird | Anne-Marie Cusson | Understudy/Swing |
+| Earvin "Magic" Johnson; Willy/Bryant Gumbel/Jon Lennox/Ron Baxter; Henry Alvarado/Cedric Maxwell/Norm Nixon/Frank/Michael Cooper/Jeff | Anthony Holiday | Understudy/Swing |
+| Larry Bird; Pat Riley/Red Auerbach/Jerry Buss/Tom/Bob Woolf | Gregory Jones | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -267,12 +439,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Patrick Vassel |
+| Director | Thomas Kail |
 | director | Thomas Kail |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Joe Doran |
+| Assistant Scenic Designer | Amanda Stephens |
+| Assistant Sound Designer | David Thomas, Janie Bullard |
+| Assistant to the Scenic Designer | Emily Inglis, Sarah Wreede |
+| Associate Costume Designer | Kara Harmon |
+| Associate Lighting Designer | Ryan O'Gara |
+| Associate Media Designer | Daniel Brodie |
+| Associate Scenic Designer | Rod Lemmond |
+| Associate Sound Designer | Jason Crystal |
+| Costume Design | Paul Tazewell |
+| Hair and Wig Design | Charles G LaPointe |
+| Lighting Design | Howell Binkley |
+| Scenic Design | David Korins |
+| Sound Design | Nevin Steinberg |
 | associate projection designer | Daniel Brodie |
 | associate sound designer | Jason Crystal |
 | costume designer | Paul Tazewell |
@@ -285,13 +473,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Rachel Weinstein, Richard Redmond, William Bloom |
+| Casting | Telsey + Company |
+| Company Manager | Doug Gaeta |
+| Marketing Outreach | Walk Tall Girl Productions |
+| Press Representative | Fran Kirmser |
+| Press and Marketing | Kirmser Ponturo Group |
+| Producer | Fran Kirmser, Friends of Magic/Bird, Jeffrey Donovan, John Mara, Jr., Tamara Tunie, Tony Ponturo, W. Scott McGraw |
 | associate producer | Rachel Weinstein |
 | producer | Tony Ponturo |
 | producer (in association with) | Basketball Association |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | J Philip Bassett |
+| Stage Manager | Gregory T. Livoti |
 
 ## Orchestra
 
@@ -301,6 +500,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Stephen Gabis |
+| General Management | Bespoke Theatricals |
+| Media Design | Jeff Sugg |
+| Original Music | Nevin Steinberg |
+| Playwright | Eric Simonson |
+| Produced in Association with | National Basketball Association |
+| Production Management | Martin Pavloff, Rose Palombo |
+| Production Photographer | Joan Marcus |
+| Technical Supervisor | David Benken |
 | playwright | Eric Simonson |
 
 ## Box Office
@@ -334,15 +542,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

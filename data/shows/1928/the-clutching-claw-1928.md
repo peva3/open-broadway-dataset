@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-02-14"
-  closing: null
+  closing: "1928-03-01"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1928-02-14"
-      end: null
+      end: "1928-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Agnes Hayden"
+      performer: "Dulcie Cooper"
+      person_id: "25914"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,8 +115,15 @@ people:
       role: "director (staging)"
       name: "Rollo Lloyd"
       person_id: "95552"
+    - department: "direction"
+      role: "Staging"
+      name: "Rollo Lloyd"
+      person_id: "95552"
   producers:
     - role: "producer"
+      name: "Barbour and Bryant"
+      person_id: "8435"
+    - role: "Producer"
       name: "Barbour and Bryant"
       person_id: "8435"
   crew: []
@@ -148,7 +162,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +191,13 @@ sources:
 | --- | --- |
 | Opened | 1928-02-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-03-01 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -193,6 +207,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Agnes Hayden | Dulcie Cooper |
 | Agnes Hayden | Dulcy Cooper |
 | Captain Connelly | Robert Middlemass |
 | Carlos | Bruce Leon |
@@ -210,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +237,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Rollo Lloyd |
 | director (staging) | Rollo Lloyd |
 
 ## Design
@@ -228,6 +248,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Barbour and Bryant |
 | producer | Barbour and Bryant |
 
 ## Stage Crew
@@ -242,6 +263,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ralph Thomas Kettering |
 | playwright | Ralph Thomas Kettering |
 
 ## Box Office
@@ -262,7 +284,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

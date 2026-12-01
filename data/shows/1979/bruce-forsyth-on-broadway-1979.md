@@ -13,13 +13,13 @@ dates:
   opening: "1979-06-12"
   closing: "1979-06-17"
 counts:
-  previews: null
+  previews: 1
   performances: 5
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1979-06-12"
       end: "1979-06-17"
@@ -45,16 +45,36 @@ people:
       role: "musical director"
       name: "Don Hunt"
       person_id: "23995"
+    - department: "music"
+      role: "Musical Director"
+      name: "Don Hunt"
+      person_id: "23995"
     - department: "design"
       role: "lighting designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Lighting Design"
       name: "Richard Nelson"
       person_id: "93005"
   producers:
     - role: "producer"
       name: "Lee Guber"
       person_id: "65622"
+    - role: "Producer"
+      name: "Lee Guber"
+      person_id: "65622"
+    - role: "Producer"
+      name: "Shelly Gross"
+      person_id: "99733"
+    - role: "Producer"
+      name: "Music Fair Productions, Inc."
+      person_id: "pbp-musicfairproductionsinc"
   crew:
     - role: "stage manager"
+      name: "Ian Wilson"
+      person_id: "47970"
+    - role: "Stage Manager"
       name: "Ian Wilson"
       person_id: "47970"
   orchestra: []
@@ -112,7 +132,7 @@ sources:
 
 # Bruce Forsyth on Broadway!
 
-*Original production · opened 12 June 1979 at the Winter Garden Theatre (Broadway), New York*
+*Original production · opened 12 June 1979 at the Winter Garden Theatre, New York*
 
 ## Run
 
@@ -120,11 +140,12 @@ sources:
 | --- | --- |
 | Opened | 1979-06-12 |
 | Previewed from | — |
+| Previews | 1 |
 | Closed | 1979-06-17 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -143,10 +164,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Don Hunt |
 | musical director | Don Hunt |
 
 ## Direction and Choreography
@@ -157,12 +183,18 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Richard Nelson |
 | lighting designer | Richard Nelson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| General Manager | Stephen H Arnold |
+| General Press Representative | Milly Schoenbaum, Solters &amp; Roskin, Inc. |
+| Press Representative | Rima Corben |
+| Producer | Lee Guber, Music Fair Productions, Inc., Shelly Gross |
 | advertising | Ash  LeDonne |
 | general manager | Stephen H Arnold |
 | general press representative | Milly Schoenbaum |
@@ -173,6 +205,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Ian Wilson |
 | stage manager | Ian Wilson |
 
 ## Orchestra
@@ -183,6 +216,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Drummer | Freddie Adamson |
+| Music Contractor | Mel Rodnon |
+| Production Supervisor | Peter Mavoides |
 | drummer | Freddie Adamson |
 | music contractor | Mel Rodnon |
 | production supervisor | Peter Mavoides |

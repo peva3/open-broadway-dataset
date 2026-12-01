@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "David Cunningham"
+      performer: "Walter Greaza"
+      person_id: "109081"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,11 +101,22 @@ people:
       role: "director (staging)"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Staging"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+  producers:
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
   crew: []
   orchestra: []
   replacements: []
@@ -171,6 +189,7 @@ The Visitor is a 1993 play written by French-Belgian author Eric-Emmanuel Schmit
 | --- | --- |
 | Opened | 1944-10-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-11-04 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -187,6 +206,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bud Owen | Richard Hylton |
+| David Cunningham | Walter Greaza |
 | David Cunningham | Walter N Greaza |
 | Elizabeth | Dorrit Kelton |
 | Ellen Wood | Anna Minot |
@@ -201,6 +221,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -209,17 +233,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Herman Shumlin |
 
 ## Stage Crew
 
@@ -233,6 +261,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | Carl Randau, Leane Zugsmith |
+| Writer | Kenneth White |
 | playwright | Kenneth White |
 
 ## Box Office

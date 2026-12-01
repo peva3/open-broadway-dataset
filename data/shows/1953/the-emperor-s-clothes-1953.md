@@ -135,12 +135,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Policeman; Singer"
+      performer: "Jonathan Anderson"
+      person_id: "59090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Staging"
       name: "Harold Clurman"
       person_id: "43235"
     - department: "design"
@@ -151,11 +169,26 @@ people:
       role: "scenic designer"
       name: "Lester Polakov"
       person_id: "66863"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
       name: "Robert Whitehead"
       person_id: "94992"
   crew: []
@@ -223,6 +256,7 @@ sources:
 | --- | --- |
 | Opened | 1953-02-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-02-21 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -248,6 +282,8 @@ No pre-Broadway engagement recorded.
 | Mr. Schmitz | Howard H Fischer |
 | Mrs. Schmitz | Nydia Westman |
 | Peter | Anthony Ross |
+| Peter | Anthony Ross |
+| Policeman; Singer | Jonathan Anderson |
 | Second Rottenbiller Brother | Mike Kellin |
 | Singer | John Anderson |
 | The Baron | Esmond Knight |
@@ -260,6 +296,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -268,12 +308,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harold Clurman |
 | director (staging) | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ben Edwards |
+| Lighting Design | Lester Polakov |
+| Scenic Design | Lester Polakov |
 | costume designer | Ben Edwards |
 | scenic designer | Lester Polakov |
 
@@ -281,6 +325,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Robert Whitehead |
 | producer | Robert Whitehead |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -296,6 +341,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | The Playwrights' Company |
+| Writer | George Tabori |
 | playwright | George Tabori |
 
 ## Box Office

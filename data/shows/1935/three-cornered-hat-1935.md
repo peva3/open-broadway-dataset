@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-03-20"
-  closing: null
+  closing: "1935-03-31"
 counts:
   previews: null
   performances: 0
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1935-03-20"
-      end: null
+      end: "1935-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -42,14 +42,32 @@ people:
       role: "choreographer"
       name: "Léonide Massine"
       person_id: "70543"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Léonide Massine"
+      person_id: "70543"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Picasso"
+      person_id: "pbp-picasso"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Picasso"
+      person_id: "pbp-picasso"
   producers:
     - role: "producer"
       name: "Russe"
       person_id: "103676"
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Producer"
+      name: "The Ballet Russe"
+      person_id: "pbp-theballetrusse"
   crew: []
   orchestra: []
   replacements: []
@@ -86,7 +104,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -114,7 +131,7 @@ sources:
 
 # Three Cornered Hat
 
-*Original musical · opened 20 March 1935 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 20 March 1935 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -132,12 +149,13 @@ Tricorne, a three-cornered hat popular during the 18th century
 | --- | --- |
 | Opened | 1935-03-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-03-31 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -151,6 +169,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -161,18 +183,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Léonide Massine |
 | choreographer | Léonide Massine |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Picasso |
+| Scenic Designer | Picasso |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | S Hurok, The Ballet Russe |
 | producer | Russe |
 
 ## Stage Crew
@@ -185,7 +211,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music | Manuel De Falla |
 
 ## Box Office
 
@@ -205,7 +233,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

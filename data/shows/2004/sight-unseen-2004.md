@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-05-06"
   opening: "2004-05-25"
   closing: "2004-07-25"
 counts:
-  previews: null
+  previews: 21
   performances: 70
   intermissions: 0
 runtime_minutes: null
@@ -79,10 +79,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Jonathan Waxman"
+      performer: "J Anthony Crane"
+      person_id: "49249"
+      covers: null
+      start: null
+      end: null
+    - character: "Nick"
+      performer: "Paul DeBoy"
+      person_id: "87547"
+      covers: null
+      start: null
+      end: null
+    - character: "Grete; Patricia"
+      performer: "Kate Forbes"
+      person_id: "62031"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music"
+      name: "John Gromada"
+      person_id: "57599"
     - department: "direction"
       role: "mtc director of development"
       name: "Andrew D Hamingson"
@@ -99,6 +121,46 @@ people:
       role: "mtc director of artistic development"
       name: "Paige Evans"
       person_id: "86564"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Sara Lampert Hoover"
+      person_id: "pbp-saralamperthoover"
+    - department: "direction"
+      role: "MTC Director of Capital Projects"
+      name: "Michael R Moody"
+      person_id: "79086"
+    - department: "direction"
+      role: "MTC Technical Director"
+      name: "William Mohney"
+      person_id: "pbp-williammohney"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Casting Director"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Andrew D Hamingson"
+      person_id: "4683"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
     - department: "design"
       role: "assistant scenic designer"
       name: "Chad Owens"
@@ -131,10 +193,52 @@ people:
       role: "assistant sound designer"
       name: "Ryan Rumery"
       person_id: "97556"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design and Original Music"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Chad Owens"
+      person_id: "15775"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "D M Wood"
+      person_id: "20355"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Ryan Rumery"
+      person_id: "97556"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
   crew:
     - role: "stage manager"
       name: "Denise Yaney"
@@ -142,8 +246,21 @@ people:
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "MTC Production Manager"
+      name: "Michael R Moody"
+      person_id: "79086"
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Laurie Williams"
+      person_id: "pbp-lauriewilliams"
+      character: "Grete"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2004-05-09"
@@ -247,11 +364,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -290,7 +404,8 @@ Sight Unseen is a play by Donald Margulies. The play premiered at South Coast Re
 | Field | Value |
 | --- | --- |
 | Opened | 2004-05-25 |
-| Previewed from | — |
+| Previewed from | 2004-05-06 |
+| Previews | 21 |
 | Closed | 2004-07-25 |
 | Performances | 70 |
 | Intermissions | 0 |
@@ -318,16 +433,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Grete; Patricia | Kate Forbes | Understudy/Swing |
+| Jonathan Waxman | J Anthony Crane | Understudy/Swing |
+| Nick | Paul DeBoy | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Grete | Laurie Williams | Replacement Performer |
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music | John Gromada |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Sara Lampert Hoover |
+| Director | Daniel Sullivan |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Casting Director | David Caparelliotis |
+| MTC Director of Artistic Development | Paige Evans |
+| MTC Director of Capital Projects | Michael R Moody |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Andrew D Hamingson |
+| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Technical Director | William Mohney |
 | mtc director of artistic development | Paige Evans |
 | mtc director of development | Andrew D Hamingson |
 | mtc director of marketing | Debra A Waxman |
@@ -337,6 +474,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | China Lee |
+| Assistant Lighting Designer | D M Wood |
+| Assistant Scenic Designer | Chad Owens |
+| Assistant Sound Designer | Ryan Rumery |
+| Costume Design | Jess Goldstein |
+| Lighting Design | Pat Collins |
+| Scenic Design | Douglas W Schmidt |
+| Sound Design and Original Music | John Gromada |
+| Wig Design | Charles G LaPointe |
 | assistant costume designer | China Lee |
 | assistant lighting designer | D M Wood |
 | assistant scenic designer | Chad Owens |
@@ -350,6 +496,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Denise Cooper |
+| MTC Associate General Manager | Seth Shepsle |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Harold Wolpert |
+| Marketing Consultant | TMG - The Marketing Group |
+| Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Jim Byk |
+| Producer | Manhattan+Theatre+Club |
 | casting | Nancy Piccione |
 | company manager | Denise Cooper |
 | mtc general manager | Harold Wolpert |
@@ -361,6 +514,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| MTC Production Manager | Michael R Moody |
+| Production Stage Manager | Roy Harris |
+| Stage Manager | Denise Yaney |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
 
@@ -372,6 +528,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Commissioned and Originally Produced in September 1991 | South Coast Repertory |
+| MTC Literary Manager | Elizabeth Bennett |
+| Photographer | Joan Marcus |
+| Writer | Donald Margulies |
 | playwright | Donald Margulies |
 | production assistant | Gregory Covert |
 | production photographer | Joan Marcus |
@@ -414,14 +574,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

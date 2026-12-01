@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rev. Homer Whatcoat"
+      performer: "Eugene Lockhart"
+      person_id: "32386"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,12 +150,26 @@ people:
       role: "director"
       name: "Crane Wilbur"
       person_id: "20016"
+    - department: "direction"
+      role: "Director"
+      name: "Crane Wilbur"
+      person_id: "20016"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer"
+      name: "Victor Payne Jennings"
+      person_id: "107218"
+    - role: "Producer"
+      name: "Bernard Klawans"
+      person_id: "9630"
+    - role: "Producer"
       name: "Victor Payne Jennings"
       person_id: "107218"
   crew: []
@@ -216,6 +237,7 @@ sources:
 | --- | --- |
 | Opened | 1945-03-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-03-24 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -240,6 +262,7 @@ No pre-Broadway engagement recorded.
 | Lil | Melba Rae |
 | Mack | William Thomson |
 | Martha Whatcoat | Kathleen Lockhart |
+| Rev. Homer Whatcoat | Eugene Lockhart |
 | Rev. Homer Whatcoat | Gene Lockhart |
 | Rita Collins | Margaret Hayes |
 | Sam Jarvis | George Calvert |
@@ -253,6 +276,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -261,18 +288,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Crane Wilbur |
 | director | Crane Wilbur |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Bernard Klawans, Victor Payne Jennings |
 | producer | Victor Payne Jennings |
 
 ## Stage Crew
@@ -287,6 +317,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Donald Kirkley, Howard Burman |
 | playwright | Donald Kirkley |
 
 ## Box Office

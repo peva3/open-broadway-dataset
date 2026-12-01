@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-11-25"
-  closing: null
+  closing: "1930-01-04"
 counts:
   previews: null
   performances: 45
@@ -22,7 +22,7 @@ venues:
     - name: "New Amsterdam Theatre"
       city: "New York"
       start: "1929-11-25"
-      end: null
+      end: "1930-01-04"
       note: null
   pre_broadway:
     flagged: false
@@ -170,6 +170,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Thérèse"
+      performer: "Kate Byron"
+      person_id: "62002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfred Bassick"
+      performer: "Joseph Augustus Keough"
+      person_id: "59396"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,10 +192,20 @@ people:
       role: "director (staging)"
       name: "William Postance"
       person_id: "111330"
+    - department: "direction"
+      role: "Staging"
+      name: "William Postance"
+      person_id: "111330"
   producers:
     - role: "producer"
       name: "George C Tyler"
       person_id: "38477"
+    - role: "Producer"
+      name: "George C Tyler"
+      person_id: "38477"
+    - role: "Producer"
+      name: "AL Erlanger"
+      person_id: "417"
   crew: []
   orchestra: []
   replacements: []
@@ -217,7 +241,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -256,12 +279,13 @@ Sherlock Holmes is a four-act play by William Gillette and Sir Arthur Conan Doyl
 | --- | --- |
 | Opened | 1929-11-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-01-04 |
 | Performances | 45 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | New Amsterdam Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -273,6 +297,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "Lightfoot" McTague | Henry Lambert |
 | Alfred Bassick | J Augustus Keough |
+| Alfred Bassick | Joseph Augustus Keough |
 | Alice Faulkner | Peg Entwistle |
 | Billy | Burford Hampden |
 | Count Von Stahlburg | Alfred Ansel |
@@ -290,6 +315,7 @@ No pre-Broadway engagement recorded.
 | Sidney Prince | William Postance |
 | Sir Edward Leighton | Byron Russell |
 | Thomas Leary | Herbert Wilson |
+| Thérèse | Kate Byron |
 | Unnamed role | Kate Byron |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -297,6 +323,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -306,6 +336,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William Postance |
 | director (staging) | William Postance |
 
 ## Design
@@ -316,6 +347,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | AL Erlanger, George C Tyler |
 | producer | George C Tyler |
 
 ## Stage Crew
@@ -330,6 +362,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Conan Doyle, William Gillette |
 | playwright | William Gillette |
 
 ## Box Office
@@ -350,7 +383,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

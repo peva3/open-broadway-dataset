@@ -119,6 +119,7 @@ sources:
 | --- | --- |
 | Opened | 1993-09-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1993-10-03 |
 | Performances | 38 |
 | Intermissions | 0 |
@@ -137,6 +138,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

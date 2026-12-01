@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-02-20"
   opening: "1996-03-17"
   closing: "1996-03-31"
 counts:
-  previews: null
+  previews: 31
   performances: 17
   intermissions: 0
 runtime_minutes: null
@@ -156,7 +156,50 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dan Gerard"
+      performer: "Frankie Faison"
+      person_id: "pbp-frankiefaison"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Roberto"
+      performer: "Eddie Castrodad"
+      person_id: "26704"
+      covers: null
+      start: null
+      end: null
+    - character: "Dan Gerard"
+      performer: "Chuck Cooper"
+      person_id: "18209"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Conrad Bering; Vassili Laimorgos"
+      performer: "Joel Kramer"
+      person_id: "56591"
+      covers: null
+      start: null
+      end: null
+    - character: "Dossie Lustig; Pamela Prideaux"
+      performer: "Nancy Opel"
+      person_id: "83558"
+      covers: null
+      start: null
+      end: null
+    - character: "Charmaine; Nam-Jun Vuong"
+      performer: "Stephanie Park"
+      person_id: "101160"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Man"
+      performer: "Al Espinosa"
+      person_id: "1569"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -168,6 +211,14 @@ people:
       role: "fight director"
       name: "Steve Rankin"
       person_id: "101574"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Robert Milazzo"
+      person_id: "pbp-robertmilazzo"
     - department: "design"
       role: "scenic designer"
       name: "Douglas W Schmidt"
@@ -192,8 +243,35 @@ people:
       role: "costume designer"
       name: "Robert Wojewodski"
       person_id: "95009"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Wojewodski"
+      person_id: "95009"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jeff Ladman"
+      person_id: "54192"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Design Assistant"
+      name: "Tony Tait"
+      person_id: "pbp-tonytait"
   producers:
     - role: "producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
       name: "Roger Berlind"
       person_id: "95353"
   crew:
@@ -201,6 +279,12 @@ people:
       name: "Jeff Lee"
       person_id: "54195"
     - role: "stage manager"
+      name: "Julie Baldauff"
+      person_id: "61136"
+    - role: "Production Stage Manager"
+      name: "Jeff Lee"
+      person_id: "54195"
+    - role: "Stage Manager"
       name: "Julie Baldauff"
       person_id: "61136"
   orchestra: []
@@ -234,11 +318,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -273,7 +354,8 @@ Getting Away with Murder is a play written by Stephen Sondheim and George Furth,
 | Field | Value |
 | --- | --- |
 | Opened | 1996-03-17 |
-| Previewed from | — |
+| Previewed from | 1996-02-20 |
+| Previews | 31 |
 | Closed | 1996-03-31 |
 | Performances | 17 |
 | Intermissions | 0 |
@@ -293,6 +375,7 @@ No pre-Broadway engagement recorded.
 | Charmaine | Michelle Hurd |
 | Dan Gerard | Chuck Cooper |
 | Dan Gerard | Frankie R Faison |
+| Dan Gerard | Frankie Faison |
 | Dossie Lustig | Christine Ebersole |
 | Dossie Lustig | Nancy Opel |
 | Dr. Conrad Bering | Herb Foster |
@@ -312,7 +395,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charmaine; Nam-Jun Vuong | Stephanie Park | Understudy/Swing |
+| Dan Gerard | Chuck Cooper | Understudy/Swing |
+| Dossie Lustig; Pamela Prideaux | Nancy Opel | Understudy/Swing |
+| Dr. Conrad Bering; Vassili Laimorgos | Joel Kramer | Understudy/Swing |
+| Roberto | Eddie Castrodad | Understudy/Swing |
+| Young Man | Al Espinosa | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -322,6 +416,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Robert Milazzo |
+| Director | Jack O'Brien |
 | director | Jack O'Brien |
 | fight director | Steve Rankin |
 
@@ -329,6 +425,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Jeff Croiter |
+| Costume Design | Robert Wojewodski |
+| Lighting Design | Kenneth Posner |
+| Scenic Design | Douglas W Schmidt |
+| Sound Design | Jeff Ladman |
+| Sound Design Assistant | Tony Tait |
 | costume designer | Robert Wojewodski |
 | lighting designer | Kenneth Posner |
 | logo designer | Frank Verlizzo |
@@ -340,6 +442,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Company Manager | LA Glassburn |
+| Casting | Jay Binder |
+| Company Manager | Kathy Lowe |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Bill Evans &amp; Associates |
+| Marketing | Leanne Schanzer Promotions |
+| Press Representative | Jim Randolph, Tom D'Ambrosio |
+| Producer | Roger Berlind |
 | advertising | Grey Entertainment & Media |
 | casting | Jay Binder |
 | company manager | Kathleen Lowe |
@@ -351,6 +462,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jeff Lee |
+| Stage Manager | Julie Baldauff |
 | production stage manager | Jeff Lee |
 | stage manager | Julie Baldauff |
 
@@ -362,6 +475,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Douglas W. Schmidt | Benjamin Jason Edelberg |
+| Assistant to Kenneth Posner | Philip S Rosenberg |
+| Fight Captain | Michelle Hurd |
+| Fight Direction | Steve Rankin |
+| Photographer | Joan Marcus |
+| Playwright | George Furth, Stephen Sondheim |
+| Special Effects | Gregory Meeh |
+| World Premiere | The Old Globe Theatre |
 | fight captain | Michelle Hurd |
 | playwright | Stephen Sondheim |
 | production assistant | Jenny Dewar |
@@ -386,8 +507,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -395,7 +514,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

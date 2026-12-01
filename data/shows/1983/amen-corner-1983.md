@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-11-01"
   opening: "1983-11-10"
   closing: "1983-12-04"
 counts:
-  previews: null
+  previews: 12
   performances: 28
   intermissions: 1
 runtime_minutes: null
@@ -156,7 +156,125 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dancer; Member of the Congregation"
+      performer: "Loretta Abbott"
+      person_id: "68579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Moore"
+      performer: "Jean Cheek"
+      person_id: "53477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Boxer"
+      performer: "Chuck Cooper"
+      person_id: "18209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Member of the Congregation"
+      performer: "Leslie Dockery"
+      person_id: "66676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Congregation"
+      performer: "Cheryl Freeman"
+      person_id: "17500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Congregation"
+      performer: "Gene Lewis"
+      person_id: "37979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Congregation"
+      performer: "Lewis Robinson"
+      person_id: "67053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Member of the Congregation"
+      performer: "Renee Rose"
+      person_id: "92224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Congregation"
+      performer: "Jeffery V Thompson"
+      person_id: "54263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Boxer"
+      performer: "Helena Joyce Wright"
+      person_id: "45758"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Odessa"
+      performer: "Venida Evans"
+      person_id: "106803"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Leonard Piggee"
+      person_id: "66435"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Boxer"
+      performer: "Cheryl Freeman"
+      person_id: "17500"
+      covers: null
+      start: null
+      end: null
+    - character: "Luke"
+      performer: "Gene Lewis"
+      person_id: "37979"
+      covers: null
+      start: null
+      end: null
+    - character: "Margaret Alexander"
+      performer: "Denise Morgan"
+      person_id: "22973"
+      covers: null
+      start: null
+      end: null
+    - character: "David"
+      performer: "Lewis Robinson"
+      person_id: "67053"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Moore"
+      performer: "Vanessa Shaw"
+      person_id: "106715"
+      covers: null
+      start: null
+      end: null
+    - character: "Brother Boxer"
+      performer: "Jeffery V Thompson"
+      person_id: "54263"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -184,10 +302,42 @@ people:
       role: "lyricist"
       name: "Peter Udell"
       person_id: "89451"
+    - department: "music"
+      role: "Musical Director"
+      name: "Margaret Harris"
+      person_id: "72450"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Joseph Joubert"
+      person_id: "59705"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Garry Sherman"
+      person_id: "37658"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Garry Sherman"
+      person_id: "37658"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Dunn Pearson"
+      person_id: "pbp-dunnpearson"
     - department: "direction"
       role: "choreographer"
       name: "Al Perryman"
       person_id: "1654"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Rose"
+      person_id: "89832"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Al Perryman"
+      person_id: "1654"
+    - department: "direction"
+      role: "Dance Captain and Choreographic Assistant"
+      name: "Loretta Abbott"
+      person_id: "68579"
     - department: "design"
       role: "hair designer"
       name: "Breelun Daniels"
@@ -216,15 +366,66 @@ people:
       role: "assistant lighting designer"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Felix E Cochren"
+      person_id: "33609"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Shirley Prendergast"
+      person_id: "99946"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Design"
+      name: "Breelun Daniels"
+      person_id: "12698"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "associate producer"
       name: "Philip Rose"
       person_id: "89832"
+    - role: "Associate Producer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - role: "Producer"
+      name: "Prudhomme Productions, Ltd."
+      person_id: "pbp-prudhommeproductionsltd"
+    - role: "Producer"
+      name: "Edward Mann"
+      person_id: "28110"
+    - role: "Producer"
+      name: "Judith Henry"
+      person_id: "pbp-judithhenry"
+    - role: "Producer"
+      name: "Joel Goldstein"
+      person_id: "pbp-joelgoldstein"
+    - role: "Producer"
+      name: "Gil Gerard"
+      person_id: "pbp-gilgerard"
   crew:
     - role: "production manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
     - role: "stage manager"
+      name: "Sherry Lambert"
+      person_id: "99822"
+    - role: "Production Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Dwight R. B. Cook"
+      person_id: "pbp-dwightrbcook"
+    - role: "Stage Manager"
       name: "Sherry Lambert"
       person_id: "99822"
   orchestra: []
@@ -273,11 +474,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -313,7 +511,8 @@ Amen Corner is a musical with a book by Philip Rose and Peter Udell, lyrics by U
 | Field | Value |
 | --- | --- |
 | Opened | 1983-11-10 |
-| Previewed from | — |
+| Previewed from | 1983-11-01 |
+| Previews | 12 |
 | Closed | 1983-12-04 |
 | Performances | 28 |
 | Intermissions | 1 |
@@ -329,6 +528,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Brother Boxer | Chuck Cooper |
 | Brother Boxer (elder of the church) | Chuck Cooper |
 | Congregation | Cheryl Freeman |
 | Congregation | Gene Lewis |
@@ -336,28 +536,54 @@ No pre-Broadway engagement recorded.
 | Congregation | Lewis Robinson |
 | Congregation | Renee Rose |
 | Dancer | Loretta Abbott |
+| Dancer; Member of the Congregation | Leslie Dockery |
+| Dancer; Member of the Congregation | Loretta Abbott |
+| Dancer; Member of the Congregation | Renee Rose |
 | David | Keith Lorenzo Amos |
 | Luke | Roger Robinson |
 | Margaret Alexander | Denise Morgan |
 | Margaret Alexander | Rhetta Hughes |
+| Member of the Congregation | Cheryl Freeman |
+| Member of the Congregation | Gene Lewis |
+| Member of the Congregation | Jeffery V Thompson |
 | Member of the Congregation | Leslie Dockery |
+| Member of the Congregation | Lewis Robinson |
 | Odessa | Ruth Brown |
 | Performer | Venida Evans |
 | Performer | Leonard Piggee |
+| Sister Boxer | Helena Joyce Wright |
 | Sister Boxer (elder of the church) | Helena Joyce Wright |
 | Sister Moore | Vanessa Shaw |
+| Sister Moore | Jean Cheek |
 | Sister Moore (elder of church) | Jean Cheek |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brother Boxer | Jeffery V Thompson | Understudy/Swing |
+| David | Lewis Robinson | Understudy/Swing |
+| Luke | Gene Lewis | Understudy/Swing |
+| Margaret Alexander | Denise Morgan | Understudy/Swing |
+| Sister Boxer | Cheryl Freeman | Understudy/Swing |
+| Sister Moore | Vanessa Shaw | Understudy/Swing |
+| Swing | Leonard Piggee | Understudy/Swing |
+| Swing; Odessa | Venida Evans | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Joseph Joubert |
+| Music Orchestrations | Dunn Pearson, Garry Sherman |
+| Musical Director | Margaret Harris |
+| Vocal Arrangements | Garry Sherman |
 | assistant musical director | Joseph Joubert |
 | composer | Garry Sherman |
 | dance music arranger | George Butcher |
@@ -369,12 +595,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Al Perryman |
+| Dance Captain and Choreographic Assistant | Loretta Abbott |
+| Director | Philip Rose |
 | choreographer | Al Perryman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Susan A White |
+| Costume Design | Felix E Cochren |
+| Hair Design | Breelun Daniels |
+| Lighting Design | Shirley Prendergast |
+| Scenic Design | Karl Eigsti |
+| Sound Design | Peter Fitzgerald |
 | assistant lighting designer | Susan A White |
 | costume designer | Felix E Cochren |
 | hair designer | Breelun Daniels |
@@ -387,6 +622,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate General Manager | Charlotte W Wilcox |
+| Associate Producer | Philip Rose |
+| Casting | Lynda Watson |
+| Company Manager | Helen V Meier |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Producer | Edward Mann, Gil Gerard, Joel Goldstein, Judith Henry, Prudhomme Productions, Ltd. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Charlotte W Wilcox |
 | associate producer | Philip Rose |
@@ -399,6 +642,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Mortimer V Halpern |
+| Stage Manager | Dwight R. B. Cook, Sherry Lambert |
 | production manager | Mortimer V Halpern |
 | stage manager | Sherry Lambert |
 
@@ -410,6 +655,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play <i>The Amen Corner</i> | James Baldwin |
+| Book | Peter Udell, Philip Rose |
+| Dance Arrangements | George Butcher |
+| Lyrics | Peter Udell |
+| Music | Garry Sherman |
+| Musical Contractor | Sharp Music, Inc. |
+| Production Supervisor | Jeremiah J Harris |
 | music contractor | Inc. Sharp Music |
 | production supervisor | Jeremiah J Harris |
 | source material (based on play) | James Baldwin |
@@ -440,14 +692,12 @@ Margaret struggles with her feelings for her husband, who says he still loves he
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-10-14"
   opening: "1992-11-05"
   closing: "1992-12-13"
 counts:
-  previews: null
+  previews: 26
   performances: 45
   intermissions: 0
 runtime_minutes: null
@@ -114,7 +114,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mr. Rogers"
+      performer: "JR Horne"
+      person_id: "49982"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mr. Fisher"
+      performer: "Patricia Kennell Carroll"
+      person_id: "87024"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe; Mr. Gill; Mr. Rogers"
+      performer: "Trent Bright"
+      person_id: "106117"
+      covers: null
+      start: null
+      end: null
+    - character: "Amy; Clara"
+      performer: "Meg Chamberlain"
+      person_id: "77940"
+      covers: null
+      start: null
+      end: null
+    - character: "Aubrey Piper"
+      performer: "Edmund C Davys"
+      person_id: "27281"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Fisher"
+      performer: "JR Horne"
+      person_id: "49982"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -130,6 +167,26 @@ people:
       role: "roundabout director of planning and development"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Director"
+      name: "Brian Murray"
+      person_id: "12918"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Planning and Development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Producing Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
@@ -146,15 +203,40 @@ people:
       role: "lighting designer"
       name: "Peter Kaczorowski"
       person_id: "89260"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Charles"
+      person_id: "21614"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
       name: "Kathy J Faul"
       person_id: "62721"
     - role: "stage manager"
+      name: "Matthew T Mundinger"
+      person_id: "76783"
+    - role: "Production Stage Manager"
+      name: "Kathy J Faul"
+      person_id: "62721"
+    - role: "Stage Manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
   orchestra: []
@@ -232,11 +314,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -273,7 +352,8 @@ The Show-Off is a 1924 stage play by George Kelly about a working-class North Ph
 | Field | Value |
 | --- | --- |
 | Opened | 1992-11-05 |
-| Previewed from | — |
+| Previewed from | 1992-10-14 |
+| Previews | 26 |
 | Closed | 1992-12-13 |
 | Performances | 45 |
 | Intermissions | 0 |
@@ -300,13 +380,24 @@ No pre-Broadway engagement recorded.
 | Mr. Gill | Kevin McClarnon |
 | Mr. Rogers | Trent Bright |
 | Mr. Rogers | J R Horne |
+| Mr. Rogers | JR Horne |
 | Mrs. Fisher | Pat Carroll |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amy; Clara | Meg Chamberlain | Understudy/Swing |
+| Aubrey Piper | Edmund C Davys | Understudy/Swing |
+| Joe; Mr. Gill; Mr. Rogers | Trent Bright | Understudy/Swing |
+| Mr. Fisher | Patricia Kennell Carroll | Understudy/Swing |
+| Mrs. Fisher | JR Horne | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -316,6 +407,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Brian Murray |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Director of Planning and Development | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Producing Director | Todd Haimes |
 | director | Brian Murray |
 | roundabout director of marketing | David B Steffen |
 | roundabout director of planning and development | Julia C Levy |
@@ -324,6 +420,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Charles |
+| Lighting Design | Peter Kaczorowski |
+| Scenic Design | Ben Edwards |
+| Sound Design | Douglas J Cuomo |
 | costume designer | David Charles |
 | lighting designer | Peter Kaczorowski |
 | scenic designer | Ben Edwards |
@@ -333,6 +433,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran Advertising, Ltd. |
+| Casting | McCorkleCole Casting |
+| Press Representative | Aperture Public Relations |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | McCorkleCole Casting |
 | press representative | Boneau  Bryan Brown |
@@ -343,6 +448,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Kathy J Faul |
+| Stage Manager | Matthew T Mundinger |
 | production stage manager | Kathy J Faul |
 | stage manager | Matthew T Mundinger |
 
@@ -354,6 +461,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Roundabout Artistic Associate | Gloria Muzio |
+| Technical Supervisor | Sam Gossard |
+| Writer | George Kelly |
 | playwright | George Kelly |
 | roundabout artistic associate | Gloria Muzio |
 | technical supervisor | Sam Gossard |
@@ -390,15 +500,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

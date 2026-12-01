@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1948-05-05"
+      end: "1948-06-12"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "National Theatre"
-        city: "Washington"
-        start: "1948-05-05"
-        end: "1948-06-12"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -317,6 +317,132 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer; Usherette"
+      performer: "Wana Allison"
+      person_id: "109385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Usherette"
+      performer: "Gloria Benson"
+      person_id: "41024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernie; Dancer"
+      performer: "Bob D Bernard"
+      person_id: "11969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Usherette"
+      performer: "Janet Bethel"
+      person_id: "52834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sid; Singer; Reporter"
+      performer: "Sid Lawson"
+      person_id: "100032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe; Singer"
+      performer: "Thomas Bowman"
+      person_id: "104366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Penny; Singer; Usherette"
+      performer: "Penny Carroll"
+      person_id: "88772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chuck; Dancer"
+      performer: "Robert Evans"
+      person_id: "94070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Martin"
+      performer: "Martin Kraft"
+      person_id: "75293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Paul"
+      performer: "Paul Lyday"
+      person_id: "87794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessica Dale"
+      performer: "Jet MacDonald"
+      person_id: "55325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Usherette"
+      performer: "Kathryne Mylroie"
+      person_id: "62702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Budd; Mr. Blandish; Reporter; Singer"
+      performer: "Buddy Rogers"
+      person_id: "13438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Headwaiter; Mr. Simpkins"
+      performer: "Douglas Rutherford"
+      person_id: "25743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne Green; Mrs. Jollop; Mrs. Simpkins"
+      performer: "Ruth Saville"
+      person_id: "97402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter; Singer; Usherette"
+      performer: "Helena Schurgot"
+      person_id: "45753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Helen; Mrs. Blandish"
+      performer: "Helen Wenzel"
+      person_id: "45691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pamela Scott"
+      performer: "Patricia Wymore"
+      person_id: "pbp-patriciawymore"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -337,6 +463,22 @@ people:
       role: "lyricist"
       name: "Samuel M Lerner"
       person_id: "98386"
+    - department: "music"
+      role: "Musical Director"
+      name: "H Clay Warnick"
+      person_id: "42547"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "H Clay Warnick"
+      person_id: "42547"
     - department: "direction"
       role: "choreographer"
       name: "Michael Kidd"
@@ -345,6 +487,14 @@ people:
       role: "director (staging)"
       name: "Robert E Perry"
       person_id: "94032"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert E Perry"
+      person_id: "94032"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Kidd"
+      person_id: "78848"
     - department: "design"
       role: "scenic designer"
       name: "Edward Gilbert"
@@ -353,8 +503,19 @@ people:
       role: "costume designer"
       name: "Julia Sze"
       person_id: "61037"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Design"
+      name: "Julia Sze"
+      person_id: "61037"
   producers:
     - role: "producer"
+      name: "Sammy Lambert"
+      person_id: "98280"
+    - role: "Producer"
       name: "Sammy Lambert"
       person_id: "98280"
   crew: []
@@ -389,13 +550,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -404,7 +563,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -417,7 +575,7 @@ sources:
 
 # Hold It!
 
-*Original musical · opened 05 May 1948 at the National Theatre, Washington*
+*Original musical · opened 05 May 1948 at the National Theatre, New York*
 
 ## Run
 
@@ -425,20 +583,17 @@ sources:
 | --- | --- |
 | Opened | 1948-05-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-06-12 |
 | Performances | 46 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | National Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| National Theatre | Washington | 1948-05-05 | 1948-06-12 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -447,9 +602,13 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | "Dinky" Bennett | Red Buttons |
 | "Judge" Rogers | Kenny Buffett |
 | "Sarge" Denton | Larry Douglas |
+| Anne Green; Mrs. Jollop; Mrs. Simpkins | Ruth Saville |
 | Bernie | Bob Bernard |
+| Bernie; Dancer | Bob D Bernard |
 | Bobby Manville | Johnny Downs |
+| Budd; Mr. Blandish; Reporter; Singer | Buddy Rogers |
 | Charlie Blake | Patrick McVey |
+| Chuck; Dancer | Robert Evans |
 | Dancer | Vernon Lusby |
 | Dancer | Yvonne Tibor |
 | Dancer | Elena Salamatova |
@@ -463,11 +622,19 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | Paul Lyday |
 | Dancer | Robert Cadwallader |
 | Dancer | Robert Evans |
+| Dancer; Helen; Mrs. Blandish | Helen Wenzel |
+| Dancer; Martin | Martin Kraft |
+| Dancer; Paul | Paul Lyday |
+| Dancer; Usherette | Wana Allison |
+| Dancer; Usherette | Janet Bethel |
 | Felix Dexter | John Kane |
 | George Monopolis | Douglas Chandler |
 | Headwaiter | Douglas Rutherford |
+| Headwaiter; Mr. Simpkins | Douglas Rutherford |
 | Jack | Jack Warner |
+| Jessica Dale | Jet MacDonald |
 | Jessica Dale | Jet McDonald |
+| Joe; Singer | Thomas Bowman |
 | Martin | Martin Kraft |
 | Millie Henderson | Ada Lynne |
 | Mr. Jenkins | Paul Reed |
@@ -475,14 +642,20 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Mrs. Jollop | Ruth Saville |
 | O'Brien | Scott Lewis |
 | Pamela Scott | Patrice Wymore |
+| Pamela Scott | Patricia Wymore |
 | Penny | Penny Carroll |
+| Penny; Singer; Usherette | Penny Carroll |
+| Reporter; Singer; Usherette | Helena Schurgot |
 | Rodney Trent | Bob Shawley |
+| Sid; Singer; Reporter | Sid Lawson |
 | Singer | Sid Lawson |
 | Singer | Tom Bowman |
 | Singer | Buddy Rogers |
 | Singer | Frank Stevens |
 | Singer | Gloria Benson |
 | Singer | Helena Schurgot |
+| Singer; Usherette | Gloria Benson |
+| Singer; Usherette | Kathryne Mylroie |
 | Usherette | Wana Allison |
 | Usherette | Kathryne Mylroie |
 
@@ -492,10 +665,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | H Clay Warnick |
+| Orchestrations | Hans Spialek, Ted Royal |
+| Vocal Arrangements | H Clay Warnick |
 | composer | Gerald Marks |
 | lyricist | Samuel M Lerner |
 | orchestrator | Hans Spialek |
@@ -505,6 +685,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Michael Kidd |
+| Staging | Robert E Perry |
 | choreographer | Michael Kidd |
 | director (staging) | Robert E Perry |
 
@@ -512,6 +694,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Julia Sze |
+| Scenic Design | Edward Gilbert |
 | costume designer | Julia Sze |
 | scenic designer | Edward Gilbert |
 
@@ -519,6 +703,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Sammy Lambert |
 | producer | Sammy Lambert |
 
 ## Stage Crew
@@ -533,6 +718,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballet Arrangements | Irma Jurist |
+| Book | Art Arthur, Matt Brooks |
+| Dance Captain | Onna White |
+| Lyrics | Samuel M Lerner |
+| Music | Gerald Marks |
 | bookwriter | Matt Brooks |
 | dance captain | Onna White |
 
@@ -555,7 +745,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -564,9 +753,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

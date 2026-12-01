@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1950-04-19"
       end: "1950-05-20"
@@ -163,6 +163,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Anna Smith"
+      person_id: "pbp-annasmith"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,16 +178,35 @@ people:
       role: "musical director"
       name: "Vadico Gogliano"
       person_id: "106515"
+    - department: "music"
+      role: "Musical Director"
+      name: "Vadico Gogliano"
+      person_id: "106515"
     - department: "direction"
       role: "choreographer"
+      name: "Katherine Dunham"
+      person_id: "62242"
+    - department: "direction"
+      role: "Director"
+      name: "Katherine Dunham"
+      person_id: "62242"
+    - department: "direction"
+      role: "Choreographer"
       name: "Katherine Dunham"
       person_id: "62242"
     - department: "design"
       role: "costume designer"
       name: "John Pratt"
       person_id: "58360"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Pratt"
+      person_id: "58360"
   producers:
     - role: "producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Producer"
       name: "S Hurok"
       person_id: "97617"
   crew: []
@@ -240,7 +266,7 @@ sources:
 
 # Katherine Dunham and Her Company
 
-*Original other · opened 19 April 1950 at the Broadway Theatre (Broadway), New York*
+*Original other · opened 19 April 1950 at the Broadway Theatre, New York*
 
 ## Run
 
@@ -248,11 +274,12 @@ sources:
 | --- | --- |
 | Opened | 1950-04-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-05-20 |
 | Performances | 37 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -282,6 +309,7 @@ No pre-Broadway engagement recorded.
 | Performer | Lucille Ellis |
 | Performer | Miriam Burton |
 | Performer | Rosalie King |
+| Performer | Anna Smith |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -289,28 +317,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Vadico Gogliano |
 | musical director | Vadico Gogliano |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Katherine Dunham |
+| Director | Katherine Dunham |
 | choreographer | Katherine Dunham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Pratt |
 | costume designer | John Pratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | S Hurok |
 | producer | S Hurok |
 
 ## Stage Crew

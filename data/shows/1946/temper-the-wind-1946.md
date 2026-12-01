@@ -129,6 +129,10 @@ people:
       role: "director (staging)"
       name: "Reginald Denham"
       person_id: "92035"
+    - department: "direction"
+      role: "Staging"
+      name: "Reginald Denham"
+      person_id: "92035"
     - department: "design"
       role: "costume designer"
       name: "Anna Hill Johnstone"
@@ -137,10 +141,24 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
   producers:
     - role: "producer"
       name: "Barnard S Straus"
       person_id: "8452"
+    - role: "Producer"
+      name: "Barnard S Straus"
+      person_id: "8452"
+    - role: "Producer"
+      name: "Roland Haas"
+      person_id: "95500"
   crew: []
   orchestra: []
   replacements: []
@@ -206,6 +224,7 @@ sources:
 | --- | --- |
 | Opened | 1946-12-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-01-25 |
 | Performances | 35 |
 | Intermissions | 0 |
@@ -241,6 +260,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -249,12 +272,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Anna Hill Johnstone |
+| Scenic Design | Raymond Sovey |
 | costume designer | Anna Hill Johnstone |
 | scenic designer | Raymond Sovey |
 
@@ -262,6 +288,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Barnard S Straus, Roland Haas |
 | producer | Barnard S Straus |
 
 ## Stage Crew
@@ -276,6 +303,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edward Mabley, Leonard Mins |
 | playwright | Leonard Mins |
 
 ## Box Office

@@ -101,6 +101,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "D'Oyly Carte Opera Company"
+      person_id: "pbp-doylycarteoperacompany"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -113,12 +120,24 @@ people:
       role: "bookwriter/lyricist"
       name: "William S Gilbert"
       person_id: "111432"
+    - department: "music"
+      role: "Musical Director"
+      name: "Isidore Godfrey"
+      person_id: "pbp-isidoregodfrey"
     - department: "direction"
       role: "director"
       name: "James McRobbie Gordon"
       person_id: "51911"
+    - department: "direction"
+      role: "Director"
+      name: "James McRobbie Gordon"
+      person_id: "51911"
     - department: "design"
       role: "costume designer"
+      name: "Percy Anderson"
+      person_id: "88834"
+    - department: "design"
+      role: "Costume Design"
       name: "Percy Anderson"
       person_id: "88834"
   producers: []
@@ -187,6 +206,7 @@ sources:
 | --- | --- |
 | Opened | 1934-09-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-11-27 |
 | Performances | 6 |
 | Intermissions | 1 |
@@ -211,6 +231,7 @@ No pre-Broadway engagement recorded.
 | Sir Despard Murgatroyd | Sydney Granville |
 | Sir Roderic Murgatroyd | Darrell Fancourt |
 | Sir Ruthven Murgatroyd | Martyn Green |
+| Unnamed role | D'Oyly Carte Opera Company |
 | Zorah | Kathleen Frances |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -219,10 +240,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Isidore Godfrey |
 | bookwriter/lyricist | William S Gilbert |
 | musical director | Isadore Godfrey |
 
@@ -230,12 +256,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James McRobbie Gordon |
 | director | James McRobbie Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Percy Anderson |
 | costume designer | Percy Anderson |
 
 ## Producing and Management
@@ -254,6 +282,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | librettist | W S Gilbert |
 
 ## Box Office

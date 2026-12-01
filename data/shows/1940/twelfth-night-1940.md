@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "Little Theatre"
       city: "New York"
       start: "1940-11-19"
       end: "1941-03-08"
@@ -184,6 +184,139 @@ people:
       start: null
       end: null
       note: null
+    - character: "Valentine"
+      performer: "Lester Bacharach"
+      person_id: "66806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Officer"
+      performer: "Charles Barnett"
+      person_id: "15950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Eleanor Barrie"
+      person_id: "28976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sebastian"
+      performer: "Ronald Bennett"
+      person_id: "95726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Alfred Boylen"
+      person_id: "2879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Margaret Boylen"
+      person_id: "72308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fabian"
+      performer: "Yul Brynner"
+      person_id: "112343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orsino"
+      performer: "John Flynn"
+      person_id: "57466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Feste"
+      performer: "Alan Harkness"
+      person_id: "1837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curio"
+      performer: "Nelson Harrell"
+      person_id: "84392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Andrew Aguecheek"
+      performer: "Hurd Hatfield"
+      person_id: "47819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria"
+      performer: "Mary Haynsworth"
+      person_id: "75852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Daphne Moore"
+      person_id: "21238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sea Captain"
+      performer: "Frank Rader"
+      person_id: "35876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Toby Belch"
+      performer: "Ford Rainey"
+      person_id: "34418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Penelope Sack"
+      person_id: "88759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Malvolio"
+      performer: "Sam Schatz"
+      person_id: "98193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olivia"
+      performer: "Mary Lou Taylor"
+      person_id: "76009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Viola"
+      performer: "Beatrice Straight"
+      person_id: "8895"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,18 +325,44 @@ people:
       role: "composer (incidental music)"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Composer"
+      name: "Joseph R. Wood, Jr."
+      person_id: "pbp-josephrwoodjr"
     - department: "direction"
       role: "director"
       name: "Margaret Webster"
       person_id: "72713"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Chekhov"
+      person_id: "78535"
+    - department: "direction"
+      role: "Director"
+      name: "George Shdanoff"
+      person_id: "39394"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Chekhov"
+      person_id: "78535"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Chekhov"
+      person_id: "78535"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
       person_id: "40491"
+    - role: "Producer"
+      name: "Michael Chekhov"
+      person_id: "78535"
+    - role: "Producer"
+      name: "The Chekhov Theater Players"
+      person_id: "pbp-thechekhovtheaterplayers"
   crew:
     - role: "assistant stage manager"
       name: "Jacqueline Paige"
@@ -269,7 +428,7 @@ sources:
 
 # Twelfth Night
 
-*Revival play · opened 19 November 1940 at the St. James Theatre (Broadway), New York*
+*Revival play · opened 19 November 1940 at the Little Theatre, New York*
 
 ## Summary
 
@@ -282,11 +441,12 @@ The play expanded on the musical interludes and riotous disorder expected of the
 | --- | --- |
 | Opened | 1940-11-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-03-08 |
 | Performances | 129 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | Little Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -299,26 +459,45 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Antonio | Ellis Irving |
 | Curio | George Keane |
+| Curio | Nelson Harrell |
 | Ensemble | Donald Buka |
 | Ensemble | Jacqueline Paige |
 | Ensemble | Larry Gates |
 | Ensemble | Max Leavitt |
+| Fabian | Yul Brynner |
 | Fabian | Raymond Johnson |
+| Feste | Alan Harkness |
 | Feste | Donald Burr |
 | Lady in Olivia's house | June Brehm |
 | Malvolio | Maurice Evans |
+| Malvolio | Sam Schatz |
 | Maria | June Walker |
+| Maria | Mary Haynsworth |
 | Officer | Irving Morrow |
 | Olivia | Sophie Stewart |
+| Olivia | Mary Lou Taylor |
 | Orsino | Wesley Addy |
+| Orsino | John Flynn |
 | Page to the Duke | Osbert Chevers |
 | Priest | William Hansen |
+| Sea Captain | Frank Rader |
 | Sebastian | Alex Courtnay |
+| Sebastian | Ronald Bennett |
+| Second Officer | Charles Barnett |
+| Servant | Daphne Moore |
+| Servant | Alfred Boylen |
+| Servant | Eleanor Barrie |
+| Servant | Margaret Boylen |
+| Servant | Penelope Sack |
 | Sir Andrew Aguecheek | Wallace Acton |
+| Sir Andrew Aguecheek | Hurd Hatfield |
+| Sir Toby Belch | Ford Rainey |
 | Sir Toby Belch | Mark Smith |
 | Soldier | Anthony Ross |
+| Valentine | Lester Bacharach |
 | Valentine | Philip Huston |
 | Viola | "i" Helen Hayes |
+| Viola | Beatrice Straight |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -326,28 +505,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Joseph R. Wood, Jr. |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | George Shdanoff, Michael Chekhov |
 | director | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Michael Chekhov |
+| Scenic Design | Michael Chekhov |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Michael Chekhov, The Chekhov Theater Players |
 | company manager | Harry Essex |
 | press representative | Joseph Heidt |
 | producer | Gilbert Miller |
@@ -367,6 +555,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Lodewick Vroom |

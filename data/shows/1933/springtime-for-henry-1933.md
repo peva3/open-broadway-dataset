@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-05-01"
-  closing: null
+  closing: "1933-05-13"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1933-05-01"
-      end: null
+      end: "1933-05-13"
       note: null
   pre_broadway:
     flagged: false
@@ -73,8 +73,15 @@ people:
       role: "director (staging)"
       name: "Carl Hunt"
       person_id: "14301"
+    - department: "direction"
+      role: "Staging"
+      name: "Carl Hunt"
+      person_id: "14301"
   producers:
     - role: "producer"
+      name: "Thomas Kilpatrick"
+      person_id: "104588"
+    - role: "Producer"
       name: "Thomas Kilpatrick"
       person_id: "104588"
   crew: []
@@ -112,7 +119,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -150,12 +156,13 @@ Springtime for Henry is a 1934 American comedy film directed by Frank Tuttle and
 | --- | --- |
 | Opened | 1933-05-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-05-13 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -177,6 +184,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -185,6 +196,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Carl Hunt |
 | director (staging) | Carl Hunt |
 
 ## Design
@@ -195,6 +207,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Thomas Kilpatrick |
 | producer | Thomas Kilpatrick |
 
 ## Stage Crew
@@ -209,6 +222,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Benn W Levy |
 | playwright | Benn W Levy |
 
 ## Box Office
@@ -231,7 +245,6 @@ Later he dictates to Miss Smith in a sharp voice and she says that her husband i
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

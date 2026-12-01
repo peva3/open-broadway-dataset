@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rodrigo"
+      performer: "Douglass Watson"
+      person_id: "25774"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,12 +164,27 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Rolf Gerard"
       person_id: "95537"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rolf Gerard"
+      person_id: "95537"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rolf Gerard"
+      person_id: "95537"
   producers:
     - role: "producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
+    - role: "Producer"
       name: "Katharine Cornell"
       person_id: "62156"
   crew:
@@ -170,7 +192,11 @@ people:
       name: "Patricia Cheyney"
       person_id: "86946"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Richard Sterling"
+      person_id: "93168"
+      character: "A Doctor"
 box_office:
   source: null
   first_week: null
@@ -232,6 +258,7 @@ sources:
 | --- | --- |
 | Opened | 1949-11-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-01-28 |
 | Performances | 79 |
 | Intermissions | 0 |
@@ -264,12 +291,19 @@ No pre-Broadway engagement recorded.
 | Paca | Lita Dal Porto |
 | Philip II | Henry Daniell |
 | Rodrigo | Douglas Watson |
+| Rodrigo | Douglass Watson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Doctor | Richard Sterling | Replacement Performer |
 
 ## Music
 
@@ -279,18 +313,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rolf Gerard |
+| Scenic Design | Rolf Gerard |
 | scenic designer | Rolf Gerard |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Howard Newman |
+| Company Manager | William G Tisdale |
+| General Manager | Gertrude Macy |
+| Press Assistant | Robert Ganshaw |
+| Press Representative | Bernard Simon |
+| Producer | Katharine Cornell |
 | associate press representative | Howard Newman |
 | company manager | William G Tisdale |
 | general manager | Gertrude Macy |
@@ -312,6 +355,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From "For One Sweet Grape" | Kate O'Brien |
+| Writer | Kate O'Brien |
 | playwright | Kate O'Brien |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

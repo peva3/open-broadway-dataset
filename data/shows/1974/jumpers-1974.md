@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-04-19"
   opening: "1974-04-22"
   closing: "1974-06-01"
 counts:
-  previews: null
+  previews: 3
   performances: 48
   intermissions: 0
 runtime_minutes: null
@@ -198,7 +198,53 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble"
+      performer: "Jim Litten"
+      person_id: "55506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duncan McFee; Ensemble"
+      performer: "Robert Rhys"
+      person_id: "94729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clegthorpe; Ensemble"
+      performer: "William Rhys"
+      person_id: "111386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gordon Joseph Weiss"
+      person_id: "41302"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Archie; George"
+      performer: "Colin Hamilton"
+      person_id: "19317"
+      covers: null
+      start: null
+      end: null
+    - character: "Bones; Crouch"
+      performer: "Alexander Reed"
+      person_id: "2687"
+      covers: null
+      start: null
+      end: null
+    - character: "Dotty; Secretary"
+      performer: "Lisa Richards"
+      person_id: "68047"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -206,6 +252,10 @@ people:
       role: "music arranger"
       name: "Claus Ogerman"
       person_id: "18887"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mort Goode"
+      person_id: "pbp-mortgoode"
     - department: "direction"
       role: "choreographer"
       name: "Dennis Nahat"
@@ -214,6 +264,14 @@ people:
       role: "director"
       name: "Peter Wood"
       person_id: "89485"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Wood"
+      person_id: "89485"
+    - department: "direction"
+      role: "Choreography and tumbling"
+      name: "Dennis Nahat"
+      person_id: "23059"
     - department: "design"
       role: "costume designer (miss clayburgh's special bedroom costumes)"
       name: "Fernando Sanchez"
@@ -230,10 +288,37 @@ people:
       role: "costume designer"
       name: "Willa Kim"
       person_id: "110069"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Josef Svoboda"
+      person_id: "59352"
+    - department: "design"
+      role: "Costume Design"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "Frederick Brisson"
+      person_id: "36879"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "The Billy Rose Foundation"
+      person_id: "pbp-thebillyrosefoundation"
   crew:
     - role: "stage manager"
       name: "Frank Marino"
@@ -241,6 +326,15 @@ people:
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "Production Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
+      name: "John Hardy"
+      person_id: "pbp-johnhardy"
+    - role: "Stage Manager"
+      name: "Frank Marino"
+      person_id: "35723"
   orchestra: []
   replacements: []
 box_office:
@@ -272,11 +366,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -310,7 +401,8 @@ Jumpers is a play by Tom Stoppard which was first performed in 1972. It explores
 | Field | Value |
 | --- | --- |
 | Opened | 1974-04-22 |
-| Previewed from | — |
+| Previewed from | 1974-04-19 |
+| Previews | 3 |
 | Closed | 1974-06-01 |
 | Performances | 48 |
 | Intermissions | 0 |
@@ -329,18 +421,22 @@ No pre-Broadway engagement recorded.
 | Archie | Remak Ramsay |
 | Bones | Alex Reed |
 | Bones | Ronald Drake |
+| Clegthorpe; Ensemble | William Rhys |
 | Crouch | Walter Flanagan |
 | Dotty | Jill Clayburgh |
 | Duncan McFee | Robert Rhys |
+| Duncan McFee; Ensemble | Robert Rhys |
 | Ensemble | Stan Picus |
 | Ensemble | William Rhys |
 | Ensemble | Bobby Lee |
 | Ensemble | Dale Muchmore |
 | Ensemble | Eddie Mekka |
 | Ensemble | George Ramos |
+| Ensemble | Gordon Joseph Weiss |
 | Ensemble | Gordon Weiss |
 | Ensemble | James Litten |
 | Ensemble | Jason Roberts |
+| Ensemble | Jim Litten |
 | Ensemble | Larry Breeding |
 | Ensemble | Larry G Bailey |
 | Ensemble | Mark Hanks |
@@ -355,18 +451,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Archie; George | Colin Hamilton | Understudy/Swing |
+| Bones; Crouch | Alexander Reed | Understudy/Swing |
+| Dotty; Secretary | Lisa Richards | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Mort Goode |
 | music arranger | Claus Ogerman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreography and tumbling | Dennis Nahat |
+| Director | Peter Wood |
 | choreographer | Dennis Nahat |
 | director | Peter Wood |
 
@@ -374,6 +481,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Willa Kim |
+| Lighting Design | Gilbert V. Hemsley Jr. |
+| Scenic Design | Josef Svoboda |
 | costume designer | Willa Kim |
 | costume designer (miss clayburgh's special bedroom costumes) | Fernando Sanchez |
 | lighting designer | Gilbert V. Hemsley Jr. |
@@ -383,6 +493,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Gifford / Wallace, Inc. |
+| Producer | Circle in the Square, Frederick Brisson, Roger L Stevens, The Billy Rose Foundation, The John F. Kennedy Center for the Performing Arts |
 | general press representative | Inc. Gifford / Wallace |
 | producer | Roger L Stevens |
 
@@ -390,6 +502,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mitchell Erickson |
+| Stage Manager | Frank Marino, John Hardy |
 | production stage manager | Mitchell Erickson |
 | stage manager | Frank Marino |
 
@@ -401,6 +515,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Beyond My Reach" music | Claus Ogerman |
+| Miss Clayburgh\'s special bedroom costumes | Fernando Sanchez |
+| Music Arrangements | Claus Ogerman |
+| Original lyrics | Tom Stoppard |
+| Writer | Tom Stoppard |
 | playwright | Tom Stoppard |
 
 ## Box Office
@@ -423,15 +542,13 @@ The British Moon landing parodies the 1910–1913 Terra Nova expedition to the S
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

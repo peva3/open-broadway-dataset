@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-02-27"
   opening: "1996-04-04"
   closing: "1996-05-12"
 counts:
-  previews: null
+  previews: 42
   performances: 45
   intermissions: 0
 runtime_minutes: null
@@ -380,7 +380,115 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Howard"
+      performer: "Paul Dano"
+      person_id: "87536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bannister"
+      performer: "David Dossey"
+      person_id: "21675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Y. Esterbrook"
+      performer: "JR Horne"
+      person_id: "49982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sam Andrew"
+      person_id: "pbp-samandrew"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jennifer Chambers"
+      person_id: "pbp-jenniferchambers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Lehr"
+      person_id: "pbp-michaellehr"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Henry Drummond; E.K. Hornbeck"
+      performer: "Tony Randall"
+      person_id: "105952"
+      covers: null
+      start: null
+      end: null
+    - character: "Matthew Harrison Brady"
+      performer: "JR Horne"
+      person_id: "49982"
+      covers: null
+      start: null
+      end: null
+    - character: "Bertram Cates"
+      performer: "Robert Jiménez"
+      person_id: "94311"
+      covers: null
+      start: null
+      end: null
+    - character: "Rev. Jeremiah Brown; Mayor; Judge"
+      performer: "Norman Snow"
+      person_id: "85496"
+      covers: null
+      start: null
+      end: null
+    - character: "Meeker; Cooper; Sillers; Reuter's Man"
+      performer: "Kevin McClarnon"
+      person_id: "63677"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Brady"
+      performer: "Prudence Wright Holmes"
+      person_id: "90467"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom Davenport; Dunlap; Bannister"
+      performer: "Dominic Cuskern"
+      person_id: "23872"
+      covers: null
+      start: null
+      end: null
+    - character: "Elijah; Harry Y. Esterbrook; Vendor"
+      performer: "Kenneth P Strong"
+      person_id: "63412"
+      covers: null
+      start: null
+      end: null
+    - character: "Howard; Melinda"
+      performer: "Craig Lawlor"
+      person_id: "19975"
+      covers: null
+      start: null
+      end: null
+    - character: "Timmy"
+      performer: "Allie Calnan"
+      person_id: "3844"
+      covers: null
+      start: null
+      end: null
+    - character: "Platt"
+      performer: "Fred Burrell"
+      person_id: "36332"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -388,6 +496,14 @@ people:
       role: "director"
       name: "John Tillinger"
       person_id: "58682"
+    - department: "direction"
+      role: "Director"
+      name: "John Tillinger"
+      person_id: "58682"
+    - department: "direction"
+      role: "Founder/Artistic Director"
+      name: "Tony Randall"
+      person_id: "105952"
     - department: "design"
       role: "sound designer"
       name: "Aural Fixation"
@@ -416,11 +532,53 @@ people:
       role: "assistant costume designer"
       name: "Murrell Horton"
       person_id: "83075"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John McKernon"
+      person_id: "58124"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Paul Melia"
+      person_id: "pbp-paulmelia"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Laurie A Churba"
+      person_id: "65171"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Murrell Horton"
+      person_id: "83075"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "David M Schulman"
+      person_id: "22019"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "executive producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "Producer"
+      name: "National Actors Theatre"
+      person_id: "pbp-nationalactorstheatre"
+    - role: "Executive Producer"
       name: "Manny Kladitis"
       person_id: "71881"
   crew:
@@ -430,6 +588,12 @@ people:
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
+    - role: "Production Stage Manager"
+      name: "Wm. Hare"
+      person_id: "pbp-wmhare"
+    - role: "Stage Manager"
+      name: "Jill Rendall"
+      person_id: "55404"
   orchestra: []
   replacements: []
 box_office:
@@ -545,11 +709,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -588,7 +749,8 @@ Inherit the Wind is an American play by Jerome Lawrence and Robert Edwin Lee, wh
 | Field | Value |
 | --- | --- |
 | Opened | 1996-04-04 |
-| Previewed from | — |
+| Previewed from | 1996-02-27 |
+| Previews | 42 |
 | Closed | 1996-05-12 |
 | Performances | 45 |
 | Intermissions | 0 |
@@ -604,6 +766,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bannister | David Dossey |
 | Bertram Cates | Garret Dillahunt |
 | Cooper | Kenneth P Strong |
 | Dunlap | Fred Burrell |
@@ -629,9 +792,14 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rich Heraty |
 | Ensemble | "I" Sam Andrew |
 | Ensemble | Sewell Whitney |
+| Ensemble | Jennifer Chambers |
+| Ensemble | Michael Lehr |
+| Ensemble | Sam Andrew |
 | Finney | Kevin McClarnon |
 | Harry Y. Esterbrook | J R Horne |
+| Harry Y. Esterbrook | JR Horne |
 | Henry Drummond | George C Scott |
+| Howard | Paul Dano |
 | Howard | Paul F Dano |
 | Hurdy Gurdy Man | Bill Corritore |
 | Judge | Michael Lombard |
@@ -659,7 +827,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bertram Cates | Robert Jiménez | Understudy/Swing |
+| Elijah; Harry Y. Esterbrook; Vendor | Kenneth P Strong | Understudy/Swing |
+| Henry Drummond; E.K. Hornbeck | Tony Randall | Understudy/Swing |
+| Howard; Melinda | Craig Lawlor | Understudy/Swing |
+| Matthew Harrison Brady | JR Horne | Understudy/Swing |
+| Meeker; Cooper; Sillers; Reuter's Man | Kevin McClarnon | Understudy/Swing |
+| Mrs. Brady | Prudence Wright Holmes | Understudy/Swing |
+| Platt | Fred Burrell | Understudy/Swing |
+| Rev. Jeremiah Brown; Mayor; Judge | Norman Snow | Understudy/Swing |
+| Timmy | Allie Calnan | Understudy/Swing |
+| Tom Davenport; Dunlap; Bannister | Dominic Cuskern | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -669,12 +853,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Tillinger |
+| Founder/Artistic Director | Tony Randall |
 | director | John Tillinger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Laurie A Churba, Murrell Horton |
+| Assistant Set Designer | Paul Melia |
+| Assistant Sound Designer | David M Schulman |
+| Associate Lighting Design | John McKernon |
+| Costume Design | Jess Goldstein |
+| Lighting Design | Ken Billington |
+| Scenic Design | James Noone |
+| Sound Design | Aural Fixation |
 | assistant costume designer | Murrell Horton |
 | assistant sound designer | David M Schulman |
 | associate lighting designer | John McKernon |
@@ -687,6 +881,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Deborah Brown |
+| Company Manager | David R Richards |
+| Executive Producer | Manny Kladitis |
+| General Press Representative | Ann Guzzi, Candi Adams, Gary Springer, John Springer, Springer Associates PR |
+| Producer | National Actors Theatre |
 | casting | Deborah Brown |
 | company manager | David R Richards |
 | executive producer | Manny Kladitis |
@@ -698,6 +897,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Wm. Hare |
+| Stage Manager | Jill Rendall |
 | production stage manager | Hare |
 | stage manager | Jill Rendall |
 
@@ -709,6 +910,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Billington | Benjamin Pearcy |
+| General Management | Niko Companies, Ltd. |
+| Playwright | Jerome Lawrence, Robert E Lee |
+| Production Supervisor | Maureen F Gibson |
+| Technical Supervisor | Arthur P Siccardi |
 | playwright | Robert E Lee |
 | production supervisor | Maureen F Gibson |
 | technical supervisor | Arthur Siccardi |
@@ -752,14 +958,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

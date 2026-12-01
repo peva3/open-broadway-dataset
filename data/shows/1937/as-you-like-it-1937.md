@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-10-30"
-  closing: null
+  closing: "1937-11-01"
 counts:
   previews: null
   performances: 17
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1937-10-30"
-      end: null
+      end: "1937-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -156,12 +156,44 @@ people:
       start: null
       end: null
       note: null
+    - character: "Amiens; Frederick; William"
+      performer: "Alan Handley"
+      person_id: "1836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jaques de Boys; Le Beau"
+      performer: "Jack Lydman"
+      person_id: "50437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phoebe"
+      performer: "Constance Nickerson"
+      person_id: "pbp-constancenickerson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacques"
+      performer: "Frederic Tozere"
+      person_id: "36840"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Samuel Rosen"
+      person_id: "98410"
+    - department: "direction"
+      role: "Director"
       name: "Samuel Rosen"
       person_id: "98410"
     - department: "design"
@@ -172,8 +204,23 @@ people:
       role: "scenic designer"
       name: "Studio Alliance"
       person_id: "101889"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Studio Alliance"
+      person_id: "101889"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Costume Design"
+      name: "Scott Wilson"
+      person_id: "99088"
   producers:
     - role: "producer"
+      name: "The Surry Players"
+      person_id: "103929"
+    - role: "Producer"
       name: "The Surry Players"
       person_id: "103929"
   crew: []
@@ -212,7 +259,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -242,12 +288,13 @@ sources:
 | --- | --- |
 | Opened | 1937-10-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-11-01 |
 | Performances | 17 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -259,19 +306,23 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Adam | Norman Budd |
 | Amiens | Alan Handley |
+| Amiens; Frederick; William | Alan Handley |
 | Audrey | Helen Wynn |
 | Celia | Anne Revere |
 | Charles | Hayden Rorke |
 | Corin | Jabez Gray |
 | Duke | Robert K Adams |
 | Ensemble | Barbara Townsend |
+| Jacques | Frederic Tozere |
 | Jacques | Frederick Tozere |
 | Jaques de Boys | Jack Lydman |
+| Jaques de Boys; Le Beau | Jack Lydman |
 | Oliver | Staats Cotsworth |
 | Orlando | Shepperd Strudwick |
 | Page | Royce Blackburn |
 | Page | Ramon Blackburn |
 | Phoebe | Connie Nickerson |
+| Phoebe | Constance Nickerson |
 | Rosalind | Katherine Emery |
 | Silvius | K Edwin Shaw |
 | Touchstone | Whitner Bissell |
@@ -282,6 +333,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -290,12 +345,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Samuel Rosen |
 | director | Samuel Rosen |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard, Scott Wilson |
+| Scenic Design | Studio Alliance |
 | costume designer | Scott Wilson |
 | scenic designer | Studio Alliance |
 
@@ -303,6 +361,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Surry Players |
 | producer | The Surry Players |
 
 ## Stage Crew
@@ -317,6 +376,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | William Shakespeare |
+| Produced Under The Sponsorship Of | Dwight Deere Wiman |
 | playwright | William Shakespeare |
 
 ## Box Office
@@ -337,7 +398,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

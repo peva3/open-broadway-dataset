@@ -115,16 +115,30 @@ people:
       role: "director (staging)"
       name: "Rose Franken"
       person_id: "96105"
+    - department: "direction"
+      role: "Staging"
+      name: "Rose Franken"
+      person_id: "96105"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
     - role: "producer"
       name: "William Brown Meloney"
       person_id: "110309"
+    - role: "Producer"
+      name: "William Brown Meloney"
+      person_id: "110309"
   crew:
     - role: "assistant stage manager"
+      name: "Lulu B King"
+      person_id: "70187"
+    - role: "Assistant Stage Manager"
       name: "Lulu B King"
       person_id: "70187"
   orchestra: []
@@ -198,6 +212,7 @@ Outrageous Fortune is a comedy play by the British writer Ben Travers. A farce, 
 | --- | --- |
 | Opened | 1943-11-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-01-08 |
 | Performances | 77 |
 | Intermissions | 0 |
@@ -231,6 +246,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -239,24 +258,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Rose Franken |
 | director (staging) | Rose Franken |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | William Brown Meloney |
 | producer | William Brown Meloney |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lulu B King |
 | assistant stage manager | Lulu B King |
 
 ## Orchestra
@@ -267,6 +290,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Rose Franken |
 | playwright | Rose Franken |
 
 ## Box Office

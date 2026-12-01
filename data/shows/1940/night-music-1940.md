@@ -255,8 +255,16 @@ people:
       role: "composer (incidental music)"
       name: "Hanns Eisler"
       person_id: "43086"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Hanns Eisler"
+      person_id: "43086"
     - department: "direction"
       role: "director (staging)"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Staging"
       name: "Harold Clurman"
       person_id: "43235"
     - department: "design"
@@ -267,10 +275,21 @@ people:
       role: "scenic designer"
       name: "Mordecai Gorelik"
       person_id: "81777"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael Gordon"
+      person_id: "78712"
   producers:
     - role: "producer"
       name: "Theatre"
       person_id: "103786"
+    - role: "Producer"
+      name: "The Group Theatre Company"
+      person_id: "pbp-thegrouptheatrecompany"
   crew: []
   orchestra: []
   replacements: []
@@ -347,6 +366,7 @@ At the time of the production of Night Music, Group members were yearning for a 
 | --- | --- |
 | Opened | 1940-02-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-03-09 |
 | Performances | 20 |
 | Intermissions | 0 |
@@ -400,22 +420,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Hanns Eisler |
 | composer (incidental music) | Hanns Eisler |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Harold Clurman |
 | director (staging) | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Michael Gordon |
+| Scenic Design | Mordecai Gorelik |
 | lighting designer | Michael Gordon |
 | scenic designer | Mordecai Gorelik |
 
@@ -423,6 +451,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Group Theatre Company |
 | producer | Theatre |
 
 ## Stage Crew
@@ -437,6 +466,37 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A. L. Rosenberger | Morris Carnovsky |
+| Al | Philip Loeb |
+| Arnold | Johnny Stearns |
+| Attendant | Bert Conway |
+| Beggar | Charles P Thompson |
+| Blind Man | David Opatoshu |
+| Dot | Ruth Nelson |
+| Drunken Man | Fred Stewart |
+| Eddie Bellows | Walter Coy |
+| Ensemble | Bert Conway, Bette Grayson, Charles P Thompson, Clancy Cooper, Florence Odets, Fred Stewart, Johnny Stearns, Lydia Perera, Richard Conte, Tony Kraber |
+| Fay Tucker | Jane Wyatt |
+| Gus-the-Hurrying Salesman | Sanford Meisner |
+| Lieutenant | Tom Tully |
+| Lily | Katherine Allen |
+| Little Man | William Hansen |
+| Marty | Charles Mendick |
+| Mr. George | Roman Bohnen |
+| Mr. Gilbert | Sanford Meisner |
+| Mr. Nichols | Harry Cooke |
+| Mr. Tucker | Art Smith |
+| Mrs. Scott | Virginia Stevens |
+| Murph | Clancy Cooper |
+| Policeman | John Rustad |
+| Roy | Phil Brown |
+| Sailor | Harry Bratsburg |
+| Sleeping Man | David Opatoshu |
+| Stage Hand | Harry Cooke |
+| Steve Takis | Elia Kazan |
+| Teddy | Lou Polan |
+| Waiter | Will Lee |
+| Writer | Clifford Odets |
 | playwright | Clifford Odets |
 
 ## Box Office

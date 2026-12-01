@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2025-04-12"
   opening: "2025-04-27"
   closing: "2025-06-29"
 counts:
@@ -29,14 +29,354 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Elmer McCurdy"
+      performer: "Andrew Durand"
+      person_id: "4692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Band Leader; Jarrett"
+      performer: "Jeb Brown"
+      person_id: "54116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Press 3; Grampa; Conductor; Judge; Soldier; Posse; Coroner Johnson; Huckster; Dwain Esper; Delegate"
+      performer: "Eddie Cooper"
+      person_id: "pbp-eddiecooper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robber; Teamster; Charles; Bartender; Louis; Conductor; Soldier; Posse; Gawker; Charles Patterson; CC Pyle; Buyer; Delegate"
+      performer: "Dashiell Eaves"
+      person_id: "21374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Press 1; Helen; Maggie; Gawker; Huckster; Millicent; Delegate"
+      performer: "Julia Knitel"
+      person_id: "60979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George; Root; MacArthur; Sheriff; Gawker; Sonney; Delegate"
+      performer: "Ken Marks"
+      person_id: "63192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robber; Press 2; Sadie; Victim; Bartender; Army Bud; Soldier; Posse; Luke; Huckster; Andy Payne; Dan; Delegate"
+      performer: "Trent Saunders"
+      person_id: "106120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coroner Noguchi; Soldier; Posse; Gawker; James Patterson; Huckster; Delegate"
+      performer: "Thom Sesma"
+      person_id: "104314"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Maggie, Millicent, etc."
+      performer: "Emily Fink"
+      person_id: "pbp-emilyfink"
+      covers: null
+      start: null
+      end: null
+    - character: "Coroner Johnson, Dwain Esper, etc.; Andy Payne, etc."
+      performer: "Justin Gregory Lopez"
+      person_id: "pbp-justingregorylopez"
+      covers: null
+      start: null
+      end: null
+    - character: "Elmer McCurdy; Louis, Charles Patterson, etc."
+      performer: "Noah Plomgren"
+      person_id: "pbp-noahplomgren"
+      covers: null
+      start: null
+      end: null
+    - character: "Elmer McCurdy; Bandleader; Coroner Johnson, Dwain Esper, etc."
+      performer: "Max Sangerman"
+      person_id: "pbp-maxsangerman"
+      covers: null
+      start: null
+      end: null
+    - character: "Bandleader; Louis, Charles Patterson, etc.; George, Louis Sonney, etc."
+      performer: "Scott Stangland"
+      person_id: "99065"
+      covers: null
+      start: null
+      end: null
+    - character: "George, Louis Sonney, etc.; Coroner Noguchi, etc."
+      performer: "Graham Stevens"
+      person_id: "pbp-grahamstevens"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
-  orchestra: []
+  creative:
+    - department: "music"
+      role: "Orchestrations & Arrangements"
+      name: "David Yazbek"
+      person_id: "22440"
+    - department: "music"
+      role: "Orchestrations & Arrangements"
+      name: "Erik Della Penna"
+      person_id: "31337"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Dean Sharenow"
+      person_id: "22593"
+    - department: "music"
+      role: "Orchestrations & Arrangements"
+      name: "Dean Sharenow"
+      person_id: "22593"
+    - department: "music"
+      role: "Music Director"
+      name: "Rebekah Bruce"
+      person_id: "pbp-rebekahbruce"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Cynthia Meng"
+      person_id: "pbp-cynthiameng"
+    - department: "music"
+      role: "Assistant Music Director"
+      name: "Myrna Conn"
+      person_id: "pbp-myrnaconn"
+    - department: "direction"
+      role: "Director"
+      name: "David Cromer"
+      person_id: "21645"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ani Taj"
+      person_id: "5060"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Ani Taj"
+      person_id: "5060"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Seth Sikes"
+      person_id: "99350"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Katie Rose McLaughlin"
+      person_id: "pbp-katierosemclaughlin"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Arnulfo Maldonado"
+      person_id: "6763"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Heather Gilbert"
+      person_id: "44856"
+    - department: "design"
+      role: "Sound Design"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Hair, Wig & Makeup Design"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Joe Burt"
+      person_id: "pbp-joeburt"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Corey Umlauf"
+      person_id: "pbp-coreyumlauf"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Samuel Vawter"
+      person_id: "pbp-samuelvawter"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sara Jean Tosetti"
+      person_id: "98633"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Isabel Martin"
+      person_id: "pbp-isabelmartin"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jackie Fox"
+      person_id: "pbp-jackiefox"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Tacy"
+      person_id: "pbp-aarontacy"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Owen Meadows"
+      person_id: "pbp-owenmeadows"
+  producers:
+    - role: "Producer"
+      name: "Lia Vollack Productions"
+      person_id: "pbp-liavollackproductions"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Co-Producer"
+      name: "Audible"
+      person_id: "pbp-audible"
+    - role: "Co-Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Co-Producer"
+      name: "Ken and Janet Schur"
+      person_id: "pbp-kenandjanetschur"
+    - role: "Co-Producer"
+      name: "Cue to Cue Productions"
+      person_id: "pbp-cuetocueproductions"
+    - role: "Co-Producer"
+      name: "James Bolosh/Hillary Wyatt"
+      person_id: "pbp-jamesboloshhillarywyatt"
+    - role: "Co-Producer"
+      name: "Hornos • Moellenberg"
+      person_id: "pbp-hornosmoellenberg"
+    - role: "Co-Producer"
+      name: "Masquerade Partners"
+      person_id: "pbp-masqueradepartners"
+    - role: "Co-Producer"
+      name: "Douglas Denoff"
+      person_id: "pbp-douglasdenoff"
+    - role: "Co-Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Co-Producer"
+      name: "GFOUR Productions"
+      person_id: "37418"
+    - role: "Co-Producer"
+      name: "Brian Hedden"
+      person_id: "pbp-brianhedden"
+    - role: "Co-Producer"
+      name: "KFRJ Productions"
+      person_id: "pbp-kfrjproductions"
+    - role: "Co-Producer"
+      name: "Lang Entertainment Group"
+      person_id: "pbp-langentertainmentgroup"
+    - role: "Co-Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Co-Producer"
+      name: "Marvin S. Rosen"
+      person_id: "pbp-marvinsrosen"
+    - role: "Co-Producer"
+      name: "Stanley S. Shuman"
+      person_id: "pbp-stanleysshuman"
+    - role: "Co-Producer"
+      name: "James L. Walker, Jr."
+      person_id: "pbp-jameslwalkerjr"
+    - role: "Co-Producer"
+      name: "Winkler &amp; Smalberg"
+      person_id: "pbp-winklerampsmalberg"
+    - role: "Co-Producer"
+      name: "42nd.Club/Aligned Theatricals"
+      person_id: "pbp-42ndclubalignedtheatricals"
+    - role: "Co-Producer"
+      name: "Craig Balsam/Richard Batchelder"
+      person_id: "pbp-craigbalsamrichardbatchelder"
+    - role: "Co-Producer"
+      name: "Jane Bergère/Willette and Manny Klausner"
+      person_id: "pbp-janebergerewilletteandmannyklausner"
+    - role: "Co-Producer"
+      name: "The Broadway Investor’s Club/Eastern Standard Time"
+      person_id: "pbp-thebroadwayinvestorsclubeasternstandardtime"
+    - role: "Co-Producer"
+      name: "Barbara Chiodo/Adam Cohen"
+      person_id: "pbp-barbarachiodoadamcohen"
+    - role: "Co-Producer"
+      name: "Merrie L. Davis/Tony Spinosa"
+      person_id: "pbp-merrieldavistonyspinosa"
+    - role: "Co-Producer"
+      name: "Noah Eisenberg/Sue Drew"
+      person_id: "pbp-noaheisenbergsuedrew"
+    - role: "Co-Producer"
+      name: "Robin Gorman Newman/Laurence Padgett Productions"
+      person_id: "pbp-robingormannewmanlaurencepadgettproductions"
+    - role: "Co-Producer"
+      name: "LLPR Productions/Patinogal"
+      person_id: "pbp-llprproductionspatinogal"
+    - role: "Co-Producer"
+      name: "Mary Maggio/Janet Rosen"
+      person_id: "pbp-marymaggiojanetrosen"
+    - role: "Co-Producer"
+      name: "Thomas Swayne"
+      person_id: "pbp-thomasswayne"
+    - role: "Co-Producer"
+      name: "Lawryn Lacroix"
+      person_id: "pbp-lawrynlacroix"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Cynthia Cahill"
+      person_id: "20184"
+    - role: "Stage Manager"
+      name: "Amanda Michaels"
+      person_id: "4190"
+    - role: "Assistant Stage Manager"
+      name: "Dack Justiz"
+      person_id: "pbp-dackjustiz"
+    - role: "Production Props Supervisor"
+      name: "Denise J. Grillo"
+      person_id: "pbp-denisejgrillo"
+  orchestra:
+    - instrument: "Drums"
+      performer: "Spencer Cohen"
+      person_id: "pbp-spencercohen"
+      chair: null
+    - instrument: "Piano"
+      performer: "Rebekah Bruce"
+      person_id: "pbp-rebekahbruce"
+      chair: null
+    - instrument: "Organ"
+      performer: "Rebekah Bruce"
+      person_id: "pbp-rebekahbruce"
+      chair: null
+    - instrument: "Electric Guitar"
+      performer: "JR Atkins"
+      person_id: "pbp-jratkins"
+      chair: null
+    - instrument: "Acoustic Guitar"
+      performer: "JR Atkins"
+      person_id: "pbp-jratkins"
+      chair: null
+    - instrument: "Banjo"
+      performer: "JR Atkins"
+      person_id: "pbp-jratkins"
+      chair: null
+    - instrument: "Electric Guitar"
+      performer: "Hank Heaven"
+      person_id: "pbp-hankheaven"
+      chair: null
+    - instrument: "Acoustic Guitar"
+      performer: "Hank Heaven"
+      person_id: "pbp-hankheaven"
+      chair: null
+    - instrument: "Mandolin"
+      performer: "Hank Heaven"
+      person_id: "pbp-hankheaven"
+      chair: null
+    - instrument: "Bass"
+      performer: "Brian Killeen"
+      person_id: "pbp-briankilleen"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -173,7 +513,7 @@ awards:
     result: "nominated"
     recipient: "Andrew Durand"
     recipient_type: "person"
-    person_id: null
+    person_id: "4692"
     productions:
       - "Dead Outlaw"
     production_ids:
@@ -188,7 +528,7 @@ awards:
     result: "nominated"
     recipient: "Jeb Brown"
     recipient_type: "person"
-    person_id: null
+    person_id: "54116"
     productions:
       - "Dead Outlaw"
     production_ids:
@@ -203,7 +543,7 @@ awards:
     result: "nominated"
     recipient: "Julia Knitel"
     recipient_type: "person"
-    person_id: null
+    person_id: "60979"
     productions:
       - "Dead Outlaw"
     production_ids:
@@ -218,7 +558,7 @@ awards:
     result: "nominated"
     recipient: "David Cromer"
     recipient_type: "person"
-    person_id: null
+    person_id: "21645"
     productions:
       - "Dead Outlaw"
     production_ids:
@@ -232,17 +572,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -271,7 +604,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2025-04-27 |
-| Previewed from | — |
+| Previewed from | 2025-04-12 |
+| Previews | unknown |
 | Closed | 2025-06-29 |
 | Performances | 73 |
 | Intermissions | unknown |
@@ -285,39 +619,126 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Band Leader; Jarrett | Jeb Brown |
+| Coroner Noguchi; Soldier; Posse; Gawker; James Patterson; Huckster; Delegate | Thom Sesma |
+| Elmer McCurdy | Andrew Durand |
+| George; Root; MacArthur; Sheriff; Gawker; Sonney; Delegate | Ken Marks |
+| Press 1; Helen; Maggie; Gawker; Huckster; Millicent; Delegate | Julia Knitel |
+| Press 3; Grampa; Conductor; Judge; Soldier; Posse; Coroner Johnson; Huckster; Dwain Esper; Delegate | Eddie Cooper |
+| Robber; Press 2; Sadie; Victim; Bartender; Army Bud; Soldier; Posse; Luke; Huckster; Andy Payne; Dan; Delegate | Trent Saunders |
+| Robber; Teamster; Charles; Bartender; Louis; Conductor; Soldier; Posse; Gawker; Charles Patterson; CC Pyle; Buyer; Delegate | Dashiell Eaves |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bandleader; Louis, Charles Patterson, etc.; George, Louis Sonney, etc. | Scott Stangland | Understudy/Swing |
+| Coroner Johnson, Dwain Esper, etc.; Andy Payne, etc. | Justin Gregory Lopez | Understudy/Swing |
+| Elmer McCurdy; Bandleader; Coroner Johnson, Dwain Esper, etc. | Max Sangerman | Understudy/Swing |
+| Elmer McCurdy; Louis, Charles Patterson, etc. | Noah Plomgren | Understudy/Swing |
+| George, Louis Sonney, etc.; Coroner Noguchi, etc. | Graham Stevens | Understudy/Swing |
+| Maggie, Millicent, etc. | Emily Fink | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Music Director | Myrna Conn |
+| Associate Music Director | Cynthia Meng |
+| Music Director | Rebekah Bruce |
+| Music Supervisor | Dean Sharenow |
+| Orchestrations & Arrangements | David Yazbek, Dean Sharenow, Erik Della Penna |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Choreographer | Katie Rose McLaughlin |
+| Associate Director | Ani Taj, Seth Sikes |
+| Choreographer | Ani Taj |
+| Director | David Cromer |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Costume Designer | Isabel Martin |
+| Assistant Set Designer | Samuel Vawter |
+| Associate Costume Designer | Sara Jean Tosetti |
+| Associate Lighting Designer | Aaron Tacy, Jackie Fox |
+| Associate Set Designer | Corey Umlauf, Joe Burt |
+| Associate Sound Designer | Owen Meadows |
+| Costume Design | Sarah Laux |
+| Hair, Wig & Makeup Design | J Jared Janas |
+| Lighting Design | Heather Gilbert |
+| Scenic Design | Arnulfo Maldonado |
+| Sound Design | Kai Harada |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Anabel Franklin |
+| Associate General Manager | Lisa Jaeger |
+| Casting | Peter Van Dam, The TRC Company |
+| Co-Producer | 42nd.Club/Aligned Theatricals, Audible, Barbara Chiodo/Adam Cohen, Brian Hedden, Craig Balsam/Richard Batchelder, Cue to Cue Productions, Douglas Denoff, GFOUR Productions, Hornos • Moellenberg, James Bolosh/Hillary Wyatt, James L Nederlander, James L. Walker, Jr., Jane Bergère/Willette and Manny Klausner, John Gore Organization, KFRJ Productions, Ken and Janet Schur, LLPR Productions/Patinogal, Lang Entertainment Group, Lawryn Lacroix, Marvin S. Rosen, Mary Maggio/Janet Rosen, Masquerade Partners, Merrie L. Davis/Tony Spinosa, Noah Eisenberg/Sue Drew, Robin Gorman Newman/Laurence Padgett Productions, Roy Furman, Stanley S. Shuman, The Broadway Investor’s Club/Eastern Standard Time, Thomas Swayne, Winkler &amp; Smalberg |
+| Company Manager | Michelle Tamagawa |
+| Digital Marketing | SINE Digital |
+| General Manager | Kate Egan |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | SpotCo |
+| Press Representative | Bailey Everett, Ellie Detweiler, Kendall Edwards, Rick Miramontez |
+| Producer | Lia Vollack Productions, Sonia Friedman Productions |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Dack Justiz |
+| Production Props Supervisor | Denise J. Grillo |
+| Production Stage Manager | Cynthia Cahill |
+| Stage Manager | Amanda Michaels |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Acoustic Guitar | Hank Heaven, JR Atkins |
+| Banjo | JR Atkins |
+| Bass | Brian Killeen |
+| Drums | Spencer Cohen |
+| Electric Guitar | Hank Heaven, JR Atkins |
+| Mandolin | Hank Heaven |
+| Organ | Rebekah Bruce |
+| Piano | Rebekah Bruce |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Arrangements | Rebekah Bruce |
+| Book | Itamar Moses |
+| Conception | David Yazbek |
+| Dance Captain | Emily Fink |
+| Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
+| General Management | Bespoke Theatricals |
+| Lap Steel | Hank Heaven |
+| MainBrain/Ableton Programmer | Chris Petti, Steven Tran |
+| Music & Lyrics | David Yazbek, Erik Della Penna |
+| Music Copyist | Nick Potocki |
+| Production Photographer | Matt Murphy |
+| Social Media | SpotCo |
+| Technical Supervisor | Hudson Theatrical Associates |
+| Vocals | Hank Heaven, JR Atkins, Rebekah Bruce |
 
 ## Box Office
 
@@ -362,18 +783,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

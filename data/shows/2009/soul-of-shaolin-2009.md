@@ -13,8 +13,8 @@ dates:
   opening: "2009-01-15"
   closing: "2009-01-31"
 counts:
-  previews: null
-  performances: 0
+  previews: 3
+  performances: 21
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -29,13 +29,308 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Performer"
+      performer: "Shaolin Temple Wushu Martial Artists"
+      person_id: "pbp-shaolintemplewushumartialartists"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hui Guang (young man)"
+      performer: "Yu Fei"
+      person_id: "pbp-yufei"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hui Guang (teenager)"
+      performer: "Dong Yingbo"
+      person_id: "pbp-dongyingbo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hui Guang (boy)"
+      performer: "Wang Sen"
+      person_id: "pbp-wangsen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Na Luo"
+      performer: "Zhang Zhigang"
+      person_id: "pbp-zhangzhigang"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abbot"
+      performer: "Bai Guojun"
+      person_id: "pbp-baiguojun"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hui Guang's Mother"
+      performer: "Wang Yazhi"
+      person_id: "pbp-wangyazhi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hui Guang's Mother (special appearance)"
+      performer: "Li Lin"
+      person_id: "pbp-lilin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jia Honglei"
+      person_id: "pbp-jiahonglei"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pan Fuynag"
+      person_id: "pbp-panfuynag"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Li Guanghui"
+      person_id: "pbp-liguanghui"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dong Xingfeng"
+      person_id: "pbp-dongxingfeng"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lu Shilei"
+      person_id: "pbp-lushilei"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Zhang Xinbo"
+      person_id: "pbp-zhangxinbo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Xia Haojie"
+      person_id: "pbp-xiahaojie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Li Panpan"
+      person_id: "pbp-lipanpan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wang Yanshuang"
+      person_id: "pbp-wangyanshuang"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Shi Zhendong"
+      person_id: "pbp-shizhendong"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Liu Weidong"
+      person_id: "pbp-liuweidong"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cai Kehe"
+      person_id: "pbp-caikehe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Yang Wei"
+      person_id: "pbp-yangwei"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Yang Xianyu"
+      person_id: "pbp-yangxianyu"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sun Shengli"
+      person_id: "pbp-sunshengli"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dong Junpeng"
+      person_id: "pbp-dongjunpeng"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "An Pukang"
+      person_id: "pbp-anpukang"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wang Xiaogang"
+      person_id: "pbp-wangxiaogang"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hou Yanjie"
+      person_id: "pbp-houyanjie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tian Yinan"
+      person_id: "pbp-tianyinan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wang Feihu"
+      person_id: "pbp-wangfeihu"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Liu Wancheng"
+      person_id: "pbp-liuwancheng"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Shang Yaofei"
+      person_id: "pbp-shangyaofei"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "Liu Tongbiao"
+      person_id: "pbp-liutongbiao"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Liu Tongbiao"
+      person_id: "pbp-liutongbiao"
+    - department: "direction"
+      role: "Executive Director"
+      name: "Xue Weijun"
+      person_id: "pbp-xueweijun"
+    - department: "direction"
+      role: "Director"
+      name: "Wang Zhenpeng"
+      person_id: "pbp-wangzhenpeng"
+    - department: "direction"
+      role: "Chief Martial Arts Director"
+      name: "Jiao Hongbo"
+      person_id: "pbp-jiaohongbo"
+    - department: "direction"
+      role: "Martial Arts Director"
+      name: "Jiang Dongxu"
+      person_id: "pbp-jiangdongxu"
+    - department: "direction"
+      role: "Martial Arts Director"
+      name: "Zhu Huayin"
+      person_id: "pbp-zhuhuayin"
+    - department: "direction"
+      role: "Shanghai Marketing Director"
+      name: "Wang Zaiping"
+      person_id: "pbp-wangzaiping"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Xie Tongmiao"
+      person_id: "pbp-xietongmiao"
+    - department: "design"
+      role: "Costume Design"
+      name: "Huang Gengying"
+      person_id: "pbp-huanggengying"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Song Tianjiao"
+      person_id: "pbp-songtianjiao"
+    - department: "design"
+      role: "Sound Design"
+      name: "Wu Feifei"
+      person_id: "pbp-wufeifei"
+    - department: "design"
+      role: "Sound Design"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Chen Meiping"
+      person_id: "pbp-chenmeiping"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joyce Liao"
+      person_id: "pbp-joyceliao"
+  producers:
+    - role: "Shanghai Producer"
+      name: "Wang Jingbo"
+      person_id: "pbp-wangjingbo"
+    - role: "Executive Producer"
+      name: "Fang Jun"
+      person_id: "pbp-fangjun"
+    - role: "Producer"
+      name: "Eastern Shanghai International Culture Film &amp; Television Group"
+      person_id: "pbp-easternshanghaiinternationalculturefilmamptelevisiongroup"
+    - role: "Producer"
+      name: "Nederlander Worldwide Productions"
+      person_id: "pbp-nederlanderworldwideproductions"
+    - role: "Executive Producer"
+      name: "Robert Nederlander, Jr."
+      person_id: "pbp-robertnederlanderjr"
+  crew:
+    - role: "Shanghai Production Manager"
+      name: "Fang Yongnian"
+      person_id: "pbp-fangyongnian"
   orchestra: []
   replacements: []
 box_office:
@@ -82,14 +377,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
   - "no-understudies"
 gaps:
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -125,8 +416,9 @@ Soul of Shaolin was a theatrical event presented on Broadway by Nederlander Worl
 | --- | --- |
 | Opened | 2009-01-15 |
 | Previewed from | 2009-01-13 |
+| Previews | 3 |
 | Closed | 2009-01-31 |
-| Performances | unknown |
+| Performances | 21 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Marquis Theatre, New York |
@@ -138,11 +430,49 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Abbot | Bai Guojun |
+| Ensemble | An Pukang |
+| Ensemble | Cai Kehe |
+| Ensemble | Dong Junpeng |
+| Ensemble | Dong Xingfeng |
+| Ensemble | Hou Yanjie |
+| Ensemble | Jia Honglei |
+| Ensemble | Li Guanghui |
+| Ensemble | Li Panpan |
+| Ensemble | Liu Wancheng |
+| Ensemble | Liu Weidong |
+| Ensemble | Lu Shilei |
+| Ensemble | Pan Fuynag |
+| Ensemble | Shang Yaofei |
+| Ensemble | Shi Zhendong |
+| Ensemble | Sun Shengli |
+| Ensemble | Tian Yinan |
+| Ensemble | Wang Feihu |
+| Ensemble | Wang Xiaogang |
+| Ensemble | Wang Yanshuang |
+| Ensemble | Xia Haojie |
+| Ensemble | Yang Wei |
+| Ensemble | Yang Xianyu |
+| Ensemble | Zhang Xinbo |
+| Hui Guang (boy) | Wang Sen |
+| Hui Guang (teenager) | Dong Yingbo |
+| Hui Guang (young man) | Yu Fei |
+| Hui Guang's Mother | Wang Yazhi |
+| Hui Guang's Mother (special appearance) | Li Lin |
+| Na Luo | Zhang Zhigang |
+| Performer | Shaolin Temple Wushu Martial Artists |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -150,19 +480,45 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Chief Martial Arts Director | Jiao Hongbo |
+| Choreographer | Liu Tongbiao |
+| Director | Liu Tongbiao, Wang Zhenpeng |
+| Executive Director | Xue Weijun |
+| Martial Arts Director | Jiang Dongxu, Zhu Huayin |
+| Shanghai Marketing Director | Wang Zaiping |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Lighting Designer | Joyce Liao |
+| Costume Design | Huang Gengying |
+| Lighting Design | Song Tianjiao |
+| Make-Up Design | Chen Meiping |
+| Scenic Design | Xie Tongmiao |
+| Sound Design | Keith Caggiano, Wu Feifei |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Eliran Murphy Group |
+| Chinese Marketing Consultant | Wei Zhou |
+| Executive Producer | Fang Jun, Robert Nederlander, Jr. |
+| General Manager | Donald B. Frantz, Laurie Brown, Town Square Productions |
+| Marketing Agency | Margery Singer Company |
+| Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver |
+| Producer | Eastern Shanghai International Culture Film &amp; Television Group, Nederlander Worldwide Productions |
+| Shanghai General Manager | Li Zhixiang |
+| Shanghai Producer | Wang Jingbo |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Shanghai Production Manager | Fang Yongnian |
 
 ## Orchestra
 
@@ -170,7 +526,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music | Zhou Chenglong |
+| Presenter | China on Broadway |
+| Production Coordinator | Danielle Rudess |
+| Production Supervisor | Mike Ward |
+| Stage Supervisor | Wang Zhenpeng |
 
 ## Box Office
 
@@ -203,15 +565,13 @@ The primary focus is on Hui Guang, who as an infant was separated from his mothe
 
 ## Data Gaps
 
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`
+Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-10-22"
-  closing: null
+  closing: "1931-11-01"
 counts:
   previews: null
   performances: 28
@@ -22,7 +22,7 @@ venues:
     - name: "Provincetown Playhouse"
       city: "New York"
       start: "1931-10-22"
-      end: null
+      end: "1931-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -198,6 +198,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Young Flint Bailey, 2nd"
+      performer: "Charles Bellin"
+      person_id: "15966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Trooper; Idaho Red"
+      performer: "Edwin Clare"
+      person_id: "28456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sue McCarty"
+      performer: "Julia McMahan"
+      person_id: "60993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Jack Bailey; Shadow"
+      performer: "Gibbs Penrose"
+      person_id: "40418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Bailey"
+      performer: "Charles P Thompson"
+      person_id: "16819"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,7 +241,17 @@ people:
       role: "director (staging)"
       name: "Shepard Traube"
       person_id: "99749"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Shepard Traube"
+      person_id: "99749"
+  producers:
+    - role: "Producer"
+      name: "Shepard Traube"
+      person_id: "99749"
+    - role: "Producer"
+      name: "Max Sonino"
+      person_id: "pbp-maxsonino"
   crew: []
   orchestra: []
   replacements: []
@@ -243,7 +288,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -273,12 +317,13 @@ sources:
 | --- | --- |
 | Opened | 1931-10-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-11-01 |
 | Performances | 28 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Provincetown Playhouse, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -289,14 +334,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Trooper | Edwin Clare |
+| A Trooper; Idaho Red | Edwin Clare |
 | Bob Ashworth | Lyle Blake |
 | Cal Smith | Louis Peters |
 | Capt. Jack Bailey | Gibbs Penrose |
+| Capt. Jack Bailey; Shadow | Gibbs Penrose |
 | Colonel Purdum | H S Wilson |
 | Flint Bailey | Cameron King |
 | Flint Bailey, 2nd | John Beal |
 | Gail Carlton (Bailey) | Barbara Pearson |
 | Gail Carlton (Bailey) | Ruth Gillmore |
+| George Bailey | Charles P Thompson |
 | George Bailey | Charles Thompson |
 | George Bailey, 2nd | Kermit Murdock |
 | Hannah Bailey | Dorothy Bordon |
@@ -309,8 +357,10 @@ No pre-Broadway engagement recorded.
 | Mord Bailey, 2nd | William Castle |
 | Mordecai Bailey | Charles Blake |
 | Rev. Mr. Ashworth | Graham Velsey |
+| Sue McCarty | Julia McMahan |
 | Sue McCarty | Julia McMahon |
 | Young Flint Bailey, 2nd | Charles Belin |
+| Young Flint Bailey, 2nd | Charles Bellin |
 | Young Jim Bailey | Jackie Kelk |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -318,6 +368,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -327,6 +381,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Shepard Traube |
 | director (staging) | Shepard Traube |
 
 ## Design
@@ -335,7 +390,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Max Sonino, Shepard Traube |
 
 ## Stage Crew
 
@@ -349,6 +406,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Talbot Jennings |
 | playwright | Talbot Jennings |
 
 ## Box Office
@@ -369,7 +427,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -1,0 +1,356 @@
+---
+schema_version: 2
+id: "pb-nowyouseemelive-2026-11-15"
+title: "Now You See Me Live"
+slug: "now-you-see-me-live-2026"
+aliases: []
+show_type: null
+production_type: "original"
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2026-11-11"
+  opening: "2026-11-11"
+  closing: "2027-01-03"
+counts:
+  previews: null
+  performances: 14
+  intermissions: null
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Al Hirschfeld Theatre"
+      city: "New York"
+      start: "2026-11-11"
+      end: "2027-01-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Gabriella Lester"
+      person_id: "pbp-gabriellalester"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Yollin Lee"
+      person_id: "pbp-yollinlee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James More"
+      person_id: "pbp-jamesmore"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Darcy Oake"
+      person_id: "21256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Matthew Pomeroy"
+      person_id: "pbp-matthewpomeroy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Special Guest"
+      performer: "Eden Choi"
+      person_id: "pbp-edenchoi"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Natasha Lamb"
+      person_id: "pbp-natashalamb"
+      covers: null
+      start: null
+      end: null
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "Creative Director"
+      name: "Ash Jacks McCready"
+      person_id: "pbp-ashjacksmccready"
+    - department: "direction"
+      role: "Staging Director"
+      name: "Ash Jacks McCready"
+      person_id: "pbp-ashjacksmccready"
+    - department: "direction"
+      role: "Creative Director"
+      name: "Kirsty White"
+      person_id: "pbp-kirstywhite"
+    - department: "direction"
+      role: "Illusion Director"
+      name: "Enzo Wenye"
+      person_id: "pbp-enzowenye"
+    - department: "direction"
+      role: "Illusion Director"
+      name: "Creative Magic Makers"
+      person_id: "pbp-creativemagicmakers"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Todd Hampton"
+      person_id: "pbp-toddhampton"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Isaac Ogilvie"
+      person_id: "pbp-isaacogilvie"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugo Mercier Bosseny"
+      person_id: "pbp-hugomercierbosseny"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Izzy Maywood"
+      person_id: "pbp-izzymaywood"
+    - department: "design"
+      role: "Special Effects Designer"
+      name: "Dale Norris"
+      person_id: "pbp-dalenorris"
+  producers:
+    - role: "Creative Producer"
+      name: "Simon Painter"
+      person_id: "100299"
+    - role: "Executive Producer"
+      name: "Tim Lawson"
+      person_id: "104961"
+    - role: "Associate Producer"
+      name: "Devin Trabant"
+      person_id: "pbp-devintrabant"
+  crew:
+    - role: "Production Manager"
+      name: "Isaac Ogilvie"
+      person_id: "pbp-isaacogilvie"
+    - role: "Production Stage Manager"
+      name: "Rachel A. Zucker"
+      person_id: "pbp-rachelazucker"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2026-11-15"
+  last_week: "2026-11-22"
+  weeks: 2
+  total_gross: 1287450
+  total_attendance: 18061
+  total_performances: 14
+  average_ticket: 71.28
+  average_capacity_pct: 81.4
+  best_week: "2026-11-22"
+  best_week_gross: 648118
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2026-11-15"
+      gross: 639332
+      attendance: 9469
+      capacity_pct: 85.4
+      performances: 6
+    - week: "2026-11-22"
+      gross: 648118
+      attendance: 8592
+      capacity_pct: 77.49
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
+flags:
+  - "no-wikipedia-match"
+  - "discovered-from-box-office"
+gaps:
+  - "Preview start is known but the number of previews is not recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Source material, adaptations and recordings are not imported yet."
+  - "No Tony Award nominations or wins recorded for this production."
+  - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
+  - "The closing date is the last week with a box-office report, not a verified closing date."
+sources:
+  - id: "playbill-weekly"
+    fields:
+      - "discovery"
+      - "venues"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
+---
+
+# Now You See Me Live
+
+*Original production · opened 11 November 2026 at the Al Hirschfeld Theatre, New York*
+
+## Run
+
+| Field | Value |
+| --- | --- |
+| Opened | 2026-11-11 |
+| Previewed from | 2026-11-11 |
+| Previews | unknown |
+| Closed | 2027-01-03 |
+| Performances | 14 |
+| Intermissions | unknown |
+| Runtime | unknown |
+| Broadway theatre | Al Hirschfeld Theatre, New York |
+| Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
+
+## Cast
+
+| Character | Performer |
+| --- | --- |
+| Performer | Darcy Oake |
+| Performer | Gabriella Lester |
+| Performer | James More |
+| Performer | Matthew Pomeroy |
+| Special Guest | Eden Choi |
+| Unnamed role | Yollin Lee |
+
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Natasha Lamb | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+| Role | Person |
+| --- | --- |
+| Creative Director | Ash Jacks McCready, Kirsty White |
+| Illusion Director | Creative Magic Makers, Enzo Wenye |
+| Resident Director | Todd Hampton |
+| Staging Director | Ash Jacks McCready |
+| Technical Director | Isaac Ogilvie |
+
+## Design
+
+| Role | Person |
+| --- | --- |
+| Lighting Designer | Hugo Mercier Bosseny |
+| Sound Designer | Izzy Maywood |
+| Special Effects Designer | Dale Norris |
+
+## Producing and Management
+
+| Role | Person |
+| --- | --- |
+| Advertising and Marketing | AKA |
+| Associate Producer | Devin Trabant |
+| Company Manager | Michelle Tamagawa |
+| Creative Producer | Simon Painter |
+| Executive Producer | Tim Lawson |
+| New York Engagement Press Representative | Aperture Public Relations |
+| Press Representative | Faith Maciolek, Heath Schwartz, Michelle Farabaugh, Reya Mosby |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
+| Production Manager | Isaac Ogilvie |
+| Production Stage Manager | Rachel A. Zucker |
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+| Role | Person |
+| --- | --- |
+| Additional Music | Evan Duffy |
+| Based on the Lionsgate Motion Picture and Characters Created By | Boaz Yakin, Edward Ricourt |
+| Co-Creator | Adam Trent, Simon Painter |
+| Creative Consultant | Jenefer Brown |
+| General Management | Dave Stinson, Icon Live, Kristy Maple |
+| National Publicty | DKC |
+| New York Engagement Manager | Alchemy Production Group LLC |
+| New York Technical Production | Juniper Street Productions |
+| President of Global Products & Experiences, Lionsgate | Jenefer Brown |
+| Produced in collaboration with | Lionsgate |
+| Production Consultant | Travis Pigman |
+| Production Photographer | Jeremy Daniel |
+
+## Box Office
+
+| Field | Value |
+| --- | --- |
+| Reported weeks | 2 |
+| First report | 2026-11-15 |
+| Last report | 2026-11-22 |
+| Total gross | $1,287,450 |
+| Paid attendance | 18,061 |
+| Reported performances | 14 |
+| Average ticket | $71.28 |
+| Average capacity | 81.4% |
+| Best week | 2026-11-22 · $648,118 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+
+## Awards
+
+No Tony Award nominations or wins recorded for this production.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- Preview start is known but the number of previews is not recorded.
+- No orchestra players or instruments recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Source material, adaptations and recordings are not imported yet.
+- No Tony Award nominations or wins recorded for this production.
+- This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
+- The closing date is the last week with a box-office report, not a verified closing date.
+
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
+
+## Sources
+
+- `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

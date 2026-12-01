@@ -240,6 +240,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marishka Tarasov"
+      performer: "Tamara"
+      person_id: "pbp-tamara"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Reporter"
+      performer: "Al H Downing"
+      person_id: "1594"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -256,8 +270,16 @@ people:
       role: "composer"
       name: "Richard A Whiting"
       person_id: "92455"
+    - department: "music"
+      role: "Musical Director"
+      name: "John L McManus"
+      person_id: "57928"
     - department: "direction"
       role: "director (staging)"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "direction"
+      role: "Staging"
       name: "Oscar Hammerstein II"
       person_id: "86224"
     - department: "design"
@@ -268,10 +290,24 @@ people:
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
       name: "Laurence Schwab"
       person_id: "65142"
+    - role: "Producer"
+      name: "Laurence Schwab"
+      person_id: "65142"
+    - role: "Producer"
+      name: "Frank Mandel"
+      person_id: "35716"
   crew: []
   orchestra: []
   replacements: []
@@ -337,6 +373,7 @@ sources:
 | --- | --- |
 | Opened | 1931-09-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-09-19 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -355,6 +392,7 @@ No pre-Broadway engagement recorded.
 | A Judge | Edward Walters |
 | A Nurse | Rae Powell |
 | A Reporter | Al Downing |
+| A Reporter | Al H Downing |
 | Andy Bradford | Don Tomkins |
 | Anita Allen | Vera Marsh |
 | Digger Watkins | Robert Randall |
@@ -368,6 +406,7 @@ No pre-Broadway engagement recorded.
 | Joe Butler | David Hutcheson |
 | Marie Sinnot | Lilian Bond |
 | Marishka Tarasov | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Marishka Tarasov | Tamara |
 | Michael Byrne | Peter Higgins |
 | Miner | Clair Kramer |
 | Miner | Gus Howard |
@@ -389,10 +428,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | John L McManus |
 | composer | Richard A Whiting |
 | lyricist | Oscar Hammerstein II |
 | musical director | John McManus |
@@ -401,12 +445,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Oscar Hammerstein II |
 | director (staging) | Oscar Hammerstein II |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kiviette |
+| Scenic Design | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
@@ -414,6 +461,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Frank Mandel, Laurence Schwab |
 | producer | Laurence Schwab |
 
 ## Stage Crew
@@ -428,6 +476,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Laurence Schwab, Oscar Hammerstein II |
+| Dances | Bobby Connolly |
+| Lyrics | Oscar Hammerstein II |
+| Music | Richard A Whiting |
 | bookwriter | Laurence Schwab |
 
 ## Box Office

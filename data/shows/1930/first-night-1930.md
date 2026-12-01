@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-11-26"
-  closing: null
+  closing: "1931-02-01"
 counts:
   previews: null
   performances: 86
@@ -22,7 +22,7 @@ venues:
     - name: "Eltinge 42nd Street Theatre"
       city: "New York"
       start: "1930-11-26"
-      end: null
+      end: "1931-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -205,6 +205,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sharpe; First Reporter"
+      performer: "Spencer Kimbell"
+      person_id: "100683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Connelly"
+      performer: "Louise Miller"
+      person_id: "69557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kerr"
+      performer: "Phillip M Sheridan"
+      person_id: "89920"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,10 +234,17 @@ people:
       role: "director (staging)"
       name: "Milton Stiefel"
       person_id: "80150"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Stiefel"
+      person_id: "80150"
   producers:
     - role: "producer"
       name: "Richard Herndon"
       person_id: "92815"
+    - role: "Producer"
+      name: "Richard G Herndon"
+      person_id: "92740"
   crew: []
   orchestra: []
   replacements: []
@@ -253,7 +281,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -283,12 +310,13 @@ sources:
 | --- | --- |
 | Opened | 1930-11-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-02-01 |
 | Performances | 86 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Eltinge 42nd Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -303,6 +331,7 @@ No pre-Broadway engagement recorded.
 | Berg | Jack Clifford |
 | Betty | Ronnee Madson |
 | Connelly | Louis E Miller |
+| Connelly | Louise Miller |
 | Convict | Perry Norman |
 | Frank Pisano | Harold Huber |
 | George | Richard N Gregg |
@@ -314,11 +343,13 @@ No pre-Broadway engagement recorded.
 | Joan Reid | Emily Graham |
 | Joe | Tom Burton |
 | Kerr | Phil M Sheridan |
+| Kerr | Phillip M Sheridan |
 | Larry | Walter Powers |
 | Rizzo | Salvatore Zito |
 | Robert Martin | Henry Wadsworth |
 | Second Reporter | Britton Diller |
 | Sharpe | Spencer Kimbell |
+| Sharpe; First Reporter | Spencer Kimbell |
 | Stanley Reid | Donald Blackwell |
 | The Duke | Wallace Widdecombe |
 | Third Reporter | Frank Stringfellow |
@@ -330,6 +361,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -338,6 +373,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Stiefel |
 | director (staging) | Milton Stiefel |
 
 ## Design
@@ -348,6 +384,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Richard G Herndon |
 | producer | Richard Herndon |
 
 ## Stage Crew
@@ -362,6 +399,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frederick Rath |
 | playwright | Frederick Rath |
 
 ## Box Office
@@ -382,7 +420,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

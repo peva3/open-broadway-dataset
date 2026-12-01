@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1952-12-18"
       end: "1953-05-30"
@@ -150,6 +150,10 @@ people:
       role: "director (staging)"
       name: "Lillian Hellman"
       person_id: "67412"
+    - department: "direction"
+      role: "Staging"
+      name: "Lillian Hellman"
+      person_id: "67412"
     - department: "design"
       role: "costume designer"
       name: "Anna Hill Johnstone"
@@ -162,11 +166,29 @@ people:
       role: "assistant scenic designer"
       name: "Ralph Holmes"
       person_id: "91084"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ralph Holmes"
+      person_id: "91084"
   producers:
     - role: "producer"
       name: "Kermit Bloomgarden"
       person_id: "63551"
     - role: "associate producer"
+      name: "Peter Glenn"
+      person_id: "89172"
+    - role: "Producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Associate Producer"
       name: "Peter Glenn"
       person_id: "89172"
   crew:
@@ -176,6 +198,12 @@ people:
     - role: "production stage manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "Production Stage Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Assistant Stage Manager"
+      name: "Gordon Russell"
+      person_id: "41345"
   orchestra: []
   replacements: []
 box_office:
@@ -234,7 +262,7 @@ sources:
 
 # The Children's Hour
 
-*Revival play · opened 18 December 1952 at the Walter Kerr Theatre, New York*
+*Revival play · opened 18 December 1952 at the Coronet Theatre, New York*
 
 ## Summary
 
@@ -247,11 +275,12 @@ The play was first staged on Broadway at the Maxine Elliott Theatre in 1934, pro
 | --- | --- |
 | Opened | 1952-12-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-05-30 |
 | Performances | 189 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -285,6 +314,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -293,12 +326,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lillian Hellman |
 | director (staging) | Lillian Hellman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Ralph Holmes |
+| Costume Design | Anna Hill Johnstone |
+| Scenic Design | Howard Bay |
 | assistant scenic designer | Ralph Holmes |
 | costume designer | Anna Hill Johnstone |
 | scenic designer | Howard Bay |
@@ -307,6 +344,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Peter Glenn |
+| Business Manager | Jack Schlissel |
+| Press Representative | Frank Goodman, Richard Maney |
+| Producer | Kermit Bloomgarden |
 | associate producer | Peter Glenn |
 | business manager | Jack Schlissel |
 | press representative | Richard Maney |
@@ -316,6 +357,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Gordon Russell |
+| Production Stage Manager | Jose Véga |
 | assistant stage manager | Gordon Russell |
 | production stage manager | Jose Véga |
 
@@ -327,6 +370,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Del Hughes |
+| Radio and TV Representative | Maxine Keith |
+| Writer | Lillian Hellman |
 | playwright | Lillian Hellman |
 | production supervisor | Del Hughes |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

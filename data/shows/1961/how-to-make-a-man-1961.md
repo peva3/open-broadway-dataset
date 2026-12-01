@@ -135,12 +135,58 @@ people:
       start: null
       end: null
       note: null
+    - character: "First Counsel"
+      performer: "David Durston"
+      person_id: "99416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Delivery Man; Announcer; Second Counsel"
+      performer: "Scott Hale"
+      person_id: "98985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beer Robot; Second Legal Robot"
+      performer: "Pepi Krisch"
+      person_id: "88799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albert"
+      performer: "Peter L Marshall"
+      person_id: "89283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ava; How-2 Co. Operator; Miss Jenkins"
+      performer: "Monica May"
+      person_id: "81662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All Voices; Commentator; Trial Commentators"
+      performer: "Allen Swift"
+      person_id: "3822"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Eddie Bracken"
+      person_id: "26694"
+    - department: "direction"
+      role: "Director"
       name: "Eddie Bracken"
       person_id: "26694"
     - department: "design"
@@ -151,6 +197,14 @@ people:
       role: "scenic designer"
       name: "Harry Horner"
       person_id: "44060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Thompson"
+      person_id: "36014"
   producers:
     - role: "producer"
       name: "Jerome Rudolph"
@@ -158,11 +212,26 @@ people:
     - role: "producer (by arrangement with)"
       name: "Morgan Wilson"
       person_id: "81818"
+    - role: "Producer"
+      name: "Dick Randall"
+      person_id: "pbp-dickrandall"
+    - role: "Producer"
+      name: "Jerome Rudolph"
+      person_id: "54838"
+    - role: "Producer"
+      name: "Play Producers, Inc."
+      person_id: "pbp-playproducersinc"
   crew:
     - role: "production stage manager"
       name: "Doris S Einstein"
       person_id: "24746"
     - role: "stage manager"
+      name: "Edward Julien"
+      person_id: "28029"
+    - role: "Production Stage Manager"
+      name: "Doris S Einstein"
+      person_id: "24746"
+    - role: "Stage Manager"
       name: "Edward Julien"
       person_id: "28029"
   orchestra: []
@@ -228,6 +297,7 @@ sources:
 | --- | --- |
 | Opened | 1961-02-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-02-11 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -243,13 +313,19 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Delivery Man; Announcer; Second Counsel | Scott Hale |
 | Abe | Charles Pursell |
 | Adam | Michael Dunn |
 | Adolph | John Schon |
 | Albert | Pete Marshall |
+| Albert | Peter L Marshall |
 | All Voices | Allen Swift |
+| All Voices; Commentator; Trial Commentators | Allen Swift |
 | Anson Lee | Erik Rhodes |
+| Ava; How-2 Co. Operator; Miss Jenkins | Monica May |
 | Beer Robot | Pepi Krisch |
+| Beer Robot; Second Legal Robot | Pepi Krisch |
+| First Counsel | David Durston |
 | First Counsel | David Durston |
 | Gardener Robot | Alois Sapik |
 | Gordon Knight | Tommy Noonan |
@@ -265,6 +341,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -273,12 +353,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eddie Bracken |
 | director | Eddie Bracken |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Scenic Design | Harry Horner |
 | costume designer | Frank Thompson |
 | scenic designer | Harry Horner |
 
@@ -286,6 +369,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | George Ross |
+| Producer | Dick Randall, Jerome Rudolph, Play Producers, Inc. |
 | press representative | George Ross |
 | producer | Jerome Rudolph |
 | producer (by arrangement with) | Morgan Wilson |
@@ -294,6 +379,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Doris S Einstein |
+| Stage Manager | Edward Julien |
 | production stage manager | Doris S Einstein |
 | stage manager | Edward Julien |
 
@@ -305,6 +392,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a story by | Clifford Simak |
+| Electronic Sound Composition | Bruce Haack |
+| Produced by Arrangement with | Jay Garon, Morgan Wilson, Spice Wood Enterprises |
+| Writer | William Welch |
 | playwright | William Welch |
 
 ## Box Office

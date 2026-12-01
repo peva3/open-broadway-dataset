@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-03-09"
   opening: "1978-03-14"
   closing: "1978-03-26"
 counts:
-  previews: null
+  previews: 5
   performances: 16
   intermissions: 0
 runtime_minutes: null
@@ -72,7 +72,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Ruth; Tillie"
+      performer: "Lolly Boroff"
+      person_id: "68452"
+      covers: null
+      start: null
+      end: null
+    - character: "Janice Vickery"
+      performer: "Jill Caryn"
+      person_id: "55370"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -80,10 +92,18 @@ people:
       role: "composer (incidental music)"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Richard Peaslee"
+      person_id: "93038"
     - department: "direction"
       role: "director"
       name: "A J Antoon"
       person_id: "229"
+    - department: "direction"
+      role: "Director"
+      name: "AJ Antoon"
+      person_id: "409"
     - department: "design"
       role: "lighting designer"
       name: "Ian Calderon"
@@ -92,6 +112,18 @@ people:
       role: "scenic designer"
       name: "Peter Harvey"
       person_id: "89213"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Harvey"
+      person_id: "89213"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peter Harvey"
+      person_id: "89213"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ian Calderon"
+      person_id: "47902"
   producers:
     - role: "producer"
       name: "Nancy Rosenthal"
@@ -99,8 +131,23 @@ people:
     - role: "associate producer"
       name: "\"ii\" William King"
       person_id: "110999"
+    - role: "Producer"
+      name: "Courtney Burr"
+      person_id: "19901"
+    - role: "Producer"
+      name: "Nancy Rosenthal"
+      person_id: "83584"
+    - role: "Associate Producer"
+      name: "William King"
+      person_id: "pbp-williamking"
+    - role: "Associate Producer"
+      name: "Charles Blum"
+      person_id: "pbp-charlesblum"
   crew:
     - role: "production stage manager"
+      name: "Murray Gitlin"
+      person_id: "83035"
+    - role: "Production Stage Manager"
       name: "Murray Gitlin"
       person_id: "83035"
   orchestra: []
@@ -134,11 +181,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -173,7 +217,8 @@ The play centers on a project for a science fair and the family life of the prot
 | Field | Value |
 | --- | --- |
 | Opened | 1978-03-14 |
-| Previewed from | — |
+| Previewed from | 1978-03-09 |
+| Previews | 5 |
 | Closed | 1978-03-26 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -200,24 +245,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Janice Vickery | Jill Caryn | Understudy/Swing |
+| Ruth; Tillie | Lolly Boroff | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Richard Peaslee |
 | composer (incidental music) | Richard Peaslee |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | AJ Antoon |
 | director | A J Antoon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Peter Harvey |
+| Lighting Design | Ian Calderon |
+| Scenic Design | Peter Harvey |
 | lighting designer | Ian Calderon |
 | scenic designer | Peter Harvey |
 
@@ -225,6 +282,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Associate Producer | Charles Blum, William King |
+| General Manager | Jerry Arrow |
+| General Press Representative | Max Eisen |
+| Press Representative | Barbara Glenn |
+| Producer | Courtney Burr, Nancy Rosenthal |
 | advertising | Lawrence Weiner And Associates |
 | associate producer | "ii" William King |
 | general manager | Jerry Arrow |
@@ -236,6 +299,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Murray Gitlin |
 | production stage manager | Murray Gitlin |
 
 ## Orchestra
@@ -246,6 +310,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Crew | Blossom Horowitz |
+| Writer | Paul Zindel |
 | playwright | Paul Zindel |
 | production associate | Blossom Horowitz |
 | theatre owner / operator | David J Cogan |
@@ -269,15 +335,13 @@ Shy Matilda Hunsdorfer, nicknamed Tillie, prepares an experiment involving marig
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

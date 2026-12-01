@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-03-30"
   opening: "2004-04-26"
   closing: "2004-07-11"
 counts:
-  previews: null
+  previews: 32
   performances: 88
   intermissions: 0
 runtime_minutes: null
@@ -142,7 +142,49 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "George Murchison; Joseph Asagai"
+      performer: "Lawrence Ballard"
+      person_id: "65247"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobo; Walter Lee Younger"
+      performer: "Billy Eugene Jones"
+      person_id: "11507"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobo; George Murchison; Joseph Asagai; Moving Men"
+      performer: "Cyrus Farmer"
+      person_id: "20287"
+      covers: null
+      start: null
+      end: null
+    - character: "Karl Lindner"
+      performer: "Martin Kildare"
+      person_id: "75289"
+      covers: null
+      start: null
+      end: null
+    - character: "Lena Younger"
+      performer: "Greta Oglesby"
+      person_id: "pbp-gretaoglesby"
+      covers: null
+      start: null
+      end: null
+    - character: "Travis Younger"
+      performer: "Aaron Pannell"
+      person_id: "493"
+      covers: null
+      start: null
+      end: null
+    - character: "Beneatha Younger; Ruth Younger"
+      performer: "Heather Alicia Simms"
+      person_id: "44844"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -150,6 +192,10 @@ people:
       role: "composer (incidental music)"
       name: "Dwight Andrews"
       person_id: "25966"
+    - department: "music"
+      role: "Composer"
+      name: "Dwight D Andrews"
+      person_id: "25972"
     - department: "direction"
       role: "director"
       name: "Kenny Leon"
@@ -162,6 +208,18 @@ people:
       role: "assistant to the director"
       name: "Rajendra Ramoon Maharaj"
       person_id: "90984"
+    - department: "direction"
+      role: "Director"
+      name: "Kenny Leon"
+      person_id: "63500"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Patdro Harris"
+      person_id: "86891"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Eric Schnall"
+      person_id: "31247"
     - department: "design"
       role: "associate costume designer"
       name: "Austin K Sanderson"
@@ -202,6 +260,50 @@ people:
       role: "assistant costume designer"
       name: "Valerie Marcus Ramshur"
       person_id: "106616"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Austin K Sanderson"
+      person_id: "7786"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Anne McMills"
+      person_id: "5871"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Charles Corcoran"
+      person_id: "16117"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Carl Casella"
+      person_id: "14242"
   producers:
     - role: "producer"
       name: "Barbara Whitman"
@@ -209,6 +311,45 @@ people:
     - role: "associate producer"
       name: "Eric Schnall"
       person_id: "31247"
+    - role: "Associate Producer"
+      name: "Eric Schnall"
+      person_id: "31247"
+    - role: "Producer"
+      name: "David Binder"
+      person_id: "pbp-davidbinder"
+    - role: "Producer"
+      name: "Vivek J. Tiwary"
+      person_id: "pbp-vivekjtiwary"
+    - role: "Producer"
+      name: "Susan Batson"
+      person_id: "102027"
+    - role: "Producer"
+      name: "Carl Rumbaugh"
+      person_id: "pbp-carlrumbaugh"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Jayne Baron Sherman"
+      person_id: "pbp-jaynebaronsherman"
+    - role: "Producer"
+      name: "Dede Harris"
+      person_id: "pbp-dedeharris"
+    - role: "Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
+    - role: "Producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+    - role: "Producer"
+      name: "Cynthia Stroum"
+      person_id: "pbp-cynthiastroum"
+    - role: "Associate Producer"
+      name: "Brian Savelson"
+      person_id: "pbp-briansavelson"
+    - role: "Associate Producer"
+      name: "Hal Goldberg"
+      person_id: "42891"
   crew:
     - role: "production manager"
       name: "Gene O'Donovan"
@@ -217,6 +358,18 @@ people:
       name: "Michael Brunner"
       person_id: "78496"
     - role: "stage manager"
+      name: "Narda Alcorn"
+      person_id: "83699"
+    - role: "Production Manager"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Michael Brunner"
+      person_id: "78496"
+    - role: "Stage Manager"
       name: "Narda Alcorn"
       person_id: "83699"
   orchestra: []
@@ -384,11 +537,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -426,7 +576,8 @@ A Raisin in the Sun is a play by Lorraine Hansberry that debuted on Broadway in 
 | Field | Value |
 | --- | --- |
 | Opened | 2004-04-26 |
-| Previewed from | — |
+| Previewed from | 2004-03-30 |
+| Previews | 32 |
 | Closed | 2004-07-11 |
 | Performances | 88 |
 | Intermissions | 0 |
@@ -463,18 +614,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beneatha Younger; Ruth Younger | Heather Alicia Simms | Understudy/Swing |
+| Bobo; George Murchison; Joseph Asagai; Moving Men | Cyrus Farmer | Understudy/Swing |
+| Bobo; Walter Lee Younger | Billy Eugene Jones | Understudy/Swing |
+| George Murchison; Joseph Asagai | Lawrence Ballard | Understudy/Swing |
+| Karl Lindner | Martin Kildare | Understudy/Swing |
+| Lena Younger | Greta Oglesby | Understudy/Swing |
+| Travis Younger | Aaron Pannell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Dwight D Andrews |
 | composer (incidental music) | Dwight Andrews |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Patdro Harris |
+| Director | Kenny Leon |
+| Director of Marketing | Eric Schnall |
 | assistant to the director | Rajendra Ramoon Maharaj |
 | choreographer | Patdro Harris |
 | director | Kenny Leon |
@@ -483,6 +650,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Jason Lyons |
+| Assistant Set Designer | Charles Corcoran |
+| Assistant Sound Designer | Carl Casella |
+| Associate Costume Designer | Austin K Sanderson |
+| Associate Lighting Designer | Anne McMills |
+| Costume Design | Paul Tazewell |
+| Hair Design | Charles G LaPointe |
+| Lighting Design | Brian MacDevitt |
+| Scenic Design | Thomas Lynch |
+| Sound Design | T Richard Fitzgerald |
+| Wig Design | Charles G LaPointe |
 | assistant costume designer | Valerie Marcus Ramshur |
 | assistant lighting designer | Jason Lyons |
 | assistant scenic designer | Charles Corcoran |
@@ -498,6 +676,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Brian Savelson, Eric Schnall, Hal Goldberg |
+| Casting | James Calleri |
+| Company Manager | Eric Muratalla |
+| General Manager | Lisa M Poyer, Robert Cole |
+| General Press Representative | The Publicity Office |
+| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski |
+| Producer | Arielle Tepper, Barbara Whitman, Carl Rumbaugh, Cynthia Stroum, David Binder, Dede Harris, Jayne Baron Sherman, Ruth Hendel, Susan Batson, Vivek J. Tiwary |
 | advertising | Inc. Spotco |
 | associate producer | Eric Schnall |
 | business development | Gary Kaplan |
@@ -511,6 +697,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions, Gene O'Donovan |
+| Production Stage Manager | Michael Brunner |
+| Stage Manager | Narda Alcorn |
 | production manager | Gene O'Donovan |
 | production stage manager | Michael Brunner |
 | stage manager | Narda Alcorn |
@@ -523,6 +712,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Kate Wilson |
+| Dramaturg | Michael Friedman |
+| Photographer | Joan Marcus |
+| Playwright | Lorraine Hansberry |
+| Technical Supervisor | Aurora Productions |
+| Vocal Coach | Kate Wilson |
 | dialect and vocal coach | Kate Wilson |
 | dramaturg | Michael Friedman |
 | playwright | Lorraine Hansberry |
@@ -575,13 +770,9 @@ Walter is oblivious to the stark contrast between George and Joseph: his pursuit
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

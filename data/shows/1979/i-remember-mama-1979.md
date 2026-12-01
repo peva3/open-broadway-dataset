@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-04-26"
   opening: "1979-05-31"
   closing: "1979-09-02"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1979-05-31"
       end: "1979-09-02"
@@ -240,7 +240,87 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mr. McGuire"
+      performer: "Richard Ensslen"
+      person_id: "92696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steiner Street Neighbor"
+      performer: "Daniel Joel"
+      person_id: "20960"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mr. McGuire"
+      performer: "Austin Colyer"
+      person_id: "7779"
+      covers: null
+      start: null
+      end: null
+    - character: "Uncle Chris"
+      performer: "Richard Ensslen"
+      person_id: "92696"
+      covers: null
+      start: null
+      end: null
+    - character: "Nils"
+      performer: "Daniel Harnett"
+      person_id: "20941"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Sigrid"
+      performer: "Sigrid Heath"
+      person_id: "100235"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Jenny"
+      performer: "Myvanwy Jenn"
+      person_id: "83237"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Trina; Dame Sybil Fitzgibbons"
+      performer: "Janet McCall"
+      person_id: "52909"
+      covers: null
+      start: null
+      end: null
+    - character: "Dagmar"
+      performer: "Marisa Morell"
+      person_id: "74263"
+      covers: null
+      start: null
+      end: null
+    - character: "Papa"
+      performer: "Stan Page"
+      person_id: "100800"
+      covers: null
+      start: null
+      end: null
+    - character: "Katrine"
+      performer: "Kristen Vigard"
+      person_id: "64145"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Thorkelson"
+      performer: "Arthur Whitfield"
+      person_id: "7391"
+      covers: null
+      start: null
+      end: null
+    - character: "Christine; Johanne"
+      performer: "Elissa Wolfe"
+      person_id: "29460"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -264,12 +344,36 @@ people:
       role: "dance music arranger"
       name: "Uel Wade"
       person_id: "106385"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Robert Stanley"
+      person_id: "94835"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Jay Blackton"
+      person_id: "53245"
     - department: "direction"
       role: "director"
       name: "Cy Feuer"
       person_id: "20160"
     - department: "direction"
       role: "choreographer (musical staging)"
+      name: "Danny Daniels"
+      person_id: "21155"
+    - department: "direction"
+      role: "Director"
+      name: "Cy Feuer"
+      person_id: "20160"
+    - department: "direction"
+      role: "Musical Staging"
       name: "Danny Daniels"
       person_id: "21155"
     - department: "design"
@@ -288,11 +392,40 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer"
       name: "Hildy Parks"
       person_id: "47057"
     - role: "producer (co-producer)"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "Co-Producer"
       name: "Roy A Somlyo"
       person_id: "96474"
   crew:
@@ -302,8 +435,26 @@ people:
     - role: "stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
+    - role: "Stage Manager"
+      name: "Robert Bennett"
+      person_id: "93759"
+    - role: "Assistant Stage Manager"
+      name: "Christopher Cohen"
+      person_id: "18041"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Grace Keagy"
+      person_id: "41581"
+      character: "Aunt Jenny"
+    - role: "Replacement Performer"
+      name: "Bjarne Buchtrup"
+      person_id: "11673"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Elissa Wolfe"
+      person_id: "29460"
+      character: "Johanne"
 box_office:
   source: null
   first_week: null
@@ -333,11 +484,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -361,7 +510,7 @@ sources:
 
 # I Remember Mama
 
-*Original musical · opened 31 May 1979 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 31 May 1979 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -372,12 +521,13 @@ I Remember Mama is a musical with a book by Thomas Meehan, lyrics by Martin Char
 | Field | Value |
 | --- | --- |
 | Opened | 1979-05-31 |
-| Previewed from | — |
+| Previewed from | 1979-04-26 |
+| Previews | unknown |
 | Closed | 1979-09-02 |
 | Performances | 108 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -402,11 +552,13 @@ No pre-Broadway engagement recorded.
 | Lucie | Janet McCall |
 | Mama | Liv Ullmann |
 | Mr. McGuire | Dick Ensslen |
+| Mr. McGuire | Richard Ensslen |
 | Mr. Thorkelson | Armin Shimerman |
 | Nils | Ian Ziering |
 | Nurse | Sigrid Heath |
 | Papa | George Hearn |
 | Steiner Street Neighbor | Daniel Harnett |
+| Steiner Street Neighbor | Daniel Joel |
 | Steiner Street Neighbor | Danny Joel |
 | Steiner Street Neighbor | Elissa Wolfe |
 | Steiner Street Neighbor | Frank Pietri |
@@ -423,12 +575,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aunt Jenny | Myvanwy Jenn | Understudy/Swing |
+| Aunt Sigrid | Sigrid Heath | Understudy/Swing |
+| Aunt Trina; Dame Sybil Fitzgibbons | Janet McCall | Understudy/Swing |
+| Christine; Johanne | Elissa Wolfe | Understudy/Swing |
+| Dagmar | Marisa Morell | Understudy/Swing |
+| Katrine | Kristen Vigard | Understudy/Swing |
+| Mr. McGuire | Austin Colyer | Understudy/Swing |
+| Mr. Thorkelson | Arthur Whitfield | Understudy/Swing |
+| Nils | Daniel Harnett | Understudy/Swing |
+| Papa | Stan Page | Understudy/Swing |
+| Uncle Chris | Richard Ensslen | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aunt Jenny | Grace Keagy | Replacement Performer |
+| Ensemble | Bjarne Buchtrup | Replacement Performer |
+| Johanne | Elissa Wolfe | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Robert Stanley |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | Jay Blackton |
+| Vocal Arrangements | Jay Blackton |
 | assistant conductor | Robert Stanley |
 | dance music arranger | Uel Wade |
 | lyricist | Martin Charnin |
@@ -439,6 +615,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cy Feuer |
+| Musical Staging | Danny Daniels |
 | choreographer (musical staging) | Danny Daniels |
 | director | Cy Feuer |
 
@@ -446,6 +624,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | J Roy Helland |
+| Lighting Design | Roger Morgan |
+| Scenic Design | David Mitchell |
+| Sound Design | Otts Munderloh |
 | costume designer | Theoni V Aldredge |
 | hair designer | J Roy Helland |
 | scenic designer | David Mitchell |
@@ -455,6 +638,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Meg Simon |
+| Co-Producer | Roy A Somlyo |
+| Company Manager | Charles Willard |
+| General Press Representative | David Powers |
+| Producer | Alexander H Cohen, Hildy Parks |
 | advertising | Ash  LeDonne |
 | casting | Meg Simon |
 | company manager | Charles Willard |
@@ -466,6 +655,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Christopher Cohen |
+| Stage Manager | Robert Bennett |
 | assistant stage manager | Christopher Cohen |
 | stage manager | "i" Robert Bennett |
 
@@ -477,6 +668,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional lyrics | Raymond Jessel |
+| Animal Trainer | Steve McAuliffe |
+| Based On Stories | Kathryn Forbes |
+| Based on the play "I Remember Mama" | John Van+Druten |
+| Book | Thomas Meehan |
+| Dance Arrangements | Allen Cohen, Jay Blackton, Uel Wade |
+| Lyrics | Martin Charnin |
+| Music | Richard Rodgers |
+| Music Contractor | John Monaco |
+| Photographer | Martha Swope |
+| Production Supervisor | Jerry Adler |
+| Technical Coordinator | Arthur P Siccardi |
 | bookwriter | Thomas Meehan |
 | music contractor | John Monaco |
 | production photographer | Martha Swope |
@@ -504,8 +707,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -513,7 +715,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

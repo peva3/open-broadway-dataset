@@ -108,12 +108,23 @@ people:
       role: "director"
       name: "Jacques Deval"
       person_id: "51016"
+    - department: "direction"
+      role: "Director"
+      name: "Jacques Deval"
+      person_id: "51016"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Jacques Chambrun"
+      person_id: "51007"
+    - role: "Producer"
       name: "Jacques Chambrun"
       person_id: "51007"
   crew: []
@@ -181,6 +192,7 @@ sources:
 | --- | --- |
 | Opened | 1941-02-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-02-15 |
 | Performances | 11 |
 | Intermissions | 0 |
@@ -213,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -221,18 +237,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jacques Deval |
 | director | Jacques Deval |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jacques Chambrun |
 | producer | Jacques Chambrun |
 
 ## Stage Crew
@@ -247,6 +266,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jacques Deval |
 | playwright | Jacques Deval |
 
 ## Box Office

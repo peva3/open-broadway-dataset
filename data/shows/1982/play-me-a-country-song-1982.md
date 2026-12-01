@@ -7,13 +7,13 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-06-07"
   opening: "1982-06-27"
-  closing: null
+  closing: "1982-06-27"
 counts:
-  previews: null
+  previews: 22
   performances: 1
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Virginia Theatre"
       city: "New York"
       start: "1982-06-27"
-      end: null
+      end: "1982-06-27"
       note: null
   pre_broadway:
     flagged: false
@@ -142,7 +142,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Frances; Lizzie; Penny"
+      performer: "Brooks Almy"
+      person_id: "13085"
+      covers: null
+      start: null
+      end: null
+    - character: "Buster; Jerome; Norm"
+      performer: "Brad Miskell"
+      person_id: "12577"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellen; Meg"
+      performer: "Susan Powers"
+      person_id: "102165"
+      covers: null
+      start: null
+      end: null
+    - character: "Fred; Hank; Howard; Tony"
+      performer: "Kevin Scannell"
+      person_id: "63713"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -152,6 +176,14 @@ people:
       person_id: "44215"
     - department: "music"
       role: "musical director"
+      name: "Phil Hall"
+      person_id: "89579"
+    - department: "music"
+      role: "Musical Director"
+      name: "Phil Hall"
+      person_id: "89579"
+    - department: "music"
+      role: "Vocal Arrangements"
       name: "Phil Hall"
       person_id: "89579"
     - department: "direction"
@@ -164,6 +196,14 @@ people:
       person_id: "54877"
     - department: "direction"
       role: "choreographer"
+      name: "Margo Sappington"
+      person_id: "72861"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Adler"
+      person_id: "54877"
+    - department: "direction"
+      role: "Choreographer"
       name: "Margo Sappington"
       person_id: "72861"
     - department: "design"
@@ -190,12 +230,48 @@ people:
       role: "hair designer"
       name: "Vincenzo Prestia"
       person_id: "107497"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Chapman"
+      person_id: "21613"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carol Oditz"
+      person_id: "14791"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Design"
+      name: "Robert Kerzman"
+      person_id: "94346"
+    - department: "design"
+      role: "Hair Design"
+      name: "Vincent Prestia"
+      person_id: "107458"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer"
       name: "Frederick R Selch"
       person_id: "37019"
+    - role: "Associate Producer"
+      name: "Cheryl Raab"
+      person_id: "17511"
+    - role: "Producer"
+      name: "Frederick R Selch"
+      person_id: "37019"
   crew:
     - role: "production stage manager"
+      name: "Jonathan Weiss"
+      person_id: "59220"
+    - role: "Production Stage Manager"
+      name: "Alisa Adler"
+      person_id: "3572"
+    - role: "Production Stage Manager"
       name: "Jonathan Weiss"
       person_id: "59220"
   orchestra: []
@@ -229,13 +305,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -261,13 +333,14 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1982-06-27 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1982-06-07 |
+| Previews | 22 |
+| Closed | 1982-06-27 |
 | Performances | 1 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Virginia Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -298,12 +371,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Buster; Jerome; Norm | Brad Miskell | Understudy/Swing |
+| Ellen; Meg | Susan Powers | Understudy/Swing |
+| Frances; Lizzie; Penny | Brooks Almy | Understudy/Swing |
+| Fred; Hank; Howard; Tony | Kevin Scannell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Phil Hall |
+| Vocal Arrangements | Phil Hall |
 | lyricist | Harry Manfredini |
 | musical director | Phil Hall |
 
@@ -311,6 +395,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Margo Sappington |
+| Director | Jerry Adler |
 | assistant to the choreographer | Buddy Balou |
 | choreographer | Margo Sappington |
 | director | Jerry Adler |
@@ -319,6 +405,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Susan A White |
+| Costume Design | Carol Oditz |
+| Hair Design | Vincent Prestia |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | David Chapman |
+| Sound Design | Robert Kerzman |
 | assistant lighting designer | Susan A White |
 | costume designer | Carol Oditz |
 | hair designer | Vincenzo Prestia |
@@ -330,6 +422,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Associate Producer | Cheryl Raab |
+| Casting | Cheryl Raab |
+| General Manager | Robert S Fishko |
+| General Press Representative | Alpert  LeVine |
+| Producer | Frederick R Selch |
 | advertising | Jon Wilner |
 | casting | Cheryl Raab |
 | general manager | Robert S Fishko |
@@ -340,6 +438,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Alisa Adler, Jonathan Weiss |
 | production stage manager | Jonathan Weiss |
 
 ## Orchestra
@@ -350,6 +449,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Jay Broad |
+| Dance Captain | Reed Jones |
+| Developmental Supervision | Milton Moss |
+| Lyrics | Harry Manfredini, John R. Briggs |
+| Music | Harry Manfredini, John R. Briggs |
+| Musical Coordinator | John Baldon |
+| Photographer | Ken Howard |
 | bookwriter | Jay Broad |
 | dance captain | Reed Jones |
 | musical coordinator | John Baldon |
@@ -374,9 +480,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -384,7 +487,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -133,14 +133,37 @@ people:
       role: "composer"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Gemignani"
+      person_id: "87628"
     - department: "direction"
       role: "director"
       name: "James Lapine"
       person_id: "51785"
+    - department: "direction"
+      role: "Director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "direction"
+      role: "Friends In Deed Managing Director"
+      name: "Robert MacNamara"
+      person_id: "pbp-robertmacnamara"
+    - department: "design"
+      role: "Friends In Deed Chairman"
+      name: "Mike Nichols"
+      person_id: "79625"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Friends in Deed"
+      person_id: "pbp-friendsindeed"
   crew: []
   orchestra: []
   replacements: []
@@ -214,6 +237,7 @@ Set in Risorgimento-era Italy, the plot concerns a young soldier and the changes
 | --- | --- |
 | Opened | 2004-10-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2004-10-20 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -249,10 +273,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Paul Gemignani |
+| Musical Director | Paul Gemignani |
 | composer | Stephen Sondheim |
 | musical director | Paul Gemignani |
 
@@ -260,16 +290,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Lapine |
+| Friends In Deed Managing Director | Robert MacNamara |
 | director | James Lapine |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Friends In Deed Chairman | Mike Nichols |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Friends in Deed |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -284,6 +319,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Italian film by | Ettore Scola |
+| Book | James Lapine |
+| Friends In Deed President | Cynthia O'Neal |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
 | bookwriter | James Lapine |
 | source material (based on film) | Ettore Scola |
 | source material (based on novel) | I U Tarchetti |

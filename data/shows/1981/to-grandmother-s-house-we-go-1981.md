@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-12-30"
   opening: "1981-01-15"
   closing: "1981-03-08"
 counts:
-  previews: null
+  previews: 19
   performances: 61
   intermissions: 0
 runtime_minutes: null
@@ -114,12 +114,53 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Grandie"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jared"
+      performer: "Edward Earle"
+      person_id: "27837"
+      covers: null
+      start: null
+      end: null
+    - character: "Beatrice; Muffy; Twyla"
+      performer: "Lise Hilboldt"
+      person_id: "68074"
+      covers: null
+      start: null
+      end: null
+    - character: "Clementine; Grandie; Harriet"
+      performer: "Betty Low"
+      person_id: "10710"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandie"
+      performer: "Ruth Nelson"
+      person_id: "97338"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul"
+      performer: "Alex Wipf"
+      person_id: "2558"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Clifford Williams"
+      person_id: "19124"
+    - department: "direction"
+      role: "Director"
       name: "Clifford Williams"
       person_id: "19124"
     - department: "design"
@@ -134,6 +175,22 @@ people:
       role: "lighting designer"
       name: "Marc B Weiss"
       person_id: "71979"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Miss Le Gallienne's Wig Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
   producers:
     - role: "producer"
       name: "Burry Fredrik"
@@ -141,6 +198,12 @@ people:
     - role: "producer (in association with)"
       name: "Leon Becker"
       person_id: "66175"
+    - role: "Producer"
+      name: "Doris Cole Abrahams"
+      person_id: "pbp-doriscoleabrahams"
+    - role: "Producer"
+      name: "Burry Fredrik"
+      person_id: "13535"
   crew:
     - role: "stage manager"
       name: "Audrey Koran"
@@ -151,8 +214,21 @@ people:
     - role: "production stage manager"
       name: "Robert Corpora"
       person_id: "93913"
+    - role: "Production Stage Manager"
+      name: "Robert Corpora"
+      person_id: "93913"
+    - role: "Stage Manager"
+      name: "Audrey Koran"
+      person_id: "7626"
+    - role: "Assistant Stage Manager"
+      name: "Edward Earle"
+      person_id: "27837"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Lise Hilboldt"
+      person_id: "68074"
+      character: "Twyla"
 box_office:
   source: null
   first_week: null
@@ -183,7 +259,7 @@ awards:
     result: "nominated"
     recipient: "Eva Le Gallienne"
     recipient_type: "person"
-    person_id: "32623"
+    person_id: null
     productions:
       - "To Grandmother's House We Go"
     production_ids:
@@ -212,12 +288,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -245,7 +318,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1981-01-15 |
-| Previewed from | — |
+| Previewed from | 1980-12-30 |
+| Previews | 19 |
 | Closed | 1981-03-08 |
 | Performances | 61 |
 | Intermissions | 0 |
@@ -265,6 +339,7 @@ No pre-Broadway engagement recorded.
 | Clementine | Ruth Nelson |
 | Grandie | Betty Low |
 | Grandie | Eva Le Gallienne |
+| Grandie | Eva LeGallienne |
 | Harriet | Kim Hunter |
 | Jared | Edward Earle |
 | Jared | Shepperd Strudwick |
@@ -278,7 +353,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beatrice; Muffy; Twyla | Lise Hilboldt | Understudy/Swing |
+| Clementine; Grandie; Harriet | Betty Low | Understudy/Swing |
+| Grandie | Ruth Nelson | Understudy/Swing |
+| Jared | Edward Earle | Understudy/Swing |
+| Paul | Alex Wipf | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Twyla | Lise Hilboldt | Replacement Performer |
 
 ## Music
 
@@ -288,12 +375,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Williams |
 | director | Clifford Williams |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Marc B Weiss |
+| Miss Le Gallienne's Wig Design | Patrik D Moreton |
+| Scenic Design | Ben Edwards |
 | costume designer | Jane Greenwood |
 | lighting designer | Marc B Weiss |
 | scenic designer | Ben Edwards |
@@ -302,6 +394,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| General Manager | Frank Scardino |
+| General Press Representative | Shirley+Herz+Associates |
+| Press Assistant | Sam Rudy |
+| Press Intern | Peter Cromarty |
+| Producer | Burry Fredrik, Doris Cole Abrahams |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Frank Scardino |
 | general press representative | Shirley+Herz+Associates |
@@ -313,6 +411,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Edward Earle |
+| Production Stage Manager | Robert Corpora |
+| Stage Manager | Audrey Koran |
 | assistant stage manager | Edward Earle |
 | production stage manager | Robert Corpora |
 | stage manager | Audrey Koran |
@@ -325,6 +426,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| First Presented at | The Alley Theatre |
+| Photographer | Meryl Joseph |
+| Produced in Association with | Leon Becker |
+| Set Decoration | Michael Sharp |
+| Technical Supervisor | Jeremiah J Harris |
+| Writer | Joanna M Glass |
 | playwright | Joanna M Glass |
 | production photographer | Meryl Joseph |
 | technical supervisor | Jeremiah Harris |
@@ -356,15 +463,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

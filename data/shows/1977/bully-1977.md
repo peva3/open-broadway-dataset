@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-10-25"
   opening: "1977-11-01"
   closing: "1977-11-06"
 counts:
-  previews: null
+  previews: 8
   performances: 8
   intermissions: 0
 runtime_minutes: null
@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Peter Hunt"
+      person_id: "89233"
     - department: "design"
       role: "costume designer"
       name: "John Conklin"
@@ -49,6 +53,18 @@ people:
       role: "lighting designer"
       name: "Peter H Hunt"
       person_id: "89197"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Hunt"
+      person_id: "89233"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Conklin"
+      person_id: "57153"
   producers:
     - role: "associate producer"
       name: "Dan Lieberman"
@@ -62,6 +78,21 @@ people:
     - role: "producer (in association with)"
       name: "Kathy Raitt"
       person_id: "62731"
+    - role: "Producer"
+      name: "Don Saxon"
+      person_id: "24098"
+    - role: "Producer"
+      name: "Kevin Krown"
+      person_id: "pbp-kevinkrown"
+    - role: "Associate Producer"
+      name: "Dan Lieberman"
+      person_id: "20685"
+    - role: "Original Producer"
+      name: "George Spota"
+      person_id: "39428"
+    - role: "Original Producer"
+      name: "Four Star International"
+      person_id: "pbp-fourstarinternational"
   crew:
     - role: "assistant stage manager"
       name: "Leanna Lenhart"
@@ -69,7 +100,17 @@ people:
     - role: "production stage manager"
       name: "Martha Knight"
       person_id: "75109"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Martha Knight"
+      person_id: "75109"
+    - role: "Assistant Stage Manager"
+      name: "Leanna Lenhart"
+      person_id: "65522"
+  orchestra:
+    - instrument: "\"Ragtime Piano\""
+      performer: "Sam Anderson"
+      person_id: "pbp-samanderson"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -104,9 +145,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -131,7 +170,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1977-11-01 |
-| Previewed from | — |
+| Previewed from | 1977-10-25 |
+| Previews | 8 |
 | Closed | 1977-11-06 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -155,18 +195,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Peter Hunt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Conklin |
+| Lighting Design | Peter Hunt |
+| Scenic Design | John Conklin |
 | costume designer | John Conklin |
 | lighting designer | Peter H Hunt |
 
@@ -174,6 +223,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Associate Producer | Dan Lieberman |
+| General Manager | Richard Horner |
+| Original Producer | Four Star International, George Spota |
+| Press Representative | Faith Geer |
+| Producer | Don Saxon, Kevin Krown |
 | advertising | Matthew Serino |
 | associate producer | Dan Lieberman |
 | company manager | Jo Rosner |
@@ -187,17 +242,27 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Leanna Lenhart |
+| Production Stage Manager | Martha Knight |
 | assistant stage manager | Leanna Lenhart |
 | production stage manager | Martha Knight |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| "Ragtime Piano" | Sam Anderson |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Manager | Jo Rosner |
+| Photographer | Ken Howard, Marque Neal Jr. |
+| Produced in Association with | Kathleen Raitt |
+| Production Supervisor | Mitch Miller |
+| Special Promotions | Nancy Seltzer |
+| Writer | Jerome Alden |
 | playwright | Jerome Alden |
 | production photographer | Marque Neal Jr. |
 | production supervisor | Mitch Miller |
@@ -221,9 +286,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

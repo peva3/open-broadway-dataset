@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-03-09"
   opening: "1999-03-25"
   closing: "1999-08-22"
 counts:
-  previews: null
+  previews: 17
   performances: 172
   intermissions: 0
 runtime_minutes: null
@@ -86,7 +86,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Polly Draper"
+      person_id: "90285"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Anna"
+      performer: "Natacha Roi"
+      person_id: "83769"
+      covers: null
+      start: null
+      end: null
+    - character: "Dan"
+      performer: "Joseph Murphy"
+      person_id: "59874"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice"
+      performer: "Dagmara Dominczyk"
+      person_id: "20423"
+      covers: null
+      start: null
+      end: null
+    - character: "Larry"
+      performer: "J Tucker Smith"
+      person_id: "49792"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -98,6 +129,14 @@ people:
       role: "director"
       name: "Patrick Marber"
       person_id: "87223"
+    - department: "direction"
+      role: "Director"
+      name: "Patrick Marber"
+      person_id: "87223"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Kim Levin"
+      person_id: "pbp-kimlevin"
     - department: "design"
       role: "lighting designer"
       name: "Hugh Vanstone"
@@ -110,6 +149,34 @@ people:
       role: "scenic designer"
       name: "Vicki Mortimer"
       person_id: "107102"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Vicki Mortimer"
+      person_id: "107102"
+    - department: "design"
+      role: "Costume Design"
+      name: "Vicki Mortimer"
+      person_id: "107102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Design"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Thelma L. Pollard"
+      person_id: "pbp-thelmalpollard"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Ilona Somogyi"
+      person_id: "48154"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Traci Klainer"
+      person_id: "106052"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -117,6 +184,30 @@ people:
     - role: "producer"
       name: "Scott Rudin"
       person_id: "99051"
+    - role: "Producer"
+      name: "Robert Fox"
+      person_id: "pbp-robertfox"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "ABC, Inc."
+      person_id: "pbp-abcinc"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "West End Producer"
+      name: "Warehouse Productions Ltd."
+      person_id: "pbp-warehouseproductionsltd"
+    - role: "Original Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
   crew:
     - role: "stage manager"
       name: "Deirdre McCrane"
@@ -124,6 +215,12 @@ people:
     - role: "production stage manager"
       name: "R Wade Jackson"
       person_id: "90763"
+    - role: "Production Stage Manager"
+      name: "R Wade Jackson"
+      person_id: "90763"
+    - role: "Stage Manager"
+      name: "Deirdre McCrane"
+      person_id: "22803"
   orchestra: []
   replacements: []
 box_office:
@@ -289,11 +386,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -332,7 +426,8 @@ It was adapted by Marber for the 2004 film of the same name, produced and direct
 | Field | Value |
 | --- | --- |
 | Opened | 1999-03-25 |
-| Previewed from | — |
+| Previewed from | 1999-03-09 |
+| Previews | 17 |
 | Closed | 1999-08-22 |
 | Performances | 172 |
 | Intermissions | 0 |
@@ -356,12 +451,22 @@ No pre-Broadway engagement recorded.
 | Dan | Rupert Graves |
 | Larry | CiarÃ¡n Hinds |
 | Larry | J Tucker Smith |
+| Unnamed role | Polly Draper |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice | Dagmara Dominczyk | Understudy/Swing |
+| Anna | Natacha Roi | Understudy/Swing |
+| Dan | Joseph Murphy | Understudy/Swing |
+| Larry | J Tucker Smith | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -373,12 +478,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Kim Levin |
+| Director | Patrick Marber |
 | director | Patrick Marber |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Traci Klainer |
+| Associate Costume Designer | Ilona Somogyi |
+| Costume Design | Vicki Mortimer |
+| Lighting Design | Hugh Vanstone |
+| Make-up Design | Thelma L. Pollard |
+| Scenic Design | Vicki Mortimer |
+| Sound Design | Simon Baker |
 | lighting designer | Hugh Vanstone |
 | scenic designer | Vicki Mortimer |
 | sound designer | Simon N Baker |
@@ -387,6 +501,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Ilene Starger |
+| Company Manager | Sean Free |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations |
+| Marketing | The Karpel Group |
+| Original Producer | National Theatre |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, John Barlow |
+| Producer | ABC, Inc., Carole Shorenstein Hays, Robert Fox, Roger Berlind, Scott Rudin, The Shubert Organization |
+| West End Producer | Warehouse Productions Ltd. |
 | advertising | Inc. Spotco |
 | casting | Ilene Starger |
 | company manager | Sean Free |
@@ -400,6 +524,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | R Wade Jackson |
+| Stage Manager | Deirdre McCrane |
 | production stage manager | R Wade Jackson |
 | stage manager | Deirdre McCrane |
 
@@ -411,6 +537,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight | Thomas Schall |
+| Original Music | Paddy Cunneen |
+| Photographer | Joan Marcus |
+| Playwright | Patrick Marber |
+| Technical Supervisor | Aurora Productions |
+| Vocal Coach | Mark Enright |
 | playwright | Patrick Marber |
 | technical supervisor | Aurora Productions |
 | theatre owner / operator | Irving Berlin |
@@ -460,13 +592,9 @@ Anna goes back to Larry. Distraught, Dan confronts Larry at his office and has t
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

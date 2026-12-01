@@ -13,8 +13,8 @@ dates:
   opening: "2019-09-24"
   closing: "2019-11-24"
 counts:
-  previews: null
-  performances: 0
+  previews: 15
+  performances: 72
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -72,7 +72,73 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "André"
+      performer: "Jonathan Pryce"
+      person_id: "59178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madeleine"
+      performer: "Eileen Atkins"
+      person_id: "28717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Woman"
+      performer: "Lucy Cohu"
+      person_id: "70006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne"
+      performer: "Amanda Drew"
+      person_id: "4175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Man"
+      performer: "James Hillier"
+      person_id: "51650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Élise"
+      performer: "Lisa O'Hare"
+      person_id: "68037"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "André"
+      performer: "Michael Bryan French"
+      person_id: "78498"
+      covers: null
+      start: null
+      end: null
+    - character: "Madeleine"
+      performer: "Patricia Kilgarriff"
+      person_id: "87027"
+      covers: null
+      start: null
+      end: null
+    - character: "The Man"
+      performer: "Aaron Krohn"
+      person_id: "486"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne; Élise; The Woman"
+      performer: "Christa Scott Reed"
+      person_id: "17799"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -84,6 +150,42 @@ people:
       role: "director"
       name: "Jonathan Kent"
       person_id: "59155"
+    - department: "direction"
+      role: "Director"
+      name: "Jonathan Kent"
+      person_id: "59155"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Gabriel Vega Weissman"
+      person_id: "pbp-gabrielvegaweissman"
+    - department: "direction"
+      role: "Director of Artistic Development, Manhattan Theatre Club"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "Director of Artistic Operations & Communication, Manhattan Theatre Club"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "Director of Artistic Producing, Manhattan Theatre Club"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - department: "direction"
+      role: "Director of Development, Manhattan Theatre Club"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "Director of Marketing, Manhattan Theatre Club"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "Director of Production, Manhattan Theatre Club"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - department: "direction"
+      role: "Artistic Director, Manhattan Theatre Club"
+      name: "Lynne Meadow"
+      person_id: "70508"
     - department: "design"
       role: "scenic and costume designer"
       name: "Anthony Ward"
@@ -96,8 +198,77 @@ people:
       role: "sound designer"
       name: "Paul Groothuis"
       person_id: "87653"
-  producers: []
-  crew: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Design"
+      name: "Paul Groothuis"
+      person_id: "87653"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Mike Kaukl"
+      person_id: "pbp-mikekaukl"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ken Wills"
+      person_id: "pbp-kenwills"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Andi Davis"
+      person_id: "4509"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Andy Leviss"
+      person_id: "pbp-andyleviss"
+  producers:
+    - role: "Artistic Producer, Manhattan Theatre Club"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Executive Producer, Manhattan Theatre Club"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "Producer"
+      name: "Simon Friend"
+      person_id: "pbp-simonfriend"
+    - role: "Producer"
+      name: "Mark Goucher"
+      person_id: "pbp-markgoucher"
+    - role: "Producer"
+      name: "Howard Panter"
+      person_id: "47502"
+    - role: "Producer"
+      name: "Scott Landis"
+      person_id: "99011"
+    - role: "Co-Producer"
+      name: "Trafalgar Theatre Productions"
+      person_id: "pbp-trafalgartheatreproductions"
+  crew:
+    - role: "Production Manager"
+      name: "Celeste Lagrotteria"
+      person_id: "pbp-celestelagrotteria"
+    - role: "Production Stage Manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "Stage Manager"
+      name: "Jereme Kyle Lewis"
+      person_id: "pbp-jeremekylelewis"
   orchestra: []
   replacements: []
 box_office:
@@ -183,12 +354,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -225,8 +393,9 @@ The Height of the Storm is a play by Florian Zeller which follows a couple looki
 | --- | --- |
 | Opened | 2019-09-24 |
 | Previewed from | 2019-09-10 |
+| Previews | 15 |
 | Closed | 2019-11-24 |
-| Performances | unknown |
+| Performances | 72 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -240,18 +409,33 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| André | Jonathan Pryce |
+| Anne | Amanda Drew |
+| Madeleine | Eileen Atkins |
 | Performer | Eileen Atkins |
 | Performer | Amanda Drew |
 | Performer | James Hillier |
 | Performer | Jonathan Pryce |
 | Performer | Lisa O'Hare |
 | Performer | Lucy Cohu |
+| The Man | James Hillier |
+| The Woman | Lucy Cohu |
+| Élise | Lisa O'Hare |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| André | Michael Bryan French | Understudy/Swing |
+| Anne; Élise; The Woman | Christa Scott Reed | Understudy/Swing |
+| Madeleine | Patricia Kilgarriff | Understudy/Swing |
+| The Man | Aaron Krohn | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -263,23 +447,54 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Manhattan Theatre Club | Lynne Meadow |
+| Associate Director | Gabriel Vega Weissman |
+| Director | Jonathan Kent |
+| Director of Artistic Development, Manhattan Theatre Club | Elizabeth Rothman |
+| Director of Artistic Operations & Communication, Manhattan Theatre Club | Amy Gilkes Loe |
+| Director of Artistic Producing, Manhattan Theatre Club | Stephen M Kaus |
+| Director of Development, Manhattan Theatre Club | Lynne Randall |
+| Director of Marketing, Manhattan Theatre Club | Debra Waxman Pilla |
+| Director of Production, Manhattan Theatre Club | Joshua Helman |
 | director | Jonathan Kent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Daniel Urlie |
+| Assistant Scenic Designer | Mike Kaukl |
+| Associate Lighting Designer | Andi Davis, Ken Wills |
+| Associate Sound Designer | Andy Leviss |
+| Costume Design | Anthony Ward |
+| Lighting Design | Hugh Vanstone |
+| Scenic Design | Anthony Ward |
+| Sound Design | Paul Groothuis |
 | lighting designer | Hugh Vanstone |
 | scenic and costume designer | Anthony Ward |
 | sound designer | Paul Groothuis |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Casting | Caparelliotis Casting, Nancy Piccione |
+| Artistic Producer, Manhattan Theatre Club | Nicki Hunter |
+| Co-Producer | Trafalgar Theatre Productions |
+| Company Manager | Robert Carroll |
+| Executive Producer, Manhattan Theatre Club | Barry Grove |
+| General Press Representative | Aperture Public Relations |
+| Original Casting | Gabrielle Dawes |
+| Press Representative | Amy Kass, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Producer | Howard Panter, Manhattan+Theatre+Club, Mark Goucher, Scott Landis, Simon Friend |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Celeste Lagrotteria |
+| Production Stage Manager | James FitzSimmons |
+| Stage Manager | Jereme Kyle Lewis |
 
 ## Orchestra
 
@@ -289,6 +504,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Music | Gary Yershon |
+| Playwright | Florian Zeller |
+| Production Photographer | Joan Marcus |
+| Translator | Christopher Hampton |
 | playwright | Florian Zeller |
 
 ## Box Office
@@ -322,15 +541,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

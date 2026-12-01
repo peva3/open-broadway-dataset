@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-10-29"
   opening: "1999-11-15"
   closing: "2000-03-05"
 counts:
-  previews: null
+  previews: 20
   performances: 128
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Gregory Solomon; Walter Franz"
+      performer: "George Guidall"
+      person_id: "38825"
+      covers: null
+      start: null
+      end: null
+    - character: "Victor Franz; Walter Franz"
+      performer: "Edward James Hyland"
+      person_id: "28019"
+      covers: null
+      start: null
+      end: null
+    - character: "Esther Franz"
+      performer: "Maryann Urbano"
+      person_id: "76378"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "James Naughton"
+      person_id: "51959"
+    - department: "direction"
+      role: "Director"
       name: "James Naughton"
       person_id: "51959"
     - department: "design"
@@ -107,6 +129,34 @@ people:
       role: "lighting designer"
       name: "Rui Rita"
       person_id: "96857"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Brown"
+      person_id: "78494"
+    - department: "design"
+      role: "Costume Design"
+      name: "Laurie A Churba"
+      person_id: "65171"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rui Rita"
+      person_id: "96857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jerry M Yager"
+      person_id: "54974"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Eric Justian"
+      person_id: "pbp-ericjustian"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Kurt Kellenberger"
+      person_id: "64223"
   producers:
     - role: "producer"
       name: "David Richenthal"
@@ -114,6 +164,18 @@ people:
     - role: "executive producer"
       name: "\"i\" Robert Cole"
       person_id: "93896"
+    - role: "Executive Producer"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
+    - role: "Producer"
+      name: "David Richenthal"
+      person_id: "22200"
+    - role: "Williamstown Theatre Festival Producer"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Williamstown Theatre Festival Associate Producer"
+      name: "Jenny Gersten"
+      person_id: "54652"
   crew:
     - role: "production stage manager"
       name: "Grayson Meritt"
@@ -121,6 +183,15 @@ people:
     - role: "stage manager"
       name: "Kelley Kirkpatrick"
       person_id: "63048"
+    - role: "Production Stage Manager"
+      name: "Grayson Meritt"
+      person_id: "41857"
+    - role: "Stage Manager"
+      name: "Kelley Kirkpatrick"
+      person_id: "63048"
+    - role: "Stage Manager"
+      name: "Laura Brown MacKinnon"
+      person_id: "64867"
   orchestra: []
   replacements: []
 box_office:
@@ -256,11 +327,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -300,7 +368,8 @@ Miller stated that he wrote the play as a response to the Vietnam War and the "a
 | Field | Value |
 | --- | --- |
 | Opened | 1999-11-15 |
-| Previewed from | — |
+| Previewed from | 1999-10-29 |
+| Previews | 20 |
 | Closed | 2000-03-05 |
 | Performances | 128 |
 | Intermissions | 0 |
@@ -328,7 +397,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Esther Franz | Maryann Urbano | Understudy/Swing |
+| Gregory Solomon; Walter Franz | George Guidall | Understudy/Swing |
+| Victor Franz; Walter Franz | Edward James Hyland | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -338,12 +415,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Naughton |
 | director | James Naughton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Eric Justian |
+| Associate Lighting Design | Paul Miller |
+| Associate Sound Design | Kurt Kellenberger |
+| Costume Design | Laurie A Churba |
+| Lighting Design | Rui Rita |
+| Scenic Design | Michael Brown |
+| Sound Design | Jerry M Yager |
 | associate lighting designer | Paul D Miller |
 | costume designer | Laurie A Churba |
 | lighting designer | Rui Rita |
@@ -354,6 +439,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Amy Christopher |
+| Company Manager | Lisa M Poyer |
+| Executive Producer | Robert Cole |
+| General Manager | Robert Cole Productions, Inc., Steven Chaikelson |
+| Marketing | Scott Walton Communications |
+| Press Representative | Don Summa, Jim Byk, John Wimbs, Richard Kornberg &amp; Associates, Tom D'Ambrosio |
+| Producer | David Richenthal |
+| Williamstown Theatre Festival Associate Producer | Jenny Gersten |
+| Williamstown Theatre Festival Producer | Michael Ritchie |
 | casting | Amy Christopher |
 | company manager | Lisa M Poyer |
 | executive producer | "i" Robert Cole |
@@ -366,6 +460,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Grayson Meritt |
+| Stage Manager | Kelley Kirkpatrick, Laura Brown MacKinnon |
 | production stage manager | Grayson Meritt |
 | stage manager | Kelley Kirkpatrick |
 
@@ -377,6 +473,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| First Presenter | The Williamstown Theatre Festival |
+| Playwright | Arthur Miller |
+| Production Photographer | Richard Feldman |
+| Technical Supervisor | Gene O'Donovan |
 | playwright | Arthur Miller |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -418,14 +518,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

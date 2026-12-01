@@ -38,8 +38,15 @@ people:
       role: "director"
       name: "Pearl Primus"
       person_id: "88397"
+    - department: "direction"
+      role: "Director"
+      name: "Pearl Primus"
+      person_id: "88397"
   producers:
     - role: "producer"
+      name: "Max J Jelin"
+      person_id: "77355"
+    - role: "Producer"
       name: "Max J Jelin"
       person_id: "77355"
   crew: []
@@ -117,6 +124,7 @@ Pearl Eileen Primus (November 29, 1919 – October 29, 1994) was an American dan
 | --- | --- |
 | Opened | 1944-10-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-10-14 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -136,6 +144,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -144,6 +156,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Pearl Primus |
 | director | Pearl Primus |
 
 ## Design
@@ -154,6 +167,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Max J Jelin |
 | producer | Max J Jelin |
 
 ## Stage Crew

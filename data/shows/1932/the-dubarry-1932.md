@@ -450,6 +450,125 @@ people:
       start: null
       end: null
       note: null
+    - character: "Suzanne; Lady of the Ensemble"
+      performer: "Jeanne Audree"
+      person_id: "53929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Henry Devitt"
+      person_id: "46087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid to Madame DuBarry; Lady of the Ensemble"
+      performer: "Ethel Britton"
+      person_id: "31952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ninon; Lady of the Ensemble"
+      performer: "Patricia Clarke"
+      person_id: "86948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elise; Lady of the Ensemble"
+      performer: "Melba Forsythe"
+      person_id: "78056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violet; Lady of the Ensemble"
+      performer: "Eleanor Manning"
+      person_id: "29108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William Hain"
+      person_id: "110787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrew Tombes"
+      person_id: "4808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gwen May; Lady of the Ensemble"
+      performer: "Iris Newton"
+      person_id: "48628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Therese; Lady of the Ensemble"
+      performer: "Roberta Pierre"
+      person_id: "95078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marion Santre"
+      person_id: "74194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josephine; Lady of the Ensemble"
+      performer: "Marion Santre"
+      person_id: "74194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marjory Miller"
+      person_id: "74543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophie; Lady of the Ensemble"
+      performer: "Vivian Vernon"
+      person_id: "108215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maitre Cascal"
+      performer: "Craig Williams"
+      person_id: "pbp-craigwilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Didine; Lady of the Ensemble"
+      performer: "Helen Withers"
+      person_id: "45706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "L. Davis"
+      person_id: "pbp-ldavis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -466,6 +585,10 @@ people:
       role: "music arranger"
       name: "Theo Mackaben"
       person_id: "104086"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gustave Salzer"
+      person_id: "42279"
     - department: "direction"
       role: "director (stage director)"
       name: "A O Huhn"
@@ -474,8 +597,20 @@ people:
       role: "director (book direction)"
       name: "Rowland Leigh"
       person_id: "96455"
+    - department: "direction"
+      role: "Ballet and Dance Staging"
+      name: "Dorothea Berke"
+      person_id: "pbp-dorotheaberke"
     - department: "design"
       role: "costume designer"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "design"
+      role: "Costume Design"
       name: "Vincente Minnelli"
       person_id: "107491"
   producers:
@@ -485,6 +620,15 @@ people:
     - role: "producer"
       name: "Tillie Leblang"
       person_id: "104911"
+    - role: "Producer"
+      name: "Morris Green"
+      person_id: "81858"
+    - role: "Producer"
+      name: "Tillie Leblang"
+      person_id: "104911"
+    - role: "Associated Producer"
+      name: "Crescendo Theatreverlag"
+      person_id: "20030"
   crew:
     - role: "stage manager"
       name: "Basil Smith"
@@ -492,8 +636,18 @@ people:
     - role: "assistant stage manager"
       name: "Sam Weiser"
       person_id: "98230"
+    - role: "Stage Manager"
+      name: "Basil Smith"
+      person_id: "8680"
+    - role: "Assistant Stage Manager"
+      name: "Sam Weiser"
+      person_id: "98230"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Patricia Parsons"
+      person_id: "pbp-patriciaparsons"
+      character: "Lady of the Ensemble"
 box_office:
   source: null
   first_week: null
@@ -555,6 +709,7 @@ sources:
 | --- | --- |
 | Opened | 1932-11-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-02-04 |
 | Performances | 87 |
 | Intermissions | 1 |
@@ -576,6 +731,7 @@ No pre-Broadway engagement recorded.
 | Comte Fragonard | James Philips |
 | Comte Lammond | John Clarke |
 | Didine | Helen Withers |
+| Didine; Lady of the Ensemble | Helen Withers |
 | Dorothea Berke Ballet | Verta Kunkel |
 | Dorothea Berke Ballet | Clare Gould |
 | Dorothea Berke Ballet | Esther Whetton |
@@ -590,6 +746,7 @@ No pre-Broadway engagement recorded.
 | Dorothea Berke Ballet | Rolande Poucel |
 | Dorothea Berke Ballet | Ruth Haidt |
 | Duc de Choiseul | Max Figman |
+| Elise; Lady of the Ensemble | Melba Forsythe |
 | Gentleman of the Ensemble | Stanley Lipton |
 | Gentleman of the Ensemble | Tully Millet |
 | Gentleman of the Ensemble | Carl Rose |
@@ -601,9 +758,12 @@ No pre-Broadway engagement recorded.
 | Gentleman of the Ensemble | M Remnek |
 | Gentleman of the Ensemble | Arthur Roland |
 | Gentleman of the Ensemble | Paul Owen |
+| Gentleman of the Ensemble | L. Davis |
 | Gwen May | Iris Newton |
+| Gwen May; Lady of the Ensemble | Iris Newton |
 | Hubert Oronais | Alexis Sandersen |
 | Jeanne | Grace Moore |
+| Josephine; Lady of the Ensemble | Marion Santre |
 | La Camargo | Joyce Coles |
 | La Jeune Moreau | Len Saxon |
 | Lady of the Ensemble | Madaline De Sauter |
@@ -619,17 +779,29 @@ No pre-Broadway engagement recorded.
 | Madame Libille | Lolita Robertson |
 | Madame Sauterelle | Helen Raymond |
 | Maid to Madame DuBarry | Ethel Britton |
+| Maid to Madame DuBarry; Lady of the Ensemble | Ethel Britton |
 | Maitre Cascal | "ii" Craig Williams |
+| Maitre Cascal | Craig Williams |
 | Marechale de Luxenbourg | Nana Bryant |
 | Margot | Pert Kelton |
 | Marquis de la Marche | Robinson Newbold |
 | Ninon | Patricia Clarke |
+| Ninon; Lady of the Ensemble | Patricia Clarke |
 | Prince de Soubise | Fenton Barrett |
 | Prince Lavery | Jack Rees |
 | Rene Lavallery | Howard Marsh |
 | Sophie | Vivian Vernon |
+| Sophie; Lady of the Ensemble | Vivian Vernon |
 | Suzanne | Jean Audree |
+| Suzanne; Lady of the Ensemble | Jeanne Audree |
+| Therese; Lady of the Ensemble | Roberta Pierre |
+| Unnamed role | William Hain |
+| Unnamed role | Henry Devitt |
+| Unnamed role | Andrew Tombes |
+| Unnamed role | Marion Santre |
+| Unnamed role | Marjory Miller |
 | Violet | Eleanor Manning |
+| Violet; Lady of the Ensemble | Eleanor Manning |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -637,10 +809,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Lady of the Ensemble | Patricia Parsons | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Gustave Salzer |
 | composer | Karl Millocker |
 | music arranger | Theo Mackaben |
 | musical director | Gustave Salzer |
@@ -649,6 +828,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballet and Dance Staging | Dorothea Berke |
 | director (book direction) | Rowland Leigh |
 | director (stage director) | A O Huhn |
 
@@ -656,12 +836,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Vincente Minnelli |
+| Scenic Design | Vincente Minnelli |
 | costume designer | Vincente Minnelli |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Crescendo Theatreverlag |
+| Press Representative | Richard Maney |
+| Producer | Morris Green, Tillie Leblang |
 | press representative | Richard Maney |
 | producer | Tillie Leblang |
 | producer (by arrangement with) | Crescendo Theatreverlag |
@@ -670,6 +855,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Sam Weiser |
+| Stage Manager | Basil Smith |
 | assistant stage manager | Sam Weiser |
 | stage manager | Basil Smith |
 
@@ -681,6 +868,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation (from the German libretto) | J. M. Willeminsky, Paul Knepler |
+| Book Direction | Rowland Leigh |
+| Libretto Adaptation | Desmond Carter, Rowland Leigh |
+| Lyrics | Rowland Leigh |
+| Music | Carl Millocker |
+| Music Arrangements | Theo Mackaben |
+| Painting | Joseph Teichner Studios |
+| Source Material ("Grafin Dubarry") | F Zell, Richard Genee |
+| Stage Direction | A O Huhn |
 | bookwriter | Paul Knepler |
 
 ## Box Office

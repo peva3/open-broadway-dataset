@@ -115,11 +115,25 @@ people:
       role: "director (staging)"
       name: "Jules Pfeiffer"
       person_id: "60883"
+    - department: "direction"
+      role: "Staging"
+      name: "Jules Pfeiffer"
+      person_id: "60883"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Johanson"
+      person_id: "pbp-johanson"
+  producers:
+    - role: "Producer"
+      name: "Jules Pfeiffer"
+      person_id: "60883"
+    - role: "Producer"
+      name: "Dan Goldberg"
+      person_id: "20652"
   crew: []
   orchestra: []
   replacements: []
@@ -185,6 +199,7 @@ sources:
 | --- | --- |
 | Opened | 1946-07-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-09-28 |
 | Performances | 103 |
 | Intermissions | 0 |
@@ -218,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -226,17 +245,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jules Pfeiffer |
 | director (staging) | Jules Pfeiffer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Johanson |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Dan Goldberg, Jules Pfeiffer |
 
 ## Stage Crew
 
@@ -250,6 +273,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Claire Parrish |
 | playwright | Claire Parrish |
 
 ## Box Office

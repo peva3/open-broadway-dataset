@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-12-08"
   opening: "1978-12-21"
   closing: "1978-12-21"
 counts:
@@ -275,7 +275,26 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Christina Kimball"
+      person_id: "pbp-christinakimball"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Calvin McRae"
+      person_id: "14022"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Valarie Pettiford"
+      person_id: "106546"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -295,8 +314,28 @@ people:
       role: "orchestrator"
       name: "Robert M Freedman"
       person_id: "94468"
+    - department: "music"
+      role: "Conductor"
+      name: "Kevin Farrell"
+      person_id: "63636"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert M Freedman"
+      person_id: "94468"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Donald Pippin"
+      person_id: "24351"
     - department: "direction"
       role: "choreographer (co-choreographer)"
+      name: "George Bunt"
+      person_id: "38434"
+    - department: "direction"
+      role: "Co-Choreographer"
       name: "George Bunt"
       person_id: "38434"
     - department: "design"
@@ -319,6 +358,30 @@ people:
       role: "costume designer"
       name: "Randy Barcelo"
       person_id: "91349"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Wexler"
+      person_id: "89474"
+    - department: "design"
+      role: "Costume Design"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John De Santis"
+      person_id: "57247"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Styles"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Harold Tine"
+      person_id: "43454"
   producers:
     - role: "associate producer"
       name: "Maria Di Dia"
@@ -326,6 +389,15 @@ people:
     - role: "producer"
       name: "Norman Kean"
       person_id: "85425"
+    - role: "Producer"
+      name: "Norman Kean"
+      person_id: "85425"
+    - role: "Producer"
+      name: "Garth Drabinsky"
+      person_id: "pbp-garthdrabinsky"
+    - role: "Associate Producer"
+      name: "Maria Di Dia"
+      person_id: "73078"
   crew:
     - role: "production stage manager"
       name: "David Rubenstein"
@@ -336,7 +408,24 @@ people:
     - role: "assistant stage manager"
       name: "Sherry Cohen"
       person_id: "99814"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "David Rubenstein"
+      person_id: "22224"
+    - role: "Stage Manager"
+      name: "Judith Binus"
+      person_id: "60673"
+    - role: "Assistant Stage Manager"
+      name: "Sherry Cohen"
+      person_id: "99814"
+  orchestra:
+    - instrument: "Assistant Conductor & Keyboards"
+      performer: "Tim Stella"
+      person_id: "105001"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Tim Stella"
+      person_id: "105001"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -367,12 +456,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -407,7 +493,8 @@ The plot about a sleazy white theatre producer's attempt to adapt an African-Ame
 | Field | Value |
 | --- | --- |
 | Opened | 1978-12-21 |
-| Previewed from | — |
+| Previewed from | 1978-12-08 |
+| Previews | unknown |
 | Closed | 1978-12-21 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -458,17 +545,29 @@ No pre-Broadway engagement recorded.
 | Stan Howard | Alan Weeks |
 | Stephanie Bell | Gwyda DonHowe |
 | Sylvester Lee | Tiger Haynes |
+| Unnamed role | Christina Kimball |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Valarie Pettiford | Understudy/Swing |
+| Swing | Calvin McRae | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Kevin Farrell |
+| Music Orchestrations | Robert M Freedman |
+| Musical Supervisor | Donald Pippin |
+| Vocal Arrangements | Donald Pippin |
 | dance music arranger | Donald Johnston |
 | musical director | Kevin Farrell |
 | orchestrator | Robert M Freedman |
@@ -478,12 +577,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Co-Choreographer | George Bunt |
 | choreographer (co-choreographer) | George Bunt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Scenic Design | Harold Tine |
+| Costume Design | Randy Barcelo |
+| Hair Styles | Ronald Demann |
+| Lighting Design | John De Santis |
+| Scenic Design | Peter Wexler |
+| Sound Design | Abe Jacob |
 | associate scenic designer | Hal Tiné |
 | costume designer | Randy Barcelo |
 | lighting designer | John De Santis |
@@ -494,6 +600,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate Producer | Maria Di Dia |
+| Casting | Barry Moss, Julie Hughes |
+| General Manager | Weiler / Miller Associates |
+| General Press Representative | Jeffrey Richards Associates, Warren Knowlton |
+| Producer | Garth Drabinsky, Norman Kean |
 | advertising | Ash  LeDonne |
 | associate producer | Maria Di Dia |
 | casting | Barry Moss |
@@ -505,18 +617,60 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Sherry Cohen |
+| Production Stage Manager | David Rubenstein |
+| Stage Manager | Judith Binus |
 | assistant stage manager | Sherry Cohen |
 | production stage manager | David Rubenstein |
 | stage manager | Judy Binus |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Conductor & Keyboards | Tim Stella |
+| Keyboards | Tim Stella |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Big Jake | Albert Stephenson |
+| Book | William F Brown |
+| Dance Arrangements | Donald Johnston |
+| Dance Captain | Calvin McRae |
+| Eddie Bell | Warren Berlinger |
+| Ensemble | Albert Stephenson, Brad Witsger, Carleton Jones, Don Edward Detrick, Gwen Arment, Jackée Harry, Jo Ann Ogawa, Karen Paskow, Leon Jackson, Loretta Devine, Maggy Gorrill, Marilynn Winbush, Maris Clement, Martin Rabbett, Michael Gallagher, Michael Kubala, Nate Barnett, Prudence Darby, Reggie Jackson, Robert Melvin, Scott Geralds, Sharon Ferrol, Sydney Anderson |
+| Jake | Martin Rabbett |
+| James Lincoln | Irving Lee |
+| Junior | Robert Melvin |
+| Kumi-Kumi | Christina Kimball |
+| Lonnie Paul | Larry Riley |
+| Louie | Reggie Jackson |
+| Lyrics | Lee Adams |
+| Maggie Simpson | Patti Karr |
+| Male Dancer One | Albert Stephenson |
+| Male Dancer Three | Martin Rabbett |
+| Male Dancer Two | Robert Melvin |
+| Melinda Bernard | Jackée Harry |
+| Men's Clothes | Lou Myles New York and Toronto |
+| Music | Charles Strouse |
+| Nathaniel | Nate Barnett |
+| Originally Presented At | Theatre of the Riverside Church |
+| Photographer | Martha Swope |
+| Policeman | Nate Barnett |
+| Production Coordinator | Barbara Mae Phillips |
+| Production Supervisor | Gower Champion |
+| Rehearsal Pianist | Gwen Arment |
+| Richie Taylor | Larry Marshall |
+| Richie Taylor's Lawyer | Michael Gallagher, Sydney Anderson |
+| Richie's Secretary | Jo Ann Ogawa |
+| Shirley Wolfe | Anne Francine |
+| Smoke & Fire Back-Up Singer | Jackée Harry, Loretta Devine, Maris Clement |
+| Stan Howard | Alan Weeks |
+| Stephanie Bell | Gwyda DonHowe |
+| Sylvester Lee | Tiger Haynes |
+| Theatre Party Associate | Loretta Devine, Maris Clement, Sydney Anderson |
 | dance captain | Calvin McRae |
 | production coordinator | Barbara Mae Phillips |
 | production photographer | Martha Swope |
@@ -541,16 +695,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

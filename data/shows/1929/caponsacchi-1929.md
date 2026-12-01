@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-11-05"
-  closing: null
+  closing: "1929-12-01"
 counts:
   previews: null
   performances: 39
@@ -22,7 +22,7 @@ venues:
     - name: "Hampden's Theatre"
       city: "New York"
       start: "1929-11-05"
-      end: null
+      end: "1929-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -184,6 +184,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Innkeeper's Servant; Salvatore"
+      performer: "Edward Ross"
+      person_id: "28259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giotti; Guard at Castelnuovo"
+      performer: "Robert C Schnitzer"
+      person_id: "93837"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,7 +206,14 @@ people:
       role: "director (staging)"
       name: "Walter Hampden"
       person_id: "109095"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Walter Hampden"
+      person_id: "109095"
+  producers:
+    - role: "Producer"
+      name: "Walter Hampden"
+      person_id: "109095"
   crew: []
   orchestra: []
   replacements: []
@@ -229,7 +250,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -259,12 +279,13 @@ sources:
 | --- | --- |
 | Opened | 1929-11-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-12-01 |
 | Performances | 39 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Hampden's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -279,10 +300,12 @@ No pre-Broadway engagement recorded.
 | Canon Conti | Cecil Yapp |
 | Caponsacchi | Walter Hampden |
 | Gherardi | Dallas Anderson |
+| Giotti; Guard at Castelnuovo | Robert C Schnitzer |
 | Governor of Arezzo | C Norman Hammond |
 | Guard at Castelnuovo | Robert C Schnitzer |
 | Guido Franceschini | Ernest Rowan |
 | Innkeeper at Castelnuovo | S Thomas Gomez |
+| Innkeeper's Servant; Salvatore | Edward Ross |
 | Margherita | Mabel Moore |
 | Marinetta | Evelyn Goodrich |
 | Melchior | Stephen Irving |
@@ -303,6 +326,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -311,6 +338,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Walter Hampden |
 | director (staging) | Walter Hampden |
 
 ## Design
@@ -319,7 +347,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Walter Hampden |
 
 ## Stage Crew
 
@@ -333,6 +363,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From the Poem "The Ring and the Book" by | Robert Browning |
+| Writer | Arthur Goodrich, Rose A Palmer |
 | playwright | Rose A Palmer |
 
 ## Box Office
@@ -353,7 +385,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

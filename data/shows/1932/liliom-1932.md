@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-10-26"
-  closing: null
+  closing: "1933-01-26"
 counts:
   previews: null
   performances: 35
@@ -22,7 +22,7 @@ venues:
     - name: "Civic Repertory Theatre"
       city: "New York"
       start: "1932-10-26"
-      end: null
+      end: "1933-01-26"
       note: null
   pre_broadway:
     flagged: false
@@ -184,6 +184,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Julie"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Hollunder"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Muskat"
+      performer: "Beatrice Terry"
+      person_id: "8899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Mounted Policeman; Second Policeman of the Beyond"
+      performer: "Tonio Selwart"
+      person_id: "105827"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,14 +220,25 @@ people:
       role: "director (staging)"
       name: "Eva Le Gallienne"
       person_id: "32623"
+    - department: "direction"
+      role: "Staging"
+      name: "Eva LeGallienne"
+      person_id: "32624"
     - department: "design"
       role: "scenic designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Design"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Civic Repertory Theatre, Inc."
+      person_id: "pbp-civicrepertorytheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -235,7 +274,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -273,12 +311,13 @@ Liliom is a 1909 play by the Hungarian playwright Ferenc Molnár. It was well kn
 | --- | --- |
 | Opened | 1932-10-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-01-26 |
 | Performances | 35 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Civic Repertory Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -293,12 +332,15 @@ No pre-Broadway engagement recorded.
 | First Mounted Policeman | David Turk |
 | First Policeman of the Beyond | Nelson Welch |
 | Julie | Eva Le Gallienne |
+| Julie | Eva LeGallienne |
 | Liliom | Joseph Schildkraut |
 | Linzman | Charles Ellis |
 | Louise | Florida Friebus |
 | Marie | Beatrice De Neergaard |
 | Mother Hollunder | Leona Roberts |
+| Mrs. Muskat | Beatrice Terry |
 | Mrs. Muskat | "ii" Beatrice Terry |
+| Second Mounted Policeman; Second Policeman of the Beyond | Tonio Selwart |
 | Second Policeman of the Beyond | Tonio Selwart |
 | Servant Girl | Margaret Love |
 | Suburban Policeman | Joseph Kramm |
@@ -310,12 +352,17 @@ No pre-Broadway engagement recorded.
 | The Richly Dressed Man | Paul Leyssac |
 | Wolf Beifeld | Howard Da Silva |
 | Young Hollunder | Meredith |
+| Young Hollunder | Burgess Meredith |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -325,18 +372,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Eva LeGallienne |
 | director (staging) | Eva Le Gallienne |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Civic Repertory Theatre, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -351,6 +401,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation From the Novel | Benjamin F Glazer |
+| Writer | Ferenc Molnár |
 | playwright | Ferenc Molnár |
 
 ## Box Office
@@ -372,7 +424,6 @@ A contrasting subplot involves Julie's friend, Marie, and Wolf Beifeld, a rather
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -121,7 +121,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Archie Rice"
+      performer: "Alfred Ryder"
+      person_id: "90486"
+      covers: null
+      start: null
+      end: null
+    - character: "Graham"
+      performer: "Roland Bull"
+      person_id: "95484"
+      covers: null
+      start: null
+      end: null
+    - character: "William Rice"
+      performer: "MacGregor Gibb"
+      person_id: "71170"
+      covers: null
+      start: null
+      end: null
+    - character: "Phoebe Rice"
+      performer: "Hazel Jones"
+      person_id: "44770"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Rice"
+      performer: "Carol Teitel"
+      person_id: "14835"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -133,8 +163,20 @@ people:
       role: "composer (incidental music)"
       name: "John Addison"
       person_id: "56740"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gershon Kingsley"
+      person_id: "40131"
+    - department: "music"
+      role: "Incidental Music"
+      name: "John Addison"
+      person_id: "56740"
     - department: "direction"
       role: "director"
+      name: "Tony Richardson"
+      person_id: "105953"
+    - department: "direction"
+      role: "Director"
       name: "Tony Richardson"
       person_id: "105953"
     - department: "design"
@@ -149,11 +191,26 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alan Tagg"
+      person_id: "1944"
+    - department: "design"
+      role: "Costume Design"
+      name: "Clare Jeffrey"
+      person_id: "18573"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
       name: "David Merrick"
       person_id: "22057"
   crew:
@@ -163,6 +220,18 @@ people:
     - role: "production stage manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "Production Stage Manager"
+      name: "Neil C Hartley"
+      person_id: "84107"
+    - role: "Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Stage Manager"
+      name: "Don Wilson"
+      person_id: "pbp-donwilson"
+    - role: "Stage Manager"
+      name: "Roland Bull"
+      person_id: "95484"
   orchestra: []
   replacements: []
 box_office:
@@ -239,11 +308,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -280,6 +347,7 @@ The Entertainer is a three-act play by John Osborne, first produced in 1957. His
 | --- | --- |
 | Opened | 1958-02-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-05-10 |
 | Performances | 97 |
 | Intermissions | 0 |
@@ -313,12 +381,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Archie Rice | Alfred Ryder | Understudy/Swing |
+| Graham | Roland Bull | Understudy/Swing |
+| Jean Rice | Carol Teitel | Understudy/Swing |
+| Phoebe Rice | Hazel Jones | Understudy/Swing |
+| William Rice | MacGregor Gibb | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | John Addison |
+| Musical Director | Gershon Kingsley |
 | composer (incidental music) | John Addison |
 | musical director | Gershon Kingsley |
 
@@ -326,12 +406,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tony Richardson |
 | director | Tony Richardson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Clare Jeffrey |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Alan Tagg |
 | costume designer | Clare Jeffrey |
 | lighting designer | Tharon Musser |
 | scenic designer | Alan Tagg |
@@ -340,6 +424,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | company manager | Vince McKnight |
 | general manager | Jack Schlissel |
@@ -352,6 +442,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Neil C Hartley |
+| Stage Manager | Ben Janney, Don Wilson, Roland Bull |
 | production stage manager | Neil Hartley |
 | stage manager | Donald Wilson |
 
@@ -363,6 +455,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lawrence Olivier's Numbers Arranged by | Honor Blair |
+| Produced by Arrangement With | L.O.P. Ltd., The English Stage Company |
+| Production Crew | David M Pelham |
+| Writer | John Osborne |
 | assistant to mr. merrick | David M Pelham |
 | playwright | John Osborne |
 | production assistant | Eduard Fuller |
@@ -394,13 +490,12 @@ The play is in three acts, sub-divided into thirteen scenes. Some are set in the
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

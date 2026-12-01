@@ -38,6 +38,10 @@ people:
       role: "choreographer"
       name: "Martha Graham"
       person_id: "75091"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Martha Graham"
+      person_id: "75091"
     - department: "design"
       role: "costume designer"
       name: "Edythe Gilfond"
@@ -50,7 +54,22 @@ people:
       role: "lighting designer"
       name: "Jean Rosenthal"
       person_id: "53730"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Isamu Noguchi"
+      person_id: "49019"
+    - department: "design"
+      role: "Costume Design"
+      name: "Edythe Gilfond"
+      person_id: "28651"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+  producers:
+    - role: "Producer"
+      name: "Martha Graham"
+      person_id: "75091"
   crew: []
   orchestra: []
   replacements: []
@@ -118,6 +137,7 @@ sources:
 | --- | --- |
 | Opened | 1945-05-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-05-19 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -137,6 +157,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -145,19 +169,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Martha Graham |
 | choreographer | Martha Graham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Edythe Gilfond |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Isamu Noguchi |
 | costume designer | Edythe Gilfond |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Isamu Noguchi |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Martha Graham |
 
 ## Stage Crew
 

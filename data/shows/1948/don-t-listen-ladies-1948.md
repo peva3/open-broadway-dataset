@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1948-12-28"
       end: "1949-01-08"
@@ -101,14 +101,28 @@ people:
       role: "director (staging)"
       name: "Willard Stoker"
       person_id: "110128"
+    - department: "direction"
+      role: "Staging"
+      name: "Willard Stoker"
+      person_id: "110128"
     - department: "design"
       role: "scenic designer"
+      name: "Leon Davey"
+      person_id: "66191"
+    - department: "design"
+      role: "Scenic Design"
       name: "Leon Davey"
       person_id: "66191"
   producers:
     - role: "producer"
       name: "Lee Ephraim"
       person_id: "65609"
+    - role: "Producer"
+      name: "Lee Ephraim"
+      person_id: "65609"
+    - role: "Producer"
+      name: "Jack Buchanan"
+      person_id: "50107"
   crew: []
   orchestra: []
   replacements: []
@@ -166,7 +180,7 @@ sources:
 
 # Don't Listen, Ladies
 
-*Original play · opened 28 December 1948 at the Booth Theatre (Broadway), New York*
+*Original play · opened 28 December 1948 at the Booth Theatre, New York*
 
 ## Run
 
@@ -174,11 +188,12 @@ sources:
 | --- | --- |
 | Opened | 1948-12-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-01-08 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -205,6 +220,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -213,18 +232,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Willard Stoker |
 | director (staging) | Willard Stoker |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Leon Davey |
 | scenic designer | Leon Davey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jack Buchanan, Lee Ephraim |
 | producer | Lee Ephraim |
 
 ## Stage Crew
@@ -239,6 +261,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | Stephen Powys |
+| Writer | Sacha Guitry |
 | playwright | Sacha Guitry |
 
 ## Box Office

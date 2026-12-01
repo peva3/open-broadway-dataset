@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-10-10"
   opening: "1973-10-18"
   closing: "1975-12-07"
 counts:
@@ -219,6 +219,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Beneatha Younger"
+      performer: "Debbie Allen"
+      person_id: "22625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bar Girl; People of the Southside"
+      performer: "Elaine Beener"
+      person_id: "28848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "African Drummer"
+      performer: "Chief Bey"
+      person_id: "pbp-chiefbey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Seymour"
+      person_id: "76248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pastor's Wife; People of the Southside"
+      performer: "Marenda Perry"
+      person_id: "72257"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -251,8 +286,36 @@ people:
       role: "orchestrator"
       name: "Robert M Freedman"
       person_id: "94468"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert Brittan"
+      person_id: "93803"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Al Cohn"
+      person_id: "1552"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert M Freedman"
+      person_id: "94468"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Joyce Brown"
+      person_id: "60489"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Howard A Roberts"
+      person_id: "47344"
     - department: "direction"
       role: "director/choreographer"
+      name: "Donald McKayle"
+      person_id: "24327"
+    - department: "direction"
+      role: "Director"
+      name: "Donald McKayle"
+      person_id: "24327"
+    - department: "direction"
+      role: "Choreographer"
       name: "Donald McKayle"
       person_id: "24327"
     - department: "design"
@@ -263,6 +326,18 @@ people:
       role: "lighting designer"
       name: "William Mintzer"
       person_id: "111188"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert U Taylor"
+      person_id: "94914"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bernard Johnson"
+      person_id: "9623"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William Mintzer"
+      person_id: "111188"
   producers:
     - role: "producer"
       name: "Robert Nemiroff"
@@ -270,10 +345,28 @@ people:
     - role: "associate producer"
       name: "Sydney Lewis"
       person_id: "102549"
+    - role: "Producer"
+      name: "Robert Nemiroff"
+      person_id: "94588"
+    - role: "Associate Producer"
+      name: "Sydney Lewis"
+      person_id: "102549"
+    - role: "Associate Producer"
+      name: "Jack Friel"
+      person_id: "pbp-jackfriel"
   crew:
     - role: "production stage manager"
       name: "Helaine Head"
       person_id: "44958"
+    - role: "Production Stage Manager"
+      name: "Helaine Head"
+      person_id: "44958"
+    - role: "Stage Manager"
+      name: "Anthony Neely"
+      person_id: "6220"
+    - role: "Stage Manager"
+      name: "Nate Barnett"
+      person_id: "83883"
   orchestra: []
   replacements: []
 box_office:
@@ -443,7 +536,7 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -481,7 +574,8 @@ The story concerns an African-American family in Chicago in 1951. The musical wa
 | Field | Value |
 | --- | --- |
 | Opened | 1973-10-18 |
-| Previewed from | — |
+| Previewed from | 1973-10-10 |
+| Previews | unknown |
 | Closed | 1975-12-07 |
 | Performances | 847 |
 | Intermissions | 1 |
@@ -498,6 +592,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | African Drummer | Bey |
+| African Drummer | Chief Bey |
+| Bar Girl; People of the Southside | Elaine Beener |
+| Beneatha Younger | Debbie Allen |
 | Beneatha Younger | Deborah Allen |
 | Beneatha Younger | "i" Deborah Allen |
 | Bobo Jones | Ted Ross |
@@ -506,6 +603,7 @@ No pre-Broadway engagement recorded.
 | Lena Younger | Virginia Capers |
 | Mrs. Johnson | Helen Martin |
 | Pastor | Herb Downer |
+| Pastor's Wife; People of the Southside | Marenda Perry |
 | People of the Southside | Zelda Pulliam |
 | People of the Southside | Chuck Thorpe |
 | People of the Southside | Don Jay |
@@ -521,6 +619,7 @@ No pre-Broadway engagement recorded.
 | Pusher | Al Perryman |
 | Ruth Younger | Ernestine Jackson |
 | Travis Younger | Ralph Carter |
+| Unnamed role | Mary Seymour |
 | Victim | Loretta Abbott |
 | Walter Lee Younger | Joe Morton |
 | Willie Harris | Walter P Brown |
@@ -531,10 +630,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Robert Brittan |
+| Orchestrator | Al Cohn, Robert M Freedman |
+| Vocal Arrangements | Howard A Roberts, Joyce Brown |
 | composer | Judd Woldin |
 | composer (incidental music) | Dorothea Freitag |
 | dance music arranger | Judd Woldin |
@@ -547,12 +653,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Donald McKayle |
+| Director | Donald McKayle |
 | director/choreographer | Donald McKayle |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bernard Johnson |
+| Lighting Design | William Mintzer |
+| Scenic Design | Robert U Taylor |
 | lighting designer | William Mintzer |
 | scenic designer | Robert U Taylor |
 
@@ -560,6 +671,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Jack Friel, Sydney Lewis |
+| Press Representative | Barbara Eisen, Maurice Turet, Max Eisen |
+| Producer | Robert Nemiroff |
 | assistant company manager | Sheila R Phillips |
 | associate producer | Sydney Lewis |
 | press representative | Max Eisen |
@@ -569,6 +683,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Helaine Head |
+| Stage Manager | Anthony Neely, Nate Barnett |
 | production stage manager | Helaine Head |
 
 ## Orchestra
@@ -579,6 +695,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play "A Raisin in the Sun" | Lorraine Hansberry |
+| Book | Charlotte Zaltzberg, Robert Nemiroff |
+| Dance Arrangements | Edwin Judd Woldin |
+| Incidental arrangements | Dorothea Freitag |
+| Music | Edwin Judd Woldin |
 | bookwriter | Charlotte Zaltzberg |
 | source material (based on play) | Lorraine Hansberry |
 
@@ -617,7 +738,7 @@ When Lindner arrives, Walter announces that the family will, after all, move to 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

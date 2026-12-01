@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-10-06"
-  closing: null
+  closing: "1931-10-31"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Avon Theatre"
       city: "New York"
       start: "1931-10-06"
-      end: null
+      end: "1931-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -93,12 +93,26 @@ people:
       start: null
       end: null
       note: null
+    - character: "Kenneth Gardner"
+      performer: "G. P. Huntley, Jr."
+      person_id: "pbp-gphuntleyjr"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Antoinette Perry"
+      person_id: "pbp-antoinetteperry"
   producers:
     - role: "producer"
+      name: "Sidney M Biddell"
+      person_id: "100126"
+    - role: "Producer"
       name: "Sidney M Biddell"
       person_id: "100126"
   crew: []
@@ -137,7 +151,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -167,12 +180,13 @@ sources:
 | --- | --- |
 | Opened | 1931-10-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-10-31 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Avon Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -188,6 +202,7 @@ No pre-Broadway engagement recorded.
 | Eleanore Lawrence | Anne Sutherland |
 | Geoffrey Lawrence | Richie Ling |
 | Kenneth Gardner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Kenneth Gardner | G. P. Huntley, Jr. |
 | Mary Adams | Francesca Bruning |
 | Peter Vare | Violet Heming |
 | Peter Vare | Reginald Mason |
@@ -198,13 +213,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Antoinette Perry |
 
 ## Design
 
@@ -214,6 +235,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Sidney M Biddell |
 | producer | Sidney M Biddell |
 
 ## Stage Crew
@@ -228,6 +250,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Katherine Roberts |
 | playwright | Katherine Roberts |
 
 ## Box Office
@@ -248,7 +271,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

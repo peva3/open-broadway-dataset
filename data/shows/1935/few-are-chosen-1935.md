@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-09-17"
-  closing: null
+  closing: "1935-09-28"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Cort's 58th Street Theatre"
       city: "New York"
       start: "1935-09-17"
-      end: null
+      end: "1935-09-28"
       note: null
   pre_broadway:
     flagged: false
@@ -136,6 +136,10 @@ people:
       role: "director (staging)"
       name: "Gregory Deane"
       person_id: "41958"
+    - department: "direction"
+      role: "Staging"
+      name: "Gregory Deane"
+      person_id: "41958"
     - department: "design"
       role: "scenic designer"
       name: "Alfred Bauer"
@@ -144,8 +148,19 @@ people:
       role: "costume designer"
       name: "Greta Baum"
       person_id: "42031"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alfred Bauer"
+      person_id: "2869"
+    - department: "design"
+      role: "Costume Design"
+      name: "Greta Baum"
+      person_id: "42031"
   producers:
     - role: "producer"
+      name: "Nora Lawlor"
+      person_id: "85202"
+    - role: "Producer"
       name: "Nora Lawlor"
       person_id: "85202"
   crew: []
@@ -184,7 +199,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -214,12 +228,13 @@ sources:
 | --- | --- |
 | Opened | 1935-09-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-09-28 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Cort's 58th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -250,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -258,12 +277,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gregory Deane |
 | director (staging) | Gregory Deane |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Greta Baum |
+| Scenic Design | Alfred Bauer |
 | costume designer | Greta Baum |
 | scenic designer | Alfred Bauer |
 
@@ -271,6 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Nora Lawlor |
 | producer | Nora Lawlor |
 
 ## Stage Crew
@@ -285,6 +308,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Nora Lawlor |
 | playwright | Nora Lawlor |
 
 ## Box Office
@@ -305,7 +329,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

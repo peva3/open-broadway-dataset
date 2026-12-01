@@ -45,6 +45,10 @@ people:
       role: "director"
       name: "Patrick Garland"
       person_id: "87179"
+    - department: "direction"
+      role: "Director"
+      name: "Patrick Garland"
+      person_id: "87179"
     - department: "design"
       role: "scenic designer"
       name: "Julia Trevelyan Oman"
@@ -53,12 +57,29 @@ people:
       role: "lighting designer"
       name: "Lloyd Burlingame"
       person_id: "68218"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Julia Trevelyan Oman"
+      person_id: "61039"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer"
       name: "David Susskind"
       person_id: "22330"
+    - role: "Producer"
+      name: "David Susskind"
+      person_id: "22330"
+    - role: "Producer"
+      name: "Daniel Melnick"
+      person_id: "21007"
   crew:
     - role: "production stage manager"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+    - role: "Production Stage Manager"
       name: "Porter Van Zandt"
       person_id: "90351"
   orchestra: []
@@ -134,6 +155,7 @@ The play was profiled in the William Goldman book The Season: A Candid Look at B
 | --- | --- |
 | Opened | 1967-12-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1967-12-30 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -157,6 +179,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -165,12 +191,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Patrick Garland |
 | director | Patrick Garland |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Lloyd Burlingame |
+| Scenic Design | Julia Trevelyan Oman |
 | lighting designer | Lloyd Burlingame |
 | scenic designer | Julia Trevelyan Oman |
 
@@ -178,12 +207,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Daniel Melnick, David Susskind |
 | producer | David Susskind |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Porter Van Zandt |
 | production stage manager | Porter Van Zandt |
 
 ## Orchestra
@@ -194,6 +225,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from works by | John Aubrey |
+| Writer | Patrick Garland |
 | playwright | Patrick Garland |
 
 ## Box Office

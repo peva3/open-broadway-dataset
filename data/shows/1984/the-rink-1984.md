@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-01-12"
   opening: "1984-02-09"
   closing: "1984-08-04"
 counts:
@@ -128,7 +128,86 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Stockard Channing"
+      person_id: "101777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lenny; Lino; Punk; Uncle Fausto"
+      performer: "Jason Alexander"
+      person_id: "53102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben; Dino's Father; Mrs. Silverman; Sister Philomena"
+      performer: "Ronn Carroll"
+      person_id: "95839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arnie; Bobby Perillo; Danny; Lucky; Punk; Sugar; Suitor"
+      performer: "Scott Ellis"
+      person_id: "98960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debbie Duberman; Dino; Father Rocco; Guy"
+      performer: "Scott Holmes"
+      person_id: "98991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy; Charlie; Hiram; Junior Miller; Mrs. Jackson; Suitor"
+      performer: "Mel Johnson Jr."
+      person_id: "78013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Reilly; Punk; Suitor; Tom; Tony"
+      performer: "Frank Mastrocola"
+      person_id: "35736"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Anna"
+      performer: "Patti Karr"
+      person_id: "87352"
+      covers: null
+      start: null
+      end: null
+    - character: "Angel"
+      performer: "Lenora Nemetz"
+      person_id: "65993"
+      covers: null
+      start: null
+      end: null
+    - character: "Lino; Lucky; Tony"
+      performer: "Rob Marshall"
+      person_id: "93609"
+      covers: null
+      start: null
+      end: null
+    - character: "Guy"
+      performer: "Frank Mastrocola"
+      person_id: "35736"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben; Buddy"
+      performer: "Jim Tushar"
+      person_id: "55578"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -156,6 +235,22 @@ people:
       role: "conductor"
       name: "Tom Fay"
       person_id: "105383"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Conductor"
+      name: "Tom Fay"
+      person_id: "105383"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Ron Melrose"
+      person_id: "95652"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Michael Gibson"
+      person_id: "78695"
     - department: "direction"
       role: "director"
       name: "AJ Antoon"
@@ -170,6 +265,18 @@ people:
       person_id: "41747"
     - department: "direction"
       role: "assistant choreographer"
+      name: "Tina Paul"
+      person_id: "105142"
+    - department: "direction"
+      role: "Director"
+      name: "AJ Antoon"
+      person_id: "409"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "Tina Paul"
       person_id: "105142"
     - department: "design"
@@ -200,6 +307,30 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Frank Krenz"
+      person_id: "35646"
   producers:
     - role: "producer (in association with)"
       name: "Jonathan Farkas"
@@ -213,6 +344,27 @@ people:
     - role: "associate producer"
       name: "Tina Chen"
       person_id: "105123"
+    - role: "Producer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Joan Cullman"
+      person_id: "pbp-joancullman"
+    - role: "Producer"
+      name: "Milbro Productions"
+      person_id: "79691"
+    - role: "Producer"
+      name: "Kenneth John Productions"
+      person_id: "63486"
+    - role: "Associate Producer"
+      name: "Tina Chen"
+      person_id: "105123"
+    - role: "Executive Producer"
+      name: "Robin Ullman"
+      person_id: "95185"
   crew:
     - role: "stage manager"
       name: "Craig Jacobs"
@@ -223,8 +375,37 @@ people:
     - role: "assistant stage manager"
       name: "Tom Capps"
       person_id: "105321"
+    - role: "Production Stage Manager"
+      name: "Edwin Aldridge"
+      person_id: "28422"
+    - role: "Stage Manager"
+      name: "Craig Jacobs"
+      person_id: "19971"
+    - role: "Assistant Stage Manager"
+      name: "Tom Capps"
+      person_id: "105321"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Mary Testa"
+      person_id: "76296"
+      character: "Angel"
+    - role: "Replacement Performer"
+      name: "Frank Mastrocola"
+      person_id: "35736"
+      character: "Danny"
+    - role: "Replacement Performer"
+      name: "Kimi Parks"
+      person_id: "63872"
+      character: "Little Girl"
+    - role: "Replacement Performer"
+      name: "Barclay DeVeau"
+      person_id: "pbp-barclaydeveau"
+      character: "Little Girl"
+    - role: "Replacement Performer"
+      name: "Scott Ellis"
+      person_id: "98960"
+      character: "Mrs. Antonelli"
 box_office:
   source: null
   first_week: null
@@ -329,11 +510,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -371,7 +550,8 @@ The musical focuses on Anna, the owner of a dilapidated roller skating rink on t
 | Field | Value |
 | --- | --- |
 | Opened | 1984-02-09 |
-| Previewed from | — |
+| Previewed from | 1984-01-12 |
+| Previews | unknown |
 | Closed | 1984-08-04 |
 | Performances | 204 |
 | Intermissions | 1 |
@@ -391,27 +571,54 @@ No pre-Broadway engagement recorded.
 | Angel | Liza Minnelli |
 | Anna | Chita Rivera |
 | Anna | Patti Karr |
+| Arnie; Bobby Perillo; Danny; Lucky; Punk; Sugar; Suitor | Scott Ellis |
+| Ben; Dino's Father; Mrs. Silverman; Sister Philomena | Ronn Carroll |
 | Buddy | Jim Tushar |
 | Buddy | Mel Johnson Jr. |
+| Buddy; Charlie; Hiram; Junior Miller; Mrs. Jackson; Suitor | Mel Johnson Jr. |
 | Danny | Scott Ellis |
+| Debbie Duberman; Dino; Father Rocco; Guy | Scott Holmes |
 | Dino | Scott Holmes |
+| Lenny; Lino; Punk; Uncle Fausto | Jason Alexander |
 | Lino | Rob Marshall |
 | Little Girl | Kim Hauser |
 | Little Girl | Kimi Parks |
 | Mrs. Silverman | Ronn Carroll |
+| Peter Reilly; Punk; Suitor; Tom; Tony | Frank Mastrocola |
 | Punk | Frank Mastrocola |
 | Punk | Jason Alexander |
+| Unnamed role | Stockard Channing |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angel | Lenora Nemetz | Understudy/Swing |
+| Anna | Patti Karr | Understudy/Swing |
+| Ben; Buddy | Jim Tushar | Understudy/Swing |
+| Guy | Frank Mastrocola | Understudy/Swing |
+| Lino; Lucky; Tony | Rob Marshall | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angel | Mary Testa | Replacement Performer |
+| Danny | Frank Mastrocola | Replacement Performer |
+| Little Girl | Kimi Parks | Replacement Performer |
+| Little Girl | Barclay DeVeau | Replacement Performer |
+| Mrs. Antonelli | Scott Ellis | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Ron Melrose |
+| Conductor | Tom Fay |
+| Music Orchestrations | Michael Gibson |
+| Musical Director | Paul Gemignani |
 | associate conductor | Ron Melrose |
 | composer | John Kander |
 | conductor | Tom Fay |
@@ -423,6 +630,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Tina Paul |
+| Choreographer | Graciela Daniele |
+| Director | AJ Antoon |
 | assistant choreographer | Tina Paul |
 | assistant to the director | Betty McGonagle |
 | choreographer | Graciela Daniele |
@@ -432,6 +642,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Frank Krenz |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | J Roy Helland |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | Peter Larkin |
+| Sound Design | Otts Munderloh |
 | associate costume designer | Frank Krenz |
 | costume designer | Theoni V Aldredge |
 | hair designer | J Roy Helland |
@@ -444,6 +660,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Tina Chen |
+| Casting | Johnson Liff Associates |
+| Casting Associate | Andrew M. Zerman |
+| Company Manager | Sue Frost |
+| Executive Producer | Robin Ullman |
+| General Manager | Gary Gunas, Joey Parnes, Marvin A. Krauss Associates, Steven C Callahan |
+| General Press Representative | Merle Debuskey |
+| Press Representative | William Schelble |
+| Producer | Joan Cullman, Jules Fisher, Kenneth John Productions, Milbro Productions, Roger Berlind |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Tina Chen |
 | casting | Johnson Liff Associates |
@@ -459,6 +685,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Tom Capps |
+| Production Stage Manager | Edwin Aldridge |
+| Stage Manager | Craig Jacobs |
 | assistant stage manager | Tom Capps |
 | production stage manager | Ed Aldridge |
 | stage manager | Craig Jacobs |
@@ -471,6 +700,21 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Terrence McNally |
+| Dance Arrangements | Tom Fay |
+| Dance Captain | Rob Marshall |
+| Lyrics | Fred Ebb |
+| Magic Consultant | William Schmeelk |
+| Management Associate | Allan Williams, Jeff Capitola |
+| Music | John Kander |
+| Music Preparation | Mathilde Pincus, Victor Jaroway |
+| Musical Coordinator | John Monaco |
+| Photographer | Ken Howard |
+| Produced in Association with | Jonathan Farkas, Jujamcyn Theaters |
+| Rehearsal Drummer | Neil Capolongo |
+| Rehearsal Pianist | Paul Ford |
+| Skating Instructor | April Allen |
+| Special Effects | Justin Zizes |
 | assistant to mr. larkin | William Barclay |
 | assistant to mr. munderloh | Kurt Fischer |
 | assistant to mr. weiss | Susan A White |
@@ -511,15 +755,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

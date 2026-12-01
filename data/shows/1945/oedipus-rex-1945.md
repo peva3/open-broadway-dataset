@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1945-12-16"
-  closing: null
+  closing: "1946-06-22"
 counts:
   previews: null
   performances: 2
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1945-12-16"
-      end: null
+      end: "1946-06-22"
       note: null
   pre_broadway:
     flagged: false
@@ -44,14 +44,100 @@ people:
       start: null
       end: null
       note: null
+    - character: "Narrator"
+      performer: "Eugene O'Neill Jr."
+      person_id: "32405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oedipus"
+      performer: "Frederic Tozere"
+      person_id: "36840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jocasta"
+      performer: "Blanche Yurka"
+      person_id: "11886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Creon"
+      performer: "William Adams"
+      person_id: "110166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tiresias"
+      performer: "Harry Irvine"
+      person_id: "44079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Messenger"
+      performer: "Robert Harris"
+      person_id: "pbp-robertharris"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Messenger"
+      performer: "Frederic Downs"
+      person_id: "36796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herdsman"
+      performer: "Art Smith"
+      person_id: "6795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Leader"
+      performer: "Bram Nossen"
+      person_id: "12631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "William Hughes"
+      person_id: "110883"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "James Light"
+      person_id: "51810"
   producers:
     - role: "producer"
       name: "Joel W Schenker"
       person_id: "56628"
+    - role: "Producer"
+      name: "Harry G. Alsberg"
+      person_id: "pbp-harrygalsberg"
+    - role: "Producer"
+      name: "James Light"
+      person_id: "51810"
+    - role: "Producer"
+      name: "Readers Theater Inc"
+      person_id: "91838"
+    - role: "Producer"
+      name: "Joel Schenker"
+      person_id: "56611"
   crew: []
   orchestra: []
   replacements: []
@@ -87,7 +173,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -113,7 +198,7 @@ sources:
 
 # Oedipus Rex
 
-*Play · opened 16 December 1945 at the Majestic Theatre (Broadway), New York*
+*Play · opened 16 December 1945 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -127,12 +212,13 @@ Prior to the start of Oedipus Rex, Oedipus has become the king of Thebes while u
 | --- | --- |
 | Opened | 1945-12-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1946-06-22 |
 | Performances | 2 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -142,8 +228,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Chorus | William Hughes |
+| Chorus Leader | Bram Nossen |
+| Creon | William Adams |
+| First Messenger | Robert Harris |
+| Herdsman | Art Smith |
+| Jocasta | Blanche Yurka |
+| Narrator | Eugene O'Neill Jr. |
+| Oedipus | Frederic Tozere |
 | Performer | Blanche Yurka |
 | Performer | Eugene O'Neill Jr. |
+| Second Messenger | Frederic Downs |
+| Tiresias | Harry Irvine |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -151,13 +247,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | James Light |
 
 ## Design
 
@@ -167,6 +269,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | M Eleanor Fitzgerald |
+| Press | Marjorie Barkentin |
+| Producer | Harry G. Alsberg, James Light, Joel Schenker, Readers Theater Inc |
 | producer | Joel W Schenker |
 
 ## Stage Crew
@@ -181,6 +286,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Narrator's Text | Eugene O'Neill Jr., Harry G. Alsberg |
+| Playwright | Sophocles |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -209,7 +316,6 @@ When the shepherd …
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

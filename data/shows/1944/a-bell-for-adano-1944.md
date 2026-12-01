@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1944-12-06"
       end: "1945-10-27"
@@ -219,12 +219,65 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tina"
+      performer: "Margo"
+      person_id: "pbp-margo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Guy Tano"
+      person_id: "42385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal Chuck Schultz"
+      performer: "Fred Barton"
+      person_id: "pbp-fredbarton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Vallon"
+      person_id: "79257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mario Badolati"
+      person_id: "73915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gargano"
+      performer: "Harold Stone"
+      person_id: "43444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leopold Badia"
+      person_id: "66562"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "H C Potter"
+      person_id: "42541"
+    - department: "direction"
+      role: "Director"
       name: "H C Potter"
       person_id: "42541"
     - department: "design"
@@ -239,8 +292,23 @@ people:
       role: "lighting designer"
       name: "William Richardson"
       person_id: "111392"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William Richardson"
+      person_id: "111392"
   producers:
     - role: "producer"
+      name: "Leland Hayward"
+      person_id: "65886"
+    - role: "Producer"
       name: "Leland Hayward"
       person_id: "65886"
   crew:
@@ -250,6 +318,12 @@ people:
     - role: "stage manager"
       name: "Edward P Dimond"
       person_id: "28188"
+    - role: "Stage Manager"
+      name: "Edward P Dimond"
+      person_id: "28188"
+    - role: "Assistant Stage Manager"
+      name: "Clark Poth"
+      person_id: "18725"
   orchestra: []
   replacements: []
 box_office:
@@ -308,7 +382,7 @@ sources:
 
 # A Bell for Adano
 
-*Original play · opened 06 December 1944 at the Cort Theatre (Broadway), New York*
+*Original play · opened 06 December 1944 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -321,11 +395,12 @@ The story had been staged as a Broadway play in 1944 starring Fredric March.
 | --- | --- |
 | Opened | 1944-12-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-10-27 |
 | Performances | 296 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -345,10 +420,12 @@ No pre-Broadway engagement recorded.
 | Carmelina | Alma Ross |
 | Colonel George Middleton | Harry Selby |
 | Corporal Chuck Schultz | "ii" Fred Barton |
+| Corporal Chuck Schultz | Fred Barton |
 | Craxi | Joe Verdi |
 | D'Arpa | Mario Badolati |
 | Father Pensovecchio | Leon Rothier |
 | Gargano | Harold J Stone |
+| Gargano | Harold Stone |
 | General Marvin | Francis M Verdi |
 | Giovanni Zito | Gilbert Mack |
 | Guiseppe Ribaudo | Tito Vuolo |
@@ -362,13 +439,22 @@ No pre-Broadway engagement recorded.
 | Sergeant Frank Trapani | Jack Arnold |
 | Sofia Laura | Florence Aquino |
 | Spinnato | Doreen McLean |
+| Tina | Margo |
 | Tomasino | Alexander Granach |
+| Unnamed role | Guy Tano |
+| Unnamed role | Leopold Badia |
+| Unnamed role | Mario Badolati |
+| Unnamed role | Michael Vallon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -378,12 +464,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | H C Potter |
 | director | H C Potter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | William Richardson |
+| Scenic Design | Motley |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | William Richardson |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -392,6 +482,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Maynard Morris |
+| Company Manager | Irving Cooper |
+| General Manager | Herman Bernstein |
+| Press Representative | Anne Woll, Richard Maney |
+| Producer | Leland Hayward |
 | casting | Maynard Morris |
 | company manager | Irving Cooper |
 | general manager | Herman Bernstein |
@@ -402,6 +497,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Clark Poth |
+| Stage Manager | Edward P Dimond |
 | assistant stage manager | Clark Poth |
 | stage manager | Edward P Dimond |
 
@@ -413,6 +510,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | John Hersey |
+| Writer | Paul Osborn |
 | playwright | Paul Osborn |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

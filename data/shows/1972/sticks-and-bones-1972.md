@@ -13,7 +13,7 @@ dates:
   opening: "1972-03-01"
   closing: "1972-09-30"
 counts:
-  previews: null
+  previews: 7
   performances: 246
   intermissions: 0
 runtime_minutes: null
@@ -121,12 +121,59 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Rue McClanahan"
+      person_id: "96838"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Harriet"
+      performer: "Ruth Manning"
+      person_id: "97292"
+      covers: null
+      start: null
+      end: null
+    - character: "The Sgt. Major"
+      performer: "Walter McGinn"
+      person_id: "109204"
+      covers: null
+      start: null
+      end: null
+    - character: "The Girl"
+      performer: "Lani Miyazaki"
+      person_id: "64596"
+      covers: null
+      start: null
+      end: null
+    - character: "Ozzie; The Priest"
+      performer: "Tom Rosqui"
+      person_id: "105591"
+      covers: null
+      start: null
+      end: null
+    - character: "David"
+      performer: "Peter Weller"
+      person_id: "89471"
+      covers: null
+      start: null
+      end: null
+    - character: "Rick"
+      performer: "Nathan Young"
+      person_id: "83956"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jeff Bleckner"
+      person_id: "54142"
+    - department: "direction"
+      role: "Director"
       name: "Jeff Bleckner"
       person_id: "54142"
     - department: "design"
@@ -141,6 +188,18 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ian Calderon"
+      person_id: "47902"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -148,6 +207,12 @@ people:
     - role: "associate producer"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "Producer"
+      name: "The Joseph Papp Public Theater / New York Shakespeare Festival"
+      person_id: "pbp-thejosephpapppublictheaternewyorkshakespearefestival"
+    - role: "The New York Shakespeare Festival Producer"
+      name: "Joseph Papp"
+      person_id: "59906"
   crew:
     - role: "production stage manager"
       name: "David Eidenberg"
@@ -155,8 +220,22 @@ people:
     - role: "assistant stage manager"
       name: "Tom Gardner"
       person_id: "105398"
+    - role: "Production Stage Manager"
+      name: "David Eidenberg"
+      person_id: "21696"
+    - role: "Assistant Stage Manager"
+      name: "Tom Gardner"
+      person_id: "105398"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "K. Callan"
+      person_id: "pbp-kcallan"
+      character: "Harriet"
+    - role: "Replacement Performer"
+      name: "Phillip R. Allen"
+      person_id: "pbp-philliprallen"
+      character: "The Priest; The Sgt. Major"
 box_office:
   source: null
   first_week: null
@@ -246,10 +325,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -287,6 +364,7 @@ Sticks and Bones is a 1971 play by David Rabe. The black comedy focuses on David
 | --- | --- |
 | Opened | 1972-03-01 |
 | Previewed from | 1972-02-23 |
+| Previews | 7 |
 | Closed | 1972-09-30 |
 | Performances | 246 |
 | Intermissions | 0 |
@@ -315,12 +393,27 @@ No pre-Broadway engagement recorded.
 | The Priest | Charles Siebert |
 | The Sgt. Major | Walter McGinn |
 | The Sgt. Major | Hector Elias |
+| Unnamed role | Rue McClanahan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| David | Peter Weller | Understudy/Swing |
+| Harriet | Ruth Manning | Understudy/Swing |
+| Ozzie; The Priest | Tom Rosqui | Understudy/Swing |
+| Rick | Nathan Young | Understudy/Swing |
+| The Girl | Lani Miyazaki | Understudy/Swing |
+| The Sgt. Major | Walter McGinn | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Harriet | K. Callan | Replacement Performer |
+| The Priest; The Sgt. Major | Phillip R. Allen | Replacement Performer |
 
 ## Music
 
@@ -330,12 +423,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jeff Bleckner |
 | director | Jeff Bleckner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Ian Calderon |
+| Scenic Design | Santo Loquasto |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Ian Calderon |
 | scenic designer | Santo Loquasto |
@@ -344,6 +441,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Casting | Vincent Gugleotti Jr. |
+| Company Manager | Michael Brandman |
+| General Manager | Emanuel Azenberg, Eugene V Wolsk |
+| Press Representative | Leo Stern, Merle Debuskey |
+| Producer | The Joseph Papp Public Theater / New York Shakespeare Festival |
+| The New York Shakespeare Festival Producer | Joseph Papp |
 | advertising | Don Josephson |
 | associate producer | Bernard Gersten |
 | casting | Vincent Gugleotti Jr. |
@@ -356,6 +460,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Tom Gardner |
+| Production Stage Manager | David Eidenberg |
 | assistant stage manager | Tom Gardner |
 | production stage manager | David Eidenberg |
 
@@ -367,6 +473,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featuring the song "Baby When I Find You" with Lyrics by | David Rabe |
+| Featuring the song "Baby When I Find You" with Music by | Galt MacDermot |
+| Slides Photography | Joseph Linsalata |
+| Writer | David Rabe |
 | assistant to mr. loquasto | Marjorie Kellogg |
 | playwright | David Rabe |
 
@@ -397,14 +507,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

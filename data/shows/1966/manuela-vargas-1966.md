@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1966-09-26"
       end: "1966-10-08"
@@ -128,10 +128,49 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Tony \"El Pelao\""
+      person_id: "pbp-tonyelpelao"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ricardo \"El Veneno\""
+      person_id: "pbp-ricardoelveneno"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Maria \"La Huchi\""
+      person_id: "pbp-marialahuchi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guitarists"
+      performer: "Jose Cala \"El poeta\""
+      person_id: "pbp-josecalaelpoeta"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Fosforito"
+      person_id: "pbp-fosforito"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Antonio Hermoso"
+      person_id: "pbp-antoniohermoso"
     - department: "design"
       role: "lighting designer"
       name: "Joe Davis"
@@ -140,8 +179,27 @@ people:
       role: "scenic designer"
       name: "Manuel Mampaso"
       person_id: "71920"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Manuel Mampaso"
+      person_id: "71920"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lina y Munoz"
+      person_id: "pbp-linaymunoz"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Joe Davis"
+      person_id: "56287"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Cayetano Luca de Tena"
+      person_id: "pbp-cayetanolucadetena"
   producers:
     - role: "producer"
+      name: "Norman Twain"
+      person_id: "85512"
+    - role: "Producer"
       name: "Norman Twain"
       person_id: "85512"
   crew:
@@ -151,6 +209,12 @@ people:
     - role: "production manager"
       name: "Joaquin I Tenorio"
       person_id: "56148"
+    - role: "Production Manager"
+      name: "Joaquin I Tenorio"
+      person_id: "56148"
+    - role: "Stage Manager"
+      name: "J Iglesias"
+      person_id: "49524"
   orchestra: []
   replacements: []
 box_office:
@@ -206,7 +270,7 @@ sources:
 
 # Manuela Vargas
 
-*Original production · opened 26 September 1966 at the ANTA Washington Square Theatre, New York*
+*Original production · opened 26 September 1966 at the ANTA Theatre, New York*
 
 ## Run
 
@@ -214,11 +278,12 @@ sources:
 | --- | --- |
 | Opened | 1966-09-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1966-10-08 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -237,12 +302,17 @@ No pre-Broadway engagement recorded.
 | Dancer | "La Huchi" Maria |
 | Dancer | Pepi Martin |
 | Dancer | "El Veneno" Ricardo |
+| Dancer | Maria "La Huchi" |
+| Dancer | Ricardo "El Veneno" |
+| Dancer | Tony "El Pelao" |
 | Guitarists | Enrique Escudero |
 | Guitarists | Juan Carmona Habichuela |
 | Guitarists | Pepe Sanchez |
+| Guitarists | Jose Cala "El poeta" |
 | Singer | Manolo Mairena |
 | Singer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Singer | Naranjito de Triana |
+| Singer | Fosforito |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -250,18 +320,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Director | Antonio Hermoso |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lina y Munoz |
+| Lighting Design | Cayetano Luca de Tena, Joe Davis |
+| Scenic Design | Manuel Mampaso |
 | lighting designer | Joe Davis |
 | scenic designer | Manuel Mampaso |
 
@@ -269,6 +348,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Virginia Snow |
+| General Manager | Sherman Gross |
+| Press Assistant | Carl Samrock |
+| Press Representative | Jeannie Gibson Merrick, Max Eisen |
+| Producer | Norman Twain |
 | company manager | Virginia Snow |
 | general manager | Sherman Gross |
 | press assistant | Carl Samrock |
@@ -279,6 +363,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Joaquin I Tenorio |
+| Stage Manager | J Iglesias |
 | production manager | Joaquin I Tenorio |
 | stage manager | J Iglesias |
 
@@ -290,6 +376,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Andalucia Gitana" Script and Adapation | Antonio R. Buzon, Rafael Montero |
+| Artistic Direction | Manuela Vargas |
 | playwright | Rafael Montero |
 
 ## Box Office

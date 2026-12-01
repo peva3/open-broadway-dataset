@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1960-10-04"
       end: "1961-09-09"
@@ -100,7 +100,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Hermione Baddeley"
+      person_id: "46873"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Helen"
+      performer: "Judith Cargill"
+      person_id: "60678"
+      covers: null
+      start: null
+      end: null
+    - character: "The Boy"
+      performer: "Robert Macbeth"
+      person_id: "94477"
+      covers: null
+      start: null
+      end: null
+    - character: "Josephine"
+      performer: "Audree Rae"
+      person_id: "7584"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter"
+      performer: "Roy Shuman"
+      person_id: "96632"
+      covers: null
+      start: null
+      end: null
+    - character: "Geoffrey"
+      performer: "James Stark"
+      person_id: "52175"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -108,10 +145,22 @@ people:
       role: "composer (incidental music)"
       name: "Bobby Scott"
       person_id: "12333"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Bobby Scott"
+      person_id: "12333"
     - department: "direction"
       role: "director"
       name: "Tony Richardson"
       person_id: "105953"
+    - department: "direction"
+      role: "Director"
+      name: "Tony Richardson"
+      person_id: "105953"
+    - department: "direction"
+      role: "Director"
+      name: "George Devine"
+      person_id: "38603"
     - department: "design"
       role: "costume designer"
       name: "Dorothy Jeakins"
@@ -124,6 +173,14 @@ people:
       role: "production designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dorothy Jeakins"
+      person_id: "25169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -131,6 +188,9 @@ people:
     - role: "producer (by arrangement with)"
       name: "Ltd. Oscar Lewenstein"
       person_id: "86242"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
   crew:
     - role: "production stage manager"
       name: "Del Hughes"
@@ -141,8 +201,24 @@ people:
     - role: "stage manager"
       name: "Kathleen A Sullivan"
       person_id: "62431"
+    - role: "Production Stage Manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "Stage Manager"
+      name: "Kathleen A Sullivan"
+      person_id: "62431"
+    - role: "Assistant Stage Manager"
+      name: "James Stark"
+      person_id: "52175"
+    - role: "Stage Manager"
+      name: "James Stark"
+      person_id: "52175"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Frederick Combs"
+      person_id: "36894"
+      character: "Geoffrey"
 box_office:
   source: null
   first_week: null
@@ -187,11 +263,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -216,7 +290,7 @@ sources:
 
 # A Taste of Honey
 
-*Original play · opened 04 October 1960 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 04 October 1960 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -230,11 +304,12 @@ A Taste of Honey was originally intended as a novel, but Delaney turned it into 
 | --- | --- |
 | Opened | 1960-10-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-09-09 |
 | Performances | 376 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -255,29 +330,46 @@ No pre-Broadway engagement recorded.
 | Peter | Roy Shuman |
 | The Boy | Billy Dee Williams |
 | The Boy | Robert Macbeth |
+| Unnamed role | Hermione Baddeley |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Geoffrey | James Stark | Understudy/Swing |
+| Helen | Judith Cargill | Understudy/Swing |
+| Josephine | Audree Rae | Understudy/Swing |
+| Peter | Roy Shuman | Understudy/Swing |
+| The Boy | Robert Macbeth | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Geoffrey | Frederick Combs | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Bobby Scott |
 | composer (incidental music) | Bobby Scott |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | George Devine, Tony Richardson |
 | director | Tony Richardson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Dorothy Jeakins |
+| Lighting Design | Jean Rosenthal |
 | costume designer | Dorothy Jeakins |
 | lighting designer | Jean Rosenthal |
 | production designer | Oliver Smith |
@@ -286,6 +378,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Casting | Michael Shurtleff |
+| Company Manager | Arthur M Brilant, Gino Giglio |
+| General Manager | Jack Schlissel |
+| Press Representative | Bill Doll |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | casting | Michael Shurtleff |
 | company manager | A Gino Giglio |
@@ -298,6 +396,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Stark |
+| Production Stage Manager | Del Hughes |
+| Stage Manager | James Stark, Kathleen A Sullivan |
 | assistant stage manager | James Stark |
 | production stage manager | Del Hughes |
 | stage manager | Kathleen A Sullivan |
@@ -310,6 +411,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | Donald Albery, Oscar Lewenstein |
+| Production Design | Oliver Smith |
+| Production Supervisor | Neil C Hartley |
+| Writer | Shelagh Delaney |
 | playwright | Shelagh Delaney |
 | production supervisor | Neil C Hartley |
 | theatre owner / operator | The Shubert Organization |
@@ -345,13 +450,12 @@ The audience next sees Jo irritable and depressed by her pregnancy, with Geoff p
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

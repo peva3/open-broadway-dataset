@@ -80,8 +80,24 @@ people:
       role: "director"
       name: "Richard Whorf"
       person_id: "93261"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Whorf"
+      person_id: "93261"
     - department: "design"
       role: "costume designer"
+      name: "Virginia Volland"
+      person_id: "108058"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard Whorf"
+      person_id: "93261"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Whorf"
+      person_id: "93261"
+    - department: "design"
+      role: "Costume Design"
       name: "Virginia Volland"
       person_id: "108058"
   producers:
@@ -94,10 +110,19 @@ people:
     - role: "producer (by arrangement with)"
       name: "Malcolm Pearson"
       person_id: "71783"
+    - role: "Producer"
+      name: "Courtney Burr"
+      person_id: "19901"
   crew:
     - role: "stage manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "Stage Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Stage Manager"
+      name: "Robert Paschall"
+      person_id: "94640"
   orchestra: []
   replacements: []
 box_office:
@@ -161,6 +186,7 @@ sources:
 | --- | --- |
 | Opened | 1957-12-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-12-14 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -189,6 +215,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -197,18 +227,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Whorf |
 | director | Richard Whorf |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Virginia Volland |
+| Lighting Design | Richard Whorf |
+| Scenic Design | Richard Whorf |
 | costume designer | Virginia Volland |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Richard E French |
+| Press Representative | George Ross, Madelin Blitzstein |
+| Producer | Courtney Burr |
 | press representative | George Ross |
 | producer | Courtney Burr |
 | producer (by arrangement with) | Malcolm Pearson |
@@ -218,6 +255,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Jose Véga, Robert Paschall |
 | stage manager | Jose Véga |
 
 ## Orchestra
@@ -228,6 +266,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | Aldous Huxley |
+| Produced arrangement with | Malcolm L Pearson |
+| Produced in association with | Liska March |
+| Writer | Aldous Huxley, Beth Hendel |
+| Written in Collaboration with | Alec Coppel |
 | playwright | Aldous Huxley |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-09-23"
-  closing: null
+  closing: "1935-10-26"
 counts:
   previews: null
   performances: 40
@@ -22,7 +22,7 @@ venues:
     - name: "Music Box Theatre"
       city: "New York"
       start: "1935-09-23"
-      end: null
+      end: "1935-10-26"
       note: null
   pre_broadway:
     flagged: false
@@ -219,6 +219,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Turner"
+      performer: "Walter Greaza"
+      person_id: "109081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smith"
+      performer: "Lawrence Hurdle"
+      person_id: "65317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "British Ambassador; General Nogatu"
+      performer: "Edgar Kent"
+      person_id: "26918"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,14 +248,25 @@ people:
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
       person_id: "44489"
+    - department: "direction"
+      role: "Staging"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
     - department: "design"
       role: "scenic designer"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
       name: "John Root"
       person_id: "58457"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -271,7 +303,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -301,12 +332,13 @@ sources:
 | --- | --- |
 | Opened | 1935-09-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-10-26 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -322,6 +354,7 @@ No pre-Broadway engagement recorded.
 | Brainard | Thomas Chalmers |
 | Bright | Donald MacKenzie |
 | British Ambassador | Edgar Kent |
+| British Ambassador; General Nogatu | Edgar Kent |
 | Dickinson | Boyd Davis |
 | Dr. Fujimoto | Takashi Ohta |
 | Duncan | Hunter Gardner |
@@ -338,8 +371,10 @@ No pre-Broadway engagement recorded.
 | Mrs. Bane | Kathleen Comegys |
 | Mrs. Gordon | Armina Marshall |
 | Robert Gordon | John Stark |
+| Smith | Lawrence Hurdle |
 | Smith | Lawrence M Hurdle |
 | Todu | Biacouren Yoshiwara |
+| Turner | Walter Greaza |
 | Turner | Walter N Greaza |
 | Wilmot | Robert Lowe |
 | Yato | Tom Powers |
@@ -350,6 +385,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -358,18 +397,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harry Wagstaff Gribble |
 | director (staging) | Harry Wagstaff Gribble |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -384,6 +426,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dr. John Haynes Holmes, Reginald Lawrence |
 | playwright | Reginald Lawrence |
 
 ## Box Office
@@ -404,7 +447,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

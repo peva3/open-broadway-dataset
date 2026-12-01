@@ -8,11 +8,11 @@ aliases:
 show_type: "opera"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1942-02-23"
-  closing: null
+  closing: "1942-03-14"
 counts:
   previews: null
   performances: 5
@@ -20,10 +20,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1942-02-23"
-      end: null
+      end: "1942-03-14"
       note: null
   pre_broadway:
     flagged: false
@@ -108,6 +108,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Boston Opera Company Ensemble"
+      person_id: "pbp-bostonoperacompanyensemble"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -116,14 +123,25 @@ people:
       role: "musical director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Kroll"
+      person_id: "69156"
     - department: "direction"
       role: "director"
+      name: "RH Burnside"
+      person_id: "90787"
+    - department: "direction"
+      role: "Director"
       name: "RH Burnside"
       person_id: "90787"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -160,7 +178,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -182,7 +199,7 @@ sources:
 
 # Iolanthe
 
-*Revival opera · opened 23 February 1942 at the St. James Theatre (Broadway), New York*
+*Revival opera · opened 23 February 1942 at the St. James Theatre, New York*
 
 ## Run
 
@@ -190,12 +207,13 @@ sources:
 | --- | --- |
 | Opened | 1942-02-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1942-03-14 |
 | Performances | 5 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | St. James Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -208,6 +226,7 @@ No pre-Broadway engagement recorded.
 | Celia | Mary Roche |
 | Earl of Mountararat | Robert Pitkin |
 | Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Ensemble | Boston Opera Company Ensemble |
 | Fleta | Marie Valdez |
 | Iolanthe | Margaret Roy |
 | Lord Tolloler | Morton Bowe |
@@ -223,16 +242,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Kroll |
 | musical director | Louis Kroll |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | RH Burnside |
 | director | RH Burnside |
 
 ## Design
@@ -243,6 +268,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -257,6 +283,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sir Arthur Sullivan |
+| Prodcuer | Lee Shubert |
+| Writer | W S Gilbert |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
@@ -278,7 +307,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

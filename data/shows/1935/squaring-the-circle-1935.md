@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-10-03"
-  closing: null
+  closing: "1936-01-04"
 counts:
   previews: null
   performances: 108
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1935-10-03"
-      end: null
+      end: "1936-01-04"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sashka"
+      performer: "Sashka"
+      person_id: "pbp-sashka"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emilian Tonkonogov"
+      performer: "Albert Dekker"
+      person_id: "2062"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,10 +136,21 @@ people:
       role: "director (staging)"
       name: "Dmitri Ostrov"
       person_id: "23673"
+    - department: "direction"
+      role: "Staging"
+      name: "Dmitri Ostrov"
+      person_id: "23673"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Mendelsohn"
+      person_id: "28137"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Tri-Art"
+      person_id: "pbp-triart"
   crew: []
   orchestra: []
   replacements: []
@@ -162,7 +187,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -184,7 +208,7 @@ sources:
 
 # Squaring the Circle
 
-*Original play · opened 03 October 1935 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 03 October 1935 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -192,12 +216,13 @@ sources:
 | --- | --- |
 | Opened | 1935-10-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-01-04 |
 | Performances | 108 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -210,12 +235,14 @@ No pre-Broadway engagement recorded.
 | Abram | Eric Dressler |
 | Bassova | Stella Reynolds |
 | Boris Novikov | Aristides de Leoni |
+| Emilian Tonkonogov | Albert Dekker |
 | Emilian Tonkonogov | Albert Van Dekker |
 | Ludmilla | Beatrice De Neergaard |
 | Martova | Mildred Todd |
 | Nikonorov | Joe Bates Smith |
 | Rabinovitch | George Heller |
 | Sashka | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Sashka | Sashka |
 | Stchepkina | Cyrilla Dorne |
 | Tonya Kuznetzova | Fraye Gilbert |
 | Vasya | David Morris |
@@ -226,6 +253,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,6 +265,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Dmitri Ostrov, Edward Mendelsohn |
 | director (staging) | Dmitri Ostrov |
 
 ## Design
@@ -244,6 +276,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Tri-Art |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -258,6 +291,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Dmitri Ostrov |
+| Source Material | Charles Malamuth, Eugene Lyons |
+| Writer | Valentine Katayev |
 | playwright | Valentine Katayev |
 
 ## Box Office
@@ -278,7 +314,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-10-08"
-  closing: null
+  closing: "1937-01-30"
 counts:
   previews: null
   performances: 132
@@ -22,7 +22,7 @@ venues:
     - name: "St. James Theatre (Broadway)"
       city: "New York"
       start: "1936-10-08"
-      end: null
+      end: "1937-01-30"
       note: null
   pre_broadway:
     flagged: false
@@ -277,64 +277,19 @@ people:
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1992-03-15"
-  last_week: "1992-05-10"
-  weeks: 9
-  total_gross: 665378
-  total_attendance: 28273
-  total_performances: 45
-  average_ticket: 23.53
-  average_capacity_pct: 79.7
-  best_week: "1992-04-19"
-  best_week_gross: 88896
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1992-03-15"
-      gross: 64090
-      attendance: 2531
-      capacity_pct: 72.46
-      performances: 0
-    - week: "1992-03-22"
-      gross: 88335
-      attendance: 3354
-      capacity_pct: 84.02
-      performances: 0
-    - week: "1992-03-29"
-      gross: 87748
-      attendance: 3576
-      capacity_pct: 89.58
-      performances: 0
-    - week: "1992-04-05"
-      gross: 84772
-      attendance: 3347
-      capacity_pct: 83.84
-      performances: 5
-    - week: "1992-04-12"
-      gross: 86403
-      attendance: 3574
-      capacity_pct: 89.53
-      performances: 8
-    - week: "1992-04-19"
-      gross: 88896
-      attendance: 3061
-      capacity_pct: 76.68
-      performances: 8
-    - week: "1992-04-26"
-      gross: 81503
-      attendance: 3659
-      capacity_pct: 91.66
-      performances: 8
-    - week: "1992-05-03"
-      gross: 57947
-      attendance: 2751
-      capacity_pct: 68.91
-      performances: 8
-    - week: "1992-05-10"
-      gross: 25684
-      attendance: 2420
-      capacity_pct: 60.62
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Hamlet"
   url: "https://en.wikipedia.org/wiki/Hamlet"
@@ -351,11 +306,12 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -372,9 +328,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Hamlet
@@ -393,12 +346,13 @@ Hamlet is one of the world's most frequently performed plays, with a rich and di
 | --- | --- |
 | Opened | 1936-10-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-01-30 |
 | Performances | 132 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | St. James Theatre (Broadway), New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -447,6 +401,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -489,20 +447,7 @@ No orchestra credits recorded.
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 9 |
-| First report | 1992-03-15 |
-| Last report | 1992-05-10 |
-| Total gross | $665,378 |
-| Paid attendance | 28,273 |
-| Reported performances | 45 |
-| Average ticket | $23.53 |
-| Average capacity | 79.7% |
-| Best week | 1992-04-19 · $88,896 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -532,18 +477,17 @@ Hamlet and Horatio happen upon Ophelia's funeral, and Laertes and Hamlet fight. 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hamlet](https://en.wikipedia.org/wiki/Hamlet) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

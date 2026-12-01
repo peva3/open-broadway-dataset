@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Peter Russo"
+      performer: "Gary Merrill"
+      person_id: "90501"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,12 +164,23 @@ people:
       role: "director"
       name: "Ezra Hunt"
       person_id: "33117"
+    - department: "direction"
+      role: "Director"
+      name: "Ezra Hunt"
+      person_id: "33117"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
   producers:
     - role: "producer"
+      name: "George Abbott"
+      person_id: "38274"
+    - role: "Producer"
       name: "George Abbott"
       person_id: "38274"
   crew:
@@ -170,6 +188,12 @@ people:
       name: "Robert Griffith"
       person_id: "94178"
     - role: "assistant stage manager"
+      name: "Walter Wagner"
+      person_id: "109352"
+    - role: "Stage Manager"
+      name: "Robert E Griffith"
+      person_id: "94023"
+    - role: "Assistant Stage Manager"
       name: "Walter Wagner"
       person_id: "109352"
   orchestra: []
@@ -242,6 +266,7 @@ See My Lawyer is a 1945 American comedy film directed by Edward F. Cline and wri
 | --- | --- |
 | Opened | 1939-09-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-04-06 |
 | Performances | 224 |
 | Intermissions | 0 |
@@ -267,6 +292,7 @@ No pre-Broadway engagement recorded.
 | Joseph O'Rourke | Millard Mitchell |
 | Morris Schneerer | Teddy Hart |
 | Peter Russo | Gary Merrill |
+| Peter Russo | Gary Merrill |
 | Police Officer | Carroll Ashburn |
 | Robert Carlin | Eddie Nugent |
 | S.B. Jameson | Fleming Ward |
@@ -281,6 +307,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -289,18 +319,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ezra Hunt |
 | director | Ezra Hunt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Carl Fisher, Charles Harris |
+| Press Representative | Phyllis Perlman, Sol Jacobson |
+| Producer | George Abbott |
 | business manager | Charles Harris |
 | press representative | Phyllis Perlman |
 | producer | George Abbott |
@@ -309,6 +344,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Walter Wagner |
+| Stage Manager | Robert E Griffith |
 | assistant stage manager | Walter Wagner |
 | stage manager | Robert Griffith |
 
@@ -320,6 +357,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Arrangements | Alexander Haas |
+| Writer | Harry Clork, Richard Maibaum |
 | playwright | Richard Maibaum |
 
 ## Box Office

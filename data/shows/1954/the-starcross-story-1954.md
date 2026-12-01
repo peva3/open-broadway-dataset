@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lady Starcross"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Trenchard"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,13 +122,33 @@ people:
       role: "director (staging)"
       name: "John C Wilson"
       person_id: "57054"
+    - department: "direction"
+      role: "Staging"
+      name: "John C Wilson"
+      person_id: "57054"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "Producer"
+      name: "John C Wilson"
+      person_id: "57054"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
+    - role: "Producer"
+      name: "Sherman S Krellberg"
+      person_id: "99798"
   crew:
     - role: "stage manager"
+      name: "Ward Bishop"
+      person_id: "109429"
+    - role: "Stage Manager"
       name: "Ward Bishop"
       person_id: "109429"
   orchestra: []
@@ -180,6 +214,7 @@ sources:
 | --- | --- |
 | Opened | 1954-01-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-01-13 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -202,8 +237,10 @@ No pre-Broadway engagement recorded.
 | Ellen | Una O'Connor |
 | George Phillips | Christopher Plummer |
 | James Trenchard | Anthony Ross |
+| James Trenchard | Anthony Ross |
 | Jean Benson (Halliday) | Doris Patston |
 | Lady Starcross | Eva Le Gallienne |
+| Lady Starcross | Eva LeGallienne |
 | Laura Shipman | Philippa Bevans |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -211,6 +248,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -220,22 +261,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John C Wilson |
 | director (staging) | John C Wilson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | John C Wilson, Messrs Shubert, Sherman S Krellberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Ward Bishop |
 | stage manager | Ward Bishop |
 
 ## Orchestra
@@ -246,6 +292,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Diana Morgan |
 | playwright | Diana Morgan |
 
 ## Box Office

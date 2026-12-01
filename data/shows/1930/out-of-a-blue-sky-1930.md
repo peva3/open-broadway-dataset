@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1930-02-08"
       end: null
@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Paul"
+      performer: "B F Kamsler"
+      person_id: "7910"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,8 +171,15 @@ people:
       role: "director"
       name: "Leslie Howard"
       person_id: "66701"
+    - department: "direction"
+      role: "Director"
+      name: "Leslie Howard"
+      person_id: "66701"
   producers:
     - role: "producer"
+      name: "Tom Van Dycke"
+      person_id: "105658"
+    - role: "Producer"
       name: "Tom Van Dycke"
       person_id: "105658"
   crew: []
@@ -226,7 +240,7 @@ sources:
 
 # Out of a Blue Sky
 
-*Original play · opened 08 February 1930 at the Booth Theatre (Broadway), New York*
+*Original play · opened 08 February 1930 at the Booth Theatre, New York*
 
 ## Run
 
@@ -234,11 +248,12 @@ sources:
 | --- | --- |
 | Opened | 1930-02-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 17 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -259,6 +274,7 @@ No pre-Broadway engagement recorded.
 | Joe | Martin Noble |
 | Lewis Leitner | Lee Crowe |
 | Lottie | Willa Grey |
+| Paul | B F Kamsler |
 | Paul | Benjamin Kamsler |
 | Paul Rana | Warren William |
 | Play Reader | William Gargan |
@@ -274,6 +290,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -282,6 +302,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Leslie Howard |
 | director | Leslie Howard |
 
 ## Design
@@ -292,6 +313,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Tom Van Dycke |
 | producer | Tom Van Dycke |
 
 ## Stage Crew
@@ -306,6 +328,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From the German of | Hans Chlumberg |
+| Writer | Leslie Howard |
 | playwright | Leslie Howard |
 
 ## Box Office

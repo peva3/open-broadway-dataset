@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-20"
-  closing: null
+  closing: "1929-01-19"
 counts:
   previews: null
   performances: 71
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1928-11-20"
-      end: null
+      end: "1929-01-19"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Columbine; Judy"
+      performer: "Jane Cowl"
+      person_id: "52523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pantaloon; Papa Louis"
+      performer: "Harry Davenport"
+      person_id: "43890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchessa di Carlione; Ophelia"
+      performer: "Marion Evensen"
+      person_id: "74039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchessa di Carlione"
+      performer: "Lionel Hogarth"
+      person_id: "67912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey; Principe Guilio di Caravodossi"
+      performer: "Robert Lowe"
+      person_id: "94453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Parrot; Pierrot"
+      performer: "Philip Merivale"
+      person_id: "89793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doge of Venice; Grimaldi"
+      performer: "William R Randall"
+      person_id: "111356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Desti; Harlequin"
+      performer: "Guy Standing"
+      person_id: "42380"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,8 +213,18 @@ people:
       role: "director (staging)"
       name: "Priestly Morrison"
       person_id: "90400"
+    - department: "direction"
+      role: "Staging"
+      name: "Priestly Morrison"
+      person_id: "90400"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew: []
@@ -197,7 +263,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -219,7 +284,7 @@ sources:
 
 # The Jealous Moon
 
-*Original play · opened 20 November 1928 at the Majestic Theatre (Broadway), New York*
+*Original play · opened 20 November 1928 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -227,12 +292,13 @@ sources:
 | --- | --- |
 | Opened | 1928-11-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-01-19 |
 | Performances | 71 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -243,16 +309,24 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Columbine | Jane Cowl |
+| Columbine; Judy | Jane Cowl |
+| Desti; Harlequin | Guy Standing |
 | Doge of Venice | William Randall |
+| Doge of Venice; Grimaldi | William R Randall |
 | Duchessa di Carlione | A Lionel Hogarth |
+| Duchessa di Carlione | Lionel Hogarth |
 | Duchessa di Carlione | Marion Evenson |
+| Duchessa di Carlione; Ophelia | Marion Evensen |
 | Gondolier | Garner Weed |
 | Gown-Boy | Ben W Barnett |
 | Hamlet | Richard Nicholls |
 | Harlequin | Guy Standing |
 | Horatio | Coburn Goodwin |
+| Joey; Principe Guilio di Caravodossi | Robert Lowe |
 | Pantaloon | Harry Davenport |
+| Pantaloon; Papa Louis | Harry Davenport |
 | Peter Parrot | Philip Merivale |
+| Peter Parrot; Pierrot | Philip Merivale |
 | Principe Guilio di Caravodossi | Robert Lowe |
 | Principessa Guilio di Caravodossi | Esther Stockton |
 | Punch | Leo Stark |
@@ -266,6 +340,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -274,6 +352,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Priestly Morrison |
 | director (staging) | Priestly Morrison |
 
 ## Design
@@ -284,6 +363,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman, William A Brady |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -298,6 +378,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jane Cowl, Theodore Charles |
 | playwright | Jane Cowl |
 
 ## Box Office
@@ -318,7 +399,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

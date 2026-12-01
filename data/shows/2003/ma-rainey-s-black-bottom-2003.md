@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-01-22"
   opening: "2003-02-06"
   closing: "2003-04-06"
 counts:
-  previews: null
+  previews: 14
   performances: 68
   intermissions: 0
 runtime_minutes: null
@@ -135,7 +135,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Levee"
+      performer: "Anthony Mackie"
+      person_id: "6205"
+      covers: null
+      start: null
+      end: null
+    - character: "Cutler; Slow Drag; Toledo"
+      performer: "Helmar Augustus Cooper"
+      person_id: "45861"
+      covers: null
+      start: null
+      end: null
+    - character: "Ma Rainey"
+      performer: "Ebony Jo Ann"
+      person_id: "26511"
+      covers: null
+      start: null
+      end: null
+    - character: "Levee; Slow Drag; Sylvester"
+      performer: "Leland Gantt"
+      person_id: "65883"
+      covers: null
+      start: null
+      end: null
+    - character: "Dussie Mae"
+      performer: "Rochelle Hogue"
+      person_id: "95232"
+      covers: null
+      start: null
+      end: null
+    - character: "Irvin; Policeman; Sturdyvant"
+      performer: "Joe Zaloom"
+      person_id: "56558"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -143,6 +179,10 @@ people:
       role: "musical director"
       name: "Dwight Andrews"
       person_id: "25966"
+    - department: "music"
+      role: "Musical Director"
+      name: "Dwight D Andrews"
+      person_id: "25972"
     - department: "direction"
       role: "fight director"
       name: "David S Leong"
@@ -155,6 +195,18 @@ people:
       role: "assistant director"
       name: "Tamara Fisch"
       person_id: "102985"
+    - department: "direction"
+      role: "Director"
+      name: "Marion McClinton"
+      person_id: "74142"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Tamara Fisch"
+      person_id: "102985"
+    - department: "direction"
+      role: "Fight Director"
+      name: "David S Leong"
+      person_id: "22237"
     - department: "design"
       role: "associate costume designer"
       name: "Bonnie McCoy"
@@ -191,6 +243,54 @@ people:
       role: "assistant scenic designer"
       name: "Zhanna Gurvich"
       person_id: "112587"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Sound Design"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Hair Design"
+      name: "Qodi Armstrong"
+      person_id: "90560"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Bonnie McCoy"
+      person_id: "12435"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Zhanna Gurvich"
+      person_id: "112587"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Catherine D Mardis"
+      person_id: "15353"
+    - department: "design"
+      role: "Miss Goldberg's Hair Design"
+      name: "Julia Walker"
+      person_id: "pbp-juliawalker"
   producers:
     - role: "associate producer"
       name: "Alice Chebba Walsh"
@@ -204,6 +304,69 @@ people:
     - role: "producer (in association with)"
       name: "Morton Swinsky"
       person_id: "81952"
+    - role: "Producer"
+      name: "Benjamin Mordecai"
+      person_id: "9428"
+    - role: "Producer"
+      name: "Sageworks"
+      person_id: "pbp-sageworks"
+    - role: "Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Producer"
+      name: "Harriet Newman Leve"
+      person_id: "43578"
+    - role: "Producer"
+      name: "Jennifer Manocherian"
+      person_id: "54567"
+    - role: "Producer"
+      name: "Kim Poster"
+      person_id: "63814"
+    - role: "Producer"
+      name: "Theatre Royal Haymarket Productions"
+      person_id: "pbp-theatreroyalhaymarketproductions"
+    - role: "Producer"
+      name: "Whoopi Goldberg"
+      person_id: "109812"
+    - role: "Associate Producer"
+      name: "Peg McFeeley Golden"
+      person_id: "pbp-pegmcfeeleygolden"
+    - role: "Associate Producer"
+      name: "Willa Shalit"
+      person_id: "pbp-willashalit"
+    - role: "Associate Producer"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "Associate Producer"
+      name: "James D Stern"
+      person_id: "51385"
+    - role: "Associate Producer"
+      name: "Brian Brolly"
+      person_id: "pbp-brianbrolly"
+    - role: "Associate Producer"
+      name: "Susan Dietz"
+      person_id: "pbp-susandietz"
+    - role: "Associate Producer"
+      name: "Debbie Bisno"
+      person_id: "22628"
+    - role: "Associate Producer"
+      name: "Alice Chebba Walsh"
+      person_id: "3197"
+    - role: "Original Producer"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
+    - role: "Original Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Associate Producer"
+      name: "Martha Buchanan"
+      person_id: "pbp-marthabuchanan"
+    - role: "Associate Producer"
+      name: "Michael Fuchs"
+      person_id: "78679"
+    - role: "Associate Producer"
+      name: "Nancy Myers"
+      person_id: "83547"
   crew:
     - role: "stage manager"
       name: "Cynthia Kocher"
@@ -211,6 +374,15 @@ people:
     - role: "production stage manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "Production Manager"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "Production Stage Manager"
+      name: "Diane DiVita"
+      person_id: "23367"
+    - role: "Stage Manager"
+      name: "Cynthia Kocher"
+      person_id: "20211"
   orchestra: []
   replacements: []
 box_office:
@@ -311,11 +483,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -354,7 +523,8 @@ Ma Rainey's Black Bottom was published in the early 1980s and premiered at the E
 | Field | Value |
 | --- | --- |
 | Opened | 2003-02-06 |
-| Previewed from | — |
+| Previewed from | 2003-01-22 |
+| Previews | 14 |
 | Closed | 2003-04-06 |
 | Performances | 68 |
 | Intermissions | 0 |
@@ -390,18 +560,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cutler; Slow Drag; Toledo | Helmar Augustus Cooper | Understudy/Swing |
+| Dussie Mae | Rochelle Hogue | Understudy/Swing |
+| Irvin; Policeman; Sturdyvant | Joe Zaloom | Understudy/Swing |
+| Levee | Anthony Mackie | Understudy/Swing |
+| Levee; Slow Drag; Sylvester | Leland Gantt | Understudy/Swing |
+| Ma Rainey | Ebony Jo Ann | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Dwight D Andrews |
 | musical director | Dwight Andrews |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Tamara Fisch |
+| Director | Marion McClinton |
+| Fight Director | David S Leong |
 | assistant director | Tamara Fisch |
 | director | Marion McClinton |
 | fight director | David S Leong |
@@ -410,6 +595,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Zhanna Gurvich |
+| Assistant Sound Design | Catherine D Mardis |
+| Associate Costume Design | Bonnie McCoy |
+| Associate Lighting Design | Hilary Manners |
+| Associate Sound Design | Christopher Cronin |
+| Costume Design | Toni Leslie James |
+| Hair Design | Qodi Armstrong |
+| Lighting Design | Donald Holder |
+| Miss Goldberg's Hair Design | Julia Walker |
+| Scenic Design | David Gallo |
+| Sound Design | Michael Bodeen, Rob Milburn |
 | assistant scenic designer | Zhanna Gurvich |
 | assistant sound designer | Catherine D Mardis |
 | associate costume designer | Bonnie McCoy |
@@ -424,6 +620,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Adam J Miller |
+| Associate Producer | Alice Chebba Walsh, Brian Brolly, Debbie Bisno, James D Stern, Martha Buchanan, Michael Fuchs, Morton Swinsky, Nancy Myers, Peg McFeeley Golden, Susan Dietz, Willa Shalit |
+| Casting | Janet Foster |
+| Company Manager | Bobby Driggers |
+| General Manager | Roger Alan Gindi |
+| General Press Representative | Barlow Hartman |
+| Internet Marketing | Situation Interactive |
+| Marketing | TMG - The Marketing Group |
+| Original Producer | Frederick Zollo, Robert Cole |
+| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
+| Producer | Benjamin Mordecai, Harriet Newman Leve, Jennifer Manocherian, Kim Poster, Robert G Bartner, Sageworks, Theatre Royal Haymarket Productions, Whoopi Goldberg |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Adam Miller |
 | associate producer | Alice Chebba Walsh |
@@ -440,6 +648,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Tech Production Services, Inc. |
+| Production Stage Manager | Diane DiVita |
+| Stage Manager | Cynthia Kocher |
 | production stage manager | Diane DiVita |
 | stage manager | Cynthia Kocher |
 
@@ -451,6 +662,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Audience Development | Donna Walker-Kuhne, Marcia Pendelton |
+| Featuring "Doctor Jazz" | Joseph Oliver, Walter Melrose |
+| Featuring "Hear Me Talking to You" | Louis Armstrong |
+| Featuring "Ma Rainey's Black Bottom" and "See See Rider" | Ma Rainey |
+| Featuring "Trust No Man" | Lillian Hardeway Henderson |
+| Photographer | Joan Marcus |
+| Playwright | August Wilson |
+| Promotions | TMG - The Marketing Group |
+| Technical Supervisor | Tech Production Services, Inc. |
 | playwright | August Wilson |
 | production photographer | Joan Marcus |
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -494,13 +714,9 @@ By the time Ma Rainey arrives with entourage in tow, recording has fallen badly 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

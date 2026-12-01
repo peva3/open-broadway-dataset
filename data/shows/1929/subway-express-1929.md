@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-09-24"
-  closing: null
+  closing: "1930-05-01"
 counts:
   previews: null
   performances: 271
@@ -22,7 +22,7 @@ venues:
     - name: "Liberty Theatre"
       city: "New York"
       start: "1929-09-24"
-      end: null
+      end: "1930-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -352,12 +352,36 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Cotton"
+      performer: "William T Hayes"
+      person_id: "111573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mechanic; Second Sailor"
+      performer: "Garland Kerr"
+      person_id: "37612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harlem Lady"
+      performer: "Elizabeth Taylor"
+      person_id: "29774"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "Edward A Blatt"
+      person_id: "27635"
+    - role: "Producer"
       name: "Edward A Blatt"
       person_id: "27635"
   crew: []
@@ -396,7 +420,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -426,12 +449,13 @@ sources:
 | --- | --- |
 | Opened | 1929-09-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-05-01 |
 | Performances | 271 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Liberty Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -455,16 +479,19 @@ No pre-Broadway engagement recorded.
 | First Sailor | Thomas Linker |
 | First Sheik | Anthony Pawley |
 | George Mason | Arthur Hughes |
+| Harlem Lady | Elizabeth Taylor |
 | Harlem Lady | "iii" Elizabeth Taylor |
 | Harold Zlotnick | Jackie Winston |
 | Helen | Jeska Thompson |
 | Herman Stevens | J Hammond Dailey |
 | Inspector Hannen | Edward Ellis |
 | Mechanic | Garland Kerr |
+| Mechanic; Second Sailor | Garland Kerr |
 | Miss Smith | Janet Gay |
 | Morris | Alexander Micone |
 | Motorman | William Pawley |
 | Mr. Anderson | Charles Newsom |
+| Mr. Cotton | William T Hayes |
 | Mr. Cotton | William T Hays |
 | Mr. Perkins | William Dupont |
 | Mr. Zlotnick | Louis Jospey |
@@ -494,6 +521,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -510,6 +541,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Edward A Blatt |
 | producer | Edward A Blatt |
 
 ## Stage Crew
@@ -524,6 +556,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eva Kay Flint, Martha Madison |
 | playwright | Martha Madison |
 
 ## Box Office
@@ -544,7 +577,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

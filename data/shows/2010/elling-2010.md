@@ -13,8 +13,8 @@ dates:
   opening: "2010-11-21"
   closing: "2010-11-28"
 counts:
-  previews: null
-  performances: 0
+  previews: 22
+  performances: 9
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -86,7 +86,39 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Gunn; Johanne; Poet; Reidun Nordsletten"
+      performer: "Jennifer Coolidge"
+      person_id: "54510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Asli; Poet"
+      performer: "Jeremy Shamos"
+      person_id: "54754"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Frank Asli; Kjell Bjarne"
+      performer: "Ted Koch"
+      person_id: "103232"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfons Jorgensen; Elling"
+      performer: "Robert Emmet Lunney"
+      person_id: "94057"
+      covers: null
+      start: null
+      end: null
+    - character: "Gunn; Johanne; Poet; Reidun Nordsletten"
+      performer: "Lusia Strus"
+      person_id: "70240"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -102,6 +134,14 @@ people:
       role: "director"
       name: "Doug Hughes"
       person_id: "25587"
+    - department: "direction"
+      role: "Director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Alexander Greenfield"
+      person_id: "2630"
     - department: "design"
       role: "costume designer"
       name: "Catherine Zuber"
@@ -134,6 +174,46 @@ people:
       role: "hair and wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Nicole Moody"
+      person_id: "84789"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Justin Partier"
+      person_id: "61588"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Sanderson"
+      person_id: "22248"
   producers:
     - role: "producer (in association with)"
       name: "Bob Boyett"
@@ -147,6 +227,72 @@ people:
     - role: "associate producer"
       name: "Tali Pelman"
       person_id: "102955"
+    - role: "Producer"
+      name: "Howard Panter"
+      person_id: "47502"
+    - role: "Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Producer"
+      name: "Bill Kenwright"
+      person_id: "11177"
+    - role: "Producer"
+      name: "John O'Boyle"
+      person_id: "pbp-johnoboyle"
+    - role: "Producer"
+      name: "Deborah Barrera"
+      person_id: "pbp-deborahbarrera"
+    - role: "Producer"
+      name: "Burnt Umber Productions"
+      person_id: "13526"
+    - role: "Producer"
+      name: "Finola Dwyer"
+      person_id: "pbp-finoladwyer"
+    - role: "Producer"
+      name: "Elling Ellingsen"
+      person_id: "pbp-ellingellingsen"
+    - role: "Producer"
+      name: "Magnus Karlsen"
+      person_id: "pbp-magnuskarlsen"
+    - role: "Producer"
+      name: "William O.S. Ballard"
+      person_id: "pbp-williamosballard"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "Ronnie Planalp"
+      person_id: "pbp-ronnieplanalp"
+    - role: "Producer"
+      name: "Toledo Productions"
+      person_id: "pbp-toledoproductions"
+    - role: "Producer"
+      name: "Lorenzo Thione"
+      person_id: "pbp-lorenzothione"
+    - role: "Producer"
+      name: "Jay Kuo"
+      person_id: "53303"
+    - role: "Producer"
+      name: "Harris Karma Productions"
+      person_id: "pbp-harriskarmaproductions"
+    - role: "Producer"
+      name: "Jayne Baron Sherman"
+      person_id: "pbp-jaynebaronsherman"
+    - role: "Producer"
+      name: "Robert Driemeyer"
+      person_id: "94002"
+    - role: "Producer"
+      name: "Cameron/Mathieu"
+      person_id: "pbp-cameronmathieu"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Associate Producer"
+      name: "Tali Pelman"
+      person_id: "102955"
+    - role: "Executive Producer"
+      name: "David Lazar"
+      person_id: "21969"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -155,6 +301,12 @@ people:
       name: "Barclay Stiff"
       person_id: "8440"
     - role: "stage manager"
+      name: "Kelly Beaulieu"
+      person_id: "63071"
+    - role: "Production Stage Manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "Stage Manager"
       name: "Kelly Beaulieu"
       person_id: "63071"
   orchestra: []
@@ -207,10 +359,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -250,8 +400,9 @@ A different (and less successful) version of the play premiered on Broadway on N
 | --- | --- |
 | Opened | 2010-11-21 |
 | Previewed from | 2010-11-02 |
+| Previews | 22 |
 | Closed | 2010-11-28 |
-| Performances | unknown |
+| Performances | 9 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
@@ -269,6 +420,8 @@ No pre-Broadway engagement recorded.
 | Elling | Denis O'Hare |
 | Elling | Robert Emmet Lunney |
 | Frank Asli | Ted Koch |
+| Frank Asli; Poet | Jeremy Shamos |
+| Gunn; Johanne; Poet; Reidun Nordsletten | Jennifer Coolidge |
 | Kjell Bjarne | Brendan Fraser |
 | Poet | Jennifer Coolidge |
 | Poet | Jeremy Shamos |
@@ -278,7 +431,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alfons Jorgensen; Elling | Robert Emmet Lunney | Understudy/Swing |
+| Frank Asli; Kjell Bjarne | Ted Koch | Understudy/Swing |
+| Gunn; Johanne; Poet; Reidun Nordsletten | Lusia Strus | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -290,6 +451,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Alexander Greenfield |
+| Director | Doug Hughes |
 | assistant director | Alexander Greenfield |
 | director | Doug Hughes |
 
@@ -297,6 +460,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Nicole Moody, Ryan Park |
+| Associate Lighting Designer | Justin Partier |
+| Associate Scenic Designer | Christine Peters |
+| Associate Sound Designer | David Sanderson |
+| Costume Design | Catherine Zuber |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Kenneth Posner |
+| Scenic Design | Scott Pask |
+| Sound Design | David Van+Tieghem |
 | associate costume designer | Ryan Park |
 | associate lighting designer | Justin Partier |
 | associate scenic designer | Christine Peters |
@@ -310,6 +482,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Tali Pelman |
+| Casting | Jim Carnahan |
+| Company Manager | Adam J Miller |
+| Executive Producer | David Lazar |
+| General Manager | Marshall B Purdy, Stuart Thompson Productions |
+| Marketing | SpotCo |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Kelly Guiod, Susanne Tighe |
+| Producer | Bill Kenwright, Burnt Umber Productions, Cameron/Mathieu, David Mirvish, Deborah Barrera, Elling Ellingsen, Finola Dwyer, Harris Karma Productions, Howard Panter, Jay Kuo, Jayne Baron Sherman, John O'Boyle, Lorenzo Thione, Magnus Karlsen, Robert Driemeyer, Robert G Bartner, Ronnie Planalp, The+Dodgers, Toledo Productions, William O.S. Ballard |
+| Website/Interactive Marketing | SpotCo |
 | associate producer | Tali Pelman |
 | casting | Jim Carnahan C.S.A. |
 | company manager | Adam J Miller |
@@ -324,6 +506,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Barclay Stiff |
+| Stage Manager | Kelly Beaulieu |
 | production manager | Aurora Productions |
 | production stage manager | Barclay Stiff |
 | stage manager | Kelly Beaulieu |
@@ -336,6 +520,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novels by | Ingvar Ambj&oslash;rnsen |
+| New English Adaptation | Simon Bent |
+| Original Music | David Van+Tieghem |
+| Original Stage and Film Adaptation | Axel Hellstenius, Petter N&aelig;ss |
+| Photographer | Joan Marcus |
+| Produced by Howard Panter for ATG | ATG Entertainment |
+| Produced in Association with | Bob Boyett |
+| Production Management | Aurora Productions |
 | playwright (new english adaptation) | Simon Bent |
 | playwright (stage and film adaptation collaborator) | Petter Naess |
 | playwright (stage and film adaptation) | Axel Hellstenius |
@@ -374,14 +566,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

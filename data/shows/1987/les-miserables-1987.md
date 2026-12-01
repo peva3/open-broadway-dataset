@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-02-28"
   opening: "1987-03-12"
   closing: "2003-05-18"
 counts:
@@ -19,15 +19,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Broadway Theatre"
+      city: "New York"
+      start: "1987-03-12"
+      end: "2003-05-18"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Kennedy Center [Eisenhower Theatre]"
-        city: "Washington"
-        start: "1987-03-12"
-        end: "2003-05-18"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -276,7 +276,1183 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Ivan Rutherford"
+      person_id: "pbp-ivanrutherford"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Timothy Shew"
+      person_id: "105103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "J Mark McVey"
+      person_id: "49626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Marien"
+      person_id: "pbp-robertmarien"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Craig Schulman"
+      person_id: "pbp-craigschulman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donn Cook"
+      person_id: "24422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Randal Keith"
+      person_id: "pbp-randalkeith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark McKerracher"
+      person_id: "74725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Philip Hernández"
+      person_id: "89744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gary Morris"
+      person_id: "pbp-garymorris"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Fisher"
+      person_id: "pbp-davidfisher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Fred Inkley"
+      person_id: "36464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Evan"
+      person_id: "94069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William Solo"
+      person_id: "pbp-williamsolo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Norman A Large"
+      person_id: "85351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Westenberg"
+      person_id: "94987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Cuccioli"
+      person_id: "93937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Hunt"
+      person_id: "94273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert DuSold"
+      person_id: "pbp-robertdusold"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Kinsey"
+      person_id: "pbp-richardkinsey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Gallagher"
+      person_id: "94138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chuck Wagner"
+      person_id: "18234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shuler Hensley"
+      person_id: "100002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Merwin Foard"
+      person_id: "78322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joseph Mahowald"
+      person_id: "59808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael McCarthy"
+      person_id: "pbp-michaelmccarthy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Terrence Mann"
+      person_id: "103492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gregg Edelman"
+      person_id: "41933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anthony Crivello"
+      person_id: "6152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Herndon Lackey"
+      person_id: "46885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Innvar"
+      person_id: "18093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Masenheimer"
+      person_id: "22043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Samuel"
+      person_id: "89412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Dawn Carson"
+      person_id: "102064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lisa Capps"
+      person_id: "pbp-lisacapps"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Juliet Lambert"
+      person_id: "61277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Debbie Gravitte"
+      person_id: "22632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christy Baron"
+      person_id: "pbp-christybaron"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maureen Moore"
+      person_id: "77080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lauren Kennedy Brady"
+      person_id: "pbp-laurenkennedybrady"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laurie Beechman"
+      person_id: "65175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jacquelyn Piro Donovan"
+      person_id: "pbp-jacquelynpirodonovan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donna Kane"
+      person_id: "24452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrea McArdle"
+      person_id: "4595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jayne Paterson"
+      person_id: "53393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jane Bodle"
+      person_id: "52485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susie McMonagle"
+      person_id: "pbp-susiemcmonagle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Gilmour"
+      person_id: "pbp-susangilmour"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Catherine Hickland"
+      person_id: "pbp-catherinehickland"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rachel York"
+      person_id: "90887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Florence Lacey"
+      person_id: "34118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paige O'Hara"
+      person_id: "86569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alice Ripley"
+      person_id: "3444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Melba Moore"
+      person_id: "78060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eponine; Whore"
+      performer: "Frances Ruffelle"
+      person_id: "34809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rona Figueroa"
+      person_id: "95709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Deborah Gibson"
+      person_id: "pbp-deborahgibson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sarah E. Litzsinger"
+      person_id: "pbp-sarahelitzsinger"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shanice"
+      person_id: "pbp-shanice"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sarah Uriarte Berry"
+      person_id: "98820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brandy Brown"
+      person_id: "12685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Megan Lawrence"
+      person_id: "77963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jessica Snow Wilson"
+      person_id: "55218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lea Salonga"
+      person_id: "65479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jessica Bogart"
+      person_id: "pbp-jessicabogart"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Diana Kaarina"
+      person_id: "pbp-dianakaarina"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Candese Marchese"
+      person_id: "pbp-candesemarchese"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michele Maika"
+      person_id: "pbp-michelemaika"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Catherine Brunell"
+      person_id: "15319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tia Riebling"
+      person_id: "104875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dawn Younker"
+      person_id: "pbp-dawnyounker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Naimo"
+      person_id: "54575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kelli Rabke"
+      person_id: "63061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kelli James"
+      person_id: "63058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Natalie Toro"
+      person_id: "83855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kerry Butler"
+      person_id: "63562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chain Gang; Thénardier"
+      performer: "Leo Burmester"
+      person_id: "66045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nick Wyman"
+      person_id: "84730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ed Dixon"
+      person_id: "26549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "JP Dougherty"
+      person_id: "49970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Drew Eshelman"
+      person_id: "pbp-dreweshelman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Allen Fitzpatrick"
+      person_id: "3761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adam Heller"
+      person_id: "786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Fuschia Walker"
+      person_id: "37244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Diana Rogers"
+      person_id: "pbp-dianarogers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jean Fitzgibbons"
+      person_id: "pbp-jeanfitzgibbons"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gina Ferrall"
+      person_id: "40584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Evalyn Baron"
+      person_id: "32691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tregoney Shepherd"
+      person_id: "pbp-tregoneyshepherd"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kathy Santen"
+      person_id: "pbp-kathysanten"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betsy Joslyn"
+      person_id: "10395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aymee Garcia"
+      person_id: "7876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chain Gang; Marius"
+      performer: "David Bryant"
+      person_id: "pbp-davidbryant"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eric Kunze"
+      person_id: "pbp-erickunze"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ricky Martin"
+      person_id: "93380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Craig Rubano"
+      person_id: "19990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hugh Panaro"
+      person_id: "47723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rich Affannato"
+      person_id: "pbp-richaffannato"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chris Diamantopoulos"
+      person_id: "pbd-chrisdiamantopoulos"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ray Walker"
+      person_id: "91646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matthew Poretta"
+      person_id: "76757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marsh Hanson"
+      person_id: "pbp-marshhanson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Lockyer"
+      person_id: "89301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Leone"
+      person_id: "57975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Sutherland Lynch"
+      person_id: "pbp-michaelsutherlandlynch"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Donoghue"
+      person_id: "pbp-tomdonoghue"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kevin Kern"
+      person_id: "63653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephen Brian Patterson"
+      person_id: "pbp-stephenbrianpatterson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cosette; Whore"
+      performer: "Judy Kuhn"
+      person_id: "60797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gretchen Kingsley"
+      person_id: "42076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephanie Waters"
+      person_id: "pbp-stephaniewaters"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Melissa Anne Davis"
+      person_id: "pbp-melissaannedavis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Lee Andrews"
+      person_id: "54561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christeena Michelle Riggs"
+      person_id: "pbp-christeenamichelleriggs"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tracy Shayne"
+      person_id: "106088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tamra Hayden"
+      person_id: "pbp-tamrahayden"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tobi Foster"
+      person_id: "pbp-tobifoster"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kate Fisher"
+      person_id: "pbp-katefisher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sandra Turley"
+      person_id: "pbp-sandraturley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chain Gang; Enjolras"
+      performer: "Michael Maguire"
+      person_id: "78928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brian Herriott"
+      person_id: "pbp-brianherriott"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ron Bohmer"
+      person_id: "95599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephen R Buntrock"
+      person_id: "101377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Mark Peterson"
+      person_id: "pbp-christophermarkpeterson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Davis"
+      person_id: "9164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul A. Avedisian"
+      person_id: "pbp-paulaavedisian"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lawrence Anderson"
+      person_id: "pbp-lawrenceanderson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Aaron Tesoro"
+      person_id: "pbp-robertaarontesoro"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joe Locarro"
+      person_id: "56385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joseph Kolinski"
+      person_id: "59737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gary Mauer"
+      person_id: "pbp-garymauer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Woman; Woman Worker"
+      performer: "Cindy Benson"
+      person_id: "18262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Whore; Woman Worker; Young Girl"
+      performer: "Jane Bodle"
+      person_id: "52485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courfeyrac; Drinker; Farmer; Worker"
+      performer: "Jesse Corti"
+      person_id: "55099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bamatabois; Chain Gang; Grantaire; Other Drinker"
+      performer: "Anthony Crivello"
+      person_id: "6152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Factory Girl; Other Drinker; Whore; Young Prostitute"
+      performer: "Ann Crumb"
+      person_id: "5231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chain Gang; Joly; Old Couple; Sailor; Worker"
+      performer: "John Dewar"
+      person_id: "57268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diner; Whore; Woman Worker"
+      performer: "Joanna Glushak"
+      person_id: "56083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Innkeeper's Wife; Old Beggar Woman; Other Drinker; Whore"
+      performer: "Susan Goodman"
+      person_id: "102096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chain Gang; Combeferre; Foreman; Traveler"
+      performer: "Paul Harman"
+      person_id: "87672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Whore; Young Girl"
+      performer: "Kelli James"
+      person_id: "63058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Whore; Young Couple"
+      performer: "Gretchen Kingsley"
+      person_id: "42076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chain Gang; Feuilly; Sailor; Young Man"
+      performer: "Joseph Kolinski"
+      person_id: "59737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop of Digne; Diner; Lesgles"
+      performer: "Norman A Large"
+      person_id: "85351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babet; Constable; Traveler"
+      performer: "Marcus Lovett"
+      person_id: "72228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brujon; Chain Gang; Other Drinker; Sailor"
+      performer: "Kevin Marcum"
+      person_id: "63670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drunk; Innkeeper; Jean Prouvaire; Pimp"
+      performer: "John Norman"
+      person_id: "58243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chain Gang; Labourer; Montparnasse; Young Couple"
+      performer: "Alex Santoriello"
+      person_id: "2544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crone; Old Couple; Woman Worker"
+      performer: "Marcie Shaw"
+      person_id: "72200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claquesous; Constable; Fauchelevent; Other Drinker; Pimp"
+      performer: "Steve Shocket"
+      person_id: "101592"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Patrick A'Hearn"
+      person_id: "87138"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Diane Della Piazza"
+      person_id: "23364"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jordan Leeds"
+      person_id: "59259"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean"
+      performer: "Kevin Marcum"
+      person_id: "63670"
+      covers: null
+      start: null
+      end: null
+    - character: "Enjolras; Jean Valjean"
+      performer: "Paul Harman"
+      person_id: "87672"
+      covers: null
+      start: null
+      end: null
+    - character: "Javert"
+      performer: "Anthony Crivello"
+      person_id: "6152"
+      covers: null
+      start: null
+      end: null
+    - character: "Javert; Thénardier"
+      performer: "Norman A Large"
+      person_id: "85351"
+      covers: null
+      start: null
+      end: null
+    - character: "Bishop of Digne"
+      performer: "John Dewar"
+      person_id: "57268"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Ann Crumb"
+      person_id: "5231"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Joanna Glushak"
+      person_id: "56083"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Cosette; Young Eponine"
+      performer: "Brandy Brown"
+      person_id: "12685"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Cosette"
+      performer: "Chrissie McDonald"
+      person_id: "17792"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Thénardier"
+      performer: "Cindy Benson"
+      person_id: "18262"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Thénardier"
+      performer: "Susan Goodman"
+      person_id: "102096"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier"
+      performer: "John Norman"
+      person_id: "58243"
+      covers: null
+      start: null
+      end: null
+    - character: "Gavroche"
+      performer: "R D Robb"
+      person_id: "90644"
+      covers: null
+      start: null
+      end: null
+    - character: "Eponine; Gavroche"
+      performer: "Kelli James"
+      person_id: "63058"
+      covers: null
+      start: null
+      end: null
+    - character: "Cosette; Eponine"
+      performer: "Gretchen Kingsley"
+      person_id: "42076"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Marcus Lovett"
+      person_id: "72228"
+      covers: null
+      start: null
+      end: null
+    - character: "Enjolras; Marius"
+      performer: "Joseph Kolinski"
+      person_id: "59737"
+      covers: null
+      start: null
+      end: null
+    - character: "Cosette"
+      performer: "Jane Bodle"
+      person_id: "52485"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -308,6 +1484,62 @@ people:
       role: "assistant conductor"
       name: "Sariva Goetz"
       person_id: "98841"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Billig"
+      person_id: "93771"
+    - department: "music"
+      role: "Conductor"
+      name: "Robert Billig"
+      person_id: "93771"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Jeffrey Silverman"
+      person_id: "pbp-jeffreysilverman"
+    - department: "music"
+      role: "Conductor"
+      name: "Dale Rieling"
+      person_id: "20539"
+    - department: "music"
+      role: "Conductor"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
+      role: "Conductor"
+      name: "Constantine Kitsopoulos"
+      person_id: "19631"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matthew Sklar"
+      person_id: "76775"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Dan Riddle"
+      person_id: "20735"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Rob Meffe"
+      person_id: "pbp-robmeffe"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jim Laev"
+      person_id: "55503"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Beth Williams"
+      person_id: "10352"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Sariva Goetz"
+      person_id: "98841"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Lawrence Yurman"
+      person_id: "65415"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Robert Billig"
+      person_id: "93771"
     - department: "direction"
       role: "resident director"
       name: "Jason Moore"
@@ -316,6 +1548,30 @@ people:
       role: "choreographer"
       name: "Kate Flatt"
       person_id: "62028"
+    - department: "direction"
+      role: "Director"
+      name: "Trevor Nunn"
+      person_id: "106147"
+    - department: "direction"
+      role: "Director"
+      name: "John Caird"
+      person_id: "57058"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Richard Jay Alexander"
+      person_id: "92855"
+    - department: "direction"
+      role: "Assistant Lighting Director"
+      name: "Sarah Lambert"
+      person_id: "pbp-sarahlambert"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Ken Caswell"
+      person_id: "pbp-kencaswell"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Jason Moore"
+      person_id: "53166"
     - department: "design"
       role: "costume designer"
       name: "Andreane Neofitou"
@@ -352,6 +1608,50 @@ people:
       role: "assistant lighting designer"
       name: "Ted Mather"
       person_id: "103246"
+    - department: "design"
+      role: "Costume Design"
+      name: "Andreane Neofitou"
+      person_id: "4607"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "Sound Design"
+      name: "Andrew Bruce"
+      person_id: "4658"
+    - department: "design"
+      role: "Sound Design"
+      name: "Autograph"
+      person_id: "pbp-autograph"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Keith Gonzales"
+      person_id: "62978"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Mark Menard"
+      person_id: "74729"
+    - department: "design"
+      role: "Hair and Wig Coordinator"
+      name: "Helen Gregor"
+      person_id: "45236"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Noel Howard"
+      person_id: "85099"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ted Mather"
+      person_id: "103246"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -360,6 +1660,18 @@ people:
       name: "Cameron Mackintosh"
       person_id: "14047"
     - role: "executive producer"
+      name: "Martin McCallum"
+      person_id: "75315"
+    - role: "Executive Producer"
+      name: "Richard Jay Alexander"
+      person_id: "92855"
+    - role: "Producer"
+      name: "Cameron Mackintosh"
+      person_id: "14047"
+    - role: "Executive Producer"
+      name: "Martin McCallum"
+      person_id: "75315"
+    - role: "Associate Producer"
       name: "Martin McCallum"
       person_id: "75315"
   crew:
@@ -372,6 +1684,33 @@ people:
     - role: "production stage manager"
       name: "Sam Stickler"
       person_id: "98209"
+    - role: "Technical Production Manager"
+      name: "John H. Paull, III"
+      person_id: "pbp-johnhpaulliii"
+    - role: "Production Stage Manager"
+      name: "Sam Stickler"
+      person_id: "98209"
+    - role: "Stage Manager"
+      name: "Mitchell Lemsky"
+      person_id: "81201"
+    - role: "Stage Manager"
+      name: "Fred Hanson"
+      person_id: "36433"
+    - role: "Production Stage Manager"
+      name: "Marybeth Abel"
+      person_id: "76381"
+    - role: "Production Stage Manager"
+      name: "Gregg N Kirsopp"
+      person_id: "41938"
+    - role: "Stage Manager"
+      name: "Jim Athens"
+      person_id: "pbp-jimathens"
+    - role: "Stage Manager"
+      name: "Brent Peterson"
+      person_id: "12763"
+    - role: "1st Assistant Stage Manager"
+      name: "Bryan Landrine"
+      person_id: "13303"
   orchestra:
     - instrument: "bass"
       performer: "Brian Hamm"
@@ -433,7 +1772,1335 @@ people:
       performer: "William Lanham"
       person_id: "111039"
       chair: null
-  replacements: []
+    - instrument: "Concertmaster"
+      performer: "Louann Montesi"
+      person_id: "pbp-louannmontesi"
+      chair: null
+    - instrument: "Bass"
+      performer: "Lindsey Horner"
+      person_id: "pbp-lindseyhorner"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "John Rojack"
+      person_id: "pbp-johnrojack"
+      chair: null
+    - instrument: "Cello"
+      performer: "Batia Lieberman"
+      person_id: "pbp-batialieberman"
+      chair: null
+    - instrument: "Cello"
+      performer: "Clay C Ruede"
+      person_id: "18892"
+      chair: null
+    - instrument: "Clarinet and Alto Saxophone"
+      performer: "Mitchell Weiss"
+      person_id: "81215"
+      chair: null
+    - instrument: "Drums"
+      performer: "Michael Hinton"
+      person_id: "78766"
+      chair: null
+    - instrument: "Flute and Piccolo"
+      performer: "Jacqueline Giat"
+      person_id: "50956"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Jerry W Peel"
+      person_id: "55043"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Brooks Tillotson"
+      person_id: "13099"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Brian Koonin"
+      person_id: "12891"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Ross Allen"
+      person_id: "pbp-rossallen"
+      chair: null
+    - instrument: "Oboe and English Horn"
+      performer: "Harriet Orenstein"
+      person_id: "43581"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Howard Joines"
+      person_id: "47447"
+      chair: null
+    - instrument: "Trumpet and Piccolo Trumpet"
+      performer: "Pete Hyde"
+      person_id: "88974"
+      chair: null
+    - instrument: "Trumpet, Piccolo Trumpet, Flugelhorn"
+      performer: "Robert Zottola"
+      person_id: "95030"
+      chair: null
+    - instrument: "Trumpet, Piccolo Trumpet, Flugelhorn"
+      performer: "David Gale"
+      person_id: "21752"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mitsue Takayama"
+      person_id: "81217"
+      chair: null
+    - instrument: "Violin"
+      performer: "Marion Pinheiro"
+      person_id: "pbp-marionpinheiro"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mineko Yajima"
+      person_id: "80233"
+      chair: null
+    - instrument: "Violin"
+      performer: "Fred Buldrini"
+      person_id: "pbp-fredbuldrini"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katherine Cash"
+      person_id: "pbp-katherinecash"
+      chair: null
+    - instrument: "Violin"
+      performer: "Suzanne Ornstein"
+      person_id: "102367"
+      chair: null
+    - instrument: "Violin"
+      performer: "Marti Sweet"
+      person_id: "75198"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Dan Riddle"
+      person_id: "20735"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Rob Meffe"
+      person_id: "pbp-robmeffe"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Sariva Goetz"
+      person_id: "98841"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Lawrence Yurman"
+      person_id: "65415"
+      chair: null
+    - instrument: "Bass"
+      performer: "Brian Hamm"
+      person_id: "12865"
+      chair: null
+    - instrument: "Cello"
+      performer: "David W Moore"
+      person_id: "22388"
+      chair: null
+    - instrument: "Drums"
+      performer: "Bill Lanham"
+      person_id: "11183"
+      chair: null
+    - instrument: "Flute and Piccolo"
+      performer: "Joseph Piscitelli"
+      person_id: "59920"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Patricia Hackbarth"
+      person_id: "86997"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Katherine Canfield"
+      person_id: "pbp-katherinecanfield"
+      chair: null
+    - instrument: "Oboe and English Horn"
+      performer: "Kaethe Durham"
+      person_id: "pbp-kaethedurham"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Mark Belair"
+      person_id: "74576"
+      chair: null
+    - instrument: "Viola"
+      performer: "Sam Kephart"
+      person_id: "98121"
+      chair: null
+    - instrument: "Viola"
+      performer: "Jennie Hansen"
+      person_id: "pbp-jenniehansen"
+      chair: null
+    - instrument: "Viola"
+      performer: "Kathleen Foster"
+      person_id: "pbp-kathleenfoster"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katherine Livolsi-Landau"
+      person_id: "pbp-katherinelivolsilandau"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sean Carney"
+      person_id: "99117"
+      chair: null
+    - instrument: "Violin"
+      performer: "Myra Segal"
+      person_id: "pbp-myrasegal"
+      chair: null
+    - instrument: "Violin"
+      performer: "Richard Henrickson"
+      person_id: "pbp-richardhenrickson"
+      chair: null
+    - instrument: "Violin"
+      performer: "Lori Miller"
+      person_id: "68651"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sasha Vselensky"
+      person_id: "98857"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ciaran Sheehan"
+      person_id: "pbp-ciaransheehan"
+      character: "Babet"
+    - role: "Replacement Performer"
+      name: "Darren Ritchie"
+      person_id: "21333"
+      character: "Babet; Enjolras"
+    - role: "Replacement Performer"
+      name: "Allan Snyder"
+      person_id: "pbp-allansnyder"
+      character: "Babet; Labourer; Traveler; Enjolras"
+    - role: "Replacement Performer"
+      name: "Kurt Kovalenko"
+      person_id: "pbp-kurtkovalenko"
+      character: "Babet; Labourer; Traveler; Enjolras"
+    - role: "Replacement Performer"
+      name: "Willy Falk"
+      person_id: "111826"
+      character: "Babet; Marius"
+    - role: "Replacement Performer"
+      name: "John Ruess"
+      person_id: "58466"
+      character: "Babet; Marius"
+    - role: "Replacement Performer"
+      name: "Clifton Hall"
+      person_id: "pbp-cliftonhall"
+      character: "Babet; Marius"
+    - role: "Replacement Performer"
+      name: "Daniel Cooney"
+      person_id: "pbp-danielcooney"
+      character: "Babet; Marius"
+    - role: "Replacement Performer"
+      name: "Marsh Hanson"
+      person_id: "pbp-marshhanson"
+      character: "Babet; Marius"
+    - role: "Replacement Performer"
+      name: "Peter Gantenbein"
+      person_id: "pbp-petergantenbein"
+      character: "Babet; Marius"
+    - role: "Replacement Performer"
+      name: "Clif Thorn"
+      person_id: "pbp-clifthorn"
+      character: "Babet; Montparnasse; Swing; Enjolras"
+    - role: "Replacement Performer"
+      name: "David McDonald"
+      person_id: "22051"
+      character: "Bamatabois; Bishop of Digne; Chain Gang; Combeferre; Foreman; Grantaire; Montparnasse; Other Drinker; Pimp; Traveler; Javert; Thénardier"
+    - role: "Replacement Performer"
+      name: "Tom Zemon"
+      person_id: "105686"
+      character: "Bamatabois; Chain Gang; Drinker; Grantaire; Javert"
+    - role: "Replacement Performer"
+      name: "Stephen Bogardus"
+      person_id: "101205"
+      character: "Bamatabois; Chain Gang; Grantaire; Other Drinker; Javert"
+    - role: "Replacement Performer"
+      name: "Dave Hugo"
+      person_id: "pbp-davehugo"
+      character: "Bamatabois; Chain Gang; Grantaire; Other Drinker; Swing; Bishop of Digne; Javert"
+    - role: "Replacement Performer"
+      name: "Steve Shocket"
+      person_id: "101592"
+      character: "Bishop of Digne"
+    - role: "Replacement Performer"
+      name: "David Benoit"
+      person_id: "21539"
+      character: "Bishop of Digne; Diner; Montparnasse; Javert; Thénardier"
+    - role: "Replacement Performer"
+      name: "James Chip Leonard"
+      person_id: "51329"
+      character: "Bishop of Digne; Diner; Montparnasse; Thénardier"
+    - role: "Replacement Performer"
+      name: "Paul A. Avedisian"
+      person_id: "pbp-paulaavedisian"
+      character: "Bishop of Digne; Enjolras"
+    - role: "Replacement Performer"
+      name: "Richard Poole"
+      person_id: "93047"
+      character: "Brujon"
+    - role: "Replacement Performer"
+      name: "Andrew Varela"
+      person_id: "4814"
+      character: "Brujon; Chain Gang; Champmathieu; Courfeyrac; Drinker; Innkeeper; Sailor; Worker; Young Man; Jean Valjean"
+    - role: "Replacement Performer"
+      name: "Mike Eldred"
+      person_id: "79588"
+      character: "Brujon; Chain Gang; Champmathieu; Sailor; Young Man; Jean Valjean"
+    - role: "Replacement Performer"
+      name: "Gary Moss"
+      person_id: "37748"
+      character: "Brujon; Chain Gang; Champmathieu; Sailor; Young Man; Swing; Jean Valjean"
+    - role: "Replacement Performer"
+      name: "Timothy Shew"
+      person_id: "105103"
+      character: "Brujon; Chain Gang; Other Drinker; Sailor"
+    - role: "Replacement Performer"
+      name: "Nicolas F. Saverine"
+      person_id: "pbp-nicolasfsaverine"
+      character: "Brujon; Claquesous; Thénardier"
+    - role: "Replacement Performer"
+      name: "Dave Clemmons"
+      person_id: "21395"
+      character: "Brujon; Jean Valjean"
+    - role: "Replacement Performer"
+      name: "Bart Shatto"
+      person_id: "8622"
+      character: "Brujon; Jean Valjean"
+    - role: "Replacement Performer"
+      name: "Gregory Calvin Stone"
+      person_id: "pbp-gregorycalvinstone"
+      character: "Brujon; Jean Valjean"
+    - role: "Replacement Performer"
+      name: "J.C. Sheets"
+      person_id: "pbp-jcsheets"
+      character: "Brujon; Jean Valjean"
+    - role: "Replacement Performer"
+      name: "Don Brewer"
+      person_id: "23918"
+      character: "Brujon; Swing; Bishop of Digne"
+    - role: "Replacement Performer"
+      name: "Stephen R Buntrock"
+      person_id: "101377"
+      character: "Chain Gang"
+    - role: "Replacement Performer"
+      name: "Nick Wyman"
+      person_id: "84730"
+      character: "Chain Gang"
+    - role: "Replacement Performer"
+      name: "Peter Lockyer"
+      person_id: "89301"
+      character: "Chain Gang"
+    - role: "Replacement Performer"
+      name: "Ben Starr Coates"
+      person_id: "9307"
+      character: "Chain Gang"
+    - role: "Replacement Performer"
+      name: "Christopher Mark Peterson"
+      person_id: "pbp-christophermarkpeterson"
+      character: "Chain Gang"
+    - role: "Replacement Performer"
+      name: "John Capes"
+      person_id: "pbp-johncapes"
+      character: "Chain Gang; Claquesous; Drinker; Farmer; Jean Valjean; Thénardier"
+    - role: "Replacement Performer"
+      name: "Neal Mayer"
+      person_id: "pbp-nealmayer"
+      character: "Chain Gang; Claquesous; Farmer; Other Drinker; Thénardier"
+    - role: "Replacement Performer"
+      name: "Robert Gallagher"
+      person_id: "94138"
+      character: "Chain Gang; Combeferre; Foreman; Pimp; Traveler; Javert"
+    - role: "Replacement Performer"
+      name: "Robert Hunt"
+      person_id: "94273"
+      character: "Chain Gang; Combeferre; Foreman; Pimp; Traveler; Javert"
+    - role: "Replacement Performer"
+      name: "Kevin Kern"
+      person_id: "63653"
+      character: "Chain Gang; Constable; Drunk; Fauchelevent; Jean Prouvaire; Marius"
+    - role: "Replacement Performer"
+      name: "Roger Seyer"
+      person_id: "pbp-rogerseyer"
+      character: "Chain Gang; Feuilly; Sailor; Young Couple; Jean Valjean"
+    - role: "Replacement Performer"
+      name: "Adam Hunter"
+      person_id: "787"
+      character: "Chain Gang; Feuilly; Sailor; Young Couple; Marius"
+    - role: "Replacement Performer"
+      name: "Paul Truckey"
+      person_id: "pbp-paultruckey"
+      character: "Chain Gang; Grantaire; Javert"
+    - role: "Replacement Performer"
+      name: "Edward Juvier"
+      person_id: "pbp-edwardjuvier"
+      character: "Chain Gang; Joly; Major Domo; Old Couple; Sailor; Worker; Marius"
+    - role: "Replacement Performer"
+      name: "Scott Hunt"
+      person_id: "pbp-scotthunt"
+      character: "Chain Gang; Joly; Major Domo; Old Couple; Sailor; Worker; Marius"
+    - role: "Replacement Performer"
+      name: "Stephen Colella"
+      person_id: "pbp-stephencolella"
+      character: "Chain Gang; Joly; Sailor; Worker"
+    - role: "Replacement Performer"
+      name: "Stephen Bishop"
+      person_id: "pbp-stephenbishop"
+      character: "Chain Gang; Labourer; Montparnasse; Young Couple"
+    - role: "Replacement Performer"
+      name: "Hunter Foster"
+      person_id: "47803"
+      character: "Chain Gang; Marius"
+    - role: "Replacement Performer"
+      name: "Stephen Collela"
+      person_id: "pbp-stephencollela"
+      character: "Chain Gang; Thénardier"
+    - role: "Replacement Performer"
+      name: "Kelly Briggs"
+      person_id: "pbp-kellybriggs"
+      character: "Claquesous; Jean Valjean; Thénardier"
+    - role: "Replacement Performer"
+      name: "Kevin McGuire"
+      person_id: "pbp-kevinmcguire"
+      character: "Claquesous; Jean Valjean; Thénardier"
+    - role: "Replacement Performer"
+      name: "Kenny Morris"
+      person_id: "63504"
+      character: "Claquesous; Thénardier"
+    - role: "Replacement Performer"
+      name: "Adam Heller"
+      person_id: "786"
+      character: "Claquesous; Thénardier"
+    - role: "Replacement Performer"
+      name: "Brian Noonan"
+      person_id: "pbp-briannoonan"
+      character: "Combeferre"
+    - role: "Replacement Performer"
+      name: "Joel Robertson"
+      person_id: "56606"
+      character: "Combeferre; Jean Valjean"
+    - role: "Replacement Performer"
+      name: "Mark Hardy"
+      person_id: "74652"
+      character: "Combeferre; Swing"
+    - role: "Replacement Performer"
+      name: "Norman A Large"
+      person_id: "85351"
+      character: "Constable"
+    - role: "Replacement Performer"
+      name: "Peter Gunther"
+      person_id: "pbp-petergunther"
+      character: "Constable; Drinker; Lesgles; Pimp; Enjolras"
+    - role: "Replacement Performer"
+      name: "David Josefsberg"
+      person_id: "21896"
+      character: "Constable; Drunk; Fauchelevent; Jean Prouvaire; Marius"
+    - role: "Replacement Performer"
+      name: "Kip Marcus"
+      person_id: "63898"
+      character: "Constable; Drunk; Fauchelevent; Jean Prouvaire; Marius"
+    - role: "Replacement Performer"
+      name: "Max von Essen"
+      person_id: "77447"
+      character: "Constable; Drunk; Fauchelevent; Jean Prouvaire; Marius"
+    - role: "Replacement Performer"
+      name: "Kevin Earley"
+      person_id: "63634"
+      character: "Constable; Enjolras"
+    - role: "Replacement Performer"
+      name: "David Gagnon"
+      person_id: "pbp-davidgagnon"
+      character: "Constable; Lesgles; Other Drinker; Pimp; Enjolras"
+    - role: "Replacement Performer"
+      name: "Sarah E. Litzsinger"
+      person_id: "pbp-sarahelitzsinger"
+      character: "Cosette; Eponine"
+    - role: "Replacement Performer"
+      name: "Joseph Cassidy"
+      person_id: "59480"
+      character: "Courfeyrac"
+    - role: "Replacement Performer"
+      name: "Jeffrey Scott Watkins"
+      person_id: "pbp-jeffreyscottwatkins"
+      character: "Courfeyrac; Drinker; Innkeeper; Worker; Swing; Bishop of Digne"
+    - role: "Replacement Performer"
+      name: "Ron Sharpe"
+      person_id: "95688"
+      character: "Courfeyrac; Drinker; Worker; Jean Valjean"
+    - role: "Replacement Performer"
+      name: "Bryan Landrine"
+      person_id: "13303"
+      character: "Courfeyrac; Jean Valjean"
+    - role: "Replacement Performer"
+      name: "Frank Mastrone"
+      person_id: "35737"
+      character: "Courfeyrac; Jean Valjean"
+    - role: "Replacement Performer"
+      name: "Douglas Webster"
+      person_id: "pbp-douglaswebster"
+      character: "Courfeyrac; Jean Valjean"
+    - role: "Replacement Performer"
+      name: "Heather Ferguson"
+      person_id: "44854"
+      character: "Crone; Woman Worker; Young Girl; Cosette"
+    - role: "Replacement Performer"
+      name: "Rena Strober"
+      person_id: "pbp-renastrober"
+      character: "Crone; Woman Worker; Young Girl; Cosette"
+    - role: "Replacement Performer"
+      name: "Gina Lamparella"
+      person_id: "40590"
+      character: "Crone; Woman Worker; Young Girl; Cosette; Eponine"
+    - role: "Replacement Performer"
+      name: "Erika MacLeod"
+      person_id: "pbp-erikamacleod"
+      character: "Diner; Factory Girl; Whore; Woman Worker; Fantine"
+    - role: "Replacement Performer"
+      name: "Lisa Capps"
+      person_id: "pbp-lisacapps"
+      character: "Diner; Factory Girl; Whore; Woman Worker; Fantine"
+    - role: "Replacement Performer"
+      name: "Bruce Kuhn"
+      person_id: "pbp-brucekuhn"
+      character: "Diner; Lesgles; Montparnasse; Thénardier"
+    - role: "Replacement Performer"
+      name: "Ana Maria Andricain"
+      person_id: "4467"
+      character: "Diner; Whore; Woman Worker; Fantine"
+    - role: "Replacement Performer"
+      name: "Alex Santoriello"
+      person_id: "2544"
+      character: "Drinker"
+    - role: "Replacement Performer"
+      name: "Jeffrey Clonts"
+      person_id: "pbp-jeffreyclonts"
+      character: "Drinker; Farmer"
+    - role: "Replacement Performer"
+      name: "Jessica Grové"
+      person_id: "55163"
+      character: "Eponine"
+    - role: "Replacement Performer"
+      name: "Jennifer Zimmerman"
+      person_id: "pbp-jenniferzimmerman"
+      character: "Factory Girl; Fantine"
+    - role: "Replacement Performer"
+      name: "Alicia Irving"
+      person_id: "3530"
+      character: "Factory Girl; Whore; Fantine"
+    - role: "Replacement Performer"
+      name: "Susan Spencer"
+      person_id: "pbp-susanspencer"
+      character: "Factory Girl; Whore; Fantine"
+    - role: "Replacement Performer"
+      name: "Becky Barta"
+      person_id: "pbp-beckybarta"
+      character: "Female Ensemble"
+    - role: "Replacement Performer"
+      name: "Cindy Page"
+      person_id: "pbp-cindypage"
+      character: "Female Ensemble"
+    - role: "Replacement Performer"
+      name: "Daniella Sando"
+      person_id: "pbp-daniellasando"
+      character: "Female Ensemble"
+    - role: "Replacement Performer"
+      name: "Deborah Bradshaw"
+      person_id: "pbp-deborahbradshaw"
+      character: "Female Ensemble"
+    - role: "Replacement Performer"
+      name: "Emily Kosloski"
+      person_id: "pbp-emilykosloski"
+      character: "Female Ensemble"
+    - role: "Replacement Performer"
+      name: "Karyn Overstreet"
+      person_id: "pbp-karynoverstreet"
+      character: "Female Ensemble"
+    - role: "Replacement Performer"
+      name: "Linda Strasser"
+      person_id: "pbp-lindastrasser"
+      character: "Female Ensemble"
+    - role: "Replacement Performer"
+      name: "Mary Chesterman"
+      person_id: "pbp-marychesterman"
+      character: "Female Ensemble"
+    - role: "Replacement Performer"
+      name: "Cissy Rebich"
+      person_id: "18298"
+      character: "Female Ensemble; Cosette"
+    - role: "Replacement Performer"
+      name: "Elena Shaddow"
+      person_id: "29259"
+      character: "Female Ensemble; Cosette"
+    - role: "Replacement Performer"
+      name: "Kristin Huxhold"
+      person_id: "pbp-kristinhuxhold"
+      character: "Female Ensemble; Cosette"
+    - role: "Replacement Performer"
+      name: "Betsy True"
+      person_id: "pbp-betsytrue"
+      character: "Female Ensemble; Cosette; Eponine"
+    - role: "Replacement Performer"
+      name: "Candese Marchese"
+      person_id: "pbp-candesemarchese"
+      character: "Female Ensemble; Cosette; Eponine"
+    - role: "Replacement Performer"
+      name: "Gina Feliccia"
+      person_id: "pbp-ginafeliccia"
+      character: "Female Ensemble; Cosette; Eponine"
+    - role: "Replacement Performer"
+      name: "Lucy Vance"
+      person_id: "pbp-lucyvance"
+      character: "Female Ensemble; Cosette; Eponine"
+    - role: "Replacement Performer"
+      name: "Stephanie Likes"
+      person_id: "pbp-stephanielikes"
+      character: "Female Ensemble; Cosette; Eponine"
+    - role: "Replacement Performer"
+      name: "Tammy Jacobs"
+      person_id: "pbp-tammyjacobs"
+      character: "Female Ensemble; Cosette; Eponine"
+    - role: "Replacement Performer"
+      name: "Sutton Foster"
+      person_id: "102288"
+      character: "Female Ensemble; Eponine"
+    - role: "Replacement Performer"
+      name: "Angela Lockett"
+      person_id: "4965"
+      character: "Female Ensemble; Fantine"
+    - role: "Replacement Performer"
+      name: "Anne Runolfsson"
+      person_id: "5906"
+      character: "Female Ensemble; Fantine"
+    - role: "Replacement Performer"
+      name: "Kristen Behrendt"
+      person_id: "64127"
+      character: "Female Ensemble; Fantine"
+    - role: "Replacement Performer"
+      name: "Audrey Klinger"
+      person_id: "7625"
+      character: "Female Ensemble; Fantine"
+    - role: "Replacement Performer"
+      name: "Connie Kunkle"
+      person_id: "pbp-conniekunkle"
+      character: "Female Ensemble; Fantine"
+    - role: "Replacement Performer"
+      name: "Cyndi Neal"
+      person_id: "pbp-cyndineal"
+      character: "Female Ensemble; Fantine"
+    - role: "Replacement Performer"
+      name: "Diana Caperello"
+      person_id: "pbp-dianacaperello"
+      character: "Female Ensemble; Fantine"
+    - role: "Replacement Performer"
+      name: "Holly Jo Crane"
+      person_id: "pbp-hollyjocrane"
+      character: "Female Ensemble; Fantine"
+    - role: "Replacement Performer"
+      name: "Janene Lovullo"
+      person_id: "pbp-janenelovullo"
+      character: "Female Ensemble; Fantine"
+    - role: "Replacement Performer"
+      name: "Jessie Janet Richards"
+      person_id: "pbp-jessiejanetrichards"
+      character: "Female Ensemble; Fantine"
+    - role: "Replacement Performer"
+      name: "Mary Gutzi"
+      person_id: "pbp-marygutzi"
+      character: "Female Ensemble; Fantine"
+    - role: "Replacement Performer"
+      name: "Mary Jayne Raleigh"
+      person_id: "pbp-maryjayneraleigh"
+      character: "Female Ensemble; Fantine"
+    - role: "Replacement Performer"
+      name: "Jean Fitzgibbons"
+      person_id: "pbp-jeanfitzgibbons"
+      character: "Female Ensemble; Fantine; Madame Thénardier"
+    - role: "Replacement Performer"
+      name: "Nicola Boyer"
+      person_id: "pbp-nicolaboyer"
+      character: "Female Ensemble; Female Ensemble; Madame Thénardier"
+    - role: "Replacement Performer"
+      name: "Jessica Sheridan"
+      person_id: "55204"
+      character: "Female Ensemble; Madame Thénardier"
+    - role: "Replacement Performer"
+      name: "Anne Tolpegin"
+      person_id: "5930"
+      character: "Female Ensemble; Madame Thénardier"
+    - role: "Replacement Performer"
+      name: "Liz McCartney"
+      person_id: "68135"
+      character: "Female Ensemble; Madame Thénardier"
+    - role: "Replacement Performer"
+      name: "Nora Mae Lyng"
+      person_id: "85203"
+      character: "Female Ensemble; Madame Thénardier"
+    - role: "Replacement Performer"
+      name: "Olga Merediz"
+      person_id: "85775"
+      character: "Female Ensemble; Madame Thénardier"
+    - role: "Replacement Performer"
+      name: "Anne Buelteman"
+      person_id: "pbp-annebuelteman"
+      character: "Female Ensemble; Madame Thénardier"
+    - role: "Replacement Performer"
+      name: "Melisa Klausner"
+      person_id: "pbp-melisaklausner"
+      character: "Female Ensemble; Madame Thénardier"
+    - role: "Replacement Performer"
+      name: "Sarah Dacey Charles"
+      person_id: "pbp-sarahdaceycharles"
+      character: "Female Ensemble; Old Beggar Woman; Old Woman; Madame Thénardier"
+    - role: "Replacement Performer"
+      name: "Betsy Werbel"
+      person_id: "pbp-betsywerbel"
+      character: "Female Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Julia Haubner"
+      person_id: "pbp-juliahaubner"
+      character: "Female Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Jordan Leeds"
+      person_id: "59259"
+      character: "Feuilly"
+    - role: "Replacement Performer"
+      name: "Christopher Eid"
+      person_id: "pbp-christophereid"
+      character: "Feuilly"
+    - role: "Replacement Performer"
+      name: "John Cudia"
+      person_id: "pbp-johncudia"
+      character: "Feuilly"
+    - role: "Replacement Performer"
+      name: "Doug Storm"
+      person_id: "25613"
+      character: "Feuilly; Enjolras"
+    - role: "Replacement Performer"
+      name: "Michael Berry"
+      person_id: "78467"
+      character: "Feuilly; Enjolras"
+    - role: "Replacement Performer"
+      name: "Robert Vernon"
+      person_id: "94930"
+      character: "Feuilly; Enjolras"
+    - role: "Replacement Performer"
+      name: "Dann Fink"
+      person_id: "pbp-dannfink"
+      character: "Feuilly; Enjolras"
+    - role: "Replacement Performer"
+      name: "Raymond Saar"
+      person_id: "pbp-raymondsaar"
+      character: "Feuilly; Enjolras; Marius"
+    - role: "Replacement Performer"
+      name: "Stephen Scott Scarpulla"
+      person_id: "101399"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Tommy J Michaels"
+      person_id: "105735"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Brandon Espinoza"
+      person_id: "12649"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Brian Press"
+      person_id: "12930"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Danny Gerard"
+      person_id: "21170"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Alex Strange"
+      person_id: "2553"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Evan Jay Newman"
+      person_id: "32711"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Gerard Canonico"
+      person_id: "40029"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Grant Rosenmeyer"
+      person_id: "41822"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Jarrod Spector"
+      person_id: "53090"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Jason Tam"
+      person_id: "53200"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Michael Shulman"
+      person_id: "79176"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Alex Dezen"
+      person_id: "pbp-alexdezen"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Christopher Trousdale"
+      person_id: "pbp-christophertrousdale"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Christopher Winsor"
+      person_id: "pbp-christopherwinsor"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "David Jon"
+      person_id: "pbp-davidjon"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Gregory Grant"
+      person_id: "pbp-gregorygrant"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Ian Parry"
+      person_id: "pbp-ianparry"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Jeffrey Landman"
+      person_id: "pbp-jeffreylandman"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Joey Rigol"
+      person_id: "pbp-joeyrigol"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Jordan Siwek"
+      person_id: "pbp-jordansiwek"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Max Tuma"
+      person_id: "pbp-maxtuma"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Michael Zeidman"
+      person_id: "pbp-michaelzeidman"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Nathan Keen"
+      person_id: "pbp-nathankeen"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Patrick J.P. Duffy"
+      person_id: "pbp-patrickjpduffy"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Patrick Stogner"
+      person_id: "pbp-patrickstogner"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Ryan Rumbaugh"
+      person_id: "pbp-ryanrumbaugh"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Sean Russell"
+      person_id: "pbp-seanrussell"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Simon Pearl"
+      person_id: "pbp-simonpearl"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Timmy Reifsnyder"
+      person_id: "pbp-timmyreifsnyder"
+      character: "Gavroche"
+    - role: "Replacement Performer"
+      name: "Harrison Chad"
+      person_id: "43673"
+      character: "Gavroche [Alternate]"
+    - role: "Replacement Performer"
+      name: "Andrew Hoeft"
+      person_id: "pbp-andrewhoeft"
+      character: "Gavroche [Alternate]"
+    - role: "Replacement Performer"
+      name: "James Kuklinski"
+      person_id: "pbp-jameskuklinski"
+      character: "Gavroche [Alternate]"
+    - role: "Replacement Performer"
+      name: "Jimmy Walsh"
+      person_id: "pbp-jimmywalsh"
+      character: "Gavroche [Alternate]"
+    - role: "Replacement Performer"
+      name: "Nick Jonas"
+      person_id: "pbp-nickjonas"
+      character: "Gavroche [Alternate]"
+    - role: "Replacement Performer"
+      name: "Michael X Martin"
+      person_id: "79304"
+      character: "Grantaire; Javert"
+    - role: "Replacement Performer"
+      name: "Alan Osburn"
+      person_id: "pbp-alanosburn"
+      character: "Grantaire; Javert"
+    - role: "Replacement Performer"
+      name: "Robert D. Mammana"
+      person_id: "pbp-robertdmammana"
+      character: "Grantaire; Javert"
+    - role: "Replacement Performer"
+      name: "Wade Williams"
+      person_id: "pbp-wadewilliams"
+      character: "Grantaire; Javert"
+    - role: "Replacement Performer"
+      name: "Lucille DeCristofaro"
+      person_id: "pbp-lucilledecristofaro"
+      character: "Innkeeper's Wife; Other Drinker; Whore"
+    - role: "Replacement Performer"
+      name: "Ann Arvia"
+      person_id: "5187"
+      character: "Innkeeper's Wife; Whore; Madame Thénardier"
+    - role: "Replacement Performer"
+      name: "Gary Lynch"
+      person_id: "pbp-garylynch"
+      character: "Jean Prouvaire; Javert"
+    - role: "Replacement Performer"
+      name: "Kevin Odekirk"
+      person_id: "pbp-kevinodekirk"
+      character: "Jean Prouvaire; Joly; Marius"
+    - role: "Replacement Performer"
+      name: "John Norman Thomas"
+      person_id: "58244"
+      character: "Jean Prouvaire; Thénardier"
+    - role: "Replacement Performer"
+      name: "Ivan Rutherford"
+      person_id: "pbp-ivanrutherford"
+      character: "Jean Valjean"
+    - role: "Replacement Performer"
+      name: "William Solo"
+      person_id: "pbp-williamsolo"
+      character: "Jean Valjean"
+    - role: "Replacement Performer"
+      name: "Scott Elliott"
+      person_id: "98959"
+      character: "Joly"
+    - role: "Replacement Performer"
+      name: "Rohn Seykell"
+      person_id: "95477"
+      character: "Joly; Marius"
+    - role: "Replacement Performer"
+      name: "Kevin R. Wright"
+      person_id: "pbp-kevinrwright"
+      character: "Joly; Marius"
+    - role: "Replacement Performer"
+      name: "Matt McClanahan"
+      person_id: "pbp-mattmcclanahan"
+      character: "Joly; Marius"
+    - role: "Replacement Performer"
+      name: "Pete Herber"
+      person_id: "pbp-peteherber"
+      character: "Lesgles"
+    - role: "Replacement Performer"
+      name: "Michael L. Marra"
+      person_id: "pbp-michaellmarra"
+      character: "Lesgles; Thénardier"
+    - role: "Replacement Performer"
+      name: "Diane Della Piazza"
+      person_id: "23364"
+      character: "Madame Thénardier"
+    - role: "Replacement Performer"
+      name: "Marcie Shaw"
+      person_id: "72200"
+      character: "Madame Thénardier"
+    - role: "Replacement Performer"
+      name: "Glenn San Marco"
+      person_id: "pbp-glennsanmarco"
+      character: "Montparnasse"
+    - role: "Replacement Performer"
+      name: "Craig Wells"
+      person_id: "20007"
+      character: "Montparnasse; Thénardier"
+    - role: "Replacement Performer"
+      name: "Ken Krugman"
+      person_id: "63179"
+      character: "Montparnasse; Thénardier"
+    - role: "Replacement Performer"
+      name: "Liam O'Brien"
+      person_id: "67112"
+      character: "Montparnasse; Thénardier"
+    - role: "Replacement Performer"
+      name: "Philip Johnson"
+      person_id: "89755"
+      character: "Montparnasse; Thénardier"
+    - role: "Replacement Performer"
+      name: "Richard Vida"
+      person_id: "93221"
+      character: "Montparnasse; Thénardier"
+    - role: "Replacement Performer"
+      name: "Richard Falzone"
+      person_id: "pbp-richardfalzone"
+      character: "Montparnasse; Thénardier"
+    - role: "Replacement Performer"
+      name: "Sam Fontana"
+      person_id: "pbp-samfontana"
+      character: "Montparnasse; Thénardier"
+    - role: "Replacement Performer"
+      name: "Tony Lawson"
+      person_id: "pbp-tonylawson"
+      character: "Montparnasse; Thénardier"
+    - role: "Replacement Performer"
+      name: "Madeleine Doherty"
+      person_id: "71250"
+      character: "Old Beggar Woman; Old Woman; Madame Thénardier"
+    - role: "Replacement Performer"
+      name: "Megan Lawrence"
+      person_id: "77963"
+      character: "Old Couple; Whore; Woman Worker; Cosette; Eponine"
+    - role: "Replacement Performer"
+      name: "Gina Milo"
+      person_id: "pbp-ginamilo"
+      character: "Old Couple; Whore; Woman Worker; Eponine"
+    - role: "Replacement Performer"
+      name: "Russell Arden Koplin"
+      person_id: "pbp-russellardenkoplin"
+      character: "Old Couple; Whore; Woman Worker; Eponine"
+    - role: "Replacement Performer"
+      name: "Cindy Benson"
+      person_id: "18262"
+      character: "Other Drinker"
+    - role: "Replacement Performer"
+      name: "Teri Furr"
+      person_id: "103469"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Catherine Brunell"
+      person_id: "15319"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Leslie Klein"
+      person_id: "66714"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Lorraine Goodman"
+      person_id: "68729"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Nina Hennessey"
+      person_id: "84938"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Rich Hebert"
+      person_id: "92438"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Sam Scalamoni"
+      person_id: "98191"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Sharon Wheatley"
+      person_id: "99558"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Aaron Paul"
+      person_id: "pbp-aaronpaul"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Ana Del Castillo"
+      person_id: "pbp-anadelcastillo"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Angela DeCicco"
+      person_id: "pbp-angeladecicco"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Bruce Thompson"
+      person_id: "pbp-brucethompson"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Diane DiCroce"
+      person_id: "pbp-dianedicroce"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "John Haggerty"
+      person_id: "pbp-johnhaggerty"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Scott Logsdon"
+      person_id: "pbp-scottlogsdon"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Wayne Scherzer"
+      person_id: "pbp-waynescherzer"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Randy Glass"
+      person_id: "91365"
+      character: "Swing; Bishop of Digne"
+    - role: "Replacement Performer"
+      name: "Alex Lubliner"
+      person_id: "pbp-alexlubliner"
+      character: "Swing; Bishop of Digne"
+    - role: "Replacement Performer"
+      name: "Gregory Brandt"
+      person_id: "pbp-gregorybrandt"
+      character: "Swing; Bishop of Digne; Enjolras"
+    - role: "Replacement Performer"
+      name: "Kim Lindsay"
+      person_id: "63803"
+      character: "Swing; Cosette; Eponine"
+    - role: "Replacement Performer"
+      name: "Cathy Nichols"
+      person_id: "pbp-cathynichols"
+      character: "Swing; Cosette; Eponine"
+    - role: "Replacement Performer"
+      name: "Marla Schaffel"
+      person_id: "74869"
+      character: "Swing; Fantine"
+    - role: "Replacement Performer"
+      name: "Alice Vienneau"
+      person_id: "pbp-alicevienneau"
+      character: "Swing; Fantine"
+    - role: "Replacement Performer"
+      name: "Kerrianne Spellman"
+      person_id: "pbp-kerriannespellman"
+      character: "Swing; Fantine"
+    - role: "Replacement Performer"
+      name: "Claude Tessier"
+      person_id: "18806"
+      character: "Swing; Jean Valjean"
+    - role: "Replacement Performer"
+      name: "Jessica Molaskey"
+      person_id: "55184"
+      character: "Swing; Madame Thénardier"
+    - role: "Replacement Performer"
+      name: "Anny De Gange"
+      person_id: "6104"
+      character: "Swing; Madame Thénardier"
+    - role: "Replacement Performer"
+      name: "Joe Paparella"
+      person_id: "56455"
+      character: "Thénardier"
+    - role: "Replacement Performer"
+      name: "Sarah Uriarte Berry"
+      person_id: "98820"
+      character: "Whore"
+    - role: "Replacement Performer"
+      name: "Christeena Michelle Riggs"
+      person_id: "pbp-christeenamichelleriggs"
+      character: "Whore"
+    - role: "Replacement Performer"
+      name: "Diana Kaarina"
+      person_id: "pbp-dianakaarina"
+      character: "Whore"
+    - role: "Replacement Performer"
+      name: "Sandra Turley"
+      person_id: "pbp-sandraturley"
+      character: "Whore"
+    - role: "Replacement Performer"
+      name: "Tamra Hayden"
+      person_id: "pbp-tamrahayden"
+      character: "Whore"
+    - role: "Replacement Performer"
+      name: "Karen Elliott"
+      person_id: "61777"
+      character: "Whore; Madame Thénardier"
+    - role: "Replacement Performer"
+      name: "Kathy Santen"
+      person_id: "pbp-kathysanten"
+      character: "Whore; Madame Thénardier"
+    - role: "Replacement Performer"
+      name: "Christa Justus"
+      person_id: "17797"
+      character: "Whore; Swing; Eponine"
+    - role: "Replacement Performer"
+      name: "Melissa Minyard"
+      person_id: "pbp-melissaminyard"
+      character: "Whore; Woman Worker; Young Couple; Cosette"
+    - role: "Replacement Performer"
+      name: "Alexandra Foucard"
+      person_id: "pbp-alexandrafoucard"
+      character: "Whore; Woman Worker; Young Couple; Fantine"
+    - role: "Replacement Performer"
+      name: "Jodie Langel"
+      person_id: "56197"
+      character: "Whore; Woman Worker; Young Girl; Eponine"
+    - role: "Replacement Performer"
+      name: "Dana Meller"
+      person_id: "pbp-danameller"
+      character: "Whore; Woman Worker; Young Girl; Young Prostitute; Cosette; Eponine"
+    - role: "Replacement Performer"
+      name: "Marnie Nicolella"
+      person_id: "pbp-marnienicolella"
+      character: "Whore; Woman Worker; Young Girl; Young Prostitute; Eponine"
+    - role: "Replacement Performer"
+      name: "Lisa Ann Grant"
+      person_id: "67950"
+      character: "Whore; Young Girl; Eponine"
+    - role: "Replacement Performer"
+      name: "Rona Figueroa"
+      person_id: "95709"
+      character: "Whore; Young Girl; Young Prostitute; Eponine"
+    - role: "Replacement Performer"
+      name: "Danielle De Niese"
+      person_id: "pbp-danielledeniese"
+      character: "Woman Worker; Cosette; Eponine"
+    - role: "Replacement Performer"
+      name: "Jennifer Paz"
+      person_id: "pbp-jenniferpaz"
+      character: "Woman Worker; Cosette; Eponine"
+    - role: "Replacement Performer"
+      name: "Hana Kitasei"
+      person_id: "pbp-hanakitasei"
+      character: "Young Cosette"
+    - role: "Replacement Performer"
+      name: "Chrissie McDonald"
+      person_id: "17792"
+      character: "Young Cosette [Alternate]"
+    - role: "Replacement Performer"
+      name: "Stephanie Mieko Cohen"
+      person_id: "pbp-stephaniemiekocohen"
+      character: "Young Cosette [Alternate]"
+    - role: "Replacement Performer"
+      name: "Brandy Brown"
+      person_id: "12685"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Brooke Sunny Moriber"
+      person_id: "13076"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Christiana Anbri"
+      person_id: "17840"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Ellen Hornberger"
+      person_id: "29947"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Kimberly Mahon"
+      person_id: "63857"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Lisa Musser"
+      person_id: "68035"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Nathalie Paulding"
+      person_id: "83903"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Savannah Wise"
+      person_id: "98883"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Alexandra Rose Sullivan"
+      person_id: "pbp-alexandrarosesullivan"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Amelia Henriques-OReilly"
+      person_id: "pbp-ameliahenriquesoreilly"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Amy McDonald"
+      person_id: "pbp-amymcdonald"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Cristina Faicco"
+      person_id: "pbp-cristinafaicco"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Danielle Melanie Brown"
+      person_id: "pbp-daniellemelaniebrown"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Danielle Raniere"
+      person_id: "pbp-danielleraniere"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Demaree Danner"
+      person_id: "pbp-demareedanner"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Eden Riegel"
+      person_id: "pbp-edenriegel"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Eliza Harris"
+      person_id: "pbp-elizaharris"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Erin Rakow"
+      person_id: "pbp-erinrakow"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Janel Brook Slack"
+      person_id: "pbp-janelbrookslack"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Janel Meilani Parrish"
+      person_id: "pbp-janelmeilaniparrish"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Jessica Scholl"
+      person_id: "pbp-jessicascholl"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Jill Schackner"
+      person_id: "pbp-jillschackner"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Kristin Danielle Klabunde"
+      person_id: "pbp-kristindanielleklabunde"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Marlo Landry"
+      person_id: "pbp-marlolandry"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Netousha N. Harris"
+      person_id: "pbp-netoushanharris"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Olivia Oguma"
+      person_id: "pbp-oliviaoguma"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Shanelle Workman"
+      person_id: "pbp-shanelleworkman"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Tamara Robin Spiewak"
+      person_id: "pbp-tamararobinspiewak"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]"
+    - role: "Replacement Performer"
+      name: "Christen Tassin"
+      person_id: "17802"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]; Gavroche"
+    - role: "Replacement Performer"
+      name: "Crysta Macalush"
+      person_id: "20068"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]; Gavroche"
+    - role: "Replacement Performer"
+      name: "Daisy Eagan"
+      person_id: "20457"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]; Gavroche"
+    - role: "Replacement Performer"
+      name: "Lea Michele"
+      person_id: "65474"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]; Gavroche"
+    - role: "Replacement Performer"
+      name: "Kimberly Hannon"
+      person_id: "pbp-kimberlyhannon"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]; Gavroche"
+    - role: "Replacement Performer"
+      name: "Lydia Ooghe"
+      person_id: "pbp-lydiaooghe"
+      character: "Young Cosette [Alternate]; Young Eponine [Alternate]; Gavroche"
+    - role: "Replacement Performer"
+      name: "Alicia Morton"
+      person_id: "pbp-aliciamorton"
+      character: "Young Cosette; Gavroche"
+    - role: "Replacement Performer"
+      name: "Lacey Chabert"
+      person_id: "pbp-laceychabert"
+      character: "Young Cosette; Gavroche"
+    - role: "Replacement Performer"
+      name: "Alexis Kalehoff"
+      person_id: "pbp-alexiskalehoff"
+      character: "Young Cosette; Gavroche; Young Eponine"
+    - role: "Replacement Performer"
+      name: "Ashley Rose Orr"
+      person_id: "7488"
+      character: "Young Eponine"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1987-03-01"
@@ -4867,16 +7534,11 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "non-new-york-venue"
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -4900,7 +7562,7 @@ sources:
 
 # Les Miserables
 
-*Original musical · opened 12 March 1987 at the Kennedy Center [Eisenhower Theatre], Washington*
+*Original musical · opened 12 March 1987 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -4912,55 +7574,202 @@ The musical was conceived in the late 1970s by French librettist Alain Boublil, 
 | Field | Value |
 | --- | --- |
 | Opened | 1987-03-12 |
-| Previewed from | — |
+| Previewed from | 1987-02-28 |
+| Previews | unknown |
 | Closed | 2003-05-18 |
 | Performances | 6,680 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Kennedy Center [Eisenhower Theatre] | Washington | 1987-03-12 | 2003-05-18 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Babet | Marcus Lovett |
+| Babet; Constable; Traveler | Marcus Lovett |
+| Bamatabois; Chain Gang; Grantaire; Other Drinker | Anthony Crivello |
+| Bishop of Digne; Diner; Lesgles | Norman A Large |
 | Brujon | Kevin Marcum |
+| Brujon; Chain Gang; Other Drinker; Sailor | Kevin Marcum |
 | Chain Gang | Joseph Kolinski |
 | Chain Gang | Anthony Crivello |
 | Chain Gang | Michael Maguire |
+| Chain Gang; Combeferre; Foreman; Traveler | Paul Harman |
+| Chain Gang; Enjolras | Michael Maguire |
+| Chain Gang; Feuilly; Sailor; Young Man | Joseph Kolinski |
+| Chain Gang; Joly; Old Couple; Sailor; Worker | John Dewar |
+| Chain Gang; Labourer; Montparnasse; Young Couple | Alex Santoriello |
+| Chain Gang; Marius | David Bryant |
+| Chain Gang; Thénardier | Leo Burmester |
+| Claquesous; Constable; Fauchelevent; Other Drinker; Pimp | Steve Shocket |
 | Constable | Steve Shocket |
 | Cosette | Judy Kuhn |
+| Cosette; Whore | Judy Kuhn |
+| Courfeyrac; Drinker; Farmer; Worker | Jesse Corti |
+| Crone; Old Couple; Woman Worker | Marcie Shaw |
 | Diner | Norman Large |
+| Diner; Whore; Woman Worker | Joanna Glushak |
 | Drinker | Jesse Corti |
+| Drunk; Innkeeper; Jean Prouvaire; Pimp | John Norman |
+| Eponine; Whore | Frances Ruffelle |
 | Factory Girl | Ann Crumb |
+| Factory Girl; Other Drinker; Whore; Young Prostitute | Ann Crumb |
 | Fantine | Randy Graff |
 | Foreman | Paul Harman |
 | Gavroche | Braden Danner |
 | Gavroche | R D Robb |
 | Innkeeper | John Norman |
+| Innkeeper's Wife; Old Beggar Woman; Other Drinker; Whore | Susan Goodman |
 | Javert | Terrence Mann |
 | Jean Valjean | Colm Wilkinson |
 | Madame Thénardier | Jennifer Butt |
 | Old Couple (Man) | John Dewar |
 | Old Woman | Cindy Benson |
+| Old Woman; Woman Worker | Cindy Benson |
 | Other Drinker | Susan Goodman |
 | Performer | Diane Della Piazza |
 | Performer | Jordan Leeds |
 | Performer | Patrick A'Hearn |
 | Thénardier | Leo Burmester |
+| Unnamed role | Shuler Hensley |
+| Unnamed role | Stephen R Buntrock |
+| Unnamed role | Susan Dawn Carson |
+| Unnamed role | Terrence Mann |
+| Unnamed role | Betsy Joslyn |
+| Unnamed role | Tia Riebling |
+| Unnamed role | Timothy Shew |
+| Unnamed role | Tracy Shayne |
+| Unnamed role | Brandy Brown |
+| Unnamed role | Catherine Brunell |
+| Unnamed role | Christopher Innvar |
+| Unnamed role | Chuck Wagner |
+| Unnamed role | Craig Rubano |
+| Unnamed role | David Masenheimer |
+| Unnamed role | Debbie Gravitte |
+| Unnamed role | Donn Cook |
+| Unnamed role | Donna Kane |
+| Unnamed role | Ed Dixon |
+| Unnamed role | Evalyn Baron |
+| Unnamed role | Florence Lacey |
+| Unnamed role | Alice Ripley |
+| Unnamed role | Fred Inkley |
+| Unnamed role | Fuschia Walker |
+| Unnamed role | Allen Fitzpatrick |
+| Unnamed role | Gina Ferrall |
+| Unnamed role | Gregg Edelman |
+| Unnamed role | Gretchen Kingsley |
+| Unnamed role | Andrea McArdle |
+| Unnamed role | Herndon Lackey |
+| Unnamed role | Hugh Panaro |
+| Unnamed role | J Mark McVey |
+| Unnamed role | JP Dougherty |
+| Unnamed role | Jane Bodle |
+| Unnamed role | Jayne Paterson |
+| Unnamed role | Jennifer Lee Andrews |
+| Unnamed role | Jennifer Naimo |
+| Unnamed role | Jessica Snow Wilson |
+| Unnamed role | Joe Locarro |
+| Unnamed role | John Leone |
+| Unnamed role | Joseph Kolinski |
+| Unnamed role | Joseph Mahowald |
+| Unnamed role | Juliet Lambert |
+| Unnamed role | Anthony Crivello |
+| Unnamed role | Kelli James |
+| Unnamed role | Kelli Rabke |
+| Unnamed role | Kerry Butler |
+| Unnamed role | Kevin Kern |
+| Unnamed role | Laurie Beechman |
+| Unnamed role | Lea Salonga |
+| Unnamed role | Mark McKerracher |
+| Unnamed role | Matthew Poretta |
+| Unnamed role | Maureen Moore |
+| Unnamed role | Megan Lawrence |
+| Unnamed role | Melba Moore |
+| Unnamed role | Merwin Foard |
+| Unnamed role | Adam Heller |
+| Unnamed role | Aymee Garcia |
+| Unnamed role | Natalie Toro |
+| Unnamed role | Nick Wyman |
+| Unnamed role | Norman A Large |
+| Unnamed role | Paige O'Hara |
+| Unnamed role | Peter Lockyer |
+| Unnamed role | Peter Samuel |
+| Unnamed role | Philip Hernández |
+| Unnamed role | Rachel York |
+| Unnamed role | Ben Davis |
+| Unnamed role | Ray Walker |
+| Unnamed role | Ricky Martin |
+| Unnamed role | Robert Cuccioli |
+| Unnamed role | Robert Evan |
+| Unnamed role | Robert Gallagher |
+| Unnamed role | Robert Hunt |
+| Unnamed role | Robert Westenberg |
+| Unnamed role | Ron Bohmer |
+| Unnamed role | Rona Figueroa |
+| Unnamed role | Sarah Uriarte Berry |
+| Unnamed role | Chris Diamantopoulos |
+| Unnamed role | Brian Herriott |
+| Unnamed role | Candese Marchese |
+| Unnamed role | Catherine Hickland |
+| Unnamed role | Christeena Michelle Riggs |
+| Unnamed role | Christopher Mark Peterson |
+| Unnamed role | Christy Baron |
+| Unnamed role | Craig Schulman |
+| Unnamed role | David Fisher |
+| Unnamed role | Dawn Younker |
+| Unnamed role | Deborah Gibson |
+| Unnamed role | Diana Kaarina |
+| Unnamed role | Diana Rogers |
+| Unnamed role | Drew Eshelman |
+| Unnamed role | Eric Kunze |
+| Unnamed role | Gary Mauer |
+| Unnamed role | Gary Morris |
+| Unnamed role | Ivan Rutherford |
+| Unnamed role | Jacquelyn Piro Donovan |
+| Unnamed role | Jean Fitzgibbons |
+| Unnamed role | Jessica Bogart |
+| Unnamed role | Kate Fisher |
+| Unnamed role | Kathy Santen |
+| Unnamed role | Lauren Kennedy Brady |
+| Unnamed role | Lawrence Anderson |
+| Unnamed role | Lisa Capps |
+| Unnamed role | Marsh Hanson |
+| Unnamed role | Melissa Anne Davis |
+| Unnamed role | Michael McCarthy |
+| Unnamed role | Michael Sutherland Lynch |
+| Unnamed role | Michele Maika |
+| Unnamed role | Paul A. Avedisian |
+| Unnamed role | Randal Keith |
+| Unnamed role | Rich Affannato |
+| Unnamed role | Richard Kinsey |
+| Unnamed role | Robert Aaron Tesoro |
+| Unnamed role | Robert DuSold |
+| Unnamed role | Robert Marien |
+| Unnamed role | Sandra Turley |
+| Unnamed role | Sarah E. Litzsinger |
+| Unnamed role | Shanice |
+| Unnamed role | Stephanie Waters |
+| Unnamed role | Stephen Brian Patterson |
+| Unnamed role | Susan Gilmour |
+| Unnamed role | Susie McMonagle |
+| Unnamed role | Tamra Hayden |
+| Unnamed role | Tobi Foster |
+| Unnamed role | Tom Donoghue |
+| Unnamed role | Tregoney Shepherd |
+| Unnamed role | William Solo |
 | Whore | Frances Ruffelle |
 | Whore | Gretchen Kingsley Weihe |
 | Whore | Joanna Glushak |
 | Whore | Kelli James |
+| Whore; Woman Worker; Young Girl | Jane Bodle |
+| Whore; Young Couple | Gretchen Kingsley |
+| Whore; Young Girl | Kelli James |
 | Woman Worker | Marcie Shaw |
 | Young Cosette | Brandy Brown |
 | Young Cosette | Donna Vivino |
@@ -4972,12 +7781,332 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bishop of Digne | John Dewar | Understudy/Swing |
+| Cosette | Jane Bodle | Understudy/Swing |
+| Cosette; Eponine | Gretchen Kingsley | Understudy/Swing |
+| Enjolras; Jean Valjean | Paul Harman | Understudy/Swing |
+| Enjolras; Marius | Joseph Kolinski | Understudy/Swing |
+| Eponine; Gavroche | Kelli James | Understudy/Swing |
+| Fantine | Ann Crumb | Understudy/Swing |
+| Fantine | Joanna Glushak | Understudy/Swing |
+| Gavroche | R D Robb | Understudy/Swing |
+| Javert | Anthony Crivello | Understudy/Swing |
+| Javert; Thénardier | Norman A Large | Understudy/Swing |
+| Jean Valjean | Kevin Marcum | Understudy/Swing |
+| Madame Thénardier | Susan Goodman | Understudy/Swing |
+| Madame Thénardier | Cindy Benson | Understudy/Swing |
+| Marius | Marcus Lovett | Understudy/Swing |
+| Swing | Diane Della Piazza | Understudy/Swing |
+| Swing | Jordan Leeds | Understudy/Swing |
+| Swing | Patrick A'Hearn | Understudy/Swing |
+| Thénardier | John Norman | Understudy/Swing |
+| Young Cosette | Chrissie McDonald | Understudy/Swing |
+| Young Cosette; Young Eponine | Brandy Brown | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Babet | Ciaran Sheehan | Replacement Performer |
+| Babet; Enjolras | Darren Ritchie | Replacement Performer |
+| Babet; Labourer; Traveler; Enjolras | Allan Snyder | Replacement Performer |
+| Babet; Labourer; Traveler; Enjolras | Kurt Kovalenko | Replacement Performer |
+| Babet; Marius | Willy Falk | Replacement Performer |
+| Babet; Marius | John Ruess | Replacement Performer |
+| Babet; Marius | Clifton Hall | Replacement Performer |
+| Babet; Marius | Daniel Cooney | Replacement Performer |
+| Babet; Marius | Marsh Hanson | Replacement Performer |
+| Babet; Marius | Peter Gantenbein | Replacement Performer |
+| Babet; Montparnasse; Swing; Enjolras | Clif Thorn | Replacement Performer |
+| Bamatabois; Bishop of Digne; Chain Gang; Combeferre; Foreman; Grantaire; Montparnasse; Other Drinker; Pimp; Traveler; Javert; Thénardier | David McDonald | Replacement Performer |
+| Bamatabois; Chain Gang; Drinker; Grantaire; Javert | Tom Zemon | Replacement Performer |
+| Bamatabois; Chain Gang; Grantaire; Other Drinker; Javert | Stephen Bogardus | Replacement Performer |
+| Bamatabois; Chain Gang; Grantaire; Other Drinker; Swing; Bishop of Digne; Javert | Dave Hugo | Replacement Performer |
+| Bishop of Digne | Steve Shocket | Replacement Performer |
+| Bishop of Digne; Diner; Montparnasse; Javert; Thénardier | David Benoit | Replacement Performer |
+| Bishop of Digne; Diner; Montparnasse; Thénardier | James Chip Leonard | Replacement Performer |
+| Bishop of Digne; Enjolras | Paul A. Avedisian | Replacement Performer |
+| Brujon | Richard Poole | Replacement Performer |
+| Brujon; Chain Gang; Champmathieu; Courfeyrac; Drinker; Innkeeper; Sailor; Worker; Young Man; Jean Valjean | Andrew Varela | Replacement Performer |
+| Brujon; Chain Gang; Champmathieu; Sailor; Young Man; Jean Valjean | Mike Eldred | Replacement Performer |
+| Brujon; Chain Gang; Champmathieu; Sailor; Young Man; Swing; Jean Valjean | Gary Moss | Replacement Performer |
+| Brujon; Chain Gang; Other Drinker; Sailor | Timothy Shew | Replacement Performer |
+| Brujon; Claquesous; Thénardier | Nicolas F. Saverine | Replacement Performer |
+| Brujon; Jean Valjean | Dave Clemmons | Replacement Performer |
+| Brujon; Jean Valjean | Bart Shatto | Replacement Performer |
+| Brujon; Jean Valjean | Gregory Calvin Stone | Replacement Performer |
+| Brujon; Jean Valjean | J.C. Sheets | Replacement Performer |
+| Brujon; Swing; Bishop of Digne | Don Brewer | Replacement Performer |
+| Chain Gang | Stephen R Buntrock | Replacement Performer |
+| Chain Gang | Nick Wyman | Replacement Performer |
+| Chain Gang | Peter Lockyer | Replacement Performer |
+| Chain Gang | Ben Starr Coates | Replacement Performer |
+| Chain Gang | Christopher Mark Peterson | Replacement Performer |
+| Chain Gang; Claquesous; Drinker; Farmer; Jean Valjean; Thénardier | John Capes | Replacement Performer |
+| Chain Gang; Claquesous; Farmer; Other Drinker; Thénardier | Neal Mayer | Replacement Performer |
+| Chain Gang; Combeferre; Foreman; Pimp; Traveler; Javert | Robert Gallagher | Replacement Performer |
+| Chain Gang; Combeferre; Foreman; Pimp; Traveler; Javert | Robert Hunt | Replacement Performer |
+| Chain Gang; Constable; Drunk; Fauchelevent; Jean Prouvaire; Marius | Kevin Kern | Replacement Performer |
+| Chain Gang; Feuilly; Sailor; Young Couple; Jean Valjean | Roger Seyer | Replacement Performer |
+| Chain Gang; Feuilly; Sailor; Young Couple; Marius | Adam Hunter | Replacement Performer |
+| Chain Gang; Grantaire; Javert | Paul Truckey | Replacement Performer |
+| Chain Gang; Joly; Major Domo; Old Couple; Sailor; Worker; Marius | Edward Juvier | Replacement Performer |
+| Chain Gang; Joly; Major Domo; Old Couple; Sailor; Worker; Marius | Scott Hunt | Replacement Performer |
+| Chain Gang; Joly; Sailor; Worker | Stephen Colella | Replacement Performer |
+| Chain Gang; Labourer; Montparnasse; Young Couple | Stephen Bishop | Replacement Performer |
+| Chain Gang; Marius | Hunter Foster | Replacement Performer |
+| Chain Gang; Thénardier | Stephen Collela | Replacement Performer |
+| Claquesous; Jean Valjean; Thénardier | Kelly Briggs | Replacement Performer |
+| Claquesous; Jean Valjean; Thénardier | Kevin McGuire | Replacement Performer |
+| Claquesous; Thénardier | Kenny Morris | Replacement Performer |
+| Claquesous; Thénardier | Adam Heller | Replacement Performer |
+| Combeferre | Brian Noonan | Replacement Performer |
+| Combeferre; Jean Valjean | Joel Robertson | Replacement Performer |
+| Combeferre; Swing | Mark Hardy | Replacement Performer |
+| Constable | Norman A Large | Replacement Performer |
+| Constable; Drinker; Lesgles; Pimp; Enjolras | Peter Gunther | Replacement Performer |
+| Constable; Drunk; Fauchelevent; Jean Prouvaire; Marius | David Josefsberg | Replacement Performer |
+| Constable; Drunk; Fauchelevent; Jean Prouvaire; Marius | Kip Marcus | Replacement Performer |
+| Constable; Drunk; Fauchelevent; Jean Prouvaire; Marius | Max von Essen | Replacement Performer |
+| Constable; Enjolras | Kevin Earley | Replacement Performer |
+| Constable; Lesgles; Other Drinker; Pimp; Enjolras | David Gagnon | Replacement Performer |
+| Cosette; Eponine | Sarah E. Litzsinger | Replacement Performer |
+| Courfeyrac | Joseph Cassidy | Replacement Performer |
+| Courfeyrac; Drinker; Innkeeper; Worker; Swing; Bishop of Digne | Jeffrey Scott Watkins | Replacement Performer |
+| Courfeyrac; Drinker; Worker; Jean Valjean | Ron Sharpe | Replacement Performer |
+| Courfeyrac; Jean Valjean | Bryan Landrine | Replacement Performer |
+| Courfeyrac; Jean Valjean | Frank Mastrone | Replacement Performer |
+| Courfeyrac; Jean Valjean | Douglas Webster | Replacement Performer |
+| Crone; Woman Worker; Young Girl; Cosette | Heather Ferguson | Replacement Performer |
+| Crone; Woman Worker; Young Girl; Cosette | Rena Strober | Replacement Performer |
+| Crone; Woman Worker; Young Girl; Cosette; Eponine | Gina Lamparella | Replacement Performer |
+| Diner; Factory Girl; Whore; Woman Worker; Fantine | Erika MacLeod | Replacement Performer |
+| Diner; Factory Girl; Whore; Woman Worker; Fantine | Lisa Capps | Replacement Performer |
+| Diner; Lesgles; Montparnasse; Thénardier | Bruce Kuhn | Replacement Performer |
+| Diner; Whore; Woman Worker; Fantine | Ana Maria Andricain | Replacement Performer |
+| Drinker | Alex Santoriello | Replacement Performer |
+| Drinker; Farmer | Jeffrey Clonts | Replacement Performer |
+| Eponine | Jessica Grové | Replacement Performer |
+| Factory Girl; Fantine | Jennifer Zimmerman | Replacement Performer |
+| Factory Girl; Whore; Fantine | Alicia Irving | Replacement Performer |
+| Factory Girl; Whore; Fantine | Susan Spencer | Replacement Performer |
+| Female Ensemble | Becky Barta | Replacement Performer |
+| Female Ensemble | Cindy Page | Replacement Performer |
+| Female Ensemble | Daniella Sando | Replacement Performer |
+| Female Ensemble | Deborah Bradshaw | Replacement Performer |
+| Female Ensemble | Emily Kosloski | Replacement Performer |
+| Female Ensemble | Karyn Overstreet | Replacement Performer |
+| Female Ensemble | Linda Strasser | Replacement Performer |
+| Female Ensemble | Mary Chesterman | Replacement Performer |
+| Female Ensemble; Cosette | Cissy Rebich | Replacement Performer |
+| Female Ensemble; Cosette | Elena Shaddow | Replacement Performer |
+| Female Ensemble; Cosette | Kristin Huxhold | Replacement Performer |
+| Female Ensemble; Cosette; Eponine | Betsy True | Replacement Performer |
+| Female Ensemble; Cosette; Eponine | Candese Marchese | Replacement Performer |
+| Female Ensemble; Cosette; Eponine | Gina Feliccia | Replacement Performer |
+| Female Ensemble; Cosette; Eponine | Lucy Vance | Replacement Performer |
+| Female Ensemble; Cosette; Eponine | Stephanie Likes | Replacement Performer |
+| Female Ensemble; Cosette; Eponine | Tammy Jacobs | Replacement Performer |
+| Female Ensemble; Eponine | Sutton Foster | Replacement Performer |
+| Female Ensemble; Fantine | Angela Lockett | Replacement Performer |
+| Female Ensemble; Fantine | Anne Runolfsson | Replacement Performer |
+| Female Ensemble; Fantine | Kristen Behrendt | Replacement Performer |
+| Female Ensemble; Fantine | Audrey Klinger | Replacement Performer |
+| Female Ensemble; Fantine | Connie Kunkle | Replacement Performer |
+| Female Ensemble; Fantine | Cyndi Neal | Replacement Performer |
+| Female Ensemble; Fantine | Diana Caperello | Replacement Performer |
+| Female Ensemble; Fantine | Holly Jo Crane | Replacement Performer |
+| Female Ensemble; Fantine | Janene Lovullo | Replacement Performer |
+| Female Ensemble; Fantine | Jessie Janet Richards | Replacement Performer |
+| Female Ensemble; Fantine | Mary Gutzi | Replacement Performer |
+| Female Ensemble; Fantine | Mary Jayne Raleigh | Replacement Performer |
+| Female Ensemble; Fantine; Madame Thénardier | Jean Fitzgibbons | Replacement Performer |
+| Female Ensemble; Female Ensemble; Madame Thénardier | Nicola Boyer | Replacement Performer |
+| Female Ensemble; Madame Thénardier | Jessica Sheridan | Replacement Performer |
+| Female Ensemble; Madame Thénardier | Anne Tolpegin | Replacement Performer |
+| Female Ensemble; Madame Thénardier | Liz McCartney | Replacement Performer |
+| Female Ensemble; Madame Thénardier | Nora Mae Lyng | Replacement Performer |
+| Female Ensemble; Madame Thénardier | Olga Merediz | Replacement Performer |
+| Female Ensemble; Madame Thénardier | Anne Buelteman | Replacement Performer |
+| Female Ensemble; Madame Thénardier | Melisa Klausner | Replacement Performer |
+| Female Ensemble; Old Beggar Woman; Old Woman; Madame Thénardier | Sarah Dacey Charles | Replacement Performer |
+| Female Ensemble; Swing | Betsy Werbel | Replacement Performer |
+| Female Ensemble; Swing | Julia Haubner | Replacement Performer |
+| Feuilly | Jordan Leeds | Replacement Performer |
+| Feuilly | Christopher Eid | Replacement Performer |
+| Feuilly | John Cudia | Replacement Performer |
+| Feuilly; Enjolras | Doug Storm | Replacement Performer |
+| Feuilly; Enjolras | Michael Berry | Replacement Performer |
+| Feuilly; Enjolras | Robert Vernon | Replacement Performer |
+| Feuilly; Enjolras | Dann Fink | Replacement Performer |
+| Feuilly; Enjolras; Marius | Raymond Saar | Replacement Performer |
+| Gavroche | Stephen Scott Scarpulla | Replacement Performer |
+| Gavroche | Tommy J Michaels | Replacement Performer |
+| Gavroche | Brandon Espinoza | Replacement Performer |
+| Gavroche | Brian Press | Replacement Performer |
+| Gavroche | Danny Gerard | Replacement Performer |
+| Gavroche | Alex Strange | Replacement Performer |
+| Gavroche | Evan Jay Newman | Replacement Performer |
+| Gavroche | Gerard Canonico | Replacement Performer |
+| Gavroche | Grant Rosenmeyer | Replacement Performer |
+| Gavroche | Jarrod Spector | Replacement Performer |
+| Gavroche | Jason Tam | Replacement Performer |
+| Gavroche | Michael Shulman | Replacement Performer |
+| Gavroche | Alex Dezen | Replacement Performer |
+| Gavroche | Christopher Trousdale | Replacement Performer |
+| Gavroche | Christopher Winsor | Replacement Performer |
+| Gavroche | David Jon | Replacement Performer |
+| Gavroche | Gregory Grant | Replacement Performer |
+| Gavroche | Ian Parry | Replacement Performer |
+| Gavroche | Jeffrey Landman | Replacement Performer |
+| Gavroche | Joey Rigol | Replacement Performer |
+| Gavroche | Jordan Siwek | Replacement Performer |
+| Gavroche | Max Tuma | Replacement Performer |
+| Gavroche | Michael Zeidman | Replacement Performer |
+| Gavroche | Nathan Keen | Replacement Performer |
+| Gavroche | Patrick J.P. Duffy | Replacement Performer |
+| Gavroche | Patrick Stogner | Replacement Performer |
+| Gavroche | Ryan Rumbaugh | Replacement Performer |
+| Gavroche | Sean Russell | Replacement Performer |
+| Gavroche | Simon Pearl | Replacement Performer |
+| Gavroche | Timmy Reifsnyder | Replacement Performer |
+| Gavroche [Alternate] | Harrison Chad | Replacement Performer |
+| Gavroche [Alternate] | Andrew Hoeft | Replacement Performer |
+| Gavroche [Alternate] | James Kuklinski | Replacement Performer |
+| Gavroche [Alternate] | Jimmy Walsh | Replacement Performer |
+| Gavroche [Alternate] | Nick Jonas | Replacement Performer |
+| Grantaire; Javert | Michael X Martin | Replacement Performer |
+| Grantaire; Javert | Alan Osburn | Replacement Performer |
+| Grantaire; Javert | Robert D. Mammana | Replacement Performer |
+| Grantaire; Javert | Wade Williams | Replacement Performer |
+| Innkeeper's Wife; Other Drinker; Whore | Lucille DeCristofaro | Replacement Performer |
+| Innkeeper's Wife; Whore; Madame Thénardier | Ann Arvia | Replacement Performer |
+| Jean Prouvaire; Javert | Gary Lynch | Replacement Performer |
+| Jean Prouvaire; Joly; Marius | Kevin Odekirk | Replacement Performer |
+| Jean Prouvaire; Thénardier | John Norman Thomas | Replacement Performer |
+| Jean Valjean | Ivan Rutherford | Replacement Performer |
+| Jean Valjean | William Solo | Replacement Performer |
+| Joly | Scott Elliott | Replacement Performer |
+| Joly; Marius | Rohn Seykell | Replacement Performer |
+| Joly; Marius | Kevin R. Wright | Replacement Performer |
+| Joly; Marius | Matt McClanahan | Replacement Performer |
+| Lesgles | Pete Herber | Replacement Performer |
+| Lesgles; Thénardier | Michael L. Marra | Replacement Performer |
+| Madame Thénardier | Diane Della Piazza | Replacement Performer |
+| Madame Thénardier | Marcie Shaw | Replacement Performer |
+| Montparnasse | Glenn San Marco | Replacement Performer |
+| Montparnasse; Thénardier | Craig Wells | Replacement Performer |
+| Montparnasse; Thénardier | Ken Krugman | Replacement Performer |
+| Montparnasse; Thénardier | Liam O'Brien | Replacement Performer |
+| Montparnasse; Thénardier | Philip Johnson | Replacement Performer |
+| Montparnasse; Thénardier | Richard Vida | Replacement Performer |
+| Montparnasse; Thénardier | Richard Falzone | Replacement Performer |
+| Montparnasse; Thénardier | Sam Fontana | Replacement Performer |
+| Montparnasse; Thénardier | Tony Lawson | Replacement Performer |
+| Old Beggar Woman; Old Woman; Madame Thénardier | Madeleine Doherty | Replacement Performer |
+| Old Couple; Whore; Woman Worker; Cosette; Eponine | Megan Lawrence | Replacement Performer |
+| Old Couple; Whore; Woman Worker; Eponine | Gina Milo | Replacement Performer |
+| Old Couple; Whore; Woman Worker; Eponine | Russell Arden Koplin | Replacement Performer |
+| Other Drinker | Cindy Benson | Replacement Performer |
+| Swing | Teri Furr | Replacement Performer |
+| Swing | Catherine Brunell | Replacement Performer |
+| Swing | Leslie Klein | Replacement Performer |
+| Swing | Lorraine Goodman | Replacement Performer |
+| Swing | Nina Hennessey | Replacement Performer |
+| Swing | Rich Hebert | Replacement Performer |
+| Swing | Sam Scalamoni | Replacement Performer |
+| Swing | Sharon Wheatley | Replacement Performer |
+| Swing | Aaron Paul | Replacement Performer |
+| Swing | Ana Del Castillo | Replacement Performer |
+| Swing | Angela DeCicco | Replacement Performer |
+| Swing | Bruce Thompson | Replacement Performer |
+| Swing | Diane DiCroce | Replacement Performer |
+| Swing | John Haggerty | Replacement Performer |
+| Swing | Scott Logsdon | Replacement Performer |
+| Swing | Wayne Scherzer | Replacement Performer |
+| Swing; Bishop of Digne | Randy Glass | Replacement Performer |
+| Swing; Bishop of Digne | Alex Lubliner | Replacement Performer |
+| Swing; Bishop of Digne; Enjolras | Gregory Brandt | Replacement Performer |
+| Swing; Cosette; Eponine | Kim Lindsay | Replacement Performer |
+| Swing; Cosette; Eponine | Cathy Nichols | Replacement Performer |
+| Swing; Fantine | Marla Schaffel | Replacement Performer |
+| Swing; Fantine | Alice Vienneau | Replacement Performer |
+| Swing; Fantine | Kerrianne Spellman | Replacement Performer |
+| Swing; Jean Valjean | Claude Tessier | Replacement Performer |
+| Swing; Madame Thénardier | Jessica Molaskey | Replacement Performer |
+| Swing; Madame Thénardier | Anny De Gange | Replacement Performer |
+| Thénardier | Joe Paparella | Replacement Performer |
+| Whore | Sarah Uriarte Berry | Replacement Performer |
+| Whore | Christeena Michelle Riggs | Replacement Performer |
+| Whore | Diana Kaarina | Replacement Performer |
+| Whore | Sandra Turley | Replacement Performer |
+| Whore | Tamra Hayden | Replacement Performer |
+| Whore; Madame Thénardier | Karen Elliott | Replacement Performer |
+| Whore; Madame Thénardier | Kathy Santen | Replacement Performer |
+| Whore; Swing; Eponine | Christa Justus | Replacement Performer |
+| Whore; Woman Worker; Young Couple; Cosette | Melissa Minyard | Replacement Performer |
+| Whore; Woman Worker; Young Couple; Fantine | Alexandra Foucard | Replacement Performer |
+| Whore; Woman Worker; Young Girl; Eponine | Jodie Langel | Replacement Performer |
+| Whore; Woman Worker; Young Girl; Young Prostitute; Cosette; Eponine | Dana Meller | Replacement Performer |
+| Whore; Woman Worker; Young Girl; Young Prostitute; Eponine | Marnie Nicolella | Replacement Performer |
+| Whore; Young Girl; Eponine | Lisa Ann Grant | Replacement Performer |
+| Whore; Young Girl; Young Prostitute; Eponine | Rona Figueroa | Replacement Performer |
+| Woman Worker; Cosette; Eponine | Danielle De Niese | Replacement Performer |
+| Woman Worker; Cosette; Eponine | Jennifer Paz | Replacement Performer |
+| Young Cosette | Hana Kitasei | Replacement Performer |
+| Young Cosette [Alternate] | Chrissie McDonald | Replacement Performer |
+| Young Cosette [Alternate] | Stephanie Mieko Cohen | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Brandy Brown | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Brooke Sunny Moriber | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Christiana Anbri | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Ellen Hornberger | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Kimberly Mahon | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Lisa Musser | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Nathalie Paulding | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Savannah Wise | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Alexandra Rose Sullivan | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Amelia Henriques-OReilly | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Amy McDonald | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Cristina Faicco | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Danielle Melanie Brown | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Danielle Raniere | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Demaree Danner | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Eden Riegel | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Eliza Harris | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Erin Rakow | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Janel Brook Slack | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Janel Meilani Parrish | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Jessica Scholl | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Jill Schackner | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Kristin Danielle Klabunde | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Marlo Landry | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Netousha N. Harris | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Olivia Oguma | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Shanelle Workman | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate] | Tamara Robin Spiewak | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate]; Gavroche | Christen Tassin | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate]; Gavroche | Crysta Macalush | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate]; Gavroche | Daisy Eagan | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate]; Gavroche | Lea Michele | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate]; Gavroche | Kimberly Hannon | Replacement Performer |
+| Young Cosette [Alternate]; Young Eponine [Alternate]; Gavroche | Lydia Ooghe | Replacement Performer |
+| Young Cosette; Gavroche | Alicia Morton | Replacement Performer |
+| Young Cosette; Gavroche | Lacey Chabert | Replacement Performer |
+| Young Cosette; Gavroche; Young Eponine | Alexis Kalehoff | Replacement Performer |
+| Young Eponine | Ashley Rose Orr | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Beth Williams, Lawrence Yurman, Sariva Goetz |
+| Associate Conductor | Dan Riddle, Jim Laev, Matthew Sklar, Rob Meffe |
+| Associate Musical Director | Jeffrey Silverman |
+| Conductor | Constantine Kitsopoulos, Dale Rieling, Jason Howland, Robert Billig |
+| Musical Director | Robert Billig |
+| Musical Supervisor | Robert Billig |
 | assistant conductor | Sariva Goetz |
 | associate conductor | Matthew Sklar |
 | composer | Claude Michel Schönberg |
@@ -4990,6 +8119,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Director | Sarah Lambert |
+| Associate Director | Ken Caswell, Richard Jay Alexander |
+| Director | John Caird, Trevor Nunn |
+| Resident Director | Jason Moore |
 | choreographer | Kate Flatt |
 | resident director | Jason Moore |
 
@@ -4997,6 +8130,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Noel Howard, Richard Schurkamp |
+| Assistant Lighting Designer | Ted Mather |
+| Associate Scenic Designer | Keith Gonzales |
+| Associate Sound Designer | Abe Jacob, Mark Menard |
+| Costume Design | Andreane Neofitou |
+| Hair and Wig Coordinator | Helen Gregor |
+| Lighting Design | David Hersey |
+| Sound Design | Andrew Bruce, Autograph |
 | assistant costume designer | Richard Schurkamp |
 | assistant lighting designer | Ted Mather |
 | associate scenic designer | Keith Gonzales |
@@ -5011,6 +8152,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising and Logo Design | Dewynters, Limited |
+| Assistant Company Manager | Beth Riedmann |
+| Assistant to the General Manager | Thom Mitchell |
+| Associate General Manager | Allan Williams, Barbara Seinfeld |
+| Associate Producer | Martin McCallum |
+| Casting | Johnson Liff Associates |
+| Casting Assistant | The TRC Company |
+| Casting Associate | Andrew M. Zerman |
+| Company Manager | Gordon G Forbes, Robert Nolan |
+| Executive Producer | Martin McCallum, Richard Jay Alexander |
+| General Manager | Alan Wasser |
+| General Press Representative | Anne S. Abrams, Fred Nathan &amp; Associates, The Publicity Office |
+| Press Assistant | Dennis Crowley |
+| Press Associate | Bert Fink, Dennis Crowley, Marc Thibodeau, Merle Frimark |
+| Press Representative | Michael S Borowski |
+| Producer | Cameron Mackintosh |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate company manager | Beth Riedmann |
 | associate general manager | Allan Williams |
@@ -5028,7 +8186,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 1st Assistant Stage Manager | Bryan Landrine |
 | 1st assistant stage manager | Bryan Landrine |
+| Production Stage Manager | Gregg N Kirsopp, Marybeth Abel, Sam Stickler |
+| Stage Manager | Brent Peterson, Fred Hanson, Jim Athens, Mitchell Lemsky |
+| Technical Production Manager | John H. Paull, III |
 | production stage manager | Sam Stickler |
 | stage manager | Brent Peterson |
 
@@ -5036,6 +8198,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Brian Hamm, Lindsey Horner |
+| Bass Trombone | John Rojack |
+| Cello | Batia Lieberman, Clay C Ruede, David W Moore |
+| Clarinet and Alto Saxophone | Mitchell Weiss |
+| Concertmaster | Louann Montesi |
+| Drums | Bill Lanham, Michael Hinton |
+| Flute and Piccolo | Jacqueline Giat, Joseph Piscitelli |
+| French Horn | Brooks Tillotson, Jerry W Peel, Katherine Canfield, Patricia Hackbarth |
+| Guitar | Brian Koonin |
+| Keyboard | Dan Riddle |
+| Keyboards | Lawrence Yurman, Rob Meffe, Ross Allen, Sariva Goetz |
+| Oboe and English Horn | Harriet Orenstein, Kaethe Durham |
+| Percussion | Howard Joines, Mark Belair |
+| Trumpet and Piccolo Trumpet | Pete Hyde |
+| Trumpet, Piccolo Trumpet, Flugelhorn | David Gale, Robert Zottola |
+| Viola | Jennie Hansen, Kathleen Foster, Sam Kephart |
+| Violin | Fred Buldrini, Katherine Cash, Katherine Livolsi-Landau, Lori Miller, Marion Pinheiro, Marti Sweet, Mineko Yajima, Mitsue Takayama, Myra Segal, Richard Henrickson, Sasha Vselensky, Sean Carney, Suzanne Ornstein |
 | bass | Brian Hamm |
 | bass trombone | John Rojak |
 | cello | David W Moore |
@@ -5056,6 +8235,29 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptor | John Caird, Trevor Nunn |
+| Additional Material | James Fenton |
+| Assistant Production Technical Manager | Rhys Williams |
+| Based on the Novel by | Victor Hugo |
+| Book | Alain Boublil, Claude Michel Schönberg |
+| Concertmistress | Marilyn Reynolds |
+| Dance Captain | David Benoit, Joanna Glushak, Randy Glass |
+| Lyrics | Herbert Kretzmer |
+| Music | Claude Michel Schönberg |
+| Music Preparation | Chelsea Music Services, Inc., Mathilde Pincus, Victor Jaroway |
+| Orchestra Contractor | Mel Rodnon |
+| Orchestral Score | John Cameron |
+| Original French Lyrics | Alain Boublil |
+| Original French Text | Jean Marc Natel |
+| Original London Production | Cameron Mackintosh, The Royal Shakespeare Company |
+| Photographer | Michael Le Poer Trench |
+| Produced in Association with | The John F. Kennedy Center for the Performing Arts |
+| Production Design | John Napier |
+| Production Technical Manager | Jake Bell |
+| Promotions | HHC Marketing, The Walton Group |
+| Rehearsal Pianist | Lawrence Yurman |
+| Synthesizer | Jeffrey Silverman |
+| U.S. Lighting Coordinator | Betsy Pool |
 | adaptation | Trevor Nunn |
 | additional material | James Fenton |
 | bookwriter (original french text) | Jean Marc Natel |
@@ -5125,14 +8327,9 @@ Valjean arrives disguised as a soldier, hoping to protect Marius ("Night of Angu
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
-
-Flags: `non-new-york-venue`, `no-understudies`
 
 ## Sources
 

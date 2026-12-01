@@ -45,6 +45,9 @@ people:
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
   crew: []
   orchestra: []
   replacements: []
@@ -110,6 +113,7 @@ sources:
 | --- | --- |
 | Opened | 1952-02-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-03-15 |
 | Performances | 48 |
 | Intermissions | 0 |
@@ -133,6 +137,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -149,6 +157,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | S Hurok |
 | producer | S Hurok |
 
 ## Stage Crew
@@ -161,7 +170,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Based on Scenes from the Novels and Stories of | Charles Dickens |
+| Book Adaptation | Emlyn Williams |
 
 ## Box Office
 

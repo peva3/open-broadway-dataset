@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-04-11"
   opening: "1972-04-16"
   closing: "1972-05-27"
 counts:
-  previews: null
+  previews: 15
   performances: 48
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,62 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Walter (1945); Wendall (Approximately Now); Wesley (1920); Willie (1895)"
+      performer: "Richard Backus"
+      person_id: "92486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandfather Huntziger (1895); Willie (1920); Willie (1945); Willie (Approximately Now)"
+      performer: "Hume Cronyn"
+      person_id: "47793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doris (1945); Doris (Approximately Now); Grandmother H (1920); Joan (Approximately Now); Mother H (1895)"
+      performer: "Anne Jackson"
+      person_id: "5840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ollie H (1895); Ollie H (1920); Wesley (1945); Wesley (Approximately Now)"
+      performer: "Eli Wallach"
+      person_id: "29303"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Grandfather Huntziger (1895); Ollie H (1895); Ollie H (1920); Wesley (1945); Wesley (Approximately Now); Willie (1920); Willie (1945); Willie (Approximately Now)"
+      performer: "Ben Kapen"
+      person_id: "9228"
+      covers: null
+      start: null
+      end: null
+    - character: "Doris (1945); Doris (Approximately Now); Grandmother H (1920); Joan (Approximately Now); Mother H (1895)"
+      performer: "Virginia Kiser"
+      person_id: "107923"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Men"
+      performer: "James Staley"
+      person_id: "52172"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Arthur Storch"
+      person_id: "7327"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Storch"
       person_id: "7327"
     - department: "design"
@@ -99,6 +149,18 @@ people:
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Chapman"
+      person_id: "21613"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Berton Harris"
+      person_id: "51220"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Charles Taubman"
@@ -109,11 +171,29 @@ people:
     - role: "assistant to the producer"
       name: "Rose Teed"
       person_id: "96232"
+    - role: "Assistant to the Producer"
+      name: "Rose Teed"
+      person_id: "96232"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
+      name: "Fred Coe"
+      person_id: "36352"
+    - role: "Producer"
+      name: "Charles Taubman"
+      person_id: "17041"
   crew:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
     - role: "stage manager"
+      name: "James Staley"
+      person_id: "52172"
+    - role: "Production Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Stage Manager"
       name: "James Staley"
       person_id: "52172"
   orchestra: []
@@ -147,12 +227,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -178,7 +255,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1972-04-16 |
-| Previewed from | — |
+| Previewed from | 1972-04-11 |
+| Previews | 15 |
 | Closed | 1972-05-27 |
 | Performances | 48 |
 | Intermissions | 0 |
@@ -194,9 +272,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Doris (1945); Doris (Approximately Now); Grandmother H (1920); Joan (Approximately Now); Mother H (1895) | Anne Jackson |
 | Doris (Approximately Now) | Anne Jackson |
+| Grandfather Huntziger (1895); Willie (1920); Willie (1945); Willie (Approximately Now) | Hume Cronyn |
 | Joan (Approximately Now) | Virginia Kiser |
+| Ollie H (1895); Ollie H (1920); Wesley (1945); Wesley (Approximately Now) | Eli Wallach |
 | Ollie H (1920) | Eli Wallach |
+| Walter (1945); Wendall (Approximately Now); Wesley (1920); Willie (1895) | Richard Backus |
 | Wesley (1920) | Richard Backus |
 | Willie (1920) | Ben Kapen |
 | Willie (Approximately Now) | Hume Cronyn |
@@ -206,7 +288,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Doris (1945); Doris (Approximately Now); Grandmother H (1920); Joan (Approximately Now); Mother H (1895) | Virginia Kiser | Understudy/Swing |
+| Grandfather Huntziger (1895); Ollie H (1895); Ollie H (1920); Wesley (1945); Wesley (Approximately Now); Willie (1920); Willie (1945); Willie (Approximately Now) | Ben Kapen | Understudy/Swing |
+| Young Men | James Staley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -216,12 +306,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Storch |
 | director | Arthur Storch |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Berton Harris |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | David Chapman |
 | costume designer | James Berton Harris |
 | lighting designer | Martin Aronstein |
 | scenic designer | David Chapman |
@@ -230,6 +324,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Rose Teed |
+| Press Representative | Arthur Cantor, Fred Weterick |
+| Producer | Arthur Cantor, Charles Taubman, Fred Coe |
 | assistant to the producer | Rose Teed |
 | press representative | Fred Weterick |
 | producer | Charles Taubman |
@@ -239,6 +336,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Janney |
+| Stage Manager | James Staley |
 | production stage manager | Ben Janney |
 | stage manager | James Staley |
 
@@ -250,6 +349,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Larc, Inc. |
+| Writer | David V Robison |
 | playwright | David V Robison |
 
 ## Box Office
@@ -270,8 +371,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -279,7 +378,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

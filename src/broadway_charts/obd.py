@@ -44,7 +44,7 @@ class Credit:
     character: str
 
 
-@dataclass(frozen=True)
+@dataclass
 class Show:
     id: str
     title: str
@@ -68,6 +68,7 @@ class Show:
     # the opening date is unknown (discovered runs).
     box_start: date | None = None
     box_end: date | None = None
+    previews: int | None = None
 
     @property
     def opening_year(self) -> int | None:

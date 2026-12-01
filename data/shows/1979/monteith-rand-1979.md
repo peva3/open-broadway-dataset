@@ -7,22 +7,22 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-12-26"
   opening: "1979-01-02"
-  closing: null
+  closing: "1979-03-10"
 counts:
-  previews: null
+  previews: 8
   performances: 79
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1979-01-02"
-      end: null
+      end: "1979-03-10"
       note: null
   pre_broadway:
     flagged: false
@@ -56,14 +56,31 @@ people:
       role: "lighting designer"
       name: "Gilbert V. Hemsley Jr."
       person_id: "40510"
+    - department: "design"
+      role: "Costume Design"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
   producers:
     - role: "producer"
       name: "James Lipton Productions"
       person_id: "51817"
+    - role: "Producer"
+      name: "James Lipton"
+      person_id: "51816"
   crew:
     - role: "production stage manager"
       name: "Charlie Gray"
       person_id: "17214"
+    - role: "Assistant Stage Manager"
+      name: "Bill Russell"
+      person_id: "11261"
+    - role: "Production Stage Manager"
+      name: "Charles Gray"
+      person_id: "16370"
   orchestra: []
   replacements: []
 box_office:
@@ -99,8 +116,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -120,20 +135,21 @@ sources:
 
 # Monteith & Rand
 
-*Original production · opened 02 January 1979 at the Booth Theatre (Broadway), New York*
+*Original production · opened 02 January 1979 at the Booth Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1979-01-02 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1978-12-26 |
+| Previews | 8 |
+| Closed | 1979-03-10 |
 | Performances | 79 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -152,6 +168,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -164,6 +184,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Donald Brooks |
+| Lighting Design | Gilbert V. Hemsley Jr. |
 | costume designer | Donald Brooks |
 | lighting designer | Gilbert V. Hemsley Jr. |
 
@@ -171,6 +193,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eugene Secunda, The Entertainment Group |
+| General Manager | Max Allentuck |
+| General Press Representative | Bill Evans, Howard Atlee |
+| Producer | James Lipton |
 | advertising | Eugene Secunda |
 | general manager | Max Allentuck |
 | general press representative | Bill Evans |
@@ -180,6 +206,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bill Russell |
+| Production Stage Manager | Charles Gray |
 | production stage manager | Charlie Gray |
 
 ## Orchestra
@@ -190,6 +218,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Monteith and Rand Assisted by | Bill Russell |
+| Photographer | Martha Swope |
+| Production Consultant | Arthur P Siccardi |
 | production assistant | Bill Russell |
 | production consultant | Arthur Siccardi |
 | production photographer | Martha Swope |
@@ -213,8 +244,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-09-19"
-  closing: null
+  closing: "1934-10-20"
 counts:
   previews: null
   performances: 38
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1934-09-19"
-      end: null
+      end: "1934-10-20"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Stella Rickert"
+      performer: "Anna Lubow"
+      person_id: "5610"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,10 +143,22 @@ people:
       role: "director (staging)"
       name: "Augustin Duncan"
       person_id: "7713"
+    - department: "direction"
+      role: "Staging"
+      name: "Augustin Duncan"
+      person_id: "7713"
     - department: "design"
       role: "scenic designer"
       name: "Herbert Ward"
       person_id: "46750"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Ward"
+      person_id: "46750"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Walter Harvey"
+      person_id: "109099"
   producers:
     - role: "producer (in association with)"
       name: "John C Mayer"
@@ -147,6 +166,9 @@ people:
     - role: "producer"
       name: "Richard Herndon"
       person_id: "92815"
+    - role: "Producer"
+      name: "Richard G Herndon"
+      person_id: "92740"
   crew: []
   orchestra: []
   replacements: []
@@ -183,7 +205,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -213,12 +234,13 @@ sources:
 | --- | --- |
 | Opened | 1934-09-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-10-20 |
 | Performances | 38 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -241,6 +263,7 @@ No pre-Broadway engagement recorded.
 | Oblanitcheff | Boris Korlin |
 | Ship's Officer | Rudolf Brooks |
 | Ship's Steward | Arthur Row |
+| Stella Rickert | Anna Lubow |
 | Stella Rickert | Anna Lubowe |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -248,6 +271,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -257,18 +284,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Augustin Duncan |
 | director (staging) | Augustin Duncan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Herbert Ward, Walter Harvey |
 | scenic designer | Herbert Ward |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Richard G Herndon |
 | producer | Richard Herndon |
 | producer (in association with) | John C Mayer |
 
@@ -284,6 +314,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | John C Mayer |
+| Writer | Joseph Anthony |
 | playwright | Joseph Anthony |
 
 ## Box Office
@@ -304,7 +336,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

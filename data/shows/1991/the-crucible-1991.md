@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-11-19"
   opening: "1991-12-10"
   closing: "1992-01-05"
 counts:
-  previews: null
+  previews: 23
   performances: 31
   intermissions: 0
 runtime_minutes: null
@@ -233,7 +233,61 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Reverend John Hale; John Willard"
+      performer: "Michael O'Hare"
+      person_id: "79023"
+      covers: null
+      start: null
+      end: null
+    - character: "Hopkins; Judge Hawthorne"
+      performer: "Doug Adair"
+      person_id: "25571"
+      covers: null
+      start: null
+      end: null
+    - character: "Abigail Williams; Mary Warren"
+      performer: "Nell Balaban"
+      person_id: "84194"
+      covers: null
+      start: null
+      end: null
+    - character: "Tituba"
+      performer: "Trezana Beverley"
+      person_id: "pbp-trezanabeverley"
+      covers: null
+      start: null
+      end: null
+    - character: "John Proctor; Thomas Putnam"
+      performer: "Richard Ferrone"
+      person_id: "92714"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Parris; Susanna Walcott"
+      performer: "Melissa Joan Hart"
+      person_id: "78104"
+      covers: null
+      start: null
+      end: null
+    - character: "Rebecca Nurse; Sarah Good"
+      performer: "Lucille Patton"
+      person_id: "69937"
+      covers: null
+      start: null
+      end: null
+    - character: "Deputy-Governor Danforth; Ezekiel Cheever; Giles Corey; Reverend Samuel Parris"
+      performer: "Martin Rudy"
+      person_id: "75348"
+      covers: null
+      start: null
+      end: null
+    - character: "Ann Putnam; Elizabeth Proctor"
+      performer: "Priscilla Smith"
+      person_id: "90441"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -241,6 +295,14 @@ people:
       role: "musical director"
       name: "John Kander"
       person_id: "57857"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Incidental Music"
+      name: "David Loud"
+      person_id: "22008"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -253,6 +315,18 @@ people:
       role: "director"
       name: "Yossi Yzraely"
       person_id: "112319"
+    - department: "direction"
+      role: "Director"
+      name: "Yossi Yzraely"
+      person_id: "112319"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Tony Randall"
+      person_id: "105952"
     - department: "design"
       role: "scenic designer"
       name: "David Jenkins"
@@ -273,6 +347,26 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Design"
+      name: "Robert Fama"
+      person_id: "94086"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -280,6 +374,12 @@ people:
     - role: "executive producer"
       name: "Manny Kladitis"
       person_id: "71881"
+    - role: "Executive Producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "Producer"
+      name: "National Actors Theatre"
+      person_id: "pbp-nationalactorstheatre"
   crew:
     - role: "stage manager"
       name: "Donna A Drake"
@@ -287,6 +387,12 @@ people:
     - role: "production stage manager"
       name: "Glen Gardali"
       person_id: "40919"
+    - role: "Production Stage Manager"
+      name: "Glen Gardali"
+      person_id: "40919"
+    - role: "Stage Manager"
+      name: "Donna A Drake"
+      person_id: "24428"
   orchestra: []
   replacements: []
 box_office:
@@ -337,11 +443,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -378,7 +481,8 @@ The play was first performed at the Martin Beck Theatre on Broadway on January 2
 | Field | Value |
 | --- | --- |
 | Opened | 1991-12-10 |
-| Previewed from | — |
+| Previewed from | 1991-11-19 |
+| Previews | 23 |
 | Closed | 1992-01-05 |
 | Performances | 31 |
 | Intermissions | 0 |
@@ -428,18 +532,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abigail Williams; Mary Warren | Nell Balaban | Understudy/Swing |
+| Ann Putnam; Elizabeth Proctor | Priscilla Smith | Understudy/Swing |
+| Betty Parris; Susanna Walcott | Melissa Joan Hart | Understudy/Swing |
+| Deputy-Governor Danforth; Ezekiel Cheever; Giles Corey; Reverend Samuel Parris | Martin Rudy | Understudy/Swing |
+| Hopkins; Judge Hawthorne | Doug Adair | Understudy/Swing |
+| John Proctor; Thomas Putnam | Richard Ferrone | Understudy/Swing |
+| Rebecca Nurse; Sarah Good | Lucille Patton | Understudy/Swing |
+| Reverend John Hale; John Willard | Michael O'Hare | Understudy/Swing |
+| Tituba | Trezana Beverley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | David Loud |
+| Musical Director | John Kander |
 | musical director | John Kander |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Tony Randall |
+| Director | Yossi Yzraely |
+| Technical Director | Gene O'Donovan |
 | director | Yossi Yzraely |
 | fight director | B H Barry |
 | technical director | Gene O'Donovan |
@@ -448,6 +571,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Robert Fama |
+| Lighting Design | Richard Nelson |
+| Scenic Design | David Jenkins |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Patricia Zipprodt |
 | hair designer | Robert Fama |
 | lighting designer | Richard Nelson |
@@ -458,6 +586,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Georgianne Walken, Sheila Jaffe |
+| Company Manager | Erich Hamner |
+| Executive Producer | Manny Kladitis |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR |
+| Producer | National Actors Theatre |
 | casting | Georgianne Walken |
 | company manager | Erich Hamner |
 | executive producer | Manny Kladitis |
@@ -469,6 +603,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Glen Gardali |
+| Stage Manager | Donna A Drake |
 | production stage manager | Glen Gardali |
 | stage manager | Donna A Drake |
 
@@ -480,6 +616,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Direction | BH Barry |
+| Founder | Tony Randall |
+| Production Supervisor | Thomas A Kelly |
+| Writer | Arthur Miller |
 | production supervisor | Thomas A Kelly |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -519,14 +659,10 @@ Hale arrives at the …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

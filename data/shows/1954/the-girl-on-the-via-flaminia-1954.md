@@ -119,6 +119,10 @@ people:
       role: "director (staging)"
       name: "José Quintero"
       person_id: "60421"
+    - department: "direction"
+      role: "Staging"
+      name: "José Quintero"
+      person_id: "60421"
     - department: "design"
       role: "costume designer"
       name: "Keith Cuerden"
@@ -127,12 +131,30 @@ people:
       role: "scenic designer"
       name: "Klaus Holm"
       person_id: "64071"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Keith Cuerden"
+      person_id: "62972"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Stage Manager"
       name: "Elliot Martin"
       person_id: "30057"
   orchestra: []
@@ -198,6 +220,7 @@ sources:
 | --- | --- |
 | Opened | 1954-04-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-05-29 |
 | Performances | 68 |
 | Intermissions | 0 |
@@ -231,6 +254,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -241,12 +268,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | José Quintero |
 | director (staging) | José Quintero |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Keith Cuerden |
+| Lighting Design | Klaus Holm |
+| Scenic Design | Klaus Holm |
 | costume designer | Keith Cuerden |
 | scenic designer | Klaus Holm |
 
@@ -254,12 +285,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Circle in the Square |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Elliot Martin |
 | stage manager | Elliot Martin |
 
 ## Orchestra
@@ -270,6 +303,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Alfred Hayes |
+| Music | Arnold Black |
+| Writer | Alfred Hayes |
 | playwright | Alfred Hayes |
 
 ## Box Office

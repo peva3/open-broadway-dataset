@@ -13,7 +13,7 @@ dates:
   opening: "1981-01-22"
   closing: "1981-03-08"
 counts:
-  previews: null
+  previews: 9
   performances: 61
   intermissions: 0
 runtime_minutes: null
@@ -351,6 +351,7 @@ sources:
 | --- | --- |
 | Opened | 1981-01-22 |
 | Previewed from | — |
+| Previews | 9 |
 | Closed | 1981-03-08 |
 | Performances | 61 |
 | Intermissions | 0 |
@@ -398,6 +399,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

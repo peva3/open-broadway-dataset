@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-03-05"
-  closing: null
+  closing: "1930-03-31"
 counts:
   previews: null
   performances: 9
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "American Laboratory"
+    - name: "American Laboratory Theatre"
       city: "New York"
       start: "1930-03-05"
-      end: null
+      end: "1930-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -100,12 +100,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lady Albermarle"
+      performer: "Frances Williams"
+      person_id: "34878"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Maria Germanova"
+      person_id: "73089"
+    - department: "direction"
+      role: "Director"
       name: "Maria Germanova"
       person_id: "73089"
   producers: []
@@ -144,7 +155,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -171,7 +181,7 @@ sources:
 
 # A Glass of Water
 
-*Original play · opened 05 March 1930 at the American Laboratory, New York*
+*Original play · opened 05 March 1930 at the American Laboratory Theatre, New York*
 
 ## Summary
 
@@ -188,12 +198,13 @@ A Glass of Water (1979 film), a 1979 Russian film
 | --- | --- |
 | Opened | 1930-03-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-03-31 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | American Laboratory, New York |
-| Status | open-ended |
+| Broadway theatre | American Laboratory Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -208,6 +219,7 @@ No pre-Broadway engagement recorded.
 | Henry St. John | Charles Kradoska |
 | Lady Abercrombie | Elaine Howe |
 | Lady Albemarle | Frances Williams |
+| Lady Albermarle | Frances Williams |
 | Lady Churchill | Emily Floyd |
 | Lord Harley | William Post |
 | Queen Anne of England | Maria Germanova |
@@ -220,6 +232,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -228,6 +244,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Maria Germanova |
 | director | Maria Germanova |
 
 ## Design
@@ -250,6 +267,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eugene Scribe |
 | playwright | Eugene Scribe |
 
 ## Box Office
@@ -270,7 +288,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

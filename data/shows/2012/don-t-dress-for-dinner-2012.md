@@ -13,8 +13,8 @@ dates:
   opening: "2012-04-26"
   closing: "2012-06-17"
 counts:
-  previews: null
-  performances: 0
+  previews: 32
+  performances: 61
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -65,7 +65,39 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bernard"
+      performer: "Adam James"
+      person_id: "791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "David Aron Damane"
+      person_id: "21504"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Robert"
+      performer: "Tom Galantich"
+      person_id: "105397"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacqueline; Suzette; Suzanne"
+      performer: "Frances Mercanti Anthony"
+      person_id: "34754"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernard; George"
+      performer: "James Andrew O'Connor"
+      person_id: "pbp-jamesandrewoconnor"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -73,6 +105,54 @@ people:
       role: "director"
       name: "John Tillinger"
       person_id: "58682"
+    - department: "direction"
+      role: "Director"
+      name: "John Tillinger"
+      person_id: "58682"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jessica Creane"
+      person_id: "pbp-jessicacreane"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "Thomas Mygatt"
+      person_id: "pbp-thomasmygatt"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Associate Managing Director"
+      name: "Greg Backstrom"
+      person_id: "41875"
     - department: "design"
       role: "sound designer"
       name: "David Van+Tieghem"
@@ -89,13 +169,69 @@ people:
       role: "lighting designer"
       name: "Ken Billington"
       person_id: "63139"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Cathy Parrott"
+      person_id: "15524"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Sanderson"
+      person_id: "22248"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
-  crew: []
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "Stage Manager"
+      name: "Kelly Beaulieu"
+      person_id: "63071"
+    - role: "Stage Manager"
+      name: "Davin De Santis"
+      person_id: "pbp-davindesantis"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Tim McGeever"
+      person_id: "104970"
+      character: "Robert"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2012-04-01"
@@ -201,7 +337,7 @@ awards:
     result: "nominated"
     recipient: "William Ivey Long"
     recipient_type: "person"
-    person_id: null
+    person_id: "110901"
     productions:
       - "Don't Dress for Dinner"
     production_ids:
@@ -214,12 +350,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -257,8 +390,9 @@ Don't Dress for Dinner is an adaptation of a two-act play titled Pyjama Pour Six
 | --- | --- |
 | Opened | 2012-04-26 |
 | Previewed from | 2012-03-30 |
+| Previews | 32 |
 | Closed | 2012-06-17 |
-| Performances | unknown |
+| Performances | 61 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -272,7 +406,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bernard | Adam James |
 | Bernard | Adam Pelty |
+| George | David Aron Damane |
 | Jacqueline | Patricia Kalember |
 | Robert | Ben Daniels |
 | Suzanne | Jennifer Tilly |
@@ -282,7 +418,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernard; George | James Andrew O'Connor | Understudy/Swing |
+| Jacqueline; Suzette; Suzanne | Frances Mercanti Anthony | Understudy/Swing |
+| Robert | Tom Galantich | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Robert | Tim McGeever | Replacement Performer |
 
 ## Music
 
@@ -292,12 +438,34 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jessica Creane |
+| Director | John Tillinger |
+| Fight Director | Thomas Schall |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Managing Director | Greg Backstrom |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Sales Promotion | Thomas Mygatt |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | director | John Tillinger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Cathy Parrott |
+| Associate Lighting Designer | John Demous |
+| Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Designer | David Sanderson |
+| Costume Design | William Ivey Long |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Ken Billington |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | John Lee Beatty |
+| Sound Design | David Van+Tieghem |
 | costume designer | Jess Goldstein |
 | lighting designer | Ken Billington |
 | set designer | John Lee Beatty |
@@ -307,11 +475,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Carrie Gardner, Jim Carnahan, Laura Stanczyk, Stephen Kopel |
+| Company Manager | Carly DiFulvio Allen |
+| General Manager | Denise Cooper |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Barclay Stiff |
+| Stage Manager | Davin De Santis, Kelly Beaulieu |
 
 ## Orchestra
 
@@ -321,6 +501,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Robin Hawdon |
+| Playwright | Marc Camoletti |
+| Produced in Association with | Damian Arnold |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Properties Supervisor | Peter Sarafin |
 | adaptor | Robin Hawdon |
 | writer | Marc Camoletti |
 
@@ -374,13 +560,9 @@ After Bernard and Jacqueline go to bed, Suzanne visits Robert's bedroom, claims 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

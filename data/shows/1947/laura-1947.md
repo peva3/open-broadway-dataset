@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1947-06-26"
       end: "1947-08-02"
@@ -65,12 +65,72 @@ people:
       start: null
       end: null
       note: null
+    - character: "Waldo Lydecker"
+      performer: "Otto Kruger"
+      person_id: "86360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Dorgan"
+      performer: "Kay MacDonald"
+      person_id: "62854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mark McPherson"
+      performer: "Hugh Marlowe"
+      person_id: "47704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie Clary"
+      performer: "Grania O'Malley"
+      person_id: "41800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olsen"
+      performer: "Walter Riemer"
+      person_id: "109280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shelby Carpenter"
+      performer: "Tom Rutherfurd"
+      person_id: "105595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Girl"
+      performer: "KT Stevens"
+      person_id: "61675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danny Dorgan"
+      performer: "Tom Walsh"
+      person_id: "105662"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Clarence Derwent"
+      person_id: "18605"
+    - department: "direction"
+      role: "Staging"
       name: "Clarence Derwent"
       person_id: "18605"
     - department: "design"
@@ -81,6 +141,14 @@ people:
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Lanza"
+      person_id: "94389"
   producers:
     - role: "producer"
       name: "H Clay Blaney"
@@ -88,6 +156,9 @@ people:
     - role: "producer (in association with)"
       name: "S P Steckler"
       person_id: "97661"
+    - role: "Producer"
+      name: "H Clay Blaney"
+      person_id: "42546"
   crew: []
   orchestra: []
   replacements: []
@@ -145,7 +216,7 @@ sources:
 
 # Laura
 
-*Original play · opened 26 June 1947 at the Cort Theatre (Broadway), New York*
+*Original play · opened 26 June 1947 at the Cort Theatre, New York*
 
 ## Run
 
@@ -153,11 +224,12 @@ sources:
 | --- | --- |
 | Opened | 1947-06-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-08-02 |
 | Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -168,17 +240,29 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Girl | KT Stevens |
+| Bessie Clary | Grania O'Malley |
+| Danny Dorgan | Tom Walsh |
+| Mark McPherson | Hugh Marlowe |
+| Mrs. Dorgan | Kay MacDonald |
+| Olsen | Walter Riemer |
 | Performer | Tom Rutherfurd |
 | Performer | Walter Riemer |
 | Performer | Grania O'Malley |
 | Performer | Hugh Marlowe |
 | Performer | Otto Kruger |
+| Shelby Carpenter | Tom Rutherfurd |
+| Waldo Lydecker | Otto Kruger |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -188,12 +272,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Clarence Derwent |
 | director (staging) | Clarence Derwent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Lanza |
+| Scenic Design | Stewart Chaney |
 | costume designer | Robert Lanza |
 | scenic designer | Stewart Chaney |
 
@@ -201,6 +288,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | H Clay Blaney |
 | producer | H Clay Blaney |
 | producer (in association with) | S P Steckler |
 
@@ -216,6 +304,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On A Book By | Vera Caspary |
+| Produced By Special Arrangement With | Hunt Stromberg Jr. |
+| Produced In Association With | Roy Steckler, S P Steckler |
+| Writer | George Sklar, Vera Caspary |
 | playwright | George Sklar |
 
 ## Box Office

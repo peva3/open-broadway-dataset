@@ -394,6 +394,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cary Lockwood"
+      performer: "Cary Grant"
+      person_id: "pbp-carygrant"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kiss-Me-Quick; Specialty"
+      performer: "Bobbi Tremain"
+      person_id: "12201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cora Baird"
+      person_id: "19673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "Modesca &amp; Michael"
+      person_id: "pbp-modescaampmichael"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -414,8 +442,20 @@ people:
       role: "composer"
       name: "Philip Charig"
       person_id: "89687"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jules Lenzberg"
+      person_id: "60875"
+    - department: "music"
+      role: "Orchestration"
+      name: "Louis Katzman"
+      person_id: "69146"
     - department: "direction"
       role: "director (staging)"
+      name: "William B Friedlander"
+      person_id: "110202"
+    - department: "direction"
+      role: "Staging"
       name: "William B Friedlander"
       person_id: "110202"
     - department: "design"
@@ -426,8 +466,43 @@ people:
       role: "costume designer"
       name: "Samuel Lorber"
       person_id: "98383"
+    - department: "design"
+      role: "Scenic Design"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Morcom"
+      person_id: "51935"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl O Amend"
+      person_id: "61923"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bergdorf Goodman"
+      person_id: "9536"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stein &amp; Blaine"
+      person_id: "pbp-steinampblaine"
+    - department: "design"
+      role: "Costume Design"
+      name: "Edith Faggen"
+      person_id: "pbp-edithfaggen"
+    - department: "design"
+      role: "Costume Design"
+      name: "Faye Graham"
+      person_id: "pbp-fayegraham"
+    - department: "design"
+      role: "Costume Design"
+      name: "Samuel Lorber"
+      person_id: "98383"
   producers:
     - role: "producer"
+      name: "Harrison Hall"
+      person_id: "43682"
+    - role: "Producer"
       name: "Harrison Hall"
       person_id: "43682"
   crew: []
@@ -495,6 +570,7 @@ sources:
 | --- | --- |
 | Opened | 1931-09-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-10-31 |
 | Performances | 39 |
 | Intermissions | 0 |
@@ -512,6 +588,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Benj | Rodolfo Badaloni |
 | Cary Lockwood | Archie Leach |
+| Cary Lockwood | Cary Grant |
 | Chorus | Toni Soral |
 | Chorus | Bobbie Sheehan |
 | Chorus | Gertrude Byrnell |
@@ -525,6 +602,7 @@ No pre-Broadway engagement recorded.
 | Chorus | Sandra Laxer |
 | Chorus | Sharon Lloyd |
 | Ensemble | Charles Bath |
+| Ensemble | Cora Baird |
 | Ensemble | Cora Burlar |
 | Ensemble | Alexandra Alexander |
 | Ensemble | Elizabeth Brown |
@@ -546,6 +624,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Natalie Dunhan |
 | Francis | John Brooke |
 | Kiss-Me-Quick | Bobbi Tremain |
+| Kiss-Me-Quick; Specialty | Bobbi Tremain |
 | Nikki | Fay Wray |
 | Shepard Lambert | Douglass Montgomery |
 | Show Girl | Agnes Marshall |
@@ -560,6 +639,7 @@ No pre-Broadway engagement recorded.
 | Specialty | Marcel Rousseau |
 | Specialty | Modesca  Michael |
 | Specialty | Page Innes |
+| Specialty | Modesca &amp; Michael |
 | Willard Crouch | Louis Jean Heydt |
 | William Talbot | Nathaniel Wagner |
 
@@ -569,10 +649,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Jules Lenzberg |
+| Orchestration | Louis Katzman |
 | composer | Philip Charig |
 | lyricist | James Dyrenforth |
 | musical director | Jules Lenzberg |
@@ -582,12 +668,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William B Friedlander |
 | director (staging) | William B Friedlander |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bergdorf Goodman, Edith Faggen, Faye Graham, Samuel Lorber, Stein &amp; Blaine |
+| Scenic Design | James Morcom, Karl O Amend, P Dodd Ackerman |
 | costume designer | Samuel Lorber |
 | scenic designer | James Morcom |
 
@@ -595,6 +684,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Harrison Hall |
 | producer | Harrison Hall |
 
 ## Stage Crew
@@ -607,7 +697,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | John Monk Saunders |
+| Dances | Pal'mere Brandeaux |
+| Lyrics | James Dyrenforth |
+| Music | Philip Charig |
 
 ## Box Office
 

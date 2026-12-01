@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1985-11-19"
       end: "1988-01-17"
@@ -128,7 +128,128 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Nat"
+      performer: "Judd Hirsch"
+      person_id: "60644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Klugman"
+      person_id: "50388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hal Linden"
+      person_id: "42911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ossie Davis"
+      person_id: "86291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Josh Pais"
+      person_id: "60319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richmond Hoxie"
+      person_id: "pbp-richmondhoxie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Rebhorn"
+      person_id: "52076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Daniel Ziske"
+      person_id: "21103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jane Fleiss"
+      person_id: "52569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Travis"
+      person_id: "pbp-nancytravis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christine Estabrook"
+      person_id: "17919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marcia Rodd"
+      person_id: "72184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Council"
+      person_id: "92622"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Clara; Laurie"
+      performer: "Elaine Bromka"
+      person_id: "28852"
+      covers: null
+      start: null
+      end: null
+    - character: "Danforth; The Cowboy"
+      performer: "Richard Council"
+      person_id: "92622"
+      covers: null
+      start: null
+      end: null
+    - character: "Midge"
+      performer: "William Hall Jr."
+      person_id: "110790"
+      covers: null
+      start: null
+      end: null
+    - character: "Nat"
+      performer: "Salem Ludwig"
+      person_id: "97843"
+      covers: null
+      start: null
+      end: null
+    - character: "Gilley"
+      performer: "Josh Pais"
+      person_id: "60319"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,11 +257,40 @@ people:
       role: "fight director"
       name: "B H Barry"
       person_id: "7920"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
     - department: "design"
       role: "make-up designer"
       name: "Joseph Laudati"
       person_id: "59751"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Morgan"
+      person_id: "94566"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Joseph Laudati"
+      person_id: "59751"
+  producers:
+    - role: "Producer"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Producer"
+      name: "Lewis Allen"
+      person_id: "66985"
+    - role: "Producer"
+      name: "Martin Heinfling"
+      person_id: "pbp-martinheinfling"
   crew:
     - role: "stage manager"
       name: "Charles Kindl"
@@ -148,8 +298,22 @@ people:
     - role: "production stage manager"
       name: "Thomas A Kelly"
       person_id: "104325"
+    - role: "Production Stage Manager"
+      name: "Thomas A Kelly"
+      person_id: "104325"
+    - role: "Stage Manager"
+      name: "Charles Kindl"
+      person_id: "16567"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Tom Stechschulte"
+      person_id: "105624"
+      character: "Danforth; The Cowboy"
+    - role: "Replacement Performer"
+      name: "Kevin M. Moccia"
+      person_id: "pbp-kevinmmoccia"
+      character: "Gilley"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-11-24"
@@ -760,7 +924,7 @@ awards:
     result: "won"
     recipient: "Pat Collins"
     recipient_type: "person"
-    person_id: null
+    person_id: "86779"
     productions:
       - "I'm Not Rappaport"
     production_ids:
@@ -788,11 +952,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -819,7 +981,7 @@ sources:
 
 # I'm Not Rappaport
 
-*Original play · opened 19 November 1985 at the Booth Theatre (Broadway), New York*
+*Original play · opened 19 November 1985 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -831,11 +993,12 @@ I'm Not Rappaport is a play by Herb Gardner, which originally ran on Broadway in
 | --- | --- |
 | Opened | 1985-11-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1988-01-17 |
 | Performances | 891 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -856,16 +1019,42 @@ No pre-Broadway engagement recorded.
 | Midge | William Courtleigh Jr. |
 | Midge | William Hall Jr. |
 | Midge | Cleavon Little |
+| Nat | Judd Hirsch |
 | Nat | Salem Ludwig |
 | Natt | Judd Hirsch |
 | The Cowboy | Steve Ryan |
 | The Cowboy | Richard E Council |
+| Unnamed role | Christine Estabrook |
+| Unnamed role | Daniel Ziske |
+| Unnamed role | Hal Linden |
+| Unnamed role | Jack Klugman |
+| Unnamed role | James Rebhorn |
+| Unnamed role | Jane Fleiss |
+| Unnamed role | Josh Pais |
+| Unnamed role | Marcia Rodd |
+| Unnamed role | Ossie Davis |
+| Unnamed role | Richard Council |
+| Unnamed role | Nancy Travis |
+| Unnamed role | Richmond Hoxie |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Clara; Laurie | Elaine Bromka | Understudy/Swing |
+| Danforth; The Cowboy | Richard Council | Understudy/Swing |
+| Gilley | Josh Pais | Understudy/Swing |
+| Midge | William Hall Jr. | Understudy/Swing |
+| Nat | Salem Ludwig | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Danforth; The Cowboy | Tom Stechschulte | Replacement Performer |
+| Gilley | Kevin M. Moccia | Replacement Performer |
 
 ## Music
 
@@ -875,18 +1064,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Daniel Sullivan |
 | fight director | B H Barry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Morgan |
+| Lighting Design | Pat Collins |
+| Make-Up Design | Joseph Laudati |
+| Scenic Design | Tony Walton |
 | make-up designer | Joseph Laudati |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Business Manager | Ellen Sorrin |
+| Casting | Pat McCorkle |
+| Company Manager | Stanley D Silver |
+| General Manager | James Walsh |
+| Press Representative | Jeffrey Richards Associates |
+| Producer | James Walsh, Lewis Allen, Martin Heinfling |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | business manager | Ellen Sorrin |
 | casting | Pat McCorkle |
@@ -897,6 +1098,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Thomas A Kelly |
+| Stage Manager | Charles Kindl |
 | production stage manager | Thomas A Kelly |
 | stage manager | Charles Kindl |
 
@@ -908,6 +1111,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Direction | BH Barry |
+| Originally Presented | Seattle Repertory Theatre |
+| Photographer | Martha Swope |
+| Technical Coordinator | Robert Scales |
+| Writer | Herb Gardner |
 | fight direction | BH Barry |
 | playwright | Herb Gardner |
 | poster & logo design | Tony Walton |
@@ -966,12 +1174,9 @@ Nat: And you changed your name, too!
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

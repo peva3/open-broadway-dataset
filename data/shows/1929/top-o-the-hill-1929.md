@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-11-26"
-  closing: null
+  closing: "1929-12-01"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Eltinge 42nd Street Theatre"
       city: "New York"
       start: "1929-11-26"
-      end: null
+      end: "1929-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Howard Lawrence"
+      performer: "Sydney Booth"
+      person_id: "102520"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,8 +94,15 @@ people:
       role: "director"
       name: "C Worthington Miner"
       person_id: "13876"
+    - department: "direction"
+      role: "Director"
+      name: "Worthington Miner"
+      person_id: "112130"
   producers:
     - role: "producer"
+      name: "Felix Young"
+      person_id: "33641"
+    - role: "Producer"
       name: "Felix Young"
       person_id: "33641"
   crew: []
@@ -127,7 +141,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -157,12 +170,13 @@ sources:
 | --- | --- |
 | Opened | 1929-11-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-12-01 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Eltinge 42nd Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -176,6 +190,7 @@ No pre-Broadway engagement recorded.
 | Billy Lawrence | Lester Vail |
 | Dolly | Georgia Lee Hall |
 | Howard Lawrence | Sidney Booth |
+| Howard Lawrence | Sydney Booth |
 | Mrs. Lawrence | Virginia Hammond |
 | Sally Lawrence | Claudia Morgan |
 | Sandy Dunn | Charles D Brown |
@@ -186,6 +201,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -194,6 +213,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Worthington Miner |
 | director | C Worthington Miner |
 
 ## Design
@@ -204,6 +224,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Felix Young |
 | producer | Felix Young |
 
 ## Stage Crew
@@ -218,6 +239,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles Kenyon |
 | playwright | Charles Kenyon |
 
 ## Box Office
@@ -238,7 +260,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

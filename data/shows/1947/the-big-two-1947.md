@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1947-01-08"
       end: "1947-01-25"
@@ -156,10 +156,28 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gwendolyn; Gwendolyn"
+      performer: "Wauna Paul"
+      person_id: "109578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Russian Soldier"
+      performer: "Jack Palance"
+      person_id: "pbp-jackpalance"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Robert Montgomery"
+      person_id: "94562"
     - department: "design"
       role: "costume designer"
       name: "Bianca Stroock"
@@ -168,11 +186,29 @@ people:
       role: "lighting designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bianca Stroock"
+      person_id: "10996"
   producers:
     - role: "producer (by arrangement with)"
       name: "David Bramson"
       person_id: "21562"
     - role: "producer"
+      name: "Elliott Nugent"
+      person_id: "30081"
+    - role: "Producer"
+      name: "Robert Montgomery"
+      person_id: "94562"
+    - role: "Producer"
       name: "Elliott Nugent"
       person_id: "30081"
   crew: []
@@ -232,7 +268,7 @@ sources:
 
 # The Big Two
 
-*Original play · opened 08 January 1947 at the Booth Theatre (Broadway), New York*
+*Original play · opened 08 January 1947 at the Booth Theatre, New York*
 
 ## Run
 
@@ -240,11 +276,12 @@ sources:
 | --- | --- |
 | Opened | 1947-01-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-01-25 |
 | Performances | 21 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -264,6 +301,7 @@ No pre-Broadway engagement recorded.
 | Guest | Kenneth Dobbs |
 | Guest | Phil Miller |
 | Gwendolyn | Wauna Paul |
+| Gwendolyn; Gwendolyn | Wauna Paul |
 | Karl | Martin Berliner |
 | Meissl | Eduard Franz |
 | Moser | E A Krumschmidt |
@@ -271,6 +309,7 @@ No pre-Broadway engagement recorded.
 | Russian Soldier | Walter J Palance |
 | Russian Soldier | Charles Boaz |
 | Russian Soldier | Marc Hamilton |
+| Russian Soldier | Jack Palance |
 | Sergeant Kulikoff | Mischa Tonken |
 | Wirth | John Banner |
 
@@ -280,18 +319,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Robert Montgomery |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bianca Stroock |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Bianca Stroock |
 | lighting designer | Jo Mielziner |
 
@@ -299,6 +347,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Elliott Nugent, Robert Montgomery |
 | producer | Elliott Nugent |
 | producer (by arrangement with) | David Bramson |
 
@@ -314,6 +363,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement With | David Bramson |
+| Writer | Ladislaus Bush Fekete, Mary Helen Fay |
 | playwright | Mary Helen Fay |
 
 ## Box Office

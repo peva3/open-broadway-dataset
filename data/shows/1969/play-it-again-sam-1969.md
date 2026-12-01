@@ -13,7 +13,7 @@ dates:
   opening: "1969-02-12"
   closing: "1970-03-14"
 counts:
-  previews: null
+  previews: 2
   performances: 453
   intermissions: 0
 runtime_minutes: null
@@ -114,12 +114,81 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Bob Denver"
+      person_id: "pbp-bobdenver"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick Christie"
+      performer: "Tony Roberts"
+      person_id: "105955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lawrence Pressman"
+      person_id: "65368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sheila Sullivan"
+      person_id: "99653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara; Sharon"
+      performer: "Barbara Brownell"
+      person_id: "8155"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bogey; Dick Christie"
+      performer: "Ted Tinling"
+      person_id: "103297"
+      covers: null
+      start: null
+      end: null
+    - character: "Nancy"
+      performer: "Diana Walker"
+      person_id: "23328"
+      covers: null
+      start: null
+      end: null
+    - character: "Sharon Lake"
+      performer: "Jean Fowler"
+      person_id: "53556"
+      covers: null
+      start: null
+      end: null
+    - character: "Sharon"
+      performer: "Lee Anne Fahey"
+      person_id: "65549"
+      covers: null
+      start: null
+      end: null
+    - character: "Gina; Vanessa"
+      performer: "Barbara Press"
+      person_id: "8357"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joseph Hardy"
+      person_id: "59653"
+    - department: "direction"
+      role: "Director"
       name: "Joseph Hardy"
       person_id: "59653"
     - department: "design"
@@ -134,6 +203,18 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -144,6 +225,12 @@ people:
     - role: "associate producer"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
+      name: "Samuel Liff"
+      person_id: "98381"
   crew:
     - role: "production stage manager"
       name: "Mitchell Erickson"
@@ -151,8 +238,18 @@ people:
     - role: "stage manager"
       name: "Ted Tinling"
       person_id: "103297"
+    - role: "Production Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
+      name: "Ted Tinling"
+      person_id: "103297"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Dark"
+      person_id: "pbp-johndark"
+      character: "Bogey"
 box_office:
   source: null
   first_week: null
@@ -227,11 +324,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -268,6 +363,7 @@ Play It Again, Sam is a 1969 Broadway play written by and originally starring Wo
 | --- | --- |
 | Opened | 1969-02-12 |
 | Previewed from | — |
+| Previews | 2 |
 | Closed | 1970-03-14 |
 | Performances | 453 |
 | Intermissions | 0 |
@@ -284,8 +380,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Allan Felix | Woody Allen |
+| Barbara; Sharon | Barbara Brownell |
 | Bogey | Jerry Lacy |
 | Dick Christie | Ted Tinling |
+| Dick Christie | Tony Roberts |
 | Dick Christie | Anthony Roberts |
 | Gina | Jean Fowler |
 | Go-Go Girl | Lee Anne Fahey |
@@ -294,13 +392,28 @@ No pre-Broadway engagement recorded.
 | Nancy | Sheila Sullivan |
 | Sharon | Barbara Brownell |
 | Sharon Lake | Diana Walker |
+| Unnamed role | Lawrence Pressman |
+| Unnamed role | Sheila Sullivan |
+| Unnamed role | Bob Denver |
 | Vanessa | Cynthia Dalbey |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bogey; Dick Christie | Ted Tinling | Understudy/Swing |
+| Gina; Vanessa | Barbara Press | Understudy/Swing |
+| Nancy | Diana Walker | Understudy/Swing |
+| Sharon | Lee Anne Fahey | Understudy/Swing |
+| Sharon Lake | Jean Fowler | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bogey | John Dark | Replacement Performer |
 
 ## Music
 
@@ -310,12 +423,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Hardy |
 | director | Joseph Hardy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | William Ritman |
 | costume designer | Ann Roth |
 | lighting designer | Martin Aronstein |
 | scenic designer | William Ritman |
@@ -324,6 +441,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Associate Producer | Samuel Liff |
+| Company Manager | Hugh McGauley |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Assistant | Sandra Manley |
+| Press Representative | Leo Stern |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | associate producer | Samuel Liff |
 | press representative | Leo Stern |
@@ -334,6 +459,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mitchell Erickson |
+| Stage Manager | Ted Tinling |
 | production stage manager | Mitchell Erickson |
 | stage manager | Ted Tinling |
 
@@ -345,6 +472,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Roth | Joseph G Aulisi |
+| Assistant to Mr. Aronstein | Lawrence Metzler |
+| Assistant to Mr. Hardy | Ben Gerard |
+| Assistant to Mr. Schlissel | Joel Thurm |
+| Playwright | Woody Allen |
+| Produced in Association with | Charles Joffe, Jack Rollins |
 | playwright | Woody Allen |
 
 ## Box Office
@@ -374,13 +507,12 @@ The play is about a recently divorced film magazine writer, Allan Felix, who is 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

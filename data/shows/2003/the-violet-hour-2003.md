@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-10-16"
   opening: "2003-11-06"
   closing: "2003-12-21"
 counts:
-  previews: null
+  previews: 23
   performances: 54
   intermissions: 0
 runtime_minutes: null
@@ -93,7 +93,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jasmine Guy"
+      person_id: "pbp-jasmineguy"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jessie Brewster"
+      performer: "Elsa Davis"
+      person_id: "30228"
+      covers: null
+      start: null
+      end: null
+    - character: "Denis McCleary; Gidger; John Pace Seavering"
+      performer: "Robert L Devaney"
+      person_id: "94364"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosamund Plinth"
+      performer: "Heather Mazur"
+      person_id: "44878"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -117,6 +142,42 @@ people:
       role: "mtc director of artistic development"
       name: "Paige Evans"
       person_id: "86564"
+    - department: "direction"
+      role: "Director"
+      name: "Evan Yionoulis"
+      person_id: "32735"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Pat Diamond"
+      person_id: "86786"
+    - department: "direction"
+      role: "MTC Production Manager/ Director of Capital Projects"
+      name: "Michael R Moody"
+      person_id: "79086"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Casting Director"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Andrew D Hamingson"
+      person_id: "4683"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
     - department: "design"
       role: "lighting designer"
       name: "Donald Holder"
@@ -149,15 +210,67 @@ people:
       role: "wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Myers"
+      person_id: "99030"
+    - department: "design"
+      role: "Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Matt Downs McAdon"
+      person_id: "pbp-mattdownsmcadon"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Junghyun Georgia Lee"
+      person_id: "61530"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Elizabeth Gaines"
+      person_id: "29574"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Josh Bender"
+      person_id: "60285"
+    - department: "design"
+      role: "Associate Special Effects Designer"
+      name: "Patrick Boyd"
+      person_id: "87150"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
   crew:
     - role: "production stage manager"
       name: "Ed Fitzgerald"
       person_id: "26559"
     - role: "stage manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "Production Stage Manager"
+      name: "Ed Fitzgerald"
+      person_id: "26559"
+    - role: "Stage Manager"
       name: "James FitzSimmons"
       person_id: "51515"
   orchestra: []
@@ -240,11 +353,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -280,7 +390,8 @@ The Violet Hour is a play by Richard Greenberg which premiered at the  South Coa
 | Field | Value |
 | --- | --- |
 | Opened | 2003-11-06 |
-| Previewed from | — |
+| Previewed from | 2003-10-16 |
+| Previews | 23 |
 | Closed | 2003-12-21 |
 | Performances | 54 |
 | Intermissions | 0 |
@@ -305,12 +416,21 @@ No pre-Broadway engagement recorded.
 | John Pace Seavering | Robert Sean Leonard |
 | Rosamund Plinth | Dagmara Dominczyk |
 | Rosamund Plinth | Heather Mazur |
+| Unnamed role | Jasmine Guy |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Denis McCleary; Gidger; John Pace Seavering | Robert L Devaney | Understudy/Swing |
+| Jessie Brewster | Elsa Davis | Understudy/Swing |
+| Rosamund Plinth | Heather Mazur | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -320,6 +440,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Pat Diamond |
+| Director | Evan Yionoulis |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Casting Director | David Caparelliotis |
+| MTC Director of Artistic Development | Paige Evans |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Andrew D Hamingson |
+| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Production Manager/ Director of Capital Projects | Michael R Moody |
 | director | Evan Yionoulis |
 | mtc director of artistic development | Paige Evans |
 | mtc director of development | Andrew D Hamingson |
@@ -330,6 +459,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Junghyun Georgia Lee |
+| Assistant Lighting Designer | Elizabeth Gaines |
+| Assistant Set Designer | Justin Townsend, Matt Downs McAdon |
+| Assistant Sound Designer | Josh Bender |
+| Associate Special Effects Designer | Patrick Boyd |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Donald Holder |
+| Sound Design | Scott Myers |
+| Wig Design | Tom Watson |
 | assistant costume designer | Junghyun Georgia Lee |
 | assistant lighting designer | Elizabeth Gaines |
 | assistant scenic designer | Justin Townsend |
@@ -343,6 +481,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Denise Cooper |
+| General Press Representative | Aperture Public Relations |
+| MTC Associate General Manager | Gilbert Medina |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Harold Wolpert |
+| Press Representative | Aaron Meier, Chris Boneau, Jim Byk, Karalee Dawn |
+| Producer | Manhattan+Theatre+Club |
 | casting | Nancy Piccione |
 | company manager | Denise Cooper |
 | mtc general manager | Harold Wolpert |
@@ -354,6 +500,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ed Fitzgerald |
+| Stage Manager | James FitzSimmons |
 | production stage manager | Ed Fitzgerald |
 | stage manager | James FitzSimmons |
 
@@ -365,6 +513,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Commissioned and First Produced by | South Coast Repertory |
+| Cover Photography | Hugh Kretschmer |
+| MTC Literary Manager | Elizabeth Bennett |
+| Photographer | Joan Marcus |
+| Playwright | Richard Greenberg |
+| Set Design | Chris Barreca |
+| Special Effects | Gregory Meeh |
+| Vocal Coach | Walton Wilson |
 | associate special effects | Patrick M Boyd |
 | playbill cover photography | Hugh Kretschmer |
 | playwright | Richard Greenberg |
@@ -403,14 +559,10 @@ The play takes place in New York in 1919. A young publisher named John Pace Seav
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

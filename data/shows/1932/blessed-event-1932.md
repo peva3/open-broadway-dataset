@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-02-12"
-  closing: null
+  closing: "1932-05-21"
 counts:
   previews: null
   performances: 115
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1932-02-12"
-      end: null
+      end: "1932-05-21"
       note: null
   pre_broadway:
     flagged: false
@@ -234,7 +234,17 @@ people:
       role: "director (staging)"
       name: "Harlan Thompson"
       person_id: "43176"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Harlan Thompson"
+      person_id: "43176"
+  producers:
+    - role: "Producer"
+      name: "Harlan Thompson"
+      person_id: "43176"
+    - role: "Producer"
+      name: "Sidney Phillips"
+      person_id: "100145"
   crew: []
   orchestra: []
   replacements: []
@@ -270,7 +280,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -308,12 +317,13 @@ Blessed Event is a 1932 American pre-Code comedy-drama film directed by Roy Del 
 | --- | --- |
 | Opened | 1932-02-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-05-21 |
 | Performances | 115 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -358,6 +368,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -366,6 +380,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harlan Thompson |
 | director (staging) | Harlan Thompson |
 
 ## Design
@@ -374,7 +389,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Harlan Thompson, Sidney Phillips |
 
 ## Stage Crew
 
@@ -388,6 +405,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Forrest Wilson, Manuel Seff |
 | playwright | Forrest Wilson |
 
 ## Box Office
@@ -409,7 +427,6 @@ The character of Bunny Harmon is a parody of Rudy Vallee, as both of them sing a
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

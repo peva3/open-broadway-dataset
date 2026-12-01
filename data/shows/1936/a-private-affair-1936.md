@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-05-14"
-  closing: null
+  closing: "1936-06-01"
 counts:
   previews: null
   performances: 28
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1936-05-14"
-      end: null
+      end: "1936-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Simon Bartlett"
+      performer: "Nellie Malcolm"
+      person_id: "84313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agent de Police"
+      performer: "Royal C. Stout"
+      person_id: "pbp-royalcstout"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,11 +122,22 @@ people:
       role: "director (staging)"
       name: "Albert Bannister"
       person_id: "2009"
+    - department: "direction"
+      role: "Staging"
+      name: "Albert Bannister"
+      person_id: "2009"
     - department: "design"
       role: "scenic designer"
       name: "Studios"
       person_id: "106436"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "United Studios"
+      person_id: "pbp-unitedstudios"
+  producers:
+    - role: "Producer"
+      name: "Albert Bannister"
+      person_id: "2009"
   crew: []
   orchestra: []
   replacements: []
@@ -149,7 +174,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -179,12 +203,13 @@ sources:
 | --- | --- |
 | Opened | 1936-05-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-06-01 |
 | Performances | 28 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -196,12 +221,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Young Man | Oscar Shaw |
 | Agent de Police | C. Stout |
+| Agent de Police | Royal C. Stout |
 | Bertha | Andree Corday |
 | Col Rufus Rhinebeck | George Graham |
 | Jimmy Mansard | Charles Campbell |
 | Laura Hamilton | Betty Linley |
 | Leo Hamilton | A J Herbert |
 | Madge Forrester | Helen Raymond |
+| Mrs. Simon Bartlett | Nellie Malcolm |
 | Mrs. Simon Bartlett | Nelly Malcolm |
 | Nautica Bartlett | Florence Britton |
 
@@ -211,6 +238,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -219,17 +250,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Albert Bannister |
 | director (staging) | Albert Bannister |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | United Studios |
 | scenic designer | Studios |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Albert Bannister |
 
 ## Stage Crew
 
@@ -243,6 +278,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Gaston Valcourt |
 | playwright | Gaston Valcourt |
 
 ## Box Office
@@ -263,7 +299,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

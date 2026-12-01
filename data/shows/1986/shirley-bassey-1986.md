@@ -13,8 +13,8 @@ dates:
   opening: "1986-07-09"
   closing: "1986-07-15"
 counts:
-  previews: null
-  performances: 0
+  previews: 1
+  performances: 4
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -52,16 +52,36 @@ people:
       role: "musical director"
       name: "Martin Koch"
       person_id: "75291"
+    - department: "music"
+      role: "Musical Director"
+      name: "Martin Koch"
+      person_id: "75291"
     - department: "design"
       role: "lighting designer"
+      name: "Rob Hellyer"
+      person_id: "93600"
+    - department: "design"
+      role: "Lighting Design"
       name: "Rob Hellyer"
       person_id: "93600"
   producers:
     - role: "producer"
       name: "Arthur Rubin"
       person_id: "7274"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Arthur Rubin"
+      person_id: "7274"
   crew:
     - role: "stage manager"
+      name: "Mark Jordan"
+      person_id: "74680"
+    - role: "Stage Manager"
+      name: "Paul Adams"
+      person_id: "87411"
+    - role: "Stage Manager"
       name: "Mark Jordan"
       person_id: "74680"
   orchestra: []
@@ -127,8 +147,9 @@ sources:
 | --- | --- |
 | Opened | 1986-07-09 |
 | Previewed from | — |
+| Previews | 1 |
 | Closed | 1986-07-15 |
-| Performances | unknown |
+| Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Marquis Theatre, New York |
@@ -151,10 +172,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Martin Koch |
 | musical director | Martin Koch |
 
 ## Direction and Choreography
@@ -165,12 +191,15 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Rob Hellyer |
 | lighting designer | Rob Hellyer |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Jeffrey Richards |
+| Producer | Arthur Rubin, James M Nederlander |
 | general press representative | Jeffrey Richards Associates |
 | producer | Arthur Rubin |
 
@@ -178,6 +207,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Mark Jordan, Paul Adams |
 | stage manager | Mark Jordan |
 
 ## Orchestra
@@ -188,6 +218,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Sound Engineer | John Lemon |
 | associate theatre owner / operator | Jesse Philips |
 | theatre owner / operator | Harry J Nederlander |
 

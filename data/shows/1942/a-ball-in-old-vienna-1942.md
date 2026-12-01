@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1942-02-03"
       end: "1942-03-14"
@@ -128,6 +128,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "His Sweetheart"
+      performer: "Noelle de Mosa"
+      person_id: "85126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Eligible Young Man"
+      performer: "Lucas Hovinga"
+      person_id: "69741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Her Aunt"
+      performer: "Elsa Kahl"
+      person_id: "30247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "His Partner"
+      performer: "Eva Leckstroem"
+      person_id: "32625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Dancing Master"
+      performer: "Henry Shwarz"
+      person_id: "46382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Her Aunt"
+      performer: "Bunty Slack"
+      person_id: "13485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Debutante"
+      performer: "Ulla Soederbaum"
+      person_id: "106399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Her Admirer"
+      performer: "Hans Zullig"
+      person_id: "43136"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,6 +192,10 @@ people:
       role: "composer"
       name: "Joseph Lanner"
       person_id: "59749"
+    - department: "music"
+      role: "Arranger"
+      name: "Frederic Cohen"
+      person_id: "36788"
     - department: "direction"
       role: "choreographer"
       name: "Kurt Jooss"
@@ -144,12 +204,27 @@ people:
       role: "director"
       name: "Leon Greanin"
       person_id: "66215"
+    - department: "direction"
+      role: "Staging"
+      name: "Leon Greanin"
+      person_id: "66215"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Kurt Jooss"
+      person_id: "64221"
     - department: "design"
       role: "costume designer"
       name: "Aino Sllmola"
       person_id: "1506"
+    - department: "design"
+      role: "Costume Design"
+      name: "Aino Sllmola"
+      person_id: "1506"
   producers:
     - role: "producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
+    - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
   crew: []
@@ -209,7 +284,7 @@ sources:
 
 # A Ball in Old Vienna
 
-*Original musical · opened 03 February 1942 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 03 February 1942 at the St. James Theatre, New York*
 
 ## Run
 
@@ -217,11 +292,12 @@ sources:
 | --- | --- |
 | Opened | 1942-02-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-03-14 |
 | Performances | 19 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -244,8 +320,16 @@ No pre-Broadway engagement recorded.
 | Dancing Master | Henry Shwarz |
 | Debutante | Ulla Soederbaum |
 | Eligible Young Man | Lucas Hovinga |
+| Her Admirer | Hans Zullig |
+| Her Aunt | Bunty Slack |
+| Her Aunt | Elsa Kahl |
+| His Partner | Eva Leckstroem |
+| His Sweetheart | Noelle de Mosa |
 | Partner | Eva Leckstroem |
 | Sweetheart | Noelle de Mosa |
+| The Dancing Master | Henry Shwarz |
+| The Debutante | Ulla Soederbaum |
+| The Eligible Young Man | Lucas Hovinga |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -253,16 +337,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Arranger | Frederic Cohen |
 | composer | Joseph Lanner |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Kurt Jooss |
+| Staging | Leon Greanin |
 | choreographer | Kurt Jooss |
 | director | Leon Greanin |
 
@@ -270,12 +361,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Aino Sllmola |
 | costume designer | Aino Sllmola |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Messrs Shubert |
 
 ## Stage Crew
@@ -290,6 +383,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Joseph Lanner |
 | music arrangements | Frederic Cohen |
 
 ## Box Office

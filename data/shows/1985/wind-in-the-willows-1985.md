@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-11-26"
   opening: "1985-12-19"
   closing: "1985-12-22"
 counts:
-  previews: null
+  previews: 25
   performances: 4
   intermissions: 1
 runtime_minutes: null
@@ -163,7 +163,104 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Court Clerk; Ensemble"
+      performer: "Kenston Ames"
+      person_id: "63517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jailer; Prosecutor; Ensemble"
+      performer: "Michael Byers"
+      person_id: "78511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Rabbit; Judge"
+      performer: "John Jellison"
+      person_id: "57838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wayfarer Rat; Ensemble"
+      performer: "Jacqueline Lowe"
+      person_id: "50969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jailer's Daughter; Mother Rabbit; Ensemble"
+      performer: "Nora Mae Lyng"
+      person_id: "85203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Sergeant; Ensemble"
+      performer: "Scott Waara"
+      person_id: "99076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jamie Rocco"
+      person_id: "pbp-jamierocco"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Teresa Payne Rohan"
+      person_id: "103452"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kevin Winkler"
+      person_id: "63729"
+      covers: null
+      start: null
+      end: null
+    - character: "Chief Stoat"
+      performer: "Shell M Benjamin"
+      person_id: "99705"
+      covers: null
+      start: null
+      end: null
+    - character: "Toad"
+      performer: "Michael Byers"
+      person_id: "78511"
+      covers: null
+      start: null
+      end: null
+    - character: "Mole"
+      performer: "Donna Drake"
+      person_id: "24440"
+      covers: null
+      start: null
+      end: null
+    - character: "Badger"
+      performer: "John Jellison"
+      person_id: "57838"
+      covers: null
+      start: null
+      end: null
+    - character: "Chief Weasel"
+      performer: "Jamie Rocco"
+      person_id: "pbp-jamierocco"
+      covers: null
+      start: null
+      end: null
+    - character: "Rat"
+      performer: "Scott Waara"
+      person_id: "99076"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -183,6 +280,26 @@ people:
       role: "orchestrator"
       name: "William D Brohn"
       person_id: "110457"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Rogers"
+      person_id: "94746"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "music"
+      role: "Incidental and Dance Music"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Robert Rogers"
+      person_id: "94746"
     - department: "direction"
       role: "fight director"
       name: "Conal O'Brien"
@@ -199,6 +316,18 @@ people:
       role: "director (staging)"
       name: "Tony Stevens"
       person_id: "105971"
+    - department: "direction"
+      role: "Staging"
+      name: "Tony Stevens"
+      person_id: "105971"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Margery Beddow"
+      person_id: "72765"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "James Brennan"
+      person_id: "51252"
     - department: "design"
       role: "hair designer"
       name: "Angela Gari"
@@ -227,6 +356,34 @@ people:
       role: "scenic designer"
       name: "Sam Kirkpatrick"
       person_id: "98124"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Sam Kirkpatrick"
+      person_id: "98124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair Design"
+      name: "Angela Gari"
+      person_id: "4952"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -234,6 +391,15 @@ people:
     - role: "producer"
       name: "Inc. Liniva Productions"
       person_id: "67876"
+    - role: "Producer"
+      name: "RLM Productions, Inc."
+      person_id: "pbp-rlmproductionsinc"
+    - role: "Producer"
+      name: "Liniva Productions, Inc."
+      person_id: "pbp-linivaproductionsinc"
+    - role: "Original Producer"
+      name: "Folger Theatre Group"
+      person_id: "pbp-folgertheatregroup"
   crew:
     - role: "stage manager"
       name: "Ellen Raphael"
@@ -242,6 +408,15 @@ people:
       name: "Jim Woolley"
       person_id: "55595"
     - role: "assistant stage manager"
+      name: "Scott Waara"
+      person_id: "99076"
+    - role: "Production Stage Manager"
+      name: "Jim Woolley"
+      person_id: "55595"
+    - role: "Stage Manager"
+      name: "Ellen Raphael"
+      person_id: "29991"
+    - role: "Assistant Stage Manager"
       name: "Scott Waara"
       person_id: "99076"
   orchestra: []
@@ -324,11 +499,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -370,7 +542,8 @@ Wind in the Willows was nominated for two Tony Awards: Best Book of a Musical an
 | Field | Value |
 | --- | --- |
 | Opened | 1985-12-19 |
-| Previewed from | — |
+| Previewed from | 1985-11-26 |
+| Previews | 25 |
 | Closed | 1985-12-22 |
 | Performances | 4 |
 | Intermissions | 1 |
@@ -390,32 +563,57 @@ No pre-Broadway engagement recorded.
 | Chief Stoat | Donna Drake |
 | Chief Weasel | P J Benjamin |
 | Court Clerk | Kenston Ames |
+| Court Clerk; Ensemble | Kenston Ames |
 | Ensemble | James A Rocco |
 | Ensemble | Marguerite Lowell |
 | Ensemble | Mary C Robare |
 | Ensemble | Ray Roderick |
 | Ensemble | Scott Waara |
 | Ensemble | Shell M Benjamin |
+| Ensemble | Jamie Rocco |
+| Father Rabbit; Judge | John Jellison |
+| Jailer's Daughter; Mother Rabbit; Ensemble | Nora Mae Lyng |
+| Jailer; Prosecutor; Ensemble | Michael Byers |
 | Judge | John Jellison |
 | Mole | Vicki Lewis |
 | Mother Rabbit/Jailer's Daughter | Nora Mae Lyng |
 | Performer | Teresa Payne Rohan |
 | Performer | Kevin Winkler |
+| Police Sergeant; Ensemble | Scott Waara |
 | Prosecutor/Jailer | Michael Byers |
 | Rat | David Carroll |
 | Toad | Nathan Lane |
 | Wayfarer Rat | Jackie Lowe |
+| Wayfarer Rat; Ensemble | Jacqueline Lowe |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Badger | John Jellison | Understudy/Swing |
+| Chief Stoat | Shell M Benjamin | Understudy/Swing |
+| Chief Weasel | Jamie Rocco | Understudy/Swing |
+| Mole | Donna Drake | Understudy/Swing |
+| Rat | Scott Waara | Understudy/Swing |
+| Swing | Teresa Payne Rohan | Understudy/Swing |
+| Swing | Kevin Winkler | Understudy/Swing |
+| Toad | Michael Byers | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental and Dance Music | David Krane |
+| Music Orchestrations | William David Brohn |
+| Musical Director | Robert Rogers |
+| Musical Supervisor | Jonathan Tunick |
+| Vocal Arrangements | Robert Rogers |
 | dance/incidental music | David Krane |
 | musical director | Robert Rogers |
 | musical supervisor | Jonathan Tunick |
@@ -425,6 +623,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | James Brennan |
+| Choreographer | Margery Beddow |
+| Staging | Tony Stevens |
 | assistant choreographer | James Brennan |
 | choreographer | Margery Beddow |
 | director (staging) | Tony Stevens |
@@ -434,6 +635,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Freddy Wittop |
+| Hair Design | Angela Gari |
+| Lighting Design | Craig Miller |
+| Make-Up Design | J Roy Helland |
+| Scenic Design | Sam Kirkpatrick |
+| Sound Design | Jack Mann |
+| Wig Design | Paul Huntley |
 | costume designer | Freddy Wittop |
 | hair designer | Angela Gari |
 | lighting designer | Craig Miller |
@@ -446,6 +654,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff Associates |
+| General Manager | Weiler / Miller Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Original Producer | Folger Theatre Group |
+| Producer | Liniva Productions, Inc., RLM Productions, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -457,6 +671,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Scott Waara |
+| Production Stage Manager | Jim Woolley |
+| Stage Manager | Ellen Raphael |
 | assistant stage manager | Scott Waara |
 | production stage manager | Jim Woolley |
 | stage manager | Ellen Raphael |
@@ -469,6 +686,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the classic | Kenneth Grahame |
+| Dance Captain | Mary C Robare |
+| Dramatized | Jane Iredale |
+| Fight Direction | Conal O'Brien |
+| Lyrics | Roger McGough, William Perry |
+| Music | William Perry |
+| Photographer | Martha Swope |
+| Production Supervisor | Steven Zweigbaum |
+| Technical Coordinator | Arthur P Siccardi |
 | assistant to tony stevens | Scott Taylor |
 | bookwriter | Jane Iredale |
 | dance captain | Mary C Robare |
@@ -517,14 +743,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

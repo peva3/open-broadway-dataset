@@ -8,11 +8,11 @@ aliases:
 show_type: "opera"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-06-01"
-  closing: null
+  closing: "1931-06-13"
 counts:
   previews: null
   performances: 16
@@ -23,7 +23,7 @@ venues:
     - name: "Erlanger's Theatre"
       city: "New York"
       start: "1931-06-01"
-      end: null
+      end: "1931-06-13"
       note: null
   pre_broadway:
     flagged: false
@@ -332,6 +332,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Inez; Chorus of Gondoliers, Contadine, etc."
+      performer: "Belle Flower"
+      person_id: "9075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giuseppe Palmieri"
+      performer: "Joseph Macauley"
+      person_id: "59802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fiametta; Chorus of Gondoliers, Contadine, etc."
+      performer: "Frances Moore"
+      person_id: "34760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giulia; Chorus of Gondoliers, Contadine, etc."
+      performer: "Rosalind Shaw"
+      person_id: "95991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vittoria; Chorus of Gondoliers, Contadine, etc."
+      performer: "Mabel Thompson"
+      person_id: "71117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Mary Jo Matthews"
+      person_id: "75925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Olga Schumacher"
+      person_id: "85797"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -340,10 +389,17 @@ people:
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Civic Light Opera Company"
+      person_id: "pbp-theciviclightoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -379,7 +435,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -419,12 +474,13 @@ The Gondoliers was Gilbert and Sullivan's last great success. In this opera, Gil
 | --- | --- |
 | Opened | 1931-06-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-06-13 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Erlanger's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -460,29 +516,40 @@ No pre-Broadway engagement recorded.
 | Chorus of Gondoliers, Contadine, etc. | Margaret Bickel |
 | Chorus of Gondoliers, Contadine, etc. | Marie Pittman |
 | Chorus of Gondoliers, Contadine, etc. | Martin Lilienfield |
+| Chorus of Gondoliers, Contadine, etc. | Mary Jo Matthews |
 | Chorus of Gondoliers, Contadine, etc. | Mary Joe Matthews |
+| Chorus of Gondoliers, Contadine, etc. | Olga Schumacher |
 | Chorus of Gondoliers, Contadine, etc. | Patricia Clark |
 | Chorus of Gondoliers, Contadine, etc. | Belle Flower |
 | Chorus of Gondoliers, Contadine, etc. | Rosa Rubenstein |
 | Chorus of Gondoliers, Contadine, etc. | Rosalyn Shaw |
 | Chorus of Gondoliers, Contadine, etc. | Bert Melrose |
 | Don Alhambra Del Bolero | William Danforth |
+| Fiametta; Chorus of Gondoliers, Contadine, etc. | Frances Moore |
 | Francesco | Sano Marco |
 | Gianetta | Dorothy Seegar |
 | Giulia | Rosalind Shaw |
+| Giulia; Chorus of Gondoliers, Contadine, etc. | Rosalind Shaw |
 | Giuseppe Palmieri | Joseph Macaulay |
+| Giuseppe Palmieri | Joseph Macauley |
+| Inez; Chorus of Gondoliers, Contadine, etc. | Belle Flower |
 | Luiz | Dudsworth Fraser |
 | Marco Palmieri | Howard Marsh |
 | Tessa | Cecilia Branz |
 | The Duchess of Plaza-Toro | Vera Ross |
 | The Duke of Plaza-Toro | Frank Moulan |
 | Vittoria | Mabel Thompson |
+| Vittoria; Chorus of Gondoliers, Contadine, etc. | Mabel Thompson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -492,6 +559,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
 ## Design
@@ -502,6 +570,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Civic Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -516,6 +585,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
@@ -541,7 +612,6 @@ In the next scene, the two gondoliers have married Tessa and Gianetta, and as th
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

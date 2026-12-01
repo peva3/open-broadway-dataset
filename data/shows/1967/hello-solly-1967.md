@@ -66,6 +66,9 @@ people:
     - role: "producer"
       name: "Hal Zeiger"
       person_id: "42949"
+    - role: "Producer"
+      name: "Hal Zeiger"
+      person_id: "42949"
   crew: []
   orchestra: []
   replacements: []
@@ -131,6 +134,7 @@ sources:
 | --- | --- |
 | Opened | 1967-04-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1967-05-28 |
 | Performances | 68 |
 | Intermissions | 1 |
@@ -157,6 +161,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -173,6 +181,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Lipsky, Lisa Lipsky |
+| Producer | Hal Zeiger |
 | press representative | David Lipsky |
 | producer | Hal Zeiger |
 

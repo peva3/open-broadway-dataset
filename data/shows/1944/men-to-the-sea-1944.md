@@ -167,6 +167,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
     - department: "design"
       role: "costume designer"
       name: "Grace Houston"
@@ -175,8 +179,23 @@ people:
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Grace Houston"
+      person_id: "41564"
   producers:
     - role: "producer"
+      name: "David J Wolper"
+      person_id: "21881"
+    - role: "Producer"
       name: "David J Wolper"
       person_id: "21881"
   crew: []
@@ -244,6 +263,7 @@ sources:
 | --- | --- |
 | Opened | 1944-10-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-10-21 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -285,18 +305,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Eddie Dowling |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Grace Houston |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Grace Houston |
 | scenic designer | Howard Bay |
 
@@ -304,6 +333,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | David J Wolper |
 | producer | David J Wolper |
 
 ## Stage Crew
@@ -318,6 +348,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Herbert Kubly |
 | playwright | Herbert Kubly |
 
 ## Box Office

@@ -136,8 +136,20 @@ people:
       role: "director (staging)"
       name: "Mortimer Offner"
       person_id: "81919"
+    - department: "direction"
+      role: "Staging"
+      name: "Mortimer Offner"
+      person_id: "81919"
     - department: "design"
       role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
       name: "Frederick Fox"
       person_id: "36919"
   producers:
@@ -147,6 +159,12 @@ people:
     - role: "producer (in association with)"
       name: "John Murray"
       person_id: "58215"
+    - role: "Producer"
+      name: "Bernard Hart"
+      person_id: "9612"
+    - role: "Producer"
+      name: "Don Hershey"
+      person_id: "23990"
   crew: []
   orchestra: []
   replacements: []
@@ -219,6 +237,7 @@ Room Service is a farce written by Allen Boretz and John Murray.
 | --- | --- |
 | Opened | 1953-04-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-04-18 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -255,6 +274,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -263,18 +286,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Mortimer Offner |
 | director (staging) | Mortimer Offner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Bernard Hart, Don Hershey |
 | producer | Don Hershey |
 | producer (in association with) | John Murray |
 
@@ -290,6 +317,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | John Murray |
+| Writer | Allen Boretz, John Murray |
 | playwright | John Murray |
 
 ## Box Office

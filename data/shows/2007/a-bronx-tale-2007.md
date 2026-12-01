@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-10-04"
   opening: "2007-10-25"
   closing: "2008-02-24"
 counts:
-  previews: null
+  previews: 18
   performances: 108
   intermissions: 0
 runtime_minutes: null
@@ -45,6 +45,10 @@ people:
       role: "director"
       name: "Jerry Zaks"
       person_id: "55057"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Zaks"
+      person_id: "55057"
     - department: "design"
       role: "scenic designer"
       name: "James Noone"
@@ -69,6 +73,38 @@ people:
       role: "assistant sound designer"
       name: "Sten Severson"
       person_id: "101103"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Patrick Tennant"
+      person_id: "87262"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Paul Hackenmueller"
+      person_id: "87663"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Sten Severson"
+      person_id: "101103"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -82,6 +118,33 @@ people:
     - role: "associate producer"
       name: "Robert H Moretti"
       person_id: "94191"
+    - role: "Producer"
+      name: "Go Productions"
+      person_id: "41185"
+    - role: "Executive Producer"
+      name: "Nicole Kastrinos"
+      person_id: "84782"
+    - role: "Producer"
+      name: "John Gaughan"
+      person_id: "pbp-johngaughan"
+    - role: "Producer"
+      name: "Trent Othick"
+      person_id: "pbp-trentothick"
+    - role: "Producer"
+      name: "Matt Othick"
+      person_id: "pbp-mattothick"
+    - role: "Producer"
+      name: "Neighborhood Films"
+      person_id: "pbp-neighborhoodfilms"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Associate Producer"
+      name: "Robert H Moretti"
+      person_id: "94191"
+    - role: "Associate Producer"
+      name: "Richard Carrigan"
+      person_id: "pbp-richardcarrigan"
   crew:
     - role: "production manager"
       name: "Bethany Weinstein"
@@ -90,6 +153,18 @@ people:
       name: "James Harker"
       person_id: "51619"
     - role: "stage manager"
+      name: "Thea Bradshaw Scott"
+      person_id: "103965"
+    - role: "Wardrobe"
+      name: "ISAIA"
+      person_id: "pbp-isaia"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
       name: "Thea Bradshaw Scott"
       person_id: "103965"
   orchestra: []
@@ -230,7 +305,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
@@ -269,7 +343,8 @@ A film version, involving Palminteri and Robert De Niro, was released in 1993. I
 | Field | Value |
 | --- | --- |
 | Opened | 2007-10-25 |
-| Previewed from | — |
+| Previewed from | 2007-10-04 |
+| Previews | 18 |
 | Closed | 2008-02-24 |
 | Performances | 108 |
 | Intermissions | 0 |
@@ -293,6 +368,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -301,12 +380,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jerry Zaks |
 | director | Jerry Zaks |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Michael Jones, Paul Hackenmueller |
+| Assistant Scenic Designer | Patrick Tennant |
+| Assistant Sound Designer | Christopher Cronin, Sten Severson |
+| Lighting Design | Paul Gallo |
+| Scenic Design | James Noone |
+| Sound Design | John Gromada |
 | assistant lighting designer | Michael Jones |
 | assistant scenic designer | Patrick Tennant |
 | assistant sound designer | Sten Severson |
@@ -318,6 +404,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Richard Carrigan, Robert H Moretti |
+| Company Manager | Cassidy J Briggs |
+| Executive Producer | Nicole Kastrinos |
+| General Manager | James Triner, Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Matt Ross |
+| Producer | Go Productions, John Gaughan, Jujamcyn Theaters, Matt Othick, Neighborhood Films, Trent Othick |
 | advertising | Inc. Spotco |
 | associate producer | Robert H Moretti |
 | company manager | Cassidy J Briggs |
@@ -331,6 +425,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | James Harker |
+| Stage Manager | Thea Bradshaw Scott |
+| Wardrobe | ISAIA |
 | production manager | Bethany Weinstein |
 | production stage manager | James Harker |
 | stage manager | Thea Bradshaw Scott |
@@ -343,6 +441,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Gallo | Travis Sawyer |
+| Assistant to Mr. Zaks | Cat Parker |
+| Original Music | John Gromada |
+| Photographer | Joan Marcus |
+| Playwright | Chazz Palminteri |
+| Promotions | HHC Marketing |
+| Technical Supervisor | Aurora Productions |
 | moving light programmer | David Arch |
 | playwright | Chazz Palminteri |
 | production photographer | Joan Marcus |
@@ -379,7 +484,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.

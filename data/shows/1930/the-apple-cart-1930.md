@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-02-24"
-  closing: null
+  closing: "1930-05-10"
 counts:
   previews: null
   performances: 88
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Alvin Theatre"
+    - name: "Martin Beck Theatre"
       city: "New York"
       start: "1930-02-24"
-      end: null
+      end: "1930-05-10"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pamphilius"
+      performer: "Thomas Braidon"
+      person_id: "104370"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,10 +150,17 @@ people:
       role: "director (staging)"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Staging"
+      name: "Philip Moeller"
+      person_id: "89798"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -182,7 +196,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -209,7 +222,7 @@ sources:
 
 # The Apple Cart
 
-*Original play · opened 24 February 1930 at the Alvin Theatre, New York*
+*Original play · opened 24 February 1930 at the Martin Beck Theatre, New York*
 
 ## Summary
 
@@ -223,12 +236,13 @@ The play was completed in December 1928 and first performed in Warsaw (in Polish
 | --- | --- |
 | Opened | 1930-02-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-05-10 |
 | Performances | 88 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Alvin Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Martin Beck Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -248,6 +262,7 @@ No pre-Broadway engagement recorded.
 | Nicobar | Morris Carnovsky |
 | Orinthia | Violet Kemble Cooper |
 | Pamphilius | Thomas A Braidon |
+| Pamphilius | Thomas Braidon |
 | Pliny | John Dunn |
 | Princess Alice | Audrey Ridgewell |
 | Queen Jemima | Marjorie Marquis |
@@ -260,6 +275,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -268,6 +287,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Philip Moeller |
 | director (staging) | Philip Moeller |
 
 ## Design
@@ -278,6 +298,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -292,6 +313,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 
 ## Box Office
@@ -312,7 +334,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

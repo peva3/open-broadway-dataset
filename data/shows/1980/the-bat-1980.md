@@ -7,14 +7,14 @@ aliases: []
 show_type: null
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1980-08-20"
-  closing: null
+  closing: "1980-09-21"
 counts:
   previews: null
-  performances: 0
+  performances: 20
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -22,7 +22,7 @@ venues:
     - name: "Uris Theatre"
       city: "New York"
       start: "1980-08-20"
-      end: null
+      end: "1980-09-21"
       note: null
   pre_broadway:
     flagged: false
@@ -52,10 +52,17 @@ people:
       role: "choreographer"
       name: "Roland Petit"
       person_id: "95513"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Roland Petit"
+      person_id: "95513"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Ballet National de Marseille"
+      person_id: "pbp-theballetnationaldemarseille"
   crew: []
   orchestra: []
   replacements: []
@@ -92,7 +99,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -122,12 +128,13 @@ sources:
 | --- | --- |
 | Opened | 1980-08-20 |
 | Previewed from | — |
-| Closed | open-ended |
-| Performances | unknown |
+| Previews | unknown |
+| Closed | 1980-09-21 |
+| Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Uris Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -146,6 +153,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -154,6 +165,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Roland Petit |
 | choreographer | Roland Petit |
 
 ## Design
@@ -164,6 +176,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Ballet National de Marseille |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -176,7 +189,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Loosely based on "Die Fledermaus" | Johann Strauss Jr. |
 
 ## Box Office
 
@@ -196,7 +211,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

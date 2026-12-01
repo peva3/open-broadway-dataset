@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1942-02-03"
       end: "1942-03-14"
@@ -51,6 +51,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Young Girl"
+      performer: "Noelle de Mosa"
+      person_id: "85126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Libertine"
+      performer: "Jack Gansert"
+      person_id: "50257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Young Workman"
+      performer: "Hans Zullig"
+      person_id: "43136"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -63,12 +84,23 @@ people:
       role: "choreographer"
       name: "Kurt Jooss"
       person_id: "64221"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Kurt Jooss"
+      person_id: "64221"
     - department: "design"
       role: "costume designer"
       name: "H Heckroth"
       person_id: "42619"
+    - department: "design"
+      role: "Costume Design"
+      name: "H Heckroth"
+      person_id: "42619"
   producers:
     - role: "producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
+    - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
   crew: []
@@ -128,7 +160,7 @@ sources:
 
 # The Big City
 
-*Original musical · opened 03 February 1942 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 03 February 1942 at the St. James Theatre, New York*
 
 ## Run
 
@@ -136,11 +168,12 @@ sources:
 | --- | --- |
 | Opened | 1942-02-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-03-14 |
 | Performances | 19 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -152,6 +185,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Libertine | Jack Gansert |
+| The Libertine | Jack Gansert |
+| The Young Girl | Noelle de Mosa |
+| The Young Workman | Hans Zullig |
 | Young Girl | Noelle de Mosa |
 | Young Workman | Hans Zullig |
 
@@ -160,6 +196,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -171,18 +211,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Kurt Jooss |
 | choreographer | Kurt Jooss |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | H Heckroth |
 | costume designer | H Heckroth |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Messrs Shubert |
 
 ## Stage Crew
@@ -195,7 +238,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music | Alexander Tansman |
 
 ## Box Office
 

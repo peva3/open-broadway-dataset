@@ -129,6 +129,10 @@ people:
       role: "director"
       name: "J C Nugent"
       person_id: "49307"
+    - department: "direction"
+      role: "Director"
+      name: "J C Nugent"
+      person_id: "49307"
     - department: "design"
       role: "costume designer"
       name: "Johnnie Johnstone"
@@ -137,8 +141,19 @@ people:
       role: "scenic designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
+      name: "Johnnie Johnstone"
+      person_id: "58897"
   producers:
     - role: "producer"
+      name: "Lodewick Vroom"
+      person_id: "68275"
+    - role: "Producer"
       name: "Lodewick Vroom"
       person_id: "68275"
   crew: []
@@ -206,6 +221,7 @@ sources:
 | --- | --- |
 | Opened | 1944-06-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-06-17 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -241,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -249,12 +269,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | J C Nugent |
 | director | J C Nugent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Johnnie Johnstone |
+| Scenic Design | Paul Morrison |
 | costume designer | Johnnie Johnstone |
 | scenic designer | Paul Morrison |
 
@@ -262,6 +285,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lodewick Vroom |
 | producer | Lodewick Vroom |
 
 ## Stage Crew
@@ -276,6 +300,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | J C Nugent |
 | playwright | J C Nugent |
 
 ## Box Office

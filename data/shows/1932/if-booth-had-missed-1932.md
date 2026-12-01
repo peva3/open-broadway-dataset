@@ -275,6 +275,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Senator Bayard"
+      performer: "John Davis"
+      person_id: "57237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Maroney"
+      person_id: "58065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edwin M. Stanton"
+      performer: "Royal Dana Tracey"
+      person_id: "pbp-royaldanatracey"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -283,11 +304,21 @@ people:
       role: "director"
       name: "Milton Smith"
       person_id: "80145"
+    - department: "direction"
+      role: "Director"
+      name: "Milton Smith"
+      person_id: "80145"
   producers:
     - role: "producer"
       name: "Walter Hartwig"
       person_id: "109098"
     - role: "producer (in association with)"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Associated Producer"
       name: "William A Brady"
       person_id: "110147"
   crew: []
@@ -356,6 +387,7 @@ sources:
 | --- | --- |
 | Opened | 1932-02-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -382,6 +414,7 @@ No pre-Broadway engagement recorded.
 | Captain Smiley | Anthony Pawley |
 | Chief Justice Chase | Orrin Burke |
 | Edwin M. Stanton | Dana Tracey |
+| Edwin M. Stanton | Royal Dana Tracey |
 | First Orderly | George C Mantell |
 | Francis Hilton | John Burke |
 | General Ulysses S. Grant | Aubrey Beattie |
@@ -399,10 +432,12 @@ No pre-Broadway engagement recorded.
 | Sambo | Morris McKenney |
 | Second Orderly | Paul Dorn |
 | Senator Bayard | John C Davis |
+| Senator Bayard | John Davis |
 | Senator Grimes | George Sinclair |
 | Senator Wickers | William McRobie |
 | Tad Lincoln | Robert Ober |
 | Thaddeus Stevens | John Nicholson |
+| Unnamed role | John Maroney |
 | W. M. Evarts | Thomas Murphy |
 | William Dennison | George W Williams |
 | William H. Seward | Thurlow Bergen |
@@ -413,6 +448,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -421,6 +460,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Smith |
 | director | Milton Smith |
 
 ## Design
@@ -431,6 +471,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | William A Brady |
+| Producer | Walter Hartwig |
 | producer | Walter Hartwig |
 | producer (in association with) | William A Brady |
 
@@ -446,6 +488,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Goodman |
 | playwright | Brandon Thomas |
 
 ## Box Office

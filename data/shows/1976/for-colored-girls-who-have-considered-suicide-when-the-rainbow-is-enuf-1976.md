@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-09-10"
   opening: "1976-09-15"
   closing: "1978-07-16"
 counts:
-  previews: null
+  previews: 5
   performances: 742
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1976-09-15"
       end: "1978-07-16"
@@ -107,7 +107,60 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lady in Red"
+      performer: "Trezana Beverley"
+      person_id: "pbp-trezanabeverley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Blue"
+      performer: "Laurie Carlos"
+      person_id: "65177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Brown"
+      performer: "Janet League"
+      person_id: "52895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Green"
+      performer: "Paula Moss"
+      person_id: "88163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Orange"
+      performer: "Ntozake Shange"
+      person_id: "85569"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lady in Green"
+      performer: "Aku Kadogo"
+      person_id: "1530"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady in Blue; Lady in Brown; Lady in Orange; Lady in Yellow"
+      performer: "Seret Scott"
+      person_id: "99276"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady in Purple; Lady in Red"
+      performer: "Michele Shay"
+      person_id: "79396"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -127,6 +180,10 @@ people:
       role: "choreographer"
       name: "Paula Moss"
       person_id: "88163"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Paula Moss"
+      person_id: "88163"
     - department: "design"
       role: "lighting designer"
       name: "Jennifer Tipton"
@@ -139,6 +196,18 @@ people:
       role: "scenic designer"
       name: "Ming Cho Lee"
       person_id: "80250"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -152,6 +221,18 @@ people:
     - role: "producer"
       name: "Joseph Papp"
       person_id: "59906"
+    - role: "Producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+    - role: "Producer"
+      name: "Woodie King"
+      person_id: "112102"
+    - role: "Associate Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Original Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
   crew:
     - role: "assistant stage manager"
       name: "Fai Walker Davis"
@@ -162,8 +243,53 @@ people:
     - role: "stage manager"
       name: "Robert Kellogg"
       person_id: "94342"
+    - role: "Production Stage Manager"
+      name: "John Beven"
+      person_id: "56904"
+    - role: "Assistant Stage Manager"
+      name: "Fai Walker Davis"
+      person_id: "33362"
+    - role: "Stage Manager"
+      name: "Robert Kellogg"
+      person_id: "94342"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Andrea Frierson"
+      person_id: "4577"
+      character: "General Understudy"
+    - role: "Replacement Performer"
+      name: "Saundra McClain"
+      person_id: "98879"
+      character: "Lady in Blue; Lady in Purple; Lady in Red"
+    - role: "Replacement Performer"
+      name: "Roxanne Reese"
+      person_id: "pbp-roxannereese"
+      character: "Lady in Brown"
+    - role: "Replacement Performer"
+      name: "Bever-leigh Banfield"
+      person_id: "pbp-beverleighbanfield"
+      character: "Lady in Brown; Lady in Green; Lady in Orange; Lady in Yellow"
+    - role: "Replacement Performer"
+      name: "Jonette O'Kelley"
+      person_id: "pbp-jonetteokelley"
+      character: "Lady in Green"
+    - role: "Replacement Performer"
+      name: "Seret Scott"
+      person_id: "99276"
+      character: "Lady in Orange"
+    - role: "Replacement Performer"
+      name: "Sharita Hunt"
+      person_id: "pbp-sharitahunt"
+      character: "Lady in Orange"
+    - role: "Replacement Performer"
+      name: "Robbie McCauley"
+      person_id: "pbp-robbiemccauley"
+      character: "Lady in Red"
+    - role: "Replacement Performer"
+      name: "Leona Johnson"
+      person_id: "66305"
+      character: "Lady in Yellow; Lady in Green"
 box_office:
   source: null
   first_week: null
@@ -223,12 +349,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -249,19 +372,20 @@ sources:
 
 # for colored girls who have considered suicide / when the rainbow is enuf
 
-*Original play · opened 15 September 1976 at the Booth Theatre (Broadway), New York*
+*Original play · opened 15 September 1976 at the Booth Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1976-09-15 |
-| Previewed from | — |
+| Previewed from | 1976-09-10 |
+| Previews | 5 |
 | Closed | 1978-07-16 |
 | Performances | 742 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -272,9 +396,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Lady in Blue | Laurie Carlos |
+| Lady in Brown | Janet League |
+| Lady in Green | Paula Moss |
+| Lady in Orange | Ntozake Shange |
 | Lady in Purple | Michele Shay |
 | Lady in Purple | Risë Collins |
 | Lady in Red | Trazana Beverley |
+| Lady in Red | Trezana Beverley |
 | Lady in Yellow | Aku Kadogo |
 | Performer | Trazana Beverly |
 | Performer | Janet League |
@@ -288,7 +417,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Lady in Blue; Lady in Brown; Lady in Orange; Lady in Yellow | Seret Scott | Understudy/Swing |
+| Lady in Green | Aku Kadogo | Understudy/Swing |
+| Lady in Purple; Lady in Red | Michele Shay | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| General Understudy | Andrea Frierson | Replacement Performer |
+| Lady in Blue; Lady in Purple; Lady in Red | Saundra McClain | Replacement Performer |
+| Lady in Brown | Roxanne Reese | Replacement Performer |
+| Lady in Brown; Lady in Green; Lady in Orange; Lady in Yellow | Bever-leigh Banfield | Replacement Performer |
+| Lady in Green | Jonette O'Kelley | Replacement Performer |
+| Lady in Orange | Seret Scott | Replacement Performer |
+| Lady in Orange | Sharita Hunt | Replacement Performer |
+| Lady in Red | Robbie McCauley | Replacement Performer |
+| Lady in Yellow; Lady in Green | Leona Johnson | Replacement Performer |
 
 ## Music
 
@@ -301,6 +448,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Paula Moss |
 | assistant to the director | Andrea Andrews |
 | choreographer | Paula Moss |
 
@@ -308,6 +456,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Judy Dearing |
+| Lighting Design | Jennifer Tipton |
+| Scenic Design | Ming Cho Lee |
 | costume designer | Judy Dearing |
 | lighting designer | Jennifer Tipton |
 | scenic designer | Ming Cho Lee |
@@ -316,6 +467,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Bernard Gersten |
+| Company Manager | Robert Frissell, Roger Alan Gindi, Sally Campbell Morse |
+| General Press Representative | Merle Debuskey |
+| NYSF General Manager | Robert Kamlot |
+| Original Producer | New York Shakespeare Festival |
+| Press Representative | Leo Stern |
+| Producer | Joseph Papp, Woodie King |
 | associate producer | Bernard Gersten |
 | company manager | Roger Alan Gindi |
 | general press representative | Merle Debuskey |
@@ -329,6 +487,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Fai Walker Davis |
+| Production Stage Manager | John Beven |
+| Stage Manager | Robert Kellogg |
 | assistant stage manager | Fai Walker Davis |
 | production stage manager | John Beven |
 | stage manager | Robert Kellogg |
@@ -341,6 +502,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Arranged and Directed | Oz Scott |
+| Music for "I Found God in Myself" | Diana Wharton |
+| NYSF Production Supervisor | Jason Steven Cohen |
+| Produced in Association with | The New Federal Theatre of New York |
+| Writer | Ntozake Shange |
 | nysf production supervisor | Jason Steven Cohen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -369,15 +535,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

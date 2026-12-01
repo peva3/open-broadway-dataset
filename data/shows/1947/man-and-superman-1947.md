@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Maurice Evans"
+      person_id: "77141"
+    - department: "direction"
+      role: "Director"
+      name: "George Schaefer"
+      person_id: "39374"
     - department: "design"
       role: "costume designer"
       name: "David Ffolkes"
@@ -123,7 +131,22 @@ people:
       role: "lighting designer"
       name: "George Schaefer"
       person_id: "39374"
-  producers: []
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Schaefer"
+      person_id: "39374"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Stover"
+      person_id: "37059"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Ffolkes"
+      person_id: "21728"
+  producers:
+    - role: "Producer"
+      name: "Maurice Evans"
+      person_id: "77141"
   crew: []
   orchestra: []
   replacements: []
@@ -198,6 +221,7 @@ The play was staged with success on Broadway within months of the West End premi
 | --- | --- |
 | Opened | 1947-10-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-06-19 |
 | Performances | 295 |
 | Intermissions | 0 |
@@ -231,25 +255,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | George Schaefer, Maurice Evans |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Ffolkes |
+| Lighting Design | George Schaefer |
+| Scenic Design | Frederick Stover |
 | costume designer | David Ffolkes |
 | lighting designer | George Schaefer |
 | scenic designer | Frederick Stover |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Maurice Evans |
 
 ## Stage Crew
 
@@ -263,6 +298,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 | theatre owner / operator | Howard Lindsay |
 

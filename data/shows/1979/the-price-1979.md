@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-06-13"
   opening: "1979-06-19"
   closing: "1979-10-21"
 counts:
-  previews: null
+  previews: 7
   performances: 144
   intermissions: 0
 runtime_minutes: null
@@ -72,12 +72,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Esther Franz"
+      performer: "Susan Lang"
+      person_id: "102128"
+      covers: null
+      start: null
+      end: null
+    - character: "Gregory Solomon; Victor Franz; Walter Franz"
+      performer: "Daniel Pollack"
+      person_id: "21040"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John Stix"
+      person_id: "58612"
+    - department: "direction"
+      role: "Director"
       name: "John Stix"
       person_id: "58612"
     - department: "design"
@@ -100,6 +116,22 @@ people:
       role: "lighting designer"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Wojewodski"
+      person_id: "95009"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Hair Design"
+      name: "Keith Benedict"
+      person_id: "62963"
   producers:
     - role: "producer (original producer)"
       name: "Harold Clurman Theater"
@@ -110,6 +142,12 @@ people:
     - role: "producer"
       name: "Jack Garfein"
       person_id: "50260"
+    - role: "Producer"
+      name: "Jack Garfein"
+      person_id: "50260"
+    - role: "Original Producer"
+      name: "Harold Clurman Theater"
+      person_id: "43236"
   crew:
     - role: "production stage manager"
       name: "David S Rosenak"
@@ -117,6 +155,15 @@ people:
     - role: "assistant stage manager"
       name: "Susan Lang"
       person_id: "102128"
+    - role: "Production Stage Manager"
+      name: "David S Rosenak"
+      person_id: "22240"
+    - role: "Stage Manager"
+      name: "Susan Lang"
+      person_id: "102128"
+    - role: "Stage Manager"
+      name: "Daniel Pollack"
+      person_id: "21040"
   orchestra: []
   replacements: []
 box_office:
@@ -148,11 +195,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -188,7 +232,8 @@ Miller stated that he wrote the play as a response to the Vietnam War and the "a
 | Field | Value |
 | --- | --- |
 | Opened | 1979-06-19 |
-| Previewed from | — |
+| Previewed from | 1979-06-13 |
+| Previews | 7 |
 | Closed | 1979-10-21 |
 | Performances | 144 |
 | Intermissions | 0 |
@@ -215,7 +260,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Esther Franz | Susan Lang | Understudy/Swing |
+| Gregory Solomon; Victor Franz; Walter Franz | Daniel Pollack | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -225,12 +277,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Stix |
 | director | John Stix |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Wojewodski |
+| Hair Design | Keith Benedict |
+| Lighting Design | Richard Nelson |
+| Scenic Design | David Mitchell |
 | costume designer | Bob Wojewodski |
 | hair designer | Keith Benedict |
 | lighting designer | Richard Nelson |
@@ -241,6 +298,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, Serino, Coyne &amp; Nappi |
+| General Manager | Albert Poland |
+| General Press Representative | Joe Wolhandler |
+| Original Producer | Harold Clurman Theater |
+| Press Representative | C George Willard, Marilyn White, Richard Dahl |
+| Producer | Jack Garfein |
 | advertising | Mike Mones |
 | general manager | Albert Poland |
 | general press representative | Joe Wolhandler Associates |
@@ -253,6 +316,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David S Rosenak |
+| Stage Manager | Daniel Pollack, Susan Lang |
 | assistant stage manager | Susan Lang |
 | production stage manager | David S Rosenak |
 
@@ -264,6 +329,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Poster Design | Gilbert Lesser |
+| Produced in Association With | Jack Clark |
+| Writer | Arthur Miller |
 | playwright | Arthur Miller |
 | theatre owner / operator | Paramount Pictures Corporation |
 
@@ -285,8 +353,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -294,7 +360,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

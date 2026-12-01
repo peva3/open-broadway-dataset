@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-07-06"
-  closing: null
+  closing: "1927-07-23"
 counts:
   previews: null
   performances: 22
@@ -22,7 +22,7 @@ venues:
     - name: "Earl Carroll Theatre"
       city: "New York"
       start: "1927-07-06"
-      end: null
+      end: "1927-07-23"
       note: null
   pre_broadway:
     flagged: false
@@ -157,6 +157,9 @@ people:
     - role: "producer"
       name: "Murray Phillips"
       person_id: "83055"
+    - role: "Producer"
+      name: "Murray Phillips"
+      person_id: "83055"
   crew: []
   orchestra: []
   replacements: []
@@ -192,7 +195,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -230,12 +232,13 @@ Madame X (original title La Femme X) is a 1908 play by French playwright Alexand
 | --- | --- |
 | Opened | 1927-07-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-07-23 |
 | Performances | 22 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Earl Carroll Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -269,6 +272,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -285,6 +292,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Murray Phillips |
 | producer | Murray Phillips |
 
 ## Stage Crew
@@ -299,6 +307,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Alexandre Bisson |
 | playwright | Alexandre Bisson |
 
 ## Box Office
@@ -321,7 +330,6 @@ By chance, the lawyer assigned to her turns out to be her own son, on his first 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

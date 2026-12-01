@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-04-13"
   opening: "1994-05-05"
   closing: "1994-06-19"
 counts:
-  previews: null
+  previews: 27
   performances: 50
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1994-05-05"
       end: "1994-06-19"
@@ -73,10 +73,26 @@ people:
       role: "composer (incidental music)"
       name: "Tim Weil"
       person_id: "105010"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Tim Weil"
+      person_id: "105010"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Tim Weil"
+      person_id: "105010"
     - department: "direction"
       role: "director"
       name: "Lonny Price"
       person_id: "68495"
+    - department: "direction"
+      role: "Director"
+      name: "Lonny Price"
+      person_id: "68495"
+    - department: "direction"
+      role: "Choreography"
+      name: "Lynne Taylor Corbett"
+      person_id: "70519"
     - department: "design"
       role: "wig designer"
       name: "David H Lawrence"
@@ -97,6 +113,34 @@ people:
       role: "scenic designer"
       name: "William Barclay"
       person_id: "110223"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Barclay"
+      person_id: "110223"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Phil Monat"
+      person_id: "89603"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jan Nebozenko"
+      person_id: "52422"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Wig Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Wig Design"
+      name: "Wanda Gregory"
+      person_id: "pbp-wandagregory"
+    - department: "design"
+      role: "Ms. Rivers' Make-up Designed"
+      name: "Kate Best"
+      person_id: "61989"
   producers:
     - role: "associate producer"
       name: "David Young"
@@ -104,6 +148,42 @@ people:
     - role: "producer"
       name: "Martin Richards"
       person_id: "75342"
+    - role: "Producer"
+      name: "Martin Richards"
+      person_id: "75342"
+    - role: "Producer"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
+    - role: "Producer"
+      name: "Ron Kastner"
+      person_id: "95636"
+    - role: "Producer"
+      name: "Sam Crothers"
+      person_id: "98065"
+    - role: "Producer"
+      name: "Dennis Grimaldi"
+      person_id: "23037"
+    - role: "Producer"
+      name: "Kenneth D. Greenblatt"
+      person_id: "pbp-kennethdgreenblatt"
+    - role: "Producer"
+      name: "44 Productions"
+      person_id: "89"
+    - role: "Associate Producer"
+      name: "Joel Brykman"
+      person_id: "56566"
+    - role: "Associate Producer"
+      name: "Kevin Duncan"
+      person_id: "pbp-kevinduncan"
+    - role: "Associate Producer"
+      name: "Randy Finch"
+      person_id: "pbp-randyfinch"
+    - role: "Associate Producer"
+      name: "Sandra B. Greenblatt"
+      person_id: "pbp-sandrabgreenblatt"
+    - role: "Associate Producer"
+      name: "David Young"
+      person_id: "22448"
   crew:
     - role: "stage manager"
       name: "Kenneth J Davis"
@@ -111,6 +191,12 @@ people:
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "Production Stage Manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Stage Manager"
+      name: "Kenneth J Davis"
+      person_id: "63363"
   orchestra:
     - instrument: "reeds"
       performer: "Aaron Heick"
@@ -123,6 +209,22 @@ people:
     - instrument: "bass"
       performer: "Peter Purpura Brown"
       person_id: "89386"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Tim Weil"
+      person_id: "105010"
+      chair: null
+    - instrument: "Bass"
+      performer: "Peter Purpura Brown"
+      person_id: "89386"
+      chair: null
+    - instrument: "Drums"
+      performer: "Joe Damone"
+      person_id: "56284"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Aaron Heick"
+      person_id: "479"
       chair: null
   replacements: []
 box_office:
@@ -222,7 +324,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -245,19 +346,20 @@ sources:
 
 # Sally Marr...and her escorts
 
-*Original play · opened 05 May 1994 at the Hayes Theatre, New York*
+*Original play · opened 05 May 1994 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1994-05-05 |
-| Previewed from | — |
+| Previewed from | 1994-04-13 |
+| Previews | 27 |
 | Closed | 1994-06-19 |
 | Performances | 50 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -280,22 +382,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Tim Weil |
+| Music Orchestrations | Tim Weil |
 | composer (incidental music) | Tim Weil |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreography | Lynne Taylor Corbett |
+| Director | Lonny Price |
 | director | Lonny Price |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Phil Monat |
+| Ms. Rivers' Make-up Designed | Kate Best |
+| Projection Design | Wendall K Harrington |
+| Scenic Design | William Barclay |
+| Sound Design | Jan Nebozenko |
+| Wig Design | David H Lawrence, Wanda Gregory |
 | lighting designer | Phil Monat |
 | projection designer | Wendall K Harrington |
 | scenic designer | William Barclay |
@@ -306,6 +422,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | David Young, Joel Brykman, Kevin Duncan, Randy Finch, Sandra B. Greenblatt |
+| Casting | Carol Hanzel |
+| Company Manager | Steven H David |
+| General Manager | Robert Cole Productions, Inc. |
+| Marketing | Brad Suter |
+| Press Representative | Bill Evans &amp; Associates |
+| Producer | 44 Productions, Dennis Grimaldi, Kenneth D. Greenblatt, Martin Richards, Robert Cole, Ron Kastner, Sam Crothers |
 | advertising | Inc. Serino Coyne |
 | associate producer | David Young |
 | casting | Carol Hanzel |
@@ -318,6 +442,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Martin Gold |
+| Stage Manager | Kenneth J Davis |
 | production stage manager | Martin Gold |
 | stage manager | Kenneth J Davis |
 
@@ -325,6 +451,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Peter Purpura Brown |
+| Drums | Joe Damone |
+| Keyboards | Tim Weil |
+| Reeds | Aaron Heick |
 | bass | Peter Purpura Brown |
 | drums | Joe Damone |
 | reeds | Aaron Heick |
@@ -333,6 +463,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Conducted | Tim Weil |
+| Featured Songs ("Don't Be That Way") | Benny Goodman |
+| Featured Songs ("The Lady is a Tramp") | Richard Rodgers |
+| Featuring songs ("Don't Be That Way") | E. Samson, M. Parrish |
+| Featuring songs ("I'm Just Wild About Harry") | Eubie Blake, Noble Sissle |
+| Featuring songs ("Tea for Two") | Vincent Youmans |
+| Featuring songs with lyrics ("I'm Just Wild About Harry") | Eubie Blake, Noble Sissle |
+| Featuring songs with lyrics ("Tea for Two") | Irving Caesar |
+| Featuring songs with lyrics ("The Lady is a Tramp") | Lorenz Hart |
+| Ms. Rivers' Costumes Designed | David Dangle |
+| Production Costumes Designed | David C Woolard |
+| Suggested by the life of | Sally Marr |
+| Technical Supervisor | Neil A Mazzella |
+| Writen | Erin Sanders |
+| Writer | Joan Rivers, Lonny Price |
 | playwright | Erin Sanders |
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Donald Tick |
@@ -374,7 +519,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

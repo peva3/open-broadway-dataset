@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-04-12"
   opening: "1979-04-19"
   closing: "1981-06-28"
 counts:
-  previews: null
+  previews: 8
   performances: 916
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1979-04-19"
       end: "1981-06-28"
@@ -114,7 +114,190 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "David Bowie"
+      person_id: "pbp-davidbowie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Fitzsimmons"
+      person_id: "105387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark Hamill"
+      person_id: "74648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff Hayenga"
+      person_id: "54182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Benjamin Hendrickson"
+      person_id: "9404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Wetherall"
+      person_id: "50745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bruce Davison"
+      person_id: "13149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belgian Policeman; Frederick Treves"
+      performer: "Kevin Conway"
+      person_id: "63616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donal Donnelly"
+      person_id: "24155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Kendal; Pinhead"
+      performer: "Carole Shelley"
+      person_id: "14880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patricia Elliott"
+      person_id: "86973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Judith Barcroft"
+      person_id: "60669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Concetta Tomei"
+      person_id: "19420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carr Gomm; Conductor"
+      performer: "Richard Clarke"
+      person_id: "92600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Munson Hicks"
+      person_id: "82882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess; Miss Sandwich; Pinhead; Princess Alexandra"
+      performer: "Cordis Heard"
+      person_id: "19734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Goldschlager"
+      person_id: "78709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop Walsham How; Ross; Snork"
+      performer: "IM Hobson"
+      person_id: "47884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl; London Policeman; Lord John; Pinhead Manager; Will"
+      performer: "John Neville Andrews"
+      person_id: "58234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeffrey Jones"
+      person_id: "54310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John C Vennema"
+      person_id: "57051"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Cellist"
+      performer: "Michael Goldschlager"
+      person_id: "78709"
+      covers: null
+      start: null
+      end: null
+    - character: "John Merrick"
+      performer: "Jack Wetherall"
+      person_id: "50745"
+      covers: null
+      start: null
+      end: null
+    - character: "Countess; Miss Sandwich; Orderly; Pinhead; Princess Alexandra"
+      performer: "JoAnne Belanger"
+      person_id: "55801"
+      covers: null
+      start: null
+      end: null
+    - character: "Earl; London Policeman; Lord John; Pinhead Manager; Will"
+      performer: "Dennis Creaghan"
+      person_id: "23020"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Kendal"
+      performer: "Cordis Heard"
+      person_id: "19734"
+      covers: null
+      start: null
+      end: null
+    - character: "Belgian Policeman; Frederick Treves"
+      performer: "John Neville Andrews"
+      person_id: "58234"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -126,8 +309,36 @@ people:
       role: "music arranger"
       name: "David Heiss"
       person_id: "21834"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Johann Sebastian Bach"
+      person_id: "56683"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Sammartini"
+      person_id: "pbp-sammartini"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Camille Saint Saëns"
+      person_id: "14095"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Gabriel Fauré"
+      person_id: "pbp-gabrielfaure"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Sir Edward Elgar"
+      person_id: "pbp-siredwardelgar"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Heiss"
+      person_id: "pbp-heiss"
     - department: "direction"
       role: "director"
+      name: "Jack Hofsiss"
+      person_id: "50335"
+    - department: "direction"
+      role: "Director"
       name: "Jack Hofsiss"
       person_id: "50335"
     - department: "design"
@@ -146,6 +357,22 @@ people:
       role: "wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Julie Weiss"
+      person_id: "61252"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -156,6 +383,24 @@ people:
     - role: "associate producer"
       name: "Ted Snowdon"
       person_id: "103282"
+    - role: "Producer"
+      name: "Richmond Crinkley"
+      person_id: "pbp-richmondcrinkley"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Associate Producer"
+      name: "Ray Larsen"
+      person_id: "pbp-raylarsen"
+    - role: "Associate Producer"
+      name: "Ted Snowdon"
+      person_id: "103282"
+    - role: "Original Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
   crew:
     - role: "stage manager"
       name: "William Chance"
@@ -163,8 +408,53 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "Pat DeRousie"
+      person_id: "86784"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "William Chance"
+      person_id: "110379"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jeffrey Jones"
+      person_id: "54310"
+      character: "Belgian Policeman; Frederick Treves"
+    - role: "Replacement Performer"
+      name: "John C Vennema"
+      person_id: "57051"
+      character: "Belgian Policeman; Frederick Treves"
+    - role: "Replacement Performer"
+      name: "Peter Vogt"
+      person_id: "89458"
+      character: "Bishop Walsham How; Carr Gomm; Conductor; Orderly; Ross; Snork"
+    - role: "Replacement Performer"
+      name: "Laurence Lenske"
+      person_id: "pbp-laurencelenske"
+      character: "Cellist"
+    - role: "Replacement Performer"
+      name: "Tom Fitzsimmons"
+      person_id: "105387"
+      character: "John Merrick"
+    - role: "Replacement Performer"
+      name: "Peter Webster"
+      person_id: "pbp-peterwebster"
+      character: "John Merrick"
+    - role: "Replacement Performer"
+      name: "Munson Hicks"
+      person_id: "82882"
+      character: "John Merrick; London Policeman; Lord John; Pinhead Manager; Will"
+    - role: "Replacement Performer"
+      name: "Concetta Tomei"
+      person_id: "19420"
+      character: "Mrs. Kendal"
+    - role: "Replacement Performer"
+      name: "Judith Barcroft"
+      person_id: "60669"
+      character: "Mrs. Kendal"
 box_office:
   source: null
   first_week: null
@@ -299,11 +589,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -328,7 +615,7 @@ sources:
 
 # The Elephant Man
 
-*Original play · opened 19 April 1979 at the Booth Theatre (Broadway), New York*
+*Original play · opened 19 April 1979 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -340,12 +627,13 @@ The story is based on the life of Joseph Merrick, referred to in the script as J
 | Field | Value |
 | --- | --- |
 | Opened | 1979-04-19 |
-| Previewed from | — |
+| Previewed from | 1979-04-12 |
+| Previews | 8 |
 | Closed | 1981-06-28 |
 | Performances | 916 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -357,28 +645,71 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Belgian Policeman | Kevin Conway |
+| Belgian Policeman; Frederick Treves | Kevin Conway |
 | Bishop Walsham How | I M Hobson |
+| Bishop Walsham How; Ross; Snork | IM Hobson |
 | Carr Gomm | Richard Clarke |
+| Carr Gomm; Conductor | Richard Clarke |
 | Cellist | David Heiss |
 | Cellist | Michael Goldschlager |
 | Countess | Cordis Heard |
 | Countess | JoAnne Belanger |
+| Countess; Miss Sandwich; Pinhead; Princess Alexandra | Cordis Heard |
+| Earl; London Policeman; Lord John; Pinhead Manager; Will | John Neville Andrews |
 | John Merrick | Jack Wetherall |
 | John Merrick | Philip Anglim |
+| Mrs. Kendal; Pinhead | Carole Shelley |
 | Orderly | Dennis Creaghan |
 | Pinhead | Carole Shelley |
+| Unnamed role | Tom Fitzsimmons |
+| Unnamed role | Bruce Davison |
+| Unnamed role | Concetta Tomei |
+| Unnamed role | Donal Donnelly |
+| Unnamed role | Jack Wetherall |
+| Unnamed role | Jeff Hayenga |
+| Unnamed role | Jeffrey Jones |
+| Unnamed role | John C Vennema |
+| Unnamed role | Judith Barcroft |
+| Unnamed role | Mark Hamill |
+| Unnamed role | Michael Goldschlager |
+| Unnamed role | Munson Hicks |
+| Unnamed role | Patricia Elliott |
+| Unnamed role | Benjamin Hendrickson |
+| Unnamed role | David Bowie |
 | Will | John Neville Andrews |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Belgian Policeman; Frederick Treves | John Neville Andrews | Understudy/Swing |
+| Cellist | Michael Goldschlager | Understudy/Swing |
+| Countess; Miss Sandwich; Orderly; Pinhead; Princess Alexandra | JoAnne Belanger | Understudy/Swing |
+| Earl; London Policeman; Lord John; Pinhead Manager; Will | Dennis Creaghan | Understudy/Swing |
+| John Merrick | Jack Wetherall | Understudy/Swing |
+| Mrs. Kendal | Cordis Heard | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Belgian Policeman; Frederick Treves | Jeffrey Jones | Replacement Performer |
+| Belgian Policeman; Frederick Treves | John C Vennema | Replacement Performer |
+| Bishop Walsham How; Carr Gomm; Conductor; Orderly; Ross; Snork | Peter Vogt | Replacement Performer |
+| Cellist | Laurence Lenske | Replacement Performer |
+| John Merrick | Tom Fitzsimmons | Replacement Performer |
+| John Merrick | Peter Webster | Replacement Performer |
+| John Merrick; London Policeman; Lord John; Pinhead Manager; Will | Munson Hicks | Replacement Performer |
+| Mrs. Kendal | Concetta Tomei | Replacement Performer |
+| Mrs. Kendal | Judith Barcroft | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Camille Saint Saëns, Gabriel Fauré, Heiss, Johann Sebastian Bach, Sammartini, Sir Edward Elgar |
 | composer (incidental music) | Camille Saint Saëns |
 | music arranger | David Heiss |
 
@@ -386,12 +717,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jack Hofsiss |
 | director | Jack Hofsiss |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Julie Weiss |
+| Lighting Design | Beverly Emmons |
+| Scenic Design | David Jenkins |
+| Wig Design | Paul Huntley |
 | costume designer | Julie Weiss |
 | lighting designer | Beverly Emmons |
 | scenic designer | David Jenkins |
@@ -401,6 +737,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Ray Larsen, Ted Snowdon |
+| Casting Consultant | Johnson Liff Associates |
+| Company Manager | Sam Pagliaro, Susan Gustafson |
+| General Press Representative | Joshua Ellis, Solters / Roskin / Friedman, Inc. |
+| Original Producer | The American National Theatre and Academy |
+| Press Associate | David LeShay |
+| Press Representative | Becky Flora |
+| Producer | Elizabeth I McCann, Nelle Nugent, Richmond Crinkley |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Ted Snowdon |
 | casting consultant | Johnson Liff Associates |
@@ -415,6 +760,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Pat DeRousie, William Dodds |
+| Stage Manager | William Chance |
 | production stage manager | William Dodds |
 | stage manager | William Chance |
 
@@ -426,6 +773,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Graphics | Gilbert Lesser |
+| Music Arrangements | David Heiss |
+| Originally Produced In London | Foco Novo Productions |
+| Originally Produced In New York By ANTA | St. Peter's Church |
+| Originally produced in London | The Hampstead Theatre |
+| Production Supervisor | Brent Peek |
+| Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
+| Writer | Bernard Pomerance |
 | playwright | Bernard Pomerance |
 | production supervisor | Brent Peek |
 | sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -469,14 +824,12 @@ Merrick tells Mrs. Kendal that he needs a mistress and suggests that he would �
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

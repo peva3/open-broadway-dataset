@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Adelphi Theatre"
+      city: "New York"
+      start: "1946-12-25"
+      end: "1947-01-25"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Adelphi Theatre"
-        city: "London"
-        start: "1946-12-25"
-        end: "1947-01-25"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -108,6 +108,10 @@ people:
       role: "director"
       name: "Jessie Royce Landis"
       person_id: "55297"
+    - department: "direction"
+      role: "Director"
+      name: "Jessie Royce Landis"
+      person_id: "55297"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -116,8 +120,23 @@ people:
       role: "costume designer"
       name: "Eleanore Goldsmith"
       person_id: "29222"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Eleanore Goldsmith"
+      person_id: "29222"
   producers:
     - role: "producer"
+      name: "David Lowe"
+      person_id: "22009"
+    - role: "Producer"
       name: "David Lowe"
       person_id: "22009"
   crew: []
@@ -152,13 +171,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -167,7 +184,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -180,7 +196,7 @@ sources:
 
 # Lovely Me
 
-*Original production · opened 25 December 1946 at the Adelphi Theatre, London*
+*Original production · opened 25 December 1946 at the Adelphi Theatre, New York*
 
 ## Run
 
@@ -188,20 +204,17 @@ sources:
 | --- | --- |
 | Opened | 1946-12-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-01-25 |
 | Performances | 37 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Adelphi Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Adelphi Theatre | London | 1946-12-25 | 1947-01-25 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -224,6 +237,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -232,12 +249,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jessie Royce Landis |
 | director | Jessie Royce Landis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Eleanore Goldsmith |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Eleanore Goldsmith |
 | scenic designer | Donald Oenslager |
 
@@ -245,6 +266,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | David Lowe |
 | producer | David Lowe |
 
 ## Stage Crew
@@ -259,6 +281,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Arthur Siegel, Jeff Bailey |
+| Writer | Beatrice Cole, Jacqueline Susann |
 | playwright | Jacqueline Susann |
 
 ## Box Office
@@ -280,7 +304,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -289,9 +312,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

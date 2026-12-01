@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-12-14"
   opening: "1982-12-30"
   closing: "1983-05-15"
 counts:
-  previews: null
+  previews: 19
   performances: 157
   intermissions: 0
 runtime_minutes: null
@@ -128,12 +128,54 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Ronald Drake"
+      person_id: "95746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frank Gorshin"
+      person_id: "35497"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dame Edith Runcible; Lady Tremurrain"
+      performer: "Patricia Gage"
+      person_id: "86986"
+      covers: null
+      start: null
+      end: null
+    - character: "Inspector Bowden; Rear-Admiral Knatchbull Folliatt; Silas Bazeby"
+      performer: "John Hallow"
+      person_id: "57641"
+      covers: null
+      start: null
+      end: null
+    - character: "Lavinia Hargreaves"
+      performer: "Johanna Leister"
+      person_id: "56695"
+      covers: null
+      start: null
+      end: null
+    - character: "Roger Dashwell; Sergeant"
+      performer: "Robert Nadir"
+      person_id: "94582"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Kahn"
+      person_id: "78828"
+    - department: "direction"
+      role: "Director"
       name: "Michael Kahn"
       person_id: "78828"
     - department: "design"
@@ -168,10 +210,55 @@ people:
       role: "assistant costume designer"
       name: "Whitney Blausen"
       person_id: "109802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Randy Drake"
+      person_id: "91362"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Whitney Blausen"
+      person_id: "109802"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Lawrence Metzler"
+      person_id: "65355"
   producers:
     - role: "producer"
       name: "Douglas Urbanski"
       person_id: "25757"
+    - role: "Producer"
+      name: "Douglas Urbanski"
+      person_id: "25757"
+    - role: "Producer"
+      name: "Robert A Buckley"
+      person_id: "93662"
+    - role: "Producer"
+      name: "E. Gregg Wallace, Jr."
+      person_id: "pbp-egreggwallacejr"
   crew:
     - role: "production stage manager"
       name: "Frank Marino"
@@ -179,8 +266,26 @@ people:
     - role: "stage manager"
       name: "Judith Binus"
       person_id: "60673"
+    - role: "Production Stage Manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "Stage Manager"
+      name: "Judith Binus"
+      person_id: "60673"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jeffrey Alan Chandler"
+      person_id: "54267"
+      character: "Andreas Capodistriou; Archibald Perkins"
+    - role: "Replacement Performer"
+      name: "Mitchell Greenberg"
+      person_id: "81192"
+      character: "Andreas Capodistriou; Inspector Bowden"
+    - role: "Replacement Performer"
+      name: "Leslie O'Hara"
+      person_id: "66739"
+      character: "Lavinia Hargreaves"
 box_office:
   source: null
   first_week: null
@@ -210,11 +315,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -248,7 +350,8 @@ Whodunnit? is a play written by Anthony Shaffer in 1977, originally called The C
 | Field | Value |
 | --- | --- |
 | Opened | 1982-12-30 |
-| Previewed from | — |
+| Previewed from | 1982-12-14 |
+| Previews | 19 |
 | Closed | 1983-05-15 |
 | Performances | 157 |
 | Intermissions | 0 |
@@ -278,12 +381,27 @@ No pre-Broadway engagement recorded.
 | Sergeant | Jeffrey Alan Chandler |
 | Sergeant | Robert Nadir |
 | Silas Bazeby | Jerome Dempsey |
+| Unnamed role | Frank Gorshin |
+| Unnamed role | Ronald Drake |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dame Edith Runcible; Lady Tremurrain | Patricia Gage | Understudy/Swing |
+| Inspector Bowden; Rear-Admiral Knatchbull Folliatt; Silas Bazeby | John Hallow | Understudy/Swing |
+| Lavinia Hargreaves | Johanna Leister | Understudy/Swing |
+| Roger Dashwell; Sergeant | Robert Nadir | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andreas Capodistriou; Archibald Perkins | Jeffrey Alan Chandler | Replacement Performer |
+| Andreas Capodistriou; Inspector Bowden | Mitchell Greenberg | Replacement Performer |
+| Lavinia Hargreaves | Leslie O'Hara | Replacement Performer |
 
 ## Music
 
@@ -293,12 +411,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Kahn |
 | director | Michael Kahn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Whitney Blausen |
+| Assistant Lighting Design | Lawrence Metzler |
+| Assistant Scenic Design | Randy Drake |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Patrik D Moreton |
+| Lighting Design | Martin Aronstein |
+| Make-Up Design | Patrik D Moreton |
+| Scenic Design | Andrew Jackness |
+| Sound Design | T Richard Fitzgerald |
 | assistant costume designer | Whitney Blausen |
 | assistant lighting designer | Lawrence Metzler |
 | assistant scenic designer | Randy Drake |
@@ -312,6 +440,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff Associates |
+| Company Manager | Max Allentuck |
+| General Manager | Buckley &amp; Urbanski |
+| General Press Representative | Alpert  LeVine |
+| Producer | Douglas Urbanski, E. Gregg Wallace, Jr., Robert A Buckley |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | company manager | Max Allentuck |
@@ -323,6 +457,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frank Marino |
+| Stage Manager | Judith Binus |
 | production stage manager | Frank Marino |
 | stage manager | Judith Binus |
 
@@ -334,6 +470,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Elizabeth Smith |
+| Photographer | Martha Swope |
+| Writer | Anthony Shaffer |
 | assistant to mr. jackness | "iv" Robert Shaw |
 | dialect coach | Elizabeth Smith |
 | playwright | Anthony Shaffer |
@@ -359,15 +498,13 @@ Whodunnit? is a comedy / mystery play.  The first act follows the traditional co
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

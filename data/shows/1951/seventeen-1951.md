@@ -296,7 +296,109 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Don"
+      performer: "Robert Bakanic"
+      person_id: "93732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Genesis"
+      performer: "Alonzo Bozan"
+      person_id: "4014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Parcher"
+      performer: "King Calder"
+      person_id: "pbp-kingcalder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer with the Orchestra"
+      performer: "Stan Grover"
+      person_id: "100789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer with the Orchestra"
+      performer: "Henry F Lawrence"
+      person_id: "46112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave"
+      performer: "William Reilly"
+      person_id: "111376"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Baxter"
+      performer: "Penny Bancroft"
+      person_id: "88769"
+      covers: null
+      start: null
+      end: null
+    - character: "Emmie"
+      performer: "Carol Cole"
+      person_id: "14694"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane Baxter"
+      performer: "Rochelle Enker"
+      person_id: "95231"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Bullitt"
+      performer: "Richard France"
+      person_id: "92728"
+      covers: null
+      start: null
+      end: null
+    - character: "Genesis; Mr. Genesis"
+      performer: "Joseph James"
+      person_id: "59694"
+      covers: null
+      start: null
+      end: null
+    - character: "Willie Baxter"
+      performer: "Dick Kallman"
+      person_id: "23483"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Baxter; Mr. Parcher"
+      performer: "Al McGranary"
+      person_id: "1636"
+      covers: null
+      start: null
+      end: null
+    - character: "Johnnie Watson"
+      performer: "Jim Moore"
+      person_id: "55521"
+      covers: null
+      start: null
+      end: null
+    - character: "Alternate Dancer"
+      performer: "Greg O'Brien"
+      person_id: "41900"
+      covers: null
+      start: null
+      end: null
+    - character: "Lola Pratt; May Parcher"
+      performer: "Paula Stewart"
+      person_id: "88183"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -312,6 +414,22 @@ people:
       role: "music arranger"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Musical Director"
+      name: "Vincent Travers"
+      person_id: "pbp-vincenttravers"
+    - department: "music"
+      role: "Lyricist"
+      name: "Kim Gannon"
+      person_id: "pbp-kimgannon"
+    - department: "music"
+      role: "Dance Musical Arrangements"
+      name: "Jesse Meeker"
+      person_id: "pbp-jessemeeker"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "Crane Calder"
+      person_id: "20015"
     - department: "direction"
       role: "choreographer"
       name: "Dania Krupska"
@@ -324,11 +442,36 @@ people:
       role: "director (book)"
       name: "Richard Whorf"
       person_id: "93261"
+    - department: "direction"
+      role: "Staging"
+      name: "Hassard Short"
+      person_id: "44615"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
-  producers: []
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Ffolkes"
+      person_id: "21728"
+  producers:
+    - role: "Producer"
+      name: "Milton Berle"
+      person_id: "80054"
+    - role: "Producer"
+      name: "Sammy Lambert"
+      person_id: "98280"
+    - role: "Producer"
+      name: "Bernie Foyer"
+      person_id: "pbp-berniefoyer"
   crew:
     - role: "stage manager"
       name: "Jerry Adler"
@@ -336,6 +479,12 @@ people:
     - role: "production stage manager"
       name: "Robert Downing"
       person_id: "93998"
+    - role: "Production Stage Manager"
+      name: "Robert Downing"
+      person_id: "93998"
+    - role: "Stage Manager"
+      name: "Jerry Adler"
+      person_id: "54877"
   orchestra: []
   replacements: []
 box_office:
@@ -367,11 +516,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -407,6 +554,7 @@ Seventeen is a 1951 American musical that debuted in the United States starring 
 | --- | --- |
 | Opened | 1951-06-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-11-24 |
 | Performances | 182 |
 | Intermissions | 1 |
@@ -426,8 +574,10 @@ No pre-Broadway engagement recorded.
 | Charlie | Jim Moore |
 | Charlie | Jim Moore |
 | Darrell | Darrell Notara |
+| Dave | William Reilly |
 | Dave | Bill Reilly |
 | Don | Bob Bakanic |
+| Don | Robert Bakanic |
 | Emmie | Helen Wood |
 | Genesis | Maurice Ellis |
 | George Crooper | Harrison Muller |
@@ -443,8 +593,10 @@ No pre-Broadway engagement recorded.
 | May Parcher | Ellen McCown |
 | Mr. Baxter | Frank Albertson |
 | Mr. Genesis | Alonzo Bosan |
+| Mr. Genesis | Alonzo Bozan |
 | Mr. Parcher | Al McGranary |
 | Mr. Parcher | Calder |
+| Mr. Parcher | King Calder |
 | Mrs. Baxter | Doris Dalton |
 | Mrs. Parcher | Penny Bancroft |
 | Nan | Joan Bowman |
@@ -452,7 +604,9 @@ No pre-Broadway engagement recorded.
 | Singer | Stan Grover |
 | Singer | Bill Nuss |
 | Singer | Jenne Shea |
+| Singer with the Orchestra | Stan Grover |
 | Singer with the Orchestra | Dorothy Manko |
+| Singer with the Orchestra | Henry F Lawrence |
 | Singer with the Orchestra | Henry Lawrence |
 | Singer with the Orchestra | Jeanne Shea |
 | Singer with the Orchestra | Margaret Baxter |
@@ -465,12 +619,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alternate Dancer | Greg O'Brien | Understudy/Swing |
+| Emmie | Carol Cole | Understudy/Swing |
+| Genesis; Mr. Genesis | Joseph James | Understudy/Swing |
+| Jane Baxter | Rochelle Enker | Understudy/Swing |
+| Joe Bullitt | Richard France | Understudy/Swing |
+| Johnnie Watson | Jim Moore | Understudy/Swing |
+| Lola Pratt; May Parcher | Paula Stewart | Understudy/Swing |
+| Mr. Baxter; Mr. Parcher | Al McGranary | Understudy/Swing |
+| Mrs. Baxter | Penny Bancroft | Understudy/Swing |
+| Willie Baxter | Dick Kallman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Arrangements | Crane Calder |
+| Dance Musical Arrangements | Jesse Meeker |
+| Lyricist | Kim Gannon |
+| Musical Director | Vincent Travers |
 | dance music arranger | Jess Meeker |
 | music arranger | Ted Royal |
 | vocal music arranger | Crane Calder |
@@ -479,6 +652,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Hassard Short |
 | choreographer | Dania Krupska |
 | director | Hassard Short |
 | director (book) | Richard Whorf |
@@ -487,12 +661,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Ffolkes |
+| Lighting Design | Hassard Short |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Nick Holde |
+| Press Representative | Frank Goodman, Richard Maney |
+| Producer | Bernie Foyer, Milton Berle, Sammy Lambert |
 | general manager | Nick Holde |
 | press representative | Richard Maney |
 
@@ -500,6 +680,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Downing |
+| Stage Manager | Jerry Adler |
 | production stage manager | Robert Downing |
 | stage manager | Jerry Adler |
 
@@ -511,6 +693,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Ffolkes | Frank Thompson |
+| Based on the Novel | Booth Tarkington |
+| Book | Sally Benson |
+| Book Direction | Richard Whorf |
+| Dance Captain | Richard France |
+| Dances and Musical Numbers | Dania Krupska |
+| Music | Walter Kent |
+| Music Arrangements | Ted Royal |
+| Musical Contractor | Jack Maisell |
 | assistant to miss krupska | Rex Cooper |
 | assistant to mr. chaney | Melvin Bourne |
 | assistant to mr. ffolkes | Frank Thompson |
@@ -540,7 +731,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -548,7 +738,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

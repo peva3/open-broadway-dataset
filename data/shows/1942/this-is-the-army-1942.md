@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1942-07-04"
       end: "1942-09-26"
@@ -429,6 +429,167 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Sgt. Arthur Steiner"
+      person_id: "pbp-sgtarthursteiner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pvt. Belmonte Cristiani"
+      person_id: "pbp-pvtbelmontecristiani"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pvt. Claude Watson"
+      person_id: "pbp-pvtclaudewatson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joe Cook"
+      person_id: "56279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pvt. Howard Brooks"
+      person_id: "pbp-pvthowardbrooks"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cpl. James A. Cross"
+      person_id: "pbp-cpljamesacross"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sgt. John Mendes"
+      person_id: "pbp-sgtjohnmendes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pvt. Jules Oshins"
+      person_id: "pbp-pvtjulesoshins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pvt. Juss Addiss"
+      person_id: "pbp-pvtjussaddiss"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pvt. Larry Weeks"
+      person_id: "pbp-pvtlarryweeks"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pvt. Leonard Berchman"
+      person_id: "pbp-pvtleonardberchman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pvt. Louis de Milhau"
+      person_id: "pbp-pvtlouisdemilhau"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James MacColl"
+      person_id: "51846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Fredric N Kelly"
+      person_id: "37124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gene Nelson"
+      person_id: "37999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pvt. Pinkie Mitchell"
+      person_id: "pbp-pvtpinkiemitchell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pvt. Ralph Margelssen"
+      person_id: "pbp-pvtralphmargelssen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pvt. Ray Goss"
+      person_id: "pbp-pvtraygoss"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pvt. Robert Kinne"
+      person_id: "pbp-pvtrobertkinne"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pvt. Samuel Carr"
+      person_id: "pbp-pvtsamuelcarr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pvt. Stewart Churchill"
+      person_id: "pbp-pvtstewartchurchill"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pvt. William Pillich"
+      person_id: "pbp-pvtwilliampillich"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pvt. William Wykoff"
+      person_id: "pbp-pvtwilliamwykoff"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -441,11 +602,38 @@ people:
       role: "musical director"
       name: "Milton Rosenstock"
       person_id: "80129"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "direction"
+      role: "Director"
+      name: "Ezra Stone"
+      person_id: "99419"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Nelson Barclift"
+      person_id: "84386"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Sidney"
+      person_id: "99439"
     - department: "design"
       role: "scenic designer"
       name: "John Koenig"
       person_id: "90520"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Koenig"
+      person_id: "90520"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Koenig"
+      person_id: "90520"
+  producers:
+    - role: "Producer"
+      name: "Uncle Sam"
+      person_id: "pbp-unclesam"
   crew: []
   orchestra: []
   replacements: []
@@ -506,7 +694,7 @@ sources:
 
 # This Is the Army
 
-*Original revue · opened 04 July 1942 at the Broadway Theatre (Broadway), New York*
+*Original revue · opened 04 July 1942 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -519,11 +707,12 @@ The movie stars George Murphy, Joan Leslie, George Tobias, Ronald Reagan and Ala
 | --- | --- |
 | Opened | 1942-07-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-09-26 |
 | Performances | 113 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -546,12 +735,16 @@ No pre-Broadway engagement recorded.
 | Performer | Earl Oxford |
 | Performer | Eugene Leander Berg |
 | Performer | Fred Kelly |
+| Performer | Fredric N Kelly |
 | Performer | Gary Merrill |
+| Performer | Gene Nelson |
 | Performer | Hank Henry |
 | Performer | Hayden Rorke |
 | Performer | Irving Berlin |
+| Performer | James MacColl |
 | Performer | James McColl |
 | Performer | Joe Bush |
+| Performer | Joe Cook |
 | Performer | Joe Cook Jr. |
 | Performer | Arthur Atkins |
 | Performer | Louis Salmon |
@@ -585,6 +778,25 @@ No pre-Broadway engagement recorded.
 | Performer | Ezra Stone |
 | Performer | John Mendes |
 | Performer | Robert Sidney |
+| Performer | Cpl. James A. Cross |
+| Performer | Pvt. Belmonte Cristiani |
+| Performer | Pvt. Claude Watson |
+| Performer | Pvt. Howard Brooks |
+| Performer | Pvt. Jules Oshins |
+| Performer | Pvt. Juss Addiss |
+| Performer | Pvt. Larry Weeks |
+| Performer | Pvt. Leonard Berchman |
+| Performer | Pvt. Louis de Milhau |
+| Performer | Pvt. Pinkie Mitchell |
+| Performer | Pvt. Ralph Margelssen |
+| Performer | Pvt. Ray Goss |
+| Performer | Pvt. Robert Kinne |
+| Performer | Pvt. Samuel Carr |
+| Performer | Pvt. Stewart Churchill |
+| Performer | Pvt. William Pillich |
+| Performer | Pvt. William Wykoff |
+| Performer | Sgt. Arthur Steiner |
+| Performer | Sgt. John Mendes |
 | Yip, Yip, Yaphanker | Dan Healy |
 | Yip, Yip, Yaphanker | Harold J Kennedy |
 | Yip, Yip, Yaphanker | Jack Riano |
@@ -598,26 +810,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Milton Rosenstock |
 | composer | Irving Berlin |
 | musical director | Milton Rosenstock |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Nelson Barclift, Robert Sidney |
+| Director | Ezra Stone |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Koenig |
+| Scenic Design | John Koenig |
 | scenic designer | John Koenig |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Uncle Sam |
 
 ## Stage Crew
 
@@ -631,6 +855,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Direction | Joshua Logan |
+| Book | Irving Berlin, James MacColl |
+| Dialogue for Minstrel Show | Pfc. Richard Burdick, Pvt. Jack Mendelsohn, Pvt. Tom McDonnell |
+| Lyrics | Irving Berlin |
+| Military Formations | Chester O'Brien |
+| Music | Irving Berlin |
+| Music Arrangements for Dances | Pvt. Melvin Pahl |
 | bookwriter | Jack Mendelsohn |
 
 ## Box Office

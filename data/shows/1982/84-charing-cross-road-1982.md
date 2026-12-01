@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-11-24"
   opening: "1982-12-07"
   closing: "1983-02-27"
 counts:
-  previews: null
+  previews: 15
   performances: 96
   intermissions: 0
 runtime_minutes: null
@@ -100,12 +100,47 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Maxine Stuart; Megan Wells"
+      performer: "Jo Henderson"
+      person_id: "55759"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Frank Doel"
+      performer: "Miller Lide"
+      person_id: "79962"
+      covers: null
+      start: null
+      end: null
+    - character: "Cecily Farr; Maxine Stuart; Megan Wells"
+      performer: "Etain O'Malley"
+      person_id: "31908"
+      covers: null
+      start: null
+      end: null
+    - character: "Helene Hanff"
+      performer: "Elizabeth Perry"
+      person_id: "29716"
+      covers: null
+      start: null
+      end: null
+    - character: "William Humphries"
+      performer: "Thomas Nahrwold"
+      person_id: "104675"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "James Roose Evans"
+      person_id: "52102"
+    - department: "direction"
+      role: "Director"
       name: "James Roose Evans"
       person_id: "52102"
     - department: "design"
@@ -124,6 +159,26 @@ people:
       role: "assistant lighting designer"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Rosaria Sinisi"
+      person_id: "96022"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer"
       name: "Cynthia Wood"
@@ -131,6 +186,18 @@ people:
     - role: "producer (co-producer)"
       name: "Roy A Somlyo"
       person_id: "96474"
+    - role: "Co-Producer"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "Producer"
+      name: "Cynthia Wood"
+      person_id: "20244"
   crew:
     - role: "stage manager"
       name: "Christopher A Cohen"
@@ -138,6 +205,12 @@ people:
     - role: "production stage manager"
       name: "Robert L Borod"
       person_id: "94362"
+    - role: "Production Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Stage Manager"
+      name: "Christopher Cohen"
+      person_id: "18041"
   orchestra: []
   replacements: []
 box_office:
@@ -169,11 +242,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -208,7 +278,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1982-12-07 |
-| Previewed from | — |
+| Previewed from | 1982-11-24 |
+| Previews | 15 |
 | Closed | 1983-02-27 |
 | Performances | 96 |
 | Intermissions | 0 |
@@ -233,13 +304,23 @@ No pre-Broadway engagement recorded.
 | Joan Todd | Etain O'Malley |
 | Matthew | Thomas Nahrwold |
 | Maxine Stuart | Jo Henderson |
+| Maxine Stuart; Megan Wells | Jo Henderson |
 | William Humphries | Mark Chamberlin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cecily Farr; Maxine Stuart; Megan Wells | Etain O'Malley | Understudy/Swing |
+| Frank Doel | Miller Lide | Understudy/Swing |
+| Helene Hanff | Elizabeth Perry | Understudy/Swing |
+| William Humphries | Thomas Nahrwold | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -249,12 +330,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Roose Evans |
 | director | James Roose Evans |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Susan A White |
+| Assistant Scenic Design | Rosaria Sinisi |
+| Costume Design | Pearl Somner |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | Oliver Smith |
 | assistant lighting designer | Susan A White |
 | costume designer | Pearl Somner |
 | lighting designer | Marc B Weiss |
@@ -264,6 +351,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Scott H. Mauro |
+| Assistant Company Manager | Jodi Moss |
+| Casting | Fran Kumin, Meg Simon |
+| Co-Producer | Roy A Somlyo |
+| Company Manager | Charles Willard |
+| General Manager | Roy A Somlyo |
+| Press Representative | David Roggensack |
+| Producer | Alexander H Cohen, Cynthia Wood, Hildy Parks |
 | advertising | Scott Mauro |
 | assistant company manager | Jodi Moss |
 | casting | Meg Simon |
@@ -276,6 +371,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert L Borod |
+| Stage Manager | Christopher Cohen |
 | production stage manager | Robert L Borod |
 | stage manager | Christopher A Cohen |
 
@@ -287,6 +384,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | James Roose Evans |
+| First Produced in July 1981 at | Salisbury Playhouse |
+| Presented in Association with | Michael Redington |
+| Public Relations | Merle Debuskey Associates |
+| Technical Coordinator | Arthur P Siccardi |
+| Writer | Helene Hanff |
 | playwright | Helene Hanff |
 | production associate | Seymour Herscher |
 | public relations | Merle Debuskey Associates |
@@ -311,8 +414,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -320,7 +421,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

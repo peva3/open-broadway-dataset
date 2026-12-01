@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-11-12"
   opening: "1998-12-17"
   closing: "1999-02-28"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1998-12-17"
       end: "1999-02-28"
@@ -303,7 +303,245 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Floyd MacDaniel; Luther Rosser"
+      performer: "JB Adams"
+      person_id: "49851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Roan; Old Soldier"
+      performer: "Don Chastain"
+      person_id: "23925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fiddlin' John; Young Soldier"
+      performer: "Jeff Edgerton"
+      person_id: "54168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse; Ensemble"
+      performer: "Adinah Alexander"
+      person_id: "1096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monteen; Ensemble"
+      performer: "Abbi Hutcherson"
+      person_id: "519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Ivey; Ensemble"
+      performer: "Tad Ingram"
+      person_id: "102922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Essie; Ensemble"
+      performer: "Emily Klein"
+      person_id: "30728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angela; Ensemble"
+      performer: "Angela Lockett"
+      person_id: "4965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riley; Ensemble"
+      performer: "JC Montgomery"
+      person_id: "49877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iola Stover; Ensemble"
+      performer: "Brooke Sunny Moriber"
+      person_id: "13076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prison Guard; Ensemble"
+      performer: "Randy Redd"
+      person_id: "91389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. N. Starnes; Ensemble"
+      performer: "Peter Samuel"
+      person_id: "89412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lizzie Phagan; Ensemble"
+      performer: "Robin Skye"
+      person_id: "95178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aide; Mr. Peavy; Ensemble"
+      performer: "Don Stephenson"
+      person_id: "24111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally Slaton; Ensemble"
+      performer: "Anne Torsiglieri"
+      person_id: "5934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant; Ensemble"
+      performer: "Melanie Vaughan"
+      person_id: "78051"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Rob Ashford"
+      person_id: "93578"
+      covers: null
+      start: null
+      end: null
+    - character: "Aide; Ensemble; Fiddlin' John; Frankie Epps; Mr. Peavy; Prison Guard; Young Soldier"
+      performer: "Will Gartshore"
+      person_id: "109956"
+      covers: null
+      start: null
+      end: null
+    - character: "Britt Craig; Fiddlin' John; Frankie Epps; Young Soldier"
+      performer: "Randy Redd"
+      person_id: "91389"
+      covers: null
+      start: null
+      end: null
+    - character: "Governor Slaton; Hugh Dorsey; Judge Roan; Old Soldier; Tom Watson"
+      performer: "Peter Samuel"
+      person_id: "89412"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Roan; Luther Rosser; Old Soldier"
+      performer: "Tad Ingram"
+      person_id: "102922"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucille Frank"
+      performer: "Jessica Molaskey"
+      person_id: "55184"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucille Frank"
+      performer: "Anne Torsiglieri"
+      person_id: "5934"
+      covers: null
+      start: null
+      end: null
+    - character: "Governor Slaton; Hugh Dorsey; Leo Frank; Tom Watson"
+      performer: "Don Stephenson"
+      person_id: "24111"
+      covers: null
+      start: null
+      end: null
+    - character: "Britt Craig; Leo Frank"
+      performer: "Jeff Edgerton"
+      person_id: "54168"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Slaton"
+      performer: "Robin Skye"
+      person_id: "95178"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Slaton"
+      performer: "Diana Brownstone"
+      person_id: "23253"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Phagan"
+      performer: "Brooke Sunny Moriber"
+      person_id: "13076"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Phagan"
+      performer: "Abbi Hutcherson"
+      person_id: "519"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim Conley; Newt Lee"
+      performer: "JC Montgomery"
+      person_id: "49877"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim Conley; Newt Lee; Riley"
+      performer: "Duane Boutté"
+      person_id: "25857"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Phagan"
+      performer: "Adinah Alexander"
+      person_id: "1096"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Phagan"
+      performer: "Melanie Vaughan"
+      person_id: "78051"
+      covers: null
+      start: null
+      end: null
+    - character: "Angela"
+      performer: "Thursday Farrar"
+      person_id: "104863"
+      covers: null
+      start: null
+      end: null
+    - character: "Aide; Ensemble; J. N. Starnes; Luther Rosser; Mr. Peavy; Officer Ivey"
+      performer: "Joel Robertson"
+      person_id: "56606"
+      covers: null
+      start: null
+      end: null
+    - character: "Assistant; Ensemble; Essie; Iola Stover; Lizzie Phagan; Monteen; Nurse"
+      performer: "Megan McGinnis"
+      person_id: "77965"
+      covers: null
+      start: null
+      end: null
+    - character: "Assistant; Ensemble; Lizzie Phagan; Nurse"
+      performer: "Wysandria Woolsey"
+      person_id: "112178"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -319,6 +557,30 @@ people:
       role: "composer"
       name: "Jason Robert Brown"
       person_id: "53182"
+    - department: "music"
+      role: "Musical Director"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "Conductor"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Henry Aronson"
+      person_id: "45987"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Jason Robert Brown"
+      person_id: "53182"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Eric Stern"
+      person_id: "31258"
     - department: "direction"
       role: "assistant to the director"
       name: "Brad Rouse"
@@ -339,6 +601,38 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Rob Ashford"
+      person_id: "93578"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Mark Simon"
+      person_id: "74804"
+    - department: "direction"
+      role: "LCT Director of Marketing & Special Projects"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
+    - department: "direction"
+      role: "Livent (U.S.) Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
     - department: "design"
       role: "lighting designer"
       name: "Howell Binkley"
@@ -359,6 +653,54 @@ people:
       role: "scenic designer"
       name: "Riccardo Hernandez"
       person_id: "92430"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judith Dolan"
+      person_id: "60683"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Wigs and Hairstyles"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Chad McArver"
+      person_id: "15773"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Kurt Fischer"
+      person_id: "64212"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sheila Kehoe"
+      person_id: "pbp-sheilakehoe"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Cherie Trotter"
+      person_id: "17478"
+    - department: "design"
+      role: "Livent (U.S.) Chairman & Chief Executive Officer"
+      name: "Roy Furman"
+      person_id: "96532"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -369,6 +711,18 @@ people:
     - role: "producer (in association with)"
       name: "\"U.S.\" Livent Inc."
       person_id: "68119"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Livent (U.S.) Senior Producer"
+      name: "Marty Bell"
+      person_id: "pbp-martybell"
+    - role: "LCT Musical Theatre Associate Producer"
+      name: "Ira Weitzman"
+      person_id: "48377"
   crew:
     - role: "production stage manager"
       name: "Clayton Phillips"
@@ -377,6 +731,21 @@ people:
       name: "Jeff Hamlin"
       person_id: "54180"
     - role: "assistant stage manager"
+      name: "Joshua Halperin"
+      person_id: "60355"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "LCT Assistant Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "Production Stage Manager"
+      name: "Clayton Phillips"
+      person_id: "18938"
+    - role: "Assistant Stage Manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+    - role: "Assistant Stage Manager"
       name: "Joshua Halperin"
       person_id: "60355"
   orchestra:
@@ -423,6 +792,82 @@ people:
     - instrument: "tenor trombone"
       performer: "Vernon Post"
       person_id: "107013"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Henry Aronson"
+      person_id: "45987"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Carter"
+      person_id: "98701"
+      chair: null
+    - instrument: "Cello"
+      performer: "Chungsun Kim"
+      person_id: "18241"
+      chair: null
+    - instrument: "Drums"
+      performer: "Tom Partington"
+      person_id: "105551"
+      chair: null
+    - instrument: "Rehearsal Percussionist"
+      performer: "Tom Partington"
+      person_id: "105551"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Jill Williamson"
+      person_id: "55417"
+      chair: null
+    - instrument: "French Horn"
+      performer: "John David Smith"
+      person_id: "pbp-johndavidsmith"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jack Cavari"
+      person_id: "50133"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Dean Thomas"
+      person_id: "22599"
+      chair: null
+    - instrument: "String Bass/Tuba"
+      performer: "Ronald Raffio"
+      person_id: "95798"
+      chair: null
+    - instrument: "Tenor Trombone"
+      performer: "Vernon Post"
+      person_id: "107013"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Alex Holton"
+      person_id: "2497"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Terry Szor"
+      person_id: "103587"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Karen Milne"
+      person_id: "pbp-karenmilne"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Mia Wu"
+      person_id: "78390"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Chuck Wilson"
+      person_id: "18236"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Ed Matthew"
+      person_id: "pbp-edmatthew"
       chair: null
   replacements: []
 box_office:
@@ -668,11 +1113,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -698,7 +1141,7 @@ sources:
 
 # Parade
 
-*Original musical · opened 17 December 1998 at the Vivian Beaumont Theatre, New York*
+*Original musical · opened 17 December 1998 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -710,12 +1153,13 @@ The musical premiered on Broadway in December 1998 and won Tony Awards for Best 
 | Field | Value |
 | --- | --- |
 | Opened | 1998-12-17 |
-| Previewed from | — |
+| Previewed from | 1998-11-12 |
+| Previews | unknown |
 | Closed | 1999-02-28 |
 | Performances | 85 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -727,6 +1171,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aide | Don Stephenson |
+| Aide; Mr. Peavy; Ensemble | Don Stephenson |
+| Angela; Ensemble | Angela Lockett |
+| Assistant; Ensemble | Melanie Vaughan |
 | Britt Craig | Evan Pappas |
 | Ensemble | Thursday Farrar |
 | Ensemble | Will Gartshore |
@@ -744,25 +1191,38 @@ No pre-Broadway engagement recorded.
 | Ensemble | Peter Samuel |
 | Ensemble | Randy Redd |
 | Essie | Emily Klein |
+| Essie; Ensemble | Emily Klein |
+| Fiddlin' John; Young Soldier | Jeff Edgerton |
 | Floyd MacDaniel | J B Adams |
 | Floyd MacDaniel/Luther Rosser | JB Adams |
+| Floyd MacDaniel; Luther Rosser | JB Adams |
 | Frankie Epps | Kirk McDonald |
 | Governor Slaton | John Hickok |
 | Hugh Dorsey | "ii" Tom Watson |
 | Hugh Dorsey | Herndon Lackey |
 | Iola Stover | Brooke Sunny Moriber |
+| Iola Stover; Ensemble | Brooke Sunny Moriber |
+| J. N. Starnes; Ensemble | Peter Samuel |
 | Jim Conley | Rufus Bonds Jr. |
+| Judge Roan; Old Soldier | Don Chastain |
 | Leo Frank | Brent Carver |
 | Lizzie Phagan | Robin Skye |
+| Lizzie Phagan; Ensemble | Robin Skye |
 | Lucille Frank | Carolee Carmello |
 | Mary Phagan | Christy Carlson Romano |
+| Monteen; Ensemble | Abbi Hutcherson |
 | Mrs. Phagan | Jessica Molaskey |
 | Newt Lee | Ray Aranha |
 | Nurse | Adinah Alexander |
+| Nurse; Ensemble | Adinah Alexander |
 | Officer Ivey | Tad Ingram |
+| Officer Ivey; Ensemble | Tad Ingram |
 | Old Soldier/Judge Roan | Don Chastain |
 | Performer | Rob Ashford |
+| Prison Guard; Ensemble | Randy Redd |
+| Riley; Ensemble | JC Montgomery |
 | Sally Slaton | Anne Torsiglieri |
+| Sally Slaton; Ensemble | Anne Torsiglieri |
 | Tom Watson | John Leslie Wolfe |
 | Young Soldier | Jeff Edgerton |
 
@@ -770,12 +1230,44 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aide; Ensemble; Fiddlin' John; Frankie Epps; Mr. Peavy; Prison Guard; Young Soldier | Will Gartshore | Understudy/Swing |
+| Aide; Ensemble; J. N. Starnes; Luther Rosser; Mr. Peavy; Officer Ivey | Joel Robertson | Understudy/Swing |
+| Angela | Thursday Farrar | Understudy/Swing |
+| Assistant; Ensemble; Essie; Iola Stover; Lizzie Phagan; Monteen; Nurse | Megan McGinnis | Understudy/Swing |
+| Assistant; Ensemble; Lizzie Phagan; Nurse | Wysandria Woolsey | Understudy/Swing |
+| Britt Craig; Fiddlin' John; Frankie Epps; Young Soldier | Randy Redd | Understudy/Swing |
+| Britt Craig; Leo Frank | Jeff Edgerton | Understudy/Swing |
+| Governor Slaton; Hugh Dorsey; Judge Roan; Old Soldier; Tom Watson | Peter Samuel | Understudy/Swing |
+| Governor Slaton; Hugh Dorsey; Leo Frank; Tom Watson | Don Stephenson | Understudy/Swing |
+| Jim Conley; Newt Lee | JC Montgomery | Understudy/Swing |
+| Jim Conley; Newt Lee; Riley | Duane Boutté | Understudy/Swing |
+| Judge Roan; Luther Rosser; Old Soldier | Tad Ingram | Understudy/Swing |
+| Lucille Frank | Jessica Molaskey | Understudy/Swing |
+| Lucille Frank | Anne Torsiglieri | Understudy/Swing |
+| Mary Phagan | Brooke Sunny Moriber | Understudy/Swing |
+| Mary Phagan | Abbi Hutcherson | Understudy/Swing |
+| Mrs. Phagan | Adinah Alexander | Understudy/Swing |
+| Mrs. Phagan | Melanie Vaughan | Understudy/Swing |
+| Sally Slaton | Diana Brownstone | Understudy/Swing |
+| Sally Slaton | Robin Skye | Understudy/Swing |
+| Swing | Rob Ashford | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Jason Robert Brown |
+| Associate Conductor | Henry Aronson |
+| Conductor | Eric Stern |
+| Music Orchestrator | Don Sebesky |
+| Musical Director | Eric Stern |
+| Musical Supervisor | Eric Stern |
 | composer | Jason Robert Brown |
 | musical director | Eric Stern |
 | orchestrator | Don Sebesky |
@@ -784,6 +1276,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Rob Ashford |
+| Casting Director | Mark Simon |
+| Choreographer | Patricia Birch |
+| Director | Harold Prince |
+| LCT Artistic Director | Andre Bishop |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing & Special Projects | Thomas Cott |
+| Livent (U.S.) Artistic Director | Todd Haimes |
 | assistant to the director | Brad Rouse |
 | choreographer | Patricia Birch |
 | director | Harold Prince |
@@ -794,6 +1294,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Cherie Trotter, Sheila Kehoe |
+| Assistant Scenic Design | Paul Weimer |
+| Associate Lighting Design | Chad McArver |
+| Associate Sound Design | Kurt Fischer, Peter Hylenski |
+| Costume Design | Judith Dolan |
+| Lighting Design | Howell Binkley |
+| Livent (U.S.) Chairman & Chief Executive Officer | Roy Furman |
+| Scenic Design | Riccardo Hernandez |
+| Sound Design | Jonathan Deans |
+| Wigs and Hairstyles | Paul Huntley |
 | costume designer | Judith Dolan |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Howell Binkley |
@@ -804,6 +1314,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Assistant Company Manager | M. Asher Richelli |
+| Assistant General Manager | Andrew Flatt |
+| Company Manager | Mala Yee Mosher |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Musical Theatre Associate Producer | Ira Weitzman |
+| Livent (U.S.) Senior Producer | Marty Bell |
+| Producer | Lincoln Center Theater |
+| Senior Vice President, Casting & Creative Development | Beth Russell |
 | advertising | Russek Advertising |
 | casting | Mark Simon |
 | company manager | Mala Mosher |
@@ -817,6 +1338,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joshua Halperin, Lisa Dawn Cave |
+| LCT Assistant Production Manager | Paul Smithyman |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Clayton Phillips |
 | assistant stage manager | Joshua Halperin |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Clayton Phillips |
@@ -825,6 +1350,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Cello | Chungsun Kim, Sarah Carter |
+| Drums | Tom Partington |
+| French Horn | Jill Williamson, John David Smith |
+| Guitar | Jack Cavari |
+| Keyboards | Henry Aronson |
+| Percussion | Dean Thomas |
+| Rehearsal Percussionist | Tom Partington |
+| String Bass/Tuba | Ronald Raffio |
+| Tenor Trombone | Vernon Post |
+| Trumpet | Alex Holton, Terry Szor |
+| Violin/Viola | Karen Milne, Mia Wu |
+| Woodwinds | Chuck Wilson, Ed Matthew, Mark Thrasher, Rick Heckman |
 | cello | Chungsun Kim |
 | drums | Tom Partington |
 | french horn | Jill Williamson |
@@ -841,6 +1378,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Harold Prince | Brad Rouse |
+| Book | Alfred Uhry |
+| Co-Conceiver | Harold Prince |
+| Concert Master | Rick Dolan |
+| Dance Captain | Rob Ashford |
+| Dialect Coach | Deborah Hecht |
+| Featured Songs | Lowell Mason |
+| Featured Songs with Lyrics | William Cowper |
+| LCT Dramaturg | Anne Cattaneo |
+| Lyrics | Jason Robert Brown |
+| Music | Jason Robert Brown |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | John Miller |
+| Photographer | Joan Marcus |
+| Produced in Association with | Livent, Inc. |
+| Promotions | Keith Hurd |
+| Rehearsal Pianist | David Geist |
+| Synthesizer Programmer | Bruce Samuels |
 | concert master | Rick Dolan |
 | dance captain | Rob Ashford |
 | dialect coach | Deborah Hecht |
@@ -898,12 +1453,9 @@ Leo's trial begins, presided over by Judge Roan. A hysterical crowd gathers outs
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

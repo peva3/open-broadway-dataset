@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2011-10-27"
   opening: "2011-11-20"
   closing: "2012-05-06"
 counts:
-  previews: null
+  previews: 25
   performances: 191
   intermissions: 0
 runtime_minutes: null
@@ -86,7 +86,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jeff Goldblum"
+      person_id: "54177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Zoe Lister-Jones"
+      person_id: "pbp-zoelisterjones"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Justin Long"
+      person_id: "61581"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Leonard"
+      performer: "Rocco Sisto"
+      person_id: "95228"
+      covers: null
+      start: null
+      end: null
+    - character: "Izzy; Kate"
+      performer: "Christina Pumariega"
+      person_id: "17873"
+      covers: null
+      start: null
+      end: null
+    - character: "Douglas; Martin"
+      performer: "Matthew Greer"
+      person_id: "76699"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -98,6 +137,14 @@ people:
       role: "director"
       name: "Sam Gold"
       person_id: "98086"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Gold"
+      person_id: "98086"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Portia Krieger"
+      person_id: "pbp-portiakrieger"
     - department: "design"
       role: "lighting designer"
       name: "Ben Stanton"
@@ -106,6 +153,42 @@ people:
       role: "costume designer"
       name: "David Zinn"
       person_id: "22451"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Josh Zangen"
+      person_id: "60336"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Jacob A Climer"
+      person_id: "50861"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Matthew Simonelli"
+      person_id: "pbp-matthewsimonelli"
   producers:
     - role: "associate producer"
       name: "Charles Stone"
@@ -113,7 +196,64 @@ people:
     - role: "producer"
       name: "James Spry"
       person_id: "52171"
-  crew: []
+    - role: "Executive Producer/General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Producer"
+      name: "Jeffrey Finn"
+      person_id: "54293"
+    - role: "Producer"
+      name: "Jill Furman"
+      person_id: "pbp-jillfurman"
+    - role: "Producer"
+      name: "John N. Hart Jr."
+      person_id: "58220"
+    - role: "Producer"
+      name: "Patrick Milling-Smith"
+      person_id: "pbp-patrickmillingsmith"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "David Ian"
+      person_id: "pbp-davidian"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "Amy Nauiokas"
+      person_id: "pbp-amynauiokas"
+    - role: "Producer"
+      name: "James Spry"
+      person_id: "52171"
+    - role: "Associate Producer"
+      name: "Matthew Schneider"
+      person_id: "pbp-matthewschneider"
+    - role: "Associate Producer"
+      name: "Wake Up Marconi"
+      person_id: "pbp-wakeupmarconi"
+    - role: "Associate Producer"
+      name: "Jamie Kaye-Phillips"
+      person_id: "pbp-jamiekayephillips"
+    - role: "Associate Producer"
+      name: "Charlie Stone"
+      person_id: "pbp-charliestone"
+    - role: "Associate Producer"
+      name: "Ben Limberg"
+      person_id: "pbp-benlimberg"
+  crew:
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Production Manager"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "Production Stage Manager"
+      name: "Charles Means"
+      person_id: "16737"
+    - role: "Stage Manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
   orchestra: []
   replacements: []
 box_office:
@@ -284,13 +424,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -325,7 +461,8 @@ Seminar is a play by Theresa Rebeck which premiered on Broadway in 2011.
 | Field | Value |
 | --- | --- |
 | Opened | 2011-11-20 |
-| Previewed from | — |
+| Previewed from | 2011-10-27 |
+| Previews | 25 |
 | Closed | 2012-05-06 |
 | Performances | 191 |
 | Intermissions | 0 |
@@ -349,12 +486,23 @@ No pre-Broadway engagement recorded.
 | Leonard | Alan Rickman |
 | Leonard | Rocco Sisto |
 | Martin | Hamish Linklater |
+| Unnamed role | Jeff Goldblum |
+| Unnamed role | Justin Long |
+| Unnamed role | Zoe Lister-Jones |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Douglas; Martin | Matthew Greer | Understudy/Swing |
+| Izzy; Kate | Christina Pumariega | Understudy/Swing |
+| Leonard | Rocco Sisto | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -366,12 +514,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Portia Krieger |
+| Director | Sam Gold |
 | director | Sam Gold |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Matthew Simonelli |
+| Associate Costume Designer | Jacob A Climer |
+| Associate Lighting Designer | Ken Elliott |
+| Associate Set Designer | Josh Zangen |
+| Associate Sound Designer | Alex Neumann |
+| Costume Design | David Zinn |
+| Lighting Design | Ben Stanton |
+| Scenic Design | David Zinn |
+| Sound Design | John Gromada |
 | costume designer | David Zinn |
 | lighting designer | Ben Stanton |
 
@@ -379,12 +538,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Associate Producer | Ben Limberg, Charlie Stone, Jamie Kaye-Phillips, Matthew Schneider, Wake Up Marconi |
+| Casting | David Caparelliotis, Melcap Casting |
+| Company Manager | Barbara Crompton |
+| Executive Producer/General Manager | 101 Productions, Ltd. |
+| General Press Representative | The Publicity Office |
+| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski |
+| Producer | Amy Nauiokas, David Ian, David Mirvish, James Spry, Jeffrey Finn, Jill Furman, John N. Hart Jr., Patrick Milling-Smith, Roy Furman |
 | associate producer | Charles Stone |
 | producer | James Spry |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Peter Fulbright, Tech Production Services, Inc. |
+| Production Stage Manager | Charles Means |
+| Stage Manager | Lisa Buxbaum |
 
 ## Orchestra
 
@@ -394,6 +565,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Music | John Gromada |
+| Photographer | Jeremy Daniel |
+| Playwright | Theresa Rebeck |
 | playwright | Theresa Rebeck |
 
 ## Box Office
@@ -427,15 +601,10 @@ Set in present-day New York City, Seminar follows four young writers — Kate, M
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

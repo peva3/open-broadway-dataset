@@ -72,7 +72,79 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Kate Jerome"
+      performer: "Laurie Metcalf"
+      person_id: "65196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Jerome"
+      performer: "Dennis Boutsikaris"
+      person_id: "23006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley Jerome"
+      performer: "Santino Fontana"
+      person_id: "98588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blanche Morton-Gross"
+      performer: "Jessica Hecht"
+      person_id: "55166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adult Eugene Morris Jerome"
+      performer: "Josh Grisetti"
+      person_id: "60304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Epstein"
+      performer: "Allan Miller"
+      person_id: "3698"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jack Jerome"
+      performer: "Adam Grupper"
+      person_id: "783"
+      covers: null
+      start: null
+      end: null
+    - character: "Stanley Jerome"
+      performer: "Jürgen Hooper"
+      person_id: "pbp-jurgenhooper"
+      covers: null
+      start: null
+      end: null
+    - character: "Blanche"
+      performer: "Finnerty Steeves"
+      person_id: "pbp-finnertysteeves"
+      covers: null
+      start: null
+      end: null
+    - character: "Adult Eugene Morris Jerome"
+      performer: "Ari Brand"
+      person_id: "pbp-aribrand"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben Epstein"
+      performer: "Herbert Rubens"
+      person_id: "46708"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -80,6 +152,14 @@ people:
       role: "director"
       name: "David Cromer"
       person_id: "21645"
+    - department: "direction"
+      role: "Director"
+      name: "David Cromer"
+      person_id: "21645"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Michael Padden"
+      person_id: "79042"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -96,14 +176,94 @@ people:
       role: "sound designer"
       name: "Joshua Schmidt"
       person_id: "60371"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Josh Schmidt"
+      person_id: "60326"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Jennifer Moeller"
+      person_id: "54570"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Peter Hoerburger"
+      person_id: "89225"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Stollings"
+      person_id: "22320"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "David Koch"
+      person_id: "21925"
   producers:
     - role: "producer"
       name: "Ben Sprecher"
       person_id: "9303"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Ira Pittelman"
+      person_id: "48369"
+    - role: "Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Ben Sprecher"
+      person_id: "9303"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Scott Landis"
+      person_id: "99011"
+    - role: "Associate Producer"
+      name: "Sheila Steinberg"
+      person_id: "pbp-sheilasteinberg"
   crew:
     - role: "production stage manager"
       name: "Barclay Stiff"
       person_id: "8440"
+    - role: "Stage Manager"
+      name: "Brandon Kahn"
+      person_id: "12658"
   orchestra: []
   replacements: []
 box_office:
@@ -135,10 +295,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -174,6 +333,7 @@ Broadway Bound is a semi-autobiographical play by Neil Simon. It is the last cha
 | --- | --- |
 | Opened | 2009-12-10 |
 | Previewed from | 2009-11-18 |
+| Previews | unknown |
 | Closed | 2009-11-18 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -189,18 +349,34 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Adult Eugene Morris Jerome | Josh Grisetti |
 | Ben | Allan Miller |
+| Ben Epstein | Allan Miller |
 | Blanche | Jessica Hecht |
+| Blanche Morton-Gross | Jessica Hecht |
 | Eugene | Josh Grisetti |
 | Jack | Dennis Boutsikaris |
+| Jack Jerome | Dennis Boutsikaris |
 | Kate | Laurie Metcalf |
+| Kate Jerome | Laurie Metcalf |
 | Stanley | Santino Fontana |
+| Stanley Jerome | Santino Fontana |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adult Eugene Morris Jerome | Ari Brand | Understudy/Swing |
+| Ben Epstein | Herbert Rubens | Understudy/Swing |
+| Blanche | Finnerty Steeves | Understudy/Swing |
+| Jack Jerome | Adam Grupper | Understudy/Swing |
+| Stanley Jerome | Jürgen Hooper | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -210,12 +386,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Michael Padden |
+| Director | David Cromer |
 | director | David Cromer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Kacie Hultgren |
+| Assistant Sound Designer | David Koch |
+| Associate Costume Designer | Jennifer Moeller |
+| Associate Lighting Designer | Peter Hoerburger |
+| Associate Sound Designer | David Stollings |
+| Costume Design | Jane Greenwood |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Brian MacDevitt |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Fitz Patton, Josh Schmidt |
 | costume designer | Jane Greenwood |
 | lighting designer | Brian MacDevitt |
 | scenic designer | John Lee Beatty |
@@ -225,6 +413,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Chelsea Salyer |
+| Associate Producer | Sheila Steinberg |
+| Casting | Jack Bowdan, Jay Binder |
+| General Manager | John E Gendron |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Chris Boneau, Jim Byk, Kelly Guiod |
+| Producer | Ben Sprecher, Emanuel Azenberg, Ira Pittelman, Jeffrey A. Sine, Max Cooper, Roy Furman, Ruth Hendel, Scott Landis, Scott M. Delman, Wendy Federman |
 | advertising | Inc. Serino Coyne |
 | casting | Jay Binder |
 | general manager | Iron Man Productions |
@@ -235,6 +432,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Brandon Kahn |
 | production stage manager | Barclay Stiff |
 
 ## Orchestra
@@ -245,6 +443,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Stephen Gabis |
+| Playwright | Neil Simon |
+| Production Supervisor | Barclay Stiff |
+| Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
 | playwright | Neil Simon |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -266,7 +468,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -274,7 +476,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

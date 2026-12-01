@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-03-19"
   opening: "1993-03-30"
   closing: "1993-05-02"
 counts:
-  previews: null
+  previews: 11
   performances: 40
   intermissions: 0
 runtime_minutes: null
@@ -58,12 +58,29 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lyman's Dog"
+      performer: "D' art"
+      person_id: "pbp-dart"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Geneva"
+      performer: "Pamela Dunlap"
+      person_id: "86628"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Peter Kater"
+      person_id: "89264"
+    - department: "music"
+      role: "Incidental Music"
       name: "Peter Kater"
       person_id: "89264"
     - department: "direction"
@@ -72,6 +89,14 @@ people:
       person_id: "75007"
     - department: "direction"
       role: "fight director"
+      name: "Nels Hennum"
+      person_id: "84383"
+    - department: "direction"
+      role: "Director"
+      name: "Marshall W Mason"
+      person_id: "75007"
+    - department: "direction"
+      role: "Fight Director"
       name: "Nels Hennum"
       person_id: "84383"
     - department: "design"
@@ -90,6 +115,26 @@ people:
       role: "sound designer"
       name: "Stewart Werner"
       person_id: "101766"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Laura Crow"
+      person_id: "64883"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Design"
+      name: "Chuck London"
+      person_id: "18221"
+    - department: "design"
+      role: "Sound Design"
+      name: "Stewart Werner"
+      person_id: "101766"
   producers:
     - role: "associate producer"
       name: "Nick Scandalios"
@@ -97,6 +142,36 @@ people:
     - role: "producer"
       name: "William P Suter"
       person_id: "111283"
+    - role: "Associate Producer"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "Producer"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
+    - role: "Producer"
+      name: "Benjamin Mordecai"
+      person_id: "9428"
+    - role: "Producer"
+      name: "Deborah D Mathews"
+      person_id: "22675"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "James D Stern"
+      person_id: "51385"
+    - role: "Producer"
+      name: "William P Suter"
+      person_id: "111283"
+    - role: "Producer"
+      name: "The Circle Repertory Company"
+      person_id: "pbp-thecirclerepertorycompany"
+    - role: "Original Producer"
+      name: "The Circle Repertory Company"
+      person_id: "pbp-thecirclerepertorycompany"
+    - role: "Associate Producer"
+      name: "Nick Scandalios"
+      person_id: "84711"
   crew:
     - role: "stage manager"
       name: "Denise Yaney"
@@ -104,6 +179,12 @@ people:
     - role: "production stage manager"
       name: "Fred Reinglas"
       person_id: "36607"
+    - role: "Production Stage Manager"
+      name: "Fred Reinglas"
+      person_id: "36607"
+    - role: "Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
   orchestra: []
   replacements: []
 box_office:
@@ -214,11 +295,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -256,7 +334,8 @@ Redwood Curtain is an American drama television film that premiered on ABC on Ap
 | Field | Value |
 | --- | --- |
 | Opened | 1993-03-30 |
-| Previewed from | — |
+| Previewed from | 1993-03-19 |
+| Previews | 11 |
 | Closed | 1993-05-02 |
 | Performances | 40 |
 | Intermissions | 0 |
@@ -276,23 +355,33 @@ No pre-Broadway engagement recorded.
 | Geneva | Pamela Dunlap |
 | Geri | Sung Yun Cho |
 | Lyman | Jeff Daniels |
+| Lyman's Dog | D' art |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Geneva | Pamela Dunlap | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Peter Kater |
 | composer (incidental music) | Peter Kater |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Marshall W Mason |
+| Fight Director | Nels Hennum |
 | director | Marshall W Mason |
 | fight director | Nels Hennum |
 
@@ -300,6 +389,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Laura Crow |
+| Lighting Design | Dennis Parichy |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Chuck London, Stewart Werner |
 | costume designer | Laura Crow |
 | lighting designer | Dennis Parichy |
 | scenic designer | John Lee Beatty |
@@ -309,6 +402,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Nick Scandalios, Susan Sampliner |
+| Casting | Meg Simon |
+| Company Manager | Susan Sampliner |
+| General Manager | Mordecai / Cole Productions |
+| Original Producer | The Circle Repertory Company |
+| Press Representative | Bill Evans |
+| Producer | Benjamin Mordecai, Deborah D Mathews, James D Stern, James M Nederlander, Robert Cole, The Circle Repertory Company, William P Suter |
 | associate producer | Nick Scandalios |
 | casting | Meg Simon |
 | company manager | Susan Sampliner |
@@ -320,6 +420,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Fred Reinglas |
+| Stage Manager | Denise Yaney |
 | production stage manager | Fred Reinglas |
 | stage manager | Denise Yaney |
 
@@ -331,6 +433,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Aurora Productions |
+| Writer | Lanford Wilson |
 | playwright | Lanford Wilson |
 | production supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -374,13 +478,9 @@ In her search for her biological father, an Amerasian piano prodigy comes to Cal
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

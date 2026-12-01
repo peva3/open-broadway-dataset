@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-04-21"
-  closing: null
+  closing: "1939-05-20"
 counts:
   previews: null
   performances: 35
@@ -22,7 +22,7 @@ venues:
     - name: "46th Street Theatre"
       city: "New York"
       start: "1939-04-21"
-      end: null
+      end: "1939-05-20"
       note: null
   pre_broadway:
     flagged: false
@@ -359,6 +359,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer; Choreographer"
+      performer: "Eva Perez Caro"
+      person_id: "32659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Elisa"
+      person_id: "pbp-elisa"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Estela"
+      person_id: "pbp-estela"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Choreographer"
+      performer: "José Fernández"
+      person_id: "60416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Author; Scene/Costume Designer"
+      performer: "Augustin Lazo"
+      person_id: "7715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Nacionale Trio"
+      person_id: "pbp-thenacionaletrio"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rene"
+      person_id: "pbp-rene"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Rolando"
+      person_id: "pbp-rolando"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Composer"
+      performer: "Tatanacho"
+      person_id: "pbp-tatanacho"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -371,6 +434,14 @@ people:
       role: "choreographer"
       name: "Gluck Sandor"
       person_id: "41175"
+    - department: "direction"
+      role: "Director"
+      name: "Celestino Gorostiza"
+      person_id: "15712"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gluck Sandor"
+      person_id: "41175"
     - department: "design"
       role: "costume designer"
       name: "Augustin Lazo"
@@ -379,7 +450,18 @@ people:
       role: "scenic designer"
       name: "Julio Castellanos"
       person_id: "61316"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Julio Castellanos"
+      person_id: "61316"
+    - department: "design"
+      role: "Costume Design"
+      name: "Augustin Lazo"
+      person_id: "7715"
+  producers:
+    - role: "Producer"
+      name: "Republic of Mexico"
+      person_id: "pbp-republicofmexico"
   crew: []
   orchestra: []
   replacements: []
@@ -416,7 +498,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -446,12 +527,13 @@ sources:
 | --- | --- |
 | Opened | 1939-04-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-05-20 |
 | Performances | 35 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | 46th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -467,6 +549,7 @@ No pre-Broadway engagement recorded.
 | Author | Miguel Barveiller |
 | Author | Octavio Barreda |
 | Author | Rafael Munoz |
+| Author; Scene/Costume Designer | Augustin Lazo |
 | Choreographer | Dick Schreurs |
 | Choreographer | Jose Fernandez |
 | Choreographer | Rafael Diaz |
@@ -478,6 +561,7 @@ No pre-Broadway engagement recorded.
 | Composer | Jose Rolon |
 | Composer | Jose Zabre Marroquin |
 | Composer | Luis Sandi |
+| Composer | Tatanacho |
 | Conductor | Paul Baron |
 | Performer | The Nacional Trio |
 | Performer | Tito Coral |
@@ -502,6 +586,13 @@ No pre-Broadway engagement recorded.
 | Performer | Beatriz Ramos |
 | Performer | Rafael Gutierrez |
 | Performer | Rosita Rios |
+| Performer | Elisa |
+| Performer | Estela |
+| Performer | Rene |
+| Performer | The Nacionale Trio |
+| Performer; Choreographer | Eva Perez Caro |
+| Performer; Choreographer | José Fernández |
+| Performer; Performer | Rolando |
 | Scene/Costume Designer | Carlos Merida |
 | Scene/Costume Designer | Carlos Orozco |
 | Scene/Costume Designer | Gabriel Fernandez Ledesma |
@@ -515,6 +606,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -523,6 +618,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Gluck Sandor |
+| Director | Celestino Gorostiza |
 | choreographer | Gluck Sandor |
 | director | Celestino Gorostiza |
 
@@ -530,12 +627,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Augustin Lazo |
+| Scenic Design | Julio Castellanos |
 | costume designer | Augustin Lazo |
 | scenic designer | Julio Castellanos |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Republic of Mexico |
 
 ## Stage Crew
 
@@ -567,7 +668,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

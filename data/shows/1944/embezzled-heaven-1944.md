@@ -219,12 +219,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Zdenka"
+      performer: "Madeline Gilford"
+      person_id: "pbp-madelinegilford"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "B Iden Payne"
+      person_id: "7928"
+    - department: "direction"
+      role: "Staging"
       name: "B Iden Payne"
       person_id: "7928"
     - department: "design"
@@ -235,11 +246,21 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
       name: "Edward McHugh"
       person_id: "28128"
-  orchestra: []
+    - role: "Stage Manager"
+      name: "Edward McHugh"
+      person_id: "28128"
+  orchestra:
+    - instrument: "Costume Design for Miss Barrymore, Mr. Basserman, Miss Cerf and Papal Retinue"
+      performer: "Robert Davison"
+      person_id: "93965"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -276,7 +297,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -302,6 +322,7 @@ sources:
 | --- | --- |
 | Opened | 1944-10-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-01-13 |
 | Performances | 52 |
 | Intermissions | 0 |
@@ -344,12 +365,17 @@ No pre-Broadway engagement recorded.
 | The Pope | Albert Basserman |
 | Young Mojmir | Edward Fernandez |
 | Zdenka | Madeline Lee |
+| Zdenka | Madeline Gilford |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -359,6 +385,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | B Iden Payne |
 | director (staging) | B Iden Payne |
 
 ## Design
@@ -371,6 +398,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Business Manager | Sara Greenspan |
+| Casting Assistant | Bettina Cerf |
+| Company Manager | Tom Powers |
+| General Press Representative | Alfred H Tamarin |
+| Producer | The Theatre Guild |
 | company manager | Tom Powers |
 | general press representative | Alfred H Tamarin |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -379,16 +411,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Edward McHugh |
 | stage manager | Edward McHugh |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design for Miss Barrymore, Mr. Basserman, Miss Cerf and Papal Retinue | Robert Davison |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | Franz Werfel |
+| Production Design | Stewart Chaney |
+| Writer | Ladislaus Bush Fekete, Mary Helen Fay |
 | assistant to mr. chaney | O L Raineri |
 | playwright | Mary Helen Fay |
 
@@ -412,7 +450,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

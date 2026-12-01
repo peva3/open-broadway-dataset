@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-03-25"
   opening: "1974-03-26"
   closing: "1974-04-21"
 counts:
-  previews: null
+  previews: 1
   performances: 29
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1974-03-26"
       end: "1974-04-21"
@@ -45,14 +45,32 @@ people:
       role: "director"
       name: "John Houseman"
       person_id: "57753"
+    - department: "direction"
+      role: "Director"
+      name: "John Houseman"
+      person_id: "57753"
     - department: "design"
       role: "lighting designer"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Scenic Design"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Lighting Design"
       name: "H R Poindexter"
       person_id: "42697"
   producers:
     - role: "producer"
       name: "Mike Merrick"
       person_id: "79616"
+    - role: "Producer"
+      name: "Mike Merrick"
+      person_id: "79616"
+    - role: "Producer"
+      name: "Don Gregory"
+      person_id: "23978"
   crew:
     - role: "stage manager"
       name: "Benny Baker"
@@ -60,6 +78,12 @@ people:
     - role: "production stage manager"
       name: "George Eckert"
       person_id: "38664"
+    - role: "Production Stage Manager"
+      name: "George Eckert"
+      person_id: "38664"
+    - role: "Stage Manager"
+      name: "Bernie Baker"
+      person_id: "pbp-berniebaker"
   orchestra: []
   replacements: []
 box_office:
@@ -95,7 +119,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -115,19 +138,20 @@ sources:
 
 # Clarence Darrow
 
-*Original play · opened 26 March 1974 at the Hayes Theatre, New York*
+*Original play · opened 26 March 1974 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1974-03-26 |
-| Previewed from | — |
+| Previewed from | 1974-03-25 |
+| Previews | 1 |
 | Closed | 1974-04-21 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -146,6 +170,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -154,18 +182,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Houseman |
 | director | John Houseman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | H R Poindexter |
+| Scenic Design | H R Poindexter |
 | lighting designer | H R Poindexter |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Patricia Krawitz, Seymour Krawitz |
+| Producer | Don Gregory, Mike Merrick |
 | press representative | Patricia McLean Krawitz |
 | producer | Mike Merrick |
 
@@ -173,6 +206,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | George Eckert |
+| Stage Manager | Bernie Baker |
 | production stage manager | George Eckert |
 | stage manager | Benny Baker |
 
@@ -184,6 +219,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Clarence Darrow for the Defense" | Irving Stone |
+| Writer | David W Rintels |
 | playwright | David W Rintels |
 
 ## Box Office
@@ -204,7 +241,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

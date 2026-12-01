@@ -45,10 +45,23 @@ people:
       role: "director"
       name: "Milbourne Christopher"
       person_id: "79690"
+    - department: "direction"
+      role: "Director"
+      name: "Milbourne Christopher"
+      person_id: "79690"
   producers:
     - role: "producer"
       name: "Clinton Wilder"
       person_id: "19179"
+    - role: "Producer"
+      name: "Milbourne Christopher"
+      person_id: "79690"
+    - role: "Producer"
+      name: "Clinton Wilder"
+      person_id: "19179"
+    - role: "Producer"
+      name: "Walter Fried"
+      person_id: "109066"
   crew: []
   orchestra: []
   replacements: []
@@ -114,6 +127,7 @@ sources:
 | --- | --- |
 | Opened | 1954-04-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-04-24 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -137,6 +151,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -145,6 +163,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milbourne Christopher |
 | director | Milbourne Christopher |
 
 ## Design
@@ -155,6 +174,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Clinton Wilder, Milbourne Christopher, Walter Fried |
 | producer | Clinton Wilder |
 
 ## Stage Crew

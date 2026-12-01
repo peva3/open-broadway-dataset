@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Apollo Theatre"
+      city: "New York"
+      start: "1927-09-26"
+      end: "1928-05-12"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Apollo Theatre"
-        city: "London"
-        start: "1927-09-26"
-        end: "1928-05-12"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -205,6 +205,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Society Bud; Ruth Beverly; Tiny Forsythe"
+      performer: "Suzanne Fleming"
+      person_id: "102333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Embassy Boys"
+      performer: "Messrs. Goff, Kerr and Barth"
+      person_id: "pbp-messrsgoffkerrandbarth"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Flo Brooks"
+      person_id: "33817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "His Honor, the Mayor of New York City; Police Sergeant"
+      performer: "Harry Oldridge"
+      person_id: "44281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen King"
+      performer: "Amy Rivere"
+      person_id: "4424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Doree Leslie"
+      person_id: "24572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Two-Gun\" Terry; Policeman"
+      performer: "James Scott"
+      person_id: "pbp-jamesscott"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -221,12 +270,32 @@ people:
       role: "musical director"
       name: "William Daly"
       person_id: "110464"
+    - department: "music"
+      role: "Musical Director"
+      name: "William Daly"
+      person_id: "110464"
+    - department: "music"
+      role: "Conductor"
+      name: "Maurice DePackh"
+      person_id: "77127"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Maurice DePackh"
+      person_id: "77127"
     - department: "direction"
       role: "director (staging)"
       name: "George White"
       person_id: "39604"
     - department: "direction"
       role: "director (stage director)"
+      name: "Sam Ledner"
+      person_id: "98134"
+    - department: "direction"
+      role: "Staging"
+      name: "George White"
+      person_id: "39604"
+    - department: "direction"
+      role: "Stage Director"
       name: "Sam Ledner"
       person_id: "98134"
     - department: "design"
@@ -237,9 +306,23 @@ people:
       role: "scenic designer"
       name: "William Oden Waller"
       person_id: "111263"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Oden Waller"
+      person_id: "111263"
+    - department: "design"
+      role: "Costume Design"
+      name: "Max Weldy"
+      person_id: "77436"
+  producers:
+    - role: "Producer"
+      name: "George White"
+      person_id: "39604"
   crew:
     - role: "stage manager"
+      name: "Victor Munro"
+      person_id: "107213"
+    - role: "Stage Manager"
       name: "Victor Munro"
       person_id: "107213"
   orchestra: []
@@ -273,13 +356,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -287,7 +368,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -300,7 +380,7 @@ sources:
 
 # Manhattan Mary
 
-*Original musical · opened 26 September 1927 at the Apollo Theatre, London*
+*Original musical · opened 26 September 1927 at the Apollo Theatre, New York*
 
 ## Run
 
@@ -308,37 +388,39 @@ sources:
 | --- | --- |
 | Opened | 1927-09-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1928-05-12 |
 | Performances | 264 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Apollo Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Apollo Theatre | London | 1927-09-26 | 1928-05-12 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | "Ma" Brennan | Dorothy Walters |
+| "Two-Gun" Terry; Policeman | James Scott |
 | A Dramatic Actress | Vada Alexander |
 | A Society Bud | Suzanne Fleming |
+| A Society Bud; Ruth Beverly; Tiny Forsythe | Suzanne Fleming |
 | Al | Sam Ledner |
 | Bob Sterling | Harland Dixon |
 | Crickets | Ed Wynn |
 | Diana Day | Mary Farley |
 | Embassy Boys | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Embassy Boys | Messrs. Goff, Kerr and Barth |
 | Fritzie DeVere | Doree Leslie |
 | Helen King | Amy Revere |
+| Helen King | Amy Rivere |
 | Himself | George White |
 | His Honor, the Mayor of New York City | Harry Oldridge |
+| His Honor, the Mayor of New York City; Police Sergeant | Harry Oldridge |
 | Jimmy Moore | Paul Frawley |
 | M. Max Duval | Marcel Rousseau |
 | Mary Brennan | Ona Munson |
@@ -351,6 +433,8 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Show Girl | Adele Smith |
 | Themselves | McCarthy Sisters |
 | Themselves | Scott Sisters |
+| Unnamed role | Doree Leslie |
+| Unnamed role | Flo Brooks |
 | Viola Fay | Mae Clark |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -359,10 +443,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Maurice DePackh |
+| Music Orchestrations | Maurice DePackh |
+| Musical Director | William Daly |
 | conductor | Maurice De Packh |
 | lyricist | BG DeSylva |
 | musical director | William Daly |
@@ -371,6 +462,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Director | Sam Ledner |
+| Staging | George White |
 | director (stage director) | Sam Ledner |
 | director (staging) | George White |
 
@@ -378,6 +471,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Max Weldy |
+| Scenic Design | William Oden Waller |
 | costume designer | Max Weldy |
 | scenic designer | William Oden Waller |
 
@@ -385,6 +480,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press | Ben F Holzman, Nat N Dorfman |
+| Producer | George White |
 | company manager | HJ Donovan |
 | press representative | Ben F Holzman |
 
@@ -392,6 +489,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Victor Munro |
 | stage manager | Victor Munro |
 
 ## Orchestra
@@ -400,7 +498,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Costumes | Juliette, Schneider Anderson Company |
+| Book | George White, William K Wells |
+| Lyrics | Buddy DeSylva, Lew Brown |
+| Manager | HJ Donovan |
+| Music | Ray Henderson |
 
 ## Box Office
 
@@ -421,7 +525,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -429,9 +532,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

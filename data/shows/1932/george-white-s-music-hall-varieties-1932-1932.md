@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Casa Manana"
+    - name: "Casino Theatre"
       city: "New York"
       start: "1932-11-22"
       end: "1932-12-31"
@@ -408,6 +408,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Joseph Donatella"
+      person_id: "59544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eleanor Powell"
+      person_id: "29134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "The Four Mullen Sisters"
+      person_id: "pbp-thefourmullensisters"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -424,6 +445,14 @@ people:
       role: "composer (additional music)"
       name: "Sam H Stept"
       person_id: "98099"
+    - department: "music"
+      role: "Musical Director"
+      name: "Al Goodman"
+      person_id: "1586"
+    - department: "music"
+      role: "Orchestration"
+      name: "Maurice DePackh"
+      person_id: "77127"
     - department: "direction"
       role: "orchestra director"
       name: "Al Goodman"
@@ -436,6 +465,22 @@ people:
       role: "publicity director"
       name: "Nat N Dorfman"
       person_id: "83740"
+    - department: "direction"
+      role: "Staging"
+      name: "George White"
+      person_id: "39604"
+    - department: "direction"
+      role: "Dance Staging"
+      name: "Russell Markert"
+      person_id: "96977"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Russell Markert"
+      person_id: "96977"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -444,13 +489,131 @@ people:
       role: "costume designer"
       name: "Charles Le Maire"
       person_id: "16630"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Dazian's, Inc."
+      person_id: "pbp-daziansinc"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+  producers:
+    - role: "Producer"
+      name: "George White"
+      person_id: "39604"
   crew:
     - role: "general stage manager"
       name: "Joseph Vitale"
       person_id: "60081"
+    - role: "Stage Manager"
+      name: "Joseph Vitale"
+      person_id: "60081"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Tom Patricola"
+      person_id: "105553"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Betty Sundmark"
+      person_id: "10828"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Beverly Gordon"
+      person_id: "10935"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Willie Howard"
+      person_id: "111763"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Chic Jordan"
+      person_id: "17591"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Dorothy Daly"
+      person_id: "24983"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Dorothy Phillips"
+      person_id: "25329"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Edna Pence"
+      person_id: "27522"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Eleanor Witt"
+      person_id: "29203"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Alice Carleton"
+      person_id: "3188"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Eugene Howard"
+      person_id: "32365"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Florence Healy"
+      person_id: "34076"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Amy Weber"
+      person_id: "4453"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Helen Dell"
+      person_id: "45122"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Jewel Morse"
+      person_id: "55344"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Joan Marsh"
+      person_id: "55976"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Julia Gorman"
+      person_id: "60957"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Kay Michels"
+      person_id: "62865"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Lucille Osborne"
+      person_id: "69933"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Marion O'Day"
+      person_id: "74166"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Melissa Mason"
+      person_id: "78106"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Myra Gerald"
+      person_id: "83127"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Pearl Bradley"
+      person_id: "88356"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Pearl Harris"
+      person_id: "88377"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Roger Gray"
+      person_id: "95387"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -504,7 +667,7 @@ sources:
 
 # George White's Music Hall Varieties [1932]
 
-*Original revue · opened 22 November 1932 at the Casa Manana, New York*
+*Original revue · opened 22 November 1932 at the Casino Theatre, New York*
 
 ## Run
 
@@ -512,11 +675,12 @@ sources:
 | --- | --- |
 | Opened | 1932-11-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1932-12-31 |
 | Performances | 47 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Casa Manana, New York |
+| Broadway theatre | Casino Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -581,6 +745,9 @@ No pre-Broadway engagement recorded.
 | Mrs. Smyler | Betty Kean |
 | Performer | Eleanor Powell |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Unnamed role | Eleanor Powell |
+| Unnamed role | Joseph Donatella |
+| Unnamed role | The Four Mullen Sisters |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -588,10 +755,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Tom Patricola | Replacement Performer |
+| Performer | Betty Sundmark | Replacement Performer |
+| Performer | Beverly Gordon | Replacement Performer |
+| Performer | Willie Howard | Replacement Performer |
+| Performer | Chic Jordan | Replacement Performer |
+| Performer | Dorothy Daly | Replacement Performer |
+| Performer | Dorothy Phillips | Replacement Performer |
+| Performer | Edna Pence | Replacement Performer |
+| Performer | Eleanor Witt | Replacement Performer |
+| Performer | Alice Carleton | Replacement Performer |
+| Performer | Eugene Howard | Replacement Performer |
+| Performer | Florence Healy | Replacement Performer |
+| Performer | Amy Weber | Replacement Performer |
+| Performer | Helen Dell | Replacement Performer |
+| Performer | Jewel Morse | Replacement Performer |
+| Performer | Joan Marsh | Replacement Performer |
+| Performer | Julia Gorman | Replacement Performer |
+| Performer | Kay Michels | Replacement Performer |
+| Performer | Lucille Osborne | Replacement Performer |
+| Performer | Marion O'Day | Replacement Performer |
+| Performer | Melissa Mason | Replacement Performer |
+| Performer | Myra Gerald | Replacement Performer |
+| Performer | Pearl Bradley | Replacement Performer |
+| Performer | Pearl Harris | Replacement Performer |
+| Performer | Roger Gray | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Al Goodman |
+| Orchestration | Maurice DePackh |
 | composer (additional music) | Sam H Stept |
 | lyricist | Irving Caesar |
 | orchestrator | Maurice DePackh |
@@ -600,6 +799,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Staging | Russell Markert |
+| Musical Staging | Russell Markert |
+| Publicity Director | Nat N Dorfman |
+| Staging | George White |
 | director (staging) | George White |
 | orchestra director | Al Goodman |
 | publicity director | Nat N Dorfman |
@@ -608,17 +811,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire, Kiviette |
+| Scenic Design | Dazian's, Inc. |
 | costume designer | Charles Le Maire |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Al Lee |
+| Producer | George White |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Joseph Vitale |
 | general stage manager | Joseph Vitale |
 
 ## Orchestra
@@ -629,6 +838,50 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "A Bottle and a Bird" Singer | Bert Lahr |
+| "Beauty and the Beast" Dancer | Vivian Fay |
+| "Birds of a Feather" Dancer | Vivian Fay |
+| "Birds of a Feather" Singer | The Loomis Sisters |
+| "Cabin in the Cotton" Singer | Bert Lahr |
+| "Hold Me Closer" Singer | Barre Hill, Helen Arnold |
+| "Oh, Lady" Singer | Harry Richman, Lili Damita |
+| "So I Married The Girl" Singer | Harry Richman, Lili Damita |
+| "Sweet Liar" Singer | Harry Richman, Lili Damita |
+| "The Waltz That Brought You Back To Me" Singer | Barre Hill, Helen Arnold |
+| "Turn Out The Lights And Go To Bed" Singer | Barre Hill, Bert Lahr, Betty Kean, Eleanor Powell, Harry Richman, Helen Arnold, Helen Gordon, Herr Al Gordon, James Howard, Joseph Donatella, Joseph Vitale, Lili Damita, Thomas Phillips, Vivian Fay |
+| "Turn Out the Lights and Go to Bed" Singer | The Loomis Sisters |
+| "Two Feet in Two-Four Time" Singer | Bert Lahr, Harry Richman, Lili Damita, The Loomis Sisters |
+| A Detective | Thomas Phillips |
+| A Fellow | Bert Lahr |
+| A Fourth Suspect | James Howard |
+| A Second Suspect | Herr Al Gordon |
+| A Suspect | Bert Lahr |
+| A Third Suspect | Barre Hill |
+| Additional Lyrics | Carmen Lombardo, Harold Arlen, Herb Magidson, Herman Hupfeld, Sam H Stept, Ted Koehler |
+| Additional Music | Carmen Lombardo, Herb Magidson, Herman Hupfeld, Sam H Stept |
+| Another Fellow | Harry Richman |
+| Barber's Daughter | Helen Gordon |
+| Book | George White, William K Wells |
+| Chief | Harry Richman |
+| Customer | Bert Lahr |
+| Featured Song Lyrics | George White, Herb Magidson, Herman Hupfeld, Ted Koehler |
+| Featured Songs | Cliff Friend, Frank Littau, George Gershwin, George White, Herman Hupfeld, Jack Scholl, Max Rich, Sam H Stept |
+| George White's Dancing Beauty | Alice Jordan, Alma Saunders, Barbara Pepper, Betty Allen, Betty Collette, Connie Alderson, Edna Eustace, Edwina Steel, Ethel Lawrence, Evelyn Neilson, Evelyn Nichols, Gay Delys, Gwen Tremble, Hazel Boffinger, Helen Dongan, Hilda Knight, Joanna Allen, Joy Marsh, Lela Manors, Lenora McDermott, Lila Manors, Madeline Lawson, Margorie Baglin, Maria Steel, Marie Graham, Nancy Nelson, Pam McAvoy, Paula Sands, Peggy Moseley, Peggy Ring, Peggy Seal, Peggy Van Oden, Renee Landeau, Rita Mackin, Ruth Doran, Sunny Kest, Vivian Porter, Zynaid Spencer |
+| Lyrics | Irving Caesar |
+| Mr. Smyler | Bert Lahr |
+| Mr. Tipler | Harry Richman |
+| Mrs. Smyler | Betty Kean |
+| Mrs. Tipler | Helen Gordon |
+| Music | Harold Arlen, Irving Caesar |
+| Pedro | Joseph Vitale |
+| Policeman | Thomas Phillips |
+| The Friend | Harry Richman |
+| The Girl in "The Date" | Lili Damita |
+| The Girl in "The Wolf" | Lili Damita |
+| The Husband | Thomas Phillips |
+| The Other Fellow | Bert Lahr |
+| The Wife | Lili Damita |
+| The Wolf | Harry Richman |
 | sketches | George White |
 
 ## Box Office

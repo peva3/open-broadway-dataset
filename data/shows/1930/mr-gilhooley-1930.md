@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-09-30"
-  closing: null
+  closing: "1930-10-25"
 counts:
   previews: null
   performances: 31
@@ -22,7 +22,7 @@ venues:
     - name: "Broadhurst Theatre"
       city: "New York"
       start: "1930-09-30"
-      end: null
+      end: "1930-10-25"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sean Macaward"
+      performer: "PJ Kelly"
+      person_id: "86510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Seumas Hanrahan"
+      performer: "Charles Rann Kennedy"
+      person_id: "16879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Girl"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,7 +157,14 @@ people:
       role: "director (staging)"
       name: "Jed Harris"
       person_id: "54127"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Jed Harris"
+      person_id: "54127"
+  producers:
+    - role: "Producer"
+      name: "Jed Harris"
+      person_id: "54127"
   crew: []
   orchestra: []
   replacements: []
@@ -173,7 +201,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -203,12 +230,13 @@ sources:
 | --- | --- |
 | Opened | 1930-09-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-10-25 |
 | Performances | 31 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -220,6 +248,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Beggar | Joseph Shea |
 | A Girl | "i" Helen Hayes |
+| A Girl | Helen Hayes |
 | A Street Walker | Eileen Burke |
 | A Trunkman | Jimmy Scott |
 | Cissy | Maire O'Neill |
@@ -230,7 +259,9 @@ No pre-Broadway engagement recorded.
 | Mrs. Davin | Kate McComb |
 | Pollard | Barry Macollum |
 | Sean Macaward | P J Kelly |
+| Sean Macaward | PJ Kelly |
 | Seumas Hanrahan | Charles Kennedy |
+| Seumas Hanrahan | Charles Rann Kennedy |
 | Tom Shaughnessy | Clement O'Loghlen |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -238,6 +269,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -247,6 +282,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jed Harris |
 | director (staging) | Jed Harris |
 
 ## Design
@@ -255,7 +291,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jed Harris |
 
 ## Stage Crew
 
@@ -269,6 +307,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Liam O'Flaherty |
+| Writer | Frank B Elser |
 | playwright | Frank B Elser |
 
 ## Box Office
@@ -289,7 +329,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

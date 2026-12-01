@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-01-16"
-  closing: null
+  closing: "1934-03-01"
 counts:
   previews: null
   performances: 56
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1934-01-16"
-      end: null
+      end: "1934-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bobby Phillips"
+      performer: "Frankie Thomas"
+      person_id: "pbp-frankiethomas"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,11 +171,25 @@ people:
       role: "director (staging)"
       name: "H C Potter"
       person_id: "42541"
+    - department: "direction"
+      role: "Staging"
+      name: "H C Potter"
+      person_id: "42541"
     - department: "design"
       role: "scenic designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+  producers:
+    - role: "Producer"
+      name: "H C Potter"
+      person_id: "42541"
+    - role: "Producer"
+      name: "George Haight"
+      person_id: "38855"
   crew: []
   orchestra: []
   replacements: []
@@ -204,7 +225,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -245,12 +265,13 @@ It was adapted into the 1934 film Wednesday's Child directed by John S. Robertso
 | --- | --- |
 | Opened | 1934-01-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-03-01 |
 | Performances | 56 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -262,6 +283,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alfred | Lester Lonergan III |
 | Bobby Phillips | Frank Thomas Jr. |
+| Bobby Phillips | Frankie Thomas |
 | Carrie | Sally Hodges |
 | Chic Nevins | Richard Jack |
 | Clerk | Leonard M Barker |
@@ -285,6 +307,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -293,17 +319,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | H C Potter |
 | director (staging) | H C Potter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | George Haight, H C Potter |
 
 ## Stage Crew
 
@@ -317,6 +347,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Leopold L Atlas |
 | playwright | Leopold L Atlas |
 
 ## Box Office
@@ -337,7 +368,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

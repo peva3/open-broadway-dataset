@@ -79,16 +79,45 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Doreen Lang"
+      person_id: "24580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Valerie Cossart"
+      person_id: "106583"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "John C Wilson"
+      person_id: "57054"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Wigs"
+      name: "Alfred Barris"
+      person_id: "2867"
   producers:
     - role: "producer"
+      name: "John C Wilson"
+      person_id: "57054"
+    - role: "Producer"
       name: "John C Wilson"
       person_id: "57054"
   crew:
@@ -98,6 +127,12 @@ people:
     - role: "stage manager"
       name: "Ward Bishop"
       person_id: "109429"
+    - role: "Stage Manager"
+      name: "Ward Bishop"
+      person_id: "109429"
+    - role: "Assistant Stage Manager"
+      name: "Robert Calley"
+      person_id: "93844"
   orchestra: []
   replacements: []
 box_office:
@@ -169,6 +204,7 @@ The play was first seen in the West End in 1941 and ran for 1,997 performances, 
 | --- | --- |
 | Opened | 1941-11-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-06-05 |
 | Performances | 657 |
 | Intermissions | 0 |
@@ -191,6 +227,8 @@ No pre-Broadway engagement recorded.
 | Madame Arcati | Mildred Natwick |
 | Mrs. Bradman | Phyllis Joyce |
 | Ruth | Peggy Wood |
+| Unnamed role | Valerie Cossart |
+| Unnamed role | Doreen Lang |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -198,24 +236,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | John C Wilson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Stewart Chaney |
+| Wigs | Alfred Barris |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | C Edwin Knill |
+| General Manager | C W Hobbs |
+| Press Representative | Willard Keefe |
+| Producer | John C Wilson |
 | company manager | C Edwin Knill |
 | general manager | C W Hobbs |
 | press representative | Willard Keefe |
@@ -225,6 +275,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert Calley |
+| Stage Manager | Ward Bishop |
 | assistant stage manager | Robert Calley |
 | stage manager | Ward Bishop |
 
@@ -236,6 +288,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dresses for Miss Wood and Miss Corbett | Mainbocher |
+| Mr. Webb's clothes | Tony Williams |
+| Production Assistant | Martin Manulis |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 | production assistant | Martin Manulis |
 | theatre owner / operator | Select Operating Corporation |

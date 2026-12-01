@@ -7,13 +7,13 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-04-23"
   opening: "1981-05-06"
-  closing: null
+  closing: "1981-05-17"
 counts:
-  previews: null
+  previews: 14
   performances: 14
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1981-05-06"
-      end: null
+      end: "1981-05-17"
       note: null
   pre_broadway:
     flagged: false
@@ -128,7 +128,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Marv Rydell"
+      performer: "Reginald VelJohnson"
+      person_id: "92068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pretty Pete"
+      performer: "Ronald \"Smokey\" Stevens"
+      person_id: "pbp-ronaldsmokeystevens"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Rydell"
+      performer: "Count Stovall"
+      person_id: "pbp-countstovall"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Carmen Casteel; Sally-Baby Washington"
+      performer: "Nora Cole"
+      person_id: "85179"
+      covers: null
+      start: null
+      end: null
+    - character: "Inacent Black"
+      performer: "Elaine Graham"
+      person_id: "28876"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Rydell; Helwin Rydell; Percy Rydell"
+      performer: "Skip Waters"
+      person_id: "100389"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,8 +175,28 @@ people:
       role: "conductor"
       name: "Barry Eastmond"
       person_id: "8526"
+    - department: "music"
+      role: "Conductor"
+      name: "Barry Eastmond"
+      person_id: "8526"
+    - department: "music"
+      role: "Incidental Music and Lyrics"
+      name: "Gene McFadden"
+      person_id: "pbp-genemcfadden"
+    - department: "music"
+      role: "Incidental Music and Lyrics"
+      name: "John Whitehead"
+      person_id: "pbp-johnwhitehead"
+    - department: "music"
+      role: "Incidental Music and Lyrics"
+      name: "Melba Moore"
+      person_id: "78060"
     - department: "direction"
       role: "director"
+      name: "Mikell Pinkney"
+      person_id: "79658"
+    - department: "direction"
+      role: "Director"
       name: "Mikell Pinkney"
       person_id: "79658"
     - department: "design"
@@ -164,6 +223,30 @@ people:
       role: "lighting designer"
       name: "Tim Phillips"
       person_id: "104983"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Felix E Cochren"
+      person_id: "33609"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tim Phillips"
+      person_id: "104983"
+    - department: "design"
+      role: "Sound Design"
+      name: "Joseph Donohue"
+      person_id: "59548"
+    - department: "design"
+      role: "Hair Design"
+      name: "Gene Sheppard"
+      person_id: "38036"
+    - department: "design"
+      role: "Make-Up Consultant"
+      name: "Raymond Shelton"
+      person_id: "91797"
   producers:
     - role: "executive producer"
       name: "Ashton Springer"
@@ -177,6 +260,21 @@ people:
     - role: "producer (in association with)"
       name: "Zaida Coles Edle"
       person_id: "112496"
+    - role: "Producer"
+      name: "Gloria Hope Sher"
+      person_id: "41080"
+    - role: "Producer"
+      name: "Marjorie Moon"
+      person_id: "pbp-marjoriemoon"
+    - role: "Producer"
+      name: "Jay J. Cohen"
+      person_id: "pbp-jayjcohen"
+    - role: "Executive Producer"
+      name: "Ashton Springer"
+      person_id: "7500"
+    - role: "Original Producer"
+      name: "Billie Holiday Theatre"
+      person_id: "11381"
   crew:
     - role: "stage manager"
       name: "David Blackwell"
@@ -184,6 +282,12 @@ people:
     - role: "production stage manager"
       name: "Ed Cambridge"
       person_id: "26539"
+    - role: "Production Stage Manager"
+      name: "Ed Cambridge"
+      person_id: "26539"
+    - role: "Stage Manager"
+      name: "David Blackwell"
+      person_id: "21552"
   orchestra: []
   replacements: []
 box_office:
@@ -215,13 +319,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -247,13 +347,14 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1981-05-06 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1981-04-23 |
+| Previews | 14 |
+| Closed | 1981-05-17 |
 | Performances | 14 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -265,14 +366,17 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Carmen Casteel | Joyce Sylvester |
 | Charles Rydell | Stovall |
+| Charles Rydell | Count Stovall |
 | Helwin Rydell | Skip Waters |
 | Helwin Rydell | Gregory Miller |
 | Inacent Black | Elaine Graham |
 | Inacent Black | Melba Moore |
 | Mama Essie Rydell | Barbara Montgomery |
 | Marv Rydell | Reginald Vel Johnson |
+| Marv Rydell | Reginald VelJohnson |
 | Percy Rydell | Bruce Strickland |
 | Pretty Pete | "Smokey" Ronald Stevens |
+| Pretty Pete | Ronald "Smokey" Stevens |
 | Sally-Baby Washington | Lorey Hayes |
 | Sally-Baby Washington | Nora Cole |
 | Voice of Hamilton Rydell | Ed Cambridge |
@@ -282,24 +386,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carmen Casteel; Sally-Baby Washington | Nora Cole | Understudy/Swing |
+| Charles Rydell; Helwin Rydell; Percy Rydell | Skip Waters | Understudy/Swing |
+| Inacent Black | Elaine Graham | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Barry Eastmond |
+| Incidental Music and Lyrics | Gene McFadden, John Whitehead, Melba Moore |
 | conductor | Barry Eastmond |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Mikell Pinkney |
 | director | Mikell Pinkney |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Martin Pakledinaz |
+| Hair Design | Gene Sheppard |
+| Lighting Design | Tim Phillips |
+| Make-Up Consultant | Raymond Shelton |
+| Scenic Design | Felix E Cochren |
+| Sound Design | Joseph Donohue |
 | costume designer | Marty Pakledinaz |
 | hair designer | Gene Sheppard |
 | lighting designer | Tim Phillips |
@@ -311,6 +432,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Assistant Company Manager | Young T. Hughley, Jr. |
+| Company Manager | Mary Card |
+| Executive Producer | Ashton Springer |
+| General Manager | Theatre Management Associates, Inc. |
+| General Press Representative | Jacksina and Freedman |
+| Original Producer | Billie Holiday Theatre |
+| Producer | Gloria Hope Sher, Jay J. Cohen, Marjorie Moon |
 | advertising | Lawrence Weiner And Associates |
 | assistant company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Mary Card |
@@ -325,6 +454,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ed Cambridge |
+| Stage Manager | David Blackwell |
 | production stage manager | Ed Cambridge |
 | stage manager | David Blackwell |
 
@@ -336,6 +467,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Marcus De Voe |
+| Produced in Association with | Spirit Will Productions, Inc., Zaida Coles Edle |
+| Writer | A Marcus Hemphill |
 | playwright | A Marcus Hemphill |
 | production photographer | Marcus De Voe |
 | theatre operator | The Messrs Nederlander |
@@ -359,9 +493,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -369,7 +500,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

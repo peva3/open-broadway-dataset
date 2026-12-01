@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1941-11-12"
       end: "1942-01-10"
@@ -118,18 +118,35 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "John Golden"
+      person_id: "57569"
     - department: "design"
       role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
     - role: "producer"
       name: "John Golden"
       person_id: "57569"
+    - role: "Producer"
+      name: "John Golden"
+      person_id: "57569"
   crew:
     - role: "general stage manager"
       name: "Robert Burton"
       person_id: "93826"
+    - role: "General Stage Manager"
+      name: "Robert Burton"
+      person_id: "93826"
+    - role: "Stage Manager"
+      name: "George Spelvin"
+      person_id: "39424"
   orchestra: []
   replacements: []
 box_office:
@@ -185,7 +202,7 @@ sources:
 
 # Theatre
 
-*Original play · opened 12 November 1941 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 12 November 1941 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -193,11 +210,12 @@ sources:
 | --- | --- |
 | Opened | 1941-11-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-01-10 |
 | Performances | 69 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -227,24 +245,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | John Golden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward G Cooke |
+| General Manager | Richard E French |
+| Press Representative | Bernard Simon, Howard Newman |
+| Producer | John Golden |
 | company manager | Edward G Cooke |
 | general manager | Richard E French |
 | press representative | Bernard Simon |
@@ -254,6 +283,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | Robert Burton |
+| Stage Manager | George Spelvin |
 | general stage manager | Robert Burton |
 
 ## Orchestra
@@ -264,6 +295,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Material Assistance in Direction | Robert Milton |
+| Technical Assistant to Mr. Oenslager | Isaac Benesch |
+| Writer | Guy Bolton, W Somerset Maugham |
 | playwright | W Somerset Maugham |
 | theatre owner / operator | Select Operating Corporation |
 

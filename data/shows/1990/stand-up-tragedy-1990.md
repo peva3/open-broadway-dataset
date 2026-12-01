@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-09-25"
   opening: "1990-10-04"
   closing: "1990-10-16"
 counts:
-  previews: null
+  previews: 12
   performances: 13
   intermissions: 0
 runtime_minutes: null
@@ -107,7 +107,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Burke Kendall; Father Ed Larkin; Mitchell James; Tom Griffin"
+      performer: "Christopher Cass"
+      person_id: "18036"
+      covers: null
+      start: null
+      end: null
+    - character: "Lee Cortez; Marco Ruiz"
+      performer: "Robert Barry Fleming"
+      person_id: "93746"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry Rodriguez"
+      performer: "Darrin DeWitt Henson"
+      person_id: "21338"
+      covers: null
+      start: null
+      end: null
+    - character: "Carlos Cruz; Freddy"
+      performer: "Marc Joseph"
+      person_id: "72014"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -115,10 +139,22 @@ people:
       role: "composer (incidental music)"
       name: "Craig Sibley"
       person_id: "19995"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Craig Sibley"
+      person_id: "19995"
     - department: "direction"
       role: "director"
       name: "Ron Link"
       person_id: "95644"
+    - department: "direction"
+      role: "Director"
+      name: "Ron Link"
+      person_id: "95644"
+    - department: "direction"
+      role: "Rap Choreography"
+      name: "Charles Randolph Wright"
+      person_id: "16877"
     - department: "design"
       role: "costume designer"
       name: "Carol Brolaski"
@@ -135,8 +171,33 @@ people:
       role: "scenic designer"
       name: "Yael Pardess"
       person_id: "112208"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Yael Pardess"
+      person_id: "112208"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carol Brolaski"
+      person_id: "14678"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael Gilliam"
+      person_id: "78699"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Gottlieb"
+      person_id: "59032"
   producers:
     - role: "producer"
+      name: "Donald Taffner"
+      person_id: "24386"
+    - role: "Producer"
+      name: "Charles B. Moss, Jr."
+      person_id: "pbp-charlesbmossjr"
+    - role: "Producer"
+      name: "Brent Peek"
+      person_id: "12761"
+    - role: "Producer"
       name: "Donald Taffner"
       person_id: "24386"
   crew:
@@ -144,6 +205,12 @@ people:
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "stage manager"
+      name: "Ruth E Sternberg"
+      person_id: "97134"
+    - role: "Production Stage Manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "Stage Manager"
       name: "Ruth E Sternberg"
       person_id: "97134"
   orchestra: []
@@ -197,11 +264,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -229,7 +293,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1990-10-04 |
-| Previewed from | — |
+| Previewed from | 1990-09-25 |
+| Previews | 12 |
 | Closed | 1990-10-16 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -261,24 +326,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Burke Kendall; Father Ed Larkin; Mitchell James; Tom Griffin | Christopher Cass | Understudy/Swing |
+| Carlos Cruz; Freddy | Marc Joseph | Understudy/Swing |
+| Henry Rodriguez | Darrin DeWitt Henson | Understudy/Swing |
+| Lee Cortez; Marco Ruiz | Robert Barry Fleming | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Craig Sibley |
 | composer (incidental music) | Craig Sibley |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Ron Link |
+| Rap Choreography | Charles Randolph Wright |
 | director | Ron Link |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carol Brolaski |
+| Lighting Design | Michael Gilliam |
+| Scenic Design | Yael Pardess |
+| Sound Design | Jon Gottlieb |
 | costume designer | Carol Brolaski |
 | lighting designer | Michael Gilliam |
 | scenic designer | Yael Pardess |
@@ -288,6 +369,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Johnson Liff Associates |
+| Company Manager | Marshall B Purdy |
+| General Manager | Brent Peek Productions |
+| General Press Representative | Bill Evans &amp; Associates |
+| Producer | Brent Peek, Charles B. Moss, Jr., Donald Taffner |
 | advertising | Inc. Serino Coyne |
 | casting | Johnson Liff  Zerman |
 | company manager | Marshall B Purdy |
@@ -299,6 +386,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Franklin Keysar |
+| Stage Manager | Ruth E Sternberg |
 | production stage manager | Franklin Keysar |
 | stage manager | Ruth E Sternberg |
 
@@ -310,6 +399,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Captain | Anthony Barrile |
+| Dramaturg | Corey Beth Madden |
+| Further Developed and Produced at | Hartford Stage |
+| Originally Developed and Produced at | Center Theatre Group |
+| Production Coordinator | Robert Routolo |
+| Production Supervisor | Frank Bayer |
+| Writer | Bill Cain |
 | dance captain | Anthony Barrile |
 | dramaturg | Corey Beth Madden |
 | playwright | Bill Cain |
@@ -348,15 +444,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

@@ -29,12 +29,181 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Performer"
+      performer: "Albert Ammons"
+      person_id: "pbp-albertammons"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Archibald"
+      person_id: "110185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Talley Beatty"
+      person_id: "102963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Muriel Bentley"
+      person_id: "82896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sidney Catlett"
+      person_id: "pbp-sidneycatlett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nestor Chayres"
+      person_id: "pbp-nestorchayres"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Imogene Coca"
+      person_id: "48186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Katherine Dunham"
+      person_id: "62242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Peter Johnson"
+      person_id: "89255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Kidd"
+      person_id: "78848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Krise"
+      person_id: "pbp-johnkrise"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eric Kristen"
+      person_id: "31184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Kriza"
+      person_id: "pbp-johnkriza"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eddie Mayehoff"
+      person_id: "26783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Zero Mostel"
+      person_id: "112582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Janet Reed"
+      person_id: "52933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jerome Robbins"
+      person_id: "54836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bettina Rosay"
+      person_id: "10443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rosario &amp; Antonio"
+      person_id: "pbp-rosarioampantonio"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Roszika Sabo"
+      person_id: "pbp-roszikasabo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Salici Puppets"
+      person_id: "pbp-salicipuppets"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Deems Taylor"
+      person_id: "22783"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
-  producers: []
+  creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Pembroke Davenport"
+      person_id: "88741"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Carlton Winckler"
+      person_id: "14572"
+  producers:
+    - role: "Producer"
+      name: "Billy Rose"
+      person_id: "pbp-billyrose"
   crew: []
   orchestra: []
   replacements: []
@@ -67,14 +236,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -103,6 +269,7 @@ sources:
 | --- | --- |
 | Opened | 1945-06-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1845-06-28 |
 | Performances | 36 |
 | Intermissions | 1 |
@@ -116,19 +283,53 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Performer | Talley Beatty |
+| Performer | Bettina Rosay |
+| Performer | William Archibald |
+| Performer | Zero Mostel |
+| Performer | Deems Taylor |
+| Performer | Eddie Mayehoff |
+| Performer | Eric Kristen |
+| Performer | Imogene Coca |
+| Performer | Janet Reed |
+| Performer | Jerome Robbins |
+| Performer | Katherine Dunham |
+| Performer | Michael Kidd |
+| Performer | Muriel Bentley |
+| Performer | Peter Johnson |
+| Performer | Albert Ammons |
+| Performer | John Krise |
+| Performer | John Kriza |
+| Performer | Nestor Chayres |
+| Performer | Rosario &amp; Antonio |
+| Performer | Roszika Sabo |
+| Performer | Salici Puppets |
+| Performer | Sidney Catlett |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Pembroke Davenport |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Jerome Robbins |
+| Technical Director | Carlton Winckler |
 
 ## Design
 
@@ -136,7 +337,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Billy Rose |
 
 ## Stage Crew
 
@@ -148,7 +351,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Featured Songs | Harl MacDonald, Paquita Anderson |
+| Music | Morton Gould |
 
 ## Box Office
 
@@ -169,7 +375,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -179,7 +384,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-02-13"
   opening: "1999-02-25"
   closing: "1999-06-13"
 counts:
-  previews: null
+  previews: 13
   performances: 125
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1999-02-25"
       end: "1999-06-13"
@@ -191,7 +191,137 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jim Allison (Canary Jim)"
+      performer: "Finbar Lynch"
+      person_id: "33763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Convict; Guard; Mex; Trooper"
+      performer: "Chico Andrade"
+      person_id: "17604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeremy Trout (Swifty)"
+      performer: "Mark Dexter"
+      person_id: "74615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goldie; Mrs. Bristol"
+      performer: "Sandra Searles Dickinson"
+      person_id: "98512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oliver Armsted (Ollie)"
+      performer: "Dion Graham"
+      person_id: "23625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chaplain; Convict; Guard; Tom; Trooper"
+      performer: "Tom Hodgkins"
+      person_id: "105443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chick; Convict; Guard; Trooper"
+      performer: "Bruce Kirkpatrick"
+      person_id: "13199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Convict; Guard; Jack Bristol (Sailor Jack); Trooper"
+      performer: "Matthew Floyd Miller"
+      person_id: "76691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberts; Reverend Hooker"
+      performer: "Noble Shropshire"
+      person_id: "85069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Convict; Guard; Krause; Trooper"
+      performer: "Daniel Freedom Stewart"
+      person_id: "20924"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Shapiro"
+      performer: "Chico Andrade"
+      person_id: "17604"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim Allison (Canary Jim)"
+      performer: "Mark Dexter"
+      person_id: "74615"
+      covers: null
+      start: null
+      end: null
+    - character: "Schultz"
+      performer: "Bruce Kirkpatrick"
+      person_id: "13199"
+      covers: null
+      start: null
+      end: null
+    - character: "Alberts; Chaplain; Convict; Guard; Reverend Hooker; Tom; Trooper"
+      performer: "Joel Leffert"
+      person_id: "56592"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert \"Boss\" Whalen"
+      performer: "JP Linton"
+      person_id: "49971"
+      covers: null
+      start: null
+      end: null
+    - character: "Convict; Guard; Jack Bristol (Sailor Jack); Jeremy Trout (Swifty); Trooper"
+      performer: "Daniel Freedom Stewart"
+      person_id: "20924"
+      covers: null
+      start: null
+      end: null
+    - character: "Convict; Guard; Joe; Krause; Mex; Trooper"
+      performer: "Philip Anthony"
+      person_id: "89653"
+      covers: null
+      start: null
+      end: null
+    - character: "Eva Crane; Goldie; Mrs. Bristol"
+      performer: "Tina Benko"
+      person_id: "105120"
+      covers: null
+      start: null
+      end: null
+    - character: "Butch O'Fallon; Chick; Convict; Guard; McBurney; Trooper"
+      performer: "Michael Pemberton"
+      person_id: "79057"
+      covers: null
+      start: null
+      end: null
+    - character: "Convict; Guard; Oliver Armsted (Ollie); The Queen; Trooper"
+      performer: "Gregory Simmons"
+      person_id: "42011"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -211,6 +341,42 @@ people:
       role: "director"
       name: "Trevor Nunn"
       person_id: "106147"
+    - department: "direction"
+      role: "Director"
+      name: "Trevor Nunn"
+      person_id: "106147"
+    - department: "direction"
+      role: "Director of the Royal National Theatre"
+      name: "Trevor Nunn"
+      person_id: "106147"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Stephen Rayne"
+      person_id: "101381"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Malcolm Ranson"
+      person_id: "pbp-malcolmranson"
+    - department: "direction"
+      role: "Alley Theatre Artistic Director"
+      name: "Gregory Boyd"
+      person_id: "41951"
+    - department: "direction"
+      role: "Alley Theatre Managing Director"
+      name: "Paul. R. Tetreault"
+      person_id: "pbp-paulrtetreault"
+    - department: "direction"
+      role: "Moving Theatre Co-Artistic Director"
+      name: "Corin Redgrave"
+      person_id: "19761"
+    - department: "direction"
+      role: "Moving Theatre Co-Artistic Director"
+      name: "Vanessa Redgrave"
+      person_id: "106714"
+    - department: "direction"
+      role: "Moving Theatre Co-Artistic Director"
+      name: "Kika Markham"
+      person_id: "pbp-kikamarkham"
     - department: "design"
       role: "lighting designer"
       name: "Chris Parry"
@@ -227,6 +393,38 @@ people:
       role: "scenic designer"
       name: "Richard Hoover"
       person_id: "92827"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard Hoover"
+      person_id: "92827"
+    - department: "design"
+      role: "Costume Design"
+      name: "Karyl Newman"
+      person_id: "61960"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Karyl Newman"
+      person_id: "61960"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Chris Parry"
+      person_id: "17754"
+    - department: "design"
+      role: "Sound Design"
+      name: "Christopher Shutt"
+      person_id: "18150"
+    - department: "design"
+      role: "Hair Design"
+      name: "Michael Justiniano"
+      person_id: "pbp-michaeljustiniano"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Adam Scher"
+      person_id: "pbp-adamscher"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Christina Ruales Desrosiers"
+      person_id: "pbp-christinarualesdesrosiers"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -237,10 +435,40 @@ people:
     - role: "associate producer"
       name: "Phyllis Wattis"
       person_id: "90118"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "Marsha Garces Williams"
+      person_id: "74943"
+    - role: "Producer"
+      name: "Kelly Gonda"
+      person_id: "pbp-kellygonda"
+    - role: "Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
+    - role: "Producer"
+      name: "The Alley Theatre"
+      person_id: "pbp-thealleytheatre"
+    - role: "Producer"
+      name: "Moving Theatre"
+      person_id: "pbp-movingtheatre"
+    - role: "Associate Producer"
+      name: "Phyllis Wattis"
+      person_id: "90118"
   crew:
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "Production Stage Manager"
+      name: "Michael Brunner"
+      person_id: "78496"
+    - role: "Assistant Stage Manager"
+      name: "Lisa Iacucci"
+      person_id: "67999"
   orchestra: []
   replacements: []
 box_office:
@@ -451,11 +679,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -482,7 +707,7 @@ sources:
 
 # Not About Nightingales
 
-*Original production · opened 25 February 1999 at the Circle in the Square (Broadway), New York*
+*Original production · opened 25 February 1999 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -495,12 +720,13 @@ In February 1939, Williams submitted the play to the Group Theatre in New York C
 | Field | Value |
 | --- | --- |
 | Opened | 1999-02-25 |
-| Previewed from | — |
+| Previewed from | 1999-02-13 |
+| Previews | 13 |
 | Closed | 1999-06-13 |
 | Performances | 125 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -511,23 +737,33 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alberts; Reverend Hooker | Noble Shropshire |
 | Bert "Boss" Whalen | Corin Redgrave |
 | Butch O'Fallon | James Black |
 | Butch O'Fallon | Michael Pemberton |
+| Chaplain; Convict; Guard; Tom; Trooper | Tom Hodgkins |
+| Chick; Convict; Guard; Trooper | Bruce Kirkpatrick |
 | Convict | Bruce Kirkpatrick |
 | Convict | Chico Andrade |
 | Convict | Gregory Simmons |
+| Convict; Guard; Jack Bristol (Sailor Jack); Trooper | Matthew Floyd Miller |
+| Convict; Guard; Krause; Trooper | Daniel Freedom Stewart |
+| Convict; Guard; Mex; Trooper | Chico Andrade |
 | Eva Crane | Sherri Parker Lee |
+| Goldie; Mrs. Bristol | Sandra Searles Dickinson |
 | Guard | Daniel Freedom Stewart |
 | Jack Bristol | Matthew Floyd Miller |
 | Jeremy Trout | Mark Dexter |
+| Jeremy Trout (Swifty) | Mark Dexter |
 | Jim Allison | Finbar Lynch |
+| Jim Allison (Canary Jim) | Finbar Lynch |
 | Joe | Alex Giannini |
 | Krause | Philip Anthony |
 | McBurney | JP Linton |
 | Mrs. Bristol | Tina Benko |
 | Mrs. Bristol | Sandra Searles Dickinson |
 | Oliver Armsted | Dion Graham |
+| Oliver Armsted (Ollie) | Dion Graham |
 | Reverend Hooker | Noble Shropshire |
 | Schultz | Richard Ziman |
 | Shapiro | Joel Leffert |
@@ -539,7 +775,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alberts; Chaplain; Convict; Guard; Reverend Hooker; Tom; Trooper | Joel Leffert | Understudy/Swing |
+| Bert "Boss" Whalen | JP Linton | Understudy/Swing |
+| Butch O'Fallon; Chick; Convict; Guard; McBurney; Trooper | Michael Pemberton | Understudy/Swing |
+| Convict; Guard; Jack Bristol (Sailor Jack); Jeremy Trout (Swifty); Trooper | Daniel Freedom Stewart | Understudy/Swing |
+| Convict; Guard; Joe; Krause; Mex; Trooper | Philip Anthony | Understudy/Swing |
+| Convict; Guard; Oliver Armsted (Ollie); The Queen; Trooper | Gregory Simmons | Understudy/Swing |
+| Eva Crane; Goldie; Mrs. Bristol | Tina Benko | Understudy/Swing |
+| Jim Allison (Canary Jim) | Mark Dexter | Understudy/Swing |
+| Schultz | Bruce Kirkpatrick | Understudy/Swing |
+| Shapiro | Chico Andrade | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -551,6 +802,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Alley Theatre Artistic Director | Gregory Boyd |
+| Alley Theatre Managing Director | Paul. R. Tetreault |
+| Associate Director | Stephen Rayne |
+| Director | Trevor Nunn |
+| Director of the Royal National Theatre | Trevor Nunn |
+| Fight Director | Malcolm Ranson |
+| Moving Theatre Co-Artistic Director | Corin Redgrave, Kika Markham, Vanessa Redgrave |
 | associate director | Stephen Rayne |
 | director | Trevor Nunn |
 | fight director | Malcom Ranson |
@@ -559,6 +817,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Christina Ruales Desrosiers |
+| Assistant Set Designer | Adam Scher, Karyl Newman |
+| Costume Design | Karyl Newman |
+| Hair Design | Michael Justiniano |
+| Lighting Design | Chris Parry |
+| Scenic Design | Richard Hoover |
+| Sound Design | Christopher Shutt |
 | costume designer | Karyl Newman |
 | lighting designer | Chris Parry |
 | scenic designer | Richard Hoover |
@@ -568,6 +833,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Phyllis Wattis |
+| Casting | Elizabeth R Woodman |
+| Company Manager | Bruce Klinger |
+| General Manager | Florie Seery, Stuart Thompson Productions |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Press Representative | Barbara Carroll, Philip Rinaldi |
+| Producer | Carole Shorenstein Hays, Kelly Gonda, Marsha Garces Williams, Moving Theatre, National Theatre, Stuart Thompson, The Alley Theatre |
 | advertising | Inc. Spotco |
 | associate producer | Phyllis Wattis |
 | casting | Elizabeth R Woodman |
@@ -581,6 +854,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lisa Iacucci |
+| Production Stage Manager | Michael Brunner |
 | production stage manager | Michael Brunner |
 
 ## Orchestra
@@ -591,6 +866,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dramaturg | Travis Mader |
+| London Dialect Coach | Joan Washington |
+| London Photographer | Donald Cooper |
+| Music | Steven Edis |
+| NY Dialect Coach | Brooks Baldwin |
+| NY Photographer | Joan Marcus |
+| Playwright | Tennessee Williams |
+| Produced By Arrangement With | The University of the South, Sewanee, Tennessee |
+| Technical Supervisor | Aurora Productions |
 | playwright | Tennessee Williams |
 | technical supervisor | Aurora Productions |
 
@@ -649,13 +933,9 @@ Jim enters with a bloody arm. He tells her that he walked too close to one of th
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

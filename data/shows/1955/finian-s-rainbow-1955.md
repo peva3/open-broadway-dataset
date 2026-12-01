@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "New York City Center"
+    - name: "City Center"
       city: "New York"
       start: "1955-05-18"
       end: "1955-05-29"
@@ -408,6 +408,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "1st Passion Pilgrim Gospeleer; Singer"
+      performer: "John Bouie"
+      person_id: "56937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Geologist; Singer"
+      performer: "Walter P Brown"
+      person_id: "109239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Geologist; 3rd Deputy"
+      performer: "Emory Knight"
+      person_id: "30989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Deputy; Singer"
+      performer: "Howard Lear"
+      person_id: "47465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Sharecropper; Singer"
+      performer: "Seth Riggs"
+      person_id: "99345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Passion Pilgrim Gospeleer; Dancer; Singer"
+      performer: "Jay Riley"
+      person_id: "53344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Passion Pilgrim Gospeleer; Singer"
+      performer: "Elwood Smith"
+      person_id: "30506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Sharecropper; Singer"
+      performer: "Evans Thornton"
+      person_id: "32750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John; Singer"
+      performer: "Rodester Timmons"
+      person_id: "95292"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -424,6 +487,18 @@ people:
       role: "conductor"
       name: "Julius Rudel"
       person_id: "61356"
+    - department: "music"
+      role: "Musical Director"
+      name: "Frederick Dvonch"
+      person_id: "36905"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "choreographer (original choreography)"
       name: "Michael Kidd"
@@ -436,6 +511,18 @@ people:
       role: "director (staging)"
       name: "William Hammerstein"
       person_id: "110796"
+    - department: "direction"
+      role: "Staging"
+      name: "William Hammerstein"
+      person_id: "110796"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Onna White"
+      person_id: "86080"
+    - department: "direction"
+      role: "Based the original choreography"
+      name: "Michael Kidd"
+      person_id: "78848"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -444,15 +531,32 @@ people:
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Center Light Opera Company"
+      person_id: "pbp-newyorkcitycenterlightoperacompany"
   crew:
     - role: "production stage manager"
       name: "Bernard Gersten"
       person_id: "9601"
     - role: "stage manager"
+      name: "Richard Blofson"
+      person_id: "92533"
+    - role: "Production Stage Manager"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Stage Manager"
       name: "Richard Blofson"
       person_id: "92533"
   orchestra: []
@@ -530,7 +634,7 @@ sources:
 
 # Finian's Rainbow
 
-*Revival musical · opened 18 May 1955 at the New York City Center, New York*
+*Revival musical · opened 18 May 1955 at the City Center, New York*
 
 ## Summary
 
@@ -543,11 +647,12 @@ An elderly Irishman, Finian McLonergan, moves to the southern United States with
 | --- | --- |
 | Opened | 1955-05-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-05-29 |
 | Performances | 15 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | New York City Center, New York |
+| Broadway theatre | City Center, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -558,10 +663,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Deputy; Singer | Howard Lear |
+| 1st Geologist; Singer | Walter P Brown |
 | 1st Passion Pilgrim Gospeleer | John Bouie |
+| 1st Passion Pilgrim Gospeleer; Singer | John Bouie |
+| 1st Sharecropper; Singer | Evans Thornton |
 | 2nd Deputy | Richard Blofson |
+| 2nd Geologist; 3rd Deputy | Emory Knight |
+| 2nd Passion Pilgrim Gospeleer; Singer | Elwood Smith |
 | 2nd Sharecropper | Rosetta LeNoire |
+| 2nd Sharecropper; Singer | Seth Riggs |
 | 3rd Deputy | Emory Knight |
+| 3rd Passion Pilgrim Gospeleer; Dancer; Singer | Jay Riley |
 | Buzz Collins | Eddie Bruce |
 | Dancer | Tom Panko |
 | Dancer | Vera McNichols |
@@ -586,6 +699,7 @@ No pre-Broadway engagement recorded.
 | Honey Lou | Jonelle Allen |
 | Howard | Terry Carter |
 | John (The Preacher) | Rodester Timmons |
+| John; Singer | Rodester Timmons |
 | Mr. Robust | Oggie Small |
 | Mr. Shears | James Elward |
 | Og | Donn Driver |
@@ -619,10 +733,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Don Walker, Robert Russell Bennett |
+| Musical Director | Frederick Dvonch |
 | conductor | Julius Rudel |
 | musical director | Frederick Dvonch |
 | orchestrator | Don Walker |
@@ -631,6 +751,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based the original choreography | Michael Kidd |
+| Choreographer | Onna White |
+| Staging | William Hammerstein |
 | choreographer | Onna White |
 | choreographer (original choreography) | Michael Kidd |
 | director (staging) | William Hammerstein |
@@ -639,6 +762,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Scenic Design | Howard Bay |
 | costume designer | Alvin Colt |
 | scenic designer | Howard Bay |
 
@@ -646,12 +771,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Center Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bernard Gersten |
+| Stage Manager | Richard Blofson |
 | production stage manager | Bernard Gersten |
 | stage manager | Richard Blofson |
 
@@ -663,6 +791,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | EY Harburg, Fred Saidy |
+| Conducted | Julius Rudel |
+| Costume Supervisor | Frank Spencer |
+| Lyrics | EY Harburg |
+| Music | Burton Lane |
 | adaptation | "US" Charlotte Moore |
 | assistant to mr. hammerstein | Michael Shurtleff |
 | costume supervisor | Frank Spencer |

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1976-05-02"
       end: "1976-05-02"
@@ -38,14 +38,29 @@ people:
       role: "choreographer"
       name: "Donald Saddler"
       person_id: "24365"
+    - department: "direction"
+      role: "Director"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
     - department: "design"
       role: "lighting designer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - department: "design"
+      role: "Lighting Design"
       name: "Richard Winkler"
       person_id: "93268"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Friends of the Theatre &amp; Music Collection of the Museum of the City of New York"
+      person_id: "pbp-friendsofthetheatreampmusiccollectionofthemuseumofthecityofn"
   crew: []
   orchestra: []
   replacements: []
@@ -105,7 +120,7 @@ sources:
 
 # George Abbott...A Celebration
 
-*Original production · opened 02 May 1976 at the Shubert Theatre (Broadway), New York*
+*Original production · opened 02 May 1976 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -113,11 +128,12 @@ sources:
 | --- | --- |
 | Opened | 1976-05-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1976-05-02 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -132,6 +148,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -140,18 +160,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Donald Saddler |
+| Director | Donald Saddler |
 | choreographer | Donald Saddler |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Richard Winkler |
 | lighting designer | Richard Winkler |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Friends of the Theatre &amp; Music Collection of the Museum of the City of New York |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-02-09"
   opening: "1974-02-13"
   closing: "1974-02-13"
 counts:
-  previews: null
+  previews: 3
   performances: 1
   intermissions: 1
 runtime_minutes: null
@@ -100,7 +100,26 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Uncle Ithaca"
+      performer: "Daniel Keyes"
+      person_id: "20968"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Aunt Felicity; Cardigan; Leona; Rainbow Jones"
+      performer: "Fay Reed"
+      person_id: "33526"
+      covers: null
+      start: null
+      end: null
+    - character: "Bones; C. A. Fox; Joey Miller; Uncle Ithaca"
+      performer: "Harris Shore"
+      person_id: "43658"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -112,6 +131,14 @@ people:
       role: "lyricist"
       name: "Jill Williams"
       person_id: "55416"
+    - department: "music"
+      role: "Musical Director"
+      name: "Danny Holgate"
+      person_id: "21177"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Danny Holgate"
+      person_id: "21177"
     - department: "direction"
       role: "director"
       name: "Gene Persson"
@@ -122,6 +149,18 @@ people:
       person_id: "98269"
     - department: "direction"
       role: "assistant to producers and director"
+      name: "Warren Knowlton"
+      person_id: "109521"
+    - department: "direction"
+      role: "Director"
+      name: "Gene Persson"
+      person_id: "38016"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Sammy Bayes"
+      person_id: "98269"
+    - department: "direction"
+      role: "Assistant to Producers and Director"
       name: "Warren Knowlton"
       person_id: "109521"
     - department: "design"
@@ -136,6 +175,18 @@ people:
       role: "lighting designer"
       name: "Spencer Mosse"
       person_id: "100687"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard Ferrer"
+      person_id: "92713"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Berton Harris"
+      person_id: "51220"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Spencer Mosse"
+      person_id: "100687"
   producers:
     - role: "producer (in association with)"
       name: "Phil Gillin"
@@ -147,6 +198,12 @@ people:
     - role: "production stage manager"
       name: "Kate Pollock"
       person_id: "62110"
+    - role: "Production Stage Manager"
+      name: "Kate Pollock"
+      person_id: "62110"
+    - role: "Production Stage Manager"
+      name: "Ferne Bork"
+      person_id: "33717"
   orchestra: []
   replacements: []
 box_office:
@@ -178,12 +235,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -209,7 +263,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1974-02-13 |
-| Previewed from | — |
+| Previewed from | 1974-02-09 |
+| Previews | 3 |
 | Closed | 1974-02-13 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -235,17 +290,27 @@ No pre-Broadway engagement recorded.
 | Leona | Peggy Hagen Lamprey |
 | Rainbow Jones | Ruby Persson |
 | Uncle Ithaca | Daniel Keyes |
+| Uncle Ithaca | Daniel Keyes |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aunt Felicity; Cardigan; Leona; Rainbow Jones | Fay Reed | Understudy/Swing |
+| Bones; C. A. Fox; Joey Miller; Uncle Ithaca | Harris Shore | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Danny Holgate |
+| Musical Director | Danny Holgate |
 | lyricist | Jill Williams |
 | musical director | Danny Holgate |
 
@@ -253,6 +318,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Producers and Director | Warren Knowlton |
+| Director | Gene Persson |
+| Musical Staging | Sammy Bayes |
 | assistant to producers and director | Warren Knowlton |
 | choreographer (musical staging) | Sammy Bayes |
 | director | Gene Persson |
@@ -261,6 +329,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Berton Harris |
+| Lighting Design | Spencer Mosse |
+| Scenic Design | Richard Ferrer |
 | costume designer | James Berton Harris |
 | lighting designer | Spencer Mosse |
 | scenic designer | Richard Ferrer |
@@ -269,6 +340,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ken Meyers |
+| General Manager | James Walsh |
+| Press Representative | Anne Obert Weinberg, Ellen Levene, Marilynn LeVine, Michael Alpert |
 | company manager | Ken Meyers |
 | general manager | James Walsh |
 | press representative | Anne Obert Weinberg |
@@ -279,6 +353,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ferne Bork, Kate Pollock |
 | production stage manager | Kate Pollock |
 
 ## Orchestra
@@ -287,7 +362,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Jill Williams |
+| Lyrics | Jill Williams |
+| Music | Jill Williams |
+| Produced by | Rubykate Inc |
+| Produced in association with | Gene Bambic, Phil Gillin |
 
 ## Box Office
 
@@ -307,8 +388,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -316,7 +395,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

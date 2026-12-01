@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-09-25"
   opening: "1967-09-27"
   closing: "1967-09-30"
 counts:
-  previews: null
+  previews: 2
   performances: 5
   intermissions: 0
 runtime_minutes: null
@@ -121,12 +121,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Betsy Jane; Daisy Brady"
+      performer: "Elizabeth Parrish"
+      person_id: "29711"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Brady"
+      performer: "William Chambers"
+      person_id: "110378"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur; Michael Brady"
+      performer: "Ed Garrabrandt"
+      person_id: "26563"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Brady"
+      performer: "Edmund Gaynes"
+      person_id: "27302"
+      covers: null
+      start: null
+      end: null
+    - character: "Florence Brady; Hilda Brady"
+      performer: "Louise Shaffer"
+      person_id: "69620"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Allan Davis"
+      person_id: "3662"
+    - department: "direction"
+      role: "Director"
       name: "Allan Davis"
       person_id: "3662"
     - department: "design"
@@ -135,6 +169,14 @@ people:
       person_id: "68218"
     - department: "design"
       role: "costume designer"
+      name: "Mary McKinley"
+      person_id: "76093"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Costume Design"
       name: "Mary McKinley"
       person_id: "76093"
   producers:
@@ -147,11 +189,23 @@ people:
     - role: "associate producer"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
+      name: "Samuel Liff"
+      person_id: "98381"
   crew:
     - role: "production stage manager"
       name: "Gerald O'Brien"
       person_id: "39920"
     - role: "stage manager"
+      name: "William Chambers"
+      person_id: "110378"
+    - role: "Production Stage Manager"
+      name: "Gerald O'Brien"
+      person_id: "39920"
+    - role: "Stage Manager"
       name: "William Chambers"
       person_id: "110378"
   orchestra: []
@@ -185,12 +239,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -216,7 +267,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1967-09-27 |
-| Previewed from | — |
+| Previewed from | 1967-09-25 |
+| Previews | 2 |
 | Closed | 1967-09-30 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -250,7 +302,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur; Michael Brady | Ed Garrabrandt | Understudy/Swing |
+| Betsy Jane; Daisy Brady | Elizabeth Parrish | Understudy/Swing |
+| Billy Brady | Edmund Gaynes | Understudy/Swing |
+| Florence Brady; Hilda Brady | Louise Shaffer | Understudy/Swing |
+| Frank Brady | William Chambers | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -260,12 +322,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Allan Davis |
 | director | Allan Davis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mary McKinley |
+| Scenic Design | Lloyd Burlingame |
 | costume designer | Mary McKinley |
 | scenic designer | Lloyd Burlingame |
 
@@ -273,6 +338,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Samuel Liff |
+| Press Representative | Harvey B Sabinson, Lee Solters, Leo Stern |
+| Producer | David Merrick |
 | associate producer | Samuel Liff |
 | press representative | Leo Stern |
 | producer | David Merrick |
@@ -282,6 +350,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Gerald O'Brien |
+| Stage Manager | William Chambers |
 | production stage manager | Gerald O'Brien |
 | stage manager | William Chambers |
 
@@ -293,6 +363,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by arrangement with | Allan Davis Ltd., Michael Medwin |
+| Writer | Bill Naughton |
 | playwright | Bill Naughton |
 
 ## Box Office
@@ -313,8 +385,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -322,7 +392,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

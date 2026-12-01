@@ -51,6 +51,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Alvin Epstein"
+      person_id: "4095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leonard Frey"
+      person_id: "66374"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -67,9 +81,19 @@ people:
       role: "music arranger"
       name: "Steven Blier"
       person_id: "101627"
-  producers: []
+  producers:
+    - role: "Producer"
+      name: "Arthur Shafman International, Ltd."
+      person_id: "pbp-arthurshafmaninternationalltd"
+    - role: "Producer"
+      name: "Arthur Shafman"
+      person_id: "7294"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "Drums"
+      performer: "Ted Sommer"
+      person_id: "103284"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -105,7 +129,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -142,6 +165,7 @@ A recording of the original production was released by MGM Records (E/SE 4180 OC
 | --- | --- |
 | Opened | 1979-11-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1980-06-01 |
 | Performances | 72 |
 | Intermissions | 0 |
@@ -160,12 +184,18 @@ No pre-Broadway engagement recorded.
 | Performer | Alvin Epstein |
 | Performer | Martha Schlamme |
 | Piano | Steven Blier |
+| Unnamed role | Alvin Epstein |
+| Unnamed role | Leonard Frey |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -187,6 +217,10 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Interart, Michael DeLuise |
+| General Manager | Christopher Dunlop |
+| Press Representative | Robert Pontarelli |
+| Producer | Arthur Shafman, Arthur Shafman International, Ltd. |
 | advertising | Michael DeLuise |
 | general manager | Christopher Dunlop |
 | press representative | Robert Pontarelli |
@@ -197,12 +231,22 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Drums | Ted Sommer |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Featured Songs with Lyrics | Arnold Weinstein, Bertolt Brecht, Ira Gershwin, Marc Blitzstein, Maxwell Anderson, Ogden Nash, Will Holt |
+| Lyrics translated | Arnold Weinstein, George Tabori, Marc Blitzstein, Will Holt |
+| Music | Kurt Weill |
+| Music Arrangements | Steven Blier |
+| Music adapted | Steven Blier |
+| Pianist | Larry Hochman, Steven Blier |
+| Production Advisor | Richard G. Miller |
+| Production Supervisor | Billie McBride, Herb Vogler |
 | production advisor | Richard JC Miller |
 | production supervisor | Herb Vogler |
 | theatre owner / operator | The Shubert Organization |
@@ -227,7 +271,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.

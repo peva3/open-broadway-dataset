@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-11-27"
-  closing: null
+  closing: "1934-06-16"
 counts:
   previews: null
   performances: 248
@@ -22,7 +22,7 @@ venues:
     - name: "Alvin Theatre"
       city: "New York"
       start: "1933-11-27"
-      end: null
+      end: "1934-06-16"
       note: null
   pre_broadway:
     flagged: false
@@ -205,6 +205,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mary Stuart"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Burghley; Lord Erskine"
+      performer: "George Coulouris"
+      person_id: "38546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jamie"
+      performer: "John Cecil Holm"
+      person_id: "57104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Page; Graeme"
+      performer: "Maurice Manson"
+      person_id: "77191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duc de Chatelherault; Lord Ruthven"
+      performer: "Leonard Willey"
+      person_id: "66471"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,14 +248,29 @@ people:
       role: "director"
       name: "Theresa Helburn"
       person_id: "104241"
+    - department: "direction"
+      role: "Director"
+      name: "Theresa Helburn"
+      person_id: "104241"
     - department: "design"
       role: "costume designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Costume Design"
       name: "Robert Edmond Jones"
       person_id: "94044"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -256,7 +306,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -297,12 +346,13 @@ A rehearsal for the play provided the setting for a 1976 sketch of "Mama's Famil
 | --- | --- |
 | Opened | 1933-11-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-06-16 |
 | Performances | 248 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Alvin Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -312,16 +362,20 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Page; Graeme | Maurice Manson |
 | A Warder | Quentin Anderson |
 | Chatelard | Edward Trevor |
 | David Rizzio | Philip Leigh |
 | Duc de Chatelherault | Leonard Willey |
+| Duc de Chatelherault; Lord Ruthven | Leonard Willey |
 | Elizabeth Tudor | Helen Menken |
 | Graeme | Maurice F Manson |
 | James Hepburn | Philip Merivale |
 | James Stuart | Wilton Graff |
 | Jamie | Cecil Holm |
+| Jamie | John Cecil Holm |
 | John Knox | Moroni Olsen |
+| Lord Burghley; Lord Erskine | George Coulouris |
 | Lord Darnley | Anthony Kemble Cooper |
 | Lord Douglas | Edgar Barrier |
 | Lord Erskine | George Coulouris |
@@ -335,6 +389,7 @@ No pre-Broadway engagement recorded.
 | Mary Livingstone | Deane Willoughby |
 | Mary Seton | Helen Shea |
 | Mary Stuart | "i" Helen Hayes |
+| Mary Stuart | Helen Hayes |
 | Monk | William Jackson |
 | Tammas | Jock McGraw |
 
@@ -344,6 +399,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -352,18 +411,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Theresa Helburn |
 | director | Theresa Helburn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Edmond Jones |
+| Scenic Design | Robert Edmond Jones |
 | costume designer | Robert Edmond Jones |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -378,6 +441,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Maxwell Anderson |
 | playwright | Maxwell Anderson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -399,7 +463,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

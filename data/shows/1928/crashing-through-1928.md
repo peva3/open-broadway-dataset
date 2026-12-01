@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-10-29"
-  closing: null
+  closing: "1928-12-01"
 counts:
   previews: null
   performances: 40
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Republic"
       city: "New York"
       start: "1928-10-29"
-      end: null
+      end: "1928-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -121,12 +121,22 @@ people:
       start: null
       end: null
       note: null
+    - character: "Andre Da Silva"
+      performer: "Alberto Carrillo"
+      person_id: "pbp-albertocarrillo"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "Oliver D Bailey"
+      person_id: "85958"
+    - role: "Producer"
       name: "Oliver D Bailey"
       person_id: "85958"
   crew: []
@@ -164,7 +174,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -206,12 +215,13 @@ Crashing Through (film), a 1928 American silent Western film
 | --- | --- |
 | Opened | 1928-10-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-12-01 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Republic, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -222,6 +232,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adre Da Silva | Alberto Carillo |
+| Andre Da Silva | Alberto Carrillo |
 | Another Steel Worker | Walter W Shuttleworth |
 | Christopher Manson | Gavin Gordon |
 | Consuelo | Rose Hobart |
@@ -241,6 +252,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -257,6 +272,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Oliver D Bailey |
 | producer | Oliver D Bailey |
 
 ## Stage Crew
@@ -271,6 +287,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Saxon Kling |
 | playwright | Saxon Kling |
 
 ## Box Office
@@ -291,7 +308,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

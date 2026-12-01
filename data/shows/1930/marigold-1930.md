@@ -136,8 +136,15 @@ people:
       role: "director"
       name: "Norman Page"
       person_id: "85467"
+    - department: "direction"
+      role: "Director"
+      name: "Norman Page"
+      person_id: "85467"
   producers:
     - role: "producer"
+      name: "Simon Ord"
+      person_id: "100297"
+    - role: "Producer"
       name: "Simon Ord"
       person_id: "100297"
   crew: []
@@ -206,6 +213,7 @@ sources:
 | --- | --- |
 | Opened | 1930-10-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -242,6 +250,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,6 +262,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Norman Page |
 | director | Norman Page |
 
 ## Design
@@ -260,6 +273,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Simon Ord |
 | producer | Simon Ord |
 
 ## Stage Crew
@@ -274,6 +288,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | F R Pryor, L. Allen Harker |
 | playwright | F R Pryor |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-01-01"
-  closing: null
+  closing: "1938-04-22"
 counts:
   previews: null
   performances: 69
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "National Theatre"
+    - name: "Mercury Theatre"
       city: "New York"
       start: "1938-01-01"
-      end: null
+      end: "1938-04-22"
       note: null
   pre_broadway:
     flagged: false
@@ -247,12 +247,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Attendant; Soldier"
+      performer: "Charles Baker"
+      person_id: "15939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "John Berry"
+      person_id: "pbp-johnberry"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Incidental Music"
       name: "Lehman Engel"
       person_id: "65787"
     - department: "direction"
@@ -263,6 +281,10 @@ people:
       role: "director"
       name: "Orson Welles"
       person_id: "86176"
+    - department: "direction"
+      role: "Director"
+      name: "Orson Welles"
+      person_id: "86176"
     - department: "design"
       role: "costume designer"
       name: "Millia Davenport"
@@ -271,7 +293,21 @@ people:
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Millia Davenport"
+      person_id: "79970"
+  producers:
+    - role: "Producer"
+      name: "Orson Welles"
+      person_id: "86176"
+    - role: "Producer"
+      name: "John Houseman"
+      person_id: "57753"
   crew:
     - role: "production manager"
       name: "Jean Rosenthal"
@@ -282,8 +318,18 @@ people:
     - role: "assistant stage manager"
       name: "William Alland"
       person_id: "110173"
+    - role: "Production Manager"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - role: "Assistant Stage Manager"
+      name: "William Alland"
+      person_id: "110173"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ross Elliott"
+      person_id: "96390"
+      character: "Soldier"
 box_office:
   source: null
   first_week: null
@@ -317,7 +363,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -338,7 +383,7 @@ sources:
 
 # The Shoemakers' Holiday
 
-*Revival play · opened 01 January 1938 at the National Theatre, New York*
+*Revival play · opened 01 January 1938 at the Mercury Theatre, New York*
 
 ## Run
 
@@ -346,12 +391,13 @@ sources:
 | --- | --- |
 | Opened | 1938-01-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-04-22 |
 | Performances | 69 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | National Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Mercury Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -365,6 +411,7 @@ No pre-Broadway engagement recorded.
 | A Dutch Skipper | Stefan Schnabel |
 | Askew | William Mowry |
 | Attendant | William Howell |
+| Attendant; Soldier | Charles Baker |
 | Dodger | Francis Carpenter |
 | Firk | Hiram Sherman |
 | Jane | Ruth Ford |
@@ -390,6 +437,7 @@ No pre-Broadway engagement recorded.
 | Soldier | Frederick Thompson |
 | Soldier | George Lloyd |
 | Soldier | "i" John Berry |
+| Soldier | John Berry |
 | Sybil | Edith Barrett |
 | The King | George Coulouris |
 
@@ -399,16 +447,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Soldier | Ross Elliott | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Lehman Engel |
 | composer (incidental music) | Lehman Engel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Orson Welles |
 | assistant director | Hiram Sherman |
 | director | Orson Welles |
 
@@ -416,6 +472,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Millia Davenport |
+| Scenic Design | Samuel Leve |
 | costume designer | Millia Davenport |
 | scenic designer | Samuel Leve |
 
@@ -423,6 +481,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harry Kaufman |
+| General Manager | George Zorn |
+| Press Representative | Henry Senber |
+| Producer | John Houseman, Orson Welles |
 | company manager | Harry Kaufman |
 | general manager | George Zorn |
 | press representative | Henry Senber |
@@ -431,6 +493,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Alland |
+| Production Manager | Jean Rosenthal |
 | assistant stage manager | William Alland |
 | production manager | Jean Rosenthal |
 | stage manager | Walter Ash |
@@ -443,6 +507,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Thomas Dekker |
 | playwright | Thomas Dekker |
 | theatre owner / operator | The Shubert Organization |
 
@@ -464,7 +529,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

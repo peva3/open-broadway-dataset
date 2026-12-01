@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-04-16"
   opening: "2007-05-02"
   closing: "2007-05-27"
 counts:
-  previews: null
+  previews: 17
   performances: 30
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "2007-05-02"
       end: "2007-05-27"
@@ -310,7 +310,92 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Otis Gardner; Philip Gaddarn"
+      performer: "Bill Camp"
+      person_id: "11069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Alexander Ashbrook; Aaron"
+      performer: "Xanthe Elbrick"
+      person_id: "112180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Claymore"
+      performer: "Tom Riis Farrell"
+      person_id: "105581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Smith; Handel"
+      performer: "Quentin Maré"
+      person_id: "90590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel; Melissa"
+      performer: "Ivy Vahanian"
+      person_id: "49197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adult Alexander Ashbrook"
+      performer: "Wayne Alan Wilcox"
+      person_id: "109585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir"
+      performer: "Evangelia Costantakos"
+      person_id: "32736"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Meshak Gardiner; Adult Thomas Ledbury; Adult Alexander Ashbrook"
+      performer: "Eric William Morris"
+      person_id: "31287"
+      covers: null
+      start: null
+      end: null
+    - character: "Angel; Melissa; Isobel Ashbrook; Alice Ashbrook"
+      performer: "Samantha Soule"
+      person_id: "98256"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Thomas Ledbury; Young Alexander Ashbrook; Aaron; Edward Ashbrook"
+      performer: "Renée Brna"
+      person_id: "92268"
+      covers: null
+      start: null
+      end: null
+    - character: "Otis Gardner; Lord Ashbrook; Mr. Claymore; Philip Gaddarn; Dr. Smith; Handel"
+      performer: "Sean Cullen"
+      person_id: "99121"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Lynch; Lady Ashbrook; Mrs. Hendry; Mrs. Milcote"
+      performer: "Alison Weller"
+      person_id: "3615"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Price; Toby; Molly"
+      performer: "Tinashe Kajese"
+      person_id: "105151"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -330,6 +415,22 @@ people:
       role: "vocal music arranger"
       name: "Derek Barnes"
       person_id: "23110"
+    - department: "music"
+      role: "Musical Director"
+      name: "Constantine Kitsopoulos"
+      person_id: "19631"
+    - department: "music"
+      role: "Conductor"
+      name: "Constantine Kitsopoulos"
+      person_id: "19631"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Warren \"Chip\" Prince"
+      person_id: "pbp-warrenchipprince"
+    - department: "music"
+      role: "Additional Vocal Arrangements"
+      name: "Derek Barnes"
+      person_id: "23110"
     - department: "direction"
       role: "fight director (original)"
       name: "Alision De Burgh"
@@ -342,6 +443,22 @@ people:
       role: "fight director (us)"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "Melly Still"
+      person_id: "78125"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Bruce Perry"
+      person_id: "13232"
+    - department: "direction"
+      role: "U.S. Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Original Fight Director"
+      name: "Alison De Burgh"
+      person_id: "3589"
     - department: "design"
       role: "sound designer (recreation)"
       name: "ACME Sound Partners"
@@ -382,6 +499,82 @@ people:
       role: "associate costume designer"
       name: "Scott Traugott"
       person_id: "99074"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Melly Still"
+      person_id: "78125"
+    - department: "design"
+      role: "Costume Design"
+      name: "Melly Still"
+      person_id: "78125"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ti Green"
+      person_id: "pbp-tigreen"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ti Green"
+      person_id: "pbp-tigreen"
+    - department: "design"
+      role: "Original Lighting Design"
+      name: "Paule Constable"
+      person_id: "88198"
+    - department: "design"
+      role: "Lighting Design Re-creation"
+      name: "Ed McCarthy"
+      person_id: "26599"
+    - department: "design"
+      role: "Original Sound Design"
+      name: "Christopher Shutt"
+      person_id: "18150"
+    - department: "design"
+      role: "Sound Design Re-creation"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Hair Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Wig Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "UK Associate Lighting Design"
+      name: "Nick Simmons"
+      person_id: "pbp-nicksimmons"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Nick Borisjuk"
+      person_id: "84646"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Cory Ching"
+      person_id: "19853"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Pamela Kupper"
+      person_id: "86657"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -392,6 +585,69 @@ people:
     - role: "producer (in association with)"
       name: "JAM Theatricals"
       person_id: "50021"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Lawrence Horowitz"
+      person_id: "pbp-lawrencehorowitz"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Ralph Guild"
+      person_id: "pbp-ralphguild"
+    - role: "Producer"
+      name: "Elan McAllister"
+      person_id: "pbp-elanmcallister"
+    - role: "Producer"
+      name: "Allan S. Gordon"
+      person_id: "pbp-allansgordon"
+    - role: "Co-Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Co-Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Co-Producer"
+      name: "CPI Entertainment"
+      person_id: "pbp-cpientertainment"
+    - role: "Co-Producer"
+      name: "Harriet Newman Leve"
+      person_id: "43578"
+    - role: "Co-Producer"
+      name: "Ron Nicynski"
+      person_id: "pbp-ronnicynski"
+    - role: "Co-Producer"
+      name: "Laurence Braun"
+      person_id: "pbp-laurencebraun"
+    - role: "Co-Producer"
+      name: "Bill Rollnick"
+      person_id: "11256"
+    - role: "Co-Producer"
+      name: "Nancy Ellison Rollnick"
+      person_id: "pbp-nancyellisonrollnick"
+    - role: "Original Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
   crew:
     - role: "production stage manager"
       name: "Kim Vernace"
@@ -402,6 +658,18 @@ people:
     - role: "stage manager"
       name: "Paul J Smith"
       person_id: "87714"
+    - role: "Production Manager"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "Production Stage Manager"
+      name: "Kim Vernace"
+      person_id: "63829"
+    - role: "Stage Manager"
+      name: "Paul J Smith"
+      person_id: "87714"
+    - role: "Assistant Stage Manager"
+      name: "Matthew Melchoirre"
+      person_id: "76737"
   orchestra:
     - instrument: "violin"
       performer: "Dale Stuckenbruck"
@@ -418,6 +686,34 @@ people:
     - instrument: "viola"
       performer: "Maxine Roach"
       person_id: "77505"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Constantine Kitsopoulos"
+      person_id: "19631"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Warren \"Chip\" Prince"
+      person_id: "pbp-warrenchipprince"
+      chair: null
+    - instrument: "Cello"
+      performer: "Deborah Assael Migliore"
+      person_id: "22663"
+      chair: null
+    - instrument: "String Bass"
+      performer: "Judith Sugarman"
+      person_id: "60742"
+      chair: null
+    - instrument: "Viola"
+      performer: "Maxine Roach"
+      person_id: "77505"
+      chair: null
+    - instrument: "Violin"
+      performer: "Elizabeth Lim Dutton"
+      person_id: "29655"
+      chair: null
+    - instrument: "Violin"
+      performer: "Dale Stuckenbruck"
+      person_id: "20546"
       chair: null
   replacements: []
 box_office:
@@ -568,11 +864,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -598,7 +891,7 @@ sources:
 
 # Coram Boy
 
-*Original play · opened 02 May 2007 at the Imperial Theatre (Broadway), New York*
+*Original play · opened 02 May 2007 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -609,12 +902,13 @@ Coram Boy is a play written by Helen Edmundson with music composed by Adrian Sut
 | Field | Value |
 | --- | --- |
 | Opened | 2007-05-02 |
-| Previewed from | — |
+| Previewed from | 2007-04-16 |
+| Previews | 17 |
 | Closed | 2007-05-27 |
 | Performances | 30 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -626,14 +920,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aaron | Xanthe Elbrick |
+| Adult Alexander Ashbrook | Wayne Alan Wilcox |
 | Adult Alexander Ashbrook | Wayne Wilcox |
 | Adult Thomas Ledbury | Dashiell Eaves |
 | Alice Ashbrook | Cristin Milioti |
+| Angel; Melissa | Ivy Vahanian |
 | Choir | Tinashe Kajese |
 | Choir | Zachary James |
 | Choir | Charlotte Cohn |
 | Choir | Daniel Neer |
 | Choir | Eric William Morris |
+| Choir | Evangelia Costantakos |
 | Choir | Evangelia Kingsley |
 | Choir | Alison Weller |
 | Choir | Gregory Wright |
@@ -649,6 +946,7 @@ No pre-Broadway engagement recorded.
 | Choir | Samantha Soule |
 | Choir | Sean Attebury |
 | Choir | Sean Cullen |
+| Dr. Smith; Handel | Quentin Maré |
 | Edward Ashbrook | Laura Heisler |
 | Handel | Quentin Maré |
 | Isobel Ashbrook | Karron Graves |
@@ -658,24 +956,42 @@ No pre-Broadway engagement recorded.
 | Meshak Gardiner | Brad Fleischer |
 | Miss Price | Angela Lin |
 | Molly | Jolly Abraham |
+| Mr. Claymore | Tom Riis Farrell |
 | Mrs. Hendry | Jacqueline Antaramian |
 | Mrs. Lynch | Jan Maxwell |
 | Mrs. Milcote | Kathleen McNenny |
 | Otis Gardner | Bill Camp |
+| Otis Gardner; Philip Gaddarn | Bill Camp |
 | Thomas Claymore | Tom Riis Farrell |
 | Toby | Uzo Aduba |
+| Young Alexander Ashbrook; Aaron | Xanthe Elbrick |
 | Young Thomas Ledbury | Charlotte Parry |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angel; Melissa; Isobel Ashbrook; Alice Ashbrook | Samantha Soule | Understudy/Swing |
+| Meshak Gardiner; Adult Thomas Ledbury; Adult Alexander Ashbrook | Eric William Morris | Understudy/Swing |
+| Miss Price; Toby; Molly | Tinashe Kajese | Understudy/Swing |
+| Mrs. Lynch; Lady Ashbrook; Mrs. Hendry; Mrs. Milcote | Alison Weller | Understudy/Swing |
+| Otis Gardner; Lord Ashbrook; Mr. Claymore; Philip Gaddarn; Dr. Smith; Handel | Sean Cullen | Understudy/Swing |
+| Young Thomas Ledbury; Young Alexander Ashbrook; Aaron; Edward Ashbrook | Renée Brna | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Vocal Arrangements | Derek Barnes |
+| Associate Conductor | Warren "Chip" Prince |
+| Conductor | Constantine Kitsopoulos |
+| Musical Director | Constantine Kitsopoulos |
 | associate conductor | Chip Prince |
 | composer | Adrian Sutton |
 | musical director | Constantine Kitsopoulos |
@@ -685,6 +1001,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Bruce Perry |
+| Director | Melly Still |
+| Original Fight Director | Alison De Burgh |
+| U.S. Fight Director | Thomas Schall |
 | assistant to the director | Bruce Perry |
 | fight director (original) | Alision De Burgh |
 | fight director (us) | Thomas Schall |
@@ -693,6 +1013,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Brian Russman, Cory Ching, Robert J Martin |
+| Assistant Lighting Designer | Pamela Kupper |
+| Associate Costume Designer | Scott Traugott |
+| Associate Scenic Designer | Paul Weimer, Ted LeFevre |
+| Associate Sound Designer | Nick Borisjuk |
+| Costume Design | Melly Still, Ti Green |
+| Hair Design | David H Lawrence |
+| Lighting Design Re-creation | Ed McCarthy |
+| Original Lighting Design | Paule Constable |
+| Original Sound Design | Christopher Shutt |
+| Scenic Design | Melly Still, Ti Green |
+| Sound Design Re-creation | ACME Sound Partners |
+| UK Associate Lighting Design | Nick Simmons |
+| Wig Design | David H Lawrence |
 | associate costume designer | Scott Traugott |
 | associate lighting designer | Pamela Kupper |
 | associate scenic designer | Paul Weimer |
@@ -708,6 +1042,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | StanczykCherpakov Casting |
+| Co-Producer | Bill Rollnick, CPI Entertainment, Harriet Newman Leve, JAM Theatricals, Jamie deRoy, Laurence Braun, Nancy Ellison Rollnick, Ron Nicynski |
+| Company Manager | Thom Clay |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Adrian Bryan Brown, Aperture Public Relations, Ian Bjorklund, Joe Perrotta |
+| Marketing | HHC Marketing |
+| Original Producer | National Theatre |
+| Producer | Allan S. Gordon, Bob Boyett, Daryl Roth, Debra Black, Elan McAllister, Eric Falkenstein, Lawrence Horowitz, Ostar Productions, Ralph Guild, Roy Furman, Stephanie P McClelland, The Shubert Organization |
 | advertising | Inc. Spotco |
 | casting | StanczykCherpakov Casting |
 | company manager | Thom Clay |
@@ -721,6 +1064,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Matthew Melchoirre |
+| Production Manager | David Benken |
+| Production Stage Manager | Kim Vernace |
+| Stage Manager | Paul J Smith |
 | assistant stage manager | Matthew Melchoirre |
 | production stage manager | Kim Vernace |
 | stage manager | Paul J Smith |
@@ -729,6 +1076,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Cello | Deborah Assael Migliore |
+| Keyboard | Constantine Kitsopoulos, Warren "Chip" Prince |
+| String Bass | Judith Sugarman |
+| Viola | Maxine Roach |
+| Violin | Dale Stuckenbruck, Elizabeth Lim Dutton |
 | cello | Deborah Assael Migliore |
 | string bass | Judith Sugarman |
 | viola | Maxine Roach |
@@ -738,6 +1090,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptor | Helen Edmundson |
+| Author of the Novel <i>Coram Boy</i> | Jamila Gavin |
+| Dialect Coach | Stephen Gabis |
+| Fight Captain | Eric William Morris |
+| Music | Adrian Sutton |
+| Music Coordinator | John Miller |
+| Music Preparation | Anixter Rice Music Services |
+| Production Photographer | Joan Marcus |
+| Synthesizer Programmer | Karl Mansfield |
+| Technical Supervisor | David Benken, Juniper Street Productions |
+| UK Dramaturg | Tom Morris |
 | costume assistant | Brian Russman |
 | dialect coach | Stephen Gabis |
 | dramaturg (uk) | Tom Morris |
@@ -793,12 +1156,8 @@ The benevolent Thomas Coram has recently opened a Foundling Hospital in London c
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

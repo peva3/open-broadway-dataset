@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-04-08"
   opening: "2005-05-01"
   closing: "2005-08-28"
 counts:
-  previews: null
+  previews: 27
   performances: 137
   intermissions: 1
 runtime_minutes: null
@@ -93,7 +93,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Richard Roma; John Williamson"
+      performer: "Jordan Lage"
+      person_id: "59258"
+      covers: null
+      start: null
+      end: null
+    - character: "Shelly Levene; George Aaronow"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      covers: null
+      start: null
+      end: null
+    - character: "James Lingk; Dave Moss; Baylen"
+      performer: "Jay Patterson"
+      person_id: "53333"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -105,6 +123,26 @@ people:
       role: "assistant director"
       name: "Paul Dobie"
       person_id: "87560"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Paul Dobie"
+      person_id: "87560"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
     - department: "design"
       role: "assistant lighting designer"
       name: "Aaron Spivey"
@@ -133,6 +171,26 @@ people:
       role: "scenic designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Laura Bauer"
+      person_id: "64853"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Bobby Tilley"
+      person_id: "12345"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Aaron Spivey"
+      person_id: "504"
   producers:
     - role: "producer (by special arrangement with )"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -143,6 +201,45 @@ people:
     - role: "producer (by special arrangment)"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Ronald Frankel"
+      person_id: "pbp-ronaldfrankel"
+    - role: "Producer"
+      name: "Philip Lacerte"
+      person_id: "pbp-philiplacerte"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Producer"
+      name: "Jay and Cindy Gutterman"
+      person_id: "pbp-jayandcindygutterman"
+    - role: "Producer"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "Producer"
+      name: "Barry Weisbord"
+      person_id: "8607"
+    - role: "Producer"
+      name: "ZenDog Productions"
+      person_id: "pbp-zendogproductions"
   crew:
     - role: "assistant stage manager"
       name: "Jill Cordle"
@@ -150,6 +247,12 @@ people:
     - role: "production stage manager"
       name: "William Joseph Barnes"
       person_id: "110967"
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Stage Manager"
+      name: "Jill Cordle"
+      person_id: "55376"
   orchestra: []
   replacements: []
 box_office:
@@ -375,11 +478,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -419,7 +519,8 @@ Glengarry Glen Ross debuted on Broadway on March 25, 1984, at the John Golden Th
 | Field | Value |
 | --- | --- |
 | Opened | 2005-05-01 |
-| Previewed from | — |
+| Previewed from | 2005-04-08 |
+| Previews | 27 |
 | Closed | 2005-08-28 |
 | Performances | 137 |
 | Intermissions | 1 |
@@ -449,7 +550,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| James Lingk; Dave Moss; Baylen | Jay Patterson | Understudy/Swing |
+| Richard Roma; John Williamson | Jordan Lage | Understudy/Swing |
+| Shelly Levene; George Aaronow | Jack Davidson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -459,6 +568,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Paul Dobie |
+| Director | Joe Mantello |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Managing Director | Ellen Richard |
 | assistant director | Paul Dobie |
 | director | Joe Mantello |
 
@@ -466,6 +580,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Aaron Spivey |
+| Associate Costume Designer | Bobby Tilley |
+| Associate Set Designer | Antje Ellermann |
+| Costume Design | Laura Bauer |
+| Lighting Design | Kenneth Posner |
 | assistant lighting designer | Aaron Spivey |
 | associate costume designer | Bobby Tilley |
 | associate scenic designer | Antje Ellermann |
@@ -478,6 +597,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Bernard Telsey |
+| Company Manager | Bruce Klinger |
+| General Manager | Albert Poland |
+| Press Representative | Irene Gandy, Jeffrey Richards Associates |
+| Producer | Barry Weisbord, Bob Boyett, JAM Theatricals, Jane Bergère, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Morton Swinsky, Ostar Productions, Philip Lacerte, Ronald Frankel, Stephanie P McClelland, ZenDog Productions |
 | advertising | Inc. Spotco |
 | associate press representative | Eric Sanders |
 | casting | Bernard Telsey |
@@ -492,6 +617,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Joseph Barnes |
+| Stage Manager | Jill Cordle |
 | assistant stage manager | Jill Cordle |
 | production stage manager | William Joseph Barnes |
 
@@ -503,6 +630,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Sam Chwat |
+| Playwright | David Mamet |
+| Produced by Special Arrangement with | Roundabout Theatre Company |
+| Produced in Association with | Herbert Goldsmith |
+| Production Photographer | Scott Landis |
+| Set Design | Santo Loquasto |
+| Technical Supervisor | Neil A Mazzella |
 | dialect coach | Sam Chwat |
 | playwright | David Mamet |
 | production photographer | Scott Landis |
@@ -560,13 +694,9 @@ Roma, unaware of Levene's fate, reveals his true intentions behind the partnersh
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

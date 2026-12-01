@@ -19,15 +19,15 @@ counts:
   intermissions: 0
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1970-04-08"
+      end: "1970-04-15"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Colonial Theatre"
-        city: "Boston"
-        start: "1970-04-08"
-        end: "1970-04-15"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -213,7 +213,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Kathleen Stanton"
+      performer: "Willi Burke"
+      person_id: "110142"
+      covers: null
+      start: null
+      end: null
+    - character: "Father Maloney; Father Stanislaus Coyne; John \"Black Jack\" Haggerty; Petey Boyle"
+      performer: "Ted Forlow"
+      person_id: "103205"
+      covers: null
+      start: null
+      end: null
+    - character: "Bessie Legg"
+      performer: "Elaine Cancilla"
+      person_id: "28854"
+      covers: null
+      start: null
+      end: null
+    - character: "Edward Quinn"
+      performer: "Edwin Steffe"
+      person_id: "28582"
+      covers: null
+      start: null
+      end: null
+    - character: "The Cruelty Man"
+      performer: "Jim Stevenson"
+      person_id: "55568"
+      covers: null
+      start: null
+      end: null
+    - character: "Matt Stanton"
+      performer: "Jay Stuart"
+      person_id: "53355"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -237,12 +273,32 @@ people:
       role: "musical supervisor"
       name: "Sam Pottle"
       person_id: "98174"
+    - department: "music"
+      role: "Musical Director"
+      name: "Herbert Grossman"
+      person_id: "46616"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Carlyle Hall"
+      person_id: "14588"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Sam Pottle"
+      person_id: "98174"
     - department: "direction"
       role: "director"
       name: "Albert Marre"
       person_id: "2158"
     - department: "direction"
       role: "choreographer"
+      name: "Todd Bolender"
+      person_id: "105216"
+    - department: "direction"
+      role: "Director"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "direction"
+      role: "Choreographer"
       name: "Todd Bolender"
       person_id: "105216"
     - department: "design"
@@ -253,11 +309,26 @@ people:
       role: "costume designer"
       name: "Robert Fletcher"
       person_id: "94108"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
   producers:
     - role: "producer (in association with)"
       name: "Gerald Goldsmith"
       person_id: "39878"
     - role: "producer"
+      name: "Mitch Leigh"
+      person_id: "81171"
+    - role: "Producer"
       name: "Mitch Leigh"
       person_id: "81171"
   crew:
@@ -267,6 +338,12 @@ people:
     - role: "production stage manager"
       name: "James S Gelb"
       person_id: "52116"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Stage Manager"
+      name: "Bob Burland"
+      person_id: "11950"
   orchestra: []
   replacements: []
 box_office:
@@ -328,19 +405,14 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -361,7 +433,7 @@ sources:
 
 # Cry for Us All
 
-*Original musical · opened 08 April 1970 at the Colonial Theatre, Boston*
+*Original musical · opened 08 April 1970 at the Broadhurst Theatre, New York*
 
 ## Summary
 
@@ -373,20 +445,17 @@ Cry for Us All is a musical with a book by William Alfred and Albert Marre, lyri
 | --- | --- |
 | Opened | 1970-04-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1970-04-15 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Colonial Theatre | Boston | 1970-04-08 | 1970-04-15 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -423,12 +492,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bessie Legg | Elaine Cancilla | Understudy/Swing |
+| Edward Quinn | Edwin Steffe | Understudy/Swing |
+| Father Maloney; Father Stanislaus Coyne; John "Black Jack" Haggerty; Petey Boyle | Ted Forlow | Understudy/Swing |
+| Kathleen Stanton | Willi Burke | Understudy/Swing |
+| Matt Stanton | Jay Stuart | Understudy/Swing |
+| The Cruelty Man | Jim Stevenson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Carlyle Hall |
+| Musical Director | Herbert Grossman |
+| Musical Supervisor | Sam Pottle |
 | composer | Mitch Leigh |
 | lyricist | Phyllis Robinson |
 | musical director | Herbert Grossman |
@@ -439,6 +522,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Todd Bolender |
+| Director | Albert Marre |
 | choreographer | Todd Bolender |
 | director | Albert Marre |
 
@@ -446,6 +531,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Fletcher |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Robert Fletcher |
 | lighting designer | Howard Bay |
 
@@ -453,6 +541,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Lee Solters, Ted Goldsmith |
+| Producer | Mitch Leigh |
 | press representative | Lee Solters |
 | producer | Mitch Leigh |
 | producer (in association with) | Gerald Goldsmith |
@@ -461,6 +551,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James S Gelb |
+| Stage Manager | Bob Burland |
 | production stage manager | James S Gelb |
 | stage manager | Bob Burland |
 
@@ -472,6 +564,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play "Hogan's Goat" | William Alfred |
+| Book | Albert Marre, William Alfred |
+| Lyrics | Phyllis Robinson, William Alfred |
+| Music | Mitch Leigh |
+| Produced in association with | Gerald Goldsmith |
 | bookwriter | Albert Marre |
 | source material (based on play) | William Alfred |
 
@@ -501,16 +598,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -13,12 +13,15 @@ the Docker image — is derived and disposable.
 third-party extracts              pipeline                        outputs
 ────────────────────────          ───────────────────────         ────────────────────────
 OBD CSV export            ──▶  obd.Dataset (in memory)   ──▶  data/shows/<year>/<slug>.md
+Playbill Vault show index ──▶  playbill_shows.search/choose
+Playbill person lists     ──▶  playbill_shows.fill/apply
+Drama Nerds CC0 export    ──▶  dramanerds.choose/apply
 Wikipedia API             ──▶  wikipedia.resolve_all    ──┐
 Playbill weekly grosses   ──▶  grosses.load_playbill    ──┼─▶  render.render_show
 CORGIS weekly grosses     ──▶  grosses.load_corgis      ──┤
 Tony Awards site          ──▶  tony.load / tony.link    ──┤
                                                           │
-data/cache/ (gitignored) ◀──  Wikipedia, Playbill, Tony caches ──┘
+data/cache/ (gitignored) ◀──  Wikipedia, Playbill, Tony, drama caches ──┘
 ```
 
 ## Data flow
@@ -44,13 +47,26 @@ data/cache/ (gitignored) ◀──  Wikipedia, Playbill, Tony caches ──┘
    recently closed production are marked return engagements; older matches are
    revivals. Opening dates are extracted from Wikipedia article text only when a
    dated sentence names a Broadway opening or first preview.
-6. `tony.load()` parses the cached ceremony pages; `tony.link()` matches each
+6. `playbill_shows.search()` queries Playbill's public show index by title and
+   `choose()` picks the Broadway production whose opening year and theatre agree
+   with the local record. The `vault` command caches that choice in
+   `data/cache/playbill_shows/entries.json` and downloads each production's
+   person list.
+7. `playbill_shows.fill()` and `apply()` merge Playbill's cast, replacements,
+   understudies, music and production-team credits, and fill missing preview,
+   opening, closing and performance data. Playbill's New York house is treated
+   as canonical for a Broadway run, which corrects tryout-only venues in the
+   seed.
+8. `dramanerds` reads the local CC0 NDJSON export and fills only facts that are
+   still missing (dates, counts, venue, and a cast-name fallback when the
+   production has no cast credits). It never overwrites Playbill.
+9. `tony.load()` parses the cached ceremony pages; `tony.link()` matches each
    printed production to a `Show` by title and ceremony window and resolves a
    person recipient to `person_id` through that show's cast credits.
-7. `render.render_show()` splits credits into cast (grouped by character) and
+10. `render.render_show()` splits credits into cast (grouped by character) and
    departments, separates the New York house from any pre-Broadway venue, and
    writes front matter plus tables.
-8. Files land at `data/shows/<opening-year>/<slug>-<year>.md`; undated runs use
+11. Files land at `data/shows/<opening-year>/<slug>-<year>.md`; undated runs use
    `data/shows/undated/`.
 
 ## Key decisions
@@ -119,14 +135,41 @@ fallback and cross-check.
 
 The seed ends in 2020, so `discover.py` reads the weekly Playbill reports
 directly: any title with a run after 2020 that does not overlap a seed
-production becomes a candidate. This found 199 runs (149 new productions, 50
+production becomes a candidate. This found 207 runs (149 new productions, 58
 revivals), including 12 return engagements of shows that had closed within
-three years. The mechanism is deliberately conservative — a title that is a
+three years. Nineteen of them are the same production as a seed record that the
+2020 cut-off marked never-opened, so `merge_cancelled()` folds the real run back
+into that seed record instead of rendering a duplicate. The mechanism is deliberately conservative — a title that is a
 substring variant of a still-running show, or whose dates overlap a seed run,
 is not duplicated. A variant of a production that closed decades ago does not
 suppress a new show of a similar name (for example *The Outsiders*, 2024). Discovered records carry `discovered-from-box-office` and no seed
 credits; their opening date is only filled when a dated Wikipedia sentence
-confirms it (28 of 199).
+confirms it; Playbill's dated production record fills the rest, leaving 187 of
+the 188 rendered discovered runs with an opening date.
+
+### 2026-12-01 — Playbill Vault fills credits, not just grosses
+
+The seed's credit depth is uneven: understudies are effectively absent, and the
+188 discovered runs have no seed credits at all. Playbill's
+public show index identifies the matching Broadway production, and its person
+list supplies the original cast, replacements, standbys/understudies/swings,
+music team and production team with character or job labels. That is the only
+source here that pairs names with roles at scale, so it is the credit spine.
+Playbill's dated theatre also overrides a seed venue that names only the
+pre-Broadway tryout house. Credits are merged, never replaced; a person is
+matched by normalised name to an existing id, otherwise a deterministic
+`pbp-<name>` id is created so reruns are stable.
+
+### 2026-12-01 — Drama Nerds is a CC0 gap-filler, not a rival index
+
+The Drama Nerds export (CC0) covers 6,961 Broadway productions from 1927 with
+dates, counts, venue and cast names. Its cast has no character labels and its
+dates are occasionally wrong, so it is used only where a field is still null and
+only after Playbill has had its turn. It is not used to add titles that the seed
+lacks: 257 Drama Nerds titles have no local match and most are variants,
+concerts or ballets, so adding them would create duplicates faster than it would
+create coverage. The remaining ~154 plausible omissions stay documented as a
+gap instead of being guessed into the dataset.
 
 ### 2026-12-01 — Gaps are data, not omissions
 
@@ -144,9 +187,10 @@ and the pre-1927 rows stay available in the raw extract for a later decision.
 ## Gotchas
 
 - **Tryout theatres.** The seed sometimes files the pre-Broadway tryout venue as
-  the Broadway house. *Show Boat* 1927 is filed at the National Theatre in
-  Washington DC. The renderer moves it to `venues.pre_broadway` and flags it
-  rather than silently correcting it.
+  the Broadway house. *Show Boat* 1927 was filed at the National Theatre in
+  Washington DC. When Playbill matches the production, its dated New York house
+  replaces the seed value (Ziegfeld Theatre); unmatched records still move the
+  non-New-York venue into `venues.pre_broadway` and are flagged.
 - **Lowercased source names.** Person names are lowercase in the CSVs; the
   display name is recovered from the person URL, with a title-case fallback.
   Hyphenated surnames lose their hyphen when the URL is used.
@@ -155,10 +199,13 @@ and the pre-1927 rows stay available in the raw extract for a later decision.
   entity resolution runs.
 - **No billing order.** The seed sorts credits alphabetically; "top billing" is
   not recoverable from it.
-- **Seed ends in 2020.** Productions opening 2021–2026 are absent and must be
-  added before the site can claim to be current.
-- **Understudies are a real gap, not a bug.** The seed has no understudy/swing
-  coverage. Do not paper over it with guesses.
+- **Seed ends in 2020.** Productions opening 2021–2026 are absent from the seed;
+  `discover.py` adds the runs that appear in weekly grosses (188 rendered after
+  merging 19 back into the seed), but a short run with no reported week can
+  still be missing.
+- **Credit depth is uneven.** Playbill supplies understudies and replacements for
+  most matched productions, but coverage is not universal: unmatched records and
+  some very old or very short runs still have gaps.
 - **Wikipedia rate limits.** The search API throttles after bursts. The resolver
   uses batched title lookups and an on-disk cache instead of search.
 - **Playbill is the box-office spine; CORGIS is the fallback.** Weekly Playbill

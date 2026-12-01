@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "2005-01-31"
       end: "2005-01-31"
@@ -98,10 +98,45 @@ people:
       role: "composer"
       name: "Jack Feldman"
       person_id: "50237"
+    - department: "direction"
+      role: "\"A New Kind of George\" Director"
+      name: "Peter Hedges"
+      person_id: "pbp-peterhedges"
+    - department: "direction"
+      role: "\"My Beautiful Goddamn City\" and \"Miami\" Director"
+      name: "John Rando"
+      person_id: "58401"
+    - department: "direction"
+      role: "\"Madagascar\" and \"and the will becomes a garden again\" Director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "\"Stand-Up\" Director"
+      name: "Erica Gould"
+      person_id: "pbp-ericagould"
+    - department: "direction"
+      role: "MCC Theater Artistic Director"
+      name: "Robert LuPone"
+      person_id: "94456"
+    - department: "direction"
+      role: "MCC Theater Artistic Director"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - department: "direction"
+      role: "MCC Theater Associate Artistic Director"
+      name: "William Cantler"
+      person_id: "110356"
+    - department: "direction"
+      role: "MCC Theater Executive Director"
+      name: "John G. Schultz"
+      person_id: "pbp-johngschultz"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "MCC Theater"
+      person_id: "70890"
   crew: []
   orchestra: []
   replacements: []
@@ -159,7 +194,7 @@ sources:
 
 # Escape: 6 Ways to Get Away (2)
 
-*Original other · opened 31 January 2005 at the Circle in the Square (Broadway), New York*
+*Original other · opened 31 January 2005 at the Circle in the Square Theatre, New York*
 
 ## Run
 
@@ -167,11 +202,12 @@ sources:
 | --- | --- |
 | Opened | 2005-01-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2005-01-31 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -197,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -206,7 +246,15 @@ No understudies, standbys or swings recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| "A New Kind of George" Director | Peter Hedges |
+| "Madagascar" and "and the will becomes a garden again" Director | Doug Hughes |
+| "My Beautiful Goddamn City" and "Miami" Director | John Rando |
+| "Stand-Up" Director | Erica Gould |
+| MCC Theater Artistic Director | Bernard Telsey, Robert LuPone |
+| MCC Theater Associate Artistic Director | William Cantler |
+| MCC Theater Executive Director | John G. Schultz |
 
 ## Design
 
@@ -216,6 +264,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | MCC Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -230,6 +279,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "A New Kind of George" Writer | Peter Hedges |
+| "Madagascar" Writer | John Guare |
+| "My Beautiful Goddamn City" Writer | Jon Robin Baitz |
+| "Stand Up" Writer | Neil LaBute |
+| "and the will becomes a garden" Writer | Tim Blake Nelson |
+| Excerpt from "Miami" Writer | Wendy Wasserstein |
+| Lyrics for "Miami" | Bruce Sussman, Jack Feldman |
+| Music for "Miami" | Jack Feldman |
 | bookwriter | Wendy Wasserstein |
 | playwright | Tim Blake Nelson |
 

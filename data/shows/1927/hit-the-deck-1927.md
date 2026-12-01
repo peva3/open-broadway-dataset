@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-04-25"
-  closing: null
+  closing: "1928-02-25"
 counts:
   previews: null
   performances: 352
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "4/25/1927 - ? Belasco Theatre"
-      city: null
+    - name: "Belasco Theatre"
+      city: "New York"
       start: "1927-04-25"
-      end: null
+      end: "1928-02-25"
       note: null
   pre_broadway:
     flagged: false
@@ -415,6 +415,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bunny"
+      performer: "Edward Allen"
+      person_id: "27660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dinty"
+      performer: "Arnold Brown"
+      person_id: "6700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine"
+      performer: "Jack Bruns"
+      person_id: "50104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chia Sun; Ensemble"
+      performer: "Nancy Corrigan"
+      person_id: "83447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Roberts"
+      performer: "Jerome Daley"
+      person_id: "54793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob"
+      performer: "Robert Duenwihe"
+      person_id: "94011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mat"
+      performer: "Roger Gray"
+      person_id: "95387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Loulou"
+      performer: "Louise Groody"
+      person_id: "69468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liet. Alan Clark"
+      performer: "John McCauley"
+      person_id: "58096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mun Fang; Ensemble"
+      performer: "Billy Sobel"
+      person_id: "11619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Carney"
+      person_id: "pbp-marycarney"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -431,10 +508,34 @@ people:
       role: "composer"
       name: "Vincent Youmans"
       person_id: "107487"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Lannin"
+      person_id: "87772"
+    - department: "music"
+      role: "Orchestration"
+      name: "Stephen Jones"
+      person_id: "101302"
+    - department: "music"
+      role: "Orchestration"
+      name: "Paul Lannin"
+      person_id: "87772"
     - department: "direction"
       role: "director"
       name: "Alexander Leftwich"
       person_id: "2653"
+    - department: "direction"
+      role: "Director"
+      name: "Lew M Fields"
+      person_id: "66959"
+    - department: "direction"
+      role: "Director"
+      name: "Alexander Leftwich"
+      person_id: "2653"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Seymour Felix"
+      person_id: "99370"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -443,10 +544,24 @@ people:
       role: "costume designer"
       name: "Mark Mooring"
       person_id: "74735"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ward and Harvey Studios"
+      person_id: "pbp-wardandharveystudios"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mark Mooring"
+      person_id: "74735"
   producers:
     - role: "producer"
       name: "Vincent Youmans"
       person_id: "107487"
+    - role: "Producer"
+      name: "Vincent Youmans"
+      person_id: "107487"
+    - role: "Producer"
+      name: "Lew M Fields"
+      person_id: "66959"
   crew: []
   orchestra: []
   replacements: []
@@ -482,7 +597,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -509,7 +623,7 @@ sources:
 
 # Hit the Deck
 
-*Original musical · opened 25 April 1927 at the 4/25/1927 - ? Belasco Theatre*
+*Original musical · opened 25 April 1927 at the Belasco Theatre, New York*
 
 ## Summary
 
@@ -523,12 +637,13 @@ The first London production opened at the Hippodrome on July 3, 1927 and ran for
 | --- | --- |
 | Opened | 1927-04-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-02-25 |
 | Performances | 352 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | 4/25/1927 - ? Belasco Theatre |
-| Status | open-ended |
+| Broadway theatre | Belasco Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -541,9 +656,14 @@ No pre-Broadway engagement recorded.
 | Ah Lung | Anthony Knilling |
 | Battling Smith | Franker Woods |
 | Bilge | Charles King |
+| Bob | Robert Duenwihe |
+| Bunny | Edward Allen |
+| Capt. Roberts | Jerome Daley |
 | Charlotte Payne | Madeline Cameron |
+| Chia Sun; Ensemble | Nancy Corrigan |
 | Chick | Ben Carswell |
 | Coolie | Ah Chong |
+| Dinty | Arnold Brown |
 | Donkey | Brian Donlevy |
 | Ensemble | Sid Salzberg |
 | Ensemble | Victor Young |
@@ -578,12 +698,18 @@ No pre-Broadway engagement recorded.
 | Ensemble | Beatrice Wilson |
 | Ensemble | Rachel Chester |
 | Ensemble | Ruth Witmer |
+| Ensemble | Mary Carney |
 | Four Mandarins | Lyric Quartette |
 | Four Missionaries | Locust Sisters |
 | Gus | Cliff Whitcombe |
 | Lavinia | Stella Mayhew |
+| Liet. Alan Clark | John McCauley |
 | Lieut. Alan Clark | John McCauley |
+| Loulou | Louise Groody |
+| Marine | Jack Bruns |
+| Mat | Roger Gray |
 | Mun Fang | Billy Sobel |
+| Mun Fang; Ensemble | Billy Sobel |
 | Performer | Edward Allen |
 | Performer | Jack Bruns |
 | Performer | Jerome Daley |
@@ -600,10 +726,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Paul Lannin |
+| Orchestration | Paul Lannin, Stephen Jones |
 | composer | Vincent Youmans |
 | lyricist | Leo Robin |
 | musical director | Paul Lannin |
@@ -612,12 +744,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Seymour Felix |
+| Director | Alexander Leftwich, Lew M Fields |
 | director | Alexander Leftwich |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mark Mooring |
+| Scenic Design | Ward and Harvey Studios |
 | costume designer | Mark Mooring |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -625,6 +761,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lew M Fields, Vincent Youmans |
 | producer | Vincent Youmans |
 
 ## Stage Crew
@@ -639,6 +776,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Herbert Fields |
+| Lyrics | Clifford Grey, Leo Robin |
+| Music | Vincent Youmans |
+| Source Material (from the play) | Hubert Osborne |
 | bookwriter | Herbert Fields |
 
 ## Box Office
@@ -659,7 +800,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

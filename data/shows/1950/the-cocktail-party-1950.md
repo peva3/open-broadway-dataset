@@ -93,6 +93,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Hugh Williams"
+      person_id: "47751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Henry Daniell"
+      person_id: "46073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rhoderick Walker"
+      person_id: "92391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robin Craven"
+      person_id: "95127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carol Goodner"
+      person_id: "14726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Margaret Phillips"
+      person_id: "72612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Faith Brook"
+      person_id: "33374"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,8 +150,20 @@ people:
       role: "director"
       name: "E Martin Browne"
       person_id: "26178"
+    - department: "direction"
+      role: "Director"
+      name: "E Martin Browne"
+      person_id: "26178"
     - department: "design"
       role: "lighting designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Lighting Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -112,6 +173,9 @@ people:
     - role: "producer (by arrangement with)"
       name: "Ltd. Sherek Players"
       person_id: "99760"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew:
     - role: "general stage manager"
       name: "Barnett Owen"
@@ -120,6 +184,27 @@ people:
       name: "Donald Bain"
       person_id: "24170"
     - role: "assistant stage manager"
+      name: "Rhoderick Walker"
+      person_id: "92391"
+    - role: "Stage Manager"
+      name: "Donald Bain"
+      person_id: "24170"
+    - role: "General Stage Manager"
+      name: "Kenneth Fraser"
+      person_id: "pbp-kennethfraser"
+    - role: "General Stage Manager"
+      name: "Richard Bender"
+      person_id: "92513"
+    - role: "Assistant Stage Manager"
+      name: "Avril Conquest"
+      person_id: "7861"
+    - role: "General Stage Manager"
+      name: "William Owen"
+      person_id: "pbp-williamowen"
+    - role: "General Stage Manager"
+      name: "Barnett Owen"
+      person_id: "8455"
+    - role: "Assistant Stage Manager"
       name: "Rhoderick Walker"
       person_id: "92391"
   orchestra: []
@@ -226,6 +311,7 @@ The play starts out seeming to be a light satire of the traditional British draw
 | --- | --- |
 | Opened | 1950-01-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-01-13 |
 | Performances | 409 |
 | Intermissions | 0 |
@@ -250,12 +336,23 @@ No pre-Broadway engagement recorded.
 | Julia | Cathleen Nesbitt |
 | Lavinia Chamberlayne | Eileen Peel |
 | Peter Quilpe | Grey Blake |
+| Unnamed role | Carol Goodner |
+| Unnamed role | Faith Brook |
+| Unnamed role | Henry Daniell |
+| Unnamed role | Hugh Williams |
+| Unnamed role | Margaret Phillips |
+| Unnamed role | Rhoderick Walker |
+| Unnamed role | Robin Craven |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -265,18 +362,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | E Martin Browne |
 | director | E Martin Browne |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Raymond Sovey |
+| Scenic Design | Raymond Sovey |
 | lighting designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | D'Arcy Miller, Harry Essex |
+| General Manager | Harry Fleischman |
+| Press Representative | Frank Goodman, Lewis Harmon, Peggy Phillips, Richard Maney |
+| Producer | Gilbert Miller |
 | company manager | Harry Essex |
 | general manager | Harry Fleischman |
 | press representative | Peggy Phillips |
@@ -287,6 +391,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Avril Conquest, Rhoderick Walker |
+| General Stage Manager | Barnett Owen, Kenneth Fraser, Richard Bender, William Owen |
+| Stage Manager | Donald Bain |
 | assistant stage manager | Rhoderick Walker |
 | general stage manager | Barnett Owen |
 | stage manager | Donald Bain |
@@ -299,6 +406,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Arrangements | Alexander Haas |
+| Orchestra Supervisor | Alexander Haas |
+| Produced By Arrangement With | Sherek Players, Ltd. |
 | playwright | TS Eliot |
 
 ## Box Office

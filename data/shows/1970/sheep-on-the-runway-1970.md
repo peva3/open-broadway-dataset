@@ -13,13 +13,13 @@ dates:
   opening: "1970-01-31"
   closing: "1970-05-02"
 counts:
-  previews: null
+  previews: 16
   performances: 97
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1970-01-31"
       end: "1970-05-02"
@@ -238,7 +238,7 @@ sources:
 
 # Sheep on the Runway
 
-*Original play · opened 31 January 1970 at the Hayes Theatre, New York*
+*Original play · opened 31 January 1970 at the Helen Hayes Theatre, New York*
 
 ## Run
 
@@ -246,11 +246,12 @@ sources:
 | --- | --- |
 | Opened | 1970-01-31 |
 | Previewed from | — |
+| Previews | 16 |
 | Closed | 1970-05-02 |
 | Performances | 97 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -284,6 +285,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

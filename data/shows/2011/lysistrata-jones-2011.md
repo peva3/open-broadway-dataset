@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2011-11-12"
   opening: "2011-12-14"
   closing: "2012-01-08"
 counts:
-  previews: null
+  previews: 34
   performances: 30
   intermissions: 1
 runtime_minutes: null
@@ -149,7 +149,71 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "'Uardo"
+      performer: "Alexander Aguilar"
+      person_id: "2572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tyllis"
+      performer: "Ato Blankson Wood"
+      person_id: "7545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myrrhine"
+      performer: "Laquet Sharnell Pringle"
+      person_id: "64609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinesias"
+      performer: "Alex Wyse"
+      person_id: "2560"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lysistrata Jones; Robin; Myrrhine; Lampito"
+      performer: "Libby Servais"
+      person_id: "67151"
+      covers: null
+      start: null
+      end: null
+    - character: "Hetaira"
+      performer: "LaVon Fisher Wilson"
+      person_id: "64480"
+      covers: null
+      start: null
+      end: null
+    - character: "Robin; Myrrhine; Lampito; Cleonice"
+      performer: "Barrett Wilbert Weed"
+      person_id: "8495"
+      covers: null
+      start: null
+      end: null
+    - character: "Mick"
+      performer: "Alexander Aguilar"
+      person_id: "2572"
+      covers: null
+      start: null
+      end: null
+    - character: "Mick; Cinesias; 'Uardo; Tyllis"
+      performer: "Jared Zirilli"
+      person_id: "53075"
+      covers: null
+      start: null
+      end: null
+    - character: "Xander; Cinesias; 'Uardo; Harold"
+      performer: "Charlie Sutton"
+      person_id: "17243"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -161,6 +225,22 @@ people:
       role: "composer"
       name: "Lewis Flinn"
       person_id: "67019"
+    - department: "music"
+      role: "Music Director"
+      name: "Brad Simmons"
+      person_id: "12585"
+    - department: "music"
+      role: "Conductor"
+      name: "Brad Simmons"
+      person_id: "12585"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Chris Haberl"
+      person_id: "pbp-chrishaberl"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Lewis Flinn"
+      person_id: "67019"
     - department: "direction"
       role: "director"
       name: "Dan Knechtges"
@@ -169,6 +249,22 @@ people:
       role: "associate choreographer"
       name: "Jessica Hartman"
       person_id: "55165"
+    - department: "direction"
+      role: "Director"
+      name: "Dan Knechtges"
+      person_id: "20677"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dan Knechtges"
+      person_id: "20677"
+    - department: "direction"
+      role: "Associate Choreographer/Resident Choreographer"
+      name: "Jessica Hartman"
+      person_id: "55165"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Nick Eilerman"
+      person_id: "84662"
     - department: "design"
       role: "scenic designer"
       name: "Allen Moyer"
@@ -181,6 +277,50 @@ people:
       role: "lighting designer"
       name: "Michael Gottlieb"
       person_id: "78717"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Co-Costume Design"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Co-Costume Design"
+      name: "Thomas Charles LeGalley"
+      person_id: "pbp-thomascharleslegalley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael Gottlieb"
+      person_id: "78717"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Mark Adam Rampmeyer"
+      person_id: "74553"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jonathan Collins"
+      person_id: "59113"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Zach Williamson"
+      person_id: "112465"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jeremy Cunningham"
+      person_id: "54722"
   producers:
     - role: "producer"
       name: "Hilary A Williams"
@@ -188,8 +328,82 @@ people:
     - role: "producer`"
       name: "Takonkiet Viravan"
       person_id: "102949"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Paula Herold"
+      person_id: "pbp-paulaherold"
+    - role: "Producer"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "Producer"
+      name: "Joseph Smith"
+      person_id: "60030"
+    - role: "Producer"
+      name: "Michael McCabe"
+      person_id: "78954"
+    - role: "Producer"
+      name: "John Breglio"
+      person_id: "pbp-johnbreglio"
+    - role: "Producer"
+      name: "Takonkiet Viravan"
+      person_id: "102949"
+    - role: "Producer"
+      name: "Hilary A Williams"
+      person_id: "46947"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "James G. Robinson"
+      person_id: "pbp-jamesgrobinson"
+    - role: "Original Producer"
+      name: "Dallas Theater Center"
+      person_id: "pbp-dallastheatercenter"
+    - role: "New York Premiere Producer"
+      name: "Transport Group Theatre Company"
+      person_id: "pbp-transportgrouptheatrecompany"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Lois Griffing"
+      person_id: "68329"
+    - role: "Stage Manager"
+      name: "Thomas Recktenwald"
+      person_id: "104724"
+    - role: "Assistant Stage Manager"
+      name: "Neveen Mahmoud"
+      person_id: "84467"
+  orchestra:
+    - instrument: "Keyboard 1"
+      performer: "Brad Simmons"
+      person_id: "12585"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Chris Haberl"
+      person_id: "pbp-chrishaberl"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Freddy Hall"
+      person_id: "pbp-freddyhall"
+      chair: null
+    - instrument: "Bass"
+      performer: "Alan Stevens Hewitt"
+      person_id: "pbp-alanstevenshewitt"
+      chair: null
+    - instrument: "Drums"
+      performer: "Marques Walls"
+      person_id: "pbp-marqueswalls"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Wilson Torres"
+      person_id: "111900"
+      chair: null
+    - instrument: "Vocalist/Percussion"
+      performer: "Biti Strauchn"
+      person_id: "pbp-bitistrauchn"
+      chair: null
+    - instrument: "Keyboard and Electronic Drum Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -279,13 +493,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -322,7 +531,8 @@ Lysistrata Jones is a musical comedy adaptation of Aristophanes' comedy Lysistra
 | Field | Value |
 | --- | --- |
 | Opened | 2011-12-14 |
-| Previewed from | — |
+| Previewed from | 2011-11-12 |
+| Previews | 34 |
 | Closed | 2012-01-08 |
 | Performances | 30 |
 | Intermissions | 1 |
@@ -338,6 +548,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 'Uardo | Alexander Aguilar |
+| Cinesias | Alex Wyse |
 | Cinesius | Alex Wyse |
 | Cleonice | Kat Nejat |
 | Harold | Teddy Toye |
@@ -347,11 +559,13 @@ No pre-Broadway engagement recorded.
 | Lysistrata Jones | Patti Murin |
 | Mhyrinne | LaQuet Sharnell |
 | Mick | Josh Segarra |
+| Myrrhine | Laquet Sharnell Pringle |
 | Performer | Charlie Sutton |
 | Performer | Jared Zirilli |
 | Performer | Libby Servais |
 | Performer | Barrett Wilbert Weed |
 | Robin | Lindsay Nicole Chambers |
+| Tyllis | Ato Blankson Wood |
 | Tyllus | Ato Blankson Wood |
 | Uardo | Alexander Aguilar |
 | Xander | Jason Tam |
@@ -360,12 +574,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hetaira | LaVon Fisher Wilson | Understudy/Swing |
+| Lysistrata Jones; Robin; Myrrhine; Lampito | Libby Servais | Understudy/Swing |
+| Mick | Alexander Aguilar | Understudy/Swing |
+| Mick; Cinesias; 'Uardo; Tyllis | Jared Zirilli | Understudy/Swing |
+| Robin; Myrrhine; Lampito; Cleonice | Barrett Wilbert Weed | Understudy/Swing |
+| Xander; Cinesias; 'Uardo; Harold | Charlie Sutton | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Chris Haberl |
+| Conductor | Brad Simmons |
+| Music Director | Brad Simmons |
+| Orchestrations | Lewis Flinn |
 | composer | Lewis Flinn |
 | musical director | Brad Simmons |
 
@@ -373,6 +602,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Nick Eilerman |
+| Associate Choreographer/Resident Choreographer | Jessica Hartman |
+| Choreographer | Dan Knechtges |
+| Director | Dan Knechtges |
 | associate choreographer | Jessica Hartman |
 | director | Dan Knechtges |
 
@@ -380,6 +613,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Jeremy Cunningham |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Craig Stelzenmuller |
+| Associate Scenic Designer | Jonathan Collins |
+| Associate Sound Designer | Zach Williamson |
+| Co-Costume Design | David C Woolard, Thomas Charles LeGalley |
+| Hair and Wig Design | Mark Adam Rampmeyer |
+| Lighting Design | Michael Gottlieb |
+| Scenic Design | Allen Moyer |
+| Sound Design | Tony Meola |
 | costume designer | David C Woolard |
 | lighting designer | Michael Gottlieb |
 | scenic designer | Allen Moyer |
@@ -388,21 +631,57 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Meredith Morgan |
+| Casting | Cindy Tolan |
+| Company Manager | John E Gendron |
+| General Press Representative | The Hartman Group |
+| Marketing Direction | Anne Rippey, Type A Marketing |
+| New York Premiere Producer | Transport Group Theatre Company |
+| Original Producer | Dallas Theater Center |
+| Press Representative | Frances White, Michael Hartman, Tom D'Ambrosio |
+| Producer | Alan Wasser, Broadway+Across+America, Hilary A Williams, James G. Robinson, John Breglio, Joseph Smith, Michael McCabe, Paula Herold, Takonkiet Viravan |
 | producer | Hilary A Williams |
 | producer` | Takonkiet Viravan |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Neveen Mahmoud |
+| Production Stage Manager | Lois Griffing |
+| Stage Manager | Thomas Recktenwald |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Alan Stevens Hewitt |
+| Drums | Marques Walls |
+| Guitar | Freddy Hall |
+| Keyboard 1 | Brad Simmons |
+| Keyboard 2 | Chris Haberl |
+| Keyboard and Electronic Drum Programmer | Randy Cohen |
+| Percussion | Wilson Torres |
+| Vocalist/Percussion | Biti Strauchn |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Arrangements | Lewis Flinn |
+| Book | Douglas Carter Beane |
+| Dance Captain | Charlie Sutton |
+| Developed and First Presented in New York at | The Gym at Judson |
+| General Management | Aaron Lustbader, Alan Wasser Associates, Allan Williams |
+| Lyrics | Lewis Flinn |
+| Media Design | Howard Werner |
+| Music | Lewis Flinn |
+| Music Coordinator | Dean Sharenow |
+| Music Copyist | Alex Vorse |
+| Photographer | Joan Marcus |
+| Produced in Association with | Marianne Mills, Martin McCallum, Tony Meola |
+| Production Management | Juniper Street Productions |
 | bookwriter | Douglas Carter Beane |
 
 ## Box Office
@@ -442,14 +721,8 @@ The plot of the musical is inspired by the plot of the ancient Greek play Lysist
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

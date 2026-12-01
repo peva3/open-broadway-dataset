@@ -13,8 +13,8 @@ dates:
   opening: "2014-04-13"
   closing: "2014-10-05"
 counts:
-  previews: null
-  performances: 0
+  previews: 20
+  performances: 173
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -312,8 +312,9 @@ sources:
 | --- | --- |
 | Opened | 2014-04-13 |
 | Previewed from | 2014-03-25 |
+| Previews | 20 |
 | Closed | 2014-10-05 |
-| Performances | unknown |
+| Performances | 173 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Circle in the Square (Broadway), New York |
@@ -334,6 +335,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

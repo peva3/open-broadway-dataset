@@ -626,6 +626,216 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jim; Pete"
+      performer: "Boris Aplon"
+      person_id: "12474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lottie; Ensemble"
+      performer: "Marilyn Bladd"
+      person_id: "73811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeb; Vallon"
+      performer: "Lawrence Haynes"
+      person_id: "65312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake"
+      performer: "Milton Lyon"
+      person_id: "80106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Doryce Brown"
+      person_id: "25524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joanne Budill"
+      person_id: "56115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dawin Emanuel"
+      person_id: "22474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Fleming"
+      person_id: "57460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Landlady; Old Lady on the Levee"
+      performer: "Sarah Floyd"
+      person_id: "98721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Nun"
+      performer: "Barbara Ford"
+      person_id: "8221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mareda Gaither"
+      person_id: "72252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mother Superior"
+      performer: "Ellen Gleason"
+      person_id: "29931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Russell Goodwin"
+      person_id: "96950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Louise Hawthorne"
+      person_id: "69475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barker; Drunk; Ensemble; Man with guitar"
+      performer: "Charles Kuestner"
+      person_id: "16587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William McDaniel"
+      person_id: "111146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "DeAnn Mears"
+      person_id: "22523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sport"
+      performer: "Roland Miles"
+      person_id: "95509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly; Ensemble"
+      performer: "Dorothy Mirr"
+      person_id: "25289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Backwoodsman; Windy"
+      performer: "Arthur Newman"
+      person_id: "7203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kim (child)"
+      performer: "Adele Newton"
+      person_id: "1026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barker; Rubber Face"
+      performer: "Thomas R Powell"
+      person_id: "104718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William W Reynolds"
+      person_id: "111654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sally"
+      performer: "Gloria Sacks"
+      person_id: "41131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peg Shirley"
+      person_id: "88457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Christine Spencer"
+      person_id: "17975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joseph Tanner"
+      person_id: "60051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Kim"
+      performer: "Greta Thormsen"
+      person_id: "42055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "DeLoyd Tibbs"
+      person_id: "22531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ethel"
+      performer: "Gloria Wynder"
+      person_id: "41160"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -654,6 +864,10 @@ people:
       role: "orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Julius Rudel"
+      person_id: "61356"
     - department: "direction"
       role: "assistant to the director"
       name: "Michael Shurtleff"
@@ -662,6 +876,14 @@ people:
       role: "director (staging)"
       name: "William Hammerstein"
       person_id: "110796"
+    - department: "direction"
+      role: "Staging"
+      name: "William Hammerstein"
+      person_id: "110796"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -670,10 +892,25 @@ people:
       role: "costume designer"
       name: "John Boyt"
       person_id: "56949"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Boyt"
+      person_id: "56949"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Center Light Opera Company"
+      person_id: "pbp-newyorkcitycenterlightoperacompany"
   crew:
     - role: "stage manager"
       name: "Hans Sondheimer"
@@ -681,6 +918,12 @@ people:
     - role: "production stage manager"
       name: "Lucia Victor"
       person_id: "69772"
+    - role: "Production Stage Manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "Stage Manager"
+      name: "Hans Sondheimer"
+      person_id: "43125"
   orchestra: []
   replacements: []
 box_office:
@@ -753,6 +996,7 @@ The musical was first produced in 1927 by Florenz Ziegfeld. The premiere of Show
 | --- | --- |
 | Opened | 1954-05-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-05-16 |
 | Performances | 15 |
 | Intermissions | 1 |
@@ -769,6 +1013,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Backwoodsman | Arthur Newman |
+| Backwoodsman; Windy | Arthur Newman |
+| Barker; Drunk; Ensemble; Man with guitar | Charles Kuestner |
+| Barker; Rubber Face | Thomas R Powell |
 | Cap'n Andy | Burl Ives |
 | Captain Andy | Stanley Carlson |
 | Captain Andy | Richard Wentworth |
@@ -782,43 +1029,70 @@ No pre-Broadway engagement recorded.
 | Congress of Beauties | DeAnn Mears |
 | Congress of Beauties | Joanne Budill |
 | Congress of Beauties | Peg Shirley |
+| Dolly; Ensemble | Dorothy Mirr |
 | Doorman at Trocadero | Walter Brown |
 | Doorman at Trocadero | Bill Smith |
 | Ellie | Diana Drake |
 | Ellie | Marian Niles |
 | Ensemble | Walter P Brown |
+| Ensemble | William McDaniel |
 | Ensemble | William Starling |
+| Ensemble | William W Reynolds |
+| Ensemble | Christine Spencer |
 | Ensemble | Clyde Turner |
+| Ensemble | Dawin Emanuel |
+| Ensemble | DeAnn Mears |
+| Ensemble | DeLoyd Tibbs |
 | Ensemble | Dorothy Mirr |
+| Ensemble | Doryce Brown |
 | Ensemble | Eugene S Brice |
 | Ensemble | Frederick Thomas |
 | Ensemble | Gloria Sacks |
 | Ensemble | Ida Johnson |
 | Ensemble | James Martindale |
+| Ensemble | Joanne Budill |
+| Ensemble | John Fleming |
 | Ensemble | John Neilsen |
 | Ensemble | Joseph Crawford |
+| Ensemble | Joseph Tanner |
+| Ensemble | Louise Hawthorne |
 | Ensemble | Madeline Porter |
+| Ensemble | Mareda Gaither |
 | Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | Barbara Sohmers |
+| Ensemble | Peg Shirley |
 | Ensemble | Adelaide Boatner |
 | Ensemble | Rina Falcone |
 | Ensemble | Benjamin Bajorek |
 | Ensemble | Benjamin Plotkin |
 | Ensemble | Rodester Timmons |
 | Ensemble | Rose Virga |
+| Ensemble | Russell Goodwin |
 | Ensemble | Sheila Mathews |
+| Ensemble; Ethel | Gloria Wynder |
+| Ensemble; Kim | Greta Thormsen |
+| Ensemble; Mother Superior | Ellen Gleason |
+| Ensemble; Nun | Barbara Ford |
+| Ensemble; Sally | Gloria Sacks |
+| Ensemble; Sport | Roland Miles |
 | Fatima | Ann Barry |
 | Frank | Donn Driver |
 | Frank | Jack Albertson |
 | Frank | Jack Blair |
 | Gaylord Ravenal | Robert Rounseville |
+| Jake | Milton Lyon |
 | Jeb | Lawrence Haynes |
+| Jeb; Vallon | Lawrence Haynes |
+| Jim; Pete | Boris Aplon |
 | Joe | William C Smith |
 | Joe | Lawrence Winters |
 | Julie | Helena Bliss |
 | Kim | Greta Thormsen |
 | Kim (as a child) | Adele Newton |
+| Kim (child) | Adele Newton |
+| Landlady; Old Lady on the Levee | Sarah Floyd |
 | Lottie | Marilyn Bladd |
+| Lottie; Ensemble | Marilyn Bladd |
 | Magnolia | Laurel Hurley |
 | Man with guitar | Charles Kuestner |
 | Nun | Barbara Ford |
@@ -860,10 +1134,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Julius Rudel |
 | composer | Jerome Kern |
 | composer/lyricist (additional) | Joseph E Howard |
 | lyricist | Oscar Hammerstein II |
@@ -875,6 +1154,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Michael Shurtleff |
+| Staging | William Hammerstein |
 | assistant to the director | Michael Shurtleff |
 | director (staging) | William Hammerstein |
 
@@ -882,6 +1163,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Boyt |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Howard Bay |
 | costume designer | John Boyt |
 | lighting designer | Jean Rosenthal |
 
@@ -889,12 +1173,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Center Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Lucia Victor |
+| Stage Manager | Hans Sondheimer |
 | production stage manager | Lucia Victor |
 | stage manager | Hans Sondheimer |
 
@@ -906,6 +1193,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel | Edna Ferber |
+| Book | Oscar Hammerstein II |
+| Lyrics | Oscar Hammerstein II |
+| Music | Jerome Kern |
 | settings | Howard Bay |
 | source material (based on novel) | Edna Ferber |
 

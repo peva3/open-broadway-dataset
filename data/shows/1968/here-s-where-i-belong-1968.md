@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1968-02-07"
   opening: "1968-03-03"
   closing: "1968-03-03"
 counts:
-  previews: null
+  previews: 20
   performances: 1
   intermissions: 1
 runtime_minutes: null
@@ -310,7 +310,169 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lee"
+      performer: "James Coco"
+      person_id: "51342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Tripp"
+      performer: "Dena Dietrich"
+      person_id: "22920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rabbit Holman"
+      performer: "Scott Jarvis"
+      person_id: "99001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abra Bacon"
+      performer: "Heather MacRae"
+      person_id: "44875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "British Purchasing Agent; Ensemble"
+      performer: "Darrell J Askey"
+      person_id: "21315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Juana"
+      performer: "Joetta Cherry"
+      person_id: "56639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Faith"
+      performer: "Graciela Daniele"
+      person_id: "41747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bud Fleming"
+      person_id: "13375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Rabbit Holman"
+      performer: "John Johann"
+      person_id: "57843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Della; Ensemble"
+      performer: "Dorothy D Lister"
+      person_id: "24977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Will Hamilton"
+      performer: "Richard Marr"
+      person_id: "92958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; School Child"
+      performer: "Tod Miller"
+      person_id: "105208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Eva"
+      performer: "Aniko Morgan"
+      person_id: "5069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Joe"
+      performer: "Joseph Nelson"
+      person_id: "59883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Newspaper Man"
+      performer: "Taylor Reed"
+      person_id: "103142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Miss Ida"
+      performer: "Barbara Webb"
+      person_id: "8416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; School Child"
+      performer: "Lee Wilson"
+      person_id: "65769"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Bacon"
+      performer: "Dena Dietrich"
+      person_id: "22920"
+      covers: null
+      start: null
+      end: null
+    - character: "Caleb Trask"
+      performer: "Scott Jarvis"
+      person_id: "99001"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Heink; Mrs. Tripp"
+      performer: "Joyce McDonald"
+      person_id: "60537"
+      covers: null
+      start: null
+      end: null
+    - character: "Aron Trask"
+      performer: "Tod Miller"
+      person_id: "105208"
+      covers: null
+      start: null
+      end: null
+    - character: "Abra Bacon"
+      performer: "Joan Nelson"
+      person_id: "55992"
+      covers: null
+      start: null
+      end: null
+    - character: "Lee"
+      performer: "Taylor Reed"
+      person_id: "103142"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -334,12 +496,40 @@ people:
       role: "musical director"
       name: "Theodore Saidenberg"
       person_id: "104191"
+    - department: "music"
+      role: "Musical Director"
+      name: "Theodore Saidenberg"
+      person_id: "104191"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Glenn Osser"
+      person_id: "40986"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Norman Leyden"
+      person_id: "pbp-normanleyden"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Theodore Saidenberg"
+      person_id: "104191"
     - department: "direction"
       role: "director"
       name: "Michael Kahn"
       person_id: "78828"
     - department: "direction"
       role: "choreographer"
+      name: "Tony Mordente"
+      person_id: "105939"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Kahn"
+      person_id: "78828"
+    - department: "direction"
+      role: "Choreographer"
       name: "Tony Mordente"
       person_id: "105939"
     - department: "design"
@@ -354,8 +544,23 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
+      name: "Mitch Miller"
+      person_id: "81172"
+    - role: "Producer"
       name: "Mitch Miller"
       person_id: "81172"
   crew:
@@ -365,6 +570,12 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "D W Koehler"
+      person_id: "20376"
   orchestra: []
   replacements: []
 box_office:
@@ -396,11 +607,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -435,7 +643,8 @@ Here's Where I Belong is a musical with a book by Alex Gordon (a nom de plume of
 | Field | Value |
 | --- | --- |
 | Opened | 1968-03-03 |
-| Previewed from | — |
+| Previewed from | 1968-02-07 |
+| Previews | 20 |
 | Closed | 1968-03-03 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -451,10 +660,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Abra Bacon | Heather MacRae |
 | Adam Trask | Paul Rogers |
 | Aron Trask | Ken Kercheval |
 | British Purchasing Agent | Darrell Askey |
+| British Purchasing Agent; Ensemble | Darrell J Askey |
 | Caleb Trask | Walter McGinn |
+| Della; Ensemble | Dorothy D Lister |
+| Ensemble | Bud Fleming |
 | Ensemble | Clifford Scott |
 | Ensemble | David McCorkle |
 | Ensemble | "ii" David Thomas |
@@ -477,11 +690,24 @@ No pre-Broadway engagement recorded.
 | Ensemble | Barbara Webb |
 | Ensemble | Ray Kirchner |
 | Ensemble | Richard Marr |
+| Ensemble | David Thomas |
+| Ensemble; Eva | Aniko Morgan |
+| Ensemble; Faith | Graciela Daniele |
+| Ensemble; Joe | Joseph Nelson |
+| Ensemble; Juana | Joetta Cherry |
+| Ensemble; Miss Ida | Barbara Webb |
+| Ensemble; Newspaper Man | Taylor Reed |
+| Ensemble; Rabbit Holman | John Johann |
+| Ensemble; School Child | Tod Miller |
+| Ensemble; School Child | Lee Wilson |
+| Ensemble; Will Hamilton | Richard Marr |
 | Eva | Aniko Morgan |
 | Juana | Joetta Cherry |
 | Kate | Nancy Wickwire |
+| Lee | James Coco |
 | Mrs. Bacon | Bette Henritze |
 | Mrs. Heink | Patricia Kelly |
+| Mrs. Tripp | Dena Dietrich |
 | Newspaper Man | Taylor Reed |
 | Performer | Bud Fleming |
 | Performer | Dena Dietrich |
@@ -489,6 +715,7 @@ No pre-Broadway engagement recorded.
 | Performer | Heather MacRae |
 | Performer | James Coco |
 | Performer | Scott Jarvis |
+| Rabbit Holman | Scott Jarvis |
 | School Child | Tod Miller |
 | Will Hamilton | Casper Roos |
 
@@ -496,12 +723,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abra Bacon | Joan Nelson | Understudy/Swing |
+| Aron Trask | Tod Miller | Understudy/Swing |
+| Caleb Trask | Scott Jarvis | Understudy/Swing |
+| Lee | Taylor Reed | Understudy/Swing |
+| Mrs. Bacon | Dena Dietrich | Understudy/Swing |
+| Mrs. Heink; Mrs. Tripp | Joyce McDonald | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Glenn Osser, Jonathan Tunick, Norman Leyden |
+| Musical Director | Theodore Saidenberg |
+| Vocal Arrangements | Theodore Saidenberg |
 | composer | Robert Waldman |
 | dance music arranger | Arnold Goland |
 | lyricist | Alfred Uhry |
@@ -512,6 +753,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Tony Mordente |
+| Director | Michael Kahn |
 | choreographer | Tony Mordente |
 | director | Michael Kahn |
 
@@ -519,6 +762,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Ming Cho Lee |
 | costume designer | Ruth Morley |
 | lighting designer | Jules Fisher |
 | scenic designer | Ming Cho Lee |
@@ -527,6 +773,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Frank Goodman, Martin Schwartz |
+| Producer | Mitch Miller |
 | press representative | Martin Schwartz |
 | producer | Mitch Miller |
 
@@ -534,6 +782,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Dodds |
+| Stage Manager | D W Koehler |
 | production stage manager | William Dodds |
 | stage manager | D W Koehler |
 
@@ -545,6 +795,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel "East of Eden" by | John Steinbeck |
+| Book | Gordon Cotler |
+| Dance Arrangements | Arnold Goland |
+| Lyrics | Alfred Uhry |
+| Music | Robert Waldman |
 | bookwriter | Terrence McNally |
 | source material (based on novel) | John Steinbeck |
 
@@ -566,8 +821,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -575,7 +828,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

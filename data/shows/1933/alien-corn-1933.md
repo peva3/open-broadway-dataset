@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-02-20"
-  closing: null
+  closing: "1933-05-13"
 counts:
   previews: null
   performances: 98
@@ -22,7 +22,7 @@ venues:
     - name: "Belasco Theatre"
       city: "New York"
       start: "1933-02-20"
-      end: null
+      end: "1933-05-13"
       note: null
   pre_broadway:
     flagged: false
@@ -133,16 +133,34 @@ people:
       role: "technical director"
       name: "Kate Drain Lawson"
       person_id: "62023"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Kate Drain Lawson"
+      person_id: "62023"
     - department: "design"
       role: "scenic designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Scenic Design"
       name: "Cleon Throckmorton"
       person_id: "19001"
   producers:
     - role: "producer"
       name: "Katharine Cornell"
       person_id: "62156"
+    - role: "Producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
   crew:
     - role: "stage manager"
+      name: "James Vincent"
+      person_id: "52248"
+    - role: "Stage Manager"
       name: "James Vincent"
       person_id: "52248"
   orchestra: []
@@ -180,7 +198,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -209,12 +226,13 @@ sources:
 | --- | --- |
 | Opened | 1933-02-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-05-13 |
 | Performances | 98 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -244,6 +262,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -252,6 +274,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
+| Technical Director | Kate Drain Lawson |
 | director (staging) | Guthrie McClintic |
 | technical director | Kate Drain Lawson |
 
@@ -259,18 +283,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Katharine Cornell |
 | producer | Katharine Cornell |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | James Vincent |
 | stage manager | James Vincent |
 
 ## Orchestra
@@ -281,6 +308,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Manager | Gertrude Macy |
+| Writer | Sidney Howard |
 | playwright | Sidney Howard |
 
 ## Box Office
@@ -301,7 +330,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

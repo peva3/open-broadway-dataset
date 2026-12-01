@@ -184,12 +184,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broderick"
+      performer: "Arthur L. Jarrett"
+      person_id: "pbp-arthurljarrett"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Max Marlin"
+      person_id: "77367"
+    - department: "music"
+      role: "Incidental Music"
       name: "Max Marlin"
       person_id: "77367"
     - department: "direction"
@@ -200,12 +211,35 @@ people:
       role: "director (staging)"
       name: "Norman Lloyd"
       person_id: "85439"
+    - department: "direction"
+      role: "Staging"
+      name: "Hume Cronyn"
+      person_id: "47793"
+    - department: "direction"
+      role: "Staging"
+      name: "Norman Lloyd"
+      person_id: "85439"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Anna Sokolow"
+      person_id: "5696"
     - department: "design"
       role: "lighting designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
+      name: "The Phoenix Theatre"
+      person_id: "103864"
+    - role: "Producer"
       name: "The Phoenix Theatre"
       person_id: "103864"
   crew:
@@ -213,6 +247,12 @@ people:
       name: "Paul A Foley"
       person_id: "87405"
     - role: "company stage manager"
+      name: "Robert Woods"
+      person_id: "95014"
+    - role: "Production Stage Manager"
+      name: "Paul Foley"
+      person_id: "87606"
+    - role: "Company Stage Manager"
       name: "Robert Woods"
       person_id: "95014"
   orchestra: []
@@ -278,6 +318,7 @@ sources:
 | --- | --- |
 | Opened | 1953-12-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-01-10 |
 | Performances | 42 |
 | Intermissions | 0 |
@@ -295,6 +336,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alderman Doyle | David Clarke |
 | Broderick | Arthur Jarrett |
+| Broderick | Arthur L. Jarrett |
 | Citizen of New York | Dan Hogan |
 | Citizen of New York | Donald Draper |
 | Citizen of New York | Elizabeth Johnstone |
@@ -322,16 +364,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Max Marlin |
 | composer (incidental music) | Max Marlin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Anna Sokolow |
+| Staging | Hume Cronyn, Norman Lloyd |
 | choreographer | Anna Sokolow |
 | director (staging) | Norman Lloyd |
 
@@ -339,18 +388,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | lighting designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Phoenix Theatre |
 | producer | The Phoenix Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Stage Manager | Robert Woods |
+| Production Stage Manager | Paul Foley |
 | company stage manager | Robert Woods |
 | production stage manager | Paul A Foley |
 
@@ -362,6 +416,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costumes Supervised | Alvin Colt |
+| Writer | Sidney Howard |
 | costumes supervisor | Alvin Colt |
 | playwright | Sidney Howard |
 

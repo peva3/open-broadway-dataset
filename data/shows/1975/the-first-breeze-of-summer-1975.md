@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-06-07"
   opening: "1975-06-10"
   closing: "1975-07-19"
 counts:
-  previews: null
+  previews: 3
   performances: 48
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1975-06-10"
       end: "1975-07-19"
@@ -156,12 +156,78 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Hope"
+      performer: "Petronia"
+      person_id: "pbp-petronia"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lou Edwards"
+      performer: "Reyno"
+      person_id: "pbp-reyno"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Jerry Cleveland"
+      person_id: "54904"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Bill Cobbs"
+      person_id: "11079"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Bebe Drake Hooks"
+      person_id: "8954"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Lou Myers"
+      person_id: "68917"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Petronia"
+      person_id: "pbp-petronia"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Roland Sanchez"
+      person_id: "95518"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Martha Short Goldsen"
+      person_id: "75161"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Samm Art Williams"
+      person_id: "98265"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Douglas Turner Ward"
+      person_id: "25756"
+    - department: "direction"
+      role: "Director"
       name: "Douglas Turner Ward"
       person_id: "25756"
     - department: "design"
@@ -176,15 +242,36 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mary Mease Warren"
+      person_id: "76101"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Negro Ensemble Company"
+      person_id: "pbp-negroensemblecompany"
   crew:
     - role: "production stage manager"
       name: "Horacena J Taylor"
       person_id: "47311"
     - role: "assistant stage manager"
+      name: "Jerry Cleveland"
+      person_id: "54904"
+    - role: "Production Stage Manager"
+      name: "Horacena J Taylor"
+      person_id: "47311"
+    - role: "Assistant Stage Manager"
       name: "Jerry Cleveland"
       person_id: "54904"
   orchestra: []
@@ -233,12 +320,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -259,19 +343,20 @@ sources:
 
 # The First Breeze of Summer
 
-*Original play · opened 10 June 1975 at the Palace Theatre (Broadway), New York*
+*Original play · opened 10 June 1975 at the Palace Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1975-06-10 |
-| Previewed from | — |
+| Previewed from | 1975-06-07 |
+| Previews | 3 |
 | Closed | 1975-07-19 |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -289,7 +374,9 @@ No pre-Broadway engagement recorded.
 | Harper Edwards | Douglas Turner Ward |
 | Hattie | Ethel Ayler |
 | Hope | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Hope | Petronia |
 | Joe Drake | Peter DeMaio |
+| Lou Edwards | Reyno |
 | Lucretia | Janet League |
 | Milton Edwards | Moses Gunn |
 | Nate Edwards | Charles Brown |
@@ -305,7 +392,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Bill Cobbs | Understudy/Swing |
+| Understudy | Jerry Cleveland | Understudy/Swing |
+| Understudy | Lou Myers | Understudy/Swing |
+| Understudy | Martha Short Goldsen | Understudy/Swing |
+| Understudy | Bebe Drake Hooks | Understudy/Swing |
+| Understudy | Roland Sanchez | Understudy/Swing |
+| Understudy | Samm Art Williams | Understudy/Swing |
+| Understudy | Petronia | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -315,12 +415,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Douglas Turner Ward |
 | director | Douglas Turner Ward |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mary Mease Warren |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Edward Burbridge |
 | costume designer | Mary Mease Warren |
 | lighting designer | Thomas Skelton |
 | scenic designer | Edward Burbridge |
@@ -329,6 +433,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Krone-Olim Advertising, Inc |
+| General Manager | Dorothy Olim Associates, Inc. |
+| General Press Representative | Howard Atlee |
+| Producer | Negro Ensemble Company |
 | advertising | Inc. Krone-Olim Advertising |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Howard Atlee |
@@ -338,6 +446,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jerry Cleveland |
+| Production Stage Manager | Horacena J Taylor |
 | assistant stage manager | Jerry Cleveland |
 | production stage manager | Horacena J Taylor |
 
@@ -349,6 +459,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Premiered on March 2, 1975 | St. Mark's Playhouse |
+| Produced in Association with | Woodie King |
+| Production Coordinator | Steve Carter |
+| Technical Advisor | Mitch Miller |
+| Writer | Leslie Lee |
 | playwright | Leslie Lee |
 | production coordinator | Steve Carter |
 | technical advisor | Mitch Miller |
@@ -378,15 +493,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

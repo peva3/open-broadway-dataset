@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-04-13"
-  closing: null
+  closing: "1933-04-22"
 counts:
   previews: null
   performances: 12
@@ -26,7 +26,7 @@ venues:
       - name: "Empire Theatre"
         city: "London"
         start: "1933-04-13"
-        end: null
+        end: "1933-04-22"
         note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
   tours: []
 people:
@@ -357,74 +357,19 @@ people:
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1989-10-22"
-  last_week: "1989-12-31"
-  weeks: 11
-  total_gross: 4721700
-  total_attendance: 103647
-  total_performances: 65
-  average_ticket: 45.56
-  average_capacity_pct: 84.3
-  best_week: "1989-12-31"
-  best_week_gross: 501011
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1989-10-22"
-      gross: 306813
-      attendance: 6788
-      capacity_pct: 93.5
-      performances: 0
-    - week: "1989-10-29"
-      gross: 481944
-      attendance: 11131
-      capacity_pct: 95.82
-      performances: 0
-    - week: "1989-11-05"
-      gross: 430665
-      attendance: 9681
-      capacity_pct: 83.34
-      performances: 1
-    - week: "1989-11-12"
-      gross: 490059
-      attendance: 10436
-      capacity_pct: 89.84
-      performances: 8
-    - week: "1989-11-19"
-      gross: 486528
-      attendance: 10638
-      capacity_pct: 91.58
-      performances: 8
-    - week: "1989-11-26"
-      gross: 489138
-      attendance: 10469
-      capacity_pct: 90.13
-      performances: 8
-    - week: "1989-12-03"
-      gross: 435816
-      attendance: 9405
-      capacity_pct: 80.97
-      performances: 8
-    - week: "1989-12-10"
-      gross: 411831
-      attendance: 9008
-      capacity_pct: 77.55
-      performances: 8
-    - week: "1989-12-17"
-      gross: 372067
-      attendance: 8096
-      capacity_pct: 69.7
-      performances: 8
-    - week: "1989-12-24"
-      gross: 315828
-      attendance: 6957
-      capacity_pct: 59.89
-      performances: 8
-    - week: "1989-12-31"
-      gross: 501011
-      attendance: 11038
-      capacity_pct: 95.02
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "The Threepenny Opera"
   url: "https://en.wikipedia.org/wiki/The_Threepenny_Opera"
@@ -442,13 +387,14 @@ recordings: []
 flags:
   - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -466,9 +412,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # The Threepenny Opera
@@ -488,12 +431,13 @@ The Threepenny Opera has been performed in the United Kingdom, the United States
 | --- | --- |
 | Opened | 1933-04-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-04-22 |
 | Performances | 12 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
+| Status | closed |
 
 The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
@@ -501,7 +445,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 
 | Venue | City | Start | End | Note |
 | --- | --- | --- | --- | --- |
-| Empire Theatre | London | 1933-04-13 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+| Empire Theatre | London | 1933-04-13 | 1933-04-22 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -556,6 +500,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -600,20 +548,7 @@ No orchestra credits recorded.
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 11 |
-| First report | 1989-10-22 |
-| Last report | 1989-12-31 |
-| Total gross | $4,721,700 |
-| Paid attendance | 103,647 |
-| Reported performances | 65 |
-| Average ticket | $45.56 |
-| Average capacity | 84.3% |
-| Best week | 1989-12-31 · $501,011 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -643,21 +578,20 @@ Scene 4: "Thursday afternoon: Mac the Knife takes leave of his wife and flees fr
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Threepenny Opera](https://en.wikipedia.org/wiki/The_Threepenny_Opera) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1965-01-13"
       end: "1965-01-16"
@@ -93,12 +93,128 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sylvia Goldman"
+      performer: "Fritzi Burr"
+      person_id: "37224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stan Smith"
+      performer: "Ed Crowley"
+      person_id: "26546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes Graham"
+      performer: "Martha Greenhouse"
+      person_id: "75093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobo Crane"
+      performer: "Michael Kearney"
+      person_id: "pbp-michaelkearney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phil Brennan"
+      performer: "Jack Kelly"
+      person_id: "50376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richie Goldman"
+      performer: "Christopher Man"
+      person_id: "18112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Canvasser"
+      performer: "Ed Preble"
+      person_id: "26616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Smith"
+      performer: "Arlen Snyder"
+      person_id: "6560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Smith"
+      performer: "Ned Wertimer"
+      person_id: "84071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julie Crane"
+      performer: "Collin Wilcox"
+      person_id: "19378"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Julie Crane"
+      performer: "Marya Manning Case"
+      person_id: "pbp-maryamanningcase"
+      covers: null
+      start: null
+      end: null
+    - character: "Richie Goldman"
+      performer: "Steve Chall"
+      person_id: "pbp-stevechall"
+      covers: null
+      start: null
+      end: null
+    - character: "Agnes Graham; Sylvia Goldman"
+      performer: "Marilyn Chris"
+      person_id: "73818"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobo Crane"
+      performer: "Christopher Man"
+      person_id: "18112"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Smith"
+      performer: "Ed Preble"
+      person_id: "26616"
+      covers: null
+      start: null
+      end: null
+    - character: "Fred Smith; Stan Smith"
+      performer: "Clark Ranger"
+      person_id: "18726"
+      covers: null
+      start: null
+      end: null
+    - character: "Phil Brennan"
+      performer: "Arlen Snyder"
+      person_id: "6560"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Gordon"
+      person_id: "78712"
+    - department: "direction"
+      role: "Director"
       name: "Michael Gordon"
       person_id: "78712"
     - department: "design"
@@ -109,6 +225,18 @@ people:
       role: "costume designer"
       name: "Thomas Becher"
       person_id: "104357"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Thomas Becher"
+      person_id: "104357"
   producers:
     - role: "producer (in association with)"
       name: "Ann Rork"
@@ -116,7 +244,22 @@ people:
     - role: "producer"
       name: "Eddie White"
       person_id: "26833"
-  crew: []
+    - role: "Producer"
+      name: "Leonard Sillman"
+      person_id: "66451"
+    - role: "Producer"
+      name: "Sandy Farber"
+      person_id: "98542"
+    - role: "Producer"
+      name: "Eddie White"
+      person_id: "26833"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Bill O'Brien"
+      person_id: "11231"
+    - role: "Stage Manager"
+      name: "Clark Ranger"
+      person_id: "18726"
   orchestra: []
   replacements: []
 box_office:
@@ -148,13 +291,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -176,7 +316,7 @@ sources:
 
 # The Family Way
 
-*Original play · opened 13 January 1965 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 13 January 1965 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -188,11 +328,12 @@ The Family Way is a 1966 British comedy-drama film produced and directed by John
 | --- | --- |
 | Opened | 1965-01-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1965-01-16 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -203,6 +344,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Agnes Graham | Martha Greenhouse |
+| Arthur Smith | Ned Wertimer |
+| Bobo Crane | Michael Kearney |
+| Canvasser | Ed Preble |
+| Fred Smith | Arlen Snyder |
+| Julie Crane | Collin Wilcox |
 | Performer | Christopher Man |
 | Performer | Collin Wilcox |
 | Performer | Ed Crowley |
@@ -212,12 +359,28 @@ No pre-Broadway engagement recorded.
 | Performer | Arlen Dean Snyder |
 | Performer | Martha Greenhouse |
 | Performer | Ned Wertimer |
+| Phil Brennan | Jack Kelly |
+| Richie Goldman | Christopher Man |
+| Stan Smith | Ed Crowley |
+| Sylvia Goldman | Fritzi Burr |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes Graham; Sylvia Goldman | Marilyn Chris | Understudy/Swing |
+| Arthur Smith | Ed Preble | Understudy/Swing |
+| Bobo Crane | Christopher Man | Understudy/Swing |
+| Fred Smith; Stan Smith | Clark Ranger | Understudy/Swing |
+| Julie Crane | Marya Manning Case | Understudy/Swing |
+| Phil Brennan | Arlen Snyder | Understudy/Swing |
+| Richie Goldman | Steve Chall | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -227,12 +390,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Gordon |
 | director | Michael Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Thomas Becher |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | Thomas Becher |
 | lighting designer | Ben Edwards |
 
@@ -240,13 +407,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll, Midori Tsuji, Richard Spittel, Shirley Herz |
+| Producer | Eddie White, Leonard Sillman, Sandy Farber |
 | press representative | Shirley Herz |
 | producer | Eddie White |
 | producer (in association with) | Ann Rork |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Bill O'Brien |
+| Stage Manager | Clark Ranger |
 
 ## Orchestra
 
@@ -256,6 +428,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | Ann Rork |
+| Writer | Ben Starr |
 | playwright | Ben Starr |
 
 ## Box Office
@@ -280,15 +454,13 @@ Meanwhile, the Association of British Travel Agents bond has covered the couple'
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -13,7 +13,7 @@ dates:
   opening: "1968-09-26"
   closing: "1969-05-17"
 counts:
-  previews: null
+  previews: 12
   performances: 264
   intermissions: 0
 runtime_minutes: null
@@ -163,12 +163,82 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sam"
+      performer: "Graham Brown"
+      person_id: "pbp-grahambrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steiger"
+      performer: "Michael Glaser"
+      person_id: "78700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Warden"
+      person_id: "50729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rudin; Tzelniker"
+      performer: "F Murray Abraham"
+      person_id: "33241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack; Marowski"
+      performer: "Madison Arnold"
+      person_id: "71478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Kessel; Prosecutor"
+      performer: "Jack Hollander"
+      person_id: "50337"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Arthur Goldman"
+      performer: "John Coe"
+      person_id: "57144"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Cohn; Jack; Rudin; Tzelniker; Marowski"
+      performer: "Ben Kapen"
+      person_id: "9228"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Kessel; Presiding Judge; Prosecutor"
+      performer: "Martin Rudy"
+      person_id: "75348"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Lehmann; Mrs. Rosen"
+      performer: "Florence Tarlow"
+      person_id: "34273"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Harold Pinter"
+      person_id: "43398"
+    - department: "direction"
+      role: "Director"
       name: "Harold Pinter"
       person_id: "43398"
     - department: "design"
@@ -183,6 +253,18 @@ people:
       role: "lighting designer"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer (in association with)"
       name: "Glasshouse Productions"
@@ -190,12 +272,36 @@ people:
     - role: "producer"
       name: "Leslie Ogden"
       person_id: "66741"
+    - role: "Producer"
+      name: "Ivor David Balding &amp; Associates, Ltd."
+      person_id: "pbp-ivordavidbaldingampassociatesltd"
+    - role: "Producer"
+      name: "Edward M. Meyers"
+      person_id: "pbp-edwardmmeyers"
+    - role: "Producer"
+      name: "Leslie Ogden"
+      person_id: "66741"
   crew:
     - role: "production stage manager"
       name: "John Drew Devereaux"
       person_id: "57310"
+    - role: "Production Stage Manager"
+      name: "John Drew Devereaux"
+      person_id: "57310"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert Anthony"
+      person_id: "93697"
+      character: "Durer; Guard"
+    - role: "Replacement Performer"
+      name: "Walter Allen"
+      person_id: "108913"
+      character: "Jack; Landau; Marowski; Sam"
+    - role: "Replacement Performer"
+      name: "Clinton Atkinson"
+      person_id: "19153"
+      character: "Judge"
 box_office:
   source: null
   first_week: null
@@ -270,11 +376,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -313,6 +417,7 @@ The film was released on January 27, 1975. Schell was nominated for an Academy A
 | --- | --- |
 | Opened | 1968-09-26 |
 | Previewed from | — |
+| Previews | 12 |
 | Closed | 1969-05-17 |
 | Performances | 264 |
 | Intermissions | 0 |
@@ -330,11 +435,13 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Arthur Goldman | Donald Pleasence |
 | Charlie Cohn | Lawrence Pressman |
+| Dr. Kessel; Prosecutor | Jack Hollander |
 | Durer | Michael Ebert |
 | Flower Man | John Coe |
 | Guard | Walter Allen |
 | Guard | Robert Anthony |
 | Jack | Madison Arnold |
+| Jack; Marowski | Madison Arnold |
 | Judge | Martin Rudy |
 | Judge | Ben Kapen |
 | Landau | Abe Vigoda |
@@ -344,15 +451,32 @@ No pre-Broadway engagement recorded.
 | Presiding Judge | Boris Tumarin |
 | Prosecutor | Jack Hollander |
 | Rudin | F Murray Abraham |
+| Rudin; Tzelniker | F Murray Abraham |
 | Sam | "I" Graham Brown |
+| Sam | Graham Brown |
 | Sergeant | Clinton Atkinson |
+| Steiger | Michael Glaser |
 | Steiger | Paul Manfred |
+| Unnamed role | Jack Warden |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur Goldman | John Coe | Understudy/Swing |
+| Charlie Cohn; Jack; Rudin; Tzelniker; Marowski | Ben Kapen | Understudy/Swing |
+| Dr. Kessel; Presiding Judge; Prosecutor | Martin Rudy | Understudy/Swing |
+| Mrs. Lehmann; Mrs. Rosen | Florence Tarlow | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Durer; Guard | Robert Anthony | Replacement Performer |
+| Jack; Landau; Marowski; Sam | Walter Allen | Replacement Performer |
+| Judge | Clinton Atkinson | Replacement Performer |
 
 ## Music
 
@@ -362,12 +486,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Pinter |
 | director | Harold Pinter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph G Aulisi |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Ed Wittstein |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Jules Fisher |
 | scenic designer | Ed Wittstein |
@@ -376,6 +504,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Michael Alpert |
+| Producer | Edward M. Meyers, Ivor David Balding &amp; Associates, Ltd., Leslie Ogden |
 | press representative | Michael Alpert |
 | producer | Leslie Ogden |
 | producer (in association with) | Glasshouse Productions |
@@ -384,6 +514,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Drew Devereaux |
 | production stage manager | John Drew Devereaux |
 
 ## Orchestra
@@ -394,6 +525,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Glasshouse Productions, Peter Bridge |
+| Writer | Robert Shaw |
 | playwright | "ii" Robert Shaw |
 
 ## Box Office
@@ -424,13 +557,12 @@ At the end, it appears that Goldman is neither a Nazi nor a war criminal after a
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

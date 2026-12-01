@@ -115,6 +115,10 @@ people:
       role: "director (staging)"
       name: "Fritz Kortner"
       person_id: "37201"
+    - department: "direction"
+      role: "Staging"
+      name: "Fritz Kortner"
+      person_id: "37201"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
@@ -123,8 +127,19 @@ people:
       role: "costume designer"
       name: "Paul Du+Pont"
       person_id: "87569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
   producers:
     - role: "producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
       name: "Cheryl Crawford"
       person_id: "17495"
   crew: []
@@ -192,6 +207,7 @@ sources:
 | --- | --- |
 | Opened | 1940-02-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-03-02 |
 | Performances | 11 |
 | Intermissions | 0 |
@@ -225,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -233,12 +253,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Fritz Kortner |
 | director (staging) | Fritz Kortner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Du+Pont |
+| Scenic Design | Ben Edwards |
 | costume designer | Paul Du+Pont |
 | scenic designer | Ben Edwards |
 
@@ -246,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Cheryl Crawford |
 | producer | Cheryl Crawford |
 
 ## Stage Crew
@@ -260,6 +284,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dorothy Thompson, Fritz Kortner |
 | playwright | Dorothy Thompson |
 
 ## Box Office

@@ -13,8 +13,8 @@ dates:
   opening: "2019-11-13"
   closing: "2020-01-05"
 counts:
-  previews: null
-  performances: 0
+  previews: 3
+  performances: 62
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -114,6 +114,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Slava Polunin"
+      person_id: "100412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Francesco Bifano"
+      person_id: "34923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Spencer Chandler"
+      person_id: "100673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Georgiy Deliyev"
+      person_id: "39838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alexandre Frish"
+      person_id: "2778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vanya Polunin"
+      person_id: "106730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Saralp"
+      person_id: "94778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nikolai Terentiev"
+      person_id: "84871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elena Ushakova"
+      person_id: "29260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Aelita West"
+      person_id: "1243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bradford West"
+      person_id: "12604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Artem Zhimo"
+      person_id: "6807"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,8 +206,56 @@ people:
       role: "costume designer"
       name: "Slava Polunin"
       person_id: "100412"
-  producers: []
-  crew: []
+  producers:
+    - role: "Producer"
+      name: "David Carpenter"
+      person_id: "21602"
+    - role: "Producer"
+      name: "John Arthur Pinckard"
+      person_id: "pbp-johnarthurpinckard"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Carl Daikeler"
+      person_id: "pbp-carldaikeler"
+    - role: "Producer"
+      name: "Curt Cronin"
+      person_id: "pbp-curtcronin"
+    - role: "Producer"
+      name: "John Joseph"
+      person_id: "pbp-johnjoseph"
+    - role: "Producer"
+      name: "Gary Nelson"
+      person_id: "pbp-garynelson"
+    - role: "Producer"
+      name: "Van Kaplan/Jeff Wald"
+      person_id: "pbp-vankaplanjeffwald"
+    - role: "Producer"
+      name: "David and Susan Buchanan"
+      person_id: "pbp-davidandsusanbuchanan"
+    - role: "Producer"
+      name: "Michael T. Cohen"
+      person_id: "pbp-michaeltcohen"
+    - role: "Producer"
+      name: "Gerry Ohrstrom"
+      person_id: "pbp-gerryohrstrom"
+    - role: "Producer"
+      name: "EMK International"
+      person_id: "pbp-emkinternational"
+    - role: "Producer"
+      name: "Mark and Alison Law"
+      person_id: "pbp-markandalisonlaw"
+    - role: "Producer"
+      name: "John Paterakis"
+      person_id: "pbp-johnpaterakis"
+    - role: "Producer"
+      name: "Kayla Greenspan"
+      person_id: "62916"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Lee Micklin"
+      person_id: "65673"
   orchestra: []
   replacements: []
 box_office:
@@ -200,7 +332,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -228,8 +359,9 @@ sources:
 | --- | --- |
 | Opened | 2019-11-13 |
 | Previewed from | 2019-11-11 |
+| Previews | 3 |
 | Closed | 2020-01-05 |
-| Performances | unknown |
+| Performances | 62 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Stephen Sondheim Theatre, New York |
@@ -243,6 +375,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Ensemble | Slava Polunin |
+| Ensemble | Spencer Chandler |
+| Ensemble | Vanya Polunin |
+| Ensemble | Aelita West |
+| Ensemble | Bradford West |
+| Ensemble | Alexandre Frish |
+| Ensemble | Elena Ushakova |
+| Ensemble | Francesco Bifano |
+| Ensemble | Georgiy Deliyev |
+| Ensemble | Artem Zhimo |
+| Ensemble | Nikolai Terentiev |
+| Ensemble | Robert Saralp |
 | Performer | Slava Polunin |
 | Performer | Spencer Chandler |
 | Performer | Vanya Polunin |
@@ -262,6 +406,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -278,11 +426,23 @@ No direction and choreography credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Anna Elisabeth Wheeler |
+| Company Manager | Joel Glassman |
+| Digital Marketing & Advertising | ARTHOUSE |
+| General Manager | KGM Theatrical |
+| General Press Representative | Vivacity Media Group |
+| Marketing Strategy & Directions | On the Rialto |
+| Press Representative | Kelly Wells, Leslie Papa, Maggie Trabucco, Whitney Holden Gore |
+| Producer | Carl Daikeler, Curt Cronin, David Carpenter, David and Susan Buchanan, EMK International, Gary Nelson, Gerry Ohrstrom, Hunter Arnold, John Arthur Pinckard, John Joseph, John Paterakis, Kayla Greenspan, Mark and Alison Law, Michael T. Cohen, Van Kaplan/Jeff Wald |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Lee Micklin |
 
 ## Orchestra
 
@@ -290,7 +450,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Created and Staged by | Slava Polunin |
+| Legal Council | Nevin Law Group |
+| Production Management | Tinc Productions |
+| Scenography | Slava Polunin, Viktor Plotnikov |
+| by Arrangement with | Gwenael Allan, Slava Polunin |
 
 ## Box Office
 
@@ -325,7 +491,6 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

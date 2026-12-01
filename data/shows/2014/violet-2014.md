@@ -14,7 +14,7 @@ dates:
   closing: "2014-08-10"
 counts:
   previews: null
-  performances: 0
+  performances: 116
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -121,7 +121,98 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Preacher/Radio Singer/Bus Driver 1/Bus Driver 4"
+      performer: "Ben Davis"
+      person_id: "9164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Levi Kreis"
+      person_id: "66913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Lady/Hotel Hooker"
+      performer: "Annie Golden"
+      person_id: "6040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virgil/Billy Dean/Bus Driver 2/Radio Singer/Bus Passenger"
+      performer: "Austin Lesch"
+      person_id: "7787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Music Hall Singer/Bus Passenger"
+      performer: "Anastacia McCleskey"
+      person_id: "4481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leroy Evans/Radio Soloist/Bus Driver 3/Bus Passenger"
+      performer: "Charlie Pollock"
+      person_id: "17229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lula Buffington/Almeta/Bus Passenger"
+      performer: "Rema Webb"
+      person_id: "92100"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Violet"
+      performer: "Haven Burton"
+      person_id: "44660"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jacob Keith Watson"
+      person_id: "50882"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Virginia Ann Woodruff"
+      person_id: "107782"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Violet"
+      performer: "Emma Howard"
+      person_id: "30857"
+      covers: null
+      start: null
+      end: null
+    - character: "Monty"
+      performer: "Austin Lesch"
+      person_id: "7787"
+      covers: null
+      start: null
+      end: null
+    - character: "Flick"
+      performer: "Azudi Onyejekwe"
+      person_id: "7886"
+      covers: null
+      start: null
+      end: null
+    - character: "Father; Preacher/Radio Singer/Bus Driver 1/Bus Driver 4"
+      performer: "Charlie Pollock"
+      person_id: "17229"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -137,6 +228,30 @@ people:
       role: "musical director"
       name: "Michael Rafter"
       person_id: "79089"
+    - department: "music"
+      role: "Music Director"
+      name: "Michael Rafter"
+      person_id: "79089"
+    - department: "music"
+      role: "Conductor"
+      name: "Michael Rafter"
+      person_id: "79089"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jason Michael Webb"
+      person_id: "53163"
+    - department: "music"
+      role: "Co-Orchestrations"
+      name: "Rick Bassett"
+      person_id: "93309"
+    - department: "music"
+      role: "Co-Orchestrations"
+      name: "Joseph Joubert"
+      person_id: "59705"
+    - department: "music"
+      role: "Co-Orchestrations"
+      name: "Buryl Red"
+      person_id: "13588"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -157,6 +272,58 @@ people:
       role: "producer (artistic director, roundabout theatre company)"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Leigh Silverman"
+      person_id: "65812"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jeffrey L. Page"
+      person_id: "pbp-jeffreylpage"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Ilana Ransom Toeplitz"
+      person_id: "pbp-ilanaransomtoeplitz"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Oneika Phillips"
+      person_id: "86078"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Audience Development"
+      name: "Tom O'Connor"
+      person_id: "pbp-tomoconnor"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Associate Managing Director"
+      name: "Greg Backstrom"
+      person_id: "41875"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "hair and wig designer"
       name: "Charles G LaPointe"
@@ -177,6 +344,50 @@ people:
       role: "lighting designer"
       name: "Mark Barton"
       person_id: "74573"
+    - department: "design"
+      role: "Costume Design"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Barton"
+      person_id: "74573"
+    - department: "design"
+      role: "Sound Design"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Dave Bova"
+      person_id: "21389"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Abby Hahn"
+      person_id: "pbp-abbyhahn"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Tess James"
+      person_id: "pbp-tessjames"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Danny Erdberg"
+      person_id: "21166"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Christopher Heilman"
+      person_id: "pbp-christopherheilman"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Andrew Mannion"
+      person_id: "pbp-andrewmannion"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
   producers:
     - role: "producer (in association with)"
       name: "Barry Weissler"
@@ -187,12 +398,78 @@ people:
     - role: "producer (general manager, roundabout theatre company)"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
       name: "Kristen Harris"
       person_id: "64135"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Kristen Harris"
+      person_id: "64135"
+    - role: "Stage Manager"
+      name: "Robert Witherow"
+      person_id: "95008"
+    - role: "Production Props"
+      name: "Julie Sandy"
+      person_id: "pbp-juliesandy"
+    - role: "Production Stage Manager"
+      name: "Robert Witherow"
+      person_id: "95008"
+    - role: "Stage Manager"
+      name: "Shelley Miles"
+      person_id: "pbp-shelleymiles"
+  orchestra:
+    - instrument: "Bass"
+      performer: "Leo Huppert"
+      person_id: "pbp-leohuppert"
+      chair: null
+    - instrument: "Cello"
+      performer: "Emily Brausa"
+      person_id: "pbp-emilybrausa"
+      chair: null
+    - instrument: "Drums"
+      performer: "Sean McDaniel"
+      person_id: "99153"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Sean Driscoll"
+      person_id: "pbp-seandriscoll"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Matt Hinkley"
+      person_id: "76587"
+      chair: null
+    - instrument: "Violin"
+      performer: "Justin Smith"
+      person_id: "61600"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Emma Howard"
+      person_id: "30857"
+      character: "Choir"
+    - role: "Replacement Performer"
+      name: "Justin Smith"
+      person_id: "61600"
+      character: "Choir"
+    - role: "Replacement Performer"
+      name: "Shawn Gough"
+      person_id: "99588"
+      character: "Choir"
+    - role: "Replacement Performer"
+      name: "Emily Brausa"
+      person_id: "pbp-emilybrausa"
+      character: "Choir"
+    - role: "Replacement Performer"
+      name: "Sean Driscoll"
+      person_id: "pbp-seandriscoll"
+      character: "Choir"
+    - role: "Replacement Performer"
+      name: "Jennifer Blood"
+      person_id: "54504"
+      character: "Choir; Old Lady/Hotel Hooker; Violet"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-03-30"
@@ -381,11 +658,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -423,8 +698,9 @@ Violet is a musical with music by Jeanine Tesori and libretto by Brian Crawley b
 | --- | --- |
 | Opened | 2014-04-20 |
 | Previewed from | 2014-03-28 |
+| Previews | unknown |
 | Closed | 2014-08-10 |
-| Performances | unknown |
+| Performances | 116 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -445,23 +721,53 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rema Webb |
 | Father | Alexander Gemignani |
 | Flick | Joshua Henry |
+| Leroy Evans/Radio Soloist/Bus Driver 3/Bus Passenger | Charlie Pollock |
+| Lula Buffington/Almeta/Bus Passenger | Rema Webb |
 | Monty | Colin Donnell |
+| Music Hall Singer/Bus Passenger | Anastacia McCleskey |
+| Old Lady/Hotel Hooker | Annie Golden |
 | Performer | Virginia Ann Woodruff |
 | Performer | Jacob Keith Watson |
 | Preacher | Ben Davis |
+| Preacher/Radio Singer/Bus Driver 1/Bus Driver 4 | Ben Davis |
+| Unnamed role | Levi Kreis |
 | Violet | Sutton Foster |
+| Virgil/Billy Dean/Bus Driver 2/Radio Singer/Bus Passenger | Austin Lesch |
 | Young Violet | Emerson Steele |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Father; Preacher/Radio Singer/Bus Driver 1/Bus Driver 4 | Charlie Pollock | Understudy/Swing |
+| Flick | Azudi Onyejekwe | Understudy/Swing |
+| Monty | Austin Lesch | Understudy/Swing |
+| Swing | Virginia Ann Woodruff | Understudy/Swing |
+| Swing | Jacob Keith Watson | Understudy/Swing |
+| Violet | Haven Burton | Understudy/Swing |
+| Young Violet | Emma Howard | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Choir | Emma Howard | Replacement Performer |
+| Choir | Justin Smith | Replacement Performer |
+| Choir | Shawn Gough | Replacement Performer |
+| Choir | Emily Brausa | Replacement Performer |
+| Choir | Sean Driscoll | Replacement Performer |
+| Choir; Old Lady/Hotel Hooker; Violet | Jennifer Blood | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jason Michael Webb |
+| Co-Orchestrations | Buryl Red, Joseph Joubert, Rick Bassett |
+| Conductor | Michael Rafter |
+| Music Director | Michael Rafter |
 | composer | Jeanine Tesori |
 | musical director | Michael Rafter |
 | orchestrator (original) | Buryl Red |
@@ -470,6 +776,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Ilana Ransom Toeplitz |
+| Assistant to the Choreographer | Oneika Phillips |
+| Choreographer | Jeffrey L. Page |
+| Director | Leigh Silverman |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Managing Director | Greg Backstrom |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Audience Development | Tom O'Connor |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | choreographer | Jeffrey Lamont Page |
 | director | Leigh Silverman |
 | producer (artistic director, roundabout theatre company) | Todd Haimes |
@@ -480,6 +799,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Designer | Andrew Mannion, Christopher Heilman, Tim McMath |
+| Associate Costume Designer | Abby Hahn |
+| Associate Lighting Designer | Tess James |
+| Associate Sound Designer | Danny Erdberg |
+| Costume Design | Clint Ramos |
+| Hair & Wig Design | Charles G LaPointe |
+| Lighting Design | Mark Barton |
+| Make-up Design | Dave Bova |
+| Sound Design | Leon Rothenberg |
 | costume designer | Clint Ramos |
 | hair and wig designer | Charles G LaPointe |
 | lighting designer | Mark Barton |
@@ -490,6 +818,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| <i>Violet</i> General Manager | Denise Cooper |
+| Advertising | SpotCo |
+| Casting | Carrie Gardner, Jim Carnahan, Stephen Kopel |
+| Company Manager | Carly DiFulvio Allen |
+| General Press Representative | Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | producer | Roundabout Theatre Company |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
 | producer (in association with) | Barry Weissler |
@@ -498,16 +835,41 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Props | Julie Sandy |
+| Production Stage Manager | Kristen Harris, Robert Witherow |
+| Stage Manager | Robert Witherow, Shelley Miles |
 | production stage manager | Kristen Harris |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Leo Huppert |
+| Cello | Emily Brausa |
+| Drums | Sean McDaniel |
+| Guitar | Matt Hinkley, Sean Driscoll |
+| Violin | Justin Smith |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Based on "The Ugliest Pilgrim" by | Doris Betts |
+| Based on the concert production by | New York City Center Encores! Off-Center |
+| Book | Brian Crawley |
+| Dance Captain | Anastacia McCleskey |
+| Dialect Coach | Kate Wilson |
+| Lyrics | Brian Crawley |
+| Music | Jeanine Tesori |
+| Music Coordinator | Seymour Red Press |
+| Music Copying | Emily Grishman Music Preparation |
+| Produced Off-Broadway in 1997 | Playwrights Horizons |
+| Produced in Association with | Amy Sherman-Palladino, Barry &amp; Fran Weissler, Daniel Palladino, David Mirvish, Elizabeth Armstrong, Mary Jo and Ted Shen |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Set Design | David Zinn |
+| Synthesizer | Jason Michael Webb, Shawn Gough |
+| Synthesizer Programmer | Rick Bassett |
 | bookwriter | Brian Crawley |
 | dialect coach | Kate Wilson |
 | musical coordinator | Seymour Red Press |
@@ -559,12 +921,9 @@ The music hall singer, the landlady and the hooker cap the evening with a trio a
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

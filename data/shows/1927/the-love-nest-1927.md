@@ -142,6 +142,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Slim Carey"
+      performer: "Albert J Carroll"
+      person_id: "2123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Voice; Tobin"
+      performer: "George Hoag"
+      person_id: "38895"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -151,6 +165,12 @@ people:
       name: "Inc. Actors-Managers"
       person_id: "644"
     - role: "producer (in association with)"
+      name: "Sidney Ross"
+      person_id: "100158"
+    - role: "Producer"
+      name: "Actors-Managers, Inc."
+      person_id: "pbp-actorsmanagersinc"
+    - role: "Associated Producer"
       name: "Sidney Ross"
       person_id: "100158"
   crew: []
@@ -219,6 +239,7 @@ sources:
 | --- | --- |
 | Opened | 1927-12-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -236,6 +257,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Stage Hand | Vincent Mallory |
 | A Voice | George Hoag |
+| A Voice; Tobin | George Hoag |
 | An Extra | Brewster Board |
 | Bernie | John Rynne |
 | Celia Gregg | June Walker |
@@ -249,6 +271,7 @@ No pre-Broadway engagement recorded.
 | Pete | John Francis Roche |
 | Property Man | George Heller |
 | Slim Carey | Albert Carroll |
+| Slim Carey | Albert J Carroll |
 | Violinist | Julius Goldman |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -256,6 +279,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -273,6 +300,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Sidney Ross |
+| Producer | Actors-Managers, Inc. |
 | producer | Inc. Actors-Managers |
 | producer (in association with) | Sidney Ross |
 
@@ -286,7 +315,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Source Material (from the story) | Ring Lardner |
+| Writer | Robert E Sherwood |
 
 ## Box Office
 

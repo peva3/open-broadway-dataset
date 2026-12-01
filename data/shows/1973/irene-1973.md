@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-03-01"
   opening: "1973-03-13"
   closing: "1974-09-08"
 counts:
-  previews: null
+  previews: 13
   performances: 594
   intermissions: 1
 runtime_minutes: null
@@ -296,7 +296,147 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jane Powell"
+      person_id: "pbp-janepowell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debutante"
+      performer: "Meg Bussert"
+      person_id: "77939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debutante"
+      performer: "Trudy Carson"
+      person_id: "106251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ninth Avenue Fella"
+      performer: "Dennis Edenfield"
+      person_id: "23032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ninth Avenue Fella"
+      performer: "David Evans"
+      person_id: "21713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarkson; Ninth Avenue Fella"
+      performer: "Bob Freschi"
+      person_id: "11993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debutante"
+      performer: "Dorothy Wyn Gehgan"
+      person_id: "25500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy O'Flaherty; Ninth Avenue Fella"
+      performer: "Bruce Lea"
+      person_id: "13204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debutante; Swing Dancer"
+      performer: "Frances Ruth Lea"
+      person_id: "34810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arabella Thornsworthy; Debutante"
+      performer: "Kate O'Brady"
+      person_id: "62099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debutante"
+      performer: "Pamela Peadon"
+      person_id: "86669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ninth Avenue Fella"
+      performer: "Robert Rayow"
+      person_id: "94709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ninth Avenue Fella; Swing Dancer"
+      performer: "Kenn Scalice"
+      person_id: "63276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ninth Avenue Fella"
+      performer: "David Steele"
+      person_id: "22311"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Madame Lucy"
+      performer: "Emory Bass"
+      person_id: "30985"
+      covers: null
+      start: null
+      end: null
+    - character: "Emmeline Marshall; Mrs. O'Dare"
+      performer: "Justine Johnston"
+      person_id: "61618"
+      covers: null
+      start: null
+      end: null
+    - character: "Ozzie Babson"
+      performer: "Bob Freschi"
+      person_id: "11993"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane Burke"
+      performer: "Dorothy Wyn Gehgan"
+      person_id: "25500"
+      covers: null
+      start: null
+      end: null
+    - character: "Donald Marshall"
+      performer: "John Hamilton"
+      person_id: "57646"
+      covers: null
+      start: null
+      end: null
+    - character: "Irene O'Dare"
+      performer: "Janie Sell"
+      person_id: "53017"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen McFudd"
+      performer: "Penny Worth"
+      person_id: "88791"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -320,6 +460,18 @@ people:
       role: "dance music arranger"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Wally Harper"
+      person_id: "108876"
     - department: "direction"
       role: "director"
       name: "John Gielgud"
@@ -338,6 +490,38 @@ people:
       person_id: "105971"
     - department: "direction"
       role: "casting director"
+      name: "Wendy Mackenzie"
+      person_id: "109700"
+    - department: "direction"
+      role: "Director"
+      name: "John Gielgud"
+      person_id: "100351"
+    - department: "direction"
+      role: "Director"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Peter Gennaro"
+      person_id: "89167"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Tony Stevens"
+      person_id: "105971"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Mary Ann Niles"
+      person_id: "75546"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "David Evans"
+      person_id: "21713"
+    - department: "direction"
+      role: "Technical Director"
+      name: "John Higgins"
+      person_id: "57720"
+    - department: "direction"
+      role: "Casting Director"
       name: "Wendy Mackenzie"
       person_id: "109700"
     - department: "design"
@@ -360,6 +544,38 @@ people:
       role: "sound designer"
       name: "Tony Alloy"
       person_id: "105832"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Sound Design"
+      name: "Anthony Alloy"
+      person_id: "6115"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Hairstyles"
+      name: "Tony Marrero"
+      person_id: "pbp-tonymarrero"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Nicholas Guerico"
+      person_id: "84570"
+    - department: "design"
+      role: "Hairstyles"
+      name: "Jerry Masarone"
+      person_id: "pbp-jerrymasarone"
+    - department: "design"
+      role: "Debbie Reynolds' hairstyles"
+      name: "Pinky Babajian"
+      person_id: "pbp-pinkybabajian"
   producers:
     - role: "producer"
       name: "Albert W Selden"
@@ -367,6 +583,21 @@ people:
     - role: "assistant to the producer"
       name: "Frank Montalvo"
       person_id: "35785"
+    - role: "Producer"
+      name: "Harry Rigby"
+      person_id: "44342"
+    - role: "Assistant to the Producer"
+      name: "Frank Montalvo"
+      person_id: "35785"
+    - role: "Associate Producer"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Producer"
+      name: "Albert Selden"
+      person_id: "2236"
+    - role: "Producer"
+      name: "Jerome Minskoff"
+      person_id: "54828"
   crew:
     - role: "production stage manager"
       name: "James Gelb"
@@ -377,8 +608,128 @@ people:
     - role: "stage manager"
       name: "Robert Schear"
       person_id: "94783"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Stage Manager"
+      name: "Robert Schear"
+      person_id: "94783"
+    - role: "Assistant Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Assistant Stage Manager"
+      name: "Joe Lorden"
+      person_id: "56387"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Bobbi Lange"
+      person_id: "12199"
+      character: "Debutante"
+    - role: "Replacement Performer"
+      name: "Jacqueline Payne"
+      person_id: "50979"
+      character: "Debutante"
+    - role: "Replacement Performer"
+      name: "Marybeth Kurdock"
+      person_id: "76385"
+      character: "Debutante"
+    - role: "Replacement Performer"
+      name: "Merilee Magnuson"
+      person_id: "78254"
+      character: "Debutante"
+    - role: "Replacement Performer"
+      name: "Christy Curtis"
+      person_id: "pbp-christycurtis"
+      character: "Debutante"
+    - role: "Replacement Performer"
+      name: "Judy Endacott"
+      person_id: "pbp-judyendacott"
+      character: "Debutante"
+    - role: "Replacement Performer"
+      name: "Kathryn Sandy"
+      person_id: "pbp-kathrynsandy"
+      character: "Debutante"
+    - role: "Replacement Performer"
+      name: "Linda Edelman"
+      person_id: "pbp-lindaedelman"
+      character: "Debutante"
+    - role: "Replacement Performer"
+      name: "Mary Flowers"
+      person_id: "pbp-maryflowers"
+      character: "Debutante"
+    - role: "Replacement Performer"
+      name: "Olivia Hahn"
+      person_id: "pbp-oliviahahn"
+      character: "Debutante"
+    - role: "Replacement Performer"
+      name: "Stephanie James"
+      person_id: "pbp-stephaniejames"
+      character: "Debutante"
+    - role: "Replacement Performer"
+      name: "Bette Glenn"
+      person_id: "pbp-betteglenn"
+      character: "Debutante; Jane Burke"
+    - role: "Replacement Performer"
+      name: "Donegan Smith"
+      person_id: "24418"
+      character: "Donald Marshall"
+    - role: "Replacement Performer"
+      name: "Ron Husmann"
+      person_id: "95634"
+      character: "Donald Marshall"
+    - role: "Replacement Performer"
+      name: "Patti Karr"
+      person_id: "87352"
+      character: "Helen McFudd"
+    - role: "Replacement Performer"
+      name: "Penny Worth"
+      person_id: "88791"
+      character: "Helen McFudd; Helen McFudd"
+    - role: "Replacement Performer"
+      name: "Pamela Peadon"
+      person_id: "86669"
+      character: "Irene O'Dare"
+    - role: "Replacement Performer"
+      name: "Karen Weeden"
+      person_id: "pbp-karenweeden"
+      character: "Jane Burke"
+    - role: "Replacement Performer"
+      name: "JJ Jepson"
+      person_id: "49931"
+      character: "Jimmy O'Flaherty; Ninth Avenue Fella"
+    - role: "Replacement Performer"
+      name: "Hans Conried"
+      person_id: "43095"
+      character: "Madame Lucy"
+    - role: "Replacement Performer"
+      name: "Mary McCarty"
+      person_id: "76080"
+      character: "Mrs. O'Dare; Mrs. O'Dare"
+    - role: "Replacement Performer"
+      name: "Stan Picus"
+      person_id: "100802"
+      character: "Ninth Avenue Fella"
+    - role: "Replacement Performer"
+      name: "Steve Short"
+      person_id: "101593"
+      character: "Ninth Avenue Fella"
+    - role: "Replacement Performer"
+      name: "Don Bonnell"
+      person_id: "23915"
+      character: "Ninth Avenue Fella"
+    - role: "Replacement Performer"
+      name: "Ralph Braun"
+      person_id: "91013"
+      character: "Ninth Avenue Fella"
+    - role: "Replacement Performer"
+      name: "Gary Gendell"
+      person_id: "37700"
+      character: "Ninth Avenue Fella; Swing Dancer"
+    - role: "Replacement Performer"
+      name: "Arlene Columbo"
+      person_id: "6565"
+      character: "Swing Dancer; Helen McFudd"
 box_office:
   source: null
   first_week: null
@@ -468,11 +819,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -510,7 +858,8 @@ The musical opened on Broadway in 1919 and ran for 675 performances, at the time
 | Field | Value |
 | --- | --- |
 | Opened | 1973-03-13 |
-| Previewed from | — |
+| Previewed from | 1973-03-01 |
+| Previews | 13 |
 | Closed | 1974-09-08 |
 | Performances | 594 |
 | Intermissions | 1 |
@@ -526,15 +875,22 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Arabella Thornsworthy; Debutante | Kate O'Brady |
 | Clarkson | Bob Freschi |
+| Clarkson; Ninth Avenue Fella | Bob Freschi |
+| Debutante | Trudy Carson |
 | Debutante | Carrie Fisher |
+| Debutante | Dorothy Wyn Gehgan |
 | Debutante | Jeanette Williamson |
 | Debutante | Jeanne Lehman |
 | Debutante | Julie Pars |
 | Debutante | Arlene Columbo |
+| Debutante | Meg Bussert |
+| Debutante | Pamela Peadon |
 | Debutante | Pat Trott |
 | Debutante | Penny Worth |
 | Debutante | Sandra Voris |
+| Debutante; Swing Dancer | Frances Ruth Lea |
 | Donald Marshall | Monte Markham |
 | Emmeline Marshall | Justine Johnston |
 | Emmeline Marshall | Ruth Warrick |
@@ -552,29 +908,79 @@ No pre-Broadway engagement recorded.
 | Irene O'Dare | Debbie Reynolds |
 | Jane Burke | Janie Sell |
 | Jimmy O'Flaherty | Bruce Lea |
+| Jimmy O'Flaherty; Ninth Avenue Fella | Bruce Lea |
 | Madame Lucy | Emory Bass |
 | Madame Lucy | George S Irving |
 | Mrs. O'Dare | Patsy Kelly |
 | Ninth Avenue Fella | Bryan Nicholas |
+| Ninth Avenue Fella | David Evans |
 | Ninth Avenue Fella | "ii" David Evans |
+| Ninth Avenue Fella | David Steele |
 | Ninth Avenue Fella | Albert Stephenson |
+| Ninth Avenue Fella | Dennis Edenfield |
 | Ninth Avenue Fella | Dennis Roth |
 | Ninth Avenue Fella | Joe Lorden |
 | Ninth Avenue Fella | John Hamilton |
 | Ninth Avenue Fella | Paul Charles |
+| Ninth Avenue Fella | Robert Rayow |
 | Ninth Avenue Fella | Ron Schwinn |
+| Ninth Avenue Fella; Swing Dancer | Kenn Scalice |
 | Ozzie Babson | Ted Pugh |
+| Unnamed role | Jane Powell |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Donald Marshall | John Hamilton | Understudy/Swing |
+| Emmeline Marshall; Mrs. O'Dare | Justine Johnston | Understudy/Swing |
+| Helen McFudd | Penny Worth | Understudy/Swing |
+| Irene O'Dare | Janie Sell | Understudy/Swing |
+| Jane Burke | Dorothy Wyn Gehgan | Understudy/Swing |
+| Madame Lucy | Emory Bass | Understudy/Swing |
+| Ozzie Babson | Bob Freschi | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Debutante | Bobbi Lange | Replacement Performer |
+| Debutante | Jacqueline Payne | Replacement Performer |
+| Debutante | Marybeth Kurdock | Replacement Performer |
+| Debutante | Merilee Magnuson | Replacement Performer |
+| Debutante | Christy Curtis | Replacement Performer |
+| Debutante | Judy Endacott | Replacement Performer |
+| Debutante | Kathryn Sandy | Replacement Performer |
+| Debutante | Linda Edelman | Replacement Performer |
+| Debutante | Mary Flowers | Replacement Performer |
+| Debutante | Olivia Hahn | Replacement Performer |
+| Debutante | Stephanie James | Replacement Performer |
+| Debutante; Jane Burke | Bette Glenn | Replacement Performer |
+| Donald Marshall | Donegan Smith | Replacement Performer |
+| Donald Marshall | Ron Husmann | Replacement Performer |
+| Helen McFudd | Patti Karr | Replacement Performer |
+| Helen McFudd; Helen McFudd | Penny Worth | Replacement Performer |
+| Irene O'Dare | Pamela Peadon | Replacement Performer |
+| Jane Burke | Karen Weeden | Replacement Performer |
+| Jimmy O'Flaherty; Ninth Avenue Fella | JJ Jepson | Replacement Performer |
+| Madame Lucy | Hans Conried | Replacement Performer |
+| Mrs. O'Dare; Mrs. O'Dare | Mary McCarty | Replacement Performer |
+| Ninth Avenue Fella | Stan Picus | Replacement Performer |
+| Ninth Avenue Fella | Steve Short | Replacement Performer |
+| Ninth Avenue Fella | Don Bonnell | Replacement Performer |
+| Ninth Avenue Fella | Ralph Braun | Replacement Performer |
+| Ninth Avenue Fella; Swing Dancer | Gary Gendell | Replacement Performer |
+| Swing Dancer; Helen McFudd | Arlene Columbo | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Wally Harper |
+| Incidental Music | Wally Harper |
+| Music Orchestrations | Ralph Burns |
 | composer | Harry Tierney |
 | dance music arranger | Wally Harper |
 | lyricist | Joe McCarthy |
@@ -585,6 +991,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Choreographer | David Evans, Mary Ann Niles, Tony Stevens |
+| Casting Director | Wendy Mackenzie |
+| Director | Gower Champion, John Gielgud |
+| Musical Staging | Peter Gennaro |
+| Technical Director | John Higgins |
 | assistant to the choreographer | Tony Stevens |
 | casting director | Wendy Mackenzie |
 | choreographer (musical staging) | Peter Gennaro |
@@ -595,6 +1006,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Debbie Reynolds' hairstyles | Pinky Babajian |
+| Hair Design | Ted Azar |
+| Hairstyles | Jerry Masarone, Tony Marrero |
+| Lighting Design | David F Segal |
+| Make-Up Design | Nicholas Guerico |
+| Sound Design | Anthony Alloy |
 | costume designer | Raoul Pène+Du+Bois |
 | hair designer | Ted Azar |
 | lighting designer | David F Segal |
@@ -605,6 +1023,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Assistant to the Producer | Frank Montalvo |
+| Associate Producer | Steven Beckler |
+| Company Manager | G Warren McClane |
+| General Press Representative | John Springer, The Merlin Group, Ltd. |
+| Minskoff Theatre General Manager | Walter Fried |
+| Press | Henry Luhrman |
+| Press Representative | Ruth Cage |
+| Producer | Albert Selden, Harry Rigby, Jerome Minskoff |
 | advertising | Mike Mones |
 | assistant to the producer | Frank Montalvo |
 | company manager | G Warren McClane |
@@ -617,6 +1044,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joe Lorden, Steven Beckler |
+| Production Stage Manager | James S Gelb |
+| Stage Manager | Robert Schear |
 | assistant stage manager | Joe Lorden |
 | production stage manager | James Gelb |
 | stage manager | Robert Schear |
@@ -629,6 +1059,31 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional lyrics | Charles Gaynor, Jack Lloyd, Otis Clements |
+| Additional music | Charles Gaynor, Otis Clements |
+| Assistant to Mr. Du Bois | Mason Arvold |
+| Assistant to Mr. Segal | Patrika Brown |
+| Based upon the play "Irene O\'Dare" | James Montgomery |
+| Book | Hugh Wheeler, Joseph Stein |
+| Book from an adaptation | Harry Rigby |
+| Costume Assistant | David Toser |
+| Dance Arrangements | Wally Harper |
+| Dance Captain | Mary Ann Niles |
+| Lyrics | Joseph McCarthy |
+| Minskoff Theatre Manager | Gino Giglio |
+| Miss Reynold's costumes | Irene Sharaff |
+| Music | Harry Tierney |
+| Music Consultant | Joseph A McCarthy |
+| Music Contractor | Martin Grupp |
+| Music Preparation Supervisor | Al Miller, Mathilde Pincus |
+| Music and Vocal Direction | Jack Lee |
+| Musical Coordinator | Joseph A McCarthy |
+| Photographer | Friedman-Abeles |
+| Production Associate | Constance Montgomery |
+| Production Coordinator | Maggie Minskoff |
+| Production Design | Raoul Pène+Du+Bois |
+| Scenic Assistant | Jack Brown |
+| Vocal Consultant to Debbie Reynolds | Nora Dunfee |
 | assistant to mr. du bois | Mason Arvold |
 | assistant to mr. segal | Patrika Brown |
 | book revisions | Hugh Wheeler |
@@ -673,15 +1128,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

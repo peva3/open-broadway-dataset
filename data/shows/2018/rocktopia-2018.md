@@ -13,13 +13,13 @@ dates:
   opening: "2018-03-20"
   closing: "2018-04-29"
 counts:
-  previews: null
-  performances: 0
+  previews: 8
+  performances: 40
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "2018-03-20"
       end: "2018-04-29"
@@ -135,10 +135,64 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Vocalist"
+      performer: "Robert Evan"
+      person_id: "94069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Special Guest Vocalist"
+      performer: "Pat Monahan"
+      person_id: "86837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dee Snider"
+      person_id: "pbp-deesnider"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maestro"
+      performer: "Randall Craig Fleischer"
+      person_id: "91288"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby"
+      performer: "Dustin Brayley"
+      person_id: "pbp-dustinbrayley"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby"
+      performer: "Nafsica"
+      person_id: "pbp-nafsica"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby"
+      performer: "Solène Le Van"
+      person_id: "pbp-solenelevan"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Kim Scharnberg"
+      person_id: "63818"
+    - department: "music"
+      role: "Music Director"
+      name: "Tony Bruno"
+      person_id: "105847"
     - department: "design"
       role: "lighting designer"
       name: "Michael Stiller"
@@ -147,12 +201,82 @@ people:
       role: "fashion designer"
       name: "Mimi Prober"
       person_id: "80188"
+    - department: "design"
+      role: "Costume Design"
+      name: "Cynthia Nordstrom"
+      person_id: "20225"
+    - department: "design"
+      role: "Sound Design"
+      name: "Nick Kourtides"
+      person_id: "pbp-nickkourtides"
+    - department: "design"
+      role: "Hair/Makeup Design"
+      name: "Marco Vogt"
+      person_id: "pbp-marcovogt"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Ken Goodwin"
+      person_id: "pbp-kengoodwin"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Brandon Aanes"
+      person_id: "pbp-brandonaanes"
   producers:
     - role: "producer"
       name: "Jeff Rowland"
       person_id: "54219"
+    - role: "Music Producer"
+      name: "Robert Kinkel"
+      person_id: "pbp-robertkinkel"
+    - role: "Associate Producer"
+      name: "Maggie Seidel-Laws"
+      person_id: "pbp-maggieseidellaws"
+    - role: "Producer"
+      name: "Franzblau Media Inc."
+      person_id: "pbp-franzblaumediainc"
+    - role: "Producer"
+      name: "Hughes Wall LLC"
+      person_id: "pbp-hugheswallllc"
+    - role: "Producer"
+      name: "RT Entertainment Inc."
+      person_id: "pbp-rtentertainmentinc"
+    - role: "Producer"
+      name: "Dr. &amp; Mrs. Bud Negley"
+      person_id: "pbp-drampmrsbudnegley"
+    - role: "Producer"
+      name: "Jules &amp; Frank Belkin"
+      person_id: "pbp-julesampfrankbelkin"
+    - role: "Producer"
+      name: "M2M Entertainment"
+      person_id: "pbp-m2mentertainment"
+    - role: "Producer"
+      name: "Two Hands Entertaniment, Inc."
+      person_id: "pbp-twohandsentertanimentinc"
+    - role: "Executive Producer"
+      name: "William Franzblau"
+      person_id: "110634"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "Drums"
+      performer: "Alex Alexander"
+      person_id: "2449"
+      chair: null
+    - instrument: "Guitar/MD"
+      performer: "Tony Bruno"
+      person_id: "105847"
+      chair: null
+    - instrument: "Piano"
+      performer: "Henry Aronson"
+      person_id: "45987"
+      chair: null
+    - instrument: "Bass"
+      performer: "Mat Fieldes"
+      person_id: "76505"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mairead Nesbitt"
+      person_id: "71704"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -213,11 +337,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -238,7 +359,7 @@ sources:
 
 # Rocktopia
 
-*Original musical · opened 20 March 2018 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 20 March 2018 at the Broadway Theatre, New York*
 
 ## Run
 
@@ -246,11 +367,12 @@ sources:
 | --- | --- |
 | Opened | 2018-03-20 |
 | Previewed from | 2018-03-20 |
+| Previews | 8 |
 | Closed | 2018-04-29 |
-| Performances | unknown |
+| Performances | 40 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -264,7 +386,10 @@ No pre-Broadway engagement recorded.
 | Bass | Mat Fieldes |
 | Drums / Percussion | Alex Alexander |
 | Guitar | Tony Bruno |
+| Maestro | Randall Craig Fleischer |
 | Piano | Henry Aronson |
+| Special Guest Vocalist | Pat Monahan |
+| Unnamed role | Dee Snider |
 | Violin | Mairead Nesbitt |
 | Violinist | David Carpenter |
 | Vocalist | Tony Vincent |
@@ -275,17 +400,29 @@ No pre-Broadway engagement recorded.
 | Vocalist | Kimberly Nichole |
 | Vocalist | Pat Monahan |
 | Vocalist | Rob Evan |
+| Vocalist | Robert Evan |
 | Vocalist | Robin Zander |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | Dustin Brayley | Understudy/Swing |
+| Standby | Nafsica | Understudy/Swing |
+| Standby | Solène Le Van | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Music Director | Tony Bruno |
+| Music Supervisor | Kim Scharnberg |
 
 ## Direction and Choreography
 
@@ -295,6 +432,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Designer | Brandon Aanes |
+| Associate Sound Designer | Ken Goodwin |
+| Costume Design | Cynthia Nordstrom |
+| Hair/Makeup Design | Marco Vogt |
+| Sound Design | Nick Kourtides |
 | fashion designer | Mimi Prober |
 | lighting designer | Michael Stiller |
 
@@ -302,6 +444,15 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing/Digital | AKA |
+| Associate Producer | Maggie Seidel-Laws |
+| Company Manager | Maggie Seidel-Laws |
+| Executive Producer | William Franzblau |
+| General Press Representative | PFA Media, Vivacity Media Group |
+| Marketing Consultant | Keith Hurd, Marketing Entertainment Group of America, Inc. |
+| Music Producer | Robert Kinkel |
+| Press Representative | Ailsa Hoke, Kevin Chiaramonte, Leslie Papa, Whitney Holden Gore |
+| Producer | Dr. &amp; Mrs. Bud Negley, Franzblau Media Inc., Hughes Wall LLC, Jules &amp; Frank Belkin, M2M Entertainment, RT Entertainment Inc., Two Hands Entertaniment, Inc. |
 | advertising | AKA NYC |
 | producer | Jeff Rowland |
 
@@ -311,12 +462,29 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Mat Fieldes |
+| Drums | Alex Alexander |
+| Guitar/MD | Tony Bruno |
+| Piano | Henry Aronson |
+| Violin | Mairead Nesbitt |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Co-Creator | Randall Craig Fleischer, Robert Evan |
+| Engagement Management | Alchemy Production Group LLC |
+| Fashion Design | Mimi Prober |
+| Music Coordinator | Michael Keller |
+| Musical Arrangements | Randall Craig Fleischer |
+| Musician | New York Contemporary Choir, The New York Contemporary Symphony Orchestra |
+| Production Design | Michael Stiller |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Matthew Murphy |
+| Talent Coordinator | Dina Fanai |
+| Video Design | Austin Switser, Michael Stiller |
 | creator | Randall Craig Fleischer |
 | maestro | Randall Craig Fleischer |
 
@@ -351,15 +519,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

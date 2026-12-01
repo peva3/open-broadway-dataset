@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1943-04-01"
+      end: "1944-07-22"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1943-04-01"
-        end: "1944-07-22"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -653,6 +653,356 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"Hold That Smile\" Dancer; \"The Micromaniac\" Singer; \"The Micromaniac\" Singer; Cecil; Charlie Grant; Escamillio; J. Pierswift Armour; Perry Johnson"
+      performer: "Milton Berle"
+      person_id: "80054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hindu Serenade\" Singer; \"Hold That Smile\" Dancer; \"Love Songs are Made in the Night\" Singer; \"Thirty-Five Summers Ago\" Singer; Gertrude Olsen; Michala"
+      performer: "Ilona Massey"
+      person_id: "48148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hold That Smile\" Dancer; Crumpet; Don Jose; Godfrey; Himself"
+      performer: "Arthur Treacher"
+      person_id: "7352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Come Up and Have a Cup of Coffee\" Dancers; \"Love Songs are Made in the Night\" Dancers; \"Swing Your Lady, Mr. Hemingway\" Singers/Dancers; \"This Is It\" Dancers; Matadors"
+      performer: "The Rhythmaires"
+      person_id: "103893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Come Up and Have a Cup of Coffee\" Singers; \"Come Up and Have a Cup of Coffee\" Singers; \"Prologue\" Performers; Picadors"
+      performer: "Ben Yost's Vi Kings"
+      person_id: "9348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ziegfeld Follies Dancing Girl"
+      performer: "Mary Alice Bingham"
+      person_id: "75515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Back to the Farm\" Singer; \"Love Songs are Made in the Night\" Dancer; \"Prologue\" Performer; \"Swing Your Lady, Mr. Hemingway\" Singer/Dancer; A Fortune Teller"
+      performer: "Christine Ayres"
+      person_id: "17890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Congregation; Ziegfeld Follies Dancing Girl"
+      performer: "Carolyn Ayres"
+      person_id: "14980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Still Another Character"
+      performer: "Bil Baird"
+      person_id: "11019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Prologue\" Performer; Dancing Boy"
+      performer: "Jim Barron"
+      person_id: "55437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Swing Your Lady, Mr. Hemingway\" Singer/Dancer; Ziegfeld Follies Show Girl"
+      performer: "Doris Brent"
+      person_id: "24628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Come Up and Have a Cup of Coffee\" Singer; \"Hold That Smile\" Singer; \"Prologue\" Performer; \"This Is It\" Singer"
+      performer: "Imogen Carpenter"
+      person_id: "48179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ziegfeld Follies Dancing Girl"
+      performer: "Skippy Cekan"
+      person_id: "100394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ziegfeld Follies Dancing Girl"
+      performer: "Virginia Cheneval"
+      person_id: "107830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hindu Serenade\" Dancer; The Groom"
+      performer: "Jack Cole"
+      person_id: "50150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Prologue\" Performer; Dancing Boy"
+      performer: "Bob Copsy"
+      person_id: "11964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ziegfeld Follies Dancing Girl"
+      performer: "Grace DeWitt"
+      person_id: "41467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Come Up and Have a Cup of Coffee\" Singer; \"Prologue\" Performer; \"This Is It\" Dancer"
+      performer: "Penny Edwards"
+      person_id: "88776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Come Up and Have a Cup of Coffee\" Dancer; \"Hold That Smile\" Singer; \"Love Songs are Made in the Night\" Dancer; \"Prologue\" Performer; \"Swing Your Lady, Mr. Hemingway\" Singer/Dancer; \"This Is It\" Dancer; The Bull"
+      performer: "Nadine Gae"
+      person_id: "83304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Come Up and Have a Cup of Coffee\" Dancer; \"Hold That Smile\" Dancer; \"Prologue\" Performer; \"This Is It\" Dancer"
+      performer: "Mary Ganley"
+      person_id: "75796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Come Up and Have a Cup of Coffee\" Dancer; \"This Is It\" Dancer"
+      performer: "Patricia Hall"
+      person_id: "86999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Swing Your Lady, Mr. Hemingway\" Singer/Dancer; Congregation; Ziegfeld Follies Dancing Girl"
+      performer: "Marilyn Hightower"
+      person_id: "73844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ziegfeld Follies Dancing Girl"
+      performer: "Gretchen Houser"
+      person_id: "42073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ziegfeld Follies Dancing Girl"
+      performer: "Jerry Koban"
+      person_id: "54957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hindu Serenade\" Dancer; The Bride"
+      performer: "Rebecca Lee"
+      person_id: "91879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Carmen in Zoot\" Prologue Performer; Ziegfeld Follies Dancing Girl"
+      performer: "Kay Lewis"
+      person_id: "62850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Love Songs are Made in the Night\" Dancer; \"Swing Your Lady, Mr. Hemingway\" Singer/Dancer; A Smuggler"
+      performer: "Ray Long"
+      person_id: "91571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Howard Ludwig"
+      person_id: "47473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ziegfeld Follies Dancing Girl"
+      performer: "Bubbles Mandel"
+      person_id: "13351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ziegfeld Follies Dancing Girl"
+      performer: "Ila Marie Wilson"
+      person_id: "48118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Carmen in Zoot\" Prologue Performer; \"Hindu Serenade\" Singer; \"Hold That Smile\" Singer; \"Love Songs are Made in the Night\" Singer; \"Prologue\" Performer"
+      performer: "Jay Martin"
+      person_id: "53319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Come Up and Have a Cup of Coffee\" Singer; \"This Is It\" Singer"
+      performer: "Arthur Maxwell"
+      person_id: "7178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Swing Your Lady, Mr. Hemingway\" Singer/Dancer; Hotel Manager; Mr. Andrews; Mr. Smith; Mr. Tappen; The Hero"
+      performer: "John McCauley"
+      person_id: "58096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Congregation; Ziegfeld Follies Dancing Girl"
+      performer: "Mary McDonnell"
+      person_id: "76085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Prologue\" Performer; A Character"
+      performer: "Earle McVeigh"
+      person_id: "26480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "His Wife; Mary Grant; Mrs. Tappen"
+      performer: "Katherine Meskill"
+      person_id: "62342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hindu Serenade\" Dancer; Bridesmaid"
+      performer: "Virginia Miller"
+      person_id: "107970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mime"
+      performer: "Dean Murphy"
+      person_id: "22581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ziegfeld Follies Dancing Girl"
+      performer: "Janie New"
+      person_id: "53016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Prologue\" Performer; Dancing Boy"
+      performer: "Michael Pober"
+      person_id: "79069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Come Up and Have a Cup of Coffee\" Dancer; \"Prologue\" Performer; \"This Is It\" Dancer"
+      performer: "Dixie Roberts"
+      person_id: "23666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hindu Serenade\" Dancer; Bridesmaid"
+      performer: "Ruth Rowan"
+      person_id: "97390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Back to the Farm\" Singer; \"Swing Your Lady, Mr. Hemingway\" Singer/Dancer; \"The Saga of Carmen\" Singer; Carmen; Mrs. Andrews"
+      performer: "Sue Ryan"
+      person_id: "101946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Character; Bell Boy"
+      performer: "Charles Senna"
+      person_id: "16972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Rhythmaire"
+      performer: "Robert Shaw"
+      person_id: "94803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Sgt. Tom Smith"
+      person_id: "pbp-sgttomsmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Congregation; Ziegfeld Follies Dancing Girl"
+      performer: "Mimi Walthers"
+      person_id: "80200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Rhythmaire"
+      performer: "Donald Weissmuller"
+      person_id: "24400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Come Up and Have a Cup of Coffee\" Dancer; \"Hold That Smile\" Singer; \"Prologue\" Performer; \"Swing Your Lady, Mr. Hemingway\" Singer/Dancer; \"This Is It\" Dancer; A Toreador"
+      performer: "Tommy Wonder"
+      person_id: "105778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ziegfeld Follies Dancing Girl"
+      performer: "Doris York"
+      person_id: "24775"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -661,6 +1011,10 @@ people:
       role: "composer (additional music)"
       name: "Dan White"
       person_id: "20769"
+    - department: "music"
+      role: "Orchestration"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "director (dialogue)"
       name: "Arthur Pierson"
@@ -681,11 +1035,42 @@ people:
       role: "choreographer"
       name: "\"i\" Robert Alton"
       person_id: "93689"
+    - department: "direction"
+      role: "Orchestra Director"
+      name: "John L McManus"
+      person_id: "57928"
+    - department: "direction"
+      role: "Staging"
+      name: "John Murray Anderson"
+      person_id: "58216"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Alton"
+      person_id: "93688"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Carlton Winkler"
+      person_id: "14573"
+    - department: "direction"
+      role: "General Publicity Director"
+      name: "Claude Greneker"
+      person_id: "pbp-claudegreneker"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
   producers:
     - role: "producer (in association with)"
       name: "Lou Walters"
       person_id: "68947"
     - role: "producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
+    - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
   crew:
@@ -695,8 +1080,117 @@ people:
     - role: "stage manager"
       name: "Fred DeCordova"
       person_id: "36376"
+    - role: "Stage Manager"
+      name: "Frederick De Cordova"
+      person_id: "36901"
+    - role: "Production Manager"
+      name: "Archie Thomson"
+      person_id: "6488"
+    - role: "Stage Manager"
+      name: "Danny Brennan"
+      person_id: "21150"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Eileen Shirley"
+      person_id: "28809"
+      character: "\"Come Up and Have a Cup of Coffee\" Dancer; \"Prologue\" Performer; \"This Is It\" Dancer"
+    - role: "Replacement Performer"
+      name: "Jay Martin"
+      person_id: "53319"
+      character: "\"Come Up and Have a Cup of Coffee\" Singer; \"This Is It\" Singer"
+    - role: "Replacement Performer"
+      name: "Sara Ann McCabe"
+      person_id: "pbp-saraannmccabe"
+      character: "\"Hindu Serenade\" Singer; \"Love Songs are Made in the Night\" Singer; Michala"
+    - role: "Replacement Performer"
+      name: "Sue Ryan"
+      person_id: "101946"
+      character: "\"Hold That Smile\" Dancer"
+    - role: "Replacement Performer"
+      name: "Eric Blore"
+      person_id: "31115"
+      character: "\"Hold That Smile\" Dancer; Crumpet; Don Jose; Godfrey; Himself"
+    - role: "Replacement Performer"
+      name: "Jack Collins"
+      person_id: "50153"
+      character: "\"Prologue\" Performer"
+    - role: "Replacement Performer"
+      name: "Ray Arnett"
+      person_id: "91465"
+      character: "\"Prologue\" Performer"
+    - role: "Replacement Performer"
+      name: "Roy Renard"
+      person_id: "pbp-royrenard"
+      character: "Another Character"
+    - role: "Replacement Performer"
+      name: "Edward Hackett"
+      person_id: "27947"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "Jack Carter"
+      person_id: "50130"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "Sam Steen"
+      person_id: "98207"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "Brett Woods"
+      person_id: "pbp-brettwoods"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "Jack Bucari"
+      person_id: "pbp-jackbucari"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "Christine Ayres"
+      person_id: "17890"
+      character: "Gertrude Olsen"
+    - role: "Replacement Performer"
+      name: "George Bochman"
+      person_id: "pbp-georgebochman"
+      character: "The Groom"
+    - role: "Replacement Performer"
+      name: "Charlene Tucker"
+      person_id: "15847"
+      character: "Ziegfeld Follies Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Dorothy Blaine"
+      person_id: "24883"
+      character: "Ziegfeld Follies Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Dorothy DeMolina"
+      person_id: "25004"
+      character: "Ziegfeld Follies Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Gwen Chandler"
+      person_id: "pbp-gwenchandler"
+      character: "Ziegfeld Follies Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Lillian Wells"
+      person_id: "pbp-lillianwells"
+      character: "Ziegfeld Follies Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Fredi Sears"
+      person_id: "37113"
+      character: "Ziegfeld Follies Show Girl"
+    - role: "Replacement Performer"
+      name: "Katherine Balfour"
+      person_id: "62198"
+      character: "Ziegfeld Follies Show Girl"
+    - role: "Replacement Performer"
+      name: "Mary Alice Bingham"
+      person_id: "75515"
+      character: "Ziegfeld Follies Show Girl"
+    - role: "Replacement Performer"
+      name: "Norma Amigo"
+      person_id: "85266"
+      character: "Ziegfeld Follies Show Girl"
+    - role: "Replacement Performer"
+      name: "Irene Christie"
+      person_id: "pbp-irenechristie"
+      character: "Ziegfeld Follies Show Girl"
 box_office:
   source: null
   first_week: null
@@ -726,13 +1220,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -740,7 +1232,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -753,7 +1244,7 @@ sources:
 
 # Ziegfeld Follies of 1943
 
-*Original revue · opened 01 April 1943 at the Winter Garden Theatre, London*
+*Original revue · opened 01 April 1943 at the Winter Garden Theatre, New York*
 
 ## Run
 
@@ -761,35 +1252,61 @@ sources:
 | --- | --- |
 | Opened | 1943-04-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-07-22 |
 | Performances | 553 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1943-04-01 | 1944-07-22 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | "Back to the Farm" Singer | Sue Ryan |
+| "Back to the Farm" Singer; "Love Songs are Made in the Night" Dancer; "Prologue" Performer; "Swing Your Lady, Mr. Hemingway" Singer/Dancer; A Fortune Teller | Christine Ayres |
+| "Back to the Farm" Singer; "Swing Your Lady, Mr. Hemingway" Singer/Dancer; "The Saga of Carmen" Singer; Carmen; Mrs. Andrews | Sue Ryan |
+| "Carmen in Zoot" Prologue Performer; "Hindu Serenade" Singer; "Hold That Smile" Singer; "Love Songs are Made in the Night" Singer; "Prologue" Performer | Jay Martin |
+| "Carmen in Zoot" Prologue Performer; Ziegfeld Follies Dancing Girl | Kay Lewis |
+| "Come Up and Have a Cup of Coffee" Dancer; "Hold That Smile" Dancer; "Prologue" Performer; "This Is It" Dancer | Mary Ganley |
+| "Come Up and Have a Cup of Coffee" Dancer; "Hold That Smile" Singer; "Love Songs are Made in the Night" Dancer; "Prologue" Performer; "Swing Your Lady, Mr. Hemingway" Singer/Dancer; "This Is It" Dancer; The Bull | Nadine Gae |
+| "Come Up and Have a Cup of Coffee" Dancer; "Hold That Smile" Singer; "Prologue" Performer; "Swing Your Lady, Mr. Hemingway" Singer/Dancer; "This Is It" Dancer; A Toreador | Tommy Wonder |
+| "Come Up and Have a Cup of Coffee" Dancer; "Prologue" Performer; "This Is It" Dancer | Dixie Roberts |
+| "Come Up and Have a Cup of Coffee" Dancer; "This Is It" Dancer | Patricia Hall |
+| "Come Up and Have a Cup of Coffee" Dancers; "Love Songs are Made in the Night" Dancers; "Swing Your Lady, Mr. Hemingway" Singers/Dancers; "This Is It" Dancers; Matadors | The Rhythmaires |
+| "Come Up and Have a Cup of Coffee" Singer; "Hold That Smile" Singer; "Prologue" Performer; "This Is It" Singer | Imogen Carpenter |
+| "Come Up and Have a Cup of Coffee" Singer; "Prologue" Performer; "This Is It" Dancer | Penny Edwards |
+| "Come Up and Have a Cup of Coffee" Singer; "This Is It" Singer | Arthur Maxwell |
+| "Come Up and Have a Cup of Coffee" Singers; "Come Up and Have a Cup of Coffee" Singers; "Prologue" Performers; Picadors | Ben Yost's Vi Kings |
 | "Hindu Serenade" Dancer | Ruth Rowan |
+| "Hindu Serenade" Dancer; Bridesmaid | Virginia Miller |
+| "Hindu Serenade" Dancer; Bridesmaid | Ruth Rowan |
+| "Hindu Serenade" Dancer; The Bride | Rebecca Lee |
+| "Hindu Serenade" Dancer; The Groom | Jack Cole |
+| "Hindu Serenade" Singer; "Hold That Smile" Dancer; "Love Songs are Made in the Night" Singer; "Thirty-Five Summers Ago" Singer; Gertrude Olsen; Michala | Ilona Massey |
+| "Hold That Smile" Dancer; "The Micromaniac" Singer; "The Micromaniac" Singer; Cecil; Charlie Grant; Escamillio; J. Pierswift Armour; Perry Johnson | Milton Berle |
+| "Hold That Smile" Dancer; Crumpet; Don Jose; Godfrey; Himself | Arthur Treacher |
 | "Hold That Smile" Singer | Imogen Carpenter |
+| "Love Songs are Made in the Night" Dancer; "Swing Your Lady, Mr. Hemingway" Singer/Dancer; A Smuggler | Ray Long |
 | "Love Songs are Made in the Night" Singer | Jay Martin |
 | "Prologue" Performer | Christine Ayres |
 | "Prologue" Performer | Earle McVeigh |
 | "Prologue" Performer | Nadine Gae |
 | "Prologue" Performer | Oliver Boersma |
+| "Prologue" Performer; A Character | Earle McVeigh |
+| "Prologue" Performer; Dancing Boy | Bob Copsy |
+| "Prologue" Performer; Dancing Boy | Jim Barron |
+| "Prologue" Performer; Dancing Boy | Michael Pober |
 | "Prologue" Performers | Ben Yost's Vi Kings |
 | "Swing Your Lady, Mr. Hemingway" Singer/Dancer | Doris Brent |
+| "Swing Your Lady, Mr. Hemingway" Singer/Dancer; Congregation; Ziegfeld Follies Dancing Girl | Marilyn Hightower |
+| "Swing Your Lady, Mr. Hemingway" Singer/Dancer; Hotel Manager; Mr. Andrews; Mr. Smith; Mr. Tappen; The Hero | John McCauley |
+| "Swing Your Lady, Mr. Hemingway" Singer/Dancer; Ziegfeld Follies Show Girl | Doris Brent |
 | "Swing Your Lady, Mr. Hemingway" Singers/Dancers | The Rhythmaires |
 | "This Is It" Dancer | Dixie Roberts |
 | "This Is It" Dancer | Mary Ganley |
@@ -802,14 +1319,21 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | A Ben Yost's Vi-King | Robert Rippy |
 | A Rhythmaire | Victor Griffin |
 | A Rhythmaire | Don Weissmuller |
+| A Rhythmaire | Donald Weissmuller |
 | A Rhythmaire | Robert Bay |
+| A Rhythmaire | Robert Shaw |
 | A Rhythmaire | "v" Robert Shaw |
 | A Smuggler | Ray Long |
 | Another Character | Charles Senna |
+| Another Character; Bell Boy | Charles Senna |
 | Cecil | Milton Berle |
 | Congregation | Mary McDonnell |
+| Congregation; Ziegfeld Follies Dancing Girl | Carolyn Ayres |
+| Congregation; Ziegfeld Follies Dancing Girl | Mary McDonnell |
+| Congregation; Ziegfeld Follies Dancing Girl | Mimi Walthers |
 | Dancing Boy | Bruce Davison |
 | Dancing Boy | David Gray |
+| Dancing Boy | Howard Ludwig |
 | Dancing Boy | Jack Allen |
 | Dancing Boy | Jim Barron |
 | Dancing Boy | Arthur Grahl |
@@ -817,6 +1341,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancing Boy | Ray Arnett |
 | Dancing Boy | Ray Cook |
 | Dancing Boy | Tom Smith |
+| Dancing Boy | Sgt. Tom Smith |
 | Dancing Girl | Skippy Cekan |
 | Dancing Girl | Virginia Cheneval |
 | Dancing Girl | Bubbles Mandel |
@@ -831,11 +1356,13 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancing Girl | "i" Mary Mcdonnell |
 | Gertrude Olsen | Ilona Massey |
 | His Wife | Katherine Meskill |
+| His Wife; Mary Grant; Mrs. Tappen | Katherine Meskill |
 | Men | Tom Smith |
 | Men | Bob Copsy |
 | Men | Howard Ludwig |
 | Men | Jim Barren |
 | Men | "i" Ray Cook |
+| Mime | Dean Murphy |
 | Performer | The Jansleys |
 | Performer | Tommy Wonder |
 | Performer | Virginia Miller |
@@ -848,14 +1375,25 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Arthur Treacher |
 | Performer | Penny Edwards |
 | Performer | Rebecca Lee |
+| Still Another Character | Bil Baird |
 | The Bellringer | Jerry Jansley |
 | The Groom | Jack Cole |
 | The Hero | Jack McCauley |
+| Ziegfeld Follies Dancing Girl | Skippy Cekan |
+| Ziegfeld Follies Dancing Girl | Virginia Cheneval |
+| Ziegfeld Follies Dancing Girl | Bubbles Mandel |
+| Ziegfeld Follies Dancing Girl | Doris York |
 | Ziegfeld Follies Dancing Girl | Grace De Witt |
+| Ziegfeld Follies Dancing Girl | Grace DeWitt |
+| Ziegfeld Follies Dancing Girl | Gretchen Houser |
+| Ziegfeld Follies Dancing Girl | Ila Marie Wilson |
+| Ziegfeld Follies Dancing Girl | Janie New |
+| Ziegfeld Follies Dancing Girl | Jerry Koban |
 | Ziegfeld Follies Dancing Girl | Kay Lewis |
 | Ziegfeld Follies Dancing Girl | Marianne O'Brien |
 | Ziegfeld Follies Dancing Girl | Marilyn Hightower |
 | Ziegfeld Follies Dancing Girl | Mary Alice Bigham |
+| Ziegfeld Follies Dancing Girl | Mary Alice Bingham |
 | Ziegfeld Follies Dancing Girl | Mimi Walthers |
 | Ziegfeld Follies Dancing Girl | Rosaleen Simpson |
 | Ziegfeld Follies Show Girl | Betty Douglas |
@@ -876,16 +1414,52 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Come Up and Have a Cup of Coffee" Dancer; "Prologue" Performer; "This Is It" Dancer | Eileen Shirley | Replacement Performer |
+| "Come Up and Have a Cup of Coffee" Singer; "This Is It" Singer | Jay Martin | Replacement Performer |
+| "Hindu Serenade" Singer; "Love Songs are Made in the Night" Singer; Michala | Sara Ann McCabe | Replacement Performer |
+| "Hold That Smile" Dancer | Sue Ryan | Replacement Performer |
+| "Hold That Smile" Dancer; Crumpet; Don Jose; Godfrey; Himself | Eric Blore | Replacement Performer |
+| "Prologue" Performer | Jack Collins | Replacement Performer |
+| "Prologue" Performer | Ray Arnett | Replacement Performer |
+| Another Character | Roy Renard | Replacement Performer |
+| Dancing Boy | Edward Hackett | Replacement Performer |
+| Dancing Boy | Jack Carter | Replacement Performer |
+| Dancing Boy | Sam Steen | Replacement Performer |
+| Dancing Boy | Brett Woods | Replacement Performer |
+| Dancing Boy | Jack Bucari | Replacement Performer |
+| Gertrude Olsen | Christine Ayres | Replacement Performer |
+| The Groom | George Bochman | Replacement Performer |
+| Ziegfeld Follies Dancing Girl | Charlene Tucker | Replacement Performer |
+| Ziegfeld Follies Dancing Girl | Dorothy Blaine | Replacement Performer |
+| Ziegfeld Follies Dancing Girl | Dorothy DeMolina | Replacement Performer |
+| Ziegfeld Follies Dancing Girl | Gwen Chandler | Replacement Performer |
+| Ziegfeld Follies Dancing Girl | Lillian Wells | Replacement Performer |
+| Ziegfeld Follies Show Girl | Fredi Sears | Replacement Performer |
+| Ziegfeld Follies Show Girl | Katherine Balfour | Replacement Performer |
+| Ziegfeld Follies Show Girl | Mary Alice Bingham | Replacement Performer |
+| Ziegfeld Follies Show Girl | Norma Amigo | Replacement Performer |
+| Ziegfeld Follies Show Girl | Irene Christie | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Orchestration | Don Walker |
 | composer (additional music) | Dan White |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Alton |
+| General Publicity Director | Claude Greneker |
+| Orchestra Director | John L McManus |
+| Staging | John Murray Anderson |
+| Technical Director | Carlton Winkler |
 | choreographer | "i" Robert Alton |
 | director | John Murray Anderson |
 | director (dialogue) | Arthur Pierson |
@@ -894,12 +1468,18 @@ No understudies, standbys or swings recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Miles White |
+| Scenic Design | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Howard Newman |
+| Company Manager | Philip Adler |
+| Producer | Messrs Shubert |
 | associate press representative | Howard Newman |
 | company manager | Phil Adler |
 | producer | Messrs Shubert |
@@ -909,6 +1489,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Archie Thomson |
+| Stage Manager | Danny Brennan, Frederick De Cordova |
 | production manager | Archie Thomson |
 | stage manager | Fred DeCordova |
 
@@ -920,6 +1502,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Buddy Burston |
+| Additional Material | Joseph Erens |
+| Additional Music | Dan White |
+| Direction of Dialogue | Arthur Pierson, Frederick De Cordova |
+| Lyrics | Jack Yellen |
+| Music | Ray Henderson |
+| Prodced by Arrangement With | Billie Burke |
+| Produced In Association with | Lou Walters |
+| Produced in Association with | Alfred Bloomingdale |
+| Production Supervisor | Harry A Kaufman |
+| Sketches | Baldwin Bergersen, Bud Pearson, Charles Sherman, Harold J Rome, Harry Young, Jerry Seelen, Joseph Erens, Les White, Lester Lawrence, Lester Lee, Ray Golden, Sid Kuller, William K Wells |
 | assistant to miles white | Mary Grant |
 | assistant to mr. anderson | Subber |
 | assistant to watson barratt | Albert A Ostrander |
@@ -948,7 +1541,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -956,9 +1548,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

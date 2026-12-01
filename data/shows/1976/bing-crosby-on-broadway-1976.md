@@ -86,6 +86,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Bing Crosby"
+      person_id: "pbp-bingcrosby"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Billy Byers Orchestra"
+      person_id: "pbp-billybyersorchestra"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nathaniel Crosby"
+      person_id: "pbp-nathanielcrosby"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -98,12 +119,25 @@ people:
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Robert Paterson"
       person_id: "94644"
+    - role: "Producer"
+      name: "Robert Paterson"
+      person_id: "94644"
+    - role: "Producer"
+      name: "William Loeb"
+      person_id: "pbp-williamloeb"
   crew:
     - role: "production stage manager"
+      name: "Robert V Straus"
+      person_id: "94920"
+    - role: "Production Stage Manager"
       name: "Robert V Straus"
       person_id: "94920"
   orchestra: []
@@ -169,6 +203,7 @@ sources:
 | --- | --- |
 | Opened | 1976-12-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1976-12-19 |
 | Performances | 12 |
 | Intermissions | 1 |
@@ -192,12 +227,19 @@ No pre-Broadway engagement recorded.
 | Performer | Mary Frances Crosby |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Rosemary Clooney |
+| Performer | Billy Byers Orchestra |
+| Performer | Bing Crosby |
+| Performer | Nathaniel Crosby |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -213,12 +255,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Martin Aronstein |
 | lighting designer | Martin Aronstein |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | Marilynn LeVine, Michael Alpert Public Relations |
+| Producer | Robert Paterson, William Loeb |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Marilynn LeVine |
@@ -228,6 +275,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert V Straus |
 | production stage manager | Robert V Straus |
 
 ## Orchestra
@@ -238,6 +286,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Directed and Staged | Robert Sidney |
+| Musical Contractor | Gene Orloff |
+| Photographer | Caroline Shott |
 | music contractor | Gene Orloff |
 | production photographer | Caroline Shott |
 | theatre owner / operator | Gerald Oestreicher |

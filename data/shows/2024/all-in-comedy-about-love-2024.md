@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2024-12-11"
   opening: "2024-12-11"
   closing: "2025-02-16"
 counts:
@@ -29,14 +29,347 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Performer"
+      performer: "John Mulaney"
+      person_id: "58207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lin Manuel Miranda"
+      person_id: "67693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Annaleigh Ashford"
+      person_id: "5763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hank Azaria"
+      person_id: "43041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tim Meadows"
+      person_id: "pbp-timmeadows"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Cross"
+      person_id: "21647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jimmy Fallon"
+      person_id: "55657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nick Kroll"
+      person_id: "84680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aidy Bryant"
+      person_id: "pbp-aidybryant"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrew Rannells"
+      person_id: "4780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chloe Fineman"
+      person_id: "pbp-chloefineman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Fred Armisen"
+      person_id: "pbp-fredarmisen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Renee Elise Goldsberry"
+      person_id: "92189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Richard Kind"
+      person_id: "92878"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby"
+      performer: "Jill Abramovitz"
+      person_id: "55361"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby"
+      performer: "Ben Steinfeld"
+      person_id: "9309"
+      covers: null
+      start: null
+      end: null
+    - character: "Band Standby"
+      performer: "Quinn Franzen"
+      person_id: "pbp-quinnfranzen"
+      covers: null
+      start: null
+      end: null
+    - character: "Band Standby"
+      performer: "Barrie Lobo McLain"
+      person_id: "pbp-barrielobomclain"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
-  orchestra: []
+  creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Kris Kukul"
+      person_id: "64116"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Kris Kukul"
+      person_id: "64116"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Kris Kukul"
+      person_id: "64116"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Kris Kukul"
+      person_id: "64116"
+    - department: "direction"
+      role: "Director"
+      name: "Alex Timbers"
+      person_id: "2555"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Taylor Williams"
+      person_id: "103146"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Mary McGowan"
+      person_id: "76089"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Moeller"
+      person_id: "54570"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jake DeGroot"
+      person_id: "51086"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair & Makeup Consultation"
+      name: "Robert Pickens"
+      person_id: "pbp-robertpickens"
+    - department: "design"
+      role: "Hair & Makeup Consultation"
+      name: "Katie Gell"
+      person_id: "pbp-katiegell"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Justin West"
+      person_id: "pbp-justinwest"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Javier Ameieiras"
+      person_id: "pbp-javierameieiras"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Richie Ouellette"
+      person_id: "pbp-richieouellette"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Miriam Kelleher"
+      person_id: "pbp-miriamkelleher"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Hayley Ryan"
+      person_id: "pbp-hayleyryan"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Katy Atwell"
+      person_id: "pbp-katyatwell"
+    - department: "design"
+      role: "Associate Video Designer"
+      name: "Dylan Uremovich"
+      person_id: "pbp-dylanuremovich"
+    - department: "design"
+      role: "Associate Video Designer"
+      name: "Ridley Walker"
+      person_id: "pbp-ridleywalker"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Ryan Cooper"
+      person_id: "pbp-ryancooper"
+  producers:
+    - role: "Producer"
+      name: "Seaview"
+      person_id: "pbp-seaview"
+    - role: "Producer"
+      name: "Lorne Michaels"
+      person_id: "68708"
+    - role: "Producer"
+      name: "Micah Frank"
+      person_id: "78393"
+    - role: "Producer"
+      name: "Caroline Maroney"
+      person_id: "14932"
+    - role: "Producer"
+      name: "The New Yorker"
+      person_id: "pbp-thenewyorker"
+    - role: "Co-Producer"
+      name: "Roth-Manella Productions"
+      person_id: "pbp-rothmanellaproductions"
+    - role: "Co-Producer"
+      name: "Jenny Steingart"
+      person_id: "pbp-jennysteingart"
+    - role: "Co-Producer"
+      name: "Mandy Hackett"
+      person_id: "71854"
+    - role: "Co-Producer"
+      name: "Timothy Bloom"
+      person_id: "pbp-timothybloom"
+    - role: "Co-Producer"
+      name: "Patrick Catullo"
+      person_id: "pbp-patrickcatullo"
+    - role: "Co-Producer"
+      name: "Bad Robot Live"
+      person_id: "pbp-badrobotlive"
+    - role: "Co-Producer"
+      name: "Broadway Video"
+      person_id: "pbp-broadwayvideo"
+    - role: "Co-Producer"
+      name: "Creative Partners Productions"
+      person_id: "pbp-creativepartnersproductions"
+    - role: "Co-Producer"
+      name: "Alexander Donnelly"
+      person_id: "pbp-alexanderdonnelly"
+    - role: "Co-Producer"
+      name: "FJK Productions"
+      person_id: "pbp-fjkproductions"
+    - role: "Co-Producer"
+      name: "Harbor Entertainment"
+      person_id: "pbp-harborentertainment"
+    - role: "Co-Producer"
+      name: "Nelson &amp; Tao"
+      person_id: "pbp-nelsonamptao"
+    - role: "Co-Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Co-Producer"
+      name: "No Guarantees Productions"
+      person_id: "pbp-noguaranteesproductions"
+    - role: "Co-Producer"
+      name: "Palomares &amp; Sunset Cruz"
+      person_id: "pbp-palomaresampsunsetcruz"
+    - role: "Co-Producer"
+      name: "Patrick Strus"
+      person_id: "pbp-patrickstrus"
+    - role: "Co-Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Co-Producer"
+      name: "Multiple Camera Productions"
+      person_id: "pbp-multiplecameraproductions"
+    - role: "Co-Producer"
+      name: "5000 Productions"
+      person_id: "pbp-5000productions"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+    - role: "Executive Producer"
+      name: "Jillian Robbins"
+      person_id: "55428"
+    - role: "Executive Producer"
+      name: "Zachary Baer"
+      person_id: "pbp-zacharybaer"
+  crew:
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Scott Rowen"
+      person_id: "99050"
+    - role: "Stage Manager"
+      name: "Sara Gammage"
+      person_id: "pbp-saragammage"
+    - role: "Production Props Supervisor"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
+    - role: "Production Props Supervisor"
+      name: "JR Goodman"
+      person_id: "pbp-jrgoodman"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Kris Kukul"
+      person_id: "64116"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Abigail Bengson"
+      person_id: "pbp-abigailbengson"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Shaun Bengson"
+      person_id: "pbp-shaunbengson"
+      chair: null
+    - instrument: "Accordion"
+      performer: "Shaun Bengson"
+      person_id: "pbp-shaunbengson"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Hidayat Honari"
+      person_id: "pbp-hidayathonari"
+      chair: null
+    - instrument: "Cello"
+      performer: "Melissa Westgate"
+      person_id: "pbp-melissawestgate"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -117,17 +450,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -154,7 +480,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2024-12-11 |
-| Previewed from | — |
+| Previewed from | 2024-12-11 |
+| Previews | unknown |
 | Closed | 2025-02-16 |
 | Performances | 65 |
 | Intermissions | unknown |
@@ -168,39 +495,124 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Performer | John Mulaney |
+| Performer | Renee Elise Goldsberry |
+| Performer | Richard Kind |
+| Performer | Fred Armisen |
+| Unnamed role | David Cross |
+| Unnamed role | Hank Azaria |
+| Unnamed role | Andrew Rannells |
+| Unnamed role | Jimmy Fallon |
+| Unnamed role | Annaleigh Ashford |
+| Unnamed role | Lin Manuel Miranda |
+| Unnamed role | Nick Kroll |
+| Unnamed role | Aidy Bryant |
+| Unnamed role | Chloe Fineman |
+| Unnamed role | Tim Meadows |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Band Standby | Barrie Lobo McLain | Band Standby |
+| Band Standby | Quinn Franzen | Band Standby |
+| Standby | Jill Abramovitz | Understudy/Swing |
+| Standby | Ben Steinfeld | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Conductor | Kris Kukul |
+| Incidental Music | Kris Kukul |
+| Music Supervisor | Kris Kukul |
+| Orchestrations | Kris Kukul |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Director | Mary McGowan |
+| Casting Director | Taylor Williams |
+| Director | Alex Timbers |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Costume Designer | Hayley Ryan |
+| Assistant Scenic Designer | Javier Ameieiras, Richie Ouellette |
+| Associate Costume Designer | Miriam Kelleher |
+| Associate Lighting Designer | Katy Atwell |
+| Associate Scenic Designer | Justin West |
+| Associate Sound Designer | Ryan Cooper |
+| Associate Video Designer | Dylan Uremovich, Ridley Walker |
+| Costume Design | Jennifer Moeller |
+| Hair & Makeup Consultation | Katie Gell, Robert Pickens |
+| Lighting Design | Jake DeGroot |
+| Scenic Design | David Korins |
+| Sound Design | Peter Hylenski |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Ashley Brown |
+| Associate General Manager | Celina Lam |
+| Co-Producer | 5000 Productions, Alexander Donnelly, Bad Robot Live, Broadway Video, Creative Partners Productions, FJK Productions, Harbor Entertainment, Jenny Steingart, John Gore Organization, Mandy Hackett, Multiple Camera Productions, Nelson &amp; Tao, No Guarantees Productions, Palomares &amp; Sunset Cruz, Patrick Catullo, Patrick Strus, Roth-Manella Productions, Sonia Friedman Productions, Timothy Bloom |
+| Company Manager | Nicole Parlamas |
+| Digital Marketing | SINE Digital |
+| Executive Producer | Jillian Robbins, John Johnson, Sue Wagner, Zachary Baer |
+| General Manager | Megan Curren, Wagner Johnson Productions |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | SpotCo |
+| Press Representative | Bailey Everett, Kendall Edwards, Marie Bshara, Rick Miramontez |
+| Producer | Caroline Maroney, Lorne Michaels, Micah Frank, Seaview, The New Yorker |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Juniper Street Productions |
+| Production Props Supervisor | JR Goodman, Ray Wetmore |
+| Production Stage Manager | Scott Rowen |
+| Stage Manager | Sara Gammage |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Accordion | Shaun Bengson |
+| Cello | Melissa Westgate |
+| Guitars | Hidayat Honari, Shaun Bengson |
+| Keyboard | Kris Kukul |
+| Percussion | Abigail Bengson |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Arrangements | Kris Kukul |
+| Illustrator | Emily Flake |
+| Music Coordinator | Anja Wood, Michael Aarons, M² Music |
+| Music Preparation | Anixter Rice Music Services, Danielle Gimbal |
+| Original Music | Stephen Merritt |
+| Playwright | Simon Rich |
+| Social Media | Marathon Digital |
+| Synthesizer Programming | Randy Cohen, Randy Cohen Keyboards |
+| Ukulele | Abigail Bengson |
+| Video Design | Lucy Mackinnon |
+| Vocal Coach | Kate Wilson |
+| Vocals | Abigail Bengson, Shaun Bengson |
 
 ## Box Office
 
@@ -233,11 +645,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -245,7 +653,7 @@ No plot summary recorded.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

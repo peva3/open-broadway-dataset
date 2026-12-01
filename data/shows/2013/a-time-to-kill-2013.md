@@ -13,8 +13,8 @@ dates:
   opening: "2013-10-20"
   closing: "2013-11-17"
 counts:
-  previews: null
-  performances: 0
+  previews: 23
+  performances: 33
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -121,7 +121,111 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jake Brigance"
+      performer: "Sebastian Arcelus"
+      person_id: "99182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rufus R. Buckley"
+      performer: "Patrick Page"
+      person_id: "87246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Noose"
+      performer: "Fred Dalton Thompson"
+      person_id: "pbp-freddaltonthompson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy Looney"
+      performer: "Jeffrey M. Bender"
+      person_id: "pbp-jeffreymbender"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pete Willard/D.R. Musgrove"
+      performer: "Dashiell Eaves"
+      person_id: "21374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drew Tyndale/W.T. Bass"
+      performer: "John Procaccino"
+      person_id: "58365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Reporter; Deputy Nesbitt"
+      performer: "Tijuana T. Ricks"
+      person_id: "pbp-tijuanatricks"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cobb/Rodeheaver/Grist"
+      performer: "Lee Sellars"
+      person_id: "65727"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lucien Wilbanks"
+      performer: "Philip Kerr"
+      person_id: "89758"
+      covers: null
+      start: null
+      end: null
+    - character: "Carl Lee Hailey; Ozzie Walls; Deputy Looney"
+      performer: "Morocco Omari"
+      person_id: "pbp-moroccoomari"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellen Roark; Court Reporter"
+      performer: "Brenna Palughi"
+      person_id: "pbp-brennapalughi"
+      covers: null
+      start: null
+      end: null
+    - character: "Rufus R. Buckley"
+      performer: "Lee Sellars"
+      person_id: "65727"
+      covers: null
+      start: null
+      end: null
+    - character: "Jake Brigance"
+      performer: "Dashiell Eaves"
+      person_id: "21374"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Noose"
+      performer: "JR Horne"
+      person_id: "49982"
+      covers: null
+      start: null
+      end: null
+    - character: "Gwen Hailey"
+      performer: "Tijuana T. Ricks"
+      person_id: "pbp-tijuanatricks"
+      covers: null
+      start: null
+      end: null
+    - character: "Rodeheaver; Pete Willard"
+      performer: "Jeffrey M. Bender"
+      person_id: "pbp-jeffreymbender"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -133,6 +237,18 @@ people:
       role: "director"
       name: "Ethan McSweeny"
       person_id: "31917"
+    - department: "direction"
+      role: "Director"
+      name: "Ethan McSweeny"
+      person_id: "31917"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Anthony Luciano"
+      person_id: "pbp-anthonyluciano"
+    - department: "direction"
+      role: "Fight Director"
+      name: "David S Leong"
+      person_id: "22237"
     - department: "design"
       role: "wig designer"
       name: "Anne Nesmith"
@@ -157,11 +273,128 @@ people:
       role: "lighting designer"
       name: "York Kennedy"
       person_id: "112308"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Costume Design"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Original Music and Sound Design"
+      name: "Lindsay Jones"
+      person_id: "67855"
+    - department: "design"
+      role: "Projection Design"
+      name: "Jeff Sugg"
+      person_id: "54232"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "David Burke"
+      person_id: "21573"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Cory Pattak"
+      person_id: "19858"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Will Pickens"
+      person_id: "110030"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Daniel Vatsky"
+      person_id: "21086"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Vicki Davis"
+      person_id: "107096"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "William Moser"
+      person_id: "111210"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Claire Aquila"
+      person_id: "pbp-claireaquila"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jamie Roderick"
+      person_id: "pbp-jamieroderick"
   producers:
     - role: "producer"
       name: "Sara Beth Zivitz"
       person_id: "98604"
-  crew: []
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Eva Price"
+      person_id: "32660"
+    - role: "Co-Producer"
+      name: "Judith Ann Abrams"
+      person_id: "pbp-judithannabrams"
+    - role: "Co-Producer"
+      name: "David Bryant"
+      person_id: "pbp-davidbryant"
+    - role: "Co-Producer"
+      name: "Bryan K.L. Byrd III"
+      person_id: "pbp-bryanklbyrdiii"
+    - role: "Co-Producer"
+      name: "Avram Freedberg/Mary Beth Dale"
+      person_id: "pbp-avramfreedbergmarybethdale"
+    - role: "Co-Producer"
+      name: "Jonathan Mann"
+      person_id: "59166"
+    - role: "Co-Producer"
+      name: "Martian Entertainment"
+      person_id: "pbp-martianentertainment"
+    - role: "Co-Producer"
+      name: "Elliott Masie"
+      person_id: "pbp-elliottmasie"
+    - role: "Co-Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Co-Producer"
+      name: "Philip M. Meissner"
+      person_id: "pbp-philipmmeissner"
+    - role: "Co-Producer"
+      name: "Rock Candy Theatricals"
+      person_id: "pbp-rockcandytheatricals"
+    - role: "Co-Producer"
+      name: "Jayne Baron Sherman"
+      person_id: "pbp-jaynebaronsherman"
+    - role: "Co-Producer"
+      name: "Slosberg Productions"
+      person_id: "pbp-slosbergproductions"
+    - role: "Co-Producer"
+      name: "The StoryLine Project"
+      person_id: "pbp-thestorylineproject"
+    - role: "Co-Producer"
+      name: "Tanninger Entertainment"
+      person_id: "pbp-tanningerentertainment"
+    - role: "Co-Producer"
+      name: "Sara Beth Zivitz"
+      person_id: "98604"
+  crew:
+    - role: "Production Stage Manager"
+      name: "James Latus"
+      person_id: "51788"
+    - role: "Stage Manager"
+      name: "David Sugarman"
+      person_id: "22327"
   orchestra: []
   replacements: []
 box_office:
@@ -233,12 +466,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -266,8 +496,9 @@ sources:
 | --- | --- |
 | Opened | 2013-10-20 |
 | Previewed from | 2013-09-28 |
+| Previews | 23 |
 | Closed | 2013-11-17 |
-| Performances | unknown |
+| Performances | 33 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
@@ -282,24 +513,45 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Carl Lee Hailey | John Douglas Thompson |
+| Cobb/Rodeheaver/Grist | Lee Sellars |
 | Court Reporter | Tijuana Ricks |
+| Court Reporter; Deputy Nesbitt | Tijuana T. Ricks |
+| Deputy Looney | Jeffrey M. Bender |
 | Drew Tyndale | John Procaccino |
+| Drew Tyndale/W.T. Bass | John Procaccino |
 | Ellen Roark | Ashley Williams |
 | Gwen Hailey | Tonya Pinkins |
 | Jack Brigance | Sebastian Arcelus |
+| Jake Brigance | Sebastian Arcelus |
 | Judge Noose | Fred Dalton |
+| Judge Noose | Fred Dalton Thompson |
 | Lucien Wilbanks | Tom Skerritt |
 | Mr. Pate | JR Horne |
 | Ozzie Walls | Chike Johnson |
 | Pete Willard | Dashiell Eaves |
+| Pete Willard/D.R. Musgrove | Dashiell Eaves |
 | Rhodeheaver | Lee Sellars |
 | Rufus Buckley | Patrick Page |
+| Rufus R. Buckley | Patrick Page |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carl Lee Hailey; Ozzie Walls; Deputy Looney | Morocco Omari | Understudy/Swing |
+| Ellen Roark; Court Reporter | Brenna Palughi | Understudy/Swing |
+| Gwen Hailey | Tijuana T. Ricks | Understudy/Swing |
+| Jake Brigance | Dashiell Eaves | Understudy/Swing |
+| Judge Noose | JR Horne | Understudy/Swing |
+| Lucien Wilbanks | Philip Kerr | Understudy/Swing |
+| Rodeheaver; Pete Willard | Jeffrey M. Bender | Understudy/Swing |
+| Rufus R. Buckley | Lee Sellars | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -309,6 +561,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Anthony Luciano |
+| Director | Ethan McSweeny |
+| Fight Director | David S Leong |
 | director | Ethan McSweeny |
 | fight director | David Leong |
 
@@ -316,6 +571,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Jamie Roderick |
+| Assistant Scenic Designer | Vicki Davis |
+| Assistant to the Costume Designer | Claire Aquila |
+| Assistant to the Scenic Designer | William Moser |
+| Associate Costume Designer | David Burke |
+| Associate Lighting Designer | Cory Pattak |
+| Associate Projection Designer | Daniel Vatsky |
+| Associate Sound Designer | Will Pickens |
+| Costume Design | David C Woolard |
+| Hair & Wig Design | Paul Huntley |
+| Lighting Design | Jeff Croiter |
+| Make-up Design | Ashley Ryan |
+| Original Music and Sound Design | Lindsay Jones |
+| Projection Design | Jeff Sugg |
+| Scenic Design | James Noone |
 | costume designer | David C Woolard |
 | lighting designer | York Kennedy |
 | projection designer | Jeff Sugg |
@@ -327,11 +597,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Casting | The TRC Company |
+| Co-Producer | Avram Freedberg/Mary Beth Dale, Bryan K.L. Byrd III, David Bryant, Elliott Masie, Jayne Baron Sherman, Jonathan Mann, Judith Ann Abrams, Martian Entertainment, Peter May, Philip M. Meissner, Rock Candy Theatricals, Sara Beth Zivitz, Slosberg Productions, Tanninger Entertainment, The StoryLine Project |
+| Company Manager | Jennifer Hindman Kemp |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Pete Sanders, Rick Miramontez, Scott Braun |
+| Producer | Daryl Roth, Eva Price |
 | producer | Sara Beth Zivitz |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | James Latus |
+| Stage Manager | David Sugarman |
 
 ## Orchestra
 
@@ -341,6 +621,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Stephen Gabis |
+| Digital Outreach & Website | Serino Coyne |
+| Fight Captain | Dashiell Eaves |
+| General Management | 101 Productions, Ltd. |
+| Original Novel | John Grisham |
+| Originally presented by | Arena Stage |
+| Production Photographer | Carol Rosegg |
+| Special Promotions | Jeffrey Solis |
+| Stage Adaptation | Rupert Holmes |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | adaptor | Rupert Holmes |
 | author (source material) | John Grisham |
 | dialect consultant | Lynn Watson |
@@ -376,15 +666,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

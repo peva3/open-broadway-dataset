@@ -13,8 +13,8 @@ dates:
   opening: "2013-04-01"
   closing: "2013-07-03"
 counts:
-  previews: null
-  performances: 0
+  previews: 33
+  performances: 104
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -142,7 +142,85 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jerry Nachman/Stanley Joyce"
+      performer: "Richard Masur"
+      person_id: "92964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brian O’Regan"
+      performer: "Brian Dykstra"
+      person_id: "12846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dino Tortorici"
+      performer: "Dustyn Gulledge"
+      person_id: "25959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Andrew Hovelson"
+      person_id: "4720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise Imerman/Debby Krenek"
+      performer: "Deirdre Lovejoy"
+      person_id: "22801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Drury; John Miller"
+      performer: "Danny Mastrogiorgio"
+      person_id: "21191"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mike McAlary; Michael Daly; Jim Dwyer; Bob Drury/John Miller"
+      performer: "Thomas Michael Hammond"
+      person_id: "104656"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice McAlary; Louise Imerman/Debby Krenek"
+      performer: "Paula Jon DeRose"
+      person_id: "88138"
+      covers: null
+      start: null
+      end: null
+    - character: "Bob Drury/John Miller; Eddie Hayes; Brian O’Regan; Michael Daly"
+      performer: "Joe Forbrich"
+      person_id: "56319"
+      covers: null
+      start: null
+      end: null
+    - character: "Hap Hairston; Abner Louima"
+      performer: "Marc Damon Johnson"
+      person_id: "71992"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerry Nachman/Stanley Joyce; John Cotter"
+      performer: "Brian Dykstra"
+      person_id: "12846"
+      covers: null
+      start: null
+      end: null
+    - character: "Dino Tortorici"
+      performer: "Andrew Hovelson"
+      person_id: "4720"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -166,6 +244,22 @@ people:
       role: "fight director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Kamilah Forbes"
+      person_id: "61729"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Eric Schnall"
+      person_id: "31247"
     - department: "design"
       role: "associate projection designer"
       name: "Adam Casini"
@@ -198,6 +292,58 @@ people:
       role: "costume designer"
       name: "Toni Leslie James"
       person_id: "105802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Projection Design"
+      name: "batwin + robin productions"
+      person_id: "pbp-batwinrobinproductions"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Nicole Tobolski"
+      person_id: "pbp-nicoletobolski"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Adam Casini"
+      person_id: "762"
   producers:
     - role: "executive producer"
       name: "Ltd. 101 Productions"
@@ -211,6 +357,54 @@ people:
     - role: "producer (in association with)"
       name: "Sonia Friedman Productions"
       person_id: "100523"
+    - role: "Executive Producer"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Producer"
+      name: "Colin Callender"
+      person_id: "pbp-colincallender"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "William Berlind"
+      person_id: "pbp-williamberlind"
+    - role: "Producer"
+      name: "Stacey Mindich"
+      person_id: "100745"
+    - role: "Producer"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
+    - role: "Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "James D Stern"
+      person_id: "51385"
+    - role: "Producer"
+      name: "Douglas L. Meyer"
+      person_id: "pbp-douglaslmeyer"
+    - role: "Producer"
+      name: "Zeilinger Productions"
+      person_id: "112536"
+    - role: "Associate Producer"
+      name: "SenovvA"
+      person_id: "pbp-senovva"
+    - role: "Associate Producer"
+      name: "Scott Huff"
+      person_id: "98992"
   crew:
     - role: "stage manager"
       name: "Cambra Overend"
@@ -221,6 +415,15 @@ people:
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "Props Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
+    - role: "Production Stage Manager"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
+    - role: "Stage Manager"
+      name: "Cambra Overend"
+      person_id: "14031"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -444,10 +647,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -486,8 +687,9 @@ Originally conceived as a television film in 1999, the play spent years under re
 | --- | --- |
 | Opened | 2013-04-01 |
 | Previewed from | 2013-03-01 |
+| Previews | 33 |
 | Closed | 2013-07-03 |
-| Performances | unknown |
+| Performances | 104 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
@@ -507,22 +709,39 @@ No pre-Broadway engagement recorded.
 | Bob Drury | Thomas Michael Hammond |
 | Bob Drury | Danny Mastrogiorgio |
 | Bob Drury | Joe Forbrich |
+| Bob Drury; John Miller | Danny Mastrogiorgio |
+| Brian O’Regan | Brian Dykstra |
 | Dino Tortoricci | Dustyn Gulledge |
+| Dino Tortorici | Dustyn Gulledge |
 | Eddie Hayes | Christopher McDonald |
 | Hap Hairston | Courtney B Vance |
 | Jerry Nachman | Richard Masur |
+| Jerry Nachman/Stanley Joyce | Richard Masur |
 | Jim Dwyer | Michael Gaston |
 | John Cotter | Peter Gerety |
 | Louise Imerman | Deirdre Lovejoy |
+| Louise Imerman/Debby Krenek | Deirdre Lovejoy |
 | Michael Daly | Peter Scolari |
 | Mike McAlary | Tom Hanks |
 | Performer | Marc Damon Johnson |
+| Reporter | Andrew Hovelson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice McAlary; Louise Imerman/Debby Krenek | Paula Jon DeRose | Understudy/Swing |
+| Bob Drury/John Miller; Eddie Hayes; Brian O’Regan; Michael Daly | Joe Forbrich | Understudy/Swing |
+| Dino Tortorici | Andrew Hovelson | Understudy/Swing |
+| Hap Hairston; Abner Louima | Marc Damon Johnson | Understudy/Swing |
+| Jerry Nachman/Stanley Joyce; John Cotter | Brian Dykstra | Understudy/Swing |
+| Mike McAlary; Michael Daly; Jim Dwyer; Bob Drury/John Miller | Thomas Michael Hammond | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -532,6 +751,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Kamilah Forbes |
+| Director | George C Wolfe |
+| Fight Director | Thomas Schall |
+| Marketing Director | Eric Schnall |
 | associate director | Kamilah Forbes |
 | casting director | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | director | George C Wolfe |
@@ -542,6 +765,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Nicole Tobolski |
+| Associate Lighting Designer | Vivien Leone |
+| Associate Projection Designer | Adam Casini |
+| Associate Scenic Designer | Richard Jaris, TJ Greenway |
+| Associate Sound Designer | Drew Levy |
+| Costume Design | Toni Leslie James |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Projection Design | batwin + robin productions |
+| Scenic Design | David Rockwell |
+| Sound Design | Scott Lehrer |
+| Wig and Hair Design | Robert Charles Vallance |
 | associate costume designer | Nicky Tobolski |
 | associate projection designer | Adam Casini |
 | costume designer | Toni Leslie James |
@@ -555,6 +789,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Scott Huff, SenovvA |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Penelope Daulton |
+| Executive Producer | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Christine Olver, Jim Byk |
+| Producer | Arielle Tepper, Colin Callender, Daryl Roth, David Mirvish, Douglas L. Meyer, Frederick Zollo, James D Stern, Robert Cole, Roger Berlind, Roy Furman, Stacey Mindich, William Berlind, Zeilinger Productions |
+| Website Design & Online Marketing | SpotCo |
 | associate producer | Scott Huff |
 | executive producer | Ltd. 101 Productions |
 | producer | Frederick Zollo |
@@ -564,6 +807,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jane Grey-Jones |
+| Props Supervisor | Kathy FabianPropstar |
+| Stage Manager | Cambra Overend |
 | production manager | Peter Fulbright |
 | production stage manager | Jane Grey |
 | stage manager | Cambra Overend |
@@ -579,6 +825,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Stephen Gabis |
+| Fight Captain | Dustyn Gulledge |
+| General Management | 101 Productions, Ltd. |
+| Playwright | Nora Ephron |
+| Produced in Association with | Sonia Friedman Productions, The Shubert Organization |
+| Production Photographer | Joan Marcus |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | playwright | Nora Ephron |
 
 ## Box Office
@@ -627,11 +880,8 @@ McAlary recovers from the accident and writes two defining stories of his career
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

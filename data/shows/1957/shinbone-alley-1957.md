@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1957-04-13"
       end: "1957-05-25"
@@ -290,7 +290,193 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dancer; Frankie"
+      performer: "Jacques d'Amboise"
+      person_id: "51047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edie; Jail Crony; Lady Bug; Singer"
+      performer: "Gwen Harmon"
+      person_id: "42404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Penny"
+      performer: "Allegra Kent"
+      person_id: "3734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Bug; Ricky; Singer"
+      performer: "Dorothy Aull"
+      person_id: "24844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Jail Crony; Rusty"
+      performer: "Cathryn Damon"
+      person_id: "15506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry; Singer"
+      performer: "Jack Eddleman"
+      person_id: "50218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Fighting Dog"
+      performer: "Don Farnworth"
+      person_id: "23957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Fighting Dog"
+      performer: "Gene Gavin"
+      person_id: "37946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Fighting Dog"
+      performer: "Harold E Gordon"
+      person_id: "43259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phyllis; Singer"
+      performer: "Reri Grist"
+      person_id: "92277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Gladys; Jail Crony"
+      performer: "Carmen Gutierrez"
+      person_id: "14621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jail Crony; Lady Bug; Singer"
+      performer: "Buzz Halliday"
+      person_id: "13615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother; Singer"
+      performer: "Lillian Hayman"
+      person_id: "67406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butch; Singer"
+      performer: "Moses LaMarr"
+      person_id: "81976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender; Singer"
+      performer: "Bruce MacKay"
+      person_id: "13213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Copper\"; Singer"
+      performer: "James Marley"
+      person_id: "51864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Tall Cat"
+      performer: "Albert Popwell"
+      person_id: "2198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Jail Crony"
+      performer: "Nora Reho"
+      person_id: "85214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buzz; Singer"
+      performer: "Howard A Roberts"
+      person_id: "47344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Tall Cat"
+      performer: "James Tarbutton"
+      person_id: "52212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Jail Crony"
+      performer: "Elizabeth Taylor"
+      person_id: "29774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Fighting Dog"
+      performer: "Claude Thompson"
+      person_id: "18808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jail Crony; Singer"
+      performer: "Elmarie Wendel"
+      person_id: "30139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Shorty"
+      performer: "David Winters"
+      person_id: "22428"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby"
+      performer: "Larry Montaigne"
+      person_id: "64756"
+      covers: null
+      start: null
+      end: null
+    - character: "archy"
+      performer: "Tom Poston"
+      person_id: "105568"
+      covers: null
+      start: null
+      end: null
+    - character: "mehitabel"
+      performer: "Chita Rivera"
+      person_id: "17643"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -302,8 +488,32 @@ people:
       role: "musical director"
       name: "Maurice Levine"
       person_id: "77183"
+    - department: "music"
+      role: "Music and Choral Direction"
+      name: "Maurice Levine"
+      person_id: "77183"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "George Kleinsinger"
+      person_id: "pbp-georgekleinsinger"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Irwin Kostal"
+      person_id: "48834"
     - department: "direction"
       role: "assistant to the choreographer"
+      name: "Arthur Mitchell"
+      person_id: "7192"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Joe Alexander"
+      person_id: "pbp-joealexander"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rod Alexander"
+      person_id: "95248"
+    - department: "direction"
+      role: "Asst. to the Choreographer"
       name: "Arthur Mitchell"
       person_id: "7192"
     - department: "design"
@@ -318,10 +528,25 @@ people:
       role: "hair designer"
       name: "Ernest Adler"
       person_id: "31438"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer"
       name: "\"i\" Peter Lawrence"
       person_id: "89291"
+    - role: "Producer"
+      name: "Peter Lawrence"
+      person_id: "89290"
   crew:
     - role: "stage manager"
       name: "Gilbert Cates"
@@ -329,6 +554,15 @@ people:
     - role: "production stage manager"
       name: "Morty Halpern"
       person_id: "81961"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Julian Barry"
+      person_id: "61052"
+    - role: "Stage Manager"
+      name: "Gilbert Cates"
+      person_id: "40460"
   orchestra: []
   replacements: []
 box_office:
@@ -361,7 +595,7 @@ awards:
     result: "nominated"
     recipient: "Motley"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-motley"
     productions:
       - "Look Back in Anger"
       - "Look Homeward, Angel"
@@ -383,11 +617,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -413,7 +645,7 @@ sources:
 
 # Shinbone Alley
 
-*Original musical · opened 13 April 1957 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 13 April 1957 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -425,11 +657,12 @@ Shinbone Alley (sometimes performed as archy & mehitabel) is a musical with a bo
 | --- | --- |
 | Opened | 1957-04-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-05-25 |
 | Performances | 49 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -440,13 +673,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "Copper"; Singer | James Marley |
 | archy | Tom Poston |
 | archy | Eddie Bracken |
+| Bartender; Singer | Bruce MacKay |
 | Big Bill | George S Irving |
 | Blackie | Larry Montaigne |
 | Broadway | Ross Martin |
 | Butch | Moses LaMarr |
+| Butch; Singer | Moses LaMarr |
 | Buzz | Howard Roberts |
+| Buzz; Singer | Howard A Roberts |
 | Cooper | James Marley |
 | Dancer | Carolyn George |
 | Dancer | Claude Thompson |
@@ -458,20 +695,40 @@ No pre-Broadway engagement recorded.
 | Dancer | James Tarbutton |
 | Dancer | Myrna White |
 | Dancer | Nora Reho |
+| Dancer; Fighting Dog | Claude Thompson |
+| Dancer; Fighting Dog | Don Farnworth |
+| Dancer; Fighting Dog | Gene Gavin |
+| Dancer; Fighting Dog | Harold E Gordon |
+| Dancer; Frankie | Jacques d'Amboise |
+| Dancer; Gladys; Jail Crony | Carmen Gutierrez |
+| Dancer; Jail Crony | Elizabeth Taylor |
+| Dancer; Jail Crony | Nora Reho |
+| Dancer; Jail Crony; Rusty | Cathryn Damon |
+| Dancer; Penny | Allegra Kent |
+| Dancer; Shorty | David Winters |
+| Dancer; Tall Cat | Albert Popwell |
+| Dancer; Tall Cat | James Tarbutton |
+| Edie; Jail Crony; Lady Bug; Singer | Gwen Harmon |
 | Fighting Dog | Don Farnworth |
 | Fighting Dog | Gene Gavin |
 | Frankie | Jacques d'Amboise |
 | Gladys | Carmen Gutierrez |
 | Harry | Jack Eddleman |
+| Harry; Singer | Jack Eddleman |
 | Jail Crony | Cathryn Damon |
 | Jail Crony | Elmarie Wendel |
+| Jail Crony; Lady Bug; Singer | Buzz Halliday |
+| Jail Crony; Singer | Elmarie Wendel |
 | Lady Bug | Buzz Halliday |
 | Lady Bug | Dorothy Aull |
 | Lady Bug | Gwen Harmon |
+| Lady Bug; Ricky; Singer | Dorothy Aull |
 | mehitabel | Chita Rivera |
 | mehitabel | Eartha Kitt |
+| Mother; Singer | Lillian Hayman |
 | Penny | Allegra Kent |
 | Phyllis | Reri Grist |
+| Phyllis; Singer | Reri Grist |
 | Singer | Bruce MacKay |
 | Singer | Jack Rains |
 | Singer | Lillian Hayman |
@@ -482,12 +739,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | Larry Montaigne | Understudy/Swing |
+| archy | Tom Poston | Understudy/Swing |
+| mehitabel | Chita Rivera | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Irwin Kostal |
+| Music Orchestrations | George Kleinsinger |
+| Music and Choral Direction | Maurice Levine |
 | assistant conductor | Frederick Vogelgesang |
 | musical director | Maurice Levine |
 
@@ -495,12 +763,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Asst. to the Choreographer | Arthur Mitchell |
+| Choreographer | Joe Alexander, Rod Alexander |
 | assistant to the choreographer | Arthur Mitchell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Hair Design | Ernest Adler |
+| Lighting Design | Tharon Musser |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | hair designer | Ernest Adler |
 | production designer | Eldon Elder |
@@ -509,6 +782,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| General Manager | Elias Goldin |
+| Press Associate | Madelin Blitzstein |
+| Press Representative | George Ross |
+| Producer | Peter Lawrence |
 | advertising | Ingram Ash |
 | general manager | Elias Goldin |
 | press associate | Madi Blitzstein |
@@ -519,6 +797,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Gilbert Cates, Julian Barry |
 | production stage manager | Morty Halpern |
 | stage manager | Gilbert Cates |
 
@@ -530,6 +810,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Musical Routines | John Morris |
+| Assistant to Eldon Elder | Betty Coe Armstrong, Jesse F. Beers, Jr. |
+| Based on the "archie and mehitabel" stories | Don Marquis |
+| Book | Joe Darion, Mel Brooks |
+| Lyrics | Joe Darion |
+| Music | George Kleinsinger |
+| Music Materials Under the Supervision of | Arnold Arnstein |
+| Orchestra Manager | Morris Stonzek |
+| Production Crew | Frances Lewis |
+| Production Design | Eldon Elder |
+| Production Supervisor | Sawyer Falk |
 | assistant to eldon elder | Betty Coe Armstrong |
 | assistant to motley | Michael Travis |
 | music arrangements (additional) | John Morris |
@@ -564,14 +855,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

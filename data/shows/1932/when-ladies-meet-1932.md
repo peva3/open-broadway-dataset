@@ -87,8 +87,15 @@ people:
       role: "director (staging)"
       name: "Rachel Crothers"
       person_id: "90835"
+    - department: "direction"
+      role: "Staging"
+      name: "Rachel Crothers"
+      person_id: "90835"
   producers:
     - role: "producer"
+      name: "John Golden"
+      person_id: "57569"
+    - role: "Producer"
       name: "John Golden"
       person_id: "57569"
   crew: []
@@ -168,6 +175,7 @@ When Ladies Meet (1941 film), another adaptation
 | --- | --- |
 | Opened | 1932-10-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-03-04 |
 | Performances | 173 |
 | Intermissions | 0 |
@@ -197,6 +205,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -205,6 +217,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Rachel Crothers |
 | director (staging) | Rachel Crothers |
 
 ## Design
@@ -215,6 +228,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Golden |
 | producer | John Golden |
 
 ## Stage Crew
@@ -229,6 +243,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Rachel Crothers |
 | playwright | Rachel Crothers |
 
 ## Box Office

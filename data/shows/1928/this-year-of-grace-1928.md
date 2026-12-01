@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-07"
-  closing: null
+  closing: "1929-03-23"
 counts:
   previews: null
   performances: 157
@@ -22,7 +22,7 @@ venues:
     - name: "Selwyn Theatre"
       city: "New York"
       start: "1928-11-07"
-      end: null
+      end: "1929-03-23"
       note: null
   pre_broadway:
     flagged: false
@@ -422,6 +422,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "G. P. Huntley, Jr."
+      person_id: "pbp-gphuntleyjr"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -434,12 +441,28 @@ people:
       role: "lyricist"
       name: "Noel Coward"
       person_id: "85087"
+    - department: "music"
+      role: "Musical Director"
+      name: "Frank Tours"
+      person_id: "36025"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Collins"
       person_id: "35312"
     - department: "direction"
       role: "choreographer"
+      name: "Max Rivers"
+      person_id: "77392"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank J Collins"
+      person_id: "35594"
+    - department: "direction"
+      role: "Choreography"
+      name: "Tillie Losch"
+      person_id: "104912"
+    - department: "direction"
+      role: "Choreography"
       name: "Max Rivers"
       person_id: "77392"
     - department: "design"
@@ -450,8 +473,51 @@ people:
       role: "scenic designer"
       name: "Oliver Messel"
       person_id: "85981"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marc Henri"
+      person_id: "72006"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Laverdet"
+      person_id: "pbp-laverdet"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Costume Design"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Costume Design"
+      name: "Norman Hartnell"
+      person_id: "pbp-normanhartnell"
+    - department: "design"
+      role: "Costume Design"
+      name: "Idare et Cie"
+      person_id: "pbp-idareetcie"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gaston Zanel"
+      person_id: "pbp-gastonzanel"
+    - department: "design"
+      role: "Costume Design"
+      name: "Doris Zinkeisen"
+      person_id: "24776"
   producers:
     - role: "producer"
+      name: "Arch Selwyn"
+      person_id: "6442"
+    - role: "Producer"
       name: "Arch Selwyn"
       person_id: "6442"
   crew: []
@@ -489,7 +555,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -528,12 +593,13 @@ This Year of Grace is a revue with words and music by Noël Coward, produced by 
 | --- | --- |
 | Opened | 1928-11-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-03-23 |
 | Performances | 157 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Selwyn Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -599,6 +665,7 @@ No pre-Broadway engagement recorded.
 | Performer | Rita MacKay |
 | Performer | Robinson Powell |
 | Performer | Shelia Rawle |
+| Performer | G. P. Huntley, Jr. |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -606,10 +673,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Frank Tours |
 | lyricist | Noel Coward |
 | musical director | Frank Tours |
 
@@ -617,6 +689,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Max Rivers, Tillie Losch |
+| Staging | Frank J Collins |
 | choreographer | Max Rivers |
 | director (staging) | Frank Collins |
 
@@ -624,6 +698,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Doris Zinkeisen, Gaston Zanel, Gladys E Calthrop, Idare et Cie, Norman Hartnell, Oliver Messel |
+| Scenic Design | Gladys E Calthrop, Laverdet, Marc Henri, Oliver Messel |
 | costume designer | Doris Zinkeisen |
 | scenic designer | Oliver Messel |
 
@@ -631,6 +707,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arch Selwyn |
 | producer | Arch Selwyn |
 
 ## Stage Crew
@@ -645,6 +722,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Noel Coward |
+| Lyrics | Noel Coward |
+| Music | Noel Coward |
+| Production Supervisor | Charles B Cochran |
 | production supervisor | Charles B Cochran |
 
 ## Box Office
@@ -665,7 +746,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

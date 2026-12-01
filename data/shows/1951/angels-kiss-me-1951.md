@@ -87,6 +87,10 @@ people:
       role: "director"
       name: "Ramsey Burch"
       person_id: "91268"
+    - department: "direction"
+      role: "Director"
+      name: "Ramsey Burch"
+      person_id: "91268"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
@@ -95,12 +99,26 @@ people:
       role: "costume designer"
       name: "Kenn Barr"
       person_id: "63272"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kenn Barr"
+      person_id: "63272"
   producers:
     - role: "producer"
       name: "Trudi Michel"
       person_id: "106243"
+    - role: "Producer"
+      name: "Trudi Michel"
+      person_id: "106243"
   crew:
     - role: "stage manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Stage Manager"
       name: "Bill Ross"
       person_id: "11259"
   orchestra: []
@@ -166,6 +184,7 @@ sources:
 | --- | --- |
 | Opened | 1951-04-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-04-18 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -195,6 +214,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -203,12 +226,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ramsey Burch |
 | director | Ramsey Burch |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kenn Barr |
+| Scenic Design | Frederick Fox |
 | costume designer | Kenn Barr |
 | scenic designer | Frederick Fox |
 
@@ -216,12 +242,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Trudi Michel |
 | producer | Trudi Michel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Bill Ross |
 | stage manager | Bill Ross |
 
 ## Orchestra
@@ -232,6 +260,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Scott Michel |
 | playwright | Scott Michel |
 
 ## Box Office

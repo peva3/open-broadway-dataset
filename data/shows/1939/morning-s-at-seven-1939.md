@@ -101,12 +101,23 @@ people:
       role: "director (staging)"
       name: "Joshua Logan"
       person_id: "60363"
+    - department: "direction"
+      role: "Staging"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew: []
@@ -185,6 +196,7 @@ After 27 previews, the second Broadway revival, directed by Daniel Sullivan, ope
 | --- | --- |
 | Opened | 1939-11-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-01-06 |
 | Performances | 44 |
 | Intermissions | 0 |
@@ -216,6 +228,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -224,18 +240,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Joshua Logan |
 | director (staging) | Joshua Logan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -250,6 +269,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Paul Osborn |
 | playwright | Paul Osborn |
 
 ## Box Office

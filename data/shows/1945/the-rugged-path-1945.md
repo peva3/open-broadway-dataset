@@ -289,12 +289,44 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Clay Clement"
+      person_id: "18894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Conrad De La Cruz"
+      person_id: "pbp-conraddelacruz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jamieson"
+      performer: "Emory S Richardson"
+      person_id: "30992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guffey"
+      performer: "David Stone"
+      person_id: "22321"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "direction"
+      role: "Director"
       name: "Garson Kanin"
       person_id: "37660"
     - department: "design"
@@ -305,6 +337,18 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Valentina"
+      person_id: "pbp-valentina"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -314,6 +358,15 @@ people:
       name: "BD Kranz"
       person_id: "7987"
     - role: "assistant stage manager"
+      name: "Henry Lascoe"
+      person_id: "46228"
+    - role: "Production Stage Manager"
+      name: "Ben Kranz"
+      person_id: "9237"
+    - role: "Assistant Stage Manager"
+      name: "David Kanter"
+      person_id: "21898"
+    - role: "Assistant Stage Manager"
       name: "Henry Lascoe"
       person_id: "46228"
   orchestra: []
@@ -388,6 +441,7 @@ The initial production marked a return to the stage by Spencer Tracy under the d
 | --- | --- |
 | Opened | 1945-11-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-01-19 |
 | Performances | 81 |
 | Intermissions | 0 |
@@ -423,20 +477,24 @@ No pre-Broadway engagement recorded.
 | Ensemble | Nita De Sota |
 | Ensemble | Peggy Sanford |
 | Ensemble | Robin Taylor |
+| Ensemble | Conrad De La Cruz |
 | Firth | Theodore Leavitt |
 | Fred | Nick Dennis |
 | George Bowsmith | Clinton Sundberg |
 | Gil Hartnick | Efrem Zimbalist Jr. |
 | Gregorio Felizardo | Vito Christi |
+| Guffey | David Stone |
 | Guffey | "ii" David Stone |
 | Hal Fleury | Gordon Nelson |
 | Harriet Vinion | Martha Sleeper |
 | Hazel | Kay Loring |
 | Jamieson | Emory Richardson |
+| Jamieson | Emory S Richardson |
 | Kavanagh | Sam Sweet |
 | Leggatt Burt | Lawrence Fletcher |
 | Major General MacGlorn | Ernest Woodward |
 | Morey Vinion | Spencer Tracy |
+| Performer | Clay Clement |
 | Pete Kenneally | Ralph Cullinan |
 | Ship's Doctor | Howard Ferguson |
 | Stapler | Lynn Shubert |
@@ -447,6 +505,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -455,12 +517,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Garson Kanin |
 | director | Garson Kanin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Valentina |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Jo Mielziner |
 
@@ -468,6 +534,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Press Representative | Walter Alford, William Fields |
 | business manager | Victor Samrock |
 | press representative | William Fields |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -476,6 +544,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Kanter, Henry Lascoe |
+| Production Stage Manager | Ben Kranz |
 | assistant stage manager | Henry Lascoe |
 | production stage manager | BD Kranz |
 
@@ -487,6 +557,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by The Playwrights\' Company (Maxwell Anderson; S.N. Behrman; Elmer Rice; Robert E. Sherwood; Sidney Howard); <br> Written | Robert E Sherwood |
+| Writer | Robert E Sherwood |
 | assistant to captain kanin | Don Richardson |
 | playwright | Robert E Sherwood |
 

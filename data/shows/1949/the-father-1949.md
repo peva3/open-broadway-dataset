@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1949-11-16"
       end: "1950-01-14"
@@ -86,12 +86,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Doctor"
+      performer: "John Davenport Seymour"
+      person_id: "57231"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Raymond Massey"
+      person_id: "91759"
+    - department: "direction"
+      role: "Director"
       name: "Raymond Massey"
       person_id: "91759"
     - department: "design"
@@ -102,11 +113,29 @@ people:
       role: "costume designer"
       name: "Eleanore Goldsmith"
       person_id: "29222"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Eleanore Goldsmith"
+      person_id: "29222"
   producers:
     - role: "producer (in association with)"
       name: "Harry Brandt"
       person_id: "43786"
     - role: "producer"
+      name: "Richard W Krakauer"
+      person_id: "93230"
+    - role: "Producer"
+      name: "Robert L Joseph"
+      person_id: "94368"
+    - role: "Producer"
       name: "Richard W Krakauer"
       person_id: "93230"
   crew:
@@ -116,6 +145,12 @@ people:
     - role: "stage manager"
       name: "Elmer Brown"
       person_id: "30147"
+    - role: "Stage Manager"
+      name: "Elmer Brown"
+      person_id: "30147"
+    - role: "Assistant Stage Manager"
+      name: "Charles Snyder"
+      person_id: "16990"
   orchestra: []
   replacements: []
 box_office:
@@ -171,7 +206,7 @@ sources:
 
 # The Father
 
-*Revival play · opened 16 November 1949 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 16 November 1949 at the Cort Theatre, New York*
 
 ## Run
 
@@ -179,11 +214,12 @@ sources:
 | --- | --- |
 | Opened | 1949-11-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-01-14 |
 | Performances | 69 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -200,6 +236,7 @@ No pre-Broadway engagement recorded.
 | Laura | Mady Christians |
 | The Cavalry Captain | Raymond Massey |
 | The Doctor | John D Seymour |
+| The Doctor | John Davenport Seymour |
 | The Nurse | Mary Morris |
 | The Pastor | Philip Huston |
 
@@ -209,6 +246,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -217,12 +258,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Raymond Massey |
 | director | Raymond Massey |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Eleanore Goldsmith |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Eleanore Goldsmith |
 | scenic designer | Donald Oenslager |
 
@@ -230,6 +275,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Paul Vroom |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Harvey B Sabinson |
+| Producer | Richard W Krakauer, Robert L Joseph |
 | general manager | Paul Vroom |
 | general press representative | Karl Bernstein |
 | press representative | Harvey B Sabinson |
@@ -240,6 +289,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Charles Snyder |
+| Stage Manager | Elmer Brown |
 | assistant stage manager | Charles Snyder |
 | stage manager | Elmer Brown |
 
@@ -251,6 +302,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Robert L Joseph |
+| Produced In Association With | Harry Brandt |
+| Writer | August Strindberg |
 | assistant to mr. oenslager | Frederick Stover |
 | playwright | August Strindberg |
 

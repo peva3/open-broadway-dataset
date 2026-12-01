@@ -408,6 +408,125 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lady of the Ensemble"
+      performer: "Katherine Black"
+      person_id: "62205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Rose Doll"
+      person_id: "96087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Adele Fitzgerald"
+      person_id: "984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Wallie Gardner"
+      person_id: "108863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Dorothy Graham"
+      person_id: "25108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Raymond Hunt"
+      person_id: "91725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Harry King"
+      person_id: "44122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Emily Losen"
+      person_id: "30734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Jolo Marino"
+      person_id: "59007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Betty Morton"
+      person_id: "10745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Sugar O'Niell"
+      person_id: "101963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Lylian Ojala"
+      person_id: "70348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Georgianna Orr"
+      person_id: "39774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Herbert Sampson"
+      person_id: "46712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Gus Schilling"
+      person_id: "42212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Gene Scott"
+      person_id: "38034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Elinor Wheeler"
+      person_id: "29365"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -420,8 +539,28 @@ people:
       role: "musical director"
       name: "Oscar Radin"
       person_id: "86260"
+    - department: "music"
+      role: "Musical Director"
+      name: "Oscar Radin"
+      person_id: "86260"
     - department: "direction"
       role: "director"
+      name: "Sam Rose"
+      person_id: "98182"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Haskell"
+      person_id: "50316"
+    - department: "direction"
+      role: "Dance Staging"
+      name: "Jack Haskell"
+      person_id: "50316"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Rose"
+      person_id: "98182"
+    - department: "direction"
+      role: "Dance Staging"
       name: "Sam Rose"
       person_id: "98182"
     - department: "design"
@@ -432,8 +571,22 @@ people:
       role: "scenic designer"
       name: "Henry Dreyfuss"
       person_id: "46095"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Henry Dreyfuss"
+      person_id: "46095"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
+    - role: "Producer"
+      name: "Alex A Aarons"
+      person_id: "2565"
+    - role: "Producer"
       name: "Vinton Freedley"
       person_id: "107518"
   crew:
@@ -441,6 +594,12 @@ people:
       name: "Harry Howell"
       person_id: "44065"
     - role: "assistant stage manager"
+      name: "Jack Raymond"
+      person_id: "50589"
+    - role: "Stage Manager"
+      name: "Harry Howell"
+      person_id: "44065"
+    - role: "Assistant Stage Manager"
       name: "Jack Raymond"
       person_id: "50589"
   orchestra: []
@@ -520,6 +679,7 @@ Hold Everything!, a short-lived hidden camera American game show, hosted by Pat 
 | --- | --- |
 | Opened | 1928-10-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-10-05 |
 | Performances | 409 |
 | Intermissions | 1 |
@@ -563,28 +723,45 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rose Doll |
 | Ensemble | Adele Fitzgerald |
 | Gentleman of the Ensemble | Sol Perla |
+| Gentleman of the Ensemble | Wallie Gardner |
+| Gentleman of the Ensemble | Gus Schilling |
+| Gentleman of the Ensemble | Harry King |
+| Gentleman of the Ensemble | Herbert Sampson |
 | Gentleman of the Ensemble | Andrew Marinko |
 | Gentleman of the Ensemble | Jack Raymond |
 | Gentleman of the Ensemble | Jerry Rogers |
 | Gentleman of the Ensemble | Jimmy Babbitts |
 | Gentleman of the Ensemble | Joe Mann |
 | Gentleman of the Ensemble | Raymond Gray |
+| Gentleman of the Ensemble | Raymond Hunt |
 | Gentleman of the Ensemble | Robert Silva |
 | Gink Schiner | Bert Lahr |
 | Gladys Martin | Anna Locke |
+| Lady of the Ensemble | Sugar O'Niell |
+| Lady of the Ensemble | Betty Morton |
 | Lady of the Ensemble | Betty Wheeler |
 | Lady of the Ensemble | Claire Scott |
 | Lady of the Ensemble | Diana La Shay |
 | Lady of the Ensemble | Dorothy Deane |
+| Lady of the Ensemble | Dorothy Graham |
 | Lady of the Ensemble | Edna Burford |
+| Lady of the Ensemble | Elinor Wheeler |
+| Lady of the Ensemble | Emily Losen |
 | Lady of the Ensemble | Francis Woodward |
 | Lady of the Ensemble | Gene Brady |
+| Lady of the Ensemble | Gene Scott |
+| Lady of the Ensemble | Georgianna Orr |
 | Lady of the Ensemble | Helen Doyle |
+| Lady of the Ensemble | Jolo Marino |
+| Lady of the Ensemble | Katherine Black |
+| Lady of the Ensemble | Lylian Ojala |
 | Lady of the Ensemble | May Rena Grady |
 | Lady of the Ensemble | Melba Lee |
 | Lady of the Ensemble | Mildred Clark |
 | Lady of the Ensemble | Polly Rose |
+| Lady of the Ensemble | Rose Doll |
 | Lady of the Ensemble | Ruth Sato |
+| Lady of the Ensemble | Adele Fitzgerald |
 | Mack | Harry Locke |
 | Marty | Buddy Harak |
 | Norine Lloyd | Betty Compton |
@@ -596,10 +773,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Oscar Radin |
 | lyricist | B G DeSylva |
 | musical director | Oscar Radin |
 
@@ -607,12 +789,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Staging | Jack Haskell, Sam Rose |
+| Director | Jack Haskell, Sam Rose |
 | director | Sam Rose |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kiviette |
+| Scenic Design | Henry Dreyfuss |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Henry Dreyfuss |
 
@@ -620,6 +806,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Harry Bryant |
+| Press | Karl N Bernstein |
+| Producer | Alex A Aarons, Vinton Freedley |
 | general manager | Harry Bryant |
 | press representative | Karl N Bernstein |
 | producer | Vinton Freedley |
@@ -628,6 +817,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jack Raymond |
+| Stage Manager | Harry Howell |
 | assistant stage manager | Jack Raymond |
 | stage manager | Harry Howell |
 
@@ -639,6 +830,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Buddy DeSylva, John McGowan |
+| Lyrics | Buddy DeSylva, Lew Brown |
+| Music | Ray Henderson |
 | bookwriter | RP Weston |
 
 ## Box Office

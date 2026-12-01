@@ -7,13 +7,13 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-09-19"
   opening: "1966-09-21"
-  closing: null
+  closing: "1966-10-08"
 counts:
-  previews: null
+  previews: 2
   performances: 20
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1966-09-21"
-      end: null
+      end: "1966-10-08"
       note: null
   pre_broadway:
     flagged: false
@@ -94,8 +94,16 @@ people:
       role: "director"
       name: "Roscoe Lee Browne"
       person_id: "96034"
+    - department: "direction"
+      role: "Director"
+      name: "Roscoe Lee Browne"
+      person_id: "96034"
     - department: "design"
       role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
       name: "Jules Fisher"
       person_id: "60857"
   producers:
@@ -105,11 +113,23 @@ people:
     - role: "associate producer"
       name: "Stephen Aaron"
       person_id: "101185"
+    - role: "Producer"
+      name: "Ivor David Balding"
+      person_id: "49159"
+    - role: "Associate Producer"
+      name: "Stephen Aaron"
+      person_id: "101185"
   crew:
     - role: "production manager"
       name: "Charles Maryan"
       person_id: "16701"
     - role: "stage manager"
+      name: "Ed Cambridge"
+      person_id: "26539"
+    - role: "Production Manager"
+      name: "Charles Maryan"
+      person_id: "16701"
+    - role: "Stage Manager"
       name: "Ed Cambridge"
       person_id: "26539"
   orchestra:
@@ -124,6 +144,18 @@ people:
     - instrument: "guitar"
       performer: "Stuart Scharf"
       person_id: "101869"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bill Lee"
+      person_id: "11186"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Stuart Scharf"
+      person_id: "101869"
+      chair: null
+    - instrument: "Percussionist"
+      performer: "Floyd Williams"
+      person_id: "34394"
       chair: null
   replacements: []
 box_office:
@@ -188,8 +220,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -227,13 +257,14 @@ The cast of eight also included Josephine Premice—who received a Tony Award no
 | Field | Value |
 | --- | --- |
 | Opened | 1966-09-21 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1966-09-19 |
+| Previews | 2 |
+| Closed | 1966-10-08 |
 | Performances | 20 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -258,6 +289,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -266,18 +301,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Roscoe Lee Browne |
 | director | Roscoe Lee Browne |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Jules Fisher |
 | lighting designer | Jules Fisher |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Stephen Aaron |
+| Press Representative | Dorothy Ross, Michael Gershman, Richard O'Brien |
+| Producer | Ivor David Balding |
 | associate producer | Stephen Aaron |
 | press representative | Dorothy Ross |
 | producer | Ivor David Balding |
@@ -286,6 +326,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Charles Maryan |
+| Stage Manager | Ed Cambridge |
 | production manager | Charles Maryan |
 | stage manager | Ed Cambridge |
 
@@ -293,6 +335,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Bill Lee |
+| Guitar | Stuart Scharf |
+| Percussionist | Floyd Williams |
 | bass | Bill Lee |
 | guitar | Stuart Scharf |
 | percussion | Floyd Williams |
@@ -301,6 +346,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Flutist | Sheldon Powell |
+| Writer | American Negroes |
 | flutist | Sheldon Powell |
 | playwright | American Negroes |
 
@@ -329,8 +376,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.

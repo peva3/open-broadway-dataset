@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-03-20"
   opening: "1996-03-27"
   closing: "1996-06-30"
 counts:
@@ -240,7 +240,216 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Susan Egan"
+      person_id: "102079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Midway Pig; Violet"
+      performer: "Jackie Angelescu"
+      person_id: "50782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clay; State Fair Announcer"
+      performer: "J Lee Flynn"
+      person_id: "49589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave Miller; Judge Heppenstahl"
+      performer: "Charles Goff"
+      person_id: "16358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lem; The Astounding Stralenko"
+      performer: "John Wilkerson"
+      person_id: "58833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Midway Cow"
+      performer: "Kelli Barclay"
+      person_id: "63053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jeanne"
+      performer: "Leslie Bell"
+      person_id: "66655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Hoop-La Barker"
+      performer: "Tim Fauvell"
+      person_id: "104942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanor; Ensemble"
+      performer: "Susan Haefner"
+      person_id: "102103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Vivian"
+      performer: "Tina Johnson"
+      person_id: "105130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Fairtone; Ensemble"
+      performer: "Ian Knauer"
+      person_id: "47930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Swing"
+      performer: "Julie Lira"
+      person_id: "61211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Fairtone; Ensemble; Gus"
+      performer: "James Patterson"
+      person_id: "52018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Swing"
+      performer: "John Scott"
+      person_id: "58522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Fairtone; Ensemble; Roustabout; Uncle Sam"
+      performer: "Michael Lee Scott"
+      person_id: "78888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Astounding Stralenko; The Chief of Police"
+      performer: "Steve Steiner"
+      person_id: "101599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Fairtone; Ensemble; Roustabout"
+      performer: "Scott Willis"
+      person_id: "99087"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Abel Frake"
+      performer: "J Lee Flynn"
+      person_id: "49589"
+      covers: null
+      start: null
+      end: null
+    - character: "Melissa Frake"
+      performer: "SuEllen Estey"
+      person_id: "101894"
+      covers: null
+      start: null
+      end: null
+    - character: "Wayne Frake"
+      performer: "Ian Knauer"
+      person_id: "47930"
+      covers: null
+      start: null
+      end: null
+    - character: "Margy Frake"
+      performer: "Susan Haefner"
+      person_id: "102103"
+      covers: null
+      start: null
+      end: null
+    - character: "Emily Arden"
+      performer: "Leslie Bell"
+      person_id: "66655"
+      covers: null
+      start: null
+      end: null
+    - character: "Eleanor; Violet"
+      performer: "Linnea Dakin"
+      person_id: "67881"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Edwin Metcalf of Pottsville"
+      performer: "Mary C Sheehan"
+      person_id: "75643"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry"
+      performer: "James Patterson"
+      person_id: "52018"
+      covers: null
+      start: null
+      end: null
+    - character: "The Hoop-La Barker"
+      performer: "Tina Johnson"
+      person_id: "105130"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeanne; Vivian"
+      performer: "Kelli Barclay"
+      person_id: "63053"
+      covers: null
+      start: null
+      end: null
+    - character: "Dave Miller; Hank Munson; Judge Heppenstahl; Lem"
+      performer: "Tim Fauvell"
+      person_id: "104942"
+      covers: null
+      start: null
+      end: null
+    - character: "Clay"
+      performer: "Steve Steiner"
+      person_id: "101599"
+      covers: null
+      start: null
+      end: null
+    - character: "Pat Gilbert; The Astounding Stralenko; The Chief of Police"
+      performer: "Scott Willis"
+      person_id: "99087"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie; Fairtones; Gus; Roustabout; Uncle Sam"
+      performer: "John Scott"
+      person_id: "58522"
+      covers: null
+      start: null
+      end: null
+    - character: "Midway Cow; Midway Pig"
+      performer: "Julie Lira"
+      person_id: "61211"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -268,10 +477,50 @@ people:
       role: "dance music arranger"
       name: "Scot Woolley"
       person_id: "98923"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kay Cameron"
+      person_id: "62816"
+    - department: "music"
+      role: "Conductor"
+      name: "Kay Cameron"
+      person_id: "62816"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Bruce Pomahac"
+      person_id: "13234"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Kay Cameron"
+      person_id: "62816"
     - department: "direction"
       role: "choreographer"
       name: "Randy Skinner"
       person_id: "91391"
+    - department: "direction"
+      role: "Co-Director"
+      name: "James Hammerstein"
+      person_id: "51616"
+    - department: "direction"
+      role: "Co-Director"
+      name: "Randy Skinner"
+      person_id: "91391"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Randy Skinner"
+      person_id: "91391"
+    - department: "direction"
+      role: "Assistant to the Directors"
+      name: "Julie Lira"
+      person_id: "61211"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Kelli Barclay"
+      person_id: "63053"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -292,6 +541,30 @@ people:
       role: "costume designer"
       name: "Ronald Case"
       person_id: "95732"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Leonard Joy"
+      person_id: "pbp-jamesleonardjoy"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Bottari"
+      person_id: "pbp-michaelbottari"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ronald Case"
+      person_id: "95732"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair Design"
+      name: "George M Fraggos"
+      person_id: "39066"
   producers:
     - role: "producer"
       name: "Gordon Smith"
@@ -305,6 +578,63 @@ people:
     - role: "executive producer"
       name: "Thomas Viertel"
       person_id: "104792"
+    - role: "Executive Producer"
+      name: "Tom Viertel"
+      person_id: "105659"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
+      name: "Philip Langner"
+      person_id: "89766"
+    - role: "Producer"
+      name: "Robert Franz"
+      person_id: "94124"
+    - role: "Producer"
+      name: "Natalie Lloyd"
+      person_id: "83827"
+    - role: "Producer"
+      name: "Jonathan C. Herzog"
+      person_id: "pbp-jonathancherzog"
+    - role: "Producer"
+      name: "Meredith Blair"
+      person_id: "pbp-meredithblair"
+    - role: "Producer"
+      name: "Gordon Smith"
+      person_id: "41351"
+    - role: "Associate Producer"
+      name: "Mark N Sirangelo"
+      person_id: "74745"
+    - role: "Associate Producer"
+      name: "PGI Entertainment Company"
+      person_id: "pbp-pgientertainmentcompany"
+    - role: "Associate Producer"
+      name: "Celia Lipton Productions, Inc."
+      person_id: "pbp-celialiptonproductionsinc"
+    - role: "Associate Producer"
+      name: "David Young"
+      person_id: "22448"
+    - role: "Associate Producer"
+      name: "Norma Langworthy"
+      person_id: "pbp-normalangworthy"
+    - role: "Tour Co-Producer"
+      name: "Sonny Everett"
+      person_id: "pbp-sonnyeverett"
+    - role: "Tour Co-Producer"
+      name: "Bonnie Nelson Schwartz"
+      person_id: "12439"
+    - role: "Tour Co-Producer"
+      name: "Matt Garfield"
+      person_id: "76581"
+    - role: "Tour Co-Producer"
+      name: "Ron Kumin"
+      person_id: "pbp-ronkumin"
+    - role: "Tour Co-Producer"
+      name: "Stevens Center of the North Carolina School of the Arts"
+      person_id: "pbp-stevenscenterofthenorthcarolinaschoolofthearts"
+    - role: "Original Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
       name: "Anita Ross"
@@ -312,7 +642,104 @@ people:
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Stage Manager"
+      name: "Donald Christy"
+      person_id: "24202"
+    - role: "Assistant Stage Manager"
+      name: "Anita Ross"
+      person_id: "5152"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Robert Berman"
+      person_id: "pbp-robertberman"
+      chair: null
+    - instrument: "Bass"
+      performer: "Leon Maleson"
+      person_id: "66242"
+      chair: null
+    - instrument: "Cello"
+      performer: "Daniel D Miller"
+      person_id: "20890"
+      chair: null
+    - instrument: "Drums"
+      performer: "Rich Rosenzweig"
+      person_id: "92445"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Leise Anschuetz Paer"
+      person_id: "65867"
+      chair: null
+    - instrument: "French Horn"
+      performer: "David Wakefield"
+      person_id: "pbp-davidwakefield"
+      chair: null
+    - instrument: "Harp"
+      performer: "Park Stickney"
+      person_id: "pbp-parkstickney"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Pam Sumner"
+      person_id: "pbp-pamsumner"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Louis Oddo"
+      person_id: "69214"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Larry Farrell"
+      person_id: "64691"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Rock Ciccarone"
+      person_id: "pbp-rockciccarone"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Phil Granger"
+      person_id: "89578"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Gregory Gisbert"
+      person_id: "41971"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Peter Olstad"
+      person_id: "pbp-peterolstad"
+      chair: null
+    - instrument: "Tuba"
+      performer: "Marcus Rojas"
+      person_id: "72234"
+      chair: null
+    - instrument: "Viola"
+      performer: "Debra Shufelt Dine"
+      person_id: "22746"
+      chair: null
+    - instrument: "Violin"
+      performer: "Cecilia Hobbs Gardner"
+      person_id: "15668"
+      chair: null
+    - instrument: "Violins"
+      performer: "Robert Shaw"
+      person_id: "94803"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Steven Kenyon"
+      person_id: "101668"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Scott Shachter"
+      person_id: "99058"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Don McGeen"
+      person_id: "24038"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -447,12 +874,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -490,7 +914,8 @@ Phil Stong's original 1932 novel, State Fair, was first adapted for film in 1933
 | Field | Value |
 | --- | --- |
 | Opened | 1996-03-27 |
-| Previewed from | — |
+| Previewed from | 1996-03-20 |
+| Previews | unknown |
 | Closed | 1996-06-30 |
 | Performances | 110 |
 | Intermissions | 1 |
@@ -509,10 +934,17 @@ No pre-Broadway engagement recorded.
 | A Fairtone | Ian Knauer |
 | A Fairtone | Michael Lee Scott |
 | A Fairtone | Scott Willis |
+| A Fairtone; Ensemble | Ian Knauer |
+| A Fairtone; Ensemble; Gus | James Patterson |
+| A Fairtone; Ensemble; Roustabout | Scott Willis |
+| A Fairtone; Ensemble; Roustabout; Uncle Sam | Michael Lee Scott |
 | Abel Frake | John Davidson |
 | Charlie | Darrian C Ford |
 | Clay | J Lee Flynn |
+| Clay; State Fair Announcer | J Lee Flynn |
 | Dave Miller | Charles Goff |
+| Dave Miller; Judge Heppenstahl | Charles Goff |
+| Eleanor; Ensemble | Susan Haefner |
 | Emily Arden | Donna McKechnie |
 | Ensemble | SuEllen Estey |
 | Ensemble | Susan Haefner |
@@ -522,17 +954,27 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kelli Barclay |
 | Ensemble | Linnea Dakin |
 | Ensemble | Mary C Sheehan |
+| Ensemble; Jeanne | Leslie Bell |
+| Ensemble; Midway Cow | Kelli Barclay |
+| Ensemble; The Astounding Stralenko; The Chief of Police | Steve Steiner |
+| Ensemble; The Hoop-La Barker | Tim Fauvell |
+| Ensemble; Vivian | Tina Johnson |
+| Female Swing | Julie Lira |
 | Hank Munson | Newton R Gilchrist |
 | Harry | Peter Benson |
 | Jeanne | Leslie Bell |
 | Lem | John Wilkerson |
+| Lem; The Astounding Stralenko | John Wilkerson |
+| Male Swing | John Scott |
 | Margy Frake | Andrea McArdle |
 | Melissa Frake | Kathryn Crosby |
+| Midway Pig; Violet | Jackie Angelescu |
 | Mrs. Edwin Metcalf of Pottsville | Jacquiline Rohrbacker |
 | Pat Gilbert | Scott Wise |
 | Performer | John Scott |
 | Performer | Julie Lira |
 | The Chief of Police | Steve Steiner |
+| Unnamed role | Susan Egan |
 | Violet | Jackie Angelescu |
 | Vivian | Tina Johnson |
 | Wayne Frake | Ben Wright |
@@ -541,12 +983,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abel Frake | J Lee Flynn | Understudy/Swing |
+| Charlie; Fairtones; Gus; Roustabout; Uncle Sam | John Scott | Understudy/Swing |
+| Clay | Steve Steiner | Understudy/Swing |
+| Dave Miller; Hank Munson; Judge Heppenstahl; Lem | Tim Fauvell | Understudy/Swing |
+| Eleanor; Violet | Linnea Dakin | Understudy/Swing |
+| Emily Arden | Leslie Bell | Understudy/Swing |
+| Harry | James Patterson | Understudy/Swing |
+| Jeanne; Vivian | Kelli Barclay | Understudy/Swing |
+| Margy Frake | Susan Haefner | Understudy/Swing |
+| Melissa Frake | SuEllen Estey | Understudy/Swing |
+| Midway Cow; Midway Pig | Julie Lira | Understudy/Swing |
+| Mrs. Edwin Metcalf of Pottsville | Mary C Sheehan | Understudy/Swing |
+| Pat Gilbert; The Astounding Stralenko; The Chief of Police | Scott Willis | Understudy/Swing |
+| The Hoop-La Barker | Tina Johnson | Understudy/Swing |
+| Wayne Frake | Ian Knauer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Robert Berman |
+| Conductor | Kay Cameron |
+| Music Orchestrations | Bruce Pomahac |
+| Musical Director | Kay Cameron |
+| Vocal Arrangements | Kay Cameron |
 | associate conductor | Rob Berman |
 | composer | Richard Rodgers |
 | dance music arranger | Scot Woolley |
@@ -558,12 +1025,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Choreographer | Kelli Barclay |
+| Assistant to the Directors | Julie Lira |
+| Choreographer | Randy Skinner |
+| Co-Director | James Hammerstein, Randy Skinner |
 | choreographer | Randy Skinner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Michael Bottari, Ronald Case |
+| Hair Design | George M Fraggos |
+| Lighting Design | Natasha Katz |
+| Scenic Design | James Leonard Joy |
+| Sound Design | Brian Ronan |
 | costume designer | Ronald Case |
 | hair designer | George M Fraggos |
 | lighting designer | Natasha Katz |
@@ -574,6 +1050,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Joka Kops |
+| Associate Producer | Celia Lipton Productions, Inc., David Young, Mark N Sirangelo, Norma Langworthy, PGI Entertainment Company |
+| Casting | Caro Jones, Pat McCorkle |
+| Company Manager | Tom Domenici |
+| Executive Producer | Tom Viertel |
+| General Manager | Ralph Roseman |
+| General Press Representative | Susan L Schulman |
+| Marketing | Aperture Public Relations |
+| Original Producer | The Theatre Guild |
+| Producer | David Merrick, Gordon Smith, Jonathan C. Herzog, Meredith Blair, Natalie Lloyd, Philip Langner, Robert Franz |
+| Tour Co-Producer | Bonnie Nelson Schwartz, Matt Garfield, Ron Kumin, Sonny Everett, Stevens Center of the North Carolina School of the Arts |
 | advertising | Inc. Serino Coyne |
 | casting | Pat McCorkle |
 | company manager | Tom Domenici |
@@ -589,17 +1077,53 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Anita Ross |
+| Production Stage Manager | Warren Crane |
+| Stage Manager | Donald Christy |
 | production stage manager | Warren Crane |
 | stage manager | Anita Ross |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Leon Maleson |
+| Cello | Daniel D Miller |
+| Drums | Rich Rosenzweig |
+| French Horn | David Wakefield, Leise Anschuetz Paer |
+| Harp | Park Stickney |
+| Keyboard | Pam Sumner, Robert Berman |
+| Percussion | Louis Oddo |
+| Trombone | Larry Farrell, Rock Ciccarone |
+| Trumpet | Gregory Gisbert, Peter Olstad, Phil Granger |
+| Tuba | Marcus Rojas |
+| Viola | Debra Shufelt Dine |
+| Violin | Cecilia Hobbs Gardner |
+| Violins | Robert Shaw |
+| Woodwinds | Charles Pillow, Don McGeen, Scott Shachter, Steven Kenyon |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant to Brian Ronan | Kurt Fischer |
+| Assistant to James Leonard Joy | Tom Baker |
+| Assistant to Natasha Katz | Jeffrey Whitsett |
+| Based on the novel by | Phil Stong |
+| Based on the screenplay by | Oscar Hammerstein II |
+| Book | Louis Mattioli, Tom Briggs |
+| Dance Arrangements | Scot Woolley |
+| Dance Captain | Kelli Barclay |
+| Lyrics | Oscar Hammerstein II |
+| Music | Richard Rodgers |
+| Music Preparation | Chelsea Music Services, Inc. |
+| Musical Coordinator | John Miller |
+| Photographer | Carol Rosegg |
+| Presented Through Special Arrangement with | The Rodgers and Hammerstein Theatre Library |
+| Promotions | Leanne Schanzer Promotions |
+| Rehearsal Pianist | Pam Sumner, Robert Berman |
+| Technical Supervisor | Gene O'Donovan |
+| Tour Management | Tour de Force International, Inc. |
 | bookwriter | Louis Mattioli |
 | dance captain | Kelli Barclay |
 | musical coordinator | John Miller |
@@ -652,13 +1176,9 @@ It is now Friday, the last day of the fair. Despite Harry's presence, Pat and Ma
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

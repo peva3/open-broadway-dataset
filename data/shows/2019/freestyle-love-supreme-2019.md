@@ -14,12 +14,12 @@ dates:
   closing: "2020-01-12"
 counts:
   previews: null
-  performances: 0
+  performances: 188
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2019-10-02"
       end: "2020-01-12"
@@ -72,14 +72,140 @@ people:
       start: null
       end: null
       note: null
+    - character: "AKA UTK the INC."
+      performer: "Utkarsh Ambudkar"
+      person_id: "106478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "AKA Jelly Donut"
+      performer: "Andrew Bancroft"
+      person_id: "4642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "AKA Young Nees"
+      performer: "Aneesa Folds"
+      person_id: "pbp-aneesafolds"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "AKA Arthur the Geniuses"
+      performer: "Arthur Lewis"
+      person_id: "7145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "AKA Kaiser Rözé"
+      performer: "Kaila Mullady"
+      person_id: "pbp-kailamullady"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "AKA Shockwave"
+      performer: "Chris Sullivan"
+      person_id: "17776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "AKA Two Touch"
+      performer: "Anthony Veneziale"
+      person_id: "6276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "AKA Wayne Brady [cameo at certain unannounced performances]"
+      performer: "Wayne Brady"
+      person_id: "pbp-waynebrady"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "AKA Mr. Diggs [cameo at certain unannounced performances]"
+      performer: "Daveed Diggs"
+      person_id: "21461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "AKA Reina Fire [cameo at certain unannounced performances]"
+      performer: "Ashley Perez Flanagan"
+      person_id: "7487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "AKA J-Soul [cameo at certain unannounced performances]"
+      performer: "James Monroe Iglehart"
+      person_id: "51929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "AKA C-Jack [cameo at certain unannounced performances]"
+      performer: "Christopher Jackson"
+      person_id: "18098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "AKA King Sherman [cameo at certain unannounced performances]"
+      performer: "Bill Sherman"
+      person_id: "11274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "AKA Lin-Man [cameo at certain unannounced performances]"
+      performer: "Lin Manuel Miranda"
+      person_id: "67693"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Arthur Lewis"
+      person_id: "7145"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Bill Sherman"
+      person_id: "11274"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Chris Sullivan"
+      person_id: "17776"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Bill Sherman"
+      person_id: "11274"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Arthur Lewis"
+      person_id: "7145"
     - department: "direction"
       role: "director"
       name: "Thomas Kail"
       person_id: "104579"
+    - department: "direction"
+      role: "Director"
+      name: "Thomas Kail"
+      person_id: "104579"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Patrick Vassel"
+      person_id: "87268"
     - department: "design"
       role: "scenic design"
       name: "Beowulf Boritt"
@@ -96,9 +222,91 @@ people:
       role: "sound design"
       name: "Nevin Steinberg"
       person_id: "84483"
-  producers: []
-  crew: []
-  orchestra: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lisa Zinni"
+      person_id: "68067"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Design"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Nate Bertone"
+      person_id: "pbp-natebertone"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Abby Hahn"
+      person_id: "pbp-abbyhahn"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Rebecca Freund"
+      person_id: "pbp-rebeccafreund"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jon Goldman"
+      person_id: "59031"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Margaret Peebles"
+      person_id: "pbp-margaretpeebles"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Daniel Lundberg"
+      person_id: "pbp-daniellundberg"
+  producers:
+    - role: "Producer"
+      name: "Thomas Kail"
+      person_id: "104579"
+    - role: "Producer"
+      name: "Lin Manuel Miranda"
+      person_id: "67693"
+    - role: "Producer"
+      name: "Jenny &amp; Jon Steingart"
+      person_id: "pbp-jennyampjonsteingart"
+    - role: "Producer"
+      name: "Jill Furman"
+      person_id: "pbp-jillfurman"
+    - role: "Executive Producer"
+      name: "Andy Jones"
+      person_id: "pbp-andyjones"
+    - role: "Executive Producer"
+      name: "James Hickey"
+      person_id: "pbp-jameshickey"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Cody Renard Richard"
+      person_id: "19253"
+    - role: "Stage Manager"
+      name: "McKenzie Murphy"
+      person_id: "pbp-mckenziemurphy"
+    - role: "Assistant Stage Manager"
+      name: "Aneesa Folds"
+      person_id: "pbp-aneesafolds"
+    - role: "Production Stage Manager"
+      name: "J Philip Bassett"
+      person_id: "49691"
+  orchestra:
+    - instrument: "Percussion"
+      performer: "Chris Sullivan"
+      person_id: "17776"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -221,9 +429,8 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -248,7 +455,7 @@ sources:
 
 # Freestyle Love Supreme
 
-*Original musical · opened 02 October 2019 at the Booth Theatre (Broadway), New York*
+*Original musical · opened 02 October 2019 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -260,11 +467,12 @@ Freestyle Love Supreme is an improvisational hip-hop (also known as freestyle ra
 | --- | --- |
 | Opened | 2019-10-02 |
 | Previewed from | 2019-09-13 |
+| Previews | unknown |
 | Closed | 2020-01-12 |
-| Performances | unknown |
+| Performances | 188 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -275,6 +483,20 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| AKA Arthur the Geniuses | Arthur Lewis |
+| AKA C-Jack [cameo at certain unannounced performances] | Christopher Jackson |
+| AKA J-Soul [cameo at certain unannounced performances] | James Monroe Iglehart |
+| AKA Jelly Donut | Andrew Bancroft |
+| AKA Kaiser Rözé | Kaila Mullady |
+| AKA King Sherman [cameo at certain unannounced performances] | Bill Sherman |
+| AKA Lin-Man [cameo at certain unannounced performances] | Lin Manuel Miranda |
+| AKA Mr. Diggs [cameo at certain unannounced performances] | Daveed Diggs |
+| AKA Reina Fire [cameo at certain unannounced performances] | Ashley Perez Flanagan |
+| AKA Shockwave | Chris Sullivan |
+| AKA Two Touch | Anthony Veneziale |
+| AKA UTK the INC. | Utkarsh Ambudkar |
+| AKA Wayne Brady [cameo at certain unannounced performances] | Wayne Brady |
+| AKA Young Nees | Aneesa Folds |
 | Performer | Utkarsh Ambudkar |
 | Performer | Bill Sherman |
 | Performer | "Shockwave" Chris Sullivan |
@@ -288,20 +510,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Conductor | Bill Sherman |
+| Conductor | Arthur Lewis |
+| Music Supervisor | Arthur Lewis, Bill Sherman, Chris Sullivan |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Patrick Vassel |
+| Director | Thomas Kail |
 | director | Thomas Kail |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Margaret Peebles |
+| Assistant Scenic Designer | Nate Bertone |
+| Assistant Sound Designer | Daniel Lundberg |
+| Associate Costume Designer | Abby Hahn, Rebecca Freund |
+| Associate Lighting Designer | Jon Goldman |
+| Associate Scenic Designer | Alexis Distler |
+| Associate Sound Designer | Jason Crystal |
+| Costume Design | Lisa Zinni |
+| Lighting Design | Jeff Croiter |
+| Scenic Design | Beowulf Boritt |
+| Sound Design | Nevin Steinberg |
 | costume design | Lisa Zinni |
 | lighting design | Jeff Croiter |
 | scenic design | Beowulf Boritt |
@@ -309,19 +552,43 @@ No music credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | RPM |
+| Assistant Company Manager | Andrew Fick |
+| Company Manager | Holli Campbell |
+| Executive Producer | Andy Jones, James Hickey |
+| General Press Representative | Candi Adams |
+| Press Representative | Maggie Montalto |
+| Producer | Jenny &amp; Jon Steingart, Jill Furman, Lin Manuel Miranda, Thomas Kail |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Aneesa Folds |
+| Production Stage Manager | Cody Renard Richard, J Philip Bassett |
+| Stage Manager | McKenzie Murphy |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Percussion | Chris Sullivan |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Concept | Anthony Veneziale |
+| Creator | Anthony Veneziale, Lin Manuel Miranda, Thomas Kail |
+| General Management | Baseline Theatrical |
+| Key 1 | Arthur Lewis |
+| Key 2 | Bill Sherman |
+| Production Photographer | Joan Marcus |
+| Social Media | Marathon Digital |
+| Technical Supervision | Hudson Theatrical Associates |
+| Technical Supervision Consultant | SenovvA |
 
 ## Box Office
 
@@ -354,9 +621,8 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

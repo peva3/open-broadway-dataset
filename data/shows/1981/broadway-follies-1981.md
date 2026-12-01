@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-03-02"
   opening: "1981-03-15"
   closing: "1981-03-15"
 counts:
-  previews: null
+  previews: 14
   performances: 1
   intermissions: 1
 runtime_minutes: null
@@ -212,6 +212,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Chief Bearpaw"
+      person_id: "pbp-chiefbearpaw"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Broadway Follies Chorus"
+      performer: "Stephen Bourneuf"
+      person_id: "101208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Allen Davis"
+      person_id: "pbp-michaelallendavis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Broadway Follies Chorus"
+      performer: "Kitty Kuhn"
+      person_id: "64019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Broadway Follies Chorus"
+      performer: "Nancy Meadows"
+      person_id: "83542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Milo &amp; Roger"
+      person_id: "pbp-miloamproger"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Broadway Follies Chorus"
+      performer: "Alice Anne Oakes"
+      person_id: "3129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Broadway Follies Chorus"
+      performer: "RJ Peters"
+      person_id: "90792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Broadway Follies Chorus"
+      performer: "Karen Teti"
+      person_id: "61843"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -236,6 +299,22 @@ people:
       role: "assistant conductor"
       name: "Yolanda Segovia"
       person_id: "112295"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joseph Stecko"
+      person_id: "60041"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Yolanda Segovia"
+      person_id: "112295"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Bill Byers"
+      person_id: "11063"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Marvin Laird"
+      person_id: "75475"
     - department: "direction"
       role: "choreographer"
       name: "Arthur Faria"
@@ -244,6 +323,14 @@ people:
       role: "director"
       name: "Donald Driver"
       person_id: "24226"
+    - department: "direction"
+      role: "Director"
+      name: "Donald Driver"
+      person_id: "24226"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Arthur Faria"
+      person_id: "6989"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -264,8 +351,37 @@ people:
       role: "lighting designer"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Design"
+      name: "Joe Tubens"
+      person_id: "56528"
   producers:
     - role: "producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Edgar Lansbury"
+      person_id: "26920"
+    - role: "Producer"
+      name: "Joseph Beruh"
+      person_id: "59423"
+    - role: "Producer"
       name: "James M Nederlander"
       person_id: "51839"
   crew:
@@ -278,6 +394,15 @@ people:
     - role: "production stage manager"
       name: "Robert V Straus"
       person_id: "94920"
+    - role: "Production Stage Manager"
+      name: "Robert V Straus"
+      person_id: "94920"
+    - role: "Stage Manager"
+      name: "John Actman"
+      person_id: "56735"
+    - role: "Assistant Stage Manager"
+      name: "Joel Tropper"
+      person_id: "56625"
   orchestra: []
   replacements: []
 box_office:
@@ -313,7 +438,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -340,7 +464,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1981-03-15 |
-| Previewed from | — |
+| Previewed from | 1981-03-02 |
+| Previews | 14 |
 | Closed | 1981-03-15 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -374,14 +499,23 @@ No pre-Broadway engagement recorded.
 | Performer | Milo  Roger |
 | Performer | Robert Shields |
 | Performer | Scott's Royal Boxers |
+| Performer | Chief Bearpaw |
+| Performer | Michael Allen Davis |
+| Performer | Milo &amp; Roger |
+| The Broadway Follies Chorus | Stephen Bourneuf |
 | The Broadway Follies Chorus | Suzanne Walker |
 | The Broadway Follies Chorus | Brad Miskell |
 | The Broadway Follies Chorus | D'arcy Phifer |
 | The Broadway Follies Chorus | Alice Ann Oakes |
+| The Broadway Follies Chorus | Alice Anne Oakes |
+| The Broadway Follies Chorus | Karen Teti |
+| The Broadway Follies Chorus | Kitty Kuhn |
 | The Broadway Follies Chorus | Mark Martino |
 | The Broadway Follies Chorus | Mark Ruhala |
 | The Broadway Follies Chorus | Aurelio Padron |
+| The Broadway Follies Chorus | Nancy Meadows |
 | The Broadway Follies Chorus | R J Peters |
+| The Broadway Follies Chorus | RJ Peters |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -389,10 +523,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Yolanda Segovia |
+| Music Orchestrations | Bill Byers |
+| Musical Director | Joseph Stecko |
+| Vocal Arrangements | Marvin Laird |
 | assistant conductor | Yolanda Segovia |
 | composer | Walter Marks |
 | dance music arranger | Marvin Laird |
@@ -403,6 +545,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Arthur Faria |
+| Director | Donald Driver |
 | choreographer | Arthur Faria |
 | director | Donald Driver |
 
@@ -410,6 +554,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Hair Design | Joe Tubens |
+| Lighting Design | Roger Morgan |
+| Scenic Design | Peter Larkin |
+| Sound Design | Abe Jacob |
 | costume designer | Alvin Colt |
 | hair designer | Joe Tubens |
 | lighting designer | Roger Morgan |
@@ -420,6 +569,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Interart |
+| Company Manager | Sally Campbell Morse |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Gifford / Wallace, Inc. |
+| Producer | Edgar Lansbury, James M Nederlander, Joseph Beruh |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Sally Campbell |
 | general manager | Marvin A Krauss |
@@ -430,6 +584,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joel Tropper |
+| Production Stage Manager | Robert V Straus |
+| Stage Manager | John Actman |
 | assistant stage manager | Joel Tropper |
 | production stage manager | Robert V Straus |
 | stage manager | John Actman |
@@ -442,6 +599,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Animal Consultant | Dawn Animal Agency, Inc. |
+| Conception | Donald Driver |
+| Dance Arrangements | Marvin Laird |
+| Dance Captain | Debbie Bier Prouty, Joel Czarlinsky |
+| Lyrics | Walter Marks |
+| Music | Walter Marks |
+| Production Supervisor | Robert V Straus |
+| Talent Coordinator | Gilbert Miller |
 | conceiver | Donald Driver |
 | dance captain | Debbie Bier Prouty |
 | theatre owner / operator | The Messrs Nederlander |
@@ -464,7 +629,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

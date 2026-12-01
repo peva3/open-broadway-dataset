@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-02-27"
   opening: "1971-03-11"
   closing: "1971-04-25"
 counts:
-  previews: null
+  previews: 12
   performances: 53
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1971-03-11"
       end: "1971-04-25"
@@ -135,12 +135,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ejlif [Alternate]; Morten [Alternate]"
+      performer: "Michael Meyers"
+      person_id: "78983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morten [Alternate]"
+      performer: "Timmy Ousey"
+      person_id: "105026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ejlif [Alternate]"
+      performer: "Barry Symonds"
+      person_id: "8597"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jules Irving"
+      person_id: "60865"
+    - department: "direction"
+      role: "Director"
       name: "Jules Irving"
       person_id: "60865"
     - department: "design"
@@ -155,15 +180,36 @@ people:
       role: "lighting designer"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
     - role: "stage manager"
+      name: "Robert Benson"
+      person_id: "93761"
+    - role: "Production Stage Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
+    - role: "Stage Manager"
       name: "Robert Benson"
       person_id: "93761"
   orchestra: []
@@ -200,7 +246,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -225,7 +270,7 @@ sources:
 
 # An Enemy of the People
 
-*Revival play · opened 11 March 1971 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 11 March 1971 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -237,12 +282,13 @@ Set against the backdrop of a community grappling with economic and environmenta
 | Field | Value |
 | --- | --- |
 | Opened | 1971-03-11 |
-| Previewed from | — |
+| Previewed from | 1971-02-27 |
+| Previews | 12 |
 | Closed | 1971-04-25 |
 | Performances | 53 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -258,9 +304,12 @@ No pre-Broadway engagement recorded.
 | Captain Horster | Don Plumley |
 | Dr. Thomas Stockmann | Stephen Elliott |
 | Ejlif | Barry Symonds |
+| Ejlif [Alternate] | Barry Symonds |
+| Ejlif [Alternate]; Morten [Alternate] | Michael Meyers |
 | Hovstad | David Birney |
 | Morten | Timmy Ousey |
 | Morten | Michael Meyers |
+| Morten [Alternate] | Timmy Ousey |
 | Morten Kiil | Sydney Walker |
 | Mrs. Stockmann | Barbara Cason |
 | Peter Stockmann | Philip Bosco |
@@ -275,6 +324,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -283,12 +336,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jules Irving |
 | director | Jules Irving |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carrie F Robbins |
+| Lighting Design | John Gleason |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | Carrie Fishbein Robbins |
 | lighting designer | John Gleason |
 | scenic designer | Douglas W Schmidt |
@@ -297,12 +354,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Barbara Mae Phillips |
+| Stage Manager | Robert Benson |
 | production stage manager | Barbara Mae Phillips |
 | stage manager | Robert Benson |
 
@@ -314,6 +374,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 
 ## Box Office
@@ -334,7 +395,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

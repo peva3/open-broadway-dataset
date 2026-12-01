@@ -198,6 +198,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Biondello (Servant to Lucentio)"
+      performer: "Herbert Coleman"
+      person_id: "46561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gremio (Suitor to Bianca)"
+      performer: "Thayer David"
+      person_id: "103655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hortensio (Suitor to Bianca)"
+      performer: "George Roy Hill"
+      person_id: "39335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tranio (Servant to Lucentio)"
+      performer: "David Lewis"
+      person_id: "21989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer; Servant"
+      performer: "Edmund Cambridge"
+      person_id: "27282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Tapster; Servant to Petruchio"
+      performer: "Frank Corsaro"
+      person_id: "35331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant; Servant to Petruchio"
+      performer: "Joseph Dooley"
+      person_id: "59549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartholomew; Servant to Petruchio"
+      performer: "John Glennon"
+      person_id: "57565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Huntsman; Servant to Petruchio"
+      performer: "Larry Hagman"
+      person_id: "64713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curtis (A Servant to Petruchio); Hostess"
+      performer: "Nancy Marchand"
+      person_id: "83537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Haberdasher; Servant"
+      performer: "Theodore Tenley"
+      person_id: "104204"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,13 +283,24 @@ people:
       role: "director (staging)"
       name: "Margaret Webster"
       person_id: "72713"
+    - department: "direction"
+      role: "Staging"
+      name: "Margaret Webster"
+      person_id: "72713"
     - department: "design"
       role: "scenic designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Scenic Design"
       name: "Ben Edwards"
       person_id: "9169"
   producers: []
   crew:
     - role: "stage manager"
+      name: "Thelma Chandler"
+      person_id: "104016"
+    - role: "Stage Manager"
       name: "Thelma Chandler"
       person_id: "104016"
   orchestra: []
@@ -287,6 +375,7 @@ The Taming of the Shrew has been adapted numerous times for stage, screen, opera
 | --- | --- |
 | Opened | 1951-04-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-05-06 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -305,24 +394,35 @@ No pre-Broadway engagement recorded.
 | A Lord | Robert Pastene |
 | A Pedant | Donald Somers |
 | A Tapster | Frank Corsaro |
+| A Tapster; Servant to Petruchio | Frank Corsaro |
 | Baptista | John Straub |
 | Bartholomew | John Glennon |
+| Bartholomew; Servant to Petruchio | John Glennon |
 | Bianca | Susan Douglas |
 | Biondello | Herbert Coleman |
+| Biondello (Servant to Lucentio) | Herbert Coleman |
 | Christopher Sly | Larry Gates |
 | Curtis | Nancy Marchand |
+| Curtis (A Servant to Petruchio); Hostess | Nancy Marchand |
 | Gremio | Thayer David |
+| Gremio (Suitor to Bianca) | Thayer David |
 | Grumio | Dion Allen |
+| Haberdasher; Servant | Theodore Tenley |
 | Hortensio | George Roy Hill |
+| Hortensio (Suitor to Bianca) | George Roy Hill |
+| Huntsman; Servant to Petruchio | Larry Hagman |
 | Katharina | Claire Luce |
 | Lucentio | Robert Quarry |
 | Officer | Edmund Cambridge |
+| Officer; Servant | Edmund Cambridge |
 | Petruchio | Ralph Clanton |
 | Servant | Theodore Tenley |
 | Servant | Joseph Dooley |
 | Servant to Petruchio | Larry Hageman |
+| Servant; Servant to Petruchio | Joseph Dooley |
 | Tailor | Frederic Warriner |
 | Tranio | David Lewis |
+| Tranio (Servant to Lucentio) | David Lewis |
 | Troilus | Dooley Horton Hill |
 | Vincentio | Reynolds Evans |
 | Widow | Cavada Humphrey |
@@ -333,6 +433,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -341,12 +445,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Margaret Webster |
 | director (staging) | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Ben Edwards |
 | scenic designer | Ben Edwards |
 
 ## Producing and Management
@@ -357,6 +463,7 @@ No producing and management credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Thelma Chandler |
 | stage manager | Thelma Chandler |
 
 ## Orchestra
@@ -367,6 +474,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced for the New York City Theatre Company | Margaret Webster |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

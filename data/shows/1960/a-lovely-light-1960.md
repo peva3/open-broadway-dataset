@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1960-02-08"
       end: "1960-02-20"
@@ -45,8 +45,20 @@ people:
       role: "director"
       name: "Howard Lindsay"
       person_id: "47471"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Lindsay"
+      person_id: "47471"
     - department: "design"
       role: "lighting designer"
+      name: "Lee Watson"
+      person_id: "65761"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lee Watson"
+      person_id: "65761"
+    - department: "design"
+      role: "Lighting Design"
       name: "Lee Watson"
       person_id: "65761"
   producers:
@@ -56,8 +68,14 @@ people:
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
   crew:
     - role: "stage manager"
+      name: "John Christopher"
+      person_id: "57119"
+    - role: "Stage Manager"
       name: "John Christopher"
       person_id: "57119"
   orchestra: []
@@ -115,7 +133,7 @@ sources:
 
 # A Lovely Light
 
-*Original play · opened 08 February 1960 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 08 February 1960 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -123,11 +141,12 @@ sources:
 | --- | --- |
 | Opened | 1960-02-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-02-20 |
 | Performances | 17 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -146,6 +165,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -154,18 +177,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Howard Lindsay |
 | director | Howard Lindsay |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Lee Watson |
+| Scenic Design | Lee Watson |
 | lighting designer | Lee Watson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Herman Bernstein |
+| Press Representative | Walter Alford |
+| Producer | S Hurok |
 | general manager | Herman Bernstein |
 | press representative | Walter Alford |
 | producer | S Hurok |
@@ -175,6 +204,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | John Christopher |
 | stage manager | John Christopher |
 
 ## Orchestra
@@ -185,6 +215,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A dramatization of the poems and letters of | Edna St. Vincent Millay |
+| Miss Stickney's Gown Designed by | Helene Pons |
+| Produced by arrangement with | Norma Millay |
+| Writer | Dorothy Stickney |
 | playwright | Dorothy Stickney |
 | source material (original author) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

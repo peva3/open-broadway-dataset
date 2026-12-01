@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-05-01"
-  closing: null
+  closing: "1931-05-09"
 counts:
   previews: null
   performances: 11
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1931-05-01"
-      end: null
+      end: "1931-05-09"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Darya; Another Nurse"
+      performer: "Barbara Benedict"
+      person_id: "8135"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,10 +136,17 @@ people:
       role: "director (staging)"
       name: "Leo Bulgakov"
       person_id: "66044"
+    - department: "direction"
+      role: "Staging"
+      name: "Leo Bulgakov"
+      person_id: "66044"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Leo Bulgakov Theatre Associates, Inc."
+      person_id: "pbp-leobulgakovtheatreassociatesinc"
   crew: []
   orchestra: []
   replacements: []
@@ -169,7 +183,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -199,12 +212,13 @@ sources:
 | --- | --- |
 | Opened | 1931-05-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-05-09 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -217,6 +231,7 @@ No pre-Broadway engagement recorded.
 | Alexander Fedorovitch | Gage Clarke |
 | Alexey Savelov | Bruce Elmore |
 | Another Nurse | Barbara Benedict |
+| Darya; Another Nurse | Barbara Benedict |
 | Dr. Anton Kerjan | Leo Bulgakov |
 | Dr. Ivan Petrov | Harold Johnsrud |
 | Dr. Sergei Pryamoy | Curtis Arnall |
@@ -234,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,6 +261,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Leo Bulgakov |
 | director (staging) | Leo Bulgakov |
 
 ## Design
@@ -252,6 +272,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Leo Bulgakov Theatre Associates, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -266,6 +287,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material (from the Russian) | Leonid Andreyev |
+| Writer | William L Laurence |
 | playwright | William L Laurence |
 
 ## Box Office
@@ -286,7 +309,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

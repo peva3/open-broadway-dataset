@@ -359,6 +359,174 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "George Tapps"
+      person_id: "39468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Burns"
+      person_id: "21575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anne Blair"
+      person_id: "pbp-anneblair"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max"
+      performer: "Averell Harris"
+      person_id: "7826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vivienne Allen"
+      person_id: "pbp-vivienneallen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor; Dancer"
+      performer: "Van Johnson"
+      person_id: "106678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commissioner O'Brien"
+      performer: "James C Lane"
+      person_id: "51284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valerie; Dancer"
+      performer: "Amarilla Morris"
+      person_id: "4213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charlene Harkins"
+      person_id: "15840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes; Dancer"
+      performer: "Diane Sinclair"
+      person_id: "23410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; The Kid"
+      performer: "Sondra Barrett"
+      person_id: "100511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Louise de Forrest"
+      person_id: "69669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albert Doane; Dancer"
+      performer: "Stanley Donen"
+      person_id: "100861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Philip King"
+      person_id: "89760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tilda Getz"
+      person_id: "104900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Charlene Harkins"
+      person_id: "15840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Janet Lavis"
+      person_id: "52893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Michael Moore"
+      person_id: "79000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Olive Nicolson"
+      person_id: "85895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Dancer"
+      performer: "Shirley Paige"
+      person_id: "99942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mildred Patterson"
+      person_id: "79848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Dummy Spelvin"
+      person_id: "25923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marie Vanneman"
+      person_id: "73737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Hotel Manager"
+      performer: "Clifford Dunstan"
+      person_id: "19072"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -371,24 +539,77 @@ people:
       role: "conductor"
       name: "Harry S Levant"
       person_id: "44364"
+    - department: "music"
+      role: "Conductor"
+      name: "Harry S Levant"
+      person_id: "44364"
+    - department: "music"
+      role: "Music Orchestration"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "direction"
       role: "choreographer"
       name: "\"i\" Robert Alton"
       person_id: "93689"
+    - department: "direction"
+      role: "Staging"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Alton"
+      person_id: "93688"
     - department: "design"
       role: "costume designer"
       name: "John Koenig"
       person_id: "57901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Koenig"
+      person_id: "90520"
   producers:
     - role: "producer"
+      name: "George Abbott"
+      person_id: "38274"
+    - role: "Producer"
       name: "George Abbott"
       person_id: "38274"
   crew:
     - role: "stage manager"
       name: "Jerome Whyte"
       person_id: "54862"
+    - role: "Stage Manager"
+      name: "Jerome Whyte"
+      person_id: "90515"
+    - role: "Assistant Stage Manager"
+      name: "Edison Rice"
+      person_id: "26983"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Doris Stuart"
+      person_id: "pbp-dorisstuart"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "David Jones"
+      person_id: "21893"
+      character: "Stagehand"
+    - role: "Replacement Performer"
+      name: "Janet Lavis"
+      person_id: "52893"
+      character: "The Kid"
+    - role: "Replacement Performer"
+      name: "Norman Van Emburgh"
+      person_id: "85514"
+      character: "The Tenor"
 box_office:
   source: null
   first_week: null
@@ -458,6 +679,7 @@ The original 1940 Broadway production was directed by George Abbott and starred 
 | --- | --- |
 | Opened | 1940-12-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-11-29 |
 | Performances | 374 |
 | Intermissions | 1 |
@@ -473,9 +695,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Agnes; Dancer | Diane Sinclair |
 | Albert Doane | Stanley Donen |
+| Albert Doane; Dancer | Stanley Donen |
+| Assistant Hotel Manager | Clifford Dunstan |
 | Briefcase | Vincent York |
+| Commissioner O'Brien | James C Lane |
+| Dancer | Tilda Getz |
 | Dancer | Adrian Anthony |
+| Dancer | Charlene Harkins |
 | Dancer | Claire Anderson |
 | Dancer | Albert Ruiz |
 | Dancer | Diane Sinclair |
@@ -486,11 +714,18 @@ No pre-Broadway engagement recorded.
 | Dancer | Henning Irgens |
 | Dancer | Howard Ledig |
 | Dancer | Janet Davis |
+| Dancer | Janet Lavis |
 | Dancer | Jeanne Trybom |
 | Dancer | John Benton |
 | Dancer | June Leroy |
+| Dancer | Louise de Forrest |
+| Dancer | Marie Vanneman |
+| Dancer | Michael Moore |
+| Dancer | Mildred Patterson |
 | Dancer | Mildred Solly |
 | Dancer | Milton Chisholm |
+| Dancer | Olive Nicolson |
+| Dancer; The Kid | Sondra Barrett |
 | Ensemble/Other Roles | Sondra Barrett |
 | Ensemble/Other Roles | Tilda Getz |
 | Ensemble/Other Roles | Van Johnson |
@@ -513,13 +748,24 @@ No pre-Broadway engagement recorded.
 | Joey Evans | Gene Kelly |
 | Linda English | Leila Ernst |
 | Ludlow Lowell | Jack Durant |
+| Max | Averell Harris |
 | Melba Snyder | Jean Casto |
 | Mike Spears | Robert J Mulligan |
+| Specialty Dancer | Shirley Paige |
 | Stagehand | Jerry Whyte |
 | Terry | Jane Fraser |
 | The Tenor | Nelson Rae |
+| Unnamed role | Charlene Harkins |
+| Unnamed role | David Burns |
+| Unnamed role | George Tapps |
+| Unnamed role | Philip King |
+| Unnamed role | Anne Blair |
+| Unnamed role | Vivienne Allen |
 | Valerie | Amarilla Morris |
+| Valerie; Dancer | Amarilla Morris |
 | Vera Simpson | Vivienne Segal |
+| Victor; Dancer | Van Johnson |
+| Waiter | Dummy Spelvin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -527,10 +773,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | Doris Stuart | Replacement Performer |
+| Stagehand | David Jones | Replacement Performer |
+| The Kid | Janet Lavis | Replacement Performer |
+| The Tenor | Norman Van Emburgh | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Harry S Levant |
+| Music Orchestration | Hans Spialek |
 | conductor | Harry S Levant |
 | orchestrator | Hans Spialek |
 
@@ -538,18 +795,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Alton |
+| Staging | George Abbott |
 | choreographer | "i" Robert Alton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Koenig |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | John Koenig |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Sidney A Harris |
+| Producer | George Abbott |
 | company manager | Sidney A Harris |
 | producer | George Abbott |
 
@@ -557,6 +821,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Edison Rice |
+| Stage Manager | Jerome Whyte |
 | stage manager | Jerome Whyte |
 
 ## Orchestra
@@ -567,6 +833,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | John O'Hara |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
 | settings/lighting | Jo Mielziner |
 
 ## Box Office

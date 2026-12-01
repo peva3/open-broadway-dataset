@@ -13,13 +13,13 @@ dates:
   opening: "1993-12-26"
   closing: "1993-12-30"
 counts:
-  previews: null
+  previews: 3
   performances: 10
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1993-12-26"
       end: "1993-12-30"
@@ -51,6 +51,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sharon"
+      performer: "Sharon"
+      person_id: "pbp-sharon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bram"
+      performer: "Bram"
+      person_id: "pbp-bram"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -70,6 +84,12 @@ people:
     - role: "producer"
       name: "James L Nederlander"
       person_id: "51770"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
   crew: []
   orchestra: []
   replacements: []
@@ -131,7 +151,7 @@ sources:
 
 # Candles, Snow & Mistletoe
 
-*Original production · opened 26 December 1993 at the Palace Theatre (Broadway), New York*
+*Original production · opened 26 December 1993 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -144,11 +164,12 @@ Not only was Candles, Snow & Mistletoe a musical recording, but it was also a CB
 | --- | --- |
 | Opened | 1993-12-26 |
 | Previewed from | — |
+| Previews | 3 |
 | Closed | 1993-12-30 |
 | Performances | 10 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -160,14 +181,20 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bram | Bram Morrison |
+| Bram | Bram |
 | Lois | Lois Lilienstein |
 | Sharon | Sharon Hampson |
+| Sharon | Sharon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -188,6 +215,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James L Nederlander, Stewart F Lane |
 | producer | James L Nederlander |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -203,6 +231,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Glen Roven |
+| Music | Mark Saltzman |
+| Produced in Association with | Nickelodeon |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

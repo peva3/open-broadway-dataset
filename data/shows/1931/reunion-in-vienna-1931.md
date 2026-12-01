@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-11-16"
-  closing: null
+  closing: "1932-07-02"
 counts:
   previews: null
   performances: 264
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1931-11-16"
-      end: null
+      end: "1932-07-02"
       note: null
   pre_broadway:
     flagged: false
@@ -226,6 +226,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chef"
+      performer: "Joseph Allen"
+      person_id: "pbp-josephallen"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -234,19 +241,36 @@ people:
       role: "director"
       name: "C Worthington Miner"
       person_id: "13876"
+    - department: "direction"
+      role: "Director"
+      name: "Worthington Miner"
+      person_id: "112130"
     - department: "design"
       role: "scenic designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Design"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
       name: "Leonard Loan"
       person_id: "66410"
     - role: "assistant stage manager"
+      name: "Samuel Rosen"
+      person_id: "98410"
+    - role: "Stage Manager"
+      name: "Leonard Loan"
+      person_id: "66410"
+    - role: "Assistant Stage Manager"
       name: "Samuel Rosen"
       person_id: "98410"
   orchestra: []
@@ -283,7 +307,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -320,12 +343,13 @@ Reunion in Vienna is a 1933 American pre-Code romantic drama produced and distri
 | --- | --- |
 | Opened | 1931-11-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-07-02 |
 | Performances | 264 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -341,6 +365,7 @@ No pre-Broadway engagement recorded.
 | Busboy | Hendrik Booraem |
 | Busboy | Ben Kranz |
 | Chef | "i" Joseph Allen |
+| Chef | Joseph Allen |
 | Count von Stainz | Edward Fielding |
 | Countess von Stainz | Virginia Chauvenet |
 | Dr. Anton Krug | Minor Watson |
@@ -370,6 +395,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -378,24 +407,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Worthington Miner |
 | director | C Worthington Miner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Samuel Rosen |
+| Stage Manager | Leonard Loan |
 | assistant stage manager | Samuel Rosen |
 | stage manager | Leonard Loan |
 
@@ -407,6 +441,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Robert E Sherwood |
 | theatre owner / operator | Martin Beck |
 
 ## Box Office
@@ -427,7 +462,6 @@ An archduke who had been banished from Austria returns to Vienna for a reunion o
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

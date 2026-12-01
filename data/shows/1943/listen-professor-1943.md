@@ -107,12 +107,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Professor Vassily Okayemov"
+      performer: "Dudley Digges"
+      person_id: "82681"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Sanford Meisner"
+      person_id: "98576"
+    - department: "direction"
+      role: "Staging"
       name: "Sanford Meisner"
       person_id: "98576"
     - department: "design"
@@ -123,11 +134,28 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer"
       name: "Milton Baron"
       person_id: "80052"
     - role: "producer (in association with)"
+      name: "Toni Ward"
+      person_id: "105819"
+    - role: "Producer"
+      name: "Milton Baron"
+      person_id: "80052"
+    - role: "Associated Producer"
+      name: "Jean Muir"
+      person_id: "53681"
+    - role: "Associated Producer"
       name: "Toni Ward"
       person_id: "105819"
   crew: []
@@ -195,6 +223,7 @@ sources:
 | --- | --- |
 | Opened | 1943-12-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-01-15 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -218,6 +247,7 @@ No pre-Broadway engagement recorded.
 | Masha | Susan Robinson |
 | Nina Alexandrovna | Frances Reid |
 | Professor Vassily Okayemov | Dudley Digges |
+| Professor Vassily Okayemov | Dudley Digges |
 | Senya Marshak | Michael Dreyfuss |
 | Vera | Viola Frayne |
 | Victor Tumansky | Peter Fernandez |
@@ -228,6 +258,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -236,12 +270,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sanford Meisner |
 | director (staging) | Sanford Meisner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Scenic Design | Howard Bay |
 | costume designer | Lucinda Ballard |
 | scenic designer | Howard Bay |
 
@@ -249,6 +286,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Jean Muir, Toni Ward |
+| Producer | Milton Baron |
 | producer | Milton Baron |
 | producer (in association with) | Toni Ward |
 
@@ -264,6 +303,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Peggy Phillips |
+| Writer | Alexander Nikolayevitch Afinogenov |
 | playwright | Alexander Nikolayevitch Afinogenov |
 
 ## Box Office

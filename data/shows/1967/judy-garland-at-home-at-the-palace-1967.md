@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1967-07-31"
-  closing: null
+  closing: "1967-08-26"
 counts:
   previews: null
   performances: 24
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1967-07-31"
-      end: null
+      end: "1967-08-26"
       note: null
   pre_broadway:
     flagged: false
@@ -72,24 +72,53 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "John William \"Bubbles\" Sublett"
+      person_id: "pbp-johnwilliambubblessublett"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Bobby Cole"
+      person_id: "pbp-bobbycole"
     - department: "direction"
       role: "director"
+      name: "Richard Barstow"
+      person_id: "92501"
+    - department: "direction"
+      role: "Staging"
       name: "Richard Barstow"
       person_id: "92501"
     - department: "design"
       role: "lighting designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bill Smith Travilla"
+      person_id: "pbp-billsmithtravilla"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "Sid Luft"
       person_id: "100033"
+    - role: "Producer"
+      name: "Sid Luft"
+      person_id: "100033"
   crew:
     - role: "stage manager"
+      name: "Paul Phillips"
+      person_id: "87907"
+    - role: "Stage Manager"
       name: "Paul Phillips"
       person_id: "87907"
   orchestra: []
@@ -127,7 +156,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -148,7 +176,7 @@ sources:
 
 # Judy Garland 'At Home at the Palace'
 
-*Original production · opened 31 July 1967 at the Palace Theatre (Broadway), New York*
+*Original production · opened 31 July 1967 at the Palace Theatre, New York*
 
 ## Run
 
@@ -156,12 +184,13 @@ sources:
 | --- | --- |
 | Opened | 1967-07-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1967-08-26 |
 | Performances | 24 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Palace Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -177,6 +206,7 @@ No pre-Broadway engagement recorded.
 | Performer | John W Bubbles |
 | Performer | Judy Garland |
 | Performer | Lorna Luft |
+| Performer | John William "Bubbles" Sublett |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -184,26 +214,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Bobby Cole |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Richard Barstow |
 | director | Richard Barstow |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bill Smith Travilla |
+| Lighting Design | Ralph Alswang |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll &amp; Company, Inc. |
+| Producer | Sid Luft |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Sid Luft |
 
@@ -211,6 +252,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Paul Phillips |
 | stage manager | Paul Phillips |
 
 ## Orchestra
@@ -239,7 +281,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

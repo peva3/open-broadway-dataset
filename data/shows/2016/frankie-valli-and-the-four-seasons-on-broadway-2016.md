@@ -14,7 +14,7 @@ dates:
   closing: "2016-10-29"
 counts:
   previews: null
-  performances: 0
+  performances: 7
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -45,12 +45,60 @@ people:
       role: "musical director"
       name: "Robby Robinson"
       person_id: "93656"
+    - department: "music"
+      role: "Music Director"
+      name: "Robby Robinson"
+      person_id: "93656"
   producers:
     - role: "producer"
       name: "Jason Stone"
       person_id: "53193"
+    - role: "Producer"
+      name: "MEP"
+      person_id: "pbp-mep"
+    - role: "Producer"
+      name: "Live Nation"
+      person_id: "68118"
+    - role: "Producer"
+      name: "Eva Price"
+      person_id: "32660"
+    - role: "Producer"
+      name: "Jason Stone"
+      person_id: "53193"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "Saxophone/Flute"
+      performer: "Rick Keller"
+      person_id: "pbp-rickkeller"
+      chair: null
+    - instrument: "Trumpet, Flugel Horn"
+      performer: "Trevor Neuman"
+      person_id: "pbp-trevorneuman"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Tom \"Bones\" Malone"
+      person_id: "pbp-tombonesmalone"
+      chair: null
+    - instrument: "Drums"
+      performer: "Craig Pilo"
+      person_id: "pbp-craigpilo"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Memo Acevedo"
+      person_id: "pbp-memoacevedo"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Bill DeLoach"
+      person_id: "pbp-billdeloach"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Larry Esparza"
+      person_id: "pbp-larryesparza"
+      chair: null
+    - instrument: "Bass"
+      performer: "Keith Hubacher"
+      person_id: "pbp-keithhubacher"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -94,8 +142,8 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -124,8 +172,9 @@ sources:
 | --- | --- |
 | Opened | 2016-10-21 |
 | Previewed from | 2016-10-21 |
+| Previews | unknown |
 | Closed | 2016-10-29 |
-| Performances | unknown |
+| Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Lunt-Fontanne Theatre, New York |
@@ -147,10 +196,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Director | Robby Robinson |
 | musical director | Robby Robinson |
 
 ## Direction and Choreography
@@ -165,6 +219,10 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Kelly Stotmeister, Matt Polk, Wayne Wolfe |
+| Producer | Eva Price, Jason Stone, Live Nation, MEP |
+| Tour Press Representative | Victoria Varela |
 | producer | Jason Stone |
 
 ## Stage Crew
@@ -173,12 +231,28 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Keith Hubacher |
+| Drums | Craig Pilo |
+| Guitar | Larry Esparza |
+| Keyboard | Bill DeLoach |
+| Percussion | Memo Acevedo |
+| Saxophone/Flute | Rick Keller |
+| Trombone | Tom "Bones" Malone |
+| Trumpet, Flugel Horn | Trevor Neuman |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Associate Tour Manager | Allan Gaba |
+| Background Vocals | Brandon Brigham, Brian Brigham, Landon Beard, Todd Fournier |
+| General Management | Corker Group LLC, MEP |
+| Movement and Video | Doriana Sanchez |
+| Production Management | Aurora Productions |
+| Sound | Jim Sanders, Mike O'Malley |
+| Tour Management & Design | Dean Egnater |
 | design | Dean Egnater |
 | movement | Doriana Sanchez |
 | moving light programmer | Chris Herman |
@@ -215,8 +289,8 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

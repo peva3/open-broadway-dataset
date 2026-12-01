@@ -189,6 +189,10 @@ people:
       role: "director (staging)"
       name: "Ezra Stone"
       person_id: "33123"
+    - department: "direction"
+      role: "Staging"
+      name: "Ezra Stone"
+      person_id: "99419"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
@@ -201,6 +205,18 @@ people:
       role: "costume designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leo Kerz"
+      person_id: "66098"
   producers:
     - role: "producer (in association with)"
       name: "David Cummings"
@@ -208,6 +224,15 @@ people:
     - role: "producer"
       name: "Oliver Smith"
       person_id: "85993"
+    - role: "Producer"
+      name: "Paul Feigay"
+      person_id: "87600"
+    - role: "Producer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - role: "Producer"
+      name: "Herbert Kenwith"
+      person_id: "46645"
   crew:
     - role: "assistant stage manager"
       name: "Henry Lascoe"
@@ -218,6 +243,15 @@ people:
     - role: "stage manager"
       name: "Mark Forbes"
       person_id: "74631"
+    - role: "General Stage Manager"
+      name: "John E Sola"
+      person_id: "57357"
+    - role: "Stage Manager"
+      name: "Mark Forbes"
+      person_id: "74631"
+    - role: "Assistant Stage Manager"
+      name: "Henry Lascoe"
+      person_id: "46228"
   orchestra: []
   replacements: []
 box_office:
@@ -290,6 +324,7 @@ The drama critic of New York Daily News had selected the season's ten best plays
 | --- | --- |
 | Opened | 1948-02-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-07-10 |
 | Performances | 156 |
 | Intermissions | 0 |
@@ -333,6 +368,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -343,12 +382,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ezra Stone |
 | director (staging) | Ezra Stone |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff |
+| Lighting Design | Leo Kerz |
+| Scenic Design | Harry Horner |
 | costume designer | Rose Bogdanoff |
 | lighting designer | Leo Kerz |
 | scenic designer | Harry Horner |
@@ -357,6 +400,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard Highley |
+| General Manager | Jesse Long |
+| Press Representative | Henry Senber, Karl N Bernstein |
+| Producer | Herbert Kenwith, Oliver Smith, Paul Feigay |
 | company manager | Richard Highley |
 | general manager | Jesse Long |
 | press representative | Henry Senber |
@@ -367,6 +414,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Henry Lascoe |
+| General Stage Manager | John E Sola |
+| Stage Manager | Mark Forbes |
 | assistant stage manager | Henry Lascoe |
 | general stage manager | John E Sola |
 | stage manager | Mark Forbes |
@@ -379,6 +429,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Lehman Engel |
+| Writer | Gertrude Berg |
 | playwright | Gertrude Berg |
 
 ## Box Office

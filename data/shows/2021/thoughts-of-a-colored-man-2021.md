@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2021-10-01"
   opening: "2021-10-13"
   closing: "2021-12-26"
 counts:
-  previews: null
+  previews: 12
   performances: 77
   intermissions: null
 runtime_minutes: null
@@ -29,13 +29,233 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Love"
+      performer: "Dyllon Burnside"
+      person_id: "26010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Happiness"
+      performer: "Bryan Terrell Clark"
+      person_id: "13316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lust"
+      performer: "Da’Vinchi"
+      person_id: "pbp-davinchi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passion"
+      performer: "Luke James"
+      person_id: "pbp-lukejames"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Depression"
+      performer: "Forrest McClendon"
+      person_id: "34443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wisdom"
+      performer: "Esau Pritchett"
+      person_id: "31698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Keenan Scott II"
+      person_id: "pbp-keenanscottii"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anger"
+      performer: "Tristan \"Mack\" Wilds"
+      person_id: "pbp-tristanmackwilds"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lust; Wisdom; Passion; Happiness"
+      performer: "Bjorn DuPaty"
+      person_id: "pbp-bjorndupaty"
+      covers: null
+      start: null
+      end: null
+    - character: "Anger; Depression; Love; Happiness"
+      performer: "Garrett Turner"
+      person_id: "pbp-garrettturner"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "Steve H. Broadnax III"
+      person_id: "pbp-stevehbroadnaxiii"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Debra Walton"
+      person_id: "22748"
+    - department: "design"
+      role: "Set Designer"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "Co-Costume Designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Co-Costume Designer"
+      name: "Devario D. Simmons"
+      person_id: "pbp-devariodsimmons"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Sven Ortel"
+      person_id: "102425"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mikaal Sulaiman"
+      person_id: "pbp-mikaalsulaiman"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Justin Humphres"
+      person_id: "pbp-justinhumphres"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Alexyz Kemp"
+      person_id: "pbp-alexyzkemp"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Brandon Rosen"
+      person_id: "pbp-brandonrosen"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Lacey Erb"
+      person_id: "pbp-laceyerb"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Matthew Bell"
+      person_id: "pbp-matthewbell"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Zackery Bennett"
+      person_id: "pbp-zackerybennett"
+  producers:
+    - role: "Executive Producer"
+      name: "Lane Marsh"
+      person_id: "64572"
+    - role: "Producer"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Producer"
+      name: "Brian Anthony Moreland"
+      person_id: "pbp-briananthonymoreland"
+    - role: "Producer"
+      name: "Ron Simons"
+      person_id: "95691"
+    - role: "Producer"
+      name: "Diana DiMenna"
+      person_id: "pbp-dianadimenna"
+    - role: "Producer"
+      name: "Kandi Burruss"
+      person_id: "pbp-kandiburruss"
+    - role: "Producer"
+      name: "Sheryl Lee Ralph"
+      person_id: "99848"
+    - role: "Producer"
+      name: "Samira Wiley"
+      person_id: "pbp-samirawiley"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Four Thoughts Productions"
+      person_id: "pbp-fourthoughtsproductions"
+    - role: "Producer"
+      name: "Dale A. Mott"
+      person_id: "pbp-daleamott"
+    - role: "Producer"
+      name: "Winkler/Cohen/Fineman"
+      person_id: "pbp-winklercohenfineman"
+    - role: "Producer"
+      name: "Valencia Yearwood"
+      person_id: "pbp-valenciayearwood"
+    - role: "Producer"
+      name: "Laura Z. Barket"
+      person_id: "pbp-laurazbarket"
+    - role: "Producer"
+      name: "Be Forward Productions"
+      person_id: "pbp-beforwardproductions"
+    - role: "Producer"
+      name: "David J. and Linda A. Cornfield"
+      person_id: "pbp-davidjandlindaacornfield"
+    - role: "Producer"
+      name: "Buzzy Geduld"
+      person_id: "pbp-buzzygeduld"
+    - role: "Producer"
+      name: "Arlan Hamilton"
+      person_id: "pbp-arlanhamilton"
+    - role: "Producer"
+      name: "Erik A. King"
+      person_id: "pbp-erikaking"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Gabrielle Palitz"
+      person_id: "pbp-gabriellepalitz"
+    - role: "Producer"
+      name: "PlankFedermanWolofsky Productions"
+      person_id: "pbp-plankfedermanwolofskyproductions"
+    - role: "Producer"
+      name: "Jana Shea"
+      person_id: "pbp-janashea"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "deRoy/Robertson/Adler"
+      person_id: "pbp-deroyrobertsonadler"
+    - role: "Original Producer"
+      name: "Syracuse Stage"
+      person_id: "pbp-syracusestage"
+    - role: "Original Producer"
+      name: "Baltimore Center Stage"
+      person_id: "pbp-baltimorecenterstage"
+    - role: "Associate Producer"
+      name: "Gayle Jennings-O’Byrne"
+      person_id: "pbp-gaylejenningsobyrne"
+    - role: "Associate Producer"
+      name: "Thomas Green"
+      person_id: "104493"
+    - role: "Associate Producer"
+      name: "Denise Spillane"
+      person_id: "pbp-denisespillane"
+  crew:
+    - role: "Production Stage Manager"
+      name: "B.J. Forman"
+      person_id: "pbp-bjforman"
+    - role: "Stage Manager"
+      name: "Cathy Hwang"
+      person_id: "pbp-cathyhwang"
   orchestra: []
   replacements: []
 box_office:
@@ -132,17 +352,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -169,7 +382,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2021-10-13 |
-| Previewed from | — |
+| Previewed from | 2021-10-01 |
+| Previews | 12 |
 | Closed | 2021-12-26 |
 | Performances | 77 |
 | Intermissions | unknown |
@@ -183,11 +397,29 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Anger | Tristan "Mack" Wilds |
+| Depression | Forrest McClendon |
+| Happiness | Bryan Terrell Clark |
+| Love | Dyllon Burnside |
+| Lust | Da’Vinchi |
+| Passion | Luke James |
+| Unnamed role | Keenan Scott II |
+| Wisdom | Esau Pritchett |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anger; Depression; Love; Happiness | Garrett Turner | Understudy/Swing |
+| Lust; Wisdom; Passion; Happiness | Bjorn DuPaty | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -195,19 +427,49 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Director | Debra Walton |
+| Director | Steve H. Broadnax III |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Costume Designer | Alexyz Kemp |
+| Associate Lighting Designer | Brandon Rosen |
+| Associate Projection Designer | Lacey Erb |
+| Associate Scenic Designer | Justin Humphres |
+| Associate Sound Designer | Matthew Bell, Zackery Bennett |
+| Co-Costume Designer | Devario D. Simmons, Toni Leslie James |
+| Lighting Designer | Ryan O'Gara |
+| Projection Designer | Sven Ortel |
+| Set Designer | Robert Brill |
+| Sound Designer | Mikaal Sulaiman |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | AKA |
+| Assistant General Manager | Nzinga Williams |
+| Associate General Manager | Andrew Joy |
+| Associate Producer | Denise Spillane, Gayle Jennings-O’Byrne, Thomas Green |
+| Casting | Calleri Jensen Davis |
+| Company Manager | Alexandra Wolfe, Steven Lukens |
+| Cultural Marketing | Walk Tall Girl Productions |
+| Executive Producer | Lane Marsh |
+| General Manager | Lane Marsh |
+| Original Producer | Baltimore Center Stage, Syracuse Stage |
+| Press Representative | Amanda Meyer, Briana Sanchez, DKC/O&amp;M, Morgan Zysman, Pete Sanders, Rick Miramontez |
+| Producer | Arlan Hamilton, Be Forward Productions, Brian Anthony Moreland, Buzzy Geduld, Dale A. Mott, David J. and Linda A. Cornfield, Diana DiMenna, Erik A. King, Four Thoughts Productions, Gabrielle Palitz, Hunter Arnold, James L Nederlander, Jana Shea, Kandi Burruss, Laura Z. Barket, PlankFedermanWolofsky Productions, Rick Miramontez, Ron Simons, Samira Wiley, Sheryl Lee Ralph, The Shubert Organization, Valencia Yearwood, Winkler/Cohen/Fineman, deRoy/Robertson/Adler |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | B.J. Forman |
+| Stage Manager | Cathy Hwang |
 
 ## Orchestra
 
@@ -215,7 +477,15 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| B-Roll | David Lane |
+| General Management | Foresight Theatrical |
+| Music | Kamauu, Te’La |
+| Playwright | Keenan Scott II |
+| Production Management | Juniper Street Productions |
+| Production Photography | Julieta Cervantes |
+| Production Properties | Ray Wetmore |
 
 ## Box Office
 
@@ -248,11 +518,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -260,7 +526,7 @@ No plot summary recorded.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

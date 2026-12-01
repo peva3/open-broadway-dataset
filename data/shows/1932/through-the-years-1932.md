@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-01-28"
-  closing: null
+  closing: "1932-02-13"
 counts:
   previews: null
   performances: 20
@@ -23,7 +23,7 @@ venues:
     - name: "Manhattan Theatre"
       city: "New York"
       start: "1932-01-28"
-      end: null
+      end: "1932-02-13"
       note: null
   pre_broadway:
     flagged: false
@@ -311,12 +311,51 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jeremiah Wayne; Kenneth"
+      performer: "Michael Bartlett"
+      person_id: "78451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kathleen; Moonyeen"
+      performer: "Natalie Hall"
+      person_id: "83813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger; Willie Ainley"
+      performer: "Nick Long"
+      person_id: "pbp-nicklong"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arabella; Betty Fallow"
+      performer: "Martha Mason"
+      person_id: "75126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy; Singing Girl"
+      performer: "Leone Newmann"
+      person_id: "66487"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "William Daly"
+      person_id: "110464"
+    - department: "music"
+      role: "Musical Director"
       name: "William Daly"
       person_id: "110464"
     - department: "direction"
@@ -327,6 +366,18 @@ people:
       role: "choreographer"
       name: "Max Scheck"
       person_id: "77403"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Choreography"
+      name: "Jack Haskell"
+      person_id: "50316"
+    - department: "direction"
+      role: "Choreography"
+      name: "Max Scheck"
+      person_id: "77403"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -335,8 +386,19 @@ people:
       role: "costume designer"
       name: "John Booth Jr."
       person_id: "56931"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ward and Harvey Studios"
+      person_id: "pbp-wardandharveystudios"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Booth Jr."
+      person_id: "56931"
   producers:
     - role: "producer"
+      name: "Vincent Youmans"
+      person_id: "107487"
+    - role: "Producer"
       name: "Vincent Youmans"
       person_id: "107487"
   crew: []
@@ -375,7 +437,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -405,12 +466,13 @@ sources:
 | --- | --- |
 | Opened | 1932-01-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-02-13 |
 | Performances | 20 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Manhattan Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -421,6 +483,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Arabella | Martha Mason |
+| Arabella; Betty Fallow | Martha Mason |
 | Boy | Frank Barron |
 | Boy | Irving Pichler |
 | Boy | Ivan Sokoloff |
@@ -446,11 +509,15 @@ No pre-Broadway engagement recorded.
 | Dr. Owen Harding | Charles Winninger |
 | Ellen | Marion Ballou |
 | Jeremiah Wayne | Michael Bartlett |
+| Jeremiah Wayne; Kenneth | Michael Bartlett |
 | John Carteret | Reginald Owen |
+| Kathleen; Moonyeen | Natalie Hall |
+| Lucy; Singing Girl | Leone Newmann |
 | Mary Clare | Audrey Davis |
 | Moonyeen | Natalie Hall |
 | Mrs. Ainley | Lelane Rivera |
 | Penelope | Caryl Bergman |
+| Roger; Willie Ainley | Nick Long |
 | Singing Girl | Adline Forbes |
 | Singing Girl | Dee Collins |
 | Singing Girl | Estelle Malin |
@@ -467,16 +534,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | William Daly |
 | musical director | William Daly |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreography | Jack Haskell, Max Scheck |
+| Director | Edgar MacGregor |
 | choreographer | Max Scheck |
 | director | Edgar MacGregor |
 
@@ -484,6 +558,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Booth Jr. |
+| Scenic Design | Ward and Harvey Studios |
 | costume designer | John Booth Jr. |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -491,6 +567,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Vincent Youmans |
 | producer | Vincent Youmans |
 
 ## Stage Crew
@@ -503,7 +580,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Brian Hooker |
+| Lyrics | Edward Heyman |
+| Music | Vincent Youmans |
+| Source Material ("Smilin' Though") | Allan Langdon Martin |
+| Source Material ("Smilin' Through") | Jane Cowl |
 
 ## Box Office
 
@@ -523,7 +606,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

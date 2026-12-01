@@ -79,6 +79,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bérénice"
+      performer: "Marie Bell"
+      person_id: "73340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rutile"
+      performer: "Tristani"
+      person_id: "pbp-tristani"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,8 +101,20 @@ people:
       role: "director"
       name: "André Barsacq"
       person_id: "4836"
+    - department: "direction"
+      role: "Director"
+      name: "André Barsacq"
+      person_id: "4836"
     - department: "design"
       role: "scenic designer"
+      name: "Diane Esmond"
+      person_id: "23374"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Diane Esmond"
+      person_id: "23374"
+    - department: "design"
+      role: "Costume Design"
       name: "Diane Esmond"
       person_id: "23374"
   producers:
@@ -98,8 +124,14 @@ people:
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
   crew:
     - role: "stage manager"
+      name: "Edy Nichola"
+      person_id: "28629"
+    - role: "Stage Manager"
       name: "Edy Nichola"
       person_id: "28629"
   orchestra: []
@@ -173,6 +205,7 @@ It was premiered on 21 November 1670 by the Comédiens du Roi at the Hôtel de B
 | --- | --- |
 | Opened | 1963-10-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-11-03 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -190,9 +223,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Antiochus | Jean François Calvé |
 | Arsace | Alain Lionel |
+| Bérénice | Marie Bell |
 | Paulin | Serge Bossac |
 | Phenice | Florence Ennery |
 | Rutile | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Rutile | Tristani |
 | Titus | Claude Giraud |
 | Unnamed role | Marie Bell |
 
@@ -202,6 +237,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,18 +249,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | André Barsacq |
 | director | André Barsacq |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Diane Esmond |
+| Scenic Design | Diane Esmond |
 | scenic designer | Diane Esmond |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press | Martin Feinstein |
+| Producer | S Hurok |
 | press representative | Martin Feinstein |
 | producer | S Hurok |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -230,6 +274,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Edy Nichola |
 | stage manager | Edy Nichola |
 
 ## Orchestra
@@ -240,6 +285,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | Government of the French Republic |
+| Writer | Jean Racine |
 | playwright | Jean Racine |
 
 ## Box Office

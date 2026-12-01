@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2012-03-29"
   opening: "2012-04-24"
   closing: "2013-06-15"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "2012-04-24"
       end: "2013-06-15"
@@ -226,7 +226,235 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Will Chase"
+      person_id: "109934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Erin Dilly"
+      person_id: "31373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jessie Mueller"
+      person_id: "55282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cameron Adams"
+      person_id: "14034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephanie Martignetti"
+      person_id: "101155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Estelle Parsons"
+      person_id: "31796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Blythe Danner"
+      person_id: "11908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchess Estonia Dulworth"
+      performer: "Judy Kaye"
+      person_id: "60795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael McGrath"
+      person_id: "78970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brad Oscar"
+      person_id: "12580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Berry"
+      performer: "Stanley Wayne Mathis"
+      person_id: "100973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Treacy Egan"
+      person_id: "58692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Conrad John Schuck"
+      person_id: "19499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olive"
+      performer: "Cameron Adams"
+      person_id: "14034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elliot"
+      performer: "Clyde Alves"
+      person_id: "19197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dottie"
+      performer: "Kim Faure"
+      person_id: "63792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slim"
+      performer: "Robert Hartwell"
+      person_id: "94223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Midge"
+      performer: "Stephanie Martignetti"
+      person_id: "101155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fletcher"
+      performer: "Barrett Martin"
+      person_id: "8494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edgar"
+      performer: "Adam Perry"
+      person_id: "814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Floyd"
+      performer: "Jeffrey Schecter"
+      person_id: "54345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vic"
+      performer: "Joey Sorge"
+      person_id: "56672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice"
+      performer: "Samantha Sturm"
+      person_id: "98257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosie"
+      performer: "Kristen Beth Williams"
+      person_id: "64129"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Duke Mahoney; Cookie McGee; Chief Berry; Senator Max Evergreen"
+      performer: "Michael X Martin"
+      person_id: "79304"
+      covers: null
+      start: null
+      end: null
+    - character: "Duchess Estonia Dulworth; Millicent Winter"
+      performer: "Jennifer Smith"
+      person_id: "54606"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kaitlyn Davidson"
+      person_id: "61703"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jason DePinto"
+      person_id: "53115"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeannie Muldoon; Eileen Evergreen"
+      performer: "Kim Faure"
+      person_id: "63792"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeannie Muldoon; Duchess Estonia Dulworth; Eileen Evergreen"
+      performer: "Kristen Beth Williams"
+      person_id: "64129"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy Winter"
+      performer: "Joey Sorge"
+      person_id: "56672"
+      covers: null
+      start: null
+      end: null
+    - character: "Billie Bendix"
+      performer: "Cameron Adams"
+      person_id: "14034"
+      covers: null
+      start: null
+      end: null
+    - character: "Billie Bendix"
+      performer: "Stephanie Martignetti"
+      person_id: "101155"
+      covers: null
+      start: null
+      end: null
+    - character: "Cookie McGee; Chief Berry"
+      performer: "Jeffrey Schecter"
+      person_id: "54345"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -246,10 +474,54 @@ people:
       role: "lyricist"
       name: "Ira Gershwin"
       person_id: "48353"
+    - department: "music"
+      role: "Music Director"
+      name: "Tom Murray"
+      person_id: "105529"
+    - department: "music"
+      role: "Conductor"
+      name: "Tom Murray"
+      person_id: "105529"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Shawn Gough"
+      person_id: "99588"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Joseph Joubert"
+      person_id: "59705"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Aron Accurso"
+      person_id: "6766"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Bill Elliott"
+      person_id: "11116"
     - department: "direction"
       role: "director"
       name: "Kathleen Marshall"
       person_id: "62518"
+    - department: "direction"
+      role: "Director"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Marc Bruni"
+      person_id: "71986"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "David Eggers"
+      person_id: "21695"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -266,11 +538,166 @@ people:
       role: "lighting designer"
       name: "Peter Kaczorowski"
       person_id: "89260"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Projection Design"
+      name: "Alexander V Nichols"
+      person_id: "2717"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Amy Clark"
+      person_id: "4349"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Cody Spencer"
+      person_id: "19254"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Leon Dobkowski"
+      person_id: "66196"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Justin Hall"
+      person_id: "61571"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Heather Lockard"
+      person_id: "pbp-heatherlockard"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amanda Seymour"
+      person_id: "pbp-amandaseymour"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Valerie Marcus Ramshur"
+      person_id: "106616"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Sarah Jakubasz"
+      person_id: "pbp-sarahjakubasz"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Jessica Weeks"
+      person_id: "pbp-jessicaweeks"
+    - department: "design"
+      role: "Assistant Make-Up Designer"
+      name: "Jorge Vargas"
+      person_id: "59289"
   producers:
     - role: "producer"
       name: "Under the Wire"
       person_id: "106425"
-  crew: []
+    - role: "Producer"
+      name: "Scott Landis"
+      person_id: "99011"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Standing CO Vation"
+      person_id: "pbp-standingcovation"
+    - role: "Producer"
+      name: "Candy Spelling"
+      person_id: "14150"
+    - role: "Producer"
+      name: "Freddy De Mann"
+      person_id: "36767"
+    - role: "Producer"
+      name: "Ronald Frankel"
+      person_id: "pbp-ronaldfrankel"
+    - role: "Producer"
+      name: "Hal Newman"
+      person_id: "pbp-halnewman"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Raise the Roof 8"
+      person_id: "pbp-raisetheroof8"
+    - role: "Producer"
+      name: "Takonkiet Viravan"
+      person_id: "102949"
+    - role: "Producer"
+      name: "William Berlind"
+      person_id: "pbp-williamberlind"
+    - role: "Producer"
+      name: "Ed Burke"
+      person_id: "pbp-edburke"
+    - role: "Producer"
+      name: "Carole L. Haber"
+      person_id: "pbp-carolelhaber"
+    - role: "Producer"
+      name: "Susan Carusi"
+      person_id: "pbp-susancarusi"
+    - role: "Producer"
+      name: "Barbara &amp; Buddy Freitag"
+      person_id: "pbp-barbaraampbuddyfreitag"
+    - role: "Producer"
+      name: "Sanford Robertson"
+      person_id: "98578"
+    - role: "Producer"
+      name: "Jim Herbert"
+      person_id: "pbp-jimherbert"
+    - role: "Producer"
+      name: "Under the Wire"
+      person_id: "106425"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Bonnie L Becker"
+      person_id: "12426"
+    - role: "Stage Manager"
+      name: "Charles Underhill"
+      person_id: "17069"
+    - role: "Assistant Stage Manager"
+      name: "Scott Rowen"
+      person_id: "99050"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -280,7 +707,159 @@ people:
       performer: "Robert E Wankel"
       person_id: "94036"
       chair: null
-  replacements: []
+    - instrument: "Piano/Accordion"
+      performer: "Shawn Gough"
+      person_id: "99588"
+      chair: null
+    - instrument: "Piano/Keyboards"
+      performer: "Joseph Joubert"
+      person_id: "59705"
+      chair: null
+    - instrument: "Bass"
+      performer: "Richard Sarpola"
+      person_id: "93119"
+      chair: null
+    - instrument: "Drums"
+      performer: "Eric Poland"
+      person_id: "31226"
+      chair: null
+    - instrument: "Guitar"
+      performer: "James Hershman"
+      person_id: "pbp-jameshershman"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Andrew Blanco"
+      person_id: "pbp-andrewblanco"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Clint Sharman"
+      person_id: "19147"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jason Jackson"
+      person_id: "53139"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jack Schatz"
+      person_id: "50633"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Robert Millikan"
+      person_id: "pbp-robertmillikan"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Brian Pareschi"
+      person_id: "12928"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Shawn Edmonds"
+      person_id: "pbp-shawnedmonds"
+      chair: null
+    - instrument: "Violin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Ralph Olsen"
+      person_id: "91147"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Todd Groves"
+      person_id: "105229"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Jay Brandford"
+      person_id: "pbp-jaybrandford"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Piano/Keyboards"
+      performer: "Aron Accurso"
+      person_id: "6766"
+      chair: null
+    - instrument: "Drums"
+      performer: "John Redsecker"
+      person_id: "58415"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Larry Farrell"
+      person_id: "64691"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Kenny Lavender"
+      person_id: "pbp-kennylavender"
+      chair: null
+    - instrument: "Violin"
+      performer: "Kiku Enomoto"
+      person_id: "pbp-kikuenomoto"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Marc Phaneuf"
+      person_id: "72038"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Paloma Garcia Lee"
+      person_id: "86586"
+      character: "Alice; Swing"
+    - role: "Replacement Performer"
+      name: "Donna English"
+      person_id: "24444"
+      character: "Duchess Estonia Dulworth; Millicent Winter"
+    - role: "Replacement Performer"
+      name: "Barrett Martin"
+      person_id: "8494"
+      character: "Duke Mahoney"
+    - role: "Replacement Performer"
+      name: "Andrew Cao"
+      person_id: "4668"
+      character: "Elliot; Swing; Jimmy Winter"
+    - role: "Replacement Performer"
+      name: "Grasan Kingsberry"
+      person_id: "41843"
+      character: "Fletcher; Swing"
+    - role: "Replacement Performer"
+      name: "Shina Ann Morris"
+      person_id: "99866"
+      character: "Flo; Swing"
+    - role: "Replacement Performer"
+      name: "Cameron Adams"
+      person_id: "14034"
+      character: "Jeannie Muldoon"
+    - role: "Replacement Performer"
+      name: "Clyde Alves"
+      person_id: "19197"
+      character: "Jimmy Winter"
+    - role: "Replacement Performer"
+      name: "Emily Tyra"
+      person_id: "30798"
+      character: "Rosie; Duchess Estonia Dulworth; Eileen Evergreen"
+    - role: "Replacement Performer"
+      name: "Richard Poe"
+      person_id: "93046"
+      character: "Senator Max Evergreen"
+    - role: "Replacement Performer"
+      name: "Correy West"
+      person_id: "pbp-correywest"
+      character: "Slim"
+    - role: "Replacement Performer"
+      name: "Kaitlin Mesh"
+      person_id: "61701"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jason DePinto"
+      person_id: "53115"
+      character: "Vic"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2012-04-01"
@@ -779,12 +1358,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -810,7 +1386,7 @@ sources:
 
 # Nice Work If You Can Get It
 
-*Original musical · opened 24 April 2012 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 24 April 2012 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -821,12 +1397,13 @@ Nice Work If You Can Get It is a musical featuring songs by George and Ira Gersh
 | Field | Value |
 | --- | --- |
 | Opened | 2012-04-24 |
-| Previewed from | — |
+| Previewed from | 2012-03-29 |
+| Previews | unknown |
 | Closed | 2013-06-15 |
 | Performances | 478 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -837,17 +1414,27 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alice | Samantha Sturm |
 | Assistant Codunctor | Aron Accurso |
 | Billie Bendix | Kelli O'Hara |
 | Chief Barry | Stanley Wayne Mathis |
+| Chief Berry | Stanley Wayne Mathis |
 | Cookie McGee | Michael McGrath |
+| Dottie | Kim Faure |
+| Duchess Estonia Dulworth | Judy Kaye |
 | Duke Mahoney | Chris Sullivan |
+| Edgar | Adam Perry |
 | Eileen Evergreen | Jennifer Laura Thompson |
+| Elliot | Clyde Alves |
 | Estonia Dulworth | Judy Kaye |
+| Fletcher | Barrett Martin |
 | Flo | Candice Marie Woods |
+| Floyd | Jeffrey Schecter |
 | Jeannie Muldoon | Robyn Hurder |
 | Jimmy Winter | Matthew Broderick |
+| Midge | Stephanie Martignetti |
 | Millicent Winter | Estelle Parsons |
+| Olive | Cameron Adams |
 | Performer | Stephanie Martignetti |
 | Performer | Vivian Nixon |
 | Performer | Cameron Adams |
@@ -864,18 +1451,66 @@ No pre-Broadway engagement recorded.
 | Performer | Barrett Martin |
 | Performer | Robert Hartwell |
 | Performer | Samantha Sturm |
+| Rosie | Kristen Beth Williams |
 | Senator Max Evergreen | Terry Beaver |
+| Slim | Robert Hartwell |
+| Unnamed role | Stephanie Martignetti |
+| Unnamed role | Will Chase |
+| Unnamed role | Blythe Danner |
+| Unnamed role | Brad Oscar |
+| Unnamed role | Cameron Adams |
+| Unnamed role | Conrad John Schuck |
+| Unnamed role | Erin Dilly |
+| Unnamed role | Estelle Parsons |
+| Unnamed role | Jessie Mueller |
+| Unnamed role | John Treacy Egan |
+| Unnamed role | Michael McGrath |
+| Vic | Joey Sorge |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billie Bendix | Stephanie Martignetti | Understudy/Swing |
+| Billie Bendix | Cameron Adams | Understudy/Swing |
+| Cookie McGee; Chief Berry | Jeffrey Schecter | Understudy/Swing |
+| Duchess Estonia Dulworth; Millicent Winter | Jennifer Smith | Understudy/Swing |
+| Duke Mahoney; Cookie McGee; Chief Berry; Senator Max Evergreen | Michael X Martin | Understudy/Swing |
+| Jeannie Muldoon; Duchess Estonia Dulworth; Eileen Evergreen | Kristen Beth Williams | Understudy/Swing |
+| Jeannie Muldoon; Eileen Evergreen | Kim Faure | Understudy/Swing |
+| Jimmy Winter | Joey Sorge | Understudy/Swing |
+| Swing | Jason DePinto | Understudy/Swing |
+| Swing | Kaitlyn Davidson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice; Swing | Paloma Garcia Lee | Replacement Performer |
+| Duchess Estonia Dulworth; Millicent Winter | Donna English | Replacement Performer |
+| Duke Mahoney | Barrett Martin | Replacement Performer |
+| Elliot; Swing; Jimmy Winter | Andrew Cao | Replacement Performer |
+| Fletcher; Swing | Grasan Kingsberry | Replacement Performer |
+| Flo; Swing | Shina Ann Morris | Replacement Performer |
+| Jeannie Muldoon | Cameron Adams | Replacement Performer |
+| Jimmy Winter | Clyde Alves | Replacement Performer |
+| Rosie; Duchess Estonia Dulworth; Eileen Evergreen | Emily Tyra | Replacement Performer |
+| Senator Max Evergreen | Richard Poe | Replacement Performer |
+| Slim | Correy West | Replacement Performer |
+| Swing | Kaitlin Mesh | Replacement Performer |
+| Vic | Jason DePinto | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Aron Accurso, Joseph Joubert |
+| Associate Conductor | Shawn Gough |
+| Conductor | Tom Murray |
+| Music Director | Tom Murray |
+| Orchestrations | Bill Elliott |
 | composer | George Gershwin |
 | lyricist | Ira Gershwin |
 | music supervisor | David Chase |
@@ -885,12 +1520,34 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | David Eggers |
+| Associate Director | Marc Bruni |
+| Choreographer | Kathleen Marshall |
+| Director | Kathleen Marshall |
+| Technical Director | Neil A Mazzella |
 | director | Kathleen Marshall |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Amanda Seymour, Heather Lockard, Justin Hall, Leon Dobkowski |
+| Assistant Lighting Designer | Sarah Jakubasz |
+| Assistant Make-Up Designer | Jorge Vargas |
+| Assistant Scenic Designer | Erica Hemminger |
+| Assistant Sound Designer | Jessica Weeks |
+| Assistant to the Costume Designer | Valerie Marcus Ramshur |
+| Associate Costume Designer | Amy Clark |
+| Associate Lighting Designer | Paul Toben |
+| Associate Scenic Designer | Shoko Kambara |
+| Associate Sound Designer | Cody Spencer |
+| Costume Design | Martin Pakledinaz |
+| Hair & Wig Design | Paul Huntley |
+| Lighting Design | Peter Kaczorowski |
+| Make-Up Design | Angelina Avallone |
+| Projection Design | Alexander V Nichols |
+| Scenic Design | Derek McLane |
+| Sound Design | Brian Ronan |
 | costume designer | Martin Pakledinaz |
 | lighting designer | Peter Kaczorowski |
 | scenic designer | Derek McLane |
@@ -900,17 +1557,40 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Assistant Company Manager | Jim Brady |
+| Associate Company Manager | Katrina Elliott, Kevin Beebee, Michelle Tamagawa |
+| Casting | Jack Bowdan, Jay Binder |
+| Company Manager | Katrina Elliott, Thom Clay |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Heath Schwartz, Michael Strassheim |
+| Producer | Barbara &amp; Buddy Freitag, Candy Spelling, Carole L. Haber, Ed Burke, Emanuel Azenberg, Freddy De Mann, Hal Newman, Jim Herbert, Jon B Platt, Raise the Roof 8, Roger Berlind, Ronald Frankel, Roy Furman, Sanford Robertson, Scott Landis, Sonia Friedman Productions, Standing CO Vation, Susan Carusi, Takonkiet Viravan, The Shubert Organization, Under the Wire, William Berlind |
 | general manager | Ltd. 101 Productions |
 | producer | Under the Wire |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Scott Rowen |
+| Production Stage Manager | Bonnie L Becker |
+| Stage Manager | Charles Underhill |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | Richard Sarpola |
+| Drums | Eric Poland, John Redsecker |
+| Guitar | James Hershman |
+| Keyboard Programmer | Randy Cohen |
+| Percussion | Andrew Blanco |
+| Piano/Accordion | Shawn Gough |
+| Piano/Keyboards | Aron Accurso, Joseph Joubert |
+| Trombone | Clint Sharman, Jack Schatz, Jason Jackson, Larry Farrell |
+| Trumpet | Brian Pareschi, Kenny Lavender, Robert Millikan, Shawn Edmonds |
+| Violin | Kiku Enomoto, Paul Woodiel |
+| Woodwinds | Charles Pillow, Jay Brandford, Marc Phaneuf, Ralph Olsen, Rick Heckman, Todd Groves |
 | producer (chairman, the shubert organization) | Philip J Smith |
 | producer (president, the shubert organization) | Robert E Wankel |
 
@@ -918,6 +1598,22 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Do It Again" lyrics by | Buddy DeSylva |
+| Assistant Dance Captain | Kaitlyn Davidson |
+| Book | Joe DiPietro |
+| Dance Captain | Jason DePinto |
+| Digital Outreach & Website | Serino Coyne |
+| General Management | 101 Productions, Ltd. |
+| Inspired by material by | Guy Bolton, P G Wodehouse |
+| Lyrics | Ira Gershwin |
+| Music | George Gershwin |
+| Music Coordinator | Seymour Red Press |
+| Music Copying | Emily Grishman Music Preparation |
+| Music Supervision and Arrangements | David Chase |
+| Production Photographer | Joan Marcus |
+| Properties Coordinator | Kathy FabianPropstar |
+| Tech Production Services | James Kolpin, Mary Duffe, Peter Fulbright |
+| Technical Supervision | Hudson Theatrical Associates |
 | bookwriter | Joe DiPietro |
 
 ## Box Office
@@ -971,13 +1667,9 @@ In the ritzy living room, Jimmy and Billie realize that they are hopelessly in l
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

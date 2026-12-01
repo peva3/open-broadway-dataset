@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-11-03"
   opening: "1996-11-10"
   closing: "1997-01-06"
 counts:
-  previews: null
+  previews: 2
   performances: 17
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1996-11-10"
       end: "1997-01-06"
@@ -49,15 +49,43 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "sound designer"
       name: "Tony Meola"
       person_id: "105935"
-  producers: []
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+  producers:
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Assistant to the Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
   orchestra: []
   replacements: []
 box_office:
@@ -147,7 +175,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -169,19 +196,20 @@ sources:
 
 # It's a Slippery Slope
 
-*Original production · opened 10 November 1996 at the Vivian Beaumont Theatre, New York*
+*Original production · opened 10 November 1996 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1996-11-10 |
-| Previewed from | — |
+| Previewed from | 1996-11-03 |
+| Previews | 2 |
 | Closed | 1997-01-06 |
 | Performances | 17 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -200,6 +228,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -208,6 +240,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Artistic Director | Andre Bishop |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | lct director of development | Hattie K Jutagir |
 | lct director of marketing | Thomas Cott |
 
@@ -215,12 +250,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Sound Design | Tony Meola |
 | sound designer | Tony Meola |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Assistant General Manager | Andrew Flatt |
+| Company Manager | Edward J Nelson |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
+| Producer | Lincoln Center Theater |
 | company manager | Edward J Nelson |
 | lct general manager | Steven C Callahan |
 | lct general press agent | Philip Rinaldi |
@@ -229,6 +272,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Production Manager | Paul Smithyman |
+| LCT Production Manager | Jeff Hamlin |
 | lct production manager | Jeff Hamlin |
 
 ## Orchestra
@@ -239,6 +284,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Commissioned by | The John F. Kennedy Center for the Performing Arts |
+| Creative Consultant | Paul Spencer |
+| First performed as a work in progress at | Vineyard Playhouse |
+| Photographer | Joan Marcus |
+| Writer | Spalding Gray |
 | creative consultant | Paul Spencer |
 | playwright | Spalding Gray |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -274,7 +324,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

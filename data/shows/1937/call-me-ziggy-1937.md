@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-02-12"
-  closing: null
+  closing: "1937-02-28"
 counts:
   previews: null
   performances: 3
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1937-02-12"
-      end: null
+      end: "1937-02-28"
       note: null
   pre_broadway:
     flagged: false
@@ -164,12 +164,23 @@ people:
       role: "director (staging)"
       name: "Gregory Deane"
       person_id: "41958"
+    - department: "direction"
+      role: "Staging"
+      name: "Gregory Deane"
+      person_id: "41958"
     - department: "design"
       role: "scenic designer"
       name: "Clark Robinson"
       person_id: "18727"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clark Robinson"
+      person_id: "18727"
   producers:
     - role: "producer"
+      name: "Michael Todd"
+      person_id: "79229"
+    - role: "Producer"
       name: "Michael Todd"
       person_id: "79229"
   crew: []
@@ -208,7 +219,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -238,12 +248,13 @@ sources:
 | --- | --- |
 | Opened | 1937-02-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-02-28 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -278,6 +289,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -286,18 +301,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gregory Deane |
 | director (staging) | Gregory Deane |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Clark Robinson |
 | scenic designer | Clark Robinson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Michael Todd |
 | producer | Michael Todd |
 
 ## Stage Crew
@@ -312,6 +330,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dan Goldberg |
 | playwright | Dan Goldberg |
 
 ## Box Office
@@ -332,7 +351,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1941-03-23"
       end: "1941-04-19"
@@ -150,12 +150,26 @@ people:
       role: "director"
       name: "Albert Lewis"
       person_id: "2146"
+    - department: "direction"
+      role: "Director"
+      name: "Albert Lewis"
+      person_id: "2146"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer"
+      name: "Max Siegel"
+      person_id: "77412"
+    - role: "Producer"
+      name: "Albert Lewis"
+      person_id: "2146"
+    - role: "Producer"
       name: "Max Siegel"
       person_id: "77412"
   crew: []
@@ -215,7 +229,7 @@ sources:
 
 # My Fair Ladies
 
-*Original play · opened 23 March 1941 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 23 March 1941 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -223,11 +237,12 @@ sources:
 | --- | --- |
 | Opened | 1941-03-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-04-19 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -261,6 +276,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -269,18 +288,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Albert Lewis |
 | director | Albert Lewis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Albert Lewis, Max Siegel |
 | producer | Max Siegel |
 
 ## Stage Crew
@@ -295,6 +317,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur L. Jarrett, Marcel Klauber |
 | playwright | Marcel Klauber |
 
 ## Box Office

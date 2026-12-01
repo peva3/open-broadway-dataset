@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-10-12"
   opening: "2001-11-08"
   closing: "2002-01-13"
 counts:
-  previews: null
+  previews: 32
   performances: 77
   intermissions: 0
 runtime_minutes: null
@@ -212,7 +212,142 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Miss Watts; Second Saleswoman; Second Woman"
+      performer: "Susan Bruce"
+      person_id: "102045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Fitter; First Girl; Olga"
+      performer: "Jennifer Butt"
+      person_id: "54506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Saleswoman; First Woman; Lucy; Mudmask"
+      performer: "Julie Halston"
+      person_id: "61182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debutante; Helene; Princess Tamara; Second Hairdresser"
+      performer: "Roxanna Hope Radja"
+      person_id: "96461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dowager; Mrs. Wagstaff; Second Salesgirl"
+      performer: "Barbara Marineau"
+      person_id: "8309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Nurse; Cigarette Girl; Euphie; Miss Myrtle"
+      performer: "Adina Porter"
+      person_id: "1094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Exercise Instructress; First Hairdresser; Second Girl"
+      performer: "Gayton Scott"
+      person_id: "37860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Shapiro; Pedicurist; Sadie"
+      performer: "Cheryl Stern"
+      person_id: "17515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Salesgirl; Girl in Distress; Miss Trimmerback"
+      performer: "Ann Talman"
+      person_id: "5440"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Edith; Nancy Blake"
+      performer: "Jennifer Butt"
+      person_id: "54506"
+      covers: null
+      start: null
+      end: null
+    - character: "Maggie; Miss Trimmerback; Mrs. Wagstaff"
+      performer: "Jane Cronin"
+      person_id: "52525"
+      covers: null
+      start: null
+      end: null
+    - character: "Exercise Instructress; Jane; Miss Shapiro"
+      performer: "Jen Davis"
+      person_id: "54393"
+      covers: null
+      start: null
+      end: null
+    - character: "Sylvia"
+      performer: "Julie Halston"
+      person_id: "61182"
+      covers: null
+      start: null
+      end: null
+    - character: "Crystal Allen"
+      performer: "Roxanna Hope Radja"
+      person_id: "96461"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy; Princess Tamara"
+      performer: "Kelly Mares"
+      person_id: "63093"
+      covers: null
+      start: null
+      end: null
+    - character: "Countess de Lage; Mrs. Morehead"
+      performer: "Barbara Marineau"
+      person_id: "8309"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Fordyce"
+      performer: "Brandy Mitchell"
+      person_id: "12686"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Mary"
+      performer: "Madeline Rogan"
+      person_id: "71359"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucy; Miriam Aarons"
+      performer: "Gayton Scott"
+      person_id: "37860"
+      covers: null
+      start: null
+      end: null
+    - character: "A Nurse; Miss Watts; Olga"
+      performer: "Cheryl Stern"
+      person_id: "17515"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary"
+      performer: "Ann Talman"
+      person_id: "5440"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -240,6 +375,54 @@ people:
       role: "fight director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Elliott"
+      person_id: "98959"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Marie Masters"
+      person_id: "73598"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -280,12 +463,61 @@ people:
       role: "assistant sound designer"
       name: "Tony Smolenski IV"
       person_id: "105969"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Isaac Mizrahi"
+      person_id: "48860"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
+    - department: "design"
+      role: "Hair Design"
+      name: "Jeff Francis"
+      person_id: "54171"
+    - department: "design"
+      role: "Wig Design"
+      name: "Gary Arave"
+      person_id: "37670"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Michael Azzura"
+      person_id: "78431"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Mattie Ullrich"
+      person_id: "76826"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+  producers:
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
     - role: "stage manager"
+      name: "Valerie A Peterson"
+      person_id: "106574"
+    - role: "Production Stage Manager"
+      name: "Peter Hanson"
+      person_id: "89208"
+    - role: "Stage Manager"
       name: "Valerie A Peterson"
       person_id: "106574"
   orchestra: []
@@ -389,11 +621,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -421,7 +650,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2001-11-08 |
-| Previewed from | — |
+| Previewed from | 2001-10-12 |
+| Previews | 32 |
 | Closed | 2002-01-13 |
 | Performances | 77 |
 | Intermissions | 0 |
@@ -437,14 +667,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Fitter; First Girl; Olga | Jennifer Butt |
+| A Nurse; Cigarette Girl; Euphie; Miss Myrtle | Adina Porter |
 | Cigarette Girl | Adina Porter |
 | Countess de Lage | Rue McClanahan |
 | Crystal Allen | Jennifer Tilly |
+| Debutante; Helene; Princess Tamara; Second Hairdresser | Roxanna Hope Radja |
+| Dowager; Mrs. Wagstaff; Second Salesgirl | Barbara Marineau |
 | Edith | Jennifer Coolidge |
 | Exercise Instructress | Gayton Scott |
+| Exercise Instructress; First Hairdresser; Second Girl | Gayton Scott |
 | First Girl | Jennifer Butt |
 | First Model | Jen Davis |
 | First Salesgirl | Ann Talman |
+| First Salesgirl; Girl in Distress; Miss Trimmerback | Ann Talman |
+| First Saleswoman; First Woman; Lucy; Mudmask | Julie Halston |
 | Helene | Roxanna Hope |
 | Jane | Heather Matarazzo |
 | Little Mary | Hallie Kate Eisenberg |
@@ -454,6 +691,8 @@ No pre-Broadway engagement recorded.
 | Miriam Aarons | Lynn Collins |
 | Miss Fordyce | Brandy Mitchell |
 | Miss Fordyce | Jane Cronin |
+| Miss Shapiro; Pedicurist; Sadie | Cheryl Stern |
+| Miss Watts; Second Saleswoman; Second Woman | Susan Bruce |
 | Mrs. Morehead | Mary Louise Wilson |
 | Mrs. Wagstaff | Barbara Marineau |
 | Mudmask | Julie Halston |
@@ -468,7 +707,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Nurse; Miss Watts; Olga | Cheryl Stern | Understudy/Swing |
+| Countess de Lage; Mrs. Morehead | Barbara Marineau | Understudy/Swing |
+| Crystal Allen | Roxanna Hope Radja | Understudy/Swing |
+| Edith; Nancy Blake | Jennifer Butt | Understudy/Swing |
+| Exercise Instructress; Jane; Miss Shapiro | Jen Davis | Understudy/Swing |
+| Little Mary | Madeline Rogan | Understudy/Swing |
+| Lucy; Miriam Aarons | Gayton Scott | Understudy/Swing |
+| Maggie; Miss Trimmerback; Mrs. Wagstaff | Jane Cronin | Understudy/Swing |
+| Mary | Ann Talman | Understudy/Swing |
+| Miss Fordyce | Brandy Mitchell | Understudy/Swing |
+| Peggy; Princess Tamara | Kelly Mares | Understudy/Swing |
+| Sylvia | Julie Halston | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -478,6 +734,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Marie Masters |
+| Director | Scott Elliott |
+| Fight Director | Thomas Schall |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | assistant director | Marie Masters |
 | director | Scott Elliott |
 | fight director | Thomas Schall |
@@ -489,6 +757,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Mattie Ullrich |
+| Assistant Lighting Designer | Jason Lyons |
+| Assistant Scenic Designer | Michael Azzura |
+| Assistant Sound Designer | Tony Smolenski IV |
+| Costume Design | Isaac Mizrahi |
+| Hair Design | Jeff Francis |
+| Lighting Design | Brian MacDevitt |
+| Scenic Design | Derek McLane |
+| Sound Design | Douglas J Cuomo |
+| Wig Design | Gary Arave |
 | assistant costume designer | Mattie Ullrich |
 | assistant lighting designer | Jason Lyons |
 | assistant scenic designer | Michael Azzura |
@@ -504,6 +782,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Jean Haring |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Cindy Valk, Karalee Dawn, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | company manager | Jean Haring |
 | press representative | Boneau  Bryan Brown |
 | roundabout general manager | Sydney Davolos |
@@ -512,6 +796,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter Hanson |
+| Stage Manager | Valerie A Peterson |
 | production stage manager | Peter Hanson |
 | stage manager | Valerie A Peterson |
 
@@ -523,6 +809,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Stephen Gabis |
+| Fight Captain | Valerie A Peterson |
+| Music Arrangements | Douglas J Cuomo |
+| Roundabout Technical Supervisor | Steve Beers |
+| Writer | Clare Boothe Luce |
 | dialect coach | Stephen Gabis |
 | playwright | Clare Boothe Luce |
 | technical supervisor | Steve Beers |
@@ -559,15 +850,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

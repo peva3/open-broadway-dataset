@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-10-08"
   opening: "1991-12-08"
   closing: "1991-12-15"
 counts:
@@ -191,7 +191,144 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Nick Charles"
+      performer: "Barry Bostwick"
+      person_id: "8512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nora Charles"
+      performer: "Joanna Gleason"
+      person_id: "56082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tracy Gardner"
+      performer: "Christine Baranski"
+      person_id: "17891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor Moisa"
+      performer: "Chris Sarandon"
+      person_id: "17769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily Connors"
+      performer: "Debra Monk"
+      person_id: "22741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Josie de+Guzman"
+      person_id: "60408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spider Malloy"
+      performer: "Jeff Brooks"
+      person_id: "54148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yukido"
+      performer: "Thom Sesma"
+      person_id: "104314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Asta"
+      performer: "Riley"
+      person_id: "82485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delli; Waitress"
+      performer: "Kristen Wilson"
+      person_id: "64146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Yvette Lawrence"
+      person_id: "112380"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Nora Charles; Tracy Gardner"
+      performer: "Kay McClelland"
+      person_id: "62860"
+      covers: null
+      start: null
+      end: null
+    - character: "Nick Charles; Victor Moisa"
+      performer: "Richard Muenz"
+      person_id: "92996"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Mark S Hoebee"
+      person_id: "74784"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Cynthia Thole"
+      person_id: "20236"
+      covers: null
+      start: null
+      end: null
+    - character: "Asta"
+      performer: "BJ"
+      person_id: "pbp-bj"
+      covers: null
+      start: null
+      end: null
+    - character: "Edward J. Connors; Spider Malloy"
+      performer: "John Jellison"
+      person_id: "57838"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily Connors; Lorraine Bixby"
+      performer: "Kathy Morath"
+      person_id: "62727"
+      covers: null
+      start: null
+      end: null
+    - character: "Yukido"
+      performer: "Kris Phillips"
+      person_id: "64118"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Wolfe; Max Bernheim"
+      performer: "Hal Robinson"
+      person_id: "42930"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria Valdez"
+      performer: "Kristen Wilson"
+      person_id: "64146"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -215,6 +352,26 @@ people:
       role: "associate musical director"
       name: "Patrick Scott Brady"
       person_id: "87257"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jack Lee"
+      person_id: "50412"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Patrick Brady"
+      person_id: "87151"
+    - department: "music"
+      role: "Dance & Incidental Music"
+      name: "Charles Strouse"
+      person_id: "17016"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Dance & Incidental Music Arrangements"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -227,6 +384,22 @@ people:
       role: "choreographer"
       name: "Tina Paul"
       person_id: "105142"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Tina Paul"
+      person_id: "105142"
+    - department: "direction"
+      role: "Assistant to Director"
+      name: "Tee Scatuorchio"
+      person_id: "pbp-teescatuorchio"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Luis Perez"
+      person_id: "70137"
     - department: "design"
       role: "scenic designer"
       name: "Douglas W Schmidt"
@@ -247,6 +420,30 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Design"
+      name: "Robert DiNiro"
+      person_id: "93984"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Robert DiNiro"
+      person_id: "93984"
   producers:
     - role: "producer (in association with)"
       name: "Charles Suisman"
@@ -254,6 +451,21 @@ people:
     - role: "producer"
       name: "Daryl Roth"
       person_id: "21367"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Charlene Nederlander"
+      person_id: "pbp-charlenenederlander"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
   crew:
     - role: "assistant stage manager"
       name: "Andrew Feigin"
@@ -264,6 +476,15 @@ people:
     - role: "production stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
+    - role: "Production Stage Manager"
+      name: "Robert Bennett"
+      person_id: "93759"
+    - role: "Stage Manager"
+      name: "Maureen F Gibson"
+      person_id: "77067"
+    - role: "Assistant Stage Manager"
+      name: "Andrew Feigin"
+      person_id: "4695"
   orchestra: []
   replacements: []
 box_office:
@@ -344,11 +565,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -387,7 +606,8 @@ The show had a brief run of nine performances on Broadway in 1991, and was remou
 | Field | Value |
 | --- | --- |
 | Opened | 1991-12-08 |
-| Previewed from | — |
+| Previewed from | 1991-10-08 |
+| Previews | unknown |
 | Closed | 1991-12-15 |
 | Performances | 9 |
 | Intermissions | 1 |
@@ -403,7 +623,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Asta | Riley |
+| Delli; Waitress | Kristen Wilson |
 | Edward J. Connors | Kip Niven |
+| Lily Connors | Debra Monk |
 | Lorraine Bixby | Faith Prince |
 | Lt. Wolfe | Michael Lombard |
 | Maria Valdez | Yvette Lawrence |
@@ -412,6 +635,8 @@ No pre-Broadway engagement recorded.
 | Mavis | Kathy Morath |
 | Max Bernheim | Remak Ramsay |
 | Msgr. Flaherty | John Jellison |
+| Nick Charles | Barry Bostwick |
+| Nora Charles | Joanna Gleason |
 | Nora Charles | Kay McClelland |
 | Performer | Thom Sesma |
 | Performer | Chris Sarandon |
@@ -424,19 +649,45 @@ No pre-Broadway engagement recorded.
 | Performer | Michael Lombardi |
 | Performer | Barry Bostwick |
 | Selznick | Hal Robinson |
+| Spider Malloy | Jeff Brooks |
+| Tracy Gardner | Christine Baranski |
+| Unnamed role | Yvette Lawrence |
+| Unnamed role | Josie de+Guzman |
+| Victor Moisa | Chris Sarandon |
 | Victor Moisa | Richard Muenz |
 | Waitress | Kristen Wilson |
+| Yukido | Thom Sesma |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Asta | BJ | Understudy/Swing |
+| Edward J. Connors; Spider Malloy | John Jellison | Understudy/Swing |
+| Lily Connors; Lorraine Bixby | Kathy Morath | Understudy/Swing |
+| Lt. Wolfe; Max Bernheim | Hal Robinson | Understudy/Swing |
+| Maria Valdez | Kristen Wilson | Understudy/Swing |
+| Nick Charles; Victor Moisa | Richard Muenz | Understudy/Swing |
+| Nora Charles; Tracy Gardner | Kay McClelland | Understudy/Swing |
+| Swing | Cynthia Thole | Understudy/Swing |
+| Swing | Mark S Hoebee | Understudy/Swing |
+| Yukido | Kris Phillips | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Musical Director | Patrick Brady |
+| Dance & Incidental Music | Charles Strouse |
+| Dance & Incidental Music Arrangements | Gordon Lowry Harrell |
+| Musical Director | Jack Lee |
+| Orchestrations | Jonathan Tunick |
 | associate musical director | Patrick Scott Brady |
 | composer | Charles Strouse |
 | dance and incidental music arranger | Gordon Lowry Harrell |
@@ -447,6 +698,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Luis Perez |
+| Assistant to Director | Tee Scatuorchio |
+| Choreographer | Tina Paul |
+| Director | Arthur Laurents |
 | assistant choreographer | Luis Perez |
 | choreographer | Tina Paul |
 | director | Arthur Laurents |
@@ -455,6 +710,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Robert DiNiro |
+| Lighting Design | Jules Fisher |
+| Make-Up Design | Robert DiNiro |
+| Scenic Design | Douglas W Schmidt |
+| Sound Design | Peter Fitzgerald |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Jules Fisher |
 | make-up designer | Robert DiNiro |
@@ -465,6 +726,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Robb Lady |
+| General Manager | Ralph Roseman |
+| General Press Representative | Jeffrey Richards |
+| Producer | Charlene Nederlander, Daryl Roth, Elizabeth I McCann, James M Nederlander, Terry Allen Kramer |
 | advertising | Inc. Serino Coyne |
 | casting | Amy Schecter |
 | company manager | Robb Lady |
@@ -477,6 +744,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Andrew Feigin |
+| Production Stage Manager | Robert Bennett |
+| Stage Manager | Maureen F Gibson |
 | assistant stage manager | Andrew Feigin |
 | production stage manager | "i" Robert Bennett |
 | stage manager | Maureen F Gibson |
@@ -489,6 +759,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Animal Trainer | William Berloni Theatrical Animals, Inc. |
+| Based on "The Thin Man" motion pictures owned by | Turner Entertainment Co |
+| Based on characters created by | Dashiell Hammett |
+| Book | Arthur Laurents |
+| Dance Captain | Mark S Hoebee |
+| Lyrics | Richard Maltby Jr. |
+| Music | Charles Strouse |
+| Musical Coordinator | Seymour Red Press |
+| Produced in Association with | Charles Suisman, James Pentecost |
+| Production Supervisor | Janet Beroza |
+| Technical Supervisor | Jeremiah J Harris |
+| Vocal Direction | Jack Lee |
 | bookwriter | Arthur Laurents |
 | dance captain | Mark S Hoebee |
 | musical coordinator | "Red" Seymour Press |
@@ -527,15 +809,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

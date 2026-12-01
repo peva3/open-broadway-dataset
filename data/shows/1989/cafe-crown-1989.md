@@ -184,12 +184,77 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Beggar; Florist; Western Union Messenger"
+      performer: "Sidney Armus"
+      person_id: "100058"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Beggar; Florist; Jacobson; Mendel Polan; Rubin; Western Union Messenger"
+      performer: "Jack Aaron"
+      person_id: "50038"
+      covers: null
+      start: null
+      end: null
+    - character: "Toplitz"
+      performer: "Sidney Armus"
+      person_id: "100058"
+      covers: null
+      start: null
+      end: null
+    - character: "Norma Cole"
+      performer: "Susan Bruce"
+      person_id: "102045"
+      covers: null
+      start: null
+      end: null
+    - character: "Ida Polan; Mrs. Perlman"
+      performer: "Maggie Burke"
+      person_id: "71618"
+      covers: null
+      start: null
+      end: null
+    - character: "David Cole"
+      performer: "George Guidall"
+      person_id: "38825"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Cole"
+      performer: "Tresa Hughes"
+      person_id: "106122"
+      covers: null
+      start: null
+      end: null
+    - character: "George Burton; Lester Freed; Walter"
+      performer: "Jack Kenny"
+      person_id: "50378"
+      covers: null
+      start: null
+      end: null
+    - character: "Kaplan; Lipsky; Looie"
+      performer: "Bernie Passeltiner"
+      person_id: "9793"
+      covers: null
+      start: null
+      end: null
+    - character: "Hymie; Sam"
+      performer: "Maurice Shrog"
+      person_id: "77226"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Martin Charnin"
+      person_id: "75230"
+    - department: "direction"
+      role: "Director"
       name: "Martin Charnin"
       person_id: "75230"
     - department: "design"
@@ -204,6 +269,26 @@ people:
       role: "costume designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -211,6 +296,24 @@ people:
     - role: "producer"
       name: "Arthur Rubin"
       person_id: "7274"
+    - role: "Producer"
+      name: "LeFrak Entertainment"
+      person_id: "pbp-lefrakentertainment"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Francine LeFrak"
+      person_id: "pbp-francinelefrak"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Arthur Rubin"
+      person_id: "7274"
+    - role: "Original Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
   crew:
     - role: "stage manager"
       name: "Lisa Buxbaum"
@@ -218,6 +321,12 @@ people:
     - role: "production stage manager"
       name: "Thomas A Kelly"
       person_id: "104325"
+    - role: "Production Stage Manager"
+      name: "Thomas A Kelly"
+      person_id: "104325"
+    - role: "Stage Manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
   orchestra: []
   replacements: []
 box_office:
@@ -308,11 +417,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -356,6 +463,7 @@ A musical version with the same name premiered in 1964. It had music by Albert H
 | --- | --- |
 | Opened | 1989-02-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1989-03-26 |
 | Performances | 42 |
 | Intermissions | 0 |
@@ -373,6 +481,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anna Cole | Anne Jackson |
 | Beggar | Sidney Armus |
+| Beggar; Florist; Western Union Messenger | Sidney Armus |
 | David Cole | Eli Wallach |
 | George Burton | Walter Bobbie |
 | Hymie | Bob Dishy |
@@ -398,7 +507,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna Cole | Tresa Hughes | Understudy/Swing |
+| Beggar; Florist; Jacobson; Mendel Polan; Rubin; Western Union Messenger | Jack Aaron | Understudy/Swing |
+| David Cole | George Guidall | Understudy/Swing |
+| George Burton; Lester Freed; Walter | Jack Kenny | Understudy/Swing |
+| Hymie; Sam | Maurice Shrog | Understudy/Swing |
+| Ida Polan; Mrs. Perlman | Maggie Burke | Understudy/Swing |
+| Kaplan; Lipsky; Looie | Bernie Passeltiner | Understudy/Swing |
+| Norma Cole | Susan Bruce | Understudy/Swing |
+| Toplitz | Sidney Armus | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -408,12 +531,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Martin Charnin |
 | director | Martin Charnin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Santo Loquasto |
+| Hair Design | Paul Huntley |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Santo Loquasto |
+| Wig Design | Paul Huntley |
 | costume designer | Santo Loquasto |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Richard Nelson |
@@ -422,6 +551,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting | Nancy Piccione, Rosemarie Tichler |
+| General Manager | Joseph Harris, Peter T Kulok |
+| Original Producer | New York Shakespeare Festival |
+| Press Representative | Richard Kornberg &amp; Associates, Shirley+Herz+Associates |
+| Producer | Arthur Rubin, Francine LeFrak, James L Nederlander, James M Nederlander, LeFrak Entertainment |
 | advertising | Lawrence Weiner And Associates |
 | casting | Rosemarie Tichler |
 | general manager | Peter T Kulok |
@@ -433,6 +568,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Thomas A Kelly |
+| Stage Manager | Lisa Buxbaum |
 | production stage manager | Thomas A Kelly |
 | stage manager | Lisa Buxbaum |
 
@@ -444,6 +581,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Sound Consultant | Peter Fitzgerald |
+| Technical Supervisor | Jeremiah Harris Associates |
+| Writer | HS Kraft |
 | production photographer | Martha Swope |
 | sound consultant | Peter Fitzgerald |
 | technical supervisor | Jeremiah Harris Associates |
@@ -488,13 +629,10 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

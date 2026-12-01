@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-03-31"
   opening: "1994-04-05"
   closing: "1995-06-04"
 counts:
-  previews: null
+  previews: 13
   performances: 348
   intermissions: 1
 runtime_minutes: null
@@ -49,12 +49,26 @@ people:
       role: "lighting designer"
       name: "Neil Peter Jampolis"
       person_id: "84161"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bruce D Cameron"
+      person_id: "13148"
   producers:
     - role: "producer"
       name: "Jyll Rosenfeld"
       person_id: "61634"
+    - role: "Producer"
+      name: "Jyll Rosenfeld"
+      person_id: "61634"
   crew:
     - role: "production stage manager"
+      name: "Don Myers"
+      person_id: "24053"
+    - role: "Production Stage Manager"
       name: "Don Myers"
       person_id: "24053"
   orchestra: []
@@ -386,7 +400,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -415,7 +428,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1994-04-05 |
-| Previewed from | — |
+| Previewed from | 1994-03-31 |
+| Previews | 13 |
 | Closed | 1995-06-04 |
 | Performances | 348 |
 | Intermissions | 1 |
@@ -439,6 +453,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -451,6 +469,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Neil Peter Jampolis |
+| Sound Design | Bruce D Cameron |
 | lighting designer | Neil Peter Jampolis |
 | sound designer | Bruce Cameron |
 
@@ -458,6 +478,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Beth Riedmann |
+| General Manager | Joseph Harris |
+| Press Representative | Zarem Inc. |
+| Producer | Jyll Rosenfeld |
 | advertising | Inc. Serino Coyne |
 | company manager | Beth Riedmann |
 | general manager | Joseph Harris |
@@ -468,6 +493,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Don Myers |
 | production stage manager | Don Myers |
 
 ## Orchestra
@@ -478,6 +504,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Cover Art | Al Hirschfeld |
+| Production Design | Neil Peter Jampolis |
+| Technical Supervisor | Harris Production Services |
+| Writer and Creator | Jackie Mason |
 | bookwriter | Jackie Mason |
 | technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -513,7 +543,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-04-25"
   opening: "1975-05-13"
   closing: "1975-08-16"
 counts:
-  previews: null
+  previews: 22
   performances: 108
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1975-05-13"
       end: "1975-08-16"
@@ -142,7 +142,39 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Performer"
+      performer: "David Carroll"
+      person_id: "21604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pamela Peadon"
+      person_id: "86669"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby"
+      performer: "Kevin Daly"
+      person_id: "63624"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby"
+      performer: "Pamela Peadon"
+      person_id: "86669"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby"
+      performer: "David Thomé"
+      person_id: "22343"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -162,6 +194,34 @@ people:
       role: "dance music arranger"
       name: "Luther Henderson"
       person_id: "70250"
+    - department: "music"
+      role: "Musical Director"
+      name: "Buster Davis"
+      person_id: "13598"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Jay Brower"
+      person_id: "53253"
+    - department: "music"
+      role: "Principal Orchestrator"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Buster Davis"
+      person_id: "13598"
     - department: "direction"
       role: "assistant choreographer"
       name: "Arthur Faria"
@@ -174,6 +234,18 @@ people:
       role: "choreographer"
       name: "Donald Saddler"
       person_id: "24365"
+    - department: "direction"
+      role: "Director"
+      name: "Burt Shevelove"
+      person_id: "13562"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Arthur Faria"
+      person_id: "6989"
     - department: "design"
       role: "scenic designer"
       name: "David Jenkins"
@@ -190,6 +262,22 @@ people:
       role: "hair designer"
       name: "Ted Azar"
       person_id: "103171"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ted Azar"
+      person_id: "103171"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -197,6 +285,9 @@ people:
     - role: "producer (in association with)"
       name: "Inc. Worldvision Enterprises"
       person_id: "112123"
+    - role: "Producer"
+      name: "Lester Osterman Productions"
+      person_id: "66857"
   crew:
     - role: "stage manager"
       name: "Bryan Young"
@@ -204,7 +295,23 @@ people:
     - role: "production manager"
       name: "Mortimer Halpern"
       person_id: "81912"
-  orchestra: []
+    - role: "Production Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Bryan Young"
+      person_id: "13320"
+    - role: "Stage Manager"
+      name: "Kevin Daly"
+      person_id: "63624"
+  orchestra:
+    - instrument: "Drums"
+      performer: "Ted Sommer"
+      person_id: "103284"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -235,13 +342,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -259,19 +362,20 @@ sources:
 
 # Rodgers & Hart
 
-*Original musical · opened 13 May 1975 at the Hayes Theatre, New York*
+*Original musical · opened 13 May 1975 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1975-05-13 |
-| Previewed from | — |
+| Previewed from | 1975-04-25 |
+| Previews | 22 |
 | Closed | 1975-08-16 |
 | Performances | 108 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -286,6 +390,7 @@ No pre-Broadway engagement recorded.
 | Performer | Tovah Feldshuh |
 | Performer | Virginia Sandifur |
 | Performer | Wayne Bryan |
+| Performer | David Carroll |
 | Performer | David Thomé |
 | Performer | David James Carroll |
 | Performer | James Brennan |
@@ -298,17 +403,31 @@ No pre-Broadway engagement recorded.
 | Performer | Barbara Andres |
 | Performer | Pamela Peadon |
 | Performer | Rebecca York |
+| Unnamed role | Pamela Peadon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | David Thomé | Understudy/Swing |
+| Standby | Kevin Daly | Understudy/Swing |
+| Standby | Pamela Peadon | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Jim Tyler, Robert Russell Bennett, William David Brohn |
+| Assistant Conductor | Jay Brower |
+| Musical Director | Buster Davis |
+| Principal Orchestrator | Luther Henderson |
+| Vocal Arrangements | Buster Davis |
 | assistant conductor | Jay Brower |
 | dance music arranger | Luther Henderson |
 | musical director | Buster Davis |
@@ -318,6 +437,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Arthur Faria |
+| Choreographer | Donald Saddler |
+| Director | Burt Shevelove |
 | assistant choreographer | Arthur Faria |
 | choreographer | Donald Saddler |
 | director | Burt Shevelove |
@@ -326,6 +448,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stanley Simmons |
+| Hair Design | Ted Azar |
+| Lighting Design | Ken Billington |
+| Scenic Design | David Jenkins |
 | costume designer | Stanley Simmons |
 | hair designer | Ted Azar |
 | lighting designer | Ken Billington |
@@ -335,6 +461,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Casting | Howard Feuer |
+| General Manager | Leonard Soloway |
+| General Press Representative | Seymour Krawitz |
+| Press Assistant | Barbara Carroll |
+| Press Associate | Patricia Krawitz |
+| Producer | Lester Osterman Productions |
 | advertising | Mike Mones |
 | casting | Howard Feuer |
 | general manager | Leonard Soloway |
@@ -348,17 +481,28 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Mortimer V Halpern |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Bryan Young, Kevin Daly |
 | production manager | Mortimer Halpern |
 | stage manager | Bryan Young |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Drums | Ted Sommer |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Conception | John Fearnley, Richard Lewine |
+| Dance Arrangements | Luther Henderson |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
+| Music Contractor | Bernard Berger |
+| Produced in association with | Worldvision Enterprises, Inc. |
 | dance captain | Pamela Peadon |
 | music contractor | Bernard Berger |
 | production assistant | Jeffrey Schissler |
@@ -382,16 +526,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

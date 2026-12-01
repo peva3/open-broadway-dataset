@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1944-06-20"
       end: "1944-06-24"
@@ -136,14 +136,28 @@ people:
       role: "director (staging)"
       name: "Eugene S Bryden"
       person_id: "32433"
+    - department: "direction"
+      role: "Staging"
+      name: "Eugene S Bryden"
+      person_id: "32433"
     - department: "design"
       role: "scenic designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
       name: "Paul Morrison"
       person_id: "87854"
   producers:
     - role: "producer"
       name: "Charles Stewart"
       person_id: "17009"
+    - role: "Producer"
+      name: "Charles Stewart"
+      person_id: "17009"
+    - role: "Producer"
+      name: "Martin Goodman"
+      person_id: "75260"
   crew: []
   orchestra: []
   replacements: []
@@ -201,7 +215,7 @@ sources:
 
 # Love on Leave
 
-*Original play · opened 20 June 1944 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 20 June 1944 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -209,11 +223,12 @@ sources:
 | --- | --- |
 | Opened | 1944-06-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-06-24 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -245,6 +260,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -253,18 +272,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Eugene S Bryden |
 | director (staging) | Eugene S Bryden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Paul Morrison |
 | scenic designer | Paul Morrison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Stewart, Martin Goodman |
 | producer | Charles Stewart |
 
 ## Stage Crew
@@ -279,6 +301,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | A B Sheffrin |
 | playwright | A B Sheffrin |
 
 ## Box Office

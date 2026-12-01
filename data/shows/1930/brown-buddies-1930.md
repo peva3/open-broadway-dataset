@@ -225,6 +225,18 @@ people:
       role: "lyricist"
       name: "Millard Thomas"
       person_id: "79958"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charles L Cooke"
+      person_id: "16590"
+    - department: "music"
+      role: "Orchestration"
+      name: "Joe Jordan"
+      person_id: "56356"
+    - department: "music"
+      role: "Orchestration"
+      name: "Charles L Cooke"
+      person_id: "16590"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Charles Davis"
@@ -233,6 +245,18 @@ people:
       role: "director (staging)"
       name: "Ralph Rose"
       person_id: "91169"
+    - department: "direction"
+      role: "Staging"
+      name: "Ralph Rose"
+      person_id: "91169"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Addison Carey"
+      person_id: "857"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Charles Davis"
+      person_id: "16154"
     - department: "design"
       role: "scenic designer"
       name: "Edward Sundquist"
@@ -241,8 +265,30 @@ people:
       role: "costume designer"
       name: "Ida Bell"
       person_id: "47985"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Theodore Kahn"
+      person_id: "104153"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Sundquist"
+      person_id: "28322"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ida Bell"
+      person_id: "47985"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brooks"
+      person_id: "82660"
   producers:
     - role: "producer"
+      name: "Padrae Inc"
+      person_id: "86552"
+    - role: "Producer"
+      name: "Marty Forkins"
+      person_id: "pbp-martyforkins"
+    - role: "Producer"
       name: "Padrae Inc"
       person_id: "86552"
   crew: []
@@ -318,6 +364,7 @@ Brown Buddies was a musical comedy staged with dancer Bill Bojangles and singer 
 | --- | --- |
 | Opened | 1930-10-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-01-10 |
 | Performances | 111 |
 | Intermissions | 0 |
@@ -365,10 +412,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Charles L Cooke |
+| Orchestration | Charles L Cooke, Joe Jordan |
 | composer | Joe Jordan |
 | lyricist | Millard Thomas |
 | musical director | Charles L Cooke |
@@ -378,6 +431,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Staging | Addison Carey, Charles Davis |
+| Staging | Ralph Rose |
 | choreographer (musical staging) | Charles Davis |
 | director (staging) | Ralph Rose |
 
@@ -385,6 +440,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Brooks, Ida Bell |
+| Scenic Design | Edward Sundquist, Theodore Kahn |
 | costume designer | Ida Bell |
 | scenic designer | Edward Sundquist |
 
@@ -392,6 +449,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Marty Forkins, Padrae Inc |
 | producer | Padrae Inc |
 
 ## Stage Crew
@@ -406,6 +464,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Numbers | Arthur Sizemore, Bob Joffe, Dave Oppenheim, Edward G. Nelson, George A. Little, J Rosamond Johnson, James C. Johnson, Ned Reed, Porter Grainger, Shelton Brooks |
+| Book | Carl Rickman |
+| Lyrics | Millard Thomas |
+| Music | Joe Jordan |
 | bookwriter | Carl Rickman |
 
 ## Box Office

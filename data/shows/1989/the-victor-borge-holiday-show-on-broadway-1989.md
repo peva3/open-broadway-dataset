@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1989-12-05"
-  closing: null
+  closing: "1989-12-10"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Brooks Atkinson Theatre"
       city: "New York"
       start: "1989-12-05"
-      end: null
+      end: "1989-12-10"
       note: null
   pre_broadway:
     flagged: false
@@ -49,6 +49,14 @@ people:
       role: "sound designer"
       name: "Robert Mengel"
       person_id: "94535"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Design"
+      name: "Robert Mengel"
+      person_id: "94535"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -56,8 +64,17 @@ people:
     - role: "assistant to the producer"
       name: "Barbara Dubbs"
       person_id: "8201"
+    - role: "Producer"
+      name: "Music Fair Productions, Inc."
+      person_id: "pbp-musicfairproductionsinc"
   crew:
     - role: "production stage manager"
+      name: "Kevin Hickson"
+      person_id: "63646"
+    - role: "Production Stage Manager"
+      name: "Ronald Borge"
+      person_id: "pbp-ronaldborge"
+    - role: "Production Stage Manager"
       name: "Kevin Hickson"
       person_id: "63646"
   orchestra: []
@@ -95,7 +112,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -124,12 +140,13 @@ sources:
 | --- | --- |
 | Opened | 1989-12-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1989-12-10 |
 | Performances | 7 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Brooks Atkinson Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -147,6 +164,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -159,6 +180,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Marc B Weiss |
+| Sound Design | Robert Mengel |
 | lighting designer | Marc B Weiss |
 | sound designer | Robert Mengel |
 
@@ -166,6 +189,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Tract Advertising |
+| Company Manager | Dana FX Amendola |
+| General Press Representative | Daniel JP Kellachan |
+| Producer | Music Fair Productions, Inc. |
 | advertising | Tract Advertising |
 | assistant to the producer | Barbara Dubbs |
 | company manager | Dana FX Amendola |
@@ -177,6 +204,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Kevin Hickson, Ronald Borge |
 | production stage manager | Kevin Hickson |
 
 ## Orchestra
@@ -187,6 +215,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Victor Borge |
+| Exclusive Representation | Gurtman &amp; Murtha Associates |
+| Tour Manager | Ronald Borge |
 | assistant to mr. borge | Jim Colias |
 | bookwriter | Victor Borge |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -209,7 +240,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

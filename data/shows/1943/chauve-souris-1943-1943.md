@@ -256,6 +256,18 @@ people:
       role: "choreographer"
       name: "Vecheslav Swoboda"
       person_id: "106771"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Michon"
+      person_id: "78984"
+    - department: "direction"
+      role: "Choreography"
+      name: "Boris Romanoff"
+      person_id: "12501"
+    - department: "direction"
+      role: "Choreography"
+      name: "Vecheslav Swoboda"
+      person_id: "106771"
   producers:
     - role: "producer"
       name: "Leon Greanin"
@@ -263,6 +275,12 @@ people:
     - role: "producer (by arrangement with)"
       name: "Nikita Balieff"
       person_id: "81413"
+    - role: "Producer"
+      name: "Leon Greanin"
+      person_id: "66215"
+    - role: "Associated Producer"
+      name: "Nikita Balieff"
+      person_id: "84837"
   crew: []
   orchestra: []
   replacements: []
@@ -328,6 +346,7 @@ sources:
 | --- | --- |
 | Opened | 1943-08-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-08-21 |
 | Performances | 12 |
 | Intermissions | 1 |
@@ -380,6 +399,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -390,6 +413,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Boris Romanoff, Vecheslav Swoboda |
+| Director | Michael Michon |
 | choreographer | Vecheslav Swoboda |
 | director | Michael Michon |
 
@@ -401,6 +426,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Nikita Balieff |
+| Producer | Leon Greanin |
 | producer | Leon Greanin |
 | producer (by arrangement with) | Nikita Balieff |
 
@@ -414,7 +441,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music | Gleb Yellin |
+| Translated Lyrics | Irving Florman |
 
 ## Box Office
 

@@ -205,12 +205,51 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lucy Andree Ransdell"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scott"
+      performer: "Alonzo Bozan"
+      person_id: "4014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bowman Witherspoon"
+      performer: "G Albert Smith"
+      person_id: "37259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Whitfield"
+      performer: "Douglass Watson"
+      person_id: "25774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Duke Williams"
+      person_id: "pbp-dukewilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Director"
       name: "Joshua Logan"
       person_id: "60363"
     - department: "design"
@@ -221,7 +260,25 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+  producers:
+    - role: "Producer"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - role: "Producer"
+      name: "Leland Hayward"
+      person_id: "65886"
   crew:
     - role: "production stage manager"
       name: "Alan Anderson"
@@ -229,8 +286,22 @@ people:
     - role: "stage manager"
       name: "Robert Linden"
       person_id: "94425"
+    - role: "Production Stage Manager"
+      name: "Alan Anderson"
+      person_id: "1747"
+    - role: "Stage Manager"
+      name: "Robert Linden"
+      person_id: "94425"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Betty Jane Siegel"
+      person_id: "pbp-bettyjanesiegel"
+      character: "Child"
+    - role: "Replacement Performer"
+      name: "Peter Fenwick"
+      person_id: "89140"
+      character: "Party Guest"
 box_office:
   source: null
   first_week: null
@@ -292,6 +363,7 @@ sources:
 | --- | --- |
 | Opened | 1950-03-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-09-16 |
 | Performances | 165 |
 | Intermissions | 0 |
@@ -309,6 +381,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Antoinette | Bethel Leslie |
 | Bowman WiTherspoon | G Albert Smith |
+| Bowman Witherspoon | G Albert Smith |
 | Cassie | Georgia Burke |
 | Child | Irene Treadwill |
 | Child | Patsy Carol |
@@ -318,6 +391,7 @@ No pre-Broadway engagement recorded.
 | Henry Arthur Henry | Maurice Ellis |
 | Jacques | Ossie Davis |
 | Lucy Andree Ransdell | "i" Helen Hayes |
+| Lucy Andree Ransdell | Helen Hayes |
 | Martha | Peggy Conklin |
 | Party Guest | Elisa Toca |
 | Party Guest | Ellen Cobb Hill |
@@ -326,10 +400,13 @@ No pre-Broadway engagement recorded.
 | Party Guest | Patricia deCoursey |
 | Party Guest | Bentley Wallace |
 | Peter Whitfield | Douglas Watson |
+| Peter Whitfield | Douglass Watson |
 | Scott | Alonzo Bosan |
+| Scott | Alonzo Bozan |
 | Servant | Williams |
 | Servant | Emory S Richardson |
 | Servant | Reri Grist |
+| Servant | Duke Williams |
 | Solo Singer | Maude Simmons |
 | Yancy Loper | Kent Smith |
 
@@ -339,6 +416,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Child | Betty Jane Siegel | Replacement Performer |
+| Party Guest | Peter Fenwick | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -347,12 +431,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joshua Logan |
 | director | Joshua Logan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Lucinda Ballard |
 | scenic designer | Jo Mielziner |
 
@@ -360,6 +448,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harry Kline |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein, Leo Freedman |
+| Producer | Joshua Logan, Leland Hayward |
 | company manager | Harry Kline |
 | general manager | Herman Bernstein |
 | press representative | Abner D Klipstein |
@@ -368,6 +460,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Alan Anderson |
+| Stage Manager | Robert Linden |
 | production stage manager | Alan Anderson |
 | stage manager | Robert Linden |
 
@@ -379,6 +473,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On "The Cherry Orchard" by | Anton Chekhov |
+| Musical Arrangements | Lehman Engel |
+| Writer | Joshua Logan |
 | assistant to miss ballard | Ellen Freeman |
 | assistant to mr. logan | Joseph Curtis |
 | assistant to mr. mielziner | John Harvey |

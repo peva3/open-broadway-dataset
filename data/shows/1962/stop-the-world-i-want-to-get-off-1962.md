@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-10-02"
   opening: "1962-10-03"
   closing: "1964-02-01"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1962-10-03"
       end: "1964-02-01"
@@ -143,7 +143,74 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Joel Grey"
+      person_id: "56581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kenneth Nelson"
+      person_id: "63410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anya; Evie; Ginnie; Ilse"
+      performer: "Anna Quayle"
+      person_id: "5676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joan Eastman"
+      person_id: "55890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Chorus"
+      performer: "Bonnie Brody"
+      person_id: "12402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Chorus"
+      performer: "Paul Rufo"
+      person_id: "87958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Chorus"
+      performer: "Stephanie Winters"
+      person_id: "101180"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Anya; Evie; Ginnie; Ilse"
+      performer: "Joan Eastman"
+      person_id: "55890"
+      covers: null
+      start: null
+      end: null
+    - character: "Schoolgirl"
+      performer: "Patience Jarvis"
+      person_id: "86896"
+      covers: null
+      start: null
+      end: null
+    - character: "Littlechap"
+      performer: "Kenneth Nelson"
+      person_id: "63410"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -163,6 +230,30 @@ people:
       role: "musical director"
       name: "Milton Rosenstock"
       person_id: "80129"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ian Fraser"
+      person_id: "47915"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Ian Fraser"
+      person_id: "47915"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Dave Lindup"
+      person_id: "pbp-davelindup"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Burt Rhodes"
+      person_id: "13559"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Gordon Langford"
+      person_id: "pbp-gordonlangford"
     - department: "direction"
       role: "director"
       name: "Anthony Newley"
@@ -175,8 +266,28 @@ people:
       role: "choreographer (recreation)"
       name: "Virginia Mason"
       person_id: "107956"
+    - department: "direction"
+      role: "Director"
+      name: "Anthony Newley"
+      person_id: "6222"
+    - department: "direction"
+      role: "Choreographer"
+      name: "John Broome"
+      person_id: "56973"
+    - department: "direction"
+      role: "Choreography Re-staged"
+      name: "Virginia Mason"
+      person_id: "107956"
     - department: "design"
       role: "scenic designer"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
+      role: "Lighting Design"
       name: "Sean Kenny"
       person_id: "99145"
   producers:
@@ -186,6 +297,9 @@ people:
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
   crew:
     - role: "general stage manager"
       name: "Ben Strobach"
@@ -193,8 +307,23 @@ people:
     - role: "stage manager"
       name: "May Muth"
       person_id: "77741"
+    - role: "Stage Manager"
+      name: "Ben Strobach"
+      person_id: "9311"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Alice Borden"
+      person_id: "pbp-aliceborden"
+      character: "Member of the Chorus"
+    - role: "Replacement Performer"
+      name: "Carol Guilford"
+      person_id: "pbp-carolguilford"
+      character: "Member of the Chorus"
+    - role: "Replacement Performer"
+      name: "Joseph Lamberta"
+      person_id: "pbp-josephlamberta"
+      character: "Member of the Chorus; Member of the Chorus"
 box_office:
   source: null
   first_week: null
@@ -299,11 +428,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -328,7 +455,7 @@ sources:
 
 # Stop the World - I Want to Get Off
 
-*Original musical · opened 03 October 1962 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 03 October 1962 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -340,12 +467,13 @@ According to Oscar Levant, the play's title was derived from a graffito.
 | Field | Value |
 | --- | --- |
 | Opened | 1962-10-03 |
-| Previewed from | — |
+| Previewed from | 1962-10-02 |
+| Previews | unknown |
 | Closed | 1964-02-01 |
 | Performances | 555 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -356,6 +484,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Anya; Evie; Ginnie; Ilse | Anna Quayle |
 | Chorus | Stephanie Winters |
 | Chorus | Bonnie Brody |
 | Chorus | Paul Rufo |
@@ -364,25 +493,46 @@ No pre-Broadway engagement recorded.
 | Jane | Jennifer Baker |
 | Littlechap | Anthony Newley |
 | Littlechap | Kenneth Nelson |
+| Member of the Chorus | Stephanie Winters |
 | Member of the Chorus | Sylvia Tysick |
+| Member of the Chorus | Bonnie Brody |
 | Member of the Chorus | Diana Corto |
 | Member of the Chorus | Jo Anne Leeds |
 | Member of the Chorus | Karen Lynn Reed |
 | Member of the Chorus | Mark Hunter |
+| Member of the Chorus | Paul Rufo |
 | Member of the Chorus | Rawley Bates |
 | Schoolgirl | Patience Jarvis |
 | Susan | Susan Baker |
+| Unnamed role | Joan Eastman |
+| Unnamed role | Joel Grey |
+| Unnamed role | Kenneth Nelson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anya; Evie; Ginnie; Ilse | Joan Eastman | Understudy/Swing |
+| Littlechap | Kenneth Nelson | Understudy/Swing |
+| Schoolgirl | Patience Jarvis | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Member of the Chorus | Alice Borden | Replacement Performer |
+| Member of the Chorus | Carol Guilford | Replacement Performer |
+| Member of the Chorus; Member of the Chorus | Joseph Lamberta | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Milton Rosenstock |
+| Musical Supervisor | Ian Fraser |
+| Orchestrator | Burt Rhodes, Dave Lindup, Gordon Langford, Ian Fraser |
 | lyricist | Anthony Newley |
 | musical director | Milton Rosenstock |
 | musical supervisor | Ian Fraser |
@@ -392,6 +542,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | John Broome |
+| Choreography Re-staged | Virginia Mason |
+| Director | Anthony Newley |
 | choreographer | John Broome |
 | choreographer (recreation) | Virginia Mason |
 | director | Anthony Newley |
@@ -400,12 +553,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Sean Kenny |
+| Scenic Design | Sean Kenny |
 | scenic designer | Sean Kenny |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
+| Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | company manager | Vince McKnight |
 | general manager | Jack Schlissel |
@@ -417,6 +577,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Ben Strobach |
 | general stage manager | Ben Strobach |
 | stage manager | May Muth |
 
@@ -428,6 +589,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Anthony Newley, Leslie Bricusse |
+| Lyrics | Anthony Newley, Leslie Bricusse |
+| Music | Anthony Newley, Leslie Bricusse |
+| Produced in Association with | Bernard Delfont |
+| Production Supervisor | Neil C Hartley |
 | production supervisor | Neil Hartley |
 
 ## Box Office
@@ -458,14 +624,13 @@ The show, set against a circus backdrop, focuses on Littlechap from the moment o
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

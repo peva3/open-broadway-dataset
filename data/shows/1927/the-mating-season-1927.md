@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-07-18"
-  closing: null
+  closing: "1927-07-23"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Selwyn Theatre"
       city: "New York"
       start: "1927-07-18"
-      end: null
+      end: "1927-07-23"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pompeia"
+      performer: "Pompeia"
+      person_id: "pbp-pompeia"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,11 +115,18 @@ people:
       role: "director"
       name: "William A Grew"
       person_id: "110152"
+    - department: "direction"
+      role: "Director"
+      name: "William A Grew"
+      person_id: "110152"
   producers:
     - role: "producer (in association with)"
       name: "Dave Chasen"
       person_id: "21394"
     - role: "producer"
+      name: "Lew Cantor"
+      person_id: "66924"
+    - role: "Producer"
       name: "Lew Cantor"
       person_id: "66924"
   crew: []
@@ -150,7 +164,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -201,12 +214,13 @@ Mating Season, an adult-oriented animated sitcom from Nick Kroll, Andrew Goldber
 | --- | --- |
 | Opened | 1927-07-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-07-23 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Selwyn Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -225,6 +239,7 @@ No pre-Broadway engagement recorded.
 | Martha Stratford | Ethel Martin |
 | Okay | Edward T Colebrook |
 | Pompeia | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Pompeia | Pompeia |
 | Violet LaVere | Gladys Feldman |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -232,6 +247,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -241,6 +260,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William A Grew |
 | director | William A Grew |
 
 ## Design
@@ -251,6 +271,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lew Cantor |
 | producer | Lew Cantor |
 | producer (in association with) | Dave Chasen |
 
@@ -266,6 +287,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | Dave Chasen |
+| Writer | William A Grew |
 | playwright | William A Grew |
 
 ## Box Office
@@ -286,7 +309,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -247,6 +247,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gloomy"
+      performer: "Victor R Beecroft"
+      person_id: "107221"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -255,11 +262,22 @@ people:
       role: "director (staging)"
       name: "Gilbert Miller"
       person_id: "40491"
+    - department: "direction"
+      role: "Staging"
+      name: "Gilbert Miller"
+      person_id: "40491"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
       person_id: "44060"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+  producers:
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew: []
   orchestra: []
   replacements: []
@@ -325,6 +343,7 @@ sources:
 | --- | --- |
 | Opened | 1942-02-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-03-07 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -353,6 +372,7 @@ No pre-Broadway engagement recorded.
 | Frenchie | Jean McNally |
 | George | Skelton Knaggs |
 | Gloomy | Victor Beecroft |
+| Gloomy | Victor R Beecroft |
 | Group Captain | Austin Fairman |
 | Joan | Virginia Peine |
 | Judy | Gertrude Musgrove |
@@ -378,6 +398,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -386,17 +410,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gilbert Miller |
 | director (staging) | Gilbert Miller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Harry Horner |
 | scenic designer | Harry Horner |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Gilbert Miller |
 
 ## Stage Crew
 
@@ -410,6 +438,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lesley Storm |
 | playwright | Lesley Storm |
 
 ## Box Office

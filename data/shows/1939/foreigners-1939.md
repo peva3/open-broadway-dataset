@@ -128,6 +128,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jap"
+      performer: "Yoshiwara"
+      person_id: "pbp-yoshiwara"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Italian"
+      performer: "Aristides Carlos de Leon"
+      person_id: "pbp-aristidescarlosdeleon"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,8 +150,16 @@ people:
       role: "director (staging)"
       name: "Reginald Bach"
       person_id: "92018"
+    - department: "direction"
+      role: "Staging"
+      name: "Reginald Bach"
+      person_id: "92018"
     - department: "design"
       role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -147,6 +169,9 @@ people:
     - role: "producer (in association with)"
       name: "Arch Selwyn"
       person_id: "6442"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew: []
   orchestra: []
   replacements: []
@@ -212,6 +237,7 @@ sources:
 | --- | --- |
 | Opened | 1939-12-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-12-09 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -236,7 +262,9 @@ No pre-Broadway engagement recorded.
 | George | Leon Janney |
 | German | George Macready |
 | Irishman | Damian O'Flynn |
+| Italian | Aristides Carlos de Leon |
 | Jap | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Jap | Yoshiwara |
 | Russian | Ivan Triesault |
 | Spaniard | George Beban Jr. |
 | The Girl | Martha Scott |
@@ -248,6 +276,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -256,18 +288,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Reginald Bach |
 | director (staging) | Reginald Bach |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Arch Selwyn |
 
@@ -283,6 +318,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Arch Selwyn |
+| Writer | Frederick Lonsdale |
 | playwright | Frederick Lonsdale |
 
 ## Box Office

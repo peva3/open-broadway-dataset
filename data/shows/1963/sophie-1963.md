@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1963-04-15"
+      end: "1963-04-20"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1963-04-15"
-        end: "1963-04-20"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -268,7 +268,163 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble; Stagehand"
+      performer: "Jordan Bowers"
+      person_id: "59247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Moe"
+      performer: "Douglas Clarke"
+      person_id: "25648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Nora Bayes"
+      performer: "Betty Colby"
+      person_id: "10541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter; Schmidt"
+      performer: "Don Crabtree"
+      person_id: "23931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Reporter; Stage Manager"
+      performer: "John Drew"
+      person_id: "57306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mother"
+      performer: "Janet Gaylord"
+      person_id: "52866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Ensemble"
+      performer: "Eivind Harum"
+      person_id: "28832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Reporter; Sandy"
+      performer: "Richard Hermany"
+      person_id: "92814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Juggler"
+      performer: "Stuart Hodes"
+      person_id: "101836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Policeman"
+      performer: "Nat Horne"
+      person_id: "83725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Stella; Theona"
+      performer: "Diana Hunter"
+      person_id: "23284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mrs. Quive"
+      performer: "Urylee Leonardos"
+      person_id: "106476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Policeman"
+      performer: "Ralph McWilliams"
+      person_id: "91122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ted"
+      performer: "Michael Nestor"
+      person_id: "79010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Girl"
+      performer: "Bella Shalom"
+      person_id: "9051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Queenie"
+      performer: "Maralyn Thoma"
+      person_id: "71969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Emerson; Marcus Loew; Metropole Manager; Mr. Kilby"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chris Brown; Julian Mitchell; Theatre Manager"
+      performer: "Ted Thurston"
+      person_id: "103295"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mama"
+      performer: "Betty Colby"
+      person_id: "10541"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Westphal"
+      performer: "Don Crabtree"
+      person_id: "23931"
+      covers: null
+      start: null
+      end: null
+    - character: "Sophie Tucker"
+      performer: "Florence Hayle"
+      person_id: "34074"
+      covers: null
+      start: null
+      end: null
+    - character: "Mollie"
+      performer: "Urylee Leonardos"
+      person_id: "106476"
+      covers: null
+      start: null
+      end: null
+    - character: "William Morris"
+      performer: "Ted Thurston"
+      person_id: "103295"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -288,6 +444,22 @@ people:
       role: "composer"
       name: "Steve Allen"
       person_id: "101464"
+    - department: "music"
+      role: "Musical Director"
+      name: "Liza Redfield"
+      person_id: "68159"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Arthur Beck"
+      person_id: "pbp-arthurbeck"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Liza Redfield"
+      person_id: "68159"
     - department: "direction"
       role: "choreographer"
       name: "Donald Saddler"
@@ -296,6 +468,14 @@ people:
       role: "director"
       name: "Jack Sydow"
       person_id: "50695"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Sydow"
+      person_id: "50695"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
     - department: "design"
       role: "hair designer"
       name: "Colleen O'Connor"
@@ -308,6 +488,22 @@ people:
       role: "lighting designer"
       name: "Robert Randolph"
       person_id: "94704"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Hair Design"
+      name: "Colleen O'Connor"
+      person_id: "19362"
   producers:
     - role: "producer"
       name: "Hal Grossman"
@@ -318,10 +514,22 @@ people:
     - role: "producer (in association with)"
       name: "Michael Pollack"
       person_id: "79070"
+    - role: "Producer"
+      name: "Len Bedsow"
+      person_id: "65918"
+    - role: "Producer"
+      name: "Hal Grossman"
+      person_id: "42893"
   crew:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Julian Barry"
+      person_id: "61052"
   orchestra: []
   replacements: []
 box_office:
@@ -353,21 +561,16 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -380,7 +583,7 @@ sources:
 
 # Sophie
 
-*Original musical · opened 15 April 1963 at the Winter Garden Theatre, London*
+*Original musical · opened 15 April 1963 at the Winter Garden Theatre, New York*
 
 ## Run
 
@@ -388,26 +591,25 @@ sources:
 | --- | --- |
 | Opened | 1963-04-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-04-20 |
 | Performances | 8 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1963-04-15 | 1963-04-20 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Acrobat | Ted Harum |
+| Acrobat; Ensemble | Eivind Harum |
+| Chris Brown; Julian Mitchell; Theatre Manager | Ted Thurston |
 | Ensemble | Beti Seay |
 | Ensemble | Tim Harum |
 | Ensemble | Urylee Leonardos |
@@ -422,8 +624,23 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Michael Nestor |
 | Ensemble | Nat Horne |
 | Ensemble | Bella Shalom |
+| Ensemble; Girl | Bella Shalom |
+| Ensemble; Juggler | Stuart Hodes |
+| Ensemble; Moe | Douglas Clarke |
+| Ensemble; Mother | Janet Gaylord |
+| Ensemble; Mrs. Quive | Urylee Leonardos |
+| Ensemble; Nora Bayes | Betty Colby |
+| Ensemble; Policeman | Nat Horne |
+| Ensemble; Policeman | Ralph McWilliams |
+| Ensemble; Queenie | Maralyn Thoma |
+| Ensemble; Reporter; Sandy | Richard Hermany |
+| Ensemble; Reporter; Stage Manager | John Drew |
+| Ensemble; Stagehand | Jordan Bowers |
+| Ensemble; Stella; Theona | Diana Hunter |
+| Ensemble; Ted | Michael Nestor |
 | Frank Westphal | Art Lund |
 | Harry Emerson | "ii" David Thomas |
+| Harry Emerson; Marcus Loew; Metropole Manager; Mr. Kilby | David Thomas |
 | Juggler | Stuart Hodes |
 | Mama | Berta Gersten |
 | Mickey Muldoon | Eddie Roll |
@@ -433,6 +650,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Policeman | Ralph McWilliams |
 | Queenie | Maralyn Thoma |
 | Reporter | John Drew |
+| Reporter; Schmidt | Don Crabtree |
 | Sandy | Richard Hermany |
 | Schmidt | Don Crabtree |
 | Sophie Tucker | Libi Staiger |
@@ -446,12 +664,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Frank Westphal | Don Crabtree | Understudy/Swing |
+| Mama | Betty Colby | Understudy/Swing |
+| Mollie | Urylee Leonardos | Understudy/Swing |
+| Sophie Tucker | Florence Hayle | Understudy/Swing |
+| William Morris | Ted Thurston | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Arthur Beck, Sid Ramin |
+| Musical Director | Liza Redfield |
+| Vocal Arrangements | Liza Redfield |
 | composer | Steve Allen |
 | dance music arranger | Genevieve Pitot |
 | musical director | Liza Redfield |
@@ -461,6 +692,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Donald Saddler |
+| Director | Jack Sydow |
 | choreographer | Donald Saddler |
 | director | Jack Sydow |
 
@@ -468,6 +701,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Fred Voelpel |
+| Hair Design | Colleen O'Connor |
+| Lighting Design | Robert Randolph |
+| Scenic Design | Robert Randolph |
 | costume designer | Fred Voelpel |
 | hair designer | Colleen O'Connor |
 | lighting designer | Robert Randolph |
@@ -476,6 +713,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Boris Bernardi |
+| General Press Representative | Marvin Kohn |
+| Producer | Hal Grossman, Len Bedsow |
 | assistant to the producer | James Nygren |
 | company manager | Boris Bernardi |
 | general press representative | Marvin Kohn |
@@ -486,6 +726,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Julian Barry |
 | production stage manager | Mortimer Halpern |
 
 ## Orchestra
@@ -496,6 +738,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the life of | Sophie Tucker |
+| Book | Phillip Pruneau |
+| Dance Arrangements | Genevieve Pitot |
+| Lyrics | Steve Allen |
+| Music | Steve Allen |
+| Music Arrangements | Arthur Beck, Sid Ramin |
+| Produced in Association with | Max Flalkov, Michael Pollack |
 | bookwriter | Phillip Pruneau |
 | source material (based on the life of) | Sophie Tucker |
 
@@ -518,17 +767,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

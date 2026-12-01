@@ -191,6 +191,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "1st Nurse"
+      performer: "Eleanor Gilmore"
+      person_id: "29053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wounded Worker"
+      performer: "Harry J Lessin"
+      person_id: "44088"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,14 +213,25 @@ people:
       role: "director (staging)"
       name: "Harold Bolton"
       person_id: "43220"
+    - department: "direction"
+      role: "Staging"
+      name: "Harold Bolton"
+      person_id: "43220"
     - department: "design"
       role: "scenic designer"
+      name: "George Phillips"
+      person_id: "39244"
+    - department: "design"
+      role: "Scenic Design"
       name: "George Phillips"
       person_id: "39244"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Jewish Theatre Project of the Federal Theatre Project of the WPA"
+      person_id: "pbp-jewishtheatreprojectofthefederaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -279,6 +304,7 @@ Professor Mamlock is a theater play written by Friedrich Wolf in 1933. Portrayin
 | --- | --- |
 | Opened | 1937-04-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1938-07-10 |
 | Performances | 76 |
 | Intermissions | 0 |
@@ -295,6 +321,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Nurse | Eleanor Gillmore |
+| 1st Nurse | Eleanor Gilmore |
 | 1st Storm Trooper | Abe Barso |
 | 2nd Nurse | Mary Adams |
 | 2nd Storm Trooper | Lawrence Clark |
@@ -316,6 +343,7 @@ No pre-Broadway engagement recorded.
 | Prof. Mamlock | Morris Strassberg |
 | Rolf Mamlock | Joseph Anthony |
 | Ruth Mamlock | Mary George |
+| Wounded Worker | Harry J Lessin |
 | Wounded Worker | Harry Lessin |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -323,6 +351,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -332,18 +364,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harold Bolton |
 | director (staging) | Harold Bolton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | George Phillips |
 | scenic designer | George Phillips |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jewish Theatre Project of the Federal Theatre Project of the WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -358,6 +393,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| German Translator | Anne Bromberger |
+| Writer | Friedrich Wolf |
 | playwright | Friedrich Wolf |
 
 ## Box Office

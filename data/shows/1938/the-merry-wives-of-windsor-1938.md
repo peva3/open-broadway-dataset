@@ -275,6 +275,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pistol"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Post"
+      person_id: "111328"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -283,12 +297,26 @@ people:
       role: "director (staging)"
       name: "Robert Henderson"
       person_id: "94239"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Henderson"
+      person_id: "94239"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer"
+      name: "Estelle Winwood"
+      person_id: "31823"
+    - role: "Producer"
+      name: "Robert Henderson"
+      person_id: "94239"
+    - role: "Producer"
       name: "Estelle Winwood"
       person_id: "31823"
   crew: []
@@ -366,6 +394,7 @@ Among literary critics, the play is one of Shakespeare's lesser-regarded works. 
 | --- | --- |
 | Opened | 1938-04-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -408,7 +437,9 @@ No pre-Broadway engagement recorded.
 | Mistress Alice Ford | Joan Storm |
 | Mistress Margaret Page | Estelle Winwood |
 | Nym | Maury Tuckerman |
+| Performer | William Post |
 | Pistol | Le Roi Operti |
+| Pistol | LeRoi Operti |
 | Robin | Buddy Buehler |
 | Rugby | Clifford Heckinger |
 | Shallow | Horace Sinclair |
@@ -423,6 +454,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -431,18 +466,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Henderson |
 | director (staging) | Robert Henderson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Estelle Winwood, Robert Henderson |
 | producer | Estelle Winwood |
 
 ## Stage Crew
@@ -457,6 +495,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

@@ -10,11 +10,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-11-01"
   opening: "1990-11-20"
   closing: "1991-01-20"
 counts:
-  previews: null
+  previews: 18
   performances: 72
   intermissions: 1
 runtime_minutes: null
@@ -283,7 +283,115 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Swing; Lady Mariko"
+      performer: "Lydia Gaston"
+      person_id: "70295"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Ted Hewlett"
+      person_id: "103219"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Victoria Lee"
+      person_id: "107294"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Captain General Ferriera"
+      performer: "Herman Sebek"
+      person_id: "46843"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Buntaro"
+      performer: "Eric YL Chan"
+      person_id: "31290"
+      covers: null
+      start: null
+      end: null
+    - character: "Chimmoko"
+      performer: "Betsy Chang"
+      person_id: "10382"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Toranaga"
+      performer: "Joseph Foronda"
+      person_id: "59596"
+      covers: null
+      start: null
+      end: null
+    - character: "Fujiko; Gyoko; Sazuko"
+      performer: "Deborah Geneviere"
+      person_id: "22681"
+      covers: null
+      start: null
+      end: null
+    - character: "John Blackthorne"
+      performer: "John Herrera"
+      person_id: "57712"
+      covers: null
+      start: null
+      end: null
+    - character: "Sazuko"
+      performer: "Tina Horii"
+      person_id: "105128"
+      covers: null
+      start: null
+      end: null
+    - character: "Gyoko"
+      performer: "Lesli Iishii"
+      person_id: "pbp-lesliiishii"
+      covers: null
+      start: null
+      end: null
+    - character: "Osagi"
+      performer: "Darren Lee"
+      person_id: "21328"
+      covers: null
+      start: null
+      end: null
+    - character: "Father Alvito"
+      performer: "Lee Lobenhofer"
+      person_id: "65655"
+      covers: null
+      start: null
+      end: null
+    - character: "Omi"
+      performer: "Jason Ma"
+      person_id: "pbp-jasonma"
+      covers: null
+      start: null
+      end: null
+    - character: "Fujiko; Kiku"
+      performer: "Kiki Moritsugu"
+      person_id: "63768"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain General Ferriera"
+      performer: "Ron Navarre"
+      person_id: "95660"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Buntaro; Lord Ishido; Omi"
+      performer: "Marc Oka"
+      person_id: "72035"
+      covers: null
+      start: null
+      end: null
+    - character: "Kiku"
+      performer: "Kathy Wilhelm"
+      person_id: "62739"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -311,6 +419,22 @@ people:
       role: "orchestrator (additional orchestrations)"
       name: "Steven Margoshes"
       person_id: "101686"
+    - department: "music"
+      role: "Musical Director"
+      name: "Edward G Robinson"
+      person_id: "27900"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Janet Aycock"
+      person_id: "52829"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "David Cullen"
+      person_id: "21650"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Steve Margoshes"
+      person_id: "101546"
     - department: "direction"
       role: "assistant director"
       name: "J Steven White"
@@ -327,6 +451,26 @@ people:
       role: "choreographer"
       name: "Michael Smuin"
       person_id: "79189"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Smuin"
+      person_id: "79189"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Smuin"
+      person_id: "79189"
+    - department: "direction"
+      role: "Co - Choreographer"
+      name: "Kirk Peterson"
+      person_id: "63932"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "J Steven White"
+      person_id: "49773"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Masahiro Kunii"
+      person_id: "76418"
     - department: "design"
       role: "assistant to the costume designer"
       name: "David C Paulin"
@@ -355,6 +499,46 @@ people:
       role: "sound designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Loren Sherman"
+      person_id: "68543"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Wig Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Special Make-Up Design"
+      name: "Michael Laudati"
+      person_id: "78881"
+    - department: "design"
+      role: "Japanese Costume Design Consultant"
+      name: "Atsuko Degawa"
+      person_id: "pbp-atsukodegawa"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ted Mather"
+      person_id: "103246"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Mark Menard"
+      person_id: "74729"
   producers:
     - role: "producer"
       name: "Haruki Kadokawa"
@@ -362,6 +546,21 @@ people:
     - role: "producer (co-producer)"
       name: "Hiroshi Sugawara"
       person_id: "47091"
+    - role: "Producer"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Producer"
+      name: "James Clavell"
+      person_id: "pbp-jamesclavell"
+    - role: "Producer"
+      name: "Haruki Kadokawa"
+      person_id: "44546"
+    - role: "Co - Producer"
+      name: "Hiroshi Sugawara"
+      person_id: "47091"
+    - role: "Co - Producer"
+      name: "Lloyd Phillips"
+      person_id: "pbp-lloydphillips"
   crew:
     - role: "stage manager"
       name: "Michael Pule"
@@ -369,7 +568,31 @@ people:
     - role: "production stage manager"
       name: "S Randolph Post"
       person_id: "97668"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "S Randolph Post"
+      person_id: "97668"
+    - role: "Stage Manager"
+      name: "Deborah Clelland"
+      person_id: "22671"
+    - role: "Stage Manager"
+      name: "Michael Pule"
+      person_id: "79082"
+    - role: "Stage Manager"
+      name: "Donna A Drake"
+      person_id: "24428"
+  orchestra:
+    - instrument: "John Blackthorne"
+      performer: "Philip Casnoff"
+      person_id: "89686"
+      chair: null
+    - instrument: "Bass"
+      performer: "Douglas Romoff"
+      person_id: "25739"
+      chair: null
+    - instrument: "Keyboard 3"
+      performer: "Myles Chase"
+      person_id: "83101"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -489,12 +712,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -533,7 +752,8 @@ Based on James Clavell's 1975 novel and the 1980 television mini-series of the s
 | Field | Value |
 | --- | --- |
 | Opened | 1990-11-20 |
-| Previewed from | — |
+| Previewed from | 1990-11-01 |
+| Previews | 18 |
 | Closed | 1991-01-20 |
 | Performances | 72 |
 | Intermissions | 1 |
@@ -590,12 +810,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain General Ferriera | Ron Navarre | Understudy/Swing |
+| Chimmoko | Betsy Chang | Understudy/Swing |
+| Father Alvito | Lee Lobenhofer | Understudy/Swing |
+| Fujiko; Gyoko; Sazuko | Deborah Geneviere | Understudy/Swing |
+| Fujiko; Kiku | Kiki Moritsugu | Understudy/Swing |
+| Gyoko | Lesli Iishii | Understudy/Swing |
+| John Blackthorne | John Herrera | Understudy/Swing |
+| Kiku | Kathy Wilhelm | Understudy/Swing |
+| Lord Buntaro | Eric YL Chan | Understudy/Swing |
+| Lord Buntaro; Lord Ishido; Omi | Marc Oka | Understudy/Swing |
+| Lord Toranaga | Joseph Foronda | Understudy/Swing |
+| Omi | Jason Ma | Understudy/Swing |
+| Osagi | Darren Lee | Understudy/Swing |
+| Sazuko | Tina Horii | Understudy/Swing |
+| Swing | Ted Hewlett | Understudy/Swing |
+| Swing | Victoria Lee | Understudy/Swing |
+| Swing; Captain General Ferriera | Herman Sebek | Understudy/Swing |
+| Swing; Lady Mariko | Lydia Gaston | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Steve Margoshes |
+| Associate Conductor | Janet Aycock |
+| Music Orchestrations | David Cullen |
+| Musical Director | Edward G Robinson |
 | associate conductor | Janet Aycock |
 | bookwriter/lyricist | John Driver |
 | composer | Paul Chihara |
@@ -607,6 +854,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | J Steven White |
+| Choreographer | Michael Smuin |
+| Co - Choreographer | Kirk Peterson |
+| Director | Michael Smuin |
+| Fight Director | Masahiro Kunii |
 | assistant director | J Steven White |
 | choreographer | Michael Smuin |
 | choreographer (co-choreographer) | Kirk Peterson |
@@ -616,6 +868,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Ted Mather |
+| Assistant Sound Design | Mark Menard |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Patrik D Moreton |
+| Japanese Costume Design Consultant | Atsuko Degawa |
+| Lighting Design | Natasha Katz |
+| Scenic Design | Loren Sherman |
+| Sound Design | Tony Meola |
+| Special Make-Up Design | Michael Laudati |
+| Wig Design | Patrik D Moreton |
 | assistant to the costume designer | David C Paulin |
 | costume designer | Patricia Zipprodt |
 | hair and wig designer | Patrik D Moreton |
@@ -628,6 +890,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| Casting | Hughes / Moss Casting |
+| Co - Producer | Hiroshi Sugawara, Lloyd Phillips |
+| Company Manager | Robb Lady |
+| General Manager | Joseph Harris |
+| Press Representative | Shirley+Herz+Associates |
+| Producer | Haruki Kadokawa, James Clavell, Joseph Harris |
 | advertising | LeDonne  Wilner |
 | assistant general manager | Kathleen Griffin |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -640,17 +909,67 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | S Randolph Post |
+| Stage Manager | Deborah Clelland, Donna A Drake, Michael Pule |
 | production stage manager | S Randolph Post |
 | stage manager | Michael Pule |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Douglas Romoff |
+| John Blackthorne | Philip Casnoff |
+| Keyboard 3 | Myles Chase |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| A Captured Samurai | Tito Abeleda |
+| A Ninja | Andrew Pacho |
+| An Acolyte | Jason Ma |
+| Assistant Fight Captain | Kenji Nakao |
+| Book | John Driver |
+| Captain General Ferriera | Lee Lobenhofer |
+| Catholic Daimyo | Cholsu Kim, Kenji Nakao, Marc Oka |
+| Chimmoko | Kiki Moritsugu |
+| Co - Dance Captain | Jason Ma, JoAnn M Hunter |
+| Dancer | Alan Ariano, Andrew Pacho, Betsy Chang, Cheri Nakamura, Chi en Telemaque, Cholsu Kim, Darren Lee, Deborah Geneviere, Eric YL Chan, Jason Ma, Jenny Woo, JoAnn M Hunter, John Herrera, Kathy Wilhelm, Kenji Nakao, Kiki Moritsugu, Lee Lobenhofer, Linda Igarashi, Marc Oka, Owen Johnston, Ron Navarre, Tina Horii, Tito Abeleda |
+| Digital Sound Effects | Dan Tramon |
+| Father Alvito | John Herrera |
+| Fight Captain | Eric YL Chan |
+| First Samurai Guard | Darren Lee |
+| Fujiko | Leslie Ishii |
+| Gyoko | Freda Foh Shen |
+| Ishido's General | Jason Ma |
+| Ishido's Head Samurai | Tito Abeleda |
+| Kiku | JoAnn M Hunter |
+| Lady Mariko | June Angela |
+| Lord Buntaro | Joseph Foronda |
+| Lord Ishido | Alan Muraoka |
+| Lord Toranaga | Francis Ruivivar |
+| Lyrics | John Driver |
+| Music | Paul Chihara |
+| Ninja Attacker | Andrew Pacho, Cheri Nakamura, Cholsu Kim, Darren Lee, Jason Ma, Owen Johnston, Ron Navarre, Terry Lehmkuhl, Tito Abeleda |
+| Omi | Eric YL Chan |
+| Osagi | Jason Ma |
+| Osaka Guard | Andrew Pacho, Kenji Nakao |
+| Pieterzoon | Lee Lobenhofer |
+| Production Coordinator | Fred Gallo Jr. |
+| Production Supervisor | Jeremiah J Harris |
+| Red guard of Osaka Castle | Alan Ariano, Marc Oka |
+| Roper | Ron Navarre |
+| Sazuko | Jenny Woo |
+| Second Samurai Guard | Marc Oka |
+| Slattern of the Hovel | Chi en Telemaque, Linda Igarashi, Tina Horii |
+| Sonk | Terry Lehmkuhl |
+| Special Effects | Peter Kunz |
+| Synthesizer Programmer | Andrew Barrett |
+| Taiko Drummer | Jason Ma, Lee Lobenhofer, Leslie Ishii, Marc Oka |
+| Technical Supervisor | Harris Production Services |
+| The Courtier of Osaka | Darren Lee |
+| Third Samurai Guard | Owen Johnston |
 | dance captain (co-dance captain) | "i" Jason Ma |
 | fight captain | Eric Chan |
 | production coordinator | Fred Gallo Jr. |
@@ -697,14 +1016,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

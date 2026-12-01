@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1955-05-23"
       end: "1955-05-28"
@@ -94,8 +94,16 @@ people:
       role: "composer (incidental music)"
       name: "Sol Kaplan"
       person_id: "100470"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Sol Kaplan"
+      person_id: "100470"
     - department: "direction"
       role: "director (staging)"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "direction"
+      role: "Staging"
       name: "Joseph Anthony"
       person_id: "59389"
     - department: "design"
@@ -106,8 +114,26 @@ people:
       role: "lighting designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
+      name: "George Boroff"
+      person_id: "38404"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
+    - role: "Producer"
       name: "George Boroff"
       person_id: "38404"
   crew:
@@ -115,6 +141,9 @@ people:
       name: "James Gelb"
       person_id: "51555"
     - role: "stage manager"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - role: "Stage Manager"
       name: "Theodore Mann"
       person_id: "104166"
   orchestra: []
@@ -195,7 +224,7 @@ sources:
 
 # Once Upon A Tailor
 
-*Original play · opened 23 May 1955 at the Cort Theatre (Broadway), New York*
+*Original play · opened 23 May 1955 at the Cort Theatre, New York*
 
 ## Run
 
@@ -203,11 +232,12 @@ sources:
 | --- | --- |
 | Opened | 1955-05-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-05-28 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -233,22 +263,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Sol Kaplan |
 | composer (incidental music) | Sol Kaplan |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Joseph Anthony |
 | director (staging) | Joseph Anthony |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Morrison |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Boris Aronson |
 | lighting designer | Paul Morrison |
 | scenic designer | Boris Aronson |
 
@@ -256,12 +295,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George Boroff, The Playwrights' Company |
 | producer | George Boroff |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Theodore Mann |
 | production stage manager | James Gelb |
 | stage manager | Theodore Mann |
 
@@ -273,6 +314,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Henry Sherman |
+| Writer | Baruch Lumet |
 | playwright | Baruch Lumet |
 
 ## Box Office

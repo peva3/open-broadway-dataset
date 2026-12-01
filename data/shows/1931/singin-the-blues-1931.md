@@ -338,12 +338,51 @@ people:
       start: null
       end: null
       note: null
+    - character: "Edith; Chorus at the Magnolia Club"
+      performer: "Estelle Bernier"
+      person_id: "31745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Potato-Eyes\" Johnson"
+      performer: "Ashley Cooper"
+      person_id: "pbp-ashleycooper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Sizzles\" Brown"
+      performer: "Maude Russell"
+      person_id: "77015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eubie Blake and His Orchestra"
+      person_id: "pbp-eubieblakeandhisorchestra"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bruce Johnson's Washboard Serenaders"
+      person_id: "pbp-brucejohnsonswashboardserenaders"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestration"
       name: "Robert Russell Bennett"
       person_id: "94763"
     - department: "direction"
@@ -354,6 +393,14 @@ people:
       role: "choreographer"
       name: "Sammy Lee"
       person_id: "98282"
+    - department: "direction"
+      role: "Staging"
+      name: "Bertram Harrison"
+      person_id: "10083"
+    - department: "direction"
+      role: "Choreography"
+      name: "Sammy Lee"
+      person_id: "98282"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -362,8 +409,22 @@ people:
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
+    - role: "Producer"
+      name: "Alex A Aarons"
+      person_id: "2565"
+    - role: "Producer"
       name: "Vinton Freedley"
       person_id: "107518"
   crew: []
@@ -431,6 +492,7 @@ sources:
 | --- | --- |
 | Opened | 1931-09-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-10-24 |
 | Performances | 45 |
 | Intermissions | 1 |
@@ -449,7 +511,9 @@ No pre-Broadway engagement recorded.
 | "Bad Alley" Joe | John Sims |
 | "Knuckles" Lincoln | Mantan Moreland |
 | "Potato-Eyes" Johnson | "i" Ashley Cooper |
+| "Potato-Eyes" Johnson | Ashley Cooper |
 | "Sizzles" Brown | Maud Russell |
+| "Sizzles" Brown | Maude Russell |
 | "Whitey" Henderson | Millard Mitchell |
 | A Singer | Susaye Brown |
 | Chorus at the Magnolia Club | Susan Whaley |
@@ -473,6 +537,7 @@ No pre-Broadway engagement recorded.
 | Dave Crocker | Jack Carter |
 | Dooley | James Young |
 | Eddie | Shirley Jordon |
+| Edith; Chorus at the Magnolia Club | Estelle Bernier |
 | Elise Joyce | Fredi Washington |
 | Jack Wilson | Percy Verwayne |
 | Jay | S W Warren |
@@ -482,6 +547,8 @@ No pre-Broadway engagement recorded.
 | Performer | Wen Talbert's Choir |
 | Performer | Four Flash Devils |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Bruce Johnson's Washboard Serenaders |
+| Performer | Eubie Blake and His Orchestra |
 | Rocky | Johnny Reid |
 | Sam Mason | Ralph Theodore |
 | Sid | Percy Wade |
@@ -497,16 +564,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Orchestration | Robert Russell Bennett |
 | orchestrator | Robert Russell Bennett |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreography | Sammy Lee |
+| Staging | Bertram Harrison |
 | choreographer | Sammy Lee |
 | director (staging) | Bertram Harrison |
 
@@ -514,6 +588,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kiviette |
+| Scenic Design | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
@@ -521,6 +597,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Alex A Aarons, Vinton Freedley |
 | producer | Vinton Freedley |
 
 ## Stage Crew
@@ -535,6 +612,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Dorothy Fields, Harold Adamson |
+| Music | Burton Lane, Jimmy McHugh |
+| Writer | John McGowan |
 | bookwriter | Jack McGowan |
 
 ## Box Office

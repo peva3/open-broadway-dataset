@@ -156,6 +156,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Butterworth"
+      performer: "Joseph F Sweeney"
+      person_id: "59585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patullo"
+      performer: "Pat Harrington Sr."
+      person_id: "86804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Scott"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,12 +185,27 @@ people:
       role: "director (staging)"
       name: "Charles MacArthur"
       person_id: "16673"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles MacArthur"
+      person_id: "16673"
+    - department: "direction"
+      role: "Staging"
+      name: "Lewis Allen"
+      person_id: "66985"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
   producers:
     - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
   crew: []
@@ -248,6 +284,7 @@ The play was filmed as Perfect Strangers in 1950.
 | --- | --- |
 | Opened | 1939-10-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-01-13 |
 | Performances | 105 |
 | Intermissions | 0 |
@@ -264,17 +301,20 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Bailiff | Harry Antrim |
+| Butterworth | Joseph F Sweeney |
 | Butterworth | Joseph Sweeney |
 | Campbell | Philip Merivale |
 | George | Guy Moneypenny |
 | Herz | Martin Wolfson |
 | Hutchinson | Donald MacKenzie |
 | Miss Scott | "i" Helen Hayes |
+| Miss Scott | Helen Hayes |
 | Mrs. Bradford | Evelyn Varden |
 | Mrs. Moore | Jacqueline Paige |
 | Mrs. Rudd | Connie Gilchrist |
 | Mrs. Wolfe | Edna West |
 | Patullo | Pat Harrington |
+| Patullo | Pat Harrington Sr. |
 | Pettijohn | George Watson |
 | Purdey | Frank Conlan |
 | Reynolds | Robert Keith |
@@ -288,6 +328,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -296,18 +340,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles MacArthur, Lewis Allen |
 | director (staging) | Charles MacArthur |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Gilbert Miller |
 | producer | Gilbert Miller |
 
 ## Stage Crew
@@ -322,6 +369,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From a Play | Ladislaus Bush Fekete |
+| Writer | Ben Hecht, Charles MacArthur |
 | playwright | Charles MacArthur |
 
 ## Box Office

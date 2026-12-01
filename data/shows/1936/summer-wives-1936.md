@@ -303,6 +303,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fred Bernard"
+      performer: "Milton Douglas"
+      person_id: "82783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Francisco Torres"
+      person_id: "35122"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -315,16 +329,34 @@ people:
       role: "conductor"
       name: "Sid Sayre"
       person_id: "100042"
+    - department: "music"
+      role: "Conductor"
+      name: "Sid Sayre"
+      person_id: "100042"
     - department: "direction"
       role: "director (staging)"
+      name: "Ira Hards"
+      person_id: "48355"
+    - department: "direction"
+      role: "Staging"
       name: "Ira Hards"
       person_id: "48355"
     - department: "design"
       role: "scenic designer"
       name: "Mabel Buell Studio"
       person_id: "70939"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Buell Scenic Studio"
+      person_id: "13452"
   producers:
     - role: "producer"
+      name: "D F Wolfson"
+      person_id: "20321"
+    - role: "Producer"
+      name: "Jack Linder"
+      person_id: "50424"
+    - role: "Producer"
       name: "D F Wolfson"
       person_id: "20321"
   crew: []
@@ -392,6 +424,7 @@ sources:
 | --- | --- |
 | Opened | 1936-04-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1936-04-18 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -414,6 +447,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Bertha Mack |
 | Ensemble | William B Newgard |
 | Ensemble | Debby Dare |
+| Ensemble | Francisco Torres |
 | Ensemble | Freya Schorr |
 | Ensemble | Alma Ross |
 | Ensemble | Herbert Ritter Lynne |
@@ -427,6 +461,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robert Turner |
 | Ensemble | Roslyn Kay |
 | Ensemble | Saul Daniel |
+| Fred Bernard | Milton Douglas |
 | Fred Bernard | Milton Douglas |
 | Gertie | Linda Lee Hill |
 | Helen La Mott | Miriam Battista |
@@ -453,10 +488,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Sid Sayre |
 | composer | Sam Morrison |
 | conductor | Sid Sayre |
 
@@ -464,18 +504,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ira Hards |
 | director (staging) | Ira Hards |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Buell Scenic Studio |
 | scenic designer | Mabel Buell Studio |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | D F Wolfson, Jack Linder |
 | producer | D F Wolfson |
 
 ## Stage Crew
@@ -490,6 +533,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Dolph Singer |
+| Lyrics ("Us on a Bus") | Tot Seymour |
+| Music | Sam Morrison |
+| Music ("Us on a Bus") | Vee Lawnhurst |
+| Writer | Dolph Singer, Mark Linder |
 | playwright | Dolph Singer |
 
 ## Box Office

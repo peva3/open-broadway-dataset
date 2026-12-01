@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-02-20"
-  closing: null
+  closing: "1929-05-01"
 counts:
   previews: null
   performances: 93
@@ -22,7 +22,7 @@ venues:
     - name: "Apollo Theatre"
       city: "New York"
       start: "1929-02-20"
-      end: null
+      end: "1929-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -443,6 +443,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Officer Sam"
+      performer: "Nat Cash"
+      person_id: "83711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kid Vamp"
+      performer: "Ernest R Whitman"
+      person_id: "31565"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -451,8 +465,15 @@ people:
       role: "director (staging)"
       name: "Chester Erskin"
       person_id: "17538"
+    - department: "direction"
+      role: "Staging"
+      name: "Chester Erskin"
+      person_id: "17538"
   producers:
     - role: "producer"
+      name: "Edward A Blatt"
+      person_id: "27635"
+    - role: "Producer"
       name: "Edward A Blatt"
       person_id: "27635"
   crew: []
@@ -491,7 +512,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -521,12 +541,13 @@ sources:
 | --- | --- |
 | Opened | 1929-02-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-05-01 |
 | Performances | 93 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Apollo Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -587,9 +608,11 @@ No pre-Broadway engagement recorded.
 | Ippy Jones | Hillis Walters |
 | Jasper Williams | Emory S Richardson |
 | Jimmie | Hemsley Winfield |
+| Kid Vamp | Ernest R Whitman |
 | Ma Williams | Inez Clough |
 | Mary Lou | Carmen Marshall |
 | Mazie Williams | Elise Thomas |
+| Officer Sam | Nat Cash |
 | Pa Williams | Lew Payton |
 | Roy Crowe | Billy Andrews |
 | Roy Crowe | Frank Badham |
@@ -602,6 +625,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -610,6 +637,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Chester Erskin |
 | director (staging) | Chester Erskin |
 
 ## Design
@@ -620,6 +648,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Edward A Blatt |
 | producer | Edward A Blatt |
 
 ## Stage Crew
@@ -634,6 +663,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Wallace Thurman, William Jourdan Rapp |
 | playwright | Wallace Thurman |
 
 ## Box Office
@@ -654,7 +684,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

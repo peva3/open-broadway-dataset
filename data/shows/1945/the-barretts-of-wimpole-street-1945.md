@@ -135,6 +135,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Henry Bevan; Henry Moulton-Barrett"
+      performer: "Roger Stearns"
+      person_id: "95466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter King"
+      person_id: "89270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stanley Parlan"
+      person_id: "100929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flush"
+      performer: "Flush"
+      person_id: "pbp-flush"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,16 +171,34 @@ people:
       role: "director"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "costume designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
     - role: "producer"
       name: "Katharine Cornell"
       person_id: "62156"
+    - role: "Producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
   crew:
     - role: "stage manager"
+      name: "Elaine Perry"
+      person_id: "28916"
+    - role: "Stage Manager"
       name: "Elaine Perry"
       person_id: "28916"
   orchestra: []
@@ -226,6 +272,7 @@ The play caused some protests from the descendants of one of the central charact
 | --- | --- |
 | Opened | 1945-03-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-06-09 |
 | Performances | 88 |
 | Intermissions | 0 |
@@ -250,11 +297,15 @@ No pre-Broadway engagement recorded.
 | Doctor Ford-Waterlow | Ivan Simpson |
 | Edward Moulton-Barrett | McKay Morris |
 | Elizabeth Barrett Moulton-Barrett | Katharine Cornell |
+| Flush | Flush |
 | George Moulton-Barrett | Keinert Wolff |
 | Henrietta Moulton-Barrett | Emily Lawrence |
+| Henry Bevan; Henry Moulton-Barrett | Roger Stearns |
 | Henry Moulton-Barrett | Roger Stearns |
 | Octavius Moulton-Barrett | Erik Martin |
 | Robert Browning | Brian Aherne |
+| Unnamed role | Stanley Parlan |
+| Unnamed role | Peter King |
 | Wilson | Brenda Forbes |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -262,6 +313,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -271,18 +326,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | director | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William G Tisdale |
+| General Manager | Gertrude Macy |
+| Press Representative | Regina Crewe, William Fields |
+| Producer | Katharine Cornell |
 | company manager | William Tisdale |
 | general manager | Gertrude Macy |
 | press representative | William Fields |
@@ -292,6 +354,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Elaine Perry |
 | stage manager | Elaine Perry |
 
 ## Orchestra
@@ -302,6 +365,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Rudolf Besier |
 | playwright | Rudolf Besier |
 | theatre owner / operator | Barrymore Theatre Corporation |
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-03-29"
   opening: "2004-04-29"
   closing: "2005-01-01"
 counts:
-  previews: null
+  previews: 30
   performances: 284
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "2004-04-29"
       end: "2005-01-01"
@@ -352,7 +352,259 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Tamyra Gray"
+      person_id: "pbp-tamyragray"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Yolande Bavan"
+      person_id: "112298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anjali Bhimani"
+      person_id: "5174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Munna [Alternate]"
+      performer: "Tanvir Gopal"
+      person_id: "103054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Munna [Alternate]"
+      performer: "Neil Jay Shastri"
+      person_id: "84134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Shaheen"
+      performer: "Jolly Abraham"
+      person_id: "59004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ram"
+      performer: "Mueen Jahan Ahmad"
+      person_id: "82867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Movie Shanti"
+      performer: "Anjali Bhimani"
+      person_id: "5174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hard Hat; Policeman; Wedding Qawali Singer"
+      performer: "Gabriel Burrafato"
+      person_id: "37428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hard Hat"
+      performer: "Suresh John"
+      person_id: "102017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Wedding Qawali Singer"
+      performer: "Ian Jutsun"
+      person_id: "47925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Salim"
+      performer: "Aalok Mehta"
+      person_id: "455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Eunuch"
+      performer: "Ron Nahass"
+      person_id: "95658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Movie Akaash; Pageant Announcer; Policeman; Wedding Qawali Singer"
+      performer: "Zahf Paroo"
+      person_id: "112494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Eunuch"
+      performer: "Bobby Pestka"
+      person_id: "12320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Kitty DaSouza"
+      performer: "Sarah Ripard"
+      person_id: "98791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Eunuch; Movie Sweetie"
+      performer: "Darryl Semira"
+      person_id: "21349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Eunuch"
+      performer: "Kirk Torigoe"
+      person_id: "63933"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Rommy Sandhu"
+      person_id: "95588"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Lisa Stevens"
+      person_id: "68058"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "JR Whittington"
+      person_id: "49986"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Nicole Winhoffer"
+      person_id: "84800"
+      covers: null
+      start: null
+      end: null
+    - character: "Rani"
+      performer: "Jolly Abraham"
+      person_id: "59004"
+      covers: null
+      start: null
+      end: null
+    - character: "Madan"
+      performer: "Mueen Jahan Ahmad"
+      person_id: "82867"
+      covers: null
+      start: null
+      end: null
+    - character: "Akaash"
+      performer: "Aaron J Albano"
+      person_id: "481"
+      covers: null
+      start: null
+      end: null
+    - character: "Rani; Shanti"
+      performer: "Anjali Bhimani"
+      person_id: "5174"
+      covers: null
+      start: null
+      end: null
+    - character: "Sweetie"
+      performer: "Shane Bland"
+      person_id: "99471"
+      covers: null
+      start: null
+      end: null
+    - character: "Vikram"
+      performer: "Gabriel Burrafato"
+      person_id: "37428"
+      covers: null
+      start: null
+      end: null
+    - character: "Priya"
+      performer: "Sheetal Gandhi"
+      person_id: "99609"
+      covers: null
+      start: null
+      end: null
+    - character: "Priya"
+      performer: "Krystal Kiran Garib"
+      person_id: "64198"
+      covers: null
+      start: null
+      end: null
+    - character: "Munna"
+      performer: "Tanvir Gopal"
+      person_id: "103054"
+      covers: null
+      start: null
+      end: null
+    - character: "Madan"
+      performer: "Suresh John"
+      person_id: "102017"
+      covers: null
+      start: null
+      end: null
+    - character: "Madan"
+      performer: "Ian Jutsun"
+      person_id: "47925"
+      covers: null
+      start: null
+      end: null
+    - character: "Priya"
+      performer: "Michelle Nigalan"
+      person_id: "79440"
+      covers: null
+      start: null
+      end: null
+    - character: "Akaash; Vikram"
+      performer: "Zahf Paroo"
+      person_id: "112494"
+      covers: null
+      start: null
+      end: null
+    - character: "Akaash"
+      performer: "Danny Pathan"
+      person_id: "21197"
+      covers: null
+      start: null
+      end: null
+    - character: "Rani; Shanti"
+      performer: "Sarah Ripard"
+      person_id: "98791"
+      covers: null
+      start: null
+      end: null
+    - character: "Sweetie"
+      performer: "Darryl Semira"
+      person_id: "21349"
+      covers: null
+      start: null
+      end: null
+    - character: "Munna"
+      performer: "Neil Jay Shastri"
+      person_id: "84134"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -376,6 +628,30 @@ people:
       role: "musical supervisor"
       name: "Paul Bogaev"
       person_id: "87468"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jim Abbott"
+      person_id: "55429"
+    - department: "music"
+      role: "Conductor"
+      name: "Jim Abbott"
+      person_id: "55429"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Dan Riddle"
+      person_id: "20735"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Paul Bogaev"
+      person_id: "87468"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Paul Bogaev"
+      person_id: "87468"
+    - department: "music"
+      role: "Vocal and Incidental Music Arrangements"
+      name: "Paul Bogaev"
+      person_id: "87468"
     - department: "direction"
       role: "fight director"
       name: "J Steven White"
@@ -392,6 +668,42 @@ people:
       role: "director"
       name: "Steven Pimlott"
       person_id: "101698"
+    - department: "direction"
+      role: "Director"
+      name: "Steven Pimlott"
+      person_id: "101698"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Anthony Van+Laast"
+      person_id: "6275"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Farah Khan"
+      person_id: "pbp-farahkhan"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Thomas Caruso"
+      person_id: "104391"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Lucy Skilbeck"
+      person_id: "70057"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Lisa Stevens"
+      person_id: "68058"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Nichola Treherne"
+      person_id: "84528"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Geeta Kapur"
+      person_id: "37871"
+    - department: "direction"
+      role: "Fight Director"
+      name: "J Steven White"
+      person_id: "49773"
     - department: "design"
       role: "make-up designer"
       name: "Bruce Dean"
@@ -440,6 +752,70 @@ people:
       role: "assistant scenic designer"
       name: "Rachel Nemec"
       person_id: "90860"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mick Potter"
+      person_id: "79472"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Bruce Dean"
+      person_id: "13151"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "MAC Cosmetics"
+      person_id: "70888"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Irene Bohan"
+      person_id: "48397"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "John Gibson"
+      person_id: "57550"
+    - department: "design"
+      role: "Make-Up Supervisor"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Luke Cantarella"
+      person_id: "70161"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Jeremy Lee"
+      person_id: "54741"
   producers:
     - role: "producer (original producer)"
       name: "Andrew Lloyd+Webber"
@@ -456,6 +832,33 @@ people:
     - role: "executive producer"
       name: "WaxWill Theatrical Division"
       person_id: "109580"
+    - role: "Original Producer"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - role: "Producer"
+      name: "Waxman Williams Entertainment"
+      person_id: "pbp-waxmanwilliamsentertainment"
+    - role: "Producer"
+      name: "TGA Entertainment"
+      person_id: "pbp-tgaentertainment"
+    - role: "Associate Producer"
+      name: "Sudhir Vaishnav"
+      person_id: "101897"
+    - role: "Associate Producer"
+      name: "Alexander Fraser"
+      person_id: "2620"
+    - role: "Associate Producer"
+      name: "Ken Denison"
+      person_id: "pbp-kendenison"
+    - role: "Associate Producer"
+      name: "The Entertainment Partnership"
+      person_id: "pbp-theentertainmentpartnership"
+    - role: "Executive Producer"
+      name: "WaxWill Theatrical Division"
+      person_id: "109580"
+    - role: "Original London Production Producer"
+      name: "LW Entertainment"
+      person_id: "pbp-lwentertainment"
   crew:
     - role: "production stage manager"
       name: "Bonnie L Becker"
@@ -466,6 +869,18 @@ people:
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Production Stage Manager"
+      name: "Bonnie L Becker"
+      person_id: "12426"
+    - role: "First Assistant Stage Manager"
+      name: "J Philip Bassett"
+      person_id: "49691"
+    - role: "Second Assistant Stage Manager"
+      name: "Charles Underhill"
+      person_id: "17069"
   orchestra:
     - instrument: "flute"
       performer: "Anders Bostrom"
@@ -499,7 +914,103 @@ people:
       performer: "Roger Shell"
       person_id: "95462"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Dan Riddle"
+      person_id: "20735"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+    - instrument: "Bass"
+      performer: "Randy Landau"
+      person_id: "91378"
+      chair: null
+    - instrument: "Cello"
+      performer: "Roger Shell"
+      person_id: "95462"
+      chair: null
+    - instrument: "Cello"
+      performer: "Ted Mook"
+      person_id: "103252"
+      chair: null
+    - instrument: "Drums"
+      performer: "Raymond Grappone"
+      person_id: "91709"
+      chair: null
+    - instrument: "Flute"
+      performer: "Anders Bostrom"
+      person_id: "4500"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Ann Gerschefski"
+      person_id: "5278"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Adam Ben David"
+      person_id: "756"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "Onstage Percussion"
+      performer: "David Sharma"
+      person_id: "pbp-davidsharma"
+      chair: null
+    - instrument: "Onstage Percussion"
+      performer: "Deep Singh"
+      person_id: "pbp-deepsingh"
+      chair: null
+    - instrument: "Viola"
+      performer: "Arthur Dibble"
+      person_id: "6953"
+      chair: null
+    - instrument: "Viola"
+      performer: "Liuh Wen Ting"
+      person_id: "68115"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sean Carney"
+      person_id: "99117"
+      chair: null
+    - instrument: "Violin"
+      performer: "Nina Evtuhov"
+      person_id: "pbp-ninaevtuhov"
+      chair: null
+    - instrument: "Violin"
+      performer: "Pauline Kim"
+      person_id: "pbp-paulinekim"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ming Yeh"
+      person_id: "80253"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Sean MacLaughlin"
+      person_id: "99147"
+      character: "Chaiyya Chaiyya Soloist; Ensemble; Hard Hat; Policeman; Wedding Qawali Singer; Vikram"
+    - role: "Replacement Performer"
+      name: "Wilson Mendieta"
+      person_id: "111889"
+      character: "Ensemble; Movie Akaash; Policeman; Wedding Qawali Singer"
+    - role: "Replacement Performer"
+      name: "Gina Philistine"
+      person_id: "40598"
+      character: "Ensemble; Movie Shanti"
+    - role: "Replacement Performer"
+      name: "Natasha Tabandera"
+      person_id: "pbp-natashatabandera"
+      character: "Ensemble; Priya"
+    - role: "Replacement Performer"
+      name: "Rommy Sandhu"
+      person_id: "95588"
+      character: "Lament Singer; Wedding Qawali Singer"
+    - role: "Replacement Performer"
+      name: "Miriam Laube"
+      person_id: "80414"
+      character: "Mumtinaz"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2004-04-04"
@@ -773,11 +1284,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -803,7 +1311,7 @@ sources:
 
 # Bombay Dreams
 
-*Original musical · opened 29 April 2004 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 29 April 2004 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -814,12 +1322,13 @@ Bombay Dreams is a Bollywood-themed musical theatre play, with music by A. R. Ra
 | Field | Value |
 | --- | --- |
 | Opened | 2004-04-29 |
-| Previewed from | — |
+| Previewed from | 2004-03-29 |
+| Previews | 30 |
 | Closed | 2005-01-01 |
 | Performances | 284 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -859,6 +1368,19 @@ No pre-Broadway engagement recorded.
 | Ensemble | Shane Bland |
 | Ensemble | Sheetal Gandhi |
 | Ensemble | Sheetal Ghandi |
+| Ensemble; Eunuch | Bobby Pestka |
+| Ensemble; Eunuch | Kirk Torigoe |
+| Ensemble; Eunuch | Ron Nahass |
+| Ensemble; Eunuch; Movie Sweetie | Darryl Semira |
+| Ensemble; Hard Hat | Suresh John |
+| Ensemble; Hard Hat; Policeman; Wedding Qawali Singer | Gabriel Burrafato |
+| Ensemble; Kitty DaSouza | Sarah Ripard |
+| Ensemble; Movie Akaash; Pageant Announcer; Policeman; Wedding Qawali Singer | Zahf Paroo |
+| Ensemble; Movie Shanti | Anjali Bhimani |
+| Ensemble; Ram | Mueen Jahan Ahmad |
+| Ensemble; Salim | Aalok Mehta |
+| Ensemble; Shaheen | Jolly Abraham |
+| Ensemble; Wedding Qawali Singer | Ian Jutsun |
 | Eunuch | Bobby Pestka |
 | Eunuch | Darryl Semira |
 | Eunuch | Kirk Torigoe |
@@ -868,6 +1390,8 @@ No pre-Broadway engagement recorded.
 | Movie Akaash | Zahf Paroo |
 | Munna | Tanvir Gopal |
 | Munna | Neil Jay Shastri |
+| Munna [Alternate] | Tanvir Gopal |
+| Munna [Alternate] | Neil Jay Shastri |
 | Performer | JR Whittington |
 | Performer | Rommy Sandhu |
 | Priya | Anisha Nagarajan |
@@ -875,18 +1399,60 @@ No pre-Broadway engagement recorded.
 | Salim | Aalok Mehta |
 | Shanti | Madhur Jaffrey |
 | Sweetie | Sriram Ganesan |
+| Unnamed role | Yolande Bavan |
+| Unnamed role | Anjali Bhimani |
+| Unnamed role | Tamyra Gray |
 | Vikram | Deep Katdare |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Akaash | Danny Pathan | Understudy/Swing |
+| Akaash | Aaron J Albano | Understudy/Swing |
+| Akaash; Vikram | Zahf Paroo | Understudy/Swing |
+| Madan | Suresh John | Understudy/Swing |
+| Madan | Ian Jutsun | Understudy/Swing |
+| Madan | Mueen Jahan Ahmad | Understudy/Swing |
+| Munna | Tanvir Gopal | Understudy/Swing |
+| Munna | Neil Jay Shastri | Understudy/Swing |
+| Priya | Krystal Kiran Garib | Understudy/Swing |
+| Priya | Michelle Nigalan | Understudy/Swing |
+| Priya | Sheetal Gandhi | Understudy/Swing |
+| Rani | Jolly Abraham | Understudy/Swing |
+| Rani; Shanti | Anjali Bhimani | Understudy/Swing |
+| Rani; Shanti | Sarah Ripard | Understudy/Swing |
+| Sweetie | Darryl Semira | Understudy/Swing |
+| Sweetie | Shane Bland | Understudy/Swing |
+| Swing | JR Whittington | Understudy/Swing |
+| Swing | Lisa Stevens | Understudy/Swing |
+| Swing | Nicole Winhoffer | Understudy/Swing |
+| Swing | Rommy Sandhu | Understudy/Swing |
+| Vikram | Gabriel Burrafato | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chaiyya Chaiyya Soloist; Ensemble; Hard Hat; Policeman; Wedding Qawali Singer; Vikram | Sean MacLaughlin | Replacement Performer |
+| Ensemble; Movie Akaash; Policeman; Wedding Qawali Singer | Wilson Mendieta | Replacement Performer |
+| Ensemble; Movie Shanti | Gina Philistine | Replacement Performer |
+| Ensemble; Priya | Natasha Tabandera | Replacement Performer |
+| Lament Singer; Wedding Qawali Singer | Rommy Sandhu | Replacement Performer |
+| Mumtinaz | Miriam Laube | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Dan Riddle |
+| Conductor | Jim Abbott |
+| Music Orchestrations | Paul Bogaev |
+| Musical Director | Jim Abbott |
+| Musical Supervisor | Paul Bogaev |
+| Vocal and Incidental Music Arrangements | Paul Bogaev |
 | assistant conductor | Adam Ben David |
 | composer | AR Rahman |
 | conductor | James Abbott |
@@ -897,6 +1463,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Geeta Kapur |
+| Associate Choreographer | Lisa Stevens, Nichola Treherne |
+| Associate Director | Lucy Skilbeck, Thomas Caruso |
+| Choreographer | Anthony Van+Laast, Farah Khan |
+| Director | Steven Pimlott |
+| Fight Director | J Steven White |
 | associate choreographer | Nichola Treherne |
 | associate director | Lucy Skilbeck |
 | director | Steven Pimlott |
@@ -906,6 +1478,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | John Viesta |
+| Assistant Scenic Designer | Luke Cantarella, Rachel Nemec |
+| Assistant Sound Designer | Jeremy Lee |
+| Associate Costume Designer | Irene Bohan, Nancy Palmatier |
+| Associate Lighting Designer | Philip S Rosenberg |
+| Associate Scenic Designer | Nancy Thun |
+| Associate Sound Designer | John Gibson |
+| Costume Design | Mark Thompson |
+| Lighting Design | Hugh Vanstone |
+| Make-Up Design | Bruce Dean, MAC Cosmetics |
+| Make-Up Supervisor | Angelina Avallone |
+| Scenic Design | Mark Thompson |
+| Sound Design | Mick Potter |
 | assistant lighting designer | John Viesta |
 | assistant scenic designer | Rachel Nemec |
 | assistant sound designer | Jeremy Lee |
@@ -923,6 +1508,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Adam J Miller, Ellen Szorady |
+| Associate Producer | Alexander Fraser, Ken Denison, Sudhir Vaishnav, The Entertainment Partnership |
+| Casting | The TRC Company |
+| Company Manager | Susan Bell |
+| Executive Producer | WaxWill Theatrical Division |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | Barlow Hartman |
+| Marketing | Margery Singer Company |
+| Original London Production Producer | LW Entertainment |
+| Original Producer | Andrew Lloyd+Webber |
+| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
+| Producer | TGA Entertainment, Waxman Williams Entertainment |
 | advertising | Inc. Spotco |
 | associate company manager | Ellen Szorady |
 | associate producer | Sudhir Vaishnav |
@@ -940,6 +1538,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| First Assistant Stage Manager | J Philip Bassett |
+| Production Manager | Peter Fulbright |
+| Production Stage Manager | Bonnie L Becker |
+| Second Assistant Stage Manager | Charles Underhill |
 | production manager | Peter Fulbright |
 | production stage manager | Bonnie L Becker |
 | second assistant stage manager | Charles Underhill |
@@ -948,6 +1550,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Randy Landau |
+| Cello | Roger Shell, Ted Mook |
+| Concertmaster | Sylvia D'Avanzo |
+| Drums | Raymond Grappone |
+| Flute | Anders Bostrom |
+| Keyboard | Adam Ben David, Ann Gerschefski, Dan Riddle |
+| Oboe/English Horn | Charles Pillow |
+| Onstage Percussion | David Sharma, Deep Singh |
+| Viola | Arthur Dibble, Liuh Wen Ting |
+| Violin | Ming Yeh, Nina Evtuhov, Pauline Kim, Sean Carney |
 | bass | Randy Landau |
 | cello | Roger Shell |
 | drums | Raymond Grappone |
@@ -961,6 +1573,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | David Yazbek |
+| Additional Music and Lyrics on "Shakalaka Baby" | Marius de Vries |
+| Based on an Idea by | Andrew Lloyd+Webber, Shekhar Kapur |
+| Book | Meera Syal, Thomas Meehan |
+| Dance Arrangements | Jim Abbott |
+| Dance Captain | Lisa Stevens |
+| Dialect Coach | Ariane Brandt |
+| Fight Captain | Rommy Sandhu |
+| Hindi Lyric on "Chaiyya Chaiyya" | Gulzar |
+| In Association with | AD Prods., Danny Seraphine, Denise Rich, Harold Thau, Independent Presenters Network, Max Cooper, Ralph Williams, Scott Prisand |
+| Lyrics | Don Black |
+| Music | AR Rahman |
+| Musical Coordinator | Michael Keller |
+| Original Additional Music Arrangements | Chris Nightingale |
+| Photographer | Joan Marcus |
+| Punjabi Lyric on "Wedding Qawali" | Sukwinder Singh |
+| Sponsorship | Rhino Enterprises |
+| Synthesizer Programmer | Andrew Barrett, Phij Adams |
+| Technical Supervisor | Tech Production Services, Inc. |
 | assistant to farah khan | Geeta Kapur |
 | book revisions | Thomas Meehan |
 | bookwriter | Meera Syal |
@@ -1016,12 +1647,8 @@ The story also deals with the change of name from Bombay to Mumbai and the ident
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

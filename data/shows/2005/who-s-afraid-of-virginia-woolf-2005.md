@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-03-12"
   opening: "2005-03-20"
   closing: "2005-09-04"
 counts:
-  previews: null
+  previews: 8
   performances: 177
   intermissions: 2
 runtime_minutes: null
@@ -86,7 +86,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "David Furr"
+      person_id: "21748"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Martha"
+      performer: "Jennifer Regan"
+      person_id: "54589"
+      covers: null
+      start: null
+      end: null
+    - character: "George"
+      performer: "Christopher Burns"
+      person_id: "18030"
+      covers: null
+      start: null
+      end: null
+    - character: "Honey"
+      performer: "Stina Nielsen"
+      person_id: "101774"
+      covers: null
+      start: null
+      end: null
+    - character: "Nick"
+      performer: "David Furr"
+      person_id: "21748"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -102,6 +133,10 @@ people:
       role: "fight director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Director"
+      name: "Anthony Page"
+      person_id: "6228"
     - department: "design"
       role: "associate scenic designer"
       name: "Eric Renschler"
@@ -130,11 +165,63 @@ people:
       role: "lighting designer"
       name: "Peter Kaczorowski"
       person_id: "89260"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Mick Smith"
+      person_id: "79474"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Michael Creason"
+      person_id: "78555"
   producers:
     - role: "executive producer"
       name: "Joey Parnes"
       person_id: "56665"
     - role: "producer"
+      name: "Nick Simunek"
+      person_id: "84714"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
       name: "Nick Simunek"
       person_id: "84714"
   crew:
@@ -144,6 +231,12 @@ people:
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
+    - role: "Production Stage Manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+    - role: "Stage Manager"
+      name: "Allison Sommers"
+      person_id: "3884"
   orchestra: []
   replacements: []
 box_office:
@@ -304,11 +397,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -346,7 +436,8 @@ Who's Afraid of Virginia Woolf? won both the 1963 Tony Award for Best Play and t
 | Field | Value |
 | --- | --- |
 | Opened | 2005-03-20 |
-| Previewed from | — |
+| Previewed from | 2005-03-12 |
+| Previews | 8 |
 | Closed | 2005-09-04 |
 | Performances | 177 |
 | Intermissions | 2 |
@@ -370,12 +461,22 @@ No pre-Broadway engagement recorded.
 | Martha | Kathleen Turner |
 | Nick | David Furr |
 | Nick | David Harbour |
+| Unnamed role | David Furr |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| George | Christopher Burns | Understudy/Swing |
+| Honey | Stina Nielsen | Understudy/Swing |
+| Martha | Jennifer Regan | Understudy/Swing |
+| Nick | David Furr | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -385,6 +486,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Anthony Page |
 | assistant to the director | Christina Huschle |
 | director | Anthony Page |
 | fight director | Rick Sordelet |
@@ -393,6 +495,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | MaryAnn D Smith |
+| Associate Lighting Design | Mick Smith |
+| Associate Sound Design | Michael Creason |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Peter Kaczorowski |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Mark Bennett |
 | associate costume designer | MaryAnn D Smith |
 | associate lighting designer | Mick Smith |
 | associate scenic designer | Eric Renschler |
@@ -405,6 +514,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Elizabeth M Blitzer |
+| Casting | Jack Bowdan, Jay Binder, Laura Stanczyk |
+| Company Manager | Elizabeth M Blitzer |
+| Executive Producer | Joey Parnes |
+| General Manager | Joey Parnes |
+| General Press Representative | Shirley+Herz+Associates |
+| Marketing | HHC Marketing |
+| Press Representative | Sam Rudy |
+| Producer | Daryl Roth, Elizabeth I McCann, James L Nederlander, Nick Simunek, Roger Berlind, Scott Rudin, Terry Allen Kramer |
 | advertising | Inc. Spotco |
 | casting | Laura Stanczyk |
 | company manager | Elizabeth M Blitzer |
@@ -416,6 +535,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Susie Cordon |
+| Stage Manager | Allison Sommers |
 | production stage manager | Susie Cordon |
 | stage manager | Allison Sommers |
 
@@ -427,6 +548,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Set Design | Eric Renschler |
+| Fight Captain | David Furr |
+| Fight Direction | Rick Sordelet |
+| Literary Manager | Gaydon Phillips |
+| Photographer | Carol Rosegg |
+| Playwright | Edward Albee |
 | assistant to scott rudin | Aaron Janus |
 | fight captain | David Furr |
 | management associate | SD Wagner |
@@ -472,14 +599,10 @@ In …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

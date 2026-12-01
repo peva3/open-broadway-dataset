@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-02-05"
   opening: "1964-02-06"
   closing: "1964-02-29"
 counts:
-  previews: null
+  previews: 1
   performances: 28
   intermissions: 1
 runtime_minutes: null
@@ -352,7 +352,114 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Rugantino"
+      performer: "Nino Manfredi"
+      person_id: "85007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mastro Titta"
+      performer: "Aldo Fabrizi"
+      person_id: "2367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Tappetto; Dancer and Singer"
+      performer: "Lino Benedetti"
+      person_id: "67886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer and Singer; The Brigadier"
+      performer: "Willy Colombini"
+      person_id: "111825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer and Singer; Strappalenzola"
+      performer: "Fernando Martino"
+      person_id: "33709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer and Singer; Rubastracci"
+      performer: "Giuseppe Pennesse"
+      person_id: "40697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer and Singer; The Lover"
+      performer: "Marcello Serrallonga"
+      person_id: "72135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Bandit; Chorus of Nora Orlandi"
+      performer: "Armando Silverini"
+      person_id: "6654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer and Singer; Mariotto"
+      performer: "Goffredo Spinedi"
+      person_id: "41201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellachioma; Dancer and Singer"
+      performer: "Toni Ventura"
+      person_id: "105818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer and Singer; The Barber"
+      performer: "Giorgio Zaffaroni"
+      person_id: "40657"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Eusebia"
+      performer: "Angela Luce"
+      person_id: "pbp-angelaluce"
+      covers: null
+      start: null
+      end: null
+    - character: "Mastro Titta"
+      performer: "Renzo Palmer"
+      person_id: "92256"
+      covers: null
+      start: null
+      end: null
+    - character: "Gnecco"
+      performer: "Goffredo Spinedi"
+      person_id: "41201"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosetta"
+      performer: "Franca Tamantini"
+      person_id: "34513"
+      covers: null
+      start: null
+      end: null
+    - character: "Rugantino"
+      performer: "Toni Ucci"
+      person_id: "105817"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -368,6 +475,10 @@ people:
       role: "lyricist"
       name: "Sandro Giovannini"
       person_id: "98527"
+    - department: "music"
+      role: "Musical Director"
+      name: "Anton Coppola"
+      person_id: "6315"
     - department: "direction"
       role: "choreographer"
       name: "Dania Krupska"
@@ -384,6 +495,22 @@ people:
       role: "assistant to the choreographer"
       name: "Sergio Somigli"
       person_id: "99319"
+    - department: "direction"
+      role: "Director"
+      name: "Pietro Garinei"
+      person_id: "pbp-pietrogarinei"
+    - department: "direction"
+      role: "Director"
+      name: "Sandro Giovannini"
+      person_id: "98527"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dania Krupska"
+      person_id: "20848"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Ralph Alswang"
+      person_id: "90994"
     - department: "design"
       role: "costume designer"
       name: "Giulio Coltellacci"
@@ -392,14 +519,50 @@ people:
       role: "lighting designer"
       name: "Vannio Vanni"
       person_id: "106726"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Giulio Coltellacci"
+      person_id: "40688"
+    - department: "design"
+      role: "Costume Design"
+      name: "Giulio Coltellacci"
+      person_id: "40688"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Vannio Vanni"
+      person_id: "106726"
   producers:
     - role: "producer"
+      name: "Jack Hylton"
+      person_id: "50350"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
       name: "Jack Hylton"
       person_id: "50350"
   crew:
     - role: "stage manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "Production Manager"
+      name: "Jean Barrere"
+      person_id: "53430"
+    - role: "Production Manager"
+      name: "Carlo Maresti"
+      person_id: "pbp-carlomaresti"
+    - role: "Stage Manager"
+      name: "Carlo Maresti"
+      person_id: "pbp-carlomaresti"
+    - role: "Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "Stage Manager"
+      name: "Jack Harrold"
+      person_id: "50310"
+    - role: "Stage Manager"
+      name: "Gian Pace"
+      person_id: "40408"
   orchestra: []
   replacements: []
 box_office:
@@ -431,11 +594,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -471,7 +631,8 @@ The comedy was also performed in Toronto and New York City (opening at the Mark 
 | Field | Value |
 | --- | --- |
 | Opened | 1964-02-06 |
-| Previewed from | — |
+| Previewed from | 1964-02-05 |
+| Previews | 1 |
 | Closed | 1964-02-29 |
 | Performances | 28 |
 | Intermissions | 1 |
@@ -490,10 +651,13 @@ No pre-Broadway engagement recorded.
 | A Gendarme | Angelo Michelotti |
 | A Gendarme | Renato Ghigi |
 | A Gentleman | Angelo Pericet |
+| Bellachioma; Dancer and Singer | Toni Ventura |
 | Bojetto | Carlo Delle Piane |
 | Brother Tappetto | Lino Benedetti |
+| Brother Tappetto; Dancer and Singer | Lino Benedetti |
 | Cardinal Severini | Gino Mucci |
 | Chief Bandit | Armando Silverini |
+| Chief Bandit; Chorus of Nora Orlandi | Armando Silverini |
 | Chorus of Nora Orlandi | Ercole Vulpiani |
 | Chorus of Nora Orlandi | Margherita Brancucci |
 | Chorus of Nora Orlandi | Raffaella Caratelli |
@@ -516,17 +680,25 @@ No pre-Broadway engagement recorded.
 | Dancer and Singer | Maurizia Camilli |
 | Dancer and Singer | Barbara Schaub |
 | Dancer and Singer | Renata Zamengo |
+| Dancer and Singer; Mariotto | Goffredo Spinedi |
+| Dancer and Singer; Rubastracci | Giuseppe Pennesse |
+| Dancer and Singer; Strappalenzola | Fernando Martino |
+| Dancer and Singer; The Barber | Giorgio Zaffaroni |
+| Dancer and Singer; The Brigadier | Willy Colombini |
+| Dancer and Singer; The Lover | Marcello Serrallonga |
 | Don Fulgenzio | Giorgio Fabretti |
 | Don Nicolo Paritelli | Toni Ucci |
 | Donna Marta Paritelli | Franca Tamantini |
 | Eusebia | Bice Valori |
 | Gnecco | Renzo Palmer |
+| Mastro Titta | Aldo Fabrizi |
 | Old Lady of the Cats | Simona Sorlisi |
 | Performer | Aldo Fabrizi |
 | Performer | Lando Fiorini |
 | Performer | Nino Manfredi |
 | Rosetta | Ornella Vanoni |
 | Rubastracci | Giuseppe Pennesse |
+| Rugantino | Nino Manfredi |
 | The Barber | Giorgio Zaffaroni |
 | The Brigadier | Willy Colombini |
 | The Goat Keeper | Lucianno Bonanni |
@@ -538,12 +710,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Eusebia | Angela Luce | Understudy/Swing |
+| Gnecco | Goffredo Spinedi | Understudy/Swing |
+| Mastro Titta | Renzo Palmer | Understudy/Swing |
+| Rosetta | Franca Tamantini | Understudy/Swing |
+| Rugantino | Toni Ucci | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Anton Coppola |
 | composer | Armando Trovaioli |
 | lyricist | Sandro Giovannini |
 | musical director | Anton Coppola |
@@ -552,6 +735,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Dania Krupska |
+| Director | Pietro Garinei, Sandro Giovannini |
+| Technical Director | Ralph Alswang |
 | assistant to the choreographer | Sergio Somigli |
 | choreographer | Dania Krupska |
 | director | Sandro Giovannini |
@@ -561,6 +747,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Giulio Coltellacci |
+| Lighting Design | Vannio Vanni |
+| Scenic Design | Giulio Coltellacci |
 | costume designer | Giulio Coltellacci |
 | lighting designer | Vannio Vanni |
 
@@ -568,6 +757,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Carlo Saviotti, Gino Giglio |
+| General Manager | Roy A Somlyo |
+| Press Representative | David P Rothenberg |
+| Producer | Alexander H Cohen, Jack Hylton |
 | company manager | Gino Giglio |
 | general manager | Roy A Somlyo |
 | press representative | David P Rothenberg |
@@ -577,6 +770,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Carlo Maresti, Jean Barrere |
+| Stage Manager | Carlo Maresti, Gian Pace, Harry Young, Jack Harrold |
 | stage manager | Harry Young |
 
 ## Orchestra
@@ -585,7 +780,15 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Pietro Garinei, Sandro Giovannini |
+| Book in Collaboration with | Massimo Franciosa, Pasquale Festa Campanile |
+| English Version | Alfred Drake |
+| Lyric Translation | Edward Eager |
+| Lyrics | Pietro Garinei, Sandro Giovannini |
+| Music | Armando Trovaioli |
+| Scenery Supervisor | Eldon Elder |
 
 ## Box Office
 
@@ -609,15 +812,13 @@ Gnecco returns to Rome, but he is killed. Rugantino decides to come forward as t
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

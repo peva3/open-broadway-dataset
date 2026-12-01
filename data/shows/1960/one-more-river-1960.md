@@ -107,12 +107,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Colombus"
+      performer: "Al Lewis"
+      person_id: "1631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sewell"
+      performer: "Alfred Ryder"
+      person_id: "90486"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Windsor Lewis"
+      person_id: "111919"
+    - department: "direction"
+      role: "Director"
       name: "Windsor Lewis"
       person_id: "111919"
     - department: "design"
@@ -123,8 +141,23 @@ people:
       role: "scenic designer"
       name: "George Jenkins"
       person_id: "38939"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
   producers:
     - role: "producer"
+      name: "Mary K Frank"
+      person_id: "75937"
+    - role: "Producer"
       name: "Mary K Frank"
       person_id: "75937"
   crew:
@@ -132,6 +165,12 @@ people:
       name: "Karl Nielsen"
       person_id: "61921"
     - role: "stage manager"
+      name: "Paul Leaf"
+      person_id: "87777"
+    - role: "Production Stage Manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+    - role: "Stage Manager"
       name: "Paul Leaf"
       person_id: "87777"
   orchestra: []
@@ -214,6 +253,7 @@ sources:
 | --- | --- |
 | Opened | 1960-03-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-03-19 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -229,6 +269,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Colombus | Al Lewis |
 | Danny | David Winters |
 | Jacko | Robert Drivas |
 | Johnny Condell | Lloyd Nolan |
@@ -237,6 +278,7 @@ No pre-Broadway engagement recorded.
 | Mick | Buck Kartalian |
 | Pompey | Harry Guardino |
 | Ross | Thomas Hawley |
+| Sewell | Alfred Ryder |
 | Sewell | Alfred Ryder |
 | Smitty | Don Gantry |
 | Trim | Lance Taylor |
@@ -247,6 +289,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -255,12 +301,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Windsor Lewis |
 | director | Windsor Lewis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Anna Hill Johnstone |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | costume designer | Anna Hill Johnstone |
 | scenic designer | George Jenkins |
 
@@ -268,6 +318,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Washer, Bernard Simon, Frank Goodman |
+| Producer | Mary K Frank |
 | press representative | Ben Washer |
 | producer | Mary K Frank |
 
@@ -275,6 +327,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Karl Nielsen |
+| Stage Manager | Paul Leaf |
 | production stage manager | Karl Nielsen |
 | stage manager | Paul Leaf |
 
@@ -286,6 +340,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | Laurence Olivier |
+| Writer | Beverley Cross |
 | playwright | Beverley Cross |
 
 ## Box Office

@@ -7,22 +7,22 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: "2020-03-03"
   opening: "2020-03-11"
-  closing: null
+  closing: "2020-03-11"
 counts:
-  previews: null
+  previews: 9
   performances: 0
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2020-03-11"
-      end: null
+      end: "2020-03-11"
       note: null
   pre_broadway:
     flagged: false
@@ -58,7 +58,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Nick"
+      performer: "Russell Tovey"
+      person_id: "97005"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Martha"
+      performer: "Kate Skinner"
+      person_id: "62128"
+      covers: null
+      start: null
+      end: null
+    - character: "George"
+      performer: "Jeff Hayenga"
+      person_id: "54182"
+      covers: null
+      start: null
+      end: null
+    - character: "Honey"
+      performer: "Andrea Lynn Green"
+      person_id: "pbp-andrealynngreen"
+      covers: null
+      start: null
+      end: null
+    - character: "Nick"
+      performer: "David T. Patterson"
+      person_id: "pbp-davidtpatterson"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -66,6 +97,14 @@ people:
       role: "director"
       name: "Joe Mantello"
       person_id: "56401"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Lorenzo Pisoni"
+      person_id: "68570"
     - department: "design"
       role: "lighting designer"
       name: "Jules Fisher"
@@ -74,8 +113,85 @@ people:
       role: "set designer"
       name: "Miriam Buether"
       person_id: "80375"
-  producers: []
-  crew: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Gibbons"
+      person_id: "105402"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Robert Pickens"
+      person_id: "pbp-robertpickens"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Stephen Davan"
+      person_id: "101239"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Mitchell Fenton"
+      person_id: "pbp-mitchellfenton"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Autum Casey"
+      person_id: "pbp-autumcasey"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Sam Schloegel-Peck"
+      person_id: "pbp-samschloegelpeck"
+  producers:
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Barry Diller"
+      person_id: "pbp-barrydiller"
+    - role: "Producer"
+      name: "David Geffen"
+      person_id: "21762"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "Adam Rodner"
+      person_id: "pbp-adamrodner"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+    - role: "Executive Producer"
+      name: "Jillian Robbins"
+      person_id: "55428"
+  crew:
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Assistant Stage Manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
+    - role: "Production Props Supervisor"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
   orchestra: []
   replacements: []
 box_office:
@@ -111,13 +227,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No closing date recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -141,7 +253,7 @@ sources:
 
 # Who's Afraid of Virginia Woolf?
 
-*Revival play · opened 11 March 2020 at the Booth Theatre (Broadway), New York*
+*Revival play · opened 11 March 2020 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -155,12 +267,13 @@ Who's Afraid of Virginia Woolf? won both the 1963 Tony Award for Best Play and t
 | --- | --- |
 | Opened | 2020-03-11 |
 | Previewed from | 2020-03-03 |
-| Closed | open-ended |
+| Previews | 9 |
+| Closed | 2020-03-11 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -174,12 +287,22 @@ No pre-Broadway engagement recorded.
 | Honey | Patsy Ferran |
 | Martha | Laurie Metcalf |
 | Nick | Russel Tovey |
+| Nick | Russell Tovey |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| George | Jeff Hayenga | Understudy/Swing |
+| Honey | Andrea Lynn Green | Understudy/Swing |
+| Martha | Kate Skinner | Understudy/Swing |
+| Nick | David T. Patterson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -189,22 +312,47 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joe Mantello |
+| Fight Director | Lorenzo Pisoni |
 | director | Joe Mantello |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Autum Casey |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Mitchell Fenton |
+| Associate Scenic Designer | Stephen Davan |
+| Associate Sound Designer | Sam Schloegel-Peck |
+| Costume Design | Ann Roth |
+| Hair & Wig Design | Robert Pickens |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Scenic Design | Scott Pask |
+| Sound Design | Tom Gibbons |
 | lighting designer | Jules Fisher |
 | set designer | Miriam Buether |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Casting | Caparelliotis Casting |
+| Company Manager | Kimberly Shaw |
+| Executive Producer | Jillian Robbins, John Johnson, Sue Wagner |
+| General Manager | Wagner Johnson Productions |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Amanda Meyer, Caroline Weber, Gerilyn Shur, Marie Bshara, Rick Miramontez |
+| Producer | Adam Rodner, Barry Diller, David Geffen, Eli Bush, Scott Rudin |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Lisa Buxbaum |
+| Production Props Supervisor | Ray Wetmore |
+| Production Stage Manager | William Joseph Barnes |
 
 ## Orchestra
 
@@ -214,6 +362,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Digital Consultant | Ian Tarbert, Tyler Fowler |
+| Movement Consultant | Lisa Leguillou |
+| Production Management | Juniper Street Productions |
 | costumes | Ann Roth |
 | playwright | Edward Albee |
 
@@ -255,15 +406,10 @@ In …
 
 ## Data Gaps
 
-- No closing date recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

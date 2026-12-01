@@ -10,11 +10,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-10-08"
   opening: "1971-10-20"
   closing: "1972-07-30"
 counts:
-  previews: null
+  previews: 10
   performances: 325
   intermissions: 1
 runtime_minutes: null
@@ -157,6 +157,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Albert Hall"
+      person_id: "pbp-alberthall"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -167,6 +174,10 @@ people:
       person_id: "78184"
     - department: "direction"
       role: "director"
+      name: "Gilbert Moses"
+      person_id: "40493"
+    - department: "direction"
+      role: "Director"
       name: "Gilbert Moses"
       person_id: "40493"
     - department: "design"
@@ -181,11 +192,42 @@ people:
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kert F Lundell"
+      person_id: "63570"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bernard Johnson"
+      person_id: "9623"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Shearing"
+      person_id: "50650"
   producers:
     - role: "producer"
       name: "Eugene V Wolsk"
       person_id: "32461"
     - role: "associate producer"
+      name: "Howard Friedman"
+      person_id: "47409"
+    - role: "Producer"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "Producer"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Robert Malina"
+      person_id: "pbp-robertmalina"
+    - role: "Associate Producer"
       name: "Howard Friedman"
       person_id: "47409"
   crew:
@@ -195,8 +237,26 @@ people:
     - role: "production stage manager"
       name: "Nate Barnett"
       person_id: "83883"
+    - role: "Production Stage Manager"
+      name: "Nate Barnett"
+      person_id: "83883"
+    - role: "Stage Manager"
+      name: "Helaine Head"
+      person_id: "44958"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Cecelia Norfleet"
+      person_id: "15556"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Phylicia Rashad"
+      person_id: "89991"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Charles Adu"
+      person_id: "pbp-charlesadu"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -334,7 +394,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -373,7 +432,8 @@ In 1970, Van Peebles decided to transform some of the albums he had recorded bet
 | Field | Value |
 | --- | --- |
 | Opened | 1971-10-20 |
-| Previewed from | — |
+| Previewed from | 1971-10-08 |
+| Previews | 10 |
 | Closed | 1972-07-30 |
 | Performances | 325 |
 | Intermissions | 1 |
@@ -407,12 +467,21 @@ No pre-Broadway engagement recorded.
 | Performer | Beatrice Winde |
 | Performer | Ralph Wilcox |
 | Performer | Sati Jamal |
+| Performer | Albert Hall |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Cecelia Norfleet | Replacement Performer |
+| Performer | Phylicia Rashad | Replacement Performer |
+| Performer | Charles Adu | Replacement Performer |
 
 ## Music
 
@@ -424,12 +493,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gilbert Moses |
 | director | Gilbert Moses |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bernard Johnson |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Kert F Lundell |
+| Sound Design | Jack Shearing |
 | lighting designer | Martin Aronstein |
 | scenic designer | Kert F Lundell |
 | sound designer | Jack Shearing |
@@ -438,6 +512,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Howard Friedman |
+| Press Representative | Faith Greer, Merle Debuskey |
+| Producer | Charles Blackwell, Emanuel Azenberg, Eugene V Wolsk, Robert Malina |
 | associate producer | Howard Friedman |
 | press representative | Faith Greer |
 | producer | Eugene V Wolsk |
@@ -446,6 +523,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Nate Barnett |
+| Stage Manager | Helaine Head |
 | production stage manager | Nate Barnett |
 | stage manager | Helaine Head |
 
@@ -457,6 +536,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Moses | Kimako Baraka |
+| Book | Melvin Van Peebles |
+| Lyrics | Melvin Van Peebles |
+| Music | Melvin Van Peebles |
+| Musical direction and supervision | Harold Wheeler |
+| Musician | Arthur Jenkins, Bill Salter, Charles Sullivan, Harold Wheeler, Lloyd Davis, Richard Pratt, Robert Corten |
 | musician | Harold Wheeler |
 
 ## Box Office
@@ -489,7 +574,6 @@ In a poor Black neighborhood, nameless characters rail against a general malaise
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

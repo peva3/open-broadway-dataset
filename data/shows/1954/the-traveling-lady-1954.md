@@ -108,23 +108,52 @@ people:
       role: "composer"
       name: "Milton Davidson"
       person_id: "80066"
+    - department: "music"
+      role: "Composer"
+      name: "Milton Davidson"
+      person_id: "80066"
     - department: "direction"
       role: "director (staging)"
+      name: "Vincent J Donehue"
+      person_id: "107437"
+    - department: "direction"
+      role: "Staging"
       name: "Vincent J Donehue"
       person_id: "107437"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
       person_id: "9169"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
     - role: "stage manager"
+      name: "Tony Kraber"
+      person_id: "105912"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Stage Manager"
       name: "Tony Kraber"
       person_id: "105912"
   orchestra: []
@@ -190,6 +219,7 @@ sources:
 | --- | --- |
 | Opened | 1954-10-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-11-20 |
 | Performances | 30 |
 | Intermissions | 0 |
@@ -222,34 +252,46 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Milton Davidson |
 | composer | Milton Davidson |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Vincent J Donehue |
 | director (staging) | Vincent J Donehue |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ben Edwards |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | scenic designer | Ben Edwards |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Playwrights' Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James S Gelb |
+| Stage Manager | Tony Kraber |
 | production stage manager | James Gelb |
 | stage manager | Tony Kraber |
 
@@ -261,6 +303,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Horton Foote |
 | playwright | Horton Foote |
 
 ## Box Office

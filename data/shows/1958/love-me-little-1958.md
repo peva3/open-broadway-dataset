@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1958-04-15"
       end: "1958-04-19"
@@ -150,6 +150,10 @@ people:
       role: "director"
       name: "Alfred Drake"
       person_id: "2918"
+    - department: "direction"
+      role: "Director"
+      name: "Alfred Drake"
+      person_id: "2918"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -158,8 +162,19 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
       name: "Alexander H Cohen"
       person_id: "2633"
   crew:
@@ -169,6 +184,18 @@ people:
     - role: "production stage manager"
       name: "Mary Ellen Hecht"
       person_id: "75739"
+    - role: "Production Stage Manager"
+      name: "Mary Ellen Hecht"
+      person_id: "75739"
+    - role: "Stage Manager"
+      name: "Leonard Patrick"
+      person_id: "66432"
+    - role: "Stage Manager"
+      name: "Edmund Roney"
+      person_id: "27343"
+    - role: "Stage Manager"
+      name: "Marc Vinson"
+      person_id: "72066"
   orchestra: []
   replacements: []
 box_office:
@@ -224,7 +251,7 @@ sources:
 
 # Love Me Little
 
-*Original play · opened 15 April 1958 at the Hayes Theatre, New York*
+*Original play · opened 15 April 1958 at the Helen Hayes Theatre, New York*
 
 ## Run
 
@@ -232,11 +259,12 @@ sources:
 | --- | --- |
 | Opened | 1958-04-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-04-19 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -270,6 +298,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -278,12 +310,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alfred Drake |
 | director | Alfred Drake |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Scenic Design | Ralph Alswang |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Ralph Alswang |
 
@@ -291,6 +326,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Robert Alex Baron |
+| Press Representative | Martin Shwartz, Richard Maney |
+| Producer | Alexander H Cohen |
 | press representative | Martin Shwartz |
 | producer | Alexander H Cohen |
 
@@ -298,6 +336,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mary Ellen Hecht |
+| Stage Manager | Edmund Roney, Leonard Patrick, Marc Vinson |
 | production stage manager | Mary Ellen Hecht |
 | stage manager | Leonard Patrick |
 
@@ -309,6 +349,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From the Novel by | Amanda Vail |
+| Production Associate | Arthur C. Twitchell, Jr. |
+| Writer | John G Fuller |
 | playwright | John G Fuller |
 | production associate | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

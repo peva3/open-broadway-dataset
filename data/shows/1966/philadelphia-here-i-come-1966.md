@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-02-15"
   opening: "1966-02-16"
   closing: "1966-10-01"
 counts:
-  previews: null
+  previews: 1
   performances: 326
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1966-02-16"
       end: "1966-10-01"
@@ -156,7 +156,49 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "S. B. O'Donnell"
+      performer: "Joseph Boland"
+      person_id: "59432"
+      covers: null
+      start: null
+      end: null
+    - character: "Lizzy Sweeney; Madge"
+      performer: "Grace Carney"
+      person_id: "41436"
+      covers: null
+      start: null
+      end: null
+    - character: "Gareth O'Donnell in Public; Joe; Ned; Tom"
+      performer: "David Haviland"
+      person_id: "21828"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben Burton; Con Sweeney; Senator Doogan"
+      performer: "Joseph Hill"
+      person_id: "59672"
+      covers: null
+      start: null
+      end: null
+    - character: "Canon Mick O'Byrne; Master Boyle"
+      performer: "John Cecil Holm"
+      person_id: "57104"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate Doogan"
+      performer: "Lesley Hunt"
+      person_id: "66623"
+      covers: null
+      start: null
+      end: null
+    - character: "Gareth O'Donnell in Private"
+      performer: "Dermot McNamara"
+      person_id: "23147"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -164,8 +206,20 @@ people:
       role: "director"
       name: "Hilton Edwards"
       person_id: "47075"
+    - department: "direction"
+      role: "Director"
+      name: "Hilton Edwards"
+      person_id: "47075"
     - department: "design"
       role: "scenic designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Costume Design"
       name: "Lloyd Burlingame"
       person_id: "68218"
   producers:
@@ -175,6 +229,12 @@ people:
     - role: "producer (by arrangement with)"
       name: "Michael White"
       person_id: "79289"
+    - role: "Producer"
+      name: "David Merrick Arts Foundation"
+      person_id: "pbp-davidmerrickartsfoundation"
+    - role: "Associate Producer"
+      name: "Samuel Liff"
+      person_id: "98381"
   crew:
     - role: "stage manager"
       name: "Joseph Hill"
@@ -182,6 +242,12 @@ people:
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "Production Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
+      name: "Joseph Hill"
+      person_id: "59672"
   orchestra: []
   replacements: []
 box_office:
@@ -288,11 +354,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -317,7 +380,7 @@ sources:
 
 # Philadelphia, Here I Come!
 
-*Original play · opened 16 February 1966 at the Hayes Theatre, New York*
+*Original play · opened 16 February 1966 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -329,12 +392,13 @@ In 1966, in the United States, it ran for 326 performances, and received several
 | Field | Value |
 | --- | --- |
 | Opened | 1966-02-16 |
-| Previewed from | — |
+| Previewed from | 1966-02-15 |
+| Previews | 1 |
 | Closed | 1966-10-01 |
 | Performances | 326 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -368,7 +432,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben Burton; Con Sweeney; Senator Doogan | Joseph Hill | Understudy/Swing |
+| Canon Mick O'Byrne; Master Boyle | John Cecil Holm | Understudy/Swing |
+| Gareth O'Donnell in Private | Dermot McNamara | Understudy/Swing |
+| Gareth O'Donnell in Public; Joe; Ned; Tom | David Haviland | Understudy/Swing |
+| Kate Doogan | Lesley Hunt | Understudy/Swing |
+| Lizzy Sweeney; Madge | Grace Carney | Understudy/Swing |
+| S. B. O'Donnell | Joseph Boland | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -378,18 +454,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hilton Edwards |
 | director | Hilton Edwards |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lloyd Burlingame |
+| Scenic Design | Lloyd Burlingame |
 | scenic designer | Lloyd Burlingame |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Associate Producer | Samuel Liff |
+| Press Representative | Harvey B Sabinson, Jay Russell, Lee Solters |
+| Producer | David Merrick Arts Foundation |
 | advertising | Fred Golden |
 | press representative | Lee Solters |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -399,6 +482,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mitchell Erickson |
+| Stage Manager | Joseph Hill |
 | production stage manager | Mitchell Erickson |
 | stage manager | Joseph Hill |
 
@@ -410,6 +495,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by arrangement with | Michael White, Oscar Lewenstein |
+| Writer | Brian Friel |
 | playwright | Brian Friel |
 
 ## Box Office
@@ -445,14 +532,12 @@ I've stuck around this hole far too long. I'm telling you, it's a bloody quagmir
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

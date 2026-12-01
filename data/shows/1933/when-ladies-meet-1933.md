@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-05-15"
-  closing: null
+  closing: "1933-05-31"
 counts:
   previews: null
   performances: 18
@@ -22,7 +22,7 @@ venues:
     - name: "Royale Theatre"
       city: "New York"
       start: "1933-05-15"
-      end: null
+      end: "1933-05-31"
       note: null
   pre_broadway:
     flagged: false
@@ -87,8 +87,15 @@ people:
       role: "director"
       name: "Rachel Crothers"
       person_id: "90835"
+    - department: "direction"
+      role: "Staging"
+      name: "Rachel Crothers"
+      person_id: "90835"
   producers:
     - role: "producer"
+      name: "John Golden"
+      person_id: "57569"
+    - role: "Producer"
       name: "John Golden"
       person_id: "57569"
   crew: []
@@ -126,7 +133,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -169,12 +175,13 @@ When Ladies Meet (1941 film), another adaptation
 | --- | --- |
 | Opened | 1933-05-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-05-31 |
 | Performances | 18 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Royale Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -198,6 +205,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -206,6 +217,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Rachel Crothers |
 | director | Rachel Crothers |
 
 ## Design
@@ -216,6 +228,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Golden |
 | producer | John Golden |
 
 ## Stage Crew
@@ -230,6 +243,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Rachel Crothers |
 | playwright | Rachel Crothers |
 
 ## Box Office
@@ -250,7 +264,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

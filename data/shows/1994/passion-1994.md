@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-03-24"
   opening: "1994-05-09"
   closing: "1995-01-07"
 counts:
@@ -149,7 +149,96 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "William Duff Griffin"
+      person_id: "110525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "T J Meyers"
+      person_id: "102806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Peccaro"
+      person_id: "pbp-christopherpeccaro"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Antony"
+      person_id: "pbp-johnantony"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andy Umberger"
+      person_id: "4913"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Giorgio"
+      performer: "Matthew Porretta"
+      person_id: "76758"
+      covers: null
+      start: null
+      end: null
+    - character: "Giorgio; Ludovic"
+      performer: "George Dvorsky"
+      person_id: "38637"
+      covers: null
+      start: null
+      end: null
+    - character: "Fosca"
+      performer: "Linda Balgord"
+      person_id: "67716"
+      covers: null
+      start: null
+      end: null
+    - character: "Clara; Fosca; Fosca's Mother; Mistress"
+      performer: "Colleen Fitzpatrick"
+      person_id: "19355"
+      covers: null
+      start: null
+      end: null
+    - character: "Clara"
+      performer: "Juliet Lambert"
+      person_id: "61277"
+      covers: null
+      start: null
+      end: null
+    - character: "Doctor Tambourri; Fosca's Father; Private Augenti"
+      performer: "Gibby Brand"
+      person_id: "40419"
+      covers: null
+      start: null
+      end: null
+    - character: "Colonel Ricci"
+      performer: "William Parry"
+      person_id: "111294"
+      covers: null
+      start: null
+      end: null
+    - character: "Lieutenant Barri; Lieutenant Torasso; Major Rizzolli; Sergeant Lombardi"
+      performer: "John Leslie Wolfe"
+      person_id: "57980"
+      covers: null
+      start: null
+      end: null
+    - character: "Private Augenti"
+      performer: "Frank Lombardi"
+      person_id: "35687"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -169,6 +258,26 @@ people:
       role: "composer"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Nicholas Archer"
+      person_id: "84531"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Thad Wheeler"
+      person_id: "103634"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "director"
       name: "James Lapine"
@@ -177,6 +286,18 @@ people:
       role: "associate director"
       name: "Jane Comfort"
       person_id: "52515"
+    - department: "direction"
+      role: "Director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jane Comfort"
+      person_id: "52515"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "scenic designer"
       name: "Adrianne Lobel"
@@ -197,6 +318,62 @@ people:
       role: "hair designer"
       name: "Phyllis Della"
       person_id: "90032"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Adrianne Lobel"
+      person_id: "1193"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Phyllis Della"
+      person_id: "90032"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Scott Sanders"
+      person_id: "99053"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Matthew Bliss"
+      person_id: "pbp-matthewbliss"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "James C. Feng"
+      person_id: "pbp-jamescfeng"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Joel Reynolds"
+      person_id: "56605"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Nancy Winters"
+      person_id: "83625"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Lisa Tomczeszyn"
+      person_id: "pbp-lisatomczeszyn"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Aaron Kung"
+      person_id: "pbp-aaronkung"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Katy Orrick"
+      person_id: "62796"
+    - department: "design"
+      role: "Assistant Hair Designer"
+      name: "Robert Fama"
+      person_id: "94086"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -204,10 +381,34 @@ people:
     - role: "producer"
       name: "Scott Rudin"
       person_id: "99051"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Capital Cities / ABC Inc."
+      person_id: "pbp-capitalcitiesabcinc"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "production stage manager"
       name: "Beverley Randolph"
       person_id: "10917"
+    - role: "Production Stage Manager"
+      name: "Beverley Randolph"
+      person_id: "10917"
+    - role: "Stage Manager"
+      name: "Mireya Hepner"
+      person_id: "80367"
+    - role: "Assistant Stage Manager"
+      name: "Frank Lombardi"
+      person_id: "35687"
   orchestra:
     - instrument: "bass"
       performer: "Judith Sugarman"
@@ -249,7 +450,95 @@ people:
       performer: "Xin Zhao"
       person_id: "112194"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Nicholas Archer"
+      person_id: "84531"
+      chair: null
+    - instrument: "Bass"
+      performer: "Judith Sugarman"
+      person_id: "60742"
+      chair: null
+    - instrument: "Cello"
+      performer: "Scott Ballantyne"
+      person_id: "98930"
+      chair: null
+    - instrument: "Horns"
+      performer: "Ronald Sell"
+      person_id: "95810"
+      chair: null
+    - instrument: "Horns"
+      performer: "Michael Ishii"
+      person_id: "78784"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Paul Ford"
+      person_id: "87607"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Thad Wheeler"
+      person_id: "103634"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Stu Satalof"
+      person_id: "101802"
+      chair: null
+    - instrument: "Viola"
+      performer: "Sally Shumway"
+      person_id: "97985"
+      chair: null
+    - instrument: "Violin"
+      performer: "Xin Zhao"
+      person_id: "112194"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "John Campo"
+      person_id: "57068"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Albert Regni"
+      person_id: "2209"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Dennis Anderson"
+      person_id: "22995"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Elizabeth Ward Land"
+      person_id: "29794"
+      character: "Clara; Fosca's Mother"
+    - role: "Replacement Performer"
+      name: "Chuck Cooper"
+      person_id: "18209"
+      character: "Fosca's Father; Lieutenant Barri; Lieutenant Torasso; Major Rizzolli; Private Augenti"
+    - role: "Replacement Performer"
+      name: "Christopher Peccaro"
+      person_id: "pbp-christopherpeccaro"
+      character: "Giorgio"
+    - role: "Replacement Performer"
+      name: "John Antony"
+      person_id: "pbp-johnantony"
+      character: "Giorgio; Ludovic"
+    - role: "Replacement Performer"
+      name: "Andy Umberger"
+      person_id: "4913"
+      character: "Lieutenant Barri; Lieutenant Torasso; Major Rizzolli; Sergeant Lombardi"
+    - role: "Replacement Performer"
+      name: "Peter Reardon"
+      person_id: "89395"
+      character: "Major Rizzolli"
+    - role: "Replacement Performer"
+      name: "Luis Perez"
+      person_id: "70137"
+      character: "Private Augenti"
+    - role: "Replacement Performer"
+      name: "Gibby Brand"
+      person_id: "40419"
+      character: "Sergeant Lombardi"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1994-03-27"
@@ -638,11 +927,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -680,7 +967,8 @@ Set in Risorgimento-era Italy, the plot concerns a young soldier and the changes
 | Field | Value |
 | --- | --- |
 | Opened | 1994-05-09 |
-| Previewed from | — |
+| Previewed from | 1994-03-24 |
+| Previews | unknown |
 | Closed | 1995-01-07 |
 | Performances | 280 |
 | Intermissions | 1 |
@@ -713,17 +1001,50 @@ No pre-Broadway engagement recorded.
 | Private Augenti | George Dvorsky |
 | Private Augenti | Gibby Brand |
 | Sergeant Lombardi | Marcus Olson |
+| Unnamed role | T J Meyers |
+| Unnamed role | William Duff Griffin |
+| Unnamed role | Andy Umberger |
+| Unnamed role | Christopher Peccaro |
+| Unnamed role | John Antony |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Clara | Juliet Lambert | Understudy/Swing |
+| Clara; Fosca; Fosca's Mother; Mistress | Colleen Fitzpatrick | Understudy/Swing |
+| Colonel Ricci | William Parry | Understudy/Swing |
+| Doctor Tambourri; Fosca's Father; Private Augenti | Gibby Brand | Understudy/Swing |
+| Fosca | Linda Balgord | Understudy/Swing |
+| Giorgio | Matthew Porretta | Understudy/Swing |
+| Giorgio; Ludovic | George Dvorsky | Understudy/Swing |
+| Lieutenant Barri; Lieutenant Torasso; Major Rizzolli; Sergeant Lombardi | John Leslie Wolfe | Understudy/Swing |
+| Private Augenti | Frank Lombardi | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Clara; Fosca's Mother | Elizabeth Ward Land | Replacement Performer |
+| Fosca's Father; Lieutenant Barri; Lieutenant Torasso; Major Rizzolli; Private Augenti | Chuck Cooper | Replacement Performer |
+| Giorgio | Christopher Peccaro | Replacement Performer |
+| Giorgio; Ludovic | John Antony | Replacement Performer |
+| Lieutenant Barri; Lieutenant Torasso; Major Rizzolli; Sergeant Lombardi | Andy Umberger | Replacement Performer |
+| Major Rizzolli | Peter Reardon | Replacement Performer |
+| Private Augenti | Luis Perez | Replacement Performer |
+| Sergeant Lombardi | Gibby Brand | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Thad Wheeler |
+| Associate Conductor | Nicholas Archer |
+| Conductor | Paul Gemignani |
+| Musical Director | Paul Gemignani |
+| Orchestrations | Jonathan Tunick |
 | associate conductor | Nick Archer |
 | composer | Stephen Sondheim |
 | conductor | Paul Gemignani |
@@ -733,6 +1054,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Jane Comfort |
+| Director | James Lapine |
+| LCT Artistic Director | Andre Bishop |
 | associate director | Jane Comfort |
 | director | James Lapine |
 
@@ -740,6 +1064,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Aaron Kung, Lisa Tomczeszyn |
+| Assistant Hair Designer | Robert Fama |
+| Assistant Lighting Designer | Katy Orrick |
+| Assistant Scenic Designer | James C. Feng, Joel Reynolds, Matthew Bliss, Nancy Winters |
+| Associate Sound Designer | Scott Sanders |
+| Costume Design | Jane Greenwood |
+| Hair Design | Phyllis Della |
+| Lighting Design | Beverly Emmons |
+| Scenic Design | Adrianne Lobel |
+| Sound Design | Otts Munderloh |
 | costume designer | Jane Greenwood |
 | hair designer | Phyllis Della |
 | lighting designer | Beverly Emmons |
@@ -750,6 +1084,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Elizabeth M Blitzer |
+| Casting | Wendy Ettinger |
+| Company Manager | Nina Skriloff |
+| General Manager | Joey Parnes, Marvin A. Krauss Associates |
+| LCT Executive Producer | Bernard Gersten |
+| Press Representative | James LL Morrison, Philip Rinaldi, Philip+Rinaldi+Publicity |
+| Producer | Capital Cities / ABC Inc., Roger Berlind, Scott Rudin, The Shubert Organization |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Elizabeth M Blitzer |
 | casting | Wendy Ettinger |
@@ -763,12 +1105,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Frank Lombardi |
+| Production Stage Manager | Beverley Randolph |
+| Stage Manager | Mireya Hepner |
 | production stage manager | Beverley Randolph |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | Judith Sugarman |
+| Cello | Scott Ballantyne |
+| Horns | Michael Ishii, Ronald Sell |
+| Keyboards | Nicholas Archer, Paul Ford |
+| Percussion | Thad Wheeler |
+| Trumpet | Stu Satalof |
+| Viola | Sally Shumway |
+| Violin | Xin Zhao |
+| Woodwinds | Albert Regni, Dennis Anderson, John Campo, Les Scott |
 | bass | Judith Sugarman |
 | cello | Scott Ballantyne |
 | horns | Michael Ishii |
@@ -784,6 +1138,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Associate | Ira Weitzman |
+| Assistant to Mr. Lapine | BT McNicholl |
+| Based on the film <i>Passione d'Amore</i> directed by | Ettore Scola |
+| Book | James Lapine |
+| Concertmistress | Suzanne Ornstein |
+| Dialect Coach | Deborah Hecht |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Music Preparation | Chelsea Music Services, Inc. |
+| Orchestra Contractor | Ronald Sell |
+| Produced by Arrangement with | Lincoln Center Theater |
+| Production Photographer | Joan Marcus |
+| Technical Supervisor | Fred Gallo Jr. |
 | bookwriter | James Lapine |
 | lct artistic associate | Ira Weitzman |
 | source material (based on film) | Ettore Scola |
@@ -837,12 +1204,9 @@ The musical is usually presented in one act. An intermission was added only for 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

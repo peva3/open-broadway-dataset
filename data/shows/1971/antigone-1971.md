@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-05-01"
   opening: "1971-05-13"
   closing: "1971-06-20"
 counts:
-  previews: null
+  previews: 12
   performances: 46
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1971-05-13"
       end: "1971-06-20"
@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chorus"
+      performer: "George Van Den Houten"
+      person_id: "pbp-georgevandenhouten"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,8 +164,16 @@ people:
       role: "composer (incidental music)"
       name: "Lukas Foss"
       person_id: "70157"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Lukas Foss"
+      person_id: "70157"
     - department: "direction"
       role: "director"
+      name: "John Hirsch"
+      person_id: "57730"
+    - department: "direction"
+      role: "Director"
       name: "John Hirsch"
       person_id: "57730"
     - department: "design"
@@ -173,12 +188,30 @@ people:
       role: "lighting designer"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "production stage manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
+    - role: "Production Stage Manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
   orchestra: []
@@ -216,7 +249,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -236,19 +268,20 @@ sources:
 
 # Antigone
 
-*Revival play · opened 13 May 1971 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 13 May 1971 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1971-05-13 |
-| Previewed from | — |
+| Previewed from | 1971-05-01 |
+| Previews | 12 |
 | Closed | 1971-06-20 |
 | Performances | 46 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -266,6 +299,7 @@ No pre-Broadway engagement recorded.
 | Chorus | Diana Kirkwood |
 | Chorus | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Chorus | Myra Rubin |
+| Chorus | George Van Den Houten |
 | Creon | Philip Bosco |
 | Eurydice | Dimitra Arliss |
 | Female Chorus Leader | Pauline Flanagan |
@@ -283,22 +317,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Lukas Foss |
 | composer (incidental music) | Lukas Foss |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | John Hirsch |
 | director | John Hirsch |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | John Gleason |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | Jane Greenwood |
 | lighting designer | John Gleason |
 | scenic designer | Douglas W Schmidt |
@@ -307,12 +350,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Barbara Mae Phillips |
 | production stage manager | Barbara Mae Phillips |
 
 ## Orchestra
@@ -323,6 +368,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Dudley Fitts, Robert Fitzgerald |
+| Writer | Sophocles |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -343,7 +390,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

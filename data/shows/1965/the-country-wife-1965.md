@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-12-03"
   opening: "1965-12-09"
   closing: "1966-01-23"
 counts:
-  previews: null
+  previews: 8
   performances: 52
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1965-12-09"
       end: "1966-01-23"
@@ -296,12 +296,231 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "Ruth Attaway"
+      person_id: "97046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "Stanley Beck"
+      person_id: "100842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "Edward Cicciarelli"
+      person_id: "27768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "Mariclare Costello"
+      person_id: "73303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "Jeff David"
+      person_id: "54163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "James Dukas"
+      person_id: "51430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "Paul Dwyer"
+      person_id: "87573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "Elaine Eldridge"
+      person_id: "28864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "Amy Irving"
+      person_id: "4378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "Lincoln Kilpatrick"
+      person_id: "67709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "Richard Levy"
+      person_id: "92919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "Glenn Maze"
+      person_id: "40981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "Carlo Mazzone Clementi"
+      person_id: "14482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "Tom Rosqui"
+      person_id: "105591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "David Sullivan"
+      person_id: "22328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "Barry Symonds"
+      person_id: "8597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "Victoria Symonds"
+      person_id: "107320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "Jack Waltzer"
+      person_id: "50728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "Craig Ward"
+      person_id: "20005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "Angela Wood"
+      person_id: "4996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "Erica Yohn"
+      person_id: "31315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchants, thieves, pimps and bawds"
+      performer: "Louis Zorich"
+      person_id: "69312"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Mariclare Costello"
+      person_id: "73303"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "James Dukas"
+      person_id: "51430"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Elaine Eldridge"
+      person_id: "28864"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Glenn Maze"
+      person_id: "40981"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "David Sullivan"
+      person_id: "22328"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Jack Waltzer"
+      person_id: "50728"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Angela Wood"
+      person_id: "4996"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Erica Yohn"
+      person_id: "31315"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Stanley Silverman"
+      person_id: "100953"
+    - department: "music"
+      role: "Incidental Music"
       name: "Stanley Silverman"
       person_id: "100953"
     - department: "direction"
@@ -316,6 +535,18 @@ people:
       role: "assistant director"
       name: "Timothy Ward"
       person_id: "105112"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Symonds"
+      person_id: "94863"
+    - department: "direction"
+      role: "Choreographer"
+      name: "David Sullivan"
+      person_id: "22328"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Tim Ward"
+      person_id: "105009"
     - department: "design"
       role: "associate designer"
       name: "James F Göhl"
@@ -328,10 +559,25 @@ people:
       role: "lighting designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "stage manager"
       name: "Howard Fischer"
@@ -339,6 +585,12 @@ people:
     - role: "production stage manager"
       name: "James Kershaw"
       person_id: "51750"
+    - role: "Production Stage Manager"
+      name: "James Kershaw"
+      person_id: "51750"
+    - role: "Stage Manager"
+      name: "Howard Fischer"
+      person_id: "47406"
   orchestra: []
   replacements: []
 box_office:
@@ -370,11 +622,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -398,7 +647,7 @@ sources:
 
 # The Country Wife
 
-*Revival play · opened 09 December 1965 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 09 December 1965 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -412,12 +661,13 @@ The scandalous trick and the frank language have for much of the …
 | Field | Value |
 | --- | --- |
 | Opened | 1965-12-09 |
-| Previewed from | — |
+| Previewed from | 1965-12-03 |
+| Previews | 8 |
 | Closed | 1966-01-23 |
 | Performances | 52 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -454,6 +704,29 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ruth Attaway |
 | Lucy | Marcie Hubert |
 | Matou | Frank Bayer |
+| Merchants, thieves, pimps and bawds | Stanley Beck |
+| Merchants, thieves, pimps and bawds | Tom Rosqui |
+| Merchants, thieves, pimps and bawds | Victoria Symonds |
+| Merchants, thieves, pimps and bawds | Carlo Mazzone Clementi |
+| Merchants, thieves, pimps and bawds | Craig Ward |
+| Merchants, thieves, pimps and bawds | David Sullivan |
+| Merchants, thieves, pimps and bawds | Edward Cicciarelli |
+| Merchants, thieves, pimps and bawds | Elaine Eldridge |
+| Merchants, thieves, pimps and bawds | Erica Yohn |
+| Merchants, thieves, pimps and bawds | Glenn Maze |
+| Merchants, thieves, pimps and bawds | Amy Irving |
+| Merchants, thieves, pimps and bawds | Angela Wood |
+| Merchants, thieves, pimps and bawds | Jack Waltzer |
+| Merchants, thieves, pimps and bawds | James Dukas |
+| Merchants, thieves, pimps and bawds | Jeff David |
+| Merchants, thieves, pimps and bawds | Lincoln Kilpatrick |
+| Merchants, thieves, pimps and bawds | Louis Zorich |
+| Merchants, thieves, pimps and bawds | Mariclare Costello |
+| Merchants, thieves, pimps and bawds | Barry Symonds |
+| Merchants, thieves, pimps and bawds | Paul Dwyer |
+| Merchants, thieves, pimps and bawds | Richard Levy |
+| Merchants, thieves, pimps and bawds | Robert Phalen |
+| Merchants, thieves, pimps and bawds | Ruth Attaway |
 | Miss Alithea | Carolyn Coates |
 | Mr. Dorilant | Edward Winter |
 | Mr. Harcourt | Robert Stattel |
@@ -471,18 +744,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | David Sullivan | Understudy/Swing |
+| Understudy | Elaine Eldridge | Understudy/Swing |
+| Understudy | Erica Yohn | Understudy/Swing |
+| Understudy | Glenn Maze | Understudy/Swing |
+| Understudy | Angela Wood | Understudy/Swing |
+| Understudy | Jack Waltzer | Understudy/Swing |
+| Understudy | James Dukas | Understudy/Swing |
+| Understudy | Mariclare Costello | Understudy/Swing |
+| Understudy | Robert Phalen | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Stanley Silverman |
 | composer (incidental music) | Stanley Silverman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Tim Ward |
+| Choreographer | David Sullivan |
+| Director | Robert Symonds |
 | assistant director | Timothy Ward |
 | choreographer | David Sullivan |
 | director | Robert Symonds |
@@ -491,6 +782,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Hart Stearns |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | James Hart Stearns |
 | associate designer | James F Göhl |
 | costume designer | James Hart Stearns |
 | lighting designer | Jean Rosenthal |
@@ -499,6 +793,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Stanley Gilkey |
+| Press Representative | Barry Hyams, Susan Bloch |
+| Producer | Lincoln Center Theater |
 | general manager | Stanley Gilkey |
 | press representative | Barry Hyams |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -507,6 +804,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Kershaw |
+| Stage Manager | Howard Fischer |
 | production stage manager | James Kershaw |
 | stage manager | Howard Fischer |
 
@@ -518,6 +817,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musician | Howard Collins, Jeffrey Levine, Martha Gerhart, Richard Fitz |
+| Writer | William Wycherley |
 | musician | Jeffrey Levine |
 | playwright | William Wycherley |
 
@@ -539,8 +840,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -548,7 +847,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-11-16"
-  closing: null
+  closing: "1927-11-30"
 counts:
   previews: null
   performances: 13
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1927-11-16"
-      end: null
+      end: "1927-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Richard Barton Ware"
+      performer: "Lawrence Fletcher"
+      person_id: "65292"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,8 +150,15 @@ people:
       role: "director (staging)"
       name: "Frank S Merlin"
       person_id: "35925"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank S Merlin"
+      person_id: "35925"
   producers:
     - role: "producer"
+      name: "James W Elliott"
+      person_id: "52256"
+    - role: "Producer"
       name: "James W Elliott"
       person_id: "52256"
   crew: []
@@ -183,7 +197,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -213,12 +226,13 @@ sources:
 | --- | --- |
 | Opened | 1927-11-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-11-30 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -243,12 +257,17 @@ No pre-Broadway engagement recorded.
 | Prince Ferdinand | Guy Phillips |
 | Princess Maria | Jean Hartryce |
 | Richard Barton Ware | Larry Fletcher |
+| Richard Barton Ware | Lawrence Fletcher |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -258,6 +277,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank S Merlin |
 | director (staging) | Frank S Merlin |
 
 ## Design
@@ -268,6 +288,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James W Elliott |
 | producer | James W Elliott |
 
 ## Stage Crew
@@ -282,6 +303,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank S Merlin |
 | playwright | Frank S Merlin |
 
 ## Box Office
@@ -302,7 +324,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

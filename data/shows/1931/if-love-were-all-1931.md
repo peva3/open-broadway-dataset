@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1931-11-13"
       end: null
@@ -101,10 +101,17 @@ people:
       role: "director (staging)"
       name: "Agnes Morgan"
       person_id: "1355"
+    - department: "direction"
+      role: "Staging"
+      name: "Agnes Morgan"
+      person_id: "1355"
   producers:
     - role: "producer"
       name: "Inc. Actors-Managers"
       person_id: "644"
+    - role: "Producer"
+      name: "Actors-Managers, Inc."
+      person_id: "pbp-actorsmanagersinc"
   crew: []
   orchestra: []
   replacements: []
@@ -167,7 +174,7 @@ sources:
 
 # If Love Were All
 
-*Original production · opened 13 November 1931 at the Booth Theatre (Broadway), New York*
+*Original production · opened 13 November 1931 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -181,11 +188,12 @@ In June 2009, an Off-Broadway play of the same name about Coward's relationship 
 | --- | --- |
 | Opened | 1931-11-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -212,6 +220,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -220,6 +232,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Agnes Morgan |
 | director (staging) | Agnes Morgan |
 
 ## Design
@@ -230,6 +243,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Actors-Managers, Inc. |
 | producer | Inc. Actors-Managers |
 
 ## Stage Crew
@@ -244,6 +258,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Agnes Morgan |
 | playwright | Cutler Hatch |
 
 ## Box Office

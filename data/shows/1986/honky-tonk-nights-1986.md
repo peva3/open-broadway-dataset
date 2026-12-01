@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-06-23"
   opening: "1986-08-07"
   closing: "1986-08-09"
 counts:
-  previews: null
+  previews: 14
   performances: 4
   intermissions: 1
 runtime_minutes: null
@@ -212,7 +212,91 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sampson Philharmonia Member"
+      performer: "Kamau Adilifu"
+      person_id: "pbp-kamauadilifu"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sampson Philharmonia Member"
+      performer: "George Broderick"
+      person_id: "38426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivy Vine"
+      performer: "Kyme"
+      person_id: "pbp-kyme"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sampson Philharmonia Member"
+      performer: "Gregory Maker"
+      person_id: "41989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sampson Philharmonia Member"
+      performer: "James Sedlar"
+      person_id: "52139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sampson Philharmonia Member"
+      performer: "Andrew Stein"
+      person_id: "4802"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lily Meadows"
+      performer: "Susan Beaubian"
+      person_id: "102028"
+      covers: null
+      start: null
+      end: null
+    - character: "Armistead Sampson"
+      performer: "Lloyd Culbreath"
+      person_id: "68225"
+      covers: null
+      start: null
+      end: null
+    - character: "Ivy Vine"
+      performer: "Yolanda Graves"
+      person_id: "112288"
+      covers: null
+      start: null
+      end: null
+    - character: "Countess Aida; Kitty Stark; Ruby Bush"
+      performer: "Julia Lema"
+      person_id: "60984"
+      covers: null
+      start: null
+      end: null
+    - character: "Montgomery Boyd; Sparks Roberts; Winston Grey"
+      performer: "Charles Bernard Murray"
+      person_id: "15974"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Sampson; George Gooseberry"
+      performer: "Keith Rozie"
+      person_id: "63018"
+      covers: null
+      start: null
+      end: null
+    - character: "Barney Walker"
+      performer: "Danny Strayhorn"
+      person_id: "21210"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -232,12 +316,36 @@ people:
       role: "composer"
       name: "Michael Valenti"
       person_id: "79256"
+    - department: "music"
+      role: "Musical Director"
+      name: "George Broderick"
+      person_id: "38426"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "George Broderick"
+      person_id: "38426"
     - department: "direction"
       role: "director/choreographer"
       name: "Ernest O Flatt"
       person_id: "31552"
     - department: "direction"
       role: "associate choreographer"
+      name: "Toni Kaye"
+      person_id: "105800"
+    - department: "direction"
+      role: "Director"
+      name: "Ernest O Flatt"
+      person_id: "31552"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ernest O Flatt"
+      person_id: "31552"
+    - department: "direction"
+      role: "Associate Choreographer"
       name: "Toni Kaye"
       person_id: "105800"
     - department: "design"
@@ -256,6 +364,26 @@ people:
       role: "scenic designer"
       name: "Robert Cothran"
       person_id: "93918"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Cothran"
+      person_id: "93918"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mardi Philips"
+      person_id: "72249"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair Design"
+      name: "Marc Daniels"
+      person_id: "71993"
   producers:
     - role: "producer"
       name: "Allen M Shore"
@@ -263,6 +391,12 @@ people:
     - role: "producer (in association with)"
       name: "Marty Feinberg"
       person_id: "75411"
+    - role: "Producer"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "Producer"
+      name: "Allen M Shore"
+      person_id: "3792"
   crew:
     - role: "assistant stage manager"
       name: "Clifford Schwartz"
@@ -273,6 +407,15 @@ people:
     - role: "stage manager"
       name: "Mark Rubinsky"
       person_id: "74779"
+    - role: "Production Stage Manager"
+      name: "Larry Forde"
+      person_id: "64695"
+    - role: "Stage Manager"
+      name: "Mark Rubinsky"
+      person_id: "74779"
+    - role: "Assistant Stage Manager"
+      name: "Clifford Schwartz"
+      person_id: "19112"
   orchestra: []
   replacements: []
 box_office:
@@ -319,11 +462,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -351,7 +491,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1986-08-07 |
-| Previewed from | — |
+| Previewed from | 1986-06-23 |
+| Previews | 14 |
 | Closed | 1986-08-09 |
 | Performances | 4 |
 | Intermissions | 1 |
@@ -374,6 +515,7 @@ No pre-Broadway engagement recorded.
 | Countess Aida | Julia Lema Jackson |
 | George Gooseberry | Reginald Vel Johnson |
 | George Gooseberry | Reginald VelJohnson |
+| Ivy Vine | Kyme |
 | Kitty Stark | Robin Kersey |
 | Lily Meadows | Teresa Burrell |
 | Montgomery Boyd | M Demby Cain |
@@ -388,9 +530,14 @@ No pre-Broadway engagement recorded.
 | Sampson Philharmonia | John Gate |
 | Sampson Philharmonia | Kaman Adilifu |
 | Sampson Philharmonia Member | David Krane |
+| Sampson Philharmonia Member | George Broderick |
+| Sampson Philharmonia Member | Gregory Maker |
+| Sampson Philharmonia Member | Andrew Stein |
+| Sampson Philharmonia Member | James Sedlar |
 | Sampson Philharmonia Member | John Gale |
 | Sampson Philharmonia Member | Quinten White |
 | Sampson Philharmonia Member | Robert Keller |
+| Sampson Philharmonia Member | Kamau Adilifu |
 | Sparks Roberts | Lloyd Culbreath |
 | Winston Grey | Keith Rozie |
 
@@ -398,12 +545,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Armistead Sampson | Lloyd Culbreath | Understudy/Swing |
+| Barney Walker | Danny Strayhorn | Understudy/Swing |
+| Billy Sampson; George Gooseberry | Keith Rozie | Understudy/Swing |
+| Countess Aida; Kitty Stark; Ruby Bush | Julia Lema | Understudy/Swing |
+| Ivy Vine | Yolanda Graves | Understudy/Swing |
+| Lily Meadows | Susan Beaubian | Understudy/Swing |
+| Montgomery Boyd; Sparks Roberts; Winston Grey | Charles Bernard Murray | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Jim Tyler |
+| Musical Director | George Broderick |
+| Vocal Arrangements | George Broderick |
 | composer | Michael Valenti |
 | dance music arranger | David Krane |
 | lyricist | David Campbell |
@@ -413,6 +575,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Toni Kaye |
+| Choreographer | Ernest O Flatt |
+| Director | Ernest O Flatt |
 | associate choreographer | Toni Kaye |
 | director/choreographer | Ernest O Flatt |
 
@@ -420,6 +585,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mardi Philips |
+| Hair Design | Marc Daniels |
+| Lighting Design | Natasha Katz |
+| Scenic Design | Robert Cothran |
+| Sound Design | Jack Mann |
 | costume designer | Mardi Philips |
 | hair designer | Marc Daniels |
 | lighting designer | Natasha Katz |
@@ -429,6 +599,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Stuart Howard |
+| General Press Representative | Mark Goldstaub |
+| Producer | Allen M Shore, Edward H Davis |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Stuart Howard Associates |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -439,6 +613,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Clifford Schwartz |
+| Production Stage Manager | Larry Forde |
+| Stage Manager | Mark Rubinsky |
 | assistant stage manager | Clifford Schwartz |
 | production stage manager | Larry Forde |
 | stage manager | Mark Rubinsky |
@@ -451,6 +628,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | David Campbell, Ralph G. Allen |
+| Dance Arrangements | David Krane |
+| Dance Captain | Robin Kersey |
+| Lyrics | David Campbell, Ralph G. Allen |
+| Music | Michael Valenti |
+| Photographer | Bert Andrews |
+| Produced in association with | Marty Feinberg, Schellie Archbold |
+| Production Supervisor | Jeremiah J Harris |
 | dance captain | Robin Kersey |
 | music contractor | "Red" Seymour Press |
 | production photographer | Bert Andrews |
@@ -488,15 +673,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

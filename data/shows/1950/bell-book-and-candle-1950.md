@@ -73,8 +73,20 @@ people:
       role: "director"
       name: "John Van+Druten"
       person_id: "58724"
+    - department: "direction"
+      role: "Director"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "design"
       role: "scenic designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
       name: "George Jenkins"
       person_id: "38939"
   producers:
@@ -84,11 +96,23 @@ people:
     - role: "assistant to the producer"
       name: "Irving Schneider"
       person_id: "48802"
+    - role: "Assistant to the Producer"
+      name: "Irving Schneider"
+      person_id: "48802"
+    - role: "Producer"
+      name: "Irene Mayer Selznick"
+      person_id: "48505"
   crew:
     - role: "production stage manager"
       name: "Jose Véga"
       person_id: "59334"
     - role: "stage manager"
+      name: "Joseph Leon"
+      person_id: "59762"
+    - role: "Production Stage Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Stage Manager"
       name: "Joseph Leon"
       person_id: "59762"
   orchestra: []
@@ -164,6 +188,7 @@ A later West End production at London's Phoenix Theatre opened on October 5, 195
 | --- | --- |
 | Opened | 1950-11-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-06-02 |
 | Performances | 233 |
 | Intermissions | 0 |
@@ -191,6 +216,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -199,18 +228,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Van+Druten |
 | director | John Van+Druten |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | scenic designer | George Jenkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Irving Schneider |
+| Company Manager | Max Siegel |
+| Press Representative | Ben Kornzweig |
+| Producer | Irene Mayer Selznick |
 | assistant to the producer | Irving Schneider |
 | company manager | Max Siegel |
 | press representative | Ben Kornzweig |
@@ -220,6 +256,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jose Véga |
+| Stage Manager | Joseph Leon |
 | production stage manager | Jose Véga |
 | stage manager | Joseph Leon |
 
@@ -231,6 +269,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Miss Palmer's costumes | Valentina |
+| Other costumes designed | Anna Hill Johnstone |
+| Writer | John Van+Druten |
 | playwright | John Van+Druten |
 | production assistant | Ethel Wald |
 | theatre owner / operator | The Shubert Organization |

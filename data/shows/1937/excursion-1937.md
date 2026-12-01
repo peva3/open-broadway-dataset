@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-04-09"
-  closing: null
+  closing: "1937-07-17"
 counts:
   previews: null
   performances: 116
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1937-04-09"
-      end: null
+      end: "1937-07-17"
       note: null
   pre_broadway:
     flagged: false
@@ -282,6 +282,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Woods"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passenger"
+      performer: "William Redfield"
+      person_id: "111368"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -290,12 +304,23 @@ people:
       role: "director (staging)"
       name: "C Worthington Miner"
       person_id: "13876"
+    - department: "direction"
+      role: "Staging"
+      name: "Worthington Miner"
+      person_id: "112130"
     - department: "design"
       role: "scenic designer"
       name: "GE Calthrop"
       person_id: "37405"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
   producers:
     - role: "producer"
+      name: "John C Wilson"
+      person_id: "57054"
+    - role: "Producer"
       name: "John C Wilson"
       person_id: "57054"
   crew: []
@@ -334,7 +359,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -364,12 +388,13 @@ sources:
 | --- | --- |
 | Opened | 1937-04-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-07-17 |
 | Performances | 116 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -400,6 +425,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Loschavio | Shirley Booth |
 | Obediah Rich | Whitford Kane |
 | Passenger | Sylvia Weld |
+| Passenger | William Redfield |
 | Passenger | Billy Redfield |
 | Passenger | Dorothy Brackett |
 | Passenger | Eric Walz |
@@ -415,12 +441,17 @@ No pre-Broadway engagement recorded.
 | Tessie | Sylvia Leigh |
 | Tony | Joseph Olney |
 | Woods | Anthony Ross |
+| Woods | Anthony Ross |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -430,18 +461,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Worthington Miner |
 | director (staging) | C Worthington Miner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Gladys E Calthrop |
 | scenic designer | GE Calthrop |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | John C Wilson |
 | producer | John C Wilson |
 
 ## Stage Crew
@@ -456,6 +490,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Victor Wolfson |
 | playwright | Victor Wolfson |
 
 ## Box Office
@@ -476,7 +511,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

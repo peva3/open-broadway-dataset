@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1956-10-23"
       end: "1957-01-12"
@@ -268,6 +268,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Keeper of the Prison"
+      performer: "Graeme Campbell"
+      person_id: "41757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Bolingbroke"
+      performer: "Charles Gray"
+      person_id: "16370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sir Pierce of Exton"
+      performer: "Donald Homer"
+      person_id: "24274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Groom of the King's Stable; Servant to the Duke of York"
+      performer: "Aubrey Morris"
+      person_id: "7572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Herald to Mowbray"
+      performer: "Peter Needham"
+      person_id: "89351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Green; Servant to Exton"
+      performer: "Derek New"
+      person_id: "23127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Salisbury; Ensemble"
+      performer: "Timothy Parkes"
+      person_id: "105090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bagot; Ensemble"
+      performer: "Alan Penn"
+      person_id: "1906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gardener; Page to Richard"
+      performer: "Job Stewart"
+      person_id: "56156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gardener; Servant to Exton"
+      performer: "Keith Taylor"
+      person_id: "63028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bushy; Ensemble"
+      performer: "James Villiers"
+      person_id: "52247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles West"
+      person_id: "pbp-charleswest"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lord Scroop of Berkeley"
+      performer: "John Woodvine"
+      person_id: "58860"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -280,6 +371,14 @@ people:
       role: "composer (incidental music)"
       name: "Christopher Whelen"
       person_id: "18175"
+    - department: "music"
+      role: "Conductor"
+      name: "Arthur Lief"
+      person_id: "7147"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Christopher Whelen"
+      person_id: "18175"
     - department: "direction"
       role: "director (stage director)"
       name: "John Murphy"
@@ -288,8 +387,28 @@ people:
       role: "director"
       name: "Michael Benthall"
       person_id: "78461"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Benthall"
+      person_id: "78461"
+    - department: "direction"
+      role: "Stage Director"
+      name: "John Murphy"
+      person_id: "58214"
+    - department: "direction"
+      role: "Administrative Director for the Old Vic Company"
+      name: "Alfred Francis"
+      person_id: "2933"
     - department: "design"
       role: "scenic designer"
+      name: "Leslie Hurry"
+      person_id: "66703"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leslie Hurry"
+      person_id: "66703"
+    - department: "design"
+      role: "Costume Design"
       name: "Leslie Hurry"
       person_id: "66703"
   producers:
@@ -299,6 +418,15 @@ people:
     - role: "producer (original producer)"
       name: "Old Vic"
       person_id: "85704"
+    - role: "Producer"
+      name: "Old Vic Trust, Ltd."
+      person_id: "pbp-oldvictrustltd"
+    - role: "Producer"
+      name: "Arts Council of Great Britain"
+      person_id: "pbp-artscouncilofgreatbritain"
+    - role: "Original Producer"
+      name: "The Old Vic Theatre"
+      person_id: "pbp-theoldvictheatre"
   crew:
     - role: "assistant stage manager"
       name: "Joe Scott Parkinson"
@@ -306,6 +434,18 @@ people:
     - role: "stage manager"
       name: "John Wayne"
       person_id: "58799"
+    - role: "Stage Manager"
+      name: "John Wayne"
+      person_id: "58799"
+    - role: "Stage Manager"
+      name: "Elizabeth Butterfield"
+      person_id: "pbp-elizabethbutterfield"
+    - role: "Assistant Stage Manager"
+      name: "Joe Scott Parkinson"
+      person_id: "56504"
+    - role: "Old Vic Theatre Production Manager"
+      name: "J.A. Titcombe"
+      person_id: "pbp-jatitcombe"
   orchestra: []
   replacements: []
 box_office:
@@ -361,7 +501,7 @@ sources:
 
 # King Richard II
 
-*Revival play · opened 23 October 1956 at the Winter Garden Theatre (Broadway), New York*
+*Revival play · opened 23 October 1956 at the Winter Garden Theatre, New York*
 
 ## Run
 
@@ -369,11 +509,12 @@ sources:
 | --- | --- |
 | Opened | 1956-10-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-01-12 |
 | Performances | 27 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -384,10 +525,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bagot; Ensemble | Alan Penn |
 | Bishop of Carlisle | Denis Holmes |
+| Bushy; Ensemble | James Villiers |
 | Duke of Aumerle | Jeremy Brett |
 | Duke of York | Richard Wordsworth |
 | Earl of Northumberland | Ernest Hare |
+| Earl of Salisbury; Ensemble | Timothy Parkes |
 | Ensemble | Timothy Parkes |
 | Ensemble | Tom Kneebone |
 | Ensemble | "ii" Charles West |
@@ -399,8 +543,18 @@ No pre-Broadway engagement recorded.
 | Ensemble | Keith Taylor |
 | Ensemble | Peter Bowles |
 | Ensemble | Peter Needham |
+| Ensemble | Charles West |
+| Ensemble; Gardener; Servant to Exton | Keith Taylor |
+| Ensemble; Green; Servant to Exton | Derek New |
+| Ensemble; Groom of the King's Stable; Servant to the Duke of York | Aubrey Morris |
+| Ensemble; Herald to Mowbray | Peter Needham |
+| Ensemble; Keeper of the Prison | Graeme Campbell |
+| Ensemble; Lord Scroop of Berkeley | John Woodvine |
+| Ensemble; Sir Pierce of Exton | Donald Homer |
 | Gardener | Job Stewart |
+| Gardener; Page to Richard | Job Stewart |
 | Green | Derek New |
+| Henry Bolingbroke | Charles Gray |
 | Henry Bolingbroke | Oliver Gray |
 | Henry Percy | John Greenwood |
 | Herald to Bolingbroke | Daniel Moynihan |
@@ -425,10 +579,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Arthur Lief |
+| Incidental Music | Christopher Whelen |
 | composer (incidental music) | Christopher Whelen |
 | conductor | Arthur Lief |
 
@@ -436,6 +596,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Administrative Director for the Old Vic Company | Alfred Francis |
+| Director | Michael Benthall |
+| Stage Director | John Murphy |
 | director | Michael Benthall |
 | director (stage director) | John Murphy |
 
@@ -443,12 +606,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Leslie Hurry |
+| Scenic Design | Leslie Hurry |
 | scenic designer | Leslie Hurry |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Associate Press Representative | Michael Sweeley |
+| Company Manager | Roy Jones |
+| General Press Representative | Martin Feinstein, Patrick Ide |
+| Old Vic Theatre Publicity Manager | Patrick Ide |
+| Original Producer | The Old Vic Theatre |
+| Producer | Arts Council of Great Britain, Old Vic Trust, Ltd. |
 | advertising | Lawrence Weiner |
 | associate press representative | Michael Sweeley |
 | company manager | Roy Jones |
@@ -460,6 +632,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joe Scott Parkinson |
+| Old Vic Theatre Production Manager | J.A. Titcombe |
+| Stage Manager | Elizabeth Butterfield, John Wayne |
 | assistant stage manager | Joe Scott Parkinson |
 | stage manager | John Wayne |
 
@@ -471,6 +646,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Elizabeth Montgomery |
+| Playwright | William Shakespeare |
+| Produced under the management of | S Hurok |
+| Scenic Supervisor | Mordecai Gorelik |
+| This production first presented on January 18, 1955 | The Old Vic Theatre |
+| Tour Manager | Douglas Morris |
 | costume supervisor | Elizabeth Montgomery |
 | playwright | William Shakespeare |
 | scenic supervisor | Mordecai Gorelik |

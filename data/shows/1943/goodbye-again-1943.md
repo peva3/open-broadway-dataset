@@ -115,12 +115,31 @@ people:
       role: "director (staging)"
       name: "Marjorie Maynard"
       person_id: "74448"
+    - department: "direction"
+      role: "Director"
+      name: "Mary Elizabeth Sherwood"
+      person_id: "75729"
+    - department: "direction"
+      role: "Director"
+      name: "Marjorie Maynard"
+      person_id: "74448"
+    - department: "direction"
+      role: "Staging"
+      name: "Marjorie Maynard"
+      person_id: "74448"
     - department: "design"
       role: "scenic designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
   producers:
     - role: "producer"
+      name: "Mary Elizabeth Sherwood"
+      person_id: "75729"
+    - role: "Producer"
       name: "Mary Elizabeth Sherwood"
       person_id: "75729"
   crew: []
@@ -188,6 +207,7 @@ sources:
 | --- | --- |
 | Opened | 1943-11-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-11-14 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -221,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -229,18 +253,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Marjorie Maynard, Mary Elizabeth Sherwood |
+| Staging | Marjorie Maynard |
 | director (staging) | Marjorie Maynard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Mary Elizabeth Sherwood |
 | producer | Mary Elizabeth Sherwood |
 
 ## Stage Crew
@@ -255,6 +283,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Allan Scott, George Haight |
+| Writer | Allan Scott, George Haight |
 | playwright | "ii" Allan Scott |
 
 ## Box Office

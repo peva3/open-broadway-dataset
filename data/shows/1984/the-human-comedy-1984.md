@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-03-20"
   opening: "1984-04-05"
   closing: "1984-04-15"
 counts:
@@ -240,7 +240,105 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Marcus Macauley"
+      performer: "Donnie Kehr"
+      person_id: "24494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Liza Kirchner"
+      person_id: "68157"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Kate Macauley"
+      performer: "Cass Morgan"
+      person_id: "15264"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Mr. Grogan"
+      performer: "David Vogel"
+      person_id: "22384"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Hicks"
+      performer: "Debra Byrd"
+      person_id: "22724"
+      covers: null
+      start: null
+      end: null
+    - character: "Ulysses Macauley"
+      performer: "Marc Stephen DelGatto"
+      person_id: "72060"
+      covers: null
+      start: null
+      end: null
+    - character: "Spangler"
+      performer: "Walter Hudson"
+      person_id: "109122"
+      covers: null
+      start: null
+      end: null
+    - character: "Beautiful Music"
+      performer: "David Lawrence Johnson"
+      person_id: "21967"
+      covers: null
+      start: null
+      end: null
+    - character: "Mexican Woman; Mrs. Kate Macauley"
+      performer: "Liza Kirchner"
+      person_id: "68157"
+      covers: null
+      start: null
+      end: null
+    - character: "Diana Steed; Helen"
+      performer: "Kathleen Rowe McAllen"
+      person_id: "62552"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcus Macauley; Spangler"
+      performer: "Grady Mulligan"
+      person_id: "41755"
+      covers: null
+      start: null
+      end: null
+    - character: "Bess Macauley; Mary Arena"
+      performer: "Donna Murphy"
+      person_id: "24471"
+      covers: null
+      start: null
+      end: null
+    - character: "Thief"
+      performer: "Daniel Noel"
+      person_id: "21021"
+      covers: null
+      start: null
+      end: null
+    - character: "Tobey"
+      performer: "Louis Padilla"
+      person_id: "69217"
+      covers: null
+      start: null
+      end: null
+    - character: "Felix; Trainman"
+      performer: "Vernon Spencer"
+      person_id: "107018"
+      covers: null
+      start: null
+      end: null
+    - character: "Homer Macauley"
+      performer: "Dan Tramon"
+      person_id: "20759"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -252,6 +350,18 @@ people:
       role: "conductor"
       name: "Tania León"
       person_id: "103041"
+    - department: "music"
+      role: "Musical Director"
+      name: "Galt MacDermot"
+      person_id: "37568"
+    - department: "music"
+      role: "Conductor"
+      name: "Tania León"
+      person_id: "103041"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Galt MacDermot"
+      person_id: "37568"
     - department: "direction"
       role: "nysf technical director"
       name: "Mervyn Haines Jr."
@@ -260,6 +370,14 @@ people:
       role: "director"
       name: "Wilford Leach"
       person_id: "109861"
+    - department: "direction"
+      role: "Director"
+      name: "Wilford Leach"
+      person_id: "109861"
+    - department: "direction"
+      role: "NYSF Technical Director"
+      name: "Mervyn Haines Jr."
+      person_id: "78318"
     - department: "design"
       role: "lighting designer"
       name: "James F Ingalls"
@@ -284,6 +402,34 @@ people:
       role: "projection designer"
       name: "Wendall Harrington"
       person_id: "109665"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bob Shaw"
+      person_id: "12147"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rita Ryack"
+      person_id: "93540"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair Design"
+      name: "Marlies Vallant"
+      person_id: "74884"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Marlies Vallant"
+      person_id: "74884"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -291,6 +437,18 @@ people:
     - role: "producer"
       name: "Joseph Papp"
       person_id: "59906"
+    - role: "Producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Associate Producer for the NYSF"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
+    - role: "Original Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
   crew:
     - role: "production stage manager"
       name: "\"ii\" Alan Fox"
@@ -299,6 +457,15 @@ people:
       name: "Andrew Mihok"
       person_id: "4766"
     - role: "stage manager"
+      name: "K Siobhan Phelan"
+      person_id: "61660"
+    - role: "NYSF Production Manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "Production Stage Manager"
+      name: "Alan Fox"
+      person_id: "pbp-alanfox"
+    - role: "Stage Manager"
       name: "K Siobhan Phelan"
       person_id: "61660"
   orchestra: []
@@ -347,11 +514,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -389,7 +554,8 @@ William Saroyan's tale originated as a screenplay he had been hired to write and
 | Field | Value |
 | --- | --- |
 | Opened | 1984-04-05 |
-| Previewed from | — |
+| Previewed from | 1984-03-20 |
+| Previews | unknown |
 | Closed | 1984-04-15 |
 | Performances | 13 |
 | Intermissions | 1 |
@@ -412,6 +578,7 @@ No pre-Broadway engagement recorded.
 | Helen | Anne Marie Bobby |
 | Homer Macauley | Stephen Geoffreys |
 | Marcus Macauley | Don Kehr |
+| Marcus Macauley | Donnie Kehr |
 | Mary Arena | Caroline Peyton |
 | Mary Arena | Donna Murphy |
 | Mexican Woman | Olga Merediz |
@@ -431,6 +598,7 @@ No pre-Broadway engagement recorded.
 | Townsperson | Vernon Spencer |
 | Townsperson | Dan Tramon |
 | Townsperson | Lisa Kirchner |
+| Townsperson | Liza Kirchner |
 | Townsperson | Marc Stephen DelGatto |
 | Trainman | David Lawrence Johnson |
 | Ulysses Macauley | Josh Blake |
@@ -440,12 +608,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beautiful Music | David Lawrence Johnson | Understudy/Swing |
+| Bess Macauley; Mary Arena | Donna Murphy | Understudy/Swing |
+| Diana Steed; Helen | Kathleen Rowe McAllen | Understudy/Swing |
+| Felix; Trainman | Vernon Spencer | Understudy/Swing |
+| Homer Macauley | Dan Tramon | Understudy/Swing |
+| Marcus Macauley; Spangler | Grady Mulligan | Understudy/Swing |
+| Mexican Woman; Mrs. Kate Macauley | Liza Kirchner | Understudy/Swing |
+| Miss Hicks | Debra Byrd | Understudy/Swing |
+| Mrs. Kate Macauley | Cass Morgan | Understudy/Swing |
+| Spangler | Walter Hudson | Understudy/Swing |
+| Swing; Mr. Grogan | David Vogel | Understudy/Swing |
+| Thief | Daniel Noel | Understudy/Swing |
+| Tobey | Louis Padilla | Understudy/Swing |
+| Ulysses Macauley | Marc Stephen DelGatto | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Tania León |
+| Music Orchestrations | Galt MacDermot |
+| Musical Director | Galt MacDermot |
 | conductor | Tania León |
 | musical director | Galt MacDermot |
 
@@ -453,6 +643,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Wilford Leach |
+| NYSF Technical Director | Mervyn Haines Jr. |
 | director | Wilford Leach |
 | nysf technical director | Mervyn Haines Jr. |
 
@@ -460,6 +652,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rita Ryack |
+| Hair Design | Marlies Vallant |
+| Lighting Design | James F Ingalls |
+| Make-Up Design | Marlies Vallant |
+| Projection Design | Wendall K Harrington |
+| Scenic Design | Bob Shaw |
+| Sound Design | Thomas Morse |
 | costume designer | Rita Ryack |
 | lighting designer | James F Ingalls |
 | make-up designer | Marlies Vallant |
@@ -471,6 +670,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer for the NYSF | Jason Steven Cohen |
+| Company Manager | David Conte |
+| General Manager | Laurel Ann Wilson |
+| NYSF General Press Representative | Merle Debuskey |
+| Original Producer | New York Shakespeare Festival |
+| Press Representative | Richard Kornberg |
+| Producer | Joseph Papp, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | David Conte |
 | general manager | Laurel Ann Wilson |
@@ -483,6 +690,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| NYSF Production Manager | Andrew Mihok |
+| Production Stage Manager | Alan Fox |
+| Stage Manager | K Siobhan Phelan |
 | nysf production manager | Andrew Mihok |
 | production stage manager | "ii" Alan Fox |
 | stage manager | K Siobhan Phelan |
@@ -495,6 +705,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From the novel by | William Saroyan |
+| Libretto | William Dumaresq |
+| Music | Galt MacDermot |
+| Music Contractor | Charles C. Brown III |
+| Photographer | Martha Swope |
+| Poster Design | Paul Davis |
+| Vocal Consultant | Marjorie Rivingston |
 | assistant to ms. ryack | Richard Schurkamp |
 | librettist | William Dumaresq |
 | music contractor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -526,15 +743,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

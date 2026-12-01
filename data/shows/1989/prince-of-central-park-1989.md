@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-10-24"
   opening: "1989-11-09"
   closing: "1989-11-11"
 counts:
-  previews: null
+  previews: 19
   performances: 4
   intermissions: 1
 runtime_minutes: null
@@ -177,7 +177,134 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Margie Miller"
+      performer: "Joanne Worley"
+      person_id: "56146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aerobics Student; Mannequin; Officer Simpson; Street Person; Tango Dancer; Tap Dancer"
+      performer: "Adrian Bailey"
+      person_id: "1153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "T J Meyers"
+      person_id: "102806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aerobics Instructor; Mannequin; Tango Dancer; Tap Dancer"
+      performer: "Stephen Bourneuf"
+      person_id: "101208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aerobics Student; Carpenter; Maitre d'"
+      performer: "Terry Eno"
+      person_id: "103534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aerobics Student; May Berg; Twitchy"
+      performer: "Anne Marie Gerard"
+      person_id: "5955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aerobics Student; Mannequin; Officer Washinski; Tango Dancer; Tap Dancer; Young Margie"
+      performer: "Ruth Gottschall"
+      person_id: "97182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aerobics Student; Mannequin; Stock Broker; Street Person; Tango Dancer; Tap Dancer; Young Richard"
+      performer: "John Hoshko"
+      person_id: "57751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bag Lady; Floor Walker"
+      performer: "Marilyn Hudgins"
+      person_id: "73845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bird Brain; Mannequin; Tango Dancer"
+      performer: "Jason Ma"
+      person_id: "pbp-jasonma"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes; Anna Squagliatoria; Mannequin; Tango Dancer; Tap Dancer"
+      performer: "Bonnie Perlman"
+      person_id: "12442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aerobics Student; Park Ranger Rupp; School Guard; Waiter"
+      performer: "Sel Vitella"
+      person_id: "99215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer; Feather; Mannequin; Tango Dancer"
+      performer: "Alice Yearsley"
+      person_id: "3515"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jay-Jay"
+      performer: "David Burdick"
+      person_id: "21572"
+      covers: null
+      start: null
+      end: null
+    - character: "Margie Miller"
+      performer: "Jan McArt"
+      person_id: "52412"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jody Keith Barrie"
+      person_id: "56206"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Agnes; Bag Lady; Sally"
+      performer: "Terry Iten"
+      person_id: "103551"
+      covers: null
+      start: null
+      end: null
+    - character: "Ballet Dancer; Feather"
+      performer: "Anne Marie Gerard"
+      person_id: "5955"
+      covers: null
+      start: null
+      end: null
+    - character: "Elmo"
+      performer: "Sean Grant"
+      person_id: "99136"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -209,6 +336,34 @@ people:
       role: "orchestrator (additional orchestrations)"
       name: "Larry Hochman"
       person_id: "64720"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joel Silberman"
+      person_id: "56616"
+    - department: "music"
+      role: "Conductor"
+      name: "Joel Silberman"
+      person_id: "56616"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Henry Aronson"
+      person_id: "45987"
+    - department: "music"
+      role: "Music Supervisor and Orchestrator"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Joel Silberman"
+      person_id: "56616"
+    - department: "music"
+      role: "Additional Vocal Arrangements"
+      name: "John McMahon"
+      person_id: "58128"
     - department: "direction"
       role: "associate choreographer"
       name: "Stephen Bourneuf"
@@ -217,6 +372,22 @@ people:
       role: "director/choreographer"
       name: "Tony Tanner"
       person_id: "105978"
+    - department: "direction"
+      role: "Director"
+      name: "Tony Tanner"
+      person_id: "105978"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Tony Tanner"
+      person_id: "105978"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Stephen Bourneuf"
+      person_id: "101208"
+    - department: "direction"
+      role: "Choreography Coach"
+      name: "Eric Barsness"
+      person_id: "pbp-ericbarsness"
     - department: "design"
       role: "sound designer"
       name: "Daryl Bornstein"
@@ -233,6 +404,46 @@ people:
       role: "hair and wig designer"
       name: "Scott Mortimer"
       person_id: "99029"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Bottari"
+      person_id: "pbp-michaelbottari"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Bottari"
+      person_id: "pbp-michaelbottari"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ronald Case"
+      person_id: "95732"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ronald Case"
+      person_id: "95732"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Norman Coates"
+      person_id: "85378"
+    - department: "design"
+      role: "Sound Design"
+      name: "Daryl Bornstein"
+      person_id: "21359"
+    - department: "design"
+      role: "Hair Design"
+      name: "Scott Mortimer"
+      person_id: "99029"
+    - department: "design"
+      role: "Wig Design"
+      name: "Scott Mortimer"
+      person_id: "99029"
+    - department: "design"
+      role: "Hair Design"
+      name: "Alan Francis"
+      person_id: "pbp-alanfrancis"
+    - department: "design"
+      role: "Wig Design"
+      name: "Alan Francis"
+      person_id: "pbp-alanfrancis"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -246,6 +457,21 @@ people:
     - role: "executive producer"
       name: "Karen Poindexter"
       person_id: "61827"
+    - role: "Producer"
+      name: "Abe Hirschfeld"
+      person_id: "pbp-abehirschfeld"
+    - role: "Producer"
+      name: "Jan McArt"
+      person_id: "52412"
+    - role: "Associate Producer"
+      name: "Belle M Deitch"
+      person_id: "9089"
+    - role: "Executive Producer"
+      name: "Karen Poindexter"
+      person_id: "61827"
+    - role: "Original Producer"
+      name: "Jan McArt's Cabaret Theatre"
+      person_id: "pbp-janmcartscabarettheatre"
   crew:
     - role: "assistant stage manager"
       name: "Michael A Clarke"
@@ -256,6 +482,15 @@ people:
     - role: "stage manager"
       name: "Susan Whelan"
       person_id: "102221"
+    - role: "Production Stage Manager"
+      name: "Steven Ehrenberg"
+      person_id: "101643"
+    - role: "Stage Manager"
+      name: "Susan Whelan"
+      person_id: "102221"
+    - role: "Assistant Stage Manager"
+      name: "Michael A Clarke"
+      person_id: "78401"
   orchestra: []
   replacements: []
 box_office:
@@ -301,11 +536,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -341,7 +573,8 @@ Prince of Central Park is a 1989 Broadway musical with music by Don Sebesky, lyr
 | Field | Value |
 | --- | --- |
 | Opened | 1989-11-09 |
-| Previewed from | — |
+| Previewed from | 1989-10-24 |
+| Previews | 19 |
 | Closed | 1989-11-11 |
 | Performances | 4 |
 | Intermissions | 1 |
@@ -358,7 +591,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aerobics Instructor | Stephen Bourneuf |
+| Aerobics Instructor; Mannequin; Tango Dancer; Tap Dancer | Stephen Bourneuf |
+| Aerobics Student; Carpenter; Maitre d' | Terry Eno |
+| Aerobics Student; Mannequin; Officer Simpson; Street Person; Tango Dancer; Tap Dancer | Adrian Bailey |
+| Aerobics Student; Mannequin; Officer Washinski; Tango Dancer; Tap Dancer; Young Margie | Ruth Gottschall |
+| Aerobics Student; Mannequin; Stock Broker; Street Person; Tango Dancer; Tap Dancer; Young Richard | John Hoshko |
+| Aerobics Student; May Berg; Twitchy | Anne Marie Gerard |
+| Aerobics Student; Park Ranger Rupp; School Guard; Waiter | Sel Vitella |
+| Agnes; Anna Squagliatoria; Mannequin; Tango Dancer; Tap Dancer | Bonnie Perlman |
+| Bag Lady; Floor Walker | Marilyn Hudgins |
+| Ballet Dancer; Feather; Mannequin; Tango Dancer | Alice Yearsley |
 | Bird Brain | "i" Jason Ma |
+| Bird Brain; Mannequin; Tango Dancer | Jason Ma |
 | Carpenter | T J Meyers |
 | Elmo | Anthony Galde |
 | Feather | Alice Yearsley |
@@ -370,6 +614,7 @@ No pre-Broadway engagement recorded.
 | Mannequin | John Hoshko |
 | Margie Miller | Jan McArt |
 | Margie Miller | Jo Anne Worley |
+| Margie Miller | Joanne Worley |
 | Park Ranger Rupp | Sel Vitella |
 | Performer | Terry Iten |
 | Performer | Jody Keith Barrie |
@@ -377,18 +622,37 @@ No pre-Broadway engagement recorded.
 | Tango Dancer | Bonnie Perlman |
 | Tap Dancer | Adrian Bailey |
 | Twitchy | Anne Marie Gerard |
+| Unnamed role | T J Meyers |
 | Young Margie | Ruth Gottschall |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ballet Dancer; Feather | Anne Marie Gerard | Understudy/Swing |
+| Elmo | Sean Grant | Understudy/Swing |
+| Jay-Jay | David Burdick | Understudy/Swing |
+| Margie Miller | Jan McArt | Understudy/Swing |
+| Swing | Jody Keith Barrie | Understudy/Swing |
+| Swing; Agnes; Bag Lady; Sally | Terry Iten | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Larry Hochman |
+| Additional Vocal Arrangements | John McMahon |
+| Associate Conductor | Henry Aronson |
+| Conductor | Joel Silberman |
+| Music Supervisor and Orchestrator | Don Sebesky |
+| Musical Director | Joel Silberman |
+| Vocal Arrangements | Joel Silberman |
 | associate conductor | Henry Aronson |
 | composer | Don Sebesky |
 | conductor | Joel Silberman |
@@ -401,6 +665,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Stephen Bourneuf |
+| Choreographer | Tony Tanner |
+| Choreography Coach | Eric Barsness |
+| Director | Tony Tanner |
 | associate choreographer | Stephen Bourneuf |
 | director/choreographer | Tony Tanner |
 
@@ -408,6 +676,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Michael Bottari, Ronald Case |
+| Hair Design | Alan Francis, Scott Mortimer |
+| Lighting Design | Norman Coates |
+| Scenic Design | Michael Bottari, Ronald Case |
+| Sound Design | Daryl Bornstein |
+| Wig Design | Alan Francis, Scott Mortimer |
 | costume designer | Ronald Case |
 | hair and wig designer | Scott Mortimer |
 | logo designer | Frank Verlizzo |
@@ -417,6 +691,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| Associate Producer | Belle M Deitch |
+| Casting | Elissa Meyers |
+| Company Manager | Richard Berg |
+| Executive Producer | Karen Poindexter |
+| General Manager | George Elmer |
+| General Press Representative | Shirley+Herz+Associates |
+| Original Producer | Jan McArt's Cabaret Theatre |
+| Press Representative | Robert H. Tompkins Company |
+| Producer | Abe Hirschfeld, Jan McArt |
 | advertising | LeDonne  Wilner |
 | associate producer | Belle M Deitch |
 | casting | Elissa Meyers |
@@ -432,6 +716,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Michael A Clarke |
+| Production Stage Manager | Steven Ehrenberg |
+| Stage Manager | Susan Whelan |
 | assistant stage manager | Michael A Clarke |
 | production stage manager | Steven Ehrenberg |
 | stage manager | Susan Whelan |
@@ -444,6 +731,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel | Evan H Rhodes |
+| Book | Evan H Rhodes |
+| Dance Arrangements | Henry Aronson |
+| Dog Owner and Handler | Dawn Animal Agency, Inc. |
+| Lyrics | Gloria Nissenson |
+| Music | Don Sebesky |
+| Music Contractor | Jim Young |
+| Promotions | Rachel Hirshfeld |
+| Subsequently Produced | The Al Hirschfeld Theatre |
+| Technical Supervisor | Theatrical Services, Inc. |
 | music contractor | Jim Young |
 | promotions | Rachel Hirshfeld |
 | source material (based on novel) | Evan H Rhodes |
@@ -481,14 +778,10 @@ The musical tells the story of Jay-Jay, a 12-year-old runaway who tries to escap
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

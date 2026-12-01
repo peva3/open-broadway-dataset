@@ -315,6 +315,7 @@ The Resistible Rise of Arturo Ui (German: Der aufhaltsame Aufstieg des Arturo Ui
 | --- | --- |
 | Opened | 1968-12-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1969-01-05 |
 | Performances | 10 |
 | Intermissions | 0 |
@@ -362,6 +363,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

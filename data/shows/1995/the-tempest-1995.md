@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-10-10"
   opening: "1995-11-01"
   closing: "1995-12-31"
 counts:
-  previews: null
+  previews: 25
   performances: 70
   intermissions: 0
 runtime_minutes: null
@@ -191,7 +191,108 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ceres; Kuroko"
+      performer: "Hilary Chaplain"
+      person_id: "46951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boatswain; Kuroko"
+      performer: "Adam Dannheisser"
+      person_id: "767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kuroko; Shipmaster"
+      performer: "Avery Glymph"
+      person_id: "7829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iris; Kuroko"
+      performer: "Midori Nakamura"
+      person_id: "79522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juno; Kuroko"
+      performer: "Sybyl Walker"
+      person_id: "102495"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gonzalo; Trinculo"
+      performer: "David Costabile"
+      person_id: "21640"
+      covers: null
+      start: null
+      end: null
+    - character: "Alonso; Sebastian"
+      performer: "Adam Dannheisser"
+      person_id: "767"
+      covers: null
+      start: null
+      end: null
+    - character: "Caliban; Ferdinand"
+      performer: "Avery Glymph"
+      person_id: "7829"
+      covers: null
+      start: null
+      end: null
+    - character: "Miranda"
+      performer: "Marin Hinkle"
+      person_id: "73895"
+      covers: null
+      start: null
+      end: null
+    - character: "Antonio; Ferdinand"
+      performer: "Neal Huff"
+      person_id: "84013"
+      covers: null
+      start: null
+      end: null
+    - character: "Adrian"
+      performer: "Michael McGuigan"
+      person_id: "78971"
+      covers: null
+      start: null
+      end: null
+    - character: "Ariel"
+      performer: "Midori Nakamura"
+      person_id: "79522"
+      covers: null
+      start: null
+      end: null
+    - character: "Prospero"
+      performer: "Miguel Perez"
+      person_id: "79555"
+      covers: null
+      start: null
+      end: null
+    - character: "Ceres; Iris; Juno"
+      performer: "Michelle M Robinson"
+      person_id: "79429"
+      covers: null
+      start: null
+      end: null
+    - character: "Ariel; Miranda"
+      performer: "Sybyl Walker"
+      person_id: "102495"
+      covers: null
+      start: null
+      end: null
+    - character: "Antonio; Boatswain; Shipmaster; Stephano"
+      performer: "Rainn Wilson"
+      person_id: "90976"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -209,6 +310,30 @@ people:
       person_id: "47230"
     - department: "direction"
       role: "nysf executive director"
+      name: "Laurie Beckelman"
+      person_id: "65174"
+    - department: "direction"
+      role: "Director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Hope Clarke"
+      person_id: "47230"
+    - department: "direction"
+      role: "NYSF Technical Director"
+      name: "Michael M. Grant"
+      person_id: "pbp-michaelmgrant"
+    - department: "direction"
+      role: "NYSF Director of Marketing"
+      name: "Evan Shapiro"
+      person_id: "32726"
+    - department: "direction"
+      role: "NYSF Director of Development"
+      name: "Margaret M Lioi"
+      person_id: "72538"
+    - department: "direction"
+      role: "NYSF Executive Director"
       name: "Laurie Beckelman"
       person_id: "65174"
     - department: "design"
@@ -231,6 +356,54 @@ people:
       role: "costume designer"
       name: "Toni Leslie James"
       person_id: "105802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Markas Henry"
+      person_id: "74854"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Veronica Worts"
+      person_id: "107047"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Kristin Pondy"
+      person_id: "pbp-kristinpondy"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Bonnie McCoy"
+      person_id: "12435"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "John Lasiter"
+      person_id: "pbp-johnlasiter"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "JR Conklin"
+      person_id: "49976"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -244,6 +417,27 @@ people:
     - role: "nysf artistic producer"
       name: "Rosemarie Tichler"
       person_id: "96268"
+    - role: "NYSF Producer"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - role: "Producer"
+      name: "The Joseph Papp Public Theater / New York Shakespeare Festival"
+      person_id: "pbp-thejosephpapppublictheaternewyorkshakespearefestival"
+    - role: "NYSF Artistic Producer"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
+    - role: "NYSF Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "NYSF Associate Producer"
+      name: "Kevin Kline"
+      person_id: "63655"
+    - role: "NYSF Associate Producer"
+      name: "Morgan Jenness"
+      person_id: "pbp-morganjenness"
+    - role: "NYSF Associate Producer"
+      name: "Wiley Hausam"
+      person_id: "109858"
   crew:
     - role: "production stage manager"
       name: "Bonnie Panson"
@@ -254,6 +448,21 @@ people:
     - role: "nysf production manager"
       name: "Rik Kaye"
       person_id: "93404"
+    - role: "NYSF Production Manager"
+      name: "Rik Kaye"
+      person_id: "93404"
+    - role: "NYSF Associate Production Manager"
+      name: "Bonnie Metzgar"
+      person_id: "12436"
+    - role: "Production Stage Manager"
+      name: "Bonnie Panson"
+      person_id: "12441"
+    - role: "Stage Manager"
+      name: "Buzz Cohen"
+      person_id: "13614"
+    - role: "Stage Manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
   orchestra:
     - instrument: "viola da gamba / recorder"
       performer: "Curtis Woodside"
@@ -262,6 +471,26 @@ people:
     - instrument: "percussion / violin"
       performer: "Heather Paauwe"
       person_id: "44883"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Moussa Diabate"
+      person_id: "pbp-moussadiabate"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Eric Kivnick"
+      person_id: "31182"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Carlos Valdez"
+      person_id: "14535"
+      chair: null
+    - instrument: "Percussion / Violin"
+      performer: "Heather Paauwe"
+      person_id: "44883"
+      chair: null
+    - instrument: "Viola Da Gamba / Recorder"
+      performer: "Curtis Woodside"
+      person_id: "20150"
       chair: null
   replacements: []
 box_office:
@@ -352,11 +581,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -392,7 +618,8 @@ Although The Tempest is listed in the First Folio as the first of Shakespeare's 
 | Field | Value |
 | --- | --- |
 | Opened | 1995-11-01 |
-| Previewed from | — |
+| Previewed from | 1995-10-10 |
+| Previews | 25 |
 | Closed | 1995-12-31 |
 | Performances | 70 |
 | Intermissions | 0 |
@@ -412,11 +639,15 @@ No pre-Broadway engagement recorded.
 | Alonso | Miguel Perez |
 | Antonio | Nestor Serrano |
 | Ariel | Aunjanue Ellis |
+| Boatswain; Kuroko | Adam Dannheisser |
 | Caliban | Teagle F Bougere |
 | Ceres | Hilary Chaplain |
+| Ceres; Kuroko | Hilary Chaplain |
 | Ferdinand | Paul Whitthorne |
 | Gonzalo | MacIntyre Dixon |
+| Iris; Kuroko | Midori Nakamura |
 | Juno | Sybyl Walker |
+| Juno; Kuroko | Sybyl Walker |
 | Kuroko | David Costabile |
 | Kuroko | Marin Hinkle |
 | Kuroko | Adam Dannheisser |
@@ -426,6 +657,7 @@ No pre-Broadway engagement recorded.
 | Kuroko | Midori Nakamura |
 | Kuroko | Rainn Wilson |
 | Kuroko | Seamas L O'Brien |
+| Kuroko; Shipmaster | Avery Glymph |
 | Miranda | Carrie Preston |
 | Prospero | Patrick Stewart |
 | Sebastian | Graham Winton |
@@ -436,7 +668,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adrian | Michael McGuigan | Understudy/Swing |
+| Alonso; Sebastian | Adam Dannheisser | Understudy/Swing |
+| Antonio; Boatswain; Shipmaster; Stephano | Rainn Wilson | Understudy/Swing |
+| Antonio; Ferdinand | Neal Huff | Understudy/Swing |
+| Ariel | Midori Nakamura | Understudy/Swing |
+| Ariel; Miranda | Sybyl Walker | Understudy/Swing |
+| Caliban; Ferdinand | Avery Glymph | Understudy/Swing |
+| Ceres; Iris; Juno | Michelle M Robinson | Understudy/Swing |
+| Gonzalo; Trinculo | David Costabile | Understudy/Swing |
+| Miranda | Marin Hinkle | Understudy/Swing |
+| Prospero | Miguel Perez | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -448,6 +696,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Hope Clarke |
+| Director | George C Wolfe |
+| NYSF Director of Development | Margaret M Lioi |
+| NYSF Director of Marketing | Evan Shapiro |
+| NYSF Executive Director | Laurie Beckelman |
+| NYSF Technical Director | Michael M. Grant |
 | choreographer | Hope Clarke |
 | director | George C Wolfe |
 | nysf executive director | Laurie Beckelman |
@@ -456,6 +710,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Bonnie McCoy, Kristin Pondy |
+| Assistant Lighting Design | John Lasiter |
+| Assistant Scenic Design | Edward Pierce |
+| Assistant Sound Design | JR Conklin |
+| Associate Costume Design | Markas Henry, Veronica Worts |
+| Associate Lighting Design | David Weiner |
+| Costume Design | Toni Leslie James |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Riccardo Hernandez |
+| Sound Design | Dan Moses Schreier |
 | costume designer | Toni Leslie James |
 | lighting designer | Paul Gallo |
 | mask designer | Barbara Pollitt |
@@ -466,6 +730,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Michael Hurst |
+| Company Manager | Jeffrey M Wilson |
+| NYSF Artistic Producer | Rosemarie Tichler |
+| NYSF Associate Producer | Kevin Kline, Morgan Jenness, Wiley Hausam |
+| NYSF Casting | Heidi Griffiths, Jordan Thaler |
+| NYSF Executive Producer | Joey Parnes |
+| NYSF General Press Representative | Carol R Fineman |
+| NYSF Producer | George C Wolfe |
+| Producer | The Joseph Papp Public Theater / New York Shakespeare Festival |
 | advertising | Inc. Serino Coyne |
 | company manager | Jeffrey M Wilson |
 | nysf artistic producer | Rosemarie Tichler |
@@ -479,6 +753,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| NYSF Associate Production Manager | Bonnie Metzgar |
+| NYSF Production Manager | Rik Kaye |
+| Production Stage Manager | Bonnie Panson |
+| Stage Manager | Buzz Cohen, Lisa Buxbaum |
 | nysf production manager | Rik Kaye |
 | production stage manager | Bonnie Panson |
 | stage manager | Buzz Cohen |
@@ -487,6 +765,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Percussion | Carlos Valdez, Eric Kivnick, Moussa Diabate |
+| Percussion / Violin | Heather Paauwe |
+| Viola Da Gamba / Recorder | Curtis Woodside |
 | percussion / violin | Heather Paauwe |
 | viola da gamba / recorder | Curtis Woodside |
 
@@ -494,6 +775,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Mask and Puppet Design | Emily Gaunt, Stephen Kaplin |
+| By Special Arrangement with | Capital Cities / ABC Inc., Jujamcyn Theaters, The Shubert Organization |
+| Dance Captain | Michelle M Robinson |
+| Mask Design | Barbara Pollitt |
+| Musical Coordinator | Seymour Red Press |
+| NYSF Dramaturg | John Dias |
+| NYSF Literary Manager | Shelby Jiggetts |
+| Original Music | Carlos Valdez, Dan Moses Schreier |
+| Photographer | Carol Rosegg, Michal Daniel |
+| Playwright | William Shakespeare |
+| Puppet Design | Barbara Pollitt |
+| Rehearsal Dance Captain | Midori Nakamura |
+| Sword Consultant | J Steven White |
+| Vocal Coach | Teresa Bowers Parker |
+| Voice and Text Coach | Deborah Hecht |
 | dance captain | Michelle M Robinson |
 | musical coordinator | "Red" Seymour Press |
 | playwright | William Shakespeare |
@@ -547,13 +843,9 @@ In an epilogue, Prospero requests that the audience set him free – with their 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

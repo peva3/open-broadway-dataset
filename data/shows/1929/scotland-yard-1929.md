@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-09-27"
-  closing: null
+  closing: "1929-10-01"
 counts:
   previews: null
   performances: 27
@@ -22,7 +22,7 @@ venues:
     - name: "Sam H. Harris Theatre"
       city: "New York"
       start: "1929-09-27"
-      end: null
+      end: "1929-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -142,12 +142,29 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chief Inspector Yorke; Lieut. Graves"
+      performer: "Stapleton Kent"
+      person_id: "100991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "MacKillop; Superintendent Drewe"
+      performer: "Byron Russell"
+      person_id: "13654"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "A H Woods"
+      person_id: "211"
+    - role: "Producer"
       name: "A H Woods"
       person_id: "211"
   crew: []
@@ -185,7 +202,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -225,12 +241,13 @@ The force moved from Great Scotland Yard in 1890 to a newly completed building o
 | --- | --- |
 | Opened | 1929-09-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-10-01 |
 | Performances | 27 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Sam H. Harris Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -243,6 +260,7 @@ No pre-Broadway engagement recorded.
 | Capt. John Leigh, D.S.O. | Paul Cavanagh |
 | Charles Fox | Gerald McCarthy |
 | Chief Inspector Yorke | Stapleton Kent |
+| Chief Inspector Yorke; Lieut. Graves | Stapleton Kent |
 | Clerk | Frederick Sutton |
 | Doctor Deon | Raoul De Tisne |
 | Gates | Charles Row |
@@ -252,6 +270,7 @@ No pre-Broadway engagement recorded.
 | Lady Xandra Usher | Phoebe Foster |
 | Lord. St. Arran | Frederic Worlock |
 | MacKillop | Byron Russell |
+| MacKillop; Superintendent Drewe | Byron Russell |
 | Rudge | Robert Vivian |
 | Sir Clive Heathcote | A P Kaye |
 | Sir Dennis O'More | Edward Rigby |
@@ -262,6 +281,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -279,6 +302,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | A H Woods |
 | producer | A H Woods |
 
 ## Stage Crew
@@ -293,6 +317,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Denison Cliff |
 | playwright | Denison Cliff |
 
 ## Box Office
@@ -313,7 +338,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

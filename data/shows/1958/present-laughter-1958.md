@@ -115,6 +115,10 @@ people:
       role: "director (staging)"
       name: "Noel Coward"
       person_id: "85087"
+    - department: "direction"
+      role: "Staging"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "design"
       role: "costume designer"
       name: "Frank Thompson"
@@ -127,8 +131,25 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
+      name: "Charles Russell"
+      person_id: "16923"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
+    - role: "Producer"
+      name: "Lance Hamilton"
+      person_id: "pbp-lancehamilton"
+    - role: "Producer"
       name: "Charles Russell"
       person_id: "16923"
   crew:
@@ -138,6 +159,12 @@ people:
     - role: "production stage manager"
       name: "Keene Curtis"
       person_id: "62943"
+    - role: "Production Stage Manager"
+      name: "Keene Curtis"
+      person_id: "62943"
+    - role: "Stage Manager"
+      name: "John Dutra"
+      person_id: "57333"
   orchestra: []
   replacements: []
 box_office:
@@ -210,6 +237,7 @@ Coward starred as Garry during the original run, which began with a long provinc
 | --- | --- |
 | Opened | 1958-01-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-02-08 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -243,6 +271,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -251,12 +283,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Noel Coward |
 | director (staging) | Noel Coward |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Lighting Design | Peggy Clark |
 | costume designer | Frank Thompson |
 | lighting designer | Peggy Clark |
 | production designer | Oliver Smith |
@@ -265,6 +300,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard Skinner |
+| Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
+| Producer | Charles Russell, Lance Hamilton, The Playwrights' Company |
 | press representative | William Fields |
 | producer | Charles Russell |
 
@@ -272,6 +310,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Keene Curtis |
+| Stage Manager | John Dutra |
 | production stage manager | Keene Curtis |
 | stage manager | John Dutra |
 
@@ -283,6 +323,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Design | Oliver Smith |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 
 ## Box Office

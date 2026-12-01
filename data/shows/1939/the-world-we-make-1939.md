@@ -261,6 +261,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Virginia McKay"
+      performer: "Margo"
+      person_id: "pbp-margo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janch"
+      performer: "Eric Roberts"
+      person_id: "31236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laundry Worker; Nurse Regis"
+      performer: "Dagmar Hampf"
+      person_id: "20419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Head Nurse; Neighbor"
+      performer: "Louise Huntington"
+      person_id: "69495"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -269,11 +297,22 @@ people:
       role: "director (staging)"
       name: "Sidney Kingsley"
       person_id: "100116"
+    - department: "direction"
+      role: "Staging"
+      name: "Sidney Kingsley"
+      person_id: "100116"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
       person_id: "44060"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+  producers:
+    - role: "Producer"
+      name: "Sidney Kingsley"
+      person_id: "100116"
   crew: []
   orchestra: []
   replacements: []
@@ -339,6 +378,7 @@ sources:
 | --- | --- |
 | Opened | 1939-11-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-01-27 |
 | Performances | 80 |
 | Intermissions | 0 |
@@ -362,6 +402,8 @@ No pre-Broadway engagement recorded.
 | Dr. Schiller | Rudolph Forster |
 | First Laundry Truckman | Frank Richards |
 | Head Nurse | Louise Huntington |
+| Head Nurse; Neighbor | Louise Huntington |
+| Janch | Eric Roberts |
 | Janch | Eric Roberts |
 | Jim Kohler | Joseph Pevney |
 | John Kohler | Herbert Rudley |
@@ -370,6 +412,7 @@ No pre-Broadway engagement recorded.
 | Laundry Worker | Florence Redd |
 | Laundry Worker | May King |
 | Laundry Worker | Mildred Truppo |
+| Laundry Worker; Nurse Regis | Dagmar Hampf |
 | Louis, the Foreman | Harold Gary |
 | Mary | Daga Hammond |
 | Modesto | Nick Dennis |
@@ -387,12 +430,17 @@ No pre-Broadway engagement recorded.
 | Sally | Eve March |
 | Second Laundry Truckman | Erwin Edwards |
 | Third Laundry Truckman | Jerome Thor |
+| Virginia McKay | Margo |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -402,17 +450,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sidney Kingsley |
 | director (staging) | Sidney Kingsley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Harry Horner |
 | scenic designer | Harry Horner |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Sidney Kingsley |
 
 ## Stage Crew
 
@@ -426,6 +478,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel "The Outward Room" | Millen Brand |
+| Writer | Sidney Kingsley |
 | playwright | Sidney Kingsley |
 
 ## Box Office

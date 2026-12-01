@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-10-28"
   opening: "1980-11-02"
   closing: "1981-01-03"
 counts:
-  previews: null
+  previews: 8
   performances: 64
   intermissions: 0
 runtime_minutes: null
@@ -114,12 +114,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Dorothy; Mibs"
+      performer: "Terry Finn"
+      person_id: "103538"
+      covers: null
+      start: null
+      end: null
+    - character: "Desmond; Lar"
+      performer: "Chris Hagan"
+      person_id: "17714"
+      covers: null
+      start: null
+      end: null
+    - character: "Drumm; Kearns"
+      performer: "Dermot McNamara"
+      person_id: "23147"
+      covers: null
+      start: null
+      end: null
+    - character: "Dolly; Mary"
+      performer: "Sylvia Short"
+      person_id: "102721"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Peter Coe"
+      person_id: "89070"
+    - department: "direction"
+      role: "Director"
       name: "Peter Coe"
       person_id: "89070"
     - department: "design"
@@ -130,6 +158,18 @@ people:
       role: "costume designer"
       name: "Robert Fletcher"
       person_id: "94108"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -137,6 +177,24 @@ people:
     - role: "producer"
       name: "Hinks Shimberg"
       person_id: "47078"
+    - role: "Associate Producer"
+      name: "Lynne Stuart"
+      person_id: "70518"
+    - role: "Producer"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
+    - role: "Producer"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Producer"
+      name: "Hinks Shimberg"
+      person_id: "47078"
+    - role: "Producer"
+      name: "Freydberg-Cutler-Diamond Productions"
+      person_id: "pbp-freydbergcutlerdiamondproductions"
+    - role: "Associate Producer"
+      name: "Spencer H Berlin"
+      person_id: "100679"
   crew:
     - role: "stage manager"
       name: "Eileen Haring"
@@ -144,6 +202,12 @@ people:
     - role: "production stage manager"
       name: "Elliott Woodruff"
       person_id: "30093"
+    - role: "Production Stage Manager"
+      name: "Elliott Woodruff"
+      person_id: "30093"
+    - role: "Stage Manager"
+      name: "Eileen Haring"
+      person_id: "28757"
   orchestra: []
   replacements: []
 box_office:
@@ -235,11 +299,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -277,7 +338,8 @@ A major subplot involves Drumm's feeling for Mary (once known as Mibs), the only
 | Field | Value |
 | --- | --- |
 | Opened | 1980-11-02 |
-| Previewed from | — |
+| Previewed from | 1980-10-28 |
+| Previews | 8 |
 | Closed | 1981-01-03 |
 | Performances | 64 |
 | Intermissions | 0 |
@@ -310,7 +372,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Desmond; Lar | Chris Hagan | Understudy/Swing |
+| Dolly; Mary | Sylvia Short | Understudy/Swing |
+| Dorothy; Mibs | Terry Finn | Understudy/Swing |
+| Drumm; Kearns | Dermot McNamara | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -320,12 +391,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Coe |
 | director | Peter Coe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Fletcher |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | Robert Fletcher |
 | costume designer | Robert Fletcher |
 | lighting designer | Marc B Weiss |
 
@@ -333,6 +408,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate Producer | Lynne Stuart, Spencer H Berlin |
+| Casting | Lynne Stuart |
+| Company Manager | Stanley D Silver |
+| General Manager | Malcolm Allen |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Martin Shwartz, Patricia Krawitz |
+| Producer | Freydberg-Cutler-Diamond Productions, Hinks Shimberg, Lester Osterman Jr., Richard Horner |
 | advertising | Ash  LeDonne |
 | casting | Lynne Stuart |
 | company manager | Stanley D Silver |
@@ -346,6 +429,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Elliott Woodruff |
+| Stage Manager | Eileen Haring |
 | production stage manager | Elliott Woodruff |
 | stage manager | Eileen Haring |
 
@@ -357,6 +442,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Originally Produced at | The Citadel Theatre |
+| Writer | Hugh Leonard |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -386,15 +473,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

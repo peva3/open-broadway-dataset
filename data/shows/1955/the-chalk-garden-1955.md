@@ -93,12 +93,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Lori March"
+      person_id: "68650"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "direction"
+      role: "Staging"
       name: "Albert Marre"
       person_id: "2158"
     - department: "design"
@@ -109,6 +120,18 @@ people:
       role: "lighting designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Costume Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
       name: "Irene Mayer Selznick"
@@ -116,11 +139,20 @@ people:
     - role: "assistant to the producer"
       name: "Irving Schneider"
       person_id: "48802"
+    - role: "Producer"
+      name: "Irene Mayer Selznick"
+      person_id: "48505"
   crew:
     - role: "production stage manager"
       name: "Jose Véga"
       person_id: "59334"
     - role: "stage manager"
+      name: "Stuart Vaughan"
+      person_id: "101876"
+    - role: "Production Stage Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Stage Manager"
       name: "Stuart Vaughan"
       person_id: "101876"
   orchestra: []
@@ -270,6 +302,7 @@ The Chalk Garden is a play by Enid Bagnold that premiered in the USA in 1955 and
 | --- | --- |
 | Opened | 1955-10-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-03-31 |
 | Performances | 182 |
 | Intermissions | 0 |
@@ -294,12 +327,17 @@ No pre-Broadway engagement recorded.
 | Second Applicant | Georgia Harvey |
 | The Judge | Percy Waram |
 | Third Applicant | Eva Leonard Boyne |
+| Unnamed role | Lori March |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -309,12 +347,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Albert Marre |
 | director (staging) | Albert Marre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Cecil Beaton |
+| Lighting Design | Raymond Sovey |
+| Scenic Design | Cecil Beaton |
 | costume designer | Cecil Beaton |
 | lighting designer | Raymond Sovey |
 
@@ -322,6 +364,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard E French |
+| Press Representative | Ben Kornzweig, Robert Ganshaw |
+| Producer | Irene Mayer Selznick |
 | assistant to the producer | Irving Schneider |
 | company manager | Richard E French |
 | press representative | Ben Kornzweig |
@@ -331,6 +376,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jose Véga |
+| Stage Manager | Stuart Vaughan |
 | production stage manager | Jose Véga |
 | stage manager | Stuart Vaughan |
 
@@ -342,6 +389,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Enid Bagnold |
 | costume supervisor | Anna Johnstone |
 | playwright | Enid Bagnold |
 

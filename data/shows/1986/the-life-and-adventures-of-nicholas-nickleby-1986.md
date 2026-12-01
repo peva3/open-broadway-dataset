@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-08-20"
   opening: "1986-08-24"
   closing: "1986-10-12"
 counts:
-  previews: null
+  previews: 3
   performances: 29
   intermissions: 0
 runtime_minutes: null
@@ -282,12 +282,250 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Madame Mantalini; Miss Bravassa; Mrs. Cutler; Mrs. Snawley; Mrs. Wititterley; Nurse; Sprouter"
+      performer: "Karen Archer"
+      person_id: "61755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Snevellicci; Ralph Nickleby"
+      performer: "John Carlisle"
+      person_id: "57079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baby Kenwig; Fanny Squeers; Milliner; Miss Snevellicci; Peg Sliderskew"
+      performer: "Jane Carr"
+      person_id: "52504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hawk's Rival; Newman Noggs"
+      performer: "David Collings"
+      person_id: "21628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Green; Miss Knag; Mrs. Nickleby; Peters"
+      performer: "Frances Cuka"
+      person_id: "34583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Gride; Mobbs; Mr. Folair; Mr. Mantalini"
+      performer: "Alan David"
+      person_id: "1797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Furious Man; Mr. Squeers; Mr. Wagstaff"
+      performer: "David Delve"
+      person_id: "21667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Married Woman; Milliner; Mr. Crowl; Roberts"
+      performer: "Ian East"
+      person_id: "47910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cobbey; Kate Nickleby; Mrs. Curdle"
+      performer: "DeNica Fairman"
+      person_id: "22534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Box-Keeper; Coates; Flunkey; Mr. Fluggers; Old Lord; Tim Linkinwater"
+      performer: "Jimmy Gardner"
+      person_id: "55659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George; Graymarsh; Keeper; Mr. Bonney; Stable Boy; Waiter; Westwood"
+      performer: "Alan Gill"
+      person_id: "1825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alphonse; Babysitter; Belling; Frank Cheeryble; Milliner; Mr. Bane"
+      performer: "Allan Hendrick"
+      person_id: "3677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Lumbey; Minister; Mr. Lenville; Opera Singer; Pugstyles; Umpire"
+      performer: "Roderick Horn"
+      person_id: "95286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Vincent Crummles; Walter Bray"
+      performer: "Tony Jay"
+      person_id: "105908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Crummles; Mrs. Squeers; Stout Lady"
+      performer: "Pat Keen"
+      person_id: "86814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Cheeryble; Colonel Chowser; Croupier; Flunkey; Mr. Lillyvick; Surgeon; Tomkins"
+      performer: "Timothy Kightley"
+      person_id: "105074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Kenwigs; Mrs. Lenville; Mrs. Snevellicci; Rich Lady"
+      performer: "Shirley King"
+      person_id: "99924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milliner; Miss Henrietta Petowker; Opera Singer; Pitcher; Waitress"
+      performer: "Karen Lancaster"
+      person_id: "61802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady From Downstairs; Milliner; Miss La Creevy; Mrs. Grudden"
+      performer: "Eve Pearce"
+      person_id: "32777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Married Woman; Master Percy Crummles; Milliner; Mr. Pluck; Snawley Minor; The Man Next Door; Tix"
+      performer: "Raymond Platt"
+      person_id: "91782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brooker; Casino Proprietor; Coachman; Headwaiter; Irate Gentleman; Jennings; Mr. Kenwigs"
+      performer: "George Raistrick"
+      person_id: "39287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Curdle; Mr. Wititterley; Ned Cheeryble; Sir Matthew Pupker"
+      performer: "Hubert Rees"
+      person_id: "47618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baby Kenwig; Milliner; The Infant Phenomenon; Tilda Price"
+      performer: "Alison Rose"
+      person_id: "3606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madeline Bray; Miss Ledrock; Mrs. Kenwigs' Sister; Phib; Rich Lady; Waitress"
+      performer: "Rebecca Saire"
+      person_id: "91894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Landlord; Married Woman; Milliner; Mr. Blightey; Mr. Cutler; Mr. Snawley; Mr. Snobb"
+      performer: "Richard Simpson"
+      person_id: "93152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angry Fellow; Jackson; Lord Frederick Verisopht; Mr. Hetherington; Policeman"
+      performer: "Simon Templeman"
+      person_id: "100307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bolder; Master Crummles; Mr. Pyke; Opera Singer; Policeman"
+      performer: "Bryan Torfeh"
+      person_id: "13317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannah; Milliner; Miss Belvawney; Morleena Kenwigs; Snawley Major; Waiter; Young Fiancée; Young Woman"
+      performer: "Jane Whittenshaw"
+      person_id: "52804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Browdie; Sir Mulberry Hawk"
+      performer: "Clive Wood"
+      person_id: "19192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Adams; Mr. Pailey; Scaley; William; Young Wackford Squeers"
+      performer: "Jimmy Yuill"
+      person_id: "55723"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Colin Campbell"
+      person_id: "19301"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Stephen Finlay"
+      person_id: "101261"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Caroline Ryder"
+      person_id: "14960"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Ruth Trouncer"
+      person_id: "97454"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Donald Johnston"
+      person_id: "24285"
+    - department: "music"
+      role: "Musical Director"
       name: "Donald Johnston"
       person_id: "24285"
     - department: "direction"
@@ -302,6 +540,22 @@ people:
       role: "director"
       name: "Trevor Nunn"
       person_id: "106147"
+    - department: "direction"
+      role: "Director"
+      name: "Trevor Nunn"
+      person_id: "106147"
+    - department: "direction"
+      role: "Director"
+      name: "John Caird"
+      person_id: "57058"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Cordelia Monsey"
+      person_id: "19730"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Elbert Kuhn"
+      person_id: "28952"
     - department: "design"
       role: "costume designer"
       name: "Andreane Neofitou"
@@ -318,6 +572,26 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Costume Design"
+      name: "Andreane Neofitou"
+      person_id: "4607"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "American Lighting Design Associate"
+      name: "Beverly Emmons"
+      person_id: "10931"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -328,6 +602,21 @@ people:
     - role: "producer"
       name: "Robert Fox Ltd"
       person_id: "94120"
+    - role: "Executive Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "3 Knights Ltd."
+      person_id: "pbp-3knightsltd"
+    - role: "Producer"
+      name: "Robert Fox Ltd"
+      person_id: "94120"
+    - role: "Original Producer"
+      name: "The Royal Shakespeare Company"
+      person_id: "pbp-theroyalshakespearecompany"
   crew:
     - role: "assistant stage manager"
       name: "Ian Barber"
@@ -335,6 +624,21 @@ people:
     - role: "stage manager"
       name: "Michael Townsend+ Wright"
       person_id: "79239"
+    - role: "U.S. Production Stage Manager"
+      name: "Zane Weiner"
+      person_id: "112519"
+    - role: "Stage Manager"
+      name: "Michael Townsend"
+      person_id: "pbp-michaeltownsend"
+    - role: "Deputy Stage Manager"
+      name: "Rachael Artingstall"
+      person_id: "pbp-rachaelartingstall"
+    - role: "Deputy Stage Manager"
+      name: "Philip MacDonald"
+      person_id: "pbp-philipmacdonald"
+    - role: "Assistant Stage Manager"
+      name: "Ian Barber"
+      person_id: "47896"
   orchestra: []
   replacements: []
 box_office:
@@ -420,11 +724,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -465,7 +766,8 @@ The play was adapted by David Edgar from the Charles Dickens novel The Life and 
 | Field | Value |
 | --- | --- |
 | Opened | 1986-08-24 |
-| Previewed from | — |
+| Previewed from | 1986-08-20 |
+| Previews | 3 |
 | Closed | 1986-10-12 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -481,22 +783,52 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alphonse; Babysitter; Belling; Frank Cheeryble; Milliner; Mr. Bane | Allan Hendrick |
+| Angry Fellow; Jackson; Lord Frederick Verisopht; Mr. Hetherington; Policeman | Simon Templeman |
 | Arthur Gride | Alan David |
+| Arthur Gride; Mobbs; Mr. Folair; Mr. Mantalini | Alan David |
+| Baby Kenwig; Fanny Squeers; Milliner; Miss Snevellicci; Peg Sliderskew | Jane Carr |
+| Baby Kenwig; Milliner; The Infant Phenomenon; Tilda Price | Alison Rose |
 | Bolder | Bryan Torfeh |
+| Bolder; Master Crummles; Mr. Pyke; Opera Singer; Policeman | Bryan Torfeh |
+| Box-Keeper; Coates; Flunkey; Mr. Fluggers; Old Lord; Tim Linkinwater | Jimmy Gardner |
 | Brooker | George Raistrick |
+| Brooker; Casino Proprietor; Coachman; Headwaiter; Irate Gentleman; Jennings; Mr. Kenwigs | George Raistrick |
+| Captain Adams; Mr. Pailey; Scaley; William; Young Wackford Squeers | Jimmy Yuill |
+| Charles Cheeryble; Colonel Chowser; Croupier; Flunkey; Mr. Lillyvick; Surgeon; Tomkins | Timothy Kightley |
 | Coates | Jimmy Gardner |
+| Cobbey; Kate Nickleby; Mrs. Curdle | DeNica Fairman |
 | Colonel Chowser | Timothy Kightley |
 | Dr. Lumbey | Roderick Horn |
+| Dr. Lumbey; Minister; Mr. Lenville; Opera Singer; Pugstyles; Umpire | Roderick Horn |
+| Furious Man; Mr. Squeers; Mr. Wagstaff | David Delve |
+| George; Graymarsh; Keeper; Mr. Bonney; Stable Boy; Waiter; Westwood | Alan Gill |
+| Guard; Married Woman; Milliner; Mr. Crowl; Roberts | Ian East |
+| Hannah; Milliner; Miss Belvawney; Morleena Kenwigs; Snawley Major; Waiter; Young Fiancée; Young Woman | Jane Whittenshaw |
+| Hawk's Rival; Newman Noggs | David Collings |
 | John Browdie | Clive Wood |
+| John Browdie; Sir Mulberry Hawk | Clive Wood |
 | Kate Nickleby | DeNica Fairman |
+| Lady From Downstairs; Milliner; Miss La Creevy; Mrs. Grudden | Eve Pearce |
+| Landlord; Married Woman; Milliner; Mr. Blightey; Mr. Cutler; Mr. Snawley; Mr. Snobb | Richard Simpson |
+| Madame Mantalini; Miss Bravassa; Mrs. Cutler; Mrs. Snawley; Mrs. Wititterley; Nurse; Sprouter | Karen Archer |
+| Madeline Bray; Miss Ledrock; Mrs. Kenwigs' Sister; Phib; Rich Lady; Waitress | Rebecca Saire |
 | Married Woman | Ian East |
+| Married Woman; Master Percy Crummles; Milliner; Mr. Pluck; Snawley Minor; The Man Next Door; Tix | Raymond Platt |
 | Milliner | Eve Pearce |
 | Milliner | Jane Carr |
+| Milliner; Miss Henrietta Petowker; Opera Singer; Pitcher; Waitress | Karen Lancaster |
 | Miss Bravassa | Karen Archer |
+| Miss Green; Miss Knag; Mrs. Nickleby; Peters | Frances Cuka |
 | Mr. Bane | Allan Hendrick |
+| Mr. Curdle; Mr. Wititterley; Ned Cheeryble; Sir Matthew Pupker | Hubert Rees |
 | Mr. Hetherington | Simon Templeman |
 | Mr. Snawley | Richard Simpson |
+| Mr. Snevellicci; Ralph Nickleby | John Carlisle |
+| Mr. Vincent Crummles; Walter Bray | Tony Jay |
 | Mr. Wagstaff | David Delve |
+| Mrs. Crummles; Mrs. Squeers; Stout Lady | Pat Keen |
+| Mrs. Kenwigs; Mrs. Lenville; Mrs. Snevellicci; Rich Lady | Shirley King |
 | Mrs. Nickleby | Frances Cuka |
 | Mrs. Snevellicci | Shirley King |
 | Mrs. Squeers | Pat Keen |
@@ -522,18 +854,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Stephen Finlay | Understudy/Swing |
+| Understudy | Caroline Ryder | Understudy/Swing |
+| Understudy | Colin Campbell | Understudy/Swing |
+| Understudy | Ruth Trouncer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Donald Johnston |
 | musical director | Donald Johnston |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Cordelia Monsey |
+| Director | John Caird, Trevor Nunn |
+| Technical Director | Elbert Kuhn |
 | assistant director | Cordelia Monsey |
 | director | Trevor Nunn |
 | technical director | Elbert Kuhn |
@@ -542,6 +887,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| American Lighting Design Associate | Beverly Emmons |
+| Costume Design | Andreane Neofitou |
+| Lighting Design | David Hersey |
+| Scenic Design | John Napier |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Andreane Neofitou |
 | lighting designer | David Hersey |
 | scenic designer | John Napier |
@@ -551,6 +901,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | Mario De Maria |
+| Executive Producer | Nelle Nugent |
+| General Manager | Brent Peek Productions |
+| Original Producer | The Royal Shakespeare Company |
+| Press Representative | Fred Nathan &amp; Associates |
+| Producer | 3 Knights Ltd., Robert Fox Ltd, The Shubert Organization |
+| RSC General Manager | David Brierley |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Mario De Maria |
 | executive producer | Nelle Nugent |
@@ -563,6 +921,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ian Barber |
+| Deputy Stage Manager | Philip MacDonald, Rachael Artingstall |
+| Stage Manager | Michael Townsend |
+| U.S. Production Stage Manager | Zane Weiner |
 | assistant stage manager | Ian Barber |
 | stage manager | Michael Townsend+ Wright |
 
@@ -574,6 +936,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted by | David Edgar |
+| Lyrics | Stephen Oliver |
+| Music | Stephen Oliver |
+| Photographer | Chris Davies |
+| Produced by arrangement with | The Royal Shakespeare Company |
+| RSC Technical Supervisor | Geoff Locker |
+| Writer | Charles Dickens |
 | playwright | Charles Dickens |
 | production photographer | Chris Davies |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -615,14 +984,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

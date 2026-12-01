@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1949-03-08"
       end: "1949-07-16"
@@ -149,6 +149,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Second Lieutenant Davenport"
+      performer: "Kenneth Forbes"
+      person_id: "89527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Sergeant Robert Johnson"
+      performer: "Gary Merrill"
+      person_id: "90501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Lieutenant William Terray"
+      performer: "Ty Perry"
+      person_id: "pbp-typerry"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,8 +178,16 @@ people:
       role: "director (staging)"
       name: "Ezra Stone"
       person_id: "33123"
+    - department: "direction"
+      role: "Staging"
+      name: "Ezra Stone"
+      person_id: "99419"
     - department: "design"
       role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
@@ -166,6 +195,12 @@ people:
       name: "Charles Ray McCallum"
       person_id: "16883"
     - role: "producer"
+      name: "Jerome E Rosenfeld"
+      person_id: "54796"
+    - role: "Producer"
+      name: "Henry May"
+      person_id: "46271"
+    - role: "Producer"
       name: "Jerome E Rosenfeld"
       person_id: "54796"
   crew: []
@@ -228,7 +263,7 @@ sources:
 
 # At War With the Army
 
-*Original play · opened 08 March 1949 at the Booth Theatre (Broadway), New York*
+*Original play · opened 08 March 1949 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -240,11 +275,12 @@ At War with the Army is a 1950 American musical comedy film directed by Hal Walk
 | --- | --- |
 | Opened | 1949-03-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-07-16 |
 | Performances | 151 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -262,12 +298,15 @@ No pre-Broadway engagement recorded.
 | Colonel Davies | John Shellie |
 | Corporal Di Ruccio | Ernest Sarracino |
 | First Lieutenant William Terray | "i" Ty Perry |
+| First Lieutenant William Terray | Ty Perry |
+| First Sergeant Robert Johnson | Gary Merrill |
 | First Sergeant Robert Johnson | Gary Merrill |
 | Helen Palmer | Sally Gracie |
 | Millie | Maxine Stuart |
 | Mrs. Caldwell | Sara Seegar |
 | Private First Class Alvin Hawkins | William Lanteau |
 | Private Jack Edwards | Bernard Kates |
+| Second Lieutenant Davenport | Kenneth Forbes |
 | Second Lieutenant Davenport | Kenneth Forbes |
 | Staff Sergeant Krieger | Jerry Jarrett |
 | Staff Sergeant McVay | Mike Kellin |
@@ -279,6 +318,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -287,18 +330,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ezra Stone |
 | director (staging) | Ezra Stone |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Michel Mok, Samuel J Friedman |
+| Press Representative | Harvey B Sabinson |
+| Producer | Henry May, Jerome E Rosenfeld |
 | general press representative | Michel Mok |
 | press representative | Harvey B Sabinson |
 | producer | Jerome E Rosenfeld |
@@ -316,6 +364,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James B Allardice |
 | playwright | James B Allardice |
 
 ## Box Office

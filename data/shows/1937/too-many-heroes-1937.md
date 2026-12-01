@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-11-15"
-  closing: null
+  closing: "1937-11-27"
 counts:
   previews: null
   performances: 16
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1937-11-15"
-      end: null
+      end: "1937-11-27"
       note: null
   pre_broadway:
     flagged: false
@@ -212,6 +212,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Stevenson"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Deputy"
+      performer: "Royal C. Stout"
+      person_id: "pbp-royalcstout"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joseph F Sweeney"
+      person_id: "59585"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,12 +241,23 @@ people:
       role: "director (staging)"
       name: "Garson Kanin"
       person_id: "37660"
+    - department: "direction"
+      role: "Staging"
+      name: "Garson Kanin"
+      person_id: "37660"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
+      name: "Carly Wharton"
+      person_id: "14584"
+    - role: "Producer"
       name: "Carly Wharton"
       person_id: "14584"
   crew: []
@@ -264,7 +296,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -286,7 +317,7 @@ sources:
 
 # Too Many Heroes
 
-*Original play · opened 15 November 1937 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 15 November 1937 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -294,12 +325,13 @@ sources:
 | --- | --- |
 | Opened | 1937-11-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-11-27 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -317,6 +349,7 @@ No pre-Broadway engagement recorded.
 | Danny Parker | Jean Barrere |
 | First Deputy | Marion Willis |
 | Fourth Deputy | C. Stout |
+| Fourth Deputy | Royal C. Stout |
 | Harry Halsey | Richard Keene |
 | Hartman | Lawrence Forsythe |
 | Jeb Williams | James Bell |
@@ -327,10 +360,12 @@ No pre-Broadway engagement recorded.
 | Mrs. Halsey | Leslie Bingham |
 | Nielson | Bjorn Koefoed |
 | Nora Williams | Elspeth Eric |
+| Performer | Joseph F Sweeney |
 | Peters | Ernest Woodward |
 | Ranger | Randolph Wade |
 | Second Deputy | John Huntington |
 | Sheriff Bailey | Joseph Sweeney |
+| Stevenson | Anthony Ross |
 | Stevenson | Anthony Ross |
 | Third Deputy | Herschel Cropper |
 | Tommy Potter | Thomas Fisher |
@@ -342,6 +377,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -350,18 +389,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Garson Kanin |
 | director (staging) | Garson Kanin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Carly Wharton |
 | producer | Carly Wharton |
 
 ## Stage Crew
@@ -376,6 +418,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dore Schary |
 | playwright | Dore Schary |
 
 ## Box Office
@@ -396,7 +439,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

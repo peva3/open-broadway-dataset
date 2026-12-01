@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-10-21"
-  closing: null
+  closing: "1930-11-01"
 counts:
   previews: null
   performances: 24
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1930-10-21"
-      end: null
+      end: "1930-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Betty Marvin"
+      performer: "Gertrude Coghlan"
+      person_id: "40195"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,8 +108,15 @@ people:
       role: "director (staging)"
       name: "Worthington Miner"
       person_id: "112130"
+    - department: "direction"
+      role: "Staging"
+      name: "Worthington Miner"
+      person_id: "112130"
   producers:
     - role: "producer"
+      name: "Paul Streger"
+      person_id: "88032"
+    - role: "Producer"
       name: "Paul Streger"
       person_id: "88032"
   crew: []
@@ -141,7 +155,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -163,7 +176,7 @@ sources:
 
 # Sweet Stranger
 
-*Original play · opened 21 October 1930 at the Cort Theatre (Broadway), New York*
+*Original play · opened 21 October 1930 at the Cort Theatre, New York*
 
 ## Run
 
@@ -171,12 +184,13 @@ sources:
 | --- | --- |
 | Opened | 1930-10-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-11-01 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -188,6 +202,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Albert Rustin | Ralph Morgan |
 | Ann Norton | Linda Watkins |
+| Betty Marvin | Gertrude Coghlan |
 | Betty Marvin | Gertrude Coghlan Pitou |
 | Charles | Frank H Day |
 | Holloway | Lloyd B Nolan |
@@ -202,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,6 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Worthington Miner |
 | director (staging) | Worthington Miner |
 
 ## Design
@@ -220,6 +240,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Paul Streger |
 | producer | Paul Streger |
 
 ## Stage Crew
@@ -234,6 +255,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Agnes Christine Johnston, Frank Mitchell Dazey |
 | playwright | Agnes Christine Johnston |
 
 ## Box Office
@@ -254,7 +276,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

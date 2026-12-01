@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-09-23"
   opening: "2004-10-21"
   closing: "2005-06-26"
 counts:
@@ -100,7 +100,72 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Faith"
+      performer: "KO"
+      person_id: "pbp-ko"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sara Schmidt"
+      person_id: "98662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lee Morgan"
+      person_id: "65683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shelley Thomas"
+      person_id: "99720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Will Swenson"
+      person_id: "110052"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Brooklyn; Faith"
+      performer: "Julie Reiber"
+      person_id: "61233"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Street Singer"
+      performer: "Horace V Rogers"
+      person_id: "47304"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Taylor Collins"
+      performer: "Manoel Felciano"
+      person_id: "71887"
+      covers: null
+      start: null
+      end: null
+    - character: "Brooklyn; Faith"
+      performer: "Caren Lyn Manuel"
+      person_id: "14190"
+      covers: null
+      start: null
+      end: null
+    - character: "Paradice"
+      performer: "Haneefah Wood"
+      person_id: "43037"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -110,6 +175,26 @@ people:
       person_id: "52125"
     - department: "music"
       role: "orchestrator"
+      name: "John McDaniel"
+      person_id: "58107"
+    - department: "music"
+      role: "Musical Director"
+      name: "James Sampliner"
+      person_id: "52125"
+    - department: "music"
+      role: "Conductor"
+      name: "James Sampliner"
+      person_id: "52125"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Daniel A Weiss"
+      person_id: "20854"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "John McDaniel"
+      person_id: "58107"
+    - department: "music"
+      role: "Musical Supervisor"
       name: "John McDaniel"
       person_id: "58107"
     - department: "direction"
@@ -124,6 +209,18 @@ people:
       role: "director"
       name: "Jeff Calhoun"
       person_id: "54150"
+    - department: "direction"
+      role: "Director"
+      name: "Jeff Calhoun"
+      person_id: "54150"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Coy Middlebrook"
+      person_id: "19919"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Dan Dinero"
+      person_id: "20634"
     - department: "design"
       role: "assistant lighting designer"
       name: "John Viesta"
@@ -160,6 +257,50 @@ people:
       role: "associate lighting designer / automated lights"
       name: "Warren Flynn"
       person_id: "109503"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ray Klausen"
+      person_id: "91556"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael Gilliam"
+      person_id: "78699"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair & Makeup Design"
+      name: "Justen M Brosnan"
+      person_id: "61554"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Warren Flynn"
+      person_id: "109503"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Randall Parsons"
+      person_id: "91301"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Mark Erbaugh"
+      person_id: "pbp-markerbaugh"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Katherine Hampton Noland"
+      person_id: "62270"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "John Viesta"
+      person_id: "58736"
   producers:
     - role: "producer (in association with)"
       name: "Dallas Summer Musicals"
@@ -176,6 +317,57 @@ people:
     - role: "producer (in association with)"
       name: "Rick Wolkenberg"
       person_id: "93367"
+    - role: "Producer"
+      name: "Jeff Calhoun"
+      person_id: "54150"
+    - role: "Producer"
+      name: "John McDaniel"
+      person_id: "58107"
+    - role: "Associate Producer"
+      name: "Ken Denison"
+      person_id: "pbp-kendenison"
+    - role: "Producer"
+      name: "Producers Four"
+      person_id: "90446"
+    - role: "Producer"
+      name: "Leiter /Levine"
+      person_id: "pbp-leiterlevine"
+    - role: "Producer"
+      name: "Scott Prisand"
+      person_id: "pbp-scottprisand"
+    - role: "Producer"
+      name: "Gutterman Productions"
+      person_id: "42302"
+    - role: "Co-Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Co-Producer"
+      name: "Dallas Summer Musicals"
+      person_id: "20560"
+    - role: "Co-Producer"
+      name: "Danny Seraphine"
+      person_id: "pbp-dannyseraphine"
+    - role: "Co-Producer"
+      name: "Rick Wolkenberg"
+      person_id: "93367"
+    - role: "Co-Producers"
+      name: "Sibling Entertainment"
+      person_id: "pbp-siblingentertainment"
+    - role: "Associate Producer"
+      name: "Douglas R. Feurring"
+      person_id: "pbp-douglasrfeurring"
+    - role: "Associate Producer"
+      name: "Gary Maffei"
+      person_id: "pbp-garymaffei"
+    - role: "Associate Producer"
+      name: "Charlie Maffei"
+      person_id: "pbp-charliemaffei"
+    - role: "Associate Producer"
+      name: "Jonathan Pinsky"
+      person_id: "59177"
+    - role: "Associate Producer"
+      name: "Cathy Pinsky"
+      person_id: "pbp-cathypinsky"
   crew:
     - role: "stage manager"
       name: "Jason Trubitt"
@@ -186,6 +378,18 @@ people:
     - role: "assistant stage manager"
       name: "Thomas Gates"
       person_id: "104480"
+    - role: "Production Stage Manager"
+      name: "Kimberly Russell"
+      person_id: "63860"
+    - role: "Stage Manager"
+      name: "Jason Trubitt"
+      person_id: "53204"
+    - role: "Assistant Stage Manager"
+      name: "Thomas J Gates"
+      person_id: "104552"
+    - role: "Stage Manager"
+      name: "Jennifer Marik"
+      person_id: "54568"
   orchestra:
     - instrument: "cello"
       performer: "Clay C Ruede"
@@ -219,7 +423,67 @@ people:
       performer: "Shannon Ford"
       person_id: "99491"
       chair: null
-  replacements: []
+    - instrument: "Keyboard 1"
+      performer: "James Sampliner"
+      person_id: "52125"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Daniel A Weiss"
+      person_id: "20854"
+      chair: null
+    - instrument: "Bass"
+      performer: "Irio O'Farrill Jr."
+      person_id: "48605"
+      chair: null
+    - instrument: "Cello"
+      performer: "Clay C Ruede"
+      person_id: "18892"
+      chair: null
+    - instrument: "Drums"
+      performer: "Shannon Ford"
+      person_id: "99491"
+      chair: null
+    - instrument: "Guitar 1"
+      performer: "John Putnam"
+      person_id: "58368"
+      chair: null
+    - instrument: "Guitar 2"
+      performer: "Gary Sieger"
+      person_id: "37766"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Roger Squitero"
+      person_id: "95465"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Jack Bashkow"
+      person_id: "50067"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Sara Schmidt"
+      person_id: "98662"
+      character: "Brooklyn; Faith"
+    - role: "Replacement Performer"
+      name: "Shelley Thomas"
+      person_id: "99720"
+      character: "Brooklyn; Faith; Paradice"
+    - role: "Replacement Performer"
+      name: "Will Swenson"
+      person_id: "110052"
+      character: "Street Singer; Taylor Collins"
+    - role: "Replacement Performer"
+      name: "Romelda T. Benjamin"
+      person_id: "pbp-romeldatbenjamin"
+      character: "Swing; Faith; Paradice"
+    - role: "Replacement Performer"
+      name: "Scott Foster"
+      person_id: "pbp-scottfoster"
+      character: "Swing; Taylor Collins"
+    - role: "Replacement Performer"
+      name: "Lee Morgan"
+      person_id: "65683"
+      character: "Taylor Collins"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2004-09-26"
@@ -448,11 +712,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -487,7 +749,8 @@ Brooklyn the Musical is a musical with a book, lyrics, and music by Mark Schoenf
 | Field | Value |
 | --- | --- |
 | Opened | 2004-10-21 |
-| Previewed from | — |
+| Previewed from | 2004-09-23 |
+| Previews | unknown |
 | Closed | 2005-06-26 |
 | Performances | 284 |
 | Intermissions | 1 |
@@ -505,11 +768,16 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Brooklyn | Eden Espinosa |
 | Faith | Karen Olivo |
+| Faith | KO |
 | Paradice | Ramona Keller |
 | Performer | Horace V Rogers |
 | Performer | Julie Reiber |
 | Street Singer | Cleavant Derricks |
 | Taylor Collins | Kevin Anderson |
+| Unnamed role | Will Swenson |
+| Unnamed role | Lee Morgan |
+| Unnamed role | Sara Schmidt |
+| Unnamed role | Shelley Thomas |
 | Vocalist | Caren Lyn Manuel |
 | Vocalist | Haneefah Wood |
 | Vocalist | Manoel Felciano |
@@ -518,12 +786,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brooklyn; Faith | Caren Lyn Manuel | Understudy/Swing |
+| Paradice | Haneefah Wood | Understudy/Swing |
+| Swing; Brooklyn; Faith | Julie Reiber | Understudy/Swing |
+| Swing; Street Singer | Horace V Rogers | Understudy/Swing |
+| Swing; Taylor Collins | Manoel Felciano | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brooklyn; Faith | Sara Schmidt | Replacement Performer |
+| Brooklyn; Faith; Paradice | Shelley Thomas | Replacement Performer |
+| Street Singer; Taylor Collins | Will Swenson | Replacement Performer |
+| Swing; Faith; Paradice | Romelda T. Benjamin | Replacement Performer |
+| Swing; Taylor Collins | Scott Foster | Replacement Performer |
+| Taylor Collins | Lee Morgan | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Daniel A Weiss |
+| Conductor | James Sampliner |
+| Music Orchestrations | John McDaniel |
+| Musical Director | James Sampliner |
+| Musical Supervisor | John McDaniel |
 | musical director | James Sampliner |
 | orchestrator | John McDaniel |
 
@@ -531,6 +821,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Dan Dinero |
+| Associate Director | Coy Middlebrook |
+| Director | Jeff Calhoun |
 | assistant to the director | Dan Dinero |
 | associate director | Coy Middlebrook |
 | director | Jeff Calhoun |
@@ -539,6 +832,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Katherine Hampton Noland |
+| Assistant Lighting Design | John Viesta |
+| Assistant Set Designer | Mark Erbaugh, Randall Parsons |
+| Associate Lighting Design | Warren Flynn |
+| Costume Design | Tobin Ost |
+| Hair & Makeup Design | Justen M Brosnan |
+| Lighting Design | Michael Gilliam |
+| Scenic Design | Ray Klausen |
+| Sound Design | Jonathan Deans, Peter Hylenski |
 | assistant costume designer | Katherine Hampton Noland |
 | assistant lighting designer | John Viesta |
 | assistant scenic designer | Randall Parsons |
@@ -553,6 +855,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Charlissa Jackson |
+| Associate Producer | Cathy Pinsky, Charlie Maffei, Douglas R. Feurring, Gary Maffei, Jonathan Pinsky, Ken Denison |
+| Casting | Dave Clemmons |
+| Co-Producer | Dallas Summer Musicals, Danny Seraphine, Rick Wolkenberg, Robert G Bartner |
+| Co-Producers | Sibling Entertainment |
+| Company Manager | Seth Marquette |
+| General Manager | Ken Denison |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jessica Johnson, Matt Polk |
+| Producer | Gutterman Productions, Jeff Calhoun, John McDaniel, Leiter /Levine, Producers Four, Scott Prisand |
 | advertising | Inc. Spotco |
 | associate company manager | Charlissa Jackson |
 | associate producer | Jonathan Pinsky |
@@ -569,6 +882,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Thomas J Gates |
+| Production Stage Manager | Kimberly Russell |
+| Stage Manager | Jason Trubitt, Jennifer Marik |
 | assistant stage manager | Thomas Gates |
 | production stage manager | Kimberly Russell |
 | stage manager | Jason Trubitt |
@@ -577,6 +893,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Irio O'Farrill Jr. |
+| Cello | Clay C Ruede |
+| Drums | Shannon Ford |
+| Guitar 1 | John Putnam |
+| Guitar 2 | Gary Sieger |
+| Keyboard 1 | James Sampliner |
+| Keyboard 2 | Daniel A Weiss |
+| Percussion | Roger Squitero |
+| Reeds | Jack Bashkow |
 | bass | Irio O'Farrill Jr. |
 | cello | Clay C Ruede |
 | drums | Shannon Ford |
@@ -590,6 +915,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mark & Barri | Timothy Boynton |
+| Associate Set Design | Tobin Ost |
+| Book | Barri McPherson, Mark Schoenfeld |
+| Dance Captain | Julie Reiber |
+| Lyrics | Barri McPherson, Mark Schoenfeld |
+| Music | Barri McPherson, Mark Schoenfeld |
+| Music Arrangements | John McDaniel |
+| Music Preparation | Emily Grishman Music Preparation |
+| Musical Coordinator | John Miller |
+| Photographer | Joan Marcus |
+| Rehearsal Pianist | Charlie Alterman |
+| Special Effects | Chic Silber |
+| Synthesizer Programmer | Justin A Malakhow |
+| Technical Supervisor | Full Stage Productions, LLC |
 | assistant to mark & barri | Timothy Boynton |
 | bookwriter | Mark Schoenfeld |
 | dance captain | Julie Reiber |
@@ -631,13 +970,10 @@ Once upon a time, a famous young Parisian came to America to search for the Fath
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

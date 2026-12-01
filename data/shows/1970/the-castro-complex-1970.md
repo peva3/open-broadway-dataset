@@ -59,6 +59,10 @@ people:
       role: "director"
       name: "James Burrows"
       person_id: "51269"
+    - department: "direction"
+      role: "Director"
+      name: "James Burrows"
+      person_id: "51269"
     - department: "design"
       role: "costume designer"
       name: "John J Whitmore"
@@ -71,8 +75,23 @@ people:
       role: "lighting designer"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kert F Lundell"
+      person_id: "63570"
+    - department: "design"
+      role: "Costume Design"
+      name: "John J Whitmore"
+      person_id: "57824"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
   producers:
     - role: "producer"
+      name: "Jeff Britton"
+      person_id: "54147"
+    - role: "Producer"
       name: "Jeff Britton"
       person_id: "54147"
   crew: []
@@ -148,6 +167,7 @@ The Castro Complex is a 1970 play written by Mel Arrighi. It opened on Broadway 
 | --- | --- |
 | Opened | 1970-11-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1970-11-22 |
 | Performances | 14 |
 | Intermissions | 0 |
@@ -173,6 +193,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -181,12 +205,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Burrows |
 | director | James Burrows |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John J Whitmore |
+| Lighting Design | Roger Morgan |
+| Scenic Design | Kert F Lundell |
 | costume designer | John J Whitmore |
 | lighting designer | Roger Morgan |
 | scenic designer | Kert Lundell |
@@ -195,6 +223,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jeff Britton |
 | producer | Jeff Britton |
 
 ## Stage Crew
@@ -209,6 +238,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Mel Arrighi |
 | playwright | Mel Arrighi |
 
 ## Box Office

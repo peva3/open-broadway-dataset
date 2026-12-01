@@ -83,8 +83,16 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Harry Hayden"
+      person_id: "44040"
     - department: "design"
       role: "scenic designer"
+      name: "Louis Bromberg"
+      person_id: "69005"
+    - department: "design"
+      role: "Scenic Design"
       name: "Louis Bromberg"
       person_id: "69005"
   producers:
@@ -94,6 +102,15 @@ people:
     - role: "producer (in association with)"
       name: "Harry Hayden"
       person_id: "44040"
+    - role: "Associated Producer"
+      name: "Harry Hayden"
+      person_id: "44040"
+    - role: "Producer"
+      name: "E John Brandeis"
+      person_id: "26139"
+    - role: "Associated Producer"
+      name: "Leila Bliss"
+      person_id: "65833"
   crew: []
   orchestra: []
   replacements: []
@@ -160,6 +177,7 @@ sources:
 | --- | --- |
 | Opened | 1937-02-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -189,24 +207,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Harry Hayden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Louis Bromberg |
 | scenic designer | Louis Bromberg |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Harry Hayden, Leila Bliss |
+| Producer | E John Brandeis |
 | producer | E John Brandeis |
 | producer (in association with) | Harry Hayden |
 
@@ -222,6 +249,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Raymond Bond |
 | playwright | Raymond Bond |
 
 ## Box Office

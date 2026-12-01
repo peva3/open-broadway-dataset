@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-04-18"
-  closing: null
+  closing: "1934-11-24"
 counts:
   previews: null
   performances: 111
@@ -22,7 +22,7 @@ venues:
     - name: "Civic Repertory Theatre"
       city: "New York"
       start: "1934-04-18"
-      end: null
+      end: "1934-11-24"
       note: null
   pre_broadway:
     flagged: false
@@ -254,6 +254,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cop; Detective; Marty Fox"
+      performer: "Donald Black"
+      person_id: "24176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Crump"
+      performer: "Harry Bolden"
+      person_id: "pbp-harrybolden"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sherman; Victor"
+      performer: "Arthur Bruce"
+      person_id: "6878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freddy Reynolds; Mike; Pons"
+      performer: "Robert Caille"
+      person_id: "93841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walcott"
+      performer: "Thomas Coffin Cooke"
+      person_id: "104398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anis Davis"
+      person_id: "5071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mose Venable; Uncle Cato"
+      performer: "William C Elkins"
+      person_id: "110327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertha Williams"
+      performer: "Juanita Hall"
+      person_id: "60620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blacksnake"
+      performer: "Canada Lee"
+      person_id: "14113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Larkin; Mitch"
+      performer: "David Lesan"
+      person_id: "21985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Henry May"
+      person_id: "46271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rag Williams"
+      performer: "Tom Mosley"
+      person_id: "105526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve; Al Regan"
+      performer: "Robert Simpson"
+      person_id: "94819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective"
+      performer: "Martin Wolfson"
+      person_id: "75392"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -262,10 +360,22 @@ people:
       role: "director (staging)"
       name: "Irving Gordon"
       person_id: "48750"
+    - department: "direction"
+      role: "Staging"
+      name: "Michael Blankfort"
+      person_id: "78473"
+    - department: "direction"
+      role: "Staging"
+      name: "Irving Gordon"
+      person_id: "48750"
     - department: "design"
       role: "scenic designer"
       name: "Sointu Syrjala"
       person_id: "100451"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "S Syrjala"
+      person_id: "97679"
   producers:
     - role: "producer"
       name: "Inc. Theatre Union"
@@ -306,7 +416,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -336,12 +445,13 @@ sources:
 | --- | --- |
 | Opened | 1934-04-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-11-24 |
 | Performances | 111 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Civic Repertory Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -354,34 +464,48 @@ No pre-Broadway engagement recorded.
 | Al Regan | Frank Gabrielson |
 | Angrum | Ray Yeates |
 | Bertha Williams | Susie Sutton |
+| Bertha Williams | Juanita Hall |
 | Bill Larkin | Jack Hartley |
+| Bill Larkin; Mitch | David Lesan |
 | Binnie | Georgette Harvey |
+| Blacksnake | Canada Lee |
 | Blacksnake | Rex Ingram |
 | Bobo Valentine | Carrington Lewis |
 | Charley Freeman | Irving Gordon |
+| Cop; Detective; Marty Fox | Donald Black |
 | Detective | Jack Williams |
+| Detective | Martin Wolfson |
 | Ensemble | William Myers |
 | Ensemble | CM Bootsie Davis |
 | Ensemble | Cal Bellaver |
 | Ensemble | Dewey Armstrong |
 | Ensemble | Emily Patterson |
 | Ensemble | Esther Hall |
+| Ensemble | Henry May |
 | Ensemble | Henry Moy |
 | Ensemble | I Peters |
+| Ensemble | Anis Davis |
 | Ensemble | Roy Gillespie |
 | Florrie | Millicent Green |
+| Freddy Reynolds; Mike; Pons | Robert Caille |
 | Jim Veal | Leigh Whipper |
 | Joe Crump | G. I. Harry Bolden |
+| Joe Crump | Harry Bolden |
 | Lem Morris | Neill O'Malley |
 | Lonnie Thompson | Jack Carter |
 | Mike | Robert Caille |
+| Mose Venable; Uncle Cato | William C Elkins |
 | Nanny | Gena May Brown |
+| Rag Williams | Tom Mosley |
 | Rag Williams | Alonzo Fenderson |
 | Ruby Oxley | Edna Thomas |
 | Sam Oxley | Al Watts |
 | Sergeant | Jack Daley |
 | Sherman | Arthur Bruce |
+| Sherman; Victor | Arthur Bruce |
+| Steve; Al Regan | Robert Simpson |
 | Uncle Cato | William C Elkins |
+| Walcott | Thomas Coffin Cooke |
 | Walcott | Dodson Mitchell |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -389,6 +513,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -398,12 +526,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Irving Gordon, Michael Blankfort |
 | director (staging) | Irving Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | S Syrjala |
 | scenic designer | Sointu Syrjala |
 
 ## Producing and Management
@@ -424,6 +554,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Sklar, Paul Peters |
 | playwright | George Sklar |
 
 ## Box Office
@@ -444,7 +575,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

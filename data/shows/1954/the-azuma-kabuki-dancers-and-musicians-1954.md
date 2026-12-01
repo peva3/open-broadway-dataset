@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1954-02-18"
   opening: "1954-02-22"
   closing: "1954-03-21"
 counts:
-  previews: null
+  previews: 4
   performances: 32
   intermissions: 0
 runtime_minutes: null
@@ -115,10 +115,22 @@ people:
       role: "choreographer"
       name: "Masaya Fujima"
       person_id: "76421"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Masaya Fujima"
+      person_id: "76421"
     - department: "design"
       role: "costume designer"
       name: "Seison Maeda"
       person_id: "99211"
+    - department: "design"
+      role: "Costume Design"
+      name: "Seison Maeda"
+      person_id: "99211"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiyokata Kaburagi"
+      person_id: "pbp-kiyokatakaburagi"
   producers:
     - role: "producer (by arrangement with)"
       name: "HIH Prince Takamatsu"
@@ -126,8 +138,14 @@ people:
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
   crew:
     - role: "production stage manager"
+      name: "Dale Wasserman"
+      person_id: "20547"
+    - role: "Production Stage Manager"
       name: "Dale Wasserman"
       person_id: "20547"
   orchestra:
@@ -147,7 +165,63 @@ people:
       performer: "Tatsuichiro Mochizuki"
       person_id: "103120"
       chair: null
-  replacements: []
+    - instrument: "Bass Drum"
+      performer: "Shozaburo Matsushima"
+      person_id: "100001"
+      chair: null
+    - instrument: "Flute, Large Hand Drum"
+      performer: "Tatsuichiro Mochizuki"
+      person_id: "103120"
+      chair: null
+    - instrument: "Bass Samisen, Big Bass Drum, 17 Reed Pipe"
+      performer: "Koshu Tosha"
+      person_id: "64109"
+      chair: null
+    - instrument: "Flute and 7 Opening Reed"
+      performer: "Shusei Tosha"
+      person_id: "100004"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Harukiyo Azuma"
+      person_id: "44547"
+      character: "Beautiful Woman; Kabuki Dancer; Lady Attendant; O-Kuni's Disciple"
+    - role: "Replacement Performer"
+      name: "Masaya Fujima"
+      person_id: "76421"
+      character: "Benkei; Country Bumpkin; Curtain"
+    - role: "Replacement Performer"
+      name: "Wakana Hanayagi"
+      person_id: "108765"
+      character: "Butterfly; Lady Attendant; O-Kuni's Disciple"
+    - role: "Replacement Performer"
+      name: "Isami Hanayagi"
+      person_id: "49018"
+      character: "Butterfly; O-Kuni's Disciple; Ushiwakamaru"
+    - role: "Replacement Performer"
+      name: "Tokuho Azuma"
+      person_id: "105263"
+      character: "Court Lady; Hostess; O-Kuni"
+    - role: "Replacement Performer"
+      name: "Kitsusaburo Bando"
+      person_id: "63963"
+      character: "Cue for Curtain; Flute Teacher"
+    - role: "Replacement Performer"
+      name: "Kikusume Onoe"
+      person_id: "63773"
+      character: "Kabuki Dancer; Lady Attendant; O-Kuni's Disciple"
+    - role: "Replacement Performer"
+      name: "Haruyo Azuma"
+      person_id: "44548"
+      character: "Kabuki Dancer; Lady Attendant; O-Kuni's Disciple; Ugly Woman"
+    - role: "Replacement Performer"
+      name: "Yukiko Azuma"
+      person_id: "112340"
+      character: "Kocho; O-Kuni's Disciple"
+    - role: "Replacement Performer"
+      name: "Kikunojo Onoe"
+      person_id: "63771"
+      character: "Prince Genji; Principal Guest; Sanza Nagoya"
 box_office:
   source: null
   first_week: null
@@ -181,7 +255,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -207,7 +280,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1954-02-22 |
-| Previewed from | — |
+| Previewed from | 1954-02-18 |
+| Previews | 4 |
 | Closed | 1954-03-21 |
 | Performances | 32 |
 | Intermissions | 0 |
@@ -241,6 +315,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beautiful Woman; Kabuki Dancer; Lady Attendant; O-Kuni's Disciple | Harukiyo Azuma | Replacement Performer |
+| Benkei; Country Bumpkin; Curtain | Masaya Fujima | Replacement Performer |
+| Butterfly; Lady Attendant; O-Kuni's Disciple | Wakana Hanayagi | Replacement Performer |
+| Butterfly; O-Kuni's Disciple; Ushiwakamaru | Isami Hanayagi | Replacement Performer |
+| Court Lady; Hostess; O-Kuni | Tokuho Azuma | Replacement Performer |
+| Cue for Curtain; Flute Teacher | Kitsusaburo Bando | Replacement Performer |
+| Kabuki Dancer; Lady Attendant; O-Kuni's Disciple | Kikusume Onoe | Replacement Performer |
+| Kabuki Dancer; Lady Attendant; O-Kuni's Disciple; Ugly Woman | Haruyo Azuma | Replacement Performer |
+| Kocho; O-Kuni's Disciple | Yukiko Azuma | Replacement Performer |
+| Prince Genji; Principal Guest; Sanza Nagoya | Kikunojo Onoe | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -249,18 +338,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Masaya Fujima |
 | choreographer | Masaya Fujima |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kiyokata Kaburagi, Seison Maeda |
 | costume designer | Seison Maeda |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Company Manager | Edward A Haas |
+| General Manager | Mae Frohman, Walter Prude |
+| Press Representative | Martin Feinstein |
+| Producer | S Hurok |
 | advertising | Lawrence Weiner And Associates |
 | company manager | Edward Haas |
 | general manager | Walter Prude |
@@ -272,12 +368,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Dale Wasserman |
 | production stage manager | Dale Wasserman |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass Drum | Shozaburo Matsushima |
+| Bass Samisen, Big Bass Drum, 17 Reed Pipe | Koshu Tosha |
+| Flute and 7 Opening Reed | Shusei Tosha |
+| Flute, Large Hand Drum | Tatsuichiro Mochizuki |
 | bass drum | Shozaburo Matsushima |
 | bass samisen, big bass drum, 17 reed pipe | Koshu Tosha |
 | flute and 7 opening reed | Shusei Tosha |
@@ -287,6 +388,49 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Enjoy It While You Can" dancer | Harukiyo Azuma, Isami Hanayagi |
+| "Festival Day" dancer | Harukiyo Azuma, Haruyo Azuma, Isami Hanayagi, Kikusume Onoe, Wakana Hanayagi |
+| "Happy Maiden" dancer | Haruyo Azuma |
+| "Rice Harvest" dancer | Kikusume Onoe, Wakana Hanayagi |
+| Bell | Tomisaburo Wakayama |
+| Chief Retainer Hirai | Kitsusaburo Bando |
+| Costume Consultant | Michi Weglyn |
+| Courtesan | Yukiko Azuma |
+| Cub | Haruyo Azuma |
+| Dancing Girl | Tokuho Azuma |
+| Drum, Small Hand Drum | Rosen Tosha |
+| Drunk | Kikunojo Onoe |
+| English Narrator | Michi Okamoto |
+| Father Lion | Masaya Fujima |
+| Fireman | Kikunojo Onoe, Kitsusaburo Bando, Masaya Fujima |
+| Front of Dragon | Masaya Fujima |
+| Geisha | Yukiko Azuma |
+| Kintoki Sakata | Haruyo Azuma |
+| Kocho | Tokuho Azuma |
+| Koto | Shinichi Yuize |
+| Lantern Holder | Masaya Fujima |
+| Lord Raiko | Kikunojo Onoe |
+| Man in Mask | Kikunojo Onoe |
+| Master of Ceremonies | Kitsusaburo Bando |
+| Matsuyama | Tokuho Azuma |
+| Monk | Harukiyo Azuma, Isami Hanayagi, Kikusume Onoe, Wakana Hanayagi, Yukiko Azuma |
+| Musician | Katsumaru Kineya, Katsutoji Kineya, Katsuyoshiro Kineya, Umetaro Kiyomoto |
+| Produced by arrangement with | HIH Prince Takamatsu, The Japanese Ministry of Foreign Affairs |
+| Production Supervisor | Hirosi Kawazoe, Michael Lombardi, Yuji Ito |
+| Rear of Dragon | Kitsusaburo Bando |
+| Samba | Kikunojo Onoe |
+| Scenic Consultant | Wolfgang Roth |
+| Seller of Fans | Haruyo Azuma |
+| Set Decoration | Kisaku Ito |
+| Stage-Assistant | Kikusume Onoe, Kitsusaburo Bando, Wakana Hanayagi |
+| Sword Attendant | Harukiyo Azuma |
+| Tsuchigumo | Masaya Fujima |
+| Tsuna Watanabe | Isami Hanayagi |
+| Wankyu | Kikunojo Onoe |
+| Woman in Mask | Tokuho Azuma |
+| Young Girl | Tokuho Azuma |
+| Young Girl with Fan | Harukiyo Azuma, Isami Hanayagi, Kikusume Onoe, Wakana Hanayagi |
+| Young Lover | Kikunojo Onoe |
 | bell | Tomisaburo Wakayama |
 | costume consultant | Michi Weglyn |
 | production supervisor | Michael Lombardi |
@@ -312,7 +456,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

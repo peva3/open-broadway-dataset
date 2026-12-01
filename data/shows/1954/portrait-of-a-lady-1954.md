@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1954-12-21"
       end: "1954-12-25"
@@ -107,12 +107,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ralph Touchett"
+      performer: "Douglass Watson"
+      person_id: "25774"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "direction"
+      role: "Director"
       name: "José Quintero"
       person_id: "60421"
     - department: "design"
@@ -123,8 +134,29 @@ people:
       role: "costume designer"
       name: "Cecil Beaton"
       person_id: "15567"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
   producers:
     - role: "producer"
+      name: "The Producers Theatre"
+      person_id: "103880"
+    - role: "Producer"
+      name: "Lyn Austin"
+      person_id: "70353"
+    - role: "Producer"
+      name: "Thomas Noyes"
+      person_id: "104679"
+    - role: "Producer"
       name: "The Producers Theatre"
       person_id: "103880"
   crew:
@@ -134,7 +166,17 @@ people:
     - role: "stage manager"
       name: "Michael Thoma"
       person_id: "79226"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Stage Manager"
+      name: "Michael Thoma"
+      person_id: "79226"
+  orchestra:
+    - instrument: "Piano Accompanist"
+      performer: "Baldwin Bergersen"
+      person_id: "8086"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -171,7 +213,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -189,7 +230,7 @@ sources:
 
 # Portrait of a Lady
 
-*Original play · opened 21 December 1954 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 21 December 1954 at the ANTA Theatre, New York*
 
 ## Run
 
@@ -197,11 +238,12 @@ sources:
 | --- | --- |
 | Opened | 1954-12-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-12-25 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -222,6 +264,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Touchett | Kathleen Comegys |
 | Pansy | Marcia Morris |
 | Ralph Touchett | Douglas Watson |
+| Ralph Touchett | Douglass Watson |
 | Serena Merle | Barbara O'Neil |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -229,6 +272,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -238,12 +285,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Quintero |
 | director | José Quintero |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Cecil Beaton |
+| Lighting Design | William and Jean Eckart |
+| Scenic Design | William and Jean Eckart |
 | costume designer | Cecil Beaton |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -251,6 +302,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Terry Fay |
+| Company Manager | Clarence Taylor |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Barry Hyams |
+| Press Representative | Martin Shwartz |
+| Producer | Lyn Austin, The Producers Theatre, Thomas Noyes |
 | casting | Terry Fay |
 | company manager | Clarence Taylor |
 | general manager | Oscar Olesen |
@@ -262,17 +319,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Elliot Martin |
+| Stage Manager | Michael Thoma |
 | production stage manager | Elliot Martin |
 | stage manager | Michael Thoma |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano Accompanist | Baldwin Bergersen |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant to William and Jean Eckart | Klaus Holm |
+| Based On The Novel By | Henry James |
+| Writer | William Archibald |
 | assistant to mr. quintero | Leigh Connell |
 | assistant to william and jean eckart | Klaus Holm |
 | playwright | William Archibald |
@@ -298,7 +362,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

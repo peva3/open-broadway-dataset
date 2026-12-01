@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1942-12-30"
       end: "1944-07-29"
@@ -268,12 +268,44 @@ people:
       start: null
       end: null
       note: null
+    - character: "Julian Cadman"
+      performer: "King Calder"
+      person_id: "pbp-kingcalder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timothy Walsh"
+      performer: "James Macdonald"
+      person_id: "51852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Porter; Ensemble"
+      performer: "Kermit Kegley"
+      person_id: "63554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Messenger; A Porter; Ensemble"
+      performer: "Hugh Williamson"
+      person_id: "47752"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Staging"
       name: "George S Kaufman"
       person_id: "39348"
     - department: "design"
@@ -284,8 +316,19 @@ people:
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Albert Alloy"
+      person_id: "1997"
   producers:
     - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
   crew:
@@ -295,8 +338,38 @@ people:
     - role: "assistant stage manager"
       name: "Joseph Olney"
       person_id: "59894"
+    - role: "Stage Manager"
+      name: "Bernard Hart"
+      person_id: "9612"
+    - role: "Assistant Stage Manager"
+      name: "Joseph Olney"
+      person_id: "59894"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Michael McGowan"
+      person_id: "78969"
+      character: "A Bellboy; Ensemble"
+    - role: "Replacement Performer"
+      name: "Ted Gordon"
+      person_id: "pbp-tedgordon"
+      character: "Another Porter"
+    - role: "Replacement Performer"
+      name: "Allen Reisner"
+      person_id: "pbp-allenreisner"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Lance Clarke"
+      person_id: "pbp-lanceclarke"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Louis Sorrentino"
+      person_id: "pbp-louissorrentino"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Olive Reeves Smith"
+      person_id: "85913"
+      character: "Maid"
 box_office:
   source: null
   first_week: null
@@ -354,7 +427,7 @@ sources:
 
 # The Doughgirls
 
-*Original play · opened 30 December 1942 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 30 December 1942 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -366,11 +439,12 @@ The Doughgirls is a three-act play written by Joseph Fields. Producer Max Gordon
 | --- | --- |
 | Opened | 1942-12-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-07-29 |
 | Performances | 671 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -382,10 +456,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Bellboy | George Calvert |
+| A Messenger; A Porter; Ensemble | Hugh Williamson |
 | A Porter | Hugh Williamson |
 | A Stranger | Harold Grau |
 | Admiral Owens | Thomas F Tracey |
 | Another Bellboy | Jerome Thor |
+| Another Porter; Ensemble | Kermit Kegley |
 | Brigadier General Slade | William J Kelly |
 | Chaplain Stevens | Reynolds Evans |
 | Colonel Harry Halstead | Reed Brown Jr. |
@@ -402,6 +478,7 @@ No pre-Broadway engagement recorded.
 | Father Nicholai | Maxim Panteleieff |
 | Judge Honoria Blake | Ethel Wilson |
 | Julian Cadman | Calder |
+| Julian Cadman | King Calder |
 | Maid | Mary Cooper |
 | Maid | Mildred Haines |
 | Mr. Jordan | Sydney Grant |
@@ -411,6 +488,7 @@ No pre-Broadway engagement recorded.
 | Stephen Forbes | Maurice Burke |
 | Sylvia | Natalie Schafer |
 | Timothy Walsh | "ii" James Macdonald |
+| Timothy Walsh | James Macdonald |
 | Tom Dillon | Vinton Hayworth |
 | Vivian | Arleen Whelan |
 | Waiter | Walter Beck |
@@ -422,6 +500,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Bellboy; Ensemble | Michael McGowan | Replacement Performer |
+| Another Porter | Ted Gordon | Replacement Performer |
+| Ensemble | Allen Reisner | Replacement Performer |
+| Ensemble | Lance Clarke | Replacement Performer |
+| Ensemble | Louis Sorrentino | Replacement Performer |
+| Maid | Olive Reeves Smith | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -430,12 +519,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Albert Alloy |
+| Scenic Design | Frederick Fox |
 | lighting designer | Al Alloy |
 | scenic designer | Frederick Fox |
 
@@ -443,6 +535,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Kenneth Gray |
+| Casting | Myra Hampton Streger |
+| General Manager | Ben A Boyar |
+| Press Representative | John Peter Toohey |
+| Producer | Max Gordon |
 | advertising | Kenneth Gray |
 | casting | Myra Hampton Streger |
 | general manager | Ben A Boyar |
@@ -453,6 +550,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joseph Olney |
+| Stage Manager | Bernard Hart |
 | assistant stage manager | Joseph Olney |
 | stage manager | Bernard Hart |
 
@@ -464,6 +563,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Bianca Stroock |
+| Writer | Joseph A Fields |
 | costume supervisor | Bianca Stroock |
 | theatre operator | Moss Hart |
 

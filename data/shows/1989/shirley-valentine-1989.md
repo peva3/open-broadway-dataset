@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-02-10"
   opening: "1989-02-16"
   closing: "1989-11-25"
 counts:
-  previews: null
+  previews: 8
   performances: 324
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1989-02-16"
       end: "1989-11-25"
@@ -44,12 +44,36 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Ellen Burstyn"
+      person_id: "29906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patricia Kilgarriff"
+      person_id: "87027"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Shirley Valentine"
+      performer: "Patricia Kilgarriff"
+      person_id: "87027"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Simon Callow"
+      person_id: "100275"
+    - department: "direction"
+      role: "Director"
       name: "Simon Callow"
       person_id: "100275"
     - department: "design"
@@ -60,8 +84,18 @@ people:
       role: "lighting designer"
       name: "Nick Chelton"
       person_id: "84652"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Nick Chelton"
+      person_id: "84652"
   producers:
     - role: "producer"
+      name: "Bob Swash"
+      person_id: "12164"
+    - role: "Producer"
+      name: "LW Entertainment"
+      person_id: "pbp-lwentertainment"
+    - role: "Producer"
       name: "Bob Swash"
       person_id: "12164"
   crew:
@@ -69,6 +103,12 @@ people:
       name: "Jeff Lee"
       person_id: "54195"
     - role: "stage manager"
+      name: "Michael McEowen"
+      person_id: "78964"
+    - role: "Production Stage Manager"
+      name: "Jeff Lee"
+      person_id: "54195"
+    - role: "Stage Manager"
       name: "Michael McEowen"
       person_id: "78964"
   orchestra: []
@@ -341,11 +381,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -372,7 +409,7 @@ sources:
 
 # Shirley Valentine
 
-*Original play · opened 16 February 1989 at the Booth Theatre (Broadway), New York*
+*Original play · opened 16 February 1989 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -383,12 +420,13 @@ Shirley Valentine is a one-character play by Willy Russell. Taking the form of a
 | Field | Value |
 | --- | --- |
 | Opened | 1989-02-16 |
-| Previewed from | — |
+| Previewed from | 1989-02-10 |
+| Previews | 8 |
 | Closed | 1989-11-25 |
 | Performances | 324 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -401,12 +439,20 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Shirley Valentine | Patricia Kilgarriff |
 | Shirley Valentine | Pauline Collins |
+| Unnamed role | Ellen Burstyn |
+| Unnamed role | Patricia Kilgarriff |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Shirley Valentine | Patricia Kilgarriff | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -416,12 +462,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Simon Callow |
 | director | Simon Callow |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Nick Chelton |
 | lighting designer | Nick Chelton |
 | production designer | Bruno Santini |
 
@@ -429,6 +477,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Producer | Bob Swash, LW Entertainment |
 | advertising | Inc. Serino Coyne |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Philip+Rinaldi+Publicity |
@@ -438,6 +490,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jeff Lee |
+| Stage Manager | Michael McEowen |
 | production stage manager | Jeff Lee |
 | stage manager | Michael McEowen |
 
@@ -449,6 +503,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Re-created | Rick Belzer |
+| Originally Produced in London | Bob Swash |
+| Production Design | Bruno Santini |
+| Sound Tape | Kevin Malpass |
+| Writer | Willy Russell |
 | playwright | Willy Russell |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -490,13 +549,9 @@ Wondering what has happened to her youth and feeling stagnant and in a rut, Shir
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

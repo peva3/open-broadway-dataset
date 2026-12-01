@@ -177,6 +177,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Janet Deering"
+      performer: "Judith Parrish"
+      person_id: "60724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orville"
+      performer: "Ezra Stone"
+      person_id: "99419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herself"
+      performer: "Trilby"
+      person_id: "pbp-trilby"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,12 +206,23 @@ people:
       role: "director"
       name: "Milton Stiefel"
       person_id: "80150"
+    - department: "direction"
+      role: "Director"
+      name: "Milton Stiefel"
+      person_id: "80150"
     - department: "design"
       role: "scenic designer"
       name: "Louis Kennel"
       person_id: "69152"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Louis Kennel"
+      person_id: "69152"
   producers:
     - role: "producer"
+      name: "Alexander Yokel"
+      person_id: "2729"
+    - role: "Producer"
       name: "Alexander Yokel"
       person_id: "2729"
   crew: []
@@ -258,6 +290,7 @@ sources:
 | --- | --- |
 | Opened | 1940-11-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-12-14 |
 | Performances | 25 |
 | Intermissions | 0 |
@@ -277,8 +310,10 @@ No pre-Broadway engagement recorded.
 | Dr. Terganoff | Daniel Ocko |
 | Frank Drum | Joseph Pevney |
 | Herself | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Herself | Trilby |
 | Horatio Drum | Arthur Allen |
 | Hotel Manager | Seldon Bennett |
+| Janet Deering | Judith Parrish |
 | Janet Deering | Judy Parrish |
 | Jocky Lane | Leslie Barrett |
 | Joe Flynn | Millard Mitchell |
@@ -291,6 +326,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Drum | Zamah Cunningham |
 | Murphy | Clancy Cooper |
 | Orville | Ezra Stone |
+| Orville | Ezra Stone |
 | Photographer | Jack Arnold |
 | Race Track Steward | Peter Cusanelli |
 | Virgo | Marietta Canty |
@@ -301,6 +337,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -309,18 +349,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Stiefel |
 | director | Milton Stiefel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Louis Kennel |
 | scenic designer | Louis Kennel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Alexander Yokel |
 | producer | Alexander Yokel |
 
 ## Stage Crew
@@ -335,6 +378,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eugene Conrad, Ruby Gabel, Zac Gabel |
 | playwright | Ruby Gabel |
 
 ## Box Office

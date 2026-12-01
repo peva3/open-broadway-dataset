@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-01-31"
-  closing: null
+  closing: "1927-02-01"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Wallack's Theatre"
       city: "New York"
       start: "1927-01-31"
-      end: null
+      end: "1927-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -73,8 +73,15 @@ people:
       role: "director"
       name: "George Smithfield"
       person_id: "39415"
+    - department: "direction"
+      role: "Director"
+      name: "George Smithfield"
+      person_id: "39415"
   producers:
     - role: "producer"
+      name: "Michael Kallesser"
+      person_id: "78829"
+    - role: "Producer"
       name: "Michael Kallesser"
       person_id: "78829"
   crew: []
@@ -112,7 +119,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -150,12 +156,13 @@ Trial Marriage is a 1929 American Synchronized sound pre-Code drama film directe
 | --- | --- |
 | Opened | 1927-01-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-02-01 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Wallack's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -177,6 +184,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -185,6 +196,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Smithfield |
 | director | George Smithfield |
 
 ## Design
@@ -195,6 +207,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Michael Kallesser |
 | producer | Michael Kallesser |
 
 ## Stage Crew
@@ -209,6 +222,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Michael Kallesser |
 | playwright | Michael Kallesser |
 
 ## Box Office
@@ -240,7 +254,6 @@ With Grace gone, Thor and Constance reconcile, and this time, when Thor proposes
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

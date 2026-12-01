@@ -38,6 +38,9 @@ people:
     - role: "producer"
       name: "Yiddish Art Theatre"
       person_id: "112273"
+    - role: "Producer"
+      name: "Yiddish Art Theatre"
+      person_id: "112273"
   crew: []
   orchestra: []
   replacements: []
@@ -106,6 +109,7 @@ sources:
 | --- | --- |
 | Opened | 1937-02-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -125,6 +129,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -141,6 +149,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Yiddish Art Theatre |
 | producer | Yiddish Art Theatre |
 
 ## Stage Crew
@@ -155,6 +164,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Albert Ganzert |
 | playwright | Albert Ganzert |
 
 ## Box Office

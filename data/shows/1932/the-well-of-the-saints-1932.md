@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-01-21"
-  closing: null
+  closing: "1932-01-27"
 counts:
   previews: null
   performances: 5
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Barbizon-Plaza Theatre"
+    - name: "Irish Theatre at Barbizon-Plaza"
       city: "New York"
       start: "1932-01-21"
-      end: null
+      end: "1932-01-27"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Saint"
+      performer: "PJ Kelly"
+      person_id: "86510"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,6 +115,9 @@ people:
     - role: "producer"
       name: "Inc. Irish Theatre"
       person_id: "48646"
+    - role: "Producer"
+      name: "Irish Theatre, Inc."
+      person_id: "pbp-irishtheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -143,7 +153,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -170,7 +179,7 @@ sources:
 
 # The Well of the Saints
 
-*Revival play · opened 21 January 1932 at the Barbizon-Plaza Theatre, New York*
+*Revival play · opened 21 January 1932 at the Irish Theatre at Barbizon-Plaza, New York*
 
 ## Summary
 
@@ -182,12 +191,13 @@ The Well of the Saints is a three-act play written by Irish playwright J. M. Syn
 | --- | --- |
 | Opened | 1932-01-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-01-27 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Barbizon-Plaza Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Irish Theatre at Barbizon-Plaza, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -206,6 +216,7 @@ No pre-Broadway engagement recorded.
 | Mat Simon | Sean Dillon |
 | Molly Byrne | Betty Murray |
 | The Saint | P J Kelly |
+| The Saint | PJ Kelly |
 | Timmy the Smith | Maurice Redmond |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -213,6 +224,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -230,6 +245,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Irish Theatre, Inc. |
 | producer | Inc. Irish Theatre |
 
 ## Stage Crew
@@ -244,6 +260,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Millington Synge |
 | playwright | John Millington Synge |
 
 ## Box Office
@@ -264,7 +281,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

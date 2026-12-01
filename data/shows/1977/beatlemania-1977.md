@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-05-26"
   opening: "1977-05-31"
   closing: "1979-10-17"
 counts:
-  previews: null
+  previews: 5
   performances: 1006
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1977-05-31"
       end: "1979-10-17"
@@ -86,7 +86,59 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lead Guitar"
+      performer: "Leslie Fradkin"
+      person_id: "66684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drums"
+      performer: "Justin McNeill"
+      person_id: "61585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rhythm Guitar"
+      performer: "Joe Pecorino"
+      person_id: "56460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bass Guitar"
+      performer: "Mitch Weissman"
+      person_id: "81177"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Rhythm Guitar"
+      performer: "Randy Clark"
+      person_id: "91354"
+      covers: null
+      start: null
+      end: null
+    - character: "Lead Guitar"
+      performer: "P M Howard"
+      person_id: "86479"
+      covers: null
+      start: null
+      end: null
+    - character: "Bass Guitar"
+      performer: "Reed Kailing"
+      person_id: "91949"
+      covers: null
+      start: null
+      end: null
+    - character: "Drums"
+      performer: "Bobby Taylor"
+      person_id: "12342"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -100,6 +152,10 @@ people:
       person_id: "57971"
     - department: "music"
       role: "musical supervisor"
+      name: "Sandy Yaguda"
+      person_id: "98566"
+    - department: "music"
+      role: "Musical Supervisor"
       name: "Sandy Yaguda"
       person_id: "98566"
     - department: "design"
@@ -118,10 +174,32 @@ people:
       role: "scenic designer"
       name: "Robert D Mitchell"
       person_id: "93952"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert D Mitchell"
+      person_id: "93952"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Design"
+      name: "Phyllis Della"
+      person_id: "90032"
   producers:
     - role: "producer"
       name: "Steven Leber"
       person_id: "101674"
+    - role: "Producer"
+      name: "Steven E Leber"
+      person_id: "101641"
+    - role: "Producer"
+      name: "David Krebs"
+      person_id: "pbp-davidkrebs"
   crew:
     - role: "assistant stage manager"
       name: "Gary Schnell"
@@ -132,6 +210,15 @@ people:
     - role: "production stage manager"
       name: "Robert V Straus"
       person_id: "94920"
+    - role: "Production Stage Manager"
+      name: "Robert V Straus"
+      person_id: "94920"
+    - role: "Stage Manager"
+      name: "John Actman"
+      person_id: "56735"
+    - role: "Assistant Stage Manager"
+      name: "Gary Schnell"
+      person_id: "37761"
   orchestra:
     - instrument: "guitars by"
       performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -156,6 +243,26 @@ people:
     - instrument: "cello"
       performer: "Sally Rosoff"
       person_id: "97976"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sally Rosoff"
+      person_id: "97976"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Andrew Dorfman"
+      person_id: "4689"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Larry Davidson"
+      person_id: "64675"
+      chair: null
+    - instrument: "Violin"
+      performer: "Peter Van Dewater"
+      person_id: "89455"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Mort Silver"
+      person_id: "81907"
       chair: null
   replacements: []
 box_office:
@@ -202,11 +309,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -230,7 +334,7 @@ sources:
 
 # Beatlemania
 
-*Original musical · opened 31 May 1977 at the Winter Garden Theatre (Broadway), New York*
+*Original musical · opened 31 May 1977 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -241,12 +345,13 @@ Beatlemania was a Broadway musical revue focused on the music of the Beatles as 
 | Field | Value |
 | --- | --- |
 | Opened | 1977-05-31 |
-| Previewed from | — |
+| Previewed from | 1977-05-26 |
+| Previews | 5 |
 | Closed | 1979-10-17 |
 | Performances | 1,006 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -257,25 +362,39 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bass Guitar | Mitch Weissman |
 | bass guitar | Reed Kailing |
 | drums | Bobby Taylor |
+| Drums | Justin McNeill |
+| Lead Guitar | Leslie Fradkin |
 | lead guitar | P M Howard |
 | Performer | Joe Pecorino |
 | Performer | Justin McNeill |
 | Performer | Leslie Fradkin |
 | Performer | Mitch Weissman |
+| Rhythm Guitar | Joe Pecorino |
 | rhythm guitar | Randy Clark |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bass Guitar | Reed Kailing | Understudy/Swing |
+| Drums | Bobby Taylor | Understudy/Swing |
+| Lead Guitar | P M Howard | Understudy/Swing |
+| Rhythm Guitar | Randy Clark | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Sandy Yaguda |
 | composer/lyricist | John Lennon |
 | music arranger | Elliot Rossoff |
 | musical supervisor | Sandy Yaguda |
@@ -288,6 +407,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Hair Design | Phyllis Della |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Robert D Mitchell |
+| Sound Design | Abe Jacob |
 | hair designer | Phyllis Della |
 | lighting designer | Jules Fisher |
 | scenic designer | Robert D Mitchell |
@@ -297,6 +420,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Bill Hofstetter |
+| Company Manager | David Wyler |
+| General Manager | Marvin A Krauss |
+| General Press Representative | The Merlin Group, Ltd. |
+| Press Representative | Elizabeth Rodman |
+| Producer | David Krebs, Steven E Leber |
 | advertising | Inc. William Hofstetter |
 | company manager | David Wyler |
 | general manager | Marvin A Krauss |
@@ -308,6 +437,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Gary Schnell |
+| Production Stage Manager | Robert V Straus |
+| Stage Manager | John Actman |
 | assistant stage manager | Gary Schnell |
 | production stage manager | Robert V Straus |
 | stage manager | John Actman |
@@ -316,6 +448,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Cello | Sally Rosoff |
+| Keyboards | Andrew Dorfman |
+| Trumpet | Larry Davidson |
+| Violin | Peter Van Dewater |
+| Woodwinds | Mort Silver |
 | cello | Sally Rosoff |
 | guitars by | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | keyboards | Andrew Dorfman |
@@ -327,6 +464,17 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | David Krebs, Jules Fisher, Steven E Leber |
+| Editorial Content | Bob Gill, Lynda Obst, Robert Rabinowitz |
+| Featured Songs | George Harrison, John Lennon, Paul McCartney |
+| Media Technical Advisor | Bob Westerfield |
+| Multi-Media Consultant | John Hoover |
+| Multi-Media Images | Bob Gill, Kathleen Rabinowitz, Robert Rabinowitz, Sheppard Kerman |
+| Music Arrangements | Andrew Dorfman, Elliot Rossoff |
+| Production Supervisor | Jules Fisher |
+| Special Consultant | Murray The K |
+| Speech Consultant | Carla Meyer |
+| Visuals Directed | Charles E Hoefler |
 | conceiver | Steven Leber |
 | content | Robert Rabinowitz |
 | speech consultant | Carla Meyer |
@@ -356,13 +504,11 @@ Beatlemania took the form of a roughly chronological history of the Beatles via 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

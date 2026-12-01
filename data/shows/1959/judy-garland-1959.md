@@ -282,6 +282,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "John William \"Bubbles\" Sublett"
+      person_id: "pbp-johnwilliambubblessublett"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -294,8 +301,28 @@ people:
       role: "orchestrator"
       name: "Skip Martin"
       person_id: "100385"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gordon Jenkins"
+      person_id: "41298"
+    - department: "music"
+      role: "Choral Direction"
+      name: "Robert Lenn"
+      person_id: "94407"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Skip Martin"
+      person_id: "100385"
     - department: "direction"
       role: "director (staging)"
+      name: "Richard Barstow"
+      person_id: "92501"
+    - department: "direction"
+      role: "Staging"
+      name: "Richard Barstow"
+      person_id: "92501"
+    - department: "direction"
+      role: "Choreographer"
       name: "Richard Barstow"
       person_id: "92501"
     - department: "design"
@@ -306,6 +333,18 @@ people:
       role: "lighting designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "associate to the producer"
       name: "Jack McClendon"
@@ -313,8 +352,17 @@ people:
     - role: "producer"
       name: "Sidney Luft"
       person_id: "100124"
+    - role: "Producer"
+      name: "The Children's Asthma Research Institute and Hospital"
+      person_id: "pbp-thechildrensasthmaresearchinstituteandhospital"
+    - role: "Producer"
+      name: "Sid Luft"
+      person_id: "100033"
   crew:
     - role: "stage manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "Stage Manager"
       name: "Herman Shapiro"
       person_id: "46844"
   orchestra: []
@@ -390,6 +438,7 @@ Garland's music career was kickstarted …
 | --- | --- |
 | Opened | 1959-05-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-05-17 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -422,6 +471,7 @@ No pre-Broadway engagement recorded.
 | Performer | Alan King |
 | Performer | John W Bubbles |
 | Performer | Judy Garland |
+| Performer | John William "Bubbles" Sublett |
 | Singer | Stanley Malvin |
 | Singer | Beth Parks |
 | Singer | Thomas Raskin |
@@ -448,10 +498,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Direction | Robert Lenn |
+| Musical Director | Gordon Jenkins |
+| Orchestrator | Skip Martin |
 | musical director | Gordon Jenkins |
 | orchestrator | Skip Martin |
 
@@ -459,12 +516,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Richard Barstow |
+| Staging | Richard Barstow |
 | director (staging) | Richard Barstow |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Irene Sharaff |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Irene Sharaff |
 
@@ -472,6 +534,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Emmett R Callahan |
+| Press Representative | Richard Maney |
+| Producer | Sid Luft, The Children's Asthma Research Institute and Hospital |
 | associate to the producer | Jack McClendon |
 | business manager | Emmett R Callahan |
 | press representative | Richard Maney |
@@ -481,6 +546,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Herman Shapiro |
 | stage manager | Herman Shapiro |
 
 ## Orchestra
@@ -491,6 +557,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Presented | The Children's Asthma Research Institute and Hospital |
+| Special music and lyrics | Roger Edens |
 | assistant to mr. barstow | John Ira Moore |
 | presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

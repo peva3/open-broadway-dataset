@@ -10,7 +10,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-01-24"
   opening: "1992-02-13"
   closing: "1992-08-30"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1992-02-13"
       end: "1992-08-30"
@@ -241,7 +241,204 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ciccio"
+      performer: "Buddy Crutchfield"
+      person_id: "13414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Cashier; The Doctor; The Postman"
+      performer: "Tad Ingram"
+      person_id: "102922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors"
+      performer: "John Aller"
+      person_id: "56764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors"
+      performer: "Anne Allgood"
+      person_id: "5770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Max; The Priest"
+      performer: "Bill Badolato"
+      person_id: "11029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors"
+      performer: "Molly Brown"
+      person_id: "81522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors"
+      performer: "Mary Helen Fisher"
+      person_id: "75860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Clem"
+      performer: "Bob Freschi"
+      person_id: "11993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors"
+      performer: "Ramon Galindo"
+      person_id: "91245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors"
+      performer: "T Doyle Leverett"
+      person_id: "102768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors"
+      performer: "Gail Pennington"
+      person_id: "37532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al; All the Neighbors and All the Neighbors' Neighbors"
+      performer: "Ed Romanoff"
+      person_id: "26625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors"
+      performer: "Jane Smulyan"
+      person_id: "52760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors; Jake"
+      performer: "John Soroka"
+      person_id: "58577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors"
+      performer: "Laura Streets"
+      person_id: "65022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors"
+      performer: "Thomas Titone"
+      person_id: "104774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "All the Neighbors and All the Neighbors' Neighbors"
+      performer: "Melanie Vaughan"
+      person_id: "78051"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Tony"
+      performer: "Jack Dabdoub"
+      person_id: "50175"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Rob Ashford"
+      person_id: "93578"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Keri Lee"
+      person_id: "63546"
+      covers: null
+      start: null
+      end: null
+    - character: "Ciccio; Pasquale"
+      performer: "John Aller"
+      person_id: "56764"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosabella"
+      performer: "Anne Allgood"
+      person_id: "5770"
+      covers: null
+      start: null
+      end: null
+    - character: "Cleo"
+      performer: "Molly Brown"
+      person_id: "81522"
+      covers: null
+      start: null
+      end: null
+    - character: "The Cashier; The Doctor; The Postman"
+      performer: "Bob Freschi"
+      person_id: "11993"
+      covers: null
+      start: null
+      end: null
+    - character: "Al; Tony"
+      performer: "T Doyle Leverett"
+      person_id: "102768"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "Ed Romanoff"
+      person_id: "26625"
+      covers: null
+      start: null
+      end: null
+    - character: "Marie"
+      performer: "Jane Smulyan"
+      person_id: "52760"
+      covers: null
+      start: null
+      end: null
+    - character: "Herman"
+      performer: "John Soroka"
+      person_id: "58577"
+      covers: null
+      start: null
+      end: null
+    - character: "Clem; Giuseppe; Jake"
+      performer: "Thomas Titone"
+      person_id: "104774"
+      covers: null
+      start: null
+      end: null
+    - character: "Cleo"
+      performer: "Melanie Vaughan"
+      person_id: "78051"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -251,6 +448,14 @@ people:
       person_id: "35685"
     - department: "music"
       role: "conductor"
+      name: "Tim Stella"
+      person_id: "105001"
+    - department: "music"
+      role: "Musical Director"
+      name: "Tim Stella"
+      person_id: "105001"
+    - department: "music"
+      role: "Conductor"
       name: "Tim Stella"
       person_id: "105001"
     - department: "direction"
@@ -269,6 +474,26 @@ people:
       role: "casting director"
       name: "Warren Pincus"
       person_id: "109544"
+    - department: "direction"
+      role: "Director of Entire Production"
+      name: "Gerald Gutierrez"
+      person_id: "39886"
+    - department: "direction"
+      role: "Choreography"
+      name: "Liza Gennaro"
+      person_id: "68152"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Warren Pincus"
+      person_id: "109544"
+    - department: "direction"
+      role: "Center Theatre Group / Ahmanson Theatre Artistic/Producing Director"
+      name: "Gordon Davidson"
+      person_id: "41263"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "lighting designer"
       name: "Craig Miller"
@@ -281,6 +506,18 @@ people:
       role: "scenic designer"
       name: "John Lee Beatty"
       person_id: "57964"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Craig Miller"
+      person_id: "19981"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -288,6 +525,33 @@ people:
     - role: "producer"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Producer"
+      name: "The Goodspeed Opera House"
+      person_id: "pbp-thegoodspeedoperahouse"
+    - role: "Original Producer"
+      name: "The Goodspeed Opera House"
+      person_id: "pbp-thegoodspeedoperahouse"
+    - role: "Goodspeed Opera House Executive Producer"
+      name: "Michael P Price"
+      person_id: "79039"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Japan Satellite Broadcasting, Inc."
+      person_id: "pbp-japansatellitebroadcastinginc"
+    - role: "Producer"
+      name: "Stagevision"
+      person_id: "pbp-stagevision"
   crew:
     - role: "second assistant stage manager"
       name: "Christopher C Wigle"
@@ -301,6 +565,18 @@ people:
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "Michael Brunner"
+      person_id: "78496"
+    - role: "Stage Manager"
+      name: "Kate Riddle"
+      person_id: "62116"
+    - role: "Second Assistant Stage Manager"
+      name: "Christopher C Wigle"
+      person_id: "18032"
   orchestra:
     - instrument: "music adaptation (duo piano)"
       performer: "Robert Page"
@@ -309,6 +585,10 @@ people:
     - instrument: "piano"
       performer: "Wendy Bobbitt Cavett"
       person_id: "109685"
+      chair: null
+    - instrument: "Duo piano arrangements"
+      performer: "Robert Page"
+      person_id: "94633"
       chair: null
   replacements: []
 box_office:
@@ -474,11 +754,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -504,7 +782,7 @@ sources:
 
 # The Most Happy Fella
 
-*Revival musical · opened 13 February 1992 at the Booth Theatre (Broadway), New York*
+*Revival musical · opened 13 February 1992 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -516,12 +794,13 @@ It was broadcast in a live telecast of The Ed Sullivan Show on Sunday, October 2
 | Field | Value |
 | --- | --- |
 | Opened | 1992-02-13 |
-| Previewed from | — |
+| Previewed from | 1992-01-24 |
+| Previews | unknown |
 | Closed | 1992-08-30 |
 | Performances | 229 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -532,11 +811,27 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Al; All the Neighbors and All the Neighbors' Neighbors | Ed Romanoff |
+| All the Neighbors and All the Neighbors' Neighbors | T Doyle Leverett |
+| All the Neighbors and All the Neighbors' Neighbors | Thomas Titone |
 | All the Neighbors and All the Neighbors' Neighbors | Bill Badolato |
 | All the Neighbors and All the Neighbors' Neighbors | Ed Romanoff |
+| All the Neighbors and All the Neighbors' Neighbors | Gail Pennington |
+| All the Neighbors and All the Neighbors' Neighbors | Jane Smulyan |
+| All the Neighbors and All the Neighbors' Neighbors | John Aller |
+| All the Neighbors and All the Neighbors' Neighbors | Anne Allgood |
 | All the Neighbors and All the Neighbors' Neighbors | John Soroka |
 | All the Neighbors and All the Neighbors' Neighbors | Ken Nagy |
 | All the Neighbors and All the Neighbors' Neighbors | Kyle Craig |
+| All the Neighbors and All the Neighbors' Neighbors | Laura Streets |
+| All the Neighbors and All the Neighbors' Neighbors | Mary Helen Fisher |
+| All the Neighbors and All the Neighbors' Neighbors | Melanie Vaughan |
+| All the Neighbors and All the Neighbors' Neighbors | Molly Brown |
+| All the Neighbors and All the Neighbors' Neighbors | Ramon Galindo |
+| All the Neighbors and All the Neighbors' Neighbors; Clem | Bob Freschi |
+| All the Neighbors and All the Neighbors' Neighbors; Jake | John Soroka |
+| All the Neighbors and All the Neighbors' Neighbors; Max; The Priest | Bill Badolato |
+| Ciccio | Buddy Crutchfield |
 | Cleo | Liz Larsen |
 | Ensemble/Other Roles | T Doyle Leverett |
 | Ensemble/Other Roles | Thomas Titone |
@@ -559,6 +854,7 @@ No pre-Broadway engagement recorded.
 | Performer | Keri Lee |
 | Performer | Robert Ashford |
 | Rosabella | Sophie Hayden |
+| The Cashier; The Doctor; The Postman | Tad Ingram |
 | The Postman | Tad Ingram |
 | Tony | Spiro Malas |
 | Tony | Jack Dabdoub |
@@ -567,12 +863,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Al; Tony | T Doyle Leverett | Understudy/Swing |
+| Ciccio; Pasquale | John Aller | Understudy/Swing |
+| Clem; Giuseppe; Jake | Thomas Titone | Understudy/Swing |
+| Cleo | Melanie Vaughan | Understudy/Swing |
+| Cleo | Molly Brown | Understudy/Swing |
+| Herman | John Soroka | Understudy/Swing |
+| Joe | Ed Romanoff | Understudy/Swing |
+| Marie | Jane Smulyan | Understudy/Swing |
+| Rosabella | Anne Allgood | Understudy/Swing |
+| Swing | Keri Lee | Understudy/Swing |
+| Swing | Rob Ashford | Understudy/Swing |
+| The Cashier; The Doctor; The Postman | Bob Freschi | Understudy/Swing |
+| Tony | Jack Dabdoub | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Tim Stella |
+| Musical Director | Tim Stella |
 | conductor | Tim Stella |
 | lyricist | Frank Loesser |
 
@@ -580,6 +896,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Warren Pincus |
+| Center Theatre Group / Ahmanson Theatre Artistic/Producing Director | Gordon Davidson |
+| Choreography | Liza Gennaro |
+| Director of Entire Production | Gerald Gutierrez |
+| LCT Artistic Director | Andre Bishop |
 | assistant to the choreographer | Ramon Galindo |
 | casting director | Warren Pincus |
 | choreographer | Liza Gennaro |
@@ -589,6 +910,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jess Goldstein |
+| Lighting Design | Craig Miller |
+| Scenic Design | John Lee Beatty |
 | costume designer | Jess Goldstein |
 | lighting designer | Craig Miller |
 | scenic designer | John Lee Beatty |
@@ -597,6 +921,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Company Manager | Bruce Klinger, Rheba Flegelman |
+| Goodspeed Opera House Executive Producer | Michael P Price |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
+| Original Producer | The Goodspeed Opera House |
+| Producer | Center Theatre Group, Japan Satellite Broadcasting, Inc., Lincoln Center Theater, Stagevision, The Goodspeed Opera House, The Shubert Organization |
 | advertising | Russek Advertising |
 | company manager | Rheba Flegelman |
 | lct general manager | Steven C Callahan |
@@ -608,6 +940,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Michael Brunner |
+| Second Assistant Stage Manager | Christopher C Wigle |
+| Stage Manager | Kate Riddle |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Michael Brunner |
 | second assistant stage manager | Christopher C Wigle |
@@ -617,6 +953,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Duo piano arrangements | Robert Page |
 | music adaptation (duo piano) | Robert Page |
 | piano | Wendy Bobbitt Cavett |
 
@@ -624,6 +961,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "They Knew What They Wanted" by | Sidney Howard |
+| Book | Frank Loesser |
+| Lyrics | Frank Loesser |
+| Music | Frank Loesser |
+| Pianist | Michael Rafter |
 | production associate | Sue Frost |
 | source material (based on film) | Sidney Howard |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -677,12 +1019,9 @@ In Tony's barn a short time later, Cleo hints to Herman that she may be leaving 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

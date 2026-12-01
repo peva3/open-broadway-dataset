@@ -14,7 +14,7 @@ dates:
   closing: "2011-06-19"
 counts:
   previews: null
-  performances: 0
+  performances: 61
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -191,7 +191,88 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Doovie Feldman; Rabbi Velvel"
+      performer: "Hal Robinson"
+      person_id: "42930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hollywood Girl"
+      performer: "Emilee Dupré"
+      person_id: "pbp-emileedupre"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dobrisch; Hollywood Girl"
+      performer: "Megan Reinking"
+      person_id: "77970"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Dr. Goldblum; Jerzy"
+      performer: "Brad Bradley"
+      person_id: "12560"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Rachel Bress"
+      person_id: "90831"
+      covers: null
+      start: null
+      end: null
+    - character: "Bubbie/Raisel; Chayesel Fisher"
+      performer: "Lori Wilner"
+      person_id: "68659"
+      covers: null
+      start: null
+      end: null
+    - character: "Red"
+      performer: "Jessica Lea Patty"
+      person_id: "55177"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenny; Young Red"
+      performer: "Maya Goldman"
+      person_id: "77829"
+      covers: null
+      start: null
+      end: null
+    - character: "Moishe Rosenwald"
+      performer: "Louis Hobson"
+      person_id: "69123"
+      covers: null
+      start: null
+      end: null
+    - character: "Avram Krinsky; Doovie Feldman; Rabbi Velvel"
+      performer: "Stuart Zagnit"
+      person_id: "101884"
+      covers: null
+      start: null
+      end: null
+    - character: "Yossie Pinsker"
+      performer: "Jeffrey Schecter"
+      person_id: "54345"
+      covers: null
+      start: null
+      end: null
+    - character: "Dobrisch"
+      performer: "Emilee Dupré"
+      person_id: "pbp-emileedupre"
+      covers: null
+      start: null
+      end: null
+    - character: "Rachel"
+      performer: "Andie Mechanic"
+      person_id: "4512"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -219,6 +300,30 @@ people:
       role: "musical director"
       name: "Paul Gemignani"
       person_id: "87628"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Mark Mitchell"
+      person_id: "74734"
+    - department: "music"
+      role: "2nd Associate Conductor"
+      name: "Larry Lelli"
+      person_id: "64743"
+    - department: "music"
+      role: "2nd Associate Conductor"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Alex Lacamoire"
+      person_id: "2509"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Andy Blankenbuehler"
@@ -247,6 +352,58 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Leonard Foglia"
+      person_id: "66372"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Andy Blankenbuehler"
+      person_id: "4859"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Cat Williams"
+      person_id: "15292"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -311,6 +468,90 @@ people:
       role: "assistant projection designer"
       name: "Vita Tzykun"
       person_id: "108096"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Projection Design"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Peter West"
+      person_id: "89473"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Shawn E Boyle"
+      person_id: "99586"
+    - department: "design"
+      role: "Associate Wig and Hair Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Andrew Boyce"
+      person_id: "pbp-andrewboyce"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Maruti Evans"
+      person_id: "pbp-marutievans"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Jenny Sawyers"
+      person_id: "54673"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Christopher Vergara"
+      person_id: "18167"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Sooyeon Hong"
+      person_id: "pbp-sooyeonhong"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Anthony Stephen Terry"
+      person_id: "6269"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Richard Latta"
+      person_id: "pbp-richardlatta"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Caitlin O'Connor"
+      person_id: "pbp-caitlinoconnor"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Austin Switser"
+      person_id: "7802"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Vita Tzykun"
+      person_id: "108096"
+    - department: "design"
+      role: "Assistant Make-Up Designer"
+      name: "Jorge Vargas"
+      person_id: "59289"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -321,6 +562,12 @@ people:
     - role: "executive producer"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Executive Producer"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -331,6 +578,12 @@ people:
     - role: "production stage manager"
       name: "Peter Wolf"
       person_id: "89484"
+    - role: "Production Stage Manager"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - role: "Stage Manager"
+      name: "Brian Bogin"
+      person_id: "12805"
   orchestra:
     - instrument: "cello"
       performer: "Deborah Assael"
@@ -368,7 +621,63 @@ people:
       performer: "Steven Lyons"
       person_id: "101678"
       chair: null
-  replacements: []
+    - instrument: "Drummer, Small Percussion"
+      performer: "Larry Lelli"
+      person_id: "64743"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+    - instrument: "1st Violin"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
+    - instrument: "Cello"
+      performer: "Deborah Assael Migliore"
+      person_id: "22663"
+      chair: null
+    - instrument: "Clarinet, Bass Clarinet, Bassoon, Baritone"
+      performer: "Don McGeen"
+      person_id: "24038"
+      chair: null
+    - instrument: "Clarinet, Flute, Piccolo, Alto Sax, Soprano Sax"
+      performer: "Greg Thymius"
+      person_id: "41918"
+      chair: null
+    - instrument: "Oboe, EH, FL Clarinet, Tenor"
+      performer: "Steve Lyon"
+      person_id: "pbp-stevelyon"
+      chair: null
+    - instrument: "Synth, Accordion"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Trombone, Euphonium"
+      performer: "Bruce Eidem"
+      person_id: "13161"
+      chair: null
+    - instrument: "Trumpet 1, Piccolo Trumpet, Flugel Horn, Cornet"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "Trumpet 2, Flugel Horn"
+      performer: "Phil Granger"
+      person_id: "89578"
+      chair: null
+    - instrument: "Drummer, Small Percussion"
+      performer: "Don Peretz"
+      person_id: "pbp-donperetz"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Amanda Lea LaVergne"
+      person_id: "4186"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-04-03"
@@ -472,10 +781,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -514,8 +822,9 @@ The People in the Picture is a musical with book and lyrics by Iris Rainer Dart 
 | --- | --- |
 | Opened | 2011-04-28 |
 | Previewed from | 2011-04-01 |
+| Previews | unknown |
 | Closed | 2011-06-19 |
-| Performances | unknown |
+| Performances | 61 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Studio 54, New York |
@@ -534,13 +843,16 @@ No pre-Broadway engagement recorded.
 | Chaim Bradovsky | Christopher Innvar |
 | Chayesel Fisher | Joyce Van+Patten |
 | Chayesel Fisher | Lori Wilner |
+| Dobrisch; Hollywood Girl | Megan Reinking |
 | Doovie Feldman | Stuart Zagnit |
 | Doovie Feldman | Hal Robinson |
+| Doovie Feldman; Rabbi Velvel | Hal Robinson |
 | Dr. Goldblum | Louis Hobson |
 | Hollywood Girl | Emilee Dupree |
 | Hollywood Girl | Jessica Lea Patty |
 | Hollywood Girl | Megan Reinking |
 | Hollywood Girl | Shannon Lewis |
+| Hollywood Girl | Emilee Dupré |
 | Hoodlum | Jeffrey Schecter |
 | Hoodlum | Jeremy Davis |
 | Jenny | Rachel Resheff |
@@ -557,12 +869,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Avram Krinsky; Doovie Feldman; Rabbi Velvel | Stuart Zagnit | Understudy/Swing |
+| Bubbie/Raisel; Chayesel Fisher | Lori Wilner | Understudy/Swing |
+| Dobrisch | Emilee Dupré | Understudy/Swing |
+| Jenny; Young Red | Maya Goldman | Understudy/Swing |
+| Moishe Rosenwald | Louis Hobson | Understudy/Swing |
+| Rachel | Andie Mechanic | Understudy/Swing |
+| Red | Jessica Lea Patty | Understudy/Swing |
+| Swing | Rachel Bress | Understudy/Swing |
+| Swing; Dr. Goldblum; Jerzy | Brad Bradley | Understudy/Swing |
+| Yossie Pinsker | Jeffrey Schecter | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Amanda Lea LaVergne | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| 2nd Associate Conductor | Larry Lelli, Randy Cohen |
+| Associate Conductor | Mark Mitchell |
+| Dance Music Arrangements | Alex Lacamoire |
+| Musical Director | Paul Gemignani |
+| Orchestrations | Michael Starobin |
 | composer | Mike Stoller |
 | composer (additional music) | Mark Warshavsky |
 | dance music arranger | Alex Lacamoire |
@@ -574,6 +908,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Cat Williams |
+| Director | Leonard Foglia |
+| Fight Director | Rick Sordelet |
+| Musical Staging | Andy Blankenbuehler |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | assistant director | Catherine Williams |
 | choreographer (musical staging) | Andy Blankenbuehler |
 | director | Leonard Foglia |
@@ -586,6 +933,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Christopher Vergara |
+| Assistant Lighting Designer | Anthony Stephen Terry, Sooyeon Hong |
+| Assistant Make-Up Designer | Jorge Vargas |
+| Assistant Projection Designer | Austin Switser, Caitlin O'Connor, Richard Latta, Vita Tzykun |
+| Assistant Set Designer | Andrew Boyce, Jenny Sawyers, Maruti Evans |
+| Associate Lighting Designer | Peter West |
+| Associate Projection Designer | Shawn E Boyle |
+| Associate Sound Designer | David Bullard |
+| Associate Wig and Hair Designer | Giovanna Calabretta |
+| Costume Design | Ann Hould Ward |
+| Hair & Wig Design | Paul Huntley |
+| Lighting Design | James F Ingalls |
+| Make-Up Design | Angelina Avallone |
+| Projection Design | Elaine J McCarthy |
+| Sound Design | Dan Moses Schreier |
 | assistant costume designer | Christopher Vergara |
 | assistant lighting designer | Stephen Terry |
 | assistant make-up designer | Jorge Vargas |
@@ -607,6 +969,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Laura Wilson |
+| Casting | Stephen Kopel |
+| Company Manager | Karl Baudendistel |
+| Executive Producer | Sydney Beers |
+| General Manager | Rebecca Habel |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amanda De Souza, Amy Kass, Jessica Johnson, Matt Polk, Seena Hodges, Susanne Tighe |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Inc. Spotco |
 | assistant company manager | Laura Stuart |
 | casting | Stephen Kopel |
@@ -622,6 +995,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter Wolf |
+| Stage Manager | Brian Bogin |
 | production manager | Aurora Productions |
 | production stage manager | Peter Wolf |
 | stage manager | Brian Bogin |
@@ -630,6 +1005,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 1st Violin | Sylvia D'Avanzo |
+| Bass | John Beal |
+| Cello | Deborah Assael Migliore |
+| Clarinet, Bass Clarinet, Bassoon, Baritone | Don McGeen |
+| Clarinet, Flute, Piccolo, Alto Sax, Soprano Sax | Greg Thymius |
+| Concertmaster | Sylvia D'Avanzo |
+| Drummer, Small Percussion | Don Peretz, Larry Lelli |
+| Oboe, EH, FL Clarinet, Tenor | Steve Lyon |
+| Synth, Accordion | Randy Cohen |
+| Trombone, Euphonium | Bruce Eidem |
+| Trumpet 1, Piccolo Trumpet, Flugel Horn, Cornet | Dominic Derasse |
+| Trumpet 2, Flugel Horn | Phil Granger |
 | bass | John Beal |
 | cello | Deborah Assael |
 | clarinet, bass clarinet, bassoon, baritone | Don McGeen |
@@ -644,6 +1031,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Musical Stager | Rachel Bress |
+| Book & Lyrics | Iris Rainer Dart |
+| Dance Captain | Brad Bradley, Rachel Bress |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Brad Bradley |
+| Flying | Flying by Foy |
+| House Contractor | Bruce Eidem |
+| Librarian | Phil Granger |
+| Music | Artie Butler, Mike Stoller |
+| Music & Lyrics to "Oyfen Pripitchik" | M. Warshavsky |
+| Music Copying | Emily Grishman Music Preparation |
+| Photographer | Joan Marcus |
+| Produced in Association with | Al Parinello, Stefany Bergson, Tracy Aron |
+| Production Management | Aurora Productions |
+| Production Properties Supervisor | Peter Sarafin |
+| Rehearsal Drummer | Larry Lelli |
+| Rehearsal Pianist | Deborah Abramson |
+| Set Design | Riccardo Hernandez |
+| Synth | Mark Mitchell |
+| Synthesizer Programmer | Randy Cohen |
 | bookwriter | Iris Rainer Dart |
 | concert master | Sylvia D'Avanzo |
 | dance captain | Rachel Bress |
@@ -690,12 +1097,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

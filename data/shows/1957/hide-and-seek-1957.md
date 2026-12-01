@@ -100,12 +100,22 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Saul"
+      performer: "Edmund Gaynes"
+      person_id: "27302"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Reginald Denham"
+      person_id: "92035"
+    - department: "direction"
+      role: "Director"
       name: "Reginald Denham"
       person_id: "92035"
     - department: "design"
@@ -116,15 +126,42 @@ people:
       role: "costume designer"
       name: "Virginia Volland"
       person_id: "108058"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Virginia Volland"
+      person_id: "108058"
   producers:
     - role: "producer"
       name: "Mark Marvin"
       person_id: "74722"
+    - role: "Producer"
+      name: "Fred F Finklehoffe"
+      person_id: "36396"
+    - role: "Producer"
+      name: "Mark Marvin"
+      person_id: "74722"
+    - role: "Producer"
+      name: "Gabriel Katzka"
+      person_id: "37440"
   crew:
     - role: "production stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
     - role: "stage manager"
+      name: "Keith Herrington"
+      person_id: "62984"
+    - role: "Production Stage Manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "Stage Manager"
       name: "Keith Herrington"
       person_id: "62984"
   orchestra: []
@@ -158,12 +195,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -190,6 +225,7 @@ sources:
 | --- | --- |
 | Opened | 1957-04-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-04-06 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -220,7 +256,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Saul | Edmund Gaynes | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -230,12 +272,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Reginald Denham |
 | director | Reginald Denham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Virginia Volland |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Virginia Volland |
 | scenic designer | Ralph Alswang |
 
@@ -243,6 +289,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Clarence Jacobson |
+| Press Representative | David Lipsky |
+| Producer | Fred F Finklehoffe, Gabriel Katzka, Mark Marvin |
 | press representative | David Lipsky |
 | producer | Mark Marvin |
 
@@ -250,6 +299,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Herman Shapiro |
+| Stage Manager | Keith Herrington |
 | production stage manager | Herman Shapiro |
 | stage manager | Keith Herrington |
 
@@ -261,6 +312,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Roger MacDougall, Stanley Mann |
 | playwright | Stanley Mann |
 
 ## Box Office
@@ -282,7 +334,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -290,7 +341,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

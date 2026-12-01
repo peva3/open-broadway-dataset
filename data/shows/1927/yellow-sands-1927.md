@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-09-10"
-  closing: null
+  closing: "1927-10-01"
 counts:
   previews: null
   performances: 25
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1927-09-10"
-      end: null
+      end: "1927-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -115,8 +115,15 @@ people:
       role: "director"
       name: "H K Ayliff"
       person_id: "42634"
+    - department: "direction"
+      role: "Director"
+      name: "H K Ayliff"
+      person_id: "42634"
   producers:
     - role: "producer"
+      name: "Barry Jackson"
+      person_id: "100345"
+    - role: "Producer"
       name: "Barry Jackson"
       person_id: "100345"
   crew: []
@@ -154,7 +161,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -195,12 +201,13 @@ It was adapted for a film, Yellow Sands, in 1938.
 | --- | --- |
 | Opened | 1927-09-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-10-01 |
 | Performances | 25 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -228,6 +235,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -236,6 +247,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | H K Ayliff |
 | director | H K Ayliff |
 
 ## Design
@@ -246,6 +258,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Barry Jackson |
 | producer | Barry Jackson |
 
 ## Stage Crew
@@ -260,6 +273,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Adelaide Phillpotts, Eden Phillpotts |
 | playwright | Adelaide Phillpotts |
 
 ## Box Office
@@ -280,7 +294,6 @@ A wealthy dying woman's relatives gather, unaware that they have all been cut ou
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

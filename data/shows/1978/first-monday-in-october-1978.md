@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-09-19"
   opening: "1978-10-03"
   closing: "1978-12-09"
 counts:
-  previews: null
+  previews: 17
   performances: 79
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1978-10-03"
       end: "1978-12-09"
@@ -135,12 +135,72 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Custodian"
+      performer: "P Jay Sidney"
+      person_id: "86472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Custodian; Photographer"
+      performer: "John Stewart"
+      person_id: "58610"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Judge Ruth Loomis"
+      performer: "Carol Mayo Jenkins"
+      person_id: "14782"
+      covers: null
+      start: null
+      end: null
+    - character: "Associate Justice Daniel Snow"
+      performer: "John Newton"
+      person_id: "58236"
+      covers: null
+      start: null
+      end: null
+    - character: "Chief Justice James Jefferson Crawford"
+      performer: "Maurice Copeland"
+      person_id: "77122"
+      covers: null
+      start: null
+      end: null
+    - character: "Associate Justice Harold Webb; Blake"
+      performer: "Alexander Reed"
+      person_id: "2687"
+      covers: null
+      start: null
+      end: null
+    - character: "Associate Justice Josiah Clewes; Nightwatchman"
+      performer: "P Jay Sidney"
+      person_id: "86472"
+      covers: null
+      start: null
+      end: null
+    - character: "Mason Woods"
+      performer: "John Stewart"
+      person_id: "58610"
+      covers: null
+      start: null
+      end: null
+    - character: "The Marshall"
+      performer: "Eugene Stuckmann"
+      person_id: "32454"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Edwin Sherin"
+      person_id: "28576"
+    - department: "direction"
+      role: "Director"
       name: "Edwin Sherin"
       person_id: "28576"
     - department: "design"
@@ -155,10 +215,28 @@ people:
       role: "lighting designer"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "Plumstead Theatre Society, Inc."
+      person_id: "pbp-plumsteadtheatresocietyinc"
   crew:
     - role: "assistant stage manager"
       name: "Eugene Stuckmann"
@@ -169,6 +247,18 @@ people:
     - role: "stage manager"
       name: "Robert Crawley"
       person_id: "93930"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Stage Manager"
+      name: "Robert Crawley"
+      person_id: "93930"
+    - role: "Assistant Stage Manager"
+      name: "John Stewart"
+      person_id: "58610"
+    - role: "Assistant Stage Manager"
+      name: "Eugene Stuckmann"
+      person_id: "32454"
   orchestra: []
   replacements: []
 box_office:
@@ -215,11 +305,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -244,7 +331,7 @@ sources:
 
 # First Monday in October
 
-*Original play · opened 03 October 1978 at the Majestic Theatre (Broadway), New York*
+*Original play · opened 03 October 1978 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -255,12 +342,13 @@ First Monday in October is a 1978 play by Jerome Lawrence and Robert E. Lee.  Th
 | Field | Value |
 | --- | --- |
 | Opened | 1978-10-03 |
-| Previewed from | — |
+| Previewed from | 1978-09-19 |
+| Previews | 17 |
 | Closed | 1978-12-09 |
 | Performances | 79 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -282,6 +370,8 @@ No pre-Broadway engagement recorded.
 | Chief Justice James Jefferson Crawford | Larry Gates |
 | Custodian | John Stewart |
 | Custodian | P J Sidney |
+| Custodian | P Jay Sidney |
+| Custodian; Photographer | John Stewart |
 | Judge Ruth Loomis | Jane Alexander |
 | Mason Woods | Tom Stechschulte |
 | Miss Birnbaum | Carol Mayo Jenkins |
@@ -291,7 +381,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Associate Justice Daniel Snow | John Newton | Understudy/Swing |
+| Associate Justice Harold Webb; Blake | Alexander Reed | Understudy/Swing |
+| Associate Justice Josiah Clewes; Nightwatchman | P Jay Sidney | Understudy/Swing |
+| Chief Justice James Jefferson Crawford | Maurice Copeland | Understudy/Swing |
+| Judge Ruth Loomis | Carol Mayo Jenkins | Understudy/Swing |
+| Mason Woods | John Stewart | Understudy/Swing |
+| The Marshall | Eugene Stuckmann | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -301,12 +403,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edwin Sherin |
 | director | Edwin Sherin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Roger Morgan |
+| Scenic Design | Oliver Smith |
 | costume designer | Ann Roth |
 | lighting designer | Roger Morgan |
 | scenic designer | Oliver Smith |
@@ -315,6 +421,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
+| Casting | Terry Fay |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | John Springer |
+| Press Representative | Louis Sica, Suzanne Salter |
+| Producer | Plumstead Theatre Society, Inc., The John F. Kennedy Center for the Performing Arts |
 | advertising | Hy Jacobs |
 | casting | Terry Fay |
 | general manager | Inc. Theatre Now |
@@ -326,6 +438,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Eugene Stuckmann, John Stewart |
+| Production Stage Manager | Frederic de Wilde |
+| Stage Manager | Robert Crawley |
 | assistant stage manager | Eugene Stuckmann |
 | production stage manager | Frederic de Wilde |
 | stage manager | Robert Crawley |
@@ -338,6 +453,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jerome Lawrence, Robert E Lee |
 | playwright | Robert E Lee |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -367,14 +483,12 @@ Although Snow and Loomis never concur on any of the issues before the Court, the
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

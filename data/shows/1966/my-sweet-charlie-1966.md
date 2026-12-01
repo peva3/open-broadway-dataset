@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-11-24"
   opening: "1966-12-06"
   closing: "1966-12-31"
 counts:
-  previews: null
+  previews: 12
   performances: 31
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,35 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Charles Roberts"
+      performer: "Louis Gossett, Jr."
+      person_id: "pbp-louisgossettjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Marlene Chambers"
+      performer: "Margaret Ladd"
+      person_id: "72508"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Roberts"
+      performer: "James Spruill"
+      person_id: "52170"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Howard Da Silva"
+      person_id: "47388"
+    - department: "direction"
+      role: "Director"
       name: "Howard Da Silva"
       person_id: "47388"
     - department: "design"
@@ -106,8 +129,23 @@ people:
       role: "associate designer"
       name: "Paul Trautvetter"
       person_id: "88050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jack Lindsay"
+      person_id: "50425"
   producers:
     - role: "producer"
+      name: "Bob Banner Associates"
+      person_id: "11925"
+    - role: "Producer"
       name: "Bob Banner Associates"
       person_id: "11925"
   crew:
@@ -117,6 +155,12 @@ people:
     - role: "production stage manager"
       name: "Norman Grogan"
       person_id: "85413"
+    - role: "Production Stage Manager"
+      name: "Norman Grogan"
+      person_id: "85413"
+    - role: "Stage Manager"
+      name: "Maxine S Taylor"
+      person_id: "77508"
   orchestra: []
   replacements: []
 box_office:
@@ -148,11 +192,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -186,7 +227,8 @@ My Sweet Charlie is a 1970 American made-for-television drama film directed by L
 | Field | Value |
 | --- | --- |
 | Opened | 1966-12-06 |
-| Previewed from | — |
+| Previewed from | 1966-11-24 |
+| Previews | 12 |
 | Closed | 1966-12-31 |
 | Performances | 31 |
 | Intermissions | 0 |
@@ -204,6 +246,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Charles Roberts | James Spruill |
 | Charles Roberts | Louis Gossett |
+| Charles Roberts | Louis Gossett, Jr. |
 | Doctor Kercheval | David Tabor |
 | Jack Larrabee | Gar Wood |
 | Laurie Larrabee | Sarah Cunningham |
@@ -215,7 +258,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charles Roberts | James Spruill | Understudy/Swing |
+| Marlene Chambers | Margaret Ladd | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -225,12 +275,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Howard Da Silva |
 | director | Howard Da Silva |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jack Lindsay |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | associate designer | Paul Trautvetter |
 | costume designer | Jack Martin Lindsay |
 | lighting designer | Jo Mielziner |
@@ -239,6 +293,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| General Manager | Marshall Young |
+| Press Representative | Seymour Krawitz |
+| Producer | Bob Banner Associates |
 | advertising | Fred Golden |
 | general manager | Marshall Young |
 | press representative | Seymour Krawitz |
@@ -248,6 +306,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Norman Grogan |
+| Stage Manager | Maxine S Taylor |
 | production stage manager | Norman Grogan |
 | stage manager | Maxine Taylor |
 
@@ -259,6 +319,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | H R Poindexter |
+| Writer | David Westheimer |
 | assistant to mr. mielziner | Leor C Warner |
 | playwright | David Westheimer |
 | production supervisor | H R Poindexter |
@@ -283,15 +345,13 @@ Realizing their survival depends upon their willingness to help each other, thei
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

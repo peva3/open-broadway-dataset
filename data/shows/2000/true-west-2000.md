@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-02-17"
   opening: "2000-03-02"
   closing: "2000-07-29"
 counts:
-  previews: null
+  previews: 21
   performances: 154
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "2000-03-02"
       end: "2000-07-29"
@@ -72,12 +72,63 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Austin; Lee"
+      performer: "Philip Seymour Hoffman"
+      person_id: "89845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Josh Brolin"
+      person_id: "pbp-joshbrolin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elias Koteas"
+      person_id: "pbp-eliaskoteas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Austin; Lee"
+      performer: "John C Reilly"
+      person_id: "57044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Saul Kimmer"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      covers: null
+      start: null
+      end: null
+    - character: "Mom"
+      performer: "Lois Markle"
+      person_id: "68354"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Claire van+Kampen"
+      person_id: "18437"
+    - department: "music"
+      role: "Composer"
       name: "Claire van+Kampen"
       person_id: "18437"
     - department: "direction"
@@ -92,6 +143,14 @@ people:
       role: "associate director"
       name: "William Joseph Barnes"
       person_id: "110967"
+    - department: "direction"
+      role: "Director"
+      name: "Matthew Warchus"
+      person_id: "76790"
+    - department: "direction"
+      role: "Associate Director"
+      name: "William Joseph Barnes"
+      person_id: "110967"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -104,6 +163,26 @@ people:
       role: "costume designer"
       name: "Rob Howell"
       person_id: "93602"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jim van Bergen"
+      person_id: "55598"
+    - department: "design"
+      role: "Hair and Makeup Consultant"
+      name: "Mitch Ely"
+      person_id: "81164"
   producers:
     - role: "producer"
       name: "Ron Kastner"
@@ -111,12 +190,31 @@ people:
     - role: "associate producer"
       name: "Sandi Johnson"
       person_id: "98451"
+    - role: "Executive Producer"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Producer"
+      name: "Ron Kastner"
+      person_id: "95636"
+    - role: "Associate Producer"
+      name: "Sandi Johnson"
+      person_id: "98451"
   crew:
     - role: "stage manager"
       name: "Jill Cordle"
       person_id: "55376"
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Stage Manager"
+      name: "Jill Cordle"
+      person_id: "55376"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stephen Berger"
+      person_id: "101200"
+      character: "Saul Kimmer"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2000-02-20"
@@ -325,11 +423,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -356,7 +451,7 @@ sources:
 
 # True West
 
-*Revival play · opened 02 March 2000 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 02 March 2000 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -368,12 +463,13 @@ Shephard's writing in True West is characterized by its raw, gritty realism, as 
 | Field | Value |
 | --- | --- |
 | Opened | 2000-03-02 |
-| Previewed from | — |
+| Previewed from | 2000-02-17 |
+| Previews | 21 |
 | Closed | 2000-07-29 |
 | Performances | 154 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -385,28 +481,45 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Austin | Philip Seymour Hoffman |
+| Austin; Lee | John C Reilly |
+| Austin; Lee | Philip Seymour Hoffman |
 | Lee | John C Reilly |
 | Mom | Celia Weston |
 | Mom | Lois Markle |
 | Saul Kimmer | Philip LeStrange |
 | Saul Kimmer | Robert LuPone |
+| Unnamed role | Philip LeStrange |
+| Unnamed role | Elias Koteas |
+| Unnamed role | Josh Brolin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mom | Lois Markle | Understudy/Swing |
+| Saul Kimmer | Philip LeStrange | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Saul Kimmer | Stephen Berger | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Claire van+Kampen |
 | composer (incidental music) | Claire van+Kampen |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | William Joseph Barnes |
+| Director | Matthew Warchus |
 | associate director | William Joseph Barnes |
 | director | Matthew Warchus |
 | fight director | Rick Sordelet |
@@ -415,6 +528,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rob Howell |
+| Hair and Makeup Consultant | Mitch Ely |
+| Lighting Design | Brian MacDevitt |
+| Scenic Design | Rob Howell |
+| Sound Design | Jim van Bergen |
 | costume designer | Rob Howell |
 | lighting designer | Brian MacDevitt |
 | sound designer | Jim van Bergen |
@@ -423,6 +541,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Sandi Johnson |
+| Casting | Jim Carnahan |
+| Company Manager | Alan R Markinson |
+| Executive Producer | Roy Gabay |
+| General Manager | Roy Gabay |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Brian Rubin, Johnny Woodnal |
+| Producer | Ron Kastner |
 | associate producer | Sandi Johnson |
 | casting | Jim Carnahan |
 | company manager | Alan R Markinson |
@@ -434,6 +561,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Joseph Barnes |
+| Stage Manager | Jill Cordle |
 | stage manager | Jill Cordle |
 
 ## Orchestra
@@ -444,6 +573,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Direction | Rick Sordelet |
+| Photographer | Joan Marcus |
+| Playwright | Sam Shepard |
+| Production Supervisor | Aurora Productions, Gene O'Donovan |
 | playwright | Sam Shepard |
 | production supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -495,13 +628,9 @@ Austin is drunk and annoying Lee, who is now at the typewriter, laboriously tryi
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

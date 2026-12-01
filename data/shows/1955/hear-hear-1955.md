@@ -233,6 +233,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Preshy Marker"
+      person_id: "90380"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -249,10 +256,22 @@ people:
       role: "music arranger"
       name: "Tom Waring"
       person_id: "105665"
+    - department: "music"
+      role: "Choral Director"
+      name: "Jack Best"
+      person_id: "50079"
     - department: "direction"
       role: "orchestra director"
       name: "Fred Culley"
       person_id: "36363"
+    - department: "direction"
+      role: "Orchestra Director"
+      name: "Fred Culley"
+      person_id: "36363"
+    - department: "direction"
+      role: "Director"
+      name: "Fred Waring"
+      person_id: "36702"
     - department: "design"
       role: "costume designer"
       name: "Jeanne Partington"
@@ -261,11 +280,25 @@ people:
       role: "scenic designer"
       name: "Sam Leve"
       person_id: "98138"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jeanne Partington"
+      person_id: "54018"
   producers:
     - role: "producer"
       name: "Fred Waring"
       person_id: "36702"
-  crew: []
+    - role: "Producer"
+      name: "Fred Waring"
+      person_id: "36702"
+  crew:
+    - role: "Stage Manager"
+      name: "Charles Corson"
+      person_id: "pbp-charlescorson"
   orchestra:
     - instrument: "violin"
       performer: "Ben Feldham"
@@ -307,6 +340,86 @@ people:
       performer: "Rosalie Randall"
       person_id: "95959"
       chair: null
+    - instrument: "Violin"
+      performer: "Fred Culley"
+      person_id: "36363"
+      chair: null
+    - instrument: "Cello"
+      performer: "Julius Ehrenworth"
+      person_id: "61337"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Mike Doty"
+      person_id: "79585"
+      chair: null
+    - instrument: "Clarinet, Saxophone"
+      performer: "Ray Sax"
+      person_id: "91618"
+      chair: null
+    - instrument: "Clarinet, Saxophone"
+      performer: "Norman Ronemus"
+      person_id: "pbp-normanronemus"
+      chair: null
+    - instrument: "Clarinet, Saxophone"
+      performer: "Lou Bode"
+      person_id: "pbp-loubode"
+      chair: null
+    - instrument: "Drums"
+      performer: "Buss Dillon"
+      person_id: "pbp-bussdillon"
+      chair: null
+    - instrument: "Drums"
+      performer: "Poley McClintock"
+      person_id: "90267"
+      chair: null
+    - instrument: "Harp"
+      performer: "Rosalie Randall"
+      person_id: "95959"
+      chair: null
+    - instrument: "Piano"
+      performer: "Hawley Ades"
+      person_id: "pbp-hawleyades"
+      chair: null
+    - instrument: "String Bass"
+      performer: "Hugh \"Lumpy\" Brannum"
+      person_id: "pbp-hughlumpybrannum"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Marvin Long"
+      person_id: "75479"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Charles Evans"
+      person_id: "16261"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Nelson A Keller"
+      person_id: "84384"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "George Guggisberg"
+      person_id: "pbp-georgeguggisberg"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Ward Cole"
+      person_id: "pbp-wardcole"
+      chair: null
+    - instrument: "Viola"
+      performer: "Lamar Alsop"
+      person_id: "64532"
+      chair: null
+    - instrument: "Violin"
+      performer: "Lou Eley"
+      person_id: "68882"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jean Eley"
+      person_id: "53531"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ben Feldham"
+      person_id: "9175"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -343,7 +456,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -369,6 +481,7 @@ sources:
 | --- | --- |
 | Opened | 1955-09-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-10-23 |
 | Performances | 38 |
 | Intermissions | 1 |
@@ -409,6 +522,7 @@ No pre-Broadway engagement recorded.
 | Performer | Patti Beams |
 | Performer | Patti Beems |
 | Performer | Poley McClintock |
+| Performer | Preshy Marker |
 | Performer | Ralph Isbell |
 | Performer | Ray Sax |
 | Performer | Rosalie Randall |
@@ -420,10 +534,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Jack Best |
 | choral director | Jack Best |
 | composer | Phyllis Williams |
 | music arranger | Tom Waring |
@@ -432,12 +551,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Fred Waring |
+| Orchestra Director | Fred Culley |
 | orchestra director | Fred Culley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jeanne Partington |
+| Scenic Design | Samuel Leve |
 | costume designer | Jeanne Partington |
 | scenic designer | Sam Leve |
 
@@ -445,16 +568,32 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Arthur Klein |
+| Press Representative | Max Gendel |
+| Producer | Fred Waring |
 | producer | Fred Waring |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Charles Corson |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Cello | Julius Ehrenworth |
+| Clarinet | Mike Doty |
+| Clarinet, Saxophone | Lou Bode, Norman Ronemus, Ray Sax |
+| Drums | Buss Dillon, Poley McClintock |
+| Harp | Rosalie Randall |
+| Piano | Hawley Ades |
+| String Bass | Hugh "Lumpy" Brannum |
+| Trombone | Charles Evans, Marvin Long |
+| Trumpet | George Guggisberg, Nelson A Keller, Ward Cole |
+| Viola | Lamar Alsop |
+| Violin | Ben Feldham, Fred Culley, Jean Eley, Lou Eley |
 | cello | Julius Ehrenworth |
 | clarinet | Mike Doty |
 | clarinet, saxophone | Ray Sax |
@@ -468,7 +607,11 @@ No stage crew credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music Arrangements | Buddy Bernier, Hawley Ades, Livingston Gearhart, Tom Waring |
+| Special Songs and Material | Buddy Bernier, Charles Henderson, Hugh "Lumpy" Brannum, Jack Dolph, Phyllis Williams, Tom Waring |
+| Stage Direction | Ray Sax |
 
 ## Box Office
 
@@ -490,7 +633,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

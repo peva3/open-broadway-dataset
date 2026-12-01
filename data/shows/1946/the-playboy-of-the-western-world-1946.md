@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1946-10-26"
       end: "1947-01-04"
@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Christy Mahon"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,17 +171,36 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
+      name: "John Boyt"
+      person_id: "56949"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Boyt"
+      person_id: "56949"
+    - department: "design"
+      role: "Costume Design"
       name: "John Boyt"
       person_id: "56949"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Theatre Incorporated"
+      person_id: "pbp-theatreincorporated"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Maureen Stapleton"
+      person_id: "77092"
+      character: "Pegeen Mike"
 box_office:
   source: null
   first_week: null
@@ -232,7 +258,7 @@ sources:
 
 # The Playboy of the Western World
 
-*Revival play · opened 26 October 1946 at the Booth Theatre (Broadway), New York*
+*Revival play · opened 26 October 1946 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -245,11 +271,12 @@ The play is known for its use of the poetic, evocative language of Hiberno-Engli
 | --- | --- |
 | Opened | 1946-10-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-01-04 |
 | Performances | 81 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -261,6 +288,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Christy Mahon | Meredith |
+| Christy Mahon | Burgess Meredith |
 | Honor Blake | Sheila Keddy |
 | Jimmy Farrell | J C Nugent |
 | Michael James Flaherty | J M Kerrigan |
@@ -285,6 +313,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Pegeen Mike | Maureen Stapleton | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -293,18 +327,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Boyt |
+| Scenic Design | John Boyt |
 | scenic designer | John Boyt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Theatre Incorporated |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -319,6 +357,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Millington Synge |
 | playwright | John Millington Synge |
 
 ## Box Office

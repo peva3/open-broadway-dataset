@@ -44,6 +44,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Magician"
+      performer: "Harry A. Jansen"
+      person_id: "pbp-harryajansen"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -52,7 +59,14 @@ people:
       role: "director"
       name: "Dante"
       person_id: "21219"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Harry A. Jansen"
+      person_id: "pbp-harryajansen"
+  producers:
+    - role: "Producer"
+      name: "Harry A. Jansen"
+      person_id: "pbp-harryajansen"
   crew: []
   orchestra: []
   replacements: []
@@ -118,6 +132,7 @@ sources:
 | --- | --- |
 | Opened | 1940-09-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-10-20 |
 | Performances | 54 |
 | Intermissions | 0 |
@@ -135,12 +150,17 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Dante's Assistant | Moi Yo Miller |
 | The Magician | Dante |
+| The Magician | Harry A. Jansen |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -150,6 +170,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harry A. Jansen |
 | director | Dante |
 
 ## Design
@@ -158,7 +179,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Harry A. Jansen |
 
 ## Stage Crew
 
@@ -170,7 +193,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| From the Magic Show by | Harry A. Jansen |
 
 ## Box Office
 

@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-02-17"
   opening: "1984-03-08"
   closing: "1984-04-29"
 counts:
-  previews: null
+  previews: 23
   performances: 61
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1984-03-08"
       end: "1984-04-29"
@@ -121,7 +121,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Bessie Berger"
+      performer: "Phyllis Newman"
+      person_id: "90088"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacob Berger; Myron Berger; Schlosser; Uncle Morty"
+      performer: "Roger Serbagi"
+      person_id: "95460"
+      covers: null
+      start: null
+      end: null
+    - character: "Moe Axelrod; Ralph Berger; Sam Feinschreiber"
+      performer: "Jacob Harran"
+      person_id: "50874"
+      covers: null
+      start: null
+      end: null
+    - character: "Hennie Berger"
+      performer: "Kathryn C Sparer"
+      person_id: "62592"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -137,6 +161,26 @@ people:
       role: "director"
       name: "Theodore Mann"
       person_id: "104166"
+    - department: "direction"
+      role: "Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Ann E Conable"
+      person_id: "5256"
+    - department: "direction"
+      role: "Director of Development"
+      name: "Joan C Clark"
+      person_id: "55850"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "costume designer"
       name: "Jennifer Von+Mayrhauser"
@@ -149,15 +193,36 @@ people:
       role: "lighting designer"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
     - role: "stage manager"
+      name: "Ted William Sowa"
+      person_id: "103310"
+    - role: "Production Stage Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Stage Manager"
       name: "Ted William Sowa"
       person_id: "103310"
   orchestra: []
@@ -191,11 +256,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -219,7 +281,7 @@ sources:
 
 # Awake and Sing!
 
-*Revival play · opened 08 March 1984 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 08 March 1984 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -230,12 +292,13 @@ Awake and Sing! is a drama play written by American playwright Clifford Odets. T
 | Field | Value |
 | --- | --- |
 | Opened | 1984-03-08 |
-| Previewed from | — |
+| Previewed from | 1984-02-17 |
+| Previews | 23 |
 | Closed | 1984-04-29 |
 | Performances | 61 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -264,7 +327,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bessie Berger | Phyllis Newman | Understudy/Swing |
+| Hennie Berger | Kathryn C Sparer | Understudy/Swing |
+| Jacob Berger; Myron Berger; Schlosser; Uncle Morty | Roger Serbagi | Understudy/Swing |
+| Moe Axelrod; Ralph Berger; Sam Feinschreiber | Jacob Harran | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -274,6 +346,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Theodore Mann |
+| Director of Development | Joan C Clark |
+| Director of Marketing | Ann E Conable |
+| Managing Director | Paul Libin |
 | circle in the square director of development | Joan C Clark |
 | circle in the square director of marketing | Ann E Conable |
 | director | Theodore Mann |
@@ -282,6 +359,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Richard Nelson |
+| Scenic Design | John Conklin |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Richard Nelson |
 | scenic designer | John Conklin |
@@ -290,6 +370,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Hughes / Moss Casting |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack |
+| Producer | Circle in the Square |
+| Senior Press Agent | Merle Debuskey |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square press representative | David Roggensack |
 | circle in the square senior press agent | Merle Debuskey |
@@ -300,6 +385,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Ritchie |
+| Stage Manager | Ted William Sowa |
 | production stage manager | Michael F Ritchie |
 | stage manager | Ted William Sowa |
 
@@ -311,6 +398,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Clifford Odets |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -331,8 +419,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -340,7 +426,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -184,12 +184,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Sörby"
+      performer: "Nan McFarland"
+      person_id: "83369"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Morton DaCosta"
+      person_id: "81930"
+    - department: "direction"
+      role: "Staging"
       name: "Morton DaCosta"
       person_id: "81930"
     - department: "design"
@@ -200,12 +211,26 @@ people:
       role: "scenic designer"
       name: "Peter Larkin"
       person_id: "89287"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew:
     - role: "production stage manager"
+      name: "Billy Matthews"
+      person_id: "11573"
+    - role: "Production Stage Manager"
       name: "Billy Matthews"
       person_id: "11573"
   orchestra: []
@@ -279,6 +304,7 @@ Themes of visibility and recognition permeate the narrative, featuring character
 | --- | --- |
 | Opened | 1951-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-01-06 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -310,6 +336,7 @@ No pre-Broadway engagement recorded.
 | Jensen | Raymond Johnson |
 | Lt. Ekdal | Philip Loeb |
 | Molvik | Leonardo Cimino |
+| Mrs. Sörby | Nan McFarland |
 | Petterson | Wendell Whitten |
 | Relling | David Lewis |
 | Unnamed role | Nan McFarland |
@@ -323,6 +350,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -331,12 +362,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Morton DaCosta |
 | director (staging) | Morton DaCosta |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Scenic Design | Peter Larkin |
 | costume designer | Noel Taylor |
 | scenic designer | Peter Larkin |
 
@@ -344,12 +378,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Billy Matthews |
 | production stage manager | Billy Matthews |
 
 ## Orchestra
@@ -360,6 +396,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Max Faber |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 
 ## Box Office

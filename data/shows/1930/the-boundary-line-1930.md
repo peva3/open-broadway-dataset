@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-02-05"
-  closing: null
+  closing: "1930-03-08"
 counts:
   previews: null
   performances: 37
@@ -22,7 +22,7 @@ venues:
     - name: "48th Street Theatre"
       city: "New York"
       start: "1930-02-05"
-      end: null
+      end: "1930-03-08"
       note: null
   pre_broadway:
     flagged: false
@@ -122,10 +122,24 @@ people:
       role: "director"
       name: "Morris Green"
       person_id: "81858"
+    - department: "direction"
+      role: "Director"
+      name: "Dana Burnet"
+      person_id: "20779"
+    - department: "direction"
+      role: "Director"
+      name: "Morris Green"
+      person_id: "81858"
   producers:
     - role: "producer"
       name: "A L Jones"
       person_id: "254"
+    - role: "Producer"
+      name: "Morris Green"
+      person_id: "81858"
+    - role: "Producer"
+      name: "Al Jones"
+      person_id: "1610"
   crew: []
   orchestra: []
   replacements: []
@@ -162,7 +176,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,12 +205,13 @@ sources:
 | --- | --- |
 | Opened | 1930-02-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-03-08 |
 | Performances | 37 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 48th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -226,6 +240,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,6 +252,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Dana Burnet, Morris Green |
 | director | Morris Green |
 
 ## Design
@@ -244,6 +263,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Al Jones, Morris Green |
 | producer | A L Jones |
 
 ## Stage Crew
@@ -258,6 +278,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dana Burnet |
 | playwright | Dana Burnet |
 
 ## Box Office
@@ -278,7 +299,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1949-03-23"
       end: "1950-08-12"
@@ -268,12 +268,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Anne Burr"
+      person_id: "5784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrolman Keoough"
+      performer: "Byron Halstead"
+      person_id: "13636"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Sidney Kingsley"
+      person_id: "100116"
+    - department: "direction"
+      role: "Staging"
       name: "Sidney Kingsley"
       person_id: "100116"
     - department: "design"
@@ -284,6 +302,14 @@ people:
       role: "costume designer"
       name: "Mildred Sutherland"
       person_id: "79897"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mildred Sutherland"
+      person_id: "79897"
   producers:
     - role: "producer"
       name: "Howard Lindsay"
@@ -291,6 +317,12 @@ people:
     - role: "associate producer"
       name: "May Kirshner"
       person_id: "77696"
+    - role: "Producer"
+      name: "Russel Crouse"
+      person_id: "96912"
+    - role: "Producer"
+      name: "Howard Lindsay"
+      person_id: "47471"
   crew:
     - role: "stage manager"
       name: "Arthur Hughes"
@@ -298,8 +330,18 @@ people:
     - role: "production stage manager"
       name: "David Gray Jr."
       person_id: "21791"
+    - role: "Stage Manager"
+      name: "David Gray Jr."
+      person_id: "21791"
+    - role: "Stage Manager"
+      name: "Arthur Hughes"
+      person_id: "7078"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Lydia Clarke"
+      person_id: "pbp-lydiaclarke"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -357,7 +399,7 @@ sources:
 
 # Detective Story
 
-*Original play · opened 23 March 1949 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 23 March 1949 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -372,11 +414,12 @@ In 1951, a short-lived production was staged at Harlem's Apollo Theater, with Si
 | --- | --- |
 | Opened | 1949-03-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-08-12 |
 | Performances | 581 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -415,11 +458,13 @@ No pre-Broadway engagement recorded.
 | Mrs. Feeney | Sarah Grable |
 | Patrolman Baker | Joe Roberts |
 | Patrolman Barnes | Earl Sydnor |
+| Patrolman Keoough | Byron Halstead |
 | Patrolman Keough | Byron C Halstead |
 | Photographer | Michael Lewin |
 | Shoplifter | Lee Grant |
 | Susan Carmichael | Joan Copeland |
 | Tami Giacoppetti | Alexander Scourby |
+| Unnamed role | Anne Burr |
 | Willy | Carl Griscom |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -427,6 +472,12 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Lydia Clarke | Replacement Performer |
 
 ## Music
 
@@ -436,12 +487,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sidney Kingsley |
 | director (staging) | Sidney Kingsley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mildred Sutherland |
+| Scenic Design | Boris Aronson |
 | costume designer | Mildred Sutherland |
 | scenic designer | Boris Aronson |
 
@@ -449,6 +503,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Warren P. Munsell, Jr. |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein, Leo Freedman |
+| Producer | Howard Lindsay, Russel Crouse |
 | associate producer | May Kirshner |
 | company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Herman Bernstein |
@@ -459,6 +517,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Arthur Hughes, David Gray Jr. |
 | production stage manager | David Gray Jr. |
 | stage manager | Arthur Hughes |
 
@@ -470,6 +529,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Aronson | Lisa Jalowetz |
+| Writer | Sidney Kingsley |
 | assistant to mr. aronson | Lisa Jalowetz |
 | production assistant | Miriam Doyle |
 

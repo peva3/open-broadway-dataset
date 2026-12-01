@@ -14,7 +14,7 @@ dates:
   closing: null
 counts:
   previews: null
-  performances: 0
+  performances: 4621
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -275,7 +275,444 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Rodney Ingram"
+      person_id: "pbp-rodneyingram"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adi Roy"
+      person_id: "pbp-adiroy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jacob Gutierrez"
+      person_id: "pbp-jacobgutierrez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Maliakel"
+      person_id: "pbp-michaelmaliakel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clinton Greenspan"
+      person_id: "pbp-clintongreenspan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ainsley Melham"
+      person_id: "pbp-ainsleymelham"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Telly Leung"
+      person_id: "103383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jacob Dickey"
+      person_id: "pbp-jacobdickey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joshua Dela Cruz"
+      person_id: "60348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dennis Stowe"
+      person_id: "23085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonathan Weir"
+      person_id: "pbp-jonathanweir"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick R. Brown"
+      person_id: "pbp-patrickrbrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sherri Shepherd"
+      person_id: "pbp-sherrishepherd"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Caleb A. Barnett"
+      person_id: "pbp-calebabarnett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael James Scott"
+      person_id: "78809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Major Attaway"
+      person_id: "pbp-majorattaway"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sonya Balsara"
+      person_id: "pbp-sonyabalsara"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tia Altinay"
+      person_id: "104873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shoba Narayan"
+      person_id: "pbp-shobanarayan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Arielle Jacobs"
+      person_id: "pbp-ariellejacobs"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Isabelle McCalla"
+      person_id: "48989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ryan Gregory Thurman"
+      person_id: "pbp-ryangregorythurman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frank Viveros"
+      person_id: "pbp-frankviveros"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Schimmele"
+      person_id: "pbp-michaelschimmele"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Zach Bencal"
+      person_id: "pbp-zachbencal"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kassim; Spooky Voice; Voice of the Cave"
+      performer: "Brandon O'Neill"
+      person_id: "12665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wes Hart"
+      person_id: "109734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Colt Prattes"
+      person_id: "19388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Milo Alosi"
+      person_id: "pbp-miloalosi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steel Burkhardt"
+      person_id: "101009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jacob Ben-Shmuel"
+      person_id: "pbp-jacobbenshmuel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nathan Levy"
+      person_id: "pbp-nathanlevy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brad Weinstock"
+      person_id: "pbp-bradweinstock"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "JC Montgomery"
+      person_id: "49877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jerald Vincent"
+      person_id: "54685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Raymond J Lee"
+      person_id: "91731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Reggie De Leon"
+      person_id: "pbp-reggiedeleon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alan Muraoka"
+      person_id: "1892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant; Ensemble"
+      performer: "Tia Altinay"
+      person_id: "104873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henchman; Ensemble"
+      performer: "Andrew Cao"
+      person_id: "4668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Yurel Echezarreta"
+      person_id: "pbp-yurelechezarreta"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henchman; Ensemble"
+      performer: "Donald Jones Jr."
+      person_id: "24286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shop Owner; Ensemble"
+      performer: "Bobby Pestka"
+      person_id: "12320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant; Ensemble"
+      performer: "Khori Michelle Petinaud"
+      person_id: "63749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Abdullah; Ensemble"
+      performer: "Jaz Sealey"
+      person_id: "53397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Razoul; Ensemble"
+      performer: "Dennis Stowe"
+      person_id: "23085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant; Fortune Teller; Ensemble"
+      performer: "Marisha Wallace"
+      person_id: "74270"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jafar; Sultan"
+      performer: "Merwin Foard"
+      person_id: "78322"
+      covers: null
+      start: null
+      end: null
+    - character: "Genie; Babkak"
+      performer: "Michael James Scott"
+      person_id: "78809"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Mike Cannon"
+      person_id: "79575"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Jasmine"
+      performer: "Lauryn Ciardullo"
+      person_id: "65216"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Omar; Iago"
+      performer: "Michael Mindlin"
+      person_id: "78992"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Aleksandr Ivan Pevec"
+      person_id: "pbp-aleksandrivanpevec"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jennifer Rias"
+      person_id: "54590"
+      covers: null
+      start: null
+      end: null
+    - character: "Aladdin"
+      performer: "Joshua Dela Cruz"
+      person_id: "60348"
+      covers: null
+      start: null
+      end: null
+    - character: "Aladdin"
+      performer: "Trent Saunders"
+      person_id: "106120"
+      covers: null
+      start: null
+      end: null
+    - character: "Aladdin"
+      performer: "Bud Weber"
+      person_id: "13391"
+      covers: null
+      start: null
+      end: null
+    - character: "Jafar; Sultan"
+      performer: "Dennis Stowe"
+      person_id: "23085"
+      covers: null
+      start: null
+      end: null
+    - character: "Jasmine"
+      performer: "Tia Altinay"
+      person_id: "104873"
+      covers: null
+      start: null
+      end: null
+    - character: "Genie"
+      performer: "Donald Jones Jr."
+      person_id: "24286"
+      covers: null
+      start: null
+      end: null
+    - character: "Kassim"
+      performer: "Yurel Echezarreta"
+      person_id: "pbp-yurelechezarreta"
+      covers: null
+      start: null
+      end: null
+    - character: "Kassim"
+      performer: "Jaz Sealey"
+      person_id: "53397"
+      covers: null
+      start: null
+      end: null
+    - character: "Omar"
+      performer: "Andrew Cao"
+      person_id: "4668"
+      covers: null
+      start: null
+      end: null
+    - character: "Babkak"
+      performer: "Marisha Wallace"
+      person_id: "74270"
+      covers: null
+      start: null
+      end: null
+    - character: "Iago"
+      performer: "Adam Kaokept"
+      person_id: "797"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -303,6 +740,70 @@ people:
       role: "lyricist"
       name: "Tim Rice"
       person_id: "104990"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Conductor"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Aron Accurso"
+      person_id: "6766"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Aron Accurso"
+      person_id: "6766"
+    - department: "music"
+      role: "Assistant Music Director"
+      name: "Annbritt duChateau"
+      person_id: "5767"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Annbritt duChateau"
+      person_id: "5767"
+    - department: "music"
+      role: "Co-Associate Conductor"
+      name: "Jamie Schmidt"
+      person_id: "pbp-jamieschmidt"
+    - department: "music"
+      role: "Co-Associate Conductor"
+      name: "David Kreppel"
+      person_id: "21933"
+    - department: "music"
+      role: "Co-Associate Conductor"
+      name: "Annbritt duChateau"
+      person_id: "5767"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Annbritt duChateau"
+      person_id: "5767"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Ned Ginsburg"
+      person_id: "pbp-nedginsburg"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Incidental Music and Vocal Arrangements"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Glen Kelly"
+      person_id: "40925"
     - department: "direction"
       role: "director and choreographer"
       name: "Casey Nicholaw"
@@ -315,6 +816,50 @@ people:
       role: "associate director"
       name: "Scott Taylor"
       person_id: "99071"
+    - department: "direction"
+      role: "Director"
+      name: "Casey Nicholaw"
+      person_id: "15244"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Casey Nicholaw"
+      person_id: "15244"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Scott Taylor"
+      person_id: "99071"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "John MacInnis"
+      person_id: "58035"
+    - department: "direction"
+      role: "Assistant Fight Director"
+      name: "Ted Sharon"
+      person_id: "pbp-tedsharon"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Steve Bebout"
+      person_id: "pbp-stevebebout"
+    - department: "direction"
+      role: "Supervising Resident Director"
+      name: "Steve Bebout"
+      person_id: "pbp-stevebebout"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Ariel Reid"
+      person_id: "6540"
+    - department: "direction"
+      role: "Director, DEI"
+      name: "Elena Chang"
+      person_id: "pbp-elenachang"
+    - department: "direction"
+      role: "Associate Resident Director"
+      name: "Casey Hushion"
+      person_id: "15237"
+    - department: "direction"
+      role: "Assistant Resident Director"
+      name: "Patrick Wetzel"
+      person_id: "87275"
     - department: "design"
       role: "scenic designer"
       name: "Bob Crowley"
@@ -343,6 +888,78 @@ people:
       role: "lighting designer"
       name: "Natasha Katz"
       person_id: "83878"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ken Travis"
+      person_id: "63239"
+    - department: "design"
+      role: "Hair Design"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Milagros Medina Cerdeira"
+      person_id: "79680"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Rosalind Coombes"
+      person_id: "95974"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Hawthorn"
+      person_id: "2495"
+    - department: "design"
+      role: "Projection Consultant"
+      name: "Daniel Brodie"
+      person_id: "20870"
+    - department: "design"
+      role: "Associate Make-up Designer"
+      name: "Amy Porter"
+      person_id: "pbp-amyporter"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Dana Burkart"
+      person_id: "20778"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Stephen Stratton"
+      person_id: "pbp-stephenstratton"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Jamie Roderick"
+      person_id: "pbp-jamieroderick"
   producers:
     - role: "associate producer"
       name: "Anne Quart"
@@ -350,9 +967,648 @@ people:
     - role: "producer"
       name: "Thomas Schumacher"
       person_id: "104746"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Disney Theatrical Productions"
+      person_id: "23644"
+    - role: "Disney Theatrical Productions President & Producer"
+      name: "Thomas Schumacher"
+      person_id: "104746"
+    - role: "Associate Producer"
+      name: "Anne Quart"
+      person_id: "5897"
+    - role: "Co-Producer"
+      name: "Anne Quart"
+      person_id: "5897"
+  crew:
+    - role: "Production Manager"
+      name: "Myriah Bash"
+      person_id: "pbp-myriahbash"
+    - role: "Production Manager"
+      name: "Eduardo Castro"
+      person_id: "27618"
+    - role: "Stage Manager"
+      name: "Jimmie Lee Smith"
+      person_id: "55618"
+    - role: "Assistant Stage Manager"
+      name: "Jason Trubitt"
+      person_id: "53204"
+    - role: "Assistant Stage Manager"
+      name: "Holly R. Coombs"
+      person_id: "pbp-hollyrcoombs"
+    - role: "Assistant Stage Manager"
+      name: "Matthew Kurtis Lutz"
+      person_id: "pbp-matthewkurtislutz"
+    - role: "Production Stage Manager"
+      name: "Jason Trubitt"
+      person_id: "53204"
+    - role: "Stage Manager"
+      name: "Jason Trubitt"
+      person_id: "53204"
+    - role: "Resident Stage Manager"
+      name: "Jimmie Lee Smith"
+      person_id: "55618"
+    - role: "Production Stage Manager"
+      name: "Jimmie Lee Smith"
+      person_id: "55618"
+    - role: "Stage Manager"
+      name: "Holly R. Coombs"
+      person_id: "pbp-hollyrcoombs"
+    - role: "Production Stage Manager"
+      name: "Kim Vernace"
+      person_id: "63829"
+    - role: "Production Stage Manager"
+      name: "Alexis Shorter"
+      person_id: "2820"
+    - role: "Assistant Stage Manager"
+      name: "Alexis Shorter"
+      person_id: "2820"
+    - role: "Stage Manager"
+      name: "Alexis Shorter"
+      person_id: "2820"
+    - role: "Stage Manager"
+      name: "Monica Cuoco"
+      person_id: "pbp-monicacuoco"
+    - role: "Assistant Stage Manager"
+      name: "Monica Cuoco"
+      person_id: "pbp-monicacuoco"
+    - role: "Assistant Stage Manager"
+      name: "Ana M Garcia"
+      person_id: "4466"
+    - role: "Assistant Stage Manager"
+      name: "Terrence J Witter"
+      person_id: "103490"
+    - role: "Assistant Stage Manager"
+      name: "Vanessa Dodgson-Thomas"
+      person_id: "pbp-vanessadodgsonthomas"
+    - role: "Assistant Stage Manager"
+      name: "Joshua Pilote"
+      person_id: "60368"
+    - role: "Assistant Stage Manager"
+      name: "Kalen Sierra Hughes"
+      person_id: "pbp-kalensierrahughes"
+    - role: "Assistant Stage Manager"
+      name: "Bernadette Schoenborn"
+      person_id: "pbp-bernadetteschoenborn"
+    - role: "Assistant Stage Manager"
+      name: "Amy Steinman"
+      person_id: "pbp-amysteinman"
+    - role: "Production Stage Manager"
+      name: "Kathleen E Purvis"
+      person_id: "62470"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Aron Accurso"
+      person_id: "6766"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Annbritt duChateau"
+      person_id: "5767"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Suzanne Ornstein"
+      person_id: "102367"
+      chair: null
+    - instrument: "French Horn"
+      performer: "David Peel"
+      person_id: "pbp-davidpeel"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mineko Yajima"
+      person_id: "80233"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Kevin Kuhn"
+      person_id: "63658"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "Bass"
+      performer: "Dick Sarpola"
+      person_id: "23519"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Ernie Collins"
+      person_id: "31639"
+      chair: null
+    - instrument: "Cello"
+      performer: "Roger Shell"
+      person_id: "95462"
+      chair: null
+    - instrument: "Drums"
+      performer: "John Redsecker"
+      person_id: "58415"
+      chair: null
+    - instrument: "Lead Trumpet"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Michael Englander"
+      person_id: "pbp-michaelenglander"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Todd Groves"
+      person_id: "105229"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Gary Grimaldi"
+      person_id: "37707"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Tony Kadleck"
+      person_id: "105910"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Scott Harrell"
+      person_id: "98988"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Jamie Schmidt"
+      person_id: "pbp-jamieschmidt"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "David Kreppel"
+      person_id: "21933"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Emily Bruskin Yarbrough"
+      person_id: "30672"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Lawrence DiBello"
+      person_id: "65282"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Simon Kafka"
+      person_id: "pbp-simonkafka"
+      chair: null
+    - instrument: "Reeds"
+      performer: "John DiSanto"
+      person_id: "pbp-johndisanto"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Matt Lepek"
+      person_id: "pbp-mattlepek"
+      chair: null
+    - instrument: "Violin"
+      performer: "Robert Zubrycki"
+      person_id: "95031"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "August Haas"
+      person_id: "pbp-augusthaas"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jennifer Rias"
+      person_id: "54590"
+      character: "Attendant; Ensemble"
+    - role: "Replacement Performer"
+      name: "Mary Antonini"
+      person_id: "75561"
+      character: "Attendant; Ensemble"
+    - role: "Replacement Performer"
+      name: "Alicia Charles"
+      person_id: "pbp-aliciacharles"
+      character: "Attendant; Ensemble"
+    - role: "Replacement Performer"
+      name: "April Holloway"
+      person_id: "pbp-aprilholloway"
+      character: "Attendant; Ensemble"
+    - role: "Replacement Performer"
+      name: "Nicole Athill"
+      person_id: "pbp-nicoleathill"
+      character: "Attendant; Ensemble"
+    - role: "Replacement Performer"
+      name: "Adrianna Hicks"
+      person_id: "1190"
+      character: "Attendant; Ensemble; Fortune Teller"
+    - role: "Replacement Performer"
+      name: "K Allison"
+      person_id: "pbp-kallison"
+      character: "Attendant; Ensemble; Fortune Teller"
+    - role: "Replacement Performer"
+      name: "Kimberly Immanuel"
+      person_id: "pbp-kimberlyimmanuel"
+      character: "Attendant; Ensemble; Jasmine"
+    - role: "Replacement Performer"
+      name: "Mikayla Renfrow"
+      person_id: "pbp-mikaylarenfrow"
+      character: "Attendant; Ensemble; Jasmine"
+    - role: "Replacement Performer"
+      name: "Natalie Kaye Clater"
+      person_id: "pbp-nataliekayeclater"
+      character: "Attendant; Ensemble; Jasmine"
+    - role: "Replacement Performer"
+      name: "Annie Wallace"
+      person_id: "pbp-anniewallace"
+      character: "Attendant; Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Gaby Gamache"
+      person_id: "pbp-gabygamache"
+      character: "Attendant; Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Keely Beirne"
+      person_id: "pbp-keelybeirne"
+      character: "Attendant; Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Keisha Gilles"
+      person_id: "pbp-keishagilles"
+      character: "Attendant; Fortune Teller; Ensemble"
+    - role: "Replacement Performer"
+      name: "Olivia Donalson"
+      person_id: "pbp-oliviadonalson"
+      character: "Attendant; Fortune Teller; Ensemble"
+    - role: "Replacement Performer"
+      name: "Adriana Negron"
+      person_id: "pbp-adriananegron"
+      character: "Attendant; Fortune Teller; Swing"
+    - role: "Replacement Performer"
+      name: "Brittany Nicole Williams"
+      person_id: "pbp-brittanynicolewilliams"
+      character: "Attendant; Swing"
+    - role: "Replacement Performer"
+      name: "Trent Saunders"
+      person_id: "106120"
+      character: "Babkak"
+    - role: "Replacement Performer"
+      name: "Ben Jeffrey"
+      person_id: "pbp-benjeffrey"
+      character: "Babkak"
+    - role: "Replacement Performer"
+      name: "Jeremy Gaston"
+      person_id: "pbp-jeremygaston"
+      character: "Babkak; Genie"
+    - role: "Replacement Performer"
+      name: "Korie Lee Blossey"
+      person_id: "pbp-korieleeblossey"
+      character: "Babkak; Genie; Sultan"
+    - role: "Replacement Performer"
+      name: "Major Attaway"
+      person_id: "pbp-majorattaway"
+      character: "Babkak; Genie; Sultan"
+    - role: "Replacement Performer"
+      name: "Tevae Vontrell Shoels"
+      person_id: "pbp-tevaevontrellshoels"
+      character: "Babkak; Genie; Sultan"
+    - role: "Replacement Performer"
+      name: "Deonté L. Warren"
+      person_id: "pbp-deontelwarren"
+      character: "Babkak; Genie; Sultan; Sultan"
+    - role: "Replacement Performer"
+      name: "Trevor Dion Nicholas"
+      person_id: "pbp-trevordionnicholas"
+      character: "Babkak; Genie; Sultan; Sultan"
+    - role: "Replacement Performer"
+      name: "Michael Graceffa"
+      person_id: "78722"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Paige Williams"
+      person_id: "86572"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Benjamin Rivera"
+      person_id: "9440"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Sam J Cahn"
+      person_id: "98112"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Samantha Farrow"
+      person_id: "98248"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Aleksandr Ivan Pevec"
+      person_id: "pbp-aleksandrivanpevec"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Amber Owens"
+      person_id: "pbp-amberowens"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Damon J. Gillespie"
+      person_id: "pbp-damonjgillespie"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Gabriela E. Moreno"
+      person_id: "pbp-gabrielaemoreno"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jace Coronado"
+      person_id: "pbp-jacecoronado"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Liv Symone"
+      person_id: "pbp-livsymone"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Tiffany Evariste"
+      person_id: "pbp-tiffanyevariste"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ethan Le Phong"
+      person_id: "pbp-ethanlephong"
+      character: "Ensemble; Aladdin"
+    - role: "Replacement Performer"
+      name: "Pierre Marais"
+      person_id: "pbp-pierremarais"
+      character: "Ensemble; Aladdin"
+    - role: "Replacement Performer"
+      name: "Rodney Ingram"
+      person_id: "pbp-rodneyingram"
+      character: "Ensemble; Aladdin"
+    - role: "Replacement Performer"
+      name: "Max B. Ehrlich"
+      person_id: "pbp-maxbehrlich"
+      character: "Ensemble; Aladdin; Kassim"
+    - role: "Replacement Performer"
+      name: "Milo Alosi"
+      person_id: "pbp-miloalosi"
+      character: "Ensemble; Aladdin; Kassim"
+    - role: "Replacement Performer"
+      name: "Alain Brutus"
+      person_id: "pbp-alainbrutus"
+      character: "Ensemble; Aladdin; Omar"
+    - role: "Replacement Performer"
+      name: "Albert Jennings"
+      person_id: "pbp-albertjennings"
+      character: "Ensemble; Aladdin; Omar"
+    - role: "Replacement Performer"
+      name: "Jacob Gutierrez"
+      person_id: "pbp-jacobgutierrez"
+      character: "Ensemble; Aladdin; Omar"
+    - role: "Replacement Performer"
+      name: "Lizzy Marie Legregin"
+      person_id: "pbp-lizzymarielegregin"
+      character: "Ensemble; Attendant; Jasmine"
+    - role: "Replacement Performer"
+      name: "Cameron Hobbs"
+      person_id: "pbp-cameronhobbs"
+      character: "Ensemble; Babkak"
+    - role: "Replacement Performer"
+      name: "Aaron J Albano"
+      person_id: "481"
+      character: "Ensemble; Henchman"
+    - role: "Replacement Performer"
+      name: "Julio Rey"
+      person_id: "pbp-juliorey"
+      character: "Ensemble; Henchman; Aladdin"
+    - role: "Replacement Performer"
+      name: "Alfie Parker, Jr."
+      person_id: "pbp-alfieparkerjr"
+      character: "Ensemble; Henchman; Genie"
+    - role: "Replacement Performer"
+      name: "Brian Dillon"
+      person_id: "pbp-briandillon"
+      character: "Ensemble; Henchman; Iago; Swing; Iago; Omar"
+    - role: "Replacement Performer"
+      name: "Paul HeeSang Miller"
+      person_id: "87683"
+      character: "Ensemble; Iago"
+    - role: "Replacement Performer"
+      name: "Heather Makalani"
+      person_id: "pbp-heathermakalani"
+      character: "Ensemble; Jasmine"
+    - role: "Replacement Performer"
+      name: "Cameron Mitchell Jackson"
+      person_id: "pbp-cameronmitchelljackson"
+      character: "Ensemble; Kassim"
+    - role: "Replacement Performer"
+      name: "Josh Drake"
+      person_id: "pbp-joshdrake"
+      character: "Ensemble; Kassim"
+    - role: "Replacement Performer"
+      name: "Manny Stark"
+      person_id: "pbp-mannystark"
+      character: "Ensemble; Kassim"
+    - role: "Replacement Performer"
+      name: "Jacob Dickey"
+      person_id: "pbp-jacobdickey"
+      character: "Ensemble; Kassim; Aladdin"
+    - role: "Replacement Performer"
+      name: "Marcus Shane"
+      person_id: "pbp-marcusshane"
+      character: "Ensemble; Omar; Babkak; Iago"
+    - role: "Replacement Performer"
+      name: "Adam Hyndman"
+      person_id: "pbp-adamhyndman"
+      character: "Ensemble; Prince Abdullah"
+    - role: "Replacement Performer"
+      name: "Ian Campayno"
+      person_id: "pbp-iancampayno"
+      character: "Ensemble; Prince Abdullah"
+    - role: "Replacement Performer"
+      name: "Michael Everett"
+      person_id: "78643"
+      character: "Ensemble; Razoul; Jafar; Sultan; Jafar; Sultan"
+    - role: "Replacement Performer"
+      name: "Wes Hart"
+      person_id: "109734"
+      character: "Ensemble; Razoul; Jafar; Sultan; Kassim; Kassim; Sultan; Jafar"
+    - role: "Replacement Performer"
+      name: "Tyler Roberts"
+      person_id: "pbp-tylerroberts"
+      character: "Ensemble; Shop Owner"
+    - role: "Replacement Performer"
+      name: "David Wright Jr."
+      person_id: "pbp-davidwrightjr"
+      character: "Ensemble; Shop Owner; Aladdin"
+    - role: "Replacement Performer"
+      name: "Nathan Lucrezio"
+      person_id: "83933"
+      character: "Ensemble; Shop Owner; Kassim"
+    - role: "Replacement Performer"
+      name: "Malik Akil"
+      person_id: "71800"
+      character: "Ensemble; Shop Owner; Swing; Iago"
+    - role: "Replacement Performer"
+      name: "Jeffrey C Sousa"
+      person_id: "54278"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Carissa Fiorillo"
+      person_id: "pbp-carissafiorillo"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Justin DeParis"
+      person_id: "pbp-justindeparis"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Anju Cloud"
+      person_id: "pbp-anjucloud"
+      character: "Ensemble; Swing; Jasmine"
+    - role: "Replacement Performer"
+      name: "Cassidy Stoner"
+      person_id: "pbp-cassidystoner"
+      character: "Ensemble; Swing; Jasmine"
+    - role: "Replacement Performer"
+      name: "Katie Terza"
+      person_id: "pbp-katieterza"
+      character: "Ensemble; Swing; Jasmine"
+    - role: "Replacement Performer"
+      name: "Angelo Soriano"
+      person_id: "pbp-angelosoriano"
+      character: "Ensemble; Swing; Omar; Iago"
+    - role: "Replacement Performer"
+      name: "Juwan Crawley"
+      person_id: "pbp-juwancrawley"
+      character: "Genie; Babkak"
+    - role: "Replacement Performer"
+      name: "Marcus M. Martin"
+      person_id: "pbp-marcusmmartin"
+      character: "Genie; Babkak"
+    - role: "Replacement Performer"
+      name: "Caleb A. Barnett"
+      person_id: "pbp-calebabarnett"
+      character: "Genie; Babkak; Sultan"
+    - role: "Replacement Performer"
+      name: "Frank Viveros"
+      person_id: "pbp-frankviveros"
+      character: "Genie; Babkak; Sultan"
+    - role: "Replacement Performer"
+      name: "Jamie Kasey Patterson"
+      person_id: "pbp-jamiekaseypatterson"
+      character: "Henchman; Ensemble"
+    - role: "Replacement Performer"
+      name: "Jonathan McClinton Smith"
+      person_id: "pbp-jonathanmcclintonsmith"
+      character: "Henchman; Ensemble"
+    - role: "Replacement Performer"
+      name: "Netanel Bellaishe"
+      person_id: "pbp-netanelbellaishe"
+      character: "Henchman; Ensemble"
+    - role: "Replacement Performer"
+      name: "Campy Rodriguez"
+      person_id: "pbp-campyrodriguez"
+      character: "Henchman; Ensemble; Aladdin"
+    - role: "Replacement Performer"
+      name: "Jimin Moon"
+      person_id: "pbp-jiminmoon"
+      character: "Henchman; Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Brandon O'Neill"
+      person_id: "12665"
+      character: "Jafar; Sultan"
+    - role: "Replacement Performer"
+      name: "James Moye"
+      person_id: "51948"
+      character: "Jafar; Sultan"
+    - role: "Replacement Performer"
+      name: "Jared Wayne Gladly"
+      person_id: "pbp-jaredwaynegladly"
+      character: "Jafar; Sultan"
+    - role: "Replacement Performer"
+      name: "Jonathan Weir"
+      person_id: "pbp-jonathanweir"
+      character: "Jafar; Sultan"
+    - role: "Replacement Performer"
+      name: "Bobby Pestka"
+      person_id: "12320"
+      character: "Prince Abdullah"
+    - role: "Replacement Performer"
+      name: "Jonathan Duvelson"
+      person_id: "pbp-jonathanduvelson"
+      character: "Prince Abdullah; Ensemble"
+    - role: "Replacement Performer"
+      name: "Gary Cooper"
+      person_id: "pbp-garycooper"
+      character: "Prince Abdullah; Ensemble; Shop Owner"
+    - role: "Replacement Performer"
+      name: "Mark DiConzo"
+      person_id: "pbp-markdiconzo"
+      character: "Razoul; Ensemble; Jafar; Sultan; Jafar; Sultan"
+    - role: "Replacement Performer"
+      name: "Charles South"
+      person_id: "pbp-charlessouth"
+      character: "Shop Owner; Ensemble; Babkak; Kassim"
+    - role: "Replacement Performer"
+      name: "Travis Ward Osborne"
+      person_id: "106110"
+      character: "Shop Owner; Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Alec Varcas"
+      person_id: "pbp-alecvarcas"
+      character: "Shop Owner; Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Edward Cuellar"
+      person_id: "pbp-edwardcuellar"
+      character: "Shop Owner; Swing"
+    - role: "Replacement Performer"
+      name: "Dennis Stowe"
+      person_id: "23085"
+      character: "Spooky Voice; Voice of the Cave; Jafar; Sultan"
+    - role: "Replacement Performer"
+      name: "Ariel Reid"
+      person_id: "6540"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Rhea Patterson"
+      person_id: "92360"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Hugo Pizano Orozco"
+      person_id: "pbp-hugopizanoorozco"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jacob Taylor Starks"
+      person_id: "pbp-jacobtaylorstarks"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jordan Alexander"
+      person_id: "pbp-jordanalexander"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Katie Pohlman"
+      person_id: "pbp-katiepohlman"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Lauren Boyd"
+      person_id: "pbp-laurenboyd"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Orianna Hilliard"
+      person_id: "pbp-oriannahilliard"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Ryan Rodiño"
+      person_id: "pbp-ryanrodino"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Sonia Monroy"
+      person_id: "pbp-soniamonroy"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Zare Anguay"
+      person_id: "pbp-zareanguay"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Mathew de Guzman"
+      person_id: "76521"
+      character: "Swing; Iago; Babkak"
+    - role: "Replacement Performer"
+      name: "Lissa deGuzman"
+      person_id: "pbp-lissadeguzman"
+      character: "Swing; Jasmine"
+    - role: "Replacement Performer"
+      name: "Damian Chambers"
+      person_id: "pbp-damianchambers"
+      character: "Swing; Omar; Iago"
+    - role: "Replacement Performer"
+      name: "Michael Bullard"
+      person_id: "pbp-michaelbullard"
+      character: "Swing; Omar; Iago"
+    - role: "Replacement Performer"
+      name: "Michael Callahan"
+      person_id: "pbp-michaelcallahan"
+      character: "Swing; Omar; Iago"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-03-02"
@@ -3367,13 +4623,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
   - "No closing date recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -3403,8 +4656,9 @@ sources:
 | --- | --- |
 | Opened | 2014-03-20 |
 | Previewed from | 2014-02-26 |
+| Previews | unknown |
 | Closed | open-ended |
-| Performances | unknown |
+| Performances | 4,621 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | New Amsterdam Theatre, New York |
@@ -3420,6 +4674,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Aladdin | Adam Jacobs |
 | Attendant | Tia Altinay |
+| Attendant; Ensemble | Tia Altinay |
+| Attendant; Ensemble | Khori Michelle Petinaud |
+| Attendant; Fortune Teller; Ensemble | Marisha Wallace |
 | Babkak | Brian Gonzales |
 | Babkak | Michael James Scott |
 | Ensemble | Stanley Martin |
@@ -3437,13 +4694,17 @@ No pre-Broadway engagement recorded.
 | Ensemble | Adam Kaokept |
 | Ensemble | Nikki Long |
 | Ensemble | Rhea Patterson |
+| Ensemble | Yurel Echezarreta |
 | Genie | James Monroe Iglehart |
 | Henchman | Donald Jones Jr. |
+| Henchman; Ensemble | Donald Jones Jr. |
+| Henchman; Ensemble | Andrew Cao |
 | Iago | Don Darryl Rivera |
 | Jafar | Jonathan Freeman |
 | Jafar | Merwin Foard |
 | Jasmine | Courtney Reed |
 | Kassim | Brandon O'Neill |
+| Kassim; Spooky Voice; Voice of the Cave | Brandon O'Neill |
 | Omar | Jonathan Schwartz |
 | Performer | Aleks Pevec |
 | Performer | Jennifer Rias |
@@ -3451,19 +4712,205 @@ No pre-Broadway engagement recorded.
 | Performer | Michael Mindlin |
 | Performer | Mike Cannon |
 | Prince Abdullah | Jaz Sealey |
+| Prince Abdullah; Ensemble | Jaz Sealey |
 | Razoul | Dennis Stowe |
+| Razoul; Ensemble | Dennis Stowe |
+| Shop Owner; Ensemble | Bobby Pestka |
 | Sultan | Clifton Davis |
+| Unnamed role | Steel Burkhardt |
+| Unnamed role | Telly Leung |
+| Unnamed role | Tia Altinay |
+| Unnamed role | Wes Hart |
+| Unnamed role | Alan Muraoka |
+| Unnamed role | Colt Prattes |
+| Unnamed role | Dennis Stowe |
+| Unnamed role | Isabelle McCalla |
+| Unnamed role | JC Montgomery |
+| Unnamed role | Jerald Vincent |
+| Unnamed role | Joshua Dela Cruz |
+| Unnamed role | Michael James Scott |
+| Unnamed role | Raymond J Lee |
+| Unnamed role | Adi Roy |
+| Unnamed role | Ainsley Melham |
+| Unnamed role | Arielle Jacobs |
+| Unnamed role | Brad Weinstock |
+| Unnamed role | Caleb A. Barnett |
+| Unnamed role | Clinton Greenspan |
+| Unnamed role | Frank Viveros |
+| Unnamed role | Jacob Ben-Shmuel |
+| Unnamed role | Jacob Dickey |
+| Unnamed role | Jacob Gutierrez |
+| Unnamed role | Jonathan Weir |
+| Unnamed role | Major Attaway |
+| Unnamed role | Michael Maliakel |
+| Unnamed role | Michael Schimmele |
+| Unnamed role | Milo Alosi |
+| Unnamed role | Nathan Levy |
+| Unnamed role | Patrick R. Brown |
+| Unnamed role | Reggie De Leon |
+| Unnamed role | Rodney Ingram |
+| Unnamed role | Ryan Gregory Thurman |
+| Unnamed role | Sherri Shepherd |
+| Unnamed role | Shoba Narayan |
+| Unnamed role | Sonya Balsara |
+| Unnamed role | Zach Bencal |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aladdin | Trent Saunders | Understudy/Swing |
+| Aladdin | Bud Weber | Understudy/Swing |
+| Aladdin | Joshua Dela Cruz | Understudy/Swing |
+| Babkak | Marisha Wallace | Understudy/Swing |
+| Genie | Donald Jones Jr. | Understudy/Swing |
+| Genie; Babkak | Michael James Scott | Understudy/Swing |
+| Iago | Adam Kaokept | Understudy/Swing |
+| Jafar; Sultan | Dennis Stowe | Understudy/Swing |
+| Jafar; Sultan | Merwin Foard | Understudy/Swing |
+| Jasmine | Tia Altinay | Understudy/Swing |
+| Kassim | Jaz Sealey | Understudy/Swing |
+| Kassim | Yurel Echezarreta | Understudy/Swing |
+| Omar | Andrew Cao | Understudy/Swing |
+| Swing | Jennifer Rias | Understudy/Swing |
+| Swing | Mike Cannon | Understudy/Swing |
+| Swing | Aleksandr Ivan Pevec | Understudy/Swing |
+| Swing; Jasmine | Lauryn Ciardullo | Understudy/Swing |
+| Swing; Omar; Iago | Michael Mindlin | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Attendant; Ensemble | Jennifer Rias | Replacement Performer |
+| Attendant; Ensemble | Mary Antonini | Replacement Performer |
+| Attendant; Ensemble | Alicia Charles | Replacement Performer |
+| Attendant; Ensemble | April Holloway | Replacement Performer |
+| Attendant; Ensemble | Nicole Athill | Replacement Performer |
+| Attendant; Ensemble; Fortune Teller | Adrianna Hicks | Replacement Performer |
+| Attendant; Ensemble; Fortune Teller | K Allison | Replacement Performer |
+| Attendant; Ensemble; Jasmine | Kimberly Immanuel | Replacement Performer |
+| Attendant; Ensemble; Jasmine | Mikayla Renfrow | Replacement Performer |
+| Attendant; Ensemble; Jasmine | Natalie Kaye Clater | Replacement Performer |
+| Attendant; Ensemble; Swing | Annie Wallace | Replacement Performer |
+| Attendant; Ensemble; Swing | Gaby Gamache | Replacement Performer |
+| Attendant; Ensemble; Swing | Keely Beirne | Replacement Performer |
+| Attendant; Fortune Teller; Ensemble | Keisha Gilles | Replacement Performer |
+| Attendant; Fortune Teller; Ensemble | Olivia Donalson | Replacement Performer |
+| Attendant; Fortune Teller; Swing | Adriana Negron | Replacement Performer |
+| Attendant; Swing | Brittany Nicole Williams | Replacement Performer |
+| Babkak | Trent Saunders | Replacement Performer |
+| Babkak | Ben Jeffrey | Replacement Performer |
+| Babkak; Genie | Jeremy Gaston | Replacement Performer |
+| Babkak; Genie; Sultan | Korie Lee Blossey | Replacement Performer |
+| Babkak; Genie; Sultan | Major Attaway | Replacement Performer |
+| Babkak; Genie; Sultan | Tevae Vontrell Shoels | Replacement Performer |
+| Babkak; Genie; Sultan; Sultan | Deonté L. Warren | Replacement Performer |
+| Babkak; Genie; Sultan; Sultan | Trevor Dion Nicholas | Replacement Performer |
+| Ensemble | Michael Graceffa | Replacement Performer |
+| Ensemble | Paige Williams | Replacement Performer |
+| Ensemble | Benjamin Rivera | Replacement Performer |
+| Ensemble | Sam J Cahn | Replacement Performer |
+| Ensemble | Samantha Farrow | Replacement Performer |
+| Ensemble | Aleksandr Ivan Pevec | Replacement Performer |
+| Ensemble | Amber Owens | Replacement Performer |
+| Ensemble | Damon J. Gillespie | Replacement Performer |
+| Ensemble | Gabriela E. Moreno | Replacement Performer |
+| Ensemble | Jace Coronado | Replacement Performer |
+| Ensemble | Liv Symone | Replacement Performer |
+| Ensemble | Tiffany Evariste | Replacement Performer |
+| Ensemble; Aladdin | Ethan Le Phong | Replacement Performer |
+| Ensemble; Aladdin | Pierre Marais | Replacement Performer |
+| Ensemble; Aladdin | Rodney Ingram | Replacement Performer |
+| Ensemble; Aladdin; Kassim | Max B. Ehrlich | Replacement Performer |
+| Ensemble; Aladdin; Kassim | Milo Alosi | Replacement Performer |
+| Ensemble; Aladdin; Omar | Alain Brutus | Replacement Performer |
+| Ensemble; Aladdin; Omar | Albert Jennings | Replacement Performer |
+| Ensemble; Aladdin; Omar | Jacob Gutierrez | Replacement Performer |
+| Ensemble; Attendant; Jasmine | Lizzy Marie Legregin | Replacement Performer |
+| Ensemble; Babkak | Cameron Hobbs | Replacement Performer |
+| Ensemble; Henchman | Aaron J Albano | Replacement Performer |
+| Ensemble; Henchman; Aladdin | Julio Rey | Replacement Performer |
+| Ensemble; Henchman; Genie | Alfie Parker, Jr. | Replacement Performer |
+| Ensemble; Henchman; Iago; Swing; Iago; Omar | Brian Dillon | Replacement Performer |
+| Ensemble; Iago | Paul HeeSang Miller | Replacement Performer |
+| Ensemble; Jasmine | Heather Makalani | Replacement Performer |
+| Ensemble; Kassim | Cameron Mitchell Jackson | Replacement Performer |
+| Ensemble; Kassim | Josh Drake | Replacement Performer |
+| Ensemble; Kassim | Manny Stark | Replacement Performer |
+| Ensemble; Kassim; Aladdin | Jacob Dickey | Replacement Performer |
+| Ensemble; Omar; Babkak; Iago | Marcus Shane | Replacement Performer |
+| Ensemble; Prince Abdullah | Adam Hyndman | Replacement Performer |
+| Ensemble; Prince Abdullah | Ian Campayno | Replacement Performer |
+| Ensemble; Razoul; Jafar; Sultan; Jafar; Sultan | Michael Everett | Replacement Performer |
+| Ensemble; Razoul; Jafar; Sultan; Kassim; Kassim; Sultan; Jafar | Wes Hart | Replacement Performer |
+| Ensemble; Shop Owner | Tyler Roberts | Replacement Performer |
+| Ensemble; Shop Owner; Aladdin | David Wright Jr. | Replacement Performer |
+| Ensemble; Shop Owner; Kassim | Nathan Lucrezio | Replacement Performer |
+| Ensemble; Shop Owner; Swing; Iago | Malik Akil | Replacement Performer |
+| Ensemble; Swing | Jeffrey C Sousa | Replacement Performer |
+| Ensemble; Swing | Carissa Fiorillo | Replacement Performer |
+| Ensemble; Swing | Justin DeParis | Replacement Performer |
+| Ensemble; Swing; Jasmine | Anju Cloud | Replacement Performer |
+| Ensemble; Swing; Jasmine | Cassidy Stoner | Replacement Performer |
+| Ensemble; Swing; Jasmine | Katie Terza | Replacement Performer |
+| Ensemble; Swing; Omar; Iago | Angelo Soriano | Replacement Performer |
+| Genie; Babkak | Juwan Crawley | Replacement Performer |
+| Genie; Babkak | Marcus M. Martin | Replacement Performer |
+| Genie; Babkak; Sultan | Caleb A. Barnett | Replacement Performer |
+| Genie; Babkak; Sultan | Frank Viveros | Replacement Performer |
+| Henchman; Ensemble | Jamie Kasey Patterson | Replacement Performer |
+| Henchman; Ensemble | Jonathan McClinton Smith | Replacement Performer |
+| Henchman; Ensemble | Netanel Bellaishe | Replacement Performer |
+| Henchman; Ensemble; Aladdin | Campy Rodriguez | Replacement Performer |
+| Henchman; Ensemble; Swing | Jimin Moon | Replacement Performer |
+| Jafar; Sultan | Brandon O'Neill | Replacement Performer |
+| Jafar; Sultan | James Moye | Replacement Performer |
+| Jafar; Sultan | Jared Wayne Gladly | Replacement Performer |
+| Jafar; Sultan | Jonathan Weir | Replacement Performer |
+| Prince Abdullah | Bobby Pestka | Replacement Performer |
+| Prince Abdullah; Ensemble | Jonathan Duvelson | Replacement Performer |
+| Prince Abdullah; Ensemble; Shop Owner | Gary Cooper | Replacement Performer |
+| Razoul; Ensemble; Jafar; Sultan; Jafar; Sultan | Mark DiConzo | Replacement Performer |
+| Shop Owner; Ensemble; Babkak; Kassim | Charles South | Replacement Performer |
+| Shop Owner; Ensemble; Swing | Travis Ward Osborne | Replacement Performer |
+| Shop Owner; Ensemble; Swing | Alec Varcas | Replacement Performer |
+| Shop Owner; Swing | Edward Cuellar | Replacement Performer |
+| Spooky Voice; Voice of the Cave; Jafar; Sultan | Dennis Stowe | Replacement Performer |
+| Swing | Ariel Reid | Replacement Performer |
+| Swing | Rhea Patterson | Replacement Performer |
+| Swing | Hugo Pizano Orozco | Replacement Performer |
+| Swing | Jacob Taylor Starks | Replacement Performer |
+| Swing | Jordan Alexander | Replacement Performer |
+| Swing | Katie Pohlman | Replacement Performer |
+| Swing | Lauren Boyd | Replacement Performer |
+| Swing | Orianna Hilliard | Replacement Performer |
+| Swing | Ryan Rodiño | Replacement Performer |
+| Swing | Sonia Monroy | Replacement Performer |
+| Swing | Zare Anguay | Replacement Performer |
+| Swing; Iago; Babkak | Mathew de Guzman | Replacement Performer |
+| Swing; Jasmine | Lissa deGuzman | Replacement Performer |
+| Swing; Omar; Iago | Damian Chambers | Replacement Performer |
+| Swing; Omar; Iago | Michael Bullard | Replacement Performer |
+| Swing; Omar; Iago | Michael Callahan | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Doug Besterman, Larry Hochman, Ned Ginsburg |
+| Assistant Conductor | Annbritt duChateau |
+| Assistant Music Director | Annbritt duChateau |
+| Associate Conductor | Annbritt duChateau, Aron Accurso |
+| Associate Music Director | Aron Accurso |
+| Co-Associate Conductor | Annbritt duChateau, David Kreppel, Jamie Schmidt |
+| Conductor | Michael Kosarin |
+| Dance Music Arrangements | Glen Kelly |
+| Incidental Music and Vocal Arrangements | Michael Kosarin |
+| Musical Director | Michael Kosarin |
+| Orchestrations | Danny Troob |
 | associate music director | Aron Accurso |
 | composer | Alan Menken |
 | dance music arranger | Glen Kelly |
@@ -3475,6 +4922,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Fight Director | Ted Sharon |
+| Assistant Resident Director | Patrick Wetzel |
+| Associate Choreographer | John MacInnis |
+| Associate Director | Ariel Reid, Scott Taylor, Steve Bebout |
+| Associate Resident Director | Casey Hushion |
+| Choreographer | Casey Nicholaw |
+| Director | Casey Nicholaw |
+| Director, DEI | Elena Chang |
+| Supervising Resident Director | Steve Bebout |
 | associate choreographer | John MacInnis |
 | associate director | Scott Taylor |
 | director and choreographer | Casey Nicholaw |
@@ -3483,6 +4939,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Dana Burkart, Rachel Attridge, Stephen Stratton |
+| Assistant Lighting Designer | Ken Elliott |
+| Assistant to the Lighting Designer | Jamie Roderick |
+| Associate Costume Designer | Sky Switser |
+| Associate Lighting Designer | Aaron Spivey |
+| Associate Make-up Designer | Amy Porter |
+| Associate Scenic Designer | Bryan Johnson, Rosalind Coombes |
+| Associate Sound Designer | Alex Hawthorn |
+| Costume Design | Gregg Barnes |
+| Hair Design | Josh Marquette |
+| Lighting Design | Natasha Katz |
+| Make-up Design | Milagros Medina Cerdeira |
+| Projection Consultant | Daniel Brodie |
+| Scenic Design | Bob Crowley |
+| Sound Design | Ken Travis |
 | costume designer | Gregg Barnes |
 | hair designer | Josh Marquette |
 | illusion designer | Jim Steinmeyer |
@@ -3495,22 +4966,86 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne, Situation Interactive |
+| Assistant Company Manager | Alex Reyes |
+| Associate Company Manager | Alex Reyes, Alyssa Gomez, Amy Gahm, Christopher Taggart, Kristin Stewart |
+| Associate General Manager | Alex Reyes |
+| Associate Producer | Anne Quart |
+| Casting | Eric Woodall, Felcia Rudolph, Kevin Metzger-Timson, The TRC Company |
+| Co-Producer | Anne Quart |
+| Company Manager | Andrew Hollenbeck, Michael Bolgar |
+| Disney Theatrical Productions President & Producer | Thomas Schumacher |
+| General Manager | Eduardo Castro, Myriah Bash |
+| Producer | Disney Theatrical Productions |
 | associate producer | Anne Quart |
 | casting | Tara Rubin Casting |
 | producer | Thomas Schumacher |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Alexis Shorter, Amy Steinman, Ana M Garcia, Bernadette Schoenborn, Holly R. Coombs, Jason Trubitt, Joshua Pilote, Kalen Sierra Hughes, Matthew Kurtis Lutz, Monica Cuoco, Terrence J Witter, Vanessa Dodgson-Thomas |
+| Production Manager | Eduardo Castro, Myriah Bash |
+| Production Stage Manager | Alexis Shorter, Jason Trubitt, Jimmie Lee Smith, Kathleen E Purvis, Kim Vernace |
+| Resident Stage Manager | Jimmie Lee Smith |
+| Stage Manager | Alexis Shorter, Holly R. Coombs, Jason Trubitt, Jimmie Lee Smith, Monica Cuoco |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Dick Sarpola |
+| Bass Trombone | Ernie Collins |
+| Cello | Roger Shell |
+| Concertmaster | Emily Bruskin Yarbrough, Suzanne Ornstein |
+| Drums | John Redsecker |
+| French Horn | David Peel, Lawrence DiBello |
+| Guitar | Kevin Kuhn, Simon Kafka |
+| Keyboards | Annbritt duChateau, Aron Accurso, David Kreppel, Jamie Schmidt |
+| Lead Trumpet | Don Downs |
+| Percussion | Michael Englander |
+| Reeds | Charles Pillow, John DiSanto, Mark Thrasher, Matt Lepek, Todd Groves |
+| Trombone | Gary Grimaldi |
+| Trumpet | August Haas, Scott Harrell, Tony Kadleck |
+| Violin | Mineko Yajima, Robert Zubrycki |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Chad Beguelin |
+| Assistant Dance Captain | Jennifer Rias, Mike Cannon |
+| Associate Production Supervisor | Jason Trubitt |
+| Associate Publicist | Emily McGill, Michael Strassheim |
+| Associate Technical Supervisor | Gerald Frentz, John McPherson, Rose Palombo |
+| Based on the Disney film directed and produced by | John Musker, Ron Clements |
+| Based on the Disney film written by | John Musker, Ron Clements, Ted Elliott, Terry Rossio |
+| Book | Chad Beguelin |
+| Dance Captain | Angelo Soriano, Ariel Reid, Jennifer Rias, Mathew de Guzman, Michael Callahan, Michael Mindlin, Mike Cannon, Nikki Long, Orianna Hilliard |
+| Dance Supervisor | Michael Mindlin |
+| Education, Diversity & Inclusion Advisor | Philip Dorian McAdoo |
+| Electronic Music Programming | Jeff Marder |
+| Fight Captain | Angelo Soriano, Ariel Reid, Jaz Sealey, Mathew de Guzman, Michael Bullard, Michael Callahan, Michael Mindlin, Mike Cannon, Trent Saunders |
+| Fight Direction | J Allen Suddeth |
+| Illusion Design | Jim Steinmeyer |
+| Lyrics | Howard Ashman, Tim Rice |
+| Music | Alan Menken |
+| Music Coordinator | Howard Joines, Michael Aarons |
+| Music Preparation | Anixter Rice Music Services, Don Rice, Russ Anixter |
+| Music Supervision | Michael Kosarin |
+| Production Photography | Cylla von+Tiedemann, Deen Van+Meer |
+| Production Supervisor | Charles Underhill, Clifford Schwartz, Holly R. Coombs, Jason Trubitt, Lisa Dawn Cave, Steve "Doc" Zorthian |
+| Publicist | Michael Strassheim |
+| Senior Production Supervisor | Kathleen E Purvis |
+| Senior Publicist | Dennis Crowley |
+| Special Effects Assistant | Ben Hagen |
+| Special Effects Design | Jeremy Chernick |
+| Technical Supervision | David Benken, David Churchill, Geoffrey Quart, Hudson Theatrical Associates, Martijn Appelo |
+| The premiere of <i>Aladdin</i> was produced by | The 5th Avenue Theatre |
+| U.S. Scenic Assistant | Dennis Moyes, Gaetane Bertol, Joanie Schlafer |
+| UK Scenic Assistant | Adam Wiltshire, Charles Quiggin, Jaimie Todd, Justin Nardella |
+| Vocal Consultant | Liz Caplan |
 | book and lyrics | Chad Beguelin |
 | bookwriter (new book) | Chad Beguelin |
 | dance captain | Michael Mindlin |
@@ -3563,14 +5098,12 @@ No plot summary recorded.
 ## Data Gaps
 
 - No closing date recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

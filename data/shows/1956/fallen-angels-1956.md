@@ -72,12 +72,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Louise Hoff"
+      person_id: "69483"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Charles Bowden"
+      person_id: "15994"
+    - department: "direction"
+      role: "Director"
       name: "Charles Bowden"
       person_id: "15994"
     - department: "design"
@@ -92,6 +103,22 @@ people:
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patton Campbell"
+      person_id: "87378"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -99,11 +126,23 @@ people:
     - role: "assistant to the producer"
       name: "Melvin Parks"
       person_id: "78177"
+    - role: "Producer"
+      name: "Charles Bowden"
+      person_id: "15994"
+    - role: "Producer"
+      name: "Richard Barr"
+      person_id: "92496"
   crew:
     - role: "stage manager"
       name: "Edmund Baylies"
       person_id: "27278"
     - role: "assistant stage manager"
+      name: "Jed Horner"
+      person_id: "54128"
+    - role: "Stage Manager"
+      name: "Edmund Baylies"
+      person_id: "27278"
+    - role: "Assistant Stage Manager"
       name: "Jed Horner"
       person_id: "54128"
   orchestra: []
@@ -176,6 +215,7 @@ Fallen Angels is a comedy by the English playwright Noël Coward. It opened at t
 | --- | --- |
 | Opened | 1956-01-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-08-11 |
 | Performances | 239 |
 | Intermissions | 0 |
@@ -196,6 +236,7 @@ No pre-Broadway engagement recorded.
 | Jasmine Saunders | Alice Pearce |
 | Julia Starbuck | Nancy Walker |
 | Maurice Duclos | Efrem Zimbalist Jr. |
+| Unnamed role | Louise Hoff |
 | William Danbury | William LeMassena |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -203,6 +244,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -212,12 +257,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Bowden |
 | director | Charles Bowden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patton Campbell |
+| Hair Design | Ronald Demann |
+| Lighting Design | Eldon Elder |
+| Scenic Design | Eldon Elder |
 | costume designer | Patton Campbell |
 | hair designer | Ronald De Mann |
 | scenic designer | Eldon Elder |
@@ -226,6 +276,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward A Blatt |
+| General Press Representative | Phillip Bloom |
+| Press Representative | David Lipsky, David Shearer |
+| Producer | Charles Bowden, Richard Barr |
 | assistant to the producer | Melvin Parks |
 | company manager | Edward A Blatt |
 | general press representative | Phillip Bloom |
@@ -236,6 +290,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jed Horner |
+| Stage Manager | Edmund Baylies |
 | assistant stage manager | Jed Horner |
 | stage manager | Edmund Baylies |
 
@@ -247,6 +303,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | A. Ridgeley Bullock, Jr. |
+| The song "Je t'aime" by | Noel Coward |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 | production assistant | Robert P Tyler |
 

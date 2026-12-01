@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-10-17"
   opening: "1961-10-18"
   closing: "1962-09-22"
 counts:
-  previews: null
+  previews: 1
   performances: 389
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1961-10-18"
       end: "1962-09-22"
@@ -107,12 +107,42 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Fritz Weaver"
+      person_id: "37218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antoinette Sevigne"
+      performer: "Diana van der Vlis"
+      person_id: "pbp-dianavandervlis"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Morestan; Paul Sevigne"
+      performer: "JD Cannon"
+      person_id: "49880"
+      covers: null
+      start: null
+      end: null
+    - character: "Antoinette Sevigne; Dominique Beaurevers; Josefa Lantenay"
+      performer: "Jeanne Jerrems"
+      person_id: "53986"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Director"
       name: "Harold Clurman"
       person_id: "43235"
     - department: "design"
@@ -123,8 +153,23 @@ people:
       role: "costume designer"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
+      name: "Leland Hayward"
+      person_id: "65886"
+    - role: "Producer"
       name: "Leland Hayward"
       person_id: "65886"
   crew:
@@ -134,8 +179,33 @@ people:
     - role: "stage manager"
       name: "Pierre Epstein"
       person_id: "90168"
+    - role: "Production Stage Manager"
+      name: "David Gray Jr."
+      person_id: "21791"
+    - role: "Stage Manager"
+      name: "Pierre Epstein"
+      person_id: "90168"
+    - role: "Stage Manager"
+      name: "Thomas Ruisinger"
+      person_id: "104733"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Joel Thomas"
+      person_id: "56623"
+      character: "Benjamin Beaurevers; Lablache"
+    - role: "Replacement Performer"
+      name: "Thomas Ruisinger"
+      person_id: "104733"
+      character: "Guard"
+    - role: "Replacement Performer"
+      name: "Pierre Epstein"
+      person_id: "90168"
+      character: "Morestan"
+    - role: "Replacement Performer"
+      name: "Robert Burr"
+      person_id: "93825"
+      character: "Morestan; Paul Sevigne"
 box_office:
   source: null
   first_week: null
@@ -180,12 +250,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -206,19 +273,20 @@ sources:
 
 # A Shot in the Dark
 
-*Original play · opened 18 October 1961 at the Booth Theatre (Broadway), New York*
+*Original play · opened 18 October 1961 at the Booth Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1961-10-18 |
-| Previewed from | — |
+| Previewed from | 1961-10-17 |
+| Previews | 1 |
 | Closed | 1962-09-22 |
 | Performances | 389 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -230,6 +298,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Antoinette Sevigne | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Antoinette Sevigne | Diana van der Vlis |
 | Benjamin Beaurevers | Walter Matthau |
 | Benjamin Beaurevers | Joel Thomas |
 | Dominique Beaurevers | Jeanne Jerrems |
@@ -240,12 +309,25 @@ No pre-Broadway engagement recorded.
 | Morestan | Gene Saks |
 | Paul Sevigne | William Shatner |
 | Paul Sevigne | JD Cannon |
+| Unnamed role | Fritz Weaver |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Antoinette Sevigne; Dominique Beaurevers; Josefa Lantenay | Jeanne Jerrems | Understudy/Swing |
+| Morestan; Paul Sevigne | JD Cannon | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Benjamin Beaurevers; Lablache | Joel Thomas | Replacement Performer |
+| Guard | Thomas Ruisinger | Replacement Performer |
+| Morestan | Pierre Epstein | Replacement Performer |
+| Morestan; Paul Sevigne | Robert Burr | Replacement Performer |
 
 ## Music
 
@@ -255,12 +337,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | director | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | Noel Taylor |
 | lighting designer | Ben Edwards |
 
@@ -268,6 +354,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard Skinner |
+| General Manager | Herman Bernstein |
+| Press Assistant | David P Rothenberg, Fred Weterick |
+| Press Representative | Ben Washer, Frank Goodman |
+| Producer | Leland Hayward |
 | company manager | Richard Skinner |
 | general manager | Herman Bernstein |
 | press assistant | Fred Weterick |
@@ -278,6 +369,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David Gray Jr. |
+| Stage Manager | Pierre Epstein, Thomas Ruisinger |
 | production stage manager | David Gray Jr. |
 | stage manager | Pierre Epstein |
 
@@ -289,6 +382,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted | Harry Kurnitz |
+| Assistant to Mr. Edwards | Richard Burns |
+| Writer | Marcel Achard |
 | assistant to mr. edwards | Richard Burns |
 | playwright | Harry Kurnitz |
 | source material (based on play) | Marcel Achard |
@@ -318,15 +414,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

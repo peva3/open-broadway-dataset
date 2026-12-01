@@ -13,13 +13,13 @@ dates:
   opening: "2018-11-01"
   closing: "2019-01-06"
 counts:
-  previews: null
-  performances: 0
+  previews: 26
+  performances: 77
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theater"
       city: "New York"
       start: "2018-11-01"
       end: "2019-01-06"
@@ -100,7 +100,45 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Arnold"
+      performer: "Michael Urie"
+      person_id: "79248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alan"
+      performer: "Michael Hsu Rosen"
+      person_id: "pbp-michaelhsurosen"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Arnold"
+      performer: "Will Blum"
+      person_id: "109925"
+      covers: null
+      start: null
+      end: null
+    - character: "Ed"
+      performer: "Claybourne Elder"
+      person_id: "18919"
+      covers: null
+      start: null
+      end: null
+    - character: "Laurel; Mrs. Beckoff"
+      performer: "Antoinette Lavecchia"
+      person_id: "6304"
+      covers: null
+      start: null
+      end: null
+    - character: "Alan; David"
+      performer: "Rob Morean"
+      person_id: "93614"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -116,6 +154,26 @@ people:
       role: "director"
       name: "Moises Kaufman"
       person_id: "81477"
+    - department: "direction"
+      role: "Director"
+      name: "Moisés Kaufman"
+      person_id: "81481"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Conner Wilson"
+      person_id: "pbp-connerwilson"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Founder & Artistic Director, Second Stage Theater"
+      name: "Carole Rothman"
+      person_id: "14878"
+    - department: "direction"
+      role: "Executive Director, Second Stage Theater"
+      name: "Casey Reitz"
+      person_id: "15245"
     - department: "design"
       role: "hair & wig designer"
       name: "Charles G LaPointe"
@@ -144,6 +202,58 @@ people:
       role: "projection designer"
       name: "John Narun"
       person_id: "58225"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Costume Design"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Projection Designer"
+      name: "John Narun"
+      person_id: "58225"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair/Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Evan Prizant"
+      person_id: "pbp-evanprizant"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Greg Solomon"
+      person_id: "pbp-gregsolomon"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Samuels"
+      person_id: "60325"
+    - department: "design"
+      role: "Associate Hair/Wig Designer"
+      name: "Rachael Geier"
+      person_id: "pbp-rachaelgeier"
+    - department: "design"
+      role: "Associate Makeup Designer"
+      name: "Valeria Kole"
+      person_id: "pbp-valeriakole"
   producers:
     - role: "producer (artistic producer, second stage theater)"
       name: "Christopher Burney"
@@ -169,7 +279,61 @@ people:
     - role: "producer"
       name: "Second Stage Theater"
       person_id: "99201"
-  crew: []
+    - role: "Producer"
+      name: "Richie Jackson"
+      person_id: "pbp-richiejackson"
+    - role: "Producer"
+      name: "Eric Kuhn &amp; Justin Mikita"
+      person_id: "pbp-erickuhnampjustinmikita"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Ken Fakler"
+      person_id: "pbp-kenfakler"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "Lassen Blume/Karmen Boyz Productions"
+      person_id: "pbp-lassenblumekarmenboyzproductions"
+    - role: "Producer"
+      name: "CJC &amp; Priest/Judith Ann Abrams"
+      person_id: "pbp-cjcamppriestjudithannabrams"
+    - role: "Producer"
+      name: "Burnt Umber/True Love Productions"
+      person_id: "pbp-burntumbertrueloveproductions"
+    - role: "Producer"
+      name: "Caiola Productions/Torchbearers"
+      person_id: "pbp-caiolaproductionstorchbearers"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Second Stage Theater"
+      person_id: "99201"
+    - role: "Executive Producer"
+      name: "Red Awning"
+      person_id: "91923"
+    - role: "Executive Producer"
+      name: "Nicole Kastrinos"
+      person_id: "84782"
+    - role: "Associate Producer"
+      name: "Keith Hallworth"
+      person_id: "62982"
+  crew:
+    - role: "Production Manager"
+      name: "Bethany Weinstein Stewert"
+      person_id: "pbp-bethanyweinsteinstewert"
+    - role: "Assistant Production Manager"
+      name: "Tor Rametta"
+      person_id: "pbp-torrametta"
+    - role: "Production Stage Manager"
+      name: "Frank Lombardi"
+      person_id: "35687"
+    - role: "Assistant Stage Manager"
+      name: "Ben Freedman"
+      person_id: "pbp-benfreedman"
   orchestra: []
   replacements: []
 box_office:
@@ -296,12 +460,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -323,7 +484,7 @@ sources:
 
 # Torch Song
 
-*Revival play · opened 01 November 2018 at the Hayes Theatre, New York*
+*Revival play · opened 01 November 2018 at the Helen Hayes Theater, New York*
 
 ## Run
 
@@ -331,11 +492,12 @@ sources:
 | --- | --- |
 | Opened | 2018-11-01 |
 | Previewed from | 2018-10-09 |
+| Previews | 26 |
 | Closed | 2019-01-06 |
-| Performances | unknown |
+| Performances | 77 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -348,7 +510,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alan | Michael Rosen |
 | Alan | Rob Morean |
+| Alan | Michael Hsu Rosen |
 | Arnold | Will Blum |
+| Arnold | Michael Urie |
 | Arnold Beckoff | Michael Urie |
 | David | Jack DiFalco |
 | Ed | Ward Horton |
@@ -361,7 +525,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alan; David | Rob Morean | Understudy/Swing |
+| Arnold | Will Blum | Understudy/Swing |
+| Ed | Claybourne Elder | Understudy/Swing |
+| Laurel; Mrs. Beckoff | Antoinette Lavecchia | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -371,6 +544,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Conner Wilson |
+| Director | Moisés Kaufman |
+| Executive Director, Second Stage Theater | Casey Reitz |
+| Fight Director | Rick Sordelet |
+| Founder & Artistic Director, Second Stage Theater | Carole Rothman |
 | director | Moises Kaufman |
 | producer (executive director, second stage theater) | Casey Reitz |
 | producer (founder & artistic director, second stage theater) | Carole Rothman |
@@ -379,6 +557,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Evan Prizant |
+| Associate Hair/Wig Designer | Rachael Geier |
+| Associate Lighting Designer | Greg Solomon |
+| Associate Makeup Designer | Valeria Kole |
+| Associate Scenic Designer | Tim McMath |
+| Associate Sound Designer | Josh Samuels |
+| Costume Design | Clint Ramos |
+| Hair/Wig Design | Charles G LaPointe |
+| Lighting Design | David Lander |
+| Make-Up Design | Joe Dulude II |
+| Projection Designer | John Narun |
+| Scenic Design | David Zinn |
+| Sound Design | John Gromada |
 | costume designer | Clint Ramos |
 | hair & wig designer | Charles G LaPointe |
 | lighting designer | David Lander |
@@ -391,6 +582,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Assistant Company Manager | Andrew Hartman |
+| Associate Producer | Keith Hallworth |
+| Casting | Adam Caldwell, Telsey + Company |
+| Company Manager | Catharine Guiher |
+| Executive Producer | Nicole Kastrinos, Red Awning |
+| General Manager | RCI Theatricals |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Aaron Meier, Marie Bshara, Rick Miramontez |
+| Producer | Burnt Umber/True Love Productions, CJC &amp; Priest/Judith Ann Abrams, Caiola Productions/Torchbearers, David Mirvish, Eric Kuhn &amp; Justin Mikita, Jujamcyn Theaters, Ken Fakler, Lassen Blume/Karmen Boyz Productions, Richie Jackson, Second Stage Theater, Stephanie P McClelland |
 | associate producer | Keith Hallworth |
 | executive producer | Nicole Kastrinos |
 | general manager | RCI Theatricals |
@@ -403,7 +604,12 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Production Manager | Tor Rametta |
+| Assistant Stage Manager | Ben Freedman |
+| Production Manager | Bethany Weinstein Stewert |
+| Production Stage Manager | Frank Lombardi |
 
 ## Orchestra
 
@@ -413,6 +619,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Captain | Claybourne Elder |
+| Playwright | Harvey Fierstein |
+| Production Photographer | Matthew Murphy |
 | playwright | Kenyon Nicholson |
 
 ## Box Office
@@ -453,14 +662,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

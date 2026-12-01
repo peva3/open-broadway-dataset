@@ -45,8 +45,15 @@ people:
       role: "lighting designer"
       name: "Andrea Wilson"
       person_id: "4605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Andrea Wilson"
+      person_id: "4605"
   producers:
     - role: "producer"
+      name: "Ron Delsener"
+      person_id: "95614"
+    - role: "Producer"
       name: "Ron Delsener"
       person_id: "95614"
   crew: []
@@ -114,6 +121,7 @@ sources:
 | --- | --- |
 | Opened | 1977-10-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1977-10-09 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -137,6 +145,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -149,12 +161,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Andrea Wilson |
 | lighting designer | Andrea Wilson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Ron Delsener |
 | producer | Ron Delsener |
 
 ## Stage Crew

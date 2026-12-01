@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: "1973-04-30"
   opening: "1973-05-19"
-  closing: null
+  closing: "1973-06-03"
 counts:
   previews: null
   performances: 18
@@ -22,7 +22,7 @@ venues:
     - name: "Eden Theatre"
       city: "New York"
       start: "1973-05-19"
-      end: null
+      end: "1973-06-03"
       note: null
   pre_broadway:
     flagged: false
@@ -107,10 +107,155 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Island Beauty"
+      performer: "Renee Baughman"
+      person_id: "92175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Cashman"
+      person_id: "57098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph"
+      performer: "Lou Criscuolo"
+      person_id: "68876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hanger On"
+      performer: "Nicholas Dante"
+      person_id: "84553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Island Beauty; Sydney Jones"
+      performer: "Patricia Garland"
+      person_id: "86987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doublemint; Ensemble; Hanger On"
+      performer: "Ken Henley"
+      person_id: "63163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bonnie Hinson"
+      person_id: "12423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Pilot; Prompter; Vice President of Slimeroonie"
+      performer: "David Horwitz"
+      person_id: "21859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ernie; Policeman"
+      performer: "William James"
+      person_id: "110947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jacqueline Johnson"
+      person_id: "50967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Betsy Ann Leadbetter"
+      person_id: "10375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Shirley Lemmon"
+      person_id: "pbp-shirleylemmon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irish Maid; Mrs. Smith"
+      performer: "Carol Morley"
+      person_id: "14785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Smith"
+      performer: "Don Murray"
+      person_id: "24052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hanger On"
+      performer: "Aurelio Padron"
+      person_id: "7764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Herbie; Servant"
+      performer: "Don Prieur"
+      person_id: "pbp-donprieur"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Island Beauty"
+      performer: "Penelope Richards"
+      person_id: "pbp-peneloperichards"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruce; Ensemble; Policeman"
+      performer: "David Vosburgh"
+      person_id: "22386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Island Beauty; The Dancing Melody"
+      performer: "Bonnie Walker"
+      person_id: "12453"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Richard Parrinello"
+      person_id: "93034"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "Dean Fuller"
+      person_id: "22570"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "choreographer"
       name: "Michael Shawn"
@@ -119,6 +264,18 @@ people:
       role: "director"
       name: "Neal Kenyon"
       person_id: "84015"
+    - department: "direction"
+      role: "Director"
+      name: "Neal Kenyon"
+      person_id: "84015"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Shawn"
+      person_id: "79168"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Bonnie Walker"
+      person_id: "12453"
     - department: "design"
       role: "scenic designer"
       name: "Fred Voelpel"
@@ -131,6 +288,22 @@ people:
       role: "costume designer"
       name: "Winn Morton"
       person_id: "111991"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Costume Design"
+      name: "Winn Morton"
+      person_id: "111991"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
   producers:
     - role: "producer (in association with)"
       name: "Jack Millstein"
@@ -138,7 +311,19 @@ people:
     - role: "producer"
       name: "Jordan Hott"
       person_id: "59256"
-  crew: []
+    - role: "Producer"
+      name: "Jordan Hott"
+      person_id: "59256"
+  crew:
+    - role: "Stage Manager"
+      name: "Bonnie Walker"
+      person_id: "12453"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Marnel Sumner"
+      person_id: "74908"
   orchestra: []
   replacements: []
 box_office:
@@ -174,10 +359,9 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -203,12 +387,13 @@ sources:
 | --- | --- |
 | Opened | 1973-05-19 |
 | Previewed from | 1973-04-30 |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1973-06-03 |
 | Performances | 18 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Eden Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -218,8 +403,25 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bruce; Ensemble; Policeman | David Vosburgh |
 | Chief Punitana | Guy Spaull |
+| Doublemint; Ensemble; Hanger On | Ken Henley |
 | Ed Baggett | Mort Marshall |
+| Ensemble | Betsy Ann Leadbetter |
+| Ensemble | Bonnie Hinson |
+| Ensemble | Jacqueline Johnson |
+| Ensemble | John Cashman |
+| Ensemble | Shirley Lemmon |
+| Ensemble; Ernie; Policeman | William James |
+| Ensemble; Hanger On | Aurelio Padron |
+| Ensemble; Hanger On | Nicholas Dante |
+| Ensemble; Herbie; Servant | Don Prieur |
+| Ensemble; Island Beauty | Renee Baughman |
+| Ensemble; Island Beauty | Penelope Richards |
+| Ensemble; Island Beauty; Sydney Jones | Patricia Garland |
+| Ensemble; Island Beauty; The Dancing Melody | Bonnie Walker |
+| Ensemble; Pilot; Prompter; Vice President of Slimeroonie | David Horwitz |
+| Irish Maid; Mrs. Smith | Carol Morley |
 | Jacques the Frenchman | Michael Tartel |
 | Melody Hazleton | Virginia Sandifur |
 | Performer | Bonnie Walker |
@@ -227,8 +429,10 @@ No pre-Broadway engagement recorded.
 | Performer | Don Murray |
 | Performer | Nicholas Dante |
 | Performer | Renee Baughman |
+| Ralph | Lou Criscuolo |
 | Sinclair Firestone | Ted Thurston |
 | Sydney Jones | Patricia Garland |
+| Walter Smith | Don Murray |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -236,14 +440,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Choral Arrangements | Dean Fuller |
+| Music Orchestrations | Jonathan Tunick |
+| Musical Director | Richard Parrinello |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Bonnie Walker |
+| Choreographer | Michael Shawn |
+| Director | Neal Kenyon |
 | choreographer | Michael Shawn |
 | director | Neal Kenyon |
 
@@ -251,6 +466,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Winn Morton |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Fred Voelpel |
+| Sound Design | Peter Fitzgerald |
 | costume designer | Winn Morton |
 | lighting designer | Martin Aronstein |
 | scenic designer | Fred Voelpel |
@@ -259,12 +478,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Sara Altshul, Saul Richman |
+| Producer | Jordan Hott |
 | producer | Jordan Hott |
 | producer (in association with) | Jack Millstein |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | William Dodds |
+| Stage Manager | Bonnie Walker, Marnel Sumner |
 
 ## Orchestra
 
@@ -274,6 +498,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Dean Fuller, Matt Dubey, Tony Hendra |
+| Dance Arrangements | John Berkman |
+| Lyrics | Dean Fuller, Matt Dubey |
+| Music | Dean Fuller, Matt Dubey |
+| Produced in association with | Alexander Bedrosian, Iris Kopelan, Jack Millstein, Robert Anglund |
+| Special Effects | Peter Fitzgerald |
 | bookwriter | Tony Hendra |
 
 ## Box Office
@@ -294,10 +524,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

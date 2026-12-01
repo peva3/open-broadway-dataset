@@ -241,6 +241,54 @@ people:
       role: "assistant director (\"this is now\")"
       name: "Michael Mood"
       person_id: "78998"
+    - department: "direction"
+      role: "Director"
+      name: "Maria Mileaf"
+      person_id: "73120"
+    - department: "direction"
+      role: "Director"
+      name: "Mary Kate Burke"
+      person_id: "pbp-marykateburke"
+    - department: "direction"
+      role: "Director"
+      name: "Indhu Rubasingham"
+      person_id: "pbp-indhurubasingham"
+    - department: "direction"
+      role: "Director"
+      name: "Christopher Ashley"
+      person_id: "18005"
+    - department: "direction"
+      role: "Director"
+      name: "Ari Edelson"
+      person_id: "6511"
+    - department: "direction"
+      role: "Director"
+      name: "Hal Brooks"
+      person_id: "42862"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Matthew Brookshire"
+      person_id: "76669"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Michael Mood"
+      person_id: "78998"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Maus Drechsler"
+      person_id: "pbp-mausdrechsler"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Garret Savage"
+      person_id: "37627"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Melissa Attebery"
+      person_id: "78086"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Sara Lamm"
+      person_id: "pbp-saralamm"
   producers:
     - role: "executive producer"
       name: "Francesca Silvestri"
@@ -254,6 +302,30 @@ people:
     - role: "producer (in association with)"
       name: "moxie pictures"
       person_id: "112670"
+    - role: "Producer"
+      name: "Glamour Magazine"
+      person_id: "40904"
+    - role: "Producer"
+      name: "Lycra"
+      person_id: "pbp-lycra"
+    - role: "Original Producer"
+      name: "The 24 Hour Plays"
+      person_id: "pbp-the24hourplays"
+    - role: "Original Producer"
+      name: "Planet Impact"
+      person_id: "90241"
+    - role: "Executive Producer"
+      name: "Lindsay Bowen"
+      person_id: "pbp-lindsaybowen"
+    - role: "Executive Producer"
+      name: "Tina Fallon"
+      person_id: "pbp-tinafallon"
+    - role: "Executive Producer"
+      name: "Kurt Gardner"
+      person_id: "64216"
+    - role: "Executive Producer"
+      name: "Francesca Silvestri"
+      person_id: "34917"
   crew: []
   orchestra: []
   replacements: []
@@ -319,6 +391,7 @@ sources:
 | --- | --- |
 | Opened | 2005-10-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2005-10-24 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -366,6 +439,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -374,6 +451,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Garret Savage, Matthew Brookshire, Maus Drechsler, Melissa Attebery, Michael Mood, Sara Lamm |
+| Director | Ari Edelson, Christopher Ashley, Hal Brooks, Indhu Rubasingham, Maria Mileaf, Mary Kate Burke |
 | assistant director ("claire's intervention") | Matthew Brookshire |
 | assistant director ("pressure is a privelege") | Melissa Attebery |
 | assistant director ("that other person") | Garret Savage |
@@ -391,6 +470,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Executive Producer | Francesca Silvestri, Kurt Gardner, Lindsay Bowen, Tina Fallon |
+| Original Producer | Planet Impact, The 24 Hour Plays |
+| Producer | Glamour Magazine, Lycra |
 | executive producer | Francesca Silvestri |
 | producer | Glamour Magazine |
 | producer (in association with) | moxie pictures |
@@ -408,6 +490,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | moxie pictures |
+| Writer | Adam Bock, Betty Shamieh, Clevins Browne, David Lindsay Abaire, Greg Kotis, Jenn Nenadich, Steve Harper, Warren Leight |
 | playwright | Betty Shamieh |
 
 ## Box Office

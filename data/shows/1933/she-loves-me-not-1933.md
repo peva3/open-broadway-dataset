@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-11-20"
-  closing: null
+  closing: "1934-09-22"
 counts:
   previews: null
   performances: 360
@@ -22,7 +22,7 @@ venues:
     - name: "46th Street Theatre"
       city: "New York"
       start: "1933-11-20"
-      end: null
+      end: "1934-09-22"
       note: null
   pre_broadway:
     flagged: false
@@ -219,6 +219,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Arbuthnot"
+      performer: "Frances E Brandt"
+      person_id: "34607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. B."
+      performer: "Ralph Locke"
+      person_id: "91111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buzz Jones"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -235,14 +256,28 @@ people:
       role: "director (staging)"
       name: "Howard Lindsay"
       person_id: "47471"
+    - department: "direction"
+      role: "Staging"
+      name: "Howard Lindsay"
+      person_id: "47471"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
     - role: "producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
+    - role: "Producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
+      name: "Tom Weatherly"
+      person_id: "105669"
   crew: []
   orchestra: []
   replacements: []
@@ -279,7 +314,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -309,12 +343,13 @@ sources:
 | --- | --- |
 | Opened | 1933-11-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-09-22 |
 | Performances | 360 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | 46th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -336,10 +371,12 @@ No pre-Broadway engagement recorded.
 | Assistant Camera Man | Andy Anderson |
 | Baldy O'Mara | Jack Byrne |
 | Buzz Jones | Meredith |
+| Buzz Jones | Burgess Meredith |
 | Charles M. Lawton | John M Kline |
 | Curley Flagg | Polly Walters |
 | Frances Arbuthnot | Jane Buchanan |
 | Henry Broughton | Philip Ober |
+| J. B. | Ralph Locke |
 | J. Thorval Jones | Jerome Daley |
 | J.B. | Ralph J Locke |
 | Joseph Arkle | Harold P Flick |
@@ -347,6 +384,7 @@ No pre-Broadway engagement recorded.
 | Marshall Mercer | John T Dwyer |
 | Midge Mercer | Florence Rice |
 | Mrs. Arbuthnot | Frances Brandt |
+| Mrs. Arbuthnot | Frances E Brandt |
 | Mugg Schnitzel | Harry Bellaver |
 | Paul Lawton | John Beal |
 | Phillip Laval | Frederic Voight |
@@ -357,6 +395,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -369,18 +411,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Howard Lindsay |
 | director (staging) | Howard Lindsay |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman, Tom Weatherly |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -395,6 +440,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From a Novel by | Edward Hope |
+| Writer | Howard Lindsay |
 | playwright | Howard Lindsay |
 
 ## Box Office
@@ -415,7 +462,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

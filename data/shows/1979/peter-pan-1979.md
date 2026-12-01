@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-08-10"
   opening: "1979-09-06"
   closing: "1981-01-04"
 counts:
-  previews: null
+  previews: 24
   performances: 554
   intermissions: 1
 runtime_minutes: null
@@ -276,7 +276,208 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Captain Hook; Mr. Darling"
+      performer: "George Rose"
+      person_id: "39328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Hewett"
+      person_id: "18091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Twin"
+      performer: "Joey Abbott"
+      person_id: "56640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Turtle"
+      performer: "Cleve Asbury"
+      person_id: "19007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Bill Carmichael"
+      person_id: "11074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nana; Pirate"
+      performer: "James Cook"
+      person_id: "51354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jukes; Pirate"
+      performer: "Gary Daniel"
+      person_id: "37690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Liza; Ostrich"
+      performer: "Maggy Gorrill"
+      person_id: "71661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Kangaroo"
+      performer: "Reed Jones"
+      person_id: "91948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane; Wendy Darling"
+      performer: "Marsha Kramer"
+      person_id: "74949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Tree"
+      performer: "CJ McCaffrey"
+      person_id: "13919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crocodile; Indian; Tree"
+      performer: "Kevin McCready"
+      person_id: "63679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Smee"
+      performer: "Arnold Soboloff"
+      person_id: "6744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Tree"
+      performer: "David Storey"
+      person_id: "22323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noodler; Pirate"
+      performer: "Guy Stroman"
+      person_id: "42384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman Starkey; Pirate"
+      performer: "Jon Vandertholen"
+      person_id: "59070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Darling"
+      performer: "Jonathan Ward"
+      person_id: "59216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecco; Pirate"
+      performer: "Trey Wilson"
+      person_id: "106158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Darling"
+      performer: "Alex Winter"
+      person_id: "pbp-alexwinter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Lion"
+      performer: "Jim Wolfe"
+      person_id: "55594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mullins; Pirate"
+      performer: "Steven Yuhasz"
+      person_id: "101733"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Jack Magradey"
+      person_id: "50451"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Penny Peters McGuire"
+      person_id: "88786"
+      covers: null
+      start: null
+      end: null
+    - character: "John Darling"
+      performer: "Chris Farr"
+      person_id: "17702"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter Pan; Tiger Lily"
+      performer: "Maggy Gorrill"
+      person_id: "71661"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane; Wendy Darling"
+      performer: "Dianna Hughes"
+      person_id: "23421"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Darling"
+      performer: "Neva Rae Powers"
+      person_id: "84462"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Hook; Mr. Darling"
+      performer: "Arnold Soboloff"
+      person_id: "6744"
+      covers: null
+      start: null
+      end: null
+    - character: "Michael Darling"
+      performer: "Carl Tramon"
+      person_id: "14403"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Smee"
+      performer: "Trey Wilson"
+      person_id: "106158"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -316,10 +517,34 @@ people:
       role: "dance music arranger"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jean Marie Browne"
+      person_id: "53647"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
     - department: "direction"
       role: "director"
       name: "Rob Iscove"
       person_id: "93603"
+    - department: "direction"
+      role: "Original Production Conception, Choreographer and Director"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Original Choreography"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Iscove"
+      person_id: "94285"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Iscove"
+      person_id: "94285"
     - department: "design"
       role: "costume designer"
       name: "Bill Hargate"
@@ -344,6 +569,22 @@ people:
       role: "hair designer"
       name: "Werner Sherer"
       person_id: "109731"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bill Hargate"
+      person_id: "11143"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Design"
+      name: "Werner Sherer"
+      person_id: "109731"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -351,6 +592,12 @@ people:
     - role: "producer (in association with)"
       name: "Spencer Tandy"
       person_id: "100692"
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
   crew:
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
@@ -361,8 +608,92 @@ people:
     - role: "assistant stage manager"
       name: "Nelson K Wilson"
       person_id: "84393"
+    - role: "Production Stage Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
+    - role: "Stage Manager"
+      name: "David Rubinstein"
+      person_id: "22225"
+    - role: "Assistant Stage Manager"
+      name: "Nelson K Wilson"
+      person_id: "84393"
+    - role: "Assistant Stage Manager"
+      name: "Sherry Cohen"
+      person_id: "99814"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert McGuire"
+      person_id: "pbp-robertmcguire"
+      character: "1st Twin; Michael Darling"
+    - role: "Replacement Performer"
+      name: "Johnny Morgal"
+      person_id: "pbp-johnnymorgal"
+      character: "2nd Twin"
+    - role: "Replacement Performer"
+      name: "Gibby Brand"
+      person_id: "40419"
+      character: "Cecco; Mr. Smee"
+    - role: "Replacement Performer"
+      name: "Robert Brubach"
+      person_id: "93810"
+      character: "Indian; Kangaroo"
+    - role: "Replacement Performer"
+      name: "Spence Ford"
+      person_id: "100667"
+      character: "Indian; Liza; Ostrich"
+    - role: "Replacement Performer"
+      name: "Lee Heinz"
+      person_id: "pbp-leeheinz"
+      character: "Indian; Tiger Lily"
+    - role: "Replacement Performer"
+      name: "Roger Preston Smith"
+      person_id: "95447"
+      character: "Indian; Tree"
+    - role: "Replacement Performer"
+      name: "Richard Loreto"
+      person_id: "92930"
+      character: "Indian; Turtle"
+    - role: "Replacement Performer"
+      name: "Matt McGrath"
+      person_id: "76607"
+      character: "John Darling"
+    - role: "Replacement Performer"
+      name: "Anthony Hoylen"
+      person_id: "6183"
+      character: "Jukes; Pirate"
+    - role: "Replacement Performer"
+      name: "Penny Peters McGuire"
+      person_id: "88786"
+      character: "Liza; Wendy (Grown Up)"
+    - role: "Replacement Performer"
+      name: "Ronn Carroll"
+      person_id: "95839"
+      character: "Mr. Smee; Captain Hook; Mr. Darling"
+    - role: "Replacement Performer"
+      name: "Nelson K Wilson"
+      person_id: "84393"
+      character: "Nana"
+    - role: "Replacement Performer"
+      name: "Karyn Cole"
+      person_id: "pbp-karyncole"
+      character: "Peter Pan"
+    - role: "Replacement Performer"
+      name: "Greg Minahan"
+      person_id: "41896"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Janie Gleason"
+      person_id: "53013"
+      character: "Swing; Jane; Wendy Darling"
+    - role: "Replacement Performer"
+      name: "Marybeth Kurdock"
+      person_id: "76385"
+      character: "Tiger Lily"
+    - role: "Replacement Performer"
+      name: "Demetrius Pena"
+      person_id: "pbp-demetriuspena"
+      character: "Tootles"
 box_office:
   source: null
   first_week: null
@@ -422,11 +753,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -467,7 +795,8 @@ Peter Pan may also refer to:
 | Field | Value |
 | --- | --- |
 | Opened | 1979-09-06 |
-| Previewed from | — |
+| Previewed from | 1979-08-10 |
+| Previews | 24 |
 | Closed | 1981-01-04 |
 | Performances | 554 |
 | Intermissions | 1 |
@@ -485,26 +814,46 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 1st Twin | Rusty Jacobs |
 | 2d Twin | Joey Abbott |
+| 2nd Twin | Joey Abbott |
+| Captain Hook; Mr. Darling | George Rose |
 | Cecco | Trey Wilson |
+| Cecco; Pirate | Trey Wilson |
+| Crocodile; Indian; Tree | Kevin McCready |
 | Curly | Michael Estes |
+| Gentleman Starkey; Pirate | Jon Vandertholen |
 | Indian | Cleve Asbury |
 | Indian | Jim Wolfe |
 | Indian | Kevin McCready |
 | Indian | Reed Jones |
 | Indian | Sharon Ann Hill |
+| Indian; Kangaroo | Reed Jones |
+| Indian; Lion | Jim Wolfe |
+| Indian; Liza; Ostrich | Maggy Gorrill |
+| Indian; Tree | CJ McCaffrey |
+| Indian; Tree | David Storey |
+| Indian; Turtle | Cleve Asbury |
+| Jane; Wendy Darling | Marsha Kramer |
 | John | Alexander Winter |
+| John Darling | Alex Winter |
 | Jukes | Gary Daniel |
+| Jukes; Pirate | Gary Daniel |
 | Michael | Jonathan Ward |
+| Michael Darling | Jonathan Ward |
 | Mr. Darling | George Rose |
+| Mr. Smee | Arnold Soboloff |
 | Mrs. Darling | Beth Fowler |
+| Mullins; Pirate | Steven Yuhasz |
 | Nana | "ii" James Cook |
+| Nana; Pirate | James Cook |
 | Nibs | Dennis Courtney |
 | Noodler | Guy Stroman |
+| Noodler; Pirate | Guy Stroman |
 | Ostrich | Maggy Gorrill |
 | Performer | Penny Peters McGuire |
 | Peter Pan | Sandy Duncan |
 | Pirate | Steven Yuhasz |
 | Pirate | William Carmichael |
+| Pirate | Bill Carmichael |
 | Pirate | Dianna Hughes |
 | Pirate | Jack Magradey |
 | Pirate | James Cook |
@@ -516,6 +865,7 @@ No pre-Broadway engagement recorded.
 | Tree | C J McCaffrey |
 | Tree | CJ McCaffrey |
 | Tree | David Storey |
+| Unnamed role | Christopher Hewett |
 | Wendy (Grown Up) | Neva Rae Powers |
 | Wendy Darling | Marsha Kramer |
 
@@ -523,12 +873,47 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Hook; Mr. Darling | Arnold Soboloff | Understudy/Swing |
+| Jane; Wendy Darling | Dianna Hughes | Understudy/Swing |
+| John Darling | Chris Farr | Understudy/Swing |
+| Michael Darling | Carl Tramon | Understudy/Swing |
+| Mr. Smee | Trey Wilson | Understudy/Swing |
+| Mrs. Darling | Neva Rae Powers | Understudy/Swing |
+| Peter Pan; Tiger Lily | Maggy Gorrill | Understudy/Swing |
+| Swing | Jack Magradey | Understudy/Swing |
+| Swing | Penny Peters McGuire | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Twin; Michael Darling | Robert McGuire | Replacement Performer |
+| 2nd Twin | Johnny Morgal | Replacement Performer |
+| Cecco; Mr. Smee | Gibby Brand | Replacement Performer |
+| Indian; Kangaroo | Robert Brubach | Replacement Performer |
+| Indian; Liza; Ostrich | Spence Ford | Replacement Performer |
+| Indian; Tiger Lily | Lee Heinz | Replacement Performer |
+| Indian; Tree | Roger Preston Smith | Replacement Performer |
+| Indian; Turtle | Richard Loreto | Replacement Performer |
+| John Darling | Matt McGrath | Replacement Performer |
+| Jukes; Pirate | Anthony Hoylen | Replacement Performer |
+| Liza; Wendy (Grown Up) | Penny Peters McGuire | Replacement Performer |
+| Mr. Smee; Captain Hook; Mr. Darling | Ronn Carroll | Replacement Performer |
+| Nana | Nelson K Wilson | Replacement Performer |
+| Peter Pan | Karyn Cole | Replacement Performer |
+| Swing | Greg Minahan | Replacement Performer |
+| Swing; Jane; Wendy Darling | Janie Gleason | Replacement Performer |
+| Tiger Lily | Marybeth Kurdock | Replacement Performer |
+| Tootles | Demetrius Pena | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jean Marie Browne |
+| Music Orchestrations | Ralph Burns |
 | associate conductor | Jean Marie Browne |
 | composer | Mark Charlap |
 | composer (additional music) | Jule Styne |
@@ -543,12 +928,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Iscove |
+| Director | Robert Iscove |
+| Original Choreography | Jerome Robbins |
+| Original Production Conception, Choreographer and Director | Jerome Robbins |
 | director | Rob Iscove |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bill Hargate |
+| Hair Design | Werner Sherer |
+| Lighting Design | Thomas R Skelton |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Bill Hargate |
 | hair designer | Werner Sherer |
 | lighting designer | Thomas Skelton |
@@ -560,6 +953,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Assistant General Manager | Charlotte W Wilcox |
+| Casting | TNI Casting |
+| Company Manager | Camille Ranson, Robb Lady |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Solters &amp; Roskin, Inc. |
+| Producer | James M Nederlander, Zev Buffman |
 | advertising | Ash  LeDonne |
 | assistant general manager | Charlotte W Wilcox |
 | casting | TNI Casting |
@@ -573,6 +973,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Nelson K Wilson, Sherry Cohen |
+| Production Stage Manager | Barbara Mae Phillips |
+| Stage Manager | David Rubinstein |
 | assistant stage manager | Nelson K Wilson |
 | production stage manager | Barbara Mae Phillips |
 | stage manager | David Rubinstein |
@@ -585,6 +988,24 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A Musical Production of the Play | James M Barrie |
+| Additional Music | Jule Styne |
+| Additional dance arrangements | David Krane |
+| Additional lyrics | Adolph Green, Betty Comden |
+| Artistic Supervisor | Bonnie Walker |
+| Dance Arrangements | Wally Harper |
+| Dance Captain | Bonnie Walker, Reed Jones |
+| Flying | Flying by Foy |
+| Lyrics | Carolyn Leigh |
+| Music | Mark Charlap |
+| Music and Vocal Direction | Jack Lee |
+| Orchestra Personnel Manager | Earl Shendell |
+| Original Production Conception | Jerome Robbins |
+| Photographer | Jay Thompson, Martha Swope, Richard Braaten |
+| Produced in Association With | J. Ronald Horowitz, Jack Molthen, Spencer Tandy |
+| Production Design | Peter Wolf |
+| Special Laser Effects | Laser Media, Inc. |
+| Technical Supervisor | Mitch Miller |
 | assistant to mr. iscove | Penny Peters McGuire |
 | bookwriter | James M Barrie |
 | dance arrangements (additional) | David Krane |
@@ -619,15 +1040,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

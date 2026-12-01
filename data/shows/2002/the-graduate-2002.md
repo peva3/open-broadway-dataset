@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-03-15"
   opening: "2002-04-04"
   closing: "2003-03-02"
 counts:
-  previews: null
+  previews: 24
   performances: 380
   intermissions: 0
 runtime_minutes: null
@@ -121,14 +121,125 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Lorraine Bracco"
+      person_id: "pbp-lorrainebracco"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Linda Gray"
+      person_id: "pbp-lindagray"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Biggs"
+      person_id: "53108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Josh Radnor"
+      person_id: "60322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Lavelle"
+      person_id: "pbp-johnlavelle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kelly Overton"
+      person_id: "63100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrea Anders"
+      person_id: "pbp-andreaanders"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark Blum"
+      person_id: "74587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Colin Stinton"
+      person_id: "19340"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Braddock; Mrs. Robinson"
+      performer: "Susan Cella"
+      person_id: "102054"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Braddock; Mrs. Robinson; The Assistant Desk Clerk; The Stripper"
+      performer: "Jurian Hughes"
+      person_id: "61549"
+      covers: null
+      start: null
+      end: null
+    - character: "Benjamin Braddock"
+      performer: "Judson Pearce Morgan"
+      person_id: "60755"
+      covers: null
+      start: null
+      end: null
+    - character: "Elaine Robinson; The Stripper"
+      performer: "Kelly Overton"
+      person_id: "63100"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Braddock; The Bartender, the Priest, the Motel Manager; The Bellhop, the Man in Bar; The Hotel Clerk, The Bar Patron, The Psychiatrist"
+      performer: "Larry Cahn"
+      person_id: "64661"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Braddock"
+      performer: "John Hillner"
+      person_id: "57727"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Barrington Pheloung"
+      person_id: "pbp-barringtonpheloung"
     - department: "direction"
       role: "director"
       name: "Terry Johnson"
       person_id: "103555"
+    - department: "direction"
+      role: "Director"
+      name: "Terry Johnson"
+      person_id: "103555"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Dan Fields"
+      person_id: "20641"
     - department: "design"
       role: "sound designer"
       name: "Christopher Cronin"
@@ -149,6 +260,50 @@ people:
       role: "scenic designer"
       name: "Rob Howell"
       person_id: "93602"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Hair Design"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Associate Costume Designer (UK)"
+      name: "Lynette Mauro"
+      person_id: "70399"
+    - department: "design"
+      role: "Associate Costume Designer (US)"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Designer (UK)"
+      name: "David Holmes"
+      person_id: "21855"
+    - department: "design"
+      role: "Associate Lighting Designer (US)"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
   producers:
     - role: "associate producer"
       name: "Clear Channel Entertainment"
@@ -156,12 +311,43 @@ people:
     - role: "producer"
       name: "John Reid"
       person_id: "58421"
+    - role: "Producer"
+      name: "John Reid"
+      person_id: "58421"
+    - role: "Producer"
+      name: "Sacha Brooks"
+      person_id: "pbp-sachabrooks"
+    - role: "Associate Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Associate Producer"
+      name: "STUDIOCANAL"
+      person_id: "pbp-studiocanal"
   crew:
     - role: "stage manager"
       name: "Karen Moore"
       person_id: "61815"
+    - role: "Stage Manager"
+      name: "Karen Moore"
+      person_id: "61815"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Autumn Dornfeld"
+      person_id: "pbp-autumndornfeld"
+      character: "The Assistant Desk Clerk"
+    - role: "Replacement Performer"
+      name: "Andrea Anders"
+      person_id: "pbp-andreaanders"
+      character: "The Assistant Desk Clerk; Elaine Robinson"
+    - role: "Replacement Performer"
+      name: "Ben Feldman"
+      person_id: "pbp-benfeldman"
+      character: "The Bellhop, the Man in Bar; Benjamin Braddock"
+    - role: "Replacement Performer"
+      name: "Christopher Councill"
+      person_id: "18044"
+      character: "The Hotel Clerk, The Bar Patron, The Psychiatrist"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-03-17"
@@ -446,11 +632,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -478,7 +661,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2002-04-04 |
-| Previewed from | — |
+| Previewed from | 2002-03-15 |
+| Previews | 24 |
 | Closed | 2003-03-02 |
 | Performances | 380 |
 | Intermissions | 0 |
@@ -507,27 +691,67 @@ No pre-Broadway engagement recorded.
 | the Priest | Larry Cahn |
 | The Stripper | Susan Cella |
 | The Stripper | Jurian Hughes |
+| Unnamed role | Colin Stinton |
+| Unnamed role | Jason Biggs |
+| Unnamed role | Josh Radnor |
+| Unnamed role | Kelly Overton |
+| Unnamed role | Mark Blum |
+| Unnamed role | Andrea Anders |
+| Unnamed role | John Lavelle |
+| Unnamed role | Linda Gray |
+| Unnamed role | Lorraine Bracco |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Benjamin Braddock | Judson Pearce Morgan | Understudy/Swing |
+| Elaine Robinson; The Stripper | Kelly Overton | Understudy/Swing |
+| Mr. Braddock | John Hillner | Understudy/Swing |
+| Mr. Braddock; The Bartender, the Priest, the Motel Manager; The Bellhop, the Man in Bar; The Hotel Clerk, The Bar Patron, The Psychiatrist | Larry Cahn | Understudy/Swing |
+| Mrs. Braddock; Mrs. Robinson | Susan Cella | Understudy/Swing |
+| Mrs. Braddock; Mrs. Robinson; The Assistant Desk Clerk; The Stripper | Jurian Hughes | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| The Assistant Desk Clerk | Autumn Dornfeld | Replacement Performer |
+| The Assistant Desk Clerk; Elaine Robinson | Andrea Anders | Replacement Performer |
+| The Bellhop, the Man in Bar; Benjamin Braddock | Ben Feldman | Replacement Performer |
+| The Hotel Clerk, The Bar Patron, The Psychiatrist | Christopher Councill | Replacement Performer |
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Barrington Pheloung |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Dan Fields |
+| Director | Terry Johnson |
 | director | Terry Johnson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer (UK) | Lynette Mauro |
+| Associate Costume Designer (US) | Scott Traugott |
+| Associate Lighting Designer (UK) | David Holmes |
+| Associate Lighting Designer (US) | Philip S Rosenberg |
+| Associate Scenic Designer | Paul Weimer |
+| Costume Design | Rob Howell |
+| Hair Design | Naomi Donne |
+| Lighting Design | Hugh Vanstone |
+| Make-Up Design | Naomi Donne |
+| Scenic Design | Rob Howell |
+| Sound Design | Christopher Cronin |
 | assistant costume designer | Kate Jones |
 | lighting designer | Hugh Vanstone |
 | make-up designer | Naomi Donne |
@@ -538,6 +762,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Amy Merlino |
+| Associate Producer | Clear Channel Entertainment, STUDIOCANAL |
+| Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
+| Company Manager | Susan Sampliner |
+| General Press Representative | Barlow Hartman |
+| Marketing Consultant (UK) | McCabes |
+| Press Representative | Bill Coyle, John Barlow, Michael Hartman |
+| Producer | John Reid, Sacha Brooks |
 | advertising | Inc. Serino Coyne |
 | associate producer | Clear Channel Entertainment |
 | casting | Amy Schecter |
@@ -549,6 +782,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Karen Moore |
 | stage manager | Karen Moore |
 
 ## Orchestra
@@ -559,6 +793,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Author of Original Novel | Charles Webb |
+| Based on the Motion Picture Screenplay | Buck Henry, Calder Willingham |
+| Featured Songs | Paul Simon |
+| General Management | 321 Theatrical Management |
+| Movement Consultant | Karma Camp |
+| Music Arrangements | Barrington Pheloung |
+| Production Photographer | Joan Marcus |
+| Production Supervisor | Peter Lawrence |
+| Technical Supervisor | O'Donovan &amp; Bradford |
+| Vocal Coach | Kate Wilson |
+| Writer | Terry Johnson |
 | playwright | Terry Johnson |
 | production photographer | Joan Marcus |
 | production supervisor | Peter Lawrence |
@@ -599,15 +844,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

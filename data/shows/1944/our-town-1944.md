@@ -192,7 +192,18 @@ people:
       role: "director (staging)"
       name: "Wesley McKee"
       person_id: "109753"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Wesley McKee"
+      person_id: "109753"
+    - department: "direction"
+      role: "Staging"
+      name: "Jed Harris"
+      person_id: "54127"
+  producers:
+    - role: "Producer"
+      name: "Jed Harris"
+      person_id: "54127"
   crew: []
   orchestra: []
   replacements: []
@@ -267,6 +278,7 @@ The first performance of Our Town was at the McCarter Theatre in Princeton, New 
 | --- | --- |
 | Opened | 1944-01-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-01-29 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -311,6 +323,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -319,6 +335,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Wesley McKee |
+| Staging | Jed Harris |
 | director (staging) | Wesley McKee |
 
 ## Design
@@ -327,7 +345,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jed Harris |
 
 ## Stage Crew
 
@@ -341,6 +361,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Thornton Wilder |
 | playwright | Thornton Wilder |
 
 ## Box Office

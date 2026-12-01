@@ -72,6 +72,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Phyllis Lundgren"
+      performer: "Marjorie Peterson"
+      person_id: "pbp-marjoriepeterson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,16 +87,34 @@ people:
       role: "composer"
       name: "Jay Chernis"
       person_id: "53258"
+    - department: "music"
+      role: "Composer"
+      name: "Jay Chernis"
+      person_id: "53258"
     - department: "direction"
       role: "director (staging)"
+      name: "Reginald Denham"
+      person_id: "92035"
+    - department: "direction"
+      role: "Staging"
       name: "Reginald Denham"
       person_id: "92035"
     - department: "design"
       role: "scenic designer"
       name: "Robert O'Hearn"
       person_id: "94613"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert O'Hearn"
+      person_id: "94613"
   producers:
     - role: "producer"
+      name: "Diana Greene"
+      person_id: "23279"
+    - role: "Producer"
+      name: "Kenneth Banghart"
+      person_id: "pbp-kennethbanghart"
+    - role: "Producer"
       name: "Diana Greene"
       person_id: "23279"
   crew: []
@@ -157,6 +182,7 @@ sources:
 | --- | --- |
 | Opened | 1953-04-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-04-25 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -176,6 +202,7 @@ No pre-Broadway engagement recorded.
 | Elsa Ashley | Constance Bennett |
 | Mrs. Ashley | Evelyn Varden |
 | Phyllis Lundgren | Julianne Boyd |
+| Phyllis Lundgren | Marjorie Peterson |
 | Tony Poole | Herbert Evers |
 | Val Corbett | Edmon Ryan |
 
@@ -185,28 +212,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Jay Chernis |
 | composer | Jay Chernis |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Robert O'Hearn |
 | scenic designer | Robert O'Hearn |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Diana Greene, Kenneth Banghart |
 | producer | Diana Greene |
 
 ## Stage Crew
@@ -221,6 +256,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Batson |
 | playwright | George Batson |
 
 ## Box Office

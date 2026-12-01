@@ -150,6 +150,10 @@ people:
       role: "director"
       name: "Aaron Frankel"
       person_id: "471"
+    - department: "direction"
+      role: "Director"
+      name: "Aaron Frankel"
+      person_id: "471"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -158,14 +162,38 @@ people:
       role: "costume designer"
       name: "Frank Thompson"
       person_id: "36014"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Thompson"
+      person_id: "36014"
   producers:
     - role: "producer"
       name: "Selma Tamber"
       person_id: "99254"
+    - role: "Producer"
+      name: "Selma Tamber"
+      person_id: "99254"
+    - role: "Producer"
+      name: "Martin H Poll"
+      person_id: "75267"
   crew:
     - role: "production stage manager"
       name: "Burry Fredrik"
       person_id: "13535"
+    - role: "Production Stage Manager"
+      name: "Burry Fredrik"
+      person_id: "13535"
+    - role: "Stage Manager"
+      name: "Richard Merrell"
+      person_id: "pbp-richardmerrell"
   orchestra: []
   replacements: []
 box_office:
@@ -229,6 +257,7 @@ sources:
 | --- | --- |
 | Opened | 1960-04-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-04-07 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -267,6 +296,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -275,12 +308,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Aaron Frankel |
 | director | Aaron Frankel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Lighting Design | William and Jean Eckart |
+| Scenic Design | William and Jean Eckart |
 | costume designer | Frank Thompson |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -288,6 +325,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Dorothy Ross |
+| Producer | Martin H Poll, Selma Tamber |
 | press representative | Dorothy Ross |
 | producer | Selma Tamber |
 
@@ -295,6 +334,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Burry Fredrik |
+| Stage Manager | Richard Merrell |
 | production stage manager | Burry Fredrik |
 
 ## Orchestra
@@ -305,6 +346,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Panetta |
 | playwright | George Panetta |
 
 ## Box Office

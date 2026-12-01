@@ -380,6 +380,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Policeman"
+      performer: "Duke McHale"
+      person_id: "pbp-dukemchale"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Barker; Mr. Mapleton"
+      performer: "Johnny Stearns"
+      person_id: "58974"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -404,12 +418,44 @@ people:
       role: "musical director"
       name: "Will Irwin"
       person_id: "109984"
+    - department: "music"
+      role: "Musical Director"
+      name: "Will Irwin"
+      person_id: "109984"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Joe Glover"
+      person_id: "56331"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Walter Paul"
+      person_id: "pbp-walterpaul"
     - department: "direction"
       role: "director"
       name: "Edward Reveaux"
       person_id: "28245"
     - department: "direction"
       role: "choreographer (musical staging)"
+      name: "Jack Donohue"
+      person_id: "50203"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Reveaux"
+      person_id: "28245"
+    - department: "direction"
+      role: "Musical Staging"
       name: "Jack Donohue"
       person_id: "50203"
     - department: "design"
@@ -420,10 +466,32 @@ people:
       role: "costume designer"
       name: "Willa Kim"
       person_id: "110069"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Costume Design from sketches"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
   producers:
     - role: "producer"
       name: "Richard Kollmar"
       person_id: "92886"
+    - role: "Producer"
+      name: "Richard Kollmar"
+      person_id: "92886"
+    - role: "Producer"
+      name: "James W Gardiner"
+      person_id: "52257"
   crew:
     - role: "general stage manager"
       name: "Frank Coletti"
@@ -434,8 +502,25 @@ people:
     - role: "assistant stage manager"
       name: "Jimmy Allen"
       person_id: "55635"
+    - role: "General Stage Manager"
+      name: "Frank Coletti"
+      person_id: "35308"
+    - role: "Stage Manager"
+      name: "George Hunter"
+      person_id: "38918"
+    - role: "Assistant Stage Manager"
+      name: "Jimmy Allen"
+      person_id: "55635"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jeanne Coyne"
+      person_id: "53948"
+      character: "Ensemble; Snake Charmer's Daughter"
+    - role: "Replacement Performer"
+      name: "Ray Arnett"
+      person_id: "91465"
+      character: "Ensemble; Strong Man"
 box_office:
   source: null
   first_week: null
@@ -505,6 +590,7 @@ Are You with It? is an American musical with music by Harry Revel and lyrics by 
 | --- | --- |
 | Opened | 1945-11-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-06-29 |
 | Performances | 266 |
 | Intermissions | 1 |
@@ -525,6 +611,7 @@ No pre-Broadway engagement recorded.
 | 2nd Musician | David Lambert |
 | 3rd Musician | Jerry Duane |
 | 4th Musician | Jerry Packer |
+| A Barker; Mr. Mapleton | Johnny Stearns |
 | Balloon Seller | Mildred Jocelyn |
 | Bartender | Lou Wills Jr. |
 | Bunny La Fleur | Dolores Gray |
@@ -564,6 +651,7 @@ No pre-Broadway engagement recorded.
 | Office Boy | Hal Hunter |
 | Olive | Olive Shaver |
 | Policeman | Mchale |
+| Policeman | Duke McHale |
 | Richard | Richard Shaver |
 | Sally Swivelhips | Diane Adrian |
 | Snake Charmer's Daughter | Jane Deering |
@@ -577,10 +665,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble; Snake Charmer's Daughter | Jeanne Coyne | Replacement Performer |
+| Ensemble; Strong Man | Ray Arnett | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Don Walker, Hans Spialek, Joe Glover, Ted Royal, Walter Paul |
+| Musical Director | Will Irwin |
 | composer | Harry Revel |
 | lyricist | Arnold B Horwitt |
 | music arranger | H Clay Warnick |
@@ -591,6 +688,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Reveaux |
+| Musical Staging | Jack Donohue |
 | choreographer (musical staging) | Jack Donohue |
 | director | Edward Reveaux |
 
@@ -598,6 +697,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Willa Kim |
+| Costume Design from sketches | Raoul Pène+Du+Bois |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | costume designer | Willa Kim |
 | lighting designer | George Jenkins |
 
@@ -605,6 +708,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Leo Rose |
+| Press Representative | Bernard Simon, Dorothy Ross |
+| Producer | James W Gardiner, Richard Kollmar |
 | general manager | Leo Rose |
 | press representative | Bernard Simon |
 | producer | Richard Kollmar |
@@ -613,6 +719,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jimmy Allen |
+| General Stage Manager | Frank Coletti |
+| Stage Manager | George Hunter |
 | assistant stage manager | Jimmy Allen |
 | general stage manager | Frank Coletti |
 | stage manager | George Hunter |
@@ -625,6 +734,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the novel "Slightly Perfect" | George Malcolm-Smith |
+| Book | George Balzer, Sam Perrin |
+| Lyrics | Arnold B Horwitt |
+| Music | Harry Revel |
+| Music Arrangements | H Clay Warnick |
+| Musical Contractor | Murray Shusterman |
 | bookwriter | Sam Perrin |
 | music contractor | Murray Shusterman |
 | theatre owner / operator | The Shubert Organization |

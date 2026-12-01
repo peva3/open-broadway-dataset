@@ -129,8 +129,16 @@ people:
       role: "composer (incidental music)"
       name: "Marc Blitzstein"
       person_id: "71981"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Marc Blitzstein"
+      person_id: "71981"
     - department: "direction"
       role: "director"
+      name: "Lillian Hellman"
+      person_id: "67412"
+    - department: "direction"
+      role: "Director"
       name: "Lillian Hellman"
       person_id: "67412"
     - department: "design"
@@ -141,8 +149,23 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew: []
@@ -243,6 +266,7 @@ Another Part of the Forest is a 1946 play by Lillian Hellman, a prequel to her 1
 | --- | --- |
 | Opened | 1946-11-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-04-26 |
 | Performances | 182 |
 | Intermissions | 0 |
@@ -278,22 +302,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Marc Blitzstein |
 | composer (incidental music) | Marc Blitzstein |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Lillian Hellman |
 | director | Lillian Hellman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Lucinda Ballard |
 | scenic designer | Jo Mielziner |
 
@@ -301,6 +334,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Kermit Bloomgarden |
 | producer | Kermit Bloomgarden |
 
 ## Stage Crew
@@ -315,6 +349,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lillian Hellman |
 | playwright | Lillian Hellman |
 
 ## Box Office

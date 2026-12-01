@@ -13,13 +13,13 @@ dates:
   opening: "2011-04-24"
   closing: "2011-06-26"
 counts:
-  previews: null
-  performances: 0
+  previews: 28
+  performances: 73
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2011-04-24"
       end: "2011-06-26"
@@ -128,7 +128,77 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "A Bellhop"
+      performer: "Freddy Arsenault"
+      person_id: "36766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Third Bellhop; Barber"
+      performer: "Bill Christ"
+      person_id: "11077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen, a maid"
+      performer: "Jennifer Regan"
+      person_id: "54589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Bellhop; Bootblack"
+      performer: "Danny Rutigliano"
+      person_id: "21201"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Billie Dawn"
+      performer: "Liv Rooth"
+      person_id: "68116"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Brock"
+      performer: "Bill Christ"
+      person_id: "11077"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul Verrall"
+      performer: "Freddy Arsenault"
+      person_id: "36766"
+      covers: null
+      start: null
+      end: null
+    - character: "Assistant Manager; Barber; Bellhops; Bootblack; Ed Devery"
+      performer: "Robert Emmet Lunney"
+      person_id: "94057"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie Brock"
+      performer: "Danny Rutigliano"
+      person_id: "21201"
+      covers: null
+      start: null
+      end: null
+    - character: "Senator Norval Hedges"
+      performer: "Andrew Weems"
+      person_id: "4820"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Hedges"
+      performer: "Jennifer Regan"
+      person_id: "54589"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -144,6 +214,22 @@ people:
       role: "fight director"
       name: "J David Brimmer"
       person_id: "49359"
+    - department: "direction"
+      role: "Director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Alexander Greenfield"
+      person_id: "2630"
+    - department: "direction"
+      role: "Fight Director"
+      name: "J David Brimmer"
+      person_id: "49359"
+    - department: "direction"
+      role: "Assistant Fight Director"
+      name: "Turner Smith"
+      person_id: "pbp-turnersmith"
     - department: "design"
       role: "costume designer"
       name: "Catherine Zuber"
@@ -180,6 +266,54 @@ people:
       role: "hair and wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Hair/Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Nicole Moody"
+      person_id: "84789"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jake DeGroot"
+      person_id: "51086"
   producers:
     - role: "producer (in association with)"
       name: "Peter J Puleo"
@@ -190,6 +324,30 @@ people:
     - role: "associate producer"
       name: "Robert S Basso"
       person_id: "94767"
+    - role: "Producer"
+      name: "Philip Morgaman"
+      person_id: "89800"
+    - role: "Producer"
+      name: "Anne Caruso"
+      person_id: "pbp-annecaruso"
+    - role: "Producer"
+      name: "Vincent Caruso"
+      person_id: "pbp-vincentcaruso"
+    - role: "Producer"
+      name: "Frankie Grande"
+      person_id: "pbp-frankiegrande"
+    - role: "Producer"
+      name: "James P. MacGilvray"
+      person_id: "pbp-jamespmacgilvray"
+    - role: "Producer"
+      name: "Brian Kapetanis"
+      person_id: "pbp-briankapetanis"
+    - role: "Producer"
+      name: "Robert S Basso"
+      person_id: "94767"
+    - role: "Associate Producer"
+      name: "Peter J Puleo"
+      person_id: "89243"
   crew:
     - role: "stage manager"
       name: "Jason Hindelang"
@@ -197,8 +355,18 @@ people:
     - role: "production stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
+    - role: "Production Stage Manager"
+      name: "Tripp Phillips"
+      person_id: "106182"
+    - role: "Stage Manager"
+      name: "Jason Hindelang"
+      person_id: "53129"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Chris Barnes"
+      person_id: "pbp-chrisbarnes"
+      character: "Assistant Manager; Barber; Bellhops; Bootblack; Ed Devery"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-04-03"
@@ -322,10 +490,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -352,7 +518,7 @@ sources:
 
 # Born Yesterday
 
-*Revival play · opened 24 April 2011 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 24 April 2011 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -365,11 +531,12 @@ a successful 1950 film of the same name.
 | --- | --- |
 | Opened | 2011-04-24 |
 | Previewed from | 2011-03-31 |
+| Previews | 28 |
 | Closed | 2011-06-26 |
-| Performances | unknown |
+| Performances | 73 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -380,7 +547,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Bellhop | Freddy Arsenault |
+| A Third Bellhop; Barber | Bill Christ |
 | Another Bellhop | Freddy Arsenault |
+| Another Bellhop; Bootblack | Danny Rutigliano |
 | Assistant Manager | Andrew Weems |
 | Barber | Bill Christ |
 | Barber | Robert Emmet Lunney |
@@ -390,6 +560,7 @@ No pre-Broadway engagement recorded.
 | Eddie Brock | Michael McGrath |
 | Harry Brock | Jim Belushi |
 | Helen | Jennifer Regan |
+| Helen, a maid | Jennifer Regan |
 | Manicurist | Liv Rooth |
 | Mrs. Hedges | Patricia Hodges |
 | Paul Verrall | Robert Sean Leonard |
@@ -399,7 +570,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Assistant Manager; Barber; Bellhops; Bootblack; Ed Devery | Robert Emmet Lunney | Understudy/Swing |
+| Billie Dawn | Liv Rooth | Understudy/Swing |
+| Eddie Brock | Danny Rutigliano | Understudy/Swing |
+| Harry Brock | Bill Christ | Understudy/Swing |
+| Mrs. Hedges | Jennifer Regan | Understudy/Swing |
+| Paul Verrall | Freddy Arsenault | Understudy/Swing |
+| Senator Norval Hedges | Andrew Weems | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Assistant Manager; Barber; Bellhops; Bootblack; Ed Devery | Chris Barnes | Replacement Performer |
 
 ## Music
 
@@ -409,6 +594,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Alexander Greenfield |
+| Assistant Fight Director | Turner Smith |
+| Director | Doug Hughes |
+| Fight Director | J David Brimmer |
 | assistant director | Alexander Greenfield |
 | director | Doug Hughes |
 | fight director | J David Brimmer |
@@ -417,6 +606,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Nicole Moody, Patrick Bevilacqua, Ryan Park |
+| Assistant Lighting Designer | Jake DeGroot |
+| Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Designer | David Sanderson |
+| Costume Design | Catherine Zuber |
+| Hair/Wig Design | Tom Watson |
+| Lighting Design | Peter Kaczorowski |
+| Make-Up Design | Ashley Ryan |
+| Scenic Design | John Lee Beatty |
+| Sound Design | David Van+Tieghem |
 | assistant costume designer | Ryan Park |
 | assistant lighting designer | Jake DeGroot |
 | associate scenic designer | Kacie Hultgren |
@@ -431,6 +630,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Peter J Puleo |
+| Casting | Jack Bowdan, Jay Binder |
+| Company Manager | Brig Berney |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing Services | Type A Marketing |
+| Press Representative | Billy Zavelson, Danielle McGarry, Don Summa, Richard Kornberg |
+| Producer | Anne Caruso, Brian Kapetanis, Frankie Grande, James P. MacGilvray, Philip Morgaman, Robert S Basso, Vincent Caruso |
 | advertising | Inc. Serino Coyne |
 | associate producer | Robert S Basso |
 | casting | Jay Binder |
@@ -446,6 +653,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Tripp Phillips |
+| Stage Manager | Jason Hindelang |
 | production stage manager | Tripp Phillips |
 | stage manager | Jason Hindelang |
 
@@ -457,6 +666,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Photography | Joan Marcus |
+| Fight Captain | Freddy Arsenault |
+| General Management | RichardsCliman Inc |
+| Original Music | David Van+Tieghem |
+| Photographer | Carol Rosegg |
+| Playwright | Garson Kanin |
+| Production Staff | Actors' Equity Association |
+| Technical Supervisor | Larry Morley |
 | fight captain | Fred Arsenault |
 | playwright | Garson Kanin |
 | production photographer | Joan Marcus |
@@ -501,12 +718,9 @@ An uncouth, corrupt rich junk dealer, Harry Brock, brings his showgirl mistress 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

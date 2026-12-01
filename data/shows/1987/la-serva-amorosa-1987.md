@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1987-10-17"
-  closing: null
+  closing: "1987-10-31"
 counts:
   previews: null
   performances: 3
@@ -22,7 +22,7 @@ venues:
     - name: "Mark Hellinger Theatre"
       city: "New York"
       start: "1987-10-17"
-      end: null
+      end: "1987-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -38,6 +38,10 @@ people:
       role: "director"
       name: "Luca Ronconi"
       person_id: "69733"
+    - department: "direction"
+      role: "Director"
+      name: "Luca Ronconi"
+      person_id: "69733"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -45,6 +49,15 @@ people:
     - role: "producer"
       name: "Italian Cultural Institute"
       person_id: "49074"
+    - role: "Producer"
+      name: "Consul General of Italy"
+      person_id: "pbp-consulgeneralofitaly"
+    - role: "Producer"
+      name: "Italian Cultural Institute"
+      person_id: "49074"
+    - role: "Original Producer"
+      name: "Audac-Umbria"
+      person_id: "pbp-audacumbria"
   crew: []
   orchestra: []
   replacements: []
@@ -82,7 +95,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -113,12 +125,13 @@ sources:
 | --- | --- |
 | Opened | 1987-10-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1987-10-31 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mark Hellinger Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -132,6 +145,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -140,6 +157,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Luca Ronconi |
 | director | Luca Ronconi |
 
 ## Design
@@ -150,6 +168,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer | Audac-Umbria |
+| Producer | Consul General of Italy, Italian Cultural Institute |
 | producer | Italian Cultural Institute |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -165,6 +185,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Carlo Goldoni |
 | playwright | Carlo Goldoni |
 
 ## Box Office
@@ -185,7 +206,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

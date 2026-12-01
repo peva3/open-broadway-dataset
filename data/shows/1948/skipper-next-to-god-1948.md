@@ -198,6 +198,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Robert Brown"
+      person_id: "93808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nola Chilton"
+      person_id: "85131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meyer"
+      performer: "John C Becher"
+      person_id: "57013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passenger"
+      performer: "Joseph Bernard"
+      person_id: "59422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harry Hess"
+      person_id: "44047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willemse"
+      performer: "Simon Oakland"
+      person_id: "100295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passenger"
+      performer: "Edwin Ross Jr."
+      person_id: "28573"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,14 +255,28 @@ people:
       role: "director"
       name: "Lee Strasberg"
       person_id: "65741"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Strasberg"
+      person_id: "65741"
     - department: "design"
       role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Scenic Design"
       name: "Boris Aronson"
       person_id: "12475"
   producers:
     - role: "producer"
       name: "Blevins Davis"
       person_id: "11894"
+    - role: "Producer"
+      name: "Blevins Davis"
+      person_id: "11894"
+    - role: "Producer"
+      name: "The Experimental Theatre, Inc."
+      person_id: "pbp-theexperimentaltheatreinc"
   crew:
     - role: "assistant stage manager"
       name: "Abe Newborn"
@@ -221,6 +284,15 @@ people:
     - role: "stage manager"
       name: "Harry Davis"
       person_id: "43893"
+    - role: "Assistant Stage Manager"
+      name: "Abe Newborn"
+      person_id: "568"
+    - role: "Stage Manager"
+      name: "Harry Davis"
+      person_id: "43893"
+    - role: "Assistant Stage Manager"
+      name: "Sally Dwight"
+      person_id: "pbp-sallydwight"
   orchestra: []
   replacements: []
 box_office:
@@ -293,6 +365,7 @@ Cheryl Crawford then sponsored the play in Manhattan in early January 1948 as a 
 | --- | --- |
 | Opened | 1948-01-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-03-27 |
 | Performances | 93 |
 | Intermissions | 0 |
@@ -315,14 +388,17 @@ No pre-Broadway engagement recorded.
 | Henky | Robert White |
 | Joris Kuiper | John Garfield |
 | Meyer | John Becher |
+| Meyer | John C Becher |
 | Officer of South American Military Police | Carmen Costi |
 | Passenger | Bill Lazarus |
 | Passenger | Edwin Ross |
+| Passenger | Edwin Ross Jr. |
 | Passenger | Florence Aquino |
 | Passenger | Frances Gaar |
 | Passenger | Allan Frank |
 | Passenger | Joe Bernard |
 | Passenger | John Marley |
+| Passenger | Joseph Bernard |
 | Passenger | Nola Chilton |
 | Passenger | Paul Wilson |
 | Passenger | Ruth K Hill |
@@ -331,13 +407,21 @@ No pre-Broadway engagement recorded.
 | Second Jew | Peter Kass |
 | South American Consul | Wallace Acton |
 | The Clergyman | Harry Irvine |
+| Unnamed role | Harry Hess |
+| Unnamed role | Nola Chilton |
+| Unnamed role | Robert Brown |
 | Willemse | Si Oakland |
+| Willemse | Simon Oakland |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -347,18 +431,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lee Strasberg |
 | director | Lee Strasberg |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Company Manager | Harold Kusell |
+| Company Press Agent | Dick Williams |
+| General Manager | Theron Bamberger |
+| General Press Agent | Bill Doll |
+| Producer | Blevins Davis, The Experimental Theatre, Inc. |
 | advertising representative | Fred Golden |
 | company manager | Harold Kusell |
 | general manager | Theron Bamberger |
@@ -368,6 +460,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Abe Newborn, Sally Dwight |
+| Stage Manager | Harry Davis |
 | assistant stage manager | Abe Newborn |
 | stage manager | Harry Davis |
 
@@ -379,6 +473,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Chants And Cantoral Selections | Abe Newborn |
+| Costume Supervisor | Paul Du+Pont |
+| Production Supervisor | Cheryl Crawford |
+| Writer | Jan De+Hartog |
 | costume supervisor | Paul Du+Pont |
 | playwright | Jan De+Hartog |
 | production supervisor | Cheryl Crawford |

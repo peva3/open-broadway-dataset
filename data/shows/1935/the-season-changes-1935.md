@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-12-23"
-  closing: null
+  closing: "1935-12-31"
 counts:
   previews: null
   performances: 8
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1935-12-23"
-      end: null
+      end: "1935-12-31"
       note: null
   pre_broadway:
     flagged: false
@@ -94,11 +94,22 @@ people:
       role: "director (staging)"
       name: "Robert Milton"
       person_id: "94552"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Milton"
+      person_id: "94552"
     - department: "design"
       role: "scenic designer"
       name: "Gretl Urban"
       person_id: "42102"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Gretl Urban"
+      person_id: "42102"
+  producers:
+    - role: "Producer"
+      name: "Robert Milton"
+      person_id: "94552"
   crew: []
   orchestra: []
   replacements: []
@@ -135,7 +146,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -157,7 +167,7 @@ sources:
 
 # The Season Changes
 
-*Original play · opened 23 December 1935 at the Booth Theatre (Broadway), New York*
+*Original play · opened 23 December 1935 at the Booth Theatre, New York*
 
 ## Run
 
@@ -165,12 +175,13 @@ sources:
 | --- | --- |
 | Opened | 1935-12-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-12-31 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -195,6 +206,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -203,17 +218,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Milton |
 | director (staging) | Robert Milton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Gretl Urban |
 | scenic designer | Gretl Urban |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Robert Milton |
 
 ## Stage Crew
 
@@ -227,6 +246,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Richman |
 | playwright | Arthur Richman |
 
 ## Box Office
@@ -247,7 +267,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

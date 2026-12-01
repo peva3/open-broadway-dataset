@@ -226,12 +226,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Henry Brougham"
+      performer: "Wesley Addy"
+      person_id: "109740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward, Duke of Kent"
+      performer: "Robert Goodier"
+      person_id: "94161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Regent's Dresser"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Tyrone Guthrie"
+      person_id: "106367"
+    - department: "direction"
+      role: "Director"
       name: "Tyrone Guthrie"
       person_id: "106367"
     - department: "design"
@@ -242,6 +267,22 @@ people:
       role: "hair designer"
       name: "Ernest Adler"
       person_id: "31438"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -249,10 +290,22 @@ people:
     - role: "producer"
       name: "Alexander H Cohen"
       person_id: "2633"
+    - role: "Producer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
   crew:
     - role: "stage manager"
       name: "Rex Partington"
       person_id: "92330"
+    - role: "Stage Manager"
+      name: "Rex Partington"
+      person_id: "92330"
+    - role: "Stage Manager"
+      name: "Jon Wiley"
+      person_id: "59076"
   orchestra:
     - instrument: "harpsicord"
       performer: "Abba Bogin"
@@ -269,6 +322,22 @@ people:
     - instrument: "cello"
       performer: "Madeline Foley"
       person_id: "71312"
+      chair: null
+    - instrument: "Cello"
+      performer: "Madeline Foley"
+      person_id: "71312"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Emory Davis"
+      person_id: "30988"
+      chair: null
+    - instrument: "Harpsichord"
+      performer: "Abba Bogin"
+      person_id: "513"
+      chair: null
+    - instrument: "Violin"
+      performer: "Isidor Lateiner"
+      person_id: "49027"
       chair: null
   replacements: []
 box_office:
@@ -301,7 +370,7 @@ awards:
     result: "won"
     recipient: "Motley"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-motley"
     productions:
       - "The First Gentleman"
     production_ids:
@@ -316,7 +385,7 @@ awards:
     result: "nominated"
     recipient: "Motley"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-motley"
     productions:
       - "Look Back in Anger"
       - "Look Homeward, Angel"
@@ -380,6 +449,7 @@ Its West End run lasted for 553 performances between 18 July 1945 and 16 Novembe
 | --- | --- |
 | Opened | 1957-04-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-05-18 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -398,6 +468,7 @@ No pre-Broadway engagement recorded.
 | Caroline, Princess of Wales | Isobel Elsom |
 | Charlotte, Queen of England | Maud Scheerer |
 | Edward, Duke of Kent | Wesley Addy |
+| Edward, Duke of Kent | Robert Goodier |
 | Footman | Curt Lowens |
 | Footman | Dario Barri |
 | Footman | Edmund Roney |
@@ -410,9 +481,11 @@ No pre-Broadway engagement recorded.
 | Guest | Sally Kemp |
 | Lady Conyngham | Helen Burns |
 | Miss Cornelia Knight | Dorothy Sands |
+| Mr. Henry Brougham | Wesley Addy |
 | Mrs. Griffths | Ludi Claire |
 | Prince Leopold | Peter Donat |
 | Prince Regent's Dresser | Le Roi Operti |
+| Prince Regent's Dresser | LeRoi Operti |
 | Princess Augusta | Meg Wyllie |
 | Princess Charlotte | Inga Swenson |
 | Princess Elizabeth | Frances Greet |
@@ -430,6 +503,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -438,12 +515,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tyrone Guthrie |
 | director | Tyrone Guthrie |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Hair Design | Ernest Adler |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | hair designer | Ernest Adler |
 
@@ -451,6 +533,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Robert Alex Baron |
+| Press Representative | BJ Westman, David Powers |
+| Producer | Alexander H Cohen, Ralph Alswang |
 | press representative | Harvey B Sabinson |
 | producer | Alexander H Cohen |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -459,12 +544,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Jon Wiley, Rex Partington |
 | stage manager | Rex Partington |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Cello | Madeline Foley |
+| Clarinet | Emory Davis |
+| Harpsichord | Abba Bogin |
+| Violin | Isidor Lateiner |
 | cello | Madeline Foley |
 | clarinet | Emory Davis |
 | harpsicord | Abba Bogin |
@@ -474,6 +564,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Arthur C. Twitchell, Jr. |
+| Writer | Norman Ginsbury |
 | playwright | Norman Ginsbury |
 
 ## Box Office

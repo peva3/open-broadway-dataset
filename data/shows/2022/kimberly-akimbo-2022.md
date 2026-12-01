@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2022-10-12"
   opening: "2022-11-09"
   closing: "2024-04-28"
 counts:
@@ -29,15 +29,287 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Kimberly"
+      performer: "Victoria Clark"
+      person_id: "107276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Seth"
+      performer: "Justin Cooley"
+      person_id: "pbp-justincooley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy"
+      performer: "Steven Boyer"
+      person_id: "101630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pattie"
+      performer: "Alli Mauzey"
+      person_id: "3842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debra"
+      performer: "Bonnie Milligan"
+      person_id: "12437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delia"
+      performer: "Olivia Elease Hardy"
+      person_id: "pbp-oliviaeleasehardy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin"
+      performer: "Fernell Hogan"
+      person_id: "pbp-fernellhogan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aaron"
+      performer: "Michael Iskander"
+      person_id: "pbp-michaeliskander"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teresa"
+      performer: "Nina White"
+      person_id: "pbp-ninawhite"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Buddy"
+      performer: "Jim Hogan"
+      person_id: "pbp-jimhogan"
+      covers: null
+      start: null
+      end: null
+    - character: "Pattie; Debra"
+      performer: "Betsy Morgan"
+      person_id: "10399"
+      covers: null
+      start: null
+      end: null
+    - character: "Delia; Teresa"
+      performer: "Skye Alyssa Friedman"
+      person_id: "pbp-skyealyssafriedman"
+      covers: null
+      start: null
+      end: null
+    - character: "Seth; Aaron; Martin"
+      performer: "Miguel Gil"
+      person_id: "pbp-miguelgil"
+      covers: null
+      start: null
+      end: null
+    - character: "Seth; Aaron; Martin"
+      performer: "Alex Vinh"
+      person_id: "pbp-alexvinh"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
-  orchestra: []
-  replacements: []
+  creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Chris Fenwick"
+      person_id: "17703"
+    - department: "music"
+      role: "Music Director"
+      name: "Chris Fenwick"
+      person_id: "17703"
+    - department: "music"
+      role: "Orchestrations"
+      name: "John Clancy"
+      person_id: "57126"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Macy Schmidt"
+      person_id: "pbp-macyschmidt"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Brian Ge"
+      person_id: "pbp-briange"
+    - department: "direction"
+      role: "Director"
+      name: "Jessica Stone"
+      person_id: "55205"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Danny Mefford"
+      person_id: "21194"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Ryan Emmons"
+      person_id: "97530"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Brittney Griffin"
+      person_id: "pbp-brittneygriffin"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeanette Oi-Suk Yew"
+      person_id: "pbp-jeanetteoisukyew"
+    - department: "design"
+      role: "Sound Design"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Wig, Hair, and Make-Up Design"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Teresa L. Williams"
+      person_id: "pbp-teresalwilliams"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Michelle Ridley"
+      person_id: "79447"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jessica Creager"
+      person_id: "pbp-jessicacreager"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Kirk Fitzgerald"
+      person_id: "pbp-kirkfitzgerald"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Alex deNevers"
+      person_id: "pbp-alexdenevers"
+    - department: "design"
+      role: "Associate Video Designer"
+      name: "Stefania Bulbarella"
+      person_id: "pbp-stefaniabulbarella"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Isabella Curry"
+      person_id: "pbp-isabellacurry"
+    - department: "design"
+      role: "Associate Hair and Makeup Designer"
+      name: "Tony Lauro"
+      person_id: "pbp-tonylauro"
+  producers:
+    - role: "Producer"
+      name: "David Stone"
+      person_id: "22321"
+    - role: "Producer"
+      name: "Atlantic Theater Company"
+      person_id: "pbp-atlantictheatercompany"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "LaChanze"
+      person_id: "64465"
+    - role: "Producer"
+      name: "John Gore"
+      person_id: "pbp-johngore"
+    - role: "Producer"
+      name: "Patrick Catullo"
+      person_id: "pbp-patrickcatullo"
+    - role: "Producer"
+      name: "Aaron Glick"
+      person_id: "pbp-aaronglick"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Arabella Powell"
+      person_id: "6431"
+    - role: "Stage Manager"
+      name: "Mario-Mars Wolfe"
+      person_id: "pbp-mariomarswolfe"
+    - role: "Assistant Stage Manager"
+      name: "Kate Wellhofer"
+      person_id: "pbp-katewellhofer"
+    - role: "Production Props Supervisor"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
+    - role: "Stage Manager"
+      name: "Dana Williams"
+      person_id: "20823"
+    - role: "Stage Manager"
+      name: "Benjamin E.C. Pfister"
+      person_id: "pbp-benjaminecpfister"
+  orchestra:
+    - instrument: "Keyboard 1"
+      performer: "Chris Fenwick"
+      person_id: "17703"
+      chair: null
+    - instrument: "Drums"
+      performer: "Shannon Ford"
+      person_id: "99491"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Brian Ge"
+      person_id: "pbp-briange"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Andrew Zinsmeister"
+      person_id: "pbp-andrewzinsmeister"
+      chair: null
+    - instrument: "Cello"
+      performer: "Clara Kennedy"
+      person_id: "pbp-clarakennedy"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jeff Allen"
+      person_id: "pbp-jeffallen"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Mateo Lizcano"
+      person_id: "pbp-mateolizcano"
+      character: "Aaron; Martin"
+    - role: "Replacement Performer"
+      name: "Darron Hayes"
+      person_id: "pbp-darronhayes"
+      character: "Aaron; Martin; Seth"
+    - role: "Replacement Performer"
+      name: "A.J. Holmes"
+      person_id: "pbp-ajholmes"
+      character: "Buddy; Buddy"
+    - role: "Replacement Performer"
+      name: "Sabrina Shah"
+      person_id: "pbp-sabrinashah"
+      character: "Delia; Teresa"
+    - role: "Replacement Performer"
+      name: "Valerie Wright"
+      person_id: "106637"
+      character: "Kimberly"
+    - role: "Replacement Performer"
+      name: "Colleen Fitzpatrick"
+      person_id: "19355"
+      character: "Kimberly"
+    - role: "Replacement Performer"
+      name: "Emily Koch"
+      person_id: "pbp-emilykoch"
+      character: "Pattie; Debra"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-10-16"
@@ -518,7 +790,7 @@ awards:
     result: "won"
     recipient: "Victoria Clark"
     recipient_type: "person"
-    person_id: null
+    person_id: "107276"
     productions:
       - "Kimberly Akimbo"
     production_ids:
@@ -533,7 +805,7 @@ awards:
     result: "nominated"
     recipient: "Justin Cooley"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-justincooley"
     productions:
       - "Kimberly Akimbo"
     production_ids:
@@ -548,7 +820,7 @@ awards:
     result: "won"
     recipient: "Bonnie Milligan"
     recipient_type: "person"
-    person_id: null
+    person_id: "12437"
     productions:
       - "Kimberly Akimbo"
     production_ids:
@@ -563,7 +835,7 @@ awards:
     result: "nominated"
     recipient: "Jessica Stone"
     recipient_type: "person"
-    person_id: null
+    person_id: "55205"
     productions:
       - "Kimberly Akimbo"
     production_ids:
@@ -578,7 +850,7 @@ awards:
     result: "nominated"
     recipient: "John Clancy"
     recipient_type: "person"
-    person_id: null
+    person_id: "57126"
     productions:
       - "Kimberly Akimbo"
     production_ids:
@@ -592,17 +864,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -631,7 +896,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2022-11-09 |
-| Previewed from | — |
+| Previewed from | 2022-10-12 |
+| Previews | unknown |
 | Closed | 2024-04-28 |
 | Performances | 612 |
 | Intermissions | unknown |
@@ -645,39 +911,130 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Aaron | Michael Iskander |
+| Buddy | Steven Boyer |
+| Debra | Bonnie Milligan |
+| Delia | Olivia Elease Hardy |
+| Kimberly | Victoria Clark |
+| Martin | Fernell Hogan |
+| Pattie | Alli Mauzey |
+| Seth | Justin Cooley |
+| Teresa | Nina White |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Buddy | Jim Hogan | Understudy/Swing |
+| Delia; Teresa | Skye Alyssa Friedman | Understudy/Swing |
+| Pattie; Debra | Betsy Morgan | Understudy/Swing |
+| Seth; Aaron; Martin | Alex Vinh | Understudy/Swing |
+| Seth; Aaron; Martin | Miguel Gil | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aaron; Martin | Mateo Lizcano | Replacement Performer |
+| Aaron; Martin; Seth | Darron Hayes | Replacement Performer |
+| Buddy; Buddy | A.J. Holmes | Replacement Performer |
+| Delia; Teresa | Sabrina Shah | Replacement Performer |
+| Kimberly | Valerie Wright | Replacement Performer |
+| Kimberly | Colleen Fitzpatrick | Replacement Performer |
+| Pattie; Debra | Emily Koch | Replacement Performer |
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Orchestrations | Macy Schmidt |
+| Associate Music Director | Brian Ge |
+| Conductor | Chris Fenwick |
+| Music Director | Chris Fenwick |
+| Orchestrations | John Clancy |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Choreographer | Brittney Griffin |
+| Associate Director | Ryan Emmons |
+| Choreographer | Danny Mefford |
+| Director | Jessica Stone |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Lighting Designer | Alex deNevers |
+| Associate Costume Designer | Michelle Ridley |
+| Associate Hair and Makeup Designer | Tony Lauro |
+| Associate Lighting Designer | Jessica Creager, Kirk Fitzgerald |
+| Associate Scenic Designer | Teresa L. Williams |
+| Associate Sound Designer | Isabella Curry |
+| Associate Video Designer | Stefania Bulbarella |
+| Costume Design | Sarah Laux |
+| Lighting Design | Jeanette Oi-Suk Yew |
+| Scenic Design | David Zinn |
+| Sound Design | Kai Harada |
+| Wig, Hair, and Make-Up Design | J Jared Janas |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Assistant Company Manager | Anna Elisabeth Wheeler, Bria Woodyard |
+| Associate General Manager | Rachel Kaufman |
+| Casting | Craig Burns, The Telsey Office |
+| Company Manager | Tyler Siems |
+| General Press Representative | Polk &amp; Co. |
+| Online Marketing | Situation Interactive |
+| Press Representative | Emma Bird, Kathryn Weakland, Lauren Duffy, Matt Polk, Tom D'Ambrosio |
+| Producer | Aaron Glick, Atlantic Theater Company, David Stone, James L Nederlander, John Gore, LaChanze, Patrick Catullo |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Kate Wellhofer |
+| Production Props Supervisor | Ray Wetmore |
+| Production Stage Manager | Arabella Powell |
+| Stage Manager | Benjamin E.C. Pfister, Dana Williams, Mario-Mars Wolfe |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Jeff Allen |
+| Cello | Clara Kennedy |
+| Drums | Shannon Ford |
+| Guitar | Andrew Zinsmeister |
+| Keyboard 1 | Chris Fenwick |
+| Keyboard 2 | Brian Ge |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Based on the play by | David Lindsay Abaire |
+| Book | David Lindsay Abaire |
+| Electronic Music Design | Billy Jay Stein, Hiro Iida |
+| General Management | 321 Theatrical Management |
+| Intimacy Coordinator | David Anzuelo |
+| Lyrics | David Lindsay Abaire |
+| Music | Jeanine Tesori |
+| Music Coordinator | Antoine Silverman |
+| Music Preparation | Jessie Rosso, JoAnn Kane Music Service, Kyle Brenn, Russell Bartmus |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
+| Reed 1 | Ben Kono, Julie Pacheco |
+| Reed 2 | Greg Riley |
+| Video Design | Lucy Mackinnon |
 
 ## Box Office
 
@@ -723,18 +1080,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

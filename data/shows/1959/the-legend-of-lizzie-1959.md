@@ -18,7 +18,12 @@ counts:
   intermissions: 0
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "54th Street Theatre"
+      city: "New York"
+      start: "1959-02-09"
+      end: "1959-02-10"
+      note: null
   pre_broadway:
     flagged: false
     engagements: []
@@ -242,7 +247,80 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Stranger"
+      performer: "Mal Throne"
+      person_id: "71734"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Townsperson"
+      performer: "Rod Colbin"
+      person_id: "95254"
+      covers: null
+      start: null
+      end: null
+    - character: "Reverend Phipps"
+      performer: "Richard Durham"
+      person_id: "92679"
+      covers: null
+      start: null
+      end: null
+    - character: "Townsperson"
+      performer: "Brendan Fay"
+      person_id: "12737"
+      covers: null
+      start: null
+      end: null
+    - character: "Bridget O'Hanlon; Lizzie Borden"
+      performer: "Barbara Lester"
+      person_id: "8291"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Stone; Judge"
+      performer: "Alan MacAteer"
+      person_id: "1870"
+      covers: null
+      start: null
+      end: null
+    - character: "Uncle Morse"
+      performer: "Jock MacGregor"
+      person_id: "56177"
+      covers: null
+      start: null
+      end: null
+    - character: "Matron Keenan; Minnie Jameson; Mrs. Steers"
+      performer: "Ruth Marion"
+      person_id: "97298"
+      covers: null
+      start: null
+      end: null
+    - character: "Abby Borden"
+      performer: "Miriam Phillips"
+      person_id: "80435"
+      covers: null
+      start: null
+      end: null
+    - character: "Assistant D. A. Cooper; Henry Appleton"
+      performer: "Ed Printz"
+      person_id: "26618"
+      covers: null
+      start: null
+      end: null
+    - character: "Clara Buchanan; Emma Borden"
+      performer: "Elsa Raven"
+      person_id: "30262"
+      covers: null
+      start: null
+      end: null
+    - character: "District Attorney Sewell"
+      performer: "Lee Richardson"
+      person_id: "65713"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -250,6 +328,14 @@ people:
       role: "composer (incidental music)"
       name: "Willard Straight"
       person_id: "110129"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Willard Straight"
+      person_id: "110129"
+    - department: "direction"
+      role: "Director"
+      name: "Hartney Arthur"
+      person_id: "pbp-hartneyarthur"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -258,12 +344,35 @@ people:
       role: "lighting designer"
       name: "Lee Watson"
       person_id: "65761"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ballou"
+      person_id: "pbp-ballou"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lee Watson"
+      person_id: "65761"
   producers:
     - role: "producer"
       name: "Nat Stevens"
       person_id: "83754"
+    - role: "Producer"
+      name: "Hartney Arthur"
+      person_id: "pbp-hartneyarthur"
+    - role: "Producer"
+      name: "Nat Stevens"
+      person_id: "83754"
   crew:
     - role: "stage manager"
+      name: "Albert Schoemann"
+      person_id: "2235"
+    - role: "Production Stage Manager"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Stage Manager"
+      name: "Leon Gersten"
+      person_id: "66210"
+    - role: "Stage Manager"
       name: "Albert Schoemann"
       person_id: "2235"
   orchestra: []
@@ -298,7 +407,7 @@ awards:
     result: "nominated"
     recipient: "Ballou"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-ballou"
     productions:
       - "The Legend of Lizzie"
     production_ids:
@@ -312,14 +421,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "theatre-unknown"
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -340,7 +445,7 @@ sources:
 
 # The Legend of Lizzie
 
-*Original play · opened 09 February 1959 at the venue unknown*
+*Original play · opened 09 February 1959 at the 54th Street Theatre, New York*
 
 ## Run
 
@@ -348,11 +453,12 @@ sources:
 | --- | --- |
 | Opened | 1959-02-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-02-10 |
 | Performances | 2 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | unknown |
+| Broadway theatre | 54th Street Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -391,6 +497,7 @@ No pre-Broadway engagement recorded.
 | Officer Mead | Rod Colbin |
 | Reverend Phipps | Lee Richardson |
 | Stranger | M Throne |
+| Stranger | Mal Throne |
 | Townsperson | Barbara Lester |
 | Townsperson | Ruth Marion |
 | Uncle Morse | Frank Tweddell |
@@ -399,22 +506,43 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abby Borden | Miriam Phillips | Understudy/Swing |
+| Assistant D. A. Cooper; Henry Appleton | Ed Printz | Understudy/Swing |
+| Bridget O'Hanlon; Lizzie Borden | Barbara Lester | Understudy/Swing |
+| Clara Buchanan; Emma Borden | Elsa Raven | Understudy/Swing |
+| District Attorney Sewell | Lee Richardson | Understudy/Swing |
+| Dr. Stone; Judge | Alan MacAteer | Understudy/Swing |
+| Matron Keenan; Minnie Jameson; Mrs. Steers | Ruth Marion | Understudy/Swing |
+| Reverend Phipps | Richard Durham | Understudy/Swing |
+| Townsperson | Brendan Fay | Understudy/Swing |
+| Townsperson | Rod Colbin | Understudy/Swing |
+| Uncle Morse | Jock MacGregor | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Willard Straight |
 | composer (incidental music) | Willard Straight |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Hartney Arthur |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Lee Watson |
+| Scenic Design | Ballou |
 | lighting designer | Lee Watson |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -422,6 +550,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Mitchell Brower |
+| Press Representative | Anne Woll, Howard Atlee |
+| Producer | Hartney Arthur, Nat Stevens |
 | company manager | Mitchell Brower |
 | press representative | Anne Woll |
 | producer | Nat Stevens |
@@ -430,6 +561,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bernard Gersten |
+| Stage Manager | Albert Schoemann, Leon Gersten |
 | stage manager | Albert Schoemann |
 
 ## Orchestra
@@ -440,6 +573,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Reginald Lawrence |
 | playwright | Reginald Lawrence |
 
 ## Box Office
@@ -467,15 +601,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `theatre-unknown`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

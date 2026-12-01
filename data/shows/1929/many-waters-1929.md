@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-09-25"
-  closing: null
+  closing: "1930-01-04"
 counts:
   previews: null
   performances: 110
@@ -22,7 +22,7 @@ venues:
     - name: "Maxine Elliott's Theatre"
       city: "New York"
       start: "1929-09-25"
-      end: null
+      end: "1930-01-04"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Nurse; A Woman"
+      performer: "Marie Bruce"
+      person_id: "73365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Man; Captain Bovill; Henry Delauney"
+      performer: "Aubrey Dexter"
+      person_id: "7563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Usher; Godfrey Marvin"
+      performer: "Robert Douglas"
+      person_id: "93994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Old Gentleman; Dr. Sangster; Mr. Clinchpole; Ticket Collector"
+      performer: "Paul Gill"
+      person_id: "87639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Nurse; Typist"
+      performer: "Gwendoline Hill"
+      person_id: "42425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Youth; Philip Sales"
+      performer: "Lawrence Ireland"
+      person_id: "65321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Registrar; A Waiter; Associate"
+      performer: "Harold B Meade"
+      person_id: "43206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Junior Clerk; Mr. Everitt"
+      performer: "Horace Sequiera"
+      person_id: "47302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Registrar; Another Old Gentleman; Dr. Hinchcliffe"
+      performer: "F. B. J. Sharp"
+      person_id: "pbp-fbjsharp"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Compton Schloss; Official Receiver"
+      performer: "Ronald Simpson"
+      person_id: "95811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly Sales; Secretary"
+      performer: "Marjorie St Aubyn"
+      person_id: "74501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mabel Barcaldine; Mabel Wingrove"
+      performer: "Marda Vanne"
+      person_id: "72245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Chairwoman; Doris Rosel"
+      performer: "Margaret Yarde"
+      person_id: "72731"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,8 +255,18 @@ people:
       role: "director (staging)"
       name: "Leon M Lion"
       person_id: "66241"
+    - department: "direction"
+      role: "Staging"
+      name: "Leon M Lion"
+      person_id: "66241"
   producers:
     - role: "producer"
+      name: "Arch Selwyn"
+      person_id: "6442"
+    - role: "Producer"
+      name: "Charles B Cochran"
+      person_id: "15924"
+    - role: "Producer"
       name: "Arch Selwyn"
       person_id: "6442"
   crew: []
@@ -203,7 +304,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -242,12 +342,13 @@ Many Waters is a play by the Irish writer Monckton Hoffe. It was first performed
 | --- | --- |
 | Opened | 1929-09-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-01-04 |
 | Performances | 110 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Maxine Elliott's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -257,20 +358,33 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Chairwoman; Doris Rosel | Margaret Yarde |
 | A Junior Clerk | Horace Sequiera |
+| A Junior Clerk; Mr. Everitt | Horace Sequiera |
 | A Man | Aubrey Dexter |
+| A Man; Captain Bovill; Henry Delauney | Aubrey Dexter |
+| A Nurse; A Woman | Marie Bruce |
 | A Registrar | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| A Registrar; A Waiter; Associate | Harold B Meade |
+| A Registrar; Another Old Gentleman; Dr. Hinchcliffe | F. B. J. Sharp |
 | A Waiter | Harold B Meade |
 | A Woman | Marie Bruce |
 | A Youth | Lawrence Ireland |
+| A Youth; Philip Sales | Lawrence Ireland |
+| An Old Gentleman; Dr. Sangster; Mr. Clinchpole; Ticket Collector | Paul Gill |
+| An Usher; Godfrey Marvin | Robert Douglas |
+| Another Nurse; Typist | Gwendoline Hill |
 | Clerk | Pete Warren |
 | Compton Schloss | Ronald Simpson |
+| Compton Schloss; Official Receiver | Ronald Simpson |
+| Dolly Sales; Secretary | Marjorie St Aubyn |
 | Doris Rosel | Margaret Yarde |
 | Edith | Violet Penule |
 | Freda Barcaldine | Maisie Darrell |
 | Godfrey Marvin | Robert Douglas |
 | James Barcaldine | Ernest Truex |
 | Mabel Barcaldine | Marda Vanne |
+| Mabel Barcaldine; Mabel Wingrove | Marda Vanne |
 | Secretary | Marjorie St Aubyn |
 | Stanley Rosel | Francis L Sullivan |
 | Ticket Collector | Paul Gill |
@@ -282,6 +396,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -290,6 +408,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Leon M Lion |
 | director (staging) | Leon M Lion |
 
 ## Design
@@ -300,6 +419,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arch Selwyn, Charles B Cochran |
 | producer | Arch Selwyn |
 
 ## Stage Crew
@@ -314,6 +434,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Monckton Hoffe |
 | playwright | Monckton Hoffe |
 
 ## Box Office
@@ -334,7 +455,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

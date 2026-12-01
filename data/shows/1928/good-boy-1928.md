@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-09-05"
-  closing: null
+  closing: "1929-04-13"
 counts:
   previews: null
   performances: 253
@@ -22,7 +22,7 @@ venues:
     - name: "Hammerstein's Theatre"
       city: "New York"
       start: "1928-09-05"
-      end: null
+      end: "1929-04-13"
       note: null
   pre_broadway:
     flagged: false
@@ -555,6 +555,146 @@ people:
       start: null
       end: null
       note: null
+    - character: "License Clerk; Chorus"
+      performer: "Bob Abbott"
+      person_id: "11914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Justice of the Peace; Ticket Speculator"
+      performer: "Joseph Ames"
+      person_id: "59386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theatregoer's Girl Friend; Chorus"
+      performer: "Louise Blakeley"
+      person_id: "69362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Badger; Chorus"
+      performer: "Virginia Case"
+      person_id: "107826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trevor; Chorus"
+      performer: "Austin Clark"
+      person_id: "7777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gob; Chorus"
+      performer: "Henry Corsell"
+      person_id: "46061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manhattan"
+      performer: "Milton Douglas"
+      person_id: "82783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Landlady; Chorus"
+      performer: "Muriel Greel"
+      person_id: "82935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Bellboy; Chorus"
+      performer: "Tom Martin"
+      person_id: "105502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elevator Boy; Chorus"
+      performer: "Gordon Merrit"
+      person_id: "41320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roy Sedley"
+      person_id: "96629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Chorus"
+      performer: "Richard Neely"
+      person_id: "93003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Grafter; Chorus"
+      performer: "Gus Quinlan"
+      person_id: "42205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Street Cleaner; Chorus"
+      performer: "Howard Raymond"
+      person_id: "47516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Movie Doorman; Theatre Doorman; Chorus"
+      performer: "Neil Stone"
+      person_id: "84169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Bellboy"
+      performer: "Arthur Sullivan"
+      person_id: "100344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pawnbroker; Chorus"
+      performer: "Morris Tepper"
+      person_id: "81889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Frail; Chorus"
+      performer: "Jean Unger"
+      person_id: "53785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Billy Cortez"
+      person_id: "11486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Grace Larue"
+      person_id: "41595"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -567,6 +707,10 @@ people:
       role: "musical director"
       name: "Herbert P Stothart"
       person_id: "46684"
+    - department: "music"
+      role: "Musical Director"
+      name: "Herbert P Stothart"
+      person_id: "46684"
     - department: "direction"
       role: "choreographer"
       name: "Busby Berkeley"
@@ -575,6 +719,14 @@ people:
       role: "director"
       name: "Reginald Hammerstein"
       person_id: "92043"
+    - department: "direction"
+      role: "Director"
+      name: "Reginald Hammerstein"
+      person_id: "92043"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Busby Berkeley"
+      person_id: "13591"
     - department: "design"
       role: "scenic designer"
       name: "John Wenger"
@@ -583,8 +735,19 @@ people:
       role: "costume designer"
       name: "Mark Mooring"
       person_id: "74735"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Wenger"
+      person_id: "58811"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mark Mooring"
+      person_id: "74735"
   producers:
     - role: "producer"
+      name: "Arthur Hammerstein"
+      person_id: "7048"
+    - role: "Producer"
       name: "Arthur Hammerstein"
       person_id: "7048"
   crew: []
@@ -623,7 +786,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -653,12 +815,13 @@ sources:
 | --- | --- |
 | Opened | 1928-09-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-04-13 |
 | Performances | 253 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Hammerstein's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -669,7 +832,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "New York" | Ariel Millars |
+| A Frail; Chorus | Jean Unger |
 | A Grafter | Gus Quinlan |
+| A Grafter; Chorus | Gus Quinlan |
 | A.A. Stone | Lester Bernard |
 | Betty Summers | Barbara Newberry |
 | Bobby D'Arnell | Dan Healy |
@@ -680,6 +845,7 @@ No pre-Broadway engagement recorded.
 | Chorus | Virginia Case |
 | Chorus | Betty Wright |
 | Chorus | Billie Cortez |
+| Chorus | Billy Cortez |
 | Chorus | Bob Abbott |
 | Chorus | Bobby Gorman |
 | Chorus | Boo Phelps |
@@ -695,6 +861,7 @@ No pre-Broadway engagement recorded.
 | Chorus | Alice Raisen |
 | Chorus | Georgette Caryl |
 | Chorus | Grace La Rue |
+| Chorus | Grace Larue |
 | Chorus | Helene McGlynn |
 | Chorus | Howard Raymond |
 | Chorus | Irene Carroll |
@@ -723,25 +890,41 @@ No pre-Broadway engagement recorded.
 | Cicero Meakin | Charles Butterworth |
 | Dago | Will Withe |
 | Elevator Boy | Gordon Merrit |
+| Elevator Boy; Chorus | Gordon Merrit |
 | Elvira Hobbs | Evelyn Bennett |
 | First Bellboy | Tom Martin |
+| First Bellboy; Chorus | Tom Martin |
 | Gob | Henry Corsell |
+| Gob; Chorus | Henry Corsell |
 | Hotel Clerk | Jack O'Hare |
 | Jimmie | Borrah Minevitch |
+| Justice of the Peace; Ticket Speculator | Joseph Ames |
 | Landlady | Muriel Greel |
+| Landlady; Chorus | Muriel Greel |
+| License Clerk; Chorus | Bob Abbott |
 | Ma Meakin | Effie Shannon |
 | Manhattan | Milton Douglas |
+| Manhattan | Milton Douglas |
+| Miss Badger; Chorus | Virginia Case |
+| Movie Doorman; Theatre Doorman; Chorus | Neil Stone |
 | Old Lady | Elsie Percival |
 | Pa Meakin | Sam Hearn |
 | Pansy McManus | Helen Kane |
 | Pawnbroker | Morris Tepper |
+| Pawnbroker; Chorus | Morris Tepper |
 | Policeman | Dick Neely |
+| Policeman; Chorus | Richard Neely |
 | Second Bellboy | Arthur Sullivan |
+| Second Bellboy | Arthur Sullivan |
+| Street Cleaner; Chorus | Howard Raymond |
 | Theatre Treasurer | William Metz |
 | Theatregoer | Phil Daly |
 | Theatregoer's Girl Friend | Louise Blakeley |
+| Theatregoer's Girl Friend; Chorus | Louise Blakeley |
 | Ticket Speculator | Joseph Ames |
 | Trevor | Austin Clark |
+| Trevor; Chorus | Austin Clark |
+| Unnamed role | Roy Sedley |
 | Walter Meakin | Eddie Buzzell |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -750,10 +933,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Herbert P Stothart |
 | composer | Herbert P Stothart |
 | musical director | Herbert P Stothart |
 
@@ -761,6 +949,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Busby Berkeley |
+| Director | Reginald Hammerstein |
 | choreographer | Busby Berkeley |
 | director | Reginald Hammerstein |
 
@@ -768,6 +958,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mark Mooring |
+| Scenic Design | John Wenger |
 | costume designer | Mark Mooring |
 | scenic designer | John Wenger |
 
@@ -775,6 +967,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Hammerstein |
 | producer | Arthur Hammerstein |
 
 ## Stage Crew
@@ -789,6 +982,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Henry Myers, Oscar Hammerstein II, Otto Harbach |
+| Lyrics | Bert Kalmar, Harry Ruby |
+| Mechanical and Treadmill Effects | Edward Dolan, Peter Clark, Inc. |
+| Music | Herbert P Stothart |
 | bookwriter | Henry Myers |
 
 ## Box Office
@@ -809,7 +1006,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

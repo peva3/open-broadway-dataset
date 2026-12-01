@@ -13,8 +13,8 @@ dates:
   opening: "2013-04-22"
   closing: "2013-05-05"
 counts:
-  previews: null
-  performances: 0
+  previews: 27
+  performances: 16
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -37,6 +37,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Fiona Shaw"
+      person_id: "33776"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -47,6 +54,10 @@ people:
       person_id: "78019"
     - department: "direction"
       role: "director"
+      name: "Deborah Warner"
+      person_id: "22718"
+    - department: "direction"
+      role: "Director"
       name: "Deborah Warner"
       person_id: "22718"
     - department: "design"
@@ -61,11 +72,94 @@ people:
       role: "set designer"
       name: "Tom Pye"
       person_id: "105571"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Original Music and Sound Design"
+      name: "Mel Mercier"
+      person_id: "78019"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Ben Gerlis"
+      person_id: "pbp-bengerlis"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Alan Edwards"
+      person_id: "1807"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Sanderson"
+      person_id: "22248"
   producers:
     - role: "producer"
       name: "Stuart Thompson"
       person_id: "101874"
-  crew: []
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Jean Doumanian"
+      person_id: "pbp-jeandoumanian"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Heni Koenigsberg"
+      person_id: "pbp-henikoenigsberg"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Stage Manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
   orchestra: []
   replacements: []
 box_office:
@@ -176,7 +270,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -215,8 +308,9 @@ The Testament of Mary is a play written by Colm Tóibín, based on his 2012 nove
 | --- | --- |
 | Opened | 2013-04-22 |
 | Previewed from | 2013-03-26 |
+| Previews | 27 |
 | Closed | 2013-05-05 |
-| Performances | unknown |
+| Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Walter Kerr Theatre, New York |
@@ -231,12 +325,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Mary | Fiona Shaw |
+| Performer | Fiona Shaw |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -248,12 +347,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Deborah Warner |
 | director | Deborah Warner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Alan Edwards |
+| Associate Scenic Designer | Ben Gerlis, Christine Peters |
+| Associate Sound Designer | David Sanderson |
+| Costume Design | Ann Roth |
+| Lighting Design | Jennifer Tipton |
+| Original Music and Sound Design | Mel Mercier |
 | costume designer | Ann Roth |
 | lighting designer | Jennifer Tipton |
 | set designer | Tom Pye |
@@ -262,12 +369,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Michael Bolgar |
+| Marketing | Serino Coyne |
+| Press Representative | Amanda Kaus, Philip Rinaldi, Ryan Hallett, Zoe Tarmy |
+| Producer | Broadway+Across+America, Daryl Roth, Eli Bush, Heni Koenigsberg, Jean Doumanian, Jon B Platt, Roger Berlind, Roy Furman, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, Stuart Thompson, The Araca Group, TulchinBartner Productions |
 | general manager | Marshall B Purdy |
 | producer | Stuart Thompson |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Michael J Passaro |
+| Stage Manager | Pat Sosnow |
 
 ## Orchestra
 
@@ -277,6 +392,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Author | Colm Tóibín |
+| Digital Outreach & Website | Serino Coyne |
+| Fiona Shaw is appearing with the permission of | Actors' Equity Association |
+| General Management | Marshall B Purdy, Stuart Thompson Productions |
+| Production Management | Aurora Productions |
+| Production Photographer | Paul Kolnik |
+| Set Design | Tom Pye |
 | playwright | Colm TÃ³ibÃ­n |
 
 ## Box Office
@@ -320,7 +442,6 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

@@ -581,6 +581,22 @@ people:
       role: "composer"
       name: "Irving Berlin"
       person_id: "48723"
+    - department: "music"
+      role: "Musical Director"
+      name: "Frank Tours"
+      person_id: "36025"
+    - department: "music"
+      role: "Orchestration"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestration"
+      name: "Maurice DePackh"
+      person_id: "77127"
+    - department: "music"
+      role: "Orchestration"
+      name: "Frank Tours"
+      person_id: "36025"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -593,12 +609,39 @@ people:
       role: "director (staging)"
       name: "Hassard Short"
       person_id: "44615"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
     - department: "design"
       role: "scenic designer"
       name: "Albert R Johnson"
       person_id: "2202"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Costume Design"
+      name: "Weld"
+      person_id: "pbp-weld"
   producers:
     - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+    - role: "Producer"
       name: "Sam H Harris"
       person_id: "98098"
   crew: []
@@ -673,6 +716,7 @@ Face the Music is a musical, the first collaboration between Moss Hart (book) an
 | --- | --- |
 | Opened | 1932-02-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1932-07-09 |
 | Performances | 165 |
 | Intermissions | 1 |
@@ -772,10 +816,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Frank Tours |
+| Orchestration | Frank Tours, Maurice DePackh, Robert Russell Bennett |
 | composer | Irving Berlin |
 | orchestrator | Frank Tours |
 
@@ -783,6 +833,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Albertina Rasch |
+| Director | George S Kaufman |
+| Staging | Hassard Short |
 | choreographer | Albertina Rasch |
 | director | George S Kaufman |
 | director (staging) | Hassard Short |
@@ -791,12 +844,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kiviette, Weld |
+| Scenic Design | Albert R Johnson |
 | scenic designer | Albert R Johnson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Sam H Harris |
 | producer | Sam H Harris |
 
 ## Stage Crew
@@ -811,6 +867,37 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A Lady of the Evening | Jean Sargent |
+| A Sister Team | Aida Conkey, Dorothy Waller |
+| Book | Moss Hart |
+| Boy | Guy Daly |
+| Clerk of the Court | Charles Coleman |
+| Detective | Thomas Arace |
+| Ensemble | Aida Conkey, Alice Kellerman, Bert Doughty, Betty Lee, Bob Long, Chester O'Brien, Clark Leston, Dan Wyler, Dorissa Nelova, Dorothy Lamb, Dorothy Waller, Ed Crosswell, Elsie Duffy, Emmett O'Brien, Etna Ross, Evelyn Nielson, Fred Nay, George Ford, Harry Murray, Helen Thompson, Howard Morgan, Irene Kelly, Jack Barnes, Jack Ross, Jack Wolfe, Jay Hunter, Jeanette Lea, Jimmy Ryan, Kathleen VanNoy, Leslie Cornell, Martin Dennis, Mary Brooks, Mary Grace Van Noy, Mary Kennedy, Maxine Darrell, Mortimer O'Brien, Nancy Dolan, Pat O'Keefe, Peggy Dell, Phil King, Rita Horgan, Ruth Martin, Stuart Steppler, Teddy West, Valerie Huff, Vida McLain, Virginia Bethel, Wilma Roeloff |
+| Hal Reisman | Andrew Tombes |
+| Joe | Jack Good |
+| Judge Furioso | Vernon Jayson |
+| Kit Baker | Katherine Carrington |
+| Louis | Dave Burns |
+| Lyrics | Irving Berlin |
+| Martin van Buren Meshbesher | Hugh O'Connell |
+| May | Dorothy Claire |
+| Miss Eisenheimer | Helen Lyons |
+| Mme. Elise | Frances Halliday |
+| Mme. Elise's Assistant | Elizabeth Houston |
+| Mr. Delaney | Martin Shepard |
+| Mr. O'Rourke | Edward Gargan |
+| Mrs. Meshbesher | Mary Boland |
+| Mrs. Meshbesher's Footman | Peter Sargent |
+| Music | Irving Berlin |
+| Pat Mason Jr. | J Harold Murray |
+| Pickles | Margaret Lee |
+| Postman | Ward Arnold |
+| Prosecuting Attorney | Joseph Macauley |
+| Rivington | Oscar Polk |
+| Rodney St. Clair | Joseph Macauley |
+| Sheriff | Clyde Fillmore |
+| Stage Doorman | Charles Burrows |
 | bookwriter | Moss Hart |
 
 ## Box Office

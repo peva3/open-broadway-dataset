@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-04-29"
   opening: "2003-05-05"
   closing: "2003-05-18"
 counts:
-  previews: null
+  previews: 8
   performances: 16
   intermissions: 0
 runtime_minutes: null
@@ -61,6 +61,26 @@ people:
       role: "lighting designer"
       name: "Peter R Feuchtwanger"
       person_id: "89389"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter R Feuchtwanger"
+      person_id: "89389"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter R Feuchtwanger"
+      person_id: "89389"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michael Matthews"
+      person_id: "78945"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "John Petrafesa"
+      person_id: "58335"
   producers:
     - role: "producer"
       name: "Anne Strickland Squadron"
@@ -69,6 +89,39 @@ people:
       name: "Michael Viner"
       person_id: "79261"
     - role: "executive producer"
+      name: "Sheila Griffiths"
+      person_id: "99631"
+    - role: "Producer"
+      name: "Eric Krebs"
+      person_id: "31183"
+    - role: "Producer"
+      name: "Jonathan Reinis"
+      person_id: "59181"
+    - role: "Producer"
+      name: "CTM Productions"
+      person_id: "pbp-ctmproductions"
+    - role: "Producer"
+      name: "Anne Strickland Squadron"
+      person_id: "5922"
+    - role: "Associate Producer"
+      name: "Michael Viner"
+      person_id: "79261"
+    - role: "Associate Producer"
+      name: "David Friedson"
+      person_id: "pbp-davidfriedson"
+    - role: "Associate Producer"
+      name: "Adam Friedson"
+      person_id: "pbp-adamfriedson"
+    - role: "Associate Producer"
+      name: "Allen Spivak"
+      person_id: "3817"
+    - role: "Associate Producer"
+      name: "Larry Magid"
+      person_id: "pbp-larrymagid"
+    - role: "Associate Producer"
+      name: "M. Kilburg Reedy"
+      person_id: "pbp-mkilburgreedy"
+    - role: "Executive Producer"
       name: "Sheila Griffiths"
       person_id: "99631"
   crew: []
@@ -121,7 +174,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -151,7 +203,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2003-05-05 |
-| Previewed from | — |
+| Previewed from | 2003-04-29 |
+| Previews | 8 |
 | Closed | 2003-05-18 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -175,6 +228,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -187,6 +244,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Michael Matthews |
+| Assistant Sound Design | John Petrafesa |
+| Lighting Design | Peter R Feuchtwanger |
+| Scenic Design | Peter R Feuchtwanger |
+| Sound Design | Jill Bc Du Boff |
 | assistant scenic designer | Michael Matthews |
 | assistant sound designer | John Petrafesa |
 | lighting designer | Peter R Feuchtwanger |
@@ -197,6 +259,15 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Rave Advertising |
+| Assistant Company Manager | Orin Wolf |
+| Associate Producer | Adam Friedson, Allen Spivak, David Friedson, Larry Magid, M. Kilburg Reedy, Michael Viner |
+| Company Manager | Jonathan Shulman |
+| Executive Producer | Sheila Griffiths |
+| General Manager | Eric Krebs, Jonathan Shulman |
+| General Press Representative | Bill Evans |
+| Press Representative | Jim Randolph |
+| Producer | Anne Strickland Squadron, CTM Productions, Eric Krebs, Jonathan Reinis |
 | assistant company manager | Orin Wolf |
 | executive producer | Sheila Griffiths |
 | general manager | Jonathan Shulman |
@@ -216,6 +287,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Production Supervisor | Michael Matthews |
+| Assistant Set Design | Michael Matthews |
+| Creator | Bill Maher |
+| Photographer | Bruce Glikas |
+| Production Coordinator | David Hatton |
+| Production Supervisor | PRF Productions, Peter R Feuchtwanger |
+| Writer | Bill Maher |
 | production coordinator | David Hatton |
 | production supervisor | PRF Productions |
 | source material (inspired by book) | Bill Maher |
@@ -252,7 +330,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

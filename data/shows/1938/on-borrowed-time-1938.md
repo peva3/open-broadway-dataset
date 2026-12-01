@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-02-03"
-  closing: null
+  closing: "1938-11-05"
 counts:
   previews: null
   performances: 321
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1938-02-03"
-      end: null
+      end: "1938-11-05"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Julian Northrup"
+      performer: "Dudley Digges"
+      person_id: "82681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pud"
+      performer: "Peter Holden"
+      person_id: "pbp-peterholden"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,111 +157,54 @@ people:
       role: "director"
       name: "Joshua Logan"
       person_id: "60363"
+    - department: "direction"
+      role: "Director"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "design"
       role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
     - role: "producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
+    - role: "Producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Frances Bavier"
+      person_id: "34544"
+      character: "Nellie"
+    - role: "Replacement Performer"
+      name: "Tommy Lewis"
+      person_id: "105745"
+      character: "Pud"
+    - role: "Replacement Performer"
+      name: "Lawrence Robinson"
+      person_id: "pbp-lawrencerobinson"
+      character: "Pud"
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1991-09-22"
-  last_week: "1992-01-05"
-  weeks: 16
-  total_gross: 1303639
-  total_attendance: 54810
-  total_performances: 101
-  average_ticket: 23.78
-  average_capacity_pct: 75.0
-  best_week: "1991-11-10"
-  best_week_gross: 100937
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1991-09-22"
-      gross: 43706
-      attendance: 2178
-      capacity_pct: 90.15
-      performances: 0
-    - week: "1991-09-29"
-      gross: 77336
-      attendance: 3829
-      capacity_pct: 79.24
-      performances: 0
-    - week: "1991-10-06"
-      gross: 82480
-      attendance: 4116
-      capacity_pct: 85.18
-      performances: 0
-    - week: "1991-10-13"
-      gross: 76036
-      attendance: 3101
-      capacity_pct: 73.34
-      performances: 6
-    - week: "1991-10-20"
-      gross: 94930
-      attendance: 3921
-      capacity_pct: 81.15
-      performances: 8
-    - week: "1991-10-27"
-      gross: 89769
-      attendance: 3620
-      capacity_pct: 74.92
-      performances: 8
-    - week: "1991-11-03"
-      gross: 78726
-      attendance: 3228
-      capacity_pct: 66.8
-      performances: 8
-    - week: "1991-11-10"
-      gross: 100937
-      attendance: 4339
-      capacity_pct: 89.8
-      performances: 8
-    - week: "1991-11-17"
-      gross: 88123
-      attendance: 3558
-      capacity_pct: 73.63
-      performances: 8
-    - week: "1991-11-24"
-      gross: 73025
-      attendance: 2995
-      capacity_pct: 61.98
-      performances: 8
-    - week: "1991-12-01"
-      gross: 80622
-      attendance: 2922
-      capacity_pct: 60.47
-      performances: 8
-    - week: "1991-12-08"
-      gross: 99397
-      attendance: 4013
-      capacity_pct: 83.05
-      performances: 8
-    - week: "1991-12-15"
-      gross: 78614
-      attendance: 3244
-      capacity_pct: 67.14
-      performances: 8
-    - week: "1991-12-22"
-      gross: 59286
-      attendance: 2533
-      capacity_pct: 52.42
-      performances: 8
-    - week: "1991-12-29"
-      gross: 90689
-      attendance: 3545
-      capacity_pct: 73.37
-      performances: 8
-    - week: "1992-01-05"
-      gross: 89963
-      attendance: 3668
-      capacity_pct: 86.75
-      performances: 7
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "On Borrowed Time"
   url: "https://en.wikipedia.org/wiki/On_Borrowed_Time"
@@ -264,12 +221,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -286,9 +244,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # On Borrowed Time
@@ -306,12 +261,13 @@ directed by Harold S. Bucquet, it is adapted from Paul Osborn's 1938 Broadway hi
 | --- | --- |
 | Opened | 1938-02-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-11-05 |
 | Performances | 321 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -325,12 +281,14 @@ No pre-Broadway engagement recorded.
 | Demetria Riffle | Jean Adair |
 | Dr. Evans | Clyde Franklin |
 | Julian Northrup | Dudley Digges |
+| Julian Northrup | Dudley Digges |
 | Marcia Giles | Margaret O'Donnell |
 | Mr. Brink | Frank Conroy |
 | Mr. Grimes | Lew Eckels |
 | Mr. Pilbeam | Richard Sterling |
 | Nellie | Dorothy Stickney |
 | Pud | Peter Miner |
+| Pud | Peter Holden |
 | Sheriff | Al Webster |
 | Workman | Edgar Henning |
 | Workman | Elwell Cobb |
@@ -343,6 +301,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Nellie | Frances Bavier | Replacement Performer |
+| Pud | Tommy Lewis | Replacement Performer |
+| Pud | Lawrence Robinson | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -351,18 +317,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joshua Logan |
 | director | Joshua Logan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -377,24 +346,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a Novel by | Lawrence Edward Watkin |
+| Writer | Paul Osborn |
 | playwright | Paul Osborn |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 16 |
-| First report | 1991-09-22 |
-| Last report | 1992-01-05 |
-| Total gross | $1,303,639 |
-| Paid attendance | 54,810 |
-| Reported performances | 101 |
-| Average ticket | $23.78 |
-| Average capacity | 75.0% |
-| Best week | 1991-11-10 · $100,937 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -418,19 +376,18 @@ The closing text reads: "And so they lived happily for all eternity—which, as 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On Borrowed Time](https://en.wikipedia.org/wiki/On_Borrowed_Time) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

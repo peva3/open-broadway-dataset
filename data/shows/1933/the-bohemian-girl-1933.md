@@ -8,11 +8,11 @@ aliases:
 show_type: "opera"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-07-27"
-  closing: null
+  closing: "1933-08-05"
 counts:
   previews: null
   performances: 11
@@ -20,10 +20,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1933-07-27"
-      end: null
+      end: "1933-08-05"
       note: null
   pre_broadway:
     flagged: false
@@ -124,7 +124,18 @@ people:
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
+  producers:
+    - role: "Producer"
+      name: "Milton Aborn"
+      person_id: "80047"
   crew: []
   orchestra: []
   replacements: []
@@ -161,7 +172,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -183,7 +193,7 @@ sources:
 
 # The Bohemian Girl
 
-*Revival opera · opened 27 July 1933 at the Majestic Theatre (Broadway), New York*
+*Revival opera · opened 27 July 1933 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -191,12 +201,13 @@ sources:
 | --- | --- |
 | Opened | 1933-07-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-08-05 |
 | Performances | 11 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -224,6 +235,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -234,6 +249,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Albertina Rasch |
+| Staging | Milton Aborn |
 | choreographer | Albertina Rasch |
 | director (staging) | Milton Aborn |
 
@@ -243,7 +260,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Milton Aborn |
 
 ## Stage Crew
 
@@ -257,6 +276,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Michael Balfe |
 | libretto | Alfred Bunn |
 
 ## Box Office
@@ -277,7 +297,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

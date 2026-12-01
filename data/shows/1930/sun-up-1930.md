@@ -72,12 +72,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rufe Cagel"
+      performer: "Franklin H Allen"
+      person_id: "36170"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Charles S Costello"
+      person_id: "16929"
+    - department: "direction"
+      role: "Director"
       name: "Charles S Costello"
       person_id: "16929"
   producers:
@@ -87,6 +98,12 @@ people:
     - role: "producer"
       name: "Walter Hartwig"
       person_id: "109098"
+    - role: "Producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Associated Producer"
+      name: "The Manhattan Little Theatre Club, Inc."
+      person_id: "pbp-themanhattanlittletheatreclubinc"
   crew: []
   orchestra: []
   replacements: []
@@ -159,6 +176,7 @@ Sun-Up is a 1925 American silent drama film directed by Edmund Goulding based up
 | --- | --- |
 | Opened | 1930-05-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-05-09 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -177,6 +195,7 @@ No pre-Broadway engagement recorded.
 | Bud | Allen Krimbelbine |
 | Emmy | Louise Willmarth |
 | Rufe Cagel | Eugene V O'Brien |
+| Rufe Cagel | Franklin H Allen |
 | Sheriff Weeks | J Paul Ardeeser |
 | The Stranger | Paul Brenner |
 | Widow Cagel | Genevieve Ryan |
@@ -187,6 +206,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -195,6 +218,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles S Costello |
 | director | Charles S Costello |
 
 ## Design
@@ -205,6 +229,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | The Manhattan Little Theatre Club, Inc. |
+| Producer | Walter Hartwig |
 | producer | Walter Hartwig |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -220,6 +246,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Charles S Costello |
+| Writer | Lula Vollmer |
 | playwright | Lula Vollmer |
 
 ## Box Office

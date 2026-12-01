@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-05-03"
-  closing: null
+  closing: "1938-05-31"
 counts:
   previews: null
   performances: 6
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1938-05-03"
-      end: null
+      end: "1938-05-31"
       note: null
   pre_broadway:
     flagged: false
@@ -135,16 +135,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jim Wright"
+      performer: "Perce R Benton"
+      person_id: "88814"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Antoinette Perry"
+      person_id: "pbp-antoinetteperry"
     - department: "design"
       role: "scenic designer"
       name: "Emeline C Roche"
       person_id: "30543"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
   producers:
     - role: "producer"
+      name: "Girvan Higginson"
+      person_id: "40673"
+    - role: "Producer"
       name: "Girvan Higginson"
       person_id: "40673"
   crew: []
@@ -183,7 +201,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -213,12 +230,13 @@ sources:
 | --- | --- |
 | Opened | 1938-05-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-05-31 |
 | Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -234,6 +252,7 @@ No pre-Broadway engagement recorded.
 | Florence Augden | Dorothy Francis |
 | Freeman | Edgar Stehli |
 | Jim Wright | Perce Benton |
+| Jim Wright | Perce R Benton |
 | Nancy Thomas | Katherine Deane |
 | O'Mara | Francesca Lenni |
 | Philip Thomas | Montgomery Clift |
@@ -250,24 +269,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Antoinette Perry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Emeline C Roche |
 | scenic designer | Emeline C Roche |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Girvan Higginson |
 | producer | Girvan Higginson |
 
 ## Stage Crew
@@ -282,6 +309,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Maxwell Selser |
 | playwright | Maxwell Selser |
 
 ## Box Office
@@ -302,7 +330,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

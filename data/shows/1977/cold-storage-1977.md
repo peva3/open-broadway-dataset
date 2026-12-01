@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-12-22"
   opening: "1977-12-29"
   closing: "1978-06-04"
 counts:
-  previews: null
+  previews: 8
   performances: 180
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1977-12-29"
       end: "1978-06-04"
@@ -65,12 +65,35 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "George Guidall"
+      person_id: "38825"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Richard Landau"
+      performer: "George Guidall"
+      person_id: "38825"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Madurga"
+      performer: "Ginny Freedman"
+      person_id: "40632"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Frank Corsaro"
+      person_id: "35331"
+    - department: "direction"
+      role: "Director"
       name: "Frank Corsaro"
       person_id: "35331"
     - department: "design"
@@ -89,6 +112,30 @@ people:
       role: "lighting designer"
       name: "William Mintzer"
       person_id: "111188"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William Mintzer"
+      person_id: "111188"
+    - department: "design"
+      role: "Hair Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Curt Ostermann"
+      person_id: "20118"
   producers:
     - role: "producer"
       name: "Ashton Springer"
@@ -96,11 +143,23 @@ people:
     - role: "producer (in association with)"
       name: "Irene Miller"
       person_id: "48511"
+    - role: "Producer"
+      name: "Claire Nichtern"
+      person_id: "18399"
+    - role: "Producer"
+      name: "Ashton Springer"
+      person_id: "7500"
   crew:
     - role: "production stage manager"
       name: "Clint Jakeman"
       person_id: "19144"
     - role: "stage manager"
+      name: "Ginny Freedman"
+      person_id: "40632"
+    - role: "Production Stage Manager"
+      name: "Clint Jakeman"
+      person_id: "19144"
+    - role: "Stage Manager"
       name: "Ginny Freedman"
       person_id: "40632"
   orchestra: []
@@ -134,12 +193,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -158,19 +214,20 @@ sources:
 
 # Cold Storage
 
-*Original play · opened 29 December 1977 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 29 December 1977 at the Lyceum Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1977-12-29 |
-| Previewed from | — |
+| Previewed from | 1977-12-22 |
+| Previews | 8 |
 | Closed | 1978-06-04 |
 | Performances | 180 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -186,12 +243,20 @@ No pre-Broadway engagement recorded.
 | Miss Madurga | Ruth Rivera |
 | Richard Landau | George Guidall |
 | Richard Landau | Len Cariou |
+| Unnamed role | George Guidall |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Miss Madurga | Ginny Freedman | Understudy/Swing |
+| Richard Landau | George Guidall | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -201,12 +266,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Corsaro |
 | director | Frank Corsaro |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Curt Ostermann |
+| Costume Design | Karl Eigsti |
+| Hair Design | Patrik D Moreton |
+| Lighting Design | William Mintzer |
+| Make-Up Design | Patrik D Moreton |
+| Scenic Design | Karl Eigsti |
 | assistant lighting designer | Curt Ostermann |
 | hair designer | Patrik D Moreton |
 | lighting designer | William Mintzer |
@@ -216,6 +288,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Company Manager | Charles Willard |
+| General Manager | Theatre Management Associates, Inc. |
+| General Press Representative | Max Eisen |
+| Press Representative | Barbara Glenn, Judy Jacksina |
+| Producer | Ashton Springer, Claire Nichtern |
 | advertising | Lawrence Weiner And Associates |
 | company manager | Charles Willard |
 | general manager | Inc. Theatre Management Associates |
@@ -228,6 +306,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Clint Jakeman |
+| Stage Manager | Ginny Freedman |
 | production stage manager | Clint Jakeman |
 | stage manager | Ginny Freedman |
 
@@ -239,6 +319,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Presented in April 1977 | American Place Theatre |
+| Produced in Association with | Irene Miller |
+| Writer | Ronald Ribman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -259,8 +342,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -268,7 +349,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

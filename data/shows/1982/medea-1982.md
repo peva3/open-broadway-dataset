@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-04-27"
   opening: "1982-05-02"
   closing: "1982-06-27"
 counts:
-  previews: null
+  previews: 7
   performances: 65
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1982-05-02"
       end: "1982-06-27"
@@ -149,7 +149,49 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Jason"
+      performer: "Peter Brandon"
+      person_id: "89044"
+      covers: null
+      start: null
+      end: null
+    - character: "First Woman of Corinth; Nurse"
+      performer: "Barbara Lester"
+      person_id: "8291"
+      covers: null
+      start: null
+      end: null
+    - character: "Medea"
+      performer: "Giulia Pagano"
+      person_id: "40687"
+      covers: null
+      start: null
+      end: null
+    - character: "Aegeus; Creon; Jason's Slave"
+      performer: "Wayne Carson"
+      person_id: "109591"
+      covers: null
+      start: null
+      end: null
+    - character: "Third Woman of Corinth"
+      performer: "Emily King"
+      person_id: "30727"
+      covers: null
+      start: null
+      end: null
+    - character: "Second Woman of Corinth"
+      performer: "Amy Lovell"
+      person_id: "4398"
+      covers: null
+      start: null
+      end: null
+    - character: "Tutor"
+      performer: "Ralph Roberts"
+      person_id: "91164"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -157,8 +199,16 @@ people:
       role: "composer (incidental music)"
       name: "David Amram"
       person_id: "21492"
+    - department: "music"
+      role: "Incidental Music"
+      name: "David Amram"
+      person_id: "21492"
     - department: "direction"
       role: "director"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - department: "direction"
+      role: "Director"
       name: "Robert Whitehead"
       person_id: "94992"
     - department: "design"
@@ -173,6 +223,26 @@ people:
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Amram"
+      person_id: "21492"
+    - department: "design"
+      role: "Make-Up Advisor"
+      name: "Margaret Sunshine"
+      person_id: "72676"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -180,6 +250,9 @@ people:
     - role: "producer (by arrangement with)"
       name: "Bunny Austin"
       person_id: "13464"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
   crew:
     - role: "production stage manager"
       name: "Mitchell Erickson"
@@ -187,8 +260,18 @@ people:
     - role: "stage manager"
       name: "Stephen Nasuta"
       person_id: "101355"
+    - role: "Production Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
+      name: "Stephen Nasuta"
+      person_id: "101355"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Brian Charles"
+      person_id: "pbp-briancharles"
+      character: "Child"
 box_office:
   source: null
   first_week: null
@@ -308,11 +391,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -337,7 +417,7 @@ sources:
 
 # Medea
 
-*Revival play · opened 02 May 1982 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 02 May 1982 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -350,12 +430,13 @@ Medea, along with three other plays, earned Euripides third prize in the City Di
 | Field | Value |
 | --- | --- |
 | Opened | 1982-05-02 |
-| Previewed from | — |
+| Previewed from | 1982-04-27 |
+| Previews | 7 |
 | Closed | 1982-06-27 |
 | Performances | 65 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -388,24 +469,45 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aegeus; Creon; Jason's Slave | Wayne Carson | Understudy/Swing |
+| First Woman of Corinth; Nurse | Barbara Lester | Understudy/Swing |
+| Jason | Peter Brandon | Understudy/Swing |
+| Medea | Giulia Pagano | Understudy/Swing |
+| Second Woman of Corinth | Amy Lovell | Understudy/Swing |
+| Third Woman of Corinth | Emily King | Understudy/Swing |
+| Tutor | Ralph Roberts | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Child | Brian Charles | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | David Amram |
 | composer (incidental music) | David Amram |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Whitehead |
 | director | Robert Whitehead |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Martin Aronstein |
+| Make-Up Advisor | Margaret Sunshine |
+| Scenic Design | Ben Edwards |
+| Sound Design | David Amram |
 | costume designer | Jane Greenwood |
 | lighting designer | Martin Aronstein |
 | scenic designer | Ben Edwards |
@@ -414,6 +516,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant General Manager | Alecia Parker |
+| Casting | Terry Fay |
+| General Manager | Max Allentuck |
+| General Press Representative | David Powers |
+| Press Representative | Barbara Carroll, Tom Trenkle |
+| Producer | Barry &amp; Fran Weissler |
 | assistant general manager | Alecia Parker |
 | casting | Terry Fay |
 | general manager | Max Allentuck |
@@ -426,6 +534,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mitchell Erickson |
+| Stage Manager | Stephen Nasuta |
 | production stage manager | Mitchell Erickson |
 | stage manager | Stephen Nasuta |
 
@@ -437,6 +547,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Freely Adapted | Robinson Jeffers |
+| Photographer | Jack Buxbaum |
+| Produced by Arrangement with | Bunny Austin, The John F. Kennedy Center for the Performing Arts, Warren Austin |
+| Writer | Euripides |
 | production photographer | Jack Buxbaum |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -476,14 +590,12 @@ In the next scene a messenger recounts Glauce and Creon's deaths. When the child
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-05-30"
   opening: "1975-06-26"
   closing: "1975-08-24"
 counts:
-  previews: null
+  previews: 23
   performances: 71
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1975-06-26"
       end: "1975-08-24"
@@ -163,12 +163,67 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Martin Sheen"
+      person_id: "75358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dotts Johnson"
+      person_id: "pbp-dottsjohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Earl Jones"
+      person_id: "94037"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Willy Loman"
+      performer: "Roy Poole"
+      person_id: "96602"
+      covers: null
+      start: null
+      end: null
+    - character: "Letta; Miss Forsythe"
+      performer: "Katherine De Hetre"
+      person_id: "62234"
+      covers: null
+      start: null
+      end: null
+    - character: "Howard Wagner; Stanley"
+      performer: "Michael Durrell"
+      person_id: "78615"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernard; Charley"
+      performer: "Arthur French"
+      person_id: "7004"
+      covers: null
+      start: null
+      end: null
+    - character: "Biff; Happy"
+      performer: "Bruce Weitz"
+      person_id: "13264"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Craig Wasson"
+      person_id: "20006"
+    - department: "music"
+      role: "Incidental Music"
       name: "Craig Wasson"
       person_id: "20006"
     - department: "direction"
@@ -179,6 +234,22 @@ people:
       role: "director"
       name: "George C Scott"
       person_id: "38473"
+    - department: "direction"
+      role: "Director"
+      name: "George C Scott"
+      person_id: "38473"
+    - department: "direction"
+      role: "Assistant to the Managing Director"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "costume designer"
       name: "Arthur Boccia"
@@ -191,10 +262,25 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Design"
+      name: "Arthur Boccia"
+      person_id: "6865"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "James Bernardi"
@@ -202,8 +288,18 @@ people:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Helen Harrelson"
+      person_id: "45260"
+      character: "Linda"
 box_office:
   source: null
   first_week: null
@@ -248,11 +344,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -277,7 +370,7 @@ sources:
 
 # Death of a Salesman
 
-*Revival play · opened 26 June 1975 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 26 June 1975 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -288,12 +381,13 @@ Death of a Salesman is a 1949 stage play written by the American playwright Arth
 | Field | Value |
 | --- | --- |
 | Opened | 1975-06-26 |
-| Previewed from | — |
+| Previewed from | 1975-05-30 |
+| Previews | 23 |
 | Closed | 1975-08-24 |
 | Performances | 71 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -320,6 +414,9 @@ No pre-Broadway engagement recorded.
 | Second Woman | Julie Garfield |
 | Stanley | Mordecai Lawner |
 | Uncle Ben | Ramon Bieri |
+| Unnamed role | Martin Sheen |
+| Unnamed role | Robert Earl Jones |
+| Unnamed role | Dotts Johnson |
 | Waiter | Craig Wasson |
 | Willy Loman | George C Scott |
 | Willy Loman | Roy Poole |
@@ -328,18 +425,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernard; Charley | Arthur French | Understudy/Swing |
+| Biff; Happy | Bruce Weitz | Understudy/Swing |
+| Howard Wagner; Stanley | Michael Durrell | Understudy/Swing |
+| Letta; Miss Forsythe | Katherine De Hetre | Understudy/Swing |
+| Willy Loman | Roy Poole | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Linda | Helen Harrelson | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Craig Wasson |
 | composer (incidental music) | Craig Wasson |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Assistant to the Managing Director | Alan Wasser |
+| Director | George C Scott |
+| Managing Director | Paul Libin |
 | assistant to the managing director | Alan Wasser |
 | director | George C Scott |
 
@@ -347,6 +461,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Arthur Boccia |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Marjorie Kellogg |
 | costume designer | Arthur Boccia |
 | lighting designer | Thomas Skelton |
 | scenic designer | Marjorie Kellogg |
@@ -355,6 +472,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Circle in the Square Advertising | Don Josephson, The Blaine Thompson Agency |
+| Circle in the Square General Press Representative | Merle Debuskey |
+| Company Manager | William Conn |
+| Press Representative | Susan L Schulman |
+| Producer | Circle in the Square |
 | circle in the square advertising | Don Josephson |
 | circle in the square general press representative | Merle Debuskey |
 | company manager | William Conn |
@@ -365,6 +487,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Randall Brooks |
+| Stage Manager | James Bernardi |
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 
@@ -376,6 +500,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Inge Morath |
+| Writer | Arthur Miller |
 | playwright | Arthur Miller |
 | production photographer | Inge Morath |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -404,14 +530,12 @@ The play takes place in 1949. The setting is the Loman home in Brooklyn, located
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

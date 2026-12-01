@@ -198,6 +198,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jacques"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke; Frederick"
+      performer: "David Leonard"
+      person_id: "21982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dennis; William"
+      performer: "Kenneth Tobey"
+      person_id: "63461"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,11 +227,29 @@ people:
       role: "director"
       name: "Eugene S Bryden"
       person_id: "32433"
+    - department: "direction"
+      role: "Director"
+      name: "Eugene S Bryden"
+      person_id: "32433"
     - department: "design"
       role: "costume designer"
       name: "Lemuel Ayers"
       person_id: "65915"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+  producers:
+    - role: "Producer"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Producer"
+      name: "Eugene S Bryden"
+      person_id: "32433"
   crew: []
   orchestra: []
   replacements: []
@@ -276,6 +315,7 @@ sources:
 | --- | --- |
 | Opened | 1941-10-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-10-25 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -297,6 +337,8 @@ No pre-Broadway engagement recorded.
 | Celia | Carol Stone |
 | Charles | Peter Cusanelli |
 | Corin | Harry Sheppard |
+| Dennis; William | Kenneth Tobey |
+| Duke; Frederick | David Leonard |
 | Ensemble | Wallace House |
 | Ensemble | Doloris Hudson |
 | Ensemble | Florence Winston |
@@ -305,6 +347,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Randolph Echols |
 | Ensemble | Ruth Krakovska |
 | Frederick | David Leonard |
+| Jacques | Philip Bourneuf |
 | Jacques | Philip Bourneuf |
 | Le Beau | John Lorenz |
 | Oliver | Arthur L Sachs |
@@ -322,6 +365,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -330,17 +377,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eugene S Bryden |
 | director | Eugene S Bryden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lemuel Ayers |
+| Scenic Design | Lemuel Ayers |
 | costume designer | Lemuel Ayers |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Ben A Boyar, Eugene S Bryden |
 
 ## Stage Crew
 
@@ -354,6 +406,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Ben A Boyar |
+| Music | Henry Holt |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

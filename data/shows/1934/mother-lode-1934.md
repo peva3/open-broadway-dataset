@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-12-22"
-  closing: null
+  closing: "1934-12-31"
 counts:
   previews: null
   performances: 9
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1934-12-22"
-      end: null
+      end: "1934-12-31"
       note: null
   pre_broadway:
     flagged: false
@@ -359,6 +359,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Thomas Carter"
+      performer: "Frank E Camp"
+      person_id: "35410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Sailor; Cassius"
+      performer: "William Franklin"
+      person_id: "110632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Man; Slim"
+      performer: "Robert Kellard"
+      person_id: "94339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curley; Dick Condon"
+      performer: "George Lamar"
+      person_id: "39000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Man; Booth Ried; Little Breeches"
+      performer: "Lester Lonergan III"
+      person_id: "66845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Man; Red Dog"
+      performer: "Tex Ritter"
+      person_id: "103623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike; Speed Jake"
+      performer: "C Russell Sage"
+      person_id: "13831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lieutenant; Swede"
+      performer: "Einar Svalbe"
+      person_id: "28826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rosalie Van der Stucken"
+      person_id: "pbp-rosalievanderstucken"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Woman; Another Woman"
+      performer: "Lillian Walker"
+      person_id: "67577"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -367,12 +437,26 @@ people:
       role: "director (staging)"
       name: "Melvyn Douglas"
       person_id: "78186"
+    - department: "direction"
+      role: "Staging"
+      name: "Melvyn Douglas"
+      person_id: "78186"
     - department: "design"
       role: "scenic designer"
       name: "Leigh Morrison"
       person_id: "65809"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leigh Morrison"
+      person_id: "65809"
   producers:
     - role: "producer"
+      name: "John Tuerk"
+      person_id: "58702"
+    - role: "Producer"
+      name: "George Bushar"
+      person_id: "38447"
+    - role: "Producer"
       name: "John Tuerk"
       person_id: "58702"
   crew: []
@@ -411,7 +495,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -433,7 +516,7 @@ sources:
 
 # Mother Lode
 
-*Original play · opened 22 December 1934 at the Cort Theatre (Broadway), New York*
+*Original play · opened 22 December 1934 at the Cort Theatre, New York*
 
 ## Run
 
@@ -441,12 +524,13 @@ sources:
 | --- | --- |
 | Opened | 1934-12-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-12-31 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -456,16 +540,23 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Lieutenant; Swede | Einar Svalbe |
 | A Man | Lester Lonergan III |
+| A Man; Booth Ried; Little Breeches | Lester Lonergan III |
+| A Sailor; Cassius | William Franklin |
 | A Woman | Barbara O'Neil |
 | A Young Man | Robert Kellard |
+| A Young Man; Slim | Robert Kellard |
+| A Young Woman; Another Woman | Lillian Walker |
 | Another Man | Tex Ritter |
+| Another Man; Red Dog | Tex Ritter |
 | Another Woman | Lillian Walker |
 | Brutus | John Troughton |
 | Carey Ried | Melvyn Douglas |
 | Cassius | William Franklin |
 | Clarissa Ried | Lenore Lonergan |
 | Curley | George Lamar |
+| Curley; Dick Condon | George Lamar |
 | Ensemble | Valerie Tempest |
 | Ensemble | Willis Duncan |
 | Ensemble | Carolyn Hun |
@@ -484,6 +575,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Barbara Brown |
 | Ensemble | Paul Porter |
 | Ensemble | Sam Worth |
+| Ensemble | Rosalie Van der Stucken |
 | Evelyn | Kate Warriner |
 | Frank O'Malley | Thomas Chalmers |
 | Hannah Hawkins | Helen Gahagan |
@@ -492,6 +584,7 @@ No pre-Broadway engagement recorded.
 | Julia Musette | Gertrude Flynn |
 | Lord Berkeley Beresfield | Roland Bottomley |
 | Madame Lorska | Helen Freeman |
+| Mike; Speed Jake | C Russell Sage |
 | Mother O'Brien | Lida Kane |
 | Mrs. Kate Hawkins | Beulah Bondi |
 | Mrs. Schiller | Louise Beaudet |
@@ -501,6 +594,7 @@ No pre-Broadway engagement recorded.
 | Speed Jake | C Russell Sage |
 | Swede | Einar Svalbe |
 | Thomas Carter | Frank Camp |
+| Thomas Carter | Frank E Camp |
 | Whiskey Truman | Clifford Dempsey |
 | Yank | Ivan Arbuckle |
 
@@ -510,6 +604,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -518,18 +616,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Melvyn Douglas |
 | director (staging) | Melvyn Douglas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Leigh Morrison |
 | scenic designer | Leigh Morrison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | George Bushar, John Tuerk |
 | producer | John Tuerk |
 
 ## Stage Crew
@@ -544,6 +645,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dan Totheroh, George O'Neil |
 | playwright | Dan Totheroh |
 
 ## Box Office
@@ -564,7 +666,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

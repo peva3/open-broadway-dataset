@@ -114,16 +114,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Lewis L Russell"
+      person_id: "67036"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Antoinette Perry"
+      person_id: "pbp-antoinetteperry"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
   producers:
     - role: "producer"
+      name: "Brock Pemberton"
+      person_id: "13045"
+    - role: "Producer"
       name: "Brock Pemberton"
       person_id: "13045"
   crew:
@@ -133,6 +151,12 @@ people:
     - role: "stage manager"
       name: "Henry Levin"
       person_id: "46242"
+    - role: "Stage Manager"
+      name: "Henry Levin"
+      person_id: "46242"
+    - role: "Assistant Stage Manager"
+      name: "Arthur Hughes"
+      person_id: "7078"
   orchestra: []
   replacements: []
 box_office:
@@ -196,6 +220,7 @@ sources:
 | --- | --- |
 | Opened | 1941-09-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-01-03 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -222,6 +247,7 @@ No pre-Broadway engagement recorded.
 | Sheriff Preble | Percy Kilbride |
 | The Professor | Frederic Tozere |
 | The Rev. Dr. Clarence Underhill | Howard St John |
+| Unnamed role | Lewis L Russell |
 | Zadoc Grimes | Howard Freeman |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -230,24 +256,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Antoinette Perry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Thomas Kilpatrick |
+| Press Agent | Bill Doll |
+| Producer | Brock Pemberton |
 | company manager | Tom Kilpatrick |
 | producer | Brock Pemberton |
 
@@ -255,6 +291,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Arthur Hughes |
+| Stage Manager | Henry Levin |
 | assistant stage manager | Arthur Hughes |
 | stage manager | Henry Levin |
 
@@ -264,7 +302,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Parker Fennelly |
 
 ## Box Office
 

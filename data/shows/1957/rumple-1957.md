@@ -226,15 +226,191 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "J.B. Conway"
+      performer: "Milo Boulton"
+      person_id: "80032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Judy's Friend; Nurse"
+      performer: "Sari Clymas"
+      person_id: "98836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; He Who Gets Slapped; Photographer; Weird One"
+      performer: "Elliott Gould"
+      person_id: "30074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Match Box"
+      performer: "Claire Gunderman"
+      person_id: "18352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brannigan; Lt. Mallory; Voice of Oblivia"
+      performer: "Ken Harvey"
+      person_id: "63162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Weird One"
+      performer: "Gail Kuhr"
+      person_id: "37525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Girl on a Bench; Weird One"
+      performer: "Doris Lorenz"
+      person_id: "24715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Dissenter"
+      performer: "George Martin"
+      person_id: "39096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Weird One"
+      performer: "William Milié"
+      person_id: "111185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Girl on a Bench; Weird One"
+      performer: "Lila Popper"
+      person_id: "67207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Photographer"
+      performer: "Larry Stevens"
+      person_id: "64807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Judy's Friend"
+      performer: "Janyce Ann Wagner"
+      person_id: "53047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Judy's Friend; The Unravelled"
+      performer: "Bonnie West"
+      person_id: "12454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Reporter"
+      performer: "Eddie Weston"
+      person_id: "26832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Powder Room; Weird One"
+      performer: "Patricia White"
+      person_id: "87126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Judy's Friend"
+      performer: "Sally Wile"
+      person_id: "98001"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dr. Wellington Winslow; Nelson Crandal"
+      performer: "Ken Harvey"
+      person_id: "63162"
+      covers: null
+      start: null
+      end: null
+    - character: "Judy Marlowe"
+      performer: "Ginny Perlowin"
+      person_id: "40636"
+      covers: null
+      start: null
+      end: null
+    - character: "Rumple"
+      performer: "Jackie Warner"
+      person_id: "50838"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate Drew"
+      performer: "Bonnie West"
+      person_id: "12454"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna"
+      performer: "Sally Wile"
+      person_id: "98001"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Frederick Dvonch"
+      person_id: "36905"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Donohue"
+      person_id: "50203"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Bob Hamilton"
+      person_id: "12015"
     - department: "design"
       role: "lighting designer"
       name: "George Jenkins"
       person_id: "38939"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+  producers:
+    - role: "Producer"
+      name: "Paula Stone"
+      person_id: "88184"
+    - role: "Producer"
+      name: "Michael Sloane"
+      person_id: "pbp-michaelsloane"
   crew:
     - role: "stage manager"
       name: "Chet O'Brien"
@@ -242,6 +418,15 @@ people:
     - role: "production stage manager"
       name: "Edward Padula"
       person_id: "28192"
+    - role: "Production Stage Manager"
+      name: "Edward Padula"
+      person_id: "28192"
+    - role: "Stage Manager"
+      name: "Chet O'Brien"
+      person_id: "17575"
+    - role: "Stage Manager"
+      name: "Clayton Coots"
+      person_id: "18927"
   orchestra: []
   replacements: []
 box_office:
@@ -288,11 +473,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -330,6 +513,7 @@ It was produced on Broadway in 1957.
 | --- | --- |
 | Opened | 1957-11-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-12-14 |
 | Performances | 45 |
 | Intermissions | 1 |
@@ -347,6 +531,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anna | Barbara Perry |
 | Barney | Jackie Warner |
+| Brannigan; Lt. Mallory; Voice of Oblivia | Ken Harvey |
 | Chief of Oblivia | Clayton Coots |
 | Dr. Wellington Winslow | Jerome Cowan |
 | Ensemble | Bill Carter |
@@ -356,9 +541,24 @@ No pre-Broadway engagement recorded.
 | Ensemble | Larry Stevens |
 | Ensemble | Roy Palmer |
 | Ensemble | Sari Clymas |
+| Ensemble; Girl on a Bench; Weird One | Doris Lorenz |
+| Ensemble; Girl on a Bench; Weird One | Lila Popper |
+| Ensemble; He Who Gets Slapped; Photographer; Weird One | Elliott Gould |
+| Ensemble; Judy's Friend | Janyce Ann Wagner |
+| Ensemble; Judy's Friend | Sally Wile |
+| Ensemble; Judy's Friend; Nurse | Sari Clymas |
+| Ensemble; Judy's Friend; The Unravelled | Bonnie West |
+| Ensemble; Photographer | Larry Stevens |
+| Ensemble; Reporter | Eddie Weston |
+| Ensemble; The Dissenter | George Martin |
+| Ensemble; The Match Box | Claire Gunderman |
+| Ensemble; The Powder Room; Weird One | Patricia White |
+| Ensemble; Weird One | William Milié |
+| Ensemble; Weird One | Gail Kuhr |
 | Ginny | Ginny Perlowin |
 | Girl on a Bench | Lila Popper |
 | J. B. Conway | Milo Boulton |
+| J.B. Conway | Milo Boulton |
 | Judy Marlowe | Lois O'Brien |
 | Judy's Friend | Bonnie West |
 | Judy's Friend | Sally Wile |
@@ -378,32 +578,56 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna | Sally Wile | Understudy/Swing |
+| Dr. Wellington Winslow; Nelson Crandal | Ken Harvey | Understudy/Swing |
+| Judy Marlowe | Ginny Perlowin | Understudy/Swing |
+| Kate Drew | Bonnie West | Understudy/Swing |
+| Rumple | Jackie Warner | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Frederick Dvonch |
+| Orchestrations | Ted Royal |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Bob Hamilton |
+| Director | Jack Donohue |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | lighting designer | George Jenkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Robert Rapport |
+| Press Representative | Bill Doll, Maurice Turet, Samuel J Friedman, Shirley Herz |
+| Producer | Michael Sloane, Paula Stone |
 | press representative | Samuel J Friedman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Edward Padula |
+| Stage Manager | Chet O'Brien, Clayton Coots |
 | production stage manager | Edward Padula |
 | stage manager | Chet O'Brien |
 
@@ -413,7 +637,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Irving Phillips |
+| Dance Arrangements | Robert Atwood |
+| Lyrics | Frank Reardon |
+| Music | Ernest G. Schweikert |
 
 ## Box Office
 
@@ -440,13 +669,12 @@ Nelson Crandal, a cartoonist, has been traumatized by an accident and is unable 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-04-12"
   opening: "1994-04-24"
   closing: "1994-06-26"
 counts:
-  previews: null
+  previews: 15
   performances: 73
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1994-04-24"
       end: "1994-06-26"
@@ -80,6 +80,10 @@ people:
       role: "composer (incidental music)"
       name: "William Bolcom"
       person_id: "110271"
+    - department: "music"
+      role: "Incidental Music"
+      name: "William Bolcom"
+      person_id: "110271"
     - department: "direction"
       role: "assistant director"
       name: "John Rando"
@@ -88,6 +92,14 @@ people:
       role: "director"
       name: "John Tillinger"
       person_id: "58682"
+    - department: "direction"
+      role: "Director"
+      name: "John Tillinger"
+      person_id: "58682"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "John Rando"
+      person_id: "58401"
     - department: "design"
       role: "lighting designer"
       name: "Brian Nason"
@@ -104,6 +116,26 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian Nason"
+      person_id: "12919"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (in association with)"
       name: "Herb Alpert"
@@ -114,6 +146,27 @@ people:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Lars Schmidt"
+      person_id: "pbp-larsschmidt"
+    - role: "Producer"
+      name: "Spring Sirkin"
+      person_id: "100712"
+    - role: "Producer"
+      name: "Terri B. Childs"
+      person_id: "pbp-terribchilds"
+    - role: "Producer"
+      name: "Timothy Childs"
+      person_id: "105040"
+    - role: "Associate Producer"
+      name: "Herbert Goldsmith"
+      person_id: "pbp-herbertgoldsmith"
   crew:
     - role: "stage manager"
       name: "Diane DiVita"
@@ -121,6 +174,12 @@ people:
     - role: "production stage manager"
       name: "Pamela Singer"
       person_id: "86685"
+    - role: "Production Stage Manager"
+      name: "Pamela Singer"
+      person_id: "86685"
+    - role: "Stage Manager"
+      name: "Diane DiVita"
+      person_id: "23367"
   orchestra: []
   replacements: []
 box_office:
@@ -224,7 +283,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -252,7 +310,7 @@ sources:
 
 # Broken Glass
 
-*Original play · opened 24 April 1994 at the Booth Theatre (Broadway), New York*
+*Original play · opened 24 April 1994 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -263,12 +321,13 @@ Broken Glass is a 1994 play by Arthur Miller, focusing on a couple in New York C
 | Field | Value |
 | --- | --- |
 | Opened | 1994-04-24 |
-| Previewed from | — |
+| Previewed from | 1994-04-12 |
+| Previews | 15 |
 | Closed | 1994-06-26 |
 | Performances | 73 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -292,16 +351,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | William Bolcom |
 | composer (incidental music) | William Bolcom |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | John Rando |
+| Director | John Tillinger |
 | assistant director | John Rando |
 | director | John Tillinger |
 
@@ -309,6 +375,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Santo Loquasto |
+| Lighting Design | Brian Nason |
+| Scenic Design | Santo Loquasto |
+| Sound Design | T Richard Fitzgerald |
+| Wig Design | Paul Huntley |
 | costume designer | Santo Loquasto |
 | lighting designer | Brian Nason |
 | sound designer | T Richard Fitzgerald |
@@ -318,6 +389,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Herbert Goldsmith |
+| Casting | Jay Binder, Terry Fay |
+| Company Manager | Tom Santopietro |
+| General Manager | Stuart Thompson |
+| Press Representative | Bill Evans |
+| Producer | Lars Schmidt, Robert Whitehead, Roger L Stevens, Spring Sirkin, Terri B. Childs, Timothy Childs |
 | advertising | Inc. Serino Coyne |
 | associate producer | Herb Goldsmith |
 | casting | Terry Fay |
@@ -331,6 +409,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Pamela Singer |
+| Stage Manager | Diane DiVita |
 | production stage manager | Pamela Singer |
 | stage manager | Diane DiVita |
 
@@ -342,6 +422,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Herb Alpert |
+| World Premiere Production presented | The Long Wharf Theatre |
+| Writer | Arthur Miller |
 | playwright | Arthur Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -384,7 +467,6 @@ After an argument with his boss, Philip suffers a heart attack and begins dying 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.

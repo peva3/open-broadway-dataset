@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-01-15"
   opening: "1993-01-19"
   closing: "1993-01-31"
 counts:
-  previews: null
+  previews: 4
   performances: 14
   intermissions: 0
 runtime_minutes: null
@@ -100,6 +100,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Choir"
+      performer: "The Boys Choir Harlem"
+      person_id: "pbp-theboyschoirharlem"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Narrator / Dancer"
+      performer: "Carmen DeLavallade"
+      person_id: "14613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ex Girlfriend"
+      person_id: "pbp-exgirlfriend"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers"
+      performer: "Images USA"
+      person_id: "48173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rappers"
+      performer: "Leaders New School"
+      person_id: "pbp-leadersnewschool"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Puppets"
+      performer: "The Legendary Crowtations"
+      person_id: "pbp-thelegendarycrowtations"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer / Guitarist"
+      performer: "Mike E"
+      person_id: "pbp-mikee"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -120,6 +169,18 @@ people:
       role: "music arranger"
       name: "Robert Sadin"
       person_id: "94772"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jack Jeffers"
+      person_id: "50357"
+    - department: "music"
+      role: "Conductor"
+      name: "Jack Jeffers"
+      person_id: "50357"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Sebesky"
+      person_id: "24103"
     - department: "direction"
       role: "director (staging)"
       name: "Geoffrey Holder"
@@ -128,6 +189,10 @@ people:
       role: "assistant to the director"
       name: "Harold Pierson"
       person_id: "43397"
+    - department: "direction"
+      role: "Staging"
+      name: "Geoffrey Holder"
+      person_id: "38199"
     - department: "design"
       role: "scenic designer"
       name: "Fredda Slavin"
@@ -140,6 +205,22 @@ people:
       role: "lighting designer"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Fredda Slavin"
+      person_id: "36744"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jan Nebozenko"
+      person_id: "52422"
   producers:
     - role: "assistant to the producer"
       name: "Cassandra Reeves"
@@ -150,6 +231,15 @@ people:
     - role: "executive producer"
       name: "Walter J Turnbull"
       person_id: "109133"
+    - role: "Executive Producer"
+      name: "Walter J Turnbull"
+      person_id: "109133"
+    - role: "Co-Producer"
+      name: "Gail Hamilton"
+      person_id: "pbp-gailhamilton"
+    - role: "Co-Producer"
+      name: "Richard Levin"
+      person_id: "92917"
   crew:
     - role: "stage manager"
       name: "James Carter"
@@ -157,6 +247,12 @@ people:
     - role: "production stage manager"
       name: "Kenneth Hanson"
       person_id: "63352"
+    - role: "Production Stage Manager"
+      name: "Kenneth Hanson"
+      person_id: "63352"
+    - role: "Stage Manager"
+      name: "James Carter"
+      person_id: "51319"
   orchestra: []
   replacements: []
 box_office:
@@ -206,7 +302,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -235,7 +330,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1993-01-19 |
-| Previewed from | — |
+| Previewed from | 1993-01-15 |
+| Previews | 4 |
 | Closed | 1993-01-31 |
 | Performances | 14 |
 | Intermissions | 0 |
@@ -251,16 +347,23 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Choir | The Boys Choir Harlem |
 | Guitarist | Kenny Burrell |
 | Magic | Gay Blackstone |
 | Magic | Harry Blackstone |
 | Narrator / Dancer | Carmen De Lavallade |
+| Narrator / Dancer | Carmen DeLavallade |
 | Narrator / Singer | Ron Richardson |
 | Poetry | Glory Van Scott |
 | Poetry | Juanita Fleming |
 | Poetry | Richard Lawson |
+| Puppets | The Legendary Crowtations |
+| Rappers | Leaders New School |
 | Singer | Joyce Mathis |
+| Singer | Ex Girlfriend |
 | Singer / Guitarist | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Singer / Guitarist | Mike E |
+| Singers | Images USA |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -268,10 +371,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Jack Jeffers |
+| Music Orchestrations | Don Sebesky |
+| Musical Director | Jack Jeffers |
 | associate musical director | Onaje Allan Gumbs |
 | conductor | Jack Jeffers |
 | music arranger | Robert Sadin |
@@ -281,6 +391,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Geoffrey Holder |
 | assistant to the director | Harold Pierson |
 | director (staging) | Geoffrey Holder |
 
@@ -288,6 +399,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Scenic Design | Fredda Slavin |
+| Sound Design | Jan Nebozenko |
 | lighting designer | Jules Fisher |
 | scenic designer | Fredda Slavin |
 | sound designer | Jan Nebozenko |
@@ -296,6 +410,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Co-Producer | Gail Hamilton, Richard Levin |
+| Company Manager | Leo K Cohen |
+| Executive Producer | Walter J Turnbull |
+| Press Representative | Danielides Communications |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producer | Cassandra Reeves |
 | company manager | Leo K Cohen |
@@ -307,6 +426,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Kenneth Hanson |
+| Stage Manager | James Carter |
 | production stage manager | Kenneth Hanson |
 | stage manager | James Carter |
 
@@ -318,6 +439,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | M. Roger Holland, II, Robert Sadin |
+| Technical Supervisor | Willard Shaffer |
 | technical supervisor | Willard Shaffer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -352,7 +475,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

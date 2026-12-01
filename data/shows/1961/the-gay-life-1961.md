@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-11-16"
   opening: "1961-11-18"
   closing: "1962-02-24"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1961-11-18"
       end: "1962-02-24"
@@ -360,7 +360,119 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dancing Ensemble; Usher"
+      performer: "Sterling Clark"
+      person_id: "101448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doorman; Otto"
+      performer: "Rico Froehlich"
+      person_id: "93389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; Waiter"
+      performer: "Russell Goodwin"
+      person_id: "96950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; Waiter"
+      performer: "Ted Lambrinos"
+      person_id: "103235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Headwaiter; Singing Ensemble"
+      performer: "Carl Nicholas"
+      person_id: "14348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; Waiter"
+      performer: "Hal Norman"
+      person_id: "42921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Proprietor; Singing Ensemble"
+      performer: "Michael Quinn"
+      person_id: "pbp-michaelquinn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna; Singing Ensemble"
+      performer: "Joanne Spiller"
+      person_id: "56141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Photographer"
+      performer: "Gerald Teijelo"
+      person_id: "39949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Grandmother"
+      performer: "Aura Vainio"
+      person_id: "7756"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Anatol"
+      performer: "Stephen Elliott"
+      person_id: "101254"
+      covers: null
+      start: null
+      end: null
+    - character: "Mimi"
+      performer: "June Card"
+      person_id: "61392"
+      covers: null
+      start: null
+      end: null
+    - character: "Liesl Brandel"
+      performer: "Luce Ennis"
+      person_id: "69748"
+      covers: null
+      start: null
+      end: null
+    - character: "Franz; The Great Gaston"
+      performer: "Rico Froehlich"
+      person_id: "93389"
+      covers: null
+      start: null
+      end: null
+    - character: "Herr Brandel"
+      performer: "Michael Quinn"
+      person_id: "pbp-michaelquinn"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna; Helene"
+      performer: "Nancy Radcliffe"
+      person_id: "83573"
+      covers: null
+      start: null
+      end: null
+    - character: "Frau Brandel"
+      performer: "Joanne Spiller"
+      person_id: "56141"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -384,6 +496,22 @@ people:
       role: "dance music arranger"
       name: "Robert Starer"
       person_id: "94838"
+    - department: "music"
+      role: "Musical Director"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Karen Gustafson"
+      person_id: "61786"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Herbert Greene"
+      person_id: "46612"
     - department: "direction"
       role: "director"
       name: "Gerald Freedman"
@@ -400,6 +528,14 @@ people:
       role: "assistant to the choreographer"
       name: "Nora Kaye"
       person_id: "85195"
+    - department: "direction"
+      role: "Director"
+      name: "Gerald Freedman"
+      person_id: "39870"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Herbert Ross"
+      person_id: "46704"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -412,8 +548,27 @@ people:
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
@@ -426,8 +581,44 @@ people:
     - role: "production stage manager"
       name: "Kermit Kegley"
       person_id: "63554"
+    - role: "Production Stage Manager"
+      name: "Kermit Kegley"
+      person_id: "63554"
+    - role: "Stage Manager"
+      name: "Clifford Cothren"
+      person_id: "19065"
+    - role: "Assistant Stage Manager"
+      name: "Charles McDaniel"
+      person_id: "16719"
+    - role: "Assistant Stage Manager"
+      name: "Rico Froehlich"
+      person_id: "93389"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Tony Russo"
+      person_id: "105959"
+      character: "Baron"
+    - role: "Replacement Performer"
+      name: "Vernon Wendorf"
+      person_id: "107025"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Ben Gillespie"
+      person_id: "9190"
+      character: "Dancing Ensemble; Photographer"
+    - role: "Replacement Performer"
+      name: "June Card"
+      person_id: "61392"
+      character: "Liesl Brandel"
+    - role: "Replacement Performer"
+      name: "Nancy Radcliffe"
+      person_id: "83573"
+      character: "Magda"
+    - role: "Replacement Performer"
+      name: "Leslie Franzos"
+      person_id: "66685"
+      character: "Mimi"
 box_office:
   source: null
   first_week: null
@@ -503,7 +694,7 @@ awards:
     result: "nominated"
     recipient: "Oliver Smith"
     recipient_type: "person"
-    person_id: null
+    person_id: "85993"
     productions:
       - "The Gay Life"
     production_ids:
@@ -517,11 +708,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -546,7 +735,7 @@ sources:
 
 # The Gay Life
 
-*Original musical · opened 18 November 1961 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 18 November 1961 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -558,12 +747,13 @@ Based on a cycle of seven short plays by Arthur Schnitzler, published in 1893 an
 | Field | Value |
 | --- | --- |
 | Opened | 1961-11-18 |
-| Previewed from | — |
+| Previewed from | 1961-11-16 |
+| Previews | unknown |
 | Closed | 1962-02-24 |
 | Performances | 113 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -577,6 +767,7 @@ No pre-Broadway engagement recorded.
 | Anatol | Stephen Elliott |
 | Anatol | Walter Chiari |
 | Anna | Joanne Spiller |
+| Anna; Singing Ensemble | Joanne Spiller |
 | Dancing Ensemble | Sterling Clark |
 | Dancing Ensemble | Thatcher Clarke |
 | Dancing Ensemble | Bettye Jenkins |
@@ -595,9 +786,14 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Michel Stuart |
 | Dancing Ensemble | Patrick King |
 | Dancing Ensemble | Ray Kirchner |
+| Dancing Ensemble; Grandmother | Aura Vainio |
+| Dancing Ensemble; Photographer | Gerald Teijelo |
+| Dancing Ensemble; Usher | Sterling Clark |
+| Doorman; Otto | Rico Froehlich |
 | Franz | Leonard Elliott |
 | Frau Brandel | Lu Leonard |
 | Headwaiter | Carl Nicholas |
+| Headwaiter; Singing Ensemble | Carl Nicholas |
 | Helene | Jeanne Bal |
 | Herr Brandel | Loring Smith |
 | Liesl Brandel | Barbara Cook |
@@ -607,6 +803,7 @@ No pre-Broadway engagement recorded.
 | Otto | Rico Froehlich |
 | Photographer | Gerald Teijelo |
 | Proprietor | "ii" Michael Quinn |
+| Proprietor; Singing Ensemble | Michael Quinn |
 | Singing Ensemble | Tony LaRusso |
 | Singing Ensemble | Tony Russo |
 | Singing Ensemble | Carole O'Hara |
@@ -617,6 +814,9 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Loyce Baker |
 | Singing Ensemble | Luce Ennis |
 | Singing Ensemble | Nancy Radcliffe |
+| Singing Ensemble; Waiter | Ted Lambrinos |
+| Singing Ensemble; Waiter | Hal Norman |
+| Singing Ensemble; Waiter | Russell Goodwin |
 | The Great Gaston | Jack Adams |
 | Waiter | Ted Lambrinos |
 | Waiter | Hal Norman |
@@ -626,12 +826,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anatol | Stephen Elliott | Understudy/Swing |
+| Anna; Helene | Nancy Radcliffe | Understudy/Swing |
+| Franz; The Great Gaston | Rico Froehlich | Understudy/Swing |
+| Frau Brandel | Joanne Spiller | Understudy/Swing |
+| Herr Brandel | Michael Quinn | Understudy/Swing |
+| Liesl Brandel | Luce Ennis | Understudy/Swing |
+| Mimi | June Card | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baron | Tony Russo | Replacement Performer |
+| Dancing Ensemble | Vernon Wendorf | Replacement Performer |
+| Dancing Ensemble; Photographer | Ben Gillespie | Replacement Performer |
+| Liesl Brandel | June Card | Replacement Performer |
+| Magda | Nancy Radcliffe | Replacement Performer |
+| Mimi | Leslie Franzos | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Karen Gustafson |
+| Music Orchestrations | Don Walker |
+| Musical Director | Herbert Greene |
+| Vocal Arrangements | Herbert Greene |
 | associate conductor | Karen Gustafson |
 | dance music arranger | Robert Starer |
 | lyricist | Howard Dietz |
@@ -642,6 +865,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gerald Freedman |
+| Musical Staging | Herbert Ross |
 | assistant to the choreographer | Nora Kaye |
 | choreographer | "ii" Herbert Ross |
 | choreographer (musical staging) | Herbert Ross |
@@ -651,6 +876,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Hair Design | Ronald Demann |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Smith |
 | costume designer | Lucinda Ballard |
 | hair designer | Ronald De Mann |
 | lighting designer | Jean Rosenthal |
@@ -659,6 +888,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Lillian Stein |
+| Company Manager | Milton Pollack |
+| General Manager | Max Allentuck |
+| General Press Representative | Dick Weaver |
+| Producer | Kermit Bloomgarden |
 | casting | Lillian Stein |
 | company manager | Milton Pollack |
 | general manager | Max Allentuck |
@@ -669,6 +903,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Charles McDaniel, Rico Froehlich |
+| Production Stage Manager | Kermit Kegley |
+| Stage Manager | Clifford Cothren |
 | assistant stage manager | Charles McDaniel |
 | production stage manager | Kermit Kegley |
 | stage manager | Cliff Cothren |
@@ -681,6 +918,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Jean Rosenthal | Marian Kinsella |
+| Assistant to Lucinda Ballard | Florence Klotz |
+| Assistant to Oliver Smith | Jack Brown |
+| Book | Fay Kanin, Michael Kanin |
+| Dance Arrangements | Robert Starer |
+| Lyrics | Arthur Schwartz, Howard Dietz |
+| Magical Illusions Creation and Design | Jack Adams |
+| Music | Arthur Schwartz, Howard Dietz |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Suggested by <i>Anatol</i> by | Arthur Schnitzler |
+| Supervisor Copyist | Mathilde Pincus |
 | assistant to jean rosenthal | Marian Kinsella |
 | assistant to lucinda ballard | Florence Klotz |
 | assistant to oliver smith | Jack Brown |
@@ -720,14 +968,13 @@ Anatol learns that Mimi plans on leaving him, and he invents a story about his r
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

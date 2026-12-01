@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-11-10"
   opening: "1980-11-30"
   closing: "1980-12-13"
 counts:
-  previews: null
+  previews: 24
   performances: 16
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1980-11-30"
       end: "1980-12-13"
@@ -128,7 +128,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Performer"
+      performer: "Debbie Gravitte"
+      person_id: "22632"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "For Wayne Cilento and Don Correia"
+      performer: "Robert Brubach"
+      person_id: "93810"
+      covers: null
+      start: null
+      end: null
+    - character: "For David Holliday, David Ruprecht, and Jim Walton"
+      performer: "Michael Byers"
+      person_id: "78511"
+      covers: null
+      start: null
+      end: null
+    - character: "For Andrea Akers, Debbie Shapiro, Virginia Sandifur, and Jo Sullivan"
+      performer: "Emily Grinspan"
+      person_id: "30707"
+      covers: null
+      start: null
+      end: null
+    - character: "For Jill Cook and Virginia Sandifur"
+      performer: "Barbara Hanks"
+      person_id: "8244"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -152,6 +183,18 @@ people:
       role: "musical director"
       name: "Yolanda Segovia"
       person_id: "112295"
+    - department: "music"
+      role: "Musical Director"
+      name: "Yolanda Segovia"
+      person_id: "112295"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Marvin Laird"
+      person_id: "75475"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Bill Byers"
+      person_id: "11063"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Barbara Hanks"
@@ -162,6 +205,14 @@ people:
       person_id: "37199"
     - department: "direction"
       role: "choreographer"
+      name: "Tony Stevens"
+      person_id: "105971"
+    - department: "direction"
+      role: "Director"
+      name: "Fritz Holt"
+      person_id: "37199"
+    - department: "direction"
+      role: "Choreographer"
       name: "Tony Stevens"
       person_id: "105971"
     - department: "design"
@@ -176,6 +227,26 @@ people:
       role: "hair designer"
       name: "Ted Azar"
       person_id: "103171"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Larry Spurgeon"
+      person_id: "64805"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ted Azar"
+      person_id: "103171"
   producers:
     - role: "producer (in association with)"
       name: "Inc. Emhan"
@@ -183,6 +254,12 @@ people:
     - role: "producer"
       name: "Gladys Rackmil"
       person_id: "40857"
+    - role: "Producer"
+      name: "Gladys Nederlander"
+      person_id: "40848"
+    - role: "Producer"
+      name: "Fred Levinson"
+      person_id: "pbp-fredlevinson"
   crew:
     - role: "production stage manager"
       name: "Lani Ball"
@@ -193,6 +270,18 @@ people:
     - role: "stage manager"
       name: "TL Boston"
       person_id: "102893"
+    - role: "Production Stage Manager"
+      name: "Lani Ball"
+      person_id: "64594"
+    - role: "Stage Manager"
+      name: "TL Boston"
+      person_id: "102893"
+    - role: "Assistant Stage Manager"
+      name: "Michael Byers"
+      person_id: "78511"
+    - role: "Production Stage Manager"
+      name: "A. Robert Altshuler"
+      person_id: "pbp-arobertaltshuler"
   orchestra: []
   replacements: []
 box_office:
@@ -224,12 +313,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -248,19 +334,20 @@ sources:
 
 # Perfectly Frank
 
-*Original revue · opened 30 November 1980 at the Hayes Theatre, New York*
+*Original revue · opened 30 November 1980 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1980-11-30 |
-| Previewed from | — |
+| Previewed from | 1980-11-10 |
+| Previews | 24 |
 | Closed | 1980-12-13 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -275,6 +362,7 @@ No pre-Broadway engagement recorded.
 | Performer | Wayne Cilento |
 | Performer | David Holliday |
 | Performer | David Ruprecht |
+| Performer | Debbie Gravitte |
 | Performer | Debbie Shapiro |
 | Performer | Don Correia |
 | Performer | Emily Grinspan |
@@ -290,12 +378,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| For Andrea Akers, Debbie Shapiro, Virginia Sandifur, and Jo Sullivan | Emily Grinspan | Understudy/Swing |
+| For David Holliday, David Ruprecht, and Jim Walton | Michael Byers | Understudy/Swing |
+| For Jill Cook and Virginia Sandifur | Barbara Hanks | Understudy/Swing |
+| For Wayne Cilento and Don Correia | Robert Brubach | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Marvin Laird |
+| Music Orchestrations | Bill Byers |
+| Musical Director | Yolanda Segovia |
 | assistant conductor | Marvin Laird |
 | dance music arranger | Ronald Melrose |
 | lyricist | Frank Loesser |
@@ -306,6 +406,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Tony Stevens |
+| Director | Fritz Holt |
 | assistant to the choreographer | Barbara Hanks |
 | choreographer | Tony Stevens |
 | director | Fritz Holt |
@@ -314,6 +416,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Falabella |
+| Hair Design | Ted Azar |
+| Lighting Design | Ken Billington |
+| Scenic Design | John Falabella |
+| Sound Design | Larry Spurgeon |
 | hair designer | Ted Azar |
 | lighting designer | Ken Billington |
 | sound designer | Larry Spurgeon |
@@ -322,6 +429,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Casting | Amos Abrams |
+| Company Manager | Michael O'Rand |
+| General Manager | Soloway  Francis |
+| General Press Representative | Shirley+Herz+Associates |
+| Press Associate | Sam Rudy |
+| Producer | Fred Levinson, Gladys Nederlander |
 | advertising | Jon Wilner |
 | casting | Amos Abrams |
 | company manager | Michael O'Rand |
@@ -335,6 +449,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Michael Byers |
+| Production Stage Manager | A. Robert Altshuler, Lani Ball |
+| Stage Manager | TL Boston |
 | assistant stage manager | Michael Byers |
 | production stage manager | Lani Ball |
 | stage manager | TL Boston |
@@ -347,6 +464,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Arrangements | Ron Melrose |
+| Dance Captain | Robert Brubach |
+| Featured Songs | Alfred Newman, Arthur Schwartz, Burton Lane, Frederick Hollander, Gene Krupa, Hoagy Carmichael, Jimmy McHugh, Joseph J Lilley, Joseph Meyer, Jule Styne, Lawrence Welk, Louis Alter, Manning Sherwin, Matt Malneck, Milton Delug, Remo Biondi, Victor Schertzinger |
+| Lyrics | Frank Loesser |
+| Music | Frank Loesser |
+| Music Consultant | Larry Grossman |
+| Music Contractor | Joel Kaye |
+| Photographer | Jay Thompson, Martha Swope |
+| Produced in Association with | Emhan, Inc. |
 | conceiver | Kenny Solms |
 | dance captain | Robert Brubach |
 | music contractor | Joel Kaye |
@@ -372,8 +498,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -381,7 +505,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

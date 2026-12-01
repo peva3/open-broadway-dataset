@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-11-11"
   opening: "1974-12-23"
   closing: "1975-01-04"
 counts:
-  previews: null
+  previews: 51
   performances: 16
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1974-12-23"
       end: "1975-01-04"
@@ -233,7 +233,189 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Boy; Acrobat"
+      performer: "Jeff Spielman"
+      person_id: "54227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Slats; Tap Dancer"
+      performer: "James Brennan"
+      person_id: "51252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baton Twirler; Boy; Happy Days Quartet"
+      performer: "Tim Cassidy"
+      person_id: "104928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coed; Millie"
+      performer: "Paula Cinko"
+      person_id: "88122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tap Dancer; Windy"
+      performer: "Terry Eno"
+      person_id: "103534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baton Twirler; Coed"
+      performer: "Lynda Goodfriend"
+      person_id: "70372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Baton Twirler; Coed"
+      performer: "Lisa Guignard"
+      person_id: "67989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Coed"
+      performer: "Mary Ann Lipson"
+      person_id: "75542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Boy; Colton Player"
+      performer: "Ernie Pysher"
+      person_id: "31650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pat; Professor Kenyon"
+      performer: "Jana Robbins"
+      person_id: "52445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Happy Days Quartet"
+      performer: "Randall Robbins"
+      person_id: "91303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Happy Days Quartet; Tom Marlowe"
+      performer: "Scott Stevensen"
+      person_id: "99067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Happy Days Quartet"
+      performer: "David Thomé"
+      person_id: "22343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coed; Flo"
+      performer: "Rebecca York"
+      person_id: "91915"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Kathel Carson"
+      person_id: "62186"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "David Fredericks"
+      person_id: "21741"
+      covers: null
+      start: null
+      end: null
+    - character: "Pooch Kearney; Sylvester"
+      performer: "James Brennan"
+      person_id: "51252"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby Randall"
+      performer: "Tommy Breslin"
+      person_id: "105717"
+      covers: null
+      start: null
+      end: null
+    - character: "Slats"
+      performer: "Tim Cassidy"
+      person_id: "104928"
+      covers: null
+      start: null
+      end: null
+    - character: "Pat"
+      performer: "Paula Cinko"
+      person_id: "88122"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom Marlowe"
+      performer: "Terry Eno"
+      person_id: "103534"
+      covers: null
+      start: null
+      end: null
+    - character: "Connie Lane"
+      performer: "Anne Kaye"
+      person_id: "5846"
+      covers: null
+      start: null
+      end: null
+    - character: "Flo"
+      performer: "Sally O'Donnell"
+      person_id: "97966"
+      covers: null
+      start: null
+      end: null
+    - character: "Beef Saunders"
+      performer: "Ernie Pysher"
+      person_id: "31650"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Johnson"
+      performer: "Randall Robbins"
+      person_id: "91303"
+      covers: null
+      start: null
+      end: null
+    - character: "Windy"
+      performer: "David Thomé"
+      person_id: "22343"
+      covers: null
+      start: null
+      end: null
+    - character: "Babe O'Day"
+      performer: "Rebecca York"
+      person_id: "91915"
+      covers: null
+      start: null
+      end: null
+    - character: "Millie"
+      performer: "Marcia Lynn Watkins"
+      person_id: "72171"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -253,6 +435,30 @@ people:
       role: "orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Musical Director"
+      name: "Liza Redfield"
+      person_id: "68159"
+    - department: "music"
+      role: "Dance and incidental music composed and arranged"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Timothy Gray"
+      person_id: "105059"
     - department: "direction"
       role: "assistant choreographer"
       name: "Arthur Faria"
@@ -261,6 +467,18 @@ people:
       role: "choreographer"
       name: "Donald Saddler"
       person_id: "24365"
+    - department: "direction"
+      role: "Director"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Arthur Faria"
+      person_id: "6989"
     - department: "design"
       role: "costume designer"
       name: "Donald Brooks"
@@ -277,8 +495,39 @@ people:
       role: "sound designer"
       name: "Tony Alloy"
       person_id: "105832"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Anthony Alloy"
+      person_id: "6115"
   producers:
     - role: "associate producer"
+      name: "Frank Montalvo"
+      person_id: "35785"
+    - role: "Producer"
+      name: "Harry Rigby"
+      person_id: "44342"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Associate Producer"
+      name: "Robert Anglund"
+      person_id: "pbp-robertanglund"
+    - role: "Associate Producer"
+      name: "Stan Hurwit"
+      person_id: "pbp-stanhurwit"
+    - role: "Associate Producer"
       name: "Frank Montalvo"
       person_id: "35785"
   crew:
@@ -288,6 +537,12 @@ people:
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "Production Stage Manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "Stage Manager"
+      name: "Craig Jacobs"
+      person_id: "19971"
   orchestra: []
   replacements: []
 box_office:
@@ -319,11 +574,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -346,7 +598,7 @@ sources:
 
 # Good News
 
-*Revival musical · opened 23 December 1974 at the St. James Theatre (Broadway), New York*
+*Revival musical · opened 23 December 1974 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -358,12 +610,13 @@ The show opened on Broadway in 1927, the same year as Show Boat, but though its 
 | Field | Value |
 | --- | --- |
 | Opened | 1974-12-23 |
-| Previewed from | — |
+| Previewed from | 1974-11-11 |
+| Previews | 51 |
 | Closed | 1975-01-04 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -377,43 +630,81 @@ No pre-Broadway engagement recorded.
 | Acrobat | Jeff Spielman |
 | Acrobat | Lisa Guignard |
 | Acrobat | Mary Ann Lipson |
+| Acrobat; Baton Twirler; Coed | Lisa Guignard |
+| Acrobat; Boy; Colton Player | Ernie Pysher |
+| Acrobat; Coed | Mary Ann Lipson |
 | Babe O'Day | Barbara Lail |
 | Baton Twirler | Lynda Goodfriend |
+| Baton Twirler; Boy; Happy Days Quartet | Tim Cassidy |
+| Baton Twirler; Coed | Lynda Goodfriend |
 | Beef Saunders | Joseph Burke |
 | Bill Johnson | Gene Nelson |
 | Bobby Randall | Wayne Bryan |
 | Boy | Tim Cassidy |
 | Boy | Jimmy Brennan |
 | Boy | Michael Austin |
+| Boy; Acrobat | Jeff Spielman |
+| Boy; Happy Days Quartet | David Thomé |
+| Boy; Happy Days Quartet | Randall Robbins |
+| Boy; Slats; Tap Dancer | James Brennan |
 | Coed | Anne Kaye |
 | Coed | Marcia Lynn Watkins |
 | Coed | Rebecca Urich |
 | Coed | Robin Gerson |
 | Coed | Sally O'Donnell |
+| Coed; Flo | Rebecca York |
+| Coed; Millie | Paula Cinko |
 | Colton Player | Ernie Pysher |
 | Connie Lane | Marti Rolph |
 | Happy Days Quartet | David Thomé |
 | Happy Days Quartet | Randall Robbins |
+| Happy Days Quartet; Tom Marlowe | Scott Stevensen |
 | Millie | Paula Cinko |
 | Pat | Jana Robbins |
+| Pat; Professor Kenyon | Jana Robbins |
 | Performer | David Fredericks |
 | Performer | Kathel Carson |
 | Pooch Kearney | Stubby Kaye |
 | Professor Kenyon | Alice Faye |
 | Sylvester | Tommy Breslin |
 | Tap Dancer | Terry Eno |
+| Tap Dancer; Windy | Terry Eno |
 | Tom Marlowe | Scott Stevensen |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Babe O'Day | Rebecca York | Understudy/Swing |
+| Beef Saunders | Ernie Pysher | Understudy/Swing |
+| Bill Johnson | Randall Robbins | Understudy/Swing |
+| Bobby Randall | Tommy Breslin | Understudy/Swing |
+| Connie Lane | Anne Kaye | Understudy/Swing |
+| Flo | Sally O'Donnell | Understudy/Swing |
+| Millie | Marcia Lynn Watkins | Understudy/Swing |
+| Pat | Paula Cinko | Understudy/Swing |
+| Pooch Kearney; Sylvester | James Brennan | Understudy/Swing |
+| Slats | Tim Cassidy | Understudy/Swing |
+| Swing | David Fredericks | Understudy/Swing |
+| Swing | Kathel Carson | Understudy/Swing |
+| Tom Marlowe | Terry Eno | Understudy/Swing |
+| Windy | David Thomé | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Dance and incidental music composed and arranged | Luther Henderson |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | Liza Redfield |
+| Musical Supervisor | Hugh Martin |
+| Vocal Arrangements | Hugh Martin, Timothy Gray |
 | dance/incidental music | Luther Henderson |
 | musical director | Liza Redfield |
 | orchestrator | Philip J Lang |
@@ -423,6 +714,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Arthur Faria |
+| Choreographer | Donald Saddler |
+| Director | Abe Burrows |
 | assistant choreographer | Arthur Faria |
 | choreographer | Donald Saddler |
 
@@ -430,6 +724,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Donald Brooks |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Donald Oenslager |
+| Sound Design | Anthony Alloy |
 | costume designer | Donald Brooks |
 | lighting designer | Tharon Musser |
 | scenic designer | Donald Oenslager |
@@ -439,6 +737,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Frank Montalvo, Robert Anglund, Stan Hurwit |
+| Casting | Howard Feuer |
+| Press Representative | Henry Luhrman Associates |
+| Producer | Harry Rigby, Terry Allen Kramer |
 | associate producer | Frank Montalvo |
 | press representative | Henry Luhrman Associates |
 
@@ -446,6 +748,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Phil Friedman |
+| Stage Manager | Craig Jacobs |
 | production stage manager | Phil Friedman |
 | stage manager | Craig Jacobs |
 
@@ -457,6 +761,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Buddy DeSylva, Frank Mandel, Laurence Schwab |
+| Book Adaptor | Abe Burrows |
+| Lyrics | Buddy DeSylva, Lew Brown, Ray Henderson |
+| Music | Buddy DeSylva, Lew Brown, Ray Henderson |
 | bookwriter | Laurence Schwab |
 
 ## Box Office
@@ -487,15 +795,13 @@ At the end of the first half of the game the score is 3–0 against Tait. Coach 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

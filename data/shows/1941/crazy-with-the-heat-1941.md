@@ -436,6 +436,202 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer; Performer"
+      performer: "Hal Anthony"
+      person_id: "42857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Marion Bailey"
+      person_id: "73953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Gracie Barrie"
+      person_id: "41741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Matthew Bocchino"
+      person_id: "76663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Evelyn Bonefine"
+      person_id: "32813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Busch"
+      person_id: "93828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Eleanor Dawn"
+      person_id: "29013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Harold Gary"
+      person_id: "43284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Ted Gary"
+      person_id: "103207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Luella Gear"
+      person_id: "70101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Phillip Gordon"
+      person_id: "89912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Harry Hale"
+      person_id: "44022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Wilma Horner"
+      person_id: "111848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Willie Howard"
+      person_id: "111763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Helen Hudson"
+      person_id: "45298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Betty Kean"
+      person_id: "10672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Stapleton Kent"
+      person_id: "100991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Philip King"
+      person_id: "89760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Bobby Lane"
+      person_id: "12300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Remi Martell"
+      person_id: "92103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Frances O'Day"
+      person_id: "34778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Dale Priest"
+      person_id: "20538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Irene Reilly"
+      person_id: "48536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Helenita Riordan"
+      person_id: "45848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "David Rollins"
+      person_id: "22207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Jean Stanton"
+      person_id: "53757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Edna Ward"
+      person_id: "27574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Frances Williams"
+      person_id: "34878"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -456,6 +652,14 @@ people:
       role: "vocal music arranger"
       name: "Pete King"
       person_id: "88976"
+    - department: "music"
+      role: "Music Orchestration"
+      name: "Jacques Dallin"
+      person_id: "51013"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Pete King"
+      person_id: "88976"
     - department: "direction"
       role: "director (sketches director)"
       name: "Arthur Sheekman"
@@ -468,6 +672,22 @@ people:
       role: "director (staging)"
       name: "Kurt Kasznar"
       person_id: "64222"
+    - department: "direction"
+      role: "Staging"
+      name: "Kurt Kasznar"
+      person_id: "64222"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Catherine Littlefield"
+      person_id: "15412"
+    - department: "direction"
+      role: "Director"
+      name: "Lew Brown"
+      person_id: "66922"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Sheekman"
+      person_id: "7296"
     - department: "design"
       role: "scenic designer"
       name: "Albert R Johnson"
@@ -476,10 +696,72 @@ people:
       role: "costume designer"
       name: "Lester Polakov"
       person_id: "66863"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Costume Design"
+      name: "Maria Humans"
+      person_id: "pbp-mariahumans"
+  producers:
+    - role: "Producer"
+      name: "Kurt Kasznar"
+      person_id: "64222"
+    - role: "Producer"
+      name: "Ed Sullivan"
+      person_id: "26640"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Victor Borge"
+      person_id: "107135"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Vivian Allen"
+      person_id: "108116"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Carlos Ramirez"
+      person_id: "14529"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Al Kelly"
+      person_id: "1617"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Diosa Costello"
+      person_id: "23637"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Jane Hoffman"
+      person_id: "52617"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Mary Raye"
+      person_id: "76198"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Matthew Smith"
+      person_id: "76777"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Naldi"
+      person_id: "pbp-naldi"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Tip, Tap and Toe"
+      person_id: "pbp-tiptapandtoe"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -542,6 +824,7 @@ sources:
 | --- | --- |
 | Opened | 1941-01-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-01-18 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -579,6 +862,7 @@ No pre-Broadway engagement recorded.
 | Performer | Eddie Eddy |
 | Performer | Edna Ward |
 | Performer | Eleanor Dawn |
+| Performer | Evelyn Bonefine |
 | Performer | Evelyn Bonfine |
 | Performer | Frances O'Day |
 | Performer | Frances Williams |
@@ -588,6 +872,7 @@ No pre-Broadway engagement recorded.
 | Performer | Harold Gary |
 | Performer | Harriet Clark |
 | Performer | Harry Hale |
+| Performer | Helen Hudson |
 | Performer | Helene Hudson |
 | Performer | Helenita Riordan |
 | Performer | Hildegarde Halliday |
@@ -612,9 +897,35 @@ No pre-Broadway engagement recorded.
 | Performer | Raymond Burr |
 | Performer | Remi Martel |
 | Performer | Richard Kollmar |
+| Performer | Robert Busch |
 | Performer | Robert Evans |
 | Performer | Roberta Ogg |
 | Performer | Ruth Neslie |
+| Performer; Performer | Stapleton Kent |
+| Performer; Performer | Ted Gary |
+| Performer; Performer | Betty Kean |
+| Performer; Performer | Willie Howard |
+| Performer; Performer | Wilma Horner |
+| Performer; Performer | Bobby Lane |
+| Performer; Performer | Dale Priest |
+| Performer; Performer | David Rollins |
+| Performer; Performer | Edna Ward |
+| Performer; Performer | Eleanor Dawn |
+| Performer; Performer | Frances O'Day |
+| Performer; Performer | Frances Williams |
+| Performer; Performer | Gracie Barrie |
+| Performer; Performer | Hal Anthony |
+| Performer; Performer | Harold Gary |
+| Performer; Performer | Harry Hale |
+| Performer; Performer | Helenita Riordan |
+| Performer; Performer | Irene Reilly |
+| Performer; Performer | Jean Stanton |
+| Performer; Performer | Luella Gear |
+| Performer; Performer | Marion Bailey |
+| Performer; Performer | Matthew Bocchino |
+| Performer; Performer | Philip King |
+| Performer; Performer | Phillip Gordon |
+| Performer; Performer | Remi Martell |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -622,10 +933,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Victor Borge | Replacement Performer |
+| Performer | Vivian Allen | Replacement Performer |
+| Performer | Carlos Ramirez | Replacement Performer |
+| Performer | Al Kelly | Replacement Performer |
+| Performer | Diosa Costello | Replacement Performer |
+| Performer | Jane Hoffman | Replacement Performer |
+| Performer | Mary Raye | Replacement Performer |
+| Performer | Matthew Smith | Replacement Performer |
+| Performer | Naldi | Replacement Performer |
+| Performer | Tip, Tap and Toe | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestration | Jacques Dallin |
+| Vocal Arrangements | Pete King |
 | composer (additional music) | Dana Suesse |
 | lyricist | Irvin Graham |
 | music arranger | Jacques Dallin |
@@ -635,6 +963,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Catherine Littlefield |
+| Director | Lew Brown |
+| Staging | Arthur Sheekman, Kurt Kasznar |
 | choreographer | Catherine Littlefield |
 | director (sketches director) | Arthur Sheekman |
 | director (staging) | Kurt Kasznar |
@@ -643,12 +974,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lester Polakov, Maria Humans |
+| Lighting Design | Albert R Johnson |
+| Scenic Design | Albert R Johnson |
 | costume designer | Lester Polakov |
 | scenic designer | Albert R Johnson |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Ed Sullivan, Kurt Kasznar |
 
 ## Stage Crew
 
@@ -662,6 +998,20 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Dialogue | Arthur Stander, Sidney Zelinka |
+| Additional Lyrics | Dana Suesse |
+| Additional Music | Dana Suesse, Rudi Revil |
+| Book | Arthur Sheekman, Don Herold, Mack Davis, Max Liebman, Sam E Werris |
+| Direction of Sketches | Arthur Sheekman, Edward Clarke Lilley |
+| Featured Lyrics | Carl Kent |
+| Featured Songs | Elsie Thompson, Jack Lawrence, Walter Nones, William Provost |
+| Featuring Lyrics | Jack Lawrence, Kurt Kasznar, Maurice Vandair, Pete Kite Smith, Richard Kollmar, Walter Nones |
+| Lyrics | Irvin Graham |
+| Music | Irvin Graham |
+| Music Arrangement | Jacques Dallin |
+| New Sketches | Lew Brown |
+| Some Production Ideas | John Cleveland, Kay Kenney, Luther Davis |
+| Supervision of Willie Howard's Sketches | Eugene Howard |
 | bookwriter | Sam E Werris |
 
 ## Box Office

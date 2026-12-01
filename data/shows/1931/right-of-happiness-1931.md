@@ -108,10 +108,17 @@ people:
       role: "director"
       name: "Benrimo"
       person_id: "9508"
+    - department: "direction"
+      role: "Director"
+      name: "J. Harry Benrimo"
+      person_id: "pbp-jharrybenrimo"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "DuRoy &amp; LeMiastre, Inc."
+      person_id: "pbp-duroyamplemiastreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -178,6 +185,7 @@ sources:
 | --- | --- |
 | Opened | 1931-04-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 11 |
 | Intermissions | 0 |
@@ -210,6 +218,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +230,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | J. Harry Benrimo |
 | director | Benrimo |
 
 ## Design
@@ -228,6 +241,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | DuRoy &amp; LeMiastre, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -242,6 +256,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Roy Davidson |
 | playwright | Roy Davidson |
 
 ## Box Office

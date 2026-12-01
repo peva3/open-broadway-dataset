@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1964-11-14"
       end: "1964-11-28"
@@ -149,12 +149,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Delanoue (Merda); Deschamps (Camille Desmoulins); Joseph; Maxime (Saint-Just)"
+      performer: "James Antonio"
+      person_id: "51159"
+      covers: null
+      start: null
+      end: null
+    - character: "Brassac (Tallien); Charles; Julien (Danton); Phillippe (Jesuit Father); Vulturne (Mirabeau)"
+      performer: "Charles Durning"
+      person_id: "16205"
+      covers: null
+      start: null
+      end: null
+    - character: "Amanda (Madame Tallien); Lila (Marie Antoinette); Victoire (Lucille Desmoulins)"
+      performer: "Dixie Marquis"
+      person_id: "23663"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Shirley Butler"
+      person_id: "99895"
+    - department: "direction"
+      role: "Director"
       name: "Shirley Butler"
       person_id: "99895"
     - department: "design"
@@ -165,6 +187,14 @@ people:
       role: "lighting designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Costume Design"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Harold Prince"
@@ -172,8 +202,14 @@ people:
     - role: "producer (in association with)"
       name: "Ltd. Pledon"
       person_id: "90256"
+    - role: "Producer"
+      name: "Harold Prince"
+      person_id: "43400"
   crew:
     - role: "production stage manager"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Production Stage Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
   orchestra: []
@@ -222,12 +258,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -248,7 +282,7 @@ sources:
 
 # Poor Bitos
 
-*Original play · opened 14 November 1964 at the Cort Theatre (Broadway), New York*
+*Original play · opened 14 November 1964 at the Cort Theatre, New York*
 
 ## Run
 
@@ -256,11 +290,12 @@ sources:
 | --- | --- |
 | Opened | 1964-11-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1964-11-28 |
 | Performances | 17 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -293,7 +328,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amanda (Madame Tallien); Lila (Marie Antoinette); Victoire (Lucille Desmoulins) | Dixie Marquis | Understudy/Swing |
+| Brassac (Tallien); Charles; Julien (Danton); Phillippe (Jesuit Father); Vulturne (Mirabeau) | Charles Durning | Understudy/Swing |
+| Delanoue (Merda); Deschamps (Camille Desmoulins); Joseph; Maxime (Saint-Just) | James Antonio | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -303,12 +346,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Shirley Butler |
 | director | Shirley Butler |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Donald Brooks |
+| Lighting Design | Jean Rosenthal |
 | costume designer | Donald Brooks |
 | lighting designer | Jean Rosenthal |
 
@@ -316,6 +362,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Louise Weiner, Mary Bryant |
+| Producer | Harold Prince |
 | press representative | Louise Weiner |
 | producer | Harold Prince |
 | producer (in association with) | Ltd. Pledon |
@@ -324,6 +372,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ruth Mitchell |
 | production stage manager | Ruth Mitchell |
 
 ## Orchestra
@@ -334,6 +383,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| American Production Supervisor | Jean Rosenthal |
+| Foreign Production Design | Timothy O'Brien |
+| Produced In Association With | Pledon |
+| Produced In Association with | Michael Codron |
+| Translator | Lucienne Hill |
+| Writer | Jean Anouilh |
 | playwright | Jean Anouilh |
 
 ## Box Office
@@ -361,14 +416,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-11-18"
-  closing: null
+  closing: "1931-01-10"
 counts:
   previews: null
   performances: 63
@@ -22,7 +22,7 @@ venues:
     - name: "Ziegfeld Theatre"
       city: "New York"
       start: "1930-11-18"
-      end: null
+      end: "1931-01-10"
       note: null
   pre_broadway:
     flagged: false
@@ -660,6 +660,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lillian; Mrs. Brown"
+      performer: "Jean Ackerman"
+      person_id: "53403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dot Hastings"
+      performer: "Adele Astaire"
+      person_id: "pbp-adeleastaire"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Green; Ensemble"
+      performer: "Louis Delgado"
+      person_id: "69043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Izzy Cohen; Ensemble"
+      performer: "Pat Mann"
+      person_id: "86822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chang Lang Foo; Sankee"
+      performer: "Charles Sager"
+      person_id: "16941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Brown; Ensemble; First Sailor"
+      performer: "Gil White"
+      person_id: "40453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bobbie Brodsley"
+      person_id: "12209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ann Sothern"
+      person_id: "5428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ward Tallmon"
+      person_id: "109443"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -672,6 +735,14 @@ people:
       role: "orchestrator"
       name: "Paul Lannin"
       person_id: "87772"
+    - department: "music"
+      role: "Musical Director"
+      name: "Frank Tours"
+      person_id: "36025"
+    - department: "music"
+      role: "Orchestration"
+      name: "Paul Lannin"
+      person_id: "87772"
     - department: "direction"
       role: "choreographer"
       name: "Ned Wayburn"
@@ -680,6 +751,14 @@ people:
       role: "director"
       name: "William Anthony McGuire"
       person_id: "110182"
+    - department: "direction"
+      role: "Director"
+      name: "William Anthony McGuire"
+      person_id: "110182"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ned Wayburn"
+      person_id: "84070"
     - department: "design"
       role: "costume designer"
       name: "John Harkrider"
@@ -688,10 +767,21 @@ people:
       role: "scenic designer"
       name: "Joseph Urban"
       person_id: "60074"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Harkrider"
+      person_id: "57660"
   producers:
     - role: "producer"
       name: "Florenz Ziegfeld Jr."
       person_id: "34331"
+    - role: "Producer"
+      name: "Florenz Ziegfeld Jr."
+      person_id: "82703"
   crew: []
   orchestra: []
   replacements: []
@@ -728,7 +818,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -758,12 +847,13 @@ sources:
 | --- | --- |
 | Opened | 1930-11-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-01-10 |
 | Performances | 63 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Ziegfeld Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -777,9 +867,11 @@ No pre-Broadway engagement recorded.
 | Arline | Arline Aber |
 | Betty | Ruth Patterson |
 | Bob Hastings | Fred Astaire |
+| Chang Lang Foo; Sankee | Charles Sager |
 | Charline | Charline Aber |
 | Clara | Clare Dodd |
 | Dick | Paul Gregory |
+| Dot Hastings | Adele Astaire |
 | Doughface | Bernard Jukes |
 | Ensemble | Betty Collette |
 | Ensemble | Betty Dumbris |
@@ -787,8 +879,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Virginia Bruce |
 | Ensemble | Walter Costello |
 | Ensemble | Ward Tallman |
+| Ensemble | Ward Tallmon |
 | Ensemble | Blanche Satchell |
 | Ensemble | Bob Hope |
+| Ensemble | Bobbie Brodsley |
 | Ensemble | Bobby Broadsley |
 | Ensemble | Agnes Franey |
 | Ensemble | Burnie Halloway |
@@ -847,17 +941,22 @@ No pre-Broadway engagement recorded.
 | Gilbert Stone | Eddie Foy Jr. |
 | Holy Joe | Tom Howard |
 | Izzy Cohen | Pat Mann |
+| Izzy Cohen; Ensemble | Pat Mann |
 | Kiki | Hilda Moreno |
 | Larry | Larry Adler |
 | Lillian | Jean Ackerman |
+| Lillian; Mrs. Brown | Jean Ackerman |
 | Mackin | Joe Lyons |
 | Madelon | Lorraine Jaillet |
 | Miss Parker | Ruth Morgan |
 | Mother Jones | Mary Collins |
+| Mr. Brown; Ensemble; First Sailor | Gil White |
+| Mr. Green; Ensemble | Louis Delgado |
 | Mrs. Hastings | Georgia Caine |
 | Officer Dennis O'Brien | Harry Tighe |
 | Pat | Kathryn Hereford |
 | Performer | Harriette Lake |
+| Performer | Ann Sothern |
 | Pierre | Edward Raquello |
 | Sankee | Charles Sager |
 | Slim | Frank Coletti |
@@ -870,10 +969,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Frank Tours |
+| Orchestration | Paul Lannin |
 | musical director | Frank Tours |
 | orchestrator | Paul Lannin |
 
@@ -881,6 +986,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ned Wayburn |
+| Director | William Anthony McGuire |
 | choreographer | Ned Wayburn |
 | director | William Anthony McGuire |
 
@@ -888,6 +995,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Harkrider |
+| Scenic Design | Joseph Urban |
 | costume designer | John Harkrider |
 | scenic designer | Joseph Urban |
 
@@ -895,6 +1004,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Florenz Ziegfeld Jr. |
 | producer | Florenz Ziegfeld Jr. |
 
 ## Stage Crew
@@ -907,7 +1017,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Lyrics | Ring Lardner |
+| Book | William Anthony McGuire |
+| Lyrics | Clifford Grey, Harold Adamson |
+| Music | Vincent Youmans |
 
 ## Box Office
 
@@ -927,7 +1042,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-01-16"
   opening: "1986-01-28"
   closing: "1986-02-16"
 counts:
-  previews: null
+  previews: 13
   performances: 24
   intermissions: 1
 runtime_minutes: null
@@ -233,7 +233,56 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble"
+      performer: "LaChanze"
+      person_id: "64465"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Leon Evans"
+      person_id: "66202"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Robert Fowler"
+      person_id: "94118"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Michael Franks"
+      person_id: "78672"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Yolanda Graves"
+      person_id: "112288"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Gerry McIntyre"
+      person_id: "40117"
+      covers: null
+      start: null
+      end: null
+    - character: "Featuring songs \"Swing That Music\""
+      performer: "Louis Armstrong"
+      person_id: "68986"
+      covers: null
+      start: null
+      end: null
+    - character: "Featuring songs \"Swing That Music\""
+      performer: "Horace Gerlach"
+      person_id: "pbp-horacegerlach"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -245,6 +294,26 @@ people:
       role: "musical director"
       name: "Frank Owens"
       person_id: "35826"
+    - department: "music"
+      role: "Musical Director"
+      name: "Frank Owens"
+      person_id: "35826"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Frank Owens"
+      person_id: "35826"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Charles Green"
+      person_id: "16371"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Chris White"
+      person_id: "17785"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Fred Norman"
+      person_id: "pbp-frednorman"
     - department: "direction"
       role: "director/choreographer"
       name: "Maurice Hines"
@@ -257,6 +326,18 @@ people:
       role: "assistant to the choreographer"
       name: "Tiffney Lyn Myers"
       person_id: "104895"
+    - department: "direction"
+      role: "Director"
+      name: "Maurice Hines"
+      person_id: "77164"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Maurice Hines"
+      person_id: "77164"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Mercedes Ellington"
+      person_id: "78205"
     - department: "design"
       role: "wig designer"
       name: "Cody Armstrong"
@@ -277,6 +358,26 @@ people:
       role: "scenic designer"
       name: "Tom McPhillips"
       person_id: "105515"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom McPhillips"
+      person_id: "105515"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ellen Lee"
+      person_id: "29957"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Wig Design"
+      name: "Cody Armstrong"
+      person_id: "19249"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer"
       name: "Allen Spivak"
@@ -284,11 +385,26 @@ people:
     - role: "associate producer"
       name: "Stanley Kay"
       person_id: "100904"
+    - role: "Producer"
+      name: "Allen Spivak"
+      person_id: "3817"
+    - role: "Producer"
+      name: "Larry Magid"
+      person_id: "pbp-larrymagid"
+    - role: "Associate Producer"
+      name: "Stanley Kay"
+      person_id: "100904"
   crew:
     - role: "production stage manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
     - role: "stage manager"
+      name: "Jerry Cleveland"
+      person_id: "54904"
+    - role: "Production Stage Manager"
+      name: "Gwendolyn M Gilliam"
+      person_id: "42443"
+    - role: "Stage Manager"
       name: "Jerry Cleveland"
       person_id: "54904"
   orchestra: []
@@ -361,11 +477,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -406,7 +519,8 @@ Uptown... It's Hot! ran from January 28 to February 16, 1986, ending its run aft
 | Field | Value |
 | --- | --- |
 | Opened | 1986-01-28 |
-| Previewed from | — |
+| Previewed from | 1986-01-16 |
+| Previews | 13 |
 | Closed | 1986-02-16 |
 | Performances | 24 |
 | Intermissions | 1 |
@@ -431,6 +545,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Elise Neal |
 | Ensemble | Emera Hunt |
 | Ensemble | Gerry McIntyre |
+| Ensemble | LaChanze |
 | Ensemble | Leesa M Osborn |
 | Ensemble | Leon Evans |
 | Ensemble | Leslie Williams Jenkins |
@@ -456,12 +571,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Featuring songs "Swing That Music" | Louis Armstrong | Featuring songs "Swing That Music" |
+| Featuring songs "Swing That Music" | Horace Gerlach | Featuring songs "Swing That Music" |
+| Understudy | Yolanda Graves | Understudy/Swing |
+| Understudy | Gerry McIntyre | Understudy/Swing |
+| Understudy | Leon Evans | Understudy/Swing |
+| Understudy | Michael Franks | Understudy/Swing |
+| Understudy | Robert Fowler | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Charles Green, Chris White, Fred Norman |
+| Musical Director | Frank Owens |
+| Musical Supervisor | Frank Owens |
 | musical director | Frank Owens |
 | orchestrator (additional orchestrations) | Chris White |
 
@@ -469,6 +599,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Mercedes Ellington |
+| Choreographer | Maurice Hines |
+| Director | Maurice Hines |
 | assistant choreographer | Mercedes Ellington |
 | assistant to the choreographer | Tiffney Lyn Myers |
 | director/choreographer | Maurice Hines |
@@ -477,6 +610,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Susan A White |
+| Costume Design | Ellen Lee |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | Tom McPhillips |
+| Wig Design | Cody Armstrong |
 | assistant lighting designer | Susan A White |
 | costume designer | Ellen Lee |
 | lighting designer | Marc B Weiss |
@@ -487,6 +625,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Stanley Kay |
+| Company Manager | Jodi Moss |
+| Featuring Songs ("Cotton Club Stomp", "Daybreak Express") | Duke Ellington |
+| Featuring songs "Express" | B. T. Express |
+| General Manager | Roy A Somlyo |
+| General Press Representative | Michael Alpert, Ruth Jaffe |
+| Producer | Allen Spivak, Larry Magid |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Stanley Kay |
 | company manager | Jodi Moss |
@@ -498,6 +644,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Gwendolyn M Gilliam |
+| Stage Manager | Jerry Cleveland |
 | production stage manager | Gwendolyn M Gilliam |
 | stage manager | Jerry Cleveland |
 
@@ -509,6 +657,44 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Maurice Hines |
+| Dance Arrangements | Frank Owens, Thom Bridwell |
+| Dance Captain | Sheila D Barker |
+| Featured Songs "Tutti Frutti" | Little Richard |
+| Featured Songs ("Body & Soul") | John W Green |
+| Featured Songs ("Dinah") | Harry Akst |
+| Featured Songs ("Lady Be Good") | George Gershwin |
+| Featured Songs ("Tap Along With Me") | Frank Owens |
+| Featured Songs with Lyrics ("Diga Diga Doo") | Dorothy Fields |
+| Featuring songs "1999" | Prince |
+| Featuring songs "A-Tisket A-Tasket" | Ella Fitzgerald, Van Alexander |
+| Featuring songs "Ain't Too Proud To Beg" | Norman J. Whitfield |
+| Featuring songs "Be My Baby" | Ellie Greenwich, Jeff Barry, Phil Spector |
+| Featuring songs "Blueberry Hill" | Al Lewis, Larry Stock, Vincent Rose |
+| Featuring songs "Body & Soul" | Edward Heyman, Frank Eyton, Robert Sour |
+| Featuring songs "Chick Webb Theme Song - Let's Get Together" | Chick Webb |
+| Featuring songs "Dancin' in the Streets" | Ivy Joe Hunter, Marvin Gaye, William Stevenson |
+| Featuring songs "Diga Diga Doo" | Jimmy McHugh |
+| Featuring songs "Don't Mess With Bill" | Smokey Robinson |
+| Featuring songs "Ill Wind", "Stormy Weather" | Harold Arlen |
+| Featuring songs "Jim Jam Jumpin'" | Cab Calloway |
+| Featuring songs "Jitterbiggin'! Jumpin' at the Woodside" | Count Basie |
+| Featuring songs "Johnny B. Goode" | Chuck Berry |
+| Featuring songs "Old Landmark" | M. A. Brunner |
+| Featuring songs "Proud Mary" | John C. Fogarty |
+| Featuring songs "Stop in the Name of Love" | Brian Holland, Lamont Dozier |
+| Featuring songs "Stop in the Name of Love", "Ain't Too Proud To Beg" | Eddie Holland |
+| Featuring songs "Superstition", "Keep On Running", "Higher Ground", "Do I Do" | Leon Evans, Stevie Wonder |
+| Featuring songs "Tutti Frutti" | Dorothy Labostrie, Joe Lubin |
+| Featuring songs "When Your Lover Has Gone" | E. A. Swan |
+| Featuring songs "Why Do Fools Fall In Love" | Frankie Lymon |
+| Featuring songs "Will You Still Love Me Tomorrow?" | Carole King, Gerry Goffin |
+| Featuring songs "You Send Me" | Sam Cooke |
+| Featuring songs with lyrics "Dinah" | Joseph Young, Samuel M. Lewis |
+| Featuring songs with lyrics "Ill Wind", "Stormy Weather" | Ted Koehler |
+| Narrations written | Jeffery V Thompson, Marion Ramsey |
+| Production Supervisor | Beverley Randolph |
+| Promotions | Marketing Entertainment Group of America, Inc. |
 | bookwriter | Marion Ramsey |
 | bookwriter (narration) | Jeffery V Thompson |
 | conceiver | Maurice Hines |
@@ -555,14 +741,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

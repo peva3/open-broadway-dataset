@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-04-29"
   opening: "1981-05-07"
   closing: "1981-09-05"
 counts:
-  previews: null
+  previews: 8
   performances: 123
   intermissions: 0
 runtime_minutes: null
@@ -135,12 +135,71 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "JD Cannon"
+      person_id: "49880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William Youmans"
+      person_id: "111739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Lansing"
+      person_id: "94387"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Cal"
+      performer: "Hugh L Hurd"
+      person_id: "47692"
+      covers: null
+      start: null
+      end: null
+    - character: "Horace Giddens; Oscar Hubbard; William Marshall"
+      performer: "Conrad L Osborne"
+      person_id: "19502"
+      covers: null
+      start: null
+      end: null
+    - character: "Addie"
+      performer: "Louise Stubbs"
+      person_id: "69633"
+      covers: null
+      start: null
+      end: null
+    - character: "Birdie Hubbard; Regina Giddens"
+      performer: "Carol Teitel"
+      person_id: "14835"
+      covers: null
+      start: null
+      end: null
+    - character: "Leo Hubbard"
+      performer: "William Youmans"
+      person_id: "111739"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music Adapted"
+      name: "Stanley Silverman"
+      person_id: "100953"
     - department: "direction"
       role: "director"
+      name: "Austin Pendleton"
+      person_id: "7797"
+    - department: "direction"
+      role: "Director"
       name: "Austin Pendleton"
       person_id: "7797"
     - department: "design"
@@ -163,6 +222,26 @@ people:
       role: "lighting designer"
       name: "Paul Gallo"
       person_id: "87618"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
   producers:
     - role: "producer (in association with)"
       name: "Jon Cutler"
@@ -170,6 +249,9 @@ people:
     - role: "producer"
       name: "Zev Bufman"
       person_id: "112585"
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
   crew:
     - role: "stage manager"
       name: "Brian Meister"
@@ -177,8 +259,18 @@ people:
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Production Stage Manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+    - role: "Stage Manager"
+      name: "Brian Meister"
+      person_id: "12913"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Nicolas Coster"
+      person_id: "84758"
+      character: "Oscar Hubbard"
 box_office:
   source: null
   first_week: null
@@ -283,11 +375,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -323,7 +412,8 @@ The Little Foxes is a 1939 play by Lillian Hellman, considered a classic of 20th
 | Field | Value |
 | --- | --- |
 | Opened | 1981-05-07 |
-| Previewed from | — |
+| Previewed from | 1981-04-29 |
+| Previews | 8 |
 | Closed | 1981-09-05 |
 | Performances | 123 |
 | Intermissions | 0 |
@@ -353,28 +443,51 @@ No pre-Broadway engagement recorded.
 | Leo Hubbard | Dennis Christopher |
 | Oscar Hubbard | Joe Ponazecki |
 | Regina Giddens | Elizabeth Taylor |
+| Unnamed role | William Youmans |
+| Unnamed role | JD Cannon |
+| Unnamed role | Robert Lansing |
 | William Marshall | Humbert Allen Astredo |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Addie | Louise Stubbs | Understudy/Swing |
+| Birdie Hubbard; Regina Giddens | Carol Teitel | Understudy/Swing |
+| Cal | Hugh L Hurd | Understudy/Swing |
+| Horace Giddens; Oscar Hubbard; William Marshall | Conrad L Osborne | Understudy/Swing |
+| Leo Hubbard | William Youmans | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Oscar Hubbard | Nicolas Coster | Replacement Performer |
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music Adapted | Stanley Silverman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Austin Pendleton |
 | director | Austin Pendleton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Hair Design | Patrik D Moreton |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Andrew Jackness |
+| Sound Design | Jack Mann |
 | costume designer | Florence Klotz |
 | hair designer | Patrik D Moreton |
 | lighting designer | Paul Gallo |
@@ -385,6 +498,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Michael Lonergan |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Fred Nathan &amp; Associates |
+| National Press Representative | Charles Cinnamon |
+| Press Associate | Patt Dale |
+| Producer | Zev Buffman |
 | advertising | Jon Wilner |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Michael Lonergan |
@@ -398,6 +519,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Patrick Horrigan |
+| Stage Manager | Brian Meister |
 | production stage manager | Patrick Horrigan |
 | stage manager | Brian Meister |
 
@@ -409,6 +532,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Donald C Carter, Jon Cutler |
+| Speech Consultant | Edith Skinner |
+| Technical Supervisor | Jeremiah J Harris |
+| Writer | Lillian Hellman |
 | playwright | Lillian Hellman |
 | speech consultant | Edith Skinner |
 | technical supervisor | Jeremiah J Harris |
@@ -444,14 +571,12 @@ Horace, after discovering this, tells Regina he is going to change his will in f
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

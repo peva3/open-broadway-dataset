@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-04-19"
-  closing: null
+  closing: "1927-05-01"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1927-04-19"
-      end: null
+      end: "1927-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -73,10 +73,20 @@ people:
       role: "director (staging)"
       name: "J C Nugent"
       person_id: "49307"
+    - department: "direction"
+      role: "Staging"
+      name: "J C Nugent"
+      person_id: "49307"
   producers:
     - role: "producer"
       name: "John Jay Scholl"
       person_id: "57836"
+    - role: "Producer"
+      name: "John Jay Scholl"
+      person_id: "57836"
+    - role: "Producer"
+      name: "William J Perlman"
+      person_id: "110934"
   crew: []
   orchestra: []
   replacements: []
@@ -112,7 +122,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -150,12 +159,13 @@ The Comic is a 1969 American Pathécolor comedy-drama film co-written, co-produc
 | --- | --- |
 | Opened | 1927-04-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-05-01 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -177,6 +187,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -185,6 +199,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | J C Nugent |
 | director (staging) | J C Nugent |
 
 ## Design
@@ -195,6 +210,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Jay Scholl, William J Perlman |
 | producer | John Jay Scholl |
 
 ## Stage Crew
@@ -209,6 +225,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | James L. A. Burrell, Lawrence R. Brown |
+| Writer | Lajos Luria |
 | playwright | Lajos Luria |
 
 ## Box Office
@@ -233,7 +251,6 @@ Decades later, a late-1960s talk show host (Steve Allen as himself) has the long
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

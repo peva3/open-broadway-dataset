@@ -38,8 +38,15 @@ people:
       role: "director"
       name: "Frederic Cohen"
       person_id: "36788"
+    - department: "direction"
+      role: "Director"
+      name: "Frederic Cohen"
+      person_id: "36788"
   producers:
     - role: "producer"
+      name: "Leon Greanin Management"
+      person_id: "66216"
+    - role: "Producer"
       name: "Leon Greanin Management"
       person_id: "66216"
   crew: []
@@ -110,6 +117,7 @@ sources:
 | --- | --- |
 | Opened | 1941-09-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -129,6 +137,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -137,6 +149,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frederic Cohen |
 | director | Frederic Cohen |
 
 ## Design
@@ -147,6 +160,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Leon Greanin Management |
 | producer | Leon Greanin Management |
 
 ## Stage Crew

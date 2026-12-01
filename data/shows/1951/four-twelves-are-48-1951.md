@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Joe Hungry Horse"
+      performer: "Royal Dano"
+      person_id: "pbp-royaldano"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Kelly"
+      performer: "Mrs. Priestly Morrison"
+      person_id: "pbp-mrspriestlymorrison"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,6 +157,10 @@ people:
       role: "director (staging)"
       name: "Otto L Preminger"
       person_id: "86361"
+    - department: "direction"
+      role: "Staging"
+      name: "Otto Preminger"
+      person_id: "86374"
     - department: "design"
       role: "costume designer"
       name: "Peggy Morrison"
@@ -151,9 +169,32 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peggy Morrison"
+      person_id: "88638"
+  producers:
+    - role: "Producer"
+      name: "Otto Preminger"
+      person_id: "86374"
+    - role: "Producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+    - role: "Producer"
+      name: "Richard Meyers"
+      person_id: "92984"
+    - role: "Producer"
+      name: "Julius Fleischmann"
+      person_id: "61341"
   crew:
     - role: "stage manager"
+      name: "John Effrat"
+      person_id: "57372"
+    - role: "Stage Manager"
       name: "John Effrat"
       person_id: "57372"
   orchestra: []
@@ -219,6 +260,7 @@ sources:
 | --- | --- |
 | Opened | 1951-01-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-01-18 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -241,9 +283,11 @@ No pre-Broadway engagement recorded.
 | Jane Dupre | Doro Merande |
 | Jerry | Billy James |
 | Joe Hungry Horse | Dano |
+| Joe Hungry Horse | Royal Dano |
 | Mary Bawke | Ruth Taylor |
 | Mischa Cogn | Joshua Shelley |
 | Mrs. Kelly | Priestly Morrison |
+| Mrs. Kelly | Mrs. Priestly Morrison |
 | Nellie Bawke | Anne Revere |
 | Philip Dupre | Hiram Sherman |
 | Philippa Bawke | Jane Du Frayne |
@@ -256,6 +300,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -264,23 +312,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Otto Preminger |
 | director (staging) | Otto L Preminger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Peggy Morrison |
+| Scenic Design | Raymond Sovey |
 | costume designer | Peggy Morrison |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Julius Fleischmann, Otto Preminger, Richard Aldrich, Richard Meyers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | John Effrat |
 | stage manager | John Effrat |
 
 ## Orchestra
@@ -291,6 +345,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Joseph O Kesselring |
 | playwright | Joseph O Kesselring |
 
 ## Box Office

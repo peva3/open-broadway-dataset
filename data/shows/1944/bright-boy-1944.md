@@ -129,12 +129,26 @@ people:
       role: "director (staging)"
       name: "Arthur J Beckhard"
       person_id: "7085"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Beckhard"
+      person_id: "pbp-arthurbeckhard"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
+      name: "Arthur Beckhard"
+      person_id: "pbp-arthurbeckhard"
+    - role: "Producer"
       name: "David Merrick"
       person_id: "22057"
   crew: []
@@ -202,6 +216,7 @@ sources:
 | --- | --- |
 | Opened | 1944-03-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-03-15 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -237,6 +252,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -245,18 +264,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Beckhard |
 | director (staging) | Arthur J Beckhard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Beckhard, David Merrick |
 | producer | David Merrick |
 
 ## Stage Crew
@@ -271,6 +293,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Boruff |
 | playwright | John Boruff |
 
 ## Box Office

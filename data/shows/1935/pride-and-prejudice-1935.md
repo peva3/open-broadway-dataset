@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-11-05"
-  closing: null
+  closing: "1936-05-01"
 counts:
   previews: null
   performances: 219
@@ -22,7 +22,7 @@ venues:
     - name: "Plymouth Theatre"
       city: "New York"
       start: "1935-11-05"
-      end: null
+      end: "1936-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -212,6 +212,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Colonel Guy Fitzwilliam"
+      performer: "Stephen Ker Appleby"
+      person_id: "101311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Lucas"
+      performer: "Frances E Brandt"
+      person_id: "34607"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,16 +234,35 @@ people:
       role: "music arranger"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "music"
+      role: "Musical Director"
+      name: "Alexander Haas"
+      person_id: "2634"
     - department: "direction"
       role: "director (staging)"
+      name: "Robert B Sinclair"
+      person_id: "93721"
+    - department: "direction"
+      role: "Staging"
       name: "Robert B Sinclair"
       person_id: "93721"
     - department: "design"
       role: "costume designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
   crew:
@@ -237,6 +270,12 @@ people:
       name: "Eddie Sobol"
       person_id: "26822"
     - role: "assistant stage manager"
+      name: "Jock Munro"
+      person_id: "56179"
+    - role: "Stage Manager"
+      name: "Edward Sobol"
+      person_id: "28304"
+    - role: "Assistant Stage Manager"
       name: "Jock Munro"
       person_id: "56179"
   orchestra: []
@@ -274,7 +313,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -303,12 +341,13 @@ sources:
 | --- | --- |
 | Opened | 1935-11-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-05-01 |
 | Performances | 219 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Plymouth Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -328,11 +367,13 @@ No pre-Broadway engagement recorded.
 | Captain Denny | James Jolley |
 | Charlotte Lucas | Brenda Forbes |
 | Colonel Guy Fitzwilliam | Stephen Appleby |
+| Colonel Guy Fitzwilliam | Stephen Ker Appleby |
 | Elizabeth Bennet | Adrianne Allen |
 | Hill | Harold Thomas |
 | Jane Bennet | Helen Chandler |
 | Lady Catherine de Bourgh | Alma Kruger |
 | Lady Lucas | Frances Brandt |
+| Lady Lucas | Frances E Brandt |
 | Lydia Bennet | Joan Tompkins |
 | Maggie | Chouteau Dyer |
 | Miss Bingley | Nancy Hamilton |
@@ -351,28 +392,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Alexander Haas |
 | music arranger | Alexander Haas |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert B Sinclair |
 | director (staging) | Robert B Sinclair |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | AL Rheinstrom |
+| General Manager | Ben A Boyar |
+| Press Representative | Max Gendel, Ted Goldsmith |
+| Producer | Max Gordon |
 | company manager | AL Rheinstrom |
 | general manager | Ben A Boyar |
 | press representative | Ted Goldsmith |
@@ -382,6 +435,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jock Munro |
+| Stage Manager | Edward Sobol |
 | assistant stage manager | Jock Munro |
 | stage manager | Eddie Sobol |
 
@@ -391,7 +446,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Dramatization | Helen Jerome |
+| Music Arrangements | Alexander Haas |
+| Source Material | Jane Austen |
 
 ## Box Office
 
@@ -411,7 +470,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -331,7 +331,306 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Denise Darcel"
+      person_id: "22956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dorothy Lamour"
+      person_id: "pbp-dorothylamour"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bruce MacKay"
+      person_id: "13213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Spaniard"
+      performer: "Valia Valentinoff"
+      person_id: "106649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Bill Atkinson"
+      person_id: "11028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Alvin Beam"
+      person_id: "4085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Kevin Carlisle"
+      person_id: "63606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Guide"
+      performer: "Stanley Carlson"
+      person_id: "100851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Allen Conroy"
+      person_id: "3752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Shirley de Burgh"
+      person_id: "99974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Clerk; English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Jack Eddleman"
+      person_id: "50218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Sally Gura"
+      person_id: "97927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian; Neighbor"
+      performer: "Dee Harless"
+      person_id: "22767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Birgitta Kiviniemi"
+      person_id: "11660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "David Lober"
+      person_id: "22000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crew, S.S. Paradise; English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Bruce MacKay"
+      person_id: "13213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Gordon Marsh"
+      person_id: "41313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Sheila Matthews"
+      person_id: "99646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian; Neighbor"
+      performer: "Betty McGuire"
+      person_id: "10728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Asia Mercoolova"
+      person_id: "7503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Kiki Minor"
+      person_id: "63766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Alice Nunn"
+      person_id: "3407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Mona Pivar"
+      person_id: "81620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crew, S.S. Paradise; English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Louis Polacek"
+      person_id: "69226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crew, S.S. Paradise; English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "George Ritner"
+      person_id: "39317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Adriane Rogers"
+      person_id: "1189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Tony Rossi"
+      person_id: "105958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Charles Rule"
+      person_id: "16922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Sybil Scotford"
+      person_id: "102479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian; Neighbor"
+      performer: "Jean Sincere"
+      person_id: "53752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "James Stevenson"
+      person_id: "52179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Mona Tritsch"
+      person_id: "81629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crew, S.S. Paradise; English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Nolan Van+Way"
+      person_id: "85138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Eddie Verso"
+      person_id: "26827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Townsperson, Dockworker, Tourist, Parisian"
+      performer: "Helene Whitney"
+      person_id: "45840"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "A Clerk"
+      performer: "Alvin Beam"
+      person_id: "4085"
+      covers: null
+      start: null
+      end: null
+    - character: "Enrico Manzoni"
+      performer: "Stanley Carlson"
+      person_id: "100851"
+      covers: null
+      start: null
+      end: null
+    - character: "Lisa"
+      performer: "Shirley de Burgh"
+      person_id: "99974"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Henry St. James"
+      performer: "Jack Eddleman"
+      person_id: "50218"
+      covers: null
+      start: null
+      end: null
+    - character: "The Guide"
+      performer: "Bruce MacKay"
+      person_id: "13213"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Maud St. James"
+      performer: "Sheila Matthews"
+      person_id: "99646"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobo"
+      performer: "Betty McGuire"
+      person_id: "10728"
+      covers: null
+      start: null
+      end: null
+    - character: "A Spaniard"
+      performer: "Tony Rossi"
+      person_id: "105958"
+      covers: null
+      start: null
+      end: null
+    - character: "Mae"
+      performer: "Helene Whitney"
+      person_id: "45840"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -347,10 +646,54 @@ people:
       role: "orchestrator"
       name: "Sy Oliver"
       person_id: "102449"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Joe Glover"
+      person_id: "56331"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ray Jaimes"
+      person_id: "pbp-rayjaimes"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Walter Eiger"
+      person_id: "pbp-waltereiger"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Sy Oliver"
+      person_id: "102449"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Cornel Tanassy"
+      person_id: "pbp-corneltanassy"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Oscar Kosarin"
+      person_id: "86235"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Jay Blackton"
+      person_id: "53245"
     - department: "direction"
       role: "choreographer"
       name: "James Starbuck"
       person_id: "52174"
+    - department: "direction"
+      role: "Director"
+      name: "José Ferrer"
+      person_id: "60417"
     - department: "design"
       role: "hair designer"
       name: "Ernest Adler"
@@ -363,10 +706,36 @@ people:
       role: "assistant scenic designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Associate Designer to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "associate to the producers"
       name: "Jeff Britton"
       person_id: "54147"
+    - role: "Producer"
+      name: "Howard Merrill"
+      person_id: "pbp-howardmerrill"
+    - role: "Producer"
+      name: "Theatre Corporation of America"
+      person_id: "pbp-theatrecorporationofamerica"
   crew:
     - role: "stage manager"
       name: "Doris S Einstein"
@@ -377,8 +746,18 @@ people:
     - role: "assistant stage manager"
       name: "Rafael Ferrer"
       person_id: "90940"
+    - role: "Production Stage Manager"
+      name: "George Quick"
+      person_id: "39271"
+    - role: "Stage Manager"
+      name: "Doris S Einstein"
+      person_id: "24746"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "David Collyer"
+      person_id: "21630"
+      character: "English Townsperson, Dockworker, Tourist, Parisian"
 box_office:
   source: null
   first_week: null
@@ -510,11 +889,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -554,6 +931,7 @@ A 5-minute dance sequence between Tony Randall (in the title role) and prima bal
 | --- | --- |
 | Opened | 1958-02-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-07-19 |
 | Performances | 192 |
 | Intermissions | 1 |
@@ -570,15 +948,46 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Clerk | Jack Eddleman |
+| A Clerk; English Townsperson, Dockworker, Tourist, Parisian | Jack Eddleman |
+| A Spaniard | Valia Valentinoff |
 | Bobo | Abbe Lane |
 | Captain Henry St. James | Tony Randall |
 | Crew of the S.S. Paradise | George Ritner |
 | Crew of the S.S. Paradise | Nolan Van+Way |
+| Crew, S.S. Paradise; English Townsperson, Dockworker, Tourist, Parisian | Bruce MacKay |
+| Crew, S.S. Paradise; English Townsperson, Dockworker, Tourist, Parisian | George Ritner |
+| Crew, S.S. Paradise; English Townsperson, Dockworker, Tourist, Parisian | Louis Polacek |
+| Crew, S.S. Paradise; English Townsperson, Dockworker, Tourist, Parisian | Nolan Van+Way |
+| English Townsperson, Dockworker, Tourist, Parisian | Sybil Scotford |
+| English Townsperson, Dockworker, Tourist, Parisian | Tony Rossi |
+| English Townsperson, Dockworker, Tourist, Parisian | Bill Atkinson |
+| English Townsperson, Dockworker, Tourist, Parisian | Birgitta Kiviniemi |
+| English Townsperson, Dockworker, Tourist, Parisian | Adriane Rogers |
+| English Townsperson, Dockworker, Tourist, Parisian | Charles Rule |
 | English Townsperson, Dockworker, Tourist, Parisian | Cherie Burgess |
+| English Townsperson, Dockworker, Tourist, Parisian | David Lober |
 | English Townsperson, Dockworker, Tourist, Parisian | "ii" David Lober |
 | English Townsperson, Dockworker, Tourist, Parisian | Doug Spingler |
+| English Townsperson, Dockworker, Tourist, Parisian | Eddie Verso |
+| English Townsperson, Dockworker, Tourist, Parisian | Alice Nunn |
+| English Townsperson, Dockworker, Tourist, Parisian | Allen Conroy |
+| English Townsperson, Dockworker, Tourist, Parisian | Alvin Beam |
+| English Townsperson, Dockworker, Tourist, Parisian | Gordon Marsh |
+| English Townsperson, Dockworker, Tourist, Parisian | Helene Whitney |
+| English Townsperson, Dockworker, Tourist, Parisian | James Stevenson |
 | English Townsperson, Dockworker, Tourist, Parisian | Joyce Carroll |
+| English Townsperson, Dockworker, Tourist, Parisian | Kevin Carlisle |
+| English Townsperson, Dockworker, Tourist, Parisian | Kiki Minor |
 | English Townsperson, Dockworker, Tourist, Parisian | Louis Polacek |
+| English Townsperson, Dockworker, Tourist, Parisian | Asia Mercoolova |
+| English Townsperson, Dockworker, Tourist, Parisian | Mona Pivar |
+| English Townsperson, Dockworker, Tourist, Parisian | Mona Tritsch |
+| English Townsperson, Dockworker, Tourist, Parisian | Sally Gura |
+| English Townsperson, Dockworker, Tourist, Parisian | Sheila Matthews |
+| English Townsperson, Dockworker, Tourist, Parisian | Shirley de Burgh |
+| English Townsperson, Dockworker, Tourist, Parisian; Neighbor | Betty McGuire |
+| English Townsperson, Dockworker, Tourist, Parisian; Neighbor | Dee Harless |
+| English Townsperson, Dockworker, Tourist, Parisian; Neighbor | Jean Sincere |
 | Enrico Manzoni | Edward Platt |
 | Ensemble | Sybil Scotford |
 | Ensemble | Tony Rossi |
@@ -612,17 +1021,40 @@ No pre-Broadway engagement recorded.
 | Neighbor | Dee Harless |
 | Neighbor | Jean Sincere |
 | Spaniard | Paul Valentine |
+| The Guide | Stanley Carlson |
+| Unnamed role | Bruce MacKay |
+| Unnamed role | Denise Darcel |
+| Unnamed role | Dorothy Lamour |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Clerk | Alvin Beam | Understudy/Swing |
+| A Spaniard | Tony Rossi | Understudy/Swing |
+| Bobo | Betty McGuire | Understudy/Swing |
+| Captain Henry St. James | Jack Eddleman | Understudy/Swing |
+| Enrico Manzoni | Stanley Carlson | Understudy/Swing |
+| Lisa | Shirley de Burgh | Understudy/Swing |
+| Mae | Helene Whitney | Understudy/Swing |
+| Mrs. Maud St. James | Sheila Matthews | Understudy/Swing |
+| The Guide | Bruce MacKay | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| English Townsperson, Dockworker, Tourist, Parisian | David Collyer | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Cornel Tanassy, Joe Glover, Oscar Kosarin, Philip J Lang, Ray Jaimes, Robert Ginzler, Sy Oliver, Walter Eiger |
+| Musical Director | Jay Blackton |
+| Vocal Arrangements | Jay Blackton |
 | assistant conductor | Jacques Rabiroff |
 | composer/lyricist | Jay Livingston |
 | orchestrator | Sy Oliver |
@@ -631,12 +1063,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Ferrer |
 | choreographer | James Starbuck |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Designer to Mr. Mielziner | John Harvey |
+| Costume Design | Miles White |
+| Hair Design | Ernest Adler |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | assistant scenic designer | Will Steven Armstrong |
 | hair designer | Ernest Adler |
 | scenic designer | Jo Mielziner |
@@ -645,6 +1083,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | C Edwin Knill |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | Bernard Simon, David Powers, Jay Russell |
+| Producer | Howard Merrill, Theatre Corporation of America |
 | associate to the producers | Jeff Britton |
 | general manager | C Edwin Knill |
 | general press representative | Harvey B Sabinson |
@@ -654,6 +1096,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | George Quick |
+| Stage Manager | Doris S Einstein |
 | assistant stage manager | Rafael Ferrer |
 | production stage manager | George Quick |
 | stage manager | Doris S Einstein |
@@ -666,6 +1110,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballet arrangements | Jay Blackton |
+| Based on the screenplay "The Captain\'s Paradise" | Alec Coppel |
+| Book | José Ferrer |
+| Copyist | Mathilde Pincus |
+| Dances and Musical Numbers Created | James Starbuck |
+| Lyrics | Jay Livingston, Ray Evans |
+| Music | Jay Livingston, Ray Evans |
+| Musical Contractor | Constantine Merjos |
+| Writer | Al Morgan |
 | assistant to mr. blackton | Peter Howard |
 | assistant to mr. ferrer | Vincent Donahue |
 | assistant to mr. starbuck | Victor Griffin |
@@ -707,14 +1160,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

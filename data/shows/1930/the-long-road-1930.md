@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-09-09"
-  closing: null
+  closing: "1930-09-30"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1930-09-09"
-      end: null
+      end: "1930-09-30"
       note: null
   pre_broadway:
     flagged: false
@@ -198,6 +198,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Captain Dodd; Walking Wounded"
+      performer: "Ray Earles"
+      person_id: "91508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Gassed Soldier; Walking Wounded"
+      performer: "Harold Clarke"
+      person_id: "43234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gassed Soldier; Walking Wounded"
+      performer: "William Edwards"
+      person_id: "110561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bugler; Walking Wounded"
+      performer: "Arthur Nulens"
+      person_id: "7208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sentry; Walking Wounded"
+      performer: "Walter Owens"
+      person_id: "109238"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,8 +241,15 @@ people:
       role: "director (staging)"
       name: "Hugh Stanislaus Stange"
       person_id: "47739"
+    - department: "direction"
+      role: "Staging"
+      name: "Hugh Stanislaus Stange"
+      person_id: "47739"
   producers:
     - role: "producer"
+      name: "Herman Gantvoort"
+      person_id: "46784"
+    - role: "Producer"
       name: "Herman Gantvoort"
       person_id: "46784"
   crew: []
@@ -246,7 +288,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -276,12 +317,13 @@ sources:
 | --- | --- |
 | Opened | 1930-09-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-09-30 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -294,19 +336,24 @@ No pre-Broadway engagement recorded.
 | 2nd Lieut. Henry Dale | Kirk Ames |
 | Ambulance Sergeant | Harry Wallace |
 | Another Gassed Soldier | Harold Clarke |
+| Another Gassed Soldier; Walking Wounded | Harold Clarke |
 | Bess Thomas | Helen Brooks |
 | Bugler | Arthur Nulens |
+| Bugler; Walking Wounded | Arthur Nulens |
 | Captain Dodd | Ray Earles |
+| Captain Dodd; Walking Wounded | Ray Earles |
 | Captain Jack Beecher | Howard Miller |
 | Captain Wedgecombe | W Messenger Bellis |
 | Carolyn Lovett | Marion Wells |
 | Colonel Edwards | Joseph Greene |
 | Corporal Shorty Davis | Edgar Nelson |
 | Doctor Tom Lovett | Otto Kruger |
+| Gassed Soldier; Walking Wounded | William Edwards |
 | Marcelle | Jeanette Fox Lee |
 | Miss Faucett | Julia Cobb |
 | Private Blink Jones | John Lynds |
 | Regimental Runner | Ronald Savery |
+| Sentry; Walking Wounded | Walter Owens |
 | Sergeant Maidvale | Arthur Porter |
 | Sergeant Spike Black | Claude Cooper |
 | Signal Sergeant | Walter Munroe |
@@ -322,6 +369,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -330,6 +381,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Hugh Stanislaus Stange |
 | director (staging) | Hugh Stanislaus Stange |
 
 ## Design
@@ -340,6 +392,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Herman Gantvoort |
 | producer | Herman Gantvoort |
 
 ## Stage Crew
@@ -354,6 +407,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hugh Stanislaus Stange |
 | playwright | Hugh Stanislaus Stange |
 
 ## Box Office
@@ -374,7 +428,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

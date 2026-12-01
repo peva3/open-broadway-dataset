@@ -73,6 +73,10 @@ people:
       role: "director"
       name: "Peter Glenville"
       person_id: "89174"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Glenville"
+      person_id: "89174"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -81,10 +85,28 @@ people:
       role: "lighting designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Hardy Smith"
+      person_id: "43166"
   crew:
     - role: "stage manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -92,6 +114,12 @@ people:
     - role: "production stage manager"
       name: "Seymour Milbert"
       person_id: "99384"
+    - role: "Production Stage Manager"
+      name: "Seymour Milbert"
+      person_id: "99384"
+    - role: "Stage Manager"
+      name: "Robert B. Anderson, Jr."
+      person_id: "pbp-robertbandersonjr"
   orchestra: []
   replacements: []
 box_office:
@@ -155,6 +183,7 @@ sources:
 | --- | --- |
 | Opened | 1955-10-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-10-08 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -182,6 +211,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -190,12 +223,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Glenville |
 | director | Peter Glenville |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jo Mielziner |
 
@@ -203,6 +240,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Press Representative | Reginald Denenholz, Walter Alford, William Fields |
+| Producer | Hardy Smith, Roger L Stevens |
 | business manager | Victor Samrock |
 | press representative | William Fields |
 | producer | Roger L Stevens |
@@ -211,6 +251,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Seymour Milbert |
+| Stage Manager | Robert B. Anderson, Jr. |
 | production stage manager | Seymour Milbert |
 | stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -222,6 +264,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| English Version | Henry Reed |
+| Music | Norman Dello Joio |
+| Writer | Ugo Betti |
 | playwright | Ugo Betti |
 | production assistant | Malcolm Wells |
 

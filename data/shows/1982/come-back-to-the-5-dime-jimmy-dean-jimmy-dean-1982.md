@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-02-08"
   opening: "1982-02-18"
   closing: "1982-04-04"
 counts:
-  previews: null
+  previews: 12
   performances: 52
   intermissions: 0
 runtime_minutes: null
@@ -107,7 +107,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sissy"
+      performer: "Cher"
+      person_id: "pbp-cher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sue Ellen"
+      performer: "Gina Ramsel"
+      person_id: "40599"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Juanita"
+      performer: "Ruth Miller"
+      person_id: "97324"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "Joey Alan Phipps"
+      person_id: "56641"
+      covers: null
+      start: null
+      end: null
+    - character: "Sissy; Stella May"
+      performer: "Gina Ramsel"
+      person_id: "40599"
+      covers: null
+      start: null
+      end: null
+    - character: "Joanne; Mona"
+      performer: "Ann Risley"
+      person_id: "5395"
+      covers: null
+      start: null
+      end: null
+    - character: "Edna Louise"
+      performer: "Dianne Turley Travis"
+      person_id: "23430"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -115,6 +159,14 @@ people:
       role: "director"
       name: "Robert Altman"
       person_id: "93687"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Altman"
+      person_id: "93687"
+    - department: "direction"
+      role: "Hudson Guild Theatre Producing Director"
+      name: "David Kerry Heefner"
+      person_id: "21914"
     - department: "design"
       role: "scenic designer"
       name: "David Gropman"
@@ -135,12 +187,47 @@ people:
       role: "costume designer"
       name: "Scott Bushell"
       person_id: "98943"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gropman"
+      person_id: "21800"
+    - department: "design"
+      role: "Costume Design"
+      name: "Scott Bushnell"
+      person_id: "98944"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Design"
+      name: "Gerry Leddy"
+      person_id: "40115"
   producers:
     - role: "producer"
       name: "Jack Lawrence"
       person_id: "50406"
+    - role: "Producer"
+      name: "Dan Fisher"
+      person_id: "pbp-danfisher"
+    - role: "Producer"
+      name: "Joseph Clapsaddle"
+      person_id: "pbp-josephclapsaddle"
+    - role: "Producer"
+      name: "Joel Brykman"
+      person_id: "56566"
+    - role: "Producer"
+      name: "Jack Lawrence"
+      person_id: "50406"
   crew:
     - role: "production stage manager"
+      name: "John Brigleb"
+      person_id: "56967"
+    - role: "Production Stage Manager"
       name: "John Brigleb"
       person_id: "56967"
   orchestra: []
@@ -174,12 +261,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -205,7 +289,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1982-02-18 |
-| Previewed from | — |
+| Previewed from | 1982-02-08 |
+| Previews | 12 |
 | Closed | 1982-04-04 |
 | Performances | 52 |
 | Intermissions | 0 |
@@ -230,14 +315,26 @@ No pre-Broadway engagement recorded.
 | Juanita | Sudie Bond |
 | Martha | Ann Risley |
 | Mona | Sandy Dennis |
+| Sissy | Cher |
 | Stella May | Kathy Bates |
 | Sue Ellen | Gena Ramsel |
+| Sue Ellen | Gina Ramsel |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Edna Louise | Dianne Turley Travis | Understudy/Swing |
+| Joanne; Mona | Ann Risley | Understudy/Swing |
+| Joe | Joey Alan Phipps | Understudy/Swing |
+| Juanita | Ruth Miller | Understudy/Swing |
+| Sissy; Stella May | Gina Ramsel | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -247,12 +344,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Altman |
+| Hudson Guild Theatre Producing Director | David Kerry Heefner |
 | director | Robert Altman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Scott Bushnell |
+| Hair Design | Gerry Leddy |
+| Lighting Design | Paul Gallo |
+| Scenic Design | David Gropman |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Scott Bushell |
 | hair designer | Gerry Leddy |
 | lighting designer | Paul Gallo |
@@ -263,6 +367,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Company Manager | Bruce Klinger |
+| Associate General Manager | Peter T Kulok, Steven E Goldstein |
+| Casting | Scott Bushnell |
+| Company Manager | Mitzi C Harder |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | Dan Fisher, Jack Lawrence, Joel Brykman, Joseph Clapsaddle |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate company manager | Bruce Klinger |
 | associate general manager | Peter T Kulok |
@@ -276,6 +388,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Brigleb |
 | production stage manager | John Brigleb |
 
 ## Orchestra
@@ -286,6 +399,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original New York Production | The Hudson Guild Theatre |
+| Photographer | Jean Pagliouso |
+| Technical Supervisor | Jeremiah J Harris |
+| Writer | Ed Graczyk |
 | playwright | Ed Graczyk |
 | production photographer | Jean Pagliouso |
 | technical supervisor | Jeremiah J Harris |
@@ -309,8 +426,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -318,7 +433,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

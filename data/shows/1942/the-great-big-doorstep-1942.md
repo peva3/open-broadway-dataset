@@ -129,13 +129,27 @@ people:
       role: "director (staging)"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Staging"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+  producers:
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
   crew:
     - role: "stage manager"
+      name: "Coby Ruskin"
+      person_id: "19244"
+    - role: "Stage Manager"
       name: "Coby Ruskin"
       person_id: "19244"
   orchestra: []
@@ -201,6 +215,7 @@ sources:
 | --- | --- |
 | Opened | 1942-11-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-12-19 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -236,6 +251,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -244,18 +263,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Kermit Bloomgarden |
+| Press Representative | Richard Maney, Ted Goldsmith |
+| Producer | Herman Shumlin |
 | general manager | Kermit Bloomgarden |
 | press representative | Richard Maney |
 
@@ -263,6 +287,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Coby Ruskin |
 | stage manager | Coby Ruskin |
 
 ## Orchestra
@@ -273,6 +298,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Peggy Clark |
+| Production Assistant | Richard Beckhard |
+| Source Material | E.P. O'Donnell |
+| Writer | Albert Hackett, Frances Goodrich |
 | costume supervisor | Peggy Clark |
 | playwright | Albert Hackett |
 | production assistant | Richard Beckhard |

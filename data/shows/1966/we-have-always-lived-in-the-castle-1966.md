@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-10-17"
   opening: "1966-10-19"
   closing: "1966-10-26"
 counts:
-  previews: null
+  previews: 2
   performances: 9
   intermissions: 0
 runtime_minutes: null
@@ -58,7 +58,92 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Charles"
+      performer: "Phillip Clark"
+      person_id: "89904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constance"
+      performer: "Shirley Knight"
+      person_id: "99925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merricat"
+      performer: "Heather Menzies"
+      person_id: "44881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Clarke"
+      performer: "Doris Rich"
+      person_id: "24744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jonas"
+      performer: "William Sims"
+      person_id: "111503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Julian"
+      performer: "Alan Webb"
+      person_id: "1955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Wright"
+      performer: "Murial Williams"
+      person_id: "82886"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Clarke; Mrs. Wright"
+      performer: "Virginia Downing"
+      person_id: "107854"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles"
+      performer: "William Jordan"
+      person_id: "110965"
+      covers: null
+      start: null
+      end: null
+    - character: "Uncle Julian"
+      performer: "Rex Williams"
+      person_id: "92339"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Kevin Featherstone"
+      person_id: "pbp-kevinfeatherstone"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Donna Fern"
+      person_id: "pbp-donnafern"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Louise Schaeffer"
+      person_id: "pbp-louiseschaeffer"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -66,12 +151,32 @@ people:
       role: "director"
       name: "Garson Kanin"
       person_id: "37660"
+    - department: "direction"
+      role: "Director"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "direction"
+      role: "Associate Director"
+      name: "David M Pardoll"
+      person_id: "22017"
     - department: "design"
       role: "scenic designer"
       name: "David Hays"
       person_id: "21829"
     - department: "design"
       role: "costume designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
   producers:
@@ -81,8 +186,17 @@ people:
     - role: "associate producer"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
+      name: "Samuel Liff"
+      person_id: "98381"
   crew:
     - role: "stage manager"
+      name: "Rex Williams"
+      person_id: "92339"
+    - role: "Stage Manager"
       name: "Rex Williams"
       person_id: "92339"
   orchestra: []
@@ -116,12 +230,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -147,7 +258,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1966-10-19 |
-| Previewed from | — |
+| Previewed from | 1966-10-17 |
+| Previews | 2 |
 | Closed | 1966-10-26 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -163,16 +275,34 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Charles | Phillip Clark |
+| Constance | Shirley Knight |
+| Jonas | William Sims |
+| Merricat | Heather Menzies |
+| Mrs. Clarke | Doris Rich |
+| Mrs. Wright | Murial Williams |
 | Performer | Alan Webb |
 | Performer | Doris Rich |
 | Performer | Heather Menzies |
 | Performer | Shirley Knight |
+| Uncle Julian | Alan Webb |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charles | William Jordan | Understudy/Swing |
+| Mrs. Clarke; Mrs. Wright | Virginia Downing | Understudy/Swing |
+| Uncle Julian | Rex Williams | Understudy/Swing |
+| Understudy | Donna Fern | Understudy/Swing |
+| Understudy | Kevin Featherstone | Understudy/Swing |
+| Understudy | Louise Schaeffer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -182,12 +312,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | David M Pardoll |
+| Director | Garson Kanin |
 | director | Garson Kanin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Noel Taylor |
 | scenic designer | David Hays |
 
@@ -195,6 +330,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Samuel Liff |
+| Press Representative | Bob Ullman, Harvey B Sabinson, Lee Solters |
+| Producer | David Merrick |
 | associate producer | Samuel Liff |
 | press representative | Robert Ullman |
 | producer | David Merrick |
@@ -203,6 +341,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Rex Williams |
 | stage manager | Rex Williams |
 
 ## Orchestra
@@ -213,6 +352,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Shirley Jackson |
+| Writer | Hugh Wheeler |
 | playwright | Hugh Wheeler |
 
 ## Box Office
@@ -233,8 +374,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -242,7 +381,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

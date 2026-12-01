@@ -114,10 +114,91 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Uta Hagen"
+      person_id: "106477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Palance"
+      person_id: "pbp-jackpalance"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anthony Quinn"
+      person_id: "6244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ralph Meeker"
+      person_id: "91123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Welch"
+      person_id: "76328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carmelita Pope"
+      person_id: "pbp-carmelitapope"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold Mitchell"
+      performer: "Karl Malden"
+      person_id: "90527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Mathews"
+      person_id: "39098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Collector"
+      performer: "Vito Christi"
+      person_id: "108099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Strange Woman"
+      performer: "Ann Dere"
+      person_id: "5245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Strange Man"
+      performer: "Richard Garrick"
+      person_id: "92754"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Elia Kazan"
+      person_id: "29305"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -126,11 +207,41 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Assistant Designer to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Assistant Designer to Mr. Mielziner"
+      name: "Arthur H Ross"
+      person_id: "7041"
+    - department: "design"
+      role: "Assistant Designer to Mrs. Ballard"
+      name: "Ellen Freeman"
+      person_id: "29928"
   producers:
     - role: "producer"
       name: "Irene M Selznick"
       person_id: "48497"
     - role: "assistant to the producer"
+      name: "Irving Schneider"
+      person_id: "48802"
+    - role: "Producer"
+      name: "Irene Mayer Selznick"
+      person_id: "48505"
+    - role: "Assistant to the Producer"
       name: "Irving Schneider"
       person_id: "48802"
   crew:
@@ -143,8 +254,55 @@ people:
     - role: "assistant stage manager"
       name: "Wright King"
       person_id: "112136"
+    - role: "Production Stage Manager"
+      name: "Robert Downing"
+      person_id: "93998"
+    - role: "Stage Manager"
+      name: "Clinton Wilder"
+      person_id: "19179"
+    - role: "Stage Manager"
+      name: "Joanna Albus"
+      person_id: "56075"
+    - role: "Stage Manager"
+      name: "Guy Edward Thomajan"
+      person_id: "pbp-guyedwardthomajan"
+    - role: "Production Stage Manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+    - role: "Stage Manager"
+      name: "Jean Platt"
+      person_id: "53706"
+    - role: "Stage Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Assistant Stage Manager"
+      name: "Wright King"
+      person_id: "112136"
+    - role: "Assistant Stage Manager"
+      name: "Barnett Biro"
+      person_id: "8453"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "James O'Neill"
+      person_id: "51990"
+      character: "A Strange Man"
+    - role: "Replacement Performer"
+      name: "Wright King"
+      person_id: "112136"
+      character: "A Young Collector"
+    - role: "Replacement Performer"
+      name: "Henry Barnard"
+      person_id: "46003"
+      character: "A Young Collector"
+    - role: "Replacement Performer"
+      name: "Sandy Campbell"
+      person_id: "98533"
+      character: "A Young Collector"
+    - role: "Replacement Performer"
+      name: "Hilda Haynes"
+      person_id: "46991"
+      character: "Negro Woman"
 box_office:
   source: null
   first_week: null
@@ -231,6 +389,7 @@ A Streetcar Named Desire is one of Williams' most influential plays. It still ra
 | --- | --- |
 | Opened | 1947-12-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-12-17 |
 | Performances | 855 |
 | Intermissions | 0 |
@@ -246,8 +405,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Strange Man | Richard Garrick |
+| A Strange Woman | Ann Dere |
+| A Young Collector | Vito Christi |
 | Blanche Du Bois | Jessica Tandy |
 | Eunice Hubbell | Peg Hillias |
+| Harold Mitchell | Karl Malden |
 | Howard Mitchell "Mitch" | Karl Malden |
 | Mexican Woman | Edna Thomas |
 | Negro Woman | Gee Gee James |
@@ -257,6 +420,13 @@ No pre-Broadway engagement recorded.
 | Steve Hubbell | Rudy Bond |
 | Strange Man | Richard Garrick |
 | Strange Woman | Ann Dere |
+| Unnamed role | Uta Hagen |
+| Unnamed role | George Mathews |
+| Unnamed role | Anthony Quinn |
+| Unnamed role | Mary Welch |
+| Unnamed role | Ralph Meeker |
+| Unnamed role | Carmelita Pope |
+| Unnamed role | Jack Palance |
 | Young Collector | Vito Christi |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -265,18 +435,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Strange Man | James O'Neill | Replacement Performer |
+| A Young Collector | Wright King | Replacement Performer |
+| A Young Collector | Henry Barnard | Replacement Performer |
+| A Young Collector | Sandy Campbell | Replacement Performer |
+| Negro Woman | Hilda Haynes | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Elia Kazan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Designer to Mr. Mielziner | Arthur H Ross, John Harvey |
+| Assistant Designer to Mrs. Ballard | Ellen Freeman |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Lucinda Ballard |
 | scenic designer | Jo Mielziner |
 
@@ -284,6 +471,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Assistant to the Producer | Irving Schneider |
+| Company Manager | Max Siegel |
+| Press Representative | Ben Kornzweig |
+| Producer | Irene Mayer Selznick |
 | advertising | Fred Golden |
 | assistant to the producer | Irving Schneider |
 | company manager | Max Siegel |
@@ -294,6 +486,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Barnett Biro, Wright King |
+| Production Stage Manager | Karl Nielsen, Robert Downing |
+| Stage Manager | Clinton Wilder, Guy Edward Thomajan, Jean Platt, Joanna Albus, Jose Véga |
 | assistant stage manager | Wright King |
 | production stage manager | Robert Downing |
 | stage manager | Jose Véga |
@@ -306,6 +501,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Advisor | Lehman Engel |
+| Playwright | Tennessee Williams |
 | assistant to mr. mielziner | Arthur H Ross |
 | assistant to mrs. ballard | Ellen Freeman |
 | musical advisor | Lehman Engel |

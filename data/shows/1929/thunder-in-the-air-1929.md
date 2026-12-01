@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-11-11"
-  closing: null
+  closing: "1929-11-23"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "49th Street Theatre"
       city: "New York"
       start: "1929-11-11"
-      end: null
+      end: "1929-11-23"
       note: null
   pre_broadway:
     flagged: false
@@ -107,15 +107,33 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gibbs"
+      performer: "John Bramhall"
+      person_id: "56955"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "Laura D Wilck"
+      person_id: "64885"
+    - department: "direction"
+      role: "Director"
+      name: "F Cowles Strickland"
+      person_id: "33164"
   producers:
     - role: "producer (in association with)"
       name: "Laura D Wilck"
       person_id: "64885"
     - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
   crew: []
@@ -154,7 +172,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -184,12 +201,13 @@ sources:
 | --- | --- |
 | Opened | 1929-11-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-11-23 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 49th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -204,6 +222,7 @@ No pre-Broadway engagement recorded.
 | Anna | Judith Haneman |
 | Dorothy Stanes | Jeannette Sherwin |
 | Gibbs | John Bramall |
+| Gibbs | John Bramhall |
 | James Harding | Wilfrid Seagram |
 | Major Vexted | J Fisher White |
 | Miss Newton | Edith Harcourt |
@@ -217,13 +236,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | F Cowles Strickland, Laura D Wilck |
 
 ## Design
 
@@ -233,6 +258,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Shubert |
 | producer | Lee Shubert |
 | producer (in association with) | Laura D Wilck |
 
@@ -248,6 +274,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Laura D Wilck |
+| Writer | Robins Millar |
 | playwright | Robins Millar |
 
 ## Box Office
@@ -268,7 +296,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

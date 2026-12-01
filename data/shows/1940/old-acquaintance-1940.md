@@ -87,12 +87,23 @@ people:
       role: "director (staging)"
       name: "Auriol Lee"
       person_id: "7767"
+    - department: "direction"
+      role: "Staging"
+      name: "Auriol Lee"
+      person_id: "7767"
     - department: "design"
       role: "scenic designer"
       name: "Richard Whorf"
       person_id: "93261"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard Whorf"
+      person_id: "93261"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew:
@@ -102,6 +113,12 @@ people:
     - role: "stage manager"
       name: "John E Sola"
       person_id: "57357"
+    - role: "Stage Manager"
+      name: "John E Sola"
+      person_id: "57357"
+    - role: "Assistant Stage Manager"
+      name: "Andy Anderson"
+      person_id: "4854"
   orchestra: []
   replacements: []
 box_office:
@@ -173,6 +190,7 @@ Old Acquaintance was first produced on Broadway by Dwight Deere Wiman, staged by
 | --- | --- |
 | Opened | 1940-12-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-05-17 |
 | Performances | 170 |
 | Intermissions | 0 |
@@ -202,6 +220,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,18 +232,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Auriol Lee |
 | director (staging) | Auriol Lee |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Richard Whorf |
 | scenic designer | Richard Whorf |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Howard Newman |
+| Business Manager | John H. Del Bondio |
+| General Manager | Forrest C Haring |
+| Press Representative | Tom Weatherly |
+| Producer | Dwight Deere Wiman |
 | assistant press representative | Howard Newman |
 | business manager | JH Del Bondio |
 | general manager | Forrest C Haring |
@@ -232,6 +261,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Andy Anderson |
+| Stage Manager | John E Sola |
 | assistant stage manager | Andy Anderson |
 | stage manager | John E Sola |
 
@@ -243,6 +274,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Van+Druten |
 | assistant to miss lee | Kermit Love |
 | playwright | John Van+Druten |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

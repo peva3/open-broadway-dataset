@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-05-01"
   opening: "1973-05-17"
   closing: "1973-06-02"
 counts:
-  previews: null
+  previews: 5
   performances: 21
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1973-05-17"
       end: "1973-06-02"
@@ -93,7 +93,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Standby"
+      performer: "June Gable"
+      person_id: "61425"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby"
+      performer: "Jess Richards"
+      person_id: "55086"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby"
+      performer: "John Stratton"
+      person_id: "58618"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -113,8 +131,24 @@ people:
       role: "lyricist"
       name: "Ogden Nash"
       person_id: "85683"
+    - department: "music"
+      role: "Musical Director"
+      name: "Karen Gustafson"
+      person_id: "61786"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "John Morris"
+      person_id: "58197"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "John Morris"
+      person_id: "58197"
     - department: "direction"
       role: "director"
+      name: "Martin Charnin"
+      person_id: "75230"
+    - department: "direction"
+      role: "Director"
       name: "Martin Charnin"
       person_id: "75230"
     - department: "design"
@@ -129,6 +163,18 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Chapman"
+      person_id: "21613"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer (in association with)"
       name: "Arnold Levy"
@@ -136,11 +182,23 @@ people:
     - role: "producer"
       name: "Barbara Schwei"
       person_id: "8382"
+    - role: "Producer"
+      name: "Les Schecter"
+      person_id: "66609"
+    - role: "Producer"
+      name: "Barbara Schwei"
+      person_id: "8382"
   crew:
     - role: "production stage manager"
       name: "Janet Beroza"
       person_id: "52833"
     - role: "stage manager"
+      name: "Mary Porter Hall"
+      person_id: "76188"
+    - role: "Production Stage Manager"
+      name: "Janet Beroza"
+      person_id: "52833"
+    - role: "Stage Manager"
       name: "Mary Porter Hall"
       person_id: "76188"
   orchestra: []
@@ -174,12 +232,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -198,19 +253,20 @@ sources:
 
 # Nash at Nine
 
-*Original revue · opened 17 May 1973 at the Hayes Theatre, New York*
+*Original revue · opened 17 May 1973 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1973-05-17 |
-| Previewed from | — |
+| Previewed from | 1973-05-01 |
+| Previews | 5 |
 | Closed | 1973-06-02 |
 | Performances | 21 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -235,12 +291,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | Jess Richards | Understudy/Swing |
+| Standby | John Stratton | Understudy/Swing |
+| Standby | June Gable | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | John Morris |
+| Musical Director | Karen Gustafson |
+| Musical Supervisor | John Morris |
 | composer | Milton Rosenstock |
 | lyricist | Ogden Nash |
 | musical director | Karen Gustafson |
@@ -250,12 +317,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Martin Charnin |
 | director | Martin Charnin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | David Chapman |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Martin Aronstein |
 | scenic designer | David Chapman |
@@ -264,6 +335,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Manager | Sherman Gross |
+| Press Associate | Arlene Wolf, Susan L Schulman |
+| Press Representative | Frank Goodman |
+| Producer | Barbara Schwei, Les Schecter |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Sherman Gross |
 | press associate | Arlene Wolf |
@@ -275,6 +351,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Janet Beroza |
+| Stage Manager | Mary Porter Hall |
 | production stage manager | Janet Beroza |
 | stage manager | Mary Porter Hall |
 
@@ -286,6 +364,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Ogden Nash |
+| Conception | Martin Charnin |
+| Lyrics | Ogden Nash |
+| Music | Milton Rosenstock |
+| Produced in association with | Arnold Levy, SRO Enterprises |
+| Production Associate | Michael Hoover |
 | conceiver | Martin Charnin |
 | production associate | Michael Hoover |
 
@@ -307,8 +391,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -316,7 +398,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

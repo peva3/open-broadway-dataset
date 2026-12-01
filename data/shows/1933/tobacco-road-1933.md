@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Forrest Theatre"
+    - name: "Theatre Masque"
       city: "New York"
       start: "1933-12-04"
       end: "1941-05-31"
@@ -107,24 +107,86 @@ people:
       start: null
       end: null
       note: null
+    - character: "Henry Peabody"
+      performer: "Ashley Cooper"
+      person_id: "pbp-ashleycooper"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Anthony Brown"
+      person_id: "6135"
     - department: "design"
       role: "scenic designer"
+      name: "Robert Redington Sharpe"
+      person_id: "94715"
+    - department: "design"
+      role: "Scenic Design"
       name: "Robert Redington Sharpe"
       person_id: "94715"
   producers:
     - role: "producer"
       name: "Jack Kirkland"
       person_id: "50385"
+    - role: "Producer"
+      name: "Jack Kirkland"
+      person_id: "50385"
+    - role: "Producer"
+      name: "Anthony Brown"
+      person_id: "6135"
+    - role: "Producer"
+      name: "Sam H Grisman"
+      person_id: "98097"
   crew:
     - role: "stage manager"
       name: "Del Hughes"
       person_id: "22821"
+    - role: "Stage Manager"
+      name: "Edgar Henning"
+      person_id: "26911"
+    - role: "Stage Manager"
+      name: "Del Hughes"
+      person_id: "22821"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Leora Thatcher"
+      person_id: "66576"
+      character: "Ada Lester"
+    - role: "Replacement Performer"
+      name: "Del Hughes"
+      person_id: "22821"
+      character: "Captain Tim"
+    - role: "Replacement Performer"
+      name: "Robert Rose"
+      person_id: "94753"
+      character: "Dude Lester"
+    - role: "Replacement Performer"
+      name: "Ellen Andrews"
+      person_id: "29894"
+      character: "Ellie May"
+    - role: "Replacement Performer"
+      name: "Kate Morgan"
+      person_id: "62092"
+      character: "Grandma Lester"
+    - role: "Replacement Performer"
+      name: "Will Geer"
+      person_id: "109957"
+      character: "Jeeter Lester"
+    - role: "Replacement Performer"
+      name: "James Barton"
+      person_id: "51206"
+      character: "Jeeter Lester"
+    - role: "Replacement Performer"
+      name: "William Bishop"
+      person_id: "110259"
+      character: "Lov Bensey"
 box_office:
   source: null
   first_week: null
@@ -182,7 +244,7 @@ sources:
 
 # Tobacco Road
 
-*Original play · opened 04 December 1933 at the Forrest Theatre, New York*
+*Original play · opened 04 December 1933 at the Theatre Masque, New York*
 
 ## Summary
 
@@ -194,11 +256,12 @@ Tobacco Road is a play by Jack Kirkland first performed in 1933, based on the 19
 | --- | --- |
 | Opened | 1933-12-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-05-31 |
 | Performances | 3,182 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Forrest Theatre, New York |
+| Broadway theatre | Theatre Masque, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -216,6 +279,7 @@ No pre-Broadway engagement recorded.
 | George Payne | Edwin Walter |
 | Grandma Lester | Patricia Quinn |
 | Henry Peabody | "i" Ashley Cooper |
+| Henry Peabody | Ashley Cooper |
 | Jeeter Lester | Henry Hull |
 | Lov Bensey | Dean Jagger |
 | Pearl | Reneice Rehan |
@@ -227,24 +291,43 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ada Lester | Leora Thatcher | Replacement Performer |
+| Captain Tim | Del Hughes | Replacement Performer |
+| Dude Lester | Robert Rose | Replacement Performer |
+| Ellie May | Ellen Andrews | Replacement Performer |
+| Grandma Lester | Kate Morgan | Replacement Performer |
+| Jeeter Lester | Will Geer | Replacement Performer |
+| Jeeter Lester | James Barton | Replacement Performer |
+| Lov Bensey | William Bishop | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Anthony Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Robert Redington Sharpe |
 | scenic designer | Robert Redington Sharpe |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Philip Adler, Sam Spachner |
+| Press Representative | Mary March, Michael Goldreyer |
+| Producer | Anthony Brown, Jack Kirkland, Sam H Grisman |
 | company manager | Sam Spachner |
 | press representative | Mary March |
 | producer | Jack Kirkland |
@@ -253,6 +336,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Del Hughes, Edgar Henning |
 | stage manager | Del Hughes |
 
 ## Orchestra
@@ -263,6 +347,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a Novel by | Erskine Caldwell |
+| Writer | Jack Kirkland |
 | playwright | Jack Kirkland |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

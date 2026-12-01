@@ -8,11 +8,11 @@ aliases:
 show_type: "opera"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-11-14"
-  closing: null
+  closing: "1927-11-30"
 counts:
   previews: null
   performances: 11
@@ -23,7 +23,7 @@ venues:
     - name: "Royale Theatre"
       city: "New York"
       start: "1927-11-14"
-      end: null
+      end: "1927-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -123,7 +123,14 @@ people:
       role: "director"
       name: "Winthrop Ames"
       person_id: "112050"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Winthrop Ames"
+      person_id: "112050"
+  producers:
+    - role: "Producer"
+      name: "Winthrop Ames"
+      person_id: "112050"
   crew: []
   orchestra: []
   replacements: []
@@ -160,7 +167,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -190,12 +196,13 @@ sources:
 | --- | --- |
 | Opened | 1927-11-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-11-30 |
 | Performances | 11 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Royale Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -224,6 +231,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -232,6 +243,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Winthrop Ames |
 | director | Winthrop Ames |
 
 ## Design
@@ -240,7 +252,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Winthrop Ames |
 
 ## Stage Crew
 
@@ -254,6 +268,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sir Arthur Sullivan |
+| Writer | W S Gilbert |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
@@ -275,7 +291,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-02-15"
-  closing: null
+  closing: "1933-11-18"
 counts:
   previews: null
   performances: 322
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1933-02-15"
-      end: null
+      end: "1933-11-18"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Oberstatter"
+      performer: "Eda Von Buelow"
+      person_id: "26674"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,14 +178,28 @@ people:
       role: "director (staging)"
       name: "Leo Bulgakov"
       person_id: "66044"
+    - department: "direction"
+      role: "Staging"
+      name: "Leo Bulgakov"
+      person_id: "66044"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
     - role: "producer"
       name: "Leslie Spiller"
       person_id: "66768"
+    - role: "Producer"
+      name: "Leo Peters"
+      person_id: "pbp-leopeters"
+    - role: "Producer"
+      name: "Leslie J Spiller"
+      person_id: "66705"
   crew: []
   orchestra: []
   replacements: []
@@ -214,7 +235,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -256,12 +276,13 @@ One Sunday Afternoon (1948 film), a musical film
 | --- | --- |
 | Opened | 1933-02-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-11-18 |
 | Performances | 322 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -279,6 +300,7 @@ No pre-Broadway engagement recorded.
 | Matt Hughes | Byron Shores |
 | Mr. Schneider | Ernst Robert |
 | Mrs. Lind | Janet Young |
+| Mrs. Oberstatter | Eda Von Buelow |
 | Mrs. Oberstatter | Eeda Von Buelow |
 | Mrs. Schitzenmeyer | Marion Frederic |
 | Mrs. Schutzendorf | Rita Collins |
@@ -297,6 +319,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -305,18 +331,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Leo Bulgakov |
 | director (staging) | Leo Bulgakov |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Leo Peters, Leslie J Spiller |
 | producer | Leslie Spiller |
 
 ## Stage Crew
@@ -331,6 +360,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James Hagan |
 | playwright | James Hagan |
 
 ## Box Office
@@ -351,7 +381,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -122,12 +122,23 @@ people:
       role: "director (staging)"
       name: "Reginald Bach"
       person_id: "92018"
+    - department: "direction"
+      role: "Staging"
+      name: "Reginald Bach"
+      person_id: "92018"
     - department: "design"
       role: "scenic designer"
       name: "Kate Drain Lawson"
       person_id: "62023"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kate Drain Lawson"
+      person_id: "62023"
   producers:
     - role: "producer"
+      name: "Elizabeth Miele"
+      person_id: "29678"
+    - role: "Producer"
       name: "Elizabeth Miele"
       person_id: "29678"
   crew: []
@@ -196,6 +207,7 @@ sources:
 | --- | --- |
 | Opened | 1936-12-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 53 |
 | Intermissions | 0 |
@@ -230,6 +242,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -238,18 +254,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Reginald Bach |
 | director (staging) | Reginald Bach |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Kate Drain Lawson |
 | scenic designer | Kate Drain Lawson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Elizabeth Miele |
 | producer | Elizabeth Miele |
 
 ## Stage Crew
@@ -264,6 +283,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Leonardo Bercovici, William Jourdan Rapp |
+| Writer | Basil Mitchell |
 | playwright | Basil Mitchell |
 
 ## Box Office

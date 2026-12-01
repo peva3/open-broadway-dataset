@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Zedrach"
+      performer: "Zeddie"
+      person_id: "pbp-zeddie"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,10 +136,17 @@ people:
       role: "director (staging)"
       name: "George Cukor"
       person_id: "38559"
+    - department: "direction"
+      role: "Staging"
+      name: "George Cukor"
+      person_id: "38559"
   producers:
     - role: "producer"
       name: "Richard Herndon"
       person_id: "92815"
+    - role: "Producer"
+      name: "Richard G Herndon"
+      person_id: "92740"
   crew: []
   orchestra: []
   replacements: []
@@ -199,6 +213,7 @@ sources:
 | --- | --- |
 | Opened | 1927-12-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 47 |
 | Intermissions | 0 |
@@ -227,12 +242,17 @@ No pre-Broadway engagement recorded.
 | Trigger Hicks | Claiborne Foster |
 | West Fry | Milton McGovern |
 | Zedrach | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Zedrach | Zeddie |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -242,6 +262,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Cukor |
 | director (staging) | George Cukor |
 
 ## Design
@@ -252,6 +273,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Richard G Herndon |
 | producer | Richard Herndon |
 
 ## Stage Crew
@@ -266,6 +288,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lula Vollmer |
 | playwright | Lula Vollmer |
 
 ## Box Office

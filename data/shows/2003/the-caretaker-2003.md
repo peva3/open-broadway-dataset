@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-10-24"
   opening: "2003-11-09"
   closing: "2004-01-04"
 counts:
-  previews: null
+  previews: 19
   performances: 63
   intermissions: 0
 runtime_minutes: null
@@ -65,7 +65,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Davies"
+      performer: "Julian Gamble"
+      person_id: "61074"
+      covers: null
+      start: null
+      end: null
+    - character: "Aston; Mick"
+      performer: "Karl Kenzler"
+      person_id: "61902"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -81,6 +93,50 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "David Jones"
+      person_id: "21893"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Beatrice Terry"
+      person_id: "8899"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -125,8 +181,47 @@ people:
       role: "assistant costume designer"
       name: "Wade Laboissonniere"
       person_id: "108752"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Junghyun Georgia Lee"
+      person_id: "61530"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Scott Davis"
+      person_id: "98954"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Charlie Grieco"
+      person_id: "17215"
   producers:
     - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
@@ -136,6 +231,12 @@ people:
     - role: "production stage manager"
       name: "Matthew Silver"
       person_id: "76773"
+    - role: "Production Stage Manager"
+      name: "Matthew Silver"
+      person_id: "76773"
+    - role: "Stage Manager"
+      name: "Leslie C Lyter"
+      person_id: "66664"
   orchestra: []
   replacements: []
 box_office:
@@ -236,11 +337,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -278,7 +376,8 @@ The Caretaker is a drama in three acts by Harold Pinter. Although it was the six
 | Field | Value |
 | --- | --- |
 | Opened | 2003-11-09 |
-| Previewed from | — |
+| Previewed from | 2003-10-24 |
+| Previews | 19 |
 | Closed | 2004-01-04 |
 | Performances | 63 |
 | Intermissions | 0 |
@@ -304,7 +403,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aston; Mick | Karl Kenzler | Understudy/Swing |
+| Davies | Julian Gamble | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -314,6 +420,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Beatrice Terry |
+| Director | David Jones |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | director | David Jones |
 | roundabout associate artistic director | Scott Ellis |
 | roundabout director of marketing | David B Steffen |
@@ -322,6 +439,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Wade Laboissonniere |
+| Assistant Lighting Design | John Viesta, Scott Davis |
+| Assistant Sound Design | Charlie Grieco |
+| Associate Costume Design | Junghyun Georgia Lee |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Peter Kaczorowski |
+| Make-Up Design | Angelina Avallone |
+| Sound Design | Scott Lehrer |
 | assistant costume designer | Wade Laboissonniere |
 | assistant lighting designer | John Viesta |
 | assistant scenic designer | Eric Renschler |
@@ -338,6 +463,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate General Manager | Greg Backstrom |
+| Company Manager | Jean Haring |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Greg Backstrom |
 | company manager | Jean Haring |
@@ -349,6 +481,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Matthew Silver |
+| Stage Manager | Leslie C Lyter |
 | production stage manager | Matthew Silver |
 | stage manager | Leslie C Lyter |
 
@@ -360,6 +494,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Design | Eric Renschler, Matthew Myhrum |
+| Dialect Coach | Deborah Hecht, Elizabeth Smith |
+| Photographer | Joan Marcus |
+| Playwright | Harold Pinter |
+| Roundabout Technical Supervisor | Steve Beers |
+| Set Design | John Lee Beatty |
 | dialect coach | Elizabeth Smith |
 | playwright | Harold Pinter |
 | production photographer | Joan Marcus |
@@ -424,13 +564,9 @@ It appears to Davies that "the damn light's gone now", but, it becomes clear tha
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

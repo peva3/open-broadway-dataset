@@ -254,6 +254,7 @@ The play expanded on the musical interludes and riotous disorder expected of the
 | --- | --- |
 | Opened | 1949-10-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-11-12 |
 | Performances | 48 |
 | Intermissions | 0 |
@@ -293,6 +294,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

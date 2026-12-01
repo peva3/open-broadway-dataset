@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-11-16"
-  closing: null
+  closing: "1932-11-30"
 counts:
   previews: null
   performances: 13
@@ -22,7 +22,7 @@ venues:
     - name: "Bijou Theatre"
       city: "New York"
       start: "1932-11-16"
-      end: null
+      end: "1932-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -72,6 +72,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Henri, the Father; Henri, the Son (Act I and III)"
+      performer: "Harold Gould"
+      person_id: "43290"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,12 +87,23 @@ people:
       role: "director (staging)"
       name: "Melville Burke"
       person_id: "78147"
+    - department: "direction"
+      role: "Staging"
+      name: "Melville Burke"
+      person_id: "78147"
     - department: "design"
       role: "scenic designer"
       name: "Rollo Wayne"
       person_id: "95554"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rollo Wayne"
+      person_id: "95554"
   producers:
     - role: "producer"
+      name: "William Caryl"
+      person_id: "110370"
+    - role: "Producer"
       name: "William Caryl"
       person_id: "110370"
   crew: []
@@ -124,7 +142,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -154,12 +171,13 @@ sources:
 | --- | --- |
 | Opened | 1932-11-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-11-30 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Bijou Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -172,6 +190,7 @@ No pre-Broadway engagement recorded.
 | Bernard Catalan | George Gaul |
 | Georges Fleury | George Baxter |
 | Henri, the Father | Harold Gould |
+| Henri, the Father; Henri, the Son (Act I and III) | Harold Gould |
 | Henri, the Son (Act II) | Jackie Kelk |
 | Louise Morel | Fay Bainter |
 | Suzanne | Edith Barrett |
@@ -182,6 +201,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -190,18 +213,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Melville Burke |
 | director (staging) | Melville Burke |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Rollo Wayne |
 | scenic designer | Rollo Wayne |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | William Caryl |
 | producer | William Caryl |
 
 ## Stage Crew
@@ -216,6 +242,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Goodrich |
 | playwright | Arthur Goodrich |
 
 ## Box Office
@@ -236,7 +263,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

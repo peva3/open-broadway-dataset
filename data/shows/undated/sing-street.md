@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "never-opened"
 dates:
-  preview_start: null
+  preview_start: "2022-06-01"
   opening: null
   closing: null
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "TBA"
       city: "New York"
       start: null
       end: null
@@ -197,7 +197,7 @@ flags:
 gaps:
   - "No opening date in the seed source."
   - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -223,7 +223,7 @@ sources:
 
 # Sing Street
 
-*Original musical · opened date unknown at the Lyceum Theatre (Broadway), New York*
+*Original musical · opened date unknown at the TBA, New York*
 
 ## Summary
 
@@ -234,12 +234,13 @@ Sing Street is a musical with music and lyrics by Gary Clark and John Carney and
 | Field | Value |
 | --- | --- |
 | Opened | unknown |
-| Previewed from | — |
+| Previewed from | 2022-06-01 |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | TBA, New York |
 | Status | never-opened |
 
 ## Pre-Broadway
@@ -269,6 +270,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -334,7 +339,7 @@ No plot summary recorded.
 
 - No opening date in the seed source.
 - No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

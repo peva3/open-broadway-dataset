@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-01-18"
-  closing: null
+  closing: "1928-01-31"
 counts:
   previews: null
   performances: 13
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1928-01-18"
-      end: null
+      end: "1928-01-31"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Calvin Trask"
+      performer: "Gene Raymond"
+      person_id: "38023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Slater"
+      performer: "Jack MacLennon"
+      person_id: "pbp-jackmaclennon"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,7 +157,14 @@ people:
       role: "director (staging)"
       name: "Albert Lewis"
       person_id: "2146"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Albert Lewis"
+      person_id: "2146"
+  producers:
+    - role: "Producer"
+      name: "Albert Lewis"
+      person_id: "2146"
   crew: []
   orchestra: []
   replacements: []
@@ -180,7 +201,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -210,12 +230,13 @@ sources:
 | --- | --- |
 | Opened | 1928-01-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-01-31 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -225,6 +246,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Calvin Trask | Gene Raymond |
 | Calvin Trask | Raymond Guion |
 | Donald Dean | Franklyn Fox |
 | Fabia Carroll | Joan Brown |
@@ -240,12 +262,17 @@ No pre-Broadway engagement recorded.
 | Richard Allen | Alan Purling |
 | Roger King | Albert Hackett |
 | William Slater | Jack MacLennan |
+| William Slater | Jack MacLennon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -255,6 +282,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Albert Lewis |
 | director (staging) | Albert Lewis |
 
 ## Design
@@ -263,7 +291,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Albert Lewis |
 
 ## Stage Crew
 
@@ -277,6 +307,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Milton Herbert Gropper |
 | playwright | Milton Herbert Gropper |
 
 ## Box Office
@@ -297,7 +328,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

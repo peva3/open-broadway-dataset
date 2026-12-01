@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-04-01"
   opening: "2000-04-18"
   closing: "2000-06-04"
 counts:
-  previews: null
+  previews: 15
   performances: 56
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2000-04-18"
       end: "2000-06-04"
@@ -177,7 +177,111 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Servant/Marching Band/Puppeteer"
+      performer: "Ken Barnett"
+      person_id: "63136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Water; Servant/Marching Band/Puppeteer"
+      performer: "Ramón Flowers"
+      person_id: "91272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pompea; Voice Of Serpentina"
+      performer: "Lee Lewis"
+      person_id: "65653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant/Marching Band/Puppeteer; Singing Apple"
+      performer: "Sarah Jane Nelson"
+      person_id: "98743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant/Marching Band/Puppeteer; Singing Apple"
+      performer: "Meredith Patterson"
+      person_id: "78240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant/Marching Band/Puppeteer; Singing Apple Soloist"
+      performer: "Sophia Salguero"
+      person_id: "100602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Water Soloist; Servant/Marching Band/Puppeteer"
+      performer: "Erico Villanueva"
+      person_id: "31332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beauticians; Pantalone; Pierrot; Voice of Calmon"
+      performer: "Andrew Weems"
+      person_id: "4820"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Renzo; The Green Bird"
+      performer: "Ken Barnett"
+      person_id: "63136"
+      covers: null
+      start: null
+      end: null
+    - character: "Pantalone; Servant/Marching Band/Puppeteer; Truffaldino"
+      performer: "Bill Cohen"
+      person_id: "11080"
+      covers: null
+      start: null
+      end: null
+    - character: "Dancing Water Soloist"
+      performer: "Ramón Flowers"
+      person_id: "91272"
+      covers: null
+      start: null
+      end: null
+    - character: "Ninetta; Servant/Marching Band/Puppeteer; Singing Apple; Smeraldina"
+      performer: "Jan Leslie Harding"
+      person_id: "52408"
+      covers: null
+      start: null
+      end: null
+    - character: "Brighella; Tartaglia; Tartagliona"
+      performer: "Reggie Montgomery"
+      person_id: "91972"
+      covers: null
+      start: null
+      end: null
+    - character: "Singing Apple Soloist"
+      performer: "Sarah Jane Nelson"
+      person_id: "98743"
+      covers: null
+      start: null
+      end: null
+    - character: "Barbarina; Pompea; Servant/Marching Band/Puppeteer; Singing Apple"
+      performer: "Tricia Paoluccio"
+      person_id: "106166"
+      covers: null
+      start: null
+      end: null
+    - character: "Barbarina; Pompea"
+      performer: "Meredith Patterson"
+      person_id: "78240"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -189,6 +293,14 @@ people:
       role: "musical director"
       name: "Rick Martinez"
       person_id: "93340"
+    - department: "music"
+      role: "Musical Director"
+      name: "Richard Martinez"
+      person_id: "pbp-richardmartinez"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Elliot Goldenthal"
+      person_id: "30055"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Daniel Ezralow"
@@ -197,6 +309,34 @@ people:
       role: "assistant director"
       name: "Kamyar Atabai"
       person_id: "61732"
+    - department: "direction"
+      role: "Director"
+      name: "Julie Taymor"
+      person_id: "61244"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Daniel Ezralow"
+      person_id: "20912"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kamyar Atabai"
+      person_id: "61732"
+    - department: "direction"
+      role: "Vocal Director"
+      name: "Joseph Church"
+      person_id: "59488"
+    - department: "direction"
+      role: "Theatre for a New Audience Artistic Director"
+      name: "Jeffrey Horowitz"
+      person_id: "54306"
+    - department: "direction"
+      role: "The La Jolla Playhouse Artistic Director"
+      name: "Michael Greif"
+      person_id: "78731"
+    - department: "direction"
+      role: "The La Jolla Playhouse Managing Director"
+      name: "Terrence Dwyer"
+      person_id: "pbp-terrencedwyer"
     - department: "design"
       role: "assistant to the scenic designer"
       name: "Betsy Ayer"
@@ -257,8 +397,97 @@ people:
       role: "associate lighting designer"
       name: "Traci Klainer"
       person_id: "106052"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Christine Jones"
+      person_id: "17932"
+    - department: "design"
+      role: "Costume Design"
+      name: "Constance Hoffman"
+      person_id: "19564"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Projection Design"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
+    - department: "design"
+      role: "Wig Design"
+      name: "Steven W Bryant"
+      person_id: "101727"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Steven W Bryant"
+      person_id: "101727"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Marion Williams"
+      person_id: "74245"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Traci Klainer"
+      person_id: "106052"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Evan Alexander"
+      person_id: "pbp-evanalexander"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Joanie Schaffer"
+      person_id: "56070"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jennifer Halpern"
+      person_id: "54536"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Lara Bohon"
+      person_id: "pbp-larabohon"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Michele Disco"
+      person_id: "79377"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Douglas Cox"
+      person_id: "25653"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Michelle Habeck"
+      person_id: "79423"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "ZFX Flying Designer"
+      name: "Paul Rubin"
+      person_id: "87955"
   producers:
     - role: "producer"
+      name: "Nina Lannan"
+      person_id: "84947"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Theatre for a New Audience"
+      person_id: "pbp-theatreforanewaudience"
+    - role: "Producer"
       name: "Nina Lannan"
       person_id: "84947"
   crew:
@@ -271,6 +500,18 @@ people:
     - role: "production stage manager"
       name: "Kristen Harris"
       person_id: "64135"
+    - role: "Production Manager"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Production Stage Manager"
+      name: "Kristen Harris"
+      person_id: "64135"
+    - role: "Stage Manager"
+      name: "Amanda Sloan"
+      person_id: "4201"
+    - role: "Assistant Stage Manager"
+      name: "Jennifer Marik"
+      person_id: "54568"
   orchestra:
     - instrument: "violin"
       performer: "Antoine Silverman"
@@ -281,6 +522,18 @@ people:
       person_id: "11262"
       chair: null
     - instrument: "woodwinds/keyboard"
+      performer: "Bruce Williamson"
+      person_id: "13266"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bill Ruyle"
+      person_id: "11262"
+      chair: null
+    - instrument: "Violin"
+      performer: "Antoine Silverman"
+      person_id: "6293"
+      chair: null
+    - instrument: "Woodwinds/Keyboard"
       performer: "Bruce Williamson"
       person_id: "13266"
       chair: null
@@ -380,7 +633,7 @@ awards:
     result: "nominated"
     recipient: "Constance Hoffman"
     recipient_type: "person"
-    person_id: null
+    person_id: "19564"
     productions:
       - "The Green Bird"
     production_ids:
@@ -393,11 +646,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -423,7 +673,7 @@ sources:
 
 # The Green Bird
 
-*Original play · opened 18 April 2000 at the Cort Theatre (Broadway), New York*
+*Original play · opened 18 April 2000 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -434,12 +684,13 @@ The Green Bird (Italian: L'augellino belverde) is a 1765 commedia dell'arte play
 | Field | Value |
 | --- | --- |
 | Opened | 2000-04-18 |
-| Previewed from | — |
+| Previewed from | 2000-04-01 |
+| Previews | 15 |
 | Closed | 2000-06-04 |
 | Performances | 56 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -452,17 +703,25 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Barbarina | Katie MacNichol |
 | Beauticians | Andrew Weems |
+| Beauticians; Pantalone; Pierrot; Voice of Calmon | Andrew Weems |
 | Brighella | Reg E Cathey |
 | Dancing Water Soloist | Erico Villanueva |
+| Dancing Water Soloist; Servant/Marching Band/Puppeteer | Erico Villanueva |
+| Dancing Water; Servant/Marching Band/Puppeteer | Ramón Flowers |
 | Ensemble | Ken Barnett |
 | Ensemble | Sarah Jane Nelson |
 | Ninetta | Jan Leslie Harding |
 | Ninetta | Kristine Nielsen |
 | Pantalone | Bill Cohen |
 | Pompea | Lee Lewis |
+| Pompea; Voice Of Serpentina | Lee Lewis |
 | Renzo | Sebastian Roché |
 | Servant/Marching Band/Puppeteer | Tricia Paoluccio |
+| Servant/Marching Band/Puppeteer | Ken Barnett |
 | Servant/Marching Band/Puppeteer | Ramón Flowers |
+| Servant/Marching Band/Puppeteer; Singing Apple | Meredith Patterson |
+| Servant/Marching Band/Puppeteer; Singing Apple | Sarah Jane Nelson |
+| Servant/Marching Band/Puppeteer; Singing Apple Soloist | Sophia Salguero |
 | Singing Apple | Meredith Patterson |
 | Singing Apple Soloist | Sophia Salguero |
 | Smeraldina | Didi Conn |
@@ -476,12 +735,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barbarina; Pompea | Meredith Patterson | Understudy/Swing |
+| Barbarina; Pompea; Servant/Marching Band/Puppeteer; Singing Apple | Tricia Paoluccio | Understudy/Swing |
+| Brighella; Tartaglia; Tartagliona | Reggie Montgomery | Understudy/Swing |
+| Dancing Water Soloist | Ramón Flowers | Understudy/Swing |
+| Ninetta; Servant/Marching Band/Puppeteer; Singing Apple; Smeraldina | Jan Leslie Harding | Understudy/Swing |
+| Pantalone; Servant/Marching Band/Puppeteer; Truffaldino | Bill Cohen | Understudy/Swing |
+| Renzo; The Green Bird | Ken Barnett | Understudy/Swing |
+| Singing Apple Soloist | Sarah Jane Nelson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Richard Martinez |
+| Orchestrations | Elliot Goldenthal |
 | lyricist (additional) | David Suehsdorf |
 | musical director | Rick Martinez |
 
@@ -489,6 +763,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Kamyar Atabai |
+| Director | Julie Taymor |
+| Musical Staging | Daniel Ezralow |
+| The La Jolla Playhouse Artistic Director | Michael Greif |
+| The La Jolla Playhouse Managing Director | Terrence Dwyer |
+| Theatre for a New Audience Artistic Director | Jeffrey Horowitz |
+| Vocal Director | Joseph Church |
 | assistant director | Kamyar Atabai |
 | choreographer (musical staging) | Daniel Ezralow |
 
@@ -496,6 +777,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Jennifer Halpern |
+| Assistant Lighting Designer | Douglas Cox, Lara Bohon, Michele Disco, Michelle Habeck |
+| Assistant Scenic Designer | Evan Alexander, Joanie Schaffer, Larry Gruber |
+| Assistant Sound Designer | Jason Strangfeld |
+| Associate Costume Designer | Marion Williams |
+| Associate Lighting Design | Traci Klainer |
+| Associate Scenic Designer | Todd Potter |
+| Costume Design | Constance Hoffman |
+| Lighting Design | Donald Holder |
+| Make-Up Design | Steven W Bryant |
+| Projection Design | Elaine J McCarthy |
+| Scenic Design | Christine Jones |
+| Sound Design | Jon Weston |
+| Wig Design | Steven W Bryant |
+| ZFX Flying Designer | Paul Rubin |
 | assistant costume designer | Jennifer Halpern |
 | assistant lighting designer | Michelle Habeck |
 | assistant scenic designer | Joanie Schaffer |
@@ -516,6 +812,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Maggie Edelman |
+| Casting | Deborah Brown |
+| General Manager | Devin Keudell, Nina Lannan Associates |
+| General Press Representative | The Publicity Office |
+| Marketing | The Walton Group |
+| Press Representative | Bob Fennell, Brett Oberman, Marc Thibodeau, Michael S Borowski |
+| Producer | Nina Lannan, Ostar Productions, Theatre for a New Audience |
 | associate company manager | Maggie Edelman |
 | casting | Deborah Brown |
 | general manager | Devin M Keudell |
@@ -527,6 +831,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jennifer Marik |
+| Production Manager | Arthur P Siccardi |
+| Production Stage Manager | Kristen Harris |
+| Stage Manager | Amanda Sloan |
 | production manager | Arthur Siccardi |
 | production stage manager | Kristen Harris |
 | stage manager | Amanda Sloan |
@@ -535,6 +843,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Percussion | Bill Ruyle |
+| Violin | Antoine Silverman |
+| Woodwinds/Keyboard | Bruce Williamson |
 | percussion | Bill Ruyle |
 | violin | Antoine Silverman |
 | woodwinds/keyboard | Bruce Williamson |
@@ -543,6 +854,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Albert Bermel, Ted Emery |
+| Additional Lyrics | David Suehsdorf |
+| Additional Text | Eric Overmyer |
+| Assistant Vocal Coach | Ken Barnett |
+| Dance Captain | Tricia Paoluccio |
+| Magic Consultant | Charles Reynolds |
+| Mask Design | Julie Taymor |
+| Music | Elliot Goldenthal |
+| Originally Produced in March, 1996 at The New Victory Theatre in New York City | Theatre for a New Audience |
+| Photographer | Joan Marcus |
+| Playwright | Carlo Gozzi |
+| Puppet Design | Julie Taymor |
+| Puppet Master | Stephen Kaplin |
+| Subsequent Presentor | LaJolla Playhouse |
+| Translation | Albert Bermel, Ted Emery |
 | bookwriter (additional text) | Eric Overmyer |
 | bookwriter (translation) | Ted Emery |
 | dance captain | Tricia Paoluccio |
@@ -597,12 +923,8 @@ Renzo finds the singing …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-12-30"
-  closing: null
+  closing: "1931-06-01"
 counts:
   previews: null
   performances: 175
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1930-12-30"
-      end: null
+      end: "1931-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -212,12 +212,43 @@ people:
       start: null
       end: null
       note: null
+    - character: "Randall"
+      performer: "AS Byron"
+      person_id: "431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip Weeks"
+      performer: "King Calder"
+      person_id: "pbp-kingcalder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luella Carmody"
+      performer: "Annie Laurie Jaques"
+      person_id: "6054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry"
+      performer: "PJ Kelly"
+      person_id: "86510"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "A H Woods"
+      person_id: "211"
+    - role: "Producer"
       name: "A H Woods"
       person_id: "211"
   crew: []
@@ -255,7 +286,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -281,7 +311,7 @@ sources:
 
 # Five Star Final
 
-*Original play · opened 30 December 1930 at the Cort Theatre (Broadway), New York*
+*Original play · opened 30 December 1930 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -293,12 +323,13 @@ Five Star Final is a play written by Louis Weitzenkorn. The story is a melodrama
 | --- | --- |
 | Opened | 1930-12-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-06-01 |
 | Performances | 175 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -318,6 +349,8 @@ No pre-Broadway engagement recorded.
 | Hinchecliffe | Berton Churchill |
 | Jenny Townsend | Frances Fuller |
 | Jerry | P J Kelly |
+| Jerry | PJ Kelly |
+| Luella Carmody | Annie Laurie Jaques |
 | Luella Carmody | Laurie Jacques |
 | Michael Townsend | Malcolm Duncan |
 | Minerva | Georgette Harvey |
@@ -328,6 +361,8 @@ No pre-Broadway engagement recorded.
 | Nancy Voorhees Townsend | Merle Maddern |
 | Pearl | Amy Dennis |
 | Philip Weeks | Calder |
+| Philip Weeks | King Calder |
+| Randall | AS Byron |
 | Randall | Arthur Byron |
 | Rev. T. Vernon Isopod | Alexander Onslow |
 | Rooney | Bruce MacFarlane |
@@ -340,6 +375,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -357,6 +396,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | A H Woods |
 | producer | A H Woods |
 
 ## Stage Crew
@@ -371,6 +411,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Louis Weitzenkorn |
 | playwright | Louis Weitzenkorn |
 
 ## Box Office
@@ -391,7 +432,6 @@ An unscrupulous newspaper publisher decides to boost circulation by reviving an 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

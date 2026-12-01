@@ -44,20 +44,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "The Half Brothers"
+      person_id: "pbp-thehalfbrothers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Toni Marcus"
+      person_id: "pbp-tonimarcus"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Clara Ward"
+      person_id: "18548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Ward Sisters"
+      person_id: "pbp-thewardsisters"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Mahlon Merrick"
+      person_id: "pbp-mahlonmerrick"
     - department: "design"
       role: "lighting designer"
       name: "Sam Leve"
       person_id: "98138"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Samuel Leve"
+      person_id: "98375"
   producers:
     - role: "producer"
       name: "Irving Fein"
       person_id: "48743"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
+      name: "Irving Fein"
+      person_id: "48743"
   crew:
     - role: "stage manager"
+      name: "Jerry Adler"
+      person_id: "54877"
+    - role: "Stage Manager"
       name: "Jerry Adler"
       person_id: "54877"
   orchestra: []
@@ -123,6 +172,7 @@ sources:
 | --- | --- |
 | Opened | 1963-02-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-04-06 |
 | Performances | 50 |
 | Intermissions | 0 |
@@ -138,8 +188,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Performer | Clara Ward |
 | Performer | Jack Benny |
 | Performer | Jane Morgan |
+| Performer | The Half Brothers |
+| Performer | The Ward Sisters |
+| Performer | Toni Marcus |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -147,9 +201,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Mahlon Merrick |
 
 ## Direction and Choreography
 
@@ -159,18 +219,23 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Samuel Leve |
+| Scenic Design | Samuel Leve |
 | lighting designer | Sam Leve |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Bill Doll, Dick Williams |
+| Producer | Irving Fein, The Theatre Guild |
 | producer | Irving Fein |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Jerry Adler |
 | stage manager | Jerry Adler |
 
 ## Orchestra
@@ -179,7 +244,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Conception | Jack Benny |
 
 ## Box Office
 

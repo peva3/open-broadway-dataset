@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-01-10"
-  closing: null
+  closing: "1934-01-13"
 counts:
   previews: null
   performances: 5
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1934-01-10"
-      end: null
+      end: "1934-01-13"
       note: null
   pre_broadway:
     flagged: false
@@ -101,11 +101,22 @@ people:
       role: "director (staging)"
       name: "Carol Sax"
       person_id: "14819"
+    - department: "direction"
+      role: "Staging"
+      name: "Carol Sax"
+      person_id: "14819"
     - department: "design"
       role: "scenic designer"
       name: "Louis Kennel"
       person_id: "69152"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Louis Kennel"
+      person_id: "69152"
+  producers:
+    - role: "Producer"
+      name: "Carol Sax"
+      person_id: "14819"
   crew: []
   orchestra: []
   replacements: []
@@ -142,7 +153,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -172,12 +182,13 @@ sources:
 | --- | --- |
 | Opened | 1934-01-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-01-13 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -203,6 +214,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -211,17 +226,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Carol Sax |
 | director (staging) | Carol Sax |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Louis Kennel |
 | scenic designer | Louis Kennel |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Carol Sax |
 
 ## Stage Crew
 
@@ -235,6 +254,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | IJ Golden |
 | playwright | IJ Golden |
 
 ## Box Office
@@ -255,7 +275,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

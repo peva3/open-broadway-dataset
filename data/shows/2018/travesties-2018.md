@@ -13,8 +13,8 @@ dates:
   opening: "2018-04-24"
   closing: "2018-06-17"
 counts:
-  previews: null
-  performances: 0
+  previews: 27
+  performances: 63
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -114,7 +114,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Henry Carr"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      covers: null
+      start: null
+      end: null
+    - character: "Nadya"
+      performer: "Rosalyn Coleman"
+      person_id: "95998"
+      covers: null
+      start: null
+      end: null
+    - character: "Lenin; Bennett"
+      performer: "Richard Hollis"
+      person_id: "92825"
+      covers: null
+      start: null
+      end: null
+    - character: "Cecily; Gwendolen"
+      performer: "Sarah Killough"
+      person_id: "98750"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -134,6 +158,38 @@ people:
       role: "producer (artistic director/ceo, roundabout theatre company)"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Patrick Marber"
+      person_id: "87223"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Miranda Haymon"
+      person_id: "pbp-mirandahaymon"
+    - department: "direction"
+      role: "Director of Marketing, Roundabout Theatre Company"
+      name: "Elizabeth Kandel"
+      person_id: "pbp-elizabethkandel"
+    - department: "direction"
+      role: "Director of Development, Roundabout Theatre Company"
+      name: "Christopher Nave"
+      person_id: "pbp-christophernave"
+    - department: "direction"
+      role: "Founding Director, Roundabout Theatre Company"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Adams Associate Artistic Director, Roundabout Theatre Company"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Artistic Director/CEO, Roundabout Theatre Company"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Executive Director, Roundabout Theatre Company"
+      name: "Julia C Levy"
+      person_id: "60922"
     - department: "design"
       role: "sound design and original music"
       name: "Adam Cork"
@@ -146,6 +202,46 @@ people:
       role: "set and costume design"
       name: "Tim Hatley"
       person_id: "104950"
+    - department: "design"
+      role: "Set and Costume Design"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Austin"
+      person_id: "84098"
+    - department: "design"
+      role: "Sound Design and Original Music"
+      name: "Adam Cork"
+      person_id: "766"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Brian Strumwasser"
+      person_id: "12957"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Ross Edwards"
+      person_id: "pbp-rossedwards"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Leon Dobkowski"
+      person_id: "66196"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Ed Chapman"
+      person_id: "pbp-edchapman"
   producers:
     - role: "producer (originally produced by)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -162,7 +258,25 @@ people:
     - role: "producer (general manager, roundabout theatre company)"
       name: "Sydney Beers"
       person_id: "102516"
-  crew: []
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Originating Producer"
+      name: "The Menier Chocolate Factory"
+      person_id: "pbp-themenierchocolatefactory"
+  crew:
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "UK Production Manager"
+      name: "Simon Sturgess"
+      person_id: "pbp-simonsturgess"
+    - role: "Production Stage Manager"
+      name: "Bess Marie Glorioso"
+      person_id: "10148"
+    - role: "Assistant Stage Manager"
+      name: "Katherine Shea"
+      person_id: "62381"
   orchestra: []
   replacements: []
 box_office:
@@ -313,12 +427,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -356,8 +467,9 @@ Travesties is a 1974 play by Tom Stoppard. It centres on the figure of Henry Car
 | --- | --- |
 | Opened | 2018-04-24 |
 | Previewed from | 2018-03-29 |
+| Previews | 27 |
 | Closed | 2018-06-17 |
-| Performances | unknown |
+| Performances | 63 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -388,7 +500,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cecily; Gwendolen | Sarah Killough | Understudy/Swing |
+| Henry Carr | Peter Bradbury | Understudy/Swing |
+| Lenin; Bennett | Richard Hollis | Understudy/Swing |
+| Nadya | Rosalyn Coleman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -398,6 +519,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adams Associate Artistic Director, Roundabout Theatre Company | Scott Ellis |
+| Artistic Director/CEO, Roundabout Theatre Company | Todd Haimes |
+| Assistant Director | Miranda Haymon |
+| Director | Patrick Marber |
+| Director of Development, Roundabout Theatre Company | Christopher Nave |
+| Director of Marketing, Roundabout Theatre Company | Elizabeth Kandel |
+| Executive Director, Roundabout Theatre Company | Julia C Levy |
+| Founding Director, Roundabout Theatre Company | Gene Feist |
 | director | Patrick Marber |
 | producer (artistic director, menier chocolate factory) | David Babani |
 | producer (artistic director/ceo, roundabout theatre company) | Todd Haimes |
@@ -407,6 +536,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Leon Dobkowski |
+| Associate Lighting Designer | Ken Elliott |
+| Associate Scenic Designer | Ross Edwards |
+| Associate Sound Designer | Christopher Cronin, Ed Chapman |
+| Hair & Wig Design | David Brian Brown |
+| Lighting Design | Neil Austin |
+| Makeup Design | Brian Strumwasser |
+| Set and Costume Design | Tim Hatley |
+| Sound Design and Original Music | Adam Cork |
 | lighting design | Neil Austin |
 | set and costume design | Tim Hatley |
 | sound design and original music | Adam Cork |
@@ -415,6 +553,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Jillian Cimini, Jim Carnahan |
+| Company Manager | Lee Poulin |
+| General Manager | Denise Cooper |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Originating Producer | The Menier Chocolate Factory |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
+| Producer | Roundabout Theatre Company |
 | general manager | Denise Cooper |
 | producer | Roundabout Theatre Company |
 | producer (chief administrative officer, roundabout theatre company) | Steve Dow |
@@ -424,7 +572,12 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Katherine Shea |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Bess Marie Glorioso |
+| UK Production Manager | Simon Sturgess |
 
 ## Orchestra
 
@@ -434,6 +587,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
+| Movement | Polly Bennett |
+| Playwright | Tom Stoppard |
+| Produced in association with | Sonia Friedman Productions, The Menier Chocolate Factory |
+| Production Photographer | Joan Marcus |
+| Russian Dialect Coach | Iolanta O'Neill |
+| US Production Properties Supervisor | Kate Lundell |
 | movement | Polly Bennett |
 | playwright | Tom Stoppard |
 
@@ -483,13 +643,9 @@ Great days ... Zurich during the war. Refugees, spies, exiles, painters, poets, 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

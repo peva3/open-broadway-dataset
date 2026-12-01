@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-11-16"
-  closing: null
+  closing: "1931-11-28"
 counts:
   previews: null
   performances: 6
@@ -22,7 +22,7 @@ venues:
     - name: "Royale Theatre"
       city: "New York"
       start: "1931-11-16"
-      end: null
+      end: "1931-11-28"
       note: null
   pre_broadway:
     flagged: false
@@ -170,6 +170,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Balthazar; Dance of Revelers"
+      performer: "Dorothy Martin"
+      person_id: "25269"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,97 +185,34 @@ people:
       role: "director (staging)"
       name: "George Vivian"
       person_id: "39526"
+    - department: "direction"
+      role: "Staging"
+      name: "George Vivian"
+      person_id: "39526"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Chicago Civic Shakespeare Society"
+      person_id: "pbp-chicagocivicshakespearesociety"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1989-12-03"
-  last_week: "1990-03-11"
-  weeks: 14
-  total_gross: 5069134
-  total_attendance: 121874
-  total_performances: 84
-  average_ticket: 41.59
-  average_capacity_pct: 95.9
-  best_week: "1990-01-21"
-  best_week_gross: 428702
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1989-12-03"
-      gross: 179932
-      attendance: 5215
-      capacity_pct: 97.88
-      performances: 0
-    - week: "1989-12-17"
-      gross: 358505
-      attendance: 9280
-      capacity_pct: 99.53
-      performances: 0
-    - week: "1989-12-24"
-      gross: 366958
-      attendance: 9258
-      capacity_pct: 99.29
-      performances: 6
-    - week: "1989-12-31"
-      gross: 311885
-      attendance: 6676
-      capacity_pct: 100.24
-      performances: 5
-    - week: "1990-01-07"
-      gross: 373615
-      attendance: 8015
-      capacity_pct: 100.29
-      performances: 6
-    - week: "1990-01-14"
-      gross: 426256
-      attendance: 9339
-      capacity_pct: 100.16
-      performances: 7
-    - week: "1990-01-21"
-      gross: 428702
-      attendance: 9060
-      capacity_pct: 97.17
-      performances: 7
-    - week: "1990-01-28"
-      gross: 425871
-      attendance: 9334
-      capacity_pct: 100.11
-      performances: 7
-    - week: "1990-02-04"
-      gross: 422414
-      attendance: 9282
-      capacity_pct: 99.55
-      performances: 7
-    - week: "1990-02-11"
-      gross: 415860
-      attendance: 9216
-      capacity_pct: 86.49
-      performances: 8
-    - week: "1990-02-18"
-      gross: 420884
-      attendance: 9289
-      capacity_pct: 99.62
-      performances: 7
-    - week: "1990-02-25"
-      gross: 425035
-      attendance: 9323
-      capacity_pct: 87.49
-      performances: 8
-    - week: "1990-03-04"
-      gross: 253946
-      attendance: 9236
-      capacity_pct: 86.67
-      performances: 8
-    - week: "1990-03-11"
-      gross: 259271
-      attendance: 9351
-      capacity_pct: 87.75
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "The Merchant of Venice"
   url: "https://en.wikipedia.org/wiki/The_Merchant_of_Venice"
@@ -285,12 +229,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -307,9 +252,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # The Merchant of Venice
@@ -328,12 +270,13 @@ The play contains two famous speeches, that of Shylock, "Hath not a Jew eyes?" o
 | --- | --- |
 | Opened | 1931-11-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-11-28 |
 | Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Royale Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -344,6 +287,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Antonio | William Faversham |
+| Balthazar; Dance of Revelers | Dorothy Martin |
 | Bassanio | Pedro De Cordoba |
 | Court Clerk | John Forrest |
 | Dance of Revelers | Dorothy Martin |
@@ -370,6 +314,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -378,6 +326,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Vivian |
 | director (staging) | George Vivian |
 
 ## Design
@@ -388,6 +337,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Chicago Civic Shakespeare Society |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -402,24 +352,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 14 |
-| First report | 1989-12-03 |
-| Last report | 1990-03-11 |
-| Total gross | $5,069,134 |
-| Paid attendance | 121,874 |
-| Reported performances | 84 |
-| Average ticket | $41.59 |
-| Average capacity | 95.9% |
-| Best week | 1990-01-21 · $428,702 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -442,19 +380,18 @@ The climax of the play is set in the court of the Duke of Venice. Shylock refuse
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Merchant of Venice](https://en.wikipedia.org/wiki/The_Merchant_of_Venice) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

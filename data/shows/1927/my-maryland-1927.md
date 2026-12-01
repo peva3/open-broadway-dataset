@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-09-12"
-  closing: null
+  closing: "1928-06-09"
 counts:
   previews: null
   performances: 312
@@ -22,7 +22,7 @@ venues:
     - name: "Jolson's 59th Street Theatre"
       city: "New York"
       start: "1927-09-12"
-      end: null
+      end: "1928-06-09"
       note: null
   pre_broadway:
     flagged: false
@@ -522,6 +522,10 @@ people:
       role: "musical director"
       name: "Oscar Radin"
       person_id: "86260"
+    - department: "music"
+      role: "Musical Director"
+      name: "Oscar Radin"
+      person_id: "86260"
     - department: "direction"
       role: "director (staging)"
       name: "J C Huffman"
@@ -530,6 +534,18 @@ people:
       role: "choreographer (musical staging)"
       name: "Jack Mason"
       person_id: "50467"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Jack Mason"
+      person_id: "50467"
+    - department: "direction"
+      role: "Staging"
+      name: "JC Huffman"
+      person_id: "49872"
+    - department: "direction"
+      role: "Staging Supervision"
+      name: "JJ Shubert"
+      person_id: "49938"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -538,10 +554,21 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew: []
   orchestra: []
   replacements: []
@@ -577,7 +604,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -616,12 +642,13 @@ My Maryland is a "musical romance" with book and lyrics by Dorothy Donnelly and 
 | --- | --- |
 | Opened | 1927-09-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-06-09 |
 | Performances | 312 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Jolson's 59th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -706,10 +733,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Oscar Radin |
 | bookwriter/lyricist | "i" Dorothy Donnelly |
 | lyricist | Dorothy Donnelly |
 | musical director | Oscar Radin |
@@ -718,6 +750,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Staging | Jack Mason |
+| Staging | JC Huffman |
+| Staging Supervision | JJ Shubert |
 | choreographer (musical staging) | Jack Mason |
 | director (staging) | J C Huffman |
 
@@ -725,6 +760,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -732,6 +769,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -744,7 +782,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Dorothy Donnelly |
+| Lyrics | Dorothy Donnelly |
+| Music | Sigmund Romberg |
+| Source Material (from the play "Barbara Frietchie") | Clyde Fitch |
 
 ## Box Office
 
@@ -764,7 +807,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

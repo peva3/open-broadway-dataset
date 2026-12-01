@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1958-01-22"
       end: "1958-02-15"
@@ -87,6 +87,14 @@ people:
       role: "director"
       name: "John Sumner"
       person_id: "58624"
+    - department: "direction"
+      role: "Director"
+      name: "John Sumner"
+      person_id: "58624"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Anne Fraser"
+      person_id: "pbp-annefraser"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -94,6 +102,12 @@ people:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "stage manager"
       name: "Alan North"
@@ -101,6 +115,12 @@ people:
     - role: "production stage manager"
       name: "John Cornell"
       person_id: "57168"
+    - role: "Production Stage Manager"
+      name: "John Cornell"
+      person_id: "57168"
+    - role: "Stage Manager"
+      name: "Alan North"
+      person_id: "1900"
   orchestra: []
   replacements: []
 box_office:
@@ -156,7 +176,7 @@ sources:
 
 # Summer of the 17th Doll
 
-*Original play · opened 22 January 1958 at the Walter Kerr Theatre, New York*
+*Original play · opened 22 January 1958 at the Coronet Theatre, New York*
 
 ## Run
 
@@ -164,11 +184,12 @@ sources:
 | --- | --- |
 | Opened | 1958-01-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-02-15 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -193,6 +214,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -201,16 +226,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Sumner |
 | director | John Sumner |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | Anne Fraser |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Robert Alex Baron |
+| General Manager | Peter Davis |
+| Press Associate | Mae Lyons, Reginald Denenholz, Walter Alford |
+| Press Representative | William Fields |
+| Producer | The Playwrights' Company, The Theatre Guild |
 | company manager | Robert Alex Baron |
 | general manager | Peter Davis |
 | press associate | Reginald Denenholz |
@@ -222,6 +255,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Cornell |
+| Stage Manager | Alan North |
 | production stage manager | John Cornell |
 | stage manager | Alan North |
 
@@ -233,6 +268,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement With | Australian Elizabethan Theatre Trust, St. James's Players, Ltd. |
+| Writer | Ray Lawler |
 | playwright | Ray Lawler |
 
 ## Box Office

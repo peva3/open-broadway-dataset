@@ -268,6 +268,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "First Sub-Editor"
+      performer: "Henry Jamieson"
+      person_id: "46204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Mary Jane"
+      person_id: "pbp-maryjane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Annerley"
+      performer: "Ralph Locke"
+      person_id: "91111"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -276,10 +297,23 @@ people:
       role: "director"
       name: "Campbell Gullan"
       person_id: "14106"
+    - department: "direction"
+      role: "Director"
+      name: "Campbell Gullan"
+      person_id: "14106"
   producers:
     - role: "producer"
       name: "Edgar Wallace"
       person_id: "26960"
+    - role: "Producer"
+      name: "Edgar Wallace"
+      person_id: "26960"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -346,6 +380,7 @@ sources:
 | --- | --- |
 | Opened | 1928-12-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 39 |
 | Intermissions | 0 |
@@ -364,6 +399,7 @@ No pre-Broadway engagement recorded.
 | Alphonse | George Hartley |
 | Beryl | Flora Sheffield |
 | Bill Annerley | Ralph J Locke |
+| Bill Annerley | Ralph Locke |
 | Billman | James Kennedy |
 | Captain Leslie | Warren William |
 | Carr | C Haviland Chappell |
@@ -373,9 +409,11 @@ No pre-Broadway engagement recorded.
 | Fenton | Thurston Hall |
 | Field | Colin Hunter |
 | First Sub-Editior | Henry Jamieson |
+| First Sub-Editor | Henry Jamieson |
 | Giovanni | Roy Pierce |
 | Guest | Leslie Briggs |
 | Guest | "i" Mary Jane |
+| Guest | Mary Jane |
 | Halford | Otto Turnby |
 | Jim Annerley | Geoffrey Harwood |
 | Kalgrew | Norman MacDonald |
@@ -402,6 +440,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -410,6 +452,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Campbell Gullan |
 | director | Campbell Gullan |
 
 ## Design
@@ -420,6 +463,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Edgar Wallace, JJ Shubert, Lee Shubert |
 | producer | Edgar Wallace |
 
 ## Stage Crew
@@ -434,6 +478,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edgar Wallace |
 | playwright | Edgar Wallace |
 
 ## Box Office

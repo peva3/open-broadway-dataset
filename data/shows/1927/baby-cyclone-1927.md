@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-09-12"
-  closing: null
+  closing: "1928-01-31"
 counts:
   previews: null
   performances: 184
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1927-09-12"
-      end: null
+      end: "1928-01-31"
       note: null
   pre_broadway:
     flagged: false
@@ -128,12 +128,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Kellog"
+      performer: "Joseph Allen"
+      person_id: "pbp-josephallen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evans"
+      performer: "Joseph M Holicky"
+      person_id: "59793"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Sam Forrest"
+      person_id: "98082"
+    - department: "direction"
+      role: "Staging"
       name: "Sam Forrest"
       person_id: "98082"
     - department: "design"
@@ -144,8 +162,19 @@ people:
       role: "scenic designer"
       name: "Joseph Wickes"
       person_id: "60102"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Wickes"
+      person_id: "60102"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Jenkins"
+      person_id: "35614"
   producers:
     - role: "producer"
+      name: "George M Cohan"
+      person_id: "39064"
+    - role: "Producer"
       name: "George M Cohan"
       person_id: "39064"
   crew: []
@@ -184,7 +213,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -214,12 +242,13 @@ sources:
 | --- | --- |
 | Opened | 1927-09-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-01-31 |
 | Performances | 184 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -234,10 +263,12 @@ No pre-Broadway engagement recorded.
 | Dr. Hearn | John T Doyle |
 | Edwards | Oliver Putnam |
 | Evans | Joseph Holicky |
+| Evans | Joseph M Holicky |
 | Gene Hurley | Spencer Tracy |
 | Jessie Hurley | Nan Sunderland |
 | Joseph Meadows | Grant Mitchell |
 | Kellog | "i" Joseph Allen |
+| Kellog | Joseph Allen |
 | Lydia Webster | Natalie Moorhead |
 | Maid | Doris Freeman |
 | McCracken | Barlowe Borland |
@@ -250,6 +281,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -258,12 +293,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sam Forrest |
 | director (staging) | Sam Forrest |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Frank Jenkins |
+| Scenic Designer | Joseph Wickes |
 | costume designer | Frank Jenkins |
 | scenic designer | Joseph Wickes |
 
@@ -271,6 +309,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | James Troup |
+| Producer | George M Cohan |
 | company manager | James Troup |
 | producer | George M Cohan |
 
@@ -286,6 +326,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George M Cohan |
 | playwright | George M Cohan |
 
 ## Box Office
@@ -306,7 +347,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

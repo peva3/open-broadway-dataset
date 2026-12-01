@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-04-15"
-  closing: null
+  closing: "1929-06-29"
 counts:
   previews: null
   performances: 88
@@ -22,7 +22,7 @@ venues:
     - name: "Ethel Barrymore Theatre"
       city: "New York"
       start: "1929-04-15"
-      end: null
+      end: "1929-06-29"
       note: null
   pre_broadway:
     flagged: false
@@ -126,8 +126,16 @@ people:
       role: "director (staging)"
       name: "E M Blyth"
       person_id: "26163"
+    - department: "direction"
+      role: "Staging"
+      name: "Ethel Barrymore"
+      person_id: "31938"
     - department: "design"
       role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -137,8 +145,17 @@ people:
     - role: "producer"
       name: "Lee Shubert"
       person_id: "65730"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Associated Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew:
     - role: "stage manager"
+      name: "Edward McHugh"
+      person_id: "28128"
+    - role: "Stage Manager"
       name: "Edward McHugh"
       person_id: "28128"
   orchestra: []
@@ -176,7 +193,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -205,12 +221,13 @@ sources:
 | --- | --- |
 | Opened | 1929-04-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-06-29 |
 | Performances | 88 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -239,6 +256,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -249,18 +270,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ethel Barrymore |
 | director (staging) | E M Blyth |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Gilbert Miller |
+| Company Manager | William Frank |
+| Producer | Lee Shubert |
 | company manager | William Frank |
 | producer | Lee Shubert |
 | producer (in association with) | Gilbert Miller |
@@ -269,6 +295,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Edward McHugh |
 | stage manager | Edward McHugh |
 
 ## Orchestra
@@ -279,6 +306,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Zoe Akins |
+| Music | Maurice Nitke Quartette |
+| Writer | Lili Hatvany |
 | playwright | Lili Hatvany |
 
 ## Box Office
@@ -299,7 +329,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

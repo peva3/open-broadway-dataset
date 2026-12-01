@@ -128,7 +128,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy"
+      performer: "Larry Buchanan"
+      person_id: "64658"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Paul Lilly"
+      person_id: "87784"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Peggy Nelson"
+      person_id: "88641"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Richard Towers"
+      person_id: "93207"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -140,12 +164,24 @@ people:
       role: "director"
       name: "José Ferrer"
       person_id: "60417"
+    - department: "direction"
+      role: "Director"
+      name: "José Ferrer"
+      person_id: "60417"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
     - department: "design"
       role: "costume designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
       name: "Lucinda Ballard"
       person_id: "69975"
   producers:
@@ -155,6 +191,15 @@ people:
     - role: "assistant to the producer"
       name: "William Noffke"
       person_id: "111244"
+    - role: "Producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
+    - role: "Producer"
+      name: "Rita Allen"
+      person_id: "93442"
+    - role: "Producer"
+      name: "Archie Thomson"
+      person_id: "6488"
   crew:
     - role: "production stage manager"
       name: "Ben Kranz"
@@ -162,8 +207,21 @@ people:
     - role: "stage manager"
       name: "Thomas J King"
       person_id: "104557"
+    - role: "Production Stage Manager"
+      name: "Ben Kranz"
+      person_id: "9237"
+    - role: "Stage Manager"
+      name: "Thomas J King"
+      person_id: "104557"
+    - role: "Stage Manager"
+      name: "Larry Buchanan"
+      person_id: "64658"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Richard Towers"
+      person_id: "93207"
+      character: "Lieutenant"
 box_office:
   source: null
   first_week: null
@@ -193,12 +251,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -225,6 +281,7 @@ sources:
 | --- | --- |
 | Opened | 1953-03-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-01-02 |
 | Performances | 344 |
 | Intermissions | 0 |
@@ -259,7 +316,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Larry Buchanan | Understudy/Swing |
+| Understudy | Paul Lilly | Understudy/Swing |
+| Understudy | Peggy Nelson | Understudy/Swing |
+| Understudy | Richard Towers | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Lieutenant | Richard Towers | Replacement Performer |
 
 ## Music
 
@@ -269,6 +337,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Ferrer |
 | assistant to the director | Edward Moser |
 | director | José Ferrer |
 
@@ -276,6 +345,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Scenic Design | Boris Aronson |
 | costume designer | Lucinda Ballard |
 | scenic designer | Boris Aronson |
 
@@ -283,6 +354,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Milton Baron |
+| General Manager | Alexander H Cohen |
+| Press Representative | George Ross |
+| Producer | Archie Thomson, Arnold Saint Subber, Rita Allen |
 | assistant to the producer | William Noffke |
 | business manager | Milton Baron |
 | general manager | Alexander H Cohen |
@@ -293,6 +368,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Kranz |
+| Stage Manager | Larry Buchanan, Thomas J King |
 | production stage manager | Ben Kranz |
 | stage manager | Thomas J King |
 
@@ -304,6 +381,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "La Cuisine des Anges" | Albert Husson |
+| Writer | Bella Spewack, Sam Spewack |
 | assistant to miss ballard | Florence Klotz |
 | assistant to mr. aronson | Lisa Jalowetz |
 | playwright | Bella Spewack |
@@ -328,7 +407,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -336,7 +414,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

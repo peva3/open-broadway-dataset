@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-07-01"
-  closing: null
+  closing: "1931-01-03"
 counts:
   previews: null
   performances: 215
@@ -22,7 +22,7 @@ venues:
     - name: "New Amsterdam Theatre"
       city: "New York"
       start: "1930-07-01"
-      end: null
+      end: "1931-01-03"
       note: null
   pre_broadway:
     flagged: false
@@ -470,6 +470,14 @@ people:
       role: "lyricist"
       name: "Ted Keohler"
       person_id: "103229"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ray Kavanaugh"
+      person_id: "91551"
+    - department: "music"
+      role: "Orchestration"
+      name: "Domenico Savino"
+      person_id: "23862"
     - department: "direction"
       role: "choreographer"
       name: "Leroy J Prinz"
@@ -478,6 +486,18 @@ people:
       role: "director"
       name: "Priestly Morrison"
       person_id: "90400"
+    - department: "direction"
+      role: "Director"
+      name: "Earl Carroll"
+      person_id: "26358"
+    - department: "direction"
+      role: "Director"
+      name: "Priestly Morrison"
+      person_id: "90400"
+    - department: "direction"
+      role: "Choreography"
+      name: "LeRoy Prinz"
+      person_id: "65462"
     - department: "design"
       role: "scenic designer"
       name: "Hugh Willoughby"
@@ -486,7 +506,22 @@ people:
       role: "costume designer"
       name: "Vincente Minnelli"
       person_id: "107491"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Hugh Willoughby"
+      person_id: "47753"
+    - department: "design"
+      role: "Costume Design"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+  producers:
+    - role: "Producer"
+      name: "Earl Carroll"
+      person_id: "26358"
   crew: []
   orchestra: []
   replacements: []
@@ -523,7 +558,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -553,12 +587,13 @@ sources:
 | --- | --- |
 | Opened | 1930-07-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-01-03 |
 | Performances | 215 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | New Amsterdam Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -635,10 +670,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Ray Kavanaugh |
+| Orchestration | Domenico Savino |
 | composer | Jay Gorney |
 | lyricist | Ted Keohler |
 | musical director | Ray Kavanaugh |
@@ -648,6 +689,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | LeRoy Prinz |
+| Director | Earl Carroll, Priestly Morrison |
 | choreographer | Leroy J Prinz |
 | director | Priestly Morrison |
 
@@ -655,12 +698,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire, Vincente Minnelli |
+| Scenic Design | Hugh Willoughby |
 | costume designer | Vincente Minnelli |
 | scenic designer | Hugh Willoughby |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Earl Carroll |
 
 ## Stage Crew
 
@@ -674,6 +721,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialogue (Sketches) | Eddie Welch, Eugene Conrad |
+| Lyrics | EY Harburg, Ted Keohler |
+| Music | Harold Arlen, Jay Gorney |
+| Production Assembly | Earl Carroll |
 | bookwriter | Eddie Welch |
 
 ## Box Office
@@ -694,7 +745,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

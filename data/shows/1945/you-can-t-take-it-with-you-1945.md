@@ -163,6 +163,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Kirby"
+      performer: "John S. Clubley"
+      person_id: "pbp-johnsclubley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin Vanderhof"
+      performer: "Fred Stone"
+      person_id: "82707"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,11 +185,22 @@ people:
       role: "director (staging)"
       name: "Frank McCoy"
       person_id: "35745"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank McCoy"
+      person_id: "35745"
     - department: "design"
       role: "scenic designer"
       name: "Harry Gordon Bennett"
       person_id: "43998"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Gordon Bennett"
+      person_id: "43998"
+  producers:
+    - role: "Producer"
+      name: "Frank McCoy"
+      person_id: "35745"
   crew: []
   orchestra: []
   replacements: []
@@ -250,6 +275,7 @@ The play is popular among theater programs of high school institutions, and has 
 | --- | --- |
 | Opened | 1945-03-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-04-07 |
 | Performances | 17 |
 | Intermissions | 0 |
@@ -275,8 +301,10 @@ No pre-Broadway engagement recorded.
 | G-Man | George McLain |
 | Gay Wellington | Emma Bunting |
 | Martin Vanderhof | Fred Stone |
+| Martin Vanderhof | Fred Stone |
 | Mr. DePinna | Donald Keyes |
 | Mr. Kirby | John Clubley |
+| Mr. Kirby | John S. Clubley |
 | Mrs. Kirby | Dorothy Scott |
 | Olga | Ulla Kazanova |
 | Paul Sycamore | John Souther |
@@ -291,6 +319,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -299,17 +331,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank McCoy |
 | director (staging) | Frank McCoy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Harry Gordon Bennett |
 | scenic designer | Harry Gordon Bennett |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Frank McCoy |
 
 ## Stage Crew
 
@@ -323,6 +359,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George S Kaufman, Moss Hart |
 | playwright | George S Kaufman |
 
 ## Box Office

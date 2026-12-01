@@ -7,26 +7,26 @@ aliases: []
 show_type: "musical"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-09-26"
-  closing: null
+  closing: "1928-04-28"
 counts:
   previews: null
   performances: 216
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Erlanger's Theatre"
+      city: "New York"
+      start: "1927-09-26"
+      end: "1928-04-28"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Erlanger Theatre"
-        city: "Philadelphia"
-        start: "1927-09-26"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -184,6 +184,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Joe Thompson; Joe Westcott"
+      performer: "Alan Edwards"
+      person_id: "1807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria Westcott"
+      performer: "Mary Jane"
+      person_id: "pbp-maryjane"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -200,12 +214,32 @@ people:
       role: "orchestrator"
       name: "Mike Lake"
       person_id: "79608"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charles J Gebest"
+      person_id: "16518"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Mike Lake"
+      person_id: "79608"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Royce"
       person_id: "28261"
     - department: "direction"
       role: "choreographer"
+      name: "Jack Mason"
+      person_id: "50467"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Royce"
+      person_id: "28261"
+    - department: "direction"
+      role: "Staging"
+      name: "Sam Forrest"
+      person_id: "98082"
+    - department: "direction"
+      role: "Choreographer"
       name: "Jack Mason"
       person_id: "50467"
     - department: "design"
@@ -216,8 +250,27 @@ people:
       role: "scenic designer"
       name: "Joseph Wickes"
       person_id: "60102"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Wickes"
+      person_id: "60102"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mabel E Johnston"
+      person_id: "70978"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Cora MacGeachy"
+      person_id: "19689"
+    - department: "design"
+      role: "Costume Designer"
+      name: "E. J. Heuet"
+      person_id: "pbp-ejheuet"
   producers:
     - role: "producer"
+      name: "George M Cohan"
+      person_id: "39064"
+    - role: "Producer"
       name: "George M Cohan"
       person_id: "39064"
   crew: []
@@ -252,14 +305,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -268,7 +318,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -281,7 +330,7 @@ sources:
 
 # The Merry Malones
 
-*Musical · opened 26 September 1927 at the Erlanger Theatre, Philadelphia*
+*Musical · opened 26 September 1927 at the Erlanger's Theatre, New York*
 
 ## Run
 
@@ -289,20 +338,17 @@ sources:
 | --- | --- |
 | Opened | 1927-09-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-04-28 |
 | Performances | 216 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Erlanger's Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Erlanger Theatre | Philadelphia | 1927-09-26 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -317,8 +363,10 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Charlie Malone | Charles Finin |
 | Delia Malone | Dorothy Whitmore |
 | Gloria Westcott | "i" Mary Jane |
+| Gloria Westcott | Mary Jane |
 | Helen Malone | Sarah Edwards |
 | Jenkins | Harry Rose |
+| Joe Thompson; Joe Westcott | Alan Edwards |
 | Joe Westcott | Alan Edwards |
 | John Malone | George M Cohan |
 | Kennedy | Frank Masters |
@@ -337,10 +385,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Mike Lake |
+| Musical Director | Charles J Gebest |
 | lyricist | George M Cohan |
 | musical director | Charles J Gebest |
 | orchestrator | Mike Lake |
@@ -349,6 +403,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jack Mason |
+| Staging | Edward Royce, Sam Forrest |
 | choreographer | Jack Mason |
 | director (staging) | Edward Royce |
 
@@ -356,6 +412,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Cora MacGeachy, E. J. Heuet, Mabel E Johnston |
+| Scenic Designer | Joseph Wickes |
 | costume designer | Cora MacGeachy |
 | scenic designer | Joseph Wickes |
 
@@ -363,6 +421,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George M Cohan |
 | producer | George M Cohan |
 
 ## Stage Crew
@@ -375,7 +434,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | George M Cohan |
+| Lyrics | George M Cohan |
+| Music | George M Cohan |
 
 ## Box Office
 
@@ -395,9 +458,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -406,9 +467,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

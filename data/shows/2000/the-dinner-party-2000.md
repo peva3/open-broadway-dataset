@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-10-03"
   opening: "2000-10-19"
   closing: "2001-09-01"
 counts:
-  previews: null
+  previews: 20
   performances: 364
   intermissions: 0
 runtime_minutes: null
@@ -93,12 +93,61 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jon Lovitz"
+      person_id: "pbp-jonlovitz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Miller"
+      person_id: "pbp-larrymiller"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carolyn McCormick"
+      person_id: "15043"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Albert Donay; Claude Pichon"
+      performer: "Stephen Berger"
+      person_id: "101200"
+      covers: null
+      start: null
+      end: null
+    - character: "Andre Bouville; Claude Pichon"
+      performer: "John Boyle"
+      person_id: "56947"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabrielle Buonocelli; Mariette Levieux"
+      performer: "Jennifer Harmon"
+      person_id: "54538"
+      covers: null
+      start: null
+      end: null
+    - character: "Mariette Levieux; Yvonne Fouchet"
+      performer: "Blair Sams"
+      person_id: "pbp-blairsams"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John Rando"
+      person_id: "58401"
+    - department: "direction"
+      role: "Director"
       name: "John Rando"
       person_id: "58401"
     - department: "design"
@@ -117,11 +166,62 @@ people:
       role: "sound designer"
       name: "Jon Gottlieb"
       person_id: "59032"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Gottlieb"
+      person_id: "59032"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Shelly Sabel"
+      person_id: "pbp-shellysabel"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Marc Salzberg"
+      person_id: "72053"
   producers:
     - role: "producer"
       name: "Ira Pittelman"
       person_id: "48369"
     - role: "associate producer"
+      name: "Marcia Roberts"
+      person_id: "72183"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Ira Pittelman"
+      person_id: "48369"
+    - role: "Producer"
+      name: "Eric Krebs"
+      person_id: "31183"
+    - role: "Producer"
+      name: "Scott Nederlander"
+      person_id: "99031"
+    - role: "Producer"
+      name: "ShowOnDemand.com"
+      person_id: "pbp-showondemandcom"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Producer"
+      name: "Gordon Davidson"
+      person_id: "41263"
+    - role: "Associate Producer"
+      name: "Ginger Montel"
+      person_id: "40619"
+    - role: "Associate Producer"
       name: "Marcia Roberts"
       person_id: "72183"
   crew:
@@ -131,6 +231,12 @@ people:
     - role: "stage manager"
       name: "Lisa J Snodgrass"
       person_id: "68000"
+    - role: "Production Stage Manager"
+      name: "Lisa J Snodgrass"
+      person_id: "68000"
+    - role: "Stage Manager"
+      name: "Jenny Dewar"
+      person_id: "54645"
   orchestra: []
   replacements: []
 box_office:
@@ -402,11 +508,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -434,7 +537,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2000-10-19 |
-| Previewed from | — |
+| Previewed from | 2000-10-03 |
+| Previews | 20 |
 | Closed | 2001-09-01 |
 | Performances | 364 |
 | Intermissions | 0 |
@@ -457,6 +561,9 @@ No pre-Broadway engagement recorded.
 | Gabrielle Buonocelli | Penny Fuller |
 | Mariette Levieux | Jan Maxwell |
 | Mariette Levieux | Jennifer Harmon |
+| Unnamed role | Carolyn McCormick |
+| Unnamed role | Jon Lovitz |
+| Unnamed role | Larry Miller |
 | Yvonne Fouchet | Susie Spear |
 | Yvonne Fouchet | Veanne Cox |
 
@@ -464,7 +571,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albert Donay; Claude Pichon | Stephen Berger | Understudy/Swing |
+| Andre Bouville; Claude Pichon | John Boyle | Understudy/Swing |
+| Gabrielle Buonocelli; Mariette Levieux | Jennifer Harmon | Understudy/Swing |
+| Mariette Levieux; Yvonne Fouchet | Blair Sams | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -474,12 +590,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Rando |
 | director | John Rando |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Shelly Sabel |
+| Assistant Sound Design | Marc Salzberg |
+| Associate Costume Design | MaryAnn D Smith |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Brian MacDevitt |
+| Sound Design | Jon Gottlieb |
 | costume designer | Jane Greenwood |
 | lighting designer | Brian MacDevitt |
 | scenic designer | John Lee Beatty |
@@ -489,6 +612,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Ginger Montel, Marcia Roberts |
+| Casting | Amy Lieberman, Jay Binder |
+| Company Manager | Edward J Nelson |
+| General Manager | Abbie M Strassler |
+| General Press Representative | Bill Evans &amp; Associates |
+| Marketing | The Nancy Richards Group |
+| Press Representative | Jim Randolph |
+| Producer | Center Theatre Group, Emanuel Azenberg, Eric Krebs, Gordon Davidson, Ira Pittelman, Scott Nederlander, ShowOnDemand.com |
 | advertising | Inc. Serino Coyne |
 | associate producer | Marcia Roberts |
 | casting | Amy Lieberman |
@@ -502,6 +634,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Lisa J Snodgrass |
+| Stage Manager | Jenny Dewar |
 | production stage manager | David O'Brien |
 | stage manager | Lisa J Snodgrass |
 
@@ -513,6 +647,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Set Design | Edward E. Haynes, Jr., Eric Renschler |
+| Media Advisor | Alan Bernhard |
+| Photographer | Carol Rosegg |
+| Playwright | Neil Simon |
+| Production Supervisor | David O'Brien |
+| Set Design | John Lee Beatty |
+| Technical Supervision | Unitech II, Corp |
 | playwright | Neil Simon |
 | technical supervisor | Inc. Unitech Productions |
 | theatre owner / operator | Irving Berlin |
@@ -548,15 +689,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

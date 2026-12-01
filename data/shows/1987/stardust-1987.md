@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-02-05"
   opening: "1987-02-19"
   closing: "1987-05-17"
 counts:
-  previews: null
+  previews: 16
   performances: 101
   intermissions: 1
 runtime_minutes: null
@@ -93,7 +93,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Performer"
+      performer: "Andre De Shields"
+      person_id: "4528"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Joel Blum"
+      person_id: "56565"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Vondie Curtis Hall"
+      person_id: "108297"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Leata Galloway"
+      person_id: "65528"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Deborah Graham"
+      person_id: "22682"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -113,12 +144,36 @@ people:
       role: "lyricist"
       name: "Mitchell Parish"
       person_id: "81209"
+    - department: "music"
+      role: "Musical Director"
+      name: "James Raitt"
+      person_id: "52064"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "James Raitt"
+      person_id: "52064"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "James Raitt"
+      person_id: "52064"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "James Raitt"
+      person_id: "52064"
     - department: "direction"
       role: "choreographer (tap choreography)"
       name: "Henry LeTang"
       person_id: "46233"
     - department: "direction"
       role: "choreographer (musical staging)"
+      name: "Patrice Soriero"
+      person_id: "86910"
+    - department: "direction"
+      role: "Director"
+      name: "Albert Harris"
+      person_id: "2100"
+    - department: "direction"
+      role: "Choreographer"
       name: "Patrice Soriero"
       person_id: "86910"
     - department: "design"
@@ -137,6 +192,26 @@ people:
       role: "costume designer"
       name: "Mardi Philips"
       person_id: "72249"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mardi Philips"
+      person_id: "72249"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gary Harris"
+      person_id: "37712"
+    - department: "design"
+      role: "Hair Design"
+      name: "Dale Brownell"
+      person_id: "20509"
   producers:
     - role: "producer"
       name: "Louise Westergaard"
@@ -150,6 +225,24 @@ people:
     - role: "producer (original producer)"
       name: "Off Park"
       person_id: "103988"
+    - role: "Producer"
+      name: "Burton L. Litwin"
+      person_id: "pbp-burtonllitwin"
+    - role: "Producer"
+      name: "Howard Rose"
+      person_id: "pbp-howardrose"
+    - role: "Producer"
+      name: "Martin I. Rein"
+      person_id: "pbp-martinirein"
+    - role: "Producer"
+      name: "Louise Westergaard"
+      person_id: "69657"
+    - role: "Original Producer"
+      name: "Theatre Off Park"
+      person_id: "pbp-theatreoffpark"
+    - role: "Associate Producer"
+      name: "Richard Jay Smith"
+      person_id: "92856"
   crew:
     - role: "stage manager"
       name: "Rachel S Levine"
@@ -157,6 +250,12 @@ people:
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
+    - role: "Production Stage Manager"
+      name: "Wm. Hare"
+      person_id: "pbp-wmhare"
+    - role: "Stage Manager"
+      name: "Rachel S Levine"
+      person_id: "90872"
   orchestra: []
   replacements: []
 box_office:
@@ -263,11 +362,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -295,7 +391,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1987-02-19 |
-| Previewed from | — |
+| Previewed from | 1987-02-05 |
+| Previews | 16 |
 | Closed | 1987-05-17 |
 | Performances | 101 |
 | Intermissions | 1 |
@@ -313,6 +410,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Performer | Vondie Curtis Hall |
 | Performer | Deborah Graham |
+| Performer | Andre De Shields |
 | Performer | Jason Graae |
 | Performer | Jim Walton |
 | Performer | Joel Blum |
@@ -325,12 +423,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Vondie Curtis Hall | Understudy/Swing |
+| Understudy | Deborah Graham | Understudy/Swing |
+| Understudy | Joel Blum | Understudy/Swing |
+| Understudy | Leata Galloway | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | James Raitt |
+| Musical Director | James Raitt |
+| Musical Supervisor | James Raitt |
+| Vocal Arrangements | James Raitt |
 | composer | Eleanor Young |
 | lyricist | Mitchell Parish |
 | lyricist (additional) | Jay Jeffries |
@@ -340,6 +451,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Patrice Soriero |
+| Director | Albert Harris |
 | choreographer (musical staging) | Patrice Soriero |
 | choreographer (tap choreography) | Henry LeTang |
 
@@ -347,6 +460,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mardi Philips |
+| Hair Design | Dale Brownell |
+| Lighting Design | Ken Billington |
+| Scenic Design | David Jenkins |
+| Sound Design | Gary Harris |
 | costume designer | Mardi Philips |
 | hair designer | Dale Brownell |
 | lighting designer | Ken Billington |
@@ -356,6 +474,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Attisano Levine, Inc. |
+| Associate Producer | Richard Jay Smith |
+| Casting | Warren Pincus |
+| General Manager | Weiler / Miller Associates |
+| General Press Representative | Henry Luhrman |
+| Original Producer | Theatre Off Park |
+| Producer | Burton L. Litwin, Howard Rose, Louise Westergaard, Martin I. Rein |
 | advertising | Inc. Attisano Levine |
 | associate producer | Richard Jay Smith |
 | casting | Warren Pincus |
@@ -369,6 +494,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Wm. Hare |
+| Stage Manager | Rachel S Levine |
 | production stage manager | Hare |
 | stage manager | Rachel S Levine |
 
@@ -380,6 +507,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on an idea | Albert Harris, Burton L. Litwin |
+| Conception | Albert Harris |
+| Dance Arrangements | James Raitt |
+| Dance Captain | Deborah Graham |
+| Featured Songs | Benny Goodman, Duke Ellington, Hoagy Carmichael, Leroy Anderson |
+| Lyrics | Mitchell Parish |
+| Orchestra Contractor | Bill Meade |
+| Photographer | Gerry Goodstein, Martha Swope |
+| Produced in association with | Paula Hutter Gilliam |
+| Technical Supervisor | Theatrical Services, Inc. |
 | conceiver | Albert Harris |
 | dance captain | Deborah Graham |
 | orchestra contractor | Bill Meade |
@@ -421,15 +558,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

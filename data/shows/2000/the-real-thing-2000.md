@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-03-29"
   opening: "2000-04-17"
   closing: "2000-08-13"
 counts:
-  previews: null
+  previews: 24
   performances: 136
   intermissions: 0
 runtime_minutes: null
@@ -107,7 +107,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Annie; Charlotte"
+      performer: "Tina Benko"
+      person_id: "105120"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy; Brodie"
+      performer: "Matthew Greer"
+      person_id: "76699"
+      covers: null
+      start: null
+      end: null
+    - character: "Debbie"
+      performer: "Tina Jones"
+      person_id: "105131"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry; Max"
+      performer: "Ray Virta"
+      person_id: "91643"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -115,6 +139,18 @@ people:
       role: "director"
       name: "David Leveaux"
       person_id: "21986"
+    - department: "direction"
+      role: "Director"
+      name: "David Leveaux"
+      person_id: "21986"
+    - department: "direction"
+      role: "UK Assistant Director"
+      name: "Sam Buntrock"
+      person_id: "98044"
+    - department: "direction"
+      role: "The Donmar Warehouse Artistic Director"
+      name: "Sam Mendes"
+      person_id: "98157"
     - department: "design"
       role: "lighting designer"
       name: "David Weiner"
@@ -143,6 +179,38 @@ people:
       role: "scenic designer"
       name: "Vicki Mortimer"
       person_id: "107102"
+    - department: "design"
+      role: "Costume Design"
+      name: "Vicki Mortimer"
+      person_id: "107102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Leonard"
+      person_id: "57972"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Irene Bohan"
+      person_id: "48397"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Duncan Edwards"
+      person_id: "25927"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
   producers:
     - role: "producer"
       name: "Elizabeth Williams"
@@ -153,6 +221,27 @@ people:
     - role: "producer (original producer)"
       name: "The Donmar Warehouse"
       person_id: "103741"
+    - role: "Producer"
+      name: "Anita Waxman"
+      person_id: "5162"
+    - role: "Producer"
+      name: "Elizabeth Williams"
+      person_id: "29807"
+    - role: "Producer"
+      name: "Ron Kastner"
+      person_id: "95636"
+    - role: "Producer"
+      name: "Miramax Films"
+      person_id: "pbp-miramaxfilms"
+    - role: "Original Producer"
+      name: "The Donmar Warehouse"
+      person_id: "103741"
+    - role: "Associate Producer"
+      name: "ACT Productions"
+      person_id: "445"
+    - role: "Associate Producer"
+      name: "Randall L Wreghitt"
+      person_id: "91297"
   crew:
     - role: "production stage manager"
       name: "Bonnie L Becker"
@@ -160,8 +249,18 @@ people:
     - role: "stage manager"
       name: "Kimberly Russell"
       person_id: "63860"
+    - role: "Production Stage Manager"
+      name: "Bonnie L Becker"
+      person_id: "12426"
+    - role: "Stage Manager"
+      name: "Kimberly Russell"
+      person_id: "63860"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Graeme Malcolm"
+      person_id: "41758"
+      character: "Henry; Max"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2000-04-02"
@@ -365,11 +464,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -408,7 +504,8 @@ The Real Thing examines the nature of honesty and uses various constructs, inclu
 | Field | Value |
 | --- | --- |
 | Opened | 2000-04-17 |
-| Previewed from | — |
+| Previewed from | 2000-03-29 |
+| Previews | 24 |
 | Closed | 2000-08-13 |
 | Performances | 136 |
 | Intermissions | 0 |
@@ -440,7 +537,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie; Charlotte | Tina Benko | Understudy/Swing |
+| Billy; Brodie | Matthew Greer | Understudy/Swing |
+| Debbie | Tina Jones | Understudy/Swing |
+| Henry; Max | Ray Virta | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Henry; Max | Graeme Malcolm | Replacement Performer |
 
 ## Music
 
@@ -450,12 +558,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Leveaux |
+| The Donmar Warehouse Artistic Director | Sam Mendes |
+| UK Assistant Director | Sam Buntrock |
 | director | David Leveaux |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Michael Jones, Philip S Rosenberg |
+| Associate Costume Design | Irene Bohan |
+| Associate Sound Design | Duncan Edwards |
+| Costume Design | Vicki Mortimer |
+| Lighting Design | David Weiner, Mark Henderson |
+| Sound Design | John Leonard |
 | assistant lighting designer | Philip S Rosenberg |
 | associate costume designer | Irene Bohan |
 | associate scenic designer | Nancy Thun |
@@ -468,6 +585,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Todd Shotz |
+| Associate General Manager | David Auster, Ron Gubin |
+| Associate Producer | ACT Productions, Randall L Wreghitt |
+| Company Manager | Judith Drasner |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Pro-Marketing |
+| Original Producer | The Donmar Warehouse |
+| Press Representative | Adrian Bryan Brown, Brian Rubin, Jackie Green, Kila Packett |
+| Producer | Anita Waxman, Elizabeth Williams, Miramax Films, Ron Kastner |
+| UK Casting | Anne McNulty |
+| UK Company Manager | Wyn Howard-Thomas |
+| US Casting | Jim Carnahan |
 | assistant company manager | Todd Shotz |
 | associate general manager | David Auster |
 | associate producer | Randall L Wreghitt |
@@ -482,6 +613,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bonnie L Becker |
+| Stage Manager | Kimberly Russell |
 | production stage manager | Bonnie L Becker |
 | stage manager | Kimberly Russell |
 
@@ -493,6 +626,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Set Design | Nancy Thun |
+| Photographer | Ivan Kyncl, Joan Marcus |
+| Promotions | Pro-Marketing |
+| Set Design | Vicki Mortimer |
+| Special Effects | Chic Silber |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| UK Assistant Set Design | Jo Downs |
+| Writer | Tom Stoppard |
 | playwright | Tom Stoppard |
 | technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -538,13 +679,9 @@ Setting: London in 1982
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

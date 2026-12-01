@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-10-09"
   opening: "1972-10-17"
   closing: "1973-05-19"
 counts:
-  previews: null
+  previews: 9
   performances: 247
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1972-10-17"
       end: "1973-05-19"
@@ -100,12 +100,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Paul Friedman"
+      performer: "F Murray Abraham"
+      person_id: "33241"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul Friedman"
+      performer: "Ron Harper"
+      person_id: "95630"
+      covers: null
+      start: null
+      end: null
+    - character: "Janet Friedman; The Woman in 4-A"
+      performer: "Lynda Myles"
+      person_id: "70380"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne Miller"
+      performer: "Anna Shaler"
+      person_id: "5693"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul Friedman"
+      performer: "Donegan Smith"
+      person_id: "24418"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Edwin Sherin"
+      person_id: "28576"
+    - department: "direction"
+      role: "Director"
       name: "Edwin Sherin"
       person_id: "28576"
     - department: "design"
@@ -120,16 +154,48 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer"
+      name: "Bernard Delfont"
+      person_id: "9581"
+    - role: "Associate Producer"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
       name: "Bernard Delfont"
       person_id: "9581"
   crew:
     - role: "stage manager"
       name: "Alan Coleridge"
       person_id: "1787"
+    - role: "Stage Manager"
+      name: "Alan Coleridge"
+      person_id: "1787"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Alan Coleridge"
+      person_id: "1787"
+      character: "Superintendant"
+    - role: "Replacement Performer"
+      name: "Alex Wipf"
+      person_id: "2558"
+      character: "The Expectant Father; Richard Miller"
 box_office:
   source: null
   first_week: null
@@ -174,11 +240,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -204,7 +267,7 @@ sources:
 
 # 6 Rms Riv Vu
 
-*Original play · opened 17 October 1972 at the Hayes Theatre, New York*
+*Original play · opened 17 October 1972 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -215,12 +278,13 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1972-10-17 |
-| Previewed from | — |
+| Previewed from | 1972-10-09 |
+| Previews | 9 |
 | Closed | 1973-05-19 |
 | Performances | 247 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -246,7 +310,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anne Miller | Anna Shaler | Understudy/Swing |
+| Janet Friedman; The Woman in 4-A | Lynda Myles | Understudy/Swing |
+| Paul Friedman | Donegan Smith | Understudy/Swing |
+| Paul Friedman | F Murray Abraham | Understudy/Swing |
+| Paul Friedman | Ron Harper | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Superintendant | Alan Coleridge | Replacement Performer |
+| The Expectant Father; Richard Miller | Alex Wipf | Replacement Performer |
 
 ## Music
 
@@ -256,12 +333,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edwin Sherin |
 | director | Edwin Sherin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | William Ritman |
 | costume designer | Ann Roth |
 | lighting designer | Marc B Weiss |
 | scenic designer | William Ritman |
@@ -270,6 +351,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Jeffrey Ash |
+| Associate Producer | Roy A Somlyo |
+| General Manager | Roy A Somlyo |
+| Press Representative | David Powers, James D Proctor, Louise Weiner Ment |
+| Producer | Alexander H Cohen, Bernard Delfont |
 | advertising | Jeff Ash |
 | general manager | Roy A Somlyo |
 | press representative | James D Proctor |
@@ -279,6 +365,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Alan Coleridge |
 | stage manager | Alan Coleridge |
 
 ## Orchestra
@@ -289,6 +376,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Ann Roth | Robert Pusilo |
+| Associate Manager | Seymour Herscher |
+| Production Associate | Hildy Parks |
+| Production Supervisor | Jerry Adler |
+| Public Relations | James D Proctor |
+| Writer | Bob Randall |
 | assistant to ann roth | Robert Pusilo |
 | playwright | Bob Randall |
 | production associate | Hildy Parks |
@@ -318,15 +411,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

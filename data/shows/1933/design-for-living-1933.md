@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-01-24"
-  closing: null
+  closing: "1933-05-20"
 counts:
   previews: null
   performances: 135
@@ -22,7 +22,7 @@ venues:
     - name: "Ethel Barrymore Theatre"
       city: "New York"
       start: "1933-01-24"
-      end: null
+      end: "1933-05-20"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Lynn Fontanne"
+      person_id: "70432"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,96 +122,45 @@ people:
       role: "director (staging)"
       name: "Noel Coward"
       person_id: "85087"
+    - department: "direction"
+      role: "Staging"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "design"
       role: "scenic designer"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
+    - department: "design"
+      role: "Scenic Design"
       name: "Gladys E Calthrop"
       person_id: "40763"
   producers:
     - role: "producer"
       name: "Alfred Lunt"
       person_id: "3008"
+    - role: "Producer"
+      name: "Noel Coward"
+      person_id: "85087"
+    - role: "Producer"
+      name: "Alfred Lunt"
+      person_id: "3008"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2001-02-18"
-  last_week: "2001-05-13"
-  weeks: 13
-  total_gross: 2984209
-  total_attendance: 60606
-  total_performances: 69
-  average_ticket: 49.24
-  average_capacity_pct: 83.1
-  best_week: "2001-05-13"
-  best_week_gross: 264694
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2001-02-18"
-      gross: 96779
-      attendance: 2010
-      capacity_pct: 90.54
-      performances: 0
-    - week: "2001-02-25"
-      gross: 222101
-      attendance: 4817
-      capacity_pct: 81.37
-      performances: 0
-    - week: "2001-03-04"
-      gross: 246726
-      attendance: 4981
-      capacity_pct: 84.14
-      performances: 0
-    - week: "2001-03-11"
-      gross: 229154
-      attendance: 4808
-      capacity_pct: 81.22
-      performances: 0
-    - week: "2001-03-18"
-      gross: 198383
-      attendance: 4330
-      capacity_pct: 73.14
-      performances: 5
-    - week: "2001-03-25"
-      gross: 243041
-      attendance: 4982
-      capacity_pct: 84.16
-      performances: 8
-    - week: "2001-04-01"
-      gross: 250000
-      attendance: 5054
-      capacity_pct: 85.37
-      performances: 8
-    - week: "2001-04-08"
-      gross: 223241
-      attendance: 4475
-      capacity_pct: 75.59
-      performances: 8
-    - week: "2001-04-15"
-      gross: 241100
-      attendance: 4789
-      capacity_pct: 80.9
-      performances: 8
-    - week: "2001-04-22"
-      gross: 260476
-      attendance: 5162
-      capacity_pct: 87.2
-      performances: 8
-    - week: "2001-04-29"
-      gross: 245779
-      attendance: 4987
-      capacity_pct: 84.24
-      performances: 8
-    - week: "2001-05-06"
-      gross: 262735
-      attendance: 5222
-      capacity_pct: 88.21
-      performances: 8
-    - week: "2001-05-13"
-      gross: 264694
-      attendance: 4989
-      capacity_pct: 84.27
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Design for Living"
   url: "https://en.wikipedia.org/wiki/Design_for_Living"
@@ -221,12 +177,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -243,9 +200,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Design For Living
@@ -263,12 +217,13 @@ Design for Living was a success on Broadway in 1933, but it has been revived les
 | --- | --- |
 | Opened | 1933-01-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-05-20 |
 | Performances | 135 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -289,12 +244,17 @@ No pre-Broadway engagement recorded.
 | Miss Hodge | Gladys Henson |
 | Otto | Alfred Lunt |
 | Photographer | Ward Bishop |
+| Unnamed role | Lynn Fontanne |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -304,18 +264,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Noel Coward |
 | director (staging) | Noel Coward |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Gladys E Calthrop |
 | scenic designer | Gladys E Calthrop |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Alfred Lunt, Noel Coward |
 | producer | Alfred Lunt |
 
 ## Stage Crew
@@ -330,24 +293,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 13 |
-| First report | 2001-02-18 |
-| Last report | 2001-05-13 |
-| Total gross | $2,984,209 |
-| Paid attendance | 60,606 |
-| Reported performances | 69 |
-| Average ticket | $49.24 |
-| Average capacity | 83.1% |
-| Best week | 2001-05-13 · $264,694 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -380,19 +331,18 @@ Ernest returns the next morning to find Otto and Leo in his apartment, wearing h
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Design for Living](https://en.wikipedia.org/wiki/Design_for_Living) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -8,22 +8,22 @@ aliases:
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: "1988-01-09"
   opening: "1988-01-26"
-  closing: null
+  closing: "2023-04-16"
 counts:
   previews: null
-  performances: 0
+  performances: 13981
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1988-01-26"
-      end: null
+      end: "2023-04-16"
       note: null
   pre_broadway:
     flagged: false
@@ -297,7 +297,1187 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "The Phantom of the Opera"
+      performer: "Michael Crawford"
+      person_id: "78553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Crawford"
+      person_id: "9160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Barbour"
+      person_id: "51196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Norm Lewis"
+      person_id: "85263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laird Mackintosh"
+      person_id: "64519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Joback"
+      person_id: "89249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Cudia"
+      person_id: "pbp-johncudia"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brad Little"
+      person_id: "12575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cris Groenendaal"
+      person_id: "20037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Howard McGillin"
+      person_id: "47485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hugh Panaro"
+      person_id: "47723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steve Barton"
+      person_id: "101477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marcus Lovett"
+      person_id: "72228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Thomas James O'Leary"
+      person_id: "pbp-thomasjamesoleary"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gary Mauer"
+      person_id: "pbp-garymauer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Davis Gaines"
+      person_id: "22463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Gaschen"
+      person_id: "pbp-davidgaschen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kevin Gray"
+      person_id: "63640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Timothy Nolen"
+      person_id: "105086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark Jacoby"
+      person_id: "74675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Emilie Kouatchou"
+      person_id: "pbp-emiliekouatchou"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Meghan Picerno"
+      person_id: "pbp-meghanpicerno"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eryn LeCroy"
+      person_id: "pbp-erynlecroy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rachel Eskenazi-Gold"
+      person_id: "pbp-racheleskenazigold"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ali Ewoldt"
+      person_id: "3105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kaley Ann Voorhees"
+      person_id: "61715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julia Udine"
+      person_id: "pbp-juliaudine"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Michael Patterson"
+      person_id: "pbp-marymichaelpatterson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Samantha Hill"
+      person_id: "98249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sierra Boggess"
+      person_id: "100208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Trista Moldovan"
+      person_id: "pbp-tristamoldovan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sara Jean Ford"
+      person_id: "98632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marni Raab"
+      person_id: "pbp-marniraab"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Hope Wills"
+      person_id: "pbp-jenniferhopewills"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rebecca Luker"
+      person_id: "91881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rebecca Pitcher"
+      person_id: "91887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sarah Pfisterer"
+      person_id: "98785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patti Cohenour"
+      person_id: "87339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary D'Arcy"
+      person_id: "75690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laurie Gayle Stephenson"
+      person_id: "65187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tracy Shayne"
+      person_id: "106088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Karen Culliver"
+      person_id: "61769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sandra Joseph"
+      person_id: "pbp-sandrajoseph"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lisa Vroman"
+      person_id: "68064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christine Daaé [at certain performances]"
+      performer: "Patti Cohenour"
+      person_id: "87339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kanisha Marie Feliciano"
+      person_id: "pbp-kanishamariefeliciano"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rachel Zatcoff"
+      person_id: "pbp-rachelzatcoff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sarah Bakker"
+      person_id: "pbp-sarahbakker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Owen"
+      person_id: "pbp-susanowen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Welch"
+      person_id: "pbp-elizabethwelch"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kimilee Bryant"
+      person_id: "63874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Luann Aronson"
+      person_id: "pbp-luannaronson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julie Hanson"
+      person_id: "pbp-juliehanson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marie Danvers"
+      person_id: "pbp-mariedanvers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dale Kristien"
+      person_id: "20529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Teri Bibb"
+      person_id: "pbp-teribibb"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Katharine Buffaloe"
+      person_id: "62154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Loyacano"
+      person_id: "29659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adrienne McEwen"
+      person_id: "pbp-adriennemcewen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Riddle"
+      person_id: "58434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Adam Schaefer"
+      person_id: "pbp-pauladamschaefer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Forbach"
+      person_id: "53120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jay Armstrong Johnson"
+      person_id: "53235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rodney Ingram"
+      person_id: "pbp-rodneyingram"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kyle Barisich"
+      person_id: "pbp-kylebarisich"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jordan Donica"
+      person_id: "59252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeremy Landon Hays"
+      person_id: "pbp-jeremylandonhays"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sean MacLaughlin"
+      person_id: "99147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Greg Mills"
+      person_id: "41895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ryan Silverman"
+      person_id: "97562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ciaran Sheehan"
+      person_id: "pbp-ciaransheehan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jim Weitzer"
+      person_id: "55590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Geoff Packard"
+      person_id: "38174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lawrence Anderson"
+      person_id: "pbp-lawrenceanderson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Shawn Lewis"
+      person_id: "pbp-michaelshawnlewis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tim Martin Gleason"
+      person_id: "pbp-timmartingleason"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Keith Buterbaugh"
+      person_id: "62964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Raquel Suarez Groen"
+      person_id: "pbp-raquelsuarezgroen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Janinah Burnett"
+      person_id: "53018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Satomi Hofmann"
+      person_id: "98859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michele McConnell"
+      person_id: "pbp-michelemcconnell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patricia Phillips"
+      person_id: "87085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Liz McCartney"
+      person_id: "68135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anne Runolfsson"
+      person_id: "5906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leigh Munro"
+      person_id: "pbp-leighmunro"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julie Schmidt"
+      person_id: "pbp-julieschmidt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elena Jeanne Batman"
+      person_id: "pbp-elenajeannebatman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patricia Hurd"
+      person_id: "pbp-patriciahurd"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marilyn Caskey"
+      person_id: "73815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Geena Jeffries"
+      person_id: "pbp-geenajeffries"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rebecca Eichenberger"
+      person_id: "91861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kelly Ellenwood"
+      person_id: "pbp-kellyellenwood"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nehal Joshi"
+      person_id: "84087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephen Tewksbury"
+      person_id: "pbp-stephentewksbury"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bradley Dean"
+      person_id: "12611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Scott Mikita"
+      person_id: "pbp-scottmikita"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aaron Galligan Stierle"
+      person_id: "472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Lee Andrews"
+      person_id: "39020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Romick"
+      person_id: "pbp-jamesromick"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ted Keegan"
+      person_id: "103228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff Keller"
+      person_id: "54188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Poole"
+      person_id: "93047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monsieur Firmin"
+      performer: "Nick Wyman"
+      person_id: "84730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Craig Bennett"
+      person_id: "19952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tim Jerome"
+      person_id: "pbp-timjerome"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kevin Ligon"
+      person_id: "63663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Cryer"
+      person_id: "21649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Kuether"
+      person_id: "pbp-johnkuether"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Huneryager"
+      person_id: "pbp-davidhuneryager"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bruce Winant"
+      person_id: "13268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Harman"
+      person_id: "87672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maree Johnson"
+      person_id: "pbp-mareejohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Linda Balgord"
+      person_id: "67716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ellen Harvey"
+      person_id: "29942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cristin J Hubbard"
+      person_id: "20050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Hess"
+      person_id: "83500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leila Martin"
+      person_id: "65848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sally Williams"
+      person_id: "98003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rebecca Judd"
+      person_id: "91875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kristina Marie Guiget"
+      person_id: "pbp-kristinamarieguiget"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carlton Moe"
+      person_id: "pbp-carltonmoe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chris Georgetti"
+      person_id: "pbp-chrisgeorgetti"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Easterlin"
+      person_id: "57364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christian Šebek"
+      person_id: "pbp-christiansebek"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Evan Harrington"
+      person_id: "32708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frank Mastrone"
+      person_id: "35737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frederic Heringes"
+      person_id: "pbp-fredericheringes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roland Rusinek"
+      person_id: "pbp-rolandrusinek"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Erick Buckley"
+      person_id: "31326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Wayne Morbitt"
+      person_id: "pbp-larrywaynemorbitt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Horton Murray"
+      person_id: "pbp-johnhortonmurray"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John MacMaster"
+      person_id: "pbp-johnmacmaster"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gary Rideout"
+      person_id: "pbp-garyrideout"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nicolas F. Saverine"
+      person_id: "pbp-nicolasfsaverine"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick Jones"
+      person_id: "pbp-patrickjones"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sara Esty"
+      person_id: "98623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kelly Loughran"
+      person_id: "pbp-kellyloughran"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Erica Wong"
+      person_id: "31314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kelsey Connolly"
+      person_id: "pbp-kelseyconnolly"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Deanna Doyle"
+      person_id: "22612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Polly Baird"
+      person_id: "pbp-pollybaird"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jessica Bishop"
+      person_id: "pbp-jessicabishop"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kara Klein"
+      person_id: "61741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Heather McFadden"
+      person_id: "44880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Geralyn Del Corso"
+      person_id: "40023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joelle Gates"
+      person_id: "pbp-joellegates"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tener Brown"
+      person_id: "pbp-tenerbrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Catherine Ulissey"
+      person_id: "15472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Attilio; Passarino"
+      performer: "George Lee Andrews"
+      person_id: "39020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fireman; Porter"
+      performer: "William Scott Brown"
+      person_id: "111473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marksman; Porter"
+      performer: "Jeff Keller"
+      person_id: "54188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flunky; Stagehand"
+      performer: "Barry McNabb"
+      person_id: "8571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Confidante; Wardrobe Mistress"
+      performer: "Mary Leigh Stahl"
+      person_id: "75989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monsieur Lefèvre"
+      performer: "Kenneth H Waller"
+      person_id: "63349"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ballet Swing"
+      performer: "Denny Berry"
+      person_id: "23091"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Frank Mastrone"
+      person_id: "35737"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Alba Quezada"
+      person_id: "1985"
+      covers: null
+      start: null
+      end: null
+    - character: "The Phantom of the Opera"
+      performer: "Jeff Keller"
+      person_id: "54188"
+      covers: null
+      start: null
+      end: null
+    - character: "Christine Daaé"
+      performer: "Rebecca Luker"
+      person_id: "91881"
+      covers: null
+      start: null
+      end: null
+    - character: "Raoul"
+      performer: "Cris Groenendaal"
+      person_id: "20037"
+      covers: null
+      start: null
+      end: null
+    - character: "Monsieur André; Monsieur Firmin"
+      performer: "George Lee Andrews"
+      person_id: "39020"
+      covers: null
+      start: null
+      end: null
+    - character: "Monsieur André; Monsieur Firmin"
+      performer: "Peter Kevoian"
+      person_id: "89268"
+      covers: null
+      start: null
+      end: null
+    - character: "Carlotta Guidicelli"
+      performer: "Beth McVey"
+      person_id: "10320"
+      covers: null
+      start: null
+      end: null
+    - character: "Carlotta Guidicelli"
+      performer: "Jan Horvath"
+      person_id: "52395"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Giry"
+      performer: "Olga Talyn"
+      person_id: "85804"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Giry"
+      performer: "Mary Leigh Stahl"
+      person_id: "75989"
+      covers: null
+      start: null
+      end: null
+    - character: "Ubaldo Piangi"
+      performer: "Richard Warren Pugh"
+      person_id: "93244"
+      covers: null
+      start: null
+      end: null
+    - character: "Ubaldo Piangi"
+      performer: "William Scott Brown"
+      person_id: "111473"
+      covers: null
+      start: null
+      end: null
+    - character: "Meg Giry"
+      performer: "Catherine Ulissey"
+      person_id: "15472"
+      covers: null
+      start: null
+      end: null
+    - character: "Meg Giry"
+      performer: "Dodie Pettit"
+      person_id: "23698"
+      covers: null
+      start: null
+      end: null
+    - character: "Slave Master; Solo Dancer"
+      performer: "Barry McNabb"
+      person_id: "8571"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -329,6 +1509,118 @@ people:
       role: "conductor"
       name: "Norman Weiss"
       person_id: "85519"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Caddick"
+      person_id: "21587"
+    - department: "music"
+      role: "Conductor"
+      name: "David Caddick"
+      person_id: "21587"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jack Gaughan"
+      person_id: "50263"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jeffrey Huard"
+      person_id: "54308"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Lai"
+      person_id: "21949"
+    - department: "music"
+      role: "Conductor"
+      name: "David Lai"
+      person_id: "21949"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kristen Allen Blodgette"
+      person_id: "pbp-kristenallenblodgette"
+    - department: "music"
+      role: "Conductor"
+      name: "Kristen Allen Blodgette"
+      person_id: "pbp-kristenallenblodgette"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Kristen Allen Blodgette"
+      person_id: "pbp-kristenallenblodgette"
+    - department: "music"
+      role: "Conductor"
+      name: "Richard Carsey"
+      person_id: "pbp-richardcarsey"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Schwartz"
+      person_id: "87976"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Paul Schwartz"
+      person_id: "87976"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Dale Rieling"
+      person_id: "20539"
+    - department: "music"
+      role: "Conductor"
+      name: "Dale Rieling"
+      person_id: "20539"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "William Waldrop"
+      person_id: "pbp-williamwaldrop"
+    - department: "music"
+      role: "Conductor"
+      name: "William Waldrop"
+      person_id: "pbp-williamwaldrop"
+    - department: "music"
+      role: "Conductor"
+      name: "Tim Stella"
+      person_id: "105001"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Tim Stella"
+      person_id: "105001"
+    - department: "music"
+      role: "Conductor"
+      name: "Gregory J Dlugos"
+      person_id: "41981"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Gregory J Dlugos"
+      person_id: "41981"
+    - department: "music"
+      role: "Conductor"
+      name: "Lawrence Goldberg"
+      person_id: "65298"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Lawrence Goldberg"
+      person_id: "65298"
+    - department: "music"
+      role: "Conductor"
+      name: "Norman Weiss"
+      person_id: "85519"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Norman Weiss"
+      person_id: "85519"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Orchestrations"
+      name: "David Cullen"
+      person_id: "21650"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "David Caddick"
+      person_id: "21587"
+    - department: "music"
+      role: "Associate Musical Supervisor"
+      name: "Kristen Allen Blodgette"
+      person_id: "pbp-kristenallenblodgette"
     - department: "direction"
       role: "choreographer"
       name: "Gillian Lynne"
@@ -341,6 +1633,30 @@ people:
       role: "assistant to director"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Choreography"
+      name: "Gillian Lynne"
+      person_id: "40560"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Gillian Lynne"
+      person_id: "40560"
+    - department: "direction"
+      role: "Original Choreography Adapted by"
+      name: "Chrissie Cartwright"
+      person_id: "pbp-chrissiecartwright"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Denny Berry"
+      person_id: "23091"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Dalia Ashurina"
+      person_id: "pbp-daliaashurina"
     - department: "design"
       role: "lighting designer"
       name: "Andrew Bridge"
@@ -389,10 +1705,108 @@ people:
       role: "assistant lighting designer"
       name: "Vivien Leone"
       person_id: "108228"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Andrew Bridge"
+      person_id: "4655"
+    - department: "design"
+      role: "Sound Design"
+      name: "Martin Levan"
+      person_id: "75302"
+    - department: "design"
+      role: "\"The Phantom\" character Make-Up Creation and Design"
+      name: "Christopher Tucker"
+      person_id: "18165"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Dana Kenn"
+      person_id: "20795"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Cynthia Hamilton"
+      person_id: "20203"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Debra Dumas"
+      person_id: "22729"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Paul Kelly"
+      person_id: "87745"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Steve Saklad"
+      person_id: "101585"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "David Robinson"
+      person_id: "22202"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Marcy Froehlich"
+      person_id: "pbp-marcyfroehlich"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Wendy Bodzin"
+      person_id: "pbp-wendybodzin"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Larry Spurgeon"
+      person_id: "64805"
+    - department: "design"
+      role: "Assistant to the Sound Designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Assistant to the Sound Designer"
+      name: "James M. Bay"
+      person_id: "pbp-jamesmbay"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mick Potter"
+      person_id: "79472"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sam Fleming"
+      person_id: "98081"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Paul Gatehouse"
+      person_id: "87626"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Nic Gray"
+      person_id: "pbp-nicgray"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Josh Hummel"
+      person_id: "pbp-joshhummel"
+    - department: "design"
+      role: "Assistant to the Sound Designer"
+      name: "Joan Curcio"
+      person_id: "55878"
   producers:
     - role: "producer"
       name: "Cameron Mackintosh"
       person_id: "14047"
+    - role: "Producer"
+      name: "Cameron Mackintosh"
+      person_id: "14047"
+    - role: "Producer"
+      name: "LW Entertainment"
+      person_id: "pbp-lwentertainment"
   crew:
     - role: "stage manager"
       name: "Bethe Ward"
@@ -409,6 +1823,87 @@ people:
     - role: "assistant to the technical production manager"
       name: "Laura Eichholz"
       person_id: "64897"
+    - role: "Technical Production Manager"
+      name: "John H. Paull, III"
+      person_id: "pbp-johnhpaulliii"
+    - role: "Associate Technical Production Manager"
+      name: "Marie Barrett"
+      person_id: "73333"
+    - role: "Production Stage Manager"
+      name: "Mitchell Lemsky"
+      person_id: "81201"
+    - role: "Stage Manager"
+      name: "Fred Hanson"
+      person_id: "36433"
+    - role: "Stage Manager"
+      name: "Bethe Ward"
+      person_id: "10365"
+    - role: "Technical Production Manager"
+      name: "Jake Bell"
+      person_id: "51083"
+    - role: "Assistant to the Technical Production Manager"
+      name: "Laura Eichholz"
+      person_id: "64897"
+    - role: "Production Stage Manager"
+      name: "Gregory T. Livoti"
+      person_id: "pbp-gregorytlivoti"
+    - role: "Stage Manager"
+      name: "Gregory T. Livoti"
+      person_id: "pbp-gregorytlivoti"
+    - role: "Production Stage Manager"
+      name: "Andrew Fenton"
+      person_id: "4696"
+    - role: "Production Stage Manager"
+      name: "Bethe Ward"
+      person_id: "10365"
+    - role: "Production Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Production Stage Manager"
+      name: "Craig Jacobs"
+      person_id: "19971"
+    - role: "Production Stage Manager"
+      name: "Fred Hanson"
+      person_id: "36433"
+    - role: "Production Stage Manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "2nd Assistant Stage Manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "Stage Manager"
+      name: "Jillian M Oliver"
+      person_id: "55426"
+    - role: "Stage Manager"
+      name: "Libby Unsworth"
+      person_id: "pbp-libbyunsworth"
+    - role: "Stage Manager"
+      name: "Jim Athens"
+      person_id: "pbp-jimathens"
+    - role: "Stage Manager"
+      name: "Andrew Glant-Linden"
+      person_id: "pbp-andrewglantlinden"
+    - role: "Stage Manager"
+      name: "Shaun Colledge"
+      person_id: "pbp-shauncolledge"
+    - role: "Stage Manager"
+      name: "Brendan Smith"
+      person_id: "12744"
+    - role: "Assistant Stage Manager"
+      name: "Brendan Smith"
+      person_id: "12744"
+    - role: "Stage Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
+    - role: "Stage Manager"
+      name: "Sheryl Polancos"
+      person_id: "pbp-sherylpolancos"
+    - role: "Assistant Stage Manager"
+      name: "Andrew Feigin"
+      person_id: "4695"
+    - role: "Assistant Stage Manager"
+      name: "Cathy Kwon"
+      person_id: "15521"
   orchestra:
     - instrument: "violin"
       performer: "Alvin E Rogers"
@@ -466,7 +1961,1227 @@ people:
       performer: "Veronica Salas"
       person_id: "107044"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Jeffrey Huard"
+      person_id: "54308"
+      chair: null
+    - instrument: "Violin"
+      performer: "Louann Montesi"
+      person_id: "pbp-louannmontesi"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Peter Reit"
+      person_id: "pbp-peterreit"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Garfield Fobbs"
+      person_id: "37603"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Atsuko Sato"
+      person_id: "7548"
+      chair: null
+    - instrument: "Cello"
+      performer: "Bonnie Hartman"
+      person_id: "pbp-bonniehartman"
+      chair: null
+    - instrument: "Cello"
+      performer: "Jeanne LeBlanc"
+      person_id: "54000"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Matthew Goodman"
+      person_id: "76695"
+      chair: null
+    - instrument: "Flute"
+      performer: "Sheryl Henze"
+      person_id: "99845"
+      chair: null
+    - instrument: "Flute/Clarinet"
+      performer: "Ralph Olsen"
+      person_id: "91147"
+      chair: null
+    - instrument: "French Horn"
+      performer: "R. Allen Spanjer"
+      person_id: "pbp-rallenspanjer"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Gary Johnson"
+      person_id: "pbp-garyjohnson"
+      chair: null
+    - instrument: "Harp"
+      performer: "Henry Fanelli"
+      person_id: "46114"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Kristen Allen Blodgette"
+      person_id: "pbp-kristenallenblodgette"
+      chair: null
+    - instrument: "Oboe"
+      performer: "Robert Botti"
+      person_id: "pbp-robertbotti"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Jan Hagiwara"
+      person_id: "52391"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Eric Cohen"
+      person_id: "pbp-ericcohen"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Lowell Hershey"
+      person_id: "69695"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Francis Bonny"
+      person_id: "pbp-francisbonny"
+      chair: null
+    - instrument: "Viola"
+      performer: "Stephanie Fricker"
+      person_id: "pbp-stephaniefricker"
+      chair: null
+    - instrument: "Viola"
+      performer: "Veronica Salas"
+      person_id: "107044"
+      chair: null
+    - instrument: "Violin"
+      performer: "David Davis"
+      person_id: "pbp-daviddavis"
+      chair: null
+    - instrument: "Violin"
+      performer: "Leonard Rivlin"
+      person_id: "pbp-leonardrivlin"
+      chair: null
+    - instrument: "Violin"
+      performer: "Fred Buldrini"
+      person_id: "pbp-fredbuldrini"
+      chair: null
+    - instrument: "Violin"
+      performer: "Gayle Dixon"
+      person_id: "pbp-gayledixon"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jan Mullen"
+      person_id: "pbp-janmullen"
+      chair: null
+    - instrument: "Violin"
+      performer: "Abraham Appleman"
+      person_id: "pbp-abrahamappleman"
+      chair: null
+    - instrument: "Violin"
+      performer: "Alvin E Rogers"
+      person_id: "4094"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Dale Rieling"
+      person_id: "20539"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "William Waldrop"
+      person_id: "pbp-williamwaldrop"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Tim Stella"
+      person_id: "105001"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Gregory J Dlugos"
+      person_id: "41981"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Lawrence Goldberg"
+      person_id: "65298"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Norman Weiss"
+      person_id: "85519"
+      chair: null
+    - instrument: "Violin"
+      performer: "Joyce Hammann"
+      person_id: "60515"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Priscilla Rinehart"
+      person_id: "pbp-priscillarinehart"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Daniel Culpepper"
+      person_id: "20887"
+      chair: null
+    - instrument: "Bass"
+      performer: "Melissa Slocum"
+      person_id: "pbp-melissaslocum"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Jack Schatz"
+      person_id: "50633"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Bill Whitaker"
+      person_id: "11321"
+      chair: null
+    - instrument: "Cello"
+      performer: "Ted Ackerman"
+      person_id: "pbp-tedackerman"
+      chair: null
+    - instrument: "Cello"
+      performer: "Karl Bennion"
+      person_id: "pbp-karlbennion"
+      chair: null
+    - instrument: "Flute/Clarinet"
+      performer: "Rick Walburn"
+      person_id: "pbp-rickwalburn"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Steven Sherts"
+      person_id: "pbp-stevensherts"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kyle Anderson"
+      person_id: "pbp-kyleanderson"
+      chair: null
+    - instrument: "French Horn"
+      performer: "David Smith"
+      person_id: "22296"
+      chair: null
+    - instrument: "Oboe"
+      performer: "Melanie Feld"
+      person_id: "78038"
+      chair: null
+    - instrument: "English Horn"
+      performer: "Melanie Feld"
+      person_id: "78038"
+      chair: null
+    - instrument: "Viola"
+      performer: "Debra Shufelt Dine"
+      person_id: "22746"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sebu Sirinian"
+      person_id: "pbp-sebusirinian"
+      chair: null
+    - instrument: "Violin"
+      performer: "Suzanne Gilman"
+      person_id: "pbp-suzannegilman"
+      chair: null
+    - instrument: "Violin"
+      performer: "Karen Milne"
+      person_id: "pbp-karenmilne"
+      chair: null
+    - instrument: "Violin"
+      performer: "Kurt Coble"
+      person_id: "pbp-kurtcoble"
+      chair: null
+    - instrument: "Violin"
+      performer: "Carol Pool"
+      person_id: "pbp-carolpool"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Andrew Conover"
+      person_id: "pbp-andrewconover"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Zohar Schondorf"
+      person_id: "112623"
+      chair: null
+    - instrument: "Violin"
+      performer: "Claire Chan"
+      person_id: "18337"
+      chair: null
+    - instrument: "Flute/Clarinet"
+      performer: "Ed Matthew"
+      person_id: "pbp-edmatthew"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Nick Jemo"
+      person_id: "pbp-nickjemo"
+      chair: null
+    - instrument: "Bass Clarinet"
+      performer: "Matthew Goodman"
+      person_id: "76695"
+      chair: null
+    - instrument: "Eb Clarinet"
+      performer: "Matthew Goodman"
+      person_id: "76695"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Bronson Norris Murphy"
+      person_id: "pbp-bronsonnorrismurphy"
+      character: "Auctioneer [at certain performances]; Joseph Buquet [at certain performances]; Passarino; Jeweler; Jeweler [at certain performances]; Marksman [at certain performances]; Hairdresser [at certain performances]; Monsieur Reyer [at certain performances]; Passarino [at certain performances]; Marksman; Fireman; Hairdresser; Monsieur Reyer; Swing; Raoul"
+    - role: "Replacement Performer"
+      name: "Greg Mills"
+      person_id: "41895"
+      character: "Auctioneer [at certain performances]; Joseph Buquet; Monsieur Lefévre/Firechief [at certain performances]; Joseph Buquet [at certain performances]; Jeweler [at certain performances]; Marksman [at certain performances]; Monsieur Reyer/Hairdresser [at certain performances]; Passarino [at certain performances]; Hairdresser; Monsieur Reyer; Swing; The Phantom of the Opera; Monsieur André; Raoul"
+    - role: "Replacement Performer"
+      name: "Justin Lee Miller"
+      person_id: "61578"
+      character: "Auctioneer; Don Attilio; Monsieur Firmin"
+    - role: "Replacement Performer"
+      name: "John Kuether"
+      person_id: "pbp-johnkuether"
+      character: "Auctioneer; Don Attilio; Passarino; Monsieur Firmin"
+    - role: "Replacement Performer"
+      name: "Carrington Vilmont"
+      person_id: "pbp-carringtonvilmont"
+      character: "Auctioneer; Marksman [at certain performances]; Firechief [at certain performances]; Monsieur Lefévre [at certain performances]; Auctioneer [at certain performances]; Don Attilio [at certain performances]; Don Attilio; Fireman; Porter; Marksman; Jeweler; Passarino; Monsieur Reyer/Hairdresser (\"Il Muto\"); Swing; Monsieur Firmin; Raoul"
+    - role: "Replacement Performer"
+      name: "Jason Mills"
+      person_id: "pbp-jasonmills"
+      character: "Auctioneer; Passarino; Raoul; The Phantom of the Opera"
+    - role: "Replacement Performer"
+      name: "Charlene Gehm"
+      person_id: "15839"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Dana Stackpole"
+      person_id: "20816"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Geralyn Del Corso"
+      person_id: "40023"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Heather McFadden"
+      person_id: "44880"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Anita Intrieri"
+      person_id: "5124"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Joan Tsao"
+      person_id: "56045"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Ashlee Dupre"
+      person_id: "7460"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Nina Goldman"
+      person_id: "84932"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Alina Hernandez"
+      person_id: "pbp-alinahernandez"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Anjelica Bette Fellini"
+      person_id: "pbp-anjelicabettefellini"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Annemarie Lucania"
+      person_id: "pbp-annemarielucania"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Aubrey Morgan"
+      person_id: "pbp-aubreymorgan"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Ayaka Kamei"
+      person_id: "pbp-ayakakamei"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Careen Hobart"
+      person_id: "pbp-careenhobart"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Christine Spizzo"
+      person_id: "pbp-christinespizzo"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Claire van Bever"
+      person_id: "pbp-clairevanbever"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Courtney Combs"
+      person_id: "pbp-courtneycombs"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Deanne Albert"
+      person_id: "pbp-deannealbert"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Dianna Warren"
+      person_id: "pbp-diannawarren"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Elizabeth Nackley"
+      person_id: "pbp-elizabethnackley"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Emily Addona"
+      person_id: "pbp-emilyaddona"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Erin Brooke Burton"
+      person_id: "pbp-erinbrookeburton"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Gianna Loungway"
+      person_id: "pbp-giannaloungway"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Giselle O. Alvarez"
+      person_id: "pbp-giselleoalvarez"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Jessica Radetsky"
+      person_id: "pbp-jessicaradetsky"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Jolina Javier"
+      person_id: "pbp-jolinajavier"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Kitty Skillman Hilsabeck"
+      person_id: "pbp-kittyskillmanhilsabeck"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Laura Martin"
+      person_id: "pbp-lauramartin"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Leslie Judge"
+      person_id: "pbp-lesliejudge"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Mabel Modrono"
+      person_id: "pbp-mabelmodrono"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Maria Phegan"
+      person_id: "pbp-mariaphegan"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Marisa Cerveris"
+      person_id: "pbp-marisacerveris"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Natasha MacAller"
+      person_id: "pbp-natashamacaller"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Susannah Israel"
+      person_id: "pbp-susannahisrael"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Susan Russell"
+      person_id: "pbp-susanrussell"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Tania Philip"
+      person_id: "pbp-taniaphilip"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Tener Brown"
+      person_id: "pbp-tenerbrown"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Victoria Born"
+      person_id: "pbp-victoriaborn"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Wendi Lees Smart"
+      person_id: "pbp-wendileessmart"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Xiaoxiao Cao"
+      person_id: "pbp-xiaoxiaocao"
+      character: "Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Harriet Clark"
+      person_id: "43520"
+      character: "Ballet Chorus of the Opéra Populaire; Ballet Swing"
+    - role: "Replacement Performer"
+      name: "Laurie LeBlance"
+      person_id: "pbp-laurieleblance"
+      character: "Ballet Chorus of the Opéra Populaire; Ballet Swing"
+    - role: "Replacement Performer"
+      name: "Susan Gladstone"
+      person_id: "pbp-susangladstone"
+      character: "Ballet Chorus of the Opéra Populaire; Ballet Swing"
+    - role: "Replacement Performer"
+      name: "Deanna Doyle"
+      person_id: "22612"
+      character: "Ballet Chorus of the Opéra Populaire; Ballet Swing; Meg Giry"
+    - role: "Replacement Performer"
+      name: "Carly Blake Sebouhian"
+      person_id: "pbp-carlyblakesebouhian"
+      character: "Ballet Chorus of the Opéra Populaire; Ballet Swing; Meg Giry"
+    - role: "Replacement Performer"
+      name: "Courtney Kristen Liu"
+      person_id: "pbp-courtneykristenliu"
+      character: "Ballet Chorus of the Opéra Populaire; Ballet Swing; Meg Giry"
+    - role: "Replacement Performer"
+      name: "Dara Adler"
+      person_id: "pbp-daraadler"
+      character: "Ballet Chorus of the Opéra Populaire; Ballet Swing; Meg Giry"
+    - role: "Replacement Performer"
+      name: "Jessica Bishop"
+      person_id: "pbp-jessicabishop"
+      character: "Ballet Chorus of the Opéra Populaire; Ballet Swing; Meg Giry"
+    - role: "Replacement Performer"
+      name: "Joelle Gates"
+      person_id: "pbp-joellegates"
+      character: "Ballet Chorus of the Opéra Populaire; Ballet Swing; Meg Giry"
+    - role: "Replacement Performer"
+      name: "Polly Baird"
+      person_id: "pbp-pollybaird"
+      character: "Ballet Chorus of the Opéra Populaire; Ballet Swing; Meg Giry"
+    - role: "Replacement Performer"
+      name: "Erica Wong"
+      person_id: "31314"
+      character: "Ballet Chorus of the Opéra Populaire; Meg Giry"
+    - role: "Replacement Performer"
+      name: "Amanda Edge"
+      person_id: "4177"
+      character: "Ballet Chorus of the Opéra Populaire; Meg Giry"
+    - role: "Replacement Performer"
+      name: "Kara Klein"
+      person_id: "61741"
+      character: "Ballet Chorus of the Opéra Populaire; Meg Giry"
+    - role: "Replacement Performer"
+      name: "Katherine Wray"
+      person_id: "62414"
+      character: "Ballet Chorus of the Opéra Populaire; Meg Giry"
+    - role: "Replacement Performer"
+      name: "Paloma Garcia Lee"
+      person_id: "86586"
+      character: "Ballet Chorus of the Opéra Populaire; Meg Giry"
+    - role: "Replacement Performer"
+      name: "Cherylyn Jones"
+      person_id: "pbp-cherylynjones"
+      character: "Ballet Chorus of the Opéra Populaire; Meg Giry"
+    - role: "Replacement Performer"
+      name: "Diana Gonzalez"
+      person_id: "pbp-dianagonzalez"
+      character: "Ballet Chorus of the Opéra Populaire; Meg Giry"
+    - role: "Replacement Performer"
+      name: "Kate Solmssen"
+      person_id: "pbp-katesolmssen"
+      character: "Ballet Chorus of the Opéra Populaire; Meg Giry"
+    - role: "Replacement Performer"
+      name: "Kelly Loughran"
+      person_id: "pbp-kellyloughran"
+      character: "Ballet Chorus of the Opéra Populaire; Meg Giry"
+    - role: "Replacement Performer"
+      name: "Sabra Lewis"
+      person_id: "pbp-sabralewis"
+      character: "Ballet Chorus of the Opéra Populaire; Meg Giry"
+    - role: "Replacement Performer"
+      name: "Teresa DeRose"
+      person_id: "pbp-teresaderose"
+      character: "Ballet Chorus of the Opéra Populaire; Meg Giry"
+    - role: "Replacement Performer"
+      name: "Laurie V Langdon"
+      person_id: "65204"
+      character: "Ballet Swing"
+    - role: "Replacement Performer"
+      name: "Lori MacPherson"
+      person_id: "68649"
+      character: "Ballet Swing; Meg Giry"
+    - role: "Replacement Performer"
+      name: "Jan Horvath"
+      person_id: "52395"
+      character: "Christine Daaé"
+    - role: "Replacement Performer"
+      name: "Laurie Gayle Stephenson"
+      person_id: "65187"
+      character: "Christine Daaé"
+    - role: "Replacement Performer"
+      name: "Julia Udine"
+      person_id: "pbp-juliaudine"
+      character: "Christine Daaé"
+    - role: "Replacement Performer"
+      name: "Katharine Heaton"
+      person_id: "pbp-katharineheaton"
+      character: "Confidante [at certain performances]; Wardrobe Mistress [at certain performances]; Confidante; Wardrobe Mistress; Spanish Lady; Page; Madame Firmin; Princess; Innkeeper's Wife; Swing; Madame Giry"
+    - role: "Replacement Performer"
+      name: "Julie Schmidt"
+      person_id: "pbp-julieschmidt"
+      character: "Confidante [at certain performances]; Wardrobe Mistress [at certain performances]; Page; Madame Firmin; Princess; Innkeeper's Wife (\"Don juan Triumphant\"); Confidante; Wardrobe Mistress; Swing; Carlotta Guidicelli; Madame Giry"
+    - role: "Replacement Performer"
+      name: "Cristin J Hubbard"
+      person_id: "20050"
+      character: "Confidante; Innkeeper's Wife"
+    - role: "Replacement Performer"
+      name: "Gina Lamparella"
+      person_id: "40590"
+      character: "Confidante; Madame Firmin [at certain performances]; Spanish Lady; Confidante; Wardrobe Mistress; Page [at certain performances]; Innkeeper's Wife; Madame Firmin; Princess; Page; Swing"
+    - role: "Replacement Performer"
+      name: "Diane Ketchie"
+      person_id: "pbp-dianeketchie"
+      character: "Confidante; Spanish Lady; Wardrobe Mistress"
+    - role: "Replacement Performer"
+      name: "Katie Banks"
+      person_id: "pbp-katiebanks"
+      character: "Confidante; Wardrobe Mistress"
+    - role: "Replacement Performer"
+      name: "Rayanne Gonzales"
+      person_id: "pbp-rayannegonzales"
+      character: "Confidante; Wardrobe Mistress"
+    - role: "Replacement Performer"
+      name: "Tregoney Shepherd"
+      person_id: "pbp-tregoneyshepherd"
+      character: "Confidante; Wardrobe Mistress"
+    - role: "Replacement Performer"
+      name: "Leslie Giammanco"
+      person_id: "pbp-lesliegiammanco"
+      character: "Confidante; Wardrobe Mistress; Swing"
+    - role: "Replacement Performer"
+      name: "Craig A. Benham"
+      person_id: "pbp-craigabenham"
+      character: "Don Attilio"
+    - role: "Replacement Performer"
+      name: "Kenneth Kantor"
+      person_id: "63371"
+      character: "Don Attilio; Firechief; Monsieur Lefèvre; Monsieur Firmin"
+    - role: "Replacement Performer"
+      name: "Gregory Emanuel Rahming"
+      person_id: "41963"
+      character: "Don Attilio; Monsieur Firmin"
+    - role: "Replacement Performer"
+      name: "Peter Atherton"
+      person_id: "pbp-peteratherton"
+      character: "Don Attilio; Passarino; Monsieur Firmin"
+    - role: "Replacement Performer"
+      name: "Thomas Sandri"
+      person_id: "pbp-thomassandri"
+      character: "Don Attilio; Passarino; Policeman"
+    - role: "Replacement Performer"
+      name: "DC Anderson"
+      person_id: "20388"
+      character: "Don Attilio; Passarino; Swing"
+    - role: "Replacement Performer"
+      name: "Paul Harman"
+      person_id: "87672"
+      character: "Firechief"
+    - role: "Replacement Performer"
+      name: "Stephen Tewksbury"
+      person_id: "pbp-stephentewksbury"
+      character: "Firechief; Monsieur Lefèvre; Fireman; Porter; Joseph Buquet; Swing; Monsieur André; Monsieur Firmin; Ubaldo Piangi; The Phantom of the Opera"
+    - role: "Replacement Performer"
+      name: "Tim Jerome"
+      person_id: "pbp-timjerome"
+      character: "Firechief; Monsieur Lefèvre; Monsieur Firmin"
+    - role: "Replacement Performer"
+      name: "Laird Mackintosh"
+      person_id: "64519"
+      character: "Firechief; Monsieur Lefèvre; Monsieur Lefèvre/Firechief [at certain performances]; The Phantom of the Opera"
+    - role: "Replacement Performer"
+      name: "Scott Mikita"
+      person_id: "pbp-scottmikita"
+      character: "Firechief; Monsieur Lefèvre; Monsieur Reyer/Hairdresser [at certain performances]; Marksman [at certain performances]; Firechief; Passarino [at certain performances]; Auctioneer [at certain performances]; Don Attilio [at certain performances]; Jeweler [at certain performances]; Monsieur Lefèvre/Firechief [at certain performances]; Auctioneer; Don Attilio; Joseph Buquet; Fireman; Porter; Joseph Buquet [at certain performances]; Marksman; Passarino; Swing; Monsieur Firmin; Monsieur André"
+    - role: "Replacement Performer"
+      name: "Stephen R Buntrock"
+      person_id: "101377"
+      character: "Fireman; Marksman; Porter; Swing"
+    - role: "Replacement Performer"
+      name: "Maurizio Corbino"
+      person_id: "pbp-mauriziocorbino"
+      character: "Fireman; Marksman; Porter; Ubaldo Piangi"
+    - role: "Replacement Performer"
+      name: "John Jellison"
+      person_id: "57838"
+      character: "Fireman; Monsieur Lefèvre"
+    - role: "Replacement Performer"
+      name: "Jason Forbach"
+      person_id: "53120"
+      character: "Fireman; Porter; Passarino [at certain performances]; Fireman [at certain performances]; Porter [at certain performances]; Jeweler [at certain performances]; Marksman; Marksman [at certain performances]; Jeweler; Passarino; Hairdresser; Monsieur Reyer; Swing; Raoul"
+    - role: "Replacement Performer"
+      name: "Peter Lockyer"
+      person_id: "89301"
+      character: "Fireman; Porter; Passarino [at certain performances]; Passarino; Jeweler (Il Muto); Hairdresser; Monsieur Reyer; Ubaldo Piangi; Monsieur André; Raoul; The Phantom of the Opera"
+    - role: "Replacement Performer"
+      name: "Chris Bohannon"
+      person_id: "17678"
+      character: "Fireman; Porter; Ubaldo Piangi"
+    - role: "Replacement Performer"
+      name: "Jimmy Smagula"
+      person_id: "55706"
+      character: "Fireman; Porter; Ubaldo Piangi"
+    - role: "Replacement Performer"
+      name: "John Wasiniak"
+      person_id: "58793"
+      character: "Fireman; Porter; Ubaldo Piangi"
+    - role: "Replacement Performer"
+      name: "Andrew Drost"
+      person_id: "pbp-andrewdrost"
+      character: "Fireman; Porter; Ubaldo Piangi"
+    - role: "Replacement Performer"
+      name: "Torrance Blaisdell"
+      person_id: "pbp-torranceblaisdell"
+      character: "Fireman; Porter; Ubaldo Piangi"
+    - role: "Replacement Performer"
+      name: "Victor Ryan Robertson"
+      person_id: "pbp-victorryanrobertson"
+      character: "Fireman; Porter; Ubaldo Piangi"
+    - role: "Replacement Performer"
+      name: "Aaron Lazar"
+      person_id: "487"
+      character: "Fireman; Raoul"
+    - role: "Replacement Performer"
+      name: "Jack Hayes"
+      person_id: "50321"
+      character: "Flunky; Slave Master; Solo Dancer; Stagehand; Slave Master; Solo Dancer"
+    - role: "Replacement Performer"
+      name: "Wesley Robinson"
+      person_id: "pbp-wesleyrobinson"
+      character: "Flunky; Slave Master; Stagehand"
+    - role: "Replacement Performer"
+      name: "Thomas Terry"
+      person_id: "pbp-thomasterry"
+      character: "Flunky; Solo Dancer; Slave Master"
+    - role: "Replacement Performer"
+      name: "Gary Giffune"
+      person_id: "pbp-garygiffune"
+      character: "Flunky; Stagehand"
+    - role: "Replacement Performer"
+      name: "Jeff Siebert"
+      person_id: "54224"
+      character: "Flunky; Stagehand; Slave Master; Solo Dancer"
+    - role: "Replacement Performer"
+      name: "Michael Lackley"
+      person_id: "pbp-michaellackley"
+      character: "Hairdresser"
+    - role: "Replacement Performer"
+      name: "Gary Lindemann"
+      person_id: "pbp-garylindemann"
+      character: "Hairdresser; Marksman; Porter; Raoul"
+    - role: "Replacement Performer"
+      name: "Jacob Keith Watson"
+      person_id: "50882"
+      character: "Hairdresser; Monsieur Reyer; Joseph Buquet"
+    - role: "Replacement Performer"
+      name: "Geoff Packard"
+      person_id: "38174"
+      character: "Hairdresser; Monsieur Reyer; Raoul"
+    - role: "Replacement Performer"
+      name: "Michael Babin"
+      person_id: "78434"
+      character: "Hairdresser; Monsieur Reyer; Swing"
+    - role: "Replacement Performer"
+      name: "Wysandria Woolsey"
+      person_id: "112178"
+      character: "Innkeeper's Wife"
+    - role: "Replacement Performer"
+      name: "Alba Quezada"
+      person_id: "1985"
+      character: "Innkeeper's Wife"
+    - role: "Replacement Performer"
+      name: "Johanna Wiseman"
+      person_id: "pbp-johannawiseman"
+      character: "Innkeeper's Wife"
+    - role: "Replacement Performer"
+      name: "Lorian Stein"
+      person_id: "pbp-lorianstein"
+      character: "Innkeeper's Wife"
+    - role: "Replacement Performer"
+      name: "Janinah Burnett"
+      person_id: "53018"
+      character: "Innkeeper's Wife; Carlotta Guidicelli"
+    - role: "Replacement Performer"
+      name: "Rebecca Eichenberger"
+      person_id: "91861"
+      character: "Innkeeper's Wife; Carlotta Guidicelli"
+    - role: "Replacement Performer"
+      name: "Teresa Eldh"
+      person_id: "pbp-teresaeldh"
+      character: "Innkeeper's Wife; Carlotta Guidicelli"
+    - role: "Replacement Performer"
+      name: "Mary Illes"
+      person_id: "75895"
+      character: "Innkeeper's Wife; Madame Giry; Madame Giry"
+    - role: "Replacement Performer"
+      name: "Janet Saia"
+      person_id: "pbp-janetsaia"
+      character: "Innkeeper's Wife; Princess; Madame Firmin [at certain performances]; Confidante [at certain performances]; Wardrobe Mistress [at certain performances]; Confidante; Wardrobe Mistress; Swing; Carlotta Guidicelli; Madame Giry"
+    - role: "Replacement Performer"
+      name: "Amy Justman"
+      person_id: "4384"
+      character: "Innkeeper's Wife; Spanish Lady [at certain performances]; Spanish Lady; Swing; Carlotta Guidicelli"
+    - role: "Replacement Performer"
+      name: "Wren Marie Harrington"
+      person_id: "pbp-wrenmarieharrington"
+      character: "Innkeeper's Wife; Spanish Lady; Carlotta Guidicelli"
+    - role: "Replacement Performer"
+      name: "Patricia Phillips"
+      person_id: "87085"
+      character: "Innkeeper's Wife; Spanish Lady; Madame Firmin [at certain performances]; Madame Firmin; Confidante; Wardrobe Mistress; Swing; Carlotta Guidicelli"
+    - role: "Replacement Performer"
+      name: "Ted Keegan"
+      person_id: "103228"
+      character: "Jeweler; Fireman; Porter; Jeweler [at certain performances]; Passarino [at certain performances]; Passarino; Auctioneer; Hairdresser; Monsieur Reyer; Swing; The Phantom of the Opera; Monsieur André; Ubaldo Piangi"
+    - role: "Replacement Performer"
+      name: "Tug Watson"
+      person_id: "pbp-tugwatson"
+      character: "Jeweler; Jeweler [at certain performances]; Monsieur Reyer/Hairdresser [at certain performances]; Hairdresser; Monsieur Reyer; Swing"
+    - role: "Replacement Performer"
+      name: "Frank Mastrone"
+      person_id: "35737"
+      character: "Jeweler; Monsieur Reyer; Monsieur Andre; Ubaldo Piangi"
+    - role: "Replacement Performer"
+      name: "David Gaschen"
+      person_id: "pbp-davidgaschen"
+      character: "Jeweler; The Phantom of the Opera; Ubaldo Piangi"
+    - role: "Replacement Performer"
+      name: "Nathan Patrick Morgan"
+      person_id: "83940"
+      character: "Jeweler; Ubaldo Piangi"
+    - role: "Replacement Performer"
+      name: "Chris Huddleston"
+      person_id: "pbp-chrishuddleston"
+      character: "Joseph Buquet"
+    - role: "Replacement Performer"
+      name: "Joe Gustern"
+      person_id: "pbp-joegustern"
+      character: "Joseph Buquet"
+    - role: "Replacement Performer"
+      name: "Todd Horman"
+      person_id: "pbp-toddhorman"
+      character: "Joseph Buquet"
+    - role: "Replacement Performer"
+      name: "Kyle Barisich"
+      person_id: "pbp-kylebarisich"
+      character: "Joseph Buquet [at certain performances]; Joseph Buquet; Marksman [at certain performances]; Jeweler (\"Il Muto\") [at certain performances]; Hairdresser [at certain performances]; Monsieur Reyer [at certain performances]; Firechief; Monsieur Lefévre; Monsieur Lefèvre/Firechief [at certain performances]; Porter/Fireman; Passarino (\"Don Juan Triumphant\"); Jeweler (\"Il Muto\"); Hairdresser; Monsieur Reyer; Marksman; Swing; The Phantom of the Opera; Monsieur André; Raoul"
+    - role: "Replacement Performer"
+      name: "James Romick"
+      person_id: "pbp-jamesromick"
+      character: "Joseph Buquet; Auctioneer; Don Attilio; Firechief; Monsieur Lefèvre; Swing; Monsieur André; Monsieur Firmin; Raoul; The Phantom of the Opera"
+    - role: "Replacement Performer"
+      name: "Richard Warren Pugh"
+      person_id: "93244"
+      character: "Joseph Buquet; Monsieur Firmin"
+    - role: "Replacement Performer"
+      name: "David Michael Garry"
+      person_id: "22063"
+      character: "Joseph Buquet; Passarino; Auctioneer [at certain performances]; Don Attilio [at certain performances]; Auctioneer; Don Attilio; Swing; Monsieur Firmin; Raoul"
+    - role: "Replacement Performer"
+      name: "Patty Goble"
+      person_id: "87390"
+      character: "Madame Firmin"
+    - role: "Replacement Performer"
+      name: "Lindsay Roberts"
+      person_id: "pbp-lindsayroberts"
+      character: "Madame Firmin [at certain performances]; Confidante [at certain performances]; Wardrobe Mistress [at certain performances]; Confidante; Wardrobe Mistress; Page; Innkeeper's Wife; Madame Firmin; Swing"
+    - role: "Replacement Performer"
+      name: "Katie Travis"
+      person_id: "pbp-katietravis"
+      character: "Madame Firmin [at certain performances]; Madame Firmin; Princess"
+    - role: "Replacement Performer"
+      name: "Marni Raab"
+      person_id: "pbp-marniraab"
+      character: "Madame Firmin [at certain performances]; Page; Madame Firmin; Spanish Lady; Innkeeper's Wife; Swing; Christine Daaé"
+    - role: "Replacement Performer"
+      name: "Dawn Leigh Stone"
+      person_id: "pbp-dawnleighstone"
+      character: "Madame Firmin; Carlotta Guidicelli"
+    - role: "Replacement Performer"
+      name: "Melody Johnson"
+      person_id: "pbp-melodyjohnson"
+      character: "Madame Firmin; Carlotta Guidicelli"
+    - role: "Replacement Performer"
+      name: "Melody Rubie"
+      person_id: "pbp-melodyrubie"
+      character: "Madame Firmin; Carlotta Guidicelli"
+    - role: "Replacement Performer"
+      name: "Sarah Bakker"
+      person_id: "pbp-sarahbakker"
+      character: "Madame Firmin; Christine Daaé"
+    - role: "Replacement Performer"
+      name: "Kelly Jeanne Grant"
+      person_id: "63089"
+      character: "Madame Firmin; Innkeeper's Wife [at certain performances]; Princess [at certain performances]; Confidante [at certain performances]; Wardrobe Mistress [at certain performances]; Princess; Page; Madame Firmin [at certain performances]; Innkeeper's Wife; Confidante; Wardrobe Mistress; Spanish Lady; Swing; Madame Giry"
+    - role: "Replacement Performer"
+      name: "Heather Hill"
+      person_id: "44864"
+      character: "Madame Firmin; Innkeeper's Wife; Carlotta Guidicelli"
+    - role: "Replacement Performer"
+      name: "Susan Owen"
+      person_id: "pbp-susanowen"
+      character: "Madame Firmin; Page (\"Don Juan Triumphant\"); Princess; Christine Daaé"
+    - role: "Replacement Performer"
+      name: "Kris Koop"
+      person_id: "pbp-kriskoop"
+      character: "Madame Firmin; Page; Spanish Lady; Carlotta Guidicelli; Christine Daaé; Madame Giry"
+    - role: "Replacement Performer"
+      name: "Sara Jean Ford"
+      person_id: "98632"
+      character: "Madame Firmin; Princess; Swing; Christine Daaé"
+    - role: "Replacement Performer"
+      name: "Arlo Hill"
+      person_id: "pbp-arlohill"
+      character: "Marksman [at certain performances]; Jeweler [at certain performances]; Jeweler; Joseph Buquet; Marksman; Hairdresser; Monsieur Reyer; Porter/Fireman; Passarino; Swing"
+    - role: "Replacement Performer"
+      name: "David Cleveland"
+      person_id: "pbp-davidcleveland"
+      character: "Marksman; Porter"
+    - role: "Replacement Performer"
+      name: "John Schroeder"
+      person_id: "pbp-johnschroeder"
+      character: "Marksman; Raoul"
+    - role: "Replacement Performer"
+      name: "Michael Shawn Lewis"
+      person_id: "pbp-michaelshawnlewis"
+      character: "Marksman; Raoul"
+    - role: "Replacement Performer"
+      name: "Fred Rose"
+      person_id: "36619"
+      character: "Marksman; Swing"
+    - role: "Replacement Performer"
+      name: "Paul Adam Schaefer"
+      person_id: "pbp-pauladamschaefer"
+      character: "Marksman; The Phantom of the Opera; Raoul"
+    - role: "Replacement Performer"
+      name: "Richard Poole"
+      person_id: "93047"
+      character: "Monsieur Lefèvre; Firechief; Joseph Buquet [at certain performances]; Joseph Buquet; Hairdresser; Monsieur Reyer; Monsieur André"
+    - role: "Replacement Performer"
+      name: "Joseph DePietro"
+      person_id: "pbp-josephdepietro"
+      character: "Monsieur Reyer/Hairdresser [at certain performances]; Marksman; Hairdresser; Monsieur Reyer"
+    - role: "Replacement Performer"
+      name: "Thomas James O'Leary"
+      person_id: "pbp-thomasjamesoleary"
+      character: "Monsieur Reyer; Monsieur André"
+    - role: "Replacement Performer"
+      name: "Gary Barker"
+      person_id: "pbp-garybarker"
+      character: "Monsieur Reyer; Monsieur André; The Phantom of the Opera"
+    - role: "Replacement Performer"
+      name: "Jim Weitzer"
+      person_id: "55590"
+      character: "Monsieur Reyer; Porter/Fireman [at certain performances]; Firechief; Monsieur Lefèvre; Fireman; Porter; Auctioneer; Don Attilio; Auctioneer [at certain performances]; Don Attilio [at certain performances]; Marksman; Firechief [at certain performances]; Monsieur Lefévre [at certain performances]; Marksman [at certain performances]; Jeweler [at certain performances]; Passarino [at certain performances]; Passarino; Joseph Buquet [at certain performances]; Hairdresser; Hairdresser [at certain performances]; Monsieur Reyer [at certain performances]; Swing; Monsieur André; Raoul"
+    - role: "Replacement Performer"
+      name: "Rhonda Dillon"
+      person_id: "pbp-rhondadillon"
+      character: "Page"
+    - role: "Replacement Performer"
+      name: "Kristie Dale Sanders"
+      person_id: "64149"
+      character: "Page (\"Don Juan Triumphant\") [at certain performances]; Page (\"Don Juan Triumphant\"); Swing"
+    - role: "Replacement Performer"
+      name: "Emily Harvey"
+      person_id: "pbp-emilyharvey"
+      character: "Page [at certain performances]; Page; Swing; Madame Giry"
+    - role: "Replacement Performer"
+      name: "Elena Jeanne Batman"
+      person_id: "pbp-elenajeannebatman"
+      character: "Page; Carlotta Guidicelli"
+    - role: "Replacement Performer"
+      name: "Kanisha Marie Feliciano"
+      person_id: "pbp-kanishamariefeliciano"
+      character: "Page; Christine Daaé"
+    - role: "Replacement Performer"
+      name: "Patrice Pickering"
+      person_id: "86909"
+      character: "Page; Madame Giry"
+    - role: "Replacement Performer"
+      name: "Liz McCartney"
+      person_id: "68135"
+      character: "Page; Spanish Lady"
+    - role: "Replacement Performer"
+      name: "Jennifer Little"
+      person_id: "pbp-jenniferlittle"
+      character: "Page; Spanish Lady"
+    - role: "Replacement Performer"
+      name: "Marcy De Gonge"
+      person_id: "pbp-marcydegonge"
+      character: "Page; Spanish Lady; Carlotta Guidicelli"
+    - role: "Replacement Performer"
+      name: "Kimilee Bryant"
+      person_id: "63874"
+      character: "Page; Spanish Lady; Princess; Carlotta Guidicelli; Christine Daaé; Madame Giry"
+    - role: "Replacement Performer"
+      name: "Sharon Wheatley"
+      person_id: "99558"
+      character: "Page; Swing"
+    - role: "Replacement Performer"
+      name: "Scott Watanabe"
+      person_id: "99080"
+      character: "Passarino; Policeman"
+    - role: "Replacement Performer"
+      name: "Eric Anthony Lopez"
+      person_id: "pbp-ericanthonylopez"
+      character: "Passarino; Swing"
+    - role: "Replacement Performer"
+      name: "Jeremy Stolle"
+      person_id: "pbp-jeremystolle"
+      character: "Passarino; The Phantom of the Opera; Raoul; Ubaldo Piangi"
+    - role: "Replacement Performer"
+      name: "Stacey Robinson"
+      person_id: "pbp-staceyrobinson"
+      character: "Policeman"
+    - role: "Replacement Performer"
+      name: "Chris Georgetti"
+      person_id: "pbp-chrisgeorgetti"
+      character: "Porter; Fireman; Ubaldo Piangi"
+    - role: "Replacement Performer"
+      name: "Elizabeth Southard"
+      person_id: "pbp-elizabethsouthard"
+      character: "Princess"
+    - role: "Replacement Performer"
+      name: "Megan Starr-Levitt"
+      person_id: "pbp-meganstarrlevitt"
+      character: "Princess"
+    - role: "Replacement Performer"
+      name: "Susan Facer"
+      person_id: "pbp-susanfacer"
+      character: "Princess"
+    - role: "Replacement Performer"
+      name: "Virginia Croskery"
+      person_id: "pbp-virginiacroskery"
+      character: "Princess"
+    - role: "Replacement Performer"
+      name: "Kaley Ann Voorhees"
+      person_id: "61715"
+      character: "Princess; Christine Daaé"
+    - role: "Replacement Performer"
+      name: "Raissa Katona+Bennett"
+      person_id: "90979"
+      character: "Princess; Christine Daaé"
+    - role: "Replacement Performer"
+      name: "Rebecca Pitcher"
+      person_id: "91887"
+      character: "Princess; Christine Daaé"
+    - role: "Replacement Performer"
+      name: "Elizabeth Welch"
+      person_id: "pbp-elizabethwelch"
+      character: "Princess; Christine Daaé"
+    - role: "Replacement Performer"
+      name: "Julie Hanson"
+      person_id: "pbp-juliehanson"
+      character: "Princess; Christine Daaé"
+    - role: "Replacement Performer"
+      name: "Marie Danvers"
+      person_id: "pbp-mariedanvers"
+      character: "Princess; Swing; Christine Daaé"
+    - role: "Replacement Performer"
+      name: "David Loring"
+      person_id: "22006"
+      character: "Slave Master"
+    - role: "Replacement Performer"
+      name: "John J Todd"
+      person_id: "57820"
+      character: "Slave Master"
+    - role: "Replacement Performer"
+      name: "Nicholas Cunningham"
+      person_id: "84550"
+      character: "Slave Master [at certain performances]; Slave Master; Solo Dancer; Slave Master; Solo Dancer"
+    - role: "Replacement Performer"
+      name: "Saverio Pescucci"
+      person_id: "pbp-saveriopescucci"
+      character: "Slave Master [at certain performances]; Solo Dancer [at certain performances]; Solo Dancer; Slave Master"
+    - role: "Replacement Performer"
+      name: "Eric Otte"
+      person_id: "31220"
+      character: "Slave Master; Raoul"
+    - role: "Replacement Performer"
+      name: "David A. Scamardo"
+      person_id: "pbp-davidascamardo"
+      character: "Slave Master; Solo Dancer"
+    - role: "Replacement Performer"
+      name: "Matthew Prescott"
+      person_id: "pbp-matthewprescott"
+      character: "Slave Master; Solo Dancer"
+    - role: "Replacement Performer"
+      name: "Dustin Layton"
+      person_id: "25954"
+      character: "Slave Master; Solo Dancer; Slave Master; Solo Dancer"
+    - role: "Replacement Performer"
+      name: "Daniel Rychlec"
+      person_id: "pbp-danielrychlec"
+      character: "Slave Master; Solo Dancer; Slave Master; Solo Dancer"
+    - role: "Replacement Performer"
+      name: "Harlan Bengel"
+      person_id: "pbp-harlanbengel"
+      character: "Slave Master; Solo Dancer; Slave Master; Solo Dancer"
+    - role: "Replacement Performer"
+      name: "Cornel Crabtree"
+      person_id: "pbp-cornelcrabtree"
+      character: "Solo Dancer"
+    - role: "Replacement Performer"
+      name: "Richard Toda"
+      person_id: "pbp-richardtoda"
+      character: "Solo Dancer"
+    - role: "Replacement Performer"
+      name: "Shaun R. Parry"
+      person_id: "pbp-shaunrparry"
+      character: "Solo Dancer"
+    - role: "Replacement Performer"
+      name: "Paul B. Sadler Jr."
+      person_id: "pbp-paulbsadlerjr"
+      character: "Solo Dancer; Ballet Swing; Slave Master"
+    - role: "Replacement Performer"
+      name: "Eric Otto"
+      person_id: "31221"
+      character: "Solo Dancer; Slave Master"
+    - role: "Replacement Performer"
+      name: "Tanner Myles Huseman"
+      person_id: "pbp-tannermyleshuseman"
+      character: "Solo Dancer; Slave Master [at certain performances]; Solo Dancer [at certain performances]; Slave Master"
+    - role: "Replacement Performer"
+      name: "James Zander"
+      person_id: "pbp-jameszander"
+      character: "Solo Dancer; Slave Master; Flunky; Slave Master; Solo Dancer"
+    - role: "Replacement Performer"
+      name: "Anton Harrison LaMon"
+      person_id: "pbp-antonharrisonlamon"
+      character: "Solo Dancer; Slave Master; Slave Master"
+    - role: "Replacement Performer"
+      name: "Raymond Pinto"
+      person_id: "pbp-raymondpinto"
+      character: "Solo Dancer; Slave Master; Slave Master [at certain performances]"
+    - role: "Replacement Performer"
+      name: "Darius Crenshaw"
+      person_id: "21276"
+      character: "Solo Dancer; Slave Master; Slave Master; Solo Dancer"
+    - role: "Replacement Performer"
+      name: "Sean A Carmon"
+      person_id: "99109"
+      character: "Solo Dancer; Slave Master; Solo Dancer"
+    - role: "Replacement Performer"
+      name: "Mykal D. Laury, II"
+      person_id: "pbp-mykaldlauryii"
+      character: "Solo Dancer; Slave Master; Solo Dancer"
+    - role: "Replacement Performer"
+      name: "Sean Rollofson"
+      person_id: "pbp-seanrollofson"
+      character: "Solo Dancer; Slave Master; Solo Dancer [at certain performances]"
+    - role: "Replacement Performer"
+      name: "Justin Peck"
+      person_id: "61592"
+      character: "Solo Dancer; Solo Dancer [at certain performances]; Slave Master [at certain performances]; Slave Master; Slave Master; Solo Dancer"
+    - role: "Replacement Performer"
+      name: "Kfir"
+      person_id: "pbp-kfir"
+      character: "Solo Dancer; Solo Dancer [at certain performances]; Slave Master [at certain performances]; Slave Master; Slave Master; Solo Dancer"
+    - role: "Replacement Performer"
+      name: "Diane Jennings"
+      person_id: "pbp-dianejennings"
+      character: "Spanish Lady; Carlotta Guidicelli"
+    - role: "Replacement Performer"
+      name: "Lynne Abeles"
+      person_id: "pbp-lynneabeles"
+      character: "Spanish Lady; Carlotta Guidicelli"
+    - role: "Replacement Performer"
+      name: "Rachel Anne Moore"
+      person_id: "pbp-rachelannemoore"
+      character: "Spanish Lady; Carlotta Guidicelli"
+    - role: "Replacement Performer"
+      name: "Trista Moldovan"
+      person_id: "pbp-tristamoldovan"
+      character: "Spanish Lady; Confidante; Wardrobe Mistress; Madame Firmin; Innkeeper's Wife; Page [at certain performances]; Page; Spanish Lady [at certain performances]; Swing; Carlotta Giudicelli"
+    - role: "Replacement Performer"
+      name: "Melanie Field"
+      person_id: "78039"
+      character: "Spanish Lady; Page"
+    - role: "Replacement Performer"
+      name: "Rebecca Robbins"
+      person_id: "91891"
+      character: "Spanish Lady; Spanish Lady [at certain performances]; Innkeeper's Wife; Princess; Page; Page [at certain performances]; Madame Firmin; Confidante; Wardrobe Mistress; Swing"
+    - role: "Replacement Performer"
+      name: "Sally Williams"
+      person_id: "98003"
+      character: "Spanish Lady; Swing; Madame Giry"
+    - role: "Replacement Performer"
+      name: "Brad Little"
+      person_id: "12575"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "DB Bonds"
+      person_id: "20386"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "John Dewar"
+      person_id: "57268"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Louise Edeiken"
+      person_id: "69428"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Michael Gerhart"
+      person_id: "78692"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Michael McCoy"
+      person_id: "78960"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Amick Byram"
+      person_id: "pbp-amickbyram"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Brian Noonan"
+      person_id: "pbp-briannoonan"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Gary Mauer"
+      person_id: "pbp-garymauer"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Grant Norman"
+      person_id: "pbp-grantnorman"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Matthew R. Jones"
+      person_id: "pbp-matthewrjones"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Sarah Anne Lewis"
+      person_id: "pbp-sarahannelewis"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Suzanne Ishee"
+      person_id: "102346"
+      character: "Swing; Carlotta Guidicelli; Madame Giry"
+    - role: "Replacement Performer"
+      name: "Linda Poser"
+      person_id: "67807"
+      character: "Swing; Madame Giry"
+    - role: "Replacement Performer"
+      name: "Paul Laureano"
+      person_id: "87775"
+      character: "Swing; Monsieur Firmin"
+    - role: "Replacement Performer"
+      name: "Keith Buterbaugh"
+      person_id: "62964"
+      character: "Swing; Raoul"
+    - role: "Replacement Performer"
+      name: "Ray Gabbard"
+      person_id: "pbp-raygabbard"
+      character: "Swing; Raoul"
+    - role: "Replacement Performer"
+      name: "Emily Adonna"
+      person_id: "pbp-emilyadonna"
+      character: "The Ballet Chorus of the Opéra Populaire"
+    - role: "Replacement Performer"
+      name: "Jessy Hendrickson"
+      person_id: "pbp-jessyhendrickson"
+      character: "The Ballet Chorus of the Opéra Populaire; Ballet Swing"
+    - role: "Replacement Performer"
+      name: "John Cudia"
+      person_id: "pbp-johncudia"
+      character: "The Phantom of the Opera"
+    - role: "Replacement Performer"
+      name: "Tim Martin Gleason"
+      person_id: "pbp-timmartingleason"
+      character: "The Phantom of the Opera"
+    - role: "Replacement Performer"
+      name: "Michele McConnell"
+      person_id: "pbp-michelemcconnell"
+      character: "Wardrobe Mistress/Confidante (\"Il Muto\"); Carlotta Guidicelli"
+    - role: "Replacement Performer"
+      name: "Satomi Hofmann"
+      person_id: "98859"
+      character: "Wardrobe Mistress; Confidante; Spanish Lady (\"Don Juan Triumphant\"); Page; Carlotta Guidicelli; Madame Giry"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1988-01-10"
@@ -9342,7 +12057,7 @@ awards:
     result: "won"
     recipient: "Maria Björnson"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-mariabjornson"
     productions:
       - "The Phantom of the Opera"
     production_ids:
@@ -9417,7 +12132,7 @@ awards:
     result: "won"
     recipient: "Maria Björnson"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-mariabjornson"
     productions:
       - "The Phantom of the Opera"
     production_ids:
@@ -9430,11 +12145,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No closing date recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -9460,7 +12173,7 @@ sources:
 
 # The Phantom of the Opera
 
-*Original musical · opened 26 January 1988 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 26 January 1988 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -9474,12 +12187,13 @@ The Phantom of the Opera is the longest running show in Broadway history, and ce
 | --- | --- |
 | Opened | 1988-01-26 |
 | Previewed from | 1988-01-09 |
-| Closed | open-ended |
-| Performances | unknown |
+| Previews | unknown |
+| Closed | 2023-04-16 |
+| Performances | 13,981 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -9500,18 +12214,26 @@ No pre-Broadway engagement recorded.
 | Carlotta Guidicelli | Judy Kaye |
 | Christine Daaé | Patti Cohenour |
 | Christine Daaé | Sarah Brightman |
+| Christine Daaé [at certain performances] | Patti Cohenour |
 | Confidante | Mary Leigh Stahl |
+| Confidante; Wardrobe Mistress | Mary Leigh Stahl |
+| Don Attilio; Passarino | George Lee Andrews |
 | Fireman | William Scott Brown |
+| Fireman; Porter | William Scott Brown |
 | Flunky | Barry McNabb |
+| Flunky; Stagehand | Barry McNabb |
 | Innkeeper's Wife | Jan Horvath |
 | Joseph Buquet | Philip Steele |
 | Madame Firmin | Beth McVey |
 | Madame Giry | Leila Martin |
 | Marksman | Jeff Keller |
+| Marksman; Porter | Jeff Keller |
 | Meg Giry | Elisa Heinsohn |
 | Meg Giry | Kara Klein |
 | Monsieur André | Cris Groenendaal |
 | Monsieur Firmin | Nicholas Wyman |
+| Monsieur Firmin | Nick Wyman |
+| Monsieur Lefèvre | Kenneth H Waller |
 | Monsieur Lefévre | Kenneth H Waller |
 | Monsieur Reyer | Peter Kevoian |
 | Page | Candace Rogers Adler |
@@ -9525,19 +12247,438 @@ No pre-Broadway engagement recorded.
 | Slave Master | Luis Perez |
 | The Phantom | Michael Crawford |
 | The Phantom | Peter Joback |
+| The Phantom of the Opera | Michael Crawford |
 | Ubaldo Piangi | David Romano |
+| Unnamed role | Sierra Boggess |
+| Unnamed role | Steve Barton |
+| Unnamed role | Ted Keegan |
+| Unnamed role | Timothy Nolen |
+| Unnamed role | Tracy Shayne |
+| Unnamed role | Brad Little |
+| Unnamed role | Bradley Dean |
+| Unnamed role | Bruce Winant |
+| Unnamed role | Catherine Ulissey |
+| Unnamed role | Craig Bennett |
+| Unnamed role | Cris Groenendaal |
+| Unnamed role | Cristin J Hubbard |
+| Unnamed role | Dale Kristien |
+| Unnamed role | David Cryer |
+| Unnamed role | Davis Gaines |
+| Unnamed role | Deanna Doyle |
+| Unnamed role | Elizabeth Loyacano |
+| Unnamed role | Ellen Harvey |
+| Unnamed role | Ali Ewoldt |
+| Unnamed role | Erica Wong |
+| Unnamed role | Erick Buckley |
+| Unnamed role | Evan Harrington |
+| Unnamed role | Frank Mastrone |
+| Unnamed role | Geoff Packard |
+| Unnamed role | George Lee Andrews |
+| Unnamed role | Geralyn Del Corso |
+| Unnamed role | Greg Mills |
+| Unnamed role | Heather McFadden |
+| Unnamed role | Aaron Galligan Stierle |
+| Unnamed role | Howard McGillin |
+| Unnamed role | Hugh Panaro |
+| Unnamed role | James Barbour |
+| Unnamed role | Janinah Burnett |
+| Unnamed role | Jason Forbach |
+| Unnamed role | Jay Armstrong Johnson |
+| Unnamed role | Jeff Keller |
+| Unnamed role | Jim Weitzer |
+| Unnamed role | John Easterlin |
+| Unnamed role | John Riddle |
+| Unnamed role | Anne Runolfsson |
+| Unnamed role | Jordan Donica |
+| Unnamed role | Kaley Ann Voorhees |
+| Unnamed role | Kara Klein |
+| Unnamed role | Karen Culliver |
+| Unnamed role | Katharine Buffaloe |
+| Unnamed role | Keith Buterbaugh |
+| Unnamed role | Kevin Gray |
+| Unnamed role | Kevin Ligon |
+| Unnamed role | Kimilee Bryant |
+| Unnamed role | Laird Mackintosh |
+| Unnamed role | Laurie Gayle Stephenson |
+| Unnamed role | Leila Martin |
+| Unnamed role | Linda Balgord |
+| Unnamed role | Lisa Vroman |
+| Unnamed role | Liz McCartney |
+| Unnamed role | Marcus Lovett |
+| Unnamed role | Marilyn Caskey |
+| Unnamed role | Mark Jacoby |
+| Unnamed role | Mary D'Arcy |
+| Unnamed role | Nancy Hess |
+| Unnamed role | Nehal Joshi |
+| Unnamed role | Norm Lewis |
+| Unnamed role | Patricia Phillips |
+| Unnamed role | Patti Cohenour |
+| Unnamed role | Paul Harman |
+| Unnamed role | Peter Joback |
+| Unnamed role | Ben Crawford |
+| Unnamed role | Rebecca Eichenberger |
+| Unnamed role | Rebecca Judd |
+| Unnamed role | Rebecca Luker |
+| Unnamed role | Rebecca Pitcher |
+| Unnamed role | Richard Poole |
+| Unnamed role | Ryan Silverman |
+| Unnamed role | Sally Williams |
+| Unnamed role | Samantha Hill |
+| Unnamed role | Sara Esty |
+| Unnamed role | Sara Jean Ford |
+| Unnamed role | Sarah Pfisterer |
+| Unnamed role | Satomi Hofmann |
+| Unnamed role | Sean MacLaughlin |
+| Unnamed role | Adrienne McEwen |
+| Unnamed role | Carlton Moe |
+| Unnamed role | Chris Georgetti |
+| Unnamed role | Christian Šebek |
+| Unnamed role | Ciaran Sheehan |
+| Unnamed role | David Gaschen |
+| Unnamed role | David Huneryager |
+| Unnamed role | Elena Jeanne Batman |
+| Unnamed role | Elizabeth Welch |
+| Unnamed role | Emilie Kouatchou |
+| Unnamed role | Eryn LeCroy |
+| Unnamed role | Frederic Heringes |
+| Unnamed role | Gary Mauer |
+| Unnamed role | Gary Rideout |
+| Unnamed role | Geena Jeffries |
+| Unnamed role | James Romick |
+| Unnamed role | Jennifer Hope Wills |
+| Unnamed role | Jeremy Landon Hays |
+| Unnamed role | Jessica Bishop |
+| Unnamed role | Joelle Gates |
+| Unnamed role | John Cudia |
+| Unnamed role | John Horton Murray |
+| Unnamed role | John Kuether |
+| Unnamed role | John MacMaster |
+| Unnamed role | Julia Udine |
+| Unnamed role | Julie Hanson |
+| Unnamed role | Julie Schmidt |
+| Unnamed role | Kanisha Marie Feliciano |
+| Unnamed role | Kelly Ellenwood |
+| Unnamed role | Kelly Loughran |
+| Unnamed role | Kelsey Connolly |
+| Unnamed role | Kristina Marie Guiget |
+| Unnamed role | Kyle Barisich |
+| Unnamed role | Larry Wayne Morbitt |
+| Unnamed role | Lawrence Anderson |
+| Unnamed role | Leigh Munro |
+| Unnamed role | Luann Aronson |
+| Unnamed role | Maree Johnson |
+| Unnamed role | Marie Danvers |
+| Unnamed role | Marni Raab |
+| Unnamed role | Mary Michael Patterson |
+| Unnamed role | Meghan Picerno |
+| Unnamed role | Michael Shawn Lewis |
+| Unnamed role | Michele McConnell |
+| Unnamed role | Nicolas F. Saverine |
+| Unnamed role | Patricia Hurd |
+| Unnamed role | Patrick Jones |
+| Unnamed role | Paul Adam Schaefer |
+| Unnamed role | Polly Baird |
+| Unnamed role | Rachel Eskenazi-Gold |
+| Unnamed role | Rachel Zatcoff |
+| Unnamed role | Raquel Suarez Groen |
+| Unnamed role | Rodney Ingram |
+| Unnamed role | Roland Rusinek |
+| Unnamed role | Sandra Joseph |
+| Unnamed role | Sarah Bakker |
+| Unnamed role | Scott Mikita |
+| Unnamed role | Stephen Tewksbury |
+| Unnamed role | Susan Owen |
+| Unnamed role | Tener Brown |
+| Unnamed role | Teri Bibb |
+| Unnamed role | Thomas James O'Leary |
+| Unnamed role | Tim Jerome |
+| Unnamed role | Tim Martin Gleason |
+| Unnamed role | Trista Moldovan |
 | Wardrobe Mistress | Satomi Hofmann |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ballet Swing | Denny Berry | Understudy/Swing |
+| Carlotta Guidicelli | Beth McVey | Understudy/Swing |
+| Carlotta Guidicelli | Jan Horvath | Understudy/Swing |
+| Christine Daaé | Rebecca Luker | Understudy/Swing |
+| Madame Giry | Mary Leigh Stahl | Understudy/Swing |
+| Madame Giry | Olga Talyn | Understudy/Swing |
+| Meg Giry | Catherine Ulissey | Understudy/Swing |
+| Meg Giry | Dodie Pettit | Understudy/Swing |
+| Monsieur André; Monsieur Firmin | George Lee Andrews | Understudy/Swing |
+| Monsieur André; Monsieur Firmin | Peter Kevoian | Understudy/Swing |
+| Raoul | Cris Groenendaal | Understudy/Swing |
+| Slave Master; Solo Dancer | Barry McNabb | Understudy/Swing |
+| Swing | Alba Quezada | Understudy/Swing |
+| Swing | Frank Mastrone | Understudy/Swing |
+| The Phantom of the Opera | Jeff Keller | Understudy/Swing |
+| Ubaldo Piangi | William Scott Brown | Understudy/Swing |
+| Ubaldo Piangi | Richard Warren Pugh | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Auctioneer [at certain performances]; Joseph Buquet [at certain performances]; Passarino; Jeweler; Jeweler [at certain performances]; Marksman [at certain performances]; Hairdresser [at certain performances]; Monsieur Reyer [at certain performances]; Passarino [at certain performances]; Marksman; Fireman; Hairdresser; Monsieur Reyer; Swing; Raoul | Bronson Norris Murphy | Replacement Performer |
+| Auctioneer [at certain performances]; Joseph Buquet; Monsieur Lefévre/Firechief [at certain performances]; Joseph Buquet [at certain performances]; Jeweler [at certain performances]; Marksman [at certain performances]; Monsieur Reyer/Hairdresser [at certain performances]; Passarino [at certain performances]; Hairdresser; Monsieur Reyer; Swing; The Phantom of the Opera; Monsieur André; Raoul | Greg Mills | Replacement Performer |
+| Auctioneer; Don Attilio; Monsieur Firmin | Justin Lee Miller | Replacement Performer |
+| Auctioneer; Don Attilio; Passarino; Monsieur Firmin | John Kuether | Replacement Performer |
+| Auctioneer; Marksman [at certain performances]; Firechief [at certain performances]; Monsieur Lefévre [at certain performances]; Auctioneer [at certain performances]; Don Attilio [at certain performances]; Don Attilio; Fireman; Porter; Marksman; Jeweler; Passarino; Monsieur Reyer/Hairdresser ("Il Muto"); Swing; Monsieur Firmin; Raoul | Carrington Vilmont | Replacement Performer |
+| Auctioneer; Passarino; Raoul; The Phantom of the Opera | Jason Mills | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Charlene Gehm | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Dana Stackpole | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Geralyn Del Corso | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Heather McFadden | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Anita Intrieri | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Joan Tsao | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Ashlee Dupre | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Nina Goldman | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Alina Hernandez | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Anjelica Bette Fellini | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Annemarie Lucania | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Aubrey Morgan | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Ayaka Kamei | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Careen Hobart | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Christine Spizzo | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Claire van Bever | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Courtney Combs | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Deanne Albert | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Dianna Warren | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Elizabeth Nackley | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Emily Addona | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Erin Brooke Burton | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Gianna Loungway | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Giselle O. Alvarez | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Jessica Radetsky | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Jolina Javier | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Kitty Skillman Hilsabeck | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Laura Martin | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Leslie Judge | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Mabel Modrono | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Maria Phegan | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Marisa Cerveris | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Natasha MacAller | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Susannah Israel | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Susan Russell | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Tania Philip | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Tener Brown | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Victoria Born | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Wendi Lees Smart | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire | Xiaoxiao Cao | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire; Ballet Swing | Harriet Clark | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire; Ballet Swing | Laurie LeBlance | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire; Ballet Swing | Susan Gladstone | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire; Ballet Swing; Meg Giry | Deanna Doyle | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire; Ballet Swing; Meg Giry | Carly Blake Sebouhian | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire; Ballet Swing; Meg Giry | Courtney Kristen Liu | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire; Ballet Swing; Meg Giry | Dara Adler | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire; Ballet Swing; Meg Giry | Jessica Bishop | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire; Ballet Swing; Meg Giry | Joelle Gates | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire; Ballet Swing; Meg Giry | Polly Baird | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire; Meg Giry | Erica Wong | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire; Meg Giry | Amanda Edge | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire; Meg Giry | Kara Klein | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire; Meg Giry | Katherine Wray | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire; Meg Giry | Paloma Garcia Lee | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire; Meg Giry | Cherylyn Jones | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire; Meg Giry | Diana Gonzalez | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire; Meg Giry | Kate Solmssen | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire; Meg Giry | Kelly Loughran | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire; Meg Giry | Sabra Lewis | Replacement Performer |
+| Ballet Chorus of the Opéra Populaire; Meg Giry | Teresa DeRose | Replacement Performer |
+| Ballet Swing | Laurie V Langdon | Replacement Performer |
+| Ballet Swing; Meg Giry | Lori MacPherson | Replacement Performer |
+| Christine Daaé | Jan Horvath | Replacement Performer |
+| Christine Daaé | Laurie Gayle Stephenson | Replacement Performer |
+| Christine Daaé | Julia Udine | Replacement Performer |
+| Confidante [at certain performances]; Wardrobe Mistress [at certain performances]; Confidante; Wardrobe Mistress; Spanish Lady; Page; Madame Firmin; Princess; Innkeeper's Wife; Swing; Madame Giry | Katharine Heaton | Replacement Performer |
+| Confidante [at certain performances]; Wardrobe Mistress [at certain performances]; Page; Madame Firmin; Princess; Innkeeper's Wife ("Don juan Triumphant"); Confidante; Wardrobe Mistress; Swing; Carlotta Guidicelli; Madame Giry | Julie Schmidt | Replacement Performer |
+| Confidante; Innkeeper's Wife | Cristin J Hubbard | Replacement Performer |
+| Confidante; Madame Firmin [at certain performances]; Spanish Lady; Confidante; Wardrobe Mistress; Page [at certain performances]; Innkeeper's Wife; Madame Firmin; Princess; Page; Swing | Gina Lamparella | Replacement Performer |
+| Confidante; Spanish Lady; Wardrobe Mistress | Diane Ketchie | Replacement Performer |
+| Confidante; Wardrobe Mistress | Katie Banks | Replacement Performer |
+| Confidante; Wardrobe Mistress | Rayanne Gonzales | Replacement Performer |
+| Confidante; Wardrobe Mistress | Tregoney Shepherd | Replacement Performer |
+| Confidante; Wardrobe Mistress; Swing | Leslie Giammanco | Replacement Performer |
+| Don Attilio | Craig A. Benham | Replacement Performer |
+| Don Attilio; Firechief; Monsieur Lefèvre; Monsieur Firmin | Kenneth Kantor | Replacement Performer |
+| Don Attilio; Monsieur Firmin | Gregory Emanuel Rahming | Replacement Performer |
+| Don Attilio; Passarino; Monsieur Firmin | Peter Atherton | Replacement Performer |
+| Don Attilio; Passarino; Policeman | Thomas Sandri | Replacement Performer |
+| Don Attilio; Passarino; Swing | DC Anderson | Replacement Performer |
+| Firechief | Paul Harman | Replacement Performer |
+| Firechief; Monsieur Lefèvre; Fireman; Porter; Joseph Buquet; Swing; Monsieur André; Monsieur Firmin; Ubaldo Piangi; The Phantom of the Opera | Stephen Tewksbury | Replacement Performer |
+| Firechief; Monsieur Lefèvre; Monsieur Firmin | Tim Jerome | Replacement Performer |
+| Firechief; Monsieur Lefèvre; Monsieur Lefèvre/Firechief [at certain performances]; The Phantom of the Opera | Laird Mackintosh | Replacement Performer |
+| Firechief; Monsieur Lefèvre; Monsieur Reyer/Hairdresser [at certain performances]; Marksman [at certain performances]; Firechief; Passarino [at certain performances]; Auctioneer [at certain performances]; Don Attilio [at certain performances]; Jeweler [at certain performances]; Monsieur Lefèvre/Firechief [at certain performances]; Auctioneer; Don Attilio; Joseph Buquet; Fireman; Porter; Joseph Buquet [at certain performances]; Marksman; Passarino; Swing; Monsieur Firmin; Monsieur André | Scott Mikita | Replacement Performer |
+| Fireman; Marksman; Porter; Swing | Stephen R Buntrock | Replacement Performer |
+| Fireman; Marksman; Porter; Ubaldo Piangi | Maurizio Corbino | Replacement Performer |
+| Fireman; Monsieur Lefèvre | John Jellison | Replacement Performer |
+| Fireman; Porter; Passarino [at certain performances]; Fireman [at certain performances]; Porter [at certain performances]; Jeweler [at certain performances]; Marksman; Marksman [at certain performances]; Jeweler; Passarino; Hairdresser; Monsieur Reyer; Swing; Raoul | Jason Forbach | Replacement Performer |
+| Fireman; Porter; Passarino [at certain performances]; Passarino; Jeweler (Il Muto); Hairdresser; Monsieur Reyer; Ubaldo Piangi; Monsieur André; Raoul; The Phantom of the Opera | Peter Lockyer | Replacement Performer |
+| Fireman; Porter; Ubaldo Piangi | Chris Bohannon | Replacement Performer |
+| Fireman; Porter; Ubaldo Piangi | Jimmy Smagula | Replacement Performer |
+| Fireman; Porter; Ubaldo Piangi | John Wasiniak | Replacement Performer |
+| Fireman; Porter; Ubaldo Piangi | Andrew Drost | Replacement Performer |
+| Fireman; Porter; Ubaldo Piangi | Torrance Blaisdell | Replacement Performer |
+| Fireman; Porter; Ubaldo Piangi | Victor Ryan Robertson | Replacement Performer |
+| Fireman; Raoul | Aaron Lazar | Replacement Performer |
+| Flunky; Slave Master; Solo Dancer; Stagehand; Slave Master; Solo Dancer | Jack Hayes | Replacement Performer |
+| Flunky; Slave Master; Stagehand | Wesley Robinson | Replacement Performer |
+| Flunky; Solo Dancer; Slave Master | Thomas Terry | Replacement Performer |
+| Flunky; Stagehand | Gary Giffune | Replacement Performer |
+| Flunky; Stagehand; Slave Master; Solo Dancer | Jeff Siebert | Replacement Performer |
+| Hairdresser | Michael Lackley | Replacement Performer |
+| Hairdresser; Marksman; Porter; Raoul | Gary Lindemann | Replacement Performer |
+| Hairdresser; Monsieur Reyer; Joseph Buquet | Jacob Keith Watson | Replacement Performer |
+| Hairdresser; Monsieur Reyer; Raoul | Geoff Packard | Replacement Performer |
+| Hairdresser; Monsieur Reyer; Swing | Michael Babin | Replacement Performer |
+| Innkeeper's Wife | Wysandria Woolsey | Replacement Performer |
+| Innkeeper's Wife | Alba Quezada | Replacement Performer |
+| Innkeeper's Wife | Johanna Wiseman | Replacement Performer |
+| Innkeeper's Wife | Lorian Stein | Replacement Performer |
+| Innkeeper's Wife; Carlotta Guidicelli | Janinah Burnett | Replacement Performer |
+| Innkeeper's Wife; Carlotta Guidicelli | Rebecca Eichenberger | Replacement Performer |
+| Innkeeper's Wife; Carlotta Guidicelli | Teresa Eldh | Replacement Performer |
+| Innkeeper's Wife; Madame Giry; Madame Giry | Mary Illes | Replacement Performer |
+| Innkeeper's Wife; Princess; Madame Firmin [at certain performances]; Confidante [at certain performances]; Wardrobe Mistress [at certain performances]; Confidante; Wardrobe Mistress; Swing; Carlotta Guidicelli; Madame Giry | Janet Saia | Replacement Performer |
+| Innkeeper's Wife; Spanish Lady [at certain performances]; Spanish Lady; Swing; Carlotta Guidicelli | Amy Justman | Replacement Performer |
+| Innkeeper's Wife; Spanish Lady; Carlotta Guidicelli | Wren Marie Harrington | Replacement Performer |
+| Innkeeper's Wife; Spanish Lady; Madame Firmin [at certain performances]; Madame Firmin; Confidante; Wardrobe Mistress; Swing; Carlotta Guidicelli | Patricia Phillips | Replacement Performer |
+| Jeweler; Fireman; Porter; Jeweler [at certain performances]; Passarino [at certain performances]; Passarino; Auctioneer; Hairdresser; Monsieur Reyer; Swing; The Phantom of the Opera; Monsieur André; Ubaldo Piangi | Ted Keegan | Replacement Performer |
+| Jeweler; Jeweler [at certain performances]; Monsieur Reyer/Hairdresser [at certain performances]; Hairdresser; Monsieur Reyer; Swing | Tug Watson | Replacement Performer |
+| Jeweler; Monsieur Reyer; Monsieur Andre; Ubaldo Piangi | Frank Mastrone | Replacement Performer |
+| Jeweler; The Phantom of the Opera; Ubaldo Piangi | David Gaschen | Replacement Performer |
+| Jeweler; Ubaldo Piangi | Nathan Patrick Morgan | Replacement Performer |
+| Joseph Buquet | Chris Huddleston | Replacement Performer |
+| Joseph Buquet | Joe Gustern | Replacement Performer |
+| Joseph Buquet | Todd Horman | Replacement Performer |
+| Joseph Buquet [at certain performances]; Joseph Buquet; Marksman [at certain performances]; Jeweler ("Il Muto") [at certain performances]; Hairdresser [at certain performances]; Monsieur Reyer [at certain performances]; Firechief; Monsieur Lefévre; Monsieur Lefèvre/Firechief [at certain performances]; Porter/Fireman; Passarino ("Don Juan Triumphant"); Jeweler ("Il Muto"); Hairdresser; Monsieur Reyer; Marksman; Swing; The Phantom of the Opera; Monsieur André; Raoul | Kyle Barisich | Replacement Performer |
+| Joseph Buquet; Auctioneer; Don Attilio; Firechief; Monsieur Lefèvre; Swing; Monsieur André; Monsieur Firmin; Raoul; The Phantom of the Opera | James Romick | Replacement Performer |
+| Joseph Buquet; Monsieur Firmin | Richard Warren Pugh | Replacement Performer |
+| Joseph Buquet; Passarino; Auctioneer [at certain performances]; Don Attilio [at certain performances]; Auctioneer; Don Attilio; Swing; Monsieur Firmin; Raoul | David Michael Garry | Replacement Performer |
+| Madame Firmin | Patty Goble | Replacement Performer |
+| Madame Firmin [at certain performances]; Confidante [at certain performances]; Wardrobe Mistress [at certain performances]; Confidante; Wardrobe Mistress; Page; Innkeeper's Wife; Madame Firmin; Swing | Lindsay Roberts | Replacement Performer |
+| Madame Firmin [at certain performances]; Madame Firmin; Princess | Katie Travis | Replacement Performer |
+| Madame Firmin [at certain performances]; Page; Madame Firmin; Spanish Lady; Innkeeper's Wife; Swing; Christine Daaé | Marni Raab | Replacement Performer |
+| Madame Firmin; Carlotta Guidicelli | Dawn Leigh Stone | Replacement Performer |
+| Madame Firmin; Carlotta Guidicelli | Melody Johnson | Replacement Performer |
+| Madame Firmin; Carlotta Guidicelli | Melody Rubie | Replacement Performer |
+| Madame Firmin; Christine Daaé | Sarah Bakker | Replacement Performer |
+| Madame Firmin; Innkeeper's Wife [at certain performances]; Princess [at certain performances]; Confidante [at certain performances]; Wardrobe Mistress [at certain performances]; Princess; Page; Madame Firmin [at certain performances]; Innkeeper's Wife; Confidante; Wardrobe Mistress; Spanish Lady; Swing; Madame Giry | Kelly Jeanne Grant | Replacement Performer |
+| Madame Firmin; Innkeeper's Wife; Carlotta Guidicelli | Heather Hill | Replacement Performer |
+| Madame Firmin; Page ("Don Juan Triumphant"); Princess; Christine Daaé | Susan Owen | Replacement Performer |
+| Madame Firmin; Page; Spanish Lady; Carlotta Guidicelli; Christine Daaé; Madame Giry | Kris Koop | Replacement Performer |
+| Madame Firmin; Princess; Swing; Christine Daaé | Sara Jean Ford | Replacement Performer |
+| Marksman [at certain performances]; Jeweler [at certain performances]; Jeweler; Joseph Buquet; Marksman; Hairdresser; Monsieur Reyer; Porter/Fireman; Passarino; Swing | Arlo Hill | Replacement Performer |
+| Marksman; Porter | David Cleveland | Replacement Performer |
+| Marksman; Raoul | John Schroeder | Replacement Performer |
+| Marksman; Raoul | Michael Shawn Lewis | Replacement Performer |
+| Marksman; Swing | Fred Rose | Replacement Performer |
+| Marksman; The Phantom of the Opera; Raoul | Paul Adam Schaefer | Replacement Performer |
+| Monsieur Lefèvre; Firechief; Joseph Buquet [at certain performances]; Joseph Buquet; Hairdresser; Monsieur Reyer; Monsieur André | Richard Poole | Replacement Performer |
+| Monsieur Reyer/Hairdresser [at certain performances]; Marksman; Hairdresser; Monsieur Reyer | Joseph DePietro | Replacement Performer |
+| Monsieur Reyer; Monsieur André | Thomas James O'Leary | Replacement Performer |
+| Monsieur Reyer; Monsieur André; The Phantom of the Opera | Gary Barker | Replacement Performer |
+| Monsieur Reyer; Porter/Fireman [at certain performances]; Firechief; Monsieur Lefèvre; Fireman; Porter; Auctioneer; Don Attilio; Auctioneer [at certain performances]; Don Attilio [at certain performances]; Marksman; Firechief [at certain performances]; Monsieur Lefévre [at certain performances]; Marksman [at certain performances]; Jeweler [at certain performances]; Passarino [at certain performances]; Passarino; Joseph Buquet [at certain performances]; Hairdresser; Hairdresser [at certain performances]; Monsieur Reyer [at certain performances]; Swing; Monsieur André; Raoul | Jim Weitzer | Replacement Performer |
+| Page | Rhonda Dillon | Replacement Performer |
+| Page ("Don Juan Triumphant") [at certain performances]; Page ("Don Juan Triumphant"); Swing | Kristie Dale Sanders | Replacement Performer |
+| Page [at certain performances]; Page; Swing; Madame Giry | Emily Harvey | Replacement Performer |
+| Page; Carlotta Guidicelli | Elena Jeanne Batman | Replacement Performer |
+| Page; Christine Daaé | Kanisha Marie Feliciano | Replacement Performer |
+| Page; Madame Giry | Patrice Pickering | Replacement Performer |
+| Page; Spanish Lady | Liz McCartney | Replacement Performer |
+| Page; Spanish Lady | Jennifer Little | Replacement Performer |
+| Page; Spanish Lady; Carlotta Guidicelli | Marcy De Gonge | Replacement Performer |
+| Page; Spanish Lady; Princess; Carlotta Guidicelli; Christine Daaé; Madame Giry | Kimilee Bryant | Replacement Performer |
+| Page; Swing | Sharon Wheatley | Replacement Performer |
+| Passarino; Policeman | Scott Watanabe | Replacement Performer |
+| Passarino; Swing | Eric Anthony Lopez | Replacement Performer |
+| Passarino; The Phantom of the Opera; Raoul; Ubaldo Piangi | Jeremy Stolle | Replacement Performer |
+| Policeman | Stacey Robinson | Replacement Performer |
+| Porter; Fireman; Ubaldo Piangi | Chris Georgetti | Replacement Performer |
+| Princess | Elizabeth Southard | Replacement Performer |
+| Princess | Megan Starr-Levitt | Replacement Performer |
+| Princess | Susan Facer | Replacement Performer |
+| Princess | Virginia Croskery | Replacement Performer |
+| Princess; Christine Daaé | Kaley Ann Voorhees | Replacement Performer |
+| Princess; Christine Daaé | Raissa Katona+Bennett | Replacement Performer |
+| Princess; Christine Daaé | Rebecca Pitcher | Replacement Performer |
+| Princess; Christine Daaé | Elizabeth Welch | Replacement Performer |
+| Princess; Christine Daaé | Julie Hanson | Replacement Performer |
+| Princess; Swing; Christine Daaé | Marie Danvers | Replacement Performer |
+| Slave Master | David Loring | Replacement Performer |
+| Slave Master | John J Todd | Replacement Performer |
+| Slave Master [at certain performances]; Slave Master; Solo Dancer; Slave Master; Solo Dancer | Nicholas Cunningham | Replacement Performer |
+| Slave Master [at certain performances]; Solo Dancer [at certain performances]; Solo Dancer; Slave Master | Saverio Pescucci | Replacement Performer |
+| Slave Master; Raoul | Eric Otte | Replacement Performer |
+| Slave Master; Solo Dancer | David A. Scamardo | Replacement Performer |
+| Slave Master; Solo Dancer | Matthew Prescott | Replacement Performer |
+| Slave Master; Solo Dancer; Slave Master; Solo Dancer | Dustin Layton | Replacement Performer |
+| Slave Master; Solo Dancer; Slave Master; Solo Dancer | Daniel Rychlec | Replacement Performer |
+| Slave Master; Solo Dancer; Slave Master; Solo Dancer | Harlan Bengel | Replacement Performer |
+| Solo Dancer | Cornel Crabtree | Replacement Performer |
+| Solo Dancer | Richard Toda | Replacement Performer |
+| Solo Dancer | Shaun R. Parry | Replacement Performer |
+| Solo Dancer; Ballet Swing; Slave Master | Paul B. Sadler Jr. | Replacement Performer |
+| Solo Dancer; Slave Master | Eric Otto | Replacement Performer |
+| Solo Dancer; Slave Master [at certain performances]; Solo Dancer [at certain performances]; Slave Master | Tanner Myles Huseman | Replacement Performer |
+| Solo Dancer; Slave Master; Flunky; Slave Master; Solo Dancer | James Zander | Replacement Performer |
+| Solo Dancer; Slave Master; Slave Master | Anton Harrison LaMon | Replacement Performer |
+| Solo Dancer; Slave Master; Slave Master [at certain performances] | Raymond Pinto | Replacement Performer |
+| Solo Dancer; Slave Master; Slave Master; Solo Dancer | Darius Crenshaw | Replacement Performer |
+| Solo Dancer; Slave Master; Solo Dancer | Sean A Carmon | Replacement Performer |
+| Solo Dancer; Slave Master; Solo Dancer | Mykal D. Laury, II | Replacement Performer |
+| Solo Dancer; Slave Master; Solo Dancer [at certain performances] | Sean Rollofson | Replacement Performer |
+| Solo Dancer; Solo Dancer [at certain performances]; Slave Master [at certain performances]; Slave Master; Slave Master; Solo Dancer | Justin Peck | Replacement Performer |
+| Solo Dancer; Solo Dancer [at certain performances]; Slave Master [at certain performances]; Slave Master; Slave Master; Solo Dancer | Kfir | Replacement Performer |
+| Spanish Lady; Carlotta Guidicelli | Diane Jennings | Replacement Performer |
+| Spanish Lady; Carlotta Guidicelli | Lynne Abeles | Replacement Performer |
+| Spanish Lady; Carlotta Guidicelli | Rachel Anne Moore | Replacement Performer |
+| Spanish Lady; Confidante; Wardrobe Mistress; Madame Firmin; Innkeeper's Wife; Page [at certain performances]; Page; Spanish Lady [at certain performances]; Swing; Carlotta Giudicelli | Trista Moldovan | Replacement Performer |
+| Spanish Lady; Page | Melanie Field | Replacement Performer |
+| Spanish Lady; Spanish Lady [at certain performances]; Innkeeper's Wife; Princess; Page; Page [at certain performances]; Madame Firmin; Confidante; Wardrobe Mistress; Swing | Rebecca Robbins | Replacement Performer |
+| Spanish Lady; Swing; Madame Giry | Sally Williams | Replacement Performer |
+| Swing | Brad Little | Replacement Performer |
+| Swing | DB Bonds | Replacement Performer |
+| Swing | John Dewar | Replacement Performer |
+| Swing | Louise Edeiken | Replacement Performer |
+| Swing | Michael Gerhart | Replacement Performer |
+| Swing | Michael McCoy | Replacement Performer |
+| Swing | Amick Byram | Replacement Performer |
+| Swing | Brian Noonan | Replacement Performer |
+| Swing | Gary Mauer | Replacement Performer |
+| Swing | Grant Norman | Replacement Performer |
+| Swing | Matthew R. Jones | Replacement Performer |
+| Swing | Sarah Anne Lewis | Replacement Performer |
+| Swing; Carlotta Guidicelli; Madame Giry | Suzanne Ishee | Replacement Performer |
+| Swing; Madame Giry | Linda Poser | Replacement Performer |
+| Swing; Monsieur Firmin | Paul Laureano | Replacement Performer |
+| Swing; Raoul | Keith Buterbaugh | Replacement Performer |
+| Swing; Raoul | Ray Gabbard | Replacement Performer |
+| The Ballet Chorus of the Opéra Populaire | Emily Adonna | Replacement Performer |
+| The Ballet Chorus of the Opéra Populaire; Ballet Swing | Jessy Hendrickson | Replacement Performer |
+| The Phantom of the Opera | John Cudia | Replacement Performer |
+| The Phantom of the Opera | Tim Martin Gleason | Replacement Performer |
+| Wardrobe Mistress/Confidante ("Il Muto"); Carlotta Guidicelli | Michele McConnell | Replacement Performer |
+| Wardrobe Mistress; Confidante; Spanish Lady ("Don Juan Triumphant"); Page; Carlotta Guidicelli; Madame Giry | Satomi Hofmann | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Dale Rieling, Gregory J Dlugos, Norman Weiss |
+| Associate Conductor | Jack Gaughan, Jeffrey Huard, Kristen Allen Blodgette, Lawrence Goldberg, Paul Schwartz, Tim Stella, William Waldrop |
+| Associate Musical Supervisor | Kristen Allen Blodgette |
+| Conductor | Dale Rieling, David Caddick, David Lai, Gregory J Dlugos, Kristen Allen Blodgette, Lawrence Goldberg, Norman Weiss, Paul Schwartz, Richard Carsey, Tim Stella, William Waldrop |
+| Musical Director | David Caddick, David Lai, Kristen Allen Blodgette |
+| Musical Supervisor | David Caddick |
+| Orchestrations | Andrew Lloyd+Webber, David Cullen |
 | associate conductor | Jeffrey Huard |
 | associate musical supervisor | Kristen Blodgette |
 | conductor | Norman Weiss |
@@ -9550,6 +12691,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Denny Berry |
+| Choreography | Gillian Lynne |
+| Director | Harold Prince |
+| Musical Staging | Gillian Lynne |
+| Original Choreography Adapted by | Chrissie Cartwright |
+| Resident Director | Dalia Ashurina |
 | assistant to director | Ruth Mitchell |
 | choreographer | Gillian Lynne |
 | director | Harold Prince |
@@ -9558,6 +12705,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| "The Phantom" character Make-Up Creation and Design | Christopher Tucker |
+| Assistant Sound Designer | Josh Hummel, Larry Spurgeon |
+| Assistant to the Costume Designer | David Robinson, Marcy Froehlich |
+| Assistant to the Lighting Designer | Vivien Leone, Wendy Bodzin |
+| Assistant to the Scenic Designer | Paul Kelly, Paul Weimer, Steve Saklad |
+| Assistant to the Sound Designer | James M. Bay, Joan Curcio, Jon Weston |
+| Associate Costume Designer | Cynthia Hamilton, Sam Fleming |
+| Associate Lighting Designer | Debra Dumas, Vivien Leone |
+| Associate Scenic Designer | Dana Kenn |
+| Associate Sound Designer | Nic Gray, Paul Gatehouse |
+| Lighting Design | Andrew Bridge |
+| Sound Design | Martin Levan, Mick Potter |
 | assistant costume designer | David Robinson |
 | assistant lighting designer | Vivien Leone |
 | assistant scenic designer | Paul Weimer |
@@ -9575,6 +12734,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Dewynters, Limited, RPM, Serino Coyne, Serino, Coyne &amp; Nappi |
+| Assistant Company Manager | Cathy Kwon, Judi Wilfore |
+| Associate Company Manager | Christopher D'Angelo, Katherine McNamee, Matthew Aibel, Thomas Schlenk |
+| Associate General Manager | Allan Williams |
+| Casting | Eric Woodall, Johnson Liff Associates, Kaitlin Shaw, Peter Van Dam, The TRC Company, Xavier Rubiano |
+| Casting Associate | The TRC Company |
+| Company Manager | Lane Marsh, Mark Andrews, Michael Gill, Robert Nolan, Steve Greer, Susan Bell |
+| General Manager | Aaron Lustbader, Alan Wasser Associates, Foresight Theatrical |
+| General Press Representative | Fred Nathan &amp; Associates, The Publicity Office |
+| Marketing | DJ Martin |
+| Marketing Direction | Type A Marketing |
+| Press Associate | Bert Fink, Dennis Crowley, Marc Thibodeau, Merle Frimark |
+| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, Philip Rinaldi |
+| Producer | Cameron Mackintosh, LW Entertainment |
 | advertising | Limited Dewynters |
 | assistant company manager | Judi Wilfore |
 | associate company manager | Thomas Schlenk |
@@ -9591,7 +12764,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 2nd Assistant Stage Manager | Frank Marino |
 | 2nd assistant stage manager | Frank Marino |
+| Assistant Stage Manager | Andrew Feigin, Brendan Smith, Cathy Kwon |
+| Assistant to the Technical Production Manager | Laura Eichholz |
+| Associate Technical Production Manager | Marie Barrett |
+| Production Stage Manager | Andrew Fenton, Bethe Ward, Craig Jacobs, Frank Marino, Fred Hanson, Gregory T. Livoti, Michael J Passaro, Mitchell Lemsky |
+| Stage Manager | Andrew Glant-Linden, Barbara Mae Phillips, Bethe Ward, Brendan Smith, Fred Hanson, Gregory T. Livoti, Jillian M Oliver, Jim Athens, Libby Unsworth, Shaun Colledge, Sheryl Polancos |
+| Technical Production Manager | Jake Bell, John H. Paull, III |
 | assistant stage manager | Brendan Smith |
 | assistant to the technical production manager | Laura Eichholz |
 | stage manager | Bethe Ward |
@@ -9601,6 +12781,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | John Beal, Melissa Slocum |
+| Bass Clarinet | Matthew Goodman |
+| Bass Trombone | Bill Whitaker, Garfield Fobbs, Jack Schatz |
+| Bassoon | Atsuko Sato |
+| Cello | Bonnie Hartman, Jeanne LeBlanc, Karl Bennion, Ted Ackerman |
+| Clarinet | Matthew Goodman |
+| Eb Clarinet | Matthew Goodman |
+| English Horn | Melanie Feld |
+| Flute | Sheryl Henze |
+| Flute/Clarinet | Ed Matthew, Ralph Olsen, Rick Walburn |
+| French Horn | Daniel Culpepper, David Smith, Gary Johnson, Kyle Anderson, Peter Reit, Priscilla Rinehart, R. Allen Spanjer, Steven Sherts, Zohar Schondorf |
+| Harp | Henry Fanelli |
+| Keyboards | Dale Rieling, Gregory J Dlugos, Jeffrey Huard, Kristen Allen Blodgette, Lawrence Goldberg, Norman Weiss, Tim Stella, William Waldrop |
+| Oboe | Melanie Feld, Robert Botti |
+| Percussion | Eric Cohen, Jan Hagiwara |
+| Trumpet | Andrew Conover, Francis Bonny, Lowell Hershey, Nick Jemo |
+| Viola | Debra Shufelt Dine, Stephanie Fricker, Veronica Salas |
+| Violin | Abraham Appleman, Alvin E Rogers, Carol Pool, Claire Chan, David Davis, Fred Buldrini, Gayle Dixon, Jan Mullen, Joyce Hammann, Karen Milne, Kurt Coble, Leonard Rivlin, Louann Montesi, Sebu Sirinian, Suzanne Gilman |
 | bass | John Beal |
 | bass trombone | Garfield Fobbs |
 | bassoon | Atsuko Sato |
@@ -9620,6 +12818,31 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Richard Stilgoe |
+| Additional Photography | Joan Marcus, Matthew Murphy, Peter Cunningham |
+| Assistant Dance Captain | Amanda Edge, Carly Blake Sebouhian, Courtney Kristen Liu, Dara Adler, Heather McFadden, Joelle Gates, Justin Peck, Lori MacPherson |
+| Assistant to Gillian Lynne | Naomi Sorkin |
+| Assistant to Mr. Prince | Ruth Mitchell |
+| Associate Manager | Thom Mitchell |
+| Associate Photographer | Bob Marshak |
+| Based on the Novel <i>Le Fantóme de l'Opéra</i> by | Gaston Leroux |
+| Book | Andrew Lloyd+Webber, Richard Stilgoe |
+| Concert Master | Joyce Hammann, Louann Montesi |
+| Dance Captain | Dara Adler, Denny Berry, Harriet Clark, Joelle Gates, Justin Peck, Laurie V Langdon, Polly Baird |
+| Diversity & Inclusion Consultant | Dr. Derrick Gay |
+| Lyrics | Charles Hart |
+| Magic Consultant | Paul Daniels |
+| Music | Andrew Lloyd+Webber |
+| Music Preparation | Chelsea Music Services, Inc., David Sawicki, Mathilde Pincus, Victor Jaroway |
+| Musical Contractor | Mel Rodnon Music Management, Inc. |
+| Original Production Photographer | Clive Barda |
+| Production Dance Supervisor | Denny Berry, Polly Baird |
+| Production Design | Maria Björnson |
+| Production Supervisor | Peter von+Mayrhauser, Seth Sklar Heyn |
+| Promotions | HHC Marketing, The Walton Group |
+| Rehearsal Pianist | Kristen Allen Blodgette, Sande Campbell |
+| Synthesizer Consultant | Andrew Barrett, Brett Alan Sommer, Stuart Andrews |
+| Synthesizer Programmer | Stuart Andrews |
 | assistant dance captain | Heather McFadden |
 | assistant to gillian lynne | Naomi Sorkin |
 | book and additional lyrics | Richard Stilgoe |
@@ -9689,12 +12912,9 @@ The première of Il Muto goes well until the Phantom enchants Carlotta's voice, 
 
 ## Data Gaps
 
-- No closing date recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

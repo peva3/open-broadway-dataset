@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-07-24"
   opening: "1989-08-08"
   closing: "1989-09-02"
 counts:
-  previews: null
+  previews: 15
   performances: 32
   intermissions: 1
 runtime_minutes: null
@@ -248,7 +248,129 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Carol; Ensemble"
+      performer: "Jim Bearden"
+      person_id: "55439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Confederate Sniper; Ensemble"
+      performer: "David Connolly"
+      person_id: "21635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Confederate Sniper; Ensemble"
+      performer: "Gerhard Kruschke"
+      person_id: "40055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Tinkham"
+      performer: "Richard Liss"
+      person_id: "92923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Marauder"
+      performer: "Sam Mancuso"
+      person_id: "98152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lieutenant"
+      performer: "Casper Roos"
+      person_id: "15258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sergeant Johnson"
+      performer: "Jim Selman"
+      person_id: "55553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal; Ensemble"
+      performer: "Stephen Simms"
+      person_id: "101401"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Paul Mulloy"
+      person_id: "87859"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry; John"
+      performer: "Mark Bernkoff"
+      person_id: "74583"
+      covers: null
+      start: null
+      end: null
+    - character: "Corporal; Robert"
+      performer: "David Connolly"
+      person_id: "21635"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne"
+      performer: "Lesley Corne"
+      person_id: "66621"
+      covers: null
+      start: null
+      end: null
+    - character: "James"
+      performer: "Brian Gow"
+      person_id: "12859"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenny"
+      performer: "Jennifer Griffin"
+      person_id: "54533"
+      covers: null
+      start: null
+      end: null
+    - character: "Reverend Byrd"
+      performer: "Richard Liss"
+      person_id: "92923"
+      covers: null
+      start: null
+      end: null
+    - character: "Sam"
+      performer: "Robert Longo"
+      person_id: "94442"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Anderson"
+      performer: "Casper Roos"
+      person_id: "15258"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacob; Nathan"
+      performer: "Fernando Santos"
+      person_id: "33713"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabriel"
+      performer: "Z Wright"
+      person_id: "112449"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -268,6 +390,14 @@ people:
       role: "lyricist"
       name: "Peter Udell"
       person_id: "89451"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Warrack"
+      person_id: "22401"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Charles Homewood"
+      person_id: "16483"
     - department: "direction"
       role: "technical director"
       name: "Jeremiah Harris Associates"
@@ -280,6 +410,18 @@ people:
       role: "choreographer"
       name: "\"i\" Robert Tucker"
       person_id: "94910"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Rose"
+      person_id: "89832"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Tucker"
+      person_id: "94909"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - department: "design"
       role: "special effects designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -296,8 +438,25 @@ people:
       role: "lighting designer"
       name: "Stephen Ross"
       person_id: "101390"
+    - department: "design"
+      role: "Costume Design"
+      name: "Guy Geoly"
+      person_id: "42333"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Stephen Ross"
+      person_id: "101390"
   producers:
     - role: "producer"
+      name: "Peter Ingster"
+      person_id: "89237"
+    - role: "Producer"
+      name: "Howard Hurst"
+      person_id: "pbp-howardhurst"
+    - role: "Producer"
+      name: "Sophie Hurst"
+      person_id: "pbp-sophiehurst"
+    - role: "Producer"
       name: "Peter Ingster"
       person_id: "89237"
   crew:
@@ -310,8 +469,25 @@ people:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Jim Roe"
+      person_id: "55544"
+    - role: "Assistant Stage Manager"
+      name: "Amelia Linden"
+      person_id: "4264"
+  orchestra:
+    - instrument: "Bass"
+      performer: "Bill Ellison"
+      person_id: "11117"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Michael Maronna"
+      person_id: "78940"
+      character: "Robert"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1989-07-30"
@@ -370,12 +546,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -410,7 +582,8 @@ Shenandoah is a 1974 musical with music by Gary Geld, lyrics by Peter Udell, and
 | Field | Value |
 | --- | --- |
 | Opened | 1989-08-08 |
-| Previewed from | — |
+| Previewed from | 1989-07-24 |
+| Previews | 15 |
 | Closed | 1989-09-02 |
 | Performances | 32 |
 | Intermissions | 1 |
@@ -428,10 +601,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anne | Camilla Scott |
 | Carol | Jim Bearden |
+| Carol; Ensemble | Jim Bearden |
 | Charlie Anderson | John Cullum |
 | Confederate Sniper | David Connolly |
 | Confederate Sniper | Gerhard Kruschke |
+| Confederate Sniper; Ensemble | David Connolly |
+| Confederate Sniper; Ensemble | Gerhard Kruschke |
 | Corporal | Stephen Simms |
+| Corporal; Ensemble | Stephen Simms |
 | Ensemble | Brian Gow |
 | Ensemble | Fernando Santos |
 | Ensemble | Henry Alessan |
@@ -441,6 +618,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mark Bernkoff |
 | Ensemble | Mark Ferguson |
 | Ensemble | Robert Longo |
+| Ensemble; Lieutenant | Casper Roos |
+| Ensemble; Marauder | Sam Mancuso |
+| Ensemble; Sergeant Johnson | Jim Selman |
+| Ensemble; Tinkham | Richard Liss |
 | Gabriel | Z Wright |
 | Gabriel | Roy McKay |
 | Henry | Robin Blake |
@@ -462,12 +643,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anne | Lesley Corne | Understudy/Swing |
+| Charlie Anderson | Casper Roos | Understudy/Swing |
+| Corporal; Robert | David Connolly | Understudy/Swing |
+| Gabriel | Z Wright | Understudy/Swing |
+| Henry; John | Mark Bernkoff | Understudy/Swing |
+| Jacob; Nathan | Fernando Santos | Understudy/Swing |
+| James | Brian Gow | Understudy/Swing |
+| Jenny | Jennifer Griffin | Understudy/Swing |
+| Reverend Byrd | Richard Liss | Understudy/Swing |
+| Sam | Robert Longo | Understudy/Swing |
+| Swing | Paul Mulloy | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Robert | Michael Maronna | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Charles Homewood |
+| Musical Director | David Warrack |
 | assistant conductor | Charles Homewood |
 | composer | Gary Geld |
 | lyricist | Peter Udell |
@@ -477,6 +678,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Tucker |
+| Director | Philip Rose |
+| Technical Director | Jeremiah Harris Associates |
 | choreographer | "i" Robert Tucker |
 | director | Philip Rose |
 | technical director | Jeremiah Harris Associates |
@@ -485,6 +689,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Guy Geoly |
+| Lighting Design | Stephen Ross |
 | costume designer | Guy Geoly |
 | lighting designer | Stephen Ross |
 | scenic designer | Reginald Bronskill |
@@ -494,6 +700,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Karen Hazzard |
+| Company Manager | Leo K Cohen |
+| General Manager | Charlotte W Wilcox |
+| General Press Representative | The Joshua Ellis Office |
+| Producer | Howard Hurst, Peter Ingster, Sophie Hurst |
 | advertising | Inc. Serino Coyne |
 | casting | Karen Hazzard |
 | company manager | Leo K Cohen |
@@ -505,18 +717,32 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Amelia Linden |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Jim Roe |
 | assistant stage manager | Amelia Linden |
 | production stage manager | Mortimer Halpern |
 | stage manager | Jim Roe |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Bill Ellison |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Based on the Screenplay | James Lee Barrett |
+| Book | James Lee Barrett, Peter Udell, Philip Rose |
+| Dance Captain | Mark Ferguson |
+| Lyrics | Peter Udell |
+| Music | Gary Geld |
+| Musical Coordinator | Seymour Red Press |
+| Original Set Design | Kert F Lundell |
+| Scenery Adaptor | Reginald Bronskill |
+| Special Effects | J&amp;M Special Effects |
 | dance captain | Mark Ferguson |
 | musical coordinator | "Red" Seymour Press |
 | settings | Kert Lundell |
@@ -554,14 +780,9 @@ Charlie Anderson, a widower, lives with his large family in the Shenandoah Valle
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

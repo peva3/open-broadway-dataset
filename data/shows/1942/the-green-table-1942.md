@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1942-01-21"
       end: "1942-03-14"
@@ -86,6 +86,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Young Girl"
+      performer: "Noelle de Mosa"
+      person_id: "85126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Standard-Bearer"
+      performer: "Jack Gansert"
+      person_id: "50257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Old Mother"
+      performer: "Eva Leckstroem"
+      person_id: "32625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Young Soldier"
+      performer: "Henry Shwarz"
+      person_id: "46382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Old Soldier"
+      performer: "Jack Skinner"
+      person_id: "50656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Woman"
+      performer: "Bunty Slack"
+      person_id: "13485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Profiteer"
+      performer: "Hans Zullig"
+      person_id: "43136"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -98,12 +147,23 @@ people:
       role: "director"
       name: "Kurt Jooss"
       person_id: "64221"
+    - department: "direction"
+      role: "Director"
+      name: "Kurt Jooss"
+      person_id: "64221"
     - department: "design"
       role: "costume designer"
       name: "H Heckroth"
       person_id: "42619"
+    - department: "design"
+      role: "Costume Design"
+      name: "H Heckroth"
+      person_id: "42619"
   producers:
     - role: "producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
+    - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
   crew: []
@@ -163,7 +223,7 @@ sources:
 
 # The Green Table
 
-*Original production · opened 21 January 1942 at the St. James Theatre (Broadway), New York*
+*Original production · opened 21 January 1942 at the St. James Theatre, New York*
 
 ## Run
 
@@ -171,11 +231,12 @@ sources:
 | --- | --- |
 | Opened | 1942-01-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-03-14 |
 | Performances | unknown |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -191,6 +252,13 @@ No pre-Broadway engagement recorded.
 | Old Soldier | Jack Skinner |
 | Profiteer | Hans Zullig |
 | Standard-Bearer | Jack Gansert |
+| The Old Mother | Eva Leckstroem |
+| The Old Soldier | Jack Skinner |
+| The Profiteer | Hans Zullig |
+| The Standard-Bearer | Jack Gansert |
+| The Woman | Bunty Slack |
+| The Young Girl | Noelle de Mosa |
+| The Young Soldier | Henry Shwarz |
 | Woman | Bunty Slack |
 | Young Girl | Noelle de Mosa |
 | Young Soldier | Henry Shwarz |
@@ -200,6 +268,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -211,18 +283,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Kurt Jooss |
 | director | Kurt Jooss |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | H Heckroth |
 | costume designer | H Heckroth |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Messrs Shubert |
 
 ## Stage Crew
@@ -237,6 +312,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Kurt Jooss |
+| Music | Frederic Cohen |
 | conceiver | Kurt Jooss |
 
 ## Box Office

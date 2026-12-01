@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1972-10-02"
-  closing: null
+  closing: "1972-10-08"
 counts:
   previews: null
   performances: 8
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1972-10-02"
-      end: null
+      end: "1972-10-08"
       note: null
   pre_broadway:
     flagged: false
@@ -171,6 +171,10 @@ people:
       role: "musical director"
       name: "Rafi Ben Moshe"
       person_id: "90957"
+    - department: "music"
+      role: "Musical Director"
+      name: "Rafi Ben Moshe"
+      person_id: "90957"
     - department: "direction"
       role: "director (stage director)"
       name: "Alan Cossey"
@@ -183,10 +187,28 @@ people:
       role: "choreographer"
       name: "Yakov Kalusky"
       person_id: "112211"
+    - department: "direction"
+      role: "Director"
+      name: "Avi David"
+      person_id: "7834"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Alan Cossey"
+      person_id: "1789"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Yakov Kalusky"
+      person_id: "112211"
   producers:
     - role: "producer"
       name: "Saul Biber"
       person_id: "19264"
+    - role: "Producer"
+      name: "Pageant Productions P.T.Y. Ltd."
+      person_id: "pbp-pageantproductionsptyltd"
+    - role: "Producer"
+      name: "Col. Saul Biber"
+      person_id: "pbp-colsaulbiber"
   crew: []
   orchestra: []
   replacements: []
@@ -223,7 +245,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -245,7 +266,7 @@ sources:
 
 # From Israel With Love
 
-*Original musical · opened 02 October 1972 at the Palace Theatre (Broadway), New York*
+*Original musical · opened 02 October 1972 at the Palace Theatre, New York*
 
 ## Run
 
@@ -253,12 +274,13 @@ sources:
 | --- | --- |
 | Opened | 1972-10-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1972-10-08 |
 | Performances | 8 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Palace Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -294,16 +316,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Rafi Ben Moshe |
 | musical director | Rafi Ben Moshe |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Yakov Kalusky |
+| Director | Avi David |
+| Stage Director | Alan Cossey |
 | choreographer | Yakov Kalusky |
 | director | Avi David |
 | director (stage director) | Alan Cossey |
@@ -316,6 +346,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| International Press Representative | Marlene Carter |
+| Press Representative | Gifford / Wallace, Inc. |
+| Producer | Col. Saul Biber, Pageant Productions P.T.Y. Ltd. |
 | press representative | Inc. Gifford / Wallace |
 | producer | Saul Biber |
 
@@ -331,6 +364,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musician | David Rosenthal, Ilan Gilboa, Izhack Lichtenfels, Juda Asher Shkolnik, Oded Pintus, Shmyel Aroukh |
 | musician | Juda Asher Shkolnik |
 
 ## Box Office
@@ -351,7 +385,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

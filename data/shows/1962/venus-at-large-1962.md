@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-04-11"
   opening: "1962-04-12"
   closing: "1962-04-14"
 counts:
-  previews: null
+  previews: 1
   performances: 4
   intermissions: 0
 runtime_minutes: null
@@ -101,6 +101,10 @@ people:
       role: "director"
       name: "Rod Amateau"
       person_id: "95249"
+    - department: "direction"
+      role: "Director"
+      name: "Rod Amateau"
+      person_id: "95249"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -109,10 +113,25 @@ people:
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
   producers:
     - role: "producer"
       name: "Joel W Schenker"
       person_id: "56628"
+    - role: "Producer"
+      name: "Joel Schenker"
+      person_id: "56611"
   crew:
     - role: "stage manager"
       name: "Arthur Marlowe"
@@ -120,6 +139,12 @@ people:
     - role: "production stage manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "Production Stage Manager"
+      name: "Jean Barrere"
+      person_id: "53430"
+    - role: "Stage Manager"
+      name: "Arthur Marlowe"
+      person_id: "7171"
   orchestra: []
   replacements: []
 box_office:
@@ -155,7 +180,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -182,7 +206,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1962-04-12 |
-| Previewed from | — |
+| Previewed from | 1962-04-11 |
+| Previews | 1 |
 | Closed | 1962-04-14 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -214,6 +239,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -222,12 +251,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rod Amateau |
 | director | Rod Amateau |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Ann Roth |
 | scenic designer | Donald Oenslager |
 
@@ -235,6 +268,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Lee Solters |
+| Producer | Joel Schenker |
 | press representative | Lee Solters |
 | producer | Joel W Schenker |
 
@@ -242,6 +277,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jean Barrere |
+| Stage Manager | Arthur Marlowe |
 | production stage manager | Jean Barrere |
 | stage manager | Arthur Marlowe |
 
@@ -253,6 +290,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henry Denker |
 | playwright | Henry Denker |
 
 ## Box Office
@@ -273,7 +311,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

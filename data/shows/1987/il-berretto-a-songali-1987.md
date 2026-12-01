@@ -38,6 +38,10 @@ people:
       role: "director"
       name: "Lamberto Puggelli"
       person_id: "64538"
+    - department: "direction"
+      role: "Director"
+      name: "Lamberto Puggelli"
+      person_id: "64538"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -45,6 +49,15 @@ people:
     - role: "producer"
       name: "Italian Cultural Institute"
       person_id: "49074"
+    - role: "Producer"
+      name: "Consul General of Italy"
+      person_id: "pbp-consulgeneralofitaly"
+    - role: "Producer"
+      name: "Italian Cultural Institute"
+      person_id: "49074"
+    - role: "Original Producer"
+      name: "Teatro Stabile di Catania"
+      person_id: "pbp-teatrostabiledicatania"
   crew: []
   orchestra: []
   replacements: []
@@ -112,6 +125,7 @@ sources:
 | --- | --- |
 | Opened | 1987-10-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1987-10-16 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -131,6 +145,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -139,6 +157,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lamberto Puggelli |
 | director | Lamberto Puggelli |
 
 ## Design
@@ -149,6 +168,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer | Teatro Stabile di Catania |
+| Producer | Consul General of Italy, Italian Cultural Institute |
 | producer | Italian Cultural Institute |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -164,6 +185,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Luigi Pirandello |
 | playwright | Luigi Pirandello |
 
 ## Box Office

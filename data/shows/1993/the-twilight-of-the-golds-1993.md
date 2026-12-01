@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-10-08"
   opening: "1993-10-21"
   closing: "1993-11-14"
 counts:
-  previews: null
+  previews: 15
   performances: 29
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1993-10-21"
       end: "1993-11-14"
@@ -93,12 +93,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Phyllis Gold"
+      performer: "Maggie Burke"
+      person_id: "71618"
+      covers: null
+      start: null
+      end: null
+    - character: "David Gold; Rob Stein"
+      performer: "Dean Fortunato"
+      person_id: "22568"
+      covers: null
+      start: null
+      end: null
+    - character: "Suzanne Gold-Stein"
+      performer: "Dani Klein"
+      person_id: "20846"
+      covers: null
+      start: null
+      end: null
+    - character: "Walter Gold"
+      performer: "Richard Reicheg"
+      person_id: "93079"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "direction"
+      role: "Director"
       name: "Arvin Brown"
       person_id: "7444"
     - department: "design"
@@ -117,15 +145,55 @@ people:
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Iacovelli"
+      person_id: "57778"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jeanne Button"
+      person_id: "53941"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jonathan Deans"
+      person_id: "59116"
   producers:
     - role: "producer"
       name: "Fox Theatricals"
       person_id: "34476"
+    - role: "Producer"
+      name: "Charles H Duggan"
+      person_id: "16399"
+    - role: "Producer"
+      name: "Michael Leavitt"
+      person_id: "pbp-michaelleavitt"
+    - role: "Producer"
+      name: "Fox Theatricals"
+      person_id: "34476"
+    - role: "Producer"
+      name: "Libby Adler Mages"
+      person_id: "67139"
+    - role: "Producer"
+      name: "Drew Dennett"
+      person_id: "pbp-drewdennett"
+    - role: "Producer"
+      name: "Ted Snowdon"
+      person_id: "103282"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "stage manager"
+      name: "Daniel Munson"
+      person_id: "21015"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
       name: "Daniel Munson"
       person_id: "21015"
   orchestra: []
@@ -188,11 +256,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -217,7 +282,7 @@ sources:
 
 # The Twilight of the Golds
 
-*Original play · opened 21 October 1993 at the Booth Theatre (Broadway), New York*
+*Original play · opened 21 October 1993 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -229,12 +294,13 @@ Tolins adapted his play for a television movie, The Twilight of the Golds, with 
 | Field | Value |
 | --- | --- |
 | Opened | 1993-10-21 |
-| Previewed from | — |
+| Previewed from | 1993-10-08 |
+| Previews | 15 |
 | Closed | 1993-11-14 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -259,7 +325,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| David Gold; Rob Stein | Dean Fortunato | Understudy/Swing |
+| Phyllis Gold | Maggie Burke | Understudy/Swing |
+| Suzanne Gold-Stein | Dani Klein | Understudy/Swing |
+| Walter Gold | Richard Reicheg | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -269,12 +344,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arvin Brown |
 | director | Arvin Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jeanne Button |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | John Iacovelli |
+| Sound Design | Jonathan Deans |
 | costume designer | Jeanne Button |
 | lighting designer | Martin Aronstein |
 | scenic designer | John Iacovelli |
@@ -284,6 +364,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Deborah Brown |
+| Advertising | Serino Coyne |
+| Casting | Tracy Lilienfield |
+| Company Manager | Nina Skriloff |
+| General Manager | Marvin A. Krauss Associates |
+| Press Representative | The Pete Sanders Group |
+| Producer | Charles H Duggan, Drew Dennett, Fox Theatricals, Libby Adler Mages, Michael Leavitt, Ted Snowdon |
 | advertising | Inc. Serino Coyne |
 | casting | Tracy Lilienfield |
 | casting (additional casting) | Deborah Brown Casting |
@@ -296,6 +383,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | Daniel Munson |
 | production stage manager | Arthur Gaffin |
 | stage manager | Daniel Munson |
 
@@ -307,6 +396,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Thomas Ware |
+| Writer | Jonathan Tolins |
 | playwright | Jonathan Tolins |
 | production associate | Shyrl Ponder |
 | production supervisor | Thomas Ware |
@@ -343,14 +434,10 @@ The controversial dramedy tackles the issue of fictional genetic testing that wo
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

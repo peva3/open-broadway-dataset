@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-05-14"
   opening: "1982-05-27"
   closing: "1982-05-30"
 counts:
-  previews: null
+  previews: 15
   performances: 5
   intermissions: 1
 runtime_minutes: null
@@ -149,7 +149,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Secretary; Sister Melanie"
+      performer: "Amy Miller"
+      person_id: "4407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Becky Bakowski"
+      performer: "Maureen Moore"
+      person_id: "77080"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Eddie Ryan; Felix Lindor; Louie Schlang"
+      performer: "Russ Billingsly"
+      person_id: "96899"
+      covers: null
+      start: null
+      end: null
+    - character: "Secretary; Sister Melanie; Sister Monica Marie; Virginia Lear"
+      performer: "Carol Estey"
+      person_id: "14713"
+      covers: null
+      start: null
+      end: null
+    - character: "Becky Bakowski; Mary Kenny; Nancy Ralansky"
+      performer: "Catherine Fries"
+      person_id: "15372"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Helen; Sister Lee"
+      performer: "Amy Miller"
+      person_id: "4407"
+      covers: null
+      start: null
+      end: null
+    - character: "Father O'Reilly; Mike Depki"
+      performer: "Orrin Reiley"
+      person_id: "86172"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -169,6 +213,22 @@ people:
       role: "dance music arranger"
       name: "Peter Larson"
       person_id: "89288"
+    - department: "music"
+      role: "Musical Director"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jerome Jay Dryer"
+      person_id: "54808"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Jerome Jay Dryer"
+      person_id: "54808"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Larry Hochman"
+      person_id: "64720"
     - department: "direction"
       role: "director"
       name: "Mike Nussbaum"
@@ -181,6 +241,18 @@ people:
       role: "choreographer (musical staging)"
       name: "Thommie Walsh"
       person_id: "104833"
+    - department: "direction"
+      role: "Director"
+      name: "Mike Nussbaum"
+      person_id: "79626"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Thommie Walsh"
+      person_id: "104833"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Ronna Kaye"
+      person_id: "95846"
     - department: "design"
       role: "scenic designer"
       name: "James Maronek"
@@ -197,10 +269,35 @@ people:
       role: "sound designer"
       name: "Richard Fitzgerald"
       person_id: "92720"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Maroneck"
+      person_id: "pbp-jamesmaroneck"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
   producers:
     - role: "producer"
       name: "Libby Adler Mages"
       person_id: "67139"
+    - role: "Producer"
+      name: "Mavin Productions, Inc."
+      person_id: "pbp-mavinproductionsinc"
+    - role: "Producer"
+      name: "Libby Adler Mages"
+      person_id: "67139"
+    - role: "Producer"
+      name: "Daniel A. Golman"
+      person_id: "pbp-danielagolman"
   crew:
     - role: "assistant stage manager"
       name: "Carol Estey"
@@ -211,6 +308,15 @@ people:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Mitchell Lemsky"
+      person_id: "81201"
+    - role: "Assistant Stage Manager"
+      name: "Carol Estey"
+      person_id: "14713"
   orchestra: []
   replacements: []
 box_office:
@@ -242,11 +348,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -281,7 +384,8 @@ Do Black Patent Leather Shoes Really Reflect Up? is a novel published in 1975 by
 | Field | Value |
 | --- | --- |
 | Opened | 1982-05-27 |
-| Previewed from | — |
+| Previewed from | 1982-05-14 |
+| Previews | 15 |
 | Closed | 1982-05-30 |
 | Performances | 5 |
 | Intermissions | 1 |
@@ -298,6 +402,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Becky Backowski | Maureen Moore |
+| Becky Bakowski | Maureen Moore |
 | Eddie Ryan | Russ Billingsly |
 | Eddie Ryan | Russ Thacker |
 | Father O'Reilly | Orrin Reiley |
@@ -309,6 +414,7 @@ No pre-Broadway engagement recorded.
 | Nancy Ralansky | Karen Tamburrelli |
 | Secretary | Carol Estey |
 | Secretary/Sister Melanie | Amy Miller |
+| Secretary; Sister Melanie | Amy Miller |
 | Sister Helen | Elizabeth Hansen |
 | Sister Helen | Ilizabeth Hansen |
 | Sister Lee | Ellen Crawford |
@@ -319,12 +425,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Becky Bakowski; Mary Kenny; Nancy Ralansky | Catherine Fries | Understudy/Swing |
+| Eddie Ryan; Felix Lindor; Louie Schlang | Russ Billingsly | Understudy/Swing |
+| Father O'Reilly; Mike Depki | Orrin Reiley | Understudy/Swing |
+| Secretary; Sister Melanie; Sister Monica Marie; Virginia Lear | Carol Estey | Understudy/Swing |
+| Sister Helen; Sister Lee | Amy Miller | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Jerome Jay Dryer |
+| Musical Director | Larry Hochman |
+| Musical Supervisor | Jerome Jay Dryer |
+| Vocal Arrangements | Larry Hochman |
 | dance music arranger | Peter Larson |
 | lyricist | James Quinn |
 | musical supervisor | Jerome Jay Dryer |
@@ -334,6 +454,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Ronna Kaye |
+| Director | Mike Nussbaum |
+| Musical Staging | Thommie Walsh |
 | associate choreographer | Ronna Kaye |
 | choreographer (musical staging) | Thommie Walsh |
 | director | Mike Nussbaum |
@@ -342,6 +465,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | Marilyn Rennagel |
+| Scenic Design | James Maroneck |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Nancy Potts |
 | lighting designer | Marilyn Rennagel |
 | scenic designer | James Maronek |
@@ -351,6 +478,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Scott H. Mauro |
+| Casting | Alan Coleridge, Professional Casting Associates |
+| Company Manager | Bruce Birkenhead |
+| General Manager | Richard Horner Associates, Ltd. |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Producer | Daniel A. Golman, Libby Adler Mages, Mavin Productions, Inc. |
 | advertising | Scott Mauro |
 | casting | Alan Coleridge |
 | company manager | Bruce Birkenhead |
@@ -362,6 +495,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Carol Estey |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Mitchell Lemsky |
 | assistant stage manager | Carol Estey |
 | production stage manager | Mortimer Halpern |
 | stage manager | Mitchell Lemsky |
@@ -374,6 +510,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | John R Powers |
+| Book | John R Powers |
+| Dance Arrangements | Peter Larson |
+| Dance Captain | Carol Estey |
+| Lyrics | Alaric Jans, James Quinn |
+| Music | Alaric Jans, James Quinn |
+| Music Contractor | John Monaco |
+| Photographer | Jack Hoffman, Martha Swope |
+| Production Supervisor | William Gardner |
 | music contractor | John Monaco |
 | production photographer | Martha Swope |
 | production supervisor | William Gardner |
@@ -398,8 +543,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -407,7 +550,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

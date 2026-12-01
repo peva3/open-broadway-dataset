@@ -53,11 +53,25 @@ people:
       role: "sound designer"
       name: "Otts Munderloh"
       person_id: "86389"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Eric Cornwell"
+      person_id: "31135"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  crew: []
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+  crew:
+    - role: "Production Manager"
+      name: "Eric Cornwell"
+      person_id: "31135"
   orchestra: []
   replacements: []
 box_office:
@@ -96,7 +110,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -122,6 +135,7 @@ sources:
 | --- | --- |
 | Opened | 2001-09-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2001-09-10 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -145,6 +159,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -157,6 +175,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Eric Cornwell |
+| Sound Design | Otts Munderloh |
 | lighting designer | Eric Cornwell |
 | puppet designer | Jim Nadeaux |
 | sound designer | Otts Munderloh |
@@ -165,6 +185,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| General Manager | Dodger Management Group |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Dodger Marketing |
+| Producer | The+Dodgers |
+| Tour Marketing/Press Representation | Catherine Major |
 | advertising | Inc. Serino Coyne |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Boneau  Bryan Brown |
@@ -173,7 +199,9 @@ No direction and choreography credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Eric Cornwell |
 
 ## Orchestra
 
@@ -183,6 +211,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Exclusive Tour Direction | Dodger Touring Limited |
+| Musician | Paul Ford |
+| Photographer | Randee St Nicholas |
+| Puppet Design | Jim Nadeaux |
+| Tour Manager | Staci Levine |
 | musician | Paul Ford |
 | production photographer | Randee St Nicholas |
 
@@ -207,7 +240,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

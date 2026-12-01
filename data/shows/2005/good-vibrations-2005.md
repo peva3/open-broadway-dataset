@@ -10,11 +10,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-12-20"
   opening: "2005-02-02"
   closing: "2005-04-24"
 counts:
-  previews: null
+  previews: 50
   performances: 94
   intermissions: 1
 runtime_minutes: null
@@ -206,7 +206,169 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble; Jan"
+      performer: "Sebastian Arcelus"
+      person_id: "99182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Wendy"
+      performer: "Tracee Beazer"
+      person_id: "106041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy; Ensemble; Surfer Guy"
+      performer: "Heath Calvert"
+      person_id: "44839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Class President; Ensemble; Giggles Manager"
+      performer: "Tom Deckman"
+      person_id: "105352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Rhonda"
+      performer: "Milena Govich"
+      person_id: "79927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Randy; Surfer Guy"
+      performer: "Chad Kimball"
+      person_id: "15769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bikini Girl; Ensemble"
+      performer: "Amanda Kloots Larsen"
+      person_id: "4183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Country Dude; Ensemble; Surfer Guy"
+      performer: "John Jeffrey Martin"
+      person_id: "57837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Surfer Guy"
+      performer: "Jesse Nager"
+      person_id: "55123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dean; Ensemble; Surfer Guy"
+      performer: "David Reiser"
+      person_id: "22193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deirdre; Ensemble"
+      performer: "Jackie Seiden"
+      person_id: "50833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave"
+      performer: "Brandon Sean Wardell"
+      person_id: "12671"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Class President; Country Dude; Cowboy; Dean; Giggles Manager; Jan; Randy"
+      performer: "Carlos L Encinias"
+      person_id: "14513"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Bikini Girl"
+      performer: "Vasthy Mompoint"
+      person_id: "106747"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Bobby; Country Dude; Cowboy; Dean"
+      performer: "Steve Morgan"
+      person_id: "101559"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Bikini Girl; Caroline; Marcella"
+      performer: "Krysta Rodriguez"
+      person_id: "64196"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcella"
+      performer: "Tracee Beazer"
+      person_id: "106041"
+      covers: null
+      start: null
+      end: null
+    - character: "Caroline"
+      performer: "Sarah Glendening"
+      person_id: "98725"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby; Eddie"
+      performer: "Chad Kimball"
+      person_id: "15769"
+      covers: null
+      start: null
+      end: null
+    - character: "Dave"
+      performer: "John Jeffrey Martin"
+      person_id: "57837"
+      covers: null
+      start: null
+      end: null
+    - character: "Class President; Eddie; Giggles Manager; Randy"
+      performer: "Jesse Nager"
+      person_id: "55123"
+      covers: null
+      start: null
+      end: null
+    - character: "Dave; Jan"
+      performer: "David Reiser"
+      person_id: "22193"
+      covers: null
+      start: null
+      end: null
+    - character: "Rhonda"
+      performer: "Jackie Seiden"
+      person_id: "50833"
+      covers: null
+      start: null
+      end: null
+    - character: "Rhonda"
+      performer: "Allison Spratt"
+      person_id: "3885"
+      covers: null
+      start: null
+      end: null
+    - character: "Surfer Guy"
+      performer: "Joe Paparella"
+      person_id: "56455"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -230,6 +392,22 @@ people:
       role: "orchestrator"
       name: "Steve Margoshes"
       person_id: "101546"
+    - department: "music"
+      role: "Musical Director"
+      name: "Susan Draus"
+      person_id: "102073"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Henry Aronson"
+      person_id: "45987"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Steve Margoshes"
+      person_id: "101546"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "David Holcenberg"
+      person_id: "21853"
     - department: "direction"
       role: "director"
       name: "David Warren"
@@ -242,6 +420,38 @@ people:
       role: "associate director"
       name: "Seth Sklar Heyn"
       person_id: "99351"
+    - department: "direction"
+      role: "Director"
+      name: "John Carrafa"
+      person_id: "57088"
+    - department: "direction"
+      role: "Choreographer"
+      name: "John Carrafa"
+      person_id: "57088"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Seth Sklar Heyn"
+      person_id: "99351"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Tyce Diorio"
+      person_id: "pbp-tycediorio"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Lisa Shriver"
+      person_id: "68054"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Jodi Melnick"
+      person_id: "56191"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Cherice Barton"
+      person_id: "pbp-chericebarton"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Larry Keigwin"
+      person_id: "64731"
     - department: "design"
       role: "associate costume designer"
       name: "Alejo Vietti"
@@ -298,6 +508,110 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Heidi Ettinger"
+      person_id: "44926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Projection Design"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
+    - department: "design"
+      role: "Hair Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Alejo Vietti"
+      person_id: "2417"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Mark T Simpson"
+      person_id: "74817"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Jacob Daniel Pinholster"
+      person_id: "50867"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Gaetane Bertol"
+      person_id: "pbp-gaetanebertol"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Daniela Salgado Galli"
+      person_id: "pbp-danielasalgadogalli"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Rachel Short Janocko"
+      person_id: "pbp-rachelshortjanocko"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Heesoo Kim"
+      person_id: "44923"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Edward Pisoni"
+      person_id: "28210"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Elizabeth Flauto"
+      person_id: "pbp-elizabethflauto"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Anne McMills"
+      person_id: "5871"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Susan Ash"
+      person_id: "102024"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Bennett Beckenstein"
+      person_id: "pbp-bennettbeckenstein"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Matthew Myhrum"
+      person_id: "76744"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Gareth Smith"
+      person_id: "37600"
   producers:
     - role: "consulting producer"
       name: "Lauren Mitchell"
@@ -317,8 +631,71 @@ people:
     - role: "producer (in association with)"
       name: "Stage Holding"
       person_id: "100776"
+    - role: "Executive Producer"
+      name: "Steven H David"
+      person_id: "101655"
+    - role: "Producer"
+      name: "NCJ Productions"
+      person_id: "pbp-ncjproductions"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Producer"
+      name: "Michael Watt"
+      person_id: "79281"
+    - role: "Producer"
+      name: "Sports and Entertainment Limited"
+      person_id: "pbp-sportsandentertainmentlimited"
+    - role: "Producer"
+      name: "The Gordon/Frost Organization"
+      person_id: "pbp-thegordonfrostorganization"
+    - role: "Producer"
+      name: "TheatreDreams, Inc."
+      person_id: "pbp-theatredreamsinc"
+    - role: "Producer"
+      name: "Shamrock Partners"
+      person_id: "99466"
+    - role: "Producer"
+      name: "Stage Holding"
+      person_id: "100776"
+    - role: "Producer"
+      name: "Joop Van+Den+Ende"
+      person_id: "59240"
+    - role: "Associate Producer"
+      name: "Silverman Partners"
+      person_id: "100243"
+    - role: "Associate Producer"
+      name: "William J. Kenney"
+      person_id: "pbp-williamjkenney"
+    - role: "Executive Producer"
+      name: "Dodger Management Group"
+      person_id: "23691"
+    - role: "Executive Producer"
+      name: "Sally Campbell Morse"
+      person_id: "97900"
+    - role: "Executive Producer"
+      name: "Mimi Intagliata"
+      person_id: "pbp-mimiintagliata"
+    - role: "Executive Producer"
+      name: "Staci Levine"
+      person_id: "100754"
+    - role: "Executive Producer"
+      name: "Jennifer F Vaughan"
+      person_id: "54520"
+    - role: "Consulting Producer"
+      name: "Lauren Mitchell"
+      person_id: "65083"
   crew:
     - role: "assistant stage manager"
+      name: "Brian Bogin"
+      person_id: "12805"
+    - role: "Production Stage Manager"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - role: "Stage Manager"
+      name: "Karen Moore"
+      person_id: "61815"
+    - role: "Assistant Stage Manager"
       name: "Brian Bogin"
       person_id: "12805"
   orchestra:
@@ -345,6 +722,42 @@ people:
     - instrument: "keyboards"
       performer: "Susan Draus"
       person_id: "102073"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Susan Draus"
+      person_id: "102073"
+      chair: null
+    - instrument: "Accordion"
+      performer: "Henry Aronson"
+      person_id: "45987"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Henry Aronson"
+      person_id: "45987"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Arbo"
+      person_id: "56780"
+      chair: null
+    - instrument: "Drums"
+      performer: "Frank Pagano"
+      person_id: "35831"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Chris Biesterfeldt"
+      person_id: "17676"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Larry Saltzman"
+      person_id: "64790"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bill Hayes"
+      person_id: "11148"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Matt Hong"
+      person_id: "76588"
       chair: null
   replacements: []
 box_office:
@@ -465,11 +878,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -505,7 +915,8 @@ Good Vibrations is a Broadway musical conceived and produced by Nina L. Keneally
 | Field | Value |
 | --- | --- |
 | Opened | 2005-02-02 |
-| Previewed from | — |
+| Previewed from | 2004-12-20 |
+| Previews | 50 |
 | Closed | 2005-04-24 |
 | Performances | 94 |
 | Intermissions | 1 |
@@ -521,11 +932,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bikini Girl; Ensemble | Amanda Kloots Larsen |
 | Bobby | David Larsen |
 | Caroline | Kate Reinders |
 | Class President | Tom Deckman |
+| Class President; Ensemble; Giggles Manager | Tom Deckman |
+| Country Dude; Ensemble; Surfer Guy | John Jeffrey Martin |
 | Cowboy | Heath Calvert |
+| Cowboy; Ensemble; Surfer Guy | Heath Calvert |
+| Dave | Brandon Sean Wardell |
 | Dave | Brandon Wardell |
+| Dean; Ensemble; Surfer Guy | David Reiser |
+| Deirdre; Ensemble | Jackie Seiden |
 | Eddie | Tituss Burgess |
 | Ensemble | Surfer Guy |
 | Ensemble | Tracee Beazer |
@@ -536,6 +954,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jesse Nager |
 | Ensemble | Milena Govich |
 | Ensemble | Sarah Glendening |
+| Ensemble; Jan | Sebastian Arcelus |
+| Ensemble; Randy; Surfer Guy | Chad Kimball |
+| Ensemble; Rhonda | Milena Govich |
+| Ensemble; Surfer Guy | Jesse Nager |
+| Ensemble; Wendy | Tracee Beazer |
 | Jan | Sebastian Arcelus |
 | Marcella | Jessica Snow Wilson |
 | Performer | Steve Morgan |
@@ -551,12 +974,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bobby; Eddie | Chad Kimball | Understudy/Swing |
+| Caroline | Sarah Glendening | Understudy/Swing |
+| Class President; Eddie; Giggles Manager; Randy | Jesse Nager | Understudy/Swing |
+| Dave | John Jeffrey Martin | Understudy/Swing |
+| Dave; Jan | David Reiser | Understudy/Swing |
+| Marcella | Tracee Beazer | Understudy/Swing |
+| Rhonda | Allison Spratt | Understudy/Swing |
+| Rhonda | Jackie Seiden | Understudy/Swing |
+| Surfer Guy | Joe Paparella | Understudy/Swing |
+| Swing; Bikini Girl | Vasthy Mompoint | Understudy/Swing |
+| Swing; Bikini Girl; Caroline; Marcella | Krysta Rodriguez | Understudy/Swing |
+| Swing; Bobby; Country Dude; Cowboy; Dean | Steve Morgan | Understudy/Swing |
+| Swing; Class President; Country Dude; Cowboy; Dean; Giggles Manager; Jan; Randy | Carlos L Encinias | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Henry Aronson |
+| Music Orchestrations | Steve Margoshes |
+| Musical Director | Susan Draus |
+| Musical Supervisor | David Holcenberg |
 | associate conductor | Henry Aronson |
 | composer | Brian Wilson |
 | dance music arranger | Jeff Kazee |
@@ -567,6 +1012,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Cherice Barton, Jodi Melnick, Larry Keigwin |
+| Associate Choreographer | Lisa Shriver, Tyce Diorio |
+| Associate Director | Seth Sklar Heyn |
+| Choreographer | John Carrafa |
+| Director | John Carrafa |
 | assistant choreographer | Jodi Melnick |
 | associate director | Seth Sklar Heyn |
 | director | David Warren |
@@ -575,6 +1025,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | China Lee, Elizabeth Flauto |
+| Assistant Lighting Design | Anne McMills, Jen Schriever |
+| Assistant Projection Design | Bennett Beckenstein, Gareth Smith, Matthew Myhrum |
+| Assistant Scenic Design | Daniela Salgado Galli, Edward Pisoni, Gaetane Bertol, Heesoo Kim, Rachel Short Janocko, Thomas Peter Sarr |
+| Assistant Sound Design | Susan Ash |
+| Associate Costume Design | Alejo Vietti |
+| Associate Lighting Design | Mark T Simpson |
+| Associate Projection Design | Jacob Daniel Pinholster |
+| Associate Scenic Design | Larry Gruber |
+| Costume Design | Jess Goldstein |
+| Hair Design | Charles G LaPointe |
+| Lighting Design | Brian MacDevitt, Jason Lyons |
+| Projection Design | Elaine J McCarthy |
+| Scenic Design | Heidi Ettinger |
+| Sound Design | Thomas Morse |
+| Wig Design | Charles G LaPointe |
 | assistant costume designer | China Lee |
 | assistant lighting designer | Jennifer Schriever |
 | assistant projection designer | Gareth Smith |
@@ -594,6 +1060,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Tim Hurley |
+| Associate Producer | Silverman Partners, William J. Kenney |
+| Casting | The TRC Company |
+| Company Manager | Alissa Zulvergold, Doug Rodgers, Sandra Carlson |
+| Consulting Producer | Lauren Mitchell |
+| Executive Producer | Dodger Management Group, Jennifer F Vaughan, Mimi Intagliata, Sally Campbell Morse, Staci Levine, Steven H David |
+| General Manager | Steven H David |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Dodger Marketing |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Heath Schwartz, Susanne Tighe |
+| Producer | Joop Van+Den+Ende, Michael Watt, NCJ Productions, Shamrock Partners, Sports and Entertainment Limited, Stage Holding, The Gordon/Frost Organization, The+Dodgers, TheatreDreams, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Alissa Zulvergold |
 | associate producer | Silverman Partners |
@@ -611,12 +1089,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Brian Bogin |
+| Production Stage Manager | Peter Wolf |
+| Stage Manager | Karen Moore |
 | assistant stage manager | Brian Bogin |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Accordion | Henry Aronson |
+| Bass | John Arbo |
+| Drums | Frank Pagano |
+| Guitar | Chris Biesterfeldt, Larry Saltzman |
+| Keyboards | Henry Aronson, Susan Draus |
+| Percussion | Bill Hayes |
+| Reeds | Matt Hong |
 | bass | John Arbo |
 | drums | Frank Pagano |
 | guitar | Larry Saltzman |
@@ -628,6 +1116,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Richard Dresser |
+| Conducted | Susan Draus |
+| Dance Arrangements | Henry Aronson, Jeff Kazee |
+| Dance Captain | Carlos L Encinias |
+| Fight Captain | Steve Morgan |
+| Lyrics | Brian Wilson, The Beach Boys |
+| Music | Brian Wilson, The Beach Boys |
+| Music Arrangements | David Holcenberg |
+| Music Consultant | Van Dyke Parks |
+| Music Copying | Chelsea Music Services, Inc., Paul Holderbaum |
+| Musical Coordinator | John Miller |
+| Originally Presented | New York Stage and Film Company, Powerhouse Theater |
+| Photographer | Carol Rosegg, Joan Marcus |
+| Promotions | HHC Marketing |
+| Synthesizer Programmer | Henry Aronson |
+| Technical Supervision | Teckeneally, Inc. |
 | bookwriter | Richard Dresser |
 | dance captain | Carlos L Encinias |
 | fight captain | Steve Morgan |
@@ -668,14 +1172,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -207,6 +207,7 @@ The play was reworked as one of three plot strands in a 1982 revival by Alan Ayc
 | --- | --- |
 | Opened | 1929-03-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 30 |
 | Intermissions | 0 |
@@ -241,6 +242,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

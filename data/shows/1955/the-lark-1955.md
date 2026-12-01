@@ -261,6 +261,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Leo Ciceri"
+      person_id: "66050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Monk; A Soldier"
+      performer: "Vincent Beck"
+      person_id: "107392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Monk; A Soldier; Scribe"
+      performer: "Joseph Bernard"
+      person_id: "59422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Monk; A Soldier"
+      performer: "Michael Conrad"
+      person_id: "78547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain La Hire; Monsieur de la Tremouille"
+      performer: "Bruce Gordon"
+      person_id: "13173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Monk; A Soldier"
+      performer: "Edgar Grower"
+      person_id: "26906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Monk; A Soldier"
+      performer: "Milton Katselas"
+      person_id: "80091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Monk; A Soldier"
+      performer: "William Lennard"
+      person_id: "111062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Monk; A Soldier"
+      performer: "Michael Price"
+      person_id: "79079"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -269,8 +332,16 @@ people:
       role: "composer (incidental music)"
       name: "Leonard Bernstein"
       person_id: "66345"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Leonard Bernstein"
+      person_id: "66345"
     - department: "direction"
       role: "director"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "direction"
+      role: "Director"
       name: "Joseph Anthony"
       person_id: "59389"
     - department: "design"
@@ -281,8 +352,31 @@ people:
       role: "lighting designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Frank Spencer"
+      person_id: "35974"
   producers:
     - role: "producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
@@ -295,6 +389,15 @@ people:
     - role: "stage manager"
       name: "Perry Bruskin"
       person_id: "88929"
+    - role: "Production Stage Manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Stage Manager"
+      name: "Perry Bruskin"
+      person_id: "88929"
+    - role: "Assistant Stage Manager"
+      name: "Joseph Bernard"
+      person_id: "59422"
   orchestra: []
   replacements: []
 box_office:
@@ -454,6 +557,7 @@ The two stars of the play reprised their roles in a 1957 television production o
 | --- | --- |
 | Opened | 1955-11-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-06-02 |
 | Performances | 229 |
 | Intermissions | 0 |
@@ -480,6 +584,13 @@ No pre-Broadway engagement recorded.
 | A Lady of the Court | Ruth Maynard |
 | A Monk | Joe Bernard |
 | A Monk | Michael Price |
+| A Monk; A Soldier | Vincent Beck |
+| A Monk; A Soldier | William Lennard |
+| A Monk; A Soldier | Edgar Grower |
+| A Monk; A Soldier | Michael Conrad |
+| A Monk; A Soldier | Michael Price |
+| A Monk; A Soldier | Milton Katselas |
+| A Monk; A Soldier; Scribe | Joseph Bernard |
 | A Soldier | William Lennard |
 | A Soldier | Edgar Grower |
 | A Soldier | Michael Conrad |
@@ -489,6 +600,7 @@ No pre-Broadway engagement recorded.
 | Brother | John Reese |
 | Brother Ladvenu | Michael Higgins |
 | Captain La Hire | Bruce Gordon |
+| Captain La Hire; Monsieur de la Tremouille | Bruce Gordon |
 | Cauchon | Boris Karloff |
 | English Soldier | Edward Knight |
 | Executioner | Ralph Roberts |
@@ -501,6 +613,7 @@ No pre-Broadway engagement recorded.
 | The Inquisitor | Joseph Wiseman |
 | The Promoter | Roger De+Koven |
 | The Young Queen | Joan Elan |
+| Unnamed role | Leo Ciceri |
 | Warwick | Christopher Plummer |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -509,22 +622,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Leonard Bernstein |
 | composer (incidental music) | Leonard Bernstein |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Anthony |
 | director | Joseph Anthony |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Frank Spencer |
+| Assistant Scenic Design | John Harvey |
+| Costume Design | Alvin Colt |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Alvin Colt |
 | lighting designer | Jo Mielziner |
 
@@ -532,6 +656,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard Skinner |
+| General Manager | Max Allentuck |
+| Press Representative | Martin Schwartz, Peggy Phillips, Richard Maney |
+| Producer | Kermit Bloomgarden |
 | company manager | Richard Skinner |
 | general manager | Max Allentuck |
 | press representative | Martin Schwartz |
@@ -541,6 +669,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joseph Bernard |
+| Production Stage Manager | Bill Ross |
+| Stage Manager | Perry Bruskin |
 | assistant stage manager | Joe Bernard |
 | production stage manager | Bill Ross |
 | stage manager | Perry Bruskin |
@@ -553,6 +684,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Lillian Hellman |
+| Dramaturg | Anne Gordon |
+| Writer | Jean Anouilh |
 | assistant to mr. colt | Frank Spencer |
 | assistant to mr. mielziner | John Harvey |
 | playwright | Jean Anouilh |

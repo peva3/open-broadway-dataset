@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Everett T. George"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,12 +136,23 @@ people:
       role: "director"
       name: "William Castle"
       person_id: "110372"
+    - department: "direction"
+      role: "Director"
+      name: "William Castle"
+      person_id: "110372"
     - department: "design"
       role: "scenic designer"
       name: "Willis Knighton"
       person_id: "111801"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Willis Knighton"
+      person_id: "111801"
   producers:
     - role: "producer"
+      name: "H Clay Blaney"
+      person_id: "42546"
+    - role: "Producer"
       name: "H Clay Blaney"
       person_id: "42546"
   crew: []
@@ -202,6 +220,7 @@ sources:
 | --- | --- |
 | Opened | 1944-10-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-11-04 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -222,6 +241,7 @@ No pre-Broadway engagement recorded.
 | Doctor Hester | Dann Malloy |
 | Ellen Thorne | Nancy Butler |
 | Everett T. George | Le Roi Operti |
+| Everett T. George | LeRoi Operti |
 | Horace Craig | Forrest Orr |
 | John MacGregor | Whitford Kane |
 | Manny Siegelmann | Al Shean |
@@ -237,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -245,18 +269,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Castle |
 | director | William Castle |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Willis Knighton |
 | scenic designer | Willis Knighton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | H Clay Blaney |
 | producer | H Clay Blaney |
 
 ## Stage Crew
@@ -271,6 +298,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jane Hinton |
 | playwright | Jane Hinton |
 
 ## Box Office

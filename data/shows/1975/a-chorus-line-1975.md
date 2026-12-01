@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-07-25"
   opening: "1975-07-25"
   closing: "1990-04-28"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1975-07-25"
       end: "1990-04-28"
@@ -226,7 +226,193 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Kristine"
+      performer: "Renee Baughman"
+      person_id: "92175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheila"
+      performer: "Kelly Bishop"
+      person_id: "63072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Val"
+      performer: "Pamela Blair"
+      person_id: "86612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "Wayne Cilento"
+      person_id: "109592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie"
+      performer: "Kay Cole"
+      person_id: "62820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richie"
+      performer: "Ronald Dennis"
+      person_id: "95744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judy"
+      performer: "Patricia Garland"
+      person_id: "86987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don"
+      performer: "Ron Kuhlman"
+      person_id: "95638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bebe"
+      performer: "Nancy Lane"
+      person_id: "83521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Connie"
+      performer: "Baayork Lee"
+      person_id: "8018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diana"
+      performer: "Priscilla Lopez"
+      person_id: "90430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mark"
+      performer: "Cameron Mason"
+      person_id: "14048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cassie"
+      performer: "Donna McKechnie"
+      person_id: "24465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al"
+      performer: "Don Percassi"
+      person_id: "24063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greg"
+      performer: "Michel Stuart"
+      person_id: "79367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby"
+      performer: "Thomas J Walsh"
+      person_id: "104566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul"
+      performer: "Sammy Williams"
+      person_id: "98289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vicki"
+      performer: "Crissy Wilzak"
+      person_id: "pbp-crissywilzak"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Paul; Richie"
+      performer: "Chuck Cissel"
+      person_id: "18206"
+      covers: null
+      start: null
+      end: null
+    - character: "Zach"
+      performer: "Clive Clerk"
+      person_id: "19183"
+      covers: null
+      start: null
+      end: null
+    - character: "Connie; Kristine; Maggie"
+      performer: "Donna Drake"
+      person_id: "24440"
+      covers: null
+      start: null
+      end: null
+    - character: "Don; Mark"
+      performer: "Brandt Edwards"
+      person_id: "12680"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassie; Sheila"
+      performer: "Carolyn Kirsch"
+      person_id: "15031"
+      covers: null
+      start: null
+      end: null
+    - character: "Al; Mike"
+      performer: "John Mineo"
+      person_id: "58173"
+      covers: null
+      start: null
+      end: null
+    - character: "Bebe; Diana"
+      performer: "Carole Schweid"
+      person_id: "14879"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby; Greg; Larry"
+      performer: "Michael Serrecchia"
+      person_id: "79162"
+      covers: null
+      start: null
+      end: null
+    - character: "Judy; Val"
+      performer: "Crissy Wilzak"
+      person_id: "pbp-crissywilzak"
+      covers: null
+      start: null
+      end: null
+    - character: "Judy"
+      performer: "Joanna Zercher"
+      person_id: "pbp-joannazercher"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -250,6 +436,42 @@ people:
       role: "composer"
       name: "Marvin Hamlisch"
       person_id: "75467"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jerry Goldberg"
+      person_id: "54933"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Vincent Fanuele"
+      person_id: "107419"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jerry Goldberg"
+      person_id: "54933"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Rogers"
+      person_id: "94746"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Bill Byers"
+      person_id: "11063"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
     - department: "direction"
       role: "co-choreographer"
       name: "Bob Avian"
@@ -258,6 +480,26 @@ people:
       role: "director"
       name: "Michael Bennett"
       person_id: "78460"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "Co-Choreographer"
+      name: "Bob Avian"
+      person_id: "11920"
+    - department: "direction"
+      role: "Technical Director for the NYSF"
+      name: "Mervyn Haines Jr."
+      person_id: "78318"
+    - department: "direction"
+      role: "Casting Director for NYSF"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -274,6 +516,22 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -290,6 +548,18 @@ people:
     - role: "producer (in association with)"
       name: "Inc. Plum Productions"
       person_id: "90258"
+    - role: "Producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+    - role: "Associate Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Original Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
+    - role: "Executive Producer of NYSF"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
   crew:
     - role: "assistant stage manager"
       name: "Fraser Ellis"
@@ -300,6 +570,30 @@ people:
     - role: "production stage manager"
       name: "Tom Porter"
       person_id: "105566"
+    - role: "Production Manager for NYSF"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "Production Stage Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Stage Manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "Assistant Stage Manager"
+      name: "Scott Allen"
+      person_id: "98925"
+    - role: "Production Stage Manager"
+      name: "Tom Porter"
+      person_id: "105566"
+    - role: "Stage Manager"
+      name: "Ronald Stafford"
+      person_id: "95815"
+    - role: "Stage Manager"
+      name: "Wendy Mansfield"
+      person_id: "pbp-wendymansfield"
+    - role: "Stage Manager"
+      name: "Christopher Gregory"
+      person_id: "18083"
   orchestra:
     - instrument: "percussion"
       performer: "Benjamin Herman"
@@ -345,7 +639,855 @@ people:
       performer: "Vincent Forchetti"
       person_id: "107421"
       chair: null
-  replacements: []
+    - instrument: "Bass Guitar"
+      performer: "Roland Wilson"
+      person_id: "95527"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Blaise Turi"
+      person_id: "11705"
+      chair: null
+    - instrument: "Drums"
+      performer: "Allen Herman"
+      person_id: "3773"
+      chair: null
+    - instrument: "Guitars"
+      performer: "George Davis Jr."
+      person_id: "38581"
+      chair: null
+    - instrument: "Harp"
+      performer: "Bernice Horowitz"
+      person_id: "9750"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Fran Liebergall"
+      person_id: "34496"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Benjamin Herman"
+      person_id: "9405"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Buzz Brauner"
+      person_id: "13613"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Norman Wells"
+      person_id: "85520"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Marvin Roth"
+      person_id: "pbp-marvinroth"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Joseph Maggio"
+      person_id: "pbp-josephmaggio"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Vincent Forchetti"
+      person_id: "107421"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Gordon Early Anderson"
+      person_id: "pbp-gordonearlyanderson"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Al Mattaliano"
+      person_id: "pbp-almattaliano"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Robert Millikan"
+      person_id: "pbp-robertmillikan"
+      chair: null
+    - instrument: "Upright Bass"
+      performer: "Jaime Austria"
+      person_id: "pbp-jaimeaustria"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Brad McDougall"
+      person_id: "pbp-bradmcdougall"
+      chair: null
+    - instrument: "Drums"
+      performer: "Dorian McGee"
+      person_id: "24601"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Joe Ravo"
+      person_id: "56477"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Nicholas Archer"
+      person_id: "84531"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Kenneth Dybisz"
+      person_id: "pbp-kennethdybisz"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Frosk"
+      person_id: "pbp-johnfrosk"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stephen Bourneuf"
+      person_id: "101208"
+      character: "Al"
+    - role: "Replacement Performer"
+      name: "Bill Nabel"
+      person_id: "11220"
+      character: "Al"
+    - role: "Replacement Performer"
+      name: "Charlie Marcus"
+      person_id: "17222"
+      character: "Al"
+    - role: "Replacement Performer"
+      name: "Jerry Colker"
+      person_id: "54905"
+      character: "Al"
+    - role: "Replacement Performer"
+      name: "Philip Perry"
+      person_id: "89812"
+      character: "Al"
+    - role: "Replacement Performer"
+      name: "Tommy Re"
+      person_id: "pbp-tommyre"
+      character: "Al"
+    - role: "Replacement Performer"
+      name: "John Mineo"
+      person_id: "58173"
+      character: "Al; Jarad"
+    - role: "Replacement Performer"
+      name: "Kevin McCready"
+      person_id: "63679"
+      character: "Al; Larry; Mike; Zach"
+    - role: "Replacement Performer"
+      name: "Buddy Balou"
+      person_id: "13404"
+      character: "Al; Mike"
+    - role: "Replacement Performer"
+      name: "Dean Badolato"
+      person_id: "22557"
+      character: "Al; Mike"
+    - role: "Replacement Performer"
+      name: "Mark Bove"
+      person_id: "74589"
+      character: "Al; Mike"
+    - role: "Replacement Performer"
+      name: "James Warren"
+      person_id: "pbp-jameswarren"
+      character: "Al; Zach"
+    - role: "Replacement Performer"
+      name: "Fern Fitzgerald"
+      person_id: "pbp-fernfitzgerald"
+      character: "Audré"
+    - role: "Replacement Performer"
+      name: "Tracy Shayne"
+      person_id: "106088"
+      character: "Barbara; Bebe; Lois; Bebe; Diana; Maggie"
+    - role: "Replacement Performer"
+      name: "Patti D'Beck"
+      person_id: "87343"
+      character: "Barbara; Lois; Bebe; Cassie; Diana; Judy; Kristine"
+    - role: "Replacement Performer"
+      name: "Gillian Scalici"
+      person_id: "40565"
+      character: "Bebe"
+    - role: "Replacement Performer"
+      name: "Karen Curlee"
+      person_id: "61770"
+      character: "Bebe"
+    - role: "Replacement Performer"
+      name: "Christine Maglione"
+      person_id: "pbp-christinemaglione"
+      character: "Bebe"
+    - role: "Replacement Performer"
+      name: "Karen Meister"
+      person_id: "pbp-karenmeister"
+      character: "Bebe"
+    - role: "Replacement Performer"
+      name: "Karen Ziemba"
+      person_id: "61855"
+      character: "Bebe; Hilary; Bebe; Cassie; Diana; Maggie"
+    - role: "Replacement Performer"
+      name: "Pamela Ann Wilson"
+      person_id: "pbp-pamelaannwilson"
+      character: "Bebe; Judy; Val"
+    - role: "Replacement Performer"
+      name: "René Ceballos"
+      person_id: "92260"
+      character: "Bebe; Lois"
+    - role: "Replacement Performer"
+      name: "Christopher Chadman"
+      person_id: "18039"
+      character: "Bobby"
+    - role: "Replacement Performer"
+      name: "Matt West"
+      person_id: "76641"
+      character: "Bobby"
+    - role: "Replacement Performer"
+      name: "Michael Gorman"
+      person_id: "78714"
+      character: "Bobby"
+    - role: "Replacement Performer"
+      name: "Jack McGrady"
+      person_id: "pbp-jackmcgrady"
+      character: "Bobby"
+    - role: "Replacement Performer"
+      name: "Ron Kurowski"
+      person_id: "pbp-ronkurowski"
+      character: "Bobby"
+    - role: "Replacement Performer"
+      name: "Ronald Stafford"
+      person_id: "95815"
+      character: "Bobby; Don"
+    - role: "Replacement Performer"
+      name: "Tim Cassidy"
+      person_id: "104928"
+      character: "Bobby; Don; Frank; Greg"
+    - role: "Replacement Performer"
+      name: "Pi Douglass"
+      person_id: "90131"
+      character: "Butch"
+    - role: "Replacement Performer"
+      name: "Glenn Turner"
+      person_id: "41003"
+      character: "Butch; Richie"
+    - role: "Replacement Performer"
+      name: "Keith Robert Bennett"
+      person_id: "63016"
+      character: "Butch; Richie"
+    - role: "Replacement Performer"
+      name: "Ken Rogers"
+      person_id: "63226"
+      character: "Butch; Richie"
+    - role: "Replacement Performer"
+      name: "Kevyn Morrow"
+      person_id: "63734"
+      character: "Butch; Richie"
+    - role: "Replacement Performer"
+      name: "Larry G Bailey"
+      person_id: "64699"
+      character: "Butch; Richie"
+    - role: "Replacement Performer"
+      name: "Michael Pierre Dean"
+      person_id: "79316"
+      character: "Butch; Richie"
+    - role: "Replacement Performer"
+      name: "Roscoe Gilliam"
+      person_id: "pbp-roscoegilliam"
+      character: "Butch; Richie"
+    - role: "Replacement Performer"
+      name: "Kevin Chinn"
+      person_id: "pbp-kevinchinn"
+      character: "Butch; Richie; Richie"
+    - role: "Replacement Performer"
+      name: "Cheryl Clark"
+      person_id: "17493"
+      character: "Cassie"
+    - role: "Replacement Performer"
+      name: "Ann Reinking"
+      person_id: "5393"
+      character: "Cassie"
+    - role: "Replacement Performer"
+      name: "Chesley Santoro"
+      person_id: "pbp-chesleysantoro"
+      character: "Cassie; Diana; Maggie"
+    - role: "Replacement Performer"
+      name: "Candace Tovar"
+      person_id: "14124"
+      character: "Cassie; Jenny; Sheila"
+    - role: "Replacement Performer"
+      name: "Angelique Ilo"
+      person_id: "5016"
+      character: "Cassie; Judy; Cassie"
+    - role: "Replacement Performer"
+      name: "Vicki Frederick"
+      person_id: "107097"
+      character: "Cassie; Lois"
+    - role: "Replacement Performer"
+      name: "Pamela Sousa"
+      person_id: "86686"
+      character: "Cassie; Lois"
+    - role: "Replacement Performer"
+      name: "Laurie Gamache"
+      person_id: "65186"
+      character: "Cassie; Lois; Bebe; Cassie; Judy; Kristine"
+    - role: "Replacement Performer"
+      name: "Wanda Richert"
+      person_id: "109408"
+      character: "Cassie; Val"
+    - role: "Replacement Performer"
+      name: "Deborah Henry"
+      person_id: "pbp-deborahhenry"
+      character: "Cassie; Val; Cassie"
+    - role: "Replacement Performer"
+      name: "Suzen Murakoshi"
+      person_id: "102400"
+      character: "Connie"
+    - role: "Replacement Performer"
+      name: "Janet Wong"
+      person_id: "52966"
+      character: "Connie"
+    - role: "Replacement Performer"
+      name: "Lauren Tom"
+      person_id: "65101"
+      character: "Connie"
+    - role: "Replacement Performer"
+      name: "Sachi Shimizu"
+      person_id: "97746"
+      character: "Connie"
+    - role: "Replacement Performer"
+      name: "Lauren Kayahara"
+      person_id: "pbp-laurenkayahara"
+      character: "Connie"
+    - role: "Replacement Performer"
+      name: "Lily-Lee Wong"
+      person_id: "pbp-lilyleewong"
+      character: "Connie"
+    - role: "Replacement Performer"
+      name: "Carole Schweid"
+      person_id: "14879"
+      character: "Diana"
+    - role: "Replacement Performer"
+      name: "Chris Bocchino"
+      person_id: "17677"
+      character: "Diana"
+    - role: "Replacement Performer"
+      name: "Kay Cole"
+      person_id: "62820"
+      character: "Diana"
+    - role: "Replacement Performer"
+      name: "Loida Santos"
+      person_id: "68284"
+      character: "Diana"
+    - role: "Replacement Performer"
+      name: "Mercedes Perez"
+      person_id: "78214"
+      character: "Diana"
+    - role: "Replacement Performer"
+      name: "Barbara Luna"
+      person_id: "8300"
+      character: "Diana"
+    - role: "Replacement Performer"
+      name: "Rebecca York"
+      person_id: "91915"
+      character: "Diana"
+    - role: "Replacement Performer"
+      name: "Arminae Azarian"
+      person_id: "pbp-arminaeazarian"
+      character: "Diana"
+    - role: "Replacement Performer"
+      name: "Roxann Dawson"
+      person_id: "pbp-roxanndawson"
+      character: "Diana"
+    - role: "Replacement Performer"
+      name: "Diane Fratantoni"
+      person_id: "23377"
+      character: "Diana; Tricia; Bebe; Connie; Diana; Maggie; Val"
+    - role: "Replacement Performer"
+      name: "David Thomé"
+      person_id: "22343"
+      character: "Don"
+    - role: "Replacement Performer"
+      name: "Michal Weir"
+      person_id: "79328"
+      character: "Don"
+    - role: "Replacement Performer"
+      name: "Keith Bernardo"
+      person_id: "pbp-keithbernardo"
+      character: "Don"
+    - role: "Replacement Performer"
+      name: "Randy Clements"
+      person_id: "pbp-randyclements"
+      character: "Don"
+    - role: "Replacement Performer"
+      name: "Dennis Edenfield"
+      person_id: "23032"
+      character: "Don; Mike"
+    - role: "Replacement Performer"
+      name: "Michael Danek"
+      person_id: "78580"
+      character: "Don; Zach"
+    - role: "Replacement Performer"
+      name: "Sam Piperato"
+      person_id: "pbp-sampiperato"
+      character: "Douglas; Bobby; Larry; Mike"
+    - role: "Replacement Performer"
+      name: "Frank Kliegel"
+      person_id: "pbp-frankkliegel"
+      character: "Douglas; Tom; Bobby; Don; Zach"
+    - role: "Replacement Performer"
+      name: "Jon Michael Richardson"
+      person_id: "pbp-jonmichaelrichardson"
+      character: "Ed; Bobby; Greg"
+    - role: "Replacement Performer"
+      name: "Tom Kosis"
+      person_id: "105474"
+      character: "Ed; Larry; Mark"
+    - role: "Replacement Performer"
+      name: "Joe Langworth"
+      person_id: "56375"
+      character: "Ed; Larry; Mark"
+    - role: "Replacement Performer"
+      name: "David Fredericks"
+      person_id: "21741"
+      character: "Ed; Rick; Larry; Mark"
+    - role: "Replacement Performer"
+      name: "William Mead"
+      person_id: "pbp-williammead"
+      character: "Frank; Al; Greg; Mike"
+    - role: "Replacement Performer"
+      name: "Fraser Ellis"
+      person_id: "36267"
+      character: "Frank; Herman; Bobby; Don; Mark"
+    - role: "Replacement Performer"
+      name: "Troy Garza"
+      person_id: "pbp-troygarza"
+      character: "Frank; Jarad; Al; Greg; Larry; Mark; Mike; Paul"
+    - role: "Replacement Performer"
+      name: "Morris Freed"
+      person_id: "pbp-morrisfreed"
+      character: "Frank; Mark"
+    - role: "Replacement Performer"
+      name: "Justin Ross"
+      person_id: "61597"
+      character: "Greg"
+    - role: "Replacement Performer"
+      name: "Ron Navarre"
+      person_id: "95660"
+      character: "Greg"
+    - role: "Replacement Performer"
+      name: "Danny Weathers"
+      person_id: "pbp-dannyweathers"
+      character: "Greg"
+    - role: "Replacement Performer"
+      name: "Doug Friedman"
+      person_id: "pbp-dougfriedman"
+      character: "Greg"
+    - role: "Replacement Performer"
+      name: "D Bradley Jones"
+      person_id: "20305"
+      character: "Greg; Herman; Bobby"
+    - role: "Replacement Performer"
+      name: "Donna M Pompei"
+      person_id: "24461"
+      character: "Hilary; Bebe; Connie; Diana; Maggie; Val"
+    - role: "Replacement Performer"
+      name: "Cynthia Onrubia"
+      person_id: "20226"
+      character: "Hilary; Tricia; Tricia; Vicki; Connie"
+    - role: "Replacement Performer"
+      name: "Sandahl Bergman"
+      person_id: "98440"
+      character: "Judy"
+    - role: "Replacement Performer"
+      name: "Jannet Morantz"
+      person_id: "pbp-jannetmorantz"
+      character: "Judy"
+    - role: "Replacement Performer"
+      name: "Melissa Randel"
+      person_id: "pbp-melissarandel"
+      character: "Judy"
+    - role: "Replacement Performer"
+      name: "Victoria Tabaka"
+      person_id: "pbp-victoriatabaka"
+      character: "Judy"
+    - role: "Replacement Performer"
+      name: "Carol Marik"
+      person_id: "pbp-carolmarik"
+      character: "Judy; Sheila; Vicki"
+    - role: "Replacement Performer"
+      name: "Murphy Cross"
+      person_id: "83011"
+      character: "Judy; Val"
+    - role: "Replacement Performer"
+      name: "Deborah Geffner"
+      person_id: "22680"
+      character: "Kristine"
+    - role: "Replacement Performer"
+      name: "Kathy Flynn McGrath"
+      person_id: "62718"
+      character: "Kristine"
+    - role: "Replacement Performer"
+      name: "Kerry Casserly"
+      person_id: "63563"
+      character: "Kristine"
+    - role: "Replacement Performer"
+      name: "PJ Mann"
+      person_id: "86512"
+      character: "Kristine"
+    - role: "Replacement Performer"
+      name: "Christine Barker"
+      person_id: "pbp-christinebarker"
+      character: "Kristine"
+    - role: "Replacement Performer"
+      name: "Cookie Vazquez"
+      person_id: "pbp-cookievazquez"
+      character: "Kristine"
+    - role: "Replacement Performer"
+      name: "Flynn McMichaels"
+      person_id: "pbp-flynnmcmichaels"
+      character: "Kristine"
+    - role: "Replacement Performer"
+      name: "Cynthia Fleming"
+      person_id: "pbp-cynthiafleming"
+      character: "Kristine; Vicki; Cassie; Kristine; Sheila"
+    - role: "Replacement Performer"
+      name: "Adam Grammis"
+      person_id: "780"
+      character: "Larry"
+    - role: "Replacement Performer"
+      name: "Michael-Day Pitts"
+      person_id: "pbp-michaeldaypitts"
+      character: "Larry; Greg"
+    - role: "Replacement Performer"
+      name: "Paul Charles"
+      person_id: "87510"
+      character: "Larry; Mark; Mike"
+    - role: "Replacement Performer"
+      name: "Michael Ricardo"
+      person_id: "79107"
+      character: "Larry; Mike"
+    - role: "Replacement Performer"
+      name: "Richard Hart"
+      person_id: "92799"
+      character: "Larry; Mike"
+    - role: "Replacement Performer"
+      name: "Catherine Cooper"
+      person_id: "15347"
+      character: "Linda; Cassie; Sheila; Val"
+    - role: "Replacement Performer"
+      name: "Diane Duncan"
+      person_id: "23370"
+      character: "Linda; Judy; Kristine; Sheila"
+    - role: "Replacement Performer"
+      name: "Niki Harris"
+      person_id: "84835"
+      character: "Linda; Judy; Sheila; Val"
+    - role: "Replacement Performer"
+      name: "Dana Moore"
+      person_id: "20806"
+      character: "Linda; Sheila; Vicki; Cassie; Judy; Sheila"
+    - role: "Replacement Performer"
+      name: "Paula Leggett Chase"
+      person_id: "88150"
+      character: "Linda; Vicki; Judy; Kristine; Sheila"
+    - role: "Replacement Performer"
+      name: "Julie Pars"
+      person_id: "61230"
+      character: "Lois; Judy; Kristine; Val"
+    - role: "Replacement Performer"
+      name: "Julie Tussey"
+      person_id: "61249"
+      character: "Lois; Kristine; Val"
+    - role: "Replacement Performer"
+      name: "Susan Santoro"
+      person_id: "102182"
+      character: "Maggie"
+    - role: "Replacement Performer"
+      name: "Christina Saffran"
+      person_id: "17876"
+      character: "Maggie"
+    - role: "Replacement Performer"
+      name: "Donna Drake"
+      person_id: "24440"
+      character: "Maggie"
+    - role: "Replacement Performer"
+      name: "Michele Pigliavento"
+      person_id: "79391"
+      character: "Maggie"
+    - role: "Replacement Performer"
+      name: "Pam Klinger"
+      person_id: "86596"
+      character: "Maggie"
+    - role: "Replacement Performer"
+      name: "Lauree Berger"
+      person_id: "pbp-laureeberger"
+      character: "Maggie"
+    - role: "Replacement Performer"
+      name: "Betty Lynd"
+      person_id: "10712"
+      character: "Maggie; Agnes; Connie; Kristine; Maggie; Val"
+    - role: "Replacement Performer"
+      name: "Dorothy Dybisz"
+      person_id: "pbp-dorothydybisz"
+      character: "Maggie; Diana"
+    - role: "Replacement Performer"
+      name: "Marcia Lynn Watkins"
+      person_id: "72171"
+      character: "Maggie; Sheila"
+    - role: "Replacement Performer"
+      name: "Timothy Scott"
+      person_id: "105098"
+      character: "Mark"
+    - role: "Replacement Performer"
+      name: "Jack Noseworthy"
+      person_id: "50538"
+      character: "Mark"
+    - role: "Replacement Performer"
+      name: "Matt Zarley"
+      person_id: "76647"
+      character: "Mark"
+    - role: "Replacement Performer"
+      name: "Chris Marshall"
+      person_id: "pbp-chrismarshall"
+      character: "Mark"
+    - role: "Replacement Performer"
+      name: "Gregory Brock"
+      person_id: "pbp-gregorybrock"
+      character: "Mark"
+    - role: "Replacement Performer"
+      name: "Timothy Wahrer"
+      person_id: "pbp-timothywahrer"
+      character: "Mark"
+    - role: "Replacement Performer"
+      name: "RJ Peters"
+      person_id: "90792"
+      character: "Mark; Larry"
+    - role: "Replacement Performer"
+      name: "Brian Kelly"
+      person_id: "12887"
+      character: "Mike"
+    - role: "Replacement Performer"
+      name: "Danny Herman"
+      person_id: "21174"
+      character: "Mike"
+    - role: "Replacement Performer"
+      name: "Don Correia"
+      person_id: "23927"
+      character: "Mike"
+    - role: "Replacement Performer"
+      name: "Jim Litten"
+      person_id: "55506"
+      character: "Mike"
+    - role: "Replacement Performer"
+      name: "John Dolf"
+      person_id: "57287"
+      character: "Mike"
+    - role: "Replacement Performer"
+      name: "Michael Gruber"
+      person_id: "78736"
+      character: "Mike"
+    - role: "Replacement Performer"
+      name: "Rob Draper"
+      person_id: "93593"
+      character: "Mike"
+    - role: "Replacement Performer"
+      name: "Scott Wise"
+      person_id: "99089"
+      character: "Mike"
+    - role: "Replacement Performer"
+      name: "Cary Scott Lowenstein"
+      person_id: "pbp-caryscottlowenstein"
+      character: "Mike"
+    - role: "Replacement Performer"
+      name: "Jeff Hyslop"
+      person_id: "pbp-jeffhyslop"
+      character: "Mike"
+    - role: "Replacement Performer"
+      name: "Tommy Aguilar"
+      person_id: "105708"
+      character: "Paul"
+    - role: "Replacement Performer"
+      name: "Drew Geraci"
+      person_id: "25820"
+      character: "Paul"
+    - role: "Replacement Performer"
+      name: "Stephen Crenshaw"
+      person_id: "pbp-stephencrenshaw"
+      character: "Paul"
+    - role: "Replacement Performer"
+      name: "Wayne Meledandri"
+      person_id: "pbp-waynemeledandri"
+      character: "Paul"
+    - role: "Replacement Performer"
+      name: "George Pesaturo"
+      person_id: "pbp-georgepesaturo"
+      character: "Paul; Paul"
+    - role: "Replacement Performer"
+      name: "René Clemente"
+      person_id: "92261"
+      character: "Paul; Tom"
+    - role: "Replacement Performer"
+      name: "David Warren+Gibson"
+      person_id: "22403"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Dennis Parlato"
+      person_id: "23066"
+      character: "Ralph; Al; Don; Zach"
+    - role: "Replacement Performer"
+      name: "Wellington Perkins"
+      person_id: "109653"
+      character: "Richie"
+    - role: "Replacement Performer"
+      name: "Winston DeWitt Hemsley"
+      person_id: "112041"
+      character: "Richie"
+    - role: "Replacement Performer"
+      name: "Bruce Anthony Davis"
+      person_id: "13117"
+      character: "Richie"
+    - role: "Replacement Performer"
+      name: "Edward Love"
+      person_id: "28090"
+      character: "Richie"
+    - role: "Replacement Performer"
+      name: "Eugene Fleming"
+      person_id: "32350"
+      character: "Richie"
+    - role: "Replacement Performer"
+      name: "Gordon Owens"
+      person_id: "41334"
+      character: "Richie"
+    - role: "Replacement Performer"
+      name: "Gregg Burge"
+      person_id: "41931"
+      character: "Richie"
+    - role: "Replacement Performer"
+      name: "Ralph Glenmore"
+      person_id: "91068"
+      character: "Richie"
+    - role: "Replacement Performer"
+      name: "A. WIlliam Perkins"
+      person_id: "pbp-awilliamperkins"
+      character: "Richie"
+    - role: "Replacement Performer"
+      name: "Reggie Phoenix"
+      person_id: "pbp-reggiephoenix"
+      character: "Richie"
+    - role: "Replacement Performer"
+      name: "Matthew Pedersen"
+      person_id: "76751"
+      character: "Roy; Al; Don; Larry; Mike"
+    - role: "Replacement Performer"
+      name: "Dale Stotts"
+      person_id: "pbp-dalestotts"
+      character: "Roy; Al; Don; Larry; Mike"
+    - role: "Replacement Performer"
+      name: "Danny Ruvolo"
+      person_id: "21202"
+      character: "Roy; Al; Greg; Larry; Mike; Paul"
+    - role: "Replacement Performer"
+      name: "Evan Pappas"
+      person_id: "32722"
+      character: "Roy; Al; Larry; Paul"
+    - role: "Replacement Performer"
+      name: "Dennis Daniels"
+      person_id: "23023"
+      character: "Roy; Al; Mike"
+    - role: "Replacement Performer"
+      name: "Steve Riley"
+      person_id: "pbp-steveriley"
+      character: "Sam; Al"
+    - role: "Replacement Performer"
+      name: "James Beaumont"
+      person_id: "pbp-jamesbeaumont"
+      character: "Sam; Larry; Mark; Paul"
+    - role: "Replacement Performer"
+      name: "Susan Danielle"
+      person_id: "102062"
+      character: "Sheila"
+    - role: "Replacement Performer"
+      name: "Jan Leigh Herndon"
+      person_id: "52406"
+      character: "Sheila"
+    - role: "Replacement Performer"
+      name: "Jane Summerhays"
+      person_id: "52771"
+      character: "Sheila"
+    - role: "Replacement Performer"
+      name: "Kathrynann Wright"
+      person_id: "62698"
+      character: "Sheila"
+    - role: "Replacement Performer"
+      name: "Bebe Neuwirth"
+      person_id: "8957"
+      character: "Sheila; Cassie"
+    - role: "Replacement Performer"
+      name: "Carlos Lopez"
+      person_id: "14517"
+      character: "Tom; Al; Mark; Mike; Paul"
+    - role: "Replacement Performer"
+      name: "Matthew Inge"
+      person_id: "76712"
+      character: "Tom; Paul"
+    - role: "Replacement Performer"
+      name: "Anthony Inneo"
+      person_id: "6185"
+      character: "Tom; Zach"
+    - role: "Replacement Performer"
+      name: "Tim Millett"
+      person_id: "pbp-timmillett"
+      character: "Tom; Zach; Don; Larry; Zach"
+    - role: "Replacement Performer"
+      name: "Robin Lyon"
+      person_id: "pbp-robinlyon"
+      character: "Tricia; Bebe; Diana; Maggie; Val"
+    - role: "Replacement Performer"
+      name: "Kiel Junius"
+      person_id: "pbp-kieljunius"
+      character: "Tricia; Connie; Maggie; Val"
+    - role: "Replacement Performer"
+      name: "DeLee Lively"
+      person_id: "22530"
+      character: "Val"
+    - role: "Replacement Performer"
+      name: "Mitzi Hamilton"
+      person_id: "81232"
+      character: "Val"
+    - role: "Replacement Performer"
+      name: "Barbara Monte Britton"
+      person_id: "8330"
+      character: "Val"
+    - role: "Replacement Performer"
+      name: "Lois Englund"
+      person_id: "pbp-loisenglund"
+      character: "Val"
+    - role: "Replacement Performer"
+      name: "Diana Kavilis"
+      person_id: "pbp-dianakavilis"
+      character: "Val; Cassie; Diana"
+    - role: "Replacement Performer"
+      name: "Ann Louise Schaut"
+      person_id: "pbp-annlouiseschaut"
+      character: "Vicki; Cassie; Judy; Kristine; Sheila"
+    - role: "Replacement Performer"
+      name: "Mary Ann O'Reilly"
+      person_id: "75548"
+      character: "Vicki; Judy; Val"
+    - role: "Replacement Performer"
+      name: "Joanna Zercher"
+      person_id: "pbp-joannazercher"
+      character: "Vicki; Kristine; Sheila; Val"
+    - role: "Replacement Performer"
+      name: "Steven Boockvor"
+      person_id: "101628"
+      character: "Zach"
+    - role: "Replacement Performer"
+      name: "Eivind Harum"
+      person_id: "28832"
+      character: "Zach"
+    - role: "Replacement Performer"
+      name: "Joe Bennett"
+      person_id: "56230"
+      character: "Zach"
+    - role: "Replacement Performer"
+      name: "Kurt Johnson"
+      person_id: "64220"
+      character: "Zach"
+    - role: "Replacement Performer"
+      name: "Scott Pearson"
+      person_id: "99037"
+      character: "Zach"
+    - role: "Replacement Performer"
+      name: "Don Mirault"
+      person_id: "pbp-donmirault"
+      character: "Zach"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-06-09"
@@ -1829,11 +2971,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1859,7 +2999,7 @@ sources:
 
 # A Chorus Line
 
-*Original musical · opened 25 July 1975 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 25 July 1975 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -1873,12 +3013,13 @@ The original Broadway production ran for 6,137 performances, becoming the longes
 | Field | Value |
 | --- | --- |
 | Opened | 1975-07-25 |
-| Previewed from | — |
+| Previewed from | 1975-07-25 |
+| Previews | unknown |
 | Closed | 1990-04-28 |
 | Performances | 6,137 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -1889,45 +3030,273 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Al | Don Percassi |
 | Alan DeLuca | Don Percassi |
+| Bebe | Nancy Lane |
 | Bebe Benzenheimer | Nancy Lane |
+| Bobby | Thomas J Walsh |
 | Bobby Mills III | Thomas J Walsh |
 | Butch | Chuck Cissel |
+| Cassie | Donna McKechnie |
 | Cassie Ferguson | Donna McKechnie |
+| Connie | Baayork Lee |
 | Connie Wong | Baayork Lee |
+| Diana | Priscilla Lopez |
 | Diana Morales | Carole Schweid |
 | Diana Morales | Priscilla Lopez |
+| Don | Ron Kuhlman |
 | Don Kerr | Ron Kuhlman |
 | Frank | Michael Serrecchia |
+| Greg | Michel Stuart |
 | Gregory Gardner | Michel Stuart |
+| Judy | Patricia Garland |
 | Judy Turner | Patricia Garland |
+| Kristine | Renee Baughman |
 | Kristine Urich | Renee Baughman |
 | Larry | Clive Clerk |
 | Lois | Carolyn Kirsch |
+| Maggie | Kay Cole |
 | Maggie Winslow | Kay Cole |
+| Mark | Cameron Mason |
 | Mark Anthony | Cameron Mason |
+| Mike | Wayne Cilento |
 | Mike Costa | Wayne Cilento |
 | Mike Costa | John Mineo |
+| Paul | Sammy Williams |
 | Paul San Marco | Sammy Williams |
+| Richie | Ronald Dennis |
 | Richie Walters | Ronald Dennis |
 | Roy | Scott Allen |
+| Sheila | Kelly Bishop |
 | Sheila Bryant | Carole Bishop |
 | Tom | Brandt Edwards |
 | Tricia | Donna Drake |
+| Val | Pamela Blair |
 | Valerie Clark | Pamela Blair |
 | Vicki | Crissy Wilza |
+| Vicki | Crissy Wilzak |
 | Zach | Robert LuPone |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Al; Mike | John Mineo | Understudy/Swing |
+| Bebe; Diana | Carole Schweid | Understudy/Swing |
+| Bobby; Greg; Larry | Michael Serrecchia | Understudy/Swing |
+| Cassie; Sheila | Carolyn Kirsch | Understudy/Swing |
+| Connie; Kristine; Maggie | Donna Drake | Understudy/Swing |
+| Don; Mark | Brandt Edwards | Understudy/Swing |
+| Judy | Joanna Zercher | Understudy/Swing |
+| Judy; Val | Crissy Wilzak | Understudy/Swing |
+| Paul; Richie | Chuck Cissel | Understudy/Swing |
+| Zach | Clive Clerk | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Al | Stephen Bourneuf | Replacement Performer |
+| Al | Bill Nabel | Replacement Performer |
+| Al | Charlie Marcus | Replacement Performer |
+| Al | Jerry Colker | Replacement Performer |
+| Al | Philip Perry | Replacement Performer |
+| Al | Tommy Re | Replacement Performer |
+| Al; Jarad | John Mineo | Replacement Performer |
+| Al; Larry; Mike; Zach | Kevin McCready | Replacement Performer |
+| Al; Mike | Buddy Balou | Replacement Performer |
+| Al; Mike | Dean Badolato | Replacement Performer |
+| Al; Mike | Mark Bove | Replacement Performer |
+| Al; Zach | James Warren | Replacement Performer |
+| Audré | Fern Fitzgerald | Replacement Performer |
+| Barbara; Bebe; Lois; Bebe; Diana; Maggie | Tracy Shayne | Replacement Performer |
+| Barbara; Lois; Bebe; Cassie; Diana; Judy; Kristine | Patti D'Beck | Replacement Performer |
+| Bebe | Gillian Scalici | Replacement Performer |
+| Bebe | Karen Curlee | Replacement Performer |
+| Bebe | Christine Maglione | Replacement Performer |
+| Bebe | Karen Meister | Replacement Performer |
+| Bebe; Hilary; Bebe; Cassie; Diana; Maggie | Karen Ziemba | Replacement Performer |
+| Bebe; Judy; Val | Pamela Ann Wilson | Replacement Performer |
+| Bebe; Lois | René Ceballos | Replacement Performer |
+| Bobby | Christopher Chadman | Replacement Performer |
+| Bobby | Matt West | Replacement Performer |
+| Bobby | Michael Gorman | Replacement Performer |
+| Bobby | Jack McGrady | Replacement Performer |
+| Bobby | Ron Kurowski | Replacement Performer |
+| Bobby; Don | Ronald Stafford | Replacement Performer |
+| Bobby; Don; Frank; Greg | Tim Cassidy | Replacement Performer |
+| Butch | Pi Douglass | Replacement Performer |
+| Butch; Richie | Glenn Turner | Replacement Performer |
+| Butch; Richie | Keith Robert Bennett | Replacement Performer |
+| Butch; Richie | Ken Rogers | Replacement Performer |
+| Butch; Richie | Kevyn Morrow | Replacement Performer |
+| Butch; Richie | Larry G Bailey | Replacement Performer |
+| Butch; Richie | Michael Pierre Dean | Replacement Performer |
+| Butch; Richie | Roscoe Gilliam | Replacement Performer |
+| Butch; Richie; Richie | Kevin Chinn | Replacement Performer |
+| Cassie | Cheryl Clark | Replacement Performer |
+| Cassie | Ann Reinking | Replacement Performer |
+| Cassie; Diana; Maggie | Chesley Santoro | Replacement Performer |
+| Cassie; Jenny; Sheila | Candace Tovar | Replacement Performer |
+| Cassie; Judy; Cassie | Angelique Ilo | Replacement Performer |
+| Cassie; Lois | Vicki Frederick | Replacement Performer |
+| Cassie; Lois | Pamela Sousa | Replacement Performer |
+| Cassie; Lois; Bebe; Cassie; Judy; Kristine | Laurie Gamache | Replacement Performer |
+| Cassie; Val | Wanda Richert | Replacement Performer |
+| Cassie; Val; Cassie | Deborah Henry | Replacement Performer |
+| Connie | Suzen Murakoshi | Replacement Performer |
+| Connie | Janet Wong | Replacement Performer |
+| Connie | Lauren Tom | Replacement Performer |
+| Connie | Sachi Shimizu | Replacement Performer |
+| Connie | Lauren Kayahara | Replacement Performer |
+| Connie | Lily-Lee Wong | Replacement Performer |
+| Diana | Carole Schweid | Replacement Performer |
+| Diana | Chris Bocchino | Replacement Performer |
+| Diana | Kay Cole | Replacement Performer |
+| Diana | Loida Santos | Replacement Performer |
+| Diana | Mercedes Perez | Replacement Performer |
+| Diana | Barbara Luna | Replacement Performer |
+| Diana | Rebecca York | Replacement Performer |
+| Diana | Arminae Azarian | Replacement Performer |
+| Diana | Roxann Dawson | Replacement Performer |
+| Diana; Tricia; Bebe; Connie; Diana; Maggie; Val | Diane Fratantoni | Replacement Performer |
+| Don | David Thomé | Replacement Performer |
+| Don | Michal Weir | Replacement Performer |
+| Don | Keith Bernardo | Replacement Performer |
+| Don | Randy Clements | Replacement Performer |
+| Don; Mike | Dennis Edenfield | Replacement Performer |
+| Don; Zach | Michael Danek | Replacement Performer |
+| Douglas; Bobby; Larry; Mike | Sam Piperato | Replacement Performer |
+| Douglas; Tom; Bobby; Don; Zach | Frank Kliegel | Replacement Performer |
+| Ed; Bobby; Greg | Jon Michael Richardson | Replacement Performer |
+| Ed; Larry; Mark | Tom Kosis | Replacement Performer |
+| Ed; Larry; Mark | Joe Langworth | Replacement Performer |
+| Ed; Rick; Larry; Mark | David Fredericks | Replacement Performer |
+| Frank; Al; Greg; Mike | William Mead | Replacement Performer |
+| Frank; Herman; Bobby; Don; Mark | Fraser Ellis | Replacement Performer |
+| Frank; Jarad; Al; Greg; Larry; Mark; Mike; Paul | Troy Garza | Replacement Performer |
+| Frank; Mark | Morris Freed | Replacement Performer |
+| Greg | Justin Ross | Replacement Performer |
+| Greg | Ron Navarre | Replacement Performer |
+| Greg | Danny Weathers | Replacement Performer |
+| Greg | Doug Friedman | Replacement Performer |
+| Greg; Herman; Bobby | D Bradley Jones | Replacement Performer |
+| Hilary; Bebe; Connie; Diana; Maggie; Val | Donna M Pompei | Replacement Performer |
+| Hilary; Tricia; Tricia; Vicki; Connie | Cynthia Onrubia | Replacement Performer |
+| Judy | Sandahl Bergman | Replacement Performer |
+| Judy | Jannet Morantz | Replacement Performer |
+| Judy | Melissa Randel | Replacement Performer |
+| Judy | Victoria Tabaka | Replacement Performer |
+| Judy; Sheila; Vicki | Carol Marik | Replacement Performer |
+| Judy; Val | Murphy Cross | Replacement Performer |
+| Kristine | Deborah Geffner | Replacement Performer |
+| Kristine | Kathy Flynn McGrath | Replacement Performer |
+| Kristine | Kerry Casserly | Replacement Performer |
+| Kristine | PJ Mann | Replacement Performer |
+| Kristine | Christine Barker | Replacement Performer |
+| Kristine | Cookie Vazquez | Replacement Performer |
+| Kristine | Flynn McMichaels | Replacement Performer |
+| Kristine; Vicki; Cassie; Kristine; Sheila | Cynthia Fleming | Replacement Performer |
+| Larry | Adam Grammis | Replacement Performer |
+| Larry; Greg | Michael-Day Pitts | Replacement Performer |
+| Larry; Mark; Mike | Paul Charles | Replacement Performer |
+| Larry; Mike | Michael Ricardo | Replacement Performer |
+| Larry; Mike | Richard Hart | Replacement Performer |
+| Linda; Cassie; Sheila; Val | Catherine Cooper | Replacement Performer |
+| Linda; Judy; Kristine; Sheila | Diane Duncan | Replacement Performer |
+| Linda; Judy; Sheila; Val | Niki Harris | Replacement Performer |
+| Linda; Sheila; Vicki; Cassie; Judy; Sheila | Dana Moore | Replacement Performer |
+| Linda; Vicki; Judy; Kristine; Sheila | Paula Leggett Chase | Replacement Performer |
+| Lois; Judy; Kristine; Val | Julie Pars | Replacement Performer |
+| Lois; Kristine; Val | Julie Tussey | Replacement Performer |
+| Maggie | Susan Santoro | Replacement Performer |
+| Maggie | Christina Saffran | Replacement Performer |
+| Maggie | Donna Drake | Replacement Performer |
+| Maggie | Michele Pigliavento | Replacement Performer |
+| Maggie | Pam Klinger | Replacement Performer |
+| Maggie | Lauree Berger | Replacement Performer |
+| Maggie; Agnes; Connie; Kristine; Maggie; Val | Betty Lynd | Replacement Performer |
+| Maggie; Diana | Dorothy Dybisz | Replacement Performer |
+| Maggie; Sheila | Marcia Lynn Watkins | Replacement Performer |
+| Mark | Timothy Scott | Replacement Performer |
+| Mark | Jack Noseworthy | Replacement Performer |
+| Mark | Matt Zarley | Replacement Performer |
+| Mark | Chris Marshall | Replacement Performer |
+| Mark | Gregory Brock | Replacement Performer |
+| Mark | Timothy Wahrer | Replacement Performer |
+| Mark; Larry | RJ Peters | Replacement Performer |
+| Mike | Brian Kelly | Replacement Performer |
+| Mike | Danny Herman | Replacement Performer |
+| Mike | Don Correia | Replacement Performer |
+| Mike | Jim Litten | Replacement Performer |
+| Mike | John Dolf | Replacement Performer |
+| Mike | Michael Gruber | Replacement Performer |
+| Mike | Rob Draper | Replacement Performer |
+| Mike | Scott Wise | Replacement Performer |
+| Mike | Cary Scott Lowenstein | Replacement Performer |
+| Mike | Jeff Hyslop | Replacement Performer |
+| Paul | Tommy Aguilar | Replacement Performer |
+| Paul | Drew Geraci | Replacement Performer |
+| Paul | Stephen Crenshaw | Replacement Performer |
+| Paul | Wayne Meledandri | Replacement Performer |
+| Paul; Paul | George Pesaturo | Replacement Performer |
+| Paul; Tom | René Clemente | Replacement Performer |
+| Performer | David Warren+Gibson | Replacement Performer |
+| Ralph; Al; Don; Zach | Dennis Parlato | Replacement Performer |
+| Richie | Wellington Perkins | Replacement Performer |
+| Richie | Winston DeWitt Hemsley | Replacement Performer |
+| Richie | Bruce Anthony Davis | Replacement Performer |
+| Richie | Edward Love | Replacement Performer |
+| Richie | Eugene Fleming | Replacement Performer |
+| Richie | Gordon Owens | Replacement Performer |
+| Richie | Gregg Burge | Replacement Performer |
+| Richie | Ralph Glenmore | Replacement Performer |
+| Richie | A. WIlliam Perkins | Replacement Performer |
+| Richie | Reggie Phoenix | Replacement Performer |
+| Roy; Al; Don; Larry; Mike | Matthew Pedersen | Replacement Performer |
+| Roy; Al; Don; Larry; Mike | Dale Stotts | Replacement Performer |
+| Roy; Al; Greg; Larry; Mike; Paul | Danny Ruvolo | Replacement Performer |
+| Roy; Al; Larry; Paul | Evan Pappas | Replacement Performer |
+| Roy; Al; Mike | Dennis Daniels | Replacement Performer |
+| Sam; Al | Steve Riley | Replacement Performer |
+| Sam; Larry; Mark; Paul | James Beaumont | Replacement Performer |
+| Sheila | Susan Danielle | Replacement Performer |
+| Sheila | Jan Leigh Herndon | Replacement Performer |
+| Sheila | Jane Summerhays | Replacement Performer |
+| Sheila | Kathrynann Wright | Replacement Performer |
+| Sheila; Cassie | Bebe Neuwirth | Replacement Performer |
+| Tom; Al; Mark; Mike; Paul | Carlos Lopez | Replacement Performer |
+| Tom; Paul | Matthew Inge | Replacement Performer |
+| Tom; Zach | Anthony Inneo | Replacement Performer |
+| Tom; Zach; Don; Larry; Zach | Tim Millett | Replacement Performer |
+| Tricia; Bebe; Diana; Maggie; Val | Robin Lyon | Replacement Performer |
+| Tricia; Connie; Maggie; Val | Kiel Junius | Replacement Performer |
+| Val | DeLee Lively | Replacement Performer |
+| Val | Mitzi Hamilton | Replacement Performer |
+| Val | Barbara Monte Britton | Replacement Performer |
+| Val | Lois Englund | Replacement Performer |
+| Val; Cassie; Diana | Diana Kavilis | Replacement Performer |
+| Vicki; Cassie; Judy; Kristine; Sheila | Ann Louise Schaut | Replacement Performer |
+| Vicki; Judy; Val | Mary Ann O'Reilly | Replacement Performer |
+| Vicki; Kristine; Sheila; Val | Joanna Zercher | Replacement Performer |
+| Zach | Steven Boockvor | Replacement Performer |
+| Zach | Eivind Harum | Replacement Performer |
+| Zach | Joe Bennett | Replacement Performer |
+| Zach | Kurt Johnson | Replacement Performer |
+| Zach | Scott Pearson | Replacement Performer |
+| Zach | Don Mirault | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jerry Goldberg, Vincent Fanuele |
+| Music Orchestrations | Bill Byers, Jonathan Tunick |
+| Musical Director | Donald Pippin, Jerry Goldberg, Robert Rogers |
+| Orchestrator | Hershy Kay |
+| Vocal Arrangements | Donald Pippin |
 | associate conductor | Jerry Goldberg |
 | composer | Marvin Hamlisch |
 | lyricist | Edward Kleban |
@@ -1938,6 +3307,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director for NYSF | Rosemarie Tichler |
+| Choreographer | Michael Bennett |
+| Co-Choreographer | Bob Avian |
+| Director | Michael Bennett |
+| Technical Director for the NYSF | Mervyn Haines Jr. |
 | co-choreographer | Bob Avian |
 | director | Michael Bennett |
 
@@ -1945,6 +3319,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Designer | Tharon Musser |
+| Scenic Design | Robin Wagner |
+| Sound Design | Abe Jacob |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Tharon Musser |
 | scenic designer | Robin Wagner |
@@ -1954,6 +3332,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, Serino Coyne, The Blaine Thompson Agency |
+| Associate General Manager for NYSF | Susan Sampliner |
+| Associate Producer | Bernard Gersten |
+| Company Manager | Bob MacDonald, Bob Reilly, Mitchell Weiss, Patricia Carney, Susan Sampliner |
+| Executive Producer of NYSF | Jason Steven Cohen |
+| General Manager for NYSF | Bob MacDonald, Robert Kamlot |
+| General Press Representative for NYSF | Merle Debuskey |
+| Original Producer | New York Shakespeare Festival |
+| Press Assistant | Bruce Cohen, Norman L Berman |
+| Press Associate | Richard Kornberg |
+| Press Representative | Bob Ullman, Bruce Campbell, William Schelble |
+| Producer | Joseph Papp |
 | advertising | Don Josephson |
 | assistant to the general manager | Sally Campbell |
 | associate general manager for nysf | Susan Sampliner |
@@ -1970,6 +3360,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Scott Allen |
+| Production Manager for NYSF | Andrew Mihok |
+| Production Stage Manager | Jeff Hamlin, Tom Porter |
+| Stage Manager | Christopher Gregory, Frank Hartenstein, Ronald Stafford, Wendy Mansfield |
 | assistant stage manager | Fraser Ellis |
 | production stage manager | Tom Porter |
 | stage manager | Ronald Stafford |
@@ -1978,6 +3372,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass Guitar | Roland Wilson |
+| Bass Trombone | Blaise Turi, Brad McDougall |
+| Drums | Allen Herman, Dorian McGee |
+| Guitar | Joe Ravo |
+| Guitars | George Davis Jr. |
+| Harp | Bernice Horowitz |
+| Keyboards | Fran Liebergall, Nicholas Archer |
+| Percussion | Benjamin Herman |
+| Reeds | Andrew Sterman, Buzz Brauner, Joseph Maggio, Kenneth Dybisz, Marvin Roth, Norman Wells |
+| Trombone | Gordon Early Anderson, Vincent Forchetti |
+| Trumpet | Al Mattaliano, John Frosk, Robert Millikan |
+| Upright Bass | Jaime Austria |
 | bass guitar | Roland Wilson |
 | bass trombone | Blaise Turi |
 | drums | Dorian McGee |
@@ -1994,6 +3400,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Musser | Richard Winkler |
+| Associate to Miss Aldredge | Bill Kellard |
+| Book | James Kirkwood, Nicholas Dante |
+| Conception | Michael Bennett |
+| Dance Captain | Baayork Lee, Michael Ricardo, Patti D'Beck, T Michael Reed, Troy Garza |
+| Graphics Design | Susan Frank |
+| Lyrics | Edward Kleban |
+| Music | Marvin Hamlisch |
+| Music Copyist | Larry H. Abel |
+| Musical Coordinator | Robert Thomas |
+| Orchestra Personnel Manager | Herbert Harris |
+| Photographer | George E Joseph, Martha Swope |
+| Produced In Association with | Plum Productions, Inc. |
+| Production Supervisor for the NYSF | Jason Steven Cohen |
+| Rehearsal Pianist | Nicholas Archer |
+| Sound Supervisor | Otts Munderloh |
+| Vocal Coach | Antony Geralis, Fran L Forchetti |
 | assistant to miss musser | Richard Winkler |
 | assistant to mr. jacob | David Congdon |
 | associate to miss aldredge | Bill Kellard |
@@ -2061,12 +3484,9 @@ Zach calls Paul San Marco, who has been reluctant to share his past, onstage for
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

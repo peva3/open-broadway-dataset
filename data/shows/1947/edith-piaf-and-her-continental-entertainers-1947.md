@@ -100,6 +100,7 @@ sources:
 | --- | --- |
 | Opened | 1947-10-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-12-06 |
 | Performances | 49 |
 | Intermissions | 1 |
@@ -118,6 +119,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

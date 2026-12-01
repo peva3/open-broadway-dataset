@@ -136,19 +136,40 @@ people:
       role: "director"
       name: "H C Potter"
       person_id: "42541"
+    - department: "direction"
+      role: "Director"
+      name: "H C Potter"
+      person_id: "42541"
     - department: "design"
       role: "lighting designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "production stage manager"
       name: "David Gray Jr."
       person_id: "21791"
     - role: "assistant stage manager"
+      name: "Michael Steele"
+      person_id: "79205"
+    - role: "Stage Manager"
+      name: "David Gray Jr."
+      person_id: "21791"
+    - role: "Assistant Stage Manager"
       name: "Michael Steele"
       person_id: "79205"
   orchestra: []
@@ -223,6 +244,7 @@ The play has been adapted into three films, a 1954 version starring Audrey Hepbu
 | --- | --- |
 | Opened | 1953-11-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-08-21 |
 | Performances | 318 |
 | Intermissions | 0 |
@@ -259,6 +281,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -267,18 +293,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | H C Potter |
 | director | H C Potter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | lighting designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Walter Alford |
+| Business Manager | Victor Samrock |
+| Company Manager | Ben Rosenberg |
+| Press Assistant | Pat Butler |
+| Press Representative | William Fields |
+| Producer | The Playwrights' Company |
 | associate press representative | Walter Alford |
 | business manager | Victor Samrock |
 | company manager | Ben Rosenberg |
@@ -290,6 +325,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Michael Steele |
+| Stage Manager | David Gray Jr. |
 | assistant stage manager | Michael Steele |
 | production stage manager | David Gray Jr. |
 
@@ -301,6 +338,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervision | Bianca Stroock |
+| Writer | Samuel Taylor |
 | assistant to mr. oenslager | Klaus Holm |
 | costume supervisor | Bianca Stroock |
 | playwright | Samuel Taylor |

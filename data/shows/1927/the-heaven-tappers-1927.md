@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-03-08"
-  closing: null
+  closing: "1927-03-31"
 counts:
   previews: null
   performances: 9
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1927-03-08"
-      end: null
+      end: "1927-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -135,15 +135,46 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lafe Ketcham"
+      performer: "Charles S Abbe"
+      person_id: "16926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pop Peters"
+      performer: "Joseph Allen"
+      person_id: "pbp-josephallen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warden"
+      performer: "Thomas P Gunn"
+      person_id: "104689"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "Edwin Carewe"
+      person_id: "28453"
   producers:
     - role: "producer (in association with)"
       name: "Edwin Carewe"
       person_id: "28453"
     - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Associated Producer"
+      name: "Edwin Carewe"
+      person_id: "28453"
+    - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
   crew: []
@@ -182,7 +213,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -212,12 +242,13 @@ sources:
 | --- | --- |
 | Opened | 1927-03-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-03-31 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -236,12 +267,15 @@ No pre-Broadway engagement recorded.
 | Kent Hardy | Reginald Barlow |
 | Kid Short | Frank Marlowe |
 | Lafe Ketcham | Charles Abbe |
+| Lafe Ketcham | Charles S Abbe |
 | Mrs. Gilson | Florence Gerald |
 | Mrs. Ketcham | Lule Warrenton |
 | Old Jud | Frank Williams |
 | Pop Peters | "i" Joseph Allen |
+| Pop Peters | Joseph Allen |
 | Red Belwyn | Margaret Lawrence |
 | Warden | Thomas Gunn |
+| Warden | Thomas P Gunn |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -249,13 +283,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Edwin Carewe |
 
 ## Design
 
@@ -265,6 +305,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Edwin Carewe |
+| Producer | Lee Shubert |
 | producer | Lee Shubert |
 | producer (in association with) | Edwin Carewe |
 
@@ -280,6 +322,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Annette Westbay, George Scarborough |
 | playwright | Annette Westbay |
 
 ## Box Office
@@ -300,7 +343,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

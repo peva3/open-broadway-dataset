@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-03-26"
   opening: "1992-04-16"
   closing: "1992-04-26"
 counts:
-  previews: null
+  previews: 24
   performances: 13
   intermissions: 1
 runtime_minutes: null
@@ -345,7 +345,33 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Anka [Alternate]"
+      performer: "Robyn Griggs"
+      person_id: "95213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jan [Alternate]"
+      performer: "Rohn Seykell"
+      person_id: "95477"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Anka"
+      performer: "Robyn Griggs"
+      person_id: "95213"
+      covers: null
+      start: null
+      end: null
+    - character: "Jan"
+      performer: "Rohn Seykell"
+      person_id: "95477"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -369,10 +395,34 @@ people:
       role: "assistant conductor"
       name: "Nicholas Archer"
       person_id: "84531"
+    - department: "music"
+      role: "Musical Director"
+      name: "Janusz Stoklosa"
+      person_id: "53046"
+    - department: "music"
+      role: "Conductor"
+      name: "Janusz Stoklosa"
+      person_id: "53046"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Nicholas Archer"
+      person_id: "84531"
     - department: "direction"
       role: "choreographer"
       name: "Janusz Józefowicz"
       person_id: "53044"
+    - department: "direction"
+      role: "Director"
+      name: "Janusz Józefowicz"
+      person_id: "53044"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Janusz Józefowicz"
+      person_id: "53044"
+    - department: "direction"
+      role: "American Casting Director"
+      name: "Jay Binder"
+      person_id: "53242"
     - department: "design"
       role: "logo designer"
       name: "Andrzej Pagowski"
@@ -393,6 +443,30 @@ people:
       role: "lighting designer"
       name: "Ken Billington"
       person_id: "63139"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Janusz Sosnowski"
+      person_id: "53045"
+    - department: "design"
+      role: "Costume Design"
+      name: "Juliet Polcsa"
+      person_id: "61284"
+    - department: "design"
+      role: "Costume Design"
+      name: "Marie Anne Chiment"
+      person_id: "pbp-marieannechiment"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jaroslaw Regulski"
+      person_id: "53086"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Brian Monahan"
+      person_id: "12916"
   producers:
     - role: "executive producer"
       name: "Donald C Farber"
@@ -400,6 +474,12 @@ people:
     - role: "producer"
       name: "Wiktor Kubiak"
       person_id: "109818"
+    - role: "Producer"
+      name: "Wiktor Kubiak"
+      person_id: "109818"
+    - role: "Executive Producer"
+      name: "Donald C Farber"
+      person_id: "24192"
   crew:
     - role: "production stage manager"
       name: "Beverley Randolph"
@@ -408,6 +488,15 @@ people:
       name: "Dale Kaufman"
       person_id: "20525"
     - role: "assistant stage manager"
+      name: "Michael Pule"
+      person_id: "79082"
+    - role: "Production Stage Manager"
+      name: "Beverley Randolph"
+      person_id: "10917"
+    - role: "Stage Manager"
+      name: "Dale Kaufman"
+      person_id: "20525"
+    - role: "Assistant Stage Manager"
       name: "Michael Pule"
       person_id: "79082"
   orchestra: []
@@ -480,11 +569,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -523,7 +609,8 @@ In 1992 the musical opened on Broadway at the Minskoff Theatre, but soon closed 
 | Field | Value |
 | --- | --- |
 | Opened | 1992-04-16 |
-| Previewed from | — |
+| Previewed from | 1992-03-26 |
+| Previews | 24 |
 | Closed | 1992-04-26 |
 | Performances | 13 |
 | Intermissions | 1 |
@@ -541,6 +628,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anka | Katarzyna Groniec |
 | Anka | Robyn Griggs |
+| Anka [Alternate] | Robyn Griggs |
 | Edyta | Edyta Gorniak |
 | Ensemble | Wojciech Dmochowski |
 | Ensemble | Denisa Geislerova |
@@ -580,6 +668,7 @@ No pre-Broadway engagement recorded.
 | Iwona | Iwona Runowska |
 | Jan | Robert Janowski |
 | Jan | Rohn Seykell |
+| Jan [Alternate] | Rohn Seykell |
 | Max | Mariusz Czajka |
 | Performer | Janusz Józefowicz |
 | Philip | Olek Krupa |
@@ -589,12 +678,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anka | Robyn Griggs | Understudy/Swing |
+| Jan | Rohn Seykell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Nicholas Archer |
+| Conductor | Janusz Stoklosa |
+| Musical Director | Janusz Stoklosa |
 | assistant conductor | Nicholas Archer |
 | bookwriter/lyricist | Maryna Miklaszewska |
 | composer | Janusz Stoklosa |
@@ -605,12 +704,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| American Casting Director | Jay Binder |
+| Choreographer | Janusz Józefowicz |
+| Director | Janusz Józefowicz |
 | choreographer | Janusz Józefowicz |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Brian Monahan |
+| Costume Design | Juliet Polcsa, Marie Anne Chiment |
+| Lighting Design | Ken Billington |
+| Scenic Design | Janusz Sosnowski |
+| Sound Design | Jaroslaw Regulski |
 | costume designer | Juliet Polcsa |
 | lighting designer | Ken Billington |
 | logo designer | Andrzej Pagowski |
@@ -621,6 +728,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Stanley D Silver |
+| Executive Producer | Donald C Farber |
+| General Manager | Leonard Soloway |
+| Press Representative | Bill Evans &amp; Associates, Susan L Schulman |
+| Producer | Wiktor Kubiak |
 | advertising | Inc. Serino Coyne |
 | company manager | Stanley D Silver |
 | executive producer | Donald C Farber |
@@ -632,6 +745,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Michael Pule |
+| Production Stage Manager | Beverley Randolph |
+| Stage Manager | Dale Kaufman |
 | assistant stage manager | Michael Pule |
 | production stage manager | Beverley Randolph |
 | stage manager | Dale Kaufman |
@@ -644,6 +760,20 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| American Dance Supervisor | Cynthia Onrubia |
+| Dance Captain | Bill Burns |
+| English Book | Janusz Józefowicz, Mary Bracken Phillips |
+| English Lyrics | Mary Bracken Phillips |
+| English Vocal Coach | William Young |
+| Laser Effects | Mike Deissler |
+| Music | Janusz Stoklosa |
+| Musical Coordinator | John Monaco |
+| Original Book | Agata Miklaszewska, Maryna Miklaszewska |
+| Original Lyrics | Agata Miklaszewska, Maryna Miklaszewska |
+| Originally Produced in Poland at | Dramatyczny Theatre |
+| Production Supervisor | Peter Lawrence |
+| Technical Supervisor | Arthur P Siccardi |
+| Vocal and Orchestral Arrangements | Janusz Stoklosa |
 | bookwriter (english) | Mary Bracken Phillips |
 | dance captain | Bill Burns |
 | musical coordinator | John Monaco |
@@ -688,13 +818,9 @@ The storyline focuses on a group of youngsters who decided to live in the subway
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

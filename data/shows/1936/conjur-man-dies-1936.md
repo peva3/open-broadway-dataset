@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-03-11"
-  closing: null
+  closing: "1936-04-01"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Lafayette Theatre"
       city: "New York"
       start: "1936-03-11"
-      end: null
+      end: "1936-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -338,6 +338,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cabaret Patron; Singer"
+      performer: "Roy Holland"
+      person_id: "96549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cabaret Patron; Singer"
+      performer: "Alonzo Bozan"
+      person_id: "4014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cabaret Patron; Singer"
+      performer: "Abner Dorsey"
+      person_id: "599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cabaret Patron; Singer"
+      performer: "Virginia Girvin"
+      person_id: "107881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cabaret Patron; Singer"
+      performer: "Louis Godfrey"
+      person_id: "69096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cabaret Patron; Singer"
+      performer: "Josephine Heathman"
+      person_id: "60198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cabaret Patron; Singer"
+      performer: "Leona Hemmingway"
+      person_id: "66302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Milton Lacey"
+      person_id: "58172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Entertainer; Singer"
+      performer: "Frances Smith"
+      person_id: "34826"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -346,18 +409,37 @@ people:
       role: "choral director"
       name: "Stanley Bennett"
       person_id: "100845"
+    - department: "music"
+      role: "Choral Director"
+      name: "Stanley Bennett"
+      person_id: "100845"
     - department: "direction"
       role: "director (staging)"
       name: "Augustus Smith"
       person_id: "7743"
+    - department: "direction"
+      role: "Staging"
+      name: "Joseph Losey"
+      person_id: "59780"
+    - department: "direction"
+      role: "Staging"
+      name: "J Augustus Smith"
+      person_id: "49264"
     - department: "design"
       role: "scenic designer"
+      name: "Manuel Essman"
+      person_id: "71914"
+    - department: "design"
+      role: "Scenic Design"
       name: "Manuel Essman"
       person_id: "71914"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Negro Theatre Unit of the Federal Theatre Project of the WPA"
+      person_id: "pbp-negrotheatreunitofthefederaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -394,7 +476,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -424,12 +505,13 @@ sources:
 | --- | --- |
 | Opened | 1936-03-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-04-01 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Lafayette Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -455,12 +537,20 @@ No pre-Broadway engagement recorded.
 | Cabaret Patron | Mary Goodwin |
 | Cabaret Patron | Maud Ward |
 | Cabaret Patron | Rose Poindexter |
+| Cabaret Patron; Singer | Virginia Girvin |
+| Cabaret Patron; Singer | Alonzo Bozan |
+| Cabaret Patron; Singer | Abner Dorsey |
+| Cabaret Patron; Singer | Josephine Heathman |
+| Cabaret Patron; Singer | Leona Hemmingway |
+| Cabaret Patron; Singer | Louis Godfrey |
+| Cabaret Patron; Singer | Roy Holland |
 | Detective Sergeant Perry Dart | Dooley Wilson |
 | Doty Hicks | Wardell Saunders |
 | Dr. John Archer | Lionel Monagas |
 | Dr. Winkler | Bertram Miller |
 | Easley Jones | George Spelvin |
 | Entertainer | Frances Smith |
+| Entertainer; Singer | Frances Smith |
 | Girl | Mozelle Holmes |
 | Hanks | Paul Johnson |
 | Jinx Jenkins | Irving Ellis |
@@ -473,6 +563,7 @@ No pre-Broadway engagement recorded.
 | Singer | Adolph Henderson |
 | Singer | Estella Miller |
 | Singer | Alonzo Bozan |
+| Singer | John Milton Lacey |
 | Singer | Abner Dorsey |
 | Singer | Josephine Heathman |
 | Singer | Lavinia Turner |
@@ -490,28 +581,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Stanley Bennett |
 | choral director | Stanley Bennett |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | J Augustus Smith, Joseph Losey |
 | director (staging) | Augustus Smith |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Manuel Essman |
 | scenic designer | Manuel Essman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Negro Theatre Unit of the Federal Theatre Project of the WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -526,6 +625,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Rudolph Fisher |
 | playwright | Rudolph Fisher |
 
 ## Box Office
@@ -546,7 +646,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

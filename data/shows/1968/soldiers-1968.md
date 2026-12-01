@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1968-04-29"
   opening: "1968-05-01"
   closing: "1968-05-18"
 counts:
-  previews: null
+  previews: 3
   performances: 21
   intermissions: 0
 runtime_minutes: null
@@ -72,12 +72,117 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Churchill"
+      performer: "John Colicos"
+      person_id: "57148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorland"
+      performer: "Colin Fox"
+      person_id: "19312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gen. Sikorski"
+      performer: "Eric House"
+      person_id: "31165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gen. Sir. Alan Brooke"
+      performer: "Basil Langton"
+      person_id: "8668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Group Capt. Clark"
+      performer: "Michael Lewis"
+      person_id: "78898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Actor (Kocjan)"
+      performer: "James Luisi"
+      person_id: "51828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorland's Son"
+      performer: "Richard Monette"
+      person_id: "92988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Sculptor"
+      performer: "Muni Seroff"
+      person_id: "82878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Cherwell"
+      performer: "Joseph Shaw"
+      person_id: "pbp-josephshaw"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen MacDonald"
+      performer: "Patricia Wheel"
+      person_id: "87124"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Helen MacDonald"
+      performer: "Catherine Ellis"
+      person_id: "15364"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Cherwell"
+      performer: "Michael Lewis"
+      person_id: "78898"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorland; Gen. Sir. Alan Brooke; Group Capt. Clark"
+      performer: "Leslie Redford"
+      person_id: "66759"
+      covers: null
+      start: null
+      end: null
+    - character: "An Actor (Kocjan); Dorland's Son; Messenger"
+      performer: "Edmund Williams"
+      person_id: "27359"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Clifford Williams"
+      person_id: "19124"
+    - department: "direction"
+      role: "Director"
       name: "Clifford Williams"
       person_id: "19124"
     - department: "design"
@@ -88,6 +193,14 @@ people:
       role: "costume designer"
       name: "Richard Anderson"
       person_id: "92472"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Koltai"
+      person_id: "91100"
+    - department: "design"
+      role: "Costume Design"
+      name: "Richard Anderson"
+      person_id: "92472"
   producers:
     - role: "producer (by arrangement with)"
       name: "Kenneth Tynan"
@@ -95,8 +208,20 @@ people:
     - role: "producer"
       name: "Raphael Silver"
       person_id: "91421"
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
+    - role: "Producer"
+      name: "Raphael Silver"
+      person_id: "91421"
   crew:
     - role: "production stage manager"
+      name: "Daniel Broun"
+      person_id: "20871"
+    - role: "Production Stage Manager"
       name: "Daniel Broun"
       person_id: "20871"
   orchestra: []
@@ -130,11 +255,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -171,7 +293,8 @@ Hochhuth, unaware that …
 | Field | Value |
 | --- | --- |
 | Opened | 1968-05-01 |
-| Previewed from | — |
+| Previewed from | 1968-04-29 |
+| Previews | 3 |
 | Closed | 1968-05-18 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -187,18 +310,38 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| An Actor (Kocjan) | James Luisi |
+| Churchill | John Colicos |
+| Dorland | Colin Fox |
+| Dorland's Son | Richard Monette |
+| Gen. Sikorski | Eric House |
+| Gen. Sir. Alan Brooke | Basil Langton |
+| Group Capt. Clark | Michael Lewis |
+| Helen MacDonald | Patricia Wheel |
+| Lord Cherwell | Joseph Shaw |
+| Messenger | David Thomas |
 | Performer | Colin Fox |
 | Performer | James Luisi |
 | Performer | Michael Lewis |
 | Performer | Muni Seroff |
 | Performer | Basil Langton |
 | Performer | Richard Monette |
+| The Sculptor | Muni Seroff |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| An Actor (Kocjan); Dorland's Son; Messenger | Edmund Williams | Understudy/Swing |
+| Dorland; Gen. Sir. Alan Brooke; Group Capt. Clark | Leslie Redford | Understudy/Swing |
+| Helen MacDonald | Catherine Ellis | Understudy/Swing |
+| Lord Cherwell | Michael Lewis | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -208,12 +351,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Williams |
 | director | Clifford Williams |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Richard Anderson |
+| Scenic Design | Ralph Koltai |
 | costume designer | Richard Anderson |
 | scenic designer | Ralph Koltai |
 
@@ -221,6 +367,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Joe Wolhandler, Marianne MacKay |
+| Producer | Herman Shumlin, Raphael Silver, Zev Buffman |
 | producer | Raphael Silver |
 | producer (by arrangement with) | Kenneth Tynan |
 
@@ -228,6 +376,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Daniel Broun |
 | production stage manager | Daniel Broun |
 
 ## Orchestra
@@ -238,6 +387,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by arrangement with | Kenneth Tynan |
+| Writer | Rolf Hochhuth |
 | playwright | Rolf Hochhuth |
 
 ## Box Office
@@ -258,8 +409,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -267,7 +416,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

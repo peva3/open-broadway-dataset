@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pearl Meacham"
+      performer: "Helen Dumas"
+      person_id: "45149"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,8 +101,15 @@ people:
       role: "director (staging)"
       name: "Earle Boothe"
       person_id: "26464"
+    - department: "direction"
+      role: "Staging"
+      name: "Earle Boothe"
+      person_id: "26464"
   producers:
     - role: "producer"
+      name: "Gerald F Bacon"
+      person_id: "39868"
+    - role: "Producer"
       name: "Gerald F Bacon"
       person_id: "39868"
   crew: []
@@ -163,6 +177,7 @@ sources:
 | --- | --- |
 | Opened | 1931-05-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-05-11 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -184,6 +199,7 @@ No pre-Broadway engagement recorded.
 | Elizabeth Weset | Margaret Mullen |
 | J. Cheever West | Edmund Elton |
 | Judy West | Mary Murray |
+| Pearl Meacham | Helen Dumas |
 | Pearl Meacham | Helene Dumas |
 | Rollin North | Alan Goode |
 
@@ -193,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -201,6 +221,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Earle Boothe |
 | director (staging) | Earle Boothe |
 
 ## Design
@@ -211,6 +232,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Gerald F Bacon |
 | producer | Gerald F Bacon |
 
 ## Stage Crew
@@ -225,6 +247,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Willis Maxwell Goodhue |
 | playwright | Willis Maxwell Goodhue |
 
 ## Box Office

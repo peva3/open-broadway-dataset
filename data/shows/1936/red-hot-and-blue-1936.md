@@ -8,26 +8,26 @@ aliases:
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-10-29"
-  closing: null
+  closing: "1937-04-10"
 counts:
   previews: null
   performances: 183
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1936-10-29"
+      end: "1937-04-10"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Colonial Theatre"
-        city: "Boston"
-        start: "1936-10-29"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -472,6 +472,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"Nails\" O'Reilly Duquesne"
+      performer: "Ethel Merman"
+      person_id: "32134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Marine"
+      performer: "Frank Archer"
+      person_id: "35181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Ratface\" Dugan"
+      performer: "Bill Benner"
+      person_id: "11039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Expressman; Reporter"
+      performer: "Geoffrey Errett"
+      person_id: "38192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fingers\""
+      performer: "Paul Hartman"
+      person_id: "87675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Expressman; Reporter"
+      performer: "Karl Kohrs"
+      person_id: "61905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant-at-Arms; Reporter"
+      performer: "Norman Lind"
+      person_id: "85438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator O'Shaughnessy; Warden of Larks Nest Prison"
+      performer: "Forrest Orr"
+      person_id: "34444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy Warden Mulligan; Senator Musilovitch"
+      performer: "Lew Parker"
+      person_id: "66967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Del Grasso; Decorator"
+      performer: "Houston Richards"
+      person_id: "47340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Guest"
+      performer: "Gloria Clare"
+      person_id: "41039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "June Leroy"
+      person_id: "61453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Eleanor Wallace"
+      person_id: "29188"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -488,11 +579,34 @@ people:
       role: "orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Frank Tours"
+      person_id: "36025"
     - department: "direction"
       role: "director"
       name: "Howard Lindsay"
       person_id: "47471"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Hale"
+      person_id: "38857"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Constance Ripley"
+      person_id: "pbp-constanceripley"
+  producers:
+    - role: "Producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
   crew: []
   orchestra: []
   replacements: []
@@ -525,14 +639,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -541,7 +652,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -554,7 +664,7 @@ sources:
 
 # Red, Hot and Blue!
 
-*Original musical · opened 29 October 1936 at the Colonial Theatre, Boston*
+*Original musical · opened 29 October 1936 at the Alvin Theatre, New York*
 
 ## Run
 
@@ -562,28 +672,28 @@ sources:
 | --- | --- |
 | Opened | 1936-10-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-04-10 |
 | Performances | 183 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Alvin Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Colonial Theatre | Boston | 1936-10-29 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| "Fingers" | Paul Hartman |
 | "Flap-Ears" Metelli | Leo Schippers |
 | "Louie the Louse" | Bernard Jannsen |
+| "Nails" O'Reilly Duquesne | Ethel Merman |
 | "Policy" Pinkle | Jimmy Durante |
+| "Ratface" Dugan | Bill Benner |
 | "Sure-Thing" Simpson | Prentiss Davis |
 | Anne Westcott | Dorothy Vernon |
 | Betty | Betty Allen |
@@ -596,10 +706,14 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Debutante | Annette Nine |
 | Debutante | Marquita Nicolai |
 | Debutante | Ruth Ernst |
+| Deputy Warden Mulligan; Senator Musilovitch | Lew Parker |
 | Deputy Warden/Senator Musilovitch | Lew Parker |
 | Expressman | Geoffrey Errett |
 | Fingers | Paul Hartman |
+| First Expressman; Reporter | Geoffrey Errett |
+| First Marine | Frank Archer |
 | Girl | Gloria Clare |
+| Girl; Guest | Gloria Clare |
 | Grace | Grace Hartman |
 | Guest | Stella Bailey |
 | Guest | Beverly Hosier |
@@ -614,6 +728,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Guest | Jeanette Bradley |
 | Guest | Joanne Allen |
 | Guest | June Le Roy |
+| Guest | June Leroy |
 | Guest | Marguerite James |
 | Guest | Mary Joan Martin |
 | Guest | Muriel Downey |
@@ -632,14 +747,19 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Peaches La Fleur | Polly Walters |
 | Ratface Dugan | Bill Benner |
 | Reporter | Bill Houston |
+| Reporter | Eleanor Wallace |
 | Reporter | Karl Kohrs |
 | Reporter | Arnita Wallace |
+| Second Expressman; Reporter | Karl Kohrs |
 | Second Marine | Bruce Covert |
 | Senator Del Grasso/Decorator | Houston Richards |
+| Senator Del Grasso; Decorator | Houston Richards |
 | Senator Malvinsky | Robert Leonard |
 | Senator Malvinsky | "i" Robert Leonard |
 | Senator O'Shaughnessy | Forrest Orr |
+| Senator O'Shaughnessy; Warden of Larks Nest Prison | Forrest Orr |
 | Sergeant-at-Arms | Norman Lind |
+| Sergeant-at-Arms; Reporter | Norman Lind |
 | Sonny Hadley | Thurston Crane |
 | The Wallace Sisters | Eleanor Wallace |
 | Tiny | Anne Wolf |
@@ -651,10 +771,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Frank Tours |
 | lyricist | Cole Porter |
 | musical director | Frank Tours |
 | orchestrator | Robert Russell Bennett |
@@ -663,15 +788,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Hale |
+| Staging | Howard Lindsay |
 | director | Howard Lindsay |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Constance Ripley |
+| Scenic Design | Donald Oenslager |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Vinton Freedley |
 
 ## Stage Crew
 
@@ -683,7 +815,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Howard Lindsay, Russel Crouse |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
+| Musical Arrangements | Robert Russell Bennett |
 
 ## Box Office
 
@@ -703,9 +840,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -714,9 +849,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1963-01-28"
       end: "1963-01-28"
@@ -51,12 +51,65 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bill Shannon"
+      performer: "Ted D'Arms"
+      person_id: "103191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suzy Escobar"
+      performer: "Pamela Fraser"
+      person_id: "pbp-pamelafraser"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miguel Escobar"
+      performer: "Don Gordon"
+      person_id: "pbp-dongordon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Rawlins"
+      performer: "Josephine Nichols"
+      person_id: "60239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Otto Vidor"
+      performer: "Alfred Sandor"
+      person_id: "3050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vera Vidor"
+      performer: "Ellen Siccama"
+      person_id: "pbp-ellensiccama"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane Escobar"
+      performer: "Diana van der Vlis"
+      person_id: "pbp-dianavandervlis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Milton Katselas"
+      person_id: "80091"
+    - department: "direction"
+      role: "Staging"
       name: "Milton Katselas"
       person_id: "80091"
     - department: "design"
@@ -67,6 +120,18 @@ people:
       role: "scenic designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
   producers:
     - role: "producer"
       name: "Current Productions"
@@ -74,10 +139,25 @@ people:
     - role: "producer (in association with)"
       name: "W Clement Stone"
       person_id: "108366"
+    - role: "Producer"
+      name: "Milton Katselas"
+      person_id: "80091"
+    - role: "Producer"
+      name: "Ridgely Bullock"
+      person_id: "pbp-ridgelybullock"
+    - role: "Producer"
+      name: "Current Productions"
+      person_id: "20099"
   crew:
     - role: "production stage manager"
       name: "Lo Hardin"
       person_id: "68270"
+    - role: "Production Stage Manager"
+      name: "Lo Hardin"
+      person_id: "68270"
+    - role: "Stage Manager"
+      name: "Robert Keegan"
+      person_id: "94333"
   orchestra: []
   replacements: []
 box_office:
@@ -133,7 +213,7 @@ sources:
 
 # On an Open Roof
 
-*Original play · opened 28 January 1963 at the Cort Theatre (Broadway), New York*
+*Original play · opened 28 January 1963 at the Cort Theatre, New York*
 
 ## Run
 
@@ -141,11 +221,12 @@ sources:
 | --- | --- |
 | Opened | 1963-01-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-01-28 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -156,15 +237,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bill Shannon | Ted D'Arms |
+| Jane Escobar | Diana van der Vlis |
+| Miguel Escobar | Don Gordon |
+| Mrs. Rawlins | Josephine Nichols |
+| Otto Vidor | Alfred Sandor |
 | Performer | Ted D'Arms |
 | Performer | Alfred Sandor |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Suzy Escobar | Pamela Fraser |
+| Vera Vidor | Ellen Siccama |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -174,12 +266,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Katselas |
 | director (staging) | Milton Katselas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Jean Rosenthal |
 | costume designer | Florence Klotz |
 | scenic designer | Jean Rosenthal |
 
@@ -187,6 +283,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Merle Debuskey, Seymour Krawitz |
+| Producer | Current Productions, Milton Katselas, Ridgely Bullock |
 | producer | Current Productions |
 | producer (in association with) | W Clement Stone |
 
@@ -194,6 +292,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Lo Hardin |
+| Stage Manager | Robert Keegan |
 | production stage manager | Lo Hardin |
 
 ## Orchestra
@@ -204,6 +304,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | W Clement Stone |
+| Writer | Avraham Inlender |
 | playwright | Avraham Inlender |
 
 ## Box Office

@@ -14,7 +14,7 @@ dates:
   closing: "2016-10-24"
 counts:
   previews: null
-  performances: 0
+  performances: 6
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -48,6 +48,12 @@ people:
     - role: "producer"
       name: "James L Nederlander"
       person_id: "51770"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Associate Producer"
+      name: "Ben Brewer"
+      person_id: "9148"
   crew: []
   orchestra: []
   replacements: []
@@ -84,6 +90,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -112,8 +119,9 @@ sources:
 | --- | --- |
 | Opened | 2016-09-12 |
 | Previewed from | 2016-09-12 |
+| Previews | unknown |
 | Closed | 2016-10-24 |
-| Performances | unknown |
+| Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Marquis Theatre, New York |
@@ -135,6 +143,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -151,6 +163,10 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Ben Brewer |
+| Press Representative | Cyberlaff Inc./Glenn Schwartz, Eve Sadof |
+| Producer | James L Nederlander |
 | associate producer | Ben Brewer |
 | producer | James L Nederlander |
 
@@ -166,6 +182,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional material by | John Bowman |
+| Lighting Consultant | Timothy Reed |
+| Presenter | James H. Gosnell |
+| Sound Consultant | SCK Sound Design |
+| Technical Supervision | Neil A Mazzella |
+| Technical Supervisor | Hudson Theatrical Associates |
+| Visual Consultant | Susan Hilferty |
+| Written by | Lewis Black |
 | lighting consultant | Timothy Reed |
 | sound consultant | SCK Sound Design |
 | technical supervisor | Neil A Mazzella |
@@ -189,6 +213,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-09-15"
-  closing: null
+  closing: "1938-10-29"
 counts:
   previews: null
   performances: 54
@@ -22,7 +22,7 @@ venues:
     - name: "John Golden Theatre"
       city: "New York"
       start: "1938-09-15"
-      end: null
+      end: "1938-10-29"
       note: null
   pre_broadway:
     flagged: false
@@ -212,6 +212,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Jones"
+      performer: "Mrs. Priestly Morrison"
+      person_id: "pbp-mrspriestlymorrison"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lightnin' Bill Jones"
+      performer: "Fred Stone"
+      person_id: "82707"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,17 +234,42 @@ people:
       role: "director (staging)"
       name: "John Golden"
       person_id: "57569"
+    - department: "direction"
+      role: "Staging"
+      name: "John Golden"
+      person_id: "57569"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
+  producers:
+    - role: "Producer"
+      name: "John Golden"
+      person_id: "57569"
   crew:
     - role: "stage manager"
       name: "Michael Markham"
       person_id: "78937"
+    - role: "Producing Stage Manager"
+      name: "Buford Armitage"
+      person_id: "13456"
+    - role: "Stage Manager"
+      name: "Michael Markham"
+      person_id: "78937"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Myron Hirsch"
+      person_id: "pbp-myronhirsch"
+      character: "Liveryman"
+    - role: "Replacement Performer"
+      name: "Malcolm Laing"
+      person_id: "71770"
+      character: "Rodney Harper"
 box_office:
   source: null
   first_week: null
@@ -263,7 +302,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -300,12 +338,13 @@ Lightnin' is a comedy play in three acts by Winchell Smith and Frank Bacon. The 
 | --- | --- |
 | Opened | 1938-09-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-10-29 |
 | Performances | 54 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -322,6 +361,7 @@ No pre-Broadway engagement recorded.
 | John Marvin | Henry Richards |
 | Lemuel Townsend | Walter Gilbert |
 | Lightnin' Bill Jones | Fred Stone |
+| Lightnin' Bill Jones | Fred Stone |
 | Liveryman | Michael Markham |
 | Margaret Davis | Muriel Hutchison |
 | Mildred Buckley | Helen Brooks |
@@ -330,6 +370,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Corshall | Bessie Pepper |
 | Mrs. Harper | Harriet MacGibbon |
 | Mrs. Jones | Priestly Morrison |
+| Mrs. Jones | Mrs. Priestly Morrison |
 | Mrs. Jordan | Augusta Wallace |
 | Mrs. Moore | Virginia Copeland |
 | Mrs. Preston | Ruth Burton |
@@ -348,6 +389,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Liveryman | Myron Hirsch | Replacement Performer |
+| Rodney Harper | Malcolm Laing | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -356,18 +404,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Golden |
 | director (staging) | John Golden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jack Potter |
+| Press Representative | Nat N Dorfman, Rowland Field |
+| Producer | John Golden |
 | company manager | Jack Potter |
 | press representative | Rowland Field |
 
@@ -375,6 +428,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producing Stage Manager | Buford Armitage |
+| Stage Manager | Michael Markham |
 | stage manager | Michael Markham |
 
 ## Orchestra
@@ -385,6 +440,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank Bacon, Winchell Smith |
 | playwright | Winchell Smith |
 
 ## Box Office
@@ -407,7 +463,6 @@ Lightnin’ Bill likes to spend his days and nights carousing with cronies rathe
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

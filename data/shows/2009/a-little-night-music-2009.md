@@ -9,12 +9,12 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2009-11-24"
   opening: "2009-12-13"
   closing: "2011-01-09"
 counts:
   previews: null
-  performances: 0
+  performances: 425
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -163,7 +163,61 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Swing; Madame Armfeldt"
+      performer: "Karen Murphy"
+      person_id: "61819"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Anne Egerman; Countess Charlotte Malcolm; Petra"
+      performer: "Erin Stewart"
+      person_id: "31393"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Frid"
+      performer: "Kevin Vortmann"
+      person_id: "63726"
+      covers: null
+      start: null
+      end: null
+    - character: "Henrik Egerman"
+      performer: "Kevin David Thomas"
+      person_id: "63626"
+      covers: null
+      start: null
+      end: null
+    - character: "Fredrik Egerman; Frid"
+      performer: "Stephen R Buntrock"
+      person_id: "101377"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne Egerman; Petra"
+      performer: "Marissa McGowan"
+      person_id: "74282"
+      covers: null
+      start: null
+      end: null
+    - character: "Desiree Armfeldt"
+      performer: "Jayne Paterson"
+      person_id: "53393"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Carl-Magnus Malcolm"
+      performer: "Bradley Dean"
+      person_id: "12611"
+      covers: null
+      start: null
+      end: null
+    - character: "Countess Charlotte Malcolm"
+      performer: "Betsy Morgan"
+      person_id: "10399"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -183,6 +237,30 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Music Director"
+      name: "Tom Murray"
+      person_id: "105529"
+    - department: "music"
+      role: "Conductor"
+      name: "Tom Murray"
+      person_id: "105529"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Paul Staroba"
+      person_id: "88017"
+    - department: "music"
+      role: "Conductor"
+      name: "Rob Bowman"
+      person_id: "93589"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jason Carr"
+      person_id: "53111"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Caroline Humphris"
+      person_id: "14922"
     - department: "direction"
       role: "director (original)"
       name: "Harold Prince"
@@ -203,6 +281,26 @@ people:
       role: "director"
       name: "Trevor Nunn"
       person_id: "106147"
+    - department: "direction"
+      role: "Original Director & Producer on Broadway"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Director"
+      name: "Trevor Nunn"
+      person_id: "106147"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lynne Page"
+      person_id: "70512"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Seth Sklar Heyn"
+      person_id: "99351"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Scott Taylor"
+      person_id: "99071"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -243,11 +341,147 @@ people:
       role: "associate lighting designer"
       name: "Vivien Leone"
       person_id: "108228"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Farley"
+      person_id: "21723"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hartley T+A Kemp"
+      person_id: "44539"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gareth Owen"
+      person_id: "37598"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "US Associate Set Designer"
+      name: "Josh Zangen"
+      person_id: "60336"
+    - department: "design"
+      role: "US Associate Costume Designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "US Assistant Costume Designer"
+      name: "Brian J Bustos"
+      person_id: "12878"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ben Hagen"
+      person_id: "9199"
+    - department: "design"
+      role: "Assistant to the Wig Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
   producers:
     - role: "producer"
       name: "Nica BurnsMax Weitzenhoffer"
       person_id: "84526"
     - role: "associate producer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - role: "Producer"
+      name: "Tom Viertel"
+      person_id: "105659"
+    - role: "Producer"
+      name: "Steven Baruch"
+      person_id: "pbp-stevenbaruch"
+    - role: "Producer"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "Producer"
+      name: "Richard Frankel"
+      person_id: "pbp-richardfrankel"
+    - role: "Producer"
+      name: "The Menier Chocolate Factory"
+      person_id: "pbp-themenierchocolatefactory"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "David Babani"
+      person_id: "21513"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Andrew Fell"
+      person_id: "pbp-andrewfell"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Producer"
+      name: "Weinstein Live Entertainment"
+      person_id: "pbp-weinsteinliveentertainment"
+    - role: "Producer"
+      name: "Harvey Weinstein"
+      person_id: "44605"
+    - role: "Producer"
+      name: "Raise the Roof 3"
+      person_id: "pbp-raisetheroof3"
+    - role: "Producer"
+      name: "M. Beverly Bartner"
+      person_id: "pbp-mbeverlybartner"
+    - role: "Producer"
+      name: "Dancap Productions, Inc."
+      person_id: "pbp-dancapproductionsinc"
+    - role: "Producer"
+      name: "Nica Burns"
+      person_id: "pbp-nicaburns"
+    - role: "Producer"
+      name: "Max Weitzenhoffer"
+      person_id: "77435"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Anna Czekaj"
+      person_id: "pbp-annaczekaj"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Ronald Frankel"
+      person_id: "pbp-ronaldfrankel"
+    - role: "Producer"
+      name: "James D Stern"
+      person_id: "51385"
+    - role: "Producer"
+      name: "Douglas L. Meyer"
+      person_id: "pbp-douglaslmeyer"
+    - role: "Associate Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Associate Producer"
+      name: "Dan Frishwasser"
+      person_id: "pbp-danfrishwasser"
+    - role: "Associate Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Associate Producer"
       name: "Richard Winkler"
       person_id: "93268"
   crew:
@@ -257,6 +491,21 @@ people:
     - role: "stage manager"
       name: "Julia P Jones"
       person_id: "61008"
+    - role: "Production Stage Manager"
+      name: "Ira Mont"
+      person_id: "48368"
+    - role: "Stage Manager"
+      name: "Julia P Jones"
+      person_id: "61008"
+    - role: "Assistant Stage Manager"
+      name: "Mary Macleod"
+      person_id: "76042"
+    - role: "Production Stage Manager"
+      name: "Julia P Jones"
+      person_id: "61008"
+    - role: "Stage Manager"
+      name: "Joseph Sheridan"
+      person_id: "pbp-josephsheridan"
   orchestra:
     - instrument: "viola"
       performer: "David Blinn"
@@ -286,7 +535,95 @@ people:
       performer: "Tom Murray"
       person_id: "105529"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Tom Murray"
+      person_id: "105529"
+      chair: null
+    - instrument: "Bass"
+      performer: "Richard Sarpola"
+      person_id: "93119"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Thomas Sefcovic"
+      person_id: "104750"
+      chair: null
+    - instrument: "Cello"
+      performer: "Mairi Dorman Phaneuf"
+      person_id: "71707"
+      chair: null
+    - instrument: "Harp"
+      performer: "Susan Jolles"
+      person_id: "102115"
+      chair: null
+    - instrument: "Viola"
+      performer: "David Blinn"
+      person_id: "21553"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "David Young"
+      person_id: "22448"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Kevin Vortmann"
+      person_id: "63726"
+      character: "Count Carl-Magnus Malcolm"
+    - role: "Replacement Performer"
+      name: "Betsy Morgan"
+      person_id: "10399"
+      character: "Desiree Armfeldt"
+    - role: "Replacement Performer"
+      name: "Bradley Dean"
+      person_id: "12611"
+      character: "Fredrik Egerman"
+    - role: "Replacement Performer"
+      name: "Katherine McNamara"
+      person_id: "pbp-katherinemcnamara"
+      character: "Fredrika Armfeldt"
+    - role: "Replacement Performer"
+      name: "Stephen R Buntrock"
+      person_id: "101377"
+      character: "Frid"
+    - role: "Replacement Performer"
+      name: "Ron Bohmer"
+      person_id: "95599"
+      character: "Frid; Fredrik Egerman"
+    - role: "Replacement Performer"
+      name: "Alma Cuervo"
+      person_id: "3922"
+      character: "Madame Armfeldt"
+    - role: "Replacement Performer"
+      name: "Ben Davis"
+      person_id: "9164"
+      character: "Mr. Lindquist; Count Carl-Magnus Malcolm; Fredrik Egerman; Frid"
+    - role: "Replacement Performer"
+      name: "Jessica Grové"
+      person_id: "55163"
+      character: "Mrs. Anderssen; Anne Egerman; Petra"
+    - role: "Replacement Performer"
+      name: "Sara Jean Ford"
+      person_id: "98632"
+      character: "Mrs. Anderssen; Anne Egerman; Petra"
+    - role: "Replacement Performer"
+      name: "Erin Stewart"
+      person_id: "31393"
+      character: "Mrs. Nordstrom"
+    - role: "Replacement Performer"
+      name: "Gina Lamparella"
+      person_id: "40590"
+      character: "Mrs. Segstrom; Countess Charlotte Malcolm"
+    - role: "Replacement Performer"
+      name: "Justin Patterson"
+      person_id: "61589"
+      character: "Swing; Count Carl-Magnus Malcolm; Frid"
+    - role: "Replacement Performer"
+      name: "Heather Ayers"
+      person_id: "44846"
+      character: "Swing; Desiree Armfeldt"
+    - role: "Replacement Performer"
+      name: "Matt Dengler"
+      person_id: "76568"
+      character: "Swing; Henrik Egerman"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2009-11-29"
@@ -655,11 +992,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -697,9 +1032,10 @@ Since its original 1973 Broadway production, the musical has enjoyed professiona
 | Field | Value |
 | --- | --- |
 | Opened | 2009-12-13 |
-| Previewed from | — |
+| Previewed from | 2009-11-24 |
+| Previews | unknown |
 | Closed | 2011-01-09 |
-| Performances | unknown |
+| Performances | 425 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Walter Kerr Theatre, New York |
@@ -737,12 +1073,47 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anne Egerman; Petra | Marissa McGowan | Understudy/Swing |
+| Count Carl-Magnus Malcolm | Bradley Dean | Understudy/Swing |
+| Countess Charlotte Malcolm | Betsy Morgan | Understudy/Swing |
+| Desiree Armfeldt | Jayne Paterson | Understudy/Swing |
+| Fredrik Egerman; Frid | Stephen R Buntrock | Understudy/Swing |
+| Henrik Egerman | Kevin David Thomas | Understudy/Swing |
+| Swing; Anne Egerman; Countess Charlotte Malcolm; Petra | Erin Stewart | Understudy/Swing |
+| Swing; Frid | Kevin Vortmann | Understudy/Swing |
+| Swing; Madame Armfeldt | Karen Murphy | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Count Carl-Magnus Malcolm | Kevin Vortmann | Replacement Performer |
+| Desiree Armfeldt | Betsy Morgan | Replacement Performer |
+| Fredrik Egerman | Bradley Dean | Replacement Performer |
+| Fredrika Armfeldt | Katherine McNamara | Replacement Performer |
+| Frid | Stephen R Buntrock | Replacement Performer |
+| Frid; Fredrik Egerman | Ron Bohmer | Replacement Performer |
+| Madame Armfeldt | Alma Cuervo | Replacement Performer |
+| Mr. Lindquist; Count Carl-Magnus Malcolm; Fredrik Egerman; Frid | Ben Davis | Replacement Performer |
+| Mrs. Anderssen; Anne Egerman; Petra | Jessica Grové | Replacement Performer |
+| Mrs. Anderssen; Anne Egerman; Petra | Sara Jean Ford | Replacement Performer |
+| Mrs. Nordstrom | Erin Stewart | Replacement Performer |
+| Mrs. Segstrom; Countess Charlotte Malcolm | Gina Lamparella | Replacement Performer |
+| Swing; Count Carl-Magnus Malcolm; Frid | Justin Patterson | Replacement Performer |
+| Swing; Desiree Armfeldt | Heather Ayers | Replacement Performer |
+| Swing; Henrik Egerman | Matt Dengler | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Paul Staroba |
+| Conductor | Rob Bowman, Tom Murray |
+| Music Director | Tom Murray |
+| Music Supervisor | Caroline Humphris |
+| Orchestrations | Jason Carr |
 | associate conductor | Paul Staroba |
 | lyricist | Stephen Sondheim |
 | musical supervisor | Caroline Humphris |
@@ -752,6 +1123,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Scott Taylor |
+| Associate Director | Seth Sklar Heyn |
+| Choreographer | Lynne Page |
+| Director | Trevor Nunn |
+| Original Director & Producer on Broadway | Harold Prince |
 | associate choreographer | Scott Taylor |
 | associate director | Seth Sklar Heyn |
 | choreographer | Lynne Page |
@@ -762,6 +1138,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Ben Hagen |
+| Assistant to the Wig Designer | Giovanna Calabretta |
+| Associate Lighting Designer | Vivien Leone |
+| Associate Sound Designer | David Bullard |
+| Costume Design | David Farley |
+| Lighting Design | Hartley T+A Kemp |
+| Make-Up Design | Angelina Avallone |
+| Sound Design | Dan Moses Schreier, Gareth Owen |
+| US Assistant Costume Designer | Brian J Bustos |
+| US Associate Costume Designer | Tracy Christensen |
+| US Associate Set Designer | Josh Zangen |
+| Wig and Hair Design | Paul Huntley |
 | assistant costume designer (us) | Brian J Bustos |
 | associate costume designer (us) | Tracy Christensen |
 | associate lighting designer | Vivien Leone |
@@ -777,6 +1165,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Grant A Rice, Joshua A. Saletnik, Kathy Lowe |
+| Associate Producer | Broadway+Across+America, Dan Frishwasser, JAM Theatricals, Richard Winkler |
+| Campaign Management - Marketing & Promotions | AKA |
+| Casting | The TRC Company |
+| Company Manager | Sammy Ledbetter |
+| General Press Representative | Aperture Public Relations |
+| Online Advertising, Marketing & Design | Art Meets Commerce |
+| Press Representative | Chris Boneau, Heath Schwartz, Michael Strassheim |
+| Producer | Andrew Fell, Anna Czekaj, Dancap Productions, Inc., Daryl Roth, David Babani, Douglas L. Meyer, Eric Falkenstein, Harvey Weinstein, James D Stern, Jane Bergère, Jerry Frankel, M. Beverly Bartner, Marc Routh, Max Weitzenhoffer, Nica Burns, Raise the Roof 3, Richard Frankel, Roger Berlind, Ronald Frankel, Sonia Friedman Productions, Steven Baruch, The Menier Chocolate Factory, Tom Viertel, Weinstein Live Entertainment |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Grant A Rice |
 | associate producer | Richard Winkler |
@@ -791,6 +1189,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Mary Macleod |
+| Production Stage Manager | Ira Mont, Julia P Jones |
+| Stage Manager | Joseph Sheridan, Julia P Jones |
 | production stage manager | Ira Mont |
 | stage manager | Julia P Jones |
 
@@ -798,6 +1199,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Richard Sarpola |
+| Bassoon | Thomas Sefcovic |
+| Cello | Mairi Dorman Phaneuf |
+| Harp | Susan Jolles |
+| Keyboard | Tom Murray |
+| Viola | David Blinn |
+| Woodwinds | David Young |
 | bass | Dick Sarpola |
 | bassoon | Thomas Sefcovic |
 | cello | Mairi Dorman Phaneuf |
@@ -810,6 +1218,40 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Alexander Hanson appeared with the permission of | Actors' Equity Association |
+| Anne Egerman | Ramona Mallory |
+| Book | Hugh Wheeler |
+| Concert Master | Matthew Lehmann |
+| Count Carl-Magnus Malcolm | Aaron Lazar |
+| Countess Charlotte Malcolm | Erin Davie |
+| Dance Captain | Mary Macleod |
+| Desiree Armfeldt | Catherine Zeta Jones |
+| Dialect Coach | Deborah Hecht |
+| Fredrik Egerman | Alexander Hanson |
+| Fredrika Armfeldt | Katherine Leigh Doherty, Keaton Whittaker |
+| Frid | Bradley Dean |
+| General Management | Frankel Green Theatrical Management |
+| Henrik Egerman | Hunter Ryan Herdlicka |
+| Lyrics | Stephen Sondheim |
+| Madame Armfeldt | Angela Lansbury |
+| Mr. Erlanson | Kevin David Thomas |
+| Mr. Lindquist | Stephen R Buntrock |
+| Mrs. Anderssen | Marissa McGowan |
+| Mrs. Nordstrom | Jayne Paterson |
+| Mrs. Segstrom | Betsy Morgan |
+| Music | Stephen Sondheim |
+| Music Coordinator | John Miller |
+| Music Copying | Emily Grishman Music Preparation, Katharine Edmonds |
+| Musician | Bernadette Peters, Bradley Dean, Elaine Stritch, Stephen R Buntrock |
+| Petra | Leigh Ann Larkin |
+| Photographer | Joan Marcus |
+| Production Premiered November 22, 2008 at | The Menier Chocolate Factory |
+| Rehearsal Pianist | Mat Eisenstein, Paul Staroba |
+| Set Design | David Farley |
+| Suggested by a Film by | Ingmar Bergman |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervision | Aurora Productions |
+| US Music Preparation | Emily Grishman |
 | bookwriter | Hugh Wheeler |
 | concert master | Matthew Lehmann |
 | dance captain | "i" Mary Macleod |
@@ -865,12 +1307,9 @@ Madame Armfeldt offers advice to young Fredrika. The elderly woman reflects poig
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-10-07"
   opening: "2002-10-31"
   closing: "2003-01-05"
 counts:
-  previews: null
+  previews: 28
   performances: 76
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2002-10-31"
       end: "2003-01-05"
@@ -149,7 +149,62 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dixie"
+      performer: "Leslie C Hendrix"
+      person_id: "66663"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dixie; Nanny"
+      performer: "Lucy Martin"
+      person_id: "70037"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise"
+      performer: "Leslie C Hendrix"
+      person_id: "66663"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice; Young Helen"
+      performer: "Sara Kapner"
+      person_id: "98636"
+      covers: null
+      start: null
+      end: null
+    - character: "Malcolm"
+      performer: "Evan Daves"
+      person_id: "32700"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill"
+      performer: "Steve Bakunas"
+      person_id: "101474"
+      covers: null
+      start: null
+      end: null
+    - character: "Jody"
+      performer: "Christian Kohn"
+      person_id: "17829"
+      covers: null
+      start: null
+      end: null
+    - character: "Cop #1; Cop #2"
+      performer: "Brian Meister"
+      person_id: "12913"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice; Older Helen"
+      performer: "Lindsey Alley"
+      person_id: "67866"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -157,6 +212,14 @@ people:
       role: "composer (incidental music)"
       name: "Robert Lindsey Nassif"
       person_id: "94429"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Lindsey Nassif"
+      person_id: "94429"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
     - department: "design"
       role: "associate lighting designer"
       name: "Burke J Wilmore"
@@ -189,6 +252,42 @@ people:
       role: "scenic designer"
       name: "Walt Spangler"
       person_id: "108898"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Walt Spangler"
+      person_id: "108898"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judith Dolan"
+      person_id: "60683"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Sound Design"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Cherie Trotter"
+      person_id: "17478"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Burke J Wilmore"
+      person_id: "13496"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Hector Fernandez"
+      person_id: "44904"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -199,6 +298,15 @@ people:
     - role: "associate producer"
       name: "OSTAR Enterprises"
       person_id: "85635"
+    - role: "Producer"
+      name: "Harold Prince"
+      person_id: "43400"
+    - role: "Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
+    - role: "Associate Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
   crew:
     - role: "stage manager"
       name: "Brian Meister"
@@ -207,6 +315,15 @@ people:
       name: "Lisa Dawn Cave"
       person_id: "67973"
     - role: "assistant stage manager"
+      name: "Matthew Leiner"
+      person_id: "76726"
+    - role: "Production Stage Manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+    - role: "Stage Manager"
+      name: "Brian Meister"
+      person_id: "12913"
+    - role: "Stage Manager"
       name: "Matthew Leiner"
       person_id: "76726"
   orchestra: []
@@ -319,11 +436,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -351,7 +465,7 @@ sources:
 
 # Hollywood Arms
 
-*Original play · opened 31 October 2002 at the Cort Theatre (Broadway), New York*
+*Original play · opened 31 October 2002 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -362,12 +476,13 @@ Hollywood Arms is a play by Carrie Hamilton and Carol Burnett. It ran at the Goo
 | Field | Value |
 | --- | --- |
 | Opened | 2002-10-31 |
-| Previewed from | — |
+| Previewed from | 2002-10-07 |
+| Previews | 28 |
 | Closed | 2003-01-05 |
 | Performances | 76 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -384,6 +499,7 @@ No pre-Broadway engagement recorded.
 | Cop #1 | Christian Kohn |
 | Cop #2 | Steve Bakunas |
 | Cop #2 | Brian Meister |
+| Dixie | Leslie C Hendrix |
 | Dixie | Leslie Hendrix |
 | Jody | Frank Wood |
 | Louise | Michele Pawk |
@@ -400,22 +516,46 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice; Older Helen | Lindsey Alley | Understudy/Swing |
+| Alice; Young Helen | Sara Kapner | Understudy/Swing |
+| Bill | Steve Bakunas | Understudy/Swing |
+| Cop #1; Cop #2 | Brian Meister | Understudy/Swing |
+| Dixie; Nanny | Lucy Martin | Understudy/Swing |
+| Jody | Christian Kohn | Understudy/Swing |
+| Louise | Leslie C Hendrix | Understudy/Swing |
+| Malcolm | Evan Daves | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Robert Lindsey Nassif |
 | composer (incidental music) | Robert Lindsey Nassif |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Harold Prince |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Hector Fernandez |
+| Associate Costume Design | Cherie Trotter |
+| Associate Lighting Design | Burke J Wilmore |
+| Associate Sound Design | Christopher Cronin |
+| Costume Design | Judith Dolan |
+| Lighting Design | Howell Binkley |
+| Scenic Design | Walt Spangler |
+| Sound Design | Michael Bodeen, Rob Milburn |
 | associate costume designer | Cherie Trotter |
 | associate lighting designer | Burke J Wilmore |
 | associate scenic designer | Hector Fernandez |
@@ -429,6 +569,16 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Aaron Lustbader |
+| Associate Producer | Ostar Productions |
+| Casting | Mark Simon |
+| Company Manager | Lane Marsh |
+| General Manager | Alan Wasser Associates |
+| General Press Representative | Barlow Hartman |
+| Marketing | HHC Marketing |
+| Press Representative | Rob Finn, Wayne Wolfe |
+| Producer | Arielle Tepper, Harold Prince |
 | advertising | Inc. Spotco |
 | associate general manager | Aaron Lustbader |
 | associate producer | OSTAR Enterprises |
@@ -444,6 +594,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Lisa Dawn Cave |
+| Stage Manager | Brian Meister, Matthew Leiner |
 | assistant stage manager | Matthew Leiner |
 | production stage manager | Lisa Dawn Cave |
 | stage manager | Brian Meister |
@@ -456,6 +608,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Prince | Brad Rouse |
+| Based on a Memoir | Carol Burnett |
+| Original Production | The Goodman Theatre |
+| Photographer | Joan Marcus |
+| Playwright | Carol Burnett, Carrie Hamilton |
+| Technical Supervisor | Nick Schwartz Hall |
 | assistant to mr. prince | Brad Rouse |
 | playwright | Carrie Hamilton |
 | production photographer | Joan Marcus |
@@ -500,14 +658,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -13,8 +13,8 @@ dates:
   opening: "2015-03-19"
   closing: "2015-05-03"
 counts:
-  previews: null
-  performances: 0
+  previews: 27
+  performances: 53
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -107,7 +107,53 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Fran; Molly; Betsy; April"
+      performer: "Tracee Chimo"
+      person_id: "106042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jill; Debbie; Lisa; Hostess"
+      performer: "Leighton Bryan"
+      person_id: "65819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Becky; Clara; Denise"
+      performer: "Elise Kibler"
+      person_id: "29430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chris Boxer; Mark; Waiter; Ray"
+      performer: "Andy Truschinski"
+      person_id: "4912"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Heidi Holland; Susan Johnston"
+      performer: "Therese Plaehn"
+      person_id: "104285"
+      covers: null
+      start: null
+      end: null
+    - character: "Scoop Rosenbaum; Peter Patrone; Chris Boxer; Mark; Waiter; Ray"
+      performer: "Ben Graney"
+      person_id: "9193"
+      covers: null
+      start: null
+      end: null
+    - character: "Jill; Debbie; Lisa; Hostess; Fran; Molly; Betsy; April; Becky; Clara; Denise"
+      performer: "Amelia McClain"
+      person_id: "4268"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -115,6 +161,14 @@ people:
       role: "director"
       name: "Pam McKinnon"
       person_id: "86601"
+    - department: "direction"
+      role: "Director"
+      name: "Pam MacKinnon"
+      person_id: "86599"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jenna Worsham"
+      person_id: "pbp-jennaworsham"
     - department: "design"
       role: "lighting design"
       name: "Japhy Weideman"
@@ -139,6 +193,58 @@ people:
       role: "projection design"
       name: "Peter Nigrini"
       person_id: "89359"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jessica Pabst"
+      person_id: "55189"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Projection Design"
+      name: "Peter Nigrini"
+      person_id: "89359"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Hair and Make-Up Design"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Heather Lockard"
+      person_id: "pbp-heatherlockard"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "C. Andrew Bauer"
+      person_id: "pbp-candrewbauer"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "JAX Messenger"
+      person_id: "pbp-jaxmessenger"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Grant McDonald"
+      person_id: "pbp-grantmcdonald"
   producers:
     - role: "associate producer"
       name: "Steven Strauss"
@@ -146,10 +252,79 @@ people:
     - role: "producer"
       name: "Will Trice"
       person_id: "110056"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Susan Quint Gallin"
+      person_id: "pbp-susanquintgallin"
+    - role: "Producer"
+      name: "Mary Lu Roffe"
+      person_id: "pbp-maryluroffe"
+    - role: "Producer"
+      name: "Eagle Productions LLC"
+      person_id: "pbp-eagleproductionsllc"
+    - role: "Producer"
+      name: "Stacy Jacobs"
+      person_id: "pbp-stacyjacobs"
+    - role: "Producer"
+      name: "LTPS Productions"
+      person_id: "pbp-ltpsproductions"
+    - role: "Producer"
+      name: "Gabrielle Palitz"
+      person_id: "pbp-gabriellepalitz"
+    - role: "Producer"
+      name: "Sally Horchow"
+      person_id: "pbp-sallyhorchow"
+    - role: "Producer"
+      name: "Rebecca Gold"
+      person_id: "91869"
+    - role: "Producer"
+      name: "Ken Greiner"
+      person_id: "pbp-kengreiner"
+    - role: "Producer"
+      name: "Grimaldi &amp; WSProductions"
+      person_id: "pbp-grimaldiampwsproductions"
+    - role: "Producer"
+      name: "Jamie deRoy &amp; friends"
+      person_id: "pbp-jamiederoyampfriends"
+    - role: "Producer"
+      name: "Amy Kaissar"
+      person_id: "pbp-amykaissar"
+    - role: "Producer"
+      name: "Suzanne Friedman"
+      person_id: "pbp-suzannefriedman"
+    - role: "Producer"
+      name: "Ed Goldstone"
+      person_id: "pbp-edgoldstone"
+    - role: "Producer"
+      name: "Jessica Genick"
+      person_id: "pbp-jessicagenick"
+    - role: "Producer"
+      name: "Will Trice"
+      person_id: "110056"
+    - role: "Associate Producer"
+      name: "Kathy Henderson"
+      person_id: "pbp-kathyhenderson"
+    - role: "Associate Producer"
+      name: "Steven Strauss"
+      person_id: "101716"
   crew:
     - role: "props supervisor"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "Production Props Supervisor"
+      name: "Buist Bickley"
+      person_id: "13458"
+    - role: "Production Stage Manager"
+      name: "Charles M. Turner III"
+      person_id: "16671"
+    - role: "Assistant Stage Manager"
+      name: "Sara Cox Bradley"
+      person_id: "pbp-saracoxbradley"
   orchestra: []
   replacements: []
 box_office:
@@ -245,10 +420,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -287,8 +460,9 @@ The Heidi Chronicles is a 1988 play by Wendy Wasserstein. The play won the 1989 
 | --- | --- |
 | Opened | 2015-03-19 |
 | Previewed from | 2015-02-23 |
+| Previews | 27 |
 | Closed | 2015-05-03 |
-| Performances | unknown |
+| Performances | 53 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
@@ -302,12 +476,16 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Becky; Clara; Denise | Elise Kibler |
 | Betsy | Tracee Chimo |
+| Chris Boxer; Mark; Waiter; Ray | Andy Truschinski |
 | Clara | Elise Kibler |
 | Clara | Amelia McClain |
 | Debbie | Leighton Bryan |
+| Fran; Molly; Betsy; April | Tracee Chimo |
 | Heidi | Therese Plaehn |
 | Heidi Holland | Elisabeth Moss |
+| Jill; Debbie; Lisa; Hostess | Leighton Bryan |
 | Peter Patrone | Bryce Pinkham |
 | Scoop Rosenbaum | Jason Biggs |
 | Susan Johnston | Ali Ahn |
@@ -318,7 +496,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Heidi Holland; Susan Johnston | Therese Plaehn | Understudy/Swing |
+| Jill; Debbie; Lisa; Hostess; Fran; Molly; Betsy; April; Becky; Clara; Denise | Amelia McClain | Understudy/Swing |
+| Scoop Rosenbaum; Peter Patrone; Chris Boxer; Mark; Waiter; Ray | Ben Graney | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -328,12 +514,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Jenna Worsham |
+| Director | Pam MacKinnon |
 | director | Pam McKinnon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | JAX Messenger |
+| Assistant Projection Designer | Grant McDonald |
+| Associate Costume Designer | Heather Lockard |
+| Associate Lighting Designer | Yael Lubetzky |
+| Associate Projection Designer | C. Andrew Bauer |
+| Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Designer | David Sanderson |
+| Costume Design | Jessica Pabst |
+| Hair and Make-Up Design | Leah J Loukas |
+| Lighting Design | Japhy Weideman |
+| Projection Design | Peter Nigrini |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Jill Bc Du Boff |
 | costume design | Jessica Pabst |
 | hair and make-up design | Leah J Loukas |
 | lighting design | Japhy Weideman |
@@ -345,6 +546,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Associate Producer | Kathy Henderson, Steven Strauss |
+| Casting | Daniel Swee |
+| Company Manager | Michelle Tamagawa |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing/Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
+| Producer | Amy Kaissar, Eagle Productions LLC, Ed Goldstone, Gabrielle Palitz, Grimaldi &amp; WSProductions, Jamie deRoy &amp; friends, Jeffrey Richards, Jerry Frankel, Jessica Genick, Ken Greiner, LTPS Productions, Mary Lu Roffe, Rebecca Gold, Sally Horchow, Stacy Jacobs, Susan Quint Gallin, Suzanne Friedman, Will Trice |
 | associate producer | Steven Strauss |
 | casting | Daniel Swee |
 | general manager | Bespoke Theatricals |
@@ -354,6 +562,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Sara Cox Bradley |
+| Production Props Supervisor | Buist Bickley |
+| Production Stage Manager | Charles M. Turner III |
 | props supervisor | Buist Bickley |
 
 ## Orchestra
@@ -364,6 +575,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | Bespoke Theatricals |
+| Movement Consultant | Sam Pinkleton |
+| Playwright | Wendy Wasserstein |
+| Production Photographer | Joan Marcus |
+| Technical Supervisor | Hudson Theatrical Associates |
 | author | Wendy Wasserstein |
 
 ## Box Office
@@ -406,12 +622,9 @@ Heidi realizes that remaining unmarried does not mean she cannot be a mother, an
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

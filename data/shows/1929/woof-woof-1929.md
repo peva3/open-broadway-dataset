@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-12-25"
-  closing: null
+  closing: "1930-02-01"
 counts:
   previews: null
   performances: 46
@@ -22,7 +22,7 @@ venues:
     - name: "Royale Theatre"
       city: "New York"
       start: "1929-12-25"
-      end: null
+      end: "1930-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -527,6 +527,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Elmer Green"
+      performer: "Eddie Nelson"
+      person_id: "26792"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -547,6 +554,10 @@ people:
       role: "music arranger"
       name: "Ken Macomber"
       person_id: "63189"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ernest Cutting"
+      person_id: "31476"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Dan Healy"
@@ -559,6 +570,18 @@ people:
       role: "director"
       name: "William Caryl"
       person_id: "110370"
+    - department: "direction"
+      role: "Director"
+      name: "William Caryl"
+      person_id: "110370"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Dan Healy"
+      person_id: "20660"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Léonide Massine"
+      person_id: "70543"
     - department: "design"
       role: "scenic designer"
       name: "Clark Robinson"
@@ -567,10 +590,24 @@ people:
       role: "costume designer"
       name: "Mabel Johnson"
       person_id: "71023"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mabel Johnson"
+      person_id: "71023"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Demarest &amp; Lohmuller, Inc"
+      person_id: "pbp-demarestamplohmullerinc"
+    - role: "Producer"
+      name: "St John Ervine"
+      person_id: "100727"
   crew: []
   orchestra: []
   replacements: []
@@ -607,7 +644,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -637,12 +673,13 @@ sources:
 | --- | --- |
 | Opened | 1929-12-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-02-01 |
 | Performances | 46 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Royale Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -660,6 +697,7 @@ No pre-Broadway engagement recorded.
 | Dance Specialty | Hazel Harris |
 | Dude | Arthur Bryson |
 | Elmer Green | Sunkist Eddie Nelson |
+| Elmer Green | Eddie Nelson |
 | Ensemble | Slim Gorstenkorn |
 | Ensemble | Teddy Dauer |
 | Ensemble | Viola Hart |
@@ -730,10 +768,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Ernest Cutting |
 | composer | Edward Pola |
 | lyricist | Eddie Brandt |
 | music arranger | Ken Macomber |
@@ -743,6 +786,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Léonide Massine |
+| Director | William Caryl |
+| Musical Staging | Dan Healy |
 | choreographer | Léonide Massine |
 | choreographer (musical staging) | Dan Healy |
 | director | William Caryl |
@@ -751,6 +797,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mabel Johnson |
+| Scenic Design | Clark Robinson |
 | costume designer | Mabel Johnson |
 | scenic designer | Clark Robinson |
 
@@ -758,6 +806,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Demarest &amp; Lohmuller, Inc, St John Ervine |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -772,6 +821,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Dialogue | Eugene Conrad |
+| Book | Cyrus Wood, Estelle Hunt, Sam Summers |
+| Lyrics | Eddie Brandt |
+| Music | Edward Pola |
+| Music Arrangements | Ken Macomber |
 | bookwriter | Cyrus Wood |
 
 ## Box Office
@@ -792,7 +846,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

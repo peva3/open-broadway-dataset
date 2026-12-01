@@ -107,12 +107,47 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mister Tanner"
+      performer: "Mister Tanner"
+      person_id: "pbp-mistertanner"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gloria"
+      performer: "Patricia Fay"
+      person_id: "86976"
+      covers: null
+      start: null
+      end: null
+    - character: "Bradford; Officer"
+      performer: "Bob Gothie"
+      person_id: "12008"
+      covers: null
+      start: null
+      end: null
+    - character: "Opal"
+      performer: "Virginia Maddocks"
+      person_id: "107948"
+      covers: null
+      start: null
+      end: null
+    - character: "Doctor; Solomon"
+      performer: "Earl Montgomery"
+      person_id: "26418"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Cyril Ritchard"
+      person_id: "20275"
+    - department: "direction"
+      role: "Director"
       name: "Cyril Ritchard"
       person_id: "20275"
     - department: "design"
@@ -127,6 +162,26 @@ people:
       role: "costume designer"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Associate Designer to Mr. Mielziner"
+      name: "Richard Casler"
+      person_id: "92584"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Aristides Gazetas"
+      person_id: "6549"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
@@ -134,6 +189,9 @@ people:
     - role: "producer (in association with)"
       name: "Seven Arts Productions"
       person_id: "99358"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
   crew:
     - role: "production stage manager"
       name: "Gerald O'Brien"
@@ -141,6 +199,12 @@ people:
     - role: "stage manager"
       name: "Robert Gothie"
       person_id: "94166"
+    - role: "Production Stage Manager"
+      name: "Gerald O'Brien"
+      person_id: "39920"
+    - role: "Stage Manager"
+      name: "Bob Gothie"
+      person_id: "12008"
   orchestra: []
   replacements: []
 box_office:
@@ -172,12 +236,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -204,6 +266,7 @@ sources:
 | --- | --- |
 | Opened | 1961-10-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-10-28 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -225,6 +288,7 @@ No pre-Broadway engagement recorded.
 | Gloria | Brenda Vaccaro |
 | Gloria | Patricia Fay |
 | Mister Tanner | Tanner |
+| Mister Tanner | Mister Tanner |
 | Officer | John Napier |
 | Opal | Virginia Maddocks |
 | Opal | Eileen Heckart |
@@ -235,7 +299,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bradford; Officer | Bob Gothie | Understudy/Swing |
+| Doctor; Solomon | Earl Montgomery | Understudy/Swing |
+| Gloria | Patricia Fay | Understudy/Swing |
+| Opal | Virginia Maddocks | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -245,12 +318,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cyril Ritchard |
 | director | Cyril Ritchard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Aristides Gazetas |
+| Associate Designer to Mr. Mielziner | Richard Casler |
+| Costume Design | Noel Taylor |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | assistant scenic designer | Aristides Gazetas |
 | costume designer | Noel Taylor |
 | scenic designer | Jo Mielziner |
@@ -259,6 +338,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Terry Fay |
+| Company Manager | Charles Mooney |
+| Press Representative | Shirley Herz |
+| Producer | Roger L Stevens |
 | casting | Terry Fay |
 | company manager | Charles Mooney |
 | press representative | Shirley Herz |
@@ -269,6 +352,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Gerald O'Brien |
+| Stage Manager | Bob Gothie |
 | production stage manager | Gerald O'Brien |
 | stage manager | Robert Gothie |
 
@@ -280,6 +365,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Seven Arts Productions |
+| Writer | John Patrick |
 | assistant to mr. taylor | George Sullivan |
 | playwright | John Patrick |
 | production assistant | Michael Mabry |
@@ -304,7 +391,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -312,7 +398,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

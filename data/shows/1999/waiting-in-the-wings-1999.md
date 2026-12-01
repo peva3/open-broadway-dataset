@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-12-03"
   opening: "1999-12-16"
   closing: "2000-05-28"
 counts:
-  previews: null
+  previews: 16
   performances: 186
   intermissions: 0
 runtime_minutes: null
@@ -177,12 +177,66 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Alan Banfield"
+      performer: "Tony Cummings"
+      person_id: "105870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael McKenzie"
+      person_id: "78975"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "May Davenport"
+      performer: "Isa Thomas"
+      person_id: "48848"
+      covers: null
+      start: null
+      end: null
+    - character: "Almina Clare; Bonita Belgrave; Dora; Maudie Melrose; Topsy Baskerville"
+      performer: "Nancy C Evers"
+      person_id: "83435"
+      covers: null
+      start: null
+      end: null
+    - character: "Alan Banfield; Perry Lascoe"
+      performer: "Collin Johnson"
+      person_id: "19374"
+      covers: null
+      start: null
+      end: null
+    - character: "Deirdre O'Malley; Sarita Myrtle; Sylvia Archibald"
+      performer: "Sybil Lines"
+      person_id: "102477"
+      covers: null
+      start: null
+      end: null
+    - character: "Doreen; Zelda Fenwick"
+      performer: "Stina Nielsen"
+      person_id: "101774"
+      covers: null
+      start: null
+      end: null
+    - character: "Osgood Meeker"
+      performer: "Geddeth Smith"
+      person_id: "37868"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Langham"
+      person_id: "78877"
+    - department: "direction"
+      role: "Director"
       name: "Michael Langham"
       person_id: "78877"
     - department: "design"
@@ -209,11 +263,65 @@ people:
       role: "scenic designer"
       name: "Ray Klausen"
       person_id: "91556"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ray Klausen"
+      person_id: "91556"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Design"
+      name: "Mitch Ely"
+      person_id: "81164"
+    - department: "design"
+      role: "Wig Design"
+      name: "Mitch Ely"
+      person_id: "81164"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Joe McFate"
+      person_id: "56419"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Leigh Rand"
+      person_id: "65811"
   producers:
     - role: "producer"
       name: "Leonard Soloway"
       person_id: "66452"
     - role: "associate producer"
+      name: "Skylight Productions"
+      person_id: "100407"
+    - role: "Producer"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Producer"
+      name: "Steven M Levy"
+      person_id: "101681"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Associate Producer"
       name: "Skylight Productions"
       person_id: "100407"
   crew:
@@ -226,8 +334,24 @@ people:
     - role: "assistant stage manager"
       name: "Scott Rollison"
       person_id: "99049"
+    - role: "Production Manager"
+      name: "Beverley Randolph"
+      person_id: "10917"
+    - role: "Stage Manager"
+      name: "Robert Levinstein"
+      person_id: "94417"
+    - role: "Assistant Stage Manager"
+      name: "Scott Taylor Rollison"
+      person_id: "99072"
+    - role: "Stage Manager"
+      name: "Fredric H Orner"
+      person_id: "37120"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Patricia O’Connell"
+      person_id: "87078"
+      character: "Bonita Belgrave; Cora Clarke; May Davenport"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-12-05"
@@ -417,11 +541,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -451,7 +572,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1999-12-16 |
-| Previewed from | — |
+| Previewed from | 1999-12-03 |
+| Previews | 16 |
 | Closed | 2000-05-28 |
 | Performances | 186 |
 | Intermissions | 0 |
@@ -467,6 +589,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alan Banfield | Tony Cummings |
 | Alan Banfield | Anthony Cummings |
 | Almina Clare | Bette Henritze |
 | Bonita Belgrave | Elizabeth Wilson |
@@ -486,6 +609,7 @@ No pre-Broadway engagement recorded.
 | Sylvia Archibald | Dana Ivey |
 | Ted | Geddeth Smith |
 | Topsy Baskerville | Victoria Boothby |
+| Unnamed role | Michael McKenzie |
 | Zelda Fenwick | Stina Nielsen |
 | Zelda Fenwick | Crista Moore |
 
@@ -493,7 +617,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alan Banfield; Perry Lascoe | Collin Johnson | Understudy/Swing |
+| Almina Clare; Bonita Belgrave; Dora; Maudie Melrose; Topsy Baskerville | Nancy C Evers | Understudy/Swing |
+| Deirdre O'Malley; Sarita Myrtle; Sylvia Archibald | Sybil Lines | Understudy/Swing |
+| Doreen; Zelda Fenwick | Stina Nielsen | Understudy/Swing |
+| May Davenport | Isa Thomas | Understudy/Swing |
+| Osgood Meeker | Geddeth Smith | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bonita Belgrave; Cora Clarke; May Davenport | Patricia O’Connell | Replacement Performer |
 
 ## Music
 
@@ -503,12 +640,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Langham |
 | director | Michael Langham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Leigh Rand |
+| Associate Costume Designer | Joe McFate |
+| Associate Lighting Design | Benjamin Pearcy |
+| Costume Design | Alvin Colt |
+| Hair Design | Mitch Ely |
+| Lighting Design | Ken Billington |
+| Scenic Design | Ray Klausen |
+| Sound Design | Peter Fitzgerald |
+| Wig Design | Mitch Ely |
 | associate costume designer | Joe McFate |
 | costume designer | Alvin Colt |
 | hair and wig designer | Mitch Ely |
@@ -520,6 +667,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Assistant Company Manager | Kiersten Mikelas |
+| Associate Producer | Skylight Productions |
+| Casting | Johnson Liff Associates |
+| Company Manager | Victoria Stevenson |
+| General Manager | Leonard Soloway, Steven M Levy |
+| General Press Representative | David P Rothenberg |
+| Producer | Alexander H Cohen, Chase Mishkin, Leonard Soloway, Max Cooper, Steven M Levy |
 | advertising | Grey Entertainment & Media |
 | associate producer | Skylight Productions |
 | casting | Johnson Liff Associates |
@@ -532,6 +687,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Scott Taylor Rollison |
+| Production Manager | Beverley Randolph |
+| Stage Manager | Fredric H Orner, Robert Levinstein |
 | assistant stage manager | Scott Rollison |
 | production manager | Beverley Randolph |
 | stage manager | Robert Levinstein |
@@ -544,6 +702,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| As Revisited by | Jeremy Sams |
+| Associate Music Coordinator | Deborah Lapidus |
+| Dialect Coach | Elizabeth Smith |
+| Music Coordinator | Mark Vietor |
+| Photographer | Henry Grossman |
+| Playwright | Noel Coward |
+| Production Supervisor | Arthur P Siccardi |
 | dialect coach | Elizabeth Smith |
 | playwright | Noel Coward |
 | production photographer | Henry Grossman |
@@ -588,14 +753,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

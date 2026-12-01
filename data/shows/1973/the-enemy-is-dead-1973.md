@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-01-05"
   opening: "1973-01-14"
   closing: "1973-01-14"
 counts:
-  previews: null
+  previews: 6
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -59,6 +59,10 @@ people:
       role: "director"
       name: "Arthur Sherman"
       person_id: "7298"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Sherman"
+      person_id: "7298"
     - department: "design"
       role: "costume designer"
       name: "Joseph G Aulisi"
@@ -71,12 +75,33 @@ people:
       role: "lighting designer"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kert F Lundell"
+      person_id: "63570"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
   producers:
     - role: "producer"
       name: "Morton Wolkowitz"
       person_id: "81956"
+    - role: "Producer"
+      name: "Lee Schumer"
+      person_id: "pbp-leeschumer"
+    - role: "Producer"
+      name: "Morton Wolkowitz"
+      person_id: "81956"
   crew:
     - role: "production stage manager"
+      name: "Elizabeth Stearns"
+      person_id: "29759"
+    - role: "Production Stage Manager"
       name: "Elizabeth Stearns"
       person_id: "29759"
   orchestra: []
@@ -114,7 +139,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -141,7 +165,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1973-01-14 |
-| Previewed from | — |
+| Previewed from | 1973-01-05 |
+| Previews | 6 |
 | Closed | 1973-01-14 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -167,6 +192,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -175,12 +204,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Sherman |
 | director | Arthur Sherman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph G Aulisi |
+| Lighting Design | Roger Morgan |
+| Scenic Design | Kert F Lundell |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Roger Morgan |
 | scenic designer | Kert F Lundell |
@@ -189,6 +222,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Saul Richman |
+| Producer | Lee Schumer, Morton Wolkowitz |
 | press representative | Saul Richman |
 | producer | Morton Wolkowitz |
 
@@ -196,6 +231,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Elizabeth Stearns |
 | production stage manager | Elizabeth Stearns |
 
 ## Orchestra
@@ -206,6 +242,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Don Petersen |
 | playwright | Don Petersen |
 
 ## Box Office
@@ -226,7 +263,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

@@ -101,6 +101,10 @@ people:
       role: "director"
       name: "Harry Ellerbe"
       person_id: "43934"
+    - department: "direction"
+      role: "Director"
+      name: "Harry Ellerbe"
+      person_id: "43934"
     - department: "design"
       role: "costume designer"
       name: "Anna Hill Johnstone"
@@ -109,8 +113,19 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
   producers:
     - role: "producer"
+      name: "Barnard S Straus"
+      person_id: "8452"
+    - role: "Producer"
       name: "Barnard S Straus"
       person_id: "8452"
   crew: []
@@ -187,6 +202,7 @@ The story was adapted for an episode of The Philco Television Playhouse in July 
 | --- | --- |
 | Opened | 1947-11-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-06-19 |
 | Performances | 263 |
 | Intermissions | 0 |
@@ -218,6 +234,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -226,12 +246,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harry Ellerbe |
 | director | Harry Ellerbe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Anna Hill Johnstone |
+| Scenic Design | Raymond Sovey |
 | costume designer | Anna Hill Johnstone |
 | scenic designer | Raymond Sovey |
 
@@ -239,6 +262,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Barnard S Straus |
 | producer | Barnard S Straus |
 
 ## Stage Crew
@@ -253,6 +277,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | F Hugh Herbert |
 | playwright | F Hugh Herbert |
 
 ## Box Office

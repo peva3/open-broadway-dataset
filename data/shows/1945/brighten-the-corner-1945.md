@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1945-12-12"
       end: "1946-01-05"
@@ -93,7 +93,27 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Neil Carson"
+      performer: "George Petrie"
+      person_id: "90503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Robertson"
+      performer: "Robert F Simon"
+      person_id: "94080"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Eileen Heckart"
+      person_id: "28759"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -101,12 +121,23 @@ people:
       role: "director"
       name: "Arthur O'Connell"
       person_id: "7210"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur O'Connell"
+      person_id: "7210"
     - department: "design"
       role: "scenic designer"
       name: "Willis Knighton"
       person_id: "111801"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Willis Knighton"
+      person_id: "111801"
   producers:
     - role: "producer"
+      name: "Jean Dalrymple"
+      person_id: "53503"
+    - role: "Producer"
       name: "Jean Dalrymple"
       person_id: "53503"
   crew: []
@@ -141,12 +172,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -166,7 +195,7 @@ sources:
 
 # Brighten the Corner
 
-*Original play · opened 12 December 1945 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 12 December 1945 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -174,11 +203,12 @@ sources:
 | --- | --- |
 | Opened | 1945-12-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-01-05 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -194,6 +224,8 @@ No pre-Broadway engagement recorded.
 | Jeffrey Q. Talbot | Charles Butterworth |
 | Jeri Carson | Phyllis Avery |
 | Neil Carson | George Petrie |
+| Neil Carson | George Petrie |
+| Officer Robertson | Robert F Simon |
 | Officer Robertson | Robert Simon |
 | Opal Harris | Dulcie Cooper |
 | Performer | Eileen Heckart |
@@ -203,7 +235,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Eileen Heckart | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -213,18 +251,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur O'Connell |
 | director | Arthur O'Connell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Willis Knighton |
 | scenic designer | Willis Knighton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jean Dalrymple |
 | producer | Jean Dalrymple |
 
 ## Stage Crew
@@ -239,6 +280,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Cecil Holm |
 | playwright | John Cecil Holm |
 
 ## Box Office
@@ -260,7 +302,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -269,7 +310,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

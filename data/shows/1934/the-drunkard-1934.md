@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-03-10"
-  closing: null
+  closing: "1934-11-01"
 counts:
   previews: null
   performances: 277
@@ -23,7 +23,7 @@ venues:
     - name: "American Music Hall"
       city: "New York"
       start: "1934-03-10"
-      end: null
+      end: "1934-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -129,6 +129,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Boy"
+      performer: "Eddie Bracken"
+      person_id: "26694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Producer"
+      performer: "Fifty-fifth Street Group, Inc."
+      person_id: "pbp-fiftyfifthstreetgroupinc"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Wilson"
+      performer: "Vera Hurst"
+      person_id: "106874"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -137,8 +158,16 @@ people:
       role: "director (staging)"
       name: "Harry Bannister"
       person_id: "43743"
+    - department: "direction"
+      role: "Staging"
+      name: "Harry Bannister"
+      person_id: "43743"
     - department: "design"
       role: "scenic designer"
+      name: "Franklyn Geramia Ambrose"
+      person_id: "36220"
+    - department: "design"
+      role: "Scenic Design"
       name: "Franklyn Geramia Ambrose"
       person_id: "36220"
   producers:
@@ -180,7 +209,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -219,12 +247,13 @@ By 1933 the play's theme and theatrics had become antiquated, lending the show t
 | --- | --- |
 | Opened | 1934-03-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-11-01 |
 | Performances | 277 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | American Music Hall, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -238,6 +267,7 @@ No pre-Broadway engagement recorded.
 | Arden Rendelaw | George Mura |
 | Bar Fly | Stan Huff |
 | Bar Fly | Sandy Strouse |
+| Boy | Eddie Bracken |
 | Boy | Bracken |
 | Edward Middleton | Hal Conklin |
 | Farmer Gates | Herbert Shelley |
@@ -246,6 +276,8 @@ No pre-Broadway engagement recorded.
 | Landlord | Alfred Regali |
 | Mary | Dortha Duckworth |
 | Mrs. Wilson | Vera G Hurst |
+| Mrs. Wilson | Vera Hurst |
+| Producer | Fifty-fifth Street Group, Inc. |
 | Squire Cribbs | Robert Vivian |
 | William Dowton | Charles Jordan |
 
@@ -255,6 +287,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -263,12 +299,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harry Bannister |
 | director (staging) | Harry Bannister |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Franklyn Geramia Ambrose |
 | scenic designer | Franklyn Geramia Ambrose |
 
 ## Producing and Management
@@ -289,6 +327,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | H S Smith |
 | bookwriter | William H Smith |
 | playwright | H S Smith |
 
@@ -314,7 +353,6 @@ Act 5 begins with a return to the village as Cribbs attempts to gather up incrim
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

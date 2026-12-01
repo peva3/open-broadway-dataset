@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2025-12-12"
   opening: "2025-12-12"
   closing: "2026-03-08"
 counts:
@@ -29,14 +29,430 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Performer"
+      performer: "Ike Barinholtz"
+      person_id: "pbp-ikebarinholtz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ray Romano"
+      person_id: "pbp-rayromano"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nicholas Braun"
+      person_id: "pbp-nicholasbraun"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matt Lipkins"
+      person_id: "pbp-mattlipkins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jake Shane"
+      person_id: "pbp-jakeshane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jenny Slate"
+      person_id: "pbp-jennyslate"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Craig Robinson"
+      person_id: "pbp-craigrobinson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Mantzoukas"
+      person_id: "pbp-jasonmantzoukas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Heidi Gardner"
+      person_id: "pbp-heidigardner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sarah Silverman"
+      person_id: "pbp-sarahsilverman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mike Birbiglia"
+      person_id: "79570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Beck Bennett"
+      person_id: "pbp-beckbennett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cecily Strong"
+      person_id: "15682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wayne Brady"
+      person_id: "pbp-waynebrady"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jim Gaffigan"
+      person_id: "55483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Schwartz"
+      person_id: "9292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eric Andre"
+      person_id: "pbp-ericandre"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Abbi Jacobson"
+      person_id: "pbp-abbijacobson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jon Stewart"
+      person_id: "pbp-jonstewart"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Kevin Del+Aguila"
+      person_id: "63629"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Matt Lipkins"
+      person_id: "pbp-mattlipkins"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Olivia Puckett"
+      person_id: "86022"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
-  orchestra: []
+  creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Clyde Lawrence"
+      person_id: "pbp-clydelawrence"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jordan Cohen"
+      person_id: "pbp-jordancohen"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Kris Kukul"
+      person_id: "64116"
+    - department: "music"
+      role: "Co-Incidental Music"
+      name: "Kris Kukul"
+      person_id: "64116"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Kris Kukul"
+      person_id: "64116"
+    - department: "music"
+      role: "Co-Incidental Music"
+      name: "Lawrence"
+      person_id: "82362"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Clyde Lawrence"
+      person_id: "pbp-clydelawrence"
+    - department: "direction"
+      role: "Director"
+      name: "Alex Timbers"
+      person_id: "2555"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Mary McGowan"
+      person_id: "76089"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Moeller"
+      person_id: "54570"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jake DeGroot"
+      person_id: "51086"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair & Makeup Design"
+      name: "Robert Pickens"
+      person_id: "pbp-robertpickens"
+    - department: "design"
+      role: "Hair & Makeup Design"
+      name: "Katie Gell"
+      person_id: "pbp-katiegell"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Justin West"
+      person_id: "pbp-justinwest"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "AC Gottlieb"
+      person_id: "pbp-acgottlieb"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "James Nguyen"
+      person_id: "pbp-jamesnguyen"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Katy Atwell"
+      person_id: "pbp-katyatwell"
+    - department: "design"
+      role: "Associate Video Designer"
+      name: "Dylan Uremovich"
+      person_id: "pbp-dylanuremovich"
+    - department: "design"
+      role: "Associate Video Designer"
+      name: "Ridley Walker"
+      person_id: "pbp-ridleywalker"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Daniel Miele"
+      person_id: "pbp-danielmiele"
+  producers:
+    - role: "Producer"
+      name: "Seaview"
+      person_id: "pbp-seaview"
+    - role: "Producer"
+      name: "Lorne Michaels"
+      person_id: "68708"
+    - role: "Producer"
+      name: "Micah Frank"
+      person_id: "78393"
+    - role: "Producer"
+      name: "Caroline Maroney"
+      person_id: "14932"
+    - role: "Producer"
+      name: "Pamela Hurst-Della Pietra &amp; Stephen Della Pietra"
+      person_id: "pbp-pamelahurstdellapietraampstephendellapietra"
+    - role: "Co-Producer"
+      name: "The New Yorker"
+      person_id: "pbp-thenewyorker"
+    - role: "Co-Producer"
+      name: "Jenny Steingart"
+      person_id: "pbp-jennysteingart"
+    - role: "Co-Producer"
+      name: "Mandy Hackett"
+      person_id: "71854"
+    - role: "Co-Producer"
+      name: "Jonathan Reinis"
+      person_id: "59181"
+    - role: "Co-Producer"
+      name: "Eric and Marsi Gardiner"
+      person_id: "pbp-ericandmarsigardiner"
+    - role: "Co-Producer"
+      name: "Bad Robot Live"
+      person_id: "pbp-badrobotlive"
+    - role: "Co-Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Co-Producer"
+      name: "Alexander Donnelly"
+      person_id: "pbp-alexanderdonnelly"
+    - role: "Co-Producer"
+      name: "FJK Productions"
+      person_id: "pbp-fjkproductions"
+    - role: "Co-Producer"
+      name: "Nelson &amp; Tao"
+      person_id: "pbp-nelsonamptao"
+    - role: "Co-Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Co-Producer"
+      name: "No Guarantees Productions"
+      person_id: "pbp-noguaranteesproductions"
+    - role: "Co-Producer"
+      name: "Michael Patrick"
+      person_id: "pbp-michaelpatrick"
+    - role: "Co-Producer"
+      name: "Sean Nyberg"
+      person_id: "pbp-seannyberg"
+    - role: "Co-Producer"
+      name: "JMB Collective"
+      person_id: "pbp-jmbcollective"
+    - role: "Co-Producer"
+      name: "Sunset Cruz &amp; The Broadway Investor's Club"
+      person_id: "pbp-sunsetcruzampthebroadwayinvestorsclub"
+    - role: "Co-Producer"
+      name: "Roth-Manella Productions &amp; Blume Passmore"
+      person_id: "pbp-rothmanellaproductionsampblumepassmore"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+    - role: "Executive Producer"
+      name: "Jillian Robbins"
+      person_id: "55428"
+  crew:
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Stephen Milosevich"
+      person_id: "101349"
+    - role: "Stage Manager"
+      name: "Sheryl Polancos"
+      person_id: "pbp-sherylpolancos"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Clyde Lawrence"
+      person_id: "pbp-clydelawrence"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Clyde Lawrence"
+      person_id: "pbp-clydelawrence"
+      chair: null
+    - instrument: "Accordion"
+      performer: "Clyde Lawrence"
+      person_id: "pbp-clydelawrence"
+      chair: null
+    - instrument: "Bass Ukelele"
+      performer: "Clyde Lawrence"
+      person_id: "pbp-clydelawrence"
+      chair: null
+    - instrument: "Flute"
+      performer: "Jordan Cohen"
+      person_id: "pbp-jordancohen"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jordan Cohen"
+      person_id: "pbp-jordancohen"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Jordan Cohen"
+      person_id: "pbp-jordancohen"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Jordan Cohen"
+      person_id: "pbp-jordancohen"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Gracie Lawrence"
+      person_id: "pbp-gracielawrence"
+      chair: null
+    - instrument: "Flute"
+      performer: "Sumner Becker"
+      person_id: "pbp-sumnerbecker"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Sumner Becker"
+      person_id: "pbp-sumnerbecker"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Sumner Becker"
+      person_id: "pbp-sumnerbecker"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Marc Langer"
+      person_id: "pbp-marclanger"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Marc Langer"
+      person_id: "pbp-marclanger"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Jonny Koh"
+      person_id: "pbp-jonnykoh"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Jonny Koh"
+      person_id: "pbp-jonnykoh"
+      chair: null
+    - instrument: "Mandolin"
+      performer: "Jonny Koh"
+      person_id: "pbp-jonnykoh"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Michael Karsh"
+      person_id: "pbp-michaelkarsh"
+      chair: null
+    - instrument: "Bass"
+      performer: "Michael Karsh"
+      person_id: "pbp-michaelkarsh"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Michael Karsh"
+      person_id: "pbp-michaelkarsh"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Michael Karsh"
+      person_id: "pbp-michaelkarsh"
+      chair: null
+    - instrument: "Bass Ukelele"
+      performer: "Michael Karsh"
+      person_id: "pbp-michaelkarsh"
+      chair: null
+    - instrument: "Drums"
+      performer: "Sam Askin"
+      person_id: "pbp-samaskin"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Sam Askin"
+      person_id: "pbp-samaskin"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -132,17 +548,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -169,7 +578,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2025-12-12 |
-| Previewed from | — |
+| Previewed from | 2025-12-12 |
+| Previews | unknown |
 | Closed | 2026-03-08 |
 | Performances | 95 |
 | Intermissions | unknown |
@@ -183,39 +593,137 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Performer | Abbi Jacobson |
+| Performer | Eric Andre |
+| Performer | Ike Barinholtz |
+| Performer | Jon Stewart |
+| Unnamed role | Cecily Strong |
+| Unnamed role | Jim Gaffigan |
+| Unnamed role | Mike Birbiglia |
+| Unnamed role | Ben Schwartz |
+| Unnamed role | Beck Bennett |
+| Unnamed role | Craig Robinson |
+| Unnamed role | Heidi Gardner |
+| Unnamed role | Jake Shane |
+| Unnamed role | Jason Mantzoukas |
+| Unnamed role | Jenny Slate |
+| Unnamed role | Matt Lipkins |
+| Unnamed role | Nicholas Braun |
+| Unnamed role | Ray Romano |
+| Unnamed role | Sarah Silverman |
+| Unnamed role | Wayne Brady |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Kevin Del+Aguila | Understudy/Swing |
+| Understudy | Olivia Puckett | Understudy/Swing |
+| Understudy | Matt Lipkins | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Orchestrations | Kris Kukul |
+| Associate Conductor | Jordan Cohen |
+| Co-Incidental Music | Kris Kukul, Lawrence |
+| Conductor | Clyde Lawrence |
+| Music Supervisor | Kris Kukul |
+| Orchestrations | Clyde Lawrence |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Director | Mary McGowan |
+| Director | Alex Timbers |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Costume Designer | AC Gottlieb, James Nguyen |
+| Associate Lighting Designer | Katy Atwell |
+| Associate Scenic Designer | Justin West |
+| Associate Sound Designer | Daniel Miele |
+| Associate Video Designer | Dylan Uremovich, Ridley Walker |
+| Costume Design | Jennifer Moeller |
+| Hair & Makeup Design | Katie Gell, Robert Pickens |
+| Lighting Design | Jake DeGroot |
+| Scenic Design | David Korins |
+| Sound Design | Peter Hylenski |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Kelley Ho |
+| Casting | Taylor Williams |
+| Co-Producer | Alexander Donnelly, Bad Robot Live, Eric and Marsi Gardiner, FJK Productions, JMB Collective, Jane Bergère, Jenny Steingart, John Gore Organization, Jonathan Reinis, Mandy Hackett, Michael Patrick, Nelson &amp; Tao, No Guarantees Productions, Roth-Manella Productions &amp; Blume Passmore, Sean Nyberg, Sunset Cruz &amp; The Broadway Investor's Club, The New Yorker |
+| Company Manager | Nicole Parlamas |
+| Digital Marketing | SINE Digital |
+| Executive Producer | Jillian Robbins, John Johnson |
+| General Manager | Celina Lam |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | SpotCo |
+| Press Representative | Imani Punch, Maddy Regrut, Marie Bshara, Rick Miramontez |
+| Producer | Caroline Maroney, Lorne Michaels, Micah Frank, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Seaview |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Stephen Milosevich |
+| Stage Manager | Sheryl Polancos |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Accordion | Clyde Lawrence |
+| Bass | Michael Karsh |
+| Bass Ukelele | Clyde Lawrence, Michael Karsh |
+| Drums | Sam Askin |
+| Flute | Jordan Cohen, Sumner Becker |
+| Guitar | Clyde Lawrence, Michael Karsh |
+| Guitars | Jonny Koh |
+| Keyboard | Clyde Lawrence, Jordan Cohen, Michael Karsh, Sumner Becker |
+| Mandolin | Jonny Koh |
+| Percussion | Gracie Lawrence, Jonny Koh, Jordan Cohen, Marc Langer, Michael Karsh, Sam Askin, Sumner Becker |
+| Trumpet | Jordan Cohen, Marc Langer |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Alto Sax | Sumner Becker |
+| Arrangements | Clyde Lawrence |
+| Electronic Music Design/Electronic Music Programmer | Andy Highmore, Jonny Koh, Jordan Cohen, The Diner |
+| Executive Produer | Sue Wagner |
+| General Management | Wagner Johnson Productions |
+| Illustrator | Emily Flake |
+| Movement Consultant | Nancy Renee Braun |
+| Music Coordinator | Anja Wood, Michael Aarons, M² Music |
+| Music Preparation | Anixter Rice Music Services, Danielle Gimbal, Jonathan Bauerfeld, Richard Rockage, Russ Anixter |
+| Playwright | Simon Rich |
+| Production Photography | Matthew Murphy |
+| Production Prop Supervisor | JR Goodman, Ray Wetmore |
+| Social Media | Marathon Digital |
+| Tenor Sax | Jordan Cohen |
+| Video Design | Lucy Mackinnon |
+| Vocal Coach | Kate Wilson |
+| Vocals | Clyde Lawrence, Gracie Lawrence |
 
 ## Box Office
 
@@ -248,11 +756,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -260,7 +764,7 @@ No plot summary recorded.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

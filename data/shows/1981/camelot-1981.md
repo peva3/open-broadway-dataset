@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-11-10"
   opening: "1981-11-15"
   closing: "1982-01-02"
 counts:
-  previews: null
+  previews: 7
   performances: 57
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1981-11-15"
       end: "1982-01-02"
@@ -338,7 +338,210 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Arthur"
+      performer: "Richard Harris"
+      person_id: "92797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Nimue"
+      performer: "Jeanne Caryl"
+      person_id: "53944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horrid [Dog]"
+      performer: "Daisy"
+      person_id: "pbp-daisy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Doyle"
+      person_id: "57301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom of Warwick"
+      performer: "Thor Fields"
+      person_id: "104842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Knight of the Investiture"
+      performer: "Ken Henley"
+      person_id: "63163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sir Lionel"
+      performer: "William James"
+      person_id: "110947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sir Dinadin's Squire"
+      performer: "Richard Maxon"
+      person_id: "92968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sir Sagramore"
+      performer: "Andy McAvin"
+      person_id: "4887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dap; Ensemble"
+      performer: "Robert Molnar"
+      person_id: "94558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sir Sagramore's Squire"
+      performer: "Randy Morgan"
+      person_id: "91384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sir Lionel's Squire"
+      performer: "Steve Osborn"
+      person_id: "101564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lady Sybil"
+      performer: "Patrice Pickering"
+      person_id: "86909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friar"
+      performer: "Vincent Prestia"
+      person_id: "107458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Knight of the Investiture"
+      performer: "Bruce Sherman"
+      person_id: "13246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Knight of the Investiture"
+      performer: "Jack Starkey"
+      person_id: "50679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Knight of the Investiture"
+      performer: "Ronald Bennett Stratton"
+      person_id: "95727"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Ellyn Arons"
+      person_id: "30126"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Gary Wales"
+      person_id: "37781"
+      covers: null
+      start: null
+      end: null
+    - character: "Guenevere"
+      performer: "Debra Dickinson"
+      person_id: "22728"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Lionel"
+      performer: "John Doyle"
+      person_id: "57301"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Dinadan; Sir Sagramore"
+      performer: "Craig Mason"
+      person_id: "19978"
+      covers: null
+      start: null
+      end: null
+    - character: "Mordred"
+      performer: "Andy McAvin"
+      person_id: "4887"
+      covers: null
+      start: null
+      end: null
+    - character: "Merlyn"
+      performer: "Robert Molnar"
+      person_id: "94558"
+      covers: null
+      start: null
+      end: null
+    - character: "Dap"
+      performer: "Steve Osborn"
+      person_id: "101564"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur"
+      performer: "William Parry"
+      person_id: "111294"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom of Warwick"
+      performer: "Joel Sager"
+      person_id: "56610"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Dinadan"
+      performer: "D Paul Shannon"
+      person_id: "20363"
+      covers: null
+      start: null
+      end: null
+    - character: "Lancelot Du Lac"
+      performer: "Bruce Sherman"
+      person_id: "13246"
+      covers: null
+      start: null
+      end: null
+    - character: "King Pellinore"
+      performer: "James Valentine"
+      person_id: "52240"
+      covers: null
+      start: null
+      end: null
+    - character: "Nimue"
+      performer: "Sally Williams"
+      person_id: "98003"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -362,6 +565,22 @@ people:
       role: "conductor"
       name: "Terry James"
       person_id: "103553"
+    - department: "music"
+      role: "Musical Director"
+      name: "Franz Allers"
+      person_id: "36242"
+    - department: "music"
+      role: "Conductor"
+      name: "Terry James"
+      person_id: "103553"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "direction"
       role: "choreographer"
       name: "Buddy Schwab"
@@ -370,6 +589,14 @@ people:
       role: "director"
       name: "Frank Dunlop"
       person_id: "35405"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Dunlop"
+      person_id: "35405"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Buddy Schwab"
+      person_id: "13440"
     - department: "design"
       role: "costume designer"
       name: "Desmond Heeley"
@@ -378,15 +605,43 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Costume Design"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Sound Design"
+      name: "John McClure"
+      person_id: "58098"
   producers:
     - role: "producer"
       name: "Mike Merrick"
       person_id: "79616"
+    - role: "Producer"
+      name: "Mike Merrick"
+      person_id: "79616"
+    - role: "Producer"
+      name: "Don Gregory"
+      person_id: "23978"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
     - role: "stage manager"
+      name: "Steven Adler"
+      person_id: "101615"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
       name: "Steven Adler"
       person_id: "101615"
   orchestra: []
@@ -450,11 +705,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -479,7 +731,7 @@ sources:
 
 # Camelot
 
-*Revival musical · opened 15 November 1981 at the Winter Garden Theatre (Broadway), New York*
+*Revival musical · opened 15 November 1981 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -493,12 +745,13 @@ The musical has become associated with the Presidency of John F. Kennedy, which 
 | Field | Value |
 | --- | --- |
 | Opened | 1981-11-15 |
-| Previewed from | — |
+| Previewed from | 1981-11-10 |
+| Previews | 7 |
 | Closed | 1982-01-02 |
 | Performances | 57 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -510,6 +763,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Arthur | Richard Harris |
+| Arthur | Richard Harris |
+| Dap; Ensemble | Robert Molnar |
 | Ensemble | Steve Osborn |
 | Ensemble | Bjarne Buchtrup |
 | Ensemble | Bruce Sherman |
@@ -521,6 +776,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ann Neville |
 | Ensemble | Jeanne Caryl |
 | Ensemble | Joel Sager |
+| Ensemble | John Doyle |
 | Ensemble | "iii" John Doyle |
 | Ensemble | Kathy Flynn McGrath |
 | Ensemble | Kelby Kirk |
@@ -534,8 +790,21 @@ No pre-Broadway engagement recorded.
 | Ensemble | Norbert Joerder |
 | Ensemble | Robert Molnar |
 | Ensemble | Ronald Bennett Stratton |
+| Ensemble; Knight of the Investiture | Bruce Sherman |
+| Ensemble; Knight of the Investiture | Jack Starkey |
+| Ensemble; Knight of the Investiture | Ken Henley |
+| Ensemble; Knight of the Investiture | Ronald Bennett Stratton |
+| Ensemble; Lady Sybil | Patrice Pickering |
+| Ensemble; Nimue | Jeanne Caryl |
+| Ensemble; Sir Dinadin's Squire | Richard Maxon |
+| Ensemble; Sir Lionel | William James |
+| Ensemble; Sir Lionel's Squire | Steve Osborn |
+| Ensemble; Sir Sagramore | Andy McAvin |
+| Ensemble; Sir Sagramore's Squire | Randy Morgan |
+| Friar | Vincent Prestia |
 | Friar | Vincenzo Prestia |
 | Guenevere | Meg Bussert |
+| Horrid [Dog] | Daisy |
 | King Arthur | Richard Harris |
 | King Pellinore | Barrie Ingham |
 | Knight of the Investiture | Jack Starkey |
@@ -553,17 +822,40 @@ No pre-Broadway engagement recorded.
 | Sir Sagramore | Andy McAvin |
 | Sir Sagramore's Squire | Randy Morgan |
 | Tom | Thor Fields |
+| Tom of Warwick | Thor Fields |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur | William Parry | Understudy/Swing |
+| Dap | Steve Osborn | Understudy/Swing |
+| Guenevere | Debra Dickinson | Understudy/Swing |
+| King Pellinore | James Valentine | Understudy/Swing |
+| Lancelot Du Lac | Bruce Sherman | Understudy/Swing |
+| Merlyn | Robert Molnar | Understudy/Swing |
+| Mordred | Andy McAvin | Understudy/Swing |
+| Nimue | Sally Williams | Understudy/Swing |
+| Sir Dinadan | D Paul Shannon | Understudy/Swing |
+| Sir Dinadan; Sir Sagramore | Craig Mason | Understudy/Swing |
+| Sir Lionel | John Doyle | Understudy/Swing |
+| Swing | Ellyn Arons | Understudy/Swing |
+| Swing | Gary Wales | Understudy/Swing |
+| Tom of Warwick | Joel Sager | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Terry James |
+| Music Orchestrations | Philip J Lang, Robert Russell Bennett |
+| Musical Director | Franz Allers |
 | composer | Frederick Loewe |
 | conductor | Terry James |
 | lyricist | Alan Jay Lerner |
@@ -574,6 +866,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Buddy Schwab |
+| Director | Frank Dunlop |
 | choreographer | Buddy Schwab |
 | director | Frank Dunlop |
 
@@ -581,6 +875,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Desmond Heeley |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Desmond Heeley |
+| Sound Design | John McClure |
 | costume designer | Desmond Heeley |
 | lighting designer | Thomas Skelton |
 
@@ -588,6 +886,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Patricia Krawitz, Seymour Krawitz |
+| Producer | Don Gregory, Mike Merrick |
 | press representative | Seymour Krawitz |
 | producer | Mike Merrick |
 
@@ -595,6 +895,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Steven Adler |
 | production stage manager | Alan Hall |
 | stage manager | Steven Adler |
 
@@ -606,6 +908,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Consultant | Stone Widney |
+| Based on <i>The Once and Future King</i> | T H White |
+| Book | Alan Jay Lerner |
+| Lyrics | Alan Jay Lerner |
+| Music | Frederick Loewe |
+| Musical Coordinator | Robert Kreis |
+| Original New York Production Staged | Moss Hart |
 | musical coordinator | Robert Kreis |
 | source material (based on novel) | T H White |
 
@@ -634,14 +943,12 @@ In the 1981 revision of the stage musical, the action starts at the end of the p
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

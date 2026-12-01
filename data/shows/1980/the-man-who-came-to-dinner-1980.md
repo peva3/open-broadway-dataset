@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-06-08"
   opening: "1980-06-26"
   closing: "1980-09-07"
 counts:
-  previews: null
+  previews: 19
   performances: 85
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1980-06-26"
       end: "1980-09-07"
@@ -219,12 +219,113 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Professor Metz; Westcott"
+      performer: "Nicholas Martin"
+      person_id: "84592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ernest W. Stanley"
+      performer: "Patricia O’Connell"
+      person_id: "87078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy; Mr. Baker"
+      performer: "Robert O'Rourke"
+      person_id: "94616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Expressman; Luncheon Guest; Radio Technician"
+      performer: "Jeffrey Rodman"
+      person_id: "54341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy; Luncheon Guest"
+      performer: "George Spelvin"
+      person_id: "39424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of The Choir; Mrs. McCutcheon"
+      performer: "Dorothy Stinnette"
+      person_id: "25416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harriet Stanley; Member of The Choir"
+      performer: "Kate Wilkinson"
+      person_id: "62141"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sheridan Whiteside"
+      performer: "James Cahill"
+      person_id: "51301"
+      covers: null
+      start: null
+      end: null
+    - character: "June Stanley; Lorraine Sheldon; Maggie Cutler"
+      performer: "Gwyn Gilliss"
+      person_id: "42468"
+      covers: null
+      start: null
+      end: null
+    - character: "Beverly Carlton; Dr. Bradley; John; Mr. Stanley"
+      performer: "John Hallow"
+      person_id: "57641"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Preen"
+      performer: "Yolanda Childress"
+      person_id: "112287"
+      covers: null
+      start: null
+      end: null
+    - character: "Deputy; Expressman; Luncheon Guest; Radio Technician"
+      performer: "Robert O'Rourke"
+      person_id: "94616"
+      covers: null
+      start: null
+      end: null
+    - character: "Banjo; Professor Metz; Richard Stanley; Sandy; Westcott"
+      performer: "Jeffrey Rodman"
+      person_id: "54341"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert Jefferson"
+      performer: "Jamey Sheridan"
+      person_id: "52330"
+      covers: null
+      start: null
+      end: null
+    - character: "Harriet Stanley; Mrs. Ernest W. Stanley; Sarah"
+      performer: "Dorothy Stinnette"
+      person_id: "25416"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical supervisor"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - department: "music"
+      role: "Musical Supervisor"
       name: "Earl Shendell"
       person_id: "26438"
     - department: "direction"
@@ -235,6 +336,22 @@ people:
       role: "director"
       name: "Stephen Porter"
       person_id: "101373"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "lighting designer"
       name: "\"ii\" Jeff Davis"
@@ -247,15 +364,43 @@ people:
       role: "costume designer"
       name: "Zack Brown"
       person_id: "112489"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Costume Design"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Davis"
+      person_id: "pbp-jeffdavis"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
     - role: "assistant stage manager"
+      name: "Robert O'Rourke"
+      person_id: "94616"
+    - role: "Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
+      name: "Nicholas Russiyan"
+      person_id: "84610"
+    - role: "Assistant Stage Manager"
       name: "Robert O'Rourke"
       person_id: "94616"
   orchestra: []
@@ -289,11 +434,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -316,7 +458,7 @@ sources:
 
 # The Man Who Came to Dinner
 
-*Revival play · opened 26 June 1980 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 26 June 1980 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -327,12 +469,13 @@ The Man Who Came to Dinner is a comedy play by George S. Kaufman and Moss Hart. 
 | Field | Value |
 | --- | --- |
 | Opened | 1980-06-26 |
-| Previewed from | — |
+| Previewed from | 1980-06-08 |
+| Previews | 19 |
 | Closed | 1980-09-07 |
 | Performances | 85 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -347,9 +490,13 @@ No pre-Broadway engagement recorded.
 | Bert Jefferson | Peter Coffield |
 | Beverly Carlton | Roderick Cook |
 | Deputy | George Spelvin |
+| Deputy; Luncheon Guest | George Spelvin |
+| Deputy; Mr. Baker | Robert O'Rourke |
 | Dr. Bradley | Robert Nichols |
 | Expressman | John Hallow |
+| Expressman; Luncheon Guest; Radio Technician | Jeffrey Rodman |
 | Harriet Stanley | Kate Wilkinson |
+| Harriet Stanley; Member of The Choir | Kate Wilkinson |
 | John | Bill McCutcheon |
 | June Stanley | Amanda Carlin |
 | Lorraine Sheldon | Carrie Nye |
@@ -359,12 +506,15 @@ No pre-Broadway engagement recorded.
 | Maggie Cutler | Maureen Anderman |
 | Member of The Choir | Dorothy Stinnette |
 | Member of The Choir | Lilli Syng |
+| Member of The Choir; Mrs. McCutcheon | Dorothy Stinnette |
 | Miss Preen | Anita Dangler |
 | Mr. Baker | Robert O'Rourke |
 | Mr. Stanley | Richard Woods |
 | Mrs. Ernest W. Stanley | Patricia O'Connell |
+| Mrs. Ernest W. Stanley | Patricia O’Connell |
 | Plainclothesman | Charles Hardin |
 | Professor Metz | Nicholas Martin |
+| Professor Metz; Westcott | Nicholas Martin |
 | Richard Stanley | Josh Clark |
 | Sandy | Jamey Sheridan |
 | Sarah | Yolanda Childress |
@@ -375,18 +525,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Banjo; Professor Metz; Richard Stanley; Sandy; Westcott | Jeffrey Rodman | Understudy/Swing |
+| Bert Jefferson | Jamey Sheridan | Understudy/Swing |
+| Beverly Carlton; Dr. Bradley; John; Mr. Stanley | John Hallow | Understudy/Swing |
+| Deputy; Expressman; Luncheon Guest; Radio Technician | Robert O'Rourke | Understudy/Swing |
+| Harriet Stanley; Mrs. Ernest W. Stanley; Sarah | Dorothy Stinnette | Understudy/Swing |
+| June Stanley; Lorraine Sheldon; Maggie Cutler | Gwyn Gilliss | Understudy/Swing |
+| Miss Preen | Yolanda Childress | Understudy/Swing |
+| Sheridan Whiteside | James Cahill | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Earl Shendell |
 | musical supervisor | Earl Shendell |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Stephen Porter |
+| Managing Director | Paul Libin |
+| Public Relations Director | Merle Debuskey |
 | circle in the square public relations director | Merle Debuskey |
 | director | Stephen Porter |
 
@@ -394,6 +562,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Zack Brown |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Jeff Davis |
+| Scenic Design | Zack Brown |
 | costume designer | Zack Brown |
 | hair and wig designer | Paul Huntley |
 | lighting designer | "ii" Jeff Davis |
@@ -402,6 +574,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Lynn Kressel |
+| Company Manager | William Conn |
+| Featuring "What Am I to Do" (Written expressly for this play as a gift to the authors) | Cole Porter |
+| Press Representative | David Roggensack |
+| Producer | Circle in the Square |
 | casting | Lynn Kressel |
 | circle in the square press representative | David Roggensack |
 | company manager | William Conn |
@@ -411,6 +588,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert O'Rourke |
+| Stage Manager | Nicholas Russiyan, Randall Brooks |
 | assistant stage manager | Robert O'Rourke |
 | stage manager | Nicholas Russiyan |
 
@@ -422,6 +601,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Literary Advisor | Penelope Hirsch |
+| Writer | George S Kaufman, Moss Hart |
 | playwright | George S Kaufman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -448,15 +629,13 @@ Whiteside now stands, telling Maggie she is free to marry Bert and prepares to r
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

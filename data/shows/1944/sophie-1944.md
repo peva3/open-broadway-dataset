@@ -143,6 +143,10 @@ people:
       role: "director (staging)"
       name: "Michael Gordon"
       person_id: "78712"
+    - department: "direction"
+      role: "Staging"
+      name: "Michael Gordon"
+      person_id: "78712"
     - department: "design"
       role: "costume designer"
       name: "Rose Bogdanoff"
@@ -151,10 +155,24 @@ people:
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
   producers:
     - role: "producer"
       name: "George Ross"
       person_id: "39330"
+    - role: "Producer"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "Producer"
+      name: "Meyer Davis"
+      person_id: "78364"
   crew: []
   orchestra: []
   replacements: []
@@ -220,6 +238,7 @@ sources:
 | --- | --- |
 | Opened | 1944-12-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-12-30 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -257,6 +276,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -265,12 +288,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Michael Gordon |
 | director (staging) | Michael Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff |
+| Scenic Design | Samuel Leve |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Samuel Leve |
 
@@ -278,6 +304,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George Ross, Meyer Davis |
 | producer | George Ross |
 
 ## Stage Crew
@@ -292,6 +319,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Sophie Halenczik, American" | Rose C. Feld |
+| Writer | George Ross, Rose C. Feld |
 | playwright | George Ross |
 
 ## Box Office

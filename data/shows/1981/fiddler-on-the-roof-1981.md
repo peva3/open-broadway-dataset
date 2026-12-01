@@ -14,7 +14,7 @@ dates:
   opening: "1981-07-09"
   closing: "1981-08-23"
 counts:
-  previews: null
+  previews: 3
   performances: 53
   intermissions: 1
 runtime_minutes: null
@@ -346,7 +346,201 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Kathy St George"
+      person_id: "62736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandma Tzeitel; Shprintze"
+      performer: "Susan Sheppard"
+      person_id: "102189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fruma-Sarah; Sasha"
+      performer: "Bradford Dunaway"
+      person_id: "12597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jimmy Ferraro"
+      person_id: "55658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Margo F Gruber"
+      person_id: "72850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Lane"
+      person_id: "78876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elaine Manzel"
+      person_id: "28905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fruma-Sarah"
+      performer: "Joyce Martin"
+      person_id: "60533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Shandel"
+      performer: "Bess Meisler"
+      person_id: "10149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Thomas David Scalise"
+      person_id: "104416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Spoerri"
+      person_id: "16997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marsha Tamaroff"
+      person_id: "74959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Susan Tilson"
+      person_id: "102208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Yussel"
+      performer: "Stephen Wright"
+      person_id: "101437"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Tevye"
+      performer: "Paul Lipson"
+      person_id: "87787"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Frank Colardo"
+      person_id: "35307"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Bielke; Chava; Tzeitel"
+      performer: "Debra Timmons"
+      person_id: "22747"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandma Tzeitel; Shprintze"
+      performer: "Eydie Alyson"
+      person_id: "33111"
+      covers: null
+      start: null
+      end: null
+    - character: "Nachum; Rabbi"
+      performer: "Jimmy Ferraro"
+      person_id: "55658"
+      covers: null
+      start: null
+      end: null
+    - character: "Lazar Wolf"
+      performer: "Fyvush Finkel"
+      person_id: "37251"
+      covers: null
+      start: null
+      end: null
+    - character: "Fruma-Sarah"
+      performer: "Margo F Gruber"
+      person_id: "72850"
+      covers: null
+      start: null
+      end: null
+    - character: "Mendel"
+      performer: "Mark Manley"
+      person_id: "74719"
+      covers: null
+      start: null
+      end: null
+    - character: "Golde; Yente"
+      performer: "Bess Meisler"
+      person_id: "10149"
+      covers: null
+      start: null
+      end: null
+    - character: "The Fiddler"
+      performer: "Robert Parola"
+      person_id: "94638"
+      covers: null
+      start: null
+      end: null
+    - character: "Mordcha"
+      performer: "Tog Richards"
+      person_id: "105261"
+      covers: null
+      start: null
+      end: null
+    - character: "Constable"
+      performer: "Charles Spoerri"
+      person_id: "16997"
+      covers: null
+      start: null
+      end: null
+    - character: "Hodel"
+      performer: "Susan Tilson"
+      person_id: "102208"
+      covers: null
+      start: null
+      end: null
+    - character: "Avram"
+      performer: "Ralph Vucci"
+      person_id: "91213"
+      covers: null
+      start: null
+      end: null
+    - character: "Motel"
+      performer: "Stephen Wright"
+      person_id: "101437"
+      covers: null
+      start: null
+      end: null
+    - character: "Fyedka; Perchik"
+      performer: "Robert Yacko"
+      person_id: "95022"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -374,6 +568,22 @@ people:
       role: "lyricist"
       name: "Sheldon Harnick"
       person_id: "99680"
+    - department: "music"
+      role: "Musical Director"
+      name: "Richard Vitzhum"
+      person_id: "93225"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Kevin Farrell"
+      person_id: "63636"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Milton Greene"
+      person_id: "80080"
     - department: "direction"
       role: "choreographer"
       name: "Jerome Robbins"
@@ -386,6 +596,26 @@ people:
       role: "choreographer (recreation)"
       name: "Tom Abbott"
       person_id: "105270"
+    - department: "direction"
+      role: "Director"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Choreography Reproduced"
+      name: "Tom Abbott"
+      person_id: "105270"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - department: "direction"
+      role: "National Public Relations Director"
+      name: "Alpert  LeVine"
+      person_id: "4025"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -410,6 +640,22 @@ people:
       role: "hair designer"
       name: "Patrik D Moreton"
       person_id: "87283"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Hair Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
   producers:
     - role: "producer"
       name: "Eugene V Wolsk"
@@ -420,6 +666,21 @@ people:
     - role: "associate producer"
       name: "Stella Saltonstall"
       person_id: "101089"
+    - role: "Associate Producer"
+      name: "Cheryl Raab"
+      person_id: "17511"
+    - role: "Producer"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Associate Producer"
+      name: "Stella Saltonstall"
+      person_id: "101089"
+    - role: "Original Producer"
+      name: "Harold Prince"
+      person_id: "43400"
   crew:
     - role: "production stage manager"
       name: "Ed Preston"
@@ -430,8 +691,25 @@ people:
     - role: "assistant stage manager"
       name: "Vito Durante"
       person_id: "108100"
+    - role: "Production Stage Manager"
+      name: "Edward Preston"
+      person_id: "28222"
+    - role: "Stage Manager"
+      name: "Sally Hassenfelt"
+      person_id: "97930"
+    - role: "Assistant Stage Manager"
+      name: "Vito Durante"
+      person_id: "108100"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Steven Minning"
+      person_id: "101691"
+      character: "Ensemble; Fyedka"
+    - role: "Replacement Performer"
+      name: "Lawrence Leritz"
+      person_id: "65339"
+      character: "Ensemble; Yussel; Motel"
 box_office:
   source: null
   first_week: null
@@ -476,11 +754,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -518,6 +794,7 @@ The original Broadway production of the show, which opened in 1964, was the firs
 | --- | --- |
 | Opened | 1981-07-09 |
 | Previewed from | — |
+| Previews | 3 |
 | Closed | 1981-08-23 |
 | Performances | 53 |
 | Intermissions | 1 |
@@ -538,16 +815,29 @@ No pre-Broadway engagement recorded.
 | Chava | Liz Larsen |
 | Constable | Paul E Hart |
 | Ensemble | Bess Meisler |
+| Ensemble | Susan Tilson |
+| Ensemble | Thomas David Scalise |
 | Ensemble | Tim Tobin |
 | Ensemble | Bradford Dunaway |
+| Ensemble | Charles Spoerri |
+| Ensemble | Elaine Manzel |
+| Ensemble | Jimmy Ferraro |
+| Ensemble | Margo F Gruber |
 | Ensemble | Mark Manley |
+| Ensemble | Marsha Tamaroff |
 | Ensemble | Michael Fogarty |
+| Ensemble | Michael Lane |
 | Ensemble | Robert Parola |
 | Ensemble | Robert Yacko |
+| Ensemble; Fruma-Sarah | Joyce Martin |
+| Ensemble; Fruma-Sarah; Sasha | Bradford Dunaway |
+| Ensemble; Shandel | Bess Meisler |
+| Ensemble; Yussel | Stephen Wright |
 | Fruma-Sarah | Joyce Martin |
 | Fyedka | Joel Robertson |
 | Golde | Maria Karnilova |
 | Grandma Tzeitel | Susan Sheppard |
+| Grandma Tzeitel; Shprintze | Susan Sheppard |
 | Hodel | Donalyn Petrucci |
 | Lazar Wolf | Paul Lipson |
 | Lazar Wolf | Paul Lipson |
@@ -565,6 +855,7 @@ No pre-Broadway engagement recorded.
 | Tevye | Herschel Bernardi |
 | The Fiddler | Jay Fox |
 | Tzeitel | Lori Ada Jaroslow |
+| Unnamed role | Kathy St George |
 | Villager | Stephen Wright |
 | Villager | Susan Tilson |
 | Villager | Thomas Scalise |
@@ -583,12 +874,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Avram | Ralph Vucci | Understudy/Swing |
+| Constable | Charles Spoerri | Understudy/Swing |
+| Fruma-Sarah | Margo F Gruber | Understudy/Swing |
+| Fyedka; Perchik | Robert Yacko | Understudy/Swing |
+| Golde; Yente | Bess Meisler | Understudy/Swing |
+| Grandma Tzeitel; Shprintze | Eydie Alyson | Understudy/Swing |
+| Hodel | Susan Tilson | Understudy/Swing |
+| Lazar Wolf | Fyvush Finkel | Understudy/Swing |
+| Mendel | Mark Manley | Understudy/Swing |
+| Mordcha | Tog Richards | Understudy/Swing |
+| Motel | Stephen Wright | Understudy/Swing |
+| Nachum; Rabbi | Jimmy Ferraro | Understudy/Swing |
+| Swing | Frank Colardo | Understudy/Swing |
+| Swing; Bielke; Chava; Tzeitel | Debra Timmons | Understudy/Swing |
+| Tevye | Paul Lipson | Understudy/Swing |
+| The Fiddler | Robert Parola | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble; Fyedka | Steven Minning | Replacement Performer |
+| Ensemble; Yussel; Motel | Lawrence Leritz | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Don Walker |
+| Musical Director | Richard Vitzhum |
+| Musical Supervisor | Kevin Farrell |
+| Vocal Arrangements | Milton Greene |
 | composer | Jerry Bock |
 | dance music arranger | Betty Walberg |
 | lyricist | Sheldon Harnick |
@@ -600,6 +919,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Ruth Mitchell |
+| Choreographer | Jerome Robbins |
+| Choreography Reproduced | Tom Abbott |
+| Director | Jerome Robbins |
+| National Public Relations Director | Alpert  LeVine |
 | associate director | Ruth Mitchell |
 | choreographer | Jerome Robbins |
 | choreographer (recreation) | Tom Abbott |
@@ -608,6 +932,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Patrik D Moreton |
+| Lighting Design | Ken Billington |
+| Scenic Design | Boris Aronson |
 | assistant to the costume designer | Lindsay W Davis |
 | assistant to the lighting designer | "ii" Jeff Davis |
 | costume designer | Patricia Zipprodt |
@@ -619,6 +947,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Cheryl Raab |
+| Advertising | SHOBIZADS |
+| Associate Producer | Cheryl Raab, Stella Saltonstall |
+| Casting | Mary Jo Slater |
+| General Manager | Charles Eisler |
+| Original Producer | Harold Prince |
+| Press Associate | Mark Goldstaub |
+| Producer | Eugene V Wolsk, James M Nederlander |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Stella Saltonstall |
 | casting | Mary Jo Slater |
@@ -632,6 +968,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Vito Durante |
+| Production Stage Manager | Edward Preston |
+| Stage Manager | Sally Hassenfelt |
 | assistant stage manager | Vito Durante |
 | production stage manager | Ed Preston |
 | stage manager | Sally Hassenfelt |
@@ -644,6 +983,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on stories by | Sholom Aleichem |
+| Book | Joseph Stein |
+| Dance Arrangements | Betty Walberg |
+| Dance Captain | Vito Durante |
+| Lyrics | Sheldon Harnick |
+| Music | Jerry Bock |
+| Musical Coordinator | Martin Grupp |
+| Photographer | Roger Greenawalt |
+| Sholom Aleichem's stories used by special permission of | Arnold Perl |
 | assistant to mr. robbins & ms. mitchell | Stephen Helper |
 | bookwriter | Joseph Stein |
 | musical coordinator | Marty Grupp |
@@ -680,13 +1028,12 @@ In bed with Golde, Tevye pretends to be waking from a nightmare. Golde offers to
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-02-26"
-  closing: null
+  closing: "1931-03-01"
 counts:
   previews: null
   performances: 4
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1931-02-26"
-      end: null
+      end: "1931-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -128,12 +128,22 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Wellington Jones"
+      performer: "Edna A Crawford"
+      person_id: "27362"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "Staton and McKay"
+      person_id: "101008"
+    - role: "Producer"
       name: "Staton and McKay"
       person_id: "101008"
   crew: []
@@ -172,7 +182,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -194,7 +203,7 @@ sources:
 
 # Paging Danger
 
-*Original play · opened 26 February 1931 at the Booth Theatre (Broadway), New York*
+*Original play · opened 26 February 1931 at the Booth Theatre, New York*
 
 ## Run
 
@@ -202,12 +211,13 @@ sources:
 | --- | --- |
 | Opened | 1931-02-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-03-01 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -228,6 +238,7 @@ No pre-Broadway engagement recorded.
 | Mr. Parkinson | William Dorbin |
 | Mrs. Dawson | Ann Dere |
 | Mrs. Stafford | Betty Blythe |
+| Mrs. Wellington Jones | Edna A Crawford |
 | Mrs. Wellington Jones | Edna Archer Crawford |
 | Ronnie Van Horn | Eric Dressler |
 | Shanley Jones | Gordon Westcott |
@@ -237,6 +248,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -254,6 +269,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Staton and McKay |
 | producer | Staton and McKay |
 
 ## Stage Crew
@@ -268,6 +284,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Claire Carvalho, Leighton Osmun |
 | playwright | Leighton Osmun |
 
 ## Box Office
@@ -288,7 +305,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

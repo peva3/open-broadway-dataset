@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-10-31"
   opening: "1999-11-22"
   closing: "2000-01-10"
 counts:
-  previews: null
+  previews: 7
   performances: 12
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1999-11-22"
       end: "2000-01-10"
@@ -56,14 +56,42 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing and Special Projects"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Assistant Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
   orchestra: []
   replacements: []
 box_office:
@@ -152,7 +180,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
@@ -179,7 +206,7 @@ sources:
 
 # Morning, Noon and Night
 
-*Original musical · opened 22 November 1999 at the Vivian Beaumont Theatre, New York*
+*Original musical · opened 22 November 1999 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -197,12 +224,13 @@ Morning Noon Night, a 2002 album by Canadian singer-songwriter Jim Guthrie
 | Field | Value |
 | --- | --- |
 | Opened | 1999-11-22 |
-| Previewed from | — |
+| Previewed from | 1999-10-31 |
+| Previews | 7 |
 | Closed | 2000-01-10 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -222,6 +250,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -230,6 +262,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Daniel Swee |
+| LCT Artistic Director | Andre Bishop |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing and Special Projects | Thomas Cott |
 | lct director of development | Hattie K Jutagir |
 | lct director of marketing | Thomas Cott |
 
@@ -241,6 +277,14 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | James Russek |
+| Assistant Company Manager | Manjit Kapany |
+| Assistant General Manager | Mala Yee Mosher |
+| Company Manager | Susan Sampliner |
+| General Manager | Steven C Callahan |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Press Agent | Philip Rinaldi |
+| Producer | Lincoln Center Theater |
 | assistant company manager | Manjit Kapany |
 | lct general manager | Steven C Callahan |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -249,6 +293,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Production Manager | Paul Smithyman |
+| Production Manager | Jeff Hamlin |
 | lct production manager | Jeff Hamlin |
 
 ## Orchestra
@@ -259,6 +305,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Commissioned by | The Raymond F. Kravis Center for the Performing Arts |
+| Creative Consultant | Paul Spencer |
+| Photographer | Paula Court |
+| Sound | Marc Salzberg |
+| Writer | Spalding Gray |
 | creative consultant | Paul Spencer |
 | playwright | Spalding Gray |
 
@@ -293,7 +344,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.

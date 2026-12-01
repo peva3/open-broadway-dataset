@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-04-19"
-  closing: null
+  closing: "1934-09-01"
 counts:
   previews: null
   performances: 188
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1934-04-19"
-      end: null
+      end: "1934-09-01"
       note: null
   pre_broadway:
     flagged: false
@@ -79,12 +79,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Edwards"
+      performer: "Royal C. Stout"
+      person_id: "pbp-royalcstout"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Dmitri Ostrov"
+      person_id: "23673"
+    - department: "direction"
+      role: "Staging"
       name: "Dmitri Ostrov"
       person_id: "23673"
   producers:
@@ -94,6 +105,9 @@ people:
     - role: "producer (in association with)"
       name: "George L Miller"
       person_id: "38988"
+    - role: "Producer"
+      name: "Albert Bannister"
+      person_id: "2009"
   crew: []
   orchestra: []
   replacements: []
@@ -130,7 +144,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -160,12 +173,13 @@ sources:
 | --- | --- |
 | Opened | 1934-04-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-09-01 |
 | Performances | 188 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -179,6 +193,7 @@ No pre-Broadway engagement recorded.
 | Bill Adams | Eric Dressler |
 | Dolly Van Etten | Beatrice Hendricks |
 | Edwards | Stout |
+| Edwards | Royal C. Stout |
 | Harry Van Etten | A J Herbert |
 | Keith Darrell | Lester Vail |
 | Peggy Witherspoon | Zamah Cunningham |
@@ -189,6 +204,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -197,6 +216,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Dmitri Ostrov |
 | director (staging) | Dmitri Ostrov |
 
 ## Design
@@ -207,6 +227,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Albert Bannister |
 | producer | Albert Bannister |
 | producer (in association with) | George L Miller |
 
@@ -222,6 +243,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | George L Miller |
+| Writer | Crane Wilbur |
 | playwright | Crane Wilbur |
 
 ## Box Office
@@ -242,7 +265,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

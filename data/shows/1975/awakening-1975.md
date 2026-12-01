@@ -56,6 +56,10 @@ people:
       role: "choreographer"
       name: "Robert Weiss"
       person_id: "94982"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Weiss"
+      person_id: "94982"
     - department: "design"
       role: "lighting designer"
       name: "Nananne Porcher"
@@ -64,7 +68,18 @@ people:
       role: "costume designer"
       name: "Susan Tammany"
       person_id: "102205"
-  producers: []
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Tammany"
+      person_id: "102205"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Nananne Porcher"
+      person_id: "83394"
+  producers:
+    - role: "Producer"
+      name: "American Ballet Theatre"
+      person_id: "pbp-americanballettheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -130,6 +145,7 @@ sources:
 | --- | --- |
 | Opened | 1975-12-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1976-01-08 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -154,6 +170,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -164,18 +184,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Weiss |
 | choreographer | Robert Weiss |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Susan Tammany |
+| Lighting Design | Nananne Porcher |
 | costume designer | Susan Tammany |
 | lighting designer | Nananne Porcher |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | American Ballet Theatre |
 
 ## Stage Crew
 
@@ -187,7 +212,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music | Craig Steven Shuler |
 
 ## Box Office
 

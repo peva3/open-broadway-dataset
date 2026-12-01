@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Playhouse"
       city: "New York"
       start: "1950-12-10"
       end: "1950-12-17"
@@ -150,6 +150,10 @@ people:
       role: "director"
       name: "Henderson Forsythe"
       person_id: "45874"
+    - department: "direction"
+      role: "Director"
+      name: "Henderson Forsythe"
+      person_id: "45874"
     - department: "design"
       role: "scenic designer"
       name: "Paul Morrison"
@@ -158,10 +162,27 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "George Freedley"
+      person_id: "38751"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
   crew: []
   orchestra: []
   replacements: []
@@ -219,7 +240,7 @@ sources:
 
 # The Cellar and the Well
 
-*Original play · opened 10 December 1950 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 10 December 1950 at the ANTA Playhouse, New York*
 
 ## Run
 
@@ -227,11 +248,12 @@ sources:
 | --- | --- |
 | Opened | 1950-12-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-12-17 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Playhouse, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -265,6 +287,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -273,12 +299,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Henderson Forsythe |
 | director | Henderson Forsythe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Scenic Design | Paul Morrison |
 | costume designer | Ruth Morley |
 | scenic designer | Paul Morrison |
 
@@ -286,6 +315,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George Freedley, Roger L Stevens, The American National Theatre and Academy |
 | producer | Roger L Stevens |
 
 ## Stage Crew
@@ -300,6 +330,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Phillip Pruneau |
 | playwright | Phillip Pruneau |
 
 ## Box Office

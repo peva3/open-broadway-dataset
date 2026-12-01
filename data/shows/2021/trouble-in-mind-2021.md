@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2021-10-29"
   opening: "2021-11-18"
   closing: "2022-01-09"
 counts:
-  previews: null
+  previews: 20
   performances: 58
   intermissions: null
 runtime_minutes: null
@@ -29,13 +29,219 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Wiletta Mayer"
+      performer: "LaChanze"
+      person_id: "64465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al Manners"
+      performer: "Michael Zegen"
+      person_id: "79312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheldon Forrester"
+      performer: "Chuck Cooper"
+      person_id: "18209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judy Sears"
+      performer: "Danielle Campbell"
+      person_id: "pbp-daniellecampbell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millie Davis"
+      performer: "Jessica Frances Dukes"
+      person_id: "pbp-jessicafrancesdukes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Nevis"
+      performer: "Brandon Micheal Hall"
+      person_id: "pbp-brandonmichealhall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry"
+      performer: "Simon Jones"
+      person_id: "100285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Fenton"
+      performer: "Alex Mickiewicz"
+      person_id: "2523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill O'Wray"
+      performer: "Don Stephenson"
+      person_id: "24111"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bill O’Wray; Eddie Fenton; Henry"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      covers: null
+      start: null
+      end: null
+    - character: "Wiletta Mayer; Millie Davis"
+      performer: "Cyndii Johnson"
+      person_id: "pbp-cyndiijohnson"
+      covers: null
+      start: null
+      end: null
+    - character: "Al Manners"
+      performer: "Alex Mickiewicz"
+      person_id: "2523"
+      covers: null
+      start: null
+      end: null
+    - character: "Judy Sears"
+      performer: "Victoria Oliver"
+      person_id: "pbp-victoriaoliver"
+      covers: null
+      start: null
+      end: null
+    - character: "John Nevins"
+      performer: "Reynaldo Piniella"
+      person_id: "pbp-reynaldopiniella"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheldon Forrester"
+      performer: "Ray Anthony Thomas"
+      person_id: "91462"
+      covers: null
+      start: null
+      end: null
+    - character: "Wiletta Mayer; Millie Davis"
+      performer: "Nita Whitaker"
+      person_id: "pbp-nitawhitaker"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "Charles Randolph Wright"
+      person_id: "16877"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Sivan Battat"
+      person_id: "pbp-sivanbattat"
+    - department: "direction"
+      role: "Director of Marketing, Roundabout Theatre Company"
+      name: "Elizabeth Kandel"
+      person_id: "pbp-elizabethkandel"
+    - department: "direction"
+      role: "Adams Deputy Artistic Director, Roundabout Theatre Company"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Associate Artistic Director, Roundabout Theatre Company"
+      name: "Jill Rafson"
+      person_id: "pbp-jillrafson"
+    - department: "direction"
+      role: "Director of Development, Roundabout Theatre Company"
+      name: "Christopher Nave"
+      person_id: "pbp-christophernave"
+    - department: "direction"
+      role: "Founding Director, Roundabout Theatre Company"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Artistic Director, Roundabout Theatre Company"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Executive Director, Roundabout Theatre Company"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emilio Sosa"
+      person_id: "30660"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kathy A. Perkins"
+      person_id: "pbp-kathyaperkins"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Kirk Cambridge-Del Pesche"
+      person_id: "pbp-kirkcambridgedelpesche"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Abigail Smith"
+      person_id: "pbp-abigailsmith"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Corey Umlauf"
+      person_id: "pbp-coreyumlauf"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Samuel Vawter"
+      person_id: "pbp-samuelvawter"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Annie Le"
+      person_id: "pbp-anniele"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Itohan Edoloyi"
+      person_id: "pbp-itohanedoloyi"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Wilburn Bonnell"
+      person_id: "109849"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Kenneth Goodwin"
+      person_id: "pbp-kennethgoodwin"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Sadah Espii Proctor"
+      person_id: "pbp-sadahespiiproctor"
+    - department: "design"
+      role: "Associate Hair & Wig Designer"
+      name: "Elias Prince"
+      person_id: "pbp-eliasprince"
+  producers:
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Alfredo Macias"
+      person_id: "pbp-alfredomacias"
+    - role: "Assistant Stage Manager"
+      name: "Fatimah Amill"
+      person_id: "pbp-fatimahamill"
   orchestra: []
   replacements: []
 box_office:
@@ -138,7 +344,7 @@ awards:
     result: "nominated"
     recipient: "LaChanze"
     recipient_type: "person"
-    person_id: null
+    person_id: "64465"
     productions:
       - "Trouble in Mind"
     production_ids:
@@ -153,7 +359,7 @@ awards:
     result: "nominated"
     recipient: "Chuck Cooper"
     recipient_type: "person"
-    person_id: null
+    person_id: "18209"
     productions:
       - "Trouble in Mind"
     production_ids:
@@ -168,7 +374,7 @@ awards:
     result: "nominated"
     recipient: "Emilio Sosa"
     recipient_type: "person"
-    person_id: null
+    person_id: "30660"
     productions:
       - "Trouble in Mind"
     production_ids:
@@ -182,17 +388,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -221,7 +420,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2021-11-18 |
-| Previewed from | — |
+| Previewed from | 2021-10-29 |
+| Previews | 20 |
 | Closed | 2022-01-09 |
 | Performances | 58 |
 | Intermissions | unknown |
@@ -235,11 +435,35 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Al Manners | Michael Zegen |
+| Bill O'Wray | Don Stephenson |
+| Eddie Fenton | Alex Mickiewicz |
+| Henry | Simon Jones |
+| John Nevis | Brandon Micheal Hall |
+| Judy Sears | Danielle Campbell |
+| Millie Davis | Jessica Frances Dukes |
+| Sheldon Forrester | Chuck Cooper |
+| Wiletta Mayer | LaChanze |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Al Manners | Alex Mickiewicz | Understudy/Swing |
+| Bill O’Wray; Eddie Fenton; Henry | Peter Bradbury | Understudy/Swing |
+| John Nevins | Reynaldo Piniella | Understudy/Swing |
+| Judy Sears | Victoria Oliver | Understudy/Swing |
+| Sheldon Forrester | Ray Anthony Thomas | Understudy/Swing |
+| Wiletta Mayer; Millie Davis | Cyndii Johnson | Understudy/Swing |
+| Wiletta Mayer; Millie Davis | Nita Whitaker | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -247,19 +471,55 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Adams Deputy Artistic Director, Roundabout Theatre Company | Scott Ellis |
+| Artistic Director, Roundabout Theatre Company | Todd Haimes |
+| Assistant Director | Sivan Battat |
+| Associate Artistic Director, Roundabout Theatre Company | Jill Rafson |
+| Director | Charles Randolph Wright |
+| Director of Development, Roundabout Theatre Company | Christopher Nave |
+| Director of Marketing, Roundabout Theatre Company | Elizabeth Kandel |
+| Executive Director, Roundabout Theatre Company | Julia C Levy |
+| Founding Director, Roundabout Theatre Company | Gene Feist |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Set Designer | Corey Umlauf, Samuel Vawter |
+| Assistant Sound Designer | Sadah Espii Proctor |
+| Associate Costume Designer | Annie Le |
+| Associate Hair & Wig Designer | Elias Prince |
+| Associate Lighting Designer | Itohan Edoloyi, Wilburn Bonnell |
+| Associate Set Designer | Abigail Smith |
+| Associate Sound Designer | Kenneth Goodwin |
+| Costume Design | Emilio Sosa |
+| Hair & Wig Design | Cookie Jordan |
+| Lighting Design | Kathy A. Perkins |
+| Make-up Design | Kirk Cambridge-Del Pesche |
+| Sound Design | Dan Moses Schreier |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | SpotCo |
+| Casting | Carrie Gardner, Jillian Cimini, Stephen Kopel |
+| Company Manager | Kathryn McCumber |
+| Digital Marketing | Situation Interactive |
+| General Manager | Denise Cooper |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alana Karpoff, Chaliece Dillon, Jeffrey Fauver, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Fatimah Amill |
+| Production Stage Manager | Alfredo Macias |
 
 ## Orchestra
 
@@ -267,7 +527,16 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
+| Dialect Coach | Kate Wilson |
+| Original Music | Nona Hendryx |
+| Playwright | Alice Childress |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Production Properties Supervisor | Samantha Shoffner |
+| Set Design | Arnulfo Maldonado |
 
 ## Box Office
 
@@ -309,18 +578,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

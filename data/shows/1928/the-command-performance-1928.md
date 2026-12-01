@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-10-03"
-  closing: null
+  closing: "1928-10-27"
 counts:
   previews: null
   performances: 29
@@ -22,7 +22,7 @@ venues:
     - name: "Klaw Theatre"
       city: "New York"
       start: "1928-10-03"
-      end: null
+      end: "1928-10-27"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Alexis, Prince of Moldavia; Peter Kraditch"
+      performer: "Ian Keith"
+      person_id: "47927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elinor, Queen of Wallachia"
+      performer: "Beatrice Terry"
+      person_id: "8899"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,8 +157,15 @@ people:
       role: "director (staging)"
       name: "Clifford Brooke"
       person_id: "19059"
+    - department: "direction"
+      role: "Staging"
+      name: "Clifford Brooke"
+      person_id: "19059"
   producers:
     - role: "producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - role: "Producer"
       name: "Herman Shumlin"
       person_id: "46845"
   crew: []
@@ -183,7 +204,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -213,12 +233,13 @@ sources:
 | --- | --- |
 | Opened | 1928-10-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-10-27 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Klaw Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -230,9 +251,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Sergeant of Police | George Spelvin |
 | Alexis, Prince of Moldavia | Ian Keith |
+| Alexis, Prince of Moldavia; Peter Kraditch | Ian Keith |
 | Ansche Milosovic | Zvee Scooler |
 | Blondel | Robert Clear |
 | Count Vellenburg | Lee Baker |
+| Elinor, Queen of Wallachia | Beatrice Terry |
 | Elinor, Queen of Wallachia | "ii" Beatrice Terry |
 | Elizabeth, Queen of Wallachia | Charlotte Granville |
 | Hildred Sabidoff | William H Barwald |
@@ -250,6 +273,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -258,6 +285,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Clifford Brooke |
 | director (staging) | Clifford Brooke |
 
 ## Design
@@ -268,6 +296,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Herman Shumlin |
 | producer | Herman Shumlin |
 
 ## Stage Crew
@@ -282,6 +311,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | C Stafford Dickens |
 | playwright | C Stafford Dickens |
 
 ## Box Office
@@ -302,7 +332,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

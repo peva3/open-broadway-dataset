@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-12-17"
-  closing: null
+  closing: "1935-01-05"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1934-12-17"
-      end: null
+      end: "1935-01-05"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Enright"
+      performer: "Don Beddoe"
+      person_id: "pbp-donbeddoe"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,14 +129,25 @@ people:
       role: "director (staging)"
       name: "Sidney Salkow"
       person_id: "100161"
+    - department: "direction"
+      role: "Staging"
+      name: "Sidney Salkow"
+      person_id: "100161"
     - department: "design"
       role: "scenic designer"
+      name: "Arthur P Segal"
+      person_id: "7223"
+    - department: "design"
+      role: "Scenic Design"
       name: "Arthur P Segal"
       person_id: "7223"
   producers:
     - role: "producer"
       name: "Raymond Golden"
       person_id: "91707"
+    - role: "Producer"
+      name: "Ray Golden"
+      person_id: "91521"
   crew: []
   orchestra: []
   replacements: []
@@ -166,7 +184,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -196,12 +213,13 @@ sources:
 | --- | --- |
 | Opened | 1934-12-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-01-05 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -214,6 +232,7 @@ No pre-Broadway engagement recorded.
 | Abe J. Pinkel | Charles Dale |
 | Connie | Norma Downey |
 | Enright | Donald Beddoe |
+| Enright | Don Beddoe |
 | Fraser | Martin Gabel |
 | Lew Briskin | Joseph Smith |
 | Murgatroyd | Lew Daniels |
@@ -230,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -238,18 +261,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sidney Salkow |
 | director (staging) | Sidney Salkow |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Arthur P Segal |
 | scenic designer | Arthur P Segal |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Ray Golden |
 | producer | Raymond Golden |
 
 ## Stage Crew
@@ -264,6 +290,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hendrik Booraem, Pierce Johns |
 | playwright | Pierce Johns |
 
 ## Box Office
@@ -284,7 +311,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

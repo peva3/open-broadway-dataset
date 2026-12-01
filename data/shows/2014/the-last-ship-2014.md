@@ -14,7 +14,7 @@ dates:
   closing: "2015-01-24"
 counts:
   previews: null
-  performances: 0
+  performances: 105
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -247,7 +247,208 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Sting"
+      person_id: "101775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father O'Brien"
+      performer: "Fred Applegate"
+      person_id: "36288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Millburn"
+      performer: "Aaron Lazar"
+      person_id: "487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peggy White"
+      performer: "Sally Ann Triplett"
+      person_id: "pbp-sallyanntriplett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Gideon; Tom Dawson"
+      performer: "Collin Kelly Sordelet"
+      person_id: "19375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freddy Newlands; Ensemble"
+      performer: "Eric Anderson"
+      person_id: "31100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Thompson; Ensemble"
+      performer: "Craig Bennett"
+      person_id: "19952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Meg; Ensemble"
+      performer: "Dawn Cantwell"
+      person_id: "22478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatrice Dees; Ensemble"
+      performer: "Shawna M Hamic"
+      person_id: "99596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adrian Sanders; Ensemble"
+      performer: "Rich Hebert"
+      person_id: "92438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessie Flynn; Ensemble"
+      performer: "Leah Hocking"
+      person_id: "65494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Todd Horman"
+      person_id: "pbp-toddhorman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Fletcher; Ensemble"
+      performer: "Jamie Jackson"
+      person_id: "52348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor; Ensemble"
+      performer: "Drew McVety"
+      person_id: "25827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Davy Harrison; Ensemble"
+      performer: "Matthew Stocke"
+      person_id: "76780"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Young Gideon; Tom Dawson"
+      performer: "Ethan Applegate"
+      person_id: "pbp-ethanapplegate"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Young Meg; Jessie Flynn"
+      performer: "Alyssa DiPalma"
+      person_id: "4157"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Meg Dawson; Young Meg; Beatrice Dees"
+      performer: "Sarah Hunt"
+      person_id: "98737"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Sean Jenness"
+      person_id: "99142"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Young Gideon; Tom Dawson"
+      performer: "Johnny Newcomb"
+      person_id: "58962"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Cullen R. Titmas"
+      person_id: "pbp-cullenrtitmas"
+      covers: null
+      start: null
+      end: null
+    - character: "Gideon Fletcher"
+      performer: "Colby Foytik"
+      person_id: "19266"
+      covers: null
+      start: null
+      end: null
+    - character: "Gideon Fletcher; Arthur Millburn"
+      performer: "Jeremy Woodard"
+      person_id: "54764"
+      covers: null
+      start: null
+      end: null
+    - character: "Meg Dawson; Jessie Flynn"
+      performer: "Dawn Cantwell"
+      person_id: "22478"
+      covers: null
+      start: null
+      end: null
+    - character: "Jackie White; Father O'Brien"
+      performer: "Rich Hebert"
+      person_id: "92438"
+      covers: null
+      start: null
+      end: null
+    - character: "Jackie White"
+      performer: "Jamie Jackson"
+      person_id: "52348"
+      covers: null
+      start: null
+      end: null
+    - character: "Father O'Brien"
+      performer: "Eric Anderson"
+      person_id: "31100"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Millburn"
+      performer: "Bradley Dean"
+      person_id: "12611"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy White; Beatrice Dees"
+      performer: "Leah Hocking"
+      person_id: "65494"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy White"
+      performer: "Shawna M Hamic"
+      person_id: "99596"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Fletcher"
+      performer: "David Michael Garry"
+      person_id: "22063"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -259,6 +460,14 @@ people:
       role: "composer"
       name: "Sting"
       person_id: "101775"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Dan Lipton"
+      person_id: "pbp-danlipton"
+    - department: "music"
+      role: "Orchestrations and Arrangements"
+      name: "Rob Mathes"
+      person_id: "93610"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -267,12 +476,160 @@ people:
       role: "choreographer"
       name: "Steven Hoggett"
       person_id: "101660"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Steven Hoggett"
+      person_id: "101660"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Tom Ridgely"
+      person_id: "pbp-tomridgely"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Patrick McCollum"
+      person_id: "87226"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Ron Piretti"
+      person_id: "95673"
+    - department: "design"
+      role: "Scenic and Costume Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair, Wigs and Makeup"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Brett J Banakis"
+      person_id: "12777"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Cody Spencer"
+      person_id: "19254"
+    - department: "design"
+      role: "Associate Projections Designer"
+      name: "David Bengali"
+      person_id: "pbp-davidbengali"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Stephen Dobay"
+      person_id: "pbp-stephendobay"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Meredith B. Ries"
+      person_id: "pbp-meredithbries"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Robert Sweetnam"
+      person_id: "pbp-robertsweetnam"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Kaitlyn Breen"
+      person_id: "pbp-kaitlynbreen"
   producers:
     - role: "producer"
       name: "Jeffrey Seller"
       person_id: "54348"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Jeffrey Seller"
+      person_id: "54348"
+    - role: "Producer"
+      name: "Kathryn Schenker"
+      person_id: "pbp-kathrynschenker"
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Producer"
+      name: "Sander Jacobs"
+      person_id: "pbp-sanderjacobs"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Herb Alpert"
+      person_id: "46479"
+    - role: "Producer"
+      name: "Jerry Moss"
+      person_id: "pbp-jerrymoss"
+  crew:
+    - role: "Production Stage Manager"
+      name: "J Philip Bassett"
+      person_id: "49691"
+    - role: "Stage Manager"
+      name: "Amber White"
+      person_id: "pbp-amberwhite"
+    - role: "Assistant Stage Manager"
+      name: "Eric Tysinger"
+      person_id: "pbp-erictysinger"
+    - role: "Props Supervisor"
+      name: "Buist Bickley"
+      person_id: "13458"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Rob Mathes"
+      person_id: "93610"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Dan Lipton"
+      person_id: "pbp-danlipton"
+      chair: null
+    - instrument: "Bass"
+      performer: "Peter Donovan"
+      person_id: "89116"
+      chair: null
+    - instrument: "Cello"
+      performer: "Emily Hope Price"
+      person_id: "pbp-emilyhopeprice"
+      chair: null
+    - instrument: "Drums"
+      performer: "Joe Bonadio"
+      person_id: "pbp-joebonadio"
+      chair: null
+    - instrument: "Guitar 1"
+      performer: "Matt Beck"
+      person_id: "pbp-mattbeck"
+      chair: null
+    - instrument: "Guitar 2"
+      performer: "Ben Butler"
+      person_id: "pbp-benbutler"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Trey Files"
+      person_id: "106154"
+      chair: null
+    - instrument: "Pipes/Flutes/Whistles"
+      performer: "Christopher Layer"
+      person_id: "pbp-christopherlayer"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -417,12 +774,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -462,8 +816,9 @@ The musical was later significantly revised. Following a UK national tour and su
 | --- | --- |
 | Opened | 2014-10-26 |
 | Previewed from | 2014-09-29 |
+| Previews | unknown |
 | Closed | 2015-01-24 |
-| Performances | unknown |
+| Performances | 105 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Neil Simon Theatre, New York |
@@ -478,8 +833,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adrian Sanders | Rich Hebert |
+| Adrian Sanders; Ensemble | Rich Hebert |
 | Arthur Milburn | Aaron Lazar |
+| Arthur Millburn | Aaron Lazar |
+| Beatrice Dees; Ensemble | Shawna M Hamic |
+| Billy Thompson; Ensemble | Craig Bennett |
 | Davy Harrison | Matt Stocke |
+| Davy Harrison; Ensemble | Matthew Stocke |
 | Ensemble | Timothy Gulan |
 | Ensemble | Todd A Horman |
 | Ensemble | Bradley Dean |
@@ -494,31 +854,64 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jeremy Woodard |
 | Ensemble | Leah Hocking |
 | Ensemble | Matthew Stocke |
+| Ensemble | Todd Horman |
 | Father James O'Brien | Fred Applegate |
+| Father O'Brien | Fred Applegate |
 | Freddy Newlands | Eric Anderson |
+| Freddy Newlands; Ensemble | Eric Anderson |
 | Gideon Fletcher | Michael Esper |
 | Jackie White | Jimmy Nail |
+| Jessie Flynn; Ensemble | Leah Hocking |
+| Joe Fletcher; Ensemble | Jamie Jackson |
 | Meg | Sarah Hunt |
 | Meg Dawson | Rachel Tucker |
 | Mrs. Dees | Shawna M Hamic |
 | Peggy White | Sally Anne Triplett |
+| Peggy White | Sally Ann Triplett |
 | Performer | Craig Bennett |
 | Performer | Cullen Titmas |
 | Performer | Alyssa DiPalma |
 | Performer | Johnny Newcomb |
 | Performer | Sean Jenness |
+| Sailor; Ensemble | Drew McVety |
 | Tom Dawson | Collin Kelly Sordelet |
+| Unnamed role | Sting |
+| Young Gideon; Tom Dawson | Collin Kelly Sordelet |
+| Young Meg; Ensemble | Dawn Cantwell |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur Millburn | Bradley Dean | Understudy/Swing |
+| Father O'Brien | Eric Anderson | Understudy/Swing |
+| Gideon Fletcher | Colby Foytik | Understudy/Swing |
+| Gideon Fletcher; Arthur Millburn | Jeremy Woodard | Understudy/Swing |
+| Jackie White | Jamie Jackson | Understudy/Swing |
+| Jackie White; Father O'Brien | Rich Hebert | Understudy/Swing |
+| Joe Fletcher | David Michael Garry | Understudy/Swing |
+| Meg Dawson; Jessie Flynn | Dawn Cantwell | Understudy/Swing |
+| Peggy White | Shawna M Hamic | Understudy/Swing |
+| Peggy White; Beatrice Dees | Leah Hocking | Understudy/Swing |
+| Swing | Sean Jenness | Understudy/Swing |
+| Swing | Cullen R. Titmas | Understudy/Swing |
+| Swing; Meg Dawson; Young Meg; Beatrice Dees | Sarah Hunt | Understudy/Swing |
+| Swing; Young Gideon; Tom Dawson | Johnny Newcomb | Understudy/Swing |
+| Swing; Young Gideon; Tom Dawson | Ethan Applegate | Understudy/Swing |
+| Swing; Young Meg; Jessie Flynn | Alyssa DiPalma | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Music Director | Dan Lipton |
+| Orchestrations and Arrangements | Rob Mathes |
 | composer | Sting |
 | orchestrator | Rob Mathes |
 
@@ -526,32 +919,95 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Patrick McCollum |
+| Associate Director | Tom Ridgely |
+| Choreographer | Steven Hoggett |
+| Director | Joe Mantello |
+| Fight Director | Ron Piretti |
 | choreographer | Steven Hoggett |
 | director | Joe Mantello |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Lighting Designer | Kaitlyn Breen |
+| Assistant Scenic Designer | Meredith B. Ries, Robert Sweetnam, Stephen Dobay, Tim McMath |
+| Associate Costume Designer | Sarah Laux |
+| Associate Lighting Designer | Vivien Leone |
+| Associate Projections Designer | David Bengali |
+| Associate Scenic Designer | Brett J Banakis |
+| Associate Sound Designer | Cody Spencer |
+| Hair, Wigs and Makeup | Luc Verschueren |
+| Lighting Design | Christopher Akerlind |
+| Scenic and Costume Design | David Zinn |
+| Sound Design | Brian Ronan |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Kaitlin Fine |
+| Casting | Craig Burns, Telsey + Company |
+| Company Manager | Nick Lugo |
+| General Press Representative | Sam+Rudy+Media+Relations |
+| Press Representative | Sam Rudy, Shane Marshall Brown |
+| Producer | Herb Alpert, James L Nederlander, Jeffrey Seller, Jerry Moss, Kathryn Schenker, Kevin McCollum, Roy Furman, Sander Jacobs |
+| UK Casting | Pippa Ailion |
 | general manager | Baseline Theatricals |
 | producer | Jeffrey Seller |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Eric Tysinger |
+| Production Stage Manager | J Philip Bassett |
+| Props Supervisor | Buist Bickley |
+| Stage Manager | Amber White |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Peter Donovan |
+| Cello | Emily Hope Price |
+| Drums | Joe Bonadio |
+| Guitar 1 | Matt Beck |
+| Guitar 2 | Ben Butler |
+| Keyboard 2 | Dan Lipton |
+| Percussion | Trey Files |
+| Piano | Rob Mathes |
+| Pipes/Flutes/Whistles | Christopher Layer |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Cullen R. Titmas |
+| Book | Brian Yorkey, John Logan |
+| Costume Assistant | Michelle Ridley |
+| Dance Captain | Jeremy Davis |
+| Dialect Coach | Ben Furey |
+| Fiddle 1 | Paul Woodiel |
+| Fiddle 2 | Lisa Gutkin |
+| Fight Captain | Colby Foytik |
+| General Management | Andy Jones, Baseline Theatrical |
+| Interactive | SpotCo |
+| Lyrics | Sting |
+| Melodeon | Mick McAuley |
+| Music | Sting |
+| Music Coordinator | Dean Sharenow |
+| Music Copyist | Mike Casteel, Peter Foley |
+| Music Direction | Rob Mathes |
+| Music Supervision | Rob Mathes |
+| Production Photographer | Joan Marcus |
+| Production Supervisor | Brian Lynch, Theatretech, Inc. |
+| Social Media | Mike Karns |
+| Special Effects Design | Gregory Meeh |
+| Special Effects Design Assistant | Megan Lang |
+| Synthesizer Programming | Karl Mansfield |
 | book | Brian Yorkey |
 | co-bookwriter | Brian Yorkey |
 | music and lyrics | Sting |
@@ -594,13 +1050,9 @@ The Last Ship was initially inspired by Sting's 1991 album The Soul Cages and St
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

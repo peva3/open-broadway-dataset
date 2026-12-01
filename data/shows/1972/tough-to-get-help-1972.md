@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-04-15"
   opening: "1972-05-04"
   closing: "1972-05-04"
 counts:
-  previews: null
+  previews: 22
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -100,12 +100,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Leroy Jackson; Young Luther"
+      performer: "John Danelle"
+      person_id: "57226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlotta; Young Beulah"
+      performer: "Chip Fields"
+      person_id: "17631"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Carl Reiner"
+      person_id: "14364"
+    - department: "direction"
+      role: "Director"
       name: "Carl Reiner"
       person_id: "14364"
     - department: "design"
@@ -120,6 +138,18 @@ people:
       role: "costume designer"
       name: "Joseph G Aulisi"
       person_id: "59605"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "associate producer"
       name: "Larry Rosen"
@@ -130,8 +160,23 @@ people:
     - role: "producer"
       name: "Sandy Farber"
       person_id: "98542"
+    - role: "Producer"
+      name: "Sandy Farber"
+      person_id: "98542"
+    - role: "Producer"
+      name: "Stanley Barnett"
+      person_id: "pbp-stanleybarnett"
+    - role: "Associate Producer"
+      name: "Larry Rosen"
+      person_id: "64788"
   crew:
     - role: "stage manager"
+      name: "Stephen P Pokart"
+      person_id: "101360"
+    - role: "Stage Manager"
+      name: "Lee Murray"
+      person_id: "65687"
+    - role: "Stage Manager"
       name: "Stephen P Pokart"
       person_id: "101360"
   orchestra: []
@@ -169,7 +214,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -196,7 +240,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1972-05-04 |
-| Previewed from | — |
+| Previewed from | 1972-04-15 |
+| Previews | 22 |
 | Closed | 1972-05-04 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -216,9 +261,11 @@ No pre-Broadway engagement recorded.
 | Beulah Jackson | Lillian Hayman |
 | Boy Ghost | Ralph Carter |
 | Carlotta | Chip Fields |
+| Carlotta; Young Beulah | Chip Fields |
 | Clifford Grant | Dick O'Neill |
 | Elaine Grant | Billie Lou Watt |
 | Leroy Jackson | John Danelle |
+| Leroy Jackson; Young Luther | John Danelle |
 | Luther Jackson | John Amos |
 | Mr. Charlie | Anthony Palmer |
 | Pee Wee | Jimmy Pelham |
@@ -229,6 +276,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -237,12 +288,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Carl Reiner |
 | director | Carl Reiner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph G Aulisi |
+| Lighting Design | John Gleason |
+| Scenic Design | Ed Wittstein |
 | costume designer | Joseph G Aulisi |
 | lighting designer | John Gleason |
 | scenic designer | Ed Wittstein |
@@ -251,6 +306,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Larry Rosen |
+| Press Representative | Martin Shwartz, Seymour Krawitz |
+| Producer | Sandy Farber, Stanley Barnett |
 | associate producer | Larry Rosen |
 | press representative | Martin Shwartz |
 | producer | Sandy Farber |
@@ -260,6 +318,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Lee Murray, Stephen P Pokart |
 | stage manager | Stephen P Pokart |
 
 ## Orchestra
@@ -270,6 +329,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Jules Love, Roy Rubin |
+| Writer | Steve Gordon |
 | playwright | Steve Gordon |
 
 ## Box Office
@@ -290,7 +351,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

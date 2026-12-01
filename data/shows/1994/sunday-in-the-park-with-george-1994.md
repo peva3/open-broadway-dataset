@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1994-05-15"
       end: "1994-05-15"
@@ -142,6 +142,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "George (Act I); George (Act II)"
+      performer: "Mandy Patinkin"
+      person_id: "71856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dot; Marie"
+      performer: "Bernadette Peters"
+      person_id: "9560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celeste #2; Elaine"
+      performer: "Mary D'Arcy"
+      person_id: "75690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yvonne; Naomi Eisen"
+      performer: "Dana Ivey"
+      person_id: "20792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Webster; Louis"
+      performer: "Jeff Keller"
+      person_id: "54188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty; Frieda"
+      performer: "Nancy Opel"
+      person_id: "83558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celeste #1; Waitress"
+      performer: "Melanie Vaughan"
+      person_id: "78051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dennis; Franz"
+      performer: "Bruce Adler"
+      person_id: "13115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blair Daniels; Old Lady"
+      performer: "Barbara Bryne"
+      person_id: "8158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Greenberg; Jules"
+      performer: "Charles Kimbrough"
+      person_id: "16566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lee Randolph; Mr."
+      performer: "Kurt Knudson"
+      person_id: "64226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alex; Soldier"
+      performer: "Howard McGillin"
+      person_id: "47485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harriet Pawling; Mrs.; Nurse"
+      performer: "Judith Moore"
+      person_id: "60721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boatman; Charles Redmond"
+      performer: "William Parry"
+      person_id: "111294"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -158,8 +256,20 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Michael Starobin"
+      person_id: "79203"
     - department: "direction"
       role: "director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "direction"
+      role: "Director"
       name: "James Lapine"
       person_id: "51785"
     - department: "design"
@@ -170,8 +280,19 @@ people:
       role: "projection designer"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Sound Design"
+      name: "Lucas Rico Corrubia"
+      person_id: "69745"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
   producers:
     - role: "producer"
+      name: "BT McNicholl"
+      person_id: "8013"
+    - role: "Producer"
       name: "BT McNicholl"
       person_id: "8013"
   crew: []
@@ -234,7 +355,7 @@ sources:
 
 # Sunday in the Park with George
 
-*Revival musical · opened 15 May 1994 at the St. James Theatre (Broadway), New York*
+*Revival musical · opened 15 May 1994 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -247,11 +368,12 @@ The musical won the 1985 Pulitzer Prize for Drama, two Tony Awards for design (a
 | --- | --- |
 | Opened | 1994-05-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1994-05-15 |
 | Performances | 1 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -263,21 +385,35 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alex | Howard McGillin |
+| Alex; Soldier | Howard McGillin |
+| Betty; Frieda | Nancy Opel |
+| Billy Webster; Louis | Jeff Keller |
 | Blair Daniels | Barbara Bryne |
+| Blair Daniels; Old Lady | Barbara Bryne |
 | Boatman | William Parry |
+| Boatman; Charles Redmond | William Parry |
+| Bob Greenberg; Jules | Charles Kimbrough |
+| Celeste #1; Waitress | Melanie Vaughan |
 | Celeste #2 | Mary D'Arcy |
+| Celeste #2; Elaine | Mary D'Arcy |
 | Dennis | Bruce Adler |
+| Dennis; Franz | Bruce Adler |
 | Dot | Bernadette Peters |
+| Dot; Marie | Bernadette Peters |
 | Frieda | Nancy Opel |
 | George (Act I) | Mandy Patinkin |
+| George (Act I); George (Act II) | Mandy Patinkin |
 | Harriet Pawling | Judith Moore |
+| Harriet Pawling; Mrs.; Nurse | Judith Moore |
 | Jules | Charles Kimbrough |
+| Lee Randolph; Mr. | Kurt Knudson |
 | Louis | Jeff Keller |
 | Louise | Danielle Ferland |
 | Man with bicycle | John Jellison |
 | Mr. | Kurt Knudson |
 | Waitress | Melanie Vaughan |
 | Yvonne | Dana Ivey |
+| Yvonne; Naomi Eisen | Dana Ivey |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -285,10 +421,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Michael Starobin |
+| Musical Director | Paul Gemignani |
 | lyricist | Stephen Sondheim |
 | musical director | Paul Gemignani |
 | orchestrator | Michael Starobin |
@@ -297,12 +439,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Lapine |
 | director | James Lapine |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Projection Design | Wendall K Harrington |
+| Sound Design | Lucas Rico Corrubia |
 | projection designer | Wendall K Harrington |
 | sound designer | Lucas Rico Corrubia |
 
@@ -310,6 +455,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | BT McNicholl |
 | producer | BT McNicholl |
 
 ## Stage Crew
@@ -324,6 +470,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | James Lapine |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Presenter | Friends in Deed |
 | bookwriter | James Lapine |
 | presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | source material (suggested by painting) | Georges Seurat |

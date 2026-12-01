@@ -13,13 +13,13 @@ dates:
   opening: "2016-02-18"
   closing: "2017-01-15"
 counts:
-  previews: null
-  performances: 0
+  previews: 28
+  performances: 365
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Gerald Schoenfeld Theatre"
       city: "New York"
       start: "2016-02-18"
       end: "2017-01-15"
@@ -72,7 +72,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Aimee Beck"
+      performer: "Cassie Beck"
+      person_id: "15270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dierdre Blake"
+      performer: "Jayne Houdyshell"
+      person_id: "53388"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Deirdre Blake"
+      performer: "Lizbeth MacKay"
+      person_id: "68167"
+      covers: null
+      start: null
+      end: null
+    - character: "Aimee Blake; Brigid Blake"
+      performer: "Blair Baker"
+      person_id: "11692"
+      covers: null
+      start: null
+      end: null
+    - character: "Erik Blake"
+      performer: "Michael Bryan French"
+      person_id: "78498"
+      covers: null
+      start: null
+      end: null
+    - character: "Fiona \"Momo\" Blake"
+      performer: "Susanne Marley"
+      person_id: "102249"
+      covers: null
+      start: null
+      end: null
+    - character: "Richard Saad"
+      performer: "Nick Mills"
+      person_id: "84693"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -92,6 +136,26 @@ people:
       role: "producer (artistic director, roundabout theatre company)"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Associate Director"
+      name: "David Nathan Perlow"
+      person_id: "22094"
+    - department: "direction"
+      role: "Artistic Director, Roundabout Theatre Company"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Managing Director, Roundabout Theatre Company"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Executive Director, Roundabout Theatre Company"
+      name: "Julia C Levy"
+      person_id: "60922"
     - department: "design"
       role: "scenic designer"
       name: "David Zinn"
@@ -112,6 +176,38 @@ people:
       role: "costume designer"
       name: "Sarah Laux"
       person_id: "98756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Sarah Johnston"
+      person_id: "98747"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Shannon Slaton"
+      person_id: "99500"
   producers:
     - role: "producer"
       name: "Barbara Whitman"
@@ -122,7 +218,91 @@ people:
     - role: "producer (general manager, roundabout theatre company)"
       name: "Sydney Beers"
       person_id: "102516"
-  crew: []
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Barry Diller"
+      person_id: "pbp-barrydiller"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Producer"
+      name: "Fox Theatricals"
+      person_id: "34476"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Jack Lane"
+      person_id: "pbp-jacklane"
+    - role: "Producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+    - role: "Producer"
+      name: "Jay Alix &amp; Una Jackman"
+      person_id: "pbp-jayalixampunajackman"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Sonia Friedman"
+      person_id: "pbp-soniafriedman"
+    - role: "Producer"
+      name: "Amanda Lipitz"
+      person_id: "pbp-amandalipitz"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Lauren Stein"
+      person_id: "pbp-laurenstein"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+  crew:
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Stage Manager"
+      name: "Devin Day"
+      person_id: "pbp-devinday"
+    - role: "Production Stage Manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -501,11 +681,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -532,7 +709,7 @@ sources:
 
 # The Humans
 
-*Original play · opened 18 February 2016 at the Hayes Theatre, New York*
+*Original play · opened 18 February 2016 at the Gerald Schoenfeld Theatre, New York*
 
 ## Summary
 
@@ -555,11 +732,12 @@ Humans (American band), a US new wave band founded in 1979
 | --- | --- |
 | Opened | 2016-02-18 |
 | Previewed from | 2016-01-23 |
+| Previews | 28 |
 | Closed | 2017-01-15 |
-| Performances | unknown |
+| Performances | 365 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Gerald Schoenfeld Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -570,9 +748,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Aimee Beck | Cassie Beck |
 | Aimee Blake | Cassie Beck |
 | Brigid Blake | Sarah Steele |
 | Deirdre Blake | Jayne Houdyshell |
+| Dierdre Blake | Jayne Houdyshell |
 | Erik Blake | Reed Birney |
 | Fiona "Momo" Blake | Lauren Klein |
 | Richard Saad | Arian Moayed |
@@ -581,7 +761,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aimee Blake; Brigid Blake | Blair Baker | Understudy/Swing |
+| Deirdre Blake | Lizbeth MacKay | Understudy/Swing |
+| Erik Blake | Michael Bryan French | Understudy/Swing |
+| Fiona "Momo" Blake | Susanne Marley | Understudy/Swing |
+| Richard Saad | Nick Mills | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -591,6 +781,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Roundabout Theatre Company | Todd Haimes |
+| Associate Director | David Nathan Perlow |
+| Director | Joe Mantello |
+| Executive Director, Roundabout Theatre Company | Julia C Levy |
+| Managing Director, Roundabout Theatre Company | Harold Wolpert |
 | director | Joe Mantello |
 | producer (artistic director, roundabout theatre company) | Todd Haimes |
 | producer (executive director, roundabout theatre company) | Julia C Levy |
@@ -600,6 +795,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Sarah Johnston |
+| Associate Scenic Designer | Tim McMath |
+| Associate Sound Designer | Shannon Slaton |
+| Costume Design | Sarah Laux |
+| Hair & Wig Design | Luc Verschueren |
+| Lighting Design | Justin Townsend |
+| Scenic Design | David Zinn |
+| Sound Design | Fitz Patton |
 | costume designer | Sarah Laux |
 | hair and wig designer | Luc Verschueren |
 | lighting designer | Justin Townsend |
@@ -610,6 +813,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Kendall Booher |
+| Associate Company Manager | Holli Campbell |
+| Casting | Carrie Gardner |
+| Company Manager | Ashley Berman, Christopher Taggart |
+| Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Andy Snyder, Matthew Troillett, Rick Miramontez |
+| Producer | Amanda Lipitz, Barbara Whitman, Barry Diller, Broadway+Across+America, Daryl Roth, Eli Bush, Fox Theatricals, Jack Lane, James L Nederlander, Jay Alix &amp; Una Jackman, Jon B Platt, Lauren Stein, Peter May, Roundabout Theatre Company, Roy Furman, Scott M. Delman, Scott Rudin, Sonia Friedman, Stephanie P McClelland, Terry Allen Kramer, The Shubert Organization |
 | executive producer | Sue Wagner |
 | general manager | Joey+Parnes+Productions |
 | producer | Barbara Whitman |
@@ -617,7 +830,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Lisa Dawn Cave, William Joseph Barnes |
+| Stage Manager | Devin Day |
 
 ## Orchestra
 
@@ -628,7 +845,12 @@ No stage crew credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Associate | Michelle Ridley |
+| General Management | Joey+Parnes+Productions |
+| Playwright | Stephen Karam |
+| Production Photographer | Brigitte Lacombe |
 
 ## Box Office
 
@@ -672,13 +894,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

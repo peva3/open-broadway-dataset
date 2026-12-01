@@ -254,7 +254,20 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Performer"
+      performer: "Bruce Payton"
+      person_id: "13231"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Ben Piazza"
+      person_id: "9270"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -262,8 +275,16 @@ people:
       role: "composer (incidental music)"
       name: "Joseph Marais"
       person_id: "59815"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Joseph Marais"
+      person_id: "59815"
     - department: "direction"
       role: "director"
+      name: "John Stix"
+      person_id: "58612"
+    - department: "direction"
+      role: "Director"
       name: "John Stix"
       person_id: "58612"
     - department: "design"
@@ -274,8 +295,23 @@ people:
       role: "scenic designer"
       name: "George Jenkins"
       person_id: "38939"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dorothy Jeakins"
+      person_id: "25169"
   producers:
     - role: "producer"
+      name: "Mary K Frank"
+      person_id: "75937"
+    - role: "Producer"
       name: "Mary K Frank"
       person_id: "75937"
   crew:
@@ -285,6 +321,15 @@ people:
     - role: "production stage manager"
       name: "Seymour Milbert"
       person_id: "99384"
+    - role: "Stage Manager"
+      name: "Seymour Milbert"
+      person_id: "99384"
+    - role: "Stage Manager"
+      name: "Kurt Cerf"
+      person_id: "64208"
+    - role: "Stage Manager"
+      name: "Paul Leaf"
+      person_id: "87777"
   orchestra: []
   replacements: []
 box_office:
@@ -317,7 +362,7 @@ awards:
     result: "nominated"
     recipient: "Dorothy Jeakins"
     recipient_type: "person"
-    person_id: null
+    person_id: "25169"
     productions:
       - "Major Barbara"
       - "Too Late The Phalarope"
@@ -350,12 +395,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -384,6 +427,7 @@ sources:
 | --- | --- |
 | Opened | 1956-10-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-11-10 |
 | Performances | 36 |
 | Intermissions | 0 |
@@ -426,6 +470,7 @@ No pre-Broadway engagement recorded.
 | Party Guest | Lindsey Bergen |
 | Party Guest | Marvin Goodis |
 | Party Guest | Rudolph Adler |
+| Performer | Bruce Payton |
 | Performer | Ben Piazza |
 | Sergeant Steyn | George Tyne |
 | Stephanie | Ellen Holby |
@@ -436,24 +481,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Ben Piazza | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Joseph Marais |
 | composer (incidental music) | Joseph Marais |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | John Stix |
 | director | John Stix |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Dorothy Jeakins |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | costume designer | Dorothy Jeakins |
 | scenic designer | George Jenkins |
 
@@ -461,6 +517,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ben Rosenberg |
+| Press Representative | Mae Lyons, Reginald Denenholz, William Fields |
+| Producer | Mary K Frank |
 | press representative | William Fields |
 | producer | Mary K Frank |
 
@@ -468,6 +527,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Kurt Cerf, Paul Leaf, Seymour Milbert |
 | production stage manager | Seymour Milbert |
 | stage manager | Paul Leaf |
 
@@ -479,6 +539,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel | Alan Paton |
+| Writer | Robert Yale Libott |
 | playwright | Robert Yale Libott |
 
 ## Box Office
@@ -507,14 +569,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

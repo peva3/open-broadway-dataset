@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1968-01-31"
       end: "1968-02-17"
@@ -93,12 +93,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Baldassare Pantaleone"
+      performer: "Loreto Caringi"
+      person_id: "68578"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexander Ben Claiborne"
+      performer: "Vince Carroll"
+      person_id: "107377"
+      covers: null
+      start: null
+      end: null
+    - character: "Alison Ames; Helen Claiborne"
+      performer: "Susan Sullivan"
+      person_id: "102202"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Nigel Patrick"
+      person_id: "84823"
+    - department: "direction"
+      role: "Director"
       name: "Nigel Patrick"
       person_id: "84823"
     - department: "design"
@@ -109,6 +131,18 @@ people:
       role: "costume designer"
       name: "Winn Morton"
       person_id: "111991"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Winn Morton"
+      person_id: "111991"
   producers:
     - role: "producer (in association with)"
       name: "Jerome Whyte"
@@ -116,8 +150,17 @@ people:
     - role: "producer"
       name: "Morris Jacobs"
       person_id: "81864"
+    - role: "Producer"
+      name: "Morris Jacobs"
+      person_id: "81864"
   crew:
     - role: "stage manager"
+      name: "Steven Meyer"
+      person_id: "101689"
+    - role: "Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
       name: "Steven Meyer"
       person_id: "101689"
   orchestra: []
@@ -151,11 +194,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -178,7 +219,7 @@ sources:
 
 # Avanti!
 
-*Original play · opened 31 January 1968 at the Booth Theatre (Broadway), New York*
+*Original play · opened 31 January 1968 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -192,11 +233,12 @@ Avanti was released in the United States by United Artists on December 17, 1972.
 | --- | --- |
 | Opened | 1968-01-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1968-02-17 |
 | Performances | 21 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -221,7 +263,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alexander Ben Claiborne | Vince Carroll | Understudy/Swing |
+| Alison Ames; Helen Claiborne | Susan Sullivan | Understudy/Swing |
+| Baldassare Pantaleone | Loreto Caringi | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -231,12 +281,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Nigel Patrick |
 | director | Nigel Patrick |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Winn Morton |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Winn Morton |
 | lighting designer | Donald Oenslager |
 
@@ -244,6 +298,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Maurice Winters |
+| Producer | Morris Jacobs |
 | business manager | Maurice Winters |
 | producer | Morris Jacobs |
 | producer (in association with) | Jerome Whyte |
@@ -252,6 +308,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Randall Brooks, Steven Meyer |
 | stage manager | Steven Meyer |
 
 ## Orchestra
@@ -262,6 +319,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Jerome Whyte, Richard Rodgers |
+| Writer | Samuel Taylor |
 | costume consultant | Geoffrey Beene |
 | playwright | Samuel Taylor |
 
@@ -289,14 +348,13 @@ Carlucci assures Wendell and Pamela that their suite will be reserved for them d
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

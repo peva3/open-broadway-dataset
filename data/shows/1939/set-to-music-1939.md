@@ -282,6 +282,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Kenneth Carten"
+      person_id: "63308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laura Duncan"
+      person_id: "64895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hugh French"
+      person_id: "47667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hugh French"
+      person_id: "47667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hugh French"
+      person_id: "47667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ruby Green"
+      person_id: "96725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anna Jackson"
+      person_id: "pbp-annajackson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Beatrice Lillie"
+      person_id: "8829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Angus Menzies"
+      person_id: "5056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eva Otega"
+      person_id: "32657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eva Otega"
+      person_id: "32657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anthony Pelissier"
+      person_id: "6237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Penelope Dudley Ward"
+      person_id: "88751"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -298,16 +389,35 @@ people:
       role: "lyricist"
       name: "Noel Coward"
       person_id: "85087"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "direction"
       role: "director"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "direction"
+      role: "Director"
       name: "Noel Coward"
       person_id: "85087"
     - department: "design"
       role: "scenic designer"
       name: "Gladys E Calthrop"
       person_id: "40763"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
   producers:
     - role: "producer"
+      name: "John C Wilson"
+      person_id: "57054"
+    - role: "Producer"
       name: "John C Wilson"
       person_id: "57054"
   crew: []
@@ -385,6 +495,7 @@ This show originated in 1932 under the title of Words and Music, with a London p
 | --- | --- |
 | Opened | 1939-01-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-05-06 |
 | Performances | 129 |
 | Intermissions | 1 |
@@ -436,6 +547,19 @@ No pre-Broadway engagement recorded.
 | Serge | Sanders Draper |
 | Society Woman's Friend | Rosemary Lomax |
 | Tiger Plon Plon | Leonard Gibson |
+| Unnamed role | Eva Otega |
+| Unnamed role | Eva Otega |
+| Unnamed role | Hugh French |
+| Unnamed role | Hugh French |
+| Unnamed role | Hugh French |
+| Unnamed role | Angus Menzies |
+| Unnamed role | Anthony Pelissier |
+| Unnamed role | Kenneth Carten |
+| Unnamed role | Laura Duncan |
+| Unnamed role | Beatrice Lillie |
+| Unnamed role | Penelope Dudley Ward |
+| Unnamed role | Ruby Green |
+| Unnamed role | Anna Jackson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -443,10 +567,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Hans Spialek |
 | lyricist | Noel Coward |
 | musical director | John McManus |
 | orchestrator | Hans Spialek |
@@ -455,18 +584,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Noel Coward |
 | director | Noel Coward |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Gladys E Calthrop |
+| Scenic Design | Gladys E Calthrop |
 | scenic designer | Gladys E Calthrop |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | John C Wilson |
 | producer | John C Wilson |
 
 ## Stage Crew
@@ -479,7 +612,72 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| "Never Again" Dancer | Kenneth Carten, Robert Shackelton, Victor Cutrar |
+| "The Party's Over Now" Dancer | Bronson Dudley |
+| A Girl of the Town | Laura Duncan |
+| A Housemaid | Gladys Henson |
+| A School Girl | Beatrice Lillie |
+| A Society Woman | Penelope Dudley Ward |
+| A Spanish Lady | Eva Otega |
+| Angel | Mary Ann Carr, Toni Sorel |
+| Blanche | Penelope Dudley Ward |
+| Daisy | Gladys Henson |
+| Edwin Carp | Richard Haydn |
+| Elmer Von Robespierre | Robert Shackelton |
+| Ensemble | Ann Eden, Anne Graham, Helen Bennett, Helen Hudson, Hilda Knight, Laura Douglas, Sylvia Dale, Tilda Getz, Toni Sorel, Verna Long |
+| Eugenie | Rosemary Lomax |
+| First Officer | Richard Haydn |
+| Fritz | Ray Dennis |
+| Germaine | Moya Nugent |
+| Giselle | Beatrice Lillie |
+| He | Hugh French |
+| Henry Beardworth | Anthony Pelissier |
+| Ivan | Gilbert Wilson |
+| Jittomo | Kenneth Carten |
+| La Marquise De Sauriole | Maidie Andrews |
+| Lady Millicent Headley | Sarah Burton |
+| Lady Patricia Gainton | Carol Louise Wanderman, John Mathews |
+| Leopold Rosen | Angus Menzies |
+| Lisette | Mary Ann Carr |
+| Lizi | Moya Nugent |
+| Lord Ackle | Sanders Draper |
+| Lord Bitchette | Ray Dennis |
+| Lorette | Mary Ann Carr |
+| Luba | Sarah Burton |
+| Lyrics | Noel Coward |
+| Madame Moule | Gladys Henson |
+| Marguerite | Sarah Burton |
+| Marion Day | Beatrice Lillie |
+| Masha | Florence Britton |
+| Maurice | Victor Cutrar |
+| Miss Eleanor Sherrell | Anne Graham |
+| Miss Esme Ponting | Rosemary Lomax |
+| Miss Rebecca Mosenthorpe | Laura Douglas |
+| Miss Spence | Gladys Henson |
+| Monsieur L'Abbe | Sanders Draper |
+| Mr. Stuart Ingleby | Richard Haydn |
+| Mrs. F.N.J. Wilson | Tilda Getz |
+| Mrs. John Illsworth-Poindexter | Beatrice Lillie |
+| Mrs. Rowntree | Beatrice Lillie |
+| Music | Noel Coward |
+| Sasha | Robert Shackelton |
+| School Girl's Younger Sister | Moya Nugent |
+| Second Officer | Hugh French |
+| Serge | Sanders Draper |
+| She | Beatrice Lillie |
+| Singer | Eva Otega |
+| Sketches | Noel Coward |
+| Society Woman's Friend | Rosemary Lomax |
+| Special Arrangement for "Never Again" | Will Irwin |
+| The Countess | Beatrice Lillie |
+| The Hon. Mrs. Douglas Draycott | Moya Nugent |
+| The Lady Westmorsham | Penelope Dudley Ward |
+| The Marchioness of Lemworth | Maidie Andrews |
+| Tiger Plon Plon | Leonard Gibson |
+| Vicountess Hogan | Florence Britton |
+| Withers | Richard Haydn |
 
 ## Box Office
 

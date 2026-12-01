@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-09-28"
   opening: "1973-10-01"
   closing: "1973-11-18"
 counts:
-  previews: null
+  previews: 13
   performances: 53
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1973-10-01"
       end: "1973-11-18"
@@ -114,7 +114,20 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Harold Mitchell"
+      performer: "John Newton"
+      person_id: "58236"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Blanche Du Bois"
+      performer: "E Katherine Kerr"
+      person_id: "26144"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -130,6 +143,10 @@ people:
       role: "assistant to the director"
       name: "Joan Houseman"
       person_id: "55932"
+    - department: "direction"
+      role: "Director"
+      name: "Jules Irving"
+      person_id: "60865"
     - department: "design"
       role: "sound designer"
       name: "Gary Harris"
@@ -138,10 +155,25 @@ people:
       role: "make-up designer"
       name: "Jim Sullivan"
       person_id: "55570"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer (in association with)"
       name: "Alan Mandel"
       person_id: "1872"
+    - role: "Producer"
+      name: "Jules Irving"
+      person_id: "60865"
   crew:
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
@@ -149,6 +181,12 @@ people:
     - role: "production manager"
       name: "Bruce Hoover"
       person_id: "13186"
+    - role: "Production Stage Manager"
+      name: "Frank Bayer"
+      person_id: "35210"
+    - role: "Stage Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
   orchestra: []
   replacements: []
 box_office:
@@ -180,11 +218,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -207,7 +242,7 @@ sources:
 
 # A Streetcar Named Desire
 
-*Revival play · opened 01 October 1973 at the St. James Theatre (Broadway), New York*
+*Revival play · opened 01 October 1973 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -219,12 +254,13 @@ A Streetcar Named Desire is one of Williams' most influential plays. It still ra
 | Field | Value |
 | --- | --- |
 | Opened | 1973-10-01 |
-| Previewed from | — |
+| Previewed from | 1973-09-28 |
+| Previews | 13 |
 | Closed | 1973-11-18 |
 | Performances | 53 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -239,6 +275,7 @@ No pre-Broadway engagement recorded.
 | Doctor | Ray Fry |
 | Eunice Hubbell | Priscilla Pointer |
 | Flower Vendor | Antonia Rey |
+| Harold Mitchell | John Newton |
 | Harold Mitchell "Mitch" | John Newton |
 | Negro Woman | Rosetta LeNoire |
 | Nurse | Sandra Seacat |
@@ -252,7 +289,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Blanche Du Bois | E Katherine Kerr | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -264,6 +307,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jules Irving |
 | assistant to the director | Joan Houseman |
 | director | Ellis Rabb |
 
@@ -271,6 +315,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | John Gleason |
+| Scenic Design | Douglas W Schmidt |
 | make-up designer | Jim Sullivan |
 | sound designer | Gary Harris |
 
@@ -278,6 +325,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | Jules Irving |
 | advertising | Hy Jacobs |
 | general manager | Alan Mandell |
 | press representative | Sol Jacobson |
@@ -287,6 +336,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frank Bayer |
+| Stage Manager | Barbara Mae Phillips |
 | production manager | Bruce Hoover |
 | production stage manager | Barbara Mae Phillips |
 
@@ -298,6 +349,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Alan Mandel, Lucille Lortel |
+| Writer | Tennessee Williams |
 | assistant to mr. schmidt | Paul Zalon |
 | assistant to ms. macdonald & lyrics for miss lenoire's songs | Barbara Bonfigli |
 | assistant to ms. potts | Steve Atha |
@@ -332,15 +385,13 @@ Later, Stanley repeats gossip to Stella from a seedy salesman with contacts in L
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

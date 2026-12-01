@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-03-07"
   opening: "1966-03-25"
   closing: "1966-03-26"
 counts:
-  previews: null
+  previews: 10
   performances: 3
   intermissions: 0
 runtime_minutes: null
@@ -72,12 +72,69 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Alicia Hopper"
+      performer: "Marian Hailey"
+      person_id: "73206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorna"
+      performer: "Cynthia Harris"
+      person_id: "20204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Ralph Brodie"
+      performer: "Kenneth Mars"
+      person_id: "63401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evelyn Hopper"
+      performer: "Polly Rowles"
+      person_id: "90311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jason Beckman"
+      performer: "Edward Woodward"
+      person_id: "28398"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Evelyn Hopper"
+      performer: "Ethel Britton"
+      person_id: "31952"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Ralph Brodie; Jason Beckman"
+      performer: "Larry Keith"
+      person_id: "64732"
+      covers: null
+      start: null
+      end: null
+    - character: "Alicia Hopper; Lorna"
+      performer: "Rue McClanahan"
+      person_id: "96838"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Arthur Storch"
+      person_id: "7327"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Storch"
       person_id: "7327"
     - department: "design"
@@ -92,6 +149,18 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer (in association with)"
       name: "Donald J Mitchell"
@@ -102,8 +171,17 @@ people:
     - role: "producer"
       name: "Hillard Elkins"
       person_id: "47061"
+    - role: "Producer"
+      name: "Hillard Elkins"
+      person_id: "47061"
+    - role: "Associate Producer"
+      name: "George Platt"
+      person_id: "39251"
   crew:
     - role: "production stage manager"
+      name: "Vincent Lynne"
+      person_id: "107443"
+    - role: "Production Stage Manager"
       name: "Vincent Lynne"
       person_id: "107443"
   orchestra: []
@@ -137,12 +215,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -168,7 +243,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1966-03-25 |
-| Previewed from | — |
+| Previewed from | 1966-03-07 |
+| Previews | 10 |
 | Closed | 1966-03-26 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -184,6 +260,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alicia Hopper | Marian Hailey |
+| Dr. Ralph Brodie | Kenneth Mars |
+| Evelyn Hopper | Polly Rowles |
+| Jason Beckman | Edward Woodward |
+| Lorna | Cynthia Harris |
 | Performer | Cynthia Harris |
 | Performer | Edward Woodward |
 | Performer | Kenneth Mars |
@@ -195,7 +276,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alicia Hopper; Lorna | Rue McClanahan | Understudy/Swing |
+| Dr. Ralph Brodie; Jason Beckman | Larry Keith | Understudy/Swing |
+| Evelyn Hopper | Ethel Britton | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -205,12 +294,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Storch |
 | director | Arthur Storch |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | costume designer | Florence Klotz |
 | lighting designer | Peggy Clark |
 | scenic designer | Oliver Smith |
@@ -219,6 +312,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | George Platt |
+| Press Representative | Harry Nigro, Harvey B Sabinson, Lee Solters |
+| Producer | Hillard Elkins |
 | associate producer | George Platt |
 | producer | Hillard Elkins |
 | producer (in association with) | Donald J Mitchell |
@@ -227,6 +323,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Vincent Lynne |
 | production stage manager | Vincent Lynne |
 
 ## Orchestra
@@ -237,6 +334,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Donald J Mitchell |
+| Production Supervisor | Michael Thoma |
+| Writer | Gwen Davis |
 | playwright | Gwen Davis |
 | production supervisor | Michael Thoma |
 
@@ -258,8 +358,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -267,7 +365,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-02-21"
-  closing: null
+  closing: "1928-03-31"
 counts:
   previews: null
   performances: 47
@@ -22,7 +22,7 @@ venues:
     - name: "Royale Theatre"
       city: "New York"
       start: "1928-02-21"
-      end: null
+      end: "1928-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mysterious Figure"
+      performer: "James B Lenhart"
+      person_id: "51176"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,8 +129,21 @@ people:
       role: "director"
       name: "Donald Gallaher"
       person_id: "24249"
+    - department: "direction"
+      role: "Director"
+      name: "Donald Gallaher"
+      person_id: "76446"
   producers:
     - role: "producer"
+      name: "J M Welch"
+      person_id: "49618"
+    - role: "Producer"
+      name: "Donald Gallaher"
+      person_id: "76446"
+    - role: "Producer"
+      name: "M &amp; G Amusements, Inc."
+      person_id: "pbp-mampgamusementsinc"
+    - role: "Producer"
       name: "J M Welch"
       person_id: "49618"
   crew: []
@@ -162,7 +182,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,12 +211,13 @@ sources:
 | --- | --- |
 | Opened | 1928-02-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-03-31 |
 | Performances | 47 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Royale Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -212,6 +232,7 @@ No pre-Broadway engagement recorded.
 | Mr. Cobb | Ignacio Martinetti |
 | Mr. Dempsey | Clifford Dempsey |
 | Mr. Kelly | Harry Kelly |
+| Mysterious Figure | James B Lenhart |
 | Mysterious Figure | James B Linhart |
 | Mysterious Figure | John Jones |
 | Mysterious Figure | Luigi Balestro |
@@ -226,6 +247,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,6 +259,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Donald Gallaher |
 | director | Donald Gallaher |
 
 ## Design
@@ -244,6 +270,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Donald Gallaher, J M Welch, M &amp; G Amusements, Inc. |
 | producer | J M Welch |
 
 ## Stage Crew
@@ -258,6 +285,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Donald Gallaher, Ralph Murphy |
 | playwright | Ralph Murphy |
 
 ## Box Office
@@ -278,7 +306,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

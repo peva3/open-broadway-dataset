@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-04-20"
   opening: "2007-05-08"
   closing: "2007-07-01"
 counts:
-  previews: null
+  previews: 17
   performances: 64
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2007-05-08"
       end: "2007-07-01"
@@ -86,7 +86,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Mame Wilks"
+      performer: "Rosalyn Coleman"
+      person_id: "95998"
+      covers: null
+      start: null
+      end: null
+    - character: "Harmond Wilks; Roosevelt Hicks"
+      performer: "Billy Eugene Jones"
+      person_id: "11507"
+      covers: null
+      start: null
+      end: null
+    - character: "Elder Joseph Barlow; Sterling Johnson"
+      performer: "Cedric Young"
+      person_id: "15691"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -102,6 +120,14 @@ people:
       role: "director"
       name: "Kenny Leon"
       person_id: "63500"
+    - department: "direction"
+      role: "Director"
+      name: "Kenny Leon"
+      person_id: "63500"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Derrick Sanders"
+      person_id: "23159"
     - department: "design"
       role: "associate scenic designer"
       name: "Charlie Smith"
@@ -130,6 +156,34 @@ people:
       role: "costume designer"
       name: "Susan Hilferty"
       person_id: "102108"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Charlie Smith"
+      person_id: "17240"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Maiko Matsushima"
+      person_id: "71700"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Bullard"
+      person_id: "21571"
   producers:
     - role: "producer (in association with)"
       name: "Jack Viertel"
@@ -140,6 +194,60 @@ people:
     - role: "producer"
       name: "Tamara Tunie"
       person_id: "102998"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Margo Lion"
+      person_id: "72856"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Tamara Tunie"
+      person_id: "102998"
+    - role: "Producer"
+      name: "Wendell Pierce"
+      person_id: "109677"
+    - role: "Producer"
+      name: "Fran Kirmser"
+      person_id: "34491"
+    - role: "Producer"
+      name: "Bunting Management Group"
+      person_id: "pbp-buntingmanagementgroup"
+    - role: "Producer"
+      name: "Georgia Frontiere"
+      person_id: "39718"
+    - role: "Producer"
+      name: "Open Pictures"
+      person_id: "pbp-openpictures"
+    - role: "Producer"
+      name: "Lauren Doll"
+      person_id: "65066"
+    - role: "Producer"
+      name: "Steven Greil"
+      person_id: "pbp-stevengreil"
+    - role: "Producer"
+      name: "The AW Group"
+      person_id: "pbp-theawgroup"
+    - role: "Producer"
+      name: "Wonder City, Inc."
+      person_id: "pbp-wondercityinc"
+    - role: "Producer"
+      name: "Townsend Teague"
+      person_id: "106038"
+    - role: "Producer"
+      name: "Jack Viertel"
+      person_id: "50719"
+    - role: "Producer"
+      name: "Gordon Davidson"
+      person_id: "41263"
+    - role: "Executive Producer"
+      name: "Nicole Kastrinos"
+      person_id: "84782"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -150,6 +258,15 @@ people:
     - role: "production stage manager"
       name: "Narda Alcorn"
       person_id: "83699"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Narda Alcorn"
+      person_id: "83699"
+    - role: "Stage Manager"
+      name: "Marion Friedman"
+      person_id: "74054"
   orchestra: []
   replacements: []
 box_office:
@@ -295,11 +412,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -326,7 +440,7 @@ sources:
 
 # Radio Golf
 
-*Original play · opened 08 May 2007 at the Cort Theatre (Broadway), New York*
+*Original play · opened 08 May 2007 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -337,12 +451,13 @@ Radio Golf is a play by American playwright, August Wilson, the final installmen
 | Field | Value |
 | --- | --- |
 | Opened | 2007-05-08 |
-| Previewed from | — |
+| Previewed from | 2007-04-20 |
+| Previews | 17 |
 | Closed | 2007-07-01 |
 | Performances | 64 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -366,7 +481,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Elder Joseph Barlow; Sterling Johnson | Cedric Young | Understudy/Swing |
+| Harmond Wilks; Roosevelt Hicks | Billy Eugene Jones | Understudy/Swing |
+| Mame Wilks | Rosalyn Coleman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -378,6 +501,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Derrick Sanders |
+| Director | Kenny Leon |
 | assistant director | Derrick Sanders |
 | director | Kenny Leon |
 
@@ -385,6 +510,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Maiko Matsushima |
+| Associate Lighting Designer | Hilary Manners |
+| Associate Scenic Designer | Charlie Smith |
+| Associate Sound Designer | David Bullard |
+| Costume Design | Susan Hilferty |
+| Lighting Design | Donald Holder |
+| Scenic Design | David Gallo |
 | associate costume designer | Maiko Matsushima |
 | associate lighting designer | Hilary Manners |
 | associate scenic designer | Charlie Smith |
@@ -397,6 +529,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | StanczykCherpakov Casting |
+| Company Manager | Chris Morey |
+| Executive Producer | Nicole Kastrinos |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Barlow Hartman, Dennis Crowley, John Barlow, Michael Hartman, Michelle Bergmann |
+| Marketing | Brothers and Sisters Marketing, Images USA, Situation Interactive, TMG - The Marketing Group, Walker International Communications Group |
+| Original Casting | Harriet Bass |
+| Producer | Bunting Management Group, Fran Kirmser, Georgia Frontiere, Gordon Davidson, Jack Viertel, Jeffrey Richards, Jerry Frankel, Jujamcyn Theaters, Lauren Doll, Margo Lion, Open Pictures, Steven Greil, Tamara Tunie, The AW Group, Townsend Teague, Wendell Pierce, Wonder City, Inc. |
 | advertising | Inc. Spotco |
 | casting | StanczykCherpakov Casting |
 | casting (original) | Harriet Bass |
@@ -412,6 +553,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Narda Alcorn |
+| Stage Manager | Marion Friedman |
 | production manager | Aurora Productions |
 | production stage manager | Narda Alcorn |
 | stage manager | Marion Friedman |
@@ -424,6 +568,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dramaturg | Todd Kreidler |
+| First Produced in April 2005 in New Haven, CT | Yale Repertory Theatre |
+| Music Arrangement | Dan Moses Schreier |
+| Music Composition | Dan Moses Schreier |
+| Playwright | August Wilson |
+| Production Photographer | Carol Rosegg |
+| Technical Supervisor | Aurora Productions |
+| Vocal Coach | Erin Annarella |
 | dramaturg | Todd Kreidler |
 | playwright | August Wilson |
 | production photographer | Carol Rosegg |
@@ -471,13 +623,9 @@ A complication arises when Harmond discovers that the house at 1839 Wylie, slate
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

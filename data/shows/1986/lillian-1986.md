@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-01-11"
   opening: "1986-01-16"
   closing: "1986-02-23"
 counts:
-  previews: null
+  previews: 5
   performances: 45
   intermissions: 0
 runtime_minutes: null
@@ -73,10 +73,22 @@ people:
       role: "composer (incidental music)"
       name: "David Gooding"
       person_id: "21782"
+    - department: "music"
+      role: "Incidental Music"
+      name: "David Gooding"
+      person_id: "21782"
     - department: "direction"
       role: "director"
       name: "Robert Whitehead"
       person_id: "94992"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Josephine Abady"
+      person_id: "60127"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
@@ -93,6 +105,26 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Gooding"
+      person_id: "21782"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ann Shanks"
@@ -100,6 +132,21 @@ people:
     - role: "producer (co-producer)"
       name: "Bob Shanks"
       person_id: "12145"
+    - role: "Producer"
+      name: "Ann Shanks"
+      person_id: "5416"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "Ronald S Lee"
+      person_id: "95807"
+    - role: "Co - Producer"
+      name: "Bob Shanks"
+      person_id: "12145"
+    - role: "Co - Producer"
+      name: "Kenneth Feld"
+      person_id: "pbp-kennethfeld"
   crew:
     - role: "stage manager"
       name: "David Malvin"
@@ -107,6 +154,12 @@ people:
     - role: "production stage manager"
       name: "Dianne Trulock"
       person_id: "23429"
+    - role: "Production Stage Manager"
+      name: "Dianne Trulock"
+      person_id: "23429"
+    - role: "Stage Manager"
+      name: "David Malvin"
+      person_id: "22026"
   orchestra: []
   replacements: []
 box_office:
@@ -176,7 +229,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -205,7 +257,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1986-01-16 |
-| Previewed from | — |
+| Previewed from | 1986-01-11 |
+| Previews | 5 |
 | Closed | 1986-02-23 |
 | Performances | 45 |
 | Intermissions | 0 |
@@ -233,22 +286,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | David Gooding |
 | composer (incidental music) | David Gooding |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Josephine Abady |
+| Director | Robert Whitehead |
 | director | Robert Whitehead |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Ben Edwards |
+| Sound Design | David Gooding |
+| Wig Design | Paul Huntley |
 | costume designer | Jane Greenwood |
 | lighting designer | Thomas Skelton |
 | scenic designer | Ben Edwards |
@@ -258,6 +323,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Norman Weiner |
+| Co - Producer | Bob Shanks, Kenneth Feld |
+| General Manager | Alan Wasser, Douglas C Baker |
+| General Press Representative | David Powers |
+| Producer | Ann Shanks, Ronald S Lee, The John F. Kennedy Center for the Performing Arts |
 | advertising | Norman Weiner |
 | assistant to the general managers | Beth Riedmann |
 | general manager | Alan C Wasser |
@@ -269,6 +339,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Dianne Trulock |
+| Stage Manager | David Malvin |
 | production stage manager | Dianne Trulock |
 | stage manager | David Malvin |
 
@@ -280,6 +352,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional material from "Profile: Lillian Hellman" through courtesy of | KERA-TV |
+| Based on the autobiographical works of | Lillian Hellman |
+| First performed on October 11, 1985 | Cleveland Play House |
+| Photographer | Joan Marcus |
+| Writer | William Luce |
 | playwright | William Luce |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -315,7 +392,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

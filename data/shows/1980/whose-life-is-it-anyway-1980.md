@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-02-11"
   opening: "1980-02-24"
   closing: "1980-05-18"
 counts:
-  previews: null
+  previews: 9
   performances: 96
   intermissions: 0
 runtime_minutes: null
@@ -135,12 +135,71 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Judge Wyler"
+      performer: "James Higgins"
+      person_id: "pbp-jameshiggins"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Margaret Hill; Mrs. Boyle; Nurse Anderson"
+      performer: "Catherine Gaffigan"
+      person_id: "15373"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Paul Jacobs; Dr. Robert Barr; Peter Kershaw"
+      performer: "Eric Booth"
+      person_id: "31118"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. David Scott"
+      performer: "Edmond Genest"
+      person_id: "27253"
+      covers: null
+      start: null
+      end: null
+    - character: "John"
+      performer: "David Harris"
+      person_id: "21819"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Michael Emerson"
+      performer: "James Higgins"
+      person_id: "pbp-jameshiggins"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Paul Jacobs"
+      performer: "Joseph McCaren"
+      person_id: "59830"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Michael Emerson; Judge Wyler"
+      performer: "John Straub"
+      person_id: "58619"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Jo Sadler"
+      performer: "Dianne Trulock"
+      person_id: "23429"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Lindsay Hogg"
+      person_id: "78903"
+    - department: "direction"
+      role: "Director"
       name: "Michael Lindsay Hogg"
       person_id: "78903"
     - department: "design"
@@ -159,6 +218,22 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alan Tagg"
+      person_id: "1944"
+    - department: "design"
+      role: "Costume Design"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Design"
+      name: "John D Quaglia"
+      person_id: "57215"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -166,6 +241,15 @@ people:
     - role: "producer (by arrangement with)"
       name: "Mermaid Theatre Trust"
       person_id: "78278"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Ray Cooney"
+      person_id: "91493"
   crew:
     - role: "stage manager"
       name: "Cathy B Blaser"
@@ -176,6 +260,15 @@ people:
     - role: "production stage manager"
       name: "Martin Herzer"
       person_id: "75273"
+    - role: "Production Stage Manager"
+      name: "Martin Herzer"
+      person_id: "75273"
+    - role: "Stage Manager"
+      name: "Cathy B Blaser"
+      person_id: "15512"
+    - role: "Assistant Stage Manager"
+      name: "Dianne Trulock"
+      person_id: "23429"
   orchestra: []
   replacements: []
 box_office:
@@ -207,11 +300,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -251,7 +341,8 @@ Whose Life is it Anyway? a novel adaptation by David Benedictus
 | Field | Value |
 | --- | --- |
 | Opened | 1980-02-24 |
-| Previewed from | — |
+| Previewed from | 1980-02-11 |
+| Previews | 9 |
 | Closed | 1980-05-18 |
 | Performances | 96 |
 | Intermissions | 0 |
@@ -275,6 +366,7 @@ No pre-Broadway engagement recorded.
 | Dr. Robert Barr | Joseph McCaren |
 | John | David Harris |
 | John | Northern J Calloway |
+| Judge Wyler | James Higgins |
 | Margaret Hill | Susan Kellermann |
 | Mary Jo Sadler | Suzanna Hay |
 | Mary Jo Sadler | Dianne Trulock |
@@ -287,7 +379,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. David Scott | Edmond Genest | Understudy/Swing |
+| Dr. Michael Emerson | James Higgins | Understudy/Swing |
+| Dr. Michael Emerson; Judge Wyler | John Straub | Understudy/Swing |
+| Dr. Paul Jacobs | Joseph McCaren | Understudy/Swing |
+| Dr. Paul Jacobs; Dr. Robert Barr; Peter Kershaw | Eric Booth | Understudy/Swing |
+| John | David Harris | Understudy/Swing |
+| Margaret Hill; Mrs. Boyle; Nurse Anderson | Catherine Gaffigan | Understudy/Swing |
+| Mary Jo Sadler | Dianne Trulock | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -297,12 +402,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Lindsay Hogg |
 | director | Michael Lindsay Hogg |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Pearl Somner |
+| Hair Design | John D Quaglia |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Alan Tagg |
 | costume designer | Pearl Somner |
 | hair designer | John Quaglia |
 | lighting designer | Tharon Musser |
@@ -312,6 +422,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Max Allentuck |
+| General Manager | Jose Véga |
+| Press Representative | Bill Evans, Howard Atlee, Jim Baldassare, Leslie Anderson |
+| Producer | Emanuel Azenberg, James M Nederlander, Ray Cooney |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Barry Moss |
 | company manager | Max Allentuck |
@@ -324,6 +440,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Dianne Trulock |
+| Production Stage Manager | Martin Herzer |
+| Stage Manager | Cathy B Blaser |
 | assistant stage manager | Dianne Trulock |
 | production stage manager | Martin Herzer |
 | stage manager | Cathy B Blaser |
@@ -336,6 +455,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Cover Art | Frank Verlizzo |
+| Photographer | Martha Swope |
+| Produced by Arrangement with | Mermaid Theatre Trust |
+| Technical Supervisor | Arthur P Siccardi |
+| Writer | Brian Clark |
 | playwright | Brian Clark |
 | production photographer | Martha Swope |
 | technical supervisor | Arthur Siccardi |
@@ -359,8 +483,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -368,7 +490,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

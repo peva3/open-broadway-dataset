@@ -219,6 +219,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Flora Grantley"
+      performer: "Jane Archer"
+      person_id: "52462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Tyers"
+      person_id: "90522"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,8 +241,16 @@ people:
       role: "musical director"
       name: "Macklin Morrow"
       person_id: "71210"
+    - department: "music"
+      role: "Musical Director"
+      name: "Macklin Morrow"
+      person_id: "71210"
     - department: "direction"
       role: "director (staging)"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - department: "direction"
+      role: "Staging"
       name: "Marc Connelly"
       person_id: "71990"
     - department: "design"
@@ -239,10 +261,21 @@ people:
       role: "scenic designer"
       name: "Robert Barnhart"
       person_id: "93741"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Barnhart"
+      person_id: "93741"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
   producers:
     - role: "producer (in association with)"
       name: "Bela Blau"
       person_id: "9015"
+    - role: "Producer"
+      name: "Marc Connelly"
+      person_id: "71990"
   crew: []
   orchestra: []
   replacements: []
@@ -308,6 +341,7 @@ sources:
 | --- | --- |
 | Opened | 1938-05-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1938-07-16 |
 | Performances | 55 |
 | Intermissions | 0 |
@@ -338,10 +372,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | James F Burrell |
 | Ensemble | John Tyers |
 | Ensemble | Margaret Stewart |
+| Ensemble | John Tyers |
 | Ensemble | Robert Arnold |
 | Ensemble | Robert Rounseville |
 | Ensemble | Ronnie Raymond |
 | Ensemble | Sanders Draper |
+| Ensemble; Flora Grantley | Jane Archer |
 | Flora Grantley | Jane Archer |
 | George | Robert Chisholm |
 | Julian Bromley | Winston O'Keefe |
@@ -357,22 +393,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Macklin Morrow |
 | musical director | Macklin Morrow |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Marc Connelly |
 | director (staging) | Marc Connelly |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Scenic Design | Robert Barnhart |
 | costume designer | Raoul Pène+Du+Bois |
 | scenic designer | Robert Barnhart |
 
@@ -380,6 +424,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Marc Connelly |
 | producer (in association with) | Bela Blau |
 
 ## Stage Crew
@@ -394,6 +439,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Eleanor Farjeon, Herbert Farjeon |
+| Consultant on Victorian Decor | Allen Saalburg |
+| Dances Staged | Leslie French |
+| Lyrics | Eleanor Farjeon, Herbert Farjeon |
+| Produced in Association with | Bela Blau |
 | bookwriter | Eleanor Farjeon |
 
 ## Box Office

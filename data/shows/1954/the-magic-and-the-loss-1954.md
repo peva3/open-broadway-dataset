@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1954-04-09"
       end: "1954-05-01"
@@ -80,6 +80,10 @@ people:
       role: "director"
       name: "Michael Gordon"
       person_id: "78712"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Gordon"
+      person_id: "78712"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -88,12 +92,33 @@ people:
       role: "lighting designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jocelyn"
+      person_id: "pbp-jocelyn"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
       person_id: "2633"
+    - role: "Producer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
   crew:
     - role: "stage manager"
+      name: "John Barry Ryan"
+      person_id: "56855"
+    - role: "Stage Manager"
       name: "John Barry Ryan"
       person_id: "56855"
   orchestra: []
@@ -151,7 +176,7 @@ sources:
 
 # The Magic and The Loss
 
-*Original play · opened 09 April 1954 at the Booth Theatre (Broadway), New York*
+*Original play · opened 09 April 1954 at the Booth Theatre, New York*
 
 ## Run
 
@@ -159,11 +184,12 @@ sources:
 | --- | --- |
 | Opened | 1954-04-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-05-01 |
 | Performances | 27 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -187,6 +213,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -195,12 +225,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Gordon |
 | director | Michael Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jocelyn |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Ralph Alswang |
 
@@ -208,6 +242,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Philip Adler |
+| Press Representative | Ben Washer, Frank Goodman |
+| Producer | Alexander H Cohen, Ralph Alswang |
 | general manager | Philip Adler |
 | press representative | Ben Washer |
 | producer | Alexander H Cohen |
@@ -216,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | John Barry Ryan |
 | stage manager | John Barry Ryan |
 
 ## Orchestra
@@ -226,6 +264,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Julian Funt |
 | assistant to mr. alswang | Carol Steiner |
 | playwright | Julian Funt |
 | production assistant | Mary Ellen Hecht |

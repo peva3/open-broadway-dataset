@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-01-10"
   opening: "1981-01-21"
   closing: "1981-03-08"
 counts:
-  previews: null
+  previews: 12
   performances: 54
   intermissions: 1
 runtime_minutes: null
@@ -86,7 +86,47 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Alan"
+      performer: "Alan Brasington"
+      person_id: "1770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catherine"
+      performer: "Catherine Cox"
+      person_id: "15349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pauletta"
+      performer: "Pauletta Pearson"
+      person_id: "88200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael"
+      performer: "Michael Rupert"
+      person_id: "79135"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Catherine; Patti; Pauletta"
+      performer: "Maureen McNamara"
+      person_id: "77076"
+      covers: null
+      start: null
+      end: null
+    - character: "Alan; Larry; Michael"
+      performer: "Weyman Thompson"
+      person_id: "109780"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -98,12 +138,32 @@ people:
       role: "orchestrations/vocal arrangements"
       name: "\"i\" Don Jones"
       person_id: "24000"
+    - department: "music"
+      role: "Musical Director"
+      name: "Don Jones"
+      person_id: "23999"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Jones"
+      person_id: "23999"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Don Jones"
+      person_id: "23999"
     - department: "direction"
       role: "director"
       name: "John Driver"
       person_id: "57315"
     - department: "direction"
       role: "choreographer"
+      name: "Lynne Taylor Corbett"
+      person_id: "70519"
+    - department: "direction"
+      role: "Director"
+      name: "John Driver"
+      person_id: "57315"
+    - department: "direction"
+      role: "Choreographer"
       name: "Lynne Taylor Corbett"
       person_id: "70519"
     - department: "design"
@@ -114,11 +174,26 @@ people:
       role: "lighting designer"
       name: "Marc B Weiss"
       person_id: "71979"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frank J Boros"
+      person_id: "35593"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank J Boros"
+      person_id: "35593"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Arthur Shafman"
+      person_id: "7294"
+    - role: "Producer"
       name: "Arthur Shafman"
       person_id: "7294"
   crew:
@@ -128,8 +203,18 @@ people:
     - role: "production stage manager"
       name: "Kitzi Becker"
       person_id: "64061"
+    - role: "Production Stage Manager"
+      name: "Kitzi Becker"
+      person_id: "64061"
+    - role: "Stage Manager"
+      name: "John Handy"
+      person_id: "57653"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Maureen McNamara"
+      person_id: "77076"
+      character: "Dee"
 box_office:
   source: null
   first_week: null
@@ -174,12 +259,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -207,7 +289,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1981-01-21 |
-| Previewed from | — |
+| Previewed from | 1981-01-10 |
+| Previews | 12 |
 | Closed | 1981-03-08 |
 | Performances | 54 |
 | Intermissions | 1 |
@@ -224,9 +307,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alan | Weyman Thompson |
+| Alan | Alan Brasington |
+| Catherine | Catherine Cox |
 | Catherine | Maureen McNamara |
 | Larry | Larry Riley |
+| Michael | Michael Rupert |
 | Patti | Patti Perkins |
+| Pauletta | Pauletta Pearson |
 | Performer | Catherine Cox |
 | Performer | Alan Brasington |
 | Performer | Michael Rupert |
@@ -236,12 +323,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alan; Larry; Michael | Weyman Thompson | Understudy/Swing |
+| Catherine; Patti; Pauletta | Maureen McNamara | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dee | Maureen McNamara | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Don Jones |
+| Musical Director | Don Jones |
+| Vocal Arrangements | Don Jones |
 | orchestrations/vocal arrangements | "i" Don Jones |
 | orchestrator | Don Jones |
 
@@ -249,6 +348,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Lynne Taylor Corbett |
+| Director | John Driver |
 | choreographer | Lynne Taylor Corbett |
 | director | John Driver |
 
@@ -256,6 +357,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank J Boros |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | Frank J Boros |
 | costume designer | Frank J Boros |
 | lighting designer | Marc B Weiss |
 
@@ -263,6 +367,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Betty Valdes, Interart, Michael DeLuise |
+| Casting | James Kramer and Associates |
+| General Manager | Sherman Gross |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | Arthur Shafman |
 | advertising | Betty Valdes |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Sherman Gross |
@@ -274,6 +383,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Kitzi Becker |
+| Stage Manager | John Handy |
 | production stage manager | Kitzi Becker |
 | stage manager | John Handy |
 
@@ -285,6 +396,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Come Live With Me and Be My Love" quoted by Shakespeare in "Twelfth Night" by | Christopher Marlowe |
+| Conception | Lance Mulcahy |
+| Dance Captain | Weyman Thompson |
+| Lyrics are from the plays and poems by or attributed to | William Shakespeare |
+| Music | Lance Mulcahy |
+| Originally Produced at | Colonnades Theatre Lab |
+| Photographer | Stephanie Saia |
 | dance captain | Weyman Thompson |
 | production photographer | Stephanie Saia |
 | theatre owner / operator | The Shubert Organization |
@@ -313,15 +431,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -164,6 +164,10 @@ people:
       role: "director"
       name: "Don Appell"
       person_id: "23902"
+    - department: "direction"
+      role: "Director"
+      name: "Don Appell"
+      person_id: "23902"
     - department: "design"
       role: "scenic designer"
       name: "Carl Kent"
@@ -172,8 +176,22 @@ people:
       role: "lighting designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Carl Kent"
+      person_id: "14318"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "Joseph Dicks"
+      person_id: "59541"
+    - role: "Producer"
+      name: "Andrew Billings"
+      person_id: "pbp-andrewbillings"
+    - role: "Producer"
       name: "Joseph Dicks"
       person_id: "59541"
   crew: []
@@ -241,6 +259,7 @@ sources:
 | --- | --- |
 | Opened | 1944-05-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-06-10 |
 | Performances | 22 |
 | Intermissions | 0 |
@@ -281,6 +300,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -289,12 +312,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Don Appell |
 | director | Don Appell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Carl Kent |
 | lighting designer | Frederick Fox |
 | scenic designer | Carl Kent |
 
@@ -302,6 +328,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Andrew Billings, Joseph Dicks |
 | producer | Joseph Dicks |
 
 ## Stage Crew
@@ -316,6 +343,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Gerard M Murray |
 | playwright | Gerard M Murray |
 
 ## Box Office

@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-10-11"
   opening: "1995-10-19"
   closing: "1996-01-28"
 counts:
-  previews: null
+  previews: 11
   performances: 116
   intermissions: 1
 runtime_minutes: null
@@ -311,7 +311,244 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble"
+      performer: "John Bantay"
+      person_id: "56834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Desta Barbieri"
+      person_id: "23190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Judge"
+      performer: "Bill Bateman"
+      person_id: "11036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kimberly Bellmann"
+      person_id: "63840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bruce Blanchard"
+      person_id: "13129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stephen Bourneuf"
+      person_id: "101208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Stanley"
+      performer: "Julian Brightman"
+      person_id: "61057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kevin M Burrows"
+      person_id: "63666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Holly Ireland"
+      person_id: "pbp-hollyireland"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Simone Gee"
+      person_id: "100316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jason Gillman"
+      person_id: "53123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Milica Govich"
+      person_id: "79950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mrs. Rose"
+      performer: "Elizabeth Green"
+      person_id: "29585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jennifer Joan Joy"
+      person_id: "54549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Clerk; Ensemble"
+      performer: "Halden Michaels"
+      person_id: "42954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Horse"
+      performer: "Sharon Moore"
+      person_id: "99539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Quinn"
+      person_id: "pbp-michaelquinn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Setrakian"
+      person_id: "76247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Clarence M Sheridan"
+      person_id: "18636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Matthew A. Sipress"
+      person_id: "pbp-matthewasipress"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Horse"
+      performer: "Michele Tibbitts"
+      person_id: "79399"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing Dancer"
+      performer: "Kevin M Burrows"
+      person_id: "63666"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing Dancer"
+      performer: "Jennifer Joan Joy"
+      person_id: "54549"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing Dancer"
+      performer: "John Salvatore"
+      person_id: "58496"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing Dancer; Stanley"
+      performer: "Matthew A. Sipress"
+      person_id: "pbp-matthewasipress"
+      covers: null
+      start: null
+      end: null
+    - character: "Barnaby Tucker"
+      performer: "Julian Brightman"
+      person_id: "61057"
+      covers: null
+      start: null
+      end: null
+    - character: "Minnie Fay"
+      performer: "Christine DeVito"
+      person_id: "17912"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Rose"
+      performer: "Milica Govich"
+      person_id: "79950"
+      covers: null
+      start: null
+      end: null
+    - character: "Ernestina"
+      performer: "Elizabeth Green"
+      person_id: "29585"
+      covers: null
+      start: null
+      end: null
+    - character: "Ambrose Kemper"
+      performer: "Dan LoBuono"
+      person_id: "20687"
+      covers: null
+      start: null
+      end: null
+    - character: "Cornelius Hackl"
+      performer: "Jim Madden"
+      person_id: "55509"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge"
+      performer: "Halden Michaels"
+      person_id: "42954"
+      covers: null
+      start: null
+      end: null
+    - character: "Horace Vandergelder"
+      performer: "Steve Pudenz"
+      person_id: "101570"
+      covers: null
+      start: null
+      end: null
+    - character: "Irene Molloy"
+      performer: "Mary Setrakian"
+      person_id: "76247"
+      covers: null
+      start: null
+      end: null
+    - character: "Court Clerk; Rudolph"
+      performer: "Roger Preston Smith"
+      person_id: "95447"
+      covers: null
+      start: null
+      end: null
+    - character: "Ermengarde"
+      performer: "Michele Tibbitts"
+      person_id: "79399"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -339,6 +576,26 @@ people:
       role: "musical supervisor"
       name: "Tim Stella"
       person_id: "105001"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jack Everly"
+      person_id: "50231"
+    - department: "music"
+      role: "Conductor"
+      name: "Jack Everly"
+      person_id: "50231"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Richard Riskin"
+      person_id: "93088"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Tim Stella"
+      person_id: "105001"
     - department: "direction"
       role: "choreographer"
       name: "Lee Roy Reams"
@@ -347,6 +604,26 @@ people:
       role: "assistant to the choreographer"
       name: "Matthew Sipress"
       person_id: "76774"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Roy Reams"
+      person_id: "65718"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lee Roy Reams"
+      person_id: "65718"
+    - department: "direction"
+      role: "Original Production Directed and Choreographed by"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Bill Bateman"
+      person_id: "11036"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Bill Bateman"
+      person_id: "11036"
     - department: "design"
       role: "assistant costume designer"
       name: "Gregory Gale"
@@ -367,8 +644,64 @@ people:
       role: "sound designer"
       name: "Peter J Fitzgerald"
       person_id: "89241"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jonathan Bixby"
+      person_id: "59098"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Miss Channing's Wigs"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Kevin Maybee"
+      person_id: "63675"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Gregory Gale"
+      person_id: "41967"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Richard Dunning"
+      person_id: "92677"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Laura Manteuffel"
+      person_id: "64964"
   producers:
     - role: "producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "Producer"
+      name: "Magic Promotions and Theatricals"
+      person_id: "pbp-magicpromotionsandtheatricals"
+    - role: "Producer"
+      name: "PACE Theatrical Group, Inc."
+      person_id: "pbp-pacetheatricalgroupinc"
+    - role: "Producer"
       name: "Jon B Platt"
       person_id: "59009"
   crew:
@@ -378,6 +711,15 @@ people:
     - role: "production stage manager"
       name: "Thomas P Carr"
       person_id: "104687"
+    - role: "Production Stage Manager"
+      name: "Thomas P Carr"
+      person_id: "104687"
+    - role: "Stage Manager"
+      name: "Jim Semmelman"
+      person_id: "55554"
+    - role: "Assistant Stage Manager"
+      name: "John Salvatore"
+      person_id: "58496"
   orchestra:
     - instrument: "violin"
       performer: "Carlos Villa"
@@ -418,6 +760,78 @@ people:
     - instrument: "guitar"
       performer: "Steve Bargonetti"
       person_id: "101475"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Richard Riskin"
+      person_id: "93088"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jeff Ganz"
+      person_id: "54174"
+      chair: null
+    - instrument: "Cello"
+      performer: "Ellen Westerman"
+      person_id: "30024"
+      chair: null
+    - instrument: "Cello"
+      performer: "Daniel D Miller"
+      person_id: "20890"
+      chair: null
+    - instrument: "Drums"
+      performer: "Joseph DeLuca"
+      person_id: "59534"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Steve Bargonetti"
+      person_id: "101475"
+      chair: null
+    - instrument: "Harp"
+      performer: "Lise Nadeau"
+      person_id: "68076"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Ian Finkel"
+      person_id: "47913"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jack Schatz"
+      person_id: "50633"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dale Kirkland"
+      person_id: "20526"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Larry Pyatt"
+      person_id: "pbp-larrypyatt"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jeff Parke"
+      person_id: "pbp-jeffparke"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "David Rogers"
+      person_id: "22205"
+      chair: null
+    - instrument: "Violin"
+      performer: "Robert Lawrence"
+      person_id: "94397"
+      chair: null
+    - instrument: "Violin"
+      performer: "Elizabeth Chang"
+      person_id: "pbp-elizabethchang"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ann Labin"
+      person_id: "5321"
+      chair: null
+    - instrument: "Violin"
+      performer: "Carlos Villa"
+      person_id: "14540"
+      chair: null
+    - instrument: "Violin"
+      performer: "Claudia Hafer Tondi"
+      person_id: "18840"
       chair: null
   replacements: []
 box_office:
@@ -543,11 +957,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -585,7 +996,8 @@ Hello, Dolly! debuted at the Fisher Theater in Detroit on November 18, 1963, dir
 | Field | Value |
 | --- | --- |
 | Opened | 1995-10-19 |
-| Previewed from | — |
+| Previewed from | 1995-10-11 |
+| Previews | 11 |
 | Closed | 1996-01-28 |
 | Performances | 116 |
 | Intermissions | 1 |
@@ -604,17 +1016,33 @@ No pre-Broadway engagement recorded.
 | Ambrose Kemper | James Darrah |
 | Barnaby Tucker | Cory English |
 | Cornelius Hackl | Michael DeVries |
+| Court Clerk; Ensemble | Halden Michaels |
+| Ensemble | Simone Gee |
+| Ensemble | Stephen Bourneuf |
 | Ensemble | Bill Bateman |
+| Ensemble | Bruce Blanchard |
+| Ensemble | Clarence M Sheridan |
 | Ensemble | Dan LoBuono |
+| Ensemble | Desta Barbieri |
 | Ensemble | Donald Ives |
 | Ensemble | Elizabeth Green |
+| Ensemble | Jason Gillman |
+| Ensemble | Jennifer Joan Joy |
 | Ensemble | Jim Madden |
+| Ensemble | John Bantay |
+| Ensemble | Kevin M Burrows |
+| Ensemble | Kimberly Bellmann |
 | Ensemble | Ashley Stover |
+| Ensemble | Mary Setrakian |
 | Ensemble | "iii" Michael Quinn |
+| Ensemble | Milica Govich |
 | Ensemble | Mitch Rosengarten |
 | Ensemble | Randy Slovacek |
 | Ensemble | Robert Randle |
 | Ensemble | Roger Preston Smith |
+| Ensemble | Holly Ireland |
+| Ensemble | Matthew A. Sipress |
+| Ensemble | Michael Quinn |
 | Ensemble/Other Roles | Simone Gee |
 | Ensemble/Other Roles | Stephen Bourneuf |
 | Ensemble/Other Roles | Bruce Blanchard |
@@ -628,6 +1056,11 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Kimberly Bellmann |
 | Ensemble/Other Roles | Mary Setrakian |
 | Ensemble/Other Roles | Milica Govich |
+| Ensemble; Horse | Michele Tibbitts |
+| Ensemble; Horse | Sharon Moore |
+| Ensemble; Judge | Bill Bateman |
+| Ensemble; Mrs. Rose | Elizabeth Green |
+| Ensemble; Stanley | Julian Brightman |
 | Ermengarde | Christine DeVito |
 | Ernestina | Monica M Wemitt |
 | Horace Vandergelder | Jay Garner |
@@ -646,12 +1079,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ambrose Kemper | Dan LoBuono | Understudy/Swing |
+| Barnaby Tucker | Julian Brightman | Understudy/Swing |
+| Cornelius Hackl | Jim Madden | Understudy/Swing |
+| Court Clerk; Rudolph | Roger Preston Smith | Understudy/Swing |
+| Ermengarde | Michele Tibbitts | Understudy/Swing |
+| Ernestina | Elizabeth Green | Understudy/Swing |
+| Horace Vandergelder | Steve Pudenz | Understudy/Swing |
+| Irene Molloy | Mary Setrakian | Understudy/Swing |
+| Judge | Halden Michaels | Understudy/Swing |
+| Minnie Fay | Christine DeVito | Understudy/Swing |
+| Mrs. Rose | Milica Govich | Understudy/Swing |
+| Swing Dancer | Jennifer Joan Joy | Understudy/Swing |
+| Swing Dancer | John Salvatore | Understudy/Swing |
+| Swing Dancer | Kevin M Burrows | Understudy/Swing |
+| Swing Dancer; Stanley | Matthew A. Sipress | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Richard Riskin |
+| Conductor | Jack Everly |
+| Musical Director | Jack Everly |
+| Musical Supervisor | Tim Stella |
+| Orchestrations | Philip J Lang |
 | composer/lyricist (additional) | Charles Strouse |
 | conductor | Jack Everly |
 | dance music arranger | Peter Howard |
@@ -663,6 +1121,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Bill Bateman |
+| Associate Director | Bill Bateman |
+| Choreographer | Lee Roy Reams |
+| Director | Lee Roy Reams |
+| Original Production Directed and Choreographed by | Gower Champion |
 | assistant to the choreographer | Matthew Sipress |
 | choreographer | Lee Roy Reams |
 
@@ -670,6 +1133,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Benjamin Pearcy, Laura Manteuffel |
+| Associate Costume Design | Gregory Gale |
+| Associate Lighting Design | Jason Kantrowitz |
+| Associate Sound Design | Richard Dunning |
+| Costume Design | Jonathan Bixby |
+| Hair and Wig Design | Kevin Maybee |
+| Lighting Design | Ken Billington |
+| Miss Channing's Wigs | Paul Huntley |
+| Scenic Design | Oliver Smith |
+| Sound Design | Peter Fitzgerald |
 | assistant costume designer | Gregory Gale |
 | costume designer | Jonathan Bixby |
 | hair and wig designer | Kevin Maybee |
@@ -680,6 +1153,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Assistant Company Manager | John Salvatore |
+| Casting | Mark Reiner |
+| Company Manager | Brig Berney |
+| General Manager | Niko Companies, Ltd. |
+| Marketing Consultant | McCabes |
+| Press Representative | Aperture Public Relations, Dennis Crowley |
+| Producer | Jon B Platt, Magic Promotions and Theatricals, Manny Kladitis, PACE Theatrical Group, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | John Salvatore |
 | casting | Mark Reiner |
@@ -692,6 +1173,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Salvatore |
+| Production Stage Manager | Thomas P Carr |
+| Stage Manager | Jim Semmelman |
 | production stage manager | Thomas P Carr |
 | stage manager | Jim Semmelman |
 
@@ -699,6 +1183,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Jeff Ganz |
+| Cello | Daniel D Miller, Ellen Westerman |
+| Drums | Joseph DeLuca |
+| Guitar | Steve Bargonetti |
+| Harp | Lise Nadeau |
+| Keyboard | Richard Riskin |
+| Percussion | Ian Finkel |
+| Trombone | Dale Kirkland, Jack Schatz |
+| Trumpet | David Rogers, Jeff Parke, Larry Pyatt |
+| Violin | Ann Labin, Carlos Villa, Claudia Hafer Tondi, Elizabeth Chang, Robert Lawrence |
 | bass | Jeff Ganz |
 | cello | Ellen Westerman |
 | drums | Joseph DeLuca |
@@ -714,6 +1208,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Supervisor | Miguel Lopez-Castillo |
+| Based on the play <i>The Matchmaker</i> | Thornton Wilder |
+| Book | Michael Stewart |
+| Dance Arrangements | Peter Howard |
+| Dance Captain | Bill Bateman |
+| Lyrics | Jerry Herman |
+| Music | Jerry Herman |
+| Musical Coordinator | William Meade |
+| Photographer | Joan Marcus |
+| Production Supervisor | Jerry Herman |
+| Reed | Bill Meade, Frank Santigata, Lawrence Feldman, Robert Keller |
+| Scenic Supervision | Rosaria Sinisi |
 | assistant to mr. billington | Benjamin Pearcy |
 | bookwriter | Michael Stewart |
 | dance captain | Bill Bateman |
@@ -760,12 +1266,8 @@ Sources: Tams-Witmark Guide to Musical Theatre Masterworks Broadway
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

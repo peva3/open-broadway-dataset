@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1952-10-02"
       end: "1953-05-30"
@@ -72,19 +72,66 @@ people:
       start: null
       end: null
       note: null
+    - character: "Solo Performer; Sybil; The Son; The Star's Friend"
+      performer: "Beatrice Lillie"
+      person_id: "8829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solo Performer; The Father"
+      performer: "Reginald Gardiner"
+      person_id: "92040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Barrowdale; The Star"
+      performer: "Xenia Bank"
+      person_id: "112187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Mason; The Maid"
+      performer: "Florence Bray"
+      person_id: "33948"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer of \"Three Little Fishies\""
+      name: "Saxie Dowell"
+      person_id: "pbp-saxiedowell"
+    - department: "music"
+      role: "Composer of \"Zither\""
+      name: "Bud McCreery"
+      person_id: "pbp-budmccreery"
     - department: "direction"
       role: "director"
       name: "Edward Duryea Dowling"
       person_id: "27831"
+    - department: "direction"
+      role: "Director"
+      name: "Edward D Dowling"
+      person_id: "27799"
     - department: "design"
       role: "scenic designer"
       name: "Rolf Gerard"
       person_id: "95537"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rolf Gerard"
+      person_id: "95537"
+  producers:
+    - role: "Producer"
+      name: "Edward D Dowling"
+      person_id: "27799"
   crew:
     - role: "assistant stage manager"
       name: "John Philip"
@@ -92,6 +139,15 @@ people:
     - role: "production stage manager"
       name: "Milton Stern"
       person_id: "80149"
+    - role: "Production Stage Manager"
+      name: "Milton Stern"
+      person_id: "80149"
+    - role: "Assistant Stage Manager"
+      name: "Ellen Blume"
+      person_id: "pbp-ellenblume"
+    - role: "Assistant Stage Manager"
+      name: "John Philip"
+      person_id: "58337"
   orchestra: []
   replacements: []
 box_office:
@@ -147,7 +203,7 @@ sources:
 
 # An Evening With Beatrice Lillie
 
-*Original production · opened 02 October 1952 at the Booth Theatre (Broadway), New York*
+*Original production · opened 02 October 1952 at the Booth Theatre, New York*
 
 ## Run
 
@@ -155,11 +211,12 @@ sources:
 | --- | --- |
 | Opened | 1952-10-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-05-30 |
 | Performances | 276 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -171,8 +228,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Mrs. Barrowdale | Xenia Bank |
+| Mrs. Barrowdale; The Star | Xenia Bank |
+| Mrs. Mason; The Maid | Florence Bray |
 | Pianists | Eadie and Rack |
 | Singer | John Philip |
+| Solo Performer; Sybil; The Son; The Star's Friend | Beatrice Lillie |
+| Solo Performer; The Father | Reginald Gardiner |
 | The Father | Reginald Gardiner |
 | The Maid | Florence Bray |
 | The Star's Friend | Beatrice Lillie |
@@ -183,26 +244,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer of "Three Little Fishies" | Saxie Dowell |
+| Composer of "Zither" | Bud McCreery |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Edward D Dowling |
 | director | Edward Duryea Dowling |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Rolf Gerard |
 | scenic designer | Rolf Gerard |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Louis Epstein |
+| Press | Irvin Dorfman |
+| Press Representative | Nat N Dorfman |
+| Producer | Edward D Dowling |
 | company manager | Louis Epstein |
 | press representative | Nat Dorfman |
 
@@ -210,6 +284,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ellen Blume, John Philip |
+| Production Stage Manager | Milton Stern |
 | assistant stage manager | John Philip |
 | production stage manager | Milton Stern |
 
@@ -221,6 +297,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Assistant | Ruth Gilbert |
+| Technical Supervisor | Paul C McGuire |
 | production assistant | Ruth Gilbert |
 | technical supervisor | Paul C McGuire |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

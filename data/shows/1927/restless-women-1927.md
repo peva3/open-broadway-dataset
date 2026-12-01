@@ -101,10 +101,17 @@ people:
       role: "director"
       name: "Warren F Lawrence"
       person_id: "109499"
+    - department: "direction"
+      role: "Director"
+      name: "Warren F Lawrence"
+      person_id: "109499"
   producers:
     - role: "producer"
       name: "Anna Held Jr."
       person_id: "5569"
+    - role: "Producer"
+      name: "Liane Carrera"
+      person_id: "67124"
   crew: []
   orchestra: []
   replacements: []
@@ -171,6 +178,7 @@ sources:
 | --- | --- |
 | Opened | 1927-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -202,6 +210,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,6 +222,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Warren F Lawrence |
 | director | Warren F Lawrence |
 
 ## Design
@@ -220,6 +233,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Liane Carrera |
 | producer | Anna Held Jr. |
 
 ## Stage Crew
@@ -234,6 +248,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sydney Stone |
 | playwright | Sydney Stone |
 
 ## Box Office

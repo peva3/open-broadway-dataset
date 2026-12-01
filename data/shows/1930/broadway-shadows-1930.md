@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-03-31"
-  closing: null
+  closing: "1930-04-01"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Belmont Theatre"
       city: "New York"
       start: "1930-03-31"
-      end: null
+      end: "1930-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -122,10 +122,17 @@ people:
       role: "director"
       name: "Willard Earl Simmons"
       person_id: "110090"
+    - department: "direction"
+      role: "Director"
+      name: "Willard Earl Simmons"
+      person_id: "110090"
   producers:
     - role: "producer"
       name: "Inc. Theatres Productions"
       person_id: "103997"
+    - role: "Producer"
+      name: "Theatres Productions, Inc"
+      person_id: "pbp-theatresproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -162,7 +169,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,12 +198,13 @@ sources:
 | --- | --- |
 | Opened | 1930-03-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-04-01 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belmont Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -226,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Willard Earl Simmons |
 | director | Willard Earl Simmons |
 
 ## Design
@@ -244,6 +256,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Theatres Productions, Inc |
 | producer | Inc. Theatres Productions |
 
 ## Stage Crew
@@ -258,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Willard Earl Simmons |
 | playwright | Willard Earl Simmons |
 
 ## Box Office
@@ -278,7 +292,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1930-04-01"
       end: null
@@ -163,6 +163,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sienko"
+      performer: "Billy House"
+      person_id: "11538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivan"
+      performer: "Albert Dekker"
+      person_id: "2062"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,8 +185,15 @@ people:
       role: "director (staging)"
       name: "Lemist Esler"
       person_id: "65911"
+    - department: "direction"
+      role: "Staging"
+      name: "Lemist Esler"
+      person_id: "65911"
   producers:
     - role: "producer"
+      name: "Laura D Wilck"
+      person_id: "64885"
+    - role: "Producer"
       name: "Laura D Wilck"
       person_id: "64885"
   crew: []
@@ -233,7 +254,7 @@ sources:
 
 # Troyka
 
-*Original play · opened 01 April 1930 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 01 April 1930 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -241,11 +262,12 @@ sources:
 | --- | --- |
 | Opened | 1930-04-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -264,6 +286,7 @@ No pre-Broadway engagement recorded.
 | Dymov | Walter Dreher |
 | First Soldier | William Parke |
 | Gustoff | William G Edwards |
+| Ivan | Albert Dekker |
 | Ivan | Albert Van Dekker |
 | Izeff | George Casselberry |
 | Koska | Lewis Milne |
@@ -273,6 +296,7 @@ No pre-Broadway engagement recorded.
 | Selivenoff | Ray Earles |
 | Semion | Jack Roseleigh |
 | Sienko | William House |
+| Sienko | Billy House |
 | The Captain | Weldon Heyburn |
 | Vassely | Frank Dae |
 
@@ -282,6 +306,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -290,6 +318,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lemist Esler |
 | director (staging) | Lemist Esler |
 
 ## Design
@@ -300,6 +329,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Laura D Wilck |
 | producer | Laura D Wilck |
 
 ## Stage Crew
@@ -314,6 +344,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lula Vollmer |
 | playwright | Lula Vollmer |
 
 ## Box Office

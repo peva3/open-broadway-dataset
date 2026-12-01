@@ -7,22 +7,22 @@ aliases: []
 show_type: null
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1955-12-26"
-  closing: null
+  closing: "1954-03-21"
 counts:
-  previews: null
+  previews: 4
   performances: 32
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1955-12-26"
-      end: null
+      end: "1954-03-21"
       note: null
   pre_broadway:
     flagged: false
@@ -33,9 +33,49 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
+  creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Katsusaburo Kineya"
+      person_id: "pbp-katsusaburokineya"
+    - department: "direction"
+      role: "Director"
+      name: "Masaya Fujima"
+      person_id: "76421"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Masaya Fujima"
+      person_id: "76421"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Motohiro Nagasaka"
+      person_id: "pbp-motohironagasaka"
+    - department: "design"
+      role: "Costume Design"
+      name: "Seison Maeda"
+      person_id: "99211"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiyokata Kaburagi"
+      person_id: "pbp-kiyokatakaburagi"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dale Wasserman"
+      person_id: "20547"
+  producers:
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Producer"
+      name: "HIH Prince Takamatsu"
+      person_id: "42805"
+    - role: "Producer"
+      name: "The Japanese Ministry of Foreign Affairs"
+      person_id: "pbp-thejapaneseministryofforeignaffairs"
+  crew:
+    - role: "Stage Manager"
+      name: "Gene Perlowin"
+      person_id: "38015"
   orchestra: []
   replacements: []
 box_office:
@@ -68,17 +108,14 @@ adaptations: []
 recordings: []
 flags:
   - "no-cast"
-  - "no-credits"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -96,7 +133,7 @@ sources:
 
 # The Azuma Kabuki Dancers and Musicians
 
-*Production · opened 26 December 1955 at the Broadway Theatre (Broadway), New York*
+*Production · opened 26 December 1955 at the Broadway Theatre, New York*
 
 ## Run
 
@@ -104,12 +141,13 @@ sources:
 | --- | --- |
 | Opened | 1955-12-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | 4 |
+| Closed | 1954-03-21 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Broadway Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -123,25 +161,44 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Katsusaburo Kineya |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Masaya Fujima |
+| Director | Masaya Fujima |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Kiyokata Kaburagi, Seison Maeda |
+| Lighting Design | Dale Wasserman |
+| Scenic Design | Motohiro Nagasaka |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | George A Perper |
+| General Press Representative | Martin Feinstein, Mary Ward, Michael Sweeley |
+| Producer | HIH Prince Takamatsu, S Hurok, The Japanese Ministry of Foreign Affairs |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Gene Perlowin |
 
 ## Orchestra
 
@@ -169,19 +226,17 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

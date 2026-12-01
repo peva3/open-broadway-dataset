@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Charlie Hunter"
+      performer: "George W Barbier"
+      person_id: "39533"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,8 +157,18 @@ people:
       role: "director (staging)"
       name: "Philip Dunning"
       person_id: "89708"
+    - department: "direction"
+      role: "Staging"
+      name: "Philip Dunning"
+      person_id: "89708"
   producers:
     - role: "producer"
+      name: "George C Tyler"
+      person_id: "38477"
+    - role: "Producer"
+      name: "AL Erlanger"
+      person_id: "417"
+    - role: "Producer"
       name: "George C Tyler"
       person_id: "38477"
   crew: []
@@ -220,6 +237,7 @@ sources:
 | --- | --- |
 | Opened | 1929-09-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -237,6 +255,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Buckley | Robert Lynn |
 | Charlie Hunter | George Barbier |
+| Charlie Hunter | George W Barbier |
 | Dan | Joseph Woodburn |
 | Flossie Brendell | Anne Forrest |
 | Franklin Baker | Hermann Lieb |
@@ -258,6 +277,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -266,6 +289,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Philip Dunning |
 | director (staging) | Philip Dunning |
 
 ## Design
@@ -276,6 +300,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | AL Erlanger, George C Tyler |
 | producer | George C Tyler |
 
 ## Stage Crew
@@ -290,6 +315,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Philip Dunning |
 | playwright | Philip Dunning |
 
 ## Box Office

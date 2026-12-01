@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-03-08"
   opening: "1967-03-28"
   closing: "1967-05-27"
 counts:
@@ -311,7 +311,129 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Cosette; Ensemble"
+      performer: "June Lynn Compton"
+      person_id: "61458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ginger; Ensemble"
+      performer: "Leslie Franzos"
+      person_id: "66685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy; Ensemble"
+      performer: "Del Hinkley"
+      person_id: "22819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Westcott; Ensemble"
+      performer: "Haydon Smith"
+      person_id: "44681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peter DeNicola"
+      person_id: "89106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Herbert Fields"
+      person_id: "46593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Louis Gasparinetti"
+      person_id: "69088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carol Hanzel"
+      person_id: "14734"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lorraine Sheldon; Maggie Cutler"
+      performer: "Roberta MacDonald"
+      person_id: "95069"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheridan Whiteside"
+      performer: "Byron Webster"
+      person_id: "13661"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Preen"
+      performer: "June Lynn Compton"
+      person_id: "61458"
+      covers: null
+      start: null
+      end: null
+    - character: "Banjo"
+      performer: "Herbert Fields"
+      person_id: "46593"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah"
+      performer: "Altovise Gore"
+      person_id: "4066"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert Jefferson"
+      performer: "Del Hinkley"
+      person_id: "22819"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Bradley; Ernest W. Stanley"
+      performer: "Joe Kirkland"
+      person_id: "56370"
+      covers: null
+      start: null
+      end: null
+    - character: "Daisy Stanley"
+      performer: "Rita Metzger"
+      person_id: "93509"
+      covers: null
+      start: null
+      end: null
+    - character: "Beverly Carlton"
+      performer: "Duane Morris"
+      person_id: "25867"
+      covers: null
+      start: null
+      end: null
+    - character: "Harriet Stanley"
+      performer: "Jeannette Seibert"
+      person_id: "54098"
+      covers: null
+      start: null
+      end: null
+    - character: "John"
+      performer: "Clyde Williams"
+      person_id: "19233"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -323,19 +445,55 @@ people:
       role: "composer"
       name: "Laurence Rosenthal"
       person_id: "65140"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Jay Blackton"
+      person_id: "53245"
     - department: "direction"
       role: "choreographer"
       name: "Joe Layton"
       person_id: "56380"
+    - department: "direction"
+      role: "Director"
+      name: "Morton DaCosta"
+      person_id: "81930"
     - department: "design"
       role: "costume designer"
       name: "\"ii\" Robert Mackintosh"
       person_id: "94480"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
   producers:
     - role: "producer"
       name: "Lee Guber"
       person_id: "65622"
     - role: "associate producer"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Producer"
+      name: "Lee Guber"
+      person_id: "65622"
+    - role: "Producer"
+      name: "Shelly Gross"
+      person_id: "99733"
+    - role: "Producer"
+      name: "Frank Ford"
+      person_id: "35457"
+    - role: "Associate Producer"
       name: "Marvin A Krauss"
       person_id: "75455"
   crew:
@@ -348,6 +506,15 @@ people:
     - role: "production stage manager"
       name: "Michael Thoma"
       person_id: "79226"
+    - role: "Production Stage Manager"
+      name: "Michael Thoma"
+      person_id: "79226"
+    - role: "Stage Manager"
+      name: "John Actman"
+      person_id: "56735"
+    - role: "Assistant Stage Manager"
+      name: "Lee Welling"
+      person_id: "65762"
   orchestra: []
   replacements: []
 box_office:
@@ -379,11 +546,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -418,7 +583,8 @@ In 1967, following a short run on Broadway and poor reviews, the score to Sherry
 | Field | Value |
 | --- | --- |
 | Opened | 1967-03-28 |
-| Previewed from | — |
+| Previewed from | 1967-03-08 |
+| Previews | unknown |
 | Closed | 1967-05-27 |
 | Performances | 72 |
 | Intermissions | 1 |
@@ -437,12 +603,15 @@ No pre-Broadway engagement recorded.
 | Banjo | Eddie Lawrence |
 | Bert Jefferson | Jon Cypher |
 | Beverly Carlton | Byron Webster |
+| Billy; Ensemble | Del Hinkley |
 | Cosette | June Lynn Compton |
+| Cosette; Ensemble | June Lynn Compton |
 | Daisy Stanley | Mary Loane |
 | Dr. Bradley | Cliff Hall |
 | Ensemble | Ted Sprague |
 | Ensemble | Trudy Wallace |
 | Ensemble | Carol Estey |
+| Ensemble | Carol Hanzel |
 | Ensemble | Carol Perea |
 | Ensemble | Clyde Williams |
 | Ensemble | Del Hinkley |
@@ -455,16 +624,20 @@ No pre-Broadway engagement recorded.
 | Ensemble | Altovise Gore |
 | Ensemble | Glenn Dufford |
 | Ensemble | Herb Fields |
+| Ensemble | Herbert Fields |
 | Ensemble | Jeannette Seibert |
 | Ensemble | Joe Kirkland |
+| Ensemble | Louis Gasparinetti |
 | Ensemble | Lucille Blackton |
 | Ensemble | Luigi Gasparinetti |
 | Ensemble | Peter De Nicola |
+| Ensemble | Peter DeNicola |
 | Ensemble | Rita Metzger |
 | Ensemble | Robert Fitch |
 | Ensemble | Roger Allan Raby |
 | Ernest W. Stanley | Donald Burr |
 | Ginger | Leslie Franzos |
+| Ginger; Ensemble | Leslie Franzos |
 | Harriet Stanley | Paula Trueman |
 | John | Merritt Smith |
 | Lorraine Sheldon | Dolores Gray |
@@ -474,17 +647,36 @@ No pre-Broadway engagement recorded.
 | Sarah | Barbara Webb |
 | Sheridan Whiteside | Clive Revill |
 | Westcott | Haydon Smith |
+| Westcott; Ensemble | Haydon Smith |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Banjo | Herbert Fields | Understudy/Swing |
+| Bert Jefferson | Del Hinkley | Understudy/Swing |
+| Beverly Carlton | Duane Morris | Understudy/Swing |
+| Daisy Stanley | Rita Metzger | Understudy/Swing |
+| Dr. Bradley; Ernest W. Stanley | Joe Kirkland | Understudy/Swing |
+| Harriet Stanley | Jeannette Seibert | Understudy/Swing |
+| John | Clyde Williams | Understudy/Swing |
+| Lorraine Sheldon; Maggie Cutler | Roberta MacDonald | Understudy/Swing |
+| Miss Preen | June Lynn Compton | Understudy/Swing |
+| Sarah | Altovise Gore | Understudy/Swing |
+| Sheridan Whiteside | Byron Webster | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Jay Blackton |
+| Vocal Arrangements | Jay Blackton |
 | composer | Laurence Rosenthal |
 | musical director | Jay Blackton |
 
@@ -492,18 +684,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Morton DaCosta |
 | choreographer | Joe Layton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Mackintosh |
+| Lighting Design | Robert Randolph |
+| Scenic Design | Robert Randolph |
 | costume designer | "ii" Robert Mackintosh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Marvin A Krauss |
+| General Manager | Philip Adler |
+| Press Representative | Saul Richman |
+| Producer | Frank Ford, Lee Guber, Shelly Gross |
 | associate producer | Marvin A Krauss |
 | general manager | Philip Adler |
 | press representative | Saul Richman |
@@ -513,6 +713,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lee Welling |
+| Production Stage Manager | Michael Thoma |
+| Stage Manager | John Actman |
 | assistant stage manager | Lee Welling |
 | production stage manager | Michael Thoma |
 | stage manager | John Actman |
@@ -525,6 +728,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "The Man Who Came to Dinner" | George S Kaufman, Moss Hart |
+| Book | James Lipton |
+| Dance Arrangements | John Morris |
+| Lyrics | James Lipton |
+| Music | Laurence Rosenthal |
 | bookwriter | James Lipton |
 | settings/lighting | Robert Randolph |
 | source material (based on play) | George S Kaufman |
@@ -547,15 +755,14 @@ Sheridan Whiteside, a pompous radio personality, terrorizes the family of Ernest
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

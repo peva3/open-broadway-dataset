@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-08"
-  closing: null
+  closing: "1929-01-05"
 counts:
   previews: null
   performances: 68
@@ -22,7 +22,7 @@ venues:
     - name: "Alvin Theatre"
       city: "New York"
       start: "1928-11-08"
-      end: null
+      end: "1929-01-05"
       note: null
   pre_broadway:
     flagged: false
@@ -597,6 +597,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bunce; Ensemble"
+      performer: "Norman Curtis"
+      person_id: "85389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Slug\" Bullard"
+      performer: "John Dunsmuir"
+      person_id: "pbp-johndunsmuir"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Postman; Ensemble"
+      performer: "Edwin Preble"
+      person_id: "28565"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -613,12 +634,24 @@ people:
       role: "lyricist"
       name: "Ira Gershwin"
       person_id: "48353"
+    - department: "music"
+      role: "Musical Director"
+      name: "Alfred Newman"
+      person_id: "3020"
     - department: "direction"
       role: "director (staging)"
       name: "Bertram Harrison"
       person_id: "10083"
     - department: "direction"
       role: "choreographer"
+      name: "Bobby Connolly"
+      person_id: "12262"
+    - department: "direction"
+      role: "Staging"
+      name: "Bertram Harrison"
+      person_id: "10083"
+    - department: "direction"
+      role: "Choreographer"
       name: "Bobby Connolly"
       person_id: "12262"
     - department: "design"
@@ -629,12 +662,34 @@ people:
       role: "scenic designer"
       name: "Joseph Urban"
       person_id: "60074"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
       name: "Vinton Freedley"
       person_id: "107518"
+    - role: "Producer"
+      name: "Alex A Aarons"
+      person_id: "2565"
+    - role: "Producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "At the Pianos"
+      performer: "Victor Arden"
+      person_id: "107125"
+      chair: null
+    - instrument: "At the Pianos"
+      performer: "Phil Ohman"
+      person_id: "89607"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -668,10 +723,8 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -708,12 +761,13 @@ Seven songs from Treasure Girl were published by Harms Inc. in 1928: "I Don't Th
 | --- | --- |
 | Opened | 1928-11-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-01-05 |
 | Performances | 68 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Alvin Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -725,10 +779,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "Nat" McNally | Clifton Webb |
 | "Slug" Bullard | John Dunsmure |
+| "Slug" Bullard | John Dunsmuir |
 | Ann Wainwright | Gertrude Lawrence |
 | Arthur | Victor Garland |
 | Betty | Dorothy Jordan |
 | Bunce | Norman Curtis |
+| Bunce; Ensemble | Norman Curtis |
 | Ensemble | Sidney Ayres |
 | Ensemble | Sims Walker |
 | Ensemble | Beryl Wallace |
@@ -804,6 +860,7 @@ No pre-Broadway engagement recorded.
 | Neil Forrester | Paul Frawley |
 | Polly Tees | Mary Hay |
 | Postman | Edwin Preble |
+| Postman; Ensemble | Edwin Preble |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -811,10 +868,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Alfred Newman |
 | composer | George Gershwin |
 | lyricist | Ira Gershwin |
 | musical director | Alfred Newman |
@@ -823,6 +885,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Bobby Connolly |
+| Staging | Bertram Harrison |
 | choreographer | Bobby Connolly |
 | director (staging) | Bertram Harrison |
 
@@ -830,6 +894,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kiviette |
+| Scenic Design | Joseph Urban |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Joseph Urban |
 
@@ -837,6 +903,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Alex A Aarons, Vinton Freedley |
 | producer | Vinton Freedley |
 
 ## Stage Crew
@@ -845,12 +912,17 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| At the Pianos | Phil Ohman, Victor Arden |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Fred Thompson, Vincent Lawrence |
+| Lyrics | Ira Gershwin |
+| Music | George Gershwin |
 | bookwriter | Fred Thompson |
 
 ## Box Office
@@ -871,10 +943,8 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.

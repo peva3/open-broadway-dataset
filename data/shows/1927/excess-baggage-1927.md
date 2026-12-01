@@ -177,6 +177,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Buster Reid"
+      person_id: "pbp-busterreid"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stuart Anderson"
+      person_id: "pbp-stuartanderson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dorothy Van Alst"
+      person_id: "25449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Ruyle"
+      person_id: "pbp-benruyle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Howard Borgerson"
+      person_id: "pbp-howardborgerson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -189,6 +224,14 @@ people:
       role: "musical director"
       name: "Morris Zentner"
       person_id: "81898"
+    - department: "music"
+      role: "Musical Director"
+      name: "Morris Zentner"
+      person_id: "81898"
+    - department: "music"
+      role: "Conductor"
+      name: "Bruce Healy"
+      person_id: "13182"
     - department: "direction"
       role: "technical director"
       name: "Edward Clarke Lilley"
@@ -201,6 +244,18 @@ people:
       role: "director"
       name: "Melville Burke"
       person_id: "78147"
+    - department: "direction"
+      role: "Director"
+      name: "Melville Burke"
+      person_id: "78147"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "John Boyle"
+      person_id: "56947"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
     - department: "design"
       role: "costume designer"
       name: "Maison Simone"
@@ -209,10 +264,29 @@ people:
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
+    - department: "design"
+      role: "Scenic Design"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jenkins"
+      person_id: "82315"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mahieu"
+      person_id: "pbp-mahieu"
+    - department: "design"
+      role: "Costume Design"
+      name: "Maison Simone"
+      person_id: "71716"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Barbour, Crimmins &amp; Bryant"
+      person_id: "pbp-barbourcrimminsampbryant"
   crew: []
   orchestra: []
   replacements: []
@@ -278,6 +352,7 @@ sources:
 | --- | --- |
 | Opened | 1927-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1928-06-30 |
 | Performances | 216 |
 | Intermissions | 0 |
@@ -313,6 +388,11 @@ No pre-Broadway engagement recorded.
 | Marvin | Lawrence O'Sullivan |
 | Rita Rydell | Frances Goodrich |
 | Sarah Benton | Maud Blair |
+| Unnamed role | Dorothy Van Alst |
+| Unnamed role | Ben Ruyle |
+| Unnamed role | Buster Reid |
+| Unnamed role | Howard Borgerson |
+| Unnamed role | Stuart Anderson |
 | Val D'Errico | Herbert Clark |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -321,10 +401,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Bruce Healy |
+| Musical Director | Morris Zentner |
 | conductor | Bruce Healy |
 | musical director | Morris Zentner |
 
@@ -332,6 +418,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Melville Burke |
+| Musical Staging | John Boyle |
+| Technical Director | Edward Clarke Lilley |
 | choreographer (musical staging) | John Boyle |
 | director | Melville Burke |
 | technical director | Edward Clarke Lilley |
@@ -340,6 +429,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jenkins, Mahieu, Maison Simone |
+| Scenic Design | P Dodd Ackerman |
 | costume designer | Maison Simone |
 | scenic designer | P Dodd Ackerman |
 
@@ -347,6 +438,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Barbour, Crimmins &amp; Bryant |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -361,6 +453,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featured Songs | Ray Henderson |
+| Featured Songs with Lyrics | Buddy DeSylva, Lew Brown |
+| Production Supervisor | Paul Dickey |
+| Writer | John McGowan |
 | production supervisor | Paul Dickey |
 
 ## Box Office

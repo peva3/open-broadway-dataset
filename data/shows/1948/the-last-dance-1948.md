@@ -65,6 +65,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Curtis"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice"
+      performer: "Jessie Royce Landis"
+      person_id: "55297"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -73,14 +87,35 @@ people:
       role: "director (staging)"
       name: "John O'Shaughnessy"
       person_id: "58264"
+    - department: "direction"
+      role: "Staging"
+      name: "John O'Shaughnessy"
+      person_id: "58264"
     - department: "design"
       role: "scenic designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
     - role: "producer"
       name: "James Russo"
       person_id: "52109"
+    - role: "Producer"
+      name: "James Russo"
+      person_id: "52109"
+    - role: "Producer"
+      name: "Michael Ellis"
+      person_id: "78632"
+    - role: "Producer"
+      name: "Theater Associates, Inc."
+      person_id: "pbp-theaterassociatesinc"
   crew: []
   orchestra: []
   replacements: []
@@ -146,6 +181,7 @@ sources:
 | --- | --- |
 | Opened | 1948-01-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-01-31 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -163,6 +199,8 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alan | Richard Hylton |
 | Alice | Jesse Royce Landis |
+| Alice | Jessie Royce Landis |
+| Curtis | Philip Bourneuf |
 | Curtis | Philip Bourneuf |
 | Edgar | Oscar Homolka |
 | Judith | Anne Jackson |
@@ -173,6 +211,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -181,18 +223,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John O'Shaughnessy |
 | director (staging) | John O'Shaughnessy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | scenic designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | James Russo, Michael Ellis, Theater Associates, Inc. |
 | producer | James Russo |
 
 ## Stage Crew
@@ -207,6 +253,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Peter Goldbaum, Robin Short |
+| Writer | August Strindberg |
+| from "Dodsdancen" | August Strindberg |
 | playwright | August Strindberg |
 
 ## Box Office

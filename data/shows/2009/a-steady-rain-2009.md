@@ -13,8 +13,8 @@ dates:
   opening: "2009-09-29"
   closing: "2009-12-06"
 counts:
-  previews: null
-  performances: 0
+  previews: 21
+  performances: 80
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -58,7 +58,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Joey"
+      performer: "CJ Wilson"
+      person_id: "13922"
+      covers: null
+      start: null
+      end: null
+    - character: "Denny"
+      performer: "Danny Mastrogiorgio"
+      person_id: "21191"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -68,6 +80,10 @@ people:
       person_id: "74580"
     - department: "direction"
       role: "director"
+      name: "John Crowley"
+      person_id: "57191"
+    - department: "direction"
+      role: "Director"
       name: "John Crowley"
       person_id: "57191"
     - department: "design"
@@ -106,6 +122,54 @@ people:
       role: "associate sound designer"
       name: "Tony Smolenski IV"
       person_id: "105969"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Daryl A Stone"
+      person_id: "21358"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
   producers:
     - role: "producer (subsequent production)"
       name: "Chicago Dramatists"
@@ -116,6 +180,36 @@ people:
     - role: "producer (original)"
       name: "Powerhouse Theatre"
       person_id: "90369"
+    - role: "Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Producer"
+      name: "Michael G. Wilson"
+      person_id: "pbp-michaelgwilson"
+    - role: "Producer"
+      name: "Barbara Broccoli"
+      person_id: "pbp-barbarabroccoli"
+    - role: "Producer"
+      name: "Ray Gaspard"
+      person_id: "pbp-raygaspard"
+    - role: "Producer"
+      name: "Frank Gero"
+      person_id: "35480"
+    - role: "Producer"
+      name: "Cheryl Wiesenfeld"
+      person_id: "17520"
+    - role: "Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Producer"
+      name: "Michael Rose Limited"
+      person_id: "pbp-michaelroselimited"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -126,8 +220,21 @@ people:
     - role: "stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Stage Manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
   orchestra:
     - instrument: "guitar"
+      performer: "Brien Brannigan"
+      person_id: "12995"
+      chair: null
+    - instrument: "Guitarist"
       performer: "Brien Brannigan"
       person_id: "12995"
       chair: null
@@ -225,10 +332,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -265,8 +370,9 @@ Following readings in New York City and Los Angeles, A Steady Rain was staged by
 | --- | --- |
 | Opened | 2009-09-29 |
 | Previewed from | 2009-09-10 |
+| Previews | 21 |
 | Closed | 2009-12-06 |
-| Performances | unknown |
+| Performances | 80 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Gerald Schoenfeld Theatre, New York |
@@ -289,7 +395,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Denny | Danny Mastrogiorgio | Understudy/Swing |
+| Joey | CJ Wilson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -301,12 +414,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Crowley |
 | director | John Crowley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Frank McCullough, Lauren Alvarez |
+| Associate Costume Designer | Daryl A Stone |
+| Associate Lighting Designer | Philip S Rosenberg |
+| Associate Scenic Designer | Orit Jacoby Carroll |
+| Associate Sound Designer | Tony Smolenski IV |
+| Costume Design | Scott Pask |
+| Hair Design | David Brian Brown |
+| Lighting Design | Hugh Vanstone |
+| Make-Up Design | Naomi Donne |
+| Scenic Design | Scott Pask |
+| Sound Design | Mark Bennett |
 | assistant scenic designer | Frank McCullough |
 | associate costume designer | Daryl A Stone |
 | associate lighting designer | Philip S Rosenberg |
@@ -321,6 +446,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Kyle Christopher |
+| Company Manager | Lisa M Poyer |
+| General Manager | Robert Cole Productions, Inc. |
+| New York Casting | Jim Carnahan |
+| Press Representative | Matt Ross, Michael Hartman, The Hartman Group, Wayne Wolfe |
+| Producer | Barbara Broccoli, Cheryl Wiesenfeld, Frank Gero, Frederick Zollo, Jeffrey A. Sine, Michael G. Wilson, Michael Rose Limited, Ray Gaspard, Robert Cole, The Shubert Organization |
 | advertising | Inc. Spotco |
 | casting | Jim Carnahan |
 | company manager | Lisa M Poyer |
@@ -334,6 +466,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Michael J Passaro |
+| Stage Manager | Pat Sosnow |
 | production manager | Aurora Productions |
 | production stage manager | Michael J Passaro |
 | stage manager | Pat Sosnow |
@@ -342,12 +477,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Guitarist | Brien Brannigan |
 | guitar | Brien Brannigan |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Jess Platt |
+| Original Music | Mark Bennett |
+| Original Presenter | New York Stage and Film Company, Powerhouse Theater |
+| Originating Theatre | Chicago Dramatists |
+| Photographer | Joan Marcus |
+| Playwright | Keith Huff |
 | dialect coach | Jess Platt |
 | playwright | Keith Huff |
 | production photographer | Joan Marcus |
@@ -385,12 +527,9 @@ The two men offer contrasting descriptions to Internal Affairs interrogators of 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

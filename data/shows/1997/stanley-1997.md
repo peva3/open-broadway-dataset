@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-02-04"
   opening: "1997-02-20"
   closing: "1997-04-27"
 counts:
-  previews: null
+  previews: 18
   performances: 77
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1997-02-20"
       end: "1997-04-27"
@@ -114,7 +114,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "David Tay"
+      person_id: "pbp-davidtay"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gwen; Hilda"
+      performer: "Julia Gibson"
+      person_id: "60953"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry; Stanley"
+      performer: "Ronald Bagden"
+      person_id: "95724"
+      covers: null
+      start: null
+      end: null
+    - character: "Elsie; Patricia"
+      performer: "Kirstin Allen"
+      person_id: "pbp-kirstinallen"
+      covers: null
+      start: null
+      end: null
+    - character: "Augustus John; Dudley"
+      performer: "D. Michael Berkowitz"
+      person_id: "pbp-dmichaelberkowitz"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorothy; Mrs. Carline"
+      performer: "Ellen Tobie"
+      person_id: "30017"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -138,6 +175,34 @@ people:
       role: "assistant director"
       name: "Thomas Caruso"
       person_id: "104391"
+    - department: "direction"
+      role: "Director"
+      name: "John Caird"
+      person_id: "57058"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Thomas Caruso"
+      person_id: "104391"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Pat DiStefano"
+      person_id: "86785"
+    - department: "direction"
+      role: "Circle in the Square Director of Marketing and Member Services"
+      name: "Mark Christian Subias"
+      person_id: "74603"
+    - department: "direction"
+      role: "Circle in the Square Director of Planning and Development"
+      name: "Barbara Groves"
+      person_id: "8237"
+    - department: "direction"
+      role: "Circle in the Square Producing Director"
+      name: "Gregory Mosher"
+      person_id: "41996"
+    - department: "direction"
+      role: "Director of the Royal National Theatre"
+      name: "Richard Eyre"
+      person_id: "92701"
     - department: "design"
       role: "sound designer"
       name: "Freya Edwards"
@@ -150,6 +215,34 @@ people:
       role: "costume designer"
       name: "Tim Hatley"
       person_id: "104950"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Mumford"
+      person_id: "89348"
+    - department: "design"
+      role: "Sound Design"
+      name: "Freya Edwards"
+      person_id: "37150"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Heather Leat"
+      person_id: "pbp-heatherleat"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Gary Giles"
+      person_id: "pbp-garygiles"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -157,6 +250,15 @@ people:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
+    - role: "Circle in the Square Executive Producer"
+      name: "M. Edgar Rosenblum"
+      person_id: "pbp-medgarrosenblum"
+    - role: "Original Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
   crew:
     - role: "stage manager"
       name: "Deirdre McCrane"
@@ -164,7 +266,17 @@ people:
     - role: "production stage manager"
       name: "R Wade Jackson"
       person_id: "90763"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "R Wade Jackson"
+      person_id: "90763"
+    - role: "Stage Manager"
+      name: "Deirdre McCrane"
+      person_id: "22803"
+  orchestra:
+    - instrument: "Pianist / Keyboards"
+      performer: "Andrew Lippa"
+      person_id: "4749"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -299,12 +411,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -331,7 +439,7 @@ sources:
 
 # Stanley
 
-*Original play · opened 20 February 1997 at the Circle in the Square (Broadway), New York*
+*Original play · opened 20 February 1997 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -342,12 +450,13 @@ Stanley is a 1996 play written by English playwright Pam Gems. The play premiere
 | Field | Value |
 | --- | --- |
 | Opened | 1997-02-20 |
-| Previewed from | — |
+| Previewed from | 1997-02-04 |
+| Previews | 18 |
 | Closed | 1997-04-27 |
 | Performances | 77 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -370,12 +479,23 @@ No pre-Broadway engagement recorded.
 | Patricia | Anna Chancellor |
 | Stanley | Antony Sher |
 | Tim | Chad Aaron |
+| Unnamed role | David Tay |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Augustus John; Dudley | D. Michael Berkowitz | Understudy/Swing |
+| Dorothy; Mrs. Carline | Ellen Tobie | Understudy/Swing |
+| Elsie; Patricia | Kirstin Allen | Understudy/Swing |
+| Gwen; Hilda | Julia Gibson | Understudy/Swing |
+| Henry; Stanley | Ronald Bagden | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -388,6 +508,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Thomas Caruso |
+| Casting Director | Pat DiStefano |
+| Circle in the Square Director of Marketing and Member Services | Mark Christian Subias |
+| Circle in the Square Director of Planning and Development | Barbara Groves |
+| Circle in the Square Producing Director | Gregory Mosher |
+| Director | John Caird |
+| Director of the Royal National Theatre | Richard Eyre |
 | assistant director | Thomas Caruso |
 | director | John Caird |
 | director of marketing | Mark Christian Subias |
@@ -396,6 +523,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Heather Leat |
+| Assistant Lighting Design | David Lander |
+| Assistant Sound Design | Gary Giles |
+| Costume Design | Tim Hatley |
+| Lighting Design | Peter Mumford |
+| Scenic Design | Tim Hatley |
+| Sound Design | Freya Edwards |
 | costume designer | Tim Hatley |
 | lighting designer | Peter Mumford |
 | sound designer | Freya Edwards |
@@ -404,6 +538,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Hopkins, Smith &amp; Barden |
+| Circle in the Square Executive Producer | M. Edgar Rosenblum |
+| General Press Representative | Bill Evans &amp; Associates |
+| Marketing | Evan Shapiro, FourFront, Inc., Liz Barhydt |
+| Original Producer | National Theatre |
+| Press Representative | Jim Randolph, Michael S Borowski, Terry M. Lilly |
+| Producer | Circle in the Square |
 | advertising | Inc. Serino Coyne |
 | casting | Pat DiStefano |
 | marketing | Evan Shapiro |
@@ -415,17 +557,29 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | R Wade Jackson |
+| Stage Manager | Deirdre McCrane |
 | production stage manager | R Wade Jackson |
 | stage manager | Deirdre McCrane |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Pianist / Keyboards | Andrew Lippa |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Circle in the Square Production Coordinator | Claudia Park Cruz |
+| Dance Consultant | David Marques |
+| Music | Johann Sebastian Bach |
+| Music Arrangements | Ilona Sekacz |
+| Photographer | Brigitte Lacombe, Joan Marcus |
+| Production Supervisor | Gene O'Donovan |
+| Production Supervisor - UK | Jason Barnes |
+| Writer | Pam Gems |
 | playwright | Pam Gems |
 | production coordinator | Claudia Park Cruz |
 | production photographer | Brigitte Lacombe |
@@ -470,14 +624,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

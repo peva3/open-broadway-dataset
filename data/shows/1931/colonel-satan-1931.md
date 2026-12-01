@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-01-10"
-  closing: null
+  closing: "1931-01-31"
 counts:
   previews: null
   performances: 17
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1931-01-10"
-      end: null
+      end: "1931-01-31"
       note: null
   pre_broadway:
     flagged: false
@@ -136,6 +136,10 @@ people:
       role: "director (staging)"
       name: "Stanley Logan"
       person_id: "100915"
+    - department: "direction"
+      role: "Staging"
+      name: "Stanley Logan"
+      person_id: "100915"
   producers:
     - role: "producer (in association with)"
       name: "Inc. Erlangers"
@@ -143,6 +147,12 @@ people:
     - role: "producer"
       name: "George C Tyler"
       person_id: "38477"
+    - role: "Producer"
+      name: "George C Tyler"
+      person_id: "38477"
+    - role: "Associated Producers"
+      name: "Erlanger Productions, Inc."
+      person_id: "pbp-erlangerproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -179,7 +189,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -209,12 +218,13 @@ sources:
 | --- | --- |
 | Opened | 1931-01-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-01-31 |
 | Performances | 17 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -245,6 +255,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -253,6 +267,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Stanley Logan |
 | director (staging) | Stanley Logan |
 
 ## Design
@@ -263,6 +278,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producers | Erlanger Productions, Inc. |
+| Producer | George C Tyler |
 | producer | George C Tyler |
 | producer (in association with) | Inc. Erlangers |
 
@@ -278,6 +295,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Booth Tarkington |
 | playwright | Booth Tarkington |
 
 ## Box Office
@@ -298,7 +316,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

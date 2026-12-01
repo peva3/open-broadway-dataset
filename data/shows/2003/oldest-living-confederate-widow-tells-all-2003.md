@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-10-31"
   opening: "2003-11-17"
   closing: "2003-11-17"
 counts:
-  previews: null
+  previews: 19
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -43,6 +43,10 @@ people:
   creative:
     - department: "direction"
       role: "director"
+      name: "Don Scardino"
+      person_id: "24099"
+    - department: "direction"
+      role: "Director"
       name: "Don Scardino"
       person_id: "24099"
     - department: "design"
@@ -97,6 +101,58 @@ people:
       role: "projection designer"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jeff Nellis"
+      person_id: "54208"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Janet Smith"
+      person_id: "52948"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Chris Akins"
+      person_id: "17668"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -107,11 +163,35 @@ people:
     - role: "producer (original)"
       name: "Old Globe Theatre"
       person_id: "85702"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "Producer"
+      name: "Everett King"
+      person_id: "pbp-everettking"
+    - role: "Original Producer"
+      name: "The Old Globe Theatre"
+      person_id: "pbp-theoldglobetheatre"
   crew:
     - role: "production stage manager"
       name: "Dianne Trulock"
       person_id: "23429"
     - role: "stage manager"
+      name: "Matthew Aaron Stern"
+      person_id: "76652"
+    - role: "Production Stage Manager"
+      name: "Dianne Trulock"
+      person_id: "23429"
+    - role: "Stage Manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
   orchestra: []
@@ -168,7 +248,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -197,7 +276,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2003-11-17 |
-| Previewed from | — |
+| Previewed from | 2003-10-31 |
+| Previews | 19 |
 | Closed | 2003-11-17 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -221,6 +301,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -229,12 +313,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Don Scardino |
 | director | Don Scardino |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | MaryAnn D Smith |
+| Assistant Lighting Designer | Chris Akins |
+| Assistant Projection Designer | Michael Clark |
+| Assistant Set Designer | Warren Karp |
+| Associate Lighting Designer | Jeff Nellis |
+| Associate Sound Designer | Janet Smith |
+| Costume Design | Jane Greenwood |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Kenneth Posner |
+| Make-Up Design | Angelina Avallone |
+| Projection Design | Wendall K Harrington |
+| Scenic Design | Allen Moyer |
+| Sound Design | Peter Fitzgerald |
 | assistant costume designer | MaryAnn D Smith |
 | assistant lighting designer | Chris Akins |
 | assistant projection designer | Michael Clark |
@@ -253,6 +351,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Pat McCorkle |
+| Casting Consultant for Elliot Martin Productions | Marjorie Martin |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Original Producer | The Old Globe Theatre |
+| Press Representative | Carrie Friedman, Don Summa, Rick Miramontez, Tom D'Ambrosio |
+| Producer | Elliot Martin, Everett King, Jane Bergère, Morton Swinsky, Ruth Hendel |
 | casting | Pat McCorkle |
 | casting consultant (for elliot martin productions) | Marjorie Martin |
 | general manager | Soloway  Levy |
@@ -264,6 +368,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Dianne Trulock |
+| Stage Manager | Matthew Aaron Stern |
 | production stage manager | Dianne Trulock |
 | stage manager | Matthew Aaron Stern |
 
@@ -275,6 +381,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | Soloway/Levy Productions, Inc. |
+| Photographer | Joan Marcus |
+| Source Material | Allan Gurganus |
+| Technical Supervisor | Arthur P Siccardi |
+| Writer | Martin Tahse |
 | playwright | Martin Tahse |
 | production photographer | Joan Marcus |
 | source material (based on novel) | Allan Gurganus |
@@ -312,7 +423,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

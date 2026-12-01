@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1942-06-03"
       end: "1943-06-12"
@@ -360,6 +360,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Nanette Fabray"
+      person_id: "83635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Camp Follower; Minerva"
+      performer: "Vera Ellen"
+      person_id: "106853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Huntress; Ensemble; Third Camp Follower"
+      performer: "Helen Bennett"
+      person_id: "45003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Second Camp Follower"
+      performer: "Ruth Brady"
+      person_id: "97069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agamemnon; Slave"
+      performer: "Robert Hightower"
+      person_id: "94248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; First Boy"
+      performer: "Don Liberto"
+      person_id: "24022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Second Boy"
+      performer: "Tony Matthews"
+      person_id: "105932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fourth Camp Follower"
+      performer: "Joyce Ring"
+      person_id: "60553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fifth Camp Follower"
+      performer: "Rosemary Sankey"
+      person_id: "96305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Third Boy"
+      performer: "William Vaux"
+      person_id: "111638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amazon Runner; Ensemble"
+      performer: "Wana Wennerholm"
+      person_id: "109387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kenneth Whelan"
+      person_id: "63477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Wilson"
+      person_id: "95006"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -372,6 +463,18 @@ people:
       role: "music arranger"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Musical Director"
+      name: "John W Green"
+      person_id: "58757"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "John W Green"
+      person_id: "58757"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "H Clay Warnick"
+      person_id: "42547"
     - department: "direction"
       role: "director (staging)"
       name: "Joshua Logan"
@@ -380,6 +483,14 @@ people:
       role: "choreographer"
       name: "\"i\" Robert Alton"
       person_id: "93689"
+    - department: "direction"
+      role: "Staging"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Alton"
+      person_id: "93688"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -388,6 +499,18 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
   producers:
     - role: "producer"
       name: "Dwight Deere Wiman"
@@ -395,6 +518,12 @@ people:
     - role: "producer (in association with)"
       name: "Richard Kollmar"
       person_id: "92886"
+    - role: "Producer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - role: "Producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
   crew: []
   orchestra: []
   replacements: []
@@ -455,7 +584,7 @@ sources:
 
 # By Jupiter
 
-*Original musical · opened 03 June 1942 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 03 June 1942 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -467,11 +596,12 @@ By Jupiter is a musical with a book by Lorenz Hart and Richard Rodgers, music by
 | --- | --- |
 | Opened | 1942-06-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-06-12 |
 | Performances | 427 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -484,7 +614,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Herald | Mark Dawson |
 | A Huntress | Helen Bennett |
+| A Huntress; Ensemble; Third Camp Follower | Helen Bennett |
 | Achilles | Bob Douglas |
+| Agamemnon; Slave | Robert Hightower |
+| Amazon Runner; Ensemble | Wana Wennerholm |
 | An Amazon Dancer | Flower Hujer |
 | Antiope | Constance Moore |
 | Buria | Jane Manners |
@@ -502,6 +635,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Janet Lavis |
 | Ensemble | June Graham |
 | Ensemble | Ken Whelan |
+| Ensemble | Kenneth Whelan |
 | Ensemble | Margery Moore |
 | Ensemble | Mary Morris |
 | Ensemble | Michael Mann |
@@ -509,9 +643,17 @@ No pre-Broadway engagement recorded.
 | Ensemble | Olga Suarez |
 | Ensemble | Ray Koby |
 | Ensemble | Robert Wilson |
+| Ensemble | Robert Wilson |
 | Ensemble | Ruth Brady |
+| Ensemble; Fifth Camp Follower | Rosemary Sankey |
+| Ensemble; First Boy | Don Liberto |
+| Ensemble; Fourth Camp Follower | Joyce Ring |
+| Ensemble; Second Boy | Tony Matthews |
+| Ensemble; Second Camp Follower | Ruth Brady |
+| Ensemble; Third Boy | William Vaux |
 | Fifth Camp Follower | Rosemary Sankey |
 | First Camp Follower | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| First Camp Follower; Minerva | Vera Ellen |
 | First Sentry | Martha Burnett |
 | Fourth Camp Follower | Joyce Ring |
 | Hercules | Ralph Dumke |
@@ -529,6 +671,7 @@ No pre-Broadway engagement recorded.
 | Theseus | Ronald Graham |
 | Third Boy | William Vaux |
 | Third Sentry | Kay Kimber |
+| Unnamed role | Nanette Fabray |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -536,10 +679,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | John W Green |
+| Vocal Arrangements | H Clay Warnick, John W Green |
 | music arranger | Don Walker |
 | vocal music arranger | Clay Warnick |
 
@@ -547,6 +696,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Alton |
+| Staging | Joshua Logan |
 | choreographer | "i" Robert Alton |
 | director (staging) | Joshua Logan |
 
@@ -554,6 +705,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Irene Sharaff |
 | scenic designer | Jo Mielziner |
 
@@ -561,6 +715,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman, Richard Rodgers |
 | producer | Dwight Deere Wiman |
 | producer (in association with) | Richard Kollmar |
 
@@ -576,6 +731,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "The Warrior's Husband" | Julian F Thompson |
+| Book | Lorenz Hart, Richard Rodgers |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
+| Music Arrangement | Don Walker |
+| Produced in Association with | Richard Kollmar |
 | additional material | Fred Ebb |
 | source material (based on play) | Julian F Thompson |
 

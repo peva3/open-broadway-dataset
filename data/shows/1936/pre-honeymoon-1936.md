@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-04-30"
-  closing: null
+  closing: "1936-12-12"
 counts:
   previews: null
   performances: 255
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1936-04-30"
-      end: null
+      end: "1936-12-12"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Millie Marlowe"
+      performer: "Marjorie Peterson"
+      person_id: "pbp-marjoriepeterson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,11 +136,26 @@ people:
       role: "director (staging)"
       name: "Alford Von Ronkel"
       person_id: "2851"
+    - department: "direction"
+      role: "Staging"
+      name: "Anne Nichols"
+      person_id: "5889"
+    - department: "direction"
+      role: "Staging"
+      name: "Alford Von Ronkel"
+      person_id: "2851"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
+  producers:
+    - role: "Producer"
+      name: "Anne Nichols"
+      person_id: "5889"
   crew: []
   orchestra: []
   replacements: []
@@ -170,7 +192,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,7 +213,7 @@ sources:
 
 # Pre-Honeymoon
 
-*Unknown · opened 30 April 1936 at the Lyceum Theatre (Broadway), New York*
+*Unknown · opened 30 April 1936 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -200,12 +221,13 @@ sources:
 | --- | --- |
 | Opened | 1936-04-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-12-12 |
 | Performances | 255 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -220,6 +242,7 @@ No pre-Broadway engagement recorded.
 | Joe Dukes | Louis Jean Heydt |
 | Ken Arnold | Roy Roberts |
 | Millie Marlowe | Julianne Boyd |
+| Millie Marlowe | Marjorie Peterson |
 | Mr. Bell | Franklyn Fox |
 | Mr. Jones | Pass Le Noir |
 | Murphy | Thomas Patrick Dillon |
@@ -235,6 +258,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -243,17 +270,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alford Von Ronkel, Anne Nichols |
 | director (staging) | Alford Von Ronkel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Anne Nichols |
 
 ## Stage Crew
 
@@ -267,6 +298,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Alford Von Ronkel, Anne Nichols |
 | playwright | Alford Von Ronkel |
 
 ## Box Office
@@ -287,7 +319,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

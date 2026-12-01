@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-11-08"
-  closing: null
+  closing: "1928-09-15"
 counts:
   previews: null
   performances: 366
@@ -22,7 +22,7 @@ venues:
     - name: "Maxine Elliott's Theatre"
       city: "New York"
       start: "1927-11-08"
-      end: null
+      end: "1928-09-15"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Michael Jeffrey"
+      performer: "Eliot Cabot"
+      person_id: "29373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norma Besant"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmie Besant"
+      performer: "Andrew J. Lawlor, Jr."
+      person_id: "pbp-andrewjlawlorjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julia"
+      performer: "Abbie Mitchell Cook"
+      person_id: "523"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,8 +143,18 @@ people:
       role: "director"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
   producers:
     - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "Jed Harris"
+      person_id: "54127"
+    - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
   crew: []
@@ -154,7 +192,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -194,12 +231,13 @@ Coquette was adapted for a 1929 United Artists early sound film of the same name
 | --- | --- |
 | Opened | 1927-11-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-09-15 |
 | Performances | 366 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Maxine Elliott's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -214,11 +252,15 @@ No pre-Broadway engagement recorded.
 | Ed Forsythe | Frank Dae |
 | Ethel Thompkins | Phyllis Tyler |
 | Jimmie Besant | Andrew Lawlor Jr. |
+| Jimmie Besant | Andrew J. Lawlor, Jr. |
 | Joe Reynolds | Gaylord Pendleton |
 | Julia | Abbie Mitchell |
+| Julia | Abbie Mitchell Cook |
+| Michael Jeffrey | Eliot Cabot |
 | Michael Jeffrey | Elliot Cabot |
 | Mr. Wentworth | Frederick Burton |
 | Norma Besant | "i" Helen Hayes |
+| Norma Besant | Helen Hayes |
 | Stanley Wentworth | G Albert Smith |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -226,6 +268,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -235,6 +281,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | director | George Abbott |
 
 ## Design
@@ -245,6 +292,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jed Harris, Lee Shubert |
 | producer | Lee Shubert |
 
 ## Stage Crew
@@ -259,6 +307,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ann Preston, George Abbott |
 | playwright | Ann Preston |
 
 ## Box Office
@@ -282,7 +331,6 @@ Act III (Same as Act I. A cold day in March.) Norma and Jimmie have returned hom
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

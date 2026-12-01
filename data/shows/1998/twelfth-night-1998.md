@@ -13,7 +13,7 @@ dates:
   opening: "1998-07-16"
   closing: "1998-08-30"
 counts:
-  previews: null
+  previews: 30
   performances: 53
   intermissions: 0
 runtime_minutes: null
@@ -477,6 +477,7 @@ The play expanded on the musical interludes and riotous disorder expected of the
 | --- | --- |
 | Opened | 1998-07-16 |
 | Previewed from | — |
+| Previews | 30 |
 | Closed | 1998-08-30 |
 | Performances | 53 |
 | Intermissions | 0 |
@@ -519,6 +520,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

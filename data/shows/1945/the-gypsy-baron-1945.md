@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1945-10-06"
-  closing: null
+  closing: "1945-11-10"
 counts:
   previews: null
   performances: 4
@@ -22,7 +22,7 @@ venues:
     - name: "City Center"
       city: "New York"
       start: "1945-10-06"
-      end: null
+      end: "1945-11-10"
       note: null
   pre_broadway:
     flagged: false
@@ -101,6 +101,10 @@ people:
       role: "musical director"
       name: "Julius Rudel"
       person_id: "61356"
+    - department: "music"
+      role: "Musical Director"
+      name: "Julius Rudel"
+      person_id: "61356"
     - department: "direction"
       role: "choreographer"
       name: "Carl Randall"
@@ -109,8 +113,20 @@ people:
       role: "director (staging)"
       name: "Leopold Sachse"
       person_id: "66569"
+    - department: "direction"
+      role: "Staging"
+      name: "Leopold Sachse"
+      person_id: "66569"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Carl Randall"
+      person_id: "14360"
     - department: "design"
       role: "scenic designer"
+      name: "HA Condell"
+      person_id: "42755"
+    - department: "design"
+      role: "Scenic Design"
       name: "HA Condell"
       person_id: "42755"
   producers: []
@@ -150,7 +166,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -180,12 +195,13 @@ sources:
 | --- | --- |
 | Opened | 1945-10-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1945-11-10 |
 | Performances | 4 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | City Center, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -211,16 +227,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Julius Rudel |
 | musical director | Julius Rudel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Carl Randall |
+| Staging | Leopold Sachse |
 | choreographer | Carl Randall |
 | director (staging) | Leopold Sachse |
 
@@ -228,6 +251,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | HA Condell |
 | scenic designer | HA Condell |
 
 ## Producing and Management
@@ -244,7 +268,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Adaptation into English | George Mead |
+| Music | Johann Strauss Jr. |
 
 ## Box Office
 
@@ -264,7 +291,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

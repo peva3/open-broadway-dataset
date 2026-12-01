@@ -7,11 +7,11 @@ aliases: []
 show_type: "opera"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1945-01-12"
-  closing: null
+  closing: "1945-02-10"
 counts:
   previews: null
   performances: 37
@@ -22,7 +22,7 @@ venues:
     - name: "City Center"
       city: "New York"
       start: "1945-01-12"
-      end: null
+      end: "1945-02-10"
       note: null
   pre_broadway:
     flagged: false
@@ -359,6 +359,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Alphonse; Gontran"
+      performer: "Lee Edwards"
+      person_id: "65606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Delivery Person"
+      performer: "George Bakos"
+      person_id: "38331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Policeman"
+      performer: "Roy Ballard"
+      person_id: "96485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Newsboy"
+      performer: "Irene E Sherrock"
+      person_id: "48434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Custom Inspector"
+      performer: "Sylvan Evans"
+      person_id: "102593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Station Master"
+      performer: "Phillip George"
+      person_id: "89910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Custom Inspector"
+      performer: "Nicholas J Insardi"
+      person_id: "84580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Delivery Person"
+      performer: "Bonnie Murray"
+      person_id: "12438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flower-Girl; Chorus"
+      performer: "Loretta Schere"
+      person_id: "68618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Delivery Person"
+      performer: "Jeannette Weise"
+      person_id: "54101"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -379,6 +449,14 @@ people:
       role: "lyricist"
       name: "Marion Farquhar"
       person_id: "74043"
+    - department: "music"
+      role: "Musical Director"
+      name: "Antal Dorati"
+      person_id: "6109"
+    - department: "music"
+      role: "Choral Director"
+      name: "Irving Landau"
+      person_id: "48774"
     - department: "direction"
       role: "choreographer"
       name: "Léonide Massine"
@@ -387,6 +465,14 @@ people:
       role: "director (staging)"
       name: "Ralph Herbert"
       person_id: "91080"
+    - department: "direction"
+      role: "Staging"
+      name: "Ralph Herbert"
+      person_id: "91080"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Léonide Massine"
+      person_id: "70543"
     - department: "design"
       role: "costume designer"
       name: "Ladislas Czettel"
@@ -395,8 +481,19 @@ people:
       role: "scenic designer"
       name: "Richard Rychtarik"
       person_id: "93107"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard Rychtarik"
+      person_id: "93107"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ladislas Czettel"
+      person_id: "64494"
   producers:
     - role: "producer"
+      name: "Yolanda Mero Irian"
+      person_id: "112290"
+    - role: "Producer"
       name: "Yolanda Mero Irian"
       person_id: "112290"
   crew: []
@@ -435,7 +532,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -465,12 +561,13 @@ sources:
 | --- | --- |
 | Opened | 1945-01-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1945-02-10 |
 | Performances | 37 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | City Center, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -481,6 +578,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alphonse | Lee Edwards |
+| Alphonse; Gontran | Lee Edwards |
 | Ballet | Stephen Billings |
 | Ballet | Deanne Benmore |
 | Ballet | Elmer Maddox |
@@ -513,12 +611,21 @@ No pre-Broadway engagement recorded.
 | Chorus | Rosalind Guest |
 | Chorus | Roy Ballard |
 | Chorus | Salvatore Cosentino |
+| Chorus; Custom Inspector | Sylvan Evans |
+| Chorus; Custom Inspector | Nicholas J Insardi |
+| Chorus; Delivery Person | Bonnie Murray |
+| Chorus; Delivery Person | George Bakos |
+| Chorus; Delivery Person | Jeannette Weise |
+| Chorus; Newsboy | Irene E Sherrock |
+| Chorus; Policeman | Roy Ballard |
+| Chorus; Station Master | Phillip George |
 | Comte Raoul de Gardefu | Brian Lawrence |
 | Custom Inspector | Sylvan Evans |
 | Delivery Person | Bonnie Murray |
 | Delivery Person | Doris Sward |
 | Delivery Person | George Bakos |
 | Evelyn | Lillian Andersen |
+| Flower-Girl; Chorus | Loretta Schere |
 | Gabrielle | Frances Watkins |
 | Jackson | David Morris |
 | Metella | Marion Carter |
@@ -534,10 +641,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Irving Landau |
+| Musical Director | Antal Dorati |
 | choral director | Irving Landau |
 | composer | Jacques Offenbach |
 | lyricist | Marion Farquhar |
@@ -547,6 +660,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Léonide Massine |
+| Staging | Ralph Herbert |
 | choreographer | Léonide Massine |
 | director (staging) | Ralph Herbert |
 
@@ -554,6 +669,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ladislas Czettel |
+| Scenic Design | Richard Rychtarik |
 | costume designer | Ladislas Czettel |
 | scenic designer | Richard Rychtarik |
 
@@ -561,6 +678,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Yolanda Mero Irian |
 | producer | Yolanda Mero Irian |
 
 ## Stage Crew
@@ -575,6 +693,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Felix Brentano, Louis Verneuil |
+| Music | Jacques Offenbach |
+| Musical Version | Antal Dorati, Marian Farquhar |
 | bookwriter | Frank Torloff |
 
 ## Box Office
@@ -595,7 +716,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

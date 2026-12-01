@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "B.S. Moss's Broadway Theatre"
       city: "New York"
       start: "1930-12-08"
       end: "1931-05-02"
@@ -702,6 +702,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Richard Carle"
+      person_id: "92578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elisabeth Welch"
+      person_id: "29407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dopey"
+      performer: "William Culloo"
+      person_id: "110453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Cortlandt Jenks; An Interne"
+      performer: "Paul Huber"
+      person_id: "87705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Owen Coll"
+      person_id: "86396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warings Pennsylvanians"
+      performer: "Fred C. Buck, Jr."
+      person_id: "pbp-fredcbuckjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Mildred Espy"
+      person_id: "79749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Nurse; Show Girl"
+      performer: "Hilda Knight"
+      person_id: "47002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Don Knobloch"
+      person_id: "24011"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -718,15 +781,62 @@ people:
       role: "conductor"
       name: "Max Meth"
       person_id: "77372"
+    - department: "music"
+      role: "Musical Director"
+      name: "Al Goodman"
+      person_id: "1586"
+    - department: "music"
+      role: "Conductor"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "music"
+      role: "Orchestration"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "direction"
       role: "choreographer (additional choreography)"
+      name: "Fred Waring"
+      person_id: "36702"
+    - department: "direction"
+      role: "Director"
+      name: "Monty Woolley"
+      person_id: "81761"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Hale"
+      person_id: "38857"
+    - department: "direction"
+      role: "Special Numbers Staging and Direction"
       name: "Fred Waring"
       person_id: "36702"
     - department: "design"
       role: "costume designer"
       name: "Charles Le Maire"
       person_id: "16630"
-  producers: []
+    - department: "design"
+      role: "Scenic Design Sketches"
+      name: "Peter Arno"
+      person_id: "89000"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peter Arno"
+      person_id: "89000"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Dale Stetson"
+      person_id: "20545"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Clark Robinson"
+      person_id: "18727"
+  producers:
+    - role: "Producer"
+      name: "E Ray Goetz"
+      person_id: "26210"
   crew:
     - role: "assistant stage manager"
       name: "Billy Culloo"
@@ -734,6 +844,15 @@ people:
     - role: "stage manager"
       name: "Murray Jay Queen"
       person_id: "83041"
+    - role: "Stage Manager"
+      name: "Murray Jay Queen"
+      person_id: "83041"
+    - role: "Assistant Stage Manager"
+      name: "Ward Arnold"
+      person_id: "109427"
+    - role: "Assistant Stage Manager"
+      name: "William Culloo"
+      person_id: "110453"
   orchestra: []
   replacements: []
 box_office:
@@ -792,7 +911,7 @@ sources:
 
 # The New Yorkers
 
-*Original musical · opened 08 December 1930 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 08 December 1930 at the B.S. Moss's Broadway Theatre, New York*
 
 ## Summary
 
@@ -805,11 +924,12 @@ The musical introduced "Love for Sale", one of Porter's most notable songs, whic
 | --- | --- |
 | Opened | 1930-12-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-05-02 |
 | Performances | 168 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | B.S. Moss's Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -825,9 +945,11 @@ No pre-Broadway engagement recorded.
 | Alfredo Gomez | Maurice Lapue |
 | Alice Wentworth | Hope Williams |
 | Assistant Nurse | Hilda Knight |
+| Assistant Nurse; Show Girl | Hilda Knight |
 | Attendant at Sing Sing | Donald McGinnis |
 | Boy | Vincent Curran |
 | Boy | Charles Conkling |
+| Boy | Don Knobloch |
 | Boy | Don Knoblock |
 | Boy | Frank Ericson |
 | Boy | Jack Tucker |
@@ -863,12 +985,15 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Melva Cornell |
 | Dancing Girl | Mickey MacKillop |
 | Dancing Girl | Mildred Espey |
+| Dancing Girl | Mildred Espy |
 | Dancing Girl | Muriel Reed |
 | Dancing Girl | Barbara Smith |
 | Dancing Girl | Norma Taylor |
 | Dancing Girl | Pansy Manness |
+| Dopey | William Culloo |
 | Dopey | Billy Culloo |
 | Dr. Cortlandt Jenks/An Interne | Paul Huber |
+| Dr. Cortlandt Jenks; An Interne | Paul Huber |
 | Dr. Windham Wentworth | Charles Angelo |
 | Feet McGeehan | Tammany Young |
 | Felix | Chester Bree |
@@ -897,6 +1022,9 @@ No pre-Broadway engagement recorded.
 | Show Girl | Marian Carew |
 | Show Girl | Marion Nevans |
 | Show Girl | Meta Brewster |
+| Unnamed role | Elisabeth Welch |
+| Unnamed role | Owen Coll |
+| Unnamed role | Richard Carle |
 | Warings Pennsylvanians | Stuart Churchill |
 | Warings Pennsylvanians | Will I Townsend |
 | Warings Pennsylvanians | Will Morgan |
@@ -916,6 +1044,7 @@ No pre-Broadway engagement recorded.
 | Warings Pennsylvanians | Nelson A Keller |
 | Warings Pennsylvanians | Paul Sterrett |
 | Warings Pennsylvanians | Scott F Bates |
+| Warings Pennsylvanians | Fred C. Buck, Jr. |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -923,10 +1052,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Max Meth |
+| Musical Director | Al Goodman |
+| Orchestration | Hans Spialek |
 | composer | Cole Porter |
 | conductor | Max Meth |
 | orchestrator | Hans Spialek |
@@ -935,24 +1071,36 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Hale |
+| Director | Monty Woolley |
+| Special Numbers Staging and Direction | Fred Waring |
 | choreographer (additional choreography) | Fred Waring |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire, Peter Arno |
+| Lighting Design | Clark Robinson |
+| Scenic Design | Dale Stetson |
+| Scenic Design Sketches | Peter Arno |
 | costume designer | Charles Le Maire |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Leon Spachner |
+| Producer | E Ray Goetz |
+| Publicity Representative | Marc Lachmann |
 | business manager | Leon Spachner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ward Arnold, William Culloo |
+| Stage Manager | Murray Jay Queen |
 | assistant stage manager | Billy Culloo |
 | stage manager | Murray Jay Queen |
 
@@ -964,6 +1112,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Herbert Fields |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
+| Production Supervisor | E Ray Goetz |
+| Source Material | E Ray Goetz, Peter Arno |
+| Technical Supervisor | Albert Rights |
 | bookwriter | Herbert Fields |
 | source material (based on sketches) | Peter Arno |
 | source material (based on story) | E Ray Goetz |

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-10-04"
   opening: "1996-10-17"
   closing: "1996-12-29"
 counts:
-  previews: null
+  previews: 15
   performances: 85
   intermissions: 0
 runtime_minutes: null
@@ -100,12 +100,47 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Wilhelm Furtwängler"
+      performer: "Daniel Massey"
+      person_id: "21000"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Wilhelm Furtwängler"
+      performer: "Richard Clarke"
+      person_id: "92600"
+      covers: null
+      start: null
+      end: null
+    - character: "Helmuth Rode; Major Steve Arnold"
+      performer: "Mark La Mura"
+      person_id: "74694"
+      covers: null
+      start: null
+      end: null
+    - character: "Emmi Straube; Tamara Sachs"
+      performer: "Vera Farmiga"
+      person_id: "pbp-verafarmiga"
+      covers: null
+      start: null
+      end: null
+    - character: "Lieutenant David Wills"
+      performer: "Tony Gillan"
+      person_id: "105896"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "David Jones"
+      person_id: "21893"
+    - department: "direction"
+      role: "Director"
       name: "David Jones"
       person_id: "21893"
     - department: "design"
@@ -124,6 +159,26 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Wallace G. Lane, Jr."
+      person_id: "pbp-wallaceglanejr"
   producers:
     - role: "producer"
       name: "Duncan C Weldon"
@@ -131,11 +186,29 @@ people:
     - role: "producer (co-producer)"
       name: "Hildy Parks"
       person_id: "47057"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Producer"
+      name: "Duncan C Weldon"
+      person_id: "25925"
+    - role: "Co-Producer"
+      name: "Hildy Parks"
+      person_id: "47057"
   crew:
     - role: "production stage manager"
       name: "Bob Borod"
       person_id: "11940"
     - role: "stage manager"
+      name: "David Sugarman"
+      person_id: "22327"
+    - role: "Production Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Stage Manager"
       name: "David Sugarman"
       person_id: "22327"
   orchestra: []
@@ -233,11 +306,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -274,7 +344,8 @@ Taking Sides is a 1995 play by British playwright Ronald Harwood, about the post
 | Field | Value |
 | --- | --- |
 | Opened | 1996-10-17 |
-| Previewed from | — |
+| Previewed from | 1996-10-04 |
+| Previews | 15 |
 | Closed | 1996-12-29 |
 | Performances | 85 |
 | Intermissions | 0 |
@@ -300,12 +371,22 @@ No pre-Broadway engagement recorded.
 | Tamara Sachs | Ann Dowd |
 | Unnamed role | Daniel Massey |
 | Unnamed role | Richard Clarke |
+| Wilhelm Furtwängler | Daniel Massey |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Emmi Straube; Tamara Sachs | Vera Farmiga | Understudy/Swing |
+| Helmuth Rode; Major Steve Arnold | Mark La Mura | Understudy/Swing |
+| Lieutenant David Wills | Tony Gillan | Understudy/Swing |
+| Wilhelm Furtwängler | Richard Clarke | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -315,12 +396,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Jones |
 | director | David Jones |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Wallace G. Lane, Jr. |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Howell Binkley |
+| Scenic Design | David Jenkins |
+| Sound Design | Peter Fitzgerald |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Howell Binkley |
 | scenic designer | David Jenkins |
@@ -330,6 +417,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc., Jon Bierman |
+| Casting | Janet Foster, Meg Simon |
+| Co-Producer | Hildy Parks |
+| General Manager | Marvin A. Krauss Associates |
+| Marketing | Leanne Schanzer Promotions |
+| Press Representative | David Gersten, David P Rothenberg |
+| Producer | Alexander H Cohen, Duncan C Weldon, Max Cooper |
 | advertising | Grey Entertainment & Media |
 | casting | Meg Simon |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -341,6 +435,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert L Borod |
+| Stage Manager | David Sugarman |
 | production stage manager | Bob Borod |
 | stage manager | David Sugarman |
 
@@ -352,6 +448,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Deborah Hecht |
+| Original Presenter | Minerva Theatre |
+| Photographer | Joan Marcus |
+| Writer | Ronald Harwood |
 | dialect coach | Deborah Hecht |
 | playwright | Ronald Harwood |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -387,15 +487,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

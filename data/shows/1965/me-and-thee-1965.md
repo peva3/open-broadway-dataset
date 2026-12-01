@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-11-30"
   opening: "1965-12-07"
   closing: "1965-12-07"
 counts:
-  previews: null
+  previews: 7
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -51,12 +51,69 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dr. Grant Reeves"
+      performer: "Charles Braswell"
+      person_id: "16004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Carter"
+      performer: "Barbara Britton"
+      person_id: "8151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lela"
+      performer: "Carolan Daniels"
+      person_id: "14853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Carter"
+      performer: "Durward Kirby"
+      person_id: "25950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger Carter"
+      performer: "Randy Kirby"
+      person_id: "91376"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Alice Carter; Lela"
+      performer: "Lynn Bernay"
+      person_id: "70408"
+      covers: null
+      start: null
+      end: null
+    - character: "Roger Carter"
+      performer: "David Eliscu"
+      person_id: "pbp-davideliscu"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Grant Reeves; Paul Carter"
+      performer: "Earl Rowe"
+      person_id: "26431"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Perry Bruskin"
+      person_id: "88929"
+    - department: "direction"
+      role: "Director"
       name: "Perry Bruskin"
       person_id: "88929"
     - department: "design"
@@ -67,14 +124,35 @@ people:
       role: "lighting designer"
       name: "V C Fuqua"
       person_id: "106487"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Charles Evans"
+      person_id: "16261"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles Evans"
+      person_id: "16261"
+    - department: "design"
+      role: "Lighting Design"
+      name: "V C Fuqua"
+      person_id: "106487"
   producers:
     - role: "producer"
+      name: "Delancey Prods"
+      person_id: "22830"
+    - role: "Producer"
       name: "Delancey Prods"
       person_id: "22830"
   crew:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "Production Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Stage Manager"
+      name: "David Eliscu"
+      person_id: "pbp-davideliscu"
   orchestra: []
   replacements: []
 box_office:
@@ -106,12 +184,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -137,7 +212,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1965-12-07 |
-| Previewed from | — |
+| Previewed from | 1965-11-30 |
+| Previews | 7 |
 | Closed | 1965-12-07 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -153,15 +229,28 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alice Carter | Barbara Britton |
+| Dr. Grant Reeves | Charles Braswell |
+| Lela | Carolan Daniels |
+| Paul Carter | Durward Kirby |
 | Performer | Charles Braswell |
 | Performer | Durward Kirby |
 | Performer | Barbara Britton |
+| Roger Carter | Randy Kirby |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice Carter; Lela | Lynn Bernay | Understudy/Swing |
+| Dr. Grant Reeves; Paul Carter | Earl Rowe | Understudy/Swing |
+| Roger Carter | David Eliscu | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -171,12 +260,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Perry Bruskin |
 | director | Perry Bruskin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles Evans |
+| Lighting Design | V C Fuqua |
+| Scenic Design | Charles Evans |
 | lighting designer | V C Fuqua |
 | scenic designer | Charles Evans |
 
@@ -184,12 +277,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | David Lipsky |
+| Producer | Delancey Prods |
 | producer | Delancey Prods |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Janney |
+| Stage Manager | David Eliscu |
 | production stage manager | Ben Janney |
 
 ## Orchestra
@@ -200,6 +297,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music and Theme Song "Me and Thee" | Charles Horine, George Fischoff, Hank Miles |
+| Writer | Charles Horine |
 | playwright | Charles Houne |
 
 ## Box Office
@@ -220,8 +319,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -229,7 +326,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

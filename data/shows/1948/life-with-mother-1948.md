@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Whitney"
+      performer: "David Frank"
+      person_id: "21739"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -154,12 +161,23 @@ people:
       role: "director"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "costume designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
+      name: "Oscar Serlin"
+      person_id: "86268"
+    - role: "Producer"
       name: "Oscar Serlin"
       person_id: "86268"
   crew:
@@ -169,6 +187,12 @@ people:
     - role: "stage manager"
       name: "Windsor Lewis"
       person_id: "111919"
+    - role: "Stage Manager"
+      name: "Windsor Lewis"
+      person_id: "111919"
+    - role: "Assistant Stage Manager"
+      name: "John Armstrong"
+      person_id: "56787"
   orchestra: []
   replacements: []
 box_office:
@@ -232,6 +256,7 @@ sources:
 | --- | --- |
 | Opened | 1948-10-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-06-04 |
 | Performances | 262 |
 | Intermissions | 0 |
@@ -262,6 +287,7 @@ No pre-Broadway engagement recorded.
 | Michael | Michael Smith |
 | Mrs. Willoughby | Amy Douglass |
 | Vinnie | Dorothy Stickney |
+| Whitney | David Frank |
 | Whitney | "ii" David Frank |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -269,6 +295,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -280,18 +310,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | director | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Donald Oenslager |
 | costume designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Clifford Strohl Associates |
+| General Manager | John Tuerk |
+| Press Assistant | Raymond Ericson |
+| Press Representative | Harry Forwood |
+| Producer | Oscar Serlin |
 | advertising | Clifford Strohl Assoc |
 | general manager | John Tuerk |
 | press assistant | Raymond Ericson |
@@ -302,6 +339,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Armstrong |
+| Stage Manager | Windsor Lewis |
 | assistant stage manager | John Armstrong |
 | stage manager | Windsor Lewis |
 
@@ -313,6 +352,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. McClintic | James Neilson |
+| Assistant to Mr. Oenslager (Costumes) | Joseph Fretwell III |
+| Assistant to Mr. Oenslager (Setting) | Frederick Stover |
+| Based on Stories by | Clarence Day |
+| Country home setting | Donald Oenslager |
+| Town house setting | Stewart Chaney |
+| Writer | Howard Lindsay, Russel Crouse |
 | assistant to mr. mcclintic | James Neilson |
 | assistant to mr. oenslager (costumes) | Joseph Fretwell III |
 | assistant to mr. oenslager (setting) | Frederick Stover |

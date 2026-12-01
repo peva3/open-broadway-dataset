@@ -13,7 +13,7 @@ dates:
   opening: "1976-02-24"
   closing: "1976-07-03"
 counts:
-  previews: null
+  previews: 8
   performances: 150
   intermissions: 0
 runtime_minutes: null
@@ -72,7 +72,26 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Gambler; Joan's Voices; Judge; Messenger; Wiseman"
+      performer: "Judd Hirsch"
+      person_id: "60644"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Abe; Cohn; Gambler; Judge; Messenger; Wiseman"
+      performer: "Herman O Arbeit"
+      person_id: "46827"
+      covers: null
+      start: null
+      end: null
+    - character: "Joan"
+      performer: "Kristin Van Buren"
+      person_id: "64169"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -84,6 +103,18 @@ people:
       role: "director"
       name: "Marshall W Mason"
       person_id: "75007"
+    - department: "direction"
+      role: "Director"
+      name: "Marshall W Mason"
+      person_id: "75007"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "John H Davis"
+      person_id: "57616"
+    - department: "direction"
+      role: "Director"
+      name: "José Quintero"
+      person_id: "60421"
     - department: "design"
       role: "sound designer"
       name: "Charles London"
@@ -104,11 +135,37 @@ people:
       role: "special effects designer"
       name: "Robert E McCarthy"
       person_id: "94029"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Design"
+      name: "Charles London"
+      person_id: "16657"
+    - department: "design"
+      role: "Sound Design"
+      name: "George Hansen"
+      person_id: "pbp-georgehansen"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Harry Rigby"
+      person_id: "44342"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
       name: "Harry Rigby"
       person_id: "44342"
   crew:
@@ -118,8 +175,33 @@ people:
     - role: "production stage manager"
       name: "Robert Vandergriff"
       person_id: "94924"
+    - role: "Stage Manager"
+      name: "Dan Hild"
+      person_id: "20662"
+    - role: "Stage Manager"
+      name: "Greg Taylor"
+      person_id: "41917"
+    - role: "Stage Manager"
+      name: "Robert Vandergriff"
+      person_id: "94924"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Heffernan"
+      person_id: "pbp-johnheffernan"
+      character: "Abe"
+    - role: "Replacement Performer"
+      name: "Charles Durning"
+      person_id: "16205"
+      character: "Cohn"
+    - role: "Replacement Performer"
+      name: "Leonard Frey"
+      person_id: "66374"
+      character: "Gambler; Judge; Messenger; Wiseman"
+    - role: "Replacement Performer"
+      name: "Lynn Redgrave"
+      person_id: "70465"
+      character: "Joan"
 box_office:
   source: null
   first_week: null
@@ -194,11 +276,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -235,6 +315,7 @@ Knock Knock is a play written by American author, cartoonist and playwright Jule
 | --- | --- |
 | Opened | 1976-02-24 |
 | Previewed from | — |
+| Previews | 8 |
 | Closed | 1976-07-03 |
 | Performances | 150 |
 | Intermissions | 0 |
@@ -252,6 +333,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Abe | Neil Flanagan |
 | Cohn | Daniel Seltzer |
+| Gambler; Joan's Voices; Judge; Messenger; Wiseman | Judd Hirsch |
 | Joan | Kristin Van Buren |
 | Joan | Nancy Snyder |
 | Judge | Judd Hirsch |
@@ -261,7 +343,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abe; Cohn; Gambler; Judge; Messenger; Wiseman | Herman O Arbeit | Understudy/Swing |
+| Joan | Kristin Van Buren | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abe | John Heffernan | Replacement Performer |
+| Cohn | Charles Durning | Replacement Performer |
+| Gambler; Judge; Messenger; Wiseman | Leonard Frey | Replacement Performer |
+| Joan | Lynn Redgrave | Replacement Performer |
 
 ## Music
 
@@ -271,6 +365,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | John H Davis |
+| Director | José Quintero, Marshall W Mason |
 | assistant director | John H Davis |
 | director | Marshall W Mason |
 
@@ -278,6 +374,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Dennis Parichy |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Charles London, George Hansen |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Dennis Parichy |
 | scenic designer | John Lee Beatty |
@@ -288,6 +388,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Casting | Rob Thirkield |
+| Casting Consultant | Feuer &amp; Ritzer |
+| General Manager | Leonard Soloway |
+| Press | Henry Luhrman Associates |
+| Producer | Harry Rigby, Terry Allen Kramer |
 | advertising | Mike Mones |
 | casting | Rob Thirkield |
 | casting consultant | Feuer  Ritzer |
@@ -301,6 +407,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Dan Hild, Greg Taylor, Robert Vandergriff |
 | production stage manager | Robert Vandergriff |
 | stage manager | Greg Taylor |
 
@@ -312,6 +419,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Manager | John Corkill |
+| Photographer | Martha Swope |
+| Produced by Arrangement with | The Circle Repertory Company |
+| Special Effects | Robert E McCarthy |
+| Writer | Jules Feiffer |
 | playwright | Jules Feiffer |
 | production photographer | Martha Swope |
 | theatre owner / operator | David J Cogan |
@@ -344,13 +456,12 @@ When Feiffer discussed Knock Knock, he considered that aspects of it can be a me
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

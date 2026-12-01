@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-10-14"
   opening: "1965-10-17"
   closing: "1966-06-11"
 counts:
@@ -381,7 +381,165 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Daisy Gamble; Melinda"
+      performer: "Barbara Harris"
+      person_id: "8245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dan Resin"
+      person_id: "20733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flora; Dancing Ensemble"
+      performer: "Carol Flemming"
+      person_id: "14717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Muriel Bunson; Dancing Ensemble"
+      performer: "Barbara Monte Britton"
+      person_id: "8330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rae Allen"
+      person_id: "90908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Preston; Dancing Ensemble"
+      performer: "William Reilly"
+      person_id: "111376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly Wainwhistle; Dancing Ensemble"
+      performer: "Hanne Marie Reiner"
+      person_id: "43084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prudence Cumming; Dancing Ensemble"
+      performer: "Barbara Remington"
+      person_id: "8361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millard Cross; Dancing Ensemble; Student"
+      performer: "Gerald M. Teijelo Jr."
+      person_id: "39904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Louis Gasparinetti"
+      person_id: "69088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blackamoor; Dancing Ensemble"
+      performer: "Bernard Johnson"
+      person_id: "9623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Kazimir Kokic"
+      person_id: "62924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Ronald Bennett Stratton"
+      person_id: "95727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "T.A.A. Official"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Daisy Gamble; Melinda"
+      performer: "Rita Gardner"
+      person_id: "93476"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Mark Bruckner; Edward Moncrief"
+      performer: "Hal Linden"
+      person_id: "42911"
+      covers: null
+      start: null
+      end: null
+    - character: "Themistocles Kriakos"
+      performer: "Gordon Dilworth"
+      person_id: "41266"
+      covers: null
+      start: null
+      end: null
+    - character: "Samuel Welles; Sir Hubert Insdale"
+      performer: "Michael Lewis"
+      person_id: "78898"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Hatch"
+      performer: "Pat Lysinger"
+      person_id: "86820"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Conrad Bruckner"
+      performer: "Art Matthews"
+      person_id: "6791"
+      covers: null
+      start: null
+      end: null
+    - character: "Warren Smith"
+      performer: "Dan Resin"
+      person_id: "20733"
+      covers: null
+      start: null
+      end: null
+    - character: "T.A.A. Official"
+      performer: "Ken Richards"
+      person_id: "63222"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Welles"
+      performer: "Jeannette Seibert"
+      person_id: "54098"
+      covers: null
+      start: null
+      end: null
+    - character: "Evans Bolagard"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -405,6 +563,18 @@ people:
       role: "musical director"
       name: "Theodore Saidenberg"
       person_id: "104191"
+    - department: "music"
+      role: "Musical Director"
+      name: "Theodore Saidenberg"
+      person_id: "104191"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Dance music"
+      name: "Betty Walberg"
+      person_id: "10844"
     - department: "direction"
       role: "choreographer"
       name: "\"ii\" Herbert Ross"
@@ -421,6 +591,14 @@ people:
       role: "director"
       name: "Robert Lewis"
       person_id: "94419"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Lewis"
+      person_id: "94419"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Herbert Ross"
+      person_id: "46704"
     - department: "design"
       role: "costume designer"
       name: "Freddy Wittop"
@@ -429,6 +607,22 @@ people:
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "Alan Jay Lerner"
@@ -436,6 +630,9 @@ people:
     - role: "producer (in association with)"
       name: "Rogo Productions"
       person_id: "95474"
+    - role: "Producer"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
   crew:
     - role: "assistant stage manager"
       name: "Bill Siegler"
@@ -446,8 +643,63 @@ people:
     - role: "production stage manager"
       name: "Ross Bowman"
       person_id: "96385"
+    - role: "Production Stage Manager"
+      name: "Ross Bowman"
+      person_id: "96385"
+    - role: "Stage Manager"
+      name: "Pat Chandler"
+      person_id: "86773"
+    - role: "Stage Manager"
+      name: "Edward Preston"
+      person_id: "28222"
+    - role: "Assistant Stage Manager"
+      name: "Bill Siegler"
+      person_id: "11277"
+    - role: "Assistant Stage Manager"
+      name: "Louis Kosman"
+      person_id: "69155"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Pat Lysinger"
+      person_id: "86820"
+      character: "Daisy Gamble; Melinda"
+    - role: "Replacement Performer"
+      name: "Paul Reid Roman"
+      person_id: "87934"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Richard Lyle"
+      person_id: "92934"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Basil Thompson"
+      person_id: "pbp-basilthompson"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Ellen Everett"
+      person_id: "pbp-elleneverett"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Dan Resin"
+      person_id: "20733"
+      character: "Dr. Mark Bruckner; Dr. Paul Bruckner"
+    - role: "Replacement Performer"
+      name: "Art Matthews"
+      person_id: "6791"
+      character: "Edward Moncrief"
+    - role: "Replacement Performer"
+      name: "Paul Eichel"
+      person_id: "87581"
+      character: "Evans Bolagard"
+    - role: "Replacement Performer"
+      name: "Herbert Surface"
+      person_id: "46736"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Howard Kahl"
+      person_id: "47450"
+      character: "Singing Ensemble; T.A.A. Official; Dr. Conrad Bruckner"
 box_office:
   source: null
   first_week: null
@@ -522,11 +774,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -562,7 +812,8 @@ On a Clear Day You Can See Forever is a musical with music by Burton Lane and a 
 | Field | Value |
 | --- | --- |
 | Opened | 1965-10-17 |
-| Previewed from | — |
+| Previewed from | 1965-10-14 |
+| Previews | unknown |
 | Closed | 1966-06-11 |
 | Performances | 280 |
 | Intermissions | 1 |
@@ -579,14 +830,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Blackamoor | Bernard Johnson |
+| Blackamoor; Dancing Ensemble | Bernard Johnson |
 | Daisy Gamble/Melinda | Barbara Harris |
+| Daisy Gamble; Melinda | Barbara Harris |
 | Dancing Ensemble | Sterling Clark |
 | Dancing Ensemble | Bettye Jenkins |
 | Dancing Ensemble | William Reilly |
 | Dancing Ensemble | Charlene Mehl |
 | Dancing Ensemble | Gerald M. Teijelo Jr. |
 | Dancing Ensemble | Kasimir Kokich |
+| Dancing Ensemble | Kazimir Kokic |
 | Dancing Ensemble | Leslie Franzos |
+| Dancing Ensemble | Louis Gasparinetti |
 | Dancing Ensemble | Louis Kosman |
 | Dancing Ensemble | Luigi Gasparinetti |
 | Dancing Ensemble | Marco Pogacar |
@@ -594,18 +849,25 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Barbara Monte |
 | Dancing Ensemble | Rita Agnese |
 | Dancing Ensemble | Ronald B Stratton |
+| Dancing Ensemble | Ronald Bennett Stratton |
 | Dolly Wainwhistle | Hanne Marie Reiner |
+| Dolly Wainwhistle; Dancing Ensemble | Hanne Marie Reiner |
 | Dr. Conrad Bruckner | Michael Lewis |
 | Dr. Mark Bruckner | Hal Linden |
 | Dr. Mark Bruckner | John Cullum |
 | Dr. Paul Bruckner | Gerry Matthews |
 | Edward Moncrief | Clifford David |
 | Evans Bolagard | Hamilton Camp |
+| Flora; Dancing Ensemble | Carol Flemming |
+| James Preston; Dancing Ensemble | William Reilly |
 | Maggie | Carol Flemming |
 | Melinda | Rita Gardner |
+| Millard Cross; Dancing Ensemble; Student | Gerald M. Teijelo Jr. |
 | Mrs. Hatch | Evelyn Page |
 | Mrs. Welles | Blanche Collins |
+| Muriel Bunson; Dancing Ensemble | Barbara Monte Britton |
 | Prudence Cumming | Barbara Remington |
+| Prudence Cumming; Dancing Ensemble | Barbara Remington |
 | Samuel Welles | Gordon Dilworth |
 | Singing Ensemble | Stokey Gray |
 | Singing Ensemble | Zona Kennedy |
@@ -626,19 +888,51 @@ No pre-Broadway engagement recorded.
 | Sir Hubert Insdale | Byron Webster |
 | Student | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | T.A.A. Official | "ii" David Thomas |
+| T.A.A. Official | David Thomas |
 | Themistocles Kriakos | Titos Vandis |
+| Unnamed role | Dan Resin |
+| Unnamed role | Rae Allen |
 | Warren Smith | William Daniels |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Daisy Gamble; Melinda | Rita Gardner | Understudy/Swing |
+| Dr. Conrad Bruckner | Art Matthews | Understudy/Swing |
+| Dr. Mark Bruckner; Edward Moncrief | Hal Linden | Understudy/Swing |
+| Evans Bolagard | David Thomas | Understudy/Swing |
+| Mrs. Hatch | Pat Lysinger | Understudy/Swing |
+| Mrs. Welles | Jeannette Seibert | Understudy/Swing |
+| Samuel Welles; Sir Hubert Insdale | Michael Lewis | Understudy/Swing |
+| T.A.A. Official | Ken Richards | Understudy/Swing |
+| Themistocles Kriakos | Gordon Dilworth | Understudy/Swing |
+| Warren Smith | Dan Resin | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Daisy Gamble; Melinda | Pat Lysinger | Replacement Performer |
+| Dancing Ensemble | Paul Reid Roman | Replacement Performer |
+| Dancing Ensemble | Richard Lyle | Replacement Performer |
+| Dancing Ensemble | Basil Thompson | Replacement Performer |
+| Dancing Ensemble | Ellen Everett | Replacement Performer |
+| Dr. Mark Bruckner; Dr. Paul Bruckner | Dan Resin | Replacement Performer |
+| Edward Moncrief | Art Matthews | Replacement Performer |
+| Evans Bolagard | Paul Eichel | Replacement Performer |
+| Singing Ensemble | Herbert Surface | Replacement Performer |
+| Singing Ensemble; T.A.A. Official; Dr. Conrad Bruckner | Howard Kahl | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Dance music | Betty Walberg |
+| Music Orchestrations | Robert Russell Bennett |
+| Musical Director | Theodore Saidenberg |
 | composer | Richard Rodgers |
 | dance music | Betty Walberg |
 | lyricist | Alan Jay Lerner |
@@ -649,6 +943,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Herbert Ross |
+| Director | Robert Lewis |
 | assistant to the choreographer | Nora Kaye |
 | assistant to the director | Judd Mathison |
 | choreographer | "ii" Herbert Ross |
@@ -658,6 +954,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Freddy Wittop |
+| Hair Design | Ronald Demann |
+| Lighting Design | Feder |
+| Scenic Design | Oliver Smith |
 | costume designer | Freddy Wittop |
 | hair designer | Ronald De Mann |
 
@@ -665,6 +965,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Business Manager | Ronald S Lee |
+| General Manager | Barry Kobrin, Irving Squires |
+| General Press Representative | Barry Kobrin, The Mike Merrick Company |
+| Producer | Alan Jay Lerner |
 | advertising | Lawrence Weiner And Associates |
 | business manager | Ronald Lee |
 | general manager | Irving Squires |
@@ -676,6 +981,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bill Siegler, Louis Kosman |
+| Production Stage Manager | Ross Bowman |
+| Stage Manager | Edward Preston, Pat Chandler |
 | assistant stage manager | Bill Siegler |
 | production stage manager | Ross Bowman |
 | stage manager | Edward Preston |
@@ -688,6 +996,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Alan Jay Lerner |
+| Dance Captain | Gerald M. Teijelo Jr. |
+| Lyrics | Alan Jay Lerner |
+| Miss Harris' modern clothes | Donald Brooks |
+| Music | Burton Lane |
+| Music Contractor | Sol Gusikoff |
+| Music Copyist | Bob Haring Jr. |
+| Music continuity and vocals | Trude Rittman |
+| Produced in association with | Rogo Productions |
+| Production Supervisor | Stone Widney |
 | assistant to mr. feder | Rae Meltzer |
 | assistant to mr. smith | David Guthrie |
 | assistant to mr. wittop | Mary McKinley |
@@ -731,14 +1049,13 @@ Daisy goes to the airport, ready to return home. Her ESP powers warn her that th
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

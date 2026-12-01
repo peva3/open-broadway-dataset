@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-09-27"
-  closing: null
+  closing: "1927-10-01"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Belmont Theatre"
       city: "New York"
       start: "1927-09-27"
-      end: null
+      end: "1927-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -87,6 +87,9 @@ people:
     - role: "producer"
       name: "L M Simmons"
       person_id: "64365"
+    - role: "Producer"
+      name: "L M Simmons"
+      person_id: "64365"
   crew: []
   orchestra: []
   replacements: []
@@ -122,7 +125,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -162,12 +164,13 @@ It premiered at the Kings Theatre, Southsea before transferring to St James's Th
 | --- | --- |
 | Opened | 1927-09-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-10-01 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belmont Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -191,6 +194,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -207,6 +214,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | L M Simmons |
 | producer | L M Simmons |
 
 ## Stage Crew
@@ -221,6 +229,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bernard J McOwen |
 | playwright | Bernard J McOwen |
 
 ## Box Office
@@ -241,7 +250,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

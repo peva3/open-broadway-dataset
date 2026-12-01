@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-03-01"
-  closing: null
+  closing: "1933-06-01"
 counts:
   previews: null
   performances: 110
@@ -22,7 +22,7 @@ venues:
     - name: "Times Square Theatre"
       city: "New York"
       start: "1933-03-01"
-      end: null
+      end: "1933-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dillon Todd"
+      performer: "Anderson Lawler"
+      person_id: "4504"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,12 +143,23 @@ people:
       role: "director (staging)"
       name: "Thomas Mitchell"
       person_id: "104661"
+    - department: "direction"
+      role: "Staging"
+      name: "Thomas Mitchell"
+      person_id: "104661"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
+      name: "Arch Selwyn"
+      person_id: "6442"
+    - role: "Producer"
       name: "Arch Selwyn"
       person_id: "6442"
   crew: []
@@ -179,7 +197,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -219,12 +236,13 @@ Forsaking All Others is the sixth of eight cinematic collaborations between Craw
 | --- | --- |
 | Opened | 1933-03-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-06-01 |
 | Performances | 110 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Times Square Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -237,6 +255,7 @@ No pre-Broadway engagement recorded.
 | Arthur Smith | Roger Sterns |
 | Constance Barnes | Millicent Hanley |
 | Dent | Harlan Briggs |
+| Dillon Todd | Anderson Lawler |
 | Dillon Todd | Anderson Lawlor |
 | Dottie Winters | Nancy Ryan |
 | Eddie | Harry Anderson |
@@ -255,6 +274,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -263,18 +286,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Thomas Mitchell |
 | director (staging) | Thomas Mitchell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Arch Selwyn |
 | producer | Arch Selwyn |
 
 ## Stage Crew
@@ -289,6 +315,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edward Roberts, Frank Cavett |
 | playwright | Edward Roberts |
 
 ## Box Office
@@ -313,7 +340,6 @@ As Connie arrives, Jeff and Mary pretend to be a couple, but Connie does not buy
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

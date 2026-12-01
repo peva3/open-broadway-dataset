@@ -268,6 +268,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Charlie Setlow"
+      performer: "Emory S Richardson"
+      person_id: "30992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Douglas; Joe Ross"
+      performer: "Augustus Smith"
+      person_id: "7743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joshua Tain"
+      performer: "William Veasey"
+      person_id: "111639"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -276,16 +297,46 @@ people:
       role: "vocal music arranger"
       name: "Joshua Lee"
       person_id: "60362"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joshua Lee"
+      person_id: "60362"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Joshua Lee"
+      person_id: "60362"
     - department: "direction"
       role: "director (staging)"
+      name: "Edward R Mitchell"
+      person_id: "28231"
+    - department: "direction"
+      role: "Staging"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
+    - department: "direction"
+      role: "Staging"
       name: "Edward R Mitchell"
       person_id: "28231"
     - department: "design"
       role: "lighting designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
+      name: "Louis J Singer"
+      person_id: "69132"
+    - role: "Producer"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
+    - role: "Producer"
       name: "Louis J Singer"
       person_id: "69132"
   crew: []
@@ -353,6 +404,7 @@ sources:
 | --- | --- |
 | Opened | 1947-09-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-11-01 |
 | Performances | 41 |
 | Intermissions | 0 |
@@ -375,6 +427,7 @@ No pre-Broadway engagement recorded.
 | Captain Bryant | Jack Becker |
 | Captain Stewart | Gene O'Donnell |
 | Charlie Setlow | Emory Richardson |
+| Charlie Setlow | Emory S Richardson |
 | Chester | Edmund Cambridge |
 | Cotton Broker | Graham Velsey |
 | Daddy Sykes | Service Bell |
@@ -383,12 +436,14 @@ No pre-Broadway engagement recorded.
 | Edgar Price | Irving Barnes |
 | Ellen | Valerie Black |
 | Emanuel Price | Louis Peterson |
+| Fred Douglas; Joe Ross | Augustus Smith |
 | Gabe Peltier | Ferman Phillips |
 | Georgana | Virginia Chapman |
 | Hank Saunders | Charles Lillienthal |
 | James | Harold Conklin |
 | Joe Ross | Augustus Smith |
 | John Burkhardt | Frank Tweddell |
+| Joshua Tain | William Veasey |
 | Lem | Chauncey Reynolds |
 | Libeth Arbarbanel | Julie Haydon |
 | Martha | Paula Oliver |
@@ -409,28 +464,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Joshua Lee |
+| Vocal Arrangements | Joshua Lee |
 | vocal music arranger | Joshua Lee |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Eddie Dowling, Edward R Mitchell |
 | director (staging) | Edward R Mitchell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Eddie Dowling, Louis J Singer |
 | producer | Louis J Singer |
 
 ## Stage Crew
@@ -445,6 +510,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Theodore Ward |
 | playwright | Theodore Ward |
 
 ## Box Office

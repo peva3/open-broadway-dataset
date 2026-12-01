@@ -84,6 +84,14 @@ people:
       role: "associate director"
       name: "Marshall Jamison"
       person_id: "74989"
+    - department: "direction"
+      role: "Director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Marshall Jamison"
+      person_id: "74989"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -92,7 +100,25 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mainbocher"
+      person_id: "pbp-mainbocher"
+  producers:
+    - role: "Producer"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - role: "Associate Producer"
+      name: "Marshall Jamison"
+      person_id: "74989"
   crew:
     - role: "stage manager"
       name: "Douglas McLean"
@@ -100,6 +126,12 @@ people:
     - role: "production stage manager"
       name: "Robert Linden"
       person_id: "94425"
+    - role: "Production Stage Manager"
+      name: "Robert Linden"
+      person_id: "94425"
+    - role: "Stage Manager"
+      name: "Douglas McLean"
+      person_id: "25713"
   orchestra: []
   replacements: []
 box_office:
@@ -171,6 +203,7 @@ Kind Sir is a 1953 play written by Norman Krasna and directed by Joshua Logan. I
 | --- | --- |
 | Opened | 1953-11-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-03-27 |
 | Performances | 166 |
 | Intermissions | 0 |
@@ -199,6 +232,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -207,6 +244,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Marshall Jamison |
+| Director | Joshua Logan |
 | associate director | Marshall Jamison |
 | director | Joshua Logan |
 
@@ -214,6 +253,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mainbocher |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Jo Mielziner |
 
@@ -221,6 +263,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Marshall Jamison |
+| Company Manager | Abe Cohen |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein, Leo Freedman |
+| Producer | Joshua Logan |
 | company manager | Abe Cohen |
 | general manager | Herman Bernstein |
 | press representative | Abner D Klipstein |
@@ -229,6 +276,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Linden |
+| Stage Manager | Douglas McLean |
 | production stage manager | Robert Linden |
 | stage manager | Douglas McLean |
 
@@ -240,6 +289,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Norman Krasna |
 | assistant to mr. mielziner | John Harvey |
 | playwright | Norman Krasna |
 

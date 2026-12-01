@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-11-06"
-  closing: null
+  closing: "1936-02-22"
 counts:
   previews: null
   performances: 108
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Civic Repertory Theatre"
+    - name: "Broadhurst Theatre"
       city: "New York"
       start: "1935-11-06"
-      end: null
+      end: "1936-02-22"
       note: null
   pre_broadway:
     flagged: false
@@ -394,6 +394,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Herta Ware"
+      person_id: "46904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor Burnett"
+      performer: "Alven Dexter"
+      person_id: "4078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Small Hardy; Young Frank Martin at 21"
+      performer: "Thomas Ewell"
+      person_id: "104450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Will Sterling"
+      person_id: "110049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roger Blankenship"
+      person_id: "95355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John O'Shaughnessy"
+      person_id: "58264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eddie Ryan"
+      person_id: "26812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Reed"
+      person_id: "94717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Booth Whitfield"
+      person_id: "12466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Thomsen"
+      person_id: "94895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eric Walz"
+      person_id: "31280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Shelburne"
+      person_id: "52146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dean Jenks"
+      person_id: "22575"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -402,6 +493,10 @@ people:
       role: "director (staging)"
       name: "C Worthington Miner"
       person_id: "13876"
+    - department: "direction"
+      role: "Staging"
+      name: "Worthington Miner"
+      person_id: "112130"
     - department: "design"
       role: "costume designer"
       name: "Eva Rapoport"
@@ -410,8 +505,22 @@ people:
       role: "scenic designer"
       name: "Max Gorelik"
       person_id: "77339"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Max Gorelik"
+      person_id: "77339"
+    - department: "design"
+      role: "Costume Design"
+      name: "Eva Rapoport"
+      person_id: "32664"
   producers:
     - role: "producer"
+      name: "Jack Goldsmith"
+      person_id: "50276"
+    - role: "Producer"
+      name: "Albert Bein"
+      person_id: "2017"
+    - role: "Producer"
       name: "Jack Goldsmith"
       person_id: "50276"
   crew:
@@ -424,8 +533,33 @@ people:
     - role: "stage manager"
       name: "Leslie Urbach"
       person_id: "66786"
+    - role: "Production Manager"
+      name: "Charles Friedman"
+      person_id: "16313"
+    - role: "Stage Manager"
+      name: "Leslie Urbach"
+      person_id: "66786"
+    - role: "Assistant Stage Manager"
+      name: "Douglas Parkhurst"
+      person_id: "25725"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Booth Whitfield"
+      person_id: "12466"
+      character: "A Representative"
+    - role: "Replacement Performer"
+      name: "Garland F Smith"
+      person_id: "37610"
+      character: "An Old Man; A Representative"
+    - role: "Replacement Performer"
+      name: "Roger Blankenship"
+      person_id: "95355"
+      character: "An Old Man; Millhand"
+    - role: "Replacement Performer"
+      name: "George James"
+      person_id: "pbp-georgejames"
+      character: "Another Representative"
 box_office:
   source: null
   first_week: null
@@ -458,7 +592,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -484,7 +617,7 @@ sources:
 
 # Let Freedom Ring
 
-*Original play · opened 06 November 1935 at the Civic Repertory Theatre, New York*
+*Original play · opened 06 November 1935 at the Broadhurst Theatre, New York*
 
 ## Summary
 
@@ -496,12 +629,13 @@ Let Freedom Ring is a play by Albert Bein adapted from Grace Lumpkin's 1932 nove
 | --- | --- |
 | Opened | 1935-11-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-02-22 |
 | Performances | 108 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Civic Repertory Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Broadhurst Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -559,8 +693,21 @@ No pre-Broadway engagement recorded.
 | Sara | Lucille Strudwick |
 | Sheriff Cole | Charles Dingle |
 | Small Hardy | Tom Ewell |
+| Small Hardy; Young Frank Martin at 21 | Thomas Ewell |
 | Timothy O'Doul | Garland F Smith |
 | Tom Stevens | Fred Knight |
+| Unnamed role | Will Sterling |
+| Unnamed role | Booth Whitfield |
+| Unnamed role | Dean Jenks |
+| Unnamed role | Eddie Ryan |
+| Unnamed role | Eric Walz |
+| Unnamed role | Herta Ware |
+| Unnamed role | James Shelburne |
+| Unnamed role | John O'Shaughnessy |
+| Unnamed role | Robert Reed |
+| Unnamed role | Robert Thomsen |
+| Unnamed role | Roger Blankenship |
+| Victor Burnett | Alven Dexter |
 | Victor Burnett | Alvin Dexter |
 | Young Frank Martin at 13 | Norman Williams |
 
@@ -570,6 +717,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Representative | Booth Whitfield | Replacement Performer |
+| An Old Man; A Representative | Garland F Smith | Replacement Performer |
+| An Old Man; Millhand | Roger Blankenship | Replacement Performer |
+| Another Representative | George James | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -578,12 +734,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Worthington Miner |
 | director (staging) | C Worthington Miner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Eva Rapoport |
+| Scenic Design | Max Gorelik |
 | costume designer | Eva Rapoport |
 | scenic designer | Max Gorelik |
 
@@ -591,6 +750,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | George Ammerman |
+| Company Manager | Zelda Dorfman |
+| Press Representative | Martha Dreiblatt |
+| Producer | Albert Bein, Jack Goldsmith |
 | assistant press representative | George Ammerman |
 | company manager | Zelda Dorfman |
 | press representative | Martha Dreiblatt |
@@ -600,6 +763,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Douglas Parkhurst |
+| Production Manager | Charles Friedman |
+| Stage Manager | Leslie Urbach |
 | assistant stage manager | Douglas Parkhurst |
 | production manager | Charles Friedman |
 | stage manager | Leslie Urbach |
@@ -612,6 +778,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material ("To Make My Bread") | Grace Lumpkin |
+| Writer | Albert Bein |
 | playwright | Albert Bein |
 
 ## Box Office
@@ -632,7 +800,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

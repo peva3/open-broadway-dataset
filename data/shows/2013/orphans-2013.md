@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2013-03-26"
   opening: "2013-04-18"
   closing: "2013-05-19"
 counts:
-  previews: null
+  previews: 27
   performances: 37
   intermissions: 0
 runtime_minutes: null
@@ -51,12 +51,41 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Phillip"
+      performer: "Tom Sturridge"
+      person_id: "105631"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Phillip"
+      performer: "Jonathan Gordon"
+      person_id: "pbp-jonathangordon"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold"
+      performer: "Bruce McCarty"
+      person_id: "13215"
+      covers: null
+      start: null
+      end: null
+    - character: "Treat"
+      performer: "Jeff Ward"
+      person_id: "pbp-jeffward"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Composer"
       name: "Tom Kitt"
       person_id: "105470"
     - department: "direction"
@@ -67,6 +96,14 @@ people:
       role: "fight director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jonathan Sullivan"
+      person_id: "pbp-jonathansullivan"
     - department: "design"
       role: "costume designer"
       name: "Jess Goldstein"
@@ -83,15 +120,81 @@ people:
       role: "sound designer"
       name: "Peter Fitzgerald"
       person_id: "89144"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Stephen T Sorenson"
+      person_id: "101412"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Michael Gottlieb"
+      person_id: "78717"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Kate Foretek"
+      person_id: "pbp-kateforetek"
   producers:
     - role: "producer"
       name: "Frederick Zollo"
       person_id: "37103"
+    - role: "Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Producer"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Orin Wolf"
+      person_id: "86137"
+    - role: "Producer"
+      name: "Lucky VIII"
+      person_id: "69989"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "James P. MacGilvray"
+      person_id: "pbp-jamespmacgilvray"
+    - role: "Producer"
+      name: "StylesFour Productions"
+      person_id: "pbp-stylesfourproductions"
   crew:
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
     - role: "stage manager"
+      name: "Trisha Henson"
+      person_id: "106192"
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Stage Manager"
       name: "Trisha Henson"
       person_id: "106192"
   orchestra:
@@ -203,11 +306,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -236,7 +336,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2013-04-18 |
-| Previewed from | — |
+| Previewed from | 2013-03-26 |
+| Previews | 27 |
 | Closed | 2013-05-19 |
 | Performances | 37 |
 | Intermissions | 0 |
@@ -254,24 +355,36 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Harold | Alec Baldwin |
 | Philip | Tom Sturridge |
+| Phillip | Tom Sturridge |
 | Treat | Ben Foster |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Harold | Bruce McCarty | Understudy/Swing |
+| Phillip | Jonathan Gordon | Understudy/Swing |
+| Treat | Jeff Ward | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Tom Kitt |
 | composer | Tom Kitt |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jonathan Sullivan |
+| Director | Daniel Sullivan |
 | director | Daniel Sullivan |
 | fight director | Thomas Schall |
 
@@ -279,6 +392,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Kacie Hultgren |
+| Assistant Sound Designer | Kate Foretek |
+| Associate Costume Designer | China Lee |
+| Associate Lighting Designer | Michael Gottlieb, Stephen T Sorenson |
+| Costume Design | Jess Goldstein |
+| Lighting Design | Pat Collins |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Peter Fitzgerald |
 | costume designer | Jess Goldstein |
 | lighting designer | Pat Collins |
 | scenic designer | John Lee Beatty |
@@ -288,6 +409,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Casting | Caparelliotis Casting |
+| Company Manager | Bruce Klinger |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Emily Meagher, Jackie Green |
+| Producer | Frederick Zollo, James P. MacGilvray, Lucky VIII, Orin Wolf, Robert Cole, Scott M. Delman, StylesFour Productions, The Shubert Organization |
 | casting | Caparelliotis Casting |
 | general manager | Lisa M Poyer |
 | producer | Frederick Zollo |
@@ -296,6 +423,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Roy Harris |
+| Stage Manager | Trisha Henson |
 | production stage manager | Roy Harris |
 | stage manager | Trisha Henson |
 
@@ -310,6 +439,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Deborah Hecht |
+| Digital Outreach and Website | Serino Coyne |
+| Fight Direction | Thomas Schall |
+| General Management | Lisa M Poyer, Robert Cole Productions, Inc. |
+| Playwright | Lyle Kessler |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Tom Sturridge is appearing with the support of | Actors' Equity Association |
 | dialect coach | Deborah Hecht |
 | playwright | Lyle Kessler |
 
@@ -351,13 +488,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

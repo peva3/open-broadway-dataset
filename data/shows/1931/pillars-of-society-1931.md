@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-10-14"
-  closing: null
+  closing: "1931-10-31"
 counts:
   previews: null
   performances: 2
@@ -22,7 +22,7 @@ venues:
     - name: "48th Street Theatre"
       city: "New York"
       start: "1931-10-14"
-      end: null
+      end: "1931-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -226,6 +226,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Vigeland"
+      performer: "H Dudley Hawley"
+      person_id: "42570"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -234,10 +241,17 @@ people:
       role: "director (staging)"
       name: "Winifred Lenihan"
       person_id: "111966"
+    - department: "direction"
+      role: "Staging"
+      name: "Winifred Lenihan"
+      person_id: "111966"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York Repertory Company"
+      person_id: "pbp-newyorkrepertorycompany"
   crew: []
   orchestra: []
   replacements: []
@@ -274,7 +288,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -304,12 +317,13 @@ sources:
 | --- | --- |
 | Opened | 1931-10-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-10-31 |
 | Performances | 2 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 48th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -347,12 +361,17 @@ No pre-Broadway engagement recorded.
 | Sandstad | Sam Wren |
 | Shipbuilder Aune | Frank Conlan |
 | Vigeland | Dudley Hawley |
+| Vigeland | H Dudley Hawley |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -362,6 +381,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Winifred Lenihan |
 | director (staging) | Winifred Lenihan |
 
 ## Design
@@ -372,6 +392,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York Repertory Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -386,6 +407,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 
 ## Box Office
@@ -406,7 +428,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

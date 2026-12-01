@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-11-27"
-  closing: null
+  closing: "1935-01-19"
 counts:
   previews: null
   performances: 63
@@ -22,7 +22,7 @@ venues:
     - name: "Mansfield Theatre"
       city: "New York"
       start: "1934-11-27"
-      end: null
+      end: "1935-01-19"
       note: null
   pre_broadway:
     flagged: false
@@ -247,6 +247,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Bates"
+      performer: "Royal Beal"
+      person_id: "pbp-royalbeal"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty"
+      performer: "Jane Seymour"
+      person_id: "pbp-janeseymour"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Noonan"
+      performer: "Royal Dana Tracey"
+      person_id: "pbp-royaldanatracey"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -255,12 +276,26 @@ people:
       role: "director (staging)"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Staging"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "Arne Lundborg"
       person_id: "6682"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Arne Lundborg"
+      person_id: "6682"
   producers:
     - role: "producer"
+      name: "Laurence Schwab"
+      person_id: "65142"
+    - role: "Producer"
+      name: "Philip Dunning"
+      person_id: "89708"
+    - role: "Producer"
       name: "Laurence Schwab"
       person_id: "65142"
   crew: []
@@ -298,7 +333,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -341,12 +375,13 @@ Page Miss Glory (1936 film), a Merrie Melodies cartoon
 | --- | --- |
 | Opened | 1934-11-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-01-19 |
 | Performances | 63 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -360,6 +395,7 @@ No pre-Broadway engagement recorded.
 | A Gentleman of the Press | Harold Grau |
 | American Reporter | Douglas Gregory |
 | Associated Press Reporter | HS Hopkins |
+| Betty | Jane Seymour |
 | Blackie | Joseph Downing |
 | Brooklyn Eagle Reporter | John Fleming |
 | Daily Worker Reporter | Edward Colebrook |
@@ -373,6 +409,7 @@ No pre-Broadway engagement recorded.
 | Loretta | Muriel Robert |
 | Metz | Frederic Voight |
 | Mr. Bates | Beal |
+| Mr. Bates | Royal Beal |
 | Mr. Grace | Chester Clute |
 | Mr. Williams | Roy Gordon |
 | News Reporter | Peggy Hart |
@@ -380,6 +417,7 @@ No pre-Broadway engagement recorded.
 | Petey | Harry Bellaver |
 | Post Reporter | Charles Strong |
 | Professor Noonan | Dana Tracey |
+| Professor Noonan | Royal Dana Tracey |
 | Second Bellboy | Ralph Sternard |
 | Slattery | J Anthony Hughes |
 | Sun Reporter | Pedro A Galvan |
@@ -394,6 +432,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -402,18 +444,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Abbott |
 | director (staging) | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Arne Lundborg |
 | scenic designer | Arne Lundborg |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Laurence Schwab, Philip Dunning |
 | producer | Laurence Schwab |
 
 ## Stage Crew
@@ -428,6 +473,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Joseph Schrank, Philip Dunning |
 | playwright | Joseph Schrank |
 
 ## Box Office
@@ -448,7 +494,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

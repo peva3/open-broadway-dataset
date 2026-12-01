@@ -13,8 +13,8 @@ dates:
   opening: "2017-10-12"
   closing: "2018-12-15"
 counts:
-  previews: null
-  performances: 0
+  previews: 7
+  performances: 229
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Bruce Springsteen"
+      person_id: "13248"
     - department: "design"
       role: "sound design"
       name: "Brian Ronan"
@@ -53,6 +57,30 @@ people:
       role: "lighting design"
       name: "Natasha Katz"
       person_id: "83878"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Heather Wolensky"
+      person_id: "44892"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jacob A Climer"
+      person_id: "50861"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Mike Tracey"
+      person_id: "pbp-miketracey"
   producers:
     - role: "associate producer"
       name: "Barbara Carr"
@@ -60,6 +88,15 @@ people:
     - role: "producer"
       name: "George Travis"
       person_id: "39499"
+    - role: "Producer"
+      name: "Jon Landau"
+      person_id: "pbp-jonlandau"
+    - role: "Producer"
+      name: "George Travis"
+      person_id: "39499"
+    - role: "Associate Producer"
+      name: "Barbara Carr"
+      person_id: "8164"
   crew: []
   orchestra: []
   replacements: []
@@ -394,8 +431,9 @@ The shows featured Springsteen, solo, playing guitar and piano, performing his m
 | --- | --- |
 | Opened | 2017-10-12 |
 | Previewed from | 2017-10-03 |
+| Previews | 7 |
 | Closed | 2018-12-15 |
-| Performances | unknown |
+| Performances | 229 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Walter Kerr Theatre, New York |
@@ -417,18 +455,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Bruce Springsteen |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Daniel L. Walker |
+| Associate Scenic Designer | Jacob A Climer |
+| Associate Sound Designer | Mike Tracey |
+| Lighting Design | Natasha Katz |
+| Scenic Design | Heather Wolensky |
+| Sound Design | Brian Ronan |
 | lighting design | Natasha Katz |
 | scenic design | Heather Wolensky |
 | sound design | Brian Ronan |
@@ -437,6 +487,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Barbara Carr |
+| General Manager | Benjamin Travis |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Marie Bshara, Rick Miramontez |
+| Producer | George Travis, Jon Landau |
+| Publicity/Media Relations | Shore Fire Media |
 | associate producer | Barbara Carr |
 | general manager | Benjamin Travis |
 | producer | George Travis |
@@ -453,6 +509,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | Thrill Hill Productions |
+| General Management Consultant | Thompson Turner Productions |
+| Production Management | Aurora Productions |
+| Production Photographer | Danny Clinch, Rob DeMartin |
+| Written by | Bruce Springsteen |
 | general management consultant | Thompson Turner Productions |
 | music and lyrics | Bruce Springsteen |
 

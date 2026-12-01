@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-02-20"
-  closing: null
+  closing: "1931-06-01"
 counts:
   previews: null
   performances: 137
@@ -22,7 +22,7 @@ venues:
     - name: "Waldorf Theatre"
       city: "New York"
       start: "1931-02-20"
-      end: null
+      end: "1931-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -205,6 +205,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Judge Oberwaltzer; Reverend MacMillan"
+      performer: "William Balfour"
+      person_id: "110219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Asa Griffiths; Dr. Glenn"
+      performer: "Richard Barrow"
+      person_id: "92498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jill Trumbull; A Girl"
+      performer: "Consuelo Flowerton"
+      person_id: "19641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertine Cranston; A Girl"
+      performer: "Lora Hays"
+      person_id: "68501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elvira Griffiths; Mrs. Asa Griffiths; Mrs. Peyton"
+      performer: "Gertrude Ritchie"
+      person_id: "40348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stuart Finchley; A Young Man"
+      performer: "Tom Rutherfurd"
+      person_id: "105595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burton Burleigh; Whiggam; An Innkeeper"
+      performer: "Bert Wilcox"
+      person_id: "9936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff; Second Guard"
+      performer: "Robert Emory"
+      person_id: "94062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Guard; A Young Tramp"
+      performer: "Hilton Josephs"
+      person_id: "47076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Deputy Sheriff; Foreman of the Jury"
+      performer: "Joseph Lighthill"
+      person_id: "59771"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,8 +283,15 @@ people:
       role: "director"
       name: "George Greenberg"
       person_id: "38809"
+    - department: "direction"
+      role: "Director"
+      name: "George Greenberg"
+      person_id: "38809"
   producers:
     - role: "producer"
+      name: "Jules J Leventhal"
+      person_id: "60868"
+    - role: "Producer"
       name: "Jules J Leventhal"
       person_id: "60868"
   crew: []
@@ -253,7 +330,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -283,12 +359,13 @@ sources:
 | --- | --- |
 | Opened | 1931-02-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-06-01 |
 | Performances | 137 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Waldorf Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -298,21 +375,30 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Deputy Sheriff; Foreman of the Jury | Joseph Lighthill |
 | A Girl | Consuelo Flowerton |
 | A Girl | Lora Hays |
+| A Guard; A Young Tramp | Hilton Josephs |
 | A Young Tramp | Hilton Josephs |
 | Alvin Belknap | Joseph Eggenton |
 | An Innkeeper | Bert Wilcox |
 | Another Girl | Juliana Taberna |
 | Asa Griffiths | Richard Barrow |
+| Asa Griffiths; Dr. Glenn | Richard Barrow |
+| Bailiff; Second Guard | Robert Emory |
 | Bella Griffiths | Dorothy Garnier |
+| Bertine Cranston; A Girl | Lora Hays |
+| Burton Burleigh; Whiggam; An Innkeeper | Bert Wilcox |
 | Clerk of the Court | Bert Emmors |
 | Clyde Griffiths | Roy Hargrave |
+| Elvira Griffiths; Mrs. Asa Griffiths; Mrs. Peyton | Gertrude Ritchie |
 | Foreman of the Jury | Joseph Lighthill |
 | Gilbert Griffiths | Anthony Pawley |
 | Harley Baggott | Irvin Norvig |
 | Hester Griffiths | Marjorie Brown |
+| Jill Trumbull; A Girl | Consuelo Flowerton |
 | Judge Oberwaltzer | William Balfour |
+| Judge Oberwaltzer; Reverend MacMillan | William Balfour |
 | Mrs. Peyton | Gertrude Ritchie |
 | Mrs. Samuel Griffiths | Marie Burke |
 | Orville Mason | Walter Cartwright |
@@ -322,6 +408,7 @@ No pre-Broadway engagement recorded.
 | Second Guard | Robert Emory |
 | Sondra Finchley | Dorothy Watson |
 | Stuart Finchley | Tom Rutherfurd |
+| Stuart Finchley; A Young Man | Tom Rutherfurd |
 | Third Guard | Harry Watts |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -329,6 +416,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -338,6 +429,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Greenberg |
 | director | George Greenberg |
 
 ## Design
@@ -348,6 +440,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jules J Leventhal |
 | producer | Jules J Leventhal |
 
 ## Stage Crew
@@ -362,6 +455,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Theodore Dreiser |
+| Writer | Patrick Kearney |
 | playwright | Patrick Kearney |
 
 ## Box Office
@@ -382,7 +477,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "2005-05-01"
       end: "2005-05-23"
@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Music Director"
+      name: "Gerard D'Angelo"
+      person_id: "40033"
     - department: "direction"
       role: "director"
       name: "Charles Randolph Wright"
@@ -57,6 +61,18 @@ people:
       role: "lct associate director of development"
       name: "Rachel Norton"
       person_id: "90861"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "poster designer"
       name: "James McMullan"
@@ -68,6 +84,15 @@ people:
     - role: "lct musical theatre associate producer"
       name: "Ira Weitzman"
       person_id: "48377"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "LCT Musical Theater Associate Producer"
+      name: "Ira Weitzman"
+      person_id: "48377"
   crew:
     - role: "lct associate production manager"
       name: "Chris Akins"
@@ -76,6 +101,12 @@ people:
       name: "Jeff Hamlin"
       person_id: "54180"
     - role: "stage manager"
+      name: "Lisa Iacucci"
+      person_id: "67999"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
   orchestra:
@@ -98,6 +129,26 @@ people:
     - instrument: "percussion"
       performer: "Warren Smith"
       person_id: "109550"
+      chair: null
+    - instrument: "Piano"
+      performer: "Gerard D'Angelo"
+      person_id: "40033"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bob Cranshaw"
+      person_id: "11965"
+      chair: null
+    - instrument: "Drums"
+      performer: "Buddy Williams"
+      person_id: "13446"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Warren Smith"
+      person_id: "109550"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Lou Marini"
+      person_id: "68911"
       chair: null
   replacements: []
 box_office:
@@ -178,7 +229,7 @@ sources:
 
 # Love/Life
 
-*Original concert · opened 01 May 2005 at the Vivian Beaumont Theatre, New York*
+*Original concert · opened 01 May 2005 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
@@ -186,11 +237,12 @@ sources:
 | --- | --- |
 | Opened | 2005-05-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2005-05-23 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -209,14 +261,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Music Director | Gerard D'Angelo |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| LCT Artistic Director | Andre Bishop |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Linda Mason Ross |
 | director | Charles Randolph Wright |
 | lct associate director of development | Rachel Norton |
 | lct director of development | Hattie K Jutagir |
@@ -232,6 +293,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Josh Lowenthal |
+| Company Manager | Matthew Markoff |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Musical Theater Associate Producer | Ira Weitzman |
+| Producer | Lincoln Center Theater |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Josh Lowenthal |
 | company manager | Matthew Markoff |
@@ -246,6 +315,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Lisa Iacucci |
 | lct associate production manager | Chris Akins |
 | lct production manager | Jeff Hamlin |
 | stage manager | Lisa Iacucci |
@@ -254,6 +325,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Bob Cranshaw |
+| Drums | Buddy Williams |
+| Percussion | Warren Smith |
+| Piano | Gerard D'Angelo |
+| Woodwinds | Lou Marini |
 | bass | Bob Cranshaw |
 | drums | Buddy Williams |
 | percussion | Warren Smith |
@@ -264,6 +340,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Creative Consultant | Charles Randolph Wright |
+| Lighting Consultant | Michael Spadaro |
 | lct management assistant | Beth Dembrow |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

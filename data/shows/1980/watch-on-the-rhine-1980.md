@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-12-22"
   opening: "1980-01-03"
   closing: "1980-02-03"
 counts:
-  previews: null
+  previews: 13
   performances: 36
   intermissions: 0
 runtime_minutes: null
@@ -115,6 +115,10 @@ people:
       role: "director"
       name: "Arvin Brown"
       person_id: "7444"
+    - department: "direction"
+      role: "Director"
+      name: "Arvin Brown"
+      person_id: "7444"
     - department: "design"
       role: "costume designer"
       name: "Bill Walker"
@@ -131,6 +135,22 @@ people:
       role: "lighting designer"
       name: "Ronald Wallace"
       person_id: "95820"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John T. Jensen, Jr."
+      person_id: "pbp-johntjensenjr"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ronald Wallace"
+      person_id: "95820"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -141,8 +161,23 @@ people:
     - role: "producer (in association with)"
       name: "Spencer H Berlin"
       person_id: "100679"
+    - role: "Producer"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
+    - role: "Producer"
+      name: "Marc Howard"
+      person_id: "72009"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Original Producer"
+      name: "The Long Wharf Theatre"
+      person_id: "pbp-thelongwharftheatre"
   crew:
     - role: "assistant stage manager"
+      name: "Leon Gagliardi"
+      person_id: "66207"
+    - role: "Assistant Stage Manager"
       name: "Leon Gagliardi"
       person_id: "66207"
   orchestra: []
@@ -194,7 +229,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -231,7 +265,8 @@ Watch on the Rhine is a 1941 American play by Lillian Hellman.  In an essay on W
 | Field | Value |
 | --- | --- |
 | Opened | 1980-01-03 |
-| Previewed from | — |
+| Previewed from | 1979-12-22 |
+| Previews | 13 |
 | Closed | 1980-02-03 |
 | Performances | 36 |
 | Intermissions | 0 |
@@ -265,6 +300,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -273,12 +312,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arvin Brown |
 | director | Arvin Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bill Walker |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Ronald Wallace |
+| Scenic Design | John T. Jensen, Jr. |
 | costume designer | Bill Walker |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Ronald Wallace |
@@ -288,6 +332,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| General Manager | Soloway  Francis |
+| General Press Representative | Alan Eichler, Helen Stern, Jeffrey Richards Associates, Robert Ganshaw, Warren Knowlton |
+| Original Producer | The Long Wharf Theatre |
+| Producer | Lester Osterman Jr., Marc Howard, The John F. Kennedy Center for the Performing Arts |
 | advertising | Ash  LeDonne |
 | general manager | Soloway  Francis |
 | general press representative | Jeffrey Richards Associates |
@@ -299,6 +348,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Leon Gagliardi |
 | assistant stage manager | Leon Gagliardi |
 
 ## Orchestra
@@ -309,6 +359,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Soldier's Song" composed by | Tom Fay |
+| Dialect Consultant | Elizabeth Smith |
+| Produced in association with | Spencer H Berlin |
+| Production Supervisor | Anne Keefe |
+| Writer | Lillian Hellman |
 | dialect consultant | Elizabeth Smith |
 | playwright | Lillian Hellman |
 | production supervisor | Anne Keefe |
@@ -341,7 +396,6 @@ Teck threatens to expose Kurt's plans to the Nazis unless they pay him $10,000 t
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

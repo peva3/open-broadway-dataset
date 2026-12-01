@@ -18,7 +18,12 @@ counts:
   intermissions: 0
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Marquis Theatre"
+      city: "New York"
+      start: "2018-11-26"
+      end: "2018-12-17"
+      note: null
   pre_broadway:
     flagged: false
     engagements: []
@@ -131,7 +136,31 @@ people:
     - role: "producer"
       name: "Dayle Reyfel"
       person_id: "22506"
-  crew: []
+    - role: "Producer"
+      name: "Dayle Reyfel"
+      person_id: "22506"
+    - role: "Producer"
+      name: "Angelo Fraboni"
+      person_id: "5022"
+    - role: "Producer"
+      name: "MagicSpace Entertainment"
+      person_id: "71662"
+    - role: "Producer"
+      name: "Carl Pasbjerg"
+      person_id: "14356"
+    - role: "Producer"
+      name: "EP Productions"
+      person_id: "pbp-epproductions"
+    - role: "Associate Producer"
+      name: "Peter Martin"
+      person_id: "89319"
+    - role: "Associate Producer"
+      name: "Rick Newman"
+      person_id: "pbp-ricknewman"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Angelo Fraboni"
+      person_id: "5022"
   orchestra: []
   replacements: []
 box_office:
@@ -178,13 +207,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "theatre-unknown"
   - "no-understudies"
 gaps:
-  - "No verified New York theatre recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -209,7 +236,7 @@ sources:
 
 # Celebrity Autobiography
 
-*Original special · opened 26 November 2018 at the venue unknown*
+*Original special · opened 26 November 2018 at the Marquis Theatre, New York*
 
 ## Summary
 
@@ -224,11 +251,12 @@ An off-Broadway production with a rotating cast featuring Matthew Broderick, Kri
 | --- | --- |
 | Opened | 2018-11-26 |
 | Previewed from | 2018-11-26 |
+| Previews | unknown |
 | Closed | 2018-12-17 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | unknown |
+| Broadway theatre | Marquis Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -260,6 +288,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -276,12 +308,23 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Associate Producer | Peter Martin, Rick Newman |
+| Casting | Barden/Schnee Casting, Kerry Barden |
+| Company Manager | Lauren Tucker |
+| General Manager | Alchemy Production Group LLC |
+| General Press Representative | Aperture Public Relations |
+| Marketing Direction | Kristy Maple |
+| Press Representative | Adrian Bryan Brown, Lana Picciano |
+| Producer | Angelo Fraboni, Carl Pasbjerg, Dayle Reyfel, EP Productions, MagicSpace Entertainment |
 | general manager | Alchemy Production Group |
 | producer | Dayle Reyfel |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Angelo Fraboni |
 
 ## Orchestra
 
@@ -291,6 +334,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Created by | Eugene Pack |
+| Developed by | Dayle Reyfel, Eugene Pack |
+| New York Technical Coordination | Juniper Street Productions |
 | conceiver | Eugene Pack |
 | creator/developer | Eugene Pack |
 
@@ -325,16 +371,15 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No verified New York theatre recorded.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `theatre-unknown`, `no-understudies`
+Flags: `no-understudies`
 
 ## Sources
 

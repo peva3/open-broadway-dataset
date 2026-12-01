@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-12-27"
   opening: "1989-01-26"
   closing: "1991-01-20"
 counts:
-  previews: null
+  previews: 32
   performances: 829
   intermissions: 1
 runtime_minutes: null
@@ -212,7 +212,166 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Singer"
+      performer: "Ruth Brown"
+      person_id: "97074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "La Vern Baker"
+      person_id: "pbp-lavernbaker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Linda Hopkins"
+      person_id: "67764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Carrie Smith"
+      person_id: "15140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edward Campbell IV"
+      person_id: "pbp-edwardcampbelliv"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Clory"
+      person_id: "pbp-michaelclory"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Greg Poland"
+      person_id: "pbp-gregpoland"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Theara J Ward"
+      person_id: "103973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mona Wyatt"
+      person_id: "81631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Buster Brown"
+      person_id: "pbp-busterbrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chuck Green"
+      person_id: "18216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Hillman"
+      person_id: "pbp-georgehillman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bernard Manners"
+      person_id: "9646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tanya M Gibson"
+      person_id: "103064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tarik Winston"
+      person_id: "103099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Angela Hall"
+      person_id: "pbp-angelahall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Kyme"
+      person_id: "pbp-kyme"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ted L Levy"
+      person_id: "103234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hoofer"
+      performer: "Jimmy Slyde"
+      person_id: "55705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Younger Generation"
+      performer: "Dormeshia Sumbry Edwards"
+      person_id: "24784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hoofer"
+      performer: "Dianne Walker"
+      person_id: "23431"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Singer"
+      performer: "Melba Joyce"
+      person_id: "78057"
+      covers: null
+      start: null
+      end: null
+    - character: "Younger Generation"
+      performer: "Tarik Winston"
+      person_id: "103099"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -228,6 +387,18 @@ people:
       role: "music arranger"
       name: "Sy Johnson"
       person_id: "102446"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Sy Johnson"
+      person_id: "102446"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Sy Johnson"
+      person_id: "102446"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Luther Henderson"
+      person_id: "70250"
     - department: "direction"
       role: "director"
       name: "Claudio Segovia"
@@ -240,6 +411,34 @@ people:
       role: "choreographer"
       name: "Fayard Nicholas"
       person_id: "33544"
+    - department: "direction"
+      role: "Director"
+      name: "Claudio Segovia"
+      person_id: "18880"
+    - department: "direction"
+      role: "Director"
+      name: "Hector Orezzoli"
+      person_id: "pbp-hectororezzoli"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Cholly Atkins"
+      person_id: "17656"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Henry LeTang"
+      person_id: "46233"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Frankie Manning"
+      person_id: "pbp-frankiemanning"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Fayard Nicholas"
+      person_id: "33544"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Dianne Walker"
+      person_id: "23431"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -260,6 +459,30 @@ people:
       role: "logo designer"
       name: "Juan Gatti"
       person_id: "60586"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jane Reisman"
+      person_id: "52726"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Design"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Douglas Cox"
+      person_id: "25653"
   producers:
     - role: "associate producer"
       name: "Marilynn LeVine"
@@ -267,6 +490,15 @@ people:
     - role: "producer"
       name: "Mel Howard"
       person_id: "78011"
+    - role: "Producer"
+      name: "Mel Howard"
+      person_id: "78011"
+    - role: "Producer"
+      name: "Donald K Donald"
+      person_id: "24288"
+    - role: "Associate Producer"
+      name: "Marilynn LeVine"
+      person_id: "73889"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
@@ -277,6 +509,21 @@ people:
     - role: "assistant stage manager"
       name: "Tamara K Heeschen"
       person_id: "102989"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
+      name: "Ruth E Rinklin"
+      person_id: "97133"
+    - role: "Assistant Stage Manager"
+      name: "Jack Gianino"
+      person_id: "50267"
+    - role: "Assistant Stage Manager"
+      name: "Tamara K Heeschen"
+      person_id: "102989"
+    - role: "Assistant Stage Manager"
+      name: "Jim Badrak"
+      person_id: "pbp-jimbadrak"
   orchestra:
     - instrument: "bass"
       performer: "Al McKibbon"
@@ -305,6 +552,66 @@ people:
     - instrument: "clarinet"
       performer: "Haywood Henry"
       person_id: "44699"
+      chair: null
+    - instrument: "Piano"
+      performer: "J Leonard Oxley"
+      person_id: "49592"
+      chair: null
+    - instrument: "Alto Saxophone"
+      performer: "Jerome Richardson"
+      person_id: "pbp-jeromerichardson"
+      chair: null
+    - instrument: "Bass"
+      performer: "Al McKibbon"
+      person_id: "1637"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Haywood Henry"
+      person_id: "44699"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Bill Easley"
+      person_id: "pbp-billeasley"
+      chair: null
+    - instrument: "Drums"
+      performer: "Grady Tate"
+      person_id: "41756"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Billy Butler"
+      person_id: "11475"
+      chair: null
+    - instrument: "Piano"
+      performer: "Sir Roland Hanna"
+      person_id: "pbp-sirrolandhanna"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Britt Woodman"
+      person_id: "13019"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Stephen Furtaldo"
+      person_id: "pbp-stephenfurtaldo"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Virgil Jones"
+      person_id: "pbp-virgiljones"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jake Porter"
+      person_id: "pbp-jakeporter"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Emory Thompson"
+      person_id: "30994"
+      chair: null
+    - instrument: "Violin"
+      performer: "Claude Williams"
+      person_id: "18810"
+      chair: null
+    - instrument: "Violin"
+      performer: "Lesa Terry"
+      person_id: "66618"
       chair: null
   replacements: []
 box_office:
@@ -765,11 +1072,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -808,7 +1112,8 @@ Based on an idea by Mel Howard and conceived by Hector Orezzoli and Claudio Sego
 | Field | Value |
 | --- | --- |
 | Opened | 1989-01-26 |
-| Previewed from | — |
+| Previewed from | 1988-12-27 |
+| Previews | 32 |
 | Closed | 1991-01-20 |
 | Performances | 829 |
 | Intermissions | 1 |
@@ -825,6 +1130,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Dancer | Tanya Gibson |
+| Dancer | Tanya M Gibson |
+| Dancer | Ted L Levy |
 | Dancer | Ted Levy |
 | Dancer | Valerie E Smith |
 | Dancer | Valerie Macklin |
@@ -838,7 +1145,11 @@ No pre-Broadway engagement recorded.
 | Dancer | Melvin Washington |
 | Dancer | Rashamella Cumbo |
 | Dancer | Bernard Manners |
+| Dancer | Angela Hall |
+| Dancer | Kyme |
 | Hoofer | Bunny Briggs |
+| Hoofer | Dianne Walker |
+| Hoofer | Jimmy Slyde |
 | Hoofer | Lon Chaney |
 | Hoofer | Ralph Brown |
 | Performer | Carrie Smith |
@@ -846,21 +1157,46 @@ No pre-Broadway engagement recorded.
 | Performer | Jimmy Slyde |
 | Performer | Linda Hopkins |
 | Performer | Ruth Brown |
+| Singer | Carrie Smith |
+| Singer | Linda Hopkins |
 | Singer | Melba Joyce |
+| Singer | Ruth Brown |
+| Unnamed role | Tarik Winston |
+| Unnamed role | Theara J Ward |
+| Unnamed role | Chuck Green |
+| Unnamed role | Mona Wyatt |
+| Unnamed role | Bernard Manners |
+| Unnamed role | Buster Brown |
+| Unnamed role | Edward Campbell IV |
+| Unnamed role | George Hillman |
+| Unnamed role | Greg Poland |
+| Unnamed role | La Vern Baker |
+| Unnamed role | Michael Clory |
 | Younger Generation | Tarik Winston |
 | Younger Generation | Cyd Glover |
+| Younger Generation | Dormeshia Sumbry Edwards |
 | Younger Generation | Savion Glover |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Singer | Melba Joyce | Understudy/Swing |
+| Younger Generation | Tarik Winston | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Luther Henderson |
+| Music Orchestrations | Sy Johnson |
+| Musical Supervisor | Sy Johnson |
 | conductor | Leonard Oxley |
 | music arranger | Sy Johnson |
 | music arranger (additional arrangements) | Luther Henderson |
@@ -869,6 +1205,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Dianne Walker |
+| Choreographer | Cholly Atkins, Fayard Nicholas, Frankie Manning, Henry LeTang |
+| Director | Claudio Segovia, Hector Orezzoli |
 | assistant choreographer | Dianne Walker |
 | choreographer | Fayard Nicholas |
 | director | Claudio Segovia |
@@ -877,6 +1216,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Douglas Cox |
+| Hair Design | Jean Luc Don Vito |
+| Lighting Design | Jane Reisman, Neil Peter Jampolis |
+| Make-Up Design | Jean Luc Don Vito |
+| Sound Design | Abe Jacob |
 | assistant lighting designer | Douglas Cox |
 | hair designer | Jean Luc Don Vito |
 | lighting designer | Jane Reisman |
@@ -887,6 +1231,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran Advertising, Ltd. |
+| Associate General Manager | Julie Crosby |
+| Associate Producer | Marilynn LeVine |
+| Casting | Hughes / Moss Casting |
+| General Manager | Norman E Rothstein, Robert A Buckley |
+| Press Representative | PR Partners |
+| Producer | Donald K Donald, Mel Howard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Julie Crosby |
 | associate producer | Marilynn LeVine |
@@ -899,6 +1250,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jack Gianino, Jim Badrak, Tamara K Heeschen |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Ruth E Rinklin |
 | assistant stage manager | Tamara K Heeschen |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
@@ -907,6 +1261,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Alto Saxophone | Jerome Richardson |
+| Bass | Al McKibbon |
+| Clarinet | Bill Easley, Haywood Henry |
+| Drums | Grady Tate |
+| Guitar | Billy Butler |
+| Piano | J Leonard Oxley, Sir Roland Hanna |
+| Trombone | Britt Woodman |
+| Trumpet | Emory Thompson, Jake Porter, Stephen Furtaldo, Virgil Jones |
+| Violin | Claude Williams, Lesa Terry |
 | bass | Al McKibbon |
 | clarinet | Haywood Henry |
 | drums | Grady Tate |
@@ -919,6 +1282,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | Luther Henderson |
+| Conception | Claudio Segovia, Hector Orezzoli |
+| Conducted | J Leonard Oxley |
+| Costume Conception | Claudio Segovia, Hector Orezzoli |
+| Featured Songs | Alexander Hill, Andy Kirk, Andy Razaf, Benny Goodman, Big Maybelle Smith, Bo Diddley, Bubber Miley, Chick Webb, Clarence Williams, Doc Daugherty, Duke Ellington, Edgar Sampson, Ellis Reynolds, Eubie Blake, Everett Robbins, Harold Arlen, Harry Akst, Harry Brooks, J Turner Layton, Jack Palmer, Jimmie Lunceford, Jimmy McHugh, John Green, Leslie Johnakins, Louis Armstrong, Percy Venable, Porter Grainger, Saul Chaplin, Spencer Williams, Thomas "Fats" Waller, W. C. Handy |
+| Featured Songs with Lyrics | Al J. Nieburg, Dorothy Fields, Edward Heyman, Frank Eyton, Grant Clarke, Henry Creamer, Irving Mills, Manny Curtis, Robert Sour, Sammy Cahn, Ted Koehler |
+| Lighting Conception | Claudio Segovia, Hector Orezzoli |
+| Musical Arrangements | Sy Johnson |
+| Musical Coordinator | Seymour Red Press |
+| Originally Created at | Theatre Musical de Paris |
+| Photographer | Ken Howard, Martha Swope |
+| Scenery Conception | Claudio Segovia, Hector Orezzoli |
+| Scenic Assistant | Laura Brock, Mina Albergo |
+| Technical Supervisor | Peter Fulbright |
 | assistant to mr. jacobs | Jonathan Weston |
 | assistant to technical supervisor | C Barrack Evans |
 | conceiver | Claudio Segovia |
@@ -976,13 +1353,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

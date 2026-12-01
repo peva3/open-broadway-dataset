@@ -101,11 +101,22 @@ people:
       role: "director"
       name: "Ronald T Hammond"
       person_id: "95817"
+    - department: "direction"
+      role: "Director"
+      name: "Ronald T Hammond"
+      person_id: "95817"
     - department: "design"
       role: "scenic designer"
       name: "Holak Studios"
       person_id: "47114"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Emil Holak"
+      person_id: "30590"
+  producers:
+    - role: "Producer"
+      name: "Ronald T Hammond"
+      person_id: "95817"
   crew: []
   orchestra: []
   replacements: []
@@ -171,6 +182,7 @@ sources:
 | --- | --- |
 | Opened | 1942-10-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-10-24 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -202,6 +214,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,17 +226,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ronald T Hammond |
 | director | Ronald T Hammond |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Emil Holak |
 | scenic designer | Holak Studios |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Ronald T Hammond |
 
 ## Stage Crew
 
@@ -234,6 +254,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Drinkwater |
 | playwright | John Drinkwater |
 
 ## Box Office

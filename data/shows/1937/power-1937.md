@@ -73,18 +73,37 @@ people:
       role: "composer (incidental music)"
       name: "Lee Wainer"
       person_id: "65759"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Lee Wainer"
+      person_id: "65759"
     - department: "direction"
       role: "director"
       name: "Brett Warren"
       person_id: "12786"
+    - department: "direction"
+      role: "Director"
+      name: "Brett Warren"
+      person_id: "12786"
+    - department: "direction"
+      role: "Supervising Director"
+      name: "Morris Watson"
+      person_id: "81893"
     - department: "design"
       role: "scenic designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
       name: "Howard Bay"
       person_id: "47356"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Living Newspaper Unit of the Federal Theatre Project of the WPA"
+      person_id: "pbp-livingnewspaperunitofthefederaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -150,6 +169,7 @@ sources:
 | --- | --- |
 | Opened | 1937-02-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-07-10 |
 | Performances | 118 |
 | Intermissions | 0 |
@@ -177,28 +197,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Lee Wainer |
 | composer (incidental music) | Lee Wainer |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Brett Warren |
+| Supervising Director | Morris Watson |
 | director | Brett Warren |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Living Newspaper Unit of the Federal Theatre Project of the WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -213,6 +242,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Arent |
 | playwright | Arthur Arent |
 
 ## Box Office

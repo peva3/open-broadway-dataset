@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-04-19"
   opening: "2002-04-28"
   closing: "2002-09-01"
 counts:
-  previews: null
+  previews: 9
   performances: 127
   intermissions: 0
 runtime_minutes: null
@@ -79,7 +79,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Amanda Prynne; Louise"
+      performer: "Carolyn McCormick"
+      person_id: "15043"
+      covers: null
+      start: null
+      end: null
+    - character: "Victor Prynne"
+      performer: "Don Stephenson"
+      person_id: "24111"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -93,6 +105,14 @@ people:
       person_id: "47389"
     - department: "direction"
       role: "fight director"
+      name: "Terry King"
+      person_id: "103559"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Davies"
+      person_id: "47389"
+    - department: "direction"
+      role: "Fight Director"
       name: "Terry King"
       person_id: "103559"
     - department: "design"
@@ -111,11 +131,84 @@ people:
       role: "scenic designer"
       name: "Tim Hatley"
       person_id: "104950"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jenny Beavan"
+      person_id: "54641"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Mumford"
+      person_id: "89348"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Leonard"
+      person_id: "57972"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Michael Brown"
+      person_id: "78494"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Emma Williams"
+      person_id: "pbp-emmawilliams"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Bobby Harrell"
+      person_id: "12287"
   producers:
     - role: "producer"
       name: "Frederick Zollo"
       person_id: "37103"
     - role: "associate producer"
+      name: "Ginger Montel"
+      person_id: "40619"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Ira Pittelman"
+      person_id: "48369"
+    - role: "Producer"
+      name: "Scott Nederlander"
+      person_id: "99031"
+    - role: "Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Producer"
+      name: "Nicholas Paleologos"
+      person_id: "pbp-nicholaspaleologos"
+    - role: "Producer"
+      name: "Dana Broccoli"
+      person_id: "pbp-danabroccoli"
+    - role: "Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Producer"
+      name: "Jeffrey Seller"
+      person_id: "54348"
+    - role: "Producer"
+      name: "Duncan C Weldon"
+      person_id: "25925"
+    - role: "Producer"
+      name: "Paul Elliott"
+      person_id: "pbp-paulelliott"
+    - role: "Producer"
+      name: "Triumph Entertainment Ltd."
+      person_id: "pbp-triumphentertainmentltd"
+    - role: "Associate Producer"
       name: "Ginger Montel"
       person_id: "40619"
   crew:
@@ -125,8 +218,18 @@ people:
     - role: "stage manager"
       name: "Fredric H Orner"
       person_id: "37120"
+    - role: "Production Stage Manager"
+      name: "Bonnie Panson"
+      person_id: "12441"
+    - role: "Stage Manager"
+      name: "Fredric H Orner"
+      person_id: "37120"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Mark Capri"
+      person_id: "74598"
+      character: "Elyot Chase"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-04-21"
@@ -335,11 +438,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -378,7 +478,8 @@ After touring the British provinces, the play opened the new Phoenix Theatre in 
 | Field | Value |
 | --- | --- |
 | Opened | 2002-04-28 |
-| Previewed from | — |
+| Previewed from | 2002-04-19 |
+| Previews | 9 |
 | Closed | 2002-09-01 |
 | Performances | 127 |
 | Intermissions | 0 |
@@ -406,7 +507,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amanda Prynne; Louise | Carolyn McCormick | Understudy/Swing |
+| Victor Prynne | Don Stephenson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Elyot Chase | Mark Capri | Replacement Performer |
 
 ## Music
 
@@ -418,6 +528,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Howard Davies |
+| Fight Director | Terry King |
 | director | Howard Davies |
 | fight director | Terry King |
 
@@ -425,6 +537,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Emma Williams |
+| Associate Lighting Designer | Bobby Harrell |
+| Associate Scenic Designer | Michael Brown |
+| Costume Design | Jenny Beavan |
+| Lighting Design | Peter Mumford |
+| Scenic Design | Tim Hatley |
+| Sound Design | John Leonard |
 | costume designer | Jenny Beavan |
 | lighting designer | Peter Mumford |
 | scenic designer | Tim Hatley |
@@ -434,6 +553,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Jim Brandeberry |
+| Associate Producer | Ginger Montel |
+| Casting | Jay Binder |
+| Company Manager | Jim Brandeberry |
+| General Manager | Abbie M Strassler |
+| General Press Representative | Bill Evans &amp; Associates |
+| Press Representative | Jim Randolph |
+| Producer | Dana Broccoli, Duncan C Weldon, Emanuel Azenberg, Frederick Zollo, Ira Pittelman, James L Nederlander, James M Nederlander, Jeffrey A. Sine, Jeffrey Seller, Kevin McCollum, Nicholas Paleologos, Paul Elliott, Scott Nederlander, Triumph Entertainment Ltd. |
 | advertising | Inc. Serino Coyne |
 | associate producer | Ginger Montel |
 | company manager | Jim Brandeberry |
@@ -445,6 +573,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bonnie Panson |
+| Stage Manager | Fredric H Orner |
 | production stage manager | Bonnie Panson |
 | stage manager | Fredric H Orner |
 
@@ -456,6 +586,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featured Songs ("Someday I'll Find You" and "If Love Were All") | Noel Coward |
+| Original Music | Paddy Cunneen |
+| Photographer | Joan Marcus |
+| Produced in England | Duncan C Weldon, Emanuel Azenberg, Ira Pittelman, James M Nederlander, Paul Elliott, Scott Nederlander, Triumph Entertainment Ltd. |
+| Technical Supervisor | Brian Lynch, Neil A Mazzella |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 | production photographer | Joan Marcus |
 | technical supervisor | Neil A Mazzella |
@@ -511,13 +647,9 @@ The next morning Amanda tries to sneak away early but is surprised to find Sibyl
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

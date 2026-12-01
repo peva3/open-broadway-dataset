@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-09-24"
-  closing: null
+  closing: "1929-01-19"
 counts:
   previews: null
   performances: 136
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1928-09-24"
-      end: null
+      end: "1929-01-19"
       note: null
   pre_broadway:
     flagged: false
@@ -359,6 +359,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nathan Leedman"
+      performer: "Hooper Atchley"
+      person_id: "47217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Fallon"
+      performer: "James Bell"
+      person_id: "51211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Sam Levene"
+      person_id: "98139"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -367,8 +388,18 @@ people:
       role: "director"
       name: "Richard Bennett"
       person_id: "92518"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Bennett"
+      person_id: "92518"
   producers:
     - role: "producer"
+      name: "Paul Streger"
+      person_id: "88032"
+    - role: "Producer"
+      name: "Charles K Gordon"
+      person_id: "16546"
+    - role: "Producer"
       name: "Paul Streger"
       person_id: "88032"
   crew: []
@@ -407,7 +438,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -437,12 +467,13 @@ sources:
 | --- | --- |
 | Opened | 1928-09-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-01-19 |
 | Performances | 136 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -485,13 +516,16 @@ No pre-Broadway engagement recorded.
 | Guest at Leedman's Party | Renee Shepard |
 | Guest at Leedman's Party | Robert B Nelson |
 | Guest at Leedman's Party | SK Benyon |
+| Guest at Leedman's Party | Sam Levene |
 | Guest at Leedman's Party | Samuel Levine |
 | Herb | Jack Klendon |
 | Jack Jarnegan | Richard Bennett |
 | Jacob Isaacs | James R Waters |
+| Jimmy Fallon | James Bell |
 | Jimmy Fallon | James H Bell |
 | Maid | Betty Jordan |
 | Mrs. Crossman | Mabel Allyn |
+| Nathan Leedman | Hooper Atchley |
 | Nathan Leedman | Hooper L Atchley |
 | Nurse | Angela Raigh |
 | Patsy Brady | Henry O'Neill |
@@ -506,6 +540,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -514,6 +552,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Bennett |
 | director | Richard Bennett |
 
 ## Design
@@ -524,6 +563,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles K Gordon, Paul Streger |
 | producer | Paul Streger |
 
 ## Stage Crew
@@ -538,6 +578,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material (from the novel) | Jim Tully |
+| Writer | Charles Beahan, Garrett Fort |
 | playwright | Garrett Fort |
 
 ## Box Office
@@ -558,7 +600,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

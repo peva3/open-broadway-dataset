@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1959-10-21"
       end: "1959-10-24"
@@ -87,6 +87,10 @@ people:
       role: "director"
       name: "Frith Banbury"
       person_id: "37188"
+    - department: "direction"
+      role: "Director"
+      name: "Frith Banbury"
+      person_id: "37188"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -99,6 +103,18 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "Don Herbert"
@@ -109,10 +125,22 @@ people:
     - role: "producer (by arrangement with)"
       name: "Ltd. H.m. Tennent"
       person_id: "42811"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
+    - role: "Producer"
+      name: "Don Herbert"
+      person_id: "23989"
   crew:
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Stage Manager"
+      name: "Christopher Cary"
+      person_id: "pbp-christophercary"
   orchestra: []
   replacements: []
 box_office:
@@ -171,7 +199,7 @@ sources:
 
 # Flowering Cherry
 
-*Original play · opened 21 October 1959 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 21 October 1959 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -184,11 +212,12 @@ The play was performed on Broadway in 1959.
 | --- | --- |
 | Opened | 1959-10-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-10-24 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -213,6 +242,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -221,12 +254,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frith Banbury |
 | director | Frith Banbury |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Boris Aronson |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Paul Morrison |
 | scenic designer | Boris Aronson |
@@ -235,6 +272,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Thomas V Bodkin |
+| Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
+| Producer | Don Herbert, The Playwrights' Company |
 | press representative | William Fields |
 | producer | Don Herbert |
 | producer (by arrangement with) | Ltd. H.m. Tennent |
@@ -244,6 +284,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James S Gelb |
+| Stage Manager | Christopher Cary |
 | production stage manager | James Gelb |
 
 ## Orchestra
@@ -254,6 +296,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | Frith Banbury, H.M. Tennent, Ltd. |
+| Produced in Association With | Don Sharpe Enterprises |
+| Writer | Robert Bolt |
 | playwright | Robert Bolt |
 
 ## Box Office

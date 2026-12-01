@@ -13,13 +13,13 @@ dates:
   opening: "2009-04-02"
   closing: "2009-06-14"
 counts:
-  previews: null
-  performances: 0
+  previews: 21
+  performances: 85
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "2009-04-02"
       end: "2009-06-14"
@@ -72,7 +72,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Carly; Steph"
+      performer: "Anne Bowles"
+      person_id: "pbp-annebowles"
+      covers: null
+      start: null
+      end: null
+    - character: "Greg; Kent"
+      performer: "Michael Dempsey"
+      person_id: "78602"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -88,6 +100,18 @@ people:
       role: "director"
       name: "Terry Kinney"
       person_id: "103560"
+    - department: "direction"
+      role: "Director"
+      name: "Terry Kinney"
+      person_id: "103560"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Ilana Becker"
+      person_id: "48123"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Manny Siverio"
+      person_id: "71884"
     - department: "design"
       role: "scenic designer"
       name: "David Gallo"
@@ -120,6 +144,34 @@ people:
       role: "associate scenic designer"
       name: "Steven C Kemp"
       person_id: "101634"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sarah J Holden"
+      person_id: "98740"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Steven Kemp"
+      person_id: "pbp-stevenkemp"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Lauren Phillips"
+      person_id: "65089"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Stollings"
+      person_id: "22320"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Maggie Lee Burdorff"
+      person_id: "71637"
   producers:
     - role: "producer (world premiere)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -127,11 +179,56 @@ people:
     - role: "producer"
       name: "JAM Theatricals"
       person_id: "50021"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Gary Goddard Entertainment"
+      person_id: "pbp-garygoddardentertainment"
+    - role: "Producer"
+      name: "Ted Snowdon"
+      person_id: "103282"
+    - role: "Producer"
+      name: "Doug Nevin/Erica Lynn Schwartz"
+      person_id: "pbp-dougnevinericalynnschwartz"
+    - role: "Producer"
+      name: "Ronald Frankel"
+      person_id: "pbp-ronaldfrankel"
+    - role: "Producer"
+      name: "Bat-Barry Productions"
+      person_id: "pbp-batbarryproductions"
+    - role: "Producer"
+      name: "Kit Seidel"
+      person_id: "pbp-kitseidel"
+    - role: "Producer"
+      name: "Kelpie Arts"
+      person_id: "pbp-kelpiearts"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Rachel Helson"
+      person_id: "pbp-rachelhelson"
+    - role: "Producer"
+      name: "Heather Provost"
+      person_id: "pbp-heatherprovost"
+    - role: "World Premiere Producer"
+      name: "MCC Theater"
+      person_id: "70890"
   crew:
     - role: "production stage manager"
       name: "Christine Lemme"
       person_id: "17939"
     - role: "stage manager"
+      name: "Matthew Farrell"
+      person_id: "76688"
+    - role: "Production Stage Manager"
+      name: "Christine Lemme"
+      person_id: "17939"
+    - role: "Stage Manager"
       name: "Matthew Farrell"
       person_id: "76688"
   orchestra: []
@@ -265,10 +362,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -291,7 +386,7 @@ sources:
 
 # reasons to be pretty
 
-*Original play · opened 02 April 2009 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 02 April 2009 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -299,11 +394,12 @@ sources:
 | --- | --- |
 | Opened | 2009-04-02 |
 | Previewed from | 2009-03-13 |
+| Previews | 21 |
 | Closed | 2009-06-14 |
-| Performances | unknown |
+| Performances | 85 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -325,7 +421,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carly; Steph | Anne Bowles | Understudy/Swing |
+| Greg; Kent | Michael Dempsey | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -335,6 +438,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Ilana Becker |
+| Director | Terry Kinney |
+| Fight Director | Manny Siverio |
 | assistant director | Ilana Becker |
 | director | Terry Kinney |
 | fight director | Manny Siverio |
@@ -343,6 +449,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Maggie Lee Burdorff |
+| Associate Lighting Designer | Lauren Phillips |
+| Associate Scenic Designer | Steven Kemp |
+| Associate Sound Designer | David Stollings |
+| Costume Design | Sarah J Holden |
+| Lighting Design | David Weiner |
+| Scenic Design | David Gallo |
 | assistant costume designer | Maggie Lee Burdorff |
 | associate lighting designer | Lauren Phillips |
 | associate scenic designer | Steven C Kemp |
@@ -356,6 +469,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Telsey + Company |
+| Company Manager | Christopher D'Angelo |
+| General Manager | Daniel Kuney |
+| General Press Representative | Amanda Kaus, DKC/O&amp;M, Jon Dimond, Rick Miramontez |
+| Interactive Marketing | Situation Interactive |
+| Producer | Bat-Barry Productions, Doug Nevin/Erica Lynn Schwartz, Gary Goddard Entertainment, Heather Provost, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Kelpie Arts, Kit Seidel, Rachel Helson, Ronald Frankel, Ted Snowdon |
+| World Premiere Producer | MCC Theater |
 | advertising | Inc. Spotco |
 | casting | Telsey + Company |
 | general manager | Daniel Kuney |
@@ -367,6 +488,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Christine Lemme |
+| Stage Manager | Matthew Farrell |
 | production stage manager | Christine Lemme |
 | stage manager | Matthew Farrell |
 
@@ -378,6 +501,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Technical Supervisor | BD White |
+| Associate to Jeffrey Richards | Jeremy Scott Blaustein |
+| Dramaturg | Stephen Willems |
+| Fight Captain | Michael Dempsey |
+| Playwright | Neil LaBute |
+| Production Photographer | Robert J Saferstein |
+| Sound and Music Design | Michael Bodeen, Rob Milburn |
+| Technical Supervisor | Hudson Theatrical Associates, Sam Ellis |
 | fight captain | Michael D Dempsey |
 | playwright | Neil LaBute |
 | production photographer | Robert J Saferstein |
@@ -422,13 +553,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

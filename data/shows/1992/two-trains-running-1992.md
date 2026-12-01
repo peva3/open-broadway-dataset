@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-04-07"
   opening: "1992-04-13"
   closing: "1992-08-30"
 counts:
-  previews: null
+  previews: 7
   performances: 160
   intermissions: 0
 runtime_minutes: null
@@ -93,12 +93,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Hambone; Memphis"
+      performer: "Robinson Frank Adu"
+      person_id: "95202"
+      covers: null
+      start: null
+      end: null
+    - character: "Holloway; West"
+      performer: "Ed Cambridge"
+      person_id: "26539"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Lloyd Richards"
+      person_id: "68260"
+    - department: "direction"
+      role: "Director"
       name: "Lloyd Richards"
       person_id: "68260"
     - department: "design"
@@ -113,6 +129,18 @@ people:
       role: "scenic designer"
       name: "Tony Fanning"
       person_id: "105884"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Fanning"
+      person_id: "105884"
+    - department: "design"
+      role: "Costume Design"
+      name: "Chrisi Karvonides"
+      person_id: "17789"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Geoff Korf"
+      person_id: "38171"
   producers:
     - role: "executive producer"
       name: "Benjamin Mordecai"
@@ -123,6 +151,21 @@ people:
     - role: "producer"
       name: "Yale Repertory Theatre"
       person_id: "112215"
+    - role: "Producer"
+      name: "Yale Repertory Theatre"
+      person_id: "112215"
+    - role: "Original Producer"
+      name: "Yale Repertory Theatre"
+      person_id: "112215"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Executive Producer"
+      name: "Benjamin Mordecai"
+      person_id: "9428"
   crew:
     - role: "stage manager"
       name: "Fred Seagraves"
@@ -130,6 +173,12 @@ people:
     - role: "production stage manager"
       name: "Karen L Carpenter"
       person_id: "61800"
+    - role: "Production Stage Manager"
+      name: "Karen L Carpenter"
+      person_id: "61800"
+    - role: "Stage Manager"
+      name: "Fred Seagraves"
+      person_id: "36631"
   orchestra: []
   replacements: []
 box_office:
@@ -325,11 +374,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -367,7 +413,8 @@ Two Trains Running is a 1990 play by American playwright August Wilson, the seve
 | Field | Value |
 | --- | --- |
 | Opened | 1992-04-13 |
-| Previewed from | — |
+| Previewed from | 1992-04-07 |
+| Previews | 7 |
 | Closed | 1992-08-30 |
 | Performances | 160 |
 | Intermissions | 0 |
@@ -397,7 +444,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hambone; Memphis | Robinson Frank Adu | Understudy/Swing |
+| Holloway; West | Ed Cambridge | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -407,12 +461,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lloyd Richards |
 | director | Lloyd Richards |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Chrisi Karvonides |
+| Lighting Design | Geoff Korf |
+| Scenic Design | Tony Fanning |
 | costume designer | Chrisi Karvonides |
 | lighting designer | Geoff Korf |
 | scenic designer | Tony Fanning |
@@ -421,6 +479,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Meg Simon |
+| Company Manager | Noel Gilmore |
+| Executive Producer | Benjamin Mordecai |
+| General Manager | Laurel Ann Wilson |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing Consultant | Delphine Lester |
+| Original Producer | Yale Repertory Theatre |
+| Producer | Center Theatre Group, Jujamcyn Theaters, Yale Repertory Theatre |
 | advertising | Inc. Serino Coyne |
 | casting | Meg Simon |
 | company manager | Noel Gilmore |
@@ -435,6 +502,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Karen L Carpenter |
+| Stage Manager | Fred Seagraves |
 | production stage manager | Karen L Carpenter |
 | stage manager | Fred Seagraves |
 
@@ -446,6 +515,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Huntington Theatre Company, Seattle Repertory Theatre, The Old Globe Theatre |
+| Production Supervisor | Neil A Mazzella |
+| Writer | August Wilson |
 | playwright | August Wilson |
 | production supervisor | Neil Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -490,13 +562,9 @@ In 1969 amidst the civil rights movement, Memphis Lee's restaurant is set to be 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -170,6 +170,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Roger"
+      performer: "Royal Dano"
+      person_id: "pbp-royaldano"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony Lumpkin"
+      performer: "Ezra Stone"
+      person_id: "99419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Hardcastle"
+      performer: "Evelyn Varden"
+      person_id: "33020"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,10 +199,18 @@ people:
       role: "musical director"
       name: "William Brooks"
       person_id: "110304"
+    - department: "music"
+      role: "Musical Director"
+      name: "William Brooks"
+      person_id: "110304"
     - department: "direction"
       role: "director (staging)"
       name: "Morton Da Costa"
       person_id: "81929"
+    - department: "direction"
+      role: "Staging"
+      name: "Morton DaCosta"
+      person_id: "81930"
     - department: "design"
       role: "costume designer"
       name: "Emeline Roche"
@@ -190,12 +219,22 @@ people:
       role: "scenic designer"
       name: "Peter Wolf"
       person_id: "89484"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Wolf"
+      person_id: "89484"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew:
     - role: "stage manager"
+      name: "Ralph Edington"
+      person_id: "91051"
+    - role: "Stage Manager"
       name: "Ralph Edington"
       person_id: "91051"
   orchestra: []
@@ -269,6 +308,7 @@ The play was originally titled Mistakes of a Night and its events take place in 
 | --- | --- |
 | Opened | 1949-12-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-01-08 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -294,14 +334,17 @@ No pre-Broadway engagement recorded.
 | Lamplighter | Paul Anderson |
 | Mat Muggins | David Perkins |
 | Mrs. Hardcastle | Evelyn Mathews |
+| Mrs. Hardcastle | Evelyn Varden |
 | Pimple | Olive Dunbar |
 | Roger | Dano |
+| Roger | Royal Dano |
 | Sir Charles Marlow | Richard Temple |
 | Slang | Robinson Stone |
 | Squire Hardcastle | Burl Ives |
 | Stingo | Pat Malone |
 | Thomas | Al Thaler |
 | Tom Twist | Richard Vintour |
+| Tony Lumpkin | Ezra Stone |
 | Tony Lumpkin | Ezra Stone |
 | Young Marlow | Brian Aherne |
 
@@ -311,22 +354,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | William Brooks |
 | musical director | William Brooks |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Morton DaCosta |
 | director (staging) | Morton Da Costa |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Peter Wolf |
 | costume designer | Emeline Roche |
 | scenic designer | Peter Wolf |
 
@@ -334,12 +384,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Ralph Edington |
 | stage manager | Ralph Edington |
 
 ## Orchestra
@@ -350,6 +402,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| New Prologue Writer | W. W. Watts |
+| Production Executive | George Schaefer |
+| Writer | Oliver Goldsmith |
 | playwright | Oliver Goldsmith |
 
 ## Box Office

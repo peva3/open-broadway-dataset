@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1947-05-14"
       end: "1947-07-05"
@@ -94,6 +94,10 @@ people:
       role: "director (staging)"
       name: "Reginald Denham"
       person_id: "92035"
+    - department: "direction"
+      role: "Staging"
+      name: "Reginald Denham"
+      person_id: "92035"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -102,8 +106,26 @@ people:
       role: "costume designer"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
+      name: "Edgar F Luckenbach"
+      person_id: "26895"
+    - role: "Producer"
+      name: "David Lowe"
+      person_id: "22009"
+    - role: "Producer"
       name: "Edgar F Luckenbach"
       person_id: "26895"
   crew: []
@@ -166,7 +188,7 @@ sources:
 
 # Portrait in Black
 
-*Original play · opened 14 May 1947 at the Booth Theatre (Broadway), New York*
+*Original play · opened 14 May 1947 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -178,11 +200,12 @@ Portrait in Black is a 1960 American neo-noir melodrama film directed by Michael
 | --- | --- |
 | Opened | 1947-05-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-07-05 |
 | Performances | 61 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -208,6 +231,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -216,12 +243,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Helene Pons |
 | scenic designer | Donald Oenslager |
 
@@ -229,6 +260,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | David Lowe, Edgar F Luckenbach |
 | producer | Edgar F Luckenbach |
 
 ## Stage Crew
@@ -243,6 +275,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ben Roberts, Ivan Goff |
 | playwright | Ben Roberts |
 
 ## Box Office

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-10-26"
   opening: "1995-11-02"
   closing: "1995-11-19"
 counts:
-  previews: null
+  previews: 8
   performances: 21
   intermissions: 0
 runtime_minutes: null
@@ -114,7 +114,39 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Father Jerome; Radio Voice"
+      performer: "Damian Young"
+      person_id: "20581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Radio Caller; Sister Joseph"
+      performer: "Jane Cecil"
+      person_id: "52507"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sister Grace"
+      performer: "Carol Fox Prescott"
+      person_id: "14720"
+      covers: null
+      start: null
+      end: null
+    - character: "Crackerjack; Ramon"
+      performer: "Al Espinosa"
+      person_id: "1569"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Joseph; Sister Virgilia"
+      performer: "June Squibb"
+      person_id: "61507"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -122,6 +154,14 @@ people:
       role: "director"
       name: "Don Scardino"
       person_id: "24099"
+    - department: "direction"
+      role: "Director"
+      name: "Don Scardino"
+      person_id: "24099"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Angela Flynn"
+      person_id: "pbp-angelaflynn"
     - department: "design"
       role: "assistant sound designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -154,6 +194,38 @@ people:
       role: "assistant lighting designer"
       name: "Martin Vreeland"
       person_id: "75385"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "David Kutos"
+      person_id: "21941"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Joe McFate"
+      person_id: "56419"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Martin Vreeland"
+      person_id: "75385"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "David M. Shulman"
+      person_id: "pbp-davidmshulman"
   producers:
     - role: "associate producer"
       name: "Hildy Parks"
@@ -161,11 +233,26 @@ people:
     - role: "producer"
       name: "Max Cooper"
       person_id: "77312"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Associate Producer"
+      name: "Hildy Parks"
+      person_id: "47057"
   crew:
     - role: "production stage manager"
       name: "Bob Borod"
       person_id: "11940"
     - role: "stage manager"
+      name: "Ira Mont"
+      person_id: "48368"
+    - role: "Production Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Stage Manager"
       name: "Ira Mont"
       person_id: "48368"
   orchestra: []
@@ -219,11 +306,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -251,7 +335,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1995-11-02 |
-| Previewed from | — |
+| Previewed from | 1995-10-26 |
+| Previews | 8 |
 | Closed | 1995-11-19 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -271,7 +356,9 @@ No pre-Broadway engagement recorded.
 | Cardinal King | Herb Foster |
 | Crackerjack | Brian Tarantina |
 | Father Jerome | Damian Young |
+| Father Jerome; Radio Voice | Damian Young |
 | Monsignor Frigerio | Frank Raiter |
+| Radio Caller; Sister Joseph | Jane Cecil |
 | Ramon | Al Espinosa |
 | Ramon | Giancarlo Esposito |
 | Sister Grace | Carol Fox Prescott |
@@ -284,7 +371,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Crackerjack; Ramon | Al Espinosa | Understudy/Swing |
+| Sister Grace | Carol Fox Prescott | Understudy/Swing |
+| Sister Joseph; Sister Virgilia | June Squibb | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -294,12 +389,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Angela Flynn |
+| Director | Don Scardino |
 | director | Don Scardino |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Martin Vreeland |
+| Assistant Scenic Design | David Kutos |
+| Assistant Sound Design | David M. Shulman |
+| Assistant to the Costume Designer | Joe McFate |
+| Costume Design | Alvin Colt |
+| Lighting Design | Howell Binkley |
+| Scenic Design | John Arnone |
+| Sound Design | Aural Fixation |
 | assistant costume designer | Joe McFate |
 | assistant lighting designer | Martin Vreeland |
 | assistant scenic designer | David Kutos |
@@ -313,6 +418,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Company Manager | Jessica R Jenen |
+| Associate Producer | Hildy Parks |
+| Casting | Meg Simon |
+| Company Manager | Kathy Lowe |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | Merle Debuskey |
+| Marketing | Leanne Schanzer Promotions |
+| Producer | Alexander H Cohen, Max Cooper |
 | advertising | Grey Entertainment & Media |
 | associate producer | Hildy Parks |
 | casting | Meg Simon |
@@ -325,6 +439,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert L Borod |
+| Stage Manager | Ira Mont |
 | production stage manager | Bob Borod |
 | stage manager | Ira Mont |
 
@@ -336,6 +452,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Joan Marcus |
+| Writer | Diane Shaffer |
 | playwright | Diane Shaffer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -370,15 +488,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

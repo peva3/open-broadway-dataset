@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-10-28"
   opening: "1988-11-10"
   closing: "1988-12-10"
 counts:
-  previews: null
+  previews: 14
   performances: 36
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Emma; Penny"
+      performer: "Gloria Biegler"
+      person_id: "41025"
+      covers: null
+      start: null
+      end: null
+    - character: "Martin"
+      performer: "Jonathan Del Arco"
+      person_id: "59117"
+      covers: null
+      start: null
+      end: null
+    - character: "Elise"
+      performer: "Laurie Kennedy"
+      person_id: "65193"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrew; Lew"
+      performer: "Stephen Rowe"
+      person_id: "101391"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -108,6 +132,14 @@ people:
       role: "director"
       name: "Austin Pendleton"
       person_id: "7797"
+    - department: "direction"
+      role: "Director"
+      name: "Austin Pendleton"
+      person_id: "7797"
+    - department: "direction"
+      role: "Incidental Dance Staging"
+      name: "Ronald Young"
+      person_id: "95829"
     - department: "design"
       role: "scenic designer"
       name: "Andrew Jackness"
@@ -128,6 +160,30 @@ people:
       role: "sound designer"
       name: "Timmy Harris"
       person_id: "105023"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gary Harris"
+      person_id: "37712"
+    - department: "design"
+      role: "Sound Design"
+      name: "Timmy Harris"
+      person_id: "105023"
+    - department: "design"
+      role: "Hair Design"
+      name: "Antonio Soddu"
+      person_id: "6380"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -138,6 +194,12 @@ people:
     - role: "producer"
       name: "Ed Mirvish"
       person_id: "26601"
+    - role: "Producer"
+      name: "Ed Mirvish"
+      person_id: "26601"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
   crew:
     - role: "stage manager"
       name: "James Harker"
@@ -145,6 +207,12 @@ people:
     - role: "production stage manager"
       name: "Pamela Edington"
       person_id: "86630"
+    - role: "Production Stage Manager"
+      name: "Pamela Edington"
+      person_id: "86630"
+    - role: "Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
   orchestra: []
   replacements: []
 box_office:
@@ -226,11 +294,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -260,7 +325,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1988-11-10 |
-| Previewed from | — |
+| Previewed from | 1988-10-28 |
+| Previews | 14 |
 | Closed | 1988-12-10 |
 | Performances | 36 |
 | Intermissions | 0 |
@@ -291,7 +357,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrew; Lew | Stephen Rowe | Understudy/Swing |
+| Elise | Laurie Kennedy | Understudy/Swing |
+| Emma; Penny | Gloria Biegler | Understudy/Swing |
+| Martin | Jonathan Del Arco | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -301,12 +376,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Austin Pendleton |
+| Incidental Dance Staging | Ronald Young |
 | director | Austin Pendleton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Hair Design | Antonio Soddu |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Andrew Jackness |
+| Sound Design | Gary Harris, Timmy Harris |
 | costume designer | Ruth Morley |
 | hair designer | Antonio Soddu |
 | lighting designer | Paul Gallo |
@@ -317,6 +399,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Wendy Orshan |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | J Anthony Magner |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | The Joshua Ellis Office |
+| Press Consultant | Richard Kornberg |
+| Press Representative | Adrian Bryan Brown, Susanne Tighe |
+| Producer | David Mirvish, Ed Mirvish |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Wendy Orshan |
 | casting | Meg Simon |
@@ -331,6 +422,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Pamela Edington |
+| Stage Manager | James Harker |
 | production stage manager | Pamela Edington |
 | stage manager | James Harker |
 
@@ -342,6 +435,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Originally Produced at | Second Stage Theater |
+| Photographer | Susan Cook |
+| Produced in Association with | Second Stage Theater |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Michael Weller |
 | playwright | Michael Weller |
 | production photographer | Susan Cook |
 | technical supervisor | Inc. Theatrical Services |
@@ -384,14 +482,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

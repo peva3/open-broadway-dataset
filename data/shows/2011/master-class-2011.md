@@ -13,8 +13,8 @@ dates:
   opening: "2011-07-07"
   closing: "2011-09-04"
 counts:
-  previews: null
-  performances: 0
+  previews: 26
+  performances: 67
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -72,14 +72,113 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sharon Graham"
+      performer: "Sierra Boggess"
+      person_id: "100208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stagehand"
+      performer: "Clinton Brandhagen"
+      person_id: "pbp-clintonbrandhagen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emmanuel Weinstock"
+      performer: "Jeremy Cohen"
+      person_id: "54719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophie De Palma"
+      performer: "Alexandra Silber"
+      person_id: "2763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anthony Candolino"
+      performer: "Garrett Sorenson"
+      person_id: "37639"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Maria Callas"
+      performer: "Jacqueline Antaramian"
+      person_id: "50925"
+      covers: null
+      start: null
+      end: null
+    - character: "Anthony Candolino; Stagehand"
+      performer: "Brian Cali"
+      person_id: "12812"
+      covers: null
+      start: null
+      end: null
+    - character: "Sharon Graham; Sophie De Palma"
+      performer: "Leah Edwards"
+      person_id: "pbp-leahedwards"
+      covers: null
+      start: null
+      end: null
+    - character: "Emmanuel Weinstock"
+      performer: "Dan K. Kurland"
+      person_id: "pbp-dankkurland"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Music Director"
+      name: "Bradley Moore"
+      person_id: "pbp-bradleymoore"
     - department: "direction"
       role: "director"
       name: "Stephen Wadsworth"
       person_id: "101430"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Wadsworth"
+      person_id: "101430"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Mary Birnbaum"
+      person_id: "pbp-marybirnbaum"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "David Paul"
+      person_id: "22125"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Jerry Patch"
+      person_id: "55004"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
     - department: "design"
       role: "lighting designer"
       name: "\"iii\" David Lander"
@@ -96,6 +195,46 @@ people:
       role: "scenic designer"
       name: "Thomas Lynch"
       person_id: "104615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Gottlieb"
+      person_id: "59032"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Charles Corcoran"
+      person_id: "16117"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ben Pilat"
+      person_id: "9271"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Veronika Vorel"
+      person_id: "pbp-veronikavorel"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sarah Cubbage"
+      person_id: "98709"
   producers:
     - role: "producer"
       name: "Maberry Theatricals"
@@ -103,7 +242,43 @@ people:
     - role: "artistic producer"
       name: "Mandy Greenfield"
       person_id: "71853"
-  crew: []
+    - role: "MTC Artistic Line Producer"
+      name: "Lisa McNulty"
+      person_id: "68030"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "MTC Artistic Producer"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - role: "Co-Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Producer"
+      name: "Maberry Theatricals"
+      person_id: "71156"
+    - role: "Co-Producer"
+      name: "Marks-Moore-Turnbull Group"
+      person_id: "pbp-marksmooreturnbullgroup"
+    - role: "Co-Producer"
+      name: "Ted Snowdon"
+      person_id: "103282"
+  crew:
+    - role: "MTC Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "MTC Associate Production Manager"
+      name: "Bethany Weinstein Stewert"
+      person_id: "pbp-bethanyweinsteinstewert"
+    - role: "Production Stage Manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+    - role: "Stage Manager"
+      name: "Allison Sommers"
+      person_id: "3884"
   orchestra: []
   replacements: []
 box_office:
@@ -209,12 +384,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -252,8 +424,9 @@ Master Class is a 1995 play by American playwright Terrence McNally, presented a
 | --- | --- |
 | Opened | 2011-07-07 |
 | Previewed from | 2011-06-14 |
+| Previews | 26 |
 | Closed | 2011-09-04 |
-| Performances | unknown |
+| Performances | 67 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -267,33 +440,67 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Anthony Candolino | Garrett Sorenson |
+| Emmanuel Weinstock | Jeremy Cohen |
 | Manny | Jeremy Cohen |
 | Maria Callas | Tyne Daly |
 | Sharon | Sierra Boggess |
+| Sharon Graham | Sierra Boggess |
 | Sophie | Alexandra Silber |
+| Sophie De Palma | Alexandra Silber |
 | Stagehand | Clinton Branhagen |
+| Stagehand | Clinton Brandhagen |
 | Tony | Garrett Sorenson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anthony Candolino; Stagehand | Brian Cali | Understudy/Swing |
+| Emmanuel Weinstock | Dan K. Kurland | Understudy/Swing |
+| Maria Callas | Jacqueline Antaramian | Understudy/Swing |
+| Sharon Graham; Sophie De Palma | Leah Edwards | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Music Director | Bradley Moore |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | David Paul, Mary Birnbaum |
+| Director | Stephen Wadsworth |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Director of Artistic Development | Jerry Patch |
+| MTC Director of Artistic Operations | Amy Gilkes Loe |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | director | Stephen Wadsworth |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Sarah Cubbage |
+| Associate Lighting Designer | Ben Pilat |
+| Associate Scenic Designer | Charles Corcoran |
+| Associate Sound Designer | Veronika Vorel |
+| Costume Design | Martin Pakledinaz |
+| Lighting Design | David Lander |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | Thomas Lynch |
+| Sound Design | Jon Gottlieb |
+| Wig Design | Paul Huntley |
 | costume designer | Martin Pakledinaz |
 | lighting designer | "iii" David Lander |
 | scenic designer | Thomas Lynch |
@@ -303,6 +510,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Co-Producer | Marks-Moore-Turnbull Group, Max Cooper, Ted Snowdon |
+| Company Manager | Erin Moeller, Seth Shepsle |
+| General Press Representative | Aperture Public Relations |
+| Kennedy Center Casting | Laura Stanczyk |
+| MTC Artistic Line Producer | Lisa McNulty |
+| MTC Artistic Producer | Mandy Greenfield |
+| MTC Associate General Manager | Lindsey Sag |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
+| Producer | Maberry Theatricals, Manhattan+Theatre+Club |
 | artistic producer | Mandy Greenfield |
 | company manager | Seth Shepsle |
 | general manager | Florie Seery |
@@ -311,7 +530,12 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| MTC Associate Production Manager | Bethany Weinstein Stewert |
+| MTC Production Manager | Joshua Helman |
+| Production Stage Manager | Susie Cordon |
+| Stage Manager | Allison Sommers |
 
 ## Orchestra
 
@@ -321,6 +545,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Italian Coach | Corradina Caporello |
+| Opera Style Coach | Robert Morrison |
+| Opera Voice Coach | Marlena Malas |
+| Originally Commissioned by | The Circle Repertory Company |
+| Photographer | Joan Marcus |
+| Playwright | Terrence McNally |
+| Produced by the Kennedy Center from March 25 - April 18, 2010 | The John F. Kennedy Center for the Performing Arts |
+| Voice Coach | Kate Wilson |
 | playwright | Terrence McNally |
 | presenter (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -362,13 +594,9 @@ The opera diva Maria Callas, a glamorous, commanding, caustic and witty teacher,
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -14,7 +14,7 @@ dates:
   closing: "2018-07-01"
 counts:
   previews: null
-  performances: 0
+  performances: 124
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -212,7 +212,154 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Brick"
+      performer: "Eric Petersen"
+      person_id: "pbp-ericpetersen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jamal; Ted"
+      performer: "Andre Ward"
+      person_id: "4559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Tourist; Ensemble"
+      performer: "Sara Andreas"
+      person_id: "98600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cloud; Ensemble"
+      performer: "Albert Guerzon"
+      person_id: "2094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goon #1; Jesús; Ensemble"
+      performer: "Mike Millan"
+      person_id: "79618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goon #2; Cloud; Ensemble"
+      performer: "Justin Mortelliti"
+      person_id: "61587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cloud; Ensemble"
+      performer: "Julius Anthony Rubio"
+      person_id: "61325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chadd; Ensemble"
+      performer: "Ian Stuart"
+      person_id: "47959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cloud; Ensemble"
+      performer: "Brett Thiele"
+      person_id: "12785"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Marley"
+      performer: "Tiffany Adeline Cole"
+      person_id: "104884"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Tammy"
+      performer: "Marjorie Failoni"
+      person_id: "74378"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Justin Keats"
+      person_id: "61574"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Jamal; Ted"
+      performer: "Nick Sanchez"
+      person_id: "84709"
+      covers: null
+      start: null
+      end: null
+    - character: "Tully"
+      performer: "Steven Good"
+      person_id: "101653"
+      covers: null
+      start: null
+      end: null
+    - character: "Tully"
+      performer: "Justin Mortelliti"
+      person_id: "61587"
+      covers: null
+      start: null
+      end: null
+    - character: "Rachel"
+      performer: "Sara Andreas"
+      person_id: "98600"
+      covers: null
+      start: null
+      end: null
+    - character: "Rachel"
+      performer: "Keely Hutton"
+      person_id: "62938"
+      covers: null
+      start: null
+      end: null
+    - character: "Tammy"
+      performer: "Ryann Redmond"
+      person_id: "97575"
+      covers: null
+      start: null
+      end: null
+    - character: "Brick"
+      performer: "Mike Millan"
+      person_id: "79618"
+      covers: null
+      start: null
+      end: null
+    - character: "Brick; J.D."
+      performer: "Ian Stuart"
+      person_id: "47959"
+      covers: null
+      start: null
+      end: null
+    - character: "Marley"
+      performer: "Angela Grovey"
+      person_id: "4956"
+      covers: null
+      start: null
+      end: null
+    - character: "J.D."
+      performer: "Matt Allen"
+      person_id: "76544"
+      covers: null
+      start: null
+      end: null
+    - character: "Jamal; Ted"
+      performer: "Albert Guerzon"
+      person_id: "2094"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -228,6 +375,30 @@ people:
       role: "orchestrator"
       name: "Michael Utley"
       person_id: "79249"
+    - department: "music"
+      role: "Conductor"
+      name: "Christopher Jahnke"
+      person_id: "18099"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Lon Hoyt"
+      person_id: "68464"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Christopher Jahnke"
+      person_id: "18099"
+    - department: "music"
+      role: "Vocal & Incidental Music Arrangements"
+      name: "Christopher Jahnke"
+      person_id: "18099"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Michael Utley"
+      person_id: "79249"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Gary Adler"
+      person_id: "37668"
     - department: "direction"
       role: "director"
       name: "Christopher Ashley"
@@ -240,6 +411,22 @@ people:
       role: "producer (managing director, la jolla playhouse)"
       name: "Michael S Rosenberg"
       person_id: "79139"
+    - department: "direction"
+      role: "Director"
+      name: "Christopher Ashley"
+      person_id: "18005"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Kelly Devine"
+      person_id: "63080"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Amy Anders Corcoran"
+      person_id: "pbp-amyanderscorcoran"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Andrew Turteltaub"
+      person_id: "pbp-andrewturteltaub"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -260,11 +447,154 @@ people:
       role: "scenic designer"
       name: "Walt Spangler"
       person_id: "108898"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Walt Spangler"
+      person_id: "108898"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Wigs, Hair & Makeup Design"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Stephen Carmody"
+      person_id: "pbp-stephencarmody"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Christine Meyers"
+      person_id: "pbp-christinemeyers"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Erick Sundquist"
+      person_id: "pbp-ericksundquist"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jessica Creager"
+      person_id: "pbp-jessicacreager"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Harry Platt"
+      person_id: "pbp-harryplatt"
+    - department: "design"
+      role: "Associate Hair/Makeup Designer"
+      name: "Kaitie Adams"
+      person_id: "pbp-kaitieadams"
+    - department: "design"
+      role: "Assistant Hair/Makeup Designer"
+      name: "Dana Ferger"
+      person_id: "pbp-danaferger"
   producers:
     - role: "producer"
       name: "Beth Williams"
       person_id: "10352"
-  crew: []
+    - role: "Producer"
+      name: "Frank Marshall"
+      person_id: "35729"
+    - role: "Producer"
+      name: "Rich Entertainment Group"
+      person_id: "92437"
+    - role: "Producer"
+      name: "Anita Waxman"
+      person_id: "5162"
+    - role: "Producer"
+      name: "Grove Entertainment"
+      person_id: "pbp-groveentertainment"
+    - role: "Executive Producer"
+      name: "Grove Entertainment"
+      person_id: "pbp-groveentertainment"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Jeremiah J. Harris &amp; Darren P. Deverna"
+      person_id: "pbp-jeremiahjharrisampdarrenpdeverna"
+    - role: "Producer"
+      name: "Linda G. Scott"
+      person_id: "pbp-lindagscott"
+    - role: "Producer"
+      name: "John H. Tyson"
+      person_id: "pbp-johnhtyson"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Latitude Link"
+      person_id: "pbp-latitudelink"
+    - role: "Producer"
+      name: "John Morgan"
+      person_id: "58194"
+    - role: "Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "A.C. Orange International"
+      person_id: "pbp-acorangeinternational"
+    - role: "Producer"
+      name: "Arlene Scanlan &amp; Witzend Productions"
+      person_id: "pbp-arlenescanlanampwitzendproductions"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Universal Music Group &amp; Scott Landis"
+      person_id: "pbp-universalmusicgroupampscottlandis"
+    - role: "Producer"
+      name: "Kevin Kinsella"
+      person_id: "pbp-kevinkinsella"
+    - role: "Producer"
+      name: "Independent Presenters Network/Albert Nocciolino"
+      person_id: "pbp-independentpresentersnetworkalbertnocciolino"
+    - role: "Producer"
+      name: "Seahenry Productions &amp; Skolnick•Dagen"
+      person_id: "pbp-seahenryproductionsampskolnickdagen"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "LaJolla Playhouse"
+      person_id: "64469"
+  crew:
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Kim Vernace"
+      person_id: "63829"
+    - role: "Stage Manager"
+      name: "Megan Schneid"
+      person_id: "77973"
+    - role: "Assistant Stage Manager"
+      name: "Janet Takami"
+      person_id: "52955"
+    - role: "Production Stage Manager"
+      name: "Megan Schneid"
+      person_id: "77973"
+    - role: "Stage Manager"
+      name: "Martha Donaldson"
+      person_id: "75062"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -274,7 +604,59 @@ people:
       performer: "Robert E Wankel"
       person_id: "94036"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Christopher Jahnke"
+      person_id: "18099"
+      chair: null
+    - instrument: "Saxophones"
+      performer: "Alex Hamlin"
+      person_id: "pbp-alexhamlin"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Brian Pareschi"
+      person_id: "12928"
+      chair: null
+    - instrument: "Drums"
+      performer: "Frank Pagano"
+      person_id: "35831"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Grant Braddock"
+      person_id: "pbp-grantbraddock"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Russ Henry"
+      person_id: "pbp-russhenry"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Larry Salzman"
+      person_id: "pbp-larrysalzman"
+      chair: null
+    - instrument: "Guitar"
+      performer: "John Putnam"
+      person_id: "58368"
+      chair: null
+    - instrument: "Bass"
+      performer: "Michael Visceglia"
+      person_id: "79263"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Jeremy King"
+      person_id: "pbp-jeremyking"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Taylor Williams"
+      person_id: "103146"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jennifer Rias"
+      person_id: "54590"
+      character: "Marley"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-02-18"
@@ -403,11 +785,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -444,8 +824,9 @@ Following try-out performances in La Jolla, New Orleans, Houston, and Chicago, t
 | --- | --- |
 | Opened | 2018-03-15 |
 | Previewed from | 2018-02-16 |
+| Previews | unknown |
 | Closed | 2018-07-01 |
-| Performances | unknown |
+| Performances | 124 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Marquis Theatre, New York |
@@ -461,7 +842,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Assistant Dance Captain | Justin Keats |
 | Brick | Eric Peterson |
+| Brick | Eric Petersen |
 | Chadd | Ian Michael Stuart |
+| Chadd; Ensemble | Ian Stuart |
+| Cloud; Ensemble | Brett Thiele |
+| Cloud; Ensemble | Albert Guerzon |
+| Cloud; Ensemble | Julius Anthony Rubio |
 | Dance Captain | Marjorie Failoni |
 | Ensemble | Steven Good |
 | Ensemble | Tessa Alves |
@@ -476,8 +862,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ryann Redmond |
 | Ensemble | Samantha Farrow |
 | Ensemble | Sara Andreas |
+| Female Tourist; Ensemble | Sara Andreas |
 | Goon #1 | Mike Millan |
+| Goon #1; Jesús; Ensemble | Mike Millan |
+| Goon #2; Cloud; Ensemble | Justin Mortelliti |
 | J.D. | Don Sparks |
+| Jamal; Ted | Andre Ward |
 | Marley | Rema Webb |
 | Performer | Tiffany Adeline Cole |
 | Performer | Nick Sanchez |
@@ -490,12 +880,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brick | Mike Millan | Understudy/Swing |
+| Brick; J.D. | Ian Stuart | Understudy/Swing |
+| J.D. | Matt Allen | Understudy/Swing |
+| Jamal; Ted | Albert Guerzon | Understudy/Swing |
+| Marley | Angela Grovey | Understudy/Swing |
+| Rachel | Keely Hutton | Understudy/Swing |
+| Rachel | Sara Andreas | Understudy/Swing |
+| Swing | Justin Keats | Understudy/Swing |
+| Swing; Jamal; Ted | Nick Sanchez | Understudy/Swing |
+| Swing; Marley | Tiffany Adeline Cole | Understudy/Swing |
+| Swing; Tammy | Marjorie Failoni | Understudy/Swing |
+| Tammy | Ryann Redmond | Understudy/Swing |
+| Tully | Steven Good | Understudy/Swing |
+| Tully | Justin Mortelliti | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Marley | Jennifer Rias | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Christopher Jahnke |
+| Associate Conductor | Lon Hoyt |
+| Conductor | Christopher Jahnke |
+| Dance Music Arrangements | Gary Adler |
+| Orchestrations | Michael Utley |
+| Vocal & Incidental Music Arrangements | Christopher Jahnke |
 | dance music arranger | Gary Adler |
 | music supervisor | Christopher Jahnke |
 | orchestrator | Michael Utley |
@@ -504,6 +921,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Andrew Turteltaub |
+| Associate Director | Amy Anders Corcoran |
+| Choreographer | Kelly Devine |
+| Director | Christopher Ashley |
 | choreographer | Kelly Devine |
 | director | Christopher Ashley |
 | producer (managing director, la jolla playhouse) | Michael S Rosenberg |
@@ -512,6 +933,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Erick Sundquist |
+| Assistant Hair/Makeup Designer | Dana Ferger |
+| Assistant Lighting Designer | Jessica Creager |
+| Associate Costume Designer | Christine Meyers, Sky Switser |
+| Associate Hair/Makeup Designer | Kaitie Adams |
+| Associate Lighting Designer | Amanda Zieve |
+| Associate Scenic Designer | Stephen Carmody |
+| Associate Sound Designer | Harry Platt |
+| Costume Design | Paul Tazewell |
+| Lighting Design | Howell Binkley |
+| Scenic Design | Walt Spangler |
+| Sound Design | Brian Ronan |
+| Wigs, Hair & Makeup Design | Leah J Loukas |
 | costume designer | Paul Tazewell |
 | lighting designer | Howell Binkley |
 | scenic designer | Walt Spangler |
@@ -522,17 +956,41 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Andrew Joy |
+| Casting | Rachel Hoffman, Telsey + Company |
+| Company Manager | Katie Pope |
+| Executive Producer | Grove Entertainment |
+| General Manager | Allan Williams, Foresight Theatrical, Lane Marsh |
+| General Press Representative | DKC/O&amp;M |
+| Marketing Direction | Bond Theatrical Group |
+| Press Representative | Aaron Meier, Michael Jorgensen, Rick Miramontez, Sammy Wolfin |
+| Producer | A.C. Orange International, Anita Waxman, Arlene Scanlan &amp; Witzend Productions, Frank Marshall, Grove Entertainment, Independent Presenters Network/Albert Nocciolino, JAM Theatricals, James L Nederlander, Jeffrey A. Sine, Jeremiah J. Harris &amp; Darren P. Deverna, John H. Tyson, John Morgan, Kevin Kinsella, LaJolla Playhouse, Latitude Link, Linda G. Scott, Rich Entertainment Group, Roy Furman, Seahenry Productions &amp; Skolnick•Dagen, Terry Allen Kramer, The Shubert Organization, Universal Music Group &amp; Scott Landis |
 | casting | Rachel Hoffman CSA |
 | producer | Beth Williams |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Janet Takami |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Kim Vernace, Megan Schneid |
+| Stage Manager | Martha Donaldson, Megan Schneid |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Associate Keyboard Programmer | Jeremy King, Taylor Williams |
+| Bass | Michael Visceglia |
+| Drums | Frank Pagano |
+| Guitar | John Putnam, Larry Salzman |
+| Keyboard | Christopher Jahnke |
+| Keyboard Programmer | Randy Cohen |
+| Percussion | Grant Braddock, Russ Henry |
+| Saxophones | Alex Hamlin |
+| Trumpet | Brian Pareschi |
 | producer (chairman, the shubert organization) | Philip J Smith |
 | producer (president, the shubert organization) | Robert E Wankel |
 
@@ -540,6 +998,21 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Justin Keats |
+| Book | Greg Garcia, Mike O'Malley |
+| Co-Music Coordinator | Michael Aarons, Michael Keller |
+| Dance Captain | Marjorie Failoni |
+| Fight Captain | Justin Keats |
+| Fight Consultant | David Anzuelo |
+| Flight Effects | Flying by Foy |
+| Kemper Programmer | Doug Breidenbach, Scott Minchk |
+| Music Consultant | Mac McAnally |
+| Music Preparation | Anixter Rice Music Services |
+| Music Supervision | Christopher Jahnke |
+| Music and Lyrics | Jimmy Buffett |
+| Production Photographer | Matthew Murphy |
+| Quick Change Consultant | Dania Maas, David Maas |
+| Social Media | Marathon Digital |
 | co-book writer | Greg Garcia, Mike O'Malley |
 | general management | Foresight Theatrical |
 | songs | Jimmy Buffett |
@@ -582,13 +1055,10 @@ Tully decides to tell Rachel how he feels, but she and Tammy leave before he can
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

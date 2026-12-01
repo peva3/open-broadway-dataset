@@ -7,26 +7,26 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-04-09"
-  closing: null
+  closing: "1928-07-28"
 counts:
   previews: null
   performances: 128
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1928-04-09"
+      end: "1928-07-28"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1928-04-09"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -653,6 +653,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Carlos &amp; Valeria"
+      person_id: "pbp-carlosampvaleria"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Chester Hale"
+      person_id: "17544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Grace Larue"
+      person_id: "41595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dr. Rockwell"
+      person_id: "pbp-drrockwell"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -673,12 +701,36 @@ people:
       role: "lyricist"
       name: "Nathaniel Lief"
       person_id: "83970"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "music"
+      role: "Lyricist"
+      name: "Max Lief"
+      person_id: "77362"
+    - department: "music"
+      role: "Lyricist"
+      name: "Nathaniel Lief"
+      person_id: "83970"
     - department: "direction"
       role: "director"
       name: "J C Huffman"
       person_id: "49297"
     - department: "direction"
       role: "choreographer"
+      name: "Ralph Reader"
+      person_id: "91157"
+    - department: "direction"
+      role: "Director"
+      name: "JC Huffman"
+      person_id: "49872"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Chester Hale"
+      person_id: "17544"
+    - department: "direction"
+      role: "Choreographer"
       name: "Ralph Reader"
       person_id: "91157"
     - department: "design"
@@ -689,10 +741,27 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Inc. The Bohemians"
       person_id: "103690"
+    - role: "Producer"
+      name: "The Bohemians, Inc."
+      person_id: "pbp-thebohemiansinc"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
   crew: []
   orchestra: []
   replacements: []
@@ -725,13 +794,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -740,7 +806,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -758,7 +823,7 @@ sources:
 
 # The Greenwich Village Follies [1928]
 
-*Original revue · opened 09 April 1928 at the Winter Garden Theatre, London*
+*Original revue · opened 09 April 1928 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -770,20 +835,17 @@ The Greenwich Village Follies was a musical revue that played for eight seasons 
 | --- | --- |
 | Opened | 1928-04-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-07-28 |
 | Performances | 128 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Winter Garden Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1928-04-09 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -805,6 +867,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Bobby Watson |
 | Performer | Bonnibelle Beard |
 | Performer | Carlos  Valeria |
+| Performer | Chester Hale |
 | Performer | Chester Hale Girls |
 | Performer | Dorothy Casey |
 | Performer | Dorothy Drum |
@@ -825,6 +888,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Gladys Glorita |
 | Performer | Grace Brinkley |
 | Performer | Grace La Rue |
+| Performer | Grace Larue |
 | Performer | Harold Whalen |
 | Performer | Harry Jans |
 | Performer | Helene Cambridge |
@@ -878,6 +942,8 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Ross Twins |
 | Performer | Sally Argo |
 | Performer | Sheila Barrett |
+| Performer | Carlos &amp; Valeria |
+| Performer | Dr. Rockwell |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -885,10 +951,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Max Lief, Nathaniel Lief |
+| Musical Director | Max Meth |
 | composer | Maurie Rubens |
 | conductor | Arnold Johnson |
 | lyricist | Nathaniel Lief |
@@ -898,6 +970,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Chester Hale, Ralph Reader |
+| Director | JC Huffman |
 | choreographer | Ralph Reader |
 | director | J C Huffman |
 
@@ -905,6 +979,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -912,6 +988,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert, The Bohemians, Inc. |
 | producer | Inc. The Bohemians |
 
 ## Stage Crew
@@ -924,7 +1001,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Lyrics | Harold Atteridge |
+| Book | Harold Atteridge |
+| Conducted | Arnold Johnson |
+| Music | Maurice Rubens, Ray Perkins |
 
 ## Box Office
 
@@ -944,9 +1026,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -955,9 +1035,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

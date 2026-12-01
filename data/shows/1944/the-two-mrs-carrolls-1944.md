@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1944-08-14"
       end: "1945-02-03"
@@ -86,12 +86,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Leslie Barrie"
+      person_id: "66652"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Reginald Denham"
+      person_id: "92035"
+    - department: "direction"
+      role: "Director"
       name: "Reginald Denham"
       person_id: "92035"
     - department: "design"
@@ -102,14 +113,31 @@ people:
       role: "costume designer"
       name: "Grace Houston"
       person_id: "41564"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Grace Houston"
+      person_id: "41564"
   producers:
     - role: "producer"
       name: "Robert Reud"
       person_id: "94727"
+    - role: "Producer"
+      name: "Robert Reud"
+      person_id: "94727"
+    - role: "Producer"
+      name: "Paul Czinner"
+      person_id: "87531"
   crew:
     - role: "stage manager"
       name: "John Sola"
       person_id: "58574"
+    - role: "Stage Manager"
+      name: "John E Sola"
+      person_id: "57357"
   orchestra: []
   replacements: []
 box_office:
@@ -168,7 +196,7 @@ sources:
 
 # The Two Mrs. Carrolls
 
-*Original play · opened 14 August 1944 at the Booth Theatre (Broadway), New York*
+*Original play · opened 14 August 1944 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -180,11 +208,12 @@ The Two Mrs. Carrolls is a 1947 American mystery film noir directed by Peter God
 | --- | --- |
 | Opened | 1944-08-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-02-03 |
 | Performances | 585 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -203,12 +232,17 @@ No pre-Broadway engagement recorded.
 | Mrs. Latham | Margery Maude |
 | Pennington | Stiano Braggiotti |
 | Sally | Elisabeth Bergner |
+| Unnamed role | Leslie Barrie |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -218,12 +252,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Reginald Denham |
 | director | Reginald Denham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Grace Houston |
+| Scenic Design | Frederick Fox |
 | costume designer | Grace Houston |
 | scenic designer | Frederick Fox |
 
@@ -231,6 +268,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Sam Handelsman |
+| Press Representative | David Tibet, Willard Keefe |
+| Producer | Paul Czinner, Robert Reud |
 | business manager | SM Handelsman |
 | press representative | David Tibet |
 | producer | Robert Reud |
@@ -239,6 +279,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | John E Sola |
 | stage manager | John Sola |
 
 ## Orchestra
@@ -249,6 +290,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Martin Vale |
 | playwright | Martin Vale |
 
 ## Box Office

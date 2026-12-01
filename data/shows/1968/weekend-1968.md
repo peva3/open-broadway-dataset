@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1968-03-11"
   opening: "1968-03-13"
   closing: "1968-03-30"
 counts:
-  previews: null
+  previews: 2
   performances: 21
   intermissions: 0
 runtime_minutes: null
@@ -149,7 +149,63 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Senator Mac Gruder"
+      performer: "John Forsythe"
+      person_id: "90519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Hampton"
+      performer: "Graham Brown"
+      person_id: "pbp-grahambrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Senator Mac Gruder"
+      performer: "Gene Blakely"
+      person_id: "37902"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise Hampton"
+      performer: "Norma Darden"
+      person_id: "85281"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Hampton"
+      performer: "Javotte Greene"
+      person_id: "53226"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Hampton; Roger"
+      performer: "Stanley Greene"
+      person_id: "100881"
+      covers: null
+      start: null
+      end: null
+    - character: "Beany Mac Gruder"
+      performer: "Robert Lawson"
+      person_id: "94398"
+      covers: null
+      start: null
+      end: null
+    - character: "Norris Blotner; Senator Andrews"
+      performer: "John Newton"
+      person_id: "58236"
+      covers: null
+      start: null
+      end: null
+    - character: "Estelle Mac Gruder; Miss Wilson; Mrs. Andrews"
+      performer: "Virginia Robinson"
+      person_id: "108008"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -161,6 +217,10 @@ people:
       role: "assistant to the director"
       name: "Vicki May"
       person_id: "107100"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Anthony"
+      person_id: "59389"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -173,11 +233,32 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Subber"
       person_id: "97825"
     - role: "associate producer"
+      name: "Simon L Saltzman"
+      person_id: "100287"
+    - role: "Producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
+    - role: "Producer"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
+    - role: "Associate Producer"
       name: "Simon L Saltzman"
       person_id: "100287"
   crew:
@@ -187,6 +268,12 @@ people:
     - role: "production stage manager"
       name: "William Ross"
       person_id: "111418"
+    - role: "Production Stage Manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Stage Manager"
+      name: "Bernard Pollock"
+      person_id: "9667"
   orchestra: []
   replacements: []
 box_office:
@@ -233,11 +320,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -274,7 +358,8 @@ The play was profiled in the William Goldman book The Season: A Candid Look at B
 | Field | Value |
 | --- | --- |
 | Opened | 1968-03-13 |
-| Previewed from | — |
+| Previewed from | 1968-03-11 |
+| Previews | 2 |
 | Closed | 1968-03-30 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -292,6 +377,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Beany Mac Gruder | Marco St John |
 | Dr. Hampton | "I" Graham Brown |
+| Dr. Hampton | Graham Brown |
 | Estelle Mac Gruder | Virginia Robinson |
 | Estelle Mac Gruder | Rosemary Murphy |
 | First Photographer | John Newton |
@@ -307,12 +393,25 @@ No pre-Broadway engagement recorded.
 | Second Photographer | Robert Lawson |
 | Senator Andrews | Staats Cotsworth |
 | Senator Mac Gruder | John Forsythe |
+| Senator Mac Gruder | John Forsythe |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beany Mac Gruder | Robert Lawson | Understudy/Swing |
+| Dr. Hampton; Roger | Stanley Greene | Understudy/Swing |
+| Estelle Mac Gruder; Miss Wilson; Mrs. Andrews | Virginia Robinson | Understudy/Swing |
+| Louise Hampton | Norma Darden | Understudy/Swing |
+| Mrs. Hampton | Javotte Greene | Understudy/Swing |
+| Norris Blotner; Senator Andrews | John Newton | Understudy/Swing |
+| Senator Mac Gruder | Gene Blakely | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -322,6 +421,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Anthony |
 | assistant to the director | Vicki May |
 | director | Joseph Anthony |
 
@@ -329,6 +429,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Smith |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -337,6 +440,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Associate Producer | Simon L Saltzman |
+| Company Manager | Helen Richards |
+| General Manager | C Edwin Knill |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Producer | Arnold Saint Subber, Lester Osterman Jr. |
 | advertising | Ingram Ash |
 | associate producer | Simon L Saltzman |
 | company manager | Helen Richards |
@@ -348,6 +457,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bill Ross |
+| Stage Manager | Bernard Pollock |
 | production stage manager | William Ross |
 | stage manager | Bernard Pollock |
 
@@ -359,6 +470,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Gore Vidal |
 | assistant to miss rosenthal | William H Batchelder |
 | playwright | Gore Vidal |
 | production assistant to miss rosenthal | Marian Kinsella |
@@ -387,14 +499,12 @@ A Republican senator's son brings home a black girlfriend.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

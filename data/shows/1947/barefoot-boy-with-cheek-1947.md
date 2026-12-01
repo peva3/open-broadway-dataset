@@ -429,6 +429,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Jean Mattox"
+      person_id: "53656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Muskie Pike"
+      performer: "Cpl. Tommy  Farrell"
+      person_id: "pbp-cpltommyfarrell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Band Member; Singer"
+      performer: "Nathaniel Frey"
+      person_id: "83963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Band Member; Singer"
+      performer: "Harris Gondell"
+      person_id: "43649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender"
+      performer: "James C Lane"
+      person_id: "51284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Playwright; Singer"
+      performer: "Marten Sameth"
+      person_id: "75037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger Hailfellow"
+      performer: "Jack Williams"
+      person_id: "90513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -453,16 +502,55 @@ people:
       role: "lyricist"
       name: "Sylvia Dee"
       person_id: "102635"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Assistant Vocal Arrangements"
+      name: "Buster Davis"
+      person_id: "13598"
     - department: "direction"
       role: "choreographer"
+      name: "Richard Barstow"
+      person_id: "92501"
+    - department: "direction"
+      role: "Staging"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Choreographer"
       name: "Richard Barstow"
       person_id: "92501"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
       person_id: "4089"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
   producers:
     - role: "producer"
+      name: "George Abbott"
+      person_id: "38274"
+    - role: "Producer"
       name: "George Abbott"
       person_id: "38274"
   crew:
@@ -472,8 +560,21 @@ people:
     - role: "general stage manager"
       name: "Robert Griffith"
       person_id: "94178"
+    - role: "Stage Manager"
+      name: "Fred Hearn"
+      person_id: "36440"
+    - role: "Stage Manager"
+      name: "Dan W Sattler"
+      person_id: "20764"
+    - role: "General Stage Manager"
+      name: "Robert E Griffith"
+      person_id: "94023"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Joshua Shelley"
+      person_id: "60372"
+      character: "Shyster Fiscal"
 box_office:
   source: null
   first_week: null
@@ -543,6 +644,7 @@ Barefoot Boy with Cheek is a 1947 comedic Broadway musical written by Max Shulma
 | --- | --- |
 | Opened | 1947-04-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-07-05 |
 | Performances | 108 |
 | Intermissions | 1 |
@@ -559,6 +661,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Asa Hearthrug | Billy Redfield |
+| Bartender | James C Lane |
 | Bartender | James Lane |
 | Boris Fiveyearplan | Solen Burry |
 | Charlie Convertible | Loren Welch |
@@ -569,6 +672,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Douglas Deane |
 | Dancer | Dusty McCaffrey |
 | Dancer | Jean Marie Caples |
+| Dancer | Jean Mattox |
 | Dancer | John Laverty |
 | Dancer | June Graham |
 | Dancer | Leonard Claret |
@@ -578,14 +682,19 @@ No pre-Broadway engagement recorded.
 | Dancer | Audrey Peters |
 | Dancer | Ray Kirchner |
 | Eino Fflliikkiinnenn | Benjamin Miller |
+| First Band Member; Singer | Harris Gondell |
 | Freshman | Patrick Kingdon |
 | Kermit McDermott | Jerry Austen |
 | Muskie Pike | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Muskie Pike | Cpl. Tommy  Farrell |
 | Noblesse Oblige | Billie Lou Watt |
 | Peggy Hepp | Shirley Van |
 | Playwright | Marten Sameth |
+| Playwright; Singer | Marten Sameth |
 | Professor Schultz | Philip Coolidge |
 | Roger Hailfellow | Jack Williams |
+| Roger Hailfellow | Jack Williams |
+| Second Band Member; Singer | Nathaniel Frey |
 | Shyster Fiscal | Red Buttons |
 | Singer | Betty Abbott |
 | Singer | Walter Rinner |
@@ -622,10 +731,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Shyster Fiscal | Joshua Shelley | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Vocal Arrangements | Buster Davis |
+| Musical Director | Milton Rosenstock |
+| Orchestrations | Philip J Lang |
+| Vocal Arrangements | Hugh Martin |
 | composer | Sidney Lippman |
 | lyricist | Sylvia Dee |
 | musical director | Milton Rosenstock |
@@ -636,18 +755,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Richard Barstow |
+| Staging | George Abbott |
 | choreographer | Richard Barstow |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Alvin Colt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Charles Harris |
+| Press Representative | Ned Armstrong, Richard Maney |
+| Producer | George Abbott |
 | general manager | Charles Harris |
 | press representative | Richard Maney |
 | producer | George Abbott |
@@ -656,6 +783,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | Robert E Griffith |
+| Stage Manager | Dan W Sattler, Fred Hearn |
 | general stage manager | Robert Griffith |
 | stage manager | Dan Sattler |
 
@@ -667,6 +796,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Jo Mielziner | John Harvey |
+| Assistant to Richard Barstow | Fred Hearn |
+| Based on the Novel by | Max Shulman |
+| Book | Max Shulman |
+| Lyrics | Sylvia Dee |
+| Music | Sidney Lippman |
+| Musical Contractor | Philip Palmer |
 | assistant to jo mielziner | John Harvey |
 | orchestra manager | Philip Palmer |
 | settings/lighting | Jo Mielziner |

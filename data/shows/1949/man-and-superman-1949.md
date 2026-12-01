@@ -115,6 +115,9 @@ people:
     - role: "producer"
       name: "Maurice Evans"
       person_id: "77141"
+    - role: "Producer"
+      name: "Maurice Evans"
+      person_id: "77141"
   crew: []
   orchestra: []
   replacements: []
@@ -189,6 +192,7 @@ The play was staged with success on Broadway within months of the West End premi
 | --- | --- |
 | Opened | 1949-05-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-06-04 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -222,6 +226,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -238,6 +246,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Maurice Evans |
 | producer | Maurice Evans |
 
 ## Stage Crew
@@ -252,6 +261,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 
 ## Box Office

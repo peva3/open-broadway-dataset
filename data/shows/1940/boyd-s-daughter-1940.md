@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1940-10-11"
       end: "1940-10-12"
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "John Haslett"
+      performer: "William Post"
+      person_id: "111328"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,14 +129,35 @@ people:
       role: "director"
       name: "Hiram Sherman"
       person_id: "47087"
+    - department: "direction"
+      role: "Director"
+      name: "Hiram Sherman"
+      person_id: "47087"
     - department: "design"
       role: "scenic designer"
+      name: "Johannes Larsen"
+      person_id: "56706"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Johannes Larsen"
+      person_id: "56706"
+    - department: "design"
+      role: "Lighting Design"
       name: "Johannes Larsen"
       person_id: "56706"
   producers:
     - role: "producer"
       name: "W Horace Schmidlapp"
       person_id: "108480"
+    - role: "Producer"
+      name: "Copley Productions"
+      person_id: "pbp-copleyproductions"
+    - role: "Producer"
+      name: "W Horace Schmidlapp"
+      person_id: "108480"
+    - role: "Producer"
+      name: "Joseph M Gaites"
+      person_id: "59791"
   crew: []
   orchestra: []
   replacements: []
@@ -187,7 +215,7 @@ sources:
 
 # Boyd's Daughter
 
-*Original play · opened 11 October 1940 at the Booth Theatre (Broadway), New York*
+*Original play · opened 11 October 1940 at the Booth Theatre, New York*
 
 ## Run
 
@@ -195,11 +223,12 @@ sources:
 | --- | --- |
 | Opened | 1940-10-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-10-12 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -214,6 +243,7 @@ No pre-Broadway engagement recorded.
 | Andrew Boyd | Whitford Kane |
 | Andy Haverson | Walter Kelly |
 | Carrie | Eda Heinemann |
+| John Haslett | William Post |
 | John Haslett | William Post Jr. |
 | Miss Logan | Esther Mitchell |
 | Miss McClurg | Grace Mills |
@@ -229,6 +259,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -237,18 +271,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hiram Sherman |
 | director | Hiram Sherman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Johannes Larsen |
+| Scenic Design | Johannes Larsen |
 | scenic designer | Johannes Larsen |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Copley Productions, Joseph M Gaites, W Horace Schmidlapp |
 | producer | W Horace Schmidlapp |
 
 ## Stage Crew
@@ -263,6 +301,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | St John Ervine |
 | playwright | St John Ervine |
 
 ## Box Office

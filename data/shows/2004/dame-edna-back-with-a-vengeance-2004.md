@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-11-05"
   opening: "2004-11-21"
   closing: "2005-05-01"
 counts:
-  previews: null
+  previews: 17
   performances: 163
   intermissions: 1
 runtime_minutes: null
@@ -79,7 +79,20 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dame Edna Everage"
+      performer: "Barry Humphries"
+      person_id: "8542"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dame Edna"
+      performer: "Barry Humphries"
+      person_id: "8542"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -95,6 +108,14 @@ people:
       role: "choreographer"
       name: "Jason Gilkison"
       person_id: "53122"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jason Gilkison"
+      person_id: "53122"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - department: "design"
       role: "production designer"
       name: "Brian Thomson"
@@ -127,6 +148,38 @@ people:
       role: "costume designer"
       name: "Will Goodwin"
       person_id: "109960"
+    - department: "design"
+      role: "Costume Design"
+      name: "Will Goodwin"
+      person_id: "109960"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stephen Adnitt"
+      person_id: "101188"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Scheivert"
+      person_id: "20741"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Josh Epstein"
+      person_id: "60299"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Matthew Elie"
+      person_id: "76686"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Nicholas Dare"
+      person_id: "84555"
   producers:
     - role: "producer"
       name: "Creative Battery"
@@ -134,6 +187,9 @@ people:
     - role: "producer (by arrangement with)"
       name: "Harley Medcalf"
       person_id: "43187"
+    - role: "Producer"
+      name: "Creative Battery"
+      person_id: "20024"
   crew:
     - role: "production stage manager"
       name: "James W Gibbs"
@@ -142,6 +198,18 @@ people:
       name: "Peter Fulbright"
       person_id: "89162"
     - role: "stage manager"
+      name: "Ruth Saunders"
+      person_id: "97401"
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Production Manager"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "Production Stage Manager"
+      name: "James W Gibbs"
+      person_id: "52258"
+    - role: "Stage Manager"
       name: "Ruth Saunders"
       person_id: "97401"
   orchestra: []
@@ -305,11 +373,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -337,7 +402,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2004-11-21 |
-| Previewed from | — |
+| Previewed from | 2004-11-05 |
+| Previews | 17 |
 | Closed | 2005-05-01 |
 | Performances | 163 |
 | Intermissions | 1 |
@@ -355,6 +421,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Dame Edna Everage | Edna Everage |
 | Dame Edna Everage | Madge Allsop |
+| Dame Edna Everage | Barry Humphries |
 | Equally Gorgeous TestEdnarones | Gerrard Carter |
 | Equally Gorgeous TestEdnarones | Randy Aaron |
 | Gorgeous Ednaette | Teri DiGianfelice |
@@ -365,7 +432,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dame Edna | Barry Humphries | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -378,12 +451,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jason Gilkison |
+| Technical Director | Tech Production Services, Inc. |
 | choreographer | Jason Gilkison |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Nicholas Dare |
+| Associate Lighting Designer | Josh Epstein |
+| Associate Scenic Designer | Nancy Thun |
+| Associate Sound Designer | Matthew Elie |
+| Costume Design | Stephen Adnitt, Will Goodwin |
+| Lighting Design | Jane Cox |
+| Sound Design | Dan Scheivert |
 | assistant scenic designer | Nicholas Dare |
 | associate lighting designer | Josh Epstein |
 | associate scenic designer | Nancy Thun |
@@ -397,6 +479,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Scott Wilcox |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Bill Evans &amp; Associates |
+| Marketing | HHC Marketing |
+| Press Representative | Jim Randolph |
+| Producer | Creative Battery |
 | advertising | Inc. Serino Coyne |
 | company manager | Scott Wilcox |
 | general manager | Ltd. 101 Productions |
@@ -407,6 +496,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Peter Fulbright, Tech Production Services, Inc. |
+| Production Stage Manager | James W Gibbs |
+| Stage Manager | Ruth Saunders |
 | production manager | Peter Fulbright |
 | production stage manager | James W Gibbs |
 | stage manager | Ruth Saunders |
@@ -419,6 +511,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Material | Andrew Ross |
+| Dance Captain | Teri DiGianfelice |
+| Deviser and Writer | Barry Humphries |
+| Lyrics | Barry Humphries, Wayne Barker |
+| Music | Wayne Barker |
+| Musical Arrangements | Wayne Barker |
+| Photographer | David Allen, Greg Gorman |
+| Produced by Arrangement with | Boxjellyfish LLC, Harley Medcalf |
+| Production Design | Brian Thomson |
 | additional material | Andrew Ross |
 | dance captain | Teri DiGianfelice |
 | playwright | Barry Humphries |
@@ -456,15 +557,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

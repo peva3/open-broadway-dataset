@@ -7,13 +7,13 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-11-03"
   opening: "1972-11-16"
-  closing: null
+  closing: "1972-11-19"
 counts:
-  previews: null
+  previews: 14
   performances: 5
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Playhouse Theatre"
       city: "New York"
       start: "1972-11-16"
-      end: null
+      end: "1972-11-19"
       note: null
   pre_broadway:
     flagged: false
@@ -184,6 +184,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Clibburn"
+      performer: "Tom Breslin"
+      person_id: "105309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comtesse's Son; Detective; Sidney Mavor"
+      performer: "Roger Leonard"
+      person_id: "95412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Edward Clark; Vicar"
+      performer: "Richard Marr"
+      person_id: "92958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur; Theater Attendant"
+      performer: "Edward McPhillips"
+      person_id: "28132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfred Wood; Charles Hawtry; Maitre d'Hotel"
+      performer: "Edward Penn"
+      person_id: "28202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al Taylor; Charles Brookfield"
+      performer: "Garnett Smith"
+      person_id: "37620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord de Grey; Sir Edward Carson"
+      performer: "Grant Walden"
+      person_id: "41835"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -204,6 +253,14 @@ people:
       role: "musical supervisor"
       name: "Harold Hastings"
       person_id: "43306"
+    - department: "music"
+      role: "Musical Director"
+      name: "Arnold Gross"
+      person_id: "6711"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Harold Hastings"
+      person_id: "43306"
     - department: "design"
       role: "lighting designer"
       name: "David F Segal"
@@ -216,8 +273,23 @@ people:
       role: "scenic designer"
       name: "William Pitkin"
       person_id: "111320"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Pitkin"
+      person_id: "111320"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mary McKinley"
+      person_id: "76093"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David F Segal"
+      person_id: "21718"
   producers:
     - role: "producer"
+      name: "Mary W John"
+      person_id: "76319"
+    - role: "Producer"
       name: "Mary W John"
       person_id: "76319"
   crew:
@@ -225,6 +297,12 @@ people:
       name: "Ben Janney"
       person_id: "9220"
     - role: "stage manager"
+      name: "William Dolive"
+      person_id: "110505"
+    - role: "Production Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Stage Manager"
       name: "William Dolive"
       person_id: "110505"
   orchestra: []
@@ -262,8 +340,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -290,13 +366,14 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1972-11-16 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1972-11-03 |
+| Previews | 14 |
+| Closed | 1972-11-19 |
 | Performances | 5 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Playhouse Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -307,12 +384,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Al Taylor | Garnett Smith |
+| Al Taylor; Charles Brookfield | Garnett Smith |
 | Alfred Wood | Edward Penn |
+| Alfred Wood; Charles Hawtry; Maitre d'Hotel | Edward Penn |
 | Arthur | Edward McPhillips |
+| Arthur; Theater Attendant | Edward McPhillips |
 | Atkins | Bruce Heighley |
 | Bootles | Tinker Gillespie |
+| Clibburn | Tom Breslin |
 | Clibburn | Tommy Breslin |
 | Comtesse | Sylvia O'Brien |
+| Comtesse's Son; Detective; Sidney Mavor | Roger Leonard |
 | Constance Lloyd | Kimberly Vaughn |
 | Edward Shelly | James Hosbein |
 | Frank Harris | Len Gochman |
@@ -322,11 +404,13 @@ No pre-Broadway engagement recorded.
 | Lady Wilde | Nancy Cushman |
 | Lord Alfred Douglas | Russ Thacker |
 | Lord de Grey | Grant Walden |
+| Lord de Grey; Sir Edward Carson | Grant Walden |
 | Marquess of Queensbury | Jack Bittner |
 | Nellie | Lynn Brinker |
 | Oscar Wilde | Richard Kneeland |
 | Robert Ross | Gary Krawford |
 | Sidney Mavor | Roger Leonard |
+| Sir Edward Clark; Vicar | Richard Marr |
 | Vicar | Richard Marr |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -335,10 +419,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Arnold Gross |
+| Musical Supervisor | Harold Hastings |
 | composer | Addy O Fieger |
 | lyricist | Caryl Gabrielle Young |
 | musical director | Arnold Gross |
@@ -352,6 +442,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mary McKinley |
+| Lighting Design | David F Segal |
+| Scenic Design | William Pitkin |
 | costume designer | Mary McKinley |
 | lighting designer | David F Segal |
 | scenic designer | William Pitkin |
@@ -360,6 +453,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Saul Richman |
+| Producer | Mary W John |
 | press representative | Saul Richman |
 | producer | Mary W John |
 
@@ -367,6 +462,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Janney |
+| Stage Manager | William Dolive |
 | production stage manager | Ben Janney |
 | stage manager | William Dolive |
 
@@ -378,6 +475,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Caryl Gabrielle Young |
+| Lyrics | Caryl Gabrielle Young |
+| Music | Addy O Fieger |
+| Music Arrangements | Harold Hastings |
+| Production Supervisor | John Allen |
 | production supervisor | John Allen |
 
 ## Box Office
@@ -398,8 +500,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

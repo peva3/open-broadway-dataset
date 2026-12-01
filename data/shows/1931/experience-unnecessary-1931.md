@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-12-30"
-  closing: null
+  closing: "1932-04-16"
 counts:
   previews: null
   performances: 45
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1931-12-30"
-      end: null
+      end: "1932-04-16"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Groom"
+      performer: "Milton LeRoy"
+      person_id: "80101"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,10 +115,20 @@ people:
       role: "director (staging)"
       name: "H C Potter"
       person_id: "42541"
+    - department: "direction"
+      role: "Staging"
+      name: "H C Potter"
+      person_id: "42541"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -148,7 +165,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +194,13 @@ sources:
 | --- | --- |
 | Opened | 1931-12-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-04-16 |
 | Performances | 45 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -198,6 +215,7 @@ No pre-Broadway engagement recorded.
 | Miss Musgrave | Patricia Calvert |
 | The Bride | Sheila Barrett |
 | The Groom | Milton Le Roy |
+| The Groom | Milton LeRoy |
 | The Porter | Albert West |
 | The Steward | Rodolfo Badaloni |
 | The Visitor | Frederick Stewart |
@@ -210,6 +228,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +240,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | H C Potter |
 | director (staging) | H C Potter |
 
 ## Design
@@ -228,6 +251,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -242,6 +266,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material (from the German) | Wilhelm Sterck |
+| Writer | Gladys Unger |
 | playwright | Gladys Unger |
 
 ## Box Office
@@ -262,7 +288,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

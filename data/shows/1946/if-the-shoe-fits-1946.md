@@ -282,6 +282,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Widow Willow"
+      performer: "Adrienne"
+      person_id: "pbp-adrienne"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Dancer; Four Sprites"
+      performer: "Vincent Carbone"
+      person_id: "107397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Attendant"
+      performer: "Eugene Martin"
+      person_id: "80682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broderick"
+      performer: "Jack Williams"
+      person_id: "90513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -298,6 +326,10 @@ people:
       role: "orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "choreographer"
       name: "Charles Weidman"
@@ -306,6 +338,14 @@ people:
       role: "director (staging)"
       name: "Eugene S Bryden"
       person_id: "32433"
+    - department: "direction"
+      role: "Staging"
+      name: "Eugene S Bryden"
+      person_id: "32433"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Charles Weidman"
+      person_id: "17134"
     - department: "design"
       role: "scenic designer"
       name: "Edward Gilbert"
@@ -314,8 +354,19 @@ people:
       role: "costume designer"
       name: "Kathryn Kuhn"
       person_id: "62645"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kathryn Kuhn"
+      person_id: "62645"
   producers:
     - role: "producer"
+      name: "Leonard Sillman"
+      person_id: "66451"
+    - role: "Producer"
       name: "Leonard Sillman"
       person_id: "66451"
   crew: []
@@ -383,6 +434,7 @@ sources:
 | --- | --- |
 | Opened | 1946-12-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-12-21 |
 | Performances | 21 |
 | Intermissions | 1 |
@@ -401,7 +453,9 @@ No pre-Broadway engagement recorded.
 | Acrobatic Attendant | Jane Vinson |
 | Acrobatic Attendant | Paula Dee |
 | Broderick | Jack Williams |
+| Broderick | Jack Williams |
 | Cinderella | Leila Ernst |
+| Court Dancer; Four Sprites | Vincent Carbone |
 | Dame Crackle | Chloe Owen |
 | Dame Crinkle | Jean Olds |
 | Dame Crumple | Joyce White |
@@ -430,10 +484,12 @@ No pre-Broadway engagement recorded.
 | Second Lawyer | Stanley Simmonds |
 | Second Undertaker | Walter Kattwinkel |
 | Singing Attendant | Eugene Martin |
+| Singing Attendant | Eugene Martin |
 | Thais | Sherle North |
 | The Baker | Ray Cook |
 | The Butcher Boy | Richard Wentworth |
 | Town Crier | Robert Penn |
+| Widow Willow | Adrienne |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -441,10 +497,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Orchestrations | Robert Russell Bennett |
 | composer | David Raksin |
 | lyricist | June Carroll |
 | orchestrator | Robert Russell Bennett |
@@ -453,6 +514,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Charles Weidman |
+| Staging | Eugene S Bryden |
 | choreographer | Charles Weidman |
 | director (staging) | Eugene S Bryden |
 
@@ -460,6 +523,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kathryn Kuhn |
+| Scenic Design | Edward Gilbert |
 | costume designer | Kathryn Kuhn |
 | scenic designer | Edward Gilbert |
 
@@ -467,6 +532,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Leonard Sillman |
 | producer | Leonard Sillman |
 
 ## Stage Crew
@@ -481,6 +547,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | June Carroll, Robert Duke |
+| Lyrics | June Carroll |
+| Music | David Raksin |
 | bookwriter | Robert Duke |
 
 ## Box Office

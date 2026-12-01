@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1966-09-21"
       end: "1966-11-26"
@@ -422,7 +422,284 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Col. Wm. F. Cody (Buffalo Bill)"
+      performer: "Rufus Smith"
+      person_id: "96853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Percy Ferguson; Singer"
+      performer: "Bobbi Baird"
+      person_id: "12196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Shy Girl"
+      performer: "Diana Banks"
+      person_id: "23244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ronald Stratton"
+      person_id: "95816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ernest Henderson; Singer"
+      performer: "Lynn Carroll"
+      person_id: "70416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foster Wilson; Mr. Schuyler Adams"
+      performer: "Ronn Carroll"
+      person_id: "95839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wild Horse (Ceremonial Dancer)"
+      performer: "Tony Catanzaro"
+      person_id: "105857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mac; Mr. Clay; Singer"
+      performer: "John Dorrin"
+      person_id: "57294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Little Horse; Singer; Sylvia Potter-Porter"
+      performer: "Mary Falconer"
+      person_id: "75756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Waiter"
+      performer: "David Forssen"
+      person_id: "21737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter; Singer"
+      performer: "Beno Foster"
+      person_id: "9505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Schyler Adams; Singer"
+      performer: "Patricia Hall"
+      person_id: "86999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. T.L.C. Keeler; Pawnee's Messenger; Singer"
+      performer: "Walt Hunter"
+      person_id: "108895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Yellow Foot"
+      performer: "Gary Jendell"
+      person_id: "37719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Domo; Singer"
+      performer: "Ben Laney"
+      person_id: "9239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor; Singer"
+      performer: "Jim Lynn"
+      person_id: "55507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Iron Tail"
+      performer: "Brynar Mehl"
+      person_id: "13340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mrs. Yellow Foot"
+      performer: "Kuniko Narai"
+      person_id: "64205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Percy Ferguson; Singer"
+      performer: "Marc Rowan"
+      person_id: "72049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mrs. Black Tooth"
+      performer: "Eva Marie Sage"
+      person_id: "32638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian Boy; Little Boy"
+      performer: "Jeffrey Scott"
+      person_id: "54347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minnie"
+      performer: "Holly Sherwood"
+      person_id: "47159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Ernest Henderson; Singer"
+      performer: "Grant Spradling"
+      person_id: "41828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessie"
+      performer: "Jeanne Tanzy"
+      person_id: "54041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Susan Terry"
+      person_id: "102207"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Frank Butler"
+      performer: "Jack Dabdoub"
+      person_id: "50175"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie Oakley"
+      performer: "Eileen Rodgers"
+      person_id: "28799"
+      covers: null
+      start: null
+      end: null
+    - character: "Conductor"
+      performer: "Kenny Adams"
+      person_id: "63488"
+      covers: null
+      start: null
+      end: null
+    - character: "Chief Sitting Bull"
+      performer: "Ronn Carroll"
+      person_id: "95839"
+      covers: null
+      start: null
+      end: null
+    - character: "Minnie"
+      performer: "Joanne DiVito"
+      person_id: "56120"
+      covers: null
+      start: null
+      end: null
+    - character: "Col. Wm. F. Cody (Buffalo Bill)"
+      performer: "John Dorrin"
+      person_id: "57294"
+      covers: null
+      start: null
+      end: null
+    - character: "Wild Horse (Ceremonial Dancer)"
+      performer: "Ronn Forella"
+      person_id: "95841"
+      covers: null
+      start: null
+      end: null
+    - character: "Foster Wilson; Mr. Schuyler Adams; Mr. T.L.C. Keeler; Pawnee's Messenger"
+      performer: "David Forssen"
+      person_id: "21737"
+      covers: null
+      start: null
+      end: null
+    - character: "Major Gordon Lillie (Pawnee Bill)"
+      performer: "Walt Hunter"
+      person_id: "108895"
+      covers: null
+      start: null
+      end: null
+    - character: "Mac; Mr. Clay"
+      performer: "Ben Laney"
+      person_id: "9239"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Davenport"
+      performer: "Jim Lynn"
+      person_id: "55507"
+      covers: null
+      start: null
+      end: null
+    - character: "Jessie; Nellie"
+      performer: "Deanna Melody"
+      person_id: "22617"
+      covers: null
+      start: null
+      end: null
+    - character: "Dolly Tate"
+      performer: "Iris O'Connor"
+      person_id: "48629"
+      covers: null
+      start: null
+      end: null
+    - character: "Major Domo; Waiter"
+      performer: "Marc Rowan"
+      person_id: "72049"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Jake"
+      performer: "Jeffrey Scott"
+      person_id: "54347"
+      covers: null
+      start: null
+      end: null
+    - character: "Porter"
+      performer: "Grant Spradling"
+      person_id: "41828"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Little Horse; Mrs. Schyler Adams; Sylvia Potter-Porter"
+      performer: "Susan Terry"
+      person_id: "102207"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -442,8 +719,20 @@ people:
       role: "orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jonathan Anderson"
+      person_id: "59090"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "director"
+      name: "Jack Sydow"
+      person_id: "50695"
+    - department: "direction"
+      role: "Director"
       name: "Jack Sydow"
       person_id: "50695"
     - department: "design"
@@ -458,13 +747,41 @@ people:
       role: "lighting designer"
       name: "Peter Hunt"
       person_id: "89233"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul C McGuire"
+      person_id: "87494"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Hunt"
+      person_id: "89233"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  crew: []
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Stage Manager"
+      name: "J P Regan"
+      person_id: "49672"
+    - role: "Stage Manager"
+      name: "Iris O'Connor"
+      person_id: "48629"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ronn Carroll"
+      person_id: "95839"
+      character: "Charlie Davenport"
 box_office:
   source: null
   first_week: null
@@ -509,13 +826,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -539,7 +853,7 @@ sources:
 
 # Annie Get Your Gun
 
-*Revival musical · opened 21 September 1966 at the Broadway Theatre (Broadway), New York*
+*Revival musical · opened 21 September 1966 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -552,11 +866,12 @@ The 1946 Broadway production was a hit, and the musical had long runs in both Ne
 | --- | --- |
 | Opened | 1966-09-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1966-11-26 |
 | Performances | 78 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -574,6 +889,8 @@ No pre-Broadway engagement recorded.
 | Chief Sitting Bull | Harry Bellaver |
 | Choreographer | Danny Daniels |
 | Col. William F. Cody (Buffalo Bill) | Rufus Smith |
+| Col. Wm. F. Cody (Buffalo Bill) | Rufus Smith |
+| Conductor; Singer | Jim Lynn |
 | Dancer | Tony Catanzaro |
 | Dancer | Bjarne Buchtrup |
 | Dancer | Carolyn Dyer |
@@ -591,24 +908,44 @@ No pre-Broadway engagement recorded.
 | Dancer | Ronn Forella |
 | Dancer | Rozann Ford |
 | Dancer | Ruth Lawrence |
+| Dancer; Iron Tail | Brynar Mehl |
+| Dancer; Mrs. Black Tooth | Eva Marie Sage |
+| Dancer; Mrs. Yellow Foot | Kuniko Narai |
+| Dancer; Shy Girl | Diana Banks |
+| Dancer; Yellow Foot | Gary Jendell |
 | Dolly Tate | Iris O'Connor |
 | Dolly Tate | Benay Venuta |
+| Dr. Percy Ferguson; Singer | Marc Rowan |
+| Foster Wilson; Mr. Schuyler Adams | Ronn Carroll |
 | Frank Butler | Bruce Yarnell |
 | Indian Boy | Jeffrey Scott |
+| Indian Boy; Little Boy | Jeffrey Scott |
 | Iron Tail | Brynar Mehl |
+| Jessie | Jeanne Tanzy |
 | Jessie (Her Sister) | Jeanne Tanzy |
 | Little Girl | Deanna Melody |
 | Little Jake | David Manning |
 | Mac (Property Man) | John Dorrin |
+| Mac; Mr. Clay; Singer | John Dorrin |
 | Major Domo | Ben Laney |
+| Major Domo; Singer | Ben Laney |
 | Major Gordon Lillie (Pawnee Bill) | Jack Dabdoub |
+| Minnie | Holly Sherwood |
 | Minnie (Her Sister) | Holly Sherwood |
 | Mr. Ernest Henderson | Grant Spradling |
+| Mr. Ernest Henderson; Singer | Grant Spradling |
 | Mr. Schuyler Adams | Ronn Carroll |
 | Mr. T.L.C. Keeler | Walt Hunter |
+| Mr. T.L.C. Keeler; Pawnee's Messenger; Singer | Walt Hunter |
+| Mrs. Ernest Henderson; Singer | Lynn Carroll |
+| Mrs. Little Horse; Singer; Sylvia Potter-Porter | Mary Falconer |
+| Mrs. Percy Ferguson; Singer | Bobbi Baird |
+| Mrs. Schyler Adams; Singer | Patricia Hall |
 | Mrs. Sylvia Potter-Porter | Mary Falconer |
 | Mrs. Yellow Foot | Kuniko Narai |
 | Nellie | Donna Conforti |
+| Porter; Singer | Beno Foster |
+| Singer | Susan Terry |
 | Singer | Bobbi Baird |
 | Singer | Chrysten Caroll |
 | Singer | Chrysten Carroll |
@@ -622,18 +959,47 @@ No pre-Broadway engagement recorded.
 | Singer | Audrey Dearden |
 | Singer | Patricia Hall |
 | Singer | Beno Foster |
+| Singer; Waiter | David Forssen |
 | The Shy Girl | Diana Banks |
+| Unnamed role | Ronald Stratton |
+| Wild Horse (Ceremonial Dancer) | Tony Catanzaro |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie Oakley | Eileen Rodgers | Understudy/Swing |
+| Charlie Davenport | Jim Lynn | Understudy/Swing |
+| Chief Sitting Bull | Ronn Carroll | Understudy/Swing |
+| Col. Wm. F. Cody (Buffalo Bill) | John Dorrin | Understudy/Swing |
+| Conductor | Kenny Adams | Understudy/Swing |
+| Dolly Tate | Iris O'Connor | Understudy/Swing |
+| Foster Wilson; Mr. Schuyler Adams; Mr. T.L.C. Keeler; Pawnee's Messenger | David Forssen | Understudy/Swing |
+| Frank Butler | Jack Dabdoub | Understudy/Swing |
+| Jessie; Nellie | Deanna Melody | Understudy/Swing |
+| Little Jake | Jeffrey Scott | Understudy/Swing |
+| Mac; Mr. Clay | Ben Laney | Understudy/Swing |
+| Major Domo; Waiter | Marc Rowan | Understudy/Swing |
+| Major Gordon Lillie (Pawnee Bill) | Walt Hunter | Understudy/Swing |
+| Minnie | Joanne DiVito | Understudy/Swing |
+| Mrs. Little Horse; Mrs. Schyler Adams; Sylvia Potter-Porter | Susan Terry | Understudy/Swing |
+| Porter | Grant Spradling | Understudy/Swing |
+| Wild Horse (Ceremonial Dancer) | Ronn Forella | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlie Davenport | Ronn Carroll | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Robert Russell Bennett |
+| Musical Director | Jonathan Anderson |
 | dance music arranger | Richard De+Benedictis |
 | lyricist | Irving Berlin |
 | musical director | Jonathan Anderson |
@@ -643,12 +1009,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jack Sydow |
 | director | Jack Sydow |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Lighting Design | Peter Hunt |
+| Scenic Design | Paul C McGuire |
 | costume designer | Frank Thompson |
 | lighting designer | Peter Hunt |
 | scenic designer | Paul C McGuire |
@@ -657,11 +1027,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Richard Maney |
+| Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Bill Ross |
+| Stage Manager | Iris O'Connor, J P Regan |
 
 ## Orchestra
 
@@ -671,6 +1046,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Dorothy Fields, Herbert Fields |
+| Dance Arrangements | Richard De+Benidictis |
+| Dances and production numbers staged | Danny Daniels |
+| Lyrics | Irving Berlin |
+| Music | Irving Berlin |
 | book revisions | Dorothy Fields |
 | bookwriter | Herbert Fields |
 
@@ -706,14 +1086,12 @@ On the ferry to the Governors Island match site, Dolly attempts to ruin Annie's 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-10-29"
-  closing: null
+  closing: "1931-03-01"
 counts:
   previews: null
   performances: 167
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1930-10-29"
-      end: null
+      end: "1931-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -143,6 +143,14 @@ people:
       role: "director"
       name: "Carol Reed"
       person_id: "14808"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Ephraim"
+      person_id: "65609"
+    - department: "direction"
+      role: "Director"
+      name: "Carol Reed"
+      person_id: "14808"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -150,6 +158,18 @@ people:
     - role: "producer (in association with)"
       name: "Edgar Wallace"
       person_id: "26960"
+    - role: "Associated Producer"
+      name: "Edgar Wallace"
+      person_id: "26960"
+    - role: "Associated Producer"
+      name: "Lee Ephraim"
+      person_id: "65609"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -185,7 +205,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -226,12 +245,13 @@ It transferred to America in October 1930, with Crane Wilbur as Perelli and Anna
 | --- | --- |
 | Opened | 1930-10-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-03-01 |
 | Performances | 167 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -263,6 +283,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -271,6 +295,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Carol Reed, Lee Ephraim |
 | director | Carol Reed |
 
 ## Design
@@ -281,6 +306,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Edgar Wallace, Lee Ephraim |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Edgar Wallace |
 
@@ -296,6 +323,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edgar Wallace |
 | playwright | Edgar Wallace |
 
 ## Box Office
@@ -316,7 +344,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

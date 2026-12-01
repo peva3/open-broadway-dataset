@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-11-20"
-  closing: null
+  closing: "1931-12-01"
 counts:
   previews: null
   performances: 27
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1931-11-20"
-      end: null
+      end: "1931-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -115,8 +115,15 @@ people:
       role: "director (staging)"
       name: "AH Van Buren"
       person_id: "407"
+    - department: "direction"
+      role: "Staging"
+      name: "AH Van Buren"
+      person_id: "407"
   producers:
     - role: "producer"
+      name: "James W Elliott"
+      person_id: "52256"
+    - role: "Producer"
       name: "James W Elliott"
       person_id: "52256"
   crew: []
@@ -155,7 +162,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -177,7 +183,7 @@ sources:
 
 # A Widow in Green
 
-*Original production · opened 20 November 1931 at the Cort Theatre (Broadway), New York*
+*Original production · opened 20 November 1931 at the Cort Theatre, New York*
 
 ## Run
 
@@ -185,12 +191,13 @@ sources:
 | --- | --- |
 | Opened | 1931-11-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-12-01 |
 | Performances | 27 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -218,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -226,6 +237,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | AH Van Buren |
 | director (staging) | AH Van Buren |
 
 ## Design
@@ -236,6 +248,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James W Elliott |
 | producer | James W Elliott |
 
 ## Stage Crew
@@ -250,6 +263,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lea Freeman |
 | playwright | Lea Freeman |
 
 ## Box Office
@@ -270,7 +284,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

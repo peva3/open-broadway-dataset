@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1958-03-04"
       end: "1958-03-29"
@@ -107,6 +107,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mme. St. Pé"
+      performer: "Lili Darvas"
+      person_id: "67220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General St. Pé"
+      performer: "Melvyn Douglas"
+      person_id: "78186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gaston"
+      performer: "Johnny Stewart"
+      person_id: "58976"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -119,14 +140,28 @@ people:
       role: "director"
       name: "Harold Clurman"
       person_id: "43235"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Clurman"
+      person_id: "43235"
     - department: "design"
       role: "scenic designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Scenic Design"
       name: "Ben Edwards"
       person_id: "9169"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "The Producers Theatre"
+      person_id: "103880"
   crew:
     - role: "stage manager"
       name: "Norman Kean"
@@ -134,6 +169,12 @@ people:
     - role: "production stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "Production Stage Manager"
+      name: "Paul Foley"
+      person_id: "87606"
+    - role: "Stage Manager"
+      name: "Norman Kean"
+      person_id: "85425"
   orchestra: []
   replacements: []
 box_office:
@@ -192,7 +233,7 @@ sources:
 
 # The Waltz of the Toreadors
 
-*Revival play · opened 04 March 1958 at the Walter Kerr Theatre, New York*
+*Revival play · opened 04 March 1958 at the Coronet Theatre, New York*
 
 ## Summary
 
@@ -204,11 +245,12 @@ The Waltz of the Toreadors (La Valse des toréadors) is a 1951 play by Jean Anou
 | --- | --- |
 | Opened | 1958-03-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-03-29 |
 | Performances | 31 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -224,8 +266,11 @@ No pre-Broadway engagement recorded.
 | Father Ambrose | Robert Geiringer |
 | First Maid | Miriam Phillips |
 | Gaston | John Stewart |
+| Gaston | Johnny Stewart |
+| General St. Pé | Melvyn Douglas |
 | Mlle. de St.-Euverte | Betty Field |
 | Mme. DuPont-Fredaine | Patricia Falkenhain |
+| Mme. St. Pé | Lili Darvas |
 | New Maid | Patricia Fay |
 | Sidonia | Martha Orrick |
 | Unnamed role | Lili Darvas |
@@ -237,6 +282,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -247,18 +296,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | director | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Ben Edwards |
 | scenic designer | Ben Edwards |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Casting | Terry Fay |
+| Company Manager | Harold Kusell |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Barry Hyams |
+| Producer | Robert Whitehead, The Producers Theatre |
 | casting | Terry Fay |
 | company manager | Harold Kusell |
 | general manager | Oscar Olesen |
@@ -269,6 +325,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Paul Foley |
+| Stage Manager | Norman Kean |
 | production stage manager | Paul A Foley |
 | stage manager | Norman Kean |
 
@@ -280,6 +338,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Lucienne Hill |
+| Writer | Jean Anouilh |
 | assistant to ben edwards | Richard Burns |
 | playwright | Jean Anouilh |
 

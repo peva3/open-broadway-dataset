@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-10-05"
   opening: "2006-10-25"
   closing: "2007-01-14"
 counts:
-  previews: null
+  previews: 21
   performances: 94
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2006-10-25"
       end: "2007-01-14"
@@ -114,7 +114,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "James McMenamin"
+      person_id: "51904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roderick Hill"
+      person_id: "95285"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ben Butley"
+      performer: "John Leonard Thompson"
+      person_id: "57974"
+      covers: null
+      start: null
+      end: null
+    - character: "Joseph Keyston; Reg Nuttall"
+      performer: "J Anthony Crane"
+      person_id: "49249"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Heasman"
+      performer: "Marguerite Stimpson"
+      person_id: "73014"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne Butley; Edna Shaft"
+      performer: "Gloria Biegler"
+      person_id: "41025"
+      covers: null
+      start: null
+      end: null
+    - character: "Joseph Keyston; Mr. Gardner"
+      performer: "Chad Hoeppner"
+      person_id: "15767"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -126,6 +170,18 @@ people:
       role: "director"
       name: "Nicholas Martin"
       person_id: "84592"
+    - department: "direction"
+      role: "Director"
+      name: "Nicholas Martin"
+      person_id: "84592"
+    - department: "direction"
+      role: "Huntington Theatre Company Artistic Director"
+      name: "Nicholas Martin"
+      person_id: "84592"
+    - department: "direction"
+      role: "Huntington Theatre Company Managing Director"
+      name: "Michael Maso"
+      person_id: "pbp-michaelmaso"
     - department: "design"
       role: "scenic designer"
       name: "Alexander Dodge"
@@ -162,6 +218,50 @@ people:
       role: "associate lighting designer"
       name: "Stephen Boulmetis"
       person_id: "101207"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alexander Dodge"
+      person_id: "2608"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Wig Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Kevin Judge"
+      person_id: "63652"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Michelle Matland"
+      person_id: "79433"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Stephen Boulmetis"
+      person_id: "101207"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "David S Baker"
+      person_id: "22233"
+    - department: "design"
+      role: "Assistant Wig Designer"
+      name: "Carole Morales"
+      person_id: "14874"
   producers:
     - role: "producer"
       name: "Frederick Zollo"
@@ -169,6 +269,48 @@ people:
     - role: "executive producer"
       name: "Joey Parnes"
       person_id: "56665"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Producer"
+      name: "Barbara Manocherian"
+      person_id: "pbp-barbaramanocherian"
+    - role: "Producer"
+      name: "Larry Hirschhorn"
+      person_id: "pbp-larryhirschhorn"
+    - role: "Producer"
+      name: "Barbara Freitag"
+      person_id: "8222"
+    - role: "Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Producer"
+      name: "Huntington Theatre Company"
+      person_id: "pbp-huntingtontheatrecompany"
+    - role: "Associate Producer"
+      name: "Tommy DeMaio"
+      person_id: "105720"
+    - role: "Assistant Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
   crew:
     - role: "stage manager"
       name: "Elizabeth Miller"
@@ -176,6 +318,12 @@ people:
     - role: "production stage manager"
       name: "Michael McGoff"
       person_id: "78968"
+    - role: "Production Stage Manager"
+      name: "Michael McGoff"
+      person_id: "78968"
+    - role: "Assistant Stage Manager"
+      name: "Elizabeth Miller"
+      person_id: "29680"
   orchestra: []
   replacements: []
 box_office:
@@ -296,11 +444,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -328,7 +473,7 @@ sources:
 
 # Butley
 
-*Revival play · opened 25 October 2006 at the Booth Theatre (Broadway), New York*
+*Revival play · opened 25 October 2006 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -339,12 +484,13 @@ Butley is a play by Simon Gray set in the office of an English lecturer at a uni
 | Field | Value |
 | --- | --- |
 | Opened | 2006-10-25 |
-| Previewed from | — |
+| Previewed from | 2006-10-05 |
+| Previews | 21 |
 | Closed | 2007-01-14 |
 | Performances | 94 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -367,12 +513,24 @@ No pre-Broadway engagement recorded.
 | Reg Nuttall | Darren Pettie |
 | Student | Chad Hoeppner |
 | Student | Marguerite Stimpson |
+| Unnamed role | James McMenamin |
+| Unnamed role | Roderick Hill |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anne Butley; Edna Shaft | Gloria Biegler | Understudy/Swing |
+| Ben Butley | John Leonard Thompson | Understudy/Swing |
+| Joseph Keyston; Mr. Gardner | Chad Hoeppner | Understudy/Swing |
+| Joseph Keyston; Reg Nuttall | J Anthony Crane | Understudy/Swing |
+| Miss Heasman | Marguerite Stimpson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -382,6 +540,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Nicholas Martin |
+| Huntington Theatre Company Artistic Director | Nicholas Martin |
+| Huntington Theatre Company Managing Director | Michael Maso |
 | assistant director | Michael Matthews |
 | director | Nicholas Martin |
 
@@ -389,6 +550,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Michelle Matland |
+| Assistant Lighting Designer | Stephen Boulmetis |
+| Assistant Set Designer | Kevin Judge |
+| Assistant Sound Designer | David S Baker |
+| Assistant Wig Designer | Carole Morales |
+| Costume Design | Ann Roth |
+| Hair Design | David Brian Brown |
+| Lighting Design | David Weiner |
+| Scenic Design | Alexander Dodge |
+| Sound Design | John Gromada |
+| Wig Design | David Brian Brown |
 | assistant costume designer | Michelle Matland |
 | assistant scenic designer | Kevin Judge |
 | assistant sound designer | David S Baker |
@@ -403,6 +575,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Kit Ingui |
+| Assistant General Manager | John Johnson |
+| Assistant Producer | Sue Wagner |
+| Associate Producer | Tommy DeMaio |
+| Casting | Jack Bowdan, Jay Binder |
+| Company Manager | Kim Sellon |
+| Executive Producer | Joey Parnes |
+| General Manager | Joey Parnes |
+| General Press Representative | Aperture Public Relations, Chris Boneau, Jackie Green, Matt Ross |
+| Marketing | TMG - The Marketing Group |
+| Producer | Barbara Freitag, Barbara Manocherian, Chase Mishkin, Debra Black, Elizabeth I McCann, Eric Falkenstein, Frederick Zollo, Huntington Theatre Company, Jeffrey A. Sine, Larry Hirschhorn, Stephanie P McClelland |
 | advertising | Inc. Spotco |
 | assistant company manager | Kit Ingui |
 | casting | Jack Bowdan |
@@ -416,6 +600,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Elizabeth Miller |
+| Production Stage Manager | Michael McGoff |
 | production stage manager | Michael McGoff |
 | stage manager | Elizabeth Miller |
 
@@ -427,6 +613,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Stephen Gabis |
+| Playwright | Simon Gray |
+| Production Photographer | Joan Marcus |
+| Production Staff | Actors' Equity Association |
 | dialect coach | Stephen Gabis |
 | playwright | Simon Gray |
 | production photographer | Joan Marcus |
@@ -469,14 +659,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

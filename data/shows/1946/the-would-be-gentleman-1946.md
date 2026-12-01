@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1946-01-09"
       end: "1946-03-16"
@@ -163,12 +163,44 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cleonte Dubois"
+      performer: "John Goldsworthy"
+      person_id: "57570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Criquet"
+      performer: "Fred Werner"
+      person_id: "36710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Master"
+      performer: "Alex Fisher"
+      person_id: "2484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fencing Master"
+      performer: "Earle MacVeigh"
+      person_id: "26478"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John Kennedy"
+      person_id: "57874"
+    - department: "direction"
+      role: "Director"
       name: "John Kennedy"
       person_id: "57874"
     - department: "design"
@@ -179,8 +211,19 @@ people:
       role: "costume designer"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
   producers:
     - role: "producer"
+      name: "Michael Todd"
+      person_id: "79229"
+    - role: "Producer"
       name: "Michael Todd"
       person_id: "79229"
   crew: []
@@ -240,7 +283,7 @@ sources:
 
 # The Would-Be Gentleman
 
-*Revival play · opened 09 January 1946 at the Booth Theatre (Broadway), New York*
+*Revival play · opened 09 January 1946 at the Booth Theatre, New York*
 
 ## Run
 
@@ -248,11 +291,12 @@ sources:
 | --- | --- |
 | Opened | 1946-01-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-03-16 |
 | Performances | 77 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -264,10 +308,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Baptiste | Albert Henderson |
+| Cleonte Dubois | John Goldsworthy |
 | Cleonte Dubois | John Heath |
 | Covielle | Leonard Elliott |
+| Criquet | Fred Werner |
+| Dancing Master | Alex Fisher |
 | Dorante, Comte De Chateau-Gaillard | Gene Barry |
 | Dorimene | June Knight |
+| Fencing Master | Earle MacVeigh |
 | Fencing Master | Earle R MacVeigh |
 | Lucille Jourdain | Eleanore Whitney |
 | M. Jourdain | Bobby Clark |
@@ -289,6 +337,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -297,12 +349,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Kennedy |
 | director | John Kennedy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Scenic Design | Howard Bay |
 | costume designer | Irene Sharaff |
 | scenic designer | Howard Bay |
 
@@ -310,6 +365,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Michael Todd |
 | producer | Michael Todd |
 
 ## Stage Crew
@@ -324,6 +380,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Bobby Clark |
+| Writer | Molière |
 | playwright | Molière |
 
 ## Box Office

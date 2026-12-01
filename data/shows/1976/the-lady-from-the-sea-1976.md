@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-02-27"
   opening: "1976-03-18"
   closing: "1976-05-23"
 counts:
-  previews: null
+  previews: 23
   performances: 77
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1976-03-18"
       end: "1976-05-23"
@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Professor Arnholm"
+      performer: "John Heffernan"
+      person_id: "pbp-johnheffernan"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,10 +101,26 @@ people:
       role: "composer (incidental music)"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Richard Peaslee"
+      person_id: "93038"
     - department: "direction"
       role: "director"
       name: "Tony Richardson"
       person_id: "105953"
+    - department: "direction"
+      role: "Director"
+      name: "Tony Richardson"
+      person_id: "105953"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "scenic designer"
       name: "Rouben Ter Arutunian"
@@ -106,10 +129,29 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Sound Design"
+      name: "Richard Peaslee"
+      person_id: "93038"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "James Bernardi"
@@ -117,6 +159,12 @@ people:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
   orchestra: []
   replacements: []
 box_office:
@@ -151,7 +199,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -175,7 +222,7 @@ sources:
 
 # The Lady from the Sea
 
-*Revival play · opened 18 March 1976 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 18 March 1976 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -186,12 +233,13 @@ The Lady from the Sea (Norwegian: Fruen fra havet) is a play written in 1888 by 
 | Field | Value |
 | --- | --- |
 | Opened | 1976-03-18 |
-| Previewed from | — |
+| Previewed from | 1976-02-27 |
+| Previews | 23 |
 | Closed | 1976-05-23 |
 | Performances | 77 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -210,6 +258,7 @@ No pre-Broadway engagement recorded.
 | Hilda | Allison Argo |
 | Lyngstrand | Kipp Osborne |
 | Professor Arnholm | "i" John Heffernan |
+| Professor Arnholm | John Heffernan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -217,22 +266,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Richard Peaslee |
 | composer (incidental music) | Richard Peaslee |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Tony Richardson |
+| Managing Director | Paul Libin |
 | director | Tony Richardson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rouben Ter Arutunian |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Rouben Ter Arutunian |
+| Sound Design | Richard Peaslee |
 | lighting designer | Thomas Skelton |
 | scenic designer | Rouben Ter Arutunian |
 
@@ -240,6 +301,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Circle in the Square General Press Representative | Merle Debuskey |
+| Circle in the Square Press Representative | Susan L Schulman |
+| Producer | Circle in the Square |
 | circle in the square general press representative | Merle Debuskey |
 | circle in the square press representative | Susan L Schulman |
 | company manager | William Conn |
@@ -249,6 +313,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | James Bernardi, Randall Brooks |
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 
@@ -260,6 +325,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Manager | William Conn |
+| Translator | Michael Meyer |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -282,7 +350,6 @@ Some years earlier Ellida was deeply in love and engaged to a sailor, but becaus
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

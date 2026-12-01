@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-04-25"
   opening: "1966-05-03"
   closing: "1966-06-11"
 counts:
-  previews: null
+  previews: 9
   performances: 47
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1966-05-03"
       end: "1966-06-11"
@@ -170,7 +170,82 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Nikolai Ivanov"
+      performer: "John Gielgud"
+      person_id: "100351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pyotr"
+      performer: "Michael Miller"
+      person_id: "pbp-michaelmiller"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid; Maid"
+      performer: "Anna Minot Warren"
+      person_id: "5649"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Anna Petrovna; Marfusha Babakina"
+      performer: "Esther Benson"
+      person_id: "31832"
+      covers: null
+      start: null
+      end: null
+    - character: "Nikolai Ivanov"
+      performer: "Tom Klunis"
+      person_id: "105471"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Matvyei Shabyelski; Pavel Lebedev"
+      performer: "Guy Spaull"
+      person_id: "42378"
+      covers: null
+      start: null
+      end: null
+    - character: "Sasha"
+      performer: "Linda Geiser"
+      person_id: "67748"
+      covers: null
+      start: null
+      end: null
+    - character: "Yevgeni Lvov"
+      performer: "Miller Lide"
+      person_id: "79962"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Young Man; Count Matvyei Shabyelski; Kosykh; Mikhail Borkin"
+      performer: "Michael Miller"
+      person_id: "pbp-michaelmiller"
+      covers: null
+      start: null
+      end: null
+    - character: "Kosykh; Mikhail Borkin"
+      performer: "Brooks Morton"
+      person_id: "13096"
+      covers: null
+      start: null
+      end: null
+    - character: "Avdotya Nazarovna; Zinaida Savishna"
+      performer: "Betty Sinclair"
+      person_id: "10814"
+      covers: null
+      start: null
+      end: null
+    - character: "Marfusha Babakina; Young Girl"
+      performer: "Anna Minot Warren"
+      person_id: "5649"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -178,6 +253,10 @@ people:
       role: "director"
       name: "John Gielgud"
       person_id: "57551"
+    - department: "direction"
+      role: "Director"
+      name: "John Gielgud"
+      person_id: "100351"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -186,8 +265,27 @@ people:
       role: "scenic designer"
       name: "Rouben Ter Arutunian"
       person_id: "96433"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Hair Stylist"
+      name: "Phil Leto"
+      person_id: "89595"
   producers:
     - role: "producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
       name: "Alexander H Cohen"
       person_id: "2633"
   crew:
@@ -200,6 +298,15 @@ people:
     - role: "production manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "Production Manager"
+      name: "Jean Barrere"
+      person_id: "53430"
+    - role: "Production Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "Assistant Stage Manager"
+      name: "Anna Minot Warren"
+      person_id: "5649"
   orchestra: []
   replacements: []
 box_office:
@@ -246,12 +353,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -272,19 +376,20 @@ sources:
 
 # Ivanov
 
-*Revival production · opened 03 May 1966 at the Shubert Theatre (Broadway), New York*
+*Revival production · opened 03 May 1966 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1966-05-03 |
-| Previewed from | — |
+| Previewed from | 1966-04-25 |
+| Previews | 9 |
 | Closed | 1966-06-11 |
 | Performances | 47 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -304,12 +409,15 @@ No pre-Broadway engagement recorded.
 | Count Matvyei Shabyelski | Edward Atienza |
 | Kosykh | Dillon Evans |
 | Maid | Anna Minot Warren |
+| Maid; Maid | Anna Minot Warren |
 | Marfusha Babakina | Helen Christie |
 | Mikhail Borkin | Ronald Radd |
+| Nikolai Ivanov | John Gielgud |
 | Nikolai Ivanov | John Gielgud |
 | Old Lady | Betty Sinclair |
 | Pavel Lebedev | Roland Culver |
 | Pyotr | "iii" Michael Miller |
+| Pyotr | Michael Miller |
 | Sasha | Jennifer Hilary |
 | Yevgeni Lvov | John Merivale |
 | Young Girl | Esther Benson |
@@ -320,7 +428,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Young Man; Count Matvyei Shabyelski; Kosykh; Mikhail Borkin | Michael Miller | Understudy/Swing |
+| Anna Petrovna; Marfusha Babakina | Esther Benson | Understudy/Swing |
+| Avdotya Nazarovna; Zinaida Savishna | Betty Sinclair | Understudy/Swing |
+| Count Matvyei Shabyelski; Pavel Lebedev | Guy Spaull | Understudy/Swing |
+| Kosykh; Mikhail Borkin | Brooks Morton | Understudy/Swing |
+| Marfusha Babakina; Young Girl | Anna Minot Warren | Understudy/Swing |
+| Nikolai Ivanov | Tom Klunis | Understudy/Swing |
+| Sasha | Linda Geiser | Understudy/Swing |
+| Yevgeni Lvov | Miller Lide | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -330,12 +452,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Gielgud |
 | director | John Gielgud |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rouben Ter Arutunian |
+| Hair Stylist | Phil Leto |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Rouben Ter Arutunian |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Rouben Ter Arutunian |
 
@@ -343,6 +470,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Seymour Herscher |
+| General Manager | Roy A Somlyo |
+| General Press Representative | James D Proctor |
+| Press Representative | Robert Larkin |
+| Producer | Alexander H Cohen |
 | advertising | Ingram Ash |
 | company manager | Seymour Herscher |
 | general manager | Roy A Somlyo |
@@ -354,6 +487,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Anna Minot Warren |
+| Production Manager | Jean Barrere |
+| Production Stage Manager | Harry Young |
 | assistant stage manager | Anna Minot Warren |
 | production manager | Jean Barrere |
 | production stage manager | Harry Young |
@@ -366,6 +502,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the original translation by | Ariadne Nicolaeff |
+| Book Adaptation | John Gielgud |
+| Writer | Anton Chekhov |
 | production associate | Hildy Parks |
 | theatre owner / operator | The Shubert Organization |
 
@@ -393,15 +532,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

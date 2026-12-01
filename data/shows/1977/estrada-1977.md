@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1977-09-20"
-  closing: null
+  closing: "1977-09-26"
 counts:
   previews: null
   performances: 7
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1977-09-20"
-      end: null
+      end: "1977-09-26"
       note: null
   pre_broadway:
     flagged: false
@@ -42,6 +42,14 @@ people:
       role: "choreographer"
       name: "Tamara Golovanova"
       person_id: "102988"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Nikolai Laktionov"
+      person_id: "84867"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Tamara Golovanova"
+      person_id: "102988"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -49,6 +57,12 @@ people:
     - role: "producer"
       name: "Euram"
       person_id: "106431"
+    - role: "Producer"
+      name: "United Euram"
+      person_id: "pbp-unitedeuram"
+    - role: "Original Producer"
+      name: "The 1977 Music Dance Festival from The Soviet Union"
+      person_id: "pbp-the1977musicdancefestivalfromthesovietunion"
   crew: []
   orchestra: []
   replacements: []
@@ -86,7 +100,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -109,7 +122,7 @@ sources:
 
 # Estrada
 
-*Original production · opened 20 September 1977 at the Majestic Theatre (Broadway), New York*
+*Original production · opened 20 September 1977 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -117,12 +130,13 @@ sources:
 | --- | --- |
 | Opened | 1977-09-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1977-09-26 |
 | Performances | 7 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -136,6 +150,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -144,6 +162,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Nikolai Laktionov |
+| Choreographer | Tamara Golovanova |
 | choreographer | Tamara Golovanova |
 | director | Nikolai Laktionov |
 
@@ -155,6 +175,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Dan Langan, Patt Dale |
+| Original Producer | The 1977 Music Dance Festival from The Soviet Union |
+| Producer | United Euram |
 | producer | Euram |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -188,7 +211,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

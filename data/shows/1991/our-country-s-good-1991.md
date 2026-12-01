@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-04-19"
   opening: "1991-04-29"
   closing: "1991-06-08"
 counts:
-  previews: null
+  previews: 12
   performances: 48
   intermissions: 0
 runtime_minutes: null
@@ -121,12 +121,97 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Duckling Smith; Lieutentant Will Dawes; Meg Long"
+      performer: "Amelia Campbell"
+      person_id: "4249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant George Johnston; Mary Brenham"
+      performer: "Tracey Ellis"
+      person_id: "106045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liz Morden; Reverend Johnson"
+      performer: "Cherry Jones"
+      person_id: "17485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ketch Freeman; Major Robbie Ross"
+      performer: "Adam LeFevre"
+      person_id: "803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Jemmy Campbell; John Arscott; Midshipman Harry Brewer"
+      performer: "Ron McLarty"
+      person_id: "95650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Arthur Phillips; John Wisehammer"
+      performer: "Richard Poe"
+      person_id: "93046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Lieutenant William Faddy; Dabby Bryant"
+      performer: "J Smith Cameron"
+      person_id: "49770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain David Collins; Robert Sideway"
+      performer: "Sam Tsoutsouvas"
+      person_id: "98221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Aboriginal Australian; Black Caesar; Captain Watkin Tench"
+      performer: "Gregory Wallace"
+      person_id: "42016"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "An Aboriginal Australian; Black Caesar; Captain Arthur Phillips; Captain Jemmy Campbell; Captain Watkin Tench; John Arscott; John Wisehammer; Midshipman Harry Brewer"
+      performer: "Neville Aurelius"
+      person_id: "84469"
+      covers: null
+      start: null
+      end: null
+    - character: "2nd Lieutenant William Faddy; Dabby Bryant; Duckling Smith; Lieutenant George Johnston; Lieutentant Will Dawes; Liz Morden; Mary Brenham; Meg Long; Reverend Johnson"
+      performer: "Orlagh Cassidy"
+      person_id: "86145"
+      covers: null
+      start: null
+      end: null
+    - character: "2nd Lieutenant Ralph Clark; Captain David Collins; Ketch Freeman; Major Robbie Ross; Robert Sideway"
+      performer: "John Hickok"
+      person_id: "57719"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Mark Lamos"
+      person_id: "74697"
+    - department: "direction"
+      role: "Director"
       name: "Mark Lamos"
       person_id: "74697"
     - department: "design"
@@ -149,6 +234,30 @@ people:
       role: "lighting designer"
       name: "Mimi Jordan Sherin"
       person_id: "80178"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Chris Barreca"
+      person_id: "17673"
+    - department: "design"
+      role: "Costume Design"
+      name: "Candice Donnelly"
+      person_id: "14129"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mimi Jordan Sherin"
+      person_id: "80178"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Budries"
+      person_id: "21570"
+    - department: "design"
+      role: "Hair Design"
+      name: "Cynthia Demand"
+      person_id: "20196"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Cynthia Demand"
+      person_id: "20196"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -156,6 +265,30 @@ people:
     - role: "producer"
       name: "Frederick Zollo"
       person_id: "37103"
+    - role: "Producer"
+      name: "Frank Gero"
+      person_id: "35480"
+    - role: "Producer"
+      name: "Woji Gero"
+      person_id: "112070"
+    - role: "Producer"
+      name: "Karl Sydow"
+      person_id: "pbp-karlsydow"
+    - role: "Producer"
+      name: "Ray Gaspard"
+      person_id: "pbp-raygaspard"
+    - role: "Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Producer"
+      name: "Diana Bliss"
+      person_id: "pbp-dianabliss"
+    - role: "Original Producer"
+      name: "Hartford Stage"
+      person_id: "pbp-hartfordstage"
+    - role: "Original Producer"
+      name: "The Royal Court Theatre"
+      person_id: "pbp-theroyalcourttheatre"
   crew:
     - role: "stage manager"
       name: "Barbara Reo"
@@ -163,6 +296,12 @@ people:
     - role: "production stage manager"
       name: "Fredric H Orner"
       person_id: "37120"
+    - role: "Production Stage Manager"
+      name: "Fredric H Orner"
+      person_id: "37120"
+    - role: "Stage Manager"
+      name: "Barbara Reo"
+      person_id: "8362"
   orchestra: []
   replacements: []
 box_office:
@@ -323,11 +462,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -366,7 +502,8 @@ It was first staged at the Royal Court Theatre, London, on 10 September 1988, di
 | Field | Value |
 | --- | --- |
 | Opened | 1991-04-29 |
-| Previewed from | — |
+| Previewed from | 1991-04-19 |
+| Previews | 12 |
 | Closed | 1991-06-08 |
 | Performances | 48 |
 | Intermissions | 0 |
@@ -384,15 +521,24 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 2nd Lieutenant Ralph Clark | Peter Frechette |
 | 2nd Lieutenant William Faddy | J Smith Cameron |
+| 2nd Lieutenant William Faddy; Dabby Bryant | J Smith Cameron |
+| An Aboriginal Australian; Black Caesar; Captain Watkin Tench | Gregory Wallace |
 | Black Caesar | Gregory Wallace |
+| Captain Arthur Phillips; John Wisehammer | Richard Poe |
 | Captain David Collins | Sam Tsoutsouvas |
+| Captain David Collins; Robert Sideway | Sam Tsoutsouvas |
 | Captain Jemmy Campbell | Ron McLarty |
+| Captain Jemmy Campbell; John Arscott; Midshipman Harry Brewer | Ron McLarty |
 | Convict | John Hickok |
 | Convict | Neville Aurelius |
 | Duckling Smith | Orlagh Cassidy |
+| Duckling Smith; Lieutentant Will Dawes; Meg Long | Amelia Campbell |
 | John Wisehammer | Richard Poe |
 | Ketch Freeman | Adam LeFevre |
+| Ketch Freeman; Major Robbie Ross | Adam LeFevre |
+| Lieutenant George Johnston; Mary Brenham | Tracey Ellis |
 | Liz Morden | Cherry Jones |
+| Liz Morden; Reverend Johnson | Cherry Jones |
 | Mary Brenham | Tracey Ellis |
 | Meg Long | Amelia Campbell |
 
@@ -400,7 +546,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 2nd Lieutenant Ralph Clark; Captain David Collins; Ketch Freeman; Major Robbie Ross; Robert Sideway | John Hickok | Understudy/Swing |
+| 2nd Lieutenant William Faddy; Dabby Bryant; Duckling Smith; Lieutenant George Johnston; Lieutentant Will Dawes; Liz Morden; Mary Brenham; Meg Long; Reverend Johnson | Orlagh Cassidy | Understudy/Swing |
+| An Aboriginal Australian; Black Caesar; Captain Arthur Phillips; Captain Jemmy Campbell; Captain Watkin Tench; John Arscott; John Wisehammer; Midshipman Harry Brewer | Neville Aurelius | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -410,12 +564,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mark Lamos |
 | director | Mark Lamos |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Candice Donnelly |
+| Hair Design | Cynthia Demand |
+| Lighting Design | Mimi Jordan Sherin |
+| Make-Up Design | Cynthia Demand |
+| Scenic Design | Chris Barreca |
+| Sound Design | David Budries |
 | costume designer | Candice Donnelly |
 | lighting designer | Mimi Jordan Sherin |
 | make-up designer | Cynthia Demand |
@@ -426,6 +587,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Brian Chavanne, Julie Mossberg |
+| General Manager | Gindi Theatrical Management |
+| Original Producer | Hartford Stage, The Royal Court Theatre |
+| Press Consultant | Adrian Bryan Brown |
+| Press Representative | Chris Boneau and Associates |
+| Producer | Diana Bliss, Frank Gero, Frederick Zollo, Karl Sydow, Ray Gaspard, Woji Gero |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Julie Mossberg |
 | general manager | Gindi Theatrical Management |
@@ -437,6 +605,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Fredric H Orner |
+| Stage Manager | Barbara Reo |
 | production stage manager | Fredric H Orner |
 | stage manager | Barbara Reo |
 
@@ -448,6 +618,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Manager | Peter Bogyo |
+| Based on the novel <i>The Playmaker</i> | Thomas Keneally |
+| Dialect Consultant | Elizabeth Smith |
+| Produced under the auspices of | The Broadway Alliance |
+| Writer | Timberlake Wertenbaker |
 | dialect consultant | Elizabeth Smith |
 | playwright | Timberlake Wertenbaker |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -501,13 +676,9 @@ In prison, Liz tells Wisehammer her life story. Wisehammer protests that he is i
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

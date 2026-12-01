@@ -317,6 +317,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lily; Strawberry Woman"
+      performer: "Catherine Ayres"
+      person_id: "15309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nelson; The Eva Jessye Choir"
+      performer: "Charles Colman"
+      person_id: "16102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crab Man; The Eva Jessye Choir"
+      performer: "Leslie Gray"
+      person_id: "66694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Serena"
+      performer: "Alma L Hubbard"
+      person_id: "3943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mingo; The Eva Jessye Choir"
+      performer: "Jerry Laws"
+      person_id: "54963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Undertaker; The Eva Jessye Choir"
+      performer: "Coyal McMahon"
+      person_id: "19921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim; The Eva Jessye Choir"
+      performer: "William C Smith"
+      person_id: "110339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie; The Eva Jessye Choir"
+      performer: "Musa Williams"
+      person_id: "83086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Eva Jessye Choir"
+      performer: "William Oneal"
+      person_id: "111270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Eva Jessye Choir"
+      performer: "Eloise C Uggams"
+      person_id: "30192"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -329,8 +399,16 @@ people:
       role: "lyricist (additional)"
       name: "Ira Gershwin"
       person_id: "48353"
+    - department: "music"
+      role: "Choral Music Director"
+      name: "Eva Jessye"
+      person_id: "32612"
     - department: "direction"
       role: "director (staging)"
+      name: "Robert Ross"
+      person_id: "94755"
+    - department: "direction"
+      role: "Staging"
       name: "Robert Ross"
       person_id: "94755"
     - department: "design"
@@ -341,8 +419,22 @@ people:
       role: "costume designer"
       name: "Paul Du+Pont"
       person_id: "87569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Andrews"
+      person_id: "46516"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
   producers:
     - role: "producer"
+      name: "John J Wildberg"
+      person_id: "57825"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
       name: "John J Wildberg"
       person_id: "57825"
   crew: []
@@ -420,6 +512,7 @@ In the years following Gershwin's death, Porgy and Bess was adapted for smaller-
 | --- | --- |
 | Opened | 1944-02-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-04-08 |
 | Performances | 64 |
 | Intermissions | 0 |
@@ -436,6 +529,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Annie | Musa Williams |
+| Annie; The Eva Jessye Choir | Musa Williams |
 | Bess | Etta Moten |
 | Child | Thomas Tucker |
 | Child | Douglas Rice |
@@ -445,23 +539,31 @@ No pre-Broadway engagement recorded.
 | Child | Ruthetta Anderson |
 | Clara | Harriet Jackson |
 | Coroner | Don Darcy |
+| Crab Man; The Eva Jessye Choir | Leslie Gray |
 | Crown | Warren Coleman |
 | Detective | Richard Bowler |
 | Frazier | Charles Welch |
 | Jake | Edward Matthews |
+| Jim; The Eva Jessye Choir | William C Smith |
+| Lily; Strawberry Woman | Catherine Ayres |
 | Maria | Georgette Harvey |
+| Mingo; The Eva Jessye Choir | Jerry Laws |
+| Nelson; The Eva Jessye Choir | Charles Colman |
 | Peter | George Randol |
 | Policeman | Kenneth Konopka |
 | Porgy | William Franklin |
 | Robbins | Henry Davis |
 | Serena | Alma Hubbard |
+| Serena | Alma L Hubbard |
 | Sportin' Life | Avon Long |
 | Strawberry Woman | Catherine Ayres |
 | The Eva Jessye Choir | William C Smith |
 | The Eva Jessye Choir | William O'Neal |
+| The Eva Jessye Choir | William Oneal |
 | The Eva Jessye Choir | Zelda Shelton |
 | The Eva Jessye Choir | Charles Colman |
 | The Eva Jessye Choir | Coyal McMahon |
+| The Eva Jessye Choir | Eloise C Uggams |
 | The Eva Jessye Choir | Eloise Uggams |
 | The Eva Jessye Choir | Eulabel Riley |
 | The Eva Jessye Choir | Frances Brock |
@@ -476,6 +578,7 @@ No pre-Broadway engagement recorded.
 | The Eva Jessye Choir | Olive Ball |
 | The Eva Jessye Choir | Roger Alford |
 | The Eva Jessye Choir | Sadie McGill |
+| Undertaker; The Eva Jessye Choir | Coyal McMahon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -483,10 +586,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Music Director | Eva Jessye |
 | composer | George Gershwin |
 | lyricist (additional) | Ira Gershwin |
 
@@ -494,12 +602,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Ross |
 | director (staging) | Robert Ross |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Du+Pont |
+| Scenic Design | Herbert Andrews |
 | costume designer | Paul Du+Pont |
 | scenic designer | Herbert Andrews |
 
@@ -507,6 +618,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Cheryl Crawford, John J Wildberg |
 | producer | John J Wildberg |
 
 ## Stage Crew
@@ -521,6 +633,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Dorothy Heyward, DuBose Heyward |
+| Book Adaptation | DuBose Heyward, George Gershwin |
+| Lyrics | DuBose Heyward, Ira Gershwin |
+| Music | George Gershwin |
 | librettist | DuBose Heyward |
 
 ## Box Office

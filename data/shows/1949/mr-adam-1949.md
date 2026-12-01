@@ -122,11 +122,22 @@ people:
       role: "director"
       name: "Jack Kirkland"
       person_id: "50385"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Kirkland"
+      person_id: "50385"
     - department: "design"
       role: "scenic designer"
       name: "Phil Raiguel"
       person_id: "89612"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Phil Raiguel"
+      person_id: "89612"
+  producers:
+    - role: "Producer"
+      name: "Jack Kirkland"
+      person_id: "50385"
   crew: []
   orchestra: []
   replacements: []
@@ -192,6 +203,7 @@ sources:
 | --- | --- |
 | Opened | 1949-05-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-05-27 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -226,6 +238,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,17 +250,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jack Kirkland |
 | director | Jack Kirkland |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Phil Raiguel |
 | scenic designer | Phil Raiguel |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jack Kirkland |
 
 ## Stage Crew
 
@@ -258,6 +278,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | Pat Frank |
+| Writer | Jack Kirkland |
 | playwright | Jack Kirkland |
 
 ## Box Office

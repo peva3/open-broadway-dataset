@@ -111,12 +111,24 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "José Ferrer"
+      person_id: "60417"
     - department: "design"
       role: "scenic designer"
       name: "Albert R Johnson"
       person_id: "2202"
     - department: "design"
       role: "costume designer"
+      name: "George Bockman"
+      person_id: "38395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
       name: "George Bockman"
       person_id: "38395"
   producers:
@@ -126,9 +138,16 @@ people:
     - role: "producer (in association with)"
       name: "Milton Baron"
       person_id: "80052"
+    - role: "Producer"
+      name: "José Ferrer"
+      person_id: "60417"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Madeleine Sherwood"
+      person_id: "71277"
+      character: "Anna Reeves"
 box_office:
   source: null
   first_week: null
@@ -191,6 +210,7 @@ sources:
 | --- | --- |
 | Opened | 1952-04-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-05-10 |
 | Performances | 31 |
 | Intermissions | 0 |
@@ -224,18 +244,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna Reeves | Madeleine Sherwood | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | José Ferrer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | George Bockman |
+| Scenic Design | Albert R Johnson |
 | costume designer | George Bockman |
 | scenic designer | Albert R Johnson |
 
@@ -243,6 +273,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | José Ferrer |
 | producer | José Ferrer |
 | producer (in association with) | Milton Baron |
 
@@ -258,6 +289,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association with | Milton Baron |
+| Writer | Horton Foote |
 | playwright | Horton Foote |
 
 ## Box Office

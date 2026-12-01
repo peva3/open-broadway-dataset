@@ -14,7 +14,7 @@ dates:
   closing: "2014-05-18"
 counts:
   previews: null
-  performances: 0
+  performances: 137
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -156,12 +156,161 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Francesca"
+      performer: "Kelli O'Hara"
+      person_id: "63060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert"
+      performer: "Steven Pasquale"
+      person_id: "101694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bud"
+      performer: "Hunter Foster"
+      person_id: "47803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carolyn"
+      performer: "Caitlin Kinnunen"
+      person_id: "13976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael"
+      performer: "Derek Klena"
+      person_id: "23122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marian/Chiara"
+      performer: "Whitney Bashor"
+      person_id: "109800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ephie Aardema Sarnak"
+      person_id: "pbp-ephieaardemasarnak"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; State Fair Singer"
+      performer: "Katie Klaus"
+      person_id: "62764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Paolo"
+      performer: "Luke Marinkovich"
+      person_id: "70169"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Robert"
+      performer: "Kevin Kern"
+      person_id: "63653"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Michael"
+      performer: "Charlie Franklin"
+      person_id: "17208"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Carolyn; Marian/Chiara"
+      performer: "Jessica Vosk"
+      person_id: "55208"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Charlie"
+      performer: "Tim Wright"
+      person_id: "105013"
+      covers: null
+      start: null
+      end: null
+    - character: "Francesca"
+      performer: "Whitney Bashor"
+      person_id: "109800"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert"
+      performer: "Aaron Ramey"
+      person_id: "496"
+      covers: null
+      start: null
+      end: null
+    - character: "Bud; Charlie"
+      performer: "Dan Sharkey"
+      person_id: "20748"
+      covers: null
+      start: null
+      end: null
+    - character: "Carolyn"
+      performer: "Ephie Aardema Sarnak"
+      person_id: "pbp-ephieaardemasarnak"
+      covers: null
+      start: null
+      end: null
+    - character: "Michael"
+      performer: "Luke Marinkovich"
+      person_id: "70169"
+      covers: null
+      start: null
+      end: null
+    - character: "Marge"
+      performer: "Jennifer Allen"
+      person_id: "54496"
+      covers: null
+      start: null
+      end: null
+    - character: "Marge; Marian/Chiara"
+      performer: "Katie Klaus"
+      person_id: "62764"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer"
+      name: "Jason Robert Brown"
+      person_id: "53182"
+    - department: "music"
+      role: "Music Director"
+      name: "Tom Murray"
+      person_id: "105529"
+    - department: "music"
+      role: "Conductor"
+      name: "Tom Murray"
+      person_id: "105529"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Andrew Resnick"
+      person_id: "4784"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Andrew Resnick"
+      person_id: "4784"
+    - department: "music"
+      role: "Orchestrations"
       name: "Jason Robert Brown"
       person_id: "53182"
     - department: "direction"
@@ -172,6 +321,14 @@ people:
       role: "producer (artistic director emeritus, williamstown theatre festival)"
       name: "Jenny Gersten"
       person_id: "54652"
+    - department: "direction"
+      role: "Director"
+      name: "Bartlett Sher"
+      person_id: "8630"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Tyne Rafaeli"
+      person_id: "pbp-tynerafaeli"
     - department: "design"
       role: "costume designer"
       name: "Catherine Zuber"
@@ -188,6 +345,62 @@ people:
       role: "scenic designer"
       name: "Michael Yeargan"
       person_id: "79307"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Josh Millican"
+      person_id: "pbp-joshmillican"
+    - department: "design"
+      role: "Assistant Hair Designer"
+      name: "Troy Beard"
+      person_id: "pbp-troybeard"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Carolyn Wong"
+      person_id: "15072"
   producers:
     - role: "producer (producer, williamstown theatre festival)"
       name: "Stephen M Kaus"
@@ -201,7 +414,97 @@ people:
     - role: "producer (in association with)"
       name: "Williamstown Theatre Festival"
       person_id: "111746"
-  crew: []
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Stacey Mindich"
+      person_id: "100745"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Jay and Cindy Gutterman"
+      person_id: "pbp-jayandcindygutterman"
+    - role: "Producer"
+      name: "Cathy Chernoff"
+      person_id: "pbp-cathychernoff"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "Producer"
+      name: "Carl Daikeler"
+      person_id: "pbp-carldaikeler"
+    - role: "Producer"
+      name: "Michael Desantis"
+      person_id: "pbp-michaeldesantis"
+    - role: "Producer"
+      name: "Aaron Priest"
+      person_id: "pbp-aaronpriest"
+    - role: "Producer"
+      name: "Libby Adler Mages"
+      person_id: "67139"
+    - role: "Producer"
+      name: "Mari Glick Stuart"
+      person_id: "pbp-mariglickstuart"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "Red Mountain Theatre Company"
+      person_id: "pbp-redmountaintheatrecompany"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "Remmel T. Dickinson"
+      person_id: "pbp-remmeltdickinson"
+    - role: "Producer"
+      name: "Ken Greiner"
+      person_id: "pbp-kengreiner"
+    - role: "Producer"
+      name: "David Lancaster"
+      person_id: "pbp-davidlancaster"
+    - role: "Producer"
+      name: "Bellanca Smigel Rutter"
+      person_id: "pbp-bellancasmigelrutter"
+    - role: "Producer"
+      name: "Mark S. Golub &amp; David S. Golub"
+      person_id: "pbp-marksgolubampdavidsgolub"
+    - role: "Producer"
+      name: "Will Trice"
+      person_id: "110056"
+    - role: "Producer"
+      name: "Warner Brothers Theatre Ventures"
+      person_id: "pbp-warnerbrotherstheatreventures"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Associate Producer"
+      name: "Steven Strauss"
+      person_id: "101716"
+    - role: "Associate Producer"
+      name: "Michael Crea"
+      person_id: "78554"
+    - role: "Associate Producer"
+      name: "PJ Miller"
+      person_id: "86525"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Jennifer Rae Moore"
+      person_id: "54587"
+    - role: "Stage Manager"
+      name: "Lisa Ann Chernoff"
+      person_id: "pbp-lisaannchernoff"
+    - role: "Assistant Stage Manager"
+      name: "B. Bales Karlin"
+      person_id: "pbp-bbaleskarlin"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -210,6 +513,46 @@ people:
     - instrument: "producer (president, the shubert organization)"
       performer: "Robert E Wankel"
       person_id: "94036"
+      chair: null
+    - instrument: "Piano"
+      performer: "Andrew Resnick"
+      person_id: "4784"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Bass"
+      performer: "Randy Landau"
+      person_id: "91378"
+      chair: null
+    - instrument: "Cello"
+      performer: "Mairi Dorman Phaneuf"
+      person_id: "71707"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Benny Koonyevsky"
+      person_id: "pbp-bennykoonyevsky"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Justin Goldner"
+      person_id: "pbp-justingoldner"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Gary Sieger"
+      person_id: "37766"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katherine Livolsi-Landau"
+      person_id: "pbp-katherinelivolsilandau"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Erin Benim"
+      person_id: "pbp-erinbenim"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Kiku Enomoto"
+      person_id: "pbp-kikuenomoto"
       chair: null
   replacements: []
 box_office:
@@ -390,11 +733,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -432,8 +773,9 @@ The Bridges of Madison County is a musical, based on Robert James Waller's 1992 
 | --- | --- |
 | Opened | 2014-02-20 |
 | Previewed from | 2014-01-17 |
+| Previews | unknown |
 | Closed | 2014-05-18 |
-| Performances | unknown |
+| Performances | 137 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Gerald Schoenfeld Theatre, New York |
@@ -447,7 +789,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bud | Hunter Foster |
 | Bud Johnson | Hunter Foster |
+| Carolyn | Caitlin Kinnunen |
 | Carolyn Johnson | Caitlin Kinnunen |
 | Charlie | Michael X Martin |
 | Ensemble | Dan Sharkey |
@@ -456,13 +800,20 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jennifer Allen |
 | Ensemble | Katie Klaus |
 | Ensemble | Luke Marinkovich |
+| Ensemble | Ephie Aardema Sarnak |
+| Ensemble; Paolo | Luke Marinkovich |
+| Ensemble; State Fair Singer | Katie Klaus |
+| Francesca | Kelli O'Hara |
 | Francesca Johnson | Kelli O'Hara |
 | Marge | Cass Morgan |
 | Marian | Whitney Bashor |
+| Marian/Chiara | Whitney Bashor |
+| Michael | Derek Klena |
 | Michael Johnson | Derek Klena |
 | Performer | Tim Wright |
 | Performer | Charlie Franklin |
 | Performer | Jessica Vosk |
+| Robert | Steven Pasquale |
 | Robert | Kevin Kern |
 | Robert Kincaid | Steven Pasquale |
 
@@ -470,18 +821,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bud; Charlie | Dan Sharkey | Understudy/Swing |
+| Carolyn | Ephie Aardema Sarnak | Understudy/Swing |
+| Francesca | Whitney Bashor | Understudy/Swing |
+| Marge | Jennifer Allen | Understudy/Swing |
+| Marge; Marian/Chiara | Katie Klaus | Understudy/Swing |
+| Michael | Luke Marinkovich | Understudy/Swing |
+| Robert | Aaron Ramey | Understudy/Swing |
+| Robert | Kevin Kern | Understudy/Swing |
+| Swing; Carolyn; Marian/Chiara | Jessica Vosk | Understudy/Swing |
+| Swing; Charlie | Tim Wright | Understudy/Swing |
+| Swing; Michael | Charlie Franklin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Andrew Resnick |
+| Associate Music Director | Andrew Resnick |
+| Conductor | Tom Murray |
+| Music Director | Tom Murray |
+| Orchestrations | Jason Robert Brown |
 | composer | Jason Robert Brown |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Tyne Rafaeli |
+| Director | Bartlett Sher |
 | director | Bartlett Sher |
 | producer (artistic director emeritus, williamstown theatre festival) | Jenny Gersten |
 
@@ -489,6 +863,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Ryan Park |
+| Assistant Hair Designer | Troy Beard |
+| Assistant Lighting Designer | Carolyn Wong, Vivien Leone |
+| Assistant Sound Designer | Josh Millican |
+| Associate Lighting Designer | Michael Jones |
+| Associate Scenic Designer | Mikiko Suzuki MacAdams |
+| Associate Sound Designer | Jason Strangfeld |
+| Costume Design | Catherine Zuber |
+| Hair & Wig Design | David Brian Brown |
+| Lighting Design | Donald Holder |
+| Make-up Design | Ashley Ryan |
+| Scenic Design | Michael Yeargan |
+| Sound Design | Jon Weston |
 | costume designer | Catherine Zuber |
 | lighting designer | Donald Holder |
 | scenic designer | Michael Yeargan |
@@ -498,6 +885,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Mike McLinden |
+| Associate Producer | Michael Crea, PJ Miller, Steven Strauss |
+| Casting | Abbie Brady-Dalton, Telsey + Company |
+| Company Manager | Katrina Elliott |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing Services | Broadway's+Best+Shows |
+| Marketing | Serino Coyne |
+| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
+| Producer | Aaron Priest, Bellanca Smigel Rutter, Caiola Productions, Carl Daikeler, Cathy Chernoff, David Lancaster, Hunter Arnold, Independent Presenters Network, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Ken Davenport, Ken Greiner, Libby Adler Mages, Mari Glick Stuart, Mark S. Golub &amp; David S. Golub, Michael Desantis, Red Mountain Theatre Company, Remmel T. Dickinson, Scott M. Delman, Stacey Mindich, The Shubert Organization, Warner Brothers Theatre Ventures, Will Trice |
 | associate producer | Steven Strauss |
 | general manager | Ltd. 101 Productions |
 | general press representative | Jeffrey Richards Associates |
@@ -507,12 +905,24 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | B. Bales Karlin |
+| Production Stage Manager | Jennifer Rae Moore |
+| Stage Manager | Lisa Ann Chernoff |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | Randy Landau |
+| Cello | Mairi Dorman Phaneuf |
+| Concertmaster | Paul Woodiel |
+| Drums/Percussion | Benny Koonyevsky |
+| Guitars | Gary Sieger, Justin Goldner |
+| Piano | Andrew Resnick |
+| Violin | Katherine Livolsi-Landau |
+| Violin/Viola | Erin Benim, Kiku Enomoto |
 | producer (chairman, the shubert organization) | Philip J Smith |
 | producer (president, the shubert organization) | Robert E Wankel |
 
@@ -520,6 +930,21 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Robert James Waller |
+| Book | Marsha Norman |
+| Dance Captain | Tim Wright |
+| Dialect Coach | Deborah Hecht |
+| Digital & Interactive | Situation Interactive |
+| Fight Consultant | Thomas Schall |
+| Movement | Danny Mefford |
+| Music & Lyrics | Jason Robert Brown |
+| Music Coordinator | Michael Keller |
+| Music Copying | John Blane |
+| Produced in Association with | The Williamstown Theatre Festival |
+| Production Photographer | Joan Marcus |
+| Prop Supervisor | Kathy FabianPropstar |
+| Technical Supervisor | Hudson Theatrical Associates |
+| World premiere production presented in August 2013 by | The Williamstown Theatre Festival |
 | bookwriter | Marsha Norman |
 | music and lyrics | Jason Robert Brown |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -567,12 +992,9 @@ While Robert is cleaning up, Francesca receives another call from Bud: Carolyn's
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

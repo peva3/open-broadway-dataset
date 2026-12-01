@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Playhouse"
       city: "New York"
       start: "1951-01-28"
       end: "1951-02-24"
@@ -233,12 +233,184 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Begriffenfeldt; Monsieur Ballon; Solveig's Father"
+      performer: "Joseph Anthony"
+      person_id: "59389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Aviva"
+      person_id: "pbp-aviva"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Kari; Mads Mother"
+      performer: "Lisa Baker"
+      person_id: "67956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Herr Von Eberkopf; Mads Father"
+      performer: "Edward Binns"
+      person_id: "27702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anitra's Attendant; Dancer; Ensemble"
+      performer: "Patricia Birsh"
+      person_id: "86927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Elderly Woman; Ensemble"
+      performer: "Anne Boley"
+      person_id: "pbp-anneboley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Herd Girl; Dancer; Ensemble"
+      performer: "Beverlee Bozeman"
+      person_id: "10911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Ensemble"
+      performer: "Irving Burton"
+      person_id: "48727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ingrid"
+      performer: "Rebecca Darke"
+      person_id: "91858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anitra's Attendant; Dancer; Ensemble"
+      performer: "Bob Emmett"
+      person_id: "11981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Herd Girl; Anitra's Attendant; Dancer; Ensemble"
+      performer: "Barbara Gaye"
+      person_id: "8227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Thief; An Elderly Man; Ensemble; The Master Cook"
+      performer: "Ray Gordon"
+      person_id: "91524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Solveig's Mother"
+      performer: "Anne Hegira"
+      person_id: "5833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Flutist"
+      performer: "Hillel"
+      person_id: "pbp-hillel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anitra's Attendant; Dancer; Ensemble"
+      performer: "Stuart Hodes"
+      person_id: "101836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Healer; Ensemble; The Ugly Brat"
+      performer: "Ed Horner"
+      person_id: "26580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Buttonmolder"
+      performer: "Karl Malden"
+      person_id: "90527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ingrid's Mother"
+      performer: "Peggy Meredith"
+      person_id: "88631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mads Moen"
+      performer: "Mahlon Naill"
+      person_id: "71669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Herd Girl; Dancer; Ensemble"
+      performer: "Lucille Patton"
+      person_id: "69937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ingrid's Father; The Troll King"
+      performer: "Nehemiah Persoff"
+      person_id: "84089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hussein; Mr. Cotton"
+      performer: "Richard Purdy"
+      person_id: "93062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aslak; Ensemble; Herr Trompetstraale; The Voice"
+      performer: "John Randolph"
+      person_id: "58402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Ensemble"
+      performer: "Lou Yetter"
+      person_id: "68955"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Lan Adomian"
+      person_id: "64542"
+    - department: "music"
+      role: "Incidental Music"
       name: "Lan Adomian"
       person_id: "64542"
     - department: "direction"
@@ -249,12 +421,28 @@ people:
       role: "choreographer"
       name: "Valerie Bettis"
       person_id: "106579"
+    - department: "direction"
+      role: "Staging"
+      name: "Lee Strasberg"
+      person_id: "65741"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Valerie Bettis"
+      person_id: "106579"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
     - department: "design"
       role: "costume designer"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
       name: "Rose Bogdanoff"
       person_id: "96060"
   producers:
@@ -264,6 +452,9 @@ people:
     - role: "producer (in association with)"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
   crew: []
   orchestra: []
   replacements: []
@@ -324,7 +515,7 @@ sources:
 
 # Peer Gynt
 
-*Revival play · opened 28 January 1951 at the ANTA Washington Square Theatre, New York*
+*Revival play · opened 28 January 1951 at the ANTA Playhouse, New York*
 
 ## Summary
 
@@ -338,11 +529,12 @@ Ibsen wrote Peer Gynt in deliberate disregard of the limitations that the conven
 | --- | --- |
 | Opened | 1951-01-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-02-24 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Playhouse, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -353,34 +545,58 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Herd Girl; Dancer; Ensemble | Lucille Patton |
+| 2nd Herd Girl; Anitra's Attendant; Dancer; Ensemble | Barbara Gaye |
+| 3rd Herd Girl; Dancer; Ensemble | Beverlee Bozeman |
+| A Buttonmolder | Karl Malden |
 | A Buttonmolder | Karl Malden |
 | A Greenclad Woman | Sherry Britton |
+| A Healer; Ensemble; The Ugly Brat | Ed Horner |
 | A Thief | Ray Gordon |
+| A Thief; An Elderly Man; Ensemble; The Master Cook | Ray Gordon |
 | Aase | Mildred Dunnock |
+| An Elderly Woman; Ensemble | Anne Boley |
 | Anitra | Sono Osato |
 | Anitra's Attendant | Stuart Hodes |
 | Anitra's Attendant | Bob Emmett |
+| Anitra's Attendant; Dancer; Ensemble | Stuart Hodes |
+| Anitra's Attendant; Dancer; Ensemble | Bob Emmett |
+| Anitra's Attendant; Dancer; Ensemble | Patricia Birsh |
+| Aslak; Ensemble; Herr Trompetstraale; The Voice | John Randolph |
 | Dancer | Beverlee Bozeman |
 | Dancer | Irving Burton |
 | Dancer | Lou Yetter |
 | Dancer | Lucille Patton |
 | Dancer | Barbara Gaye |
+| Dancer; Ensemble | Irving Burton |
+| Dancer; Ensemble | Lou Yetter |
 | Dr. Begriffenfeldt | Joseph Anthony |
+| Dr. Begriffenfeldt; Monsieur Ballon; Solveig's Father | Joseph Anthony |
 | Ensemble | Ann Boley |
 | Ensemble | Anne Hegira |
 | Ensemble | Mahlon Naill |
 | Ensemble | Margaret Feury |
 | Ensemble | Patricia Birsh |
 | Ensemble | Rebecca Darke |
+| Ensemble; Herr Von Eberkopf; Mads Father | Edward Binns |
+| Ensemble; Hussein; Mr. Cotton | Richard Purdy |
+| Ensemble; Ingrid | Rebecca Darke |
+| Ensemble; Ingrid's Mother | Peggy Meredith |
+| Ensemble; Kari; Mads Mother | Lisa Baker |
+| Ensemble; Mads Moen | Mahlon Naill |
+| Ensemble; Solveig's Mother | Anne Hegira |
 | Herr Trompetstraale | John Randolph |
 | Ingrid's Father | Nehemiah Persoff |
+| Ingrid's Father; The Troll King | Nehemiah Persoff |
 | Ingrid's Mother | Peggy Meredith |
 | Mads Father | Edward Binns |
 | Mads Mother | Lisa Baker |
 | Mr. Cotton | Richard Purdy |
 | Peer Gynt | John Garfield |
+| Singer | Aviva |
 | Solveig | Pearl Lang |
 | The Flutist | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| The Flutist | Hillel |
 | The Ugly Brat | Ed Horner |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -389,16 +605,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Lan Adomian |
 | composer (incidental music) | Lan Adomian |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Valerie Bettis |
+| Staging | Lee Strasberg |
 | choreographer | Valerie Bettis |
 | director (staging) | Lee Strasberg |
 
@@ -406,6 +629,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff |
+| Scenic Design | Donald Oenslager |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Donald Oenslager |
 
@@ -413,6 +638,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Cheryl Crawford |
 | producer | Cheryl Crawford |
 | producer (in association with) | Roger L Stevens |
 
@@ -428,6 +654,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Paul Green |
+| Near East Music | Aviva, Hillel |
+| Produced in association with | Roger L Stevens, The American National Theatre and Academy |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 
 ## Box Office

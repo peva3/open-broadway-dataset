@@ -13,13 +13,13 @@ dates:
   opening: "2014-12-07"
   closing: "2015-02-21"
 counts:
-  previews: null
-  performances: 0
+  previews: 35
+  performances: 83
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2014-12-07"
       end: "2015-02-21"
@@ -128,14 +128,145 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Frederick Treves"
+      performer: "Alessandro Nivola"
+      person_id: "2438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ross; Bishop How"
+      performer: "Anthony Heald"
+      person_id: "6177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pinhead Manager; Snork; Lord John; Orderly"
+      performer: "Scott Lowell"
+      person_id: "99015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Sandwich; Princess Alexandra; Nurse"
+      performer: "Kathryn Meisle"
+      person_id: "62662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carr Gomm; Conductor"
+      performer: "Henry Stram"
+      person_id: "46402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pinhead; Will; Orderly"
+      performer: "Chris Bannow"
+      person_id: "17672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice; Belgian Policeman; Orderly"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Policeman; Orderly"
+      performer: "Eric Clem"
+      person_id: "31131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pinhead; Countess; Nurse"
+      performer: "Amanda Lea Mason"
+      person_id: "pbp-amandaleamason"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchess; Nurse"
+      performer: "Marguerite Stimpson"
+      person_id: "73014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Emma Thorne"
+      person_id: "pbp-emmathorne"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "John Merrick"
+      performer: "Lucas Calhoun"
+      person_id: "69736"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Kendal"
+      performer: "Kathryn Meisle"
+      person_id: "62662"
+      covers: null
+      start: null
+      end: null
+    - character: "Nurse; Miss Sandwich; Princess Alexandra"
+      performer: "Marguerite Stimpson"
+      person_id: "73014"
+      covers: null
+      start: null
+      end: null
+    - character: "Nurse 2; Nurse 3; Duchess"
+      performer: "Emma Thorne"
+      person_id: "pbp-emmathorne"
+      covers: null
+      start: null
+      end: null
+    - character: "Manager; Lord John; Snork"
+      performer: "Eric Clem"
+      person_id: "31131"
+      covers: null
+      start: null
+      end: null
+    - character: "Frederick Treves"
+      performer: "Chris Bannow"
+      person_id: "17672"
+      covers: null
+      start: null
+      end: null
+    - character: "Ross; Bishop How; Gomm; Conductor"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "John Gromada"
+      person_id: "57599"
     - department: "direction"
       role: "director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jordan Fein"
+      person_id: "pbp-jordanfein"
     - department: "design"
       role: "costume design"
       name: "Clint Ramos"
@@ -152,11 +283,142 @@ people:
       role: "scenic and projection design"
       name: "Timothy R Mackabee"
       person_id: "105092"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Timothy R Mackabee"
+      person_id: "105092"
+    - department: "design"
+      role: "Projection Design"
+      name: "Timothy R Mackabee"
+      person_id: "105092"
+    - department: "design"
+      role: "Costume Design"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-Up Designer"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Deborah Wheatley"
+      person_id: "pbp-deborahwheatley"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Libby Stadstad"
+      person_id: "pbp-libbystadstad"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Claire Aquila"
+      person_id: "pbp-claireaquila"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Associate Hair and Wig Designer"
+      name: "Liz Printz"
+      person_id: "pbp-lizprintz"
+    - department: "design"
+      role: "Assistant to the Set Designer"
+      name: "Kyu Shin"
+      person_id: "pbp-kyushin"
   producers:
     - role: "producer"
       name: "Scott Zeilinger"
       person_id: "99092"
-  crew: []
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Catherine Adler"
+      person_id: "pbp-catherineadler"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "Patrick Catullo"
+      person_id: "pbp-patrickcatullo"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Larry Hirschhorn"
+      person_id: "pbp-larryhirschhorn"
+    - role: "Producer"
+      name: "Jeffrey Finn Productions"
+      person_id: "pbp-jeffreyfinnproductions"
+    - role: "Producer"
+      name: "Van Kaplan"
+      person_id: "pbp-vankaplan"
+    - role: "Producer"
+      name: "Edward M. Kaufmann"
+      person_id: "pbp-edwardmkaufmann"
+    - role: "Producer"
+      name: "Hal Luftig"
+      person_id: "42913"
+    - role: "Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Douglas Smith"
+      person_id: "pbp-douglassmith"
+    - role: "Producer"
+      name: "Jonathan M Tisch"
+      person_id: "59164"
+    - role: "Producer"
+      name: "MSG WLE, LLC"
+      person_id: "pbp-msgwlellc"
+    - role: "Producer"
+      name: "Zeilinger Productions"
+      person_id: "112536"
+    - role: "Producer"
+      name: "The Williamstown Theatre Festival"
+      person_id: "pbp-thewilliamstowntheatrefestival"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Davin De Santis"
+      person_id: "pbp-davindesantis"
+    - role: "Stage Manager"
+      name: "Diane DiVita"
+      person_id: "23367"
+    - role: "Production Stage Manager"
+      name: "Diane DiVita"
+      person_id: "23367"
+    - role: "Stage Manager"
+      name: "Stephen Ravet"
+      person_id: "101380"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -166,7 +428,15 @@ people:
       performer: "Robert E Wankel"
       person_id: "94036"
       chair: null
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Emma Thorne"
+      person_id: "pbp-emmathorne"
+      character: "Countess; Pinhead"
+    - role: "Replacement Performer"
+      name: "Amanda Lea Mason"
+      person_id: "pbp-amandaleamason"
+      character: "Duchess; Nurse 3; Nurse 4"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-11-09"
@@ -335,11 +605,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -365,7 +632,7 @@ sources:
 
 # The Elephant Man
 
-*Revival play · opened 07 December 2014 at the Booth Theatre (Broadway), New York*
+*Revival play · opened 07 December 2014 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -378,11 +645,12 @@ The story is based on the life of Joseph Merrick, referred to in the script as J
 | --- | --- |
 | Opened | 2014-12-07 |
 | Previewed from | 2014-11-07 |
+| Previews | 35 |
 | Closed | 2015-02-21 |
-| Performances | unknown |
+| Performances | 83 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -394,7 +662,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Carr Gomm | Henry Stram |
+| Carr Gomm; Conductor | Henry Stram |
 | Dr. Fredrik Treves | Alessandro Nivola |
+| Duchess; Nurse | Marguerite Stimpson |
+| English Policeman; Orderly | Eric Clem |
 | Ensemble | Chris Bannow |
 | Ensemble | Emma Thornett |
 | Ensemble | Eric Clem |
@@ -402,32 +673,72 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lucas Calhoun |
 | Ensemble | Marguerite Stimpson |
 | Ensemble | Peter Bradbury |
+| Frederick Treves | Alessandro Nivola |
 | John Merrick | Bradley Cooper |
 | Lord John | Scott Lowell |
+| Miss Sandwich; Princess Alexandra; Nurse | Kathryn Meisle |
 | Mrs. Kendal | Patricia Clarkson |
+| Nurse | Emma Thorne |
+| Pinhead Manager; Snork; Lord John; Orderly | Scott Lowell |
+| Pinhead; Countess; Nurse | Amanda Lea Mason |
+| Pinhead; Will; Orderly | Chris Bannow |
 | Princess | Kathryn Meisle |
 | Ross | Anthony Heald |
+| Ross; Bishop How | Anthony Heald |
+| Voice; Belgian Policeman; Orderly | Peter Bradbury |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Frederick Treves | Chris Bannow | Understudy/Swing |
+| John Merrick | Lucas Calhoun | Understudy/Swing |
+| Manager; Lord John; Snork | Eric Clem | Understudy/Swing |
+| Mrs. Kendal | Kathryn Meisle | Understudy/Swing |
+| Nurse 2; Nurse 3; Duchess | Emma Thorne | Understudy/Swing |
+| Nurse; Miss Sandwich; Princess Alexandra | Marguerite Stimpson | Understudy/Swing |
+| Ross; Bishop How; Gomm; Conductor | Peter Bradbury | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Countess; Pinhead | Emma Thorne | Replacement Performer |
+| Duchess; Nurse 3; Nurse 4 | Amanda Lea Mason | Replacement Performer |
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | John Gromada |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Jordan Fein |
+| Director | Scott Ellis |
 | director | Scott Ellis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Set Designer | Kyu Shin |
+| Associate Costume Designer | Claire Aquila |
+| Associate Hair and Wig Designer | Liz Printz |
+| Associate Lighting Designer | Joel Shier |
+| Associate Scenic Designer | Deborah Wheatley, Libby Stadstad |
+| Associate Sound Designer | Charles Coes |
+| Costume Design | Clint Ramos |
+| Hair & Wig Design | Charles G LaPointe |
+| Lighting Design | Philip S Rosenberg |
+| Make-Up Designer | Ashley Ryan |
+| Projection Design | Timothy R Mackabee |
+| Scenic Design | Timothy R Mackabee |
+| Sound Design | John Gromada |
 | costume design | Clint Ramos |
 | lighting design | Philip S Rosenberg |
 | scenic and projection design | Timothy R Mackabee |
@@ -437,11 +748,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Andrew J. White |
+| Casting | Calleri Casting |
+| Company Manager | Bobby Driggers |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Christine Olver, Heath Schwartz |
+| Producer | Arielle Tepper, Caiola Productions, Catherine Adler, Douglas Smith, Edward M. Kaufmann, Hal Luftig, James L Nederlander, Jeffrey Finn Productions, Jonathan M Tisch, Larry Hirschhorn, MSG WLE, LLC, Patrick Catullo, Peter May, Roger Berlind, Roy Furman, Stephanie P McClelland, Terry Allen Kramer, The Shubert Organization, The Williamstown Theatre Festival, Van Kaplan, Zeilinger Productions |
 | producer | Scott Zeilinger |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Davin De Santis, Diane DiVita |
+| Stage Manager | Diane DiVita, Stephen Ravet |
 
 ## Orchestra
 
@@ -454,6 +775,14 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Assistant | Adam Girardet |
+| Dialect/Vocal Coach | Kate Wilson |
+| Fight Consultant | Thomas Schall |
+| First Produced and Presented in July 2012 | The Williamstown Theatre Festival |
+| General Management | 101 Productions, Ltd. |
+| Playwright | Bernard Pomerance |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | playwright | Bernard Pomerance |
 
 ## Box Office
@@ -504,12 +833,8 @@ Merrick tells Mrs. Kendal that he needs a mistress and suggests that he would �
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

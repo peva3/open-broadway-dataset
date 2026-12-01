@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-10-28"
-  closing: null
+  closing: "1936-11-01"
 counts:
   previews: null
   performances: 5
@@ -22,7 +22,7 @@ venues:
     - name: "Hollywood Theatre"
       city: "New York"
       start: "1936-10-28"
-      end: null
+      end: "1936-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -429,19 +429,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ben; Jasper"
+      performer: "Allen Lewis"
+      person_id: "pbp-allenlewis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mort"
+      performer: "James E Lightfoot"
+      person_id: "51448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slave"
+      performer: "Harry Bolden"
+      person_id: "pbp-harrybolden"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slave"
+      performer: "George Hall"
+      person_id: "38858"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Choral Arrangements and Direction"
+      name: "Juanita Hall"
+      person_id: "60620"
     - department: "direction"
       role: "director (staging)"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Staging"
       name: "George Abbott"
       person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "Producer"
+      name: "George Abbott"
+      person_id: "38274"
   crew: []
   orchestra: []
   replacements: []
@@ -478,7 +521,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -508,12 +550,13 @@ sources:
 | --- | --- |
 | Opened | 1936-10-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-11-01 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Hollywood Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -526,6 +569,7 @@ No pre-Broadway engagement recorded.
 | Assistant Auctioneer | Lamar King |
 | Auctioneer | Foster Williams |
 | Aunt Ophelia | Lora Rogers |
+| Ben; Jasper | Allen Lewis |
 | Charlotte | Vivian Collier |
 | Colonel Jenks | William Crimans |
 | Dan | John Taylor |
@@ -546,6 +590,7 @@ No pre-Broadway engagement recorded.
 | Major Putnam | Tom Morgan |
 | Marie St. Clare | Kathryn March |
 | Mort | J E Lightfoot |
+| Mort | James E Lightfoot |
 | Phineas | Charles Dingle |
 | Queenie | Harriet Jackson |
 | Sam | John Marriott |
@@ -561,6 +606,7 @@ No pre-Broadway engagement recorded.
 | Slave | Estelle Floyd |
 | Slave | G. I. Harry Bolden |
 | Slave | George F Hall |
+| Slave | George Hall |
 | Slave | Gerald Williams |
 | Slave | Haas Woodlin |
 | Slave | Iona Reynolds |
@@ -576,6 +622,7 @@ No pre-Broadway engagement recorded.
 | Slave | Orange Cox |
 | Slave | Regina Williams |
 | Slave | Richard McMyers |
+| Slave | Harry Bolden |
 | Tisha | Ethel Purnello |
 | Topsy | Inge Hardison |
 | Uncle Tom | Walter Price |
@@ -587,25 +634,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Choral Arrangements and Direction | Juanita Hall |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | George Abbott |
 | director (staging) | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | George Abbott |
 
 ## Stage Crew
 
@@ -619,6 +676,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material ("Uncle Tom's Cabin") | Harriet Beecher Stowe |
+| Writer | George Abbott |
 | playwright | George Abbott |
 
 ## Box Office
@@ -639,7 +698,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,12 +9,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-02-15"
   opening: "2010-03-04"
   closing: "2010-06-06"
 counts:
-  previews: null
-  performances: 0
+  previews: 20
+  performances: 108
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -86,7 +86,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Carmichael"
+      performer: "Glenn Fleshler"
+      person_id: "40965"
+      covers: null
+      start: null
+      end: null
+    - character: "Mervyn"
+      performer: "Dashiell Eaves"
+      person_id: "21374"
+      covers: null
+      start: null
+      end: null
+    - character: "Marilyn"
+      performer: "Meredith Forlenza"
+      person_id: "78231"
+      covers: null
+      start: null
+      end: null
+    - character: "Toby"
+      performer: "Tory Kittles"
+      person_id: "106019"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,6 +118,14 @@ people:
       role: "director"
       name: "John Crowley"
       person_id: "57191"
+    - department: "direction"
+      role: "Director"
+      name: "John Crowley"
+      person_id: "57191"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "JV Mercanti"
+      person_id: "50004"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -130,6 +162,46 @@ people:
       role: "associate costume designer"
       name: "Valerie Marcus Ramshur"
       person_id: "106616"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Valerie Marcus Ramshur"
+      person_id: "106616"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
   producers:
     - role: "associate producer"
       name: "Erich Jungwirth"
@@ -140,6 +212,36 @@ people:
     - role: "producer"
       name: "Scott Rudin"
       person_id: "99051"
+    - role: "Producer"
+      name: "Robert Fox"
+      person_id: "pbp-robertfox"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Associate Producer"
+      name: "Erich Jungwirth"
+      person_id: "31321"
+    - role: "Associate Producer"
+      name: "Richard Jordan"
+      person_id: "92859"
   crew:
     - role: "production stage manager"
       name: "Frank Lombardi"
@@ -147,7 +249,17 @@ people:
     - role: "stage manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Frank Lombardi"
+      person_id: "35687"
+    - role: "Stage Manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
+  orchestra:
+    - instrument: "Guitarist"
+      performer: "Brien Brannigan"
+      person_id: "12995"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -272,12 +384,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -315,9 +423,10 @@ A Behanding in Spokane is a 2010 black comedy play by Martin McDonagh. It premie
 | Field | Value |
 | --- | --- |
 | Opened | 2010-03-04 |
-| Previewed from | — |
+| Previewed from | 2010-02-15 |
+| Previews | 20 |
 | Closed | 2010-06-06 |
-| Performances | unknown |
+| Performances | 108 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Gerald Schoenfeld Theatre, New York |
@@ -344,7 +453,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carmichael | Glenn Fleshler | Understudy/Swing |
+| Marilyn | Meredith Forlenza | Understudy/Swing |
+| Mervyn | Dashiell Eaves | Understudy/Swing |
+| Toby | Tory Kittles | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -354,12 +472,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | JV Mercanti |
+| Director | John Crowley |
 | director | John Crowley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Lauren Alvarez |
+| Associate Costume Designer | Valerie Marcus Ramshur |
+| Associate Lighting Designer | Jen Schriever |
+| Associate Scenic Designer | Antje Ellermann |
+| Associate Sound Designer | David Sanderson |
+| Costume Design | Scott Pask |
+| Lighting Design | Brian MacDevitt |
+| Make-Up Design | Angelina Avallone |
+| Original Music & Sound Design | David Van+Tieghem |
+| Scenic Design | Scott Pask |
 | assistant scenic designer | Lauren Alvarez |
 | associate costume designer | Valerie Marcus Ramshur |
 | associate lighting designer | Jennifer Schriever |
@@ -374,6 +504,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Steve Dow |
+| Associate Producer | Erich Jungwirth, Richard Jordan |
+| Casting | Jim Carnahan |
+| Company Manager | Beverly Edwards |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Christine Olver, Susanne Tighe |
+| Producer | Carole Shorenstein Hays, Debra Black, Ostar Productions, Robert Fox, Roger Berlind, Scott Rudin, Stephanie P McClelland, The Shubert Organization |
+| Website Design/Online Marketing Strategy | SpotCo |
 | advertising | Inc. Spotco |
 | associate company manager | Steve Dow |
 | associate producer | Erich Jungwirth |
@@ -388,17 +527,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frank Lombardi |
+| Stage Manager | Lisa Buxbaum |
 | production stage manager | Frank Lombardi |
 | stage manager | Lisa Buxbaum |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Guitarist | Brien Brannigan |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| General Management | Maggie Brohn, Nina Lannan Associates |
+| Photographer | Joan Marcus |
+| Playwright | Martin McDonagh |
+| Presented in Association with | Atlantic Theater Company |
+| Produced in Association with | Jamie deRoy, Lorraine Kirke, Rachel Neuburger, Robert G Bartner |
+| Production Management | Christopher C Smith, Full Stage Productions, LLC |
+| Properties Coordinator | Kathy FabianPropstar |
+| Prosthetic Effects Design | Prosthetic Renaissance, Inc. |
 | playwright | Martin McDonagh |
 | production photographer | Joan Marcus |
 | technical supervisor | Inc. Theatersmith |
@@ -441,14 +592,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

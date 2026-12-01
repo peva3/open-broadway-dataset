@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-11-27"
-  closing: null
+  closing: "1934-12-01"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Playhouse Theatre"
       city: "New York"
       start: "1934-11-27"
-      end: null
+      end: "1934-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -219,6 +219,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jim"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hank"
+      performer: "Harry Clarke"
+      person_id: "pbp-harryclarke"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill"
+      performer: "Francis Grover Cleveland"
+      person_id: "35013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred"
+      performer: "Frank J Collins"
+      person_id: "35594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Nurse"
+      performer: "Ann Martin"
+      person_id: "pbp-annmartin"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,8 +262,18 @@ people:
       role: "director (staging)"
       name: "Leo Bulgakov"
       person_id: "66044"
+    - department: "direction"
+      role: "Staging"
+      name: "Leo Bulgakov"
+      person_id: "66044"
   producers:
     - role: "producer"
+      name: "Leslie J Spiller"
+      person_id: "66705"
+    - role: "Producer"
+      name: "B. Peters"
+      person_id: "pbp-bpeters"
+    - role: "Producer"
       name: "Leslie J Spiller"
       person_id: "66705"
   crew: []
@@ -267,7 +312,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -297,12 +341,13 @@ sources:
 | --- | --- |
 | Opened | 1934-11-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-12-01 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Playhouse Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -314,14 +359,19 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "Shrimp" Yates | William Nunn |
 | A Model | Margaret Seaman |
+| A Nurse | Ann Martin |
 | Bell Hop | Robert Elwyn |
 | Bill | FG Cleveland |
+| Bill | Francis Grover Cleveland |
 | Dr. Max Offner | André Salama |
 | Fitzsimmons | Robert J Mulligan |
 | Flynn | Tom Morrison |
 | Fred | Frank Collins |
+| Fred | Frank J Collins |
 | Hank | "i" Harry Clarke |
+| Hank | Harry Clarke |
 | Inspector Kelly | Frank Dae |
+| Jim | Philip Bourneuf |
 | Jim | Philip Bourneuf |
 | Lola | Mary Holsman |
 | Maria Sebalios | Vera Hurst |
@@ -346,6 +396,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -354,6 +408,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Leo Bulgakov |
 | director (staging) | Leo Bulgakov |
 
 ## Design
@@ -364,6 +419,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | B. Peters, Leslie J Spiller |
 | producer | Leslie J Spiller |
 
 ## Stage Crew
@@ -378,6 +434,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Martha Madison |
 | playwright | Martha Madison |
 
 ## Box Office
@@ -398,7 +455,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

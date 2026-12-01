@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-03-17"
   opening: "1987-03-26"
   closing: "1988-06-26"
 counts:
-  previews: null
+  previews: 11
   performances: 525
   intermissions: 0
 runtime_minutes: null
@@ -121,7 +121,71 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Billy Dee Williams"
+      person_id: "11500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lynne Thigpen"
+      person_id: "70520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabriel"
+      performer: "Frankie Faison"
+      person_id: "pbp-frankiefaison"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corey"
+      performer: "Courtney B Vance"
+      person_id: "19898"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Raynell"
+      performer: "Tatyana Ali"
+      person_id: "103121"
+      covers: null
+      start: null
+      end: null
+    - character: "Rose"
+      performer: "Ethel Ayler"
+      person_id: "31933"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabriel; Jim Bono"
+      performer: "Mike Hodge"
+      person_id: "79600"
+      covers: null
+      start: null
+      end: null
+    - character: "Troy Maxson"
+      performer: "Gilbert Lewis"
+      person_id: "40488"
+      covers: null
+      start: null
+      end: null
+    - character: "Corey"
+      performer: "Byron Keith Minns"
+      person_id: "13640"
+      covers: null
+      start: null
+      end: null
+    - character: "Lyons"
+      performer: "Vince Williams"
+      person_id: "107387"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -129,6 +193,18 @@ people:
       role: "director"
       name: "Lloyd Richards"
       person_id: "68260"
+    - department: "direction"
+      role: "Director"
+      name: "Lloyd Richards"
+      person_id: "68260"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Lloyd Richards"
+      person_id: "68260"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Benjamin Mordecai"
+      person_id: "9428"
     - department: "design"
       role: "costume designer"
       name: "Candice Donnelly"
@@ -141,6 +217,18 @@ people:
       role: "scenic designer"
       name: "James D Sandefur"
       person_id: "51384"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James D Sandefur"
+      person_id: "51384"
+    - department: "design"
+      role: "Costume Design"
+      name: "Candice Donnelly"
+      person_id: "14129"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Danianne Mizzy"
+      person_id: "20850"
   producers:
     - role: "producer"
       name: "Carole Shorenstein Hays"
@@ -148,11 +236,20 @@ people:
     - role: "producer (in association with)"
       name: "Yale Repertory Theatre"
       person_id: "112215"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
   crew:
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
     - role: "stage manager"
+      name: "Terrence J Witter"
+      person_id: "103490"
+    - role: "Production Stage Manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Stage Manager"
       name: "Terrence J Witter"
       person_id: "103490"
   orchestra: []
@@ -610,11 +707,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -652,7 +746,8 @@ Fences is a 1985 play by the American playwright August Wilson. Set in the 1950s
 | Field | Value |
 | --- | --- |
 | Opened | 1987-03-26 |
-| Previewed from | — |
+| Previewed from | 1987-03-17 |
+| Previews | 11 |
 | Closed | 1988-06-26 |
 | Performances | 525 |
 | Intermissions | 0 |
@@ -668,10 +763,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Corey | Courtney B Vance |
 | Cory | Byron Keith Minns |
 | Cory | Courtney B Vance |
 | Gabriel | Frankie R Faison |
 | Gabriel | Mike Hodge |
+| Gabriel | Frankie Faison |
 | Jim Bono | Ray Aranha |
 | Lyons | Vince Williams |
 | Lyons | Charles Brown |
@@ -681,12 +778,25 @@ No pre-Broadway engagement recorded.
 | Rose | Mary Alice |
 | Troy Maxson | Gilbert Lewis |
 | Troy Maxson | James Earl Jones |
+| Unnamed role | Billy Dee Williams |
+| Unnamed role | Lynne Thigpen |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Corey | Byron Keith Minns | Understudy/Swing |
+| Gabriel; Jim Bono | Mike Hodge | Understudy/Swing |
+| Lyons | Vince Williams | Understudy/Swing |
+| Raynell | Tatyana Ali | Understudy/Swing |
+| Rose | Ethel Ayler | Understudy/Swing |
+| Troy Maxson | Gilbert Lewis | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -696,12 +806,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Lloyd Richards |
+| Director | Lloyd Richards |
+| Managing Director | Benjamin Mordecai |
 | director | Lloyd Richards |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Candice Donnelly |
+| Lighting Design | Danianne Mizzy |
+| Scenic Design | James D Sandefur |
 | costume designer | Candice Donnelly |
 | lighting designer | Danianne Mizzy |
 | scenic designer | James D Sandefur |
@@ -710,6 +826,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Spier  BBDO |
+| Casting | Simon &amp; Kumin Casting, Inc. |
+| Company Manager | Lisa M Poyer |
+| General Manager | Robert Kamlot |
+| General Press Representative | Adrian Bryan Brown, Joshua Ellis, Reva Cooper |
+| Producer | Carole Shorenstein Hays |
 | advertising | Spier  BBDO |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Lisa M Poyer |
@@ -722,6 +844,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Martin Gold |
+| Stage Manager | Terrence J Witter |
 | production stage manager | Martin Gold |
 | stage manager | Terrence J Witter |
 
@@ -733,6 +857,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Yale Repertory Theatre |
+| Production Photographer | Ron Scherl |
+| Technical Supervisor | Theatrical Services, Inc. |
+| World Premiere | Yale Repertory Theatre |
+| Writer | August Wilson |
 | playwright | August Wilson |
 | production photographer | Ron Scherl |
 | technical supervisor | Inc. Theatrical Services |
@@ -785,13 +914,9 @@ Seven years later, Troy has died. Cory comes home for a visit from the military 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

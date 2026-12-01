@@ -163,6 +163,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"In My Own Little Corner\" Performer; \"Something Good\" Performer"
+      performer: "Laura Benanti"
+      person_id: "64856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Manhattan\" Performer"
+      performer: "Jessica Bogart"
+      person_id: "pbp-jessicabogart"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Wonderful Guy\" Performer; \"It Might as Well Be Spring\" Performer"
+      performer: "Barbara Cook"
+      person_id: "8186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Strangers\" Performer; \"This Nearly Was Mine\" Performer"
+      performer: "John Cullum"
+      person_id: "57195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Younger Than Springtime\" Performer"
+      performer: "Howard McGillin"
+      person_id: "47485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"You'll Never Walk Alone/Climb Ev'ry Mountain\" Performer"
+      performer: "The OKLAHOMA! Chorale"
+      person_id: "103858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Host"
+      performer: "Ted Chapin"
+      person_id: "pbp-tedchapin"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,6 +220,14 @@ people:
       role: "musical director"
       name: "Kevin Stites"
       person_id: "63724"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kevin Stites"
+      person_id: "63724"
+    - department: "direction"
+      role: "Finale Staging"
+      name: "Rommy Sandhu"
+      person_id: "95588"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -181,6 +238,21 @@ people:
     - role: "executive producer"
       name: "Michael A Kerker"
       person_id: "78402"
+    - role: "Producer"
+      name: "American Society of Composers, Authors and Publishers"
+      person_id: "pbp-americansocietyofcomposersauthorsandpublishers"
+    - role: "Producer"
+      name: "The Rodgers &amp; Hammerstein Organization"
+      person_id: "pbp-therodgersamphammersteinorganization"
+    - role: "Coordinating Producer"
+      name: "Lauren Class Schneider"
+      person_id: "65063"
+    - role: "Executive Producer"
+      name: "Bert Fink"
+      person_id: "9850"
+    - role: "Executive Producer"
+      name: "Michael A Kerker"
+      person_id: "78402"
   crew:
     - role: "stage manager"
       name: "Beverly Jenkins"
@@ -188,6 +260,15 @@ people:
     - role: "production stage manager"
       name: "Mahlon Kruse"
       person_id: "71668"
+    - role: "Production Stage Manager"
+      name: "Mahlon Kruse"
+      person_id: "71668"
+    - role: "Stage Manager"
+      name: "Stephen R Gruse"
+      person_id: "101378"
+    - role: "Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
   orchestra: []
   replacements: []
 box_office:
@@ -270,6 +351,7 @@ Something Good – Negro Kiss, 1898 short film
 | --- | --- |
 | Opened | 2002-06-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2002-06-28 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -286,11 +368,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "A Wonderful Guy" Performer | Barbara Cook |
+| "A Wonderful Guy" Performer; "It Might as Well Be Spring" Performer | Barbara Cook |
 | "Bewitched, Bothered and Bewildered" Performer | Marin Mazzie |
+| "In My Own Little Corner" Performer; "Something Good" Performer | Laura Benanti |
 | "It Never Entered My Mind" Performer | Louise Pitre |
 | "Love, Look Away" Performer | Lea Salonga |
 | "Manhattan" Performer | Jessica Boevers |
 | "Manhattan" Performer | Justin Bohon |
+| "Manhattan" Performer | Jessica Bogart |
 | "Mountain Greenery" Performer | Billy Stritch |
 | "My Favorite Things" Performer | John Bucchino |
 | "Oh, Diogenes" Performer | Toni diBuono |
@@ -298,10 +383,14 @@ No pre-Broadway engagement recorded.
 | "Oh, Diogenes" Performer | Lauren Mitchell |
 | "Oh, What a Beautiful Mornin'" Performer | Patrick Wilson |
 | "Something Good" Performer | Laura Benanti |
+| "Strangers" Performer; "This Nearly Was Mine" Performer | John Cullum |
 | "The Gentleman Is a Dope" Performer | Mary Testa |
 | "This Nearly Was Mine" Performer | John Cullum |
 | "You'll Never Walk Alone / Climb Ev'ry Mountain" Performer | The OKLAHOMA! Chorale |
+| "You'll Never Walk Alone/Climb Ev'ry Mountain" Performer | The OKLAHOMA! Chorale |
+| "Younger Than Springtime" Performer | Howard McGillin |
 | Host | Theodore S Chapin |
+| Host | Ted Chapin |
 | Performer | Howard McGillin |
 | Remarks | Kate Levin |
 
@@ -311,15 +400,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Kevin Stites |
 | musical director | Kevin Stites |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Finale Staging | Rommy Sandhu |
 
 ## Design
 
@@ -329,6 +425,10 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Coordinating Producer | Lauren Class Schneider |
+| Executive Producer | Bert Fink, Michael A Kerker |
+| Press Representative | Aperture Public Relations |
+| Producer | American Society of Composers, Authors and Publishers, The Rodgers &amp; Hammerstein Organization |
 | coordinating producer | Lauren Class Schneider |
 | executive producer | Michael A Kerker |
 | press representative | Boneau  Bryan Brown |
@@ -338,6 +438,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mahlon Kruse |
+| Stage Manager | Beverly Jenkins, Stephen R Gruse |
 | production stage manager | Mahlon Kruse |
 | stage manager | Beverly Jenkins |
 
@@ -349,6 +451,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Bewitched, Bothered and Bewildered" Accompaniment | Stephen Flaherty |
+| "Oh, Diogones" Accompaniment | David Loud |
+| "The Gentleman is a Dope" Accompaniment | Billy Stritch |
+| Event Coordinator | D. Michael Dvorchak |
+| Featured Songs with Lyrics | Lorenz Hart, Oscar Hammerstein II, Richard Rodgers |
+| Music | Richard Rodgers |
+| Program Cover Portrait of Richard Rodgers | Kim Beaty |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

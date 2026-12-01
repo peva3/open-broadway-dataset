@@ -464,7 +464,54 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Minerva; Parthenis"
+      performer: "Doris Blake"
+      person_id: "24624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "White Wing; Dancer"
+      performer: "John Guelis"
+      person_id: "57602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady-in-Waiting; Ballet"
+      performer: "Jane Kiser"
+      person_id: "52645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Dancer"
+      performer: "Michael Mann"
+      person_id: "78934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ajax 1st"
+      performer: "Jesse White"
+      person_id: "55135"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Helen"
+      performer: "Lillian Anderson"
+      person_id: "67269"
+      covers: null
+      start: null
+      end: null
+    - character: "Paris"
+      performer: "Joseph Laderoute"
+      person_id: "59744"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -480,6 +527,10 @@ people:
       role: "composer"
       name: "Jacques Offenbach"
       person_id: "51033"
+    - department: "music"
+      role: "Choral Director"
+      name: "Irving Landau"
+      person_id: "48774"
     - department: "direction"
       role: "director"
       name: "Herbert Graf"
@@ -492,6 +543,18 @@ people:
       role: "director (dialogue director)"
       name: "Melville Cooper"
       person_id: "78150"
+    - department: "direction"
+      role: "Director"
+      name: "Herbert Graf"
+      person_id: "46610"
+    - department: "direction"
+      role: "Dialogue Director"
+      name: "Melville Cooper"
+      person_id: "78150"
+    - department: "direction"
+      role: "Choreography"
+      name: "Léonide Massine"
+      person_id: "70543"
     - department: "design"
       role: "costume designer"
       name: "Ladislas Czettel"
@@ -500,8 +563,26 @@ people:
       role: "lighting designer"
       name: "Robert Edmond Jones"
       person_id: "94044"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ladislas Czettel"
+      person_id: "64494"
   producers:
     - role: "producer"
+      name: "Yolanda Mero Irian"
+      person_id: "112290"
+    - role: "Producer"
+      name: "The New Opera Company"
+      person_id: "pbp-thenewoperacompany"
+    - role: "Producer"
       name: "Yolanda Mero Irian"
       person_id: "112290"
   crew: []
@@ -536,12 +617,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -569,6 +648,7 @@ sources:
 | --- | --- |
 | Opened | 1944-04-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-07-15 |
 | Performances | 97 |
 | Intermissions | 0 |
@@ -586,6 +666,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Achilles | Hugh Johnson |
 | Agamemnon | Gordon Dilworth |
+| Ajax 1st | Jesse White |
 | Ajax 1st | "ii" Jesse White |
 | Ajax 2nd | Alfred Porter |
 | Ballet | Sviatoslav Toumine |
@@ -637,26 +718,38 @@ No pre-Broadway engagement recorded.
 | Helen | Jarmila Novotna |
 | Helen | Lillian Anderson |
 | Juno | Rosalind Nadell |
+| Lady-in-Waiting; Ballet | Jane Kiser |
 | Leila | Phyllis Hill |
 | Menelaus | Ernest Truex |
 | Minerva | Doris Blake |
+| Minerva; Parthenis | Doris Blake |
 | Orestes | Donald Buka |
 | Paris | William Horne |
 | Paris | Joseph Laderoute |
 | Philocomus | George Rasely |
+| Policeman; Dancer | Michael Mann |
 | Venus | Peggy Corday |
 | White Wing | John Guelis |
+| White Wing; Dancer | John Guelis |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Helen | Lillian Anderson | Understudy/Swing |
+| Paris | Joseph Laderoute | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Irving Landau |
 | choral director | Irving Landau |
 | composer | Jacques Offenbach |
 | lyricist | Herbert Baker |
@@ -665,6 +758,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Léonide Massine |
+| Dialogue Director | Melville Cooper |
+| Director | Herbert Graf |
 | choreographer | Léonide Massine |
 | director | Herbert Graf |
 | director (dialogue director) | Melville Cooper |
@@ -673,6 +769,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ladislas Czettel |
+| Lighting Design | Robert Edmond Jones |
+| Scenic Design | Robert Edmond Jones |
 | costume designer | Ladislas Czettel |
 | lighting designer | Robert Edmond Jones |
 
@@ -680,6 +779,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The New Opera Company, Yolanda Mero Irian |
 | producer | Yolanda Mero Irian |
 
 ## Stage Crew
@@ -694,6 +794,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Herbert Baker |
+| Music | Jacques Offenbach |
+| New Book | Gottfried Reinhardt, John Meehan, Jr. |
+| New Musical Version | EW Korngold |
 | bookwriter | Gottfried Reinhardt |
 
 ## Box Office
@@ -715,7 +819,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -724,7 +827,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

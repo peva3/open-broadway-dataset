@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-01-26"
-  closing: null
+  closing: "1931-03-21"
 counts:
   previews: null
   performances: 64
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1931-01-26"
-      end: null
+      end: "1931-03-21"
       note: null
   pre_broadway:
     flagged: false
@@ -261,6 +261,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Old Man Peck"
+      performer: "Texas Cooper"
+      person_id: "103625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Farmer"
+      performer: "Al Bartolot"
+      person_id: "1538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Banjo Player; Farmer"
+      performer: "Everett Cheetham"
+      person_id: "33059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Farmer"
+      performer: "William T Hayes"
+      person_id: "111573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy"
+      performer: "Tex Ritter"
+      person_id: "103623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy"
+      performer: "Hank Worden"
+      person_id: "pbp-hankworden"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -269,14 +311,25 @@ people:
       role: "director"
       name: "Herbert J Biberman"
       person_id: "46633"
+    - department: "direction"
+      role: "Director"
+      name: "Herbert Biberman"
+      person_id: "46530"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -312,7 +365,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -353,12 +405,13 @@ The song appears in the 1931 stage play of the same name by Lynn Riggs, which is
 | --- | --- |
 | Opened | 1931-01-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-03-21 |
 | Performances | 64 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -372,13 +425,16 @@ No pre-Broadway engagement recorded.
 | Another Cowboy | Paul Ravell |
 | Aunt Eller Murphy | Helen Westley |
 | Banjo Player | Everett Cheetham |
+| Banjo Player; Farmer | Everett Cheetham |
 | Cowboy | Slim Cavanaugh |
+| Cowboy | Tex Ritter |
 | Cowboy | Woodward Ritter |
 | Cowboy | Chick Hannan |
 | Cowboy | Jack Miller |
 | Cowboy | John Hibbard |
 | Cowboy | Norton Worden |
 | Cowboy | Pete Schwartz |
+| Cowboy | Hank Worden |
 | Curly McClain | Franchot Tone |
 | Farmer | Tommy Pladget |
 | Farmer | Carl Beasley |
@@ -397,9 +453,12 @@ No pre-Broadway engagement recorded.
 | Jeeter Fry | Richard Hale |
 | Laurey Williams | June Walker |
 | Marthy | Jane Alden |
+| Old Farmer | William T Hayes |
 | Old Farmer | William T Hays |
 | Old Man Peck | Tex Cooper |
+| Old Man Peck | Texas Cooper |
 | Peddler | Lee Strasberg |
+| Young Farmer | Al Bartolot |
 | Young Farmer | A L Bartolot |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -407,6 +466,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -416,18 +479,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herbert Biberman |
 | director | Herbert J Biberman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -442,6 +508,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lynn Riggs |
 | bookwriter | Lynn Riggs |
 
 ## Box Office
@@ -462,7 +529,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

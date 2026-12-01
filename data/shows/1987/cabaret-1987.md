@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-10-07"
   opening: "1987-10-22"
   closing: "1988-06-04"
 counts:
-  previews: null
+  previews: 18
   performances: 261
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1987-10-22"
       end: "1988-06-04"
@@ -268,7 +268,181 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Master of Ceremonies"
+      performer: "Joel Grey"
+      person_id: "56581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Munger"
+      person_id: "76134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peg Murray"
+      person_id: "88454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; First Waiter"
+      performer: "Stan Chandler"
+      person_id: "100782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Kit Kat Girl"
+      performer: "Laurie Crochet"
+      person_id: "65178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; German Sailor; Kissing Couple (man)"
+      performer: "Mark Dovey"
+      person_id: "74618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Kit Kat Girl"
+      performer: "Noreen Evans"
+      person_id: "85256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Karen E Fraction"
+      person_id: "61775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of \"Two Ladies\"; Telephone Girl"
+      performer: "Ruth Gottschall"
+      person_id: "97182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Kit Kat Girl"
+      performer: "Caitlin Larsen"
+      person_id: "13977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Kissing Couple (woman); Kit Kat Girl; One of \"Two Ladies\""
+      performer: "Sharon Lawrence"
+      person_id: "99532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Victor"
+      performer: "Lars Rosager"
+      person_id: "64834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Kit Kat Girl"
+      performer: "Mary Rotella"
+      person_id: "76231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; German Sailor"
+      performer: "Gregory Schanuel"
+      person_id: "42008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby; Ensemble"
+      performer: "Michelan Sisti"
+      person_id: "79371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Max"
+      performer: "Jon Vandertholen"
+      person_id: "59070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Custom Official; Ensemble; Maitre D'"
+      performer: "David Vosburgh"
+      person_id: "22386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; German Sailor"
+      performer: "Jim Wolfe"
+      person_id: "55594"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Candy Cook"
+      person_id: "14143"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Aurelio Padron"
+      person_id: "7764"
+      covers: null
+      start: null
+      end: null
+    - character: "Fraulein Schneider"
+      performer: "Laurie Franks"
+      person_id: "65184"
+      covers: null
+      start: null
+      end: null
+    - character: "Fraulein Kost"
+      performer: "Caitlin Larsen"
+      person_id: "13977"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Bowles"
+      performer: "Mary Munger"
+      person_id: "76134"
+      covers: null
+      start: null
+      end: null
+    - character: "Master of Ceremonies"
+      performer: "Michelan Sisti"
+      person_id: "79371"
+      covers: null
+      start: null
+      end: null
+    - character: "Clifford Bradshaw; Ernst Ludwig"
+      performer: "Jon Vandertholen"
+      person_id: "59070"
+      covers: null
+      start: null
+      end: null
+    - character: "Herr Schultz"
+      performer: "David Vosburgh"
+      person_id: "22386"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -300,6 +474,26 @@ people:
       role: "dance music arranger"
       name: "Ronald Melrose"
       person_id: "95783"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald Chan"
+      person_id: "24201"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Fred Barton"
+      person_id: "pbp-fredbarton"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Donald Pippin"
+      person_id: "24351"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Bonnie Walker"
@@ -314,6 +508,14 @@ people:
       person_id: "95623"
     - department: "direction"
       role: "assistant director"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Ruth Mitchell"
       person_id: "97326"
     - department: "design"
@@ -344,6 +546,30 @@ people:
       role: "assistant lighting designer"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Chapman"
+      person_id: "21613"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Phyllis Della"
+      person_id: "90032"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "associate producer"
       name: "Alecia Parker"
@@ -354,6 +580,12 @@ people:
     - role: "producer (in association with)"
       name: "Phil Witt"
       person_id: "89639"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Associate Producer"
+      name: "Alecia Parker"
+      person_id: "2406"
   crew:
     - role: "assistant stage manager"
       name: "Bonnie Walker"
@@ -364,8 +596,137 @@ people:
     - role: "production stage manager"
       name: "Scott Farris"
       person_id: "98965"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Scott Faris"
+      person_id: "98964"
+    - role: "Stage Manager"
+      name: "Robert Kellogg"
+      person_id: "94342"
+    - role: "Production Stage Manager"
+      name: "Beverley Randolph"
+      person_id: "10917"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Fred Barton"
+      person_id: "pbp-fredbarton"
+      chair: null
+    - instrument: "Banjo and Guitar"
+      performer: "Vinnie Bell"
+      person_id: "pbp-vinniebell"
+      chair: null
+    - instrument: "Bass"
+      performer: "Raymond Kilday"
+      person_id: "91742"
+      chair: null
+    - instrument: "Cello"
+      performer: "Marisol Estada"
+      person_id: "pbp-marisolestada"
+      chair: null
+    - instrument: "Cello"
+      performer: "Ellen Hassmen"
+      person_id: "pbp-ellenhassmen"
+      chair: null
+    - instrument: "Drums"
+      performer: "John Gates"
+      person_id: "pbp-johngates"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Richard Price"
+      person_id: "pbp-richardprice"
+      chair: null
+    - instrument: "Member of the Girl Orchestra - Drums"
+      performer: "Barbara Merjan"
+      person_id: "8322"
+      chair: null
+    - instrument: "Member of the Girl Orchestra - Piano"
+      performer: "Eve Potfora"
+      person_id: "32778"
+      chair: null
+    - instrument: "Member of the Girl Orchestra - Tenor Saxophone"
+      performer: "Sheila Cooper"
+      person_id: "99621"
+      chair: null
+    - instrument: "Member of the Girl Orchestra - Trombone"
+      performer: "Panchali Null"
+      person_id: "86703"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Porter Poindexter"
+      person_id: "90350"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jim Miller"
+      person_id: "pbp-jimmiller"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "James Sedlar"
+      person_id: "52139"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "David Rogers"
+      person_id: "22205"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Spencer"
+      person_id: "93164"
+      chair: null
+    - instrument: "Viola"
+      performer: "Susan Follari"
+      person_id: "102086"
+      chair: null
+    - instrument: "Violin"
+      performer: "Alfonso Cavaliere"
+      person_id: "2838"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katherine Livolsi-Landau"
+      person_id: "pbp-katherinelivolsilandau"
+      chair: null
+    - instrument: "Violin"
+      performer: "Elene Dumitrescu"
+      person_id: "pbp-elenedumitrescu"
+      chair: null
+    - instrument: "Violin"
+      performer: "Max Tarr"
+      person_id: "77423"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Sampson Giat"
+      person_id: "pbp-sampsongiat"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Robert Keller"
+      person_id: "94340"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Al Bloch"
+      person_id: "pbp-albloch"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Ken Adams"
+      person_id: "pbp-kenadams"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Ken Berger"
+      person_id: "63137"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Clonts"
+      person_id: "pbp-johnclonts"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jan Mussetter"
+      person_id: "52421"
+      character: "Ensemble; Kit Kat Girl"
+    - role: "Replacement Performer"
+      name: "Sharon Lawrence"
+      person_id: "99532"
+      character: "Fraulein Kost"
+    - role: "Replacement Performer"
+      name: "Linda Goodrich"
+      person_id: "pbp-lindagoodrich"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1987-10-11"
@@ -629,12 +990,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -660,7 +1017,7 @@ sources:
 
 # Cabaret
 
-*Revival musical · opened 22 October 1987 at the Imperial Theatre (Broadway), New York*
+*Revival musical · opened 22 October 1987 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -673,12 +1030,13 @@ The original Broadway production opened on November 20, 1966, at the Broadhurst 
 | Field | Value |
 | --- | --- |
 | Opened | 1987-10-22 |
-| Previewed from | — |
+| Previewed from | 1987-10-07 |
+| Previews | 18 |
 | Closed | 1988-06-04 |
 | Performances | 261 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -689,7 +1047,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bobby; Ensemble | Michelan Sisti |
 | Clifford Bradshaw | Gregg Edelman |
+| Custom Official; Ensemble; Maitre D' | David Vosburgh |
 | Drums (Girl Orchestra) | Barbara Merjan |
 | Ensemble | Stan Chandler |
 | Ensemble | Steve Potfora |
@@ -697,6 +1057,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Caitlin Larsen |
 | Ensemble | Eve Potfora |
 | Ensemble | Jim Wolfe |
+| Ensemble | Karen E Fraction |
 | Ensemble | Karen Fraction |
 | Ensemble | Laurie Crochet |
 | Ensemble | Laurie Franks |
@@ -705,6 +1066,18 @@ No pre-Broadway engagement recorded.
 | Ensemble | Michelan Sisti |
 | Ensemble | Panchali Null |
 | Ensemble | Ruth Gottschall |
+| Ensemble; First Waiter | Stan Chandler |
+| Ensemble; German Sailor | Gregory Schanuel |
+| Ensemble; German Sailor | Jim Wolfe |
+| Ensemble; German Sailor; Kissing Couple (man) | Mark Dovey |
+| Ensemble; Kissing Couple (woman); Kit Kat Girl; One of "Two Ladies" | Sharon Lawrence |
+| Ensemble; Kit Kat Girl | Caitlin Larsen |
+| Ensemble; Kit Kat Girl | Laurie Crochet |
+| Ensemble; Kit Kat Girl | Mary Rotella |
+| Ensemble; Kit Kat Girl | Noreen Evans |
+| Ensemble; Max | Jon Vandertholen |
+| Ensemble; One of "Two Ladies"; Telephone Girl | Ruth Gottschall |
+| Ensemble; Victor | Lars Rosager |
 | Ernst Ludwig | David Staller |
 | Frau Wendel | Mara Landi |
 | Fraulein Kost | Nora Mae Lyng |
@@ -716,24 +1089,50 @@ No pre-Broadway engagement recorded.
 | Kissing Couple (man) | Mark Dovey |
 | Kit Kat Girl | Noreen Evans |
 | Maitre D' | David Vosburgh |
+| Master of Ceremonies | Joel Grey |
 | Max | Jon Vandertholen |
 | Performer | Candy Cook |
 | Performer | Aurelio Padron |
 | Sally Bowles | Alyson Reed |
 | Tenor Sax (Girl Orchestra) | Sheila Cooper |
 | The Emcee (Master of Ceremonies) | Joel Grey |
+| Unnamed role | Mary Munger |
+| Unnamed role | Peg Murray |
 | Victor | Lars Rosager |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Clifford Bradshaw; Ernst Ludwig | Jon Vandertholen | Understudy/Swing |
+| Fraulein Kost | Caitlin Larsen | Understudy/Swing |
+| Fraulein Schneider | Laurie Franks | Understudy/Swing |
+| Herr Schultz | David Vosburgh | Understudy/Swing |
+| Master of Ceremonies | Michelan Sisti | Understudy/Swing |
+| Sally Bowles | Mary Munger | Understudy/Swing |
+| Swing | Candy Cook | Understudy/Swing |
+| Swing | Aurelio Padron | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | John Clonts | Replacement Performer |
+| Ensemble; Kit Kat Girl | Jan Mussetter | Replacement Performer |
+| Fraulein Kost | Sharon Lawrence | Replacement Performer |
+| Swing | Linda Goodrich | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Michael Gibson |
+| Associate Conductor | Fred Barton |
+| Music Orchestrations | Don Walker |
+| Musical Director | Donald Chan |
+| Musical Supervisor | Donald Pippin |
 | composer | John Kander |
 | dance music arranger | Ronald Melrose |
 | lyricist | Fred Ebb |
@@ -746,6 +1145,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Ruth Mitchell |
+| Director | Harold Prince |
 | assistant director | Ruth Mitchell |
 | assistant to the choreographer | Bonnie Walker |
 | choreographer | Ron Field |
@@ -755,6 +1156,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Susan A White |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Phyllis Della |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | David Chapman |
+| Sound Design | Otts Munderloh |
 | assistant lighting designer | Susan A White |
 | costume designer | Patricia Zipprodt |
 | hair designer | Phyllis Della Illien |
@@ -767,6 +1174,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Company Manager | Robert Nolan |
+| Associate Producer | Alecia Parker |
+| Company Manager | Rob Wallner |
+| General Manager | Kevmar Productions, Inc. |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Producer | Barry &amp; Fran Weissler |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the general manager | Wendy Orshan |
 | associate company manager | Robert Nolan |
@@ -781,18 +1195,50 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Beverley Randolph, Scott Faris |
+| Stage Manager | Robert Kellogg |
 | assistant stage manager | Bonnie Walker |
 | production stage manager | Scott Farris |
 | stage manager | Robert Kellogg |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Banjo and Guitar | Vinnie Bell |
+| Bass | Raymond Kilday |
+| Cello | Ellen Hassmen, Marisol Estada |
+| Drums | John Gates |
+| French Horn | Richard Price |
+| Keyboards | Fred Barton |
+| Member of the Girl Orchestra - Drums | Barbara Merjan |
+| Member of the Girl Orchestra - Piano | Eve Potfora |
+| Member of the Girl Orchestra - Tenor Saxophone | Sheila Cooper |
+| Member of the Girl Orchestra - Trombone | Panchali Null |
+| Trombone | Jim Miller, Porter Poindexter |
+| Trumpet | David Rogers, James Sedlar |
+| Viola | Richard Spencer, Susan Follari |
+| Violin | Alfonso Cavaliere, Elene Dumitrescu, Katherine Livolsi-Landau, Max Tarr |
+| Woodwinds | Al Bloch, Ken Adams, Ken Berger, Robert Keller, Sampson Giat |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Based on Original Set Design | Boris Aronson |
+| Based on stories by | Christopher Isherwood |
+| Based on the play by | Christopher Isherwood, John Van+Druten |
+| Book | Joe Masteroff |
+| Concert Master | Elliot Rosoff |
+| Dance Arrangements | Ron Melrose |
+| Dance Captain | Bonnie Walker |
+| Dance and Cabaret Numbers Staged | Ron Field |
+| Lyrics | Fred Ebb |
+| Music | John Kander |
+| Musical Coordinator | John Monaco |
+| Original Dance Arrangements | David Baker |
+| Produced in Association with | Phil Witt |
+| Technical Supervisor | Theatrical Services, Inc. |
 | book revisions | Joe Masteroff |
 | bookwriter | Joe Masteroff |
 | musical coordinator | John Monaco |
@@ -846,13 +1292,8 @@ At Fräulein Schneider and Herr Schultz's engagement party, Cliff arrives and de
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

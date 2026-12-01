@@ -10,17 +10,17 @@ production_type: "revival"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2011-11-12"
   opening: "2011-12-11"
   closing: "2012-01-29"
 counts:
-  previews: null
+  previews: 29
   performances: 57
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "2011-12-11"
       end: "2012-01-29"
@@ -171,7 +171,170 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dr. Sharone Stein"
+      performer: "Kerry O'Malley"
+      person_id: "63566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warren Smith"
+      performer: "Drew Gehling"
+      person_id: "25819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Muriel Bunson"
+      performer: "Sarah Stiles"
+      person_id: "98812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anton; Dr. Leo Kravis; Maurice; Mr. Van Deusen; Gene Miller; Wesley Porter (1974)"
+      performer: "Paul O’Brien"
+      person_id: "87892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leora Kahn; Club Vedado Singer; Betsy Rappaport; Cynthia Roland; Radio Singer"
+      performer: "Heather Ayers"
+      person_id: "44846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vera; Mrs. Hatch; Mrs. Lloyd; Radio Singer"
+      performer: "Lori Wilner"
+      person_id: "68659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Preston; Announcer; Radio Singer; Stage Manager; Ensemble"
+      performer: "Benjamin Eakeley"
+      person_id: "9387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannah; Ensemble"
+      performer: "Alex Ellis"
+      person_id: "2480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kendal Hartse"
+      person_id: "63252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Grasan Kingsberry"
+      person_id: "41843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger; Sawyer; Radio Singer; Ensemble"
+      performer: "Tyler Maynard"
+      person_id: "106348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alan; Wesley Porter (1944); Ensemble"
+      performer: "Zachary Prince"
+      person_id: "112480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Paula"
+      performer: "Alysha Umphress"
+      person_id: "4149"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dr. Mark Bruckner"
+      performer: "Sean Allan Krill"
+      person_id: "99112"
+      covers: null
+      start: null
+      end: null
+    - character: "Anton/Leo/Gene/Wesley"
+      performer: "Philip Hoffman"
+      person_id: "89746"
+      covers: null
+      start: null
+      end: null
+    - character: "Melinda Wells"
+      performer: "Julie Reiber"
+      person_id: "61233"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Patrick O'Neill"
+      person_id: "87243"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Vera/Mrs. Hatch/et al.; Dr. Sharone Stein; Leora/Betsy/Cynthia/et al."
+      performer: "Christianne Tisdale"
+      person_id: "17846"
+      covers: null
+      start: null
+      end: null
+    - character: "David Gamble"
+      performer: "Tyler Maynard"
+      person_id: "106348"
+      covers: null
+      start: null
+      end: null
+    - character: "David Gamble; Warren Smith"
+      performer: "Zachary Prince"
+      person_id: "112480"
+      covers: null
+      start: null
+      end: null
+    - character: "Muriel Bunson"
+      performer: "Alex Ellis"
+      person_id: "2480"
+      covers: null
+      start: null
+      end: null
+    - character: "Muriel Bunson; Melinda Wells"
+      performer: "Alysha Umphress"
+      person_id: "4149"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Sharone Stein"
+      performer: "Heather Ayers"
+      person_id: "44846"
+      covers: null
+      start: null
+      end: null
+    - character: "Leora/Betsy/Cynthia/et al."
+      performer: "Kendal Hartse"
+      person_id: "63252"
+      covers: null
+      start: null
+      end: null
+    - character: "Warren Smith"
+      performer: "Benjamin Eakeley"
+      person_id: "9387"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -191,6 +354,26 @@ people:
       role: "composer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - department: "music"
+      role: "Music Director"
+      name: "Lawrence Yurman"
+      person_id: "65415"
+    - department: "music"
+      role: "Conductor"
+      name: "Lawrence Yurman"
+      person_id: "65415"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "David J. Hahn"
+      person_id: "pbp-davidjhahn"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Larry Blank"
+      person_id: "64649"
     - department: "direction"
       role: "associate director"
       name: "Austin Regan"
@@ -203,6 +386,26 @@ people:
       role: "director"
       name: "Michael Mayer"
       person_id: "78949"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "Choreographer"
+      name: "JoAnn M Hunter"
+      person_id: "55798"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Austin Regan"
+      person_id: "7799"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Scott Taylor"
+      person_id: "99071"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Patrick O'Neill"
+      person_id: "87243"
     - department: "design"
       role: "assistant scenic designer"
       name: "Brett J Banakis"
@@ -227,6 +430,70 @@ people:
       role: "hair designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Christine Jones"
+      person_id: "17932"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Wig & Hair Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Edward Coco"
+      person_id: "27773"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joel Silver"
+      person_id: "56617"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Brett J Banakis"
+      person_id: "12777"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Jonathan Collins"
+      person_id: "59113"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Michael Riha"
+      person_id: "pbp-michaelriha"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Paul Toben"
+      person_id: "88046"
   producers:
     - role: "producer"
       name: "Brannon Wiles"
@@ -234,8 +501,159 @@ people:
     - role: "associate producer"
       name: "Stageventures 2010 Limited Partnership"
       person_id: "100778"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Tom Hulce"
+      person_id: "105451"
+    - role: "Producer"
+      name: "Ira Pittelman"
+      person_id: "48369"
+    - role: "Producer"
+      name: "Liza Lerner"
+      person_id: "pbp-lizalerner"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Joseph Smith"
+      person_id: "60030"
+    - role: "Producer"
+      name: "Michael McCabe"
+      person_id: "78954"
+    - role: "Producer"
+      name: "Bernard Abrams"
+      person_id: "pbp-bernardabrams"
+    - role: "Producer"
+      name: "Michael Speyer"
+      person_id: "79193"
+    - role: "Producer"
+      name: "Takonkiet Viravan"
+      person_id: "102949"
+    - role: "Producer"
+      name: "Michael Watt"
+      person_id: "79281"
+    - role: "Producer"
+      name: "Jacki Barlia Florin"
+      person_id: "50779"
+    - role: "Producer"
+      name: "Adam Blanshay"
+      person_id: "pbp-adamblanshay"
+    - role: "Producer"
+      name: "Paul Chau"
+      person_id: "pbp-paulchau"
+    - role: "Producer"
+      name: "Richard Speciale"
+      person_id: "pbp-richardspeciale"
+    - role: "Producer"
+      name: "Margot Astrachan"
+      person_id: "pbp-margotastrachan"
+    - role: "Producer"
+      name: "Alexandra Jupin"
+      person_id: "pbp-alexandrajupin"
+    - role: "Producer"
+      name: "Paul Boskind"
+      person_id: "pbp-paulboskind"
+    - role: "Producer"
+      name: "Martian Entertainment"
+      person_id: "pbp-martianentertainment"
+    - role: "Producer"
+      name: "Brannon Wiles"
+      person_id: "12689"
+    - role: "Producer"
+      name: "Carlos Arana"
+      person_id: "pbp-carlosarana"
+    - role: "Producer"
+      name: "Christopher Maring"
+      person_id: "pbp-christophermaring"
+    - role: "Associate Producer"
+      name: "Stage Ventures"
+      person_id: "pbp-stageventures"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Lisa Iacucci"
+      person_id: "67999"
+    - role: "Stage Manager"
+      name: "Rachel Wolff"
+      person_id: "90886"
+    - role: "Assistant Stage Manager"
+      name: "Steve Henry"
+      person_id: "pbp-stevehenry"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "David J. Hahn"
+      person_id: "pbp-davidjhahn"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Tom Murray"
+      person_id: "105529"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Don McGeen"
+      person_id: "24038"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Gregory Gisbert"
+      person_id: "41971"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Kevin Bryan"
+      person_id: "63602"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dion Tucker"
+      person_id: "23629"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Joe Barati"
+      person_id: "56222"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Patrick Pridemore"
+      person_id: "87247"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jack Cavari"
+      person_id: "50133"
+      chair: null
+    - instrument: "Bass"
+      performer: "Neal Caine"
+      person_id: "84005"
+      chair: null
+    - instrument: "Drums"
+      performer: "Paul Pizzuti"
+      person_id: "87914"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Javier Diaz"
+      person_id: "53220"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Karl Mansfield"
+      person_id: "61917"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Karl Mansfield"
+      person_id: "61917"
+      chair: null
+    - instrument: "Harp"
+      performer: "Anna Reinersman"
+      person_id: "5679"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+    - instrument: "Violin"
+      performer: "Louise Owen"
+      person_id: "69572"
+      chair: null
+    - instrument: "Cello"
+      performer: "Amy Ralske"
+      person_id: "4419"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -340,13 +758,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -372,7 +785,7 @@ sources:
 
 # On A Clear Day You Can See Forever
 
-*Revival musical · opened 11 December 2011 at the St. James Theatre (Broadway), New York*
+*Revival musical · opened 11 December 2011 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -383,12 +796,13 @@ On a Clear Day You Can See Forever is a musical with music by Burton Lane and a 
 | Field | Value |
 | --- | --- |
 | Opened | 2011-12-11 |
-| Previewed from | — |
+| Previewed from | 2011-11-12 |
+| Previews | 29 |
 | Closed | 2012-01-29 |
 | Performances | 57 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -399,37 +813,72 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alan; Wesley Porter (1944); Ensemble | Zachary Prince |
+| Anton; Dr. Leo Kravis; Maurice; Mr. Van Deusen; Gene Miller; Wesley Porter (1974) | Paul O’Brien |
 | David Gamble | David Turner |
 | Dr. Mark Bruckner | Harry Connick Jr. |
 | Dr. Mark Bruckner | Sean Allan Krill |
+| Dr. Sharone Stein | Kerry O'Malley |
+| Ensemble | Grasan Kingsberry |
+| Ensemble | Kendal Hartse |
+| Ensemble; Paula | Alysha Umphress |
 | Hannah | Alex Ellis |
+| Hannah; Ensemble | Alex Ellis |
 | Leora Kahn | Heather Ayers |
+| Leora Kahn; Club Vedado Singer; Betsy Rappaport; Cynthia Roland; Radio Singer | Heather Ayers |
 | Maurice | Paul O'Brien |
 | Melinda Wells | Jessie Mueller |
 | Mrs. Loyd | Lori Wilner |
 | Muriel | Sarah Stiles |
+| Muriel Bunson | Sarah Stiles |
 | Paula | Alysha Umphress |
 | Performer | Christianne Tisdale |
 | Performer | Grasan Kingsberry |
 | Performer | Kendal Hartse |
 | Performer | Patrick O'Neill |
 | Performer | Philip Hoffman |
+| Preston; Announcer; Radio Singer; Stage Manager; Ensemble | Benjamin Eakeley |
+| Roger; Sawyer; Radio Singer; Ensemble | Tyler Maynard |
 | Sawyer | Tyler Maynard |
 | Sharone | Kerry O'Malley |
 | Stage Manager | Benjamin Eakeley |
+| Vera; Mrs. Hatch; Mrs. Lloyd; Radio Singer | Lori Wilner |
 | Warren | Drew Gehling |
+| Warren Smith | Drew Gehling |
 | Wesley Porter 1944 | Zachary Prince |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anton/Leo/Gene/Wesley | Philip Hoffman | Understudy/Swing |
+| David Gamble | Tyler Maynard | Understudy/Swing |
+| David Gamble; Warren Smith | Zachary Prince | Understudy/Swing |
+| Dr. Mark Bruckner | Sean Allan Krill | Understudy/Swing |
+| Dr. Sharone Stein | Heather Ayers | Understudy/Swing |
+| Leora/Betsy/Cynthia/et al. | Kendal Hartse | Understudy/Swing |
+| Melinda Wells | Julie Reiber | Understudy/Swing |
+| Muriel Bunson | Alex Ellis | Understudy/Swing |
+| Muriel Bunson; Melinda Wells | Alysha Umphress | Understudy/Swing |
+| Swing | Patrick O'Neill | Understudy/Swing |
+| Swing; Vera/Mrs. Hatch/et al.; Dr. Sharone Stein; Leora/Betsy/Cynthia/et al. | Christianne Tisdale | Understudy/Swing |
+| Warren Smith | Benjamin Eakeley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Larry Blank |
+| Associate Conductor | David J. Hahn |
+| Conductor | Lawrence Yurman |
+| Music Director | Lawrence Yurman |
+| Orchestrations | Doug Besterman |
 | composer | Richard Rodgers |
 | lyricist | Alan Jay Lerner |
 | musical director | Lawrence Yurman |
@@ -439,6 +888,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Patrick O'Neill |
+| Associate Choreographer | Scott Taylor |
+| Associate Director | Austin Regan |
+| Choreographer | JoAnn M Hunter |
+| Director | Michael Mayer |
 | associate director | Austin Regan |
 | choreographer | JoAnn M Hunter |
 | director | Michael Mayer |
@@ -447,6 +901,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | David Newell, Patrick Bevilacqua |
+| Assistant Lighting Designer | Paul Toben |
+| Assistant Set Designer | Brett J Banakis, Jonathan Collins, Michael Riha |
+| Associate Costume Designer | Ryan Park |
+| Associate Lighting Designer | Joel Silver |
+| Associate Set Designer | Edward Coco |
+| Associate Sound Designer | Keith Caggiano |
+| Costume Design | Catherine Zuber |
+| Lighting Design | Kevin Adams |
+| Make-Up Design | Ashley Ryan |
+| Scenic Design | Christine Jones |
+| Sound Design | Peter Hylenski |
+| Wig & Hair Design | Tom Watson |
 | assistant scenic designer | Brett J Banakis |
 | costume designer | Catherine Zuber |
 | hair designer | Tom Watson |
@@ -458,22 +925,65 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Franki De La Vega |
+| Associate Producer | Stage Ventures |
+| Casting | Jim Carnahan, Stephen Kopel |
+| Company Manager | James Lawson |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | The Hartman Group |
+| Marketing | Anne Rippey, Type A Marketing |
+| Press Representative | Leslie Papa, Michael Hartman, Whitney Holden Gore |
+| Producer | Adam Blanshay, Alexandra Jupin, Bernard Abrams, Brannon Wiles, Broadway+Across+America, Carlos Arana, Christopher Maring, Ira Pittelman, Jacki Barlia Florin, Joseph Smith, Liza Lerner, Margot Astrachan, Martian Entertainment, Michael McCabe, Michael Speyer, Michael Watt, Paul Boskind, Paul Chau, Richard Speciale, Takonkiet Viravan, Tom Hulce |
 | associate producer | Stageventures 2010 Limited Partnership |
 | press representative | The Hartman Group |
 | producer | Brannon Wiles |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Steve Henry |
+| Production Stage Manager | Lisa Iacucci |
+| Stage Manager | Rachel Wolff |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Neal Caine |
+| Cello | Amy Ralske |
+| Drums | Paul Pizzuti |
+| French Horn | Patrick Pridemore |
+| Guitar | Jack Cavari |
+| Harp | Anna Reinersman |
+| Keyboard Programmer | Karl Mansfield |
+| Keyboards | David J. Hahn, Karl Mansfield |
+| Percussion | Javier Diaz |
+| Trombone | Dion Tucker, Joe Barati |
+| Trumpet | Gregory Gisbert, Kevin Bryan |
+| Violin | Louise Owen, Sylvia D'Avanzo |
+| Woodwinds | Charles Pillow, Don McGeen, Tom Murray |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Dance Captain | Patrick O'Neill |
+| Developmental Lab Production | Vineyard Theatre |
+| Lyrics | Alan Jay Lerner |
+| Music | Burton Lane |
+| Music Coordinator | John Miller |
+| Music Preparation Services | Anixter Rice Music Services |
+| New Book | Peter Parnell |
+| Original Book | Alan Jay Lerner |
+| Original Presenter | New York Stage and Film Company, Powerhouse Theater |
+| Photographer | Paul Kolnik |
+| Properties Coordinator | Kathy FabianPropstar |
+| Re-Conception | Michael Mayer |
+| Technical Supervision | Hudson Theatrical Associates |
+| Technical Supervisor | Sam Ellis |
+| Vocal & Instrumental Music Arrangements | Lawrence Yurman |
 | bookwriter (new book) | Peter Parnell |
 
 ## Box Office
@@ -519,14 +1029,8 @@ Daisy goes to the airport, ready to return home. Her ESP powers warn her that th
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

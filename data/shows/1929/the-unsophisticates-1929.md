@@ -240,6 +240,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mistress Chilton"
+      performer: "Catherine Haydon"
+      person_id: "15381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Humility; Mistress Freeman"
+      performer: "Frances Hess"
+      person_id: "34668"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -248,8 +262,15 @@ people:
       role: "director (staging)"
       name: "Ralph Murphy"
       person_id: "91136"
+    - department: "direction"
+      role: "Staging"
+      name: "Ralph Murphy"
+      person_id: "91136"
   producers:
     - role: "producer"
+      name: "Harry Delf"
+      person_id: "43902"
+    - role: "Producer"
       name: "Harry Delf"
       person_id: "43902"
   crew: []
@@ -318,6 +339,7 @@ sources:
 | --- | --- |
 | Opened | 1929-12-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -344,12 +366,14 @@ No pre-Broadway engagement recorded.
 | Clark | Jerome Kennedy |
 | Faith | Marion Morse |
 | Hope | Margaret Mitchell |
+| Humility; Mistress Freeman | Frances Hess |
 | John Bradford | Vernon Rich |
 | John Bradford, Elder | John T Doyle |
 | Margaret | Mabel Marden |
 | Mary | Peggy Pitou |
 | Mistress Brewster | Molly Pearson |
 | Mistress Chilton | Catherine Hayden |
+| Mistress Chilton | Catherine Haydon |
 | Mistress Freeman | Frances Hess |
 | Mistress Jones | Florence Morse |
 | Mistress Smith | Enid Gray |
@@ -370,6 +394,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -378,6 +406,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ralph Murphy |
 | director (staging) | Ralph Murphy |
 
 ## Design
@@ -388,6 +417,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Harry Delf |
 | producer | Harry Delf |
 
 ## Stage Crew
@@ -402,6 +432,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harry Delf |
 | playwright | Harry Delf |
 
 ## Box Office

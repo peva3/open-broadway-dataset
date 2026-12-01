@@ -41,6 +41,9 @@ people:
     - role: "producer (in association with)"
       name: "S Hurok"
       person_id: "97617"
+    - role: "Producer"
+      name: "The New Opera Company"
+      person_id: "pbp-thenewoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -108,6 +111,7 @@ sources:
 | --- | --- |
 | Opened | 1941-11-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-12-14 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -127,6 +131,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -143,6 +151,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The New Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | S Hurok |
 
@@ -156,7 +165,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Produced in Association with | S Hurok |
 
 ## Box Office
 

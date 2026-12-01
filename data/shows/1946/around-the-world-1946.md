@@ -19,15 +19,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Adelphi Theatre"
+      city: "New York"
+      start: "1946-05-31"
+      end: "1946-08-03"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Adelphi Theatre"
-        city: "London"
-        start: "1946-05-31"
-        end: "1946-08-03"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -423,6 +423,258 @@ people:
       start: null
       end: null
       note: null
+    - character: "Assistant; Dancer; Dancing Fella; Fakir; Jim; Sinister Chinese"
+      performer: "Lucas Aco"
+      person_id: "69734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Father; London Bobbie; Sinister Chinese"
+      performer: "Nathan Baker"
+      person_id: "83909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Firemen; Mexican Dancer; Servingman"
+      performer: "Bruce Cartwright"
+      person_id: "13141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender; Monkey Man; Singer; Snake Charmer"
+      performer: "Eddy Di Genova"
+      person_id: "26844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bank Robber; Mr. Benajmin Cruett-Spew; Mr. Oka Saka; Second Arab Spy; Sol"
+      performer: "Brainerd Duffield"
+      person_id: "12629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant; Dancer; Lord Upditch; Other Medicine Man; Sam; Sinister Chinese; Station Attendant"
+      performer: "Billy Howell"
+      person_id: "11539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arab Spy; Avery Jevity; Medicine Man; Mother"
+      performer: "Stefan Schnabel"
+      person_id: "101018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maurice Goodpile; Mr. Ralph Runcible; Police Inspector"
+      performer: "Guy Spaull"
+      person_id: "42378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant; Dancer; Dancing Fella; London Bobbie"
+      performer: "Myron Speth"
+      person_id: "83165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick Fix"
+      performer: "Orson Welles"
+      person_id: "86176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hand Balancer"
+      performer: "Ishikawa"
+      person_id: "pbp-ishikawa"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meerahlah; Mexican Dancer"
+      performer: "Dorothy Bird"
+      person_id: "24881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aerialist; Dancer"
+      performer: "Mary Broussard"
+      person_id: "75631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Singer"
+      performer: "Jack Cassidy"
+      person_id: "50132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Lee Toy"
+      performer: "Jackie Cezanne"
+      person_id: "50789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "High Priest; Minister; Singer"
+      performer: "Arthur Cohen"
+      person_id: "6920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dragon; Singer"
+      performer: "Daniel De Paolo"
+      person_id: "20899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake; Sikh"
+      performer: "Spencer James"
+      person_id: "100681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Sinister Chinese"
+      performer: "Philip King"
+      person_id: "89760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Groom; Passepartout"
+      performer: "Larry Laurence"
+      person_id: "64739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aerialist; Dancer"
+      performer: "Patricia Leith"
+      person_id: "87034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jail Guard; Kimona Man; Singer"
+      performer: "Allan Lowell"
+      person_id: "3692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contortionist"
+      performer: "Miss Lu"
+      person_id: "pbp-misslu"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Servingman; Assistant; Dancer"
+      performer: "Gregory McDougall"
+      person_id: "41990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roustabout; Singer"
+      performer: "Tony Montell"
+      person_id: "105938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aerialist; Dancer"
+      performer: "Virginia Morris"
+      person_id: "107975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Daughter of Joy"
+      performer: "Lee Morrison"
+      person_id: "65684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Daughter of Joy"
+      performer: "Nancy Newton"
+      person_id: "83552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Bernard Pisarski"
+      person_id: "9665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "London Bobbie; Roustabout; Singer"
+      performer: "Jack Pitchon"
+      person_id: "50563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady; Singer"
+      performer: "Genevieve Sauris"
+      person_id: "38128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "British Consul; Sir Charles Mandiboy"
+      performer: "Bernard Savage"
+      person_id: "9684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Snake Charmer"
+      performer: "Victor Savidge"
+      person_id: "107231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant; Singer; Snake Charmer"
+      performer: "Stanley Turner"
+      person_id: "100969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aerialist; Dancer"
+      performer: "Lee Vincent"
+      person_id: "65757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Firemen; London Bobbie"
+      performer: "Gordon West"
+      person_id: "41369"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -443,6 +695,18 @@ people:
       role: "orchestrator"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harry S Levant"
+      person_id: "44364"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
     - department: "direction"
       role: "choreographer"
       name: "Nelson Barclift"
@@ -451,6 +715,14 @@ people:
       role: "director (staging)"
       name: "Orson Welles"
       person_id: "86176"
+    - department: "direction"
+      role: "Staging"
+      name: "Orson Welles"
+      person_id: "86176"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Nelson Barclift"
+      person_id: "84386"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -459,8 +731,22 @@ people:
       role: "scenic designer"
       name: "Robert Davison"
       person_id: "93965"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Davison"
+      person_id: "93965"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
   producers:
     - role: "producer (original producer)"
+      name: "The Mercury Theatre"
+      person_id: "103840"
+    - role: "Producer"
+      name: "Orson Welles"
+      person_id: "86176"
+    - role: "Original Producer"
       name: "The Mercury Theatre"
       person_id: "103840"
   crew:
@@ -470,6 +756,18 @@ people:
     - role: "assistant stage manager"
       name: "James Wicker"
       person_id: "52299"
+    - role: "Stage Manager"
+      name: "Henri Caubisens"
+      person_id: "45897"
+    - role: "Assistant Stage Manager"
+      name: "James Wicker"
+      person_id: "52299"
+    - role: "Assistant Stage Manager"
+      name: "Spencer James"
+      person_id: "100681"
+    - role: "Assistant Stage Manager"
+      name: "Philip King"
+      person_id: "89760"
   orchestra: []
   replacements: []
 box_office:
@@ -501,19 +799,16 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -531,7 +826,7 @@ sources:
 
 # Around the World
 
-*Original musical · opened 31 May 1946 at the Adelphi Theatre, London*
+*Original musical · opened 31 May 1946 at the Adelphi Theatre, New York*
 
 ## Summary
 
@@ -544,20 +839,17 @@ As he did with his unsuccessful 1938 stage production of Too Much Johnson, Welle
 | --- | --- |
 | Opened | 1946-05-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-08-03 |
 | Performances | 75 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Adelphi Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Adelphi Theatre | London | 1946-05-31 | 1946-08-03 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -567,31 +859,64 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Aerialist | Mary Broussard |
 | Aerialist (Circus Artist) | Lee Vincent |
 | Aerialist (Circus Artist) | Patricia Leith |
+| Aerialist; Dancer | Virginia Morris |
+| Aerialist; Dancer | Lee Vincent |
+| Aerialist; Dancer | Mary Broussard |
+| Aerialist; Dancer | Patricia Leith |
 | Another Servingman | Gregory McDougall |
+| Another Servingman; Assistant; Dancer | Gregory McDougall |
+| Arab Spy; Avery Jevity; Medicine Man; Mother | Stefan Schnabel |
 | Assistant | Lucas Aco |
 | Assistant (Circus Artist) | Myron Speth |
+| Assistant; Dancer; Dancing Fella; Fakir; Jim; Sinister Chinese | Lucas Aco |
+| Assistant; Dancer; Dancing Fella; London Bobbie | Myron Speth |
+| Assistant; Dancer; Lord Upditch; Other Medicine Man; Sam; Sinister Chinese; Station Attendant | Billy Howell |
 | Attendant (Clown) | Stanley Turner |
+| Attendant; Singer; Snake Charmer | Stanley Turner |
 | Bank Robber | Brainerd Duffield |
+| Bank Robber; Mr. Benajmin Cruett-Spew; Mr. Oka Saka; Second Arab Spy; Sol | Brainerd Duffield |
+| Bartender; Monkey Man; Singer; Snake Charmer | Eddy Di Genova |
 | Bride | Cliff Chapman |
 | British Consul (in Suez) | Bernard Savage |
+| British Consul; Sir Charles Mandiboy | Bernard Savage |
+| Child | Bernard Pisarski |
 | Child (Clown) | Bernard Pisarski |
 | Contortionist | Lu |
+| Contortionist | Miss Lu |
 | Dancer | Virginia Sands |
 | Dancer | Billy Howell |
 | Dancer | Eleanore Gregory |
 | Dancer | Jackie Cezanne |
 | Dancer | Lee Morrison |
 | Dancer | Miriam Pandor |
+| Dancer; Daughter of Joy | Lee Morrison |
+| Dancer; Daughter of Joy | Nancy Newton |
+| Dancer; Father; London Bobbie; Sinister Chinese | Nathan Baker |
+| Dancer; Firemen; London Bobbie | Gordon West |
+| Dancer; Firemen; Mexican Dancer; Servingman | Bruce Cartwright |
+| Dancer; Lee Toy | Jackie Cezanne |
+| Dancer; Sinister Chinese | Philip King |
 | Daughter of Joy | Nancy Newton |
+| Dick Fix | Orson Welles |
 | Dick Fix (a Copper's Knark) | Orson Welles |
+| Dragon; Singer | Daniel De Paolo |
 | Fireman (Clown) | Gordon West |
 | Firemen | Bruce Cartwright |
 | Foot Jugglers | The Three Kanasawa |
 | Groom (Clown) | Larry Laurence |
+| Groom; Passepartout | Larry Laurence |
 | Hand Balancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Hand Balancer | Ishikawa |
+| High Priest; Minister; Singer | Arthur Cohen |
+| Jail Guard; Kimona Man; Singer | Allan Lowell |
+| Jake; Sikh | Spencer James |
 | Kimona Man | Allan Lowell |
+| Lady; Singer | Genevieve Sauris |
 | Lola | Victoria Cordova |
+| London Bobbie; Roustabout; Singer | Jack Pitchon |
+| Maurice Goodpile; Mr. Ralph Runcible; Police Inspector | Guy Spaull |
 | Medicine Man (of the Ojibiway) | Stefan Schnabel |
+| Meerahlah; Mexican Dancer | Dorothy Bird |
 | Mexican Dancer | Dorothy Bird |
 | Minister (Clown) | Arthur Cohen |
 | Molly Muggins | Julie Warren |
@@ -601,7 +926,9 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Other Medicine Man | George Spelvin |
 | Police Inspector | Guy Spaull |
 | Policeman | Jack Cassidy |
+| Policeman; Singer | Jack Cassidy |
 | Rolling Globe Lady | Adelaide Corsi |
+| Roustabout; Singer | Tony Montell |
 | Sikh | Spencer James |
 | Singer | Tony Montell |
 | Singer | Daniel De Paolo |
@@ -615,6 +942,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Singer | Marion Kohler |
 | Singer | Natalye Greene |
 | Singer | Rose Marie Patane |
+| Singer; Snake Charmer | Victor Savidge |
 | Sinister Chinese | Nathan Baker |
 | Sinister Chinese | Philip King |
 | Snake Charmer | Victor Savidge |
@@ -626,10 +954,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Harry S Levant |
+| Orchestrator | Robert Russell Bennett, Ted Royal |
 | composer | Cole Porter |
 | composer (incidental music) | Cole Porter |
 | musical director | Harry S Levant |
@@ -639,6 +973,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Nelson Barclift |
+| Staging | Orson Welles |
 | choreographer | Nelson Barclift |
 | director (staging) | Orson Welles |
 
@@ -646,6 +982,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Scenic Design | Robert Davison |
 | costume designer | Alvin Colt |
 | scenic designer | Robert Davison |
 
@@ -653,6 +991,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| General Manager | Hugo Schaaf |
+| Original Producer | The Mercury Theatre |
+| Press Representative | Frank Goodman |
+| Producer | Orson Welles |
 | advertising | Fred Golden |
 | general manager | Hugo Schaaf |
 | press representative | Frank Goodman |
@@ -662,6 +1005,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Wicker, Philip King, Spencer James |
+| Stage Manager | Henri Caubisens |
 | assistant stage manager | James Wicker |
 | general stage manager | Henri Caubisens |
 
@@ -673,6 +1018,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | Jules Verne |
+| Book Adaptation | Orson Welles |
+| Circus Trainer | Barbette |
+| Film Editor | Irving Lerner |
+| Incidental Score | Cole Porter |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
+| Vocal Coach | Lew Kesler |
 | assistant to mr. barclift | Dorothy Bird |
 | assistant to mr. colt | Frank Leath |
 | assistant to mr. davison | Peter Wolf |
@@ -699,16 +1052,14 @@ Phileas Fogg bets that he can circumnavigate the world in 80 days, and sets out 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

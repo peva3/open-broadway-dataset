@@ -93,6 +93,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Philip Coolidge"
+      person_id: "89693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hugh Marlowe"
+      person_id: "47704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Mulrooney"
+      performer: "Edward J McNamara"
+      person_id: "28006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William Mendrek"
+      person_id: "111171"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,12 +129,26 @@ people:
       role: "director"
       name: "Otto Preminger"
       person_id: "86374"
+    - department: "direction"
+      role: "Director"
+      name: "Otto Preminger"
+      person_id: "86374"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
+      name: "Richard Myers"
+      person_id: "92998"
+    - role: "Producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+    - role: "Producer"
       name: "Richard Myers"
       person_id: "92998"
   crew:
@@ -114,6 +156,12 @@ people:
       name: "Edwin Gordon"
       person_id: "28489"
     - role: "assistant stage manager"
+      name: "William Mendrek"
+      person_id: "111171"
+    - role: "Stage Manager"
+      name: "Edwin Gordon"
+      person_id: "28489"
+    - role: "Assistant Stage Manager"
       name: "William Mendrek"
       person_id: "111171"
   orchestra: []
@@ -186,6 +234,7 @@ Margin for Error is a two-act play written in 1939 by Clare Boothe Luce. It is a
 | --- | --- |
 | Opened | 1939-11-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-06-15 |
 | Performances | 264 |
 | Intermissions | 0 |
@@ -202,6 +251,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Baron Max von Alvenstor | Bramwell Fletcher |
+| Captain Mulrooney | Edward J McNamara |
 | Captain Mulrooney | Edward McNamara |
 | Dr. Jennings | Bert Lytell |
 | Frieda | Evelyn Wahl |
@@ -210,12 +260,19 @@ No pre-Broadway engagement recorded.
 | Otto B. Horst | Matt Briggs |
 | Sophie Baumer | Elspeth Eric |
 | Thomas S. Denny | Leif Erickson |
+| Unnamed role | William Mendrek |
+| Unnamed role | Hugh Marlowe |
+| Unnamed role | Philip Coolidge |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -225,18 +282,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Otto Preminger |
 | director | Otto Preminger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Frank Goodman |
+| Company Manager | Raymond Broeder |
+| Press Representative | Charles Washburn |
+| Producer | Richard Aldrich, Richard Myers |
 | associate press representative | Frank Goodman |
 | company manager | Raymond Broeder |
 | press representative | Charles Washburn |
@@ -246,6 +309,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Mendrek |
+| Stage Manager | Edwin Gordon |
 | assistant stage manager | William Mendrek |
 | stage manager | Edwin Gordon |
 
@@ -257,6 +322,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Clare Boothe Luce |
 | assistant to mr. oenslager | Isaac Benesch |
 | assistant to mr. preminger | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Select Operating Corporation |

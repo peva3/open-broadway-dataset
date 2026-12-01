@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-03-28"
   opening: "1972-03-30"
   closing: "1972-08-12"
 counts:
-  previews: null
+  previews: 3
   performances: 156
   intermissions: 1
 runtime_minutes: null
@@ -178,7 +178,50 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Prologus; Pseudolus"
+      performer: "Phil Silvers"
+      person_id: "89628"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Miles Gloriosus"
+      performer: "Chad Block"
+      person_id: "15763"
+      covers: null
+      start: null
+      end: null
+    - character: "Philia"
+      performer: "Barbara Brown"
+      person_id: "8154"
+      covers: null
+      start: null
+      end: null
+    - character: "Domina; Geminae; Gymnasia; Tintinabula; Vibrata"
+      performer: "Patti Karr"
+      person_id: "87352"
+      covers: null
+      start: null
+      end: null
+    - character: "Hysterium"
+      performer: "Joe Ross"
+      person_id: "56496"
+      covers: null
+      start: null
+      end: null
+    - character: "Protean"
+      performer: "Patrick Spohn"
+      person_id: "87260"
+      covers: null
+      start: null
+      end: null
+    - character: "Hero"
+      performer: "Bill Starr"
+      person_id: "11289"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -202,6 +245,18 @@ people:
       role: "composer"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Additional dance music"
+      name: "Richard De+Benidictis"
+      person_id: "92647"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Irwin Kostal"
+      person_id: "48834"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Sid Ramin"
+      person_id: "100038"
     - department: "direction"
       role: "director"
       name: "Burt Shevelove"
@@ -216,6 +271,18 @@ people:
       person_id: "72068"
     - department: "direction"
       role: "choreographer"
+      name: "Ralph Beaumont"
+      person_id: "90999"
+    - department: "direction"
+      role: "Director"
+      name: "Burt Shevelove"
+      person_id: "13562"
+    - department: "direction"
+      role: "Asst. to the Choreographer"
+      name: "Marc Wilder"
+      person_id: "72068"
+    - department: "direction"
+      role: "Choreographer"
       name: "Ralph Beaumont"
       person_id: "90999"
     - department: "design"
@@ -234,6 +301,22 @@ people:
       role: "costume designer"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Trittipo"
+      person_id: "52231"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Hair Design"
+      name: "Dorman Allison"
+      person_id: "24782"
   producers:
     - role: "producer"
       name: "Larry Blyden"
@@ -241,6 +324,12 @@ people:
     - role: "producer (in association with)"
       name: "Seymour Vall"
       person_id: "99394"
+    - role: "Producer"
+      name: "David Black"
+      person_id: "21551"
+    - role: "Producer"
+      name: "Larry Blyden"
+      person_id: "64651"
   crew:
     - role: "assistant stage manager"
       name: "Patrick Spohn"
@@ -248,8 +337,30 @@ people:
     - role: "stage manager"
       name: "Scott Jackson"
       person_id: "98998"
+    - role: "Stage Manager"
+      name: "Scott Jackson"
+      person_id: "98998"
+    - role: "Assistant Stage Manager"
+      name: "Patrick Spohn"
+      person_id: "87260"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Tom Poston"
+      person_id: "105568"
+      character: "Prologus; Pseudolus"
+    - role: "Replacement Performer"
+      name: "John Bentley"
+      person_id: "56893"
+      character: "Pseudolus; Prologus"
+    - role: "Replacement Performer"
+      name: "Jack Collins"
+      person_id: "50153"
+      character: "Senex"
+    - role: "Replacement Performer"
+      name: "Mort Marshall"
+      person_id: "81903"
+      character: "Senex"
 box_office:
   source: null
   first_week: null
@@ -324,11 +435,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -366,7 +474,8 @@ The musical's original 1962 Broadway run won several Tony Awards, including Best
 | Field | Value |
 | --- | --- |
 | Opened | 1972-03-30 |
-| Previewed from | — |
+| Previewed from | 1972-03-28 |
+| Previews | 3 |
 | Closed | 1972-08-12 |
 | Performances | 156 |
 | Intermissions | 1 |
@@ -395,6 +504,7 @@ No pre-Broadway engagement recorded.
 | Panacea | Gloria Mills |
 | Philia | Barbara Brown |
 | Philia | Pamela Hall |
+| Prologus; Pseudolus | Phil Silvers |
 | Protean | Bill Starr |
 | Protean | Chad Block |
 | Protean | Joe Ross |
@@ -408,12 +518,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Domina; Geminae; Gymnasia; Tintinabula; Vibrata | Patti Karr | Understudy/Swing |
+| Hero | Bill Starr | Understudy/Swing |
+| Hysterium | Joe Ross | Understudy/Swing |
+| Miles Gloriosus | Chad Block | Understudy/Swing |
+| Philia | Barbara Brown | Understudy/Swing |
+| Protean | Patrick Spohn | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Prologus; Pseudolus | Tom Poston | Replacement Performer |
+| Pseudolus; Prologus | John Bentley | Replacement Performer |
+| Senex | Jack Collins | Replacement Performer |
+| Senex | Mort Marshall | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional dance music | Richard De+Benidictis |
+| Music Orchestrations | Sid Ramin |
+| Orchestrator | Irwin Kostal |
 | composer | Stephen Sondheim |
 | dance music (additional) | Richard De+Benidictis |
 | dance music arranger | Hal Schaefer |
@@ -424,6 +553,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Asst. to the Choreographer | Marc Wilder |
+| Choreographer | Ralph Beaumont |
+| Director | Burt Shevelove |
 | assistant to the choreographer | Marc Wilder |
 | assistant to the director | Howard Krieger |
 | choreographer | Ralph Beaumont |
@@ -433,6 +565,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Hair Design | Dorman Allison |
+| Lighting Design | H R Poindexter |
+| Scenic Design | James Trittipo |
 | costume designer | Noel Taylor |
 | hair designer | Dorman Allison |
 | lighting designer | H R Poindexter |
@@ -442,6 +578,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant Press Representative | Harriett Trachtenberg, Maria Cristina Pucci |
+| General Manager | Emanuel Azenberg, Eugene V Wolsk |
+| General Press Representative | Betty Lee Hunt |
+| Lunt-Fontanne Theatre General Manager | Arthur Rubin |
+| Press Associate | Henry Luhrman |
+| Producer | David Black, Larry Blyden |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant press representative | Harriett Trachtenberg |
 | general manager | Eugene Wolsk |
@@ -454,6 +597,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Patrick Spohn |
+| Stage Manager | Scott Jackson |
 | assistant stage manager | Patrick Spohn |
 | stage manager | Scott Jackson |
 
@@ -465,6 +610,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant | Howard Krieger |
+| Based on the plays of | Plautus |
+| Book | Burt Shevelove |
+| Dance Arrangements | Hal Schaefer |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Musical and vocal direction | Milton Rosenstock |
+| Photographer | Steven Keull |
+| Produced in association with | Henry Honeckman, Seymour Vall |
+| Production Assistant | Richard Pardy |
+| Production Associate | Jose Véga |
+| Writer | Larry Gelbart |
 | bookwriter | Burt Shevelove |
 | production assistant | Richard Pardy |
 | production associate | Jose Véga |
@@ -501,14 +658,12 @@ Domina also returns from her trip early, suspicious that Senex is "up to …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

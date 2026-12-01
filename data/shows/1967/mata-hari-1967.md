@@ -201,6 +201,7 @@ The show's original production by David Merrick received a pre-Broadway tryout i
 | --- | --- |
 | Opened | 1967-11-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1967-12-09 |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -236,6 +237,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

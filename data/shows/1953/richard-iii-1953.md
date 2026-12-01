@@ -282,6 +282,335 @@ people:
       start: null
       end: null
       note: null
+    - character: "Richard, Duke of Gloucester, later Richard III"
+      performer: "José Ferrer"
+      person_id: "60417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George, Duke of Clarence"
+      performer: "Staats Cotsworth"
+      person_id: "100737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Anne (Daughter-in-law of Henry VI)"
+      performer: "Maureen Stapleton"
+      person_id: "77092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tressel; Citizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Tom Tryon"
+      person_id: "105652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Berkeley; CItizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Benedict MacQuarrie"
+      person_id: "9361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queen Elizabeth (Wife of Edward IV)"
+      performer: "Jessie Royce Landis"
+      person_id: "55297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl Rivers"
+      performer: "Philip Huston"
+      person_id: "89749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Grey; Citizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Bert Whitley"
+      person_id: "9935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Stanley"
+      performer: "John Straub"
+      person_id: "58619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marquis of Dorset"
+      performer: "Robert Lansing"
+      person_id: "94387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward IV"
+      performer: "Norman Roland"
+      person_id: "85482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dowager Duchess of York"
+      performer: "Margaret Wycherly"
+      person_id: "72729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard, Duke of York"
+      performer: "Charles Taylor"
+      person_id: "17042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop of Ely"
+      performer: "James Arenton"
+      person_id: "51162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Lovel"
+      performer: "Robinson Stone"
+      person_id: "95208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry, Earl of Richmond"
+      performer: "Douglass Watson"
+      person_id: "25774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir James Blunt; A Scrivener; Citizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Bill Butler"
+      person_id: "11062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir William Brandon; CItizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Vincent Donahue"
+      person_id: "107412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Oxford; Young Clarence; CItizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "John Glennon"
+      person_id: "57565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Priest; Citizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "G Wood"
+      person_id: "37394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Murderer; CItizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Martin Kingsley"
+      person_id: "75290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Murderer; Citizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Jack Bittner"
+      person_id: "50085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Citizen; Citizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Stanley Carlson"
+      person_id: "100851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Citizen; CItizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Jack Fletcher"
+      person_id: "50243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Citizen; Citizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Will Davis"
+      person_id: "109943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Bishop"
+      performer: "Wallace Widdecombe"
+      person_id: "108855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Messenger; Citizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Dehl Berti"
+      person_id: "22793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Page; Citizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Sandy Campbell"
+      person_id: "98533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Messenger"
+      performer: "Peter Harris"
+      person_id: "89211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Messenger"
+      performer: "Richard Cowdery"
+      person_id: "92625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Messenger"
+      performer: "Robert Ludlum"
+      person_id: "94458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Jack Betts"
+      person_id: "50080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Marc Breaux"
+      person_id: "71984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Peter Buchan"
+      person_id: "89049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "David Post"
+      person_id: "22151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Wyatt Cooper"
+      person_id: "112141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Garry Cowen"
+      person_id: "37649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "CItizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "John Devoe"
+      person_id: "pbp-johndevoe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "CItizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Walter Lawrence"
+      person_id: "109170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "CItizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Ray MacDonnel"
+      person_id: "pbp-raymacdonnel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "CItizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Philip Prindle"
+      person_id: "89819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "CItizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Ray Rizzo"
+      person_id: "91605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "CItizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Kenneth Sleeper"
+      person_id: "63451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Stanley Tannen"
+      person_id: "pbp-stanleytannen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Bruce Webster"
+      person_id: "13263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "David Wright"
+      person_id: "22437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizens, Soldiers, Monks, Priests, Nobles, etc."
+      performer: "Stefan Olsen"
+      person_id: "pbp-stefanolsen"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -290,8 +619,16 @@ people:
       role: "conductor"
       name: "Alex North"
       person_id: "2530"
+    - department: "music"
+      role: "Conductor"
+      name: "Alex North"
+      person_id: "2530"
     - department: "direction"
       role: "director (staging)"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "direction"
+      role: "Staging"
       name: "Margaret Webster"
       person_id: "72713"
     - department: "design"
@@ -302,10 +639,17 @@ people:
       role: "production designer"
       name: "Richard Whorf"
       person_id: "93261"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew:
     - role: "production stage manager"
       name: "Buford Armitage"
@@ -313,6 +657,15 @@ people:
     - role: "stage manager"
       name: "Jess Kimmel"
       person_id: "55080"
+    - role: "Production Stage Manager"
+      name: "Buford Armitage"
+      person_id: "13456"
+    - role: "Stage Manager"
+      name: "Jess Kimmel"
+      person_id: "55080"
+    - role: "Stage Manager"
+      name: "Lucia Victor"
+      person_id: "69772"
   orchestra: []
   replacements: []
 box_office:
@@ -385,6 +738,7 @@ It is the second longest play in the Shakespearean canon by word count and the f
 | --- | --- |
 | Opened | 1953-12-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-12-20 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -400,17 +754,53 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Messenger; Citizens, Soldiers, Monks, Priests, Nobles, etc. | Dehl Berti |
+| A Page; Citizens, Soldiers, Monks, Priests, Nobles, etc. | Sandy Campbell |
+| A Priest; Citizens, Soldiers, Monks, Priests, Nobles, etc. | G Wood |
+| Another Bishop | Wallace Widdecombe |
+| Berkeley; CItizens, Soldiers, Monks, Priests, Nobles, etc. | Benedict MacQuarrie |
+| Bishop of Ely | James Arenton |
 | Child of Clarence | John Glennon |
+| CItizens, Soldiers, Monks, Priests, Nobles, etc. | Walter Lawrence |
+| Citizens, Soldiers, Monks, Priests, Nobles, etc. | Wyatt Cooper |
+| Citizens, Soldiers, Monks, Priests, Nobles, etc. | Bruce Webster |
+| Citizens, Soldiers, Monks, Priests, Nobles, etc. | David Post |
+| Citizens, Soldiers, Monks, Priests, Nobles, etc. | David Wright |
+| Citizens, Soldiers, Monks, Priests, Nobles, etc. | Garry Cowen |
+| Citizens, Soldiers, Monks, Priests, Nobles, etc. | Jack Betts |
+| CItizens, Soldiers, Monks, Priests, Nobles, etc. | Kenneth Sleeper |
+| Citizens, Soldiers, Monks, Priests, Nobles, etc. | Marc Breaux |
+| Citizens, Soldiers, Monks, Priests, Nobles, etc. | Peter Buchan |
+| CItizens, Soldiers, Monks, Priests, Nobles, etc. | Philip Prindle |
+| CItizens, Soldiers, Monks, Priests, Nobles, etc. | Ray Rizzo |
+| CItizens, Soldiers, Monks, Priests, Nobles, etc. | John Devoe |
+| CItizens, Soldiers, Monks, Priests, Nobles, etc. | Ray MacDonnel |
+| Citizens, Soldiers, Monks, Priests, Nobles, etc. | Stanley Tannen |
+| Citizens, Soldiers, Monks, Priests, Nobles, etc. | Stefan Olsen |
+| Dowager Duchess of York | Margaret Wycherly |
 | Duke of Buckingham | Vincent Price |
 | Duke of Norfolk | Charles Summers |
 | Dutchess of York | Viola Roache |
+| Earl of Oxford; Young Clarence; CItizens, Soldiers, Monks, Priests, Nobles, etc. | John Glennon |
+| Earl Rivers | Philip Huston |
 | Edward (King Edward IV) | Norman Roland |
+| Edward IV | Norman Roland |
 | Edward, Prince of Wales | John Connoughton |
+| First Citizen; Citizens, Soldiers, Monks, Priests, Nobles, etc. | Stanley Carlson |
+| First Messenger | Peter Harris |
 | First Murderer | Martin Kingsley |
+| First Murderer; CItizens, Soldiers, Monks, Priests, Nobles, etc. | Martin Kingsley |
 | George (Duke of Clarence) | Staats Cotsworth |
+| George, Duke of Clarence | Staats Cotsworth |
+| Henry, Earl of Richmond | Douglass Watson |
 | Lady Anne | Maureen Stapleton |
+| Lady Anne (Daughter-in-law of Henry VI) | Maureen Stapleton |
+| Lord Grey; Citizens, Soldiers, Monks, Priests, Nobles, etc. | Bert Whitley |
 | Lord Hastings | William Post |
+| Lord Lovel | Robinson Stone |
 | Lord Rivers | Philip Huston |
+| Lord Stanley | John Straub |
+| Marquis of Dorset | Robert Lansing |
 | Performer | Stanley Carlson |
 | Performer | Tom Tryon |
 | Performer | Wallace Widdecombe |
@@ -427,15 +817,26 @@ No pre-Broadway engagement recorded.
 | Performer | Robinson Stone |
 | Performer | Sandy Campbell |
 | Queen Elizabeth | Jessie Royce Landis |
+| Queen Elizabeth (Wife of Edward IV) | Jessie Royce Landis |
 | Queen Margaret | Florence Reed |
 | Richard III | José Ferrer |
+| Richard, Duke of Gloucester, later Richard III | José Ferrer |
+| Richard, Duke of York | Charles Taylor |
 | Richard, Son of Edward IV | Charles Taylor |
+| Second Citizen; CItizens, Soldiers, Monks, Priests, Nobles, etc. | Jack Fletcher |
+| Second Messenger | Richard Cowdery |
 | Second Murderer | Jack Bittner |
+| Second Murderer; Citizens, Soldiers, Monks, Priests, Nobles, etc. | Jack Bittner |
+| Sir James Blunt; A Scrivener; Citizens, Soldiers, Monks, Priests, Nobles, etc. | Bill Butler |
 | Sir James Tyrell | Kendall Clark |
 | Sir Richard Ratcliff | Jay Barney |
 | Sir William Brackenbury | Paul Ballantyne |
+| Sir William Brandon; CItizens, Soldiers, Monks, Priests, Nobles, etc. | Vincent Donahue |
 | Sir William Catesby | Eugene Stuckmann |
 | The Lord Mayor of London | Leopold Badia |
+| Third Citizen; Citizens, Soldiers, Monks, Priests, Nobles, etc. | Will Davis |
+| Third Messenger | Robert Ludlum |
+| Tressel; Citizens, Soldiers, Monks, Priests, Nobles, etc. | Tom Tryon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -443,22 +844,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Alex North |
 | conductor | Alex North |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Margaret Webster |
 | director (staging) | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
 | costume designer | Emeline Roche |
 | production designer | Richard Whorf |
 
@@ -466,12 +874,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Gilman Haskell |
+| Press Representative | Reginald Denenholz |
+| Producer | New York City Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Buford Armitage |
+| Stage Manager | Jess Kimmel, Lucia Victor |
 | production stage manager | Buford Armitage |
 | stage manager | Jess Kimmel |
 
@@ -483,6 +896,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| In charge of the production | Jean Dalrymple |
+| Music | Alex North |
+| Production Design | Richard Whorf |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Alfredo Germont"
+      performer: "Pvt. Eugene Conley"
+      person_id: "pbp-pvteugeneconley"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -112,6 +119,14 @@ people:
       role: "conductor"
       name: "Paolo Giaquinto"
       person_id: "86717"
+    - department: "music"
+      role: "Conductor"
+      name: "Emerson Buckley"
+      person_id: "pbp-emersonbuckley"
+    - department: "music"
+      role: "Conductor"
+      name: "Paolo Giaquinto"
+      person_id: "86717"
     - department: "direction"
       role: "director"
       name: "G S Eyssell"
@@ -120,11 +135,22 @@ people:
       role: "director (staging)"
       name: "Mario Valle"
       person_id: "73940"
+    - department: "direction"
+      role: "Director"
+      name: "G S Eyssell"
+      person_id: "37370"
+    - department: "direction"
+      role: "Staging"
+      name: "Mario Valle"
+      person_id: "73940"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Fortune Gallo"
+      person_id: "34460"
+    - role: "Producer"
       name: "Fortune Gallo"
       person_id: "34460"
   crew: []
@@ -200,6 +226,7 @@ Piave and Verdi wanted to follow Dumas in giving the opera a contemporary settin
 | --- | --- |
 | Opened | 1944-04-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-05-06 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -217,6 +244,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alfredo Germont | Mario Palermo |
 | Alfredo Germont | Eugene Conley |
+| Alfredo Germont | Pvt. Eugene Conley |
 | Annina | Flora Shennan |
 | Baron Dauphol | Fausto Bozza |
 | Doctor Grenvil | Francis Scott |
@@ -232,10 +260,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Emerson Buckley, Paolo Giaquinto |
 | composer | Giuseppe Verdi |
 | conductor | Paolo Giaquinto |
 
@@ -243,6 +276,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | G S Eyssell |
+| Staging | Mario Valle |
 | director | G S Eyssell |
 | director (staging) | Mario Valle |
 
@@ -254,6 +289,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Fortune Gallo |
 | producer | Fortune Gallo |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -269,6 +305,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on <i>La Dame aux Camélias</i> | Alexandre Dumas |
+| Libretto | Francesco Maria Piave |
+| Music | Giuseppe Verdi |
 | librettist | Francesco Maria Piave |
 
 ## Box Office

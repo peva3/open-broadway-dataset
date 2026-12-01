@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-04-03"
   opening: "1995-04-27"
   closing: "1995-11-04"
 counts:
-  previews: null
+  previews: 28
   performances: 220
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Sandra Shipley"
+      person_id: "98513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dana Ivey"
+      person_id: "20792"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "George"
+      performer: "Lewis Arlt"
+      person_id: "66989"
+      covers: null
+      start: null
+      end: null
+    - character: "Yvonne"
+      performer: "Leslie C Hendrix"
+      person_id: "66663"
+      covers: null
+      start: null
+      end: null
+    - character: "Madeleine"
+      performer: "Carrie Preston"
+      person_id: "15135"
+      covers: null
+      start: null
+      end: null
+    - character: "Leonie"
+      performer: "Sandra Shipley"
+      person_id: "98513"
+      covers: null
+      start: null
+      end: null
+    - character: "Michael"
+      performer: "Jim Stanek"
+      person_id: "55562"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -108,8 +152,16 @@ people:
       role: "composer (incidental music)"
       name: "Jason Carr"
       person_id: "53111"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Jason Carr"
+      person_id: "53111"
     - department: "direction"
       role: "director"
+      name: "Sean Mathias"
+      person_id: "99150"
+    - department: "direction"
+      role: "Director"
       name: "Sean Mathias"
       person_id: "99150"
     - department: "design"
@@ -136,6 +188,34 @@ people:
       role: "scenic designer"
       name: "Stephen Brimson Lewis"
       person_id: "101212"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stephen Brimson Lewis"
+      person_id: "101212"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stephen Brimson Lewis"
+      person_id: "101212"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jonathan F Suffolk"
+      person_id: "59124"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Mark Nayden"
+      person_id: "74747"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Mike Baldassari"
+      person_id: "79566"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -143,6 +223,21 @@ people:
     - role: "producer"
       name: "Scott Rudin"
       person_id: "99051"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Capital Cities / ABC Inc."
+      person_id: "pbp-capitalcitiesabcinc"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Original Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
@@ -150,8 +245,18 @@ people:
     - role: "stage manager"
       name: "David J O'Brien"
       person_id: "21879"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
+      name: "David O'Brien"
+      person_id: "22110"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Patricia Jones"
+      person_id: "87018"
+      character: "Madeleine"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1995-04-09"
@@ -471,11 +576,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -505,7 +607,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1995-04-27 |
-| Previewed from | — |
+| Previewed from | 1995-04-03 |
+| Previews | 28 |
 | Closed | 1995-11-04 |
 | Performances | 220 |
 | Intermissions | 0 |
@@ -529,6 +632,8 @@ No pre-Broadway engagement recorded.
 | Madeleine | Cynthia Nixon |
 | Michael | Jim Stanek |
 | Michael | Jude Law |
+| Unnamed role | Dana Ivey |
+| Unnamed role | Sandra Shipley |
 | Yvonne | Kathleen Turner |
 | Yvonne | Leslie Hendrix |
 
@@ -536,24 +641,45 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| George | Lewis Arlt | Understudy/Swing |
+| Leonie | Sandra Shipley | Understudy/Swing |
+| Madeleine | Carrie Preston | Understudy/Swing |
+| Michael | Jim Stanek | Understudy/Swing |
+| Yvonne | Leslie C Hendrix | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Madeleine | Patricia Jones | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Jason Carr |
 | composer (incidental music) | Jason Carr |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Sean Mathias |
 | director | Sean Mathias |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Mitchell Bloom |
+| Associate Lighting Design | Mike Baldassari |
+| Associate Scenic Design | Mark Nayden |
+| Costume Design | Stephen Brimson Lewis |
+| Lighting Design | Mark Henderson |
+| Scenic Design | Stephen Brimson Lewis |
+| Sound Design | Jonathan F Suffolk |
 | associate costume designer | Mitchell Bloom |
 | associate lighting designer | Mike Baldassari |
 | associate scenic designer | Mark Nayden |
@@ -565,6 +691,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | LA Glassburn |
+| Casting | Johnson Liff Associates |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | Viator Associates |
+| Original Producer | National Theatre |
+| Producer | Capital Cities / ABC Inc., Roger Berlind, Scott Rudin, The Shubert Organization |
 | advertising | Inc. Serino Coyne |
 | casting | Johnson Liff Associates |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -576,6 +709,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | David O'Brien |
 | production stage manager | Arthur Gaffin |
 | stage manager | David J O'Brien |
 
@@ -587,6 +722,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Jeremy Sams |
+| Writer | Jean Cocteau |
 | playwright | Jean Cocteau |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -635,14 +772,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

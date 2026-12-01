@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-10-03"
-  closing: null
+  closing: "1928-01-07"
 counts:
   previews: null
   performances: 112
@@ -22,7 +22,7 @@ venues:
     - name: "Knickerbocker Theatre"
       city: "New York"
       start: "1927-10-03"
-      end: null
+      end: "1928-01-07"
       note: null
   pre_broadway:
     flagged: false
@@ -555,6 +555,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Goofy; Willie"
+      performer: "Will Ahern"
+      person_id: "109917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Policeman; Ensemble"
+      performer: "Emil Cote"
+      person_id: "30578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mamie; Ruby"
+      performer: "Ruby Keeler"
+      person_id: "96737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy Brewster"
+      performer: "Linda"
+      person_id: "pbp-linda"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carrie; Miss Brown"
+      performer: "Carolyn Nolte"
+      person_id: "15050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Governor; The Governor"
+      performer: "Harry Short"
+      person_id: "44397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly; Ensemble; Miss Smith"
+      performer: "Woodey Lee Wilson"
+      person_id: "112100"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -567,12 +616,24 @@ people:
       role: "composer"
       name: "James F Hanley"
       person_id: "51492"
+    - department: "music"
+      role: "Musical Director"
+      name: "Arthur Lange"
+      person_id: "7131"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Earl Lindsay"
       person_id: "26405"
     - department: "direction"
       role: "director (staging)"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Earl Lindsey"
+      person_id: "26406"
+    - department: "direction"
+      role: "Staging"
       name: "Edgar MacGregor"
       person_id: "26928"
     - department: "design"
@@ -583,8 +644,27 @@ people:
       role: "scenic designer"
       name: "Sheldon K Viele"
       person_id: "99682"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Sheldon K Viele"
+      person_id: "99682"
+    - department: "design"
+      role: "Costume Design"
+      name: "Maybelle Manning"
+      person_id: "pbp-maybellemanning"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Stevenson"
+      person_id: "94848"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Francillon, Inc."
+      person_id: "pbp-francilloninc"
   producers:
     - role: "producer"
+      name: "Charles Dillingham"
+      person_id: "16177"
+    - role: "Producer"
       name: "Charles Dillingham"
       person_id: "16177"
   crew: []
@@ -623,7 +703,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -653,12 +732,13 @@ sources:
 | --- | --- |
 | Opened | 1927-10-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-01-07 |
 | Performances | 112 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Knickerbocker Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -669,9 +749,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Policeman | Emil Cote |
+| A Policeman; Ensemble | Emil Cote |
 | Abe Cohen | Charles Dale |
 | August Brewster | Frank Kingdon |
 | Buckley | Sam Morton |
+| Carrie; Miss Brown | Carolyn Nolte |
+| Dolly; Ensemble; Miss Smith | Woodey Lee Wilson |
+| Dorothy Brewster | Linda |
 | Ensemble | Stanley McClelland |
 | Ensemble | Sybil Bursk |
 | Ensemble | Adeline Foley |
@@ -722,8 +806,10 @@ No pre-Broadway engagement recorded.
 | Fingers | George Byrne |
 | Gertie | Ray Dooley |
 | Gladys | Gladys Ahern |
+| Goofy; Willie | Will Ahern |
 | Hon. Percival Short | Carl Francis |
 | Izzy | Alex Calm |
+| Mamie; Ruby | Ruby Keeler |
 | Mickey O'Brien | Dick Keene |
 | Miss Brown | Carolyn Nolte |
 | Miss Smith | Woodey Lee Wilson |
@@ -741,6 +827,7 @@ No pre-Broadway engagement recorded.
 | Ruby | Ruby Keeler |
 | Sergeant Daley | Fiske O'Hara |
 | The Governor | Harry Short |
+| The Governor; The Governor | Harry Short |
 | Whitey | Charles Gale |
 | Willie | Will Ahern |
 
@@ -750,10 +837,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Arthur Lange |
 | composer | James F Hanley |
 | musical director | Arthur Lange |
 
@@ -761,6 +853,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Staging | Earl Lindsey |
+| Staging | Edgar MacGregor |
 | choreographer (musical staging) | Earl Lindsay |
 | director (staging) | Edgar MacGregor |
 
@@ -768,6 +862,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Maybelle Manning, Robert Stevenson |
+| Costume Designer | Francillon, Inc. |
+| Scenic Design | Sheldon K Viele |
 | costume designer | Robert Stevenson |
 | scenic designer | Sheldon K Viele |
 
@@ -775,6 +872,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Dillingham |
 | producer | Charles Dillingham |
 
 ## Stage Crew
@@ -787,7 +885,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Eddie Dowling, James Hanley |
+| Featuring Songs | C. B. Lawlor |
+| Featuring Songs With Lyrics | J. W. Blake |
+| Lyrics | Eddie Dowling, James Hanley |
+| Music | Eddie Dowling, James Hanley |
 
 ## Box Office
 
@@ -807,7 +911,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

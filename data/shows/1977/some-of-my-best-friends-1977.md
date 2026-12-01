@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-10-18"
   opening: "1977-10-25"
   closing: "1977-10-29"
 counts:
-  previews: null
+  previews: 8
   performances: 7
   intermissions: 0
 runtime_minutes: null
@@ -114,12 +114,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Andrew Mumford; Irving Buxbaum"
+      performer: "Lee Goodman"
+      person_id: "65616"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorothy Mumford"
+      performer: "Lynne Stuart"
+      person_id: "70518"
+      covers: null
+      start: null
+      end: null
+    - character: "Albert; Lawrence Mumford"
+      performer: "Rudolph Willrich"
+      person_id: "96811"
+      covers: null
+      start: null
+      end: null
+    - character: "Sari"
+      performer: "Laure Mattos"
+      person_id: "65045"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby"
+      performer: "Joseph Scalzo"
+      person_id: "59997"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Director"
       name: "Harold Prince"
       person_id: "43400"
     - department: "design"
@@ -134,6 +168,18 @@ people:
       role: "lighting designer"
       name: "Ken Billington"
       person_id: "63139"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Design"
+      name: "Franne Lee"
+      person_id: "36234"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
   producers:
     - role: "producer"
       name: "Arthur Whitelaw"
@@ -141,11 +187,32 @@ people:
     - role: "associate producer"
       name: "Donald Tick"
       person_id: "24389"
+    - role: "Producer"
+      name: "Arthur Whitelaw"
+      person_id: "7390"
+    - role: "Producer"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Producer"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Associate Producer"
+      name: "Donald Tick"
+      person_id: "24389"
+    - role: "Associate Producer"
+      name: "Martin Markinson"
+      person_id: "pbp-martinmarkinson"
   crew:
     - role: "production stage manager"
       name: "Ben Strobach"
       person_id: "9311"
     - role: "stage manager"
+      name: "Joseph Scalzo"
+      person_id: "59997"
+    - role: "Production Stage Manager"
+      name: "Ben Strobach"
+      person_id: "9311"
+    - role: "Stage Manager"
       name: "Joseph Scalzo"
       person_id: "59997"
   orchestra: []
@@ -179,12 +246,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -210,7 +274,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1977-10-25 |
-| Previewed from | — |
+| Previewed from | 1977-10-18 |
+| Previews | 8 |
 | Closed | 1977-10-29 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -243,7 +308,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albert; Lawrence Mumford | Rudolph Willrich | Understudy/Swing |
+| Andrew Mumford; Irving Buxbaum | Lee Goodman | Understudy/Swing |
+| Baby | Joseph Scalzo | Understudy/Swing |
+| Dorothy Mumford | Lynne Stuart | Understudy/Swing |
+| Sari | Laure Mattos | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -253,12 +328,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Prince |
 | director | Harold Prince |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Franne Lee |
+| Lighting Design | Ken Billington |
+| Scenic Design | Eugene Lee |
 | costume designer | Franne Lee |
 | lighting designer | Ken Billington |
 | scenic designer | Eugene Lee |
@@ -267,6 +346,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Associate Producer | Donald Tick, Martin Markinson |
+| Casting | Elizabeth R Woodman |
+| General Manager | Jay Kingwill |
+| General Press Representative | Max Eisen |
+| Press Representative | Barbara Glenn, Judy Jacksina |
+| Producer | Arthur Whitelaw, Jack Schlissel, Leonard Soloway |
 | advertising | Mike Mones |
 | associate producer | Donald Tick |
 | casting | Elizabeth R Woodman |
@@ -279,6 +365,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Strobach |
+| Stage Manager | Joseph Scalzo |
 | production stage manager | Ben Strobach |
 | stage manager | Joseph Scalzo |
 
@@ -290,6 +378,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Graphics | Saul Bass |
+| Writer | Stanley Hart |
 | assistant to mr. billington | Marcia Madeira |
 | assistant to mr. kingwill | Sandra Mandel |
 | assistant to mr. schlissel | Larry Goossen |
@@ -314,8 +404,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -323,7 +411,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

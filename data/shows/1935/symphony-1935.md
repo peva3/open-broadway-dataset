@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-04-25"
-  closing: null
+  closing: "1935-04-30"
 counts:
   previews: null
   performances: 3
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1935-04-25"
-      end: null
+      end: "1935-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -184,6 +184,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bartender; Priest; Tramp"
+      performer: "Seth Arnold"
+      person_id: "99330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur"
+      performer: "Frederick De Cordova"
+      person_id: "36901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constance; Girl"
+      performer: "Patricia Randolph"
+      person_id: "87095"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,12 +213,23 @@ people:
       role: "director (staging)"
       name: "Felix Weissberger"
       person_id: "33640"
+    - department: "direction"
+      role: "Staging"
+      name: "Felix Weissberger"
+      person_id: "33640"
     - department: "design"
       role: "scenic designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
   producers:
     - role: "producer"
+      name: "Michael Myerberg"
+      person_id: "79007"
+    - role: "Producer"
       name: "Michael Myerberg"
       person_id: "79007"
   crew: []
@@ -235,7 +267,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -262,7 +293,7 @@ sources:
 
 # Symphony
 
-*Original play · opened 25 April 1935 at the Cort Theatre (Broadway), New York*
+*Original play · opened 25 April 1935 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -274,12 +305,13 @@ A symphony is an extended musical composition in Western classical music, most o
 | --- | --- |
 | Opened | 1935-04-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-04-30 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -291,10 +323,13 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Arlova | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Arthur | Fred De Cordova |
+| Arthur | Frederick De Cordova |
 | Baranoff | Adia Kuznetzoff |
+| Bartender; Priest; Tramp | Seth Arnold |
 | Bob Bennett | Sherling Oliver |
 | Charles Crane | Oliver Barbour |
 | Constance | Patricia Randolph |
+| Constance; Girl | Patricia Randolph |
 | Diane | Ann Thomas |
 | Dick | Richard S Stark |
 | Dorothy | Adrienne Matzenauer |
@@ -318,6 +353,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -326,18 +365,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Felix Weissberger |
 | director (staging) | Felix Weissberger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Michael Myerberg |
 | producer | Michael Myerberg |
 
 ## Stage Crew
@@ -352,6 +394,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles March |
 | playwright | Charles March |
 
 ## Box Office
@@ -372,7 +415,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Adelphi Theatre"
+      city: "New York"
+      start: "1948-01-29"
+      end: "1948-07-10"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Adelphi Theatre"
-        city: "London"
-        start: "1948-01-29"
-        end: "1948-07-10"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -338,7 +338,141 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lily Malloy"
+      performer: "Nancy Walker"
+      person_id: "83611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betty Lou Barto"
+      person_id: "10706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suzy"
+      performer: "Sandra Deel"
+      person_id: "98474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Winkler"
+      performer: "Harold Lang"
+      person_id: "43345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bell Boy; Member of the Russo-American Ballet Company"
+      performer: "Dean Campbell"
+      person_id: "22558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Russo-American Ballet Company; Tanya's Partner"
+      performer: "Raul Celada"
+      person_id: "91446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Gleeb"
+      performer: "James C Lane"
+      person_id: "51284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Manager"
+      performer: "Dan W Sattler"
+      person_id: "20764"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ann Bruce"
+      performer: "Margaret Banks"
+      person_id: "72284"
+      covers: null
+      start: null
+      end: null
+    - character: "Wotan"
+      performer: "Forrest Bonshire"
+      person_id: "34431"
+      covers: null
+      start: null
+      end: null
+    - character: "Larry"
+      performer: "Dean Campbell"
+      person_id: "22558"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie Winkler"
+      performer: "Leonard Claret"
+      person_id: "66359"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily Malloy"
+      performer: "Sandra Deel"
+      person_id: "98474"
+      covers: null
+      start: null
+      end: null
+    - character: "Tanya Drinskaya"
+      performer: "Nina Frenkin"
+      person_id: "84928"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Gleeb"
+      performer: "Eddie Hodge"
+      person_id: "26752"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy"
+      performer: "Eric Kristen"
+      person_id: "31184"
+      covers: null
+      start: null
+      end: null
+    - character: "Dusty Lee"
+      performer: "Bettye McCormick"
+      person_id: "10883"
+      covers: null
+      start: null
+      end: null
+    - character: "Snow White"
+      performer: "Gloria Patrice"
+      person_id: "41124"
+      covers: null
+      start: null
+      end: null
+    - character: "Stage Manager"
+      performer: "Walter Rinner"
+      person_id: "109282"
+      covers: null
+      start: null
+      end: null
+    - character: "Vladimir Luboff"
+      performer: "Herbert Ross"
+      person_id: "46704"
+      covers: null
+      start: null
+      end: null
+    - character: "F. Plancek"
+      performer: "Marten Sameth"
+      person_id: "75037"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -358,6 +492,18 @@ people:
       role: "musical director"
       name: "Pembroke Davenport"
       person_id: "88741"
+    - department: "music"
+      role: "Musical Director"
+      name: "Pembroke Davenport"
+      person_id: "88741"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "choreographer"
       name: "Jerome Robbins"
@@ -366,6 +512,22 @@ people:
       role: "assistant to the choreographer"
       name: "June Graham"
       person_id: "61429"
+    - department: "direction"
+      role: "Director"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "costume designer"
       name: "John Pratt"
@@ -374,12 +536,29 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Pratt"
+      person_id: "58360"
+  producers:
+    - role: "Producer"
+      name: "George Abbott"
+      person_id: "38274"
   crew:
     - role: "production stage manager"
       name: "Robert Griffith"
       person_id: "94178"
     - role: "stage manager"
+      name: "Walter Stane"
+      person_id: "109318"
+    - role: "Production Stage Manager"
+      name: "Robert E Griffith"
+      person_id: "94023"
+    - role: "Stage Manager"
       name: "Walter Stane"
       person_id: "109318"
   orchestra: []
@@ -413,21 +592,16 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -440,7 +614,7 @@ sources:
 
 # Look Ma, I'm Dancin'!
 
-*Original musical · opened 29 January 1948 at the Adelphi Theatre, London*
+*Original musical · opened 29 January 1948 at the Adelphi Theatre, New York*
 
 ## Run
 
@@ -448,29 +622,29 @@ sources:
 | --- | --- |
 | Opened | 1948-01-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-07-10 |
 | Performances | 188 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Adelphi Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Adelphi Theatre | London | 1948-01-29 | 1948-07-10 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Ann Bruce | Janet Reed |
+| Bell Boy; Member of the Russo-American Ballet Company | Dean Campbell |
 | Dusty Lee | Alice Pearce |
+| Eddie Winkler | Harold Lang |
 | F. Plancek | Robert H Harris |
 | Larry | Loren Welch |
+| Lily Malloy | Nancy Walker |
 | Member of the Russo-American Ballet Company | Virginia Conwell |
 | Member of the Russo-American Ballet Company | Bettye McCormick |
 | Member of the Russo-American Ballet Company | Walter Rinner |
@@ -499,16 +673,21 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Member of the Russo-American Ballet Company | Priscilla Hathaway |
 | Member of the Russo-American Ballet Company | Richard D'Arcy |
 | Member of the Russo-American Ballet Company | Robert Tucker |
+| Member of the Russo-American Ballet Company; Tanya's Partner | Raul Celada |
 | Mr. Ferbish | Eddie Hodge |
+| Mr. Gleeb | James C Lane |
 | Mr. Gleeb | James Lane |
 | Performer | Harold Lang |
 | Performer | Nancy Walker |
 | Performer | Sandra Deel |
 | Snow White | Virginia Gorski |
 | Stage Manager | Dan Sattler |
+| Stage Manager | Dan W Sattler |
+| Suzy | Sandra Deel |
 | Tanya Drinskaya | Katharine Sergava |
 | Tanya's Partner | Raul Celada |
 | Tommy | Tommy Rall |
+| Unnamed role | Betty Lou Barto |
 | Vladimir Luboff | Alexander March |
 | Wotan | Don Liberto |
 
@@ -516,12 +695,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ann Bruce | Margaret Banks | Understudy/Swing |
+| Dusty Lee | Bettye McCormick | Understudy/Swing |
+| Eddie Winkler | Leonard Claret | Understudy/Swing |
+| F. Plancek | Marten Sameth | Understudy/Swing |
+| Larry | Dean Campbell | Understudy/Swing |
+| Lily Malloy | Sandra Deel | Understudy/Swing |
+| Mr. Gleeb | Eddie Hodge | Understudy/Swing |
+| Snow White | Gloria Patrice | Understudy/Swing |
+| Stage Manager | Walter Rinner | Understudy/Swing |
+| Tanya Drinskaya | Nina Frenkin | Understudy/Swing |
+| Tommy | Eric Kristen | Understudy/Swing |
+| Vladimir Luboff | Herbert Ross | Understudy/Swing |
+| Wotan | Forrest Bonshire | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Pembroke Davenport |
+| Orchestrations | Don Walker |
+| Vocal Arrangements | Hugh Martin |
 | lyricist | Hugh Martin |
 | musical director | Pembroke Davenport |
 | orchestrator | Don Walker |
@@ -531,6 +731,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Abbott, Jerome Robbins |
+| Director | George Abbott, Jerome Robbins |
 | assistant to the choreographer | June Graham |
 | choreographer | Jerome Robbins |
 
@@ -538,6 +740,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Pratt |
+| Scenic Design | Oliver Smith |
 | costume designer | John Pratt |
 | scenic designer | Oliver Smith |
 
@@ -545,6 +749,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Company Manager | Joseph Harris |
+| General Manager | Charles Harris |
+| Press Representative | Frank Goodman, Richard Maney |
+| Producer | George Abbott |
 | assistant company manager | Joseph Harris |
 | general manager | Charles Harris |
 | press representative | Richard Maney |
@@ -553,6 +761,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert E Griffith |
+| Stage Manager | Walter Stane |
 | production stage manager | Robert Griffith |
 | stage manager | Walter Stane |
 
@@ -564,6 +774,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballet arrangements | Trude Rittman |
+| Book | Jerome Lawrence, Robert E Lee |
+| Conception | Jerome Robbins |
+| Lyrics | Hugh Martin |
+| Music | Hugh Martin |
+| Music Contractor | Sol Gusikoff |
 | assistant to hugh martin | Bus Davis |
 | assistant to oliver smith | Peggy Clark |
 | music contractor | Sol Gusikoff |
@@ -587,17 +803,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -13,8 +13,8 @@ dates:
   opening: "2016-03-08"
   closing: "2016-05-08"
 counts:
-  previews: null
-  performances: 0
+  previews: 32
+  performances: 72
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -156,7 +156,77 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Will Swenson"
+      person_id: "110052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scott"
+      performer: "Max Mendoza Crumm"
+      person_id: "pbp-maxmendozacrumm"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben; Lisa"
+      performer: "Baylee Littrell"
+      person_id: "8703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Levora"
+      performer: "Lacretta Nicole"
+      person_id: "pbp-lacrettanicole"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Scott; Tony"
+      performer: "Paul Castree"
+      person_id: "87505"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Sister Mary Downy; Shirley; Jackie; Ben; Lisa"
+      performer: "Alyse Alan Louis"
+      person_id: "4145"
+      covers: null
+      start: null
+      end: null
+    - character: "Chad"
+      performer: "Travis Kent"
+      person_id: "106103"
+      covers: null
+      start: null
+      end: null
+    - character: "Ted; Maury"
+      performer: "Manoel Felciano"
+      person_id: "71887"
+      covers: null
+      start: null
+      end: null
+    - character: "Marianne"
+      performer: "Maggie McDowell"
+      person_id: "71642"
+      covers: null
+      start: null
+      end: null
+    - character: "Levora; Jackie"
+      performer: "Olivia Phillip"
+      person_id: "86021"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben; Lisa"
+      performer: "Catherine Ricafort"
+      person_id: "15446"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -168,6 +238,22 @@ people:
       role: "music director, conductor"
       name: "Steve Marzullo"
       person_id: "101550"
+    - department: "music"
+      role: "Conductor"
+      name: "Steve Marzullo"
+      person_id: "101550"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Larry Pressgrove"
+      person_id: "64775"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Joseph Joubert"
+      person_id: "59705"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Michael McElroy"
+      person_id: "78963"
     - department: "direction"
       role: "director"
       name: "Jack Plotnick"
@@ -176,6 +262,18 @@ people:
       role: "choreographer"
       name: "JoAnn M Hunter"
       person_id: "55798"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Plotnick"
+      person_id: "50564"
+    - department: "direction"
+      role: "Choreographer"
+      name: "JoAnn M Hunter"
+      person_id: "55798"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Joey Pizzi"
+      person_id: "56667"
     - department: "design"
       role: "lighting designer"
       name: "Jeff Croiter"
@@ -192,6 +290,62 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mark Menard"
+      person_id: "74729"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Anne Ford Coates"
+      person_id: "5818"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Starlet Jacobs"
+      person_id: "pbp-starletjacobs"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "David Kaley"
+      person_id: "21897"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ken Wills"
+      person_id: "pbp-kenwills"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jessica Paz"
+      person_id: "55191"
+    - department: "design"
+      role: "Associate Hair & Wig Design"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "David L. Arsenault"
+      person_id: "pbp-davidlarsenault"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Lisa Merik"
+      person_id: "pbp-lisamerik"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Kirk Fitzgerald"
+      person_id: "pbp-kirkfitzgerald"
   producers:
     - role: "producer"
       name: "James Wesley"
@@ -202,9 +356,119 @@ people:
     - role: "associate producer"
       name: "Sherry Wehner"
       person_id: "99838"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Robert Ahrens"
+      person_id: "93677"
+    - role: "Producer"
+      name: "Mickey Liddell/LD Entertainment"
+      person_id: "pbp-mickeyliddellldentertainment"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "James Wesley"
+      person_id: "52287"
+    - role: "Producer"
+      name: "Carl Daikeler"
+      person_id: "pbp-carldaikeler"
+    - role: "Producer"
+      name: "Burba Hayes"
+      person_id: "pbp-burbahayes"
+    - role: "Associate Producer"
+      name: "Katherine Ann McGregor"
+      person_id: "pbp-katherineannmcgregor"
+    - role: "Associate Producer"
+      name: "Mary J. Davis"
+      person_id: "pbp-maryjdavis"
+    - role: "Associate Producer"
+      name: "William Megevick/In Fine Company"
+      person_id: "pbp-williammegevickinfinecompany"
+    - role: "Associate Producer"
+      name: "Gary &amp; Jaime Rubenstein/Sherry Wehner"
+      person_id: "pbp-garyampjaimerubensteinsherrywehner"
+    - role: "Associate Producer"
+      name: "Adam S. Gordon"
+      person_id: "pbp-adamsgordon"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Paul J Smith"
+      person_id: "87714"
+    - role: "Stage Manager"
+      name: "Megan Schneid"
+      person_id: "77973"
+    - role: "Assistant Stage Manager"
+      name: "Samantha Preiss"
+      person_id: "pbp-samanthapreiss"
+  orchestra:
+    - instrument: "Keyboard 1"
+      performer: "Steve Marzullo"
+      person_id: "101550"
+      chair: null
+    - instrument: "Trombone, Bass Trombone"
+      performer: "Charles Gordon"
+      person_id: "16364"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Larry Pressgrove"
+      person_id: "64775"
+      chair: null
+    - instrument: "Tenor Sax, Clarinet, Flute"
+      performer: "Scott Kreitzer"
+      person_id: "99008"
+      chair: null
+    - instrument: "Trumpet, Flugelhorn"
+      performer: "Nicholas Marchione"
+      person_id: "84591"
+      chair: null
+    - instrument: "Drums"
+      performer: "Ray Marchica"
+      person_id: "91574"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Steve Bargonetti"
+      person_id: "101475"
+      chair: null
+    - instrument: "Bass"
+      performer: "Carl Carter"
+      person_id: "pbp-carlcarter"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Paul Castree"
+      person_id: "87505"
+      character: "Ensemble; Taxi Driver; Wealthy Man; Workman #2; Ted; Maury"
+    - role: "Replacement Performer"
+      name: "Casey Garvin"
+      person_id: "15236"
+      character: "Jake"
+    - role: "Replacement Performer"
+      name: "Alyse Alan Louis"
+      person_id: "4145"
+      character: "Levora"
+    - role: "Replacement Performer"
+      name: "Brandon Rubendall"
+      person_id: "12670"
+      character: "Swing; Tony"
+    - role: "Replacement Performer"
+      name: "Catherine Ricafort"
+      person_id: "15446"
+      character: "Traci"
+    - role: "Replacement Performer"
+      name: "Maggie McDowell"
+      person_id: "71642"
+      character: "Traci"
+    - role: "Replacement Performer"
+      name: "Olivia Phillip"
+      person_id: "86021"
+      character: "Wealthy Woman"
+    - role: "Replacement Performer"
+      name: "Travis Kent"
+      person_id: "106103"
+      character: "Workman #1; Chef"
+    - role: "Replacement Performer"
+      name: "Manoel Felciano"
+      person_id: "71887"
+      character: "Workman #2; Taxi Driver; Wealthy Man; Tony"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-02-14"
@@ -313,12 +577,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -358,8 +618,9 @@ The plot follows a group of New Yorkers that attend the opening of a floating ca
 | --- | --- |
 | Opened | 2016-03-08 |
 | Previewed from | 2016-02-09 |
+| Previews | 32 |
 | Closed | 2016-05-08 |
-| Performances | unknown |
+| Performances | 72 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Nederlander Theatre, New York |
@@ -374,6 +635,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ben/Lisa | Baylee Littrell |
+| Ben; Lisa | Baylee Littrell |
 | Chad | Adam Pascal |
 | Ensemble | Travis Kent |
 | Ensemble | Casey Garvin |
@@ -382,26 +644,55 @@ No pre-Broadway engagement recorded.
 | Ensemble | Manoel Felciano |
 | Ensemble | Olivia Phillip |
 | Jackie | Rachel York |
+| Levora | Lacretta Nicole |
 | Marianne | Kerry Butler |
 | Maury | Kevin Chamberlin |
 | Performer | Alyse Alan Louis |
 | Performer | Paul Castree |
 | Professor Ted Scheider | Seth Rudetsky |
 | Scott | Max Crumm |
+| Scott | Max Mendoza Crumm |
 | Shirley | Faith Prince |
 | Sister Mary Downy | Jennifer Simard |
 | Tony | Roger Bart |
+| Unnamed role | Will Swenson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben; Lisa | Catherine Ricafort | Understudy/Swing |
+| Chad | Travis Kent | Understudy/Swing |
+| Levora; Jackie | Olivia Phillip | Understudy/Swing |
+| Marianne | Maggie McDowell | Understudy/Swing |
+| Swing; Scott; Tony | Paul Castree | Understudy/Swing |
+| Swing; Sister Mary Downy; Shirley; Jackie; Ben; Lisa | Alyse Alan Louis | Understudy/Swing |
+| Ted; Maury | Manoel Felciano | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble; Taxi Driver; Wealthy Man; Workman #2; Ted; Maury | Paul Castree | Replacement Performer |
+| Jake | Casey Garvin | Replacement Performer |
+| Levora | Alyse Alan Louis | Replacement Performer |
+| Swing; Tony | Brandon Rubendall | Replacement Performer |
+| Traci | Catherine Ricafort | Replacement Performer |
+| Traci | Maggie McDowell | Replacement Performer |
+| Wealthy Woman | Olivia Phillip | Replacement Performer |
+| Workman #1; Chef | Travis Kent | Replacement Performer |
+| Workman #2; Taxi Driver; Wealthy Man; Tony | Manoel Felciano | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Larry Pressgrove |
+| Conductor | Steve Marzullo |
+| Orchestrations | Joseph Joubert |
+| Vocal Arrangements | Michael McElroy |
 | music director, conductor | Steve Marzullo |
 | orchestrator | Joseph Joubert |
 
@@ -409,6 +700,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Joey Pizzi |
+| Choreographer | JoAnn M Hunter |
+| Director | Jack Plotnick |
 | choreographer | JoAnn M Hunter |
 | director | Jack Plotnick |
 
@@ -416,6 +710,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Kirk Fitzgerald |
+| Assistant Scenic Designer | Lisa Merik |
+| Assistant Set Designer | David L. Arsenault |
+| Associate Costume Designer | David Kaley |
+| Associate Hair & Wig Design | Giovanna Calabretta |
+| Associate Lighting Designer | Ken Wills |
+| Associate Scenic Designer | Starlet Jacobs |
+| Associate Sound Designer | Jessica Paz |
+| Costume Design | William Ivey Long |
+| Lighting Design | Jeff Croiter |
+| Make-up Design | Anne Ford Coates |
+| Scenic Design | Tobin Ost |
+| Sound Design | Mark Menard |
+| Wig and Hair Design | Paul Huntley |
 | costume designer | William Ivey Long |
 | lighting designer | Jeff Croiter |
 | scenic designer | Tobin Ost |
@@ -425,22 +733,66 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Jasmin Jakobsen |
+| Associate Producer | Adam S. Gordon, Gary &amp; Jaime Rubenstein/Sherry Wehner, Katherine Ann McGregor, Mary J. Davis, William Megevick/In Fine Company |
+| Casting | Eric Woodall, Kaitlin Shaw, The TRC Company |
+| Company Manager | Jim Brady |
+| General Manager | Chris Aniello, Robert Ahrens |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Adriana Douzos, Colgan McNeil, Matt Polk |
+| Producer | Burba Hayes, Carl Daikeler, Hunter Arnold, James Wesley, Mickey Liddell/LD Entertainment, Robert Ahrens |
 | associate producer | Sherry Wehner |
 | producer | James Wesley |
 | producer, general manager | Robert Ahrens |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Samantha Preiss |
+| Production Stage Manager | Paul J Smith |
+| Stage Manager | Megan Schneid |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Carl Carter |
+| Drums | Ray Marchica |
+| Guitar | Steve Bargonetti |
+| Keyboard 1 | Steve Marzullo |
+| Keyboard 2 | Larry Pressgrove |
+| Tenor Sax, Clarinet, Flute | Scott Kreitzer |
+| Trombone, Bass Trombone | Charles Gordon |
+| Trumpet, Flugelhorn | Nicholas Marchione |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Material | Drew Geraci |
+| Book | Jack Plotnick, Seth Rudetsky |
+| Concept Created by | Drew Geraci, Seth Rudetsky |
+| Consultant | Manny Kladitis |
+| Dance Arrangements | David Dabbon |
+| Dance Captain | Casey Garvin |
+| Electronic Music Design | Andrew Barrett, Lionella Music LLC |
+| Fight Captain | Megan Schneid |
+| Fight Direction | Christian Kelly Sordelet, Rick Sordelet |
+| House Contractor | Charles Gordon |
+| Music Clearance Services | Janet Billig Rich |
+| Music Coordinator | Charles Gordon |
+| Music Copying | Emily Grishman Music Preparation |
+| Music Direction | Steve Marzullo |
+| Music Supervision | Seth Rudetsky |
+| Musical Arrangements and Scoring | Joseph Joubert |
+| Produced in association with | Sandi Moran, Stephen CuUnjieng |
+| Production Management | Brian Lynch |
+| Production Photography | Jeremy Daniel |
+| Production Video | David Kane Productions |
+| Social Media Manager | Marathon Digital |
+| Song Arrangements | Seth Rudetsky |
 | bookwriter | Jack Plotnik |
 | conceiver | Seth Rudetsky |
 | consultant | Manny Kladitis |
@@ -484,13 +836,8 @@ Disaster! takes place in 1979 Manhattan during opening night of the Barracuda, t
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

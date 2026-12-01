@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-09-29"
-  closing: null
+  closing: "1935-02-09"
 counts:
   previews: null
   performances: 155
@@ -22,7 +22,7 @@ venues:
     - name: "Music Box Theatre"
       city: "New York"
       start: "1934-09-29"
-      end: null
+      end: "1935-02-09"
       note: null
   pre_broadway:
     flagged: false
@@ -667,12 +667,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Buddy Murney"
+      performer: "Robert E Griffith"
+      person_id: "94023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Woman Lunching; Guest"
+      performer: "Otis Schaefer"
+      person_id: "86321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest; Woman Leaving the Trial"
+      performer: "Geraldine Wall"
+      person_id: "40018"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Staging"
       name: "George S Kaufman"
       person_id: "39348"
     - department: "design"
@@ -683,237 +708,38 @@ people:
       role: "costume designer"
       name: "John Hambleton"
       person_id: "57643"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Hambleton"
+      person_id: "57643"
   producers:
     - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+    - role: "Producer"
       name: "Sam H Harris"
       person_id: "98098"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2023-09-24"
-  last_week: "2024-07-07"
-  weeks: 42
-  total_gross: 71173377
-  total_attendance: 320712
-  total_performances: 312
-  average_ticket: 221.92
-  average_capacity_pct: 100.0
-  best_week: "2024-07-07"
-  best_week_gross: 2766127
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2023-09-24"
-      gross: 1304508
-      attendance: 5796
-      capacity_pct: 100.0
-      performances: 0
-    - week: "2023-10-01"
-      gross: 1471644
-      attendance: 6762
-      capacity_pct: 100.0
-      performances: 0
-    - week: "2023-10-08"
-      gross: 1244396
-      attendance: 6762
-      capacity_pct: 100.0
-      performances: 0
-    - week: "2023-10-15"
-      gross: 1706962
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2023-10-22"
-      gross: 1820753
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2023-10-29"
-      gross: 1840835
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2023-11-05"
-      gross: 1811423
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2023-11-12"
-      gross: 1865831
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2023-11-19"
-      gross: 1884080
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2023-11-26"
-      gross: 2046288
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2023-12-03"
-      gross: 1883934
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2023-12-10"
-      gross: 1923742
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2023-12-17"
-      gross: 1932241
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2023-12-24"
-      gross: 1865980
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2023-12-31"
-      gross: 1995358
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-01-07"
-      gross: 1785231
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-01-14"
-      gross: 1834867
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-01-21"
-      gross: 1688540
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-01-28"
-      gross: 1598882
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-02-04"
-      gross: 1517469
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-02-11"
-      gross: 1494372
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-02-18"
-      gross: 1613481
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-02-25"
-      gross: 1566346
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-03-03"
-      gross: 1478927
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-03-10"
-      gross: 1562436
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-03-17"
-      gross: 1623816
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-03-24"
-      gross: 1613573
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-03-31"
-      gross: 1527638
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-04-07"
-      gross: 1261918
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-04-14"
-      gross: 1465504
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-04-21"
-      gross: 1313359
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-04-28"
-      gross: 1464492
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-05-05"
-      gross: 1435572
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-05-12"
-      gross: 1518186
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-05-19"
-      gross: 1582919
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-05-26"
-      gross: 1612607
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-06-02"
-      gross: 1148603
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-06-09"
-      gross: 1762019
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-06-16"
-      gross: 1843457
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-06-23"
-      gross: 2173254
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-06-30"
-      gross: 2321807
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2024-07-07"
-      gross: 2766127
-      attendance: 7728
-      capacity_pct: 100.0
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Merrily We Roll Along (play)"
   url: "https://en.wikipedia.org/wiki/Merrily_We_Roll_Along_%28play%29"
@@ -930,12 +756,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -952,9 +779,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Merrily We Roll Along
@@ -972,12 +796,13 @@ The 1934 Broadway production received mostly good notices but was a financial fa
 | --- | --- |
 | Opened | 1934-09-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-02-09 |
 | Performances | 155 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -990,10 +815,12 @@ No pre-Broadway engagement recorded.
 | A Captain of Waiters | James Seeley |
 | A Man Lunching | John Cosby |
 | A Woman Lunching | Otis Schaefer |
+| A Woman Lunching; Guest | Otis Schaefer |
 | Albert Ogden | Grant Mills |
 | Althea Royce | Jessie Royce Landis |
 | Bell-Boy | Martha Brown |
 | Bell-Boy | Robert Stone |
+| Buddy Murney | Robert E Griffith |
 | Buddy Murney | Robert Griffith |
 | Butler | Edward Loud |
 | Chief Court Attendant | Leo Kennedy |
@@ -1042,6 +869,7 @@ No pre-Broadway engagement recorded.
 | George Niles | Harold Moffet |
 | Guest | Henry Ephron |
 | Guest | Irving Schneider |
+| Guest; Woman Leaving the Trial | Geraldine Wall |
 | Harry Nixon | Malcolm Duncan |
 | Headwaiter | George Jackson |
 | Helen | Adrienne Marden |
@@ -1085,6 +913,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -1093,12 +925,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Hambleton |
+| Scenic Design | Jo Mielziner |
 | costume designer | John Hambleton |
 | scenic designer | Jo Mielziner |
 
@@ -1106,6 +941,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Sam H Harris |
 | producer | Sam H Harris |
 
 ## Stage Crew
@@ -1120,24 +956,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George S Kaufman, Moss Hart |
 | playwright | George S Kaufman |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 42 |
-| First report | 2023-09-24 |
-| Last report | 2024-07-07 |
-| Total gross | $71,173,377 |
-| Paid attendance | 320,712 |
-| Reported performances | 312 |
-| Average ticket | $221.92 |
-| Average capacity | 100.0% |
-| Best week | 2024-07-07 · $2,766,127 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -1153,19 +977,18 @@ The play has three acts of three scenes each. Every scene is set earlier than th
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Merrily We Roll Along (play)](https://en.wikipedia.org/wiki/Merrily_We_Roll_Along_%28play%29) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

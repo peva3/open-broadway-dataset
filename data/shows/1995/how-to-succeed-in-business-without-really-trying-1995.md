@@ -10,7 +10,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-03-10"
   opening: "1995-03-23"
   closing: "1996-07-14"
 counts:
@@ -227,7 +227,241 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Martin Moran"
+      person_id: "75325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Stamos"
+      person_id: "58592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Bolton"
+      person_id: "56925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brooks Ashmanskas"
+      person_id: "13086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William Ryall"
+      person_id: "111426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sarah Jessica Parker"
+      person_id: "98746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jessica Stone"
+      person_id: "55205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Twimble; Wally Womper"
+      performer: "Gerry Vichi"
+      person_id: "40129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tina Fabrique"
+      person_id: "105125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adriane Lenox"
+      person_id: "1188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Office Boy; Ovington; TV Announcer"
+      performer: "Randl Ask"
+      person_id: "91316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Security Guard; Wicket"
+      performer: "Kevin Bogue"
+      person_id: "63595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Wickette"
+      performer: "Maria Calabrese"
+      person_id: "73060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Milt Gatch; Toynbee"
+      performer: "Tom Flynn"
+      person_id: "105392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Henchman; Wicket"
+      performer: "Jack Hayes"
+      person_id: "50321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Scrubwoman"
+      performer: "Rebecca Holt"
+      person_id: "91872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jenkins"
+      performer: "Jay Aubrey Jones"
+      person_id: "53236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Soloist; Ensemble; Wickette"
+      performer: "Nancy Lemenager"
+      person_id: "83527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Miss Krumholtz; Wickette"
+      performer: "Kristi Lynes"
+      person_id: "64148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Tackaberry"
+      performer: "Martin Moran"
+      person_id: "75325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Wickette"
+      performer: "Aiko Nakasone"
+      person_id: "1444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mr. Davis"
+      performer: "William Ryall"
+      person_id: "111426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Henchman; Wicket"
+      performer: "Jerome Vivona"
+      person_id: "54859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Scrubwoman; Wickette"
+      performer: "Carla Renata"
+      person_id: "pbp-carlarenata"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Jeffry Denman"
+      person_id: "54374"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Tom Flagg"
+      person_id: "105388"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Hedy La Rue"
+      performer: "Pamela Gold"
+      person_id: "86635"
+      covers: null
+      start: null
+      end: null
+    - character: "Bud Frump; J. Pierrepont Finch"
+      performer: "Randl Ask"
+      person_id: "91316"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert Bratt"
+      performer: "Tom Flynn"
+      person_id: "105392"
+      covers: null
+      start: null
+      end: null
+    - character: "Hedy La Rue"
+      performer: "Rebecca Holt"
+      person_id: "91872"
+      covers: null
+      start: null
+      end: null
+    - character: "Twimble; Wally Womper"
+      performer: "Jay Aubrey Jones"
+      person_id: "53236"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosemary Pilkington"
+      performer: "Kristi Lynes"
+      person_id: "64148"
+      covers: null
+      start: null
+      end: null
+    - character: "J. Pierrepont Finch"
+      performer: "Martin Moran"
+      person_id: "75325"
+      covers: null
+      start: null
+      end: null
+    - character: "J.B. Biggley"
+      performer: "William Ryall"
+      person_id: "111426"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Jones; Smitty"
+      performer: "Carla Renata"
+      person_id: "pbp-carlarenata"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -251,6 +485,38 @@ people:
       role: "musical director"
       name: "Ted Sperling"
       person_id: "103286"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Conductor"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Dave Siegel"
+      person_id: "21448"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Ted Sperling"
+      person_id: "103286"
     - department: "direction"
       role: "director"
       name: "Des McAnuff"
@@ -263,6 +529,18 @@ people:
       role: "choreographer"
       name: "Wayne Cilento"
       person_id: "109592"
+    - department: "direction"
+      role: "Director"
+      name: "Des McAnuff"
+      person_id: "23162"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Wayne Cilento"
+      person_id: "109592"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Lisa Leguillou"
+      person_id: "68013"
     - department: "design"
       role: "video designer"
       name: "Inc. Batwin & Robin Productions"
@@ -283,6 +561,26 @@ people:
       role: "costume designer"
       name: "Susan Hilferty"
       person_id: "102108"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Hair Design"
+      name: "David H Lawrence"
+      person_id: "21808"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -296,6 +594,30 @@ people:
     - role: "associate producer"
       name: "Whistlin' Dixie"
       person_id: "109784"
+    - role: "Executive Producer"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Producer"
+      name: "Kardana Productions"
+      person_id: "61744"
+    - role: "Producer, Kardana Productions"
+      name: "Kardana Productions"
+      person_id: "61744"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "The Nederlander Organization"
+      person_id: "103852"
+    - role: "Associate Producer"
+      name: "Whistlin' Dixie"
+      person_id: "109784"
+    - role: "Original Producer"
+      name: "LaJolla Playhouse"
+      person_id: "64469"
   crew:
     - role: "stage manager"
       name: "Diane DiVita"
@@ -303,6 +625,15 @@ people:
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "Production Stage Manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "Stage Manager"
+      name: "Diane DiVita"
+      person_id: "23367"
+    - role: "Assistant Stage Manager"
+      name: "Terrence J Witter"
+      person_id: "103490"
   orchestra:
     - instrument: "cello"
       performer: "Adam Grabois"
@@ -352,7 +683,159 @@ people:
       performer: "Todd Ellison"
       person_id: "105223"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Todd Ellison"
+      person_id: "105223"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Babich"
+      person_id: "56820"
+      chair: null
+    - instrument: "Cello"
+      performer: "Adam Grabois"
+      person_id: "779"
+      chair: null
+    - instrument: "Cello"
+      performer: "Susannah Chapman"
+      person_id: "102236"
+      chair: null
+    - instrument: "Drums"
+      performer: "Ray Marchica"
+      person_id: "91574"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Chris Komer"
+      person_id: "17728"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Scott Kuney"
+      person_id: "99009"
+      chair: null
+    - instrument: "Harp"
+      performer: "Grace Paradise"
+      person_id: "41657"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bill Hayes"
+      person_id: "11148"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Herb Besson"
+      person_id: "46481"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Larry Lunetta"
+      person_id: "64746"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Glenn Drewes"
+      person_id: "40962"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Byron Stripling"
+      person_id: "13658"
+      chair: null
+    - instrument: "Violin"
+      performer: "Robert Shaw"
+      person_id: "94803"
+      chair: null
+    - instrument: "Violin"
+      performer: "Nam Sook Lee"
+      person_id: "83337"
+      chair: null
+    - instrument: "Violin"
+      performer: "Michael Roth"
+      person_id: "79129"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Roger Rosenberg"
+      person_id: "95458"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Michael Migliore"
+      person_id: "pbp-michaelmigliore"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Ken Hitchcock"
+      person_id: "63166"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Chuck Wilson"
+      person_id: "18236"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jeffry Denman"
+      person_id: "54374"
+      character: "Bud Frump"
+    - role: "Replacement Performer"
+      name: "Susan Misner"
+      person_id: "102150"
+      character: "Dance Soloist"
+    - role: "Replacement Performer"
+      name: "Michelle O'Steen"
+      person_id: "79442"
+      character: "Dance Soloist; Ensemble; Wickette"
+    - role: "Replacement Performer"
+      name: "Stephen Reed"
+      person_id: "101385"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "JoAnn M Hunter"
+      person_id: "55798"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "John Bolton"
+      person_id: "56925"
+      character: "Ensemble; Office Boy; Ovington; TV Announcer; Bud Frump; J. Pierrepont Finch"
+    - role: "Replacement Performer"
+      name: "Gordon Greenberg"
+      person_id: "41284"
+      character: "Ensemble; Tackaberry"
+    - role: "Replacement Performer"
+      name: "Lisa Gajda"
+      person_id: "67984"
+      character: "Ensemble; Wickette"
+    - role: "Replacement Performer"
+      name: "Christopher Gattelli"
+      person_id: "18077"
+      character: "Henchman"
+    - role: "Replacement Performer"
+      name: "Tom Flagg"
+      person_id: "105388"
+      character: "Office Boy; Ovington; TV Announcer; Twimble; Wally Womper"
+    - role: "Replacement Performer"
+      name: "Tracy Nicole Chapman"
+      person_id: "106083"
+      character: "Scrubwoman; Miss Jones; Smitty"
+    - role: "Replacement Performer"
+      name: "Andrew Palermo"
+      person_id: "4773"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "John MacInnis"
+      person_id: "58035"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jerold Goldstein"
+      person_id: "54777"
+      character: "Swing; Bert Bratt; J.B. Biggley; Twimble; Wally Womper"
+    - role: "Replacement Performer"
+      name: "Susann Fletcher"
+      person_id: "102229"
+      character: "Swing; Rosemary Pilkington; Smitty"
+    - role: "Replacement Performer"
+      name: "Jennifer Prescott"
+      person_id: "54585"
+      character: "Swing; Rosemary Pilkington; Smitty"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1995-03-12"
@@ -796,11 +1279,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -840,7 +1321,8 @@ A 1995 revival was mounted at the same theatre as the original production (now n
 | Field | Value |
 | --- | --- |
 | Opened | 1995-03-23 |
-| Previewed from | — |
+| Previewed from | 1995-03-10 |
+| Previews | unknown |
 | Closed | 1996-07-14 |
 | Performances | 548 |
 | Intermissions | 1 |
@@ -859,6 +1341,7 @@ No pre-Broadway engagement recorded.
 | Bert Bratt | Jonathan Freeman |
 | Bud Frump | Jeff Blumenkrantz |
 | Dance Soloist | Nancy Lemenager |
+| Dance Soloist; Ensemble; Wickette | Nancy Lemenager |
 | Davis | William Ryall |
 | Ensemble | Tom Flynn |
 | Ensemble | Aiko Nakasone |
@@ -870,6 +1353,19 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Kristi Lynes |
 | Ensemble/Other Roles | Maria Calabrese |
 | Ensemble/Other Roles | Martin Moran |
+| Ensemble; Henchman; Wicket | Jack Hayes |
+| Ensemble; Henchman; Wicket | Jerome Vivona |
+| Ensemble; Jenkins | Jay Aubrey Jones |
+| Ensemble; Milt Gatch; Toynbee | Tom Flynn |
+| Ensemble; Miss Krumholtz; Wickette | Kristi Lynes |
+| Ensemble; Mr. Davis | William Ryall |
+| Ensemble; Office Boy; Ovington; TV Announcer | Randl Ask |
+| Ensemble; Scrubwoman | Rebecca Holt |
+| Ensemble; Scrubwoman; Wickette | Carla Renata |
+| Ensemble; Security Guard; Wicket | Kevin Bogue |
+| Ensemble; Tackaberry | Martin Moran |
+| Ensemble; Wickette | Aiko Nakasone |
+| Ensemble; Wickette | Maria Calabrese |
 | Hedy La Rue | Luba Mason |
 | Henchman | Jack Hayes |
 | J. Pierrepont Finch | Matthew Broderick |
@@ -883,18 +1379,68 @@ No pre-Broadway engagement recorded.
 | Scrubwoman | Carla Renata Williams |
 | Smitty | Victoria Clark |
 | Twimble | Gerry Vichi |
+| Twimble; Wally Womper | Gerry Vichi |
+| Unnamed role | Tina Fabrique |
+| Unnamed role | William Ryall |
+| Unnamed role | Adriane Lenox |
+| Unnamed role | Brooks Ashmanskas |
+| Unnamed role | Jessica Stone |
+| Unnamed role | John Bolton |
+| Unnamed role | John Stamos |
+| Unnamed role | Martin Moran |
+| Unnamed role | Sarah Jessica Parker |
 | Voice of the Narrator | Walter Cronkite |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bert Bratt | Tom Flynn | Understudy/Swing |
+| Bud Frump; J. Pierrepont Finch | Randl Ask | Understudy/Swing |
+| Hedy La Rue | Rebecca Holt | Understudy/Swing |
+| J. Pierrepont Finch | Martin Moran | Understudy/Swing |
+| J.B. Biggley | William Ryall | Understudy/Swing |
+| Miss Jones; Smitty | Carla Renata | Understudy/Swing |
+| Rosemary Pilkington | Kristi Lynes | Understudy/Swing |
+| Swing | Tom Flagg | Understudy/Swing |
+| Swing | Jeffry Denman | Understudy/Swing |
+| Swing; Hedy La Rue | Pamela Gold | Understudy/Swing |
+| Twimble; Wally Womper | Jay Aubrey Jones | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bud Frump | Jeffry Denman | Replacement Performer |
+| Dance Soloist | Susan Misner | Replacement Performer |
+| Dance Soloist; Ensemble; Wickette | Michelle O'Steen | Replacement Performer |
+| Ensemble | Stephen Reed | Replacement Performer |
+| Ensemble | JoAnn M Hunter | Replacement Performer |
+| Ensemble; Office Boy; Ovington; TV Announcer; Bud Frump; J. Pierrepont Finch | John Bolton | Replacement Performer |
+| Ensemble; Tackaberry | Gordon Greenberg | Replacement Performer |
+| Ensemble; Wickette | Lisa Gajda | Replacement Performer |
+| Henchman | Christopher Gattelli | Replacement Performer |
+| Office Boy; Ovington; TV Announcer; Twimble; Wally Womper | Tom Flagg | Replacement Performer |
+| Scrubwoman; Miss Jones; Smitty | Tracy Nicole Chapman | Replacement Performer |
+| Swing | Andrew Palermo | Replacement Performer |
+| Swing | John MacInnis | Replacement Performer |
+| Swing; Bert Bratt; J.B. Biggley; Twimble; Wally Womper | Jerold Goldstein | Replacement Performer |
+| Swing; Rosemary Pilkington; Smitty | Susann Fletcher | Replacement Performer |
+| Swing; Rosemary Pilkington; Smitty | Jennifer Prescott | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Dave Siegel, Robert Ginzler |
+| Associate Conductor | Todd Ellison |
+| Conductor | Ted Sperling |
+| Incidental Music Arrangements | Ted Sperling |
+| Musical Director | Ted Sperling |
+| Orchestrator | Danny Troob |
+| Vocal Arrangements | Ted Sperling |
 | composer | Frank Loesser |
 | dance music arranger | Jeanine Tesori |
 | musical director | Ted Sperling |
@@ -905,6 +1451,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Lisa Leguillou |
+| Choreographer | Wayne Cilento |
+| Director | Des McAnuff |
 | assistant choreographer | Lisa Leguillou |
 | choreographer | Wayne Cilento |
 | director | Des McAnuff |
@@ -913,6 +1462,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Susan Hilferty |
+| Hair Design | David H Lawrence |
+| Lighting Design | Howell Binkley |
+| Scenic Design | John Arnone |
+| Sound Design | Steve Canyon Kennedy |
 | costume designer | Susan Hilferty |
 | hair designer | David H Lawrence |
 | lighting designer | Howell Binkley |
@@ -923,6 +1477,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Whistlin' Dixie |
+| Casting | Barry Moss, Julie Hughes, Karen Margiotta, Mary Margiotta |
+| Company Manager | Marcia Goldberg |
+| Executive Producer | David, Strong, Warner, Inc. |
+| Marketing | Margery Singer |
+| Original Producer | LaJolla Playhouse |
+| Press Associate | John Barlow, Susanne Tighe |
+| Press Representative | Aperture Public Relations |
+| Producer | Kardana Productions, The John F. Kennedy Center for the Performing Arts, The Nederlander Organization, The+Dodgers |
+| Producer, Kardana Productions | Kardana Productions |
 | advertising | Inc. Serino Coyne |
 | associate producer | Whistlin' Dixie |
 | casting | Barry Moss |
@@ -938,6 +1503,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Terrence J Witter |
+| Production Stage Manager | Frank Hartenstein |
+| Stage Manager | Diane DiVita |
 | production stage manager | Frank Hartenstein |
 | stage manager | Diane DiVita |
 
@@ -945,6 +1513,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | John Babich |
+| Cello | Adam Grabois, Susannah Chapman |
+| Drums | Ray Marchica |
+| French Horn | Chris Komer |
+| Guitar | Scott Kuney |
+| Harp | Grace Paradise |
+| Keyboards | Todd Ellison |
+| Percussion | Bill Hayes |
+| Trombone | Herb Besson, Keith O'Quinn |
+| Trumpet | Byron Stripling, Glenn Drewes, Larry Lunetta |
+| Violin | Michael Roth, Nam Sook Lee, Robert Shaw |
+| Woodwinds | Chuck Wilson, Ken Hitchcock, Michael Migliore, Rick Heckman, Roger Rosenberg |
 | bass | John Babich |
 | cello | Adam Grabois |
 | drums | Ray Marchica |
@@ -962,6 +1542,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a book by | Shepherd Mead |
+| Book | Abe Burrows, Jack Weinstock, Willie Gilbert |
+| Concert Master | Diane Monroe |
+| Dance Arrangements | Jeanine Tesori |
+| Dance Captain | Aiko Nakasone |
+| For indispensible services in connection with the production | Greg Smith |
+| Lyrics | Frank Loesser |
+| Music | Frank Loesser |
+| Musical Coordinator | John Miller |
+| Production Assistant | Tripp Phillips |
+| Technical Supervisor | Gene O'Donovan |
+| Video Design | batwin + robin productions |
 | bookwriter | Jack Weinstock |
 | concert master | Diane Monroe |
 | dance captain | Aiko Nakasone |
@@ -1019,12 +1611,9 @@ Two days later, Rosemary has been neglected by Finch. She decides to quit, but h
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

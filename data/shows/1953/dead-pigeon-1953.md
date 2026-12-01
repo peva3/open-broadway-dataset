@@ -59,16 +59,33 @@ people:
       role: "director (staging)"
       name: "Harald Bromley"
       person_id: "43151"
+    - department: "direction"
+      role: "Staging"
+      name: "Harald Bromley"
+      person_id: "43151"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
   producers:
     - role: "producer"
       name: "Haila Stoddard"
       person_id: "42849"
+    - role: "Producer"
+      name: "Harald Bromley"
+      person_id: "43151"
+    - role: "Producer"
+      name: "Haila Stoddard"
+      person_id: "42849"
   crew:
     - role: "production stage manager"
+      name: "James Hagerman"
+      person_id: "51609"
+    - role: "Production Stage Manager"
       name: "James Hagerman"
       person_id: "51609"
   orchestra: []
@@ -134,6 +151,7 @@ sources:
 | --- | --- |
 | Opened | 1953-12-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-01-09 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -159,6 +177,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -167,24 +189,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harald Bromley |
 | director (staging) | Harald Bromley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | William and Jean Eckart |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Haila Stoddard, Harald Bromley |
 | producer | Haila Stoddard |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Hagerman |
 | production stage manager | James Hagerman |
 
 ## Orchestra
@@ -195,6 +221,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lenard Kantor |
 | playwright | Lenard Kantor |
 
 ## Box Office

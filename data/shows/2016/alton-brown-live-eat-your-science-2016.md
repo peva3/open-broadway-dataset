@@ -14,7 +14,7 @@ dates:
   closing: "2016-11-27"
 counts:
   previews: null
-  performances: 0
+  performances: 8
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -40,13 +40,46 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Chris Smallwood"
+      person_id: "17773"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Jim Millan"
+      person_id: "pbp-jimmillan"
+    - department: "direction"
+      role: "Director of Digital Ops"
+      name: "Sarah De Heer"
+      person_id: "pbp-sarahdeheer"
+    - department: "design"
+      role: "Production Designer"
+      name: "Todd Bailey"
+      person_id: "105215"
   producers:
     - role: "producer"
       name: "MagicSpace Entertainment"
       person_id: "71662"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Alton Brown"
+      person_id: "4055"
+    - role: "Producer"
+      name: "MagicSpace Entertainment"
+      person_id: "71662"
+  crew:
+    - role: "Lighting/Production Manager"
+      name: "Justin Borgelt"
+      person_id: "pbp-justinborgelt"
+  orchestra:
+    - instrument: "Percussion"
+      performer: "James Pace"
+      person_id: "pbp-jamespace"
+      chair: null
+    - instrument: "Bass"
+      performer: "Scott Mulvahill"
+      person_id: "pbp-scottmulvahill"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -85,9 +118,8 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -115,8 +147,9 @@ sources:
 | --- | --- |
 | Opened | 2016-11-22 |
 | Previewed from | 2016-11-22 |
+| Previews | unknown |
 | Closed | 2016-11-27 |
-| Performances | unknown |
+| Performances | 8 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
@@ -138,36 +171,66 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Chris Smallwood |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director of Digital Ops | Sarah De Heer |
+| Technical Director | Jim Millan |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Designer | Todd Bailey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Company Manager | Will Brandstetter |
+| General Manager | MagicSpace Entertainment |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Kristy Maple |
+| Marketing Design | Katie Perhai |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Juliana Hannett |
+| Producer | Alton Brown, MagicSpace Entertainment |
 | producer | MagicSpace Entertainment |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Lighting/Production Manager | Justin Borgelt |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Scott Mulvahill |
+| Percussion | James Pace |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Conceived for the stage and written by | Alton Brown |
+| Engagement Management | Alchemy Production Group LLC |
+| Mr. Brown's Assistant | Will Brandstetter |
+| New York Technical Coordination | Juniper Street Productions |
+| Sound | Kevin Lehman |
+| Video | Eric May |
 | author | Alton Brown |
 
 ## Box Office
@@ -201,9 +264,8 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

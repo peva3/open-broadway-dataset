@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1929-01-02"
       end: null
@@ -100,7 +100,7 @@ sources:
 
 # Broadway Fever
 
-*Original special · opened 02 January 1929 at the Broadway Theatre (Broadway), New York*
+*Original special · opened 02 January 1929 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -112,11 +112,12 @@ Broadway Fever is a 1929 American silent comedy film directed by Edward F. Cline
 | --- | --- |
 | Opened | 1929-01-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -130,6 +131,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

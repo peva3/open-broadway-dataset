@@ -136,12 +136,23 @@ people:
       role: "director"
       name: "Ezra Stone"
       person_id: "33123"
+    - department: "direction"
+      role: "Director"
+      name: "Ezra Stone"
+      person_id: "99419"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer"
+      name: "Michael Todd"
+      person_id: "79229"
+    - role: "Producer"
       name: "Michael Todd"
       person_id: "79229"
   crew: []
@@ -209,6 +220,7 @@ sources:
 | --- | --- |
 | Opened | 1946-02-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-03-16 |
 | Performances | 48 |
 | Intermissions | 0 |
@@ -245,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -253,18 +269,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ezra Stone |
 | director | Ezra Stone |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Michael Todd |
 | producer | Michael Todd |
 
 ## Stage Crew
@@ -279,6 +298,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | Bellamy Partridge |
+| Writer | William Roos |
 | playwright | William Roos |
 
 ## Box Office

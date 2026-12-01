@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-03-27"
-  closing: null
+  closing: "1928-04-01"
 counts:
   previews: null
   performances: 79
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1928-03-27"
-      end: null
+      end: "1928-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Trixie"
+      performer: "Helene Handin"
+      person_id: "45797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Spatz"
+      performer: "Joseph F Sweeney"
+      person_id: "59585"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,8 +157,15 @@ people:
       role: "director (staging)"
       name: "Willard Mack"
       person_id: "110109"
+    - department: "direction"
+      role: "Staging"
+      name: "Willard Mack"
+      person_id: "110109"
   producers:
     - role: "producer"
+      name: "James W Elliott"
+      person_id: "52256"
+    - role: "Producer"
       name: "James W Elliott"
       person_id: "52256"
   crew: []
@@ -183,7 +204,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -213,12 +233,13 @@ sources:
 | --- | --- |
 | Opened | 1928-03-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-04-01 |
 | Performances | 79 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -232,6 +253,7 @@ No pre-Broadway engagement recorded.
 | Bessie | Beatrice Banyard |
 | Cherry | Betty Brenska |
 | Eric Hammersley (R.C.M.P.) | Arthur Wellesley |
+| Harry Spatz | Joseph F Sweeney |
 | Harry Spatz | Joseph Sweeney |
 | Henry Smithers | Victor R Beecroft |
 | Jenkins | Orville O Harris |
@@ -243,12 +265,17 @@ No pre-Broadway engagement recorded.
 | Novak | Victor Esker |
 | Tommy McGuire | Clark Marshall |
 | Trixie | Helen Handin |
+| Trixie | Helene Handin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -258,6 +285,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Willard Mack |
 | director (staging) | Willard Mack |
 
 ## Design
@@ -268,6 +296,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James W Elliott |
 | producer | James W Elliott |
 
 ## Stage Crew
@@ -282,6 +311,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Willard Mack |
 | playwright | Willard Mack |
 
 ## Box Office
@@ -302,7 +332,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

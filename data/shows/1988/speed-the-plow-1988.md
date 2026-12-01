@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-04-09"
   opening: "1988-05-03"
   closing: "1988-12-31"
 counts:
-  previews: null
+  previews: 23
   performances: 279
   intermissions: 0
 runtime_minutes: null
@@ -65,7 +65,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Felicity Huffman"
+      person_id: "pbp-felicityhuffman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Rasche"
+      person_id: "22183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bob Balaban"
+      person_id: "11922"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bobby Gould; Charlie Fox"
+      performer: "David Berman"
+      person_id: "21543"
+      covers: null
+      start: null
+      end: null
+    - character: "Karen"
+      performer: "Farryl Lovett"
+      person_id: "33482"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -75,6 +108,18 @@ people:
       person_id: "41996"
     - department: "direction"
       role: "lct director of marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Gregory Mosher"
+      person_id: "41996"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Gregory Mosher"
+      person_id: "41996"
+    - department: "direction"
+      role: "LCT Director of Marketing"
       name: "Thomas Cott"
       person_id: "104409"
     - department: "design"
@@ -105,10 +150,52 @@ people:
       role: "costume designer"
       name: "Nan Cibula"
       person_id: "83350"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Merritt"
+      person_id: "78980"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nan Cibula Jenkins"
+      person_id: "83351"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "Madonna's hair"
+      name: "Debi Mazar"
+      person_id: "pbp-debimazar"
+    - department: "design"
+      role: "Madonna's make-up"
+      name: "Debi Mazar"
+      person_id: "pbp-debimazar"
+    - department: "design"
+      role: "Men's hair"
+      name: "Hiram Ortiz"
+      person_id: "47086"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jefferson Sage"
+      person_id: "54257"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Donna Zakowska"
+      person_id: "24489"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Howard Werner"
+      person_id: "47564"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "stage manager"
       name: "Charles Kindl"
@@ -119,6 +206,15 @@ people:
     - role: "production stage manager"
       name: "Thomas A Kelly"
       person_id: "104325"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "Thomas A Kelly"
+      person_id: "104325"
+    - role: "Stage Manager"
+      name: "Charles Kindl"
+      person_id: "16567"
   orchestra: []
   replacements: []
 box_office:
@@ -389,11 +485,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -432,7 +525,8 @@ The play sets its context with an epigraph (not to be recited in performance) by
 | Field | Value |
 | --- | --- |
 | Opened | 1988-05-03 |
-| Previewed from | — |
+| Previewed from | 1988-04-09 |
+| Previews | 23 |
 | Closed | 1988-12-31 |
 | Performances | 279 |
 | Intermissions | 0 |
@@ -453,12 +547,22 @@ No pre-Broadway engagement recorded.
 | Charlie Fox | Ron Silver |
 | Karen | Farryl Lovett |
 | Karen | Madonna |
+| Unnamed role | Bob Balaban |
+| Unnamed role | David Rasche |
+| Unnamed role | Felicity Huffman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bobby Gould; Charlie Fox | David Berman | Understudy/Swing |
+| Karen | Farryl Lovett | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -468,6 +572,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gregory Mosher |
+| LCT Artistic Director | Gregory Mosher |
+| LCT Director of Marketing | Thomas Cott |
 | director | Gregory Mosher |
 | lct director of marketing | Thomas Cott |
 
@@ -475,6 +582,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Donna Zakowska |
+| Assistant Lighting Design | Howard Werner |
+| Assistant Scenic Design | Jefferson Sage |
+| Costume Design | Nan Cibula Jenkins |
+| Lighting Design | Kevin Rigdon |
+| Madonna's hair | Debi Mazar |
+| Madonna's make-up | Debi Mazar |
+| Men's hair | Hiram Ortiz |
+| Scenic Design | Michael Merritt |
 | assistant costume designer | Donna Zakowska |
 | assistant lighting designer | Howard Werner |
 | assistant scenic designer | Jefferson Sage |
@@ -487,6 +603,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Casting | Billy Hopkins, Risa Bramon |
+| Company Manager | Helen V Meier |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | casting | Billy Hopkins |
 | company manager | Helen Meier |
@@ -498,6 +621,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Thomas A Kelly |
+| Stage Manager | Charles Kindl |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Thomas A Kelly |
 | stage manager | Charles Kindl |
@@ -510,6 +636,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | David Mamet |
 | playwright | David Mamet |
 | sound consultant | Tony Meola |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -559,13 +686,9 @@ The next morning Fox is back in Gould's office, excited about their upcoming mee
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

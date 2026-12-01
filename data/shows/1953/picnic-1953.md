@@ -119,6 +119,14 @@ people:
       role: "assistant director"
       name: "Marshall Jamison"
       person_id: "74989"
+    - department: "direction"
+      role: "Director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Marshall Jamison"
+      person_id: "74989"
     - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
@@ -127,7 +135,25 @@ people:
       role: "costume designer"
       name: "Mildred Trebor"
       person_id: "79910"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mildred Trebor"
+      person_id: "79910"
+  producers:
+    - role: "Producer"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "production stage manager"
       name: "Alan Anderson"
@@ -138,8 +164,33 @@ people:
     - role: "stage manager"
       name: "Scott Jackson"
       person_id: "98998"
+    - role: "Master Electrician"
+      name: "John Davis"
+      person_id: "57237"
+    - role: "Production Stage Manager"
+      name: "Alan Anderson"
+      person_id: "1747"
+    - role: "Stage Manager"
+      name: "Scott Jackson"
+      person_id: "98998"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Dulcie Cooper"
+      person_id: "25914"
+      character: "Irma Kronkite"
+    - role: "Replacement Performer"
+      name: "Eleanor Phelps"
+      person_id: "29131"
+      character: "Irma Kronkite"
+    - role: "Replacement Performer"
+      name: "Sandra Church"
+      person_id: "98470"
+      character: "Madge Owens"
+    - role: "Replacement Performer"
+      name: "Betty Lou Holland"
+      person_id: "10707"
+      character: "Millie Owens"
 box_office:
   source: null
   first_week: null
@@ -228,6 +279,7 @@ Picnic was Paul Newman's Broadway debut. An unknown at the time, Newman campaign
 | --- | --- |
 | Opened | 1953-02-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-04-10 |
 | Performances | 477 |
 | Intermissions | 0 |
@@ -261,6 +313,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Irma Kronkite | Dulcie Cooper | Replacement Performer |
+| Irma Kronkite | Eleanor Phelps | Replacement Performer |
+| Madge Owens | Sandra Church | Replacement Performer |
+| Millie Owens | Betty Lou Holland | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -269,6 +330,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Marshall Jamison |
+| Director | Joshua Logan |
 | assistant director | Marshall Jamison |
 | director | Joshua Logan |
 
@@ -276,6 +339,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mildred Trebor |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Mildred Trebor |
 | lighting designer | Jo Mielziner |
 
@@ -283,6 +349,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | James S Miller, Peter Davis |
+| Press Assistant | Betty Lee Hunt |
+| Press Representative | Abner D Klipstein, Leo Freedman |
+| Producer | Joshua Logan, The Theatre Guild |
 | company manager | James Miller |
 | press assistant | Betty Lee Hunt |
 | press representative | Abner D Klipstein |
@@ -291,6 +361,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Master Electrician | John Davis |
+| Production Stage Manager | Alan Anderson |
+| Stage Manager | Scott Jackson |
 | master electrician | John Davis |
 | production stage manager | Alan Anderson |
 | stage manager | Scott Jackson |
@@ -303,6 +376,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Zinn Arthur |
+| Writer | William Inge |
 | assistant to mr. logan | Joseph Curtis |
 | assistant to mr. mielziner | John Harvey |
 | playwright | William Inge |

@@ -296,6 +296,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Willie Talcott"
+      performer: "Duke Norman"
+      person_id: "pbp-dukenorman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Patient; Ensemble"
+      performer: "Robert Douglas"
+      person_id: "93994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Attendant; Ensemble"
+      performer: "Fred Kuhnly"
+      person_id: "36506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Guide; A Police Sergeant; Ensemble"
+      performer: "James Phillips"
+      person_id: "52028"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -312,6 +340,18 @@ people:
       role: "lyricist"
       name: "William B Friedlander"
       person_id: "110202"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Katzman"
+      person_id: "69146"
+    - department: "music"
+      role: "Music Orchestration"
+      name: "Louis Katzman"
+      person_id: "69146"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Louis Katzman"
+      person_id: "69146"
     - department: "direction"
       role: "choreographer"
       name: "Carl Randall"
@@ -320,6 +360,14 @@ people:
       role: "director"
       name: "William B Friedlander"
       person_id: "110202"
+    - department: "direction"
+      role: "Director"
+      name: "William B Friedlander"
+      person_id: "110202"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Carl Randall"
+      person_id: "14360"
     - department: "design"
       role: "scenic designer"
       name: "Karl O Amend"
@@ -328,8 +376,19 @@ people:
       role: "costume designer"
       name: "Paul Du+Pont"
       person_id: "87569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl O Amend"
+      person_id: "61923"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
   producers:
     - role: "producer"
+      name: "Georges D Gersene"
+      person_id: "39650"
+    - role: "Producer"
       name: "Georges D Gersene"
       person_id: "39650"
   crew: []
@@ -409,6 +468,7 @@ The Time, the Place and the Girl (1946 film), a musical unrelated to the musical
 | --- | --- |
 | Opened | 1942-10-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-10-31 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -425,7 +485,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Happy" Johnny Hicks | Red Marshall |
+| A Guide; A Police Sergeant; Ensemble | James Phillips |
+| A Patient; Ensemble | Robert Douglas |
 | A Police Sergeant | James Phillips |
+| An Attendant; Ensemble | Fred Kuhnly |
 | Ballerina | Ray McGregor |
 | Ensemble | Terry Saunders |
 | Ensemble | Wilson Lang |
@@ -462,6 +525,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Talcott | Evelyn Case |
 | Tom Cunningham | Lee Sullivan |
 | Willie Talcott | Norman |
+| Willie Talcott | Duke Norman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -469,10 +533,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestration | Louis Katzman |
+| Musical Director | Louis Katzman |
+| Vocal Arrangements | Louis Katzman |
 | composer | Joseph E Howard |
 | lyricist | William B Friedlander |
 | musical director | Louis Katzman |
@@ -481,6 +552,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Carl Randall |
+| Director | William B Friedlander |
 | choreographer | Carl Randall |
 | director | William B Friedlander |
 
@@ -488,6 +561,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Du+Pont |
+| Scenic Design | Karl O Amend |
 | costume designer | Paul Du+Pont |
 | scenic designer | Karl O Amend |
 
@@ -495,6 +570,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Georges D Gersene |
 | producer | Georges D Gersene |
 
 ## Stage Crew
@@ -507,7 +583,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Frank Adams, Joseph E Howard, Will M. Haugh |
+| Lyrics | William B Friedlander |
+| Music | Joseph E Howard |
+| Revisions | John Neff, Will Morrissey |
 
 ## Box Office
 

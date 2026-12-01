@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-10-15"
   opening: "1975-11-24"
   closing: "1975-11-30"
 counts:
-  previews: null
+  previews: 48
   performances: 7
   intermissions: 1
 runtime_minutes: null
@@ -114,7 +114,75 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ferondo; Masetto, Beltramo's Younger Brother"
+      performer: "Armand Assante"
+      person_id: "6633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabella, Masetto's Mistress; Sister Angelica"
+      performer: "D Jamin Bartlett"
+      person_id: "20343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abbot; Anichino, Steward to the Family; Nuto"
+      performer: "Richard Bauer"
+      person_id: "92507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alibech, Masetto's Friend; Sister Makaria"
+      performer: "Jill Choder"
+      person_id: "55371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Perdurabo; Leonetto; Rustico, A Cousin"
+      performer: "Munson Hicks"
+      person_id: "82882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatrice, Beltramo's Widowed Sister; Ferondo's Wife; Sister Teresa"
+      performer: "Caroline McWilliams"
+      person_id: "14934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abbess; Giletta, Beltramo's Wife"
+      performer: "Virginia Vestoff"
+      person_id: "108056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beltramo, Count of Rossiglione; Egano"
+      performer: "Michael Zaslow"
+      person_id: "79310"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Abbot; Anichino, Steward to the Family; Beltramo, Count of Rossiglione; Brother Perdurabo; Egano; Ferondo; Leonetto; Masetto, Beltramo's Younger Brother; Nuto; Rustico"
+      performer: "Michael Forella"
+      person_id: "78669"
+      covers: null
+      start: null
+      end: null
+    - character: "Abbess; Alibech, Masetto's Friend; Beatrice, Beltramo's Widowed Sister; Ferondo's Wife; Giletta, Beltramo's Wife; Isabella, Masetto's Mistress; Sister Angelica; Sister Markaria; Sister Teresa"
+      performer: "Sheilah Rae"
+      person_id: "99663"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -134,6 +202,18 @@ people:
       role: "orchestrator"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kenneth Bichel"
+      person_id: "63285"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Richard Peaslee"
+      person_id: "93038"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Walt Levinsky"
+      person_id: "pbp-waltlevinsky"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Julie Arenal"
@@ -142,6 +222,14 @@ people:
       role: "director"
       name: "Warren Enters"
       person_id: "109497"
+    - department: "direction"
+      role: "Director"
+      name: "Warren Enters"
+      person_id: "109497"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Julie Arenal"
+      person_id: "61135"
     - department: "design"
       role: "wig designer"
       name: "Joanne Doloff"
@@ -166,8 +254,41 @@ people:
       role: "hair designer"
       name: "Steve Atha"
       person_id: "101472"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert U Taylor"
+      person_id: "94914"
+    - department: "design"
+      role: "Costume Design"
+      name: "Linda Fisher"
+      person_id: "67744"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Patrika Brown"
+      person_id: "87285"
+    - department: "design"
+      role: "Hair Design"
+      name: "Steve Atha"
+      person_id: "101472"
+    - department: "design"
+      role: "Wig Design"
+      name: "Joanne Doloff"
+      person_id: "56121"
+    - department: "design"
+      role: "Make-Up Consultant"
+      name: "Rober Winslow Baker"
+      person_id: "93658"
   producers:
     - role: "producer"
+      name: "Norman Kean"
+      person_id: "85425"
+    - role: "Producer"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Producer"
+      name: "Rita Fredricks"
+      person_id: "pbp-ritafredricks"
+    - role: "Producer"
       name: "Norman Kean"
       person_id: "85425"
   crew:
@@ -180,6 +301,15 @@ people:
     - role: "production stage manager"
       name: "Ron Abbott"
       person_id: "95595"
+    - role: "Production Stage Manager"
+      name: "Ron Abbott"
+      person_id: "95595"
+    - role: "Stage Manager"
+      name: "John Beven"
+      person_id: "56904"
+    - role: "Assistant Stage Manager"
+      name: "Claudia Burk"
+      person_id: "18825"
   orchestra: []
   replacements: []
 box_office:
@@ -211,12 +341,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -242,7 +369,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1975-11-24 |
-| Previewed from | — |
+| Previewed from | 1975-10-15 |
+| Previews | 48 |
 | Closed | 1975-11-30 |
 | Performances | 7 |
 | Intermissions | 1 |
@@ -259,10 +387,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Abbess | Virginia Vestoff |
+| Abbess; Giletta, Beltramo's Wife | Virginia Vestoff |
 | Abbot | Richard Bauer |
+| Abbot; Anichino, Steward to the Family; Nuto | Richard Bauer |
+| Alibech, Masetto's Friend; Sister Makaria | Jill Choder |
 | Beatrice | Caroline McWilliams |
+| Beatrice, Beltramo's Widowed Sister; Ferondo's Wife; Sister Teresa | Caroline McWilliams |
+| Beltramo, Count of Rossiglione; Egano | Michael Zaslow |
 | Brother Perdurabo | Michael Forella |
+| Brother Perdurabo; Leonetto; Rustico, A Cousin | Munson Hicks |
+| Ferondo; Masetto, Beltramo's Younger Brother | Armand Assante |
 | Isabella | D'Jamin Bartlett |
+| Isabella, Masetto's Mistress; Sister Angelica | D Jamin Bartlett |
 | Performer | D Jamin Bartlett |
 | Performer | Jill Chodor |
 | Performer | Armand Assante |
@@ -275,12 +411,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abbess; Alibech, Masetto's Friend; Beatrice, Beltramo's Widowed Sister; Ferondo's Wife; Giletta, Beltramo's Wife; Isabella, Masetto's Mistress; Sister Angelica; Sister Markaria; Sister Teresa | Sheilah Rae | Understudy/Swing |
+| Abbot; Anichino, Steward to the Family; Beltramo, Count of Rossiglione; Brother Perdurabo; Egano; Ferondo; Leonetto; Masetto, Beltramo's Younger Brother; Nuto; Rustico | Michael Forella | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Richard Peaslee, Walt Levinsky |
+| Musical Director | Kenneth Bichel |
 | composer | Richard Peaslee |
 | lyricist | Kenneth Cavander |
 | musical director | Ken Bichel |
@@ -290,6 +435,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Warren Enters |
+| Musical Staging | Julie Arenal |
 | choreographer (musical staging) | Julie Arenal |
 | director | Warren Enters |
 
@@ -297,6 +444,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Linda Fisher |
+| Hair Design | Steve Atha |
+| Lighting Design | Patrika Brown |
+| Make-Up Consultant | Rober Winslow Baker |
+| Scenic Design | Robert U Taylor |
+| Wig Design | Joanne Doloff |
 | costume designer | Linda Fisher |
 | hair designer | Steve Atha |
 | lighting designer | Patrika Brown |
@@ -308,6 +461,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Casting | Howard Feuer |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Les Schecter Associates |
+| Producer | Norman Kean, Rita Fredricks, Theatre Now, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Howard Feuer |
 | general manager | Inc. Theatre Now |
@@ -318,6 +476,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Claudia Burk |
+| Production Stage Manager | Ron Abbott |
+| Stage Manager | John Beven |
 | assistant stage manager | Claudia Burk |
 | production stage manager | Ron Abbott |
 | stage manager | John Beven |
@@ -330,6 +491,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on stories from The Decameron | Giovanni Boccaccio |
+| Directed at Arena Stage | Gene Lesser |
+| Dramatized | Kenneth Cavander |
+| Lyrics | Kenneth Cavander |
+| Music | Richard Peaslee |
+| Music Arrangements | Richard Peaslee, Walt Levinsky |
+| Originally presented as a showcase production at the | Williamstown Theatre |
+| Photographer | Kenn Duncan |
+| Subsequently produced at | Arena Stage |
+| Vocal Coach | Jim Litt |
 | production photographer | Kenn Duncan |
 | vocal coach | Jim Litt |
 
@@ -351,8 +522,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -360,7 +529,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

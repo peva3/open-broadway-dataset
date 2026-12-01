@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-01-25"
-  closing: null
+  closing: "1928-05-01"
 counts:
   previews: null
   performances: 125
@@ -22,7 +22,7 @@ venues:
     - name: "Playhouse Theatre"
       city: "New York"
       start: "1928-01-25"
-      end: null
+      end: "1928-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lady-in-Waiting"
+      performer: "Marguerite Courtney"
+      person_id: "72932"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,8 +150,18 @@ people:
       role: "director (staging)"
       name: "John Cromwell"
       person_id: "57187"
+    - department: "direction"
+      role: "Staging"
+      name: "John Cromwell"
+      person_id: "57187"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew: []
@@ -182,7 +199,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -222,12 +238,13 @@ The Queen's Husband was adapted for an early sound film, The Royal Bed (1931), a
 | --- | --- |
 | Opened | 1928-01-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-05-01 |
 | Performances | 125 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Playhouse Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -242,6 +259,7 @@ No pre-Broadway engagement recorded.
 | Frederick Granton | Gyles Isham |
 | General Northrup | Reginald Barlow |
 | King Eric VIII | Roland Young |
+| Lady-in-Waiting | Marguerite Courtney |
 | Lady-in-Waiting | Marguerite Taylor |
 | Laker | Benedict MacQuarrie |
 | Lord Birten | Wallace Widdecombe |
@@ -259,6 +277,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -267,6 +289,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Cromwell |
 | director (staging) | John Cromwell |
 
 ## Design
@@ -277,6 +300,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman, William A Brady |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -289,7 +313,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Robert E Sherwood |
 
 ## Box Office
 
@@ -313,7 +339,6 @@ Act III (Same as Act I. Morning, a week later.) Prince William and Princess Anne
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

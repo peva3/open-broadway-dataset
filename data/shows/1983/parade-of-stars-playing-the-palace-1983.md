@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1983-05-02"
       end: "1983-05-02"
@@ -38,6 +38,10 @@ people:
       role: "director"
       name: "Clark Jones"
       person_id: "18719"
+    - department: "direction"
+      role: "Director"
+      name: "Clark Jones"
+      person_id: "18719"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -50,8 +54,23 @@ people:
       role: "scenic designer"
       name: "Robert Randolph"
       person_id: "94704"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Carl Vitelli Jr."
+      person_id: "14406"
   producers:
     - role: "producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
       name: "Alexander H Cohen"
       person_id: "2633"
   crew: []
@@ -113,7 +132,7 @@ sources:
 
 # Parade of Stars Playing the Palace
 
-*Original production · opened 02 May 1983 at the Palace Theatre (Broadway), New York*
+*Original production · opened 02 May 1983 at the Palace Theatre, New York*
 
 ## Run
 
@@ -121,11 +140,12 @@ sources:
 | --- | --- |
 | Opened | 1983-05-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1983-05-02 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -140,6 +160,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -148,12 +172,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clark Jones |
 | director | Clark Jones |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Lighting Design | Carl Vitelli Jr. |
+| Scenic Design | Robert Randolph |
 | costume designer | Alvin Colt |
 | lighting designer | Carl Vitelli Jr. |
 | scenic designer | Robert Randolph |
@@ -162,6 +190,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Alexander H Cohen |
 | producer | Alexander H Cohen |
 
 ## Stage Crew
@@ -176,6 +205,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Benefiting | The Entertainment Community Fund |
+| Writer | Hildy Parks |
 | playwright | Hildy Parks |
 
 ## Box Office

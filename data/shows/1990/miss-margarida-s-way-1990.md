@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-02-06"
   opening: "1990-02-15"
   closing: "1990-02-25"
 counts:
-  previews: null
+  previews: 8
   performances: 11
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1990-02-15"
       end: "1990-02-25"
@@ -59,6 +59,10 @@ people:
       role: "director"
       name: "Roberto Athayde"
       person_id: "95094"
+    - department: "direction"
+      role: "Director"
+      name: "Roberto Athayde"
+      person_id: "95094"
     - department: "design"
       role: "lighting designer"
       name: "Jason Sturm"
@@ -67,11 +71,28 @@ people:
       role: "costume designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jason Sturm"
+      person_id: "53196"
   producers:
     - role: "producer"
       name: "Bernard Nussbaum"
       person_id: "9658"
     - role: "executive producer"
+      name: "Laurel Ann Wilson"
+      person_id: "65048"
+    - role: "Producer"
+      name: "Bernard Nussbaum"
+      person_id: "9658"
+    - role: "Producer"
+      name: "Toby Nussbaum"
+      person_id: "pbp-tobynussbaum"
+    - role: "Executive Producer"
       name: "Laurel Ann Wilson"
       person_id: "65048"
   crew:
@@ -81,6 +102,12 @@ people:
     - role: "stage manager"
       name: "Lisa Ledwich"
       person_id: "68012"
+    - role: "Stage Manager"
+      name: "Lisa Ledwich"
+      person_id: "68012"
+    - role: "Assistant Stage Manager"
+      name: "Koji Okamura"
+      person_id: "64093"
   orchestra: []
   replacements: []
 box_office:
@@ -129,7 +156,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
@@ -156,7 +182,7 @@ sources:
 
 # Miss Margarida's Way
 
-*Revival play · opened 15 February 1990 at the Hayes Theatre, New York*
+*Revival play · opened 15 February 1990 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -170,12 +196,13 @@ Playwright Athayde intended Miss Margarida to represent power: the power of gove
 | Field | Value |
 | --- | --- |
 | Opened | 1990-02-15 |
-| Previewed from | — |
+| Previewed from | 1990-02-06 |
+| Previews | 8 |
 | Closed | 1990-02-25 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -196,6 +223,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -204,12 +235,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Roberto Athayde |
 | director | Roberto Athayde |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Santo Loquasto |
+| Lighting Design | Jason Sturm |
 | costume designer | Santo Loquasto |
 | lighting designer | Jason Sturm |
 
@@ -217,6 +251,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Daniel F Kearns |
+| Executive Producer | Laurel Ann Wilson |
+| General Manager | L. A. Wilson Management |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Producer | Bernard Nussbaum, Toby Nussbaum |
 | advertising | Inc. Serino Coyne |
 | company manager | Daniel Kearns |
 | executive producer | Laurel Ann Wilson |
@@ -228,6 +268,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Koji Okamura |
+| Stage Manager | Lisa Ledwich |
 | assistant stage manager | Koji Okamura |
 | stage manager | Lisa Ledwich |
 
@@ -239,6 +281,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Originally Produced at the Public Theatre | New York Shakespeare Festival |
+| Photographer | Martha Swope |
+| Writer | Roberto Athayde |
 | playwright | Roberto Athayde |
 | production photographer | Martha Swope |
 | theatre owner / operator | Donald Tick |
@@ -274,7 +319,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.

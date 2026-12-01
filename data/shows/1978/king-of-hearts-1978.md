@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-10-17"
   opening: "1978-10-22"
   closing: "1978-12-03"
 counts:
-  previews: null
+  previews: 6
   performances: 48
   intermissions: 1
 runtime_minutes: null
@@ -268,7 +268,94 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Private Johnny Perkins"
+      performer: "Don Scardino"
+      person_id: "24099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M. Clichy"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monsieur Cochon"
+      performer: "Wilbur"
+      person_id: "pbp-wilbur"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lieutenant McNeill"
+      performer: "Richard Christopher"
+      person_id: "92597"
+      covers: null
+      start: null
+      end: null
+    - character: "Marie-Claire"
+      performer: "Marilyn D'Honau"
+      person_id: "73825"
+      covers: null
+      start: null
+      end: null
+    - character: "Private Johnny Perkins"
+      performer: "Allen Fawcett"
+      person_id: "3760"
+      covers: null
+      start: null
+      end: null
+    - character: "Dahlia; Genevieve; Isolde; Simone; Therese; Valerie"
+      performer: "Spence Ford"
+      person_id: "100667"
+      covers: null
+      start: null
+      end: null
+    - character: "Raoul"
+      performer: "Rex David Hays"
+      person_id: "92316"
+      covers: null
+      start: null
+      end: null
+    - character: "Guy-Louis; Philippe"
+      performer: "Navarre Matlovsky"
+      person_id: "83993"
+      covers: null
+      start: null
+      end: null
+    - character: "Henri"
+      performer: "Bryan Nicholas"
+      person_id: "13308"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeunefille"
+      performer: "Neva Rae Powers"
+      person_id: "84462"
+      covers: null
+      start: null
+      end: null
+    - character: "Madeleine"
+      performer: "Gerrianne Raphael"
+      person_id: "40088"
+      covers: null
+      start: null
+      end: null
+    - character: "Claude; Demosthenes"
+      performer: "Timothy Scott"
+      person_id: "105098"
+      covers: null
+      start: null
+      end: null
+    - character: "DuBac; Jacques; Kapitan Kost; M. Clichy"
+      performer: "Timothy Wallace"
+      person_id: "105111"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -296,6 +383,18 @@ people:
       role: "conductor"
       name: "Robert Billings"
       person_id: "93772"
+    - department: "music"
+      role: "Musical Director"
+      name: "Karen Gustafson"
+      person_id: "61786"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jacob Brackman"
+      person_id: "50865"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "William David Brohn"
+      person_id: "110475"
     - department: "direction"
       role: "assistant to the director"
       name: "John Calvert"
@@ -306,6 +405,14 @@ people:
       person_id: "73290"
     - department: "direction"
       role: "director"
+      name: "Ron Field"
+      person_id: "95623"
+    - department: "direction"
+      role: "Director"
+      name: "Ron Field"
+      person_id: "95623"
+    - department: "direction"
+      role: "Choreographer"
       name: "Ron Field"
       person_id: "95623"
     - department: "design"
@@ -324,6 +431,30 @@ people:
       role: "scenic designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "Hair Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
   producers:
     - role: "producer (in association with)"
       name: "Jerome Minskoff"
@@ -334,11 +465,32 @@ people:
     - role: "associate producer"
       name: "Lee Minskoff"
       person_id: "65678"
+    - role: "Producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
+    - role: "Producer"
+      name: "Patty Grubman"
+      person_id: "87392"
+    - role: "Associate Producer"
+      name: "Lee Minskoff"
+      person_id: "65678"
+    - role: "Associate Producer"
+      name: "Charlotte Dicker"
+      person_id: "17296"
   crew:
     - role: "production stage manager"
       name: "Janet Beroza"
       person_id: "52833"
     - role: "stage manager"
+      name: "Robert Schear"
+      person_id: "94783"
+    - role: "Production Stage Manager"
+      name: "Janet Beroza"
+      person_id: "52833"
+    - role: "Stage Manager"
+      name: "Clint Jakeman"
+      person_id: "19144"
+    - role: "Stage Manager"
       name: "Robert Schear"
       person_id: "94783"
   orchestra: []
@@ -387,11 +539,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -427,7 +576,8 @@ King of Hearts is a 1978 musical with a book by Joseph Stein, lyrics by Jacob Br
 | Field | Value |
 | --- | --- |
 | Opened | 1978-10-22 |
-| Previewed from | — |
+| Previewed from | 1978-10-17 |
+| Previews | 6 |
 | Closed | 1978-12-03 |
 | Performances | 48 |
 | Intermissions | 1 |
@@ -461,12 +611,15 @@ No pre-Broadway engagement recorded.
 | Karl | Timothy Wallace |
 | Lieutenant McNeill | Jay Devlin |
 | M. Clichy | "ii" David Thomas |
+| M. Clichy | David Thomas |
 | Madeleine | Millicent Martin |
 | Marie-Claire | Julia Shelley |
 | Monsieur Cochon | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Monsieur Cochon | Wilbur |
 | Philippe | Bryan Nicholas |
 | Philippe | Navarre Matlovsky |
 | Phillip | Richard Christopher |
+| Private Johnny Perkins | Don Scardino |
 | Private Johnny Perkins | Donald Scardino |
 | Raoul | Bob Gunton |
 | Siegfried | Scott Barnes |
@@ -482,12 +635,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Claude; Demosthenes | Timothy Scott | Understudy/Swing |
+| Dahlia; Genevieve; Isolde; Simone; Therese; Valerie | Spence Ford | Understudy/Swing |
+| DuBac; Jacques; Kapitan Kost; M. Clichy | Timothy Wallace | Understudy/Swing |
+| Guy-Louis; Philippe | Navarre Matlovsky | Understudy/Swing |
+| Henri | Bryan Nicholas | Understudy/Swing |
+| Jeunefille | Neva Rae Powers | Understudy/Swing |
+| Lieutenant McNeill | Richard Christopher | Understudy/Swing |
+| Madeleine | Gerrianne Raphael | Understudy/Swing |
+| Marie-Claire | Marilyn D'Honau | Understudy/Swing |
+| Private Johnny Perkins | Allen Fawcett | Understudy/Swing |
+| Raoul | Rex David Hays | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Jacob Brackman |
+| Music Orchestrations | William David Brohn |
+| Musical Director | Karen Gustafson |
 | composer | Peter Link |
 | conductor | Robert Billings |
 | dance music arranger | Dorothea Freitag |
@@ -499,6 +671,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ron Field |
+| Director | Ron Field |
 | assistant to the choreographer | Marianne Selbert |
 | assistant to the director | John Calvert |
 | director | Ron Field |
@@ -507,6 +681,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Patrik D Moreton |
+| Lighting Design | Pat Collins |
+| Make-Up Design | Patrik D Moreton |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Jack Shearing |
 | costume designer | Patricia Zipprodt |
 | make-up designer | Patrik D Moreton |
 | scenic designer | Santo Loquasto |
@@ -516,6 +696,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate General Manager | Gary Gunas |
+| Associate Producer | Charlotte Dicker, Lee Minskoff |
+| Casting | Peter Cereghetti |
+| Company Manager | Bob Skerry |
+| General Manager | Marvin A Krauss |
+| General Press Representative | The Merlin Group, Ltd. |
+| Press Representative | Beatrice Da Silva, Glen Gary, Patt Dale |
+| Producer | Joseph Kipness, Patty Grubman |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Gary Gunas |
 | associate producer | Lee Minskoff |
@@ -531,6 +720,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Janet Beroza |
+| Stage Manager | Clint Jakeman, Robert Schear |
 | production stage manager | Janet Beroza |
 | stage manager | Robert Schear |
 
@@ -542,6 +733,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Aerial Instructor | Warren Bacon |
+| Animal Trainer | Howard Mammano |
+| Animals | Animal Actors Inc. |
+| Based Upon An Original Screenplay | Daniel Boulanger, Maurice Bessy, Philippe De Broca |
+| Book | Joseph Stein |
+| Dance Arrangements | Dorothea Freitag |
+| Dance Captain | Spence Ford |
+| Music | Peter Link |
+| Produced in Association With | Jerome Minskoff |
+| Production Associate | Nan Pearlman |
 | assistant to wilbur | Howard Mammano |
 | bookwriter | Steve Tesich |
 | dance captain | Spence Ford |
@@ -573,14 +774,12 @@ Set in the fictional French town of DuTemps in September 1918, shortly before th
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

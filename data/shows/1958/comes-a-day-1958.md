@@ -121,12 +121,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Caroline Lawton"
+      performer: "Diana van der Vlis"
+      person_id: "pbp-dianavandervlis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Robert Mulligan"
+      person_id: "94576"
+    - department: "direction"
+      role: "Director"
       name: "Robert Mulligan"
       person_id: "94576"
     - department: "design"
@@ -137,15 +148,42 @@ people:
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
       name: "Alan Pakula"
       person_id: "1902"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
+      name: "Alan J Pakula"
+      person_id: "1845"
   crew:
     - role: "stage manager"
       name: "Hilmar Sallee"
       person_id: "47072"
     - role: "assistant stage manager"
+      name: "John Dutra"
+      person_id: "57333"
+    - role: "Production Stage Manager"
+      name: "Joseph Papp"
+      person_id: "59906"
+    - role: "Stage Manager"
+      name: "Hilmar Sallee"
+      person_id: "47072"
+    - role: "Assistant Stage Manager"
       name: "John Dutra"
       person_id: "57333"
   orchestra: []
@@ -236,6 +274,7 @@ Comes a Day is a three-act play written by American playwright Speed Lamkin. The
 | --- | --- |
 | Opened | 1958-11-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-11-29 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -254,6 +293,7 @@ No pre-Broadway engagement recorded.
 | Bud | John Dutra |
 | C. D. Lawton | Brandon de+Wilde |
 | Caroline Lawton | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Caroline Lawton | Diana van der Vlis |
 | Charley Lawton | Arthur O'Connell |
 | Gordie Eubanks | Charles White |
 | Isabel Lawton | Judith Anderson |
@@ -271,6 +311,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -279,12 +323,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Mulligan |
 | director (staging) | Robert Mulligan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Samuel Leve |
+| Scenic Design | Samuel Leve |
 | costume designer | Noel Taylor |
 | scenic designer | Samuel Leve |
 
@@ -292,6 +340,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Robert Rapport |
+| Press Representative | Ben Washer, Tom Trenkle |
+| Producer | Alan J Pakula, Cheryl Crawford |
 | general manager | Robert Rapport |
 | press representative | Ben Washer |
 | producer | Alan Pakula |
@@ -300,6 +351,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Dutra |
+| Production Stage Manager | Joseph Papp |
+| Stage Manager | Hilmar Sallee |
 | assistant stage manager | John Dutra |
 | stage manager | Hilmar Sallee |
 
@@ -311,6 +365,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Speed Lamkin |
 | playwright | Speed Lamkin |
 
 ## Box Office

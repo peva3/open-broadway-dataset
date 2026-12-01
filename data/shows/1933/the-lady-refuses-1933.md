@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-03-07"
-  closing: null
+  closing: "1933-03-31"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Bijou Theatre"
       city: "New York"
       start: "1933-03-07"
-      end: null
+      end: "1933-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hank Parkes"
+      performer: "Eddie Bracken"
+      person_id: "26694"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,8 +108,15 @@ people:
       role: "director (staging)"
       name: "Saxon Kling"
       person_id: "98895"
+    - department: "direction"
+      role: "Staging"
+      name: "Saxon Kling"
+      person_id: "98895"
   producers:
     - role: "producer"
+      name: "H Clayborne"
+      person_id: "42548"
+    - role: "Producer"
       name: "H Clayborne"
       person_id: "42548"
   crew: []
@@ -140,7 +154,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +191,13 @@ The Lady Refuses is a 1931 American pre-Code melodrama film, directed by George 
 | --- | --- |
 | Opened | 1933-03-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-03-31 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Bijou Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -194,6 +208,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Belinda Rogers | Helene Wincere |
+| Hank Parkes | Eddie Bracken |
 | Hank Parkes | Edward Bracken |
 | Harry Rogers | Paul Byron |
 | Henriette | Blanche Gordon |
@@ -209,6 +224,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -217,6 +236,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Saxon Kling |
 | director (staging) | Saxon Kling |
 
 ## Design
@@ -227,6 +247,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | H Clayborne |
 | producer | H Clayborne |
 
 ## Stage Crew
@@ -241,6 +262,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Saxon Kling |
 | playwright | Saxon Kling |
 
 ## Box Office
@@ -265,7 +287,6 @@ Berthine arrives at Russell's apartment where she has been followed by an ex-lov
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

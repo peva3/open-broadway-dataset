@@ -80,12 +80,23 @@ people:
       role: "director"
       name: "Harry Green"
       person_id: "44003"
+    - department: "direction"
+      role: "Director"
+      name: "Harry Green"
+      person_id: "44003"
     - department: "design"
       role: "scenic designer"
       name: "Albert A Ostrander"
       person_id: "1992"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert A Ostrander"
+      person_id: "1992"
   producers:
     - role: "producer"
+      name: "A L Berman"
+      person_id: "250"
+    - role: "Producer"
       name: "A L Berman"
       person_id: "250"
   crew: []
@@ -153,6 +164,7 @@ sources:
 | --- | --- |
 | Opened | 1943-09-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-12-11 |
 | Performances | 85 |
 | Intermissions | 0 |
@@ -181,6 +193,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -189,18 +205,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harry Green |
 | director | Harry Green |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Albert A Ostrander |
 | scenic designer | Albert A Ostrander |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | A L Berman |
 | producer | A L Berman |
 
 ## Stage Crew
@@ -215,6 +234,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Give and Take" | Aaron Hoffman |
+| Writer | Norman Bruce |
 | playwright | Norman Bruce |
 
 ## Box Office

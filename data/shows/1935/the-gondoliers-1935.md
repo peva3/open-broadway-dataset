@@ -8,11 +8,11 @@ aliases:
 show_type: "opera"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-08-05"
-  closing: null
+  closing: "1935-08-31"
 counts:
   previews: null
   performances: 12
@@ -23,7 +23,7 @@ venues:
     - name: "Adelphi Theatre"
       city: "New York"
       start: "1935-08-05"
-      end: null
+      end: "1935-08-31"
       note: null
   pre_broadway:
     flagged: false
@@ -360,6 +360,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fiametta; Chorus"
+      performer: "Frances Baviello"
+      person_id: "34543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giorgio; Chorus"
+      performer: "John Cosby"
+      person_id: "57172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vittoria; Chorus"
+      performer: "Edith Gibson"
+      person_id: "27073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giulia; Chorus"
+      performer: "Eleanor Gilmore"
+      person_id: "29053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonio; Chorus"
+      performer: "George Rogers"
+      person_id: "39323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francesco; Chorus"
+      performer: "William Venturo"
+      person_id: "111640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annibale; Chorus"
+      performer: "Solon West"
+      person_id: "100503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Frank Clarke"
+      person_id: "35304"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -368,8 +424,16 @@ people:
       role: "conductor"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Conductor"
+      name: "Louis Kroll"
+      person_id: "69156"
     - department: "direction"
       role: "director (staging)"
+      name: "RH Burnside"
+      person_id: "90787"
+    - department: "direction"
+      role: "Staging"
       name: "RH Burnside"
       person_id: "90787"
     - department: "design"
@@ -380,10 +444,24 @@ people:
       role: "scenic designer"
       name: "Eugene B Dunkel"
       person_id: "32307"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene B Dunkel"
+      person_id: "32307"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brooks Costume Company"
+      person_id: "13092"
   producers:
     - role: "producer"
       name: "Lodewick Vroom"
       person_id: "68275"
+    - role: "Producer"
+      name: "Lodewick Vroom"
+      person_id: "68275"
+    - role: "Producer"
+      name: "The Civic Light Opera Company"
+      person_id: "pbp-theciviclightoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -419,7 +497,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -459,12 +536,13 @@ The Gondoliers was Gilbert and Sullivan's last great success. In this opera, Gil
 | --- | --- |
 | Opened | 1935-08-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-08-31 |
 | Performances | 12 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Adelphi Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -475,7 +553,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Annibale | Solon West |
+| Annibale; Chorus | Solon West |
 | Antonio | George Rogers |
+| Antonio; Chorus | George Rogers |
 | Casilda | Margaret Daum |
 | Chorus | Siegfried Langer |
 | Chorus | Vera Muller |
@@ -485,6 +565,7 @@ No pre-Broadway engagement recorded.
 | Chorus | Alfred Drake |
 | Chorus | Elfrida Andabel |
 | Chorus | Francis Clarke |
+| Chorus | Frank Clarke |
 | Chorus | Frederick Rudin |
 | Chorus | George Ebert |
 | Chorus | Alma Tollefsen |
@@ -511,8 +592,12 @@ No pre-Broadway engagement recorded.
 | Chorus | Serg Ury |
 | Don Alhambra Del Bolero | William Danforth |
 | Fiametta | Frances Baviello |
+| Fiametta; Chorus | Frances Baviello |
+| Francesco; Chorus | William Venturo |
 | Gianetta | Vivian Hart |
 | Giorgio | John Cosby |
+| Giorgio; Chorus | John Cosby |
+| Giulia; Chorus | Eleanor Gilmore |
 | Giuseppe Palmieri | Bertram Peacock |
 | Inez | Ione Haals |
 | Luiz | Walter Andrews |
@@ -521,6 +606,7 @@ No pre-Broadway engagement recorded.
 | The Duchess of Plaza-Toro | Vera Ross |
 | The Duke of Plaza-Toro | Frank Moulan |
 | Vittoria | Edith Gibson |
+| Vittoria; Chorus | Edith Gibson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -528,22 +614,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Louis Kroll |
 | conductor | Louis Kroll |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | RH Burnside |
 | director (staging) | RH Burnside |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Brooks Costume Company |
+| Scenic Design | Eugene B Dunkel |
 | costume designer | Brooks Costume Company |
 | scenic designer | Eugene B Dunkel |
 
@@ -551,6 +645,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lodewick Vroom, The Civic Light Opera Company |
 | producer | Lodewick Vroom |
 
 ## Stage Crew
@@ -565,6 +660,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Sketches | Billi Livingston |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
@@ -590,7 +688,6 @@ In the next scene, the two gondoliers have married Tessa and Gianetta, and as th
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

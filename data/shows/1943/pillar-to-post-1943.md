@@ -212,6 +212,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Mallory"
+      performer: "Suzanne Jackson"
+      person_id: "102348"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,8 +227,15 @@ people:
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
   producers:
     - role: "producer"
+      name: "Brock Pemberton"
+      person_id: "13045"
+    - role: "Producer"
       name: "Brock Pemberton"
       person_id: "13045"
   crew: []
@@ -289,6 +303,7 @@ sources:
 | --- | --- |
 | Opened | 1943-12-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-01-01 |
 | Performances | 31 |
 | Intermissions | 0 |
@@ -321,6 +336,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Harley | Agnes Scott Yost |
 | Mrs. Kate Otley | Frances Woodbury |
 | Mrs. Mallory | Susanne Jackson |
+| Mrs. Mallory | Suzanne Jackson |
 | Private Corliss | Alfred Porter |
 | Private Curley Hart | Guy Gillette |
 | Private Dixon | Bob King |
@@ -337,6 +353,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -349,12 +369,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Brock Pemberton |
 | producer | Brock Pemberton |
 
 ## Stage Crew
@@ -369,6 +391,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Rose Simon Kohn |
 | playwright | Rose Simon Kohn |
 
 ## Box Office

@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Colonel Poindexter"
+      performer: "Herbert Heywood"
+      person_id: "46630"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,8 +164,15 @@ people:
       role: "director (staging)"
       name: "Frank Hatch"
       person_id: "35546"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank Hatch"
+      person_id: "35546"
   producers:
     - role: "producer"
+      name: "John Leffler"
+      person_id: "57966"
+    - role: "Producer"
       name: "John Leffler"
       person_id: "57966"
   crew: []
@@ -237,6 +251,7 @@ The Oxford English Dictionary cites The Octoroon with the earliest record of the
 | --- | --- |
 | Opened | 1929-03-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -253,6 +268,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Captain Ratts | Burke Clarke |
+| Colonel Poindexter | Herbert Heywood |
 | Colonel Pointdexter | Herbert Haywood |
 | Dora Sunnyside | Marjorie Dille |
 | George Peyton | James Meighan |
@@ -276,6 +292,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -284,6 +304,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank Hatch |
 | director (staging) | Frank Hatch |
 
 ## Design
@@ -294,6 +315,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Leffler |
 | producer | John Leffler |
 
 ## Stage Crew
@@ -308,6 +330,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dion Boucicault |
 | playwright | Dion Boucicault |
 
 ## Box Office

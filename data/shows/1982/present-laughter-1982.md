@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-06-22"
   opening: "1982-07-15"
   closing: "1983-01-02"
 counts:
-  previews: null
+  previews: 27
   performances: 175
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1982-07-15"
       end: "1983-01-02"
@@ -128,7 +128,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Garry Essendine"
+      performer: "Mart Hulswit"
+      person_id: "75017"
+      covers: null
+      start: null
+      end: null
+    - character: "Fred; Roland Maule"
+      performer: "Jerry Mettner"
+      person_id: "54989"
+      covers: null
+      start: null
+      end: null
+    - character: "Daphne Stillington; Miss Erikson"
+      performer: "Linda Noble"
+      person_id: "67804"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -140,6 +158,22 @@ people:
       role: "circle in the square public relations director"
       name: "Merle Debuskey"
       person_id: "78261"
+    - department: "direction"
+      role: "Director"
+      name: "George C Scott"
+      person_id: "38473"
+    - department: "direction"
+      role: "Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -156,10 +190,29 @@ people:
       role: "lighting designer"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Hair Design"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "Duncan Scott"
@@ -167,7 +220,17 @@ people:
     - role: "production stage manager"
       name: "Michael Ritchie"
       person_id: "79112"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Stage Manager"
+      name: "Duncan Scott"
+      person_id: "25937"
+  orchestra:
+    - instrument: "Entr'acte music performed on the piano"
+      performer: "Don Josephson"
+      person_id: "24001"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -198,12 +261,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -225,7 +284,7 @@ sources:
 
 # Present Laughter
 
-*Revival play · opened 15 July 1982 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 15 July 1982 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -238,12 +297,13 @@ Coward starred as Garry during the original run, which began with a long provinc
 | Field | Value |
 | --- | --- |
 | Opened | 1982-07-15 |
-| Previewed from | — |
+| Previewed from | 1982-06-22 |
+| Previews | 27 |
 | Closed | 1983-01-02 |
 | Performances | 175 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -273,7 +333,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Daphne Stillington; Miss Erikson | Linda Noble | Understudy/Swing |
+| Fred; Roland Maule | Jerry Mettner | Understudy/Swing |
+| Garry Essendine | Mart Hulswit | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -283,6 +351,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | George C Scott |
+| Managing Director | Paul Libin |
+| Public Relations Director | Merle Debuskey |
 | circle in the square public relations director | Merle Debuskey |
 | director | George C Scott |
 
@@ -290,6 +362,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Hair Design | Lyn Quiyou |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Marjorie Kellogg |
 | costume designer | Ann Roth |
 | hair designer | Lyn Quiyou |
 | lighting designer | Richard Nelson |
@@ -299,6 +375,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Lynn Kressel |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack |
+| Producer | Circle in the Square |
 | casting | Lynn Kressel |
 | circle in the square press representative | David Roggensack |
 | company manager | William Conn |
@@ -308,17 +388,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Ritchie |
+| Stage Manager | Duncan Scott |
 | production stage manager | Michael Ritchie |
 | stage manager | Duncan Scott |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Entr'acte music performed on the piano | Don Josephson |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -340,15 +425,12 @@ All three acts of the play are set in Garry Essendine's London flat. He is a suc
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

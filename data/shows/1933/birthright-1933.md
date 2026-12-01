@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-11-21"
-  closing: null
+  closing: "1933-11-25"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "49th Street Theatre"
       city: "New York"
       start: "1933-11-21"
-      end: null
+      end: "1933-11-25"
       note: null
   pre_broadway:
     flagged: false
@@ -198,6 +198,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Kurt Strasser"
+      performer: "Don Beddoe"
+      person_id: "pbp-donbeddoe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nazi Shock Trooper"
+      performer: "Denis Gurney"
+      person_id: "22937"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,11 +220,25 @@ people:
       role: "director (staging)"
       name: "Robert Rossen"
       person_id: "94757"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Rossen"
+      person_id: "94757"
     - department: "design"
       role: "scenic designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+  producers:
+    - role: "Producer"
+      name: "Robert Rossen"
+      person_id: "94757"
+    - role: "Producer"
+      name: "Irving Barrett"
+      person_id: "pbp-irvingbarrett"
   crew: []
   orchestra: []
   replacements: []
@@ -246,7 +274,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -284,12 +311,13 @@ Birthright is a  dramatic stage play written by American playwright Jonathan Spe
 | --- | --- |
 | Opened | 1933-11-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-11-25 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 49th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -313,10 +341,12 @@ No pre-Broadway engagement recorded.
 | Joseph | Edgar Stehli |
 | Karl | Hayden Roike |
 | Kurt Strasser | Donald Beddoe |
+| Kurt Strasser | Don Beddoe |
 | Leopold | Herbert Warren |
 | Max | Alan Gould |
 | Minna | Thais Lawton |
 | Nazi Shock Trooper | Stephen Courtleigh |
+| Nazi Shock Trooper | Denis Gurney |
 | Nazi Shock Trooper | Dennis Gurney |
 | Nazi Shock Trooper | Don Shelton |
 | Nazi Shock Trooper | Jay Addison |
@@ -330,6 +360,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -338,17 +372,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Rossen |
 | director (staging) | Robert Rossen |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Irving Barrett, Robert Rossen |
 
 ## Stage Crew
 
@@ -362,6 +400,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Richard Maibaum |
 | playwright | Richard Maibaum |
 
 ## Box Office
@@ -382,7 +421,6 @@ A group of six young Ashkenazi Jewish Americans meet during their Birthright tri
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

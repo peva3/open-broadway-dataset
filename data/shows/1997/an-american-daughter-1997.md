@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-03-20"
   opening: "1997-04-13"
   closing: "1997-06-29"
 counts:
-  previews: null
+  previews: 27
   performances: 89
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1997-04-13"
       end: "1997-06-29"
@@ -184,7 +184,113 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Kate Burton"
+      person_id: "62001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ralph Waite"
+      person_id: "91216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Procaccino"
+      person_id: "58365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kate Jennings Grant"
+      person_id: "62056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Television/Radio Personality [Recorded Voice]"
+      performer: "Michael Kinsley"
+      person_id: "78853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Television/Radio Personality [Recorded Voice]"
+      performer: "Peter Schweitzer"
+      person_id: "89425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Television/Radio Personality [Recorded Voice]"
+      performer: "Charlie Rose"
+      person_id: "17232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Television/Radio Personality [Recorded Voice]"
+      performer: "Susan Stamberg"
+      person_id: "102194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Television/Radio Personality [Recorded Voice]"
+      performer: "Russ Titelman"
+      person_id: "96909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Television/Radio Personality [Recorded Voice]"
+      performer: "Sarah Wallace"
+      person_id: "98822"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Billy Robbins; Jimmy; Morrow McCarthy"
+      performer: "Drew Barr"
+      person_id: "25813"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlotte \"Chubby\" Hughes; Lyssa Dent Hughes"
+      performer: "Lee Bryant"
+      person_id: "pbp-leebryant"
+      covers: null
+      start: null
+      end: null
+    - character: "Judith B. Kaufman"
+      performer: "Denise Burse"
+      person_id: "22952"
+      covers: null
+      start: null
+      end: null
+    - character: "Senator Alan Hughes"
+      performer: "Ron Parady"
+      person_id: "95669"
+      covers: null
+      start: null
+      end: null
+    - character: "Quincy Quince"
+      performer: "Alison Tatlock"
+      person_id: "3613"
+      covers: null
+      start: null
+      end: null
+    - character: "Timber Tucker; Walter Abrahmson"
+      performer: "Andrew Dolan"
+      person_id: "4688"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -204,6 +310,26 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing & Special Projects"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "sound designer"
       name: "Donna Riley"
@@ -220,10 +346,60 @@ people:
       role: "lighting designer"
       name: "Pat Collins"
       person_id: "86779"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Sound Design"
+      name: "Donna Riley"
+      person_id: "24475"
+    - department: "design"
+      role: "Hair Design"
+      name: "Antonio Soddu"
+      person_id: "6380"
+    - department: "design"
+      role: "Wigs"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Shelley Barclay"
+      person_id: "99706"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Alexandra Pontone"
+      person_id: "2762"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "lct production manager"
       name: "Jeff Hamlin"
@@ -234,8 +410,21 @@ people:
     - role: "stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Assistant Stage Manager"
+      name: "Mary Fran Loftus"
+      person_id: "75779"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Geoffrey Wade"
+      person_id: "38228"
+      character: "Jimmy; Timber; Walter"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-03-23"
@@ -354,11 +543,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -385,7 +571,7 @@ sources:
 
 # An American Daughter
 
-*Original play · opened 13 April 1997 at the Cort Theatre (Broadway), New York*
+*Original play · opened 13 April 1997 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -396,12 +582,13 @@ An American Daughter is a play written by Wendy Wasserstein. The play takes plac
 | Field | Value |
 | --- | --- |
 | Opened | 1997-04-13 |
-| Previewed from | — |
+| Previewed from | 1997-03-20 |
+| Previews | 27 |
 | Closed | 1997-06-29 |
 | Performances | 89 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -431,7 +618,17 @@ No pre-Broadway engagement recorded.
 | Television/Radio Personality | Peter Schweitzer |
 | Television/Radio Personality | Russ Titelman |
 | Television/Radio Personality | Sarah Wallace |
+| Television/Radio Personality [Recorded Voice] | Susan Stamberg |
+| Television/Radio Personality [Recorded Voice] | Charlie Rose |
+| Television/Radio Personality [Recorded Voice] | Michael Kinsley |
+| Television/Radio Personality [Recorded Voice] | Peter Schweitzer |
+| Television/Radio Personality [Recorded Voice] | Russ Titelman |
+| Television/Radio Personality [Recorded Voice] | Sarah Wallace |
 | Timber Tucker | Cotter Smith |
+| Unnamed role | John Procaccino |
+| Unnamed role | Kate Burton |
+| Unnamed role | Kate Jennings Grant |
+| Unnamed role | Ralph Waite |
 | Voice of the Boys | Erich Bergen |
 | Walter Abrahmson | Peter Riegert |
 
@@ -439,7 +636,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy Robbins; Jimmy; Morrow McCarthy | Drew Barr | Understudy/Swing |
+| Charlotte "Chubby" Hughes; Lyssa Dent Hughes | Lee Bryant | Understudy/Swing |
+| Judith B. Kaufman | Denise Burse | Understudy/Swing |
+| Quincy Quince | Alison Tatlock | Understudy/Swing |
+| Senator Alan Hughes | Ron Parady | Understudy/Swing |
+| Timber Tucker; Walter Abrahmson | Andrew Dolan | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jimmy; Timber; Walter | Geoffrey Wade | Replacement Performer |
 
 ## Music
 
@@ -449,6 +659,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Daniel Sullivan |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing & Special Projects | Thomas Cott |
 | director | Daniel Sullivan |
 | lct casting director | Daniel Swee |
 | lct director of development | Hattie K Jutagir |
@@ -458,6 +673,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | MaryAnn D Smith |
+| Associate Lighting Designer | Alexandra Pontone |
+| Associate Set Designer | Eric Renschler, Shelley Barclay |
+| Costume Design | Jane Greenwood |
+| Hair Design | Antonio Soddu |
+| Lighting Design | Pat Collins |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Donna Riley, Scott Lehrer |
+| Wigs | Paul Huntley |
 | costume designer | Jane Greenwood |
 | lighting designer | Pat Collins |
 | scenic designer | John Lee Beatty |
@@ -467,6 +691,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Company Manager | Mala Yee Mosher |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | company manager | Mala Yee |
 | lct general manager | Steven C Callahan |
@@ -476,6 +706,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Mary Fran Loftus |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Roy Harris |
 | assistant stage manager | Mary Fran Loftus |
 | lct production manager | Jeff Hamlin |
 | stage manager | Roy Harris |
@@ -488,6 +721,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Robert Williams |
+| LCT Dramaturg | Anne Cattaneo |
+| Photographer | Joan Marcus |
+| Playwright | Wendy Wasserstein |
+| Vocal Coach | Robert Williams |
 | lct dramaturg | Anne Cattaneo |
 | playwright | Wendy Wasserstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -529,13 +767,9 @@ Dr. Lyssa Dent Hughes is the daughter of a U.S. Senator. She appears to be heade
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

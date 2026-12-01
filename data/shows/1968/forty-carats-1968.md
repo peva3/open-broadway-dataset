@@ -13,7 +13,7 @@ dates:
   opening: "1968-12-26"
   closing: "1970-11-07"
 counts:
-  previews: null
+  previews: 2
   performances: 780
   intermissions: 0
 runtime_minutes: null
@@ -135,7 +135,106 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "June Allyson"
+      person_id: "61375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joan Fontaine"
+      person_id: "pbp-joanfontaine"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Zsa Zsa Gabor"
+      person_id: "pbp-zsazsagabor"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Iva Withers"
+      person_id: "49087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Violet Dunn"
+      person_id: "107646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lilia Skala"
+      person_id: "67231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Poston"
+      person_id: "105568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sudie Bond"
+      person_id: "101898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary K Wells"
+      person_id: "75939"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ann Stanley"
+      performer: "Iva Withers"
+      person_id: "49087"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Boylan; Eddy Edwards"
+      performer: "David Baker"
+      person_id: "21516"
+      covers: null
+      start: null
+      end: null
+    - character: "Pat"
+      performer: "Jeff Chambers"
+      person_id: "54153"
+      covers: null
+      start: null
+      end: null
+    - character: "Trina Stanley"
+      performer: "Susan King"
+      person_id: "102121"
+      covers: null
+      start: null
+      end: null
+    - character: "Maud Hayes; Mrs. Adams; Mrs. Margolin"
+      performer: "Cele McLaughlin"
+      person_id: "15696"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter Latham"
+      performer: "Michael Nouri"
+      person_id: "79017"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -147,6 +246,14 @@ people:
       role: "assistant to the director"
       name: "Evelyn Greene"
       person_id: "32893"
+    - department: "direction"
+      role: "Director"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "direction"
+      role: "Morosco Theatre Managing Director"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
     - department: "design"
       role: "hair designer"
       name: "Ernest Adler"
@@ -163,6 +270,22 @@ people:
       role: "costume designer"
       name: "William McHone"
       person_id: "111154"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "William McHone"
+      person_id: "111154"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. Beresford Productions"
@@ -171,6 +294,12 @@ people:
       name: "David Merrick"
       person_id: "22057"
     - role: "associate producer"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
       name: "Samuel Liff"
       person_id: "98381"
   crew:
@@ -183,8 +312,39 @@ people:
     - role: "assistant stage manager"
       name: "Michael Nouri"
       person_id: "79017"
+    - role: "Production Stage Manager"
+      name: "James Burrows"
+      person_id: "51269"
+    - role: "Stage Manager"
+      name: "Jeff Chambers"
+      person_id: "54153"
+    - role: "Assistant Stage Manager"
+      name: "Michael Nouri"
+      person_id: "79017"
+    - role: "Assistant Stage Manager"
+      name: "Susan King"
+      person_id: "102121"
+    - role: "Stage Manager"
+      name: "Jim Stevenson"
+      person_id: "55568"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Alan Manson"
+      person_id: "1875"
+      character: "Billy Boylan"
+    - role: "Replacement Performer"
+      name: "Eleanor Phelps"
+      person_id: "29131"
+      character: "Maud Hayes"
+    - role: "Replacement Performer"
+      name: "Violet Dunn"
+      person_id: "107646"
+      character: "Maud Hayes; Mrs. Adams; Mrs. Margolin"
+    - role: "Replacement Performer"
+      name: "Iva Withers"
+      person_id: "49087"
+      character: "Mrs. Margolin"
 box_office:
   source: null
   first_week: null
@@ -229,11 +389,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -272,6 +430,7 @@ After two previews, the Broadway production, directed by Abe Burrows, opened on 
 | --- | --- |
 | Opened | 1968-12-26 |
 | Previewed from | — |
+| Previews | 2 |
 | Closed | 1970-11-07 |
 | Performances | 780 |
 | Intermissions | 0 |
@@ -302,12 +461,37 @@ No pre-Broadway engagement recorded.
 | Peter Latham | Marco St John |
 | Trina Stanley | Susan King |
 | Trina Stanley | Gretchen Corbett |
+| Unnamed role | Sudie Bond |
+| Unnamed role | Tom Poston |
+| Unnamed role | Violet Dunn |
+| Unnamed role | Iva Withers |
+| Unnamed role | June Allyson |
+| Unnamed role | Lilia Skala |
+| Unnamed role | Mary K Wells |
+| Unnamed role | Joan Fontaine |
+| Unnamed role | Zsa Zsa Gabor |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ann Stanley | Iva Withers | Understudy/Swing |
+| Billy Boylan; Eddy Edwards | David Baker | Understudy/Swing |
+| Maud Hayes; Mrs. Adams; Mrs. Margolin | Cele McLaughlin | Understudy/Swing |
+| Pat | Jeff Chambers | Understudy/Swing |
+| Peter Latham | Michael Nouri | Understudy/Swing |
+| Trina Stanley | Susan King | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy Boylan | Alan Manson | Replacement Performer |
+| Maud Hayes | Eleanor Phelps | Replacement Performer |
+| Maud Hayes; Mrs. Adams; Mrs. Margolin | Violet Dunn | Replacement Performer |
+| Mrs. Margolin | Iva Withers | Replacement Performer |
 
 ## Music
 
@@ -317,6 +501,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Abe Burrows |
+| Morosco Theatre Managing Director | Lester Osterman Jr. |
 | assistant to the director | Evelyn Greene |
 | director | Abe Burrows |
 
@@ -324,6 +510,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William McHone |
+| Hair Design | Ernest Adler |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Will Steven Armstrong |
 | costume designer | William McHone |
 | hair designer | Ernest Adler |
 | lighting designer | Martin Aronstein |
@@ -333,6 +523,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Associate Producer | Samuel Liff |
+| Casting | Alan Shayne Associates |
+| Company Manager | Richard Highley |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Morosco Theatre General Manager | Richard Horner |
+| Press Representative | Harry Nigro, Leo Stern, Shirley Herz |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | associate producer | Samuel Liff |
 | casting | Alan Shayne Associates |
@@ -347,6 +546,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Michael Nouri, Susan King |
+| Production Stage Manager | James Burrows |
+| Stage Manager | Jeff Chambers, Jim Stevenson |
 | assistant stage manager | Michael Nouri |
 | production stage manager | James Burrows |
 | stage manager | Jeff Chambers |
@@ -359,6 +561,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted by | Jay Presson Allen |
+| Produced in association with | Beresford Productions, Ltd. |
+| Writer | Jean Pierre Gredy, Pierre Barillet |
 | assistant to mr. adler | Ray Iagnocco |
 | assistant to mr. aronstein | Lawrence Metzler |
 | assistant to mr. merrick | Helen Nickerson |
@@ -391,14 +596,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

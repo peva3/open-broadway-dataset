@@ -13,7 +13,7 @@ dates:
   opening: "1983-03-09"
   closing: "1983-04-17"
 counts:
-  previews: null
+  previews: 1
   performances: 46
   intermissions: 0
 runtime_minutes: null
@@ -48,6 +48,12 @@ people:
     - role: "producer (in association with)"
       name: "Ronald A Wilford"
       person_id: "95718"
+    - role: "Producer"
+      name: "Ken Meyers"
+      person_id: "63199"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew: []
   orchestra: []
   replacements: []
@@ -113,6 +119,7 @@ sources:
 | --- | --- |
 | Opened | 1983-03-09 |
 | Previewed from | — |
+| Previews | 1 |
 | Closed | 1983-04-17 |
 | Performances | 46 |
 | Intermissions | 0 |
@@ -136,6 +143,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -152,6 +163,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Anne S. Abrams, Fred Nathan, John Howlett |
+| Producer | Ken Meyers, The Shubert Organization |
 | press representative | Fred Nathan |
 | producer | Ken Meyers |
 | producer (in association with) | Ronald A Wilford |
@@ -166,7 +179,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Produced in Association with | Peter C. Wiese, Ronald A Wilford |
 
 ## Box Office
 

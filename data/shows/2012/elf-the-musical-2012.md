@@ -296,6 +296,7 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -333,6 +334,7 @@ The musical premiered on Broadway in the Christmas season of 2010 and was revive
 | --- | --- |
 | Opened | 2012-11-18 |
 | Previewed from | 2012-11-09 |
+| Previews | unknown |
 | Closed | 2013-01-06 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -378,6 +380,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -455,6 +461,7 @@ Emily and Michael find Buddy's letter and wish to retrieve him. Out of their apa
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

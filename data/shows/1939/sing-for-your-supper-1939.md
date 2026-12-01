@@ -7,26 +7,26 @@ aliases: []
 show_type: "revue"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-04-24"
-  closing: null
+  closing: "1939-06-30"
 counts:
   previews: null
   performances: 44
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Adelphi Theatre"
+      city: "New York"
+      start: "1939-04-24"
+      end: "1939-06-30"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Adelphi Theatre"
-        city: "London"
-        start: "1939-04-24"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -807,6 +807,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Negro Tapper"
+      performer: "John Berry"
+      person_id: "pbp-johnberry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dancer"
+      performer: "William Elliott"
+      person_id: "110566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Principal"
+      performer: "Genora English"
+      person_id: "38162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dancer"
+      performer: "William Garrett"
+      person_id: "pbp-williamgarrett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Principal"
+      performer: "Louise Kelly"
+      person_id: "69505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper; Principal"
+      performer: "James Mordecai"
+      person_id: "51936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Sonny Tufts"
+      person_id: "pbp-sonnytufts"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -819,6 +868,26 @@ people:
       role: "director"
       name: "Harold Hecht"
       person_id: "43309"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Hecht"
+      person_id: "43309"
+    - department: "direction"
+      role: "Director"
+      name: "H Gordon Graham"
+      person_id: "42600"
+    - department: "direction"
+      role: "Director"
+      name: "Robert H Gordon"
+      person_id: "94187"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ned McGurn"
+      person_id: "84053"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Anna Sokolow"
+      person_id: "5696"
     - department: "design"
       role: "scenic designer"
       name: "Herbert Andrews"
@@ -827,10 +896,25 @@ people:
       role: "costume designer"
       name: "Mary Merrill"
       person_id: "76110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Andrews"
+      person_id: "46516"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mary Merrill"
+      person_id: "76110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Federal Theatre Project of The WPA"
+      person_id: "pbp-federaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -863,13 +947,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -878,7 +959,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -896,7 +976,7 @@ sources:
 
 # Sing for Your Supper
 
-*Revue · opened 24 April 1939 at the Adelphi Theatre, London*
+*Revue · opened 24 April 1939 at the Adelphi Theatre, New York*
 
 ## Summary
 
@@ -908,20 +988,17 @@ Sing for Your Supper is a musical revue in two acts and twenty scences with musi
 | --- | --- |
 | Opened | 1939-04-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-06-30 |
 | Performances | 44 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Adelphi Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Adelphi Theatre | London | 1939-04-24 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -964,8 +1041,11 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Roy Holland |
 | Ensemble | Ruby Meyers |
 | Ensemble | Ruth Thompson |
+| Ensemble; Principal | Genora English |
+| Ensemble; Principal | Louise Kelly |
 | Modern Dancer | Sidney Stark |
 | Modern Dancer | Virginia Mansfield |
+| Modern Dancer | William Elliott |
 | Modern Dancer | William Elliott |
 | Modern Dancer | "ii" William Garrett |
 | Modern Dancer | Eve Lord |
@@ -984,6 +1064,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Modern Dancer | Maurice Silvers |
 | Modern Dancer | Naomi Bodine |
 | Modern Dancer | Ray Lieb |
+| Modern Dancer | William Garrett |
 | Negro Tapper | St Clair Dotson |
 | Negro Tapper | Theresa Jentry |
 | Negro Tapper | William Brown |
@@ -1008,6 +1089,8 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Negro Tapper | Ruth LaMarr |
 | Negro Tapper | Ruth Lindsay |
 | Negro Tapper | Samuel Owens |
+| Negro Tapper | John Berry |
+| Negro Tapper; Principal | James Mordecai |
 | Principal | Theodora Peck |
 | Principal | Theresa Alvarez |
 | Principal | Virginia Bolen |
@@ -1038,12 +1121,17 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Principal | Peggy Coudray |
 | Principal | Richard Finlayson |
 | Principal | Rufus Finlayson |
+| Principal | Sonny Tufts |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -1053,6 +1141,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Anna Sokolow, Ned McGurn |
+| Director | H Gordon Graham, Harold Hecht, Robert H Gordon |
 | choreographer | Anna Sokolow |
 | director | Harold Hecht |
 
@@ -1060,6 +1150,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mary Merrill |
+| Lighting Design | Feder |
+| Scenic Design | Herbert Andrews |
 | costume designer | Mary Merrill |
 | scenic designer | Herbert Andrews |
 
@@ -1067,6 +1160,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Federal Theatre Project of The WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -1081,6 +1175,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Charlotte Kent, David Lesan, Harold Hecht, John Latouche, Turner Bullock |
+| Lyrics | Robert Sour |
+| Music | Lee Wainer, Ned Lehac |
 | bookwriter | John La Touche |
 
 ## Box Office
@@ -1101,9 +1198,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -1112,9 +1207,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

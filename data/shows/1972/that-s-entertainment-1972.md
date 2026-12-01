@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-04-08"
   opening: "1972-04-14"
-  closing: null
+  closing: "1972-04-16"
 counts:
   previews: null
   performances: 4
@@ -22,7 +22,7 @@ venues:
     - name: "Edison Theatre"
       city: "New York"
       start: "1972-04-14"
-      end: null
+      end: "1972-04-16"
       note: null
   pre_broadway:
     flagged: false
@@ -107,7 +107,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Standbys"
+      performer: "Sharron Miller"
+      person_id: "99567"
+      covers: null
+      start: null
+      end: null
+    - character: "Standbys"
+      performer: "Ken Ploss"
+      person_id: "63214"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -123,6 +135,14 @@ people:
       role: "orchestrator"
       name: "Luther Henderson"
       person_id: "70250"
+    - department: "music"
+      role: "Musical Director"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Luther Henderson"
+      person_id: "70250"
     - department: "direction"
       role: "choreographer"
       name: "Larry Fuller"
@@ -135,6 +155,18 @@ people:
       role: "director"
       name: "Paul Aaron"
       person_id: "87410"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Aaron"
+      person_id: "87410"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Merry Lynn Katis"
+      person_id: "78305"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Larry Fuller"
+      person_id: "64698"
     - department: "design"
       role: "sound designer"
       name: "Anthony Alloy"
@@ -147,6 +179,22 @@ people:
       role: "costume designer"
       name: "Jane Greenwood"
       person_id: "52592"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Sound Design"
+      name: "Anthony Alloy"
+      person_id: "6115"
   producers:
     - role: "producer"
       name: "Gordon Crowe"
@@ -154,6 +202,9 @@ people:
     - role: "producer (in association with)"
       name: "J Robert Breton"
       person_id: "49732"
+    - role: "Producer"
+      name: "Gordon Crowe"
+      person_id: "41262"
   crew:
     - role: "stage manager"
       name: "Herman Magidson"
@@ -161,6 +212,12 @@ people:
     - role: "production stage manager"
       name: "May Muth"
       person_id: "77741"
+    - role: "Production Stage Manager"
+      name: "May Muth"
+      person_id: "77741"
+    - role: "Stage Manager"
+      name: "Herman Magidson"
+      person_id: "46818"
   orchestra: []
   replacements: []
 box_office:
@@ -192,12 +249,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -232,13 +286,14 @@ That's Entertainment is a 1972 musical revue featuring the music of songwriting 
 | Field | Value |
 | --- | --- |
 | Opened | 1972-04-14 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1972-04-08 |
+| Previews | unknown |
+| Closed | 1972-04-16 |
 | Performances | 4 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Edison Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -264,12 +319,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standbys | Ken Ploss | Understudy/Swing |
+| Standbys | Sharron Miller | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Luther Henderson |
+| Musical Director | Luther Henderson |
 | composer | Arthur Schwartz |
 | lyricist | Howard Dietz |
 | orchestrator | Luther Henderson |
@@ -278,6 +342,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Merry Lynn Katis |
+| Choreographer | Larry Fuller |
+| Director | Paul Aaron |
 | assistant choreographer | Merry Lynn Katis |
 | choreographer | Larry Fuller |
 | director | Paul Aaron |
@@ -286,6 +353,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | David F Segal |
+| Scenic Design | David F Segal |
+| Sound Design | Anthony Alloy |
 | costume designer | Jane Greenwood |
 | scenic designer | David F Segal |
 | sound designer | Anthony Alloy |
@@ -294,6 +365,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Louise Weiner Ment, Samuel J Friedman |
+| Producer | Gordon Crowe |
 | press representative | Louise Ment |
 | producer | Gordon Crowe |
 | producer (in association with) | J Robert Breton |
@@ -302,6 +375,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | May Muth |
+| Stage Manager | Herman Magidson |
 | production stage manager | May Muth |
 | stage manager | Herman Magidson |
 
@@ -311,7 +386,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | Howard Dietz |
+| Music | Arthur Schwartz |
+| Music Arrangements | Luther Henderson |
+| Produced in association with | J Robert Breton |
 
 ## Box Office
 
@@ -331,9 +411,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -341,7 +419,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

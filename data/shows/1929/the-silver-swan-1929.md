@@ -165,6 +165,10 @@ people:
       role: "lyricist"
       name: "William S Brady"
       person_id: "111428"
+    - department: "music"
+      role: "Musical Director"
+      name: "Augustus Barratt"
+      person_id: "7727"
     - department: "direction"
       role: "director"
       name: "Alonzo Price"
@@ -173,6 +177,14 @@ people:
       role: "choreographer (musical staging)"
       name: "Leroy J Prinz"
       person_id: "66588"
+    - department: "direction"
+      role: "Director"
+      name: "Alonzo Price"
+      person_id: "4020"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "LeRoy Prinz"
+      person_id: "65462"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -181,8 +193,23 @@ people:
       role: "costume designer"
       name: "William H Matthews"
       person_id: "110759"
+    - department: "design"
+      role: "Scene Designer"
+      name: "Ward and Harvey Studios"
+      person_id: "pbp-wardandharveystudios"
+    - department: "design"
+      role: "Costume Design"
+      name: "W.h. Matthews Jr."
+      person_id: "108695"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Booth Jr."
+      person_id: "56931"
   producers:
     - role: "producer"
+      name: "Herman Gantvoort"
+      person_id: "46784"
+    - role: "Producer"
       name: "Herman Gantvoort"
       person_id: "46784"
   crew: []
@@ -250,6 +277,7 @@ sources:
 | --- | --- |
 | Opened | 1929-11-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-12-14 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -289,10 +317,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Augustus Barratt |
 | composer | H Maurice Jacquet |
 | lyricist | William S Brady |
 | musical director | Augustus Barratt |
@@ -301,6 +334,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alonzo Price |
+| Musical Staging | LeRoy Prinz |
 | choreographer (musical staging) | Leroy J Prinz |
 | director | Alonzo Price |
 
@@ -308,6 +343,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Booth Jr., W.h. Matthews Jr. |
+| Scene Designer | Ward and Harvey Studios |
 | costume designer | William H Matthews |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -315,6 +352,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Herman Gantvoort |
 | producer | Herman Gantvoort |
 
 ## Stage Crew
@@ -329,6 +367,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Alonzo Price, William S Brady |
+| Lyrics | William S Brady |
+| Music | H Maurice Jacquet |
 | bookwriter | Alonzo Price |
 
 ## Box Office

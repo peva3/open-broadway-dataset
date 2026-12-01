@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-10-09"
   opening: "1967-10-22"
   closing: "1967-12-02"
 counts:
-  previews: null
+  previews: 14
   performances: 48
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1967-10-22"
       end: "1967-12-02"
@@ -72,7 +72,75 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Norma Davis"
+      performer: "Philippa Bevans"
+      person_id: "89881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Davis"
+      performer: "Paul Ford"
+      person_id: "87607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarence Cahill"
+      performer: "Hugh Franklin"
+      person_id: "47666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Davis Jr."
+      performer: "Russell Horton"
+      person_id: "96964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte Cahill"
+      performer: "Enid Markey"
+      person_id: "31035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woody"
+      performer: "Roy Providence"
+      person_id: "pbp-royprovidence"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scott"
+      performer: "Gregory Rozakis"
+      person_id: "42005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cindy"
+      performer: "Heidi Vaughn"
+      person_id: "pbp-heidivaughn"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Walter Davis"
+      performer: "Hugh Franklin"
+      person_id: "47666"
+      covers: null
+      start: null
+      end: null
+    - character: "Scott; Walter Davis Jr."
+      performer: "Christopher Strater"
+      person_id: "pbp-christopherstrater"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -80,8 +148,16 @@ people:
       role: "composer (incidental music)"
       name: "Paul Martin"
       person_id: "87816"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Paul Martin"
+      person_id: "87816"
     - department: "direction"
       role: "director"
+      name: "Sherwood Arthur"
+      person_id: "99843"
+    - department: "direction"
+      role: "Director"
       name: "Sherwood Arthur"
       person_id: "99843"
     - department: "design"
@@ -96,12 +172,36 @@ people:
       role: "lighting designer"
       name: "Leo B Meyer"
       person_id: "66033"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jack Edwards"
+      person_id: "50220"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leo B Meyer"
+      person_id: "66033"
   producers:
     - role: "producer"
       name: "Michael Myerberg"
       person_id: "79007"
+    - role: "Executive Producer"
+      name: "Paul Jacobson"
+      person_id: "pbp-pauljacobson"
+    - role: "Producer"
+      name: "Michael Myerberg"
+      person_id: "79007"
+    - role: "Producer"
+      name: "Donald Flamm"
+      person_id: "24239"
   crew:
     - role: "production stage manager"
+      name: "Herman Magidson"
+      person_id: "46818"
+    - role: "Production Stage Manager"
       name: "Herman Magidson"
       person_id: "46818"
   orchestra: []
@@ -135,11 +235,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -163,7 +260,7 @@ sources:
 
 # What Did We Do Wrong?
 
-*Original play · opened 22 October 1967 at the Hayes Theatre, New York*
+*Original play · opened 22 October 1967 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -176,12 +273,13 @@ Producer Michael Myerberg said the play "was a hit until the day we opened in Ne
 | Field | Value |
 | --- | --- |
 | Opened | 1967-10-22 |
-| Previewed from | — |
+| Previewed from | 1967-10-09 |
+| Previews | 14 |
 | Closed | 1967-12-02 |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -192,35 +290,55 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Charlotte Cahill | Enid Markey |
+| Cindy | Heidi Vaughn |
+| Clarence Cahill | Hugh Franklin |
+| Norma Davis | Philippa Bevans |
 | Performer | Enid Markey |
 | Performer | Gregory Rozakis |
 | Performer | Hugh Franklin |
 | Performer | Paul Ford |
 | Performer | Philippa Bevans |
 | Performer | Russell Horton |
+| Scott | Gregory Rozakis |
+| Walter Davis | Paul Ford |
+| Walter Davis Jr. | Russell Horton |
+| Woody | Roy Providence |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Scott; Walter Davis Jr. | Christopher Strater | Understudy/Swing |
+| Walter Davis | Hugh Franklin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Paul Martin |
 | composer (incidental music) | Paul Martin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Sherwood Arthur |
 | director | Sherwood Arthur |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jack Edwards |
+| Lighting Design | Leo B Meyer |
+| Scenic Design | Albert R Johnson |
 | costume designer | Jack Edwards |
 | lighting designer | Leo B Meyer |
 | scenic designer | Albert R Johnson |
@@ -229,6 +347,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Executive Producer | Paul Jacobson |
+| Press Representative | Bill Doll &amp; Company, Inc. |
+| Producer | Donald Flamm, Michael Myerberg |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Michael Myerberg |
 
@@ -236,6 +357,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Herman Magidson |
 | production stage manager | Herman Magidson |
 
 ## Orchestra
@@ -246,6 +368,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henry Denker |
 | playwright | Henry Denker |
 
 ## Box Office
@@ -266,8 +389,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -275,7 +396,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

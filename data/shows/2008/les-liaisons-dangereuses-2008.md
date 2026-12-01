@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-04-12"
   opening: "2008-05-01"
   closing: "2008-07-06"
 counts:
-  previews: null
+  previews: 22
   performances: 77
   intermissions: 1
 runtime_minutes: null
@@ -128,7 +128,50 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "La Présidente de Tourvel"
+      performer: "Jessica Collins"
+      person_id: "55154"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "La Marquise de Merteuil; Madame de Volanges"
+      performer: "Nicole Orth Pallavicini"
+      person_id: "84790"
+      covers: null
+      start: null
+      end: null
+    - character: "Cécile Volanges; Émilie"
+      performer: "Jane Pfitsch"
+      person_id: "52718"
+      covers: null
+      start: null
+      end: null
+    - character: "Le Chevalier Danceny; Major-domo"
+      performer: "Kevin Duda"
+      person_id: "63633"
+      covers: null
+      start: null
+      end: null
+    - character: "Azolan; Le Vicomte de Valmont"
+      performer: "Tim McGeever"
+      person_id: "104970"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame de Rosemonde"
+      performer: "Delphi Harrington"
+      person_id: "22897"
+      covers: null
+      start: null
+      end: null
+    - character: "La Présidente de Tourvel"
+      performer: "Rosie Benton"
+      person_id: "96328"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -156,6 +199,54 @@ people:
       role: "assistant director"
       name: "Wes Grantom"
       person_id: "109733"
+    - department: "direction"
+      role: "Director"
+      name: "Rufus Norris"
+      person_id: "96849"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Wes Grantom"
+      person_id: "109733"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "associate lighting designer"
       name: "Caroline Chao"
@@ -192,8 +283,55 @@ people:
       role: "scenic designer"
       name: "Scott Pask"
       person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Katrina Lindsay"
+      person_id: "62786"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David S Baker"
+      person_id: "22233"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Daryl A Stone"
+      person_id: "21358"
   producers:
     - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
@@ -206,6 +344,12 @@ people:
     - role: "stage manager (substitute)"
       name: "Kelly Glasgow"
       person_id: "63085"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
+      name: "Jamie Greathouse"
+      person_id: "52342"
   orchestra: []
   replacements: []
 box_office:
@@ -376,11 +520,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -419,7 +560,8 @@ The play was adapted into the 1988 film Dangerous Liaisons, directed by Stephen 
 | Field | Value |
 | --- | --- |
 | Opened | 2008-05-01 |
-| Previewed from | — |
+| Previewed from | 2008-04-12 |
+| Previews | 22 |
 | Closed | 2008-07-06 |
 | Performances | 77 |
 | Intermissions | 1 |
@@ -439,6 +581,7 @@ No pre-Broadway engagement recorded.
 | Cécile Volanges | Mamie Gummer |
 | Footman/Tenor | Kevin Duda |
 | La Marquise de Merteuil | Laura Linney |
+| La Présidente de Tourvel | Jessica Collins |
 | Le Chevalier Danceny | Benjamin Walker |
 | Le Vicomte de Valmont | Ben Daniels |
 | Madame de Rosemonde | Siân Phillips |
@@ -454,7 +597,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Azolan; Le Vicomte de Valmont | Tim McGeever | Understudy/Swing |
+| Cécile Volanges; Émilie | Jane Pfitsch | Understudy/Swing |
+| La Marquise de Merteuil; Madame de Volanges | Nicole Orth Pallavicini | Understudy/Swing |
+| La Présidente de Tourvel | Rosie Benton | Understudy/Swing |
+| Le Chevalier Danceny; Major-domo | Kevin Duda | Understudy/Swing |
+| Madame de Rosemonde | Delphi Harrington | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -464,6 +618,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Wes Grantom |
+| Director | Rufus Norris |
+| Fight Director | Rick Sordelet |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | assistant director | Wes Grantom |
 | director | Rufus Norris |
 | fight director | Rick Sordelet |
@@ -475,6 +641,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Costume Designer | Daryl A Stone |
+| Associate Costume Design | Mitchell Bloom |
+| Associate Lighting Design | Caroline Chao |
+| Associate Scenic Design | Jeffrey Hinchee |
+| Associate Sound Design | David S Baker |
+| Costume Design | Katrina Lindsay |
+| Hair Design | Paul Huntley |
+| Lighting Design | Donald Holder |
+| Make-Up Design | Angelina Avallone |
+| Sound Design | Paul Arditti |
+| Wig Design | Paul Huntley |
 | associate costume designer | Mitchell Bloom |
 | associate lighting designer | Caroline Chao |
 | associate scenic designer | Jeffrey Hinchee |
@@ -489,6 +666,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Carly DiFulvio Allen |
+| Casting | Carrie Gardner |
+| Company Manager | Nichole Jennino |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Inc. Spotco |
 | assistant company manager | Carly DiFulvio |
 | casting | Carrie Gardner |
@@ -501,6 +686,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | Jamie Greathouse |
 | production stage manager | Arthur Gaffin |
 | stage manager | Jamie Greathouse |
 | stage manager (substitute) | Kelly Glasgow |
@@ -513,6 +700,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Events Photographer | Anita Shevett, Steve Shevett |
+| From the novel by | Choderlos de+Laclos |
+| Playwright | Christopher Hampton |
+| Production Photographer | Joan Marcus |
+| Production Staff | Actors' Equity Association |
+| Properties Coordinator | Kathy FabianPropstar |
+| Rehearsal Pianist | Chris Fenwick |
+| Roundabout Technical Supervisor | Steve Beers |
+| Set Design | Scott Pask |
+| Voice and Speech Coach | Deborah Hecht |
 | playwright | Christopher Hampton |
 | roundabout technical supervisor | Steve Beers |
 | source material (based on novel) | Choderlos de+Laclos |
@@ -559,13 +756,9 @@ The plot focuses on the Marquise de Merteuil and the Vicomte de Valmont, rivals 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

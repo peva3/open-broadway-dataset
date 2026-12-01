@@ -44,12 +44,44 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Romney Brent"
+      person_id: "95589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betty Field"
+      person_id: "10582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sylvia Sidney"
+      person_id: "102722"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "José Ferrer"
+      person_id: "60417"
+    - department: "direction"
+      role: "Director"
       name: "José Ferrer"
       person_id: "60417"
     - department: "design"
@@ -60,12 +92,29 @@ people:
       role: "scenic designer"
       name: "S Syrjala"
       person_id: "97679"
+    - department: "design"
+      role: "Scenic Design"
+      name: "S Syrjala"
+      person_id: "97679"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "stage manager"
+      name: "Marjorie Winfield"
+      person_id: "74522"
+    - role: "Stage Manager"
+      name: "William Weaver"
+      person_id: "111687"
+    - role: "Stage Manager"
       name: "Marjorie Winfield"
       person_id: "74522"
   orchestra: []
@@ -176,6 +225,7 @@ After a pre-London tour, it opened in the West End in 1950. A Broadway productio
 | --- | --- |
 | Opened | 1951-10-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-05-02 |
 | Performances | 632 |
 | Intermissions | 0 |
@@ -193,12 +243,20 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Agnes | Jessica Tandy |
 | Michael | Hume Cronyn |
+| Unnamed role | Sylvia Sidney |
+| Unnamed role | Betty Field |
+| Unnamed role | Romney Brent |
+| Unnamed role | Burgess Meredith |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -208,12 +266,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Ferrer |
 | director | José Ferrer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Scenic Design | S Syrjala |
 | costume designer | Lucinda Ballard |
 | scenic designer | S Syrjala |
 
@@ -221,6 +282,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Press Assistant | Pat Butler |
+| Press Representative | Walter Alford, William Fields |
+| Producer | The Playwrights' Company |
 | business manager | Victor Samrock |
 | press assistant | Pat Butler |
 | press representative | William Fields |
@@ -230,6 +295,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Marjorie Winfield, William Weaver |
 | stage manager | Marjorie Winfield |
 
 ## Orchestra
@@ -240,6 +306,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jan De+Hartog |
 | assistant to mr. syrjala | Gage Spencer |
 | playwright | Jan De+Hartog |
 | production assistant | Malcolm Wells |

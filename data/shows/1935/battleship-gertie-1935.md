@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-01-18"
-  closing: null
+  closing: "1935-01-19"
 counts:
   previews: null
   performances: 2
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1935-01-18"
-      end: null
+      end: "1935-01-19"
       note: null
   pre_broadway:
     flagged: false
@@ -191,6 +191,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Radio Messenger"
+      performer: "Joseph Harris"
+      person_id: "59656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine Sergeant Grogan"
+      performer: "Horace McMahon"
+      person_id: "47292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Seaman Jones"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Admiral Spenks"
+      performer: "Herbert Yost"
+      person_id: "46761"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,12 +227,23 @@ people:
       role: "director (staging)"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Sircom"
+      person_id: "7309"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
   producers:
     - role: "producer"
+      name: "Courtney Burr"
+      person_id: "19901"
+    - role: "Producer"
       name: "Courtney Burr"
       person_id: "19901"
   crew: []
@@ -243,7 +282,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -265,7 +303,7 @@ sources:
 
 # Battleship Gertie
 
-*Original play · opened 18 January 1935 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 18 January 1935 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -273,12 +311,13 @@ sources:
 | --- | --- |
 | Opened | 1935-01-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-01-19 |
 | Performances | 2 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -289,6 +328,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Admiral Spenks | Herbert A Yost |
+| Admiral Spenks | Herbert Yost |
 | Aide | Claude McNair |
 | Commander Black | George R Taylor |
 | Commander McClintic | Ernest Woodward |
@@ -300,11 +340,14 @@ No pre-Broadway engagement recorded.
 | Marine | William Culloo |
 | Marine | Richard Toms |
 | Marine Sergeant Grogan | Horace MacMahon |
+| Marine Sergeant Grogan | Horace McMahon |
 | Mildred | Gladys Griswold |
 | Mrs. Schumpf | Lora Rogers |
 | Price | Philip Truex |
+| Radio Messenger | Joseph Harris |
 | Radio Messenger | Joseph P Harris |
 | Seaman Jones | Meredith |
+| Seaman Jones | Burgess Meredith |
 | Secretary Hollingshead | Frank Jaquet |
 | Senator Blowney | Walter Baldwin |
 | Senator Gale | George Lessey |
@@ -318,6 +361,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -326,18 +373,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Sircom |
 | director (staging) | Arthur Sircom |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Courtney Burr |
 | producer | Courtney Burr |
 
 ## Stage Crew
@@ -352,6 +402,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frederick Hazlitt Brennan |
 | playwright | Frederick Hazlitt Brennan |
 
 ## Box Office
@@ -372,7 +423,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

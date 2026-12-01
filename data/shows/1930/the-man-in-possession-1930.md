@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1930-11-01"
       end: null
@@ -108,8 +108,15 @@ people:
       role: "director"
       name: "H M Harwood"
       person_id: "42658"
+    - department: "direction"
+      role: "Director"
+      name: "H M Harwood"
+      person_id: "42658"
   producers:
     - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
   crew: []
@@ -173,7 +180,7 @@ sources:
 
 # The Man in Possession
 
-*Original play · opened 01 November 1930 at the Booth Theatre (Broadway), New York*
+*Original play · opened 01 November 1930 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -188,11 +195,12 @@ Unusually, this film has no director credit; producer Sam Wood was the director.
 | --- | --- |
 | Opened | 1930-11-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 98 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -220,6 +228,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -228,6 +240,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | H M Harwood |
 | director | H M Harwood |
 
 ## Design
@@ -238,6 +251,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Shubert |
 | producer | Lee Shubert |
 
 ## Stage Crew
@@ -252,6 +266,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | H M Harwood |
 | playwright | H M Harwood |
 
 ## Box Office

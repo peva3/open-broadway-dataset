@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-10-10"
   opening: "1989-10-26"
   closing: "1989-11-04"
 counts:
-  previews: null
+  previews: 19
   performances: 12
   intermissions: 0
 runtime_minutes: null
@@ -93,12 +93,41 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Katherine Glass"
+      performer: "Marybeth Hurt"
+      person_id: "76384"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Isobel Glass; Marion French"
+      performer: "Alma Cuervo"
+      person_id: "3922"
+      covers: null
+      start: null
+      end: null
+    - character: "Katherine Glass; Rhonda Milne"
+      performer: "Joyce Lynn O'Connor"
+      person_id: "60530"
+      covers: null
+      start: null
+      end: null
+    - character: "Irwin Posner; Tom French"
+      performer: "Armand Schultz"
+      person_id: "6648"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Nick Bicât"
+      person_id: "84644"
+    - department: "music"
+      role: "Incidental Music"
       name: "Nick Bicât"
       person_id: "84644"
     - department: "direction"
@@ -107,6 +136,14 @@ people:
       person_id: "21818"
     - department: "direction"
       role: "nysf technical director"
+      name: "Mervyn Haines Jr."
+      person_id: "78318"
+    - department: "direction"
+      role: "Director"
+      name: "David Hare"
+      person_id: "21818"
+    - department: "direction"
+      role: "Technical Director"
       name: "Mervyn Haines Jr."
       person_id: "78318"
     - department: "design"
@@ -125,6 +162,22 @@ people:
       role: "scenic designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Hair Design"
+      name: "Aaron F Quaries"
+      person_id: "468"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -135,6 +188,18 @@ people:
     - role: "producer"
       name: "Joseph Papp"
       person_id: "59906"
+    - role: "Producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Associate Producer"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
+    - role: "Original Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
   crew:
     - role: "stage manager"
       name: "Buzz Cohen"
@@ -142,6 +207,12 @@ people:
     - role: "production stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "Production Stage Manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "Stage Manager"
+      name: "Buzz Cohen"
+      person_id: "13614"
   orchestra: []
   replacements: []
 box_office:
@@ -192,11 +263,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -233,7 +301,8 @@ It is set in 1980s Britain and examines the impact of Thatcherism on personal re
 | Field | Value |
 | --- | --- |
 | Opened | 1989-10-26 |
-| Previewed from | — |
+| Previewed from | 1989-10-10 |
+| Previews | 19 |
 | Closed | 1989-11-04 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -253,6 +322,7 @@ No pre-Broadway engagement recorded.
 | Irwin Posner | Michael Wincott |
 | Isobel Glass | Blair Brown |
 | Katherine Glass | Mary Beth Hurt |
+| Katherine Glass | Marybeth Hurt |
 | Marion French | Frances Conroy |
 | Marion French | Alma Cuervo |
 | Rhonda Milne | Jennifer Van+Dyck |
@@ -263,18 +333,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Irwin Posner; Tom French | Armand Schultz | Understudy/Swing |
+| Isobel Glass; Marion French | Alma Cuervo | Understudy/Swing |
+| Katherine Glass; Rhonda Milne | Joyce Lynn O'Connor | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Nick Bicât |
 | composer (incidental music) | Nick Bicât |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | David Hare |
+| Technical Director | Mervyn Haines Jr. |
 | director | David Hare |
 | nysf technical director | Mervyn Haines Jr. |
 
@@ -282,6 +363,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Hair Design | Aaron F Quaries |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Santo Loquasto |
 | costume designer | Jane Greenwood |
 | hair designer | Aaron F Quaries |
 | lighting designer | Richard Nelson |
@@ -291,6 +376,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Jason Steven Cohen |
+| Casting | Nancy Piccione, Rosemarie Tichler |
+| Company Manager | Steven H David |
+| General Manager | Bob MacDonald |
+| General Press Representative | Richard Kornberg |
+| Original Producer | New York Shakespeare Festival |
+| Producer | Joseph Papp, The Shubert Organization |
 | advertising | Inc. Serino Coyne |
 | associate producer | Jason Steven Cohen |
 | casting | Nancy Piccione |
@@ -305,6 +398,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Karen Armstrong |
+| Stage Manager | Buzz Cohen |
 | production stage manager | Karen Armstrong |
 | stage manager | Buzz Cohen |
 
@@ -316,6 +411,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Elizabeth Himelstein |
+| First Performed at | National Theatre |
+| Writer | David Hare |
 | dialect coach | Elizabeth Himelstein |
 | playwright | David Hare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -365,14 +463,10 @@ Back at Robert's house, Marion, Tom and Katherine reinstate its furniture and pr
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

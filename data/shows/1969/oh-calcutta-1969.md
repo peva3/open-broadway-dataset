@@ -121,6 +121,160 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Mel Auston"
+      person_id: "77999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maureen Byrnes"
+      person_id: "77060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Callahan"
+      person_id: "pbp-michaelcallahan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "BJ DeSimone"
+      person_id: "7999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ray Edelstein"
+      person_id: "pbp-rayedelstein"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gene GeBauer"
+      person_id: "37947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Samantha Harper"
+      person_id: "pbp-samanthaharper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patricia Hawkins"
+      person_id: "pbp-patriciahawkins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kathrin King"
+      person_id: "pbp-kathrinking"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William Knight"
+      person_id: "111007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mitchell McGuire"
+      person_id: "81205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lynn Oliver"
+      person_id: "pbp-lynnoliver"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eddie Phillips"
+      person_id: "26799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pamela Pilkenton"
+      person_id: "86672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gary Rethmeier"
+      person_id: "pbp-garyrethmeier"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Riordan"
+      person_id: "pbp-michaelriordan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Martin Speer"
+      person_id: "pbp-martinspeer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lawrie Driscoll"
+      person_id: "65417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cyndi Howard"
+      person_id: "20172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Open Window\" Performer"
+      performer: "Robert Dennis"
+      person_id: "93980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Open Window\" Performer"
+      performer: "Peter Schickele"
+      person_id: "89421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Open Window\" Performer"
+      performer: "Stanley Walden"
+      person_id: "100971"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -133,12 +287,24 @@ people:
       role: "composer/lyricist"
       name: "Stanley Walden"
       person_id: "100971"
+    - department: "music"
+      role: "Musical Director"
+      name: "Norman Bergen"
+      person_id: "85360"
     - department: "direction"
       role: "director"
       name: "Jacques Levy"
       person_id: "51029"
     - department: "direction"
       role: "choreographer"
+      name: "Margo Sappington"
+      person_id: "72861"
+    - department: "direction"
+      role: "Director"
+      name: "Jacques Levy"
+      person_id: "51029"
+    - department: "direction"
+      role: "Choreographer"
       name: "Margo Sappington"
       person_id: "72861"
     - department: "design"
@@ -153,6 +319,18 @@ people:
       role: "scenic designer"
       name: "James Tilton"
       person_id: "52223"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David F Segal"
+      person_id: "21718"
   producers:
     - role: "producer"
       name: "Hillard Elkins"
@@ -163,6 +341,12 @@ people:
     - role: "assistant to the producer"
       name: "William Roden"
       person_id: "111405"
+    - role: "Producer"
+      name: "Hillard Elkins"
+      person_id: "47061"
+    - role: "Associate Producer"
+      name: "Gordon Crowe"
+      person_id: "41262"
   crew:
     - role: "stage manager"
       name: "Greg Taylor"
@@ -170,8 +354,31 @@ people:
     - role: "assistant stage manager"
       name: "Janet Beroza"
       person_id: "52833"
+    - role: "Stage Manager"
+      name: "John Actman"
+      person_id: "56735"
+    - role: "Stage Manager"
+      name: "Harry Chittenden"
+      person_id: "pbp-harrychittenden"
+    - role: "Stage Manager"
+      name: "Greg Taylor"
+      person_id: "41917"
+    - role: "Assistant Stage Manager"
+      name: "Janet Beroza"
+      person_id: "52833"
+    - role: "Stage Manager"
+      name: "Janet Beroza"
+      person_id: "52833"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ray Edelstein"
+      person_id: "pbp-rayedelstein"
+      character: "All Men"
+    - role: "Replacement Performer"
+      name: "Ellie Smith"
+      person_id: "30041"
+      character: "All Women"
 box_office:
   source: null
   first_week: null
@@ -242,6 +449,7 @@ The title is taken from a painting by French artist Clovis Trouille, a portrait 
 | --- | --- |
 | Opened | 1969-06-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1972-08-12 |
 | Performances | 1,314 |
 | Intermissions | 1 |
@@ -257,6 +465,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "The Open Window" Performer | Stanley Walden |
+| "The Open Window" Performer | Peter Schickele |
+| "The Open Window" Performer | Robert Dennis |
 | Performer | Stanley Walden |
 | Performer | Bill Macy |
 | Performer | Boni Enten |
@@ -270,6 +481,25 @@ No pre-Broadway engagement recorded.
 | Performer | Peter Schickele |
 | Performer | Raina Barrett |
 | Performer | Robert Dennis |
+| Unnamed role | William Knight |
+| Unnamed role | Cyndi Howard |
+| Unnamed role | Eddie Phillips |
+| Unnamed role | Gene GeBauer |
+| Unnamed role | Lawrie Driscoll |
+| Unnamed role | Maureen Byrnes |
+| Unnamed role | Mel Auston |
+| Unnamed role | BJ DeSimone |
+| Unnamed role | Mitchell McGuire |
+| Unnamed role | Pamela Pilkenton |
+| Unnamed role | Gary Rethmeier |
+| Unnamed role | Kathrin King |
+| Unnamed role | Lynn Oliver |
+| Unnamed role | Martin Speer |
+| Unnamed role | Michael Callahan |
+| Unnamed role | Michael Riordan |
+| Unnamed role | Patricia Hawkins |
+| Unnamed role | Ray Edelstein |
+| Unnamed role | Samantha Harper |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -277,10 +507,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| All Men | Ray Edelstein | Replacement Performer |
+| All Women | Ellie Smith | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Norman Bergen |
 | composer/lyricist | Stanley Walden |
 | musical director | Norman Bergen |
 
@@ -288,6 +526,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Margo Sappington |
+| Director | Jacques Levy |
 | choreographer | Margo Sappington |
 | director | Jacques Levy |
 
@@ -295,6 +535,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Fred Voelpel |
+| Lighting Design | David F Segal |
+| Scenic Design | James Tilton |
 | costume designer | Fred Voelpel |
 | lighting designer | David F Segal |
 | scenic designer | James Tilton |
@@ -303,6 +546,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Gordon Crowe |
+| General Manager | Edmonstone F. Thompson, Jr. |
+| General Press Representative | Samuel J Friedman |
+| Press Associate | Louise Weiner Ment, Samuel J Friedman, Shirley Herz |
+| Press Representative | Shirley Herz |
+| Producer | Hillard Elkins |
 | assistant to the producer | William Roden |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Louise Weiner Ment |
@@ -313,6 +562,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Janet Beroza |
+| Stage Manager | Greg Taylor, Harry Chittenden, Janet Beroza, John Actman |
 | assistant stage manager | Janet Beroza |
 | stage manager | Greg Taylor |
 
@@ -324,6 +575,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Audio Design | Robert Liftin |
+| Conception | Kenneth Tynan |
+| Contributions | Clovis Trouille, Dan Greenburg, David Newman, Jacques Levy, John Lennon, Jules Feiffer, Kenneth Tynan, Leonard Melfi, Robert Benton, Sam Shepard, Samuel Beckett, Sherman Yellen |
+| Dance Captain | Mel Auston |
+| Music and Lyrics, The Open Window | Peter Schickele, Robert Dennis, Stanley Walden |
+| Produced in association with | George Platt, Gordon Crowe, Michael White |
+| Production Supervisor | Michael Thoma |
+| Projected Media Design | Emile Ardolino, Gardner Compton |
+| Still Photography | Michael Childers |
 | assistant to mr. tilton | Eoin Sprott |
 | conceiver | Kenneth Tynan |
 | dance captain | Mel Auston |

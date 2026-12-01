@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-04-20"
-  closing: null
+  closing: "1927-05-07"
 counts:
   previews: null
   performances: 21
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1927-04-20"
-      end: null
+      end: "1927-05-07"
       note: null
   pre_broadway:
     flagged: false
@@ -247,6 +247,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "William Thompson, Asst. District Attorney"
+      performer: "Sam Levene"
+      person_id: "98139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cyrus B. Tomlinson; Schuyler Bruce"
+      performer: "Robert Robson"
+      person_id: "94744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Trained Nurse; A Woman Customer"
+      performer: "Dorothy Libaire"
+      person_id: "25233"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -255,8 +276,15 @@ people:
       role: "director (staging)"
       name: "Edward Goodman"
       person_id: "27920"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Goodman"
+      person_id: "27920"
   producers:
     - role: "producer"
+      name: "The Stagers"
+      person_id: "103922"
+    - role: "Producer"
       name: "The Stagers"
       person_id: "103922"
   crew: []
@@ -294,7 +322,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -321,7 +348,7 @@ sources:
 
 # Wall Street
 
-*Original play · opened 20 April 1927 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 20 April 1927 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -334,12 +361,13 @@ The street was originally known in Dutch as Het Cingel ("the Belt") when it was 
 | --- | --- |
 | Opened | 1927-04-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-05-07 |
 | Performances | 21 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -354,6 +382,7 @@ No pre-Broadway engagement recorded.
 | A Customer | Edwin MacDonald |
 | A Customers' Man | Lewis McMichael |
 | A Newsboy | Mountford Adams |
+| A Trained Nurse; A Woman Customer | Dorothy Libaire |
 | A Visitor to the Stock Exchange | Marie Hobson |
 | A Woman Customer | Dorothy Libaire |
 | Anne Perry | Margaret Douglass |
@@ -365,6 +394,7 @@ No pre-Broadway engagement recorded.
 | Bishop Lincoln | Seth Kendall |
 | Burton | Jack Quigley |
 | Cyrus B. Tomlinson | Robert Robson |
+| Cyrus B. Tomlinson; Schuyler Bruce | Robert Robson |
 | John H. Perry | Arthur Hohl |
 | John Hewlett | John Warner |
 | Macdonald | Arthur Hughes |
@@ -379,6 +409,7 @@ No pre-Broadway engagement recorded.
 | Serge Borosky | David Lewis |
 | Violet Smithers | Katherine Kohler |
 | William Patterson | Ernest Howard |
+| William Thompson, Asst. District Attorney | Sam Levene |
 | William Thompson, Asst. District Attorney | Samuel Levene |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -386,6 +417,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -395,6 +430,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Goodman |
 | director (staging) | Edward Goodman |
 
 ## Design
@@ -405,6 +441,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Stagers |
 | producer | The Stagers |
 
 ## Stage Crew
@@ -419,6 +456,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James N Rosenberg |
 | playwright | James N Rosenberg |
 
 ## Box Office
@@ -439,7 +477,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

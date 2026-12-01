@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-03-24"
   opening: "2000-04-25"
   closing: "2000-06-11"
 counts:
-  previews: null
+  previews: 37
   performances: 56
   intermissions: 0
 runtime_minutes: null
@@ -135,7 +135,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Milton [at certain performances]"
+      performer: "Marc John Jeffries"
+      person_id: "72012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milton [at certain performances]"
+      performer: "Dajon Matthews"
+      person_id: "20503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fireman; Policeman"
+      performer: "Greg Stuhr"
+      person_id: "41915"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Fireman; Howard Miller; Policeman"
+      performer: "Josh Alexander"
+      person_id: "60284"
+      covers: null
+      start: null
+      end: null
+    - character: "Selma Miller"
+      performer: "Valerie Geffner"
+      person_id: "106596"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Enright; Mrs. Miller; Mrs. Shawl"
+      performer: "Marilyn Pasekoff"
+      person_id: "73866"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Dupar; Mr. Enright; Mr. Miller"
+      performer: "Joel Rooks"
+      person_id: "56607"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -145,6 +190,14 @@ people:
       person_id: "1751"
     - department: "direction"
       role: "assistant director"
+      name: "Nancy Robillard"
+      person_id: "83582"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Arkin"
+      person_id: "1751"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Nancy Robillard"
       person_id: "83582"
     - department: "design"
@@ -183,6 +236,46 @@ people:
       role: "scenic designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Sound Design"
+      name: "Andrew Keister"
+      person_id: "4733"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian Nason"
+      person_id: "12919"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jennifer Vogt"
+      person_id: "54619"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Amy Appleyard"
+      person_id: "4332"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Juliet Ouyoung"
+      person_id: "61283"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Brett Bingman"
+      person_id: "12775"
+    - department: "design"
+      role: "Assistant Special Effects Designer"
+      name: "Patrick Boyd"
+      person_id: "87150"
   producers:
     - role: "associate producer"
       name: "Meyer Ackerman"
@@ -190,11 +283,41 @@ people:
     - role: "producer"
       name: "Ted Tulchin"
       person_id: "103299"
+    - role: "Producer"
+      name: "Ted Tulchin"
+      person_id: "103299"
+    - role: "Producer"
+      name: "Julian Schlossberg"
+      person_id: "61107"
+    - role: "Producer"
+      name: "Mark S. Golub &amp; David S. Golub"
+      person_id: "pbp-marksgolubampdavidsgolub"
+    - role: "Producer"
+      name: "Maidstone Productions"
+      person_id: "pbp-maidstoneproductions"
+    - role: "Producer"
+      name: "Hal Luftig"
+      person_id: "42913"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Darren Bagert"
+      person_id: "pbp-darrenbagert"
+    - role: "Associate Producer"
+      name: "Meyer Ackerman"
+      person_id: "78361"
   crew:
     - role: "production stage manager"
       name: "Jane Grey"
       person_id: "52593"
     - role: "stage manager"
+      name: "William Gilinsky"
+      person_id: "110679"
+    - role: "Production Stage Manager"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
+    - role: "Stage Manager"
       name: "William Gilinsky"
       person_id: "110679"
   orchestra: []
@@ -288,11 +411,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -320,7 +440,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2000-04-25 |
-| Previewed from | — |
+| Previewed from | 2000-03-24 |
+| Previews | 37 |
 | Closed | 2000-06-11 |
 | Performances | 56 |
 | Intermissions | 0 |
@@ -336,9 +457,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Fireman; Policeman | Greg Stuhr |
 | Howard Miller | Matthew Broderick |
 | Milton | Dajon Matthews |
 | Milton | Marc John Jeffries |
+| Milton [at certain performances] | Dajon Matthews |
+| Milton [at certain performances] | Marc John Jeffries |
 | Mr. Dupar | Sam Groom |
 | Mr. Enright | Joel Rooks |
 | Mr. Enright | Micheal McShane |
@@ -356,7 +480,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Fireman; Howard Miller; Policeman | Josh Alexander | Understudy/Swing |
+| Mr. Dupar; Mr. Enright; Mr. Miller | Joel Rooks | Understudy/Swing |
+| Mrs. Enright; Mrs. Miller; Mrs. Shawl | Marilyn Pasekoff | Understudy/Swing |
+| Selma Miller | Valerie Geffner | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -366,6 +499,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Nancy Robillard |
+| Director | Alan Arkin |
 | assistant director | Nancy Robillard |
 | director | Alan Arkin |
 
@@ -373,6 +508,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Juliet Ouyoung |
+| Assistant Sound Design | Brett Bingman |
+| Assistant Special Effects Designer | Patrick Boyd |
+| Associate Lighting Design | Amy Appleyard |
+| Associate Scenic Design | Anna Louizos, Jennifer Vogt |
+| Costume Design | Martin Pakledinaz |
+| Lighting Design | Brian Nason |
+| Scenic Design | Tony Walton |
+| Sound Design | Andrew Keister |
 | assistant costume designer | Juliet Ouyoung |
 | assistant sound designer | Brett Bingman |
 | associate lighting designer | Amy Appleyard |
@@ -387,6 +531,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Producer | Meyer Ackerman |
+| Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
+| Company Manager | Matthew Rimmer |
+| General Manager | 321 Theatrical Management |
+| Press Representative | Brett Kristofferson, Jeffrey Richards Associates, Matthew Brookshire |
+| Producer | Darren Bagert, Hal Luftig, Jon B Platt, Julian Schlossberg, Maidstone Productions, Mark S. Golub &amp; David S. Golub, Ted Tulchin |
 | associate producer | Meyer Ackerman |
 | casting | Amy Schecter |
 | company manager | Matt Rimmer |
@@ -397,6 +548,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jane Grey-Jones |
+| Stage Manager | William Gilinsky |
 | production stage manager | Jane Grey |
 | stage manager | William Gilinsky |
 
@@ -408,6 +561,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Consultant | Lorenzo Pisoni |
+| Photographer | Joan Marcus |
+| Special Effects | Gregory Meeh |
+| Technical Supervisor | Larry Morley |
+| Writer | Elaine May |
 | playwright | Elaine May |
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -443,15 +601,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

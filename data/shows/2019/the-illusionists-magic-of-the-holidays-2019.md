@@ -14,7 +14,7 @@ dates:
   closing: "2020-01-05"
 counts:
   previews: null
-  performances: 0
+  performances: 60
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -101,6 +101,42 @@ people:
       role: "director"
       name: "Neil Dorward"
       person_id: "84116"
+    - department: "direction"
+      role: "Creative Director/Creative Producer"
+      name: "Neil Dorward"
+      person_id: "84116"
+    - department: "direction"
+      role: "Magic Director/Consultant"
+      name: "Mark Kalin"
+      person_id: "74682"
+    - department: "direction"
+      role: "Set Designer/Technical Director"
+      name: "Vincent Schonbrodt"
+      person_id: "pbp-vincentschonbrodt"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jenn Rapp"
+      person_id: "54414"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Ash McCready"
+      person_id: "pbp-ashmccready"
+    - department: "design"
+      role: "Costume Design"
+      name: "Angela Aaron"
+      person_id: "4934"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hugo Mercier Bosseny"
+      person_id: "pbp-hugomercierbosseny"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ben Selke"
+      person_id: "pbp-benselke"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "David Santillanes"
+      person_id: "pbp-davidsantillanes"
   producers:
     - role: "creative producer"
       name: "Simon Painter"
@@ -108,7 +144,31 @@ people:
     - role: "executive producer"
       name: "Tim Lawson"
       person_id: "104961"
-  crew: []
+    - role: "Producer"
+      name: "MagicSpace Entertainment"
+      person_id: "71662"
+    - role: "Executive/Creative Producer"
+      name: "Simon Painter"
+      person_id: "100299"
+    - role: "Executive Producer"
+      name: "Tim Lawson"
+      person_id: "104961"
+    - role: "U.K. Producer"
+      name: "Illusionists Live"
+      person_id: "pbp-illusionistslive"
+    - role: "Producer"
+      name: "The Works Entertainment"
+      person_id: "pbp-theworksentertainment"
+    - role: "Associate Producer"
+      name: "Jacob Harvey"
+      person_id: "pbp-jacobharvey"
+  crew:
+    - role: "Production Manager"
+      name: "Joshua Scherr"
+      person_id: "pbp-joshuascherr"
+    - role: "Production Stage Manager"
+      name: "Julia P Jones"
+      person_id: "61008"
   orchestra: []
   replacements: []
 box_office:
@@ -173,9 +233,9 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -203,8 +263,9 @@ sources:
 | --- | --- |
 | Opened | 2019-11-29 |
 | Previewed from | 2019-11-29 |
+| Previews | unknown |
 | Closed | 2020-01-05 |
-| Performances | unknown |
+| Performances | 60 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Neil Simon Theatre, New York |
@@ -234,6 +295,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,22 +307,49 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Ash McCready |
+| Associate Director | Jenn Rapp |
+| Creative Director/Creative Producer | Neil Dorward |
+| Magic Director/Consultant | Mark Kalin |
+| Set Designer/Technical Director | Vincent Schonbrodt |
 | director | Neil Dorward |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Costume Designer | David Santillanes |
+| Costume Design | Angela Aaron |
+| Lighting Design | Hugo Mercier Bosseny |
+| Sound Design | Ben Selke |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | AKA |
+| Asian PR & Marketing | Weiber Consulting |
+| Associate Producer | Jacob Harvey |
+| Company Manager | Jenny Peek |
+| Executive Producer | Tim Lawson |
+| Executive/Creative Producer | Simon Painter |
+| General Manager | MagicSpace Entertainment |
+| General Press Representative | Aperture Public Relations |
+| Marketing Consultant | Marketing Entertainment Group of America, Inc. |
+| National Publicity Representation | DKC |
+| Press Representative | Adrian Bryan Brown, Angela Yamarone, Michelle Farabaugh |
+| Producer | MagicSpace Entertainment, The Works Entertainment |
+| Tour Marketing | Kristy Maple |
+| U.K. Producer | Illusionists Live |
 | creative producer | Simon Painter |
 | executive producer | Tim Lawson |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Joshua Scherr |
+| Production Stage Manager | Julia P Jones |
 
 ## Orchestra
 
@@ -265,7 +357,14 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Magic Consultant | Kevin James |
+| New York Engagement Manager | Alchemy Production Group LLC |
+| New York Technical Coordination | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
+| Video Design | Philippe Dumas |
+| Writer/Magic Consultant | David Regal, Evan Duffy |
 
 ## Box Office
 
@@ -298,9 +397,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

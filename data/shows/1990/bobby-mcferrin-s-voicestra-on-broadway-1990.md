@@ -45,6 +45,12 @@ people:
     - role: "producer"
       name: "James M Nederlander"
       person_id: "51839"
+    - role: "Producer"
+      name: "Radio City Music Hall Productions"
+      person_id: "pbp-radiocitymusichallproductions"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
   crew: []
   orchestra: []
   replacements: []
@@ -110,6 +116,7 @@ sources:
 | --- | --- |
 | Opened | 1990-11-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1990-11-10 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -133,6 +140,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -149,6 +160,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James M Nederlander, Radio City Music Hall Productions |
 | producer | James M Nederlander |
 
 ## Stage Crew

@@ -129,6 +129,10 @@ people:
       role: "director (staging)"
       name: "Michael Gordon"
       person_id: "78712"
+    - department: "direction"
+      role: "Staging"
+      name: "Michael Gordon"
+      person_id: "78712"
     - department: "design"
       role: "scenic designer"
       name: "Charles Elson"
@@ -137,12 +141,29 @@ people:
       role: "costume designer"
       name: "Frank Thompson"
       person_id: "36014"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Thompson"
+      person_id: "36014"
   producers:
     - role: "producer"
       name: "Albert W Selden"
       person_id: "2276"
+    - role: "Producer"
+      name: "Albert Selden"
+      person_id: "2236"
+    - role: "Producer"
+      name: "Morton Gottlieb"
+      person_id: "81933"
   crew:
     - role: "stage manager"
+      name: "James Awe"
+      person_id: "51166"
+    - role: "Stage Manager"
       name: "James Awe"
       person_id: "51166"
   orchestra: []
@@ -208,6 +229,7 @@ sources:
 | --- | --- |
 | Opened | 1954-01-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-03-13 |
 | Performances | 76 |
 | Intermissions | 0 |
@@ -243,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -251,12 +277,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Michael Gordon |
 | director (staging) | Michael Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Scenic Design | Charles Elson |
 | costume designer | Frank Thompson |
 | scenic designer | Charles Elson |
 
@@ -264,12 +293,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Albert Selden, Morton Gottlieb |
 | producer | Albert W Selden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | James Awe |
 | stage manager | James Awe |
 
 ## Orchestra
@@ -280,6 +311,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Miss Holm's Clothes | Oleg Cassini |
+| Playwright | Fay Kanin, Michael Kanin |
 | playwright | Fay Kanin |
 
 ## Box Office

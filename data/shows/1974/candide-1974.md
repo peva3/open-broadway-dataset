@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1974-03-10"
       end: "1976-01-04"
@@ -191,7 +191,180 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Houri; Penitente; Whore"
+      performer: "Gail Boggs"
+      person_id: "37507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chinese Coolie; Guest; Lion; Priest; Rosary Vendor; Sailor; Spanish Don; Westphalian Soldier"
+      performer: "Jim Corti"
+      person_id: "55464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cartagenian; Houri; Penitente"
+      performer: "Lynne Gannaway"
+      person_id: "70498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agent; Governor's Aide; Guest; Pirate; Westphalian Soldier"
+      performer: "Chip Garnett"
+      person_id: "17633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aristocrat; Bulgarian Soldier; Cow; Fruit vendor; Pygmy; Sailor"
+      performer: "Carlos Gorbea"
+      person_id: "14511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baroness Von Thunder; Harpsichordist; Houri; Penitente; Steel Drummer"
+      performer: "Mary Pat Green"
+      person_id: "76363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agent of the Inquisition; Cartegenian Sailor; Servant; Spanish Don"
+      performer: "Robert Henderson"
+      person_id: "94239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Recruiting Officer; Agent; Cartagenian; Eunuch; Huntsman; Priest; Sailor; Spanish Don"
+      performer: "David Horwitz"
+      person_id: "21859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Botanist; Cartagenian; German; Guest; Judge Gomez; Man in Black; Pirate; Rich Jew"
+      performer: "Jeff Keller"
+      person_id: "54188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aristocrat; Cartagenian; Houri"
+      performer: "Becky McSpadden"
+      person_id: "8985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Sheep; Aristocrat; Cartagenian"
+      performer: "Carolann Page"
+      person_id: "14854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron Von Thunder; Captain; Grand Inquisitor; Guest; Slave Driver"
+      performer: "Joseph Palmieri"
+      person_id: "59905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aristocrat; Cunegonde; Houri; Whore"
+      performer: "Kathryn Ritter"
+      person_id: "62684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Sheep; Cartagenian; Lady with Knitting"
+      performer: "Renee Semes"
+      person_id: "92228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Pangloss; Governor; Host; Sage; Voltaire"
+      performer: "Lewis J Stadlen"
+      person_id: "67033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Recruiting Officer; Aristocrat; Cartagenian"
+      performer: "Peter Vogt"
+      person_id: "89458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bulgarian Soldier; Cartagenian; Cow; Penitente; Sailor"
+      performer: "Kelly Walters"
+      person_id: "63112"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Rhoda Butler"
+      person_id: "92373"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Pangloss; Governor; Host; Sage; Voltaire"
+      performer: "Sam Freed"
+      person_id: "98083"
+      covers: null
+      start: null
+      end: null
+    - character: "Paquette"
+      performer: "Lynne Gannaway"
+      person_id: "70498"
+      covers: null
+      start: null
+      end: null
+    - character: "Cow"
+      performer: "Chip Garnett"
+      person_id: "17633"
+      covers: null
+      start: null
+      end: null
+    - character: "Maximilian"
+      performer: "Robert Henderson"
+      person_id: "94239"
+      covers: null
+      start: null
+      end: null
+    - character: "Cunegonde"
+      performer: "Kathryn Ritter"
+      person_id: "62684"
+      covers: null
+      start: null
+      end: null
+    - character: "Old Lady"
+      performer: "Renee Semes"
+      person_id: "92228"
+      covers: null
+      start: null
+      end: null
+    - character: "Baron Von Thunder; Captain; Grand Inquisitor; Guest; Slave Driver"
+      performer: "Peter Vogt"
+      person_id: "89458"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Recruiting Officer; Agent; Cartagenian; Eunuch; Huntsman; Priest; Sailor; Spanish Don"
+      performer: "Jeff Keller"
+      person_id: "54188"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -211,6 +384,18 @@ people:
       role: "lyricist"
       name: "Richard Wilbur"
       person_id: "93263"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Mauceri"
+      person_id: "58079"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
     - department: "direction"
       role: "assistant to the director"
       name: "Annette Brafman Meyers"
@@ -227,6 +412,18 @@ people:
       role: "choreographer"
       name: "Patricia Birch"
       person_id: "86926"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Choreography"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Ruth Mitchell"
+      person_id: "97326"
     - department: "design"
       role: "scenic designer"
       name: "Franne Lee"
@@ -239,6 +436,30 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Design"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Franne Lee"
+      person_id: "36234"
+    - department: "design"
+      role: "Costume Design"
+      name: "Franne Lee"
+      person_id: "36234"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Robert Maybaum"
+      person_id: "94508"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -250,8 +471,36 @@ people:
     - role: "production stage manager"
       name: "George Martin"
       person_id: "39096"
+    - role: "Production Stage Manager"
+      name: "James Doolan"
+      person_id: "pbp-jamesdoolan"
+    - role: "Assistant Stage Manager"
+      name: "Carlos Gorbea"
+      person_id: "14511"
+    - role: "Production Stage Manager"
+      name: "George Martin"
+      person_id: "39096"
+    - role: "Stage Manager"
+      name: "Errol Selsby"
+      person_id: "31680"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Kelly Walters"
+      person_id: "63112"
+      character: "Candide"
+    - role: "Replacement Performer"
+      name: "Charles Kimbrough"
+      person_id: "16566"
+      character: "Dr. Pangloss; Governor; Host; Sage; Voltaire"
+    - role: "Replacement Performer"
+      name: "Lisa Wilkinson"
+      person_id: "pbp-lisawilkinson"
+      character: "Houri; Penitente; Whore"
+    - role: "Replacement Performer"
+      name: "Holly Shunaman"
+      person_id: "pbp-hollyshunaman"
+      character: "Swing"
 box_office:
   source: null
   first_week: null
@@ -401,10 +650,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -429,7 +677,7 @@ sources:
 
 # Candide
 
-*Revival musical · opened 10 March 1974 at the Broadway Theatre (Broadway), New York*
+*Revival musical · opened 10 March 1974 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -442,11 +690,12 @@ The operetta was first performed in 1956 with a libretto by Lillian Hellman, but
 | --- | --- |
 | Opened | 1974-03-10 |
 | Previewed from | 1974-03-05 |
+| Previews | unknown |
 | Closed | 1976-01-04 |
 | Performances | 740 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -458,20 +707,37 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Recruiting Officer | David Horwitz |
+| 1st Recruiting Officer; Agent; Cartagenian; Eunuch; Huntsman; Priest; Sailor; Spanish Don | David Horwitz |
 | 1st Sheep | Renee Semes |
+| 1st Sheep; Cartagenian; Lady with Knitting | Renee Semes |
 | 2nd Recruiting Officer | Peter Vogt |
+| 2nd Recruiting Officer; Aristocrat; Cartagenian | Peter Vogt |
+| 2nd Sheep; Aristocrat; Cartagenian | Carolann Page |
+| Agent of the Inquisition; Cartegenian Sailor; Servant; Spanish Don | Robert Henderson |
+| Agent; Governor's Aide; Guest; Pirate; Westphalian Soldier | Chip Garnett |
 | Aristocrat | Carolann Page |
+| Aristocrat; Bulgarian Soldier; Cow; Fruit vendor; Pygmy; Sailor | Carlos Gorbea |
+| Aristocrat; Cartagenian; Houri | Becky McSpadden |
+| Aristocrat; Cunegonde; Houri; Whore | Kathryn Ritter |
+| Baron Von Thunder; Captain; Grand Inquisitor; Guest; Slave Driver | Joseph Palmieri |
 | Baroness Von Thunder | Mary Pat Green |
+| Baroness Von Thunder; Harpsichordist; Houri; Penitente; Steel Drummer | Mary Pat Green |
+| Botanist; Cartagenian; German; Guest; Judge Gomez; Man in Black; Pirate; Rich Jew | Jeff Keller |
+| Bulgarian Soldier; Cartagenian; Cow; Penitente; Sailor | Kelly Walters |
 | Candide | Mark Baker |
 | Cartagenian | Becky McSpadden |
+| Cartagenian; Houri; Penitente | Lynne Gannaway |
+| Chinese Coolie; Guest; Lion; Priest; Rosary Vendor; Sailor; Spanish Don; Westphalian Soldier | Jim Corti |
 | Cow | Kelly Walters |
 | Cunegonde | Kathryn Ritter |
 | Cunegonde | Maureen Brennan |
+| Dr. Pangloss; Governor; Host; Sage; Voltaire | Lewis J Stadlen |
 | Ensemble/Other Roles | Gail Boggs |
 | Ensemble/Other Roles | Lynne Gannaway |
 | Fruit vendor | Carlos Gorbea |
 | Grand Inquisitor | Joe Palmieri |
 | Guest | Jeff Keller |
+| Houri; Penitente; Whore | Gail Boggs |
 | Maximilian | Sam Freed |
 | Old Lady | June Gable |
 | Paquette | Deborah St Darr |
@@ -485,12 +751,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Recruiting Officer; Agent; Cartagenian; Eunuch; Huntsman; Priest; Sailor; Spanish Don | Jeff Keller | Understudy/Swing |
+| Baron Von Thunder; Captain; Grand Inquisitor; Guest; Slave Driver | Peter Vogt | Understudy/Swing |
+| Cow | Chip Garnett | Understudy/Swing |
+| Cunegonde | Kathryn Ritter | Understudy/Swing |
+| Dr. Pangloss; Governor; Host; Sage; Voltaire | Sam Freed | Understudy/Swing |
+| Maximilian | Robert Henderson | Understudy/Swing |
+| Old Lady | Renee Semes | Understudy/Swing |
+| Paquette | Lynne Gannaway | Understudy/Swing |
+| Swing | Rhoda Butler | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Candide | Kelly Walters | Replacement Performer |
+| Dr. Pangloss; Governor; Host; Sage; Voltaire | Charles Kimbrough | Replacement Performer |
+| Houri; Penitente; Whore | Lisa Wilkinson | Replacement Performer |
+| Swing | Holly Shunaman | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | John Mauceri, Paul Gemignani |
+| Orchestrator | Hershy Kay |
 | composer | Leonard Bernstein |
 | lyricist | Richard Wilbur |
 | musical director | John Mauceri |
@@ -500,6 +787,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Ruth Mitchell |
+| Choreography | Patricia Birch |
+| Director | Harold Prince |
 | assistant to the choreographer | Lynne Gannaway |
 | assistant to the director | Annette Brafman Meyers |
 | choreographer | Patricia Birch |
@@ -509,6 +799,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Eugene Lee, Franne Lee |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Eugene Lee, Franne Lee |
+| Sound Design | Robert Maybaum |
 | lighting designer | Tharon Musser |
 | scenic designer | Franne Lee |
 | sound designer | Robert Maybaum |
@@ -517,6 +811,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant Company Manager | Terry Grossman |
+| Company Manager | Howard Haines |
+| General Manager | Howard Haines |
+| Press Representative | Betty Lee Hunt Associates, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Terry Grossman |
 | general manager | Howard Haines |
@@ -527,6 +826,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Carlos Gorbea |
+| Production Stage Manager | George Martin, James Doolan |
+| Stage Manager | Errol Selsby |
 | production stage manager | George Martin |
 | stage manager | Errol Selsby |
 
@@ -538,6 +840,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional lyrics | John Latouche, Stephen Sondheim |
+| Based on the novel "Candide" by | Voltaire |
+| Book Adaptation | Hugh Wheeler |
+| Dance Captain | Carlos Gorbea |
+| Lyrics | Richard Wilbur |
+| Music | Leonard Bernstein |
+| Produced in conjunction with | Harold Prince, Ruth Mitchell |
+| Production Supervisor | Ruth Mitchell |
 | adaptation | Hugh Wheeler |
 | assistant to franne and eugene lee | Carrie Laurie Rosten |
 | assistant to tharon musser | Richard Winkler |
@@ -586,13 +896,13 @@ In a luxurious palazzo of Venice ("Money, Money, Money"), Cunegonde turns …
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

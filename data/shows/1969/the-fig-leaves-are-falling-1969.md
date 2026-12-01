@@ -13,7 +13,7 @@ dates:
   opening: "1969-01-02"
   closing: "1969-01-06"
 counts:
-  previews: null
+  previews: 17
   performances: 4
   intermissions: 1
 runtime_minutes: null
@@ -268,7 +268,128 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Harry Stone"
+      performer: "Barry Nelson"
+      person_id: "90489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Gelb; Queen Victoria"
+      performer: "Frank DeSal"
+      person_id: "35375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Marlene; Mildred"
+      performer: "Jean Even"
+      person_id: "53541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mao-Tse; Singer"
+      performer: "John Joy"
+      person_id: "57849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace; Singer"
+      performer: "Mara Landi"
+      person_id: "71956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hodgekins; Singer"
+      performer: "Joe McGrath"
+      person_id: "56420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cynthia; Singer"
+      performer: "Jocelyn McKay"
+      person_id: "56170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Queen of Scots; Singer"
+      performer: "Anna Pagan"
+      person_id: "5664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Walters; Singer"
+      performer: "Darrell Sandeen"
+      person_id: "21318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Tough Guy"
+      performer: "Lathan Sanford"
+      person_id: "64843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Marty"
+      performer: "Patrick Spohn"
+      person_id: "87260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Elizabeth Marsden"
+      performer: "Pat Trott"
+      person_id: "86876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Le Roy; Singer"
+      performer: "Alan Weeks"
+      person_id: "1956"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Charley Montgomery; Harry Stone"
+      performer: "Jack Drummond"
+      person_id: "50208"
+      covers: null
+      start: null
+      end: null
+    - character: "Lillian Stone"
+      performer: "Ellen Hanley"
+      person_id: "29940"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy"
+      performer: "Edmund Gaynes"
+      person_id: "27302"
+      covers: null
+      start: null
+      end: null
+    - character: "Cecelia"
+      performer: "Sherry Lambert"
+      person_id: "99822"
+      covers: null
+      start: null
+      end: null
+    - character: "Pookie Chapman"
+      performer: "Marilyne Mason"
+      person_id: "73886"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -292,6 +413,14 @@ people:
       role: "orchestrator"
       name: "Manny Albam"
       person_id: "71879"
+    - department: "music"
+      role: "Musical Director"
+      name: "Abba Bogin"
+      person_id: "513"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Manny Albam"
+      person_id: "71879"
     - department: "direction"
       role: "choreographer"
       name: "Eddie Gasper"
@@ -300,6 +429,14 @@ people:
       role: "director"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Eddie Gasper"
+      person_id: "26738"
     - department: "design"
       role: "costume designer"
       name: "\"ii\" Robert Mackintosh"
@@ -312,12 +449,39 @@ people:
       role: "scenic designer"
       name: "William Eckart"
       person_id: "110556"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "Producer"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Producer"
+      name: "Lawrence Carr"
+      person_id: "65265"
+    - role: "Producer"
+      name: "John Bowab"
+      person_id: "56939"
   crew:
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
     - role: "stage manager"
+      name: "Wallace Engelhardt"
+      person_id: "108820"
+    - role: "Production Stage Manager"
+      name: "Terence J. Little"
+      person_id: "pbp-terencejlittle"
+    - role: "Stage Manager"
       name: "Wallace Engelhardt"
       person_id: "108820"
   orchestra: []
@@ -366,11 +530,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -409,6 +571,7 @@ The production was a flop, with only four performances and negative critical rev
 | --- | --- |
 | Opened | 1969-01-02 |
 | Previewed from | — |
+| Previews | 17 |
 | Closed | 1969-01-06 |
 | Performances | 4 |
 | Intermissions | 1 |
@@ -428,6 +591,7 @@ No pre-Broadway engagement recorded.
 | Cecelia | Louise Quick |
 | Charley Montgomery | Jack Drummond |
 | Charley Montgomery | Kenneth Kimmins |
+| Cynthia; Singer | Jocelyn McKay |
 | Dancer | Tony Stevens |
 | Dancer | Charlene Ryan |
 | Dancer | Frank DeSal |
@@ -440,16 +604,28 @@ No pre-Broadway engagement recorded.
 | Dancer | Pi Douglass |
 | Dancer | Renata Powers |
 | Dancer | Sally Ransone |
+| Dancer; Elizabeth Marsden | Pat Trott |
+| Dancer; Gelb; Queen Victoria | Frank DeSal |
+| Dancer; Marlene; Mildred | Jean Even |
+| Dancer; Marty | Patrick Spohn |
+| Dancer; Tough Guy | Lathan Sanford |
+| Grace; Singer | Mara Landi |
+| Harry Stone | Barry Nelson |
 | Harry Stone | Barry Nelson |
 | Hodgekins | Joe McGrath |
+| Hodgekins; Singer | Joe McGrath |
 | Le Roy | Alan Weeks |
+| Le Roy; Singer | Alan Weeks |
 | Lillian Stone | Dorothy Loudon |
 | Lillian Stone | Ellen Hanley |
+| Mao-Tse; Singer | John Joy |
 | Marlene | Jean Even |
+| Mary Queen of Scots; Singer | Anna Pagan |
 | Mimsy | Marilyne Mason |
 | Mother-in-Law | Helon Blount |
 | Mr. Mittleman | Jay Barney |
 | Pookie Chapman | Jenny O'Hara |
+| Rev. Walters; Singer | Darrell Sandeen |
 | Singer | Darrell Sandeen |
 | Singer | Edmund Gaynes |
 | Singer | Jocelyn McKay |
@@ -463,12 +639,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy | Edmund Gaynes | Understudy/Swing |
+| Cecelia | Sherry Lambert | Understudy/Swing |
+| Charley Montgomery; Harry Stone | Jack Drummond | Understudy/Swing |
+| Lillian Stone | Ellen Hanley | Understudy/Swing |
+| Pookie Chapman | Marilyne Mason | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Manny Albam |
+| Musical Director | Abba Bogin |
 | composer | Albert Hague |
 | conductor | Jack Lee |
 | lyricist | Allan Sherman |
@@ -479,6 +667,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Eddie Gasper |
+| Director | George Abbott |
 | choreographer | Eddie Gasper |
 | director | George Abbott |
 
@@ -486,6 +676,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Mackintosh |
+| Lighting Design | Tharon Musser |
+| Scenic Design | William and Jean Eckart |
 | costume designer | "ii" Robert Mackintosh |
 | lighting designer | Tharon Musser |
 | scenic designer | William Eckart |
@@ -494,12 +687,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Lipsky, Lisa Lipsky |
+| Producer | John Bowab, Joseph Harris, Lawrence Carr |
 | press representative | Lisa Lipsky |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Terence J. Little |
+| Stage Manager | Wallace Engelhardt |
 | production stage manager | Terence Little |
 | stage manager | Wallace Engelhardt |
 
@@ -511,6 +708,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Allan Sherman |
+| Conducted | Jack Lee |
+| Dance Arrangements | Jack Lee |
+| Lyrics | Allan Sherman |
+| Music | Albert Hague |
 | settings | Jean Eckart |
 
 ## Box Office
@@ -538,14 +740,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

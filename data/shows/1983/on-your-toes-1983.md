@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-03-01"
   opening: "1983-03-06"
   closing: "1984-05-20"
 counts:
-  previews: null
+  previews: 7
   performances: 505
   intermissions: 1
 runtime_minutes: null
@@ -261,7 +261,235 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Princess Zenobia; Strip Tease Girl; Vera Barnova"
+      performer: "Natalia Makarova"
+      person_id: "83777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Galina Panova"
+      person_id: "pbp-galinapanova"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Valentina Kozlova"
+      person_id: "pbp-valentinakozlova"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marcia Lynn Watkins"
+      person_id: "72171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beggar; Konstantine Morrosine"
+      performer: "George de la Peña"
+      person_id: "pbp-georgedelapena"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kitty Carlisle"
+      person_id: "63986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hoofer; Junior"
+      performer: "Lara Teeter"
+      person_id: "64614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ali Shar; Oscar; Phil Dolan II"
+      performer: "Eugene J Anthony"
+      person_id: "32367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Messenger Boy; Ensemble"
+      performer: "Dean Badolato"
+      person_id: "22557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet leader"
+      performer: "Starr Danias"
+      person_id: "101001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet leader; Ensemble"
+      performer: "Alexander Filipov"
+      person_id: "2616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ahmud Ben B'Du; Ensemble; Stage Doorman"
+      performer: "David Gold"
+      person_id: "pbp-davidgold"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Woman Reporter; Lil Dolan"
+      performer: "Betty Ann Grove"
+      person_id: "10460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Miss Pinkerton"
+      performer: "Michaela Hughes"
+      person_id: "79318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Kringa Khan; Louie"
+      performer: "George Kmeck"
+      person_id: "38973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Stage Manager; Tap leader"
+      performer: "Dirk Lumbard"
+      person_id: "23641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anushka; Ensemble"
+      performer: "Tamara Mark"
+      person_id: "102992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cop; Ensemble; Joe McCall"
+      performer: "Jerry Mitchell"
+      person_id: "54992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Tap leader"
+      performer: "Dana Moore"
+      person_id: "20806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dimitri; Ensemble"
+      performer: "Chris Peterson"
+      person_id: "17758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lola"
+      performer: "Mary C Robare"
+      person_id: "75642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sidney Cohn"
+      performer: "Peter Marx"
+      person_id: "89322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ivan"
+      performer: "Don Steffy"
+      person_id: "24110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Boss; Cop; Hank Jay Smith"
+      performer: "Michael Vita"
+      person_id: "79264"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Vera Barnova"
+      performer: "Starr Danias"
+      person_id: "101001"
+      covers: null
+      start: null
+      end: null
+    - character: "Konstantine Morrosine"
+      performer: "Alexander Filipov"
+      person_id: "2616"
+      covers: null
+      start: null
+      end: null
+    - character: "Sergei Alexandrovitch"
+      performer: "David Gold"
+      person_id: "pbp-davidgold"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy Porterfield"
+      performer: "Michaela Hughes"
+      person_id: "79318"
+      covers: null
+      start: null
+      end: null
+    - character: "Junior; Phil Dolan II"
+      performer: "Dirk Lumbard"
+      person_id: "23641"
+      covers: null
+      start: null
+      end: null
+    - character: "Louie"
+      performer: "Jerry Mitchell"
+      person_id: "54992"
+      covers: null
+      start: null
+      end: null
+    - character: "Lil Dolan"
+      performer: "Dana Moore"
+      person_id: "20806"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Phil Dolan III"
+      performer: "Steven Ross"
+      person_id: "101701"
+      covers: null
+      start: null
+      end: null
+    - character: "Sidney Cohn"
+      performer: "Kirby Tepper"
+      person_id: "63913"
+      covers: null
+      start: null
+      end: null
+    - character: "Frankie Frayne"
+      performer: "Marcia Lynn Watkins"
+      person_id: "72171"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -289,6 +517,30 @@ people:
       role: "composer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Mauceri"
+      person_id: "58079"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Paul Schwartz"
+      person_id: "87976"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Schwartz"
+      person_id: "87976"
+    - department: "music"
+      role: "Conductor"
+      name: "John Kim Bell"
+      person_id: "pbp-johnkimbell"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "Jeffrey Klitz"
+      person_id: "54313"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Dirk Lumbard"
@@ -307,6 +559,22 @@ people:
       person_id: "38332"
     - department: "direction"
       role: "choreographer (additional choreography)"
+      name: "Peter Martins"
+      person_id: "89321"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Original Choreography"
+      name: "George Balanchine"
+      person_id: "38332"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "Additional Ballet Choreography"
       name: "Peter Martins"
       person_id: "89321"
     - department: "design"
@@ -329,6 +597,38 @@ people:
       role: "production designer"
       name: "Zack Brown"
       person_id: "112489"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "Wigs for Misses Makarova and Merrill"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Charles Eisen"
+      person_id: "16247"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Charles Eisen"
+      person_id: "16247"
+    - department: "design"
+      role: "Wig Design"
+      name: "Dennis Bergevin"
+      person_id: "pbp-dennisbergevin"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Dennis Bergevin"
+      person_id: "pbp-dennisbergevin"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Thomas Warren"
+      person_id: "104807"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ruth Roberts"
+      person_id: "97385"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -336,6 +636,30 @@ people:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Coordinating Producer"
+      name: "Charlene Harrington"
+      person_id: "pbp-charleneharrington"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "John Mauceri"
+      person_id: "58079"
+    - role: "Producer"
+      name: "Donald R. Seawell"
+      person_id: "pbp-donaldrseawell"
+    - role: "Producer"
+      name: "André Pastoria"
+      person_id: "4845"
+    - role: "Original Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Original Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
     - role: "stage manager"
       name: "Amy Pell"
@@ -346,8 +670,44 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Amy Pell"
+      person_id: "4416"
+    - role: "Assistant Stage Manager"
+      name: "Sarah Whitham"
+      person_id: "98824"
+    - role: "Assistant Stage Manager"
+      name: "Donnis Honeycutt"
+      person_id: "24501"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Jeff Lipham"
+      person_id: "pbp-jefflipham"
+      chair: null
+    - instrument: "Piano"
+      performer: "Jeffrey Klitz"
+      person_id: "54313"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Nancy Hess"
+      person_id: "83500"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Marguerite Hickey"
+      person_id: "pbp-margueritehickey"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Leslie Woodies"
+      person_id: "66794"
+      character: "Peggy Porterfield"
+    - role: "Replacement Performer"
+      name: "Leonid Kozlov"
+      person_id: "pbp-leonidkozlov"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -452,12 +812,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -494,7 +850,8 @@ On Your Toes marked the first time a Broadway musical made dramatic use of class
 | Field | Value |
 | --- | --- |
 | Opened | 1983-03-06 |
-| Previewed from | — |
+| Previewed from | 1983-03-01 |
+| Previews | 7 |
 | Closed | 1984-05-20 |
 | Performances | 505 |
 | Intermissions | 1 |
@@ -510,10 +867,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Messenger Boy; Ensemble | Dean Badolato |
 | A Woman Reporter | Betty Ann Grove |
+| A Woman Reporter; Lil Dolan | Betty Ann Grove |
+| Ahmud Ben B'Du; Ensemble; Stage Doorman | David Gold |
+| Ali Shar; Oscar; Phil Dolan II | Eugene J Anthony |
 | Anushka | Tamara Mark |
+| Anushka; Ensemble | Tamara Mark |
+| Ballet leader | Starr Danias |
+| Ballet leader; Ensemble | Alexander Filipov |
 | Ballet Leaders (Ballet) | Starr Danias |
+| Beggar; Konstantine Morrosine | George de la Peña |
 | Big Boss (Ballet) | Michael Vita |
+| Big Boss; Cop; Hank Jay Smith | Michael Vita |
+| Cop; Ensemble; Joe McCall | Jerry Mitchell |
+| Dimitri; Ensemble | Chris Peterson |
 | Ensemble | Wade Laboissonniere |
 | Ensemble | Chris Peterson |
 | Ensemble | Dana Moore |
@@ -528,7 +896,14 @@ No pre-Broadway engagement recorded.
 | Ensemble | Melody A Dye |
 | Ensemble | Robert Meadows |
 | Ensemble | Sandra Zigars |
+| Ensemble; Ivan | Don Steffy |
+| Ensemble; Kringa Khan; Louie | George Kmeck |
+| Ensemble; Lola | Mary C Robare |
+| Ensemble; Miss Pinkerton | Michaela Hughes |
+| Ensemble; Stage Manager; Tap leader | Dirk Lumbard |
+| Ensemble; Tap leader | Dana Moore |
 | Frankie Frayne | Christine Andreas |
+| Hoofer; Junior | Lara Teeter |
 | Ivan | Don Steffy |
 | Konstantine Morrosine | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Lola | Mary C Robare |
@@ -537,10 +912,16 @@ No pre-Broadway engagement recorded.
 | Peggy Porterfield | Dina Merrill |
 | Phil Dolan III (Junior) | Lara Teeter |
 | Princess Zenobia (Ballet) | Natalia Makarova |
+| Princess Zenobia; Strip Tease Girl; Vera Barnova | Natalia Makarova |
 | Sergei Alexandrovitch | George S Irving |
+| Sidney Cohn | Peter Marx |
 | Sidney Cohn | Peter Slutsker |
 | Stage Doorman | David Goldstein |
 | Tap Leaders (Ballet) | Dirk Lumbard |
+| Unnamed role | Kitty Carlisle |
+| Unnamed role | Marcia Lynn Watkins |
+| Unnamed role | Galina Panova |
+| Unnamed role | Valentina Kozlova |
 | Young Phil Dolan III | Steven Ross |
 | Young Phil Dolan III | Philip Arthur Ross |
 
@@ -548,12 +929,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Frankie Frayne | Marcia Lynn Watkins | Understudy/Swing |
+| Junior; Phil Dolan II | Dirk Lumbard | Understudy/Swing |
+| Konstantine Morrosine | Alexander Filipov | Understudy/Swing |
+| Lil Dolan | Dana Moore | Understudy/Swing |
+| Louie | Jerry Mitchell | Understudy/Swing |
+| Peggy Porterfield | Michaela Hughes | Understudy/Swing |
+| Sergei Alexandrovitch | David Gold | Understudy/Swing |
+| Sidney Cohn | Kirby Tepper | Understudy/Swing |
+| Vera Barnova | Starr Danias | Understudy/Swing |
+| Young Phil Dolan III | Steven Ross | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Nancy Hess | Replacement Performer |
+| Ensemble | Marguerite Hickey | Replacement Performer |
+| Peggy Porterfield | Leslie Woodies | Replacement Performer |
+| Performer | Leonid Kozlov | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Paul Schwartz |
+| Choral Arrangements | Jeffrey Klitz |
+| Conductor | John Kim Bell, Paul Schwartz |
+| Music Orchestrations | Hans Spialek |
+| Musical Director | John Mauceri |
 | composer | Richard Rodgers |
 | conductor | Paul Schwartz |
 | lyricist | Lorenz Hart |
@@ -565,6 +971,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Ballet Choreography | Peter Martins |
+| Choreographer | Donald Saddler |
+| Director | George Abbott |
+| Original Choreography | George Balanchine |
 | assistant to the choreographer | Dirk Lumbard |
 | choreographer | Donald Saddler |
 | choreographer (additional choreography) | Peter Martins |
@@ -575,6 +985,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Ruth Roberts |
+| Assistant Scenic Design | Thomas Warren |
+| Lighting Design | John McLain |
+| Make-Up Design | Charles Eisen, Dennis Bergevin |
+| Wig Design | Charles Eisen, Dennis Bergevin |
+| Wigs for Misses Makarova and Merrill | Paul Huntley |
 | assistant lighting designer | Ruth Roberts |
 | assistant scenic designer | Thomas Warren |
 | lighting designer | John McLain |
@@ -585,6 +1001,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Don Josephson, Fred Golden |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Edwin Blacker |
+| Coordinating Producer | Charlene Harrington |
+| General Manager | C Edwin Knill, Charlene Harrington |
+| General Press Representative | Jeffrey Richards Associates |
+| Original Producer | The American National Theatre and Academy, The John F. Kennedy Center for the Performing Arts |
+| Producer | Alfred De Liagre, Jr., André Pastoria, Donald R. Seawell, John Mauceri, Roger L Stevens |
 | advertising | Ash  LeDonne |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Edwin Blacker |
@@ -597,18 +1021,33 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Donnis Honeycutt, Sarah Whitham |
+| Production Stage Manager | William Dodds |
+| Stage Manager | Amy Pell |
 | assistant stage manager | Sarah Whitham |
 | production stage manager | William Dodds |
 | stage manager | Amy Pell |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano | Jeff Lipham, Jeffrey Klitz |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Ballet Dance Captain | Alexander Filipov |
+| Ballet Mistress | Susan Hendl, Susan Pilarre |
+| Book | George Abbott, Lorenz Hart, Richard Rodgers |
+| Coordination of Music Materials | John A. McGlinn |
+| Dance Captain | Dirk Lumbard |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
+| Music Contractor | John Kim Bell |
+| Production Design | Zack Brown |
+| Production Soundman | Jan Nebozenko |
 | assistant to mr. de liagre | Dorothy Spellman |
 | production associate | Jean Bankier |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -649,14 +1088,11 @@ At a rehearsal, Morrosine's jealousy of Junior escalates, he fights with Sergei 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

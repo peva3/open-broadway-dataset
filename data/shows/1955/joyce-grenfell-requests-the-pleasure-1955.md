@@ -74,22 +74,77 @@ people:
       role: "composer"
       name: "Richard Addinsell"
       person_id: "92459"
+    - department: "music"
+      role: "Musical Director"
+      name: "George Bauer"
+      person_id: "pbp-georgebauer"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Clare Grundman"
+      person_id: "18568"
     - department: "direction"
       role: "director (staging)"
       name: "Laurier Lister"
       person_id: "65211"
+    - department: "direction"
+      role: "Staging"
+      name: "Laurier Lister"
+      person_id: "65211"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Wendy Toye"
+      person_id: "pbp-wendytoye"
+    - department: "direction"
+      role: "Choreographer"
+      name: "John Heawood"
+      person_id: "57687"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Alfred Rodrigues"
+      person_id: "pbp-alfredrodrigues"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Beryl Kaye"
+      person_id: "10120"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Paddy Stone"
+      person_id: "86550"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Irving Davies"
+      person_id: "48737"
     - department: "design"
       role: "scenic designer"
       name: "Victor Stiebel"
       person_id: "107246"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "Producers Theatre"
       person_id: "90447"
+    - role: "Producer"
+      name: "Lyn Austin"
+      person_id: "70353"
+    - role: "Producer"
+      name: "Thomas Noyes"
+      person_id: "104679"
+    - role: "Producer"
+      name: "The Producers Theatre"
+      person_id: "103880"
   crew:
     - role: "stage manager"
       name: "Charles Pratt Jr."
       person_id: "16849"
+    - role: "Stage Manager"
+      name: "Charles Pratt Jr."
+      person_id: "16849"
+    - role: "Stage Manager"
+      name: "Stephen Gardner"
+      person_id: "101271"
   orchestra: []
   replacements: []
 box_office:
@@ -153,6 +208,7 @@ sources:
 | --- | --- |
 | Opened | 1955-10-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-12-03 |
 | Performances | 64 |
 | Intermissions | 1 |
@@ -179,10 +235,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Clare Grundman |
+| Musical Director | George Bauer |
 | composer | Richard Addinsell |
 | composer (additional music) | Donald Swann |
 | lyricist | Joyce Grenfell |
@@ -191,18 +253,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Alfred Rodrigues, Beryl Kaye, Irving Davies, John Heawood, Paddy Stone, Wendy Toye |
+| Staging | Laurier Lister |
 | director (staging) | Laurier Lister |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Paul Morrison |
 | scenic designer | Victor Stiebel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Norman Maibaum |
+| Press Representative | Barry Hyams, Martin Schwartz |
+| Producer | Lyn Austin, The Producers Theatre, Thomas Noyes |
 | company manager | Norman Maibaum |
 | press representative | Martin Schwartz |
 | producer | Producers Theatre |
@@ -211,6 +279,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Charles Pratt Jr., Stephen Gardner |
 | stage manager | Charles Pratt Jr. |
 
 ## Orchestra
@@ -221,6 +290,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | George Bauer |
+| Book | Joyce Grenfell |
+| Decor | David De Bethel, Joan De Bethel, Peter Rice, Stanley Moore, Victor Stiebel |
+| Lyrics | Joyce Grenfell |
+| Music | Richard Addinsell |
+| Scenic Supervision | Paul Morrison |
 | settings (decor) | Joan De Bethel |
 
 ## Box Office

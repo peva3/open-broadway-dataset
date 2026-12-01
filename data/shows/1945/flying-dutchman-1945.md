@@ -179,6 +179,7 @@ sources:
 | --- | --- |
 | Opened | 1945-10-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-10-27 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -209,6 +210,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

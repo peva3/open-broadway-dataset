@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-09-14"
-  closing: null
+  closing: "1934-09-30"
 counts:
   previews: null
   performances: 11
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1934-09-14"
-      end: null
+      end: "1934-09-30"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "William Post"
+      person_id: "111328"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,14 +164,28 @@ people:
       role: "director (staging)"
       name: "Walter Hart"
       person_id: "109097"
+    - department: "direction"
+      role: "Staging"
+      name: "Walter Hart"
+      person_id: "109097"
     - department: "design"
       role: "scenic designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Scenic Design"
       name: "P Dodd Ackerman"
       person_id: "86450"
   producers:
     - role: "producer"
       name: "M S Schlesinger"
       person_id: "70805"
+    - role: "Producer"
+      name: "M S Schlesinger"
+      person_id: "70805"
+    - role: "Producer"
+      name: "G. S. Schlesinger"
+      person_id: "pbp-gsschlesinger"
   crew: []
   orchestra: []
   replacements: []
@@ -201,7 +222,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -231,12 +251,13 @@ sources:
 | --- | --- |
 | Opened | 1934-09-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-09-30 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -260,6 +281,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Fowler | Helen Ray |
 | Mrs. Humiston | Maud Durand |
 | Mrs. Newton | Aline McDermott |
+| Performer | William Post |
 | Russ Crosby | Philippe De Lacy |
 | Stuart Mason | Robert Henderson |
 | Tom Gibbs | William Post Jr. |
@@ -270,6 +292,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -278,18 +304,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Walter Hart |
 | director (staging) | Walter Hart |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | G. S. Schlesinger, M S Schlesinger |
 | producer | M S Schlesinger |
 
 ## Stage Crew
@@ -304,6 +333,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles Divine |
 | playwright | Charles Divine |
 
 ## Box Office
@@ -324,7 +354,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

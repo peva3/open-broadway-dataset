@@ -44,12 +44,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Peter, Paul &amp; Mary"
+      person_id: "pbp-peterpaulampmary"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Robert DeCormier"
+      person_id: "93973"
+    - department: "music"
+      role: "Musical Director"
       name: "Robert DeCormier"
       person_id: "93973"
     - department: "design"
@@ -60,6 +71,14 @@ people:
       role: "lighting designer"
       name: "Marc B Weiss"
       person_id: "71979"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leo B Meyer"
+      person_id: "66033"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -67,8 +86,20 @@ people:
     - role: "producer"
       name: "The Nederlander Organization"
       person_id: "103852"
+    - role: "Producer"
+      name: "Guber / Gross Productions"
+      person_id: "pbp-gubergrossproductions"
+    - role: "Producer"
+      name: "The Nederlander Organization"
+      person_id: "103852"
+    - role: "Producer"
+      name: "Minskoff Organization"
+      person_id: "80349"
   crew:
     - role: "production manager"
+      name: "Shelley Belusar"
+      person_id: "99707"
+    - role: "Production Manager"
       name: "Shelley Belusar"
       person_id: "99707"
   orchestra: []
@@ -134,6 +165,7 @@ sources:
 | --- | --- |
 | Opened | 1986-03-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1986-03-23 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -151,6 +183,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bassist | Dick Kniss |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Peter, Paul &amp; Mary |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -158,10 +191,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Robert DeCormier |
 | musical director | Robert DeCormier |
 
 ## Direction and Choreography
@@ -172,6 +210,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | Leo B Meyer |
 | lighting designer | Marc B Weiss |
 | scenic designer | Leo B Meyer |
 
@@ -179,6 +219,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Tract Advertising |
+| Company Manager | Stephen H Arnold |
+| General Press Representative | Mark Goldstaub Public Relations |
+| Producer | Guber / Gross Productions, Minskoff Organization, The Nederlander Organization |
 | advertising | Tract Advertising |
 | company manager | Stephen Arnold |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -189,6 +233,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Shelley Belusar |
 | production manager | Shelley Belusar |
 
 ## Orchestra
@@ -199,6 +244,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Fritz / Turner Management |
 | theatre owner / operator | Minskoff Organization |
 
 ## Box Office

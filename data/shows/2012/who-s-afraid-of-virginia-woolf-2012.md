@@ -13,13 +13,13 @@ dates:
   opening: "2012-10-13"
   closing: "2013-03-03"
 counts:
-  previews: null
+  previews: 17
   performances: 159
   intermissions: 2
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2012-10-13"
       end: "2013-03-03"
@@ -58,7 +58,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "George"
+      performer: "Tony Ward"
+      person_id: "105988"
+      covers: null
+      start: null
+      end: null
+    - character: "Martha"
+      performer: "Deirdre Madigan"
+      person_id: "22802"
+      covers: null
+      start: null
+      end: null
+    - character: "Nick"
+      performer: "Zach Shaffer"
+      person_id: "112463"
+      covers: null
+      start: null
+      end: null
+    - character: "Honey"
+      performer: "Nicole Lowrance"
+      person_id: "84787"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -66,6 +90,18 @@ people:
       role: "director"
       name: "Pam MacKinnon"
       person_id: "86599"
+    - department: "direction"
+      role: "Director"
+      name: "Pam MacKinnon"
+      person_id: "86599"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Lori Wolter Hudson"
+      person_id: "pbp-loriwolterhudson"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Nick Sandys"
+      person_id: "pbp-nicksandys"
     - department: "design"
       role: "lighting designer"
       name: "Allen Lee Hughes"
@@ -82,11 +118,126 @@ people:
       role: "sets designer"
       name: "Todd Buonopane"
       person_id: "105217"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Todd Rosenthal"
+      person_id: "105249"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nan Cibula Jenkins"
+      person_id: "83351"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "Sound Design"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Sound Design"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joshua Benghiat"
+      person_id: "pbp-joshuabenghiat"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Scenic Designer Assistant"
+      name: "Sean Renfro"
+      person_id: "pbp-seanrenfro"
+    - department: "design"
+      role: "Scenic Designer Assistant"
+      name: "Scott A. Davis"
+      person_id: "pbp-scottadavis"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Angela Harner"
+      person_id: "pbp-angelaharner"
   producers:
     - role: "producer"
       name: "Will Trice"
       person_id: "110056"
-  crew: []
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Susan Quint Gallin"
+      person_id: "pbp-susanquintgallin"
+    - role: "Producer"
+      name: "Mary Lu Roffe"
+      person_id: "pbp-maryluroffe"
+    - role: "Producer"
+      name: "Kit Seidel"
+      person_id: "pbp-kitseidel"
+    - role: "Producer"
+      name: "Amy Danis"
+      person_id: "4353"
+    - role: "Producer"
+      name: "Mark Johannes"
+      person_id: "pbp-markjohannes"
+    - role: "Producer"
+      name: "Patty Baker"
+      person_id: "pbp-pattybaker"
+    - role: "Producer"
+      name: "Mark S. Golub &amp; David S. Golub"
+      person_id: "pbp-marksgolubampdavidsgolub"
+    - role: "Producer"
+      name: "Richard Gross"
+      person_id: "pbp-richardgross"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Cheryl Lachowicz"
+      person_id: "pbp-cheryllachowicz"
+    - role: "Producer"
+      name: "Michael Palitz"
+      person_id: "pbp-michaelpalitz"
+    - role: "Producer"
+      name: "Dramatic Forces"
+      person_id: "pbp-dramaticforces"
+    - role: "Producer"
+      name: "Angelina Fiordellisi"
+      person_id: "5010"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "Ken Greiner"
+      person_id: "pbp-kengreiner"
+    - role: "Producer"
+      name: "Kathleen K Johnson"
+      person_id: "62494"
+    - role: "Producer"
+      name: "Kirmser Ponturo Group"
+      person_id: "pbp-kirmserponturogroup"
+    - role: "Producer"
+      name: "Will Trice"
+      person_id: "110056"
+    - role: "Producer"
+      name: "GFOUR Productions"
+      person_id: "37418"
+    - role: "Assistant Producer"
+      name: "Michael Crea"
+      person_id: "78554"
+    - role: "Assistant Producer"
+      name: "PJ Miller"
+      person_id: "86525"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Malcolm Ewen"
+      person_id: "71758"
+    - role: "Stage Manager"
+      name: "James Latus"
+      person_id: "51788"
   orchestra: []
   replacements: []
 box_office:
@@ -302,12 +453,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -333,7 +481,7 @@ sources:
 
 # Who's Afraid of Virginia Woolf?
 
-*Revival play · opened 13 October 2012 at the Booth Theatre (Broadway), New York*
+*Revival play · opened 13 October 2012 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -347,11 +495,12 @@ Who's Afraid of Virginia Woolf? won both the 1963 Tony Award for Best Play and t
 | --- | --- |
 | Opened | 2012-10-13 |
 | Previewed from | 2012-09-27 |
+| Previews | 17 |
 | Closed | 2013-03-03 |
 | Performances | 159 |
 | Intermissions | 2 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -371,7 +520,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| George | Tony Ward | Understudy/Swing |
+| Honey | Nicole Lowrance | Understudy/Swing |
+| Martha | Deirdre Madigan | Understudy/Swing |
+| Nick | Zach Shaffer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -381,12 +539,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Lori Wolter Hudson |
+| Director | Pam MacKinnon |
+| Fight Director | Nick Sandys |
 | director | Pam MacKinnon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Angela Harner |
+| Associate Lighting Designer | Joshua Benghiat |
+| Associate Sound Designer | Christopher Cronin |
+| Costume Design | Nan Cibula Jenkins |
+| Lighting Design | Allen Lee Hughes |
+| Scenic Design | Todd Rosenthal |
+| Scenic Designer Assistant | Scott A. Davis, Sean Renfro |
+| Sound Design | Michael Bodeen, Rob Milburn |
 | costume designer | Nan Cibula Jenkins |
 | lighting designer | Allen Lee Hughes |
 | sets designer | Todd Buonopane |
@@ -396,12 +565,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Producer | Michael Crea, PJ Miller |
+| Casting | Erica Daniels |
+| Company Manager | Andy Jones |
+| General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing Service | Broadway's+Best+Shows |
+| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Laura Kaplow-Goldman, Thomas Raynor |
+| Producer | Amy Danis, Angelina Fiordellisi, Caiola Productions, Cheryl Lachowicz, Dramatic Forces, GFOUR Productions, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Kathleen K Johnson, Ken Greiner, Kirmser Ponturo Group, Kit Seidel, Mark Johannes, Mark S. Golub &amp; David S. Golub, Mary Lu Roffe, Michael Palitz, Patty Baker, Richard Gross, Susan Quint Gallin, Will Trice |
 | general manager richards / climan, inc. | Tamar Climan |
 | producer | Will Trice |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Malcolm Ewen |
+| Stage Manager | James Latus |
 
 ## Orchestra
 
@@ -411,6 +591,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Digital Outreach & Website | Serino Coyne |
+| Fight Captain | Carrie Coon |
+| General Management | RichardsCliman Inc |
+| Original Production | Steppenwolf Theatre Company |
+| Playwright | Edward Albee |
+| Production Photographer | Michael Brosilow |
+| Subsequent Production | Arena Stage |
+| Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
 | playwright | Edward Albee |
 
 ## Box Office
@@ -461,13 +649,9 @@ In …
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

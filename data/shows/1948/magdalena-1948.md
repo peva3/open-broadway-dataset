@@ -520,6 +520,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Conchita; Singer"
+      performer: "Betty Brusher"
+      person_id: "10512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant; Soldier"
+      performer: "Ralph Graves"
+      person_id: "91070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailadora; Dancer"
+      performer: "Marie Groscup"
+      person_id: "73496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John King"
+      person_id: "pbp-johnking"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cigarette Girl; Singer"
+      performer: "Christine Matsios"
+      person_id: "17948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant; Soldier"
+      performer: "Robert Meser"
+      person_id: "94537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Danseuse"
+      performer: "Lorraine Miller"
+      person_id: "68749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant; Soldier"
+      performer: "Maurice Monte"
+      person_id: "77200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Domo; Singer"
+      performer: "Roy Raymond"
+      person_id: "96611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant; Soldier"
+      performer: "Arthur Veiga"
+      person_id: "7360"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -540,6 +610,14 @@ people:
       role: "choral director"
       name: "Robert Zeller"
       person_id: "95029"
+    - department: "music"
+      role: "Musical Director"
+      name: "Arthur Kay"
+      person_id: "7105"
+    - department: "music"
+      role: "Choral Director"
+      name: "Robert Zeller"
+      person_id: "95029"
     - department: "direction"
       role: "assistant choreographer"
       name: "Gwen Verdon"
@@ -548,7 +626,38 @@ people:
       role: "director (staging)"
       name: "Jules Dassin"
       person_id: "60849"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Jules Dassin"
+      person_id: "60849"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jack Cole"
+      person_id: "50150"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Gwen Verdon"
+      person_id: "42421"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "George Martin"
+      person_id: "39096"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+  producers:
+    - role: "Producer"
+      name: "Edwin Lester"
+      person_id: "28526"
   crew: []
   orchestra: []
   replacements: []
@@ -622,6 +731,7 @@ Magdalena: a Musical Adventure is a folk operetta in two acts with music by Heit
 | --- | --- |
 | Opened | 1948-09-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-12-04 |
 | Performances | 88 |
 | Intermissions | 1 |
@@ -638,12 +748,15 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bailadora | Marie Groscup |
+| Bailadora; Dancer | Marie Groscup |
 | Chanteuse | Betty Huff |
 | Chico | Patricia Kirkland |
 | Child | Fred Cuelar |
 | Child | Patrick Kirk |
 | Child | Peter De Bear |
 | Child | Rosarita Varela |
+| Cigarette Girl; Singer | Christine Matsios |
+| Conchita; Singer | Betty Brusher |
 | Dancer | Sue Remos |
 | Dancer | Verne Miller |
 | Dancer | Bill Miller |
@@ -660,12 +773,14 @@ No pre-Broadway engagement recorded.
 | Dancer | Ralph Smith |
 | Dancer | Rita Charise |
 | Dancer | Robert Thompson |
+| Dancer; Danseuse | Lorraine Miller |
 | Danseuse | Lorraine Miller |
 | Doctor Lopez | Carl Milletaire |
 | General Carabana | Hugo Haas |
 | Juan | Leonard Morganthaler |
 | Major Blanco | Ferdinand Hilt |
 | Major Domo | Roy Raymond |
+| Major Domo; Singer | Roy Raymond |
 | Manuel | Peter Fields |
 | Maria | Dorothy Sarnoff |
 | Padre Josef | Gerhard Pechner |
@@ -674,6 +789,10 @@ No pre-Broadway engagement recorded.
 | Servant | Arthur Veiga |
 | Servant | Ralph Graves |
 | Servant | Robert Meser |
+| Servant; Soldier | Arthur Veiga |
+| Servant; Soldier | Maurice Monte |
+| Servant; Soldier | Ralph Graves |
+| Servant; Soldier | Robert Meser |
 | Singer | Sofia Derue |
 | Singer | Stanley Roseman |
 | Singer | Stephen Esail |
@@ -702,6 +821,7 @@ No pre-Broadway engagement recorded.
 | Singer | Ralph Angell |
 | Singer | Robert Hudson |
 | Singer | Ross Lynch |
+| Singer | John King |
 | Soldier | Maurice Monte |
 | Solis | Melva Niles |
 | Teresa | Irra Petina |
@@ -714,10 +834,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Robert Zeller |
+| Musical Director | Arthur Kay |
 | choral director | Robert Zeller |
 | lyricist | Robert Wright |
 | musical director | Arthur Kay |
@@ -727,16 +853,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | George Martin, Gwen Verdon |
+| Choreographer | Jack Cole |
+| Staging | Jules Dassin |
 | assistant choreographer | Gwen Verdon |
 | director (staging) | Jules Dassin |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Edwin Lester |
 
 ## Stage Crew
 
@@ -750,6 +885,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Frederick Hazlitt Brennan, Homer Curran |
+| Dance Captain | Matt Mattox |
+| Lyrics | George Forrest, Robert Wright |
+| Music | Heitor Villa Lobos |
+| Presented by | Homer Curran |
 | costumes | Irene Sharaff |
 | dance captain | Matt Mattox |
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-09-14"
-  closing: null
+  closing: "1931-10-01"
 counts:
   previews: null
   performances: 48
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1931-09-14"
-      end: null
+      end: "1931-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -108,8 +108,19 @@ people:
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
       person_id: "44489"
+    - department: "direction"
+      role: "Staging"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
+    - department: "direction"
+      role: "Staging"
+      name: "Lawrence Bolton"
+      person_id: "65253"
   producers:
     - role: "producer"
+      name: "Robert V Newman"
+      person_id: "94919"
+    - role: "Producer"
       name: "Robert V Newman"
       person_id: "94919"
   crew: []
@@ -148,7 +159,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -170,7 +180,7 @@ sources:
 
 # Old Man Murphy
 
-*Revival play · opened 14 September 1931 at the Hudson Theatre (Broadway), New York*
+*Revival play · opened 14 September 1931 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -178,12 +188,13 @@ sources:
 | --- | --- |
 | Opened | 1931-09-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-10-01 |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -210,6 +221,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +233,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harry Wagstaff Gribble, Lawrence Bolton |
 | director (staging) | Harry Wagstaff Gribble |
 
 ## Design
@@ -228,6 +244,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Robert V Newman |
 | producer | Robert V Newman |
 
 ## Stage Crew
@@ -242,6 +259,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harry Wagstaff Gribble, Patrick Kearney |
 | playwright | Patrick Kearney |
 
 ## Box Office
@@ -262,7 +280,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

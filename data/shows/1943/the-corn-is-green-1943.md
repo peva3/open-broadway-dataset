@@ -177,12 +177,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tom Goronwy Jones"
+      performer: "Tom Emlyn Williams"
+      person_id: "105377"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - department: "direction"
+      role: "Director"
       name: "Herman Shumlin"
       person_id: "46845"
     - department: "design"
@@ -193,7 +204,18 @@ people:
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
+  producers:
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
   crew: []
   orchestra: []
   replacements: []
@@ -266,6 +288,7 @@ The Corn Is Green is a 1938 semi-autobiographical play by Welsh dramatist and ac
 | --- | --- |
 | Opened | 1943-05-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-06-19 |
 | Performances | 56 |
 | Intermissions | 0 |
@@ -301,6 +324,7 @@ No pre-Broadway engagement recorded.
 | Robbart Robbatch | Patrick O'Connor |
 | Sarah Pugh | Gwyneth Hughes |
 | The Squire | Lewis L Russell |
+| Tom Goronwy Jones | Tom Emlyn Williams |
 | Will Hughes | Bert Kalmar |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -308,6 +332,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -317,18 +345,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herman Shumlin |
 | director | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps |
+| Scenic Design | Howard Bay |
 | costume designer | Ernest Schrapps |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Herman Shumlin |
 
 ## Stage Crew
 
@@ -342,6 +375,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Emlyn Williams |
 | playwright | Emlyn Williams |
 
 ## Box Office

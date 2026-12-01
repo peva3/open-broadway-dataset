@@ -269,6 +269,10 @@ people:
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "costume designer"
       name: "Billy Livingston"
@@ -277,8 +281,19 @@ people:
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Billy Livingston"
+      person_id: "11564"
   producers:
     - role: "producer"
+      name: "Michael Todd"
+      person_id: "79229"
+    - role: "Producer"
       name: "Michael Todd"
       person_id: "79229"
   crew:
@@ -286,6 +301,12 @@ people:
       name: "Franklin Heller"
       person_id: "36174"
     - role: "assistant stage manager"
+      name: "Robert Downing"
+      person_id: "93998"
+    - role: "Stage Manager"
+      name: "Franklin Heller"
+      person_id: "36174"
+    - role: "Assistant Stage Manager"
       name: "Robert Downing"
       person_id: "93998"
   orchestra: []
@@ -361,6 +382,7 @@ The play was later adapted into the 1946 film Doll Face directed by Lewis Seiler
 | --- | --- |
 | Opened | 1943-10-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-11-20 |
 | Performances | 36 |
 | Intermissions | 0 |
@@ -416,6 +438,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -424,12 +450,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Billy Livingston |
+| Scenic Design | Frederick Fox |
 | costume designer | Billy Livingston |
 | scenic designer | Frederick Fox |
 
@@ -437,6 +466,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Company Manager | Louis Epstein |
+| Press Representative | Frank Goodman, Lewis Harmon |
+| Producer | Michael Todd |
 | advertising | Lawrence Weiner |
 | company manager | Louis Epstein |
 | press representative | Lewis Harmon |
@@ -446,6 +479,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert Downing |
+| Stage Manager | Franklin Heller |
 | assistant stage manager | Robert Downing |
 | stage manager | Franklin Heller |
 
@@ -457,6 +492,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Gypsy Rose Lee |
 | playwright | Gypsy Rose Lee |
 | theatre owner / operator | Plymouth Theatre Corporation |
 

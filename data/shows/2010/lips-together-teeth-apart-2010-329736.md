@@ -67,6 +67,7 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No verified New York theatre recorded."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -105,6 +106,7 @@ Lips Together, Teeth Apart is a 1991 American play written by Terrence McNally. 
 | --- | --- |
 | Opened | 2010-04-29 |
 | Previewed from | 2010-04-09 |
+| Previews | unknown |
 | Closed | 2010-06-20 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -123,6 +125,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -172,6 +178,7 @@ A gay community in Fire Island provides an unlikely setting for two straight cou
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No verified New York theatre recorded.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

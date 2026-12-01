@@ -206,12 +206,26 @@ people:
       role: "director (staging)"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Staging"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
   producers:
     - role: "producer"
+      name: "Philip Dunning"
+      person_id: "89708"
+    - role: "Producer"
+      name: "George Abbott"
+      person_id: "38274"
+    - role: "Producer"
       name: "Philip Dunning"
       person_id: "89708"
   crew:
@@ -221,8 +235,21 @@ people:
     - role: "stage manager"
       name: "Joseph Crehan"
       person_id: "59512"
+    - role: "Stage Manager"
+      name: "Joseph Crehan"
+      person_id: "59512"
+    - role: "Assistant Stage Manager"
+      name: "J Ascher Smith"
+      person_id: "49260"
+    - role: "Assistant Stage Manager"
+      name: "Cliffman Jewel"
+      person_id: "19053"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert Brill"
+      person_id: "93798"
+      character: "Gateman"
 box_office:
   source: null
   first_week: null
@@ -291,6 +318,7 @@ Twentieth Century is a 1932 play by Ben Hecht and Charles MacArthur based on the
 | --- | --- |
 | Opened | 1932-12-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-05-20 |
 | Performances | 152 |
 | Intermissions | 0 |
@@ -337,6 +365,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gateman | Robert Brill | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -345,18 +379,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Abbott |
 | director (staging) | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Carl Fisher |
+| Press Representative | Richard Maney |
+| Producer | George Abbott, Philip Dunning |
 | company manager | Carl Fisher |
 | press representative | Richard Maney |
 | producer | Philip Dunning |
@@ -365,6 +404,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Cliffman Jewel, J Ascher Smith |
+| Stage Manager | Joseph Crehan |
 | assistant stage manager | J Ascher Smith |
 | stage manager | Joseph Crehan |
 
@@ -376,6 +417,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Charles Bruce Millholland |
+| Writer | Ben Hecht, Charles MacArthur |
 | playwright | Charles MacArthur |
 | source material (based on play) | Charles B Milholland |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

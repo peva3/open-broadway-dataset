@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-09-24"
-  closing: null
+  closing: "1929-11-19"
 counts:
   previews: null
   performances: 62
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1929-09-24"
-      end: null
+      end: "1929-11-19"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Bearded Chess-Player"
+      performer: "Stanislaw Sarmatoff"
+      person_id: "100829"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,16 +178,34 @@ people:
       role: "director"
       name: "Elmer Rice"
       person_id: "30168"
+    - department: "direction"
+      role: "Director"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "design"
       role: "scenic designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Costume Design"
       name: "Robert Edmond Jones"
       person_id: "94044"
   producers:
     - role: "producer"
       name: "Lewis E Gensler"
       person_id: "67013"
+    - role: "Producer"
+      name: "Lewis E Gensler"
+      person_id: "67013"
   crew:
     - role: "stage manager"
+      name: "Albert West"
+      person_id: "2283"
+    - role: "Stage Manager"
       name: "Albert West"
       person_id: "2283"
   orchestra: []
@@ -218,7 +243,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -247,12 +271,13 @@ sources:
 | --- | --- |
 | Opened | 1929-09-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-11-19 |
 | Performances | 62 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -262,6 +287,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Bearded Chess-Player | Stanislaw Sarmatoff |
 | A Bearded Chess-Player | S Sarmatoff |
 | A Maid | Helen Shea |
 | A Small Chess-Player | Gregory Dniestroff |
@@ -288,6 +314,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -296,18 +326,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elmer Rice |
 | director | Elmer Rice |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Edmond Jones |
+| Scenic Design | Robert Edmond Jones |
 | scenic designer | Robert Edmond Jones |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | John Leffler |
+| Press Representative | Phyllis Perlman |
+| Producer | Lewis E Gensler |
 | general manager | John Leffler |
 | press representative | Phyllis Perlman |
 | producer | Lewis E Gensler |
@@ -316,6 +352,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Albert West |
 | stage manager | Albert West |
 
 ## Orchestra
@@ -326,6 +363,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elmer Rice |
 | playwright | Elmer Rice |
 
 ## Box Office
@@ -346,7 +384,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-02-20"
   opening: "1999-03-11"
   closing: "1999-05-30"
 counts:
-  previews: null
+  previews: 22
   performances: 93
   intermissions: 0
 runtime_minutes: null
@@ -135,7 +135,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Henry II"
+      performer: "Jonathan Peck"
+      person_id: "59175"
+      covers: null
+      start: null
+      end: null
+    - character: "Eleanor"
+      performer: "Patricia Hodges"
+      person_id: "87010"
+      covers: null
+      start: null
+      end: null
+    - character: "Philip; Richard Lionheart"
+      performer: "Reuben Jackson"
+      person_id: "92291"
+      covers: null
+      start: null
+      end: null
+    - character: "Geoffrey; John"
+      performer: "Brian Ibsen"
+      person_id: "12877"
+      covers: null
+      start: null
+      end: null
+    - character: "Alais"
+      performer: "Lauren Stamile"
+      person_id: "65098"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -159,6 +189,50 @@ people:
       role: "roundabout administrative director"
       name: "Sydney Davolos"
       person_id: "102532"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Hayley Finn"
+      person_id: "44688"
+    - department: "direction"
+      role: "Fight Director"
+      name: "J Steven White"
+      person_id: "49773"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Administrative Director"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "scenic designer"
       name: "David Gallo"
@@ -179,10 +253,33 @@ people:
       role: "hair and wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "stage manager"
       name: "Becky Garrett"
@@ -193,6 +290,15 @@ people:
     - role: "production manager"
       name: "Michael Curry"
       person_id: "78568"
+    - role: "Production Manager"
+      name: "Michael Curry"
+      person_id: "78569"
+    - role: "Production Stage Manager"
+      name: "Gary Mickelson"
+      person_id: "37743"
+    - role: "Stage Manager"
+      name: "Becky Garrett"
+      person_id: "8979"
   orchestra: []
   replacements: []
 box_office:
@@ -313,11 +419,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -355,7 +458,8 @@ The Lion in Winter is a 1966 play by James Goldman, depicting the personal and p
 | Field | Value |
 | --- | --- |
 | Opened | 1999-03-11 |
-| Previewed from | — |
+| Previewed from | 1999-02-20 |
+| Previews | 22 |
 | Closed | 1999-05-30 |
 | Performances | 93 |
 | Intermissions | 0 |
@@ -391,7 +495,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alais | Lauren Stamile | Understudy/Swing |
+| Eleanor | Patricia Hodges | Understudy/Swing |
+| Geoffrey; John | Brian Ibsen | Understudy/Swing |
+| Henry II | Jonathan Peck | Understudy/Swing |
+| Philip; Richard Lionheart | Reuben Jackson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -401,6 +515,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Hayley Finn |
+| Director | Michael Mayer |
+| Fight Director | J Steven White |
+| Roundabout Administrative Director | Sydney Beers |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | director | Michael Mayer |
 | roundabout administrative director | Sydney Davolos |
 | roundabout associate artistic director | Scott Ellis |
@@ -411,6 +536,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Michael Krass |
+| Hair Design | Paul Huntley |
+| Lighting Design | Kenneth Posner |
+| Sound Design | Mark Bennett |
+| Wig Design | Paul Huntley |
 | costume designer | Michael Krass |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Kenneth Posner |
@@ -421,6 +551,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Company Manager | Peilin Chou |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Chris Boneau, Erin Dunn, Jackie Green, Johnny Woodnal |
+| Producer | Roundabout Theatre Company |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Peilin Chou |
 | press representative | Boneau  Bryan Brown |
@@ -430,6 +565,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Michael Curry |
+| Production Stage Manager | Gary Mickelson |
+| Stage Manager | Becky Garrett |
 | production manager | Michael Curry |
 | production stage manager | Gary Mickelson |
 | stage manager | Becky Garrett |
@@ -442,6 +580,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Joan Marcus |
+| Playwright | James Goldman |
+| Set Design | David Gallo |
 | playwright | James Goldman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -482,13 +623,9 @@ Set during Christmas 1183 at Henry II of England's castle in Chinon, Anjou, Ange
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

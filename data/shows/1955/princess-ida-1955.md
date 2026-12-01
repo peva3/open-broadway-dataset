@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1955-10-13"
-  closing: null
+  closing: "1955-10-15"
 counts:
   previews: null
   performances: 8
@@ -20,10 +20,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1955-10-13"
-      end: null
+      end: "1955-10-15"
       note: null
   pre_broadway:
     flagged: false
@@ -136,6 +136,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lady Psyche"
+      performer: "Ann Drummond Grant"
+      person_id: "5251"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -144,22 +151,50 @@ people:
       role: "musical director"
       name: "Isadore Godfrey"
       person_id: "49010"
+    - department: "music"
+      role: "Musical Director"
+      name: "Isidore Godfrey"
+      person_id: "pbp-isidoregodfrey"
     - department: "direction"
       role: "director (staging)"
+      name: "Robert A Gibson"
+      person_id: "93665"
+    - department: "direction"
+      role: "Director"
       name: "Robert A Gibson"
       person_id: "93665"
     - department: "design"
       role: "scenic designer"
       name: "James Wade"
       person_id: "52269"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Wade"
+      person_id: "52269"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Wade"
+      person_id: "52269"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "D'Oyly Carte Opera Company"
+      person_id: "pbp-doylycarteoperacompany"
   crew:
     - role: "stage manager"
       name: "Jerome Stephens"
       person_id: "54847"
+    - role: "Stage Manager"
+      name: "Jerome Stephens"
+      person_id: "54847"
+    - role: "Stage Manager"
+      name: "Herbert Newby"
+      person_id: "pbp-herbertnewby"
+    - role: "Stage Manager"
+      name: "Harry Haste"
+      person_id: "pbp-harryhaste"
   orchestra: []
   replacements: []
 box_office:
@@ -195,7 +230,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -216,7 +250,7 @@ sources:
 
 # Princess Ida
 
-*Revival musical · opened 13 October 1955 at the Shubert Theatre (Broadway), New York*
+*Revival musical · opened 13 October 1955 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -224,12 +258,13 @@ sources:
 | --- | --- |
 | Opened | 1955-10-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1955-10-15 |
 | Performances | 8 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -250,6 +285,7 @@ No pre-Broadway engagement recorded.
 | King Hildebrand | Fisher Morgan |
 | Lady Blanche | Ann Drummond Grant |
 | Lady Psyche | Cynthia Morey |
+| Lady Psyche | Ann Drummond Grant |
 | Melissa | Beryl Dixon |
 | Princess Ida | Muriel Harding |
 | Sacharissa | Maureen Melvin |
@@ -261,28 +297,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Isidore Godfrey |
 | musical director | Isadore Godfrey |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Robert A Gibson |
 | director (staging) | Robert A Gibson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Wade |
+| Scenic Design | James Wade |
 | scenic designer | James Wade |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Les Appleby |
+| Press Representative | Gerald Goode |
+| Producer | D'Oyly Carte Opera Company |
 | company manager | Les Appleby |
 | press representative | Gerald Goode |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -291,6 +338,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Harry Haste, Herbert Newby, Jerome Stephens |
 | stage manager | Jerome Stephens |
 
 ## Orchestra
@@ -301,6 +349,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
@@ -322,7 +372,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -169,12 +169,35 @@ people:
       role: "director (staging)"
       name: "Leonard Sillman"
       person_id: "66451"
+    - department: "direction"
+      role: "Staging"
+      name: "Leonard Sillman"
+      person_id: "66451"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Edwin Strawbridge"
+      person_id: "28586"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Arthur Bradley"
+      person_id: "pbp-arthurbradley"
     - department: "design"
       role: "scenic designer"
       name: "Russell Patterson"
       person_id: "96987"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Russell Patterson"
+      person_id: "96987"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene B Dunkel"
+      person_id: "32307"
   producers:
     - role: "producer"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Producer"
       name: "William A Brady"
       person_id: "110147"
   crew: []
@@ -260,6 +283,7 @@ Fools Rush In (1997 film), an American romantic comedy
 | --- | --- |
 | Opened | 1934-12-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1935-01-04 |
 | Performances | 14 |
 | Intermissions | 1 |
@@ -299,6 +323,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -310,6 +338,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Arthur Bradley, Edwin Strawbridge |
+| Staging | Leonard Sillman |
 | choreographer | Edwin Strawbridge |
 | director (staging) | Leonard Sillman |
 
@@ -317,12 +347,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Eugene B Dunkel, Russell Patterson |
 | scenic designer | Russell Patterson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | William A Brady |
 | producer | William A Brady |
 
 ## Stage Crew
@@ -337,6 +369,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | June Carroll, Norman Zeno |
+| Music | Bascom Little Jr., Richard Lewine, Warburton Guilbert, Will Irwin |
+| Sketches | June Carroll, Norman Zeno, Viola Brothers Shore |
 | sketches | Norman Zeno |
 
 ## Box Office

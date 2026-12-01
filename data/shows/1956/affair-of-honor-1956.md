@@ -178,6 +178,10 @@ people:
       role: "director (staging)"
       name: "Robert Douglas"
       person_id: "93994"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Douglas"
+      person_id: "93994"
     - department: "design"
       role: "costume designer"
       name: "Gene Coffin"
@@ -186,6 +190,18 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gene Coffin"
+      person_id: "37914"
   producers:
     - role: "producer"
       name: "Guild"
@@ -193,10 +209,19 @@ people:
     - role: "producer (in association with)"
       name: "Inc. Theatre 200"
       person_id: "103980"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
       name: "Charles Durand"
       person_id: "16204"
+    - role: "Stage Manager"
+      name: "Charles Durand"
+      person_id: "16204"
+    - role: "Stage Manager"
+      name: "Kenneth Mays"
+      person_id: "pbp-kennethmays"
   orchestra: []
   replacements: []
 box_office:
@@ -260,6 +285,7 @@ sources:
 | --- | --- |
 | Opened | 1956-04-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-04-28 |
 | Performances | 27 |
 | Intermissions | 0 |
@@ -302,6 +328,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -310,12 +340,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Douglas |
 | director (staging) | Robert Douglas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Gene Coffin |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Gene Coffin |
 | scenic designer | Ralph Alswang |
 
@@ -323,6 +357,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Sam Handelsman |
+| General Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | The Theatre Guild |
 | producer | Guild |
 | producer (in association with) | Inc. Theatre 200 |
 
@@ -330,6 +367,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Charles Durand, Kenneth Mays |
 | stage manager | Charles Durand |
 
 ## Orchestra
@@ -340,6 +378,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Theatre 200 Inc. |
+| Writer | Bill Hoffman |
 | playwright | Bill Hoffman |
 
 ## Box Office

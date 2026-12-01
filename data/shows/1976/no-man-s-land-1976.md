@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-11-08"
   opening: "1976-11-09"
   closing: "1976-12-18"
 counts:
-  previews: null
+  previews: 1
   performances: 47
   intermissions: 0
 runtime_minutes: null
@@ -79,7 +79,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Spooner"
+      performer: "John Gielgud"
+      person_id: "100351"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Hirst; Spooner"
+      performer: "Ron Randell"
+      person_id: "95677"
+      covers: null
+      start: null
+      end: null
+    - character: "Foster"
+      performer: "Michael Miller"
+      person_id: "pbp-michaelmiller"
+      covers: null
+      start: null
+      end: null
+    - character: "Briggs"
+      performer: "Ronald Southart"
+      person_id: "95813"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,6 +112,14 @@ people:
       role: "director"
       name: "Peter Hall"
       person_id: "89204"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Hall"
+      person_id: "89204"
+    - department: "direction"
+      role: "Staff Director"
+      name: "Sebastian Graham-Jones"
+      person_id: "pbp-sebastiangrahamjones"
     - department: "design"
       role: "production designer"
       name: "John Bury"
@@ -101,6 +134,15 @@ people:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Original Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
   crew:
     - role: "stage manager"
       name: "M B Miller"
@@ -111,6 +153,18 @@ people:
     - role: "production stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "Production Stage Manager"
+      name: "Paul Foley"
+      person_id: "87606"
+    - role: "Stage Manager"
+      name: "John Caulfield"
+      person_id: "pbp-johncaulfield"
+    - role: "Stage Manager"
+      name: "M B Miller"
+      person_id: "70565"
+    - role: "Production Manager"
+      name: "Martin McCallum"
+      person_id: "75315"
   orchestra: []
   replacements: []
 box_office:
@@ -172,11 +226,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -213,7 +264,8 @@ No Man's Land is a play by Harold Pinter written in 1974 and first produced and 
 | Field | Value |
 | --- | --- |
 | Opened | 1976-11-09 |
-| Previewed from | — |
+| Previewed from | 1976-11-08 |
+| Previews | 1 |
 | Closed | 1976-12-18 |
 | Performances | 47 |
 | Intermissions | 0 |
@@ -235,13 +287,22 @@ No pre-Broadway engagement recorded.
 | Foster | "iii" Michael Miller |
 | Hirst | Ralph Richardson |
 | Spooner | John Gielgud |
+| Spooner | John Gielgud |
 | Spooner | Ron Randell |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Briggs | Ronald Southart | Understudy/Swing |
+| Foster | Michael Miller | Understudy/Swing |
+| Hirst; Spooner | Ron Randell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -251,6 +312,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Hall |
+| Staff Director | Sebastian Graham-Jones |
 | director | Peter Hall |
 
 ## Design
@@ -263,6 +326,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner |
+| Casting | Terry Fay |
+| Company Manager | Marshall Young |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Seymour Krawitz |
+| Original Producer | National Theatre |
+| Producer | Robert Whitehead, Roger L Stevens |
 | advertising | Hy Jacobs |
 | casting | Terry Fay |
 | company manager | Marshall Young |
@@ -276,6 +346,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Martin McCallum |
+| Production Stage Manager | Paul Foley |
+| Stage Manager | John Caulfield, M B Miller |
 | production manager | Martin McCallum |
 | production stage manager | Paul A Foley |
 | stage manager | M B Miller |
@@ -288,6 +361,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Frank Milton |
+| Production Design | John Bury |
+| Tour Manager | Patricia Bancroft |
+| Writer | Harold Pinter |
 | playwright | Harold Pinter |
 | theatre owner / operator | The Shubert Organization |
 
@@ -316,15 +393,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

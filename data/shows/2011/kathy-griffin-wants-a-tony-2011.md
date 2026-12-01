@@ -14,7 +14,7 @@ dates:
   closing: "2011-03-19"
 counts:
   previews: null
-  performances: 0
+  performances: 10
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -40,12 +40,23 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "design"
+      role: "Lighting Design"
+      name: "Matt Berman"
+      person_id: "76551"
+    - department: "design"
+      role: "Sound Design"
+      name: "Matt Kraus"
+      person_id: "76594"
   producers:
     - role: "producer"
       name: "Eva Price"
       person_id: "32660"
-  crew: []
+  crew:
+    - role: "Production Manager"
+      name: "Jason T. Vanderwoude"
+      person_id: "pbp-jasontvanderwoude"
   orchestra: []
   replacements: []
 box_office:
@@ -90,9 +101,9 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -120,8 +131,9 @@ sources:
 | --- | --- |
 | Opened | 2011-03-11 |
 | Previewed from | 2011-03-11 |
+| Previews | unknown |
 | Closed | 2011-03-19 |
-| Performances | unknown |
+| Performances | 10 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
@@ -143,6 +155,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -153,18 +169,27 @@ No direction and choreography credits recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Lighting Design | Matt Berman |
+| Sound Design | Matt Kraus |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Holly Sutton |
+| General Manager | Niko Companies, Ltd. |
+| Press Representative | Sunshine Sachs &amp; Associates, Whitney Tancred |
 | general press representative | Sachs & Associates Sunshine |
 | producer | Eva Price |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Jason T. Vanderwoude |
 
 ## Orchestra
 
@@ -174,6 +199,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Digital Outreach | Art Meets Commerce |
+| Presenter | Eva Price, MEP, Manny Kladitis, Robert Ahrens |
 | playwright | Kathy Griffin |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -208,9 +235,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

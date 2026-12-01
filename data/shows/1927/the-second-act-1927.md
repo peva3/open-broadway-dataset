@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Demon of Dreadful Dreams"
+      performer: "Maurice C Tull"
+      person_id: "77112"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,10 +94,20 @@ people:
       role: "director"
       name: "Maurice C Tull"
       person_id: "77112"
+    - department: "direction"
+      role: "Director"
+      name: "Maurice C Tull"
+      person_id: "77112"
   producers:
     - role: "producer"
       name: "Walter Hartwig"
       person_id: "109098"
+    - role: "Producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Producer"
+      name: "The Manhattan Little Theatre Club, Inc."
+      person_id: "pbp-themanhattanlittletheatreclubinc"
   crew: []
   orchestra: []
   replacements: []
@@ -156,6 +173,7 @@ sources:
 | --- | --- |
 | Opened | 1927-05-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-05-04 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -173,6 +191,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bridget | Georgia Fricker |
 | Demon of Dreadful Dreams | M C Tull |
+| Demon of Dreadful Dreams | Maurice C Tull |
 | Helen Gibbs | Ruth McInnis Todd |
 | Lady of Beautiful Dreams | Elizabeth Wetzel |
 | Mary MacDowell | Betti Black |
@@ -185,6 +204,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -193,6 +216,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Maurice C Tull |
 | director | Maurice C Tull |
 
 ## Design
@@ -203,6 +227,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Manhattan Little Theatre Club, Inc., Walter Hartwig |
 | producer | Walter Hartwig |
 
 ## Stage Crew
@@ -217,6 +242,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Maurice C Tull |
 | playwright | Maurice C Tull |
 
 ## Box Office

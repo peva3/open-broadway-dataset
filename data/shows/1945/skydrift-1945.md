@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sergeant Robert A. Kane"
+      performer: "Alfred Ryder"
+      person_id: "90486"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,12 +171,27 @@ people:
       role: "director (staging)"
       name: "Roy Hargrave"
       person_id: "96546"
+    - department: "direction"
+      role: "Staging"
+      name: "Roy Hargrave"
+      person_id: "96546"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
+      name: "Rita Hassan"
+      person_id: "93483"
+    - role: "Producer"
       name: "Rita Hassan"
       person_id: "93483"
   crew: []
@@ -237,6 +259,7 @@ sources:
 | --- | --- |
 | Opened | 1945-11-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-11-17 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -269,6 +292,7 @@ No pre-Broadway engagement recorded.
 | Private Nickie Bucelli | Carl Specht |
 | Private Paul Rennard | Paul Crabtree |
 | Sergeant Robert A. Kane | Alfred Ryder |
+| Sergeant Robert A. Kane | Alfred Ryder |
 | Waiter | David Stewart |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -276,6 +300,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -285,18 +313,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Roy Hargrave |
 | director (staging) | Roy Hargrave |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Scenic Design | Motley |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Rita Hassan |
 | producer | Rita Hassan |
 
 ## Stage Crew
@@ -311,6 +343,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harry Kleiner |
 | playwright | Harry Kleiner |
 
 ## Box Office

@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-04-04"
   opening: "1997-04-20"
   closing: "1997-08-31"
 counts:
-  previews: null
+  previews: 19
   performances: 145
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1997-04-20"
       end: "1997-08-31"
@@ -58,7 +58,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Fonsia Dorsey"
+      performer: "Natalie Norwick"
+      person_id: "83840"
+      covers: null
+      start: null
+      end: null
+    - character: "Weller Martin"
+      performer: "Tom Troupe"
+      person_id: "105651"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -68,6 +80,18 @@ people:
       person_id: "16781"
     - department: "direction"
       role: "managing director"
+      name: "Fred Walker"
+      person_id: "36696"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Nelson Reilly"
+      person_id: "16781"
+    - department: "direction"
+      role: "NAT Founder and Artistic Director"
+      name: "Tony Randall"
+      person_id: "105952"
+    - department: "direction"
+      role: "Managing Director"
       name: "Fred Walker"
       person_id: "36696"
     - department: "design"
@@ -86,11 +110,45 @@ people:
       role: "sound designer"
       name: "Richard Fitzgerald"
       person_id: "92720"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kirk Bookman"
+      person_id: "63921"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Assistant to Set Designer"
+      name: "Vicki Davis"
+      person_id: "107096"
+    - department: "design"
+      role: "Assistant to Set Designer"
+      name: "Paul Melia"
+      person_id: "pbp-paulmelia"
+    - department: "design"
+      role: "Assistant to Lighting Designer"
+      name: "Judith Daitsman"
+      person_id: "pbp-judithdaitsman"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "executive producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "Producer"
+      name: "National Actors Theatre"
+      person_id: "pbp-nationalactorstheatre"
+    - role: "Executive Producer"
       name: "Manny Kladitis"
       person_id: "71881"
   crew:
@@ -100,6 +158,12 @@ people:
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "Production Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
+      name: "Anita Ross"
+      person_id: "5152"
   orchestra: []
   replacements: []
 box_office:
@@ -280,11 +344,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -311,7 +372,7 @@ sources:
 
 # The Gin Game
 
-*Revival play · opened 20 April 1997 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 20 April 1997 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -322,12 +383,13 @@ The Gin Game is a two-person, two-act play by Donald L. Coburn that premiered at
 | Field | Value |
 | --- | --- |
 | Opened | 1997-04-20 |
-| Previewed from | — |
+| Previewed from | 1997-04-04 |
+| Previews | 19 |
 | Closed | 1997-08-31 |
 | Performances | 145 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -347,7 +409,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Fonsia Dorsey | Natalie Norwick | Understudy/Swing |
+| Weller Martin | Tom Troupe | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -357,6 +426,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Nelson Reilly |
+| Managing Director | Fred Walker |
+| NAT Founder and Artistic Director | Tony Randall |
 | director | Charles Nelson Reilly |
 | managing director | Fred Walker |
 
@@ -364,6 +436,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Lighting Designer | Judith Daitsman |
+| Assistant to Set Designer | Paul Melia, Vicki Davis |
+| Costume Design | Noel Taylor |
+| Lighting Design | Kirk Bookman |
+| Scenic Design | James Noone |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Noel Taylor |
 | lighting designer | Kirk Bookman |
 | scenic designer | James Noone |
@@ -373,6 +451,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Company Manager | Rick Shulman |
+| Executive Producer | Manny Kladitis |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representation | SpringerChicoine Public Relations |
+| Press Representative | Ann Guzzi, Candi Adams, Charles J. Siedenburg, Gary Springer, Susan Chicoine, Tiina Piirsoo |
+| Producer | National Actors Theatre |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Rick Shulman |
 | executive producer | Manny Kladitis |
@@ -384,6 +469,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mitchell Erickson |
+| Stage Manager | Anita Ross |
 | production stage manager | Mitchell Erickson |
 | stage manager | Anita Ross |
 
@@ -395,6 +482,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialogue Coach | Sandy Pace |
+| Playwright | DL Coburn |
+| Technical Supervisor | Arthur P Siccardi, Theatrical Services, Inc. |
 | playwright | DL Coburn |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -439,13 +529,9 @@ While playing their games of gin, they engage in lengthy conversations about the
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

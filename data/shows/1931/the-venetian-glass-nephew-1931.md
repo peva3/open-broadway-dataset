@@ -147,8 +147,16 @@ people:
       role: "conductor"
       name: "Leon Barzin"
       person_id: "66174"
+    - department: "music"
+      role: "Conductor"
+      name: "Leon Barzin"
+      person_id: "66174"
     - department: "direction"
       role: "director (staging)"
+      name: "Walter Greenough"
+      person_id: "109084"
+    - department: "direction"
+      role: "Staging"
       name: "Walter Greenough"
       person_id: "109084"
     - department: "design"
@@ -159,7 +167,18 @@ people:
       role: "scenic designer"
       name: "Edgar Bohlman"
       person_id: "26880"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edgar Bohlman"
+      person_id: "26880"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brooks"
+      person_id: "82660"
+  producers:
+    - role: "Producer"
+      name: "Walter Greenough"
+      person_id: "109084"
   crew: []
   orchestra: []
   replacements: []
@@ -225,6 +244,7 @@ sources:
 | --- | --- |
 | Opened | 1931-02-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-02-28 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -262,10 +282,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Leon Barzin |
 | composer | Eugene Bonner |
 | conductor | Leon Barzin |
 
@@ -273,18 +298,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Walter Greenough |
 | director (staging) | Walter Greenough |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Brooks |
+| Scenic Design | Edgar Bohlman |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Edgar Bohlman |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Walter Greenough |
 
 ## Stage Crew
 
@@ -298,6 +328,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Francois Villon |
+| Book | Ruth Hale |
+| Lyrics | Eugene Bonner |
+| Music | Eugene Bonner |
+| Source Material | Elinor Wylie |
 | bookwriter | Ruth Hale |
 
 ## Box Office

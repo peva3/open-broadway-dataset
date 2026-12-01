@@ -10,7 +10,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-04-13"
   opening: "2007-05-09"
   closing: "2007-07-29"
 counts:
@@ -150,7 +150,69 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Starbuck"
+      performer: "Steve Kazee"
+      person_id: "101533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarence J. Taylor"
+      performer: "Darius Nichols"
+      person_id: "21279"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Matt Wall"
+      person_id: "76639"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Mamie Parris"
+      person_id: "71837"
+      covers: null
+      start: null
+      end: null
+    - character: "Lizzie Curry"
+      performer: "Colleen Fitzpatrick"
+      person_id: "19355"
+      covers: null
+      start: null
+      end: null
+    - character: "Starbuck"
+      performer: "Will Swenson"
+      person_id: "110052"
+      covers: null
+      start: null
+      end: null
+    - character: "File; H. C. Curry"
+      performer: "Michael Scott"
+      person_id: "79152"
+      covers: null
+      start: null
+      end: null
+    - character: "Noah Curry"
+      performer: "Devin Richards"
+      person_id: "23204"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy Curry"
+      performer: "Darius Nichols"
+      person_id: "21279"
+      covers: null
+      start: null
+      end: null
+    - character: "Snookie"
+      performer: "Valisia LeKae"
+      person_id: "106651"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -174,6 +236,26 @@ people:
       role: "lyricist"
       name: "Tom Jones"
       person_id: "105459"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Mark Mitchell"
+      person_id: "74734"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "David Krane"
+      person_id: "21932"
     - department: "direction"
       role: "assistant choreographer"
       name: "Caitlin Carter"
@@ -214,6 +296,66 @@ people:
       role: "assistant to the director"
       name: "Will Nunziata"
       person_id: "110020"
+    - department: "direction"
+      role: "Director"
+      name: "Lonny Price"
+      person_id: "68495"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dan Knechtges"
+      person_id: "20677"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Matt Cowart"
+      person_id: "76563"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Will Nunziata"
+      person_id: "110020"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Caitlin Carter"
+      person_id: "13971"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "associate lighting designer"
       name: "Ben Krall"
@@ -254,10 +396,69 @@ people:
       role: "hair and wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jenny Sawyers"
+      person_id: "54673"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ben Krall"
+      person_id: "9236"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Phillip Peglow"
+      person_id: "89928"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Kanae Heike"
+      person_id: "pbp-kanaeheike"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Sarah Sophia Turner"
+      person_id: "98806"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Caroline Chao"
+      person_id: "14905"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "assistant stage manager"
       name: "Dan da Silva"
@@ -265,6 +466,12 @@ people:
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "Production Stage Manager"
+      name: "Peter Hanson"
+      person_id: "89208"
+    - role: "Assistant Stage Manager"
+      name: "Daniel Da Silva"
+      person_id: "20892"
   orchestra:
     - instrument: "trombone"
       performer: "Bruce Ediem"
@@ -309,6 +516,66 @@ people:
     - instrument: "violin"
       performer: "Sylvia D'Avanzo"
       person_id: "102628"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Mark Mitchell"
+      person_id: "74734"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
+    - instrument: "Cello"
+      performer: "Roger Shell"
+      person_id: "95462"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Paul Pizzuti"
+      person_id: "87914"
+      chair: null
+    - instrument: "Flute/Piccolo"
+      performer: "Susan Rothoiz"
+      person_id: "102175"
+      chair: null
+    - instrument: "Harp"
+      performer: "Jennifer Hoult"
+      person_id: "54543"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Bruce Ediem"
+      person_id: "13160"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Mike Ponella"
+      person_id: "79630"
+      chair: null
+    - instrument: "Viola"
+      performer: "Joe Gottsman"
+      person_id: "56333"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sean Carney"
+      person_id: "99117"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Don McGeen"
+      person_id: "24038"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Eric Weidman"
+      person_id: "31282"
       chair: null
   replacements: []
 box_office:
@@ -494,11 +761,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -536,7 +801,8 @@ Based on Nash's 1954 play The Rainmaker, it focuses on Lizzie Curry, a spinster 
 | Field | Value |
 | --- | --- |
 | Opened | 2007-05-09 |
-| Previewed from | — |
+| Previewed from | 2007-04-13 |
+| Previews | unknown |
 | Closed | 2007-07-29 |
 | Performances | 94 |
 | Intermissions | 1 |
@@ -554,6 +820,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bill Starbuck | Steve Kazee |
 | Clarence | Darius Nichols |
+| Clarence J. Taylor | Darius Nichols |
 | Cody Bridger | Will Swenson |
 | Curjith (Curt) McGlaughlin | Devin Richards |
 | File | Christopher Innvar |
@@ -568,18 +835,37 @@ No pre-Broadway engagement recorded.
 | Performer | Matt Wall |
 | Reverend Clark | Michael Scott |
 | Snookie | Carla Duren |
+| Starbuck | Steve Kazee |
 | Vivian Lorraine Taylor | Valisia LeKae |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| File; H. C. Curry | Michael Scott | Understudy/Swing |
+| Jimmy Curry | Darius Nichols | Understudy/Swing |
+| Lizzie Curry | Colleen Fitzpatrick | Understudy/Swing |
+| Noah Curry | Devin Richards | Understudy/Swing |
+| Snookie | Valisia LeKae | Understudy/Swing |
+| Starbuck | Will Swenson | Understudy/Swing |
+| Swing | Mamie Parris | Understudy/Swing |
+| Swing | Matt Wall | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Mark Mitchell |
+| Conductor | Paul Gemignani |
+| Dance Music Arrangements | David Krane |
+| Musical Director | Paul Gemignani |
+| Orchestrations | Jonathan Tunick |
 | composer | Harvey Schmidt |
 | conductor | Paul Gemignani |
 | dance music arranger | David Krane |
@@ -590,6 +876,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Caitlin Carter |
+| Assistant Director | Matt Cowart |
+| Assistant to the Director | Will Nunziata |
+| Choreographer | Dan Knechtges |
+| Director | Lonny Price |
+| Fight Director | Rick Sordelet |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | assistant choreographer | Caitlin Carter |
 | assistant director | Matt Cowart |
 | assistant to the director | Will Nunziata |
@@ -605,6 +906,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Caroline Chao |
+| Assistant Scenic Design | Tobin Ost |
+| Assistant to the Costume Designer | Sarah Sophia Turner |
+| Assistant to the Scenic Designer | Kanae Heike |
+| Associate Costume Design | Matthew Pachtman |
+| Associate Lighting Design | Ben Krall |
+| Associate Scenic Design | Jenny Sawyers |
+| Associate Sound Design | Phillip Peglow |
+| Costume Design | Santo Loquasto |
+| Hair Design | Tom Watson |
+| Lighting Design | Christopher Akerlind |
+| Make-Up Design | Angelina Avallone |
+| Sound Design | Dan Moses Schreier |
+| Wig Design | Tom Watson |
 | assistant lighting designer | Caroline Chao |
 | assistant scenic designer | Tobin Ost |
 | associate costume designer | Matthew Pachtman |
@@ -620,6 +935,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Assistant Company Manager | Dave Solomon |
+| Company Manager | Nancy Mulliner |
+| General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Dave Solomon |
 | company manager | Nancy Mulliner |
@@ -631,6 +952,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Daniel Da Silva |
+| Production Stage Manager | Peter Hanson |
 | assistant stage manager | Dan da Silva |
 | production stage manager | Peter Hanson |
 
@@ -638,6 +961,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | John Beal |
+| Cello | Roger Shell |
+| Drums/Percussion | Paul Pizzuti |
+| Flute/Piccolo | Susan Rothoiz |
+| Harp | Jennifer Hoult |
+| Keyboard | Mark Mitchell |
+| Trombone | Bruce Ediem |
+| Trumpet | Dominic Derasse, Mike Ponella |
+| Viola | Joe Gottsman |
+| Violin | Sean Carney, Sylvia D'Avanzo |
+| Woodwinds | Don McGeen, Eric Weidman, Rick Heckman |
 | bass | John Beal |
 | cello | Roger Shell |
 | drums/percussion | Paul Pizutti |
@@ -654,6 +988,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Technical Supervisor | Elisa Kuhar |
+| Based on the Play <i>The Rainmaker</i> | N Richard Nash |
+| Book | N Richard Nash |
+| Dance Captain | Matt Wall |
+| Dialect Coach | Stephen Gabis |
+| Lyrics | Tom Jones |
+| Music | Harvey Schmidt |
+| Music Associate | Paul Ford |
+| Music Copying | Emily Grishman Music Preparation |
+| Production Photographer | Joan Marcus |
+| Properties Coordinator | Kathy FabianPropstar |
+| Roundabout Technical Supervisor | Steve Beers |
+| Set Design | Santo Loquasto |
+| Synthesizer Programmer | Bruce Samuels |
 | assistant technical supervisor | Elisa Kuhar |
 | dance captain | Matt Wall |
 | dialect coach | Stephen Gabis |
@@ -712,12 +1060,9 @@ As twilight approaches, lovers still haunt the picnic grounds. Starbuck is there
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

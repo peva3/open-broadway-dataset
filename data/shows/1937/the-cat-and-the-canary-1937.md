@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-06-14"
-  closing: null
+  closing: "1937-06-30"
 counts:
   previews: null
   performances: 9
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1937-06-14"
-      end: null
+      end: "1937-06-30"
       note: null
   pre_broadway:
     flagged: false
@@ -108,12 +108,26 @@ people:
       role: "director (staging)"
       name: "B Franklin Kamsler"
       person_id: "7916"
+    - department: "direction"
+      role: "Staging"
+      name: "B F Kamsler"
+      person_id: "7910"
     - department: "design"
       role: "scenic designer"
       name: "Barney Turner"
       person_id: "8476"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Barney Turner"
+      person_id: "8476"
   producers:
     - role: "producer"
+      name: "Ben Lundy"
+      person_id: "9248"
+    - role: "Producer"
+      name: "B F Kamsler"
+      person_id: "7910"
+    - role: "Producer"
       name: "Ben Lundy"
       person_id: "9248"
   crew: []
@@ -151,7 +165,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -177,7 +190,7 @@ sources:
 
 # The Cat and the Canary
 
-*Original play · opened 14 June 1937 at the Majestic Theatre (Broadway), New York*
+*Original play · opened 14 June 1937 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -189,12 +202,13 @@ The Cat and the Canary is a 1922 stage play by John Willard, adapted at least fo
 | --- | --- |
 | Opened | 1937-06-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-06-30 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -221,6 +235,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -229,18 +247,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | B F Kamsler |
 | director (staging) | B Franklin Kamsler |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Barney Turner |
 | scenic designer | Barney Turner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | B F Kamsler, Ben Lundy |
 | producer | Ben Lundy |
 
 ## Stage Crew
@@ -255,6 +276,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Willard |
 | playwright | John Willard |
 
 ## Box Office
@@ -276,7 +298,6 @@ The will reads that his most distant relative still bearing the name of West be 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

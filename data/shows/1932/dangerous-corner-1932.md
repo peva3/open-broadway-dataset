@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-10-27"
-  closing: null
+  closing: "1933-04-01"
 counts:
   previews: null
   performances: 206
@@ -22,7 +22,7 @@ venues:
     - name: "Empire Theatre"
       city: "New York"
       start: "1932-10-27"
-      end: null
+      end: "1933-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gordon Whitehouse"
+      performer: "John Cecil Holm"
+      person_id: "57104"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,12 +94,23 @@ people:
       role: "director (staging)"
       name: "Elsa Lazareff"
       person_id: "30250"
+    - department: "direction"
+      role: "Staging"
+      name: "Elsa Lazareff"
+      person_id: "30250"
     - department: "design"
       role: "scenic designer"
       name: "Thompson"
       person_id: "112104"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
   producers:
     - role: "producer"
+      name: "Harry Moses"
+      person_id: "44258"
+    - role: "Producer"
       name: "Harry Moses"
       person_id: "44258"
   crew: []
@@ -130,7 +148,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -170,12 +187,13 @@ In 1947, the play was republished in a Pan Books paperback titled Three Time-Pla
 | --- | --- |
 | Opened | 1932-10-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-04-01 |
 | Performances | 206 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Empire Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -189,6 +207,7 @@ No pre-Broadway engagement recorded.
 | Charles Stanton | Stanley Ridges |
 | Freda Chatfield | Jean Dixon |
 | Gordon Whitehouse | Cecil Holm |
+| Gordon Whitehouse | John Cecil Holm |
 | Maud Mockridge | Jane Wheatley |
 | Olwen Peel | Mary Servoss |
 | Robert Chatfield | Colin Keith Johnston |
@@ -199,6 +218,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -207,18 +230,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Elsa Lazareff |
 | director (staging) | Elsa Lazareff |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Woodman Thompson |
 | scenic designer | Thompson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Harry Moses |
 | producer | Harry Moses |
 
 ## Stage Crew
@@ -233,6 +259,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | JB Priestley |
 | playwright | JB Priestley |
 
 ## Box Office
@@ -261,7 +288,6 @@ As the group continues to …
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -18,7 +18,12 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Palace Theatre"
+      city: "New York"
+      start: "1976-07-09"
+      end: "1976-07-24"
+      note: null
   pre_broadway:
     flagged: false
     engagements: []
@@ -53,6 +58,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Joanna Rush"
+      person_id: "pbp-joannarush"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -61,7 +73,26 @@ people:
       role: "composer"
       name: "Cy Coleman"
       person_id: "20159"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Tony Charmoli"
+      person_id: "105861"
+    - department: "direction"
+      role: "Special choreography"
+      name: "Alan Johnson"
+      person_id: "1852"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Graham Large"
+      person_id: "pbp-grahamlarge"
+  producers:
+    - role: "Producer"
+      name: "HMT Associates"
+      person_id: "pbp-hmtassociates"
   crew: []
   orchestra: []
   replacements: []
@@ -94,13 +125,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "theatre-unknown"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -121,7 +150,7 @@ sources:
 
 # Shirley MacLaine
 
-*Original production · opened 09 July 1976 at the venue unknown*
+*Original production · opened 09 July 1976 at the Palace Theatre, New York*
 
 ## Run
 
@@ -129,11 +158,12 @@ sources:
 | --- | --- |
 | Opened | 1976-07-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1976-07-24 |
 | Performances | 20 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | unknown |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -148,12 +178,17 @@ No pre-Broadway engagement recorded.
 | Performer | Jo Anna Lehmann |
 | Performer | Larry Vickers |
 | Performer | Shirley MacLaine |
+| Performer | Joanna Rush |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -163,15 +198,23 @@ No understudies, standbys or swings recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Tony Charmoli |
+| Special choreography | Alan Johnson |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Stanley Simmons |
+| Lighting Design | Graham Large |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | HMT Associates |
 
 ## Stage Crew
 
@@ -185,6 +228,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Material | Bob Wells |
+| Book | Fred Ebb |
+| Music | Cy Coleman |
+| Music Arrangements | Cy Coleman |
 | bookwriter | Fred Ebb |
 
 ## Box Office
@@ -206,7 +253,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -216,7 +262,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `theatre-unknown`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

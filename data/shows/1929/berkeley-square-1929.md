@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-11-04"
-  closing: null
+  closing: "1930-05-01"
 counts:
   previews: null
   performances: 229
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1929-11-04"
-      end: null
+      end: "1930-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -139,17 +139,47 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - department: "direction"
+      role: "Director"
+      name: "Leslie Howard"
+      person_id: "66701"
     - department: "design"
       role: "costume designer"
       name: "Helene Pons Studio"
       person_id: "45825"
+    - department: "design"
+      role: "Costume Design"
+      name: "B. J. Simmons and Co."
+      person_id: "pbp-bjsimmonsandco"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
       person_id: "40491"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
+      name: "Leslie Howard"
+      person_id: "66701"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Willa Grey"
+      person_id: "110067"
+      character: "Marjorie Frant"
+    - role: "Replacement Performer"
+      name: "Edward Fielding"
+      person_id: "27878"
+      character: "The Ambassador"
 box_office:
   source: null
   first_week: null
@@ -182,7 +212,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -209,7 +238,7 @@ sources:
 
 # Berkeley Square
 
-*Original play · opened 04 November 1929 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 04 November 1929 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -223,12 +252,13 @@ The play was later adapted into a 1933 film version with Howard repeating his st
 | --- | --- |
 | Opened | 1929-11-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-05-01 |
 | Performances | 229 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -260,24 +290,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Marjorie Frant | Willa Grey | Replacement Performer |
+| The Ambassador | Edward Fielding | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Gilbert Miller, Leslie Howard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | B. J. Simmons and Co., Helene Pons |
 | costume designer | Helene Pons Studio |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Gilbert Miller, Leslie Howard |
 | producer | Gilbert Miller |
 
 ## Stage Crew
@@ -292,6 +333,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Suggested by "The Sense of the Past" by | Henry James |
+| Writer | John L Balderston |
 | playwright | John L Balderston |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -313,7 +356,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

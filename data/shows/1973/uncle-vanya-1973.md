@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-05-21"
   opening: "1973-06-04"
   closing: "1973-07-28"
 counts:
-  previews: null
+  previews: 16
   performances: 64
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1973-06-04"
       end: "1973-07-28"
@@ -135,12 +135,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Yelena Andreyevna"
+      performer: "Taina Elg"
+      person_id: "102938"
+      covers: null
+      start: null
+      end: null
+    - character: "Mikhail lvovich Astrov"
+      performer: "Michael Higgins"
+      person_id: "78763"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria Vasilyevna Voinitskaya; Maryina"
+      performer: "Annie Ives"
+      person_id: "6046"
+      covers: null
+      start: null
+      end: null
+    - character: "Sofya Alexandrovna"
+      performer: "Joanna Merlin"
+      person_id: "56093"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexander Vladimirovich Serebryakov"
+      performer: "R Mack Miller"
+      person_id: "90714"
+      covers: null
+      start: null
+      end: null
+    - character: "Ilya Ilyich Telegin"
+      performer: "Tom Tarpey"
+      person_id: "105633"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "direction"
+      role: "Director"
       name: "Mike Nichols"
       person_id: "79625"
     - department: "design"
@@ -155,10 +195,21 @@ people:
       role: "production designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "Charles Roden"
@@ -166,6 +217,12 @@ people:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
+      name: "Charles Roden"
+      person_id: "16908"
   orchestra: []
   replacements: []
 box_office:
@@ -242,11 +299,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -271,7 +325,7 @@ sources:
 
 # Uncle Vanya
 
-*Revival play · opened 04 June 1973 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 04 June 1973 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -283,12 +337,13 @@ The play portrays the visit of an elderly professor and his glamorous, much youn
 | Field | Value |
 | --- | --- |
 | Opened | 1973-06-04 |
-| Previewed from | — |
+| Previewed from | 1973-05-21 |
+| Previews | 16 |
 | Closed | 1973-07-28 |
 | Performances | 64 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -319,7 +374,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alexander Vladimirovich Serebryakov | R Mack Miller | Understudy/Swing |
+| Ilya Ilyich Telegin | Tom Tarpey | Understudy/Swing |
+| Maria Vasilyevna Voinitskaya; Maryina | Annie Ives | Understudy/Swing |
+| Mikhail lvovich Astrov | Michael Higgins | Understudy/Swing |
+| Sofya Alexandrovna | Joanna Merlin | Understudy/Swing |
+| Yelena Andreyevna | Taina Elg | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -329,12 +395,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mike Nichols |
 | director | Mike Nichols |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Hair Design | Paul Huntley |
+| Lighting Design | Jules Fisher |
 | hair designer | Paul Huntley |
 | lighting designer | Jules Fisher |
 | production designer | Tony Walton |
@@ -343,6 +412,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Company Manager | William Conn |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Leo Stern |
+| Producer | Circle in the Square |
 | advertising | Don Josephson |
 | company manager | William Conn |
 | general press representative | Merle Debuskey |
@@ -353,6 +427,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Randall Brooks |
+| Stage Manager | Charles Roden |
 | production stage manager | Randall Brooks |
 | stage manager | Charles Roden |
 
@@ -364,6 +440,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Design | Tony Walton |
+| Translated by | Albert Todd, Mike Nichols |
+| Writer | Anton Chekhov |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -401,14 +480,12 @@ Serebryakov proposes to solve the family's financial problems by selling the est
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

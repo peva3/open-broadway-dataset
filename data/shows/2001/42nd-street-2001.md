@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-04-04"
   opening: "2001-05-02"
   closing: "2005-01-02"
 counts:
@@ -394,7 +394,399 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Patrick Cassidy"
+      person_id: "87156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Dantuono"
+      person_id: "78582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Wopat"
+      person_id: "105682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick Ryan Sullivan"
+      person_id: "87253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Blair Ross"
+      person_id: "11698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shirley Jones"
+      person_id: "99921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Beth Leavel"
+      person_id: "10312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kate Levering"
+      person_id: "62070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Meredith Patterson"
+      person_id: "78240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nadine Isenegger"
+      person_id: "83306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Karen Murphy"
+      person_id: "61819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patti Mariano"
+      person_id: "87356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frank Root"
+      person_id: "35907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bob Walton"
+      person_id: "12175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonathan Freeman"
+      person_id: "59132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joel Newsome"
+      person_id: "pbp-joelnewsome"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brad Aspel"
+      person_id: "12557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Marx"
+      person_id: "89322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anytime Annie"
+      performer: "Mylinda Hull"
+      person_id: "83108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lena Hall"
+      person_id: "65940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amy Dolan"
+      person_id: "pbp-amydolan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alana Salvatore"
+      person_id: "pbp-alanasalvatore"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Pruitt"
+      person_id: "93058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Mac; Thug"
+      performer: "Allen Fitzpatrick"
+      person_id: "3761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steve Luker"
+      person_id: "pbp-steveluker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Greg Beck"
+      person_id: "pbp-gregbeck"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Waiter"
+      performer: "Brad Aspel"
+      person_id: "12557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Becky Berstler"
+      person_id: "8973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Amy Dolan"
+      person_id: "pbp-amydolan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Isabelle Flachsmann"
+      person_id: "48981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Renée Feder"
+      person_id: "92269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diane; Ensemble"
+      performer: "Tamlyn Brooke Shusterman"
+      person_id: "pbp-tamlynbrookeshusterman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lorraine"
+      performer: "Megan Sikora"
+      person_id: "77974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jonathan Taylor"
+      person_id: "pbp-jonathantaylor"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Thug"
+      performer: "Jerry Tellier"
+      person_id: "55037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Waiter"
+      performer: "Mike Warshaw"
+      person_id: "79654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Waiter"
+      performer: "Shonn Wiley"
+      person_id: "99991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Phyllis"
+      performer: "Catherine Wreford"
+      person_id: "15487"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dorothy Brock; Maggie Jones"
+      performer: "Beth Leavel"
+      person_id: "10312"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kelli Barclay"
+      person_id: "63053"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Melissa Giattino"
+      person_id: "78100"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Brian J Marcum"
+      person_id: "12879"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Doctor; Mac; Thug"
+      performer: "Luke Walrath"
+      person_id: "70175"
+      covers: null
+      start: null
+      end: null
+    - character: "Partial Swing; Anytime Annie"
+      performer: "Becky Berstler"
+      person_id: "8973"
+      covers: null
+      start: null
+      end: null
+    - character: "Partial Swing"
+      performer: "Isabelle Flachsmann"
+      person_id: "48981"
+      covers: null
+      start: null
+      end: null
+    - character: "Partial Swing; Phyllis"
+      performer: "Elisa Van Duyne"
+      person_id: "29389"
+      covers: null
+      start: null
+      end: null
+    - character: "Partial Swing"
+      performer: "Merrill West"
+      person_id: "78293"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorothy Brock"
+      performer: "Jessica Kostival"
+      person_id: "55175"
+      covers: null
+      start: null
+      end: null
+    - character: "Julian Marsh"
+      performer: "Richard Muenz"
+      person_id: "92996"
+      covers: null
+      start: null
+      end: null
+    - character: "Julian Marsh; Pat Denning"
+      performer: "Jerry Tellier"
+      person_id: "55037"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy Sawyer"
+      performer: "Meredith Patterson"
+      person_id: "78240"
+      covers: null
+      start: null
+      end: null
+    - character: "Lorraine; Peggy Sawyer"
+      performer: "Erin Stoddard"
+      person_id: "31394"
+      covers: null
+      start: null
+      end: null
+    - character: "Anytime Annie; Maggie Jones"
+      performer: "Amy Dolan"
+      person_id: "pbp-amydolan"
+      covers: null
+      start: null
+      end: null
+    - character: "Andy Lee; Bert Barry"
+      performer: "Brad Aspel"
+      person_id: "12557"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Lawlor"
+      performer: "Shonn Wiley"
+      person_id: "99991"
+      covers: null
+      start: null
+      end: null
+    - character: "Abner Dillon; Pat Denning"
+      performer: "Allen Fitzpatrick"
+      person_id: "3761"
+      covers: null
+      start: null
+      end: null
+    - character: "Andy Lee"
+      performer: "Randy Bobish"
+      person_id: "91352"
+      covers: null
+      start: null
+      end: null
+    - character: "Doctor; Mac; Thug"
+      performer: "Darin Phelps"
+      person_id: "21270"
+      covers: null
+      start: null
+      end: null
+    - character: "Diane"
+      performer: "Renée Feder"
+      person_id: "92269"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -426,6 +818,34 @@ people:
       role: "conductor"
       name: "Todd Ellison"
       person_id: "105223"
+    - department: "music"
+      role: "Musical Director"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "music"
+      role: "Conductor"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Fred Lassen"
+      person_id: "36510"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matthew Sklar"
+      person_id: "76775"
+    - department: "music"
+      role: "Original Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Donald Johnston"
+      person_id: "24285"
+    - department: "music"
+      role: "Additional Vocal Arrangements"
+      name: "Donald Johnston"
+      person_id: "24285"
     - department: "direction"
       role: "assistant choreographer"
       name: "Kelli Barclay"
@@ -438,6 +858,22 @@ people:
       role: "choreographer"
       name: "Randy Skinner"
       person_id: "91391"
+    - department: "direction"
+      role: "Director"
+      name: "Mark Bramble"
+      person_id: "74590"
+    - department: "direction"
+      role: "Musical Staging and New Choreography"
+      name: "Randy Skinner"
+      person_id: "91391"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Valerie Gardner Rives"
+      person_id: "pbp-valeriegardnerrives"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Kelli Barclay"
+      person_id: "63053"
     - department: "design"
       role: "associate scenic designer"
       name: "Chad Owens"
@@ -482,6 +918,62 @@ people:
       role: "costume designer"
       name: "Roger Kirk"
       person_id: "95406"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Roger Kirk"
+      person_id: "95406"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Wigs & Hair Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Chad Owens"
+      person_id: "15775"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Janet Smith"
+      person_id: "52948"
+    - department: "design"
+      role: "Costume Design Assistant"
+      name: "Angela Kahler"
+      person_id: "pbp-angelakahler"
+    - department: "design"
+      role: "Costume Design Assistant"
+      name: "Jennifer Halpern"
+      person_id: "54536"
+    - department: "design"
+      role: "Costume Design Assistant"
+      name: "Johann A. Stegmeir"
+      person_id: "pbp-johannastegmeir"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Daniel Ordower"
+      person_id: "21028"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jason Lyons"
+      person_id: "53155"
   producers:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -489,6 +981,21 @@ people:
     - role: "producer"
       name: "Joop Van+Den+Ende"
       person_id: "59240"
+    - role: "Executive Producer"
+      name: "Dodger Management Group"
+      person_id: "23691"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Producer"
+      name: "Joop Van+Den+Ende"
+      person_id: "59240"
+    - role: "Producer"
+      name: "Stage Holding"
+      person_id: "100776"
+    - role: "Executive Producer"
+      name: "Matt Olin"
+      person_id: "pbp-mattolin"
   crew:
     - role: "production stage manager"
       name: "Arturo E Porazzi"
@@ -499,6 +1006,48 @@ people:
     - role: "stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
+    - role: "Production Stage Manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "Stage Manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "Assistant Stage Manager"
+      name: "Tripp Phillips"
+      person_id: "106182"
+    - role: "Assistant Stage Manager"
+      name: "Laura Brown MacKinnon"
+      person_id: "64867"
+    - role: "Production Stage Manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "Production Stage Manager"
+      name: "Tripp Phillips"
+      person_id: "106182"
+    - role: "Stage Manager"
+      name: "Tripp Phillips"
+      person_id: "106182"
+    - role: "Production Stage Manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "Stage Manager"
+      name: "Patty Lyons"
+      person_id: "pbp-pattylyons"
+    - role: "Assistant Stage Manager"
+      name: "Patty Lyons"
+      person_id: "pbp-pattylyons"
+    - role: "Assistant Stage Manager"
+      name: "Janet Friedman"
+      person_id: "pbp-janetfriedman"
+    - role: "Assistant Stage Manager"
+      name: "Zoya Kachadurian"
+      person_id: "pbp-zoyakachadurian"
+    - role: "Assistant Stage Manager"
+      name: "Adam John Hunter"
+      person_id: "794"
+    - role: "3rd Assistant Stage Manager"
+      name: "Charlene Speyerer"
+      person_id: "15846"
   orchestra:
     - instrument: "piano"
       performer: "Fred Lassen"
@@ -540,7 +1089,343 @@ people:
       performer: "Victoria Drake"
       person_id: "107280"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "Fred Lassen"
+      person_id: "36510"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Arbo"
+      person_id: "56780"
+      chair: null
+    - instrument: "Drums"
+      performer: "Tony Tedesco"
+      person_id: "105979"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Theresa MacDonnell"
+      person_id: "104246"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Leise Anschuetz Paer"
+      person_id: "65867"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Michael Ishii"
+      person_id: "78784"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Scott Kuney"
+      person_id: "99009"
+      chair: null
+    - instrument: "Harp"
+      performer: "Victoria Drake"
+      person_id: "107280"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Kory Grossman"
+      person_id: "64106"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Steve Armour"
+      person_id: "101470"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mike Christianson"
+      person_id: "79578"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mark Patterson"
+      person_id: "74757"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Ravi Best"
+      person_id: "91454"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Joe Mosello"
+      person_id: "56437"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dave Ballou"
+      person_id: "pbp-daveballou"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Barry Danielian"
+      person_id: "8521"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Roger Rosenberg"
+      person_id: "95458"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Ken Hitchcock"
+      person_id: "63166"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Dave Pietro"
+      person_id: "pbp-davepietro"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Andrew Drelles"
+      person_id: "pbp-andrewdrelles"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Tom Christensen"
+      person_id: "pbp-tomchristensen"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Tim Ries"
+      person_id: "104991"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Michael Migliore"
+      person_id: "pbp-michaelmigliore"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bill Ellison"
+      person_id: "11117"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Anthony Gorruso"
+      person_id: "6172"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Scott Shachter"
+      person_id: "99058"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Steve Luker"
+      person_id: "pbp-steveluker"
+      character: "Abner Dillon; Bert Barry"
+    - role: "Replacement Performer"
+      name: "Michael Dantuono"
+      person_id: "78582"
+      character: "Abner Dillon; Julian Marsh"
+    - role: "Replacement Performer"
+      name: "Randy Bobish"
+      person_id: "91352"
+      character: "Billy Lawlor; Doctor; Mac; Thug"
+    - role: "Replacement Performer"
+      name: "Erin Crouch"
+      person_id: "pbp-erincrouch"
+      character: "Diane; Ensemble"
+    - role: "Replacement Performer"
+      name: "Jennifer Leigh Schwerer"
+      person_id: "pbp-jenniferleighschwerer"
+      character: "Diane; Ensemble"
+    - role: "Replacement Performer"
+      name: "Chris Clay"
+      person_id: "17685"
+      character: "Doctor; Mac; Thug"
+    - role: "Replacement Performer"
+      name: "Dorothy Stanley"
+      person_id: "25408"
+      character: "Dorothy Brock; Maggie Jones"
+    - role: "Replacement Performer"
+      name: "Wes Pope"
+      person_id: "109735"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Will Armstrong"
+      person_id: "109919"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Will Taylor"
+      person_id: "110054"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Graham Bowen"
+      person_id: "41764"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Amy Miller"
+      person_id: "4407"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "John James Scacchetti"
+      person_id: "57831"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Melissa Giattino"
+      person_id: "78100"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Alison Levenberg"
+      person_id: "pbp-alisonlevenberg"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Amy F. Karlein"
+      person_id: "pbp-amyfkarlein"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Amy Palomino"
+      person_id: "pbp-amypalomino"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Angela Kahle"
+      person_id: "pbp-angelakahle"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Angie Everett"
+      person_id: "pbp-angieeverett"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Brad DeLima"
+      person_id: "pbp-braddelima"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Cindy Shadel"
+      person_id: "pbp-cindyshadel"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kolina Janneck"
+      person_id: "pbp-kolinajanneck"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kristyn D. Smith"
+      person_id: "pbp-kristyndsmith"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Luis Figueroa"
+      person_id: "pbp-luisfigueroa"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Natalie King"
+      person_id: "pbp-natalieking"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Nikki Williams"
+      person_id: "pbp-nikkiwilliams"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Sarah Lin Johnson"
+      person_id: "pbp-sarahlinjohnson"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Sarah Misiano"
+      person_id: "pbp-sarahmisiano"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Tony Palomino"
+      person_id: "pbp-tonypalomino"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Emily Fletcher"
+      person_id: "30697"
+      character: "Ensemble; Anytime Annie; Phyllis"
+    - role: "Replacement Performer"
+      name: "Matt Lashey"
+      person_id: "76596"
+      character: "Ensemble; Billy Lawlor"
+    - role: "Replacement Performer"
+      name: "Ericka Hunter Yang"
+      person_id: "pbp-erickahunteryang"
+      character: "Ensemble; Ethel"
+    - role: "Replacement Performer"
+      name: "Nadine Isenegger"
+      person_id: "83306"
+      character: "Ensemble; Lorraine"
+    - role: "Replacement Performer"
+      name: "Regan Kays"
+      person_id: "pbp-regankays"
+      character: "Ensemble; Lorraine"
+    - role: "Replacement Performer"
+      name: "Susan Haefner"
+      person_id: "102103"
+      character: "Ensemble; Maggie Jones"
+    - role: "Replacement Performer"
+      name: "Kevin Worley"
+      person_id: "63730"
+      character: "Ensemble; Partial Swing"
+    - role: "Replacement Performer"
+      name: "Alison Paterson"
+      person_id: "pbp-alisonpaterson"
+      character: "Ensemble; Partial Swing"
+    - role: "Replacement Performer"
+      name: "Joni Michelle"
+      person_id: "pbp-jonimichelle"
+      character: "Ensemble; Peggy Sawyer"
+    - role: "Replacement Performer"
+      name: "Vanessa Sonon"
+      person_id: "pbp-vanessasonon"
+      character: "Ensemble; Peggy Sawyer"
+    - role: "Replacement Performer"
+      name: "Kristin Gaetz"
+      person_id: "pbp-kristingaetz"
+      character: "Ensemble; Phyllis"
+    - role: "Replacement Performer"
+      name: "Josh Walden"
+      person_id: "60329"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Gavin Lodge"
+      person_id: "37812"
+      character: "Ensemble; Thug; Partial Swing"
+    - role: "Replacement Performer"
+      name: "Brad Hampton"
+      person_id: "pbp-bradhampton"
+      character: "Ensemble; Waiter"
+    - role: "Replacement Performer"
+      name: "Eric Sciotto"
+      person_id: "31248"
+      character: "Ensemble; Waiter; Andy Lee"
+    - role: "Replacement Performer"
+      name: "Joel Newsome"
+      person_id: "pbp-joelnewsome"
+      character: "Ensemble; Waiter; Andy Lee; Bert Barry"
+    - role: "Replacement Performer"
+      name: "Kelly Sheehan"
+      person_id: "63107"
+      character: "Lorraine"
+    - role: "Replacement Performer"
+      name: "Erika Vaughn"
+      person_id: "31363"
+      character: "Partial Swing"
+    - role: "Replacement Performer"
+      name: "Jerry Tellier"
+      person_id: "55037"
+      character: "Partial Swing; Bert Barry"
+    - role: "Replacement Performer"
+      name: "Alexander deJong"
+      person_id: "2732"
+      character: "Pat Denning"
+    - role: "Replacement Performer"
+      name: "Megan Schenck"
+      person_id: "77972"
+      character: "Phyllis"
+    - role: "Replacement Performer"
+      name: "Callie Carter"
+      person_id: "14009"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Cara Kjellman"
+      person_id: "14174"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Nikki Della Penta"
+      person_id: "pbp-nikkidellapenta"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Sarah McLellan"
+      person_id: "pbp-sarahmclellan"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Todd Lattimore"
+      person_id: "105239"
+      character: "Swing; Billy Lawlor"
+    - role: "Replacement Performer"
+      name: "Jeremy Benton"
+      person_id: "pbp-jeremybenton"
+      character: "Swing; Billy Lawlor"
+    - role: "Replacement Performer"
+      name: "Sara Brians"
+      person_id: "98609"
+      character: "Swing; Phyllis"
+    - role: "Replacement Performer"
+      name: "Darin Phelps"
+      person_id: "21270"
+      character: "Waiter; Andy Lee"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2001-04-08"
@@ -1684,11 +2569,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1727,7 +2610,8 @@ The show is a jukebox musical of sorts, in that, in addition to songs from the 1
 | Field | Value |
 | --- | --- |
 | Opened | 2001-05-02 |
-| Previewed from | — |
+| Previewed from | 2001-04-04 |
+| Previews | unknown |
 | Closed | 2005-01-02 |
 | Performances | 1,524 |
 | Intermissions | 1 |
@@ -1746,9 +2630,12 @@ No pre-Broadway engagement recorded.
 | Abner Dillon | Michael McCarty |
 | Andy Lee | Michael Arnold |
 | Annie | Mylinda Hull |
+| Anytime Annie | Mylinda Hull |
 | Bert Barry | Jonathan Freeman |
 | Billy Lawlor | David Elder |
 | Diane | Tamlyn Brooke Orlando |
+| Diane; Ensemble | Tamlyn Brooke Shusterman |
+| Doctor; Mac; Thug | Allen Fitzpatrick |
 | Dorothy Brock | Christine Ebersole |
 | Ensemble | Todd Lattimore |
 | Ensemble | Wendy Rosoff |
@@ -1760,6 +2647,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Elisa Van Duyne |
 | Ensemble | Erika Vaughn |
 | Ensemble | Erin Stoddard |
+| Ensemble | Isabelle Flachsmann |
 | Ensemble | Jennifer Jones |
 | Ensemble | Jennifer Marquardt |
 | Ensemble | Jennifer Stetor |
@@ -1774,8 +2662,17 @@ No pre-Broadway engagement recorded.
 | Ensemble | Merrill West |
 | Ensemble | Michael Clowers |
 | Ensemble | Michael Malone |
+| Ensemble | Becky Berstler |
 | Ensemble | Randy Bobish |
 | Ensemble | Renée Klapmeyer |
+| Ensemble | Amy Dolan |
+| Ensemble | Jonathan Taylor |
+| Ensemble; Lorraine | Megan Sikora |
+| Ensemble; Phyllis | Catherine Wreford |
+| Ensemble; Thug | Jerry Tellier |
+| Ensemble; Waiter | Brad Aspel |
+| Ensemble; Waiter | Mike Warshaw |
+| Ensemble; Waiter | Shonn Wiley |
 | Julian Marsh | Michael Cumpsty |
 | Lorraine | Megan Sikora |
 | Maggie Jones | Beth Leavel |
@@ -1790,8 +2687,33 @@ No pre-Broadway engagement recorded.
 | Performer | Kelli Barclay |
 | Performer | Luke Walrath |
 | Performer | Melissa Giattino |
+| Performer | Renée Feder |
 | Phyllis | Catherine Wreford |
 | Thug | Allen Fitzpatrick |
+| Unnamed role | Beth Leavel |
+| Unnamed role | Tom Wopat |
+| Unnamed role | Blair Ross |
+| Unnamed role | Bob Walton |
+| Unnamed role | Brad Aspel |
+| Unnamed role | Frank Root |
+| Unnamed role | Jonathan Freeman |
+| Unnamed role | Karen Murphy |
+| Unnamed role | Kate Levering |
+| Unnamed role | Lena Hall |
+| Unnamed role | Meredith Patterson |
+| Unnamed role | Michael Dantuono |
+| Unnamed role | Nadine Isenegger |
+| Unnamed role | Patrick Cassidy |
+| Unnamed role | Patrick Ryan Sullivan |
+| Unnamed role | Patti Mariano |
+| Unnamed role | Peter Marx |
+| Unnamed role | Richard Pruitt |
+| Unnamed role | Shirley Jones |
+| Unnamed role | Alana Salvatore |
+| Unnamed role | Amy Dolan |
+| Unnamed role | Greg Beck |
+| Unnamed role | Joel Newsome |
+| Unnamed role | Steve Luker |
 | Waiter | Brad Aspel |
 | Waiter | Mike Warshaw |
 | Waiter | Shonn Wiley |
@@ -1800,12 +2722,103 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abner Dillon; Pat Denning | Allen Fitzpatrick | Understudy/Swing |
+| Andy Lee | Randy Bobish | Understudy/Swing |
+| Andy Lee; Bert Barry | Brad Aspel | Understudy/Swing |
+| Anytime Annie; Maggie Jones | Amy Dolan | Understudy/Swing |
+| Billy Lawlor | Shonn Wiley | Understudy/Swing |
+| Diane | Renée Feder | Understudy/Swing |
+| Doctor; Mac; Thug | Darin Phelps | Understudy/Swing |
+| Dorothy Brock | Jessica Kostival | Understudy/Swing |
+| Dorothy Brock; Maggie Jones | Beth Leavel | Understudy/Swing |
+| Julian Marsh | Richard Muenz | Understudy/Swing |
+| Julian Marsh; Pat Denning | Jerry Tellier | Understudy/Swing |
+| Lorraine; Peggy Sawyer | Erin Stoddard | Understudy/Swing |
+| Partial Swing | Isabelle Flachsmann | Understudy/Swing |
+| Partial Swing | Merrill West | Understudy/Swing |
+| Partial Swing; Anytime Annie | Becky Berstler | Understudy/Swing |
+| Partial Swing; Phyllis | Elisa Van Duyne | Understudy/Swing |
+| Peggy Sawyer | Meredith Patterson | Understudy/Swing |
+| Swing | Brian J Marcum | Understudy/Swing |
+| Swing | Kelli Barclay | Understudy/Swing |
+| Swing | Melissa Giattino | Understudy/Swing |
+| Swing; Doctor; Mac; Thug | Luke Walrath | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abner Dillon; Bert Barry | Steve Luker | Replacement Performer |
+| Abner Dillon; Julian Marsh | Michael Dantuono | Replacement Performer |
+| Billy Lawlor; Doctor; Mac; Thug | Randy Bobish | Replacement Performer |
+| Diane; Ensemble | Erin Crouch | Replacement Performer |
+| Diane; Ensemble | Jennifer Leigh Schwerer | Replacement Performer |
+| Doctor; Mac; Thug | Chris Clay | Replacement Performer |
+| Dorothy Brock; Maggie Jones | Dorothy Stanley | Replacement Performer |
+| Ensemble | Wes Pope | Replacement Performer |
+| Ensemble | Will Armstrong | Replacement Performer |
+| Ensemble | Will Taylor | Replacement Performer |
+| Ensemble | Graham Bowen | Replacement Performer |
+| Ensemble | Amy Miller | Replacement Performer |
+| Ensemble | John James Scacchetti | Replacement Performer |
+| Ensemble | Melissa Giattino | Replacement Performer |
+| Ensemble | Alison Levenberg | Replacement Performer |
+| Ensemble | Amy F. Karlein | Replacement Performer |
+| Ensemble | Amy Palomino | Replacement Performer |
+| Ensemble | Angela Kahle | Replacement Performer |
+| Ensemble | Angie Everett | Replacement Performer |
+| Ensemble | Brad DeLima | Replacement Performer |
+| Ensemble | Cindy Shadel | Replacement Performer |
+| Ensemble | Kolina Janneck | Replacement Performer |
+| Ensemble | Kristyn D. Smith | Replacement Performer |
+| Ensemble | Luis Figueroa | Replacement Performer |
+| Ensemble | Natalie King | Replacement Performer |
+| Ensemble | Nikki Williams | Replacement Performer |
+| Ensemble | Sarah Lin Johnson | Replacement Performer |
+| Ensemble | Sarah Misiano | Replacement Performer |
+| Ensemble | Tony Palomino | Replacement Performer |
+| Ensemble; Anytime Annie; Phyllis | Emily Fletcher | Replacement Performer |
+| Ensemble; Billy Lawlor | Matt Lashey | Replacement Performer |
+| Ensemble; Ethel | Ericka Hunter Yang | Replacement Performer |
+| Ensemble; Lorraine | Nadine Isenegger | Replacement Performer |
+| Ensemble; Lorraine | Regan Kays | Replacement Performer |
+| Ensemble; Maggie Jones | Susan Haefner | Replacement Performer |
+| Ensemble; Partial Swing | Kevin Worley | Replacement Performer |
+| Ensemble; Partial Swing | Alison Paterson | Replacement Performer |
+| Ensemble; Peggy Sawyer | Joni Michelle | Replacement Performer |
+| Ensemble; Peggy Sawyer | Vanessa Sonon | Replacement Performer |
+| Ensemble; Phyllis | Kristin Gaetz | Replacement Performer |
+| Ensemble; Swing | Josh Walden | Replacement Performer |
+| Ensemble; Thug; Partial Swing | Gavin Lodge | Replacement Performer |
+| Ensemble; Waiter | Brad Hampton | Replacement Performer |
+| Ensemble; Waiter; Andy Lee | Eric Sciotto | Replacement Performer |
+| Ensemble; Waiter; Andy Lee; Bert Barry | Joel Newsome | Replacement Performer |
+| Lorraine | Kelly Sheehan | Replacement Performer |
+| Partial Swing | Erika Vaughn | Replacement Performer |
+| Partial Swing; Bert Barry | Jerry Tellier | Replacement Performer |
+| Pat Denning | Alexander deJong | Replacement Performer |
+| Phyllis | Megan Schenck | Replacement Performer |
+| Swing | Callie Carter | Replacement Performer |
+| Swing | Cara Kjellman | Replacement Performer |
+| Swing | Nikki Della Penta | Replacement Performer |
+| Swing | Sarah McLellan | Replacement Performer |
+| Swing; Billy Lawlor | Todd Lattimore | Replacement Performer |
+| Swing; Billy Lawlor | Jeremy Benton | Replacement Performer |
+| Swing; Phyllis | Sara Brians | Replacement Performer |
+| Waiter; Andy Lee | Darin Phelps | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Donald Johnston |
+| Additional Vocal Arrangements | Donald Johnston |
+| Associate Conductor | Fred Lassen, Matthew Sklar |
+| Conductor | Todd Ellison |
+| Musical Director | Todd Ellison |
+| Original Orchestrations | Philip J Lang |
 | associate conductor | Matthew Sklar |
 | composer | Harry Warren |
 | conductor | Todd Ellison |
@@ -1818,6 +2831,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Kelli Barclay |
+| Assistant Director | Valerie Gardner Rives |
+| Director | Mark Bramble |
+| Musical Staging and New Choreography | Randy Skinner |
 | assistant choreographer | Kelli Barclay |
 | choreographer | Randy Skinner |
 | director | Mark Bramble |
@@ -1826,6 +2843,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Daniel Ordower, Jason Lyons |
+| Associate Costume Designer | Nancy Palmatier |
+| Associate Lighting Designer | Philip S Rosenberg |
+| Associate Scenic Designer | Chad Owens |
+| Associate Sound Designer | Janet Smith |
+| Costume Design | Roger Kirk |
+| Costume Design Assistant | Angela Kahler, Jennifer Halpern, Johann A. Stegmeir |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Douglas W Schmidt |
+| Sound Design | Peter Fitzgerald |
+| Wigs & Hair Design | David H Lawrence |
 | assistant lighting designer | Daniel Ordower |
 | assistant scenic designer | Jesse Poleshuck |
 | associate costume designer | Nancy Palmatier |
@@ -1842,6 +2870,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Kelly Rach, Scott Wilcox |
+| Casting | Jay Binder |
+| Company Manager | Michael Lonergan, Sandra Carlson |
+| Executive Producer | Dodger Management Group, Matt Olin |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Dodger Marketing |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Adrian Bryan Brown, Adriana Douzos, Amy Jacobs, Jim Byk, Susanne Tighe |
+| Producer | Joop Van+Den+Ende, Stage Holding, The+Dodgers |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Nathan Gehan |
 | casting | Jay Binder |
@@ -1856,7 +2894,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 3rd Assistant Stage Manager | Charlene Speyerer |
 | 3rd assistiant stage manager | Charlene Speyerer |
+| Assistant Stage Manager | Adam John Hunter, Janet Friedman, Laura Brown MacKinnon, Patty Lyons, Tripp Phillips, Zoya Kachadurian |
+| Production Stage Manager | Arturo E Porazzi, Frank Hartenstein, Karen Armstrong, Tripp Phillips |
+| Stage Manager | Karen Armstrong, Patty Lyons, Tripp Phillips |
 | production stage manager | Arturo E Porazzi |
 | stage manager | Tripp Phillips |
 
@@ -1864,6 +2906,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Bill Ellison, John Arbo |
+| Drums | Tony Tedesco |
+| French Horn | Leise Anschuetz Paer, Michael Ishii, Theresa MacDonnell |
+| Guitar | Scott Kuney |
+| Harp | Victoria Drake |
+| Percussion | Kory Grossman |
+| Piano | Fred Lassen |
+| Trombone | Mark Patterson, Mike Christianson, Steve Armour |
+| Trumpet | Anthony Gorruso, Barry Danielian, Dave Ballou, Joe Mosello, Ravi Best |
+| Woodwinds | Andrew Drelles, Dave Pietro, Ken Hitchcock, Michael Migliore, Roger Rosenberg, Scott Shachter, Tim Ries, Tom Christensen |
 | bass | John Arbo |
 | drums | Tony Tedesco |
 | french horn | Leise Anschuetz Paer |
@@ -1879,6 +2931,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Johnny Mercer, Mort Dixon |
+| Assistant Dance Captain | Melissa Giattino, Sara Brians |
+| Assistant to Mr. Gallo | John Viesta |
+| Automated Lighting Programmer | David Arch |
+| Based on the motion picture owned by | Turner Entertainment Co |
+| Based on the novel by | Bradford Ropes |
+| Book | Mark Bramble, Michael Stewart |
+| Company Management Assistant | Alissa Zulvergold |
+| Dance Captain | Kelli Barclay |
+| Lyrics | Al Dubin |
+| Management Associate | Myra Bowie, Robert C Strickstein, Robert Pullen, Sally Campbell Morse, Staci Levine |
+| Music | Harry Warren |
+| Music Preparation | Miller Music Services |
+| Musical Adaptation and Arrangements | Donald Johnston |
+| Musical Coordinator | John Miller |
+| Original Direction and Dances | Gower Champion |
+| Photographer | Joan Marcus |
+| Rehearsal Pianist | Craig Baldwin |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | assistant dance captain | Sara Brians |
 | bookwriter | Michael Stewart |
 | management associate | Robert C Strickstein |
@@ -1940,12 +3011,9 @@ Dorothy's ankle is broken, and the show may close, but the chorus kids will not 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-03-17"
   opening: "1965-03-18"
   closing: "1965-09-25"
 counts:
@@ -289,7 +289,103 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Singer"
+      performer: "Darrell J Askey"
+      person_id: "21315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Victoria Haslam; Singer"
+      performer: "Helon Blount"
+      person_id: "45867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Patricia Kelly"
+      person_id: "87022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Elizabeth Lamkin"
+      person_id: "pbp-elizabethlamkin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man on bridge; Singer"
+      performer: "Michael Lamont"
+      person_id: "78873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joseph Nelson"
+      person_id: "59883"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Renato Di Rossi"
+      performer: "James Luisi"
+      person_id: "51828"
+      covers: null
+      start: null
+      end: null
+    - character: "Leona Samish"
+      performer: "Mitzi Welch"
+      person_id: "81241"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie Yaeger"
+      performer: "Bill Berrian"
+      person_id: "11041"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. McIlhenny"
+      performer: "Helon Blount"
+      person_id: "45867"
+      covers: null
+      start: null
+      end: null
+    - character: "Vito"
+      performer: "Michael Lamont"
+      person_id: "78873"
+      covers: null
+      start: null
+      end: null
+    - character: "Mauro"
+      performer: "Mathew Loscalzo"
+      person_id: "76517"
+      covers: null
+      start: null
+      end: null
+    - character: "Giovanna"
+      performer: "Candida Pilla"
+      person_id: "14135"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. McIlhenny"
+      performer: "Casper Roos"
+      person_id: "15258"
+      covers: null
+      start: null
+      end: null
+    - character: "Jennifer Yaeger"
+      performer: "Liza Stuart"
+      person_id: "68161"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -317,6 +413,18 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Frederick Dvonch"
+      person_id: "36905"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Robert Stanley"
+      person_id: "94835"
     - department: "direction"
       role: "choreographer"
       name: "Herbert Ross"
@@ -329,6 +437,18 @@ people:
       role: "46th street theatre managing director"
       name: "Lester Osterman"
       person_id: "66856"
+    - department: "direction"
+      role: "Director"
+      name: "John Dexter"
+      person_id: "57270"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Herbert Ross"
+      person_id: "46704"
+    - department: "direction"
+      role: "Choreographic Associate"
+      name: "Wakefield Poole"
+      person_id: "108766"
     - department: "design"
       role: "scenic designer"
       name: "Beni Montresor"
@@ -341,11 +461,30 @@ people:
       role: "hair designer"
       name: "Phil Leto"
       person_id: "89595"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Beni Montresor"
+      person_id: "9367"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Beni Montresor"
+      person_id: "9367"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Phil Leto"
+      person_id: "89595"
   producers:
     - role: "producer (by special arrangement with)"
       name: "Inc. Aml Enterprises"
       person_id: "448"
     - role: "producer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - role: "Producer"
       name: "Richard Rodgers"
       person_id: "93093"
   crew:
@@ -358,8 +497,43 @@ people:
     - role: "production stage manager"
       name: "Jean Barrere"
       person_id: "53430"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Jean Barrere"
+      person_id: "53430"
+    - role: "Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "Assistant Stage Manager"
+      name: "Harry Clark"
+      person_id: "pbp-harryclark"
+    - role: "Stage Manager"
+      name: "Harry Clark"
+      person_id: "pbp-harryclark"
+    - role: "Assistant Stage Manager"
+      name: "Jere Admire"
+      person_id: "54689"
+  orchestra:
+    - instrument: "Bass"
+      performer: "Steve Macho"
+      person_id: "pbp-stevemacho"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Diana Brill"
+      person_id: "pbp-dianabrill"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Steve Jacobs"
+      person_id: "101530"
+      character: "Man on bridge"
+    - role: "Replacement Performer"
+      name: "Harry Clark"
+      person_id: "pbp-harryclark"
+      character: "Mr. McIlhenny"
+    - role: "Replacement Performer"
+      name: "Frank Dyan"
+      person_id: "pbp-frankdyan"
+      character: "Singer; Vito"
 box_office:
   source: null
   first_week: null
@@ -434,12 +608,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -474,7 +645,8 @@ Do I Hear a Waltz? is a musical with a book by Arthur Laurents, music by Richard
 | Field | Value |
 | --- | --- |
 | Opened | 1965-03-18 |
-| Previewed from | — |
+| Previewed from | 1965-03-17 |
+| Previews | unknown |
 | Closed | 1965-09-25 |
 | Performances | 220 |
 | Intermissions | 1 |
@@ -497,6 +669,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Janice Peta |
 | Dancer | Jere Admire |
 | Dancer | Joe Nelson |
+| Dancer | Joseph Nelson |
 | Dancer | Mary Zahn |
 | Dancer | Nancy Van+Rijn |
 | Dancer | Sandy Leeds |
@@ -506,11 +679,13 @@ No pre-Broadway engagement recorded.
 | Leona Samish | Elizabeth Allen |
 | Leona Samish | Mitzi Welch |
 | Man on bridge | Michael Lamont |
+| Man on bridge; Singer | Michael Lamont |
 | Mauro | Christopher Votos |
 | Mauro | Mathew Loscalzo |
 | Mr. McIlhenny | Jack Manning |
 | Mrs. McIlhenny | Madeleine Sherwood |
 | Mrs. Victoria Haslam | Helon Blount |
+| Mrs. Victoria Haslam; Singer | Helon Blount |
 | Renato Di Rossi | Sergio Franchi |
 | Signora Fiora | Carol Bruce |
 | Singer | Syndee Balaber |
@@ -519,25 +694,50 @@ No pre-Broadway engagement recorded.
 | Singer | Carl Nicholas |
 | Singer | Casper Roos |
 | Singer | Darrell Askey |
+| Singer | Darrell J Askey |
 | Singer | Jack Murray |
 | Singer | James Luisi |
 | Singer | Liz Lamkin |
 | Singer | Liza Stuart |
 | Singer | Pat Kelly |
+| Singer | Patricia Kelly |
 | Singer | Rudy Challenger |
 | Singer | Bernice Saunders |
+| Singer | Elizabeth Lamkin |
 | Vito | James Dybas |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Eddie Yaeger | Bill Berrian | Understudy/Swing |
+| Giovanna | Candida Pilla | Understudy/Swing |
+| Jennifer Yaeger | Liza Stuart | Understudy/Swing |
+| Leona Samish | Mitzi Welch | Understudy/Swing |
+| Mauro | Mathew Loscalzo | Understudy/Swing |
+| Mr. McIlhenny | Casper Roos | Understudy/Swing |
+| Mrs. McIlhenny | Helon Blount | Understudy/Swing |
+| Renato Di Rossi | James Luisi | Understudy/Swing |
+| Vito | Michael Lamont | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | Diana Brill | Replacement Performer |
+| Man on bridge | Steve Jacobs | Replacement Performer |
+| Mr. McIlhenny | Harry Clark | Replacement Performer |
+| Singer; Vito | Frank Dyan | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Robert Stanley |
+| Music Orchestrator | Ralph Burns |
+| Musical Director | Frederick Dvonch |
 | assistant conductor | Robert Stanley |
 | composer | Richard Rodgers |
 | dance music arranger | Richard De+Benidictis |
@@ -550,6 +750,9 @@ No understudies, standbys or swings recorded.
 | Role | Person |
 | --- | --- |
 | 46th street theatre managing director | Lester Osterman |
+| Choreographer | Herbert Ross |
+| Choreographic Associate | Wakefield Poole |
+| Director | John Dexter |
 | choreographer | Herbert Ross |
 | director | John Dexter |
 
@@ -557,6 +760,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Beni Montresor |
+| Hair Designer | Phil Leto |
+| Lighting Design | Jules Fisher |
+| Scenic Designer | Beni Montresor |
 | hair designer | Phil Leto |
 | lighting designer | Jules Fisher |
 | scenic designer | Beni Montresor |
@@ -566,6 +773,12 @@ No understudies, standbys or swings recorded.
 | Role | Person |
 | --- | --- |
 | 46th street theatre general manager | Richard Horner |
+| Advertising | Lawrence Weiner And Associates |
+| Casting Assistant | Edward Blum |
+| Company Manager | Maurice Winters |
+| General Manager | Morris Jacobs |
+| Press Representative | Frank Goodman, Martin Shwartz |
+| Producer | Richard Rodgers |
 | advertising | Lawrence Weiner And Associates |
 | casting | Edward A Blum |
 | company manager | Maurice Winters |
@@ -578,18 +791,33 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Harry Clark, Jere Admire |
+| Production Stage Manager | Jean Barrere |
+| Stage Manager | Harry Clark, Harry Young |
 | assistant stage manager | "i" Harry Clark |
 | production stage manager | Jean Barrere |
 | stage manager | Harry Young |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Steve Macho |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Based on the play "The Time of the Cuckoo" | Arthur Laurents |
+| Book | Arthur Laurents |
+| Copyist Supervisor | Emile Charlap |
+| Dance Arrangements | Richard De+Benidictis |
+| Lyrics | Stephen Sondheim |
+| Music | Richard Rodgers |
+| Musical Coordinator | Harold Glick |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Produced By Special Arrangement With | AML Enterprises, Inc. |
+| Production Supervisor | Jerome Whyte |
 | copyist supervisor | Emile Charlap |
 | musical coordinator | Harold Glick |
 | orchestra personnel manager | Sol Gusikoff |
@@ -628,14 +856,12 @@ Fioria and Jennifer attempt to comfort Leona, who drunkenly reveals Eddie and Fi
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

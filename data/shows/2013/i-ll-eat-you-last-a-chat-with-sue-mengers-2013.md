@@ -13,13 +13,13 @@ dates:
   opening: "2013-04-24"
   closing: "2013-06-30"
 counts:
-  previews: null
-  performances: 0
+  previews: 18
+  performances: 71
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2013-04-24"
       end: "2013-06-30"
@@ -53,6 +53,14 @@ people:
       role: "associate director"
       name: "\"Billy\" William Joseph Barnes"
       person_id: "110966"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Associate Director"
+      name: "William Joseph Barnes"
+      person_id: "110967"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -69,10 +77,95 @@ people:
       role: "set designer"
       name: "Scott Pask"
       person_id: "99036"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Mary Brunetti"
+      person_id: "pbp-marybrunetti"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Oslyn Holder"
+      person_id: "86286"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Michelle Matland"
+      person_id: "79433"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Hawthorn"
+      person_id: "2495"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Joshua Reid"
+      person_id: "60369"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
   producers:
     - role: "producer"
       name: "Brian Zeilinger"
       person_id: "12972"
+    - role: "Producer"
+      name: "Graydon Carter"
+      person_id: "pbp-graydoncarter"
+    - role: "Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Jeffrey Finn"
+      person_id: "54293"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Larry Magid"
+      person_id: "pbp-larrymagid"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Zeilinger Productions"
+      person_id: "112536"
   crew:
     - role: "production stage manager"
       name: "Juniper Street Productions"
@@ -80,6 +173,18 @@ people:
     - role: "stage manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Stage Manager"
+      name: "Laurie Goldfeder"
+      person_id: "65188"
+    - role: "Props"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -207,7 +312,7 @@ sources:
 
 # I'll Eat You Last: A Chat With Sue Mengers
 
-*Original play · opened 24 April 2013 at the Booth Theatre (Broadway), New York*
+*Original play · opened 24 April 2013 at the Booth Theatre, New York*
 
 ## Run
 
@@ -215,11 +320,12 @@ sources:
 | --- | --- |
 | Opened | 2013-04-24 |
 | Previewed from | 2013-04-05 |
+| Previews | 18 |
 | Closed | 2013-06-30 |
-| Performances | unknown |
+| Performances | 71 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -238,6 +344,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -246,6 +356,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | William Joseph Barnes |
+| Director | Joe Mantello |
 | associate director | "Billy" William Joseph Barnes |
 | director | Joe Mantello |
 | props director | Kathy Fabian |
@@ -254,6 +366,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Lauren Alvarez |
+| Associate Costume Designer | Michelle Matland |
+| Associate Lighting Designer | Craig Stelzenmuller |
+| Associate Scenic Designer | Jeffrey Hinchee, Orit Jacoby Carroll |
+| Associate Sound Designer | Alex Hawthorn, Joshua Reid |
+| Costume Design | Ann Roth |
+| Hair Designer | Mary Brunetti |
+| Lighting Design | Hugh Vanstone |
+| Make-up Designer | Oslyn Holder |
+| Scenic Design | Scott Pask |
+| Sound Design | Fitz Patton |
 | costume designer | Ann Roth |
 | lighting designer | Hugh Vanstone |
 | set designer | Scott Pask |
@@ -263,6 +386,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Company Manager | Barbara Crompton |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Kelly Guiod |
+| Producer | Arielle Tepper, Graydon Carter, James L Nederlander, Jeffrey Finn, Jon B Platt, Larry Magid, Ruth Hendel, Stephanie P McClelland, Terry Allen Kramer, The Shubert Organization, Zeilinger Productions |
+| Website Design & Online Marketing | Serino Coyne |
 | general manager | Ltd. 101 Productions |
 | producer | Brian Zeilinger |
 
@@ -270,6 +400,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | William Joseph Barnes |
+| Props | Kathy FabianPropstar |
+| Stage Manager | Laurie Goldfeder |
 | production stage manager | Juniper Street Productions |
 | stage manager | Laurie Goldfeder |
 
@@ -284,6 +418,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | John Logan |
 | playwright | John Logan |
 
 ## Box Office

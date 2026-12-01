@@ -163,6 +163,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Boze Hertzlinger"
+      performer: "William Forester"
+      person_id: "110619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gramp Maple"
+      performer: "EG Marshall"
+      person_id: "26277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alan Squier"
+      performer: "Wendell K Phillips"
+      person_id: "109671"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,12 +192,27 @@ people:
       role: "director (staging)"
       name: "David Alexander"
       person_id: "21487"
+    - department: "direction"
+      role: "Director"
+      name: "David Alexander"
+      person_id: "21487"
+    - department: "direction"
+      role: "Staging"
+      name: "David Alexander"
+      person_id: "21487"
     - department: "design"
       role: "scenic designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
   producers:
     - role: "producer"
+      name: "Mary Elizabeth Sherwood"
+      person_id: "75729"
+    - role: "Producer"
       name: "Mary Elizabeth Sherwood"
       person_id: "75729"
   crew: []
@@ -253,6 +289,7 @@ This was the breakthrough role for Bogart, and thereafter he abandoned Broadway 
 | --- | --- |
 | Opened | 1943-11-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-11-06 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -269,11 +306,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Telegrapher | William Marceau |
+| Alan Squier | Wendell K Phillips |
 | Another Deputy | Fred Spelvin |
 | Another Telegrapher | Frederic Cornell |
+| Boze Hertzlinger | William Forester |
 | Commander Klepp | George Spelvin |
 | Duke Mantee | John McQuaden |
 | Gabby Maple | Barbara Joyce |
+| Gramp Maple | EG Marshall |
 | Herb | Clark Poth |
 | Jackie | Jack Bittner |
 | Jason Maple | Grover Burgess |
@@ -294,6 +334,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -302,18 +346,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Alexander |
+| Staging | David Alexander |
 | director (staging) | David Alexander |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Mary Elizabeth Sherwood |
 | producer | Mary Elizabeth Sherwood |
 
 ## Stage Crew
@@ -328,6 +376,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Robert E Sherwood |
+| Writer | Robert E Sherwood |
 | bookwriter | Robert E Sherwood |
 
 ## Box Office

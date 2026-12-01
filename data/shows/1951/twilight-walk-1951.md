@@ -213,12 +213,23 @@ people:
       role: "director"
       name: "Paul Stewart"
       person_id: "88028"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Stewart"
+      person_id: "88028"
     - department: "design"
       role: "scenic designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
+      name: "Richard W Krakauer"
+      person_id: "93230"
+    - role: "Producer"
       name: "Richard W Krakauer"
       person_id: "93230"
   crew:
@@ -228,6 +239,12 @@ people:
     - role: "production stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "Production Stage Manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "Stage Manager"
+      name: "Gene Perlowin"
+      person_id: "38015"
   orchestra: []
   replacements: []
 box_office:
@@ -291,6 +308,7 @@ sources:
 | --- | --- |
 | Opened | 1951-09-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-09-29 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -338,6 +356,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -346,18 +368,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Stewart |
 | director | Paul Stewart |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Paul Morrison |
 | scenic designer | Paul Morrison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harry Essex |
+| General Manager | Paul Vroom |
+| Press Representative | Harvey B Sabinson, Karl N Bernstein, Sol Jacobson |
+| Producer | Richard W Krakauer |
 | company manager | Harry Essex |
 | general manager | Paul Vroom |
 | press representative | Harvey B Sabinson |
@@ -367,6 +395,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Herman Shapiro |
+| Stage Manager | Gene Perlowin |
 | production stage manager | Herman Shapiro |
 | stage manager | Gene Perlowin |
 
@@ -378,6 +408,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Morrison | Richard Burns |
+| Writer | A B Sheffrin |
 | assistant to mr. morrison | Richard Burns |
 | playwright | A B Sheffrin |
 

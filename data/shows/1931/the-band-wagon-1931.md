@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-06-03"
-  closing: null
+  closing: "1932-01-16"
 counts:
   previews: null
   performances: 260
@@ -22,7 +22,7 @@ venues:
     - name: "New Amsterdam Theatre"
       city: "New York"
       start: "1931-06-03"
-      end: null
+      end: "1932-01-16"
       note: null
   pre_broadway:
     flagged: false
@@ -121,11 +121,108 @@ people:
       start: null
       end: null
       note: null
+    - character: "Breeze; Ivy Meredith; \"(What's the Use of Being) Miserable With You\"; \"For Good Old Nectar\"; \"Hoops\"; \"I Love Louisa\"; \"Sweet Music\"; \"White Heat\""
+      performer: "Adele Astaire"
+      person_id: "pbp-adeleastaire"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simpson Cater; The Demonstrator; \"For Good Old Nectar\"; \"Hoops\"; \"I Love Louisa\"; \"New Sun in the Sky\"; \"Sweet Music\"; \"The Beggar Waltz\"; \"White Heat\""
+      performer: "Fred Astaire"
+      person_id: "36293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Knipper; Mr. Wallace; \"Dancing in the Dark\"; \"For Good Old Nectar\"; \"High and Low\""
+      performer: "John Barker"
+      person_id: "56841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Prescott; Sarah; \"A Nice Place to Visit\"; \"When the Rain Goes Pitter Patter\"; \"Where Can He Be?\""
+      performer: "Helen Broderick"
+      person_id: "45032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jasper; Mr. Leftwich; Walker; \"For Good Old Nectar\"; \"Nanette\""
+      performer: "Philip Loeb"
+      person_id: "89777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Col. Jefferson Claghorne; Inspector Cartwright; \"(What's the Use of Being) Miserable With You\"; \"For Good Old Nectar\"; \"Nanette\"; \"When the Rain Goes Pitter Patter\""
+      performer: "Frank Morgan"
+      person_id: "35790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ely Cater; Mr. Cadwallader; The Murdered Man; \"For Good Old Nectar\"; \"Nanette\""
+      performer: "Francis Pierlot"
+      person_id: "35063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Hutton; \"For Good Old Nectar\"; \"High and Low\""
+      performer: "Roberta Robinson"
+      person_id: "95081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Policeman; Martin Carter; \"For Good Old Nectar\""
+      performer: "Jay Wilson"
+      person_id: "53368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Beggar Waltz\"; \"The Flag\""
+      performer: "Tillie Losch"
+      person_id: "104912"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
-  producers: []
+  creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Constance Ripley"
+      person_id: "pbp-constanceripley"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+  producers:
+    - role: "Producer"
+      name: "Max Gordon"
+      person_id: "77337"
   crew: []
   orchestra: []
   replacements: []
@@ -161,7 +258,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -201,12 +297,13 @@ Astaire's early number in the film, "A Shine on Your Shoes", was …
 | --- | --- |
 | Opened | 1931-06-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-01-16 |
 | Performances | 260 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | New Amsterdam Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -219,9 +316,18 @@ No pre-Broadway engagement recorded.
 | "(What's the Use of Being) Miserable With You" | Frank Morgan |
 | "High and Low" | John Barker |
 | "The Beggar Waltz" | Tillie Losch |
+| "The Beggar Waltz"; "The Flag" | Tillie Losch |
+| Breeze; Ivy Meredith; "(What's the Use of Being) Miserable With You"; "For Good Old Nectar"; "Hoops"; "I Love Louisa"; "Sweet Music"; "White Heat" | Adele Astaire |
+| Col. Jefferson Claghorne; Inspector Cartwright; "(What's the Use of Being) Miserable With You"; "For Good Old Nectar"; "Nanette"; "When the Rain Goes Pitter Patter" | Frank Morgan |
+| Ely Cater; Mr. Cadwallader; The Murdered Man; "For Good Old Nectar"; "Nanette" | Francis Pierlot |
+| First Policeman; Martin Carter; "For Good Old Nectar" | Jay Wilson |
 | For Good Old Nectar | Philip Loeb |
+| Jasper; Mr. Leftwich; Walker; "For Good Old Nectar"; "Nanette" | Philip Loeb |
 | Miss Hutton | Roberta Robinson |
+| Miss Hutton; "For Good Old Nectar"; "High and Low" | Roberta Robinson |
 | Mr. Cadwallader | Francis Pierlot |
+| Mr. Knipper; Mr. Wallace; "Dancing in the Dark"; "For Good Old Nectar"; "High and Low" | John Barker |
+| Mr. Prescott; Sarah; "A Nice Place to Visit"; "When the Rain Goes Pitter Patter"; "Where Can He Be?" | Helen Broderick |
 | Mrs. Boule | Helen Carrington |
 | Performer | Clifford Mollinson |
 | Performer | Fred Astaire |
@@ -229,6 +335,7 @@ No pre-Broadway engagement recorded.
 | Performer | Jay Wilson |
 | Performer | Jean Collins |
 | Performer | Arthur Schwartz |
+| Simpson Cater; The Demonstrator; "For Good Old Nectar"; "Hoops"; "I Love Louisa"; "New Sun in the Sky"; "Sweet Music"; "The Beggar Waltz"; "White Heat" | Fred Astaire |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -236,21 +343,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Albertina Rasch |
+| Staging | Hassard Short |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Constance Ripley, Kiviette |
+| Lighting Design | Hassard Short |
+| Scenic Design | Albert R Johnson |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Max Gordon |
 
 ## Stage Crew
 
@@ -262,7 +382,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | George S Kaufman, Howard Dietz |
+| Lyrics | Howard Dietz |
+| Music | Arthur Schwartz |
 
 ## Box Office
 
@@ -287,7 +411,6 @@ After some weeks on tour to perfect the new lighthearted musical numbers, the re
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

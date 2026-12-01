@@ -312,12 +312,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -343,6 +341,7 @@ sources:
 | --- | --- |
 | Opened | 2008-10-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2009-01-04 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -387,6 +386,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | keyboard (swing) | Mat Eisenstein | keyboard (swing) |
 | percussion (swing) | Charlie Rosen | percussion (swing) |
 | swing keyboards | Karl Mansfield | swing keyboards |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -475,14 +478,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

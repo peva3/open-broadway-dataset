@@ -13,8 +13,8 @@ dates:
   opening: "2018-12-06"
   closing: "2019-06-08"
 counts:
-  previews: null
-  performances: 0
+  previews: 28
+  performances: 184
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -191,7 +191,93 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jack Snowden; Warm-Up Guy"
+      performer: "Barzin Akhavan"
+      person_id: "8649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schlesinger"
+      performer: "Susannah Perkins"
+      person_id: "102239"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Howard Beale"
+      performer: "Bill Timoney"
+      person_id: "11306"
+      covers: null
+      start: null
+      end: null
+    - character: "Max Schumacher"
+      performer: "Nicholas Guest"
+      person_id: "84571"
+      covers: null
+      start: null
+      end: null
+    - character: "Diana Christensen"
+      performer: "Nicole Villamil"
+      person_id: "84799"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise Schumacher"
+      performer: "Gina Daniels"
+      person_id: "40581"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Hackett"
+      performer: "Barzin Akhavan"
+      person_id: "8649"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Jensen; Nelson Chaney; Edward Ruddy"
+      performer: "Henry Stram"
+      person_id: "46402"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Hunter; Jack Snowden; Warm-Up Guy; Camera Person 2"
+      performer: "Joe Paulik"
+      person_id: "56458"
+      covers: null
+      start: null
+      end: null
+    - character: "Schlesinger; ELA Member"
+      performer: "Jason Babinsky"
+      person_id: "53105"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheila"
+      performer: "Camila Cano Flavia"
+      person_id: "14057"
+      covers: null
+      start: null
+      end: null
+    - character: "Director; Secretary; Technicians"
+      performer: "Jeena Yi"
+      person_id: "54133"
+      covers: null
+      start: null
+      end: null
+    - character: "Floor Manager; Continuity Announcer"
+      performer: "Susannah Perkins"
+      person_id: "102239"
+      covers: null
+      start: null
+      end: null
+    - character: "Camera Person 1"
+      performer: "Victoria Sendra"
+      person_id: "107314"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -199,6 +285,26 @@ people:
       role: "director"
       name: "Ivo van Hove"
       person_id: "49156"
+    - department: "direction"
+      role: "Director"
+      name: "Ivo van Hove"
+      person_id: "49156"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Daniel Raggett"
+      person_id: "21047"
+    - department: "direction"
+      role: "Resident Director"
+      name: "David Ruttura"
+      person_id: "22229"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Marketing Director/Associate Producer"
+      name: "Eric Schnall"
+      person_id: "31247"
     - department: "design"
       role: "costume designer"
       name: "An D'Huys"
@@ -215,6 +321,54 @@ people:
       role: "video designer"
       name: "Tal Yarden"
       person_id: "102950"
+    - department: "design"
+      role: "Scenic & Lighting Design"
+      name: "Jan Versweyveld"
+      person_id: "52437"
+    - department: "design"
+      role: "Costume Design"
+      name: "An D'Huys"
+      person_id: "4462"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Paul Atkinson"
+      person_id: "87436"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Rachel Townsend"
+      person_id: "pbp-racheltownsend"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Heather Neil"
+      person_id: "pbp-heatherneil"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "U.K. Production Associate Lighting Designer"
+      name: "Marc Williams"
+      person_id: "pbp-marcwilliams"
+    - department: "design"
+      role: "Associate Video Designer"
+      name: "Christopher Ash"
+      person_id: "18004"
+    - department: "design"
+      role: "Assistant Video Designer"
+      name: "Christine Franzen"
+      person_id: "pbp-christinefranzen"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Twiselton"
+      person_id: "pbp-alextwiselton"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Josh Samuels"
+      person_id: "60325"
   producers:
     - role: "associate producer"
       name: "Dean Stolber"
@@ -222,9 +376,128 @@ people:
     - role: "producer"
       name: "\"i\" Theatre"
       person_id: "83986"
-  crew: []
+    - role: "Producer"
+      name: "David Binder"
+      person_id: "pbp-davidbinder"
+    - role: "Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
+    - role: "Producer"
+      name: "Patrick Myles"
+      person_id: "pbp-patrickmyles"
+    - role: "Producer"
+      name: "David Luff"
+      person_id: "pbp-davidluff"
+    - role: "Producer"
+      name: "Ros Povey"
+      person_id: "pbp-rospovey"
+    - role: "Producer"
+      name: "Lee Menzies"
+      person_id: "pbp-leemenzies"
+    - role: "Producer"
+      name: "Annapurna Theatre"
+      person_id: "pbp-annapurnatheatre"
+    - role: "Producer"
+      name: "Blanshay-Yonover"
+      person_id: "pbp-blanshayyonover"
+    - role: "Producer"
+      name: "Catwenjam Productions"
+      person_id: "pbp-catwenjamproductions"
+    - role: "Producer"
+      name: "Patrick Catullo"
+      person_id: "pbp-patrickcatullo"
+    - role: "Producer"
+      name: "Delman Whitney"
+      person_id: "22879"
+    - role: "Producer"
+      name: "Diana DiMenna"
+      person_id: "pbp-dianadimenna"
+    - role: "Producer"
+      name: "Eric Falkenstein/Suzanne Grant"
+      person_id: "pbp-ericfalkensteinsuzannegrant"
+    - role: "Producer"
+      name: "Hagemann Rosenthal Associates"
+      person_id: "pbp-hagemannrosenthalassociates"
+    - role: "Producer"
+      name: "Glass Half Full Productions"
+      person_id: "pbp-glasshalffullproductions"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "Harris Rubin Productions"
+      person_id: "pbp-harrisrubinproductions"
+    - role: "Producer"
+      name: "Sharon Karmazin"
+      person_id: "99530"
+    - role: "Producer"
+      name: "Koenigsberg-Fan"
+      person_id: "pbp-koenigsbergfan"
+    - role: "Producer"
+      name: "Kors Le Pere Theatricals LLC"
+      person_id: "pbp-korsleperetheatricalsllc"
+    - role: "Producer"
+      name: "Alexander \"Sandy\" Marshall"
+      person_id: "pbp-alexandersandymarshall"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "Hornos • Moellenberg"
+      person_id: "pbp-hornosmoellenberg"
+    - role: "Producer"
+      name: "R.H.M.-Jonathan Reinis"
+      person_id: "pbp-rhmjonathanreinis"
+    - role: "Producer"
+      name: "Catherine Schreiber"
+      person_id: "15458"
+    - role: "Producer"
+      name: "Ken Schur"
+      person_id: "pbp-kenschur"
+    - role: "Producer"
+      name: "Jayne Baron Sherman"
+      person_id: "pbp-jaynebaronsherman"
+    - role: "Producer"
+      name: "Cynthia Stroum"
+      person_id: "pbp-cynthiastroum"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "Zeilinger Productions"
+      person_id: "112536"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer, NT America"
+      name: "Franki De La Vega"
+      person_id: "36123"
+    - role: "Executive Producer"
+      name: "Tim Levy"
+      person_id: "104963"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Timothy R Semon"
+      person_id: "105093"
+    - role: "Assistant Stage Manager"
+      name: "Raynelle Wright"
+      person_id: "pbp-raynellewright"
+    - role: "Assistant Stage Manager"
+      name: "Sherry Cohen"
+      person_id: "99814"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jason Babinsky"
+      person_id: "53105"
+      character: "Harry Hunter"
+    - role: "Replacement Performer"
+      name: "Jeena Yi"
+      person_id: "54133"
+      character: "Technicians"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-11-11"
@@ -478,12 +751,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -521,8 +791,9 @@ Network is a play by Lee Hall, adapted from the 1976 film of the same name which
 | --- | --- |
 | Opened | 2018-12-06 |
 | Previewed from | 2018-11-10 |
+| Previews | 28 |
 | Closed | 2019-06-08 |
-| Performances | unknown |
+| Performances | 184 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
@@ -550,9 +821,11 @@ No pre-Broadway engagement recorded.
 | Harry Hunter | Julian Elijah Martinez |
 | Howard Beale | Bryan Cranston |
 | Jack Snowden | Barzin Akhavan |
+| Jack Snowden; Warm-Up Guy | Barzin Akhavan |
 | Louise Schumacher | Alyssa Bresnahan |
 | Max Schumacher | Tony Goldwyn |
 | Nelson Chaney | Frank Wood |
+| Schlesinger | Susannah Perkins |
 | Secretary | Camila Cano Flavia |
 | Sheila | Nicole Villamil |
 | Technician | Gina Daniels |
@@ -564,7 +837,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur Jensen; Nelson Chaney; Edward Ruddy | Henry Stram | Understudy/Swing |
+| Camera Person 1 | Victoria Sendra | Understudy/Swing |
+| Diana Christensen | Nicole Villamil | Understudy/Swing |
+| Director; Secretary; Technicians | Jeena Yi | Understudy/Swing |
+| Floor Manager; Continuity Announcer | Susannah Perkins | Understudy/Swing |
+| Frank Hackett | Barzin Akhavan | Understudy/Swing |
+| Harry Hunter; Jack Snowden; Warm-Up Guy; Camera Person 2 | Joe Paulik | Understudy/Swing |
+| Howard Beale | Bill Timoney | Understudy/Swing |
+| Louise Schumacher | Gina Daniels | Understudy/Swing |
+| Max Schumacher | Nicholas Guest | Understudy/Swing |
+| Schlesinger; ELA Member | Jason Babinsky | Understudy/Swing |
+| Sheila | Camila Cano Flavia | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Harry Hunter | Jason Babinsky | Replacement Performer |
+| Technicians | Jeena Yi | Replacement Performer |
 
 ## Music
 
@@ -574,12 +867,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Daniel Raggett |
+| Director | Ivo van Hove |
+| Fight Director | Thomas Schall |
+| Marketing Director/Associate Producer | Eric Schnall |
+| Resident Director | David Ruttura |
 | director | Ivo van Hove |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Heather Neil |
+| Assistant Sound Designer | Josh Samuels |
+| Assistant Video Designer | Christine Franzen |
+| Associate Costume Designer | Rachel Townsend |
+| Associate Lighting Designer | Gina Scherr |
+| Associate Scenic Designer | Paul Atkinson |
+| Associate Sound Designer | Alex Twiselton, Christopher Cronin |
+| Associate Video Designer | Christopher Ash |
+| Costume Design | An D'Huys |
+| Scenic & Lighting Design | Jan Versweyveld |
+| U.K. Production Associate Lighting Designer | Marc Williams |
 | costume designer | An D'Huys |
 | scenic and lighting designer | Jan Versweyveld |
 | sound designer and music | Eric Sleichim |
@@ -589,13 +898,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Assistant Company Manager | Erin Mahoney |
+| Casting | Telsey + Company |
+| Company Manager | Eduardo Castro |
+| Executive Producer | Tim Levy |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Colgan McNeil, Kelly Stotmeister, Lauren Duffy, Levi Jacobson, Matt Polk |
+| Producer | Alexander "Sandy" Marshall, Annapurna Theatre, Blanshay-Yonover, Catherine Schreiber, Catwenjam Productions, Cynthia Stroum, David Binder, David Luff, David Mirvish, Delman Whitney, Diana DiMenna, Eric Falkenstein/Suzanne Grant, Glass Half Full Productions, Hagemann Rosenthal Associates, Harris Rubin Productions, Hornos • Moellenberg, Jayne Baron Sherman, John Gore Organization, Ken Schur, Koenigsberg-Fan, Kors Le Pere Theatricals LLC, Lee Menzies, National Theatre, Patrick Catullo, Patrick Myles, R.H.M.-Jonathan Reinis, Ros Povey, Sharon Karmazin, Stephanie P McClelland, The Shubert Organization, TulchinBartner Productions, Zeilinger Productions |
+| Producer, NT America | Franki De La Vega |
 | associate producer | Dean Stolber |
 | general manager | Bespoke Theatricals |
 | producer | "i" Theatre |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Raynelle Wright, Sherry Cohen |
+| Production Stage Manager | Timothy R Semon |
 
 ## Orchestra
 
@@ -603,7 +924,17 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Adapted by | Lee Hall |
+| Based on the film by | Paddy Chayefsky |
+| Dialect & Voice Coach | Kate Wilson |
+| General Management | Bespoke Theatricals |
+| Produced in association with | Dean Stolber |
+| Production Management | Aurora Productions |
+| Production Photographer | Jan Versweyveld |
+| Sound & Music | Eric Sleichim |
+| Video Design | Tal Yarden |
 
 ## Box Office
 
@@ -646,13 +977,9 @@ The plot closely follows that of the 1976 film but uses stage devices and audio 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

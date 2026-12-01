@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-04-25"
-  closing: null
+  closing: "1933-04-29"
 counts:
   previews: null
   performances: 7
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1933-04-25"
-      end: null
+      end: "1933-04-29"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ike Gomberg"
+      performer: "Jay Adler"
+      person_id: "53230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vic Kane"
+      performer: "Don Beddoe"
+      person_id: "pbp-donbeddoe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Schultz"
+      performer: "Victor Kilian"
+      person_id: "107189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emmett; Sergeant Burke"
+      performer: "Lawrence O'Brien"
+      person_id: "65363"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,8 +199,18 @@ people:
       role: "director (staging)"
       name: "Arthur Barton"
       person_id: "6847"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Barton"
+      person_id: "6847"
   producers:
     - role: "producer"
+      name: "Bernard Klawans"
+      person_id: "9630"
+    - role: "Producer"
+      name: "Theron Bamberger"
+      person_id: "104292"
+    - role: "Producer"
       name: "Bernard Klawans"
       person_id: "9630"
   crew: []
@@ -211,7 +249,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -233,7 +270,7 @@ sources:
 
 # Man Bites Dog
 
-*Original play · opened 25 April 1933 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 25 April 1933 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -241,12 +278,13 @@ sources:
 | --- | --- |
 | Opened | 1933-04-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-04-29 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -260,8 +298,10 @@ No pre-Broadway engagement recorded.
 | Clarence Brophy | John Griggs |
 | Doc Sanger | Leo Donnelly |
 | Dr. Haas | W Francis Robertson |
+| Emmett; Sergeant Burke | Lawrence O'Brien |
 | Freddy | Leo Needham |
 | Helen Lee | Gertrude Flynn |
+| Ike Gomberg | Jay Adler |
 | Ike Gomberg | "ii" Jay Adler |
 | Jake Zimmel | Raymond Walburn |
 | Joe Barringer | Millard Mitchell |
@@ -269,18 +309,24 @@ No pre-Broadway engagement recorded.
 | Lieutenant Zurbe | James Kearney |
 | McIntosh | Horace McMahon |
 | Miss Binswanger | Lillian Herlein |
+| Peter Schultz | Victor Kilian |
 | Peter Schultz | Victor Killian |
 | Renee Brennan | Dennie Moore |
 | Sergeant Burke | Lawrence O'Brien |
 | Snake Barlum | Owen Martin |
 | Trendle | Charles Walton |
 | Vic Kane | Donald Beddoe |
+| Vic Kane | Don Beddoe |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -290,6 +336,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Barton |
 | director (staging) | Arthur Barton |
 
 ## Design
@@ -300,6 +347,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Bernard Klawans, Theron Bamberger |
 | producer | Bernard Klawans |
 
 ## Stage Crew
@@ -314,6 +362,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Barton, Don Lochbiler |
 | playwright | Don Lochbiler |
 
 ## Box Office
@@ -334,7 +383,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

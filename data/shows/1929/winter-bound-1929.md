@@ -87,10 +87,17 @@ people:
       role: "director (staging)"
       name: "James Light"
       person_id: "51810"
+    - department: "direction"
+      role: "Staging"
+      name: "James Light"
+      person_id: "51810"
   producers:
     - role: "producer"
       name: "Provincetown Playhouse"
       person_id: "90458"
+    - role: "Producer"
+      name: "Provincetown Playhouse Guild Association"
+      person_id: "pbp-provincetownplayhouseguildassociation"
   crew: []
   orchestra: []
   replacements: []
@@ -157,6 +164,7 @@ sources:
 | --- | --- |
 | Opened | 1929-11-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 39 |
 | Intermissions | 0 |
@@ -186,6 +194,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -194,6 +206,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | James Light |
 | director (staging) | James Light |
 
 ## Design
@@ -204,6 +217,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Provincetown Playhouse Guild Association |
 | producer | Provincetown Playhouse |
 
 ## Stage Crew
@@ -218,6 +232,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Thomas H Dickinson |
 | playwright | Thomas H Dickinson |
 
 ## Box Office

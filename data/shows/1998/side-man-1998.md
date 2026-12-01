@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-06-02"
   opening: "1998-06-25"
   closing: "1999-10-31"
 counts:
-  previews: null
+  previews: 27
   performances: 517
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,88 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Edie Falco"
+      person_id: "26977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Angelica Page"
+      person_id: "pbp-angelicapage"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Sella"
+      person_id: "94792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christian Slater"
+      person_id: "17837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Scott Wolf"
+      person_id: "pbp-scottwolf"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrew McCarthy"
+      person_id: "4762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patsy"
+      performer: "Angelica Page"
+      person_id: "pbp-angelicapage"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marissa Matrone"
+      person_id: "74281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael O'Keefe"
+      person_id: "79024"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gene; Jonesy; Ziggy"
+      performer: "Geoffrey Cantor"
+      person_id: "pbp-geoffreycantor"
+      covers: null
+      start: null
+      end: null
+    - character: "Al; Clifford; Ziggy"
+      performer: "Jeff Binder"
+      person_id: "54141"
+      covers: null
+      start: null
+      end: null
+    - character: "Patsy"
+      performer: "Marissa Matrone"
+      person_id: "74281"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -128,6 +209,38 @@ people:
       role: "roundabout administrative director"
       name: "Sydney Davolos"
       person_id: "102532"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Administrative Director"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development and Public Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Hayley Finn"
+      person_id: "44688"
     - department: "design"
       role: "hair and wig designer"
       name: "Bobby H Grayson"
@@ -160,6 +273,42 @@ people:
       role: "costume designer"
       name: "Tom Broecker"
       person_id: "105310"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Neil Patel"
+      person_id: "84157"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tom Broecker"
+      person_id: "105310"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Raymond Schilke"
+      person_id: "pbp-raymondschilke"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Bobby H Grayson"
+      person_id: "12285"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Matt Maraffi"
+      person_id: "76604"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Nina Depalma"
+      person_id: "84913"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Martin Vreeland"
+      person_id: "75385"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "David Gilman"
+      person_id: "21770"
   producers:
     - role: "producer"
       name: "Joan Stein"
@@ -167,6 +316,33 @@ people:
     - role: "producer (original producer)"
       name: "Powerhouse Theatre"
       person_id: "90369"
+    - role: "Producer"
+      name: "Weissberger Theater Group"
+      person_id: "pbp-weissbergertheatergroup"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Weissberger Theater Group Founder and Producer"
+      name: "Jay S. Harris"
+      person_id: "pbp-jaysharris"
+    - role: "Producer"
+      name: "Peter Manning"
+      person_id: "pbp-petermanning"
+    - role: "Original Producer"
+      name: "New York Stage and Film Company"
+      person_id: "pbp-newyorkstageandfilmcompany"
+    - role: "Original Producer"
+      name: "Powerhouse Theater"
+      person_id: "pbp-powerhousetheater"
+    - role: "Producer"
+      name: "Ron Kastner"
+      person_id: "95636"
+    - role: "Producer"
+      name: "James Cushing"
+      person_id: "51379"
+    - role: "Producer"
+      name: "Joan Stein"
+      person_id: "56028"
   crew:
     - role: "production stage manager"
       name: "Andrea J Testani"
@@ -177,6 +353,15 @@ people:
     - role: "production manager"
       name: "Michael Curry"
       person_id: "78568"
+    - role: "Production Manager"
+      name: "Michael Curry"
+      person_id: "78569"
+    - role: "Production Stage Manager"
+      name: "Andrea J Testani"
+      person_id: "4585"
+    - role: "Stage Manager"
+      name: "Brendan Smith"
+      person_id: "12744"
   orchestra: []
   replacements: []
 box_office:
@@ -577,11 +762,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -619,7 +801,8 @@ Side Man is a memory play by Warren Leight. His inspiration was his father Donal
 | Field | Value |
 | --- | --- |
 | Opened | 1998-06-25 |
-| Previewed from | — |
+| Previewed from | 1998-06-02 |
+| Previews | 27 |
 | Closed | 1999-10-31 |
 | Performances | 517 |
 | Intermissions | 0 |
@@ -642,7 +825,16 @@ No pre-Broadway engagement recorded.
 | Jonesy | Kevin Geer |
 | Patsy | Angelica Torn |
 | Patsy | Marissa Matrone |
+| Patsy | Angelica Page |
 | Terry | Wendy Makkena |
+| Unnamed role | Christian Slater |
+| Unnamed role | Edie Falco |
+| Unnamed role | Andrew McCarthy |
+| Unnamed role | Marissa Matrone |
+| Unnamed role | Michael O'Keefe |
+| Unnamed role | Robert Sella |
+| Unnamed role | Angelica Page |
+| Unnamed role | Scott Wolf |
 | Ziggy | Jeff Binder |
 | Ziggy | Michael Mastro |
 
@@ -650,7 +842,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Al; Clifford; Ziggy | Jeff Binder | Understudy/Swing |
+| Gene; Jonesy; Ziggy | Geoffrey Cantor | Understudy/Swing |
+| Patsy | Marissa Matrone | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -660,6 +860,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Hayley Finn |
+| Director | Michael Mayer |
+| Roundabout Administrative Director | Sydney Beers |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development and Public Affairs | Julia C Levy |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Founding Director | Gene Feist |
 | assistant director | Hayley Finn |
 | director | Michael Mayer |
 | roundabout administrative director | Sydney Davolos |
@@ -671,6 +879,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Nina Depalma |
+| Assistant Lighting Design | Martin Vreeland |
+| Assistant Scenic Design | Matt Maraffi |
+| Assistant Sound Design | David Gilman |
+| Costume Design | Tom Broecker |
+| Hair and Wig Design | Bobby H Grayson |
+| Lighting Design | Kenneth Posner |
+| Scenic Design | Neil Patel |
+| Sound Design | Raymond Schilke |
 | assistant costume designer | Nina Depalma |
 | assistant lighting designer | Martin Vreeland |
 | assistant sound designer | David Gilman |
@@ -684,6 +901,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Casting | Matt Messinger |
+| Company Manager | Alan R Markinson, Peilin Chou |
+| General Manager | Roy Gabay |
+| General Press Representative | Aperture Public Relations |
+| Marketing | The Nancy Richards Group |
+| Original Producer | New York Stage and Film Company, Powerhouse Theater |
+| Press Representative | Adrian Bryan Brown, Erin Dunn, SpringerChicoine Public Relations |
+| Producer | James Cushing, Joan Stein, Peter Manning, Ron Kastner, Roundabout Theatre Company, Weissberger Theater Group |
+| Roundabout Business Manager | Laurie F Stone |
+| Roundabout General Manager | Ellen Richard |
+| Weissberger Theater Group Founder and Producer | Jay S. Harris |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Matt Messinger |
 | company manager | Alan R Markinson |
@@ -697,6 +926,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Michael Curry |
+| Production Stage Manager | Andrea J Testani |
+| Stage Manager | Brendan Smith |
 | production manager | Michael Curry |
 | production stage manager | Andrea J Testani |
 | stage manager | Brendan Smith |
@@ -709,6 +941,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Originally Produced in Association with | RJK Productions |
+| Photographer | Carol Rosegg |
+| Playwright | Warren Leight |
+| Production Supervisor | Aurora Productions, Jay Adler |
+| Roundabout Artistic Associate | Jim Carnahan |
+| Technical Supervisor | Gene O'Donovan |
 | playwright | Warren Leight |
 | production supervisor | Aurora Productions |
 | technical supervisor | Gene O'Donovan |
@@ -752,13 +990,9 @@ The play starts in the 1950s and follows the family through the next 35 years. T
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

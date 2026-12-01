@@ -110,6 +110,7 @@ Federico's libretto was also set by Giovanni Paisiello, in 1781.
 | --- | --- |
 | Opened | 1987-10-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1987-10-06 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -128,6 +129,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

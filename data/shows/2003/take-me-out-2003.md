@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-02-04"
   opening: "2003-02-27"
   closing: "2004-01-04"
 counts:
-  previews: null
+  previews: 28
   performances: 355
   intermissions: 1
 runtime_minutes: null
@@ -156,7 +156,71 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Myk Watford"
+      person_id: "83098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodriguez/Policeman"
+      performer: "Gene Gabriel"
+      person_id: "37941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martinez/Policeman"
+      performer: "Robert Jiménez"
+      person_id: "94311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skipper/William R. Danziger"
+      performer: "Joe Lisi"
+      person_id: "56384"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Takeshi Kawabata"
+      performer: "Musashi Alexander"
+      person_id: "83087"
+      covers: null
+      start: null
+      end: null
+    - character: "Mason Marzac"
+      performer: "Nat De+Wolf"
+      person_id: "83716"
+      covers: null
+      start: null
+      end: null
+    - character: "Darren Lemming; Davey Battle; Martinez/Policeman; Rodriguez/Policeman"
+      performer: "Michael Duvert"
+      person_id: "78616"
+      covers: null
+      start: null
+      end: null
+    - character: "Jason Chenier; Martinez/Policeman; Rodriguez/Policeman; Shane Mungitt"
+      performer: "Jonno Roberts"
+      person_id: "59235"
+      covers: null
+      start: null
+      end: null
+    - character: "Skipper/William R. Danziger; Toddy Koovitz"
+      performer: "John Schiappa"
+      person_id: "58513"
+      covers: null
+      start: null
+      end: null
+    - character: "Jason Chenier; Kippy Sunderstrom; Shane Mungitt"
+      performer: "Paul Sparks"
+      person_id: "88008"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -166,6 +230,14 @@ people:
       person_id: "56401"
     - department: "direction"
       role: "associate director"
+      name: "Trip Cullman"
+      person_id: "106178"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Associate Director"
       name: "Trip Cullman"
       person_id: "106178"
     - department: "design"
@@ -200,6 +272,42 @@ people:
       role: "associate lighting designer"
       name: "Yael Lubetzky"
       person_id: "112207"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Design"
+      name: "Janet Kalas"
+      person_id: "52885"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Michael McDonald"
+      person_id: "78961"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Michael Creason"
+      person_id: "78555"
   producers:
     - role: "producer"
       name: "Frederick De Mann"
@@ -210,6 +318,24 @@ people:
     - role: "producer (original producer)"
       name: "The Donmar Warehouse"
       person_id: "103741"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "Freddy De Mann"
+      person_id: "36767"
+    - role: "Executive Producer"
+      name: "Greg Holland"
+      person_id: "41886"
+    - role: "Executive Producer"
+      name: "Pilar De Mann"
+      person_id: "90211"
+    - role: "Original Producer"
+      name: "The Donmar Warehouse"
+      person_id: "103741"
+    - role: "Original Producer"
+      name: "The Public Theater"
+      person_id: "103884"
   crew:
     - role: "stage manager"
       name: "CA Clark"
@@ -220,8 +346,30 @@ people:
     - role: "production stage manager"
       name: "William Joseph Barnes"
       person_id: "110967"
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Stage Manager"
+      name: "CA Clark"
+      person_id: "13882"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Shane McRae"
+      person_id: "pbp-shanemcrae"
+      character: "Jason Chenier"
+    - role: "Replacement Performer"
+      name: "Maximillian Alejandro"
+      person_id: "pbp-maximillianalejandro"
+      character: "Rodriguez/Policeman"
+    - role: "Replacement Performer"
+      name: "Don Sparks"
+      person_id: "24108"
+      character: "Skipper/William R. Danziger"
+    - role: "Replacement Performer"
+      name: "Anthony Joseph De Santis"
+      person_id: "pbp-anthonyjosephdesantis"
+      character: "Toddy Koovitz"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-02-09"
@@ -550,11 +698,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -592,7 +737,8 @@ Take Me Out is a play by American playwright Richard Greenberg. After a staging 
 | Field | Value |
 | --- | --- |
 | Opened | 2003-02-27 |
-| Previewed from | — |
+| Previewed from | 2003-02-04 |
+| Previews | 28 |
 | Closed | 2004-01-04 |
 | Performances | 355 |
 | Intermissions | 1 |
@@ -616,14 +762,18 @@ No pre-Broadway engagement recorded.
 | Kippy Sunderstrom | Paul Sparks |
 | Martinez | Robert Jiménez |
 | Martinez | Robert M Jiménez |
+| Martinez/Policeman | Robert Jiménez |
 | Mason Marzac | Denis O'Hare |
 | Mason Marzac | Nat De+Wolf |
 | Rodriguez | Gene Gabriel |
 | Rodriguez | Jonno Roberts |
+| Rodriguez/Policeman | Gene Gabriel |
 | Shane Mungitt | Frederick Weller |
+| Skipper/William R. Danziger | Joe Lisi |
 | Takeshi Kawabata | James Yaegashi |
 | Takeshi Kawabata | Musashi Alexander |
 | Toddy Koovitz | David Eigenberg |
+| Unnamed role | Myk Watford |
 | William R. Danziger | Joe Lisi |
 | William R. Danziger | John Schiappa |
 
@@ -631,7 +781,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Darren Lemming; Davey Battle; Martinez/Policeman; Rodriguez/Policeman | Michael Duvert | Understudy/Swing |
+| Jason Chenier; Kippy Sunderstrom; Shane Mungitt | Paul Sparks | Understudy/Swing |
+| Jason Chenier; Martinez/Policeman; Rodriguez/Policeman; Shane Mungitt | Jonno Roberts | Understudy/Swing |
+| Mason Marzac | Nat De+Wolf | Understudy/Swing |
+| Skipper/William R. Danziger; Toddy Koovitz | John Schiappa | Understudy/Swing |
+| Takeshi Kawabata | Musashi Alexander | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jason Chenier | Shane McRae | Replacement Performer |
+| Rodriguez/Policeman | Maximillian Alejandro | Replacement Performer |
+| Skipper/William R. Danziger | Don Sparks | Replacement Performer |
+| Toddy Koovitz | Anthony Joseph De Santis | Replacement Performer |
 
 ## Music
 
@@ -641,6 +807,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Trip Cullman |
+| Director | Joe Mantello |
 | associate director | Trip Cullman |
 | director | Joe Mantello |
 
@@ -648,6 +816,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Michael McDonald |
+| Assistant Set Designer | Tobin Ost |
+| Assistant Sound Designer | Michael Creason |
+| Associate Lighting Designer | Yael Lubetzky |
+| Associate Set Designer | Orit Jacoby Carroll |
+| Costume Design | Jess Goldstein |
+| Lighting Design | Kevin Adams |
+| Scenic Design | Scott Pask |
+| Sound Design | Janet Kalas |
 | assistant costume designer | Michael McDonald |
 | assistant sound designer | Michael Creason |
 | associate lighting designer | Yael Lubetzky |
@@ -661,6 +838,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Shawn M Fertitta |
+| Executive Producer | Greg Holland, Pilar De Mann |
+| General Manager | James Triner, Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations |
+| Marketing | TMG - The Marketing Group |
+| Original Producer | The Donmar Warehouse, The Public Theater |
+| Press Representative | Amy Jacobs, Chris Boneau, Juliana Hannett |
+| Producer | Carole Shorenstein Hays, Freddy De Mann |
 | advertising | Inc. Serino Coyne |
 | casting | Jordan Thaler |
 | company manager | Shawn M Fertitta |
@@ -676,6 +863,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Joseph Barnes |
+| Stage Manager | CA Clark |
 | production manager | Gene O'Donovan |
 | production stage manager | William Joseph Barnes |
 | stage manager | CA Clark |
@@ -688,6 +877,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Joan Marcus |
+| Playwright | Richard Greenberg |
+| Production Management | Aurora Productions, Gene O'Donovan |
 | assistant to stuart thompson | Caroline Prugh |
 | production management | Aurora Productions |
 | production photographer | Joan Marcus |
@@ -733,13 +925,9 @@ Much of the play is set in the locker room of a professional baseball team, and 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

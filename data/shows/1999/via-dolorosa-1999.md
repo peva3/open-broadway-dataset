@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-03-05"
   opening: "1999-03-18"
   closing: "1999-06-13"
 counts:
-  previews: null
+  previews: 15
   performances: 99
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1999-03-18"
       end: "1999-06-13"
@@ -53,6 +53,34 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Daldry"
+      person_id: "101237"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Gerald Gutierrez"
+      person_id: "39886"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Nicholas Hytner"
+      person_id: "84579"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "LCT Director of Marketing & Special Projects"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "scenic designer"
       name: "Ian MacNeil"
@@ -65,6 +93,22 @@ people:
       role: "lighting designer"
       name: "Rick Fisher"
       person_id: "93320"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ian MacNeil"
+      person_id: "47936"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rick Fisher"
+      person_id: "93320"
+    - department: "design"
+      role: "Sound Design"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Scott T Anderson"
+      person_id: "99069"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -72,6 +116,15 @@ people:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Producer"
+      name: "The Royal Court Theatre"
+      person_id: "pbp-theroyalcourttheatre"
   crew:
     - role: "lct production manager"
       name: "Jeff Hamlin"
@@ -79,6 +132,15 @@ people:
     - role: "production stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Stage Manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "Assistant Stage Manager"
+      name: "Donna A Drake"
+      person_id: "24428"
   orchestra: []
   replacements: []
 box_office:
@@ -188,7 +250,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -210,19 +271,20 @@ sources:
 
 # Via Dolorosa
 
-*Original production · opened 18 March 1999 at the Booth Theatre (Broadway), New York*
+*Original production · opened 18 March 1999 at the Booth Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1999-03-18 |
-| Previewed from | — |
+| Previewed from | 1999-03-05 |
+| Previews | 15 |
 | Closed | 1999-06-13 |
 | Performances | 99 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -241,6 +303,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -249,6 +315,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Daniel Sullivan, Gerald Gutierrez, Nicholas Hytner |
+| Director | Stephen Daldry |
+| LCT Artistic Director | Andre Bishop |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing & Special Projects | Thomas Cott |
 | director | Stephen Daldry |
 | lct director of development | Hattie K Jutagir |
 | lct director of marketing | Thomas Cott |
@@ -257,6 +328,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Sound Designer | Scott T Anderson |
+| Lighting Design | Rick Fisher |
+| Scenic Design | Ian MacNeil |
+| Sound Design | Paul Arditti |
 | lighting designer | Rick Fisher |
 | scenic designer | Ian MacNeil |
 | sound designer | Paul Arditti |
@@ -265,6 +340,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Berenter Greenhouse &amp; Webster |
+| Casting | Daniel Swee |
+| Company Manager | Adam Siegel |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
+| Producer | Lincoln Center Theater, The Royal Court Theatre |
 | company manager | Adam Siegel |
 | lct general manager | Steven C Callahan |
 | lct general press representative | Philip Rinaldi |
@@ -275,6 +357,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Donna A Drake |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Karen Armstrong |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Karen Armstrong |
 
@@ -286,6 +371,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dramaturg | Anne Cattaneo |
+| Photographer | Joan Marcus |
+| Vocal Services | The Voice and Speech Center |
+| Writer | David Hare |
 | playwright | David Hare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -320,7 +409,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

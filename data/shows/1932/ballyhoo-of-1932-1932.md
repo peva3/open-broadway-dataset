@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-09-06"
-  closing: null
+  closing: "1932-11-26"
 counts:
   previews: null
   performances: 95
@@ -22,7 +22,7 @@ venues:
     - name: "44th Street Theatre"
       city: "New York"
       start: "1932-09-06"
-      end: null
+      end: "1932-11-26"
       note: null
   pre_broadway:
     flagged: false
@@ -422,6 +422,146 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"What Have You Got to Have?\" Performer; Margreta Garbitch; She"
+      performer: "Jeanne Aubert"
+      person_id: "53928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Nurse"
+      performer: "Firley Banks"
+      person_id: "33784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Auctioneer; Newsboy in \"Times Square\""
+      performer: "Al Bloom"
+      person_id: "1544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meadows; Mr. Throckmorton; Senator from Texas"
+      performer: "Hugh Cameron"
+      person_id: "47644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Man About Yonkers\" Performer; D.A.R.; Entourage; Second Lady; Second Operator"
+      performer: "Lucille Clay Osborne"
+      person_id: "69862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Park Avenue; Mrs. Colfay"
+      performer: "Florence Earle"
+      person_id: "34017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"How Do You Do It\" Dancer; Entourage"
+      performer: "P Gurney"
+      person_id: "86455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clark Montgomery; Drunk; Minister; Senator from Maine"
+      performer: "Paul Hartman"
+      person_id: "87675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Falling Off the Wagon\" Performer; Newsboy in \"Ballyhujah\"; Senator from Kentucky; Whattaman Jones"
+      performer: "Thomas Harty"
+      person_id: "104520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Ballyhoo Complaint Department\" Performer; \"Old Fashioned Wedding\" Performer; \"Talker Backer\" Performer; Dick; Minsky; Second Traveller"
+      performer: "Bob Hope"
+      person_id: "12031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Ballyhujah\" Performer; \"Hillbillies\" Performer; \"Man About Yonkers\" Performer; \"What Have You Got to Have?\" Performer; Baritone; Mr. Pincus; Orator; Porter; Third Traveller"
+      performer: "Willie Howard"
+      person_id: "111763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hillbillies\" Performer; First Traveller; Mr. Goldman II; Tenor"
+      performer: "Eugene Howard"
+      person_id: "32365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Man About Yonkers\" Performer; Betty; First Operator"
+      performer: "Vera Marshe"
+      person_id: "106894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hillbillies\" Performer; Fiddler"
+      performer: "Billy Marvil"
+      person_id: "11572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Lady; Mrs. Pincus"
+      performer: "Lulu McConnell"
+      person_id: "70209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manager; Recruiting Officer"
+      performer: "Paul Murdock"
+      person_id: "87861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor in \"A Pullman Smoker\"; Conductor in \"Street Car\"; Doorman; Mr. McGillicuddy; Politician; Senator from California; Shanahan"
+      performer: "Ralph Sanford"
+      person_id: "91172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"How Do You Do It?\" Performer; \"Riddle Me This\" Performer; Bill; Medicine Man; Street Singer"
+      performer: "Donald Stewart"
+      person_id: "24379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"How Do You Do It\" Dancer; Realtor"
+      performer: "J Stillman"
+      person_id: "49774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Old Fashioned Wedding\" Dancers"
+      performer: "Albertina Rasch Dancers"
+      person_id: "2326"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -442,18 +582,53 @@ people:
       role: "musical director"
       name: "Max Meth"
       person_id: "77372"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "direction"
       role: "director (book direction)"
       name: "Gus Shy"
       person_id: "42216"
+    - department: "direction"
+      role: "Director"
+      name: "Norman H Anthony"
+      person_id: "85415"
+    - department: "direction"
+      role: "Director"
+      name: "Lewis E Gensler"
+      person_id: "67013"
+    - department: "direction"
+      role: "Director"
+      name: "Bobby Connolly"
+      person_id: "12262"
+    - department: "direction"
+      role: "Director"
+      name: "Russell Patterson"
+      person_id: "96987"
     - department: "design"
       role: "costume designer"
+      name: "Russell Patterson"
+      person_id: "96987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Russell Patterson"
+      person_id: "96987"
+    - department: "design"
+      role: "Costume Design"
       name: "Russell Patterson"
       person_id: "96987"
   producers:
     - role: "producer"
       name: "Inc. Ballyhoo Productions"
       person_id: "8094"
+    - role: "Producer"
+      name: "Ballyhoo Productions, Inc."
+      person_id: "pbp-ballyhooproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -490,7 +665,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -520,12 +694,13 @@ sources:
 | --- | --- |
 | Opened | 1932-09-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-11-26 |
 | Performances | 95 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | 44th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -535,15 +710,27 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "Ballyhoo Complaint Department" Performer; "Old Fashioned Wedding" Performer; "Talker Backer" Performer; Dick; Minsky; Second Traveller | Bob Hope |
 | "Ballyhujah" Performer | Willie Howard |
+| "Ballyhujah" Performer; "Hillbillies" Performer; "Man About Yonkers" Performer; "What Have You Got to Have?" Performer; Baritone; Mr. Pincus; Orator; Porter; Third Traveller | Willie Howard |
 | "Falling Off the Wagon" Performer | Vera Marche |
+| "Falling Off the Wagon" Performer; Newsboy in "Ballyhujah"; Senator from Kentucky; Whattaman Jones | Thomas Harty |
 | "Hillbillies" Performer | Ray Halberg |
+| "Hillbillies" Performer; Fiddler | Billy Marvil |
+| "Hillbillies" Performer; First Traveller; Mr. Goldman II; Tenor | Eugene Howard |
+| "How Do You Do It" Dancer; Entourage | P Gurney |
+| "How Do You Do It" Dancer; Realtor | J Stillman |
 | "How Do You Do It?" Dancer | P Gurney |
 | "How Do You Do It?" Dancers | Albertina Rasch Dancers |
+| "How Do You Do It?" Performer; "Riddle Me This" Performer; Bill; Medicine Man; Street Singer | Donald Stewart |
 | "Love, Nuts and Noodles" Performer | Nina Mae McKinney |
 | "Man About Yonkers" Performer | Lucille Clay Osborne |
+| "Man About Yonkers" Performer; Betty; First Operator | Vera Marshe |
+| "Man About Yonkers" Performer; D.A.R.; Entourage; Second Lady; Second Operator | Lucille Clay Osborne |
+| "Old Fashioned Wedding" Dancers | Albertina Rasch Dancers |
 | "Riddle Me This" Dancer | Sunnie O'Dea |
 | "Riddle Me This" Dancer | Gloria Gilbert |
+| "What Have You Got to Have?" Performer; Margreta Garbitch; She | Jeanne Aubert |
 | Albertina Rasch Dancers | Vida McLain |
 | Albertina Rasch Dancers | Dorissa Nelova |
 | Albertina Rasch Dancers | Helene Carson |
@@ -553,8 +740,11 @@ No pre-Broadway engagement recorded.
 | Albertina Rasch Dancers | Marguerite Slattery |
 | Albertina Rasch Dancers | Mary Brooks |
 | Albertina Rasch Dancers | Ruth Fischer |
+| Auctioneer; Newsboy in "Times Square" | Al Bloom |
 | Baby | Rosalind Golden |
 | Clark Montgomery | Paul Hartman |
+| Clark Montgomery; Drunk; Minister; Senator from Maine | Paul Hartman |
+| Conductor in "A Pullman Smoker"; Conductor in "Street Car"; Doorman; Mr. McGillicuddy; Politician; Senator from California; Shanahan | Ralph Sanford |
 | Contralto | Alice Carleton |
 | D.A.R. | Dorothy Van Hest |
 | D.A.R. | Gloria Glennon |
@@ -565,17 +755,22 @@ No pre-Broadway engagement recorded.
 | Dancer | Marjorie Baglin |
 | Dancer | Mildred Borst |
 | Dancer | Barbara Coswell |
+| Dancer; Nurse | Firley Banks |
 | Delivery Man | Buddy Hertelle |
 | Dick | Bob Hope |
 | Entourage | Grace Hartman |
 | Entourage | P Brookes |
 | Fiddler | Billy Marvil |
+| First Lady; Mrs. Pincus | Lulu McConnell |
 | First Operator | Vera Marshe |
 | He | Milton LeRoy |
 | Manager | Paul Murdock |
+| Manager; Recruiting Officer | Paul Murdock |
 | Meadows | Hugh Cameron |
+| Meadows; Mr. Throckmorton; Senator from Texas | Hugh Cameron |
 | Medicine Man | Donald Stewart |
 | Miss Park Avenue | Florence Earle |
+| Miss Park Avenue; Mrs. Colfay | Florence Earle |
 | Movie Barker | Leon Alton |
 | Mr. Goldman II | Eugene Howard |
 | Mrs. Pincus | Lulu McConnell |
@@ -598,10 +793,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Max Meth |
+| Orchestrator | Hans Spialek |
 | composer | Lewis E Gensler |
 | lyricist | EY Harburg |
 | musical director | Max Meth |
@@ -611,18 +812,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bobby Connolly, Lewis E Gensler, Norman H Anthony, Russell Patterson |
 | director (book direction) | Gus Shy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Russell Patterson |
+| Scenic Design | Russell Patterson |
 | costume designer | Russell Patterson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Ballyhoo Productions, Inc. |
 | producer | Inc. Ballyhoo Productions |
 
 ## Stage Crew
@@ -637,6 +842,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Dialogue | S M Herzig |
+| Book | Norman H Anthony |
+| Dances | Bobby Connolly |
+| Direction of Book | Gus Shy |
+| Lyrics | EY Harburg |
+| Music | Lewis E Gensler |
 | bookwriter | Norman H Anthony |
 
 ## Box Office
@@ -657,7 +868,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

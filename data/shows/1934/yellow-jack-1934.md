@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-03-06"
-  closing: null
+  closing: "1934-05-12"
 counts:
   previews: null
   performances: 79
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1934-03-06"
-      end: null
+      end: "1934-05-12"
       note: null
   pre_broadway:
     flagged: false
@@ -212,6 +212,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "McClelland"
+      performer: "Eddie Acuff"
+      person_id: "26682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Commissary Sergeant; Kraemer"
+      performer: "Wylie Adams"
+      person_id: "112150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adrian Stokes"
+      performer: "Charles K Gerard"
+      person_id: "16545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Army Chaplain; Laboratory Assistant"
+      performer: "Lloyd Gough"
+      person_id: "68230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harkness; Major Cartwright"
+      performer: "Robert Shayne"
+      person_id: "94809"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,11 +255,22 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "Producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   crew: []
   orchestra: []
   replacements: []
@@ -260,7 +306,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -300,12 +345,13 @@ The play opened at the opulent Martin Beck Theatre on March 6, 1934, and ran for
 | --- | --- |
 | Opened | 1934-03-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-05-12 |
 | Performances | 79 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -316,9 +362,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Commissary Sergeant | Wylie Adams |
+| A Commissary Sergeant; Kraemer | Wylie Adams |
 | A Major of the Royal Air Force | Francis Compton |
 | Adrian Stokes | Charles Gerard |
+| Adrian Stokes | Charles K Gerard |
 | An Army Chaplain | Lloyd Gough |
+| An Army Chaplain; Laboratory Assistant | Lloyd Gough |
 | An Official of the Kenya Colony Government | Colin Hunter |
 | Aristides Agramonte | Eduardo Ciannelli |
 | Brinkerhof | Myron McCormick |
@@ -326,11 +375,13 @@ No pre-Broadway engagement recorded.
 | Chambang | Jack Carr |
 | Colonel Tory | Richie Ling |
 | Dr. Carlos Finlay | Whitford Kane |
+| Harkness; Major Cartwright | Robert Shayne |
 | James Carroll | Barton MacLane |
 | Jesse W. Lazear | Robert Keith |
 | Laboratory Assistant | Jock Munro |
 | Laboratory Assistant | Bernard Jukes |
 | Major Cartwright | Robert Shayne |
+| McClelland | Eddie Acuff |
 | McClelland | Edward Acuff |
 | Miss Blake | Katherine Wilson |
 | O'Hara | James Stewart |
@@ -348,6 +399,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -356,17 +411,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Guthrie McClintic |
 
 ## Stage Crew
 
@@ -380,6 +439,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sidney Howard |
+| Written in Collaboration with | Paul De Kruif |
 | playwright | Sidney Howard |
 
 ## Box Office
@@ -401,7 +462,6 @@ Limited in its experiments by the fact that animals are immune to Yellow Jack an
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

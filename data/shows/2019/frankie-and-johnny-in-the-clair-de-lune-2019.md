@@ -13,8 +13,8 @@ dates:
   opening: "2019-05-30"
   closing: "2019-07-28"
 counts:
-  previews: null
-  performances: 0
+  previews: 26
+  performances: 69
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -44,7 +44,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Frankie"
+      performer: "Nicole Lewis"
+      person_id: "84786"
+      covers: null
+      start: null
+      end: null
+    - character: "Johnny"
+      performer: "Christopher Innvar"
+      person_id: "18093"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -52,6 +64,18 @@ people:
       role: "director"
       name: "Arin Arbus"
       person_id: "6544"
+    - department: "direction"
+      role: "Director"
+      name: "Arin Arbus"
+      person_id: "6544"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Andrew Watkins"
+      person_id: "pbp-andrewwatkins"
+    - department: "direction"
+      role: "Intimacy and Fight Director"
+      name: "Claire Warden"
+      person_id: "18422"
     - department: "design"
       role: "costume designer"
       name: "Emily Rebholz"
@@ -72,11 +96,144 @@ people:
       role: "set designer"
       name: "Riccardo Hernandez"
       person_id: "92430"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emily Rebholz"
+      person_id: "30770"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Hair, Wig, and Makeup Design"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Claire DeLiso"
+      person_id: "pbp-clairedeliso"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Maruti Evans"
+      person_id: "pbp-marutievans"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jungah Han"
+      person_id: "pbp-jungahhan"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Steven Rotramel"
+      person_id: "pbp-stevenrotramel"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Travis McHale"
+      person_id: "pbp-travismchale"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Z Worthington"
+      person_id: "pbp-zworthington"
+    - department: "design"
+      role: "Associate Hair, Wig & Makeup Designer"
+      name: "Brittany Hartman"
+      person_id: "13025"
+  producers:
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Debbie Bisno"
+      person_id: "22628"
+    - role: "Producer"
+      name: "Tom Kirdahy"
+      person_id: "pbp-tomkirdahy"
+    - role: "Producer"
+      name: "Elizabeth Dewberry &amp; Ali Ahmet Kocabiyik"
+      person_id: "pbp-elizabethdewberryampaliahmetkocabiyik"
+    - role: "Producer"
+      name: "Broadway Strategic Return Fund"
+      person_id: "pbp-broadwaystrategicreturnfund"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "FedermanGold Productions"
+      person_id: "pbp-federmangoldproductions"
+    - role: "Producer"
+      name: "Invisible Wall Productions"
+      person_id: "pbp-invisiblewallproductions"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "Mike Karns"
+      person_id: "pbp-mikekarns"
+    - role: "Producer"
+      name: "Kilimanjaro Theatricals"
+      person_id: "pbp-kilimanjarotheatricals"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "Tyler Mount"
+      person_id: "pbp-tylermount"
+    - role: "Producer"
+      name: "Seriff Productions LLC"
+      person_id: "pbp-seriffproductionsllc"
+    - role: "Producer"
+      name: "Silva Theatrical Group"
+      person_id: "pbp-silvatheatricalgroup"
+    - role: "Producer"
+      name: "Cliff Bleszinski/GetterLazarDaly"
+      person_id: "pbp-cliffbleszinskigetterlazardaly"
+    - role: "Producer"
+      name: "Jamie deRoy/Gary DiMauro"
+      person_id: "pbp-jamiederoygarydimauro"
+    - role: "Producer"
+      name: "Suzi Dietz &amp; Lenny Beer/Sally Cade Holmes"
+      person_id: "pbp-suzidietzamplennybeersallycadeholmes"
+    - role: "Producer"
+      name: "Barbara H. Freitag/Ken Davenport"
+      person_id: "pbp-barbarahfreitagkendavenport"
+    - role: "Producer"
+      name: "Barry &amp; Kimberly Gowdy/Mabee Family Office"
+      person_id: "pbp-barryampkimberlygowdymabeefamilyoffice"
+    - role: "Producer"
+      name: "Kayla Greenspan/Jamie Joeyen-Waldorf"
+      person_id: "pbp-kaylagreenspanjamiejoeyenwaldorf"
+    - role: "Producer"
+      name: "John Joseph/Broadway Factor"
+      person_id: "pbp-johnjosephbroadwayfactor"
+    - role: "Producer"
+      name: "Tilted Windmills/John Paterakis"
+      person_id: "pbp-tiltedwindmillsjohnpaterakis"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
     - role: "production stage manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "Production Stage Manager"
+      name: "Laurie Goldfeder"
+      person_id: "65188"
+    - role: "Stage Manager"
+      name: "Brian Bogin"
+      person_id: "12805"
+    - role: "Props Supervisor"
+      name: "Jon Knust"
+      person_id: "pbp-jonknust"
   orchestra: []
   replacements: []
 box_office:
@@ -202,10 +359,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -244,8 +399,9 @@ Frankie and Johnny in the Clair de Lune is a two-character play by Terrence McNa
 | --- | --- |
 | Opened | 2019-05-30 |
 | Previewed from | 2019-05-04 |
+| Previews | 26 |
 | Closed | 2019-07-28 |
-| Performances | unknown |
+| Performances | 69 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
@@ -266,7 +422,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Frankie | Nicole Lewis | Understudy/Swing |
+| Johnny | Christopher Innvar | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -276,12 +439,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Andrew Watkins |
+| Director | Arin Arbus |
+| Intimacy and Fight Director | Claire Warden |
 | director | Arin Arbus |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Jungah Han, Maruti Evans |
+| Assistant Sound Designer | Z Worthington |
+| Associate Costume Designer | Steven Rotramel |
+| Associate Hair, Wig & Makeup Designer | Brittany Hartman |
+| Associate Lighting Designer | Travis McHale |
+| Associate Scenic Designer | Claire DeLiso |
+| Associate Sound Designer | Jason Crystal |
+| Costume Design | Emily Rebholz |
+| Hair, Wig, and Makeup Design | J Jared Janas |
+| Lighting Design | Natasha Katz |
+| Scenic Design | Riccardo Hernandez |
+| Sound Design | Nevin Steinberg |
 | costume designer | Emily Rebholz |
 | hair, wig, and makeup designer | J Jared Janas |
 | lighting designer | Natasha Katz |
@@ -290,12 +468,24 @@ No music credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Emily Cates |
+| Casting | Margaret Dunn, Stephanie Yankwitt, TBD Casting |
+| Company Manager | Steven Lukens |
+| General Manager | 101 Productions, Ltd. |
+| General Press | Polk &amp; Co. |
+| Press Representative | Alex Seeley, Jeffrey Fauver, Matt Polk |
+| Producer | Barbara H. Freitag/Ken Davenport, Barry &amp; Kimberly Gowdy/Mabee Family Office, Broadway Strategic Return Fund, Caiola Productions, Cliff Bleszinski/GetterLazarDaly, Debbie Bisno, Elizabeth Dewberry &amp; Ali Ahmet Kocabiyik, FedermanGold Productions, Hunter Arnold, Invisible Wall Productions, Jamie deRoy/Gary DiMauro, John Gore Organization, John Joseph/Broadway Factor, Kayla Greenspan/Jamie Joeyen-Waldorf, Kilimanjaro Theatricals, Mike Karns, Peter May, Seriff Productions LLC, Silva Theatrical Group, Suzi Dietz &amp; Lenny Beer/Sally Cade Holmes, The Shubert Organization, Tilted Windmills/John Paterakis, Tom Kirdahy, Tyler Mount |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Laurie Goldfeder |
+| Props Supervisor | Jon Knust |
+| Stage Manager | Brian Bogin |
 | production stage manager | Laurie Goldfeder |
 
 ## Orchestra
@@ -304,7 +494,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Fight Captain | Brian Bogin |
+| Playwright | Terrence McNally |
+| Production Photographer | Deen Van+Meer |
+| Social Media | Marathon Digital |
+| Technical Supervision | Hudson Theatrical Associates |
 
 ## Box Office
 
@@ -344,12 +540,9 @@ The play opens in the dark with a couple making love in her one-room walk-up apa
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

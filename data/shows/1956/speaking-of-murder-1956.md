@@ -86,12 +86,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Annabelle Logan; Connie Barnes Ashton"
+      performer: "Brook Byron"
+      person_id: "13062"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Walworth"
+      performer: "Cherry Hardy"
+      person_id: "17483"
+      covers: null
+      start: null
+      end: null
+    - character: "Ricky Ashton"
+      performer: "Bert Harris"
+      person_id: "9869"
+      covers: null
+      start: null
+      end: null
+    - character: "Janie Ashton"
+      performer: "Kathie Lock"
+      person_id: "pbp-kathielock"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Ashton"
+      performer: "Robert Mandan"
+      person_id: "94486"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Delbert Mann"
+      person_id: "22836"
+    - department: "direction"
+      role: "Director"
       name: "Delbert Mann"
       person_id: "22836"
     - department: "design"
@@ -102,12 +136,36 @@ people:
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alice Gibson"
+      person_id: "3279"
   producers:
     - role: "producer"
       name: "Meredith"
       person_id: "13490"
+    - role: "Producer"
+      name: "Courtney Burr"
+      person_id: "19901"
+    - role: "Producer"
+      name: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
   crew:
     - role: "stage manager"
+      name: "Charles Durand"
+      person_id: "16204"
+    - role: "Stage Manager"
+      name: "Robert Paschall"
+      person_id: "94640"
+    - role: "Stage Manager"
       name: "Charles Durand"
       person_id: "16204"
   orchestra: []
@@ -141,11 +199,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -180,6 +236,7 @@ Speaking of Murder is a 1957 French crime film directed by Gilles Grangier and s
 | --- | --- |
 | Opened | 1956-12-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-01-19 |
 | Performances | 37 |
 | Intermissions | 0 |
@@ -208,7 +265,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annabelle Logan; Connie Barnes Ashton | Brook Byron | Understudy/Swing |
+| Charles Ashton | Robert Mandan | Understudy/Swing |
+| Janie Ashton | Kathie Lock | Understudy/Swing |
+| Mrs. Walworth | Cherry Hardy | Understudy/Swing |
+| Ricky Ashton | Bert Harris | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -218,12 +285,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Delbert Mann |
 | director | Delbert Mann |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alice Gibson |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | costume designer | Alice Gibson |
 | scenic designer | Frederick Fox |
 
@@ -231,6 +302,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John H Potter |
+| General Manager | Richard E French |
+| Press Representative | Howard Atlee, Marian Byram, Phyllis Perlman |
+| Producer | Burgess Meredith, Courtney Burr |
 | press representative | Phyllis Perlman |
 | producer | Meredith |
 
@@ -238,6 +313,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Charles Durand, Robert Paschall |
 | stage manager | Charles Durand |
 
 ## Orchestra
@@ -248,6 +324,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Audrey Roos, William Roos |
 | playwright | Audrey Roos |
 
 ## Box Office
@@ -269,14 +346,13 @@ Louis Bertain (Gabin) is the owner of a Paris garage which is the front for a ro
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -9,12 +9,12 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2013-10-01"
   opening: "2013-10-27"
   closing: "2014-01-05"
 counts:
-  previews: null
-  performances: 0
+  previews: 29
+  performances: 83
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -79,7 +79,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Robert"
+      performer: "Antony Hagopian"
+      person_id: "6391"
+      covers: null
+      start: null
+      end: null
+    - character: "Emma"
+      performer: "Lucy Taylor"
+      person_id: "70061"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerry"
+      performer: "Alex Moggridge"
+      person_id: "2524"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -95,6 +113,22 @@ people:
       role: "director"
       name: "Mike Nichols"
       person_id: "79625"
+    - department: "direction"
+      role: "Director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Colleen O'Donnell"
+      person_id: "19363"
+    - department: "direction"
+      role: "U.K. Casting Director"
+      name: "Anne McNulty"
+      person_id: "5872"
+    - department: "direction"
+      role: "U.S. Casting Director"
+      name: "Cindy Tolan"
+      person_id: "18270"
     - department: "design"
       role: "associate sound designer"
       name: "Alex Neumann"
@@ -143,6 +177,78 @@ people:
       role: "sound designer"
       name: "Scott Lehrer"
       person_id: "99012"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ian MacNeil"
+      person_id: "47936"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Projection/Video Design"
+      name: "Finn Ross"
+      person_id: "33771"
+    - department: "design"
+      role: "Hair, Wigs & Makeup Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Hair, Wigs & Makeup Design"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Scenic Design Supervision"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Brian Beasley"
+      person_id: "12801"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Nick Francone"
+      person_id: "84663"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Stephen Davan"
+      person_id: "101239"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jennifer Price Fick"
+      person_id: "54586"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Joel Silver"
+      person_id: "56617"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Peter Hoerburger"
+      person_id: "89225"
   producers:
     - role: "executive producer"
       name: "SD Wagner"
@@ -150,6 +256,60 @@ people:
     - role: "producer"
       name: "Scott Rudin"
       person_id: "99051"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Barry Diller"
+      person_id: "pbp-barrydiller"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "John Gore"
+      person_id: "pbp-johngore"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Heni Koenigsberg"
+      person_id: "pbp-henikoenigsberg"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -158,6 +318,15 @@ people:
       name: "Jill Cordle"
       person_id: "55376"
     - role: "stage manager"
+      name: "Kathryn L McKee"
+      person_id: "62646"
+    - role: "Production Stage Manager"
+      name: "Jill Cordle"
+      person_id: "55376"
+    - role: "Stage Manager"
+      name: "Morgan R Holbrook"
+      person_id: "81807"
+    - role: "Assistant Stage Manager"
       name: "Kathryn L McKee"
       person_id: "62646"
   orchestra: []
@@ -260,11 +429,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -301,9 +467,10 @@ Inspired by Pinter's clandestine extramarital affair with BBC Television present
 | Field | Value |
 | --- | --- |
 | Opened | 2013-10-27 |
-| Previewed from | — |
+| Previewed from | 2013-10-01 |
+| Previews | 29 |
 | Closed | 2014-01-05 |
-| Performances | unknown |
+| Performances | 83 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
@@ -329,7 +496,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Emma | Lucy Taylor | Understudy/Swing |
+| Jerry | Alex Moggridge | Understudy/Swing |
+| Robert | Antony Hagopian | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -341,6 +516,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Colleen O'Donnell |
+| Director | Mike Nichols |
+| U.K. Casting Director | Anne McNulty |
+| U.S. Casting Director | Cindy Tolan |
 | assistant director | Colleen O'Donnell |
 | director | Mike Nichols |
 
@@ -348,6 +527,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Joel Silver, Peter Hoerburger |
+| Assistant Scenic Designer | Jennifer Price Fick, Nick Francone, Stephen Davan |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Jen Schriever |
+| Associate Projection Designer | Brian Beasley |
+| Associate Sound Designer | Alex Neumann, Drew Levy |
+| Costume Design | Ann Roth |
+| Hair, Wigs & Makeup Design | Campbell Young Associates, Luc Verschueren |
+| Lighting Design | Brian MacDevitt |
+| Projection/Video Design | Finn Ross |
+| Scenic Design | Ian MacNeil |
+| Scenic Design Supervision | Edward Pierce |
+| Sound Design | Scott Lehrer |
 | assistant lighting designer | Joel Silver |
 | assistant scenic designer | Jennifer Price Fick |
 | associate costume designer | Matthew Pachtman |
@@ -365,6 +557,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Penelope Daulton |
+| Creative Advertising Design & Website | BLT Communications |
+| Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Jim Byk, Kelly Guiod |
+| Producer | Barry Diller, Daryl Roth, Eli Bush, Heni Koenigsberg, John Gore, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, The Araca Group, TulchinBartner Productions |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting (uk) | Anne McNulty |
 | casting (us) | Cindy Tolan |
@@ -378,6 +577,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kathryn L McKee |
+| Production Stage Manager | Jill Cordle |
+| Stage Manager | Morgan R Holbrook |
 | production manager | Aurora Productions |
 | production stage manager | Jill Cordle |
 | stage manager | Kathryn L McKee |
@@ -390,6 +592,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. MacDevitt | Jacob Chasman-Beck, Jane Chan |
+| General Management | Joey Parnes |
+| Original Music | James Murphy |
+| Playwright | Harold Pinter |
+| Production Management | Aurora Productions |
+| Production Photographer | Brigitte Lacombe |
+| Rafe Spall appears with the support of | Actors' Equity Association |
 | playwright | Harold Pinter |
 | production photographer | Brigitte Lacombe |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -450,14 +659,10 @@ During a party Jerry surprises Emma in her bedroom and declares his love for her
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

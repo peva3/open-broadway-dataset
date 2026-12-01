@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1942-07-15"
-  closing: null
+  closing: "1942-08-16"
 counts:
   previews: null
   performances: 39
@@ -23,7 +23,7 @@ venues:
     - name: "Carnegie Hall"
       city: "New York"
       start: "1942-07-15"
-      end: null
+      end: "1942-08-16"
       note: null
   pre_broadway:
     flagged: false
@@ -465,6 +465,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Madam Khadja; Singer"
+      performer: "Harriet Borger"
+      person_id: "43512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "May Muth"
+      person_id: "77741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Head Waiter; Singer"
+      performer: "Carl Nelson"
+      person_id: "14347"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -481,6 +502,10 @@ people:
       role: "musical director"
       name: "Joseph Tushinsky"
       person_id: "60072"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joseph Tushinsky"
+      person_id: "60072"
     - department: "direction"
       role: "director (staging)"
       name: "John Pierce"
@@ -489,13 +514,39 @@ people:
       role: "artistic director"
       name: "Richard Eichberg"
       person_id: "92688"
+    - department: "direction"
+      role: "Staging"
+      name: "Felix Brentano"
+      person_id: "33602"
+    - department: "direction"
+      role: "Staging"
+      name: "John Pierce"
+      person_id: "58346"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Richard Eichberg"
+      person_id: "92688"
     - department: "design"
       role: "costume designer"
       name: "Eaves Costume Company"
       person_id: "26502"
-  producers: []
+    - department: "design"
+      role: "Costume Design"
+      name: "Eaves Costume Company"
+      person_id: "26502"
+  producers:
+    - role: "Producer"
+      name: "Hans Bartsch"
+      person_id: "43091"
+    - role: "Producer"
+      name: "Joseph Tushinsky"
+      person_id: "60072"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "Based on \"L'Attache d'Ambassade\""
+      performer: "Henri Meilhac"
+      person_id: "45914"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -529,10 +580,8 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -568,12 +617,13 @@ The operetta has enjoyed extraordinary international success since its 1905 prem
 | --- | --- |
 | Opened | 1942-07-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1942-08-16 |
 | Performances | 39 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Carnegie Hall, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -613,7 +663,9 @@ No pre-Broadway engagement recorded.
 | Dancer | Richard Audre |
 | Dancer | Ruth Mann |
 | Head Waiter | Carl Nelson |
+| Head Waiter; Singer | Carl Nelson |
 | Khadja | Roy Johnston |
+| Madam Khadja; Singer | Harriet Borger |
 | Natalie | Elizabeth Houston |
 | Nish | John Cherry |
 | Nova Kovich | Neil Fitzgerald |
@@ -635,6 +687,7 @@ No pre-Broadway engagement recorded.
 | Singer | Mae Muth |
 | Singer | Marvel Skeels |
 | Singer | Mary La Roche |
+| Singer | May Muth |
 | Singer | Mildred Talbot |
 | Singer | Nat Schultz |
 | Singer | Paul L Wendel |
@@ -652,10 +705,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Joseph Tushinsky |
 | composer | Franz Lehár |
 | lyricist | Adrian Ross |
 | musical director | Joseph Tushinsky |
@@ -664,6 +722,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Richard Eichberg |
+| Staging | Felix Brentano, John Pierce |
 | artistic director | Richard Eichberg |
 | director (staging) | John Pierce |
 
@@ -671,11 +731,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Eaves Costume Company |
 | costume designer | Eaves Costume Company |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Hans Bartsch, Joseph Tushinsky |
 
 ## Stage Crew
 
@@ -683,12 +746,17 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Based on "L'Attache d'Ambassade" | Henri Meilhac |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| English Lyrics | Adrian Ross |
+| Music | Franz Lehár |
+| Original Viennese Libretto | Leo Stein, Victor Leon |
 | bookwriter | Leo Stein |
 
 ## Box Office
@@ -709,10 +777,8 @@ The operetta originally had no overture. Lehár wrote one for the 400th performa
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.

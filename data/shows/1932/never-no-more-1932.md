@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1932-01-07"
       end: null
@@ -100,12 +100,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Joe"
+      performer: "William Andrews"
+      person_id: "110179"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Chester Erskin"
+      person_id: "17538"
+    - department: "direction"
+      role: "Staging"
       name: "Chester Erskin"
       person_id: "17538"
   producers: []
@@ -167,7 +178,7 @@ sources:
 
 # Never No More
 
-*Original play · opened 07 January 1932 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 07 January 1932 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -175,11 +186,12 @@ sources:
 | --- | --- |
 | Opened | 1932-01-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -192,6 +204,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Deacon | Lew Payton |
 | Ike | James Dunmore |
+| Joe | William Andrews |
 | Joe | William L Andrews |
 | Laura | Viola Dean |
 | Mammy | Rose McClendon |
@@ -207,6 +220,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -215,6 +232,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Chester Erskin |
 | director (staging) | Chester Erskin |
 
 ## Design
@@ -237,6 +255,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James Knox Millen |
 | playwright | James Knox Millen |
 
 ## Box Office

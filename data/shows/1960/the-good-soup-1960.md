@@ -156,6 +156,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lecasse; The Shady One; The Third Patron"
+      performer: "Lou Antonio"
+      person_id: "68867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernest; The Customer; The Fourth Patron; The House Painter"
+      performer: "Bill Becker"
+      person_id: "11037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Berthe; Mauricette; Minouche"
+      performer: "Hilda Brawner"
+      person_id: "46973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Barman; The Second Tough"
+      performer: "Pat Harrington Sr."
+      person_id: "86804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monsieur Alphonse; Raymond; The Doorman; The Other Man; The Tough"
+      performer: "George S Irving"
+      person_id: "39347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Chambermaid; The Skater"
+      performer: "Barbara Lou Mattes"
+      person_id: "8299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Zero Mostel"
+      person_id: "112582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Armand; The First Patron"
+      performer: "John Myhers"
+      person_id: "58217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angele; Armand's Mother; Marie-Paule's Mother"
+      performer: "Mildred Natwick"
+      person_id: "79839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mollard; Roger; The Second Patron"
+      performer: "Morgan Sterne"
+      person_id: "81812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph; Monsieur Gaston"
+      performer: "Ernest Truex"
+      person_id: "31597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irma; Madame Desvaux"
+      performer: "Sasha Von Scherler"
+      person_id: "98856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Roger; Madame Thonnard"
+      performer: "Dorothy Whitney"
+      person_id: "25487"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,6 +255,14 @@ people:
       role: "director"
       name: "Garson Kanin"
       person_id: "37660"
+    - department: "direction"
+      role: "Director"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "direction"
+      role: "Director"
+      name: "André Barsacq"
+      person_id: "4836"
     - department: "design"
       role: "lighting designer"
       name: "Albert Alloy"
@@ -172,8 +271,23 @@ people:
       role: "costume designer"
       name: "Jacques Noel"
       person_id: "51032"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jacques Noel"
+      person_id: "51032"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jacques Noel"
+      person_id: "51032"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Albert Alloy"
+      person_id: "1997"
   producers:
     - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
       name: "David Merrick"
       person_id: "22057"
   crew:
@@ -183,6 +297,12 @@ people:
     - role: "production stage manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "Production Stage Manager"
+      name: "Neil C Hartley"
+      person_id: "84107"
+    - role: "Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
   orchestra: []
   replacements: []
 box_office:
@@ -246,6 +366,7 @@ sources:
 | --- | --- |
 | Opened | 1960-03-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-03-19 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -261,30 +382,47 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Angele; Armand's Mother; Marie-Paule's Mother | Mildred Natwick |
 | Armand | John Myhers |
 | Armand's Mother | Mildred Natwick |
+| Armand; The First Patron | John Myhers |
+| Berthe; Mauricette; Minouche | Hilda Brawner |
+| Ernest; The Customer; The Fourth Patron; The House Painter | Bill Becker |
 | Irma | Sasha Von Scherler |
+| Irma; Madame Desvaux | Sasha Von Scherler |
 | Jacquot | Charles Robinson |
 | Jeannine | Nicola Lubitsch |
 | Joseph | Ernest Truex |
+| Joseph; Monsieur Gaston | Ernest Truex |
 | Lecasse | Lou Antonio |
+| Lecasse; The Shady One; The Third Patron | Lou Antonio |
+| Madame Roger; Madame Thonnard | Dorothy Whitney |
 | Madame Thonnard | Dorothy Whitney |
 | Marie-Paule I | Ruth Gordon |
 | Marie-Paule II | Diane Cilento |
 | Mauricette | Hilda Brawner |
 | Mollard | Morgan Sterne |
+| Mollard; Roger; The Second Patron | Morgan Sterne |
+| Monsieur Alphonse; Raymond; The Doorman; The Other Man; The Tough | George S Irving |
 | Odilon | Sam Levene |
+| The Barman; The Second Tough | Pat Harrington Sr. |
 | The Chambermaid | Barbara Lou Mattes |
+| The Chambermaid; The Skater | Barbara Lou Mattes |
 | The Croupier | Jules Munshin |
 | The Fourth Patron | Bill Becker |
 | The Other Man | George S Irving |
 | The Second Tough | Pat Harrington |
+| Unnamed role | Zero Mostel |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -294,12 +432,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | André Barsacq, Garson Kanin |
 | director | Garson Kanin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jacques Noel |
+| Lighting Design | Albert Alloy |
+| Scenic Design | Jacques Noel |
 | costume designer | Jacques Noel |
 | lighting designer | Albert Alloy |
 
@@ -307,6 +449,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press | James D Proctor |
+| Press Representative | Merle Debuskey |
+| Producer | David Merrick |
 | press representative | James D Proctor |
 | producer | David Merrick |
 
@@ -314,6 +459,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Neil C Hartley |
+| Stage Manager | Ben Janney |
 | production stage manager | Neil Hartley |
 | stage manager | Ben Janney |
 
@@ -325,6 +472,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the original Paris production | André Barsacq |
+| Book Adaptation | Garson Kanin |
+| Sets and costumes supervised | William Pitkin |
+| Writer | Félicien Marceau |
 | playwright | Félicien Marceau |
 
 ## Box Office

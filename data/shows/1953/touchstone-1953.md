@@ -101,12 +101,27 @@ people:
       role: "director (staging)"
       name: "Hale McKeen"
       person_id: "42961"
+    - department: "direction"
+      role: "Staging"
+      name: "Hale McKeen"
+      person_id: "42961"
     - department: "design"
       role: "scenic designer"
       name: "George Jenkins"
       person_id: "38939"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
+      name: "Elaine Perry"
+      person_id: "28916"
+    - role: "Producer"
       name: "Elaine Perry"
       person_id: "28916"
   crew: []
@@ -174,6 +189,7 @@ sources:
 | --- | --- |
 | Opened | 1953-02-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-02-07 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -205,6 +221,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -213,18 +233,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Hale McKeen |
 | director (staging) | Hale McKeen |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | scenic designer | George Jenkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Elaine Perry |
 | producer | Elaine Perry |
 
 ## Stage Crew
@@ -239,6 +263,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Stucky |
 | playwright | William Stucky |
 
 ## Box Office

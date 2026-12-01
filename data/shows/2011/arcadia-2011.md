@@ -13,8 +13,8 @@ dates:
   opening: "2011-03-17"
   closing: "2011-06-19"
 counts:
-  previews: null
-  performances: 0
+  previews: 20
+  performances: 108
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -149,7 +149,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Captain Brice"
+      performer: "Glenn Fleshler"
+      person_id: "40965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gus Coverly/Augustus Coverly"
+      performer: "Noah Robbins"
+      person_id: "85063"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Hannah Jarvis; Lady Croom"
+      performer: "Bianca Amato"
+      person_id: "10990"
+      covers: null
+      start: null
+      end: null
+    - character: "Gus Coverly/Augustus Coverly; Septimus Hodge"
+      performer: "Jack Cutmore Scott"
+      person_id: "50174"
+      covers: null
+      start: null
+      end: null
+    - character: "Chloë Coverly; Thomasina Coverly"
+      performer: "Alyssa May Gold"
+      person_id: "4161"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernard Nightingale; Valentine Coverly"
+      performer: "Baylen Thomas"
+      person_id: "8704"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Brice; Ezra Chater; Jellaby; Richard Noakes"
+      performer: "Ray Virta"
+      person_id: "91643"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -169,6 +213,18 @@ people:
       role: "choreographer"
       name: "Jodi Moccia"
       person_id: "56192"
+    - department: "direction"
+      role: "Director"
+      name: "David Leveaux"
+      person_id: "21986"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jodi Moccia"
+      person_id: "56192"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jason Lawson"
+      person_id: "53148"
     - department: "design"
       role: "associate costume designer"
       name: "Colleen Kesterson"
@@ -205,6 +261,54 @@ people:
       role: "make-up designer"
       name: "Naomi Donne"
       person_id: "83666"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gregory Gale"
+      person_id: "41967"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Colleen Kesterson"
+      person_id: "19359"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "US Assistant Scenic Designer"
+      name: "Evan Adamson"
+      person_id: "pbp-evanadamson"
+    - department: "design"
+      role: "US Assistant Scenic Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Michael Jones"
+      person_id: "78820"
   producers:
     - role: "producer (in association with)"
       name: "Janine Safer Whitney"
@@ -212,11 +316,47 @@ people:
     - role: "producer"
       name: "Olympus Theatricals"
       person_id: "86056"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Nicholas Quinn Rosenkranz"
+      person_id: "pbp-nicholasquinnrosenkranz"
+    - role: "Producer"
+      name: "Disney Theatrical Productions"
+      person_id: "23644"
+    - role: "Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Producer"
+      name: "Olympus Theatricals"
+      person_id: "86056"
+    - role: "Producer"
+      name: "Douglas Smith"
+      person_id: "pbp-douglassmith"
+    - role: "Associate Producer"
+      name: "Janine Safer Whitney"
+      person_id: "53025"
   crew:
     - role: "production stage manager"
       name: "Ira Mont"
       person_id: "48368"
     - role: "stage manager"
+      name: "Matthew Lacey"
+      person_id: "76722"
+    - role: "Production Stage Manager"
+      name: "Ira Mont"
+      person_id: "48368"
+    - role: "Stage Manager"
       name: "Matthew Lacey"
       person_id: "76722"
   orchestra: []
@@ -364,10 +504,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -406,8 +544,9 @@ Arcadia is a 1993 stage play written by English playwright Tom Stoppard, which e
 | --- | --- |
 | Opened | 2011-03-17 |
 | Previewed from | 2011-02-26 |
+| Previews | 20 |
 | Closed | 2011-06-19 |
-| Performances | unknown |
+| Performances | 108 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
@@ -422,12 +561,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bernard Nightingale | Billy Crudup |
+| Captain Brice | Glenn Fleshler |
 | Captain Brice, RN | Glenn Fleshler |
 | Chloë Coverly | Grace Gummer |
 | Chloë Coverly | Alyssa May Gold |
 | Ezra Chater | David Turner |
 | Gus Coverly | Jack Cutmore Scott |
 | Gus Coverly | Noah Robbins |
+| Gus Coverly/Augustus Coverly | Noah Robbins |
 | Hannah Jarvis | Lia Williams |
 | Jellaby | Edward James Hyland |
 | Lady Croom | Bianca Amato |
@@ -443,7 +584,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernard Nightingale; Valentine Coverly | Baylen Thomas | Understudy/Swing |
+| Captain Brice; Ezra Chater; Jellaby; Richard Noakes | Ray Virta | Understudy/Swing |
+| Chloë Coverly; Thomasina Coverly | Alyssa May Gold | Understudy/Swing |
+| Gus Coverly/Augustus Coverly; Septimus Hodge | Jack Cutmore Scott | Understudy/Swing |
+| Hannah Jarvis; Lady Croom | Bianca Amato | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -455,6 +606,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jason Lawson |
+| Choreographer | Jodi Moccia |
+| Director | David Leveaux |
 | assistant director | Jason Lawson |
 | choreographer | Jodi Moccia |
 | director | David Leveaux |
@@ -463,6 +617,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Caroline Chao, Michael Jones |
+| Associate Costume Designer | Colleen Kesterson |
+| Associate Lighting Designer | John Viesta |
+| Associate Sound Designer | David Sanderson |
+| Costume Design | Gregory Gale |
+| Hair Design | David Brian Brown |
+| Lighting Design | Donald Holder |
+| Make-Up Design | Naomi Donne |
+| Sound Design | David Van+Tieghem |
+| US Assistant Scenic Designer | Evan Adamson, Frank McCullough |
 | assistant lighting designer | John Viesta |
 | associate costume designer | Colleen Kesterson |
 | associate sound designer | David Sanderson |
@@ -477,6 +641,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Associate Producer | Janine Safer Whitney |
+| Casting | Jim Carnahan |
+| Company Manager | David Van+Zyll+de+Jong |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Emily Meagher |
+| Producer | Disney Theatrical Productions, Douglas Smith, Nicholas Quinn Rosenkranz, Olympus Theatricals, Robert G Bartner, Roger Berlind, Scott M. Delman, Sonia Friedman Productions, Stephanie P McClelland |
 | casting | Jim Carnahan C.S.A. |
 | general manager (us) | Ltd. 101 Productions |
 | general press representative | Boneau  Bryan Brown |
@@ -487,6 +658,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ira Mont |
+| Stage Manager | Matthew Lacey |
 | production stage manager | Ira Mont |
 | stage manager | Matthew Lacey |
 
@@ -498,6 +671,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Bel Powley, Tom Riley and Lia Williams appeared with the support of | Actors' Equity Association |
+| Dialect Consultant | Elizabeth Smith |
+| Music | Corin Buckeridge |
+| Photographer | Carol Rosegg |
+| Playwright | Tom Stoppard |
+| Set Design | Hildegard Bechtler |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| U.K. General Management | Sonia Friedman Productions |
+| US General Management | 101 Productions, Ltd. |
 | dialect consultant | Elizabeth Smith |
 | playwright | Tom Stoppard |
 | production photographer | Carol Rosegg |
@@ -542,12 +724,9 @@ In 1809, Thomasina Coverly, the daughter of the house, is a precocious teenager 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2022-03-15"
   opening: "2022-04-03"
   closing: "2022-07-17"
 counts:
@@ -29,15 +29,779 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Nelly Freeman"
+      performer: "Joaquina Kalukango"
+      person_id: "56153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie Lewis"
+      performer: "Chilina Kennedy"
+      person_id: "17618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederic Tiggens"
+      performer: "John Dossett"
+      person_id: "57296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Washington Henry"
+      performer: "Sidney DuPont"
+      person_id: "pbp-sidneydupont"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Owen Duignan"
+      performer: "AJ Shively"
+      person_id: "415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Samuel Jacob Lewis"
+      performer: "Nathaniel Stampley"
+      person_id: "83977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angelina Baker"
+      performer: "Gabrielle McClinton"
+      person_id: "pbp-gabriellemcclinton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "‘Lucky’ Mike Quinlan"
+      performer: "Kevin Dennis"
+      person_id: "pbp-kevindennis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milton Moore"
+      performer: "Jacob Fishel"
+      person_id: "pbp-jacobfishel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie O'Brien"
+      performer: "Matt Bogart"
+      person_id: "76553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Irish Dancer"
+      performer: "Colin Barkell"
+      person_id: "pbp-colinbarkell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Irish Dancer"
+      performer: "Garrett Coleman"
+      person_id: "pbp-garrettcoleman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Karen Burthwright"
+      person_id: "61763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Uptown Woman"
+      performer: "Kennedy Caughell"
+      person_id: "pbp-kennedycaughell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dwayne Clark"
+      person_id: "25961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Elmer Woods"
+      performer: "Colin Cunliffe"
+      person_id: "19308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Nova; \"Paradise Square\" Singer"
+      performer: "Chloe Davis"
+      person_id: "pbp-chloedavis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Uptown Man; Notification Officer; Way Station Attendant"
+      performer: "Josh Davis"
+      person_id: "60296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bernard Dotson"
+      person_id: "9582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jamal Christopher Douglas"
+      person_id: "pbp-jamalchristopherdouglas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sam Edgerly"
+      person_id: "pbp-samedgerly"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Shiloh Goodin"
+      person_id: "pbp-shilohgoodin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sean Jenness"
+      person_id: "99142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joshua Keith"
+      person_id: "pbp-joshuakeith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jay McKenzie"
+      person_id: "pbp-jaymckenzie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Uptown Man; Provost Marshal; Daniel Jenkins"
+      performer: "Ben Michael"
+      person_id: "pbp-benmichael"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Irish Dancer"
+      performer: "Jason Oremus"
+      person_id: "pbp-jasonoremus"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Blessed"
+      performer: "Kayla Pecchioni"
+      person_id: "pbp-kaylapecchioni"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eilis Quinn"
+      person_id: "pbp-eilisquinn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lee Siegel"
+      person_id: "65731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Amelia Tiggens"
+      performer: "Erica Spyres"
+      person_id: "31310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uptown Woman"
+      performer: "Lael Van+Keuren"
+      person_id: "64506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sir Brock Warren"
+      person_id: "pbp-sirbrockwarren"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; \"Paradise Square\" Singer; Sarah"
+      performer: "Hailee Kaleem Wright"
+      person_id: "pbp-haileekaleemwright"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Nelly O'Brien"
+      performer: "Aisha Jackson"
+      person_id: "1513"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Conor Coleman"
+      person_id: "pbp-conorcoleman"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Eric Craig"
+      person_id: "pbp-ericcraig"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Angelina Baker"
+      performer: "Camille Eanga-Selenge"
+      person_id: "pbp-camilleeangaselenge"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Washington Henry; Reverend Samuel Jacob Lewis"
+      performer: "Alan Wiggins"
+      person_id: "1959"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kristen Beth Williams"
+      person_id: "64129"
+      covers: null
+      start: null
+      end: null
+    - character: "Reverend Samuel Jacob Lewis"
+      performer: "Dwayne Clark"
+      person_id: "25961"
+      covers: null
+      start: null
+      end: null
+    - character: "Owen Duignan"
+      performer: "Sam Edgerly"
+      person_id: "pbp-samedgerly"
+      covers: null
+      start: null
+      end: null
+    - character: "‘Lucky’ Mike Quinlan"
+      performer: "Sean Jenness"
+      person_id: "99142"
+      covers: null
+      start: null
+      end: null
+    - character: "Washington Henry"
+      performer: "Jay McKenzie"
+      person_id: "pbp-jaymckenzie"
+      covers: null
+      start: null
+      end: null
+    - character: "Frederic Tiggens; Willie O’Brien; Milton Moore"
+      performer: "Ben Michael"
+      person_id: "pbp-benmichael"
+      covers: null
+      start: null
+      end: null
+    - character: "Nelly O’Brien; Angelina Baker"
+      performer: "Kayla Pecchioni"
+      person_id: "pbp-kaylapecchioni"
+      covers: null
+      start: null
+      end: null
+    - character: "Uptown Women"
+      performer: "Eilis Quinn"
+      person_id: "pbp-eilisquinn"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie O’Brien"
+      performer: "Erica Spyres"
+      person_id: "31310"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie Lewis"
+      performer: "Lael Van+Keuren"
+      person_id: "64506"
+      covers: null
+      start: null
+      end: null
+    - character: "Washington Henry"
+      performer: "Sir Brock Warren"
+      person_id: "pbp-sirbrockwarren"
+      covers: null
+      start: null
+      end: null
+    - character: "Angelina Baker"
+      performer: "Hailee Kaleem Wright"
+      person_id: "pbp-haileekaleemwright"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
-  orchestra: []
-  replacements: []
+  creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Kevin Ramessar"
+      person_id: "pbp-kevinramessar"
+    - department: "music"
+      role: "Arranger"
+      name: "Larry Kirwan"
+      person_id: "pbp-larrykirwan"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
+      role: "Arranger"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Kevin Ramessar"
+      person_id: "pbp-kevinramessar"
+    - department: "music"
+      role: "Assistant Music Director"
+      name: "Daniel Edmonds"
+      person_id: "pbp-danieledmonds"
+    - department: "direction"
+      role: "Director"
+      name: "Moisés Kaufman"
+      person_id: "81481"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Bill T Jones"
+      person_id: "11302"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Alex Sanchez"
+      person_id: "2543"
+    - department: "direction"
+      role: "Irish & Hammerstep Choreography"
+      name: "Garrett Coleman"
+      person_id: "pbp-garrettcoleman"
+    - department: "direction"
+      role: "Irish & Hammerstep Choreography"
+      name: "Jason Oremus"
+      person_id: "pbp-jasonoremus"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Amy Marie Seidel"
+      person_id: "pbp-amymarieseidel"
+    - department: "direction"
+      role: "Senior Resident Director"
+      name: "Anne Allan"
+      person_id: "pbp-anneallan"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Gelan Lambert"
+      person_id: "37875"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Chloe Davis"
+      person_id: "pbp-chloedavis"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Michael Carey"
+      person_id: "pbp-michaelcarey"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Matt Hawkins"
+      person_id: "pbp-matthawkins"
+    - department: "direction"
+      role: "Intimacy Director"
+      name: "Gaby Labotka"
+      person_id: "pbp-gabylabotka"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Projection Design"
+      name: "Shawn E Boyle"
+      person_id: "99586"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Matthew B. Armentrout"
+      person_id: "pbp-matthewbarmentrout"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Michael Magaraci"
+      person_id: "pbp-michaelmagaraci"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Hannah Chalman"
+      person_id: "pbp-hannahchalman"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Colleen Doherty"
+      person_id: "pbp-colleendoherty"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Daniel Lundberg"
+      person_id: "pbp-daniellundberg"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "John Millerd"
+      person_id: "pbp-johnmillerd"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Jennifer Lord"
+      person_id: "pbp-jenniferlord"
+    - department: "design"
+      role: "Associate Special Effects Designer"
+      name: "Megan Lang"
+      person_id: "pbp-meganlang"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Brittany Bland"
+      person_id: "pbp-brittanybland"
+  producers:
+    - role: "Associate Producer"
+      name: "Anne Allan"
+      person_id: "pbp-anneallan"
+    - role: "Producer"
+      name: "Garth Drabinsky"
+      person_id: "pbp-garthdrabinsky"
+    - role: "Co-Producer"
+      name: "Peter LeDonne"
+      person_id: "pbp-peterledonne"
+    - role: "Co-Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Co-Producer"
+      name: "Matthew C. Blank"
+      person_id: "pbp-matthewcblank"
+    - role: "Co-Producer"
+      name: "Joe Crowley"
+      person_id: "pbp-joecrowley"
+    - role: "Co-Producer"
+      name: "RSR Finance, LLC"
+      person_id: "pbp-rsrfinancellc"
+    - role: "Co-Producer"
+      name: "Hunter &amp; Mariana Milborne"
+      person_id: "pbp-hunterampmarianamilborne"
+    - role: "Co-Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Co-Producer"
+      name: "Joseph Coffey"
+      person_id: "pbp-josephcoffey"
+    - role: "Co-Producer"
+      name: "Haffner-Wright Theatricals"
+      person_id: "pbp-haffnerwrighttheatricals"
+    - role: "Co-Producer"
+      name: "Bernard Abrams"
+      person_id: "pbp-bernardabrams"
+    - role: "Co-Producer"
+      name: "James Scrivanich"
+      person_id: "pbp-jamesscrivanich"
+    - role: "Co-Producer"
+      name: "Rick Chad"
+      person_id: "pbp-rickchad"
+    - role: "Co-Producer"
+      name: "Arthur M. Kraus"
+      person_id: "pbp-arthurmkraus"
+    - role: "Co-Producer"
+      name: "Broadway &amp; Beyond Theatricals"
+      person_id: "pbp-broadwayampbeyondtheatricals"
+    - role: "Co-Producer"
+      name: "Brian Luborsky"
+      person_id: "pbp-brianluborsky"
+    - role: "Co-Producer"
+      name: "Gilbert &amp; Elisa Palter"
+      person_id: "pbp-gilbertampelisapalter"
+    - role: "Co-Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Co-Producer"
+      name: "Terry Schnuck"
+      person_id: "103583"
+    - role: "Co-Producer"
+      name: "Urban One, Inc."
+      person_id: "pbp-urbanoneinc"
+    - role: "Co-Producer"
+      name: "Robert Wolf"
+      person_id: "pbp-robertwolf"
+    - role: "Co-Producer"
+      name: "Richard Stursberg"
+      person_id: "pbp-richardstursberg"
+    - role: "Co-Producer"
+      name: "Mark W. Everson"
+      person_id: "pbp-markweverson"
+    - role: "Co-Producer"
+      name: "Sanjay Govil"
+      person_id: "pbp-sanjaygovil"
+    - role: "Co-Producer"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
+    - role: "Co-Producer"
+      name: "Amabel James"
+      person_id: "pbp-amabeljames"
+    - role: "Co-Producer"
+      name: "Sheila C. Johnson"
+      person_id: "pbp-sheilacjohnson"
+    - role: "Co-Producer"
+      name: "Dennis Mehiel"
+      person_id: "pbp-dennismehiel"
+    - role: "Co-Producer"
+      name: "Louise H. &amp; John G. Beard"
+      person_id: "pbp-louisehampjohngbeard"
+    - role: "Co-Producer"
+      name: "Henry R. Muñoz, III &amp; Kyle Ferari Muñoz"
+      person_id: "pbp-henryrmunoziiiampkyleferarimunoz"
+    - role: "Co-Producer"
+      name: "Walter Swett"
+      person_id: "pbp-walterswett"
+    - role: "Co-Producer"
+      name: "Zachary Florence"
+      person_id: "pbp-zacharyflorence"
+    - role: "Co-Producer"
+      name: "Berkeley Repertory Theatre"
+      person_id: "pbp-berkeleyrepertorytheatre"
+    - role: "Co-Producer"
+      name: "David Miller"
+      person_id: "22066"
+  crew:
+    - role: "Production Manager"
+      name: "Tinc Productions"
+      person_id: "pbp-tincproductions"
+    - role: "Production Stage Manager"
+      name: "Karyn Meek"
+      person_id: "61963"
+    - role: "Stage Manager"
+      name: "Lee Micklin"
+      person_id: "65673"
+    - role: "Assistant Stage Manager"
+      name: "Christopher Kee Anaya-Gorman"
+      person_id: "pbp-christopherkeeanayagorman"
+    - role: "Production Props"
+      name: "Shawn Riley-Rau"
+      person_id: "pbp-shawnrileyrau"
+    - role: "Assistant Stage Manager"
+      name: "Ron Vodicka"
+      person_id: "95704"
+    - role: "Production Stage Manager"
+      name: "Ron Vodicka"
+      person_id: "95704"
+    - role: "Stage Manager"
+      name: "Christopher Kee Anaya-Gorman"
+      person_id: "pbp-christopherkeeanayagorman"
+    - role: "Assistant Stage Manager"
+      name: "Dana Williams"
+      person_id: "20823"
+  orchestra:
+    - instrument: "Acoustic Guitar"
+      performer: "Kevin Ramessar"
+      person_id: "pbp-kevinramessar"
+      chair: null
+    - instrument: "Electric Guitar"
+      performer: "Kevin Ramessar"
+      person_id: "pbp-kevinramessar"
+      chair: null
+    - instrument: "Mandolin"
+      performer: "Kevin Ramessar"
+      person_id: "pbp-kevinramessar"
+      chair: null
+    - instrument: "Tenor Banjo"
+      performer: "Kevin Ramessar"
+      person_id: "pbp-kevinramessar"
+      chair: null
+    - instrument: "Flute"
+      performer: "Julie Pacheco"
+      person_id: "pbp-juliepacheco"
+      chair: null
+    - instrument: "Wood Flute"
+      performer: "Julie Pacheco"
+      person_id: "pbp-juliepacheco"
+      chair: null
+    - instrument: "Irish Flute"
+      performer: "Julie Pacheco"
+      person_id: "pbp-juliepacheco"
+      chair: null
+    - instrument: "English Horn"
+      performer: "Julie Pacheco"
+      person_id: "pbp-juliepacheco"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Julie Pacheco"
+      person_id: "pbp-juliepacheco"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Hugo Moreno"
+      person_id: "pbp-hugomoreno"
+      chair: null
+    - instrument: "Flugelhorn"
+      performer: "Hugo Moreno"
+      person_id: "pbp-hugomoreno"
+      chair: null
+    - instrument: "Tenor Trombone"
+      performer: "Jennifer Wharton"
+      person_id: "54628"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Jennifer Wharton"
+      person_id: "54628"
+      chair: null
+    - instrument: "Tuba"
+      performer: "Jennifer Wharton"
+      person_id: "54628"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Mesia Austin"
+      person_id: "pbp-mesiaaustin"
+      chair: null
+    - instrument: "Acoustic Guitar"
+      performer: "Ayodele Maakheru"
+      person_id: "pbp-ayodelemaakheru"
+      chair: null
+    - instrument: "Electric Guitar"
+      performer: "Ayodele Maakheru"
+      person_id: "pbp-ayodelemaakheru"
+      chair: null
+    - instrument: "Tenor Banjo"
+      performer: "Ayodele Maakheru"
+      person_id: "pbp-ayodelemaakheru"
+      chair: null
+    - instrument: "Acoustic Bass"
+      performer: "Zev Katz"
+      person_id: "112586"
+      chair: null
+    - instrument: "5 String Electric Bass"
+      performer: "Zev Katz"
+      person_id: "112586"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Daniel Edmonds"
+      person_id: "pbp-danieledmonds"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Nick Cheng"
+      person_id: "pbp-nickcheng"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Antoine Silverman"
+      person_id: "6293"
+      chair: null
+    - instrument: "Mandolin"
+      performer: "Antoine Silverman"
+      person_id: "6293"
+      chair: null
+    - instrument: "Harp"
+      performer: "Kirsten Agresta"
+      person_id: "63939"
+      chair: null
+    - instrument: "Violin"
+      performer: "Yuko Naito-Gotay"
+      person_id: "pbp-yukonaitogotay"
+      chair: null
+    - instrument: "Viola"
+      performer: "Yuko Naito-Gotay"
+      person_id: "pbp-yukonaitogotay"
+      chair: null
+    - instrument: "Cello"
+      performer: "Mairi Dorman Phaneuf"
+      person_id: "71707"
+      chair: null
+    - instrument: "Drums"
+      performer: "Chris Jago"
+      person_id: "17720"
+      chair: null
+    - instrument: "Drums"
+      performer: "Emma Ford"
+      person_id: "pbp-emmaford"
+      chair: null
+    - instrument: "Guitar Arrangements"
+      performer: "Kevin Ramessar"
+      person_id: "pbp-kevinramessar"
+      chair: null
+    - instrument: "Piano Arrangements"
+      performer: "Daniel Edmonds"
+      person_id: "pbp-danieledmonds"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Brian Cali"
+      person_id: "12812"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jeremy Crittenden"
+      person_id: "pbp-jeremycrittenden"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Yasmeen Sulieman"
+      person_id: "pbp-yasmeensulieman"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Kristen Beth Williams"
+      person_id: "64129"
+      character: "Uptown Women"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-03-20"
@@ -198,7 +962,7 @@ awards:
     result: "won"
     recipient: "Joaquina Kalukango"
     recipient_type: "person"
-    person_id: null
+    person_id: "56153"
     productions:
       - "Paradise Square"
     production_ids:
@@ -213,7 +977,7 @@ awards:
     result: "nominated"
     recipient: "Sidney DuPont"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-sidneydupont"
     productions:
       - "Paradise Square"
     production_ids:
@@ -228,7 +992,7 @@ awards:
     result: "nominated"
     recipient: "A.J. Shively"
     recipient_type: "person"
-    person_id: null
+    person_id: "415"
     productions:
       - "Paradise Square"
     production_ids:
@@ -243,7 +1007,7 @@ awards:
     result: "nominated"
     recipient: "Allen Moyer"
     recipient_type: "person"
-    person_id: null
+    person_id: "3796"
     productions:
       - "Paradise Square"
     production_ids:
@@ -258,7 +1022,7 @@ awards:
     result: "nominated"
     recipient: "Toni-Leslie James"
     recipient_type: "person"
-    person_id: null
+    person_id: "105802"
     productions:
       - "Paradise Square"
     production_ids:
@@ -273,7 +1037,7 @@ awards:
     result: "nominated"
     recipient: "Donald Holder"
     recipient_type: "person"
-    person_id: null
+    person_id: "24273"
     productions:
       - "Paradise Square"
     production_ids:
@@ -288,7 +1052,7 @@ awards:
     result: "nominated"
     recipient: "Bill T. Jones"
     recipient_type: "person"
-    person_id: null
+    person_id: "11302"
     productions:
       - "Paradise Square"
     production_ids:
@@ -302,17 +1066,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -341,7 +1098,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2022-04-03 |
-| Previewed from | — |
+| Previewed from | 2022-03-15 |
+| Previews | unknown |
 | Closed | 2022-07-17 |
 | Performances | 108 |
 | Intermissions | unknown |
@@ -355,39 +1113,204 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Angelina Baker | Gabrielle McClinton |
+| Annie Lewis | Chilina Kennedy |
+| Ensemble | Dwayne Clark |
+| Ensemble | Karen Burthwright |
+| Ensemble | Lee Siegel |
+| Ensemble | Bernard Dotson |
+| Ensemble | Sean Jenness |
+| Ensemble | Eilis Quinn |
+| Ensemble | Jamal Christopher Douglas |
+| Ensemble | Jay McKenzie |
+| Ensemble | Joshua Keith |
+| Ensemble | Sam Edgerly |
+| Ensemble | Shiloh Goodin |
+| Ensemble | Sir Brock Warren |
+| Ensemble; "Paradise Square" Singer; Sarah | Hailee Kaleem Wright |
+| Ensemble; Amelia Tiggens | Erica Spyres |
+| Ensemble; Blessed | Kayla Pecchioni |
+| Ensemble; Elmer Woods | Colin Cunliffe |
+| Ensemble; Irish Dancer | Colin Barkell |
+| Ensemble; Irish Dancer | Garrett Coleman |
+| Ensemble; Irish Dancer | Jason Oremus |
+| Ensemble; Nova; "Paradise Square" Singer | Chloe Davis |
+| Ensemble; Uptown Man; Notification Officer; Way Station Attendant | Josh Davis |
+| Ensemble; Uptown Man; Provost Marshal; Daniel Jenkins | Ben Michael |
+| Ensemble; Uptown Woman | Kennedy Caughell |
+| Frederic Tiggens | John Dossett |
+| Milton Moore | Jacob Fishel |
+| Nelly Freeman | Joaquina Kalukango |
+| Owen Duignan | AJ Shively |
+| Rev. Samuel Jacob Lewis | Nathaniel Stampley |
+| Uptown Woman | Lael Van+Keuren |
+| Washington Henry | Sidney DuPont |
+| Willie O'Brien | Matt Bogart |
+| ‘Lucky’ Mike Quinlan | Kevin Dennis |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angelina Baker | Hailee Kaleem Wright | Understudy/Swing |
+| Annie Lewis | Lael Van+Keuren | Understudy/Swing |
+| Annie O’Brien | Erica Spyres | Understudy/Swing |
+| Frederic Tiggens; Willie O’Brien; Milton Moore | Ben Michael | Understudy/Swing |
+| Nelly O'Brien | Aisha Jackson | Understudy/Swing |
+| Nelly O’Brien; Angelina Baker | Kayla Pecchioni | Understudy/Swing |
+| Owen Duignan | Sam Edgerly | Understudy/Swing |
+| Reverend Samuel Jacob Lewis | Dwayne Clark | Understudy/Swing |
+| Swing | Kristen Beth Williams | Understudy/Swing |
+| Swing | Conor Coleman | Understudy/Swing |
+| Swing | Eric Craig | Understudy/Swing |
+| Swing; Angelina Baker | Camille Eanga-Selenge | Understudy/Swing |
+| Swing; Washington Henry; Reverend Samuel Jacob Lewis | Alan Wiggins | Understudy/Swing |
+| Uptown Women | Eilis Quinn | Understudy/Swing |
+| Washington Henry | Jay McKenzie | Understudy/Swing |
+| Washington Henry | Sir Brock Warren | Understudy/Swing |
+| ‘Lucky’ Mike Quinlan | Sean Jenness | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Brian Cali | Replacement Performer |
+| Swing | Jeremy Crittenden | Replacement Performer |
+| Swing | Yasmeen Sulieman | Replacement Performer |
+| Uptown Women | Kristen Beth Williams | Replacement Performer |
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Arranger | Jason Howland, Larry Kirwan |
+| Assistant Music Director | Daniel Edmonds |
+| Associate Conductor | Kevin Ramessar |
+| Associate Music Director | Kevin Ramessar |
+| Conductor | Jason Howland |
+| Music Supervisor | Jason Howland |
+| Orchestrator | Jason Howland |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Director | Amy Marie Seidel |
+| Associate Choreographer | Chloe Davis, Gelan Lambert |
+| Choreographer | Bill T Jones |
+| Director | Moisés Kaufman |
+| Fight Director | Matt Hawkins |
+| Intimacy Director | Gaby Labotka |
+| Irish & Hammerstep Choreography | Garrett Coleman, Jason Oremus |
+| Musical Staging | Alex Sanchez |
+| Senior Resident Director | Anne Allan |
+| Technical Director | Michael Carey |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Costume Designer | Hannah Chalman |
+| Assistant Lighting Designer | Colleen Doherty |
+| Assistant Projection Designer | Brittany Bland |
+| Associate Costume Designer | Michael Magaraci |
+| Associate Hair Designer | Jennifer Lord |
+| Associate Lighting Designer | Karen Spahn |
+| Associate Set Designer | Warren Karp |
+| Associate Sound Designer | Daniel Lundberg, John Millerd |
+| Associate Special Effects Designer | Megan Lang |
+| Costume Design | Toni Leslie James |
+| Hair & Wig Design | Matthew B. Armentrout |
+| Lighting Design | Donald Holder |
+| Projection Design | Shawn E Boyle, Wendall K Harrington |
+| Scenic Design | Allen Moyer |
+| Sound Design | Jon Weston |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Anne Allan |
+| Casting | Benton Whitley, Duncan Stewart, StewartWhitley |
+| Co-Producer | Amabel James, Arthur M. Kraus, Berkeley Repertory Theatre, Bernard Abrams, Brian Luborsky, Broadway &amp; Beyond Theatricals, David Miller, Dennis Mehiel, Gilbert &amp; Elisa Palter, Haffner-Wright Theatricals, Henry R. Muñoz, III &amp; Kyle Ferari Muñoz, Hunter &amp; Mariana Milborne, James Scrivanich, Jeffrey A. Sine, Jeremiah J Harris, Joe Crowley, Joseph Coffey, Len Blavatnik, Louise H. &amp; John G. Beard, Mark W. Everson, Matthew C. Blank, Peter LeDonne, RSR Finance, LLC, Richard Stursberg, Rick Chad, Robert Wolf, Sanjay Govil, Sheila C. Johnson, Terry Schnuck, The Shubert Organization, Urban One, Inc., Walter Swett, Zachary Florence |
+| Company Manager | Walter Milani |
+| General Manager | Jeffrey Chrzczon |
+| General Press Representative | The Press Room |
+| Press Representative | Jim Byk, Juliana Hannett, Kelly Guiod, Nina Ward, Shane Marshall Brown |
+| Producer | Garth Drabinsky |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Christopher Kee Anaya-Gorman, Dana Williams, Ron Vodicka |
+| Production Manager | Tinc Productions |
+| Production Props | Shawn Riley-Rau |
+| Production Stage Manager | Karyn Meek, Ron Vodicka |
+| Stage Manager | Christopher Kee Anaya-Gorman, Lee Micklin |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| 5 String Electric Bass | Zev Katz |
+| Acoustic Bass | Zev Katz |
+| Acoustic Guitar | Ayodele Maakheru, Kevin Ramessar |
+| Bass Trombone | Jennifer Wharton |
+| Cello | Mairi Dorman Phaneuf |
+| Clarinet | Julie Pacheco |
+| Concertmaster | Antoine Silverman |
+| Drums | Chris Jago, Emma Ford |
+| Electric Guitar | Ayodele Maakheru, Kevin Ramessar |
+| English Horn | Julie Pacheco |
+| Flugelhorn | Hugo Moreno |
+| Flute | Julie Pacheco |
+| Guitar Arrangements | Kevin Ramessar |
+| Harp | Kirsten Agresta |
+| Irish Flute | Julie Pacheco |
+| Keyboard 1 | Daniel Edmonds |
+| Keyboard 2 | Nick Cheng |
+| Mandolin | Antoine Silverman, Kevin Ramessar |
+| Percussion | Mesia Austin |
+| Piano Arrangements | Daniel Edmonds |
+| Tenor Banjo | Ayodele Maakheru, Kevin Ramessar |
+| Tenor Trombone | Jennifer Wharton |
+| Trumpet | Hugo Moreno |
+| Tuba | Jennifer Wharton |
+| Viola | Yuko Naito-Gotay |
+| Violin | Yuko Naito-Gotay |
+| Wood Flute | Julie Pacheco |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Music | Larry Kirwan |
+| Assistant Dance Captain | Colin Barkell, Kristen Beth Williams |
+| Book | Christina Anderson, Craig Lucas, Larry Kirwan |
+| Conceiver | Larry Kirwan |
+| Dance Captain | Chloe Davis |
+| Dialect Coach | Linda Gates |
+| Diversity Consultant | REALEMN Productions |
+| Dobro | Kevin Ramessar |
+| Dramaturg | Sydné Mahone, Thulani Davis |
+| Drum Arrangements | Chris Jago |
+| Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
+| Fight Captain | Kennedy Caughell |
+| Irish Bouzouki | Ayodele Maakheru |
+| Lyrics | Masi Asare, Nathan Tysen |
+| Music | Jason Howland |
+| Music Coordinator | Antoine Silverman |
+| Music Preparation | JoAnn Kane Music Service, Megan Sperger, Russell Bartmus |
+| Production Photographer | Julieta Cervantes, Kevin Berne |
+| Production Supervisor | Peter W Lamb |
+| Special Effects | Gregory Meeh |
+| Tin Whistles | Julie Pacheco |
 
 ## Box Office
 
@@ -435,18 +1358,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

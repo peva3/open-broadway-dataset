@@ -13,8 +13,8 @@ dates:
   opening: "2016-03-06"
   closing: "2016-06-19"
 counts:
-  previews: null
-  performances: 0
+  previews: 14
+  performances: 121
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -86,7 +86,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Wife #3"
+      performer: "Pascale Armand"
+      person_id: "86752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wife #2"
+      performer: "Zainab Jah"
+      person_id: "112500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wife #1"
+      performer: "Saycon Sengbloh"
+      person_id: "98898"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "The Girl; Wife #2"
+      performer: "Ayesha Jordan"
+      person_id: "7873"
+      covers: null
+      start: null
+      end: null
+    - character: "Wife #2; Wife #3"
+      performer: "Joniece Abbott Pratt"
+      person_id: "59234"
+      covers: null
+      start: null
+      end: null
+    - character: "Wife #1; Rita"
+      performer: "Adeola Role"
+      person_id: "1087"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -98,6 +137,34 @@ people:
       role: "director"
       name: "Liesl Tommy"
       person_id: "67176"
+    - department: "direction"
+      role: "Director"
+      name: "Liesl Tommy"
+      person_id: "67176"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Kyle Brown"
+      person_id: "64253"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "TJ Weaver"
+      person_id: "pbp-tjweaver"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Christian Kelly Sordelet"
+      person_id: "17828"
+    - department: "direction"
+      role: "Artistic Director, The Public Theater"
+      name: "Oskar Eustis"
+      person_id: "86284"
+    - department: "direction"
+      role: "Executive Director, The Public Theater"
+      name: "Patrick Willingham"
+      person_id: "87279"
     - department: "design"
       role: "original music, sound design"
       name: "Broken Chord"
@@ -114,6 +181,38 @@ people:
       role: "lighting designer"
       name: "Jen Schriever"
       person_id: "54397"
+    - department: "design"
+      role: "Scenic & Costume Design"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "Broken Chord"
+      person_id: "13052"
+    - department: "design"
+      role: "Hair, Wig & Make-up Design"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Ryan Howell"
+      person_id: "pbp-ryanhowell"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Christopher Vergara"
+      person_id: "18167"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ben Green"
+      person_id: "pbp-bengreen"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Michael Prieto"
+      person_id: "pbp-michaelprieto"
   producers:
     - role: "producer"
       name: "MA Theatricals"
@@ -124,7 +223,58 @@ people:
     - role: "producer (produced in association with)"
       name: "Randolph Sturrup"
       person_id: "91340"
-  crew: []
+    - role: "Producer"
+      name: "Stephen C. Byrd"
+      person_id: "pbp-stephencbyrd"
+    - role: "Producer"
+      name: "Alia Jones-Harvey"
+      person_id: "pbp-aliajonesharvey"
+    - role: "Producer"
+      name: "Paula Marie Black"
+      person_id: "pbp-paulamarieblack"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "Alani La La Anthony"
+      person_id: "pbp-alanilalaanthony"
+    - role: "Producer"
+      name: "Michael Magers"
+      person_id: "pbp-michaelmagers"
+    - role: "Producer"
+      name: "Kenny Ozoude"
+      person_id: "pbp-kennyozoude"
+    - role: "Producer"
+      name: "Willette Murphy Klausner"
+      person_id: "pbp-willettemurphyklausner"
+    - role: "Producer"
+      name: "Davelle"
+      person_id: "pbp-davelle"
+    - role: "Producer"
+      name: "Dominion Pictures"
+      person_id: "pbp-dominionpictures"
+    - role: "Producer"
+      name: "Emanon Productions"
+      person_id: "pbp-emanonproductions"
+    - role: "Producer"
+      name: "FG Productions"
+      person_id: "pbp-fgproductions"
+    - role: "Producer"
+      name: "The Forstalls"
+      person_id: "pbp-theforstalls"
+    - role: "Producer"
+      name: "MA Theatricals"
+      person_id: "70887"
+    - role: "Associate Producer"
+      name: "Marvet Britto"
+      person_id: "75453"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Diane DiVita"
+      person_id: "23367"
+    - role: "Stage Manager"
+      name: "Gwendolyn M Gilliam"
+      person_id: "42443"
   orchestra: []
   replacements: []
 box_office:
@@ -330,12 +480,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -374,8 +521,9 @@ Eclipsed premiered at Woolly Mammoth Theatre Company in Washington, DC in 2009, 
 | --- | --- |
 | Opened | 2016-03-06 |
 | Previewed from | 2016-02-23 |
+| Previews | 14 |
 | Closed | 2016-06-19 |
-| Performances | unknown |
+| Performances | 121 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
@@ -397,12 +545,23 @@ No pre-Broadway engagement recorded.
 | Rita | Akosua Busia |
 | The Girl | Lupita Nyong'o |
 | The Girl | Ayesha Jordan |
+| Wife #1 | Saycon Sengbloh |
+| Wife #2 | Zainab Jah |
+| Wife #3 | Pascale Armand |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| The Girl; Wife #2 | Ayesha Jordan | Understudy/Swing |
+| Wife #1; Rita | Adeola Role | Understudy/Swing |
+| Wife #2; Wife #3 | Joniece Abbott Pratt | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -412,6 +571,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, The Public Theater | Oskar Eustis |
+| Assistant Director | TJ Weaver |
+| Associate Director | Kyle Brown |
+| Director | Liesl Tommy |
+| Executive Director, The Public Theater | Patrick Willingham |
+| Fight Director | Christian Kelly Sordelet, Rick Sordelet |
 | associate director | Kyle Brown |
 | director | Liesl Tommy |
 
@@ -419,6 +584,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Christopher Vergara |
+| Associate Lighting Designer | Ben Green |
+| Associate Scenic Designer | Ryan Howell |
+| Associate Sound Designer | Michael Prieto |
+| Hair, Wig & Make-up Design | Cookie Jordan |
+| Lighting Design | Jen Schriever |
+| Original Music & Sound Design | Broken Chord |
+| Scenic & Costume Design | Clint Ramos |
 | costume and scenic designer | Clint Ramos |
 | hair and wig, make-up designer | Cookie Jordan |
 | lighting designer | Jen Schriever |
@@ -428,6 +601,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Jeff Klein |
+| Associate Producer | Marvet Britto |
+| Casting | Heidi Griffiths, Jordan Thaler, Laura Schutzel |
+| Company Manager | Jennifer R. Graves |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | DKC/O&amp;M |
+| Marketing & Social Media | The Pekoe Group |
+| Press Representative | Jaron Caldwell, Michael Jorgensen, Rick Miramontez, Scott Braun |
+| Producer | Alani La La Anthony, Alia Jones-Harvey, Carole Shorenstein Hays, Davelle, Dominion Pictures, Emanon Productions, FG Productions, Kenny Ozoude, MA Theatricals, Michael Magers, Paula Marie Black, Stephen C. Byrd, The Forstalls, Willette Murphy Klausner |
 | associate producer | Marvet Britto |
 | general manager | Ltd. 101 Productions |
 | producer | MA Theatricals |
@@ -435,7 +618,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Diane DiVita |
+| Stage Manager | Gwendolyn M Gilliam |
 
 ## Orchestra
 
@@ -443,7 +629,15 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Fight Captain | Adeola Role |
+| Original Production | The Public Theater |
+| Playwright | Danai Gurira |
+| Produced in association with | Randolph Sturrup |
+| Production Management | Aurora Productions, Tech Production Services, Inc. |
+| Production Photographer | Joan Marcus |
+| Voice & Dialect Coach | Beth McGuire |
 
 ## Box Office
 
@@ -487,13 +681,9 @@ Eclipsed takes place in the country of Liberia in 2003 at a bullet-ridden one ro
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

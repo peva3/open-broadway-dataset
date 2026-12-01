@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-11-12"
   opening: "1963-11-13"
   closing: "1964-01-25"
 counts:
-  previews: null
+  previews: 1
   performances: 82
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1963-11-13"
       end: "1964-01-25"
@@ -198,7 +198,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Billy Bibbit; Dale Harding"
+      performer: "Roger Boxill"
+      person_id: "95356"
+      covers: null
+      start: null
+      end: null
+    - character: "Chief Bromden"
+      performer: "Clifford Cothren"
+      person_id: "19065"
+      covers: null
+      start: null
+      end: null
+    - character: "Cheswick"
+      performer: "William Gleason"
+      person_id: "110686"
+      covers: null
+      start: null
+      end: null
+    - character: "Scanlon"
+      performer: "Paul Huber"
+      person_id: "87705"
+      covers: null
+      start: null
+      end: null
+    - character: "Randle P. McMurphy"
+      performer: "Gerald S O'Loughlin"
+      person_id: "39936"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -206,8 +236,16 @@ people:
       role: "composer (incidental music)"
       name: "Teiji Ito"
       person_id: "103375"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Teiji Ito"
+      person_id: "103375"
     - department: "direction"
       role: "director"
+      name: "Alex Segal"
+      person_id: "2546"
+    - department: "direction"
+      role: "Director"
       name: "Alex Segal"
       person_id: "2546"
     - department: "design"
@@ -218,6 +256,18 @@ people:
       role: "lighting designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -225,6 +275,12 @@ people:
     - role: "producer (in association with)"
       name: "Eric Prods"
       person_id: "31230"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
+      name: "Edward Lewis"
+      person_id: "pbp-edwardlewis"
   crew:
     - role: "stage manager"
       name: "Clifford Cothren"
@@ -232,6 +288,12 @@ people:
     - role: "production stage manager"
       name: "Del Hughes"
       person_id: "22821"
+    - role: "Production Stage Manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "Stage Manager"
+      name: "Clifford Cothren"
+      person_id: "19065"
   orchestra: []
   replacements: []
 box_office:
@@ -263,11 +325,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -291,7 +350,7 @@ sources:
 
 # One Flew Over the Cuckoo's Nest
 
-*Original production · opened 13 November 1963 at the Cort Theatre (Broadway), New York*
+*Original production · opened 13 November 1963 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -306,12 +365,13 @@ One Flew Over the Cuckoo's Nest (film), a 1975 film adaptation of the novel star
 | Field | Value |
 | --- | --- |
 | Opened | 1963-11-13 |
-| Previewed from | — |
+| Previewed from | 1963-11-12 |
+| Previews | 1 |
 | Closed | 1964-01-25 |
 | Performances | 82 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -351,24 +411,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy Bibbit; Dale Harding | Roger Boxill | Understudy/Swing |
+| Cheswick | William Gleason | Understudy/Swing |
+| Chief Bromden | Clifford Cothren | Understudy/Swing |
+| Randle P. McMurphy | Gerald S O'Loughlin | Understudy/Swing |
+| Scanlon | Paul Huber | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Teiji Ito |
 | composer (incidental music) | Teiji Ito |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Alex Segal |
 | director | Alex Segal |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Will Steven Armstrong |
+| Scenic Design | Will Steven Armstrong |
 | costume designer | Noel Taylor |
 | lighting designer | Will Steven Armstrong |
 
@@ -376,6 +451,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Lee Solters, Walter Alford |
+| Producer | David Merrick, Edward Lewis |
 | press representative | Lee Solters |
 | producer | David Merrick |
 | producer (in association with) | Eric Prods |
@@ -384,6 +461,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Del Hughes |
+| Stage Manager | Clifford Cothren |
 | production stage manager | Del Hughes |
 | stage manager | Clifford Cothren |
 
@@ -395,6 +474,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On The Novel | Ken Kesey |
+| Produced in Association with | Eric Prods, Seven Arts Corp |
+| Writer | Dale Wasserman |
 | playwright | Dale Wasserman |
 
 ## Box Office
@@ -415,8 +497,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -424,7 +504,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

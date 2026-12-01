@@ -14,7 +14,7 @@ dates:
   opening: "1989-11-05"
   closing: "1989-12-31"
 counts:
-  previews: null
+  previews: 20
   performances: 65
   intermissions: 1
 runtime_minutes: null
@@ -423,6 +423,7 @@ The Threepenny Opera has been performed in the United Kingdom, the United States
 | --- | --- |
 | Opened | 1989-11-05 |
 | Previewed from | — |
+| Previews | 20 |
 | Closed | 1989-12-31 |
 | Performances | 65 |
 | Intermissions | 1 |
@@ -471,6 +472,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

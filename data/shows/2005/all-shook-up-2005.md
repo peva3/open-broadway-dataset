@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-02-20"
   opening: "2005-03-24"
   closing: "2005-09-25"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Palace Theatre"
+      city: "New York"
+      start: "2005-03-24"
+      end: "2005-09-25"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Cadillac Palace Theatre"
-        city: "Chicago"
-        start: "2005-03-24"
-        end: "2005-09-25"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -247,7 +247,151 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ed; Natalie Heller"
+      performer: "Jenn Gambatese"
+      person_id: "54410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julie Reiber"
+      person_id: "61233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Haller"
+      performer: "Jonathan Hadary"
+      person_id: "59144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Randy A Davis"
+      person_id: "91345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jennie Ford"
+      person_id: "54457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jenelle Lynn Randall"
+      person_id: "54405"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Randy A Davis"
+      person_id: "91345"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jennie Ford"
+      person_id: "54457"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Lorraine"
+      performer: "Jenelle Lynn Randall"
+      person_id: "54405"
+      covers: null
+      start: null
+      end: null
+    - character: "Chad; Jim Heller"
+      performer: "Brad Anderson"
+      person_id: "12556"
+      covers: null
+      start: null
+      end: null
+    - character: "Dean Hyde"
+      performer: "Justin Bohon"
+      person_id: "61558"
+      covers: null
+      start: null
+      end: null
+    - character: "Dean Hyde; Dennis"
+      performer: "Justin Brill"
+      person_id: "61561"
+      covers: null
+      start: null
+      end: null
+    - character: "Dennis"
+      performer: "Paul Castree"
+      person_id: "87505"
+      covers: null
+      start: null
+      end: null
+    - character: "Natalie Heller/Ed"
+      performer: "Cara Cooper"
+      person_id: "14171"
+      covers: null
+      start: null
+      end: null
+    - character: "Sylvia"
+      performer: "Francesca Harper"
+      person_id: "34908"
+      covers: null
+      start: null
+      end: null
+    - character: "Lorraine"
+      performer: "Trisha Jeffrey"
+      person_id: "106193"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Sandra"
+      performer: "Michelle Kittrell"
+      person_id: "79426"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Sandra; Natalie Heller/Ed"
+      performer: "Anika Larsen"
+      person_id: "5066"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim Heller; Sheriff Earl"
+      performer: "Michael X Martin"
+      person_id: "79304"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayor Matilda Hyde"
+      performer: "Karen Murphy"
+      person_id: "61819"
+      covers: null
+      start: null
+      end: null
+    - character: "Chad; Sheriff Earl"
+      performer: "Justin Patterson"
+      person_id: "61589"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayor Matilda Hyde; Miss Sandra"
+      performer: "Jenny Lynn Suckling"
+      person_id: "54682"
+      covers: null
+      start: null
+      end: null
+    - character: "Sylvia"
+      performer: "Virginia Ann Woodruff"
+      person_id: "107782"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -279,6 +423,38 @@ people:
       role: "dance music arranger"
       name: "Zane Mark"
       person_id: "112516"
+    - department: "music"
+      role: "Conductor"
+      name: "Stephen Oremus"
+      person_id: "101358"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "August Eriksmoen"
+      person_id: "7666"
+    - department: "music"
+      role: "Conductor"
+      name: "August Eriksmoen"
+      person_id: "7666"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jason DeBord"
+      person_id: "53114"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Stephen Oremus"
+      person_id: "101358"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Stephen Oremus"
+      person_id: "101358"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Zane Mark"
+      person_id: "112516"
     - department: "direction"
       role: "director"
       name: "Christopher Ashley"
@@ -299,6 +475,30 @@ people:
       role: "choreographer (additional choreography)"
       name: "Sergio Trujillo"
       person_id: "99320"
+    - department: "direction"
+      role: "Director"
+      name: "Christopher Ashley"
+      person_id: "18005"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ken Roberson"
+      person_id: "63223"
+    - department: "direction"
+      role: "Additional Choreography"
+      name: "Sergio Trujillo"
+      person_id: "99320"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Daniel Goldstein"
+      person_id: "pbp-danielgoldstein"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Lorna Ventura"
+      person_id: "68703"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "JoAnn M Hunter"
+      person_id: "55798"
     - department: "design"
       role: "associate lighting design/automated lighting"
       name: "Aland Henderson"
@@ -355,6 +555,86 @@ people:
       role: "associate scenic designer"
       name: "Robert Bissinger"
       person_id: "93774"
+    - department: "design"
+      role: "Costume Design"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Wig & Hair Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Robert Bissinger"
+      person_id: "93774"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Kevin Brainerd"
+      person_id: "63598"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aland Henderson"
+      person_id: "1974"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Mike Farfalla"
+      person_id: "79592"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Daniel Kuchar"
+      person_id: "20973"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Todd Ivins"
+      person_id: "pbp-toddivins"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Michael Auszara"
+      person_id: "pbp-michaelauszara"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Edward Pisoni"
+      person_id: "28210"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Robert John Andrusko"
+      person_id: "94313"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Daryl A Stone"
+      person_id: "21358"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "E. Shura Pollatsek"
+      person_id: "pbp-eshurapollatsek"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michael Jones"
+      person_id: "78820"
   producers:
     - role: "producer (in association with)"
       name: "Barney Rosenzweig"
@@ -365,6 +645,66 @@ people:
     - role: "producer"
       name: "Harvey Weinstein"
       person_id: "44605"
+    - role: "Producer"
+      name: "Jonathan Pollard"
+      person_id: "pbp-jonathanpollard"
+    - role: "Producer"
+      name: "Bernie Kukoff"
+      person_id: "pbp-berniekukoff"
+    - role: "Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Producer"
+      name: "Harbor Entertainment"
+      person_id: "pbp-harborentertainment"
+    - role: "Producer"
+      name: "Miramax Films"
+      person_id: "pbp-miramaxfilms"
+    - role: "Producer"
+      name: "Stanley F. Buchthal"
+      person_id: "pbp-stanleyfbuchthal"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Nina Essman"
+      person_id: "84921"
+    - role: "Producer"
+      name: "Nancy Nagel Gibbs"
+      person_id: "83548"
+    - role: "Producer"
+      name: "Bob Weinstein"
+      person_id: "12176"
+    - role: "Producer"
+      name: "Harvey Weinstein"
+      person_id: "44605"
+    - role: "Producer"
+      name: "Barney Rosenzweig"
+      person_id: "8474"
+    - role: "Producer"
+      name: "Margaret Cotter"
+      person_id: "pbp-margaretcotter"
+    - role: "Producer"
+      name: "Meri Krassner"
+      person_id: "pbp-merikrassner"
+    - role: "Producer"
+      name: "Jean Cheever"
+      person_id: "pbp-jeancheever"
+    - role: "Producer"
+      name: "FGRW Investments"
+      person_id: "pbp-fgrwinvestments"
+    - role: "Producer"
+      name: "Karen Jason"
+      person_id: "pbp-karenjason"
+    - role: "Associate Producer"
+      name: "Marcia Goldberg"
+      person_id: "72150"
+    - role: "Associate Producer"
+      name: "Greg Schaffert"
+      person_id: "41907"
+    - role: "Associate Producer"
+      name: "Phil Ciasullo Conard"
+      person_id: "pbp-philciasulloconard"
   crew:
     - role: "assistant stage manager"
       name: "Chris Zaccardi"
@@ -375,6 +715,21 @@ people:
     - role: "stage manager"
       name: "Paul J Smith"
       person_id: "87714"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Lois Griffing"
+      person_id: "68329"
+    - role: "Stage Manager"
+      name: "Paul J Smith"
+      person_id: "87714"
+    - role: "Assistant Stage Manager"
+      name: "Megan Schneid"
+      person_id: "77973"
+    - role: "Assistant Stage Manager"
+      name: "Chris Zaccardi"
+      person_id: "17787"
   orchestra:
     - instrument: "reeds"
       performer: "Andy Snitzer"
@@ -416,7 +771,95 @@ people:
       performer: "Steve Bartosik"
       person_id: "101478"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Stephen Oremus"
+      person_id: "101358"
+      chair: null
+    - instrument: "Organ/Keyboard 2"
+      performer: "August Eriksmoen"
+      person_id: "7666"
+      chair: null
+    - instrument: "Bass"
+      performer: "Cary Potts"
+      person_id: "15209"
+      chair: null
+    - instrument: "Drums"
+      performer: "Steve Bartosik"
+      person_id: "101478"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Kenny Brescia"
+      person_id: "63493"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Chris Delis"
+      person_id: "17696"
+      chair: null
+    - instrument: "Lead Trumpet"
+      performer: "Joe Giorgianni"
+      person_id: "56330"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Joe Mowatt"
+      person_id: "56438"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Lino Gomez"
+      person_id: "67887"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Don McGeen"
+      person_id: "24038"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Andy Snitzer"
+      person_id: "4907"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mike Davis"
+      person_id: "79583"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Tino Gagliardi"
+      person_id: "105155"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Brian Pareschi"
+      person_id: "12928"
+      chair: null
+    - instrument: "Organ/Keyboard 2"
+      performer: "Jason DeBord"
+      person_id: "53114"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ashley Amber"
+      person_id: "7463"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Mike Cannon"
+      person_id: "79575"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Joseph Corella"
+      person_id: "pbp-josephcorella"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Joshuah Michael"
+      person_id: "pbp-joshuahmichael"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Julie Reiber"
+      person_id: "61233"
+      character: "Ensemble; Ed; Natalie Heller"
+    - role: "Replacement Performer"
+      name: "Cicily Daniels"
+      person_id: "18257"
+      character: "Ensemble; Sylvia"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2005-02-20"
@@ -605,17 +1048,12 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "non-new-york-venue"
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -636,7 +1074,7 @@ sources:
 
 # All Shook Up
 
-*Original musical · opened 24 March 2005 at the Cadillac Palace Theatre, Chicago*
+*Original musical · opened 24 March 2005 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -649,21 +1087,18 @@ The musical premiered on Broadway in 2005.
 | Field | Value |
 | --- | --- |
 | Opened | 2005-03-24 |
-| Previewed from | — |
+| Previewed from | 2005-02-20 |
+| Previews | unknown |
 | Closed | 2005-09-25 |
 | Performances | 213 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Cadillac Palace Theatre | Chicago | 2005-03-24 | 2005-09-25 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -672,6 +1107,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Chad | Cheyenne Jackson |
 | Dean Hyde | Curtis Holbrook |
 | Dennis | Mark Price |
+| Ed; Natalie Heller | Jenn Gambatese |
 | Ensemble | Trisha Jeffrey |
 | Ensemble | Virginia Ann Woodruff |
 | Ensemble | Virginia Woodruff |
@@ -679,6 +1115,8 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Cara Cooper |
 | Ensemble | Francesca Harper |
 | Ensemble | Anika Larsen |
+| Ensemble | Jenelle Lynn Randall |
+| Ensemble | Jennie Ford |
 | Ensemble | Jenny Lynn Suckling |
 | Ensemble | John Eric Parker |
 | Ensemble | Justin Bohon |
@@ -690,6 +1128,8 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Michael X Martin |
 | Ensemble | Michelle Kittrell |
 | Ensemble | Paul Castree |
+| Ensemble | Randy A Davis |
+| Jim Haller | Jonathan Hadary |
 | Jim Heller | Jonathan Hadary |
 | Lorraine | Nikki M James |
 | Mayor Matilda Hyde | Alix Korey |
@@ -700,17 +1140,53 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Randy A Davis |
 | Sheriff Earl | John Jellison |
 | Sylvia | Sharon Wilkins |
+| Unnamed role | Julie Reiber |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chad; Jim Heller | Brad Anderson | Understudy/Swing |
+| Chad; Sheriff Earl | Justin Patterson | Understudy/Swing |
+| Dean Hyde | Justin Bohon | Understudy/Swing |
+| Dean Hyde; Dennis | Justin Brill | Understudy/Swing |
+| Dennis | Paul Castree | Understudy/Swing |
+| Jim Heller; Sheriff Earl | Michael X Martin | Understudy/Swing |
+| Lorraine | Trisha Jeffrey | Understudy/Swing |
+| Mayor Matilda Hyde | Karen Murphy | Understudy/Swing |
+| Mayor Matilda Hyde; Miss Sandra | Jenny Lynn Suckling | Understudy/Swing |
+| Miss Sandra | Michelle Kittrell | Understudy/Swing |
+| Miss Sandra; Natalie Heller/Ed | Anika Larsen | Understudy/Swing |
+| Natalie Heller/Ed | Cara Cooper | Understudy/Swing |
+| Swing | Jennie Ford | Understudy/Swing |
+| Swing | Randy A Davis | Understudy/Swing |
+| Swing; Lorraine | Jenelle Lynn Randall | Understudy/Swing |
+| Sylvia | Virginia Ann Woodruff | Understudy/Swing |
+| Sylvia | Francesca Harper | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Ashley Amber | Replacement Performer |
+| Ensemble | Mike Cannon | Replacement Performer |
+| Ensemble | Joseph Corella | Replacement Performer |
+| Ensemble | Joshuah Michael | Replacement Performer |
+| Ensemble; Ed; Natalie Heller | Julie Reiber | Replacement Performer |
+| Ensemble; Sylvia | Cicily Daniels | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | August Eriksmoen, Jason DeBord |
+| Conductor | August Eriksmoen, Stephen Oremus |
+| Dance Music Arrangements | Zane Mark |
+| Music Orchestrations | Stephen Oremus |
+| Musical Supervisor | Stephen Oremus |
+| Orchestrations | Michael Gibson |
 | associate conductor | August Eriksmoen |
 | composer (additional music) | George David Weiss |
 | conductor | Stephen Oremus |
@@ -723,6 +1199,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Choreography | Sergio Trujillo |
+| Associate Choreographer | JoAnn M Hunter, Lorna Ventura |
+| Associate Director | Daniel Goldstein |
+| Choreographer | Ken Roberson |
+| Director | Christopher Ashley |
 | associate choreographer | Lorna Ventura |
 | associate director | Danielle Goldstein |
 | choreographer | Ken Roberson |
@@ -733,6 +1214,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Daryl A Stone, E. Shura Pollatsek |
+| Assistant Lighting Design | Michael Jones |
+| Assistant Scenic Design | Daniel Kuchar, Edward Pisoni, Michael Auszara, Richard Jaris, Robert John Andrusko, Ted LeFevre, Todd Ivins |
+| Associate Costume Design | Kevin Brainerd |
+| Associate Lighting Design | Aland Henderson, Jeanne Koenig |
+| Associate Scenic Design | Robert Bissinger |
+| Associate Sound Design | Mike Farfalla |
+| Costume Design | David C Woolard |
+| Lighting Design | Donald Holder |
+| Make-Up Design | Angelina Avallone |
+| Sound Design | Brian Ronan |
+| Wig & Hair Design | David H Lawrence |
 | assistant costume designer | Daryl Stone |
 | assistant lighting designer | Michael Jones |
 | assistant scenic designer | Edward Pisoni |
@@ -752,6 +1245,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Greg Schaffert, Marcia Goldberg, Phil Ciasullo Conard |
+| Casting | Bernard Telsey |
+| Company Manager | Mark Shacket |
+| General Manager | Alan Wasser |
+| General Press Representative | Barlow Hartman |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Andy Snyder, Goodman Media, John Barlow, Michael Hartman, Wayne Wolfe |
+| Producer | Barney Rosenzweig, Bernie Kukoff, Bob Weinstein, Clear Channel Entertainment, Eric Falkenstein, FGRW Investments, Harbor Entertainment, Harvey Weinstein, Jean Cheever, Jonathan Pollard, Karen Jason, Margaret Cotter, Meri Krassner, Miramax Films, Nancy Nagel Gibbs, Nina Essman, Stanley F. Buchthal |
 | advertising | Inc. Spotco |
 | associate company manager | Maria Mazza |
 | associate producer | Greg Schaffert |
@@ -768,6 +1270,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Chris Zaccardi, Megan Schneid |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Lois Griffing |
+| Stage Manager | Paul J Smith |
 | assistant stage manager | Chris Zaccardi |
 | production stage manager | Lois Griffing |
 | stage manager | Paul J Smith |
@@ -776,6 +1282,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Cary Potts |
+| Drums | Steve Bartosik |
+| Guitars | Chris Delis, Kenny Brescia |
+| Keyboard | Stephen Oremus |
+| Lead Trumpet | Joe Giorgianni |
+| Organ/Keyboard 2 | August Eriksmoen, Jason DeBord |
+| Percussion | Joe Mowatt |
+| Reeds | Andy Snitzer, Charles Pillow, Don McGeen, Lino Gomez |
+| Trombone | Mike Davis |
+| Trumpets | Brian Pareschi, Tino Gagliardi |
 | bass | Cary Potts |
 | drums | Steve Bartosik |
 | guitar | Chris Delis |
@@ -791,6 +1307,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Fred Wise, Janice Torre |
+| Additional Music | Aaron Schroeder, Arthur Crudup, Ben Weisman, Bernie Baum, Bernie Lowe, Bill Giant, Billy Strange, Carl Perkins, Charles Daniels, Dave Bartholomew, Dennis Linde, Don Robertson, Florence Kaye, Fred Spielman, Hugo Peretti, Jerry Leiber, Joy Byers, Kal Mann, Luigi Creatore, Mac Davis, Mae Boren Axton, Mike Stoller, Otis Blackwell, Pearl King, Tommy Durden, Vera Matson, W. Earl Brown, Wally Gold |
+| Assistant Dance Captain | Jenny Lynn Suckling |
+| Book | Joe DiPietro |
+| Dance Captain | Jennie Ford, Randy A Davis |
+| Inspired by and featuring the songs of | Elvis Presley |
+| Music Arrangements | Stephen Oremus |
+| Music Copying | Kaye Houston Music |
+| Musical Coordinator | Michael Keller |
+| Originally Produced for | The Goodspeed Opera House |
+| Photographer | Joan Marcus |
+| Rehearsal Pianist | Jason DeBord |
+| Set Design | David Rockwell |
+| Synthesizer Programmer | Andrew Barrett |
+| Technical Supervisor | Juniper Street Productions |
 | assistant dance captain | Jenny Lynn Suckling |
 | automated lighting programmer | Richard Tyndall |
 | bookwriter | Joe DiPietro |
@@ -835,15 +1366,10 @@ This synopsis is based on the current licensed version
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
-
-Flags: `non-new-york-venue`, `no-understudies`
 
 ## Sources
 

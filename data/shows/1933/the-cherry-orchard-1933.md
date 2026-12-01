@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-03-06"
-  closing: null
+  closing: "1933-04-01"
 counts:
   previews: null
   performances: 30
@@ -22,7 +22,7 @@ venues:
     - name: "New Amsterdam Theatre"
       city: "New York"
       start: "1933-03-06"
-      end: null
+      end: "1933-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Varya"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Vagrant; Postal Official"
+      performer: "Robert F Ross"
+      person_id: "94079"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,38 +157,39 @@ people:
       role: "director (staging)"
       name: "Eva Le Gallienne"
       person_id: "32623"
+    - department: "direction"
+      role: "Staging"
+      name: "Eva LeGallienne"
+      person_id: "32624"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
       person_id: "3554"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+  producers:
+    - role: "Producer"
+      name: "Eva LeGallienne"
+      person_id: "32624"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1997-11-02"
-  last_week: "1997-11-09"
-  weeks: 2
-  total_gross: 800000
-  total_attendance: 13000
-  total_performances: 12
-  average_ticket: 61.54
-  average_capacity_pct: 70.7
-  best_week: "1997-11-02"
-  best_week_gross: 400000
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1997-11-02"
-      gross: 400000
-      attendance: 6500
-      capacity_pct: 76.18
-      performances: 5
-    - week: "1997-11-09"
-      gross: 400000
-      attendance: 6500
-      capacity_pct: 65.3
-      performances: 7
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "The Cherry Orchard"
   url: "https://en.wikipedia.org/wiki/The_Cherry_Orchard"
@@ -191,12 +206,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -213,9 +229,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # The Cherry Orchard
@@ -233,12 +246,13 @@ The play revolves around an aristocratic Russian landowner who returns to her fa
 | --- | --- |
 | Opened | 1933-03-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-04-01 |
 | Performances | 30 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | New Amsterdam Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -248,6 +262,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Vagrant; Postal Official | Robert F Ross |
 | Anya | Josephine Hutchinson |
 | Dunyasha | Beatrice De Neergaard |
 | Epikhodov, Semen Panteleevich | Nelson Welch |
@@ -262,6 +277,7 @@ No pre-Broadway engagement recorded.
 | Stationmaster | Howard Da Silva |
 | Trofimov, Petr Sergeyevich | Harold Moulton |
 | Varya | Eva Le Gallienne |
+| Varya | Eva LeGallienne |
 | Yasha | Robert H Gordon |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -269,6 +285,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -278,17 +298,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Eva LeGallienne |
 | director (staging) | Eva Le Gallienne |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Eva LeGallienne |
 
 ## Stage Crew
 
@@ -300,24 +324,14 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Translation | Constance Garnett |
+| Writer | Anton Chekhov |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 2 |
-| First report | 1997-11-02 |
-| Last report | 1997-11-09 |
-| Total gross | $800,000 |
-| Paid attendance | 13,000 |
-| Reported performances | 12 |
-| Average ticket | $61.54 |
-| Average capacity | 70.7% |
-| Best week | 1997-11-02 · $400,000 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -339,19 +353,18 @@ At the end of August, Ranevskaya's party is held. Musicians play while the famil
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cherry Orchard](https://en.wikipedia.org/wiki/The_Cherry_Orchard) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

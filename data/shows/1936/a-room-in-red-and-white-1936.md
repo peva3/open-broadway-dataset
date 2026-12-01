@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-01-18"
-  closing: null
+  closing: "1936-02-01"
 counts:
   previews: null
   performances: 25
@@ -22,7 +22,7 @@ venues:
     - name: "46th Street Theatre"
       city: "New York"
       start: "1936-01-18"
-      end: null
+      end: "1936-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -100,12 +100,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Peter Mansky"
+      performer: "Alex Tenenholtz"
+      person_id: "2554"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Roy Hargrave"
+      person_id: "96546"
+    - department: "direction"
+      role: "Staging"
       name: "Roy Hargrave"
       person_id: "96546"
     - department: "design"
@@ -116,8 +127,22 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Elizabeth Hawes"
+      person_id: "29596"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
+      name: "George Kondolf"
+      person_id: "38976"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew: []
@@ -156,7 +181,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -186,12 +210,13 @@ sources:
 | --- | --- |
 | Opened | 1936-01-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-02-01 |
 | Performances | 25 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 46th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -208,6 +233,7 @@ No pre-Broadway engagement recorded.
 | Lawrence Crandall | Richard Kendrick |
 | Marion Mellon | Ivy Troutman |
 | Peter Mansky | Tenen Holtz |
+| Peter Mansky | Alex Tenenholtz |
 | Philip Crandall | Leslie Adams |
 | Robert Humphreys | Joshua Logan |
 | Stewart | William Sanders |
@@ -218,6 +244,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -226,12 +256,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Roy Hargrave |
 | director (staging) | Roy Hargrave |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Elizabeth Hawes |
+| Scenic Design | Jo Mielziner |
 | costume designer | Elizabeth Hawes |
 | scenic designer | Jo Mielziner |
 
@@ -239,6 +272,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman, George Kondolf |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -253,6 +287,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Laura Adair, Roy Hargrave, Thomas Hargrave |
 | playwright | Roy Hargrave |
 
 ## Box Office
@@ -273,7 +308,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

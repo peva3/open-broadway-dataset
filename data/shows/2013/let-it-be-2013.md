@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2013-07-16"
   opening: "2013-07-24"
   closing: "2013-09-01"
 counts:
-  previews: null
+  previews: 10
   performances: 46
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "2013-07-24"
       end: "2013-09-01"
@@ -29,11 +29,144 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Musician"
+      performer: "Graham Alexander"
+      person_id: "41762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roberto Angelelli"
+      person_id: "pbp-robertoangelelli"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jimmy Coburn"
+      person_id: "pbp-jimmycoburn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tony Coburn"
+      person_id: "pbp-tonycoburn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tyson Kelly"
+      person_id: "pbp-tysonkelly"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "John Brosnan"
+      person_id: "pbp-johnbrosnan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Ryan Coath"
+      person_id: "pbp-ryancoath"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "JT Curtis"
+      person_id: "pbp-jtcurtis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "James Fox"
+      person_id: "51524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Reuven Gershon"
+      person_id: "pbp-reuvengershon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Chris McBurney"
+      person_id: "pbp-chrismcburney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Luke Roberts"
+      person_id: "pbp-lukeroberts"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Ryan Alex Farmery"
+      person_id: "pbp-ryanalexfarmery"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "John Korba"
+      person_id: "57902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Daniel A Weiss"
+      person_id: "20854"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "John Maher"
+      person_id: "58047"
+    - department: "direction"
+      role: "Director"
+      name: "John Maher"
+      person_id: "58047"
+    - department: "direction"
+      role: "Production & Creative Director"
+      name: "Scott Christensen"
+      person_id: "98945"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tim McQuillen-Wright"
+      person_id: "pbp-timmcquillenwright"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gareth Owen"
+      person_id: "37598"
+    - department: "design"
+      role: "US Associate Sound Designer"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
   producers:
     - role: "producer"
       name: "BB Promotion"
@@ -50,7 +183,28 @@ people:
     - role: "producer (president emeritus, jujamcyn theaters)"
       name: "Rocco Landesman"
       person_id: "95226"
-  crew: []
+    - role: "Producer"
+      name: "Annerin Productions"
+      person_id: "5957"
+    - role: "Producer"
+      name: "Jeff Parry"
+      person_id: "pbp-jeffparry"
+    - role: "Producer"
+      name: "Yasuhiro Kawana"
+      person_id: "112247"
+    - role: "Producer"
+      name: "BB Promotion"
+      person_id: "8014"
+    - role: "Producer"
+      name: "Rubin Fogel"
+      person_id: "pbp-rubinfogel"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Bonnie L Becker"
+      person_id: "12426"
   orchestra: []
   replacements: []
 box_office:
@@ -117,15 +271,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -145,19 +295,20 @@ sources:
 
 # Let It Be
 
-*Original concert · opened 24 July 2013 at the St. James Theatre (Broadway), New York*
+*Original concert · opened 24 July 2013 at the St. James Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2013-07-24 |
-| Previewed from | — |
+| Previewed from | 2013-07-16 |
+| Previews | 10 |
 | Closed | 2013-09-01 |
 | Performances | 46 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -166,28 +317,66 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Musician | Daniel A Weiss |
+| Musician | Graham Alexander |
+| Musician | James Fox |
+| Musician | John Korba |
+| Musician | Chris McBurney |
+| Musician | John Brosnan |
+| Musician | JT Curtis |
+| Musician | Luke Roberts |
+| Musician | Reuven Gershon |
+| Musician | Ryan Alex Farmery |
+| Musician | Ryan Coath |
+| Unnamed role | Jimmy Coburn |
+| Unnamed role | Roberto Angelelli |
+| Unnamed role | Tony Coburn |
+| Unnamed role | Tyson Kelly |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Supervisor | John Maher |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | John Maher |
+| Production & Creative Director | Scott Christensen |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Lighting Design | Jason Lyons |
+| Scenic Design | Tim McQuillen-Wright |
+| Sound Design | Gareth Owen |
+| US Associate Sound Designer | Joanna Lynne Staub |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | AKA |
+| Associate General Manager | Danielle Saks, David Roth, Steve Dow |
+| Company Manager | Carol M. Oune |
+| General Press Representative | The Hartman Group |
+| Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto |
+| Producer | Annerin Productions, BB Promotion, Jeff Parry, Jujamcyn Theaters, Rubin Fogel, Yasuhiro Kawana |
 | general manager | Bespoke Theatricals |
 | producer | BB Promotion |
 | producer (executive vice president, jujamcyn theaters) | Paul Libin |
@@ -197,7 +386,9 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Bonnie L Becker |
 
 ## Orchestra
 
@@ -207,6 +398,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Jack Galloway |
+| General Management | Bespoke Theatricals |
+| Original Video Designs | Darren McCaulley, Mathieu St Arnaud |
+| Production Photographer | Chad Batka |
+| Technical Supervisor | Arthur P Siccardi, Patrick Sullivan |
+| UK General Management | Jamie Hendry Productions |
+| Video Design | Duncan McLean |
 | creator | Rain Productions |
 
 ## Box Office
@@ -240,17 +438,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 

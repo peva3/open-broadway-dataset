@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-02-09"
   opening: "1965-02-10"
   closing: "1965-02-13"
 counts:
-  previews: null
+  previews: 1
   performances: 5
   intermissions: 0
 runtime_minutes: null
@@ -65,12 +65,195 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jorge Salvador Brazo"
+      performer: "Mario Alcalde"
+      person_id: "73913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newscaster; Servant"
+      performer: "John Armstrong"
+      person_id: "56787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Woman"
+      performer: "Mary Bell"
+      person_id: "75590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aguila"
+      performer: "Leonardo Cimino"
+      person_id: "66476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Carlos"
+      performer: "William Cottrell"
+      person_id: "110431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Domingo Guzmano"
+      performer: "Finlay Currie"
+      person_id: "33767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mama"
+      performer: "Helen Craig"
+      person_id: "45099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Man; Servant"
+      performer: "Rene Enriquez"
+      person_id: "92152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Secretary; Sound Effects Man; Third Soldier"
+      performer: "John Garces"
+      person_id: "pbp-johngarces"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Soldier; Servant"
+      performer: "James Goodnow"
+      person_id: "pbp-jamesgoodnow"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maximiliano Orton"
+      performer: "Bruce Gordon"
+      person_id: "13173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Portero"
+      performer: "Louis Guss"
+      person_id: "69103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Studio Executive"
+      performer: "Mel Haynes"
+      person_id: "pbp-melhaynes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse; Waitress"
+      performer: "Betty Hellman"
+      person_id: "pbp-bettyhellman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Social Secretary"
+      performer: "Patricia Jenkins"
+      person_id: "87013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Garcia"
+      performer: "Bruce Kirby"
+      person_id: "13198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dona Elena Rivera"
+      performer: "Margery Maude"
+      person_id: "72782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain; First Soldier"
+      performer: "Gerald McGonagill"
+      person_id: "39911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man-With-Cap; Radio Actor; Servant"
+      performer: "Felice Orlandi"
+      person_id: "33578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "John Sarno"
+      person_id: "pbp-johnsarno"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant; Second Soldier"
+      performer: "Borah Silver"
+      person_id: "pbp-borahsilver"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cardinal Frazzini; Director"
+      performer: "Leon B Stevens"
+      person_id: "66168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paulita"
+      performer: "Jennifer West"
+      person_id: "pbp-jenniferwest"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dr. Domingo Guzmano"
+      performer: "Leonardo Cimino"
+      person_id: "66476"
+      covers: null
+      start: null
+      end: null
+    - character: "Paulita"
+      performer: "Patricia Jenkins"
+      person_id: "87013"
+      covers: null
+      start: null
+      end: null
+    - character: "Jorge Salvador Brazo"
+      performer: "Felice Orlandi"
+      person_id: "33578"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "direction"
+      role: "Director"
       name: "José Quintero"
       person_id: "60421"
     - department: "design"
@@ -81,6 +264,18 @@ people:
       role: "costume designer"
       name: "Donald Brooks"
       person_id: "24181"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Donald Brooks"
+      person_id: "24181"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
@@ -88,11 +283,20 @@ people:
     - role: "producer (in association with)"
       name: "Inc. Stevens Productions"
       person_id: "101736"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew:
     - role: "production stage manager"
       name: "Eugene Stuckmann"
       person_id: "32454"
     - role: "stage manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Production Stage Manager"
+      name: "Eugene Stuckmann"
+      person_id: "32454"
+    - role: "Stage Manager"
       name: "Warren Crane"
       person_id: "109491"
   orchestra: []
@@ -126,12 +330,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -157,7 +358,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1965-02-10 |
-| Previewed from | — |
+| Previewed from | 1965-02-09 |
+| Previews | 1 |
 | Closed | 1965-02-13 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -173,17 +375,48 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Aguila | Leonardo Cimino |
+| Announcer; Carlos | William Cottrell |
+| Captain; First Soldier | Gerald McGonagill |
+| Cardinal Frazzini; Director | Leon B Stevens |
+| Dona Elena Rivera | Margery Maude |
+| Dr. Domingo Guzmano | Finlay Currie |
+| Fourth Soldier; Servant | James Goodnow |
+| Garcia | Bruce Kirby |
+| Jorge Salvador Brazo | Mario Alcalde |
+| Lieutenant; Second Soldier | Borah Silver |
+| Male Secretary; Sound Effects Man; Third Soldier | John Garces |
+| Mama | Helen Craig |
+| Man-With-Cap; Radio Actor; Servant | Felice Orlandi |
+| Maximiliano Orton | Bruce Gordon |
+| Newscaster; Servant | John Armstrong |
+| Nurse; Waitress | Betty Hellman |
+| Old Man; Servant | Rene Enriquez |
+| Old Woman | Mary Bell |
+| Paulita | Jennifer West |
 | Performer | William Cottrell |
 | Performer | Felice Orlandi |
 | Performer | "ii" Jennifer West |
 | Performer | Leon B Stevens |
 | Performer | Margery Maude |
+| Portero | Louis Guss |
+| Servant | John Sarno |
+| Social Secretary | Patricia Jenkins |
+| Studio Executive | Mel Haynes |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Domingo Guzmano | Leonardo Cimino | Understudy/Swing |
+| Jorge Salvador Brazo | Felice Orlandi | Understudy/Swing |
+| Paulita | Patricia Jenkins | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -193,12 +426,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Quintero |
 | director | José Quintero |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Donald Brooks |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Donald Brooks |
 | lighting designer | David Hays |
 
@@ -206,6 +443,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | Gilbert Miller |
 | producer | Gilbert Miller |
 | producer (in association with) | Inc. Stevens Productions |
 
@@ -213,6 +452,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Eugene Stuckmann |
+| Stage Manager | Warren Crane |
 | production stage manager | Eugene Stuckmann |
 | stage manager | Warren Crane |
 
@@ -224,6 +465,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Stevens Productions, Inc. |
+| Writer | Jerome Lawrence, Robert E Lee |
 | playwright | Jerome Lawrence |
 
 ## Box Office
@@ -244,8 +487,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -253,7 +494,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

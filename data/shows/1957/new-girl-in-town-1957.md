@@ -310,6 +310,174 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Evelyn Ward"
+      person_id: "33029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Masher"
+      performer: "John Aristides"
+      person_id: "56786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry; Singer"
+      performer: "Edgar Daniels"
+      person_id: "26890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Flo"
+      performer: "Drusilla Davis"
+      person_id: "25853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Moll"
+      performer: "Pat Ferrier"
+      person_id: "86791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter; Singer"
+      performer: "Herbert Fields"
+      person_id: "46593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Krimp; Singer"
+      performer: "John Ford"
+      person_id: "90518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Smith"
+      performer: "Stokey Gray"
+      person_id: "101782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Politician; Seaman; Singer"
+      performer: "HF Green"
+      person_id: "42789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Hammacher; Singer"
+      performer: "Jean Handzlik"
+      person_id: "53581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Harvey Evans"
+      person_id: "44563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Violet"
+      performer: "Deedy Irwin"
+      person_id: "22782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnson; Singer"
+      performer: "Jeff Killion"
+      person_id: "54189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pearl; Singer"
+      performer: "Mara Landi"
+      person_id: "71956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dowling; Singer"
+      performer: "Ripple Lewis"
+      person_id: "93430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Katie"
+      performer: "Mara Lynn"
+      person_id: "71958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Svenson"
+      performer: "Ray Mason"
+      person_id: "91576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender; Ivy; Singer"
+      performer: "Rita Noble"
+      person_id: "93516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose; Singer"
+      performer: "Ginny Perlowin"
+      person_id: "40636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Pete"
+      performer: "Eddie Phillips"
+      person_id: "26799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Waiter"
+      performer: "Louis Polacek"
+      person_id: "69226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alderman; Singer"
+      performer: "Michael Quinn"
+      person_id: "pbp-michaelquinn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Smith; Singer"
+      performer: "Dorothy Stinnette"
+      person_id: "25416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Dowling; Singer"
+      performer: "Ann Williams"
+      person_id: "5465"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -322,11 +490,41 @@ people:
       role: "composer"
       name: "Bob Merrill"
       person_id: "12091"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Bob Fosse"
+      person_id: "11992"
     - department: "design"
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
-  producers: []
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
+  producers:
+    - role: "Producer"
+      name: "Frederick Brisson"
+      person_id: "36879"
+    - role: "Producer"
+      name: "Robert E Griffith"
+      person_id: "94023"
   crew:
     - role: "stage manager"
       name: "Dennis Murray"
@@ -337,8 +535,37 @@ people:
     - role: "assistant stage manager"
       name: "John Ford"
       person_id: "57468"
+    - role: "Production Stage Manager"
+      name: "Fred Hebert"
+      person_id: "36442"
+    - role: "Stage Manager"
+      name: "Dennis Murray"
+      person_id: "23058"
+    - role: "Assistant Stage Manager"
+      name: "John Ford"
+      person_id: "90518"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Joan Holloway"
+      person_id: "55930"
+      character: "Anna"
+    - role: "Replacement Performer"
+      name: "Mary Burr"
+      person_id: "75637"
+      character: "Dancer; Katie"
+    - role: "Replacement Performer"
+      name: "Jean Handzlik"
+      person_id: "53581"
+      character: "Lily"
+    - role: "Replacement Performer"
+      name: "Claiborne Cary"
+      person_id: "18310"
+      character: "Little Girl"
+    - role: "Replacement Performer"
+      name: "Janie Janvier"
+      person_id: "53015"
+      character: "Singer; Violet"
 box_office:
   source: null
   first_week: null
@@ -414,7 +641,7 @@ awards:
     result: "nominated"
     recipient: "Bob Fosse"
     recipient_type: "person"
-    person_id: null
+    person_id: "11992"
     productions:
       - "New Girl in Town"
     production_ids:
@@ -484,6 +711,7 @@ New Girl in Town is a 1957 musical with a book by George Abbott and music and ly
 | --- | --- |
 | Opened | 1957-05-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-05-24 |
 | Performances | 431 |
 | Intermissions | 1 |
@@ -499,8 +727,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alderman; Singer | Michael Quinn |
 | Anna | Gwen Verdon |
 | Bartender | Mark Dawson |
+| Bartender; Ivy; Singer | Rita Noble |
 | Chris | Cameron Prud'homme |
 | Dancer | Claiborne Cary |
 | Dancer | Dale Moreda |
@@ -508,6 +738,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Drusilla Davis |
 | Dancer | Ethel Martin |
 | Dancer | Alton Ruff |
+| Dancer | Harvey Evans |
 | Dancer | Harvey Hohnecker |
 | Dancer | Harvey Jung |
 | Dancer | Joan Petlack |
@@ -515,20 +746,36 @@ No pre-Broadway engagement recorded.
 | Dancer | Marie Kolin |
 | Dancer | Pat Ferrier |
 | Dancer | Robert Bakanic |
+| Dancer; Flo | Drusilla Davis |
+| Dancer; Katie | Mara Lynn |
+| Dancer; Masher | John Aristides |
+| Dancer; Moll | Pat Ferrier |
+| Dancer; Pete | Eddie Phillips |
 | Dowling | Ripple Lewis |
+| Dowling; Singer | Ripple Lewis |
 | Henry | Edgar Daniels |
+| Henry; Singer | Edgar Daniels |
 | Ivy | Rita Noble |
+| Johnson; Singer | Jeff Killion |
 | Katie | Mara Lynn |
 | Krimp | John Ford |
+| Krimp; Singer | John Ford |
 | Lily | Lulu Bates |
 | Marthy | Thelma Ritter |
 | Masher | John Aristides |
 | Mat | George D Wallace |
+| Mrs. Dowling; Singer | Ann Williams |
+| Mrs. Hammacher; Singer | Jean Handzlik |
 | Mrs. Smith | Dorothy Stinnette |
+| Mrs. Smith; Singer | Dorothy Stinnette |
 | Oscar | Del Anderson |
+| Pearl; Singer | Mara Landi |
 | Pete | Eddie Phillips |
+| Politician; Seaman; Singer | HF Green |
 | Reporter | Herb Fields |
+| Reporter; Singer | Herbert Fields |
 | Rose | Ginny Perlowin |
+| Rose; Singer | Ginny Perlowin |
 | Seaman | H F Green |
 | Singer | Stokey Gray |
 | Singer | Deedy Irwin |
@@ -538,7 +785,12 @@ No pre-Broadway engagement recorded.
 | Singer | Louis Polacek |
 | Singer | Mara Landi |
 | Singer | "ii" Michael Quinn |
+| Singer; Smith | Stokey Gray |
+| Singer; Svenson | Ray Mason |
+| Singer; Violet | Deedy Irwin |
+| Singer; Waiter | Louis Polacek |
 | Svenson | Ray Mason |
+| Unnamed role | Evelyn Ward |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -546,33 +798,55 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna | Joan Holloway | Replacement Performer |
+| Dancer; Katie | Mary Burr | Replacement Performer |
+| Lily | Jean Handzlik | Replacement Performer |
+| Little Girl | Claiborne Cary | Replacement Performer |
+| Singer; Violet | Janie Janvier | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Philip J Lang, Robert Russell Bennett |
+| Musical Director | Harold Hastings |
 | composer | Bob Merrill |
 | lyricist | Bob Merrill |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Bob Fosse |
+| Director | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Hair Design | Ronald Demann |
 | hair designer | Ronald De Mann |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Carl Fisher |
+| Press Representative | Helen Richards, Reuben Rabinovitch |
+| Producer | Frederick Brisson, Robert E Griffith |
 | press representative | Helen Richards |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Ford |
+| Production Stage Manager | Fred Hebert |
+| Stage Manager | Dennis Murray |
 | assistant stage manager | John Ford |
 | production stage manager | Fred Hebert |
 | stage manager | Dennis Murray |
@@ -585,6 +859,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play "Anna Christie" by | Eugene O'Neill |
+| Book | George Abbott |
+| Dance Arrangements | Roger Adams |
+| Lyrics | Bob Merrill |
+| Music | Bob Merrill |
+| Production Design | Rouben Ter Arutunian |
 | production | Rouben Ter Arutunian |
 | source material (based on play) | Eugene O'Neill |
 

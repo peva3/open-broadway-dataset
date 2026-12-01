@@ -72,6 +72,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Eugene Marchbanks"
+      performer: "Robert Harris"
+      person_id: "pbp-robertharris"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,12 +87,27 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Thompson"
       person_id: "112104"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
+    - department: "design"
+      role: "Costume Design"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
   producers:
     - role: "producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
+    - role: "Producer"
       name: "Katharine Cornell"
       person_id: "62156"
   crew:
@@ -95,6 +117,12 @@ people:
     - role: "stage manager"
       name: "James Neilson"
       person_id: "51964"
+    - role: "Stage Manager"
+      name: "James Neilson"
+      person_id: "51964"
+    - role: "Assistant Stage Manager"
+      name: "Frank Davis"
+      person_id: "35359"
   orchestra: []
   replacements: []
 box_office:
@@ -166,6 +194,7 @@ Shaw attempted but failed to have a London production of the play put on in the 
 | --- | --- |
 | Opened | 1937-03-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-05-08 |
 | Performances | 50 |
 | Intermissions | 0 |
@@ -183,6 +212,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Candida | Katharine Cornell |
 | Eugene Marchbanks | "ii" Robert Harris |
+| Eugene Marchbanks | Robert Harris |
 | Miss Proserpine Garnett | Mildred Natwick |
 | Mr. Burgess | A P Kaye |
 | The Reverend Alexander Mill | Morgan Farley |
@@ -194,6 +224,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,24 +236,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Woodman Thompson |
+| Scenic Design | Woodman Thompson |
 | scenic designer | Thompson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Katharine Cornell |
 | producer | Katharine Cornell |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Frank Davis |
+| Stage Manager | James Neilson |
 | assistant stage manager | Frank Davis |
 | stage manager | James Neilson |
 
@@ -229,7 +269,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| General Representative | Gertrude Macy |
+| Writer | George Bernard Shaw |
 
 ## Box Office
 

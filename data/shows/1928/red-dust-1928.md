@@ -87,8 +87,15 @@ people:
       role: "director (staging)"
       name: "Ira Hards"
       person_id: "48355"
+    - department: "direction"
+      role: "Staging"
+      name: "Ira Hards"
+      person_id: "48355"
   producers:
     - role: "producer"
+      name: "Hugo W Romberg"
+      person_id: "47783"
+    - role: "Producer"
       name: "Hugo W Romberg"
       person_id: "47783"
   crew: []
@@ -157,6 +164,7 @@ sources:
 | --- | --- |
 | Opened | 1928-01-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -186,6 +194,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -194,6 +206,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ira Hards |
 | director (staging) | Ira Hards |
 
 ## Design
@@ -204,6 +217,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Hugo W Romberg |
 | producer | Hugo W Romberg |
 
 ## Stage Crew
@@ -218,6 +232,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Wilson Collison |
 | playwright | Wilson Collison |
 
 ## Box Office

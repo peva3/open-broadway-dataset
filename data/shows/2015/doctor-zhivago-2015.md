@@ -14,12 +14,12 @@ dates:
   closing: "2015-05-10"
 counts:
   previews: null
-  performances: 0
+  performances: 23
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "2015-04-21"
       end: "2015-05-10"
@@ -254,7 +254,227 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Yurii Zhivago"
+      performer: "Tam Mutu"
+      person_id: "102970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pasha Antipov/Stelnikov"
+      performer: "Paul Alexander Nolan"
+      person_id: "87418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexander Gromeko"
+      performer: "Jamie Jackson"
+      person_id: "52348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Gromeko"
+      performer: "Jacqueline Antaramian"
+      person_id: "50925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Yurii; Sasha"
+      performer: "Jonah Halperin"
+      person_id: "59082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lara; Katarina"
+      performer: "Sophia Gennusa"
+      person_id: "100597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stepka; Fetisova; Ensemble"
+      performer: "Wendi Bergamini"
+      person_id: "109679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kubarikha; Ensemble"
+      performer: "Melody Butiu"
+      person_id: "78129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liberius; Ensemble"
+      performer: "Josh Canfield"
+      person_id: "60293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olya; Ensemble"
+      performer: "Briana Carlson Goodman"
+      person_id: "12976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nikolai Nikolayovich; Ensemble"
+      performer: "Julian Cihi"
+      person_id: "61059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quartermaster; Ensemble"
+      performer: "Bradley Dean"
+      person_id: "12611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Markel; Ensemble"
+      performer: "Michael Brian Dunn"
+      person_id: "78491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary of Tribunal; Ensemble"
+      performer: "Drew Wildman Foster"
+      person_id: "pbp-drewwildmanfoster"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yanko; Ensemble"
+      performer: "Robert Hager"
+      person_id: "94197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ericka Hunter Yang"
+      person_id: "pbp-erickahunteryang"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gints; Ensemble"
+      performer: "David McDonald"
+      person_id: "22051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mischa; Shulygin; Ensemble"
+      performer: "Joseph Medeiros"
+      person_id: "59844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Guishar; Ensemble"
+      performer: "Pilar Millhollen"
+      person_id: "90214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priest; Kornakov; Ensemble"
+      performer: "Gary Milner"
+      person_id: "37744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ilya; Ensemble"
+      performer: "Spencer Moses"
+      person_id: "100686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yelenka; Ensemble"
+      performer: "Jesse Wildman Foster"
+      person_id: "55138"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Young Yurii; Young Sasha; Young Tonia; Young Lara; Young Katarina"
+      performer: "Ashley Brooke"
+      person_id: "7470"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kira Guloien"
+      person_id: "63907"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Denis Lambert"
+      person_id: "22943"
+      covers: null
+      start: null
+      end: null
+    - character: "Yurii Zhivago"
+      performer: "Bradley Dean"
+      person_id: "12611"
+      covers: null
+      start: null
+      end: null
+    - character: "Lara Guishar; Tonia Gromeko"
+      performer: "Heather Botts"
+      person_id: "44848"
+      covers: null
+      start: null
+      end: null
+    - character: "Lara Guishar; Tonia Gromeko"
+      performer: "Briana Carlson Goodman"
+      person_id: "12976"
+      covers: null
+      start: null
+      end: null
+    - character: "Victor Komarovsky"
+      performer: "David McDonald"
+      person_id: "22051"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexander Gromeko"
+      performer: "Gary Milner"
+      person_id: "37744"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Gromeko"
+      performer: "Wendi Bergamini"
+      person_id: "109679"
+      covers: null
+      start: null
+      end: null
+    - character: "Pasha Antipov/Strelnikov"
+      performer: "Josh Canfield"
+      person_id: "60293"
+      covers: null
+      start: null
+      end: null
+    - character: "Pasha Antipov/Stelnikov"
+      performer: "Drew Wildman Foster"
+      person_id: "pbp-drewwildmanfoster"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -270,6 +490,26 @@ people:
       role: "associate conductor"
       name: "Matt Gallagher"
       person_id: "76580"
+    - department: "music"
+      role: "Music Director"
+      name: "Ron Melrose"
+      person_id: "95652"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Ron Melrose"
+      person_id: "95652"
+    - department: "music"
+      role: "Conductor"
+      name: "Rick Fox"
+      person_id: "93321"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matt Gallagher"
+      person_id: "76580"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Danny Troob"
+      person_id: "21214"
     - department: "direction"
       role: "director"
       name: "Des McAnuff"
@@ -278,6 +518,30 @@ people:
       role: "choreographer"
       name: "Kelly Devine"
       person_id: "63080"
+    - department: "direction"
+      role: "Director"
+      name: "Des McAnuff"
+      person_id: "23162"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Kelly Devine"
+      person_id: "63080"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Matthew Steffens"
+      person_id: "76779"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Hannah Ryan"
+      person_id: "pbp-hannahryan"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Steve Rankin"
+      person_id: "101574"
+    - department: "direction"
+      role: "Associate Fight Director"
+      name: "Shad Ramsey"
+      person_id: "99452"
     - department: "design"
       role: "lighting design"
       name: "Howell Binkley"
@@ -298,6 +562,98 @@ people:
       role: "sound design"
       name: "Steve Canyon Kennedy"
       person_id: "101493"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Scott Mitchell"
+      person_id: "79155"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Projection & Video Design"
+      name: "Sean Nieuwenhuis"
+      person_id: "99160"
+    - department: "design"
+      role: "Sound Design"
+      name: "SCK Sound Design"
+      person_id: "97722"
+    - department: "design"
+      role: "Co-Sound Designer"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Co-Sound Designer"
+      name: "Andrew Keister"
+      person_id: "4733"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Brett J Banakis"
+      person_id: "12777"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Video Designer"
+      name: "Christian DeAngelis"
+      person_id: "17814"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Liz Printz"
+      person_id: "pbp-lizprintz"
+    - department: "design"
+      role: "Associate Makeup Designer"
+      name: "Brandalyn Fulton"
+      person_id: "pbp-brandalynfulton"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Robert Sweetnam"
+      person_id: "pbp-robertsweetnam"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jason Ardizzone-West"
+      person_id: "pbp-jasonardizzonewest"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amanda Seymour"
+      person_id: "pbp-amandaseymour"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Angela Kahler"
+      person_id: "pbp-angelakahler"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Joe Doran"
+      person_id: "pbp-joedoran"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Assistant Special Effects Designer"
+      name: "Lillis Meeh"
+      person_id: "pbp-lillismeeh"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Stephanie Celustka"
+      person_id: "101123"
   producers:
     - role: "producer"
       name: "Anita Waxman"
@@ -308,7 +664,157 @@ people:
     - role: "producer (in association with)"
       name: "Robert Weiner"
       person_id: "94979"
-  crew: []
+    - role: "Producer"
+      name: "Anita Waxman"
+      person_id: "5162"
+    - role: "Producer"
+      name: "Tom Dokton"
+      person_id: "pbp-tomdokton"
+    - role: "Producer"
+      name: "Latitude Link"
+      person_id: "pbp-latitudelink"
+    - role: "Producer"
+      name: "Ted Hartley/RKO Stage"
+      person_id: "pbp-tedhartleyrkostage"
+    - role: "Producer"
+      name: "Chunsoo Shin"
+      person_id: "18242"
+    - role: "Producer"
+      name: "Margo &amp; Roger Coleman"
+      person_id: "pbp-margoamprogercoleman"
+    - role: "Producer"
+      name: "Corcoran Productions"
+      person_id: "pbp-corcoranproductions"
+    - role: "Producer"
+      name: "J. Todd Harris"
+      person_id: "pbp-jtoddharris"
+    - role: "Producer"
+      name: "The Pelican Group"
+      person_id: "pbp-thepelicangroup"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "Wasserman Shaw"
+      person_id: "pbp-wassermanshaw"
+    - role: "Producer"
+      name: "Ahmos Hassan"
+      person_id: "pbp-ahmoshassan"
+    - role: "Producer"
+      name: "Conrad Prebys &amp; Debbie Turner"
+      person_id: "pbp-conradprebysampdebbieturner"
+    - role: "Producer"
+      name: "Adam Silberman"
+      person_id: "827"
+    - role: "Producer"
+      name: "The Goldiner Group/Caroline Lieberman"
+      person_id: "pbp-thegoldinergroupcarolinelieberman"
+    - role: "Producer"
+      name: "Parrothead Productions"
+      person_id: "pbp-parrotheadproductions"
+    - role: "Producer"
+      name: "Bruce D. Long"
+      person_id: "pbp-brucedlong"
+    - role: "Producer"
+      name: "LaJolla Playhouse"
+      person_id: "64469"
+    - role: "Co-Producer"
+      name: "Stage Entertainment"
+      person_id: "pbp-stageentertainment"
+    - role: "Co-Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Co-Producer"
+      name: "Grove Entertainment"
+      person_id: "pbp-groveentertainment"
+    - role: "Co-Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Co-Producer"
+      name: "Tom McInerney"
+      person_id: "pbp-tommcinerney"
+    - role: "Co-Producer"
+      name: "Joan &amp; Irwin Jacobs"
+      person_id: "pbp-joanampirwinjacobs"
+    - role: "Co-Producer"
+      name: "Susan Polis Schutz"
+      person_id: "pbp-susanpolisschutz"
+    - role: "Co-Producer"
+      name: "Tilted Windmills"
+      person_id: "pbp-tiltedwindmills"
+    - role: "Co-Producer"
+      name: "The Stanford Group"
+      person_id: "pbp-thestanfordgroup"
+    - role: "Co-Producer"
+      name: "Jim &amp; Judy Harpel"
+      person_id: "pbp-jimampjudyharpel"
+    - role: "Co-Producer"
+      name: "John &amp; Bonnie Hegeman"
+      person_id: "pbp-johnampbonniehegeman"
+    - role: "Co-Producer"
+      name: "Itai Shoffman &amp; Sar Inbar"
+      person_id: "pbp-itaishoffmanampsarinbar"
+    - role: "Co-Producer"
+      name: "Dark Style Agency"
+      person_id: "pbp-darkstyleagency"
+    - role: "Co-Producer"
+      name: "Kelvingrove Ventures"
+      person_id: "pbp-kelvingroveventures"
+    - role: "Co-Producer"
+      name: "Stephanie Torreno/Eugenie &amp; Keith Goggin"
+      person_id: "pbp-stephanietorrenoeugenieampkeithgoggin"
+    - role: "Co-Producer"
+      name: "Rao Makineni/Jessica Green"
+      person_id: "pbp-raomakinenijessicagreen"
+    - role: "Co-Producer"
+      name: "David T. Loudermilk/Cheryl Lachowicz"
+      person_id: "pbp-davidtloudermilkcheryllachowicz"
+    - role: "Co-Producer"
+      name: "Robert &amp; Debra Gottlieb/Sharon Azrieli"
+      person_id: "pbp-robertampdebragottliebsharonazrieli"
+    - role: "Co-Producer"
+      name: "Halloran Entertainment/Lyubov' Productions"
+      person_id: "pbp-halloranentertainmentlyubovproductions"
+    - role: "Co-Producer"
+      name: "Lois Weiner &amp; Dr. Robert Weiner/Carl Pate"
+      person_id: "pbp-loisweinerampdrrobertweinercarlpate"
+    - role: "Co-Producer"
+      name: "The Revolution Group/Samajaca Productions"
+      person_id: "pbp-therevolutiongroupsamajacaproductions"
+    - role: "Co-Producer"
+      name: "Denise Rich"
+      person_id: "pbp-deniserich"
+    - role: "Co-Producer"
+      name: "John Frost"
+      person_id: "pbp-johnfrost"
+    - role: "Executive Producer"
+      name: "Junkyard+Dog+Productions"
+      person_id: "61547"
+    - role: "Producer"
+      name: "Carl-Henric, Louise &amp; Johan Svanberg"
+      person_id: "pbp-carlhenriclouiseampjohansvanberg"
+    - role: "Producer"
+      name: "Federman Ryan/Samajaca Productions"
+      person_id: "pbp-federmanryansamajacaproductions"
+    - role: "Producer"
+      name: "Andy Tavel/Shelley-Quagline"
+      person_id: "pbp-andytavelshelleyquagline"
+  crew:
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
+      name: "Kelly A Martindale"
+      person_id: "63068"
+    - role: "Stage Manager"
+      name: "Gary Mickelson"
+      person_id: "37743"
+    - role: "Assistant Stage Manager"
+      name: "Bethany Russell"
+      person_id: "10363"
+    - role: "Assistant Stage Manager"
+      name: "Matthew Aaron Stern"
+      person_id: "76652"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -317,6 +823,94 @@ people:
     - instrument: "producer (president, the shubert organization)"
       performer: "Robert E Wankel"
       person_id: "94036"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Matt Gallagher"
+      person_id: "76580"
+      chair: null
+    - instrument: "Flute/Piccolo/Alto Flute"
+      performer: "Brian Miller"
+      person_id: "12914"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Alexandra Knoll"
+      person_id: "2754"
+      chair: null
+    - instrument: "Bb Clarinet/Eb Clarinet/Clarinet in A/Bass Clarinet"
+      performer: "Liam Burke"
+      person_id: "67104"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Michael Atkinson"
+      person_id: "pbp-michaelatkinson"
+      chair: null
+    - instrument: "Trumpet/Flugelhorn/Piccolo Trumpet"
+      performer: "Matt Gasiorowski"
+      person_id: "pbp-mattgasiorowski"
+      chair: null
+    - instrument: "Trombone/Bass Trombone"
+      performer: "Nathan Mayland"
+      person_id: "pbp-nathanmayland"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bill Hayes"
+      person_id: "11148"
+      chair: null
+    - instrument: "Percussion/Drums"
+      performer: "Ron Tierno"
+      person_id: "95700"
+      chair: null
+    - instrument: "Harp"
+      performer: "Stacey Shames"
+      person_id: "100748"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Logan Medland"
+      person_id: "pbp-loganmedland"
+      chair: null
+    - instrument: "Violin (Concert Master)"
+      performer: "Bryan Hernandez-Luch"
+      person_id: "pbp-bryanhernandezluch"
+      chair: null
+    - instrument: "Violin"
+      performer: "Héctor O. Falcón"
+      person_id: "pbp-hectorofalcon"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rachel Handman Robison"
+      person_id: "pbp-rachelhandmanrobison"
+      chair: null
+    - instrument: "Violin"
+      performer: "Thomas Kim Carney"
+      person_id: "pbp-thomaskimcarney"
+      chair: null
+    - instrument: "Cello"
+      performer: "Deborah Assael Migliore"
+      person_id: "22663"
+      chair: null
+    - instrument: "Cello"
+      performer: "Anja Wood"
+      person_id: "5173"
+      chair: null
+    - instrument: "Bass"
+      performer: "Raymond Kilday"
+      person_id: "91742"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Taylor Williams"
+      person_id: "103146"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Tim Crook"
+      person_id: "pbp-timcrook"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Jeremy King"
+      person_id: "pbp-jeremyking"
       chair: null
   replacements: []
 box_office:
@@ -382,11 +976,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -410,7 +1002,7 @@ sources:
 
 # Doctor Zhivago
 
-*Original musical · opened 21 April 2015 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 21 April 2015 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -422,11 +1014,12 @@ Doctor Zhivago – A New Musical is a musical composed by Lucy Simon, lyrics by 
 | --- | --- |
 | Opened | 2015-04-21 |
 | Previewed from | 2015-03-27 |
+| Previews | unknown |
 | Closed | 2015-05-10 |
-| Performances | unknown |
+| Performances | 23 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -438,7 +1031,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alex | Jamie Jackson |
+| Alexander Gromeko | Jamie Jackson |
 | Anna | Jacqueline Antaramian |
+| Anna Gromeko | Jacqueline Antaramian |
 | Doctor Yurii Zhivago | Tam Mutu |
 | Ensemble | Spencer Moses |
 | Ensemble | Wendi Bergamini |
@@ -460,26 +1055,67 @@ No pre-Broadway engagement recorded.
 | Ensemble | Michael Brian Dunn |
 | Ensemble | Pilar Millhollen |
 | Ensemble | Robert Hager |
+| Ensemble | Ericka Hunter Yang |
+| Gints; Ensemble | David McDonald |
+| Ilya; Ensemble | Spencer Moses |
+| Kubarikha; Ensemble | Melody Butiu |
 | Lara Guishar | Kelli Barrett |
 | Liberius | Josh Canfield |
+| Liberius; Ensemble | Josh Canfield |
+| Markel; Ensemble | Michael Brian Dunn |
+| Mischa; Shulygin; Ensemble | Joseph Medeiros |
+| Mrs. Guishar; Ensemble | Pilar Millhollen |
+| Nikolai Nikolayovich; Ensemble | Julian Cihi |
+| Olya; Ensemble | Briana Carlson Goodman |
 | Pasha Antipov | Paul Nolan |
+| Pasha Antipov/Stelnikov | Paul Alexander Nolan |
+| Priest; Kornakov; Ensemble | Gary Milner |
+| Quartermaster; Ensemble | Bradley Dean |
+| Secretary of Tribunal; Ensemble | Drew Wildman Foster |
+| Stepka; Fetisova; Ensemble | Wendi Bergamini |
 | Tonia Gromeko | Lora Lee Gayer |
 | Viktor Komarovsky | Tom Hewitt |
+| Yanko; Ensemble | Robert Hager |
+| Yelenka; Ensemble | Jesse Wildman Foster |
 | Young Katarina | Sophia Gennusa |
+| Young Lara; Katarina | Sophia Gennusa |
 | Young Tonia | Ava Riley Miles |
 | Young Yurii | Jonah Halperin |
 | Young Yurii | Ashley Brooke |
+| Young Yurii; Sasha | Jonah Halperin |
+| Yurii Zhivago | Tam Mutu |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alexander Gromeko | Gary Milner | Understudy/Swing |
+| Anna Gromeko | Wendi Bergamini | Understudy/Swing |
+| Lara Guishar; Tonia Gromeko | Briana Carlson Goodman | Understudy/Swing |
+| Lara Guishar; Tonia Gromeko | Heather Botts | Understudy/Swing |
+| Pasha Antipov/Stelnikov | Drew Wildman Foster | Understudy/Swing |
+| Pasha Antipov/Strelnikov | Josh Canfield | Understudy/Swing |
+| Swing | Denis Lambert | Understudy/Swing |
+| Swing | Kira Guloien | Understudy/Swing |
+| Victor Komarovsky | David McDonald | Understudy/Swing |
+| Young Yurii; Young Sasha; Young Tonia; Young Lara; Young Katarina | Ashley Brooke | Understudy/Swing |
+| Yurii Zhivago | Bradley Dean | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Matt Gallagher |
+| Conductor | Rick Fox |
+| Music Director | Ron Melrose |
+| Music Supervisor | Ron Melrose |
+| Orchestrations | Danny Troob |
 | associate conductor | Matt Gallagher |
 | composer | Lucy Simon |
 | orchestrations | Danny Troob |
@@ -488,6 +1124,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Hannah Ryan |
+| Associate Choreographer | Matthew Steffens |
+| Associate Fight Director | Shad Ramsey |
+| Choreographer | Kelly Devine |
+| Director | Des McAnuff |
+| Fight Director | Steve Rankin |
 | choreographer | Kelly Devine |
 | director | Des McAnuff |
 
@@ -495,6 +1137,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Amanda Seymour, Angela Kahler |
+| Assistant Lighting Designer | Amanda Zieve, Joe Doran |
+| Assistant Scenic Designer | Jason Ardizzone-West, Robert Sweetnam |
+| Assistant Sound Designer | Stephanie Celustka |
+| Assistant Special Effects Designer | Lillis Meeh |
+| Associate Costume Designer | China Lee |
+| Associate Hair Designer | Liz Printz |
+| Associate Lighting Designer | Ryan O'Gara |
+| Associate Makeup Designer | Brandalyn Fulton |
+| Associate Scenic Designer | Brett J Banakis |
+| Associate Video Designer | Christian DeAngelis |
+| Co-Sound Designer | Andrew Keister, Walter Trarbach |
+| Costume Design | Paul Tazewell |
+| Hair & Wig Design | Charles G LaPointe |
+| Lighting Design | Howell Binkley |
+| Make-Up Design | Joe Dulude II |
+| Projection & Video Design | Sean Nieuwenhuis |
+| Scenic Design | Michael Scott Mitchell |
+| Sound Design | SCK Sound Design |
 | costume design | Paul Tazewell |
 | lighting design | Howell Binkley |
 | projection design | Sean Nieuwenhuis |
@@ -505,6 +1166,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Deirdre Murphy |
+| Casting | The TRC Company |
+| Co-Producer | Broadway+Across+America, Dark Style Agency, David T. Loudermilk/Cheryl Lachowicz, Denise Rich, Grove Entertainment, Halloran Entertainment/Lyubov' Productions, Itai Shoffman &amp; Sar Inbar, Jim &amp; Judy Harpel, Joan &amp; Irwin Jacobs, John &amp; Bonnie Hegeman, John Frost, Kelvingrove Ventures, Lois Weiner &amp; Dr. Robert Weiner/Carl Pate, Rao Makineni/Jessica Green, Robert &amp; Debra Gottlieb/Sharon Azrieli, Stage Entertainment, Stephanie Torreno/Eugenie &amp; Keith Goggin, Susan Polis Schutz, The Revolution Group/Samajaca Productions, The Shubert Organization, The Stanford Group, Tilted Windmills, Tom McInerney |
+| Company Manager | Barbara Crompton |
+| Digital Advertising & Marketing | 87AM |
+| Executive Producer | Junkyard+Dog+Productions |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Colgan McNeil, Matt Polk, Wayne Wolfe |
+| Producer | Adam Silberman, Ahmos Hassan, Andy Tavel/Shelley-Quagline, Anita Waxman, Bruce D. Long, Carl-Henric, Louise &amp; Johan Svanberg, Chase Mishkin, Chunsoo Shin, Conrad Prebys &amp; Debbie Turner, Corcoran Productions, Federman Ryan/Samajaca Productions, J. Todd Harris, LaJolla Playhouse, Latitude Link, Margo &amp; Roger Coleman, Parrothead Productions, Ted Hartley/RKO Stage, The Goldiner Group/Caroline Lieberman, The Pelican Group, Tom Dokton, Wasserman Shaw |
+| Strategic Marketing | On the Rialto |
 | executive producer | Junkyard+Dog+Productions |
 | general manager | Abbie M Strassler |
 | producer | Anita Waxman |
@@ -512,12 +1184,32 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Bethany Russell, Matthew Aaron Stern |
+| Production Stage Manager | James Harker |
+| Stage Manager | Gary Mickelson, Kelly A Martindale |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Associate Keyboard Programmer | Jeremy King, Taylor Williams, Tim Crook |
+| Bass | Raymond Kilday |
+| Bb Clarinet/Eb Clarinet/Clarinet in A/Bass Clarinet | Liam Burke |
+| Cello | Anja Wood, Deborah Assael Migliore |
+| Flute/Piccolo/Alto Flute | Brian Miller |
+| French Horn | Michael Atkinson |
+| Harp | Stacey Shames |
+| Keyboard Programmer | Randy Cohen |
+| Keyboards | Logan Medland, Matt Gallagher |
+| Oboe/English Horn | Alexandra Knoll |
+| Percussion | Bill Hayes |
+| Percussion/Drums | Ron Tierno |
+| Trombone/Bass Trombone | Nathan Mayland |
+| Trumpet/Flugelhorn/Piccolo Trumpet | Matt Gasiorowski |
+| Violin | Héctor O. Falcón, Rachel Handman Robison, Thomas Kim Carney |
+| Violin (Concert Master) | Bryan Hernandez-Luch |
 | producer (chairman, the shubert organization) | Philip J Smith |
 | producer (president, the shubert organization) | Robert E Wankel |
 
@@ -525,6 +1217,28 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Aerial Effects Design | Paul Rubin |
+| Based on the novel by | Boris Pasternak |
+| Book | Michael Weller |
+| Dance Captain | Julius Sermonia |
+| Dialect Coach | Stephen Gabis |
+| Dramaturg | Allison Horsley |
+| Etiquette Coach | Charlie Oates |
+| Fight Captain | Denis Lambert, Jacob Smith |
+| General Management | Abbie M Strassler, Alchemy Production Group LLC, Carl Pasbjerg, Marshall B Purdy |
+| Lyrics | Amy Powers, Michael Korie |
+| Management Consultant | Aruba Productions, Ken Denison |
+| Music | Lucy Simon |
+| Music Arrangements | Eric Stern |
+| Music Contractor | John Miller |
+| Music Coordinator | John Miller |
+| Music Copying | Anixter Rice Music Services, Ben Lively, Donald Rice, Patti Wyss, Russ Anixter |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Matthew Murphy |
+| Production Property Master | Mike Pilipski |
+| Production Staff | Lisa &amp; Bill Glenn |
+| Special Effects Design | Gregory Meeh |
+| Vocal Coach | Katie Agresta |
 | book | Michael Weller |
 | lyrics | Amy Powers |
 | music | Lucy Simon |
@@ -570,13 +1284,10 @@ It is …
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

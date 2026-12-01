@@ -436,6 +436,118 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Walter Coy"
+      person_id: "108994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patricia Deering"
+      person_id: "86964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Stevens"
+      performer: "Ann Lee"
+      person_id: "pbp-annlee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul McGrath"
+      person_id: "87832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Willard Parker"
+      person_id: "110118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberta Rasch Group Dancer"
+      performer: "Jerome Andrews"
+      person_id: "54782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberta Rasch Group Dancer; Tom"
+      performer: "Nelson Barclift"
+      person_id: "84386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Bockman"
+      person_id: "38395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberta Rasch Group Dancer"
+      performer: "George Bockman"
+      person_id: "38395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack; Singer"
+      performer: "Davis Cunningham"
+      person_id: "22461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberta Rasch Group Dancer; Carol"
+      performer: "Patricia Deering"
+      person_id: "86964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Beth Nichols"
+      person_id: "10329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberta Rasch Group Dancer"
+      performer: "June MacLaren"
+      person_id: "61460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruthie; Singer"
+      performer: "Gedda Petry"
+      person_id: "37866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberta Rasch Group Dancer"
+      performer: "Wana Wennerholm"
+      person_id: "109387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberta Rasch Group Dancer; Marcia"
+      performer: "Margaret Westberg"
+      person_id: "72715"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -444,15 +556,54 @@ people:
       role: "composer"
       name: "Kurt Weill"
       person_id: "64241"
+    - department: "music"
+      role: "Musical Director"
+      name: "Maurice Abravanel"
+      person_id: "77094"
+    - department: "music"
+      role: "Music Orchestration"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Kurt Weill"
+      person_id: "64241"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Agnes Roy"
       person_id: "1375"
+    - department: "direction"
+      role: "Staging"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "direction"
+      role: "Musical Sequence Staging"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
       person_id: "48549"
-  producers: []
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+  producers:
+    - role: "Producer"
+      name: "Sam H Harris"
+      person_id: "98098"
   crew:
     - role: "stage manager"
       name: "Bernard Hart"
@@ -463,12 +614,91 @@ people:
     - role: "assistant stage manager"
       name: "Ward Tallmon"
       person_id: "109443"
+    - role: "General Stage Manager"
+      name: "E John Kennedy"
+      person_id: "26140"
+    - role: "Stage Manager"
+      name: "Bernard Hart"
+      person_id: "9612"
+    - role: "Assistant Stage Manager"
+      name: "John McCahill"
+      person_id: "58093"
+    - role: "Assistant Stage Manager"
+      name: "Frank Spencer"
+      person_id: "35974"
+    - role: "Assistant Stage Manager"
+      name: "Ward Tallmon"
+      person_id: "109443"
   orchestra:
     - instrument: "assistant to mr. horner"
       performer: "Lester Polakov"
       person_id: "66863"
       chair: null
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Edward Browne"
+      person_id: "27729"
+      character: "Alberta Rasch Group Dancer"
+    - role: "Replacement Performer"
+      name: "John Sweet"
+      person_id: "58628"
+      character: "Alberta Rasch Group Dancer"
+    - role: "Replacement Performer"
+      name: "Rita Charise"
+      person_id: "93456"
+      character: "Alberta Rasch Group Dancer"
+    - role: "Replacement Performer"
+      name: "William Howell"
+      person_id: "110881"
+      character: "Alberta Rasch Group Dancer; Jack"
+    - role: "Replacement Performer"
+      name: "Bonnie Baken"
+      person_id: "12388"
+      character: "Child"
+    - role: "Replacement Performer"
+      name: "Janice Smith"
+      person_id: "53004"
+      character: "Child"
+    - role: "Replacement Performer"
+      name: "Roger Smith"
+      person_id: "95463"
+      character: "Child"
+    - role: "Replacement Performer"
+      name: "Joan Volkman"
+      person_id: "pbp-joanvolkman"
+      character: "Child"
+    - role: "Replacement Performer"
+      name: "Eric Brotherson"
+      person_id: "31120"
+      character: "Russell Paxton; Singer"
+    - role: "Replacement Performer"
+      name: "Stella Hughes"
+      person_id: "101063"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Carl Nicholas"
+      person_id: "14348"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Frank Taylor"
+      person_id: "36009"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Robert Arnold"
+      person_id: "93703"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Robert Lyon"
+      person_id: "94463"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Frank Sherman"
+      person_id: "pbp-franksherman"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Oscar Catoire"
+      person_id: "pbp-oscarcatoire"
+      character: "Singer"
 box_office:
   source: null
   first_week: null
@@ -536,6 +766,7 @@ Lady in the Dark is a musical with music by Kurt Weill, lyrics by Ira Gershwin a
 | --- | --- |
 | Opened | 1941-01-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-06-15 |
 | Performances | 162 |
 | Intermissions | 1 |
@@ -552,13 +783,20 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alberta Rasch Group Dancer | Beth Nichols |
+| Alberta Rasch Group Dancer | Wana Wennerholm |
 | Alberta Rasch Group Dancer | Yaroslav Kirov |
 | Alberta Rasch Group Dancer | Dorothy Bird |
 | Alberta Rasch Group Dancer | Fred Hearn |
+| Alberta Rasch Group Dancer | George Bockman |
 | Alberta Rasch Group Dancer | Andre Charise |
+| Alberta Rasch Group Dancer | Jerome Andrews |
+| Alberta Rasch Group Dancer | June MacLaren |
 | Alberta Rasch Group Dancer | Margaret Westberg |
 | Alberta Rasch Group Dancer | Audrey Costello |
 | Alberta Rasch Group Dancer | Parker Wilson |
+| Alberta Rasch Group Dancer; Carol | Patricia Deering |
+| Alberta Rasch Group Dancer; Marcia | Margaret Westberg |
+| Alberta Rasch Group Dancer; Tom | Nelson Barclift |
 | Alison Du Bois | Natalie Schafer |
 | Barbara | Eleanor Eberle |
 | Ben Butler | Dan Harden |
@@ -586,6 +824,7 @@ No pre-Broadway engagement recorded.
 | Dr. Brooks | Donald Randolph |
 | Helen | Virginia Peine |
 | Jack | Davis Cunningham |
+| Jack; Singer | Davis Cunningham |
 | Joe | Ward Tallmon |
 | Kendall Nesbitt | Bert Lytell |
 | Liza Elliott | Gertrude Lawrence |
@@ -593,9 +832,11 @@ No pre-Broadway engagement recorded.
 | Maggie Grant | Margaret Dale |
 | Miss Bowers | Jeanne Shelby |
 | Miss Foster | Evelyn Wyckoff |
+| Miss Stevens | Ann Lee |
 | Randy Curtis | Victor Mature |
 | Russell Paxton | Danny Kaye |
 | Ruthie | Gedda Petry |
+| Ruthie; Singer | Gedda Petry |
 | Singer | William Marel |
 | Singer | Carol Deis |
 | Singer | Catherine Conrad |
@@ -609,6 +850,12 @@ No pre-Broadway engagement recorded.
 | Singer | Len Frank |
 | Singer | Manfred Hecht |
 | Singer | Max Edwards |
+| Unnamed role | Beth Nichols |
+| Unnamed role | Walter Coy |
+| Unnamed role | Willard Parker |
+| Unnamed role | George Bockman |
+| Unnamed role | Patricia Deering |
+| Unnamed role | Paul McGrath |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -616,28 +863,64 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alberta Rasch Group Dancer | Edward Browne | Replacement Performer |
+| Alberta Rasch Group Dancer | John Sweet | Replacement Performer |
+| Alberta Rasch Group Dancer | Rita Charise | Replacement Performer |
+| Alberta Rasch Group Dancer; Jack | William Howell | Replacement Performer |
+| Child | Bonnie Baken | Replacement Performer |
+| Child | Janice Smith | Replacement Performer |
+| Child | Roger Smith | Replacement Performer |
+| Child | Joan Volkman | Replacement Performer |
+| Russell Paxton; Singer | Eric Brotherson | Replacement Performer |
+| Singer | Stella Hughes | Replacement Performer |
+| Singer | Carl Nicholas | Replacement Performer |
+| Singer | Frank Taylor | Replacement Performer |
+| Singer | Robert Arnold | Replacement Performer |
+| Singer | Robert Lyon | Replacement Performer |
+| Singer | Frank Sherman | Replacement Performer |
+| Singer | Oscar Catoire | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestration | Kurt Weill |
+| Musical Director | Maurice Abravanel |
+| Vocal Arrangements | Kurt Weill |
 | composer | Kurt Weill |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Albertina Rasch |
+| Musical Sequence Staging | Hassard Short |
+| Staging | Moss Hart |
 | assistant to the choreographer | Agnes Roy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Hassard Short |
+| Scenic Design | Harry Horner |
 | costume designer | Irene Sharaff |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Casting | Myra Hampton Streger |
+| Company Manager | John H Potter |
+| General Manager | Morris Jacobs |
+| Press | Ben Kornzweig, John Peter Toohey |
+| Producer | Sam H Harris |
 | advertising | Lawrence Weiner |
 | casting | Myra Hampton Streger |
 | company manager | John H Potter |
@@ -648,6 +931,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Frank Spencer, John McCahill, Ward Tallmon |
+| General Stage Manager | E John Kennedy |
+| Stage Manager | Bernard Hart |
 | assistant stage manager | Ward Tallmon |
 | general stage manager | John Kennedy |
 | stage manager | Bernard Hart |
@@ -662,6 +948,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Moss Hart |
+| Gown Design | Hattie Carnegie |
+| Lyrics | Ira Gershwin |
+| Music | Kurt Weill |
+| Production Design | Hassard Short |
 | bookwriter | Moss Hart |
 | costumes (gowns) | Hattie Carnegie |
 

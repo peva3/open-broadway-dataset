@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-12-25"
-  closing: null
+  closing: "1929-01-05"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Coburn Theatre"
       city: "New York"
       start: "1928-12-25"
-      end: null
+      end: "1929-01-05"
       note: null
   pre_broadway:
     flagged: false
@@ -289,6 +289,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Another Trader; Peter Turph"
+      performer: "Donald Black"
+      person_id: "24176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir John Falstaff"
+      performer: "Charles Coburn"
+      person_id: "82667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mistress Ford"
+      performer: "Ivah Wills Coburn"
+      person_id: "49089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Exeter; Sheriff"
+      performer: "N. St. Clair Hales"
+      person_id: "pbp-nstclairhales"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Herald; A Trader; Shadow"
+      performer: "Shepperd Strudwick"
+      person_id: "99756"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -297,10 +332,24 @@ people:
       role: "director"
       name: "Henry Stillman"
       person_id: "46399"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Boleslavsky"
+      person_id: "92538"
+    - department: "direction"
+      role: "Director"
+      name: "Henry Stillman"
+      person_id: "46399"
   producers:
     - role: "producer"
       name: "Charles Coburn"
       person_id: "82667"
+    - role: "Producer"
+      name: "Charles Coburn"
+      person_id: "82667"
+    - role: "Producer"
+      name: "Ivah Wills Coburn"
+      person_id: "49089"
   crew: []
   orchestra: []
   replacements: []
@@ -337,7 +386,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -367,12 +415,13 @@ sources:
 | --- | --- |
 | Opened | 1928-12-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-01-05 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Coburn Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -382,15 +431,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Herald; A Trader; Shadow | Shepperd Strudwick |
 | A Sheriff's Officer | Henry Senber |
 | A Trader | Shepperd Strudwick |
 | Anne Page | Kathryn Reece |
+| Another Trader; Peter Turph | Donald Black |
 | Audrey | Roma Gaskell |
 | Bardolph | Francis Tyler |
 | Bullcalf | Romney Fell |
 | Cicely Hacket | Ruth Marion |
 | Doll | Helen Tilden |
 | Dorcas | Marjorie Palmer |
+| Duke of Exeter; Sheriff | N. St. Clair Hales |
 | Feeble | Roger A Nye |
 | Ford | Lawrence H Cecil |
 | Francis | Frank Howard |
@@ -403,6 +455,7 @@ No pre-Broadway engagement recorded.
 | Kate | Marcella Henry |
 | Marian | Edith Gwenn |
 | Meg | Helen Anderson |
+| Mistress Ford | Ivah Wills Coburn |
 | Mistress Ford | Charles Coburn |
 | Mistress Page | Marjorie Marquis |
 | Mistress Quickly | Ethel Morrison |
@@ -418,6 +471,7 @@ No pre-Broadway engagement recorded.
 | Robin | Marie Simpson |
 | Sheriff | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Sir John Falstaff | Charles Coburn |
+| Sir John Falstaff | Charles Coburn |
 | Wart | Ernest Coan |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -425,6 +479,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -434,6 +492,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Henry Stillman, Richard Boleslavsky |
 | director | Henry Stillman |
 
 ## Design
@@ -444,6 +503,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Coburn, Ivah Wills Coburn |
 | producer | Charles Coburn |
 
 ## Stage Crew
@@ -458,6 +518,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material (from the character) | William Shakespeare |
+| Writer | James Plasted Webber |
 | playwright | James Plasted Webber |
 
 ## Box Office
@@ -478,7 +540,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

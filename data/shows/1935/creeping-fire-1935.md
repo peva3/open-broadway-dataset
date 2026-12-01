@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-01-16"
-  closing: null
+  closing: "1935-02-01"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1935-01-16"
-      end: null
+      end: "1935-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -212,6 +212,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Bentley"
+      performer: "Alven Dexter"
+      person_id: "4078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frankie Connors"
+      performer: "Marjorie Peterson"
+      person_id: "pbp-marjoriepeterson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,11 +234,25 @@ people:
       role: "director (staging)"
       name: "John Cameron"
       person_id: "57064"
+    - department: "direction"
+      role: "Staging"
+      name: "John Cameron"
+      person_id: "57064"
     - department: "design"
       role: "scenic designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
-  producers: []
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+  producers:
+    - role: "Producer"
+      name: "John Cameron"
+      person_id: "57064"
+    - role: "Producer"
+      name: "Glen N. W. McNaughton"
+      person_id: "pbp-glennwmcnaughton"
   crew: []
   orchestra: []
   replacements: []
@@ -261,7 +289,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -291,12 +318,13 @@ sources:
 | --- | --- |
 | Opened | 1935-01-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-02-01 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -313,11 +341,13 @@ No pre-Broadway engagement recorded.
 | Boy | Tommy Emma |
 | Captain Johnson | Alfred Webster |
 | Dot | Hope Richards |
+| Dr. Bentley | Alven Dexter |
 | Dr. Bentley | Alvin Dexter |
 | Ed | Morris Armor |
 | First Reporter | William Shea |
 | First Vendor | Walter Vaughn |
 | Frankie Connors | Julianne Boyd |
+| Frankie Connors | Marjorie Peterson |
 | Girl | Josephine De Vito |
 | Jim | Jack Harwood |
 | Joe | Ralph Morris |
@@ -339,6 +369,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -347,17 +381,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Cameron |
 | director (staging) | John Cameron |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Glen N. W. McNaughton, John Cameron |
 
 ## Stage Crew
 
@@ -371,6 +409,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Marie Baumer |
 | playwright | Marie Baumer |
 
 ## Box Office
@@ -391,7 +430,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

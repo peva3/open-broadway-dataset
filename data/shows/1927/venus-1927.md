@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Diana Gibbs"
+      performer: "Kay Francis"
+      person_id: "pbp-kayfrancis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,8 +94,15 @@ people:
       role: "director (staging)"
       name: "Rachel Crothers"
       person_id: "90835"
+    - department: "direction"
+      role: "Staging"
+      name: "Rachel Crothers"
+      person_id: "90835"
   producers:
     - role: "producer"
+      name: "Carl Reed"
+      person_id: "14362"
+    - role: "Producer"
       name: "Carl Reed"
       person_id: "14362"
   crew: []
@@ -165,6 +179,7 @@ Venus is a 1996 play written by American playwright Suzan-Lori Parks about the l
 | --- | --- |
 | Opened | 1927-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -182,6 +197,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Agnes Beveridge | Patricia Collinge |
 | Diana Gibbs | Katharine Francis |
+| Diana Gibbs | Kay Francis |
 | Dr. Dickie Wakely | Arnold Lucy |
 | Herbert Beveridge | Tyrone Power Sr. |
 | Mason | Charles Hampden |
@@ -194,6 +210,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,6 +222,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Rachel Crothers |
 | director (staging) | Rachel Crothers |
 
 ## Design
@@ -212,6 +233,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Carl Reed |
 | producer | Carl Reed |
 
 ## Stage Crew
@@ -226,6 +248,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Rachel Crothers |
 | playwright | Rachel Crothers |
 
 ## Box Office

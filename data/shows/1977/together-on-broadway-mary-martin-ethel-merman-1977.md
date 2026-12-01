@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1977-05-15"
       end: "1977-05-15"
@@ -59,8 +59,24 @@ people:
       role: "musical director"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Conductor for Miss Merman"
+      name: "Eric Knight"
+      person_id: "pbp-ericknight"
+    - department: "music"
+      role: "Conductor for Miss Martin"
+      name: "John Lesko"
+      person_id: "57977"
     - department: "direction"
       role: "director (staging)"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "Staging"
       name: "Donald Saddler"
       person_id: "24365"
     - department: "design"
@@ -75,8 +91,34 @@ people:
       role: "projection designer"
       name: "Sheppard Kerman"
       person_id: "99754"
+    - department: "design"
+      role: "Miss Merman's Clothes and Miss Martin's Evening Pants Designer"
+      name: "Morty Sussman"
+      person_id: "pbp-mortysussman"
+    - department: "design"
+      role: "Miss Martin's Dress Designer"
+      name: "Jean Louis"
+      person_id: "53633"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Joe Donohue"
+      person_id: "56299"
+    - department: "design"
+      role: "Projection Design"
+      name: "Sheppard Kerman"
+      person_id: "99754"
   producers:
     - role: "producer"
+      name: "Anna Sosenko"
+      person_id: "5697"
+    - role: "Producer"
+      name: "Friends of the Theatre &amp; Music Collection of the Museum of the City of New York"
+      person_id: "pbp-friendsofthetheatreampmusiccollectionofthemuseumofthecityofn"
+    - role: "Producer"
       name: "Anna Sosenko"
       person_id: "5697"
   crew:
@@ -86,6 +128,15 @@ people:
     - role: "stage manager"
       name: "Robert Schear"
       person_id: "94783"
+    - role: "Stage Manager"
+      name: "Robert Schear"
+      person_id: "94783"
+    - role: "Assistant Stage Manager"
+      name: "Paul Diaz"
+      person_id: "87556"
+    - role: "Assistant Stage Manager"
+      name: "Mark Gerolmo"
+      person_id: "74636"
   orchestra: []
   replacements: []
 box_office:
@@ -141,7 +192,7 @@ sources:
 
 # Together on Broadway (Mary Martin & Ethel Merman)
 
-*Original production · opened 15 May 1977 at the Broadway Theatre (Broadway), New York*
+*Original production · opened 15 May 1977 at the Broadway Theatre, New York*
 
 ## Run
 
@@ -149,11 +200,12 @@ sources:
 | --- | --- |
 | Opened | 1977-05-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1977-05-15 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -174,22 +226,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor for Miss Martin | John Lesko |
+| Conductor for Miss Merman | Eric Knight |
+| Musical Director | Jay Blackton |
 | musical director | Jay Blackton |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Donald Saddler |
 | director (staging) | Donald Saddler |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ken Billington |
+| Miss Martin's Dress Designer | Jean Louis |
+| Miss Merman's Clothes and Miss Martin's Evening Pants Designer | Morty Sussman |
+| Projection Design | Sheppard Kerman |
+| Sound Design | Joe Donohue |
 | lighting designer | Ken Billington |
 | projection designer | Sheppard Kerman |
 | sound designer | Joe Donohue |
@@ -198,6 +263,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Assistant | Richard Kornberg |
+| Press Representative | Bob Ullman, Louise Weiner Ment |
+| Producer | Anna Sosenko, Friends of the Theatre &amp; Music Collection of the Museum of the City of New York |
 | press assistant | Richard Kornberg |
 | press representative | Bob Ullman |
 | producer | Anna Sosenko |
@@ -206,6 +274,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Mark Gerolmo, Paul Diaz |
+| Stage Manager | Robert Schear |
 | assistant stage manager | Mark Gerolmo |
 | stage manager | Robert Schear |
 
@@ -217,6 +287,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Billington | Jay Binder, Jeremy Johnson |
 | assistant to mr. billington | Jeremy Johnson |
 | assistant to mr. saddler | Mercedes Ellington |
 

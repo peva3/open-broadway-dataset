@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-12-26"
-  closing: null
+  closing: "1937-05-29"
 counts:
   previews: null
   performances: 203
@@ -22,7 +22,7 @@ venues:
     - name: "Broadhurst Theatre"
       city: "New York"
       start: "1935-12-26"
-      end: null
+      end: "1937-05-29"
       note: null
   pre_broadway:
     flagged: false
@@ -331,6 +331,118 @@ people:
       start: null
       end: null
       note: null
+    - character: "Victoria"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wallace Widdecombe"
+      person_id: "108855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles Francis"
+      person_id: "16301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Richards"
+      performer: "Albert Froome"
+      person_id: "2082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eva Leonard Boyne"
+      person_id: "32626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pamela Henry May"
+      person_id: "86641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carolyn Ferriday"
+      person_id: "15007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Izetta Jewel"
+      person_id: "49204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Woods"
+      person_id: "105681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Werner Bateman"
+      person_id: "109725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kate Warriner"
+      person_id: "62138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Gibson"
+      person_id: "51560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Abraham Sofaer"
+      person_id: "628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Royal Footman"
+      performer: "Alan Bandler"
+      person_id: "1755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Footman"
+      performer: "Alf Helton"
+      person_id: "2830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Queen's Gentleman"
+      performer: "Fothringham Lysons"
+      person_id: "pbp-fothringhamlysons"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -339,15 +451,42 @@ people:
       role: "orchestrator"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "music"
+      role: "Conductor"
+      name: "Alexander Haas"
+      person_id: "2634"
+    - department: "music"
+      role: "Orchestration"
+      name: "Alexander Haas"
+      person_id: "2634"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Walter Leigh"
+      person_id: "pbp-walterleigh"
     - department: "direction"
       role: "director (staging)"
       name: "Gilbert Miller"
       person_id: "40491"
+    - department: "direction"
+      role: "Staging"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - department: "direction"
+      role: "General Stage Director"
+      name: "Lewis Allen"
+      person_id: "66985"
     - department: "design"
       role: "production designer"
       name: "Rex Whistler"
       person_id: "92338"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rex Whistler"
+      person_id: "92338"
+  producers:
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew:
     - role: "stage manager"
       name: "Felix Jacoves"
@@ -355,8 +494,49 @@ people:
     - role: "assistant stage manager"
       name: "Tom Woods"
       person_id: "105681"
+    - role: "Stage Manager"
+      name: "Felix Jacoves"
+      person_id: "33622"
+    - role: "Assistant Stage Manager"
+      name: "Tom Woods"
+      person_id: "105681"
+    - role: "Assistant Stage Manager"
+      name: "Willis Duncan"
+      person_id: "111799"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Raymond Johnson"
+      person_id: "91737"
+      character: "A Footman"
+    - role: "Replacement Performer"
+      name: "Augusta Roeland"
+      person_id: "7704"
+      character: "A Maidservant"
+    - role: "Replacement Performer"
+      name: "Buddy Buehler"
+      person_id: "13407"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Shirley Poirier"
+      person_id: "99944"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Merryl Boyden"
+      person_id: "78307"
+      character: "First Princess"
+    - role: "Replacement Performer"
+      name: "Beatrice Moreland"
+      person_id: "8846"
+      character: "Lady-in-Waiting"
+    - role: "Replacement Performer"
+      name: "William Bishop"
+      person_id: "110259"
+      character: "Royal Footman"
+    - role: "Replacement Performer"
+      name: "Eva Leonard Boyne"
+      person_id: "32626"
+      character: "Second Princess"
 box_office:
   source: null
   first_week: null
@@ -389,7 +569,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -427,12 +606,13 @@ Victoria Regina is a 1934 play by Laurence Housman about Queen Victoria, staged 
 | --- | --- |
 | Opened | 1935-12-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-05-29 |
 | Performances | 203 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -443,6 +623,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Court Usher | Edward Martin |
+| A Footman | Alf Helton |
 | A Footman | Alfred Helton |
 | A Footman | Robert Von Rigel |
 | A Maidservant | Mary Austin |
@@ -455,6 +636,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Willis Duncan |
 | Ensemble | Guy Moneypenny |
 | Ensemble | Jean Stephenson |
+| Ensemble; Royal Footman | Alan Bandler |
 | First Princess | Mary Forbes |
 | First Queen's Gentleman | Arthur Gould Porter |
 | Fourth Princess | Frances Hunt |
@@ -470,6 +652,7 @@ No pre-Broadway engagement recorded.
 | Mr. Anson | Oswald Marshall |
 | Mr. Oakley | James Bedford |
 | Mr. Richards | Albert Froom |
+| Mr. Richards | Albert Froome |
 | Prince Albert | Vincent Price |
 | Prince Ernest | George Macready |
 | Queen's Attendant | Hitous Gray |
@@ -479,12 +662,25 @@ No pre-Broadway engagement recorded.
 | Second Princess | Edith Carew |
 | Second Princess | Shirley Gale |
 | Second Queen's Gentleman | A. C. Fothringham Lysons |
+| Second Queen's Gentleman | Fothringham Lysons |
 | Sir Arthur Bigge | Herschel Martin |
 | Third Foreign Prince | Ian Maple |
 | Third Princess | Elise Grant |
 | Third Princess | Elizabeth Munn |
 | Third Queen's Gentleman | Edward Jones |
+| Unnamed role | Tom Woods |
+| Unnamed role | Wallace Widdecombe |
+| Unnamed role | Werner Bateman |
+| Unnamed role | Carolyn Ferriday |
+| Unnamed role | Charles Francis |
+| Unnamed role | Eva Leonard Boyne |
+| Unnamed role | Izetta Jewel |
+| Unnamed role | James Gibson |
+| Unnamed role | Kate Warriner |
+| Unnamed role | Abraham Sofaer |
+| Unnamed role | Pamela Henry May |
 | Victoria | "i" Helen Hayes |
+| Victoria | Helen Hayes |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -492,28 +688,51 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Footman | Raymond Johnson | Replacement Performer |
+| A Maidservant | Augusta Roeland | Replacement Performer |
+| Ensemble | Buddy Buehler | Replacement Performer |
+| Ensemble | Shirley Poirier | Replacement Performer |
+| First Princess | Merryl Boyden | Replacement Performer |
+| Lady-in-Waiting | Beatrice Moreland | Replacement Performer |
+| Royal Footman | William Bishop | Replacement Performer |
+| Second Princess | Eva Leonard Boyne | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Alexander Haas |
+| Incidental Music Arrangements | Walter Leigh |
+| Orchestration | Alexander Haas |
 | orchestrator | Alexander Haas |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| General Stage Director | Lewis Allen |
+| Staging | Gilbert Miller |
 | director (staging) | Gilbert Miller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Rex Whistler |
 | production designer | Rex Whistler |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harry Essex |
+| General Manager | Harry Fleischman |
+| Press Representative | Helen Deutsch |
+| Producer | Gilbert Miller |
 | company manager | Harry Essex |
 | general manager | Harry Fleischman |
 | press representative | Helen Deutsch |
@@ -522,6 +741,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Tom Woods, Willis Duncan |
+| Stage Manager | Felix Jacoves |
 | assistant stage manager | Tom Woods |
 | stage manager | Felix Jacoves |
 
@@ -533,6 +754,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Laurence Housman |
 | playwright | Laurence Housman |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
@@ -555,7 +777,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

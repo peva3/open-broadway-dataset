@@ -13,8 +13,8 @@ dates:
   opening: "2012-06-14"
   closing: "2012-08-05"
 counts:
-  previews: null
-  performances: 0
+  previews: 32
+  performances: 62
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -107,7 +107,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lyman Sanderson, M.D."
+      performer: "Morgan Spector"
+      person_id: "81811"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Myrtle Mae Simmons; Ruth Kelly, R.N."
+      performer: "Emily Althaus"
+      person_id: "pbp-emilyalthaus"
+      covers: null
+      start: null
+      end: null
+    - character: "Veta Louise Simmons; Mrs. Ethel Chauvenet; Betty Chumley"
+      performer: "Glynis Bell"
+      person_id: "41177"
+      covers: null
+      start: null
+      end: null
+    - character: "Duane Wilson; Lyman Sanderson, M.D.; E.J. Lofgren"
+      performer: "Matt Harrington"
+      person_id: "76586"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Omar Gaffney; William R. Chumley, M.D."
+      performer: "Jeff Hayenga"
+      person_id: "54182"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -115,6 +146,50 @@ people:
       role: "director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Lee Kasper"
+      person_id: "pbp-leekasper"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "Thomas Mygatt"
+      person_id: "pbp-thomasmygatt"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Managing Director"
+      name: "Greg Backstrom"
+      person_id: "41875"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "set designer"
       name: "David Rockwell"
@@ -135,14 +210,67 @@ people:
       role: "hair & wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Nick Solyom"
+      person_id: "84715"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Hawthorn"
+      person_id: "2495"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Charles Corcoran"
+      person_id: "16117"
   producers:
     - role: "producer"
       name: "Don Gregory"
       person_id: "23978"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
+      name: "Jamie Greathouse"
+      person_id: "52342"
   orchestra: []
   replacements: []
 box_office:
@@ -233,10 +361,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -273,8 +399,9 @@ Harvey is a 1944 play by the American playwright Mary Chase, who received the Pu
 | --- | --- |
 | Opened | 2012-06-14 |
 | Previewed from | 2012-05-18 |
+| Previews | 32 |
 | Closed | 2012-08-05 |
-| Performances | unknown |
+| Performances | 62 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Studio 54, New York |
@@ -294,6 +421,7 @@ No pre-Broadway engagement recorded.
 | Elwood P. Dowd | Jim Parsons |
 | Judge Omar Gaffney | Larry Bryggman |
 | Lyman Sanderson M.D. | Morgan Spector |
+| Lyman Sanderson, M.D. | Morgan Spector |
 | Mrs. Ethel Chauvenet | Angela Paton |
 | Myrtle Mae Simmons | Tracee Chimo |
 | Ruth Kelly, R.N. | Holley Fain |
@@ -304,7 +432,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Duane Wilson; Lyman Sanderson, M.D.; E.J. Lofgren | Matt Harrington | Understudy/Swing |
+| Judge Omar Gaffney; William R. Chumley, M.D. | Jeff Hayenga | Understudy/Swing |
+| Myrtle Mae Simmons; Ruth Kelly, R.N. | Emily Althaus | Understudy/Swing |
+| Veta Louise Simmons; Mrs. Ethel Chauvenet; Betty Chumley | Glynis Bell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -314,12 +451,33 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Lee Kasper |
+| Director | Scott Ellis |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Managing Director | Greg Backstrom |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Sales Promotion | Thomas Mygatt |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | director | Scott Ellis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Scenic Designer | Charles Corcoran, TJ Greenway |
+| Associate Costume Designer | Daniel Urlie |
+| Associate Lighting Designer | Nick Solyom |
+| Associate Scenic Designer | Richard Jaris |
+| Associate Sound Designer | Alex Hawthorn |
+| Costume Design | Jane Greenwood |
+| Hair & Wig Design | Tom Watson |
+| Lighting Design | Kenneth Posner |
+| Make-up Design | Angelina Avallone |
+| Original Music & Sound Design | Obadiah Eaves |
 | costumes designer | Jane Greenwood |
 | hair & wig designer | Tom Watson |
 | lighting designer | Kenneth Posner |
@@ -330,12 +488,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Jim Carnahan, Stephen Kopel |
+| Company Manager | James Lawson |
+| General Manager | Maggie Cantrick, Sydney Beers |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
 | producer | Don Gregory |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | Jamie Greathouse |
 | production stage manager | Arthur Gaffin |
 
 ## Orchestra
@@ -346,6 +514,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Kate Wilson |
+| Magic Consultant | Peter Samelson |
+| Playwright | Mary Chase |
+| Produced in Association with | Don Gregory |
+| Production Photographer | Joan Marcus |
+| Roundabout Technical Supervisor | Steve Beers |
+| Set Design | David Rockwell |
 | playwright | Mary Chase |
 | technical supervisor | Steve Beers |
 
@@ -381,13 +556,10 @@ When Elwood shows up at the sanitarium looking for his lost friend Harvey, it se
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

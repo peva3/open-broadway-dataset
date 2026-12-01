@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-04-07"
-  closing: null
+  closing: "1927-04-30"
 counts:
   previews: null
   performances: 21
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1927-04-07"
-      end: null
+      end: "1927-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Domonique"
+      performer: "Cecil Clovelly"
+      person_id: "15575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Le Huchard"
+      performer: "Charles Croker King"
+      person_id: "16127"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,8 +171,15 @@ people:
       role: "director (staging)"
       name: "J Clifford Brooke"
       person_id: "49331"
+    - department: "direction"
+      role: "Staging"
+      name: "J Clifford Brooke"
+      person_id: "49331"
   producers:
     - role: "producer"
+      name: "Henry Baron"
+      person_id: "46004"
+    - role: "Producer"
       name: "Henry Baron"
       person_id: "46004"
   crew: []
@@ -197,7 +218,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -227,12 +247,13 @@ sources:
 | --- | --- |
 | Opened | 1927-04-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-04-30 |
 | Performances | 21 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -245,9 +266,11 @@ No pre-Broadway engagement recorded.
 | Arlette Millois | Vivian Martin |
 | Berthe | Betty Warwick |
 | Dominique | Cecil Clovelly |
+| Domonique | Cecil Clovelly |
 | Gilbert | Percy Winter |
 | Guingleau | Edward Douglas |
 | Le Huchard | CH Croker King |
+| Le Huchard | Charles Croker King |
 | Lefol | Ignacio Martinetti |
 | M. Palette | George Spelvin |
 | Madame Millois | Alice Fischer |
@@ -266,6 +289,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -274,6 +301,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | J Clifford Brooke |
 | director (staging) | J Clifford Brooke |
 
 ## Design
@@ -284,6 +312,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Henry Baron |
 | producer | Henry Baron |
 
 ## Stage Crew
@@ -298,6 +327,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Felix Gandera |
 | playwright | Felix Gandera |
 
 ## Box Office
@@ -318,7 +348,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

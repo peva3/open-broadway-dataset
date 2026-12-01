@@ -10,11 +10,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-08-29"
   opening: "2003-10-02"
   closing: "2004-08-22"
 counts:
-  previews: null
+  previews: 40
   performances: 372
   intermissions: 1
 runtime_minutes: null
@@ -164,7 +164,128 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Seymour"
+      performer: "Hunter Foster"
+      person_id: "47803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonathan Rayson"
+      person_id: "59180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joey Fatone"
+      person_id: "pbp-joeyfatone"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jessica Snow Wilson"
+      person_id: "55218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Derelict, Skid Row Occupant; Orin, Bernstein, Luce, Snip and Everyone Else"
+      performer: "Douglas Sills"
+      person_id: "25745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Darren Ritchie"
+      person_id: "21333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Evan"
+      person_id: "94069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Derelict, Skid Row Occupant; The Voice of Audrey II"
+      performer: "Michael Leon Wooley"
+      person_id: "79315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ronnette"
+      performer: "Carla J Hargrove"
+      person_id: "14428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audrey II (Manipulation); Derelict, Skid Row Occupant"
+      performer: "Martin P Robinson"
+      person_id: "75331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audrey II (Manipulation); Derelict, Skid Row Occupant"
+      performer: "Anthony Asbury"
+      person_id: "6119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audrey II (Manipulation); Derelict, Skid Row Occupant"
+      performer: "Bill Remington"
+      person_id: "11250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audrey II (Manipulation); Derelict, Skid Row Occupant"
+      performer: "Matt Vogel"
+      person_id: "76638"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Chiffon; Crystal; Ronnette"
+      performer: "Ta’Rea Campbell"
+      person_id: "103149"
+      covers: null
+      start: null
+      end: null
+    - character: "Mushnik"
+      performer: "Ray DeMattis"
+      person_id: "91498"
+      covers: null
+      start: null
+      end: null
+    - character: "The Voice of Audrey II"
+      performer: "Michael James Leslie"
+      person_id: "78807"
+      covers: null
+      start: null
+      end: null
+    - character: "Orin, Bernstein, Luce, Snip and Everyone Else; Seymour"
+      performer: "Jonathan Rayson"
+      person_id: "59180"
+      covers: null
+      start: null
+      end: null
+    - character: "Audrey"
+      performer: "Jessica Snow Wilson"
+      person_id: "55218"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -184,6 +305,34 @@ people:
       role: "musical supervisor"
       name: "Michael Kosarin"
       person_id: "78859"
+    - department: "music"
+      role: "Musical Director"
+      name: "Henry Aronson"
+      person_id: "45987"
+    - department: "music"
+      role: "Conductor"
+      name: "Henry Aronson"
+      person_id: "45987"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "John Samorian"
+      person_id: "58498"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Original Orchestrations"
+      name: "Robby Merkin"
+      person_id: "93654"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Original Vocal Arrangements"
+      name: "Robert Billig"
+      person_id: "93771"
     - department: "direction"
       role: "director"
       name: "Jerry Zaks"
@@ -200,6 +349,22 @@ people:
       role: "associate choreographer"
       name: "Vince Pesce"
       person_id: "107385"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Vince Pesce"
+      person_id: "107385"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Marc Bruni"
+      person_id: "71986"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -256,6 +421,78 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Thomas M Beall"
+      person_id: "104618"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Carl Casella"
+      person_id: "14242"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Domonic Sack"
+      person_id: "23896"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Nicholas Keslake"
+      person_id: "pbp-nicholaskeslake"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Heesoo Kim"
+      person_id: "44923"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Matt Schultz"
+      person_id: "76627"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Patrick Chevillot"
+      person_id: "87157"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Paul Spadone"
+      person_id: "88006"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Carolyn Wong"
+      person_id: "15072"
   producers:
     - role: "producer (in association with)"
       name: "Frederic H Mayerson"
@@ -269,6 +506,81 @@ people:
     - role: "producer"
       name: "Thomas Viertel"
       person_id: "104792"
+    - role: "Producer"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "Producer"
+      name: "Richard Frankel"
+      person_id: "pbp-richardfrankel"
+    - role: "Producer"
+      name: "Tom Viertel"
+      person_id: "105659"
+    - role: "Producer"
+      name: "Steven Baruch"
+      person_id: "pbp-stevenbaruch"
+    - role: "Producer"
+      name: "James D Stern"
+      person_id: "51385"
+    - role: "Producer"
+      name: "Douglas L. Meyer"
+      person_id: "pbp-douglaslmeyer"
+    - role: "Producer"
+      name: "Rick Steiner"
+      person_id: "93364"
+    - role: "Producer"
+      name: "John Osher"
+      person_id: "pbp-johnosher"
+    - role: "Producer"
+      name: "Bonnie Osher"
+      person_id: "pbp-bonnieosher"
+    - role: "Producer"
+      name: "Simone Genatt Haft"
+      person_id: "pbp-simonegenatthaft"
+    - role: "Producer"
+      name: "Frederic H Mayerson"
+      person_id: "36804"
+    - role: "Producer"
+      name: "Amy Danis"
+      person_id: "4353"
+    - role: "Producer"
+      name: "Mark Johannes"
+      person_id: "pbp-markjohannes"
+    - role: "Associate Producer"
+      name: "HoriPro, Inc."
+      person_id: "pbp-horiproinc"
+    - role: "Associate Producer"
+      name: "Tokyo Broadcasting System Intl., Inc."
+      person_id: "pbp-tokyobroadcastingsystemintlinc"
+    - role: "Associate Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Associate Producer"
+      name: "Endgame Entertainment"
+      person_id: "pbp-endgameentertainment"
+    - role: "Associate Producer"
+      name: "Zemiro/RiseOn Inc."
+      person_id: "pbp-zemiroriseoninc"
+    - role: "Associate Producer"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "Associate Producer"
+      name: "Michael Fuchs"
+      person_id: "78679"
+    - role: "Associate Producer"
+      name: "Judith Marinoff"
+      person_id: "pbp-judithmarinoff"
+    - role: "Associate Producer"
+      name: "Rhoda Mayerson"
+      person_id: "92386"
+    - role: "Original Producer"
+      name: "WPA Theatre"
+      person_id: "pbp-wpatheatre"
+    - role: "Original Producer at the Orpheum Theatre, NYC"
+      name: "Cameron Mackintosh"
+      person_id: "14047"
+    - role: "Original Producer at the Orpheum Theatre, NYC"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
     - role: "stage manager"
       name: "Adam John Hunter"
@@ -282,6 +594,18 @@ people:
     - role: "production stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "Stage Manager"
+      name: "Adam John Hunter"
+      person_id: "794"
+    - role: "Assistant Stage Manager"
+      name: "Claudia Lynch"
+      person_id: "18849"
   orchestra:
     - instrument: "percussion"
       performer: "David Yee"
@@ -311,7 +635,59 @@ people:
       performer: "Tony Kadleck"
       person_id: "105910"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Henry Aronson"
+      person_id: "45987"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "John Samorian"
+      person_id: "58498"
+      chair: null
+    - instrument: "Bass"
+      performer: "Steve Gelfand"
+      person_id: "101516"
+      chair: null
+    - instrument: "Drums"
+      performer: "Rich Mercurio"
+      person_id: "92442"
+      chair: null
+    - instrument: "Guitars/Mandolin"
+      performer: "John Benthal"
+      person_id: "56892"
+      chair: null
+    - instrument: "Percussion"
+      performer: "David Yee"
+      person_id: "22441"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Tony Kadleck"
+      person_id: "105910"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "David Spier"
+      person_id: "22304"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Matt Hong"
+      person_id: "76588"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Tom Murray"
+      person_id: "105529"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Dana Dawson"
+      person_id: "pbp-danadawson"
+      character: "Chiffon; Crystal; Ronnette"
+    - role: "Replacement Performer"
+      name: "Darren Ritchie"
+      person_id: "21333"
+      character: "Orin, Bernstein, Luce, Snip and Everyone Else; Seymour"
+    - role: "Replacement Performer"
+      name: "James Ludwig"
+      person_id: "51827"
+      character: "Orin; Seymour"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-08-31"
@@ -615,11 +991,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -657,7 +1030,8 @@ The musical premiered off-off-Broadway in 1982 before moving to the Orpheum Thea
 | Field | Value |
 | --- | --- |
 | Opened | 2003-10-02 |
-| Previewed from | — |
+| Previewed from | 2003-08-29 |
+| Previews | 40 |
 | Closed | 2004-08-22 |
 | Performances | 372 |
 | Intermissions | 1 |
@@ -677,10 +1051,16 @@ No pre-Broadway engagement recorded.
 | Audrey | Kerry Butler |
 | Audrey II (Manipulation) | Bill Remington |
 | Audrey II (Manipulation) | Matt Vogel |
+| Audrey II (Manipulation); Derelict, Skid Row Occupant | Bill Remington |
+| Audrey II (Manipulation); Derelict, Skid Row Occupant | Anthony Asbury |
+| Audrey II (Manipulation); Derelict, Skid Row Occupant | Martin P Robinson |
+| Audrey II (Manipulation); Derelict, Skid Row Occupant | Matt Vogel |
 | Chiffon | DeQuina Moore |
 | Crystal | Trisha Jeffrey |
 | Derelict, Skid Row Occupant | Douglas Sills |
 | Derelict, Skid Row Occupant | Michael Leon Wooley |
+| Derelict, Skid Row Occupant; Orin, Bernstein, Luce, Snip and Everyone Else | Douglas Sills |
+| Derelict, Skid Row Occupant; The Voice of Audrey II | Michael Leon Wooley |
 | Derelict/Skid Row Occupant | Anthony Asbury |
 | Derelict/Skid Row Occupant | Martin P Robinson |
 | Mushnik | Ray DeMattis |
@@ -689,20 +1069,48 @@ No pre-Broadway engagement recorded.
 | Prologue Voice | Don Morrow |
 | Ronette | Carla J Hargrove |
 | Ronnette | Ta'Rea Campbell |
+| Ronnette | Carla J Hargrove |
 | Seymour | Darren Ritchie |
+| Seymour | Hunter Foster |
 | Seymour Krelborn | Hunter Foster |
 | The Voice of Audrey II | Michael James Leslie |
+| Unnamed role | Darren Ritchie |
+| Unnamed role | Jessica Snow Wilson |
+| Unnamed role | Jonathan Rayson |
+| Unnamed role | Robert Evan |
+| Unnamed role | Joey Fatone |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Audrey | Jessica Snow Wilson | Understudy/Swing |
+| Chiffon; Crystal; Ronnette | Ta’Rea Campbell | Understudy/Swing |
+| Mushnik | Ray DeMattis | Understudy/Swing |
+| Orin, Bernstein, Luce, Snip and Everyone Else; Seymour | Jonathan Rayson | Understudy/Swing |
+| The Voice of Audrey II | Michael James Leslie | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chiffon; Crystal; Ronnette | Dana Dawson | Replacement Performer |
+| Orin, Bernstein, Luce, Snip and Everyone Else; Seymour | Darren Ritchie | Replacement Performer |
+| Orin; Seymour | James Ludwig | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | John Samorian |
+| Conductor | Henry Aronson |
+| Musical Director | Henry Aronson |
+| Musical Supervisor | Michael Kosarin |
+| Orchestrations | Danny Troob |
+| Original Orchestrations | Robby Merkin |
+| Original Vocal Arrangements | Robert Billig |
 | assistant conductor | Georgia Stitt |
 | musical director | Henry Aronson |
 | musical supervisor | Michael Kosarin |
@@ -712,6 +1120,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Marc Bruni |
+| Associate Choreographer | Vince Pesce |
+| Choreographer | Kathleen Marshall |
+| Director | Jerry Zaks |
 | assistant director | Marc Bruni |
 | associate choreographer | Vince Pesce |
 | choreographer | Kathleen Marshall |
@@ -721,6 +1133,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Patrick Chevillot, Paul Spadone |
+| Assistant Lighting Designer | Carolyn Wong, Michael Jones |
+| Assistant Set Designer | Heesoo Kim, Matt Schultz, Nicholas Keslake, Tobin Ost |
+| Associate Costume Designer | Thomas M Beall |
+| Associate Lighting Designer | Vivien Leone |
+| Associate Set Designer | Orit Jacoby Carroll |
+| Associate Sound Designer | Carl Casella, Domonic Sack |
+| Costume Design | William Ivey Long |
+| Lighting Design | Donald Holder |
+| Make-Up Design | Angelina Avallone |
+| Sound Design | T Richard Fitzgerald |
+| Wig and Hair Design | Robert Charles Vallance |
 | assistant costume designer | Paul Spadone |
 | assistant lighting designer | Carolyn Wong |
 | assistant scenic designer | Matt Schultz |
@@ -740,6 +1164,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Grant A Rice |
+| Associate Producer | Clear Channel Entertainment, Endgame Entertainment, HoriPro, Inc., Judith Marinoff, Michael Fuchs, Morton Swinsky, Rhoda Mayerson, Tokyo Broadcasting System Intl., Inc., Zemiro/RiseOn Inc. |
+| Casting | Bernard Telsey |
+| Company Manager | Sammy Ledbetter |
+| General Manager | Jo Porter, Richard Frankel Productions |
+| General Press Representative | Barlow Hartman |
+| Original Producer | WPA Theatre |
+| Original Producer at the Orpheum Theatre, NYC | Cameron Mackintosh, The Shubert Organization |
+| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
+| Producer | Amy Danis, Bonnie Osher, Douglas L. Meyer, Frederic H Mayerson, James D Stern, John Osher, Marc Routh, Mark Johannes, Richard Frankel, Rick Steiner, Simone Genatt Haft, Steven Baruch, Tom Viertel |
+| Promotions/Marketing | TMG - The Marketing Group |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Grant A Rice |
 | associate producer | Morton Swinsky |
@@ -755,6 +1191,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Claudia Lynch |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Karen Armstrong |
+| Stage Manager | Adam John Hunter |
 | assistant stage manager | Claudia Lynch |
 | production manager | Juniper Street Productions |
 | production stage manager | Karen Armstrong |
@@ -764,6 +1204,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Steve Gelfand |
+| Drums | Rich Mercurio |
+| Guitars/Mandolin | John Benthal |
+| Keyboard | Henry Aronson, John Samorian |
+| Percussion | David Yee |
+| Trumpet | David Spier, Tony Kadleck |
+| Woodwinds | Matt Hong, Tom Murray |
 | bass | Steve Gelfand |
 | drums | Rich Mercurio |
 | guitars/mandolin | John Benthal |
@@ -776,6 +1223,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Photography | robert mitchell |
+| Based on the Film by | Roger Corman |
+| Based on the Screenplay by | Charles Griffith |
+| Book | Howard Ashman |
+| Dance Captain | Carla J Hargrove |
+| Lyrics | Howard Ashman |
+| Music | Alan Menken |
+| Music Preparation | Miller Music Services |
+| Musical Coordinator | John Miller |
+| New Arrangements | Michael Kosarin |
+| Originally Produced at the Orpheum Theatre, NYC, by | David Geffen, WPA Theatre |
+| Photographer | Paul Kolnik |
+| Puppet Design | Jim Henson, Martin P Robinson |
+| Set Design | Scott Pask |
+| Synthesizer Programming | Henry Aronson |
 | dance captain | Carla J Hargrove |
 | music preparation | Miller Music Services |
 | musical coordinator | John Miller |
@@ -828,12 +1290,8 @@ Before they can go, Mushnik confronts Seymour about Orin's death. Seymour denies
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

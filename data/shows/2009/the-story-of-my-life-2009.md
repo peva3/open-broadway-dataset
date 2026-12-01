@@ -13,13 +13,13 @@ dates:
   opening: "2009-02-19"
   closing: "2009-02-22"
 counts:
-  previews: null
-  performances: 0
+  previews: 19
+  performances: 5
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2009-02-19"
       end: "2009-02-22"
@@ -44,20 +44,197 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Thomas Weaver"
+      performer: "Will Chase"
+      person_id: "109934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alvin Kelby"
+      performer: "Malcolm Gets"
+      person_id: "71761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of Young Thomas"
+      performer: "Alex Maizus"
+      person_id: "pbp-alexmaizus"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of Young Alvin"
+      performer: "Austin McKinnis"
+      person_id: "pbp-austinmckinnis"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Thomas Weaver"
+      performer: "Bradley Dean"
+      person_id: "12611"
+      covers: null
+      start: null
+      end: null
+    - character: "Alvin Kelby"
+      performer: "Jim Stanek"
+      person_id: "55562"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Music Director"
+      name: "David Holcenberg"
+      person_id: "21853"
+    - department: "music"
+      role: "Conductor"
+      name: "David Holcenberg"
+      person_id: "21853"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Sue Anschutz"
+      person_id: "101905"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "director"
       name: "Richard Maltby Jr."
       person_id: "92949"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Maltby Jr."
+      person_id: "92949"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Lisa Shriver"
+      person_id: "68054"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "Costume Design"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Sound Design"
+      name: "Carl Casella"
+      person_id: "14242"
+    - department: "design"
+      role: "Projection Design"
+      name: "Dustin O'Neill"
+      person_id: "25955"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Dustin O'Neill"
+      person_id: "25955"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Cory Pattak"
+      person_id: "19858"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Angrette McCloskey"
+      person_id: "pbp-angrettemccloskey"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Daniel Meeker"
+      person_id: "21006"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "James Milkey"
+      person_id: "51919"
   producers:
     - role: "producer"
       name: "Chunsoo Shin"
       person_id: "18242"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "Jack M. Dalgleish"
+      person_id: "pbp-jackmdalgleish"
+    - role: "Producer"
+      name: "Bud Martin"
+      person_id: "13380"
+    - role: "Producer"
+      name: "Carole L. Haber"
+      person_id: "pbp-carolelhaber"
+    - role: "Associate Producer"
+      name: "Chunsoo Shin"
+      person_id: "18242"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Bess Marie Glorioso"
+      person_id: "10148"
+    - role: "Stage Manager"
+      name: "Ana M Garcia"
+      person_id: "4466"
+  orchestra:
+    - instrument: "Piano"
+      performer: "David Holcenberg"
+      person_id: "21853"
+      chair: null
+    - instrument: "Bass"
+      performer: "Marc Schmied"
+      person_id: "72055"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Thomas Sefcovic"
+      person_id: "104750"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Seiver"
+      person_id: "pbp-sarahseiver"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Bill Hayes"
+      person_id: "11148"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Reid"
+      person_id: "58421"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Timothy Schadt"
+      person_id: "105097"
+      chair: null
+    - instrument: "Viola"
+      performer: "Kenneth Burward Hoy"
+      person_id: "63303"
+      chair: null
+    - instrument: "Violin"
+      performer: "Elizabeth Lim Dutton"
+      person_id: "29655"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -102,12 +279,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -131,7 +304,7 @@ sources:
 
 # The Story of My Life
 
-*Original musical · opened 19 February 2009 at the Booth Theatre (Broadway), New York*
+*Original musical · opened 19 February 2009 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -144,11 +317,12 @@ The musical debuted at Canadian Stage Company in Toronto in 2006 starring Brent 
 | --- | --- |
 | Opened | 2009-02-19 |
 | Previewed from | 2009-02-03 |
+| Previews | 19 |
 | Closed | 2009-02-22 |
-| Performances | unknown |
+| Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -159,47 +333,106 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alvin Kelby | Malcolm Gets |
 | Performer | Will Chase |
 | Performer | Malcolm Gets |
+| Thomas Weaver | Will Chase |
+| Voice of Young Alvin | Austin McKinnis |
+| Voice of Young Thomas | Alex Maizus |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alvin Kelby | Jim Stanek | Understudy/Swing |
+| Thomas Weaver | Bradley Dean | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Conductor | Sue Anschutz |
+| Conductor | David Holcenberg |
+| Music Director | David Holcenberg |
+| Orchestrations | Jonathan Tunick |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Lisa Shriver |
+| Director | Richard Maltby Jr. |
 | director | Richard Maltby Jr. |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Scenic Designer | Angrette McCloskey, Daniel Meeker, Dustin O'Neill |
+| Assistant to the Costume Designer | MaryAnn D Smith |
+| Assistant to the Lighting Designer | James Milkey |
+| Associate Lighting Designer | Cory Pattak |
+| Costume Design | Wade Laboissonniere |
+| Lighting Design | Ken Billington, Paul Toben |
+| Projection Design | Dustin O'Neill |
+| Scenic Design | Robert Brill |
+| Sound Design | Carl Casella, Peter Fitzgerald |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate Producer | Chunsoo Shin |
+| Casting | Jay Binder, Sara Schatz |
+| Company Manager | Judith Drasner |
+| General Manager | Leonard Soloway |
+| General Press Representative | Brett Oberman, Glenna Freedman, Keith Sherman &amp; Associates, Matt Ross, Scott Klein |
+| Marketing | Type A Marketing |
+| Producer | Bud Martin, Carole L. Haber, Chase Mishkin, Jack M. Dalgleish |
 | general press representative | Glenna Freedman |
 | producer | Chunsoo Shin |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Bess Marie Glorioso |
+| Stage Manager | Ana M Garcia |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Marc Schmied |
+| Bassoon | Thomas Sefcovic |
+| Cello | Sarah Seiver |
+| Clarinet | Les Scott |
+| Drums/Percussion | Bill Hayes |
+| Piano | David Holcenberg |
+| Trumpet | John Reid, Timothy Schadt |
+| Viola | Kenneth Burward Hoy |
+| Violin | Elizabeth Lim Dutton |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Brian Hill |
+| Lyrics | Neil Bartram |
+| Music | Neil Bartram |
+| Music Coordinator | John Miller |
+| Music Copying | Emily Grishman Music Preparation |
+| Production Photographer | Aaron Epstein |
+| Production Supervisor | Arthur P Siccardi, Patrick Sullivan |
+| Subsequently Produced | The Goodspeed Opera House |
+| World Premiere | Canadian Stage Company's Berkeley Street Theatre |
 
 ## Box Office
 
@@ -237,14 +470,9 @@ Thomas begs Alvin to reveal the story of his death but Alvin tells him that this
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

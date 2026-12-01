@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1941-12-01"
       end: "1943-08-29"
@@ -541,6 +541,307 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"Finale\" Performer; \"Happy in Love\" Performer; Bandit; Couple; Fighter; The Dancer"
+      performer: "Valentinoff"
+      person_id: "pbp-valentinoff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Los Chavalilos\" Performer; Gypsy"
+      performer: "Antonio"
+      person_id: "pbp-antonio"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Los Chavalilos\" Performer; Gypsy"
+      performer: "Rosario"
+      person_id: "pbp-rosario"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Quiet Night In The Country\" Performer; \"Some More Fun In One\" Performer; \"Those Sons O' Fun\" Performer; \"Those Umbrella Men\" Performer; Cowboy Joe; Rookie"
+      performer: "Joe Besser"
+      person_id: "56235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Happy in Love\" Performer; Jiver"
+      performer: "Blackburn Twins"
+      person_id: "11683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"More Fun In One\" Performer; \"Some More Fun In One\" Performer; \"Those Sons O' Fun\" Performer; Black Mike; Navy Man"
+      performer: "Milton Charleston"
+      person_id: "80063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"More Fun In One\" Performer; \"Finale\" Singer"
+      performer: "Richard Craig"
+      person_id: "92627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Happy in Love\" Performer"
+      performer: "The Crystal Twins"
+      person_id: "pbp-thecrystaltwins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Those Sons O' Fun\" Performer; Valet"
+      performer: "Ernie D'Amato"
+      person_id: "31640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Happy In Love\" Performer; Attendant"
+      performer: "Eddie Davis"
+      person_id: "26719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Happy In Love\" Performer; Divorcee; Jiver; Madame La Rue; Ensemble"
+      performer: "Shannon Dean"
+      person_id: "99487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Those Sons O' Fun\" Performer; Scrubladies"
+      performer: "Bruce Evans"
+      person_id: "13164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Those Sons O' Fun\" Performer; Pitchman"
+      performer: "Al Ganz"
+      person_id: "1581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Those Sons O' Fun\" Performer; Paw; Porthole; Scrubladies"
+      performer: "Don Gautier"
+      person_id: "23969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Lena\" Performer; \"More Fun In One\" Performer; \"Some More Fun In One\" Performer; Lena"
+      performer: "Catherine Johnson"
+      person_id: "15397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Quiet Night In The Country\" Performer; \"Retired Business Man\" Performer; \"Those Sons O' Fun\" Performer; Conscientious Objector; Deadeye Dick; Dumbo; Poopdeck"
+      performer: "Chic Johnson"
+      person_id: "17590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Some More Fun In One\" Performer; Bowler"
+      performer: "John Keno"
+      person_id: "57876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Quiet Night In The Country\" Performer; \"Those Sons O' Fun\" Performer; \"Those Umbrella Men\" Performer; At the Baby Grand; Call Boy; Head Usher; Maestro"
+      performer: "Frank Libuse"
+      person_id: "35680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Quiet Night In The Country\" Performer; \"More Fun In One\" Performer; \"Some More Fun In One\" Performer; \"Those Sons O' Fun\" Performer; Bartender; Sergeant"
+      performer: "James Little"
+      person_id: "51819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Happy In Love\" Performer; \"More Fun In One\" Performer"
+      performer: "Helen Magna"
+      person_id: "45403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Some More Fun In One\" Performer; Ensemble"
+      performer: "Virginia McCurdy"
+      person_id: "107962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Those Sons O' Fun\" Performer; Pitchman"
+      performer: "Al Meyers"
+      person_id: "1638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Quiet Night In The Country\" Performer; Jiver; \"Finale\" Dancer; Ensemble"
+      performer: "Jean Moorehead"
+      person_id: "53675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Happy in Love\" Performer"
+      performer: "The Mullen Twins"
+      person_id: "pbp-themullentwins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Happy In Love\" Performer; \"It's a New Kind of Thing\" Performer; \"Manuelo\" Performer; Hattie; Sheriff"
+      performer: "Wynn Murray"
+      person_id: "112162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Happy In Love\" Performer; Attendant; Maid"
+      performer: "Kitty Murray"
+      person_id: "64038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Quiet Night In The Country\" Performer; \"Fun In One\" Performer; \"More Fun In One\" Performer; \"Some More Fun In One\" Performer; \"Those Sons O' Fun\" Performer; Captain; Gentleman Jim; Husband; The Master Mind"
+      performer: "Ole Olsen"
+      person_id: "85708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Those Sons O' Fun\" Performer; Ensemble"
+      performer: "Eleanor Parr"
+      person_id: "29128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Those Sons O' Fun\" Performer; Mexican Pete"
+      performer: "Shorty Renna"
+      person_id: "99995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Happy In Love\" Performer; Couple; Little Nell; Ensemble"
+      performer: "Diane Sinclair"
+      person_id: "23410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Happy in Love\" Performer"
+      performer: "The Statler Twins"
+      person_id: "pbp-thestatlertwins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Happy In Love\" Performer; Bandit; Fighter"
+      performer: "Jack Whitney"
+      person_id: "50750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Biltmorette; Ensemble"
+      performer: "Joan Baker"
+      person_id: "55815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Carter &amp; Bowie"
+      person_id: "pbp-carterampbowie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "H. Magna &amp; Sprenger"
+      person_id: "pbp-hmagnaampsprenger"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prospector"
+      performer: "Moran &amp; Wiser"
+      person_id: "pbp-moranampwiser"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Parker &amp; Porthole"
+      person_id: "pbp-parkerampporthole"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maw; Ensemble"
+      performer: "Winifred Seeley"
+      person_id: "111979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Army Hostess; Ensemble"
+      performer: "Eileen Shirley"
+      person_id: "28809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Admiral; Scrubladies; Volunteer"
+      performer: "Don Tomkins"
+      person_id: "24123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Watson &amp; O'Rourke"
+      person_id: "pbp-watsonamporourke"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Al Anthony"
+      person_id: "pbp-alanthony"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Singer; Ensemble"
+      performer: "Trudy Burke"
+      person_id: "106248"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -565,6 +866,30 @@ people:
       role: "vocal music arranger"
       name: "Pembroke Davenport"
       person_id: "88741"
+    - department: "music"
+      role: "Conductor"
+      name: "Frank Libuse"
+      person_id: "35680"
+    - department: "music"
+      role: "\"La Cancion de las Flores\" Composer"
+      name: "Silvio Masciarelli"
+      person_id: "100255"
+    - department: "music"
+      role: "Interpolated Dance Music"
+      name: "Will Irwin"
+      person_id: "109984"
+    - department: "music"
+      role: "Orchestration"
+      name: "Domenico Savino"
+      person_id: "23862"
+    - department: "music"
+      role: "Musical Director"
+      name: "John L McManus"
+      person_id: "57928"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Pembroke Davenport"
+      person_id: "88741"
     - department: "direction"
       role: "director (stage director)"
       name: "Dennis Murray"
@@ -573,14 +898,44 @@ people:
       role: "choreographer"
       name: "Robert Alton"
       person_id: "93688"
+    - department: "direction"
+      role: "Director"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Dennis Murray"
+      person_id: "23058"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Alton"
+      person_id: "93688"
     - department: "design"
       role: "scenic designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew:
     - role: "assistant stage manager"
       name: "Donald Irving Green"
@@ -588,8 +943,33 @@ people:
     - role: "stage manager"
       name: "Milton Stern"
       person_id: "80149"
+    - role: "Stage Manager"
+      name: "Milton Stern"
+      person_id: "80149"
+    - role: "Assistant Stage Manager"
+      name: "Donald Irving Green"
+      person_id: "24279"
+    - role: "Stage Manager"
+      name: "Betty Arnold"
+      person_id: "pbp-bettyarnold"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "June Johnson"
+      person_id: "61442"
+      character: "\"A Quiet Night In The Country\" Performer; \"A Quiet Night in the Country\" Performer"
+    - role: "Replacement Performer"
+      name: "Carol Murphy"
+      person_id: "14787"
+      character: "\"Finale\" Dancer"
+    - role: "Replacement Performer"
+      name: "Jack Whitney"
+      person_id: "50750"
+      character: "\"Finale\" Dancer"
+    - role: "Replacement Performer"
+      name: "Stella Clausen"
+      person_id: "pbp-stellaclausen"
+      character: "Ensemble"
 box_office:
   source: null
   first_week: null
@@ -647,7 +1027,7 @@ sources:
 
 # Sons o' Fun
 
-*Original musical · opened 01 December 1941 at the Winter Garden Theatre (Broadway), New York*
+*Original musical · opened 01 December 1941 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -659,11 +1039,12 @@ Sons o' Fun is a musical revue written by the comedy team of Olsen and Johnson, 
 | --- | --- |
 | Opened | 1941-12-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-08-29 |
 | Performances | 742 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -674,8 +1055,16 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "A Quiet Night In The Country" Performer; "Fun In One" Performer; "More Fun In One" Performer; "Some More Fun In One" Performer; "Those Sons O' Fun" Performer; Captain; Gentleman Jim; Husband; The Master Mind | Ole Olsen |
+| "A Quiet Night In The Country" Performer; "More Fun In One" Performer; "Some More Fun In One" Performer; "Those Sons O' Fun" Performer; Bartender; Sergeant | James Little |
+| "A Quiet Night In The Country" Performer; "Retired Business Man" Performer; "Those Sons O' Fun" Performer; Conscientious Objector; Deadeye Dick; Dumbo; Poopdeck | Chic Johnson |
+| "A Quiet Night In The Country" Performer; "Some More Fun In One" Performer; "Those Sons O' Fun" Performer; "Those Umbrella Men" Performer; Cowboy Joe; Rookie | Joe Besser |
+| "A Quiet Night In The Country" Performer; "Those Sons O' Fun" Performer; "Those Umbrella Men" Performer; At the Baby Grand; Call Boy; Head Usher; Maestro | Frank Libuse |
+| "A Quiet Night In The Country" Performer; Jiver; "Finale" Dancer; Ensemble | Jean Moorehead |
 | "Finale" Dancer | Jean Moorehead |
+| "Finale" Performer; "Happy in Love" Performer; Bandit; Couple; Fighter; The Dancer | Valentinoff |
 | "Finale" Singer | Richard Craig |
+| "Finale" Singer; Ensemble | Trudy Burke |
 | "Happy In Love" Performer | Statler Twins |
 | "Happy In Love" Performer | Wynn Murray |
 | "Happy In Love" Performer | Blackburn Twins |
@@ -683,10 +1072,28 @@ No pre-Broadway engagement recorded.
 | "Happy In Love" Performer | Eddie Davis |
 | "Happy In Love" Performer | Jack Whitney |
 | "Happy In Love" Performer | Mullen Twins |
+| "Happy in Love" Performer | The Crystal Twins |
+| "Happy in Love" Performer | The Mullen Twins |
+| "Happy in Love" Performer | The Statler Twins |
+| "Happy In Love" Performer; "It's a New Kind of Thing" Performer; "Manuelo" Performer; Hattie; Sheriff | Wynn Murray |
+| "Happy In Love" Performer; "More Fun In One" Performer | Helen Magna |
+| "Happy In Love" Performer; Attendant | Eddie Davis |
+| "Happy In Love" Performer; Attendant; Maid | Kitty Murray |
+| "Happy In Love" Performer; Bandit; Fighter | Jack Whitney |
+| "Happy In Love" Performer; Couple; Little Nell; Ensemble | Diane Sinclair |
+| "Happy In Love" Performer; Divorcee; Jiver; Madame La Rue; Ensemble | Shannon Dean |
+| "Happy in Love" Performer; Jiver | Blackburn Twins |
+| "Lena" Performer; "More Fun In One" Performer; "Some More Fun In One" Performer; Lena | Catherine Johnson |
 | "Los Chavalillos" Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| "Los Chavalilos" Performer; Gypsy | Antonio |
+| "Los Chavalilos" Performer; Gypsy | Rosario |
 | "More Fun In One" Performer | Helen Magna |
+| "More Fun In One" Performer; "Finale" Singer | Richard Craig |
+| "More Fun In One" Performer; "Some More Fun In One" Performer; "Those Sons O' Fun" Performer; Black Mike; Navy Man | Milton Charleston |
 | "Some More Fun In One" Performer | Gloria Crystal |
 | "Some More Fun In One" Performer | John Keno |
+| "Some More Fun In One" Performer; Bowler | John Keno |
+| "Some More Fun In One" Performer; Ensemble | Virginia McCurdy |
 | "Those Sons O' Fun" Performer | Bill Moran |
 | "Those Sons O' Fun" Performer | Bruce Evans |
 | "Those Sons O' Fun" Performer | Al Ganz |
@@ -695,10 +1102,20 @@ No pre-Broadway engagement recorded.
 | "Those Sons O' Fun" Performer | John Howes |
 | "Those Sons O' Fun" Performer | Martha Rawlins |
 | "Those Sons O' Fun" Performer | Paul Walton |
+| "Those Sons O' Fun" Performer; Ensemble | Eleanor Parr |
+| "Those Sons O' Fun" Performer; Mexican Pete | Shorty Renna |
+| "Those Sons O' Fun" Performer; Paw; Porthole; Scrubladies | Don Gautier |
+| "Those Sons O' Fun" Performer; Pitchman | Al Ganz |
+| "Those Sons O' Fun" Performer; Pitchman | Al Meyers |
+| "Those Sons O' Fun" Performer; Scrubladies | Bruce Evans |
+| "Those Sons O' Fun" Performer; Valet | Ernie D'Amato |
 | "Those Umbrella Men" Performer | Joe Besser |
+| Admiral; Scrubladies; Volunteer | Don Tomkins |
+| Army Hostess; Ensemble | Eileen Shirley |
 | Biltmorette | Beverly Sweet |
 | Biltmorette | Edna Isenburg |
 | Biltmorette | Joan Baker |
+| Biltmorette; Ensemble | Joan Baker |
 | Black Mike | Milton Charleston |
 | Couple | Diane Sinclair |
 | Divorcee | Shannon Dean |
@@ -724,10 +1141,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Peter Nielson |
 | Ensemble | Phil Clavadetscher |
 | Ensemble | Ronda Dale |
+| Ensemble | Al Anthony |
 | Gentleman Jim | Ole Olsen |
 | Head Usher | Frank Libuse |
 | Lena | Catherine Johnson |
 | Maid | Kitty Murray |
+| Maw; Ensemble | Winifred Seeley |
 | Mexican Pete | Shorty Renna |
 | Paw | Don Gautier |
 | Pitchman | Al Meyers |
@@ -741,7 +1160,12 @@ No pre-Broadway engagement recorded.
 | Principal | Ivan Kirov |
 | Principal | Parker  Porthole |
 | Principal | Ben Beri |
+| Principal | Carter &amp; Bowie |
+| Principal | H. Magna &amp; Sprenger |
+| Principal | Parker &amp; Porthole |
+| Principal | Watson &amp; O'Rourke |
 | Prospector | Moran  Wiser |
+| Prospector | Moran &amp; Wiser |
 | Scrubladies | Don Tompkins |
 | Sergeant | James Little |
 | Soloist | Margot Brander |
@@ -754,10 +1178,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "A Quiet Night In The Country" Performer; "A Quiet Night in the Country" Performer | June Johnson | Replacement Performer |
+| "Finale" Dancer | Carol Murphy | Replacement Performer |
+| "Finale" Dancer | Jack Whitney | Replacement Performer |
+| Ensemble | Stella Clausen | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| "La Cancion de las Flores" Composer | Silvio Masciarelli |
+| Conductor | Frank Libuse |
+| Interpolated Dance Music | Will Irwin |
+| Musical Director | John L McManus |
+| Orchestration | Domenico Savino |
+| Vocal Arrangements | Pembroke Davenport |
 | composer (additional music) | Jay Levison |
 | lyricist | Jack Yellen |
 | music arranger | Domenico Savino |
@@ -768,6 +1207,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Alton |
+| Director | Eddie Dowling |
+| Stage Director | Dennis Murray |
 | choreographer | Robert Alton |
 | director (stage director) | Dennis Murray |
 
@@ -775,12 +1217,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Lighting Design | Eddie Dowling |
+| Scenic Design | Raoul Pène+Du+Bois |
 | scenic designer | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Joe Flynn |
+| Company Manager | Lawrence Shubert Lawrence, Jr. |
+| Press Representative | Claude Greneker |
+| Producer | JJ Shubert, Lee Shubert |
 | assistant press representative | Joe Flynn |
 | company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | C P Greneker |
@@ -790,6 +1239,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Donald Irving Green |
+| Stage Manager | Betty Arnold, Milton Stern |
 | assistant stage manager | Donald Irving Green |
 | stage manager | Milton Stern |
 
@@ -801,6 +1252,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Music | Jay Levison |
+| Additional music | Ray Evans |
+| Book | Chic Johnson, Hal Block, Ole Olsen |
+| Lyrics | Jack Yellen, Sammy Fain |
+| Music | Jack Yellen, Sammy Fain |
+| Musical Arrangements | Charles C Cooke, Domenico Savino |
+| Production Supervisor | Harry Kaufman |
+| Technical Advisor to Mr. du Bois | Albert A Ostrander |
 | assistant to mr. alton | Roy Dodge |
 | assistant to mr. du bois | Joseph Fretwell III |
 | assistant to mr. kaufman | Archie Thomson |

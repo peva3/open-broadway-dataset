@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-04-16"
   opening: "1985-04-29"
   closing: "1985-07-21"
 counts:
-  previews: null
+  previews: 19
   performances: 93
   intermissions: 0
 runtime_minutes: null
@@ -135,7 +135,49 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Angela Lynton; Lady Frinton"
+      performer: "Betty Low"
+      person_id: "10710"
+      covers: null
+      start: null
+      end: null
+    - character: "Reverend Ernest Lynton"
+      performer: "George Ede"
+      person_id: "38666"
+      covers: null
+      start: null
+      end: null
+    - character: "John Willocks"
+      performer: "John Patrick Hurley"
+      person_id: "58310"
+      covers: null
+      start: null
+      end: null
+    - character: "Hon. Mrs. W. Tatham; Kitty Lake"
+      performer: "Sybil Lines"
+      person_id: "102477"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Grenham"
+      performer: "Peter Pagan"
+      person_id: "89370"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Wells; Martin Steele; Morton; Roberts"
+      performer: "David Silber"
+      person_id: "22288"
+      covers: null
+      start: null
+      end: null
+    - character: "Hon. William Tatham"
+      performer: "Steven Sutherland"
+      person_id: "101719"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -143,8 +185,20 @@ people:
       role: "composer (incidental music)"
       name: "David Filman"
       person_id: "21730"
+    - department: "music"
+      role: "Incidental Music"
+      name: "David Filman"
+      person_id: "21730"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "David Filman"
+      person_id: "21730"
     - department: "direction"
       role: "director"
+      name: "Clifford Williams"
+      person_id: "19124"
+    - department: "direction"
+      role: "Director"
       name: "Clifford Williams"
       person_id: "19124"
     - department: "design"
@@ -171,6 +225,34 @@ people:
       role: "wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Finlay James"
+      person_id: "33768"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judith Bland"
+      person_id: "60674"
+    - department: "design"
+      role: "Miss Colbert's Scene One Costume Design"
+      name: "Tracy Mills"
+      person_id: "pbp-tracymills"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jan Nebozenko"
+      person_id: "52422"
+    - department: "design"
+      role: "Hair Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Douglas Urbanski"
@@ -179,6 +261,24 @@ people:
       name: "Duncan C Weldon"
       person_id: "25925"
     - role: "associate producer"
+      name: "John Roberdeau"
+      person_id: "58441"
+    - role: "Producer"
+      name: "Douglas Urbanski"
+      person_id: "25757"
+    - role: "Producer"
+      name: "Karl Allison"
+      person_id: "pbp-karlallison"
+    - role: "Producer"
+      name: "Bryan Bantry"
+      person_id: "pbp-bryanbantry"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Associate Producer"
+      name: "Robert Michael Geisler"
+      person_id: "pbp-robertmichaelgeisler"
+    - role: "Associate Producer"
       name: "John Roberdeau"
       person_id: "58441"
   crew:
@@ -191,6 +291,15 @@ people:
     - role: "stage manager"
       name: "William Weaver"
       person_id: "111687"
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Stage Manager"
+      name: "William Weaver"
+      person_id: "111687"
+    - role: "Assistant Stage Manager"
+      name: "David Silber"
+      person_id: "22288"
   orchestra: []
   replacements: []
 box_office:
@@ -256,11 +365,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -297,7 +403,8 @@ The play premiered in London in 1923, has been revived both in the West End and 
 | Field | Value |
 | --- | --- |
 | Opened | 1985-04-29 |
-| Previewed from | — |
+| Previewed from | 1985-04-16 |
+| Previews | 19 |
 | Closed | 1985-07-21 |
 | Performances | 93 |
 | Intermissions | 0 |
@@ -333,24 +440,46 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angela Lynton; Lady Frinton | Betty Low | Understudy/Swing |
+| Arthur Wells; Martin Steele; Morton; Roberts | David Silber | Understudy/Swing |
+| Hon. Mrs. W. Tatham; Kitty Lake | Sybil Lines | Understudy/Swing |
+| Hon. William Tatham | Steven Sutherland | Understudy/Swing |
+| John Willocks | John Patrick Hurley | Understudy/Swing |
+| Lord Grenham | Peter Pagan | Understudy/Swing |
+| Reverend Ernest Lynton | George Ede | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | David Filman |
+| Incidental Music Arrangements | David Filman |
 | composer (incidental music) | David Filman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Williams |
 | director | Clifford Williams |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Judith Bland |
+| Hair Design | David H Lawrence |
+| Lighting Design | Natasha Katz |
+| Miss Colbert's Scene One Costume Design | Tracy Mills |
+| Scenic Design | Finlay James |
+| Sound Design | Jan Nebozenko |
+| Wig Design | Paul Huntley |
 | costume designer | Judith Bland |
 | hair designer | David H Lawrence |
 | lighting designer | Natasha Katz |
@@ -362,6 +491,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Company Manager | Susan Sampliner |
+| Associate Producer | John Roberdeau, Robert Michael Geisler |
+| Casting | Hughes / Moss Casting |
+| General Manager | Kingwill &amp; Goossen, Inc. |
+| General Press Representative | Adrian Bryan Brown, Cindy Valk, Joshua Ellis, Keith Sherman, Solters / Roskin / Friedman, Inc. |
+| Producer | Bryan Bantry, Douglas Urbanski, James M Nederlander, Karl Allison |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Susan Sampliner |
 | associate producer | John Roberdeau |
@@ -375,6 +511,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Silber |
+| Production Stage Manager | Warren Crane |
+| Stage Manager | William Weaver |
 | assistant stage manager | David Silber |
 | production stage manager | Warren Crane |
 | stage manager | William Weaver |
@@ -387,6 +526,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| London Production Photographer | Zoë Dominic |
+| New York Production Photographer | Martha Swope |
+| Produced in Association with | Duncan C Weldon, Jerome Minskoff, Lionel Becker, Paul Gregg |
+| Writer | Frederick Lonsdale |
 | playwright | Frederick Lonsdale |
 | theatre owner / operator | The Messrs Nederlander |
 
@@ -422,14 +565,10 @@ Meanwhile, Lady Frinton manoeuvres to lure Lord Grenham into a marriage. Margot,
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

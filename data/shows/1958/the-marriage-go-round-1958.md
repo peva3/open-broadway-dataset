@@ -66,12 +66,27 @@ people:
       role: "director"
       name: "Joseph Anthony"
       person_id: "59389"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Anthony"
+      person_id: "59389"
     - department: "design"
       role: "lighting designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
+      name: "Paul Gregory"
+      person_id: "87649"
+    - role: "Producer"
       name: "Paul Gregory"
       person_id: "87649"
   crew:
@@ -81,6 +96,15 @@ people:
     - role: "assistant stage manager"
       name: "Paul Ashley"
       person_id: "87433"
+    - role: "Stage Manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Assistant Stage Manager"
+      name: "Paul Ashley"
+      person_id: "87433"
+    - role: "Stage Manager"
+      name: "Grant Gordon"
+      person_id: "41811"
   orchestra: []
   replacements: []
 box_office:
@@ -185,6 +209,7 @@ The play was inspired by a suggestion that dancer Isadora Duncan supposedly made
 | --- | --- |
 | Opened | 1958-10-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-02-13 |
 | Performances | 431 |
 | Intermissions | 0 |
@@ -211,6 +236,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -219,18 +248,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Anthony |
 | director | Joseph Anthony |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | lighting designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Helen Hoerle |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Ben Kornzweig, Robert E Feinberg |
+| Producer | Paul Gregory |
 | company manager | Helen Hoerle |
 | general press representative | Karl Bernstein |
 | press representative | Ben Kornzweig |
@@ -240,6 +276,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Paul Ashley |
+| Stage Manager | Bill Ross, Grant Gordon |
 | assistant stage manager | Paul Ashley |
 | stage manager | Bill Ross |
 
@@ -251,6 +289,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Leslie Stevens |
 | assistant to mr. oenslager | Klaus Holm |
 | playwright | "iii" Leslie Stevens |
 | theatre owner / operator | The Shubert Organization |

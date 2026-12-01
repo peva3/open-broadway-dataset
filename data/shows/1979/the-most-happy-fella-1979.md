@@ -10,17 +10,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-09-20"
   opening: "1979-10-11"
   closing: "1979-11-25"
 counts:
-  previews: null
+  previews: 23
   performances: 53
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1979-10-11"
       end: "1979-11-25"
@@ -304,7 +304,225 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Max; Neighbor"
+      performer: "Steven Alex Cole"
+      person_id: "101616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor; The Priest"
+      performer: "Lawrence Asher"
+      person_id: "65245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clem; Neighbor"
+      performer: "Dean Badolato"
+      person_id: "22557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor; The Bus Driver"
+      performer: "Michael Capes"
+      person_id: "78518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor; Sheriff"
+      performer: "Stephen Dubov"
+      person_id: "101251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Busboy; Neighbor"
+      performer: "Tim Flavin"
+      person_id: "104945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor; Waitress"
+      performer: "Karen Giombetti"
+      person_id: "61783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor; The Brakeman; The Cashier"
+      performer: "Bill Hastings"
+      person_id: "11146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor"
+      performer: "D Michael Heath"
+      person_id: "20358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Doctor"
+      performer: "Joe McGrath"
+      person_id: "56420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake; Neighbor"
+      performer: "David Miles"
+      person_id: "22065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Postman"
+      performer: "Dan O'Sullivan"
+      person_id: "20719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor; Waitress"
+      performer: "Tina Paul"
+      person_id: "105142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor; Waitress"
+      performer: "D'arcy Phifer"
+      person_id: "20302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor; Neighbor's Lady"
+      performer: "Dee Etta Rowe"
+      person_id: "22766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor"
+      performer: "Bonnie Simmons"
+      person_id: "12449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor; Neighbor's Lady"
+      performer: "Jane Warsaw"
+      person_id: "52797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor; Neighbor's Lady"
+      performer: "Sally Williams"
+      person_id: "98003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al; Neighbor"
+      performer: "Kevin Wilson"
+      person_id: "63728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor; Waitress"
+      performer: "Smith Wordes"
+      person_id: "100432"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Philip Jerry"
+      person_id: "89754"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Laurie Scandurra"
+      person_id: "65200"
+      covers: null
+      start: null
+      end: null
+    - character: "The Postman"
+      performer: "Lawrence Asher"
+      person_id: "65245"
+      covers: null
+      start: null
+      end: null
+    - character: "Clem"
+      performer: "Michael Capes"
+      person_id: "78518"
+      covers: null
+      start: null
+      end: null
+    - character: "Ciccio"
+      performer: "Richard Croft"
+      person_id: "92630"
+      covers: null
+      start: null
+      end: null
+    - character: "Al"
+      performer: "Stephen Dubov"
+      person_id: "101251"
+      covers: null
+      start: null
+      end: null
+    - character: "Jake"
+      performer: "D Michael Heath"
+      person_id: "20358"
+      covers: null
+      start: null
+      end: null
+    - character: "Herman"
+      performer: "David Miles"
+      person_id: "22065"
+      covers: null
+      start: null
+      end: null
+    - character: "Pasquale"
+      performer: "Dan O'Sullivan"
+      person_id: "20719"
+      covers: null
+      start: null
+      end: null
+    - character: "Cleo"
+      performer: "Dee Etta Rowe"
+      person_id: "22766"
+      covers: null
+      start: null
+      end: null
+    - character: "Giuseppe; The Doctor"
+      performer: "Franco Spoto"
+      person_id: "35134"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe; The Cashier"
+      performer: "Richard White"
+      person_id: "93259"
+      covers: null
+      start: null
+      end: null
+    - character: "Marie"
+      performer: "Carla Wilkins"
+      person_id: "14439"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -328,8 +546,28 @@ people:
       role: "lyricist"
       name: "Frank Loesser"
       person_id: "35685"
+    - department: "music"
+      role: "Musical Director"
+      name: "Andrew Meltzer"
+      person_id: "4765"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Alfonso Cavaliere"
+      person_id: "2838"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "choreographer"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Choreographer"
       name: "Graciela Daniele"
       person_id: "41747"
     - department: "design"
@@ -340,6 +578,18 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
   producers:
     - role: "producer (in association with)"
       name: "Inc. Emhan"
@@ -350,6 +600,18 @@ people:
     - role: "producer"
       name: "Sherwin M Goldman"
       person_id: "99841"
+    - role: "Producer"
+      name: "Sherwin M Goldman"
+      person_id: "99841"
+    - role: "Producer"
+      name: "Michigan Opera Theatre"
+      person_id: "79462"
+    - role: "Producer"
+      name: "Emhan, Inc."
+      person_id: "pbp-emhaninc"
+    - role: "Assistant Producer"
+      name: "Virginia Hymes"
+      person_id: "107909"
   crew:
     - role: "stage manager"
       name: "Ben Janney"
@@ -358,6 +620,15 @@ people:
       name: "Herb Vogler"
       person_id: "46505"
     - role: "assistant stage manager"
+      name: "Philip Jerry"
+      person_id: "89754"
+    - role: "Production Stage Manager"
+      name: "Herb Vogler"
+      person_id: "46505"
+    - role: "Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Assistant Stage Manager"
       name: "Philip Jerry"
       person_id: "89754"
   orchestra: []
@@ -406,11 +677,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -435,7 +703,7 @@ sources:
 
 # The Most Happy Fella
 
-*Revival musical · opened 11 October 1979 at the Majestic Theatre (Broadway), New York*
+*Revival musical · opened 11 October 1979 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -447,12 +715,13 @@ It was broadcast in a live telecast of The Ed Sullivan Show on Sunday, October 2
 | Field | Value |
 | --- | --- |
 | Opened | 1979-10-11 |
-| Previewed from | — |
+| Previewed from | 1979-09-20 |
+| Previews | 23 |
 | Closed | 1979-11-25 |
 | Performances | 53 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -463,20 +732,27 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Al; Neighbor | Kevin Wilson |
 | Bus Driver | Michael Capes |
 | Busboy | Tim Flavin |
+| Busboy; Neighbor | Tim Flavin |
 | Cashier Brakeman | Bill Hastings |
 | Ciccio | Franco Spoto |
+| Clem; Neighbor | Dean Badolato |
 | Cleo | Louisa Flaningam |
 | Doctor | Joe McGrath |
 | Giuseppe | Gene Varrone |
 | Herman | Dennis Warning |
 | Jake | David Miles |
+| Jake; Neighbor | David Miles |
 | Joe | Richard Muenz |
 | Marie | Adrienne Leonetti |
+| Max; Neighbor | Steven Alex Cole |
 | Neighbor | Tina Paul |
+| Neighbor | Bonnie Simmons |
 | Neighbor | Candace Rogers |
 | Neighbor | Carla Wilkins |
+| Neighbor | D Michael Heath |
 | Neighbor | Dean Badolato |
 | Neighbor | Dee Etta Rowe |
 | Neighbor | Kevin Wilson |
@@ -491,6 +767,17 @@ No pre-Broadway engagement recorded.
 | Neighbor/Neighbors' Neighbor | D Michael Heath |
 | Neighbor/Neighbors' Neighbor | Karen Giombetti |
 | Neighbor/Neighbors' Neighbor | Sally Williams |
+| Neighbor; Neighbor's Lady | Dee Etta Rowe |
+| Neighbor; Neighbor's Lady | Jane Warsaw |
+| Neighbor; Neighbor's Lady | Sally Williams |
+| Neighbor; Sheriff | Stephen Dubov |
+| Neighbor; The Brakeman; The Cashier | Bill Hastings |
+| Neighbor; The Bus Driver | Michael Capes |
+| Neighbor; The Priest | Lawrence Asher |
+| Neighbor; Waitress | Smith Wordes |
+| Neighbor; Waitress | Tina Paul |
+| Neighbor; Waitress | D'arcy Phifer |
+| Neighbor; Waitress | Karen Giombetti |
 | Neighbors' Lady | Jane Warsaw |
 | Pasquale | Darren Nimnicht |
 | Performer | Laurie Scandurra |
@@ -498,6 +785,8 @@ No pre-Broadway engagement recorded.
 | Postman | Dan O'Sullivan |
 | Rosabella | Linda Michele |
 | Rosabella | Sharon Daniels |
+| The Doctor | Joe McGrath |
+| The Postman | Dan O'Sullivan |
 | The Priest | Lawrence Asher |
 | Tony | Frederick Burchinal |
 | Tony | Giorgio Tozzi |
@@ -507,12 +796,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Al | Stephen Dubov | Understudy/Swing |
+| Ciccio | Richard Croft | Understudy/Swing |
+| Clem | Michael Capes | Understudy/Swing |
+| Cleo | Dee Etta Rowe | Understudy/Swing |
+| Giuseppe; The Doctor | Franco Spoto | Understudy/Swing |
+| Herman | David Miles | Understudy/Swing |
+| Jake | D Michael Heath | Understudy/Swing |
+| Joe; The Cashier | Richard White | Understudy/Swing |
+| Marie | Carla Wilkins | Understudy/Swing |
+| Pasquale | Dan O'Sullivan | Understudy/Swing |
+| Swing | Laurie Scandurra | Understudy/Swing |
+| Swing | Philip Jerry | Understudy/Swing |
+| The Postman | Lawrence Asher | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Alfonso Cavaliere |
+| Music Orchestrations | Don Walker |
+| Musical Director | Andrew Meltzer |
 | associate conductor | Al Cavaliere |
 | conductor | Eric Stern |
 | lyricist | Frank Loesser |
@@ -523,12 +833,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Graciela Daniele |
+| Director | Jack O'Brien |
 | choreographer | Graciela Daniele |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | Gilbert V. Hemsley Jr. |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | Nancy Potts |
 | scenic designer | Douglas W Schmidt |
 
@@ -536,6 +851,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Assistant Producer | Virginia Hymes |
+| Casting | Johnson Liff Associates |
+| General Manager | Mario De Maria |
+| General Press Representative | The Merlin Group, Ltd. |
+| Press Representative | Becky Flora, Glen Gary, Marguerite Wolfe |
+| Producer | Emhan, Inc., Michigan Opera Theatre, Sherwin M Goldman |
 | advertising | Lawrence Weiner And Associates |
 | casting | Johnson Liff Associates |
 | general manager | Mario De Maria |
@@ -548,6 +870,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Philip Jerry |
+| Production Stage Manager | Herb Vogler |
+| Stage Manager | Ben Janney |
 | assistant stage manager | Philip Jerry |
 | production stage manager | Herb Vogler |
 | stage manager | Ben Janney |
@@ -560,6 +885,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "They Knew What They Wanted" by | Sidney Howard |
+| Book | Frank Loesser |
+| Conducted | Eric Stern |
+| Dance Captain | Tina Paul |
+| Lyrics | Frank Loesser |
+| Music | Frank Loesser |
+| Music Contractor | Seymour Red Press |
 | dance captain | Tina Paul |
 | music contractor | "Red" Seymour Press |
 | source material (based on film) | Sidney Howard |
@@ -598,14 +930,12 @@ In Tony's barn a short time later, Cleo hints to Herman that she may be leaving 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

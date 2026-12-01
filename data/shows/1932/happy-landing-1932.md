@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-03-26"
-  closing: null
+  closing: "1932-04-16"
 counts:
   previews: null
   performances: 26
@@ -22,7 +22,7 @@ venues:
     - name: "Chanin's 46th Street Theatre"
       city: "New York"
       start: "1932-03-26"
-      end: null
+      end: "1932-04-16"
       note: null
   pre_broadway:
     flagged: false
@@ -205,6 +205,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Knobb; Radio Announcer"
+      performer: "Nolan Leary"
+      person_id: "85137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Platt; News Cameraman"
+      performer: "Banfield Taylor"
+      person_id: "8097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Lady Justine Jordan"
+      person_id: "pbp-ladyjustinejordan"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,10 +234,20 @@ people:
       role: "director (staging)"
       name: "Lawrence Marston"
       person_id: "65348"
+    - department: "direction"
+      role: "Staging"
+      name: "Lawrence Marston"
+      person_id: "65348"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -253,7 +284,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -283,12 +313,13 @@ sources:
 | --- | --- |
 | Opened | 1932-03-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-04-16 |
 | Performances | 26 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Chanin's 46th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -311,6 +342,8 @@ No pre-Broadway engagement recorded.
 | Major Green | Thomas Reynolds |
 | Miss Bond | Anne Carpenger |
 | Miss Crawford | Marjorie Wood |
+| Mr. Knobb; Radio Announcer | Nolan Leary |
+| Mr. Platt; News Cameraman | Banfield Taylor |
 | Mrs. Thomas W. Dumont | Lenore Chippendale |
 | News Cameraman | Banfield Taylor |
 | Norma Landis | Catherine Dale Owen |
@@ -320,6 +353,7 @@ No pre-Broadway engagement recorded.
 | Reporter | Harold Bolton |
 | Reporter | Justine Jordan |
 | Reporter | Randolph Hale |
+| Reporter | Lady Justine Jordan |
 | Robert Willis Granville | Harold Heaton |
 | Russell Whiting | William David |
 | Sam Taylor | Edwin Redding |
@@ -330,6 +364,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -338,6 +376,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lawrence Marston |
 | director (staging) | Lawrence Marston |
 
 ## Design
@@ -348,6 +387,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -362,6 +402,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John B Hymer, William Edwin Barry |
 | playwright | John B Hymer |
 
 ## Box Office
@@ -382,7 +423,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

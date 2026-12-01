@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-12-28"
-  closing: null
+  closing: "1930-11-01"
 counts:
   previews: null
   performances: 352
@@ -22,7 +22,7 @@ venues:
     - name: "Playhouse Theatre"
       city: "New York"
       start: "1929-12-28"
-      end: null
+      end: "1930-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -94,8 +94,16 @@ people:
       role: "director"
       name: "Grace George"
       person_id: "41514"
+    - department: "direction"
+      role: "Director"
+      name: "Grace George"
+      person_id: "41514"
     - department: "design"
       role: "scenic designer"
+      name: "Livingston Platt"
+      person_id: "68124"
+    - department: "design"
+      role: "Scenic Design"
       name: "Livingston Platt"
       person_id: "68124"
   producers: []
@@ -103,8 +111,35 @@ people:
     - role: "stage manager"
       name: "Lowell Gilmore"
       person_id: "69692"
+    - role: "Stage Manager"
+      name: "Lowell Gilmore"
+      person_id: "69692"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "May Marshall"
+      person_id: "77718"
+      character: "Alice Fraser"
+    - role: "Replacement Performer"
+      name: "Phyllis Elgar"
+      person_id: "pbp-phylliselgar"
+      character: "Elsie Fraser"
+    - role: "Replacement Performer"
+      name: "Ruth Benson Blinn"
+      person_id: "pbp-ruthbensonblinn"
+      character: "Mabel"
+    - role: "Replacement Performer"
+      name: "Lowell Gilmore"
+      person_id: "69692"
+      character: "Murdo Fraser"
+    - role: "Replacement Performer"
+      name: "Charles Campbell"
+      person_id: "16044"
+      character: "Ninian Fraser"
+    - role: "Replacement Performer"
+      name: "Craig Ward"
+      person_id: "20005"
+      character: "Philip Logan"
 box_office:
   source: null
   first_week: null
@@ -137,7 +172,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -175,12 +209,13 @@ The First Mrs. Fraser is a 1929 play by the Irish writer St. John Ervine. After 
 | --- | --- |
 | Opened | 1929-12-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-11-01 |
 | Performances | 352 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Playhouse Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -205,6 +240,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice Fraser | May Marshall | Replacement Performer |
+| Elsie Fraser | Phyllis Elgar | Replacement Performer |
+| Mabel | Ruth Benson Blinn | Replacement Performer |
+| Murdo Fraser | Lowell Gilmore | Replacement Performer |
+| Ninian Fraser | Charles Campbell | Replacement Performer |
+| Philip Logan | Craig Ward | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -213,12 +259,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Grace George |
 | director | Grace George |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Livingston Platt |
 | scenic designer | Livingston Platt |
 
 ## Producing and Management
@@ -229,6 +277,7 @@ No producing and management credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Lowell Gilmore |
 | stage manager | Lowell Gilmore |
 
 ## Orchestra
@@ -239,6 +288,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | St John Ervine |
 | playwright | St John Ervine |
 
 ## Box Office
@@ -259,7 +309,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

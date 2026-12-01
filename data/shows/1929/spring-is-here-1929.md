@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-03-11"
-  closing: null
+  closing: "1929-06-08"
 counts:
   previews: null
   performances: 104
@@ -22,7 +22,7 @@ venues:
     - name: "Alvin Theatre"
       city: "New York"
       start: "1929-03-11"
-      end: null
+      end: "1929-06-08"
       note: null
   pre_broadway:
     flagged: false
@@ -135,12 +135,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Steve Alden"
+      performer: "Richard Keene"
+      person_id: "92868"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Alfred Newman"
+      person_id: "3020"
+    - department: "music"
+      role: "Musical Director"
       name: "Alfred Newman"
       person_id: "3020"
     - department: "direction"
@@ -151,6 +162,14 @@ people:
       role: "choreographer"
       name: "Bobby Connolly"
       person_id: "12262"
+    - department: "direction"
+      role: "Director"
+      name: "Alexander Leftwich"
+      person_id: "2653"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Bobby Connolly"
+      person_id: "12262"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -159,8 +178,22 @@ people:
       role: "scenic designer"
       name: "John Wenger"
       person_id: "58811"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Wenger"
+      person_id: "58811"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
+    - role: "Producer"
+      name: "Alex A Aarons"
+      person_id: "2565"
+    - role: "Producer"
       name: "Vinton Freedley"
       person_id: "107518"
   crew: []
@@ -198,7 +231,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -240,12 +272,13 @@ Theatrical producer Josh Logan, a longtime associate of Rodgers & Hart, would op
 | --- | --- |
 | Opened | 1929-03-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-06-08 |
 | Performances | 104 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Alvin Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -268,6 +301,7 @@ No pre-Broadway engagement recorded.
 | Rita Conway | Joyce Barbour |
 | Stacy Haydon | John Hundley |
 | Steve Alden | Dick Keene |
+| Steve Alden | Richard Keene |
 | Terry Clayton | Glenn Hunter |
 | Willie Slade | Gil Squires |
 
@@ -277,16 +311,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Alfred Newman |
 | musical director | Alfred Newman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Bobby Connolly |
+| Director | Alexander Leftwich |
 | choreographer | Bobby Connolly |
 | director | Alexander Leftwich |
 
@@ -294,6 +335,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kiviette |
+| Scenic Design | John Wenger |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | John Wenger |
 
@@ -301,6 +344,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Alex A Aarons, Vinton Freedley |
 | producer | Vinton Freedley |
 
 ## Stage Crew
@@ -313,7 +357,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Owen Davis |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
 
 ## Box Office
 
@@ -333,7 +381,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

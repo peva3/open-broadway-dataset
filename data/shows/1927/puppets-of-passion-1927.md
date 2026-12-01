@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-02-24"
-  closing: null
+  closing: "1927-03-01"
 counts:
   previews: null
   performances: 12
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1927-02-24"
-      end: null
+      end: "1927-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -191,12 +191,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Maid"
+      performer: "Mrs. Charles Willard"
+      person_id: "pbp-mrscharleswillard"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "David Burton"
+      person_id: "21577"
+    - department: "direction"
+      role: "Staging"
       name: "David Burton"
       person_id: "21577"
   producers: []
@@ -236,7 +247,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -266,12 +276,13 @@ sources:
 | --- | --- |
 | Opened | 1927-02-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-03-01 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -291,6 +302,7 @@ No pre-Broadway engagement recorded.
 | First Dancer | Caddie Carr |
 | First Workingman | Chauncey Causland |
 | Maid | Charles Willard |
+| Maid | Mrs. Charles Willard |
 | Maitre D'Hotel | Eduardo Ciannelli |
 | Messenger Boy | Joseph Bascetta |
 | Second Dancer | Anne Tarshis |
@@ -311,6 +323,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -319,6 +335,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | David Burton |
 | director (staging) | David Burton |
 
 ## Design
@@ -341,6 +358,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Eduardo Ciannelli, Ernest Boyd |
+| Writer | Rosso di San Secondo |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -361,7 +380,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

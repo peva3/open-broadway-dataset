@@ -7,26 +7,26 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-21"
-  closing: null
+  closing: "1928-12-15"
 counts:
   previews: null
   performances: 29
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Gallo Opera House"
+      city: "New York"
+      start: "1928-11-21"
+      end: "1928-12-15"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Chestnut Street Opera House"
-        city: "Philadelphia"
-        start: "1928-11-21"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -632,12 +632,125 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fanny"
+      performer: "Fanny"
+      person_id: "pbp-fanny"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Private; Ensemble"
+      performer: "Ward Arnold"
+      person_id: "109427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snow Ball"
+      performer: "Mae Barnes"
+      person_id: "71505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Jackson; Ensemble"
+      performer: "Chester Bree"
+      person_id: "17530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senora Mendoza; Ensemble"
+      performer: "Mary Carney"
+      person_id: "pbp-marycarney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kitty; Ensemble"
+      performer: "Kitty Coleman"
+      person_id: "63990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Maud Florenz"
+      person_id: "76875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rookie; Ensemble"
+      performer: "Randall Fryer"
+      person_id: "91294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frenchie; Ensemble"
+      performer: "George Magis"
+      person_id: "39080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mess Sergeant; Ensemble"
+      performer: "Ned McGurn"
+      person_id: "84053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peon; Ensemble"
+      performer: "Leo Nash"
+      person_id: "66119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spanish Girl; Ensemble"
+      performer: "Valla Valentinova"
+      person_id: "106653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tough; Ensemble"
+      performer: "Ralph Walker"
+      person_id: "91218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anne Austin"
+      person_id: "5771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Efim Vitis"
+      person_id: "28698"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Max Steiner"
+      person_id: "77421"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Steiner"
+      person_id: "77421"
+    - department: "music"
+      role: "Music Orchestrations"
       name: "Max Steiner"
       person_id: "77421"
     - department: "direction"
@@ -648,6 +761,18 @@ people:
       role: "director (staging)"
       name: "Oscar Hammerstein II"
       person_id: "86224"
+    - department: "direction"
+      role: "Staging"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Busby Berkeley"
+      person_id: "13591"
+    - department: "direction"
+      role: "Research and Technical director"
+      name: "Leighton K Brill"
+      person_id: "65821"
     - department: "design"
       role: "costume designer"
       name: "Charles LeMaire"
@@ -656,8 +781,23 @@ people:
       role: "scenic designer"
       name: "Edward A Morange"
       person_id: "27645"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frank E Gates"
+      person_id: "35413"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward A Morange"
+      person_id: "27645"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
+      name: "Philip Goodman"
+      person_id: "89726"
+    - role: "Producer"
       name: "Philip Goodman"
       person_id: "89726"
   crew: []
@@ -692,13 +832,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -706,7 +843,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -724,7 +860,7 @@ sources:
 
 # Rainbow
 
-*Original musical · opened 21 November 1928 at the Chestnut Street Opera House, Philadelphia*
+*Original musical · opened 21 November 1928 at the Gallo Opera House, New York*
 
 ## Summary
 
@@ -736,20 +872,17 @@ Rainbow is a musical in two acts with music by Vincent Youmans, lyrics by Oscar 
 | --- | --- |
 | Opened | 1928-11-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-12-15 |
 | Performances | 29 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Gallo Opera House, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Chestnut Street Opera House | Philadelphia | 1928-11-21 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -785,6 +918,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Dorothy Dodd |
 | Ensemble | Dorothy Pensel |
 | Ensemble | Edith Martin |
+| Ensemble | Efim Vitis |
 | Ensemble | Efin Vitis |
 | Ensemble | Eleanor Witmar |
 | Ensemble | Emily Wentz |
@@ -802,6 +936,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Ann Austin |
 | Ensemble | Ann Constance |
 | Ensemble | Jean Watson |
+| Ensemble | Anne Austin |
 | Ensemble | John Perkins |
 | Ensemble | Kitty Coleman |
 | Ensemble | La Vergne Evans |
@@ -824,22 +959,35 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Rowena Scott |
 | Ensemble | Ruby Nevins |
 | Ensemble | Ruth Martin |
+| Fanny | Fanny |
 | First Private | Stewart Edwards |
 | Frenchie | George Magis |
+| Frenchie; Ensemble | George Magis |
 | Harry Stanton | Allan Prior |
 | Hattie | Sadie Black |
+| Kitty; Ensemble | Kitty Coleman |
 | Lotta | Libby Holman |
 | Major Davolo | Rupert Lucas |
 | Mess Sergeant | Ned McGurn |
+| Mess Sergeant; Ensemble | Ned McGurn |
 | Mr. Jackson | Chester Bree |
+| Mr. Jackson; Ensemble | Chester Bree |
 | Penny | Helen Lynd |
 | Peon | Leo Nash |
+| Peon; Ensemble | Leo Nash |
 | Rookie | Randall Fryer |
+| Rookie; Ensemble | Randall Fryer |
 | Second Private | Leo Dugan |
+| Senora Mendoza; Ensemble | Mary Carney |
 | Sergeant Major | Harland Dixon |
 | Servant | Charles Ralph |
+| Servant | Maud Florenz |
+| Snow Ball | Mae Barnes |
 | Snow Ball | May Barnes |
+| Spanish Girl; Ensemble | Valla Valentinova |
+| Third Private; Ensemble | Ward Arnold |
 | Tough | Ralph Walker |
+| Tough; Ensemble | Ralph Walker |
 | Virginia Brown | Louise Brown |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -848,16 +996,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Max Steiner |
+| Musical Director | Max Steiner |
 | musical director | Max Steiner |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Busby Berkeley |
+| Research and Technical director | Leighton K Brill |
+| Staging | Oscar Hammerstein II |
 | choreographer | Busby Berkeley |
 | director (staging) | Oscar Hammerstein II |
 
@@ -865,6 +1022,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire |
+| Scenic Design | Edward A Morange, Frank E Gates |
 | costume designer | Charles LeMaire |
 | scenic designer | Edward A Morange |
 
@@ -872,6 +1031,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Philip Goodman |
 | producer | Philip Goodman |
 
 ## Stage Crew
@@ -884,7 +1044,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Laurence Stallings, Oscar Hammerstein II |
+| Lyrics | Oscar Hammerstein II |
+| Music | Vincent Youmans |
+| Production Supervisor | Philip Goodman |
 
 ## Box Office
 
@@ -904,9 +1069,7 @@ Set in the years 1849–1851, the plot follows the soldier Harry Stanton who is 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -914,9 +1077,8 @@ Set in the years 1849–1851, the plot follows the soldier Harry Stanton who is 
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

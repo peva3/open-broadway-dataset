@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-11-12"
-  closing: null
+  closing: "1929-12-01"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Times Square Theatre"
       city: "New York"
       start: "1929-11-12"
-      end: null
+      end: "1929-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -94,7 +94,14 @@ people:
       role: "director (staging)"
       name: "Edgar Selwyn"
       person_id: "26951"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Edgar Selwyn"
+      person_id: "26951"
+  producers:
+    - role: "Producer"
+      name: "Edgar Selwyn"
+      person_id: "26951"
   crew: []
   orchestra: []
   replacements: []
@@ -130,7 +137,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -170,12 +176,13 @@ After premiering at the Theatre Royal in Brighton it transferred to the West End
 | --- | --- |
 | Opened | 1929-11-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-12-01 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Times Square Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -200,6 +207,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -208,6 +219,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edgar Selwyn |
 | director (staging) | Edgar Selwyn |
 
 ## Design
@@ -216,7 +228,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Edgar Selwyn |
 
 ## Stage Crew
 
@@ -230,6 +244,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Walter Hackett |
 | playwright | Walter Hackett |
 
 ## Box Office
@@ -250,7 +265,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

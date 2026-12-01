@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Hamilton Camp"
+      person_id: "43008"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -144,6 +151,10 @@ people:
       role: "director"
       name: "Paul Sills"
       person_id: "87989"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Sills"
+      person_id: "87989"
     - department: "design"
       role: "lighting designer"
       name: "H R Poindexter"
@@ -156,6 +167,18 @@ people:
       role: "costume designer"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Trittipo"
+      person_id: "52231"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "H R Poindexter"
+      person_id: "42697"
   producers:
     - role: "producer (in association with)"
       name: "The Shubert Organization"
@@ -163,8 +186,14 @@ people:
     - role: "producer"
       name: "Zev Bufman"
       person_id: "112585"
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
   crew:
     - role: "stage manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
   orchestra: []
@@ -230,6 +259,7 @@ sources:
 | --- | --- |
 | Opened | 1971-04-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1971-07-03 |
 | Performances | 35 |
 | Intermissions | 1 |
@@ -248,6 +278,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Valerie Harper |
 | Ensemble | Charles Bartlett |
 | Ensemble | Hamid Hamilton Camp |
+| Ensemble | Hamilton Camp |
 | Ensemble | Lewis Arquette |
 | Ensemble | MacIntyre Dixon |
 | Ensemble | Mary Frann |
@@ -266,6 +297,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -277,12 +312,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Sills |
 | director | Paul Sills |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | H R Poindexter |
+| Scenic Design | James Trittipo |
 | costume designer | Noel Taylor |
 | lighting designer | H R Poindexter |
 | scenic designer | James Trittipo |
@@ -291,6 +330,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Robert Kamlot |
+| Press Representative | Howard Haines, John Springer |
+| Producer | Zev Buffman |
 | general manager | Robert Kamlot |
 | press representative | John Springer |
 | producer | Zev Bufman |
@@ -300,6 +342,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Martin Gold |
 | stage manager | Martin Gold |
 
 ## Orchestra
@@ -308,7 +351,16 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Adapted and translated from "Metamorphoses" by | Ovid |
+| Book Adaptation | Arnold Weinstein |
+| Conception | Paul Sills |
+| Lyrics | Arnold Weinstein |
+| Music | The True Brethren |
+| Produced in Association with | The Shubert Organization |
+| Produced in association with | City Center of Music &amp; Drama, TDF |
+| Translator | Arnold Weinstein |
 
 ## Box Office
 

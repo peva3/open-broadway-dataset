@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-09-16"
-  closing: null
+  closing: "1930-10-25"
 counts:
   previews: null
   performances: 47
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1930-09-16"
-      end: null
+      end: "1930-10-25"
       note: null
   pre_broadway:
     flagged: false
@@ -129,10 +129,20 @@ people:
       role: "director (staging)"
       name: "Raymond Massey"
       person_id: "91759"
+    - department: "direction"
+      role: "Staging"
+      name: "Raymond Massey"
+      person_id: "91759"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -168,7 +178,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -194,7 +203,7 @@ sources:
 
 # Symphony in Two Flats
 
-*Original play · opened 16 September 1930 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 16 September 1930 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -207,12 +216,13 @@ Separate versions were made for the United Kingdom and United States releases, w
 | --- | --- |
 | Opened | 1930-09-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-10-25 |
 | Performances | 47 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -242,6 +252,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,6 +264,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Raymond Massey |
 | director (staging) | Raymond Massey |
 
 ## Design
@@ -260,6 +275,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -274,6 +290,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ivor Novello |
 | playwright | Ivor Novello |
 
 ## Box Office
@@ -294,7 +311,6 @@ Musician David Kennard sets out to compose a symphony for a big money prize in a
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

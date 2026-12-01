@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-11-03"
-  closing: null
+  closing: "1931-03-07"
 counts:
   previews: null
   performances: 147
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1930-11-03"
-      end: null
+      end: "1931-03-07"
       note: null
   pre_broadway:
     flagged: false
@@ -254,6 +254,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Poins; Courtier, Guard, Man-at-Arms"
+      performer: "Curtis Arnall"
+      person_id: "20123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marvel"
+      performer: "Royal Beal"
+      person_id: "pbp-royalbeal"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heming; A Courier"
+      performer: "Charles Brokaw"
+      person_id: "16011"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -262,14 +283,29 @@ people:
       role: "director"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Moeller"
+      person_id: "89798"
     - department: "design"
       role: "scenic designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Costume Design"
       name: "Lee Simonson"
       person_id: "65733"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "assistant stage manager"
       name: "Bretaigne Windust"
@@ -277,6 +313,15 @@ people:
     - role: "stage manager"
       name: "Leonard Loan"
       person_id: "66410"
+    - role: "Stage Manager"
+      name: "Leonard Loan"
+      person_id: "66410"
+    - role: "Assistant Stage Manager"
+      name: "Bretaigne Windust"
+      person_id: "12773"
+    - role: "Assistant Stage Manager"
+      name: "Jerome Mayer"
+      person_id: "54825"
   orchestra: []
   replacements: []
 box_office:
@@ -311,7 +356,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -350,12 +394,13 @@ On radio, it has been adapted four times: for NBC's "Great Plays" program on WJZ
 | --- | --- |
 | Opened | 1930-11-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-03-07 |
 | Performances | 147 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -386,13 +431,16 @@ No pre-Broadway engagement recorded.
 | Ellen | Phoebe Brand |
 | Francis Bacon | Morris Carnovsky |
 | Heming | Charles Brokaw |
+| Heming; A Courier | Charles Brokaw |
 | Lady-in-Waiting | Annabelle Williams |
 | Lady-in-Waiting | Louise Huntington |
 | Lord Burghley | Robert Conness |
 | Lord Essex | Alfred Lunt |
 | Marvel | Beal |
+| Marvel | Royal Beal |
 | Mary | Mab Anthony |
 | Penelope Gray | Anita Kerry |
+| Poins; Courtier, Guard, Man-at-Arms | Curtis Arnall |
 | Sir Robert Cecil | Arthur Hughes |
 | Sir Walter Raleigh | Percy Waram |
 | The Fool | Barry Macollum |
@@ -404,6 +452,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -412,24 +464,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Philip Moeller |
 | director | Philip Moeller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lee Simonson |
+| Scenic Design | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bretaigne Windust, Jerome Mayer |
+| Stage Manager | Leonard Loan |
 | assistant stage manager | Bretaigne Windust |
 | stage manager | Leonard Loan |
 
@@ -441,6 +499,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Maxwell Anderson |
 | playwright | Maxwell Anderson |
 
 ## Box Office
@@ -461,7 +520,6 @@ The play revolves around the turbulent love affair between the aging Queen Eliza
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

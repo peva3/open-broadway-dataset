@@ -10,7 +10,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-02-14"
   opening: "1994-03-03"
   closing: "1995-08-06"
 counts:
@@ -213,7 +213,103 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jerry Lewis"
+      person_id: "54966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charlotte d'Amboise"
+      person_id: "17405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eric Kunze"
+      person_id: "pbp-erickunze"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Workman"
+      person_id: "53212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Liz Larsen"
+      person_id: "68132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Rita"
+      performer: "Amy Ryder"
+      person_id: "4428"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Applegate"
+      performer: "Patrick Quinn"
+      person_id: "87248"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Gloria Thorpe"
+      performer: "Robyn Peterman"
+      person_id: "95220"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Mark Santoro"
+      person_id: "74789"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Hardy"
+      performer: "Michael Berresse"
+      person_id: "78466"
+      covers: null
+      start: null
+      end: null
+    - character: "Meg Boyd"
+      performer: "Paula Leggett Chase"
+      person_id: "88150"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Hardy"
+      performer: "John Ganun"
+      person_id: "57522"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Boyd; Van Buren; Welch"
+      performer: "Scott Robertson"
+      person_id: "99047"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister"
+      performer: "Amy Ryder"
+      person_id: "4428"
+      covers: null
+      start: null
+      end: null
+    - character: "Lola"
+      performer: "Nancy Ticotin"
+      person_id: "83601"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -237,6 +333,26 @@ people:
       role: "dance music arranger"
       name: "Tom Fay"
       person_id: "105383"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Robert Hirschhorn"
+      person_id: "94250"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "James Raitt"
+      person_id: "52064"
     - department: "direction"
       role: "assistant choreographer"
       name: "Kathleen Marshall"
@@ -249,6 +365,22 @@ people:
       role: "assistant director"
       name: "Will Roberson"
       person_id: "110039"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rob Marshall"
+      person_id: "93609"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Will Roberson"
+      person_id: "110039"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Kathleen Marshall"
+      person_id: "62518"
     - department: "design"
       role: "costume designer"
       name: "David C Woolard"
@@ -273,6 +405,34 @@ people:
       role: "associate lighting designer"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -283,11 +443,86 @@ people:
     - role: "associate producer"
       name: "Julian Schlossberg"
       person_id: "61107"
+    - role: "Producer"
+      name: "Mitchell Maxwell"
+      person_id: "pbp-mitchellmaxwell"
+    - role: "Producer"
+      name: "PolyGram Diversified Entertainment"
+      person_id: "pbp-polygramdiversifiedentertainment"
+    - role: "Producer"
+      name: "Dan Markley"
+      person_id: "pbp-danmarkley"
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Producer"
+      name: "Victoria Maxwell"
+      person_id: "pbp-victoriamaxwell"
+    - role: "Producer"
+      name: "Fred H. Krones"
+      person_id: "pbp-fredhkrones"
+    - role: "Producer"
+      name: "Andrea Nasher"
+      person_id: "pbp-andreanasher"
+    - role: "Producer"
+      name: "The RFBV Group"
+      person_id: "103889"
+    - role: "Producer"
+      name: "Paula Heil Fisher"
+      person_id: "pbp-paulaheilfisher"
+    - role: "Producer"
+      name: "Julie Ross"
+      person_id: "61236"
+    - role: "Associate Producer"
+      name: "Thomas Hall"
+      person_id: "pbp-thomashall"
+    - role: "Associate Producer"
+      name: "Jennifer Manocherian"
+      person_id: "54567"
+    - role: "Associate Producer"
+      name: "Jonathan Pillot"
+      person_id: "pbp-jonathanpillot"
+    - role: "Associate Producer"
+      name: "Andrea Pines"
+      person_id: "pbp-andreapines"
+    - role: "Associate Producer"
+      name: "TDI Inc"
+      person_id: "pbp-tdiinc"
+    - role: "Associate Producer"
+      name: "Mark Balsam"
+      person_id: "pbp-markbalsam"
+    - role: "Associate Producer"
+      name: "Meyer Ackerman"
+      person_id: "78361"
+    - role: "Associate Producer"
+      name: "Julian Schlossberg"
+      person_id: "61107"
+    - role: "Associate Producer"
+      name: "Workin' Man Films, Inc."
+      person_id: "pbp-workinmanfilmsinc"
+    - role: "Original Producer"
+      name: "The Old Globe Theatre"
+      person_id: "pbp-theoldglobetheatre"
   crew:
     - role: "production stage manager"
       name: "Douglas Pagliotti"
       person_id: "25724"
     - role: "assistant stage manager"
+      name: "James Mountcastle"
+      person_id: "51947"
+    - role: "Production Stage Manager"
+      name: "Douglas Pagliotti"
+      person_id: "25724"
+    - role: "Assistant Stage Manager"
+      name: "Peter Hanson"
+      person_id: "89208"
+    - role: "Production Stage Manager"
+      name: "Maureen F Gibson"
+      person_id: "77067"
+    - role: "Stage Manager"
+      name: "Peter Hanson"
+      person_id: "89208"
+    - role: "Assistant Stage Manager"
       name: "James Mountcastle"
       person_id: "51947"
   orchestra:
@@ -343,7 +578,211 @@ people:
       performer: "Sarah Carter"
       person_id: "98701"
       chair: null
-  replacements: []
+    - instrument: "Reeds"
+      performer: "William Meade"
+      person_id: "111167"
+      chair: null
+    - instrument: "Piano"
+      performer: "Robert Hirschhorn"
+      person_id: "94250"
+      chair: null
+    - instrument: "Piano"
+      performer: "David Chase"
+      person_id: "21615"
+      chair: null
+    - instrument: "Bass"
+      performer: "Ronald Raffio"
+      person_id: "95798"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Jack Schatz"
+      person_id: "50633"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Carter"
+      person_id: "98701"
+      chair: null
+    - instrument: "Drums"
+      performer: "Ray Marchica"
+      person_id: "91574"
+      chair: null
+    - instrument: "Drums"
+      performer: "Martin Fischer"
+      person_id: "75250"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Ann Yarbrough"
+      person_id: "5471"
+      chair: null
+    - instrument: "Harp"
+      performer: "Kathryn Easter"
+      person_id: "62610"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Nancy Blair Wolfe"
+      person_id: "83429"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Ian Finkle"
+      person_id: "47914"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Ian Finkel"
+      person_id: "47913"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Rodger Rosenberg"
+      person_id: "pbp-rodgerrosenberg"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Lawrence Feldman"
+      person_id: "65291"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Rick Centalonza"
+      person_id: "93313"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Frank Santagata"
+      person_id: "35932"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ken Hitchcock"
+      person_id: "63166"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Edward Joffe"
+      person_id: "28024"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dale Kirkland"
+      person_id: "20526"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Steve Guttman"
+      person_id: "pbp-steveguttman"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Danny Cahn"
+      person_id: "21152"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "David Stahl"
+      person_id: "22307"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rebekah Johnson"
+      person_id: "pbp-rebekahjohnson"
+      chair: null
+    - instrument: "Violin"
+      performer: "Carlos Villa"
+      person_id: "14540"
+      chair: null
+    - instrument: "Violin"
+      performer: "David Niwa"
+      person_id: "pbp-davidniwa"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Randall Andos"
+      person_id: "pbp-randallandos"
+      chair: null
+    - instrument: "Violin"
+      performer: "Elizabeth Chang"
+      person_id: "pbp-elizabethchang"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Scott Robertson"
+      person_id: "99047"
+      character: "Ad Executive"
+    - role: "Replacement Performer"
+      name: "Penny Ayn Maas"
+      person_id: "88768"
+      character: "Betty; Hi-Tone"
+    - role: "Replacement Performer"
+      name: "Robb Edward Morris"
+      person_id: "pbp-robbedwardmorris"
+      character: "Bomber"
+    - role: "Replacement Performer"
+      name: "David Elder"
+      person_id: "21698"
+      character: "Bomber; Lo-Tone; Joe Hardy"
+    - role: "Replacement Performer"
+      name: "Bill Brassea"
+      person_id: "11054"
+      character: "Bubba"
+    - role: "Replacement Performer"
+      name: "Malinda Farrington"
+      person_id: "71803"
+      character: "Donna; Hi-Tone; Gloria Thorpe; Lola"
+    - role: "Replacement Performer"
+      name: "Cynthia Onrubia"
+      person_id: "20226"
+      character: "Hi-Tone"
+    - role: "Replacement Performer"
+      name: "JoAnn M Hunter"
+      person_id: "55798"
+      character: "Hi-Tone; Kitty"
+    - role: "Replacement Performer"
+      name: "Troy Britton Johnson"
+      person_id: "106226"
+      character: "Lo-Tone; Mickey; Joe Hardy"
+    - role: "Replacement Performer"
+      name: "John Bolton"
+      person_id: "56925"
+      character: "Lo-Tone; Ozzie; Play-by-Play Announcer; Stadium P.A. Announcer"
+    - role: "Replacement Performer"
+      name: "Valerie Wright"
+      person_id: "106637"
+      character: "Lola"
+    - role: "Replacement Performer"
+      name: "Roxie Lucas"
+      person_id: "96470"
+      character: "Lulu; Photographer; Sister"
+    - role: "Replacement Performer"
+      name: "Allen Fitzpatrick"
+      person_id: "3761"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Meg Bussert"
+      person_id: "77939"
+      character: "Rita; Meg Boyd"
+    - role: "Replacement Performer"
+      name: "Mark Chmiel"
+      person_id: "74602"
+      character: "Smokey; Voice of TV Sportscaster"
+    - role: "Replacement Performer"
+      name: "Louis D. Giovannetti"
+      person_id: "pbp-louisdgiovannetti"
+      character: "Sohovik; Voice of Narrator"
+    - role: "Replacement Performer"
+      name: "Mel Allen"
+      person_id: "pbp-melallen"
+      character: "Stadium Voice"
+    - role: "Replacement Performer"
+      name: "Jim T Ruttman"
+      person_id: "55571"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Rod McCune"
+      person_id: "95264"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "David A. Wood"
+      person_id: "pbp-davidawood"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Linda Romoff"
+      person_id: "67816"
+      character: "Swing; Gloria Thorpe"
+    - role: "Replacement Performer"
+      name: "Gregory Jbara"
+      person_id: "41982"
+      character: "Voice of Narrator"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1994-02-20"
@@ -777,11 +1216,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -819,7 +1256,8 @@ The show ran for 1,019 performances in its original Broadway production. Adler a
 | Field | Value |
 | --- | --- |
 | Opened | 1994-03-03 |
-| Previewed from | — |
+| Previewed from | 1994-02-14 |
+| Previews | unknown |
 | Closed | 1995-08-06 |
 | Performances | 718 |
 | Intermissions | 1 |
@@ -853,11 +1291,17 @@ No pre-Broadway engagement recorded.
 | Ozzie | Michael Winther |
 | Performer | Mark Santoro |
 | Performer | Robyn Peterman |
+| Photographer; Rita | Amy Ryder |
 | Rita | Amy Ryder |
 | Rocky | Scott Wise |
 | Sister | Susan Mansur |
 | Smokey | Jeff Blumenkrantz |
 | Sohovik | Gregory Jbara |
+| Unnamed role | Charlotte d'Amboise |
+| Unnamed role | Jason Workman |
+| Unnamed role | Jerry Lewis |
+| Unnamed role | Liz Larsen |
+| Unnamed role | Eric Kunze |
 | Van Buren | Dick Latessa |
 | Vernon | Joey Pizzi |
 | Welch | Terrence P Currier |
@@ -866,12 +1310,53 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Applegate | Patrick Quinn | Understudy/Swing |
+| Joe Boyd; Van Buren; Welch | Scott Robertson | Understudy/Swing |
+| Joe Hardy | John Ganun | Understudy/Swing |
+| Joe Hardy | Michael Berresse | Understudy/Swing |
+| Lola | Nancy Ticotin | Understudy/Swing |
+| Meg Boyd | Paula Leggett Chase | Understudy/Swing |
+| Sister | Amy Ryder | Understudy/Swing |
+| Swing | Mark Santoro | Understudy/Swing |
+| Swing; Gloria Thorpe | Robyn Peterman | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ad Executive | Scott Robertson | Replacement Performer |
+| Betty; Hi-Tone | Penny Ayn Maas | Replacement Performer |
+| Bomber | Robb Edward Morris | Replacement Performer |
+| Bomber; Lo-Tone; Joe Hardy | David Elder | Replacement Performer |
+| Bubba | Bill Brassea | Replacement Performer |
+| Donna; Hi-Tone; Gloria Thorpe; Lola | Malinda Farrington | Replacement Performer |
+| Hi-Tone | Cynthia Onrubia | Replacement Performer |
+| Hi-Tone; Kitty | JoAnn M Hunter | Replacement Performer |
+| Lo-Tone; Mickey; Joe Hardy | Troy Britton Johnson | Replacement Performer |
+| Lo-Tone; Ozzie; Play-by-Play Announcer; Stadium P.A. Announcer | John Bolton | Replacement Performer |
+| Lola | Valerie Wright | Replacement Performer |
+| Lulu; Photographer; Sister | Roxie Lucas | Replacement Performer |
+| Performer | Allen Fitzpatrick | Replacement Performer |
+| Rita; Meg Boyd | Meg Bussert | Replacement Performer |
+| Smokey; Voice of TV Sportscaster | Mark Chmiel | Replacement Performer |
+| Sohovik; Voice of Narrator | Louis D. Giovannetti | Replacement Performer |
+| Stadium Voice | Mel Allen | Replacement Performer |
+| Swing | Jim T Ruttman | Replacement Performer |
+| Swing | Rod McCune | Replacement Performer |
+| Swing | David A. Wood | Replacement Performer |
+| Swing; Gloria Thorpe | Linda Romoff | Replacement Performer |
+| Voice of Narrator | Gregory Jbara | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | David Chase, Robert Hirschhorn |
+| Music Orchestrations | Doug Besterman |
+| Musical Director | David Chase |
+| Vocal Arrangements | James Raitt |
 | dance music arranger | Tom Fay |
 | lyricist | Jerry Ross |
 | musical director | David Chase |
@@ -882,6 +1367,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Kathleen Marshall |
+| Assistant Director | Will Roberson |
+| Choreographer | Rob Marshall |
+| Director | Jack O'Brien |
 | assistant choreographer | Kathleen Marshall |
 | assistant director | Will Roberson |
 | choreographer | Rob Marshall |
@@ -890,6 +1379,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Susan A White |
+| Costume Design | David C Woolard |
+| Hair Design | J Roy Helland |
+| Lighting Design | David F Segal |
+| Make-Up Design | J Roy Helland |
+| Scenic Design | Douglas W Schmidt |
+| Sound Design | Jonathan Deans |
 | associate lighting designer | Susan A White |
 | costume designer | David C Woolard |
 | hair designer | J Roy Helland |
@@ -901,6 +1397,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Susan Sampliner |
+| Associate Producer | Andrea Pines, Jennifer Manocherian, Jonathan Pillot, Julian Schlossberg, Mark Balsam, Meyer Ackerman, TDI Inc, Thomas Hall, Workin' Man Films, Inc. |
+| Casting | Jay Binder |
+| Company Manager | Bruce Kagel, Robb Lady |
+| General Manager | Charlotte W Wilcox |
+| National Press Representative | Peter Cromarty |
+| Original Producer | The Old Globe Theatre |
+| Producer | Andrea Nasher, Dan Markley, Fred H. Krones, Julie Ross, Kevin McCollum, Mitchell Maxwell, Paula Heil Fisher, PolyGram Diversified Entertainment, The RFBV Group, Victoria Maxwell |
 | advertising | Inc. Serino Coyne |
 | assistant press representative | Bill Klemm |
 | associate general manager | Susan Sampliner |
@@ -916,6 +1421,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Mountcastle, Peter Hanson |
+| Production Stage Manager | Douglas Pagliotti, Maureen F Gibson |
+| Stage Manager | Peter Hanson |
 | assistant stage manager | James Mountcastle |
 | production stage manager | Douglas Pagliotti |
 
@@ -923,6 +1431,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Ronald Raffio |
+| Bass Trombone | Jack Schatz |
+| Cello | Sarah Carter |
+| Drums | Martin Fischer, Ray Marchica |
+| French Horn | Ann Yarbrough |
+| Harp | Kathryn Easter |
+| Keyboard 2 | Nancy Blair Wolfe |
+| Percussion | Ian Finkel, Ian Finkle |
+| Piano | David Chase, Robert Hirschhorn |
+| Reeds | Edward Joffe, Frank Santagata, Ken Hitchcock, Lawrence Feldman, Rick Centalonza, Rodger Rosenberg, William Meade |
+| Trombone | Dale Kirkland, Keith O'Quinn, Randall Andos |
+| Trumpet | Danny Cahn, David Stahl, Steve Guttman |
+| Violin | Carlos Villa, David Niwa, Elizabeth Chang, Rebekah Johnson |
 | bass | Ronald Raffio |
 | bass trombone | Jack Schatz |
 | cello | Sarah Carter |
@@ -941,6 +1462,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Dance Arrangements | David Krane |
+| Baseball Consultant | Barry Weinberg |
+| Based on the novel <i>The Year the Yankees Lost the Pennant</i> | Douglass Wallop |
+| Book | Douglass Wallop, George Abbott |
+| Book Revisions | Jack O'Brien |
+| By Arrangement with | Music Theatre International |
+| Concert Master | Marti Sweet |
+| Dance Arrangements | Tom Fay |
+| Dance Captain | Cynthia Onrubia |
+| Lyrics | Jerry Ross, Richard Adler |
+| Music | Jerry Ross, Richard Adler |
+| Musical Continuity | James Raitt |
+| Musical Coordinator | William Meade |
+| Photographer | Martha Swope and Associates |
+| Produced in Association with | Alan Schuster, Jon B Platt, Peter Breger |
+| Production Coordinator | Lesley Mazzotta |
+| Production Supervisor | Alan Hall |
+| Promotions | Keith Hurd |
+| Special Effects | Gregory Meeh |
+| Technical Supervisor | John Wolf |
 | additional dance arrangements by | David Krane |
 | assistant to mr. schmidt | Randall K Richards |
 | assistant to mr. woolard | Tracy Christensen |
@@ -1003,12 +1544,9 @@ Back at home, Joe rushes into …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -204,10 +204,26 @@ people:
       role: "music arranger"
       name: "Paul Van Loan"
       person_id: "88061"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Mendoza"
+      person_id: "22056"
     - department: "direction"
       role: "director (staging)"
       name: "Catherine Littlefield"
       person_id: "15412"
+    - department: "direction"
+      role: "Staging"
+      name: "Catherine Littlefield"
+      person_id: "15412"
+    - department: "direction"
+      role: "Choreography"
+      name: "Catherine Littlefield"
+      person_id: "15412"
+    - department: "direction"
+      role: "Executive Director"
+      name: "William H Burke"
+      person_id: "110730"
     - department: "design"
       role: "scenic designer"
       name: "Bruno Maine"
@@ -220,6 +236,18 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bruno Maine"
+      person_id: "13280"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Eugene Braun"
+      person_id: "32321"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -289,6 +317,7 @@ sources:
 | --- | --- |
 | Opened | 1943-06-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-04-16 |
 | Performances | 403 |
 | Intermissions | 0 |
@@ -333,10 +362,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | David Mendoza |
 | composer | Paul McGrane |
 | lyricist | Albert Stillman |
 | music arranger | Paul Van Loan |
@@ -346,12 +380,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Catherine Littlefield |
+| Executive Director | William H Burke |
+| Staging | Catherine Littlefield |
 | director (staging) | Catherine Littlefield |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Eugene Braun |
+| Scenic Design | Bruno Maine |
 | costume designer | Lucinda Ballard |
 | lighting designer | Eugene Braun |
 | scenic designer | Bruno Maine |
@@ -372,7 +412,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | Albert Stillman |
+| Music | Paul McGrane, Paul Van Loan |
+| Music Arrangement | Paul Van Loan |
+| Production Staff | Sonart Productions Inc. |
+| Skating Direction | May Judels |
 
 ## Box Office
 

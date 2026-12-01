@@ -65,12 +65,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Richard Morrow"
+      performer: "Kevin Mccarthy"
+      person_id: "99437"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Director"
       name: "Harold Clurman"
       person_id: "43235"
     - department: "design"
@@ -81,14 +92,41 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Betty Coe Armstrong"
+      person_id: "10540"
   producers:
     - role: "producer"
+      name: "The Producers Theatre"
+      person_id: "103880"
+    - role: "Producer"
+      name: "Stanley Gilkey"
+      person_id: "100877"
+    - role: "Producer"
       name: "The Producers Theatre"
       person_id: "103880"
   crew:
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Stage Manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+    - role: "Stage Manager"
+      name: "Beau Tilden"
+      person_id: "8943"
   orchestra: []
   replacements: []
 box_office:
@@ -177,6 +215,7 @@ sources:
 | --- | --- |
 | Opened | 1958-02-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-02-22 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -197,12 +236,17 @@ No pre-Broadway engagement recorded.
 | Ellen Wells | Collin Wilcox |
 | Kathie Morrow | Mildred Natwick |
 | Richard Morrow | Kevin McCarthy |
+| Richard Morrow | Kevin Mccarthy |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -212,12 +256,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | director | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Betty Coe Armstrong |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Betty Coe Armstrong |
 | scenic designer | Jo Mielziner |
 
@@ -225,6 +273,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Oscar E Olesen |
+| Press Representative | Barry Hyams, Edith L. Kean |
+| Producer | Stanley Gilkey, The Producers Theatre |
 | press representative | Barry Hyams |
 | producer | The Producers Theatre |
 
@@ -232,6 +283,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frederic de Wilde |
+| Stage Manager | Beau Tilden, Howard Fischer |
 | production stage manager | Frederic de Wilde |
 
 ## Orchestra
@@ -242,6 +295,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel | Brendan Gill |
+| Writer | Brendan Gill, Maxwell Anderson |
 | playwright | Brendan Gill |
 
 ## Box Office

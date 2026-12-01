@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-01-30"
   opening: "1973-02-20"
   closing: "1973-03-04"
 counts:
-  previews: null
+  previews: 24
   performances: 16
   intermissions: 0
 runtime_minutes: null
@@ -114,12 +114,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Leslie Bromhead"
+      performer: "John Clarkson"
+      person_id: "57130"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Needleham; Superintendant Paul"
+      performer: "Robert Bruce Holley"
+      person_id: "93812"
+      covers: null
+      start: null
+      end: null
+    - character: "Brian Runicles; Peter Hunter"
+      performer: "Robert Jundelin"
+      person_id: "94321"
+      covers: null
+      start: null
+      end: null
+    - character: "Eleanor Hunter"
+      performer: "Carol Raymont"
+      person_id: "14807"
+      covers: null
+      start: null
+      end: null
+    - character: "Susan"
+      performer: "Jennifer Richards"
+      person_id: "54591"
+      covers: null
+      start: null
+      end: null
+    - character: "Frances Hunter"
+      performer: "Jill Tanner"
+      person_id: "55409"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Christopher Hewett"
+      person_id: "18091"
+    - department: "direction"
+      role: "Director"
       name: "Christopher Hewett"
       person_id: "18091"
     - department: "design"
@@ -134,11 +174,30 @@ people:
       role: "lighting designer"
       name: "John Harvey"
       person_id: "57667"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jeffrey B Moss"
+      person_id: "54272"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer (by arrangement with)"
       name: "John Gale"
       person_id: "57513"
     - role: "producer"
+      name: "Tom Mallow"
+      person_id: "105496"
+    - role: "Producer"
       name: "Tom Mallow"
       person_id: "105496"
   crew:
@@ -148,6 +207,12 @@ people:
     - role: "production stage manager"
       name: "Roger Franklin"
       person_id: "95380"
+    - role: "Production Stage Manager"
+      name: "Roger Franklin"
+      person_id: "95380"
+    - role: "Stage Manager"
+      name: "Robert Bruce Holley"
+      person_id: "93812"
   orchestra: []
   replacements: []
 box_office:
@@ -179,12 +244,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -210,7 +272,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1973-02-20 |
-| Previewed from | — |
+| Previewed from | 1973-01-30 |
+| Previews | 24 |
 | Closed | 1973-03-04 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -243,7 +306,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brian Runicles; Peter Hunter | Robert Jundelin | Understudy/Swing |
+| Eleanor Hunter | Carol Raymont | Understudy/Swing |
+| Frances Hunter | Jill Tanner | Understudy/Swing |
+| Leslie Bromhead | John Clarkson | Understudy/Swing |
+| Mr. Needleham; Superintendant Paul | Robert Bruce Holley | Understudy/Swing |
+| Susan | Jennifer Richards | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -253,12 +327,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Christopher Hewett |
 | director | Christopher Hewett |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jeffrey B Moss |
+| Lighting Design | John Harvey |
+| Scenic Design | Helen Pond, Herbert Senn |
 | costume designer | Jeffrey B Moss |
 | lighting designer | John Harvey |
 | scenic designer | Herbert Senn |
@@ -267,6 +345,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Marshall Young |
+| Press Representative | Max Gendel |
+| Producer | Tom Mallow |
 | press representative | Max Gendel |
 | producer | Tom Mallow |
 | producer (by arrangement with) | John Gale |
@@ -275,6 +356,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Roger Franklin |
+| Stage Manager | Robert Bruce Holley |
 | production stage manager | Roger Franklin |
 | stage manager | Robert Bruce Holley |
 
@@ -286,6 +369,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by arrangement with | John Gale |
+| Writer | Alistair Foot, Anthony Marriott |
 | playwright | Anthony Marriott |
 
 ## Box Office
@@ -306,8 +391,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -315,7 +398,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

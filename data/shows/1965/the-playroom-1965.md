@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-11-25"
   opening: "1965-12-05"
   closing: "1966-01-01"
 counts:
-  previews: null
+  previews: 12
   performances: 33
   intermissions: 0
 runtime_minutes: null
@@ -72,12 +72,123 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Christopher"
+      performer: "Peter Kastner"
+      person_id: "89263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judy"
+      performer: "Karen Black"
+      person_id: "61758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise"
+      performer: "Augusta Dabney"
+      person_id: "7685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David"
+      performer: "Tom Helmore"
+      person_id: "105438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eric"
+      performer: "Richard Thomas"
+      person_id: "93194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paulie"
+      performer: "Bonnie Bedelia"
+      person_id: "12391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlot"
+      performer: "Alan Howard"
+      person_id: "1843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen"
+      performer: "Christopher Norris"
+      person_id: "18127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. McAfee"
+      performer: "P Jay Sidney"
+      person_id: "86472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective Sullivan"
+      performer: "Stan Watt"
+      person_id: "100816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrolman Young"
+      performer: "Jon De Hart"
+      person_id: "59023"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Judy"
+      performer: "Bonnie Bedelia"
+      person_id: "12391"
+      covers: null
+      start: null
+      end: null
+    - character: "Detective Sullivan; Lt. McAfee"
+      performer: "Don Doherty"
+      person_id: "23946"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellen; Paulie"
+      performer: "Barbara Myers"
+      person_id: "8335"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlot; Christopher; Eric"
+      performer: "Don Scardino"
+      person_id: "24099"
+      covers: null
+      start: null
+      end: null
+    - character: "David"
+      performer: "Stan Watt"
+      person_id: "100816"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "direction"
+      role: "Director"
       name: "Joseph Anthony"
       person_id: "59389"
     - department: "design"
@@ -88,6 +199,18 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
   producers:
     - role: "producer (in association with)"
       name: "Max Youngstein"
@@ -95,10 +218,22 @@ people:
     - role: "producer"
       name: "Trude Heller"
       person_id: "106236"
+    - role: "Producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
+      name: "Trude Heller"
+      person_id: "106236"
   crew:
     - role: "production stage manager"
       name: "Don Doherty"
       person_id: "23946"
+    - role: "Production Stage Manager"
+      name: "Don Doherty"
+      person_id: "23946"
+    - role: "Stage Manager"
+      name: "Jon De Hart"
+      person_id: "59023"
   orchestra: []
   replacements: []
 box_office:
@@ -130,12 +265,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -161,7 +293,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1965-12-05 |
-| Previewed from | — |
+| Previewed from | 1965-11-25 |
+| Previews | 12 |
 | Closed | 1966-01-01 |
 | Performances | 33 |
 | Intermissions | 0 |
@@ -177,6 +310,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Charlot | Alan Howard |
+| Christopher | Peter Kastner |
+| David | Tom Helmore |
+| Detective Sullivan | Stan Watt |
+| Ellen | Christopher Norris |
+| Eric | Richard Thomas |
+| Judy | Karen Black |
+| Louise | Augusta Dabney |
+| Lt. McAfee | P Jay Sidney |
+| Patrolman Young | Jon De Hart |
+| Paulie | Bonnie Bedelia |
 | Performer | Bonnie Bedelia |
 | Performer | Don Scardino |
 | Performer | Karen Black |
@@ -188,7 +332,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlot; Christopher; Eric | Don Scardino | Understudy/Swing |
+| David | Stan Watt | Understudy/Swing |
+| Detective Sullivan; Lt. McAfee | Don Doherty | Understudy/Swing |
+| Ellen; Paulie | Barbara Myers | Understudy/Swing |
+| Judy | Bonnie Bedelia | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -198,12 +352,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Anthony |
 | director | Joseph Anthony |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Jo Mielziner |
 
@@ -211,6 +369,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Max Allentuck |
+| Press Representative | James D Proctor, Louise Weiner |
+| Producer | Kermit Bloomgarden, Trude Heller |
 | press representative | Louise Weiner |
 | producer | Trude Heller |
 | producer (in association with) | Max Youngstein |
@@ -219,6 +380,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Don Doherty |
+| Stage Manager | Jon De Hart |
 | production stage manager | Don Doherty |
 
 ## Orchestra
@@ -229,6 +392,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | David Karr, Max Youngstein |
+| Production Supervisor | Bill Ross |
+| Songs | George Goehring, Linda Lauri, Mary Drayton |
+| Writer | Mary Drayton |
 | playwright | Mary Drayton |
 
 ## Box Office
@@ -249,8 +416,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -258,7 +423,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

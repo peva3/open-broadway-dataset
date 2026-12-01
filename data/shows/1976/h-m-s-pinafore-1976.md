@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1976-05-16"
-  closing: null
+  closing: "1976-05-23"
 counts:
   previews: null
   performances: 4
@@ -23,7 +23,7 @@ venues:
     - name: "Uris Theatre"
       city: "New York"
       start: "1976-05-16"
-      end: null
+      end: "1976-05-23"
       note: null
   pre_broadway:
     flagged: false
@@ -295,18 +295,36 @@ people:
       role: "bookwriter/lyricist"
       name: "William S Gilbert"
       person_id: "111432"
+    - department: "music"
+      role: "Musical Director"
+      name: "Royston Nash"
+      person_id: "96685"
     - department: "direction"
       role: "director"
+      name: "Michael Heyland"
+      person_id: "78761"
+    - department: "direction"
+      role: "Director"
       name: "Michael Heyland"
       person_id: "78761"
     - department: "design"
       role: "scenic designer"
       name: "Disley Jones"
       person_id: "23643"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Disley Jones"
+      person_id: "23643"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Original Producer"
+      name: "D'Oyly Carte Opera Company"
+      person_id: "pbp-doylycarteoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -342,7 +360,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -382,12 +399,13 @@ Drawing on several of his earlier "Bab Ballad" poems, Gilbert imbued this plot w
 | --- | --- |
 | Opened | 1976-05-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1976-05-23 |
 | Performances | 4 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Uris Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -440,10 +458,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Royston Nash |
 | bookwriter/lyricist | William S Gilbert |
 | musical director | Royston Nash |
 
@@ -451,18 +474,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Heyland |
 | director | Michael Heyland |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Disley Jones |
 | scenic designer | Disley Jones |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Company Manager | Susan Gustafson |
+| General Manager | Nelle Nugent |
+| General Press Representative | Marilynn LeVine, Michael Alpert |
+| Original Producer | D'Oyly Carte Opera Company |
+| Producer | James M Nederlander |
 | advertising | Blaine Thompson |
 | company manager | Susan Gustafson |
 | general manager | Nelle Nugent |
@@ -481,6 +512,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Back cloth designed and painted | Joseph Harker, Phil Harker |
+| Music | Sir Arthur Sullivan |
+| Orchestra Contractor | Mel Rodnon |
+| Produced by Arrangement with | D'Oyly Carte Opera Company, Dame Bridget D'Oyly Carte |
+| Production Assistant | Kim Sellon, Sandra Mandel |
+| Production Supervisor | Ben Janney |
+| Property Man | Barry-Robert Molitch |
+| Technical Staff | Peter Riley |
+| Writer | W S Gilbert |
 | librettist | W S Gilbert |
 | orchestra contractor | Mel Rodnon |
 | production assistant | Kim Sellon |
@@ -513,7 +553,6 @@ Sir Joseph enters and complains that Josephine has not yet agreed to marry him. 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

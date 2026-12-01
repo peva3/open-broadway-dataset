@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-10-28"
   opening: "1971-11-02"
   closing: "1971-11-06"
 counts:
-  previews: null
+  previews: 5
   performances: 7
   intermissions: 1
 runtime_minutes: null
@@ -177,7 +177,90 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Judge Cool"
+      performer: "John Baragrey"
+      person_id: "56836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Heavenly Pride and Joys"
+      performer: "Kelley Boa"
+      person_id: "63046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Heavenly Pride and Joys"
+      performer: "Trudy Bordoff"
+      person_id: "106247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Heavenly Pride and Joys"
+      performer: "Colin Duffy"
+      person_id: "19311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Heavenly Pride and Joys"
+      performer: "Eva Grant"
+      person_id: "32607"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Collin Talbo"
+      performer: "Walter Bobbie"
+      person_id: "108942"
+      covers: null
+      start: null
+      end: null
+    - character: "Dolly Talbo; Verena Talbo"
+      performer: "Laurie Franks"
+      person_id: "65184"
+      covers: null
+      start: null
+      end: null
+    - character: "Babylove"
+      performer: "Travis Hudson"
+      person_id: "106102"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Morris Ritz"
+      performer: "William Larsen"
+      person_id: "111041"
+      covers: null
+      start: null
+      end: null
+    - character: "Catherine Creek"
+      performer: "Alyce Webb"
+      person_id: "4137"
+      covers: null
+      start: null
+      end: null
+    - character: "Maude Riordan"
+      performer: "Ann Hodapp"
+      person_id: "5298"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Cool"
+      performer: "Harvey Vernon"
+      person_id: "44601"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheriff Amos Legrand"
+      performer: "Allen Williams"
+      person_id: "3831"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -201,16 +284,48 @@ people:
       role: "orchestrator (additional orchestrations)"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Dance & incidental music"
+      name: "John Berkman"
+      person_id: "56897"
     - department: "direction"
       role: "director"
       name: "Ellis Rabb"
       person_id: "30110"
+    - department: "direction"
+      role: "Director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "direction"
+      role: "Director"
+      name: "Rhoda Levine"
+      person_id: "92384"
     - department: "design"
       role: "lighting designer"
       name: "James Tilton"
       person_id: "52223"
     - department: "design"
       role: "costume designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
       name: "Nancy Potts"
       person_id: "83569"
   producers:
@@ -220,11 +335,29 @@ people:
     - role: "associate producer"
       name: "Michael Kasdan"
       person_id: "78834"
+    - role: "Producer"
+      name: "Richard Barr"
+      person_id: "92496"
+    - role: "Producer"
+      name: "Charles Woodward"
+      person_id: "17177"
+    - role: "Producer"
+      name: "Michael Harvey"
+      person_id: "90531"
+    - role: "Associate Producer"
+      name: "Michael Kasdan"
+      person_id: "78834"
   crew:
     - role: "production stage manager"
       name: "Bruce A Hoover"
       person_id: "13111"
     - role: "stage manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+    - role: "Production Stage Manager"
+      name: "Bruce A Hoover"
+      person_id: "13111"
+    - role: "Stage Manager"
       name: "Charles Kindl"
       person_id: "16567"
   orchestra: []
@@ -258,11 +391,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -296,7 +426,8 @@ The Grass Harp is a one-act musical comedy based on the  novel by the same name 
 | Field | Value |
 | --- | --- |
 | Opened | 1971-11-02 |
-| Previewed from | — |
+| Previewed from | 1971-10-28 |
+| Previews | 5 |
 | Closed | 1971-11-06 |
 | Performances | 7 |
 | Intermissions | 1 |
@@ -327,9 +458,14 @@ No pre-Broadway engagement recorded.
 | Heavenly Pride & Joy | Eva Grant |
 | Heavenly Pride & Joy | Kelley Boa |
 | Judge Cool | John Baragray |
+| Judge Cool | John Baragrey |
 | Maude Riordan | Christine Stabile |
 | Maude Riordan | Ann Hodapp |
+| One of the Heavenly Pride and Joys | Trudy Bordoff |
+| One of the Heavenly Pride and Joys | Colin Duffy |
 | One of the Heavenly Pride and Joys | David Craig Moskin |
+| One of the Heavenly Pride and Joys | Eva Grant |
+| One of the Heavenly Pride and Joys | Kelley Boa |
 | Sheriff Amos Legrand | Allen Williams |
 | Sheriff Amos Legrand | Harvey Vernon |
 | Verena Talbo | Ruth Ford |
@@ -338,12 +474,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Babylove | Travis Hudson | Understudy/Swing |
+| Catherine Creek | Alyce Webb | Understudy/Swing |
+| Collin Talbo | Walter Bobbie | Understudy/Swing |
+| Dolly Talbo; Verena Talbo | Laurie Franks | Understudy/Swing |
+| Dr. Morris Ritz | William Larsen | Understudy/Swing |
+| Judge Cool | Harvey Vernon | Understudy/Swing |
+| Maude Riordan | Ann Hodapp | Understudy/Swing |
+| Sheriff Amos Legrand | Allen Williams | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Jonathan Tunick, Robert Russell Bennett |
+| Dance & incidental music | John Berkman |
 | bookwriter/lyricist | Kenward Elmslie |
 | composer | Claibe Richardson |
 | dance/incidental music | John Berkman |
@@ -354,12 +505,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ellis Rabb, Rhoda Levine |
 | director | Ellis Rabb |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | James Tilton |
+| Scenic Design | James Tilton |
 | costume designer | Nancy Potts |
 | lighting designer | James Tilton |
 
@@ -367,6 +522,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Michael Kasdan |
+| General Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman |
+| Producer | Charles Woodward, Michael Harvey, Richard Barr |
 | associate producer | Michael Kasdan |
 | general press representative | Harriett Trachtenberg |
 | producer | Charles Woodward |
@@ -375,6 +533,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bruce A Hoover |
+| Stage Manager | Charles Kindl |
 | production stage manager | Bruce A Hoover |
 | stage manager | Charles Kindl |
 
@@ -386,6 +546,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Truman Capote |
+| Book | Kenward Elmslie |
+| Lyrics | Kenward Elmslie |
+| Music Arrangements | J. |
+| Music arrangements | Claibe Richardson |
 | music arrangements | j Ver Planck |
 | source material (based on novel) | Truman Capote |
 
@@ -407,15 +572,13 @@ The Grass Harp tells the story of eccentric Southern spinster Dollyheart Talbo, 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

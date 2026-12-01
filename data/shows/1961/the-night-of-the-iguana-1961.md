@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-12-27"
   opening: "1961-12-28"
   closing: "1962-09-29"
 counts:
-  previews: null
+  previews: 1
   performances: 316
   intermissions: 0
 runtime_minutes: null
@@ -121,12 +121,51 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Shelley Winters"
+      person_id: "99724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Priscilla Morrill"
+      person_id: "90432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paula Laurence"
+      person_id: "88147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patricia Roe"
+      person_id: "87104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pancho"
+      performer: "Christopher Jones"
+      person_id: "pbp-christopherjones"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Frank Corsaro"
+      person_id: "35331"
+    - department: "direction"
+      role: "Director"
       name: "Frank Corsaro"
       person_id: "35331"
     - department: "design"
@@ -141,6 +180,18 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Charles Bowden"
@@ -148,6 +199,9 @@ people:
     - role: "producer (in association with)"
       name: "Viola Rubber"
       person_id: "107597"
+    - role: "Producer"
+      name: "Charles Bowden"
+      person_id: "15994"
   crew:
     - role: "production stage manager"
       name: "Heinz Hohenwald"
@@ -155,8 +209,37 @@ people:
     - role: "stage manager"
       name: "John Maxtone Graham"
       person_id: "58082"
+    - role: "Production Stage Manager"
+      name: "Heinz Hohenwald"
+      person_id: "44951"
+    - role: "Stage Manager"
+      name: "John Maxtone Graham"
+      person_id: "58082"
+    - role: "Stage Manager"
+      name: "Henry Garrard"
+      person_id: "46140"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Adrienne Hazzard"
+      person_id: "1223"
+      character: "Charlotte Goodall; Miss Judith Fellowes"
+    - role: "Replacement Performer"
+      name: "Patricia Roe"
+      person_id: "87104"
+      character: "Hannah Jelkes"
+    - role: "Replacement Performer"
+      name: "Peter Von Zerneck"
+      person_id: "89460"
+      character: "Herr Fahrenkopf"
+    - role: "Replacement Performer"
+      name: "Madeleine Sherwood"
+      person_id: "71277"
+      character: "Maxine Faulk"
+    - role: "Replacement Performer"
+      name: "Jon Cypher"
+      person_id: "59020"
+      character: "The Reverend T. Lawrence Shannon"
 box_office:
   source: null
   first_week: null
@@ -234,7 +317,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -272,7 +354,8 @@ The Night of the Iguana is a stage play written by American author Tennessee Wil
 | Field | Value |
 | --- | --- |
 | Opened | 1961-12-28 |
-| Previewed from | — |
+| Previewed from | 1961-12-27 |
+| Previews | 1 |
 | Closed | 1962-09-29 |
 | Performances | 316 |
 | Intermissions | 0 |
@@ -298,8 +381,13 @@ No pre-Broadway engagement recorded.
 | Maxine Faulk | Bette Davis |
 | Miss Judith Fellowes | Patricia Roe |
 | Nonno | Alan Webb |
+| Pancho | Christopher Jones |
 | Pedro | James Farentino |
 | The Reverend T. Lawrence Shannon | Patrick O'Neal |
+| Unnamed role | Patricia Roe |
+| Unnamed role | Paula Laurence |
+| Unnamed role | Priscilla Morrill |
+| Unnamed role | Shelley Winters |
 | Wolfgang | Bruce Glover |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -307,6 +395,16 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlotte Goodall; Miss Judith Fellowes | Adrienne Hazzard | Replacement Performer |
+| Hannah Jelkes | Patricia Roe | Replacement Performer |
+| Herr Fahrenkopf | Peter Von Zerneck | Replacement Performer |
+| Maxine Faulk | Madeleine Sherwood | Replacement Performer |
+| The Reverend T. Lawrence Shannon | Jon Cypher | Replacement Performer |
 
 ## Music
 
@@ -316,12 +414,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Corsaro |
 | director | Frank Corsaro |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Smith |
 | costume designer | Noel Taylor |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -330,6 +432,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| General Manager | Irving Cooper |
+| Press Representative | Ben Washer, Frank Goodman |
+| Producer | Charles Bowden |
 | advertising | Lawrence Weiner And Associates |
 | general manager | Irving Cooper |
 | press representative | Ben Washer |
@@ -340,6 +446,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Heinz Hohenwald |
+| Stage Manager | Henry Garrard, John Maxtone Graham |
 | production stage manager | Heinz Hohenwald |
 | stage manager | John Maxtone Graham |
 
@@ -351,6 +459,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Audio Effects | Edward Beyer |
+| Produced in Association with | Viola Rubber |
+| Writer | Tennessee Williams |
 | playwright | Tennessee Williams |
 
 ## Box Office
@@ -379,7 +490,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

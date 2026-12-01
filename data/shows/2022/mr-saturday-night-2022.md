@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2022-03-29"
   opening: "2022-04-27"
   closing: "2022-09-04"
 counts:
-  previews: null
+  previews: 28
   performances: 116
   intermissions: null
 runtime_minutes: null
@@ -29,14 +29,342 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Buddy Young Jr."
+      performer: "Billy Crystal"
+      person_id: "11489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elaine Young"
+      performer: "Randy Graff"
+      person_id: "91366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stan Yankleman"
+      performer: "David Paymer"
+      person_id: "pbp-davidpaymer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Young"
+      performer: "Shoshana Bean"
+      person_id: "99998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie Wells"
+      performer: "Chasten Harmon"
+      person_id: "17437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey/Farber/Dr. Jeff/Elderly Actor & Others"
+      performer: "Jordan Gelber"
+      person_id: "59254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby/Mr. Jacovitti/Ramon/Larry Myerson & Others"
+      performer: "Brian Gonzales"
+      person_id: "12858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorraine/NBC Page/Lucille/Karen & Others"
+      performer: "Mylinda Hull"
+      person_id: "83108"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Stan Yankleman; Bobby/Mr. Jacovitti/Ramon/Larry Myerson & Others; Joey/Farber/Dr. Jeff/Elderly Actor & Others"
+      performer: "Stephen DeRosa"
+      person_id: "101242"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby/Mr. Jacovitti/Ramon/Larry Myerson & Others; Joey/Farber/Dr. Jeff/Elderly Actor & Others"
+      performer: "Henry Gainza"
+      person_id: "46137"
+      covers: null
+      start: null
+      end: null
+    - character: "Stan Yankleman"
+      performer: "Brian Gonzales"
+      person_id: "12858"
+      covers: null
+      start: null
+      end: null
+    - character: "Elaine Young; Susan Young; Annie Wells; Lorraine/NBC Page/Lucille/Karen & Others"
+      performer: "Tari Kelly"
+      person_id: "103097"
+      covers: null
+      start: null
+      end: null
+    - character: "Susan Young; Annie Wells; Lorraine/NBC Page/Lucille/Karen & Others"
+      performer: "Tatiana Wechsler"
+      person_id: "pbp-tatianawechsler"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
-  orchestra: []
+  creative:
+    - department: "music"
+      role: "Conductor"
+      name: "David O"
+      person_id: "pbp-davido"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jason Robert Brown"
+      person_id: "53182"
+    - department: "music"
+      role: "Music Director"
+      name: "David O"
+      person_id: "pbp-davido"
+    - department: "direction"
+      role: "Director"
+      name: "John Rando"
+      person_id: "58401"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ellenore Scott"
+      person_id: "pbp-ellenorescott"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Josiah Davis"
+      person_id: "pbp-josiahdavis"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Jeffrey Marc Alkins"
+      person_id: "pbp-jeffreymarcalkins"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Video and Projection Designer"
+      name: "Jeff Sugg"
+      person_id: "54232"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Stephen Carmody"
+      person_id: "pbp-stephencarmody"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Stephen Davan"
+      person_id: "101239"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "James Nguyen"
+      person_id: "pbp-jamesnguyen"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amy Sutton"
+      person_id: "pbp-amysutton"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Rachel Townsend"
+      person_id: "pbp-racheltownsend"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Kat Zhou"
+      person_id: "pbp-katzhou"
+    - department: "design"
+      role: "Associate Video & Projection Designer"
+      name: "Simon Harding"
+      person_id: "pbp-simonharding"
+    - department: "design"
+      role: "Assistant Video & Projection Designer"
+      name: "Brian Pacelli"
+      person_id: "pbp-brianpacelli"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Margaret Burke"
+      person_id: "pbp-margaretburke"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Isabella Curry"
+      person_id: "pbp-isabellacurry"
+    - department: "design"
+      role: "Associate Hair & Wig Designer"
+      name: "Chia Chia Feng"
+      person_id: "pbp-chiachiafeng"
+  producers:
+    - role: "Executive Producer"
+      name: "National Artists Management Company"
+      person_id: "pbp-nationalartistsmanagementcompany"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Co-Producer"
+      name: "Face Productions"
+      person_id: "33358"
+    - role: "Co-Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Co-Producer"
+      name: "Michael Cohl"
+      person_id: "pbp-michaelcohl"
+    - role: "Co-Producer"
+      name: "TEG Dainty"
+      person_id: "pbp-tegdainty"
+    - role: "Co-Producer"
+      name: "Candy Spelling"
+      person_id: "14150"
+    - role: "Co-Producer"
+      name: "Steve Traxler"
+      person_id: "101604"
+    - role: "Co-Producer"
+      name: "Marc David Levine"
+      person_id: "pbp-marcdavidlevine"
+    - role: "Co-Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Co-Producer"
+      name: "Crossroads Live"
+      person_id: "pbp-crossroadslive"
+    - role: "Co-Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Co-Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Co-Producer"
+      name: "Arny Granat"
+      person_id: "pbp-arnygranat"
+    - role: "Co-Producer"
+      name: "Grove Entertainment"
+      person_id: "pbp-groveentertainment"
+    - role: "Co-Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Co-Producer"
+      name: "Wolf Gutterman"
+      person_id: "pbp-wolfgutterman"
+    - role: "Co-Producer"
+      name: "Van Kaplan"
+      person_id: "pbp-vankaplan"
+    - role: "Co-Producer"
+      name: "Larry Magid"
+      person_id: "pbp-larrymagid"
+    - role: "Co-Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Co-Producer"
+      name: "Carl Moellenberg"
+      person_id: "pbp-carlmoellenberg"
+    - role: "Co-Producer"
+      name: "Beth W. Newburger"
+      person_id: "pbp-bethwnewburger"
+    - role: "Co-Producer"
+      name: "Al Nocciolino"
+      person_id: "1648"
+    - role: "Co-Producer"
+      name: "Eva Price"
+      person_id: "32660"
+    - role: "Co-Producer"
+      name: "Iris Smith"
+      person_id: "48637"
+    - role: "Co-Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Co-Producer"
+      name: "Howard Tenenbaum"
+      person_id: "pbp-howardtenenbaum"
+    - role: "Co-Producers"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Executive Producer"
+      name: "Alecia Parker"
+      person_id: "2406"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Tripp Phillips"
+      person_id: "106182"
+    - role: "Stage Manager"
+      name: "Rebecca Azenberg"
+      person_id: "pbp-rebeccaazenberg"
+    - role: "Stage Manager"
+      name: "Michael Wilhoite"
+      person_id: "79293"
+    - role: "Assistant Stage Manager"
+      name: "Monét Thibou"
+      person_id: "pbp-monetthibou"
+    - role: "Production Props"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
+  orchestra:
+    - instrument: "Piano"
+      performer: "David O"
+      person_id: "pbp-davido"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Liesl Whitaker"
+      person_id: "pbp-lieslwhitaker"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Nick Grinder"
+      person_id: "pbp-nickgrinder"
+      chair: null
+    - instrument: "Tuba"
+      performer: "Nick Grinder"
+      person_id: "pbp-nickgrinder"
+      chair: null
+    - instrument: "Drums"
+      performer: "Jesse-Ray Leich"
+      person_id: "pbp-jesserayleich"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Gary Sieger"
+      person_id: "37766"
+      chair: null
+    - instrument: "Bass"
+      performer: "Sue Williams"
+      person_id: "pbp-suewilliams"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -223,7 +551,7 @@ awards:
     result: "nominated"
     recipient: "Billy Crystal"
     recipient_type: "person"
-    person_id: null
+    person_id: "11489"
     productions:
       - "Mr. Saturday Night"
     production_ids:
@@ -238,7 +566,7 @@ awards:
     result: "nominated"
     recipient: "Shoshana Bean"
     recipient_type: "person"
-    person_id: null
+    person_id: "99998"
     productions:
       - "Mr. Saturday Night"
     production_ids:
@@ -252,17 +580,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -291,7 +611,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2022-04-27 |
-| Previewed from | — |
+| Previewed from | 2022-03-29 |
+| Previews | 28 |
 | Closed | 2022-09-04 |
 | Performances | 116 |
 | Intermissions | unknown |
@@ -305,39 +626,124 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Annie Wells | Chasten Harmon |
+| Bobby/Mr. Jacovitti/Ramon/Larry Myerson & Others | Brian Gonzales |
+| Buddy Young Jr. | Billy Crystal |
+| Elaine Young | Randy Graff |
+| Joey/Farber/Dr. Jeff/Elderly Actor & Others | Jordan Gelber |
+| Lorraine/NBC Page/Lucille/Karen & Others | Mylinda Hull |
+| Stan Yankleman | David Paymer |
+| Susan Young | Shoshana Bean |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bobby/Mr. Jacovitti/Ramon/Larry Myerson & Others; Joey/Farber/Dr. Jeff/Elderly Actor & Others | Henry Gainza | Understudy/Swing |
+| Elaine Young; Susan Young; Annie Wells; Lorraine/NBC Page/Lucille/Karen & Others | Tari Kelly | Understudy/Swing |
+| Stan Yankleman | Brian Gonzales | Understudy/Swing |
+| Stan Yankleman; Bobby/Mr. Jacovitti/Ramon/Larry Myerson & Others; Joey/Farber/Dr. Jeff/Elderly Actor & Others | Stephen DeRosa | Understudy/Swing |
+| Susan Young; Annie Wells; Lorraine/NBC Page/Lucille/Karen & Others | Tatiana Wechsler | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Conductor | David O |
+| Music Director | David O |
+| Orchestrations | Jason Robert Brown |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Choreographer | Jeffrey Marc Alkins |
+| Associate Director | Josiah Davis |
+| Choreographer | Ellenore Scott |
+| Director | John Rando |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Costume Designer | Amy Sutton, Rachel Townsend |
+| Assistant Lighting Designer | Kat Zhou |
+| Assistant Scenic Designer | Stephen Carmody, Stephen Davan |
+| Assistant Video & Projection Designer | Brian Pacelli |
+| Associate Costume Designer | James Nguyen |
+| Associate Hair & Wig Designer | Chia Chia Feng |
+| Associate Lighting Designer | Anthony Pearson, Joel Shier |
+| Associate Scenic Designer | Orit Jacoby Carroll |
+| Associate Sound Designer | Isabella Curry, Margaret Burke |
+| Associate Video & Projection Designer | Simon Harding |
+| Costume Designer | Paul Tazewell, Sky Switser |
+| Hair and Wig Designer | Charles G LaPointe |
+| Lighting Designer | Kenneth Posner |
+| Scenic Designer | Scott Pask |
+| Sound Designer | Kai Harada |
+| Video and Projection Designer | Jeff Sugg |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Assistant Company Manager | Carol Seungwon Lee, Sergio Manriquez |
+| Casting | The TRC Company |
+| Co-Producer | Al Nocciolino, Arny Granat, Beth W. Newburger, Caiola Productions, Candy Spelling, Carl Moellenberg, Crossroads Live, Eva Price, Face Productions, Grove Entertainment, Howard Tenenbaum, Hunter Arnold, Iris Smith, Jamie deRoy, John Gore Organization, Larry Magid, Marc David Levine, Michael Cohl, Peter May, Roy Furman, Steve Traxler, TEG Dainty, The Shubert Organization, Van Kaplan, Wolf Gutterman |
+| Co-Producers | Barry &amp; Fran Weissler |
+| Company Manager | Dave Harris, Michael Altbaum |
+| Executive Producer | Alecia Parker, National Artists Management Company |
+| General Manager | BJ Holt, National Artists Management Company |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Lauren Duffy, Matt Polk, Tom D'Ambrosio |
+| Producer | James L Nederlander |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Monét Thibou |
+| Production Props | Ray Wetmore |
+| Production Stage Manager | Tripp Phillips |
+| Stage Manager | Michael Wilhoite, Rebecca Azenberg |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Sue Williams |
+| Drums | Jesse-Ray Leich |
+| Guitars | Gary Sieger |
+| Piano | David O |
+| Trombone | Nick Grinder |
+| Trumpet | Liesl Whitaker |
+| Tuba | Nick Grinder |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Arrangements | Jason Robert Brown |
+| Based on the Castle Rock Entertainment motion picture “Mr. Saturday Night,” written by | Babaloo Mandel, Billy Crystal, Lowell Ganz |
+| Book | Babaloo Mandel, Billy Crystal, Lowell Ganz |
+| By Special Arrangement with | Warner Brothers Theatre Ventures |
+| Dance Captain | Tari Kelly |
+| Lyrics | Amanda Green |
+| Music | Jason Robert Brown |
+| Music Coordinator | Kristy Norter |
+| Music Copyist | John Blane |
+| Original Developmental Presentation Produced By | Barrington Stage Company |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Matthew Murphy |
 
 ## Box Office
 
@@ -380,18 +786,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

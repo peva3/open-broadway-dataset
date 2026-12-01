@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-03-20"
-  closing: null
+  closing: "1935-06-01"
 counts:
   previews: null
   performances: 85
@@ -22,7 +22,7 @@ venues:
     - name: "Civic Repertory Theatre"
       city: "New York"
       start: "1935-03-20"
-      end: null
+      end: "1935-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Joe Kovarsky"
+      performer: "Alan Baxter"
+      person_id: "90485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vincent"
+      performer: "Elliot Fisher"
+      person_id: "30052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blind Jimmie; Tex"
+      performer: "Harold Johnsrud"
+      person_id: "43331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Miner; Old Freddie"
+      performer: "Sidney Packer"
+      person_id: "100141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mansky; Terry Jarkowski"
+      performer: "Tony Ross"
+      person_id: "105957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josaf Anetsky; Justice of the Peace; Pop; Schnabelt"
+      performer: "Royal C. Stout"
+      person_id: "pbp-royalcstout"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bakovchen; Lyster"
+      performer: "George Tobias"
+      person_id: "39484"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,14 +206,25 @@ people:
       role: "director (staging)"
       name: "Irving Gordon"
       person_id: "48750"
+    - department: "direction"
+      role: "Staging"
+      name: "Irving Gordon"
+      person_id: "48750"
     - department: "design"
       role: "scenic designer"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+    - department: "design"
+      role: "Scenic Design"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
   producers:
     - role: "producer"
       name: "Union"
       person_id: "103934"
+    - role: "Producer"
+      name: "The Theatre Union"
+      person_id: "pbp-thetheatreunion"
   crew: []
   orchestra: []
   replacements: []
@@ -201,7 +261,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -231,12 +290,13 @@ sources:
 | --- | --- |
 | Opened | 1935-03-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-06-01 |
 | Performances | 85 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Civic Repertory Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -247,13 +307,19 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Miner | Sidney Packer |
+| A Miner; Old Freddie | Sidney Packer |
 | Anna | Nonnie Edwards |
 | Bakovchen | George Tobias |
+| Bakovchen; Lyster | George Tobias |
 | Barolla | Vincent Sherman |
+| Blind Jimmie; Tex | Harold Johnsrud |
 | Hansy McCulloh | Howard Da Silva |
 | Iola | Millicent Green |
 | Joe Kovarsky | Alan Baxter |
+| Joe Kovarsky | Alan Baxter |
+| Josaf Anetsky; Justice of the Peace; Pop; Schnabelt | Royal C. Stout |
 | Justice of the Peace | C. Stout |
+| Mansky; Terry Jarkowski | Tony Ross |
 | Mary Lakavitch | Hester Sondergaard |
 | Mrs. Anetsky | Alice Brooks |
 | Mrs. Floyd | Frances Bavier |
@@ -262,6 +328,7 @@ No pre-Broadway engagement recorded.
 | Terry Jarkowski | Tony Ross |
 | Tex | Harold Johnsrud |
 | Tony Lakavitch | Martin Wolfson |
+| Vincent | Elliot Fisher |
 | Vincent | Elliott Fisher |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -269,6 +336,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -278,18 +349,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Irving Gordon |
 | director (staging) | Irving Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Union |
 | producer | Union |
 
 ## Stage Crew
@@ -304,6 +378,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Albert Maltz |
 | playwright | Albert Maltz |
 
 ## Box Office
@@ -324,7 +399,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -353,6 +353,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mistress Evelyn Al Belle-Ans"
+      performer: "Vera Ellen"
+      person_id: "106853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. (J.G.) Kenneth Kay; Sir Kay the Seneschal"
+      performer: "Robert Byrn"
+      person_id: "93829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Lawrence Lake; Sir Launcelot of the Lake"
+      performer: "Stuart Casey"
+      person_id: "101816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Thurston Merrill; Merlin"
+      performer: "John Cherry"
+      person_id: "57115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Admiral Arthur K. Arthur; King Arthur of Britain"
+      performer: "Robert Chisholm"
+      person_id: "93877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensign Allan Gwynn; Sir Gawain"
+      performer: "Jere McMahon"
+      person_id: "54695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Fay Merrill; Queen Morgan Le Fay"
+      performer: "Vivienne Segal"
+      person_id: "108251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensign Gerald Lake; Sir Galahad"
+      performer: "Chester Stratton"
+      person_id: "17562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corp. Alice Courtleigh; The Demoiselle Alisande la Carteloise"
+      performer: "Julie Warren"
+      person_id: "61250"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -377,6 +440,18 @@ people:
       role: "composer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - department: "music"
+      role: "Musical Director"
+      name: "George Hirst"
+      person_id: "38894"
+    - department: "music"
+      role: "Orchestration"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Buck Warnick"
+      person_id: "13361"
     - department: "direction"
       role: "choreographer"
       name: "Al White Jr."
@@ -385,11 +460,38 @@ people:
       role: "director"
       name: "John C Wilson"
       person_id: "57054"
+    - department: "direction"
+      role: "Director"
+      name: "John C Wilson"
+      person_id: "57054"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Al White Jr."
+      person_id: "1709"
+    - department: "direction"
+      role: "Choreography"
+      name: "William Holbrook"
+      person_id: "110863"
     - department: "design"
       role: "lighting designer"
       name: "Nat Karson"
       person_id: "83728"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Nat Karson"
+      person_id: "83728"
+  producers:
+    - role: "Producer"
+      name: "Richard Rodgers"
+      person_id: "93093"
   crew: []
   orchestra: []
   replacements: []
@@ -463,6 +565,7 @@ The 1931 film of the same name starring Will Rogers was not adapted from this mu
 | --- | --- |
 | Opened | 1943-11-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-03-11 |
 | Performances | 135 |
 | Intermissions | 1 |
@@ -478,8 +581,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Admiral Arthur K. Arthur; King Arthur of Britain | Robert Chisholm |
 | Capt. Lawrence Lake | Stuart Casey |
+| Capt. Lawrence Lake; Sir Launcelot of the Lake | Stuart Casey |
 | Corp. Alice Courtleigh | Julie Warren |
+| Corp. Alice Courtleigh; The Demoiselle Alisande la Carteloise | Julie Warren |
 | Dancing Boy | Tad Bruce |
 | Dancing Boy | William Hunter |
 | Dancing Boy | William Lundy |
@@ -506,10 +612,16 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Bee Farnum |
 | Dancing Girl | Rose Marie Magrill |
 | Dancing Girl | Rosemary Sankey |
+| Ensign Allan Gwynn; Sir Gawain | Jere McMahon |
 | Ensign Gerald Lake | Chester Stratton |
+| Ensign Gerald Lake; Sir Galahad | Chester Stratton |
 | Judge Thurston Merrill | John Cherry |
+| Judge Thurston Merrill; Merlin | John Cherry |
+| Lt. (J.G.) Kenneth Kay; Sir Kay the Seneschal | Robert Byrn |
+| Lt. Fay Merrill; Queen Morgan Le Fay | Vivienne Segal |
 | Lt. Martin Barrett | Dick Foran |
 | Maid Angela | Mimi Berry |
+| Mistress Evelyn Al Belle-Ans | Vera Ellen |
 | Mistress Evelyn Al Belle-Ans | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Vivienne Segal |
 | Performer | Robert Chisholm |
@@ -531,10 +643,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | George Hirst |
+| Orchestration | Don Walker |
+| Vocal Arrangements | Buck Warnick |
 | composer | Richard Rodgers |
 | lyricist | Lorenz Hart |
 | musical director | George Hirst |
@@ -545,6 +664,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Al White Jr. |
+| Choreography | William Holbrook |
+| Director | John C Wilson |
 | choreographer | Al White Jr. |
 | director | John C Wilson |
 
@@ -552,11 +674,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nat Karson |
+| Lighting Design | Nat Karson |
+| Scenic Design | Nat Karson |
 | lighting designer | Nat Karson |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Richard Rodgers |
 
 ## Stage Crew
 
@@ -570,6 +697,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | Mark Twain |
+| Book | Herbert Fields |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
 | bookwriter | Herbert Fields |
 | source material (based on novel) | Mark Twain |
 

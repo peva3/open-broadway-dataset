@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-06-06"
   opening: "2005-06-09"
   closing: "2005-06-26"
 counts:
-  previews: null
+  previews: 3
   performances: 15
   intermissions: 0
 runtime_minutes: null
@@ -45,6 +45,36 @@ people:
     - role: "producer"
       name: "Ben Sprecher"
       person_id: "9303"
+    - role: "Producer"
+      name: "Ira Pittelman"
+      person_id: "48369"
+    - role: "Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Producer"
+      name: "Ben Sprecher"
+      person_id: "9303"
+    - role: "Producer"
+      name: "William P. Miller"
+      person_id: "pbp-williampmiller"
+    - role: "Producer"
+      name: "Michael Moore"
+      person_id: "79000"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
+      name: "Eve Holbrook"
+      person_id: "pbp-eveholbrook"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
   crew: []
   orchestra: []
   replacements: []
@@ -94,7 +124,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -133,7 +162,8 @@ Mark Twain Tonight! is a one-man play devised by Hal Holbrook, in which he depic
 | Field | Value |
 | --- | --- |
 | Opened | 2005-06-09 |
-| Previewed from | — |
+| Previewed from | 2005-06-06 |
+| Previews | 3 |
 | Closed | 2005-06-26 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -157,6 +187,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -173,6 +207,12 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Jason Ferguson |
+| Company Manager | Sean Free |
+| General Manager | Abbie M Strassler |
+| Press Representative | Bill Evans &amp; Associates, Jim Randolph |
+| Producer | Ben Sprecher, Elliot Martin, Emanuel Azenberg, Eve Holbrook, Ira Pittelman, Jeffrey A. Sine, Max Cooper, Michael Moore, Scott Rudin, William P. Miller |
 | advertising | Inc. Serino Coyne |
 | company manager | Sean Free |
 | general manager | Abbie M Strassler |
@@ -190,6 +230,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Richard Costabile |
+| Technical Supervisor | Theatretech, Inc. |
 | production supervisor | Richard Costabile |
 | source material (based on writings) | Mark Twain |
 | technical supervisor | Inc. Theatretech |
@@ -226,7 +268,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

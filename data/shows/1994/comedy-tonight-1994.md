@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-12-14"
   opening: "1994-12-18"
   closing: "1994-12-25"
 counts:
-  previews: null
+  previews: 5
   performances: 9
   intermissions: 1
 runtime_minutes: null
@@ -58,6 +58,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Michael Allen Davis"
+      person_id: "pbp-michaelallendavis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -66,8 +73,24 @@ people:
       role: "conductor"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "music"
+      role: "Musical Director"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "Conductor"
+      name: "Peter Howard"
+      person_id: "89231"
     - department: "direction"
       role: "choreographer (musical staging)"
+      name: "Albert Stephenson"
+      person_id: "2251"
+    - department: "direction"
+      role: "Director"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - department: "direction"
+      role: "Musical Staging"
       name: "Albert Stephenson"
       person_id: "2251"
     - department: "design"
@@ -86,6 +109,22 @@ people:
       role: "lighting designer"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ray Klausen"
+      person_id: "91556"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bruce D Cameron"
+      person_id: "13148"
   producers:
     - role: "associate producer"
       name: "Hildy Parks"
@@ -93,10 +132,22 @@ people:
     - role: "producer"
       name: "Max Cooper"
       person_id: "77312"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Associate Producer"
+      name: "Hildy Parks"
+      person_id: "47057"
   crew:
     - role: "production stage manager"
       name: "Bob Borod"
       person_id: "11940"
+    - role: "Production Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
   orchestra:
     - instrument: "bass"
       performer: "Bruce Samuels"
@@ -109,6 +160,26 @@ people:
     - instrument: "guitar, banjo"
       performer: "Vincent Bell"
       person_id: "107393"
+      chair: null
+    - instrument: "Piano"
+      performer: "Peter Howard"
+      person_id: "89231"
+      chair: null
+    - instrument: "Banjo"
+      performer: "Vinnie Bell"
+      person_id: "pbp-vinniebell"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Vinnie Bell"
+      person_id: "pbp-vinniebell"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bruce Samuels"
+      person_id: "13243"
+      chair: null
+    - instrument: "Drums"
+      performer: "Michael Keller"
+      person_id: "78841"
       chair: null
   replacements: []
 box_office:
@@ -153,7 +224,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -181,7 +251,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1994-12-18 |
-| Previewed from | — |
+| Previewed from | 1994-12-14 |
+| Previews | 5 |
 | Closed | 1994-12-25 |
 | Performances | 9 |
 | Intermissions | 1 |
@@ -201,6 +272,7 @@ No pre-Broadway engagement recorded.
 | Performer | Joy Behar |
 | Performer | Michael Davis |
 | Performer | Mort Sahl |
+| Performer | Michael Allen Davis |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -208,22 +280,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Peter Howard |
+| Musical Director | Peter Howard |
 | conductor | Peter Howard |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Alexander H Cohen |
+| Musical Staging | Albert Stephenson |
 | choreographer (musical staging) | Albert Stephenson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Ray Klausen |
+| Sound Design | Bruce D Cameron |
 | costume designer | Alvin Colt |
 | lighting designer | Richard Nelson |
 | scenic designer | Ray Klausen |
@@ -233,6 +317,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Producer | Hildy Parks |
+| Company Manager | Ken Silverman |
+| General Manager | Marvin A Krauss |
+| General Press Agent | Merle Debuskey |
+| Marketing | Leanne Schanzer Promotions |
+| Producer | Alexander H Cohen, Max Cooper |
 | advertising | Grey Entertainment & Media |
 | associate producer | Hildy Parks |
 | company manager | Ken Silverman |
@@ -244,12 +335,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert L Borod |
 | production stage manager | Bob Borod |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Banjo | Vinnie Bell |
+| Bass | Bruce Samuels |
+| Drums | Michael Keller |
+| Guitar | Vinnie Bell |
+| Piano | Peter Howard |
 | bass | Bruce Samuels |
 | drums | Michael Keller |
 | guitar, banjo | Vincent Bell |
@@ -258,6 +355,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Coordinator | John Monaco |
+| Originally Presented at Rich Forum | Stamford Center for the Arts |
+| Special Material for Ms. Loudon | Bruce Vilanch |
 | musical coordinator | John Monaco |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -292,7 +392,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

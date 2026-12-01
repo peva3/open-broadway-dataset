@@ -101,6 +101,10 @@ people:
       role: "director (staging)"
       name: "John Burrell"
       person_id: "57000"
+    - department: "direction"
+      role: "Staging"
+      name: "John Burrell"
+      person_id: "57000"
     - department: "design"
       role: "lighting designer"
       name: "John Sullivan"
@@ -109,10 +113,28 @@ people:
       role: "scenic designer"
       name: "Tanya Moiseiwitsch"
       person_id: "103065"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tanya Moiseiwitsch"
+      person_id: "103065"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tanya Moiseiwitsch"
+      person_id: "103065"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Sullivan"
+      person_id: "58623"
   producers:
     - role: "producer"
       name: "Old Vic"
       person_id: "85704"
+    - role: "Producer"
+      name: "Theatre Incorporated"
+      person_id: "pbp-theatreincorporated"
+    - role: "Producer"
+      name: "The Old Vic Theatre"
+      person_id: "pbp-theoldvictheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -186,6 +208,7 @@ The play portrays the visit of an elderly professor and his glamorous, much youn
 | --- | --- |
 | Opened | 1946-05-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-06-22 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -217,6 +240,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -225,12 +252,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Burrell |
 | director (staging) | John Burrell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Tanya Moiseiwitsch |
+| Lighting Design | John Sullivan |
+| Scenic Design | Tanya Moiseiwitsch |
 | lighting designer | John Sullivan |
 | scenic designer | Tanya Moiseiwitsch |
 
@@ -238,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Old Vic Theatre, Theatre Incorporated |
 | producer | Old Vic |
 
 ## Stage Crew
@@ -250,7 +282,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Translation | Constance Garnett |
+| Writer | Anton Chekhov |
 
 ## Box Office
 

@@ -44,12 +44,65 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tom McGrath"
+      performer: "John Beal"
+      person_id: "56869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joanie Klinger"
+      performer: "Irene Bunde"
+      person_id: "pbp-irenebunde"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Ferndock"
+      performer: "Noel Conlon"
+      person_id: "pbp-noelconlon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank McGrath"
+      performer: "Ray Edelstein"
+      person_id: "pbp-rayedelstein"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Connie Antonelli"
+      performer: "Joy Garrett"
+      person_id: "60443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foster Fine"
+      performer: "Raymond Singer"
+      person_id: "91798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry McGrath"
+      performer: "Arlen Snyder"
+      person_id: "6560"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Stuart Bishop"
+      person_id: "101809"
+    - department: "direction"
+      role: "Director"
       name: "Stuart Bishop"
       person_id: "101809"
     - department: "design"
@@ -60,11 +113,29 @@ people:
       role: "costume designer"
       name: "Sara Brook"
       person_id: "98610"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David R. \"Tex\" Ballou"
+      person_id: "pbp-davidrtexballou"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David R. \"Tex\" Ballou"
+      person_id: "pbp-davidrtexballou"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sara Brook"
+      person_id: "98610"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  crew: []
+    - role: "Producer"
+      name: "William F. De Seta"
+      person_id: "pbp-williamfdeseta"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Robert Burgos"
+      person_id: "pbp-robertburgos"
   orchestra: []
   replacements: []
 box_office:
@@ -103,7 +174,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -129,6 +199,7 @@ sources:
 | --- | --- |
 | Opened | 1970-11-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1970-11-23 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -144,14 +215,25 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Connie Antonelli | Joy Garrett |
+| Foster Fine | Raymond Singer |
+| Frank McGrath | Ray Edelstein |
+| Jim Ferndock | Noel Conlon |
+| Joanie Klinger | Irene Bunde |
+| Larry McGrath | Arlen Snyder |
 | Performer | John Beal |
 | Performer | Arlen Dean Snyder |
+| Tom McGrath | John Beal |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -161,12 +243,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Stuart Bishop |
 | director | Stuart Bishop |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sara Brook |
+| Lighting Design | David R. "Tex" Ballou |
+| Scenic Design | David R. "Tex" Ballou |
 | costume designer | Sara Brook |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -174,11 +260,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Bill Doll |
+| Producer | William F. De Seta |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Robert Burgos |
 
 ## Orchestra
 
@@ -188,6 +278,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Grissmer |
 | playwright | John Grissmer |
 
 ## Box Office
@@ -211,7 +302,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

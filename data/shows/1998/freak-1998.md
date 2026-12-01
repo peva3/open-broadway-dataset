@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-01-20"
   opening: "1998-02-12"
   closing: "1998-07-04"
 counts:
-  previews: null
+  previews: 23
   performances: 144
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1998-02-12"
       end: "1998-07-04"
@@ -45,6 +45,10 @@ people:
       role: "choreographer (musical staging)"
       name: "Ken Roberson"
       person_id: "63223"
+    - department: "direction"
+      role: "Director"
+      name: "David Bar Katz"
+      person_id: "pbp-davidbarkatz"
     - department: "design"
       role: "scenic designer"
       name: "Douglas Stein"
@@ -65,8 +69,37 @@ people:
       role: "projection designer"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jan Kroeze"
+      person_id: "52404"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Joe Saint"
+      person_id: "pbp-joesaint"
   producers:
     - role: "producer"
+      name: "Gregory Mosher"
+      person_id: "41996"
+    - role: "Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
+    - role: "Producer"
+      name: "Bill Haber"
+      person_id: "11140"
+    - role: "Producer"
       name: "Gregory Mosher"
       person_id: "41996"
   crew:
@@ -76,6 +109,12 @@ people:
     - role: "production stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "Production Stage Manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+    - role: "Assistant Stage Manager"
+      name: "Maximo Torres"
+      person_id: "77462"
   orchestra: []
   replacements: []
 box_office:
@@ -260,7 +299,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -284,19 +322,20 @@ sources:
 
 # Freak
 
-*Original production · opened 12 February 1998 at the Cort Theatre (Broadway), New York*
+*Original production · opened 12 February 1998 at the Cort Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1998-02-12 |
-| Previewed from | — |
+| Previewed from | 1998-01-20 |
+| Previews | 23 |
 | Closed | 1998-07-04 |
 | Performances | 144 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -315,6 +354,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -323,12 +366,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Bar Katz |
 | choreographer (musical staging) | Ken Roberson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Joe Saint |
+| Associate Projection Design | Elaine J McCarthy |
+| Lighting Design | Jan Kroeze |
+| Projection Design | Wendall K Harrington |
+| Sound Design | T Richard Fitzgerald |
 | associate projection designer | Elaine McCarthy |
 | lighting designer | Jan Kroeze |
 | projection designer | Wendall K Harrington |
@@ -339,6 +388,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Lisa M Poyer |
+| General Manager | Robert Cole |
+| Marketing | FourFront, Inc. |
+| Personal Publicity for Mr. Leguizamo | Ina Treciokas, Kelly Bush |
+| Press Representative | Bill Evans &amp; Associates, Jim Randolph, Jonathan Schwartz |
+| Producer | Arielle Tepper, Bill Haber, Gregory Mosher |
 | advertising | Inc. Spotco |
 | company manager | Lisa M Poyer |
 | general manager | "i" Robert Cole |
@@ -350,6 +406,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Maximo Torres |
+| Production Stage Manager | Pat Sosnow |
 | assistant stage manager | Maximo Torres |
 | production stage manager | Pat Sosnow |
 
@@ -361,6 +419,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Development | David Bar Katz |
+| Music Coordinator | Next Decade Entertainment |
+| Photographer | Joan Marcus |
+| Set Design | Douglas Stein |
+| Technical Supervision | Aurora Productions |
+| Technical Supervisor | Gene O'Donovan |
+| Writer | John Leguizamo |
 | playwright | John Leguizamo |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -403,7 +468,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

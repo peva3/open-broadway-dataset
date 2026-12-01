@@ -45,6 +45,9 @@ people:
     - role: "producer"
       name: "Helen Howe"
       person_id: "45294"
+    - role: "Producer"
+      name: "Helen Howe"
+      person_id: "45294"
   crew: []
   orchestra: []
   replacements: []
@@ -111,6 +114,7 @@ sources:
 | --- | --- |
 | Opened | 1937-03-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -134,6 +138,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -150,6 +158,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Helen Howe |
 | producer | Helen Howe |
 
 ## Stage Crew

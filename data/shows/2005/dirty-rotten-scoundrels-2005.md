@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-01-31"
   opening: "2005-03-03"
   closing: "2006-09-03"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "2005-03-03"
       end: "2006-09-03"
@@ -219,7 +219,192 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lawrence Jameson"
+      performer: "John Lithgow"
+      person_id: "57989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Keith Carradine"
+      person_id: "62967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonathan Pryce"
+      person_id: "59178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freddy Benson"
+      performer: "Norbert Leo Butz"
+      person_id: "85246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brian d'Arcy James"
+      person_id: "12974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christine Colgate"
+      performer: "Sherie Rene Scott"
+      person_id: "99772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sherie Rene Scott"
+      person_id: "99772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rachel York"
+      person_id: "90887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Muriel Eubanks"
+      performer: "Joanna Gleason"
+      person_id: "56082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lucie Arnaz"
+      person_id: "69779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rachel deBenedet"
+      person_id: "90889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andre Thibault"
+      performer: "Gregory Jbara"
+      person_id: "41982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Kind"
+      person_id: "92878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jolene Oakes"
+      performer: "Sara Gettelfinger"
+      person_id: "98626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sara Gettelfinger"
+      person_id: "98626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mylinda Hull"
+      person_id: "83108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joseph Cassidy"
+      person_id: "59480"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lawrence Jameson"
+      performer: "Nick Wyman"
+      person_id: "84730"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jeremy Davis"
+      person_id: "54724"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Nina Goldman"
+      person_id: "84932"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Christine Colgate"
+      performer: "Gina Lamparella"
+      person_id: "40590"
+      covers: null
+      start: null
+      end: null
+    - character: "Andre Thibault; Freddy Benson"
+      performer: "Joseph Cassidy"
+      person_id: "59480"
+      covers: null
+      start: null
+      end: null
+    - character: "Jolene Oakes"
+      performer: "Julie Connors"
+      person_id: "61156"
+      covers: null
+      start: null
+      end: null
+    - character: "Christine Colgate; Muriel Eubanks"
+      performer: "Laura Marie Duncan"
+      person_id: "64966"
+      covers: null
+      start: null
+      end: null
+    - character: "Lawrence Jameson"
+      performer: "Tom Galantich"
+      person_id: "105397"
+      covers: null
+      start: null
+      end: null
+    - character: "Freddy Benson"
+      performer: "Jason Gillman"
+      person_id: "53123"
+      covers: null
+      start: null
+      end: null
+    - character: "Andre Thibault; Freddy Benson"
+      performer: "Michael Paternostro"
+      person_id: "79051"
+      covers: null
+      start: null
+      end: null
+    - character: "Jolene Oakes"
+      performer: "Rachelle Rak"
+      person_id: "90894"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -247,6 +432,42 @@ people:
       role: "dance music arranger"
       name: "Zane Mark"
       person_id: "112516"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Howard Joines"
+      person_id: "47447"
+    - department: "music"
+      role: "Conductor"
+      name: "Fred Lassen"
+      person_id: "36510"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jan Rosenberg"
+      person_id: "52429"
+    - department: "music"
+      role: "Conductor"
+      name: "Timothy J Alex"
+      person_id: "105069"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "David Yazbek"
+      person_id: "22440"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Ted Sperling"
+      person_id: "103286"
     - department: "direction"
       role: "assistant director"
       name: "Benjamin Endsley Klein"
@@ -259,6 +480,22 @@ people:
       role: "choreographer"
       name: "Jerry Mitchell"
       person_id: "54992"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerry Mitchell"
+      person_id: "54992"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Denis Jones"
+      person_id: "22941"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Benjamin Endsley Klein"
+      person_id: "9388"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -303,6 +540,62 @@ people:
       role: "associate costume designer"
       name: "Sky Switser"
       person_id: "100399"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Jorge Vargas"
+      person_id: "59289"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Todd Ivins"
+      person_id: "pbp-toddivins"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Rachel Short Janocko"
+      person_id: "pbp-rachelshortjanocko"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Daniel Kuchar"
+      person_id: "20973"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Patricia Nichols"
+      person_id: "87071"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jeffrey Yoshi Lee"
+      person_id: "54371"
   producers:
     - role: "executive producer"
       name: "Aldo Scrofani"
@@ -313,6 +606,81 @@ people:
     - role: "producer (in association with)"
       name: "Dean Stolber"
       person_id: "22595"
+    - role: "Producer"
+      name: "Marty Bell"
+      person_id: "pbp-martybell"
+    - role: "Executive Producer"
+      name: "Marty Bell"
+      person_id: "pbp-martybell"
+    - role: "Producer"
+      name: "David Brown"
+      person_id: "21566"
+    - role: "Producer"
+      name: "Aldo Scrofani"
+      person_id: "2370"
+    - role: "Executive Producer"
+      name: "Aldo Scrofani"
+      person_id: "2370"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Dede Harris"
+      person_id: "pbp-dedeharris"
+    - role: "Producer"
+      name: "Amanda Lipitz"
+      person_id: "pbp-amandalipitz"
+    - role: "Producer"
+      name: "Greg Smith"
+      person_id: "41911"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "Susan Tatelman"
+      person_id: "pbp-susantatelman"
+    - role: "Producer"
+      name: "Barry Tatelman"
+      person_id: "pbp-barrytatelman"
+    - role: "Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Producer"
+      name: "Sharon Karmazin"
+      person_id: "99530"
+    - role: "Producer"
+      name: "Joyce Schweickert"
+      person_id: "60556"
+    - role: "Producer"
+      name: "Bernard Abrams"
+      person_id: "pbp-bernardabrams"
+    - role: "Producer"
+      name: "Michael Speyer"
+      person_id: "79193"
+    - role: "Producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+    - role: "Producer"
+      name: "Weissberger Theater Group"
+      person_id: "pbp-weissbergertheatergroup"
+    - role: "Producer"
+      name: "Jay S. Harris"
+      person_id: "pbp-jaysharris"
+    - role: "Producer"
+      name: "Cheryl Wiesenfeld"
+      person_id: "17520"
+    - role: "Producer"
+      name: "Jean Cheever"
+      person_id: "pbp-jeancheever"
+    - role: "Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Producer"
+      name: "Harvey Weinstein"
+      person_id: "44605"
   crew:
     - role: "assistant stage manager"
       name: "Dana Williams"
@@ -323,6 +691,18 @@ people:
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "Production Manager"
+      name: "Full Stage Productions, LLC"
+      person_id: "pbp-fullstageproductionsllc"
+    - role: "Production Stage Manager"
+      name: "Michael Brunner"
+      person_id: "78496"
+    - role: "Stage Manager"
+      name: "Daniel S Rosokoff"
+      person_id: "21055"
+    - role: "Assistant Stage Manager"
+      name: "Dana Williams"
+      person_id: "20823"
   orchestra:
     - instrument: "cello"
       performer: "Anja Wood"
@@ -364,7 +744,143 @@ people:
       performer: "Theresa MacDonnell"
       person_id: "104246"
       chair: null
-  replacements: []
+    - instrument: "Percussion"
+      performer: "Howard Joines"
+      person_id: "47447"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Jan Rosenberg"
+      person_id: "52429"
+      chair: null
+    - instrument: "Bass"
+      performer: "Mike DuClos"
+      person_id: "79587"
+      chair: null
+    - instrument: "Cello"
+      performer: "Anja Wood"
+      person_id: "5173"
+      chair: null
+    - instrument: "Drums"
+      performer: "Dean Sharenow"
+      person_id: "22593"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Erik Della Penna"
+      person_id: "31337"
+      chair: null
+    - instrument: "Horn"
+      performer: "Theresa MacDonnell"
+      person_id: "104246"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Dan Lipton"
+      person_id: "pbp-danlipton"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mike Boschen"
+      person_id: "79572"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bud Burridge"
+      person_id: "13367"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Kevin Bryan"
+      person_id: "63602"
+      chair: null
+    - instrument: "Violin"
+      performer: "Michael Nicholas"
+      person_id: "79013"
+      chair: null
+    - instrument: "Violin"
+      performer: "Claire Chan"
+      person_id: "18337"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Dan Willis"
+      person_id: "20772"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jim Hynes"
+      person_id: "55495"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Timothy J Alex"
+      person_id: "105069"
+      character: "Andre Thibault; Freddy Benson"
+    - role: "Replacement Performer"
+      name: "Chuck Saculla"
+      person_id: "18227"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Dennis Stowe"
+      person_id: "23085"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Matt Wall"
+      person_id: "76639"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jacqueline Bayne"
+      person_id: "pbp-jacquelinebayne"
+      character: "Ensemble; Christine Colgate"
+    - role: "Replacement Performer"
+      name: "Will Erat"
+      person_id: "109950"
+      character: "Ensemble; Sailor #1"
+    - role: "Replacement Performer"
+      name: "Joan Hess"
+      person_id: "55928"
+      character: "Ensemble; Sophia; Christine Colgate; Muriel Eubanks"
+    - role: "Replacement Performer"
+      name: "Tom Galantich"
+      person_id: "105397"
+      character: "Hotel Manager; Nikos; Sailor #2"
+    - role: "Replacement Performer"
+      name: "Dennis Parlato"
+      person_id: "23066"
+      character: "Lawrence Jameson; Andre Thibault"
+    - role: "Replacement Performer"
+      name: "Rachel deBenedet"
+      person_id: "90889"
+      character: "Muriel Eubanks"
+    - role: "Replacement Performer"
+      name: "Laura Marie Duncan"
+      person_id: "64966"
+      character: "Sophia"
+    - role: "Replacement Performer"
+      name: "Timothy Edward Smith"
+      person_id: "105050"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Greg Graham"
+      person_id: "41883"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jenifer Foote"
+      person_id: "54407"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Christine Bokhour"
+      person_id: "pbp-christinebokhour"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Julie Connors"
+      person_id: "61156"
+      character: "Swing; Christine Colgate"
+    - role: "Replacement Performer"
+      name: "Paula Leggett Chase"
+      person_id: "88150"
+      character: "Swing; Muriel Eubanks"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2005-02-06"
@@ -900,7 +1416,7 @@ awards:
     result: "nominated"
     recipient: "Jack O'Brien"
     recipient_type: "person"
-    person_id: null
+    person_id: "50540"
     productions:
       - "Dirty Rotten Scoundrels"
     production_ids:
@@ -945,7 +1461,7 @@ awards:
     result: "nominated"
     recipient: "Harold Wheeler"
     recipient_type: "person"
-    person_id: null
+    person_id: "43476"
     productions:
       - "Dirty Rotten Scoundrels"
     production_ids:
@@ -973,11 +1489,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1003,7 +1517,7 @@ sources:
 
 # Dirty Rotten Scoundrels
 
-*Original musical · opened 03 March 2005 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 03 March 2005 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -1014,12 +1528,13 @@ Dirty Rotten Scoundrels is a 2004 musical comedy, with music and lyrics by David
 | Field | Value |
 | --- | --- |
 | Opened | 2005-03-03 |
-| Previewed from | — |
+| Previewed from | 2005-01-31 |
+| Previews | unknown |
 | Closed | 2006-09-03 |
 | Performances | 627 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -1031,7 +1546,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Andre | Gregory Jbara |
+| Andre Thibault | Gregory Jbara |
 | Christine | Sherie Rene Scott |
+| Christine Colgate | Sherie Rene Scott |
 | Ensemble | Stephen Campanella |
 | Ensemble | Timothy J Alex |
 | Ensemble | Tom Galantich |
@@ -1040,6 +1557,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Andrew Asnes |
 | Ensemble | Jason Gillman |
 | Ensemble | Joe Cassidy |
+| Ensemble | Joseph Cassidy |
 | Ensemble | Julie Connors |
 | Ensemble | Laura Marie Duncan |
 | Ensemble | Michael Paternostro |
@@ -1048,26 +1566,81 @@ No pre-Broadway engagement recorded.
 | Ensemble | Roxane Barlow |
 | Ensemble | Sally Mae Dunn |
 | Freddy | Norbert Leo Butz |
+| Freddy Benson | Norbert Leo Butz |
 | Jolene | Sara Gettelfinger |
+| Jolene Oakes | Sara Gettelfinger |
 | Lawrence | John Lithgow |
 | Lawrence | Nick Wyman |
+| Lawrence Jameson | John Lithgow |
 | Muriel | Joanna Gleason |
+| Muriel Eubanks | Joanna Gleason |
 | Performer | Chuck Saculla |
 | Performer | Gina Lamparella |
 | Performer | Greg Graham |
 | Performer | Jeremy Davis |
 | Performer | Nina Goldman |
+| Unnamed role | Brian d'Arcy James |
+| Unnamed role | Jonathan Pryce |
+| Unnamed role | Keith Carradine |
+| Unnamed role | Lucie Arnaz |
+| Unnamed role | Mylinda Hull |
+| Unnamed role | Rachel York |
+| Unnamed role | Rachel deBenedet |
+| Unnamed role | Richard Kind |
+| Unnamed role | Sara Gettelfinger |
+| Unnamed role | Sherie Rene Scott |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andre Thibault; Freddy Benson | Joseph Cassidy | Understudy/Swing |
+| Andre Thibault; Freddy Benson | Michael Paternostro | Understudy/Swing |
+| Christine Colgate; Muriel Eubanks | Laura Marie Duncan | Understudy/Swing |
+| Freddy Benson | Jason Gillman | Understudy/Swing |
+| Jolene Oakes | Julie Connors | Understudy/Swing |
+| Jolene Oakes | Rachelle Rak | Understudy/Swing |
+| Lawrence Jameson | Tom Galantich | Understudy/Swing |
+| Lawrence Jameson | Nick Wyman | Understudy/Swing |
+| Swing | Jeremy Davis | Understudy/Swing |
+| Swing | Nina Goldman | Understudy/Swing |
+| Swing; Christine Colgate | Gina Lamparella | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andre Thibault; Freddy Benson | Timothy J Alex | Replacement Performer |
+| Ensemble | Chuck Saculla | Replacement Performer |
+| Ensemble | Dennis Stowe | Replacement Performer |
+| Ensemble | Matt Wall | Replacement Performer |
+| Ensemble; Christine Colgate | Jacqueline Bayne | Replacement Performer |
+| Ensemble; Sailor #1 | Will Erat | Replacement Performer |
+| Ensemble; Sophia; Christine Colgate; Muriel Eubanks | Joan Hess | Replacement Performer |
+| Hotel Manager; Nikos; Sailor #2 | Tom Galantich | Replacement Performer |
+| Lawrence Jameson; Andre Thibault | Dennis Parlato | Replacement Performer |
+| Muriel Eubanks | Rachel deBenedet | Replacement Performer |
+| Sophia | Laura Marie Duncan | Replacement Performer |
+| Swing | Timothy Edward Smith | Replacement Performer |
+| Swing | Greg Graham | Replacement Performer |
+| Swing | Jenifer Foote | Replacement Performer |
+| Swing | Christine Bokhour | Replacement Performer |
+| Swing; Christine Colgate | Julie Connors | Replacement Performer |
+| Swing; Muriel Eubanks | Paula Leggett Chase | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Howard Joines |
+| Associate Conductor | Jan Rosenberg |
+| Conductor | Fred Lassen, Timothy J Alex |
+| Incidental Music Arrangements | Ted Sperling |
+| Musical Director | Ted Sperling |
+| Orchestrations | Harold Wheeler |
+| Vocal Arrangements | David Yazbek, Ted Sperling |
 | associate conductor | Jan Rosenberg |
 | composer | David Yazbek |
 | conductor | Fred Lassen |
@@ -1079,6 +1652,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Benjamin Endsley Klein |
+| Associate Choreographer | Denis Jones |
+| Choreographer | Jerry Mitchell |
+| Director | Jack O'Brien |
 | assistant director | Benjamin Endsley Klein |
 | associate choreographer | Denis Jones |
 | choreographer | Jerry Mitchell |
@@ -1087,6 +1664,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Patricia Nichols |
+| Assistant Scenic Design | Daniel Kuchar, Larry Gruber, Rachel Short Janocko, Todd Ivins |
+| Assistant Sound Design | Jeffrey Yoshi Lee |
+| Associate Costume Design | Sky Switser |
+| Associate Lighting Design | Philip S Rosenberg |
+| Associate Scenic Design | Richard Jaris |
+| Costume Design | Gregg Barnes |
+| Lighting Design | Kenneth Posner |
+| Make-Up Design | Jorge Vargas |
+| Scenic Design | David Rockwell |
+| Sound Design | ACME Sound Partners |
 | assistant lighting designer | Patricia Nichols |
 | assistant scenic designer | Daniel Kuchar |
 | associate costume designer | Sky Switser |
@@ -1103,6 +1691,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Bernard Telsey |
+| Company Manager | Dina Steinberg, Matthew Lambert |
+| Executive Producer | Aldo Scrofani, Marty Bell |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | Barlow Hartman |
+| Marketing | Margery Singer Company |
+| Press Representative | John Barlow, Jon Dimond, Michael Hartman, Rick Miramontez |
+| Producer | Aldo Scrofani, Amanda Lipitz, Barbara Whitman, Barry Tatelman, Bernard Abrams, Chase Mishkin, Cheryl Wiesenfeld, Clear Channel Entertainment, David Brown, Debra Black, Dede Harris, Greg Smith, Harvey Weinstein, Jay S. Harris, Jean Cheever, Joyce Schweickert, Marty Bell, Michael Speyer, Roy Furman, Ruth Hendel, Sharon Karmazin, Susan Tatelman, Weissberger Theater Group |
 | advertising | Spot Design |
 | assistant company manager | Dina Steinberg |
 | casting | Inc. Bernard Telsey Casting |
@@ -1118,6 +1715,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Dana Williams |
+| Production Manager | Full Stage Productions, LLC |
+| Production Stage Manager | Michael Brunner |
+| Stage Manager | Daniel S Rosokoff |
 | assistant stage manager | Dana Williams |
 | production stage manager | Michael Brunner |
 | stage manager | Daniel S Rosokoff |
@@ -1126,6 +1727,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Mike DuClos |
+| Cello | Anja Wood |
+| Drums | Dean Sharenow |
+| Guitar | Erik Della Penna |
+| Horn | Theresa MacDonnell |
+| Keyboards | Dan Lipton, Jan Rosenberg |
+| Percussion | Howard Joines |
+| Trombone | Mike Boschen |
+| Trumpet | Bud Burridge, Jim Hynes, Kevin Bryan |
+| Violin | Claire Chan, Michael Nicholas |
+| Woodwinds | Andrew Sterman, Dan Willis, Mark Thrasher |
 | bass | Mike DuClos |
 | cello | Anja Wood |
 | drums | Dean Sharenow |
@@ -1141,6 +1753,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | Dan Lipton |
+| Based on the film "Dirty Rotten Scoundrels" written by | Dale Launer, Paul Henning, Stanley Shapiro |
+| Book | Jeffrey Lane |
+| Concert Master | Antoine Silverman |
+| Dance Arrangements | Zane Mark |
+| Dance Captain | Greg Graham, Roxane Barlow |
+| Drum Music Arrangements | Dean Sharenow |
+| In Association with | Darcie Denkert, Dean Stolber, MGM On Stage |
+| Lyrics | David Yazbek |
+| Music | David Yazbek |
+| Music Preparation | Emily Grishman Music Preparation |
+| Musical Coordinator | Howard Joines |
+| Photographer | Carol Rosegg |
+| Rehearsal Pianist | Dan Lipton |
+| Synthesizer Programmer | Jim Abbott |
+| Technical Supervisor | Christopher C Smith |
+| World Premiere | The Old Globe Theatre |
 | bookwriter | Jeffrey Lane |
 | concert master | Antoine Silverman |
 | dance captain | Greg Graham |
@@ -1202,12 +1831,9 @@ Freddy meets with Christine at the hotel where he tells her his condition isn't 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

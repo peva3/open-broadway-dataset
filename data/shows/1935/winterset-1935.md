@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-09-25"
-  closing: null
+  closing: "1936-06-13"
 counts:
   previews: null
   performances: 195
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1935-09-25"
-      end: null
+      end: "1936-06-13"
       note: null
   pre_broadway:
     flagged: false
@@ -156,16 +156,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miriamne"
+      performer: "Margo"
+      person_id: "pbp-margo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mio"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - role: "Producer"
       name: "Guthrie McClintic"
       person_id: "42299"
   crew:
@@ -175,6 +200,12 @@ people:
     - role: "stage manager"
       name: "William Richardson"
       person_id: "111392"
+    - role: "Stage Manager"
+      name: "William Richardson"
+      person_id: "111392"
+    - role: "Assistant Stage Manager"
+      name: "Jock Munro"
+      person_id: "56179"
   orchestra: []
   replacements: []
 box_office:
@@ -209,7 +240,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -253,12 +283,13 @@ Anderson initially offered the play …
 | --- | --- |
 | Opened | 1935-09-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-06-13 |
 | Performances | 195 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -277,6 +308,8 @@ No pre-Broadway engagement recorded.
 | Judge Gaunt | Richard Bennett |
 | Lucio | Morton L Stevens |
 | Mio | Meredith |
+| Mio | Burgess Meredith |
+| Miriamne | Margo |
 | Piny | Fernanda Eliscu |
 | Policeman | Anthony Blair |
 | Radical | Abner Biberman |
@@ -293,24 +326,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Eleanor Flexner |
+| General Manager | Stanley Gilkey |
+| Press Representative | Helen Deutsch |
+| Producer | Guthrie McClintic |
 | assistant press representative | Eleanor Flexner |
 | general manager | Stanley Gilkey |
 | press representative | Helen Deutsch |
@@ -320,6 +364,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jock Munro |
+| Stage Manager | William Richardson |
 | assistant stage manager | Jock Munro |
 | stage manager | William Richardson |
 
@@ -331,6 +377,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Maxwell Anderson |
 | playwright | Maxwell Anderson |
 | theatre owner / operator | Martin Beck |
 
@@ -352,7 +399,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-06-04"
-  closing: null
+  closing: "1928-06-30"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Hampden's Theatre"
       city: "New York"
       start: "1928-06-04"
-      end: null
+      end: "1928-06-30"
       note: null
   pre_broadway:
     flagged: false
@@ -360,8 +360,15 @@ people:
       role: "director (staging)"
       name: "Howard Lindsay"
       person_id: "47471"
+    - department: "direction"
+      role: "Staging"
+      name: "Howard Lindsay"
+      person_id: "47471"
   producers:
     - role: "producer"
+      name: "The Players"
+      person_id: "103866"
+    - role: "Producer"
       name: "The Players"
       person_id: "103866"
   crew: []
@@ -399,7 +406,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -437,12 +443,13 @@ The Beaux' Stratagem is a comedy by George Farquhar, first produced at the Theat
 | --- | --- |
 | Opened | 1928-06-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-06-30 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Hampden's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -505,6 +512,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -513,6 +524,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Howard Lindsay |
 | director (staging) | Howard Lindsay |
 
 ## Design
@@ -523,6 +535,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Players |
 | producer | The Players |
 
 ## Stage Crew
@@ -537,6 +550,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Prologue | Edgar Lee Masters |
+| Writer | George Farquhar |
 | playwright | Edgar Lee Masters |
 
 ## Box Office
@@ -563,7 +578,6 @@ As Archer leaves, Scrub tells him that he has overheard Foigard, the priest, bri
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

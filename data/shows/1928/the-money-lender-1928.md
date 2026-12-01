@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-08-27"
-  closing: null
+  closing: "1928-09-01"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1928-08-27"
-      end: null
+      end: "1928-09-01"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Willoughby Heriot"
+      performer: "Fothringham Lysons"
+      person_id: "pbp-fothringhamlysons"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ike Levi"
+      performer: "Lester Salkow"
+      person_id: "76472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid; Sister of Mercy"
+      performer: "Nan Sheldon"
+      person_id: "83379"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,8 +178,15 @@ people:
       role: "director (staging)"
       name: "Edward Clarke Lilley"
       person_id: "27770"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
   producers:
     - role: "producer"
+      name: "Ned Jakobs"
+      person_id: "84046"
+    - role: "Producer"
       name: "Ned Jakobs"
       person_id: "84046"
   crew: []
@@ -197,7 +225,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -227,12 +254,13 @@ sources:
 | --- | --- |
 | Opened | 1928-08-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-09-01 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -245,11 +273,13 @@ No pre-Broadway engagement recorded.
 | Capt. Harry Yarborough | Geoffrey Harwood |
 | Colonel Luttrell | Charles Esdale |
 | Ike Levi | Lester Salkow |
+| Ike Levi | Lester Salkow |
 | Jacob Dacosta | George Farren |
 | Letitia Lady Ingleby | Isabel O'Madigan |
 | Lillian Luttrell | Katherine Standing |
 | Lord Carhampton | Guy Standing Jr. |
 | Maid | Nan Sheldon |
+| Maid; Sister of Mercy | Nan Sheldon |
 | Miss Tallant | Nina Walker |
 | Mr. Evan Jones | Horace Pollock |
 | Mrs. Luttrell | Marion Grey |
@@ -259,12 +289,17 @@ No pre-Broadway engagement recorded.
 | Sarah Levi | Genevieve Belasco |
 | Solomon Levi | Louis Sorin |
 | Willoughby Heriot | A. C. Fothringham Lysons |
+| Willoughby Heriot | Fothringham Lysons |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -274,6 +309,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Clarke Lilley |
 | director (staging) | Edward Clarke Lilley |
 
 ## Design
@@ -284,6 +320,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Ned Jakobs |
 | producer | Ned Jakobs |
 
 ## Stage Crew
@@ -298,6 +335,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Roy Horniman |
 | playwright | Roy Hornimann |
 
 ## Box Office
@@ -318,7 +356,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

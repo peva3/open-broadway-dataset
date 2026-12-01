@@ -45,7 +45,14 @@ people:
       role: "director (staging)"
       name: "Henry L Scott"
       person_id: "46223"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Henry L Scott"
+      person_id: "46223"
+  producers:
+    - role: "Producer"
+      name: "Henry L Scott"
+      person_id: "46223"
   crew: []
   orchestra: []
   replacements: []
@@ -111,6 +118,7 @@ sources:
 | --- | --- |
 | Opened | 1949-05-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-05-09 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -134,6 +142,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -142,6 +154,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Henry L Scott |
 | director (staging) | Henry L Scott |
 
 ## Design
@@ -150,7 +163,11 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Louis Kalisky |
+| Press Representative | Frank Goodman, Richard Maney |
+| Producer | Henry L Scott |
 
 ## Stage Crew
 
@@ -164,6 +181,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henry L Scott |
 | playwright | Henry L Scott |
 
 ## Box Office

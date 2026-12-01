@@ -80,6 +80,10 @@ people:
       role: "director"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Director"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -88,8 +92,23 @@ people:
       role: "lighting designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
+      name: "Thomas Hammond"
+      person_id: "104516"
+    - role: "Producer"
       name: "Thomas Hammond"
       person_id: "104516"
   crew:
@@ -97,6 +116,12 @@ people:
       name: "Robert Woods"
       person_id: "95014"
     - role: "assistant stage manager"
+      name: "Roger Boxill"
+      person_id: "95356"
+    - role: "Stage Manager"
+      name: "Robert Woods"
+      person_id: "95014"
+    - role: "Assistant Stage Manager"
       name: "Roger Boxill"
       person_id: "95356"
   orchestra: []
@@ -170,6 +195,7 @@ Shaw attempted but failed to have a London production of the play put on in the 
 | --- | --- |
 | Opened | 1952-04-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-05-17 |
 | Performances | 31 |
 | Intermissions | 0 |
@@ -198,6 +224,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -206,12 +236,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herman Shumlin |
 | director | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Donald Oenslager |
 
@@ -219,6 +253,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Joseph Moss |
+| Press Representative | Maurice Turet |
+| Producer | Thomas Hammond |
 | general manager | Joseph Moss |
 | press representative | Maurice Turet |
 | producer | Thomas Hammond |
@@ -227,6 +264,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Roger Boxill |
+| Stage Manager | Robert Woods |
 | assistant stage manager | Roger Boxill |
 | stage manager | Robert Woods |
 
@@ -238,6 +277,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Assistant | Marvin Mar |
+| Writer | George Bernard Shaw |
 | assistant to mr. oenslager | Cecil Holm |
 | production assistant | Marvin Mar |
 | theatre owner / operator | Select Theatres Corporation |

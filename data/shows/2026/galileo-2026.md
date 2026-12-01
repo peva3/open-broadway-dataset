@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "open-ended"
 dates:
-  preview_start: null
+  preview_start: "2026-11-10"
   opening: "2026-12-06"
   closing: null
 counts:
@@ -29,14 +29,545 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Galileo Galilei"
+      performer: "Raul Esparza"
+      person_id: "91447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop Maffeo Barberini"
+      performer: "Jeremy Kushnier"
+      person_id: "54739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virginia Galilei"
+      performer: "Joy Woods"
+      person_id: "pbp-joywoods"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop Grasso"
+      performer: "Bradley Dean"
+      person_id: "12611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alessandro Tarantola"
+      performer: "Jordan Lee Garcia"
+      person_id: "pbp-jordanleegarcia"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cardinal Morosini"
+      performer: "Javier Muñoz"
+      person_id: "53223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gabrielle Elisabeth"
+      person_id: "pbp-gabrielleelisabeth"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Adam Halpin"
+      person_id: "785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nicole Kyoung Mi Lambert"
+      person_id: "84784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rico LeBron"
+      person_id: "pbp-ricolebron"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael J. Mainwaring"
+      person_id: "pbp-michaeljmainwaring"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Terica Marie"
+      person_id: "pbp-tericamarie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rob Marnell"
+      person_id: "93608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alexander Mendoza"
+      person_id: "pbp-alexandermendoza"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ramone Nelson"
+      person_id: "pbp-ramonenelson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Matty Palmer"
+      person_id: "pbp-mattypalmer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Chase Peacock"
+      person_id: "17433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Rowen"
+      person_id: "pbp-davidrowen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Madeleine Spacapan"
+      person_id: "pbp-madeleinespacapan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Erica Sweany"
+      person_id: "31311"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Galileo Galilei"
+      performer: "Michael Park"
+      person_id: "79046"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Nicci Claspell"
+      person_id: "pbp-nicciclaspell"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Ninako Donville"
+      person_id: "pbp-ninakodonville"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Cameron Johnson"
+      person_id: "pbp-cameronjohnson"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Michał Kołaczkowski"
+      person_id: "pbp-michałkołaczkowski"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Noah Plomgren"
+      person_id: "pbp-noahplomgren"
+      covers: null
+      start: null
+      end: null
+    - character: "Virginia Galilei"
+      performer: "Gabrielle Elisabeth"
+      person_id: "pbp-gabrielleelisabeth"
+      covers: null
+      start: null
+      end: null
+    - character: "Bishop Maffeo Barberini"
+      performer: "Adam Halpin"
+      person_id: "785"
+      covers: null
+      start: null
+      end: null
+    - character: "Virginia Galilei"
+      performer: "Nicole Kyoung Mi Lambert"
+      person_id: "84784"
+      covers: null
+      start: null
+      end: null
+    - character: "Galileo Galilei; Cardinal Morosini; Bishop Maffeo Barberini"
+      performer: "Rob Marnell"
+      person_id: "93608"
+      covers: null
+      start: null
+      end: null
+    - character: "Cardinal Morosini; Bishop Maffeo Barberini"
+      performer: "Alexander Mendoza"
+      person_id: "pbp-alexandermendoza"
+      covers: null
+      start: null
+      end: null
+    - character: "Alessandro Tarantola"
+      performer: "Matty Palmer"
+      person_id: "pbp-mattypalmer"
+      covers: null
+      start: null
+      end: null
+    - character: "Bishop Maffeo Barberini"
+      performer: "Chase Peacock"
+      person_id: "17433"
+      covers: null
+      start: null
+      end: null
+    - character: "Alessandro Tarantola"
+      performer: "David Rowen"
+      person_id: "pbp-davidrowen"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
-  orchestra: []
+  creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Will Van+Dyke"
+      person_id: "110057"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jonathan Bauerfeld"
+      person_id: "pbp-jonathanbauerfeld"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Brian Usifer"
+      person_id: "12968"
+    - department: "music"
+      role: "Music Director"
+      name: "Will Van+Dyke"
+      person_id: "110057"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "Choreographer"
+      name: "David Neumann"
+      person_id: "22098"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Austin Regan"
+      person_id: "7799"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Rebecca Miller Kratzer"
+      person_id: "pbp-rebeccamillerkratzer"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "T+Oliver Reid"
+      person_id: "102823"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Robert Pendilla"
+      person_id: "94655"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Ali Wonderly"
+      person_id: "pbp-aliwonderly"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rachel Hauck"
+      person_id: "90844"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Video & Projection Designer"
+      name: "Ethan Tobman"
+      person_id: "pbp-ethantobman"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Hair & Wig Designer"
+      name: "Satellite Wigs, Inc."
+      person_id: "pbp-satellitewigsinc"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Mike Kaukl"
+      person_id: "pbp-mikekaukl"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Raphael Mishler"
+      person_id: "pbp-raphaelmishler"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Tyler Herald"
+      person_id: "pbp-tylerherald"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Amanda Whidden"
+      person_id: "4208"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amanda Roberge"
+      person_id: "pbp-amandaroberge"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Emily White"
+      person_id: "pbp-emilywhite"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Timothy Reed"
+      person_id: "105094"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Victoria Bain"
+      person_id: "pbp-victoriabain"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Brad Peterson"
+      person_id: "12581"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "David Forsee"
+      person_id: "pbp-davidforsee"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Eli Garmon"
+      person_id: "pbp-eligarmon"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Brian Rau"
+      person_id: "pbp-brianrau"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Kevin Sweetser"
+      person_id: "pbp-kevinsweetser"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Jamie Davis"
+      person_id: "pbp-jamiedavis"
+  producers:
+    - role: "Co-Producer"
+      name: "Danny Strong"
+      person_id: "pbp-dannystrong"
+    - role: "Co-Producer"
+      name: "ShowTown Productions"
+      person_id: "pbp-showtownproductions"
+    - role: "Producer"
+      name: "Amanda Lipitz"
+      person_id: "pbp-amandalipitz"
+    - role: "Producer"
+      name: "Henry Tisch"
+      person_id: "pbp-henrytisch"
+    - role: "Producer"
+      name: "Jordan Roth"
+      person_id: "59264"
+    - role: "Co-Producer"
+      name: "Heather Baker"
+      person_id: "pbp-heatherbaker"
+    - role: "Co-Producer"
+      name: "Key to the City Productions"
+      person_id: "pbp-keytothecityproductions"
+    - role: "Co-Producer"
+      name: "Lizzie &amp; Jonathan Tisch"
+      person_id: "pbp-lizzieampjonathantisch"
+    - role: "Co-Producer"
+      name: "Creative Partners Productions"
+      person_id: "pbp-creativepartnersproductions"
+    - role: "Co-Producer"
+      name: "David Millstone"
+      person_id: "pbp-davidmillstone"
+    - role: "Co-Producer"
+      name: "Diana &amp; Bruce Rauner"
+      person_id: "pbp-dianaampbrucerauner"
+    - role: "Co-Producer"
+      name: "Indoor Kids"
+      person_id: "pbp-indoorkids"
+    - role: "Co-Producer"
+      name: "Lauren Kennedy Brady &amp; Michael Kennedy"
+      person_id: "pbp-laurenkennedybradyampmichaelkennedy"
+    - role: "Co-Producer"
+      name: "Matthew J. Sycle"
+      person_id: "pbp-matthewjsycle"
+    - role: "Co-Producer"
+      name: "Pamela Hurst-Della Pietra &amp; Stephen Della Pietra"
+      person_id: "pbp-pamelahurstdellapietraampstephendellapietra"
+    - role: "Co-Producer"
+      name: "Nicole Kastrinos"
+      person_id: "84782"
+    - role: "Co-Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Co-Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Co-Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Co-Producer"
+      name: "Tracy Chutorian Semler"
+      person_id: "pbp-tracychutoriansemler"
+    - role: "Co-Producer"
+      name: "Alfred P. Sloan Foundation/Abby Miller Levy"
+      person_id: "pbp-alfredpsloanfoundationabbymillerlevy"
+    - role: "Co-Producer"
+      name: "Adam Weinstein/Artemis Rising Foundation"
+      person_id: "pbp-adamweinsteinartemisrisingfoundation"
+    - role: "Co-Producer"
+      name: "Bradford &amp; Melissa Coolidge/Brenda Brown Rever"
+      person_id: "pbp-bradfordampmelissacoolidgebrendabrownrever"
+    - role: "Co-Producer"
+      name: "Brunish-Hayes-Hui/Margot Astrachan"
+      person_id: "pbp-brunishhayeshuimargotastrachan"
+    - role: "Co-Producer"
+      name: "Carrie Brewer/Casey Box"
+      person_id: "pbp-carriebrewercaseybox"
+    - role: "Co-Producer"
+      name: "Chloe Epstein/Constance Littman"
+      person_id: "pbp-chloeepsteinconstancelittman"
+    - role: "Co-Producer"
+      name: "Cordover Family Foundation/Cynthia Stroum"
+      person_id: "pbp-cordoverfamilyfoundationcynthiastroum"
+    - role: "Co-Producer"
+      name: "Debi Wisch/Diane Nabatoff &amp; Marc Kamler"
+      person_id: "pbp-debiwischdianenabatoffampmarckamler"
+    - role: "Co-Producer"
+      name: "Easter Maynard/Geralyn White Dreyfous"
+      person_id: "pbp-eastermaynardgeralynwhitedreyfous"
+    - role: "Co-Producer"
+      name: "Iocane Productions/Jodi &amp; Adam Zotkow"
+      person_id: "pbp-iocaneproductionsjodiampadamzotkow"
+    - role: "Co-Producer"
+      name: "Joel Maute &amp; Jonathan Trichter/Laurie Tisch &amp; Emily Tisch Sussman"
+      person_id: "pbp-joelmauteampjonathantrichterlaurietischampemilytischsussman"
+    - role: "Co-Producer"
+      name: "Margaret Munzer Loeb/Marni Grossman"
+      person_id: "pbp-margaretmunzerloebmarnigrossman"
+    - role: "Co-Producer"
+      name: "Nicole Eisenberg/Orfeh &amp; James Carpinello"
+      person_id: "pbp-nicoleeisenbergorfehampjamescarpinello"
+    - role: "Co-Producer"
+      name: "Polly Hart/Practical Mayhem &amp; Son"
+      person_id: "pbp-pollyhartpracticalmayhemampson"
+    - role: "Co-Producer"
+      name: "Reservoir/Richard &amp; Heidi Sontag"
+      person_id: "pbp-reservoirrichardampheidisontag"
+    - role: "Co-Producer"
+      name: "Rick Steiner Productions/Second Set"
+      person_id: "pbp-ricksteinerproductionssecondset"
+    - role: "Co-Producer"
+      name: "Suzanne Barton Grant/Willette Klausner"
+      person_id: "pbp-suzannebartongrantwilletteklausner"
+    - role: "Co-Producer"
+      name: "Dr. Mae Jemison"
+      person_id: "pbp-drmaejemison"
+    - role: "Co-Producer"
+      name: "Bill Nye"
+      person_id: "pbp-billnye"
+    - role: "Co-Producer"
+      name: "Neil deGrasse Tyson"
+      person_id: "pbp-neildegrassetyson"
+  crew:
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+    - role: "Stage Manager"
+      name: "Danielle Ranno"
+      person_id: "pbp-danielleranno"
+    - role: "Assistant Stage Manager"
+      name: "Karen Evanouskas"
+      person_id: "pbp-karenevanouskas"
+    - role: "Production Props"
+      name: "Matthew Frew"
+      person_id: "pbp-matthewfrew"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Will Van+Dyke"
+      person_id: "110057"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Jonathan Bauerfeld"
+      person_id: "pbp-jonathanbauerfeld"
+      chair: null
+    - instrument: "Drums"
+      performer: "Noah Hadland"
+      person_id: "pbp-noahhadland"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Brandon Ilaw"
+      person_id: "pbp-brandonilaw"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jonathan Linden"
+      person_id: "pbp-jonathanlinden"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jakob Reinhardt"
+      person_id: "pbp-jakobreinhardt"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Dillon Kondor"
+      person_id: "23582"
+      chair: null
+    - instrument: "Violin (Concertmaster)"
+      performer: "Kiku Enomoto"
+      person_id: "pbp-kikuenomoto"
+      chair: null
+    - instrument: "Viola"
+      performer: "Molly Goldman"
+      person_id: "pbp-mollygoldman"
+      chair: null
+    - instrument: "Cello"
+      performer: "Emily Hope Price"
+      person_id: "pbp-emilyhopeprice"
+      chair: null
+    - instrument: "Cello"
+      performer: "Allison Seidner"
+      person_id: "3882"
+      chair: null
+    - instrument: "Bass"
+      performer: "Anna Abondolo"
+      person_id: "pbp-annaabondolo"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -77,19 +608,12 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
   - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No performance count recorded."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -115,7 +639,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2026-12-06 |
-| Previewed from | — |
+| Previewed from | 2026-11-10 |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | unknown |
@@ -129,39 +654,153 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Alessandro Tarantola | Jordan Lee Garcia |
+| Bishop Grasso | Bradley Dean |
+| Bishop Maffeo Barberini | Jeremy Kushnier |
+| Cardinal Morosini | Javier Muñoz |
+| Ensemble | Chase Peacock |
+| Ensemble | Erica Sweany |
+| Ensemble | Adam Halpin |
+| Ensemble | Nicole Kyoung Mi Lambert |
+| Ensemble | Rob Marnell |
+| Ensemble | Alexander Mendoza |
+| Ensemble | David Rowen |
+| Ensemble | Gabrielle Elisabeth |
+| Ensemble | Madeleine Spacapan |
+| Ensemble | Matty Palmer |
+| Ensemble | Michael J. Mainwaring |
+| Ensemble | Ramone Nelson |
+| Ensemble | Rico LeBron |
+| Ensemble | Terica Marie |
+| Galileo Galilei | Raul Esparza |
+| Virginia Galilei | Joy Woods |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alessandro Tarantola | David Rowen | Understudy/Swing |
+| Alessandro Tarantola | Matty Palmer | Understudy/Swing |
+| Bishop Maffeo Barberini | Chase Peacock | Understudy/Swing |
+| Bishop Maffeo Barberini | Adam Halpin | Understudy/Swing |
+| Cardinal Morosini; Bishop Maffeo Barberini | Alexander Mendoza | Understudy/Swing |
+| Galileo Galilei | Michael Park | Understudy/Swing |
+| Galileo Galilei; Cardinal Morosini; Bishop Maffeo Barberini | Rob Marnell | Understudy/Swing |
+| Swing | Cameron Johnson | Understudy/Swing |
+| Swing | Michał Kołaczkowski | Understudy/Swing |
+| Swing | Nicci Claspell | Understudy/Swing |
+| Swing | Ninako Donville | Understudy/Swing |
+| Swing | Noah Plomgren | Understudy/Swing |
+| Virginia Galilei | Nicole Kyoung Mi Lambert | Understudy/Swing |
+| Virginia Galilei | Gabrielle Elisabeth | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Conductor | Jonathan Bauerfeld |
+| Conductor | Will Van+Dyke |
+| Music Director | Will Van+Dyke |
+| Orchestrations | Brian Usifer |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Choreographer | Robert Pendilla |
+| Associate Choreographer | T+Oliver Reid |
+| Associate Director | Austin Regan, Rebecca Miller Kratzer |
+| Choreographer | David Neumann |
+| Director | Michael Mayer |
+| Marketing Director | Ali Wonderly |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Costume Designer | Amanda Roberge, Emily White |
+| Assistant Projection Designer | Eli Garmon |
+| Assistant Scenic Designer | Raphael Mishler, Tyler Herald |
+| Assistant Sound Designer | Jamie Davis |
+| Associate Costume Designer | Amanda Whidden |
+| Associate Lighting Designer | Timothy Reed, Victoria Bain |
+| Associate Projection Designer | Brad Peterson, David Forsee |
+| Associate Scenic Designer | Mike Kaukl |
+| Associate Sound Designer | Brian Rau, Kevin Sweetser |
+| Costume Designer | Susan Hilferty |
+| Hair & Wig Designer | Satellite Wigs, Inc. |
+| Lighting Designer | Kevin Adams |
+| Scenic Designer | Rachel Hauck |
+| Sound Designer | John Shivers |
+| Video & Projection Designer | Ethan Tobman |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Assistant General Manager | Ethan Hines |
+| Associate Company Manager | Thomas Bertron |
+| Associate General Manager | Siani Woods |
+| Casting | Jason Thinger, Jim Carnahan |
+| Co-Producer | Adam Weinstein/Artemis Rising Foundation, Alfred P. Sloan Foundation/Abby Miller Levy, Bill Nye, Bradford &amp; Melissa Coolidge/Brenda Brown Rever, Brunish-Hayes-Hui/Margot Astrachan, Carrie Brewer/Casey Box, Chloe Epstein/Constance Littman, Cordover Family Foundation/Cynthia Stroum, Creative Partners Productions, Danny Strong, David Millstone, Debi Wisch/Diane Nabatoff &amp; Marc Kamler, Diana &amp; Bruce Rauner, Dr. Mae Jemison, Easter Maynard/Geralyn White Dreyfous, Heather Baker, Indoor Kids, Iocane Productions/Jodi &amp; Adam Zotkow, Joel Maute &amp; Jonathan Trichter/Laurie Tisch &amp; Emily Tisch Sussman, John Gore Organization, Key to the City Productions, Lauren Kennedy Brady &amp; Michael Kennedy, Lizzie &amp; Jonathan Tisch, Margaret Munzer Loeb/Marni Grossman, Matthew J. Sycle, Nederlander Presentations Inc, Neil deGrasse Tyson, Nicole Eisenberg/Orfeh &amp; James Carpinello, Nicole Kastrinos, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Polly Hart/Practical Mayhem &amp; Son, Reservoir/Richard &amp; Heidi Sontag, Rick Steiner Productions/Second Set, ShowTown Productions, Suzanne Barton Grant/Willette Klausner, The Shubert Organization, Tracy Chutorian Semler |
+| Company Manager | Ryan Sweeney |
+| General Manager | Celina Lam, Nathan Gehan, ShowTown Productions |
+| Influencer Marketing | Our Time Influence |
+| Press Representative | David Estabrooks, Ellie Detweiler, Michael Jorgensen, Rick Miramontez |
+| Producer | Amanda Lipitz, Henry Tisch, Jordan Roth |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Karen Evanouskas |
+| Production Manager | Aurora Productions |
+| Production Props | Matthew Frew |
+| Production Stage Manager | Rick Steiger |
+| Stage Manager | Danielle Ranno |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Anna Abondolo |
+| Cello | Allison Seidner, Emily Hope Price |
+| Drums | Noah Hadland |
+| Guitar | Dillon Kondor, Jakob Reinhardt, Jonathan Linden |
+| Keyboard | Jonathan Bauerfeld, Will Van+Dyke |
+| Percussion | Brandon Ilaw |
+| Viola | Molly Goldman |
+| Violin (Concertmaster) | Kiku Enomoto |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Arrangements | Brian Usifer |
+| Arrangements | Michael Weiner, Zoe Sarnak |
+| Associate Music Coordinator | Anja Wood |
+| Book | Danny Strong |
+| Dance Captain | Michał Kołaczkowski |
+| Development Consultant | Adam Abraham |
+| Lyrics | Michael Weiner, Zoe Sarnak |
+| Music | Michael Weiner, Zoe Sarnak |
+| Music Coordinator | Michael Aarons, M² Music |
+| Music Preparation | Anixter Rice Music Services, Danielle Gimbal, Richard Rockage, Russ Anixter |
+| Music Supervision | Brian Usifer |
+| Originating Theatre | Berkeley Repertory Theatre |
+| Production Photography | Evan Zimmerman, Matthew Murphy |
+| Public Relations | DKC/O&amp;M |
+| Social Media | Marathon Digital |
+| Synthesizer Programming | Randy Cohen, Randy Cohen Keyboards |
 
 ## Box Office
 
@@ -194,19 +833,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No performance count recorded.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

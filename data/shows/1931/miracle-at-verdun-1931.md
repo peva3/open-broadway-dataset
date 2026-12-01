@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-03-16"
-  closing: null
+  closing: "1931-04-01"
 counts:
   previews: null
   performances: 49
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1931-03-16"
-      end: null
+      end: "1931-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -387,6 +387,181 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Paetz; Reich Chancellor Overtuesch"
+      performer: "Edward Arnold"
+      person_id: "27666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Grathford; Sharpe"
+      performer: "J W Austin"
+      person_id: "49800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weber; Interrupter"
+      performer: "Jacob Bleifer"
+      person_id: "50864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leeds; Marshall; The Secretary"
+      performer: "Thomas Braidon"
+      person_id: "104370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violet; Second Villager"
+      performer: "Hilda Case"
+      person_id: "46977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cardinal Dupin; First Priest; Pastor"
+      performer: "Juan De La Cruz"
+      person_id: "pbp-juandelacruz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Lerat; Mme. Vadinet"
+      performer: "Miriam Elias"
+      person_id: "80391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Remusat; Premier Delcampe"
+      performer: "Jules Epailly"
+      person_id: "60852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Superintendent General Palm; Second Priest"
+      performer: "Douglas Garden"
+      person_id: "25669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeannette; Mme. Duvernois; Odette Lefevre"
+      performer: "Germaine Giroux"
+      person_id: "40069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Representative of Yugo-Slavia"
+      performer: "Joseph Greene"
+      person_id: "59630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacques; Pillwein; French Officer; Radio Officer"
+      performer: "John Hoyt"
+      person_id: "57761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yoshitomo; Old Japanese"
+      performer: "J Kunihari"
+      person_id: "49580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trolliet; Vernier; First Villager"
+      performer: "Edward La Roche"
+      person_id: "28061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Dr. Steppach; Von Henkel"
+      performer: "Con MacSunday"
+      person_id: "19411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charrier; Mazas; Interrupter; Policeman"
+      performer: "George Magis"
+      person_id: "39080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarkson; Jackson"
+      performer: "Robert Middlemass"
+      person_id: "94541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lamparenne; Heydner; Messenger"
+      performer: "Claude Rains"
+      person_id: "18802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frau Overtuesch; Frau Paetz"
+      performer: "Helene Salinger"
+      person_id: "45829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Rabbi Dr. Sorgenreich; Spaerlich"
+      performer: "Sidney Stavro"
+      person_id: "100181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brohl; General Von Gadenau"
+      performer: "Max Willenz"
+      person_id: "77440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tsatanaku; Young Japanese"
+      performer: "Hanaki Yoshiwara"
+      person_id: "43033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertolotti; Old Italian"
+      performer: "Salvatore Zito"
+      person_id: "98022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Lamarque; Lerat"
+      performer: "Carlos Zizold"
+      person_id: "14543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Prelate; Young Italian"
+      performer: "Ari Kutai"
+      person_id: "6514"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -395,10 +570,17 @@ people:
       role: "director (staging)"
       name: "Herbert J Biberman"
       person_id: "46633"
+    - department: "direction"
+      role: "Staging"
+      name: "Herbert Biberman"
+      person_id: "46530"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -435,7 +617,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -465,12 +646,13 @@ sources:
 | --- | --- |
 | Opened | 1931-03-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-04-01 |
 | Performances | 49 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -480,31 +662,47 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Young Prelate; Young Italian | Ari Kutai |
 | Andre Verron | Peter Wayne |
 | Baillard | Percy Woodley |
+| Bertolotti; Old Italian | Salvatore Zito |
 | Brohl | Max Willenz |
+| Brohl; General Von Gadenau | Max Willenz |
 | Cardinal Dupin | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Cardinal Dupin; First Priest; Pastor | Juan De La Cruz |
+| Charrier; Mazas; Interrupter; Policeman | George Magis |
+| Chief Rabbi Dr. Sorgenreich; Spaerlich | Sidney Stavro |
+| Clarkson; Jackson | Robert Middlemass |
 | Dorothy | Valerie Cossart |
 | Dr. Paetz | Edward Arnold |
+| Dr. Paetz; Reich Chancellor Overtuesch | Edward Arnold |
 | Dubois | Ali Yousuff |
 | First Villager | Edouard La Roche |
+| Frau Overtuesch; Frau Paetz | Helene Salinger |
 | Frau Paetz | Helene Salinger |
 | Frau Von Henkel | Joan Grahn |
 | French Officer | Alexander Danaroff |
 | Fritzchen | David Gorcey |
 | General Lamarque | Carlos Zizold |
+| General Lamarque; Lerat | Carlos Zizold |
 | German Officer | Francis Schaeger |
 | German Officer | Joseph Lazarovici |
 | Hessel | Alexander Ivo |
 | Interrupter | Jacob Bleifer |
 | Jackson | Robert Middlemass |
+| Jacques; Pillwein; French Officer; Radio Officer | John Hoyt |
+| Jeannette; Mme. Duvernois; Odette Lefevre | Germaine Giroux |
 | Lamparenne | Claude Rains |
+| Lamparenne; Heydner; Messenger | Claude Rains |
+| Leeds; Marshall; The Secretary | Thomas Braidon |
 | Lehmann | Michael Rosenberg |
 | Lord Grathford | J W Austin |
+| Lord Grathford; Sharpe | J W Austin |
 | Marshall | Thomas A Braidon |
 | Mazas | George Magis |
 | Miss Greeley | Shirley Gale |
 | Mme. Duvernois | Germaine Giroux |
+| Mme. Lerat; Mme. Vadinet | Miriam Elias |
 | Mme. Vadinet | Miriam Elias |
 | Mme. Verron | Marion Stephenson |
 | Morel | Clement Wilenchick |
@@ -513,10 +711,13 @@ No pre-Broadway engagement recorded.
 | Pillwein | John Hoysradt |
 | Premier Delcampe | Jules Epailly |
 | Professor Dr. Steppach | Con MacSunday |
+| Professor Dr. Steppach; Von Henkel | Con MacSunday |
+| Remusat; Premier Delcampe | Jules Epailly |
 | Representative of Czecho-Slovakia | Mario Majeroni |
 | Representative of Poland | Lucien Girardin |
 | Representative of Roumania | Robert Deviera |
 | Representative of Yugo-Slavia | Joseph Green |
+| Representative of Yugo-Slavia | Joseph Greene |
 | Roubeau | Akim Tamiroff |
 | Schmidt | Anthony Baker |
 | Schroeder | George Brant |
@@ -525,10 +726,16 @@ No pre-Broadway engagement recorded.
 | Smith | Caryl Gillin |
 | Sonneborn | Walter Dressel |
 | Spaerlich | Sidney Stavro |
+| Superintendent General Palm; Second Priest | Douglas Garden |
 | Third Villager | Martin Cravath |
+| Trolliet; Vernier; First Villager | Edward La Roche |
+| Tsatanaku; Young Japanese | Hanaki Yoshiwara |
 | Vaudemont | John Gerard |
 | Verron | Owen Meech |
+| Violet; Second Villager | Hilda Case |
+| Weber; Interrupter | Jacob Bleifer |
 | Wittekind | Hans Hansen |
+| Yoshitomo; Old Japanese | J Kunihari |
 | Young Italian | Ari Kutai |
 | Young Japanese | Hanaki Yoshiwara |
 
@@ -538,6 +745,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -546,6 +757,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Herbert Biberman |
 | director (staging) | Herbert J Biberman |
 
 ## Design
@@ -556,6 +768,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -570,6 +783,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hans Chlumberg, Julian Leigh |
 | playwright | Hans Chlumberg |
 
 ## Box Office
@@ -590,7 +804,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

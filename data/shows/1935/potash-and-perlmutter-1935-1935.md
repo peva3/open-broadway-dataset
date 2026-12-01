@@ -178,14 +178,25 @@ people:
       role: "director (staging)"
       name: "Robert Leonard"
       person_id: "94409"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Leonard"
+      person_id: "94409"
     - department: "design"
       role: "scenic designer"
       name: "Karl Amend"
       person_id: "61876"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl O Amend"
+      person_id: "61923"
   producers:
     - role: "producer"
       name: "Inc. United Players"
       person_id: "106432"
+    - role: "Producer"
+      name: "United Players, Inc."
+      person_id: "pbp-unitedplayersinc"
   crew: []
   orchestra: []
   replacements: []
@@ -263,6 +274,7 @@ The play was adapted as a 1923 movie, also called Potash and Perlmutter. Woods p
 | --- | --- |
 | Opened | 1935-04-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 19 |
 | Intermissions | 0 |
@@ -305,6 +317,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -313,18 +329,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Leonard |
 | director (staging) | Robert Leonard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Karl O Amend |
 | scenic designer | Karl Amend |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | United Players, Inc. |
 | producer | Inc. United Players |
 
 ## Stage Crew
@@ -339,6 +358,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles Klein, Montague Glass |
 | playwright | Charles Klein |
 
 ## Box Office

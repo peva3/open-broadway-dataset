@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-02-16"
   opening: "2002-03-07"
   closing: "2002-06-09"
 counts:
-  previews: null
+  previews: 19
   performances: 101
   intermissions: 0
 runtime_minutes: null
@@ -212,7 +212,101 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Girl in Courtroom"
+      performer: "Laura Breckenridge"
+      person_id: "64864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Hathorne"
+      performer: "JR Horne"
+      person_id: "49982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Putnam"
+      performer: "Paul O’Brien"
+      person_id: "87892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah Good; Voice of Martha Corey"
+      performer: "Dale Soules"
+      person_id: "20543"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Marshall Herrick; Reverend Samuel Parris; Thomas Putnam"
+      performer: "Stephen Lee Anderson"
+      person_id: "101322"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Warren"
+      performer: "Kristen Bell"
+      person_id: "64128"
+      covers: null
+      start: null
+      end: null
+    - character: "Tituba; Voice of Martha Corey"
+      performer: "Marsha Stephanie Blake"
+      person_id: "74958"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Parris; Mercy Lewis; Susanna Walcott"
+      performer: "Laura Breckenridge"
+      person_id: "64864"
+      covers: null
+      start: null
+      end: null
+    - character: "Ann Putnam; Elizabeth Proctor; Sarah Good"
+      performer: "Lise Bruneau"
+      person_id: "68073"
+      covers: null
+      start: null
+      end: null
+    - character: "Abigail Williams"
+      performer: "Jennifer Carpenter"
+      person_id: "54508"
+      covers: null
+      start: null
+      end: null
+    - character: "Ezekiel Cheever; Francis Nurse; Giles Corey; Judge Hathorne"
+      performer: "MacIntyre Dixon"
+      person_id: "71171"
+      covers: null
+      start: null
+      end: null
+    - character: "Deputy-Governor Danforth"
+      performer: "JR Horne"
+      person_id: "49982"
+      covers: null
+      start: null
+      end: null
+    - character: "John Proctor"
+      performer: "Paul O’Brien"
+      person_id: "87892"
+      covers: null
+      start: null
+      end: null
+    - character: "Rebecca Nurse"
+      performer: "Dale Soules"
+      person_id: "20543"
+      covers: null
+      start: null
+      end: null
+    - character: "Ezekiel Cheever; Hopkins; Reverend John Hale; Reverend Samuel Parris"
+      performer: "Michael Winther"
+      person_id: "79301"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -220,6 +314,26 @@ people:
       role: "director"
       name: "Richard Eyre"
       person_id: "92701"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Eyre"
+      person_id: "92701"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "assistant costume designer"
       name: "Frank Champa"
@@ -256,6 +370,46 @@ people:
       role: "costume designer"
       name: "Tim Hatley"
       person_id: "104950"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Myers"
+      person_id: "99030"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Michael Brown"
+      person_id: "78494"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Ilona Somogyi"
+      person_id: "48154"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Frank Champa"
+      person_id: "35295"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Robert Kaplowitz"
+      person_id: "94328"
   producers:
     - role: "producer (by special arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -269,6 +423,54 @@ people:
     - role: "associate producer"
       name: "Toby Simkin"
       person_id: "105198"
+    - role: "Producer"
+      name: "David Richenthal"
+      person_id: "22200"
+    - role: "Producer"
+      name: "Jennifer Manocherian"
+      person_id: "54567"
+    - role: "Producer"
+      name: "Harriet Newman Leve"
+      person_id: "43578"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Producer"
+      name: "Allan S. Gordon"
+      person_id: "pbp-allansgordon"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Us Productions"
+      person_id: "pbp-usproductions"
+    - role: "Producer"
+      name: "Vida Ulemek"
+      person_id: "pbp-vidaulemek"
+    - role: "Producer"
+      name: "Nick Starr"
+      person_id: "84719"
+    - role: "Producer"
+      name: "Elan McAllister"
+      person_id: "pbp-elanmcallister"
+    - role: "Producer"
+      name: "Adam Epstein"
+      person_id: "pbp-adamepstein"
+    - role: "Producer"
+      name: "Margo Lion"
+      person_id: "72856"
+    - role: "Associate Producer"
+      name: "Toby Simkin"
+      person_id: "105198"
+    - role: "Associate Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Associate Producer"
+      name: "Debbie Bisno"
+      person_id: "22628"
   crew:
     - role: "stage manager"
       name: "Laura Brown MacKinnon"
@@ -276,8 +478,18 @@ people:
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
+    - role: "Production Stage Manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+    - role: "Stage Manager"
+      name: "Laura Brown MacKinnon"
+      person_id: "64867"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Lise Bruneau"
+      person_id: "68073"
+      character: "Voice of Martha Corey"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-02-17"
@@ -481,11 +693,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -524,7 +733,8 @@ The play was first performed at the Martin Beck Theatre on Broadway on January 2
 | Field | Value |
 | --- | --- |
 | Opened | 2002-03-07 |
-| Previewed from | — |
+| Previewed from | 2002-02-16 |
+| Previews | 19 |
 | Closed | 2002-06-09 |
 | Performances | 101 |
 | Intermissions | 0 |
@@ -550,8 +760,10 @@ No pre-Broadway engagement recorded.
 | Francis Nurse | Frank Raiter |
 | Giles Corey | Tom Aldredge |
 | Girl in courtroom | Laura Breckenridge |
+| Girl in Courtroom | Laura Breckenridge |
 | Hopkins | Stephen Lee Anderson |
 | John Proctor | Liam Neeson |
+| Judge Hathorne | JR Horne |
 | Judge Hawthorne | J R Horne |
 | Judge Hawthorne | MacIntyre Dixon |
 | Marshall Herrick | Jack Willis |
@@ -561,8 +773,10 @@ No pre-Broadway engagement recorded.
 | Reverend John Hale | John Benjamin Hickey |
 | Reverend Samuel Parris | Christopher Evan Welch |
 | Reverend Samuel Parris | Michael Winther |
+| Sarah Good; Voice of Martha Corey | Dale Soules |
 | Susanna Walcott | Kristen Bell |
 | Thomas Putnam | Paul O'Brien |
+| Thomas Putnam | Paul O’Brien |
 | Tituba | Patrice Johnson |
 | Voice of Martha Corey | Dale Soules |
 | Voice of Martha Corey | Marsha Stephanie Blake |
@@ -571,7 +785,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abigail Williams | Jennifer Carpenter | Understudy/Swing |
+| Ann Putnam; Elizabeth Proctor; Sarah Good | Lise Bruneau | Understudy/Swing |
+| Betty Parris; Mercy Lewis; Susanna Walcott | Laura Breckenridge | Understudy/Swing |
+| Deputy-Governor Danforth | JR Horne | Understudy/Swing |
+| Ezekiel Cheever; Francis Nurse; Giles Corey; Judge Hathorne | MacIntyre Dixon | Understudy/Swing |
+| Ezekiel Cheever; Hopkins; Reverend John Hale; Reverend Samuel Parris | Michael Winther | Understudy/Swing |
+| John Proctor | Paul O’Brien | Understudy/Swing |
+| Marshall Herrick; Reverend Samuel Parris; Thomas Putnam | Stephen Lee Anderson | Understudy/Swing |
+| Mary Warren | Kristen Bell | Understudy/Swing |
+| Rebecca Nurse | Dale Soules | Understudy/Swing |
+| Tituba; Voice of Martha Corey | Marsha Stephanie Blake | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Voice of Martha Corey | Lise Bruneau | Replacement Performer |
 
 ## Music
 
@@ -581,12 +813,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Eyre |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | director | Richard Eyre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Frank Champa |
+| Assistant Sound Design | Robert Kaplowitz |
+| Associate Costume Designer | Ilona Somogyi |
+| Associate Lighting Designer | Philip S Rosenberg |
+| Associate Scenic Designer | Michael Brown |
+| Costume Design | Tim Hatley |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Tim Hatley |
+| Sound Design | Scott Myers |
+| Wig Design | Paul Huntley |
 | assistant costume designer | Frank Champa |
 | assistant sound designer | Robert Kaplowitz |
 | associate costume designer | Ilona Somogyi |
@@ -601,6 +848,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Debbie Bisno, Eric Falkenstein, Toby Simkin |
+| Casting | Daniel Swee |
+| Company Manager | Lisa M Poyer |
+| General Manager | Robert Cole Productions, Inc. |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | The Walton Group |
+| Press Representative | Don Summa, Richard Kornberg |
+| Producer | Adam Epstein, Allan S. Gordon, Bob Boyett, David Richenthal, Elan McAllister, Harriet Newman Leve, Jennifer Manocherian, Margo Lion, Max Cooper, Nick Starr, Roy Furman, Us Productions, Vida Ulemek |
 | advertising | Inc. Spotco |
 | associate producer | Toby Simkin |
 | casting | Daniel Swee |
@@ -616,6 +872,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Susie Cordon |
+| Stage Manager | Laura Brown MacKinnon |
 | production stage manager | Susie Cordon |
 | stage manager | Laura Brown MacKinnon |
 
@@ -627,6 +885,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect and Vocal Coach | Deborah Hecht |
+| Original Music | David Van+Tieghem |
+| Photographer | Inge Morath, Joan Marcus |
+| Produced by Special Arrangement with | Roundabout Theatre Company |
+| Produced in Association with | Clear Channel Entertainment, Dede Harris, Dori Berinstein, Gene R. Korf, Jeffrey Ash, Jujamcyn Theaters, Michael Skipper, Morton Swinsky, Old Ivy Productions, Peg McFeeley Golden, Robert Cole, Roni Selig |
+| Technical Supervisor | O'Donovan &amp; Bradford |
+| Writer | Arthur Miller |
 | moving light programmer | Paul J Sonnleitner |
 | production photographer | Inge Morath |
 | technical supervisor | O'Donovan  Bradford |
@@ -679,13 +944,9 @@ Hale arrives at the …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

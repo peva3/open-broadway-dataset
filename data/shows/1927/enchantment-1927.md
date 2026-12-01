@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-04-27"
-  closing: null
+  closing: "1927-05-07"
 counts:
   previews: null
   performances: 13
@@ -22,7 +22,7 @@ venues:
     - name: "Edyth Totten Theatre"
       city: "New York"
       start: "1927-04-27"
-      end: null
+      end: "1927-05-07"
       note: null
   pre_broadway:
     flagged: false
@@ -80,10 +80,20 @@ people:
       role: "director"
       name: "Robert Rendel"
       person_id: "94722"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Rendel"
+      person_id: "94722"
   producers:
     - role: "producer"
       name: "Inc. Enchantment"
       person_id: "31008"
+    - role: "Producer"
+      name: "The American Theatre Association"
+      person_id: "pbp-theamericantheatreassociation"
+    - role: "Producer"
+      name: "Enchantment, Inc."
+      person_id: "pbp-enchantmentinc"
   crew: []
   orchestra: []
   replacements: []
@@ -120,7 +130,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -150,12 +159,13 @@ sources:
 | --- | --- |
 | Opened | 1927-04-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-05-07 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Edyth Totten Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -178,6 +188,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -186,6 +200,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Rendel |
 | director | Robert Rendel |
 
 ## Design
@@ -196,6 +211,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Enchantment, Inc., The American Theatre Association |
 | producer | Inc. Enchantment |
 
 ## Stage Crew
@@ -210,6 +226,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Joseph Jefferson Farjeon |
 | playwright | Joseph Jefferson Farjeon |
 
 ## Box Office
@@ -230,7 +247,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

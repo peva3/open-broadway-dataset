@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-09-21"
   opening: "2006-10-12"
   closing: "2006-11-26"
 counts:
-  previews: null
+  previews: 24
   performances: 53
   intermissions: 1
 runtime_minutes: null
@@ -100,7 +100,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Louie Ellis; Reggie Ellis; Tony Ellis"
+      performer: "John Bolger"
+      person_id: "56924"
+      covers: null
+      start: null
+      end: null
+    - character: "Bella Holland; Bobbie Ellis"
+      performer: "Julie Lauren"
+      person_id: "61207"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth Ellis; Sheila Ellis"
+      performer: "Charlotte Maier"
+      person_id: "17345"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -128,6 +146,46 @@ people:
       role: "mtc director of artistic development"
       name: "Paige Evans"
       person_id: "86564"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "Hampstead Theatre Production Director"
+      name: "Robin Lefèvre"
+      person_id: "95151"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Michael Goldfried"
+      person_id: "78707"
+    - department: "direction"
+      role: "Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "Casting Director"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "Director of Development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "Director of Artistic Development"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Director of Artistic Operations"
+      name: "Mandy Greenfield"
+      person_id: "71853"
     - department: "design"
       role: "sound designer"
       name: "Dan Moses Schreier"
@@ -152,6 +210,38 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Jennifer Arnold"
+      person_id: "pbp-jenniferarnold"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Yoshinori Tanokura"
+      person_id: "112317"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Ryan Rumery"
+      person_id: "97556"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -159,6 +249,15 @@ people:
     - role: "producer (by special arrangement)"
       name: "James L Nederlander"
       person_id: "51770"
+    - role: "Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "West End Production Producer"
+      name: "Michael Codron"
+      person_id: "78543"
   crew:
     - role: "production stage manager"
       name: "Barclay Stiff"
@@ -169,6 +268,15 @@ people:
     - role: "mtc production manager"
       name: "Ryan McMahon"
       person_id: "97548"
+    - role: "Production Manager"
+      name: "Ryan McMahon"
+      person_id: "97548"
+    - role: "Production Stage Manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "Stage Manager"
+      name: "David H Lurie"
+      person_id: "21810"
   orchestra: []
   replacements: []
 box_office:
@@ -250,11 +358,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -282,7 +387,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2006-10-12 |
-| Previewed from | — |
+| Previewed from | 2006-09-21 |
+| Previews | 24 |
 | Closed | 2006-11-26 |
 | Performances | 53 |
 | Intermissions | 1 |
@@ -313,7 +419,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bella Holland; Bobbie Ellis | Julie Lauren | Understudy/Swing |
+| Elizabeth Ellis; Sheila Ellis | Charlotte Maier | Understudy/Swing |
+| Louie Ellis; Reggie Ellis; Tony Ellis | John Bolger | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -323,6 +437,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Lynne Meadow |
+| Assistant Director | Michael Goldfried |
+| Casting Director | David Caparelliotis |
+| Director | Jerry Zaks |
+| Director of Artistic Development | Paige Evans |
+| Director of Artistic Operations | Mandy Greenfield |
+| Director of Casting | Nancy Piccione |
+| Director of Development | Jill Turner Lloyd |
+| Director of Marketing | Debra Waxman Pilla |
+| Hampstead Theatre Production Director | Robin Lefèvre |
 | assistant director | Michael Goldfried |
 | director | Jerry Zaks |
 | mtc director of artistic development | Paige Evans |
@@ -334,6 +458,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Yoshinori Tanokura |
+| Assistant Sound Designer | Ryan Rumery |
+| Associate Costume Designer | Jennifer Arnold |
+| Associate Lighting Designer | John Viesta |
+| Costume Design | William Ivey Long |
+| Lighting Design | Paul Gallo |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Dan Moses Schreier |
 | assistant sound designer | Ryan Rumery |
 | associate costume designer | Jennifer Robin Arnold |
 | associate lighting designer | John Viesta |
@@ -345,6 +477,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Lindsey Sag |
+| Company Manager | Denise Cooper |
+| Executive Producer | Barry Grove |
+| General Manager | Florie Seery |
+| General Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Heath Schwartz, Jim Byk |
+| Producer | Manhattan+Theatre+Club |
+| West End Production Producer | Michael Codron |
 | advertising | Inc. Spotco |
 | casting | Nancy Piccione |
 | company manager | Denise Cooper |
@@ -358,6 +498,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Ryan McMahon |
+| Production Stage Manager | Barclay Stiff |
+| Stage Manager | David H Lurie |
 | mtc production manager | Ryan McMahon |
 | production stage manager | Barclay Stiff |
 | stage manager | David H Lurie |
@@ -370,6 +513,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| By Special Arrangement with | James L Nederlander, Michael Codron |
+| Dramaturg | Aaron Leichter |
+| First Presented at | The Hampstead Theatre |
+| First Presented in Association with | Michael Codron |
+| Playwright | Simon Mendes da Costa |
+| Production Photographer | Joan Marcus |
 | dramaturg | Aaron Leichter |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Joan Marcus |
@@ -405,15 +554,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

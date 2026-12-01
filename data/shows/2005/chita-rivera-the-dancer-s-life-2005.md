@@ -9,24 +9,24 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-11-23"
   opening: "2005-12-11"
   closing: "2006-02-19"
 counts:
-  previews: null
+  previews: 20
   performances: 72
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Gerald Schoenfeld Theatre"
+      city: "New York"
+      start: "2005-12-11"
+      end: "2006-02-19"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Old Globe Theatre"
-        city: "San Diego"
-        start: "2005-12-11"
-        end: "2006-02-19"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -128,7 +128,69 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble/Tango Dancer"
+      performer: "Richard Amaro"
+      person_id: "92469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Chita Rivera/Lisa"
+      performer: "Liana Ortiz"
+      person_id: "67121"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Cleve Asbury"
+      person_id: "19007"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Madeleine Kelly"
+      person_id: "71258"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Chita Rivera/Lisa"
+      performer: "Jasmine Perri"
+      person_id: "53101"
+      covers: null
+      start: null
+      end: null
+    - character: "Chita's Father/Tango Partner"
+      performer: "Edgard Gallardo"
+      person_id: "26967"
+      covers: null
+      start: null
+      end: null
+    - character: "Chita's <i>West Side Story</i> Partner"
+      performer: "Richard Amaro"
+      person_id: "92469"
+      covers: null
+      start: null
+      end: null
+    - character: "Camille; Colette"
+      performer: "Malinda Farrington"
+      person_id: "71803"
+      covers: null
+      start: null
+      end: null
+    - character: "Camille; Colette"
+      performer: "Lainie Sakakura"
+      person_id: "64516"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Spender Shadow"
+      performer: "Allyson Tucker"
+      person_id: "3907"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -152,6 +214,22 @@ people:
       role: "composer"
       name: "Victor Young"
       person_id: "107268"
+    - department: "music"
+      role: "Conductor"
+      name: "Mark Hummel"
+      person_id: "74669"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Gary Adler"
+      person_id: "37668"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
     - department: "direction"
       role: "choreographer (recreation - robbins)"
       name: "Alan Johnson"
@@ -164,6 +242,30 @@ people:
       role: "choreographer (recreation - fosse)"
       name: "Tony Stevens"
       person_id: "105971"
+    - department: "direction"
+      role: "Director"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "Jerome Robbins Choreography Reproduction"
+      name: "Alan Johnson"
+      person_id: "1852"
+    - department: "direction"
+      role: "Bob Fosse Choreography Reproduction"
+      name: "Tony Stevens"
+      person_id: "105971"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Madeleine Kelly"
+      person_id: "71258"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Mark Simon"
+      person_id: "74804"
     - department: "design"
       role: "associate scenic designer"
       name: "Christine Peters"
@@ -208,6 +310,58 @@ people:
       role: "costume designer"
       name: "Toni Leslie James"
       person_id: "105802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Loy Arcenas"
+      person_id: "69701"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-Up Design for Ms. Rivera"
+      name: "Kate Best"
+      person_id: "61989"
+    - department: "design"
+      role: "Make-Up Design for Dancers"
+      name: "Patrick Eichler"
+      person_id: "87172"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Neno Russell"
+      person_id: "84416"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Matthew Myhrum"
+      person_id: "76744"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Scott Davis"
+      person_id: "98954"
   producers:
     - role: "producer (in association with)"
       name: "G Marlyne Sexton"
@@ -218,6 +372,72 @@ people:
     - role: "producer"
       name: "Michael Speyer"
       person_id: "79193"
+    - role: "Producer"
+      name: "Marty Bell"
+      person_id: "pbp-martybell"
+    - role: "Executive Producer"
+      name: "Marty Bell"
+      person_id: "pbp-martybell"
+    - role: "Producer"
+      name: "Aldo Scrofani"
+      person_id: "2370"
+    - role: "Executive Producer"
+      name: "Aldo Scrofani"
+      person_id: "2370"
+    - role: "Producer"
+      name: "Martin Richards"
+      person_id: "75342"
+    - role: "Producer"
+      name: "Sam Crothers"
+      person_id: "98065"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "Bernard Abrams"
+      person_id: "pbp-bernardabrams"
+    - role: "Producer"
+      name: "Michael Speyer"
+      person_id: "79193"
+    - role: "Producer"
+      name: "Tracy Aron"
+      person_id: "pbp-tracyaron"
+    - role: "Producer"
+      name: "Joe McGinnis"
+      person_id: "pbp-joemcginnis"
+    - role: "Co-Producer"
+      name: "Stefany Bergson"
+      person_id: "pbp-stefanybergson"
+    - role: "Co-Producer"
+      name: "Scott Prisand"
+      person_id: "pbp-scottprisand"
+    - role: "Co-Producer"
+      name: "Jennifer Maloney-Prezioso"
+      person_id: "pbp-jennifermaloneyprezioso"
+    - role: "Co-Producer"
+      name: "G Marlyne Sexton"
+      person_id: "37348"
+    - role: "Co-Producer"
+      name: "Judith Ann Abrams"
+      person_id: "pbp-judithannabrams"
+    - role: "Co-Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Co-Producer"
+      name: "Patricia Flicker Addiss"
+      person_id: "pbp-patriciaflickeraddiss"
+    - role: "Co-Producer"
+      name: "Robert Rittereiser"
+      person_id: "pbp-robertrittereiser"
+    - role: "Co-Producer"
+      name: "Bernard Carragher"
+      person_id: "pbp-bernardcarragher"
+    - role: "Associate Producer"
+      name: "Dan Gallagher"
+      person_id: "pbp-dangallagher"
+    - role: "Associate Producer"
+      name: "Michael Milton"
+      person_id: "78990"
   crew:
     - role: "production stage manager"
       name: "Arturo E Porazzi"
@@ -231,6 +451,18 @@ people:
     - role: "stage manager"
       name: "Gary Mickelson"
       person_id: "37743"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "Stage Manager"
+      name: "Gary Mickelson"
+      person_id: "37743"
+    - role: "Assistant Stage Manager"
+      name: "David M Beris"
+      person_id: "22014"
   orchestra:
     - instrument: "percussion"
       performer: "\"ii\" Bill Hayes"
@@ -271,6 +503,54 @@ people:
     - instrument: "cello"
       performer: "Wolfram Koessel"
       person_id: "112088"
+      chair: null
+    - instrument: "Piano"
+      performer: "Mark Hummel"
+      person_id: "74669"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Gary Adler"
+      person_id: "37668"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jim Donica"
+      person_id: "55473"
+      chair: null
+    - instrument: "Cello"
+      performer: "Wolfram Koessel"
+      person_id: "112088"
+      chair: null
+    - instrument: "Drums"
+      performer: "Michael Croiter"
+      person_id: "78559"
+      chair: null
+    - instrument: "Lead Trumpet"
+      performer: "Jeffrey Kievit"
+      person_id: "54311"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bill Hayes"
+      person_id: "11148"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Marc Phaneuf"
+      person_id: "72038"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ted Nash"
+      person_id: "103255"
+      chair: null
+    - instrument: "Trombones/Tuba"
+      performer: "Randall Andos"
+      person_id: "pbp-randallandos"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Chudoba"
+      person_id: "57121"
+      chair: null
+    - instrument: "Violin"
+      performer: "Entcho Todorov"
+      person_id: "31068"
       chair: null
   replacements: []
 box_office:
@@ -381,16 +661,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "non-new-york-venue"
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -414,7 +688,7 @@ sources:
 
 # Chita Rivera: The Dancer's Life
 
-*Original revue · opened 11 December 2005 at the Old Globe Theatre, San Diego*
+*Original revue · opened 11 December 2005 at the Gerald Schoenfeld Theatre, New York*
 
 ## Summary
 
@@ -425,21 +699,18 @@ Chita Rivera: The Dancer's Life is a musical revue based on the life of Chita Ri
 | Field | Value |
 | --- | --- |
 | Opened | 2005-12-11 |
-| Previewed from | — |
+| Previewed from | 2005-11-23 |
+| Previews | 20 |
 | Closed | 2006-02-19 |
 | Performances | 72 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Gerald Schoenfeld Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Old Globe Theatre | San Diego | 2005-12-11 | 2006-02-19 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -455,8 +726,10 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Malinda Farrington |
 | Ensemble | Richard Amaro |
 | Ensemble | Richard Montoya |
+| Ensemble/Tango Dancer | Richard Amaro |
 | Lisa | Jasmine Perri |
 | Little Chita Rivera | Liana Ortiz |
+| Little Chita Rivera/Lisa | Liana Ortiz |
 | Performer | Cleve Asbury |
 | Performer | Madeleine Kelly |
 
@@ -464,12 +737,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Big Spender Shadow | Allyson Tucker | Understudy/Swing |
+| Camille; Colette | Lainie Sakakura | Understudy/Swing |
+| Camille; Colette | Malinda Farrington | Understudy/Swing |
+| Chita's <i>West Side Story</i> Partner | Richard Amaro | Understudy/Swing |
+| Chita's Father/Tango Partner | Edgard Gallardo | Understudy/Swing |
+| Little Chita Rivera/Lisa | Jasmine Perri | Understudy/Swing |
+| Swing | Cleve Asbury | Understudy/Swing |
+| Swing | Madeleine Kelly | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Larry Hochman |
+| Associate Conductor | Gary Adler |
+| Conductor | Mark Hummel |
+| Orchestrations | Danny Troob |
 | composer | Victor Young |
 | conductor | Mark Hummel |
 | lyricist | Stella Unger |
@@ -480,6 +770,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Madeleine Kelly |
+| Bob Fosse Choreography Reproduction | Tony Stevens |
+| Casting Director | Mark Simon |
+| Choreographer | Graciela Daniele |
+| Director | Graciela Daniele |
+| Jerome Robbins Choreography Reproduction | Alan Johnson |
 | choreographer (recreation - fosse) | Tony Stevens |
 | choreographer (recreation - robbins) | Alan Johnson |
 | director | Graciela Daniele |
@@ -488,6 +784,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Scott Davis |
+| Assistant Scenic Designer | Matthew Myhrum |
+| Associate Costume Designer | Neno Russell |
+| Associate Scenic Designer | Christine Peters |
+| Associate Sound Designer | Leon Rothenberg |
+| Costume Design | Toni Leslie James |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Make-Up Design for Dancers | Patrick Eichler |
+| Make-Up Design for Ms. Rivera | Kate Best |
+| Scenic Design | Loy Arcenas |
+| Sound Design | Scott Lehrer |
+| Wig and Hair Design | David Brian Brown |
 | assistant scenic designer | Matthew Myhrum |
 | associate costume designer | Neno Russell |
 | associate lighting designer | Scott Davis |
@@ -504,6 +812,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Dan Gallagher, Michael Milton |
+| Co-Producer | Bernard Carragher, G Marlyne Sexton, Jamie deRoy, Jennifer Maloney-Prezioso, Judith Ann Abrams, Patricia Flicker Addiss, Robert Rittereiser, Scott Prisand, Stefany Bergson |
+| Company Manager | Judi Wilfore |
+| Executive Producer | Aldo Scrofani, Marty Bell |
+| General Manager | Alan Wasser |
+| General Press Representative | Barlow Hartman |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | John Barlow, Jon Dimond, Michael Hartman, Rick Miramontez |
+| Producer | Aldo Scrofani, Bernard Abrams, Chase Mishkin, Joe McGinnis, Martin Richards, Marty Bell, Michael Speyer, Sam Crothers, Tracy Aron |
 | advertising | Inc. Spotco |
 | associate producer | Michael Milton |
 | casting | Mark Simon |
@@ -518,6 +836,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David M Beris |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Arturo E Porazzi |
+| Stage Manager | Gary Mickelson |
 | assistant stage manager | David M Beris |
 | production manager | Aurora Productions |
 | production stage manager | Arturo E Porazzi |
@@ -527,6 +849,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Jim Donica |
+| Cello | Wolfram Koessel |
+| Drums | Michael Croiter |
+| Keyboard 2 | Gary Adler |
+| Lead Trumpet | Jeffrey Kievit |
+| Percussion | Bill Hayes |
+| Piano | Mark Hummel |
+| Reeds | Marc Phaneuf, Ted Nash |
+| Trombones/Tuba | Randall Andos |
+| Trumpet | John Chudoba |
+| Violin | Entcho Todorov |
 | bass | Jim Donica |
 | cello | Wolfram Koessel |
 | drums | Michael Croiter |
@@ -542,6 +875,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Cleve Asbury |
+| Biographical Research | Patrick Pacheco |
+| Dance Arrangements for "Where You Are" | David Krane |
+| Dance Captain | Madeleine Kelly |
+| Music Arrangements | Mark Hummel |
+| Music Coordinator | Michael Keller |
+| Music Copying | Kaye Houston Music |
+| Musical Concepts | Mark Hummel |
+| Musical Direction | Mark Hummel |
+| Original Songs | Lynn Ahrens, Stephen Flaherty |
+| Playwright | Terrence McNally |
+| Production Photographer | Paul Kolnik |
+| Regional Production | The Old Globe Theatre |
+| Synthesizer Programmer | Andrew Barrett |
 | assistant dance captain | Cleve Asbury |
 | biographical research | Patrick Pacheco |
 | bookwriter | Terrence McNally |
@@ -600,14 +947,8 @@ A sequence devoted to Chita's various co-stars over the years, who all appear in
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
-
-Flags: `non-new-york-venue`, `no-understudies`
 
 ## Sources
 

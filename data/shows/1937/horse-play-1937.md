@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Children's Theatre"
+    - name: "Heckscher Theatre"
       city: "New York"
       start: "1937-05-06"
       end: null
@@ -38,6 +38,9 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Federal Theatre Project of The WPA"
+      person_id: "pbp-federaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -102,7 +105,7 @@ sources:
 
 # Horse Play
 
-*Original play · opened 06 May 1937 at the Children's Theatre, New York*
+*Original play · opened 06 May 1937 at the Heckscher Theatre, New York*
 
 ## Summary
 
@@ -114,11 +117,12 @@ Horse Play is a 1933 American pre-Code comedy film directed by Edward Sedgwick a
 | --- | --- |
 | Opened | 1937-05-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Children's Theatre, New York |
+| Broadway theatre | Heckscher Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -132,6 +136,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -149,6 +157,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Federal Theatre Project of The WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -163,6 +172,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dorothy Hailparn |
 | playwright | Dorothy Hailparn |
 
 ## Box Office

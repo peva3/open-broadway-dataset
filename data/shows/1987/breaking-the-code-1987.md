@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-11-07"
   opening: "1987-11-15"
   closing: "1988-04-10"
 counts:
-  previews: null
+  previews: 9
   performances: 169
   intermissions: 0
 runtime_minutes: null
@@ -121,12 +121,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Pat Green; Sara Turing"
+      performer: "Lucy Martin"
+      person_id: "70037"
+      covers: null
+      start: null
+      end: null
+    - character: "Christopher Morcom; Nikos; Ron Miller"
+      performer: "Michael David Morrison"
+      person_id: "78588"
+      covers: null
+      start: null
+      end: null
+    - character: "Dillwyn Knox; John Smith; Mick Ross"
+      performer: "Richard Neilson"
+      person_id: "93004"
+      covers: null
+      start: null
+      end: null
+    - character: "Alan Turing"
+      performer: "David Silber"
+      person_id: "22288"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Clifford Williams"
+      person_id: "19124"
+    - department: "direction"
+      role: "Director"
       name: "Clifford Williams"
       person_id: "19124"
     - department: "design"
@@ -137,6 +165,18 @@ people:
       role: "lighting designer"
       name: "Natasha Katz"
       person_id: "83878"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Liz da Costa"
+      person_id: "68149"
+    - department: "design"
+      role: "Costume Design"
+      name: "Liz da Costa"
+      person_id: "68149"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
   producers:
     - role: "producer"
       name: "Duncan C Weldon"
@@ -144,6 +184,21 @@ people:
     - role: "producer (by arrangement with)"
       name: "Michael Redington"
       person_id: "79102"
+    - role: "Producer"
+      name: "Jerome Minskoff"
+      person_id: "54828"
+    - role: "Producer"
+      name: "Duncan C Weldon"
+      person_id: "25925"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
   crew:
     - role: "stage manager"
       name: "Laura deBuys"
@@ -154,6 +209,15 @@ people:
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
+    - role: "Production Stage Manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+    - role: "Stage Manager"
+      name: "Laura deBuys"
+      person_id: "65041"
+    - role: "Assistant Stage Manager"
+      name: "Mary Susan Gregson"
+      person_id: "76365"
   orchestra: []
   replacements: []
 box_office:
@@ -339,11 +403,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -383,7 +444,8 @@ It was adapted into a 1996 television film directed by Herbert Wise, with Derek 
 | Field | Value |
 | --- | --- |
 | Opened | 1987-11-15 |
-| Previewed from | — |
+| Previewed from | 1987-11-07 |
+| Previews | 9 |
 | Closed | 1988-04-10 |
 | Performances | 169 |
 | Intermissions | 0 |
@@ -417,7 +479,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alan Turing | David Silber | Understudy/Swing |
+| Christopher Morcom; Nikos; Ron Miller | Michael David Morrison | Understudy/Swing |
+| Dillwyn Knox; John Smith; Mick Ross | Richard Neilson | Understudy/Swing |
+| Pat Green; Sara Turing | Lucy Martin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -427,12 +498,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Williams |
 | director | Clifford Williams |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Liz da Costa |
+| Lighting Design | Natasha Katz |
+| Scenic Design | Liz da Costa |
 | costume designer | Liz da Costa |
 | lighting designer | Natasha Katz |
 
@@ -440,6 +515,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher / LeDonne / Wilner |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Steven H David |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Producer | Duncan C Weldon, James M Nederlander, Jerome Minskoff, The American National Theatre and Academy, The John F. Kennedy Center for the Performing Arts |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Steven H David |
@@ -452,6 +533,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Mary Susan Gregson |
+| Production Stage Manager | Susie Cordon |
+| Stage Manager | Laura deBuys |
 | assistant stage manager | Mary Susan Gregson |
 | production stage manager | Susie Cordon |
 | stage manager | Laura deBuys |
@@ -464,6 +548,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the book <i>Alan Turing, The Enigma</i> | Andrew Hodges |
+| Produced by Arrangement with | Michael Redington, Triumph Theatre Productions, LTD. |
+| Sound Effects | Peter John Still |
+| Technical Supervisor | Jeremiah Harris Associates |
+| Writer | Hugh Whitemore |
 | playwright | Hugh Whitemore |
 | technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -507,14 +596,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

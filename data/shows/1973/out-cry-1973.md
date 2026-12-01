@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-02-28"
   opening: "1973-03-01"
   closing: "1973-03-10"
 counts:
-  previews: null
+  previews: 1
   performances: 12
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1973-03-01"
       end: "1973-03-10"
@@ -58,12 +58,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Clare"
+      performer: "Jane Hallaren"
+      person_id: "52599"
+      covers: null
+      start: null
+      end: null
+    - character: "Felice"
+      performer: "James Keach"
+      person_id: "51735"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Peter Glenville"
+      person_id: "89174"
+    - department: "direction"
+      role: "Director"
       name: "Peter Glenville"
       person_id: "89174"
     - department: "design"
@@ -74,6 +90,18 @@ people:
       role: "costume designer"
       name: "Sandy Cole"
       person_id: "98535"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sandy Cole"
+      person_id: "98535"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -81,11 +109,23 @@ people:
     - role: "assistant to the producer"
       name: "Helen Nickerson"
       person_id: "45489"
+    - role: "Producer"
+      name: "David Merrick Arts Foundation"
+      person_id: "pbp-davidmerrickartsfoundation"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
     - role: "stage manager"
+      name: "James Keach"
+      person_id: "51735"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
       name: "James Keach"
       person_id: "51735"
   orchestra: []
@@ -119,11 +159,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -147,7 +184,7 @@ sources:
 
 # Out Cry
 
-*Original play · opened 01 March 1973 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 01 March 1973 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -158,12 +195,13 @@ Out Cry is a play by Tennessee Williams, his rewrite of The Two-Character Play w
 | Field | Value |
 | --- | --- |
 | Opened | 1973-03-01 |
-| Previewed from | — |
+| Previewed from | 1973-02-28 |
+| Previews | 1 |
 | Closed | 1973-03-10 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -183,7 +221,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Clare | Jane Hallaren | Understudy/Swing |
+| Felice | James Keach | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -193,12 +238,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Glenville |
 | director | Peter Glenville |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sandy Cole |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Sandy Cole |
 | lighting designer | Jo Mielziner |
 
@@ -206,6 +255,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, Mike Mones, The Blaine Thompson Agency |
+| Company Manager | Fred Cuneo |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | Sandra Manley |
+| Producer | David Merrick Arts Foundation, The John F. Kennedy Center for the Performing Arts |
 | advertising | Mike Mones |
 | assistant to the producer | Helen Nickerson |
 | company manager | Fred Cuneo |
@@ -218,6 +273,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | James Keach |
 | production stage manager | Alan Hall |
 | stage manager | James Keach |
 
@@ -229,6 +286,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Associate | Lucia Victor |
+| Writer | Tennessee Williams |
 | playwright | Tennessee Williams |
 | production associate | Lucia Victor |
 
@@ -250,8 +309,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -259,7 +316,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

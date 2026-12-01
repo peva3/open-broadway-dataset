@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1954-04-08"
       end: "1954-11-27"
@@ -324,7 +324,165 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Acrobat; Dancing Ensemble"
+      performer: "Rex Cooper"
+      person_id: "92311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quartet; Singing Ensemble"
+      performer: "John Dennis"
+      person_id: "57261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Dorothy D'Honau"
+      person_id: "24976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Lillian D'Honau"
+      person_id: "67328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; Willie Slater"
+      performer: "Ray Dooley"
+      person_id: "91503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diabolo; Singing Ensemble"
+      performer: "Thomas Gleason"
+      person_id: "104485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Lenny"
+      performer: "Larry Howard"
+      person_id: "64724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quartet; Singing Ensemble"
+      performer: "Ray Hyson"
+      person_id: "91544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Dancing Ensemble"
+      performer: "Ray Kirchner"
+      person_id: "91555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burt Mayer; Quartet; Singing Ensemble"
+      performer: "Larry Laurence"
+      person_id: "64739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Patricia Roe"
+      person_id: "87104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Sidney"
+      performer: "Eddie Roll"
+      person_id: "26810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quartet; Singing Ensemble"
+      performer: "Reid Shelton"
+      person_id: "92080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Sigyn"
+      person_id: "pbp-sigyn"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ruby Monk"
+      performer: "Miriam Burton"
+      person_id: "80376"
+      covers: null
+      start: null
+      end: null
+    - character: "Principal Dancer"
+      performer: "Lillian D'Honau"
+      person_id: "67328"
+      covers: null
+      start: null
+      end: null
+    - character: "Dennis Emery"
+      performer: "Ray Dooley"
+      person_id: "91503"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Koch"
+      performer: "Lola Fisher"
+      person_id: "68416"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Curtis"
+      performer: "Thomas Gleason"
+      person_id: "104485"
+      covers: null
+      start: null
+      end: null
+    - character: "Half-Note"
+      performer: "Vincent McLeod"
+      person_id: "107451"
+      covers: null
+      start: null
+      end: null
+    - character: "Carl Gibson"
+      performer: "Paul Reed"
+      person_id: "87933"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby Betsy Busch"
+      performer: "Cindy Robbins"
+      person_id: "18267"
+      covers: null
+      start: null
+      end: null
+    - character: "Lottie Gibson"
+      performer: "Jean Sincere"
+      person_id: "53752"
+      covers: null
+      start: null
+      end: null
+    - character: "Flora Busch"
+      performer: "Libi Staiger"
+      person_id: "67155"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -344,6 +502,26 @@ people:
       role: "orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Morton Kahn"
+      person_id: "81937"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Aaron Benar"
+      person_id: "460"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Vocal Arrangement"
+      name: "Jay Blackton"
+      person_id: "53245"
     - department: "direction"
       role: "director"
       name: "Charles Walters"
@@ -352,14 +530,40 @@ people:
       role: "choreographer"
       name: "Helen Tamiris"
       person_id: "45632"
+    - department: "direction"
+      role: "Director"
+      name: "Marshall Jamison"
+      person_id: "74989"
+    - department: "direction"
+      role: "Choreography"
+      name: "Helen Tamiris"
+      person_id: "45632"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
   producers:
     - role: "producer"
       name: "Robert Fryer"
       person_id: "94126"
+    - role: "Producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+    - role: "Producer"
+      name: "Lawrence Carr"
+      person_id: "65265"
   crew:
     - role: "assistant stage manager"
       name: "Charles Millang"
@@ -370,8 +574,93 @@ people:
     - role: "production stage manager"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Production Stage Manager"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Stage Manager"
+      name: "Len Bedsow"
+      person_id: "65918"
+    - role: "Assistant Stage Manager"
+      name: "Charles Millang"
+      person_id: "16751"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Skeet Guenther"
+      person_id: "100378"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Stuart Hodes"
+      person_id: "101836"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Ethel Bell"
+      person_id: "31942"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Frank Seabolt"
+      person_id: "35943"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "John Nola"
+      person_id: "58241"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Leslie Snow"
+      person_id: "66767"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Lorna Del Maestro"
+      person_id: "68682"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Peter DeMaio"
+      person_id: "89105"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Cordelia Ware"
+      person_id: "pbp-cordeliaware"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Edward J Heim"
+      person_id: "28000"
+      character: "Dancing Ensemble; Lenny; Mickey Powers"
+    - role: "Replacement Performer"
+      name: "Larry Howard"
+      person_id: "64724"
+      character: "Mickey Powers"
+    - role: "Replacement Performer"
+      name: "Stan Page"
+      person_id: "100800"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Leo Kayworth"
+      person_id: "66096"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Peter Held"
+      person_id: "89215"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Raymond Stephens"
+      person_id: "91805"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Richard Hermany"
+      person_id: "92814"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Roberta Lee"
+      person_id: "95065"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Bernice Massi"
+      person_id: "9755"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Frederic Downs"
+      person_id: "36796"
+      character: "The Barker; Carl Gibson"
 box_office:
   source: null
   first_week: null
@@ -401,11 +690,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -428,7 +715,7 @@ sources:
 
 # By the Beautiful Sea
 
-*Original musical · opened 08 April 1954 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 08 April 1954 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -440,11 +727,12 @@ By the Beautiful Sea is a musical with a book by Herbert Fields and Dorothy Fiel
 | --- | --- |
 | Opened | 1954-04-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-11-27 |
 | Performances | 270 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -457,20 +745,29 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Acrobat | Ray Kirchner |
 | Acrobat | Rex Cooper |
+| Acrobat; Dancing Ensemble | Ray Kirchner |
+| Acrobat; Dancing Ensemble | Rex Cooper |
 | Baby Betsy Busch | Carol Leigh |
+| Burt Mayer; Quartet; Singing Ensemble | Larry Laurence |
 | Carl Gibson | Cameron Prud'homme |
 | Cora Belmont | Mary Harmon |
 | Dancing Ensemble | Victor Reilley |
 | Dancing Ensemble | Bob Haddad |
 | Dancing Ensemble | Cathryn Damon |
+| Dancing Ensemble | Dorothy D'Honau |
 | Dancing Ensemble | Dorothy Donau |
 | Dancing Ensemble | Larry Howard |
+| Dancing Ensemble | Lillian D'Honau |
 | Dancing Ensemble | Lillian Donau |
 | Dancing Ensemble | Arthur Partington |
 | Dancing Ensemble | Mona Tritsch |
 | Dancing Ensemble | Pat Ferrier |
+| Dancing Ensemble | Sigyn |
+| Dancing Ensemble; Lenny | Larry Howard |
+| Dancing Ensemble; Sidney | Eddie Roll |
 | Dennis Emery | Wilbur Evans |
 | Diabolo | Thomas Gleason |
+| Diabolo; Singing Ensemble | Thomas Gleason |
 | Flora Busch | Anne Francine |
 | Half-Note | Vincent McLeod |
 | Half-Note | Robert Jennings |
@@ -482,6 +779,9 @@ No pre-Broadway engagement recorded.
 | Mrs. Koch | Edith True Case |
 | Quartet | John Dennis |
 | Quartet | Reid Shelton |
+| Quartet; Singing Ensemble | John Dennis |
+| Quartet; Singing Ensemble | Ray Hyson |
+| Quartet; Singing Ensemble | Reid Shelton |
 | Ruby Monk | Mae Barnes |
 | Ruby Monk | Miriam Burton |
 | Sidney | Eddie Roll |
@@ -495,19 +795,60 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Libi Staiger |
 | Singing Ensemble | Lola Fisher |
 | Singing Ensemble | Pat Roe |
+| Singing Ensemble | Patricia Roe |
 | Singing Ensemble | Ray Hyson |
+| Singing Ensemble; Willie Slater | Ray Dooley |
 | Viola | Gaby Monet |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baby Betsy Busch | Cindy Robbins | Understudy/Swing |
+| Carl Gibson | Paul Reed | Understudy/Swing |
+| Dennis Emery | Ray Dooley | Understudy/Swing |
+| Flora Busch | Libi Staiger | Understudy/Swing |
+| Half-Note | Vincent McLeod | Understudy/Swing |
+| Lottie Gibson | Jean Sincere | Understudy/Swing |
+| Mr. Curtis | Thomas Gleason | Understudy/Swing |
+| Mrs. Koch | Lola Fisher | Understudy/Swing |
+| Principal Dancer | Lillian D'Honau | Understudy/Swing |
+| Ruby Monk | Miriam Burton | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancing Ensemble | Skeet Guenther | Replacement Performer |
+| Dancing Ensemble | Stuart Hodes | Replacement Performer |
+| Dancing Ensemble | Ethel Bell | Replacement Performer |
+| Dancing Ensemble | Frank Seabolt | Replacement Performer |
+| Dancing Ensemble | John Nola | Replacement Performer |
+| Dancing Ensemble | Leslie Snow | Replacement Performer |
+| Dancing Ensemble | Lorna Del Maestro | Replacement Performer |
+| Dancing Ensemble | Peter DeMaio | Replacement Performer |
+| Dancing Ensemble | Cordelia Ware | Replacement Performer |
+| Dancing Ensemble; Lenny; Mickey Powers | Edward J Heim | Replacement Performer |
+| Mickey Powers | Larry Howard | Replacement Performer |
+| Singing Ensemble | Stan Page | Replacement Performer |
+| Singing Ensemble | Leo Kayworth | Replacement Performer |
+| Singing Ensemble | Peter Held | Replacement Performer |
+| Singing Ensemble | Raymond Stephens | Replacement Performer |
+| Singing Ensemble | Richard Hermany | Replacement Performer |
+| Singing Ensemble | Roberta Lee | Replacement Performer |
+| Singing Ensemble | Bernice Massi | Replacement Performer |
+| The Barker; Carl Gibson | Frederic Downs | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Aaron Benar |
+| Music Orchestrations | Robert Russell Bennett |
+| Musical Director | Jay Blackton, Morton Kahn |
+| Vocal Arrangement | Jay Blackton |
 | assistant conductor | Aaron Benar |
 | lyricist | Dorothy Fields |
 | musical director | Jay Blackton |
@@ -517,6 +858,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Helen Tamiris |
+| Director | Marshall Jamison |
 | choreographer | Helen Tamiris |
 | director | Charles Walters |
 
@@ -524,12 +867,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Associate Press Representative | David Powers |
+| General Manager | Jack Schlissel |
+| Press Representative | Marian Byram, Phyllis Perlman |
+| Producer | Lawrence Carr, Robert Fryer |
 | advertising | Fred Golden |
 | associate press representative | David Powers |
 | general manager | Jack Schlissel |
@@ -540,6 +891,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Charles Millang |
+| Production Stage Manager | Samuel Liff |
+| Stage Manager | Len Bedsow |
 | assistant stage manager | Charles Millang |
 | production stage manager | Samuel Liff |
 | stage manager | Len Bedsow |
@@ -552,6 +906,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Dorothy Fields, Herbert Fields |
+| Head Copyist | Mathilde Pincus |
+| Lyrics | Dorothy Fields |
+| Music | Arthur Schwartz |
+| Music Contractor | Sol Gusikoff |
+| Production Associate | Simon P Herman |
+| Radio-TV Representative | Maxine Keith |
 | assistant to miss tamaris | Daniel Nagrin |
 | assistant to mr. blackton | Morton Kahn |
 | assistant to mr. melziner | John Harvey |
@@ -582,14 +943,13 @@ Jealous Baby Betsy tries to break up the romance between her father and Lottie. 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

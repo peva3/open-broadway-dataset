@@ -436,12 +436,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Waiter at the Yacht Club"
+      performer: "George Del Drigo"
+      person_id: "38591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Arthur May"
+      person_id: "pbp-arthurmay"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chauffeur; Ensemble"
+      performer: "Ken Williams"
+      person_id: "63249"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Ivan Rudisill"
+      person_id: "49128"
+    - department: "music"
+      role: "Musical Director"
       name: "Ivan Rudisill"
       person_id: "49128"
     - department: "direction"
@@ -452,6 +477,18 @@ people:
       role: "choreographer"
       name: "LeRoy Prinz"
       person_id: "65462"
+    - department: "direction"
+      role: "Staging"
+      name: "John Harwood"
+      person_id: "57668"
+    - department: "direction"
+      role: "Choreographer"
+      name: "John Boyle"
+      person_id: "56947"
+    - department: "direction"
+      role: "Choreographer"
+      name: "LeRoy Prinz"
+      person_id: "65462"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -460,10 +497,21 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Bolton, Kalmar &amp; Ruby, Ltd."
+      person_id: "pbp-boltonkalmaramprubyltd"
   crew: []
   orchestra: []
   replacements: []
@@ -537,6 +585,7 @@ Top Speed is a musical in two acts with music by Harry Ruby, lyrics by Bert Kalm
 | --- | --- |
 | Opened | 1929-12-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-03-22 |
 | Performances | 104 |
 | Intermissions | 1 |
@@ -555,6 +604,7 @@ No pre-Broadway engagement recorded.
 | Babs Green | Ginger Rogers |
 | Bellows | Lloyd Pedrick |
 | Chauffeur | Ken Williams |
+| Chauffeur; Ensemble | Ken Williams |
 | Daisy Parker | Sunny Dale |
 | Elmer Peters | Lester Allen |
 | Ensemble | Beth Meredith |
@@ -600,6 +650,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Peggy Driscoll |
 | Ensemble | Ray Apgar |
 | Ensemble | Adele Dickson |
+| Ensemble | Arthur May |
+| Ensemble; Waiter at the Yacht Club | George Del Drigo |
 | Gerry Brooks | Paul Frawley |
 | Molly | Laine Blaire |
 | Mr. Rollins | Theodore Babcock |
@@ -617,16 +669,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Ivan Rudisill |
 | musical director | Ivan Rudisill |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | John Boyle, LeRoy Prinz |
+| Staging | John Harwood |
 | choreographer | LeRoy Prinz |
 | director (staging) | John Harwood |
 
@@ -634,6 +693,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kiviette |
+| Scenic Design | Raymond Sovey |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Raymond Sovey |
 
@@ -641,6 +702,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Bolton, Kalmar &amp; Ruby, Ltd. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -653,7 +715,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Bert Kalmar, Guy Bolton, Harry Ruby |
+| Lyrics | Bert Kalmar |
 
 ## Box Office
 

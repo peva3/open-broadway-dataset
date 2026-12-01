@@ -210,20 +210,54 @@ people:
       role: "choreographer"
       name: "Raphael Wigbert"
       person_id: "91422"
+    - department: "direction"
+      role: "Director"
+      name: "Keita Fodeba"
+      person_id: "62955"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Achkar Marof"
+      person_id: "pbp-achkarmarof"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Kante Facelli"
+      person_id: "pbp-kantefacelli"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Raphael Wigbert"
+      person_id: "91422"
     - department: "design"
       role: "scenic designer"
+      name: "Bernard Dayde"
+      person_id: "9580"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bernard Dayde"
+      person_id: "9580"
+    - department: "design"
+      role: "Costume Design"
       name: "Bernard Dayde"
       person_id: "9580"
   producers:
     - role: "producer"
       name: "Luben Vichey"
       person_id: "69725"
+    - role: "Producer"
+      name: "Luben Vichey"
+      person_id: "69725"
   crew:
     - role: "stage manager"
       name: "Richard Evans"
       person_id: "92697"
+    - role: "Stage Manager"
+      name: "Richard Evans"
+      person_id: "92697"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Diely Bakar Sissoko"
+      person_id: "pbp-dielybakarsissoko"
+      character: "Dancer"
 box_office:
   source: null
   first_week: null
@@ -285,6 +319,7 @@ sources:
 | --- | --- |
 | Opened | 1959-02-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-03-28 |
 | Performances | 48 |
 | Intermissions | 0 |
@@ -331,6 +366,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | Diely Bakar Sissoko | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -339,6 +380,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Achkar Marof, Kante Facelli, Raphael Wigbert |
+| Director | Keita Fodeba |
 | choreographer | Raphael Wigbert |
 | director | Keita Fodeba |
 
@@ -346,12 +389,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bernard Dayde |
+| Scenic Design | Bernard Dayde |
 | scenic designer | Bernard Dayde |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Howard Kussell |
+| Press Representative | Samuel J Friedman |
+| Producer | Luben Vichey |
 | general manager | Howard Kussell |
 | press representative | Samuel J Friedman |
 | producer | Luben Vichey |
@@ -360,6 +408,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Richard Evans |
 | stage manager | Richard Evans |
 
 ## Orchestra
@@ -370,6 +419,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Keita Fodeba |
+| Lighting Supervised for the American Tour | Ralph Alswang |
+| Scenery Supervised for the American Tour | Ralph Alswang |
 | theatre owner / operator | Robert Dowling |
 
 ## Box Office

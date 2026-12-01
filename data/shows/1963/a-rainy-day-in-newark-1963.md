@@ -128,7 +128,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "John T. Kodiak"
+      performer: "Rex Everhart"
+      person_id: "92318"
+      covers: null
+      start: null
+      end: null
+    - character: "Edward L. Voorhees; Henry Cotton"
+      performer: "John Garner"
+      person_id: "57528"
+      covers: null
+      start: null
+      end: null
+    - character: "Brewster; Elizabeth Lamb"
+      performer: "Kip McArdle"
+      person_id: "63900"
+      covers: null
+      start: null
+      end: null
+    - character: "Sidney Rice"
+      performer: "Daniel Walker"
+      person_id: "pbp-danielwalker"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,19 +160,36 @@ people:
       role: "director"
       name: "Albert Marre"
       person_id: "2158"
+    - department: "direction"
+      role: "Director"
+      name: "Albert Marre"
+      person_id: "2158"
     - department: "design"
       role: "scenic designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Scenic Design"
       name: "Ed Wittstein"
       person_id: "26647"
   producers:
     - role: "producer"
       name: "Inc. Stevens Productions"
       person_id: "101736"
+    - role: "Producer"
+      name: "Stevens Productions, Inc."
+      person_id: "pbp-stevensproductionsinc"
   crew:
     - role: "production stage manager"
       name: "James S Gelb"
       person_id: "52116"
     - role: "stage manager"
+      name: "Joseph Olney"
+      person_id: "59894"
+    - role: "Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Stage Manager"
       name: "Joseph Olney"
       person_id: "59894"
   orchestra: []
@@ -182,12 +223,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -214,6 +253,7 @@ sources:
 | --- | --- |
 | Opened | 1963-10-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-10-26 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -248,7 +288,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brewster; Elizabeth Lamb | Kip McArdle | Understudy/Swing |
+| Edward L. Voorhees; Henry Cotton | John Garner | Understudy/Swing |
+| John T. Kodiak | Rex Everhart | Understudy/Swing |
+| Sidney Rice | Daniel Walker | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -258,18 +307,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Albert Marre |
 | director | Albert Marre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Ed Wittstein |
 | scenic designer | Ed Wittstein |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Judith S Davidson, Ruth Cage, Samuel Lurie |
+| Producer | Stevens Productions, Inc. |
 | press representative | Samuel Lurie |
 | producer | Inc. Stevens Productions |
 
@@ -277,6 +330,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | James S Gelb, Joseph Olney |
 | production stage manager | James S Gelb |
 | stage manager | Joseph Olney |
 
@@ -288,6 +342,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Howard Teichmann |
 | playwright | Howard Teichmann |
 
 ## Box Office
@@ -309,7 +364,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -317,7 +371,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

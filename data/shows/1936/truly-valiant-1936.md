@@ -66,12 +66,26 @@ people:
       role: "director (staging)"
       name: "Gustav Blum"
       person_id: "42246"
+    - department: "direction"
+      role: "Staging"
+      name: "Gustav Blum"
+      person_id: "42246"
     - department: "design"
       role: "scenic designer"
       name: "Louis Bromberg"
       person_id: "69005"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Louis Bromberg"
+      person_id: "69005"
   producers:
     - role: "producer (in association with)"
+      name: "Ernest W Mandeville"
+      person_id: "31599"
+    - role: "Producer"
+      name: "Gustav Blum"
+      person_id: "42246"
+    - role: "Associated Producer"
       name: "Ernest W Mandeville"
       person_id: "31599"
   crew: []
@@ -139,6 +153,7 @@ sources:
 | --- | --- |
 | Opened | 1936-01-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1936-01-09 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -165,6 +180,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -173,18 +192,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gustav Blum |
 | director (staging) | Gustav Blum |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Louis Bromberg |
 | scenic designer | Louis Bromberg |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Ernest W Mandeville |
+| Producer | Gustav Blum |
 | producer (in association with) | Ernest W Mandeville |
 
 ## Stage Crew
@@ -199,6 +222,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Irving Stone |
 | playwright | Irving Stone |
 
 ## Box Office

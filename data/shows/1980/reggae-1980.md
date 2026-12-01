@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-03-11"
   opening: "1980-03-27"
   closing: "1980-04-13"
 counts:
-  previews: null
+  previews: 8
   performances: 21
   intermissions: 1
 runtime_minutes: null
@@ -254,7 +254,56 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble; Louise"
+      performer: "Louise Robinson"
+      person_id: "69600"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Esau"
+      performer: "Obba Babatundé"
+      person_id: "85641"
+      covers: null
+      start: null
+      end: null
+    - character: "Binghi Maytal; Rockets"
+      performer: "Paul Cook'Tartt"
+      person_id: "87524"
+      covers: null
+      start: null
+      end: null
+    - character: "Anancy"
+      performer: "Ralph Glenmore"
+      person_id: "91068"
+      covers: null
+      start: null
+      end: null
+    - character: "Ras Joseph"
+      performer: "Thomas Pinnock"
+      person_id: "104706"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Brown"
+      performer: "Louise Robinson"
+      person_id: "69600"
+      covers: null
+      start: null
+      end: null
+    - character: "Natty"
+      performer: "Ras jawara Tesfa"
+      person_id: "91432"
+      covers: null
+      start: null
+      end: null
+    - character: "Faith"
+      performer: "Constance Thomas"
+      person_id: "19610"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -274,6 +323,14 @@ people:
       role: "associate musical director"
       name: "Michael Tschudin"
       person_id: "79242"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Kamen"
+      person_id: "78830"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Michael Tschudin"
+      person_id: "79242"
     - department: "direction"
       role: "director (additional)"
       name: "Gin Andrisano"
@@ -284,6 +341,14 @@ people:
       person_id: "40941"
     - department: "direction"
       role: "choreographer"
+      name: "Mike Malone"
+      person_id: "79611"
+    - department: "direction"
+      role: "Director"
+      name: "Glenda Dickerson"
+      person_id: "40941"
+    - department: "direction"
+      role: "Choreographer"
       name: "Mike Malone"
       person_id: "79611"
     - department: "design"
@@ -302,6 +367,26 @@ people:
       role: "sound designer"
       name: "Lou Gonzalez"
       person_id: "68890"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Design"
+      name: "Lou Gonzales"
+      person_id: "68889"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Eric Turner"
+      person_id: "31272"
   producers:
     - role: "producer"
       name: "Eric Nezhad"
@@ -309,6 +394,18 @@ people:
     - role: "executive producer"
       name: "Woodie King Jr."
       person_id: "112103"
+    - role: "Producer"
+      name: "Michael Butler"
+      person_id: "78509"
+    - role: "Producer"
+      name: "Eric Nezhad"
+      person_id: "31216"
+    - role: "Producer"
+      name: "David J Cogan"
+      person_id: "21877"
+    - role: "Executive Producer"
+      name: "Woodie King"
+      person_id: "112102"
   crew:
     - role: "assistant stage manager"
       name: "Breeha Clarke"
@@ -319,7 +416,24 @@ people:
     - role: "production stage manager"
       name: "Robert D Currie"
       person_id: "93951"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Robert D Currie"
+      person_id: "93951"
+    - role: "Stage Manager"
+      name: "Lee Murray"
+      person_id: "65687"
+    - role: "Assistant Stage Manager"
+      name: "Breeha Clarke"
+      person_id: "12697"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Jackie Mittoo"
+      person_id: "50823"
+      chair: null
+    - instrument: "Rhythm Guitar"
+      performer: "Bryan Montiro"
+      person_id: "pbp-bryanmontiro"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -350,13 +464,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -381,7 +491,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1980-03-27 |
-| Previewed from | — |
+| Previewed from | 1980-03-11 |
+| Previews | 8 |
 | Closed | 1980-04-13 |
 | Performances | 21 |
 | Intermissions | 1 |
@@ -422,6 +533,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ralph Glenmore |
 | Ensemble | Ras jawara Tesfa |
 | Ensemble | Rasjarawa Tesfa |
+| Ensemble; Louise | Louise Robinson |
 | Esau | Philip Michael Thomas |
 | Faith | Sheryl Lee Ralph |
 | Gorson | Charles Wisnet |
@@ -434,12 +546,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anancy | Ralph Glenmore | Understudy/Swing |
+| Binghi Maytal; Rockets | Paul Cook'Tartt | Understudy/Swing |
+| Esau | Obba Babatundé | Understudy/Swing |
+| Faith | Constance Thomas | Understudy/Swing |
+| Mrs. Brown | Louise Robinson | Understudy/Swing |
+| Natty | Ras jawara Tesfa | Understudy/Swing |
+| Ras Joseph | Thomas Pinnock | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Musical Director | Michael Tschudin |
+| Musical Director | Michael Kamen |
 | associate musical director | Michael Tschudin |
 | composer/lyricist | Max Romeo |
 | conductor | Jackie Mittoo |
@@ -449,6 +575,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Mike Malone |
+| Director | Glenda Dickerson |
 | choreographer | Mike Malone |
 | director | Glenda Dickerson |
 | director (additional) | Gin Andrisano |
@@ -457,6 +585,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Hair and Wig Design | Eric Turner |
+| Lighting Design | Beverly Emmons |
+| Scenic Design | Edward Burbridge |
+| Sound Design | Lou Gonzales |
 | hair and wig designer | Eric Turner |
 | lighting designer | Beverly Emmons |
 | scenic designer | Ed Burbridge |
@@ -466,6 +599,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
+| Casting | Mae Washington |
+| Company Manager | Dennis Purcell |
+| Executive Producer | Woodie King |
+| General Manager | Ken Myers |
+| General Press Representative | The Merlin Group, Ltd. |
+| Press Representative | Cheryl Sue Dolby, Marguerite Wolfe, Sandra Manley |
+| Producer | David J Cogan, Eric Nezhad, Michael Butler |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Mae Washington |
 | company manager | Dennis Purcell |
@@ -479,18 +620,37 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Breeha Clarke |
+| Production Stage Manager | Robert D Currie |
+| Stage Manager | Lee Murray |
 | assistant stage manager | Breeha Clarke |
 | production stage manager | Robert D Currie |
 | stage manager | Lee Murray |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Keyboards | Jackie Mittoo |
+| Rhythm Guitar | Bryan Montiro |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Direction | Gui Andrisano |
+| Book | Melvin Van Peebles, Stafford Harrison |
+| Concept and production | Michael Butler |
+| Conducted | Jackie Mittoo |
+| Cultural Consultant Dance | Rex Nettleford |
+| Dance Captain | Lewis Whitlock |
+| Lyrics | Jackie Mittoo, Kendrew Lascelles, Max Romeo, Michael Kamen, Randy Bishop, Ras Karbi, Stafford Harrison |
+| Music | Jackie Mittoo, Kendrew Lascelles, Max Romeo, Michael Kamen, Randy Bishop, Ras Karbi, Stafford Harrison |
+| Music Arrangements | Michael Kamen |
+| Musical Contractor | Joe Wilder |
+| Musical Coordinator | Dennis Lopez |
+| Photographer | Paul Gremmler |
+| Story and book | Kendrew Lascelles |
 | bookwriter | Melvin Van Peebles |
 | conceiver | Michael Butler |
 | dance captain | Lewis Whitlock |
@@ -516,16 +676,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

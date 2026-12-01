@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-10-01"
   opening: "1998-10-15"
   closing: "1998-10-17"
 counts:
-  previews: null
+  previews: 16
   performances: 5
   intermissions: 0
 runtime_minutes: null
@@ -58,7 +58,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Alice; Maxine"
+      performer: "Kay McClelland"
+      person_id: "62860"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -66,6 +72,18 @@ people:
       role: "director"
       name: "Jack O'Brien"
       person_id: "50540"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Rod McCune"
+      person_id: "95264"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Michael Jaeger"
+      person_id: "pbp-michaeljaeger"
     - department: "design"
       role: "costume designer"
       name: "Ann Hould Ward"
@@ -82,10 +100,76 @@ people:
       role: "sound designer"
       name: "Peter J Fitzgerald"
       person_id: "89241"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael Lincoln"
+      person_id: "78902"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Design Consultant"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Lauren Halpern"
+      person_id: "pbp-laurenhalpern"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Thom Heyer"
+      person_id: "104307"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Robin L McGee"
+      person_id: "95148"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Maura Sheridan"
+      person_id: "77053"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Rafe Carlotto"
+      person_id: "pbp-rafecarlotto"
   producers:
     - role: "producer"
       name: "Jim Russek"
       person_id: "55545"
+    - role: "Producer"
+      name: "Mitchell Maxwell"
+      person_id: "pbp-mitchellmaxwell"
+    - role: "Producer"
+      name: "Mark Balsam"
+      person_id: "pbp-markbalsam"
+    - role: "Producer"
+      name: "James Russek"
+      person_id: "52107"
+    - role: "Producer"
+      name: "Gary Grant"
+      person_id: "37703"
+    - role: "Producer"
+      name: "Victoria Maxwell"
+      person_id: "pbp-victoriamaxwell"
+    - role: "Co-Producer"
+      name: "Dede Harris"
+      person_id: "pbp-dedeharris"
+    - role: "Associate Producer"
+      name: "Bob Cuillo"
+      person_id: "pbp-bobcuillo"
+    - role: "Co-Producer"
+      name: "Fred H. Krones"
+      person_id: "pbp-fredhkrones"
+    - role: "Co-Producer"
+      name: "Alvin Moss"
+      person_id: "pbp-alvinmoss"
+    - role: "Co-Producer"
+      name: "Karen Moss"
+      person_id: "pbp-karenmoss"
   crew:
     - role: "stage manager"
       name: "Dana Williams"
@@ -93,6 +177,12 @@ people:
     - role: "production stage manager"
       name: "Robert Mark Kalfin"
       person_id: "94496"
+    - role: "Production Stage Manager"
+      name: "Robert Mark Kalfin"
+      person_id: "94496"
+    - role: "Stage Manager"
+      name: "Dana Williams"
+      person_id: "20823"
   orchestra: []
   replacements: []
 box_office:
@@ -139,11 +229,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -171,7 +258,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1998-10-15 |
-| Previewed from | — |
+| Previewed from | 1998-10-01 |
+| Previews | 16 |
 | Closed | 1998-10-17 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -196,7 +284,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice; Maxine | Kay McClelland | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -206,12 +300,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Michael Jaeger |
+| Director | Jack O'Brien |
+| Musical Staging | Rod McCune |
 | director | Jack O'Brien |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Robin L McGee, Thom Heyer |
+| Assistant Lighting Design | Maura Sheridan |
+| Assistant Sound Design | Rafe Carlotto |
+| Associate Scenic Design | Lauren Halpern |
+| Costume Design | Ann Hould Ward |
+| Hair Design Consultant | David H Lawrence |
+| Lighting Design | Michael Lincoln |
+| Sound Design | Peter Fitzgerald |
 | costume designer | Ann Hould Ward |
 | lighting designer | Michael Lincoln |
 | scenic designer | David Gallo |
@@ -221,6 +326,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Assistant General Manager | Melanie Weiner |
+| Associate Producer | Bob Cuillo |
+| Casting | Jay Binder |
+| Co-Producer | Alvin Moss, Dede Harris, Fred H. Krones, Karen Moss |
+| Company Manager | Nick Kaledin |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Peter Cromarty |
+| Press Representative | Alice Cromarty, Peter Cromarty, Philip Thurston |
+| Producer | Gary Grant, James Russek, Mark Balsam, Mitchell Maxwell, Victoria Maxwell |
 | casting | Jay Binder |
 | company manager | Nick Kaledin |
 | general manager | Inc. Richards / Climan |
@@ -232,6 +347,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Mark Kalfin |
+| Stage Manager | Dana Williams |
 | production stage manager | Robert Mark Kalfin |
 | stage manager | Dana Williams |
 
@@ -243,6 +360,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "More to Love" arranged | Deane Krause, Michael Dansicker |
+| Developed By Special Arrangement with | Stamford Center for the Arts |
+| Photographer | Carol Rosegg |
+| Production Supervisor | Christopher C Smith |
+| Set Design | David Gallo |
+| Songs | Michael Pagano, Rob Bartlett |
+| Writer | Rob Bartlett |
 | playwright | Rob Bartlett |
 | production supervisor | Chris Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -278,15 +402,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

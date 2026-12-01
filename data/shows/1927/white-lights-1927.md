@@ -219,6 +219,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Head Waiter"
+      performer: "James Barbour"
+      person_id: "51196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gordon; King"
+      performer: "Gordon and King"
+      person_id: "41373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toodles; Ensemble"
+      performer: "Florence Parker"
+      person_id: "34199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Maid; Ensemble"
+      performer: "Edna Skodak"
+      person_id: "27549"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -239,8 +267,24 @@ people:
       role: "musical director"
       name: "\"ii\" Tom Jones"
       person_id: "105460"
+    - department: "music"
+      role: "Musical Director"
+      name: "Tom Jones"
+      person_id: "105459"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Louis Katzman"
+      person_id: "69146"
     - department: "direction"
       role: "choreographer"
+      name: "Ray Perez"
+      person_id: "91594"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Walter Brooks"
+      person_id: "108954"
+    - department: "direction"
+      role: "Choreographer"
       name: "Ray Perez"
       person_id: "91594"
     - department: "design"
@@ -251,8 +295,19 @@ people:
       role: "scenic designer"
       name: "Walter Harvey"
       person_id: "109099"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Walter Harvey"
+      person_id: "109099"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brooks Costume Company"
+      person_id: "13092"
   producers:
     - role: "producer"
+      name: "James La Penna"
+      person_id: "51776"
+    - role: "Producer"
       name: "James La Penna"
       person_id: "51776"
   crew: []
@@ -320,6 +375,7 @@ sources:
 | --- | --- |
 | Opened | 1927-10-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-11-05 |
 | Performances | 31 |
 | Intermissions | 0 |
@@ -336,6 +392,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Maid | Edna Skodak |
+| A Maid; Ensemble | Edna Skodak |
 | Billy Winslow | Robert Lynn |
 | Danny Miles | Sam Ash |
 | Ensemble | Bessie Kademova |
@@ -349,6 +406,8 @@ No pre-Broadway engagement recorded.
 | Flossie Finch | Rosalie Claire |
 | George | James Howkins |
 | Gordon | Gordon and King |
+| Gordon; King | Gordon and King |
+| Head Waiter | James Barbour |
 | Head Waiter | "ii" James Barbour |
 | Jean Paige | Gertrude Lang |
 | Jimmy | Jimmie Steiger |
@@ -361,6 +420,7 @@ No pre-Broadway engagement recorded.
 | Teddy Harlow | Tammany Young |
 | The Villain | Frank Leslie |
 | Toodles | Florence Parker |
+| Toodles; Ensemble | Florence Parker |
 | William Parson | James S Barrett |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -369,10 +429,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Louis Katzman |
+| Musical Director | Tom Jones |
 | composer | J Fred Coots |
 | lyricist | Dolph Singer |
 | musical director | "ii" Tom Jones |
@@ -382,12 +448,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ray Perez, Walter Brooks |
 | choreographer | Ray Perez |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Brooks Costume Company |
+| Scenic Design | Walter Harvey |
 | costume designer | Brooks Costume Company |
 | scenic designer | Walter Harvey |
 
@@ -395,6 +464,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James La Penna |
 | producer | James La Penna |
 
 ## Stage Crew
@@ -409,6 +479,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Leo Donnelly, Paul Gerard Smith |
+| Lyrics | Al Dubin, Dolph Singer |
+| Music | J Fred Coots |
 | bookwriter | Paul Gerard Smith |
 
 ## Box Office
